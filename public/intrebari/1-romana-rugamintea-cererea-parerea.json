@@ -41,7 +41,7 @@
    "Cum îi ceri frumos unui coleg o gumă?",
    "Te rog, îmi dai guma?",
    [
-    "Dă-mi guma!",
+    "Dă-mi guma ta acum, repede!",
     "Guma, acum!",
     "Vreau guma și gata!"
    ],
@@ -52,9 +52,9 @@
    "Cum o rogi pe doamna învățătoare să te ajute?",
    "Vă rog, mă ajutați?",
    [
-    "Ajută-mă!",
+    "Ajută-mă odată!",
     "Hei, vino aici!",
-    "Repede!"
+    "Repede, vino!"
    ],
    "Celor mari le spunem „vă rog”.",
    "👩‍🏫"
@@ -96,7 +96,7 @@
    "Vrei să ieși din clasă. Ce spui?",
    "Îmi dați voie să ies?",
    [
-    "Plec acum.",
+    "Plec acum din clasă, gata!",
     "Gata, ies!",
     "Mă duc."
    ],
@@ -107,8 +107,8 @@
    "Vrei să bei apă în timpul orei. Cum ceri?",
    "Pot să beau apă, vă rog?",
    [
-    "Vreau apă, gata!",
-    "Beau și gata.",
+    "Vreau apă, gata, acum, repede!",
+    "Beau apă și gata.",
     "Apă!"
    ],
    "În timpul orei cerem voie.",
@@ -118,9 +118,9 @@
    "Cum ceri o felie de pâine la masă?",
    "Aș vrea o felie de pâine, vă rog.",
    [
-    "Pâine!",
+    "Pâine! Vreau pâine acum, repede, mamă!",
     "Dă pâinea!",
-    "Vreau pâine, repede!"
+    "Vreau pâine!"
    ],
    "Cerem frumos cu „aș vrea” și „vă rog”.",
    "🍞"
@@ -129,7 +129,7 @@
    "Cum ceri voie mamei să te joci în curte?",
    "Mamă, îmi dai voie să mă joc în curte?",
    [
-    "Mă duc afară!",
+    "Mă duc afară în curte, nu mă mai aștepta!",
     "Plec la joacă!",
     "Nu mă întreba!"
    ],
@@ -140,7 +140,7 @@
    "Ce este o rugăminte?",
    "când rugăm pe cineva să facă ceva pentru noi",
    [
-    "când strigăm la cineva",
+    "când strigăm la cineva să ne lase în pace imediat",
     "când plecăm",
     "când dormim"
    ],
@@ -151,7 +151,7 @@
    "Ce este părerea?",
    "ce credem noi despre ceva",
    [
-    "ce cerem la magazin",
+    "ce cerem la magazin când mergem la cumpărături",
     "un salut",
     "o jucărie"
    ],
@@ -162,7 +162,7 @@
    "Care propoziție este o părere?",
    "Eu cred că pisicile sunt drăgălașe.",
    [
-    "Dă-mi pisica!",
+    "Dă-mi pisica ta acum, că o vreau eu!",
     "Bună, pisicuță!",
     "Vă rog, o pisică."
    ],
@@ -173,7 +173,7 @@
    "Care propoziție este o rugăminte?",
    "Te rog, ajută-mă să duc cutia!",
    [
-    "Eu cred că plouă.",
+    "Eu cred că afară plouă tare de dimineață.",
     "Bună ziua!",
     "La revedere!"
    ],
@@ -184,7 +184,7 @@
    "Care propoziție este o cerere frumoasă?",
    "Aș vrea o carte, vă rog.",
    [
-    "Carte!",
+    "Carte! Vreau o carte acum!",
     "Dă-mi cartea!",
     "Eu cred că e o carte."
    ],
@@ -228,7 +228,7 @@
    "Cum îți inviți prietenul la tine?",
    "Vrei să vii la mine să ne jucăm?",
    [
-    "Vino și gata!",
+    "Vino la mine și gata, că așa vreau eu!",
     "Nu veni!",
     "Pleacă acasă!"
    ],
@@ -294,7 +294,7 @@
    "Ce cuvinte folosești ca să ceri voie?",
    "Îmi dați voie?",
    [
-    "Dă-mi!",
+    "Dă-mi acum, repede!",
     "Plec!",
     "Gata!"
    ],
@@ -341,9 +341,9 @@
    "Ce spui ca să rogi un coleg să-ți dea un creion?",
    "Te rog, îmi împrumuți un creion?",
    [
+    "Dă-mi creionul tău acum, că-mi trebuie!",
     "Creionul!",
-    "Dă-l încoace!",
-    "Vreau creionul tău!"
+    "Dă-l încoace!"
    ],
    "Rugămintea are „te rog”.",
    "✏️"
@@ -352,9 +352,9 @@
    "Cum o rogi pe bunica să-ți citească o poveste?",
    "Bunico, te rog, îmi citești o poveste?",
    [
-    "Citește acum!",
+    "Hai, citește odată povestea, că vreau acum!",
     "Poveste!",
-    "Hai, citește odată!"
+    "Citește!"
    ],
    "Cu „te rog”, bunica se bucură să te ajute.",
    "📖"
@@ -363,9 +363,9 @@
    "Cum îi ceri vânzătoarei o pâine?",
    "Aș vrea o pâine, vă rog.",
    [
-    "Pâine!",
-    "Dă-mi o pâine!",
-    "Vreau pâine, gata!"
+    "Pâine! Repede!",
+    "Dă-mi o pâine, femeie!",
+    "Vreau o pâine, gata!"
    ],
    "Celor mari: „Aș vrea..., vă rog.”.",
    "🥖"
@@ -385,7 +385,7 @@
    "Cu ce cuvinte își poate începe Bipo părerea?",
    "Mie mi se pare că...",
    [
-    "Dă-mi...",
+    "Dă-mi repede, acum...",
     "Pleacă...",
     "Te rog..."
    ],
@@ -407,7 +407,7 @@
    "Ce spui când întârzii la oră?",
    "Îmi cer scuze că am întârziat!",
    [
-    "Bună, am venit!",
+    "Bună, am venit și eu, nu e nicio problemă!",
     "Ce-i?",
     "Gata!"
    ],
@@ -429,9 +429,9 @@
    "Care propoziție este o invitație?",
    "Te invit la ziua mea, sâmbătă!",
    [
-    "Dă-mi tortul!",
-    "Eu cred că e sâmbătă.",
-    "Îmi pare rău!"
+    "Dă-mi tortul de ziua ta!",
+    "Eu cred că azi e sâmbătă.",
+    "Îmi pare rău că am întârziat!"
    ],
    "Invitația cheamă pe cineva la noi.",
    "🎉"
@@ -440,7 +440,7 @@
    "Ce spui când ai luat jucăria colegului fără voie?",
    "Îmi pare rău, ți-o dau înapoi.",
    [
-    "E a mea acum!",
+    "E a mea acum, nu ți-o mai dau înapoi!",
     "Nu dau!",
     "Ce te uiți?"
    ],
@@ -462,7 +462,7 @@
    "Ce spui când vrei să iei o carte din bibliotecă?",
    "Pot să iau o carte, vă rog?",
    [
-    "Iau cartea!",
+    "Iau cartea asta de pe raft și gata!",
     "Dați cartea!",
     "A mea e!"
    ],
@@ -495,9 +495,9 @@
    "Ce îi spui mamei când vrei încă o porție de supă?",
    "Aș mai vrea puțină supă, te rog.",
    [
-    "Mai supă!",
+    "Mai vreau supă, acum, repede, că mi-e foame!",
     "Dă supa!",
-    "Supă, repede!"
+    "Supă!"
    ],
    "Cerem frumos și la masă.",
    "🍲"
@@ -586,8 +586,8 @@
    "Vă rog, îmi dați voie să intru?",
    [
     "Te rog, îmi dai voie, frate?",
-    "Dă-mi voie!",
-    "Intru!"
+    "Dă-mi voie să intru acum!",
+    "Intru și gata, nu mai întreb!"
    ],
    "Celor mari le spunem „vă rog” și „îmi dați”.",
    "🚪"
@@ -607,7 +607,7 @@
    "Ce e greșit? Ana îi spune doamnei învățătoare: „Dă-mi caietul!”",
    "trebuia să spună „Vă rog, îmi dați caietul?”",
    [
-    "nimic, e corect",
+    "nimic, e corect așa, pentru că e scurt și clar",
     "trebuia să strige",
     "trebuia să spună „Pa!”"
    ],
@@ -629,7 +629,7 @@
    "Care propoziție are și părerea, și motivul?",
    "Eu cred că vara e frumoasă, pentru că mergem la mare.",
    [
-    "Eu cred că vara e frumoasă.",
+    "Eu cred că vara e frumoasă și caldă și lungă și bună.",
     "Vara e caldă.",
     "Te rog, vara!"
    ],
@@ -640,7 +640,7 @@
    "Ce urmează după „Eu cred că iarna e frumoasă, pentru că...”?",
    "facem oameni de zăpadă",
    [
-    "te rog",
+    "te rog frumos, doamnă",
     "mulțumesc",
     "la revedere"
    ],
@@ -662,9 +662,9 @@
    "Colegul spune: „Îmi plac merele.” Ție îți plac perele. Ce spui?",
    "Mie îmi plac mai mult perele.",
    [
-    "Merele sunt urâte!",
-    "Nu știi nimic!",
-    "Taci!"
+    "Merele sunt urâte, perele sunt bune!",
+    "Nu știi nimic despre fructe!",
+    "Taci, perele sunt cele mai bune!"
    ],
    "Ne spunem părerea fără să-l supărăm.",
    "🍐"
@@ -673,9 +673,9 @@
    "Ce faci când un coleg are altă părere decât tine?",
    "îl ascult și apoi îmi spun părerea",
    [
-    "îl întrerup",
-    "râd de el",
-    "plec supărat"
+    "îl întrerup și îi spun că greșește",
+    "râd de el împreună cu ceilalți",
+    "plec supărat și nu mai vorbesc"
    ],
    "Ascultăm, apoi spunem politicos ce credem.",
    "👂"
@@ -684,8 +684,8 @@
    "Care răspuns respectă părerea colegului?",
    "Înțeleg. Eu am altă părere, pentru că...",
    [
-    "Ce prostie!",
-    "Nu ai dreptate niciodată!",
+    "Ce prostie ai spus, nu ai dreptate niciodată!",
+    "Nu ai dreptate!",
     "Taci!"
    ],
    "Spunem părerea noastră fără să jignim.",
@@ -728,7 +728,7 @@
    "Vrei să mergi la toaletă în timpul orei. Ce spui?",
    "Doamna învățătoare, îmi dați voie să ies?",
    [
-    "Mă duc!",
+    "Mă duc la toaletă acum, nu mai întreb pe nimeni!",
     "Gata, ies.",
     "Plec puțin."
    ],
@@ -739,7 +739,7 @@
    "Vrei să împrumuți bicicleta vecinului. Cum ceri?",
    "Îmi dai voie să merg puțin cu bicicleta ta?",
    [
-    "Iau bicicleta!",
+    "Iau bicicleta ta și gata, oricum nu o folosești!",
     "E a mea acum!",
     "Dă-mi-o!"
    ],
@@ -750,7 +750,7 @@
    "Nu ai înțeles exercițiul. Ce o rogi pe doamna învățătoare?",
    "Vă rog, puteți să-mi explicați încă o dată?",
    [
-    "Nu înțeleg nimic, gata!",
+    "Nu înțeleg nimic din ce spuneți, gata, renunț!",
     "Explică!",
     "Nu-mi place!"
    ],
@@ -761,8 +761,8 @@
    "Cum îl inviți pe Andrei la ziua ta?",
    "Andrei, te invit la ziua mea sâmbătă. Vii?",
    [
+    "Andrei, vino la ziua mea și adu un cadou foarte mare!",
     "Andrei, vino!",
-    "Andrei, adu cadou!",
     "Andrei, nu veni!"
    ],
    "O invitație spune unde și când.",
@@ -772,7 +772,7 @@
    "Ce îi spui bunicului de ziua lui?",
    "La mulți ani, bunicule! Multă sănătate!",
    [
-    "Ce bătrân ești!",
+    "Ce bătrân ai ajuns, bunicule, ai foarte mulți ani!",
     "Dă-mi tort!",
     "Pa, bunicule!"
    ],
@@ -838,9 +838,9 @@
    "Care cerere este cea mai politicoasă?",
    "Aș vrea un suc, vă rog.",
    [
-    "Vreau suc.",
-    "Suc!",
-    "Dă-mi suc!"
+    "Vreau suc, acum.",
+    "Suc! Suc! Suc!",
+    "Dă-mi un suc!"
    ],
    "Are „aș vrea” și „vă rog”.",
    "🧃"
@@ -849,7 +849,7 @@
    "Care rugăminte este cea mai politicoasă?",
    "Te rog, mă ajuți să ridic ghiozdanul?",
    [
-    "Ridică-mi ghiozdanul!",
+    "Ridică-mi ghiozdanul, repede, că e prea greu pentru mine!",
     "Ghiozdanul!",
     "Hai, ajută odată!"
    ],
@@ -970,9 +970,9 @@
    "Ce faci dacă mama spune „nu” când îi ceri voie?",
    "accept și o întreb politicos de ce",
    [
-    "țip și plâng",
-    "fac oricum ce vreau",
-    "trântesc ușa"
+    "țip și plâng până zice „da”",
+    "fac oricum ce am vrut eu",
+    "trântesc ușa și mă supăr"
    ],
    "Primim și un „nu” cu calm.",
    "🙂"
@@ -981,7 +981,7 @@
    "Ce spui când ceri ajutor la teme?",
    "Tată, te rog, mă ajuți la o problemă?",
    [
-    "Fă-mi tema!",
+    "Fă-mi tu tema, tată, că eu nu am chef deloc!",
     "Rezolvă tu!",
     "Nu vreau să lucrez!"
    ],
@@ -1003,7 +1003,7 @@
    "Ce spui când vrei să întrebi ceva în clasă?",
    "ridic mâna și spun: Vă rog, pot să întreb ceva?",
    [
-    "strig întrebarea",
+    "strig întrebarea din bancă, fără să ridic mâna",
     "vorbesc peste ceilalți",
     "tac mereu"
    ],
@@ -1014,7 +1014,7 @@
    "Ce spui când ai stricat creionul colegei?",
    "Îmi pare rău! Îți dau unul de-al meu.",
    [
-    "Nu-i nimic, ai altele!",
+    "Nu-i nimic, oricum ai foarte multe alte creioane!",
     "Nu am fost eu!",
     "Ha-ha!"
    ],
@@ -1105,8 +1105,8 @@
    "Cum o rogi pe sora ta să facă liniște?",
    "Te rog, poți să vorbești mai încet?",
    [
-    "Taci!",
-    "Liniște, că te pârăsc!",
+    "Taci odată, că nu mai pot să te aud deloc!",
+    "Liniște!",
     "Gata cu gălăgia!"
    ],
    "Și acasă rugăm frumos.",
@@ -1116,7 +1116,7 @@
    "Ce poți spune ca să-ți spui părerea despre o carte?",
    "Mie mi s-a părut frumoasă, pentru că are multe animale.",
    [
-    "Dă-mi cartea!",
+    "Dă-mi cartea aceea cu animale, ca s-o citesc acum!",
     "Citește-mi!",
     "Pot s-o iau?"
    ],
@@ -1127,9 +1127,9 @@
    "Ce spui când vrei să intri în cancelarie?",
    "Bat la ușă și spun: Bună ziua! Îmi dați voie să intru?",
    [
-    "Intru fără să bat.",
+    "Intru fără să bat, deschid larg ușa și strig: Doamna, doamna!",
     "Strig: Doamna!",
-    "Deschid larg ușa."
+    "Intru repede."
    ],
    "Batem la ușă și cerem voie să intrăm.",
    "🚪"
@@ -1160,7 +1160,7 @@
    "Ce spui ca să ceri un pahar cu apă la vecina?",
    "Vă rog, îmi dați un pahar cu apă?",
    [
-    "Apă!",
+    "Apă! Mi-e foarte sete, dați-mi apă repede, acum!",
     "Dă-mi apă!",
     "Vreau apă acum!"
    ],
@@ -1173,8 +1173,8 @@
    "Care cerere se potrivește la bibliotecă, pentru doamna bibliotecară?",
    "Bună ziua! Aș vrea o carte cu povești, vă rog.",
    [
-    "Salut! Dă-mi o carte!",
-    "Cartea aia, repede!",
+    "Salut! Dă-mi și mie o carte cu povești, oricare, repede!",
+    "Cartea aia!",
     "Vreau povești, gata!"
    ],
    "Salutăm și cerem cu „aș vrea” și „vă rog”.",
@@ -1195,9 +1195,9 @@
    "Ce lipsește din părerea: „Eu cred că parcul e frumos.”?",
    "motivul, cu „pentru că”",
    [
-    "salutul",
-    "„vă rog”",
-    "„mulțumesc”"
+    "salutul de la început",
+    "cuvintele „vă rog”",
+    "cuvântul „mulțumesc”"
    ],
    "O părere bună are și motivul.",
    "🌳"
@@ -1217,7 +1217,7 @@
    "Care este cea mai bună părere despre un film?",
    "Mie mi-a plăcut filmul, pentru că personajele s-au ajutat.",
    [
-    "Filmul e prost și gata.",
+    "Filmul e prost și gata, nu-mi place, nu mă mai uit niciodată!",
     "Dă-mi filmul!",
     "Pot să mă uit?"
    ],
@@ -1228,9 +1228,9 @@
    "Colegul spune: „Eu cred că vara e cel mai frumos anotimp.” Tu crezi că iarna. Ce spui?",
    "Eu am altă părere: îmi place iarna, pentru că ninge.",
    [
-    "Vara e urâtă!",
+    "Vara e urâtă și tu nu știi nimic despre anotimpuri, iarna e mai bună!",
     "Nu ai dreptate!",
-    "Taci, eu știu mai bine!"
+    "Taci!"
    ],
    "Spunem politicos altă părere și motivul.",
    "❄️"
@@ -1239,9 +1239,9 @@
    "De ce spunem „pentru că” după părere?",
    "ca să spunem motivul",
    [
-    "ca să salutăm",
+    "ca să salutăm frumos",
     "ca să cerem voie",
-    "ca să mulțumim"
+    "ca să mulțumim cuiva"
    ],
    "„Pentru că” arată de ce credem așa.",
    "❓"
@@ -1272,7 +1272,7 @@
    "Ana vrea să-i ceară mamei voie să meargă la Ioana. Care cerere e cea mai bună?",
    "Mamă, îmi dai voie să merg la Ioana după teme?",
    [
-    "Mă duc la Ioana!",
+    "Mă duc la Ioana după teme, nu mai trebuie să te întreb!",
     "Plec, pa!",
     "Nu mă aștepta!"
    ],
@@ -1283,7 +1283,7 @@
    "Toma vrea să afle părerea colegei despre desenul lui. Ce o întreabă?",
    "Ce crezi despre desenul meu?",
    [
-    "Dă-mi desenul!",
+    "Dă-mi desenul înapoi, repede!",
     "Pot să desenez?",
     "La mulți ani!"
    ],
@@ -1294,8 +1294,8 @@
    "Care propoziție este și politicoasă, și clară?",
    "Te rog, poți să-mi dai foarfeca de pe bancă?",
    [
+    "Te rog, dă-mi chestia aia de acolo, de lângă aia!",
     "Dă-l pe ăla!",
-    "Te rog, dă-mi chestia!",
     "Hai, aia!"
    ],
    "Spunem clar ce cerem și folosim „te rog”.",
@@ -1316,7 +1316,7 @@
    "Care propoziție este o scuză potrivită pentru o întârziere?",
    "Îmi cer scuze că am întârziat, a fost aglomerat.",
    [
-    "Am venit, ce mai vreți?",
+    "Am venit, ce mai vreți, nu e vina mea că am întârziat!",
     "Nu-i vina mea!",
     "Gata, am venit!"
    ],
@@ -1327,9 +1327,9 @@
    "Ce faci dacă ai spart din greșeală vaza vecinei?",
    "îmi cer scuze și spun ce s-a întâmplat",
    [
-    "fug acasă",
-    "spun că a fost pisica",
-    "tac și mă ascund"
+    "fug acasă și spun că a fost pisica vecinei, nu eu",
+    "mă ascund",
+    "tac"
    ],
    "Spunem adevărul și ne cerem scuze.",
    "🏺"
@@ -1360,9 +1360,9 @@
    "Doi copii se ceartă: „Eu am dreptate!” „Ba eu!” Ce ar fi mai bine să facă?",
    "să se asculte și să-și spună motivele",
    [
-    "să strige mai tare",
-    "să plece supărați",
-    "să nu mai vorbească"
+    "să strige mai tare decât celălalt",
+    "să plece supărați fiecare acasă",
+    "să nu mai vorbească niciodată"
    ],
    "Fiecare își spune părerea, cu motivul, și ascultă.",
    "🤝"
@@ -1371,9 +1371,9 @@
    "Ce spui ca să-ți spui părerea despre mâncarea de la cantină, politicos?",
    "Mie mi se pare puțin sărată supa.",
    [
-    "Supa e oribilă!",
-    "Bleah!",
-    "Nu mănânc așa ceva!"
+    "Supa e oribilă, nu o mănânc!",
+    "Bleah, ce supă urâtă!",
+    "Nu mănânc așa ceva niciodată!"
    ],
    "O părere se poate spune politicos.",
    "🍲"
@@ -1426,8 +1426,8 @@
    "Vrei să mergi cu colegii la un concurs. Cum îi ceri voie tatălui?",
    "Tată, îmi dai voie să merg la concurs cu clasa?",
    [
-    "Merg la concurs, pa!",
-    "Dă-mi bani de concurs!",
+    "Tată, mâine plec la concurs cu clasa, ne vedem seara!",
+    "Dă-mi bani!",
     "Tată, eu plec!"
    ],
    "Cerem voie și spunem unde mergem.",
@@ -1481,9 +1481,9 @@
    "Cum te poți scuza când îl întrerupi pe colegul care vorbea?",
    "Scuză-mă că te-am întrerupt, continuă!",
    [
-    "Taci, acum vorbesc eu!",
-    "Nu mă interesează!",
-    "Gata, ajunge!"
+    "Taci, acum vorbesc eu, gata!",
+    "Nu mă interesează ce spui!",
+    "Gata, ajunge, e rândul meu!"
    ],
    "Când întrerupem, ne cerem scuze.",
    "💬"
@@ -1492,8 +1492,8 @@
    "Care dintre copii a cerut cel mai frumos?",
    "Ioana: „Aș vrea, te rog, să mă lași să mă uit și eu.”",
    [
-    "Mihai: „Dă-te!”",
-    "Radu: „Lasă-mă și pe mine!”",
+    "Mihai: „Dă-te din fața mea, că nu văd nimic, mută-te!”",
+    "Radu: „Lasă-mă!”",
     "Eva: „Mută-te!”"
    ],
    "Ioana a folosit „aș vrea” și „te rog”.",
@@ -1514,7 +1514,7 @@
    "Pe stradă vrei să întrebi un domn cât e ceasul. Ce spui?",
    "Scuzați-mă, domnule, îmi spuneți cât e ceasul, vă rog?",
    [
-    "Hei, cât e ceasul?",
+    "Hei, dumneata, cât e ceasul acum, zi repede, că mă grăbesc!",
     "Zi ora!",
     "Ceasul, domnule!"
    ],
@@ -1526,8 +1526,8 @@
    "Vrei să lucrăm împreună la proiect?",
    [
     "Lucrezi cu mine și gata!",
-    "Fă tu proiectul!",
-    "Nu lucra!"
+    "Fă tu proiectul, eu mă uit!",
+    "Nu lucra cu alții, doar cu mine!"
    ],
    "Invitația e o întrebare prietenoasă.",
    "🧩"
@@ -1536,7 +1536,7 @@
    "Care este ordinea bună la magazin?",
    "salut, cer cu „aș vrea”, mulțumesc",
    [
-    "mulțumesc, salut, cer",
+    "mulțumesc, apoi salut, apoi cer ce vreau",
     "cer, plec, salut",
     "plec, mulțumesc, salut"
    ],
@@ -1547,7 +1547,7 @@
    "Care este ordinea bună când ceri voie?",
    "cer voie, aștept răspunsul, mulțumesc",
    [
-    "fac lucrul, apoi cer voie",
+    "fac lucrul, apoi cer voie, apoi mulțumesc",
     "mulțumesc, apoi cer",
     "nu cer voie"
    ],
@@ -1594,7 +1594,7 @@
    "Ce spune politicos Luca, care nu vrea să meargă la joacă acum?",
    "Mulțumesc că m-ai chemat, dar acum nu pot.",
    [
-    "Nu vreau, pleacă!",
+    "Nu vreau să vin, pleacă, jocul vostru e plictisitor!",
     "Ce plictisitor!",
     "Lasă-mă!"
    ],
@@ -1605,8 +1605,8 @@
    "Ce spui când vrei să mai stai puțin la joacă?",
    "Mamă, te rog, îmi mai dai voie cinci minute?",
    [
+    "Mai stau la joacă și gata, nu vin acasă încă!",
     "Nu vin acasă!",
-    "Mai stau și gata!",
     "Lasă-mă!"
    ],
    "Cerem voie politicos.",
@@ -1616,9 +1616,9 @@
    "Care e cea mai potrivită rugăminte pentru un frate care face zgomot când citești?",
    "Te rog, poți să faci mai încet? Citesc.",
    [
-    "Taci din gură!",
-    "Pleacă de aici!",
-    "Ești enervant!"
+    "Taci din gură, că citesc!",
+    "Pleacă de aici cu zgomotul tău!",
+    "Ești enervant, mă deranjezi!"
    ],
    "Rugăm și spunem de ce.",
    "📖"
@@ -1627,7 +1627,7 @@
    "Care întrebare cere o părere?",
    "Ce crezi, mergem în parc sau la bunici?",
    [
-    "Îmi dai voie în parc?",
+    "Îmi dai voie să merg în parc cu prietenii?",
     "Te rog, du-mă în parc!",
     "Aș vrea în parc."
    ],
@@ -1704,9 +1704,9 @@
    "Ce spui ca să-i ceri vecinului mingea căzută în curtea lui?",
    "Bună ziua! Vă rog, îmi dați mingea înapoi?",
    [
-    "Dați mingea!",
-    "Hei, mingea!",
-    "Sar gardul s-o iau."
+    "Dați mingea înapoi, repede!",
+    "Hei, mingea noastră, aruncați-o!",
+    "Sar gardul și o iau singur."
    ],
    "Salutăm și cerem politicos.",
    "⚽"
@@ -1715,7 +1715,7 @@
    "Ce cuvinte ar folosi Bipo ca să spună că i-a plăcut lecția?",
    "Eu cred că lecția a fost frumoasă, pentru că am învățat multe.",
    [
-    "Dă-mi lecția!",
+    "Dă-mi lecția înapoi, ca s-o fac din nou, pentru că mi-a plăcut!",
     "Pot să plec?",
     "La revedere, lecție!"
    ],

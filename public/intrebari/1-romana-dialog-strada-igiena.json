@@ -640,7 +640,7 @@
    "Unde e cel mai sigur să traversezi?",
    "pe trecere, la semaforul verde pentru pietoni",
    [
-    "printre mașinile parcate",
+    "printre mașinile parcate, unde e drumul mai scurt",
     "pe la colț, unde nu e trecere",
     "pe unde e mai scurt"
    ],
@@ -651,7 +651,7 @@
    "Ce greșeală face Dan? Traversează strada în fugă, pe la mijloc.",
    "nu traversează pe trecere și aleargă",
    [
-    "nu face nicio greșeală",
+    "nu face nicio greșeală, pentru că se grăbește",
     "se uită în stânga",
     "e cu un adult"
    ],
@@ -706,7 +706,7 @@
    "Mama întreabă: „De ce să ne spălăm pe mâini?” Ce răspunzi?",
    "Ca să îndepărtăm microbii și să nu ne îmbolnăvim.",
    [
-    "Ca să fie ude.",
+    "Ca să fie ude și să miroasă frumos a apă rece de la robinet.",
     "Pentru că da.",
     "Ca să miroasă a apă."
    ],
@@ -717,7 +717,7 @@
    "Copilul întreabă: „Pot să rup o floare?” Ce răspuns e cel mai potrivit?",
    "Mai bine o fotografiem, ca s-o vadă și alții.",
    [
-    "Da, rupe câte vrei.",
+    "Da, rupe câte vrei și du-le acasă, să le pui în vază.",
     "Rupe-o și arunc-o.",
     "Calc-o în picioare."
    ],
@@ -750,7 +750,7 @@
    "Te-ai pierdut în magazin. Ce faci?",
    "rămân pe loc și cer ajutor unei vânzătoare",
    [
-    "ies singur în stradă",
+    "ies singur în stradă și caut mașina părinților",
     "plec cu un străin",
     "mă ascund"
    ],
@@ -761,7 +761,7 @@
    "Un străin îți spune: „Vino cu mine, te duc la mama ta!” Ce faci?",
    "nu plec cu el și cer ajutor unui polițist sau unei vânzătoare",
    [
-    "plec cu el",
+    "plec cu el, pentru că pare foarte drăguț și spune că știe unde e mama",
     "îi dau mâna",
     "îi spun adresa"
    ],
@@ -772,9 +772,9 @@
    "Ce informație e bine să știi pe de rost, în caz că te pierzi?",
    "numele părinților și numărul de telefon al mamei",
    [
-    "numele tuturor colegilor",
-    "ce culoare are mașina vecinului",
-    "parola tabletei"
+    "numele tuturor colegilor și ce culoare are mașina vecinului",
+    "parola tabletei",
+    "ce culoare are mașina"
    ],
    "Așa te pot ajuta să-ți găsești familia.",
    "📞"
@@ -794,7 +794,7 @@
    "Ce faci când vezi un coleg cu mâinile murdare înainte de masă?",
    "îi spun: „Hai să ne spălăm pe mâini!”",
    [
-    "râd de el",
+    "râd de el și le spun și celorlalți colegi",
     "nu spun nimic",
     "îi iau mâncarea"
    ],
@@ -805,7 +805,7 @@
    "Cât timp ne spălăm pe mâini?",
    "cât să ne frecăm bine, cu săpun, peste tot",
    [
-    "o secundă",
+    "o secundă, doar cu apă rece, fără săpun deloc",
     "deloc",
     "doar vârful degetelor"
    ],
@@ -827,7 +827,7 @@
    "Ce facem cu sticla de plastic goală?",
    "o punem la coșul pentru plastic",
    [
-    "o aruncăm în râu",
+    "o aruncăm în râu, să plutească departe",
     "o lăsăm pe iarbă",
     "o spargem"
    ],
@@ -838,7 +838,7 @@
    "Ce facem cu hârtia folosită?",
    "o punem la coșul pentru hârtie",
    [
-    "o aruncăm pe jos",
+    "o aruncăm pe jos, în curtea școlii",
     "o dăm foc",
     "o lăsăm în parc"
    ],
@@ -860,7 +860,7 @@
    "Ce faci cu animalele din pădure?",
    "le privesc de departe și nu le hrănesc cu orice",
    [
-    "le prind",
+    "le prind și le duc acasă, ca să le am doar ale mele",
     "le alerg",
     "le arunc cu pietre"
    ],
@@ -871,7 +871,7 @@
    "Ce spui unui coleg care vrea să rupă crengile unui copăcel?",
    "Te rog, nu-l rupe, copacul e viu!",
    [
-    "Rupe și eu ajut!",
+    "Rupe și eu ajut, că sunt crengi destule în copac!",
     "Nu-mi pasă.",
     "Fă ce vrei."
    ],
@@ -882,7 +882,7 @@
    "Copilul întreabă: „Unde traversăm?” Ce răspunde mama?",
    "Pe trecerea de pietoni, uite-o acolo.",
    [
-    "Pe unde vrei.",
+    "Pe unde vrei, dacă nu vine nicio mașină mare.",
     "Printre mașini.",
     "Pe la mijloc."
    ],
@@ -904,7 +904,7 @@
    "Cu ce ne ștergem nasul?",
    "cu o batistă sau un șervețel",
    [
-    "cu mâneca",
+    "cu mâneca de la bluză sau cu mâna",
     "cu mâna",
     "cu perdeaua"
    ],
@@ -959,7 +959,7 @@
    "Ce faci dacă un câine necunoscut se apropie de tine în parc?",
    "stau liniștit și chem un adult",
    [
-    "îl trag de coadă",
+    "îl trag de coadă ca să plece mai repede",
     "fug și țip",
     "îi iau osul"
    ],
@@ -1028,7 +1028,7 @@
    "Ce întrebare pui ca să afli unde e coșul de gunoi în parc?",
    "Vă rog, unde este un coș de gunoi?",
    [
-    "Unde arunc?",
+    "Unde arunc gunoiul ăsta, că nu mai vreau să-l țin?",
     "Coșul?",
     "Dă-mi coșul!"
    ],
@@ -1105,9 +1105,9 @@
    "Ce faci când mergi cu autobuzul?",
    "stau așezat sau mă țin bine de bară",
    [
-    "sar prin autobuz",
-    "mă aplec pe geam",
-    "alerg pe culoar"
+    "sar prin autobuz și mă aplec pe geam să văd strada",
+    "alerg pe culoar",
+    "mă aplec pe geam"
    ],
    "În autobuz stăm liniștiți.",
    "🚌"
@@ -1182,7 +1182,7 @@
    "Copilul întreabă: „De ce ne spălăm pe dinți?” Ce răspunde mama?",
    "Ca să avem dinți sănătoși, fără carii.",
    [
-    "Ca să fie albaștri.",
+    "Ca să fie albaștri și să strălucească în întuneric.",
     "Pentru că da.",
     "Ca să ne doară."
    ],
@@ -1206,7 +1206,7 @@
    "Care dialog arată o traversare corectă?",
    "– E verde? – Da. – Ne uităm în stânga și în dreapta. – Acum trecem!",
    [
-    "– E roșu? – Da. – Hai, fugim!",
+    "– E roșu? – Da. – Nu contează, hai, fugim repede pe partea cealaltă!",
     "– Nu e trecere aici. – Nu contează, trecem!",
     "– Vine o mașină! – Fugim în fața ei!"
    ],
@@ -1217,7 +1217,7 @@
    "Ce răspuns e corect la „De ce traversăm doar pe trecere?”",
    "Pentru că acolo șoferii știu că trec pietoni și opresc.",
    [
-    "Pentru că e mai frumos.",
+    "Pentru că dungile albe sunt mai frumoase decât asfaltul.",
     "Pentru că are dungi.",
     "Pentru că acolo e soare."
    ],
@@ -1228,7 +1228,7 @@
    "Ce răspuns e corect la „De ce ne acoperim gura când strănutăm?”",
    "Ca să nu împrăștiem microbii la ceilalți.",
    [
-    "Ca să nu ne vadă nimeni.",
+    "Ca să nu ne vadă nimeni că am strănutat tare.",
     "Ca să fie mai tare strănutul.",
     "Pentru că e frig."
    ],
@@ -1250,7 +1250,7 @@
    "De ce strănutăm în cot și nu în palmă?",
    "ca să nu ducem microbii pe mâini, la tot ce atingem",
    [
-    "pentru că palma e mai mică",
+    "pentru că palma e mai mică și nu acoperă bine nasul",
     "pentru că cotul e mai cald",
     "nu contează"
    ],
@@ -1283,7 +1283,7 @@
    "Care e ordinea bună când te speli pe mâini?",
    "apă, săpun, frec bine, clătesc, mă șterg",
    [
-    "mă șterg, săpun, apă",
+    "mă șterg, săpun, apă, apoi mă clătesc la sfârșit",
     "săpun, mă șterg, apă",
     "clătesc, săpun, plec"
    ],
@@ -1294,7 +1294,7 @@
    "Care e ordinea bună după o plimbare în pădure?",
    "ajung acasă, mă spăl pe mâini, apoi mănânc",
    [
-    "mănânc, apoi mă spăl",
+    "mănânc, apoi mă spăl pe mâini, apoi mă culc",
     "mă culc murdar",
     "mănânc fără să mă spăl"
    ],
@@ -1316,7 +1316,7 @@
    "Ce informație e bine să-i spui polițistului dacă te-ai pierdut?",
    "numele meu și al părinților și numărul mamei",
    [
-    "doar culoarea hainelor",
+    "doar culoarea hainelor mele și numele cățelului",
     "nimic",
     "numele cățelului"
    ],
@@ -1338,7 +1338,7 @@
    "Ce întrebare pui ca să afli dacă e voie să hrănești rățuștele din parc?",
    "Avem voie să le dăm mâncare rățuștelor?",
    [
-    "Câte rațe sunt?",
+    "Câte rațe sunt pe lac și ce culoare au penele lor?",
     "Ce culoare au?",
     "Unde e banca?"
    ],
@@ -1360,7 +1360,7 @@
    "Care e cel mai potrivit dialog când un coleg aruncă hârtii în curtea școlii?",
    "– Te rog, pune hârtia la coș, curtea e a tuturor. – Ai dreptate!",
    [
-    "– Aruncă și tu!",
+    "– Aruncă și tu hârtia acolo, că oricum mătură cineva mâine dimineață! – Bine!",
     "– Nu e treaba mea.",
     "– Ha-ha!"
    ],
@@ -1371,7 +1371,7 @@
    "Ce faci cu bateriile vechi?",
    "le duc la un loc special de colectare",
    [
-    "le arunc în iarbă",
+    "le arunc în iarbă sau le îngrop în grădina din spate",
     "le pun în râu",
     "le îngrop"
    ],
@@ -1393,7 +1393,7 @@
    "Care e un dialog potrivit despre igiena dinților?",
    "– Te-ai spălat pe dinți? – Da, dimineața și acum, seara.",
    [
-    "– Te-ai spălat pe dinți? – Nu, niciodată!",
+    "– Te-ai spălat pe dinți? – Nu, niciodată, nu-mi place deloc pasta!",
     "– Te-ai spălat? – Doar de ziua mea.",
     "– Dinții? – Ce dinți?"
    ],
@@ -1437,7 +1437,7 @@
    "Ce face un pieton atent?",
    "merge pe trotuar și traversează pe trecere",
    [
-    "se joacă pe carosabil",
+    "se joacă pe carosabil și traversează pe roșu în fugă",
     "traversează pe roșu",
     "aleargă printre mașini"
    ],
@@ -1448,7 +1448,7 @@
    "Care propoziție este o regulă de igienă?",
    "Ne spălăm pe mâini înainte de masă.",
    [
-    "Traversăm pe verde.",
+    "Traversăm pe verde, după ce ne uităm bine.",
     "Nu rupem florile.",
     "Mergem cu un adult."
    ],
@@ -1459,7 +1459,7 @@
    "Care propoziție este o regulă de circulație?",
    "Traversăm doar pe trecerea de pietoni.",
    [
-    "Ne spălăm pe dinți.",
+    "Ne spălăm pe dinți dimineața și seara, cu pastă.",
     "Nu aruncăm gunoaie.",
     "Strănutăm în cot."
    ],
@@ -1481,7 +1481,7 @@
    "Ce faci dacă e ceață sau întuneric și mergi pe stradă cu mama?",
    "port haine deschise la culoare sau cu benzi care strălucesc",
    [
-    "port haine negre",
+    "port haine negre și merg singur în față, repede, pe marginea drumului",
     "merg singur în față",
     "alerg"
    ],
@@ -1503,7 +1503,7 @@
    "Ce faci dacă un coleg strănută peste masa ta?",
    "îi spun „Sănătate!” și îi amintesc politicos să folosească cotul",
    [
-    "țip la el",
+    "țip la el și îi spun că e murdar și să nu mai stea niciodată lângă mine",
     "îl împing",
     "nu mai vorbesc cu el"
    ],
@@ -1514,7 +1514,7 @@
    "De ce nu bem din aceeași sticlă cu alți copii?",
    "ca să nu ne dăm microbi unii altora",
    [
-    "pentru că e prea plină",
+    "pentru că sticla e prea plină și se varsă apa pe jos",
     "pentru că e grea",
     "nu e niciun motiv"
    ],
@@ -1591,7 +1591,7 @@
    "Pe drumul spre școală e o trecere fără semafor. Ce faci?",
    "mă opresc, mă uit în stânga și în dreapta și trec doar când nu vine nicio mașină",
    [
-    "trec în fugă",
+    "trec în fugă, fără să mă uit deloc, ca să ajung mai repede la școală, că am întârziat",
     "trec cu ochii închiși",
     "trec cu căștile în urechi"
    ],
@@ -1649,7 +1649,7 @@
    "Ce sfat îi dai unui prieten care vrea să culeagă ciuperci din pădure și să le mănânce?",
    "Nu le culege singur, unele sunt otrăvitoare!",
    [
-    "Mănâncă-le pe toate!",
+    "Mănâncă-le pe toate, sunt bune și gustoase oricare!",
     "Ia-le pe cele mai colorate!",
     "Gustă-le pe loc!"
    ],
@@ -1671,7 +1671,7 @@
    "Care dialog este potrivit cu un vânzător, când te-ai pierdut?",
    "– Bună ziua! Vă rog, m-am pierdut de mama. – Stai aici, o chemăm!",
    [
-    "– Hei, unde e mama?",
+    "– Hei, unde e mama? Dă-mi repede telefonul tău, că trebuie s-o sun acum!",
     "– Dă-mi telefonul!",
     "– Nu mă ajuți? Atunci plec!"
    ],
@@ -1682,7 +1682,7 @@
    "Ce faci dacă ai făcut mâinile pline de vopsea la ora de desen?",
    "mă spăl cu apă și săpun înainte de pauza de masă",
    [
-    "mă șterg pe bancă",
+    "mă șterg pe bancă și mănânc așa, cu mâinile pline de vopsea",
     "mănânc așa",
     "le șterg de colegi"
    ],
@@ -1715,7 +1715,7 @@
    "Ce poți răspunde la „De ce mergem pe trotuar?”",
    "Pentru că trotuarul e pentru pietoni, iar strada pentru mașini.",
    [
-    "Pentru că e mai frumos.",
+    "Pentru că trotuarul e mai frumos și mai lat decât strada noastră.",
     "Pentru că e mai lat.",
     "Pentru că acolo e soare."
    ],
@@ -1748,7 +1748,7 @@
    "Ce lipsește din dialog? „– ___ – Pentru că sunt pline de microbi după joacă.”",
    "De ce să ne spălăm pe mâini?",
    [
-    "Unde mergem?",
+    "Unde mergem azi după ce ne jucăm?",
     "Cine vine?",
     "Când mâncăm?"
    ],
@@ -1759,7 +1759,7 @@
    "Ce faci dacă te plimbi cu bunica și ea vrea să traverseze pe roșu, grăbită?",
    "îi spun politicos: „Bunico, hai să așteptăm verdele!”",
    [
-    "trec singur înainte",
+    "trec singur înainte și o las pe ea să vină când se face verde",
     "fug pe roșu cu ea",
     "tac"
    ],
@@ -1770,7 +1770,7 @@
    "Ce faci cu un medicament găsit pe jos în parc?",
    "nu îl ating și îi spun unui adult",
    [
-    "îl iau și îl gust",
+    "îl iau și îl gust, să văd dacă e dulce",
     "îl dau colegului",
     "îl duc acasă"
    ],
@@ -1781,7 +1781,7 @@
    "Ce faci cu o seringă sau un ciob găsit pe locul de joacă?",
    "nu le ating și chem un adult",
    [
-    "le iau în mână",
+    "le iau în mână și le arunc la coș",
     "mă joc cu ele",
     "le arunc în tobogan"
    ],
@@ -1792,8 +1792,8 @@
    "Care este un obicei care ajută și natura, și pe noi?",
    "să mergem pe jos sau cu bicicleta pe distanțe scurte",
    [
+    "să lăsăm apa să curgă și lumina aprinsă toată ziua în casă",
     "să aruncăm hârtii pe drum",
-    "să lăsăm apa să curgă",
     "să rupem flori"
    ],
    "Mersul pe jos e sănătos și nu poluează.",

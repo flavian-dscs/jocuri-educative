@@ -63,7 +63,7 @@
    "Ce i s-a întâmplat lui Pufi?",
    "s-a împiedicat și s-a lovit la lăbuță",
    [
-    "a câștigat",
+    "a câștigat întrecerea din pădure, primul dintre toți",
     "a adormit",
     "s-a rătăcit"
    ],
@@ -85,7 +85,7 @@
    "Cum spui părerea despre un film?",
    "Mi-a plăcut, pentru că...",
    [
-    "E prost.",
+    "E prost și gata, nu mai vorbesc despre el.",
     "Nu știu.",
     "Gata."
    ],
@@ -173,7 +173,7 @@
    "Ce desene alegem?",
    "potrivite vârstei noastre",
    [
-    "pentru cei mari",
+    "pentru cei mari, cu monștri și bătăi",
     "înfricoșătoare",
     "oricare"
    ],
@@ -206,8 +206,8 @@
    "Când ne uităm la desene?",
    "după ce ne facem temele",
    [
+    "noaptea târziu, după ce adorm părinții",
     "în timpul orei",
-    "noaptea târziu",
     "la masă, mereu"
    ],
    "Întâi temele, apoi desenele.",
@@ -330,7 +330,7 @@
    "Ce fac la final Țepușel și Pufi?",
    "zâmbesc, deși au ajuns ultimii",
    [
-    "ajung primii",
+    "ajung primii și primesc o medalie mare",
     "se ceartă",
     "nu mai ajung"
    ],
@@ -352,7 +352,7 @@
    "Ce poți spune despre un desen care ți-a plăcut?",
    "Mi-a plăcut, pentru că e amuzant.",
    [
-    "E urât.",
+    "E urât, nu-mi place deloc, nu mai vorbesc.",
     "Nu știu.",
     "Lasă-mă."
    ],
@@ -363,7 +363,7 @@
    "Ce poți întreba un coleg despre filmul văzut?",
    "Care e personajul tău preferat?",
    [
-    "Unde e penarul?",
+    "Unde e penarul meu cel albastru, l-ai văzut?",
     "Cât e ceasul?",
     "Ce ai la sport?"
    ],
@@ -385,7 +385,7 @@
    "Ce personaje îi plac lui Bipo?",
    "cele care ajută și spun adevărul",
    [
-    "cele care mint",
+    "cele care mint și îi păcălesc pe alții",
     "cele care fură",
     "cele care se ceartă"
    ],
@@ -407,7 +407,7 @@
    "De ce ieșim la joacă după desene?",
    "ca să ne mișcăm și să ne odihnim ochii",
    [
-    "ca să obosim",
+    "ca să obosim foarte tare și să nu mai putem",
     "ca să uităm desenul",
     "ca să nu dormim"
    ],
@@ -493,7 +493,7 @@
    "Ce spune un copil care a văzut un film frumos?",
    "Mi-a plăcut filmul, pentru că animalele s-au ajutat.",
    [
-    "Filmul.",
+    "Filmul, nu știu, nu-mi mai amintesc nimic din el, sincer.",
     "Da.",
     "Hm."
    ],
@@ -548,7 +548,7 @@
    "Ce putem vorbi după un desen animat?",
    "ce ne-a plăcut și ce am învățat",
    [
-    "cât costă televizorul",
+    "cât costă televizorul cel nou din sufragerie",
     "ce culoare are telecomanda",
     "nimic"
    ],
@@ -605,7 +605,7 @@
    "Care e cea mai bună părere despre un desen?",
    "Mi-a plăcut, pentru că ariciul și-a ajutat prietenul.",
    [
-    "Mi-a plăcut.",
+    "Mi-a plăcut, nu știu de ce, așa, pur și simplu, gata.",
     "E bun.",
     "Da."
    ],
@@ -638,7 +638,7 @@
    "Ce dovedește că Țepușel e un prieten bun?",
    "s-a oprit din cursă ca să-l ajute pe Pufi",
    [
-    "a câștigat întrecerea",
+    "a câștigat întrecerea și a primit o medalie de aur",
     "are țepi",
     "aleargă repede"
    ],
@@ -649,7 +649,7 @@
    "De ce au ajuns ultimii Țepușel și Pufi?",
    "pentru că Țepușel s-a oprit să-l ajute pe Pufi",
    [
-    "pentru că s-au rătăcit",
+    "pentru că s-au rătăcit prin pădure și nu mai știau drumul",
     "pentru că au dormit",
     "pentru că nu au vrut să alerge"
    ],
@@ -660,9 +660,9 @@
    "De ce zâmbesc la final, deși au ajuns ultimii?",
    "pentru că au rămas împreună, ca prieteni",
    [
-    "pentru că au câștigat",
-    "pentru că au primit premiu",
-    "pentru că a plouat"
+    "pentru că au câștigat cursa și au primit un premiu mare",
+    "pentru că a plouat",
+    "pentru că au primit premiu"
    ],
    "Prietenia îi bucură.",
    "😊"
@@ -671,7 +671,7 @@
    "Care propoziție spune ce e imaginar în desen?",
    "Ariciul și iepurele vorbesc între ei.",
    [
-    "Ariciul are țepi.",
+    "Ariciul are țepi, iar iepurele are urechi lungi.",
     "Iepurele sare.",
     "În pădure sunt copaci."
    ],
@@ -748,7 +748,7 @@
    "Colegul spune: „Personajul meu preferat e ursul.” Ce răspuns continuă dialogul?",
    "Și ce face ursul în desen?",
    [
-    "Ursul e urât.",
+    "Ursul e urât și nu-mi place deloc, gata.",
     "Gata.",
     "Nu-mi pasă."
    ],
@@ -792,7 +792,7 @@
    "Ce greșeală face Dan? Se uită la desene până noaptea târziu.",
    "stă prea mult la ecran și nu se odihnește",
    [
-    "nu face nicio greșeală",
+    "nu face nicio greșeală, așa e bine pentru copii",
     "se uită prea puțin",
     "se uită cu un adult"
    ],
@@ -869,8 +869,8 @@
    "Care e diferența dintre un desen animat și realitate?",
    "în desen se pot întâmpla lucruri inventate",
    [
+    "în desen totul e adevărat, la fel ca în realitate",
     "nu e nicio diferență",
-    "în desen totul e adevărat",
     "în realitate animalele vorbesc"
    ],
    "Desenele pot fi imaginare.",
@@ -880,7 +880,7 @@
    "Care replică e potrivită când vorbești despre un film cu un coleg?",
    "Mie mi-a plăcut partea cu zborul. Ție?",
    [
-    "Tu nu înțelegi filme.",
+    "Tu nu înțelegi filme, eu știu mai bine ce e bun!",
     "Eu știu mai bine.",
     "Gata, nu mai vorbim."
    ],
@@ -913,7 +913,7 @@
    "Ce faci dacă vrei să vezi un film nou?",
    "îl întreb pe un adult dacă e potrivit pentru mine",
    [
-    "îl pornesc singur fără să întreb",
+    "îl pornesc singur, fără să întreb pe nimeni din casă",
     "mă uit pe ascuns",
     "aleg unul pentru adulți"
    ],
@@ -968,7 +968,7 @@
    "Ce înseamnă să „povestești” un desen văzut?",
    "să spui pe scurt ce s-a întâmplat, în ordine",
    [
-    "să spui doar titlul",
+    "să spui doar titlul și numele personajelor, atât",
     "să desenezi pe ecran",
     "să cânți"
    ],
@@ -990,7 +990,7 @@
    "Ce s-a întâmplat la mijloc în desenul cu Țepușel?",
    "Pufi s-a împiedicat și Țepușel l-a ajutat",
    [
-    "au ajuns la sosire",
+    "au ajuns la sosire și au primit o medalie mare",
     "au pornit la întrecere",
     "s-au culcat"
    ],
@@ -1048,7 +1048,7 @@
    "Ce poți spune despre un personaj ca să-l descrii?",
    "Este mic, are țepi și e săritor.",
    [
-    "Este pe ecran.",
+    "Este pe ecran, la televizor, în desenul animat.",
     "Este la televizor.",
     "Este în desen."
    ],
@@ -1215,8 +1215,8 @@
    "Care propoziție amestecă realul cu imaginarul?",
    "Iepurele a ronțăit un morcov și apoi a spus: „Mulțumesc!”",
    [
+    "Iepurele a ronțăit un morcov și apoi a sărit peste un buștean.",
     "Iepurele a ronțăit un morcov.",
-    "Iepurele a sărit peste un buștean.",
     "Iepurele s-a ascuns în tufiș."
    ],
    "Iepurii mănâncă morcovi, dar nu vorbesc.",
@@ -1226,7 +1226,7 @@
    "Care este învățătura desenului cu Țepușel?",
    "Prietenia e mai importantă decât câștigul.",
    [
-    "Trebuie să câștigi cu orice preț.",
+    "Trebuie să câștigi cu orice preț, chiar și singur.",
     "Să nu alergi niciodată.",
     "Iepurii sunt lenți."
    ],
@@ -1259,7 +1259,7 @@
    "Care e cea mai completă părere?",
    "Mi-a plăcut desenul, pentru că Țepușel l-a ajutat pe Pufi și au rămas prieteni.",
    [
-    "Mi-a plăcut.",
+    "Mi-a plăcut desenul, dar nu știu de ce, așa mi s-a părut mie, gata, atât, nimic.",
     "E frumos.",
     "Desen bun."
    ],
@@ -1270,9 +1270,9 @@
    "Care e o întrebare de tip „De ce?” despre desen?",
    "De ce s-a oprit Țepușel din cursă?",
    [
+    "Ce animal este Țepușel și ce culoare are?",
     "Cine e Pufi?",
-    "Unde a fost cursa?",
-    "Ce animal e Țepușel?"
+    "Unde a fost cursa?"
    ],
    "„De ce?” întreabă de motiv.",
    "❓"
@@ -1292,9 +1292,9 @@
    "Colegul spune: „Țepușel e prost, că a pierdut.” Ce răspuns politicos îi dai?",
    "Eu cred altfel: a pierdut cursa, dar a fost un prieten bun.",
    [
+    "Ai dreptate, e prost, trebuia să alerge mai repede și să-l lase pe Pufi.",
     "Tu ești prost!",
-    "Nu mai vorbesc cu tine.",
-    "Ai dreptate, e prost."
+    "Nu mai vorbesc cu tine."
    ],
    "Ne spunem părerea politicos și cu motiv.",
    "💬"
@@ -1303,7 +1303,7 @@
    "Care propoziție descrie un personaj prin fapte?",
    "Pufi a împărțit morcovul cu toți prietenii.",
    [
-    "Pufi e alb.",
+    "Pufi e alb, mic și are urechile foarte lungi.",
     "Pufi e mic.",
     "Pufi are urechi."
    ],
@@ -1369,7 +1369,7 @@
    "De ce e bine ca un adult să fie lângă noi când privim un film?",
    "ne ajută să alegem și să înțelegem ce vedem",
    [
-    "ca să ne ia telecomanda",
+    "ca să ne ia telecomanda și să schimbe pe ce vrea el",
     "ca să ne certe",
     "nu e nevoie"
    ],
@@ -1380,7 +1380,7 @@
    "Ana se uită 4 ore la desene, fără pauză. Ce sfat îi dai?",
    "să facă pauză și să iasă la joacă",
    [
-    "să se mai uite 2 ore",
+    "să se mai uite încă 2 ore, apoi să mănânce în fața ecranului",
     "să închidă ochii și să continue",
     "să mănânce în fața ecranului"
    ],
@@ -1391,9 +1391,9 @@
    "Care program e cel mai sănătos pentru o zi?",
    "școală, teme, puțin desene, joacă afară, somn",
    [
+    "teme, apoi desene până la miezul nopții, fără pauză",
     "doar desene toată ziua",
-    "desene noaptea, somn ziua",
-    "teme, apoi desene până la miezul nopții"
+    "desene noaptea, somn ziua"
    ],
    "Echilibru: puțin ecran, multă mișcare.",
    "📅"
@@ -1402,7 +1402,7 @@
    "Colegul spune: „Desenul e real, ariciul chiar vorbește!” Ce îi explici?",
    "Ariciul vorbește doar în desene, e inventat.",
    [
-    "Ai dreptate, toți aricii vorbesc.",
+    "Ai dreptate, toți aricii vorbesc, dar doar noaptea.",
     "Nu știu.",
     "Taci!"
    ],
@@ -1435,7 +1435,7 @@
    "Ce s-a întâmplat înainte ca Pufi să se lovească?",
    "alergau la întrecere prin pădure",
    [
-    "ajunseseră la sosire",
+    "ajunseseră deja la sosire și se odihneau",
     "zâmbeau la final",
     "Țepușel îl ajutase"
    ],
@@ -1446,7 +1446,7 @@
    "Care întrebare continuă cel mai bine dialogul: „– Am văzut un film despre dinozauri!”?",
    "Ce ți-a plăcut cel mai mult la dinozauri?",
    [
-    "Și ce?",
+    "Și ce dacă ai văzut un film cu dinozauri?",
     "Eu am un pește.",
     "Gata."
    ],
@@ -1457,8 +1457,8 @@
    "Care întrebare NU se potrivește în dialogul despre desenul cu Țepușel?",
    "Ce ai mâncat la micul dejun?",
    [
+    "Ce a pățit Pufi când a alergat prin pădure?",
     "Cine a câștigat?",
-    "Ce a pățit Pufi?",
     "Unde au alergat?"
    ],
    "Micul dejun nu ține de desen.",
@@ -1490,7 +1490,7 @@
    "Bipo spune: „Îmi plac personajele care spun adevărul.” Care personaj i-ar plăcea?",
    "o vulpiță care recunoaște că a greșit",
    [
-    "un lup care minte",
+    "un lup care minte ca să păcălească iezii din casă",
     "un motan care fură",
     "un șoarece care păcălește"
    ],
@@ -1501,9 +1501,9 @@
    "Ce poți spune ca să descrii un personaj în trei trăsături?",
    "E mic, vesel și săritor.",
    [
+    "E un personaj de desen, la televizor.",
     "E.",
-    "E un personaj.",
-    "E la televizor."
+    "E un personaj."
    ],
    "Trei trăsături descriu bine personajul.",
    "3️⃣"
@@ -1512,7 +1512,7 @@
    "Ce e mai potrivit să spui unui coleg care se uită la un film nepotrivit vârstei?",
    "Hai să întrebăm un adult dacă e potrivit.",
    [
-    "Super, și eu vreau!",
+    "Super, și eu vreau să mă uit cu tine, pe ascuns!",
     "Nu spune nimănui!",
     "Uită-te mai departe."
    ],
@@ -1523,7 +1523,7 @@
    "Ce înseamnă că un film „e potrivit vârstei”?",
    "e făcut pentru copii de vârsta ta",
    [
-    "e foarte lung",
+    "e foarte lung și durează mai multe ore",
     "e pentru adulți",
     "e foarte vechi"
    ],
@@ -1545,7 +1545,7 @@
    "Care film pare real?",
    "Un copil învață să meargă pe bicicletă cu tatăl lui.",
    [
-    "Un dragon care duce copiii la școală.",
+    "Un dragon verde care duce copiii la școală în fiecare zi.",
     "O pisică ce conduce un autobuz.",
     "Un copac care vorbește."
    ],
@@ -1556,7 +1556,7 @@
    "Cum poți răspunde când nu ai văzut desenul despre care vorbește colegul?",
    "Nu l-am văzut. Despre ce e?",
    [
-    "Ce desen urât!",
+    "Ce desen urât, sigur nu e bun dacă nu l-am văzut!",
     "Nu mă interesează.",
     "Lasă-mă!"
    ],
@@ -1567,7 +1567,7 @@
    "Care replică arată că ai ascultat povestea colegului despre film?",
    "Deci băiatul și-a găsit cățelul până la urmă?",
    [
-    "Eu am văzut alt film.",
+    "Eu am văzut alt film, mai frumos, cu mașini și avioane.",
     "Ce mâncăm?",
     "Pa!"
    ],
@@ -1600,7 +1600,7 @@
    "În desenul cu Țepușel, ce e real și ce e imaginar?",
    "aricii aleargă în realitate, dar nu vorbesc",
    [
-    "aricii vorbesc în realitate",
+    "aricii vorbesc în realitate, dar numai cu alți arici",
     "totul e real",
     "aricii nu aleargă niciodată"
    ],
@@ -1680,9 +1680,9 @@
    "Care întrebare te ajută să afli ce a simțit personajul?",
    "Cum s-a simțit Pufi când a căzut?",
    [
+    "Câți copaci erau în pădurea unde au alergat?",
     "Unde a fost cursa?",
-    "Cine a alergat?",
-    "Câți copaci erau?"
+    "Cine a alergat?"
    ],
    "„Cum s-a simțit?” întreabă de emoții.",
    "😢"
@@ -1713,7 +1713,7 @@
    "Care este cea mai potrivită întrebare pentru o discuție în clasă după un film?",
    "Ce ați face voi în locul personajului?",
    [
-    "Cine are televizorul cel mai mare?",
+    "Cine are acasă televizorul cel mai mare din clasă?",
     "Cine s-a uitat cel mai mult?",
     "Cine a dormit?"
    ],
@@ -1735,7 +1735,7 @@
    "Care e un final fericit?",
    "Prietenii se împacă și se joacă împreună.",
    [
-    "Prietenii se ceartă și pleacă.",
+    "Prietenii se ceartă și pleacă fiecare la casa lui.",
     "Iepurele se rătăcește.",
     "Ariciul rămâne singur."
    ],
@@ -1768,8 +1768,8 @@
    "Ce întrebare pui ca să afli unde se petrece un film văzut de coleg?",
    "Unde se întâmplă povestea din film?",
    [
+    "De ce ți-a plăcut filmul atât de mult, spune-mi?",
     "Cine joacă în film?",
-    "De ce ți-a plăcut?",
     "Cum se termină?"
    ],
    "„Unde?” întreabă de loc.",
@@ -1790,7 +1790,7 @@
    "Ce răspuns e mai bun la „Cum ți s-a părut filmul?”",
    "A fost amuzant, dar la final m-am întristat puțin.",
    [
-    "Film.",
+    "Film, nu știu, nu prea l-am urmărit, că mă jucam cu mingea.",
     "Da.",
     "Știu."
    ],
@@ -1801,7 +1801,7 @@
    "Ce poți spune ca să recomanzi un desen unui coleg?",
    "Uită-te la el, e despre prietenie și e amuzant!",
    [
-    "Uită-te și gata!",
+    "Uită-te și gata, că nu-ți explic eu de ce e bun!",
     "E un desen.",
     "Nu știu ce e."
    ],

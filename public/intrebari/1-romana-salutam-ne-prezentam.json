@@ -382,12 +382,12 @@
    "👧"
   ],
   [
-   "Completează: „Sunt în clasa ___.”",
-   "I",
+   "Completează: „Sunt ___ clasa I.”",
+   "în",
    [
-    "bucătărie",
-    "parc",
-    "masă"
+    "pe",
+    "sub",
+    "cu"
    ],
    "Spunem clasa: „Sunt în clasa I.”.",
    "🏫"
@@ -605,9 +605,9 @@
    "Ce poți spune când te prezinți colegilor noi?",
    "Am 7 ani și îmi place să desenez.",
    [
-    "Dă-mi creionul tău!",
-    "Ei sunt colegii mei.",
-    "La revedere, copii!"
+    "Dă-mi creionul tău, te rog frumos!",
+    "Ei sunt colegii mei de bancă.",
+    "La revedere, copii, ne vedem mâine!"
    ],
    "Spunem lucruri despre noi: vârsta, ce ne place.",
    "🙋"
@@ -671,9 +671,9 @@
    "Cum îi prezinți mamei un coleg?",
    "Mamă, el este Mihai, colegul meu.",
    [
-    "Mihai, pleacă!",
-    "Nu-l cunosc.",
-    "Mamă, ea este Mihai."
+    "Mihai, pleacă acasă, mama e aici!",
+    "Nu-l cunosc pe băiatul acesta, mamă.",
+    "Mamă, ea este Mihai, colega mea."
    ],
    "Spunem cui prezentăm și pe cine: „Mamă, el este Mihai.”.",
    "👩"
@@ -682,9 +682,9 @@
    "Cum o prezinți pe Ioana bunicului?",
    "Bunicule, ea este Ioana, colega mea.",
    [
-    "Bunicule, el este Ioana.",
-    "Ioana, du-te acasă!",
-    "Eu sunt Ioana."
+    "Bunicule, el este Ioana, colegul meu.",
+    "Ioana, du-te acasă, vine bunicul!",
+    "Eu sunt Ioana, colega bunicului."
    ],
    "Pentru o fată spunem „Ea este...”.",
    "👴"
@@ -704,9 +704,9 @@
    "Prezinți un coleg. Ce spui despre el?",
    "El este Andrei, colegul meu de bancă.",
    [
-    "Eu sunt Andrei.",
-    "Ea este Andrei.",
-    "Andrei e rău."
+    "Eu sunt Andrei, colegul tău de bancă.",
+    "Ea este Andrei, colega mea de bancă.",
+    "Andrei e băiatul care strică tot."
    ],
    "Spunem numele și cine este pentru noi.",
    "👦"
@@ -745,12 +745,12 @@
    "🩺"
   ],
   [
-   "Ești în clasă și intră doamna directoare. Cine salută primul?",
-   "doamna directoare, pentru că ea intră",
+   "Intri în vizită la colegul tău, unde sunt și părinții lui. Cine salută primul?",
+   "eu, pentru că intru",
    [
-    "eu, pentru că sunt mic",
-    "nimeni",
-    "colegul de bancă"
+    "părinții colegului",
+    "colegul meu",
+    "nimeni"
    ],
    "Cine intră într-o încăpere îi salută primul pe cei dinăuntru.",
    "🏫"
@@ -858,9 +858,9 @@
    "Care propoziție spune ceva despre familie?",
    "Am o soră mai mică.",
    [
-    "Am 7 ani.",
-    "Sunt în clasa I.",
-    "Îmi place să înot."
+    "Am 7 ani și sunt mare.",
+    "Sunt în clasa I, la școală.",
+    "Îmi place să înot vara."
    ],
    "Sora face parte din familie.",
    "👨‍👩‍👧"
@@ -880,9 +880,9 @@
    "Ce poți spune despre activitatea ta preferată?",
    "Cel mai mult îmi place să înot.",
    [
-    "Mă numesc Luca.",
-    "Am 7 ani.",
-    "Sunt în clasa I."
+    "Mă numesc Luca Popescu.",
+    "Am 7 ani împliniți.",
+    "Sunt în clasa I, la școală."
    ],
    "Activitatea preferată e ce ne place să facem.",
    "🏊"
@@ -924,9 +924,9 @@
    "Un copil te întreabă: „Ce îți place să faci?” Ce răspunzi?",
    "Îmi place să construiesc cu cuburi.",
    [
-    "Am 7 ani.",
-    "Sunt în clasa I.",
-    "Mă numesc Dan."
+    "Am 7 ani și sunt în clasa I.",
+    "Sunt în clasa I, la școala nouă.",
+    "Mă numesc Dan și stau la bloc."
    ],
    "Spunem activitatea preferată.",
    "🧱"
@@ -979,9 +979,9 @@
    "Cine spune „Mă bucur de cunoștință!”?",
    "doi oameni care s-au cunoscut acum",
    [
-    "doi prieteni vechi la plecare",
-    "un copil la culcare",
-    "o mamă la masă"
+    "doi prieteni vechi, la plecarea de acasă",
+    "un copil seara, când merge la culcare",
+    "o mamă la masă, înainte să mănânce"
    ],
    "Spunem asta când cunoaștem pe cineva nou.",
    "🤝"
@@ -1001,8 +1001,8 @@
    "Când pleci de la școală, ce îi spui doamnei învățătoare?",
    "La revedere, doamna învățătoare!",
    [
-    "Bună dimineața!",
-    "Pa, fată!",
+    "Bună dimineața, doamna învățătoare!",
+    "Pa, fată, ne vedem!",
     "Noapte bună, tu!"
    ],
    "La plecare, „La revedere!” e politicos.",
@@ -1169,9 +1169,9 @@
    "Ce faci când te prezinți?",
    "vorbesc clar și mă uit la ceilalți",
    [
-    "vorbesc în șoaptă cu spatele",
-    "strig foarte tare",
-    "mă uit pe geam"
+    "vorbesc în șoaptă, cu spatele la colegi",
+    "strig foarte tare, ca să mă audă toți",
+    "mă uit pe geam și vorbesc repede"
    ],
    "Ne prezentăm clar, privind spre cei care ascultă.",
    "🗣️"
@@ -1212,12 +1212,12 @@
  ],
  "greu": [
   [
-   "Ești pe hol și vine doamna învățătoare spre tine, apoi intră în clasa în care ești tu. Cine salută primul?",
+   "Pe holul școlii o întâlnești pe doamna învățătoare. Cine salută primul?",
    "eu, copilul, care sunt mai mic",
    [
-    "doamna, pentru că e mai mare",
-    "nimeni nu salută",
-    "colegii din altă clasă"
+    "doamna, pentru că ea e mai mare",
+    "nimeni nu salută pe holul școlii",
+    "colegii din altă clasă, primii"
    ],
    "Copilul îl salută primul pe cel mai mare.",
    "👩‍🏫"
@@ -1248,9 +1248,9 @@
    "Care este greșeala: „Bună seara, doamna învățătoare!” spus la ora 8 dimineața?",
    "salutul nu se potrivește cu momentul zilei",
    [
-    "nu trebuia spus „doamna”",
-    "nu trebuia salutată",
-    "nu există greșeală"
+    "nu trebuia spus cuvântul „doamna”",
+    "nu trebuia salutată doamna învățătoare",
+    "nu există nicio greșeală în salut"
    ],
    "Dimineața spunem „Bună dimineața!”.",
    "🕗"
@@ -1259,9 +1259,9 @@
    "Care este greșeala: „Salut, frate!” spus directorului școlii?",
    "salutul e prea familiar pentru un om mare",
    [
-    "e prea politicos",
-    "directorul nu se salută",
-    "nu e nicio greșeală"
+    "e un salut mult prea politicos",
+    "directorul școlii nu se salută niciodată",
+    "nu e nicio greșeală, e un salut bun"
    ],
    "Celor mari le spunem „Bună ziua, domnule!”.",
    "👨‍💼"
@@ -1314,9 +1314,9 @@
    "Care prezentare spune numele, vârsta și clasa?",
    "Sunt Ilie, am 7 ani, sunt în clasa I.",
    [
-    "Sunt Ilie și îmi place mingea.",
-    "Am 7 ani și un cățel.",
-    "Sunt în clasa I și am o soră."
+    "Sunt Ilie și îmi place mult mingea.",
+    "Am 7 ani și am un cățel negru.",
+    "Sunt în clasa I și am o soră mică."
    ],
    "Doar prima are toate cele trei informații.",
    "👦"
@@ -1347,9 +1347,9 @@
    "Cine vorbește corect când îl prezintă pe Luca doamnei învățătoare?",
    "Doamna învățătoare, el este Luca, vărul meu.",
    [
-    "Luca, ea e o doamnă.",
-    "Doamna învățătoare, ea este Luca.",
-    "Luca, pleacă!"
+    "Luca, ea este o doamnă de la școala mea.",
+    "Doamna învățătoare, ea este Luca, vara mea.",
+    "Luca, pleacă de aici, vine doamna!"
    ],
    "Spunem cui prezentăm și pe cine, cu „El este”.",
    "👩‍🏫"
@@ -1358,9 +1358,9 @@
    "Ce înseamnă „Mă bucur de cunoștință!”?",
    "Mă bucur că te-am cunoscut.",
    [
-    "Mă bucur că pleci.",
-    "Mă bucur de o jucărie.",
-    "Nu vreau să te cunosc."
+    "Mă bucur că pleci acum.",
+    "Mă bucur de o jucărie nouă.",
+    "Nu vreau să te cunosc deloc."
    ],
    "Spunem asta când cunoaștem un om nou.",
    "🤝"
@@ -1369,9 +1369,9 @@
    "Ce spui după ce mama ta îți spune: „El este domnul Popescu, colegul meu.”?",
    "Bună ziua! Mă bucur de cunoștință!",
    [
-    "Salut, frate!",
-    "Pa!",
-    "Noapte bună!"
+    "Salut, frate! Ce mai faci, ai venit și tu?",
+    "Pa! Eu plec la joacă!",
+    "Noapte bună! Somn ușor!"
    ],
    "Unui om mare îi spunem „Bună ziua” și „Mă bucur de cunoștință”.",
    "👨"
@@ -1391,9 +1391,9 @@
    "Care propoziție arată că salutul se potrivește cu persoana?",
    "Bună ziua, domnule vecin!",
    [
-    "Salut, domnule director!",
-    "Pa, doamnă!",
-    "Hei, bunico!"
+    "Salut, domnule director, ce faci?",
+    "Pa, doamnă, ne vedem mâine!",
+    "Hei, bunico, unde mergi?"
    ],
    "Celor mari: „Bună ziua, domnule!”.",
    "👨"
@@ -1413,9 +1413,9 @@
    "Seara, pleci de la vecini. Ce spui?",
    "La revedere și noapte bună!",
    [
-    "Bună dimineața!",
-    "Bună ziua!",
-    "Mă bucur de cunoștință!"
+    "Bună dimineața tuturor!",
+    "Bună ziua, am venit!",
+    "Mă bucur de cunoștință, vecini!"
    ],
    "La plecare seara spunem „La revedere!” și „Noapte bună!”.",
    "🌙"
@@ -1435,9 +1435,9 @@
    "Maria spune: „Mă numesc Maria. Am 7 ani.” Ce întrebare îi poți pune ca să afli mai mult?",
    "Ce îți place să faci?",
    [
-    "Cum te numești?",
-    "Câți ani ai?",
-    "Tu ești Maria?"
+    "Cum te numești, fetițo?",
+    "Câți ani ai împlinit?",
+    "Tu chiar ești Maria?"
    ],
    "Ea a spus deja numele și vârsta.",
    "👧"
@@ -1446,9 +1446,9 @@
    "Doi colegi vorbesc. Unul spune: „Eu sunt Ana.” Ce răspunde celălalt politicos?",
    "Eu sunt Bianca. Mă bucur!",
    [
-    "Și ce dacă?",
-    "Nu mă interesează.",
-    "Pleacă!"
+    "Și ce dacă te cheamă Ana?",
+    "Nu mă interesează cum te cheamă.",
+    "Pleacă, nu mă joc cu tine!"
    ],
    "Răspundem prezentându-ne și noi.",
    "👧"
@@ -1458,8 +1458,8 @@
    "În clasa mea sunt 24 de colegi.",
    [
     "Am un cățel pe nume Rex.",
-    "Locuiesc cu bunicii.",
-    "Îmi place să pictez."
+    "Locuiesc cu bunicii la țară.",
+    "Îmi place să pictez cu acuarele."
    ],
    "Ea vorbește despre colegii din clasă.",
    "🧑‍🤝‍🧑"
@@ -1468,9 +1468,9 @@
    "Care propoziție are o informație despre familie?",
    "Locuiesc cu mama, tata și fratele meu.",
    [
-    "Colegul meu se numește Dan.",
-    "Sunt în clasa I.",
-    "Îmi place să cânt."
+    "Colegul meu de bancă se numește Dan.",
+    "Sunt în clasa I la școala din sat.",
+    "Îmi place să cânt la chitară."
    ],
    "Mama, tata, fratele sunt familia.",
    "👨‍👩‍👦"
@@ -1479,8 +1479,8 @@
    "Care propoziție are o informație despre activitatea preferată?",
    "Sâmbăta merg cu plăcere la înot.",
    [
-    "Sunt în clasa I.",
-    "Am 7 ani.",
+    "Sunt în clasa I la școala nouă.",
+    "Am 7 ani și locuiesc la bloc.",
     "Bunica mea se numește Ana."
    ],
    "Înotul este activitatea care îi place.",
@@ -1501,9 +1501,9 @@
    "Dacă un adult nu te salută primul când intră, ce faci?",
    "îl salut și eu politicos",
    [
-    "nu-l salut deloc",
-    "mă supăr",
-    "râd de el"
+    "nu-l salut deloc, nici eu",
+    "mă supăr și plec imediat",
+    "râd de el cu colegii"
    ],
    "Noi rămânem politicoși și salutăm.",
    "🙂"
@@ -1512,9 +1512,9 @@
    "Care întâmplare arată un salut greșit?",
    "Ion intră în clasă și tace, așteptând să fie salutat.",
    [
-    "Ana o salută pe bunica.",
-    "Dan răspunde la salut.",
-    "Eva spune „La revedere!” când pleacă."
+    "Ana o salută pe bunica ei, dimineața.",
+    "Dan răspunde la salutul vecinului din bloc.",
+    "Eva spune „La revedere!” când pleacă acasă."
    ],
    "Cine intră salută primul, așa că Ion a greșit.",
    "🚪"
@@ -1545,9 +1545,9 @@
    "Ce înseamnă un salut „potrivit”?",
    "salutul ales după persoană și momentul zilei",
    [
-    "salutul cel mai lung",
-    "salutul strigat tare",
-    "același salut pentru toți"
+    "salutul cel mai lung pe care îl știm",
+    "salutul strigat tare, ca să audă toți",
+    "același salut pentru toți oamenii"
    ],
    "Alegem salutul după cine e omul și ce oră e.",
    "🕐"
@@ -1556,9 +1556,9 @@
    "Luca o salută pe doamna învățătoare cu „Pa!” la plecare. Ce era mai potrivit?",
    "La revedere, doamna învățătoare!",
    [
-    "Noapte bună, fată!",
-    "Salut, frate!",
-    "Bună dimineața!"
+    "Noapte bună, fată, la revedere!",
+    "Salut, frate, pa-pa!",
+    "Bună dimineața, ne vedem!"
    ],
    "Celor mari le spunem „La revedere!”.",
    "👩‍🏫"
@@ -1567,9 +1567,9 @@
    "Vecinul cel mic, de 4 ani, intră în curtea voastră. Cine ar trebui să salute primul?",
    "vecinul cel mic, pentru că el intră",
    [
-    "tu, pentru că ești mai mare",
-    "nimeni",
-    "bunica ta"
+    "tu, pentru că ești mai mare decât el",
+    "nimeni nu trebuie să salute",
+    "bunica ta, care e în curte"
    ],
    "Cine intră salută primul.",
    "🏡"
@@ -1578,9 +1578,9 @@
    "Ce spune corect un copil care se prezintă la un concurs?",
    "Mă numesc Ioan, am 8 ani și sunt în clasa I.",
    [
-    "El este Ioan.",
-    "Ea este Ioan.",
-    "Ioan, vino aici!"
+    "El este Ioan, are 8 ani și e în clasa I.",
+    "Ea este Ioan, în clasa I.",
+    "Ioan, vino aici la concurs!"
    ],
    "Despre noi spunem „Mă numesc...”.",
    "🏆"
@@ -1600,9 +1600,9 @@
    "Care salut e corect seara, când pleci de la ziua unui prieten?",
    "La revedere! Mulțumesc pentru invitație!",
    [
-    "Bună dimineața!",
-    "Bună ziua, prietene!",
-    "Mă bucur de cunoștință!"
+    "Bună dimineața! Ce mai faci?",
+    "Bună ziua, prietene! Am sosit!",
+    "Mă bucur de cunoștință, prietene!"
    ],
    "La plecare spunem „La revedere!” și mulțumim.",
    "🎉"
@@ -1611,9 +1611,9 @@
    "Ana se prezintă: „Am 7 ani. Mă numesc Ana.” Ce ar fi mai bine?",
    "să spună întâi numele",
    [
-    "să nu spună vârsta",
-    "să nu spună numele",
-    "nimic, e perfect"
+    "să nu mai spună deloc vârsta",
+    "să nu își mai spună numele",
+    "nimic, prezentarea e perfectă"
    ],
    "De obicei începem prezentarea cu numele.",
    "👧"
@@ -1622,9 +1622,9 @@
    "Când îl prezinți pe un prieten, ce spui pe lângă nume?",
    "cine este el pentru tine",
    [
-    "ce i-a lipsit la test",
-    "ce a greșit ieri",
-    "cât de mic este"
+    "ce greșeli a făcut la test",
+    "ce prostie a făcut ieri",
+    "cât de mic și slab este el"
    ],
    "Spunem: „El este Dan, prietenul meu.”.",
    "👦"
@@ -1633,9 +1633,9 @@
    "Care dintre copii s-a prezentat cel mai bine?",
    "Eva: „Sunt Eva, am 7 ani, sunt în clasa I și îmi place să citesc.”",
    [
-    "Toma: „Toma.”",
-    "Sara: „Eu.”",
-    "Dan: „Am 7.”"
+    "Toma: „Toma. Atât.”",
+    "Sara: „Eu sunt. Gata.”",
+    "Dan: „Am 7. Pa.”"
    ],
    "Eva spune toate informațiile clar.",
    "🌟"
@@ -1677,9 +1677,9 @@
    "Ce faci dacă uiți numele unui coleg nou?",
    "îl întreb politicos: „Cum te numești?”",
    [
-    "îl strig „Hei, tu!”",
-    "nu mai vorbesc cu el",
-    "îi dau alt nume"
+    "îl strig „Hei, tu de acolo!”",
+    "nu mai vorbesc deloc cu el",
+    "îi dau alt nume, inventat de mine"
    ],
    "Întrebăm politicos numele.",
    "❓"
@@ -1746,9 +1746,9 @@
    "Toma vrea să afle ce îi place colegului nou. Ce întreabă?",
    "Ce îți place să faci?",
    [
-    "Cum te numești?",
-    "Câți ani ai?",
-    "Unde stai?"
+    "Cum te numești, colega?",
+    "Câți ani ai împlinit?",
+    "Unde stai, la bloc?"
    ],
    "Despre preferințe întrebăm „Ce îți place?”.",
    "❓"
@@ -1757,9 +1757,9 @@
    "Care propoziție are două informații despre copil?",
    "Mă numesc Paula și am 7 ani.",
    [
-    "Mă numesc Paula.",
-    "Am 7 ani.",
-    "Bună!"
+    "Mă numesc Paula Ionescu.",
+    "Am 7 ani, de ieri.",
+    "Bună, eu sunt Paula!"
    ],
    "Ea spune numele și vârsta.",
    "👧"
@@ -1768,9 +1768,9 @@
    "Care propoziție are trei informații despre copil?",
    "Sunt Paul, am 7 ani și îmi place șahul.",
    [
-    "Sunt Paul.",
+    "Sunt Paul, am 7 ani și locuiesc la bloc.",
     "Sunt Paul și am 7 ani.",
-    "Bună, sunt Paul!"
+    "Bună, sunt Paul, colegul tău!"
    ],
    "Numele, vârsta și ce îi place: trei.",
    "♟️"

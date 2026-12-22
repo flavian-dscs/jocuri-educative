@@ -1,0 +1,1680 @@
+{
+ "id": "1-romana-alfabetul",
+ "titlu": "Alfabetul limbii române",
+ "clasa": 1,
+ "materie": "romana",
+ "usor": [
+  [
+   "Cu ce literă începe alfabetul?",
+   "A",
+   [
+    "Ă",
+    "B",
+    "Z"
+   ],
+   "Alfabetul începe cu A."
+  ],
+  [
+   "Cu ce literă se termină alfabetul?",
+   "Z",
+   [
+    "Y",
+    "X",
+    "W"
+   ],
+   "Alfabetul se termină cu Z."
+  ],
+  [
+   "Cum se numește șirul tuturor literelor, așezate în ordine?",
+   "alfabet",
+   [
+    "propoziție",
+    "silabă",
+    "cuvânt"
+   ],
+   "Toate literele, în ordine, formează alfabetul."
+  ],
+  [
+   "Câte litere are alfabetul limbii române?",
+   "treizeci și una",
+   [
+    "douăzeci și șase",
+    "treizeci",
+    "douăzeci și nouă"
+   ],
+   "Alfabetul limbii române are 31 de litere."
+  ],
+  [
+   "Literele alfabetului au mereu aceeași ordine.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Fiecare literă are locul ei, mereu același."
+  ],
+  [
+   "Ce literă vine imediat după X în alfabet?",
+   "Y",
+   [
+    "W",
+    "V",
+    "Z"
+   ],
+   "În alfabet: X, Y."
+  ],
+  [
+   "Ce literă vine imediat după J în alfabet?",
+   "K",
+   [
+    "I",
+    "Î",
+    "N"
+   ],
+   "În alfabet: J, K."
+  ],
+  [
+   "Ce literă vine imediat după D în alfabet?",
+   "E",
+   [
+    "B",
+    "G",
+    "C"
+   ],
+   "În alfabet: D, E."
+  ],
+  [
+   "Ce literă vine imediat după R în alfabet?",
+   "S",
+   [
+    "Q",
+    "Ț",
+    "Ș"
+   ],
+   "În alfabet: R, S."
+  ],
+  [
+   "Ce literă vine imediat după E în alfabet?",
+   "F",
+   [
+    "C",
+    "H",
+    "D"
+   ],
+   "În alfabet: E, F."
+  ],
+  [
+   "Ce literă vine imediat după N în alfabet?",
+   "O",
+   [
+    "R",
+    "M",
+    "Q"
+   ],
+   "În alfabet: N, O."
+  ],
+  [
+   "Ce literă vine imediat după O în alfabet?",
+   "P",
+   [
+    "R",
+    "S",
+    "M"
+   ],
+   "În alfabet: O, P."
+  ],
+  [
+   "Ce literă vine imediat după W în alfabet?",
+   "X",
+   [
+    "Y",
+    "V",
+    "Z"
+   ],
+   "În alfabet: W, X."
+  ],
+  [
+   "Ce literă vine imediat după U în alfabet?",
+   "V",
+   [
+    "X",
+    "T",
+    "Ț"
+   ],
+   "În alfabet: U, V."
+  ],
+  [
+   "Ce literă vine imediat după F în alfabet?",
+   "G",
+   [
+    "I",
+    "H",
+    "D"
+   ],
+   "În alfabet: F, G."
+  ],
+  [
+   "Ce literă vine imediat după M în alfabet?",
+   "N",
+   [
+    "O",
+    "P",
+    "L"
+   ],
+   "În alfabet: M, N."
+  ],
+  [
+   "Ce literă vine imediat după Y în alfabet?",
+   "Z",
+   [
+    "O",
+    "Â",
+    "H"
+   ],
+   "În alfabet: Y, Z."
+  ],
+  [
+   "Ce literă vine imediat după V în alfabet?",
+   "W",
+   [
+    "U",
+    "X",
+    "Ț"
+   ],
+   "În alfabet: V, W."
+  ],
+  [
+   "Ce literă vine imediat după K în alfabet?",
+   "L",
+   [
+    "N",
+    "M",
+    "O"
+   ],
+   "În alfabet: K, L."
+  ],
+  [
+   "Ce literă vine imediat după H în alfabet?",
+   "I",
+   [
+    "J",
+    "Î",
+    "F"
+   ],
+   "În alfabet: H, I."
+  ],
+  [
+   "Ce literă vine imediat după G în alfabet?",
+   "H",
+   [
+    "E",
+    "F",
+    "J"
+   ],
+   "În alfabet: G, H."
+  ],
+  [
+   "Ce literă vine imediat înainte de M în alfabet?",
+   "L",
+   [
+    "N",
+    "K",
+    "Î"
+   ],
+   "În alfabet: L, M."
+  ],
+  [
+   "Ce literă vine imediat înainte de L în alfabet?",
+   "K",
+   [
+    "I",
+    "M",
+    "Î"
+   ],
+   "În alfabet: K, L."
+  ],
+  [
+   "Ce literă vine imediat înainte de Z în alfabet?",
+   "Y",
+   [
+    "X",
+    "V",
+    "W"
+   ],
+   "În alfabet: Y, Z."
+  ],
+  [
+   "Ce literă vine imediat înainte de D în alfabet?",
+   "C",
+   [
+    "Â",
+    "E",
+    "Ă"
+   ],
+   "În alfabet: C, D."
+  ],
+  [
+   "Ce literă vine imediat înainte de W în alfabet?",
+   "V",
+   [
+    "U",
+    "X",
+    "T"
+   ],
+   "În alfabet: V, W."
+  ],
+  [
+   "Ce literă vine imediat înainte de Q în alfabet?",
+   "P",
+   [
+    "N",
+    "S",
+    "O"
+   ],
+   "În alfabet: P, Q."
+  ],
+  [
+   "Ce literă vine imediat înainte de K în alfabet?",
+   "J",
+   [
+    "I",
+    "Î",
+    "M"
+   ],
+   "În alfabet: J, K."
+  ],
+  [
+   "Ce literă vine imediat înainte de P în alfabet?",
+   "O",
+   [
+    "R",
+    "N",
+    "Q"
+   ],
+   "În alfabet: O, P."
+  ],
+  [
+   "Ce literă lipsește din șir: I, Î, _, K?",
+   "J",
+   [
+    "I",
+    "H",
+    "M"
+   ],
+   "Șirul corect este I, Î, J, K."
+  ],
+  [
+   "Ce literă lipsește din șir: P, Q, _, S?",
+   "R",
+   [
+    "P",
+    "Ș",
+    "O"
+   ],
+   "Șirul corect este P, Q, R, S."
+  ],
+  [
+   "Ce literă lipsește din șir: W, X, _, Z?",
+   "Y",
+   [
+    "D",
+    "P",
+    "Î"
+   ],
+   "Șirul corect este W, X, Y, Z."
+  ],
+  [
+   "Ce literă lipsește din șir: O, P, _, R?",
+   "Q",
+   [
+    "N",
+    "S",
+    "O"
+   ],
+   "Șirul corect este O, P, Q, R."
+  ],
+  [
+   "Ce literă lipsește din șir: V, W, _, Y?",
+   "X",
+   [
+    "U",
+    "Z",
+    "V"
+   ],
+   "Șirul corect este V, W, X, Y."
+  ],
+  [
+   "Ce literă lipsește din șir: C, D, _, F?",
+   "E",
+   [
+    "B",
+    "G",
+    "H"
+   ],
+   "Șirul corect este C, D, E, F."
+  ],
+  [
+   "Ce literă lipsește din șir: R, S, _, T?",
+   "Ș",
+   [
+    "R",
+    "U",
+    "Q"
+   ],
+   "Șirul corect este R, S, Ș, T."
+  ],
+  [
+   "Ce literă lipsește din șir: F, G, _, I?",
+   "H",
+   [
+    "E",
+    "F",
+    "Î"
+   ],
+   "Șirul corect este F, G, H, I."
+  ],
+  [
+   "Ce literă lipsește din șir: A, Ă, _, B?",
+   "Â",
+   [
+    "A",
+    "D",
+    "C"
+   ],
+   "Șirul corect este A, Ă, Â, B."
+  ],
+  [
+   "Ce literă lipsește din șir: H, I, _, J?",
+   "Î",
+   [
+    "K",
+    "L",
+    "G"
+   ],
+   "Șirul corect este H, I, Î, J."
+  ],
+  [
+   "Ce literă vine imediat înainte de Ă în alfabet?",
+   "A",
+   [
+    "Y",
+    "Ș",
+    "G"
+   ],
+   "În alfabet: A, Ă."
+  ],
+  [
+   "Ce literă vine imediat după Ă în alfabet?",
+   "Â",
+   [
+    "A",
+    "B",
+    "D"
+   ],
+   "În alfabet: Ă, Â."
+  ],
+  [
+   "Ce literă vine imediat înainte de J în alfabet?",
+   "Î",
+   [
+    "K",
+    "H",
+    "G"
+   ],
+   "În alfabet: Î, J."
+  ],
+  [
+   "Ce literă vine imediat după Î în alfabet?",
+   "J",
+   [
+    "H",
+    "M",
+    "I"
+   ],
+   "În alfabet: Î, J."
+  ],
+  [
+   "Ce literă vine imediat înainte de Î în alfabet?",
+   "I",
+   [
+    "H",
+    "F",
+    "G"
+   ],
+   "În alfabet: I, Î."
+  ],
+  [
+   "Ce literă vine imediat înainte de Â în alfabet?",
+   "Ă",
+   [
+    "A",
+    "C",
+    "B"
+   ],
+   "În alfabet: Ă, Â."
+  ],
+  [
+   "Adevărat sau fals? În alfabet, litera Ț vine imediat după T.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Da: T, Ț."
+  ],
+  [
+   "Adevărat sau fals? În alfabet, litera Ț vine imediat după U.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Nu: după U vine V."
+  ],
+  [
+   "Adevărat sau fals? În alfabet, litera X vine imediat după Y.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Nu: după Y vine Z."
+  ],
+  [
+   "Ce literă vine imediat după C în alfabet?",
+   "D",
+   [
+    "Â",
+    "G",
+    "F"
+   ],
+   "În alfabet: C, D."
+  ],
+  [
+   "Ce literă vine imediat înainte de I în alfabet?",
+   "H",
+   [
+    "E",
+    "Î",
+    "F"
+   ],
+   "În alfabet: H, I."
+  ],
+  [
+   "Ce literă lipsește din șir: Â, B, _, D?",
+   "C",
+   [
+    "Ă",
+    "E",
+    "Â"
+   ],
+   "Șirul corect este Â, B, C, D."
+  ],
+  [
+   "Adevărat sau fals? În alfabet, litera Q vine imediat după P.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Da: P, Q."
+  ],
+  [
+   "Ce literă vine imediat după B în alfabet?",
+   "C",
+   [
+    "Ă",
+    "Â",
+    "D"
+   ],
+   "În alfabet: B, C."
+  ],
+  [
+   "Ce literă vine imediat înainte de C în alfabet?",
+   "B",
+   [
+    "Â",
+    "D",
+    "Ă"
+   ],
+   "În alfabet: B, C."
+  ],
+  [
+   "Ce literă lipsește din șir: K, L, _, N?",
+   "M",
+   [
+    "O",
+    "P",
+    "K"
+   ],
+   "Șirul corect este K, L, M, N."
+  ],
+  [
+   "Adevărat sau fals? În alfabet, litera Ă vine imediat după A.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Da: A, Ă."
+  ]
+ ],
+ "normal": [
+  [
+   "După ce literă stau Ă și Â?",
+   "după A",
+   [
+    "după B",
+    "după I",
+    "după Z"
+   ],
+   "Ă și Â vin după A: A, Ă, Â."
+  ],
+  [
+   "După ce literă stă Î?",
+   "după I",
+   [
+    "după A",
+    "după J",
+    "după Ă"
+   ],
+   "Î vine după I."
+  ],
+  [
+   "După ce literă stă Ș?",
+   "după S",
+   [
+    "după T",
+    "după Ț",
+    "după R"
+   ],
+   "Ș vine după S."
+  ],
+  [
+   "După ce literă stă Ț?",
+   "după T",
+   [
+    "după Ș",
+    "după S",
+    "după U"
+   ],
+   "Ț vine după T."
+  ],
+  [
+   "Care este a doua literă a alfabetului?",
+   "Ă",
+   [
+    "B",
+    "Â",
+    "C"
+   ],
+   "A, Ă, Â: a doua literă este Ă."
+  ],
+  [
+   "Care este a treia literă a alfabetului?",
+   "Â",
+   [
+    "B",
+    "Ă",
+    "C"
+   ],
+   "A, Ă, Â: a treia literă este Â."
+  ],
+  [
+   "Ce literă vine imediat după Ș în alfabet?",
+   "T",
+   [
+    "R",
+    "S",
+    "U"
+   ],
+   "În alfabet: Ș, T."
+  ],
+  [
+   "Ce literă vine imediat după I în alfabet?",
+   "Î",
+   [
+    "G",
+    "K",
+    "J"
+   ],
+   "În alfabet: I, Î."
+  ],
+  [
+   "Ce literă vine imediat înainte de B în alfabet?",
+   "Â",
+   [
+    "A",
+    "D",
+    "C"
+   ],
+   "În alfabet: Â, B."
+  ],
+  [
+   "Ce literă vine imediat după S în alfabet?",
+   "Ș",
+   [
+    "Ț",
+    "Q",
+    "R"
+   ],
+   "În alfabet: S, Ș."
+  ],
+  [
+   "Ce literă vine imediat înainte de Ț în alfabet?",
+   "T",
+   [
+    "U",
+    "R",
+    "S"
+   ],
+   "În alfabet: T, Ț."
+  ],
+  [
+   "Ce literă vine imediat înainte de T în alfabet?",
+   "Ș",
+   [
+    "Ț",
+    "Q",
+    "U"
+   ],
+   "În alfabet: Ș, T."
+  ],
+  [
+   "Ce literă vine imediat înainte de Ș în alfabet?",
+   "S",
+   [
+    "Ț",
+    "R",
+    "P"
+   ],
+   "În alfabet: S, Ș."
+  ],
+  [
+   "Ce literă vine imediat după T în alfabet?",
+   "Ț",
+   [
+    "V",
+    "S",
+    "Ș"
+   ],
+   "În alfabet: T, Ț."
+  ],
+  [
+   "Ce literă vine imediat după Â în alfabet?",
+   "B",
+   [
+    "E",
+    "C",
+    "D"
+   ],
+   "În alfabet: Â, B."
+  ],
+  [
+   "Ce literă vine imediat după Ț în alfabet?",
+   "U",
+   [
+    "X",
+    "T",
+    "V"
+   ],
+   "În alfabet: Ț, U."
+  ],
+  [
+   "Ce literă vine imediat după A în alfabet?",
+   "Ă",
+   [
+    "C",
+    "B",
+    "Â"
+   ],
+   "În alfabet: A, Ă."
+  ],
+  [
+   "Ce literă vine imediat înainte de U în alfabet?",
+   "Ț",
+   [
+    "T",
+    "V",
+    "W"
+   ],
+   "În alfabet: Ț, U."
+  ],
+  [
+   "Ce literă vine între E și G?",
+   "F",
+   [
+    "H",
+    "C",
+    "I"
+   ],
+   "În alfabet: E, F, G."
+  ],
+  [
+   "Ce literă vine între C și E?",
+   "D",
+   [
+    "F",
+    "Â",
+    "B"
+   ],
+   "În alfabet: C, D, E."
+  ],
+  [
+   "Ce literă vine între K și M?",
+   "L",
+   [
+    "J",
+    "Î",
+    "O"
+   ],
+   "În alfabet: K, L, M."
+  ],
+  [
+   "Ce literă vine între V și X?",
+   "W",
+   [
+    "Ț",
+    "Z",
+    "U"
+   ],
+   "În alfabet: V, W, X."
+  ],
+  [
+   "Ce literă vine între O și Q?",
+   "P",
+   [
+    "R",
+    "M",
+    "S"
+   ],
+   "În alfabet: O, P, Q."
+  ],
+  [
+   "Ce literă vine între J și L?",
+   "K",
+   [
+    "M",
+    "Î",
+    "N"
+   ],
+   "În alfabet: J, K, L."
+  ],
+  [
+   "Ce literă vine între Ș și Ț?",
+   "T",
+   [
+    "S",
+    "R",
+    "U"
+   ],
+   "În alfabet: Ș, T, Ț."
+  ],
+  [
+   "Ce literă vine între D și F?",
+   "E",
+   [
+    "H",
+    "C",
+    "B"
+   ],
+   "În alfabet: D, E, F."
+  ],
+  [
+   "Ce literă vine între I și J?",
+   "Î",
+   [
+    "L",
+    "G",
+    "K"
+   ],
+   "În alfabet: I, Î, J."
+  ],
+  [
+   "Ce literă vine între Ț și V?",
+   "U",
+   [
+    "W",
+    "Ș",
+    "T"
+   ],
+   "În alfabet: Ț, U, V."
+  ],
+  [
+   "Ce literă vine între Â și C?",
+   "B",
+   [
+    "E",
+    "D",
+    "Ă"
+   ],
+   "În alfabet: Â, B, C."
+  ],
+  [
+   "Ce literă vine între Q și S?",
+   "R",
+   [
+    "O",
+    "P",
+    "T"
+   ],
+   "În alfabet: Q, R, S."
+  ],
+  [
+   "Care șir de litere este în ordinea alfabetului?",
+   "Â, B, C",
+   [
+    "B, C, Â",
+    "Â, C, B",
+    "B, Â, C"
+   ],
+   "În alfabet: Â, B, C."
+  ],
+  [
+   "Care șir de litere este în ordinea alfabetului?",
+   "C, D, E",
+   [
+    "E, D, C",
+    "C, E, D",
+    "D, C, E"
+   ],
+   "În alfabet: C, D, E."
+  ],
+  [
+   "Care șir de litere este în ordinea alfabetului?",
+   "R, S, Ș",
+   [
+    "Ș, S, R",
+    "S, Ș, R",
+    "S, R, Ș"
+   ],
+   "În alfabet: R, S, Ș."
+  ],
+  [
+   "Care șir de litere este în ordinea alfabetului?",
+   "L, M, N",
+   [
+    "M, L, N",
+    "L, N, M",
+    "N, M, L"
+   ],
+   "În alfabet: L, M, N."
+  ],
+  [
+   "Care șir de litere este în ordinea alfabetului?",
+   "V, W, X",
+   [
+    "W, X, V",
+    "X, W, V",
+    "V, X, W"
+   ],
+   "În alfabet: V, W, X."
+  ],
+  [
+   "Care șir de litere este în ordinea alfabetului?",
+   "Q, R, S",
+   [
+    "S, R, Q",
+    "R, Q, S",
+    "R, S, Q"
+   ],
+   "În alfabet: Q, R, S."
+  ],
+  [
+   "Care șir de litere este în ordinea alfabetului?",
+   "M, N, O",
+   [
+    "N, O, M",
+    "M, O, N",
+    "N, M, O"
+   ],
+   "În alfabet: M, N, O."
+  ],
+  [
+   "Care șir de litere este în ordinea alfabetului?",
+   "K, L, M",
+   [
+    "M, L, K",
+    "K, M, L",
+    "L, M, K"
+   ],
+   "În alfabet: K, L, M."
+  ],
+  [
+   "Cine este scris primul în catalog: Ana, Zoe, Florin, Cosmin?",
+   "Ana",
+   [
+    "Cosmin",
+    "Florin",
+    "Zoe"
+   ],
+   "Comparăm prima literă: A vine înaintea celorlalte."
+  ],
+  [
+   "Cine este scris primul în catalog: Dana, Mihai, Zoe, Larisa?",
+   "Dana",
+   [
+    "Larisa",
+    "Mihai",
+    "Zoe"
+   ],
+   "Comparăm prima literă: D vine înaintea celorlalte."
+  ],
+  [
+   "Cine este scris primul în catalog: Ana, Cosmin, Radu, Bogdan?",
+   "Ana",
+   [
+    "Bogdan",
+    "Cosmin",
+    "Radu"
+   ],
+   "Comparăm prima literă: A vine înaintea celorlalte."
+  ],
+  [
+   "Cine este scris primul în catalog: Mihai, Zoe, Gabriel, Nicoleta?",
+   "Gabriel",
+   [
+    "Mihai",
+    "Nicoleta",
+    "Zoe"
+   ],
+   "Comparăm prima literă: G vine înaintea celorlalte."
+  ],
+  [
+   "Cine este scris primul în catalog: Victor, Nicoleta, Larisa, Ioana?",
+   "Ioana",
+   [
+    "Larisa",
+    "Nicoleta",
+    "Victor"
+   ],
+   "Comparăm prima literă: I vine înaintea celorlalte."
+  ],
+  [
+   "Cine este scris primul în catalog: Florin, Nicoleta, Gabriel, Sorin?",
+   "Florin",
+   [
+    "Gabriel",
+    "Nicoleta",
+    "Sorin"
+   ],
+   "Comparăm prima literă: F vine înaintea celorlalte."
+  ],
+  [
+   "Cine este scris primul în catalog: Sorin, Victor, Dana, Horia?",
+   "Dana",
+   [
+    "Horia",
+    "Sorin",
+    "Victor"
+   ],
+   "Comparăm prima literă: D vine înaintea celorlalte."
+  ],
+  [
+   "Cine este scris primul în catalog: Larisa, Florin, Ștefan, Elena?",
+   "Elena",
+   [
+    "Florin",
+    "Larisa",
+    "Ștefan"
+   ],
+   "Comparăm prima literă: E vine înaintea celorlalte."
+  ],
+  [
+   "Ce literă lipsește din șir: E, F, _, H?",
+   "G",
+   [
+    "Î",
+    "D",
+    "I"
+   ],
+   "Șirul corect este E, F, G, H."
+  ],
+  [
+   "Ce literă lipsește din șir: J, K, _, M?",
+   "L",
+   [
+    "O",
+    "Î",
+    "J"
+   ],
+   "Șirul corect este J, K, L, M."
+  ],
+  [
+   "Ce literă lipsește din șir: L, M, _, O?",
+   "N",
+   [
+    "P",
+    "L",
+    "Q"
+   ],
+   "Șirul corect este L, M, N, O."
+  ],
+  [
+   "Ce literă lipsește din șir: S, Ș, _, Ț?",
+   "T",
+   [
+    "R",
+    "S",
+    "U"
+   ],
+   "Șirul corect este S, Ș, T, Ț."
+  ],
+  [
+   "Ce literă vine imediat înainte de S în alfabet?",
+   "R",
+   [
+    "Q",
+    "T",
+    "Ș"
+   ],
+   "În alfabet: R, S."
+  ],
+  [
+   "Ce literă vine imediat înainte de Y în alfabet?",
+   "X",
+   [
+    "U",
+    "V",
+    "W"
+   ],
+   "În alfabet: X, Y."
+  ],
+  [
+   "Ce literă vine imediat înainte de F în alfabet?",
+   "E",
+   [
+    "C",
+    "B",
+    "H"
+   ],
+   "În alfabet: E, F."
+  ],
+  [
+   "Ce literă vine imediat înainte de R în alfabet?",
+   "Q",
+   [
+    "N",
+    "P",
+    "S"
+   ],
+   "În alfabet: Q, R."
+  ],
+  [
+   "Adevărat sau fals? În alfabet, litera Â vine imediat după Ă.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Da: Ă, Â."
+  ],
+  [
+   "Adevărat sau fals? În alfabet, litera Z vine imediat după Y.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Da: Y, Z."
+  ],
+  [
+   "Adevărat sau fals? În alfabet, litera Ș vine imediat după S.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Da: S, Ș."
+  ]
+ ],
+ "greu": [
+  [
+   "La ce ne ajută ordinea alfabetică în catalogul clasei?",
+   "găsim repede numele copiilor",
+   [
+    "știm cine e cel mai înalt",
+    "știm cine are ziua prima",
+    "aflăm notele copiilor"
+   ],
+   "În catalog, numele stau în ordinea alfabetului."
+  ],
+  [
+   "Ce carte ne spune ce înseamnă cuvintele și le așază în ordine alfabetică?",
+   "dicționarul",
+   [
+    "abecedarul",
+    "caietul",
+    "atlasul"
+   ],
+   "În dicționar, cuvintele stau în ordinea alfabetului."
+  ],
+  [
+   "Care literă este penultima în alfabet?",
+   "Y",
+   [
+    "X",
+    "Z",
+    "W"
+   ],
+   "..., X, Y, Z: penultima este Y."
+  ],
+  [
+   "Câte litere sunt între A și B în alfabet?",
+   "două: Ă și Â",
+   [
+    "niciuna",
+    "una: Ă",
+    "trei: Ă, Â și Î"
+   ],
+   "A, Ă, Â, B: între A și B sunt Ă și Â."
+  ],
+  [
+   "Ce cinci litere au semne în plus față de sora lor?",
+   "Ă, Â, Î, Ș, Ț",
+   [
+    "A, E, I, O, U",
+    "K, Q, W, X, Y",
+    "B, C, D, F, G"
+   ],
+   "Ă, Â, Î au căciulă; Ș, Ț au codiță."
+  ],
+  [
+   "Care cuvânt este scris primul în dicționar: înot, inimă, tren, zebră?",
+   "inimă",
+   [
+    "înot",
+    "tren",
+    "zebră"
+   ],
+   "I vine înaintea lui Î în alfabet."
+  ],
+  [
+   "Care cuvânt vine primul în dicționar: inimă, joc, soare, tren?",
+   "inimă",
+   [
+    "joc",
+    "soare",
+    "tren"
+   ],
+   "Comparăm prima literă: I vine prima în alfabet."
+  ],
+  [
+   "Care cuvânt vine primul în dicționar: înot, balon, dulap, nor?",
+   "balon",
+   [
+    "dulap",
+    "înot",
+    "nor"
+   ],
+   "Comparăm prima literă: B vine prima în alfabet."
+  ],
+  [
+   "Care cuvânt este scris primul în dicționar: înot, arici, tren, joc?",
+   "arici",
+   [
+    "înot",
+    "tren",
+    "joc"
+   ],
+   "A vine înaintea lui Î în alfabet."
+  ],
+  [
+   "Care cuvânt este scris primul în dicționar: șarpe, rață, vulpe, tren?",
+   "rață",
+   [
+    "șarpe",
+    "vulpe",
+    "tren"
+   ],
+   "R vine înaintea lui Ș în alfabet."
+  ],
+  [
+   "Care cuvânt vine primul în dicționar: minge, urs, hartă, joc?",
+   "hartă",
+   [
+    "joc",
+    "minge",
+    "urs"
+   ],
+   "Comparăm prima literă: H vine prima în alfabet."
+  ],
+  [
+   "Care cuvânt este scris primul în dicționar: șarpe, soare, tren, țară?",
+   "soare",
+   [
+    "șarpe",
+    "tren",
+    "țară"
+   ],
+   "S vine înaintea lui Ș în alfabet."
+  ],
+  [
+   "Care cuvânt este scris primul în dicționar: țară, tren, vulpe, urs?",
+   "tren",
+   [
+    "țară",
+    "vulpe",
+    "urs"
+   ],
+   "T vine înaintea lui Ț în alfabet."
+  ],
+  [
+   "Care cuvânt este scris primul în dicționar: urs, țară, vulpe, zebră?",
+   "țară",
+   [
+    "urs",
+    "vulpe",
+    "zebră"
+   ],
+   "Ț vine înaintea lui U în alfabet."
+  ],
+  [
+   "Care cuvânt vine primul în dicționar: elefant, zebră, vulpe, fluture?",
+   "elefant",
+   [
+    "fluture",
+    "vulpe",
+    "zebră"
+   ],
+   "Comparăm prima literă: E vine prima în alfabet."
+  ],
+  [
+   "Care cuvânt vine primul în dicționar: ou, nor, dulap, inimă?",
+   "dulap",
+   [
+    "inimă",
+    "nor",
+    "ou"
+   ],
+   "Comparăm prima literă: D vine prima în alfabet."
+  ],
+  [
+   "Care cuvânt vine primul în dicționar: vulpe, pisică, rață, țară?",
+   "pisică",
+   [
+    "rață",
+    "țară",
+    "vulpe"
+   ],
+   "Comparăm prima literă: P vine prima în alfabet."
+  ],
+  [
+   "Cine este scris ultimul în catalog: Larisa, Ioana, Ștefan, Florin?",
+   "Ștefan",
+   [
+    "Florin",
+    "Ioana",
+    "Larisa"
+   ],
+   "Comparăm prima literă: Ș vine după celelalte."
+  ],
+  [
+   "Cine este scris ultimul în catalog: Horia, Ana, Petru, Jana?",
+   "Petru",
+   [
+    "Ana",
+    "Horia",
+    "Jana"
+   ],
+   "Comparăm prima literă: P vine după celelalte."
+  ],
+  [
+   "Cine este scris ultimul în catalog: Sorin, Cosmin, Larisa, Ioana?",
+   "Sorin",
+   [
+    "Cosmin",
+    "Ioana",
+    "Larisa"
+   ],
+   "Comparăm prima literă: S vine după celelalte."
+  ],
+  [
+   "Cine este scris ultimul în catalog: Larisa, Mihai, Oana, Ana?",
+   "Oana",
+   [
+    "Ana",
+    "Larisa",
+    "Mihai"
+   ],
+   "Comparăm prima literă: O vine după celelalte."
+  ],
+  [
+   "Cine este scris ultimul în catalog: Cosmin, Mihai, Tudor, Bogdan?",
+   "Tudor",
+   [
+    "Bogdan",
+    "Cosmin",
+    "Mihai"
+   ],
+   "Comparăm prima literă: T vine după celelalte."
+  ],
+  [
+   "Cine este scris ultimul în catalog: Sorin, Ana, Petru, Bogdan?",
+   "Sorin",
+   [
+    "Ana",
+    "Bogdan",
+    "Petru"
+   ],
+   "Comparăm prima literă: S vine după celelalte."
+  ],
+  [
+   "Cine este scris ultimul în catalog: Ana, Larisa, Zoe, Horia?",
+   "Zoe",
+   [
+    "Ana",
+    "Horia",
+    "Larisa"
+   ],
+   "Comparăm prima literă: Z vine după celelalte."
+  ],
+  [
+   "Cine este scris ultimul în catalog: Horia, Tudor, Mihai, Bogdan?",
+   "Tudor",
+   [
+    "Bogdan",
+    "Horia",
+    "Mihai"
+   ],
+   "Comparăm prima literă: T vine după celelalte."
+  ],
+  [
+   "Cine este scris ultimul în catalog: Gabriel, Jana, Cosmin, Elena?",
+   "Jana",
+   [
+    "Cosmin",
+    "Elena",
+    "Gabriel"
+   ],
+   "Comparăm prima literă: J vine după celelalte."
+  ],
+  [
+   "Cine este scris ultimul în catalog: Florin, Oana, Ana, Ioana?",
+   "Oana",
+   [
+    "Ana",
+    "Florin",
+    "Ioana"
+   ],
+   "Comparăm prima literă: O vine după celelalte."
+  ],
+  [
+   "Cine este scris primul în catalog: Horia, Ștefan, Jana, Ioana?",
+   "Horia",
+   [
+    "Ioana",
+    "Jana",
+    "Ștefan"
+   ],
+   "Comparăm prima literă: H vine înaintea celorlalte."
+  ],
+  [
+   "Cine este scris primul în catalog: Cosmin, Tudor, Ioana, Radu?",
+   "Cosmin",
+   [
+    "Ioana",
+    "Radu",
+    "Tudor"
+   ],
+   "Comparăm prima literă: C vine înaintea celorlalte."
+  ],
+  [
+   "Cine este scris primul în catalog: Sorin, Petru, Tudor, Ana?",
+   "Ana",
+   [
+    "Petru",
+    "Sorin",
+    "Tudor"
+   ],
+   "Comparăm prima literă: A vine înaintea celorlalte."
+  ],
+  [
+   "Cine este scris primul în catalog: Dana, Ana, Gabriel, Elena?",
+   "Ana",
+   [
+    "Dana",
+    "Elena",
+    "Gabriel"
+   ],
+   "Comparăm prima literă: A vine înaintea celorlalte."
+  ],
+  [
+   "Cine este scris primul în catalog: Tudor, Radu, Cosmin, Nicoleta?",
+   "Cosmin",
+   [
+    "Nicoleta",
+    "Radu",
+    "Tudor"
+   ],
+   "Comparăm prima literă: C vine înaintea celorlalte."
+  ],
+  [
+   "Cine este scris primul în catalog: Cosmin, Ioana, Bogdan, Ana?",
+   "Ana",
+   [
+    "Bogdan",
+    "Cosmin",
+    "Ioana"
+   ],
+   "Comparăm prima literă: A vine înaintea celorlalte."
+  ],
+  [
+   "Care șir de litere este în ordinea alfabetului?",
+   "W, X, Y",
+   [
+    "X, W, Y",
+    "X, Y, W",
+    "W, Y, X"
+   ],
+   "În alfabet: W, X, Y."
+  ],
+  [
+   "Care șir de litere este în ordinea alfabetului?",
+   "H, I, Î",
+   [
+    "I, Î, H",
+    "Î, I, H",
+    "H, Î, I"
+   ],
+   "În alfabet: H, I, Î."
+  ],
+  [
+   "Care șir de litere este în ordinea alfabetului?",
+   "Î, J, K",
+   [
+    "Î, K, J",
+    "K, J, Î",
+    "J, Î, K"
+   ],
+   "În alfabet: Î, J, K."
+  ],
+  [
+   "Care șir de litere este în ordinea alfabetului?",
+   "Ă, Â, B",
+   [
+    "B, Â, Ă",
+    "Â, Ă, B",
+    "Ă, B, Â"
+   ],
+   "În alfabet: Ă, Â, B."
+  ],
+  [
+   "Care șir de litere este în ordinea alfabetului?",
+   "N, O, P",
+   [
+    "N, P, O",
+    "O, N, P",
+    "O, P, N"
+   ],
+   "În alfabet: N, O, P."
+  ],
+  [
+   "Care șir de litere este în ordinea alfabetului?",
+   "X, Y, Z",
+   [
+    "Y, Z, X",
+    "Y, X, Z",
+    "X, Z, Y"
+   ],
+   "În alfabet: X, Y, Z."
+  ],
+  [
+   "Care șir de litere este în ordinea alfabetului?",
+   "G, H, I",
+   [
+    "H, G, I",
+    "H, I, G",
+    "I, H, G"
+   ],
+   "În alfabet: G, H, I."
+  ],
+  [
+   "Care șir de litere este în ordinea alfabetului?",
+   "D, E, F",
+   [
+    "F, E, D",
+    "E, D, F",
+    "D, F, E"
+   ],
+   "În alfabet: D, E, F."
+  ],
+  [
+   "Ce literă vine între G și I?",
+   "H",
+   [
+    "F",
+    "E",
+    "Î"
+   ],
+   "În alfabet: G, H, I."
+  ],
+  [
+   "Ce literă vine între X și Z?",
+   "Y",
+   [
+    "I",
+    "G",
+    "Î"
+   ],
+   "În alfabet: X, Y, Z."
+  ],
+  [
+   "Ce literă vine între A și Â?",
+   "Ă",
+   [
+    "I",
+    "V",
+    "R"
+   ],
+   "În alfabet: A, Ă, Â."
+  ],
+  [
+   "Ce literă vine între F și H?",
+   "G",
+   [
+    "Î",
+    "I",
+    "E"
+   ],
+   "În alfabet: F, G, H."
+  ],
+  [
+   "Ce literă vine între H și Î?",
+   "I",
+   [
+    "J",
+    "K",
+    "G"
+   ],
+   "În alfabet: H, I, Î."
+  ],
+  [
+   "Ce literă vine între B și D?",
+   "C",
+   [
+    "E",
+    "F",
+    "Ă"
+   ],
+   "În alfabet: B, C, D."
+  ],
+  [
+   "Ce literă vine între Ă și B?",
+   "Â",
+   [
+    "C",
+    "D",
+    "A"
+   ],
+   "În alfabet: Ă, Â, B."
+  ],
+  [
+   "Ce literă vine între W și Y?",
+   "X",
+   [
+    "Z",
+    "V",
+    "U"
+   ],
+   "În alfabet: W, X, Y."
+  ],
+  [
+   "Adevărat sau fals? În alfabet, litera Î vine imediat după J.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Nu: după J vine K."
+  ],
+  [
+   "Adevărat sau fals? În alfabet, litera K vine imediat după J.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Da: J, K."
+  ],
+  [
+   "Care cuvânt vine primul în dicționar: zebră, nor, hartă, arici?",
+   "arici",
+   [
+    "hartă",
+    "nor",
+    "zebră"
+   ],
+   "Comparăm prima literă: A vine prima în alfabet."
+  ],
+  [
+   "Cine este scris ultimul în catalog: Tudor, Jana, Victor, Elena?",
+   "Victor",
+   [
+    "Elena",
+    "Jana",
+    "Tudor"
+   ],
+   "Comparăm prima literă: V vine după celelalte."
+  ],
+  [
+   "Cine este scris primul în catalog: Larisa, Ștefan, Victor, Petru?",
+   "Larisa",
+   [
+    "Petru",
+    "Ștefan",
+    "Victor"
+   ],
+   "Comparăm prima literă: L vine înaintea celorlalte."
+  ],
+  [
+   "Care șir de litere este în ordinea alfabetului?",
+   "Ț, U, V",
+   [
+    "U, V, Ț",
+    "Ț, V, U",
+    "V, U, Ț"
+   ],
+   "În alfabet: Ț, U, V."
+  ],
+  [
+   "Ce literă vine între Î și K?",
+   "J",
+   [
+    "H",
+    "I",
+    "M"
+   ],
+   "În alfabet: Î, J, K."
+  ]
+ ]
+}

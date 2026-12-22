@@ -1,0 +1,1764 @@
+{
+ "id": "2-matematica-sute-intregi",
+ "titlu": "Sutele întregi: 100, 200, …, 1000",
+ "clasa": 2,
+ "materie": "matematica",
+ "usor": [
+  [
+   "Cum se scrie cu cifre: o sută?",
+   "100",
+   [
+    "10",
+    "1",
+    "1000"
+   ],
+   "o sută = 1 sute, se scrie 100.",
+   "💯"
+  ],
+  [
+   "Cum se scrie cu cifre: două sute?",
+   "200",
+   [
+    "20",
+    "2",
+    "2000"
+   ],
+   "două sute = 2 sute, se scrie 200.",
+   "💯"
+  ],
+  [
+   "Cum se scrie cu cifre: trei sute?",
+   "300",
+   [
+    "30",
+    "3",
+    "3000"
+   ],
+   "trei sute = 3 sute, se scrie 300.",
+   "💯"
+  ],
+  [
+   "Cum se scrie cu cifre: patru sute?",
+   "400",
+   [
+    "40",
+    "4",
+    "4000"
+   ],
+   "patru sute = 4 sute, se scrie 400.",
+   "💯"
+  ],
+  [
+   "Cum se scrie cu cifre: cinci sute?",
+   "500",
+   [
+    "50",
+    "5",
+    "5000"
+   ],
+   "cinci sute = 5 sute, se scrie 500.",
+   "💯"
+  ],
+  [
+   "Cum se scrie cu cifre: șase sute?",
+   "600",
+   [
+    "60",
+    "6",
+    "6000"
+   ],
+   "șase sute = 6 sute, se scrie 600.",
+   "💯"
+  ],
+  [
+   "Cum se scrie cu cifre: șapte sute?",
+   "700",
+   [
+    "70",
+    "7",
+    "7000"
+   ],
+   "șapte sute = 7 sute, se scrie 700.",
+   "💯"
+  ],
+  [
+   "Cum se scrie cu cifre: opt sute?",
+   "800",
+   [
+    "80",
+    "8",
+    "8000"
+   ],
+   "opt sute = 8 sute, se scrie 800.",
+   "💯"
+  ],
+  [
+   "Cum se scrie cu cifre: nouă sute?",
+   "900",
+   [
+    "90",
+    "9",
+    "9000"
+   ],
+   "nouă sute = 9 sute, se scrie 900.",
+   "💯"
+  ],
+  [
+   "Câte sute are numărul 100?",
+   "1",
+   [
+    "10",
+    "100",
+    "2"
+   ],
+   "100 înseamnă 1 sute, 0 zeci și 0 unități."
+  ],
+  [
+   "Câte sute are numărul 200?",
+   "2",
+   [
+    "20",
+    "200",
+    "3"
+   ],
+   "200 înseamnă 2 sute, 0 zeci și 0 unități."
+  ],
+  [
+   "Câte sute are numărul 300?",
+   "3",
+   [
+    "30",
+    "300",
+    "4"
+   ],
+   "300 înseamnă 3 sute, 0 zeci și 0 unități."
+  ],
+  [
+   "Câte sute are numărul 400?",
+   "4",
+   [
+    "40",
+    "400",
+    "5"
+   ],
+   "400 înseamnă 4 sute, 0 zeci și 0 unități."
+  ],
+  [
+   "Câte sute are numărul 500?",
+   "5",
+   [
+    "50",
+    "500",
+    "6"
+   ],
+   "500 înseamnă 5 sute, 0 zeci și 0 unități."
+  ],
+  [
+   "Câte sute are numărul 600?",
+   "6",
+   [
+    "60",
+    "600",
+    "7"
+   ],
+   "600 înseamnă 6 sute, 0 zeci și 0 unități."
+  ],
+  [
+   "Câte sute are numărul 700?",
+   "7",
+   [
+    "70",
+    "700",
+    "8"
+   ],
+   "700 înseamnă 7 sute, 0 zeci și 0 unități."
+  ],
+  [
+   "Câte sute are numărul 800?",
+   "8",
+   [
+    "80",
+    "800",
+    "9"
+   ],
+   "800 înseamnă 8 sute, 0 zeci și 0 unități."
+  ],
+  [
+   "Câte sute are numărul 900?",
+   "9",
+   [
+    "90",
+    "900",
+    "10"
+   ],
+   "900 înseamnă 9 sute, 0 zeci și 0 unități."
+  ],
+  [
+   "Cum se citește numărul 100?",
+   "o sută",
+   [
+    "unu sută",
+    "zece",
+    "o mie"
+   ],
+   "Spunem „o sută”, dar „două sute”, „trei sute”…"
+  ],
+  [
+   "Cum se citește numărul 200?",
+   "două sute",
+   [
+    "doi sute",
+    "douăzeci",
+    "o sută"
+   ],
+   "Spunem „o sută”, dar „două sute”, „trei sute”…"
+  ],
+  [
+   "Cum se citește numărul 300?",
+   "trei sute",
+   [
+    "trei sută",
+    "treizeci",
+    "două sute"
+   ],
+   "Spunem „o sută”, dar „două sute”, „trei sute”…"
+  ],
+  [
+   "Cum se citește numărul 400?",
+   "patru sute",
+   [
+    "patru sută",
+    "patruzeci",
+    "trei sute"
+   ],
+   "Spunem „o sută”, dar „două sute”, „trei sute”…"
+  ],
+  [
+   "Cum se citește numărul 500?",
+   "cinci sute",
+   [
+    "cinci sută",
+    "cincizeci",
+    "patru sute"
+   ],
+   "Spunem „o sută”, dar „două sute”, „trei sute”…"
+  ],
+  [
+   "Cum se citește numărul 600?",
+   "șase sute",
+   [
+    "șase sută",
+    "șaizeci",
+    "cinci sute"
+   ],
+   "Spunem „o sută”, dar „două sute”, „trei sute”…"
+  ],
+  [
+   "Cum se citește numărul 700?",
+   "șapte sute",
+   [
+    "șapte sută",
+    "șaptezeci",
+    "șase sute"
+   ],
+   "Spunem „o sută”, dar „două sute”, „trei sute”…"
+  ],
+  [
+   "Cum se citește numărul 800?",
+   "opt sute",
+   [
+    "opt sută",
+    "optzeci",
+    "șapte sute"
+   ],
+   "Spunem „o sută”, dar „două sute”, „trei sute”…"
+  ],
+  [
+   "Cum se citește numărul 900?",
+   "nouă sute",
+   [
+    "nouă sută",
+    "nouăzeci",
+    "opt sute"
+   ],
+   "Spunem „o sută”, dar „două sute”, „trei sute”…"
+  ],
+  [
+   "Numărăm din 100 în 100. Ce număr vine după 100?",
+   "200",
+   [
+    "101",
+    "110",
+    "300"
+   ],
+   "Numărăm din sută în sută: 100, 200, 300, …, 1000."
+  ],
+  [
+   "Numărăm din 100 în 100. Ce număr vine după 200?",
+   "300",
+   [
+    "201",
+    "210",
+    "400"
+   ],
+   "Numărăm din sută în sută: 100, 200, 300, …, 1000."
+  ],
+  [
+   "Numărăm din 100 în 100. Ce număr vine după 300?",
+   "400",
+   [
+    "301",
+    "310",
+    "500"
+   ],
+   "Numărăm din sută în sută: 100, 200, 300, …, 1000."
+  ],
+  [
+   "Numărăm din 100 în 100. Ce număr vine după 400?",
+   "500",
+   [
+    "401",
+    "410",
+    "600"
+   ],
+   "Numărăm din sută în sută: 100, 200, 300, …, 1000."
+  ],
+  [
+   "Numărăm din 100 în 100. Ce număr vine după 500?",
+   "600",
+   [
+    "501",
+    "510",
+    "700"
+   ],
+   "Numărăm din sută în sută: 100, 200, 300, …, 1000."
+  ],
+  [
+   "Numărăm din 100 în 100. Ce număr vine după 600?",
+   "700",
+   [
+    "601",
+    "610",
+    "800"
+   ],
+   "Numărăm din sută în sută: 100, 200, 300, …, 1000."
+  ],
+  [
+   "Numărăm din 100 în 100. Ce număr vine după 700?",
+   "800",
+   [
+    "701",
+    "710",
+    "900"
+   ],
+   "Numărăm din sută în sută: 100, 200, 300, …, 1000."
+  ],
+  [
+   "Numărăm din 100 în 100. Ce număr vine după 800?",
+   "900",
+   [
+    "801",
+    "810",
+    "1000"
+   ],
+   "Numărăm din sută în sută: 100, 200, 300, …, 1000."
+  ],
+  [
+   "Numărăm din 100 în 100. Ce număr vine înainte de 200?",
+   "100",
+   [
+    "199",
+    "190",
+    "300"
+   ],
+   "Numărăm din sută în sută: 100, 200, 300, …, 1000."
+  ],
+  [
+   "Numărăm din 100 în 100. Ce număr vine înainte de 300?",
+   "200",
+   [
+    "299",
+    "290",
+    "400"
+   ],
+   "Numărăm din sută în sută: 100, 200, 300, …, 1000."
+  ],
+  [
+   "Numărăm din 100 în 100. Ce număr vine înainte de 400?",
+   "300",
+   [
+    "399",
+    "390",
+    "500"
+   ],
+   "Numărăm din sută în sută: 100, 200, 300, …, 1000."
+  ],
+  [
+   "Numărăm din 100 în 100. Ce număr vine înainte de 500?",
+   "400",
+   [
+    "499",
+    "490",
+    "600"
+   ],
+   "Numărăm din sută în sută: 100, 200, 300, …, 1000."
+  ],
+  [
+   "Numărăm din 100 în 100. Ce număr vine înainte de 600?",
+   "500",
+   [
+    "599",
+    "590",
+    "700"
+   ],
+   "Numărăm din sută în sută: 100, 200, 300, …, 1000."
+  ],
+  [
+   "Numărăm din 100 în 100. Ce număr vine înainte de 700?",
+   "600",
+   [
+    "699",
+    "690",
+    "800"
+   ],
+   "Numărăm din sută în sută: 100, 200, 300, …, 1000."
+  ],
+  [
+   "Numărăm din 100 în 100. Ce număr vine înainte de 800?",
+   "700",
+   [
+    "799",
+    "790",
+    "900"
+   ],
+   "Numărăm din sută în sută: 100, 200, 300, …, 1000."
+  ],
+  [
+   "Numărăm din 100 în 100. Ce număr vine înainte de 900?",
+   "800",
+   [
+    "899",
+    "890",
+    "1000"
+   ],
+   "Numărăm din sută în sută: 100, 200, 300, …, 1000."
+  ],
+  [
+   "Numărăm din 100 în 100. Ce număr vine înainte de 1000?",
+   "900",
+   [
+    "999",
+    "990",
+    "1100"
+   ],
+   "Numărăm din sută în sută: 100, 200, 300, …, 1000."
+  ],
+  [
+   "10 zeci = ?",
+   "100",
+   [
+    "10",
+    "1000",
+    "20"
+   ],
+   "Zece zeci fac o sută.",
+   "🔟"
+  ],
+  [
+   "10 sute = ?",
+   "1000",
+   [
+    "100",
+    "10",
+    "900"
+   ],
+   "Zece sute fac o mie.",
+   "💯"
+  ],
+  [
+   "Câte cifre zero are la sfârșit o sută întreagă, ca 500?",
+   "2",
+   [
+    "1",
+    "3",
+    "0"
+   ],
+   "Sutele întregi au 0 zeci și 0 unități."
+  ],
+  [
+   "Câte cifre are numărul 1000?",
+   "4",
+   [
+    "3",
+    "2",
+    "5"
+   ],
+   "O mie se scrie cu patru cifre: 1, 0, 0, 0."
+  ],
+  [
+   "Numărul 700 are 0 unități.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Sutele întregi au 0 zeci și 0 unități."
+  ],
+  [
+   "Numărul 400 are 4 zeci.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "400 are 4 sute, 0 zeci și 0 unități."
+  ],
+  [
+   "Zece zeci fac o sută.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "10 zeci = 100."
+  ],
+  [
+   "„Doi sute” este scris corect.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Corect este „două sute”."
+  ],
+  [
+   "100, 200, 300, ?",
+   "400",
+   [
+    "301",
+    "310",
+    "500"
+   ],
+   "Numărăm din sută în sută: 100, 200, 300, …, 1000."
+  ],
+  [
+   "400, 500, 600, ?",
+   "700",
+   [
+    "601",
+    "610",
+    "800"
+   ],
+   "Numărăm din sută în sută: 100, 200, 300, …, 1000."
+  ],
+  [
+   "700, 800, 900, ?",
+   "1000",
+   [
+    "901",
+    "910",
+    "1100"
+   ],
+   "Numărăm din sută în sută: 100, 200, 300, …, 1000."
+  ],
+  [
+   "200, 300, 400, ?",
+   "500",
+   [
+    "401",
+    "410",
+    "600"
+   ],
+   "Numărăm din sută în sută: 100, 200, 300, …, 1000."
+  ]
+ ],
+ "normal": [
+  [
+   "300, 400, ?, 600",
+   "500",
+   [
+    "410",
+    "450",
+    "700"
+   ],
+   "Numărăm din sută în sută: 100, 200, 300, …, 1000."
+  ],
+  [
+   "500, 600, ?, 800",
+   "700",
+   [
+    "610",
+    "650",
+    "900"
+   ],
+   "Numărăm din sută în sută: 100, 200, 300, …, 1000."
+  ],
+  [
+   "100, 200, ?, 400",
+   "300",
+   [
+    "210",
+    "250",
+    "500"
+   ],
+   "Numărăm din sută în sută: 100, 200, 300, …, 1000."
+  ],
+  [
+   "600, 700, ?, 900",
+   "800",
+   [
+    "710",
+    "750",
+    "1000"
+   ],
+   "Numărăm din sută în sută: 100, 200, 300, …, 1000."
+  ],
+  [
+   "200, 300, ?, 500",
+   "400",
+   [
+    "310",
+    "350",
+    "600"
+   ],
+   "Numărăm din sută în sută: 100, 200, 300, …, 1000."
+  ],
+  [
+   "700, 800, ?, 1000",
+   "900",
+   [
+    "810",
+    "850",
+    "1100"
+   ],
+   "Numărăm din sută în sută: 100, 200, 300, …, 1000."
+  ],
+  [
+   "900, 800, ?, 600",
+   "700",
+   [
+    "790",
+    "750",
+    "900"
+   ],
+   "Aici numărăm înapoi din 100 în 100."
+  ],
+  [
+   "1000, 900, ?, 700",
+   "800",
+   [
+    "890",
+    "850",
+    "1000"
+   ],
+   "Aici numărăm înapoi din 100 în 100."
+  ],
+  [
+   "600, 500, ?, 300",
+   "400",
+   [
+    "490",
+    "450",
+    "600"
+   ],
+   "Aici numărăm înapoi din 100 în 100."
+  ],
+  [
+   "800, 700, ?, 500",
+   "600",
+   [
+    "690",
+    "650",
+    "800"
+   ],
+   "Aici numărăm înapoi din 100 în 100."
+  ],
+  [
+   "500, 400, ?, 200",
+   "300",
+   [
+    "390",
+    "350",
+    "500"
+   ],
+   "Aici numărăm înapoi din 100 în 100."
+  ],
+  [
+   "Câte zeci are în total 100?",
+   "10",
+   [
+    "1",
+    "100",
+    "20"
+   ],
+   "O sută are 10 zeci, deci 100 are 10 zeci."
+  ],
+  [
+   "Câte zeci are în total 200?",
+   "20",
+   [
+    "2",
+    "200",
+    "30"
+   ],
+   "O sută are 10 zeci, deci 200 are 20 zeci."
+  ],
+  [
+   "Câte zeci are în total 300?",
+   "30",
+   [
+    "3",
+    "300",
+    "40"
+   ],
+   "O sută are 10 zeci, deci 300 are 30 zeci."
+  ],
+  [
+   "Câte zeci are în total 500?",
+   "50",
+   [
+    "5",
+    "500",
+    "60"
+   ],
+   "O sută are 10 zeci, deci 500 are 50 zeci."
+  ],
+  [
+   "Câte zeci are în total 700?",
+   "70",
+   [
+    "7",
+    "700",
+    "80"
+   ],
+   "O sută are 10 zeci, deci 700 are 70 zeci."
+  ],
+  [
+   "Câte zeci are în total 900?",
+   "90",
+   [
+    "9",
+    "900",
+    "100"
+   ],
+   "O sută are 10 zeci, deci 900 are 90 zeci."
+  ],
+  [
+   "Care sută întreagă este cea mai mare: 500, 800, 300, 700?",
+   "800",
+   [
+    "500",
+    "300",
+    "700"
+   ],
+   "Comparăm numărul de sute."
+  ],
+  [
+   "Care sută întreagă este cea mai mare: 300, 400, 500, 900?",
+   "900",
+   [
+    "300",
+    "400",
+    "500"
+   ],
+   "Comparăm numărul de sute."
+  ],
+  [
+   "Care sută întreagă este cea mai mare: 900, 600, 200, 800?",
+   "900",
+   [
+    "600",
+    "200",
+    "800"
+   ],
+   "Comparăm numărul de sute."
+  ],
+  [
+   "Care sută întreagă este cea mai mare: 700, 900, 400, 300?",
+   "900",
+   [
+    "700",
+    "400",
+    "300"
+   ],
+   "Comparăm numărul de sute."
+  ],
+  [
+   "Care sută întreagă este cea mai mare: 800, 700, 200, 300?",
+   "800",
+   [
+    "700",
+    "200",
+    "300"
+   ],
+   "Comparăm numărul de sute."
+  ],
+  [
+   "Care sută întreagă este cea mai mare: 100, 900, 700, 400?",
+   "900",
+   [
+    "100",
+    "700",
+    "400"
+   ],
+   "Comparăm numărul de sute."
+  ],
+  [
+   "Care sută întreagă este cea mai mare: 100, 900, 300, 600?",
+   "900",
+   [
+    "100",
+    "300",
+    "600"
+   ],
+   "Comparăm numărul de sute."
+  ],
+  [
+   "Care sută întreagă este cea mai mare: 800, 200, 900, 400?",
+   "900",
+   [
+    "800",
+    "200",
+    "400"
+   ],
+   "Comparăm numărul de sute."
+  ],
+  [
+   "Care sută întreagă este cea mai mică: 800, 100, 700, 500?",
+   "100",
+   [
+    "800",
+    "700",
+    "500"
+   ],
+   "Comparăm numărul de sute."
+  ],
+  [
+   "Care sută întreagă este cea mai mică: 100, 600, 300, 500?",
+   "100",
+   [
+    "600",
+    "300",
+    "500"
+   ],
+   "Comparăm numărul de sute."
+  ],
+  [
+   "Care sută întreagă este cea mai mică: 800, 900, 400, 600?",
+   "400",
+   [
+    "800",
+    "900",
+    "600"
+   ],
+   "Comparăm numărul de sute."
+  ],
+  [
+   "Care sută întreagă este cea mai mică: 400, 800, 200, 300?",
+   "200",
+   [
+    "400",
+    "800",
+    "300"
+   ],
+   "Comparăm numărul de sute."
+  ],
+  [
+   "Care sută întreagă este cea mai mică: 300, 600, 500, 200?",
+   "200",
+   [
+    "300",
+    "600",
+    "500"
+   ],
+   "Comparăm numărul de sute."
+  ],
+  [
+   "Ce sută întreagă stă între 100 și 300?",
+   "200",
+   [
+    "110",
+    "250",
+    "400"
+   ],
+   "Numărăm din sută în sută: 100, 200, 300, …, 1000."
+  ],
+  [
+   "Ce sută întreagă stă între 300 și 500?",
+   "400",
+   [
+    "310",
+    "450",
+    "600"
+   ],
+   "Numărăm din sută în sută: 100, 200, 300, …, 1000."
+  ],
+  [
+   "Ce sută întreagă stă între 500 și 700?",
+   "600",
+   [
+    "510",
+    "650",
+    "800"
+   ],
+   "Numărăm din sută în sută: 100, 200, 300, …, 1000."
+  ],
+  [
+   "Ce sută întreagă stă între 700 și 900?",
+   "800",
+   [
+    "710",
+    "850",
+    "1000"
+   ],
+   "Numărăm din sută în sută: 100, 200, 300, …, 1000."
+  ],
+  [
+   "Ce sută întreagă stă între 200 și 400?",
+   "300",
+   [
+    "210",
+    "350",
+    "500"
+   ],
+   "Numărăm din sută în sută: 100, 200, 300, …, 1000."
+  ],
+  [
+   "Ce sută întreagă stă între 600 și 800?",
+   "700",
+   [
+    "610",
+    "750",
+    "900"
+   ],
+   "Numărăm din sută în sută: 100, 200, 300, …, 1000."
+  ],
+  [
+   "Bunica are 3 bancnote de 100 de lei. Câți lei are?",
+   "300",
+   [
+    "30",
+    "103",
+    "400"
+   ],
+   "Numărăm din 100 în 100 de 3 ori: 300.",
+   "💵"
+  ],
+  [
+   "Bunica are 5 bancnote de 100 de lei. Câți lei are?",
+   "500",
+   [
+    "50",
+    "105",
+    "600"
+   ],
+   "Numărăm din 100 în 100 de 5 ori: 500.",
+   "💵"
+  ],
+  [
+   "Bunica are 2 bancnote de 100 de lei. Câți lei are?",
+   "200",
+   [
+    "20",
+    "102",
+    "300"
+   ],
+   "Numărăm din 100 în 100 de 2 ori: 200.",
+   "💵"
+  ],
+  [
+   "Bunica are 8 bancnote de 100 de lei. Câți lei are?",
+   "800",
+   [
+    "80",
+    "108",
+    "900"
+   ],
+   "Numărăm din 100 în 100 de 8 ori: 800.",
+   "💵"
+  ],
+  [
+   "Bunica are 6 bancnote de 100 de lei. Câți lei are?",
+   "600",
+   [
+    "60",
+    "106",
+    "700"
+   ],
+   "Numărăm din 100 în 100 de 6 ori: 600.",
+   "💵"
+  ],
+  [
+   "Bunica are 4 bancnote de 100 de lei. Câți lei are?",
+   "400",
+   [
+    "40",
+    "104",
+    "500"
+   ],
+   "Numărăm din 100 în 100 de 4 ori: 400.",
+   "💵"
+  ],
+  [
+   "Câte bancnote de 100 de lei fac 700 de lei?",
+   "7",
+   [
+    "70",
+    "700",
+    "8"
+   ],
+   "700 = 7 sute.",
+   "💵"
+  ],
+  [
+   "Câte bancnote de 100 de lei fac 400 de lei?",
+   "4",
+   [
+    "40",
+    "400",
+    "5"
+   ],
+   "400 = 4 sute.",
+   "💵"
+  ],
+  [
+   "Câte bancnote de 100 de lei fac 900 de lei?",
+   "9",
+   [
+    "90",
+    "900",
+    "10"
+   ],
+   "900 = 9 sute.",
+   "💵"
+  ],
+  [
+   "Câte bancnote de 100 de lei fac 300 de lei?",
+   "3",
+   [
+    "30",
+    "300",
+    "4"
+   ],
+   "300 = 3 sute.",
+   "💵"
+  ],
+  [
+   "Cum se scrie cu litere numărul 1000?",
+   "o mie",
+   [
+    "o sută",
+    "un mie",
+    "zece mii"
+   ],
+   "1000 se citește „o mie”."
+  ],
+  [
+   "Cum se scrie cu litere numărul 800?",
+   "opt sute",
+   [
+    "opt sută",
+    "optzeci",
+    "opt mii"
+   ],
+   "Sutele întregi: o sută, două sute, trei sute…"
+  ],
+  [
+   "Cum se scrie cu litere numărul 500?",
+   "cinci sute",
+   [
+    "cinci sută",
+    "cincizeci",
+    "cinci mii"
+   ],
+   "Sutele întregi: o sută, două sute, trei sute…"
+  ],
+  [
+   "Cum se scrie cu litere numărul 200?",
+   "două sute",
+   [
+    "doi sute",
+    "douăzeci",
+    "doi mii"
+   ],
+   "Sutele întregi: o sută, două sute, trei sute…"
+  ],
+  [
+   "Cum se scrie cu litere numărul 900?",
+   "nouă sute",
+   [
+    "nouă sută",
+    "nouăzeci",
+    "nouă mii"
+   ],
+   "Sutele întregi: o sută, două sute, trei sute…"
+  ],
+  [
+   "Ce număr are 6 sute, 0 zeci și 0 unități?",
+   "600",
+   [
+    "60",
+    "6",
+    "606"
+   ],
+   "6 sute întregi: 600."
+  ],
+  [
+   "Ce număr are 9 sute, 0 zeci și 0 unități?",
+   "900",
+   [
+    "90",
+    "9",
+    "909"
+   ],
+   "9 sute întregi: 900."
+  ],
+  [
+   "Care număr NU este o sută întreagă?",
+   "450",
+   [
+    "400",
+    "500",
+    "900"
+   ],
+   "Sutele întregi se termină cu două cifre zero."
+  ],
+  [
+   "Care număr NU este o sută întreagă?",
+   "330",
+   [
+    "300",
+    "700",
+    "200"
+   ],
+   "Sutele întregi se termină cu 00."
+  ],
+  [
+   "Care număr NU este o sută întreagă?",
+   "909",
+   [
+    "900",
+    "800",
+    "100"
+   ],
+   "909 are 9 unități, deci nu e sută întreagă."
+  ],
+  [
+   "După 900, din 100 în 100, vine 1000.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "9 sute și încă o sută fac 10 sute, adică 1000."
+  ],
+  [
+   "Între 300 și 500 se află suta întreagă 400.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "300, 400, 500."
+  ],
+  [
+   "800 este mai mic decât 600.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "8 sute sunt mai multe decât 6 sute."
+  ],
+  [
+   "Numărul 100 se citește „unu sută”.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Spunem „o sută”."
+  ]
+ ],
+ "greu": [
+  [
+   "Câte sute mai trebuie adăugate la 300 ca să ajungem la 1000?",
+   "7",
+   [
+    "3",
+    "8",
+    "6"
+   ],
+   "De la 300 la 1000 mai sunt 7 sute."
+  ],
+  [
+   "Câte sute mai trebuie adăugate la 600 ca să ajungem la 1000?",
+   "4",
+   [
+    "6",
+    "5",
+    "3"
+   ],
+   "De la 600 la 1000 mai sunt 4 sute."
+  ],
+  [
+   "Câte sute mai trebuie adăugate la 200 ca să ajungem la 1000?",
+   "8",
+   [
+    "2",
+    "9",
+    "7"
+   ],
+   "De la 200 la 1000 mai sunt 8 sute."
+  ],
+  [
+   "Câte sute mai trebuie adăugate la 800 ca să ajungem la 1000?",
+   "2",
+   [
+    "8",
+    "3",
+    "1"
+   ],
+   "De la 800 la 1000 mai sunt 2 sute."
+  ],
+  [
+   "Câte sute mai trebuie adăugate la 400 ca să ajungem la 1000?",
+   "6",
+   [
+    "4",
+    "7",
+    "5"
+   ],
+   "De la 400 la 1000 mai sunt 6 sute."
+  ],
+  [
+   "Câte sute mai trebuie adăugate la 100 ca să ajungem la 1000?",
+   "9",
+   [
+    "1",
+    "10",
+    "8"
+   ],
+   "De la 100 la 1000 mai sunt 9 sute."
+  ],
+  [
+   "Numărăm din 100 în 100, începând cu 200. Al patrulea număr spus este…",
+   "500",
+   [
+    "600",
+    "400",
+    "240"
+   ],
+   "200, 300, 400, 500."
+  ],
+  [
+   "Numărăm din 100 în 100, începând cu 100. Al cincilea număr spus este…",
+   "500",
+   [
+    "600",
+    "400",
+    "150"
+   ],
+   "100, 200, 300, 400, 500."
+  ],
+  [
+   "Numărăm din 100 în 100, începând cu 300. Al treilea număr spus este…",
+   "500",
+   [
+    "600",
+    "400",
+    "330"
+   ],
+   "300, 400, 500."
+  ],
+  [
+   "Numărăm din 100 în 100, începând cu 400. Al șaselea număr spus este…",
+   "900",
+   [
+    "1000",
+    "800",
+    "460"
+   ],
+   "400, 500, 600, 700, 800, 900."
+  ],
+  [
+   "Numărăm din 100 în 100, începând cu 500. Al patrulea număr spus este…",
+   "800",
+   [
+    "900",
+    "700",
+    "540"
+   ],
+   "500, 600, 700, 800."
+  ],
+  [
+   "Câte sute întregi sunt între 250 și 650?",
+   "4",
+   [
+    "5",
+    "3",
+    "6"
+   ],
+   "Ele sunt: 300, 400, 500, 600."
+  ],
+  [
+   "Câte sute întregi sunt între 120 și 480?",
+   "3",
+   [
+    "4",
+    "2",
+    "5"
+   ],
+   "Ele sunt: 200, 300, 400."
+  ],
+  [
+   "Câte sute întregi sunt între 310 și 790?",
+   "4",
+   [
+    "5",
+    "3",
+    "6"
+   ],
+   "Ele sunt: 400, 500, 600, 700."
+  ],
+  [
+   "Câte sute întregi sunt între 50 și 450?",
+   "4",
+   [
+    "5",
+    "3",
+    "6"
+   ],
+   "Ele sunt: 100, 200, 300, 400."
+  ],
+  [
+   "Câte sute întregi sunt între 470 și 930?",
+   "5",
+   [
+    "6",
+    "4",
+    "7"
+   ],
+   "Ele sunt: 500, 600, 700, 800, 900."
+  ],
+  [
+   "Andrei are 6 bancnote de 100 de lei. Primește încă 3. Câți lei are acum?",
+   "900",
+   [
+    "90",
+    "603",
+    "1000"
+   ],
+   "6 + 3 = 9 sute, adică 900 de lei.",
+   "💵"
+  ],
+  [
+   "Andrei are 4 bancnote de 100 de lei. Primește încă 5. Câți lei are acum?",
+   "900",
+   [
+    "90",
+    "405",
+    "1000"
+   ],
+   "4 + 5 = 9 sute, adică 900 de lei.",
+   "💵"
+  ],
+  [
+   "Andrei are 2 bancnote de 100 de lei. Primește încă 7. Câți lei are acum?",
+   "900",
+   [
+    "90",
+    "207",
+    "1000"
+   ],
+   "2 + 7 = 9 sute, adică 900 de lei.",
+   "💵"
+  ],
+  [
+   "Andrei are 5 bancnote de 100 de lei. Primește încă 2. Câți lei are acum?",
+   "700",
+   [
+    "70",
+    "502",
+    "800"
+   ],
+   "5 + 2 = 7 sute, adică 700 de lei.",
+   "💵"
+  ],
+  [
+   "Mama are 9 bancnote de 100 de lei. Cheltuie 4. Câți lei îi rămân?",
+   "500",
+   [
+    "50",
+    "400",
+    "600"
+   ],
+   "9 − 4 = 5 sute: 500 de lei.",
+   "💵"
+  ],
+  [
+   "Mama are 7 bancnote de 100 de lei. Cheltuie 2. Câți lei îi rămân?",
+   "500",
+   [
+    "50",
+    "900",
+    "400"
+   ],
+   "7 − 2 = 5 sute: 500 de lei.",
+   "💵"
+  ],
+  [
+   "Mama are 8 bancnote de 100 de lei. Cheltuie 5. Câți lei îi rămân?",
+   "300",
+   [
+    "30",
+    "200",
+    "400"
+   ],
+   "8 − 5 = 3 sute: 300 de lei.",
+   "💵"
+  ],
+  [
+   "O cutie are 100 de creioane. Câte creioane sunt în 8 cutii?",
+   "800",
+   [
+    "80",
+    "108",
+    "700"
+   ],
+   "Numărăm din 100 în 100 de 8 ori.",
+   "✏️"
+  ],
+  [
+   "O cutie are 100 de creioane. Câte creioane sunt în 3 cutii?",
+   "300",
+   [
+    "30",
+    "103",
+    "200"
+   ],
+   "Numărăm din 100 în 100 de 3 ori.",
+   "✏️"
+  ],
+  [
+   "O cutie are 100 de creioane. Câte creioane sunt în 6 cutii?",
+   "600",
+   [
+    "60",
+    "106",
+    "500"
+   ],
+   "Numărăm din 100 în 100 de 6 ori.",
+   "✏️"
+  ],
+  [
+   "Un pachet are 100 de foi. Câte foi au 10 pachete?",
+   "1000",
+   [
+    "100",
+    "110",
+    "900"
+   ],
+   "10 sute fac 1000.",
+   "📄"
+  ],
+  [
+   "40 de zeci = ?",
+   "400",
+   [
+    "40",
+    "50",
+    "410"
+   ],
+   "10 zeci fac o sută, deci 40 de zeci fac 4 sute."
+  ],
+  [
+   "60 de zeci = ?",
+   "600",
+   [
+    "60",
+    "70",
+    "610"
+   ],
+   "10 zeci fac o sută, deci 60 de zeci fac 6 sute."
+  ],
+  [
+   "30 de zeci = ?",
+   "300",
+   [
+    "30",
+    "40",
+    "310"
+   ],
+   "10 zeci fac o sută, deci 30 de zeci fac 3 sute."
+  ],
+  [
+   "90 de zeci = ?",
+   "900",
+   [
+    "90",
+    "100",
+    "910"
+   ],
+   "10 zeci fac o sută, deci 90 de zeci fac 9 sute."
+  ],
+  [
+   "70 de zeci = ?",
+   "700",
+   [
+    "70",
+    "80",
+    "710"
+   ],
+   "10 zeci fac o sută, deci 70 de zeci fac 7 sute."
+  ],
+  [
+   "Câte zeci are în total 800?",
+   "80",
+   [
+    "8",
+    "800",
+    "90"
+   ],
+   "Fiecare sută are 10 zeci."
+  ],
+  [
+   "Câte sute sunt în 1000?",
+   "10",
+   [
+    "100",
+    "1",
+    "9"
+   ],
+   "10 sute fac 1000."
+  ],
+  [
+   "Câte zeci sunt în 1000?",
+   "100",
+   [
+    "10",
+    "1000",
+    "1"
+   ],
+   "1000 are 10 sute, iar fiecare sută are 10 zeci."
+  ],
+  [
+   "Ordonează crescător (de la mic la mare): 900, 800, 700.",
+   "700, 800, 900",
+   [
+    "900, 800, 700",
+    "800, 900, 700",
+    "900, 700, 800"
+   ],
+   "Crescător: de la cel mai mic la cel mai mare."
+  ],
+  [
+   "Ordonează crescător (de la mic la mare): 200, 900, 700.",
+   "200, 700, 900",
+   [
+    "900, 700, 200",
+    "200, 900, 700",
+    "900, 200, 700"
+   ],
+   "Crescător: de la cel mai mic la cel mai mare."
+  ],
+  [
+   "Ordonează crescător (de la mic la mare): 200, 700, 400.",
+   "200, 400, 700",
+   [
+    "700, 400, 200",
+    "200, 700, 400",
+    "700, 200, 400"
+   ],
+   "Crescător: de la cel mai mic la cel mai mare."
+  ],
+  [
+   "Ordonează crescător (de la mic la mare): 700, 500, 900.",
+   "500, 700, 900",
+   [
+    "900, 700, 500",
+    "700, 500, 900",
+    "700, 900, 500"
+   ],
+   "Crescător: de la cel mai mic la cel mai mare."
+  ],
+  [
+   "Ordonează crescător (de la mic la mare): 500, 700, 300.",
+   "300, 500, 700",
+   [
+    "700, 500, 300",
+    "500, 700, 300",
+    "500, 300, 700"
+   ],
+   "Crescător: de la cel mai mic la cel mai mare."
+  ],
+  [
+   "Ordonează crescător (de la mic la mare): 400, 900, 100.",
+   "100, 400, 900",
+   [
+    "900, 400, 100",
+    "400, 900, 100",
+    "400, 100, 900"
+   ],
+   "Crescător: de la cel mai mic la cel mai mare."
+  ],
+  [
+   "Ordonează descrescător (de la mare la mic): 800, 400, 300.",
+   "800, 400, 300",
+   [
+    "300, 400, 800",
+    "400, 800, 300",
+    "300, 800, 400"
+   ],
+   "Descrescător: de la cel mai mare la cel mai mic."
+  ],
+  [
+   "Ordonează descrescător (de la mare la mic): 100, 700, 800.",
+   "800, 700, 100",
+   [
+    "100, 700, 800",
+    "700, 100, 800",
+    "800, 100, 700"
+   ],
+   "Descrescător: de la cel mai mare la cel mai mic."
+  ],
+  [
+   "Ordonează descrescător (de la mare la mic): 500, 300, 100.",
+   "500, 300, 100",
+   [
+    "100, 300, 500",
+    "300, 500, 100",
+    "100, 500, 300"
+   ],
+   "Descrescător: de la cel mai mare la cel mai mic."
+  ],
+  [
+   "Ordonează descrescător (de la mare la mic): 500, 300, 400.",
+   "500, 400, 300",
+   [
+    "300, 400, 500",
+    "500, 300, 400",
+    "300, 500, 400"
+   ],
+   "Descrescător: de la cel mai mare la cel mai mic."
+  ],
+  [
+   "Ce număr urmează? 100, 300, 500, ?",
+   "700",
+   [
+    "800",
+    "600",
+    "900"
+   ],
+   "Aici pasul este de 200."
+  ],
+  [
+   "Ce număr urmează? 200, 400, 600, ?",
+   "800",
+   [
+    "900",
+    "700",
+    "1000"
+   ],
+   "Aici pasul este de 200."
+  ],
+  [
+   "Ce număr urmează? 1000, 800, 600, ?",
+   "400",
+   [
+    "500",
+    "300",
+    "600"
+   ],
+   "Aici pasul este de 200."
+  ],
+  [
+   "Ce număr urmează? 900, 700, 500, ?",
+   "300",
+   [
+    "400",
+    "200",
+    "500"
+   ],
+   "Aici pasul este de 200."
+  ],
+  [
+   "Care este cea mai mare sută întreagă mai mică decât 1000?",
+   "900",
+   [
+    "1000",
+    "990",
+    "800"
+   ],
+   "Înainte de 1000, din 100 în 100, vine 900."
+  ],
+  [
+   "Ce număr are 10 sute?",
+   "1000",
+   [
+    "100",
+    "10",
+    "900"
+   ],
+   "10 sute = 1000."
+  ],
+  [
+   "Ioana are 300 de timbre, iar Radu are cu 200 mai multe. Câte timbre are Radu?",
+   "500",
+   [
+    "100",
+    "200",
+    "600"
+   ],
+   "300 + 200 = 500.",
+   "📮"
+  ],
+  [
+   "Un magazin a primit 800 de caiete și a vândut 500. Câte caiete au rămas?",
+   "300",
+   [
+    "1300",
+    "200",
+    "500"
+   ],
+   "8 sute − 5 sute = 3 sute.",
+   "📓"
+  ],
+  [
+   "Câte sute întregi sunt de la 100 la 1000, cu tot cu ele?",
+   "10",
+   [
+    "9",
+    "11",
+    "100"
+   ],
+   "100, 200, …, 900, 1000: zece numere."
+  ],
+  [
+   "Cu cât este mai mare 900 decât 600?",
+   "300",
+   [
+    "1500",
+    "200",
+    "30"
+   ],
+   "9 sute − 6 sute = 3 sute."
+  ],
+  [
+   "30 de zeci fac 300.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "10 zeci = 100, deci 30 de zeci = 300."
+  ],
+  [
+   "5 sute și 5 sute fac 1000.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "5 + 5 = 10 sute = 1000."
+  ],
+  [
+   "Între 200 și 600 sunt cinci sute întregi.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Între ele sunt doar 300, 400 și 500."
+  ]
+ ]
+}

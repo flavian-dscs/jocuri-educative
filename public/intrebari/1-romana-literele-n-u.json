@@ -459,70 +459,37 @@
    "„unde” începe cu u."
   ],
   [
-   "🎈 Ce literă lipsește: balo_?",
-   "n",
-   [
-    "u",
-    "m",
-    "a"
-   ],
-   "Cuvântul este „balon”: lipsește litera n.",
-   "🎈"
-  ],
-  [
-   "🐺 Ce literă lipsește: l_p?",
+   "🧊 Ce literă lipsește: c_b?",
    "u",
    [
     "n",
     "m",
-    "v"
-   ],
-   "Cuvântul este „lup”: lipsește litera u.",
-   "🐺"
-  ],
-  [
-   "☂️ Ce literă lipsește: _mbrelă?",
-   "u",
-   [
-    "a",
-    "n",
-    "m"
-   ],
-   "Cuvântul este „umbrelă”: lipsește litera u.",
-   "☂️"
-  ],
-  [
-   "🌰 Ce literă lipsește: n_că?",
-   "u",
-   [
-    "v",
-    "m",
     "a"
    ],
-   "Cuvântul este „nucă”: lipsește litera u.",
-   "🌰"
+   "Cuvântul este „cub”: lipsește litera u.",
+   "🧊"
+  ],
+  [
+   "🐻 Ce literă lipsește: _rs?",
+   "u",
+   [
+    "m",
+    "n",
+    "a"
+   ],
+   "Cuvântul este „urs”: lipsește litera u.",
+   "🐻"
   ],
   [
    "☁️ Ce literă lipsește: _or?",
    "n",
    [
+    "a",
     "h",
-    "u",
-    "a"
+    "u"
    ],
    "Cuvântul este „nor”: lipsește litera n.",
    "☁️"
-  ],
-  [
-   "🚪 Ce literă lipsește: _șă?",
-   "u",
-   [
-    "m",
-    "v",
-    "n"
-   ],
-   "Cuvântul este „ușă”: lipsește litera u.",
-   "🚪"
   ],
   [
    "👂 Ce literă lipsește: _reche?",
@@ -530,21 +497,54 @@
    [
     "a",
     "m",
-    "v"
+    "n"
    ],
    "Cuvântul este „ureche”: lipsește litera u.",
    "👂"
   ],
   [
-   "🪙 Ce literă lipsește: ba_?",
-   "n",
+   "☂️ Ce literă lipsește: _mbrelă?",
+   "u",
    [
-    "a",
-    "u",
+    "v",
+    "n",
     "m"
    ],
-   "Cuvântul este „ban”: lipsește litera n.",
-   "🪙"
+   "Cuvântul este „umbrelă”: lipsește litera u.",
+   "☂️"
+  ],
+  [
+   "🦉 Ce literă lipsește: b_fniță?",
+   "u",
+   [
+    "n",
+    "v",
+    "m"
+   ],
+   "Cuvântul este „bufniță”: lipsește litera u.",
+   "🦉"
+  ],
+  [
+   "🧈 Ce literă lipsește: _nt?",
+   "u",
+   [
+    "a",
+    "n",
+    "v"
+   ],
+   "Cuvântul este „unt”: lipsește litera u.",
+   "🧈"
+  ],
+  [
+   "🎵 Ce literă lipsește: m_zică?",
+   "u",
+   [
+    "v",
+    "n",
+    "a"
+   ],
+   "Cuvântul este „muzică”: lipsește litera u.",
+   "🎵"
   ],
   [
    "Citește silabele: u-na. Ce cuvânt obții?",
@@ -607,22 +607,21 @@
    "Lipim silabele: lu-nă, adică „lună”."
   ],
   [
-   "Adevărat sau fals? Cuvântul „ușă” începe cu sunetul n.",
+   "Adevărat sau fals? Cuvântul „ban” începe cu sunetul u.",
    "fals",
    [
     "adevărat"
    ],
-   "„ușă” începe cu u, nu cu n.",
-   "🚪"
+   "„ban” începe cu b, nu cu u.",
+   "🪙"
   ],
   [
-   "Adevărat sau fals? Cuvântul „umbrelă” începe cu sunetul u.",
-   "adevărat",
+   "Adevărat sau fals? Cuvântul „cană” începe cu sunetul u.",
+   "fals",
    [
-    "fals"
+    "adevărat"
    ],
-   "„umbrelă” începe cu u.",
-   "☂️"
+   "„cană” începe cu c, nu cu u."
   ]
  ],
  "normal": [
@@ -1135,9 +1134,9 @@
    "Care este prima silabă a cuvântului „mama”?",
    "ma",
    [
+    "mam",
     "m",
-    "am",
-    "mama"
+    "am"
    ],
    "Despărțim: ma-ma. Prima silabă este „ma”."
   ],
@@ -1145,9 +1144,9 @@
    "Care este prima silabă a cuvântului „nasture”?",
    "nas",
    [
-    "re",
     "na",
-    "tu"
+    "san",
+    "re"
    ],
    "Despărțim: nas-tu-re. Prima silabă este „nas”.",
    "🔘"
@@ -1156,9 +1155,9 @@
    "Care este prima silabă a cuvântului „camion”?",
    "ca",
    [
-    "c",
     "cami",
-    "ac"
+    "c",
+    "cam"
    ],
    "Despărțim: ca-mi-on. Prima silabă este „ca”.",
    "🚚"
@@ -1168,8 +1167,8 @@
    "nu",
    [
     "n",
-    "numă",
-    "mă"
+    "num",
+    "numă"
    ],
    "Despărțim: nu-mă-ră. Prima silabă este „nu”."
   ],
@@ -1177,9 +1176,9 @@
    "Care este prima silabă a cuvântului „muzică”?",
    "mu",
    [
-    "muzi",
-    "muz",
-    "m"
+    "um",
+    "m",
+    "zi"
    ],
    "Despărțim: mu-zi-că. Prima silabă este „mu”.",
    "🎵"
@@ -1189,55 +1188,55 @@
    "lu",
    [
     "nă",
-    "ul",
-    "lună"
+    "lun",
+    "ul"
    ],
    "Despărțim: lu-nă. Prima silabă este „lu”.",
    "🌙"
   ],
   [
-   "🧊 Ce literă lipsește: c_b?",
-   "u",
-   [
-    "m",
-    "a",
-    "n"
-   ],
-   "Cuvântul este „cub”: lipsește litera u.",
-   "🧊"
-  ],
-  [
-   "🐯 Ce literă lipsește: tigr_?",
-   "u",
-   [
-    "v",
-    "a",
-    "m"
-   ],
-   "Cuvântul este „tigru”: lipsește litera u.",
-   "🐯"
-  ],
-  [
-   "4️⃣ Ce literă lipsește: patr_?",
-   "u",
-   [
-    "v",
-    "m",
-    "n"
-   ],
-   "Cuvântul este „patru”: lipsește litera u.",
-   "4️⃣"
-  ],
-  [
-   "🌙 Ce literă lipsește: lu_ă?",
+   "🧈 Ce literă lipsește: u_t?",
    "n",
    [
-    "u",
+    "a",
     "m",
-    "h"
+    "u"
    ],
-   "Cuvântul este „lună”: lipsește litera n.",
-   "🌙"
+   "Cuvântul este „unt”: lipsește litera n.",
+   "🧈"
+  ],
+  [
+   "🔘 Ce literă lipsește: nast_re?",
+   "u",
+   [
+    "n",
+    "v",
+    "m"
+   ],
+   "Cuvântul este „nasture”: lipsește litera u.",
+   "🔘"
+  ],
+  [
+   "⛰️ Ce literă lipsește: m_nte?",
+   "u",
+   [
+    "n",
+    "m",
+    "v"
+   ],
+   "Cuvântul este „munte”: lipsește litera u.",
+   "⛰️"
+  ],
+  [
+   "🍞 Ce literă lipsește: pâi_e?",
+   "n",
+   [
+    "h",
+    "u",
+    "m"
+   ],
+   "Cuvântul este „pâine”: lipsește litera n.",
+   "🍞"
   ],
   [
    "Citește silabele: pi-an. Ce cuvânt obții?",
@@ -1512,7 +1511,104 @@
    "„măr” nu începe cu n; celelalte da."
   ],
   [
-   "Așază silabele în ordine: că – zi – mu. Ce cuvânt obții?",
+   "Așază silabele în ordine: me – nu. Ce cuvânt obții?",
+   "nume",
+   [
+    "menu",
+    "nucă",
+    "pian"
+   ],
+   "Ordinea bună este nu-me: „nume”."
+  ],
+  [
+   "Așază silabele în ordine: te – mun. Ce cuvânt obții?",
+   "munte",
+   [
+    "temun",
+    "bufniță",
+    "pâine"
+   ],
+   "Ordinea bună este mun-te: „munte”.",
+   "⛰️"
+  ],
+  [
+   "Așază silabele în ordine: că – nu. Ce cuvânt obții?",
+   "nucă",
+   [
+    "cănu",
+    "bufniță",
+    "unde"
+   ],
+   "Ordinea bună este nu-că: „nucă”.",
+   "🌰"
+  ],
+  [
+   "Așază silabele în ordine: ne – pâi. Ce cuvânt obții?",
+   "pâine",
+   [
+    "nepâi",
+    "patru",
+    "numără"
+   ],
+   "Ordinea bună este pâi-ne: „pâine”.",
+   "🍞"
+  ],
+  [
+   "Așază silabele în ordine: na – u. Ce cuvânt obții?",
+   "una",
+   [
+    "nau",
+    "bufniță",
+    "muzică"
+   ],
+   "Ordinea bună este u-na: „una”."
+  ],
+  [
+   "Așază silabele în ordine: lon – ba. Ce cuvânt obții?",
+   "balon",
+   [
+    "lonba",
+    "unde",
+    "umbrelă"
+   ],
+   "Ordinea bună este ba-lon: „balon”.",
+   "🎈"
+  ],
+  [
+   "Așază silabele în ordine: che – re – u. Ce cuvânt obții?",
+   "ureche",
+   [
+    "cheure",
+    "recheu",
+    "chereu"
+   ],
+   "Ordinea bună este u-re-che: „ureche”.",
+   "👂"
+  ],
+  [
+   "Așază silabele în ordine: nă – lu. Ce cuvânt obții?",
+   "lună",
+   [
+    "nălu",
+    "ureche",
+    "cană"
+   ],
+   "Ordinea bună este lu-nă: „lună”.",
+   "🌙"
+  ],
+  [
+   "Așază silabele în ordine: tu – re – nas. Ce cuvânt obții?",
+   "nasture",
+   [
+    "renastu",
+    "tunasre",
+    "nasretu"
+   ],
+   "Ordinea bună este nas-tu-re: „nasture”.",
+   "🔘"
+  ],
+  [
+   "Așază silabele în ordine: zi – că – mu. Ce cuvânt obții?",
    "muzică",
    [
     "zimucă",
@@ -1523,118 +1619,14 @@
    "🎵"
   ],
   [
-   "Așază silabele în ordine: ma – ma. Ce cuvânt obții?",
-   "mama",
-   [
-    "nasture",
-    "ureche",
-    "camion"
-   ],
-   "Ordinea bună este ma-ma: „mama”."
-  ],
-  [
-   "Așază silabele în ordine: că – nu. Ce cuvânt obții?",
-   "nucă",
-   [
-    "cănu",
-    "umbrelă",
-    "nasture"
-   ],
-   "Ordinea bună este nu-că: „nucă”.",
-   "🌰"
-  ],
-  [
-   "Așază silabele în ordine: de – un. Ce cuvânt obții?",
-   "unde",
-   [
-    "deun",
-    "munte",
-    "nucă"
-   ],
-   "Ordinea bună este un-de: „unde”."
-  ],
-  [
-   "Așază silabele în ordine: tu – re – nas. Ce cuvânt obții?",
-   "nasture",
-   [
-    "renastu",
-    "retunas",
-    "tunasre"
-   ],
-   "Ordinea bună este nas-tu-re: „nasture”.",
-   "🔘"
-  ],
-  [
-   "Așază silabele în ordine: na – A. Ce cuvânt obții?",
-   "Ana",
-   [
-    "naA",
-    "mama",
-    "ușă"
-   ],
-   "Ordinea bună este A-na: „Ana”."
-  ],
-  [
-   "Așază silabele în ordine: na – u. Ce cuvânt obții?",
-   "una",
-   [
-    "nau",
-    "nasture",
-    "nume"
-   ],
-   "Ordinea bună este u-na: „una”."
-  ],
-  [
-   "Așază silabele în ordine: an – pi. Ce cuvânt obții?",
-   "pian",
-   [
-    "anpi",
-    "umbrelă",
-    "ușă"
-   ],
-   "Ordinea bună este pi-an: „pian”.",
-   "🎹"
-  ],
-  [
-   "Așază silabele în ordine: nă – ca. Ce cuvânt obții?",
-   "cană",
-   [
-    "năca",
-    "lună",
-    "pâine"
-   ],
-   "Ordinea bună este ca-nă: „cană”."
-  ],
-  [
-   "Așază silabele în ordine: nă – lu. Ce cuvânt obții?",
-   "lună",
-   [
-    "nălu",
-    "umbrelă",
-    "patru"
-   ],
-   "Ordinea bună este lu-nă: „lună”.",
-   "🌙"
-  ],
-  [
-   "Câte litere are cuvântul „mama”?",
+   "Câte litere are cuvântul „nume”?",
    "patru",
    [
     "trei",
     "cinci",
     "două"
    ],
-   "Numărăm: m-a-m-a. Sunt patru litere."
-  ],
-  [
-   "Câte litere are cuvântul „cană”?",
-   "patru",
-   [
-    "trei",
-    "cinci",
-    "două"
-   ],
-   "Numărăm: c-a-n-ă. Sunt patru litere."
+   "Numărăm: n-u-m-e. Sunt patru litere."
   ],
   [
    "Câte litere are cuvântul „nucă”?",
@@ -1648,58 +1640,67 @@
    "🌰"
   ],
   [
-   "Câte litere are cuvântul „umbrelă”?",
-   "șapte",
-   [
-    "șase",
-    "opt",
-    "cinci"
-   ],
-   "Numărăm: u-m-b-r-e-l-ă. Sunt șapte litere.",
-   "☂️"
-  ],
-  [
-   "Câte litere are cuvântul „nume”?",
-   "patru",
-   [
-    "trei",
-    "cinci",
-    "două"
-   ],
-   "Numărăm: n-u-m-e. Sunt patru litere."
-  ],
-  [
-   "Câte litere are cuvântul „nasture”?",
-   "șapte",
-   [
-    "șase",
-    "opt",
-    "cinci"
-   ],
-   "Numărăm: n-a-s-t-u-r-e. Sunt șapte litere.",
-   "🔘"
-  ],
-  [
-   "Câte litere are cuvântul „camion”?",
-   "șase",
-   [
-    "cinci",
-    "șapte",
-    "patru"
-   ],
-   "Numărăm: c-a-m-i-o-n. Sunt șase litere.",
-   "🚚"
-  ],
-  [
-   "Câte litere are cuvântul „pâine”?",
+   "Câte litere are cuvântul „munte”?",
    "cinci",
    [
     "patru",
     "șase",
     "trei"
    ],
-   "Numărăm: p-â-i-n-e. Sunt cinci litere.",
-   "🍞"
+   "Numărăm: m-u-n-t-e. Sunt cinci litere.",
+   "⛰️"
+  ],
+  [
+   "Câte litere are cuvântul „lup”?",
+   "trei",
+   [
+    "două",
+    "patru",
+    "una"
+   ],
+   "Numărăm: l-u-p. Sunt trei litere.",
+   "🐺"
+  ],
+  [
+   "Câte litere are cuvântul „cană”?",
+   "patru",
+   [
+    "trei",
+    "cinci",
+    "două"
+   ],
+   "Numărăm: c-a-n-ă. Sunt patru litere."
+  ],
+  [
+   "Câte litere are cuvântul „numără”?",
+   "șase",
+   [
+    "cinci",
+    "șapte",
+    "patru"
+   ],
+   "Numărăm: n-u-m-ă-r-ă. Sunt șase litere."
+  ],
+  [
+   "Câte litere are cuvântul „mama”?",
+   "patru",
+   [
+    "trei",
+    "cinci",
+    "două"
+   ],
+   "Numărăm: m-a-m-a. Sunt patru litere."
+  ],
+  [
+   "Câte litere are cuvântul „muzică”?",
+   "șase",
+   [
+    "cinci",
+    "șapte",
+    "patru"
+   ],
+   "Numărăm: m-u-z-i-c-ă. Sunt șase litere.",
+   "🎵"
   ],
   [
    "Unde auzi sunetul u în cuvântul „munte”?",
@@ -1774,21 +1775,20 @@
    "„un” începe cu u."
   ],
   [
-   "Adevărat sau fals? Cuvântul „camion” începe cu sunetul u.",
-   "fals",
+   "Adevărat sau fals? Cuvântul „una” începe cu sunetul u.",
+   "adevărat",
    [
-    "adevărat"
+    "fals"
    ],
-   "„camion” începe cu c, nu cu u.",
-   "🚚"
+   "„una” începe cu u."
   ],
   [
    "Care este prima silabă a cuvântului „ureche”?",
    "u",
    [
+    "ur",
     "ua",
-    "ure",
-    "che"
+    "ure"
    ],
    "Despărțim: u-re-che. Prima silabă este „u”.",
    "👂"
@@ -1797,9 +1797,9 @@
    "Care este prima silabă a cuvântului „munte”?",
    "mun",
    [
-    "num",
     "te",
-    "munt"
+    "munt",
+    "mu"
    ],
    "Despărțim: mun-te. Prima silabă este „mun”.",
    "⛰️"
@@ -1808,9 +1808,9 @@
    "Care este prima silabă a cuvântului „una”?",
    "u",
    [
-    "un",
     "na",
-    "una"
+    "ua",
+    "un"
    ],
    "Despărțim: u-na. Prima silabă este „u”."
   ],
@@ -1825,25 +1825,26 @@
    "„carte” nu începe cu u; celelalte da."
   ],
   [
-   "Așază silabele în ordine: me – nu. Ce cuvânt obții?",
-   "nume",
+   "Așază silabele în ordine: an – pi. Ce cuvânt obții?",
+   "pian",
    [
-    "menu",
-    "ușă",
-    "numără"
+    "anpi",
+    "nasture",
+    "mama"
    ],
-   "Ordinea bună este nu-me: „nume”."
+   "Ordinea bună este pi-an: „pian”.",
+   "🎹"
   ],
   [
-   "Câte litere are cuvântul „nas”?",
+   "Câte litere are cuvântul „ban”?",
    "trei",
    [
     "două",
     "patru",
     "una"
    ],
-   "Numărăm: n-a-s. Sunt trei litere.",
-   "👃"
+   "Numărăm: b-a-n. Sunt trei litere.",
+   "🪙"
   ],
   [
    "Unde auzi sunetul u în cuvântul „bufniță”?",

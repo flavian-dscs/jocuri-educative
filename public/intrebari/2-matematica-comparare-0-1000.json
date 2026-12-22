@@ -1,0 +1,1700 @@
+{
+ "id": "2-matematica-comparare-0-1000",
+ "titlu": "Comparăm numerele până la 1000",
+ "clasa": 2,
+ "materie": "matematica",
+ "usor": [
+  [
+   "Care comparație este corectă?",
+   "425 > 12",
+   [
+    "425 < 12",
+    "425 = 12",
+    "12 > 425"
+   ],
+   "Numără cifrele. Apoi compară sutele; dacă sunt la fel, zecile; apoi unitățile."
+  ],
+  [
+   "Care comparație este corectă?",
+   "657 > 88",
+   [
+    "657 < 88",
+    "657 = 88",
+    "88 > 657"
+   ],
+   "Numără cifrele. Apoi compară sutele; dacă sunt la fel, zecile; apoi unitățile."
+  ],
+  [
+   "Care comparație este corectă?",
+   "300 > 22",
+   [
+    "300 < 22",
+    "300 = 22",
+    "22 > 300"
+   ],
+   "Numără cifrele. Apoi compară sutele; dacă sunt la fel, zecile; apoi unitățile."
+  ],
+  [
+   "Care comparație este corectă?",
+   "434 > 49",
+   [
+    "434 < 49",
+    "434 = 49",
+    "49 > 434"
+   ],
+   "Numără cifrele. Apoi compară sutele; dacă sunt la fel, zecile; apoi unitățile."
+  ],
+  [
+   "Care comparație este corectă?",
+   "29 < 169",
+   [
+    "29 > 169",
+    "29 = 169",
+    "169 < 29"
+   ],
+   "Numără cifrele. Apoi compară sutele; dacă sunt la fel, zecile; apoi unitățile."
+  ],
+  [
+   "Care comparație este corectă?",
+   "18 < 643",
+   [
+    "18 > 643",
+    "18 = 643",
+    "643 < 18"
+   ],
+   "Numără cifrele. Apoi compară sutele; dacă sunt la fel, zecile; apoi unitățile."
+  ],
+  [
+   "Care comparație este corectă?",
+   "26 < 967",
+   [
+    "26 > 967",
+    "26 = 967",
+    "967 < 26"
+   ],
+   "Numără cifrele. Apoi compară sutele; dacă sunt la fel, zecile; apoi unitățile."
+  ],
+  [
+   "Care comparație este corectă?",
+   "601 > 73",
+   [
+    "601 < 73",
+    "601 = 73",
+    "73 > 601"
+   ],
+   "Numără cifrele. Apoi compară sutele; dacă sunt la fel, zecile; apoi unitățile."
+  ],
+  [
+   "Care comparație este corectă?",
+   "75 < 619",
+   [
+    "75 > 619",
+    "75 = 619",
+    "619 < 75"
+   ],
+   "Numără cifrele. Apoi compară sutele; dacă sunt la fel, zecile; apoi unitățile."
+  ],
+  [
+   "Care comparație este corectă?",
+   "70 < 587",
+   [
+    "70 > 587",
+    "70 = 587",
+    "587 < 70"
+   ],
+   "Numără cifrele. Apoi compară sutele; dacă sunt la fel, zecile; apoi unitățile."
+  ],
+  [
+   "Care comparație este corectă?",
+   "689 < 891",
+   [
+    "689 > 891",
+    "689 = 891",
+    "891 < 689"
+   ],
+   "Numără cifrele. Apoi compară sutele; dacă sunt la fel, zecile; apoi unitățile."
+  ],
+  [
+   "Care comparație este corectă?",
+   "116 < 248",
+   [
+    "116 > 248",
+    "116 = 248",
+    "248 < 116"
+   ],
+   "Numără cifrele. Apoi compară sutele; dacă sunt la fel, zecile; apoi unitățile."
+  ],
+  [
+   "Care comparație este corectă?",
+   "123 < 325",
+   [
+    "123 > 325",
+    "123 = 325",
+    "325 < 123"
+   ],
+   "Numără cifrele. Apoi compară sutele; dacă sunt la fel, zecile; apoi unitățile."
+  ],
+  [
+   "Care comparație este corectă?",
+   "713 < 815",
+   [
+    "713 > 815",
+    "713 = 815",
+    "815 < 713"
+   ],
+   "Numără cifrele. Apoi compară sutele; dacă sunt la fel, zecile; apoi unitățile."
+  ],
+  [
+   "Care comparație este corectă?",
+   "644 > 285",
+   [
+    "644 < 285",
+    "644 = 285",
+    "285 > 644"
+   ],
+   "Numără cifrele. Apoi compară sutele; dacă sunt la fel, zecile; apoi unitățile."
+  ],
+  [
+   "Care comparație este corectă?",
+   "268 < 489",
+   [
+    "268 > 489",
+    "268 = 489",
+    "489 < 268"
+   ],
+   "Numără cifrele. Apoi compară sutele; dacă sunt la fel, zecile; apoi unitățile."
+  ],
+  [
+   "Care comparație este corectă?",
+   "708 > 360",
+   [
+    "708 < 360",
+    "708 = 360",
+    "360 > 708"
+   ],
+   "Numără cifrele. Apoi compară sutele; dacă sunt la fel, zecile; apoi unitățile."
+  ],
+  [
+   "Care comparație este corectă?",
+   "314 < 684",
+   [
+    "314 > 684",
+    "314 = 684",
+    "684 < 314"
+   ],
+   "Numără cifrele. Apoi compară sutele; dacă sunt la fel, zecile; apoi unitățile."
+  ],
+  [
+   "Care comparație este corectă?",
+   "748 < 816",
+   [
+    "748 > 816",
+    "748 = 816",
+    "816 < 748"
+   ],
+   "Numără cifrele. Apoi compară sutele; dacă sunt la fel, zecile; apoi unitățile."
+  ],
+  [
+   "Care comparație este corectă?",
+   "485 < 905",
+   [
+    "485 > 905",
+    "485 = 905",
+    "905 < 485"
+   ],
+   "Numără cifrele. Apoi compară sutele; dacă sunt la fel, zecile; apoi unitățile."
+  ],
+  [
+   "Care număr este cel mai mare: 294, 783, 68, 144?",
+   "783",
+   [
+    "294",
+    "68",
+    "144"
+   ],
+   "Numără cifrele. Apoi compară sutele; dacă sunt la fel, zecile; apoi unitățile."
+  ],
+  [
+   "Care număr este cel mai mare: 24, 558, 258, 895?",
+   "895",
+   [
+    "24",
+    "558",
+    "258"
+   ],
+   "Numără cifrele. Apoi compară sutele; dacă sunt la fel, zecile; apoi unitățile."
+  ],
+  [
+   "Care număr este cel mai mare: 106, 820, 98, 297?",
+   "820",
+   [
+    "106",
+    "98",
+    "297"
+   ],
+   "Numără cifrele. Apoi compară sutele; dacă sunt la fel, zecile; apoi unitățile."
+  ],
+  [
+   "Care număr este cel mai mare: 837, 498, 506, 11?",
+   "837",
+   [
+    "498",
+    "506",
+    "11"
+   ],
+   "Numără cifrele. Apoi compară sutele; dacă sunt la fel, zecile; apoi unitățile."
+  ],
+  [
+   "Care număr este cel mai mare: 54, 456, 201, 946?",
+   "946",
+   [
+    "54",
+    "456",
+    "201"
+   ],
+   "Numără cifrele. Apoi compară sutele; dacă sunt la fel, zecile; apoi unitățile."
+  ],
+  [
+   "Care număr este cel mai mare: 77, 950, 395, 188?",
+   "950",
+   [
+    "77",
+    "395",
+    "188"
+   ],
+   "Numără cifrele. Apoi compară sutele; dacă sunt la fel, zecile; apoi unitățile."
+  ],
+  [
+   "Care număr este cel mai mare: 267, 12, 955, 875?",
+   "955",
+   [
+    "267",
+    "12",
+    "875"
+   ],
+   "Numără cifrele. Apoi compară sutele; dacă sunt la fel, zecile; apoi unitățile."
+  ],
+  [
+   "Care număr este cel mai mare: 56, 782, 215, 884?",
+   "884",
+   [
+    "56",
+    "782",
+    "215"
+   ],
+   "Numără cifrele. Apoi compară sutele; dacă sunt la fel, zecile; apoi unitățile."
+  ],
+  [
+   "Care număr este cel mai mic: 741, 563, 811, 615?",
+   "563",
+   [
+    "741",
+    "811",
+    "615"
+   ],
+   "Numără cifrele. Apoi compară sutele; dacă sunt la fel, zecile; apoi unitățile."
+  ],
+  [
+   "Care număr este cel mai mic: 815, 532, 654, 786?",
+   "532",
+   [
+    "815",
+    "654",
+    "786"
+   ],
+   "Numără cifrele. Apoi compară sutele; dacă sunt la fel, zecile; apoi unitățile."
+  ],
+  [
+   "Care număr este cel mai mic: 667, 571, 474, 141?",
+   "141",
+   [
+    "667",
+    "571",
+    "474"
+   ],
+   "Numără cifrele. Apoi compară sutele; dacă sunt la fel, zecile; apoi unitățile."
+  ],
+  [
+   "Care număr este cel mai mic: 383, 617, 855, 190?",
+   "190",
+   [
+    "383",
+    "617",
+    "855"
+   ],
+   "Numără cifrele. Apoi compară sutele; dacă sunt la fel, zecile; apoi unitățile."
+  ],
+  [
+   "Care număr este cel mai mic: 769, 898, 444, 303?",
+   "303",
+   [
+    "769",
+    "898",
+    "444"
+   ],
+   "Numără cifrele. Apoi compară sutele; dacă sunt la fel, zecile; apoi unitățile."
+  ],
+  [
+   "Care număr este cel mai mic: 824, 274, 349, 584?",
+   "274",
+   [
+    "824",
+    "349",
+    "584"
+   ],
+   "Numără cifrele. Apoi compară sutele; dacă sunt la fel, zecile; apoi unitățile."
+  ],
+  [
+   "Care sunt vecinii numărului 876?",
+   "875 și 877",
+   [
+    "866 și 886",
+    "875 și 876",
+    "876 și 877"
+   ],
+   "Vecinii sunt cu 1 mai mic și cu 1 mai mare."
+  ],
+  [
+   "Care sunt vecinii numărului 912?",
+   "911 și 913",
+   [
+    "902 și 922",
+    "911 și 912",
+    "912 și 913"
+   ],
+   "Vecinii sunt cu 1 mai mic și cu 1 mai mare."
+  ],
+  [
+   "Care sunt vecinii numărului 280?",
+   "279 și 281",
+   [
+    "270 și 290",
+    "279 și 280",
+    "280 și 281"
+   ],
+   "Vecinii sunt cu 1 mai mic și cu 1 mai mare."
+  ],
+  [
+   "Care sunt vecinii numărului 897?",
+   "896 și 898",
+   [
+    "887 și 907",
+    "896 și 897",
+    "897 și 898"
+   ],
+   "Vecinii sunt cu 1 mai mic și cu 1 mai mare."
+  ],
+  [
+   "Care sunt vecinii numărului 760?",
+   "759 și 761",
+   [
+    "750 și 770",
+    "759 și 760",
+    "760 și 761"
+   ],
+   "Vecinii sunt cu 1 mai mic și cu 1 mai mare."
+  ],
+  [
+   "Care sunt vecinii numărului 831?",
+   "830 și 832",
+   [
+    "821 și 841",
+    "830 și 831",
+    "831 și 832"
+   ],
+   "Vecinii sunt cu 1 mai mic și cu 1 mai mare."
+  ],
+  [
+   "Care sunt vecinii numărului 167?",
+   "166 și 168",
+   [
+    "157 și 177",
+    "166 și 167",
+    "167 și 168"
+   ],
+   "Vecinii sunt cu 1 mai mic și cu 1 mai mare."
+  ],
+  [
+   "Care sunt vecinii numărului 976?",
+   "975 și 977",
+   [
+    "966 și 986",
+    "975 și 976",
+    "976 și 977"
+   ],
+   "Vecinii sunt cu 1 mai mic și cu 1 mai mare."
+  ],
+  [
+   "Ce număr vine imediat după 188?",
+   "189",
+   [
+    "187",
+    "198",
+    "190"
+   ],
+   "Vecinul de după este cu 1 mai mare."
+  ],
+  [
+   "Ce număr vine imediat după 897?",
+   "898",
+   [
+    "896",
+    "907",
+    "899"
+   ],
+   "Vecinul de după este cu 1 mai mare."
+  ],
+  [
+   "Ce număr vine imediat după 942?",
+   "943",
+   [
+    "941",
+    "952",
+    "944"
+   ],
+   "Vecinul de după este cu 1 mai mare."
+  ],
+  [
+   "Ce număr vine imediat după 165?",
+   "166",
+   [
+    "164",
+    "175",
+    "167"
+   ],
+   "Vecinul de după este cu 1 mai mare."
+  ],
+  [
+   "Ce număr vine imediat după 826?",
+   "827",
+   [
+    "825",
+    "836",
+    "828"
+   ],
+   "Vecinul de după este cu 1 mai mare."
+  ],
+  [
+   "Ce număr vine imediat după 710?",
+   "711",
+   [
+    "709",
+    "720",
+    "712"
+   ],
+   "Vecinul de după este cu 1 mai mare."
+  ],
+  [
+   "99 este mai mic decât 101.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Numărul cu mai multe cifre este mai mare."
+  ],
+  [
+   "300 este mai mare decât 500.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "3 sute sunt mai puține decât 5 sute."
+  ],
+  [
+   "509 = 509",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Numerele sunt la fel."
+  ],
+  [
+   "Ce înseamnă semnul „<”?",
+   "mai mic decât",
+   [
+    "mai mare decât",
+    "egal cu",
+    "plus"
+   ],
+   "Vârful semnului arată spre numărul mai mic."
+  ],
+  [
+   "Ce înseamnă semnul „>”?",
+   "mai mare decât",
+   [
+    "mai mic decât",
+    "egal cu",
+    "minus"
+   ],
+   "Deschiderea semnului este spre numărul mai mare."
+  ],
+  [
+   "Ce comparăm întâi la două numere de trei cifre?",
+   "sutele",
+   [
+    "unitățile",
+    "zecile",
+    "ultima cifră"
+   ],
+   "Întâi sutele, apoi zecile, apoi unitățile."
+  ]
+ ],
+ "normal": [
+  [
+   "Care comparație este corectă?",
+   "268 > 225",
+   [
+    "268 < 225",
+    "268 = 225",
+    "225 > 268"
+   ],
+   "Numără cifrele. Apoi compară sutele; dacă sunt la fel, zecile; apoi unitățile."
+  ],
+  [
+   "Care comparație este corectă?",
+   "731 < 760",
+   [
+    "731 > 760",
+    "731 = 760",
+    "760 < 731"
+   ],
+   "Numără cifrele. Apoi compară sutele; dacă sunt la fel, zecile; apoi unitățile."
+  ],
+  [
+   "Care comparație este corectă?",
+   "264 > 251",
+   [
+    "264 < 251",
+    "264 = 251",
+    "251 > 264"
+   ],
+   "Numără cifrele. Apoi compară sutele; dacă sunt la fel, zecile; apoi unitățile."
+  ],
+  [
+   "Care comparație este corectă?",
+   "188 > 108",
+   [
+    "188 < 108",
+    "188 = 108",
+    "108 > 188"
+   ],
+   "Numără cifrele. Apoi compară sutele; dacă sunt la fel, zecile; apoi unitățile."
+  ],
+  [
+   "Care comparație este corectă?",
+   "117 > 106",
+   [
+    "117 < 106",
+    "117 = 106",
+    "106 > 117"
+   ],
+   "Numără cifrele. Apoi compară sutele; dacă sunt la fel, zecile; apoi unitățile."
+  ],
+  [
+   "Care comparație este corectă?",
+   "164 > 134",
+   [
+    "164 < 134",
+    "164 = 134",
+    "134 > 164"
+   ],
+   "Numără cifrele. Apoi compară sutele; dacă sunt la fel, zecile; apoi unitățile."
+  ],
+  [
+   "Care comparație este corectă?",
+   "551 > 526",
+   [
+    "551 < 526",
+    "551 = 526",
+    "526 > 551"
+   ],
+   "Numără cifrele. Apoi compară sutele; dacă sunt la fel, zecile; apoi unitățile."
+  ],
+  [
+   "Care comparație este corectă?",
+   "791 > 705",
+   [
+    "791 < 705",
+    "791 = 705",
+    "705 > 791"
+   ],
+   "Numără cifrele. Apoi compară sutele; dacă sunt la fel, zecile; apoi unitățile."
+  ],
+  [
+   "Care comparație este corectă?",
+   "713 < 751",
+   [
+    "713 > 751",
+    "713 = 751",
+    "751 < 713"
+   ],
+   "Numără cifrele. Apoi compară sutele; dacă sunt la fel, zecile; apoi unitățile."
+  ],
+  [
+   "Care comparație este corectă?",
+   "154 < 185",
+   [
+    "154 > 185",
+    "154 = 185",
+    "185 < 154"
+   ],
+   "Numără cifrele. Apoi compară sutele; dacă sunt la fel, zecile; apoi unitățile."
+  ],
+  [
+   "Care comparație este corectă?",
+   "294 > 265",
+   [
+    "294 < 265",
+    "294 = 265",
+    "265 > 294"
+   ],
+   "Numără cifrele. Apoi compară sutele; dacă sunt la fel, zecile; apoi unitățile."
+  ],
+  [
+   "Care comparație este corectă?",
+   "414 < 499",
+   [
+    "414 > 499",
+    "414 = 499",
+    "499 < 414"
+   ],
+   "Numără cifrele. Apoi compară sutele; dacă sunt la fel, zecile; apoi unitățile."
+  ],
+  [
+   "Care comparație este corectă?",
+   "756 > 721",
+   [
+    "756 < 721",
+    "756 = 721",
+    "721 > 756"
+   ],
+   "Numără cifrele. Apoi compară sutele; dacă sunt la fel, zecile; apoi unitățile."
+  ],
+  [
+   "Care comparație este corectă?",
+   "171 > 153",
+   [
+    "171 < 153",
+    "171 = 153",
+    "153 > 171"
+   ],
+   "Numără cifrele. Apoi compară sutele; dacă sunt la fel, zecile; apoi unitățile."
+  ],
+  [
+   "Care comparație este corectă?",
+   "479 > 470",
+   [
+    "479 < 470",
+    "479 = 470",
+    "470 > 479"
+   ],
+   "Numără cifrele. Apoi compară sutele; dacă sunt la fel, zecile; apoi unitățile."
+  ],
+  [
+   "Care comparație este corectă?",
+   "342 < 348",
+   [
+    "342 > 348",
+    "342 = 348",
+    "348 < 342"
+   ],
+   "Numără cifrele. Apoi compară sutele; dacă sunt la fel, zecile; apoi unitățile."
+  ],
+  [
+   "Care comparație este corectă?",
+   "324 < 326",
+   [
+    "324 > 326",
+    "324 = 326",
+    "326 < 324"
+   ],
+   "Numără cifrele. Apoi compară sutele; dacă sunt la fel, zecile; apoi unitățile."
+  ],
+  [
+   "Care comparație este corectă?",
+   "534 < 539",
+   [
+    "534 > 539",
+    "534 = 539",
+    "539 < 534"
+   ],
+   "Numără cifrele. Apoi compară sutele; dacă sunt la fel, zecile; apoi unitățile."
+  ],
+  [
+   "Care comparație este corectă?",
+   "503 < 505",
+   [
+    "503 > 505",
+    "503 = 505",
+    "505 < 503"
+   ],
+   "Numără cifrele. Apoi compară sutele; dacă sunt la fel, zecile; apoi unitățile."
+  ],
+  [
+   "Care comparație este corectă?",
+   "607 > 606",
+   [
+    "607 < 606",
+    "607 = 606",
+    "606 > 607"
+   ],
+   "Numără cifrele. Apoi compară sutele; dacă sunt la fel, zecile; apoi unitățile."
+  ],
+  [
+   "Care comparație este corectă?",
+   "920 < 922",
+   [
+    "920 > 922",
+    "920 = 922",
+    "922 < 920"
+   ],
+   "Numără cifrele. Apoi compară sutele; dacă sunt la fel, zecile; apoi unitățile."
+  ],
+  [
+   "Care comparație este corectă?",
+   "439 > 432",
+   [
+    "439 < 432",
+    "439 = 432",
+    "432 > 439"
+   ],
+   "Numără cifrele. Apoi compară sutele; dacă sunt la fel, zecile; apoi unitățile."
+  ],
+  [
+   "Care comparație este corectă?",
+   "538 > 533",
+   [
+    "538 < 533",
+    "538 = 533",
+    "533 > 538"
+   ],
+   "Numără cifrele. Apoi compară sutele; dacă sunt la fel, zecile; apoi unitățile."
+  ],
+  [
+   "Care comparație este corectă?",
+   "658 < 659",
+   [
+    "658 > 659",
+    "658 = 659",
+    "659 < 658"
+   ],
+   "Numără cifrele. Apoi compară sutele; dacă sunt la fel, zecile; apoi unitățile."
+  ],
+  [
+   "Care număr este cel mai mic: 264, 206, 248, 210?",
+   "206",
+   [
+    "264",
+    "248",
+    "210"
+   ],
+   "Numără cifrele. Apoi compară sutele; dacă sunt la fel, zecile; apoi unitățile."
+  ],
+  [
+   "Care număr este cel mai mic: 762, 739, 738, 794?",
+   "738",
+   [
+    "762",
+    "739",
+    "794"
+   ],
+   "Numără cifrele. Apoi compară sutele; dacă sunt la fel, zecile; apoi unitățile."
+  ],
+  [
+   "Care număr este cel mai mare: 488, 455, 467, 428?",
+   "488",
+   [
+    "455",
+    "467",
+    "428"
+   ],
+   "Numără cifrele. Apoi compară sutele; dacă sunt la fel, zecile; apoi unitățile."
+  ],
+  [
+   "Care număr este cel mai mic: 480, 454, 460, 438?",
+   "438",
+   [
+    "480",
+    "454",
+    "460"
+   ],
+   "Numără cifrele. Apoi compară sutele; dacă sunt la fel, zecile; apoi unitățile."
+  ],
+  [
+   "Care număr este cel mai mare: 331, 310, 301, 377?",
+   "377",
+   [
+    "331",
+    "310",
+    "301"
+   ],
+   "Numără cifrele. Apoi compară sutele; dacă sunt la fel, zecile; apoi unitățile."
+  ],
+  [
+   "Care număr este cel mai mare: 709, 791, 759, 788?",
+   "791",
+   [
+    "709",
+    "759",
+    "788"
+   ],
+   "Numără cifrele. Apoi compară sutele; dacă sunt la fel, zecile; apoi unitățile."
+  ],
+  [
+   "Care număr este cel mai mic: 328, 338, 316, 313?",
+   "313",
+   [
+    "328",
+    "338",
+    "316"
+   ],
+   "Numără cifrele. Apoi compară sutele; dacă sunt la fel, zecile; apoi unitățile."
+  ],
+  [
+   "Care număr este cel mai mare: 747, 736, 731, 711?",
+   "747",
+   [
+    "736",
+    "731",
+    "711"
+   ],
+   "Numără cifrele. Apoi compară sutele; dacă sunt la fel, zecile; apoi unitățile."
+  ],
+  [
+   "Care număr este mai mare?",
+   "552",
+   [
+    "525",
+    "452",
+    "524"
+   ],
+   "Numără cifrele. Apoi compară sutele; dacă sunt la fel, zecile; apoi unitățile."
+  ],
+  [
+   "Care număr este mai mare?",
+   "262",
+   [
+    "226",
+    "162",
+    "225"
+   ],
+   "Numără cifrele. Apoi compară sutele; dacă sunt la fel, zecile; apoi unitățile."
+  ],
+  [
+   "Care număr este mai mare?",
+   "983",
+   [
+    "938",
+    "883",
+    "937"
+   ],
+   "Numără cifrele. Apoi compară sutele; dacă sunt la fel, zecile; apoi unitățile."
+  ],
+  [
+   "Care număr este mai mare?",
+   "342",
+   [
+    "324",
+    "242",
+    "323"
+   ],
+   "Numără cifrele. Apoi compară sutele; dacă sunt la fel, zecile; apoi unitățile."
+  ],
+  [
+   "Care număr este mai mare?",
+   "264",
+   [
+    "246",
+    "164",
+    "245"
+   ],
+   "Numără cifrele. Apoi compară sutele; dacă sunt la fel, zecile; apoi unitățile."
+  ],
+  [
+   "Care număr este mai mare?",
+   "773",
+   [
+    "737",
+    "673",
+    "736"
+   ],
+   "Numără cifrele. Apoi compară sutele; dacă sunt la fel, zecile; apoi unitățile."
+  ],
+  [
+   "Care sunt vecinii numărului 800?",
+   "799 și 801",
+   [
+    "790 și 810",
+    "799 și 810",
+    "790 și 801"
+   ],
+   "Vecinii sunt cu 1 mai mic și cu 1 mai mare."
+  ],
+  [
+   "Care sunt vecinii numărului 200?",
+   "199 și 201",
+   [
+    "190 și 210",
+    "199 și 210",
+    "190 și 201"
+   ],
+   "Vecinii sunt cu 1 mai mic și cu 1 mai mare."
+  ],
+  [
+   "Care sunt vecinii numărului 330?",
+   "329 și 331",
+   [
+    "320 și 340",
+    "329 și 340",
+    "320 și 331"
+   ],
+   "Vecinii sunt cu 1 mai mic și cu 1 mai mare."
+  ],
+  [
+   "Care sunt vecinii numărului 210?",
+   "209 și 211",
+   [
+    "200 și 220",
+    "209 și 220",
+    "200 și 211"
+   ],
+   "Vecinii sunt cu 1 mai mic și cu 1 mai mare."
+  ],
+  [
+   "Care sunt vecinii numărului 510?",
+   "509 și 511",
+   [
+    "500 și 520",
+    "509 și 520",
+    "500 și 511"
+   ],
+   "Vecinii sunt cu 1 mai mic și cu 1 mai mare."
+  ],
+  [
+   "Care sunt vecinii numărului 360?",
+   "359 și 361",
+   [
+    "350 și 370",
+    "359 și 370",
+    "350 și 361"
+   ],
+   "Vecinii sunt cu 1 mai mic și cu 1 mai mare."
+  ],
+  [
+   "Ce număr vine imediat înainte de 400?",
+   "399",
+   [
+    "390",
+    "401",
+    "300"
+   ],
+   "Vecinul dinainte este cu 1 mai mic."
+  ],
+  [
+   "Ce număr vine imediat înainte de 700?",
+   "699",
+   [
+    "690",
+    "701",
+    "600"
+   ],
+   "Vecinul dinainte este cu 1 mai mic."
+  ],
+  [
+   "Ce număr vine imediat înainte de 300?",
+   "299",
+   [
+    "290",
+    "301",
+    "200"
+   ],
+   "Vecinul dinainte este cu 1 mai mic."
+  ],
+  [
+   "Ce număr vine imediat înainte de 1000?",
+   "999",
+   [
+    "990",
+    "1001",
+    "900"
+   ],
+   "Vecinul dinainte este cu 1 mai mic."
+  ],
+  [
+   "Ce număr vine imediat după 399?",
+   "400",
+   [
+    "398",
+    "410",
+    "390"
+   ],
+   "Zece zeci fac o sută: după 99 vine o sută nouă."
+  ],
+  [
+   "Ce număr vine imediat după 599?",
+   "600",
+   [
+    "598",
+    "610",
+    "590"
+   ],
+   "Zece zeci fac o sută: după 99 vine o sută nouă."
+  ],
+  [
+   "Ce număr vine imediat după 899?",
+   "900",
+   [
+    "898",
+    "910",
+    "890"
+   ],
+   "Zece zeci fac o sută: după 99 vine o sută nouă."
+  ],
+  [
+   "Ana a strâns 345 de timbre, iar Ion 354. Cine are mai multe?",
+   "Ion",
+   [
+    "Ana",
+    "au la fel",
+    "nu putem ști"
+   ],
+   "354 > 345: comparăm zecile, 5 > 4.",
+   "📮"
+  ],
+  [
+   "La școala A sunt 412 elevi, iar la școala B 398. Unde sunt mai mulți elevi?",
+   "la școala A",
+   [
+    "la școala B",
+    "sunt la fel",
+    "nu putem ști"
+   ],
+   "412 > 398: 4 sute > 3 sute.",
+   "🏫"
+  ],
+  [
+   "Un ghiozdan costă 189 de lei, iar o geantă 198 de lei. Ce este mai ieftin?",
+   "ghiozdanul",
+   [
+    "geanta",
+    "costă la fel",
+    "nu putem ști"
+   ],
+   "189 < 198: 8 zeci < 9 zeci.",
+   "🎒"
+  ],
+  [
+   "În livadă sunt 506 meri și 560 de pruni. Ce pomi sunt mai mulți?",
+   "prunii",
+   [
+    "merii",
+    "sunt la fel",
+    "nu putem ști"
+   ],
+   "560 > 506.",
+   "🌳"
+  ]
+ ],
+ "greu": [
+  [
+   "Ce cifră poate fi în locul lui * ca să fie adevărat: 5*3 > 583?",
+   "9",
+   [
+    "8",
+    "7",
+    "6"
+   ],
+   "Zecile trebuie să fie mai mari decât 8."
+  ],
+  [
+   "Ce cifră poate fi în locul lui * ca să fie adevărat: 7*2 > 742?",
+   "5",
+   [
+    "4",
+    "3",
+    "2"
+   ],
+   "Zecile trebuie să fie mai mari decât 4."
+  ],
+  [
+   "Ce cifră poate fi în locul lui * ca să fie adevărat: 3*1 > 361?",
+   "7",
+   [
+    "6",
+    "5",
+    "4"
+   ],
+   "Zecile trebuie să fie mai mari decât 6."
+  ],
+  [
+   "Ce cifră poate fi în locul lui * ca să fie adevărat: 8*5 > 825?",
+   "3",
+   [
+    "2",
+    "1",
+    "0"
+   ],
+   "Zecile trebuie să fie mai mari decât 2."
+  ],
+  [
+   "Ce cifră poate fi în locul lui * ca să fie adevărat: 4*6 < 456?",
+   "4",
+   [
+    "5",
+    "6",
+    "7"
+   ],
+   "Zecile trebuie să fie mai mici decât 5."
+  ],
+  [
+   "Ce cifră poate fi în locul lui * ca să fie adevărat: 6*8 < 628?",
+   "1",
+   [
+    "2",
+    "3",
+    "4"
+   ],
+   "Zecile trebuie să fie mai mici decât 2."
+  ],
+  [
+   "Ce cifră poate fi în locul lui * ca să fie adevărat: 5*9 < 539?",
+   "2",
+   [
+    "3",
+    "4",
+    "5"
+   ],
+   "Zecile trebuie să fie mai mici decât 3."
+  ],
+  [
+   "Ce cifră pui în locul lui * ca să fie adevărat: *70 = 470?",
+   "4",
+   [
+    "5",
+    "3",
+    "0"
+   ],
+   "Numerele egale au aceleași cifre pe aceleași locuri."
+  ],
+  [
+   "Ce cifră pui în locul lui * ca să fie adevărat: *35 = 235?",
+   "2",
+   [
+    "3",
+    "1",
+    "0"
+   ],
+   "Numerele egale au aceleași cifre pe aceleași locuri."
+  ],
+  [
+   "Care este cel mai mare număr mai mic decât 202?",
+   "201",
+   [
+    "203",
+    "192",
+    "202"
+   ],
+   "Este vecinul numărului."
+  ],
+  [
+   "Care este cel mai mare număr mai mic decât 416?",
+   "415",
+   [
+    "417",
+    "406",
+    "416"
+   ],
+   "Este vecinul numărului."
+  ],
+  [
+   "Care este cel mai mic număr mai mare decât 287?",
+   "288",
+   [
+    "286",
+    "297",
+    "287"
+   ],
+   "Este vecinul numărului."
+  ],
+  [
+   "Care este cel mai mic număr mai mare decât 290?",
+   "291",
+   [
+    "289",
+    "300",
+    "290"
+   ],
+   "Este vecinul numărului."
+  ],
+  [
+   "Care este cel mai mare număr mai mic decât 842?",
+   "841",
+   [
+    "843",
+    "832",
+    "842"
+   ],
+   "Este vecinul numărului."
+  ],
+  [
+   "Care este cel mai mare număr mai mic decât 542?",
+   "541",
+   [
+    "543",
+    "532",
+    "542"
+   ],
+   "Este vecinul numărului."
+  ],
+  [
+   "Care este cel mai mare număr mai mic decât 245?",
+   "244",
+   [
+    "246",
+    "235",
+    "245"
+   ],
+   "Este vecinul numărului."
+  ],
+  [
+   "Care este cel mai mare număr mai mic decât 780?",
+   "779",
+   [
+    "781",
+    "770",
+    "780"
+   ],
+   "Este vecinul numărului."
+  ],
+  [
+   "Care număr este cel mai mic: 452, 542, 254, 425?",
+   "254",
+   [
+    "452",
+    "542",
+    "425"
+   ],
+   "Atenție: au aceleași cifre, dar pe locuri diferite."
+  ],
+  [
+   "Care număr este cel mai mic: 895, 598, 589, 958?",
+   "589",
+   [
+    "895",
+    "598",
+    "958"
+   ],
+   "Atenție: au aceleași cifre, dar pe locuri diferite."
+  ],
+  [
+   "Care număr este cel mai mare: 873, 738, 783, 387?",
+   "873",
+   [
+    "738",
+    "783",
+    "387"
+   ],
+   "Atenție: au aceleași cifre, dar pe locuri diferite."
+  ],
+  [
+   "Care număr este cel mai mic: 936, 369, 693, 963?",
+   "369",
+   [
+    "936",
+    "693",
+    "963"
+   ],
+   "Atenție: au aceleași cifre, dar pe locuri diferite."
+  ],
+  [
+   "Care număr este cel mai mic: 218, 821, 281, 182?",
+   "182",
+   [
+    "218",
+    "821",
+    "281"
+   ],
+   "Atenție: au aceleași cifre, dar pe locuri diferite."
+  ],
+  [
+   "Care număr este cel mai mic: 127, 271, 721, 712?",
+   "127",
+   [
+    "271",
+    "721",
+    "712"
+   ],
+   "Atenție: au aceleași cifre, dar pe locuri diferite."
+  ],
+  [
+   "Care număr este cel mai mic: 871, 817, 178, 781?",
+   "178",
+   [
+    "871",
+    "817",
+    "781"
+   ],
+   "Atenție: au aceleași cifre, dar pe locuri diferite."
+  ],
+  [
+   "Care număr este cel mai mic: 357, 753, 375, 537?",
+   "357",
+   [
+    "753",
+    "375",
+    "537"
+   ],
+   "Atenție: au aceleași cifre, dar pe locuri diferite."
+  ],
+  [
+   "Câte numere sunt între 397 și 401?",
+   "3",
+   [
+    "4",
+    "5",
+    "2"
+   ],
+   "Numerele dintre ele: 398, 399, 400."
+  ],
+  [
+   "Câte numere sunt între 969 și 974?",
+   "4",
+   [
+    "5",
+    "6",
+    "3"
+   ],
+   "Numerele dintre ele: 970, 971, 972, 973."
+  ],
+  [
+   "Câte numere sunt între 599 și 601?",
+   "1",
+   [
+    "2",
+    "3",
+    "0"
+   ],
+   "Numerele dintre ele: 600."
+  ],
+  [
+   "Câte numere sunt între 713 și 717?",
+   "3",
+   [
+    "4",
+    "5",
+    "2"
+   ],
+   "Numerele dintre ele: 714, 715, 716."
+  ],
+  [
+   "Câte numere sunt între 463 și 467?",
+   "3",
+   [
+    "4",
+    "5",
+    "2"
+   ],
+   "Numerele dintre ele: 464, 465, 466."
+  ],
+  [
+   "Câte numere sunt între 597 și 603?",
+   "5",
+   [
+    "6",
+    "7",
+    "4"
+   ],
+   "Numerele dintre ele: 598, 599, 600, 601, 602."
+  ],
+  [
+   "Câte numere sunt între 520 și 526?",
+   "5",
+   [
+    "6",
+    "7",
+    "4"
+   ],
+   "Numerele dintre ele: 521, 522, 523, 524, 525."
+  ],
+  [
+   "Câte numere sunt între 858 și 863?",
+   "4",
+   [
+    "5",
+    "6",
+    "3"
+   ],
+   "Numerele dintre ele: 859, 860, 861, 862."
+  ],
+  [
+   "Care comparație este GREȘITĂ?",
+   "149 < 141",
+   [
+    "149 > 141",
+    "141 < 149",
+    "149 = 149"
+   ],
+   "Numără cifrele. Apoi compară sutele; dacă sunt la fel, zecile; apoi unitățile."
+  ],
+  [
+   "Care comparație este GREȘITĂ?",
+   "341 < 322",
+   [
+    "341 > 322",
+    "322 < 341",
+    "341 = 341"
+   ],
+   "Numără cifrele. Apoi compară sutele; dacă sunt la fel, zecile; apoi unitățile."
+  ],
+  [
+   "Care comparație este GREȘITĂ?",
+   "779 > 790",
+   [
+    "779 < 790",
+    "790 > 779",
+    "779 = 779"
+   ],
+   "Numără cifrele. Apoi compară sutele; dacă sunt la fel, zecile; apoi unitățile."
+  ],
+  [
+   "Care comparație este GREȘITĂ?",
+   "774 > 775",
+   [
+    "774 < 775",
+    "775 > 774",
+    "774 = 774"
+   ],
+   "Numără cifrele. Apoi compară sutele; dacă sunt la fel, zecile; apoi unitățile."
+  ],
+  [
+   "Care comparație este GREȘITĂ?",
+   "331 > 388",
+   [
+    "331 < 388",
+    "388 > 331",
+    "331 = 331"
+   ],
+   "Numără cifrele. Apoi compară sutele; dacă sunt la fel, zecile; apoi unitățile."
+  ],
+  [
+   "Care comparație este GREȘITĂ?",
+   "149 < 143",
+   [
+    "149 > 143",
+    "143 < 149",
+    "149 = 149"
+   ],
+   "Numără cifrele. Apoi compară sutele; dacă sunt la fel, zecile; apoi unitățile."
+  ],
+  [
+   "Care număr este mai mare decât 233 și mai mic decât 257?",
+   "248",
+   [
+    "223",
+    "226",
+    "257"
+   ],
+   "233 < 248 < 257."
+  ],
+  [
+   "Care număr este mai mare decât 699 și mai mic decât 716?",
+   "701",
+   [
+    "718",
+    "726",
+    "694"
+   ],
+   "699 < 701 < 716."
+  ],
+  [
+   "Care număr este mai mare decât 683 și mai mic decât 698?",
+   "687",
+   [
+    "683",
+    "673",
+    "681"
+   ],
+   "683 < 687 < 698."
+  ],
+  [
+   "Care număr este mai mare decât 881 și mai mic decât 905?",
+   "898",
+   [
+    "881",
+    "911",
+    "905"
+   ],
+   "881 < 898 < 905."
+  ],
+  [
+   "Care număr este mai mare decât 219 și mai mic decât 246?",
+   "241",
+   [
+    "219",
+    "255",
+    "210"
+   ],
+   "219 < 241 < 246."
+  ],
+  [
+   "Care număr este mai mare decât 500 și mai mic decât 509?",
+   "505",
+   [
+    "515",
+    "499",
+    "500"
+   ],
+   "500 < 505 < 509."
+  ],
+  [
+   "Radu a numărat 875 de boabe de porumb, iar Ioana 890. Cine a numărat mai puține?",
+   "Radu",
+   [
+    "Ioana",
+    "au la fel",
+    "nu putem ști"
+   ],
+   "875 < 890.",
+   "🌽"
+  ],
+  [
+   "Vlad a numărat 635 de boabe de porumb, iar Irina 631. Cine a numărat mai puține?",
+   "Irina",
+   [
+    "Vlad",
+    "au la fel",
+    "nu putem ști"
+   ],
+   "631 < 635.",
+   "🌽"
+  ],
+  [
+   "Daria a făcut 672 de pași, iar Tudor 679. Cine a făcut mai puțini?",
+   "Daria",
+   [
+    "Tudor",
+    "au la fel",
+    "nu putem ști"
+   ],
+   "672 < 679.",
+   "👣"
+  ],
+  [
+   "Vlad a obținut 405 puncte, iar Irina 448. Cine a obținut mai puține?",
+   "Vlad",
+   [
+    "Irina",
+    "au la fel",
+    "nu putem ști"
+   ],
+   "405 < 448.",
+   "🎯"
+  ],
+  [
+   "Sara a obținut 155 de puncte, iar Matei 158. Cine a obținut mai puține?",
+   "Sara",
+   [
+    "Matei",
+    "au la fel",
+    "nu putem ști"
+   ],
+   "155 < 158.",
+   "🎯"
+  ],
+  [
+   "Vlad a numărat 821 de boabe de porumb, iar Irina 826. Cine a numărat mai puține?",
+   "Vlad",
+   [
+    "Irina",
+    "au la fel",
+    "nu putem ști"
+   ],
+   "821 < 826.",
+   "🌽"
+  ],
+  [
+   "Mihai are 699 de puncte în joc, iar Elena 700. Câte puncte îi lipsesc lui Mihai ca să o ajungă pe Elena?",
+   "1",
+   [
+    "10",
+    "100",
+    "0"
+   ],
+   "699 și 700 sunt vecini.",
+   "🎮"
+  ],
+  [
+   "Echipa A a strâns 608 capace, echipa B 680, iar echipa C 618. Care echipă a strâns cele mai multe?",
+   "echipa B",
+   [
+    "echipa A",
+    "echipa C",
+    "la fel toate"
+   ],
+   "680 este cel mai mare.",
+   "🧢"
+  ],
+  [
+   "Care număr este între 395 și 405 și are cifra unităților 0?",
+   "400",
+   [
+    "390",
+    "410",
+    "405"
+   ],
+   "400 este între 395 și 405."
+  ],
+  [
+   "Care număr de trei cifre este cel mai mic și mai mare decât 989?",
+   "990",
+   [
+    "999",
+    "988",
+    "1000"
+   ],
+   "Imediat după 989 vine 990."
+  ],
+  [
+   "Care este cel mai mare număr de trei cifre mai mic decât 500?",
+   "499",
+   [
+    "400",
+    "501",
+    "490"
+   ],
+   "Vecinul dinainte al lui 500 este 499."
+  ],
+  [
+   "Vecinul de după al lui 999 este 1000.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "999 + 1 = 1000."
+  ],
+  [
+   "Dacă două numere au aceleași sute, decid zecile.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Comparăm pe rând: sute, zeci, unități."
+  ],
+  [
+   "Numărul 98 este mai mare decât 189, pentru că 9 > 1.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "98 are doar două cifre, deci este mai mic."
+  ],
+  [
+   "700 > 699 > 690",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "700 este cel mai mare, apoi 699, apoi 690."
+  ]
+ ]
+}

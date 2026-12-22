@@ -1,0 +1,1637 @@
+{
+ "id": "1-muzica-tare-incet",
+ "titlu": "Tare, încet sau mediu: nuanțele",
+ "clasa": 1,
+ "materie": "muzica",
+ "usor": [
+  [
+   "Ce înseamnă forte?",
+   "tare",
+   [
+    "încet",
+    "repede",
+    "lent"
+   ],
+   "Forte = tare."
+  ],
+  [
+   "Ce înseamnă piano?",
+   "încet",
+   [
+    "tare",
+    "repede",
+    "sus"
+   ],
+   "Piano = încet."
+  ],
+  [
+   "Pe note, litera f înseamnă...",
+   "tare",
+   [
+    "încet",
+    "lent",
+    "jos"
+   ],
+   "f vine de la forte."
+  ],
+  [
+   "Pe note, litera p înseamnă...",
+   "încet",
+   [
+    "tare",
+    "repede",
+    "sus"
+   ],
+   "p vine de la piano."
+  ],
+  [
+   "Trenul se apropie. Sunetul devine...",
+   "tot mai tare",
+   [
+    "tot mai încet",
+    "la fel de încet",
+    "tot mai jos"
+   ],
+   "Ciu, ciu, ciu tot mai tare!",
+   "🚂"
+  ],
+  [
+   "Trenul se îndepărtează. Sunetul lui devine...",
+   "tot mai încet",
+   [
+    "tot mai tare",
+    "la fel de tare",
+    "tot mai înalt"
+   ],
+   "Abia se mai aude."
+  ],
+  [
+   "Ecoul răspunde...",
+   "mai încet",
+   [
+    "mai tare",
+    "mai repede",
+    "mai gros"
+   ],
+   "Ecoul repetă piano.",
+   "⛰️"
+  ],
+  [
+   "Cântecul de leagăn îl cântăm...",
+   "piano",
+   [
+    "forte",
+    "foarte tare",
+    "strigând"
+   ],
+   "Încet, ca să adoarmă bebelușul.",
+   "🌙"
+  ],
+  [
+   "Cântăm forte. Cum facem?",
+   "tare, dar frumos",
+   [
+    "țipăm cât putem",
+    "urlăm la colegi",
+    "strigăm fără grijă"
+   ],
+   "Nu țipăm!"
+  ],
+  [
+   "Când cântăm forte, noi...",
+   "nu țipăm",
+   [
+    "țipăm",
+    "urlăm",
+    "strigăm"
+   ],
+   "Tare, dar frumos."
+  ],
+  [
+   "Nuanța medie e între...",
+   "tare și încet",
+   [
+    "sus și jos",
+    "repede și rar",
+    "lung și scurt"
+   ],
+   "Mediu = nici tare, nici încet."
+  ],
+  [
+   "Câte nuanțe am învățat?",
+   "3",
+   [
+    "1",
+    "2",
+    "5"
+   ],
+   "Tare, încet și mediu."
+  ],
+  [
+   "Din ce limbă sunt cuvintele forte și piano?",
+   "italiană",
+   [
+    "engleză",
+    "chineză",
+    "maghiară"
+   ],
+   "Sunt cuvinte italienești."
+  ],
+  [
+   "Ce instrument și-a primit numele de la „piano”?",
+   "pianul",
+   [
+    "vioara",
+    "toba",
+    "fluierul"
+   ],
+   "Pianul poate cânta și încet, și tare.",
+   "🎹"
+  ],
+  [
+   "Sunetul poate crește, din ce în ce mai tare.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Ca trenul care se apropie."
+  ],
+  [
+   "Sunetul poate scădea, din ce în ce mai încet.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Ca trenul care pleacă."
+  ],
+  [
+   "Forte înseamnă să țipăm.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Forte înseamnă tare, dar frumos."
+  ],
+  [
+   "Piano înseamnă tare.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Piano înseamnă încet."
+  ],
+  [
+   "Cum arătăm cu mâinile că sunetul crește?",
+   "le depărtăm",
+   [
+    "le apropiem",
+    "le ascundem",
+    "le ducem la spate"
+   ],
+   "Mâinile se depărtează."
+  ],
+  [
+   "Cum arătăm cu mâinile că sunetul scade?",
+   "le apropiem",
+   [
+    "le depărtăm",
+    "le ridicăm",
+    "le scuturăm"
+   ],
+   "Mâinile se apropie."
+  ],
+  [
+   "Ce cântec îl putem cânta forte?",
+   "un cântec de sărbătoare",
+   [
+    "un cântec de leagăn",
+    "o melodie de adormit",
+    "un cântec pentru bebeluș"
+   ],
+   "Sărbătoarea e veselă și tare."
+  ],
+  [
+   "Cine ne învață despre nuanțe?",
+   "Noti",
+   [
+    "Labo",
+    "Inimi",
+    "Moș Martin"
+   ],
+   "Profesoara de muzică Noti."
+  ],
+  [
+   "Cum se numesc tare, încet și mediu, în muzică?",
+   "nuanțe",
+   [
+    "tempouri",
+    "tonuri",
+    "ritmuri"
+   ],
+   "Nuanțele arată cât de tare cântăm."
+  ],
+  [
+   "Ce sunet face trenul în lecție?",
+   "ciu, ciu",
+   [
+    "bum, bum",
+    "cip, cip",
+    "muuu"
+   ],
+   "Trenul face ciu, ciu!",
+   "🚂"
+  ],
+  [
+   "La jocul ecoului, primul grup cântă...",
+   "forte",
+   [
+    "piano",
+    "în șoaptă",
+    "deloc"
+   ],
+   "Apoi ecoul repetă piano."
+  ],
+  [
+   "La jocul ecoului, al doilea grup repetă...",
+   "piano",
+   [
+    "forte",
+    "mai tare",
+    "țipând"
+   ],
+   "Ca ecoul din munți."
+  ],
+  [
+   "Ce cuvânt înseamnă încet, în muzică?",
+   "piano",
+   [
+    "forte",
+    "tempo",
+    "solist"
+   ],
+   "Piano = încet."
+  ],
+  [
+   "Ce cuvânt înseamnă tare, în muzică?",
+   "forte",
+   [
+    "piano",
+    "tempo",
+    "cor"
+   ],
+   "Forte = tare."
+  ],
+  [
+   "Ce literă scriem pentru forte?",
+   "f",
+   [
+    "p",
+    "t",
+    "m"
+   ],
+   "f de la forte."
+  ],
+  [
+   "Ce literă scriem pentru piano?",
+   "p",
+   [
+    "f",
+    "i",
+    "t"
+   ],
+   "p de la piano."
+  ],
+  [
+   "Cum cântăm ca să ne păstrăm vocea sănătoasă?",
+   "fără să țipăm",
+   [
+    "țipând mereu",
+    "urlând la final",
+    "strigând cât putem"
+   ],
+   "Nu ne forțăm vocea."
+  ],
+  [
+   "Pianul poate cânta și încet, și tare.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "De aceea are numele lui."
+  ],
+  [
+   "Ce face un sunet care crește?",
+   "devine tot mai tare",
+   [
+    "devine tot mai încet",
+    "se oprește brusc",
+    "devine tot mai lent"
+   ],
+   "Crește = mai tare."
+  ],
+  [
+   "Ce face un sunet care scade?",
+   "devine tot mai încet",
+   [
+    "devine tot mai tare",
+    "devine tot mai repede",
+    "devine tot mai înalt"
+   ],
+   "Scade = mai încet."
+  ],
+  [
+   "Ce putem cânta tare și încet?",
+   "onomatopee, ca ciu-ciu",
+   [
+    "doar tăcerea",
+    "doar culori",
+    "doar cifre"
+   ],
+   "Onomatopeele imită sunete."
+  ],
+  [
+   "Cântecul de leagăn e potrivit forte.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Cântecul de leagăn e piano."
+  ],
+  [
+   "Unde se aude ecoul?",
+   "în munți",
+   [
+    "în baie, doar",
+    "sub pat",
+    "în frigider"
+   ],
+   "Ecoul din munți repetă mai încet."
+  ],
+  [
+   "Pe ce cântăm o melodie de adormit păpușa?",
+   "piano",
+   [
+    "forte",
+    "foarte tare",
+    "urlând"
+   ],
+   "Încet, ca să adoarmă."
+  ],
+  [
+   "Ce nuanță e între forte și piano?",
+   "mediu",
+   [
+    "lent",
+    "repede",
+    "jos"
+   ],
+   "Nuanța medie."
+  ],
+  [
+   "Ce faci cu vocea când vezi litera p?",
+   "cânți încet",
+   [
+    "cânți tare",
+    "cânți repede",
+    "te oprești"
+   ],
+   "p = piano."
+  ],
+  [
+   "Ce faci cu vocea când vezi litera f?",
+   "cânți tare",
+   [
+    "cânți încet",
+    "cânți rar",
+    "taci"
+   ],
+   "f = forte."
+  ],
+  [
+   "Ce face trenul care se aude tot mai tare?",
+   "se apropie",
+   [
+    "se îndepărtează",
+    "stă pe loc",
+    "doarme"
+   ],
+   "Sunetul crește."
+  ],
+  [
+   "Ce face trenul care se aude tot mai încet?",
+   "se îndepărtează",
+   [
+    "se apropie",
+    "pornește lângă noi",
+    "claxonează"
+   ],
+   "Sunetul scade."
+  ],
+  [
+   "În jocul „Mergi cum îți spun!”, la muzica tare pășim...",
+   "apăsat",
+   [
+    "pe vârfuri",
+    "în șoaptă",
+    "deloc"
+   ],
+   "Tare = pași apăsați."
+  ],
+  [
+   "În jocul „Mergi cum îți spun!”, la muzica încetă pășim...",
+   "pe vârfuri",
+   [
+    "apăsat",
+    "tropăind",
+    "sărind tare"
+   ],
+   "Încet = pași ușori."
+  ],
+  [
+   "Forte și piano sunt cuvinte folosite de muzicieni.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Sunt cuvinte italienești."
+  ],
+  [
+   "Ce cântăm mai încet: un cântec de leagăn sau un marș de sărbătoare?",
+   "cântecul de leagăn",
+   [
+    "marșul de sărbătoare",
+    "amândouă la fel",
+    "niciunul"
+   ],
+   "Cântecul de leagăn e piano."
+  ],
+  [
+   "Ce cântăm mai tare: un cântec de sărbătoare sau un cântec de leagăn?",
+   "cântecul de sărbătoare",
+   [
+    "cântecul de leagăn",
+    "amândouă la fel",
+    "niciunul"
+   ],
+   "Sărbătoarea poate fi forte."
+  ],
+  [
+   "Ce nuanță alegem după ce spune cântecul?",
+   "cea potrivită cântecului",
+   [
+    "mereu cea mai tare",
+    "mereu cea mai încetă",
+    "niciuna, la întâmplare"
+   ],
+   "Alegem nuanța după cântec."
+  ],
+  [
+   "Ce înseamnă „mediu” la nuanțe?",
+   "nici tare, nici încet",
+   [
+    "foarte tare",
+    "foarte încet",
+    "foarte repede"
+   ],
+   "La mijloc."
+  ],
+  [
+   "Ce sunet e piano: șoapta sau strigătul?",
+   "șoapta",
+   [
+    "strigătul",
+    "amândouă",
+    "niciunul"
+   ],
+   "Șoapta e încetă."
+  ],
+  [
+   "Ce sunet e forte: tunetul sau șoapta?",
+   "tunetul",
+   [
+    "șoapta",
+    "amândouă",
+    "niciunul"
+   ],
+   "Tunetul e tare."
+  ],
+  [
+   "Cuvântul „piano” înseamnă și numele unui instrument.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Pianul își are numele de aici."
+  ],
+  [
+   "Ce nuanță folosim când îi spunem un secret prietenului?",
+   "piano",
+   [
+    "forte",
+    "foarte tare",
+    "strigat"
+   ],
+   "Secretele se spun încet."
+  ],
+  [
+   "Cum cântăm la serbare un cântec vesel de sărbătoare?",
+   "forte, fără să țipăm",
+   [
+    "piano, în șoaptă",
+    "țipând cât putem",
+    "fără niciun sunet"
+   ],
+   "Tare, dar frumos."
+  ]
+ ],
+ "normal": [
+  [
+   "Ce lipsește: f, forte: tare; p, piano: ___ .",
+   "încet",
+   [
+    "tare",
+    "repede",
+    "mediu"
+   ],
+   "Piano = încet."
+  ],
+  [
+   "Ce lipsește: Sunetul poate crește sau ___ .",
+   "scădea",
+   [
+    "urca",
+    "zbura",
+    "înghița"
+   ],
+   "Crește sau scade."
+  ],
+  [
+   "Ce lipsește: Tare, dar fără să ___ .",
+   "țipăm",
+   [
+    "cântăm",
+    "respirăm",
+    "zâmbim"
+   ],
+   "Forte nu înseamnă țipăt."
+  ],
+  [
+   "Ana cântă un cântec de leagăn. Ce literă ar scrie pe note?",
+   "p",
+   [
+    "f",
+    "t",
+    "m"
+   ],
+   "p = piano, încet."
+  ],
+  [
+   "Matei cântă un cântec de sărbătoare, vesel și puternic. Ce literă se potrivește?",
+   "f",
+   [
+    "p",
+    "l",
+    "o"
+   ],
+   "f = forte, tare."
+  ],
+  [
+   "Un grup cântă „Hei, hei!” forte. Ce face al doilea grup, ca ecoul?",
+   "repetă „Hei, hei!” piano",
+   [
+    "repetă „Hei, hei!” forte",
+    "cântă alt vers, tare",
+    "tace până la final"
+   ],
+   "Ecoul repetă mai încet."
+  ],
+  [
+   "Ce face mâinile lui Radu când sunetul crește?",
+   "se depărtează",
+   [
+    "se apropie",
+    "se ascund",
+    "bat din palme"
+   ],
+   "Depărtăm mâinile la crește."
+  ],
+  [
+   "Ce fac mâinile Ioanei când sunetul scade?",
+   "se apropie",
+   [
+    "se depărtează",
+    "urcă sus",
+    "se scutură"
+   ],
+   "Apropiem mâinile la scade."
+  ],
+  [
+   "De ce nu țipăm când cântăm forte?",
+   "ca să ne păstrăm vocea sănătoasă",
+   [
+    "ca să nu ne audă nimeni",
+    "ca să cântăm mai repede",
+    "ca să terminăm primii"
+   ],
+   "Tare, dar frumos."
+  ],
+  [
+   "De ce pianul se numește așa?",
+   "poate cânta și încet, și tare",
+   [
+    "are clape albe și negre",
+    "e foarte mare",
+    "e făcut din lemn"
+   ],
+   "Numele vine de la piano și forte."
+  ],
+  [
+   "Care pereche e corectă?",
+   "forte, tare",
+   [
+    "forte, încet",
+    "piano, tare",
+    "piano, repede"
+   ],
+   "Forte = tare."
+  ],
+  [
+   "Care pereche literă–sens e corectă?",
+   "p, încet",
+   [
+    "p, tare",
+    "f, încet",
+    "f, repede"
+   ],
+   "p = piano = încet."
+  ],
+  [
+   "Care cântec e potrivit piano?",
+   "„Nani, nani, puiul mamei”",
+   [
+    "un marș de paradă",
+    "un cântec de sărbătoare",
+    "un cântec de meci"
+   ],
+   "Cântecul de leagăn e încet."
+  ],
+  [
+   "Care cântec e potrivit forte?",
+   "un cântec de sărbătoare",
+   [
+    "un cântec de leagăn",
+    "un cântec de adormit",
+    "o melodie pentru somn"
+   ],
+   "Sărbătoarea e veselă și tare."
+  ],
+  [
+   "Un sunet care crește...",
+   "devine tot mai tare",
+   [
+    "devine tot mai încet",
+    "devine tot mai jos",
+    "devine tot mai lent"
+   ],
+   "Crește = mai tare."
+  ],
+  [
+   "Un sunet care scade...",
+   "devine tot mai încet",
+   [
+    "devine tot mai tare",
+    "devine tot mai înalt",
+    "devine tot mai repede"
+   ],
+   "Scade = mai încet."
+  ],
+  [
+   "Ce exemplu din lecție arată un sunet care crește?",
+   "trenul care se apropie",
+   [
+    "trenul care se îndepărtează",
+    "ecoul din munți",
+    "cântecul de leagăn"
+   ],
+   "Se aude tot mai tare."
+  ],
+  [
+   "Ce exemplu din lecție arată un sunet care scade?",
+   "trenul care se îndepărtează",
+   [
+    "trenul care se apropie",
+    "cântecul de sărbătoare",
+    "grupul care cântă forte"
+   ],
+   "Se aude tot mai încet."
+  ],
+  [
+   "Ce face ecoul cu nuanța?",
+   "o face mai încetă",
+   [
+    "o face mai tare",
+    "o lasă la fel de tare",
+    "o face să țipe"
+   ],
+   "Ecoul e mai încet."
+  ],
+  [
+   "Ce nuanță e potrivită ca să nu trezești un bebeluș?",
+   "piano",
+   [
+    "forte",
+    "foarte tare",
+    "strigat"
+   ],
+   "Încet."
+  ],
+  [
+   "Ce nuanță e potrivită la un meci, pentru a încuraja echipa?",
+   "forte",
+   [
+    "piano",
+    "în șoaptă",
+    "tăcere"
+   ],
+   "Tare, dar fără țipete."
+  ],
+  [
+   "Cântăm „ciu, ciu” tot mai tare. Ce imităm?",
+   "trenul care se apropie",
+   [
+    "trenul care pleacă departe",
+    "trenul oprit în gară",
+    "un melc care doarme"
+   ],
+   "Sunetul crește."
+  ],
+  [
+   "Cântăm „ciu, ciu” tot mai încet. Ce imităm?",
+   "trenul care se îndepărtează",
+   [
+    "trenul care se apropie de noi",
+    "un tren care pornește lângă noi",
+    "o tobă care bate tare"
+   ],
+   "Sunetul scade."
+  ],
+  [
+   "Forte înseamnă tare, dar frumos.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Nu țipăm."
+  ],
+  [
+   "Tare și înalt înseamnă același lucru.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Tare e despre putere, înalt despre subțire."
+  ],
+  [
+   "Piano înseamnă lent.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Piano înseamnă încet, nu rar."
+  ],
+  [
+   "Ce greșește un copil care strigă la forte?",
+   "forte nu înseamnă să țipăm",
+   [
+    "forte înseamnă încet",
+    "forte înseamnă rar",
+    "forte înseamnă să taci"
+   ],
+   "Tare, dar frumos."
+  ],
+  [
+   "Ce greșește un copil care cântă tare cântecul de leagăn?",
+   "cântecul de leagăn se cântă piano",
+   [
+    "cântecul de leagăn se cântă forte",
+    "cântecul de leagăn se strigă",
+    "cântecul de leagăn se cântă repede"
+   ],
+   "Încet, ca să adoarmă bebelușul."
+  ],
+  [
+   "Ce greșește un ecou care răspunde mai tare?",
+   "ecoul răspunde mai încet",
+   [
+    "ecoul răspunde mai repede",
+    "ecoul răspunde cu alt vers",
+    "ecoul nu răspunde deloc"
+   ],
+   "Ecoul e piano."
+  ],
+  [
+   "Ce nuanță ai alege pentru picăturile mici de ploaie?",
+   "piano",
+   [
+    "forte",
+    "foarte tare",
+    "strigat"
+   ],
+   "Picăturile mici sunt încete."
+  ],
+  [
+   "Ce nuanță ai alege pentru tunet?",
+   "forte",
+   [
+    "piano",
+    "în șoaptă",
+    "tăcere"
+   ],
+   "Tunetul e tare."
+  ],
+  [
+   "Ce nuanță ai alege pentru o pisică ce merge pe vârfuri?",
+   "piano",
+   [
+    "forte",
+    "foarte tare",
+    "tunător"
+   ],
+   "Pisica e liniștită."
+  ],
+  [
+   "Ce nuanță ai alege pentru un uriaș care tropăie?",
+   "forte",
+   [
+    "piano",
+    "în șoaptă",
+    "abia auzit"
+   ],
+   "Uriașul face pași tari."
+  ],
+  [
+   "Ce face un sunet care trece de la piano la forte?",
+   "crește",
+   [
+    "scade",
+    "se oprește",
+    "coboară"
+   ],
+   "Din încet devine tare."
+  ],
+  [
+   "Ce face un sunet care trece de la forte la piano?",
+   "scade",
+   [
+    "crește",
+    "urcă",
+    "se grăbește"
+   ],
+   "Din tare devine încet."
+  ],
+  [
+   "Ce litere scriu muzicienii pentru tare și încet?",
+   "f și p",
+   [
+    "a și b",
+    "t și î",
+    "x și y"
+   ],
+   "f = forte, p = piano."
+  ],
+  [
+   "Ce nu e o nuanță?",
+   "repede",
+   [
+    "tare",
+    "încet",
+    "mediu"
+   ],
+   "Repede e despre tempo."
+  ],
+  [
+   "Ce cuvânt nu ține de nuanțe?",
+   "tempo",
+   [
+    "forte",
+    "piano",
+    "mediu"
+   ],
+   "Tempoul e viteza."
+  ],
+  [
+   "Cum pășim la „Mergi cum îți spun!” când muzica e forte?",
+   "apăsat, cu pași puternici",
+   [
+    "pe vârfuri, fără zgomot",
+    "alergând repede",
+    "stăm pe loc"
+   ],
+   "Forte = pași apăsați."
+  ],
+  [
+   "Cum pășim la „Mergi cum îți spun!” când muzica e piano?",
+   "ușor, pe vârfuri",
+   [
+    "apăsat, tropăind",
+    "sărind tare",
+    "bătând din picior"
+   ],
+   "Piano = pași ușori."
+  ],
+  [
+   "Cum pășim când muzica crește încet-încet?",
+   "tot mai apăsat",
+   [
+    "tot mai ușor",
+    "la fel tot timpul",
+    "ne oprim"
+   ],
+   "Pașii urmează nuanța."
+  ],
+  [
+   "Cum pășim când muzica scade încet-încet?",
+   "tot mai ușor",
+   [
+    "tot mai apăsat",
+    "tropăind",
+    "sărind"
+   ],
+   "Pașii urmează nuanța."
+  ],
+  [
+   "Care e o nuanță medie?",
+   "nici tare, nici încet",
+   [
+    "foarte tare, ca tunetul",
+    "foarte încet, ca șoapta",
+    "fără niciun sunet"
+   ],
+   "La mijloc."
+  ],
+  [
+   "Ce cuvinte italienești am învățat?",
+   "forte și piano",
+   [
+    "tempo și solo",
+    "bravo și pizza",
+    "ciao și grazie"
+   ],
+   "Forte și piano."
+  ],
+  [
+   "Ce înseamnă „din ce în ce mai tare”?",
+   "sunetul crește",
+   [
+    "sunetul scade",
+    "sunetul se oprește",
+    "sunetul coboară"
+   ],
+   "Crește."
+  ],
+  [
+   "Ce înseamnă „din ce în ce mai încet”?",
+   "sunetul scade",
+   [
+    "sunetul crește",
+    "sunetul urcă",
+    "sunetul se grăbește"
+   ],
+   "Scade."
+  ],
+  [
+   "Ce gest face Noti când vrea piano?",
+   "apropie mâinile",
+   [
+    "depărtează mâinile larg",
+    "ridică pumnii",
+    "bate din picior"
+   ],
+   "Mâinile apropiate = încet."
+  ],
+  [
+   "Ce gest face Noti când vrea forte?",
+   "depărtează mâinile",
+   [
+    "apropie mâinile",
+    "pune degetul la gură",
+    "coboară capul"
+   ],
+   "Mâinile depărtate = tare."
+  ],
+  [
+   "Pianul poate cânta doar încet.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Poate cânta și încet, și tare."
+  ],
+  [
+   "Ce onomatopee am cânta piano pentru un șoricel?",
+   "chiț, chiț, încet",
+   [
+    "bum, bum, tare",
+    "ciu, ciu, tare",
+    "muuu, tare"
+   ],
+   "Șoricelul e liniștit."
+  ],
+  [
+   "Ce onomatopee am cânta forte pentru un tunet?",
+   "bum, bum, tare",
+   [
+    "chiț, chiț, încet",
+    "pic, pic, încet",
+    "cip, cip, încet"
+   ],
+   "Tunetul e puternic."
+  ],
+  [
+   "Cântecul de sărbătoare îl cântăm forte, dar fără să țipăm.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Tare, dar frumos."
+  ],
+  [
+   "Ce nuanță se potrivește la bibliotecă?",
+   "piano",
+   [
+    "forte",
+    "foarte tare",
+    "strigat"
+   ],
+   "Acolo vorbim încet."
+  ],
+  [
+   "Clopotul se aude tot mai tare. Ce face sunetul?",
+   "crește",
+   [
+    "scade",
+    "se oprește",
+    "coboară"
+   ],
+   "Tot mai tare = crește."
+  ],
+  [
+   "Vocea mamei care pleacă din cameră se aude tot mai încet. Ce face sunetul?",
+   "scade",
+   [
+    "crește",
+    "urcă",
+    "se grăbește"
+   ],
+   "Tot mai încet = scade."
+  ]
+ ],
+ "greu": [
+  [
+   "Ce nu se potrivește cu celelalte?",
+   "repede",
+   [
+    "forte",
+    "piano",
+    "mediu"
+   ],
+   "Repede ține de tempo, celelalte de nuanțe."
+  ],
+  [
+   "Ce cuvânt nu e despre cât de tare cântăm?",
+   "lent",
+   [
+    "piano",
+    "forte",
+    "mediu"
+   ],
+   "Lent e despre viteză."
+  ],
+  [
+   "Ordonează de la cel mai încet la cel mai tare: forte, piano, mediu.",
+   "piano, mediu, forte",
+   [
+    "forte, mediu, piano",
+    "mediu, piano, forte",
+    "piano, forte, mediu"
+   ],
+   "Încet, la mijloc, tare."
+  ],
+  [
+   "Ordonează de la cel mai tare la cel mai încet: mediu, forte, piano.",
+   "forte, mediu, piano",
+   [
+    "piano, mediu, forte",
+    "mediu, forte, piano",
+    "forte, piano, mediu"
+   ],
+   "Tare, la mijloc, încet."
+  ],
+  [
+   "Trenul se aude: încet, mediu, tare. Ce face?",
+   "se apropie",
+   [
+    "se îndepărtează",
+    "stă pe loc",
+    "doarme în gară"
+   ],
+   "Sunetul crește."
+  ],
+  [
+   "Trenul se aude: tare, mediu, încet. Ce face?",
+   "se îndepărtează",
+   [
+    "se apropie",
+    "stă pe loc",
+    "pornește lângă noi"
+   ],
+   "Sunetul scade."
+  ],
+  [
+   "Pe note scrie: p, apoi f. Cum cânți?",
+   "întâi încet, apoi tare",
+   [
+    "întâi tare, apoi încet",
+    "tare tot timpul",
+    "încet tot timpul"
+   ],
+   "p = piano, f = forte."
+  ],
+  [
+   "Pe note scrie: f, apoi p. Cum cânți?",
+   "întâi tare, apoi încet",
+   [
+    "întâi încet, apoi tare",
+    "încet tot timpul",
+    "tare tot timpul"
+   ],
+   "f = forte, p = piano."
+  ],
+  [
+   "Pe note scrie: f, f, p. Cum cânți cele trei versuri?",
+   "tare, tare, încet",
+   [
+    "încet, încet, tare",
+    "tare, încet, tare",
+    "încet, tare, tare"
+   ],
+   "f = tare, p = încet."
+  ],
+  [
+   "Pe note scrie: p, f, p. Cum cânți cele trei versuri?",
+   "încet, tare, încet",
+   [
+    "tare, încet, tare",
+    "încet, încet, tare",
+    "tare, tare, încet"
+   ],
+   "Citim literă cu literă."
+  ],
+  [
+   "Ce lipsește din șirul care se repetă: f, p, f, p, f, ___ ?",
+   "p",
+   [
+    "f",
+    "m",
+    "nimic"
+   ],
+   "Forte și piano alternează."
+  ],
+  [
+   "Ce lipsește din șirul care se repetă: p, p, f, p, p, ___ ?",
+   "f",
+   [
+    "p",
+    "m",
+    "nimic"
+   ],
+   "p, p, f se repetă."
+  ],
+  [
+   "Un grup cântă forte, celălalt răspunde piano, de 3 ori. De câte ori s-a auzit piano?",
+   "3",
+   [
+    "6",
+    "1",
+    "2"
+   ],
+   "O dată la fiecare răspuns."
+  ],
+  [
+   "Corul cântă 2 versuri forte și 3 versuri piano. Câte versuri a cântat?",
+   "5",
+   [
+    "2",
+    "3",
+    "6"
+   ],
+   "2 + 3 = 5."
+  ],
+  [
+   "Ce greșeală e aici: „Forte înseamnă încet.”",
+   "forte înseamnă tare",
+   [
+    "forte înseamnă lent",
+    "forte înseamnă repede",
+    "forte înseamnă jos"
+   ],
+   "Forte = tare."
+  ],
+  [
+   "Ce greșeală e aici: „Când cântăm forte, țipăm cât putem.”",
+   "cântăm tare, dar fără să țipăm",
+   [
+    "cântăm foarte încet",
+    "nu cântăm deloc",
+    "cântăm doar în șoaptă"
+   ],
+   "Ne păstrăm vocea sănătoasă."
+  ],
+  [
+   "Ce greșeală e aici: „Ecoul răspunde mai tare decât strigătul.”",
+   "ecoul răspunde mai încet",
+   [
+    "ecoul răspunde mai repede",
+    "ecoul răspunde mai gros",
+    "ecoul nu răspunde niciodată"
+   ],
+   "Ecoul e piano."
+  ],
+  [
+   "Ce greșeală e aici: „Când sunetul crește, apropiem mâinile.”",
+   "când crește, depărtăm mâinile",
+   [
+    "când crește, batem din palme",
+    "când crește, ridicăm piciorul",
+    "când crește, închidem ochii"
+   ],
+   "Mâinile depărtate = mai tare."
+  ],
+  [
+   "Un copil spune: „Piano înseamnă rar.” Ce îi răspunzi?",
+   "piano înseamnă încet, nu rar",
+   [
+    "ai dreptate, piano înseamnă rar",
+    "piano înseamnă repede și tare",
+    "piano înseamnă jos și gros"
+   ],
+   "Rar ține de tempo."
+  ],
+  [
+   "Un copil spune: „Forte înseamnă înalt.” Ce îi răspunzi?",
+   "forte înseamnă tare, nu înalt",
+   [
+    "ai dreptate, forte înseamnă înalt",
+    "forte înseamnă încet și jos",
+    "forte înseamnă rar și lent"
+   ],
+   "Înalt ține de înălțime."
+  ],
+  [
+   "O muzică e lentă și forte. Cum e?",
+   "rară și tare",
+   [
+    "repede și încetă",
+    "rară și încetă",
+    "repede și tare"
+   ],
+   "Lent = rar; forte = tare."
+  ],
+  [
+   "O muzică e repede și piano. Cum e?",
+   "grăbită și încetă",
+   [
+    "rară și tare",
+    "grăbită și tare",
+    "rară și încetă"
+   ],
+   "Repede = grăbit; piano = încet."
+  ],
+  [
+   "Ce face sunetul la „ciu, ciu” cântat întâi piano, apoi mediu, apoi forte?",
+   "crește",
+   [
+    "scade",
+    "rămâne la fel",
+    "se oprește"
+   ],
+   "Din încet spre tare."
+  ],
+  [
+   "Ce face sunetul la „ciu, ciu” cântat întâi forte, apoi mediu, apoi piano?",
+   "scade",
+   [
+    "crește",
+    "urcă",
+    "se grăbește"
+   ],
+   "Din tare spre încet."
+  ],
+  [
+   "Ce gesturi fac mâinile pentru „piano, apoi forte”?",
+   "apropiate, apoi depărtate",
+   [
+    "depărtate, apoi apropiate",
+    "apropiate tot timpul",
+    "depărtate tot timpul"
+   ],
+   "Încet: aproape; tare: departe."
+  ],
+  [
+   "Ce gesturi fac mâinile pentru „forte, apoi piano”?",
+   "depărtate, apoi apropiate",
+   [
+    "apropiate, apoi depărtate",
+    "depărtate tot timpul",
+    "apropiate tot timpul"
+   ],
+   "Tare: departe; încet: aproape."
+  ],
+  [
+   "De ce alegem piano pentru cântecul de leagăn?",
+   "cântecul vorbește despre somn și liniște",
+   [
+    "e un cântec de meci",
+    "e un marș de paradă",
+    "vrem să trezim bebelușul"
+   ],
+   "Nuanța urmează textul."
+  ],
+  [
+   "De ce putem alege forte pentru un cântec de sărbătoare?",
+   "e un cântec vesel, plin de bucurie",
+   [
+    "e un cântec de somn",
+    "e un cântec trist",
+    "e un cântec de șoaptă"
+   ],
+   "Nuanța urmează textul."
+  ],
+  [
+   "Ce nuanță ai alege pentru un vers care spune „Șșș, doarme pisicuța”?",
+   "piano",
+   [
+    "forte",
+    "tare, tunător",
+    "strigat"
+   ],
+   "Textul cere liniște."
+  ],
+  [
+   "Ce nuanță ai alege pentru un vers care spune „Hai, toți la paradă!”?",
+   "forte",
+   [
+    "piano",
+    "în șoaptă",
+    "tăcere"
+   ],
+   "Textul cere voioșie."
+  ],
+  [
+   "Care afirmație e adevărată?",
+   "Un cântec se poate cânta și piano, și forte.",
+   [
+    "Un cântec are o singură nuanță, mereu.",
+    "Piano și forte sunt tempouri.",
+    "Forte înseamnă să țipi."
+   ],
+   "Nuanța se poate schimba."
+  ],
+  [
+   "Care afirmație e falsă?",
+   "Piano înseamnă tare.",
+   [
+    "Forte înseamnă tare.",
+    "Pianul cântă și încet, și tare.",
+    "Ecoul răspunde mai încet."
+   ],
+   "Piano = încet."
+  ],
+  [
+   "Ce instrument are numele legat de nuanțe?",
+   "pianul",
+   [
+    "vioara",
+    "chitara",
+    "fluierul"
+   ],
+   "Pianul cântă piano și forte."
+  ],
+  [
+   "Pași apăsați, apoi pași pe vârfuri. Ce nuanțe arată?",
+   "forte, apoi piano",
+   [
+    "piano, apoi forte",
+    "forte, apoi forte",
+    "piano, apoi piano"
+   ],
+   "Apăsat = tare; pe vârfuri = încet."
+  ],
+  [
+   "Pași pe vârfuri, apoi tot mai apăsați. Ce face muzica?",
+   "crește",
+   [
+    "scade",
+    "se oprește",
+    "rămâne la fel"
+   ],
+   "Din piano spre forte."
+  ],
+  [
+   "Pași tot mai ușori, până pe vârfuri. Ce face muzica?",
+   "scade",
+   [
+    "crește",
+    "se grăbește",
+    "urcă"
+   ],
+   "Din forte spre piano."
+  ],
+  [
+   "Ce două lucruri am învățat să nu le încurcăm cu tare-încet?",
+   "repede-lent și înalt-jos",
+   [
+    "mic-mare și ziua-noaptea",
+    "vara-iarna și ploaia-soarele",
+    "dreapta-stânga și sus-jos"
+   ],
+   "Viteza și înălțimea sunt altceva."
+  ],
+  [
+   "Ce greșește cine cântă forte un vers despre un bebeluș care doarme?",
+   "textul cere piano",
+   [
+    "textul cere forte",
+    "textul cere țipete",
+    "nu greșește nimic"
+   ],
+   "Nuanța urmează textul."
+  ],
+  [
+   "Ce nuanță are ecoul unui strigăt forte?",
+   "piano",
+   [
+    "forte",
+    "foarte tare",
+    "mai tare decât strigătul"
+   ],
+   "Ecoul e mai încet."
+  ],
+  [
+   "Cântăm forte și piano cu onomatopee. Care pereche e potrivită?",
+   "„BUM!” forte și „pic” piano",
+   [
+    "„pic” forte și „BUM!” piano",
+    "amândouă piano",
+    "amândouă forte"
+   ],
+   "Tunetul tare, picătura încet."
+  ],
+  [
+   "Ce nuanță e mai potrivită pentru un vers de mijloc, liniștit dar nu șoptit?",
+   "mediu",
+   [
+    "forte",
+    "piano",
+    "strigat"
+   ],
+   "La mijloc."
+  ],
+  [
+   "Ce simbol se folosește pe note pentru „tare”?",
+   "f",
+   [
+    "p",
+    "t",
+    "m"
+   ],
+   "f de la forte."
+  ],
+  [
+   "Ce simbol se folosește pe note pentru „încet”?",
+   "p",
+   [
+    "f",
+    "i",
+    "m"
+   ],
+   "p de la piano."
+  ],
+  [
+   "De câte ori apare litera f în: f, p, f, p, f?",
+   "3",
+   [
+    "2",
+    "5",
+    "1"
+   ],
+   "f, f, f."
+  ],
+  [
+   "De câte ori apare litera p în: p, f, p, p, f?",
+   "3",
+   [
+    "2",
+    "5",
+    "4"
+   ],
+   "p, p, p."
+  ],
+  [
+   "Cântecul crește de la piano la forte. Ce animal ar arăta asta?",
+   "un tren care se apropie",
+   [
+    "un tren care pleacă departe",
+    "un melc care doarme",
+    "o pisică pe vârfuri"
+   ],
+   "Tot mai tare."
+  ],
+  [
+   "Cântecul scade de la forte la piano. Ce ar arăta asta?",
+   "o furtună care trece și se liniștește",
+   [
+    "o furtună care începe și crește",
+    "un tren care se apropie",
+    "o paradă care vine spre noi"
+   ],
+   "Tot mai încet."
+  ],
+  [
+   "Forte și înalt sunt același lucru.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Forte e despre putere, înalt despre subțire-gros."
+  ],
+  [
+   "Un sunet poate fi și jos, și piano.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Puterea și înălțimea sunt diferite."
+  ],
+  [
+   "Care e regula lecției?",
+   "forte e tare, piano e încet, iar sunetul poate crește sau scădea",
+   [
+    "forte e încet, piano e tare, iar sunetul nu se schimbă",
+    "forte și piano sunt tempouri ale muzicii",
+    "forte înseamnă să țipăm, piano să tăcem"
+   ],
+   "Alegem nuanța după cântec și nu țipăm."
+  ],
+  [
+   "Ce face Noti cu mâinile pentru „crește, apoi scade”?",
+   "le depărtează, apoi le apropie",
+   [
+    "le apropie, apoi le depărtează",
+    "le ține nemișcate tot timpul",
+    "bate din palme de două ori"
+   ],
+   "Departe = tare; aproape = încet."
+  ],
+  [
+   "Ce nuanță se potrivește cu o ploaie care abia începe?",
+   "piano",
+   [
+    "forte",
+    "foarte tare",
+    "tunător"
+   ],
+   "Primele picături sunt încete."
+  ],
+  [
+   "Ce nuanță se potrivește cu o ploaie mare, cu tunete?",
+   "forte",
+   [
+    "piano",
+    "în șoaptă",
+    "abia auzit"
+   ],
+   "Furtuna e tare."
+  ],
+  [
+   "Pe note scrie: p, p, f, f. Cum cânți cele patru versuri?",
+   "încet, încet, tare, tare",
+   [
+    "tare, tare, încet, încet",
+    "încet, tare, încet, tare",
+    "tare, încet, tare, încet"
+   ],
+   "p = încet, f = tare."
+  ],
+  [
+   "Ce nuanță nu se potrivește la un cântec de leagăn?",
+   "forte",
+   [
+    "piano",
+    "încet",
+    "mediu spre încet"
+   ],
+   "Cântecul de leagăn nu e tare."
+  ]
+ ]
+}

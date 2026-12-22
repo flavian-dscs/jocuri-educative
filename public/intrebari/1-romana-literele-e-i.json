@@ -359,59 +359,15 @@
    "„ecran” începe cu e."
   ],
   [
-   "⚽ Ce literă lipsește: m_nge?",
-   "i",
-   [
-    "u",
-    "j",
-    "l"
-   ],
-   "Cuvântul este „minge”: lipsește litera i.",
-   "⚽"
-  ],
-  [
-   "🚕 Ce literă lipsește: tax_?",
-   "i",
-   [
-    "j",
-    "e",
-    "l"
-   ],
-   "Cuvântul este „taxi”: lipsește litera i.",
-   "🚕"
-  ],
-  [
-   "💍 Ce literă lipsește: in_l?",
+   "🏢 Ce literă lipsește: _taj?",
    "e",
    [
-    "c",
+    "a",
     "i",
-    "o"
+    "c"
    ],
-   "Cuvântul este „inel”: lipsește litera e.",
-   "💍"
-  ],
-  [
-   "🍞 Ce literă lipsește: pâin_?",
-   "e",
-   [
-    "i",
-    "c",
-    "a"
-   ],
-   "Cuvântul este „pâine”: lipsește litera e.",
-   "🍞"
-  ],
-  [
-   "💡 Ce literă lipsește: b_c?",
-   "e",
-   [
-    "o",
-    "i",
-    "a"
-   ],
-   "Cuvântul este „bec”: lipsește litera e.",
-   "💡"
+   "Cuvântul este „etaj”: lipsește litera e.",
+   "🏢"
   ],
   [
    "🚆 Ce literă lipsește: tr_n?",
@@ -425,26 +381,70 @@
    "🚆"
   ],
   [
-   "🖊️ Ce literă lipsește: p_x?",
-   "i",
-   [
-    "j",
-    "l",
-    "u"
-   ],
-   "Cuvântul este „pix”: lipsește litera i.",
-   "🖊️"
-  ],
-  [
    "⛰️ Ce literă lipsește: munt_?",
    "e",
    [
-    "c",
+    "a",
     "i",
-    "o"
+    "c"
    ],
    "Cuvântul este „munte”: lipsește litera e.",
    "⛰️"
+  ],
+  [
+   "🍞 Ce literă lipsește: pâin_?",
+   "e",
+   [
+    "o",
+    "c",
+    "i"
+   ],
+   "Cuvântul este „pâine”: lipsește litera e.",
+   "🍞"
+  ],
+  [
+   "⚽ Ce literă lipsește: m_nge?",
+   "i",
+   [
+    "l",
+    "e",
+    "j"
+   ],
+   "Cuvântul este „minge”: lipsește litera i.",
+   "⚽"
+  ],
+  [
+   "📕 Ce literă lipsește: cart_?",
+   "e",
+   [
+    "o",
+    "c",
+    "a"
+   ],
+   "Cuvântul este „carte”: lipsește litera e.",
+   "📕"
+  ],
+  [
+   "💡 Ce literă lipsește: b_c?",
+   "e",
+   [
+    "a",
+    "i",
+    "c"
+   ],
+   "Cuvântul este „bec”: lipsește litera e.",
+   "💡"
+  ],
+  [
+   "🚕 Ce literă lipsește: tax_?",
+   "i",
+   [
+    "j",
+    "u",
+    "l"
+   ],
+   "Cuvântul este „taxi”: lipsește litera i.",
+   "🚕"
   ],
   [
    "Citește silabele: că-mi-lă. Ce cuvânt obții?",
@@ -507,32 +507,32 @@
    "Lipim silabele: lap-te, adică „lapte”."
   ],
   [
-   "Adevărat sau fals? Cuvântul „Maria” începe cu sunetul e.",
+   "Adevărat sau fals? Cuvântul „eu” începe cu sunetul i.",
    "fals",
    [
     "adevărat"
    ],
-   "„Maria” începe cu m, nu cu e."
+   "„eu” începe cu e, nu cu i."
   ],
   [
-   "Adevărat sau fals? Cuvântul „ecran” începe cu sunetul i.",
-   "fals",
+   "Adevărat sau fals? Cuvântul „ecran” începe cu sunetul e.",
+   "adevărat",
    [
-    "adevărat"
+    "fals"
    ],
-   "„ecran” începe cu e, nu cu i.",
+   "„ecran” începe cu e.",
    "🖥️"
   ],
   [
-   "🖥️ Ce literă lipsește: _cran?",
-   "e",
+   "🎬 Ce literă lipsește: f_lm?",
+   "i",
    [
-    "c",
-    "i",
-    "a"
+    "l",
+    "u",
+    "j"
    ],
-   "Cuvântul este „ecran”: lipsește litera e.",
-   "🖥️"
+   "Cuvântul este „film”: lipsește litera i.",
+   "🎬"
   ],
   [
    "Citește silabele: i-nel. Ce cuvânt obții?",
@@ -545,24 +545,24 @@
    "Lipim silabele: i-nel, adică „inel”."
   ],
   [
-   "Adevărat sau fals? Cuvântul „melc” începe cu sunetul i.",
-   "fals",
+   "Adevărat sau fals? Cuvântul „inimă” începe cu sunetul i.",
+   "adevărat",
    [
-    "adevărat"
+    "fals"
    ],
-   "„melc” începe cu m, nu cu i.",
-   "🐌"
+   "„inimă” începe cu i.",
+   "❤️"
   ],
   [
-   "🐪 Ce literă lipsește: căm_lă?",
-   "i",
+   "🪵 Ce literă lipsește: l_mn?",
+   "e",
    [
-    "e",
-    "u",
-    "j"
+    "c",
+    "i",
+    "o"
    ],
-   "Cuvântul este „cămilă”: lipsește litera i.",
-   "🐪"
+   "Cuvântul este „lemn”: lipsește litera e.",
+   "🪵"
   ],
   [
    "Citește silabele: e-le-fant. Ce cuvânt obții?",
@@ -1092,9 +1092,9 @@
    "Care este prima silabă a cuvântului „cămilă”?",
    "că",
    [
-    "cămi",
     "căm",
-    "mi"
+    "mi",
+    "ăc"
    ],
    "Despărțim: că-mi-lă. Prima silabă este „că”.",
    "🐪"
@@ -1103,9 +1103,9 @@
    "Care este prima silabă a cuvântului „cinema”?",
    "ci",
    [
-    "ma",
-    "cin",
-    "ic"
+    "ic",
+    "ne",
+    "cin"
    ],
    "Despărțim: ci-ne-ma. Prima silabă este „ci”."
   ],
@@ -1114,8 +1114,8 @@
    "e",
    [
     "ec",
-    "ecran",
-    "cran"
+    "cran",
+    "ea"
    ],
    "Despărțim: e-cran. Prima silabă este „e”.",
    "🖥️"
@@ -1124,9 +1124,9 @@
    "Care este prima silabă a cuvântului „mine”?",
    "mi",
    [
+    "m",
     "ne",
-    "min",
-    "im"
+    "min"
    ],
    "Despărțim: mi-ne. Prima silabă este „mi”."
   ],
@@ -1135,7 +1135,7 @@
    "i",
    [
     "ni",
-    "in",
+    "ini",
     "mă"
    ],
    "Despărțim: i-ni-mă. Prima silabă este „i”.",
@@ -1145,56 +1145,56 @@
    "Care este prima silabă a cuvântului „insulă”?",
    "in",
    [
+    "su",
     "i",
-    "ni",
-    "su"
+    "ni"
    ],
    "Despărțim: in-su-lă. Prima silabă este „in”.",
    "🏝️"
   ],
   [
-   "🐌 Ce literă lipsește: m_lc?",
-   "e",
+   "🏝️ Ce literă lipsește: _nsulă?",
+   "i",
    [
-    "a",
-    "o",
-    "c"
+    "j",
+    "l",
+    "u"
    ],
-   "Cuvântul este „melc”: lipsește litera e.",
-   "🐌"
+   "Cuvântul este „insulă”: lipsește litera i.",
+   "🏝️"
   ],
   [
-   "🎬 Ce literă lipsește: f_lm?",
+   "🐪 Ce literă lipsește: căm_lă?",
    "i",
    [
     "e",
-    "u",
-    "l"
+    "l",
+    "j"
    ],
-   "Cuvântul este „film”: lipsește litera i.",
-   "🎬"
+   "Cuvântul este „cămilă”: lipsește litera i.",
+   "🐪"
   ],
   [
-   "📕 Ce literă lipsește: cart_?",
-   "e",
+   "🖊️ Ce literă lipsește: p_x?",
+   "i",
    [
-    "c",
-    "a",
-    "i"
+    "e",
+    "l",
+    "u"
    ],
-   "Cuvântul este „carte”: lipsește litera e.",
-   "📕"
+   "Cuvântul este „pix”: lipsește litera i.",
+   "🖊️"
   ],
   [
-   "🏢 Ce literă lipsește: _taj?",
+   "🖥️ Ce literă lipsește: _cran?",
    "e",
    [
-    "a",
+    "i",
     "c",
-    "i"
+    "a"
    ],
-   "Cuvântul este „etaj”: lipsește litera e.",
-   "🏢"
+   "Cuvântul este „ecran”: lipsește litera e.",
+   "🖥️"
   ],
   [
    "Citește silabele: ma-mi. Ce cuvânt obții?",
@@ -1459,131 +1459,111 @@
    "„tren” nu începe cu i; celelalte da."
   ],
   [
-   "Așază silabele în ordine: me – nu. Ce cuvânt obții?",
-   "nume",
+   "Așază silabele în ordine: te – lap. Ce cuvânt obții?",
+   "lapte",
    [
-    "menu",
-    "cinema",
-    "mine"
+    "telap",
+    "carte",
+    "etaj"
    ],
-   "Ordinea bună este nu-me: „nume”."
-  ],
-  [
-   "Așază silabele în ordine: mi – că – lă. Ce cuvânt obții?",
-   "cămilă",
-   [
-    "lăcămi",
-    "micălă",
-    "milăcă"
-   ],
-   "Ordinea bună este că-mi-lă: „cămilă”.",
-   "🐪"
+   "Ordinea bună este lap-te: „lapte”.",
+   "🥛"
   ],
   [
    "Așază silabele în ordine: ge – min. Ce cuvânt obții?",
    "minge",
    [
     "gemin",
-    "Maria",
-    "nume"
+    "mami",
+    "carte"
    ],
    "Ordinea bună este min-ge: „minge”.",
    "⚽"
+  ],
+  [
+   "Așază silabele în ordine: me – nu. Ce cuvânt obții?",
+   "nume",
+   [
+    "menu",
+    "mine",
+    "minge"
+   ],
+   "Ordinea bună este nu-me: „nume”."
   ],
   [
    "Așază silabele în ordine: re – sa. Ce cuvânt obții?",
    "sare",
    [
     "resa",
-    "cinema",
-    "picior"
+    "nimeni",
+    "cămilă"
    ],
    "Ordinea bună este sa-re: „sare”."
-  ],
-  [
-   "Așază silabele în ordine: ri – a – Ma. Ce cuvânt obții?",
-   "Maria",
-   [
-    "riMaa",
-    "aMari",
-    "riaMa"
-   ],
-   "Ordinea bună este Ma-ri-a: „Maria”."
   ],
   [
    "Așază silabele în ordine: taj – e. Ce cuvânt obții?",
    "etaj",
    [
     "taje",
-    "inel",
-    "carte"
+    "lapte",
+    "nume"
    ],
    "Ordinea bună este e-taj: „etaj”.",
    "🏢"
+  ],
+  [
+   "Așază silabele în ordine: cior – pi. Ce cuvânt obții?",
+   "picior",
+   [
+    "ciorpi",
+    "insulă",
+    "etaj"
+   ],
+   "Ordinea bună este pi-cior: „picior”.",
+   "🦶"
   ],
   [
    "Așază silabele în ordine: xi – ta. Ce cuvânt obții?",
    "taxi",
    [
     "xita",
-    "ecran",
-    "carte"
+    "etaj",
+    "nimeni"
    ],
    "Ordinea bună este ta-xi: „taxi”.",
    "🚕"
-  ],
-  [
-   "Așază silabele în ordine: mi – ma. Ce cuvânt obții?",
-   "mami",
-   [
-    "mima",
-    "picior",
-    "minge"
-   ],
-   "Ordinea bună este ma-mi: „mami”."
   ],
   [
    "Așază silabele în ordine: cran – e. Ce cuvânt obții?",
    "ecran",
    [
     "crane",
-    "inimă",
-    "pâine"
+    "inel",
+    "minge"
    ],
    "Ordinea bună este e-cran: „ecran”.",
    "🖥️"
   ],
   [
-   "Așază silabele în ordine: nel – i. Ce cuvânt obții?",
-   "inel",
+   "Așază silabele în ordine: ni – me – ni. Ce cuvânt obții?",
+   "nimeni",
    [
-    "neli",
-    "Maria",
-    "munte"
+    "ninime",
+    "menini",
+    "cămilă"
    ],
-   "Ordinea bună este i-nel: „inel”.",
-   "💍"
+   "Ordinea bună este ni-me-ni: „nimeni”."
   ],
   [
-   "Câte litere are cuvântul „inel”?",
-   "patru",
+   "Așază silabele în ordine: fant – e – le. Ce cuvânt obții?",
+   "elefant",
    [
-    "trei",
-    "cinci",
-    "două"
+    "lefante",
+    "efantle",
+    "leefant"
    ],
-   "Numărăm: i-n-e-l. Sunt patru litere.",
-   "💍"
-  ],
-  [
-   "Câte litere are cuvântul „nimeni”?",
-   "șase",
-   [
-    "cinci",
-    "șapte",
-    "patru"
-   ],
-   "Numărăm: n-i-m-e-n-i. Sunt șase litere."
+   "Ordinea bună este e-le-fant: „elefant”.",
+   "🐘"
   ],
   [
    "Câte litere are cuvântul „cinema”?",
@@ -1596,15 +1576,25 @@
    "Numărăm: c-i-n-e-m-a. Sunt șase litere."
   ],
   [
-   "Câte litere are cuvântul „taxi”?",
-   "patru",
+   "Câte litere are cuvântul „picior”?",
+   "șase",
    [
-    "trei",
     "cinci",
-    "două"
+    "șapte",
+    "patru"
    ],
-   "Numărăm: t-a-x-i. Sunt patru litere.",
-   "🚕"
+   "Numărăm: p-i-c-i-o-r. Sunt șase litere.",
+   "🦶"
+  ],
+  [
+   "Câte litere are cuvântul „eu”?",
+   "două",
+   [
+    "una",
+    "trei",
+    "patru"
+   ],
+   "Numărăm: e-u. Sunt două litere."
   ],
   [
    "Câte litere are cuvântul „tren”?",
@@ -1629,16 +1619,6 @@
    "💡"
   ],
   [
-   "Câte litere are cuvântul „lift”?",
-   "patru",
-   [
-    "trei",
-    "cinci",
-    "două"
-   ],
-   "Numărăm: l-i-f-t. Sunt patru litere."
-  ],
-  [
    "Câte litere are cuvântul „etaj”?",
    "patru",
    [
@@ -1648,6 +1628,27 @@
    ],
    "Numărăm: e-t-a-j. Sunt patru litere.",
    "🏢"
+  ],
+  [
+   "Câte litere are cuvântul „pix”?",
+   "trei",
+   [
+    "două",
+    "patru",
+    "una"
+   ],
+   "Numărăm: p-i-x. Sunt trei litere.",
+   "🖊️"
+  ],
+  [
+   "Câte litere are cuvântul „nume”?",
+   "patru",
+   [
+    "trei",
+    "cinci",
+    "două"
+   ],
+   "Numărăm: n-u-m-e. Sunt patru litere."
   ],
   [
    "Unde auzi sunetul i în cuvântul „pix”?",
@@ -1714,30 +1715,30 @@
    "Spune rar „mine”: sunetul e se aude la sfârșit."
   ],
   [
-   "Adevărat sau fals? Cuvântul „ecran” începe cu sunetul e.",
-   "adevărat",
-   [
-    "fals"
-   ],
-   "„ecran” începe cu e.",
-   "🖥️"
-  ],
-  [
-   "Adevărat sau fals? Cuvântul „picior” începe cu sunetul e.",
+   "Adevărat sau fals? Cuvântul „film” începe cu sunetul e.",
    "fals",
    [
     "adevărat"
    ],
-   "„picior” începe cu p, nu cu e.",
-   "🦶"
+   "„film” începe cu f, nu cu e.",
+   "🎬"
+  ],
+  [
+   "Adevărat sau fals? Cuvântul „bec” începe cu sunetul i.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "„bec” începe cu b, nu cu i.",
+   "💡"
   ],
   [
    "Care este prima silabă a cuvântului „munte”?",
    "mun",
    [
-    "munte",
     "munt",
-    "te"
+    "mu",
+    "num"
    ],
    "Despărțim: mun-te. Prima silabă este „mun”.",
    "⛰️"
@@ -1746,9 +1747,9 @@
    "Care este prima silabă a cuvântului „inel”?",
    "i",
    [
+    "ia",
     "nel",
-    "in",
-    "inel"
+    "in"
    ],
    "Despărțim: i-nel. Prima silabă este „i”.",
    "💍"
@@ -1757,9 +1758,9 @@
    "Care este prima silabă a cuvântului „etaj”?",
    "e",
    [
-    "et",
     "ea",
-    "etaj"
+    "et",
+    "taj"
    ],
    "Despărțim: e-taj. Prima silabă este „e”.",
    "🏢"
@@ -1775,25 +1776,26 @@
    "„picior” nu începe cu e; celelalte da."
   ],
   [
-   "Așază silabele în ordine: e – fant – le. Ce cuvânt obții?",
-   "elefant",
+   "Așază silabele în ordine: că – lă – mi. Ce cuvânt obții?",
+   "cămilă",
    [
-    "lefante",
-    "fantele",
-    "leefant"
+    "călămi",
+    "micălă",
+    "milăcă"
    ],
-   "Ordinea bună este e-le-fant: „elefant”.",
-   "🐘"
+   "Ordinea bună este că-mi-lă: „cămilă”.",
+   "🐪"
   ],
   [
-   "Câte litere are cuvântul „mine”?",
-   "patru",
+   "Câte litere are cuvântul „cămilă”?",
+   "șase",
    [
-    "trei",
     "cinci",
-    "două"
+    "șapte",
+    "patru"
    ],
-   "Numărăm: m-i-n-e. Sunt patru litere."
+   "Numărăm: c-ă-m-i-l-ă. Sunt șase litere.",
+   "🐪"
   ],
   [
    "Unde auzi sunetul e în cuvântul „cinema”?",
@@ -1806,13 +1808,12 @@
    "Spune rar „cinema”: sunetul e se aude în mijloc."
   ],
   [
-   "Adevărat sau fals? Cuvântul „lemn” începe cu sunetul i.",
+   "Adevărat sau fals? Cuvântul „nume” începe cu sunetul i.",
    "fals",
    [
     "adevărat"
    ],
-   "„lemn” începe cu l, nu cu i.",
-   "🪵"
+   "„nume” începe cu n, nu cu i."
   ]
  ]
 }

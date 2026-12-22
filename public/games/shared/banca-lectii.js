@@ -135,7 +135,7 @@
   }
 
   /** Jocul liber al unei clase: câte un generator pe materie, din băncile aduse ale clasei. */
-  const SUBIECTE = ['matematica', 'romana', 'stiinte', 'engleza', 'istorie', 'geografie', 'civica', 'dezvoltare', 'muzica', 'arte', 'sport'];
+  const SUBIECTE = ['matematica', 'romana', 'stiinte', 'engleza', 'franceza', 'germana', 'istorie', 'geografie', 'civica', 'dezvoltare', 'muzica', 'arte', 'sport'];
   const generatoare = SUBIECTE.map((subject) => ({
     id: `programa-${subject}`,
     subject,

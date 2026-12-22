@@ -1,0 +1,1666 @@
+{
+ "id": "2-matematica-ordonare-0-1000",
+ "titlu": "Ordonăm numerele până la 1000; axa numerelor",
+ "clasa": 2,
+ "materie": "matematica",
+ "usor": [
+  [
+   "Ordonează crescător: 191, 955, 536.",
+   "191, 536, 955",
+   [
+    "191, 955, 536",
+    "955, 536, 191",
+    "536, 191, 955"
+   ],
+   "Crescător: de la cel mai mic la cel mai mare."
+  ],
+  [
+   "Ordonează crescător: 341, 934, 821.",
+   "341, 821, 934",
+   [
+    "821, 341, 934",
+    "934, 821, 341",
+    "341, 934, 821"
+   ],
+   "Crescător: de la cel mai mic la cel mai mare."
+  ],
+  [
+   "Ordonează crescător: 913, 780, 479.",
+   "479, 780, 913",
+   [
+    "780, 479, 913",
+    "913, 780, 479",
+    "479, 913, 780"
+   ],
+   "Crescător: de la cel mai mic la cel mai mare."
+  ],
+  [
+   "Ordonează crescător: 705, 151, 514.",
+   "151, 514, 705",
+   [
+    "514, 151, 705",
+    "151, 705, 514",
+    "705, 151, 514"
+   ],
+   "Crescător: de la cel mai mic la cel mai mare."
+  ],
+  [
+   "Ordonează crescător: 361, 607, 272.",
+   "272, 361, 607",
+   [
+    "361, 272, 607",
+    "272, 607, 361",
+    "361, 607, 272"
+   ],
+   "Crescător: de la cel mai mic la cel mai mare."
+  ],
+  [
+   "Ordonează crescător: 131, 481, 385.",
+   "131, 385, 481",
+   [
+    "131, 481, 385",
+    "481, 385, 131",
+    "385, 131, 481"
+   ],
+   "Crescător: de la cel mai mic la cel mai mare."
+  ],
+  [
+   "Ordonează crescător: 224, 518, 663.",
+   "224, 518, 663",
+   [
+    "518, 224, 663",
+    "663, 518, 224",
+    "224, 663, 518"
+   ],
+   "Crescător: de la cel mai mic la cel mai mare."
+  ],
+  [
+   "Ordonează crescător: 139, 859, 990.",
+   "139, 859, 990",
+   [
+    "859, 139, 990",
+    "139, 990, 859",
+    "990, 859, 139"
+   ],
+   "Crescător: de la cel mai mic la cel mai mare."
+  ],
+  [
+   "Ordonează crescător: 939, 481, 107.",
+   "107, 481, 939",
+   [
+    "481, 107, 939",
+    "107, 939, 481",
+    "939, 481, 107"
+   ],
+   "Crescător: de la cel mai mic la cel mai mare."
+  ],
+  [
+   "Ordonează crescător: 844, 262, 918.",
+   "262, 844, 918",
+   [
+    "918, 844, 262",
+    "262, 918, 844",
+    "844, 262, 918"
+   ],
+   "Crescător: de la cel mai mic la cel mai mare."
+  ],
+  [
+   "Ordonează crescător: 396, 568, 958.",
+   "396, 568, 958",
+   [
+    "568, 396, 958",
+    "958, 568, 396",
+    "396, 958, 568"
+   ],
+   "Crescător: de la cel mai mic la cel mai mare."
+  ],
+  [
+   "Ordonează crescător: 425, 110, 838.",
+   "110, 425, 838",
+   [
+    "425, 110, 838",
+    "838, 425, 110",
+    "110, 838, 425"
+   ],
+   "Crescător: de la cel mai mic la cel mai mare."
+  ],
+  [
+   "Ordonează crescător: 192, 538, 868.",
+   "192, 538, 868",
+   [
+    "192, 868, 538",
+    "868, 538, 192",
+    "538, 192, 868"
+   ],
+   "Crescător: de la cel mai mic la cel mai mare."
+  ],
+  [
+   "Ordonează descrescător: 199, 901, 653.",
+   "901, 653, 199",
+   [
+    "199, 653, 901",
+    "901, 199, 653",
+    "199, 901, 653"
+   ],
+   "Descrescător: de la cel mai mare la cel mai mic."
+  ],
+  [
+   "Ordonează descrescător: 168, 880, 574.",
+   "880, 574, 168",
+   [
+    "574, 880, 168",
+    "880, 168, 574",
+    "168, 880, 574"
+   ],
+   "Descrescător: de la cel mai mare la cel mai mic."
+  ],
+  [
+   "Ordonează descrescător: 382, 836, 482.",
+   "836, 482, 382",
+   [
+    "382, 836, 482",
+    "382, 482, 836",
+    "482, 836, 382"
+   ],
+   "Descrescător: de la cel mai mare la cel mai mic."
+  ],
+  [
+   "Ordonează descrescător: 471, 165, 896.",
+   "896, 471, 165",
+   [
+    "896, 165, 471",
+    "471, 165, 896",
+    "471, 896, 165"
+   ],
+   "Descrescător: de la cel mai mare la cel mai mic."
+  ],
+  [
+   "Ordonează descrescător: 335, 122, 481.",
+   "481, 335, 122",
+   [
+    "335, 481, 122",
+    "481, 122, 335",
+    "122, 335, 481"
+   ],
+   "Descrescător: de la cel mai mare la cel mai mic."
+  ],
+  [
+   "Ordonează descrescător: 384, 115, 958.",
+   "958, 384, 115",
+   [
+    "384, 115, 958",
+    "958, 115, 384",
+    "115, 384, 958"
+   ],
+   "Descrescător: de la cel mai mare la cel mai mic."
+  ],
+  [
+   "Ordonează descrescător: 413, 132, 533.",
+   "533, 413, 132",
+   [
+    "413, 132, 533",
+    "132, 413, 533",
+    "413, 533, 132"
+   ],
+   "Descrescător: de la cel mai mare la cel mai mic."
+  ],
+  [
+   "Ordonează descrescător: 146, 972, 617.",
+   "972, 617, 146",
+   [
+    "617, 972, 146",
+    "146, 972, 617",
+    "972, 146, 617"
+   ],
+   "Descrescător: de la cel mai mare la cel mai mic."
+  ],
+  [
+   "Ce număr vine imediat înainte de 551?",
+   "550",
+   [
+    "552",
+    "541",
+    "549"
+   ],
+   "Vecinul dinainte este cu 1 mai mic."
+  ],
+  [
+   "Ce număr vine imediat înainte de 709?",
+   "708",
+   [
+    "710",
+    "699",
+    "707"
+   ],
+   "Vecinul dinainte este cu 1 mai mic."
+  ],
+  [
+   "Ce număr vine imediat înainte de 612?",
+   "611",
+   [
+    "613",
+    "602",
+    "610"
+   ],
+   "Vecinul dinainte este cu 1 mai mic."
+  ],
+  [
+   "Ce număr vine imediat înainte de 240?",
+   "239",
+   [
+    "241",
+    "230",
+    "238"
+   ],
+   "Vecinul dinainte este cu 1 mai mic."
+  ],
+  [
+   "Ce număr vine imediat înainte de 360?",
+   "359",
+   [
+    "361",
+    "350",
+    "358"
+   ],
+   "Vecinul dinainte este cu 1 mai mic."
+  ],
+  [
+   "Ce număr vine imediat înainte de 626?",
+   "625",
+   [
+    "627",
+    "616",
+    "624"
+   ],
+   "Vecinul dinainte este cu 1 mai mic."
+  ],
+  [
+   "Ce număr vine imediat înainte de 510?",
+   "509",
+   [
+    "511",
+    "500",
+    "508"
+   ],
+   "Vecinul dinainte este cu 1 mai mic."
+  ],
+  [
+   "Ce număr vine imediat înainte de 273?",
+   "272",
+   [
+    "274",
+    "263",
+    "271"
+   ],
+   "Vecinul dinainte este cu 1 mai mic."
+  ],
+  [
+   "Pe axă, din 10 în 10: 890, 900, 910, ?",
+   "920",
+   [
+    "911",
+    "930",
+    "921"
+   ],
+   "Pe axă numerele cresc: adunăm câte 10."
+  ],
+  [
+   "Pe axă, din 10 în 10: 540, 550, 560, ?",
+   "570",
+   [
+    "561",
+    "580",
+    "840"
+   ],
+   "Pe axă numerele cresc: adunăm câte 10."
+  ],
+  [
+   "Pe axă, din 10 în 10: 300, 310, 320, ?",
+   "330",
+   [
+    "321",
+    "340",
+    "600"
+   ],
+   "Pe axă numerele cresc: adunăm câte 10."
+  ],
+  [
+   "Pe axă, din 10 în 10: 700, 710, 720, ?",
+   "730",
+   [
+    "721",
+    "740",
+    "1000"
+   ],
+   "Pe axă numerele cresc: adunăm câte 10."
+  ],
+  [
+   "Pe axă, din 10 în 10: 660, 670, 680, ?",
+   "690",
+   [
+    "681",
+    "700",
+    "960"
+   ],
+   "Pe axă numerele cresc: adunăm câte 10."
+  ],
+  [
+   "Pe axă, din 10 în 10: 800, 810, 820, ?",
+   "830",
+   [
+    "821",
+    "840",
+    "1100"
+   ],
+   "Pe axă numerele cresc: adunăm câte 10."
+  ],
+  [
+   "Pe axă, din 10 în 10: 490, 500, 510, ?",
+   "520",
+   [
+    "511",
+    "530",
+    "790"
+   ],
+   "Pe axă numerele cresc: adunăm câte 10."
+  ],
+  [
+   "Pe axă, din 10 în 10: 520, 530, 540, ?",
+   "550",
+   [
+    "541",
+    "560",
+    "820"
+   ],
+   "Pe axă numerele cresc: adunăm câte 10."
+  ],
+  [
+   "602, 603, 604, ?",
+   "605",
+   [
+    "606",
+    "604",
+    "612"
+   ],
+   "Numărăm din 1 în 1."
+  ],
+  [
+   "455, 456, 457, ?",
+   "458",
+   [
+    "459",
+    "457",
+    "465"
+   ],
+   "Numărăm din 1 în 1."
+  ],
+  [
+   "950, 951, 952, ?",
+   "953",
+   [
+    "954",
+    "952",
+    "960"
+   ],
+   "Numărăm din 1 în 1."
+  ],
+  [
+   "776, 777, 778, ?",
+   "779",
+   [
+    "780",
+    "778",
+    "786"
+   ],
+   "Numărăm din 1 în 1."
+  ],
+  [
+   "109, 110, 111, ?",
+   "112",
+   [
+    "113",
+    "111",
+    "119"
+   ],
+   "Numărăm din 1 în 1."
+  ],
+  [
+   "650, 651, 652, ?",
+   "653",
+   [
+    "654",
+    "652",
+    "660"
+   ],
+   "Numărăm din 1 în 1."
+  ],
+  [
+   "Pe axă, din 100 în 100: 100, 200, ?, 400",
+   "300",
+   [
+    "210",
+    "250",
+    "500"
+   ],
+   "Adunăm câte 100."
+  ],
+  [
+   "Pe axă, din 100 în 100: 300, 400, ?, 600",
+   "500",
+   [
+    "410",
+    "450",
+    "700"
+   ],
+   "Adunăm câte 100."
+  ],
+  [
+   "Pe axă, din 100 în 100: 500, 600, ?, 800",
+   "700",
+   [
+    "610",
+    "650",
+    "900"
+   ],
+   "Adunăm câte 100."
+  ],
+  [
+   "Pe axă, din 100 în 100: 700, 800, ?, 1000",
+   "900",
+   [
+    "810",
+    "850",
+    "1100"
+   ],
+   "Adunăm câte 100."
+  ],
+  [
+   "Pe axă, din 100 în 100: 600, 700, ?, 900",
+   "800",
+   [
+    "710",
+    "750",
+    "1000"
+   ],
+   "Adunăm câte 100."
+  ],
+  [
+   "Ce înseamnă „crescător”?",
+   "de la mic la mare",
+   [
+    "de la mare la mic",
+    "la întâmplare",
+    "doar numere pare"
+   ],
+   "Crescător: numerele cresc, de la cel mai mic la cel mai mare."
+  ],
+  [
+   "Ce înseamnă „descrescător”?",
+   "de la mare la mic",
+   [
+    "de la mic la mare",
+    "la întâmplare",
+    "din 10 în 10"
+   ],
+   "Descrescător: numerele scad."
+  ],
+  [
+   "Pe axa numerelor, numerele mai mari stau…",
+   "în dreapta",
+   [
+    "în stânga",
+    "sus",
+    "la mijloc"
+   ],
+   "Pe axă, numerele cresc de la stânga la dreapta."
+  ],
+  [
+   "Pe axa numerelor, numerele mai mici stau în stânga.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Numerele cresc spre dreapta."
+  ],
+  [
+   "205, 350, 520 sunt ordonate crescător.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "205 < 350 < 520."
+  ],
+  [
+   "900, 700, 800 sunt ordonate descrescător.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Corect: 900, 800, 700."
+  ]
+ ],
+ "normal": [
+  [
+   "Ordonează crescător: 218, 246, 202.",
+   "202, 218, 246",
+   [
+    "218, 246, 202",
+    "218, 202, 246",
+    "246, 218, 202"
+   ],
+   "Crescător: de la cel mai mic la cel mai mare."
+  ],
+  [
+   "Ordonează crescător: 147, 118, 151.",
+   "118, 147, 151",
+   [
+    "118, 151, 147",
+    "147, 118, 151",
+    "151, 147, 118"
+   ],
+   "Crescător: de la cel mai mic la cel mai mare."
+  ],
+  [
+   "Ordonează crescător: 459, 460, 441.",
+   "441, 459, 460",
+   [
+    "459, 460, 441",
+    "459, 441, 460",
+    "460, 459, 441"
+   ],
+   "Crescător: de la cel mai mic la cel mai mare."
+  ],
+  [
+   "Ordonează descrescător: 953, 982, 992.",
+   "992, 982, 953",
+   [
+    "992, 953, 982",
+    "982, 992, 953",
+    "953, 982, 992"
+   ],
+   "Descrescător: de la cel mai mare la cel mai mic."
+  ],
+  [
+   "Ordonează crescător: 627, 675, 617.",
+   "617, 627, 675",
+   [
+    "627, 675, 617",
+    "675, 627, 617",
+    "617, 675, 627"
+   ],
+   "Crescător: de la cel mai mic la cel mai mare."
+  ],
+  [
+   "Ordonează crescător: 116, 125, 130.",
+   "116, 125, 130",
+   [
+    "130, 125, 116",
+    "116, 130, 125",
+    "125, 116, 130"
+   ],
+   "Crescător: de la cel mai mic la cel mai mare."
+  ],
+  [
+   "Ordonează descrescător: 941, 916, 977.",
+   "977, 941, 916",
+   [
+    "941, 916, 977",
+    "977, 916, 941",
+    "941, 977, 916"
+   ],
+   "Descrescător: de la cel mai mare la cel mai mic."
+  ],
+  [
+   "Ordonează descrescător: 419, 467, 422.",
+   "467, 422, 419",
+   [
+    "467, 419, 422",
+    "419, 422, 467",
+    "422, 467, 419"
+   ],
+   "Descrescător: de la cel mai mare la cel mai mic."
+  ],
+  [
+   "Ordonează crescător: 686, 644, 655.",
+   "644, 655, 686",
+   [
+    "644, 686, 655",
+    "686, 655, 644",
+    "655, 644, 686"
+   ],
+   "Crescător: de la cel mai mic la cel mai mare."
+  ],
+  [
+   "Ordonează crescător: 588, 505, 595.",
+   "505, 588, 595",
+   [
+    "505, 595, 588",
+    "588, 505, 595",
+    "595, 588, 505"
+   ],
+   "Crescător: de la cel mai mic la cel mai mare."
+  ],
+  [
+   "Ordonează crescător: 481, 495, 409.",
+   "409, 481, 495",
+   [
+    "481, 495, 409",
+    "409, 495, 481",
+    "481, 409, 495"
+   ],
+   "Crescător: de la cel mai mic la cel mai mare."
+  ],
+  [
+   "Ordonează crescător: 404, 120, 658, 15.",
+   "15, 120, 404, 658",
+   [
+    "404, 120, 15, 658",
+    "658, 404, 120, 15",
+    "120, 15, 404, 658"
+   ],
+   "Crescător: de la cel mai mic la cel mai mare."
+  ],
+  [
+   "Ordonează crescător: 103, 39, 522, 518.",
+   "39, 103, 518, 522",
+   [
+    "103, 39, 522, 518",
+    "103, 39, 518, 522",
+    "522, 518, 103, 39"
+   ],
+   "Crescător: de la cel mai mic la cel mai mare."
+  ],
+  [
+   "Ordonează crescător: 10, 661, 616, 475.",
+   "10, 475, 616, 661",
+   [
+    "616, 475, 10, 661",
+    "10, 616, 475, 661",
+    "475, 10, 616, 661"
+   ],
+   "Crescător: de la cel mai mic la cel mai mare."
+  ],
+  [
+   "Ordonează crescător: 588, 218, 46, 734.",
+   "46, 218, 588, 734",
+   [
+    "218, 46, 588, 734",
+    "734, 588, 218, 46",
+    "46, 588, 218, 734"
+   ],
+   "Crescător: de la cel mai mic la cel mai mare."
+  ],
+  [
+   "Ordonează crescător: 215, 712, 69, 461.",
+   "69, 215, 461, 712",
+   [
+    "69, 461, 215, 712",
+    "215, 712, 69, 461",
+    "712, 461, 215, 69"
+   ],
+   "Crescător: de la cel mai mic la cel mai mare."
+  ],
+  [
+   "Ordonează crescător: 578, 87, 474, 506.",
+   "87, 474, 506, 578",
+   [
+    "578, 87, 474, 506",
+    "578, 506, 474, 87",
+    "506, 474, 87, 578"
+   ],
+   "Crescător: de la cel mai mic la cel mai mare."
+  ],
+  [
+   "Ordonăm descrescător numerele 298, 260, 974. Care este primul?",
+   "974",
+   [
+    "260",
+    "298",
+    "975"
+   ],
+   "Primul este cel mai mare."
+  ],
+  [
+   "Ordonăm crescător numerele 116, 915, 723. Care este primul?",
+   "116",
+   [
+    "915",
+    "723",
+    "117"
+   ],
+   "Primul este cel mai mic."
+  ],
+  [
+   "Ordonăm crescător numerele 392, 582, 853. Care este primul?",
+   "392",
+   [
+    "853",
+    "582",
+    "393"
+   ],
+   "Primul este cel mai mic."
+  ],
+  [
+   "Ordonăm descrescător numerele 948, 742, 501. Care este primul?",
+   "948",
+   [
+    "501",
+    "742",
+    "949"
+   ],
+   "Primul este cel mai mare."
+  ],
+  [
+   "Ordonăm descrescător numerele 496, 650, 398. Care este primul?",
+   "650",
+   [
+    "398",
+    "496",
+    "651"
+   ],
+   "Primul este cel mai mare."
+  ],
+  [
+   "Ordonăm crescător numerele 385, 650, 559. Care este primul?",
+   "385",
+   [
+    "650",
+    "559",
+    "386"
+   ],
+   "Primul este cel mai mic."
+  ],
+  [
+   "Ordonăm descrescător numerele 504, 743, 785. Care este primul?",
+   "785",
+   [
+    "504",
+    "743",
+    "786"
+   ],
+   "Primul este cel mai mare."
+  ],
+  [
+   "Ordonăm crescător numerele 182, 412, 647. Care este primul?",
+   "182",
+   [
+    "647",
+    "412",
+    "183"
+   ],
+   "Primul este cel mai mic."
+  ],
+  [
+   "Care număr stă la mijloc, când ordonăm 291, 572, 838?",
+   "572",
+   [
+    "291",
+    "838",
+    "582"
+   ],
+   "Ordonăm și luăm numărul din mijloc."
+  ],
+  [
+   "Care număr stă la mijloc, când ordonăm 326, 308, 621?",
+   "326",
+   [
+    "308",
+    "621",
+    "336"
+   ],
+   "Ordonăm și luăm numărul din mijloc."
+  ],
+  [
+   "Care număr stă la mijloc, când ordonăm 752, 317, 683?",
+   "683",
+   [
+    "317",
+    "752",
+    "693"
+   ],
+   "Ordonăm și luăm numărul din mijloc."
+  ],
+  [
+   "Care număr stă la mijloc, când ordonăm 590, 666, 290?",
+   "590",
+   [
+    "290",
+    "666",
+    "600"
+   ],
+   "Ordonăm și luăm numărul din mijloc."
+  ],
+  [
+   "Care număr stă la mijloc, când ordonăm 371, 819, 250?",
+   "371",
+   [
+    "250",
+    "819",
+    "381"
+   ],
+   "Ordonăm și luăm numărul din mijloc."
+  ],
+  [
+   "Care număr stă la mijloc, când ordonăm 688, 113, 580?",
+   "580",
+   [
+    "113",
+    "688",
+    "590"
+   ],
+   "Ordonăm și luăm numărul din mijloc."
+  ],
+  [
+   "Ce număr vine imediat după 429?",
+   "430",
+   [
+    "428",
+    "439",
+    "420"
+   ],
+   "Zece unități formează o zece."
+  ],
+  [
+   "Ce număr vine imediat după 689?",
+   "690",
+   [
+    "688",
+    "699",
+    "680"
+   ],
+   "Zece unități formează o zece."
+  ],
+  [
+   "Ce număr vine imediat după 459?",
+   "460",
+   [
+    "458",
+    "469",
+    "450"
+   ],
+   "Zece unități formează o zece."
+  ],
+  [
+   "Ce număr vine imediat după 849?",
+   "850",
+   [
+    "848",
+    "859",
+    "840"
+   ],
+   "Zece unități formează o zece."
+  ],
+  [
+   "Ce număr vine imediat după 859?",
+   "860",
+   [
+    "858",
+    "869",
+    "850"
+   ],
+   "Zece unități formează o zece."
+  ],
+  [
+   "Ce număr vine imediat după 729?",
+   "730",
+   [
+    "728",
+    "739",
+    "720"
+   ],
+   "Zece unități formează o zece."
+  ],
+  [
+   "Ce număr vine imediat după 509?",
+   "510",
+   [
+    "508",
+    "519",
+    "500"
+   ],
+   "Zece unități formează o zece."
+  ],
+  [
+   "Ce număr vine imediat după 659?",
+   "660",
+   [
+    "658",
+    "669",
+    "650"
+   ],
+   "Zece unități formează o zece."
+  ],
+  [
+   "Pe axa de la 200 la 300, din 10 în 10, săgeata arată prima gradație după 200. Ce număr arată?",
+   "210",
+   [
+    "201",
+    "220",
+    "200"
+   ],
+   "Pornim de la 200 și facem 1 pași de câte 10."
+  ],
+  [
+   "Pe axa de la 500 la 600, din 10 în 10, săgeata arată a 7-a gradație după 500. Ce număr arată?",
+   "570",
+   [
+    "507",
+    "580",
+    "560"
+   ],
+   "Pornim de la 500 și facem 7 pași de câte 10."
+  ],
+  [
+   "Pe axa de la 600 la 700, din 10 în 10, săgeata arată a 3-a gradație după 600. Ce număr arată?",
+   "630",
+   [
+    "603",
+    "640",
+    "620"
+   ],
+   "Pornim de la 600 și facem 3 pași de câte 10."
+  ],
+  [
+   "Pe axa de la 200 la 300, din 10 în 10, săgeata arată a 7-a gradație după 200. Ce număr arată?",
+   "270",
+   [
+    "207",
+    "280",
+    "260"
+   ],
+   "Pornim de la 200 și facem 7 pași de câte 10."
+  ],
+  [
+   "Pe axa de la 800 la 900, din 10 în 10, săgeata arată a 8-a gradație după 800. Ce număr arată?",
+   "880",
+   [
+    "808",
+    "890",
+    "870"
+   ],
+   "Pornim de la 800 și facem 8 pași de câte 10."
+  ],
+  [
+   "Pe axa de la 300 la 400, din 10 în 10, săgeata arată a 2-a gradație după 300. Ce număr arată?",
+   "320",
+   [
+    "302",
+    "330",
+    "310"
+   ],
+   "Pornim de la 300 și facem 2 pași de câte 10."
+  ],
+  [
+   "Ce număr lipsește pe axă? 700, 710, ?, 730",
+   "720",
+   [
+    "721",
+    "719",
+    "725"
+   ],
+   "Pasul este 10."
+  ],
+  [
+   "Ce număr lipsește pe axă? 470, ?, 490, 500",
+   "480",
+   [
+    "481",
+    "479",
+    "485"
+   ],
+   "Pasul este 10."
+  ],
+  [
+   "Ce număr lipsește pe axă? 530, 540, ?, 560",
+   "550",
+   [
+    "551",
+    "549",
+    "555"
+   ],
+   "Pasul este 10."
+  ],
+  [
+   "Ce număr lipsește pe axă? 360, 370, ?, 390",
+   "380",
+   [
+    "381",
+    "379",
+    "385"
+   ],
+   "Pasul este 10."
+  ],
+  [
+   "Ce număr lipsește pe axă? 660, 670, ?, 690",
+   "680",
+   [
+    "681",
+    "679",
+    "685"
+   ],
+   "Pasul este 10."
+  ],
+  [
+   "Ce număr lipsește pe axă? 710, 720, ?, 740",
+   "730",
+   [
+    "731",
+    "729",
+    "735"
+   ],
+   "Pasul este 10."
+  ],
+  [
+   "Ce număr se află la jumătatea drumului dintre 300 și 400 pe axă?",
+   "350",
+   [
+    "310",
+    "390",
+    "360"
+   ],
+   "Jumătatea dintre 300 și 400 este 350."
+  ],
+  [
+   "Ce număr se află la jumătatea drumului dintre 500 și 600 pe axă?",
+   "550",
+   [
+    "510",
+    "590",
+    "560"
+   ],
+   "Jumătatea dintre 500 și 600 este 550."
+  ],
+  [
+   "Ce număr se află la jumătatea drumului dintre 100 și 200 pe axă?",
+   "150",
+   [
+    "110",
+    "190",
+    "160"
+   ],
+   "Jumătatea dintre 100 și 200 este 150."
+  ],
+  [
+   "Ce număr se află la jumătatea drumului dintre 700 și 800 pe axă?",
+   "750",
+   [
+    "710",
+    "790",
+    "760"
+   ],
+   "Jumătatea dintre 700 și 800 este 750."
+  ],
+  [
+   "Care șir este ordonat crescător?",
+   "106, 160, 610",
+   [
+    "160, 106, 610",
+    "610, 160, 106",
+    "106, 610, 160"
+   ],
+   "106 < 160 < 610."
+  ],
+  [
+   "Care șir este ordonat descrescător?",
+   "940, 904, 490",
+   [
+    "490, 904, 940",
+    "904, 940, 490",
+    "940, 490, 904"
+   ],
+   "940 > 904 > 490."
+  ]
+ ],
+ "greu": [
+  [
+   "Ordonează descrescător (au aceleași cifre!): 421, 142, 124, 214.",
+   "421, 214, 142, 124",
+   [
+    "421, 142, 214, 124",
+    "124, 142, 214, 421",
+    "142, 214, 421, 124"
+   ],
+   "Descrescător: de la cel mai mare la cel mai mic."
+  ],
+  [
+   "Ordonează crescător (au aceleași cifre!): 812, 182, 821, 218.",
+   "182, 218, 812, 821",
+   [
+    "821, 812, 218, 182",
+    "218, 182, 812, 821",
+    "812, 182, 821, 218"
+   ],
+   "Crescător: de la cel mai mic la cel mai mare."
+  ],
+  [
+   "Ordonează crescător (au aceleași cifre!): 568, 658, 856, 685.",
+   "568, 658, 685, 856",
+   [
+    "856, 685, 658, 568",
+    "568, 685, 658, 856",
+    "685, 658, 568, 856"
+   ],
+   "Crescător: de la cel mai mic la cel mai mare."
+  ],
+  [
+   "Ordonează descrescător (au aceleași cifre!): 345, 534, 543, 453.",
+   "543, 534, 453, 345",
+   [
+    "345, 453, 534, 543",
+    "453, 534, 543, 345",
+    "345, 534, 543, 453"
+   ],
+   "Descrescător: de la cel mai mare la cel mai mic."
+  ],
+  [
+   "Ordonează descrescător (au aceleași cifre!): 417, 147, 741, 174.",
+   "741, 417, 174, 147",
+   [
+    "417, 741, 174, 147",
+    "174, 417, 741, 147",
+    "147, 174, 417, 741"
+   ],
+   "Descrescător: de la cel mai mare la cel mai mic."
+  ],
+  [
+   "Ordonează crescător (au aceleași cifre!): 463, 634, 436, 346.",
+   "346, 436, 463, 634",
+   [
+    "463, 436, 346, 634",
+    "463, 634, 436, 346",
+    "346, 463, 436, 634"
+   ],
+   "Crescător: de la cel mai mic la cel mai mare."
+  ],
+  [
+   "Ordonează crescător (au aceleași cifre!): 385, 358, 583, 835.",
+   "358, 385, 583, 835",
+   [
+    "385, 358, 583, 835",
+    "835, 583, 385, 358",
+    "358, 583, 385, 835"
+   ],
+   "Crescător: de la cel mai mic la cel mai mare."
+  ],
+  [
+   "Ordonează crescător (au aceleași cifre!): 789, 879, 897, 978.",
+   "789, 879, 897, 978",
+   [
+    "789, 897, 879, 978",
+    "897, 879, 789, 978",
+    "879, 789, 897, 978"
+   ],
+   "Crescător: de la cel mai mic la cel mai mare."
+  ],
+  [
+   "Ordonăm crescător: 157, 613, 547, 846. Al câtelea va fi 157?",
+   "primul",
+   [
+    "al doilea",
+    "al treilea",
+    "al patrulea"
+   ],
+   "Ordinea: 157, 547, 613, 846."
+  ],
+  [
+   "Ordonăm crescător: 655, 359, 377, 865. Al câtelea va fi 359?",
+   "primul",
+   [
+    "al doilea",
+    "al treilea",
+    "al patrulea"
+   ],
+   "Ordinea: 359, 377, 655, 865."
+  ],
+  [
+   "Ordonăm crescător: 186, 926, 344, 978. Al câtelea va fi 186?",
+   "primul",
+   [
+    "al doilea",
+    "al treilea",
+    "al patrulea"
+   ],
+   "Ordinea: 186, 344, 926, 978."
+  ],
+  [
+   "Ordonăm crescător: 125, 201, 808, 613. Al câtelea va fi 613?",
+   "al treilea",
+   [
+    "primul",
+    "al doilea",
+    "al patrulea"
+   ],
+   "Ordinea: 125, 201, 613, 808."
+  ],
+  [
+   "Ordonăm crescător: 590, 358, 506, 786. Al câtelea va fi 786?",
+   "al patrulea",
+   [
+    "primul",
+    "al doilea",
+    "al treilea"
+   ],
+   "Ordinea: 358, 506, 590, 786."
+  ],
+  [
+   "Ordonăm crescător: 186, 425, 277, 408. Al câtelea va fi 425?",
+   "al patrulea",
+   [
+    "primul",
+    "al doilea",
+    "al treilea"
+   ],
+   "Ordinea: 186, 277, 408, 425."
+  ],
+  [
+   "Ordonăm crescător: 948, 826, 446, 317. Al câtelea va fi 948?",
+   "al patrulea",
+   [
+    "primul",
+    "al doilea",
+    "al treilea"
+   ],
+   "Ordinea: 317, 446, 826, 948."
+  ],
+  [
+   "Ordonăm crescător: 174, 632, 106, 607. Al câtelea va fi 632?",
+   "al patrulea",
+   [
+    "primul",
+    "al doilea",
+    "al treilea"
+   ],
+   "Ordinea: 106, 174, 607, 632."
+  ],
+  [
+   "Ordonăm crescător: 900, 508, 256, 665. Al câtelea va fi 665?",
+   "al treilea",
+   [
+    "primul",
+    "al doilea",
+    "al patrulea"
+   ],
+   "Ordinea: 256, 508, 665, 900."
+  ],
+  [
+   "Ordonăm crescător: 455, 838, 894, 877. Al câtelea va fi 877?",
+   "al treilea",
+   [
+    "primul",
+    "al doilea",
+    "al patrulea"
+   ],
+   "Ordinea: 455, 838, 877, 894."
+  ],
+  [
+   "Ordonăm crescător: 426, 216, 958, 547. Al câtelea va fi 426?",
+   "al doilea",
+   [
+    "primul",
+    "al treilea",
+    "al patrulea"
+   ],
+   "Ordinea: 216, 426, 547, 958."
+  ],
+  [
+   "Pe axa de la 600 la 700, din 10 în 10, între ce gradații stă 667?",
+   "660 și 670",
+   [
+    "650 și 660",
+    "670 și 680",
+    "600 și 610"
+   ],
+   "660 < 667 < 670."
+  ],
+  [
+   "Pe axa de la 500 la 600, din 10 în 10, între ce gradații stă 567?",
+   "560 și 570",
+   [
+    "550 și 560",
+    "570 și 580",
+    "500 și 510"
+   ],
+   "560 < 567 < 570."
+  ],
+  [
+   "Pe axa de la 500 la 600, din 10 în 10, între ce gradații stă 574?",
+   "570 și 580",
+   [
+    "560 și 570",
+    "580 și 590",
+    "500 și 510"
+   ],
+   "570 < 574 < 580."
+  ],
+  [
+   "Pe axa de la 500 la 600, din 10 în 10, între ce gradații stă 537?",
+   "530 și 540",
+   [
+    "520 și 530",
+    "540 și 550",
+    "500 și 510"
+   ],
+   "530 < 537 < 540."
+  ],
+  [
+   "Pe axa de la 600 la 700, din 10 în 10, între ce gradații stă 634?",
+   "630 și 640",
+   [
+    "620 și 630",
+    "640 și 650",
+    "600 și 610"
+   ],
+   "630 < 634 < 640."
+  ],
+  [
+   "Pe axa de la 100 la 200, din 10 în 10, între ce gradații stă 131?",
+   "130 și 140",
+   [
+    "120 și 130",
+    "140 și 150",
+    "100 și 110"
+   ],
+   "130 < 131 < 140."
+  ],
+  [
+   "Pe axă, 347 este mai aproape de 300 sau de 400?",
+   "de 300",
+   [
+    "de 400",
+    "la mijloc",
+    "de 350"
+   ],
+   "347 este între 300 și 350, mai aproape de 300."
+  ],
+  [
+   "Pe axă, 181 este mai aproape de 100 sau de 200?",
+   "de 200",
+   [
+    "de 100",
+    "la mijloc",
+    "de 150"
+   ],
+   "181 este între 150 și 200, mai aproape de 200."
+  ],
+  [
+   "Pe axă, 667 este mai aproape de 600 sau de 700?",
+   "de 700",
+   [
+    "de 600",
+    "la mijloc",
+    "de 650"
+   ],
+   "667 este între 650 și 700, mai aproape de 700."
+  ],
+  [
+   "Pe axă, 375 este mai aproape de 300 sau de 400?",
+   "de 400",
+   [
+    "de 300",
+    "la mijloc",
+    "de 350"
+   ],
+   "375 este între 350 și 400, mai aproape de 400."
+  ],
+  [
+   "Pe axă, 778 este mai aproape de 700 sau de 800?",
+   "de 800",
+   [
+    "de 700",
+    "la mijloc",
+    "de 750"
+   ],
+   "778 este între 750 și 800, mai aproape de 800."
+  ],
+  [
+   "Pe axă, 341 este mai aproape de 300 sau de 400?",
+   "de 300",
+   [
+    "de 400",
+    "la mijloc",
+    "de 350"
+   ],
+   "341 este între 300 și 350, mai aproape de 300."
+  ],
+  [
+   "Ce număr urmează? 650, 655, 660, ?",
+   "665",
+   [
+    "675",
+    "661",
+    "670"
+   ],
+   "Pasul este 5."
+  ],
+  [
+   "Ce număr urmează? 750, 770, 790, ?",
+   "810",
+   [
+    "820",
+    "791",
+    "830"
+   ],
+   "Pasul este 20."
+  ],
+  [
+   "Ce număr urmează? 350, 400, 450, ?",
+   "500",
+   [
+    "510",
+    "451",
+    "550"
+   ],
+   "Pasul este 50."
+  ],
+  [
+   "Ce număr urmează? 550, 600, 650, ?",
+   "700",
+   [
+    "710",
+    "651",
+    "750"
+   ],
+   "Pasul este 50."
+  ],
+  [
+   "Ce număr urmează? 350, 355, 360, ?",
+   "365",
+   [
+    "375",
+    "361",
+    "370"
+   ],
+   "Pasul este 5."
+  ],
+  [
+   "Ce număr urmează? 550, 555, 560, ?",
+   "565",
+   [
+    "575",
+    "561",
+    "570"
+   ],
+   "Pasul este 5."
+  ],
+  [
+   "Ce număr urmează? 260, 250, 240, ?",
+   "230",
+   [
+    "240",
+    "270",
+    "220"
+   ],
+   "Numerele scad cu câte 10."
+  ],
+  [
+   "Ce număr urmează? 560, 540, 520, ?",
+   "500",
+   [
+    "510",
+    "580",
+    "480"
+   ],
+   "Numerele scad cu câte 20."
+  ],
+  [
+   "Ce număr urmează? 760, 750, 740, ?",
+   "730",
+   [
+    "740",
+    "770",
+    "720"
+   ],
+   "Numerele scad cu câte 10."
+  ],
+  [
+   "Ce număr urmează? 490, 480, 470, ?",
+   "460",
+   [
+    "470",
+    "500",
+    "450"
+   ],
+   "Numerele scad cu câte 10."
+  ],
+  [
+   "Ce număr urmează? 310, 290, 270, ?",
+   "250",
+   [
+    "260",
+    "330",
+    "230"
+   ],
+   "Numerele scad cu câte 20."
+  ],
+  [
+   "Ce număr urmează? 350, 250, 150, ?",
+   "50",
+   [
+    "60",
+    "450",
+    "149"
+   ],
+   "Numerele scad cu câte 100."
+  ],
+  [
+   "Albinuțele au strâns 205 capace, Fluturașii 520, iar Buburuzele 350. Ordonează echipele crescător după capace.",
+   "Albinuțele, Buburuzele, Fluturașii",
+   [
+    "Fluturașii, Buburuzele, Albinuțele",
+    "Albinuțele, Fluturașii, Buburuzele",
+    "Buburuzele, Albinuțele, Fluturașii"
+   ],
+   "Ordinea numerelor: 205, 350, 520.",
+   "🧢"
+  ],
+  [
+   "Albinuțele au strâns 618 capace, Fluturașii 681, iar Buburuzele 186. Ordonează echipele crescător după capace.",
+   "Buburuzele, Albinuțele, Fluturașii",
+   [
+    "Fluturașii, Albinuțele, Buburuzele",
+    "Albinuțele, Fluturașii, Buburuzele",
+    "Albinuțele, Buburuzele, Fluturașii"
+   ],
+   "Ordinea numerelor: 186, 618, 681.",
+   "🧢"
+  ],
+  [
+   "Albinuțele au strâns 430 de capace, Fluturașii 403, iar Buburuzele 340. Ordonează echipele crescător după capace.",
+   "Buburuzele, Fluturașii, Albinuțele",
+   [
+    "Albinuțele, Fluturașii, Buburuzele",
+    "Fluturașii, Buburuzele, Albinuțele",
+    "Buburuzele, Albinuțele, Fluturașii"
+   ],
+   "Ordinea numerelor: 340, 403, 430.",
+   "🧢"
+  ],
+  [
+   "Albinuțele au strâns 799 de capace, Fluturașii 801, iar Buburuzele 790. Ordonează echipele crescător după capace.",
+   "Buburuzele, Albinuțele, Fluturașii",
+   [
+    "Fluturașii, Albinuțele, Buburuzele",
+    "Albinuțele, Fluturașii, Buburuzele",
+    "Albinuțele, Buburuzele, Fluturașii"
+   ],
+   "Ordinea numerelor: 790, 799, 801.",
+   "🧢"
+  ],
+  [
+   "Care este cel mai mic număr de trei cifre?",
+   "100",
+   [
+    "101",
+    "999",
+    "111"
+   ],
+   "Primul număr cu trei cifre este 100."
+  ],
+  [
+   "Câte numere sunt de la 395 la 405, cu tot cu ele?",
+   "11",
+   [
+    "10",
+    "9",
+    "12"
+   ],
+   "395, 396, …, 405: 11 numere."
+  ],
+  [
+   "Ce număr este cu 1 mai mic decât 1000?",
+   "999",
+   [
+    "990",
+    "900",
+    "1001"
+   ],
+   "Vecinul dinainte al lui 1000 este 999."
+  ],
+  [
+   "Pe axă, care număr stă mai la dreapta: 599 sau 601?",
+   "601",
+   [
+    "599",
+    "600",
+    "509"
+   ],
+   "Numărul mai mare stă mai la dreapta."
+  ],
+  [
+   "Estimează: 498 este aproape de…",
+   "500",
+   [
+    "400",
+    "490",
+    "600"
+   ],
+   "498 este la doar 2 pași de 500."
+  ],
+  [
+   "Estimează: 103 este aproape de…",
+   "100",
+   [
+    "200",
+    "110",
+    "130"
+   ],
+   "103 este la 3 pași de 100."
+  ],
+  [
+   "În șirul 120, 210, 201, 102 ordonat crescător, ultimul este 210.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "102 < 120 < 201 < 210."
+  ],
+  [
+   "În șirul 450, 405, 540 ordonat descrescător, primul este 450.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Cel mai mare este 540."
+  ]
+ ]
+}

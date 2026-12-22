@@ -451,15 +451,48 @@
    "„pui” începe cu p."
   ],
   [
-   "🐘 Ce literă lipsește: elefan_?",
+   "🐺 Ce literă lipsește: lu_?",
+   "p",
+   [
+    "b",
+    "r",
+    "q"
+   ],
+   "Cuvântul este „lup”: lipsește litera p.",
+   "🐺"
+  ],
+  [
+   "🍲 Ce literă lipsește: su_ă?",
+   "p",
+   [
+    "r",
+    "q",
+    "b"
+   ],
+   "Cuvântul este „supă”: lipsește litera p.",
+   "🍲"
+  ],
+  [
+   "📕 Ce literă lipsește: car_e?",
    "t",
    [
-    "l",
     "ț",
-    "f"
+    "l",
+    "i"
    ],
-   "Cuvântul este „elefant”: lipsește litera t.",
-   "🐘"
+   "Cuvântul este „carte”: lipsește litera t.",
+   "📕"
+  ],
+  [
+   "🛏️ Ce literă lipsește: pa_?",
+   "t",
+   [
+    "ț",
+    "f",
+    "i"
+   ],
+   "Cuvântul este „pat”: lipsește litera t.",
+   "🛏️"
   ],
   [
    "⛺ Ce literă lipsește: cor_?",
@@ -467,60 +500,27 @@
    [
     "i",
     "f",
-    "l"
+    "ț"
    ],
    "Cuvântul este „cort”: lipsește litera t.",
    "⛺"
   ],
   [
-   "8️⃣ Ce literă lipsește: op_?",
-   "t",
-   [
-    "ț",
-    "l",
-    "f"
-   ],
-   "Cuvântul este „opt”: lipsește litera t.",
-   "8️⃣"
-  ],
-  [
-   "🛏️ Ce literă lipsește: pa_?",
-   "t",
-   [
-    "f",
-    "i",
-    "l"
-   ],
-   "Cuvântul este „pat”: lipsește litera t.",
-   "🛏️"
-  ],
-  [
-   "💧 Ce literă lipsește: a_ă?",
+   "8️⃣ Ce literă lipsește: o_t?",
    "p",
    [
-    "r",
-    "d",
-    "b"
-   ],
-   "Cuvântul este „apă”: lipsește litera p.",
-   "💧"
-  ],
-  [
-   "🐱 Ce literă lipsește: _isică?",
-   "p",
-   [
-    "r",
     "q",
-    "b"
+    "b",
+    "r"
    ],
-   "Cuvântul este „pisică”: lipsește litera p.",
-   "🐱"
+   "Cuvântul este „opt”: lipsește litera p.",
+   "8️⃣"
   ],
   [
    "🥛 Ce literă lipsește: la_te?",
    "p",
    [
-    "d",
+    "q",
     "r",
     "b"
    ],
@@ -528,15 +528,15 @@
    "🥛"
   ],
   [
-   "📕 Ce literă lipsește: car_e?",
-   "t",
+   "🛏️ Ce literă lipsește: _at?",
+   "p",
    [
-    "f",
-    "i",
-    "ț"
+    "d",
+    "q",
+    "b"
    ],
-   "Cuvântul este „carte”: lipsește litera t.",
-   "📕"
+   "Cuvântul este „pat”: lipsește litera p.",
+   "🛏️"
   ],
   [
    "Citește silabele: lam-pă. Ce cuvânt obții?",
@@ -599,21 +599,20 @@
    "Lipim silabele: sa-lut, adică „salut”."
   ],
   [
-   "Adevărat sau fals? Cuvântul „tren” începe cu sunetul t.",
+   "Adevărat sau fals? Cuvântul „Tomi” începe cu sunetul t.",
    "adevărat",
    [
     "fals"
    ],
-   "„tren” începe cu t.",
-   "🚆"
+   "„Tomi” începe cu t."
   ],
   [
-   "Adevărat sau fals? Cuvântul „plop” începe cu sunetul p.",
-   "adevărat",
+   "Adevărat sau fals? Cuvântul „sat” începe cu sunetul p.",
+   "fals",
    [
-    "fals"
+    "adevărat"
    ],
-   "„plop” începe cu p."
+   "„sat” începe cu s, nu cu p."
   ]
  ],
  "normal": [
@@ -1177,48 +1176,48 @@
    "🐱"
   ],
   [
-   "🛏️ Ce literă lipsește: _at?",
+   "🎹 Ce literă lipsește: _ian?",
+   "p",
+   [
+    "q",
+    "b",
+    "d"
+   ],
+   "Cuvântul este „pian”: lipsește litera p.",
+   "🎹"
+  ],
+  [
+   "🌳 Ce literă lipsește: _om?",
    "p",
    [
     "d",
-    "b",
-    "r"
-   ],
-   "Cuvântul este „pat”: lipsește litera p.",
-   "🛏️"
-  ],
-  [
-   "🍲 Ce literă lipsește: su_ă?",
-   "p",
-   [
-    "r",
     "q",
-    "d"
+    "b"
    ],
-   "Cuvântul este „supă”: lipsește litera p.",
-   "🍲"
-  ],
-  [
-   "🍐 Ce literă lipsește: _ară?",
-   "p",
-   [
-    "q",
-    "b",
-    "d"
-   ],
-   "Cuvântul este „pară”: lipsește litera p.",
-   "🍐"
+   "Cuvântul este „pom”: lipsește litera p.",
+   "🌳"
   ],
   [
    "🦋 Ce literă lipsește: flu_ure?",
    "t",
    [
-    "i",
-    "f",
-    "ț"
+    "l",
+    "ț",
+    "i"
    ],
    "Cuvântul este „fluture”: lipsește litera t.",
    "🦋"
+  ],
+  [
+   "🐟 Ce literă lipsește: peș_e?",
+   "t",
+   [
+    "f",
+    "i",
+    "ț"
+   ],
+   "Cuvântul este „pește”: lipsește litera t.",
+   "🐟"
   ],
   [
    "Citește silabele: pi-si-că. Ce cuvânt obții?",
@@ -1482,39 +1481,29 @@
    "pernă",
    [
     "năper",
-    "supă",
-    "Petru"
+    "pere",
+    "capră"
    ],
    "Ordinea bună este per-nă: „pernă”."
   ],
   [
-   "Așază silabele în ordine: lut – sa. Ce cuvânt obții?",
-   "salut",
+   "Așază silabele în ordine: că – pi – si. Ce cuvânt obții?",
+   "pisică",
    [
-    "lutsa",
-    "cuptor",
-    "sirop"
+    "căpisi",
+    "sicăpi",
+    "sipică"
    ],
-   "Ordinea bună este sa-lut: „salut”."
-  ],
-  [
-   "Așază silabele în ordine: ră – pa. Ce cuvânt obții?",
-   "pară",
-   [
-    "răpa",
-    "Tomi",
-    "pere"
-   ],
-   "Ordinea bună este pa-ră: „pară”.",
-   "🍐"
+   "Ordinea bună este pi-si-că: „pisică”.",
+   "🐱"
   ],
   [
    "Așază silabele în ordine: an – pi. Ce cuvânt obții?",
    "pian",
    [
     "anpi",
-    "cuptor",
-    "salut"
+    "tata",
+    "lampă"
    ],
    "Ordinea bună este pi-an: „pian”.",
    "🎹"
@@ -1523,97 +1512,99 @@
    "Așază silabele în ordine: tru – pa. Ce cuvânt obții?",
    "patru",
    [
-    "trupa",
-    "pian",
-    "tata"
+    "sirop",
+    "carte",
+    "supă"
    ],
    "Ordinea bună este pa-tru: „patru”.",
    "4️⃣"
-  ],
-  [
-   "Așază silabele în ordine: că – si – pi. Ce cuvânt obții?",
-   "pisică",
-   [
-    "sipică",
-    "picăsi",
-    "căpisi"
-   ],
-   "Ordinea bună este pi-si-că: „pisică”.",
-   "🐱"
   ],
   [
    "Așază silabele în ordine: pră – ca. Ce cuvânt obții?",
    "capră",
    [
     "prăca",
-    "tata",
-    "pernă"
+    "cuptor",
+    "sirop"
    ],
    "Ordinea bună este ca-pră: „capră”.",
    "🐐"
+  ],
+  [
+   "Așază silabele în ordine: ră – pa. Ce cuvânt obții?",
+   "pară",
+   [
+    "răpa",
+    "tata",
+    "pernă"
+   ],
+   "Ordinea bună este pa-ră: „pară”.",
+   "🍐"
   ],
   [
    "Așază silabele în ordine: pă – lam. Ce cuvânt obții?",
    "lampă",
    [
     "pălam",
-    "pere",
-    "capră"
+    "capră",
+    "Tomi"
    ],
    "Ordinea bună este lam-pă: „lampă”."
   ],
   [
-   "Așază silabele în ordine: ta – ta. Ce cuvânt obții?",
-   "tata",
+   "Așază silabele în ordine: te – lap. Ce cuvânt obții?",
+   "lapte",
    [
+    "telap",
     "pernă",
-    "supă",
-    "capră"
+    "supă"
    ],
-   "Ordinea bună este ta-ta: „tata”."
+   "Ordinea bună este lap-te: „lapte”.",
+   "🥛"
   ],
   [
    "Așază silabele în ordine: pă – a. Ce cuvânt obții?",
    "apă",
    [
     "păa",
-    "pară",
-    "capră"
+    "lampă",
+    "pernă"
    ],
    "Ordinea bună este a-pă: „apă”.",
    "💧"
   ],
   [
-   "Câte litere are cuvântul „tigru”?",
+   "Așază silabele în ordine: te – car. Ce cuvânt obții?",
+   "carte",
+   [
+    "tecar",
+    "pian",
+    "pară"
+   ],
+   "Ordinea bună este car-te: „carte”.",
+   "📕"
+  ],
+  [
+   "Câte litere are cuvântul „opt”?",
+   "trei",
+   [
+    "două",
+    "patru",
+    "una"
+   ],
+   "Numărăm: o-p-t. Sunt trei litere.",
+   "8️⃣"
+  ],
+  [
+   "Câte litere are cuvântul „pește”?",
    "cinci",
    [
     "patru",
     "șase",
     "trei"
    ],
-   "Numărăm: t-i-g-r-u. Sunt cinci litere.",
-   "🐯"
-  ],
-  [
-   "Câte litere are cuvântul „tata”?",
-   "patru",
-   [
-    "trei",
-    "cinci",
-    "două"
-   ],
-   "Numărăm: t-a-t-a. Sunt patru litere."
-  ],
-  [
-   "Câte litere are cuvântul „supă”?",
-   "patru",
-   [
-    "trei",
-    "cinci",
-    "două"
-   ],
-   "Numărăm: s-u-p-ă. Sunt patru litere.",
-   "🍲"
+   "Numărăm: p-e-ș-t-e. Sunt cinci litere.",
+   "🐟"
   ],
   [
    "Câte litere are cuvântul „tort”?",
@@ -1627,25 +1618,24 @@
    "🎂"
   ],
   [
-   "Câte litere are cuvântul „plop”?",
+   "Câte litere are cuvântul „tata”?",
    "patru",
    [
     "trei",
     "cinci",
     "două"
    ],
-   "Numărăm: p-l-o-p. Sunt patru litere."
+   "Numărăm: t-a-t-a. Sunt patru litere."
   ],
   [
-   "Câte litere are cuvântul „elefant”?",
-   "șapte",
+   "Câte litere are cuvântul „pahar”?",
+   "cinci",
    [
+    "patru",
     "șase",
-    "opt",
-    "cinci"
+    "trei"
    ],
-   "Numărăm: e-l-e-f-a-n-t. Sunt șapte litere.",
-   "🐘"
+   "Numărăm: p-a-h-a-r. Sunt cinci litere."
   ],
   [
    "Câte litere are cuvântul „pat”?",
@@ -1659,15 +1649,25 @@
    "🛏️"
   ],
   [
-   "Câte litere are cuvântul „patru”?",
+   "Câte litere are cuvântul „lampă”?",
    "cinci",
    [
     "patru",
     "șase",
     "trei"
    ],
-   "Numărăm: p-a-t-r-u. Sunt cinci litere.",
-   "4️⃣"
+   "Numărăm: l-a-m-p-ă. Sunt cinci litere."
+  ],
+  [
+   "Câte litere are cuvântul „tigru”?",
+   "cinci",
+   [
+    "patru",
+    "șase",
+    "trei"
+   ],
+   "Numărăm: t-i-g-r-u. Sunt cinci litere.",
+   "🐯"
   ],
   [
    "Unde auzi sunetul p în cuvântul „pom”?",
@@ -1734,20 +1734,20 @@
    "🥛"
   ],
   [
-   "Adevărat sau fals? Cuvântul „Tomi” începe cu sunetul t.",
-   "adevărat",
-   [
-    "fals"
-   ],
-   "„Tomi” începe cu t."
-  ],
-  [
    "Adevărat sau fals? Cuvântul „tun” începe cu sunetul t.",
    "adevărat",
    [
     "fals"
    ],
    "„tun” începe cu t."
+  ],
+  [
+   "Adevărat sau fals? Cuvântul „tata” începe cu sunetul p.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "„tata” începe cu t, nu cu p."
   ],
   [
    "Care este prima silabă a cuvântului „cuptor”?",
@@ -1791,26 +1791,25 @@
    "„cort” nu începe cu t; celelalte da."
   ],
   [
-   "Așază silabele în ordine: te – lap. Ce cuvânt obții?",
-   "lapte",
+   "Așază silabele în ordine: tor – cup. Ce cuvânt obții?",
+   "cuptor",
    [
-    "telap",
-    "carte",
-    "pian"
+    "torcup",
+    "supă",
+    "Petru"
    ],
-   "Ordinea bună este lap-te: „lapte”.",
-   "🥛"
+   "Ordinea bună este cup-tor: „cuptor”."
   ],
   [
-   "Câte litere are cuvântul „pui”?",
-   "trei",
+   "Câte litere are cuvântul „tren”?",
+   "patru",
    [
-    "două",
-    "patru",
-    "una"
+    "trei",
+    "cinci",
+    "două"
    ],
-   "Numărăm: p-u-i. Sunt trei litere.",
-   "🐥"
+   "Numărăm: t-r-e-n. Sunt patru litere.",
+   "🚆"
   ],
   [
    "Unde auzi sunetul p în cuvântul „pară”?",
@@ -1824,12 +1823,12 @@
    "🍐"
   ],
   [
-   "Adevărat sau fals? Cuvântul „salut” începe cu sunetul p.",
+   "Adevărat sau fals? Cuvântul „plop” începe cu sunetul t.",
    "fals",
    [
     "adevărat"
    ],
-   "„salut” începe cu s, nu cu p."
+   "„plop” începe cu p, nu cu t."
   ],
   [
    "Care este prima silabă a cuvântului „sirop”?",

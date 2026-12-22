@@ -1,0 +1,1766 @@
+{
+ "id": "1-romana-ce-ci-ge-gi",
+ "titlu": "Grupurile de litere ce, ci, ge, gi",
+ "clasa": 1,
+ "materie": "romana",
+ "usor": [
+  [
+   "Câte litere are grupul „ce”?",
+   "două",
+   [
+    "una",
+    "trei",
+    "patru"
+   ],
+   "ce se scrie cu c și e."
+  ],
+  [
+   "Ce grup auzi la începutul cuvântului „cinci”?",
+   "ci",
+   [
+    "ce",
+    "gi",
+    "ge"
+   ],
+   "cinci începe cu ci.",
+   "5️⃣"
+  ],
+  [
+   "Ce grup auzi la începutul cuvântului „gimnastică”?",
+   "gi",
+   [
+    "ge",
+    "ci",
+    "ce"
+   ],
+   "gim-nas-ti-că începe cu gi.",
+   "🤸"
+  ],
+  [
+   "Grupul de litere ce se citește împreună.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Cele două litere se citesc împreună."
+  ],
+  [
+   "📄 Ce grup de litere lipsește: pa__nă?",
+   "gi",
+   [
+    "ci",
+    "ge",
+    "ce"
+   ],
+   "Cuvântul este „pagină”: lipsește grupul gi.",
+   "📄"
+  ],
+  [
+   "🌌 Ce grup de litere lipsește: __r?",
+   "ce",
+   [
+    "ge",
+    "gi",
+    "ci"
+   ],
+   "Cuvântul este „cer”: lipsește grupul ce.",
+   "🌌"
+  ],
+  [
+   "⭕ Ce grup de litere lipsește: __rc?",
+   "ce",
+   [
+    "gi",
+    "ge",
+    "ci"
+   ],
+   "Cuvântul este „cerc”: lipsește grupul ce.",
+   "⭕"
+  ],
+  [
+   "🍽️ Ce grup de litere lipsește: __nă?",
+   "ci",
+   [
+    "gi",
+    "ce",
+    "ge"
+   ],
+   "Cuvântul este „cină”: lipsește grupul ci.",
+   "🍽️"
+  ],
+  [
+   "👜 Ce grup de litere lipsește: __antă?",
+   "ge",
+   [
+    "ci",
+    "gi",
+    "ce"
+   ],
+   "Cuvântul este „geantă”: lipsește grupul ge.",
+   "👜"
+  ],
+  [
+   "👢 Ce grup de litere lipsește: __zme?",
+   "ci",
+   [
+    "gi",
+    "ce",
+    "ge"
+   ],
+   "Cuvântul este „cizme”: lipsește grupul ci.",
+   "👢"
+  ],
+  [
+   "🍒 Ce grup de litere lipsește: __reașă?",
+   "ci",
+   [
+    "ge",
+    "ce",
+    "gi"
+   ],
+   "Cuvântul este „cireașă”: lipsește grupul ci.",
+   "🍒"
+  ],
+  [
+   "⚽ Ce grup de litere lipsește: min__?",
+   "ge",
+   [
+    "ci",
+    "gi",
+    "ce"
+   ],
+   "Cuvântul este „minge”: lipsește grupul ge.",
+   "⚽"
+  ],
+  [
+   "🎪 Ce grup de litere lipsește: __rc?",
+   "ci",
+   [
+    "ge",
+    "ce",
+    "gi"
+   ],
+   "Cuvântul este „circ”: lipsește grupul ci.",
+   "🎪"
+  ],
+  [
+   "👸 Ce grup de litere lipsește: re__nă?",
+   "gi",
+   [
+    "ce",
+    "ge",
+    "ci"
+   ],
+   "Cuvântul este „regină”: lipsește grupul gi.",
+   "👸"
+  ],
+  [
+   "🥈 Ce grup de litere lipsește: ar__nt?",
+   "gi",
+   [
+    "ci",
+    "ge",
+    "ce"
+   ],
+   "Cuvântul este „argint”: lipsește grupul gi.",
+   "🥈"
+  ],
+  [
+   "🏰 Ce grup de litere lipsește: __tate?",
+   "ce",
+   [
+    "ge",
+    "gi",
+    "ci"
+   ],
+   "Cuvântul este „cetate”: lipsește grupul ce.",
+   "🏰"
+  ],
+  [
+   "👼 Ce grup de litere lipsește: în__r?",
+   "ge",
+   [
+    "gi",
+    "ce",
+    "ci"
+   ],
+   "Cuvântul este „înger”: lipsește grupul ge.",
+   "👼"
+  ],
+  [
+   "🪟 Ce grup de litere lipsește: __am?",
+   "ge",
+   [
+    "ci",
+    "gi",
+    "ce"
+   ],
+   "Cuvântul este „geam”: lipsește grupul ge.",
+   "🪟"
+  ],
+  [
+   "Ce grup de litere găsești în cuvântul „duce”?",
+   "ce",
+   [
+    "ge",
+    "gi",
+    "ci"
+   ],
+   "În „duce” scrie ce."
+  ],
+  [
+   "Ce grup de litere găsești în cuvântul „gigant”?",
+   "gi",
+   [
+    "ge",
+    "ci",
+    "ce"
+   ],
+   "În „gigant” scrie gi."
+  ],
+  [
+   "Ce grup de litere găsești în cuvântul „aici”?",
+   "ci",
+   [
+    "ce",
+    "ge",
+    "gi"
+   ],
+   "În „aici” scrie ci."
+  ],
+  [
+   "Ce grup de litere găsești în cuvântul „Gina”?",
+   "gi",
+   [
+    "ce",
+    "ge",
+    "ci"
+   ],
+   "În „Gina” scrie gi."
+  ],
+  [
+   "Ce grup de litere găsești în cuvântul „argint”?",
+   "gi",
+   [
+    "ce",
+    "ci",
+    "ge"
+   ],
+   "În „argint” scrie gi.",
+   "🥈"
+  ],
+  [
+   "Ce grup de litere găsești în cuvântul „fuge”?",
+   "ge",
+   [
+    "ce",
+    "gi",
+    "ci"
+   ],
+   "În „fuge” scrie ge."
+  ],
+  [
+   "Ce grup de litere găsești în cuvântul „geam”?",
+   "ge",
+   [
+    "gi",
+    "ci",
+    "ce"
+   ],
+   "În „geam” scrie ge.",
+   "🪟"
+  ],
+  [
+   "Ce grup de litere găsești în cuvântul „margine”?",
+   "gi",
+   [
+    "ge",
+    "ci",
+    "ce"
+   ],
+   "În „margine” scrie gi."
+  ],
+  [
+   "Ce grup de litere găsești în cuvântul „regină”?",
+   "gi",
+   [
+    "ci",
+    "ce",
+    "ge"
+   ],
+   "În „regină” scrie gi.",
+   "👸"
+  ],
+  [
+   "Ce grup de litere găsești în cuvântul „cilindru”?",
+   "ci",
+   [
+    "ge",
+    "ce",
+    "gi"
+   ],
+   "În „cilindru” scrie ci.",
+   "🎩"
+  ],
+  [
+   "Ce grup de litere găsești în cuvântul „pace”?",
+   "ce",
+   [
+    "ci",
+    "ge",
+    "gi"
+   ],
+   "În „pace” scrie ce.",
+   "🕊️"
+  ],
+  [
+   "Ce grup de litere găsești în cuvântul „înger”?",
+   "ge",
+   [
+    "ci",
+    "gi",
+    "ce"
+   ],
+   "În „înger” scrie ge.",
+   "👼"
+  ],
+  [
+   "Care cuvânt are grupul „gi”?",
+   "girafă",
+   [
+    "duce",
+    "cerc",
+    "voce"
+   ],
+   "„girafă” are grupul gi."
+  ],
+  [
+   "Care cuvânt are grupul „ce”?",
+   "dulce",
+   [
+    "gem",
+    "fuge",
+    "circ"
+   ],
+   "„dulce” are grupul ce."
+  ],
+  [
+   "Care cuvânt are grupul „ce”?",
+   "ceai",
+   [
+    "gem",
+    "geam",
+    "cine"
+   ],
+   "„ceai” are grupul ce."
+  ],
+  [
+   "Care cuvânt are grupul „ce”?",
+   "cer",
+   [
+    "aici",
+    "gigant",
+    "gimnastică"
+   ],
+   "„cer” are grupul ce."
+  ],
+  [
+   "Care cuvânt are grupul „gi”?",
+   "pagină",
+   [
+    "genunchi",
+    "gol",
+    "cuc"
+   ],
+   "„pagină” are grupul gi."
+  ],
+  [
+   "Care cuvânt are grupul „ge”?",
+   "gem",
+   [
+    "ginere",
+    "cină",
+    "ceas"
+   ],
+   "„gem” are grupul ge."
+  ],
+  [
+   "Care cuvânt are grupul „ce”?",
+   "cerc",
+   [
+    "Gina",
+    "regină",
+    "genunchi"
+   ],
+   "„cerc” are grupul ce."
+  ],
+  [
+   "Care cuvânt are grupul „ci”?",
+   "ciment",
+   [
+    "gimnastică",
+    "pagină",
+    "regină"
+   ],
+   "„ciment” are grupul ci."
+  ],
+  [
+   "Citește silabele: ci-ne. Ce cuvânt obții?",
+   "cine",
+   [
+    "neci",
+    "cizme",
+    "lege"
+   ],
+   "Lipim silabele: ci-ne, adică „cine”."
+  ],
+  [
+   "Citește silabele: cer-nea-lă. Ce cuvânt obții?",
+   "cerneală",
+   [
+    "lăneacer",
+    "margine",
+    "genunchi"
+   ],
+   "Lipim silabele: cer-nea-lă, adică „cerneală”."
+  ],
+  [
+   "Citește silabele: Gi-na. Ce cuvânt obții?",
+   "Gina",
+   [
+    "citim",
+    "cerneală",
+    "regină"
+   ],
+   "Lipim silabele: Gi-na, adică „Gina”."
+  ],
+  [
+   "Citește silabele: le-ge. Ce cuvânt obții?",
+   "lege",
+   [
+    "gele",
+    "duce",
+    "pagină"
+   ],
+   "Lipim silabele: le-ge, adică „lege”."
+  ],
+  [
+   "Citește silabele: dul-ce. Ce cuvânt obții?",
+   "dulce",
+   [
+    "cedul",
+    "cifră",
+    "citim"
+   ],
+   "Lipim silabele: dul-ce, adică „dulce”."
+  ],
+  [
+   "Citește silabele: re-gi-nă. Ce cuvânt obții?",
+   "regină",
+   [
+    "năgire",
+    "cilindru",
+    "cine"
+   ],
+   "Lipim silabele: re-gi-nă, adică „regină”."
+  ],
+  [
+   "Câte silabe are cuvântul „ciment”?",
+   "două",
+   [
+    "una",
+    "trei",
+    "patru"
+   ],
+   "Bate din palme: ci-ment. Are două silabe."
+  ],
+  [
+   "Câte silabe are cuvântul „Gina”?",
+   "două",
+   [
+    "una",
+    "trei",
+    "patru"
+   ],
+   "Bate din palme: Gi-na. Are două silabe."
+  ],
+  [
+   "Câte silabe are cuvântul „cinema”?",
+   "trei",
+   [
+    "două",
+    "patru",
+    "una"
+   ],
+   "Bate din palme: ci-ne-ma. Are trei silabe.",
+   "🎬"
+  ],
+  [
+   "Câte silabe are cuvântul „voce”?",
+   "două",
+   [
+    "una",
+    "trei",
+    "patru"
+   ],
+   "Bate din palme: vo-ce. Are două silabe."
+  ],
+  [
+   "Adevărat sau fals? În cuvântul „cireașă”, litera c se citește la fel ca în „cal”.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "În „cireașă”, c face grup cu i și se citește altfel.",
+   "🍒"
+  ],
+  [
+   "Adevărat sau fals? În cuvântul „gumă”, litera g se citește la fel ca în „gară”.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "După g nu vine e sau i, deci g se citește ca de obicei."
+  ],
+  [
+   "🎬 Ce grup de litere lipsește: __nema?",
+   "ci",
+   [
+    "ge",
+    "ce",
+    "gi"
+   ],
+   "Cuvântul este „cinema”: lipsește grupul ci.",
+   "🎬"
+  ],
+  [
+   "Ce grup de litere găsești în cuvântul „începe”?",
+   "ce",
+   [
+    "gi",
+    "ge",
+    "ci"
+   ],
+   "În „începe” scrie ce."
+  ],
+  [
+   "Care cuvânt are grupul „ge”?",
+   "merge",
+   [
+    "gimnastică",
+    "cină",
+    "Gina"
+   ],
+   "„merge” are grupul ge."
+  ],
+  [
+   "Citește silabele: mar-gi-ne. Ce cuvânt obții?",
+   "margine",
+   [
+    "negimar",
+    "cerneală",
+    "cifră"
+   ],
+   "Lipim silabele: mar-gi-ne, adică „margine”."
+  ],
+  [
+   "Câte silabe are cuvântul „circ”?",
+   "una",
+   [
+    "două",
+    "trei",
+    "patru"
+   ],
+   "Bate din palme: circ. Are o singură silabă.",
+   "🎪"
+  ],
+  [
+   "Adevărat sau fals? În cuvântul „geam”, litera g se citește la fel ca în „gară”.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "În „geam”, g face grup cu e și se citește altfel.",
+   "🪟"
+  ]
+ ],
+ "normal": [
+  [
+   "Când se schimbă sunetul literei c?",
+   "când după c vine e sau i",
+   [
+    "când după c vine a",
+    "când după c vine u",
+    "niciodată"
+   ],
+   "c se citește altfel în grupurile ce și ci."
+  ],
+  [
+   "Când se schimbă sunetul literei g?",
+   "când după g vine e sau i",
+   [
+    "când după g vine a",
+    "când după g vine o",
+    "niciodată"
+   ],
+   "g se citește altfel în grupurile ge și gi."
+  ],
+  [
+   "În care cuvânt c NU face grup cu litera de după el?",
+   "cal",
+   [
+    "ceas",
+    "cinci",
+    "cer"
+   ],
+   "În cal, după c vine a, deci nu avem grup."
+  ],
+  [
+   "În care cuvânt g NU face grup cu litera de după el?",
+   "gară",
+   [
+    "ger",
+    "gem",
+    "girafă"
+   ],
+   "În gară, după g vine a."
+  ],
+  [
+   "Câte grupuri ci are cuvântul „cinci”?",
+   "două",
+   [
+    "unul",
+    "trei",
+    "niciunul"
+   ],
+   "ci-n-ci: grupul ci apare de două ori.",
+   "5️⃣"
+  ],
+  [
+   "Ce grupuri are cuvântul „cireașă”?",
+   "ci",
+   [
+    "ce și ci",
+    "ge",
+    "gi și ci"
+   ],
+   "ci-rea-șă are grupul ci.",
+   "🍒"
+  ],
+  [
+   "Citește: „Am cinci cireșe.” Câte cireșe am?",
+   "cinci",
+   [
+    "patru",
+    "șase",
+    "trei"
+   ],
+   "Propoziția spune cinci cireșe."
+  ],
+  [
+   "🖋️ Ce grup de litere lipsește: __rneală?",
+   "ce",
+   [
+    "ci",
+    "gi",
+    "ge"
+   ],
+   "Cuvântul este „cerneală”: lipsește grupul ce.",
+   "🖋️"
+  ],
+  [
+   "🥶 Ce grup de litere lipsește: __r?",
+   "ge",
+   [
+    "ce",
+    "ci",
+    "gi"
+   ],
+   "Cuvântul este „ger”: lipsește grupul ge.",
+   "🥶"
+  ],
+  [
+   "🦔 Ce grup de litere lipsește: ari__?",
+   "ci",
+   [
+    "ce",
+    "gi",
+    "ge"
+   ],
+   "Cuvântul este „arici”: lipsește grupul ci.",
+   "🦔"
+  ],
+  [
+   "🍓 Ce grup de litere lipsește: __m?",
+   "ge",
+   [
+    "gi",
+    "ce",
+    "ci"
+   ],
+   "Cuvântul este „gem”: lipsește grupul ge.",
+   "🍓"
+  ],
+  [
+   "🦵 Ce grup de litere lipsește: __nunchi?",
+   "ge",
+   [
+    "ci",
+    "gi",
+    "ce"
+   ],
+   "Cuvântul este „genunchi”: lipsește grupul ge.",
+   "🦵"
+  ],
+  [
+   "🦒 Ce grup de litere lipsește: __rafă?",
+   "gi",
+   [
+    "ce",
+    "ci",
+    "ge"
+   ],
+   "Cuvântul este „girafă”: lipsește grupul gi.",
+   "🦒"
+  ],
+  [
+   "🧅 Ce grup de litere lipsește: __apă?",
+   "ce",
+   [
+    "ge",
+    "gi",
+    "ci"
+   ],
+   "Cuvântul este „ceapă”: lipsește grupul ce.",
+   "🧅"
+  ],
+  [
+   "⏰ Ce grup de litere lipsește: __as?",
+   "ce",
+   [
+    "ci",
+    "gi",
+    "ge"
+   ],
+   "Cuvântul este „ceas”: lipsește grupul ce.",
+   "⏰"
+  ],
+  [
+   "Cum se scrie corect cuvântul 🍬?",
+   "dulce",
+   [
+    "dulke",
+    "dulci",
+    "dulghe"
+   ],
+   "Grupul ce se scrie din două litere: c și e.",
+   "🍬"
+  ],
+  [
+   "Cum se scrie corect cuvântul 🪟?",
+   "geam",
+   [
+    "giam",
+    "gheam",
+    "cheam"
+   ],
+   "Grupul ge se scrie din două litere: g și e.",
+   "🪟"
+  ],
+  [
+   "Cum se scrie corect cuvântul 🧅?",
+   "ceapă",
+   [
+    "geapă",
+    "ciapă",
+    "keapă"
+   ],
+   "Grupul ce se scrie din două litere: c și e.",
+   "🧅"
+  ],
+  [
+   "Cum se scrie corect cuvântul 📄?",
+   "pagină",
+   [
+    "pagenă",
+    "pachină",
+    "paghină"
+   ],
+   "Grupul gi se scrie din două litere: g și i.",
+   "📄"
+  ],
+  [
+   "Cum se scrie corect cuvântul 🎪?",
+   "circ",
+   [
+    "kirc",
+    "ghirc",
+    "chirc"
+   ],
+   "Grupul ci se scrie din două litere: c și i.",
+   "🎪"
+  ],
+  [
+   "Cum se scrie corect cuvântul 🥶?",
+   "ger",
+   [
+    "gir",
+    "gher",
+    "cher"
+   ],
+   "Grupul ge se scrie din două litere: g și e.",
+   "🥶"
+  ],
+  [
+   "Cum se scrie corect cuvântul ⏰?",
+   "ceas",
+   [
+    "cheas",
+    "geas",
+    "keas"
+   ],
+   "Grupul ce se scrie din două litere: c și e.",
+   "⏰"
+  ],
+  [
+   "Cum se scrie corect cuvântul 🌌?",
+   "cer",
+   [
+    "cir",
+    "gher",
+    "cher"
+   ],
+   "Grupul ce se scrie din două litere: c și e.",
+   "🌌"
+  ],
+  [
+   "În care cuvânt litera g se citește la fel ca în „gimnastică”?",
+   "fuge",
+   [
+    "grădină",
+    "glob",
+    "gură"
+   ],
+   "În „gimnastică” și „fuge”, g face grup cu e sau i, deci se citește altfel decât în „gară”."
+  ],
+  [
+   "În care cuvânt litera c se citește la fel ca în „ciment”?",
+   "cizme",
+   [
+    "cal",
+    "copac",
+    "cană"
+   ],
+   "În „ciment” și „cizme”, c face grup cu e sau i, deci se citește altfel decât în „cal”."
+  ],
+  [
+   "În care cuvânt litera c se citește la fel ca în „dulce”?",
+   "cireașă",
+   [
+    "cal",
+    "cană",
+    "cort"
+   ],
+   "În „dulce” și „cireașă”, c face grup cu e sau i, deci se citește altfel decât în „cal”."
+  ],
+  [
+   "În care cuvânt litera g se citește la fel ca în „lege”?",
+   "fuge",
+   [
+    "grădină",
+    "glob",
+    "gol"
+   ],
+   "În „lege” și „fuge”, g face grup cu e sau i, deci se citește altfel decât în „gară”."
+  ],
+  [
+   "În care cuvânt litera c se citește la fel ca în „cizme”?",
+   "citim",
+   [
+    "cuc",
+    "cutie",
+    "cub"
+   ],
+   "În „cizme” și „citim”, c face grup cu e sau i, deci se citește altfel decât în „cal”."
+  ],
+  [
+   "În care cuvânt litera c se citește la fel ca în „cerneală”?",
+   "începe",
+   [
+    "cal",
+    "cocor",
+    "cort"
+   ],
+   "În „cerneală” și „începe”, c face grup cu e sau i, deci se citește altfel decât în „cal”."
+  ],
+  [
+   "În care cuvânt litera g se citește la fel ca în „geam”?",
+   "margine",
+   [
+    "gumă",
+    "glob",
+    "gură"
+   ],
+   "În „geam” și „margine”, g face grup cu e sau i, deci se citește altfel decât în „gară”."
+  ],
+  [
+   "În care cuvânt litera g se citește la fel ca în „merge”?",
+   "minge",
+   [
+    "grădină",
+    "gură",
+    "gustă"
+   ],
+   "În „merge” și „minge”, g face grup cu e sau i, deci se citește altfel decât în „gară”."
+  ],
+  [
+   "Care cuvânt are grupul „ce”?",
+   "pace",
+   [
+    "geam",
+    "cocor",
+    "cutie"
+   ],
+   "„pace” are grupul ce."
+  ],
+  [
+   "Care cuvânt are grupul „gi”?",
+   "gimnastică",
+   [
+    "gem",
+    "ceai",
+    "înger"
+   ],
+   "„gimnastică” are grupul gi."
+  ],
+  [
+   "Care cuvânt are grupul „ge”?",
+   "înger",
+   [
+    "ceas",
+    "face",
+    "argint"
+   ],
+   "„înger” are grupul ge."
+  ],
+  [
+   "Care cuvânt are grupul „gi”?",
+   "argint",
+   [
+    "cuc",
+    "cinema",
+    "cifră"
+   ],
+   "„argint” are grupul gi."
+  ],
+  [
+   "Care cuvânt are grupul „ge”?",
+   "geam",
+   [
+    "ciment",
+    "cană",
+    "cireașă"
+   ],
+   "„geam” are grupul ge."
+  ],
+  [
+   "Care cuvânt are grupul „ge”?",
+   "geantă",
+   [
+    "aici",
+    "ceas",
+    "cilindru"
+   ],
+   "„geantă” are grupul ge."
+  ],
+  [
+   "Cum despărțim în silabe cuvântul „minge”?",
+   "min-ge",
+   [
+    "mi-n-ge",
+    "mi-nge",
+    "ming-e"
+   ],
+   "Grupul ge rămâne în aceeași silabă.",
+   "⚽"
+  ],
+  [
+   "Cum despărțim în silabe cuvântul „margine”?",
+   "mar-gi-ne",
+   [
+    "ma-r-gi-ne",
+    "ma-rgi-ne",
+    "mar-gin-e"
+   ],
+   "Grupul gi rămâne în aceeași silabă."
+  ],
+  [
+   "Cum despărțim în silabe cuvântul „fuge”?",
+   "fu-ge",
+   [
+    "fug-e",
+    "fu-g-e",
+    "f-uge"
+   ],
+   "Grupul ge rămâne în aceeași silabă."
+  ],
+  [
+   "Cum despărțim în silabe cuvântul „Gina”?",
+   "Gi-na",
+   [
+    "Gin-a",
+    "G-ina",
+    "G-i-na"
+   ],
+   "Grupul gi rămâne în aceeași silabă."
+  ],
+  [
+   "Cum despărțim în silabe cuvântul „cerneală”?",
+   "cer-nea-lă",
+   [
+    "ce-rnea-lă",
+    "cer-ne-ală",
+    "c-er-nea-lă"
+   ],
+   "Grupul ce rămâne în aceeași silabă.",
+   "🖋️"
+  ],
+  [
+   "Cum despărțim în silabe cuvântul „cinema”?",
+   "ci-ne-ma",
+   [
+    "c-i-ne-ma",
+    "ci-n-ema",
+    "c-ine-ma"
+   ],
+   "Grupul ci rămâne în aceeași silabă.",
+   "🎬"
+  ],
+  [
+   "Câte silabe are cuvântul „citim”?",
+   "două",
+   [
+    "una",
+    "trei",
+    "patru"
+   ],
+   "Bate din palme: ci-tim. Are două silabe."
+  ],
+  [
+   "Câte silabe are cuvântul „cer”?",
+   "una",
+   [
+    "două",
+    "trei",
+    "patru"
+   ],
+   "Bate din palme: cer. Are o singură silabă.",
+   "🌌"
+  ],
+  [
+   "Câte silabe are cuvântul „dulce”?",
+   "două",
+   [
+    "una",
+    "trei",
+    "patru"
+   ],
+   "Bate din palme: dul-ce. Are două silabe.",
+   "🍬"
+  ],
+  [
+   "Câte silabe are cuvântul „lege”?",
+   "două",
+   [
+    "una",
+    "trei",
+    "patru"
+   ],
+   "Bate din palme: le-ge. Are două silabe."
+  ],
+  [
+   "Care este prima silabă a cuvântului „cilindru”?",
+   "ci",
+   [
+    "ic",
+    "c",
+    "dru"
+   ],
+   "Despărțim: ci-lin-dru. Prima silabă este „ci”.",
+   "🎩"
+  ],
+  [
+   "Care este prima silabă a cuvântului „face”?",
+   "fa",
+   [
+    "af",
+    "ce",
+    "fac"
+   ],
+   "Despărțim: fa-ce. Prima silabă este „fa”."
+  ],
+  [
+   "Care este prima silabă a cuvântului „ginere”?",
+   "gi",
+   [
+    "re",
+    "ig",
+    "gine"
+   ],
+   "Despărțim: gi-ne-re. Prima silabă este „gi”."
+  ],
+  [
+   "Care este prima silabă a cuvântului „gigant”?",
+   "gi",
+   [
+    "ig",
+    "gig",
+    "g"
+   ],
+   "Despărțim: gi-gant. Prima silabă este „gi”."
+  ],
+  [
+   "Adevărat sau fals? În cuvântul „regină”, litera g se citește la fel ca în „gară”.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "În „regină”, g face grup cu i și se citește altfel.",
+   "👸"
+  ],
+  [
+   "Adevărat sau fals? În cuvântul „merge”, litera g se citește la fel ca în „gară”.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "În „merge”, g face grup cu e și se citește altfel."
+  ],
+  [
+   "🎩 Ce grup de litere lipsește: __lindru?",
+   "ci",
+   [
+    "ge",
+    "ce",
+    "gi"
+   ],
+   "Cuvântul este „cilindru”: lipsește grupul ci.",
+   "🎩"
+  ],
+  [
+   "Cum se scrie corect cuvântul 🎬?",
+   "cinema",
+   [
+    "ghinema",
+    "chinema",
+    "kinema"
+   ],
+   "Grupul ci se scrie din două litere: c și i.",
+   "🎬"
+  ],
+  [
+   "În care cuvânt litera g se citește la fel ca în „gigant”?",
+   "argint",
+   [
+    "gumă",
+    "grădină",
+    "glob"
+   ],
+   "În „gigant” și „argint”, g face grup cu e sau i, deci se citește altfel decât în „gară”."
+  ]
+ ],
+ "greu": [
+  [
+   "Câte grupuri ce, ci, ge sau gi are propoziția „Am cinci cireșe.”?",
+   "trei",
+   [
+    "două",
+    "patru",
+    "unul"
+   ],
+   "cinci are două grupuri ci, cireșe are unul."
+  ],
+  [
+   "Câte grupuri ce, ci, ge sau gi are propoziția „Girafa mănâncă cireșe.”?",
+   "două",
+   [
+    "unul",
+    "trei",
+    "patru"
+   ],
+   "Gi din girafa și ci din cireșe."
+  ],
+  [
+   "Ce cuvânt obții dacă schimbi c din „cer” cu g?",
+   "ger",
+   [
+    "cer",
+    "ghem",
+    "ser"
+   ],
+   "cer devine ger.",
+   "🥶"
+  ],
+  [
+   "Ce cuvânt obții dacă schimbi g din „ger” cu c?",
+   "cer",
+   [
+    "ger",
+    "cher",
+    "ser"
+   ],
+   "ger devine cer.",
+   "🌌"
+  ],
+  [
+   "Care cuvânt are două grupuri diferite: gi și ci?",
+   "magician",
+   [
+    "girafă",
+    "cinci",
+    "geantă"
+   ],
+   "ma-gi-ci-an are gi și ci."
+  ],
+  [
+   "Care cuvânt are grupul ge la sfârșit?",
+   "minge",
+   [
+    "ger",
+    "geam",
+    "geantă"
+   ],
+   "min-ge se termină cu ge.",
+   "⚽"
+  ],
+  [
+   "Care cuvânt are grupul ci la sfârșit?",
+   "arici",
+   [
+    "cinema",
+    "cizme",
+    "circ"
+   ],
+   "a-ri-ci se termină cu ci.",
+   "🦔"
+  ],
+  [
+   "Care cuvânt are grupul ce la sfârșit?",
+   "dulce",
+   [
+    "ceas",
+    "cerc",
+    "ceapă"
+   ],
+   "dul-ce se termină cu ce.",
+   "🍬"
+  ],
+  [
+   "Cum se scrie corect cuvântul 🦒?",
+   "girafă",
+   [
+    "gerafă",
+    "cirafă",
+    "chirafă"
+   ],
+   "Grupul gi se scrie din două litere: g și i.",
+   "🦒"
+  ],
+  [
+   "Cum se scrie corect cuvântul 🥈?",
+   "argint",
+   [
+    "arghint",
+    "arcint",
+    "archint"
+   ],
+   "Grupul gi se scrie din două litere: g și i.",
+   "🥈"
+  ],
+  [
+   "Cum se scrie corect cuvântul 👸?",
+   "regină",
+   [
+    "rechină",
+    "recină",
+    "reghină"
+   ],
+   "Grupul gi se scrie din două litere: g și i.",
+   "👸"
+  ],
+  [
+   "Cum se scrie corect cuvântul 🖋️?",
+   "cerneală",
+   [
+    "gerneală",
+    "cirneală",
+    "gherneală"
+   ],
+   "Grupul ce se scrie din două litere: c și e.",
+   "🖋️"
+  ],
+  [
+   "Cum se scrie corect cuvântul 🍒?",
+   "cireașă",
+   [
+    "cereașă",
+    "chireașă",
+    "kireașă"
+   ],
+   "Grupul ci se scrie din două litere: c și i.",
+   "🍒"
+  ],
+  [
+   "Cum se scrie corect cuvântul 🍽️?",
+   "cină",
+   [
+    "ghină",
+    "kină",
+    "chină"
+   ],
+   "Grupul ci se scrie din două litere: c și i.",
+   "🍽️"
+  ],
+  [
+   "Cum se scrie corect cuvântul 👼?",
+   "înger",
+   [
+    "încer",
+    "încher",
+    "îngir"
+   ],
+   "Grupul ge se scrie din două litere: g și e.",
+   "👼"
+  ],
+  [
+   "Cum se scrie corect cuvântul 👢?",
+   "cizme",
+   [
+    "ghizme",
+    "gizme",
+    "kizme"
+   ],
+   "Grupul ci se scrie din două litere: c și i.",
+   "👢"
+  ],
+  [
+   "Cum despărțim în silabe cuvântul „cină”?",
+   "ci-nă",
+   [
+    "c-i-nă",
+    "c-ină",
+    "cin-ă"
+   ],
+   "Grupul ci rămâne în aceeași silabă.",
+   "🍽️"
+  ],
+  [
+   "Cum despărțim în silabe cuvântul „genunchi”?",
+   "ge-nunchi",
+   [
+    "ge-nu-nchi",
+    "gen-unchi",
+    "g-enunchi"
+   ],
+   "Grupul ge rămâne în aceeași silabă.",
+   "🦵"
+  ],
+  [
+   "Cum despărțim în silabe cuvântul „înger”?",
+   "în-ger",
+   [
+    "î-nger",
+    "în-g-er",
+    "îng-er"
+   ],
+   "Grupul ge rămâne în aceeași silabă.",
+   "👼"
+  ],
+  [
+   "Cum despărțim în silabe cuvântul „argint”?",
+   "ar-gint",
+   [
+    "ar-g-int",
+    "a-r-gi-nt",
+    "arg-int"
+   ],
+   "Grupul gi rămâne în aceeași silabă.",
+   "🥈"
+  ],
+  [
+   "Cum despărțim în silabe cuvântul „girafă”?",
+   "gi-ra-fă",
+   [
+    "g-i-ra-fă",
+    "gir-a-fă",
+    "gi-r-afă"
+   ],
+   "Grupul gi rămâne în aceeași silabă.",
+   "🦒"
+  ],
+  [
+   "Cum despărțim în silabe cuvântul „cifră”?",
+   "ci-fră",
+   [
+    "cif-ră",
+    "c-ifră",
+    "c-i-fră"
+   ],
+   "Grupul ci rămâne în aceeași silabă."
+  ],
+  [
+   "Cum despărțim în silabe cuvântul „cireașă”?",
+   "ci-rea-șă",
+   [
+    "ci-re-așă",
+    "c-i-rea-șă",
+    "ci-reaș-ă"
+   ],
+   "Grupul ci rămâne în aceeași silabă.",
+   "🍒"
+  ],
+  [
+   "Cum despărțim în silabe cuvântul „arici”?",
+   "a-ri-ci",
+   [
+    "a-ri-c-i",
+    "a-r-ici",
+    "ar-i-ci"
+   ],
+   "Grupul ci rămâne în aceeași silabă.",
+   "🦔"
+  ],
+  [
+   "În care cuvânt litera g se citește la fel ca în „ger”?",
+   "girafă",
+   [
+    "gură",
+    "glob",
+    "gumă"
+   ],
+   "În „ger” și „girafă”, g face grup cu e sau i, deci se citește altfel decât în „gară”."
+  ],
+  [
+   "În care cuvânt litera g se citește la fel ca în „minge”?",
+   "margine",
+   [
+    "gumă",
+    "gustă",
+    "gură"
+   ],
+   "În „minge” și „margine”, g face grup cu e sau i, deci se citește altfel decât în „gară”."
+  ],
+  [
+   "În care cuvânt litera g se citește la fel ca în „ginere”?",
+   "gimnastică",
+   [
+    "gură",
+    "gară",
+    "glob"
+   ],
+   "În „ginere” și „gimnastică”, g face grup cu e sau i, deci se citește altfel decât în „gară”."
+  ],
+  [
+   "În care cuvânt litera g se citește la fel ca în „gem”?",
+   "margine",
+   [
+    "grădină",
+    "glob",
+    "gol"
+   ],
+   "În „gem” și „margine”, g face grup cu e sau i, deci se citește altfel decât în „gară”."
+  ],
+  [
+   "În care cuvânt litera c se citește la fel ca în „cilindru”?",
+   "aici",
+   [
+    "cort",
+    "cutie",
+    "casă"
+   ],
+   "În „cilindru” și „aici”, c face grup cu e sau i, deci se citește altfel decât în „cal”."
+  ],
+  [
+   "În care cuvânt litera g se citește la fel ca în „argint”?",
+   "gimnastică",
+   [
+    "gâscă",
+    "gură",
+    "glob"
+   ],
+   "În „argint” și „gimnastică”, g face grup cu e sau i, deci se citește altfel decât în „gară”."
+  ],
+  [
+   "În care cuvânt litera g se citește la fel ca în „fuge”?",
+   "gem",
+   [
+    "gară",
+    "gol",
+    "gură"
+   ],
+   "În „fuge” și „gem”, g face grup cu e sau i, deci se citește altfel decât în „gară”."
+  ],
+  [
+   "În care cuvânt litera c se citește la fel ca în „ceapă”?",
+   "aici",
+   [
+    "cal",
+    "cub",
+    "cort"
+   ],
+   "În „ceapă” și „aici”, c face grup cu e sau i, deci se citește altfel decât în „cal”."
+  ],
+  [
+   "Așază silabele în ordine: tă – gean. Ce cuvânt obții?",
+   "geantă",
+   [
+    "tăgean",
+    "voce",
+    "arici"
+   ],
+   "Ordinea bună este gean-tă: „geantă”.",
+   "👜"
+  ],
+  [
+   "Așază silabele în ordine: gim – că – ti – nas. Ce cuvânt obții?",
+   "gimnastică",
+   [
+    "nasgimcăti",
+    "cătinasgim",
+    "nascătigim"
+   ],
+   "Ordinea bună este gim-nas-ti-că: „gimnastică”.",
+   "🤸"
+  ],
+  [
+   "Așază silabele în ordine: ne – ma – ci. Ce cuvânt obții?",
+   "cinema",
+   [
+    "nemaci",
+    "macine",
+    "maneci"
+   ],
+   "Ordinea bună este ci-ne-ma: „cinema”.",
+   "🎬"
+  ],
+  [
+   "Așază silabele în ordine: ce – vo. Ce cuvânt obții?",
+   "voce",
+   [
+    "cevo",
+    "argint",
+    "geantă"
+   ],
+   "Ordinea bună este vo-ce: „voce”."
+  ],
+  [
+   "Așază silabele în ordine: ci – ri – a. Ce cuvânt obții?",
+   "arici",
+   [
+    "riaci",
+    "ricia",
+    "ciari"
+   ],
+   "Ordinea bună este a-ri-ci: „arici”.",
+   "🦔"
+  ],
+  [
+   "Așază silabele în ordine: ce – fa. Ce cuvânt obții?",
+   "face",
+   [
+    "cefa",
+    "merge",
+    "cifră"
+   ],
+   "Ordinea bună este fa-ce: „face”."
+  ],
+  [
+   "Așază silabele în ordine: nă – ci. Ce cuvânt obții?",
+   "cină",
+   [
+    "năci",
+    "arici",
+    "cerneală"
+   ],
+   "Ordinea bună este ci-nă: „cină”.",
+   "🍽️"
+  ],
+  [
+   "Așază silabele în ordine: ge – min. Ce cuvânt obții?",
+   "minge",
+   [
+    "gemin",
+    "citim",
+    "aici"
+   ],
+   "Ordinea bună este min-ge: „minge”.",
+   "⚽"
+  ],
+  [
+   "Câte litere are cuvântul „pagină”?",
+   "șase",
+   [
+    "cinci",
+    "șapte",
+    "patru"
+   ],
+   "Numărăm: p-a-g-i-n-ă. Sunt șase litere.",
+   "📄"
+  ],
+  [
+   "Câte litere are cuvântul „genunchi”?",
+   "opt",
+   [
+    "șapte",
+    "nouă",
+    "șase"
+   ],
+   "Numărăm: g-e-n-u-n-c-h-i. Sunt opt litere.",
+   "🦵"
+  ],
+  [
+   "Câte litere are cuvântul „regină”?",
+   "șase",
+   [
+    "cinci",
+    "șapte",
+    "patru"
+   ],
+   "Numărăm: r-e-g-i-n-ă. Sunt șase litere.",
+   "👸"
+  ],
+  [
+   "Câte litere are cuvântul „cilindru”?",
+   "opt",
+   [
+    "șapte",
+    "nouă",
+    "șase"
+   ],
+   "Numărăm: c-i-l-i-n-d-r-u. Sunt opt litere.",
+   "🎩"
+  ],
+  [
+   "Câte litere are cuvântul „cine”?",
+   "patru",
+   [
+    "trei",
+    "cinci",
+    "două"
+   ],
+   "Numărăm: c-i-n-e. Sunt patru litere."
+  ],
+  [
+   "Ce grup de litere găsești în cuvântul „minge”?",
+   "ge",
+   [
+    "gi",
+    "ci",
+    "ce"
+   ],
+   "În „minge” scrie ge.",
+   "⚽"
+  ],
+  [
+   "Ce grup de litere găsești în cuvântul „cifră”?",
+   "ci",
+   [
+    "ge",
+    "gi",
+    "ce"
+   ],
+   "În „cifră” scrie ci."
+  ],
+  [
+   "Ce grup de litere găsești în cuvântul „ceai”?",
+   "ce",
+   [
+    "ge",
+    "gi",
+    "ci"
+   ],
+   "În „ceai” scrie ce.",
+   "🍵"
+  ],
+  [
+   "Ce grup de litere găsești în cuvântul „ginere”?",
+   "gi",
+   [
+    "ge",
+    "ci",
+    "ce"
+   ],
+   "În „ginere” scrie gi."
+  ],
+  [
+   "Adevărat sau fals? În cuvântul „ginere”, litera g se citește la fel ca în „gară”.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "În „ginere”, g face grup cu i și se citește altfel."
+  ],
+  [
+   "Adevărat sau fals? În cuvântul „citim”, litera c se citește la fel ca în „cal”.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "În „citim”, c face grup cu i și se citește altfel."
+  ],
+  [
+   "Cum se scrie corect cuvântul 🤸?",
+   "gimnastică",
+   [
+    "cimnastică",
+    "gemnastică",
+    "ghimnastică"
+   ],
+   "Grupul gi se scrie din două litere: g și i.",
+   "🤸"
+  ],
+  [
+   "Cum despărțim în silabe cuvântul „dulce”?",
+   "dul-ce",
+   [
+    "dulc-e",
+    "du-lce",
+    "dul-c-e"
+   ],
+   "Grupul ce rămâne în aceeași silabă.",
+   "🍬"
+  ],
+  [
+   "În care cuvânt litera c se citește la fel ca în „cine”?",
+   "duce",
+   [
+    "cort",
+    "cană",
+    "cub"
+   ],
+   "În „cine” și „duce”, c face grup cu e sau i, deci se citește altfel decât în „cal”."
+  ],
+  [
+   "Așază silabele în ordine: ce – dul. Ce cuvânt obții?",
+   "dulce",
+   [
+    "cedul",
+    "începe",
+    "aici"
+   ],
+   "Ordinea bună este dul-ce: „dulce”.",
+   "🍬"
+  ],
+  [
+   "Câte litere are cuvântul „ceai”?",
+   "patru",
+   [
+    "trei",
+    "cinci",
+    "două"
+   ],
+   "Numărăm: c-e-a-i. Sunt patru litere.",
+   "🍵"
+  ]
+ ]
+}

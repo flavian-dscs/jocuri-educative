@@ -1,0 +1,1680 @@
+{
+ "id": "1-muzica-batem-ritmul",
+ "titlu": "Bătem ritmul cântecului",
+ "clasa": 1,
+ "materie": "muzica",
+ "usor": [
+  [
+   "La ritmul versului batem o dată pe fiecare...",
+   "silabă",
+   [
+    "literă",
+    "propoziție",
+    "pagină"
+   ],
+   "O bătaie pe fiecare silabă.",
+   "👏"
+  ],
+  [
+   "Cu ce batem ritmul cântecului, ca să-l simțim?",
+   "din palme",
+   [
+    "din ochi",
+    "din nas",
+    "din urechi"
+   ],
+   "Batem din palme.",
+   "👏"
+  ],
+  [
+   "Câte bătăi din palme are cuvântul „melc”?",
+   "1",
+   [
+    "2",
+    "3",
+    "4"
+   ],
+   "Melc are o singură silabă."
+  ],
+  [
+   "Câte bătăi din palme are cuvântul „codobelc”?",
+   "3",
+   [
+    "1",
+    "2",
+    "4"
+   ],
+   "co-do-belc."
+  ],
+  [
+   "Câte bătăi din palme are versul „Melc, melc, codobelc”?",
+   "5",
+   [
+    "3",
+    "4",
+    "6"
+   ],
+   "melc, melc, co-do-belc.",
+   "🐌"
+  ],
+  [
+   "Câte bătăi din palme are cuvântul „mama”?",
+   "2",
+   [
+    "1",
+    "3",
+    "4"
+   ],
+   "ma-ma."
+  ],
+  [
+   "Câte bătăi din palme are cuvântul „soare”?",
+   "2",
+   [
+    "1",
+    "3",
+    "4"
+   ],
+   "soa-re.",
+   "☀️"
+  ],
+  [
+   "Câte bătăi din palme are cuvântul „pisică”?",
+   "3",
+   [
+    "1",
+    "2",
+    "4"
+   ],
+   "pi-si-că.",
+   "🐱"
+  ],
+  [
+   "Câte bătăi din palme are cuvântul „fluture”?",
+   "3",
+   [
+    "2",
+    "4",
+    "1"
+   ],
+   "flu-tu-re.",
+   "🦋"
+  ],
+  [
+   "Câte bătăi din palme are cuvântul „minge”?",
+   "2",
+   [
+    "1",
+    "3",
+    "4"
+   ],
+   "min-ge.",
+   "⚽"
+  ],
+  [
+   "Câte bătăi din palme are cuvântul „cal”?",
+   "1",
+   [
+    "2",
+    "3",
+    "4"
+   ],
+   "Cal are o silabă.",
+   "🐎"
+  ],
+  [
+   "Câte bătăi din palme are cuvântul „floare”?",
+   "2",
+   [
+    "1",
+    "3",
+    "4"
+   ],
+   "floa-re.",
+   "🌸"
+  ],
+  [
+   "Cum este bătaia egală?",
+   "rară, mereu la fel",
+   [
+    "când repede, când rar",
+    "doar la final",
+    "tot mai repede"
+   ],
+   "Bătaia egală e ca ceasul."
+  ],
+  [
+   "Bătaia egală seamănă cu...",
+   "tic-tacul ceasului",
+   [
+    "un strigăt",
+    "o pauză lungă",
+    "un tunet"
+   ],
+   "Tic, tac, tic, tac.",
+   "⏰"
+  ],
+  [
+   "Când silabele aleargă, bătaia egală...",
+   "rămâne la fel",
+   [
+    "se grăbește",
+    "se oprește",
+    "dispare"
+   ],
+   "Bătaia egală nu se grăbește."
+  ],
+  [
+   "Ca să batem ritmul împreună, pornim...",
+   "la semnal",
+   [
+    "fiecare când vrea",
+    "după final",
+    "înaintea tuturor"
+   ],
+   "Pornim toți la semnal."
+  ],
+  [
+   "Bătaia egală e ca ___ cântecului.",
+   "inima",
+   [
+    "coada",
+    "pălăria",
+    "urechea"
+   ],
+   "Bătaia egală ține cântecul."
+  ],
+  [
+   "Unde bate o grupă bătaia egală, ușor?",
+   "pe genunchi",
+   [
+    "pe cap",
+    "pe colegul de bancă",
+    "pe podea cu piciorul tare"
+   ],
+   "Palmele pe genunchi."
+  ],
+  [
+   "Ce bate cealaltă grupă din palme?",
+   "ritmul versului",
+   [
+    "bătaia egală",
+    "nimic",
+    "o pauză"
+   ],
+   "O grupă bate ritmul versului."
+  ],
+  [
+   "Cine ne învață să batem ritmul?",
+   "Noti",
+   [
+    "Labo",
+    "vecinul",
+    "poștașul"
+   ],
+   "Profesoara de muzică Noti."
+  ],
+  [
+   "Batem din palme la fiecare silabă.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Așa aflăm ritmul versului."
+  ],
+  [
+   "Bătaia egală se grăbește când silabele aleargă.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Bătaia egală rămâne mereu la fel."
+  ],
+  [
+   "Batem din palme doar la finalul cântecului.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Batem pe fiecare silabă."
+  ],
+  [
+   "Ce mai putem folosi ca să batem ritmul, în afară de palme?",
+   "degetul în bancă",
+   [
+    "nasul",
+    "urechile",
+    "ochii"
+   ],
+   "Și degetul în bancă bate ritmul."
+  ],
+  [
+   "Ce e percuția corporală?",
+   "batem ritmul cu corpul nostru",
+   [
+    "cântăm la pian",
+    "desenăm",
+    "citim"
+   ],
+   "Palme, genunchi, deget în bancă."
+  ],
+  [
+   "Câte bătăi are cuvântul „bunica”?",
+   "3",
+   [
+    "2",
+    "4",
+    "1"
+   ],
+   "bu-ni-ca.",
+   "👵"
+  ],
+  [
+   "Câte bătăi are cuvântul „cățel”?",
+   "2",
+   [
+    "1",
+    "3",
+    "4"
+   ],
+   "că-țel.",
+   "🐶"
+  ],
+  [
+   "Câte bătăi are cuvântul „iepuraș”?",
+   "3",
+   [
+    "2",
+    "4",
+    "1"
+   ],
+   "ie-pu-raș.",
+   "🐇"
+  ],
+  [
+   "Câte bătăi are cuvântul „lună”?",
+   "2",
+   [
+    "1",
+    "3",
+    "4"
+   ],
+   "lu-nă.",
+   "🌙"
+  ],
+  [
+   "Câte bătăi are cuvântul „brad”?",
+   "1",
+   [
+    "2",
+    "3",
+    "4"
+   ],
+   "Brad are o silabă.",
+   "🌲"
+  ],
+  [
+   "Ce se întâmplă cu cine se pierde la bătaie?",
+   "intră din nou la bătaia următoare",
+   [
+    "iese din joc",
+    "e certat",
+    "nu mai bate niciodată"
+   ],
+   "Intrăm din nou liniștit."
+  ],
+  [
+   "Ce facem ca să nu ne încurcăm?",
+   "ne ascultăm unii pe alții",
+   [
+    "batem fiecare cum vrem",
+    "ne acoperim urechile",
+    "strigăm"
+   ],
+   "Ascultarea ne ține împreună."
+  ],
+  [
+   "Bătaia egală e...",
+   "rară și mereu la fel",
+   [
+    "când tare, când încet, la întâmplare",
+    "doar la început",
+    "tot mai grăbită"
+   ],
+   "Ca pașii pe drum."
+  ],
+  [
+   "Ce seamănă cu bătaia egală?",
+   "pașii pe drum",
+   [
+    "o săritură mare",
+    "un strigăt",
+    "o pauză lungă"
+   ],
+   "Pașii sunt egali, unul după altul.",
+   "👣"
+  ],
+  [
+   "Câte grupe bat împreună în jocul nostru?",
+   "2",
+   [
+    "1",
+    "3",
+    "5"
+   ],
+   "O grupă bate bătaia egală, alta ritmul versului."
+  ],
+  [
+   "După un timp, grupele...",
+   "schimbă rolurile",
+   [
+    "pleacă",
+    "se ceartă",
+    "se opresc de tot"
+   ],
+   "Apoi schimbăm."
+  ],
+  [
+   "Ce batem pe silabe?",
+   "ritmul versului",
+   [
+    "bătaia egală",
+    "o pauză",
+    "finalul"
+   ],
+   "Ritmul versului = o bătaie pe silabă."
+  ],
+  [
+   "Ce batem rar, ca ceasul?",
+   "bătaia egală",
+   [
+    "ritmul versului",
+    "silabele grăbite",
+    "nimic"
+   ],
+   "Bătaia egală e rară."
+  ],
+  [
+   "Câte bătăi are cuvântul „ploaia”?",
+   "2",
+   [
+    "1",
+    "3",
+    "4"
+   ],
+   "ploa-ia.",
+   "🌧️"
+  ],
+  [
+   "Câte bătăi are cuvântul „tam”?",
+   "1",
+   [
+    "2",
+    "3",
+    "4"
+   ],
+   "Tam e o silabă."
+  ],
+  [
+   "Câte bătăi are cuvântul „tropa”?",
+   "2",
+   [
+    "1",
+    "3",
+    "4"
+   ],
+   "tro-pa."
+  ],
+  [
+   "Bătaia egală nu se oprește.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Merge mereu la fel, ca inima."
+  ],
+  [
+   "Ce facem cu palmele pe genunchi?",
+   "batem ușor bătaia egală",
+   [
+    "batem tare, să doară",
+    "ne frecăm",
+    "nu facem nimic"
+   ],
+   "Bătaie ușoară, rară."
+  ],
+  [
+   "Câte bătăi are cuvântul „casă”?",
+   "2",
+   [
+    "1",
+    "3",
+    "4"
+   ],
+   "ca-să.",
+   "🏠"
+  ],
+  [
+   "Câte bătăi are cuvântul „copac”?",
+   "2",
+   [
+    "1",
+    "3",
+    "4"
+   ],
+   "co-pac.",
+   "🌳"
+  ],
+  [
+   "Câte bătăi are cuvântul „elefant”?",
+   "3",
+   [
+    "2",
+    "4",
+    "1"
+   ],
+   "e-le-fant.",
+   "🐘"
+  ],
+  [
+   "Ce bate tic-tac, mereu la fel?",
+   "ceasul",
+   [
+    "furtuna",
+    "câinele",
+    "vântul"
+   ],
+   "Ceasul bate egal.",
+   "⏰"
+  ],
+  [
+   "Când batem ritmul versului, ne ajută...",
+   "silabele cuvintelor",
+   [
+    "culorile",
+    "numele colegilor",
+    "ora"
+   ],
+   "Fiecare silabă e o bătaie."
+  ],
+  [
+   "Ce facem înainte să pornim bătaia?",
+   "așteptăm semnalul",
+   [
+    "batem fiecare când vrem",
+    "plecăm",
+    "strigăm"
+   ],
+   "Pornim la semnal."
+  ],
+  [
+   "Câte bătăi are cuvântul „școală”?",
+   "2",
+   [
+    "1",
+    "3",
+    "4"
+   ],
+   "școa-lă.",
+   "🏫"
+  ],
+  [
+   "Câte bătăi are cuvântul „bat”?",
+   "1",
+   [
+    "2",
+    "3",
+    "4"
+   ],
+   "Bat are o silabă."
+  ],
+  [
+   "Câte bătăi are cuvântul „ursul”?",
+   "2",
+   [
+    "1",
+    "3",
+    "4"
+   ],
+   "ur-sul.",
+   "🐻"
+  ],
+  [
+   "Ce poate ține bătaia egală, în loc de palme?",
+   "o tobiță",
+   [
+    "o pernă",
+    "o carte închisă",
+    "o gumă"
+   ],
+   "Tobița bate egal, ca pașii.",
+   "🥁"
+  ],
+  [
+   "Câte bătăi are cuvântul „geam”?",
+   "1",
+   [
+    "2",
+    "3",
+    "4"
+   ],
+   "Geam are o silabă.",
+   "🪟"
+  ],
+  [
+   "Câte bătăi are cuvântul „vântul”?",
+   "2",
+   [
+    "1",
+    "3",
+    "4"
+   ],
+   "vân-tul.",
+   "🌬️"
+  ]
+ ],
+ "normal": [
+  [
+   "Ce lipsește: Ritmul versului: o bătaie pe ___ .",
+   "silabă",
+   [
+    "propoziție",
+    "pagină",
+    "cântec"
+   ],
+   "Batem pe fiecare silabă."
+  ],
+  [
+   "Ce lipsește: Bătaia egală: rară, ca ___ .",
+   "ceasul",
+   [
+    "fulgerul",
+    "vântul",
+    "strigătul"
+   ],
+   "Tic, tac, ca ceasul."
+  ],
+  [
+   "Câte bătăi din palme are versul „Bate vântul”?",
+   "4",
+   [
+    "2",
+    "3",
+    "5"
+   ],
+   "ba-te vân-tul.",
+   "🌬️"
+  ],
+  [
+   "Câte bătăi din palme are versul „Soarele răsare”?",
+   "6",
+   [
+    "4",
+    "5",
+    "7"
+   ],
+   "soa-re-le ră-sa-re."
+  ],
+  [
+   "Câte bătăi are versul „Ploaia bate-n geam”?",
+   "5",
+   [
+    "3",
+    "4",
+    "6"
+   ],
+   "ploa-ia ba-te-n geam."
+  ],
+  [
+   "Câte bătăi are versul „Tropa, tropa, tam”?",
+   "5",
+   [
+    "3",
+    "4",
+    "6"
+   ],
+   "tro-pa tro-pa tam."
+  ],
+  [
+   "Câte bătăi are versul „Ninge, ninge”?",
+   "4",
+   [
+    "2",
+    "3",
+    "5"
+   ],
+   "nin-ge nin-ge.",
+   "❄️"
+  ],
+  [
+   "Câte bătăi are versul „Ursul doarme”?",
+   "4",
+   [
+    "2",
+    "3",
+    "5"
+   ],
+   "ur-sul doar-me.",
+   "🐻"
+  ],
+  [
+   "Câte bătăi are versul „Vine iarna”?",
+   "4",
+   [
+    "3",
+    "5",
+    "2"
+   ],
+   "vi-ne iar-na."
+  ],
+  [
+   "Câte bătăi are versul „Trenul pleacă”?",
+   "4",
+   [
+    "2",
+    "3",
+    "5"
+   ],
+   "tre-nul plea-că.",
+   "🚂"
+  ],
+  [
+   "Câte bătăi are versul „Bat din palme”?",
+   "4",
+   [
+    "3",
+    "5",
+    "2"
+   ],
+   "bat din pal-me."
+  ],
+  [
+   "Câte bătăi are versul „Cucu, cucu”?",
+   "4",
+   [
+    "2",
+    "3",
+    "6"
+   ],
+   "cu-cu cu-cu."
+  ],
+  [
+   "Câte bătăi are versul „Pisica toarce”?",
+   "5",
+   [
+    "4",
+    "6",
+    "3"
+   ],
+   "pi-si-ca toar-ce.",
+   "🐱"
+  ],
+  [
+   "Ce două versuri au același număr de bătăi?",
+   "„Ploaia bate-n geam” și „Tropa, tropa, tam”",
+   [
+    "„Melc” și „Ploaia bate-n geam”",
+    "„Bate vântul” și „Soarele răsare”",
+    "„Ninge” și „Tropa, tropa, tam”"
+   ],
+   "Amândouă au 5 bătăi."
+  ],
+  [
+   "Ce vers are tot 5 bătăi, ca „Melc, melc, codobelc”?",
+   "„Ploaia bate-n geam”",
+   [
+    "„Bate vântul”",
+    "„Soarele răsare”",
+    "„Ninge, ninge”"
+   ],
+   "ploa-ia ba-te-n geam: 5."
+  ],
+  [
+   "Care cuvânt are 3 bătăi?",
+   "fluture",
+   [
+    "minge",
+    "melc",
+    "casă"
+   ],
+   "flu-tu-re."
+  ],
+  [
+   "Care cuvânt are 2 bătăi?",
+   "minge",
+   [
+    "fluture",
+    "melc",
+    "elefant"
+   ],
+   "min-ge."
+  ],
+  [
+   "Care cuvânt are o singură bătaie?",
+   "melc",
+   [
+    "minge",
+    "fluture",
+    "pisică"
+   ],
+   "Melc are o silabă."
+  ],
+  [
+   "Care cuvânt are 4 bătăi?",
+   "ciocolată",
+   [
+    "minge",
+    "melc",
+    "pisică"
+   ],
+   "cio-co-la-tă."
+  ],
+  [
+   "Ce bătaie se schimbă după cuvinte: ritmul versului sau bătaia egală?",
+   "ritmul versului",
+   [
+    "bătaia egală",
+    "amândouă la fel",
+    "niciuna"
+   ],
+   "Ritmul versului urmează silabele."
+  ],
+  [
+   "Ce bătaie rămâne mereu la fel?",
+   "bătaia egală",
+   [
+    "ritmul versului",
+    "amândouă se schimbă",
+    "niciuna"
+   ],
+   "Bătaia egală e ca ceasul."
+  ],
+  [
+   "Ana bate din palme pe fiecare silabă. Ce bate ea?",
+   "ritmul versului",
+   [
+    "bătaia egală",
+    "o pauză",
+    "tempoul"
+   ],
+   "Pe silabe = ritmul versului."
+  ],
+  [
+   "Matei bate rar pe genunchi, mereu la fel. Ce bate el?",
+   "bătaia egală",
+   [
+    "ritmul versului",
+    "silabele",
+    "refrenul"
+   ],
+   "Rar și la fel = bătaia egală."
+  ],
+  [
+   "Ioana s-a pierdut la bătaie. Ce face?",
+   "intră din nou la bătaia următoare",
+   [
+    "se oprește de tot",
+    "strigă",
+    "bate mai repede să ajungă"
+   ],
+   "Intrăm din nou liniștit."
+  ],
+  [
+   "De ce pornim toți la semnal?",
+   "ca să batem împreună, nu încurcat",
+   [
+    "ca să terminăm primii",
+    "ca să batem mai tare",
+    "ca să nu ne auzim"
+   ],
+   "Semnalul ne unește."
+  ],
+  [
+   "Ce greșeală face cine bate bătaia egală tot mai repede?",
+   "bătaia egală trebuie să rămână la fel",
+   [
+    "nu face nicio greșeală",
+    "trebuie să bată și mai repede",
+    "trebuie să se oprească"
+   ],
+   "Bătaia egală nu se grăbește."
+  ],
+  [
+   "Ce greșeală face cine bate o singură dată pe tot cuvântul „fluture”?",
+   "trebuia 3 bătăi, câte una pe silabă",
+   [
+    "nu face nicio greșeală",
+    "trebuia 2 bătăi",
+    "trebuia 5 bătăi"
+   ],
+   "flu-tu-re."
+  ],
+  [
+   "În ce fel de percuție corporală batem cu palmele pe genunchi?",
+   "bătăi pe genunchi",
+   [
+    "bătăi din picioare",
+    "pocnituri din degete",
+    "fluierat"
+   ],
+   "Percuție pe genunchi."
+  ],
+  [
+   "Care NU e percuție corporală?",
+   "cântatul la pian",
+   [
+    "bătăile din palme",
+    "degetul în bancă",
+    "palmele pe genunchi"
+   ],
+   "Pianul e un instrument."
+  ],
+  [
+   "Ce jucărie muzicală ai alege pentru bătaia egală la un marș?",
+   "tobița",
+   [
+    "clopoțelul scuturat lung",
+    "triangulul lăsat să sune",
+    "nicio jucărie"
+   ],
+   "Tobița ține pasul."
+  ],
+  [
+   "Ce jucărie muzicală ai alege pentru un cântec de iarnă?",
+   "clopoțelul",
+   [
+    "tobița de marș",
+    "bețele tari",
+    "nicio jucărie"
+   ],
+   "Clopoțeii sună iarna."
+  ],
+  [
+   "De ce alegem instrumentul după cântec?",
+   "ca să se potrivească cu ce spune cântecul",
+   [
+    "ca să facem cât mai mult zgomot",
+    "la întâmplare",
+    "ca să acoperim vocile"
+   ],
+   "Fiecare cântec are instrumentul lui potrivit."
+  ],
+  [
+   "Batem ritmul versului cu degetul în bancă. Câte bătăi pentru „Melc, melc, codobelc”?",
+   "5",
+   [
+    "3",
+    "4",
+    "6"
+   ],
+   "Tot 5 silabe, oricum am bate."
+  ],
+  [
+   "Cum bate grupa a doua dacă grupa întâi ține bătaia egală?",
+   "ritmul versului, din palme",
+   [
+    "tot bătaia egală",
+    "nimic",
+    "o pauză lungă"
+   ],
+   "O grupă ține pasul, alta bate silabele."
+  ],
+  [
+   "Ce face grupa care bate bătaia egală când silabele aleargă?",
+   "bate mai departe la fel",
+   [
+    "grăbește bătaia",
+    "se oprește",
+    "schimbă cântecul"
+   ],
+   "Bătaia egală rămâne la fel."
+  ],
+  [
+   "Bătaia egală și ritmul versului sunt același lucru.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Ritmul versului e pe silabe, bătaia egală e rară și la fel."
+  ],
+  [
+   "Același vers are aceleași bătăi, fie că batem din palme, fie cu degetul.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Numărul silabelor nu se schimbă."
+  ],
+  [
+   "Ce se potrivește cu bătaia egală?",
+   "pașii unui om care merge liniștit",
+   [
+    "un copil care sare la întâmplare",
+    "o furtună",
+    "un strigăt"
+   ],
+   "Pași egali, unul după altul."
+  ],
+  [
+   "De ce spune Noti că bătaia egală e ca inima cântecului?",
+   "bate mereu, la fel, și ține cântecul",
+   [
+    "e roșie",
+    "e mică",
+    "se oprește des"
+   ],
+   "Bate mereu la fel."
+  ],
+  [
+   "Câte bătăi au împreună cuvintele „melc” și „minge”?",
+   "3",
+   [
+    "2",
+    "4",
+    "1"
+   ],
+   "1 + 2 = 3."
+  ],
+  [
+   "Câte bătăi au împreună cuvintele „casă” și „pisică”?",
+   "5",
+   [
+    "4",
+    "6",
+    "3"
+   ],
+   "2 + 3 = 5."
+  ],
+  [
+   "Câte bătăi are versul „Câinele latră”?",
+   "5",
+   [
+    "4",
+    "6",
+    "3"
+   ],
+   "câi-ne-le la-tră.",
+   "🐕"
+  ],
+  [
+   "Câte bătăi are versul „Zboară fluturele”?",
+   "6",
+   [
+    "5",
+    "4",
+    "7"
+   ],
+   "zboa-ră flu-tu-re-le.",
+   "🦋"
+  ],
+  [
+   "Care vers are 4 bătăi?",
+   "„Bate vântul”",
+   [
+    "„Melc, melc, codobelc”",
+    "„Soarele răsare”",
+    "„Pisica toarce”"
+   ],
+   "ba-te vân-tul."
+  ],
+  [
+   "Care vers are 6 bătăi?",
+   "„Soarele răsare”",
+   [
+    "„Bate vântul”",
+    "„Ninge, ninge”",
+    "„Ploaia bate-n geam”"
+   ],
+   "soa-re-le ră-sa-re."
+  ],
+  [
+   "Ce cuvânt are mai multe bătăi: „cal” sau „elefant”?",
+   "elefant",
+   [
+    "cal",
+    "la fel",
+    "niciunul"
+   ],
+   "e-le-fant: 3; cal: 1."
+  ],
+  [
+   "Ce cuvânt are mai puține bătăi: „brad” sau „copac”?",
+   "brad",
+   [
+    "copac",
+    "la fel",
+    "niciunul"
+   ],
+   "brad: 1; co-pac: 2."
+  ],
+  [
+   "Ce înseamnă să batem „împreună”?",
+   "toți în același timp, ascultându-ne",
+   [
+    "fiecare alt ritm",
+    "pe rând, fără să ascultăm",
+    "cât mai tare"
+   ],
+   "Pornim la semnal și ne ascultăm."
+  ],
+  [
+   "Ce instrument se potrivește pentru un cântec despre ploaie?",
+   "maracasul",
+   [
+    "tobița de marș",
+    "triangulul o dată",
+    "nimic"
+   ],
+   "Maracasul foșnește ca ploaia."
+  ],
+  [
+   "Ce instrument se potrivește pentru un marș vesel?",
+   "tobița",
+   [
+    "clopoțelul de iarnă",
+    "maracasul de ploaie",
+    "nimic"
+   ],
+   "Tobița ține pasul la marș."
+  ],
+  [
+   "Când batem ritmul versului, batem rar ca un ceas.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Ritmul versului urmează silabele, uneori repede."
+  ],
+  [
+   "Ce ne ajută să nu ne încurcăm când două grupe bat lucruri diferite?",
+   "pornim la semnal și ne ascultăm",
+   [
+    "batem cât mai tare",
+    "închidem ochii și urechile",
+    "batem fiecare când vrea"
+   ],
+   "Ascultarea ne ține împreună."
+  ],
+  [
+   "Câte bătăi pe silabe are „Ala, bala”?",
+   "4",
+   [
+    "2",
+    "3",
+    "5"
+   ],
+   "a-la ba-la."
+  ],
+  [
+   "Câte bătăi are cuvântul „iarnă”?",
+   "2",
+   [
+    "1",
+    "3",
+    "4"
+   ],
+   "iar-nă.",
+   "❄️"
+  ],
+  [
+   "Câte bătăi are versul „Ciocolată bună”?",
+   "6",
+   [
+    "4",
+    "5",
+    "7"
+   ],
+   "cio-co-la-tă bu-nă: 4 + 2 = 6.",
+   "🍫"
+  ]
+ ],
+ "greu": [
+  [
+   "Câte bătăi pe silabe are versul „Ala, bala, portocala”?",
+   "8",
+   [
+    "6",
+    "7",
+    "9"
+   ],
+   "a-la ba-la por-to-ca-la: 2 + 2 + 4 = 8.",
+   "🍊"
+  ],
+  [
+   "Câte bătăi are versul „Zboară, zboară, rândunica”?",
+   "8",
+   [
+    "6",
+    "7",
+    "9"
+   ],
+   "zboa-ră zboa-ră rân-du-ni-ca: 2 + 2 + 4."
+  ],
+  [
+   "Câte bătăi au împreună versurile „Ploaia bate-n geam” și „Tropa, tropa, tam”?",
+   "10",
+   [
+    "5",
+    "8",
+    "12"
+   ],
+   "5 + 5 = 10."
+  ],
+  [
+   "Câte bătăi au împreună versurile „Bate vântul” și „Ninge, ninge”?",
+   "8",
+   [
+    "4",
+    "6",
+    "10"
+   ],
+   "4 + 4 = 8."
+  ],
+  [
+   "Câte bătăi au împreună „Melc, melc, codobelc” și „Bate vântul”?",
+   "9",
+   [
+    "8",
+    "10",
+    "5"
+   ],
+   "5 + 4 = 9."
+  ],
+  [
+   "Versul „Soarele răsare” are 6 bătăi, iar „Bate vântul” 4. Cu câte bătăi are mai mult primul?",
+   "2",
+   [
+    "4",
+    "6",
+    "10"
+   ],
+   "6 − 4 = 2."
+  ],
+  [
+   "Care vers NU are 5 bătăi?",
+   "„Bate vântul”",
+   [
+    "„Melc, melc, codobelc”",
+    "„Ploaia bate-n geam”",
+    "„Tropa, tropa, tam”"
+   ],
+   "ba-te vân-tul are 4."
+  ],
+  [
+   "Care vers NU are 4 bătăi?",
+   "„Soarele răsare”",
+   [
+    "„Bate vântul”",
+    "„Ninge, ninge”",
+    "„Ursul doarme”"
+   ],
+   "Soarele răsare are 6."
+  ],
+  [
+   "Care cuvânt nu se potrivește, după numărul de bătăi?",
+   "pisică",
+   [
+    "minge",
+    "casă",
+    "lună"
+   ],
+   "pisică are 3, celelalte 2."
+  ],
+  [
+   "Care cuvânt are alt număr de bătăi decât celelalte: soare, melc, brad, cal?",
+   "soare",
+   [
+    "melc",
+    "brad",
+    "cal"
+   ],
+   "soare are 2, celelalte 1."
+  ],
+  [
+   "Care cuvânt are 2 bătăi, nu 3 ca celelalte?",
+   "minge",
+   [
+    "fluture",
+    "elefant",
+    "iepuraș"
+   ],
+   "minge are 2, celelalte 3."
+  ],
+  [
+   "Ce vers are tot atâtea bătăi ca „Bate vântul”?",
+   "„Trenul pleacă”",
+   [
+    "„Melc, melc, codobelc”",
+    "„Soarele răsare”",
+    "„Pisica toarce”"
+   ],
+   "Amândouă au 4."
+  ],
+  [
+   "Ce vers are tot atâtea bătăi ca „Soarele răsare”?",
+   "„Zboară fluturele”",
+   [
+    "„Bate vântul”",
+    "„Ninge, ninge”",
+    "„Melc, melc, codobelc”"
+   ],
+   "Amândouă au 6."
+  ],
+  [
+   "Grupa 1 bate bătaia egală, grupa 2 ritmul versului. Ce se întâmplă când silabele aleargă?",
+   "grupa 2 bate mai des, grupa 1 rămâne la fel",
+   [
+    "amândouă grăbesc",
+    "grupa 1 se oprește",
+    "grupa 2 se oprește"
+   ],
+   "Bătaia egală nu se grăbește."
+  ],
+  [
+   "Ce urmează după ce grupele au bătut o dată?",
+   "schimbă rolurile",
+   [
+    "se opresc pentru totdeauna",
+    "bat amândouă bătaia egală",
+    "pleacă la pauză"
+   ],
+   "Apoi schimbăm."
+  ],
+  [
+   "Un copil bate „Melc, melc, codobelc” cu 3 bătăi. Ce a greșit?",
+   "a bătut pe cuvinte, nu pe silabe",
+   [
+    "nimic",
+    "trebuia 2 bătăi",
+    "trebuia 8 bătăi"
+   ],
+   "Pe silabe sunt 5 bătăi."
+  ],
+  [
+   "Un copil bate „Bate vântul” cu 2 bătăi. Ce a greșit?",
+   "a bătut pe cuvinte, nu pe silabe",
+   [
+    "nimic",
+    "trebuia 3 bătăi",
+    "trebuia 6 bătăi"
+   ],
+   "ba-te vân-tul: 4 bătăi."
+  ],
+  [
+   "Ce greșeală face un copil care se oprește de tot după ce s-a pierdut?",
+   "trebuia să intre din nou la bătaia următoare",
+   [
+    "nu face nicio greșeală",
+    "trebuia să strige",
+    "trebuia să bată mai tare"
+   ],
+   "Ne prindem din nou."
+  ],
+  [
+   "Ce e mai rar: bătaia egală sau ritmul versului „tropa, tropa, tam”?",
+   "bătaia egală",
+   [
+    "ritmul versului",
+    "la fel",
+    "niciunul"
+   ],
+   "Bătaia egală e rară, silabele aleargă."
+  ],
+  [
+   "Ce bătaie te ajută să mergi în pas cu colegii la un marș?",
+   "bătaia egală",
+   [
+    "ritmul fiecărei silabe, foarte des",
+    "o pauză lungă",
+    "nicio bătaie"
+   ],
+   "Pașii merg pe bătaia egală."
+  ],
+  [
+   "Care cuvânt are tot atâtea bătăi cât „melc, melc”?",
+   "casă",
+   [
+    "pisică",
+    "brad",
+    "elefant"
+   ],
+   "ca-să: 2; melc, melc: 2."
+  ],
+  [
+   "Care cuvânt are tot atâtea bătăi cât „codobelc”?",
+   "fluture",
+   [
+    "minge",
+    "melc",
+    "ciocolată"
+   ],
+   "Amândouă au 3."
+  ],
+  [
+   "Trei copii bat câte un cuvânt: „cal”, „minge”, „pisică”. Câte bătăi în total?",
+   "6",
+   [
+    "3",
+    "5",
+    "7"
+   ],
+   "1 + 2 + 3 = 6."
+  ],
+  [
+   "Bați de 3 ori „melc”. Câte bătăi ai făcut?",
+   "3",
+   [
+    "1",
+    "2",
+    "6"
+   ],
+   "Melc are o silabă, de 3 ori = 3."
+  ],
+  [
+   "Bați de 2 ori „fluture”. Câte bătăi ai făcut?",
+   "6",
+   [
+    "3",
+    "5",
+    "4"
+   ],
+   "3 + 3 = 6."
+  ],
+  [
+   "Ce instrument ai alege pentru bătaia egală la „Ploaia bate-n geam”, și ce instrument pentru ploaie?",
+   "tobița pentru bătaie, maracasul pentru ploaie",
+   [
+    "clopoțelul pentru bătaie, tobița pentru ploaie",
+    "nimic pentru amândouă",
+    "triangulul pentru tot"
+   ],
+   "Tobița ține bătaia, maracasul foșnește ca ploaia."
+  ],
+  [
+   "Ce greșeală e în propoziția: „Bătaia egală se grăbește când cântecul are multe silabe.”",
+   "bătaia egală rămâne la fel",
+   [
+    "bătaia egală se oprește",
+    "nu e nicio greșeală",
+    "bătaia egală e pe silabe"
+   ],
+   "Bătaia egală nu se grăbește."
+  ],
+  [
+   "Ce greșeală e în propoziția: „Ritmul versului îl batem pe cuvinte.”",
+   "ritmul versului îl batem pe silabe",
+   [
+    "îl batem pe litere",
+    "nu e nicio greșeală",
+    "îl batem pe propoziții"
+   ],
+   "O bătaie pe silabă."
+  ],
+  [
+   "Care e diferența dintre ritmul versului și bătaia egală?",
+   "ritmul versului urmează silabele, bătaia egală e mereu la fel",
+   [
+    "nu e nicio diferență",
+    "bătaia egală urmează silabele",
+    "ritmul versului e mereu rar"
+   ],
+   "Două feluri de a bate."
+  ],
+  [
+   "Ce versuri se potrivesc ca pereche, fiindcă au același număr de bătăi?",
+   "„Ninge, ninge” și „Vine iarna”",
+   [
+    "„Ninge, ninge” și „Soarele răsare”",
+    "„Melc” și „Vine iarna”",
+    "„Ala, bala, portocala” și „Ninge”"
+   ],
+   "Amândouă au 4 bătăi."
+  ],
+  [
+   "Câte bătăi are versul „Iese din căsuță”?",
+   "6",
+   [
+    "4",
+    "5",
+    "7"
+   ],
+   "ie-se din că-su-ță: 2 + 1 + 3 = 6."
+  ],
+  [
+   "Care vers are exact 5 bătăi?",
+   "„Cântă cucul sus”",
+   [
+    "„Cântă”",
+    "„Bate vântul”",
+    "„Soarele răsare”"
+   ],
+   "cân-tă cu-cul sus: 2 + 2 + 1 = 5."
+  ],
+  [
+   "Bătaia egală e mai potrivită pentru pașii pe drum decât ritmul versului.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Pașii sunt egali, ca bătaia egală."
+  ],
+  [
+   "Când batem pe genunchi bătaia egală, batem la fiecare silabă.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Bătaia egală e rară, nu pe fiecare silabă."
+  ],
+  [
+   "Ce face un copil atent dacă grupa lui a pierdut bătaia?",
+   "ascultă cealaltă grupă și intră la bătaia următoare",
+   [
+    "pleacă",
+    "bate cât mai tare",
+    "strigă la colegi"
+   ],
+   "Ne ascultăm și reintrăm."
+  ],
+  [
+   "Ce batem pe genunchi și ce batem din palme, la început?",
+   "bătaia egală pe genunchi, ritmul versului din palme",
+   [
+    "ritmul versului pe genunchi, nimic din palme",
+    "amândouă din picioare",
+    "nimic"
+   ],
+   "Apoi schimbăm."
+  ],
+  [
+   "Câte bătăi are versul „Ala, bala” spus de 2 ori?",
+   "8",
+   [
+    "4",
+    "6",
+    "2"
+   ],
+   "4 + 4 = 8."
+  ],
+  [
+   "Câte bătăi are versul „Ursul doarme în bârlog”?",
+   "7",
+   [
+    "5",
+    "6",
+    "8"
+   ],
+   "ur-sul doar-me în bâr-log: 2 + 2 + 1 + 2 = 7."
+  ],
+  [
+   "Câte bătăi are versul „Ce frumos e soarele”?",
+   "7",
+   [
+    "5",
+    "6",
+    "8"
+   ],
+   "ce fru-mos e soa-re-le: 1 + 2 + 1 + 3 = 7."
+  ],
+  [
+   "Ce vers are cele mai multe bătăi?",
+   "„Ala, bala, portocala”",
+   [
+    "„Melc, melc, codobelc”",
+    "„Bate vântul”",
+    "„Ninge, ninge”"
+   ],
+   "8 bătăi."
+  ],
+  [
+   "Ce vers are cele mai puține bătăi?",
+   "„Bate vântul”",
+   [
+    "„Melc, melc, codobelc”",
+    "„Soarele răsare”",
+    "„Ala, bala, portocala”"
+   ],
+   "4 bătăi."
+  ],
+  [
+   "Ordonează după numărul de bătăi, de la mic la mare: „Bate vântul”, „Melc, melc, codobelc”, „Soarele răsare”.",
+   "4, 5, 6",
+   [
+    "5, 4, 6",
+    "6, 5, 4",
+    "4, 6, 5"
+   ],
+   "Bate vântul 4, Melc 5, Soarele 6."
+  ],
+  [
+   "Ce percuție corporală e mai încetă: palme pe genunchi sau bătăi tari din palme?",
+   "palme pe genunchi",
+   [
+    "bătăi tari din palme",
+    "la fel",
+    "niciuna"
+   ],
+   "Genunchii dau un sunet mai încet."
+  ],
+  [
+   "Ce percuție corporală e potrivită ca să nu-i deranjăm pe cei din clasa vecină?",
+   "degetul în bancă, ușor",
+   [
+    "bătăi foarte tari din palme",
+    "bătăi din picioare tari",
+    "strigăte"
+   ],
+   "Degetul face un sunet mic."
+  ],
+  [
+   "Ce alegem pentru un cântec de leagăn: tobă tare sau clopoțel încet?",
+   "clopoțel încet",
+   [
+    "tobă tare",
+    "nimic",
+    "tobă foarte tare"
+   ],
+   "Instrumentul se potrivește cu cântecul."
+  ],
+  [
+   "De ce spunem că versurile „Ploaia bate-n geam” și „Tropa, tropa, tam” se potrivesc?",
+   "au același număr de bătăi",
+   [
+    "au aceleași cuvinte",
+    "au aceleași litere",
+    "nu se potrivesc"
+   ],
+   "5 și 5."
+  ],
+  [
+   "Ce rămâne la fel dacă bătaia egală o ține tobița, nu palmele?",
+   "bătaia e tot rară și egală",
+   [
+    "bătaia devine pe silabe",
+    "bătaia se grăbește",
+    "bătaia se oprește"
+   ],
+   "Instrumentul se schimbă, bătaia nu."
+  ],
+  [
+   "Un vers are 4 bătăi. Câte bătăi au 3 asemenea versuri?",
+   "12",
+   [
+    "7",
+    "8",
+    "4"
+   ],
+   "4 + 4 + 4 = 12."
+  ],
+  [
+   "Ce cuvânt cu 3 bătăi se potrivește în versul „Zboară ___ ”, ca să aibă 5 bătăi?",
+   "fluture",
+   [
+    "melc",
+    "cal",
+    "minge"
+   ],
+   "zboa-ră flu-tu-re: 2 + 3 = 5."
+  ],
+  [
+   "Ce cuvânt cu o bătaie completează „Bate ___ ” ca versul să aibă 3 bătăi?",
+   "vânt",
+   [
+    "vântul",
+    "ploaia",
+    "fluturele"
+   ],
+   "ba-te vânt: 2 + 1 = 3."
+  ],
+  [
+   "Care e regula lecției?",
+   "ritmul versului îl batem pe silabe, iar bătaia egală e rară și mereu la fel",
+   [
+    "batem pe cuvinte și mereu repede",
+    "bătaia egală se grăbește",
+    "batem doar la final"
+   ],
+   "Ca ceasul și ca silabele."
+  ],
+  [
+   "Câte bătăi are versul „Cântă cucul sus” spus de două ori?",
+   "10",
+   [
+    "5",
+    "8",
+    "12"
+   ],
+   "5 + 5 = 10."
+  ],
+  [
+   "Ce cuvânt cu 2 bătăi completează „Ursul ___ ”, ca versul să aibă 4 bătăi?",
+   "doarme",
+   [
+    "doarme-n bârlog",
+    "mormăie",
+    "e"
+   ],
+   "ur-sul doar-me: 2 + 2 = 4."
+  ],
+  [
+   "Care pereche de cuvinte are în total 4 bătăi?",
+   "„minge” și „casă”",
+   [
+    "„melc” și „cal”",
+    "„fluture” și „pisică”",
+    "„melc” și „minge”"
+   ],
+   "2 + 2 = 4."
+  ],
+  [
+   "Care pereche de cuvinte are în total 3 bătăi?",
+   "„melc” și „minge”",
+   [
+    "„minge” și „casă”",
+    "„melc” și „cal”",
+    "„fluture” și „pisică”"
+   ],
+   "1 + 2 = 3."
+  ]
+ ]
+}

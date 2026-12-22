@@ -1,0 +1,1680 @@
+{
+ "id": "1-romana-punctul-semnul-intrebarii",
+ "titlu": "Punctul și semnul întrebării",
+ "clasa": 1,
+ "materie": "romana",
+ "usor": [
+  [
+   "Ce semn punem? „Am un cățel_”",
+   ".",
+   [
+    "?",
+    ",",
+    "—"
+   ],
+   "Spunem ceva, deci punem punct."
+  ],
+  [
+   "Ce semn punem? „Mâine mergem la bunici_”",
+   ".",
+   [
+    "?",
+    ",",
+    "—"
+   ],
+   "Spunem ceva, deci punem punct."
+  ],
+  [
+   "Ce semn punem? „Soarele strălucește_”",
+   ".",
+   [
+    "?",
+    ",",
+    "—"
+   ],
+   "Spunem ceva, deci punem punct."
+  ],
+  [
+   "Ce semn punem? „Afară plouă_”",
+   ".",
+   [
+    "?",
+    ",",
+    "—"
+   ],
+   "Spunem ceva, deci punem punct."
+  ],
+  [
+   "Ce semn punem? „Bunicul citește ziarul_”",
+   ".",
+   [
+    "?",
+    ",",
+    "—"
+   ],
+   "Spunem ceva, deci punem punct."
+  ],
+  [
+   "Ce semn punem? „Ana desenează o floare_”",
+   ".",
+   [
+    "?",
+    ",",
+    "—"
+   ],
+   "Spunem ceva, deci punem punct."
+  ],
+  [
+   "Ce semn punem? „Ursul doarme în bârlog_”",
+   ".",
+   [
+    "?",
+    ",",
+    "—"
+   ],
+   "Spunem ceva, deci punem punct."
+  ],
+  [
+   "Ce semn punem? „Eu am șapte ani_”",
+   ".",
+   [
+    "?",
+    ",",
+    "—"
+   ],
+   "Spunem ceva, deci punem punct."
+  ],
+  [
+   "Ce semn punem? „Pisica bea lapte_”",
+   ".",
+   [
+    "?",
+    ",",
+    "—"
+   ],
+   "Spunem ceva, deci punem punct."
+  ],
+  [
+   "Ce semn punem? „Mama a făcut clătite_”",
+   ".",
+   [
+    "?",
+    ",",
+    "—"
+   ],
+   "Spunem ceva, deci punem punct."
+  ],
+  [
+   "Ce semn punem? „Copiii se joacă în curte_”",
+   ".",
+   [
+    "?",
+    ",",
+    "—"
+   ],
+   "Spunem ceva, deci punem punct."
+  ],
+  [
+   "Ce semn punem? „Cum te cheamă_”",
+   "?",
+   [
+    ".",
+    ",",
+    "—"
+   ],
+   "Întrebăm ceva, deci punem semnul întrebării."
+  ],
+  [
+   "Ce semn punem? „Câți ani ai_”",
+   "?",
+   [
+    ".",
+    ",",
+    "—"
+   ],
+   "Întrebăm ceva, deci punem semnul întrebării."
+  ],
+  [
+   "Ce semn punem? „Unde ai pus mingea_”",
+   "?",
+   [
+    ".",
+    ",",
+    "—"
+   ],
+   "Întrebăm ceva, deci punem semnul întrebării."
+  ],
+  [
+   "Ce semn punem? „Cine a venit_”",
+   "?",
+   [
+    ".",
+    ",",
+    "—"
+   ],
+   "Întrebăm ceva, deci punem semnul întrebării."
+  ],
+  [
+   "Ce semn punem? „Ce faci azi_”",
+   "?",
+   [
+    ".",
+    ",",
+    "—"
+   ],
+   "Întrebăm ceva, deci punem semnul întrebării."
+  ],
+  [
+   "Ce semn punem? „Când mergem la bunici_”",
+   "?",
+   [
+    ".",
+    ",",
+    "—"
+   ],
+   "Întrebăm ceva, deci punem semnul întrebării."
+  ],
+  [
+   "Ce semn punem? „Unde este pisica_”",
+   "?",
+   [
+    ".",
+    ",",
+    "—"
+   ],
+   "Întrebăm ceva, deci punem semnul întrebării."
+  ],
+  [
+   "Ce semn punem? „Ce culoare are mărul_”",
+   "?",
+   [
+    ".",
+    ",",
+    "—"
+   ],
+   "Întrebăm ceva, deci punem semnul întrebării."
+  ],
+  [
+   "Ce semn punem? „Cine a desenat floarea_”",
+   "?",
+   [
+    ".",
+    ",",
+    "—"
+   ],
+   "Întrebăm ceva, deci punem semnul întrebării."
+  ],
+  [
+   "Ce semn punem? „Când începe vacanța_”",
+   "?",
+   [
+    ".",
+    ",",
+    "—"
+   ],
+   "Întrebăm ceva, deci punem semnul întrebării."
+  ],
+  [
+   "Ce semn punem? „Cum se numește cățelul_”",
+   "?",
+   [
+    ".",
+    ",",
+    "—"
+   ],
+   "Întrebăm ceva, deci punem semnul întrebării."
+  ],
+  [
+   "Cum se numește semnul „.”?",
+   "punct",
+   [
+    "semnul întrebării",
+    "linia de dialog",
+    "virgulă"
+   ],
+   "Acesta este punctul."
+  ],
+  [
+   "Cum se numește semnul „?”?",
+   "semnul întrebării",
+   [
+    "punct",
+    "linia de dialog",
+    "virgulă"
+   ],
+   "Acesta este semnul întrebării.",
+   "❓"
+  ],
+  [
+   "Cum se numește semnul „—” de la începutul replicii?",
+   "linia de dialog",
+   [
+    "punct",
+    "semnul întrebării",
+    "virgulă"
+   ],
+   "Linia de dialog arată că vorbește cineva."
+  ],
+  [
+   "Unde punem punctul?",
+   "la sfârșitul propoziției",
+   [
+    "la începutul propoziției",
+    "după fiecare cuvânt",
+    "în mijlocul cuvântului"
+   ],
+   "Punctul încheie propoziția."
+  ],
+  [
+   "Unde punem semnul întrebării?",
+   "la sfârșitul întrebării",
+   [
+    "la începutul întrebării",
+    "după primul cuvânt",
+    "înaintea fiecărui cuvânt"
+   ],
+   "Semnul întrebării stă la sfârșit."
+  ],
+  [
+   "Când punem semnul întrebării?",
+   "când întrebăm ceva",
+   [
+    "când spunem ceva",
+    "când vorbește cineva",
+    "după titlu"
+   ],
+   "Întrebarea se termină cu semnul întrebării."
+  ],
+  [
+   "Când punem punct?",
+   "când spunem ceva",
+   [
+    "când întrebăm ceva",
+    "înaintea unui nume",
+    "la începutul rândului"
+   ],
+   "Propoziția care spune ceva se termină cu punct."
+  ],
+  [
+   "Ce literă scriem după punct, la propoziția următoare?",
+   "literă mare",
+   [
+    "literă mică",
+    "o cifră",
+    "niciuna"
+   ],
+   "După punct începe o propoziție nouă, cu literă mare."
+  ],
+  [
+   "Care este semnul întrebării?",
+   "?",
+   [
+    ".",
+    "—",
+    ","
+   ],
+   "Semnul întrebării arată așa: ?"
+  ],
+  [
+   "Care este punctul?",
+   ".",
+   [
+    "?",
+    "—",
+    ","
+   ],
+   "Punctul arată așa: ."
+  ],
+  [
+   "Punctul se pune la sfârșitul propoziției care spune ceva.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Așa încheiem ce am spus."
+  ],
+  [
+   "„Unde ești?” se termină cu punct.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Este o întrebare, deci are semnul întrebării."
+  ],
+  [
+   "După semnul întrebării, propoziția următoare începe cu literă mare.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Începe o propoziție nouă."
+  ],
+  [
+   "Linia de dialog se pune la sfârșitul propoziției.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Linia de dialog stă la începutul replicii."
+  ],
+  [
+   "Ce semn punem? „Bradul e verde_”",
+   ".",
+   [
+    "?",
+    ",",
+    "—"
+   ],
+   "Spunem ceva, deci punem punct.",
+   "🌲"
+  ],
+  [
+   "Ce semn punem? „Tata spală mașina_”",
+   ".",
+   [
+    "?",
+    ",",
+    "—"
+   ],
+   "Spunem ceva, deci punem punct."
+  ],
+  [
+   "Ce semn punem? „Elena cântă la pian_”",
+   ".",
+   [
+    "?",
+    ",",
+    "—"
+   ],
+   "Spunem ceva, deci punem punct."
+  ],
+  [
+   "Ce semn punem? „Iepurele are urechi lungi_”",
+   ".",
+   [
+    "?",
+    ",",
+    "—"
+   ],
+   "Spunem ceva, deci punem punct."
+  ],
+  [
+   "Ce semn punem? „Azi e luni_”",
+   ".",
+   [
+    "?",
+    ",",
+    "—"
+   ],
+   "Spunem ceva, deci punem punct."
+  ],
+  [
+   "Ce semn punem? „Melcul merge încet_”",
+   ".",
+   [
+    "?",
+    ",",
+    "—"
+   ],
+   "Spunem ceva, deci punem punct."
+  ],
+  [
+   "Ce semn punem? „Ariciul are țepi_”",
+   ".",
+   [
+    "?",
+    ",",
+    "—"
+   ],
+   "Spunem ceva, deci punem punct."
+  ],
+  [
+   "Ce semn punem? „Vântul suflă tare_”",
+   ".",
+   [
+    "?",
+    ",",
+    "—"
+   ],
+   "Spunem ceva, deci punem punct."
+  ],
+  [
+   "Ce semn punem? „Eu beau ceai_”",
+   ".",
+   [
+    "?",
+    ",",
+    "—"
+   ],
+   "Spunem ceva, deci punem punct."
+  ],
+  [
+   "Ce semn punem? „Floarea e galbenă_”",
+   ".",
+   [
+    "?",
+    ",",
+    "—"
+   ],
+   "Spunem ceva, deci punem punct."
+  ],
+  [
+   "Ce semn punem? „Ce mănâncă iepurele_”",
+   "?",
+   [
+    ".",
+    ",",
+    "—"
+   ],
+   "Întrebăm ceva, deci punem semnul întrebării."
+  ],
+  [
+   "Ce semn punem? „Unde e caietul meu_”",
+   "?",
+   [
+    ".",
+    ",",
+    "—"
+   ],
+   "Întrebăm ceva, deci punem semnul întrebării."
+  ],
+  [
+   "Ce semn punem? „Cine cântă la pian_”",
+   "?",
+   [
+    ".",
+    ",",
+    "—"
+   ],
+   "Întrebăm ceva, deci punem semnul întrebării."
+  ],
+  [
+   "Ce semn punem? „Când vine Moș Crăciun_”",
+   "?",
+   [
+    ".",
+    ",",
+    "—"
+   ],
+   "Întrebăm ceva, deci punem semnul întrebării.",
+   "🎅"
+  ],
+  [
+   "Ce semn punem? „Cum e vremea azi_”",
+   "?",
+   [
+    ".",
+    ",",
+    "—"
+   ],
+   "Întrebăm ceva, deci punem semnul întrebării."
+  ],
+  [
+   "Ce semn punem? „Ce zi e azi_”",
+   "?",
+   [
+    ".",
+    ",",
+    "—"
+   ],
+   "Întrebăm ceva, deci punem semnul întrebării."
+  ],
+  [
+   "Ce semn punem? „Unde zboară păsările_”",
+   "?",
+   [
+    ".",
+    ",",
+    "—"
+   ],
+   "Întrebăm ceva, deci punem semnul întrebării."
+  ],
+  [
+   "Ce semn punem? „Cine a udat florile_”",
+   "?",
+   [
+    ".",
+    ",",
+    "—"
+   ],
+   "Întrebăm ceva, deci punem semnul întrebării."
+  ],
+  [
+   "Ce semn punem? „Câte mere ai_”",
+   "?",
+   [
+    ".",
+    ",",
+    "—"
+   ],
+   "Întrebăm ceva, deci punem semnul întrebării."
+  ],
+  [
+   "Ce semn punem? „Ce desenezi_”",
+   "?",
+   [
+    ".",
+    ",",
+    "—"
+   ],
+   "Întrebăm ceva, deci punem semnul întrebării."
+  ]
+ ],
+ "normal": [
+  [
+   "Ce semn lipsește? „Fluturii zboară peste flori_”",
+   ".",
+   [
+    "?",
+    ",",
+    "—"
+   ],
+   "Spunem ceva, deci punem punct."
+  ],
+  [
+   "Ce semn lipsește? „Trenul a plecat_”",
+   ".",
+   [
+    "?",
+    ",",
+    "—"
+   ],
+   "Spunem ceva, deci punem punct."
+  ],
+  [
+   "Ce semn lipsește? „Iarna ninge mult_”",
+   ".",
+   [
+    "?",
+    ",",
+    "—"
+   ],
+   "Spunem ceva, deci punem punct."
+  ],
+  [
+   "Ce semn lipsește? „Dan are o minge nouă_”",
+   ".",
+   [
+    "?",
+    ",",
+    "—"
+   ],
+   "Spunem ceva, deci punem punct."
+  ],
+  [
+   "Ce semn lipsește? „Albina culege nectar_”",
+   ".",
+   [
+    "?",
+    ",",
+    "—"
+   ],
+   "Spunem ceva, deci punem punct."
+  ],
+  [
+   "Ce semn lipsește? „Ce ai în ghiozdan_”",
+   "?",
+   [
+    ".",
+    ",",
+    "—"
+   ],
+   "Întrebăm ceva, deci punem semnul întrebării."
+  ],
+  [
+   "Ce semn lipsește? „Unde locuiești_”",
+   "?",
+   [
+    ".",
+    ",",
+    "—"
+   ],
+   "Întrebăm ceva, deci punem semnul întrebării."
+  ],
+  [
+   "Ce semn lipsește? „Cine a spart cana_”",
+   "?",
+   [
+    ".",
+    ",",
+    "—"
+   ],
+   "Întrebăm ceva, deci punem semnul întrebării."
+  ],
+  [
+   "Ce semn lipsește? „Cât e ceasul_”",
+   "?",
+   [
+    ".",
+    ",",
+    "—"
+   ],
+   "Întrebăm ceva, deci punem semnul întrebării."
+  ],
+  [
+   "Ce semn lipsește? „De ce plânge bebelușul_”",
+   "?",
+   [
+    ".",
+    ",",
+    "—"
+   ],
+   "Întrebăm ceva, deci punem semnul întrebării."
+  ],
+  [
+   "Ce cuvânt lipsește? „Câinele ___ la poartă.”",
+   "latră",
+   [
+    "miaună",
+    "mugește",
+    "behăie"
+   ],
+   "Alegem cuvântul care face propoziția să aibă sens.",
+   "🐕"
+  ],
+  [
+   "Ce cuvânt lipsește? „Vaca ___ în grajd.”",
+   "mugește",
+   [
+    "latră",
+    "cârâie",
+    "miaună"
+   ],
+   "Alegem cuvântul care face propoziția să aibă sens.",
+   "🐄"
+  ],
+  [
+   "Ce cuvânt lipsește? „Pisica ___ pe covor.”",
+   "toarce",
+   [
+    "latră",
+    "mugește",
+    "necheză"
+   ],
+   "Alegem cuvântul care face propoziția să aibă sens.",
+   "🐈"
+  ],
+  [
+   "Ce cuvânt lipsește? „Calul ___ pe câmp.”",
+   "aleargă",
+   [
+    "zboară",
+    "înoată",
+    "ciripește"
+   ],
+   "Alegem cuvântul care face propoziția să aibă sens.",
+   "🐴"
+  ],
+  [
+   "Ce cuvânt lipsește? „Peștele ___ în apă.”",
+   "înoată",
+   [
+    "zboară",
+    "latră",
+    "aleargă"
+   ],
+   "Alegem cuvântul care face propoziția să aibă sens.",
+   "🐟"
+  ],
+  [
+   "Ce cuvânt lipsește? „Pasărea ___ pe cer.”",
+   "zboară",
+   [
+    "înoată",
+    "mugește",
+    "sapă"
+   ],
+   "Alegem cuvântul care face propoziția să aibă sens.",
+   "🐦"
+  ],
+  [
+   "Ce cuvânt lipsește? „Ana scrie cu ___.”",
+   "creionul",
+   [
+    "foarfeca",
+    "lingura",
+    "perna"
+   ],
+   "Alegem cuvântul care face propoziția să aibă sens.",
+   "✏️"
+  ],
+  [
+   "Ce cuvânt lipsește? „Mama taie pâinea cu ___.”",
+   "cuțitul",
+   [
+    "creionul",
+    "pieptenele",
+    "perna"
+   ],
+   "Alegem cuvântul care face propoziția să aibă sens.",
+   "🍞"
+  ],
+  [
+   "Ce cuvânt lipsește? „___ este mingea? Mingea e sub pat.”",
+   "Unde",
+   [
+    "Cine",
+    "Când",
+    "Ce"
+   ],
+   "Cuvântul de întrebare trebuie să se potrivească cu răspunsul."
+  ],
+  [
+   "Ce cuvânt lipsește? „___ a venit? A venit bunica.”",
+   "Cine",
+   [
+    "Unde",
+    "Când",
+    "Cum"
+   ],
+   "Cuvântul de întrebare trebuie să se potrivească cu răspunsul."
+  ],
+  [
+   "Ce cuvânt lipsește? „___ pleacă trenul? Pleacă la ora 8.”",
+   "Când",
+   [
+    "Unde",
+    "Cine",
+    "Ce"
+   ],
+   "Cuvântul de întrebare trebuie să se potrivească cu răspunsul."
+  ],
+  [
+   "Ce cuvânt lipsește? „___ mănânci? Mănânc un măr.”",
+   "Ce",
+   [
+    "Unde",
+    "Când",
+    "Cine"
+   ],
+   "Cuvântul de întrebare trebuie să se potrivească cu răspunsul."
+  ],
+  [
+   "Ce cuvânt lipsește? „___ te cheamă? Mă cheamă Ioana.”",
+   "Cum",
+   [
+    "Unde",
+    "Când",
+    "Cine"
+   ],
+   "Cuvântul de întrebare trebuie să se potrivească cu răspunsul."
+  ],
+  [
+   "Câte puncte are textul? „Plouă. Unde e umbrela? E în dulap.”",
+   "două",
+   [
+    "unu",
+    "trei",
+    "patru"
+   ],
+   "Două propoziții spun ceva.",
+   "☂️"
+  ],
+  [
+   "Câte semne ale întrebării are textul? „Cine e acolo? Sunt eu. Ce vrei? Vreau o carte.”",
+   "două",
+   [
+    "unu",
+    "trei",
+    "patru"
+   ],
+   "Două propoziții întreabă."
+  ],
+  [
+   "Câte puncte are textul? „E seară. Luna strălucește. Copiii dorm.”",
+   "trei",
+   [
+    "două",
+    "unu",
+    "patru"
+   ],
+   "Trei propoziții spun ceva.",
+   "🌙"
+  ],
+  [
+   "Ce semne lipsesc, în ordine? „Unde mergi_ Merg la piață_”",
+   "? și .",
+   [
+    ". și ?",
+    "? și ?",
+    ". și ."
+   ],
+   "Întâi întrebăm, apoi răspundem."
+  ],
+  [
+   "Ce semne lipsesc, în ordine? „Am un iepure_ Îl cheamă Pufi_”",
+   ". și .",
+   [
+    "? și ?",
+    ". și ?",
+    "? și ."
+   ],
+   "Ambele propoziții spun ceva.",
+   "🐰"
+  ],
+  [
+   "Ce semne lipsesc, în ordine? „Ce ai desenat_ Ai folosit culori_”",
+   "? și ?",
+   [
+    ". și .",
+    "? și .",
+    ". și ?"
+   ],
+   "Ambele propoziții întreabă."
+  ],
+  [
+   "Care propoziție are semnul pus corect?",
+   "Ce carte citești?",
+   [
+    "Ce carte citești.",
+    "Citesc o poveste?",
+    "Ce carte, citești"
+   ],
+   "Întrebarea are semnul întrebării."
+  ],
+  [
+   "Care propoziție are semnul pus corect?",
+   "Am o bicicletă roșie.",
+   [
+    "Am o bicicletă roșie?",
+    "Ai o bicicletă roșie.",
+    "Am o, bicicletă roșie"
+   ],
+   "Propoziția spune ceva, deci are punct.",
+   "🚲"
+  ],
+  [
+   "În „Ce faci. Citesc.” primul semn este pus greșit.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Ce faci întreabă: Ce faci?"
+  ],
+  [
+   "O propoziție poate avea punct la început.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Punctul stă la sfârșit."
+  ],
+  [
+   "Ce cuvânt lipsește? „Pisica ___ șoareci.”",
+   "prinde",
+   [
+    "citește",
+    "cântă",
+    "scrie"
+   ],
+   "Alegem cuvântul care face propoziția să aibă sens.",
+   "🐈"
+  ],
+  [
+   "Ce cuvânt lipsește? „Albina face ___.”",
+   "miere",
+   [
+    "lapte",
+    "pâine",
+    "lână"
+   ],
+   "Alegem cuvântul care face propoziția să aibă sens.",
+   "🐝"
+  ],
+  [
+   "Ce cuvânt lipsește? „Copiii merg la ___ să învețe.”",
+   "școală",
+   [
+    "piață",
+    "farmacie",
+    "gară"
+   ],
+   "Alegem cuvântul care face propoziția să aibă sens.",
+   "🏫"
+  ],
+  [
+   "Ce cuvânt lipsește? „Noaptea pe cer strălucește ___.”",
+   "luna",
+   [
+    "soarele",
+    "curcubeul",
+    "norul"
+   ],
+   "Alegem cuvântul care face propoziția să aibă sens.",
+   "🌙"
+  ],
+  [
+   "Ce cuvânt lipsește? „Iarna cade ___.”",
+   "zăpadă",
+   [
+    "frunze",
+    "flori",
+    "ploaie caldă"
+   ],
+   "Alegem cuvântul care face propoziția să aibă sens.",
+   "❄️"
+  ],
+  [
+   "Ce cuvânt lipsește? „Oaia ne dă ___.”",
+   "lână",
+   [
+    "miere",
+    "ouă",
+    "pene"
+   ],
+   "Alegem cuvântul care face propoziția să aibă sens.",
+   "🐑"
+  ],
+  [
+   "Ce cuvânt lipsește? „Găina face ___.”",
+   "ouă",
+   [
+    "lapte",
+    "lână",
+    "miere"
+   ],
+   "Alegem cuvântul care face propoziția să aibă sens.",
+   "🐔"
+  ],
+  [
+   "Ce cuvânt lipsește? „Ne spălăm pe dinți cu ___.”",
+   "periuța",
+   [
+    "lingura",
+    "pieptenele",
+    "creionul"
+   ],
+   "Alegem cuvântul care face propoziția să aibă sens.",
+   "🪥"
+  ],
+  [
+   "Ce cuvânt lipsește? „Mergem la doctor când suntem ___.”",
+   "bolnavi",
+   [
+    "fericiți",
+    "flămânzi",
+    "obosiți de joacă"
+   ],
+   "Alegem cuvântul care face propoziția să aibă sens.",
+   "🩺"
+  ],
+  [
+   "Ce cuvânt lipsește? „Vara mergem la ___ să facem baie.”",
+   "mare",
+   [
+    "patinoar",
+    "pârtie",
+    "bibliotecă"
+   ],
+   "Alegem cuvântul care face propoziția să aibă sens.",
+   "🏖️"
+  ],
+  [
+   "Ce semne lipsesc, în ordine? „Ce oră e_ E ora 7_”",
+   "? și .",
+   [
+    ". și ?",
+    "? și ?",
+    ". și ."
+   ],
+   "Întâi întrebăm, apoi răspundem.",
+   "⏰"
+  ],
+  [
+   "Ce semne lipsesc, în ordine? „Afară e soare_ Ieșim la joacă_”",
+   ". și .",
+   [
+    "? și ?",
+    ". și ?",
+    "? și ."
+   ],
+   "Ambele propoziții spun ceva."
+  ],
+  [
+   "Ce semne lipsesc, în ordine? „Ai un creion_ Mi-l dai_”",
+   "? și ?",
+   [
+    ". și .",
+    ". și ?",
+    "? și ."
+   ],
+   "Ambele propoziții întreabă.",
+   "✏️"
+  ],
+  [
+   "Ce semne lipsesc, în ordine? „Mi-e foame_ Ce mâncăm_”",
+   ". și ?",
+   [
+    "? și .",
+    ". și .",
+    "? și ?"
+   ],
+   "Întâi spunem, apoi întrebăm."
+  ],
+  [
+   "Care propoziție are semnul pus corect?",
+   "Unde ai fost azi?",
+   [
+    "Unde ai fost azi.",
+    "Am fost la școală?",
+    "Unde ai fost, azi"
+   ],
+   "Întrebarea are semnul întrebării."
+  ],
+  [
+   "Care propoziție are semnul pus corect?",
+   "Bunica tricotează.",
+   [
+    "Bunica tricotează?",
+    "Ce tricotează bunica.",
+    "Bunica, tricotează"
+   ],
+   "Propoziția spune ceva, deci are punct.",
+   "🧶"
+  ],
+  [
+   "Care propoziție are semnul pus corect?",
+   "Cine a mâncat tortul?",
+   [
+    "Cine a mâncat tortul.",
+    "Eu am mâncat tortul?",
+    "Cine, a mâncat tortul"
+   ],
+   "Întrebarea are semnul întrebării.",
+   "🎂"
+  ],
+  [
+   "Care propoziție are semnul pus corect?",
+   "Ne jucăm cu mingea.",
+   [
+    "Ne jucăm cu mingea?",
+    "Cu ce ne jucăm.",
+    "Ne jucăm, cu mingea"
+   ],
+   "Propoziția spune ceva, deci are punct.",
+   "⚽"
+  ],
+  [
+   "Câte semne ale întrebării are textul? „Cine e? Ce vrea? Când pleacă? Nu știu.”",
+   "trei",
+   [
+    "două",
+    "patru",
+    "unu"
+   ],
+   "Trei propoziții întreabă."
+  ],
+  [
+   "Câte puncte are textul? „Ai mâncat? Da. Am mâncat supă. Era bună.”",
+   "trei",
+   [
+    "două",
+    "patru",
+    "unu"
+   ],
+   "Trei propoziții spun ceva."
+  ],
+  [
+   "Ce arată semnul întrebării de la sfârșit?",
+   "că propoziția întreabă",
+   [
+    "că propoziția spune ceva",
+    "că vorbește cineva",
+    "că urmează un titlu"
+   ],
+   "Semnul întrebării arată o întrebare."
+  ],
+  [
+   "După punct, propoziția următoare începe cu literă mică.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Începe cu literă mare."
+  ]
+ ],
+ "greu": [
+  [
+   "Transformă în întrebare: „Ai un cățel.”",
+   "Ai un cățel?",
+   [
+    "Ai un cățel.",
+    "Ai, un cățel",
+    "— Ai un cățel"
+   ],
+   "Punctul spune, semnul întrebării întreabă."
+  ],
+  [
+   "Transformă în întrebare: „Mergem la film.”",
+   "Mergem la film?",
+   [
+    "Mergem la film.",
+    "— Mergem la film",
+    "Mergem, la film"
+   ],
+   "Punctul spune, semnul întrebării întreabă."
+  ],
+  [
+   "Transformă în propoziție care spune: „Ploua ieri?”",
+   "Ploua ieri.",
+   [
+    "Ploua ieri?",
+    "— Ploua ieri",
+    "Ploua, ieri"
+   ],
+   "Punctul spune, semnul întrebării întreabă."
+  ],
+  [
+   "Răspunde cu o propoziție care spune: „Ai terminat tema?”",
+   "Am terminat tema.",
+   [
+    "Ai terminat tema?",
+    "Am terminat tema?",
+    "Ce temă?"
+   ],
+   "Punctul spune, semnul întrebării întreabă."
+  ],
+  [
+   "Câte propoziții sunt? „Unde e Bobi? Bobi e în curte. Se joacă cu o minge. Vii și tu?”",
+   "patru",
+   [
+    "trei",
+    "două",
+    "cinci"
+   ],
+   "Numărăm semnele de la sfârșit: 4."
+  ],
+  [
+   "Câte semne lipsesc? „Ce faci_ Citesc_ Ce citești_ O poveste_”",
+   "patru",
+   [
+    "două",
+    "trei",
+    "cinci"
+   ],
+   "Fiecare propoziție are nevoie de un semn la sfârșit."
+  ],
+  [
+   "Ce semne lipsesc, în ordine? „Ai văzut-o pe Ana_ Da_ E în parc_”",
+   "?, . și .",
+   [
+    "., ? și ?",
+    "?, ? și .",
+    "., . și ?"
+   ],
+   "O întrebare, apoi două răspunsuri."
+  ],
+  [
+   "Ce semne lipsesc, în ordine? „E frig_ Ce îmbrac_ Geaca groasă_”",
+   "., ? și .",
+   [
+    "?, . și ?",
+    "., . și ?",
+    "?, ? și ."
+   ],
+   "Spunem, întrebăm, răspundem."
+  ],
+  [
+   "Ce semne lipsesc, în ordine? „Cine bate_ Ce vrea_ E poștașul_”",
+   "?, ? și .",
+   [
+    "., . și ?",
+    "?, . și ?",
+    "., ? și ."
+   ],
+   "Două întrebări, apoi un răspuns."
+  ],
+  [
+   "Care text are toate semnele puse corect?",
+   "Ai o soră? Da. O cheamă Ana.",
+   [
+    "Ai o soră. Da? O cheamă Ana.",
+    "Ai o soră? Da? O cheamă Ana?",
+    "Ai o soră. Da. O cheamă Ana?"
+   ],
+   "Întrebările au „?”, iar propozițiile care spun au punct."
+  ],
+  [
+   "Care text are toate semnele puse corect?",
+   "Ninge. Unde e sania? E în pod.",
+   [
+    "Ninge? Unde e sania. E în pod.",
+    "Ninge. Unde e sania. E în pod?",
+    "Ninge? Unde e sania? E în pod?"
+   ],
+   "Întrebările au „?”, iar propozițiile care spun au punct."
+  ],
+  [
+   "Care text are toate semnele puse corect?",
+   "Ce mâncăm? Supă. E caldă.",
+   [
+    "Ce mâncăm. Supă? E caldă.",
+    "Ce mâncăm? Supă? E caldă?",
+    "Ce mâncăm. Supă. E caldă?"
+   ],
+   "Întrebările au „?”, iar propozițiile care spun au punct."
+  ],
+  [
+   "În „Unde ai fost. Am fost la bunici.” ce semn e greșit?",
+   "primul punct",
+   [
+    "al doilea punct",
+    "amândouă",
+    "niciunul"
+   ],
+   "Unde ai fost întreabă, deci: Unde ai fost?"
+  ],
+  [
+   "În „Am un pisoi? Îl cheamă Tom.” ce semn e greșit?",
+   "semnul întrebării",
+   [
+    "punctul de la sfârșit",
+    "amândouă",
+    "niciunul"
+   ],
+   "Am un pisoi spune ceva, deci: Am un pisoi."
+  ],
+  [
+   "În „Ce oră e? E ora trei.” ce semn e greșit?",
+   "niciunul",
+   [
+    "semnul întrebării",
+    "punctul",
+    "amândouă"
+   ],
+   "Întrebare cu „?”, răspuns cu punct."
+  ],
+  [
+   "În „Cine a venit. Bunicul a venit?” ce semne sunt greșite?",
+   "amândouă",
+   [
+    "doar primul",
+    "doar al doilea",
+    "niciunul"
+   ],
+   "Corect: Cine a venit? Bunicul a venit."
+  ],
+  [
+   "„Cine ___ florile? Mama le udă.” Ce cuvânt lipsește?",
+   "udă",
+   [
+    "taie",
+    "mănâncă",
+    "citește"
+   ],
+   "Răspunsul ne ajută să găsim cuvântul care lipsește."
+  ],
+  [
+   "„Ce ___ Dan? Dan citește o carte.” Ce cuvânt lipsește?",
+   "face",
+   [
+    "doarme",
+    "cântă",
+    "aleargă"
+   ],
+   "Răspunsul ne ajută să găsim cuvântul care lipsește."
+  ],
+  [
+   "„Unde ___ pisica? Pisica doarme în coș.” Ce cuvânt lipsește?",
+   "doarme",
+   [
+    "zboară",
+    "înoată",
+    "cântă"
+   ],
+   "Răspunsul ne ajută să găsim cuvântul care lipsește."
+  ],
+  [
+   "„___ ai venit? Am venit cu trenul.” Ce cuvânt lipsește?",
+   "Cum",
+   [
+    "Unde",
+    "Cine",
+    "Ce"
+   ],
+   "Răspunsul ne ajută să găsim cuvântul care lipsește."
+  ],
+  [
+   "„___ e ziua ta? E pe 5 mai.” Ce cuvânt lipsește?",
+   "Când",
+   [
+    "Unde",
+    "Cum",
+    "Cine"
+   ],
+   "Răspunsul ne ajută să găsim cuvântul care lipsește."
+  ],
+  [
+   "„___ ai luat cartea? De la bibliotecă.” Ce cuvinte lipsesc?",
+   "De unde",
+   [
+    "Cine",
+    "Când",
+    "Cum"
+   ],
+   "Răspunsul ne ajută să găsim cuvântul care lipsește."
+  ],
+  [
+   "Ana vrea să afle vârsta lui Dan. Ce scrie?",
+   "Câți ani ai?",
+   [
+    "Am șapte ani.",
+    "Câți ani ai.",
+    "Tu ai ani."
+   ],
+   "Întrebarea are semnul întrebării la sfârșit."
+  ],
+  [
+   "Dan îi răspunde Anei că are șapte ani. Ce scrie?",
+   "Am șapte ani.",
+   [
+    "Am șapte ani?",
+    "Câți ani am?",
+    "Ai șapte ani?"
+   ],
+   "Răspunsul spune ceva, deci are punct."
+  ],
+  [
+   "Cum scriem corect, cu literă mare și semne?",
+   "E cald. Mergem la mare.",
+   [
+    "e cald. mergem la mare",
+    "E cald? Mergem la mare?",
+    "E cald, mergem la mare"
+   ],
+   "După punct începe propoziția nouă cu literă mare."
+  ],
+  [
+   "Cum scriem corect, cu literă mare și semne?",
+   "Unde mergi? Merg acasă.",
+   [
+    "Unde mergi. merg acasă.",
+    "unde mergi? merg acasă",
+    "Unde mergi, Merg acasă?"
+   ],
+   "Întrebarea are „?”, răspunsul are punct."
+  ],
+  [
+   "Câte litere mari trebuie în „ce faci? scriu. tu?”",
+   "trei",
+   [
+    "una",
+    "două",
+    "patru"
+   ],
+   "Fiecare propoziție începe cu literă mare: Ce, Scriu, Tu."
+  ],
+  [
+   "Mihai a scris: „Afară ninge. copiii se bucură.” Ce a greșit?",
+   "copiii trebuia cu literă mare",
+   [
+    "ninge trebuia cu „?”",
+    "lipsește punctul final",
+    "nu a greșit nimic"
+   ],
+   "După punct urmează literă mare."
+  ],
+  [
+   "Mihai a scris: „Ce faci? Mă joc.” Ce a greșit?",
+   "nu a greșit nimic",
+   [
+    "trebuia punct după „faci”",
+    "trebuia „?” după „joc”",
+    "trebuia literă mică la „Mă”"
+   ],
+   "Totul e corect."
+  ],
+  [
+   "În „Ce faci? Desenez. Tu?” sunt trei propoziții.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Trei semne la sfârșit: ?, . și ?"
+  ],
+  [
+   "În „Ninge. Ninge?” sunt aceleași semne.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Prima are punct, a doua are semnul întrebării."
+  ],
+  [
+   "Dacă răspundem la o întrebare cu o propoziție întreagă, punem punct.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Răspunsul spune ceva."
+  ],
+  [
+   "Transformă în întrebare: „Bunica a venit.”",
+   "Bunica a venit?",
+   [
+    "Bunica a venit.",
+    "— Bunica a venit",
+    "Bunica, a venit"
+   ]
+  ],
+  [
+   "Transformă în întrebare: „Tu ai o soră.”",
+   "Ai o soră?",
+   [
+    "Am o soră.",
+    "Ai o soră.",
+    "Tu ai, o soră"
+   ]
+  ],
+  [
+   "Răspunde cu o propoziție care spune: „Ți-e frig?”",
+   "Mi-e frig.",
+   [
+    "Ți-e frig?",
+    "Mi-e frig?",
+    "Frig?"
+   ]
+  ],
+  [
+   "Răspunde cu o propoziție care spune: „Ai văzut filmul?”",
+   "Am văzut filmul.",
+   [
+    "Ai văzut filmul?",
+    "Am văzut filmul?",
+    "Ce film?"
+   ]
+  ],
+  [
+   "În „Ce zi e azi. Azi e marți.” ce semn e greșit?",
+   "primul punct",
+   [
+    "al doilea punct",
+    "amândouă",
+    "niciunul"
+   ],
+   "Ce zi e azi întreabă: Ce zi e azi?"
+  ],
+  [
+   "În „Ai temă? Am temă la matematică?” ce semn e greșit?",
+   "al doilea „?”",
+   [
+    "primul „?”",
+    "amândouă",
+    "niciunul"
+   ],
+   "Răspunsul spune ceva, deci punct."
+  ],
+  [
+   "În „Cine a câștigat? Ana a câștigat.” ce semn e greșit?",
+   "niciunul",
+   [
+    "primul „?”",
+    "punctul",
+    "amândouă"
+   ],
+   "Întrebarea are „?”, răspunsul punct."
+  ],
+  [
+   "În „Unde e ursul? Ursul e în pădure?” ce semn e greșit?",
+   "al doilea „?”",
+   [
+    "primul „?”",
+    "amândouă",
+    "niciunul"
+   ],
+   "Ursul e în pădure spune ceva."
+  ],
+  [
+   "Care text are toate semnele puse corect?",
+   "Bună! Ce faci? Mă joc.",
+   [
+    "Bună! Ce faci. Mă joc?",
+    "Bună! Ce faci? Mă joc?",
+    "Bună! Ce faci. Mă joc."
+   ],
+   "Ce faci întreabă; Mă joc spune."
+  ],
+  [
+   "Care text are toate semnele puse corect?",
+   "Mi-e sete. Ai apă? Da.",
+   [
+    "Mi-e sete? Ai apă. Da.",
+    "Mi-e sete. Ai apă. Da?",
+    "Mi-e sete? Ai apă? Da?"
+   ],
+   "Spunem, întrebăm, răspundem."
+  ],
+  [
+   "„Unde ___ bunicul? Bunicul locuiește la țară.” Ce cuvânt lipsește?",
+   "locuiește",
+   [
+    "lucrează",
+    "doarme",
+    "citește"
+   ],
+   "Răspunsul repetă cuvântul: locuiește."
+  ],
+  [
+   "„Ce ___ mama? Mama gătește supă.” Ce cuvânt lipsește?",
+   "gătește",
+   [
+    "citește",
+    "doarme",
+    "cântă"
+   ],
+   "Răspunsul spune: gătește."
+  ],
+  [
+   "„Cine ___ la vioară? Elena cântă.” Ce cuvânt lipsește?",
+   "cântă",
+   [
+    "dansează",
+    "desenează",
+    "scrie"
+   ],
+   "Răspunsul spune: cântă."
+  ],
+  [
+   "„___ e cartea mea? E în ghiozdan.” Ce cuvânt lipsește?",
+   "Unde",
+   [
+    "Cine",
+    "Când",
+    "Cum"
+   ],
+   "Răspunsul arată un loc."
+  ],
+  [
+   "„___ mergem la teatru? Mergem duminică.” Ce cuvânt lipsește?",
+   "Când",
+   [
+    "Unde",
+    "Cine",
+    "Ce"
+   ],
+   "Răspunsul arată timpul."
+  ],
+  [
+   "Ce semne lipsesc, în ordine? „Câte bomboane ai_ Am cinci_ Îmi dai una_”",
+   "?, . și ?",
+   [
+    "., ? și .",
+    "?, ? și .",
+    "., . și ?"
+   ],
+   "Întrebare, răspuns, întrebare.",
+   "🍬"
+  ],
+  [
+   "Ce semne lipsesc, în ordine? „Cine a scris pe tablă_ Eu am scris_ Am greșit ceva_”",
+   "?, . și ?",
+   [
+    "., ? și .",
+    "?, . și .",
+    "., . și ?"
+   ],
+   "Întrebare, răspuns, întrebare."
+  ],
+  [
+   "Mama a scris pe un bilet: „Ai mâncat_” Ce semn lipsește?",
+   "?",
+   [
+    ".",
+    "—",
+    ","
+   ],
+   "Mama întreabă, deci semnul întrebării.",
+   "📝"
+  ],
+  [
+   "Câte semne sunt greșite? „Ce faci. Mă joc? Cu cine. Cu Dan?”",
+   "patru",
+   [
+    "două",
+    "trei",
+    "unu"
+   ],
+   "Toate patru sunt inversate."
+  ],
+  [
+   "Câte semne sunt greșite? „Unde ești? Sunt aici. Vii? Vin.”",
+   "niciunul",
+   [
+    "unu",
+    "două",
+    "trei"
+   ],
+   "Toate semnele sunt corecte."
+  ],
+  [
+   "Câte semne sunt greșite? „Ai un câine? Da? E mare.”",
+   "unu",
+   [
+    "două",
+    "trei",
+    "niciunul"
+   ],
+   "Da e un răspuns: Da."
+  ],
+  [
+   "Elena scrie un text cu două întrebări și trei răspunsuri. Câte puncte folosește?",
+   "trei",
+   [
+    "două",
+    "cinci",
+    "unu"
+   ],
+   "Răspunsurile au punct."
+  ],
+  [
+   "Elena scrie un text cu două întrebări și trei răspunsuri. Câte semne ale întrebării folosește?",
+   "două",
+   [
+    "trei",
+    "cinci",
+    "unu"
+   ],
+   "Întrebările au semnul întrebării."
+  ]
+ ]
+}

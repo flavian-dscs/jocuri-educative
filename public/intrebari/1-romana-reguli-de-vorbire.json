@@ -30,7 +30,7 @@
    "Cum arăți că asculți?",
    "mă uit la cel care vorbește",
    [
-    "mă întorc cu spatele",
+    "mă întorc cu spatele la cel care vorbește",
     "vorbesc peste el",
     "mă joc cu creionul"
    ],
@@ -41,7 +41,7 @@
    "Ce este subiectul unei discuții?",
    "lucrul despre care vorbim",
    [
-    "un joc",
+    "un joc pe care îl jucăm în pauză",
     "o pedeapsă",
     "o bancă"
    ],
@@ -52,7 +52,7 @@
    "Cum vorbim în clasă?",
    "nici prea tare, nici prea încet",
    [
-    "foarte tare",
+    "foarte tare, ca să ne audă tot holul",
     "în șoaptă",
     "strigând"
    ],
@@ -74,7 +74,7 @@
    "Cum ceri cuvântul între prieteni?",
    "Pot să spun și eu ceva?",
    [
-    "Tăceți toți!",
+    "Tăceți toți, acum vorbesc eu!",
     "Ascultați-mă acum!",
     "Gata, vorbesc eu!"
    ],
@@ -220,7 +220,7 @@
    "Subiectul: animalele de companie. Ce se potrivește?",
    "Cățelul meu se numește Azor.",
    [
-    "Mâine merg la mare.",
+    "Mâine merg la mare cu părinții mei.",
     "Mama gătește supă.",
     "Am un creion verde."
    ],
@@ -253,7 +253,7 @@
    "Subiectul: familia. Ce se potrivește?",
    "Am un frate mai mare.",
    [
-    "Copacul e înalt.",
+    "Copacul din curte e foarte înalt.",
     "Mingea e rotundă.",
     "Astăzi e soare."
    ],
@@ -297,8 +297,8 @@
    "Ana povestește despre bunica ei. Ce întrebare arată că ai ascultat?",
    "Unde locuiește bunica ta?",
    [
+    "Ce culoare are banca ta din clasă?",
     "Ai o minge?",
-    "Ce culoare are banca?",
     "Ce e azi la cantină?"
    ],
    "Întrebarea e despre bunica ei.",
@@ -385,7 +385,7 @@
    "Ce faci dacă nu ai auzit ce a spus colegul?",
    "îl rog să repete",
    [
-    "strig „Ce?”",
+    "strig „Ce? Ce ai zis?”",
     "râd",
     "plec"
    ],
@@ -440,7 +440,7 @@
    "Când vorbim prea tare...",
    "îi deranjăm pe ceilalți",
    [
-    "ne aude doar unul",
+    "ne aude doar un singur coleg",
     "e liniște",
     "vorbim frumos"
    ],
@@ -462,7 +462,7 @@
    "Ce înseamnă „a întrerupe”?",
    "a vorbi înainte să termine celălalt",
    [
-    "a asculta până la capăt",
+    "a asculta până la capăt ce spune celălalt",
     "a ridica mâna",
     "a da din cap"
    ],
@@ -495,7 +495,7 @@
    "Subiectul: sportul. Ce se potrivește?",
    "Joc fotbal cu prietenii.",
    [
-    "Bunica face plăcinte.",
+    "Bunica face plăcinte cu mere duminica.",
     "Pisica doarme.",
     "Florile sunt roșii."
    ],
@@ -539,7 +539,7 @@
    "Ce spui după ce te-ai cerut scuze că ai întrerupt?",
    "Continuă, te rog!",
    [
-    "Acum eu!",
+    "Acum e rândul meu!",
     "Gata!",
     "Taci!"
    ],
@@ -662,7 +662,7 @@
    "Ioana vorbește în clasă atât de încet că nu o aude nimeni. Ce ar trebui să facă?",
    "să vorbească puțin mai tare",
    [
-    "să strige",
+    "să strige foarte tare la colegi",
     "să tacă",
     "să vorbească în șoaptă"
    ],
@@ -673,7 +673,7 @@
    "Toma strigă răspunsul în clasă. Ce ar trebui să facă?",
    "să ridice mâna și să vorbească normal",
    [
-    "să strige și mai tare",
+    "să strige și mai tare, ca să fie primul",
     "să tacă mereu",
     "să bată în bancă"
    ],
@@ -695,7 +695,7 @@
    "Ce întrebare NU se potrivește după povestea colegului despre ziua lui?",
    "Ai văzut desenul meu cu mașini?",
    [
-    "Câți prieteni au venit?",
+    "Câți prieteni au venit la ziua ta?",
     "Ce tort ai avut?",
     "Ce cadouri ai primit?"
    ],
@@ -717,7 +717,7 @@
    "Discutăm despre igiena dinților. Ce poți spune?",
    "Ne spălăm pe dinți de două ori pe zi.",
    [
-    "Îmi plac pisicile.",
+    "Îmi plac pisicile și câinii din curte.",
     "Am fost la mare.",
     "Mingea mea e mare."
    ],
@@ -728,7 +728,7 @@
    "Discutăm despre reguli în clasă. Ce NU se potrivește?",
    "Îmi place înghețata de vanilie.",
    [
-    "Ridicăm mâna.",
+    "Ridicăm mâna când vrem să vorbim la oră.",
     "Păstrăm ordinea.",
     "Ne ascultăm."
    ],
@@ -739,7 +739,7 @@
    "Ce faci dacă tu și un coleg începeți să vorbiți în același timp?",
    "îl las pe el întâi și aștept",
    [
-    "vorbesc mai tare",
+    "vorbesc mai tare, ca să mă audă doar pe mine",
     "mă supăr",
     "plec"
    ],
@@ -761,7 +761,7 @@
    "Ce gest arată că ești atent?",
    "te uiți la cel care vorbește și dai din cap",
    [
-    "te uiți pe geam",
+    "te uiți pe geam și te gândești la pauza mare",
     "te întorci în bancă",
     "cotrobăi în ghiozdan"
    ],
@@ -772,7 +772,7 @@
    "Ce spui dacă ai întrerupt-o pe mama când vorbea la telefon?",
    "Scuze, mamă, aștept să termini.",
    [
-    "Lasă telefonul!",
+    "Lasă telefonul, că vreau să vorbesc eu acum!",
     "Ascultă-mă acum!",
     "Hai odată!"
    ],
@@ -783,7 +783,7 @@
    "Când e rândul tău să vorbești?",
    "după ce celălalt a terminat",
    [
-    "oricând vreau",
+    "oricând vreau, chiar dacă vorbește altcineva",
     "când vorbește altul",
     "niciodată"
    ],
@@ -816,7 +816,7 @@
    "Care este subiectul? „Ursul doarme iarna. Vulpea are coada lungă. Lupul urlă.”",
    "animalele sălbatice",
    [
-    "legumele",
+    "legumele din grădină",
     "școala",
     "vremea"
    ],
@@ -827,7 +827,7 @@
    "Care este subiectul? „Avem bănci. Avem tablă. Avem o învățătoare bună.”",
    "clasa noastră",
    [
-    "ferma",
+    "ferma bunicilor de la țară",
     "marea",
     "pădurea"
    ],
@@ -882,7 +882,7 @@
    "De ce vorbim pe rând?",
    "ca să ne putem auzi și înțelege",
    [
-    "ca să facem gălăgie",
+    "ca să facem gălăgie și să ne distrăm mult",
     "ca să terminăm repede",
     "ca să nu vorbim"
    ],
@@ -893,7 +893,7 @@
    "De ce ne uităm la cel care vorbește?",
    "ca să știe că îl ascultăm",
    [
-    "ca să-l speriem",
+    "ca să-l speriem și să se încurce",
     "ca să nu ne vadă",
     "ca să râdem"
    ],
@@ -904,7 +904,7 @@
    "Ce spui ca să ceri cuvântul fără să întrerupi?",
    "După ce termini, pot să spun și eu ceva?",
    [
-    "Gata, taci!",
+    "Gata, taci, că acum vreau să vorbesc doar eu!",
     "Ajunge!",
     "Eu știu mai bine!"
    ],
@@ -948,7 +948,7 @@
    "Discutăm despre meserii. Ce se potrivește?",
    "Doctorul îngrijește bolnavii.",
    [
-    "Merele sunt coapte.",
+    "Merele din grădina bunicii sunt coapte.",
     "Am un frate.",
     "Ninge afară."
    ],
@@ -1006,7 +1006,7 @@
    "Ce faci dacă un coleg schimbă subiectul în mijlocul discuției?",
    "îi amintesc politicos despre ce vorbim",
    [
-    "schimb și eu subiectul",
+    "schimb și eu subiectul, ca să nu mă plictisesc",
     "plec",
     "râd de el"
    ],
@@ -1028,7 +1028,7 @@
    "Care copil NU respectă regulile?",
    "Luca vorbește când vorbește doamna.",
    [
-    "Ana ridică mâna.",
+    "Ana ridică mâna și așteaptă să fie numită.",
     "Mara ascultă.",
     "Paul așteaptă rândul."
    ],
@@ -1050,7 +1050,7 @@
    "Cum vorbești cu un coleg de lângă tine în timpul unui joc liniștit?",
    "normal, nu strig",
    [
-    "strig cât pot",
+    "strig cât pot de tare",
     "doar prin semne",
     "țip"
    ],
@@ -1061,7 +1061,7 @@
    "Ce poți face dacă nu ai înțeles ce a spus colegul?",
    "îl întreb: „Poți să repeți, te rog?”",
    [
-    "mă fac că am înțeles",
+    "mă fac că am înțeles și nu mai spun nimic",
     "râd",
     "schimb subiectul"
    ],
@@ -1127,7 +1127,7 @@
    "Discutăm despre grădina școlii. Ce propoziție se potrivește?",
    "Am plantat lalele lângă gard.",
    [
-    "Am un hamster.",
+    "Am un hamster care doarme toată ziua.",
     "Mâine e vineri.",
     "Îmi place să înot."
    ],
@@ -1160,7 +1160,7 @@
    "Ce spui ca să ceri cuvântul la o discuție în cerc?",
    "Aș vrea să spun și eu ceva, când terminați.",
    [
-    "Opriți-vă, vorbesc eu!",
+    "Opriți-vă toți, că acum vreau să vorbesc eu!",
     "Ajunge!",
     "Ascultați-mă!"
    ],
@@ -1261,7 +1261,7 @@
    "Radu vorbește, Vlad îl întrerupe, apoi spune: „Scuze, continuă!” Ce a făcut bine Vlad?",
    "și-a cerut scuze și l-a lăsat să continue",
    [
-    "l-a întrerupt",
+    "l-a întrerupt și a continuat să vorbească el",
     "a strigat",
     "nimic bun"
    ],
@@ -1272,7 +1272,7 @@
    "Dan a vorbit prea încet și colegii nu l-au auzit. Ce poate spune doamna?",
    "Dan, te rog, mai tare, să te audă toți.",
    [
-    "Dan, taci!",
+    "Dan, taci, nu mai spune nimic azi la oră!",
     "Dan, strigă!",
     "Dan, ieși afară!"
    ],
@@ -1283,7 +1283,7 @@
    "Care e ordinea bună într-o discuție?",
    "ascult, aștept să termine, cer cuvântul, vorbesc",
    [
-    "vorbesc, apoi ascult",
+    "vorbesc primul, apoi ascult, apoi cer cuvântul, gata",
     "cer cuvântul în timp ce vorbește",
     "strig, apoi ascult"
    ],
@@ -1305,7 +1305,7 @@
    "Discutăm despre cum ajutăm acasă. Ce propoziție se potrivește cel mai bine?",
    "Eu duc gunoiul și îmi strâng jucăriile.",
    [
-    "Eu am o minge.",
+    "Eu am o minge mare și o bicicletă în curte.",
     "Mâine e luni.",
     "Fratele meu e mare."
    ],
@@ -1338,7 +1338,7 @@
    "Colegul spune: „Ieri am făcut un om de zăpadă.” Ce comentariu păstrează subiectul?",
    "Și eu am făcut unul cu nas de morcov!",
    [
-    "Eu am un acvariu.",
+    "Eu am un acvariu cu doi pești colorați!",
     "Mâine e test.",
     "Mie îmi place vara."
    ],
@@ -1349,7 +1349,7 @@
    "Când NU e bine să ridici mâna?",
    "când vorbește deja un coleg și el n-a terminat",
    [
-    "când vrei să răspunzi la oră",
+    "când vrei să răspunzi la o întrebare a doamnei",
     "când vrei să întrebi ceva",
     "când ai nevoie de ajutor"
    ],
@@ -1371,7 +1371,7 @@
    "Ce înseamnă să fii un ascultător activ?",
    "asculți, te uiți la cel care vorbește și pui întrebări potrivite",
    [
-    "stai cu ochii închiși",
+    "stai cu ochii închiși și te gândești la altceva, fără să întrebi nimic",
     "vorbești mult",
     "te joci în timp ce asculți"
    ],
@@ -1382,7 +1382,7 @@
    "Ce faci dacă îți vine o idee care nu are legătură cu discuția?",
    "o păstrez pentru mai târziu",
    [
-    "o spun imediat",
+    "o spun imediat, chiar dacă vorbește altcineva",
     "strig",
     "întrerup"
    ],
@@ -1404,7 +1404,7 @@
    "Care propoziție arată că ai respectat vorbitorul?",
    "Am așteptat să termine Ana, apoi am întrebat.",
    [
-    "Am vorbit peste Ana.",
+    "Am vorbit peste Ana și am râs când ea povestea.",
     "Am râs de Ana.",
     "Am plecat când vorbea Ana."
    ],
@@ -1426,7 +1426,7 @@
    "Discutăm despre siguranța pe stradă. Ce idee se potrivește?",
    "Traversăm pe trecerea de pietoni.",
    [
-    "Îmi place pizza.",
+    "Îmi place pizza cu ciuperci și cașcaval.",
     "Am un iepure.",
     "Ninge frumos."
    ],
@@ -1492,7 +1492,7 @@
    "De ce e bine să punem întrebări după ce ascultăm?",
    "ca să aflăm mai mult și să arătăm că am fost atenți",
    [
-    "ca să-l oprim pe vorbitor",
+    "ca să-l oprim pe vorbitor și să vorbim noi mai mult decât el",
     "ca să schimbăm subiectul",
     "ca să râdem"
    ],
@@ -1503,7 +1503,7 @@
    "Discutăm despre cărți. Care propoziție e despre subiect și are un motiv?",
    "Îmi place „Capra cu trei iezi”, pentru că iezii sunt curajoși.",
    [
-    "Îmi place să joc fotbal.",
+    "Îmi place să joc fotbal cu prietenii mei, pentru că alerg mult.",
     "Am o carte.",
     "Cartea e cartea."
    ],
@@ -1536,7 +1536,7 @@
    "Ce faci dacă un coleg vorbește prea mult și nu mai lasă pe nimeni?",
    "îi spun politicos: „Te rog, lasă și pe altcineva să vorbească.”",
    [
-    "strig la el",
+    "strig la el: „Taci odată, că nu mai pot să te ascult deloc, gata!”",
     "îl împing",
     "plec supărat"
    ],
@@ -1591,7 +1591,7 @@
    "Ce faci când vrei să intervii într-o discuție a celor mari?",
    "aștept o pauză și spun „Scuzați-mă”",
    [
-    "vorbesc peste ei",
+    "vorbesc peste ei, ca să mă audă repede",
     "trag de mânecă",
     "strig"
    ],
@@ -1649,7 +1649,7 @@
    "Ce faci dacă nu ești de acord cu ce spune colegul?",
    "aștept să termine și spun politicos părerea mea",
    [
-    "îl întrerup și îi spun că greșește",
+    "îl întrerup și îi spun că greșește, iar eu am dreptate",
     "râd de el",
     "îmi astup urechile"
    ],
@@ -1737,7 +1737,7 @@
    "De ce rămânem la subiect?",
    "ca discuția să fie clară și să ne înțelegem",
    [
-    "ca să vorbim mai mult",
+    "ca să vorbim mai mult decât ceilalți colegi din clasă",
     "ca să nu ascultăm",
     "ca să ne certăm"
    ],
@@ -1748,7 +1748,7 @@
    "Ana vrea să spună ceva, dar doamna vorbește cu altă colegă. Ce face Ana?",
    "așteaptă să termine, apoi spune „Vă rog...”",
    [
-    "o trage de mână pe doamnă",
+    "o trage de mână pe doamnă și spune imediat ce vrea",
     "strigă",
     "vorbește peste ele"
    ],

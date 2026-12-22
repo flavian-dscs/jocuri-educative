@@ -1281,7 +1281,7 @@
    "Ascultă: „Mia a vrut să deseneze, dar creioanele erau la Ilinca, așa că i le-a cerut.” De ce i-a cerut Mia creioanele?",
    "voia să deseneze, iar creioanele erau la Ilinca",
    [
-    "voia să le ia pentru totdeauna",
+    "voia să le ia de la Ilinca pentru totdeauna, ca să fie ale ei",
     "voia să le strice",
     "voia să scrie o temă"
    ],
@@ -1303,7 +1303,7 @@
    "Ascultă: „Pisoiul s-a urcat în copac și nu mai putea coborî. Tata a adus o scară.” Ce problemă a avut pisoiul?",
    "nu mai putea coborî din copac",
    [
-    "era flămând",
+    "era flămând și mieuna după mâncare",
     "se rătăcise în pădure",
     "căzuse în apă"
    ],
@@ -1347,8 +1347,8 @@
    "Care întrebare se potrivește pentru răspunsul „pentru că era flămând”?",
    "De ce a ieșit ursul din bârlog?",
    [
+    "Când doarme ursul și unde stă el?",
     "Unde stă ursul?",
-    "Când doarme ursul?",
     "Cine e ursul?"
    ],
    "„De ce?” cere motivul.",
@@ -1468,7 +1468,7 @@
    "Care enunț despre „Umbrela galbenă” e adevărat?",
    "Lili nu avea nevoie de umbrelă, dar a stat cu prietenii.",
    [
-    "Lili s-a speriat de ploaie.",
+    "Lili s-a speriat de ploaie și a fugit acasă, la mama ei.",
     "Mustăcel a plecat singur.",
     "Bubu a luat umbrela."
    ],
@@ -1589,7 +1589,7 @@
    "Ce faci ca să ții minte ordinea întâmplărilor dintr-o poveste?",
    "îmi închipui povestea ca pe un film, pas cu pas",
    [
-    "mă gândesc la altceva",
+    "mă gândesc la altceva și ascult doar finalul poveștii",
     "ascult doar finalul",
     "ascult doar titlul"
    ],
@@ -1611,7 +1611,7 @@
    "Ascultă: „Andrei și Mara s-au certat pe o minge, apoi au hotărât să se joace împreună.” Cum s-a terminat întâmplarea?",
    "s-au împăcat și s-au jucat împreună",
    [
-    "s-au supărat definitiv",
+    "s-au supărat definitiv și au plecat fiecare acasă",
     "au rupt mingea",
     "au plecat acasă"
    ],
@@ -1759,7 +1759,7 @@
    "Ascultă: „Cățelul Bubu a găsit o minge în parc și i-a dus-o băiatului care o pierduse.” Cum este Bubu?",
    "cinstit și săritor",
    [
-    "lacom",
+    "lacom și răutăcios",
     "leneș",
     "răutăcios"
    ],
@@ -1781,8 +1781,8 @@
    "Ascultă: „Tudor a terminat tema, apoi a ieșit la joacă.” Care enunț e fals?",
    "Tudor a ieșit la joacă înainte de temă.",
    [
+    "Tudor a ieșit la joacă după ce a făcut tema.",
     "Tudor a făcut tema.",
-    "Tudor a ieșit la joacă.",
     "Tema a fost prima."
    ],
    "Tema a fost înainte de joacă.",

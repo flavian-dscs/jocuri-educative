@@ -1,0 +1,1778 @@
+{
+ "id": "1-romana-simboluri",
+ "titlu": "Simboluri și mesaje: M – metrou, P – parcare, I – informații",
+ "clasa": 1,
+ "materie": "romana",
+ "usor": [
+  [
+   "Ce înseamnă semnul P?",
+   "parcare",
+   [
+    "poștă",
+    "piață",
+    "pădure"
+   ],
+   "P ne arată locul unde lăsăm mașina.",
+   "🅿️"
+  ],
+  [
+   "Ce înseamnă semnul M?",
+   "metrou",
+   [
+    "magazin",
+    "muzeu",
+    "mare"
+   ],
+   "M ne arată intrarea la metrou.",
+   "Ⓜ️"
+  ],
+  [
+   "Ce înseamnă semnul i?",
+   "informații",
+   [
+    "intrare",
+    "interzis",
+    "înghețată"
+   ],
+   "Litera i ne arată unde primim informații.",
+   "ℹ️"
+  ],
+  [
+   "Ce ne arată literele WC?",
+   "toaleta",
+   [
+    "metroul",
+    "parcarea",
+    "farmacia"
+   ],
+   "WC înseamnă toaletă.",
+   "🚾"
+  ],
+  [
+   "Tata caută un loc pentru mașină. Ce semn caută?",
+   "P",
+   [
+    "M",
+    "i",
+    "WC"
+   ],
+   "P înseamnă parcare.",
+   "🚗"
+  ],
+  [
+   "Vrei să mergi cu metroul. Ce semn cauți?",
+   "M",
+   [
+    "P",
+    "i",
+    "WC"
+   ],
+   "M înseamnă metrou.",
+   "🚇"
+  ],
+  [
+   "Vrei să afli unde este muzeul. Ce semn cauți?",
+   "i",
+   [
+    "P",
+    "M",
+    "WC"
+   ],
+   "La semnul i primim informații."
+  ],
+  [
+   "Trebuie să mergi la toaletă. Ce semn cauți?",
+   "WC",
+   [
+    "P",
+    "M",
+    "i"
+   ],
+   "WC ne arată toaleta."
+  ],
+  [
+   "Ce ne spune un semn cu cerc roșu tăiat?",
+   "nu ai voie",
+   [
+    "aici e parcarea",
+    "poți alerga",
+    "aici e metroul"
+   ],
+   "Cercul roșu tăiat înseamnă: nu ai voie.",
+   "🚫"
+  ],
+  [
+   "Ce formă au semnele care ne atenționează?",
+   "triunghi",
+   [
+    "cerc",
+    "pătrat",
+    "stea"
+   ],
+   "Triunghiul ne spune: atenție!",
+   "⚠️"
+  ],
+  [
+   "Ce ne spune un semn în formă de triunghi?",
+   "atenție",
+   [
+    "nu ai voie",
+    "aici e toaleta",
+    "parcare"
+   ],
+   "Triunghiul ne atenționează.",
+   "⚠️"
+  ],
+  [
+   "Ce mesaj are semnul cu telefonul tăiat? 📵",
+   "Nu folosi telefonul.",
+   [
+    "Sună acasă.",
+    "Aici e metroul.",
+    "Cumpără un telefon."
+   ],
+   "Tăiat înseamnă: nu ai voie.",
+   "📵"
+  ],
+  [
+   "Ce mesaj are semnul cu gunoiul tăiat? 🚯",
+   "Nu arunca gunoaie.",
+   [
+    "Aruncă gunoaie aici.",
+    "Aici e parcarea.",
+    "Strânge frunzele."
+   ],
+   "Gunoiul tăiat: nu arunca gunoaie aici.",
+   "🚯"
+  ],
+  [
+   "Ce mesaj are semnul cu țigara tăiată? 🚭",
+   "Fumatul interzis.",
+   [
+    "Aici se fumează.",
+    "Aici e farmacia.",
+    "Aici e toaleta."
+   ],
+   "Țigara tăiată: nu ai voie să fumezi.",
+   "🚭"
+  ],
+  [
+   "Ce mesaj are semnul cu bicicleta tăiată? 🚳",
+   "Nu ai voie cu bicicleta.",
+   [
+    "Aici închiriezi biciclete.",
+    "Aici e o cursă.",
+    "Mergi repede."
+   ],
+   "Bicicleta tăiată: nu ai voie cu bicicleta.",
+   "🚳"
+  ],
+  [
+   "Ce culoare a semaforului ne spune să ne oprim?",
+   "roșu",
+   [
+    "verde",
+    "albastru",
+    "alb"
+   ],
+   "La roșu ne oprim.",
+   "🚦"
+  ],
+  [
+   "La ce culoare a semaforului pentru pietoni traversăm?",
+   "verde",
+   [
+    "roșu",
+    "galben",
+    "negru"
+   ],
+   "La verde putem traversa, cu atenție.",
+   "🚦"
+  ],
+  [
+   "Pe unde traversăm strada?",
+   "pe trecerea de pietoni",
+   [
+    "printre mașini",
+    "pe unde vrem",
+    "prin parcare"
+   ],
+   "Trecerea de pietoni are dungi albe.",
+   "🦓"
+  ],
+  [
+   "Cum arată trecerea de pietoni?",
+   "dungi albe pe stradă",
+   [
+    "puncte roșii pe trotuar",
+    "un cerc albastru",
+    "o linie verde"
+   ],
+   "Dungile albe ne arată pe unde traversăm.",
+   "🦓"
+  ],
+  [
+   "Ce semn are farmacia?",
+   "o cruce verde",
+   [
+    "un M roșu",
+    "un P albastru",
+    "un triunghi"
+   ],
+   "Crucea verde ne arată farmacia.",
+   "💊"
+  ],
+  [
+   "Unde cumpărăm medicamente?",
+   "la farmacie",
+   [
+    "la parcare",
+    "la metrou",
+    "la toaletă"
+   ],
+   "Medicamentele se cumpără la farmacie.",
+   "💊"
+  ],
+  [
+   "Pe ce ușă intrăm într-un magazin?",
+   "pe ușa cu „Intrare”",
+   [
+    "pe ușa cu „Ieșire”",
+    "pe ușa cu „WC”",
+    "pe ușa cu „P”"
+   ],
+   "Intrare: pe aici intrăm.",
+   "🚪"
+  ],
+  [
+   "Pe ce ușă ieșim dintr-o sală?",
+   "pe ușa cu „Ieșire”",
+   [
+    "pe ușa cu „Intrare”",
+    "pe ușa cu „M”",
+    "pe ușa cu „i”"
+   ],
+   "Ieșire: pe aici ieșim.",
+   "🚪"
+  ],
+  [
+   "Ce cuvânt e desenat? 🚦",
+   "semafor",
+   [
+    "stâlp",
+    "farmacie",
+    "parcare"
+   ],
+   "Desenul arată un semafor.",
+   "🚦"
+  ],
+  [
+   "Ce cuvânt e desenat? 🚇",
+   "metrou",
+   [
+    "tren",
+    "autobuz",
+    "avion"
+   ],
+   "Desenul arată metroul.",
+   "🚇"
+  ],
+  [
+   "Ce cuvânt e desenat? 💊",
+   "pastilă",
+   [
+    "bomboană",
+    "minge",
+    "creion"
+   ],
+   "Desenul arată o pastilă, de la farmacie.",
+   "💊"
+  ],
+  [
+   "De ce ne plac semnele?",
+   "le înțelegem repede",
+   [
+    "sunt foarte lungi",
+    "au multe cuvinte",
+    "se citesc greu"
+   ],
+   "Un semn ne spune ceva scurt, chiar de departe."
+  ],
+  [
+   "Ce are un semn?",
+   "un mesaj scurt",
+   [
+    "o poveste lungă",
+    "un cuprins",
+    "multe pagini"
+   ],
+   "Semnul ne transmite un mesaj scurt."
+  ],
+  [
+   "Pe ce panou e de obicei litera P?",
+   "albastru",
+   [
+    "roșu",
+    "verde",
+    "galben"
+   ],
+   "P pentru parcare stă pe un panou albastru.",
+   "🅿️"
+  ],
+  [
+   "Semnul P înseamnă parcare.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Acolo lăsăm mașina.",
+   "🅿️"
+  ],
+  [
+   "Semnul M înseamnă magazin.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "M înseamnă metrou.",
+   "Ⓜ️"
+  ],
+  [
+   "Cercul roșu tăiat ne spune: nu ai voie.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Este semnul care interzice.",
+   "🚫"
+  ],
+  [
+   "La semaforul roșu traversăm strada.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "La roșu ne oprim.",
+   "🚦"
+  ],
+  [
+   "Triunghiul ne atenționează.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Triunghiul spune: atenție!",
+   "⚠️"
+  ],
+  [
+   "Ce cuvânt e desenat? 🚌",
+   "autobuz",
+   [
+    "tramvai",
+    "tren",
+    "camion"
+   ],
+   "Desenul arată: autobuz.",
+   "🚌"
+  ],
+  [
+   "Ce cuvânt e desenat? 🚲",
+   "bicicletă",
+   [
+    "trotinetă",
+    "motocicletă",
+    "mașină"
+   ],
+   "Desenul arată: bicicletă.",
+   "🚲"
+  ],
+  [
+   "Ce cuvânt e desenat? 🚗",
+   "mașină",
+   [
+    "autobuz",
+    "tractor",
+    "bicicletă"
+   ],
+   "Desenul arată: mașină.",
+   "🚗"
+  ],
+  [
+   "Ce cuvânt e desenat? 🚪",
+   "ușă",
+   [
+    "fereastră",
+    "scară",
+    "masă"
+   ],
+   "Desenul arată: ușă.",
+   "🚪"
+  ],
+  [
+   "Ce cuvânt e desenat? 🏥",
+   "spital",
+   [
+    "școală",
+    "magazin",
+    "gară"
+   ],
+   "Desenul arată: spital.",
+   "🏥"
+  ],
+  [
+   "Ce cuvânt e desenat? 🚂",
+   "tren",
+   [
+    "metrou",
+    "autobuz",
+    "avion"
+   ],
+   "Desenul arată: tren.",
+   "🚂"
+  ],
+  [
+   "Ce literă e pe semnul pentru parcare?",
+   "P",
+   [
+    "M",
+    "i",
+    "W"
+   ],
+   "P de la parcare.",
+   "🅿️"
+  ],
+  [
+   "Ce literă e pe semnul pentru metrou?",
+   "M",
+   [
+    "P",
+    "i",
+    "W"
+   ],
+   "M de la metrou.",
+   "Ⓜ️"
+  ],
+  [
+   "Ce literă e pe semnul pentru informații?",
+   "i",
+   [
+    "P",
+    "M",
+    "W"
+   ],
+   "i de la informații.",
+   "ℹ️"
+  ],
+  [
+   "Câte culori are semaforul pentru mașini?",
+   "trei",
+   [
+    "două",
+    "patru",
+    "una"
+   ],
+   "Roșu, galben și verde.",
+   "🚦"
+  ],
+  [
+   "Ce culoare are omulețul de la semafor când așteptăm?",
+   "roșu",
+   [
+    "verde",
+    "galben",
+    "albastru"
+   ],
+   "La roșu stăm pe loc.",
+   "🚦"
+  ],
+  [
+   "Ce animal are dungi ca trecerea de pietoni?",
+   "zebra",
+   [
+    "tigrul",
+    "leul",
+    "girafa"
+   ],
+   "Trecerea de pietoni seamănă cu o zebră.",
+   "🦓"
+  ],
+  [
+   "Ce scris vezi pe ușa pe care intri?",
+   "Intrare",
+   [
+    "Ieșire",
+    "Parcare",
+    "Farmacie"
+   ],
+   "Intrare: pe aici intrăm.",
+   "🚪"
+  ],
+  [
+   "Ce înseamnă scrisul „Ieșire”?",
+   "pe aici ieșim",
+   [
+    "pe aici intrăm",
+    "aici e parcarea",
+    "aici e metroul"
+   ],
+   "Ieșire: pe aici ieșim.",
+   "🚪"
+  ],
+  [
+   "Ce înseamnă scrisul „Intrare”?",
+   "pe aici intrăm",
+   [
+    "pe aici ieșim",
+    "aici e toaleta",
+    "aici e farmacia"
+   ],
+   "Intrare: pe aici intrăm.",
+   "🚪"
+  ],
+  [
+   "Ce culoare are crucea farmaciei?",
+   "verde",
+   [
+    "roșie",
+    "galbenă",
+    "neagră"
+   ],
+   "Farmacia are o cruce verde.",
+   "💊"
+  ],
+  [
+   "Ce semn e tăiat cu o linie?",
+   "cel care interzice",
+   [
+    "cel pentru parcare",
+    "cel pentru metrou",
+    "cel pentru informații"
+   ],
+   "Cercul roșu tăiat interzice.",
+   "🚫"
+  ],
+  [
+   "Ce culoare are cercul semnelor care interzic?",
+   "roșu",
+   [
+    "verde",
+    "albastru",
+    "galben"
+   ],
+   "Semnele care interzic au cerc roșu.",
+   "🚫"
+  ],
+  [
+   "Semnul i ne arată unde primim informații.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "i de la informații.",
+   "ℹ️"
+  ],
+  [
+   "Literele WC ne arată parcarea.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "WC ne arată toaleta.",
+   "🚾"
+  ],
+  [
+   "Farmacia are semnul unei cruci verzi.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Crucea verde arată farmacia.",
+   "💊"
+  ],
+  [
+   "Trecerea de pietoni are dungi albe.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Ca blana unei zebre.",
+   "🦓"
+  ]
+ ],
+ "normal": [
+  [
+   "Ce mesaj are semnul P?",
+   "Aici poți lăsa mașina.",
+   [
+    "Aici e metroul.",
+    "Nu ai voie aici.",
+    "Aici e farmacia."
+   ],
+   "P înseamnă parcare.",
+   "🅿️"
+  ],
+  [
+   "Ce mesaj are semnul M?",
+   "Aici e metroul.",
+   [
+    "Aici e spitalul.",
+    "Nu ai voie.",
+    "Aici e piața."
+   ],
+   "M ne arată intrarea la metrou.",
+   "Ⓜ️"
+  ],
+  [
+   "Ce mesaj are semnul i?",
+   "Aici primești informații.",
+   [
+    "Aici e intrarea.",
+    "Nu ai voie aici.",
+    "Aici e toaleta."
+   ],
+   "La i întrebăm ce vrem să aflăm.",
+   "ℹ️"
+  ],
+  [
+   "Ce mesaj are semnul WC?",
+   "Aici este toaleta.",
+   [
+    "Aici e parcarea.",
+    "Aici e metroul.",
+    "Aici e farmacia."
+   ],
+   "WC înseamnă toaletă.",
+   "🚾"
+  ],
+  [
+   "Ce mesaj are crucea verde de pe o clădire?",
+   "Aici e farmacia.",
+   [
+    "Aici e parcarea.",
+    "Aici e metroul.",
+    "Nu ai voie aici."
+   ],
+   "Crucea verde ne arată farmacia.",
+   "💊"
+  ],
+  [
+   "Ce mesaj are semnul cu omulețul roșu la semafor?",
+   "Stai pe loc!",
+   [
+    "Traversează!",
+    "Fugi repede!",
+    "Aici e parcarea."
+   ],
+   "Omulețul roșu: așteptăm.",
+   "🚦"
+  ],
+  [
+   "Ce mesaj are semnul cu omulețul verde la semafor?",
+   "Poți traversa.",
+   [
+    "Stai pe loc!",
+    "Nu ai voie.",
+    "Aici e metroul."
+   ],
+   "Omulețul verde: traversăm cu atenție.",
+   "🚦"
+  ],
+  [
+   "Ce mesaj are semnul cu triunghi și copii desenați? 🚸",
+   "Atenție, copii!",
+   [
+    "Nu ai voie, copii!",
+    "Aici e parcarea.",
+    "Aici e toaleta."
+   ],
+   "Triunghiul atenționează: pe aici trec copii.",
+   "🚸"
+  ],
+  [
+   "Ce mesaj are semnul cu un pieton tăiat? 🚷",
+   "Pietonii nu au voie.",
+   [
+    "Aici traversează pietonii.",
+    "Aici e metroul.",
+    "Atenție, copii!"
+   ],
+   "Cercul tăiat interzice.",
+   "🚷"
+  ],
+  [
+   "Ce mesaj are semnul cu un câine tăiat?",
+   "Nu ai voie cu câinele.",
+   [
+    "Aici sunt câini.",
+    "Hrănește câinii.",
+    "Aici e cușca."
+   ],
+   "Tăiat înseamnă: nu ai voie.",
+   "🐕"
+  ],
+  [
+   "Ce mesaj are semnul cu înghețată tăiată, la intrarea în magazin?",
+   "Nu intra cu înghețată.",
+   [
+    "Aici vindem înghețată.",
+    "Mănâncă înghețată.",
+    "Aici e frigiderul."
+   ],
+   "Tăiat înseamnă: nu ai voie.",
+   "🍦"
+  ],
+  [
+   "Ce mesaj are semnul cu un coș de gunoi și o mână care aruncă? 🚮",
+   "Aruncă gunoiul la coș.",
+   [
+    "Nu arunca nimic.",
+    "Aici e farmacia.",
+    "Nu atinge coșul."
+   ],
+   "Semnul ne arată unde aruncăm gunoiul.",
+   "🚮"
+  ],
+  [
+   "Ce semn interzice ceva?",
+   "cercul roșu tăiat",
+   [
+    "triunghiul galben",
+    "P pe panou albastru",
+    "crucea verde"
+   ],
+   "Cercul roșu tăiat spune: nu ai voie."
+  ],
+  [
+   "Ce semn ne atenționează?",
+   "triunghiul",
+   [
+    "cercul roșu tăiat",
+    "litera M",
+    "crucea verde"
+   ],
+   "Triunghiul spune: atenție!"
+  ],
+  [
+   "Mama are nevoie de un sirop pentru tuse. La ce semn merge?",
+   "la crucea verde",
+   [
+    "la litera P",
+    "la litera M",
+    "la triunghi"
+   ],
+   "Siropul se cumpără de la farmacie.",
+   "💊"
+  ],
+  [
+   "Vrei să afli la ce oră pleacă trenul. Ce semn cauți în gară?",
+   "i",
+   [
+    "P",
+    "M",
+    "WC"
+   ],
+   "La informații aflăm ce vrem să știm.",
+   "🚂"
+  ],
+  [
+   "Ești în metrou și vrei să ieși afară. Ce scris cauți?",
+   "Ieșire",
+   [
+    "Intrare",
+    "Parcare",
+    "Informații"
+   ],
+   "Pe la Ieșire ieșim afară.",
+   "🚇"
+  ],
+  [
+   "Ai ajuns la teatru și vrei să intri. Ce scris cauți?",
+   "Intrare",
+   [
+    "Ieșire",
+    "Farmacie",
+    "Parcare"
+   ],
+   "Pe la Intrare intrăm.",
+   "🎭"
+  ],
+  [
+   "Semaforul pentru mașini e galben. Ce fac mașinile?",
+   "se pregătesc să oprească",
+   [
+    "merg mai repede",
+    "claxonează",
+    "întorc"
+   ],
+   "Galbenul anunță că urmează roșu.",
+   "🚦"
+  ],
+  [
+   "Unde găsim semnul 📵?",
+   "la doctor sau la teatru",
+   [
+    "pe terenul de fotbal",
+    "în curte, la joacă",
+    "pe o pistă de biciclete"
+   ],
+   "Acolo nu e voie să vorbim la telefon.",
+   "📵"
+  ],
+  [
+   "Unde găsim semnul 🚭?",
+   "în școală",
+   [
+    "pe o cutie cu creioane",
+    "pe o felicitare",
+    "pe un tort"
+   ],
+   "În școală nu se fumează.",
+   "🚭"
+  ],
+  [
+   "Ce citim pe semnul 🚯, ca propoziție?",
+   "Nu arunca gunoaie aici!",
+   [
+    "Aici sunt gunoaie!",
+    "Adu gunoiul aici!",
+    "Gunoiul e frumos!"
+   ],
+   "Gunoiul tăiat: nu ai voie să arunci.",
+   "🚯"
+  ],
+  [
+   "Ce citim pe semnul P, ca propoziție?",
+   "Aici lăsăm mașina.",
+   [
+    "Aici prindem metroul.",
+    "Aici aflăm informații.",
+    "Aici cumpărăm pâine."
+   ],
+   "P – parcare.",
+   "🅿️"
+  ],
+  [
+   "Ce citim pe semnul 🚸, ca propoziție?",
+   "Atenție, trec copii!",
+   [
+    "Copiii nu au voie!",
+    "Aici e școala de șoferi!",
+    "Parcare pentru copii!"
+   ],
+   "Triunghiul cu copii atenționează șoferii.",
+   "🚸"
+  ],
+  [
+   "Rebus: 🅿️. Ce cuvânt e? Primul sunet e „p”.",
+   "parcare",
+   [
+    "pădure",
+    "poștă",
+    "piață"
+   ],
+   "Semnul P este pentru parcare."
+  ],
+  [
+   "Rebus: Ⓜ️. Ce cuvânt e? Primul sunet e „m”.",
+   "metrou",
+   [
+    "mare",
+    "magazin",
+    "mașină"
+   ],
+   "Semnul M este pentru metrou."
+  ],
+  [
+   "Rebus: ℹ️. Ce cuvânt e? Primul sunet e „i”.",
+   "informații",
+   [
+    "intrare",
+    "insulă",
+    "iarnă"
+   ],
+   "Semnul i este pentru informații."
+  ],
+  [
+   "Rebus: 🚦. Cu ce literă începe cuvântul?",
+   "S",
+   [
+    "T",
+    "F",
+    "P"
+   ],
+   "Semafor începe cu S.",
+   "🚦"
+  ],
+  [
+   "Rebus: 💊 – cuvântul pastilă. Cu ce literă începe?",
+   "P",
+   [
+    "F",
+    "B",
+    "M"
+   ],
+   "Pastilă începe cu P.",
+   "💊"
+  ],
+  [
+   "Rebus: 🚇 – cuvântul metrou. Câte silabe are?",
+   "două",
+   [
+    "una",
+    "trei",
+    "patru"
+   ],
+   "Me-trou: două silabe.",
+   "🚇"
+  ],
+  [
+   "Semnul cu telefonul tăiat ne spune să nu folosim telefonul.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Tăiat înseamnă: nu ai voie.",
+   "📵"
+  ],
+  [
+   "Crucea verde ne arată parcarea.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Crucea verde ne arată farmacia."
+  ],
+  [
+   "Pe ușa cu „Ieșire” intrăm în magazin.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Intrăm pe ușa cu „Intrare”."
+  ],
+  [
+   "Omulețul verde de la semafor ne spune că putem traversa.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "La verde traversăm, cu atenție.",
+   "🚦"
+  ],
+  [
+   "Semnul 🚸 ne atenționează că pe acolo trec copii.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Este un triunghi de atenționare.",
+   "🚸"
+  ],
+  [
+   "Ești în parc și ai un ambalaj gol. Ce semn cauți?",
+   "coșul de gunoi 🚮",
+   [
+    "gunoiul tăiat 🚯",
+    "semnul P",
+    "semnul M"
+   ],
+   "Aruncăm gunoiul doar la coș.",
+   "🚮"
+  ],
+  [
+   "La piscină e un semn cu un copil care aleargă, tăiat. Ce înseamnă?",
+   "Nu alerga!",
+   [
+    "Aleargă repede!",
+    "Atenție, apă!",
+    "Aici e toaleta."
+   ],
+   "Tăiat înseamnă: nu ai voie.",
+   "🏊"
+  ],
+  [
+   "În muzeu e un semn cu aparatul foto tăiat. Ce înseamnă?",
+   "Nu fotografia!",
+   [
+    "Fă multe poze!",
+    "Aici e magazinul.",
+    "Aici e ieșirea."
+   ],
+   "Aparatul tăiat: fotografiatul interzis.",
+   "📷"
+  ],
+  [
+   "La grădina zoologică, lângă cușcă e un semn cu o mână tăiată. Ce înseamnă?",
+   "Nu atinge!",
+   [
+    "Salută animalele!",
+    "Bate din palme!",
+    "Hrănește-le!"
+   ],
+   "Mâna tăiată: nu atinge.",
+   "🦁"
+  ],
+  [
+   "Ce semn se potrivește la intrarea în bibliotecă?",
+   "telefonul tăiat 📵",
+   [
+    "coșul de gunoi 🚮",
+    "litera M",
+    "triunghiul cu copii"
+   ],
+   "În bibliotecă e liniște.",
+   "📚"
+  ],
+  [
+   "Unde întâlnești semnul M?",
+   "la intrarea în metrou",
+   [
+    "la ușa farmaciei",
+    "în parcarea mare",
+    "la ușa toaletei"
+   ],
+   "M arată metroul.",
+   "Ⓜ️"
+  ],
+  [
+   "Semaforul pentru mașini e galben. Ce înseamnă?",
+   "atenție, urmează roșu",
+   [
+    "mașinile pleacă repede",
+    "pietonii traversează",
+    "semaforul e stricat"
+   ],
+   "Galbenul ne atenționează.",
+   "🚦"
+  ],
+  [
+   "Omulețul e verde. Ce faci înainte să traversezi?",
+   "mă uit în stânga și în dreapta",
+   [
+    "închid ochii",
+    "alerg repede",
+    "mă uit la telefon"
+   ],
+   "Chiar și la verde suntem atenți.",
+   "🚦"
+  ],
+  [
+   "Pe drum e un triunghi cu o căprioară desenată. Ce înseamnă?",
+   "Atenție, animale pe drum!",
+   [
+    "Aici e grădina zoologică.",
+    "Nu ai voie cu animale.",
+    "Vânează căprioare."
+   ],
+   "Triunghiul atenționează.",
+   "🦌"
+  ],
+  [
+   "Ce formă au semnele care interzic?",
+   "cerc",
+   [
+    "triunghi",
+    "stea",
+    "inimă"
+   ],
+   "Semnele care interzic sunt cercuri roșii.",
+   "🚫"
+  ],
+  [
+   "Ce culoare are panoul cu litera P?",
+   "albastru",
+   [
+    "roșu",
+    "galben",
+    "verde"
+   ],
+   "P e pe panou albastru.",
+   "🅿️"
+  ],
+  [
+   "Rebus: 🦓 zebră. Cu ce literă începe cuvântul?",
+   "Z",
+   [
+    "S",
+    "J",
+    "C"
+   ],
+   "Zebră începe cu Z.",
+   "🦓"
+  ],
+  [
+   "Rebus: 🚪 ușă. Câte silabe are cuvântul?",
+   "două",
+   [
+    "una",
+    "trei",
+    "patru"
+   ],
+   "U-șă: două silabe.",
+   "🚪"
+  ],
+  [
+   "Rebus: 🚌 autobuz. Cu ce literă începe cuvântul?",
+   "A",
+   [
+    "O",
+    "U",
+    "B"
+   ],
+   "Autobuz începe cu A.",
+   "🚌"
+  ],
+  [
+   "Rebus: 🏥 spital. Cu ce literă se termină cuvântul?",
+   "L",
+   [
+    "S",
+    "T",
+    "A"
+   ],
+   "Spital se termină cu L.",
+   "🏥"
+  ],
+  [
+   "Ce semn citim „Nu fuma aici!”?",
+   "🚭",
+   [
+    "🚯",
+    "📵",
+    "🚳"
+   ],
+   "Țigara tăiată: fumatul interzis."
+  ],
+  [
+   "Ce semn citim „Nu folosi telefonul!”?",
+   "📵",
+   [
+    "🚭",
+    "🚯",
+    "🚷"
+   ],
+   "Telefonul tăiat."
+  ],
+  [
+   "Ce semn citim „Nu arunca gunoaie!”?",
+   "🚯",
+   [
+    "🚮",
+    "🚭",
+    "🚳"
+   ],
+   "Gunoiul tăiat."
+  ],
+  [
+   "Ce semn citim „Aruncă gunoiul la coș!”?",
+   "🚮",
+   [
+    "🚯",
+    "📵",
+    "🚷"
+   ],
+   "Omulețul care aruncă în coș."
+  ],
+  [
+   "Ce semn citim „Atenție, copii!”?",
+   "🚸",
+   [
+    "🚷",
+    "🚳",
+    "🚭"
+   ],
+   "Triunghiul cu copii."
+  ],
+  [
+   "Semaforul galben pentru mașini înseamnă „pornește repede”.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Galbenul înseamnă: atenție, urmează roșu.",
+   "🚦"
+  ],
+  [
+   "Semnul cu aparatul foto tăiat interzice fotografiatul.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Tăiat înseamnă: nu ai voie.",
+   "📷"
+  ]
+ ],
+ "greu": [
+  [
+   "Familia ta vine cu mașina la metrou. Ce semne caută, în ordine?",
+   "întâi P, apoi M",
+   [
+    "întâi M, apoi P",
+    "întâi i, apoi WC",
+    "doar crucea verde"
+   ],
+   "Întâi parcăm mașina, apoi mergem la metrou.",
+   "🚗"
+  ],
+  [
+   "Te-ai rătăcit în gară și nu știi pe unde să ieși. La ce semn întrebi?",
+   "i",
+   [
+    "P",
+    "M",
+    "WC"
+   ],
+   "La informații primești răspuns.",
+   "🚉"
+  ],
+  [
+   "Andrei aleargă pe stradă printre mașini, departe de trecere. Ce greșeală face?",
+   "nu traversează pe trecerea de pietoni",
+   [
+    "nu aleargă destul de repede",
+    "nu are bicicletă",
+    "nu se uită la semnul P"
+   ],
+   "Traversăm doar pe trecerea de pietoni.",
+   "🦓"
+  ],
+  [
+   "Semaforul pentru pietoni are omulețul roșu, dar nu vine nicio mașină. Ce faci?",
+   "aștept omulețul verde",
+   [
+    "traversez în fugă",
+    "traversez fără grijă",
+    "mă întorc acasă"
+   ],
+   "Respectăm semaforul mereu.",
+   "🚦"
+  ],
+  [
+   "Pe ușa unui cabinet e semnul 📵. Ce face Ana?",
+   "închide telefonul",
+   [
+    "sună o prietenă",
+    "face fotografii",
+    "ascultă muzică tare"
+   ],
+   "Semnul cere să nu folosim telefonul.",
+   "📵"
+  ],
+  [
+   "Pe iarba din parc e un semn cu o floare și un picior tăiat. Ce înseamnă?",
+   "Nu călca pe flori!",
+   [
+    "Culege flori!",
+    "Aici se aleargă!",
+    "Udă florile!"
+   ],
+   "Piciorul tăiat: nu ai voie să calci.",
+   "🌷"
+  ],
+  [
+   "La lac e un semn cu un înotător tăiat. Ce înseamnă?",
+   "Înotul interzis.",
+   [
+    "Aici se învață înot.",
+    "Apa e caldă.",
+    "Atenție, pești!"
+   ],
+   "Cercul roșu tăiat interzice înotul.",
+   "🏊"
+  ],
+  [
+   "Lângă școală e un triunghi cu doi copii desenați. Cui îi spune mesajul?",
+   "șoferilor",
+   [
+    "copiilor",
+    "învățătoarelor",
+    "părinților de acasă"
+   ],
+   "Semnul îi atenționează pe șoferi să încetinească.",
+   "🚸"
+  ],
+  [
+   "Care semn NU interzice nimic?",
+   "P pe panou albastru",
+   [
+    "📵",
+    "🚯",
+    "🚭"
+   ],
+   "P ne arată parcarea, nu interzice.",
+   "🅿️"
+  ],
+  [
+   "Care semn interzice ceva?",
+   "🚳",
+   [
+    "🅿️",
+    "Ⓜ️",
+    "ℹ️"
+   ],
+   "Bicicleta tăiată: nu ai voie cu bicicleta."
+  ],
+  [
+   "Care semn NU e potrivit lângă un spital?",
+   "semnul cu claxonul permis",
+   [
+    "semnul cu telefonul tăiat",
+    "semnul P pentru parcare",
+    "semnul i pentru informații"
+   ],
+   "La spital avem nevoie de liniște.",
+   "🏥"
+  ],
+  [
+   "Ce au la fel semnele 📵, 🚯 și 🚭?",
+   "toate interzic ceva",
+   [
+    "toate arată un loc",
+    "toate atenționează",
+    "toate sunt litere"
+   ],
+   "Toate sunt tăiate: nu ai voie."
+  ],
+  [
+   "Ce au la fel semnele P, M și i?",
+   "sunt litere care arată un loc",
+   [
+    "toate interzic ceva",
+    "toate sunt triunghiuri",
+    "toate sunt pentru mașini"
+   ],
+   "Literele ne arată unde e parcarea, metroul, informațiile."
+  ],
+  [
+   "Ce semn NU e o literă?",
+   "crucea verde",
+   [
+    "P",
+    "M",
+    "i"
+   ],
+   "Crucea verde e un desen, pentru farmacie."
+  ],
+  [
+   "Mama spune: „Nu putem intra pe aici, e ușa de ieșire.” Ce scrie pe ușă?",
+   "Ieșire",
+   [
+    "Intrare",
+    "Farmacie",
+    "Informații"
+   ],
+   "Pe ușa cu Ieșire doar ieșim.",
+   "🚪"
+  ],
+  [
+   "Tu și bunicul ați ieșit de la metrou. Bunicul are nevoie de un medicament. Ce semn căutați?",
+   "crucea verde",
+   [
+    "semnul M",
+    "semnul P",
+    "triunghiul"
+   ],
+   "Medicamentele sunt la farmacie.",
+   "💊"
+  ],
+  [
+   "La semaforul pentru mașini e roșu. Ce se întâmplă cu semaforul pentru pietoni, de obicei?",
+   "omulețul e verde",
+   [
+    "omulețul e tot roșu",
+    "se stinge de tot",
+    "devine albastru"
+   ],
+   "Când mașinile stau, pietonii pot traversa.",
+   "🚦"
+  ],
+  [
+   "De ce semnele au puține cuvinte sau deloc?",
+   "ca să le înțelegem repede",
+   [
+    "ca să fie greu de citit",
+    "ca să le citim seara",
+    "ca să fie frumoase doar"
+   ],
+   "Semnul se înțelege repede, chiar de departe."
+  ],
+  [
+   "Cineva nu știe să citească. Poate înțelege semnul 🚭?",
+   "da, după desen",
+   [
+    "nu, deloc",
+    "doar dacă e scris mare",
+    "doar noaptea"
+   ],
+   "Desenul tăiat spune mesajul fără cuvinte.",
+   "🚭"
+  ],
+  [
+   "Rebus: 🚦 + 🦓. Unde suntem?",
+   "la trecerea de pietoni",
+   [
+    "în parcarea mare",
+    "la metrou",
+    "în farmacie"
+   ],
+   "Semaforul și dungile albe arată trecerea."
+  ],
+  [
+   "Rebus: 💊 + ✚ verde. Unde suntem?",
+   "la farmacie",
+   [
+    "la metrou",
+    "în parcare",
+    "la toaletă"
+   ],
+   "Pastilele și crucea verde arată farmacia."
+  ],
+  [
+   "Rebus: 🚗 + 🅿️. Ce facem?",
+   "lăsăm mașina în parcare",
+   [
+    "luăm metroul",
+    "cumpărăm medicamente",
+    "traversăm strada"
+   ],
+   "P înseamnă parcare."
+  ],
+  [
+   "Rebus: 🚇 + Ⓜ️. Ce facem?",
+   "mergem cu metroul",
+   [
+    "parcăm mașina",
+    "mergem la farmacie",
+    "mergem la toaletă"
+   ],
+   "M înseamnă metrou."
+  ],
+  [
+   "Rebus: primul sunet din „mere” 🍎 + primul sunet din „pere” 🍐. Ce litere obținem?",
+   "M și P",
+   [
+    "P și M",
+    "M și M",
+    "P și P"
+   ],
+   "Mere începe cu M, pere cu P."
+  ],
+  [
+   "Rebus: primul sunet din „pisică” 🐈 + primul sunet din „ac”. Ce silabă se formează?",
+   "pa",
+   [
+    "ap",
+    "pi",
+    "ca"
+   ],
+   "P + a = pa."
+  ],
+  [
+   "Ce semn ar pune bibliotecara, ca să fie liniște?",
+   "un telefon tăiat 📵",
+   [
+    "un semn P",
+    "un semn M",
+    "un triunghi cu copii"
+   ],
+   "Telefonul tăiat cere să nu vorbim la telefon.",
+   "📚"
+  ],
+  [
+   "Ce semn ar pune pădurarul la marginea pădurii?",
+   "gunoiul tăiat 🚯",
+   [
+    "semnul P albastru",
+    "semnul M roșu",
+    "semnul WC"
+   ],
+   "Pădurea trebuie păstrată curată.",
+   "🌲"
+  ],
+  [
+   "În ce ordine sunt culorile semaforului pentru mașini, de sus în jos?",
+   "roșu, galben, verde",
+   [
+    "verde, galben, roșu",
+    "galben, roșu, verde",
+    "roșu, verde, galben"
+   ],
+   "Sus e roșul, la mijloc galbenul, jos verdele.",
+   "🚦"
+  ],
+  [
+   "Semnul 🅿️ interzice parcarea.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "P ne arată locul unde putem parca."
+  ],
+  [
+   "Semnul 🚷 le spune pietonilor că nu au voie pe acolo.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Pietonul tăiat: nu ai voie.",
+   "🚷"
+  ],
+  [
+   "Un semn poate avea un mesaj fără să aibă niciun cuvânt.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Desenele spun mesajul."
+  ],
+  [
+   "Semnul cu triunghi ne interzice să intrăm.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Triunghiul ne atenționează: fii atent!"
+  ],
+  [
+   "Mergi la cinema. Ce semn respecți în sală?",
+   "📵",
+   [
+    "🅿️",
+    "Ⓜ️",
+    "🚸"
+   ],
+   "În sală nu folosim telefonul.",
+   "🎬"
+  ],
+  [
+   "Cu bicicleta, ajungi la o alee cu semnul 🚳. Ce faci?",
+   "cobor și împing bicicleta",
+   [
+    "merg mai repede",
+    "sun din clopoțel",
+    "parchez pe alee"
+   ],
+   "Semnul interzice mersul cu bicicleta.",
+   "🚲"
+  ],
+  [
+   "Ce semn se potrivește pe ușa cabinetului medical?",
+   "telefonul tăiat",
+   [
+    "semnul P",
+    "semnul M",
+    "triunghiul cu copii"
+   ],
+   "La doctor păstrăm liniștea.",
+   "🩺"
+  ],
+  [
+   "Ce semn se potrivește lângă un loc de joacă, pe stradă?",
+   "triunghiul cu copii",
+   [
+    "semnul M",
+    "crucea verde",
+    "semnul WC"
+   ],
+   "Șoferii trebuie să fie atenți la copii.",
+   "🛝"
+  ],
+  [
+   "Ce semn se potrivește într-o pădure, lângă un izvor?",
+   "gunoiul tăiat",
+   [
+    "litera M",
+    "litera P pe albastru",
+    "telefonul tăiat"
+   ],
+   "Natura trebuie păstrată curată.",
+   "🌲"
+  ],
+  [
+   "De ce semnele care interzic sunt roșii?",
+   "roșul se vede ușor și ne oprește",
+   [
+    "roșul e culoarea preferată",
+    "așa sunt mai ieftine",
+    "nu au alt motiv"
+   ],
+   "Roșul atrage atenția, ca la semafor."
+  ],
+  [
+   "Ce semn ar pune o farmacie lângă ușă, ca să fie găsită?",
+   "o cruce verde",
+   [
+    "un cerc roșu tăiat",
+    "un triunghi galben",
+    "litera M"
+   ],
+   "Crucea verde arată farmacia.",
+   "💊"
+  ],
+  [
+   "Dan vrea să intre în magazin pe ușa cu „Ieșire”. Ce îi spui?",
+   "Intră pe ușa cu „Intrare”.",
+   [
+    "Intră pe oricare ușă.",
+    "Nu mai intra deloc.",
+    "Intră pe fereastră."
+   ],
+   "Fiecare ușă are mesajul ei.",
+   "🚪"
+  ],
+  [
+   "Pe un semn e un triunghi cu un semn al exclamării. Ce îți spune?",
+   "Atenție, pericol!",
+   [
+    "Nu ai voie aici!",
+    "Aici e parcarea!",
+    "Aici e toaleta!"
+   ],
+   "Triunghiul atenționează.",
+   "⚠️"
+  ],
+  [
+   "Ce mesaj NU se potrivește cu semnul 🚭?",
+   "Aici poți fuma.",
+   [
+    "Fumatul interzis.",
+    "Nu fuma aici!",
+    "Aici nu se fumează."
+   ],
+   "Semnul interzice fumatul.",
+   "🚭"
+  ],
+  [
+   "Ce mesaj NU se potrivește cu semnul P?",
+   "Aici e metroul.",
+   [
+    "Aici e parcarea.",
+    "Aici lași mașina.",
+    "Loc pentru mașini."
+   ],
+   "P arată parcarea, nu metroul.",
+   "🅿️"
+  ],
+  [
+   "Ce mesaj NU se potrivește cu omulețul verde?",
+   "Stai pe loc!",
+   [
+    "Poți traversa.",
+    "Traversează cu atenție.",
+    "E rândul pietonilor."
+   ],
+   "Omulețul verde: putem traversa.",
+   "🚦"
+  ],
+  [
+   "Pe un tren e semnul 🚭. Unde nu ai voie să fumezi?",
+   "în tren",
+   [
+    "doar afară",
+    "doar în gară",
+    "doar pe peron"
+   ],
+   "Semnul e pe tren, deci regula e în tren.",
+   "🚂"
+  ],
+  [
+   "Rebus: primul sunet din „ușă” 🚪 + primul sunet din „nas” 👃. Ce silabă iese?",
+   "un",
+   [
+    "nu",
+    "uș",
+    "na"
+   ],
+   "U + n = un."
+  ],
+  [
+   "Rebus: primul sunet din „metrou” Ⓜ️ + primul sunet din „ac”. Ce silabă iese?",
+   "ma",
+   [
+    "am",
+    "me",
+    "mo"
+   ],
+   "M + a = ma."
+  ],
+  [
+   "Rebus: primul sunet din „parcare” 🅿️ + primul sunet din „ou” 🥚. Ce silabă iese?",
+   "po",
+   [
+    "op",
+    "pa",
+    "pu"
+   ],
+   "P + o = po."
+  ],
+  [
+   "Rebus: 🚗 + ⛔. Ce înțelegem?",
+   "Mașinile nu au voie.",
+   [
+    "Parcare pentru mașini.",
+    "Atenție, mașini!",
+    "Spălătorie de mașini."
+   ],
+   "Semnul care interzice + mașina."
+  ],
+  [
+   "Rebus: 🐕 + 🚫. Ce înțelegem?",
+   "Câinii nu au voie.",
+   [
+    "Aici sunt câini.",
+    "Hrănește câinii.",
+    "Plimbă câinele."
+   ],
+   "Semnul care interzice + câinele."
+  ],
+  [
+   "Elena vede semnul 🚸 lângă școală. Cine trebuie să fie mai atent?",
+   "șoferii mașinilor",
+   [
+    "doar elevii",
+    "doar profesorii",
+    "nimeni"
+   ],
+   "Triunghiul îi atenționează pe șoferi.",
+   "🚸"
+  ],
+  [
+   "La intrarea în metrou, Radu vede M și o săgeată ⬇️. Ce face?",
+   "coboară scările spre metrou",
+   [
+    "urcă pe acoperiș",
+    "caută o farmacie",
+    "parchează mașina"
+   ],
+   "Săgeata arată direcția spre metrou.",
+   "Ⓜ️"
+  ],
+  [
+   "Cum citești semnele 🚦🦓 împreună, ca propoziție?",
+   "Traversează aici, la semafor.",
+   [
+    "Parchează aici, lângă zebră.",
+    "Aici e grădina zoologică.",
+    "Nu traversa niciodată."
+   ],
+   "Semaforul și trecerea ne ajută să traversăm."
+  ],
+  [
+   "Semnele 📵 și 🚭 sunt amândouă semne care interzic.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Amândouă sunt tăiate."
+  ],
+  [
+   "Dacă nu vine nicio mașină, putem traversa la omulețul roșu.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Respectăm semaforul mereu.",
+   "🚦"
+  ]
+ ]
+}

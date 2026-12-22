@@ -81,6 +81,7 @@ export function verificaBanca(d, nume, lectii, { lungime = false } = {}) {
 }
 
 // materia din programă → materia din jocuri
+const LIMBI = new Set(['engleza', 'franceza', 'germana']);
 export const MATERIE_JOC = { 'limba-moderna': 'engleza', 'educatie-fizica': 'sport', 'joc-miscare': 'sport' };
 
 /** Indexul citit de jocuri: lecțiile cu bancă (clasa, materia din joc) și legătura lecțiilor animate / din catalog cu ele. */
@@ -106,6 +107,8 @@ export async function construiesteIndex() {
     const p = (a.programa || []).filter((x) => L[x]);
     if (!p.length) continue;
     for (const cheie of [a.id, a.catalog].filter(Boolean)) leg[cheie] = [...new Set([...(leg[cheie] || []), ...p])].sort();
+    // „limba modernă” din programă e predată în limba lecției animate (engleză, franceză sau germană): banca merge la jocurile acelei limbi
+    if (LIMBI.has(a.materie)) for (const x of p) if (lectii.get(x)?.materie === 'limba-moderna') L[x][1] = a.materie;
   }
   const ordonat = Object.fromEntries(Object.entries(leg).sort(([a], [b]) => (a < b ? -1 : 1)));
   return { lectii: L, leg: ordonat };

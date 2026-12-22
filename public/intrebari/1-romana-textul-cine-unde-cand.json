@@ -1,0 +1,1809 @@
+{
+ "id": "1-romana-textul-cine-unde-cand",
+ "titlu": "Înțelegem textul citit: personaje, loc, timp",
+ "clasa": 1,
+ "materie": "romana",
+ "usor": [
+  [
+   "„Vara, Maria și bunicul ei pescuiesc pe malul lacului.” Cine sunt personajele?",
+   "Maria și bunicul",
+   [
+    "Maria și mama",
+    "bunicul și peștii",
+    "Maria și bunica"
+   ],
+   "Personajele răspund la întrebarea: cine?",
+   "🎣"
+  ],
+  [
+   "„Vara, Maria și bunicul ei pescuiesc pe malul lacului.” Unde se petrece întâmplarea?",
+   "pe malul lacului",
+   [
+    "în parc",
+    "acasă",
+    "la școală"
+   ],
+   "Locul răspunde la întrebarea: unde?",
+   "🎣"
+  ],
+  [
+   "„Vara, Maria și bunicul ei pescuiesc pe malul lacului.” Când se petrece întâmplarea?",
+   "vara",
+   [
+    "iarna",
+    "noaptea",
+    "toamna"
+   ],
+   "Timpul răspunde la întrebarea: când?",
+   "🎣"
+  ],
+  [
+   "„Vara, Maria și bunicul ei pescuiesc pe malul lacului.” Ce fac ei?",
+   "pescuiesc",
+   [
+    "citesc",
+    "dorm",
+    "înoată"
+   ],
+   "Caută în text ce s-a întâmplat.",
+   "🎣"
+  ],
+  [
+   "„Iarna, Andrei se dă cu sania pe deal.” Cine este personajul?",
+   "Andrei",
+   [
+    "sania",
+    "dealul",
+    "tata"
+   ],
+   "Personajele răspund la întrebarea: cine?",
+   "🛷"
+  ],
+  [
+   "„Iarna, Andrei se dă cu sania pe deal.” Unde se petrece întâmplarea?",
+   "pe deal",
+   [
+    "în curte",
+    "pe lac",
+    "în parc"
+   ],
+   "Locul răspunde la întrebarea: unde?",
+   "🛷"
+  ],
+  [
+   "„Iarna, Andrei se dă cu sania pe deal.” Când se petrece întâmplarea?",
+   "iarna",
+   [
+    "vara",
+    "primăvara",
+    "toamna"
+   ],
+   "Timpul răspunde la întrebarea: când?",
+   "🛷"
+  ],
+  [
+   "„Iarna, Andrei se dă cu sania pe deal.” Ce face Andrei?",
+   "se dă cu sania",
+   [
+    "face un om de zăpadă",
+    "se dă cu patinele",
+    "aruncă cu bulgări"
+   ],
+   "Caută în text ce s-a întâmplat.",
+   "🛷"
+  ],
+  [
+   "„Dimineața, Ana merge la școală cu mama.” Cine sunt personajele?",
+   "Ana și mama",
+   [
+    "Ana și tata",
+    "mama și bunica",
+    "Ana și colegii"
+   ],
+   "Personajele răspund la întrebarea: cine?",
+   "🏫"
+  ],
+  [
+   "„Dimineața, Ana merge la școală cu mama.” Unde merg ele?",
+   "la școală",
+   [
+    "la piață",
+    "în parc",
+    "la bunici"
+   ],
+   "Locul răspunde la întrebarea: unde?",
+   "🏫"
+  ],
+  [
+   "„Dimineața, Ana merge la școală cu mama.” Când se petrece întâmplarea?",
+   "dimineața",
+   [
+    "seara",
+    "noaptea",
+    "la prânz"
+   ],
+   "Timpul răspunde la întrebarea: când?",
+   "🏫"
+  ],
+  [
+   "„Seara, pisica Miți doarme pe covor.” Cine este personajul?",
+   "pisica Miți",
+   [
+    "covorul",
+    "cățelul",
+    "Mihai"
+   ],
+   "Personajele răspund la întrebarea: cine?",
+   "🐈"
+  ],
+  [
+   "„Seara, pisica Miți doarme pe covor.” Unde se petrece întâmplarea?",
+   "pe covor",
+   [
+    "pe pat",
+    "în curte",
+    "sub masă"
+   ],
+   "Locul răspunde la întrebarea: unde?",
+   "🐈"
+  ],
+  [
+   "„Seara, pisica Miți doarme pe covor.” Când se petrece întâmplarea?",
+   "seara",
+   [
+    "dimineața",
+    "la prânz",
+    "vara"
+   ],
+   "Timpul răspunde la întrebarea: când?",
+   "🐈"
+  ],
+  [
+   "„Seara, pisica Miți doarme pe covor.” Ce face Miți?",
+   "doarme",
+   [
+    "mănâncă",
+    "se joacă",
+    "toarce"
+   ],
+   "Caută în text ce s-a întâmplat.",
+   "🐈"
+  ],
+  [
+   "„Toamna, bunicul culege mere în livadă.” Cine este personajul?",
+   "bunicul",
+   [
+    "bunica",
+    "merele",
+    "nepotul"
+   ],
+   "Personajele răspund la întrebarea: cine?",
+   "🍎"
+  ],
+  [
+   "„Toamna, bunicul culege mere în livadă.” Unde se petrece întâmplarea?",
+   "în livadă",
+   [
+    "în pădure",
+    "la piață",
+    "în grădină"
+   ],
+   "Locul răspunde la întrebarea: unde?",
+   "🍎"
+  ],
+  [
+   "„Toamna, bunicul culege mere în livadă.” Când se petrece întâmplarea?",
+   "toamna",
+   [
+    "iarna",
+    "primăvara",
+    "noaptea"
+   ],
+   "Timpul răspunde la întrebarea: când?",
+   "🍎"
+  ],
+  [
+   "„Toamna, bunicul culege mere în livadă.” Ce face bunicul?",
+   "culege mere",
+   [
+    "culege pere",
+    "plantează pomi",
+    "vinde mere"
+   ],
+   "Caută în text ce s-a întâmplat.",
+   "🍎"
+  ],
+  [
+   "„Duminică, Radu și tata joacă fotbal în parc.” Cine sunt personajele?",
+   "Radu și tata",
+   [
+    "Radu și mama",
+    "tata și bunicul",
+    "Radu și Dan"
+   ],
+   "Personajele răspund la întrebarea: cine?",
+   "⚽"
+  ],
+  [
+   "„Duminică, Radu și tata joacă fotbal în parc.” Unde se petrece întâmplarea?",
+   "în parc",
+   [
+    "la școală",
+    "acasă",
+    "pe stadion"
+   ],
+   "Locul răspunde la întrebarea: unde?",
+   "⚽"
+  ],
+  [
+   "„Duminică, Radu și tata joacă fotbal în parc.” Când se petrece întâmplarea?",
+   "duminică",
+   [
+    "luni",
+    "sâmbătă",
+    "aseară"
+   ],
+   "Timpul răspunde la întrebarea: când?",
+   "⚽"
+  ],
+  [
+   "Cum se numesc cei care fac ceva într-o poveste?",
+   "personaje",
+   [
+    "titluri",
+    "alineate",
+    "autori"
+   ],
+   "Personajele răspund la întrebarea: cine?"
+  ],
+  [
+   "Ce întrebare ne ajută să aflăm personajele?",
+   "Cine?",
+   [
+    "Unde?",
+    "Când?",
+    "Cum?"
+   ],
+   "Personajele răspund la: cine?"
+  ],
+  [
+   "Ce întrebare ne ajută să aflăm locul?",
+   "Unde?",
+   [
+    "Cine?",
+    "Când?",
+    "Ce?"
+   ],
+   "Locul răspunde la: unde?"
+  ],
+  [
+   "Ce întrebare ne ajută să aflăm timpul?",
+   "Când?",
+   [
+    "Unde?",
+    "Cine?",
+    "Ce?"
+   ],
+   "Timpul răspunde la: când?"
+  ],
+  [
+   "Ce cuvânt ne spune când?",
+   "dimineața",
+   [
+    "parcul",
+    "Ionuț",
+    "cățelul"
+   ],
+   "Dimineața arată timpul."
+  ],
+  [
+   "Ce cuvânt ne spune unde?",
+   "în pădure",
+   [
+    "iarna",
+    "seara",
+    "Maria"
+   ],
+   "În pădure arată locul."
+  ],
+  [
+   "Ce cuvânt ne spune când?",
+   "iarna",
+   [
+    "școala",
+    "Grivei",
+    "grădina"
+   ],
+   "Iarna arată timpul."
+  ],
+  [
+   "Ce cuvânt ne spune unde?",
+   "la bunici",
+   [
+    "ieri",
+    "noaptea",
+    "Ana"
+   ],
+   "La bunici arată locul."
+  ],
+  [
+   "Pot fi animalele personaje?",
+   "da, pot fi",
+   [
+    "nu, niciodată",
+    "doar câinii",
+    "doar în titlu"
+   ],
+   "Personajele pot fi oameni sau animale.",
+   "🐻"
+  ],
+  [
+   "Personajele pot fi și animale.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "De exemplu, cățelul Grivei.",
+   "🐶"
+  ],
+  [
+   "„În parc” ne spune când se petrece întâmplarea.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "În parc arată locul, nu timpul."
+  ],
+  [
+   "„Seara” ne spune când se petrece întâmplarea.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Seara arată timpul."
+  ],
+  [
+   "„Într-o dimineață de iarnă, Ionuț și cățelul Grivei au ieșit în parc. Ionuț a făcut un om de zăpadă. Grivei a fugit cu morcovul!” Cine sunt personajele?",
+   "Ionuț și Grivei",
+   [
+    "mama și tata",
+    "Bipo și Ana",
+    "Ionuț și mama"
+   ],
+   "Personajele răspund la întrebarea: cine?",
+   "⛄"
+  ],
+  [
+   "„Într-o dimineață de iarnă, Ionuț și cățelul Grivei au ieșit în parc. Ionuț a făcut un om de zăpadă. Grivei a fugit cu morcovul!” Unde se petrece povestea?",
+   "în parc",
+   [
+    "la școală",
+    "în pădure",
+    "acasă"
+   ],
+   "Locul răspunde la întrebarea: unde?",
+   "⛄"
+  ],
+  [
+   "„Într-o dimineață de iarnă, Ionuț și cățelul Grivei au ieșit în parc. Ionuț a făcut un om de zăpadă. Grivei a fugit cu morcovul!” Cu ce a fugit Grivei?",
+   "cu morcovul",
+   [
+    "cu fularul",
+    "cu căciula",
+    "cu mingea"
+   ],
+   "Caută în text ce s-a întâmplat.",
+   "🥕"
+  ],
+  [
+   "„Azi, Dan citește o carte în bibliotecă.” Cine este personajul?",
+   "Dan",
+   [
+    "cartea",
+    "mama",
+    "Dana"
+   ],
+   "Personajele răspund la întrebarea: cine?",
+   "📚"
+  ],
+  [
+   "„Azi, Dan citește o carte în bibliotecă.” Unde se petrece întâmplarea?",
+   "în bibliotecă",
+   [
+    "în parc",
+    "în curte",
+    "la mare"
+   ],
+   "Locul răspunde la întrebarea: unde?",
+   "📚"
+  ],
+  [
+   "„Azi, Dan citește o carte în bibliotecă.” Când se petrece întâmplarea?",
+   "azi",
+   [
+    "ieri",
+    "mâine",
+    "aseară"
+   ],
+   "Timpul răspunde la întrebarea: când?",
+   "📚"
+  ],
+  [
+   "„Azi, Dan citește o carte în bibliotecă.” Ce face Dan?",
+   "citește",
+   [
+    "scrie",
+    "desenează",
+    "doarme"
+   ],
+   "Caută în text ce s-a întâmplat.",
+   "📚"
+  ],
+  [
+   "„Primăvara, rândunica își face cuib sub streașină.” Cine este personajul?",
+   "rândunica",
+   [
+    "barza",
+    "vrabia",
+    "cocoșul"
+   ],
+   "Personajele răspund la întrebarea: cine?",
+   "🐦"
+  ],
+  [
+   "„Primăvara, rândunica își face cuib sub streașină.” Unde se petrece întâmplarea?",
+   "sub streașină",
+   [
+    "în pădure",
+    "pe lac",
+    "în copac"
+   ],
+   "Locul răspunde la întrebarea: unde?",
+   "🐦"
+  ],
+  [
+   "„Primăvara, rândunica își face cuib sub streașină.” Când se petrece întâmplarea?",
+   "primăvara",
+   [
+    "iarna",
+    "toamna",
+    "noaptea"
+   ],
+   "Timpul răspunde la întrebarea: când?",
+   "🐦"
+  ],
+  [
+   "„Primăvara, rândunica își face cuib sub streașină.” Ce face rândunica?",
+   "își face cuib",
+   [
+    "cântă",
+    "pleacă departe",
+    "doarme"
+   ],
+   "Caută în text ce s-a întâmplat.",
+   "🐦"
+  ],
+  [
+   "„La prânz, Sorin și bunica mănâncă supă în bucătărie.” Cine sunt personajele?",
+   "Sorin și bunica",
+   [
+    "Sorin și mama",
+    "bunica și bunicul",
+    "Sorin și sora lui"
+   ],
+   "Personajele răspund la întrebarea: cine?",
+   "🍲"
+  ],
+  [
+   "„La prânz, Sorin și bunica mănâncă supă în bucătărie.” Unde se petrece întâmplarea?",
+   "în bucătărie",
+   [
+    "în curte",
+    "la restaurant",
+    "în dormitor"
+   ],
+   "Locul răspunde la întrebarea: unde?",
+   "🍲"
+  ],
+  [
+   "„La prânz, Sorin și bunica mănâncă supă în bucătărie.” Când se petrece întâmplarea?",
+   "la prânz",
+   [
+    "dimineața",
+    "noaptea",
+    "seara"
+   ],
+   "Timpul răspunde la întrebarea: când?",
+   "🍲"
+  ],
+  [
+   "„La prânz, Sorin și bunica mănâncă supă în bucătărie.” Ce mănâncă ei?",
+   "supă",
+   [
+    "plăcintă",
+    "clătite",
+    "salată"
+   ],
+   "Caută în text ce s-a întâmplat.",
+   "🍲"
+  ],
+  [
+   "„Ieri, vaca Joiana a păscut pe pajiște.” Cine este personajul?",
+   "vaca Joiana",
+   [
+    "calul",
+    "oaia",
+    "ciobanul"
+   ],
+   "Personajele răspund la întrebarea: cine?",
+   "🐄"
+  ],
+  [
+   "„Ieri, vaca Joiana a păscut pe pajiște.” Unde se petrece întâmplarea?",
+   "pe pajiște",
+   [
+    "în grajd",
+    "în pădure",
+    "în curte"
+   ],
+   "Locul răspunde la întrebarea: unde?",
+   "🐄"
+  ],
+  [
+   "„Ieri, vaca Joiana a păscut pe pajiște.” Ce a făcut vaca?",
+   "a păscut",
+   [
+    "a dormit",
+    "a fugit",
+    "a mugit"
+   ],
+   "Caută în text ce s-a întâmplat.",
+   "🐄"
+  ],
+  [
+   "Ce cuvânt ne spune când?",
+   "mâine",
+   [
+    "grădina",
+    "Elena",
+    "bicicleta"
+   ],
+   "Mâine arată timpul."
+  ],
+  [
+   "Ce cuvânt ne spune unde?",
+   "la școală",
+   [
+    "vara",
+    "azi",
+    "Mihai"
+   ],
+   "La școală arată locul."
+  ],
+  [
+   "Care poate fi un personaj?",
+   "iepurașul",
+   [
+    "seara",
+    "în pădure",
+    "ieri"
+   ],
+   "Iepurașul poate face ceva într-o poveste.",
+   "🐰"
+  ],
+  [
+   "Care poate fi un personaj?",
+   "bunica",
+   [
+    "dimineața",
+    "pe deal",
+    "mâine"
+   ],
+   "Bunica poate face ceva într-o poveste."
+  ]
+ ],
+ "normal": [
+  [
+   "„Sâmbătă, Elena și fratele ei au mers la zoo. Acolo au văzut o girafă înaltă.” Cine sunt personajele?",
+   "Elena și fratele ei",
+   [
+    "Elena și sora ei",
+    "fratele și girafa",
+    "Elena și mama ei"
+   ],
+   "Personajele răspund la întrebarea: cine?",
+   "🦒"
+  ],
+  [
+   "„Sâmbătă, Elena și fratele ei au mers la zoo. Acolo au văzut o girafă înaltă.” Unde se petrece întâmplarea?",
+   "la grădina zoologică",
+   [
+    "la circ",
+    "în pădure",
+    "la ferma bunicului"
+   ],
+   "Locul răspunde la întrebarea: unde?",
+   "🦒"
+  ],
+  [
+   "„Sâmbătă, Elena și fratele ei au mers la zoo. Acolo au văzut o girafă înaltă.” Când se petrece întâmplarea?",
+   "sâmbătă",
+   [
+    "duminică",
+    "vineri",
+    "aseară"
+   ],
+   "Timpul răspunde la întrebarea: când?",
+   "🦒"
+  ],
+  [
+   "„Sâmbătă, Elena și fratele ei au mers la zoo. Acolo au văzut o girafă înaltă.” Ce au văzut acolo?",
+   "o girafă înaltă",
+   [
+    "un elefant mare",
+    "o maimuță mică",
+    "un urs brun"
+   ],
+   "Caută în text ce s-a întâmplat.",
+   "🦒"
+  ],
+  [
+   "„Aseară a plouat tare. Dimineața, Victor a sărit prin bălți cu cizmele lui verzi.” Cine este personajul?",
+   "Victor",
+   [
+    "ploaia",
+    "cizmele",
+    "mama lui Victor"
+   ],
+   "Personajele răspund la întrebarea: cine?",
+   "🌧️"
+  ],
+  [
+   "„Aseară a plouat tare. Dimineața, Victor a sărit prin bălți cu cizmele lui verzi.” Când a sărit Victor prin bălți?",
+   "dimineața",
+   [
+    "aseară",
+    "la prânz",
+    "noaptea"
+   ],
+   "Timpul răspunde la întrebarea: când?",
+   "🌧️"
+  ],
+  [
+   "„Aseară a plouat tare. Dimineața, Victor a sărit prin bălți cu cizmele lui verzi.” De ce erau bălți?",
+   "a plouat aseară",
+   [
+    "a nins mult",
+    "Victor a vărsat apă",
+    "s-a topit gheața"
+   ],
+   "Caută în text ce s-a întâmplat.",
+   "🌧️"
+  ],
+  [
+   "„Aseară a plouat tare. Dimineața, Victor a sărit prin bălți cu cizmele lui verzi.” Ce culoare aveau cizmele?",
+   "verzi",
+   [
+    "roșii",
+    "galbene",
+    "albastre"
+   ],
+   "Caută în text ce s-a întâmplat.",
+   "🌧️"
+  ],
+  [
+   "„În vacanța de vară, Ioana a fost la mare cu părinții. A construit un castel de nisip.” Cine sunt personajele?",
+   "Ioana și părinții",
+   [
+    "Ioana și bunicii",
+    "părinții și vecinii",
+    "Ioana și colegii"
+   ],
+   "Personajele răspund la întrebarea: cine?",
+   "🏖️"
+  ],
+  [
+   "„În vacanța de vară, Ioana a fost la mare cu părinții. A construit un castel de nisip.” Unde se petrece întâmplarea?",
+   "la mare",
+   [
+    "la munte",
+    "la bunici",
+    "la lac"
+   ],
+   "Locul răspunde la întrebarea: unde?",
+   "🏖️"
+  ],
+  [
+   "„În vacanța de vară, Ioana a fost la mare cu părinții. A construit un castel de nisip.” Când se petrece întâmplarea?",
+   "în vacanța de vară",
+   [
+    "în vacanța de iarnă",
+    "într-o zi de școală",
+    "de Crăciun"
+   ],
+   "Timpul răspunde la întrebarea: când?",
+   "🏖️"
+  ],
+  [
+   "„În vacanța de vară, Ioana a fost la mare cu părinții. A construit un castel de nisip.” Ce a construit Ioana?",
+   "un castel de nisip",
+   [
+    "o casă de lemn",
+    "un om de zăpadă",
+    "o barcă de hârtie"
+   ],
+   "Caută în text ce s-a întâmplat.",
+   "🏖️"
+  ],
+  [
+   "„Luni, la ora de desen, Matei a pictat un curcubeu. Doamna învățătoare l-a lăudat.” Cine sunt personajele?",
+   "Matei și învățătoarea",
+   [
+    "Matei și mama",
+    "Matei și colegul",
+    "învățătoarea și directorul"
+   ],
+   "Personajele răspund la întrebarea: cine?",
+   "🌈"
+  ],
+  [
+   "„Luni, la ora de desen, Matei a pictat un curcubeu. Doamna învățătoare l-a lăudat.” Unde se petrece întâmplarea?",
+   "la școală",
+   [
+    "acasă",
+    "în parc",
+    "la bunici"
+   ],
+   "Locul răspunde la întrebarea: unde?",
+   "🌈"
+  ],
+  [
+   "„Luni, la ora de desen, Matei a pictat un curcubeu. Doamna învățătoare l-a lăudat.” Când se petrece întâmplarea?",
+   "luni",
+   [
+    "marți",
+    "duminică",
+    "sâmbătă"
+   ],
+   "Timpul răspunde la întrebarea: când?",
+   "🌈"
+  ],
+  [
+   "„Luni, la ora de desen, Matei a pictat un curcubeu. Doamna învățătoare l-a lăudat.” Ce a pictat Matei?",
+   "un curcubeu",
+   [
+    "un soare",
+    "o floare",
+    "un nor"
+   ],
+   "Caută în text ce s-a întâmplat.",
+   "🌈"
+  ],
+  [
+   "„Primăvara, în pădure, ariciul s-a trezit din somn. Era foarte flămând.” Cine este personajul?",
+   "ariciul",
+   [
+    "ursul",
+    "iepurele",
+    "veverița"
+   ],
+   "Personajele răspund la întrebarea: cine?",
+   "🦔"
+  ],
+  [
+   "„Primăvara, în pădure, ariciul s-a trezit din somn. Era foarte flămând.” Unde se petrece întâmplarea?",
+   "în pădure",
+   [
+    "în livadă",
+    "în grădină",
+    "pe câmp"
+   ],
+   "Locul răspunde la întrebarea: unde?",
+   "🦔"
+  ],
+  [
+   "„Primăvara, în pădure, ariciul s-a trezit din somn. Era foarte flămând.” Când se petrece întâmplarea?",
+   "primăvara",
+   [
+    "iarna",
+    "toamna",
+    "vara"
+   ],
+   "Timpul răspunde la întrebarea: când?",
+   "🦔"
+  ],
+  [
+   "„Primăvara, în pădure, ariciul s-a trezit din somn. Era foarte flămând.” Cum era ariciul?",
+   "flămând",
+   [
+    "obosit",
+    "supărat",
+    "speriat"
+   ],
+   "Caută în text ce s-a întâmplat.",
+   "🦔"
+  ],
+  [
+   "„De Crăciun, Sara și bunica au împodobit bradul în sufragerie. În vârf au pus o stea.” Cine sunt personajele?",
+   "Sara și bunica",
+   [
+    "Sara și bunicul",
+    "bunica și mama",
+    "Sara și fratele"
+   ],
+   "Personajele răspund la întrebarea: cine?",
+   "🎄"
+  ],
+  [
+   "„De Crăciun, Sara și bunica au împodobit bradul în sufragerie. În vârf au pus o stea.” Unde se petrece întâmplarea?",
+   "în sufragerie",
+   [
+    "în bucătărie",
+    "în curte",
+    "în pădure"
+   ],
+   "Locul răspunde la întrebarea: unde?",
+   "🎄"
+  ],
+  [
+   "„De Crăciun, Sara și bunica au împodobit bradul în sufragerie. În vârf au pus o stea.” Când se petrece întâmplarea?",
+   "de Crăciun",
+   [
+    "de Paște",
+    "de ziua Sarei",
+    "vara"
+   ],
+   "Timpul răspunde la întrebarea: când?",
+   "🎄"
+  ],
+  [
+   "„De Crăciun, Sara și bunica au împodobit bradul în sufragerie. În vârf au pus o stea.” Ce au pus în vârful bradului?",
+   "o stea",
+   [
+    "un clopoțel",
+    "un glob roșu",
+    "o lumânare"
+   ],
+   "Caută în text ce s-a întâmplat.",
+   "🎄"
+  ],
+  [
+   "„Cățelul Rex a găsit un os în grădină.” Ce afirmație este adevărată?",
+   "Rex a găsit un os.",
+   [
+    "Rex a găsit o minge.",
+    "Rex e o pisică.",
+    "Osul era în casă."
+   ],
+   "Verificăm fiecare afirmație cu textul.",
+   "🦴"
+  ],
+  [
+   "„Mama a făcut clătite la micul dejun.” Ce afirmație este adevărată?",
+   "Mama a gătit dimineața.",
+   [
+    "Tata a făcut clătite.",
+    "Mama a făcut supă.",
+    "Clătitele erau la cină."
+   ],
+   "Micul dejun e dimineața.",
+   "🥞"
+  ],
+  [
+   "„Noaptea, bufnița vânează în pădure.” Ce afirmație este adevărată?",
+   "Bufnița vânează noaptea.",
+   [
+    "Bufnița doarme noaptea.",
+    "Bufnița e în oraș.",
+    "Vulpea vânează în pădure."
+   ],
+   "Textul spune: noaptea, în pădure.",
+   "🦉"
+  ],
+  [
+   "„Toamna, Mihai și bunicul au strâns struguri în vie.” Ce afirmație este falsă?",
+   "Mihai a strâns mere.",
+   [
+    "Bunicul a fost în vie.",
+    "Era toamnă.",
+    "Au strâns struguri."
+   ],
+   "Textul spune struguri, nu mere.",
+   "🍇"
+  ],
+  [
+   "„Vara, Maria și bunicul pescuiesc pe malul lacului.” Maria pescuiește cu mama.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Maria pescuiește cu bunicul.",
+   "🎣"
+  ],
+  [
+   "„Iarna, Andrei se dă cu sania pe deal.” Andrei se distrează iarna.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Textul spune: iarna, pe deal.",
+   "🛷"
+  ],
+  [
+   "„Duminică, Radu și tata joacă fotbal în parc.” Ei joacă fotbal la școală.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Ei joacă în parc.",
+   "⚽"
+  ],
+  [
+   "Ca să înțelegem un text, ne întrebăm: cine, unde, când și ce s-a întâmplat.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Aceste întrebări ne ajută să înțelegem."
+  ],
+  [
+   "Ce cuvinte ne arată timpul?",
+   "ieri, seara, vara",
+   [
+    "parc, casă, școală",
+    "Ana, Dan, Grivei",
+    "aleargă, sare, râde"
+   ],
+   "Ieri, seara, vara spun când."
+  ],
+  [
+   "Ce cuvinte ne arată locul?",
+   "în parc, acasă, la școală",
+   [
+    "ieri, mâine, azi",
+    "Ana, Dan, Grivei",
+    "roșu, mare, bun"
+   ],
+   "Acestea spun unde."
+  ],
+  [
+   "Ce cuvinte pot fi personaje?",
+   "Ana, bunicul, cățelul",
+   [
+    "ieri, mâine, azi",
+    "în parc, acasă",
+    "repede, încet, tare"
+   ],
+   "Personajele sunt oameni sau animale."
+  ],
+  [
+   "„Marți după-amiază, Ilinca și prietena ei, Ema, au mers cu bicicletele în parc. Ema a căzut, dar nu s-a lovit.” Cine sunt personajele?",
+   "Ilinca și Ema",
+   [
+    "Ilinca și mama",
+    "Ema și sora ei",
+    "Ilinca și Elena"
+   ],
+   "Personajele răspund la întrebarea: cine?",
+   "🚲"
+  ],
+  [
+   "„Marți după-amiază, Ilinca și prietena ei, Ema, au mers cu bicicletele în parc. Ema a căzut, dar nu s-a lovit.” Unde se petrece întâmplarea?",
+   "în parc",
+   [
+    "pe stradă",
+    "în curtea școlii",
+    "la bunici"
+   ],
+   "Locul răspunde la întrebarea: unde?",
+   "🚲"
+  ],
+  [
+   "„Marți după-amiază, Ilinca și prietena ei, Ema, au mers cu bicicletele în parc. Ema a căzut, dar nu s-a lovit.” Când se petrece întâmplarea?",
+   "marți după-amiază",
+   [
+    "marți dimineața",
+    "miercuri seara",
+    "duminică"
+   ],
+   "Timpul răspunde la întrebarea: când?",
+   "🚲"
+  ],
+  [
+   "„Marți după-amiază, Ilinca și prietena ei, Ema, au mers cu bicicletele în parc. Ema a căzut, dar nu s-a lovit.” Ce i s-a întâmplat Emei?",
+   "a căzut de pe bicicletă",
+   [
+    "și-a pierdut bicicleta",
+    "a câștigat o cursă",
+    "s-a lovit tare la cap"
+   ],
+   "Caută în text ce s-a întâmplat.",
+   "🚲"
+  ],
+  [
+   "„Într-o seară de iarnă, bunicul le-a spus nepoților o poveste lângă sobă. Afară viscolea.” Cine sunt personajele?",
+   "bunicul și nepoții",
+   [
+    "bunica și nepoții",
+    "bunicul și bunica",
+    "mama și copiii"
+   ],
+   "Personajele răspund la întrebarea: cine?",
+   "🔥"
+  ],
+  [
+   "„Într-o seară de iarnă, bunicul le-a spus nepoților o poveste lângă sobă. Afară viscolea.” Unde se petrece întâmplarea?",
+   "lângă sobă",
+   [
+    "în pădure",
+    "pe deal",
+    "în curte"
+   ],
+   "Locul răspunde la întrebarea: unde?",
+   "🔥"
+  ],
+  [
+   "„Într-o seară de iarnă, bunicul le-a spus nepoților o poveste lângă sobă. Afară viscolea.” Când se petrece întâmplarea?",
+   "într-o seară de iarnă",
+   [
+    "într-o dimineață de vară",
+    "într-o zi de toamnă",
+    "într-o noapte de vară"
+   ],
+   "Timpul răspunde la întrebarea: când?",
+   "🔥"
+  ],
+  [
+   "„Într-o seară de iarnă, bunicul le-a spus nepoților o poveste lângă sobă. Afară viscolea.” Ce vreme era afară?",
+   "viscolea",
+   [
+    "era soare",
+    "ploua încet",
+    "era cald"
+   ],
+   "Caută în text ce s-a întâmplat.",
+   "🔥"
+  ],
+  [
+   "„Joi, clasa a I-a a plecat în excursie la munte. Copiii au urcat până la o cabană.” Cine sunt personajele?",
+   "elevii clasei a I-a",
+   [
+    "părinții elevilor",
+    "turiștii străini",
+    "elevii clasei a IV-a"
+   ],
+   "Personajele răspund la întrebarea: cine?",
+   "⛰️"
+  ],
+  [
+   "„Joi, clasa a I-a a plecat în excursie la munte. Copiii au urcat până la o cabană.” Unde se petrece întâmplarea?",
+   "la munte",
+   [
+    "la mare",
+    "la muzeu",
+    "la circ"
+   ],
+   "Locul răspunde la întrebarea: unde?",
+   "⛰️"
+  ],
+  [
+   "„Joi, clasa a I-a a plecat în excursie la munte. Copiii au urcat până la o cabană.” Când se petrece întâmplarea?",
+   "joi",
+   [
+    "vineri",
+    "luni",
+    "duminică"
+   ],
+   "Timpul răspunde la întrebarea: când?",
+   "⛰️"
+  ],
+  [
+   "„Joi, clasa a I-a a plecat în excursie la munte. Copiii au urcat până la o cabană.” Până unde au urcat copiii?",
+   "până la o cabană",
+   [
+    "până la un lac",
+    "până în vârf",
+    "până la o peșteră"
+   ],
+   "Caută în text ce s-a întâmplat.",
+   "⛰️"
+  ],
+  [
+   "„În grădina bunicii, o buburuză s-a urcat pe o frunză. Era o zi caldă de vară.” Cine este personajul?",
+   "buburuza",
+   [
+    "bunica",
+    "albina",
+    "fluturele"
+   ],
+   "Personajele răspund la întrebarea: cine?",
+   "🐞"
+  ],
+  [
+   "„În grădina bunicii, o buburuză s-a urcat pe o frunză. Era o zi caldă de vară.” Unde se petrece întâmplarea?",
+   "în grădina bunicii",
+   [
+    "în pădure",
+    "în parcul orașului",
+    "pe câmp"
+   ],
+   "Locul răspunde la întrebarea: unde?",
+   "🐞"
+  ],
+  [
+   "„În grădina bunicii, o buburuză s-a urcat pe o frunză. Era o zi caldă de vară.” Când se petrece întâmplarea?",
+   "într-o zi de vară",
+   [
+    "într-o zi de iarnă",
+    "într-o seară de toamnă",
+    "noaptea"
+   ],
+   "Timpul răspunde la întrebarea: când?",
+   "🐞"
+  ],
+  [
+   "„În grădina bunicii, o buburuză s-a urcat pe o frunză. Era o zi caldă de vară.” Unde s-a urcat buburuza?",
+   "pe o frunză",
+   [
+    "pe o floare",
+    "pe gard",
+    "pe mâna bunicii"
+   ],
+   "Caută în text ce s-a întâmplat.",
+   "🐞"
+  ],
+  [
+   "„Ana și Dan au făcut un tort pentru mama, de 8 Martie.” De ce au făcut tortul?",
+   "pentru ziua mamei",
+   [
+    "pentru ziua lui Dan",
+    "pentru Crăciun",
+    "pentru serbarea clasei"
+   ],
+   "De 8 Martie sărbătorim mamele.",
+   "🎂"
+  ],
+  [
+   "„Ana și Dan au făcut un tort pentru mama, de 8 Martie.” Când se petrece întâmplarea?",
+   "de 8 Martie",
+   [
+    "de Crăciun",
+    "de ziua lui Dan",
+    "de 1 Iunie"
+   ],
+   "Timpul răspunde la întrebarea: când?",
+   "🎂"
+  ],
+  [
+   "„Pe drumul spre școală, Ioana a găsit un pisoi ud. L-a dus acasă.” Ce a găsit Ioana?",
+   "un pisoi ud",
+   [
+    "un cățel ud",
+    "o umbrelă",
+    "un ghiozdan"
+   ],
+   "Caută în text ce s-a întâmplat.",
+   "🐱"
+  ],
+  [
+   "„Pe drumul spre școală, Ioana a găsit un pisoi ud. L-a dus acasă.” Unde l-a găsit?",
+   "pe drumul spre școală",
+   [
+    "în curtea școlii",
+    "în fața blocului",
+    "în parcul din oraș"
+   ],
+   "Locul răspunde la întrebarea: unde?",
+   "🐱"
+  ],
+  [
+   "„Pe drumul spre școală, Ioana a găsit un pisoi ud. L-a dus acasă.” Ce vreme fusese, probabil?",
+   "ploaie",
+   [
+    "soare",
+    "ninsoare",
+    "arșiță"
+   ],
+   "Pisoiul era ud, deci plouase.",
+   "🐱"
+  ]
+ ],
+ "greu": [
+  [
+   "„Afară era totul alb. Copiii aruncau cu bulgări.” Când se petrece întâmplarea?",
+   "iarna",
+   [
+    "vara",
+    "toamna",
+    "primăvara"
+   ],
+   "Zăpada și bulgării ne arată că era iarnă.",
+   "❄️"
+  ],
+  [
+   "„Pe cer străluceau stelele și luna. Bunica a aprins lampa.” Când se petrece întâmplarea?",
+   "noaptea",
+   [
+    "dimineața",
+    "la prânz",
+    "după-amiaza"
+   ],
+   "Stelele și luna se văd noaptea.",
+   "🌙"
+  ],
+  [
+   "„Frunzele galbene cădeau din copaci. Păsările plecau spre țări calde.” Când se petrece întâmplarea?",
+   "toamna",
+   [
+    "vara",
+    "iarna",
+    "primăvara"
+   ],
+   "Frunzele galbene și păsările care pleacă arată toamna.",
+   "🍂"
+  ],
+  [
+   "„Au înflorit ghioceii. Berzele s-au întors în sat.” Când se petrece întâmplarea?",
+   "primăvara",
+   [
+    "toamna",
+    "iarna",
+    "vara"
+   ],
+   "Ghioceii și berzele arată primăvara.",
+   "🌼"
+  ],
+  [
+   "„Soarele ardea puternic. Copiii mâncau înghețată pe plajă.” Când se petrece întâmplarea?",
+   "vara",
+   [
+    "iarna",
+    "toamna",
+    "primăvara"
+   ],
+   "Căldura și plaja arată vara.",
+   "🍦"
+  ],
+  [
+   "„Soarele abia răsărea. Cocoșul a cântat: cucurigu!” Când se petrece întâmplarea?",
+   "dimineața",
+   [
+    "seara",
+    "noaptea",
+    "la amiază"
+   ],
+   "Răsăritul și cântecul cocoșului arată dimineața.",
+   "🐓"
+  ],
+  [
+   "„Doamna învățătoare a scris pe tablă. Elevii au deschis caietele.” Unde se petrece întâmplarea?",
+   "în clasă, la școală",
+   [
+    "la magazin",
+    "în parc",
+    "la bibliotecă"
+   ],
+   "Tabla, învățătoarea și elevii arată școala.",
+   "🏫"
+  ],
+  [
+   "„Copacii erau înalți. O veveriță sărea din creangă în creangă.” Unde se petrece întâmplarea?",
+   "în pădure",
+   [
+    "la mare",
+    "în oraș",
+    "la școală"
+   ],
+   "Copacii și veverița arată pădurea.",
+   "🐿️"
+  ],
+  [
+   "„Valurile loveau malul. Pescărușii zburau deasupra apei.” Unde se petrece întâmplarea?",
+   "la mare",
+   [
+    "la munte",
+    "în pădure",
+    "la bunici"
+   ],
+   "Valurile și pescărușii arată marea.",
+   "🌊"
+  ],
+  [
+   "„Am pus produsele în coș și am plătit la casă.” Unde se petrece întâmplarea?",
+   "la magazin",
+   [
+    "la școală",
+    "la doctor",
+    "în parc"
+   ],
+   "Coșul și plata arată magazinul.",
+   "🛒"
+  ],
+  [
+   "„Doctorul m-a ascultat la piept și mi-a dat un sirop.” Unde se petrece întâmplarea?",
+   "la cabinetul medical",
+   [
+    "la bibliotecă",
+    "la teatru",
+    "la grădiniță"
+   ],
+   "Doctorul lucrează la cabinet.",
+   "🩺"
+  ],
+  [
+   "„Am ales o carte de pe raft. Bibliotecara mi-a notat-o în fișă.” Unde se petrece întâmplarea?",
+   "la bibliotecă",
+   [
+    "la piață",
+    "la cofetărie",
+    "la gară"
+   ],
+   "Bibliotecara lucrează la bibliotecă.",
+   "📚"
+  ],
+  [
+   "„Lupul a bătut la ușă. Iezii nu i-au deschis. Capra s-a bucurat.” Cine sunt personajele?",
+   "lupul, iezii și capra",
+   [
+    "lupul și vulpea",
+    "capra și ursul",
+    "iezii și ursul"
+   ],
+   "Toți cei trei fac ceva în text.",
+   "🐐"
+  ],
+  [
+   "„Ursul a vrut pește. Vulpea l-a păcălit să-și bage coada în lac.” Cine sunt personajele?",
+   "ursul și vulpea",
+   [
+    "ursul și peștele",
+    "vulpea și lupul",
+    "lacul și ursul"
+   ],
+   "Ursul și vulpea fac ceva în text.",
+   "🦊"
+  ],
+  [
+   "„Tata i-a dăruit Ilincăi un cățel. Ilinca l-a numit Pufi.” Cine sunt personajele?",
+   "tata, Ilinca și Pufi",
+   [
+    "tata și mama",
+    "Ilinca și pisica",
+    "Pufi și bunica"
+   ],
+   "Tata, Ilinca și cățelul Pufi sunt personajele.",
+   "🐶"
+  ],
+  [
+   "„În prima zi de primăvară, Tudor și sora lui, Ana, au plantat flori în grădina bunicii. Apoi le-au udat. Bunica le-a dat plăcintă.” Cine NU este personaj?",
+   "mama",
+   [
+    "Tudor",
+    "Ana",
+    "bunica"
+   ],
+   "Mama nu apare în text.",
+   "🌷"
+  ],
+  [
+   "„În prima zi de primăvară, Tudor și sora lui, Ana, au plantat flori în grădina bunicii. Apoi le-au udat. Bunica le-a dat plăcintă.” Ce au făcut copiii după ce au plantat florile?",
+   "le-au udat",
+   [
+    "au mâncat plăcintă",
+    "au cules mere",
+    "au plecat acasă"
+   ],
+   "Textul spune: Apoi le-au udat.",
+   "🌷"
+  ],
+  [
+   "„În prima zi de primăvară, Tudor și sora lui, Ana, au plantat flori în grădina bunicii. Apoi le-au udat. Bunica le-a dat plăcintă.” Unde au plantat flori?",
+   "în grădina bunicii",
+   [
+    "în curtea școlii",
+    "în parcul din oraș",
+    "în grădina lor"
+   ],
+   "Locul răspunde la întrebarea: unde?",
+   "🌷"
+  ],
+  [
+   "„În prima zi de primăvară, Tudor și sora lui, Ana, au plantat flori în grădina bunicii. Apoi le-au udat. Bunica le-a dat plăcintă.” Ce titlu se potrivește?",
+   "Florile din grădina bunicii",
+   [
+    "Iarna la bunica",
+    "Tudor la școală",
+    "Plăcinta cu mere a mamei"
+   ],
+   "Textul e despre florile plantate la bunica."
+  ],
+  [
+   "„În prima zi de primăvară, Tudor și sora lui, Ana, au plantat flori în grădina bunicii. Apoi le-au udat. Bunica le-a dat plăcintă.” Ce afirmație este adevărată?",
+   "Ana este sora lui Tudor.",
+   [
+    "Ana este bunica lui Tudor.",
+    "Era o zi de toamnă.",
+    "Florile erau în parc."
+   ],
+   "Textul spune: sora lui, Ana."
+  ],
+  [
+   "„Vineri seara, Mara a citit o poveste fratelui ei mai mic, Luca. Luca a adormit înainte de final.” Cine a citit povestea?",
+   "Mara",
+   [
+    "Luca",
+    "mama",
+    "tata"
+   ],
+   "Mara a citit, Luca a ascultat.",
+   "📖"
+  ],
+  [
+   "„Vineri seara, Mara a citit o poveste fratelui ei mai mic, Luca. Luca a adormit înainte de final.” Când se petrece întâmplarea?",
+   "vineri seara",
+   [
+    "vineri dimineața",
+    "sâmbătă seara",
+    "duminică la prânz"
+   ],
+   "Timpul răspunde la întrebarea: când?",
+   "🌙"
+  ],
+  [
+   "„Vineri seara, Mara a citit o poveste fratelui ei mai mic, Luca. Luca a adormit înainte de final.” Ce afirmație este falsă?",
+   "Luca a ascultat toată povestea.",
+   [
+    "Luca este fratele Marei.",
+    "Mara a citit o poveste.",
+    "Luca a adormit."
+   ],
+   "Luca a adormit înainte de final."
+  ],
+  [
+   "„Vineri seara, Mara a citit o poveste fratelui ei mai mic, Luca. Luca a adormit înainte de final.” Unde se petrece, probabil, întâmplarea?",
+   "acasă",
+   [
+    "la școală",
+    "în parc",
+    "la magazin"
+   ],
+   "Seara, înainte de culcare, suntem acasă."
+  ],
+  [
+   "„Bunicul a ieșit la pescuit pe lac. Seara, s-a întors cu trei pești.” Care titlu se potrivește cel mai bine?",
+   "Bunicul la pescuit",
+   [
+    "Vara la mare",
+    "Peștele vorbitor",
+    "Bunica în grădină"
+   ],
+   "Titlul potrivit spune despre ce e tot textul.",
+   "🎣"
+  ],
+  [
+   "„Iepurașul și-a pierdut morcovul. Prietenii lui l-au ajutat să-l găsească.” Care titlu se potrivește cel mai bine?",
+   "Prietenii iepurașului",
+   [
+    "Grădina cu varză",
+    "Vulpea cea șireată",
+    "Morcovul uriaș"
+   ],
+   "Titlul potrivit spune despre ce e tot textul.",
+   "🐰"
+  ],
+  [
+   "„Ploua de trei zile. Copiii se jucau în casă. A patra zi a ieșit soarele.” Care titlu se potrivește cel mai bine?",
+   "A ieșit soarele",
+   [
+    "Zăpada din curte",
+    "Copiii la mare",
+    "Ziua de naștere"
+   ],
+   "Titlul potrivit spune despre ce e tot textul.",
+   "☀️"
+  ],
+  [
+   "„Pe pârtie, Ilinca a schiat toată ziua.” Întâmplarea se petrece, probabil, iarna.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Schiem iarna, pe zăpadă.",
+   "⛷️"
+  ],
+  [
+   "„Bunica a scos cozonacii din cuptor. În curte ningea.” Întâmplarea se petrece vara.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Ningea, deci era iarnă."
+  ],
+  [
+   "„La miezul nopții, toți dormeau.” Întâmplarea se petrece dimineața.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Miezul nopții este noaptea."
+  ],
+  [
+   "„Cocoșul și găina ciuguleau boabe în curte.” Personajele sunt doar oameni.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Personajele sunt cocoșul și găina.",
+   "🐓"
+  ],
+  [
+   "Ce întrebare NU ne ajută să aflăm locul?",
+   "Când?",
+   [
+    "Unde?",
+    "În ce loc?",
+    "Pe unde?"
+   ],
+   "Când? întreabă despre timp."
+  ],
+  [
+   "În textul „Ieri, la piață, mama a cumpărat roșii.”, ce cuvânt arată timpul?",
+   "ieri",
+   [
+    "la piață",
+    "mama",
+    "roșii"
+   ],
+   "Ieri arată când.",
+   "🍅"
+  ],
+  [
+   "În textul „Ieri, la piață, mama a cumpărat roșii.”, ce arată locul?",
+   "la piață",
+   [
+    "ieri",
+    "mama",
+    "roșii"
+   ],
+   "La piață arată unde.",
+   "🍅"
+  ],
+  [
+   "În textul „Ieri, la piață, mama a cumpărat roșii.”, cine este personajul?",
+   "mama",
+   [
+    "ieri",
+    "la piață",
+    "roșii"
+   ],
+   "Mama face ceva în text.",
+   "🍅"
+  ],
+  [
+   "„Era o noapte cu lună plină. În scorbura stejarului, bufnița Lulu și-a deschis ochii mari. Era vremea să plece la vânătoare.” Cine este personajul?",
+   "bufnița Lulu",
+   [
+    "stejarul",
+    "luna",
+    "veverița Lulu"
+   ],
+   "Personajele răspund la întrebarea: cine?",
+   "🦉"
+  ],
+  [
+   "„Era o noapte cu lună plină. În scorbura stejarului, bufnița Lulu și-a deschis ochii mari. Era vremea să plece la vânătoare.” Unde stătea Lulu?",
+   "în scorbura stejarului",
+   [
+    "în cuibul de pe casă",
+    "în podul casei",
+    "pe creanga bradului"
+   ],
+   "Locul răspunde la întrebarea: unde?",
+   "🦉"
+  ],
+  [
+   "„Era o noapte cu lună plină. În scorbura stejarului, bufnița Lulu și-a deschis ochii mari. Era vremea să plece la vânătoare.” Când se petrece întâmplarea?",
+   "noaptea",
+   [
+    "dimineața",
+    "la prânz",
+    "seara devreme"
+   ],
+   "Timpul răspunde la întrebarea: când?",
+   "🦉"
+  ],
+  [
+   "„Era o noapte cu lună plină. În scorbura stejarului, bufnița Lulu și-a deschis ochii mari. Era vremea să plece la vânătoare.” Ce urma să facă Lulu?",
+   "să plece la vânătoare",
+   [
+    "să se culce",
+    "să-și facă un cuib",
+    "să cânte lunii"
+   ],
+   "Caută în text ce s-a întâmplat.",
+   "🦉"
+  ],
+  [
+   "„În ultima zi de școală, Victor a primit o diplomă. Acasă, mama l-a îmbrățișat. Vacanța de vară abia începea.” Cine sunt personajele?",
+   "Victor și mama",
+   [
+    "Victor și învățătoarea",
+    "mama și tata",
+    "Victor și colegii"
+   ],
+   "Personajele răspund la întrebarea: cine?",
+   "🏅"
+  ],
+  [
+   "„În ultima zi de școală, Victor a primit o diplomă. Acasă, mama l-a îmbrățișat. Vacanța de vară abia începea.” Când se petrece întâmplarea?",
+   "la începutul verii",
+   [
+    "la începutul toamnei",
+    "în vacanța de iarnă",
+    "în prima zi de școală"
+   ],
+   "Timpul răspunde la întrebarea: când?",
+   "🏅"
+  ],
+  [
+   "„În ultima zi de școală, Victor a primit o diplomă. Acasă, mama l-a îmbrățișat. Vacanța de vară abia începea.” Unde a primit Victor diploma?",
+   "la școală",
+   [
+    "acasă",
+    "în tabără",
+    "la bunici"
+   ],
+   "Caută în text ce s-a întâmplat.",
+   "🏅"
+  ],
+  [
+   "„În ultima zi de școală, Victor a primit o diplomă. Acasă, mama l-a îmbrățișat. Vacanța de vară abia începea.” Ce afirmație este adevărată?",
+   "Mama s-a bucurat pentru Victor.",
+   [
+    "Victor a primit o minge.",
+    "Era prima zi de școală.",
+    "Tata l-a îmbrățișat."
+   ],
+   "Caută în text ce s-a întâmplat.",
+   "🏅"
+  ],
+  [
+   "„Toamna, veverița a adunat alune și le-a ascuns sub o rădăcină. Iarna, când a nins, a avut ce mânca.” Cine este personajul?",
+   "veverița",
+   [
+    "ariciul",
+    "ursul",
+    "iepurele"
+   ],
+   "Personajele răspund la întrebarea: cine?",
+   "🐿️"
+  ],
+  [
+   "„Toamna, veverița a adunat alune și le-a ascuns sub o rădăcină. Iarna, când a nins, a avut ce mânca.” Unde a ascuns alunele?",
+   "sub o rădăcină",
+   [
+    "în scorbură",
+    "sub zăpadă",
+    "în cuib"
+   ],
+   "Caută în text ce s-a întâmplat.",
+   "🐿️"
+  ],
+  [
+   "„Toamna, veverița a adunat alune și le-a ascuns sub o rădăcină. Iarna, când a nins, a avut ce mânca.” De ce a adunat alune toamna?",
+   "ca să aibă hrană iarna",
+   [
+    "ca să le dea prietenilor",
+    "ca să se joace cu ele",
+    "ca să le planteze"
+   ],
+   "Caută în text ce s-a întâmplat.",
+   "🐿️"
+  ],
+  [
+   "„Toamna, veverița a adunat alune și le-a ascuns sub o rădăcină. Iarna, când a nins, a avut ce mânca.” Când a mâncat alunele?",
+   "iarna",
+   [
+    "toamna",
+    "vara",
+    "primăvara"
+   ],
+   "Timpul răspunde la întrebarea: când?",
+   "🐿️"
+  ],
+  [
+   "„Ana s-a trezit, a mâncat și a plecat la școală.” Ce a făcut Ana mai întâi?",
+   "s-a trezit",
+   [
+    "a mâncat",
+    "a plecat la școală",
+    "a învățat"
+   ],
+   "Ordinea din text: s-a trezit, a mâncat, a plecat."
+  ],
+  [
+   "„Ana s-a trezit, a mâncat și a plecat la școală.” Ce a făcut Ana la urmă?",
+   "a plecat la școală",
+   [
+    "s-a trezit",
+    "a mâncat",
+    "s-a culcat"
+   ],
+   "Ultima acțiune din text este plecarea la școală."
+  ],
+  [
+   "„Mihai a udat roșiile. Tata a cosit iarba. Mama a cules flori.” Cine a cosit iarba?",
+   "tata",
+   [
+    "Mihai",
+    "mama",
+    "bunicul"
+   ],
+   "Textul spune: Tata a cosit iarba.",
+   "🌿"
+  ],
+  [
+   "„Mihai a udat roșiile. Tata a cosit iarba. Mama a cules flori.” Unde se petrece, probabil, întâmplarea?",
+   "în grădină",
+   [
+    "la școală",
+    "în bloc",
+    "la magazin"
+   ],
+   "Roșiile, iarba și florile sunt în grădină.",
+   "🌿"
+  ],
+  [
+   "Ce afirmație despre „Morcovul fugar” este adevărată?",
+   "Grivei a fugit cu morcovul.",
+   [
+    "Ionuț a fugit cu morcovul.",
+    "Povestea are loc vara.",
+    "Ionuț s-a supărat pe Grivei."
+   ],
+   "Ionuț a râs și a alergat după Grivei.",
+   "🥕"
+  ],
+  [
+   "De unde știm că în „Morcovul fugar” era iarnă?",
+   "era zăpadă și s-a făcut om de zăpadă",
+   [
+    "Grivei avea un fular",
+    "Ionuț mânca morcovi",
+    "era în parc"
+   ],
+   "Zăpada este un indiciu pentru iarnă.",
+   "⛄"
+  ],
+  [
+   "„Când s-a aprins lumina verde, mama și Dan au traversat strada.” Unde se petrece întâmplarea?",
+   "la trecerea de pietoni",
+   [
+    "în parcul din cartier",
+    "în curtea școlii",
+    "în sufrageria casei"
+   ],
+   "Lumina verde a semaforului e la trecerea de pietoni.",
+   "🚦"
+  ],
+  [
+   "„Elevii au aplaudat. Ana a recitat o poezie pe scenă, în rochia de serbare.” Unde se petrece întâmplarea?",
+   "la serbare",
+   [
+    "la piață",
+    "la doctor",
+    "la plajă"
+   ],
+   "Scena, rochia de serbare și aplauzele arată serbarea.",
+   "🎤"
+  ],
+  [
+   "„Pe drumul spre școală, Ioana a găsit un pisoi.” Ioana este personaj.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Ioana face ceva în text."
+  ]
+ ]
+}

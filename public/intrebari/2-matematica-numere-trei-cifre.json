@@ -1,0 +1,1677 @@
+{
+ "id": "2-matematica-numere-trei-cifre",
+ "titlu": "Numerele de trei cifre: sute, zeci, unități",
+ "clasa": 2,
+ "materie": "matematica",
+ "usor": [
+  [
+   "Câte sute are numărul 736?",
+   "7",
+   [
+    "6",
+    "3",
+    "8"
+   ],
+   "Prima cifră arată sutele, a doua zecile, a treia unitățile."
+  ],
+  [
+   "Câte unități are numărul 683?",
+   "3",
+   [
+    "8",
+    "6",
+    "2"
+   ],
+   "Prima cifră arată sutele, a doua zecile, a treia unitățile."
+  ],
+  [
+   "Câte sute are numărul 476?",
+   "4",
+   [
+    "6",
+    "7",
+    "3"
+   ],
+   "Prima cifră arată sutele, a doua zecile, a treia unitățile."
+  ],
+  [
+   "Câte sute are numărul 483?",
+   "4",
+   [
+    "8",
+    "3",
+    "5"
+   ],
+   "Prima cifră arată sutele, a doua zecile, a treia unitățile."
+  ],
+  [
+   "Câte sute are numărul 628?",
+   "6",
+   [
+    "8",
+    "2",
+    "7"
+   ],
+   "Prima cifră arată sutele, a doua zecile, a treia unitățile."
+  ],
+  [
+   "Câte unități are numărul 863?",
+   "3",
+   [
+    "6",
+    "8",
+    "5"
+   ],
+   "Prima cifră arată sutele, a doua zecile, a treia unitățile."
+  ],
+  [
+   "Câte sute are numărul 327?",
+   "3",
+   [
+    "2",
+    "7",
+    "5"
+   ],
+   "Prima cifră arată sutele, a doua zecile, a treia unitățile."
+  ],
+  [
+   "Câte zeci are numărul 915?",
+   "1",
+   [
+    "9",
+    "5",
+    "0"
+   ],
+   "Prima cifră arată sutele, a doua zecile, a treia unitățile."
+  ],
+  [
+   "Câte sute are numărul 514?",
+   "5",
+   [
+    "1",
+    "4",
+    "7"
+   ],
+   "Prima cifră arată sutele, a doua zecile, a treia unitățile."
+  ],
+  [
+   "Câte unități are numărul 324?",
+   "4",
+   [
+    "3",
+    "2",
+    "6"
+   ],
+   "Prima cifră arată sutele, a doua zecile, a treia unitățile."
+  ],
+  [
+   "Câte zeci are numărul 178?",
+   "7",
+   [
+    "8",
+    "1",
+    "6"
+   ],
+   "Prima cifră arată sutele, a doua zecile, a treia unitățile."
+  ],
+  [
+   "Câte sute are numărul 413?",
+   "4",
+   [
+    "3",
+    "1",
+    "6"
+   ],
+   "Prima cifră arată sutele, a doua zecile, a treia unitățile."
+  ],
+  [
+   "Câte unități are numărul 134?",
+   "4",
+   [
+    "3",
+    "1",
+    "6"
+   ],
+   "Prima cifră arată sutele, a doua zecile, a treia unitățile."
+  ],
+  [
+   "Câte sute are numărul 547?",
+   "5",
+   [
+    "7",
+    "4",
+    "6"
+   ],
+   "Prima cifră arată sutele, a doua zecile, a treia unitățile."
+  ],
+  [
+   "Ce număr are 2 sute, 4 zeci și 9 unități?",
+   "249",
+   [
+    "942",
+    "429",
+    "294"
+   ],
+   "Scriem cifrele în ordine: sute, zeci, unități: 249."
+  ],
+  [
+   "Ce număr are 3 sute, 2 zeci și 9 unități?",
+   "329",
+   [
+    "923",
+    "239",
+    "392"
+   ],
+   "Scriem cifrele în ordine: sute, zeci, unități: 329."
+  ],
+  [
+   "Ce număr are 9 sute, 7 zeci și 5 unități?",
+   "975",
+   [
+    "579",
+    "795",
+    "957"
+   ],
+   "Scriem cifrele în ordine: sute, zeci, unități: 975."
+  ],
+  [
+   "Ce număr are 8 sute, 4 zeci și 9 unități?",
+   "849",
+   [
+    "948",
+    "489",
+    "894"
+   ],
+   "Scriem cifrele în ordine: sute, zeci, unități: 849."
+  ],
+  [
+   "Ce număr are 8 sute, 5 zeci și 4 unități?",
+   "854",
+   [
+    "458",
+    "584",
+    "845"
+   ],
+   "Scriem cifrele în ordine: sute, zeci, unități: 854."
+  ],
+  [
+   "Ce număr are 2 sute, 4 zeci și 8 unități?",
+   "248",
+   [
+    "842",
+    "428",
+    "284"
+   ],
+   "Scriem cifrele în ordine: sute, zeci, unități: 248."
+  ],
+  [
+   "Ce număr are 9 sute, 5 zeci și 6 unități?",
+   "956",
+   [
+    "659",
+    "596",
+    "965"
+   ],
+   "Scriem cifrele în ordine: sute, zeci, unități: 956."
+  ],
+  [
+   "Ce număr are 6 sute, 1 zece și 2 unități?",
+   "612",
+   [
+    "216",
+    "162",
+    "621"
+   ],
+   "Scriem cifrele în ordine: sute, zeci, unități: 612."
+  ],
+  [
+   "Ce număr are 8 sute, 1 zece și 6 unități?",
+   "816",
+   [
+    "618",
+    "186",
+    "861"
+   ],
+   "Scriem cifrele în ordine: sute, zeci, unități: 816."
+  ],
+  [
+   "Ce număr are 5 sute, 7 zeci și 9 unități?",
+   "579",
+   [
+    "975",
+    "759",
+    "597"
+   ],
+   "Scriem cifrele în ordine: sute, zeci, unități: 579."
+  ],
+  [
+   "Ce număr are 4 sute, 8 zeci și 2 unități?",
+   "482",
+   [
+    "284",
+    "842",
+    "428"
+   ],
+   "Scriem cifrele în ordine: sute, zeci, unități: 482."
+  ],
+  [
+   "Ce număr are 6 sute, 9 zeci și 2 unități?",
+   "692",
+   [
+    "296",
+    "962",
+    "629"
+   ],
+   "Scriem cifrele în ordine: sute, zeci, unități: 692."
+  ],
+  [
+   "Ce număr are 2 sute, 9 zeci și 1 unitate?",
+   "291",
+   [
+    "192",
+    "921",
+    "219"
+   ],
+   "Scriem cifrele în ordine: sute, zeci, unități: 291."
+  ],
+  [
+   "Ce număr are 3 sute, 6 zeci și 8 unități?",
+   "368",
+   [
+    "863",
+    "638",
+    "386"
+   ],
+   "Scriem cifrele în ordine: sute, zeci, unități: 368."
+  ],
+  [
+   "400 + 90 + 3 = ?",
+   "493",
+   [
+    "394",
+    "520",
+    "439"
+   ],
+   "4 sute, 9 zeci și 3 unități fac 493."
+  ],
+  [
+   "700 + 30 + 2 = ?",
+   "732",
+   [
+    "237",
+    "750",
+    "723"
+   ],
+   "7 sute, 3 zeci și 2 unități fac 732."
+  ],
+  [
+   "700 + 50 + 1 = ?",
+   "751",
+   [
+    "157",
+    "760",
+    "715"
+   ],
+   "7 sute, 5 zeci și 1 unitate fac 751."
+  ],
+  [
+   "600 + 40 + 1 = ?",
+   "641",
+   [
+    "146",
+    "650",
+    "614"
+   ],
+   "6 sute, 4 zeci și 1 unitate fac 641."
+  ],
+  [
+   "900 + 50 + 6 = ?",
+   "956",
+   [
+    "659",
+    "1010",
+    "965"
+   ],
+   "9 sute, 5 zeci și 6 unități fac 956."
+  ],
+  [
+   "200 + 50 + 4 = ?",
+   "254",
+   [
+    "452",
+    "290",
+    "245"
+   ],
+   "2 sute, 5 zeci și 4 unități fac 254."
+  ],
+  [
+   "800 + 90 + 2 = ?",
+   "892",
+   [
+    "298",
+    "910",
+    "829"
+   ],
+   "8 sute, 9 zeci și 2 unități fac 892."
+  ],
+  [
+   "300 + 90 + 4 = ?",
+   "394",
+   [
+    "493",
+    "430",
+    "349"
+   ],
+   "3 sute, 9 zeci și 4 unități fac 394."
+  ],
+  [
+   "400 + 80 + 1 = ?",
+   "481",
+   [
+    "184",
+    "490",
+    "418"
+   ],
+   "4 sute, 8 zeci și 1 unitate fac 481."
+  ],
+  [
+   "800 + 60 + 3 = ?",
+   "863",
+   [
+    "368",
+    "890",
+    "836"
+   ],
+   "8 sute, 6 zeci și 3 unități fac 863."
+  ],
+  [
+   "Cum se citește numărul 672?",
+   "șase sute șaptezeci și doi",
+   [
+    "două sute șaptezeci și șase",
+    "șase sute douăzeci și șapte",
+    "șase sute optzeci și doi"
+   ],
+   "Citim întâi sutele, apoi zecile și unitățile."
+  ],
+  [
+   "Cum se citește numărul 397?",
+   "trei sute nouăzeci și șapte",
+   [
+    "șapte sute nouăzeci și trei",
+    "trei sute șaptezeci și nouă",
+    "patru sute șapte"
+   ],
+   "Citim întâi sutele, apoi zecile și unitățile."
+  ],
+  [
+   "Cum se citește numărul 832?",
+   "opt sute treizeci și doi",
+   [
+    "două sute treizeci și opt",
+    "opt sute douăzeci și trei",
+    "opt sute patruzeci și doi"
+   ],
+   "Citim întâi sutele, apoi zecile și unitățile."
+  ],
+  [
+   "Cum se citește numărul 178?",
+   "o sută șaptezeci și opt",
+   [
+    "opt sute șaptezeci și unu",
+    "o sută optzeci și șapte",
+    "o sută optzeci și opt"
+   ],
+   "Citim întâi sutele, apoi zecile și unitățile."
+  ],
+  [
+   "Cum se citește numărul 281?",
+   "două sute optzeci și unu",
+   [
+    "o sută optzeci și doi",
+    "două sute optsprezece",
+    "două sute nouăzeci și unu"
+   ],
+   "Citim întâi sutele, apoi zecile și unitățile."
+  ],
+  [
+   "Cum se citește numărul 876?",
+   "opt sute șaptezeci și șase",
+   [
+    "șase sute șaptezeci și opt",
+    "opt sute șaizeci și șapte",
+    "opt sute optzeci și șase"
+   ],
+   "Citim întâi sutele, apoi zecile și unitățile."
+  ],
+  [
+   "Cum se citește numărul 629?",
+   "șase sute douăzeci și nouă",
+   [
+    "nouă sute douăzeci și șase",
+    "șase sute nouăzeci și doi",
+    "șase sute treizeci și nouă"
+   ],
+   "Citim întâi sutele, apoi zecile și unitățile."
+  ],
+  [
+   "Cum se citește numărul 823?",
+   "opt sute douăzeci și trei",
+   [
+    "trei sute douăzeci și opt",
+    "opt sute treizeci și doi",
+    "opt sute treizeci și trei"
+   ],
+   "Citim întâi sutele, apoi zecile și unitățile."
+  ],
+  [
+   "Cum se citește numărul 825?",
+   "opt sute douăzeci și cinci",
+   [
+    "cinci sute douăzeci și opt",
+    "opt sute cincizeci și doi",
+    "opt sute treizeci și cinci"
+   ],
+   "Citim întâi sutele, apoi zecile și unitățile."
+  ],
+  [
+   "Cum se citește numărul 352?",
+   "trei sute cincizeci și doi",
+   [
+    "două sute cincizeci și trei",
+    "trei sute douăzeci și cinci",
+    "trei sute șaizeci și doi"
+   ],
+   "Citim întâi sutele, apoi zecile și unitățile."
+  ],
+  [
+   "Câte cifre are numărul 528?",
+   "3",
+   [
+    "2",
+    "4",
+    "5"
+   ],
+   "528 are cifrele 5, 2 și 8."
+  ],
+  [
+   "Care număr are trei cifre?",
+   "307",
+   [
+    "37",
+    "73",
+    "30"
+   ],
+   "Un număr cu trei cifre are sute, zeci și unități."
+  ],
+  [
+   "Care număr are trei cifre?",
+   "160",
+   [
+    "16",
+    "60",
+    "61"
+   ],
+   "160 are cifrele 1, 6 și 0."
+  ],
+  [
+   "În tabelul S Z U, ce înseamnă litera S?",
+   "sute",
+   [
+    "secunde",
+    "zeci",
+    "unități"
+   ],
+   "S = sute, Z = zeci, U = unități."
+  ],
+  [
+   "În tabelul S Z U, ce înseamnă litera U?",
+   "unități",
+   [
+    "sute",
+    "zeci",
+    "unu"
+   ],
+   "U vine de la unități."
+  ],
+  [
+   "Cifra din stânga unui număr de trei cifre arată…",
+   "sutele",
+   [
+    "zecile",
+    "unitățile",
+    "numărul de cifre"
+   ],
+   "Sutele stau în stânga, unitățile în dreapta."
+  ],
+  [
+   "În numărul 243, cifra 2 arată sutele.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "243 = 2 sute, 4 zeci, 3 unități."
+  ],
+  [
+   "În numărul 586, cifra 6 arată zecile.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Cifra 6 este ultima, deci arată unitățile."
+  ]
+ ],
+ "normal": [
+  [
+   "Cum se scrie cu cifre: patru sute opt?",
+   "408",
+   [
+    "48",
+    "480",
+    "418"
+   ],
+   "Când lipsesc zecile, scriem 0 pe locul zecilor."
+  ],
+  [
+   "Cum se scrie cu cifre: trei sute șase?",
+   "306",
+   [
+    "36",
+    "360",
+    "316"
+   ],
+   "Când lipsesc zecile, scriem 0 pe locul zecilor."
+  ],
+  [
+   "Cum se scrie cu cifre: patru sute unu?",
+   "401",
+   [
+    "41",
+    "410",
+    "411"
+   ],
+   "Când lipsesc zecile, scriem 0 pe locul zecilor."
+  ],
+  [
+   "Cum se scrie cu cifre: opt sute opt?",
+   "808",
+   [
+    "88",
+    "880",
+    "818"
+   ],
+   "Când lipsesc zecile, scriem 0 pe locul zecilor."
+  ],
+  [
+   "Cum se scrie cu cifre: nouă sute cinci?",
+   "905",
+   [
+    "95",
+    "950",
+    "915"
+   ],
+   "Când lipsesc zecile, scriem 0 pe locul zecilor."
+  ],
+  [
+   "Cum se scrie cu cifre: o sută nouă?",
+   "109",
+   [
+    "19",
+    "190",
+    "1009"
+   ],
+   "Când lipsesc zecile, scriem 0 pe locul zecilor."
+  ],
+  [
+   "Cum se scrie cu cifre: patru sute nouă?",
+   "409",
+   [
+    "49",
+    "490",
+    "419"
+   ],
+   "Când lipsesc zecile, scriem 0 pe locul zecilor."
+  ],
+  [
+   "Cum se scrie cu cifre: cinci sute nouă?",
+   "509",
+   [
+    "59",
+    "590",
+    "519"
+   ],
+   "Când lipsesc zecile, scriem 0 pe locul zecilor."
+  ],
+  [
+   "Cum se scrie cu cifre: două sute unu?",
+   "201",
+   [
+    "21",
+    "210",
+    "211"
+   ],
+   "Când lipsesc zecile, scriem 0 pe locul zecilor."
+  ],
+  [
+   "Cum se scrie cu cifre: două sute șapte?",
+   "207",
+   [
+    "27",
+    "270",
+    "217"
+   ],
+   "Când lipsesc zecile, scriem 0 pe locul zecilor."
+  ],
+  [
+   "Cum se scrie cu cifre: opt sute șaizeci?",
+   "860",
+   [
+    "86",
+    "806",
+    "861"
+   ],
+   "Când lipsesc unitățile, scriem 0 la sfârșit."
+  ],
+  [
+   "Cum se scrie cu cifre: șase sute cincizeci?",
+   "650",
+   [
+    "65",
+    "605",
+    "651"
+   ],
+   "Când lipsesc unitățile, scriem 0 la sfârșit."
+  ],
+  [
+   "Cum se scrie cu cifre: șapte sute nouăzeci?",
+   "790",
+   [
+    "79",
+    "709",
+    "791"
+   ],
+   "Când lipsesc unitățile, scriem 0 la sfârșit."
+  ],
+  [
+   "Cum se scrie cu cifre: șase sute douăzeci?",
+   "620",
+   [
+    "62",
+    "602",
+    "621"
+   ],
+   "Când lipsesc unitățile, scriem 0 la sfârșit."
+  ],
+  [
+   "Cum se scrie cu cifre: cinci sute optzeci?",
+   "580",
+   [
+    "58",
+    "508",
+    "581"
+   ],
+   "Când lipsesc unitățile, scriem 0 la sfârșit."
+  ],
+  [
+   "Cum se scrie cu cifre: șapte sute douăzeci?",
+   "720",
+   [
+    "72",
+    "702",
+    "721"
+   ],
+   "Când lipsesc unitățile, scriem 0 la sfârșit."
+  ],
+  [
+   "Cum se scrie cu cifre: două sute șaptezeci?",
+   "270",
+   [
+    "27",
+    "207",
+    "271"
+   ],
+   "Când lipsesc unitățile, scriem 0 la sfârșit."
+  ],
+  [
+   "Cum se scrie cu cifre: opt sute nouăzeci?",
+   "890",
+   [
+    "89",
+    "809",
+    "891"
+   ],
+   "Când lipsesc unitățile, scriem 0 la sfârșit."
+  ],
+  [
+   "Câte zeci are numărul 910?",
+   "1",
+   [
+    "2",
+    "10",
+    "0"
+   ],
+   "Prima cifră arată sutele, a doua zecile, a treia unitățile."
+  ],
+  [
+   "Câte unități are numărul 509?",
+   "9",
+   [
+    "0",
+    "1",
+    "14"
+   ],
+   "Prima cifră arată sutele, a doua zecile, a treia unitățile."
+  ],
+  [
+   "Câte unități are numărul 903?",
+   "3",
+   [
+    "9",
+    "0",
+    "1"
+   ],
+   "Prima cifră arată sutele, a doua zecile, a treia unitățile."
+  ],
+  [
+   "Câte zeci are numărul 140?",
+   "4",
+   [
+    "5",
+    "1",
+    "0"
+   ],
+   "Prima cifră arată sutele, a doua zecile, a treia unitățile."
+  ],
+  [
+   "Câte zeci are numărul 580?",
+   "8",
+   [
+    "5",
+    "9",
+    "13"
+   ],
+   "Prima cifră arată sutele, a doua zecile, a treia unitățile."
+  ],
+  [
+   "Câte unități are numărul 630?",
+   "0",
+   [
+    "1",
+    "3",
+    "6"
+   ],
+   "Prima cifră arată sutele, a doua zecile, a treia unitățile."
+  ],
+  [
+   "Câte zeci are numărul 540?",
+   "4",
+   [
+    "1",
+    "5",
+    "0"
+   ],
+   "Prima cifră arată sutele, a doua zecile, a treia unitățile."
+  ],
+  [
+   "Câte zeci are numărul 930?",
+   "3",
+   [
+    "9",
+    "1",
+    "4"
+   ],
+   "Prima cifră arată sutele, a doua zecile, a treia unitățile."
+  ],
+  [
+   "Câte unități are numărul 204?",
+   "4",
+   [
+    "5",
+    "2",
+    "0"
+   ],
+   "Prima cifră arată sutele, a doua zecile, a treia unitățile."
+  ],
+  [
+   "Câte zeci are numărul 230?",
+   "3",
+   [
+    "2",
+    "4",
+    "5"
+   ],
+   "Prima cifră arată sutele, a doua zecile, a treia unitățile."
+  ],
+  [
+   "388 = 300 + ? + 8",
+   "80",
+   [
+    "8",
+    "800",
+    "9"
+   ],
+   "388 = 300 + 80 + 8."
+  ],
+  [
+   "541 = 500 + 40 + ?",
+   "1",
+   [
+    "10",
+    "100",
+    "2"
+   ],
+   "541 = 500 + 40 + 1."
+  ],
+  [
+   "775 = 700 + ? + 5",
+   "70",
+   [
+    "7",
+    "700",
+    "8"
+   ],
+   "775 = 700 + 70 + 5."
+  ],
+  [
+   "824 = ? + 20 + 4",
+   "800",
+   [
+    "8",
+    "80",
+    "900"
+   ],
+   "824 = 800 + 20 + 4."
+  ],
+  [
+   "272 = ? + 70 + 2",
+   "200",
+   [
+    "2",
+    "20",
+    "300"
+   ],
+   "272 = 200 + 70 + 2."
+  ],
+  [
+   "463 = 400 + 60 + ?",
+   "3",
+   [
+    "30",
+    "300",
+    "4"
+   ],
+   "463 = 400 + 60 + 3."
+  ],
+  [
+   "252 = ? + 50 + 2",
+   "200",
+   [
+    "2",
+    "20",
+    "300"
+   ],
+   "252 = 200 + 50 + 2."
+  ],
+  [
+   "137 = 100 + 30 + ?",
+   "7",
+   [
+    "70",
+    "700",
+    "8"
+   ],
+   "137 = 100 + 30 + 7."
+  ],
+  [
+   "998 = 900 + 90 + ?",
+   "8",
+   [
+    "80",
+    "800",
+    "9"
+   ],
+   "998 = 900 + 90 + 8."
+  ],
+  [
+   "951 = 900 + ? + 1",
+   "50",
+   [
+    "5",
+    "500",
+    "6"
+   ],
+   "951 = 900 + 50 + 1."
+  ],
+  [
+   "Cum se citește numărul 750?",
+   "șapte sute cincizeci",
+   [
+    "șapte sute cinci",
+    "șaptezeci și cinci",
+    "opt sute cincizeci"
+   ],
+   "Când o cifră este 0, ea nu se citește."
+  ],
+  [
+   "Cum se citește numărul 603?",
+   "șase sute trei",
+   [
+    "șase sute treizeci",
+    "șaizeci și trei",
+    "șapte sute trei"
+   ],
+   "Când o cifră este 0, ea nu se citește."
+  ],
+  [
+   "Cum se citește numărul 407?",
+   "patru sute șapte",
+   [
+    "patru sute șaptezeci",
+    "patruzeci și șapte",
+    "cinci sute șapte"
+   ],
+   "Când o cifră este 0, ea nu se citește."
+  ],
+  [
+   "Cum se citește numărul 190?",
+   "o sută nouăzeci",
+   [
+    "o sută nouă",
+    "nouăsprezece",
+    "două sute nouăzeci"
+   ],
+   "Când o cifră este 0, ea nu se citește."
+  ],
+  [
+   "Cum se citește numărul 690?",
+   "șase sute nouăzeci",
+   [
+    "șase sute nouă",
+    "șaizeci și nouă",
+    "șapte sute nouăzeci"
+   ],
+   "Când o cifră este 0, ea nu se citește."
+  ],
+  [
+   "Cum se citește numărul 990?",
+   "nouă sute nouăzeci",
+   [
+    "nouă sute nouă",
+    "nouăzeci și nouă",
+    "opt sute nouăzeci"
+   ],
+   "Când o cifră este 0, ea nu se citește."
+  ],
+  [
+   "Cum se citește numărul 270?",
+   "două sute șaptezeci",
+   [
+    "două sute șapte",
+    "douăzeci și șapte",
+    "trei sute șaptezeci"
+   ],
+   "Când o cifră este 0, ea nu se citește."
+  ],
+  [
+   "Cum se citește numărul 804?",
+   "opt sute patru",
+   [
+    "opt sute patruzeci",
+    "optzeci și patru",
+    "nouă sute patru"
+   ],
+   "Când o cifră este 0, ea nu se citește."
+  ],
+  [
+   "Care este cifra zecilor în numărul 952?",
+   "5",
+   [
+    "9",
+    "2",
+    "6"
+   ],
+   "Prima cifră arată sutele, a doua zecile, a treia unitățile."
+  ],
+  [
+   "Care este cifra zecilor în numărul 839?",
+   "3",
+   [
+    "8",
+    "9",
+    "4"
+   ],
+   "Prima cifră arată sutele, a doua zecile, a treia unitățile."
+  ],
+  [
+   "Care este cifra zecilor în numărul 958?",
+   "5",
+   [
+    "9",
+    "8",
+    "6"
+   ],
+   "Prima cifră arată sutele, a doua zecile, a treia unitățile."
+  ],
+  [
+   "Care este cifra zecilor în numărul 374?",
+   "7",
+   [
+    "3",
+    "4",
+    "8"
+   ],
+   "Prima cifră arată sutele, a doua zecile, a treia unitățile."
+  ],
+  [
+   "Care este cel mai mic număr de trei cifre?",
+   "100",
+   [
+    "101",
+    "111",
+    "999"
+   ],
+   "Primul număr cu trei cifre este 100."
+  ],
+  [
+   "Care este cel mai mare număr de trei cifre?",
+   "999",
+   [
+    "1000",
+    "900",
+    "990"
+   ],
+   "După 999 vine 1000, care are patru cifre."
+  ],
+  [
+   "305 și 350 sunt același număr.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "305 are 0 zeci și 5 unități; 350 are 5 zeci și 0 unități."
+  ],
+  [
+   "În numărul 470, cifra unităților este 0.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "470 = 4 sute, 7 zeci, 0 unități."
+  ],
+  [
+   "Numărul „opt sute patru” se scrie 84.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Opt sute patru se scrie 804: punem 0 la zeci."
+  ],
+  [
+   "Ce cifră scriem pe locul zecilor în „șapte sute doi”?",
+   "0",
+   [
+    "2",
+    "7",
+    "1"
+   ],
+   "702: nu avem zeci, deci scriem 0."
+  ]
+ ],
+ "greu": [
+  [
+   "Care este cel mai mare număr scris cu cifrele 3, 7, 1, fiecare folosită o dată?",
+   "731",
+   [
+    "713",
+    "371",
+    "137"
+   ],
+   "Punem cea mai mare cifră la sute, apoi următoarea la zeci."
+  ],
+  [
+   "Care este cel mai mare număr scris cu cifrele 5, 2, 8, fiecare folosită o dată?",
+   "852",
+   [
+    "825",
+    "582",
+    "258"
+   ],
+   "Punem cea mai mare cifră la sute, apoi următoarea la zeci."
+  ],
+  [
+   "Care este cel mai mare număr scris cu cifrele 6, 4, 9, fiecare folosită o dată?",
+   "964",
+   [
+    "946",
+    "694",
+    "469"
+   ],
+   "Punem cea mai mare cifră la sute, apoi următoarea la zeci."
+  ],
+  [
+   "Care este cel mai mare număr scris cu cifrele 2, 9, 5, fiecare folosită o dată?",
+   "952",
+   [
+    "925",
+    "592",
+    "259"
+   ],
+   "Punem cea mai mare cifră la sute, apoi următoarea la zeci."
+  ],
+  [
+   "Care este cel mai mare număr scris cu cifrele 8, 1, 3, fiecare folosită o dată?",
+   "831",
+   [
+    "813",
+    "381",
+    "138"
+   ],
+   "Punem cea mai mare cifră la sute, apoi următoarea la zeci."
+  ],
+  [
+   "Care este cel mai mic număr de trei cifre scris cu cifrele 4, 0, 7, fiecare folosită o dată?",
+   "407",
+   [
+    "47",
+    "470",
+    "704"
+   ],
+   "0 nu poate sta la sute, așa că îl punem la zeci."
+  ],
+  [
+   "Care este cel mai mare număr scris cu cifrele 4, 0, 7, fiecare folosită o dată?",
+   "740",
+   [
+    "704",
+    "470",
+    "74"
+   ],
+   "Cea mai mare cifră la sute, iar 0 la unități."
+  ],
+  [
+   "Care este cel mai mic număr de trei cifre scris cu cifrele 6, 0, 2, fiecare folosită o dată?",
+   "206",
+   [
+    "26",
+    "260",
+    "602"
+   ],
+   "0 nu poate sta la sute, așa că îl punem la zeci."
+  ],
+  [
+   "Care este cel mai mare număr scris cu cifrele 6, 0, 2, fiecare folosită o dată?",
+   "620",
+   [
+    "602",
+    "260",
+    "62"
+   ],
+   "Cea mai mare cifră la sute, iar 0 la unități."
+  ],
+  [
+   "Care este cel mai mic număr de trei cifre scris cu cifrele 9, 0, 3, fiecare folosită o dată?",
+   "309",
+   [
+    "39",
+    "390",
+    "903"
+   ],
+   "0 nu poate sta la sute, așa că îl punem la zeci."
+  ],
+  [
+   "Care este cel mai mare număr scris cu cifrele 9, 0, 3, fiecare folosită o dată?",
+   "930",
+   [
+    "903",
+    "390",
+    "93"
+   ],
+   "Cea mai mare cifră la sute, iar 0 la unități."
+  ],
+  [
+   "Un număr are cifra sutelor 9, cifra zecilor cu 3 mai mică decât cea a sutelor și cifra unităților 2. Care este numărul?",
+   "962",
+   [
+    "1022",
+    "932",
+    "269"
+   ],
+   "Zecile: 9 − 3 = 6. Numărul: 962."
+  ],
+  [
+   "Un număr are cifra sutelor 6, cifra zecilor cu 2 mai mică decât cea a sutelor și cifra unităților 7. Care este numărul?",
+   "647",
+   [
+    "687",
+    "627",
+    "746"
+   ],
+   "Zecile: 6 − 2 = 4. Numărul: 647."
+  ],
+  [
+   "Un număr are cifra sutelor 5, cifra zecilor cu 2 mai mică decât cea a sutelor și cifra unităților 6. Care este numărul?",
+   "536",
+   [
+    "576",
+    "526",
+    "635"
+   ],
+   "Zecile: 5 − 2 = 3. Numărul: 536."
+  ],
+  [
+   "Un număr are cifra sutelor 5, cifra zecilor cu 1 mai mică decât cea a sutelor și cifra unităților 1. Care este numărul?",
+   "541",
+   [
+    "561",
+    "511",
+    "145"
+   ],
+   "Zecile: 5 − 1 = 4. Numărul: 541."
+  ],
+  [
+   "Un număr are cifra sutelor 6, cifra zecilor cu 2 mai mică decât cea a sutelor și cifra unităților 9. Care este numărul?",
+   "649",
+   [
+    "689",
+    "629",
+    "946"
+   ],
+   "Zecile: 6 − 2 = 4. Numărul: 649."
+  ],
+  [
+   "Un număr are cifra sutelor 2, cifra zecilor cu 1 mai mică decât cea a sutelor și cifra unităților 7. Care este numărul?",
+   "217",
+   [
+    "237",
+    "712",
+    "271"
+   ],
+   "Zecile: 2 − 1 = 1. Numărul: 217."
+  ],
+  [
+   "Un număr are cifra sutelor 7, cifra zecilor cu 2 mai mică decât cea a sutelor și cifra unităților 6. Care este numărul?",
+   "756",
+   [
+    "796",
+    "726",
+    "657"
+   ],
+   "Zecile: 7 − 2 = 5. Numărul: 756."
+  ],
+  [
+   "Un număr are cifra sutelor 7, cifra zecilor cu 1 mai mică decât cea a sutelor și cifra unităților 9. Care este numărul?",
+   "769",
+   [
+    "789",
+    "719",
+    "967"
+   ],
+   "Zecile: 7 − 1 = 6. Numărul: 769."
+  ],
+  [
+   "Ce număr formează 1 sută și 13 unități?",
+   "113",
+   [
+    "1013",
+    "131",
+    "213"
+   ],
+   "100 + 13 = 113."
+  ],
+  [
+   "Ce număr formează 8 sute și 72 de unități?",
+   "872",
+   [
+    "827",
+    "972",
+    "152"
+   ],
+   "800 + 72 = 872."
+  ],
+  [
+   "Ce număr formează 4 sute și 95 de unități?",
+   "495",
+   [
+    "459",
+    "595",
+    "135"
+   ],
+   "400 + 95 = 495."
+  ],
+  [
+   "Ce număr formează 6 sute și 93 de unități?",
+   "693",
+   [
+    "639",
+    "793",
+    "153"
+   ],
+   "600 + 93 = 693."
+  ],
+  [
+   "Ce număr formează 8 sute și 34 de unități?",
+   "834",
+   [
+    "843",
+    "934",
+    "114"
+   ],
+   "800 + 34 = 834."
+  ],
+  [
+   "Ce număr formează 3 sute și 46 de unități?",
+   "346",
+   [
+    "364",
+    "446",
+    "76"
+   ],
+   "300 + 46 = 346."
+  ],
+  [
+   "Ce număr formează 5 sute și 25 de unități?",
+   "525",
+   [
+    "552",
+    "625",
+    "75"
+   ],
+   "500 + 25 = 525."
+  ],
+  [
+   "Ce număr formează 1 sută și 50 de unități?",
+   "150",
+   [
+    "1050",
+    "105",
+    "250"
+   ],
+   "100 + 50 = 150."
+  ],
+  [
+   "Mărim cu 1 cifra unităților a numărului 222. Ce număr obținem?",
+   "223",
+   [
+    "232",
+    "322",
+    "333"
+   ],
+   "Cifra unităților crește cu 1, deci numărul crește cu 1."
+  ],
+  [
+   "Mărim cu 1 cifra sutelor a numărului 365. Ce număr obținem?",
+   "465",
+   [
+    "375",
+    "366",
+    "476"
+   ],
+   "Cifra sutelor crește cu 1, deci numărul crește cu 100."
+  ],
+  [
+   "Mărim cu 1 cifra zecilor a numărului 567. Ce număr obținem?",
+   "577",
+   [
+    "667",
+    "568",
+    "678"
+   ],
+   "Cifra zecilor crește cu 1, deci numărul crește cu 10."
+  ],
+  [
+   "Mărim cu 1 cifra zecilor a numărului 163. Ce număr obținem?",
+   "173",
+   [
+    "164",
+    "263",
+    "274"
+   ],
+   "Cifra zecilor crește cu 1, deci numărul crește cu 10."
+  ],
+  [
+   "Mărim cu 1 cifra unităților a numărului 484. Ce număr obținem?",
+   "485",
+   [
+    "494",
+    "584",
+    "595"
+   ],
+   "Cifra unităților crește cu 1, deci numărul crește cu 1."
+  ],
+  [
+   "Mărim cu 1 cifra zecilor a numărului 558. Ce număr obținem?",
+   "568",
+   [
+    "658",
+    "559",
+    "669"
+   ],
+   "Cifra zecilor crește cu 1, deci numărul crește cu 10."
+  ],
+  [
+   "Mărim cu 1 cifra zecilor a numărului 746. Ce număr obținem?",
+   "756",
+   [
+    "747",
+    "846",
+    "857"
+   ],
+   "Cifra zecilor crește cu 1, deci numărul crește cu 10."
+  ],
+  [
+   "Mărim cu 1 cifra zecilor a numărului 652. Ce număr obținem?",
+   "662",
+   [
+    "653",
+    "752",
+    "763"
+   ],
+   "Cifra zecilor crește cu 1, deci numărul crește cu 10."
+  ],
+  [
+   "Cum descompunem numărul 837?",
+   "8 sute, 3 zeci, 7 unități",
+   [
+    "7 sute, 3 zeci, 8 unități",
+    "3 sute, 8 zeci, 7 unități",
+    "8 sute, 7 zeci, 3 unități"
+   ],
+   "Prima cifră arată sutele, a doua zecile, a treia unitățile."
+  ],
+  [
+   "Cum descompunem numărul 319?",
+   "3 sute, 1 zece, 9 unități",
+   [
+    "9 sute, 1 zece, 3 unități",
+    "1 sută, 3 zeci, 9 unități",
+    "3 sute, 9 zeci, 1 unitate"
+   ],
+   "Prima cifră arată sutele, a doua zecile, a treia unitățile."
+  ],
+  [
+   "Cum descompunem numărul 329?",
+   "3 sute, 2 zeci, 9 unități",
+   [
+    "9 sute, 2 zeci, 3 unități",
+    "2 sute, 3 zeci, 9 unități",
+    "3 sute, 9 zeci, 2 unități"
+   ],
+   "Prima cifră arată sutele, a doua zecile, a treia unitățile."
+  ],
+  [
+   "Cum descompunem numărul 934?",
+   "9 sute, 3 zeci, 4 unități",
+   [
+    "4 sute, 3 zeci, 9 unități",
+    "3 sute, 9 zeci, 4 unități",
+    "9 sute, 4 zeci, 3 unități"
+   ],
+   "Prima cifră arată sutele, a doua zecile, a treia unitățile."
+  ],
+  [
+   "Cum descompunem numărul 849?",
+   "8 sute, 4 zeci, 9 unități",
+   [
+    "9 sute, 4 zeci, 8 unități",
+    "4 sute, 8 zeci, 9 unități",
+    "8 sute, 9 zeci, 4 unități"
+   ],
+   "Prima cifră arată sutele, a doua zecile, a treia unitățile."
+  ],
+  [
+   "Cum descompunem numărul 845?",
+   "8 sute, 4 zeci, 5 unități",
+   [
+    "5 sute, 4 zeci, 8 unități",
+    "4 sute, 8 zeci, 5 unități",
+    "8 sute, 5 zeci, 4 unități"
+   ],
+   "Prima cifră arată sutele, a doua zecile, a treia unitățile."
+  ],
+  [
+   "Cum descompunem numărul 395?",
+   "3 sute, 9 zeci, 5 unități",
+   [
+    "5 sute, 9 zeci, 3 unități",
+    "9 sute, 3 zeci, 5 unități",
+    "3 sute, 5 zeci, 9 unități"
+   ],
+   "Prima cifră arată sutele, a doua zecile, a treia unitățile."
+  ],
+  [
+   "Cum descompunem numărul 852?",
+   "8 sute, 5 zeci, 2 unități",
+   [
+    "2 sute, 5 zeci, 8 unități",
+    "5 sute, 8 zeci, 2 unități",
+    "8 sute, 2 zeci, 5 unități"
+   ],
+   "Prima cifră arată sutele, a doua zecile, a treia unitățile."
+  ],
+  [
+   "Cum descompunem numărul 195?",
+   "1 sută, 9 zeci, 5 unități",
+   [
+    "5 sute, 9 zeci, 1 unitate",
+    "9 sute, 1 zece, 5 unități",
+    "1 sută, 5 zeci, 9 unități"
+   ],
+   "Prima cifră arată sutele, a doua zecile, a treia unitățile."
+  ],
+  [
+   "Cel mai mic număr de trei cifre cu toate cifrele la fel este…",
+   "111",
+   [
+    "100",
+    "222",
+    "101"
+   ],
+   "Cifrele trebuie să fie egale și diferite de 0: 111."
+  ],
+  [
+   "Cel mai mare număr de trei cifre cu cifra zecilor 0 este…",
+   "909",
+   [
+    "990",
+    "999",
+    "900"
+   ],
+   "Sute 9, zeci 0, unități 9: 909."
+  ],
+  [
+   "Câte numere de trei cifre au cifra sutelor 4 și cifra zecilor 5?",
+   "10",
+   [
+    "9",
+    "1",
+    "100"
+   ],
+   "450, 451, …, 459: zece numere."
+  ],
+  [
+   "Tata are 3 bancnote de 100 de lei, 4 de 10 lei și 6 monede de 1 leu. Câți lei are?",
+   "346",
+   [
+    "643",
+    "364",
+    "3406"
+   ],
+   "300 + 40 + 6 = 346.",
+   "💰"
+  ],
+  [
+   "Ana are 2 cutii cu câte 100 de mărgele, 5 pungi cu câte 10 și 7 mărgele separate. Câte mărgele are?",
+   "257",
+   [
+    "752",
+    "275",
+    "2507"
+   ],
+   "200 + 50 + 7 = 257.",
+   "📿"
+  ],
+  [
+   "În sală sunt 6 rânduri de câte 100 de scaune și încă 8 scaune. Câte scaune sunt?",
+   "608",
+   [
+    "68",
+    "680",
+    "6008"
+   ],
+   "600 + 8 = 608: la zeci punem 0.",
+   "🪑"
+  ],
+  [
+   "Un număr are 7 sute și 15 unități. Care este numărul?",
+   "715",
+   [
+    "7015",
+    "751",
+    "157"
+   ],
+   "700 + 15 = 715."
+  ],
+  [
+   "Ce număr are 4 sute, 12 zeci și 0 unități?",
+   "520",
+   [
+    "4120",
+    "412",
+    "420"
+   ],
+   "12 zeci = 1 sută și 2 zeci, deci 5 sute și 2 zeci: 520."
+  ],
+  [
+   "Numărul 640 are 64 de zeci în total.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "6 sute = 60 de zeci, plus 4 zeci: 64 de zeci."
+  ],
+  [
+   "În numărul 909, cifrele sutelor și unităților sunt egale.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Sute 9, unități 9."
+  ],
+  [
+   "Numărul 1000 are trei cifre.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "1000 are patru cifre."
+  ],
+  [
+   "În numărul 380, cifra 8 arată 8 unități.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Cifra 8 stă pe locul zecilor: 8 zeci."
+  ]
+ ]
+}
