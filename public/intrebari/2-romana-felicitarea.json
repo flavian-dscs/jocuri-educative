@@ -1,0 +1,1538 @@
+{
+ "id": "2-romana-felicitarea",
+ "titlu": "Felicitarea",
+ "clasa": 2,
+ "materie": "romana",
+ "usor": [
+  [
+   "Ce parte a felicitării este: Dragă bunico,",
+   "adresarea",
+   [
+    "urarea",
+    "încheierea",
+    "semnătura"
+   ],
+   "La început scriem cui îi scriem: adresarea, urmată de virgulă."
+  ],
+  [
+   "Ce parte a felicitării este: La mulți ani! Îți doresc multă sănătate!",
+   "urarea",
+   [
+    "adresarea",
+    "încheierea",
+    "semnătura"
+   ],
+   "Ce îi dorim cuiva este urarea."
+  ],
+  [
+   "Ce parte a felicitării este: Te iubesc mult!",
+   "încheierea",
+   [
+    "adresarea",
+    "urarea",
+    "semnătura"
+   ],
+   "Înainte de semnătură: formula de încheiere."
+  ],
+  [
+   "Ce parte a felicitării este: Nepoata ta, Irina",
+   "semnătura",
+   [
+    "adresarea",
+    "urarea",
+    "încheierea"
+   ],
+   "La sfârșit: numele celui care scrie."
+  ],
+  [
+   "Ce parte a felicitării este: Stimată doamnă învățătoare,",
+   "adresarea",
+   [
+    "urarea",
+    "încheierea",
+    "semnătura"
+   ],
+   "La început scriem cui îi scriem: adresarea, urmată de virgulă."
+  ],
+  [
+   "Ce parte a felicitării este: Vă doresc un Crăciun fericit!",
+   "urarea",
+   [
+    "adresarea",
+    "încheierea",
+    "semnătura"
+   ],
+   "Ce îi dorim cuiva este urarea."
+  ],
+  [
+   "Ce parte a felicitării este: Cu respect,",
+   "încheierea",
+   [
+    "adresarea",
+    "urarea",
+    "semnătura"
+   ],
+   "Înainte de semnătură: formula de încheiere."
+  ],
+  [
+   "Ce parte a felicitării este: Andrei",
+   "semnătura",
+   [
+    "adresarea",
+    "urarea",
+    "încheierea"
+   ],
+   "La sfârșit: numele celui care scrie."
+  ],
+  [
+   "Ce parte a felicitării este: Dragă mamă,",
+   "adresarea",
+   [
+    "urarea",
+    "încheierea",
+    "semnătura"
+   ],
+   "La început scriem cui îi scriem: adresarea, urmată de virgulă."
+  ],
+  [
+   "Ce parte a felicitării este: Paște fericit și multă bucurie!",
+   "urarea",
+   [
+    "adresarea",
+    "încheierea",
+    "semnătura"
+   ],
+   "Ce îi dorim cuiva este urarea."
+  ],
+  [
+   "Ce parte a felicitării este: Cu drag,",
+   "încheierea",
+   [
+    "adresarea",
+    "urarea",
+    "semnătura"
+   ],
+   "Înainte de semnătură: formula de încheiere."
+  ],
+  [
+   "Ce parte a felicitării este: Fiul tău, Mihai",
+   "semnătura",
+   [
+    "adresarea",
+    "urarea",
+    "încheierea"
+   ],
+   "La sfârșit: numele celui care scrie."
+  ],
+  [
+   "Se apropie Crăciunul. Ce urare scriem?",
+   "Crăciun fericit!",
+   [
+    "Paște fericit!",
+    "Poftă bună la masă!",
+    "Drum bun la mare!"
+   ],
+   "De Crăciun urăm: Crăciun fericit!"
+  ],
+  [
+   "Vine Paștele. Ce urare scriem?",
+   "Paște fericit!",
+   [
+    "Crăciun fericit!",
+    "Noapte bună!",
+    "Somn ușor!"
+   ],
+   "De Paște urăm: Paște fericit!"
+  ],
+  [
+   "E ziua de naștere a bunicii. Ce urare scriem?",
+   "La mulți ani!",
+   [
+    "Paște fericit!",
+    "Drum bun!",
+    "Somn ușor!"
+   ],
+   "De ziua cuiva și de Anul Nou urăm: La mulți ani!"
+  ],
+  [
+   "Vine Anul Nou. Ce urare scriem?",
+   "La mulți ani!",
+   [
+    "Paște fericit!",
+    "Poftă bună!",
+    "Noapte bună!"
+   ],
+   "De ziua cuiva și de Anul Nou urăm: La mulți ani!"
+  ],
+  [
+   "Colegul tău împlinește 8 ani. Ce urare scriem?",
+   "La mulți ani!",
+   [
+    "Crăciun fericit!",
+    "Drum bun!",
+    "Poftă bună!"
+   ],
+   "De ziua cuiva și de Anul Nou urăm: La mulți ani!"
+  ],
+  [
+   "E 25 decembrie. Ce urare scriem?",
+   "Crăciun fericit!",
+   [
+    "Paște fericit!",
+    "Somn ușor, dragilor!",
+    "Drum bun la mare!"
+   ],
+   "De Crăciun urăm: Crăciun fericit!"
+  ],
+  [
+   "Ce desen se potrivește pe o felicitare de Crăciun?",
+   "un brad împodobit",
+   [
+    "un ou încondeiat",
+    "o umbrelă",
+    "o minge de plajă"
+   ],
+   "Desenul trebuie să se potrivească sărbătorii."
+  ],
+  [
+   "Ce desen se potrivește pe o felicitare de Paște?",
+   "un ou încondeiat",
+   [
+    "un brad împodobit",
+    "un om de zăpadă",
+    "frunze uscate"
+   ],
+   "Desenul trebuie să se potrivească sărbătorii."
+  ],
+  [
+   "Ce desen se potrivește pe o felicitare de 8 Martie?",
+   "un buchet de flori",
+   [
+    "un om de zăpadă",
+    "un brad împodobit",
+    "frunze uscate"
+   ],
+   "Desenul trebuie să se potrivească sărbătorii."
+  ],
+  [
+   "Ce desen se potrivește pe o felicitare de ziua de naștere?",
+   "un tort cu lumânări",
+   [
+    "un ou încondeiat",
+    "un brad împodobit",
+    "o umbrelă"
+   ],
+   "Desenul trebuie să se potrivească sărbătorii."
+  ],
+  [
+   "Care cuvânt sună la fel, la sfârșit, cu fericit?",
+   "împodobit",
+   [
+    "strălucitor",
+    "brăduleț",
+    "sărbătoare"
+   ],
+   "Fericit – împodobit: sună la fel la sfârșit, ca în versuri."
+  ],
+  [
+   "Care cuvânt sună la fel, la sfârșit, cu floare?",
+   "soare",
+   [
+    "flori",
+    "frunze",
+    "grădină"
+   ],
+   "Floare – soare: sună la fel la sfârșit, ca în versuri."
+  ],
+  [
+   "Care cuvânt sună la fel, la sfârșit, cu sănătate?",
+   "toate",
+   [
+    "bucurie",
+    "zile",
+    "fericire"
+   ],
+   "Sănătate – toate: sună la fel la sfârșit, ca în versuri."
+  ],
+  [
+   "Care cuvânt sună la fel, la sfârșit, cu Crăciun?",
+   "bun",
+   [
+    "brad",
+    "colind",
+    "zăpadă"
+   ],
+   "Crăciun – bun: sună la fel la sfârșit, ca în versuri."
+  ],
+  [
+   "E Crăciunul și îi scrii verișorului. Ce urare scriem?",
+   "Crăciun fericit!",
+   [
+    "Paște fericit!",
+    "Drum bun la mare!",
+    "Somn ușor, vere!"
+   ],
+   "De Crăciun urăm: Crăciun fericit!"
+  ],
+  [
+   "Bunicul împlinește 70 de ani. Ce urare scriem?",
+   "La mulți ani!",
+   [
+    "Paște fericit!",
+    "Drum bun!",
+    "Poftă bună!"
+   ],
+   "De ziua cuiva și de Anul Nou urăm: La mulți ani!"
+  ],
+  [
+   "Iepurașul aduce ouă roșii. Ce urare scriem?",
+   "Paște fericit!",
+   [
+    "Crăciun fericit!",
+    "Noapte bună!",
+    "Drum bun!"
+   ],
+   "De Paște urăm: Paște fericit!"
+  ],
+  [
+   "Doamna învățătoare are ziua de naștere. Ce urare scriem?",
+   "La mulți ani!",
+   [
+    "Paște fericit!",
+    "Somn ușor!",
+    "Poftă bună!"
+   ],
+   "De ziua cuiva și de Anul Nou urăm: La mulți ani!"
+  ],
+  [
+   "Moș Crăciun vine cu daruri. Ce urare scriem?",
+   "Crăciun fericit!",
+   [
+    "Paște fericit!",
+    "Poftă bună la masă!",
+    "Noapte bună, Moșule!"
+   ],
+   "De Crăciun urăm: Crăciun fericit!"
+  ],
+  [
+   "Sora ta împlinește 5 ani. Ce urare scriem?",
+   "La mulți ani!",
+   [
+    "Crăciun fericit!",
+    "Drum bun!",
+    "Noapte bună!"
+   ],
+   "De ziua cuiva și de Anul Nou urăm: La mulți ani!"
+  ],
+  [
+   "Ce parte a felicitării este: Dragă tată,",
+   "adresarea",
+   [
+    "urarea",
+    "încheierea",
+    "semnătura"
+   ],
+   "La început scriem cui îi scriem: adresarea, urmată de virgulă."
+  ],
+  [
+   "Ce parte a felicitării este: Crăciun fericit și daruri multe!",
+   "urarea",
+   [
+    "adresarea",
+    "încheierea",
+    "semnătura"
+   ],
+   "Ce îi dorim cuiva este urarea."
+  ],
+  [
+   "Ce parte a felicitării este: Cu dragoste,",
+   "încheierea",
+   [
+    "adresarea",
+    "urarea",
+    "semnătura"
+   ],
+   "Înainte de semnătură: formula de încheiere."
+  ],
+  [
+   "Ce parte a felicitării este: Fiica ta, Elena",
+   "semnătura",
+   [
+    "adresarea",
+    "urarea",
+    "încheierea"
+   ],
+   "La sfârșit: numele celui care scrie."
+  ],
+  [
+   "Ce transmitem printr-o felicitare?",
+   "urări",
+   [
+    "întrebări",
+    "certuri",
+    "teme"
+   ],
+   "Prin felicitare transmitem urări."
+  ],
+  [
+   "Ce urare scriem de ziua unui prieten?",
+   "La mulți ani!",
+   [
+    "Drum bun!",
+    "Somn ușor!",
+    "Poftă bună!"
+   ],
+   "De ziua cuiva: La mulți ani!"
+  ],
+  [
+   "Ce scriem la sfârșitul felicitării?",
+   "semnătura",
+   [
+    "titlul",
+    "adresarea",
+    "data nașterii"
+   ],
+   "La sfârșit semnăm."
+  ],
+  [
+   "Ce scriem la începutul felicitării?",
+   "adresarea",
+   [
+    "semnătura",
+    "încheierea",
+    "titlul"
+   ],
+   "Întâi cui îi scriem: Dragă bunico,"
+  ],
+  [
+   "Ce semn punem după adresare?",
+   "virgula",
+   [
+    "punctul",
+    "semnul întrebării",
+    "două puncte"
+   ],
+   "Dragă bunico, cu virgulă."
+  ],
+  [
+   "Ce parte a felicitării este La mulți ani!?",
+   "urarea",
+   [
+    "semnătura",
+    "adresarea",
+    "încheierea"
+   ],
+   "La mulți ani este o urare."
+  ],
+  [
+   "Pe lângă text, ce mai are o felicitare?",
+   "un desen potrivit",
+   [
+    "o hartă",
+    "un tabel",
+    "o problemă de matematică"
+   ],
+   "Felicitarea are și un desen."
+  ],
+  [
+   "Câte părți are textul felicitării?",
+   "patru",
+   [
+    "două",
+    "trei",
+    "șase"
+   ],
+   "Adresarea, urarea, încheierea, semnătura."
+  ],
+  [
+   "O felicitare poate avea urarea în versuri.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Brăduțul e împodobit, vă doresc Crăciun fericit!"
+  ],
+  [
+   "De Paște urăm Crăciun fericit.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "De Paște urăm: Paște fericit!"
+  ],
+  [
+   "Cu ce începe adresarea pentru mama?",
+   "Dragă mamă,",
+   [
+    "Cu drag,",
+    "Te iubesc!",
+    "La mulți ani!"
+   ],
+   "Adresarea: cui îi scriem."
+  ],
+  [
+   "Ce se potrivește pe o felicitare?",
+   "un desen frumos",
+   [
+    "o pată de cerneală",
+    "o listă de cumpărături",
+    "o temă"
+   ],
+   "Felicitarea are un desen potrivit."
+  ],
+  [
+   "Felicitarea se dăruiește.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "O dăm celui pe care îl sărbătorim."
+  ],
+  [
+   "Ce urare scriem de Crăciun?",
+   "Crăciun fericit!",
+   [
+    "Paște fericit!",
+    "Poftă bună la masă!",
+    "Drum bun la mare!"
+   ],
+   "De Crăciun: Crăciun fericit!"
+  ]
+ ],
+ "normal": [
+  [
+   "Ce parte a felicitării este: Dragă Ioana,",
+   "adresarea",
+   [
+    "urarea",
+    "încheierea",
+    "semnătura"
+   ],
+   "La început scriem cui îi scriem: adresarea, urmată de virgulă."
+  ],
+  [
+   "Ce parte a felicitării este: La mulți ani și să crești mare!",
+   "urarea",
+   [
+    "adresarea",
+    "încheierea",
+    "semnătura"
+   ],
+   "Ce îi dorim cuiva este urarea."
+  ],
+  [
+   "Ce parte a felicitării este: Te pup!",
+   "încheierea",
+   [
+    "adresarea",
+    "urarea",
+    "semnătura"
+   ],
+   "Înainte de semnătură: formula de încheiere."
+  ],
+  [
+   "Ce parte a felicitării este: Colegul tău, Dan",
+   "semnătura",
+   [
+    "adresarea",
+    "urarea",
+    "încheierea"
+   ],
+   "La sfârșit: numele celui care scrie."
+  ],
+  [
+   "Ce parte a felicitării este: Dragi bunici,",
+   "adresarea",
+   [
+    "urarea",
+    "încheierea",
+    "semnătura"
+   ],
+   "La început scriem cui îi scriem: adresarea, urmată de virgulă."
+  ],
+  [
+   "Ce parte a felicitării este: Un An Nou cu bucurii!",
+   "urarea",
+   [
+    "adresarea",
+    "încheierea",
+    "semnătura"
+   ],
+   "Ce îi dorim cuiva este urarea."
+  ],
+  [
+   "Ce parte a felicitării este: Vă iubim!",
+   "încheierea",
+   [
+    "adresarea",
+    "urarea",
+    "semnătura"
+   ],
+   "Înainte de semnătură: formula de încheiere."
+  ],
+  [
+   "Ce parte a felicitării este: Nepoții voștri",
+   "semnătura",
+   [
+    "adresarea",
+    "urarea",
+    "încheierea"
+   ],
+   "La sfârșit: numele celui care scrie."
+  ],
+  [
+   "Mama își serbează ziua de naștere. Ce urare scriem?",
+   "La mulți ani!",
+   [
+    "Paște fericit!",
+    "Noapte bună!",
+    "Drum bun!"
+   ],
+   "De ziua cuiva și de Anul Nou urăm: La mulți ani!"
+  ],
+  [
+   "Pictăm ouă pentru sărbătoare și facem cozonac. Ce urare scriem?",
+   "Paște fericit!",
+   [
+    "Crăciun fericit!",
+    "Poftă bună!",
+    "Drum bun!"
+   ],
+   "De Paște urăm: Paște fericit!"
+  ],
+  [
+   "Împodobim bradul și cântăm colinde. Ce urare scriem?",
+   "Crăciun fericit!",
+   [
+    "Paște fericit!",
+    "Noapte bună, copii!",
+    "Poftă bună la masă!"
+   ],
+   "De Crăciun urăm: Crăciun fericit!"
+  ],
+  [
+   "Prietena ta are ziua numelui. Ce urare scriem?",
+   "La mulți ani!",
+   [
+    "Paște fericit!",
+    "Somn ușor!",
+    "Drum bun!"
+   ],
+   "De ziua cuiva și de Anul Nou urăm: La mulți ani!"
+  ],
+  [
+   "Ce desen se potrivește pe o felicitare de Ziua Mamei?",
+   "un buchet de flori",
+   [
+    "un om de zăpadă",
+    "un brad împodobit",
+    "o minge de plajă"
+   ],
+   "Desenul trebuie să se potrivească sărbătorii."
+  ],
+  [
+   "Ce desen se potrivește pe o felicitare de Anul Nou?",
+   "artificii pe cer",
+   [
+    "un ou încondeiat",
+    "o minge de plajă",
+    "frunze uscate"
+   ],
+   "Desenul trebuie să se potrivească sărbătorii."
+  ],
+  [
+   "Care cuvânt sună la fel, la sfârșit, cu iubire?",
+   "fericire",
+   [
+    "iubesc",
+    "dragoste",
+    "inimioară"
+   ],
+   "Iubire – fericire: sună la fel la sfârșit, ca în versuri."
+  ],
+  [
+   "Care cuvânt sună la fel, la sfârșit, cu primăvară?",
+   "afară",
+   [
+    "floare",
+    "ghiocel",
+    "martie"
+   ],
+   "Primăvară – afară: sună la fel la sfârșit, ca în versuri."
+  ],
+  [
+   "Care cuvânt sună la fel, la sfârșit, cu ouă?",
+   "nouă",
+   [
+    "ou",
+    "iepuraș",
+    "cozonac"
+   ],
+   "Ouă – nouă: sună la fel la sfârșit, ca în versuri."
+  ],
+  [
+   "Care cuvânt sună la fel, la sfârșit, cu zăpadă?",
+   "stradă",
+   [
+    "ninsoare",
+    "omătul",
+    "fulgișori"
+   ],
+   "Zăpadă – stradă: sună la fel la sfârșit, ca în versuri."
+  ],
+  [
+   "Mergem la biserică în noaptea de Înviere. Ce urare scriem?",
+   "Paște fericit!",
+   [
+    "Crăciun fericit!",
+    "Poftă bună!",
+    "Drum bun!"
+   ],
+   "De Paște urăm: Paște fericit!"
+  ],
+  [
+   "În noaptea de 31 decembrie așteptăm Anul Nou. Ce urare scriem?",
+   "La mulți ani!",
+   [
+    "Paște fericit!",
+    "Drum bun!",
+    "Poftă bună!"
+   ],
+   "De ziua cuiva și de Anul Nou urăm: La mulți ani!"
+  ],
+  [
+   "Vecinul tău, Matei, are ziua lui. Ce urare scriem?",
+   "La mulți ani!",
+   [
+    "Paște fericit!",
+    "Noapte bună!",
+    "Drum bun!"
+   ],
+   "De ziua cuiva și de Anul Nou urăm: La mulți ani!"
+  ],
+  [
+   "Colindăm la vecini în Ajunul Crăciunului. Ce urare scriem?",
+   "Crăciun fericit!",
+   [
+    "Paște fericit!",
+    "Somn ușor, vecine!",
+    "Drum bun la mare!"
+   ],
+   "De Crăciun urăm: Crăciun fericit!"
+  ],
+  [
+   "Ce parte a felicitării este: Stimate domnule director,",
+   "adresarea",
+   [
+    "urarea",
+    "încheierea",
+    "semnătura"
+   ],
+   "La început scriem cui îi scriem: adresarea, urmată de virgulă."
+  ],
+  [
+   "Ce parte a felicitării este: Vă doresc sărbători fericite!",
+   "urarea",
+   [
+    "adresarea",
+    "încheierea",
+    "semnătura"
+   ],
+   "Ce îi dorim cuiva este urarea."
+  ],
+  [
+   "Ce parte a felicitării este: Cu stimă,",
+   "încheierea",
+   [
+    "adresarea",
+    "urarea",
+    "semnătura"
+   ],
+   "Înainte de semnătură: formula de încheiere."
+  ],
+  [
+   "Ce parte a felicitării este: Eleva Sofia",
+   "semnătura",
+   [
+    "adresarea",
+    "urarea",
+    "încheierea"
+   ],
+   "La sfârșit: numele celui care scrie."
+  ],
+  [
+   "Care cuvânt sună la fel, la sfârșit, cu cadou?",
+   "nou",
+   [
+    "dar",
+    "pachet",
+    "cutie"
+   ],
+   "Cadou – nou: sună la fel la sfârșit, ca în versuri."
+  ],
+  [
+   "Care cuvânt sună la fel, la sfârșit, cu mamă?",
+   "seamă",
+   [
+    "tată",
+    "floare",
+    "mamaie"
+   ],
+   "Mamă – seamă: sună la fel la sfârșit, ca în versuri."
+  ],
+  [
+   "Care cuvânt sună la fel, la sfârșit, cu ani?",
+   "bani",
+   [
+    "zile",
+    "anul",
+    "luni"
+   ],
+   "Ani – bani: sună la fel la sfârșit, ca în versuri."
+  ],
+  [
+   "Care cuvânt sună la fel, la sfârșit, cu dar?",
+   "iar",
+   [
+    "cadou",
+    "daruri",
+    "dăruiesc"
+   ],
+   "Dar – iar: sună la fel la sfârșit, ca în versuri."
+  ],
+  [
+   "Cum începe felicitarea pentru doamna directoare?",
+   "Stimată doamnă directoare,",
+   [
+    "Salut, directoare!",
+    "Hei, doamnă!",
+    "Dragă directoareo,"
+   ],
+   "Unui adult îi scriem politicos."
+  ],
+  [
+   "Cum încheiem felicitarea pentru doamna învățătoare?",
+   "Cu respect,",
+   [
+    "Pa, pa!",
+    "Te pup!",
+    "Hai, salut!"
+   ],
+   "Unui adult: Cu respect."
+  ],
+  [
+   "Cum încheiem felicitarea pentru bunica?",
+   "Te iubesc mult!",
+   [
+    "Cu respect,",
+    "Stimată doamnă,",
+    "Vă rog!"
+   ],
+   "Bunicii îi scriem cu drag."
+  ],
+  [
+   "Cum îi scriem doamnei învățătoare?",
+   "Vă doresc un Crăciun fericit!",
+   [
+    "Îți doresc un Crăciun fericit!",
+    "Să ai un Crăciun fericit!",
+    "Ție îți urez Crăciun fericit!"
+   ],
+   "Unui adult: Vă doresc."
+  ],
+  [
+   "Cum îi scriem colegului?",
+   "Îți doresc La mulți ani!",
+   [
+    "Vă doresc La mulți ani!",
+    "Stimate coleg, La mulți ani!",
+    "Cu respect, La mulți ani!"
+   ],
+   "Unui coleg îi scriem: îți doresc."
+  ],
+  [
+   "Ce scrie Irina pe lângă numele ei, în semnătură?",
+   "Nepoata ta",
+   [
+    "Stimată doamnă",
+    "Dragă bunico",
+    "La mulți ani"
+   ],
+   "Irina scrie și cine este: nepoata ta."
+  ],
+  [
+   "Ce lipsește? Dragă mamă, La mulți ani! Cu drag,",
+   "semnătura",
+   [
+    "urarea",
+    "adresarea",
+    "încheierea"
+   ],
+   "Lipsește numele celui care a scris."
+  ],
+  [
+   "Ce lipsește? La mulți ani! Te iubesc! Ana",
+   "adresarea",
+   [
+    "urarea",
+    "semnătura",
+    "încheierea"
+   ],
+   "Nu știm cui îi scrie Ana."
+  ],
+  [
+   "Ce lipsește? Dragă bunicule, Te iubesc! Mara",
+   "urarea",
+   [
+    "adresarea",
+    "semnătura",
+    "încheierea"
+   ],
+   "Felicitarea nu are nicio urare."
+  ],
+  [
+   "Ce urăm de obicei pe lângă La mulți ani!?",
+   "sănătate și bucurie",
+   [
+    "teme multe",
+    "ploaie și frig",
+    "note mici"
+   ],
+   "Urăm lucruri bune."
+  ],
+  [
+   "Ce urare se potrivește pentru bunica?",
+   "Multă sănătate și zile senine!",
+   [
+    "Să iei note mari la școală!",
+    "Drum bun la mare!",
+    "Somn ușor și noapte bună!"
+   ],
+   "Bunicii îi urăm sănătate."
+  ],
+  [
+   "Ce urare lipsește? De Paște, Ioana scrie: Dragă bunico, ___ Te pup! Ioana",
+   "Paște fericit!",
+   [
+    "Crăciun fericit!",
+    "Drum bun!",
+    "Noapte bună!"
+   ],
+   "De Paște urăm Paște fericit!"
+  ],
+  [
+   "Ce urare lipsește? De ziua lui Dan: Dragă Dan, ___ Cu drag, Ana",
+   "La mulți ani!",
+   [
+    "Paște fericit!",
+    "Crăciun fericit!",
+    "Poftă bună!"
+   ],
+   "De ziua cuiva: La mulți ani!"
+  ],
+  [
+   "Ce urare lipsește? De Crăciun: Dragi bunici, ___ Vă iubim! Nepoții",
+   "Crăciun fericit!",
+   [
+    "Paște fericit!",
+    "Drum bun la mare!",
+    "Somn ușor, bunici!"
+   ],
+   "De Crăciun: Crăciun fericit!"
+  ],
+  [
+   "Ce încheiere se potrivește pentru tata?",
+   "Te iubesc!",
+   [
+    "Cu respect,",
+    "Cu stimă,",
+    "Stimate domn,"
+   ],
+   "Tatălui îi scriem cu drag."
+  ],
+  [
+   "Ce încheiere se potrivește pentru domnul director?",
+   "Cu stimă,",
+   [
+    "Te pup!",
+    "Pa!",
+    "Te iubesc!"
+   ],
+   "Unui adult: politicos."
+  ],
+  [
+   "Ce semn punem după urarea Paște fericit?",
+   "semnul exclamării",
+   [
+    "virgula",
+    "semnul întrebării",
+    "două puncte"
+   ],
+   "Urarea e spusă cu bucurie."
+  ],
+  [
+   "Cum scriem la plural adresarea pentru bunici?",
+   "Dragi bunici,",
+   [
+    "Dragă bunici,",
+    "Drag bunici,",
+    "Dragii bunici,"
+   ],
+   "Dragi bunici, cu virgulă."
+  ],
+  [
+   "Ce cuvinte urăm de obicei?",
+   "sănătate, bucurie, noroc",
+   [
+    "supărare, frig, teme",
+    "ploaie, noroi, ceartă",
+    "nimic, nimeni, niciodată"
+   ],
+   "Urăm lucruri bune."
+  ],
+  [
+   "Cum semnează Irina felicitarea pentru bunica?",
+   "Nepoata ta, Irina",
+   [
+    "Stimată Irina",
+    "Dragă Irina",
+    "Cu respect, bunica"
+   ],
+   "Semnătura: cine este și numele."
+  ],
+  [
+   "Ce adresare se potrivește pentru colega Ioana?",
+   "Dragă Ioana,",
+   [
+    "Stimată doamnă Ioana,",
+    "Hei, tu!",
+    "Cu drag,"
+   ],
+   "Unei colege: Dragă Ioana."
+  ],
+  [
+   "Ce scriem după urare?",
+   "încheierea",
+   [
+    "adresarea",
+    "titlul",
+    "data"
+   ],
+   "Urarea, apoi încheierea și semnătura."
+  ],
+  [
+   "Cui îi scriem Stimată doamnă?",
+   "doamnei învățătoare",
+   [
+    "bunicii",
+    "surioarei",
+    "colegei de bancă"
+   ],
+   "Stimată doamnă: formă politicoasă pentru un adult."
+  ]
+ ],
+ "greu": [
+  [
+   "Care cuvânt sună la fel, la sfârșit, cu senine?",
+   "bine",
+   [
+    "zile",
+    "soare",
+    "cer"
+   ],
+   "Senine – bine: sună la fel la sfârșit, ca în versuri."
+  ],
+  [
+   "Care cuvânt sună la fel, la sfârșit, cu brad?",
+   "cad",
+   [
+    "pom",
+    "ac",
+    "verde"
+   ],
+   "Brad – cad: sună la fel la sfârșit, ca în versuri."
+  ],
+  [
+   "Care felicitare pentru doamna învățătoare e scrisă politicos?",
+   "Stimată doamnă învățătoare, Vă doresc Crăciun fericit! Cu respect, Andrei",
+   [
+    "Dragă doamnă, Îți doresc Crăciun fericit! Te pup, Andrei",
+    "Salut! Crăciun fericit! Pa, Andrei",
+    "Hei, doamnă învățătoare, Crăciun fericit! Andrei"
+   ],
+   "Stimată, vă doresc, cu respect."
+  ],
+  [
+   "Care felicitare pentru bunica e completă?",
+   "Dragă bunico, La mulți ani! Te iubesc! Irina",
+   [
+    "Dragă bunico, La mulți ani! Te iubesc!",
+    "La mulți ani! Te iubesc mult! Irina",
+    "Dragă bunico, Te iubesc mult, mult! Irina"
+   ],
+   "Are adresare, urare, încheiere și semnătură."
+  ],
+  [
+   "Care urare în versuri se potrivește de Crăciun?",
+   "Brăduțul e împodobit, vă doresc Crăciun fericit!",
+   [
+    "Ouăle sunt roșii, Paște fericit vă doresc!",
+    "Soarele e cald, la mare mergem toți!",
+    "Frunzele cad, toamna a sosit!"
+   ],
+   "Brăduțul și Crăciunul merg împreună."
+  ],
+  [
+   "Care urare în versuri se potrivește de Paște?",
+   "Ouă roșii, cozonac, Paște fericit vă fac!",
+   [
+    "Brăduțul e împodobit, Crăciun fericit!",
+    "Fulgii cad pe drum, iarna e acum!",
+    "Ghiozdanul e gata, școala a-nceput!"
+   ],
+   "Ouăle roșii și cozonacul sunt de Paște."
+  ],
+  [
+   "Care versuri rimează?",
+   "Brăduțul e împodobit, / Vă doresc Crăciun fericit!",
+   [
+    "Brăduțul e verde, / Vă doresc Crăciun fericit!",
+    "Brăduțul e frumos, / Vă doresc sărbători!",
+    "Brăduțul e mare, / Crăciun fericit!"
+   ],
+   "Împodobit și fericit sună la fel la sfârșit."
+  ],
+  [
+   "Ce greșeală are felicitarea: Stimată doamnă directoare, Îți doresc Paște fericit! Te pup! Ana?",
+   "nu e politicoasă până la capăt",
+   [
+    "nu are adresare",
+    "nu are urare",
+    "nu are semnătură"
+   ],
+   "Unui adult: Vă doresc și Cu respect."
+  ],
+  [
+   "Ce greșeală are felicitarea de Crăciun cu un ou încondeiat desenat?",
+   "desenul nu se potrivește",
+   [
+    "lipsește urarea",
+    "lipsește adresarea",
+    "nu are nicio greșeală"
+   ],
+   "De Crăciun desenăm un brad."
+  ],
+  [
+   "Ce greșeală are felicitarea: Dragă mamă, Paște fericit!, scrisă de ziua mamei?",
+   "urarea nu se potrivește",
+   [
+    "lipsește adresarea",
+    "desenul e greșit",
+    "nu are nicio greșeală"
+   ],
+   "De ziua cuiva urăm La mulți ani!"
+  ],
+  [
+   "Ce greșeală are felicitarea: Dragă Dan, La mulți ani! Cu drag,?",
+   "lipsește semnătura",
+   [
+    "lipsește urarea",
+    "lipsește adresarea",
+    "nu are nicio greșeală"
+   ],
+   "Dan nu știe cine i-a scris."
+  ],
+  [
+   "Ordinea părților în felicitare este:",
+   "adresarea, urarea, încheierea, semnătura",
+   [
+    "urarea, adresarea, semnătura, încheierea",
+    "semnătura, urarea, încheierea, adresarea",
+    "încheierea, urarea, adresarea, semnătura"
+   ],
+   "Cui, ce urăm, cum încheiem, cine."
+  ],
+  [
+   "Pentru cine e potrivită încheierea Cu respect?",
+   "pentru doamna directoare",
+   [
+    "pentru frățiorul mic",
+    "pentru colegul de bancă",
+    "pentru prietena cea mai bună"
+   ],
+   "Cu respect scriem unui adult."
+  ],
+  [
+   "Pentru cine e potrivită încheierea Te pup?",
+   "pentru sora mea",
+   [
+    "pentru doamna directoare",
+    "pentru domnul primar",
+    "pentru doamna bibliotecară"
+   ],
+   "Te pup scriem cuiva apropiat."
+  ],
+  [
+   "Ce cuvânt arată forma politicoasă?",
+   "Vă doresc",
+   [
+    "Îți doresc",
+    "Te pup",
+    "Dragă"
+   ],
+   "Vă doresc scriem unui adult."
+  ],
+  [
+   "Cu ce semn se termină urarea La mulți ani?",
+   "semnul exclamării",
+   [
+    "punctul",
+    "virgula",
+    "semnul întrebării"
+   ],
+   "Urarea e spusă cu bucurie: !"
+  ],
+  [
+   "Ce urare scriem pe 1 iunie, de Ziua Copilului?",
+   "La mulți ani!",
+   [
+    "Paște fericit!",
+    "Crăciun fericit!",
+    "Drum bun!"
+   ],
+   "De ziua cuiva, și de Ziua Copilului: La mulți ani!"
+  ],
+  [
+   "Ce desen NU se potrivește pe o felicitare de Crăciun?",
+   "un ou încondeiat",
+   [
+    "un brad împodobit",
+    "o stea",
+    "un clopoțel"
+   ],
+   "Oul încondeiat e de Paște."
+  ],
+  [
+   "Ce desen NU se potrivește pe o felicitare de Paște?",
+   "un brad împodobit",
+   [
+    "un ou încondeiat",
+    "un iepuraș",
+    "o floare"
+   ],
+   "Bradul e de Crăciun."
+  ],
+  [
+   "Ce desen NU se potrivește pe o felicitare de 8 Martie?",
+   "un om de zăpadă",
+   [
+    "un buchet de flori",
+    "un ghiocel",
+    "un mărțișor"
+   ],
+   "Pe 8 Martie e primăvară."
+  ],
+  [
+   "Câte urări are felicitarea? Dragă bunico, La mulți ani! Îți doresc sănătate și bucurie! Te iubesc! Irina",
+   "două",
+   [
+    "una",
+    "trei",
+    "patru"
+   ],
+   "La mulți ani! și Îți doresc sănătate și bucurie!"
+  ],
+  [
+   "Cine a scris felicitarea? Stimată doamnă învățătoare, Vă doresc un Crăciun fericit! Cu respect, Andrei",
+   "Andrei",
+   [
+    "doamna învățătoare",
+    "mama lui Andrei",
+    "Moș Crăciun"
+   ],
+   "Semnătura arată cine a scris."
+  ],
+  [
+   "Cui i-a scris Andrei felicitarea?",
+   "doamnei învățătoare",
+   [
+    "mamei",
+    "bunicii",
+    "colegului"
+   ],
+   "Adresarea: Stimată doamnă învățătoare."
+  ],
+  [
+   "De ce scrie Irina Nepoata ta în semnătură?",
+   "ca bunica să știe cine îi scrie",
+   [
+    "ca să fie mai lung",
+    "pentru că așa e regula la bilete",
+    "pentru că nu-și știe numele"
+   ],
+   "Bunica are mai mulți nepoți."
+  ],
+  [
+   "Care urare e potrivită pentru doamna învățătoare de Anul Nou?",
+   "Vă doresc un An Nou cu bucurii!",
+   [
+    "Îți doresc un An Nou cu bucurii!",
+    "Să ai un an nou fain!",
+    "Hai, la mulți ani!"
+   ],
+   "Unui adult: Vă doresc."
+  ],
+  [
+   "Ce faci după ce ai scris felicitarea?",
+   "desenezi și o dăruiești",
+   [
+    "o arunci",
+    "o ascunzi",
+    "o rupi"
+   ],
+   "Felicitarea se dăruiește."
+  ],
+  [
+   "De Crăciun putem ura și La mulți ani!.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "De sărbători urăm și La mulți ani!"
+  ],
+  [
+   "Felicitarea pentru un adult are forma politicoasă.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Stimată doamnă, Vă doresc, Cu respect."
+  ],
+  [
+   "Rima înseamnă cuvinte care sună la fel la sfârșit.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Împodobit – fericit."
+  ],
+  [
+   "Ce lipsește? Stimată doamnă învățătoare, Cu respect, Andrei",
+   "urarea",
+   [
+    "adresarea",
+    "semnătura",
+    "încheierea"
+   ],
+   "Felicitarea nu are nicio urare."
+  ],
+  [
+   "Ce lipsește? Crăciun fericit! Cu drag, Victor",
+   "adresarea",
+   [
+    "urarea",
+    "semnătura",
+    "încheierea"
+   ],
+   "Nu știm cui îi scrie Victor."
+  ],
+  [
+   "Ce lipsește? Dragă Ana, Paște fericit! Mara",
+   "încheierea",
+   [
+    "adresarea",
+    "urarea",
+    "semnătura"
+   ],
+   "Lipsește formula de încheiere, de exemplu Cu drag."
+  ],
+  [
+   "Ce lipsește? Dragă tată, La mulți ani! Te iubesc!",
+   "semnătura",
+   [
+    "adresarea",
+    "urarea",
+    "încheierea"
+   ],
+   "Tata nu știe cine i-a scris."
+  ],
+  [
+   "Câte părți are felicitarea? Dragă Ioana, La mulți ani! Cu drag, Dan",
+   "patru",
+   [
+    "trei",
+    "două",
+    "cinci"
+   ],
+   "Adresarea, urarea, încheierea, semnătura."
+  ],
+  [
+   "Câte părți are felicitarea? La mulți ani! Ana",
+   "două",
+   [
+    "trei",
+    "patru",
+    "una"
+   ],
+   "Doar urarea și semnătura."
+  ],
+  [
+   "Câte părți are felicitarea? Dragă bunico, Paște fericit! Irina",
+   "trei",
+   [
+    "două",
+    "patru",
+    "cinci"
+   ],
+   "Lipsește încheierea."
+  ],
+  [
+   "Ce urare se potrivește într-o felicitare de 8 Martie pentru mama?",
+   "La mulți ani, mamă!",
+   [
+    "Paște fericit, mamă!",
+    "Crăciun fericit, mamă!",
+    "Drum bun, mamă!"
+   ],
+   "Pe 8 Martie îi urăm mamei La mulți ani!"
+  ],
+  [
+   "Ce desen se potrivește cu urarea Crăciun fericit!?",
+   "un brad",
+   [
+    "un ou",
+    "o umbrelă",
+    "un ghiocel"
+   ],
+   "Bradul e de Crăciun."
+  ],
+  [
+   "Ce desen se potrivește cu urarea Paște fericit!?",
+   "un ou",
+   [
+    "un brad",
+    "un om de zăpadă",
+    "o sanie"
+   ],
+   "Oul încondeiat e de Paște."
+  ],
+  [
+   "Ce formă folosim pentru doamna directoare?",
+   "Vă",
+   [
+    "Îți",
+    "Te",
+    "Ție"
+   ],
+   "Unui adult: Vă doresc."
+  ],
+  [
+   "Ce urare scriem pe felicitarea cu un brad?",
+   "Crăciun fericit!",
+   [
+    "Paște fericit!",
+    "Drum bun la mare!",
+    "Poftă bună la masă!"
+   ],
+   "Bradul e de Crăciun."
+  ],
+  [
+   "Ce urare scriem pe felicitarea cu un tort cu lumânări?",
+   "La mulți ani!",
+   [
+    "Paște fericit!",
+    "Crăciun fericit!",
+    "Noapte bună, dragă!"
+   ],
+   "Tortul cu lumânări e de ziua cuiva."
+  ],
+  [
+   "Ce urare scriem pe felicitarea cu un iepuraș și ouă?",
+   "Paște fericit!",
+   [
+    "Crăciun fericit!",
+    "Drum bun la mare!",
+    "Somn ușor, iepuraș!"
+   ],
+   "Iepurașul și ouăle sunt de Paște."
+  ],
+  [
+   "Ce cuvânt lipsește din versuri? Brăduțul e împodobit, / Vă doresc Crăciun ___!",
+   "fericit",
+   [
+    "frumos",
+    "vesel",
+    "bun"
+   ],
+   "Împodobit – fericit: sună la fel."
+  ],
+  [
+   "Ce cuvânt lipsește din versuri? Ouă roșii, cozonac, / Paște fericit vă ___!",
+   "fac",
+   [
+    "dau",
+    "spun",
+    "urez"
+   ],
+   "Cozonac – fac: sună la fel."
+  ],
+  [
+   "Ce cuvânt lipsește din versuri? A venit iar primăvara, / Flori frumoase-n toată ___!",
+   "țara",
+   [
+    "casa",
+    "lumea",
+    "grădina"
+   ],
+   "Primăvara – țara: sună la fel."
+  ],
+  [
+   "Cine primește felicitarea: Dragă bunico, La mulți ani! Nepoata ta, Irina?",
+   "bunica",
+   [
+    "Irina",
+    "mama",
+    "colega"
+   ],
+   "Adresarea arată cui îi scriem."
+  ],
+  [
+   "Câte părți are felicitarea? Dragă bunico, Nepoata ta, Irina",
+   "două",
+   [
+    "trei",
+    "patru",
+    "una"
+   ],
+   "Doar adresarea și semnătura."
+  ],
+  [
+   "Ce încheiere se potrivește pentru prietena ta?",
+   "Cu drag,",
+   [
+    "Cu stimă,",
+    "Cu respect,",
+    "Stimată doamnă,"
+   ],
+   "Unei prietene: Cu drag."
+  ],
+  [
+   "Felicitarea pentru o prietenă începe cu Stimată doamnă.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Unei prietene îi scriem: Dragă…"
+  ],
+  [
+   "Ce formă folosim pentru colegul de bancă?",
+   "Îți",
+   [
+    "Vă",
+    "Dumneavoastră",
+    "Stimate"
+   ],
+   "Unui coleg: Îți doresc."
+  ]
+ ]
+}

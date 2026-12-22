@@ -1,0 +1,1542 @@
+{
+ "id": "2-romana-copiere-transcriere-dictare",
+ "titlu": "Copiere, transcriere, dictare",
+ "clasa": 2,
+ "materie": "romana",
+ "usor": [
+  [
+   "Cum se numește? Scriem cu litere de mână un text tipărit în carte.",
+   "transcriere",
+   [
+    "copiere",
+    "autodictare",
+    "dictare"
+   ],
+   "Din litere de tipar scriem cu litere de mână: este transcriere."
+  ],
+  [
+   "Cum se numește? Scriem cu litere de mână textul tipărit pe fișă.",
+   "transcriere",
+   [
+    "copiere",
+    "autodictare",
+    "dictare"
+   ],
+   "Din litere de tipar scriem cu litere de mână: este transcriere."
+  ],
+  [
+   "Cum se numește? Scriem la fel textul scris de mână de un coleg.",
+   "copiere",
+   [
+    "transcriere",
+    "autodictare",
+    "dictare"
+   ],
+   "Scriem la fel, cu litere de mână, un text scris tot de mână: este copiere."
+  ],
+  [
+   "Cum se numește? Ne spunem în gând versurile știute pe de rost și le scriem.",
+   "autodictare",
+   [
+    "copiere",
+    "transcriere",
+    "dictare"
+   ],
+   "Scriem din memorie, ne dictăm singuri: este autodictare."
+  ],
+  [
+   "Cum se numește? Doamna învățătoare citește, iar noi scriem ce auzim.",
+   "dictare",
+   [
+    "copiere",
+    "transcriere",
+    "autodictare"
+   ],
+   "Cineva citește, iar noi scriem ce auzim: este dictare."
+  ],
+  [
+   "Cum se numește? Ascultăm propoziția spusă rar și o scriem.",
+   "dictare",
+   [
+    "copiere",
+    "transcriere",
+    "autodictare"
+   ],
+   "Cineva citește, iar noi scriem ce auzim: este dictare."
+  ],
+  [
+   "La dictare am auzit: Ce frumos ninge Ce semn punem la sfârșit?",
+   "semnul exclamării",
+   [
+    "semnul întrebării",
+    "punctul",
+    "virgula"
+   ],
+   "Vocea arată bucurie sau mirare: semnul exclamării."
+  ],
+  [
+   "La dictare am auzit: Unde este Mihai Ce semn punem la sfârșit?",
+   "semnul întrebării",
+   [
+    "semnul exclamării",
+    "punctul",
+    "virgula"
+   ],
+   "Vocea întreabă: punem semnul întrebării."
+  ],
+  [
+   "La dictare am auzit: Afară e frig Ce semn punem la sfârșit?",
+   "punctul",
+   [
+    "semnul întrebării",
+    "semnul exclamării",
+    "virgula"
+   ],
+   "Vocea spune liniștit: punem punct."
+  ],
+  [
+   "La dictare am auzit: Ura, am câștigat Ce semn punem la sfârșit?",
+   "semnul exclamării",
+   [
+    "semnul întrebării",
+    "punctul",
+    "virgula"
+   ],
+   "Vocea arată bucurie sau mirare: semnul exclamării."
+  ],
+  [
+   "La dictare am auzit: Cine a venit Ce semn punem la sfârșit?",
+   "semnul întrebării",
+   [
+    "semnul exclamării",
+    "punctul",
+    "virgula"
+   ],
+   "Vocea întreabă: punem semnul întrebării."
+  ],
+  [
+   "La dictare am auzit: Bunica doarme Ce semn punem la sfârșit?",
+   "punctul",
+   [
+    "semnul întrebării",
+    "semnul exclamării",
+    "virgula"
+   ],
+   "Vocea spune liniștit: punem punct."
+  ],
+  [
+   "Modelul: Ana a văzut un arici în grădină. Care copie este fără greșeli?",
+   "Ana a văzut un arici în grădină.",
+   [
+    "Ana a văzut un arici în grădină!",
+    "Ana a văzut un arci în grădină.",
+    "Ana a văzut un arici în gradină."
+   ],
+   "Comparăm cuvânt cu cuvânt și semn cu semn cu modelul."
+  ],
+  [
+   "Modelul: Mihai merge la școală. Care copie este fără greșeli?",
+   "Mihai merge la școală.",
+   [
+    "Mihai merge la școală?",
+    "Mihai mege la școală.",
+    "Mihai merge la scoală."
+   ],
+   "Comparăm cuvânt cu cuvânt și semn cu semn cu modelul."
+  ],
+  [
+   "Modelul: Ce frumos ninge! Care copie este fără greșeli?",
+   "Ce frumos ninge!",
+   [
+    "Ce frumos ninge?",
+    "Ce frumos nige!",
+    "Ce frumos ninge."
+   ],
+   "Comparăm cuvânt cu cuvânt și semn cu semn cu modelul."
+  ],
+  [
+   "Modelul: Unde este pisica? Care copie este fără greșeli?",
+   "Unde este pisica?",
+   [
+    "Unde este pisica.",
+    "Unde est pisica?",
+    "Unde este pisica!"
+   ],
+   "Comparăm cuvânt cu cuvânt și semn cu semn cu modelul."
+  ],
+  [
+   "Modelul: Bunica a făcut plăcinte. Care copie este fără greșeli?",
+   "Bunica a făcut plăcinte.",
+   [
+    "Bunica a făcut plăcinte!",
+    "Bunica a făcut plăcite.",
+    "Bunica a facut plăcinte."
+   ],
+   "Comparăm cuvânt cu cuvânt și semn cu semn cu modelul."
+  ],
+  [
+   "Cum se numește? Scriem în caiet, cu litere de mână, ghicitoarea tipărită în revistă.",
+   "transcriere",
+   [
+    "copiere",
+    "autodictare",
+    "dictare"
+   ],
+   "Din litere de tipar scriem cu litere de mână: este transcriere."
+  ],
+  [
+   "Cum se numește? Bunica ne-a scris de mână o rețetă, iar noi o scriem la fel în caiet.",
+   "copiere",
+   [
+    "transcriere",
+    "autodictare",
+    "dictare"
+   ],
+   "Scriem la fel, cu litere de mână, un text scris tot de mână: este copiere."
+  ],
+  [
+   "Cum se numește? Învățăm o ghicitoare pe de rost și apoi o scriem fără s-o vedem.",
+   "autodictare",
+   [
+    "copiere",
+    "transcriere",
+    "dictare"
+   ],
+   "Scriem din memorie, ne dictăm singuri: este autodictare."
+  ],
+  [
+   "Cum se numește? Doamna învățătoare spune rar o propoziție, iar noi o scriem.",
+   "dictare",
+   [
+    "copiere",
+    "transcriere",
+    "autodictare"
+   ],
+   "Cineva citește, iar noi scriem ce auzim: este dictare."
+  ],
+  [
+   "Cum se numește? Transformăm literele de tipar din carte în litere de mână.",
+   "transcriere",
+   [
+    "copiere",
+    "autodictare",
+    "dictare"
+   ],
+   "Din litere de tipar scriem cu litere de mână: este transcriere."
+  ],
+  [
+   "La dictare am auzit: Vai, ce frig e Ce semn punem la sfârșit?",
+   "semnul exclamării",
+   [
+    "semnul întrebării",
+    "punctul",
+    "virgula"
+   ],
+   "Vocea arată bucurie sau mirare: semnul exclamării."
+  ],
+  [
+   "La dictare am auzit: Ce culoare are mingea Ce semn punem la sfârșit?",
+   "semnul întrebării",
+   [
+    "semnul exclamării",
+    "punctul",
+    "virgula"
+   ],
+   "Vocea întreabă: punem semnul întrebării."
+  ],
+  [
+   "La dictare am auzit: Pisica doarme pe pernă Ce semn punem la sfârșit?",
+   "punctul",
+   [
+    "semnul întrebării",
+    "semnul exclamării",
+    "virgula"
+   ],
+   "Vocea spune liniștit: punem punct."
+  ],
+  [
+   "La dictare am auzit: Bravo, Matei Ce semn punem la sfârșit?",
+   "semnul exclamării",
+   [
+    "semnul întrebării",
+    "punctul",
+    "virgula"
+   ],
+   "Vocea arată bucurie sau mirare: semnul exclamării."
+  ],
+  [
+   "La dictare am auzit: Cine a spart vaza Ce semn punem la sfârșit?",
+   "semnul întrebării",
+   [
+    "semnul exclamării",
+    "punctul",
+    "virgula"
+   ],
+   "Vocea întreabă: punem semnul întrebării."
+  ],
+  [
+   "Modelul: Pe cer zboară o rândunică. Care copie este fără greșeli?",
+   "Pe cer zboară o rândunică.",
+   [
+    "Pe cer zboară o rândunică!",
+    "Pe cer zboră o rândunică.",
+    "Pe cer zboară o randunică."
+   ],
+   "Comparăm cuvânt cu cuvânt și semn cu semn cu modelul."
+  ],
+  [
+   "Modelul: Sora mea are șapte ani. Care copie este fără greșeli?",
+   "Sora mea are șapte ani.",
+   [
+    "Sora mea are șapte ani?",
+    "Sora mea are șapt ani.",
+    "Sora mea are sapte ani."
+   ],
+   "Comparăm cuvânt cu cuvânt și semn cu semn cu modelul."
+  ],
+  [
+   "Modelul: Cine a mâncat merele? Care copie este fără greșeli?",
+   "Cine a mâncat merele?",
+   [
+    "Cine a mâncat merele.",
+    "Cine a mâncat merle?",
+    "Cine a mancat merele?"
+   ],
+   "Comparăm cuvânt cu cuvânt și semn cu semn cu modelul."
+  ],
+  [
+   "Modelul: Ce stele frumoase! Care copie este fără greșeli?",
+   "Ce stele frumoase!",
+   [
+    "Ce stele frumoase?",
+    "Ce stele frumose!",
+    "Ce stele frumoase."
+   ],
+   "Comparăm cuvânt cu cuvânt și semn cu semn cu modelul."
+  ],
+  [
+   "Modelul: Ursul doarme iarna. Copia: Ursul doarme iarna! Ce s-a greșit în copie?",
+   "semnul de la sfârșit",
+   [
+    "litera mare",
+    "o literă cu semn",
+    "un cuvânt"
+   ],
+   "Comparăm cu atenție copia cu modelul."
+  ],
+  [
+   "Modelul: Andrei citește repede. Copia: andrei citește repede. Ce s-a greșit în copie?",
+   "litera mare",
+   [
+    "semnul de la sfârșit",
+    "o literă cu semn",
+    "un cuvânt"
+   ],
+   "Comparăm cu atenție copia cu modelul."
+  ],
+  [
+   "Modelul: Mergem la mare vara. Copia: Mergem la vara. Ce s-a greșit în copie?",
+   "un cuvânt",
+   [
+    "semnul de la sfârșit",
+    "litera mare",
+    "o literă cu semn"
+   ],
+   "Comparăm cu atenție copia cu modelul."
+  ],
+  [
+   "Modelul: Copiii fac un om de zăpadă. Copia: Copiii fac un om de zapadă. Ce s-a greșit în copie?",
+   "o literă cu semn",
+   [
+    "semnul de la sfârșit",
+    "litera mare",
+    "un cuvânt"
+   ],
+   "Comparăm cu atenție copia cu modelul."
+  ],
+  [
+   "Ce facem înainte să începem transcrierea?",
+   "citim tot textul",
+   [
+    "ștergem caietul",
+    "închidem cartea",
+    "desenăm"
+   ],
+   "Întâi citim textul, ca să-l înțelegem."
+  ],
+  [
+   "Cum verificăm o copie?",
+   "cuvânt cu cuvânt",
+   [
+    "dintr-o privire",
+    "nu o verificăm",
+    "doar primul rând"
+   ],
+   "Punem degetul pe cuvinte și le comparăm pe rând."
+  ],
+  [
+   "Ce arată linia de dialog?",
+   "că vorbește un personaj",
+   [
+    "sfârșitul textului",
+    "titlul",
+    "o greșeală"
+   ],
+   "Linia de dialog arată că un personaj vorbește."
+  ],
+  [
+   "Unde scriem linia de dialog?",
+   "la început de rând nou",
+   [
+    "la sfârșit de rând",
+    "în titlu",
+    "după punct, pe același rând"
+   ],
+   "Linia de dialog începe pe rând nou."
+  ],
+  [
+   "Ce este autodictarea?",
+   "scriem din memorie",
+   [
+    "copiem din carte",
+    "desenăm",
+    "ascultăm pe altcineva"
+   ],
+   "La autodictare scriem din memorie."
+  ],
+  [
+   "Ce este dictarea?",
+   "scriem ce auzim",
+   [
+    "scriem din memorie",
+    "copiem de pe tablă",
+    "desenăm ce auzim"
+   ],
+   "La dictare ascultăm și scriem."
+  ],
+  [
+   "Cu ce litere scriem în caiet la transcriere?",
+   "cu litere de mână",
+   [
+    "cu litere de tipar",
+    "cu cifre",
+    "doar cu litere mari"
+   ],
+   "Transcriem din tipar în litere de mână."
+  ],
+  [
+   "Copiem și semnele de punctuație?",
+   "da",
+   [
+    "nu"
+   ],
+   "Copiem și punctul, virgula, semnul întrebării, semnul exclamării."
+  ],
+  [
+   "La autodictare, ne uităm în carte în timp ce scriem?",
+   "nu",
+   [
+    "da"
+   ],
+   "Scriem din memorie, apoi verificăm cu cartea."
+  ],
+  [
+   "Am auzit o întrebare la dictare. Ce semn punem?",
+   "semnul întrebării",
+   [
+    "punctul",
+    "virgula",
+    "semnul exclamării"
+   ],
+   "Întrebarea se termină cu ?."
+  ],
+  [
+   "La ce ne ajută verificarea?",
+   "să găsim greșelile",
+   [
+    "să scriem mai mult",
+    "să terminăm repede",
+    "să desenăm"
+   ],
+   "Verificând, găsim și reparăm greșelile."
+  ],
+  [
+   "Ce scriem la transcriere?",
+   "același text, cu litere de mână",
+   [
+    "alt text, inventat",
+    "doar titlul",
+    "doar numele autorului"
+   ],
+   "Transcriem textul, fără să-l schimbăm."
+  ],
+  [
+   "Cine dictează la autodictare?",
+   "noi singuri, în gând",
+   [
+    "doamna învățătoare",
+    "mama",
+    "un coleg"
+   ],
+   "Autodictare: ne dictăm singuri."
+  ],
+  [
+   "Ce facem la sfârșitul copierii?",
+   "verificăm",
+   [
+    "ne jucăm",
+    "ștergem tot",
+    "închidem caietul"
+   ],
+   "Comparăm copia cu modelul."
+  ],
+  [
+   "Cu ce semn începe replica unui personaj?",
+   "linia de dialog",
+   [
+    "virgula",
+    "punctul",
+    "semnul exclamării"
+   ],
+   "Replica începe cu linia de dialog: —"
+  ],
+  [
+   "Ce copiem din text?",
+   "cuvintele și semnele",
+   [
+    "doar cuvintele",
+    "doar titlul",
+    "doar literele mari"
+   ],
+   "Copiem tot: cuvinte și semne."
+  ],
+  [
+   "Unde ne uităm la dictare?",
+   "nicăieri, doar ascultăm",
+   [
+    "în carte",
+    "pe tablă",
+    "în caietul colegului"
+   ],
+   "La dictare nu vedem textul."
+  ]
+ ],
+ "normal": [
+  [
+   "Cum se numește? Ana scrie în caiet, cu litere de mână, o poezie tipărită în manual.",
+   "transcriere",
+   [
+    "copiere",
+    "autodictare",
+    "dictare"
+   ],
+   "Din litere de tipar scriem cu litere de mână: este transcriere."
+  ],
+  [
+   "Cum se numește? Scriem în caiet textul scris de mână de doamna învățătoare pe tablă.",
+   "copiere",
+   [
+    "transcriere",
+    "autodictare",
+    "dictare"
+   ],
+   "Scriem la fel, cu litere de mână, un text scris tot de mână: este copiere."
+  ],
+  [
+   "Cum se numește? Scriem din memorie poezia învățată.",
+   "autodictare",
+   [
+    "copiere",
+    "transcriere",
+    "dictare"
+   ],
+   "Scriem din memorie, ne dictăm singuri: este autodictare."
+  ],
+  [
+   "Cum se numește? Fără să ne uităm în carte, scriem poezia învățată ieri.",
+   "autodictare",
+   [
+    "copiere",
+    "transcriere",
+    "dictare"
+   ],
+   "Scriem din memorie, ne dictăm singuri: este autodictare."
+  ],
+  [
+   "Cum se numește? Mama citește o propoziție, iar noi o scriem fără s-o vedem.",
+   "dictare",
+   [
+    "copiere",
+    "transcriere",
+    "autodictare"
+   ],
+   "Cineva citește, iar noi scriem ce auzim: este dictare."
+  ],
+  [
+   "Cum se numește? Colegul citește din carte, iar eu scriu fără să mă uit.",
+   "dictare",
+   [
+    "copiere",
+    "transcriere",
+    "autodictare"
+   ],
+   "Cineva citește, iar noi scriem ce auzim: este dictare."
+  ],
+  [
+   "La dictare am auzit: Vai, ce frumos Ce semn punem la sfârșit?",
+   "semnul exclamării",
+   [
+    "semnul întrebării",
+    "punctul",
+    "virgula"
+   ],
+   "Vocea arată bucurie sau mirare: semnul exclamării."
+  ],
+  [
+   "La dictare am auzit: Când plecăm la mare Ce semn punem la sfârșit?",
+   "semnul întrebării",
+   [
+    "semnul exclamării",
+    "punctul",
+    "virgula"
+   ],
+   "Vocea întreabă: punem semnul întrebării."
+  ],
+  [
+   "La dictare am auzit: Copiii se joacă în curte Ce semn punem la sfârșit?",
+   "punctul",
+   [
+    "semnul întrebării",
+    "semnul exclamării",
+    "virgula"
+   ],
+   "Vocea spune liniștit: punem punct."
+  ],
+  [
+   "La dictare am auzit: Ce mare e bradul Ce semn punem la sfârșit?",
+   "semnul exclamării",
+   [
+    "semnul întrebării",
+    "punctul",
+    "virgula"
+   ],
+   "Vocea arată bucurie sau mirare: semnul exclamării."
+  ],
+  [
+   "La dictare am auzit: Ai văzut curcubeul Ce semn punem la sfârșit?",
+   "semnul întrebării",
+   [
+    "semnul exclamării",
+    "punctul",
+    "virgula"
+   ],
+   "Vocea întreabă: punem semnul întrebării."
+  ],
+  [
+   "La dictare am auzit: Ana citește o poveste Ce semn punem la sfârșit?",
+   "punctul",
+   [
+    "semnul întrebării",
+    "semnul exclamării",
+    "virgula"
+   ],
+   "Vocea spune liniștit: punem punct."
+  ],
+  [
+   "Modelul: Ioana și Dan se joacă în parc. Care copie este fără greșeli?",
+   "Ioana și Dan se joacă în parc.",
+   [
+    "Ioana și Dan se joacă în parc?",
+    "Ioana și Dan se joacă în pac.",
+    "Ioana si Dan se joacă în parc."
+   ],
+   "Comparăm cuvânt cu cuvânt și semn cu semn cu modelul."
+  ],
+  [
+   "Modelul: Cățelul Azor latră. Care copie este fără greșeli?",
+   "Cățelul Azor latră.",
+   [
+    "Cățelul Azor latră?",
+    "Cățelul Azor lată.",
+    "Catelul Azor latră."
+   ],
+   "Comparăm cuvânt cu cuvânt și semn cu semn cu modelul."
+  ],
+  [
+   "Modelul: Am cumpărat mere, pere și prune. Care copie este fără greșeli?",
+   "Am cumpărat mere, pere și prune.",
+   [
+    "Am cumpărat mere pere și prune.",
+    "Am cumpărat mere, pre și prune.",
+    "Am cumparat mere, pere și prune."
+   ],
+   "Comparăm cuvânt cu cuvânt și semn cu semn cu modelul."
+  ],
+  [
+   "Modelul: Ura, a venit vacanța! Care copie este fără greșeli?",
+   "Ura, a venit vacanța!",
+   [
+    "Ura, a venit vacanța?",
+    "Ura, a vent vacanța!",
+    "Ura, a venit vacanta!"
+   ],
+   "Comparăm cuvânt cu cuvânt și semn cu semn cu modelul."
+  ],
+  [
+   "Modelul: Ana are un cățel. Copia: Ana are un cățel Ce s-a greșit în copie?",
+   "semnul de la sfârșit",
+   [
+    "litera mare",
+    "o literă cu semn",
+    "un cuvânt"
+   ],
+   "Comparăm cu atenție copia cu modelul."
+  ],
+  [
+   "Modelul: Dan merge la bunici. Copia: dan merge la bunici. Ce s-a greșit în copie?",
+   "litera mare",
+   [
+    "semnul de la sfârșit",
+    "o literă cu semn",
+    "un cuvânt"
+   ],
+   "Comparăm cu atenție copia cu modelul."
+  ],
+  [
+   "Modelul: Pisica bea lapte. Copia: Pisica lapte. Ce s-a greșit în copie?",
+   "un cuvânt",
+   [
+    "semnul de la sfârșit",
+    "litera mare",
+    "o literă cu semn"
+   ],
+   "Comparăm cu atenție copia cu modelul."
+  ],
+  [
+   "Modelul: Mama gătește supă. Copia: Mama gătește supa. Ce s-a greșit în copie?",
+   "o literă cu semn",
+   [
+    "semnul de la sfârșit",
+    "litera mare",
+    "un cuvânt"
+   ],
+   "Comparăm cu atenție copia cu modelul."
+  ],
+  [
+   "Modelul: Unde ai fost, Radu? Copia: Unde ai fost, Radu. Ce s-a greșit în copie?",
+   "semnul de la sfârșit",
+   [
+    "litera mare",
+    "o literă cu semn",
+    "un cuvânt"
+   ],
+   "Comparăm cu atenție copia cu modelul."
+  ],
+  [
+   "Modelul: Ilinca desenează un brad. Copia: ilinca desenează un brad. Ce s-a greșit în copie?",
+   "litera mare",
+   [
+    "semnul de la sfârșit",
+    "o literă cu semn",
+    "un cuvânt"
+   ],
+   "Comparăm cu atenție copia cu modelul."
+  ],
+  [
+   "Cum se numește? Scriem în caiet, întocmai, biletul scris de mână de mama.",
+   "copiere",
+   [
+    "transcriere",
+    "autodictare",
+    "dictare"
+   ],
+   "Scriem la fel, cu litere de mână, un text scris tot de mână: este copiere."
+  ],
+  [
+   "Cum se numește? Ne amintim cântecul învățat și îi scriem versurile.",
+   "autodictare",
+   [
+    "copiere",
+    "transcriere",
+    "dictare"
+   ],
+   "Scriem din memorie, ne dictăm singuri: este autodictare."
+  ],
+  [
+   "Cum se numește? Tata îmi citește cuvinte, iar eu le scriu pe caiet.",
+   "dictare",
+   [
+    "copiere",
+    "transcriere",
+    "autodictare"
+   ],
+   "Cineva citește, iar noi scriem ce auzim: este dictare."
+  ],
+  [
+   "Cum se numește? Ascultăm o poezie citită de colegă și o scriem.",
+   "dictare",
+   [
+    "copiere",
+    "transcriere",
+    "autodictare"
+   ],
+   "Cineva citește, iar noi scriem ce auzim: este dictare."
+  ],
+  [
+   "Cum se numește? Scriem de mână titlul și autorul tipărite în manual.",
+   "transcriere",
+   [
+    "copiere",
+    "autodictare",
+    "dictare"
+   ],
+   "Din litere de tipar scriem cu litere de mână: este transcriere."
+  ],
+  [
+   "La dictare am auzit: Mâine mergem la teatru Ce semn punem la sfârșit?",
+   "punctul",
+   [
+    "semnul întrebării",
+    "semnul exclamării",
+    "virgula"
+   ],
+   "Vocea spune liniștit: punem punct."
+  ],
+  [
+   "La dictare am auzit: Ce bine că ai venit Ce semn punem la sfârșit?",
+   "semnul exclamării",
+   [
+    "semnul întrebării",
+    "punctul",
+    "virgula"
+   ],
+   "Vocea arată bucurie sau mirare: semnul exclamării."
+  ],
+  [
+   "La dictare am auzit: Câți ani ai Ce semn punem la sfârșit?",
+   "semnul întrebării",
+   [
+    "semnul exclamării",
+    "punctul",
+    "virgula"
+   ],
+   "Vocea întreabă: punem semnul întrebării."
+  ],
+  [
+   "La dictare am auzit: Tata citește ziarul Ce semn punem la sfârșit?",
+   "punctul",
+   [
+    "semnul întrebării",
+    "semnul exclamării",
+    "virgula"
+   ],
+   "Vocea spune liniștit: punem punct."
+  ],
+  [
+   "La dictare am auzit: Ce gustoasă e supa Ce semn punem la sfârșit?",
+   "semnul exclamării",
+   [
+    "semnul întrebării",
+    "punctul",
+    "virgula"
+   ],
+   "Vocea arată bucurie sau mirare: semnul exclamării."
+  ],
+  [
+   "Modelul: Tudor, vino la masă! Care copie este fără greșeli?",
+   "Tudor, vino la masă!",
+   [
+    "Tudor, vino la masă?",
+    "Tudor, vin la masă!",
+    "Tudor vino la masă!"
+   ],
+   "Comparăm cuvânt cu cuvânt și semn cu semn cu modelul."
+  ],
+  [
+   "Modelul: Iarna ne dăm cu sania. Care copie este fără greșeli?",
+   "Iarna ne dăm cu sania.",
+   [
+    "Iarna ne dăm cu sania!",
+    "Iarna ne dăm cu sana.",
+    "Iarna ne dam cu sania."
+   ],
+   "Comparăm cuvânt cu cuvânt și semn cu semn cu modelul."
+  ],
+  [
+   "Modelul: Florile au înflorit. Care copie este fără greșeli?",
+   "Florile au înflorit.",
+   [
+    "Florile au înflorit?",
+    "Florle au înflorit.",
+    "Florile au inflorit."
+   ],
+   "Comparăm cuvânt cu cuvânt și semn cu semn cu modelul."
+  ],
+  [
+   "Modelul: Bunicul are o vacă. Care copie este fără greșeli?",
+   "Bunicul are o vacă.",
+   [
+    "Bunicul are o vacă!",
+    "Bunicu are o vacă.",
+    "Bunicul are o vaca."
+   ],
+   "Comparăm cuvânt cu cuvânt și semn cu semn cu modelul."
+  ],
+  [
+   "Modelul: Ce faci, Sofia? Copia: Ce faci, Sofia! Ce s-a greșit în copie?",
+   "semnul de la sfârșit",
+   [
+    "litera mare",
+    "o literă cu semn",
+    "un cuvânt"
+   ],
+   "Comparăm cu atenție copia cu modelul."
+  ],
+  [
+   "Modelul: Azi e marți. Copia: Azi e marti. Ce s-a greșit în copie?",
+   "o literă cu semn",
+   [
+    "semnul de la sfârșit",
+    "litera mare",
+    "un cuvânt"
+   ],
+   "Comparăm cu atenție copia cu modelul."
+  ],
+  [
+   "Modelul: Bunica tricotează fulare. Copia: Bunica tricotează. Ce s-a greșit în copie?",
+   "un cuvânt",
+   [
+    "semnul de la sfârșit",
+    "litera mare",
+    "o literă cu semn"
+   ],
+   "Comparăm cu atenție copia cu modelul."
+  ],
+  [
+   "Modelul: Radu are o bicicletă. Copia: radu are o bicicletă. Ce s-a greșit în copie?",
+   "litera mare",
+   [
+    "semnul de la sfârșit",
+    "o literă cu semn",
+    "un cuvânt"
+   ],
+   "Comparăm cu atenție copia cu modelul."
+  ],
+  [
+   "Ce face întâi cel care dictează?",
+   "citește toată propoziția",
+   [
+    "spune doar primul cuvânt",
+    "ne arată textul",
+    "strigă tare"
+   ],
+   "Întâi auzim toată propoziția, ca s-o înțelegem."
+  ],
+  [
+   "Cum spune apoi propoziția cel care dictează?",
+   "pe bucăți, rar",
+   [
+    "foarte repede",
+    "o singură dată, în grabă",
+    "în șoaptă, de departe"
+   ],
+   "Pe bucăți, rar, ca să avem timp să scriem."
+  ],
+  [
+   "Cum scriem versurile la autodictare?",
+   "fiecare pe rând nou, cu literă mare",
+   [
+    "toate pe un rând",
+    "fără litere mari",
+    "cu linia de dialog"
+   ],
+   "Fiecare vers începe pe rând nou, cu literă mare."
+  ],
+  [
+   "Ce facem după autodictare?",
+   "deschidem cartea și verificăm",
+   [
+    "rupem foaia",
+    "învățăm altă poezie",
+    "nu mai facem nimic"
+   ],
+   "Comparăm ce am scris cu textul din carte."
+  ],
+  [
+   "Cum scriem numele Mihai la dictare?",
+   "cu literă mare",
+   [
+    "cu literă mică",
+    "cu litere de tipar",
+    "doar prima silabă"
+   ],
+   "Numele se scriu cu literă mare."
+  ],
+  [
+   "Ce facem dacă la verificare găsim o greșeală?",
+   "o corectăm cu grijă",
+   [
+    "o lăsăm așa",
+    "rupem pagina",
+    "scriem tot textul din nou"
+   ],
+   "Ne autocorectăm: reparăm greșeala."
+  ],
+  [
+   "Ce facem dacă nu am auzit un cuvânt la dictare?",
+   "ascultăm cu atenție când se repetă",
+   [
+    "scriem orice cuvânt",
+    "lăsăm foaia goală",
+    "copiem de la coleg"
+   ],
+   "Cel care dictează repetă: ascultăm atent."
+  ],
+  [
+   "Câte rânduri ocupă un vers la autodictare?",
+   "un rând",
+   [
+    "două rânduri",
+    "jumătate de rând",
+    "o pagină"
+   ],
+   "Fiecare vers stă pe rândul lui."
+  ],
+  [
+   "Ce verificăm la sfârșitul dictării?",
+   "literele, cuvintele și semnele",
+   [
+    "doar titlul",
+    "doar desenul",
+    "nimic"
+   ],
+   "Verificăm tot ce am scris."
+  ],
+  [
+   "De ce copiem și semnele de punctuație?",
+   "ca textul să aibă același înțeles",
+   [
+    "ca să fie mai lung",
+    "pentru că sunt colorate",
+    "nu le copiem"
+   ],
+   "Semnele arată cum citim și ce înțelegem."
+  ],
+  [
+   "Cum transcriem textul?",
+   "propoziție cu propoziție",
+   [
+    "literă cu literă, fără să citim",
+    "tot dintr-odată",
+    "de la sfârșit spre început"
+   ],
+   "Citim o propoziție, apoi o scriem."
+  ]
+ ],
+ "greu": [
+  [
+   "Modelul: Vine iarna cu zăpadă. Care copie este fără greșeli?",
+   "Vine iarna cu zăpadă.",
+   [
+    "Vine iarna cu zăpadă!",
+    "Vine iana cu zăpadă.",
+    "Vine iarna cu zapadă."
+   ],
+   "Comparăm cuvânt cu cuvânt și semn cu semn cu modelul."
+  ],
+  [
+   "Modelul: Elena citește o carte. Care copie este fără greșeli?",
+   "Elena citește o carte.",
+   [
+    "Elena citește o carte?",
+    "Elena citște o carte.",
+    "Elena citeste o carte."
+   ],
+   "Comparăm cuvânt cu cuvânt și semn cu semn cu modelul."
+  ],
+  [
+   "Modelul: Afară plouă liniștit. Care copie este fără greșeli?",
+   "Afară plouă liniștit.",
+   [
+    "Afară plouă liniștit!",
+    "Afară plouă linștit.",
+    "Afara plouă liniștit."
+   ],
+   "Comparăm cuvânt cu cuvânt și semn cu semn cu modelul."
+  ],
+  [
+   "Modelul: Copiii cântă în cor. Copia: Copiii cântă cor. Ce s-a greșit în copie?",
+   "un cuvânt",
+   [
+    "semnul de la sfârșit",
+    "litera mare",
+    "o literă cu semn"
+   ],
+   "Comparăm cu atenție copia cu modelul."
+  ],
+  [
+   "Modelul: Bunicul taie lemne. Copia: Bunicul taie lemne Ce s-a greșit în copie?",
+   "semnul de la sfârșit",
+   [
+    "litera mare",
+    "o literă cu semn",
+    "un cuvânt"
+   ],
+   "Comparăm cu atenție copia cu modelul."
+  ],
+  [
+   "Modelul: Ce zi frumoasă! Copia: Ce zi frumoasă. Ce s-a greșit în copie?",
+   "semnul de la sfârșit",
+   [
+    "litera mare",
+    "o literă cu semn",
+    "un cuvânt"
+   ],
+   "Comparăm cu atenție copia cu modelul."
+  ],
+  [
+   "Modelul: Matei are o minge nouă. Copia: Matei are o minge noua. Ce s-a greșit în copie?",
+   "o literă cu semn",
+   [
+    "semnul de la sfârșit",
+    "litera mare",
+    "un cuvânt"
+   ],
+   "Comparăm cu atenție copia cu modelul."
+  ],
+  [
+   "Modelul: Vulpea fuge în pădure. Copia: Vulpea fuge pădure. Ce s-a greșit în copie?",
+   "un cuvânt",
+   [
+    "semnul de la sfârșit",
+    "litera mare",
+    "o literă cu semn"
+   ],
+   "Comparăm cu atenție copia cu modelul."
+  ],
+  [
+   "Modelul: Maria și Ana sunt surori. Copia: Maria și ana sunt surori. Ce s-a greșit în copie?",
+   "litera mare",
+   [
+    "semnul de la sfârșit",
+    "o literă cu semn",
+    "un cuvânt"
+   ],
+   "Comparăm cu atenție copia cu modelul."
+  ],
+  [
+   "La dictare am auzit: Ce faci acolo, Matei Ce semn punem la sfârșit?",
+   "semnul întrebării",
+   [
+    "semnul exclamării",
+    "punctul",
+    "virgula"
+   ],
+   "Vocea întreabă: punem semnul întrebării."
+  ],
+  [
+   "La dictare am auzit: Ce de zăpadă a căzut Ce semn punem la sfârșit?",
+   "semnul exclamării",
+   [
+    "semnul întrebării",
+    "punctul",
+    "virgula"
+   ],
+   "Vocea arată bucurie sau mirare: semnul exclamării."
+  ],
+  [
+   "La dictare am auzit: Ce ai primit de ziua ta Ce semn punem la sfârșit?",
+   "semnul întrebării",
+   [
+    "semnul exclamării",
+    "punctul",
+    "virgula"
+   ],
+   "Vocea întreabă: punem semnul întrebării."
+  ],
+  [
+   "La dictare am auzit: Ce dulce e mierea Ce semn punem la sfârșit?",
+   "semnul exclamării",
+   [
+    "semnul întrebării",
+    "punctul",
+    "virgula"
+   ],
+   "Vocea arată bucurie sau mirare: semnul exclamării."
+  ],
+  [
+   "La dictare am auzit: Ce face bunica Ce semn punem la sfârșit?",
+   "semnul întrebării",
+   [
+    "semnul exclamării",
+    "punctul",
+    "virgula"
+   ],
+   "Vocea întreabă: punem semnul întrebării."
+  ],
+  [
+   "La dictare am auzit: Ce mai așteptăm Ce semn punem la sfârșit?",
+   "semnul întrebării",
+   [
+    "semnul exclamării",
+    "punctul",
+    "virgula"
+   ],
+   "Vocea întreabă: punem semnul întrebării."
+  ],
+  [
+   "Câte versuri are poezia? Ninge liniștit în sat, / Totul e în alb îmbrăcat. / Iar copiii, cu săniuțe, / Zboară vesel pe ulițe.",
+   "patru",
+   [
+    "trei",
+    "două",
+    "cinci"
+   ],
+   "Fiecare vers e pe rândul lui: patru."
+  ],
+  [
+   "Cu ce cuvânt începe al treilea vers? Ninge liniștit în sat, / Totul e în alb îmbrăcat. / Iar copiii, cu săniuțe, / Zboară vesel pe ulițe.",
+   "Iar",
+   [
+    "Totul",
+    "Zboară",
+    "Ninge"
+   ],
+   "Al treilea vers: Iar copiii, cu săniuțe."
+  ],
+  [
+   "Câte cuvinte are versul: Totul e în alb îmbrăcat.?",
+   "cinci",
+   [
+    "patru",
+    "șase",
+    "trei"
+   ],
+   "Totul, e, în, alb, îmbrăcat."
+  ],
+  [
+   "Câte linii de dialog sunt? Ana a văzut un arici. — Unde te duci, ariciule? a întrebat ea. — Caut mere! a răspuns ariciul.",
+   "două",
+   [
+    "una",
+    "trei",
+    "niciuna"
+   ],
+   "Fiecare replică începe cu linia de dialog."
+  ],
+  [
+   "Câte semne de punctuație copiem? Ce frumos ninge! Vii afară?",
+   "două",
+   [
+    "unul",
+    "trei",
+    "patru"
+   ],
+   "Semnul exclamării și semnul întrebării."
+  ],
+  [
+   "Câte greșeli are copia? Modelul: Dan are un câine. Copia: dan are un caine",
+   "trei",
+   [
+    "două",
+    "una",
+    "patru"
+   ],
+   "Litera mare, â și punctul."
+  ],
+  [
+   "Câte greșeli are copia? Modelul: Unde e mingea? Copia: Unde e mingea.",
+   "una",
+   [
+    "două",
+    "trei",
+    "niciuna"
+   ],
+   "Semnul întrebării a devenit punct."
+  ],
+  [
+   "Câte greșeli are copia? Modelul: Bravo, Ana! Copia: Bravo, Ana!",
+   "niciuna",
+   [
+    "una",
+    "două",
+    "trei"
+   ],
+   "Copia e identică cu modelul."
+  ],
+  [
+   "Câte greșeli are copia? Modelul: Mara pictează flori. Copia: mara picteaza flori",
+   "trei",
+   [
+    "două",
+    "una",
+    "patru"
+   ],
+   "Litera mare, ă și punctul."
+  ],
+  [
+   "Câte greșeli are copia? Modelul: Ionuț merge în tabără. Copia: Ionuț merge în tabara.",
+   "două",
+   [
+    "una",
+    "trei",
+    "niciuna"
+   ],
+   "Două litere ă au fost scrise a."
+  ],
+  [
+   "Am auzit: — Mamă, unde e cheia? Cum scriem?",
+   "— Mamă, unde e cheia?",
+   [
+    "Mamă, unde e cheia?",
+    "— Mamă unde e cheia?",
+    "— Mamă, unde e cheia."
+   ],
+   "Linie de dialog, literă mare, virgulă și semnul întrebării."
+  ],
+  [
+   "Am auzit: Ce frumos cântă Ilinca! Cum scriem?",
+   "Ce frumos cântă Ilinca!",
+   [
+    "Ce frumos canta Ilinca!",
+    "Ce frumos cântă Ilinca?",
+    "Ce frumos cântă Ilinca."
+   ],
+   "Ilinca cu literă mare, la sfârșit semnul exclamării."
+  ],
+  [
+   "Am auzit: Bunicul și Victor pescuiesc. Cum scriem?",
+   "Bunicul și Victor pescuiesc.",
+   [
+    "Bunicul si Victor pescuiesc.",
+    "Bunicul și Victor pescuiesc?",
+    "Bunicul și Victor pescuiesc!"
+   ],
+   "Literă mare la început și la nume, punct la sfârșit."
+  ],
+  [
+   "Ordinea pașilor la transcriere este:",
+   "citim, scriem, verificăm",
+   [
+    "scriem, citim, verificăm",
+    "verificăm, scriem, citim",
+    "scriem, verificăm, citim"
+   ],
+   "Întâi citim, apoi scriem, la sfârșit verificăm."
+  ],
+  [
+   "Ordinea pașilor la autodictare este:",
+   "învățăm, scriem din memorie, verificăm",
+   [
+    "scriem, învățăm, verificăm",
+    "verificăm, învățăm, scriem",
+    "scriem din carte, învățăm, verificăm"
+   ],
+   "Învățăm poezia, o scriem din memorie, apoi verificăm în carte."
+  ],
+  [
+   "Ce diferență este între dictare și autodictare?",
+   "la dictare ascultăm pe altcineva",
+   [
+    "la dictare scriem din memorie",
+    "la autodictare ascultăm pe altcineva",
+    "nu e nicio diferență"
+   ],
+   "La autodictare ne dictăm singuri."
+  ],
+  [
+   "Ce diferență este între copiere și transcriere?",
+   "la transcriere schimbăm literele de tipar în litere de mână",
+   [
+    "la copiere scriem din memorie",
+    "la transcriere ascultăm",
+    "nu e nicio diferență"
+   ],
+   "Transcriem din tipar în litere de mână."
+  ],
+  [
+   "De ce citim tot textul înainte să-l transcriem?",
+   "ca să-l înțelegem",
+   [
+    "ca să-l uităm",
+    "ca să terminăm mai repede",
+    "ca să nu-l mai scriem"
+   ],
+   "Un text înțeles se scrie mai ușor, fără greșeli."
+  ],
+  [
+   "La dictare, vocea se miră. Ce semn punem?",
+   "semnul exclamării",
+   [
+    "semnul întrebării",
+    "punctul",
+    "virgula"
+   ],
+   "Mirarea și bucuria se scriu cu semnul exclamării."
+  ],
+  [
+   "La dictare, cel care dictează face o mică pauză în mijlocul propoziției. Ce semn poate fi acolo?",
+   "virgula",
+   [
+    "punctul",
+    "semnul întrebării",
+    "linia de dialog"
+   ],
+   "La virgulă facem o mică pauză."
+  ],
+  [
+   "Când comparăm copia cu modelul, unde punem degetele?",
+   "pe primul cuvânt din carte și din caiet",
+   [
+    "doar pe ultimul cuvânt",
+    "pe titlu",
+    "pe margine"
+   ],
+   "Comparăm cuvânt cu cuvânt, de la început până la capăt."
+  ],
+  [
+   "Poezia are patru versuri. Pe câte rânduri o scriem la autodictare?",
+   "patru",
+   [
+    "unul",
+    "două",
+    "opt"
+   ],
+   "Fiecare vers, pe rândul lui."
+  ],
+  [
+   "Linia de dialog se scrie la sfârșitul rândului.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Linia de dialog începe pe rând nou."
+  ],
+  [
+   "La transcriere copiem și virgulele.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Copiem toate semnele de punctuație."
+  ],
+  [
+   "La dictare scriem fără să vedem textul.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Doar ascultăm și scriem."
+  ],
+  [
+   "Câte greșeli are copia? Modelul: Pisica prinde un șoarece. Copia: pisica prinde un soarece.",
+   "două",
+   [
+    "una",
+    "trei",
+    "niciuna"
+   ],
+   "Litera mare și ș."
+  ],
+  [
+   "Câte greșeli are copia? Modelul: Mâine vine bunica! Copia: Mâine vine bunica.",
+   "una",
+   [
+    "două",
+    "trei",
+    "niciuna"
+   ],
+   "Semnul exclamării a devenit punct."
+  ],
+  [
+   "Câte greșeli are copia? Modelul: Ce ai în coș, Ana? Copia: Ce ai în cos Ana?",
+   "două",
+   [
+    "una",
+    "trei",
+    "niciuna"
+   ],
+   "Lipsesc ș și virgula."
+  ],
+  [
+   "Câte greșeli are copia? Modelul: Mihai și Dan joacă șah. Copia: Mihai și dan joacă sah",
+   "trei",
+   [
+    "două",
+    "una",
+    "patru"
+   ],
+   "Litera mare la Dan, ș și punctul."
+  ],
+  [
+   "Câte greșeli are copia? Modelul: Toamna cad frunzele. Copia: Toamna cad frunzele.",
+   "niciuna",
+   [
+    "una",
+    "două",
+    "trei"
+   ],
+   "Copia e identică."
+  ],
+  [
+   "Câte greșeli are copia? Modelul: Vai, ce frig e! Copia: Vai ce frig e?",
+   "două",
+   [
+    "una",
+    "trei",
+    "niciuna"
+   ],
+   "Lipsește virgula, iar semnul de la sfârșit e greșit."
+  ],
+  [
+   "Am auzit: Vino aici, Ionuț! Cum scriem?",
+   "Vino aici, Ionuț!",
+   [
+    "Vino aici Ionuț!",
+    "Vino aici, Ionuț?",
+    "Vino aici, Ionut!"
+   ],
+   "Virgulă înainte de nume, ț și semnul exclamării."
+  ],
+  [
+   "Am auzit: Ai teme, Sofia? Cum scriem?",
+   "Ai teme, Sofia?",
+   [
+    "Ai teme Sofia?",
+    "Ai teme, Sofia!",
+    "Ai teme, Sofia."
+   ],
+   "Virgulă înainte de nume și semnul întrebării."
+  ],
+  [
+   "Am auzit: Am cumpărat lapte, pâine și ouă. Cum scriem?",
+   "Am cumpărat lapte, pâine și ouă.",
+   [
+    "Am cumpărat lapte pâine și ouă.",
+    "Am cumpărat lapte, pâine, și ouă.",
+    "Am cumparat lapte, pâine și ouă."
+   ],
+   "Virgulă între lucruri, nu înainte de și; ă și â."
+  ],
+  [
+   "Ce facem cu o greșeală găsită la verificare?",
+   "o tăiem cu grijă și scriem corect",
+   [
+    "o lăsăm așa",
+    "rupem foaia",
+    "mâzgălim peste ea"
+   ],
+   "Corectăm îngrijit."
+  ],
+  [
+   "Ce scriem pe rând nou când transcriem un dialog?",
+   "fiecare replică, cu linia de dialog",
+   [
+    "fiecare cuvânt",
+    "doar titlul",
+    "doar semnele"
+   ],
+   "Fiecare replică începe pe rând nou."
+  ]
+ ]
+}

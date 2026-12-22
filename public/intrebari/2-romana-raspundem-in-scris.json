@@ -1,0 +1,1552 @@
+{
+ "id": "2-romana-raspundem-in-scris",
+ "titlu": "Răspundem în scris la întrebări",
+ "clasa": 2,
+ "materie": "romana",
+ "usor": [
+  [
+   "La ce întrebare răspunde: Ana și bunicul?",
+   "Cine?",
+   [
+    "Unde?",
+    "Când?",
+    "De ce?"
+   ],
+   "Cine? întreabă despre o persoană sau o ființă."
+  ],
+  [
+   "La ce întrebare răspunde: în grădină?",
+   "Unde?",
+   [
+    "Cine?",
+    "Când?",
+    "De ce?"
+   ],
+   "Unde? întreabă despre loc."
+  ],
+  [
+   "La ce întrebare răspunde: primăvara?",
+   "Când?",
+   [
+    "Cine?",
+    "Unde?",
+    "De ce?"
+   ],
+   "Când? întreabă despre timp."
+  ],
+  [
+   "La ce întrebare răspunde: pentru că era bolnav?",
+   "De ce?",
+   [
+    "Cine?",
+    "Unde?",
+    "Când?"
+   ],
+   "De ce? întreabă despre motiv: pentru că…"
+  ],
+  [
+   "La ce întrebare răspunde: lângă fântână?",
+   "Unde?",
+   [
+    "Cine?",
+    "Când?",
+    "De ce?"
+   ],
+   "Unde? întreabă despre loc."
+  ],
+  [
+   "La ce întrebare răspunde: toamna?",
+   "Când?",
+   [
+    "Cine?",
+    "Unde?",
+    "De ce?"
+   ],
+   "Când? întreabă despre timp."
+  ],
+  [
+   "La ce întrebare răspunde: bunicul?",
+   "Cine?",
+   [
+    "Unde?",
+    "Când?",
+    "De ce?"
+   ],
+   "Cine? întreabă despre o persoană sau o ființă."
+  ],
+  [
+   "La ce întrebare răspunde: pentru că ploua?",
+   "De ce?",
+   [
+    "Cine?",
+    "Unde?",
+    "Când?"
+   ],
+   "De ce? întreabă despre motiv: pentru că…"
+  ],
+  [
+   "La ce întrebare răspunde: în fiecare zi?",
+   "Când?",
+   [
+    "Cine?",
+    "Unde?",
+    "De ce?"
+   ],
+   "Când? întreabă despre timp."
+  ],
+  [
+   "La ce întrebare răspunde: la școală?",
+   "Unde?",
+   [
+    "Cine?",
+    "Când?",
+    "De ce?"
+   ],
+   "Unde? întreabă despre loc."
+  ],
+  [
+   "La ce întrebare răspunde: pisica?",
+   "Cine?",
+   [
+    "Unde?",
+    "Când?",
+    "De ce?"
+   ],
+   "Cine? întreabă despre o persoană sau o ființă."
+  ],
+  [
+   "La ce întrebare răspunde: pentru că i-a fost foame?",
+   "De ce?",
+   [
+    "Cine?",
+    "Unde?",
+    "Când?"
+   ],
+   "De ce? întreabă despre motiv: pentru că…"
+  ],
+  [
+   "La ce întrebare răspunde: dimineața?",
+   "Când?",
+   [
+    "Cine?",
+    "Unde?",
+    "De ce?"
+   ],
+   "Când? întreabă despre timp."
+  ],
+  [
+   "La ce întrebare răspunde: pe masă?",
+   "Unde?",
+   [
+    "Cine?",
+    "Când?",
+    "De ce?"
+   ],
+   "Unde? întreabă despre loc."
+  ],
+  [
+   "Mihai a mers la piață. Cine a mers la piață?",
+   "Mihai",
+   [
+    "piața",
+    "mama",
+    "Ana"
+   ],
+   "Căutăm răspunsul în propoziție."
+  ],
+  [
+   "Mihai a mers la piață. Unde a mers Mihai?",
+   "la piață",
+   [
+    "acasă",
+    "la școală",
+    "ieri"
+   ],
+   "Căutăm răspunsul în propoziție."
+  ],
+  [
+   "Azi, Ana pictează. Când pictează Ana?",
+   "azi",
+   [
+    "ieri",
+    "mâine",
+    "acasă"
+   ],
+   "Căutăm răspunsul în propoziție."
+  ],
+  [
+   "Azi, Ana pictează. Cine pictează?",
+   "Ana",
+   [
+    "Dan",
+    "mama",
+    "azi"
+   ],
+   "Căutăm răspunsul în propoziție."
+  ],
+  [
+   "Pisica doarme pe pat. Unde doarme pisica?",
+   "pe pat",
+   [
+    "sub masă",
+    "afară",
+    "noaptea"
+   ],
+   "Căutăm răspunsul în propoziție."
+  ],
+  [
+   "Pisica doarme pe pat. Cine doarme pe pat?",
+   "pisica",
+   [
+    "cățelul",
+    "bunica",
+    "patul"
+   ],
+   "Căutăm răspunsul în propoziție."
+  ],
+  [
+   "Vara, mergem la mare. Când mergem la mare?",
+   "vara",
+   [
+    "iarna",
+    "toamna",
+    "la mare"
+   ],
+   "Căutăm răspunsul în propoziție."
+  ],
+  [
+   "Vara, mergem la mare. Unde mergem vara?",
+   "la mare",
+   [
+    "la munte",
+    "acasă",
+    "la bunici"
+   ],
+   "Căutăm răspunsul în propoziție."
+  ],
+  [
+   "Dan plânge pentru că a căzut. De ce plânge Dan?",
+   "a căzut",
+   [
+    "e vesel",
+    "e seară",
+    "a câștigat"
+   ],
+   "Căutăm răspunsul în propoziție."
+  ],
+  [
+   "Seara, tata citește ziarul. Când citește tata ziarul?",
+   "seara",
+   [
+    "dimineața",
+    "la prânz",
+    "ziarul"
+   ],
+   "Căutăm răspunsul în propoziție."
+  ],
+  [
+   "Seara, tata citește ziarul. Ce citește tata?",
+   "ziarul",
+   [
+    "o carte",
+    "o revistă",
+    "seara"
+   ],
+   "Căutăm răspunsul în propoziție."
+  ],
+  [
+   "Elena se joacă în curte. Unde se joacă Elena?",
+   "în curte",
+   [
+    "în casă",
+    "la școală",
+    "în parc"
+   ],
+   "Căutăm răspunsul în propoziție."
+  ],
+  [
+   "Elena se joacă în curte. Cine se joacă?",
+   "Elena",
+   [
+    "Ana",
+    "curtea",
+    "Mara"
+   ],
+   "Căutăm răspunsul în propoziție."
+  ],
+  [
+   "Mâine plecăm la bunici. Când plecăm la bunici?",
+   "mâine",
+   [
+    "azi",
+    "ieri",
+    "la bunici"
+   ],
+   "Căutăm răspunsul în propoziție."
+  ],
+  [
+   "Mâine plecăm la bunici. Unde plecăm?",
+   "la bunici",
+   [
+    "la mare",
+    "la școală",
+    "mâine"
+   ],
+   "Căutăm răspunsul în propoziție."
+  ],
+  [
+   "Cățelul latră pentru că a venit poștașul. De ce latră cățelul?",
+   "a venit poștașul",
+   [
+    "e seară",
+    "plouă",
+    "îi e somn"
+   ],
+   "Căutăm răspunsul în propoziție."
+  ],
+  [
+   "Bunicul pescuiește la lac. Unde pescuiește bunicul?",
+   "la lac",
+   [
+    "la mare",
+    "în curte",
+    "la râu"
+   ],
+   "Căutăm răspunsul în propoziție."
+  ],
+  [
+   "Bunicul pescuiește la lac. Cine pescuiește?",
+   "bunicul",
+   [
+    "bunica",
+    "tata",
+    "lacul"
+   ],
+   "Căutăm răspunsul în propoziție."
+  ],
+  [
+   "Mărul bunicului: Cine a plantat mărul?",
+   "Ana și bunicul",
+   [
+    "Ana și mama",
+    "bunica și tata",
+    "Ana singură"
+   ],
+   "Primăvara, Ana și bunicul au plantat un măr."
+  ],
+  [
+   "Mărul bunicului: Ce au plantat?",
+   "un măr",
+   [
+    "un păr",
+    "o floare",
+    "un brad"
+   ],
+   "Au plantat un măr."
+  ],
+  [
+   "Mărul bunicului: Unde au plantat mărul?",
+   "în grădină",
+   [
+    "în parc",
+    "în pădure",
+    "pe câmp"
+   ],
+   "L-au plantat în grădină."
+  ],
+  [
+   "Mărul bunicului: Lângă ce au plantat mărul?",
+   "lângă fântână",
+   [
+    "lângă casă",
+    "lângă gard",
+    "lângă drum"
+   ],
+   "În grădină, lângă fântână."
+  ],
+  [
+   "Mărul bunicului: Când au plantat mărul?",
+   "primăvara",
+   [
+    "toamna",
+    "iarna",
+    "vara"
+   ],
+   "Primăvara au plantat mărul."
+  ],
+  [
+   "Mărul bunicului: Cine a udat pomul?",
+   "Ana",
+   [
+    "bunicul",
+    "mama",
+    "ploaia"
+   ],
+   "Ana a udat pomul."
+  ],
+  [
+   "Mărul bunicului: Cât de des a udat Ana pomul?",
+   "în fiecare zi",
+   [
+    "o dată pe an",
+    "niciodată",
+    "duminica"
+   ],
+   "Ana a udat pomul în fiecare zi."
+  ],
+  [
+   "Mărul bunicului: Când a dat mărul primele mere?",
+   "toamna",
+   [
+    "primăvara",
+    "iarna",
+    "vara"
+   ],
+   "Toamna, mărul a dat primele mere."
+  ],
+  [
+   "Mărul bunicului: Cum s-a simțit Ana?",
+   "s-a bucurat mult",
+   [
+    "s-a supărat",
+    "s-a speriat",
+    "a plâns"
+   ],
+   "Ana s-a bucurat mult."
+  ],
+  [
+   "Mărul bunicului: Ce a dat mărul toamna?",
+   "primele mere",
+   [
+    "primele flori",
+    "primele frunze",
+    "primele pere"
+   ],
+   "Toamna, mărul a dat primele mere."
+  ],
+  [
+   "Cu ce începem răspunsul scris?",
+   "cu literă mare",
+   [
+    "cu literă mică",
+    "cu un punct",
+    "cu o virgulă"
+   ],
+   "Orice propoziție începe cu literă mare."
+  ],
+  [
+   "Cu ce terminăm răspunsul scris?",
+   "cu punct",
+   [
+    "cu virgulă",
+    "cu liniuță",
+    "fără semn"
+   ],
+   "Răspunsul se termină cu punct."
+  ],
+  [
+   "Cum răspundem în scris?",
+   "cu o propoziție întreagă",
+   [
+    "cu un singur cuvânt",
+    "cu un desen",
+    "cu o întrebare"
+   ],
+   "Scriem o propoziție întreagă."
+  ],
+  [
+   "Ce întrebare folosim pentru loc?",
+   "Unde?",
+   [
+    "Cine?",
+    "Când?",
+    "De ce?"
+   ],
+   "Unde? întreabă despre loc."
+  ],
+  [
+   "Ce întrebare folosim pentru timp?",
+   "Când?",
+   [
+    "Cine?",
+    "Unde?",
+    "De ce?"
+   ],
+   "Când? întreabă despre timp."
+  ],
+  [
+   "Ce întrebare folosim pentru persoană?",
+   "Cine?",
+   [
+    "Unde?",
+    "Când?",
+    "De ce?"
+   ],
+   "Cine? întreabă despre persoană."
+  ],
+  [
+   "Ce întrebare folosim pentru motiv?",
+   "De ce?",
+   [
+    "Cine?",
+    "Unde?",
+    "Când?"
+   ],
+   "De ce? întreabă despre motiv."
+  ],
+  [
+   "Cu ce cuvinte începe des răspunsul la De ce?",
+   "pentru că",
+   [
+    "și apoi",
+    "dar nu",
+    "deci da"
+   ],
+   "La De ce? răspundem: pentru că…"
+  ],
+  [
+   "Răspundem doar cu ce scrie în text.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Nu inventăm."
+  ],
+  [
+   "Ce facem înainte să răspundem?",
+   "citim atent textul și întrebarea",
+   [
+    "închidem cartea",
+    "ghicim",
+    "întrebăm colegul"
+   ],
+   "Întâi citim cu atenție."
+  ]
+ ],
+ "normal": [
+  [
+   "La ce întrebare răspunde: doamna învățătoare?",
+   "Cine?",
+   [
+    "Unde?",
+    "Când?",
+    "De ce?"
+   ],
+   "Cine? întreabă despre o persoană sau o ființă."
+  ],
+  [
+   "La ce întrebare răspunde: pentru că a câștigat?",
+   "De ce?",
+   [
+    "Cine?",
+    "Unde?",
+    "Când?"
+   ],
+   "De ce? întreabă despre motiv: pentru că…"
+  ],
+  [
+   "La ce întrebare răspunde: ieri?",
+   "Când?",
+   [
+    "Cine?",
+    "Unde?",
+    "De ce?"
+   ],
+   "Când? întreabă despre timp."
+  ],
+  [
+   "La ce întrebare răspunde: în parc?",
+   "Unde?",
+   [
+    "Cine?",
+    "Când?",
+    "De ce?"
+   ],
+   "Unde? întreabă despre loc."
+  ],
+  [
+   "La ce întrebare răspunde: cățelul Azor?",
+   "Cine?",
+   [
+    "Unde?",
+    "Când?",
+    "De ce?"
+   ],
+   "Cine? întreabă despre o persoană sau o ființă."
+  ],
+  [
+   "La ce întrebare răspunde: pentru că era frig?",
+   "De ce?",
+   [
+    "Cine?",
+    "Unde?",
+    "Când?"
+   ],
+   "De ce? întreabă despre motiv: pentru că…"
+  ],
+  [
+   "La ce întrebare răspunde: vara trecută?",
+   "Când?",
+   [
+    "Cine?",
+    "Unde?",
+    "De ce?"
+   ],
+   "Când? întreabă despre timp."
+  ],
+  [
+   "La ce întrebare răspunde: sub pat?",
+   "Unde?",
+   [
+    "Cine?",
+    "Când?",
+    "De ce?"
+   ],
+   "Unde? întreabă despre loc."
+  ],
+  [
+   "La ce întrebare răspunde: colegii mei?",
+   "Cine?",
+   [
+    "Unde?",
+    "Când?",
+    "De ce?"
+   ],
+   "Cine? întreabă despre o persoană sau o ființă."
+  ],
+  [
+   "La ce întrebare răspunde: pentru că a învățat?",
+   "De ce?",
+   [
+    "Cine?",
+    "Unde?",
+    "Când?"
+   ],
+   "De ce? întreabă despre motiv: pentru că…"
+  ],
+  [
+   "La ce întrebare răspunde: seara, înainte de culcare?",
+   "Când?",
+   [
+    "Cine?",
+    "Unde?",
+    "De ce?"
+   ],
+   "Când? întreabă despre timp."
+  ],
+  [
+   "La ce întrebare răspunde: în pădure?",
+   "Unde?",
+   [
+    "Cine?",
+    "Când?",
+    "De ce?"
+   ],
+   "Unde? întreabă despre loc."
+  ],
+  [
+   "La ce întrebare răspunde: mama și tata?",
+   "Cine?",
+   [
+    "Unde?",
+    "Când?",
+    "De ce?"
+   ],
+   "Cine? întreabă despre o persoană sau o ființă."
+  ],
+  [
+   "La ce întrebare răspunde: ca să crească pomul?",
+   "De ce?",
+   [
+    "Cine?",
+    "Unde?",
+    "Când?"
+   ],
+   "De ce? întreabă despre motiv: pentru că…"
+  ],
+  [
+   "Ce cuvânt lipsește din întrebare? ___ a plantat mărul? (Ana și bunicul)",
+   "Cine",
+   [
+    "Unde",
+    "Când",
+    "De ce"
+   ],
+   "Răspunsul din paranteză ne arată ce întrebare punem."
+  ],
+  [
+   "Ce cuvânt lipsește din întrebare? ___ au plantat mărul? (în grădină)",
+   "Unde",
+   [
+    "Cine",
+    "Când",
+    "De ce"
+   ],
+   "Răspunsul din paranteză ne arată ce întrebare punem."
+  ],
+  [
+   "Ce cuvânt lipsește din întrebare? ___ au plantat mărul? (primăvara)",
+   "Când",
+   [
+    "Cine",
+    "Unde",
+    "De ce"
+   ],
+   "Răspunsul din paranteză ne arată ce întrebare punem."
+  ],
+  [
+   "Ce cuvânt lipsește din întrebare? ___ a dat mărul mere? (toamna)",
+   "Când",
+   [
+    "Cine",
+    "Unde",
+    "De ce"
+   ],
+   "Răspunsul din paranteză ne arată ce întrebare punem."
+  ],
+  [
+   "Ce cuvânt lipsește din întrebare? ___ a udat pomul? (Ana)",
+   "Cine",
+   [
+    "Unde",
+    "Când",
+    "De ce"
+   ],
+   "Răspunsul din paranteză ne arată ce întrebare punem."
+  ],
+  [
+   "Ce cuvânt lipsește din întrebare? ___ e fântâna? (în grădină)",
+   "Unde",
+   [
+    "Cine",
+    "Când",
+    "De ce"
+   ],
+   "Răspunsul din paranteză ne arată ce întrebare punem."
+  ],
+  [
+   "Ce cuvânt lipsește din întrebare? ___ s-a bucurat Ana? (pentru că mărul a dat mere)",
+   "De ce",
+   [
+    "Cine",
+    "Unde",
+    "Când"
+   ],
+   "Răspunsul din paranteză ne arată ce întrebare punem."
+  ],
+  [
+   "Ce cuvânt lipsește din întrebare? ___ vine bunica? (duminică)",
+   "Când",
+   [
+    "Cine",
+    "Unde",
+    "De ce"
+   ],
+   "Răspunsul din paranteză ne arată ce întrebare punem."
+  ],
+  [
+   "Ce cuvânt lipsește din întrebare? ___ se joacă copiii? (în parc)",
+   "Unde",
+   [
+    "Cine",
+    "Când",
+    "De ce"
+   ],
+   "Răspunsul din paranteză ne arată ce întrebare punem."
+  ],
+  [
+   "Ce cuvânt lipsește din întrebare? ___ a adus prăjituri? (mătușa)",
+   "Cine",
+   [
+    "Unde",
+    "Când",
+    "De ce"
+   ],
+   "Răspunsul din paranteză ne arată ce întrebare punem."
+  ],
+  [
+   "Ce cuvânt lipsește din întrebare? ___ ai întârziat? (pentru că a plouat)",
+   "De ce",
+   [
+    "Cine",
+    "Unde",
+    "Când"
+   ],
+   "Răspunsul din paranteză ne arată ce întrebare punem."
+  ],
+  [
+   "Ce cuvânt lipsește din întrebare? ___ ai pus cartea? (pe raft)",
+   "Unde",
+   [
+    "Cine",
+    "Când",
+    "De ce"
+   ],
+   "Răspunsul din paranteză ne arată ce întrebare punem."
+  ],
+  [
+   "Ce cuvânt lipsește din întrebare? ___ începe vacanța? (vineri)",
+   "Când",
+   [
+    "Cine",
+    "Unde",
+    "De ce"
+   ],
+   "Răspunsul din paranteză ne arată ce întrebare punem."
+  ],
+  [
+   "Ce cuvânt lipsește din întrebare? ___ cântă în cor? (Ioana)",
+   "Cine",
+   [
+    "Unde",
+    "Când",
+    "De ce"
+   ],
+   "Răspunsul din paranteză ne arată ce întrebare punem."
+  ],
+  [
+   "Ce cuvânt lipsește din întrebare? ___ doarme ursul? (în bârlog)",
+   "Unde",
+   [
+    "Cine",
+    "Când",
+    "De ce"
+   ],
+   "Răspunsul din paranteză ne arată ce întrebare punem."
+  ],
+  [
+   "Care răspuns e scris corect? Cine a plantat mărul?",
+   "Ana și bunicul au plantat mărul.",
+   [
+    "Ana și bunica au plantat mărul.",
+    "Ana și bunicul au plantat mărul",
+    "Ana și bunicul."
+   ],
+   "Propoziție întreagă, literă mare, punct."
+  ],
+  [
+   "Care răspuns e scris corect? Unde au plantat mărul?",
+   "Au plantat mărul în grădină.",
+   [
+    "Au plantat mărul în pădure.",
+    "Au plantat mărul în grădină",
+    "În grădină"
+   ],
+   "Propoziție întreagă, literă mare, punct."
+  ],
+  [
+   "Care răspuns e scris corect? Când au plantat mărul?",
+   "Au plantat mărul primăvara.",
+   [
+    "Primăvara",
+    "Au plantat mărul toamna.",
+    "Au plantat mărul primăvara"
+   ],
+   "Propoziție întreagă, literă mare, punct."
+  ],
+  [
+   "Care răspuns e scris corect? Cine a udat pomul?",
+   "Ana a udat pomul.",
+   [
+    "Ana.",
+    "Bunicul a udat pomul.",
+    "Ana a udat pomul"
+   ],
+   "Propoziție întreagă, literă mare, punct."
+  ],
+  [
+   "Care răspuns e scris corect? Ce au plantat?",
+   "Ana și bunicul au plantat un măr.",
+   [
+    "Un măr.",
+    "Ana și bunicul au plantat un păr.",
+    "Ana și bunicul au plantat un măr"
+   ],
+   "Folosim cuvintele din întrebare."
+  ],
+  [
+   "Care răspuns e scris corect? Când a dat mărul primele mere?",
+   "Mărul a dat primele mere toamna.",
+   [
+    "Toamna.",
+    "Mărul a dat primele mere vara.",
+    "Mărul a dat primele mere toamna"
+   ],
+   "Propoziție întreagă, literă mare, punct."
+  ],
+  [
+   "Care răspuns e scris corect? Cum s-a simțit Ana?",
+   "Ana s-a bucurat mult.",
+   [
+    "Bucuroasă.",
+    "Ana s-a supărat mult.",
+    "Ana s-a bucurat mult"
+   ],
+   "Propoziție întreagă, literă mare, punct."
+  ],
+  [
+   "Ce cuvinte din întrebare repetăm în răspunsul la: Unde au plantat mărul?",
+   "au plantat mărul",
+   [
+    "unde",
+    "în grădină",
+    "Ana s-a bucurat"
+   ],
+   "Au plantat mărul în grădină."
+  ],
+  [
+   "Ce cuvinte din întrebare repetăm în răspunsul la: Cine a udat pomul?",
+   "a udat pomul",
+   [
+    "cine",
+    "Ana",
+    "în fiecare zi"
+   ],
+   "Ana a udat pomul."
+  ],
+  [
+   "Ce greșeală are răspunsul: ana a udat pomul.?",
+   "începe cu literă mică",
+   [
+    "nu are punct",
+    "e prea scurt",
+    "nu are nicio greșeală"
+   ],
+   "Numele și începutul: literă mare."
+  ],
+  [
+   "Ce greșeală are răspunsul: Ana a udat pomul?",
+   "lipsește punctul",
+   [
+    "începe cu literă mică",
+    "e o întrebare",
+    "nu are nicio greșeală"
+   ],
+   "Răspunsul se termină cu punct."
+  ],
+  [
+   "Ce greșeală are răspunsul: În grădină.?",
+   "nu e o propoziție întreagă",
+   [
+    "lipsește punctul",
+    "e o literă mică",
+    "nu are nicio greșeală"
+   ],
+   "Scriem: Au plantat mărul în grădină."
+  ],
+  [
+   "Ce greșeală are răspunsul: Ana și bunicul au plantat mărul în parc.?",
+   "nu scrie asta în text",
+   [
+    "lipsește punctul",
+    "e scris cu literă mică",
+    "nu are nicio greșeală"
+   ],
+   "În text scrie: în grădină."
+  ],
+  [
+   "Ce greșeală are răspunsul: Mărul a dat mere vara.?",
+   "nu scrie asta în text",
+   [
+    "lipsește punctul",
+    "e scris cu literă mică",
+    "nu are nicio greșeală"
+   ],
+   "În text scrie: toamna."
+  ],
+  [
+   "Care întrebare are răspunsul: Au plantat mărul lângă fântână.?",
+   "Unde au plantat mărul?",
+   [
+    "Când au plantat mărul?",
+    "Cine a plantat mărul?",
+    "De ce s-a bucurat Ana?"
+   ],
+   "Lângă fântână arată locul."
+  ],
+  [
+   "Care întrebare are răspunsul: Ana a udat pomul în fiecare zi.?",
+   "Cât de des a udat Ana pomul?",
+   [
+    "Unde a udat Ana pomul?",
+    "De ce a plantat Ana pomul?",
+    "Cine a plantat mărul?"
+   ],
+   "În fiecare zi arată cât de des."
+  ],
+  [
+   "Care întrebare are răspunsul: Ana s-a bucurat mult.?",
+   "Cum s-a simțit Ana?",
+   [
+    "Unde era Ana?",
+    "Când a plantat Ana?",
+    "Cine a udat pomul?"
+   ],
+   "S-a bucurat arată cum s-a simțit."
+  ],
+  [
+   "Care întrebare are răspunsul: Toamna, mărul a dat primele mere.?",
+   "Când a dat mărul primele mere?",
+   [
+    "Cine a plantat mărul?",
+    "Unde e mărul?",
+    "Cine a udat pomul?"
+   ],
+   "Toamna arată timpul."
+  ],
+  [
+   "Ce cuvânt din răspuns arată motivul? Ana s-a bucurat pentru că mărul a dat mere.",
+   "pentru că",
+   [
+    "Ana",
+    "s-a bucurat",
+    "mere"
+   ],
+   "Pentru că arată motivul."
+  ],
+  [
+   "Ce cuvânt arată timpul? Primăvara, Ana și bunicul au plantat un măr.",
+   "primăvara",
+   [
+    "Ana",
+    "bunicul",
+    "un măr"
+   ],
+   "Primăvara răspunde la Când?"
+  ],
+  [
+   "Ce cuvinte arată locul? L-au plantat în grădină, lângă fântână.",
+   "în grădină, lângă fântână",
+   [
+    "L-au plantat",
+    "L-au",
+    "plantat"
+   ],
+   "Răspund la Unde?"
+  ],
+  [
+   "Răspunsul la Cine? este o persoană sau o ființă.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Ana, bunicul, pisica."
+  ],
+  [
+   "Răspunsul la Unde? este un timp.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Unde? întreabă despre loc."
+  ]
+ ],
+ "greu": [
+  [
+   "La ce întrebare răspunde: după ploaie?",
+   "Când?",
+   [
+    "Cine?",
+    "Unde?",
+    "De ce?"
+   ],
+   "Când? întreabă despre timp."
+  ],
+  [
+   "La ce întrebare răspunde: pe malul râului?",
+   "Unde?",
+   [
+    "Cine?",
+    "Când?",
+    "De ce?"
+   ],
+   "Unde? întreabă despre loc."
+  ],
+  [
+   "La ce întrebare răspunde: fratele meu?",
+   "Cine?",
+   [
+    "Unde?",
+    "Când?",
+    "De ce?"
+   ],
+   "Cine? întreabă despre o persoană sau o ființă."
+  ],
+  [
+   "La ce întrebare răspunde: pentru că s-a speriat?",
+   "De ce?",
+   [
+    "Cine?",
+    "Unde?",
+    "Când?"
+   ],
+   "De ce? întreabă despre motiv: pentru că…"
+  ],
+  [
+   "La ce întrebare răspunde: mâine?",
+   "Când?",
+   [
+    "Cine?",
+    "Unde?",
+    "De ce?"
+   ],
+   "Când? întreabă despre timp."
+  ],
+  [
+   "La ce întrebare răspunde: în bucătărie?",
+   "Unde?",
+   [
+    "Cine?",
+    "Când?",
+    "De ce?"
+   ],
+   "Unde? întreabă despre loc."
+  ],
+  [
+   "La ce întrebare răspunde: o veveriță?",
+   "Cine?",
+   [
+    "Unde?",
+    "Când?",
+    "De ce?"
+   ],
+   "Cine? întreabă despre o persoană sau o ființă."
+  ],
+  [
+   "La ce întrebare răspunde: pentru că a sunat clopoțelul?",
+   "De ce?",
+   [
+    "Cine?",
+    "Unde?",
+    "Când?"
+   ],
+   "De ce? întreabă despre motiv: pentru că…"
+  ],
+  [
+   "De ce s-a bucurat Ana? Alege răspunsul scris corect.",
+   "Ana s-a bucurat pentru că mărul a dat mere.",
+   [
+    "Pentru că mere.",
+    "Ana s-a bucurat pentru că a nins mult.",
+    "Ana s-a bucurat pentru că a primit o păpușă."
+   ],
+   "Folosim pentru că și ce scrie în text."
+  ],
+  [
+   "De ce credem că a crescut mărul frumos?",
+   "pentru că Ana l-a udat în fiecare zi",
+   [
+    "pentru că l-a vopsit Ana",
+    "pentru că era iarnă tot timpul",
+    "pentru că l-a mutat bunicul"
+   ],
+   "Ana a udat pomul în fiecare zi."
+  ],
+  [
+   "Ce NU scrie în textul Mărul bunicului?",
+   "Ana a cules mere cu mama.",
+   [
+    "Ana a udat pomul în fiecare zi.",
+    "Toamna, mărul a dat primele mere.",
+    "L-au plantat lângă fântână."
+   ],
+   "Răspundem doar cu ce scrie în text."
+  ],
+  [
+   "Care răspuns inventează ceva ce nu e în text? Unde au plantat mărul?",
+   "Au plantat mărul în livada vecinului.",
+   [
+    "Au plantat mărul în grădină.",
+    "Au plantat mărul lângă fântână.",
+    "Au plantat mărul în grădină, lângă fântână."
+   ],
+   "În text scrie: în grădină, lângă fântână."
+  ],
+  [
+   "Câte persoane apar în textul Mărul bunicului?",
+   "două",
+   [
+    "una",
+    "trei",
+    "patru"
+   ],
+   "Ana și bunicul."
+  ],
+  [
+   "Cât timp a trecut de la plantare până la primele mere?",
+   "de primăvara până toamna",
+   [
+    "o singură zi",
+    "zece ani",
+    "de iarnă până vara"
+   ],
+   "Primăvara au plantat, toamna au apărut mere."
+  ],
+  [
+   "Ce întrebare putem pune la cuvântul lângă fântână?",
+   "Unde?",
+   [
+    "Cine?",
+    "Când?",
+    "De ce?"
+   ],
+   "Lângă fântână e un loc."
+  ],
+  [
+   "Ce întrebare putem pune la cuvântul toamna?",
+   "Când?",
+   [
+    "Unde?",
+    "Cine?",
+    "De ce?"
+   ],
+   "Toamna e un timp."
+  ],
+  [
+   "Ce întrebare putem pune la cuvintele Ana și bunicul?",
+   "Cine?",
+   [
+    "Unde?",
+    "Când?",
+    "De ce?"
+   ],
+   "Ana și bunicul sunt persoane."
+  ],
+  [
+   "Care este răspunsul complet? Cine a plantat mărul și unde?",
+   "Ana și bunicul au plantat mărul în grădină.",
+   [
+    "Ana și bunicul.",
+    "În grădină.",
+    "Ana a plantat mărul."
+   ],
+   "Răspundem la ambele întrebări."
+  ],
+  [
+   "Care este răspunsul complet? Ce a făcut Ana și când?",
+   "Ana a udat pomul în fiecare zi.",
+   [
+    "Ana a udat.",
+    "În fiecare zi.",
+    "Ana."
+   ],
+   "Răspundem la ce și când."
+  ],
+  [
+   "Care răspuns e cel mai bun? De ce a udat Ana pomul?",
+   "Ana a udat pomul ca să crească.",
+   [
+    "Ana a udat.",
+    "ca să crească",
+    "Ana a udat pomul ca să crească"
+   ],
+   "Propoziție întreagă, cu punct."
+  ],
+  [
+   "Ce greșeli are răspunsul: ana s-a bucurat?",
+   "literă mică și lipsește punctul",
+   [
+    "doar lipsește punctul",
+    "doar e literă mică",
+    "nu are greșeli"
+   ],
+   "Literă mare la început, punct la sfârșit."
+  ],
+  [
+   "Ce greșeli are răspunsul: în grădină?",
+   "nu e propoziție, literă mică, lipsește punctul",
+   [
+    "doar lipsește punctul",
+    "doar e literă mică",
+    "nu are nicio greșeală"
+   ],
+   "Scriem: Au plantat mărul în grădină."
+  ],
+  [
+   "Ce greșeală are răspunsul la Când au plantat mărul?: Au plantat mărul în grădină.?",
+   "nu răspunde la întrebare",
+   [
+    "lipsește punctul",
+    "începe cu literă mică",
+    "nu are nicio greșeală"
+   ],
+   "Când? cere timpul: primăvara."
+  ],
+  [
+   "Ce greșeală are răspunsul la Cine a udat pomul?: Bunicul a udat pomul.?",
+   "nu e ce scrie în text",
+   [
+    "lipsește punctul",
+    "începe cu literă mică",
+    "nu are nicio greșeală"
+   ],
+   "În text, Ana a udat pomul."
+  ],
+  [
+   "Text: Ieri, Mihai a mers în parc. A hrănit porumbeii pentru că erau flămânzi. Cine a mers în parc?",
+   "Mihai a mers în parc.",
+   [
+    "Ieri a mers în parc.",
+    "Porumbeii au mers în parc.",
+    "Mama a mers în parc."
+   ],
+   "Cine? → Mihai."
+  ],
+  [
+   "Text: Ieri, Mihai a mers în parc. A hrănit porumbeii pentru că erau flămânzi. Unde a mers Mihai?",
+   "Mihai a mers în parc.",
+   [
+    "Mihai a mers ieri.",
+    "Mihai a mers la școală.",
+    "Mihai a mers la bunica."
+   ],
+   "Unde? → în parc."
+  ],
+  [
+   "Text: Ieri, Mihai a mers în parc. A hrănit porumbeii pentru că erau flămânzi. Când a mers Mihai în parc?",
+   "Mihai a mers în parc ieri.",
+   [
+    "Mihai a mers în parc azi.",
+    "Mihai a mers în parc mâine.",
+    "Mihai a mers în parc cu mama."
+   ],
+   "Când? → ieri."
+  ],
+  [
+   "Text: Ieri, Mihai a mers în parc. A hrănit porumbeii pentru că erau flămânzi. De ce a hrănit porumbeii?",
+   "Pentru că erau flămânzi.",
+   [
+    "Pentru că era ieri seară.",
+    "Pentru că era în parcul mare.",
+    "Pentru că plouase foarte mult."
+   ],
+   "De ce? → pentru că erau flămânzi."
+  ],
+  [
+   "Text: Seara, Ioana citește în pat o carte cu zâne. Ce citește Ioana?",
+   "Ioana citește o carte cu zâne.",
+   [
+    "Ioana citește o revistă.",
+    "Ioana citește o carte cu pirați.",
+    "Ioana citește un ziar."
+   ],
+   "În text: o carte cu zâne."
+  ],
+  [
+   "Text: Seara, Ioana citește în pat o carte cu zâne. Unde citește Ioana?",
+   "Ioana citește în pat.",
+   [
+    "Ioana citește seara.",
+    "Ioana citește la școală.",
+    "Ioana citește în parc."
+   ],
+   "Unde? → în pat."
+  ],
+  [
+   "Text: Seara, Ioana citește în pat o carte cu zâne. Când citește Ioana?",
+   "Ioana citește seara.",
+   [
+    "Ioana citește dimineața.",
+    "Ioana citește în pat.",
+    "Ioana citește la prânz."
+   ],
+   "Când? → seara."
+  ],
+  [
+   "Text: Iarna, Radu face un om de zăpadă în curte. Ce face Radu?",
+   "Radu face un om de zăpadă.",
+   [
+    "Radu face o sanie.",
+    "Radu face un castel de nisip.",
+    "Radu face o cabană."
+   ],
+   "În text: un om de zăpadă."
+  ],
+  [
+   "Text: Iarna, Radu face un om de zăpadă în curte. Când face Radu omul de zăpadă?",
+   "Radu face omul de zăpadă iarna.",
+   [
+    "Radu face omul de zăpadă vara.",
+    "Radu face omul de zăpadă în curte.",
+    "Radu face omul de zăpadă ieri."
+   ],
+   "Când? → iarna."
+  ],
+  [
+   "Text: Iarna, Radu face un om de zăpadă în curte. Unde face Radu omul de zăpadă?",
+   "Radu face omul de zăpadă în curte.",
+   [
+    "Radu face omul de zăpadă iarna.",
+    "Radu face omul de zăpadă în parc.",
+    "Radu face omul de zăpadă la școală."
+   ],
+   "Unde? → în curte."
+  ],
+  [
+   "Text: Sara a rămas acasă pentru că avea febră. De ce a rămas Sara acasă?",
+   "Sara a rămas acasă pentru că avea febră.",
+   [
+    "Sara a rămas acasă pentru că ploua.",
+    "Sara a rămas acasă pentru că era duminică.",
+    "Sara a rămas acasă."
+   ],
+   "De ce? → pentru că avea febră."
+  ],
+  [
+   "Text: Sara a rămas acasă pentru că avea febră. Cine a rămas acasă?",
+   "Sara a rămas acasă.",
+   [
+    "Mama a rămas acasă.",
+    "Febra a rămas acasă.",
+    "Doamna a rămas acasă."
+   ],
+   "Cine? → Sara."
+  ],
+  [
+   "Text: Bunica face plăcinte în bucătărie, duminica. Unde face bunica plăcinte?",
+   "Bunica face plăcinte în bucătărie.",
+   [
+    "Bunica face plăcinte duminica.",
+    "Bunica face plăcinte în curte.",
+    "Bunica face plăcinte la piață."
+   ],
+   "Unde? → în bucătărie."
+  ],
+  [
+   "Text: Bunica face plăcinte în bucătărie, duminica. Când face bunica plăcinte?",
+   "Bunica face plăcinte duminica.",
+   [
+    "Bunica face plăcinte luni.",
+    "Bunica face plăcinte în bucătărie.",
+    "Bunica face plăcinte seara."
+   ],
+   "Când? → duminica."
+  ],
+  [
+   "Text: Pisica Miți doarme sub masă. Cine doarme sub masă?",
+   "Pisica Miți doarme sub masă.",
+   [
+    "Cățelul doarme sub masă.",
+    "Bunica doarme sub masă.",
+    "Masa doarme sub pisică."
+   ],
+   "Cine? → pisica Miți."
+  ],
+  [
+   "Răspunsul la De ce? începe des cu pentru că.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Pentru că arată motivul."
+  ],
+  [
+   "Text: Toamna, Matei strânge frunze în curte cu tata. Cu cine strânge Matei frunze?",
+   "Matei strânge frunze cu tata.",
+   [
+    "Matei strânge frunze cu mama.",
+    "Matei strânge frunze toamna.",
+    "Matei strânge frunze în curte."
+   ],
+   "Cu cine? → cu tata."
+  ],
+  [
+   "Text: Toamna, Matei strânge frunze în curte cu tata. Ce strânge Matei?",
+   "Matei strânge frunze.",
+   [
+    "Matei strânge mere și pere.",
+    "Matei strânge castane.",
+    "Matei strânge jucăriile."
+   ],
+   "Ce? → frunze."
+  ],
+  [
+   "Text: Toamna, Matei strânge frunze în curte cu tata. Unde strânge Matei frunze?",
+   "Matei strânge frunze în curte.",
+   [
+    "Matei strânge frunze toamna.",
+    "Matei strânge frunze în parc.",
+    "Matei strânge frunze cu tata."
+   ],
+   "Unde? → în curte."
+  ],
+  [
+   "Text: Vara, Ilinca înoată în lac, pentru că e foarte cald. De ce înoată Ilinca?",
+   "Ilinca înoată pentru că e foarte cald.",
+   [
+    "Ilinca înoată pentru că e iarnă.",
+    "Ilinca înoată pentru că e în lac.",
+    "Ilinca înoată vara, în lac."
+   ],
+   "De ce? → pentru că e foarte cald."
+  ],
+  [
+   "Text: Vara, Ilinca înoată în lac, pentru că e foarte cald. Unde înoată Ilinca?",
+   "Ilinca înoată în lac.",
+   [
+    "Ilinca înoată în mare.",
+    "Ilinca înoată vara.",
+    "Ilinca înoată la bazin."
+   ],
+   "Unde? → în lac."
+  ],
+  [
+   "Text: Dimineața, cocoșul cântă pe gard. Cine cântă pe gard?",
+   "Cocoșul cântă pe gard.",
+   [
+    "Găina cântă pe gard.",
+    "Dimineața cântă pe gard.",
+    "Bunicul cântă pe gard."
+   ],
+   "Cine? → cocoșul."
+  ],
+  [
+   "Text: Dimineața, cocoșul cântă pe gard. Când cântă cocoșul?",
+   "Cocoșul cântă dimineața.",
+   [
+    "Cocoșul cântă seara.",
+    "Cocoșul cântă pe gard.",
+    "Cocoșul cântă noaptea."
+   ],
+   "Când? → dimineața."
+  ],
+  [
+   "Text: Dimineața, cocoșul cântă pe gard. Unde cântă cocoșul?",
+   "Cocoșul cântă pe gard.",
+   [
+    "Cocoșul cântă în coteț.",
+    "Cocoșul cântă dimineața.",
+    "Cocoșul cântă pe acoperiș."
+   ],
+   "Unde? → pe gard."
+  ],
+  [
+   "Care răspuns la Unde au plantat mărul? folosește cuvintele întrebării?",
+   "Au plantat mărul în grădină.",
+   [
+    "În grădină.",
+    "Grădina.",
+    "Acolo."
+   ],
+   "Repetăm: au plantat mărul."
+  ],
+  [
+   "Care răspuns la Când a dat mărul mere? e o propoziție întreagă?",
+   "Mărul a dat mere toamna.",
+   [
+    "Toamna.",
+    "Atunci.",
+    "În toamnă."
+   ],
+   "Repetăm: mărul a dat mere."
+  ],
+  [
+   "Putem scrie în răspuns lucruri care nu sunt în text.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Răspundem doar cu ce scrie în text."
+  ]
+ ]
+}

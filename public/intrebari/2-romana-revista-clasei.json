@@ -1,0 +1,1518 @@
+{
+ "id": "2-romana-revista-clasei",
+ "titlu": "Cartea, ziarul sau revista clasei",
+ "clasa": 2,
+ "materie": "romana",
+ "usor": [
+  [
+   "În ce rubrică punem: Am câștigat concursul de șah al școlii?",
+   "Știri din clasă",
+   [
+    "Sfaturi de la colegi",
+    "Poezia lunii",
+    "Desenele noastre"
+   ],
+   "Fiecare rubrică are texte sau desene de un anumit fel."
+  ],
+  [
+   "În ce rubrică punem: o poezie despre toamnă?",
+   "Poezia lunii",
+   [
+    "Sfaturi de la colegi",
+    "Desenele noastre",
+    "Ghicitori"
+   ],
+   "Fiecare rubrică are texte sau desene de un anumit fel."
+  ],
+  [
+   "În ce rubrică punem: desenul cu o pisică?",
+   "Desenele noastre",
+   [
+    "Sfaturi de la colegi",
+    "Ghicitori",
+    "Știri din clasă"
+   ],
+   "Fiecare rubrică are texte sau desene de un anumit fel."
+  ],
+  [
+   "În ce rubrică punem: Ce are dinți, dar nu mușcă? (pieptenele)?",
+   "Ghicitori",
+   [
+    "Sfaturi de la colegi",
+    "Știri din clasă",
+    "Poezia lunii"
+   ],
+   "Fiecare rubrică are texte sau desene de un anumit fel."
+  ],
+  [
+   "În ce rubrică punem: Cum să-ți faci ghiozdanul seara?",
+   "Sfaturi de la colegi",
+   [
+    "Știri din clasă",
+    "Poezia lunii",
+    "Desenele noastre"
+   ],
+   "Fiecare rubrică are texte sau desene de un anumit fel."
+  ],
+  [
+   "În ce rubrică punem: Avem un coleg nou: Andrei?",
+   "Știri din clasă",
+   [
+    "Sfaturi de la colegi",
+    "Ghicitori",
+    "Poezia lunii"
+   ],
+   "Fiecare rubrică are texte sau desene de un anumit fel."
+  ],
+  [
+   "În ce rubrică punem: versurile scrise de Ioana despre iarnă?",
+   "Poezia lunii",
+   [
+    "Sfaturi de la colegi",
+    "Știri din clasă",
+    "Desenele noastre"
+   ],
+   "Fiecare rubrică are texte sau desene de un anumit fel."
+  ],
+  [
+   "În ce rubrică punem: pictura cu un curcubeu?",
+   "Desenele noastre",
+   [
+    "Sfaturi de la colegi",
+    "Poezia lunii",
+    "Ghicitori"
+   ],
+   "Fiecare rubrică are texte sau desene de un anumit fel."
+  ],
+  [
+   "În ce rubrică punem: Albă ca laptele, cade din cer. (zăpada)?",
+   "Ghicitori",
+   [
+    "Sfaturi de la colegi",
+    "Desenele noastre",
+    "Știri din clasă"
+   ],
+   "Fiecare rubrică are texte sau desene de un anumit fel."
+  ],
+  [
+   "În ce rubrică punem: Cum să înveți o poezie ușor?",
+   "Sfaturi de la colegi",
+   [
+    "Poezia lunii",
+    "Desenele noastre",
+    "Ghicitori"
+   ],
+   "Fiecare rubrică are texte sau desene de un anumit fel."
+  ],
+  [
+   "În ce rubrică punem: Am plantat flori în curtea școlii?",
+   "Știri din clasă",
+   [
+    "Sfaturi de la colegi",
+    "Desenele noastre",
+    "Ghicitori"
+   ],
+   "Fiecare rubrică are texte sau desene de un anumit fel."
+  ],
+  [
+   "În ce rubrică punem: o poezie despre mama?",
+   "Poezia lunii",
+   [
+    "Sfaturi de la colegi",
+    "Ghicitori",
+    "Știri din clasă"
+   ],
+   "Fiecare rubrică are texte sau desene de un anumit fel."
+  ],
+  [
+   "În ce rubrică punem: Mâine avem serbare de Ziua Copilului?",
+   "Știri din clasă",
+   [
+    "Sfaturi de la colegi",
+    "Desenele noastre",
+    "Ghicitori"
+   ],
+   "Fiecare rubrică are texte sau desene de un anumit fel."
+  ],
+  [
+   "În ce rubrică punem: o poezie despre ghiozdan?",
+   "Poezia lunii",
+   [
+    "Sfaturi de la colegi",
+    "Ghicitori",
+    "Știri din clasă"
+   ],
+   "Fiecare rubrică are texte sau desene de un anumit fel."
+  ],
+  [
+   "În ce rubrică punem: desenul cu familia mea?",
+   "Desenele noastre",
+   [
+    "Sfaturi de la colegi",
+    "Știri din clasă",
+    "Poezia lunii"
+   ],
+   "Fiecare rubrică are texte sau desene de un anumit fel."
+  ],
+  [
+   "În ce rubrică punem: Nu are picioare, dar merge. (ceasul)?",
+   "Ghicitori",
+   [
+    "Sfaturi de la colegi",
+    "Poezia lunii",
+    "Desenele noastre"
+   ],
+   "Fiecare rubrică are texte sau desene de un anumit fel."
+  ],
+  [
+   "În ce rubrică punem: Cum să-ți ții banca în ordine?",
+   "Sfaturi de la colegi",
+   [
+    "Poezia lunii",
+    "Desenele noastre",
+    "Ghicitori"
+   ],
+   "Fiecare rubrică are texte sau desene de un anumit fel."
+  ],
+  [
+   "În ce rubrică punem: Doamna învățătoare ne-a adus un acvariu?",
+   "Știri din clasă",
+   [
+    "Sfaturi de la colegi",
+    "Poezia lunii",
+    "Desenele noastre"
+   ],
+   "Fiecare rubrică are texte sau desene de un anumit fel."
+  ],
+  [
+   "În ce rubrică punem: versurile despre fluturi scrise de Dan?",
+   "Poezia lunii",
+   [
+    "Sfaturi de la colegi",
+    "Desenele noastre",
+    "Ghicitori"
+   ],
+   "Fiecare rubrică are texte sau desene de un anumit fel."
+  ],
+  [
+   "În ce rubrică punem: desenul cu o navă spațială?",
+   "Desenele noastre",
+   [
+    "Sfaturi de la colegi",
+    "Ghicitori",
+    "Știri din clasă"
+   ],
+   "Fiecare rubrică are texte sau desene de un anumit fel."
+  ],
+  [
+   "În ce rubrică punem: Are coroană, dar nu e rege. (copacul)?",
+   "Ghicitori",
+   [
+    "Sfaturi de la colegi",
+    "Știri din clasă",
+    "Poezia lunii"
+   ],
+   "Fiecare rubrică are texte sau desene de un anumit fel."
+  ],
+  [
+   "În ce rubrică punem: Cum să traversezi strada în siguranță?",
+   "Sfaturi de la colegi",
+   [
+    "Desenele noastre",
+    "Ghicitori",
+    "Știri din clasă"
+   ],
+   "Fiecare rubrică are texte sau desene de un anumit fel."
+  ],
+  [
+   "În ce rubrică punem: Am strâns maculatură pentru reciclare?",
+   "Știri din clasă",
+   [
+    "Sfaturi de la colegi",
+    "Ghicitori",
+    "Poezia lunii"
+   ],
+   "Fiecare rubrică are texte sau desene de un anumit fel."
+  ],
+  [
+   "În ce rubrică punem: o poezie despre bunici?",
+   "Poezia lunii",
+   [
+    "Sfaturi de la colegi",
+    "Știri din clasă",
+    "Desenele noastre"
+   ],
+   "Fiecare rubrică are texte sau desene de un anumit fel."
+  ],
+  [
+   "Cuprins: Știri din clasă – 2, Poezia lunii – 4, Desenele noastre – 5, Ghicitori – 7, Sfaturi de la colegi – 8. La ce pagină găsim rubrica Știri din clasă?",
+   "pagina 2",
+   [
+    "pagina 4",
+    "pagina 5",
+    "pagina 7"
+   ],
+   "Căutăm rubrica în cuprins și citim numărul paginii."
+  ],
+  [
+   "Cuprins: Știri din clasă – 2, Poezia lunii – 4, Desenele noastre – 5, Ghicitori – 7, Sfaturi de la colegi – 8. La ce pagină găsim rubrica Ghicitori?",
+   "pagina 7",
+   [
+    "pagina 2",
+    "pagina 4",
+    "pagina 5"
+   ],
+   "Căutăm rubrica în cuprins și citim numărul paginii."
+  ],
+  [
+   "Cuprins: Știri din clasă – 2, Poezia lunii – 4, Desenele noastre – 5, Ghicitori – 7, Sfaturi de la colegi – 8. La ce pagină găsim rubrica Poezia lunii?",
+   "pagina 4",
+   [
+    "pagina 2",
+    "pagina 5",
+    "pagina 7"
+   ],
+   "Căutăm rubrica în cuprins și citim numărul paginii."
+  ],
+  [
+   "Cine scrie revista clasei?",
+   "toți copiii din clasă",
+   [
+    "doar doamna învățătoare",
+    "doar un elev",
+    "părinții"
+   ],
+   "Toți copiii scriu, în echipe."
+  ],
+  [
+   "Cine îi ajută pe copii la revistă?",
+   "doamna învățătoare",
+   [
+    "directorul unei fabrici",
+    "un vânzător",
+    "nimeni"
+   ],
+   "Doamna învățătoare îi ajută."
+  ],
+  [
+   "Ce are revista pe copertă?",
+   "numele revistei",
+   [
+    "adresele copiilor",
+    "telefoanele",
+    "o temă"
+   ],
+   "Numele stă pe copertă."
+  ],
+  [
+   "Unde scriem numele revistei?",
+   "pe copertă",
+   [
+    "pe ultima pagină, jos",
+    "pe spatele unei foi",
+    "nicăieri"
+   ],
+   "Coperta are numele revistei."
+  ],
+  [
+   "Ce nume are revista din lecție?",
+   "Ghiozdanul vesel",
+   [
+    "Penarul trist",
+    "Caietul mare",
+    "Banca verde"
+   ],
+   "Revista se numește Ghiozdanul vesel."
+  ],
+  [
+   "Cum se numesc părțile revistei, cu texte de același fel?",
+   "rubrici",
+   [
+    "capitole de matematică",
+    "bilete",
+    "afișe"
+   ],
+   "Știri, poezii, desene: rubrici."
+  ],
+  [
+   "Ce scriem sub fiecare text?",
+   "numele autorului",
+   [
+    "adresa noastră",
+    "numărul de telefon",
+    "data nașterii"
+   ],
+   "Așa știm cine a scris."
+  ],
+  [
+   "Ce NU scriem în revistă?",
+   "adresa și telefonul",
+   [
+    "poezii",
+    "ghicitori",
+    "știri din clasă"
+   ],
+   "Datele personale nu se scriu."
+  ],
+  [
+   "Unde găsim lista cu rubrici și pagini?",
+   "în cuprins",
+   [
+    "pe copertă",
+    "sub desene",
+    "în ghicitori"
+   ],
+   "Cuprinsul arată unde e fiecare rubrică."
+  ],
+  [
+   "Ce se scrie în rubrica Ghicitori?",
+   "ghicitori",
+   [
+    "știri",
+    "sfaturi",
+    "desene"
+   ],
+   "Rubrica are numele conținutului."
+  ],
+  [
+   "Ce se pune în rubrica Desenele noastre?",
+   "desene",
+   [
+    "poezii",
+    "ghicitori",
+    "știri"
+   ],
+   "Desenele copiilor."
+  ],
+  [
+   "Ce se scrie în rubrica Știri din clasă?",
+   "ce s-a întâmplat în clasă",
+   [
+    "ghicitori grele",
+    "reclame",
+    "rețete de prăjituri"
+   ],
+   "Știrile spun noutățile."
+  ],
+  [
+   "Ce se scrie în rubrica Poezia lunii?",
+   "o poezie",
+   [
+    "o știre",
+    "un desen",
+    "o ghicitoare"
+   ],
+   "Poezia aleasă pentru luna aceea."
+  ],
+  [
+   "Ce se scrie în rubrica Sfaturi de la colegi?",
+   "sfaturi utile",
+   [
+    "ghicitori",
+    "desene",
+    "poezii"
+   ],
+   "Colegii dau sfaturi."
+  ],
+  [
+   "Ce facem primul când facem revista?",
+   "alegem numele",
+   [
+    "adunăm paginile",
+    "corectăm",
+    "scriem cuprinsul"
+   ],
+   "Întâi alegem numele revistei."
+  ],
+  [
+   "Ce facem la sfârșit?",
+   "adunăm paginile",
+   [
+    "alegem numele",
+    "împărțim rubricile",
+    "scriem textele"
+   ],
+   "La sfârșit adunăm paginile, cuprinsul și coperta."
+  ],
+  [
+   "Revista o scrie toată clasa.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Toți copiii contribuie."
+  ],
+  [
+   "Pe revistă scriem telefonul colegilor.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Datele personale nu se scriu."
+  ],
+  [
+   "Ce găsim în cuprins?",
+   "rubricile și paginile",
+   [
+    "adresele copiilor",
+    "temele",
+    "notele"
+   ],
+   "Cuprinsul arată unde e fiecare rubrică."
+  ],
+  [
+   "Ce punem în revistă?",
+   "texte și desene",
+   [
+    "doar note",
+    "doar teme",
+    "jucării"
+   ],
+   "Revista are texte și desene."
+  ],
+  [
+   "Cine desenează în revistă?",
+   "copiii",
+   [
+    "vânzătorii",
+    "doar părinții",
+    "nimeni"
+   ],
+   "Copiii fac desenele."
+  ],
+  [
+   "Ce este coperta?",
+   "prima foaie a revistei",
+   [
+    "ultima pagină de ghicitori",
+    "o rubrică",
+    "un sfat"
+   ],
+   "Coperta e în față."
+  ],
+  [
+   "Câte rubrici are revista din lecție?",
+   "cinci",
+   [
+    "două",
+    "trei",
+    "zece"
+   ],
+   "Știri, poezie, desene, ghicitori, sfaturi."
+  ],
+  [
+   "Ce semnăm cu numele nostru?",
+   "textul scris de noi",
+   [
+    "textul colegului",
+    "revista altei clase",
+    "o carte din bibliotecă"
+   ],
+   "Semnăm doar ce am făcut noi."
+  ]
+ ],
+ "normal": [
+  [
+   "În ce rubrică punem: desenul cu bradul de Crăciun?",
+   "Desenele noastre",
+   [
+    "Sfaturi de la colegi",
+    "Știri din clasă",
+    "Poezia lunii"
+   ],
+   "Fiecare rubrică are texte sau desene de un anumit fel."
+  ],
+  [
+   "În ce rubrică punem: Are coadă lungă și fuge de pisică. (șoarecele)?",
+   "Ghicitori",
+   [
+    "Sfaturi de la colegi",
+    "Poezia lunii",
+    "Desenele noastre"
+   ],
+   "Fiecare rubrică are texte sau desene de un anumit fel."
+  ],
+  [
+   "În ce rubrică punem: Cum să ai grijă de cărți?",
+   "Sfaturi de la colegi",
+   [
+    "Desenele noastre",
+    "Ghicitori",
+    "Știri din clasă"
+   ],
+   "Fiecare rubrică are texte sau desene de un anumit fel."
+  ],
+  [
+   "În ce rubrică punem: Clasa noastră a mers la teatru?",
+   "Știri din clasă",
+   [
+    "Sfaturi de la colegi",
+    "Poezia lunii",
+    "Desenele noastre"
+   ],
+   "Fiecare rubrică are texte sau desene de un anumit fel."
+  ],
+  [
+   "În ce rubrică punem: o poezie despre primăvară?",
+   "Poezia lunii",
+   [
+    "Sfaturi de la colegi",
+    "Desenele noastre",
+    "Ghicitori"
+   ],
+   "Fiecare rubrică are texte sau desene de un anumit fel."
+  ],
+  [
+   "În ce rubrică punem: portretul doamnei învățătoare?",
+   "Desenele noastre",
+   [
+    "Sfaturi de la colegi",
+    "Ghicitori",
+    "Știri din clasă"
+   ],
+   "Fiecare rubrică are texte sau desene de un anumit fel."
+  ],
+  [
+   "În ce rubrică punem: Toarce și prinde șoareci. (pisica)?",
+   "Ghicitori",
+   [
+    "Sfaturi de la colegi",
+    "Știri din clasă",
+    "Poezia lunii"
+   ],
+   "Fiecare rubrică are texte sau desene de un anumit fel."
+  ],
+  [
+   "În ce rubrică punem: Cum să fii un coleg bun?",
+   "Sfaturi de la colegi",
+   [
+    "Ghicitori",
+    "Știri din clasă",
+    "Poezia lunii"
+   ],
+   "Fiecare rubrică are texte sau desene de un anumit fel."
+  ],
+  [
+   "În ce rubrică punem: Ne-am întors din excursie la munte?",
+   "Știri din clasă",
+   [
+    "Sfaturi de la colegi",
+    "Ghicitori",
+    "Poezia lunii"
+   ],
+   "Fiecare rubrică are texte sau desene de un anumit fel."
+  ],
+  [
+   "În ce rubrică punem: desenul cu un dinozaur?",
+   "Desenele noastre",
+   [
+    "Sfaturi de la colegi",
+    "Știri din clasă",
+    "Poezia lunii"
+   ],
+   "Fiecare rubrică are texte sau desene de un anumit fel."
+  ],
+  [
+   "În ce rubrică punem: Are ace, dar nu coase. (ariciul)?",
+   "Ghicitori",
+   [
+    "Sfaturi de la colegi",
+    "Poezia lunii",
+    "Desenele noastre"
+   ],
+   "Fiecare rubrică are texte sau desene de un anumit fel."
+  ],
+  [
+   "În ce rubrică punem: Cum să-ți speli bine mâinile?",
+   "Sfaturi de la colegi",
+   [
+    "Ghicitori",
+    "Știri din clasă",
+    "Poezia lunii"
+   ],
+   "Fiecare rubrică are texte sau desene de un anumit fel."
+  ],
+  [
+   "În ce rubrică punem: desenul cu școala noastră?",
+   "Desenele noastre",
+   [
+    "Sfaturi de la colegi",
+    "Ghicitori",
+    "Știri din clasă"
+   ],
+   "Fiecare rubrică are texte sau desene de un anumit fel."
+  ],
+  [
+   "În ce rubrică punem: Vara poartă haină verde, iarna o pierde. (pomul)?",
+   "Ghicitori",
+   [
+    "Sfaturi de la colegi",
+    "Știri din clasă",
+    "Poezia lunii"
+   ],
+   "Fiecare rubrică are texte sau desene de un anumit fel."
+  ],
+  [
+   "În ce rubrică punem: Cum să-ți împarți timpul pentru teme?",
+   "Sfaturi de la colegi",
+   [
+    "Știri din clasă",
+    "Poezia lunii",
+    "Desenele noastre"
+   ],
+   "Fiecare rubrică are texte sau desene de un anumit fel."
+  ],
+  [
+   "În ce rubrică punem: Colega noastră Mara a împlinit 8 ani?",
+   "Știri din clasă",
+   [
+    "Sfaturi de la colegi",
+    "Ghicitori",
+    "Poezia lunii"
+   ],
+   "Fiecare rubrică are texte sau desene de un anumit fel."
+  ],
+  [
+   "În ce rubrică punem: o poezie despre ploaie?",
+   "Poezia lunii",
+   [
+    "Sfaturi de la colegi",
+    "Știri din clasă",
+    "Desenele noastre"
+   ],
+   "Fiecare rubrică are texte sau desene de un anumit fel."
+  ],
+  [
+   "În ce rubrică punem: pictura cu marea?",
+   "Desenele noastre",
+   [
+    "Sfaturi de la colegi",
+    "Poezia lunii",
+    "Ghicitori"
+   ],
+   "Fiecare rubrică are texte sau desene de un anumit fel."
+  ],
+  [
+   "În ce rubrică punem: Fără aripi zboară, fără gură strigă. (vântul)?",
+   "Ghicitori",
+   [
+    "Sfaturi de la colegi",
+    "Desenele noastre",
+    "Știri din clasă"
+   ],
+   "Fiecare rubrică are texte sau desene de un anumit fel."
+  ],
+  [
+   "În ce rubrică punem: Cum să ai grijă de animale?",
+   "Sfaturi de la colegi",
+   [
+    "Poezia lunii",
+    "Desenele noastre",
+    "Ghicitori"
+   ],
+   "Fiecare rubrică are texte sau desene de un anumit fel."
+  ],
+  [
+   "În ce rubrică punem: Am primit cărți noi la biblioteca clasei?",
+   "Știri din clasă",
+   [
+    "Sfaturi de la colegi",
+    "Desenele noastre",
+    "Ghicitori"
+   ],
+   "Fiecare rubrică are texte sau desene de un anumit fel."
+  ],
+  [
+   "În ce rubrică punem: o poezie despre zăpadă?",
+   "Poezia lunii",
+   [
+    "Sfaturi de la colegi",
+    "Ghicitori",
+    "Știri din clasă"
+   ],
+   "Fiecare rubrică are texte sau desene de un anumit fel."
+  ],
+  [
+   "Cuprins: Ghicitori – 3, Știri din clasă – 5, Sfaturi de la colegi – 6, Poezia lunii – 9. La ce pagină găsim rubrica Ghicitori?",
+   "pagina 3",
+   [
+    "pagina 5",
+    "pagina 6",
+    "pagina 9"
+   ],
+   "Căutăm rubrica în cuprins și citim numărul paginii."
+  ],
+  [
+   "Cuprins: Ghicitori – 3, Știri din clasă – 5, Sfaturi de la colegi – 6, Poezia lunii – 9. La ce pagină găsim rubrica Știri din clasă?",
+   "pagina 5",
+   [
+    "pagina 3",
+    "pagina 6",
+    "pagina 9"
+   ],
+   "Căutăm rubrica în cuprins și citim numărul paginii."
+  ],
+  [
+   "Cuprins: Ghicitori – 3, Știri din clasă – 5, Sfaturi de la colegi – 6, Poezia lunii – 9. La ce pagină găsim rubrica Sfaturi de la colegi?",
+   "pagina 6",
+   [
+    "pagina 3",
+    "pagina 5",
+    "pagina 9"
+   ],
+   "Căutăm rubrica în cuprins și citim numărul paginii."
+  ],
+  [
+   "Cuprins: Ghicitori – 3, Știri din clasă – 5, Sfaturi de la colegi – 6, Poezia lunii – 9. La ce pagină găsim rubrica Poezia lunii?",
+   "pagina 9",
+   [
+    "pagina 3",
+    "pagina 5",
+    "pagina 6"
+   ],
+   "Căutăm rubrica în cuprins și citim numărul paginii."
+  ],
+  [
+   "Cuprins: Știri din clasă – 2, Poezia lunii – 4, Desenele noastre – 5, Ghicitori – 7, Sfaturi de la colegi – 8. La ce pagină găsim rubrica Desenele noastre?",
+   "pagina 5",
+   [
+    "pagina 2",
+    "pagina 4",
+    "pagina 7"
+   ],
+   "Căutăm rubrica în cuprins și citim numărul paginii."
+  ],
+  [
+   "Cuprins: Știri din clasă – 2, Poezia lunii – 4, Desenele noastre – 5, Ghicitori – 7, Sfaturi de la colegi – 8. La ce pagină găsim rubrica Sfaturi de la colegi?",
+   "pagina 8",
+   [
+    "pagina 2",
+    "pagina 4",
+    "pagina 5"
+   ],
+   "Căutăm rubrica în cuprins și citim numărul paginii."
+  ],
+  [
+   "Care este ordinea pașilor?",
+   "numele, rubricile, scrisul, corectura, paginile",
+   [
+    "scrisul, numele, paginile, rubricile, corectura",
+    "paginile, corectura, numele, scrisul, rubricile",
+    "corectura, scrisul, rubricile, paginile, numele"
+   ],
+   "Alegem numele, împărțim rubricile, scriem, corectăm, adunăm."
+  ],
+  [
+   "Ce facem după ce alegem numele revistei?",
+   "împărțim rubricile",
+   [
+    "adunăm paginile",
+    "corectăm textele",
+    "facem coperta"
+   ],
+   "Al doilea pas: rubricile."
+  ],
+  [
+   "Ce facem după ce scriem și desenăm?",
+   "corectăm și recitim",
+   [
+    "alegem numele",
+    "împărțim rubricile",
+    "nimic"
+   ],
+   "Verificăm greșelile."
+  ],
+  [
+   "Ce facem după ce corectăm textele?",
+   "adunăm paginile",
+   [
+    "alegem numele",
+    "împărțim rubricile",
+    "aruncăm foile"
+   ],
+   "La final: paginile, cuprinsul, coperta."
+  ],
+  [
+   "De ce lucrăm în echipe?",
+   "fiecare echipă are o rubrică",
+   [
+    "ca să nu lucreze nimeni",
+    "ca să ne certăm",
+    "ca să terminăm doar unul"
+   ],
+   "Împărțim munca."
+  ],
+  [
+   "De ce scriem numele autorului sub text?",
+   "ca să știm cine l-a scris",
+   [
+    "ca să umplem pagina",
+    "ca să fie mai lung",
+    "nu-l scriem"
+   ],
+   "Autorul semnează textul."
+  ],
+  [
+   "De ce nu scriem adresa în revistă?",
+   "pentru că sunt date personale",
+   [
+    "pentru că nu avem loc",
+    "pentru că e prea scurtă",
+    "pentru că e urâtă"
+   ],
+   "Protejăm datele personale."
+  ],
+  [
+   "La ce ne ajută cuprinsul?",
+   "să găsim repede o rubrică",
+   [
+    "să colorăm coperta",
+    "să scriem poezii",
+    "să ghicim"
+   ],
+   "Cuprinsul arată pagina fiecărei rubrici."
+  ],
+  [
+   "Ce aflăm din cuprins?",
+   "la ce pagină e fiecare rubrică",
+   [
+    "ce note avem",
+    "cine e directorul",
+    "cât e ceasul"
+   ],
+   "Cuprinsul: rubrici și pagini."
+  ],
+  [
+   "Ce mai putem face împreună, ca revista clasei?",
+   "cartea clasei",
+   [
+    "o mașină",
+    "o casă",
+    "un pod"
+   ],
+   "Cartea clasei sau ziarul de perete."
+  ],
+  [
+   "Unde lipim ziarul de perete?",
+   "pe un perete al clasei",
+   [
+    "sub bancă",
+    "în ghiozdan",
+    "în curte, pe jos"
+   ],
+   "Ziarul de perete se vede de toți."
+  ],
+  [
+   "Ce rubrică are știrea: Echipa clasei a câștigat crosul.?",
+   "Știri din clasă",
+   [
+    "Poezia lunii",
+    "Ghicitori",
+    "Desenele noastre"
+   ],
+   "O noutate din clasă."
+  ],
+  [
+   "Ce rubrică are sfatul: Pregătește-ți hainele de seara.?",
+   "Sfaturi de la colegi",
+   [
+    "Știri din clasă",
+    "Poezia lunii",
+    "Ghicitori"
+   ],
+   "Un sfat util."
+  ],
+  [
+   "Ce rubrică are textul: Ce are un ochi, dar nu vede? (acul)?",
+   "Ghicitori",
+   [
+    "Știri din clasă",
+    "Poezia lunii",
+    "Sfaturi de la colegi"
+   ],
+   "Este o ghicitoare."
+  ],
+  [
+   "Ce trebuie să aibă fiecare text din revistă?",
+   "numele autorului",
+   [
+    "adresa autorului",
+    "telefonul autorului",
+    "vârsta părinților"
+   ],
+   "Semnăm ce scriem."
+  ],
+  [
+   "Ce titlu poate avea o revistă a clasei?",
+   "Ghiozdanul vesel",
+   [
+    "Tabla înmulțirii",
+    "Adresa mea",
+    "Numărul de telefon"
+   ],
+   "Un nume vesel, potrivit."
+  ],
+  [
+   "Ce se află pe copertă, pe lângă nume?",
+   "un desen frumos",
+   [
+    "adresele elevilor",
+    "o ghicitoare lungă",
+    "tema pentru acasă"
+   ],
+   "Coperta are nume și desen."
+  ],
+  [
+   "De ce corectăm textele?",
+   "ca să nu avem greșeli",
+   [
+    "ca să fie mai lungi",
+    "ca să le ștergem",
+    "ca să nu le citească nimeni"
+   ],
+   "Recitim și corectăm."
+  ],
+  [
+   "Ce înseamnă să recitim un text?",
+   "să-l citim încă o dată",
+   [
+    "să-l ștergem",
+    "să-l rupem",
+    "să-l copiem de la altul"
+   ],
+   "Recitim ca să găsim greșeli."
+  ],
+  [
+   "Cine poate citi revista clasei?",
+   "colegii, părinții, alte clase",
+   [
+    "doar autorul",
+    "nimeni",
+    "doar directorul"
+   ],
+   "Revista se citește de mulți."
+  ],
+  [
+   "Revista are un cuprins cu pagini.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Cuprinsul arată unde e fiecare rubrică."
+  ],
+  [
+   "Doar doamna învățătoare scrie revista.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Copiii scriu, doamna îi ajută."
+  ]
+ ],
+ "greu": [
+  [
+   "În ce rubrică punem: desenul cu un castel?",
+   "Desenele noastre",
+   [
+    "Sfaturi de la colegi",
+    "Poezia lunii",
+    "Ghicitori"
+   ],
+   "Fiecare rubrică are texte sau desene de un anumit fel."
+  ],
+  [
+   "În ce rubrică punem: Are dinți, dar nu mănâncă. (fierăstrăul)?",
+   "Ghicitori",
+   [
+    "Sfaturi de la colegi",
+    "Desenele noastre",
+    "Știri din clasă"
+   ],
+   "Fiecare rubrică are texte sau desene de un anumit fel."
+  ],
+  [
+   "În ce rubrică punem: Cum să nu uiți ce ai de luat la școală?",
+   "Sfaturi de la colegi",
+   [
+    "Ghicitori",
+    "Știri din clasă",
+    "Poezia lunii"
+   ],
+   "Fiecare rubrică are texte sau desene de un anumit fel."
+  ],
+  [
+   "În ce rubrică punem: Am făcut ore de sport în aer liber?",
+   "Știri din clasă",
+   [
+    "Sfaturi de la colegi",
+    "Desenele noastre",
+    "Ghicitori"
+   ],
+   "Fiecare rubrică are texte sau desene de un anumit fel."
+  ],
+  [
+   "În ce rubrică punem: o poezie despre cățelul meu?",
+   "Poezia lunii",
+   [
+    "Sfaturi de la colegi",
+    "Ghicitori",
+    "Știri din clasă"
+   ],
+   "Fiecare rubrică are texte sau desene de un anumit fel."
+  ],
+  [
+   "În ce rubrică punem: desenul cu un balaur prietenos?",
+   "Desenele noastre",
+   [
+    "Sfaturi de la colegi",
+    "Știri din clasă",
+    "Poezia lunii"
+   ],
+   "Fiecare rubrică are texte sau desene de un anumit fel."
+  ],
+  [
+   "Cuprins: Poezia lunii – 2, Ghicitori – 4, Desenele noastre – 6, Știri din clasă – 8. La ce pagină găsim rubrica Poezia lunii?",
+   "pagina 2",
+   [
+    "pagina 4",
+    "pagina 6",
+    "pagina 8"
+   ],
+   "Căutăm rubrica în cuprins și citim numărul paginii."
+  ],
+  [
+   "Cuprins: Poezia lunii – 2, Ghicitori – 4, Desenele noastre – 6, Știri din clasă – 8. La ce pagină găsim rubrica Ghicitori?",
+   "pagina 4",
+   [
+    "pagina 2",
+    "pagina 6",
+    "pagina 8"
+   ],
+   "Căutăm rubrica în cuprins și citim numărul paginii."
+  ],
+  [
+   "Cuprins: Poezia lunii – 2, Ghicitori – 4, Desenele noastre – 6, Știri din clasă – 8. La ce pagină găsim rubrica Desenele noastre?",
+   "pagina 6",
+   [
+    "pagina 2",
+    "pagina 4",
+    "pagina 8"
+   ],
+   "Căutăm rubrica în cuprins și citim numărul paginii."
+  ],
+  [
+   "Cuprins: Poezia lunii – 2, Ghicitori – 4, Desenele noastre – 6, Știri din clasă – 8. La ce pagină găsim rubrica Știri din clasă?",
+   "pagina 8",
+   [
+    "pagina 2",
+    "pagina 4",
+    "pagina 6"
+   ],
+   "Căutăm rubrica în cuprins și citim numărul paginii."
+  ],
+  [
+   "Ce greșeală are pagina: Poezia lunii, fără nume sub poezie?",
+   "lipsește numele autorului",
+   [
+    "lipsește desenul",
+    "e prea scurtă",
+    "nu are nicio greșeală"
+   ],
+   "Sub fiecare text: autorul."
+  ],
+  [
+   "Ce greșeală are pagina cu: Știre: Ana, strada Florilor nr. 5, a câștigat.?",
+   "apar date personale",
+   [
+    "lipsește titlul",
+    "e prea scurtă",
+    "nu are nicio greșeală"
+   ],
+   "Adresa nu se scrie."
+  ],
+  [
+   "Ce greșeală e în rubrica Ghicitori, cu o poezie despre mama?",
+   "textul nu se potrivește rubricii",
+   [
+    "poezia e prea scurtă",
+    "lipsește coperta",
+    "nu are nicio greșeală"
+   ],
+   "Poezia merge la Poezia lunii."
+  ],
+  [
+   "Ce greșeală e în rubrica Desenele noastre, cu o știre?",
+   "textul nu se potrivește rubricii",
+   [
+    "știrea e prea lungă",
+    "lipsește cuprinsul",
+    "nu are nicio greșeală"
+   ],
+   "Știrea merge la Știri din clasă."
+  ],
+  [
+   "Ce lipsește dacă nu găsim pagina cu ghicitori?",
+   "cuprinsul",
+   [
+    "coperta",
+    "numele revistei",
+    "desenele"
+   ],
+   "Cuprinsul arată paginile."
+  ],
+  [
+   "Ce lipsește dacă nu știm cum se numește revista?",
+   "numele de pe copertă",
+   [
+    "cuprinsul",
+    "rubrica de știri",
+    "poezia lunii"
+   ],
+   "Numele e pe copertă."
+  ],
+  [
+   "Ce pas a fost sărit? Am ales numele. Am scris și am desenat. Am corectat. Am adunat paginile.",
+   "am împărțit rubricile",
+   [
+    "am ales numele",
+    "am corectat",
+    "am adunat paginile"
+   ],
+   "După nume: împărțim rubricile."
+  ],
+  [
+   "Ce pas a fost sărit? Am ales numele. Am împărțit rubricile. Am scris și am desenat. Am adunat paginile.",
+   "am corectat și recitit",
+   [
+    "am ales numele",
+    "am împărțit rubricile",
+    "am scris și am desenat"
+   ],
+   "Înainte de pagini: corectăm."
+  ],
+  [
+   "Ce pas a fost sărit? Am împărțit rubricile. Am scris. Am corectat. Am adunat paginile.",
+   "am ales numele",
+   [
+    "am împărțit rubricile",
+    "am corectat",
+    "am adunat paginile"
+   ],
+   "Primul pas: numele."
+  ],
+  [
+   "Ce pas vine al treilea?",
+   "scriem și desenăm",
+   [
+    "alegem numele",
+    "împărțim rubricile",
+    "adunăm paginile"
+   ],
+   "Nume, rubrici, scriem."
+  ],
+  [
+   "Ce pas vine al patrulea?",
+   "corectăm și recitim",
+   [
+    "scriem și desenăm",
+    "alegem numele",
+    "adunăm paginile"
+   ],
+   "După scris: corectura."
+  ],
+  [
+   "Câți pași are facerea revistei?",
+   "cinci",
+   [
+    "trei",
+    "patru",
+    "șase"
+   ],
+   "Nume, rubrici, scris, corectură, pagini."
+  ],
+  [
+   "Câte rubrici are revista din lecție, fără copertă și cuprins?",
+   "cinci",
+   [
+    "trei",
+    "patru",
+    "șase"
+   ],
+   "Știri, poezie, desene, ghicitori, sfaturi."
+  ],
+  [
+   "Cuprins: Știri din clasă – pagina 2, Poezia lunii – pagina 4, Ghicitori – pagina 6. La ce pagină e poezia?",
+   "pagina 4",
+   [
+    "pagina 2",
+    "pagina 6",
+    "pagina 1"
+   ],
+   "Poezia lunii – pagina 4."
+  ],
+  [
+   "Cuprins: Știri din clasă – pagina 2, Poezia lunii – pagina 4, Ghicitori – pagina 6. Ce găsim la pagina 6?",
+   "ghicitori",
+   [
+    "știri",
+    "poezia lunii",
+    "desene"
+   ],
+   "Ghicitori – pagina 6."
+  ],
+  [
+   "Cuprins: Știri din clasă – pagina 2, Poezia lunii – pagina 4, Ghicitori – pagina 6. Ce rubrică e prima?",
+   "Știri din clasă",
+   [
+    "Poezia lunii",
+    "Ghicitori",
+    "Desenele noastre"
+   ],
+   "Începe de la pagina 2."
+  ],
+  [
+   "Cuprins: Desenele noastre – pagina 3, Sfaturi de la colegi – pagina 5. Unde găsim sfaturile?",
+   "pagina 5",
+   [
+    "pagina 3",
+    "pagina 1",
+    "pagina 8"
+   ],
+   "Sfaturi de la colegi – pagina 5."
+  ],
+  [
+   "Cuprins: Desenele noastre – pagina 3, Sfaturi de la colegi – pagina 5. Ce e la pagina 3?",
+   "desene",
+   [
+    "sfaturi",
+    "poezii",
+    "ghicitori"
+   ],
+   "Desenele noastre – pagina 3."
+  ],
+  [
+   "Ce rubrică se potrivește cu textul: Nu uita să bei apă în pauză!?",
+   "Sfaturi de la colegi",
+   [
+    "Știri din clasă",
+    "Poezia lunii",
+    "Ghicitori"
+   ],
+   "Este un sfat."
+  ],
+  [
+   "Ce rubrică se potrivește cu textul: Toamna a venit, / Frunza a-ngălbenit.?",
+   "Poezia lunii",
+   [
+    "Știri din clasă",
+    "Ghicitori",
+    "Sfaturi de la colegi"
+   ],
+   "Versuri cu rimă: poezie."
+  ],
+  [
+   "Ce rubrică se potrivește cu textul: Joi am vizitat muzeul satului.?",
+   "Știri din clasă",
+   [
+    "Poezia lunii",
+    "Ghicitori",
+    "Sfaturi de la colegi"
+   ],
+   "O noutate: știre."
+  ],
+  [
+   "Ce rubrică se potrivește cu textul: Iarna-i albă, vara-i verde, cine e? (bradul)?",
+   "Ghicitori",
+   [
+    "Poezia lunii",
+    "Știri din clasă",
+    "Sfaturi de la colegi"
+   ],
+   "Întrebare care se ghicește."
+  ],
+  [
+   "Ce semnătură e potrivită sub o poezie?",
+   "Ioana P., clasa a II-a",
+   [
+    "Ioana, strada Mare nr. 3",
+    "Ioana, tel. 0722…",
+    "fără nume"
+   ],
+   "Numele, fără date personale."
+  ],
+  [
+   "Ce titlu e bun pentru o revistă a clasei?",
+   "Ghiozdanul vesel",
+   [
+    "Ce am mâncat la prânz azi, luni",
+    "Revista",
+    "Adresele noastre"
+   ],
+   "Nume scurt, vesel, potrivit."
+  ],
+  [
+   "Cine scrie la rubrica Sfaturi de la colegi?",
+   "colegii din clasă",
+   [
+    "părinții colegilor",
+    "directorul școlii",
+    "un scriitor celebru"
+   ],
+   "Chiar numele o spune."
+  ],
+  [
+   "Ce asemănare au revista clasei și ziarul de perete?",
+   "sunt făcute de toți copiii",
+   [
+    "sunt cumpărate de la magazin",
+    "sunt scrise de doamna",
+    "sunt fără texte"
+   ],
+   "Toți copiii contribuie."
+  ],
+  [
+   "Prin ce diferă ziarul de perete de revistă?",
+   "se lipește pe perete",
+   [
+    "nu are texte",
+    "e făcut de un singur om",
+    "are date personale"
+   ],
+   "Ziarul de perete se lipește."
+  ],
+  [
+   "Ce facem cu textul unui coleg care are greșeli?",
+   "îl ajutăm să-l corecteze",
+   [
+    "îl aruncăm",
+    "râdem de el",
+    "îl lăsăm cu greșeli"
+   ],
+   "Corectăm împreună."
+  ],
+  [
+   "Ce rol are doamna învățătoare?",
+   "îi ajută pe copii",
+   [
+    "scrie totul singură",
+    "nu face nimic",
+    "desenează coperta singură"
+   ],
+   "Copiii lucrează, doamna ajută."
+  ],
+  [
+   "Ce faci dacă echipa ta are rubrica Ghicitori?",
+   "scrii și cauți ghicitori",
+   [
+    "scrii știri",
+    "faci desene",
+    "scrii poezii"
+   ],
+   "Fiecare echipă se ocupă de rubrica ei."
+  ],
+  [
+   "Cuprinsul se face înainte să scriem textele.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Cuprinsul se face la sfârșit, când adunăm paginile."
+  ],
+  [
+   "Fiecare echipă se ocupă de o rubrică.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Așa împărțim munca."
+  ],
+  [
+   "Sub fiecare desen scriem cine l-a făcut.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Autorul desenului semnează."
+  ],
+  [
+   "Ce pas vine imediat după: împărțim rubricile?",
+   "scriem și desenăm",
+   [
+    "alegem numele",
+    "adunăm paginile",
+    "corectăm și recitim"
+   ],
+   "Rubrici, apoi scriem."
+  ],
+  [
+   "Ce pas vine imediat înainte de: corectăm și recitim?",
+   "scriem și desenăm",
+   [
+    "alegem numele",
+    "adunăm paginile",
+    "împărțim rubricile"
+   ],
+   "Scriem, apoi corectăm."
+  ],
+  [
+   "Ce informație e personală și nu intră în revistă?",
+   "numărul de telefon",
+   [
+    "titlul poeziei",
+    "numele rubricii",
+    "numărul paginii"
+   ],
+   "Telefonul e dată personală."
+  ],
+  [
+   "Ce pas lipsește? Alegem numele, împărțim rubricile, ___, corectăm, adunăm paginile.",
+   "scriem și desenăm",
+   [
+    "facem coperta",
+    "tipărim afișe",
+    "plecăm acasă"
+   ],
+   "Al treilea pas: scriem și desenăm."
+  ],
+  [
+   "Ce facem cu ultimul pas, adunăm paginile?",
+   "facem cuprinsul și coperta",
+   [
+    "scriem primele texte",
+    "alegem rubricile",
+    "alegem numele"
+   ],
+   "La final: pagini, cuprins, copertă."
+  ],
+  [
+   "Ce nu trebuie să lipsească de pe o pagină cu o știre?",
+   "numele celui care a scris",
+   [
+    "adresa celui care a scris",
+    "telefonul părinților",
+    "o ghicitoare"
+   ],
+   "Fiecare text are autor."
+  ],
+  [
+   "Ce rubrică are sfatul: Citește în fiecare seară câte o pagină.?",
+   "Sfaturi de la colegi",
+   [
+    "Știri din clasă",
+    "Poezia lunii",
+    "Ghicitori"
+   ],
+   "Un sfat dat de un coleg."
+  ],
+  [
+   "Câte texte are o revistă cu 5 rubrici, câte 2 texte în fiecare?",
+   "10",
+   [
+    "7",
+    "5",
+    "12"
+   ],
+   "5 rubrici × 2 texte = 10."
+  ]
+ ]
+}

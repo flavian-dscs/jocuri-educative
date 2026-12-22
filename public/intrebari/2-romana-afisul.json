@@ -1,0 +1,1504 @@
+{
+ "id": "2-romana-afisul",
+ "titlu": "Afișul",
+ "clasa": 2,
+ "materie": "romana",
+ "usor": [
+  [
+   "Ce informație din afiș este: Clasa a II-a B?",
+   "cine organizează",
+   [
+    "ce se întâmplă",
+    "unde are loc",
+    "când are loc"
+   ],
+   "Cine face evenimentul: organizatorul."
+  ],
+  [
+   "Ce informație din afiș este: colinde, poezii și teatru?",
+   "ce se întâmplă",
+   [
+    "cine organizează",
+    "unde are loc",
+    "când are loc"
+   ],
+   "Ce fel de eveniment este."
+  ],
+  [
+   "Ce informație din afiș este: sala de sport?",
+   "unde are loc",
+   [
+    "cine organizează",
+    "ce se întâmplă",
+    "când are loc"
+   ],
+   "Locul unde are loc evenimentul."
+  ],
+  [
+   "Ce informație din afiș este: vineri, 18 decembrie, ora 11?",
+   "când are loc",
+   [
+    "cine organizează",
+    "ce se întâmplă",
+    "unde are loc"
+   ],
+   "Ziua și ora evenimentului."
+  ],
+  [
+   "Ce informație din afiș este: Clubul de șah al școlii?",
+   "cine organizează",
+   [
+    "ce se întâmplă",
+    "unde are loc",
+    "când are loc"
+   ],
+   "Cine face evenimentul: organizatorul."
+  ],
+  [
+   "Ce informație din afiș este: concurs de șah?",
+   "ce se întâmplă",
+   [
+    "cine organizează",
+    "unde are loc",
+    "când are loc"
+   ],
+   "Ce fel de eveniment este."
+  ],
+  [
+   "Ce informație din afiș este: biblioteca școlii?",
+   "unde are loc",
+   [
+    "cine organizează",
+    "ce se întâmplă",
+    "când are loc"
+   ],
+   "Locul unde are loc evenimentul."
+  ],
+  [
+   "Ce informație din afiș este: luni, ora 12?",
+   "când are loc",
+   [
+    "cine organizează",
+    "ce se întâmplă",
+    "unde are loc"
+   ],
+   "Ziua și ora evenimentului."
+  ],
+  [
+   "Ce informație din afiș este: Elevii clasei a IV-a?",
+   "cine organizează",
+   [
+    "ce se întâmplă",
+    "unde are loc",
+    "când are loc"
+   ],
+   "Cine face evenimentul: organizatorul."
+  ],
+  [
+   "Ce informație din afiș este: expoziție de desene?",
+   "ce se întâmplă",
+   [
+    "cine organizează",
+    "unde are loc",
+    "când are loc"
+   ],
+   "Ce fel de eveniment este."
+  ],
+  [
+   "Ce informație din afiș este: holul școlii?",
+   "unde are loc",
+   [
+    "cine organizează",
+    "ce se întâmplă",
+    "când are loc"
+   ],
+   "Locul unde are loc evenimentul."
+  ],
+  [
+   "Ce informație din afiș este: joi, 5 martie, ora 10?",
+   "când are loc",
+   [
+    "cine organizează",
+    "ce se întâmplă",
+    "unde are loc"
+   ],
+   "Ziua și ora evenimentului."
+  ],
+  [
+   "Ce informație din afiș este: carnaval cu măști?",
+   "ce se întâmplă",
+   [
+    "cine organizează",
+    "unde are loc",
+    "când are loc"
+   ],
+   "Ce fel de eveniment este."
+  ],
+  [
+   "Ce informație din afiș este: curtea școlii, lângă teren?",
+   "unde are loc",
+   [
+    "cine organizează",
+    "ce se întâmplă",
+    "când are loc"
+   ],
+   "Locul unde are loc evenimentul."
+  ],
+  [
+   "Ce informație din afiș este: duminică, ora 10?",
+   "când are loc",
+   [
+    "cine organizează",
+    "ce se întâmplă",
+    "unde are loc"
+   ],
+   "Ziua și ora evenimentului."
+  ],
+  [
+   "Ce informație din afiș este: teatru de păpuși?",
+   "ce se întâmplă",
+   [
+    "cine organizează",
+    "unde are loc",
+    "când are loc"
+   ],
+   "Ce fel de eveniment este."
+  ],
+  [
+   "Ce informație din afiș este: sala mare a școlii?",
+   "unde are loc",
+   [
+    "cine organizează",
+    "ce se întâmplă",
+    "când are loc"
+   ],
+   "Locul unde are loc evenimentul."
+  ],
+  [
+   "Ce informație din afiș este: marți, 2 iunie?",
+   "când are loc",
+   [
+    "cine organizează",
+    "ce se întâmplă",
+    "unde are loc"
+   ],
+   "Ziua și ora evenimentului."
+  ],
+  [
+   "Ce informație din afiș este: târg de carte?",
+   "ce se întâmplă",
+   [
+    "cine organizează",
+    "unde are loc",
+    "când are loc"
+   ],
+   "Ce fel de eveniment este."
+  ],
+  [
+   "Ce informație din afiș este: holul de la etajul 1?",
+   "unde are loc",
+   [
+    "cine organizează",
+    "ce se întâmplă",
+    "când are loc"
+   ],
+   "Locul unde are loc evenimentul."
+  ],
+  [
+   "Ce informație din afiș este: joi după-amiază, ora 16?",
+   "când are loc",
+   [
+    "cine organizează",
+    "ce se întâmplă",
+    "unde are loc"
+   ],
+   "Ziua și ora evenimentului."
+  ],
+  [
+   "Ce informație din afiș este: cros pentru toți copiii?",
+   "ce se întâmplă",
+   [
+    "cine organizează",
+    "unde are loc",
+    "când are loc"
+   ],
+   "Ce fel de eveniment este."
+  ],
+  [
+   "Ce informație din afiș este: parcul din cartier?",
+   "unde are loc",
+   [
+    "cine organizează",
+    "ce se întâmplă",
+    "când are loc"
+   ],
+   "Locul unde are loc evenimentul."
+  ],
+  [
+   "Ce informație din afiș este: pe 1 iunie, ora 10?",
+   "când are loc",
+   [
+    "cine organizează",
+    "ce se întâmplă",
+    "unde are loc"
+   ],
+   "Ziua și ora evenimentului."
+  ],
+  [
+   "Ce informație din afiș este: concurs de recitări?",
+   "ce se întâmplă",
+   [
+    "cine organizează",
+    "unde are loc",
+    "când are loc"
+   ],
+   "Ce fel de eveniment este."
+  ],
+  [
+   "Ce informație din afiș este: clasa a II-a A, la etaj?",
+   "unde are loc",
+   [
+    "cine organizează",
+    "ce se întâmplă",
+    "când are loc"
+   ],
+   "Locul unde are loc evenimentul."
+  ],
+  [
+   "Cui se adresează afișul?",
+   "tuturor",
+   [
+    "unei singure persoane",
+    "doar mamei",
+    "doar doamnei învățătoare"
+   ],
+   "Afișul e pentru toți cei care îl văd."
+  ],
+  [
+   "Unde punem afișul?",
+   "la vedere",
+   [
+    "sub bancă",
+    "în ghiozdan",
+    "în sertar"
+   ],
+   "Afișul trebuie văzut de toți."
+  ],
+  [
+   "Unde putem lipi afișul?",
+   "pe ușa clasei",
+   [
+    "sub covor",
+    "în penar",
+    "în dulap"
+   ],
+   "Îl punem la vedere: pe ușă, pe avizier."
+  ],
+  [
+   "Unde putem pune afișul în școală?",
+   "pe avizier",
+   [
+    "în coșul de gunoi",
+    "în cutia cu creioane",
+    "sub catedră"
+   ],
+   "Avizierul e locul pentru anunțuri."
+  ],
+  [
+   "Unde scriem titlul afișului?",
+   "sus, cu litere mari",
+   [
+    "jos, cu litere mici",
+    "pe spate",
+    "nicăieri"
+   ],
+   "Titlul se vede primul."
+  ],
+  [
+   "Cum sunt literele pe afiș?",
+   "mari",
+   [
+    "foarte mici",
+    "șterse",
+    "înghesuite"
+   ],
+   "Literele mari se văd de departe."
+  ],
+  [
+   "Cât text are un afiș?",
+   "puțin",
+   [
+    "foarte mult",
+    "o pagină întreagă",
+    "o poveste"
+   ],
+   "Afișul are puțin text, ușor de citit."
+  ],
+  [
+   "Ce mai are afișul, pe lângă text?",
+   "un desen",
+   [
+    "o hartă a lumii",
+    "un exercițiu",
+    "o problemă"
+   ],
+   "Desenul atrage privirea."
+  ],
+  [
+   "Ce invitație scriem la sfârșitul afișului?",
+   "Vă așteptăm cu drag!",
+   [
+    "Nu veniți!",
+    "Stați acasă!",
+    "Pa, pa!"
+   ],
+   "Îi chemăm pe toți să vină."
+  ],
+  [
+   "Ce titlu are afișul serbării de iarnă?",
+   "SERBAREA DE CRĂCIUN",
+   [
+    "Bună ziua",
+    "Ana are mere",
+    "Tema de mâine"
+   ],
+   "Titlul spune ce eveniment este."
+  ],
+  [
+   "Cine organizează serbarea din afiș?",
+   "Clasa a II-a B",
+   [
+    "Sala de sport",
+    "Vineri, ora 11",
+    "Colinde și poezii"
+   ],
+   "Organizatorii: Clasa a II-a B."
+  ],
+  [
+   "Unde are loc serbarea din afiș?",
+   "în sala de sport",
+   [
+    "în clasa a II-a B",
+    "vineri",
+    "la ora 11"
+   ],
+   "Locul: sala de sport."
+  ],
+  [
+   "Când are loc serbarea din afiș?",
+   "vineri, 18 decembrie, ora 11",
+   [
+    "în sala de sport",
+    "Clasa a II-a B",
+    "colinde și teatru"
+   ],
+   "Timpul: ziua și ora."
+  ],
+  [
+   "Ce se întâmplă la serbare?",
+   "colinde, poezii și teatru",
+   [
+    "sala de sport",
+    "vineri, ora 11",
+    "Clasa a II-a B"
+   ],
+   "Ce facem: colinde, poezii și teatru."
+  ],
+  [
+   "Pe afiș scriem adresa și telefonul nostru.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Datele personale nu se scriu pe afiș."
+  ],
+  [
+   "Afișul are un desen potrivit.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Desenul arată despre ce e vorba."
+  ],
+  [
+   "Ce cuvânt e scris cel mai mare pe afiș?",
+   "titlul",
+   [
+    "data",
+    "ora",
+    "locul"
+   ],
+   "Titlul e scris cel mai mare."
+  ],
+  [
+   "Cine citește afișul de pe hol?",
+   "toți cei care trec",
+   [
+    "doar directorul",
+    "doar un elev",
+    "nimeni"
+   ],
+   "Afișul e pentru toți."
+  ],
+  [
+   "Ce anunță afișul?",
+   "un eveniment",
+   [
+    "o temă",
+    "o greșeală",
+    "o notă"
+   ],
+   "Serbare, concurs, expoziție."
+  ],
+  [
+   "Unde are loc expoziția cu: EXPOZIȚIE. Holul școlii. Joi.?",
+   "în holul școlii",
+   [
+    "joi",
+    "la expoziție",
+    "acasă"
+   ],
+   "Locul: holul școlii."
+  ],
+  [
+   "Titlul afișului se scrie cu litere mari.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Ca să se vadă de departe."
+  ],
+  [
+   "Ce titlu se potrivește pentru o expoziție?",
+   "Expoziție de desene",
+   [
+    "Desenele pe care le-am făcut noi toți",
+    "Un titlu",
+    "Afiș"
+   ],
+   "Titlul e scurt și spune ce e."
+  ],
+  [
+   "Ce desen se potrivește pe un afiș pentru concursul de șah?",
+   "o tablă de șah",
+   [
+    "o minge",
+    "un brad",
+    "o umbrelă"
+   ],
+   "Desenul arată despre ce e vorba."
+  ],
+  [
+   "Ce desen se potrivește pe afișul serbării de Crăciun?",
+   "un brad împodobit",
+   [
+    "o minge de fotbal",
+    "o umbrelă",
+    "un ou încondeiat"
+   ],
+   "La Crăciun: bradul."
+  ]
+ ],
+ "normal": [
+  [
+   "Ce informație din afiș este: Cercul de ecologie?",
+   "cine organizează",
+   [
+    "ce se întâmplă",
+    "unde are loc",
+    "când are loc"
+   ],
+   "Cine face evenimentul: organizatorul."
+  ],
+  [
+   "Ce informație din afiș este: plantăm copaci?",
+   "ce se întâmplă",
+   [
+    "cine organizează",
+    "unde are loc",
+    "când are loc"
+   ],
+   "Ce fel de eveniment este."
+  ],
+  [
+   "Ce informație din afiș este: curtea școlii?",
+   "unde are loc",
+   [
+    "cine organizează",
+    "ce se întâmplă",
+    "când are loc"
+   ],
+   "Locul unde are loc evenimentul."
+  ],
+  [
+   "Ce informație din afiș este: sâmbătă dimineața?",
+   "când are loc",
+   [
+    "cine organizează",
+    "ce se întâmplă",
+    "unde are loc"
+   ],
+   "Ziua și ora evenimentului."
+  ],
+  [
+   "Ce informație din afiș este: Clasa a III-a A?",
+   "cine organizează",
+   [
+    "ce se întâmplă",
+    "unde are loc",
+    "când are loc"
+   ],
+   "Cine face evenimentul: organizatorul."
+  ],
+  [
+   "Ce informație din afiș este: târg de mărțișoare?",
+   "ce se întâmplă",
+   [
+    "cine organizează",
+    "unde are loc",
+    "când are loc"
+   ],
+   "Ce fel de eveniment este."
+  ],
+  [
+   "Ce informație din afiș este: în fața școlii?",
+   "unde are loc",
+   [
+    "cine organizează",
+    "ce se întâmplă",
+    "când are loc"
+   ],
+   "Locul unde are loc evenimentul."
+  ],
+  [
+   "Ce informație din afiș este: pe 1 martie, ora 9?",
+   "când are loc",
+   [
+    "cine organizează",
+    "ce se întâmplă",
+    "unde are loc"
+   ],
+   "Ziua și ora evenimentului."
+  ],
+  [
+   "Ce informație din afiș este: Corul școlii?",
+   "cine organizează",
+   [
+    "ce se întâmplă",
+    "unde are loc",
+    "când are loc"
+   ],
+   "Cine face evenimentul: organizatorul."
+  ],
+  [
+   "Ce informație din afiș este: spectacol de cântece?",
+   "ce se întâmplă",
+   [
+    "cine organizează",
+    "unde are loc",
+    "când are loc"
+   ],
+   "Ce fel de eveniment este."
+  ],
+  [
+   "Ce informație din afiș este: sala de festivități?",
+   "unde are loc",
+   [
+    "cine organizează",
+    "ce se întâmplă",
+    "când are loc"
+   ],
+   "Locul unde are loc evenimentul."
+  ],
+  [
+   "Ce informație din afiș este: miercuri, ora 17?",
+   "când are loc",
+   [
+    "cine organizează",
+    "ce se întâmplă",
+    "unde are loc"
+   ],
+   "Ziua și ora evenimentului."
+  ],
+  [
+   "Ce informație din afiș este: vineri, ora 12?",
+   "când are loc",
+   [
+    "cine organizează",
+    "ce se întâmplă",
+    "unde are loc"
+   ],
+   "Ziua și ora evenimentului."
+  ],
+  [
+   "Ce informație din afiș este: expoziție de mărțișoare?",
+   "ce se întâmplă",
+   [
+    "cine organizează",
+    "unde are loc",
+    "când are loc"
+   ],
+   "Ce fel de eveniment este."
+  ],
+  [
+   "Ce informație din afiș este: biblioteca orașului?",
+   "unde are loc",
+   [
+    "cine organizează",
+    "ce se întâmplă",
+    "când are loc"
+   ],
+   "Locul unde are loc evenimentul."
+  ],
+  [
+   "Ce informație din afiș este: luni, 9 decembrie, ora 9?",
+   "când are loc",
+   [
+    "cine organizează",
+    "ce se întâmplă",
+    "unde are loc"
+   ],
+   "Ziua și ora evenimentului."
+  ],
+  [
+   "Ce informație din afiș este: Clasa a II-a C?",
+   "cine organizează",
+   [
+    "ce se întâmplă",
+    "unde are loc",
+    "când are loc"
+   ],
+   "Cine face evenimentul: organizatorul."
+  ],
+  [
+   "Ce informație din afiș este: strângem jucării pentru alți copii?",
+   "ce se întâmplă",
+   [
+    "cine organizează",
+    "unde are loc",
+    "când are loc"
+   ],
+   "Ce fel de eveniment este."
+  ],
+  [
+   "Ce informație din afiș este: terenul de sport?",
+   "unde are loc",
+   [
+    "cine organizează",
+    "ce se întâmplă",
+    "când are loc"
+   ],
+   "Locul unde are loc evenimentul."
+  ],
+  [
+   "Ce informație din afiș este: sâmbătă, 10 mai, ora 11?",
+   "când are loc",
+   [
+    "cine organizează",
+    "ce se întâmplă",
+    "unde are loc"
+   ],
+   "Ziua și ora evenimentului."
+  ],
+  [
+   "Ce informație din afiș este: Cercul de pictură?",
+   "cine organizează",
+   [
+    "ce se întâmplă",
+    "unde are loc",
+    "când are loc"
+   ],
+   "Cine face evenimentul: organizatorul."
+  ],
+  [
+   "Ce informație din afiș este: atelier de felicitări?",
+   "ce se întâmplă",
+   [
+    "cine organizează",
+    "unde are loc",
+    "când are loc"
+   ],
+   "Ce fel de eveniment este."
+  ],
+  [
+   "Ce informație din afiș este: sala de mese?",
+   "unde are loc",
+   [
+    "cine organizează",
+    "ce se întâmplă",
+    "când are loc"
+   ],
+   "Locul unde are loc evenimentul."
+  ],
+  [
+   "Ce informație din afiș este: în fiecare marți, ora 13?",
+   "când are loc",
+   [
+    "cine organizează",
+    "ce se întâmplă",
+    "unde are loc"
+   ],
+   "Ziua și ora evenimentului."
+  ],
+  [
+   "Ce informație din afiș este: spectacol de dansuri populare?",
+   "ce se întâmplă",
+   [
+    "cine organizează",
+    "unde are loc",
+    "când are loc"
+   ],
+   "Ce fel de eveniment este."
+  ],
+  [
+   "Ce informație din afiș este: scena din curtea școlii?",
+   "unde are loc",
+   [
+    "cine organizează",
+    "ce se întâmplă",
+    "când are loc"
+   ],
+   "Locul unde are loc evenimentul."
+  ],
+  [
+   "Prin ce se deosebește afișul de invitație?",
+   "afișul e pentru toți, invitația pentru o persoană",
+   [
+    "afișul e mai mic",
+    "invitația nu are dată",
+    "nu se deosebesc deloc"
+   ],
+   "Afișul e pentru toată lumea."
+  ],
+  [
+   "Care sunt cele mai importante informații din afiș?",
+   "ce, unde și când",
+   [
+    "culoarea preferată",
+    "numele bunicii",
+    "adresa noastră"
+   ],
+   "Ce se întâmplă, unde și când."
+  ],
+  [
+   "Ce întrebări trebuie să aibă răspuns pe afiș?",
+   "Cine? Ce? Unde? Când?",
+   [
+    "Cât costă? Ce culoare?",
+    "De ce plouă?",
+    "Câți ani ai?"
+   ],
+   "Organizatorul, evenimentul, locul, timpul."
+  ],
+  [
+   "Ce informație lipsește? EXPOZIȚIE DE DESENE. Clasa a II-a. Holul școlii. Vă așteptăm!",
+   "când are loc",
+   [
+    "unde are loc",
+    "cine organizează",
+    "ce se întâmplă"
+   ],
+   "Nu știm ziua și ora."
+  ],
+  [
+   "Ce informație lipsește? CONCURS DE ȘAH. Clubul de șah. Luni, ora 12. Vă așteptăm!",
+   "unde are loc",
+   [
+    "când are loc",
+    "cine organizează",
+    "ce se întâmplă"
+   ],
+   "Nu știm locul."
+  ],
+  [
+   "Ce informație lipsește? Clasa a IV-a. Sala de sport. Joi, ora 10. Vă așteptăm!",
+   "ce se întâmplă",
+   [
+    "unde are loc",
+    "când are loc",
+    "cine organizează"
+   ],
+   "Nu știm ce eveniment este."
+  ],
+  [
+   "Ce informație lipsește? TÂRG DE MĂRȚIȘOARE. În fața școlii. 1 Martie, ora 9.",
+   "cine organizează",
+   [
+    "unde are loc",
+    "când are loc",
+    "ce se întâmplă"
+   ],
+   "Nu știm cine organizează."
+  ],
+  [
+   "De ce scriem pe afiș cu litere mari?",
+   "ca să se citească de departe",
+   [
+    "ca să ocupe tot locul",
+    "ca să nu-l citească nimeni",
+    "pentru că așa e mai greu"
+   ],
+   "Afișul se citește de la distanță."
+  ],
+  [
+   "De ce are afișul puțin text?",
+   "ca să fie citit repede",
+   [
+    "ca să fie greu de înțeles",
+    "ca să nu încapă desenul",
+    "pentru că nu avem creioane"
+   ],
+   "Trecătorii citesc repede."
+  ],
+  [
+   "De ce desenăm pe afiș?",
+   "ca să atragă privirea",
+   [
+    "ca să ascundem textul",
+    "ca să nu se citească",
+    "ca să fie mai greu"
+   ],
+   "Desenul atrage și arată tema."
+  ],
+  [
+   "Ce NU scriem pe afiș?",
+   "adresa și telefonul de acasă",
+   [
+    "titlul evenimentului",
+    "locul evenimentului",
+    "ziua și ora"
+   ],
+   "Datele personale nu se scriu."
+  ],
+  [
+   "Ce titlu e potrivit pentru un afiș?",
+   "CARNAVALUL TOAMNEI",
+   [
+    "Ce am mâncat azi",
+    "Tema la matematică",
+    "Dragă bunico,"
+   ],
+   "Titlul spune evenimentul."
+  ],
+  [
+   "Ce titlu NU e bun pentru un afiș?",
+   "Noi, copiii din clasa a doua, vrem să vă spunem ceva",
+   [
+    "SPECTACOL DE PRIMĂVARĂ",
+    "TÂRG DE CARTE",
+    "CROS PENTRU TOȚI"
+   ],
+   "Titlul trebuie să fie scurt."
+  ],
+  [
+   "Ce desen se potrivește pe afișul târgului de mărțișoare?",
+   "un mărțișor",
+   [
+    "un brad",
+    "un om de zăpadă",
+    "o frunză uscată"
+   ],
+   "Desenul arată tema."
+  ],
+  [
+   "Ce desen se potrivește pe afișul pentru plantat copaci?",
+   "un copăcel",
+   [
+    "o minge",
+    "o sanie",
+    "un tort"
+   ],
+   "Desenul arată ce facem."
+  ],
+  [
+   "Ce desen se potrivește pe afișul spectacolului corului?",
+   "note muzicale",
+   [
+    "o tablă de șah",
+    "o minge",
+    "o carte de bucate"
+   ],
+   "La cor: note muzicale."
+  ],
+  [
+   "Ce formulă scriem la sfârșitul afișului?",
+   "Vă așteptăm cu drag!",
+   [
+    "Cu drag, Ana",
+    "Dragă bunico,",
+    "Te pup!"
+   ],
+   "Afișul invită pe toți."
+  ],
+  [
+   "Unde NU punem afișul?",
+   "în dulap, sub haine",
+   [
+    "pe ușa clasei",
+    "pe avizier",
+    "pe peretele din hol"
+   ],
+   "Afișul se pune la vedere."
+  ],
+  [
+   "Ce trebuie să vedem primul pe afiș?",
+   "titlul",
+   [
+    "semnătura",
+    "o virgulă",
+    "un număr de telefon"
+   ],
+   "Titlul e mare, sus."
+  ],
+  [
+   "Pentru ce facem un afiș?",
+   "ca să anunțăm un eveniment",
+   [
+    "ca să mulțumim cuiva",
+    "ca să cerem o carte",
+    "ca să felicităm bunica"
+   ],
+   "Afișul anunță un eveniment."
+  ],
+  [
+   "Afișul poate anunța un concurs.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Concursurile, serbările, expozițiile au afișe."
+  ],
+  [
+   "Pe afiș scriem câte o poveste lungă.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Afișul are puțin text."
+  ],
+  [
+   "Ce culori folosim pe afiș?",
+   "culori vii, care se văd",
+   [
+    "doar alb pe alb",
+    "culori șterse",
+    "doar creion gri subțire"
+   ],
+   "Culorile vii atrag privirea."
+  ],
+  [
+   "Ce semn punem după titlul afișului?",
+   "niciun semn sau !",
+   [
+    "virgula",
+    "două puncte",
+    "semnul întrebării"
+   ],
+   "Titlul de afiș nu are virgulă."
+  ]
+ ],
+ "greu": [
+  [
+   "Care afiș e complet?",
+   "CROS. Clasa a III-a. Curtea școlii. Vineri, ora 9.",
+   [
+    "CROS. Clasa a III-a. Curtea școlii. Vă așteptăm!",
+    "CROS. Curtea școlii. Vineri, ora 9. Vă așteptăm!",
+    "Clasa a III-a. Curtea școlii. Vineri, ora 9. Gata!"
+   ],
+   "Are ce, cine, unde și când."
+  ],
+  [
+   "Ce informație lipsește? CARNAVAL. Clasa a II-a A. Vineri, ora 16. Vă așteptăm!",
+   "unde are loc",
+   [
+    "când are loc",
+    "cine organizează",
+    "ce se întâmplă"
+   ],
+   "Nu știm locul carnavalului."
+  ],
+  [
+   "Ce informație lipsește? TEATRU DE PĂPUȘI. Clasa I. Sala de festivități. Vă așteptăm!",
+   "când are loc",
+   [
+    "unde are loc",
+    "cine organizează",
+    "ce se întâmplă"
+   ],
+   "Nu știm ziua și ora."
+  ],
+  [
+   "Ce informație lipsește? Cercul de lectură. Biblioteca. Marți, ora 13. Vă așteptăm!",
+   "ce se întâmplă",
+   [
+    "unde are loc",
+    "când are loc",
+    "cine organizează"
+   ],
+   "Nu știm ce eveniment este."
+  ],
+  [
+   "Ce informație lipsește? TÂRG DE CARTE. Holul școlii. Joi, ora 10. Vă așteptăm!",
+   "cine organizează",
+   [
+    "unde are loc",
+    "când are loc",
+    "ce se întâmplă"
+   ],
+   "Nu știm cine organizează."
+  ],
+  [
+   "Ce greșeală are afișul? Titlu mic, jos: serbare. Text lung, de o pagină.",
+   "titlul e mic și textul e lung",
+   [
+    "nu are nicio greșeală, e foarte bun",
+    "desenul e mult prea mare",
+    "e lipit pe avizierul școlii"
+   ],
+   "Titlul e mare, sus; textul e scurt."
+  ],
+  [
+   "Ce greșeală are afișul care are scris și adresa unei eleve?",
+   "are date personale",
+   [
+    "nu are titlu",
+    "e prea colorat",
+    "nu are nicio greșeală"
+   ],
+   "Adresa și telefonul nu se scriu."
+  ],
+  [
+   "Ce greșeală are afișul serbării de Crăciun cu un desen cu o minge de plajă?",
+   "desenul nu se potrivește",
+   [
+    "lipsește titlul",
+    "lipsește locul",
+    "nu are nicio greșeală"
+   ],
+   "Desenul arată tema: un brad."
+  ],
+  [
+   "Ce greșeală are afișul pus în dulapul clasei?",
+   "nu e la vedere",
+   [
+    "nu are desen",
+    "e prea mic",
+    "nu are nicio greșeală"
+   ],
+   "Afișul se pune la vedere."
+  ],
+  [
+   "Ce greșeală are afișul scris cu creionul, cu litere mici?",
+   "nu se poate citi de departe",
+   [
+    "are prea multe desene",
+    "e prea colorat",
+    "nu are nicio greșeală"
+   ],
+   "Literele mari se văd de departe."
+  ],
+  [
+   "Ce scrii pentru a anunța o singură persoană?",
+   "o invitație",
+   [
+    "un afiș",
+    "un avizier",
+    "un titlu"
+   ],
+   "Invitația e pentru o persoană, afișul pentru toți."
+  ],
+  [
+   "Ce scrii pentru a anunța toată școala?",
+   "un afiș",
+   [
+    "o invitație",
+    "un bilet",
+    "o felicitare"
+   ],
+   "Afișul e pentru toată lumea."
+  ],
+  [
+   "Ce întrebare are răspunsul: în sala de sport?",
+   "Unde?",
+   [
+    "Când?",
+    "Cine?",
+    "Ce?"
+   ],
+   "Sala de sport este locul."
+  ],
+  [
+   "Ce întrebare are răspunsul: vineri, la ora 11?",
+   "Când?",
+   [
+    "Unde?",
+    "Cine?",
+    "Ce?"
+   ],
+   "Ziua și ora arată timpul."
+  ],
+  [
+   "Ce întrebare are răspunsul: Clasa a II-a B?",
+   "Cine?",
+   [
+    "Unde?",
+    "Când?",
+    "Ce?"
+   ],
+   "Clasa a II-a B organizează."
+  ],
+  [
+   "Ce întrebare are răspunsul: o expoziție de desene?",
+   "Ce?",
+   [
+    "Unde?",
+    "Când?",
+    "Cine?"
+   ],
+   "Expoziția este evenimentul."
+  ],
+  [
+   "Ce afiș are cel mai bun titlu pentru un concurs de desen?",
+   "CONCURS DE DESEN",
+   [
+    "Noi vrem să desenăm toți împreună în clasă",
+    "Desen",
+    "Vă rugăm să citiți tot"
+   ],
+   "Titlul e scurt și spune clar ce este."
+  ],
+  [
+   "Care text de afiș e scurt și clar?",
+   "Teatru de păpuși. Sala mare. Joi, ora 12.",
+   [
+    "Joi o să fie, poate, pe la prânz, ceva cu păpuși.",
+    "Nu știm încă unde, dar vom face ceva frumos.",
+    "Veniți cândva, undeva, să vedeți ceva."
+   ],
+   "Spunem clar ce, unde și când."
+  ],
+  [
+   "Ce informații sunt pe afiș? CONCURS DE ȘAH. Clubul de șah. Biblioteca. Luni, ora 12.",
+   "ce, cine, unde și când",
+   [
+    "doar ce se întâmplă și unde are loc",
+    "doar cine organizează și când",
+    "doar titlul și desenul de jos"
+   ],
+   "Afișul are toate cele patru informații."
+  ],
+  [
+   "Câte informații importante are? EXPOZIȚIE. Clasa a IV-a. Holul școlii.",
+   "trei",
+   [
+    "patru",
+    "două",
+    "una"
+   ],
+   "Ce, cine și unde. Lipsește când."
+  ],
+  [
+   "Câte informații importante are? Clasa I. Joi, ora 10.",
+   "două",
+   [
+    "trei",
+    "patru",
+    "una"
+   ],
+   "Cine și când. Lipsesc ce și unde."
+  ],
+  [
+   "Ce ar trebui să scriem lângă titlul CARNAVAL?",
+   "locul, ziua și ora",
+   [
+    "adresa noastră",
+    "numărul de telefon",
+    "o poveste lungă"
+   ],
+   "Unde și când are loc."
+  ],
+  [
+   "Unde se pune afișul pentru părinți la serbare?",
+   "la intrarea în școală",
+   [
+    "în ghiozdanul unui elev",
+    "în sertarul de la catedră",
+    "sub o bancă din clasă"
+   ],
+   "Părinții intră pe la intrarea școlii."
+  ],
+  [
+   "Unde se pune afișul pentru concursul clasei?",
+   "pe ușa clasei",
+   [
+    "sub bancă",
+    "în penar",
+    "în dulapul de haine"
+   ],
+   "Pe ușă, toți îl văd."
+  ],
+  [
+   "Ordinea pe afiș este:",
+   "titlul sus, apoi informațiile, desenul și invitația",
+   [
+    "invitația sus, titlul jos",
+    "desenul sus, titlul în mijloc, mic",
+    "informațiile sus, titlul la sfârșit"
+   ],
+   "Titlul mare, sus."
+  ],
+  [
+   "Ce scrie la invitația pentru bunica, dar nu pe afiș?",
+   "Dragă bunico,",
+   [
+    "titlul serbării",
+    "locul serbării",
+    "ziua și ora"
+   ],
+   "Invitația are adresare, afișul nu."
+  ],
+  [
+   "De ce nu scriem numărul de telefon pe afiș?",
+   "pentru că afișul îl citesc și străini",
+   [
+    "pentru că nu încape",
+    "pentru că e prea scurt",
+    "pentru că așa e mai frumos"
+   ],
+   "Datele personale le protejăm."
+  ],
+  [
+   "Ce cuvinte invită pe toți la eveniment?",
+   "Vă așteptăm cu drag!",
+   [
+    "Te aștept, bunico!",
+    "Cu drag, Ana",
+    "Dragă Ioana,"
+   ],
+   "Vă așteptăm: toată lumea."
+  ],
+  [
+   "Ce titlu se potrivește afișului pentru strângerea de cărți?",
+   "DONĂM CĂRȚI",
+   [
+    "Ce mult ne plac cărțile noastre",
+    "Carte",
+    "Mâine"
+   ],
+   "Titlul scurt spune ce se întâmplă."
+  ],
+  [
+   "Ce titlu se potrivește afișului cu ziua școlii?",
+   "ZIUA ȘCOLII",
+   [
+    "Ziua de azi",
+    "Școala",
+    "Mâine e marți"
+   ],
+   "Titlul spune evenimentul."
+  ],
+  [
+   "Ce desen se potrivește pe afișul crosului?",
+   "copii care aleargă",
+   [
+    "o tablă de șah",
+    "un tort",
+    "o carte"
+   ],
+   "Crosul e o alergare."
+  ],
+  [
+   "Ce desen se potrivește pe afișul târgului de carte?",
+   "cărți colorate",
+   [
+    "o minge",
+    "un ou încondeiat",
+    "o sanie"
+   ],
+   "Desenul arată tema."
+  ],
+  [
+   "Ce desen se potrivește pe afișul carnavalului?",
+   "măști colorate",
+   [
+    "un ghiozdan",
+    "o tablă",
+    "o cretă"
+   ],
+   "La carnaval purtăm măști."
+  ],
+  [
+   "Ce afiș e mai ușor de citit?",
+   "cu litere mari și puțin text",
+   [
+    "cu litere mici și mult text",
+    "fără titlu, doar text",
+    "cu text scris pe spate"
+   ],
+   "Literele mari și textul scurt."
+  ],
+  [
+   "Afișul unei serbări trebuie să spună când are loc.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Altfel nu știm când să venim."
+  ],
+  [
+   "Invitația și afișul sunt pentru aceleași persoane.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Afișul e pentru toți, invitația pentru cineva anume."
+  ],
+  [
+   "Afișul poate fi lipit pe avizierul școlii.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Avizierul e la vedere."
+  ],
+  [
+   "Pe afiș scriem cu litere cât mai mici.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Literele mari se văd de departe."
+  ],
+  [
+   "Ce organizează Clubul de șah în afișul cu: CONCURS DE ȘAH. Biblioteca. Luni.?",
+   "un concurs de șah",
+   [
+    "o serbare",
+    "un cros",
+    "un carnaval"
+   ],
+   "Titlul spune evenimentul."
+  ],
+  [
+   "Unde are loc concursul din afiș: CONCURS DE ȘAH. Clubul de șah. Biblioteca. Luni.?",
+   "în bibliotecă",
+   [
+    "luni",
+    "la clubul de șah",
+    "acasă"
+   ],
+   "Locul: biblioteca."
+  ],
+  [
+   "Când are loc expoziția: EXPOZIȚIE. Holul școlii. Joi, 5 martie, ora 10.?",
+   "joi, 5 martie, ora 10",
+   [
+    "în holul școlii",
+    "la expoziție",
+    "mâine"
+   ],
+   "Ziua și ora."
+  ],
+  [
+   "Cine organizează: TÂRG DE MĂRȚIȘOARE. Clasa a III-a A. În fața școlii.?",
+   "Clasa a III-a A",
+   [
+    "în fața școlii",
+    "târgul",
+    "mărțișoarele"
+   ],
+   "Organizatorul: Clasa a III-a A."
+  ],
+  [
+   "Cu ce semn se încheie Vă așteptăm cu drag?",
+   "semnul exclamării",
+   [
+    "semnul întrebării",
+    "virgula",
+    "două puncte"
+   ],
+   "Invitația caldă: !"
+  ],
+  [
+   "Ce adăugăm pe afișul serbării pentru a fi complet? SERBAREA DE CRĂCIUN. Clasa a II-a B. Sala de sport.",
+   "ziua și ora",
+   [
+    "adresa clasei",
+    "telefonul doamnei",
+    "numele tuturor elevilor"
+   ],
+   "Lipsește când are loc."
+  ],
+  [
+   "Ce adăugăm pe afiș? CROS. Curtea școlii. Vineri, ora 9.",
+   "cine organizează",
+   [
+    "adresa școlii",
+    "telefonul directorului",
+    "o poveste"
+   ],
+   "Lipsește organizatorul."
+  ],
+  [
+   "Ce adăugăm pe afiș? Clasa a II-a. Sala mare. Luni, ora 10.",
+   "titlul",
+   [
+    "adresa clasei",
+    "telefonul doamnei",
+    "o poezie"
+   ],
+   "Lipsește evenimentul."
+  ],
+  [
+   "Ce adăugăm pe afiș? CARNAVAL. Clasa I. Joi, ora 17.",
+   "unde are loc",
+   [
+    "telefonul doamnei",
+    "adresa unui elev",
+    "numele părinților"
+   ],
+   "Lipsește locul."
+  ],
+  [
+   "Afișul cu: ÎN CURTE. SÂMBĂTĂ. VĂ AȘTEPTĂM! ce nu spune?",
+   "ce se întâmplă și cine organizează",
+   [
+    "unde are loc",
+    "când are loc",
+    "nu lipsește nimic"
+   ],
+   "Avem doar unde și când."
+  ],
+  [
+   "Pentru ce eveniment facem afiș?",
+   "pentru serbarea școlii",
+   [
+    "pentru ziua bunicii, doar pentru ea",
+    "pentru un secret",
+    "pentru tema de acasă"
+   ],
+   "Afișul anunță toată lumea."
+  ],
+  [
+   "Pentru ce scriem invitație, nu afiș?",
+   "să chemăm bunica la serbare",
+   [
+    "să anunțăm toată școala",
+    "să anunțăm tot cartierul",
+    "să punem pe avizier"
+   ],
+   "Invitația e pentru o persoană."
+  ],
+  [
+   "Ce se citește primul pe afiș?",
+   "titlul mare de sus",
+   [
+    "invitația scrisă jos de tot",
+    "desenul mic din colț",
+    "data scrisă mărunt, jos"
+   ],
+   "Titlul se vede primul."
+  ]
+ ]
+}
