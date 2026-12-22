@@ -114,7 +114,7 @@ test('albumul lecțiilor, pe clase, și abțibildurile din jocuri', async () => 
     const cp = lectiiDrum(dan.id, 0);
     d = (await p('GET', `/copii/${dan.id}/abtibilduri`)).body;
     assert.equal(d.clase[0].grade, 0);
-    assert.equal(d.clase[0].total, cp.length);
+    assert.equal(d.clase[0].total, cp.length + animateAlte(cp, 0).length, 'drumul + lecțiile opționale animate');
     assert.equal(d.clase[0].materii[0].abtibilduri[0].icon, LA.lectie(cp[0].id).icon, 'iconița lecției animate');
     g = await p('POST', `/copii/${dan.id}/lectie-animata/${cp[0].id}/gata`, { corecte: 10, total: 10, sec: 120 });
     assert.equal(g.status, 200, JSON.stringify(g.body));
@@ -123,6 +123,7 @@ test('albumul lecțiilor, pe clase, și abțibildurile din jocuri', async () => 
     assert.equal(g2.body.abtibild, null, 'lecția netrecută nu dă abțibild');
     assert.equal((await p('POST', `/copii/${dan.id}/lectie-animata/${cp[0].id}/gata`, { corecte: 10, total: 10, sec: 120 })).body.abtibild, null);
     for (const l of cp) run('INSERT OR IGNORE INTO drum (student_id, lesson, facuta) VALUES (?, ?, 1)', dan.id, l.id);
+    for (const a of animateAlte(cp, 0)) await p('POST', `/copii/${dan.id}/lectie-animata/${a.id}/gata`, { corecte: 10, total: 10, sec: 120 }); // și opționalele
     assert.equal((await p('GET', `/copii/${dan.id}/abtibilduri`)).body.clase[0].complet, true);
 
     // ---------- jocuri: o singură dată, la prag ----------

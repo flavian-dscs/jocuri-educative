@@ -1,0 +1,1486 @@
+{
+ "id": "0-matematica-numere-10-20",
+ "titlu": "Numerele de la 10 la 20: o zece și unități",
+ "clasa": 0,
+ "materie": "matematica",
+ "usor": [
+  [
+   "10 și 1 fac...",
+   "11",
+   [
+    "12",
+    "10"
+   ],
+   "O zece și 1 unități fac 11."
+  ],
+  [
+   "10 și 2 fac...",
+   "12",
+   [
+    "11",
+    "21"
+   ],
+   "O zece și 2 unități fac 12."
+  ],
+  [
+   "10 și 3 fac...",
+   "13",
+   [
+    "12",
+    "31"
+   ],
+   "O zece și 3 unități fac 13."
+  ],
+  [
+   "10 și 4 fac...",
+   "14",
+   [
+    "13",
+    "41"
+   ],
+   "O zece și 4 unități fac 14."
+  ],
+  [
+   "10 și 5 fac...",
+   "15",
+   [
+    "14",
+    "51"
+   ],
+   "O zece și 5 unități fac 15."
+  ],
+  [
+   "10 și 6 fac...",
+   "16",
+   [
+    "15",
+    "61"
+   ],
+   "O zece și 6 unități fac 16."
+  ],
+  [
+   "10 și 7 fac...",
+   "17",
+   [
+    "16",
+    "71"
+   ],
+   "O zece și 7 unități fac 17."
+  ],
+  [
+   "10 și 8 fac...",
+   "18",
+   [
+    "17",
+    "81"
+   ],
+   "O zece și 8 unități fac 18."
+  ],
+  [
+   "10 și 9 fac...",
+   "19",
+   [
+    "18",
+    "91"
+   ],
+   "O zece și 9 unități fac 19."
+  ],
+  [
+   "Cum se scrie numărul unsprezece?",
+   "11",
+   [
+    "1",
+    "12"
+   ],
+   "unsprezece: 1 zece și 1 unități."
+  ],
+  [
+   "Cum se scrie numărul doisprezece?",
+   "12",
+   [
+    "2",
+    "21"
+   ],
+   "doisprezece: 1 zece și 2 unități."
+  ],
+  [
+   "Cum se scrie numărul treisprezece?",
+   "13",
+   [
+    "3",
+    "31"
+   ],
+   "treisprezece: 1 zece și 3 unități."
+  ],
+  [
+   "Cum se scrie numărul paisprezece?",
+   "14",
+   [
+    "4",
+    "41"
+   ],
+   "paisprezece: 1 zece și 4 unități."
+  ],
+  [
+   "Cum se scrie numărul cincisprezece?",
+   "15",
+   [
+    "5",
+    "51"
+   ],
+   "cincisprezece: 1 zece și 5 unități."
+  ],
+  [
+   "Cum se scrie numărul șaisprezece?",
+   "16",
+   [
+    "6",
+    "61"
+   ],
+   "șaisprezece: 1 zece și 6 unități."
+  ],
+  [
+   "Cum se scrie numărul șaptesprezece?",
+   "17",
+   [
+    "7",
+    "71"
+   ],
+   "șaptesprezece: 1 zece și 7 unități."
+  ],
+  [
+   "Cum se scrie numărul optsprezece?",
+   "18",
+   [
+    "8",
+    "81"
+   ],
+   "optsprezece: 1 zece și 8 unități."
+  ],
+  [
+   "Cum se scrie numărul nouăsprezece?",
+   "19",
+   [
+    "9",
+    "91"
+   ],
+   "nouăsprezece: 1 zece și 9 unități."
+  ],
+  [
+   "Ce număr vine după 11?",
+   "12",
+   [
+    "10",
+    "13"
+   ],
+   "Pe axă, după 11 vine 12."
+  ],
+  [
+   "Ce număr vine după 12?",
+   "13",
+   [
+    "11",
+    "14"
+   ],
+   "Pe axă, după 12 vine 13."
+  ],
+  [
+   "Ce număr vine după 13?",
+   "14",
+   [
+    "12",
+    "15"
+   ],
+   "Pe axă, după 13 vine 14."
+  ],
+  [
+   "Ce număr vine după 14?",
+   "15",
+   [
+    "13",
+    "16"
+   ],
+   "Pe axă, după 14 vine 15."
+  ],
+  [
+   "Ce număr vine după 15?",
+   "16",
+   [
+    "14",
+    "17"
+   ],
+   "Pe axă, după 15 vine 16."
+  ],
+  [
+   "Ce număr vine după 16?",
+   "17",
+   [
+    "15",
+    "18"
+   ],
+   "Pe axă, după 16 vine 17."
+  ],
+  [
+   "Ce număr vine după 17?",
+   "18",
+   [
+    "16",
+    "19"
+   ],
+   "Pe axă, după 17 vine 18."
+  ],
+  [
+   "Ce număr vine după 18?",
+   "19",
+   [
+    "17",
+    "20"
+   ],
+   "Pe axă, după 18 vine 19."
+  ],
+  [
+   "Ce număr vine după 19?",
+   "20",
+   [
+    "18",
+    "17"
+   ],
+   "Pe axă, după 19 vine 20."
+  ],
+  [
+   "10 și 10 fac...",
+   "20",
+   [
+    "11",
+    "100"
+   ],
+   "Două zeci fac 20."
+  ],
+  [
+   "Câte bile sunt într-o zece?",
+   "10",
+   [
+    "1",
+    "20"
+   ],
+   "O zece are 10 unități."
+  ],
+  [
+   "Ce număr vine după 10?",
+   "11",
+   [
+    "12",
+    "9"
+   ],
+   "După 10 vine 11."
+  ],
+  [
+   "Câte zeci are numărul 20?",
+   "2",
+   [
+    "1",
+    "0"
+   ],
+   "20: două zeci."
+  ],
+  [
+   "Câte zeci are numărul 15?",
+   "1",
+   [
+    "5",
+    "2"
+   ],
+   "15: o zece și 5 unități."
+  ],
+  [
+   "Câte unități are numărul 13?",
+   "3",
+   [
+    "1",
+    "13"
+   ],
+   "13: o zece și 3 unități."
+  ],
+  [
+   "Câte unități are numărul 18?",
+   "8",
+   [
+    "1",
+    "10"
+   ],
+   "18: o zece și 8 unități."
+  ],
+  [
+   "Câte degete au doi copii, la mâini?",
+   "20",
+   [
+    "10",
+    "12"
+   ],
+   "10 și 10 fac 20."
+  ],
+  [
+   "Pachetul albastru cu 10 bile se numește...",
+   "o zece",
+   [
+    "o unitate",
+    "un sac"
+   ],
+   "Zece bile strânse: o zece."
+  ],
+  [
+   "Cum se citește numărul 11?",
+   "unsprezece",
+   [
+    "doisprezece",
+    "unu"
+   ],
+   "11 se citește unsprezece."
+  ],
+  [
+   "Cum se citește numărul 13?",
+   "treisprezece",
+   [
+    "doisprezece",
+    "trei"
+   ],
+   "13 se citește treisprezece."
+  ],
+  [
+   "Cum se citește numărul 15?",
+   "cincisprezece",
+   [
+    "paisprezece",
+    "cinci"
+   ],
+   "15 se citește cincisprezece."
+  ],
+  [
+   "Cum se citește numărul 17?",
+   "șaptesprezece",
+   [
+    "șaisprezece",
+    "șapte"
+   ],
+   "17 se citește șaptesprezece."
+  ],
+  [
+   "Cum se citește numărul 19?",
+   "nouăsprezece",
+   [
+    "optsprezece",
+    "nouă"
+   ],
+   "19 se citește nouăsprezece."
+  ],
+  [
+   "Cum se citește numărul 12?",
+   "doisprezece",
+   [
+    "unsprezece",
+    "doi"
+   ],
+   "12 se citește doisprezece."
+  ],
+  [
+   "Cum se citește numărul 14?",
+   "paisprezece",
+   [
+    "treisprezece",
+    "patru"
+   ],
+   "14 se citește paisprezece."
+  ],
+  [
+   "Cum se citește numărul 16?",
+   "șaisprezece",
+   [
+    "cincisprezece",
+    "șase"
+   ],
+   "16 se citește șaisprezece."
+  ],
+  [
+   "Cum se citește numărul 18?",
+   "optsprezece",
+   [
+    "șaptesprezece",
+    "opt"
+   ],
+   "18 se citește optsprezece."
+  ],
+  [
+   "O zece și 1 bile. Câte bile? 🔟🟡",
+   "11",
+   [
+    "10",
+    "12"
+   ],
+   "10 și 1 fac 11."
+  ],
+  [
+   "O zece și 3 bile. Câte bile? 🔟🟡🟡🟡",
+   "13",
+   [
+    "12",
+    "14"
+   ],
+   "10 și 3 fac 13."
+  ],
+  [
+   "O zece și 5 bile. Câte bile? 🔟🟡🟡🟡🟡🟡",
+   "15",
+   [
+    "14",
+    "16"
+   ],
+   "10 și 5 fac 15."
+  ],
+  [
+   "O zece și 6 bile. Câte bile? 🔟🟡🟡🟡🟡🟡🟡",
+   "16",
+   [
+    "15",
+    "17"
+   ],
+   "10 și 6 fac 16."
+  ],
+  [
+   "O zece și 8 bile. Câte bile? 🔟🟡🟡🟡🟡🟡🟡🟡🟡",
+   "18",
+   [
+    "17",
+    "19"
+   ],
+   "10 și 8 fac 18."
+  ],
+  [
+   "Cu câte cifre se scrie 15?",
+   "2",
+   [
+    "1",
+    "15"
+   ],
+   "15: cifrele 1 și 5."
+  ],
+  [
+   "Cu ce cifră începe 17?",
+   "1",
+   [
+    "7",
+    "0"
+   ],
+   "17 începe cu 1, zecea."
+  ],
+  [
+   "Cu ce cifră se termină 13?",
+   "3",
+   [
+    "1",
+    "0"
+   ],
+   "13: 1 și 3."
+  ],
+  [
+   "Care e mai mare: 10 sau 20?",
+   "20",
+   [
+    "10",
+    "sunt egale"
+   ],
+   "20 e două zeci."
+  ]
+ ],
+ "normal": [
+  [
+   "Ce număr este înainte de 11?",
+   "10",
+   [
+    "12",
+    "8"
+   ],
+   "Pe axă, înainte de 11 este 10."
+  ],
+  [
+   "Ce număr este înainte de 12?",
+   "11",
+   [
+    "13",
+    "10"
+   ],
+   "Pe axă, înainte de 12 este 11."
+  ],
+  [
+   "Ce număr este înainte de 13?",
+   "12",
+   [
+    "14",
+    "11"
+   ],
+   "Pe axă, înainte de 13 este 12."
+  ],
+  [
+   "Ce număr este înainte de 14?",
+   "13",
+   [
+    "15",
+    "12"
+   ],
+   "Pe axă, înainte de 14 este 13."
+  ],
+  [
+   "Ce număr este înainte de 15?",
+   "14",
+   [
+    "16",
+    "13"
+   ],
+   "Pe axă, înainte de 15 este 14."
+  ],
+  [
+   "Ce număr este înainte de 16?",
+   "15",
+   [
+    "17",
+    "14"
+   ],
+   "Pe axă, înainte de 16 este 15."
+  ],
+  [
+   "Ce număr este înainte de 17?",
+   "16",
+   [
+    "18",
+    "15"
+   ],
+   "Pe axă, înainte de 17 este 16."
+  ],
+  [
+   "Ce număr este înainte de 18?",
+   "17",
+   [
+    "19",
+    "16"
+   ],
+   "Pe axă, înainte de 18 este 17."
+  ],
+  [
+   "Ce număr este înainte de 19?",
+   "18",
+   [
+    "20",
+    "17"
+   ],
+   "Pe axă, înainte de 19 este 18."
+  ],
+  [
+   "Ce număr este înainte de 20?",
+   "19",
+   [
+    "18",
+    "17"
+   ],
+   "Pe axă, înainte de 20 este 19."
+  ],
+  [
+   "Care număr este mai mare: 12 sau 18?",
+   "18",
+   [
+    "12",
+    "sunt egale"
+   ],
+   "Pe axă, 18 vine după 12."
+  ],
+  [
+   "Care număr este mai mare: 15 sau 11?",
+   "15",
+   [
+    "11",
+    "sunt egale"
+   ],
+   "Pe axă, 15 vine după 11."
+  ],
+  [
+   "Care număr este mai mare: 19 sau 14?",
+   "19",
+   [
+    "14",
+    "sunt egale"
+   ],
+   "Pe axă, 19 vine după 14."
+  ],
+  [
+   "Care număr este mai mare: 13 sau 16?",
+   "16",
+   [
+    "13",
+    "sunt egale"
+   ],
+   "Pe axă, 16 vine după 13."
+  ],
+  [
+   "Care număr este mai mare: 17 sau 20?",
+   "20",
+   [
+    "17",
+    "sunt egale"
+   ],
+   "Pe axă, 20 vine după 17."
+  ],
+  [
+   "Care număr este mai mare: 11 sau 10?",
+   "11",
+   [
+    "10",
+    "sunt egale"
+   ],
+   "Pe axă, 11 vine după 10."
+  ],
+  [
+   "Care număr este mai mare: 16 sau 12?",
+   "16",
+   [
+    "12",
+    "sunt egale"
+   ],
+   "Pe axă, 16 vine după 12."
+  ],
+  [
+   "Care număr este mai mic: 14 sau 11?",
+   "11",
+   [
+    "14",
+    "sunt egale"
+   ],
+   "11 vine înainte de 14."
+  ],
+  [
+   "Care număr este mai mic: 18 sau 13?",
+   "13",
+   [
+    "18",
+    "sunt egale"
+   ],
+   "13 vine înainte de 18."
+  ],
+  [
+   "Care număr este mai mic: 12 sau 17?",
+   "12",
+   [
+    "17",
+    "sunt egale"
+   ],
+   "12 vine înainte de 17."
+  ],
+  [
+   "Care număr este mai mic: 20 sau 15?",
+   "15",
+   [
+    "20",
+    "sunt egale"
+   ],
+   "15 vine înainte de 20."
+  ],
+  [
+   "Care număr este mai mic: 16 sau 19?",
+   "16",
+   [
+    "19",
+    "sunt egale"
+   ],
+   "16 vine înainte de 19."
+  ],
+  [
+   "O zece și 2 unități. Ce număr e? 🔟🟡🟡",
+   "12",
+   [
+    "11",
+    "13"
+   ],
+   "10 și 2 fac 12."
+  ],
+  [
+   "O zece și 4 unități. Ce număr e? 🔟🟡🟡🟡🟡",
+   "14",
+   [
+    "13",
+    "15"
+   ],
+   "10 și 4 fac 14."
+  ],
+  [
+   "O zece și 5 unități. Ce număr e? 🔟🟡🟡🟡🟡🟡",
+   "15",
+   [
+    "14",
+    "16"
+   ],
+   "10 și 5 fac 15."
+  ],
+  [
+   "O zece și 7 unități. Ce număr e? 🔟🟡🟡🟡🟡🟡🟡🟡",
+   "17",
+   [
+    "16",
+    "18"
+   ],
+   "10 și 7 fac 17."
+  ],
+  [
+   "O zece și 9 unități. Ce număr e? 🔟🟡🟡🟡🟡🟡🟡🟡🟡🟡",
+   "19",
+   [
+    "18",
+    "20"
+   ],
+   "10 și 9 fac 19."
+  ],
+  [
+   "O zece și 6 unități. Ce număr e? 🔟🟡🟡🟡🟡🟡🟡",
+   "16",
+   [
+    "15",
+    "17"
+   ],
+   "10 și 6 fac 16."
+  ],
+  [
+   "O zece și 8 unități. Ce număr e? 🔟🟡🟡🟡🟡🟡🟡🟡🟡",
+   "18",
+   [
+    "17",
+    "19"
+   ],
+   "10 și 8 fac 18."
+  ],
+  [
+   "Numărul 13 are o zece și câte unități?",
+   "3",
+   [
+    "4",
+    "2"
+   ],
+   "13: o zece și 3 unități."
+  ],
+  [
+   "Numărul 16 are o zece și câte unități?",
+   "6",
+   [
+    "7",
+    "5"
+   ],
+   "16: o zece și 6 unități."
+  ],
+  [
+   "Numărul 19 are o zece și câte unități?",
+   "9",
+   [
+    "10",
+    "8"
+   ],
+   "19: o zece și 9 unități."
+  ],
+  [
+   "Numărul 11 are o zece și câte unități?",
+   "1",
+   [
+    "2",
+    "3"
+   ],
+   "11: o zece și 1 unități."
+  ],
+  [
+   "Numărul 14 are o zece și câte unități?",
+   "4",
+   [
+    "5",
+    "3"
+   ],
+   "14: o zece și 4 unități."
+  ],
+  [
+   "Ce număr lipsește? 11, 12, ?, 14",
+   "13",
+   [
+    "15",
+    "11"
+   ],
+   "Numerele cresc cu câte 1."
+  ],
+  [
+   "Ce număr lipsește? 15, ?, 17",
+   "16",
+   [
+    "18",
+    "14"
+   ],
+   "Numerele cresc cu câte 1."
+  ],
+  [
+   "Ce număr lipsește? ?, 19, 20",
+   "18",
+   [
+    "17",
+    "16"
+   ],
+   "Numerele cresc cu câte 1."
+  ],
+  [
+   "Ce număr lipsește? 16, 17, ?, 19",
+   "18",
+   [
+    "20",
+    "16"
+   ],
+   "Numerele cresc cu câte 1."
+  ],
+  [
+   "Ce număr lipsește? 10, ?, 12",
+   "11",
+   [
+    "13",
+    "9"
+   ],
+   "Numerele cresc cu câte 1."
+  ],
+  [
+   "Ce număr lipsește? 13, 14, ?",
+   "15",
+   [
+    "17",
+    "16"
+   ],
+   "Numerele cresc cu câte 1."
+  ],
+  [
+   "Ce cifră arată zecea în 17?",
+   "1",
+   [
+    "7",
+    "0"
+   ],
+   "Prima cifră arată zecea."
+  ],
+  [
+   "Ce cifră arată unitățile în 14?",
+   "4",
+   [
+    "1",
+    "0"
+   ],
+   "A doua cifră arată unitățile."
+  ],
+  [
+   "În 20, ce arată cifra 2?",
+   "2 zeci",
+   [
+    "2 unități",
+    "20 de zeci"
+   ],
+   "20: două zeci, zero unități."
+  ],
+  [
+   "O zece și 3 unități. Ce număr e? 🔟🟡🟡🟡",
+   "13",
+   [
+    "12",
+    "14"
+   ],
+   "10 și 3 fac 13."
+  ],
+  [
+   "O zece și 1 unități. Ce număr e? 🔟🟡",
+   "11",
+   [
+    "10",
+    "12"
+   ],
+   "10 și 1 fac 11."
+  ],
+  [
+   "Numărul 17 are o zece și câte unități?",
+   "7",
+   [
+    "8",
+    "6"
+   ],
+   "17: o zece și 7 unități."
+  ],
+  [
+   "Numărul 12 are o zece și câte unități?",
+   "2",
+   [
+    "3",
+    "1"
+   ],
+   "12: o zece și 2 unități."
+  ],
+  [
+   "Numărul 18 are o zece și câte unități?",
+   "8",
+   [
+    "9",
+    "7"
+   ],
+   "18: o zece și 8 unități."
+  ],
+  [
+   "Numărul 15 are o zece și câte unități?",
+   "5",
+   [
+    "6",
+    "4"
+   ],
+   "15: o zece și 5 unități."
+  ],
+  [
+   "Ce număr are o zece și 0 unități?",
+   "10",
+   [
+    "1",
+    "20"
+   ],
+   "10: o zece."
+  ],
+  [
+   "Câte zeci are numărul 18?",
+   "1",
+   [
+    "8",
+    "2"
+   ],
+   "18: o zece și 8 unități."
+  ],
+  [
+   "Ce număr e mai mare: 19 sau 9?",
+   "19",
+   [
+    "9",
+    "sunt egale"
+   ],
+   "19 are o zece în plus."
+  ],
+  [
+   "Ce număr e mai mic: 11 sau 20?",
+   "11",
+   [
+    "20",
+    "sunt egale"
+   ],
+   "11 vine înainte de 20."
+  ],
+  [
+   "Câte unități are 20?",
+   "0",
+   [
+    "2",
+    "10"
+   ],
+   "20: două zeci, zero unități."
+  ],
+  [
+   "Ce cifră arată unitățile în 19?",
+   "9",
+   [
+    "1",
+    "0"
+   ],
+   "19: a doua cifră, 9."
+  ]
+ ],
+ "greu": [
+  [
+   "Atenție! Cum se scrie șaisprezece?",
+   "16",
+   [
+    "61",
+    "6"
+   ],
+   "șaisprezece: întâi 1 (zecea), apoi 6."
+  ],
+  [
+   "Atenție! Cum se scrie doisprezece?",
+   "12",
+   [
+    "21",
+    "2"
+   ],
+   "doisprezece: întâi 1 (zecea), apoi 2."
+  ],
+  [
+   "Atenție! Cum se scrie nouăsprezece?",
+   "19",
+   [
+    "91",
+    "9"
+   ],
+   "nouăsprezece: întâi 1 (zecea), apoi 9."
+  ],
+  [
+   "Atenție! Cum se scrie cincisprezece?",
+   "15",
+   [
+    "51",
+    "5"
+   ],
+   "cincisprezece: întâi 1 (zecea), apoi 5."
+  ],
+  [
+   "Atenție! Cum se scrie optsprezece?",
+   "18",
+   [
+    "81",
+    "8"
+   ],
+   "optsprezece: întâi 1 (zecea), apoi 8."
+  ],
+  [
+   "Atenție! Cum se scrie treisprezece?",
+   "13",
+   [
+    "31",
+    "3"
+   ],
+   "treisprezece: întâi 1 (zecea), apoi 3."
+  ],
+  [
+   "Care este cel mai mare: 14, 19, 11?",
+   "19",
+   [
+    "14",
+    "11"
+   ],
+   "Cel mai mare e cel mai departe pe axă."
+  ],
+  [
+   "Care este cel mai mare: 20, 12, 17?",
+   "20",
+   [
+    "12",
+    "17"
+   ],
+   "Cel mai mare e cel mai departe pe axă."
+  ],
+  [
+   "Care este cel mai mare: 13, 18, 15?",
+   "18",
+   [
+    "13",
+    "15"
+   ],
+   "Cel mai mare e cel mai departe pe axă."
+  ],
+  [
+   "Care este cel mai mare: 16, 10, 19?",
+   "19",
+   [
+    "16",
+    "10"
+   ],
+   "Cel mai mare e cel mai departe pe axă."
+  ],
+  [
+   "Care este cel mai mic: 17, 12, 15?",
+   "12",
+   [
+    "17",
+    "15"
+   ],
+   "Cel mai mic e cel mai aproape de 10."
+  ],
+  [
+   "Care este cel mai mic: 19, 14, 16?",
+   "14",
+   [
+    "19",
+    "16"
+   ],
+   "Cel mai mic e cel mai aproape de 10."
+  ],
+  [
+   "Care este cel mai mic: 11, 20, 13?",
+   "11",
+   [
+    "20",
+    "13"
+   ],
+   "Cel mai mic e cel mai aproape de 10."
+  ],
+  [
+   "Pune în ordine, de la mic la mare: 18, 11, 15",
+   "11, 15, 18",
+   [
+    "18, 15, 11",
+    "15, 11, 18"
+   ],
+   "Crescător, ca pe axă."
+  ],
+  [
+   "Pune în ordine, de la mic la mare: 14, 20, 12",
+   "12, 14, 20",
+   [
+    "20, 14, 12",
+    "14, 12, 20"
+   ],
+   "Crescător, ca pe axă."
+  ],
+  [
+   "Pune în ordine, de la mic la mare: 16, 13, 19",
+   "13, 16, 19",
+   [
+    "19, 16, 13",
+    "16, 13, 19"
+   ],
+   "Crescător, ca pe axă."
+  ],
+  [
+   "Care sunt vecinii lui 14?",
+   "13 și 15",
+   [
+    "12 și 16",
+    "14 și 15"
+   ],
+   "Înainte: 13, după: 15."
+  ],
+  [
+   "Care sunt vecinii lui 17?",
+   "16 și 18",
+   [
+    "15 și 19",
+    "17 și 18"
+   ],
+   "Înainte: 16, după: 18."
+  ],
+  [
+   "Care sunt vecinii lui 12?",
+   "11 și 13",
+   [
+    "10 și 14",
+    "12 și 13"
+   ],
+   "Înainte: 11, după: 13."
+  ],
+  [
+   "Care sunt vecinii lui 19?",
+   "18 și 20",
+   [
+    "17 și 21",
+    "19 și 20"
+   ],
+   "Înainte: 18, după: 20."
+  ],
+  [
+   "Care sunt vecinii lui 11?",
+   "10 și 12",
+   [
+    "9 și 13",
+    "11 și 12"
+   ],
+   "Înainte: 10, după: 12."
+  ],
+  [
+   "Ce număr lipsește? 20, 19, ?, 17",
+   "18",
+   [
+    "19",
+    "17"
+   ],
+   "Vezi cu cât crește sau scade fiecare număr."
+  ],
+  [
+   "Ce număr lipsește? 12, 14, ?, 18",
+   "16",
+   [
+    "17",
+    "15"
+   ],
+   "Vezi cu cât crește sau scade fiecare număr."
+  ],
+  [
+   "Ce număr lipsește? 11, 13, 15, ?",
+   "17",
+   [
+    "18",
+    "16"
+   ],
+   "Vezi cu cât crește sau scade fiecare număr."
+  ],
+  [
+   "Ce număr lipsește? 16, 15, ?, 13",
+   "14",
+   [
+    "15",
+    "13"
+   ],
+   "Vezi cu cât crește sau scade fiecare număr."
+  ],
+  [
+   "Ce număr lipsește? 10, 12, ?",
+   "14",
+   [
+    "15",
+    "13"
+   ],
+   "Vezi cu cât crește sau scade fiecare număr."
+  ],
+  [
+   "Ce număr e cu 1 mai mare decât 15?",
+   "16",
+   [
+    "14",
+    "51"
+   ],
+   "După 15 vine 16."
+  ],
+  [
+   "Ce număr e cu 1 mai mic decât 20?",
+   "19",
+   [
+    "21",
+    "18"
+   ],
+   "Înainte de 20 este 19."
+  ],
+  [
+   "Ce număr e cu 2 mai mare decât 13?",
+   "15",
+   [
+    "14",
+    "11"
+   ],
+   "13, 14, 15."
+  ],
+  [
+   "Ce număr are o zece și nicio unitate?",
+   "10",
+   [
+    "11",
+    "1"
+   ],
+   "O zece singură: 10."
+  ],
+  [
+   "Ce număr are 2 zeci?",
+   "20",
+   [
+    "12",
+    "2"
+   ],
+   "Două zeci: 20."
+  ],
+  [
+   "Ai 10 creioane într-o cutie și 6 pe masă. Câte ai?",
+   "16",
+   [
+    "60",
+    "15"
+   ],
+   "10 și 6 fac 16."
+  ],
+  [
+   "Ai o zece de bile și încă 3 bile. Câte bile?",
+   "13",
+   [
+    "31",
+    "4"
+   ],
+   "10 și 3 fac 13."
+  ],
+  [
+   "Sunt 10 copii în clasă și vin 5. Câți sunt?",
+   "15",
+   [
+    "51",
+    "14"
+   ],
+   "10 și 5 fac 15."
+  ],
+  [
+   "Ana are 12 ani? Nu! Fratele ei are 12. Câte zeci are 12?",
+   "1",
+   [
+    "2",
+    "12"
+   ],
+   "12: o zece și 2 unități."
+  ],
+  [
+   "Câte numere sunt între 10 și 14?",
+   "3",
+   [
+    "4",
+    "2"
+   ],
+   "11, 12, 13."
+  ],
+  [
+   "Câte numere sunt între 15 și 19?",
+   "3",
+   [
+    "4",
+    "5"
+   ],
+   "16, 17, 18."
+  ],
+  [
+   "Andrei spune că 17 e mai mic decât 13. Are dreptate?",
+   "nu",
+   [
+    "da"
+   ],
+   "17 vine după 13: e mai mare."
+  ],
+  [
+   "Maria scrie 41 pentru paisprezece. E corect?",
+   "nu",
+   [
+    "da"
+   ],
+   "Paisprezece se scrie 14."
+  ],
+  [
+   "Pe axă, ce număr e la mijloc între 10 și 20?",
+   "15",
+   [
+    "14",
+    "16"
+   ],
+   "10… 15… 20."
+  ],
+  [
+   "Ce număr are aceleași cifre ca 11?",
+   "11",
+   [
+    "12",
+    "1"
+   ],
+   "11: 1 și 1."
+  ],
+  [
+   "Ce număr are o zece și tot atâtea unități cât degete la o mână?",
+   "15",
+   [
+    "5",
+    "51"
+   ],
+   "10 și 5 fac 15."
+  ],
+  [
+   "Care sunt vecinii lui 16?",
+   "15 și 17",
+   [
+    "14 și 18",
+    "16 și 17"
+   ],
+   "Înainte: 15, după: 17."
+  ],
+  [
+   "Care sunt vecinii lui 13?",
+   "12 și 14",
+   [
+    "11 și 15",
+    "13 și 14"
+   ],
+   "Înainte: 12, după: 14."
+  ],
+  [
+   "Ce număr e cu 2 mai mic decât 18?",
+   "16",
+   [
+    "17",
+    "20"
+   ],
+   "18, 17, 16."
+  ],
+  [
+   "Ce număr e cu 3 mai mare decât 10?",
+   "13",
+   [
+    "12",
+    "7"
+   ],
+   "10, 11, 12, 13."
+  ],
+  [
+   "Ai 10 mere în coș și 9 pe masă. Câte ai?",
+   "19",
+   [
+    "91",
+    "18"
+   ],
+   "10 și 9 fac 19."
+  ],
+  [
+   "Ai 10 nasturi și încă 7. Câți ai?",
+   "17",
+   [
+    "71",
+    "16"
+   ],
+   "10 și 7 fac 17."
+  ],
+  [
+   "Ce număr are o zece și 2 unități?",
+   "12",
+   [
+    "21",
+    "2"
+   ],
+   "10 și 2 fac 12."
+  ],
+  [
+   "Câte numere sunt între 16 și 20?",
+   "3",
+   [
+    "4",
+    "2"
+   ],
+   "17, 18, 19."
+  ],
+  [
+   "Care număr e între 17 și 19?",
+   "18",
+   [
+    "16",
+    "20"
+   ],
+   "17, 18, 19."
+  ],
+  [
+   "Care număr e între 11 și 13?",
+   "12",
+   [
+    "10",
+    "14"
+   ],
+   "11, 12, 13."
+  ],
+  [
+   "Numără din 2 în 2: 10, 12, 14, ...",
+   "16",
+   [
+    "15",
+    "18"
+   ],
+   "10, 12, 14, 16."
+  ],
+  [
+   "Numără înapoi: 15, 14, 13, ...",
+   "12",
+   [
+    "11",
+    "16"
+   ],
+   "15, 14, 13, 12."
+  ],
+  [
+   "Ce număr lipsește? 18, ?, 20",
+   "19",
+   [
+    "17",
+    "21"
+   ],
+   "18, 19, 20."
+  ]
+ ]
+}

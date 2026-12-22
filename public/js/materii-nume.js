@@ -23,6 +23,20 @@ export const NUME_MATERII = {
   sport: 'Sport și olimpism',
   franceza: 'Limba franceză',
   germana: 'Limba germană',
+  // opționalele
+  'aventuri-lumea-sunetelor': 'Aventuri în lumea sunetelor',
+  'educatie-nutritionala': 'Educație nutrițională',
+  'aventura-universului': 'Aventura cunoașterii Universului',
+  'educatie-sanatate': 'Educație pentru sănătate',
+  'prevenirea-riscului-rutier': 'Prevenirea riscului rutier',
+  'comunicare-relationala': 'Comunicare relațională',
+  'de-a-arhitectura': 'De-a arhitectura',
+  'design-thinking': 'Design Thinking',
+  'educatie-audiovizuala': 'Educație audiovizuală',
+  'ora-de-fotbal': 'Ora de fotbal',
+  minibaschet: 'Minibaschet',
+  minihandbal: 'Minihandbal',
+  'viitorii-olimpioni': 'Viitorii olimpioni',
 };
 export const numeMaterie = (k) => NUME_MATERII[k] || k;
 

@@ -1,0 +1,1488 @@
+{
+ "id": "0-matematica-numaram-0-10",
+ "titlu": "Numărăm obiecte până la 10: câte sunt?",
+ "clasa": 0,
+ "materie": "matematica",
+ "usor": [
+  [
+   "Câte mere sunt? 🍎",
+   "1",
+   [
+    "0",
+    "2"
+   ],
+   "Atinge fiecare o singură dată și numără. Ultimul număr spus arată câte sunt."
+  ],
+  [
+   "Câte steluțe sunt? ⭐",
+   "1",
+   [
+    "0",
+    "2"
+   ],
+   "Atinge fiecare o singură dată și numără. Ultimul număr spus arată câte sunt."
+  ],
+  [
+   "Câte baloane sunt? 🎈",
+   "1",
+   [
+    "0",
+    "2"
+   ],
+   "Atinge fiecare o singură dată și numără. Ultimul număr spus arată câte sunt."
+  ],
+  [
+   "Câți pești sunt? 🐟",
+   "1",
+   [
+    "0",
+    "2"
+   ],
+   "Atinge fiecare o singură dată și numără. Ultimul număr spus arată câte sunt."
+  ],
+  [
+   "Câte flori sunt? 🌸",
+   "1",
+   [
+    "0",
+    "2"
+   ],
+   "Atinge fiecare o singură dată și numără. Ultimul număr spus arată câte sunt."
+  ],
+  [
+   "Câte buburuze sunt? 🐞",
+   "1",
+   [
+    "0",
+    "2"
+   ],
+   "Atinge fiecare o singură dată și numără. Ultimul număr spus arată câte sunt."
+  ],
+  [
+   "Câte banane sunt? 🍌🍌",
+   "2",
+   [
+    "1",
+    "3"
+   ],
+   "Atinge fiecare o singură dată și numără. Ultimul număr spus arată câte sunt."
+  ],
+  [
+   "Câte mașinuțe sunt? 🚗🚗",
+   "2",
+   [
+    "1",
+    "3"
+   ],
+   "Atinge fiecare o singură dată și numără. Ultimul număr spus arată câte sunt."
+  ],
+  [
+   "Câte mingi sunt? ⚽⚽",
+   "2",
+   [
+    "1",
+    "3"
+   ],
+   "Atinge fiecare o singură dată și numără. Ultimul număr spus arată câte sunt."
+  ],
+  [
+   "Câți puișori sunt? 🐥🐥",
+   "2",
+   [
+    "1",
+    "3"
+   ],
+   "Atinge fiecare o singură dată și numără. Ultimul număr spus arată câte sunt."
+  ],
+  [
+   "Câte rățuște sunt? 🦆🦆",
+   "2",
+   [
+    "1",
+    "3"
+   ],
+   "Atinge fiecare o singură dată și numără. Ultimul număr spus arată câte sunt."
+  ],
+  [
+   "Câte pere sunt? 🍐🍐",
+   "2",
+   [
+    "1",
+    "3"
+   ],
+   "Atinge fiecare o singură dată și numără. Ultimul număr spus arată câte sunt."
+  ],
+  [
+   "Câte broscuțe sunt? 🐸🐸🐸",
+   "3",
+   [
+    "2",
+    "4"
+   ],
+   "Atinge fiecare o singură dată și numără. Ultimul număr spus arată câte sunt."
+  ],
+  [
+   "Câți copaci sunt? 🌳🌳🌳",
+   "3",
+   [
+    "2",
+    "4"
+   ],
+   "Atinge fiecare o singură dată și numără. Ultimul număr spus arată câte sunt."
+  ],
+  [
+   "Câte albine sunt? 🐝🐝🐝",
+   "3",
+   [
+    "2",
+    "4"
+   ],
+   "Atinge fiecare o singură dată și numără. Ultimul număr spus arată câte sunt."
+  ],
+  [
+   "Câte căpșuni sunt? 🍓🍓🍓",
+   "3",
+   [
+    "2",
+    "4"
+   ],
+   "Atinge fiecare o singură dată și numără. Ultimul număr spus arată câte sunt."
+  ],
+  [
+   "Câte pisici sunt? 🐱🐱🐱",
+   "3",
+   [
+    "2",
+    "4"
+   ],
+   "Atinge fiecare o singură dată și numără. Ultimul număr spus arată câte sunt."
+  ],
+  [
+   "Câți cățeluși sunt? 🐶🐶🐶",
+   "3",
+   [
+    "2",
+    "4"
+   ],
+   "Atinge fiecare o singură dată și numără. Ultimul număr spus arată câte sunt."
+  ],
+  [
+   "Câte creioane sunt? ✏️✏️✏️✏️",
+   "4",
+   [
+    "3",
+    "5"
+   ],
+   "Atinge fiecare o singură dată și numără. Ultimul număr spus arată câte sunt."
+  ],
+  [
+   "Câte brioșe sunt? 🧁🧁🧁🧁",
+   "4",
+   [
+    "3",
+    "5"
+   ],
+   "Atinge fiecare o singură dată și numără. Ultimul număr spus arată câte sunt."
+  ],
+  [
+   "Câte ciuperci sunt? 🍄🍄🍄🍄",
+   "4",
+   [
+    "3",
+    "5"
+   ],
+   "Atinge fiecare o singură dată și numără. Ultimul număr spus arată câte sunt."
+  ],
+  [
+   "Câți fluturi sunt? 🦋🦋🦋🦋",
+   "4",
+   [
+    "3",
+    "5"
+   ],
+   "Atinge fiecare o singură dată și numără. Ultimul număr spus arată câte sunt."
+  ],
+  [
+   "Câți melci sunt? 🐌🐌🐌🐌",
+   "4",
+   [
+    "3",
+    "5"
+   ],
+   "Atinge fiecare o singură dată și numără. Ultimul număr spus arată câte sunt."
+  ],
+  [
+   "Câți morcovi sunt? 🥕🥕🥕🥕",
+   "4",
+   [
+    "3",
+    "5"
+   ],
+   "Atinge fiecare o singură dată și numără. Ultimul număr spus arată câte sunt."
+  ],
+  [
+   "Câte fursecuri sunt? 🍪🍪🍪🍪🍪",
+   "5",
+   [
+    "4",
+    "6"
+   ],
+   "Atinge fiecare o singură dată și numără. Ultimul număr spus arată câte sunt."
+  ],
+  [
+   "Câți șoricei sunt? 🐭🐭🐭🐭🐭",
+   "5",
+   [
+    "4",
+    "6"
+   ],
+   "Atinge fiecare o singură dată și numără. Ultimul număr spus arată câte sunt."
+  ],
+  [
+   "Câte stele sunt? 🌟🌟🌟🌟🌟",
+   "5",
+   [
+    "4",
+    "6"
+   ],
+   "Atinge fiecare o singură dată și numără. Ultimul număr spus arată câte sunt."
+  ],
+  [
+   "Câte cireșe sunt? 🍒🍒🍒🍒🍒",
+   "5",
+   [
+    "4",
+    "6"
+   ],
+   "Atinge fiecare o singură dată și numără. Ultimul număr spus arată câte sunt."
+  ],
+  [
+   "Câte țestoase sunt? 🐢🐢🐢🐢🐢",
+   "5",
+   [
+    "4",
+    "6"
+   ],
+   "Atinge fiecare o singură dată și numără. Ultimul număr spus arată câte sunt."
+  ],
+  [
+   "Câte cadouri sunt? 🎁🎁🎁🎁🎁",
+   "5",
+   [
+    "4",
+    "6"
+   ],
+   "Atinge fiecare o singură dată și numără. Ultimul număr spus arată câte sunt."
+  ],
+  [
+   "Câte mere sunt? 🍎🍎🍎🍎🍎🍎",
+   "6",
+   [
+    "5",
+    "7"
+   ],
+   "Atinge fiecare o singură dată și numără. Ultimul număr spus arată câte sunt."
+  ],
+  [
+   "Câte steluțe sunt? ⭐⭐⭐⭐⭐⭐",
+   "6",
+   [
+    "5",
+    "7"
+   ],
+   "Atinge fiecare o singură dată și numără. Ultimul număr spus arată câte sunt."
+  ],
+  [
+   "Câte baloane sunt? 🎈🎈🎈🎈🎈🎈",
+   "6",
+   [
+    "5",
+    "7"
+   ],
+   "Atinge fiecare o singură dată și numără. Ultimul număr spus arată câte sunt."
+  ],
+  [
+   "Câți pești sunt? 🐟🐟🐟🐟🐟🐟",
+   "6",
+   [
+    "5",
+    "7"
+   ],
+   "Atinge fiecare o singură dată și numără. Ultimul număr spus arată câte sunt."
+  ],
+  [
+   "Câte flori sunt? 🌸🌸🌸🌸🌸🌸",
+   "6",
+   [
+    "5",
+    "7"
+   ],
+   "Atinge fiecare o singură dată și numără. Ultimul număr spus arată câte sunt."
+  ],
+  [
+   "Câte buburuze sunt? 🐞🐞🐞🐞🐞🐞",
+   "6",
+   [
+    "5",
+    "7"
+   ],
+   "Atinge fiecare o singură dată și numără. Ultimul număr spus arată câte sunt."
+  ],
+  [
+   "Câte mere sunt în coșul gol? 🧺",
+   "0",
+   [
+    "1",
+    "2"
+   ],
+   "Coșul e gol: zero mere."
+  ],
+  [
+   "Câte degete are o mână? ✋",
+   "5",
+   [
+    "4",
+    "6"
+   ],
+   "O mână are 5 degete."
+  ],
+  [
+   "Câte urechi ai?",
+   "2",
+   [
+    "1",
+    "3"
+   ],
+   "Avem 2 urechi."
+  ],
+  [
+   "Câte nasuri ai?",
+   "1",
+   [
+    "2",
+    "0"
+   ],
+   "Avem un singur nas."
+  ],
+  [
+   "Ce număr vine după 1?",
+   "2",
+   [
+    "3",
+    "0"
+   ],
+   "Numărăm: 1, 2."
+  ],
+  [
+   "Ce număr vine după 2?",
+   "3",
+   [
+    "4",
+    "1"
+   ],
+   "Numărăm: 1, 2, 3."
+  ],
+  [
+   "Ce număr vine după 3?",
+   "4",
+   [
+    "5",
+    "2"
+   ],
+   "Numărăm: 2, 3, 4."
+  ],
+  [
+   "Ce număr vine după 4?",
+   "5",
+   [
+    "6",
+    "3"
+   ],
+   "Numărăm: 3, 4, 5."
+  ],
+  [
+   "Cu ce număr începem să numărăm obiectele?",
+   "1",
+   [
+    "0",
+    "10"
+   ],
+   "Numărăm: 1, 2, 3…"
+  ],
+  [
+   "Zero înseamnă...",
+   "niciunul",
+   [
+    "unul",
+    "multe"
+   ],
+   "Zero: nimic, niciunul."
+  ],
+  [
+   "Câte roți are o bicicletă? 🚲",
+   "2",
+   [
+    "3",
+    "4"
+   ],
+   "Bicicleta are 2 roți."
+  ],
+  [
+   "Câte picioare are un cățel? 🐶",
+   "4",
+   [
+    "2",
+    "3"
+   ],
+   "Cățelul are 4 picioare."
+  ],
+  [
+   "Câți ochi are o pisică? 🐱",
+   "2",
+   [
+    "1",
+    "4"
+   ],
+   "Pisica are 2 ochi."
+  ],
+  [
+   "Cine e prietenul numerelor din lecție?",
+   "Cifo",
+   [
+    "Feni",
+    "Iepu"
+   ],
+   "Cifo ne învață numerele."
+  ],
+  [
+   "Câte mâini ai? 🙌",
+   "2",
+   [
+    "1",
+    "3"
+   ],
+   "Avem 2 mâini."
+  ],
+  [
+   "Câte picioare are o rață? 🦆",
+   "2",
+   [
+    "4",
+    "1"
+   ],
+   "Rața are 2 picioare."
+  ],
+  [
+   "Câte roți are o mașină? 🚗",
+   "4",
+   [
+    "2",
+    "3"
+   ],
+   "Mașina are 4 roți."
+  ],
+  [
+   "Ce număr vine după 0?",
+   "1",
+   [
+    "2",
+    "10"
+   ],
+   "Numărăm: 0, 1."
+  ],
+  [
+   "Câte flori sunt în vaza goală? 🏺",
+   "0",
+   [
+    "1",
+    "3"
+   ],
+   "Vaza e goală: 0."
+  ]
+ ],
+ "normal": [
+  [
+   "Câte banane sunt? 🍌🍌🍌🍌🍌🍌",
+   "6",
+   [
+    "5",
+    "7"
+   ],
+   "Numără încet, cu degetul, o singură dată pe fiecare."
+  ],
+  [
+   "Câte mașinuțe sunt? 🚗🚗🚗🚗🚗🚗",
+   "6",
+   [
+    "5",
+    "7"
+   ],
+   "Numără încet, cu degetul, o singură dată pe fiecare."
+  ],
+  [
+   "Câte mingi sunt? ⚽⚽⚽⚽⚽⚽",
+   "6",
+   [
+    "5",
+    "7"
+   ],
+   "Numără încet, cu degetul, o singură dată pe fiecare."
+  ],
+  [
+   "Câți puișori sunt? 🐥🐥🐥🐥🐥🐥",
+   "6",
+   [
+    "5",
+    "7"
+   ],
+   "Numără încet, cu degetul, o singură dată pe fiecare."
+  ],
+  [
+   "Câte rățuște sunt? 🦆🦆🦆🦆🦆🦆",
+   "6",
+   [
+    "5",
+    "7"
+   ],
+   "Numără încet, cu degetul, o singură dată pe fiecare."
+  ],
+  [
+   "Câte pere sunt? 🍐🍐🍐🍐🍐🍐",
+   "6",
+   [
+    "5",
+    "7"
+   ],
+   "Numără încet, cu degetul, o singură dată pe fiecare."
+  ],
+  [
+   "Câte broscuțe sunt? 🐸🐸🐸🐸🐸🐸🐸",
+   "7",
+   [
+    "6",
+    "8"
+   ],
+   "Numără încet, cu degetul, o singură dată pe fiecare."
+  ],
+  [
+   "Câți copaci sunt? 🌳🌳🌳🌳🌳🌳🌳",
+   "7",
+   [
+    "6",
+    "8"
+   ],
+   "Numără încet, cu degetul, o singură dată pe fiecare."
+  ],
+  [
+   "Câte albine sunt? 🐝🐝🐝🐝🐝🐝🐝",
+   "7",
+   [
+    "6",
+    "8"
+   ],
+   "Numără încet, cu degetul, o singură dată pe fiecare."
+  ],
+  [
+   "Câte căpșuni sunt? 🍓🍓🍓🍓🍓🍓🍓",
+   "7",
+   [
+    "6",
+    "8"
+   ],
+   "Numără încet, cu degetul, o singură dată pe fiecare."
+  ],
+  [
+   "Câte pisici sunt? 🐱🐱🐱🐱🐱🐱🐱",
+   "7",
+   [
+    "6",
+    "8"
+   ],
+   "Numără încet, cu degetul, o singură dată pe fiecare."
+  ],
+  [
+   "Câți cățeluși sunt? 🐶🐶🐶🐶🐶🐶🐶",
+   "7",
+   [
+    "6",
+    "8"
+   ],
+   "Numără încet, cu degetul, o singură dată pe fiecare."
+  ],
+  [
+   "Câte creioane sunt? ✏️✏️✏️✏️✏️✏️✏️✏️",
+   "8",
+   [
+    "7",
+    "9"
+   ],
+   "Numără încet, cu degetul, o singură dată pe fiecare."
+  ],
+  [
+   "Câte brioșe sunt? 🧁🧁🧁🧁🧁🧁🧁🧁",
+   "8",
+   [
+    "7",
+    "9"
+   ],
+   "Numără încet, cu degetul, o singură dată pe fiecare."
+  ],
+  [
+   "Câte ciuperci sunt? 🍄🍄🍄🍄🍄🍄🍄🍄",
+   "8",
+   [
+    "7",
+    "9"
+   ],
+   "Numără încet, cu degetul, o singură dată pe fiecare."
+  ],
+  [
+   "Câți fluturi sunt? 🦋🦋🦋🦋🦋🦋🦋🦋",
+   "8",
+   [
+    "7",
+    "9"
+   ],
+   "Numără încet, cu degetul, o singură dată pe fiecare."
+  ],
+  [
+   "Câți melci sunt? 🐌🐌🐌🐌🐌🐌🐌🐌",
+   "8",
+   [
+    "7",
+    "9"
+   ],
+   "Numără încet, cu degetul, o singură dată pe fiecare."
+  ],
+  [
+   "Câți morcovi sunt? 🥕🥕🥕🥕🥕🥕🥕🥕",
+   "8",
+   [
+    "7",
+    "9"
+   ],
+   "Numără încet, cu degetul, o singură dată pe fiecare."
+  ],
+  [
+   "Câte fursecuri sunt? 🍪🍪🍪🍪🍪🍪🍪🍪🍪",
+   "9",
+   [
+    "8",
+    "10"
+   ],
+   "Numără încet, cu degetul, o singură dată pe fiecare."
+  ],
+  [
+   "Câți șoricei sunt? 🐭🐭🐭🐭🐭🐭🐭🐭🐭",
+   "9",
+   [
+    "8",
+    "10"
+   ],
+   "Numără încet, cu degetul, o singură dată pe fiecare."
+  ],
+  [
+   "Câte stele sunt? 🌟🌟🌟🌟🌟🌟🌟🌟🌟",
+   "9",
+   [
+    "8",
+    "10"
+   ],
+   "Numără încet, cu degetul, o singură dată pe fiecare."
+  ],
+  [
+   "Câte cireșe sunt? 🍒🍒🍒🍒🍒🍒🍒🍒🍒",
+   "9",
+   [
+    "8",
+    "10"
+   ],
+   "Numără încet, cu degetul, o singură dată pe fiecare."
+  ],
+  [
+   "Câte țestoase sunt? 🐢🐢🐢🐢🐢🐢🐢🐢🐢",
+   "9",
+   [
+    "8",
+    "10"
+   ],
+   "Numără încet, cu degetul, o singură dată pe fiecare."
+  ],
+  [
+   "Câte cadouri sunt? 🎁🎁🎁🎁🎁🎁🎁🎁🎁",
+   "9",
+   [
+    "8",
+    "10"
+   ],
+   "Numără încet, cu degetul, o singură dată pe fiecare."
+  ],
+  [
+   "Câte mere sunt? 🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎",
+   "10",
+   [
+    "9",
+    "8"
+   ],
+   "Numără încet, cu degetul, o singură dată pe fiecare."
+  ],
+  [
+   "Câte steluțe sunt? ⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐",
+   "10",
+   [
+    "9",
+    "8"
+   ],
+   "Numără încet, cu degetul, o singură dată pe fiecare."
+  ],
+  [
+   "Câte baloane sunt? 🎈🎈🎈🎈🎈🎈🎈🎈🎈🎈",
+   "10",
+   [
+    "9",
+    "8"
+   ],
+   "Numără încet, cu degetul, o singură dată pe fiecare."
+  ],
+  [
+   "Câți pești sunt? 🐟🐟🐟🐟🐟🐟🐟🐟🐟🐟",
+   "10",
+   [
+    "9",
+    "8"
+   ],
+   "Numără încet, cu degetul, o singură dată pe fiecare."
+  ],
+  [
+   "Câte flori sunt? 🌸🌸🌸🌸🌸🌸🌸🌸🌸🌸",
+   "10",
+   [
+    "9",
+    "8"
+   ],
+   "Numără încet, cu degetul, o singură dată pe fiecare."
+  ],
+  [
+   "Câte buburuze sunt? 🐞🐞🐞🐞🐞🐞🐞🐞🐞🐞",
+   "10",
+   [
+    "9",
+    "8"
+   ],
+   "Numără încet, cu degetul, o singură dată pe fiecare."
+  ],
+  [
+   "Ce număr vine după 5?",
+   "6",
+   [
+    "4",
+    "7"
+   ],
+   "Numărăm: 4, 5, 6."
+  ],
+  [
+   "Ce număr vine după 6?",
+   "7",
+   [
+    "5",
+    "8"
+   ],
+   "Numărăm: 5, 6, 7."
+  ],
+  [
+   "Ce număr vine după 7?",
+   "8",
+   [
+    "6",
+    "9"
+   ],
+   "Numărăm: 6, 7, 8."
+  ],
+  [
+   "Ce număr vine după 8?",
+   "9",
+   [
+    "7",
+    "10"
+   ],
+   "Numărăm: 7, 8, 9."
+  ],
+  [
+   "Ce număr vine după 9?",
+   "10",
+   [
+    "8",
+    "7"
+   ],
+   "Numărăm: 8, 9, 10."
+  ],
+  [
+   "Ce număr este înainte de 2?",
+   "1",
+   [
+    "3",
+    "0"
+   ],
+   "Numărăm: 1, 2."
+  ],
+  [
+   "Ce număr este înainte de 3?",
+   "2",
+   [
+    "4",
+    "1"
+   ],
+   "Numărăm: 2, 3."
+  ],
+  [
+   "Ce număr este înainte de 4?",
+   "3",
+   [
+    "5",
+    "2"
+   ],
+   "Numărăm: 3, 4."
+  ],
+  [
+   "Ce număr este înainte de 5?",
+   "4",
+   [
+    "6",
+    "3"
+   ],
+   "Numărăm: 4, 5."
+  ],
+  [
+   "Ce număr este înainte de 6?",
+   "5",
+   [
+    "7",
+    "4"
+   ],
+   "Numărăm: 5, 6."
+  ],
+  [
+   "Ce număr este înainte de 7?",
+   "6",
+   [
+    "8",
+    "5"
+   ],
+   "Numărăm: 6, 7."
+  ],
+  [
+   "Ce număr este înainte de 8?",
+   "7",
+   [
+    "9",
+    "6"
+   ],
+   "Numărăm: 7, 8."
+  ],
+  [
+   "Ce număr este înainte de 9?",
+   "8",
+   [
+    "10",
+    "7"
+   ],
+   "Numărăm: 8, 9."
+  ],
+  [
+   "Ce număr este înainte de 10?",
+   "9",
+   [
+    "8",
+    "7"
+   ],
+   "Numărăm: 9, 10."
+  ],
+  [
+   "Câte degete ai la ambele mâini? 🖐️🤚",
+   "10",
+   [
+    "5",
+    "8"
+   ],
+   "5 și 5 fac 10."
+  ],
+  [
+   "În cutie nu e nicio bomboană. Câte sunt?",
+   "0",
+   [
+    "1",
+    "10"
+   ],
+   "Niciuna: zero."
+  ],
+  [
+   "Ultimul număr spus când numărăm arată...",
+   "câte sunt",
+   [
+    "primul obiect",
+    "culoarea"
+   ],
+   "Ultimul număr ne spune câte sunt."
+  ],
+  [
+   "Numărăm 🎈🎈🎈: 1, 2, 3. Câte baloane?",
+   "3",
+   [
+    "1",
+    "2"
+   ],
+   "Ultimul număr spus: 3."
+  ],
+  [
+   "Câte zile are săptămâna? Luni... duminică",
+   "7",
+   [
+    "5",
+    "10"
+   ],
+   "Săptămâna are 7 zile."
+  ],
+  [
+   "Câte culori are semaforul? 🚦",
+   "3",
+   [
+    "2",
+    "4"
+   ],
+   "Roșu, galben, verde: 3."
+  ],
+  [
+   "Câte picioare are un păianjen? 🕷️",
+   "8",
+   [
+    "6",
+    "10"
+   ],
+   "Păianjenul are 8 picioare."
+  ],
+  [
+   "Câte picioare are o furnică? 🐜",
+   "6",
+   [
+    "4",
+    "8"
+   ],
+   "Insectele au 6 picioare."
+  ],
+  [
+   "Câte degete ai la un picior?",
+   "5",
+   [
+    "4",
+    "10"
+   ],
+   "Un picior are 5 degete."
+  ],
+  [
+   "Câte anotimpuri sunt? 🌸☀️🍂❄️",
+   "4",
+   [
+    "3",
+    "5"
+   ],
+   "Primăvara, vara, toamna, iarna: 4."
+  ]
+ ],
+ "greu": [
+  [
+   "Ce număr lipsește? 1, 2, _, 4",
+   "3",
+   [
+    "4",
+    "2"
+   ],
+   "Spune numerele în ordine și vezi ce lipsește."
+  ],
+  [
+   "Ce număr lipsește? 4, _, 6, 7",
+   "5",
+   [
+    "6",
+    "4"
+   ],
+   "Spune numerele în ordine și vezi ce lipsește."
+  ],
+  [
+   "Ce număr lipsește? 6, 7, 8, _",
+   "9",
+   [
+    "10",
+    "8"
+   ],
+   "Spune numerele în ordine și vezi ce lipsește."
+  ],
+  [
+   "Ce număr lipsește? _, 3, 4, 5",
+   "2",
+   [
+    "3",
+    "1"
+   ],
+   "Spune numerele în ordine și vezi ce lipsește."
+  ],
+  [
+   "Ce număr lipsește? 7, _, 9, 10",
+   "8",
+   [
+    "9",
+    "7"
+   ],
+   "Spune numerele în ordine și vezi ce lipsește."
+  ],
+  [
+   "Ce număr lipsește? 2, 3, _, 5",
+   "4",
+   [
+    "5",
+    "3"
+   ],
+   "Spune numerele în ordine și vezi ce lipsește."
+  ],
+  [
+   "Ce număr lipsește? 5, 6, _, 8",
+   "7",
+   [
+    "8",
+    "6"
+   ],
+   "Spune numerele în ordine și vezi ce lipsește."
+  ],
+  [
+   "Ce număr lipsește? 0, 1, _, 3",
+   "2",
+   [
+    "3",
+    "1"
+   ],
+   "Spune numerele în ordine și vezi ce lipsește."
+  ],
+  [
+   "Ce număr lipsește? 8, 9, _",
+   "10",
+   [
+    "9",
+    "8"
+   ],
+   "Spune numerele în ordine și vezi ce lipsește."
+  ],
+  [
+   "Ce număr lipsește? _, 1, 2, 3",
+   "0",
+   [
+    "1",
+    "2"
+   ],
+   "Spune numerele în ordine și vezi ce lipsește."
+  ],
+  [
+   "Câte mere sunt? 🍎🍐🍎🍐🍎🍎🍐",
+   "4",
+   [
+    "7",
+    "3"
+   ],
+   "Numărăm doar mere: 4."
+  ],
+  [
+   "Câți cățeluși sunt? 🐶🐱🐱🐶🐱🐱🐱🐶",
+   "3",
+   [
+    "8",
+    "5"
+   ],
+   "Numărăm doar cățeluși: 3."
+  ],
+  [
+   "Câte steluțe sunt? ⭐🌙⭐⭐⭐🌙⭐⭐",
+   "6",
+   [
+    "8",
+    "2"
+   ],
+   "Numărăm doar steluțe: 6."
+  ],
+  [
+   "Câți pești sunt? 🐸🐟🐸🐸🐟🐟🐟🐟",
+   "5",
+   [
+    "8",
+    "3"
+   ],
+   "Numărăm doar pești: 5."
+  ],
+  [
+   "Câte flori sunt? 🌸🌸🌸🌸🌸🌸🌳🌸🌳",
+   "7",
+   [
+    "9",
+    "2"
+   ],
+   "Numărăm doar flori: 7."
+  ],
+  [
+   "Câte mașinuțe sunt? 🚲🚗🚲🚗🚲🚲",
+   "2",
+   [
+    "6",
+    "4"
+   ],
+   "Numărăm doar mașinuțe: 2."
+  ],
+  [
+   "Câte rățuște sunt? 🐥🦆🦆🐥🦆🦆🦆🐥🦆",
+   "6",
+   [
+    "9",
+    "3"
+   ],
+   "Numărăm doar rățuște: 6."
+  ],
+  [
+   "Câte albine sunt? 🦋🐝🦋🐝🐝🦋🐝🦋",
+   "4",
+   [
+    "8",
+    "5"
+   ],
+   "Numărăm doar albine: 4."
+  ],
+  [
+   "Ai 3 bile. Mai primești una. Câte ai?",
+   "4",
+   [
+    "3",
+    "5"
+   ],
+   "După 3 vine 4."
+  ],
+  [
+   "Ai 5 bile. Mai primești una. Câte ai?",
+   "6",
+   [
+    "5",
+    "7"
+   ],
+   "După 5 vine 6."
+  ],
+  [
+   "Ai 6 bile. Mai primești una. Câte ai?",
+   "7",
+   [
+    "6",
+    "8"
+   ],
+   "După 6 vine 7."
+  ],
+  [
+   "Ai 8 bile. Mai primești una. Câte ai?",
+   "9",
+   [
+    "8",
+    "10"
+   ],
+   "După 8 vine 9."
+  ],
+  [
+   "Ai 9 bile. Mai primești una. Câte ai?",
+   "10",
+   [
+    "9",
+    "11"
+   ],
+   "După 9 vine 10."
+  ],
+  [
+   "Ai 4 bile. Pierzi una. Câte îți rămân?",
+   "3",
+   [
+    "4",
+    "2"
+   ],
+   "Înainte de 4 este 3."
+  ],
+  [
+   "Ai 7 bile. Pierzi una. Câte îți rămân?",
+   "6",
+   [
+    "7",
+    "5"
+   ],
+   "Înainte de 7 este 6."
+  ],
+  [
+   "Ai 10 bile. Pierzi una. Câte îți rămân?",
+   "9",
+   [
+    "10",
+    "8"
+   ],
+   "Înainte de 10 este 9."
+  ],
+  [
+   "Ai 2 bile. Pierzi una. Câte îți rămân?",
+   "1",
+   [
+    "2",
+    "0"
+   ],
+   "Înainte de 2 este 1."
+  ],
+  [
+   "Ana a numărat 🍓🍓🍓🍓 așa: 1, 2, 3, 4, 5. Ce a greșit?",
+   "a numărat una de 2 ori",
+   [
+    "nimic",
+    "a sărit una"
+   ],
+   "Sunt 4: fiecare se numără o singură dată."
+  ],
+  [
+   "Câte degete ridicate? ✋ și ☝️",
+   "6",
+   [
+    "5",
+    "7"
+   ],
+   "5 și 1 fac 6."
+  ],
+  [
+   "Câte degete ridicate? ✋ și ✌️",
+   "7",
+   [
+    "6",
+    "8"
+   ],
+   "5 și 2 fac 7."
+  ],
+  [
+   "Pe o farfurie sunt 3 mere. Le mănânci pe toate. Câte rămân?",
+   "0",
+   [
+    "1",
+    "3"
+   ],
+   "Nu rămâne niciunul: zero."
+  ],
+  [
+   "Ce număr e cu unu mai mare decât 9?",
+   "10",
+   [
+    "8",
+    "11"
+   ],
+   "După 9 vine 10."
+  ],
+  [
+   "Ce număr e cu unu mai mic decât 1?",
+   "0",
+   [
+    "2",
+    "10"
+   ],
+   "Înainte de 1 este 0."
+  ],
+  [
+   "Numără din 2 în 2: 2, 4, 6, ...",
+   "8",
+   [
+    "7",
+    "10"
+   ],
+   "2, 4, 6, 8."
+  ],
+  [
+   "Numără înapoi: 10, 9, 8, ...",
+   "7",
+   [
+    "6",
+    "9"
+   ],
+   "10, 9, 8, 7."
+  ],
+  [
+   "Numără înapoi: 5, 4, 3, ...",
+   "2",
+   [
+    "1",
+    "6"
+   ],
+   "5, 4, 3, 2."
+  ],
+  [
+   "Câte picioare au 2 rățuște? 🦆🦆",
+   "4",
+   [
+    "2",
+    "3"
+   ],
+   "Fiecare are 2: 2 și 2 fac 4."
+  ],
+  [
+   "Câte roți au 2 biciclete? 🚲🚲",
+   "4",
+   [
+    "2",
+    "6"
+   ],
+   "Fiecare are 2 roți: 4."
+  ],
+  [
+   "Câte urechi au 3 copii?",
+   "6",
+   [
+    "3",
+    "5"
+   ],
+   "Câte 2 urechi: 2, 4, 6."
+  ],
+  [
+   "Câte banane sunt? 🍌🍎🍌🍌🍌🍎🍌",
+   "5",
+   [
+    "7",
+    "2"
+   ],
+   "Numărăm doar banane: 5."
+  ],
+  [
+   "Câte buburuze sunt? 🐝🐞🐝🐞🐝🐝🐞",
+   "3",
+   [
+    "7",
+    "4"
+   ],
+   "Numărăm doar buburuze: 3."
+  ],
+  [
+   "Câte biciclete sunt? 🚲🚗🚲🚗🚲🚗🚲",
+   "4",
+   [
+    "7",
+    "3"
+   ],
+   "Numărăm doar biciclete: 4."
+  ],
+  [
+   "Câte căpșuni sunt? 🍓🍒🍒🍓🍓🍓🍓🍓🍒",
+   "6",
+   [
+    "9",
+    "3"
+   ],
+   "Numărăm doar căpșuni: 6."
+  ],
+  [
+   "Câte țestoase sunt? 🐸🐸🐢🐸🐸🐸🐢🐸",
+   "2",
+   [
+    "8",
+    "6"
+   ],
+   "Numărăm doar țestoase: 2."
+  ],
+  [
+   "Câte brioșe sunt? 🍪🧁🧁🍪🧁🧁🍪🧁🍪",
+   "5",
+   [
+    "9",
+    "4"
+   ],
+   "Numărăm doar brioșe: 5."
+  ],
+  [
+   "Câți fluturi sunt? 🌼🦋🌼🦋🌼🌼🌼🦋",
+   "3",
+   [
+    "8",
+    "5"
+   ],
+   "Numărăm doar fluturi: 3."
+  ],
+  [
+   "Câți șoricei sunt? 🐭🧀🐭🐭🐭🐭🐭🐭🧀",
+   "7",
+   [
+    "9",
+    "2"
+   ],
+   "Numărăm doar șoricei: 7."
+  ],
+  [
+   "Ai 1 bilă. Mai primești 2. Câte ai?",
+   "3",
+   [
+    "2",
+    "4"
+   ],
+   "1, apoi 2, 3."
+  ],
+  [
+   "Ai 6 bile. Mai primești 2. Câte ai?",
+   "8",
+   [
+    "7",
+    "9"
+   ],
+   "6, apoi 7, 8."
+  ],
+  [
+   "Ai 8 bile. Pierzi 2. Câte îți rămân?",
+   "6",
+   [
+    "7",
+    "5"
+   ],
+   "8, apoi înapoi 7, 6."
+  ],
+  [
+   "Ai 5 bile. Pierzi 2. Câte îți rămân?",
+   "3",
+   [
+    "4",
+    "2"
+   ],
+   "5, apoi înapoi 4, 3."
+  ],
+  [
+   "Numără din 2 în 2: 0, 2, 4, ...",
+   "6",
+   [
+    "5",
+    "8"
+   ],
+   "0, 2, 4, 6."
+  ],
+  [
+   "Numără înapoi: 7, 6, 5, ...",
+   "4",
+   [
+    "3",
+    "8"
+   ],
+   "7, 6, 5, 4."
+  ],
+  [
+   "Câți ochi au 3 pisici? 🐱🐱🐱",
+   "6",
+   [
+    "3",
+    "5"
+   ],
+   "Câte 2 ochi: 2, 4, 6."
+  ],
+  [
+   "Câte urechi au 4 iepurași? 🐰🐰🐰🐰",
+   "8",
+   [
+    "4",
+    "6"
+   ],
+   "Câte 2 urechi: 2, 4, 6, 8."
+  ]
+ ]
+}

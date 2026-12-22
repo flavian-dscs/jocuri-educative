@@ -1,0 +1,1614 @@
+{
+ "id": "0-romana-cine-ce-unde-cum",
+ "titlu": "Ascultăm povestea: Cine? Ce? Unde? Cum?",
+ "clasa": 0,
+ "materie": "romana",
+ "usor": [
+  [
+   "Pisica doarme pe canapea. Cine doarme?",
+   "pisica",
+   [
+    "câinele",
+    "șoarecele"
+   ],
+   "Pisica doarme.",
+   "🐱"
+  ],
+  [
+   "Pisica doarme pe canapea. Unde doarme?",
+   "pe canapea",
+   [
+    "în grădină",
+    "în pom"
+   ],
+   "Doarme pe canapea.",
+   "🛋️"
+  ],
+  [
+   "Pasărea cântă în copac. Ce face pasărea?",
+   "cântă",
+   [
+    "înoată",
+    "doarme"
+   ],
+   "Pasărea cântă.",
+   "🐦"
+  ],
+  [
+   "Peștișorul înoată în lac. Unde înoată?",
+   "în lac",
+   [
+    "în pădure",
+    "pe deal"
+   ],
+   "Înoată în lac.",
+   "🐟"
+  ],
+  [
+   "Ana mănâncă un măr. Cine mănâncă?",
+   "Ana",
+   [
+    "mama",
+    "Bipo"
+   ],
+   "Ana mănâncă.",
+   "👧"
+  ],
+  [
+   "Ana mănâncă un măr. Ce mănâncă Ana?",
+   "un măr",
+   [
+    "o banană",
+    "un biscuit"
+   ],
+   "Ana mănâncă un măr.",
+   "🍎"
+  ],
+  [
+   "Iepurașul Țup se plimbă prin pădure. Cine se plimbă?",
+   "iepurașul",
+   [
+    "ursul",
+    "vulpea"
+   ],
+   "Iepurașul Țup se plimbă.",
+   "🐰"
+  ],
+  [
+   "Iepurașul Țup se plimbă prin pădure. Unde se plimbă?",
+   "prin pădure",
+   [
+    "la mare",
+    "la oraș"
+   ],
+   "Se plimbă prin pădure.",
+   "🌲"
+  ],
+  [
+   "Țup găsește un morcov. Ce găsește Țup?",
+   "un morcov",
+   [
+    "un măr",
+    "o ciupercă"
+   ],
+   "Țup găsește un morcov.",
+   "🥕"
+  ],
+  [
+   "Țup duce morcovul acasă, la mama lui. Cui îl duce?",
+   "mamei",
+   [
+    "ursului",
+    "vulpii"
+   ],
+   "Îl duce mamei.",
+   "🐰"
+  ],
+  [
+   "Câinele latră la poartă. Ce face câinele?",
+   "latră",
+   [
+    "miaună",
+    "cântă"
+   ],
+   "Câinele latră.",
+   "🐶"
+  ],
+  [
+   "Câinele latră la poartă. Unde latră?",
+   "la poartă",
+   [
+    "în pod",
+    "în baie"
+   ],
+   "Latră la poartă.",
+   "🚪"
+  ],
+  [
+   "Melcul merge încet. Cum merge melcul?",
+   "încet",
+   [
+    "repede",
+    "sărind"
+   ],
+   "Melcul merge încet.",
+   "🐌"
+  ],
+  [
+   "Iepurele fuge repede. Cum fuge iepurele?",
+   "repede",
+   [
+    "încet",
+    "târâș"
+   ],
+   "Iepurele fuge repede.",
+   "🐇"
+  ],
+  [
+   "Mama gătește în bucătărie. Cine gătește?",
+   "mama",
+   [
+    "tata",
+    "bunicul"
+   ],
+   "Mama gătește.",
+   "👩"
+  ],
+  [
+   "Mama gătește în bucătărie. Unde gătește?",
+   "în bucătărie",
+   [
+    "în dormitor",
+    "în curte"
+   ],
+   "Gătește în bucătărie.",
+   "🍳"
+  ],
+  [
+   "Dan se joacă cu mingea. Cu ce se joacă?",
+   "cu mingea",
+   [
+    "cu păpușa",
+    "cu trenul"
+   ],
+   "Dan se joacă cu mingea.",
+   "⚽"
+  ],
+  [
+   "Vaca paște pe pajiște. Ce face vaca?",
+   "paște",
+   [
+    "zboară",
+    "înoată"
+   ],
+   "Vaca paște iarbă.",
+   "🐄"
+  ],
+  [
+   "Vaca paște pe pajiște. Unde paște?",
+   "pe pajiște",
+   [
+    "în casă",
+    "în lac"
+   ],
+   "Paște pe pajiște.",
+   "🌾"
+  ],
+  [
+   "Bunica tricotează în fotoliu. Cine tricotează?",
+   "bunica",
+   [
+    "mama",
+    "sora"
+   ],
+   "Bunica tricotează.",
+   "👵"
+  ],
+  [
+   "Ursul doarme în bârlog. Unde doarme ursul?",
+   "în bârlog",
+   [
+    "în copac",
+    "în cuib"
+   ],
+   "Ursul doarme în bârlog.",
+   "🐻"
+  ],
+  [
+   "Fluturele zboară peste flori. Ce face fluturele?",
+   "zboară",
+   [
+    "înoată",
+    "doarme"
+   ],
+   "Fluturele zboară.",
+   "🦋"
+  ],
+  [
+   "Ioana cântă frumos. Cum cântă Ioana?",
+   "frumos",
+   [
+    "urât",
+    "încet de tot"
+   ],
+   "Ioana cântă frumos.",
+   "🎤"
+  ],
+  [
+   "Broasca sare în lac. Cine sare?",
+   "broasca",
+   [
+    "rața",
+    "peștele"
+   ],
+   "Broasca sare.",
+   "🐸"
+  ],
+  [
+   "Ce întrebare pui ca să afli personajul?",
+   "Cine?",
+   [
+    "Unde?",
+    "Cum?"
+   ],
+   "Cine? ne arată personajul.",
+   "❓"
+  ],
+  [
+   "Ce întrebare pui ca să afli locul?",
+   "Unde?",
+   [
+    "Cine?",
+    "Ce?"
+   ],
+   "Unde? ne arată locul.",
+   "📍"
+  ],
+  [
+   "Ce întrebare pui ca să afli ce face cineva?",
+   "Ce face?",
+   [
+    "Unde?",
+    "Cine?"
+   ],
+   "Ce face? ne arată fapta.",
+   "❓"
+  ],
+  [
+   "Ce întrebare pui ca să afli cum merge melcul?",
+   "Cum?",
+   [
+    "Unde?",
+    "Cine?"
+   ],
+   "Cum? ne arată felul.",
+   "🐌"
+  ],
+  [
+   "Cine apare în povestea „Capra cu trei iezi”?",
+   "capra",
+   [
+    "vaca",
+    "rața"
+   ],
+   "Capra și iezii ei.",
+   "🐐"
+  ],
+  [
+   "Cine apare în povestea „Scufița Roșie”?",
+   "lupul",
+   [
+    "ursul",
+    "vulpea"
+   ],
+   "Scufița Roșie îl întâlnește pe lup.",
+   "👧"
+  ],
+  [
+   "Câte personaje sunt? Ana și Dan se joacă.",
+   "două",
+   [
+    "unu",
+    "trei"
+   ],
+   "Ana și Dan: două.",
+   "👧👦"
+  ],
+  [
+   "Câte personaje sunt? Pisica doarme.",
+   "unu",
+   [
+    "două",
+    "trei"
+   ],
+   "Doar pisica.",
+   "🐱"
+  ],
+  [
+   "Tata citește ziarul. Ce citește tata?",
+   "ziarul",
+   [
+    "o carte",
+    "o scrisoare"
+   ],
+   "Tata citește ziarul.",
+   "📰"
+  ],
+  [
+   "Rața înoată pe lac. Cine înoată?",
+   "rața",
+   [
+    "găina",
+    "vaca"
+   ],
+   "Rața înoată.",
+   "🦆"
+  ],
+  [
+   "Puiul ciugulește boabe în curte. Unde ciugulește?",
+   "în curte",
+   [
+    "în casă",
+    "pe nor"
+   ],
+   "Ciugulește în curte.",
+   "🐥"
+  ],
+  [
+   "Copiii se joacă în parc. Unde se joacă?",
+   "în parc",
+   [
+    "în bucătărie",
+    "la doctor"
+   ],
+   "Copiii se joacă în parc.",
+   "🌳"
+  ],
+  [
+   "Copiii se joacă în parc. Cine se joacă?",
+   "copiii",
+   [
+    "bunicii",
+    "pisicile"
+   ],
+   "Copiii se joacă.",
+   "🧒"
+  ],
+  [
+   "Mara desenează o casă. Ce desenează?",
+   "o casă",
+   [
+    "un copac",
+    "un soare"
+   ],
+   "Mara desenează o casă.",
+   "🏠"
+  ],
+  [
+   "Bunicul doarme liniștit. Cum doarme bunicul?",
+   "liniștit",
+   [
+    "agitat",
+    "tare"
+   ],
+   "Bunicul doarme liniștit.",
+   "😴"
+  ],
+  [
+   "Leul răcnește tare. Cum răcnește?",
+   "tare",
+   [
+    "în șoaptă",
+    "încet"
+   ],
+   "Leul răcnește tare.",
+   "🦁"
+  ],
+  [
+   "Pisica doarme pe canapea. Pisica doarme în grădină.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Doarme pe canapea.",
+   "🐱"
+  ],
+  [
+   "Țup găsește un morcov. Țup găsește ceva de mâncare.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Morcovul se mănâncă.",
+   "🥕"
+  ],
+  [
+   "Melcul merge încet. Melcul merge repede.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Melcul merge încet.",
+   "🐌"
+  ],
+  [
+   "Mama gătește în bucătărie. Mama e în bucătărie.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Gătește în bucătărie.",
+   "🍳"
+  ],
+  [
+   "La „Unde?” răspundem cu un loc.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Unde? cere locul.",
+   "📍"
+  ],
+  [
+   "La „Cine?” răspundem cu un loc.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "La Cine? răspundem cu un personaj.",
+   "❓"
+  ],
+  [
+   "Ariciul se ascunde sub frunze. Cine se ascunde?",
+   "ariciul",
+   [
+    "iepurele",
+    "veverița"
+   ],
+   "Ariciul se ascunde.",
+   "🦔"
+  ],
+  [
+   "Ariciul se ascunde sub frunze. Unde se ascunde?",
+   "sub frunze",
+   [
+    "în apă",
+    "pe acoperiș"
+   ],
+   "Se ascunde sub frunze.",
+   "🍂"
+  ],
+  [
+   "Veverița strânge alune. Ce strânge veverița?",
+   "alune",
+   [
+    "mere",
+    "morcovi"
+   ],
+   "Veverița strânge alune.",
+   "🐿️"
+  ],
+  [
+   "Albina zboară la floare. Unde zboară albina?",
+   "la floare",
+   [
+    "la lac",
+    "la școală"
+   ],
+   "Zboară la floare.",
+   "🐝"
+  ],
+  [
+   "Florin aleargă repede la tren. Cum aleargă?",
+   "repede",
+   [
+    "încet",
+    "șchiopătând"
+   ],
+   "Aleargă repede.",
+   "🏃"
+  ],
+  [
+   "Lia vorbește încet la bibliotecă. Cum vorbește?",
+   "încet",
+   [
+    "tare",
+    "strigând"
+   ],
+   "Lia vorbește încet.",
+   "📚"
+  ],
+  [
+   "Elena merge la școală. Cine merge la școală?",
+   "Elena",
+   [
+    "Ana",
+    "Dan"
+   ],
+   "Elena merge la școală.",
+   "🎒"
+  ],
+  [
+   "Bebelușul plânge în pătuț. Ce face bebelușul?",
+   "plânge",
+   [
+    "râde",
+    "cântă"
+   ],
+   "Bebelușul plânge.",
+   "👶"
+  ],
+  [
+   "Vulpea fuge prin zăpadă. Cine fuge?",
+   "vulpea",
+   [
+    "lupul",
+    "ursul"
+   ],
+   "Vulpea fuge.",
+   "🦊"
+  ]
+ ],
+ "normal": [
+  [
+   "Într-o dimineață, Țup se plimba prin pădure. Când se plimba Țup?",
+   "dimineața",
+   [
+    "seara",
+    "noaptea"
+   ],
+   "Într-o dimineață.",
+   "🌅"
+  ],
+  [
+   "Țup a găsit un morcov mare și portocaliu. Cum era morcovul?",
+   "mare și portocaliu",
+   [
+    "mic și verde",
+    "mare și roșu"
+   ],
+   "Morcovul era mare și portocaliu.",
+   "🥕"
+  ],
+  [
+   "Țup a sărit de bucurie. De ce a sărit?",
+   "de bucurie",
+   [
+    "de frică",
+    "de frig"
+   ],
+   "A sărit de bucurie.",
+   "🐰"
+  ],
+  [
+   "Ana și bunica fac plăcinte în bucătărie. Cine face plăcinte?",
+   "Ana și bunica",
+   [
+    "Ana și mama",
+    "doar bunica"
+   ],
+   "Ana și bunica fac plăcinte.",
+   "🥧"
+  ],
+  [
+   "Ana și bunica fac plăcinte în bucătărie. Ce fac ele?",
+   "plăcinte",
+   [
+    "supă",
+    "un tort"
+   ],
+   "Fac plăcinte.",
+   "🥧"
+  ],
+  [
+   "Dan merge la bunici cu trenul. Cum merge Dan la bunici?",
+   "cu trenul",
+   [
+    "cu mașina",
+    "pe jos"
+   ],
+   "Merge cu trenul.",
+   "🚂"
+  ],
+  [
+   "Dan merge la bunici cu trenul. Unde merge Dan?",
+   "la bunici",
+   [
+    "la școală",
+    "la mare"
+   ],
+   "Merge la bunici.",
+   "🏡"
+  ],
+  [
+   "Ariciul își face culcuș sub frunze, toamna. Când?",
+   "toamna",
+   [
+    "vara",
+    "primăvara"
+   ],
+   "Își face culcuș toamna.",
+   "🍂"
+  ],
+  [
+   "Veverița ascunde alune în scorbura copacului. Unde le ascunde?",
+   "în scorbură",
+   [
+    "sub pat",
+    "în lac"
+   ],
+   "Le ascunde în scorbură.",
+   "🐿️"
+  ],
+  [
+   "Mihai își caută mingea sub pat. Ce caută Mihai?",
+   "mingea",
+   [
+    "papucii",
+    "cartea"
+   ],
+   "Își caută mingea.",
+   "⚽"
+  ],
+  [
+   "Mihai își caută mingea sub pat. Unde o caută?",
+   "sub pat",
+   [
+    "în grădină",
+    "pe dulap"
+   ],
+   "O caută sub pat.",
+   "🛏️"
+  ],
+  [
+   "Bunicul repară gardul cu ciocanul. Cu ce repară?",
+   "cu ciocanul",
+   [
+    "cu lingura",
+    "cu foarfeca"
+   ],
+   "Repară cu ciocanul.",
+   "🔨"
+  ],
+  [
+   "Bunicul repară gardul cu ciocanul. Ce repară?",
+   "gardul",
+   [
+    "mașina",
+    "bicicleta"
+   ],
+   "Repară gardul.",
+   "🔨"
+  ],
+  [
+   "Pisica urcă repede în copac. Cum urcă pisica?",
+   "repede",
+   [
+    "încet",
+    "cu greu"
+   ],
+   "Urcă repede.",
+   "🐈"
+  ],
+  [
+   "Ioana pictează un curcubeu cu acuarele. Cu ce pictează?",
+   "cu acuarele",
+   [
+    "cu creta",
+    "cu cărbune"
+   ],
+   "Pictează cu acuarele.",
+   "🎨"
+  ],
+  [
+   "Ioana pictează un curcubeu cu acuarele. Ce pictează?",
+   "un curcubeu",
+   [
+    "un soare",
+    "o floare"
+   ],
+   "Pictează un curcubeu.",
+   "🌈"
+  ],
+  [
+   "Rândunelele pleacă toamna spre țările calde. Cine pleacă?",
+   "rândunelele",
+   [
+    "vrăbiile",
+    "ciorile"
+   ],
+   "Rândunelele pleacă.",
+   "🐦"
+  ],
+  [
+   "Rândunelele pleacă toamna spre țările calde. Unde pleacă?",
+   "spre țările calde",
+   [
+    "la munte",
+    "în pădure"
+   ],
+   "Spre țările calde.",
+   "🌍"
+  ],
+  [
+   "Ursul mănâncă miere în pădure. Ce mănâncă ursul?",
+   "miere",
+   [
+    "pește",
+    "morcovi"
+   ],
+   "Ursul mănâncă miere.",
+   "🍯"
+  ],
+  [
+   "Lupul se ascunde după copac. Unde se ascunde lupul?",
+   "după copac",
+   [
+    "sub pod",
+    "în casă"
+   ],
+   "Se ascunde după copac.",
+   "🌲"
+  ],
+  [
+   "Puiul de rață merge după mama lui. După cine merge?",
+   "după mama lui",
+   [
+    "după vulpe",
+    "după câine"
+   ],
+   "Merge după mama lui.",
+   "🦆"
+  ],
+  [
+   "Elena își ajută colegul la teme. Pe cine ajută?",
+   "pe coleg",
+   [
+    "pe frate",
+    "pe bunica"
+   ],
+   "Își ajută colegul.",
+   "📓"
+  ],
+  [
+   "Colegii o așteaptă pe Ana în fața școlii. Unde o așteaptă?",
+   "în fața școlii",
+   [
+    "acasă",
+    "în parc"
+   ],
+   "În fața școlii.",
+   "🏫"
+  ],
+  [
+   "Câinele Azor păzește casa. Cum îl cheamă pe câine?",
+   "Azor",
+   [
+    "Lăbuș",
+    "Grivei"
+   ],
+   "Câinele se numește Azor.",
+   "🐕"
+  ],
+  [
+   "Pisica Mițu bea lapte din castron. Din ce bea?",
+   "din castron",
+   [
+    "din pahar",
+    "din sticlă"
+   ],
+   "Bea din castron.",
+   "🥣"
+  ],
+  [
+   "Ce întrebare are răspunsul „în pădure”?",
+   "Unde?",
+   [
+    "Cine?",
+    "Cum?"
+   ],
+   "În pădure e un loc.",
+   "🌲"
+  ],
+  [
+   "Ce întrebare are răspunsul „iepurașul”?",
+   "Cine?",
+   [
+    "Unde?",
+    "Cum?"
+   ],
+   "Iepurașul e personajul.",
+   "🐰"
+  ],
+  [
+   "Ce întrebare are răspunsul „repede”?",
+   "Cum?",
+   [
+    "Cine?",
+    "Unde?"
+   ],
+   "Repede spune felul.",
+   "🐇"
+  ],
+  [
+   "Ce întrebare are răspunsul „mănâncă”?",
+   "Ce face?",
+   [
+    "Unde?",
+    "Cine?"
+   ],
+   "Mănâncă spune fapta.",
+   "🍽️"
+  ],
+  [
+   "Ce întrebare are răspunsul „la mare”?",
+   "Unde?",
+   [
+    "Cum?",
+    "Cine?"
+   ],
+   "La mare e un loc.",
+   "🏖️"
+  ],
+  [
+   "Ce întrebare are răspunsul „bunica”?",
+   "Cine?",
+   [
+    "Unde?",
+    "Ce face?"
+   ],
+   "Bunica e personajul.",
+   "👵"
+  ],
+  [
+   "Ce întrebare are răspunsul „încet”?",
+   "Cum?",
+   [
+    "Unde?",
+    "Cine?"
+   ],
+   "Încet spune felul.",
+   "🐢"
+  ],
+  [
+   "Ce întrebare are răspunsul „doarme”?",
+   "Ce face?",
+   [
+    "Cine?",
+    "Unde?"
+   ],
+   "Doarme spune fapta.",
+   "😴"
+  ],
+  [
+   "Câte personaje sunt? Vulpea și ursul merg la lac.",
+   "două",
+   [
+    "trei",
+    "unu"
+   ],
+   "Vulpea și ursul: două.",
+   "🦊🐻"
+  ],
+  [
+   "Câte personaje sunt? Capra și cei trei iezi.",
+   "patru",
+   [
+    "trei",
+    "două"
+   ],
+   "Capra și trei iezi: patru.",
+   "🐐"
+  ],
+  [
+   "Câte personaje sunt? Bunicul, bunica și nepoata.",
+   "trei",
+   [
+    "două",
+    "patru"
+   ],
+   "Bunicul, bunica, nepoata: trei.",
+   "👴👵👧"
+  ],
+  [
+   "Care e personajul? Toamna, frunzele cad și ariciul doarme.",
+   "ariciul",
+   [
+    "frunzele",
+    "toamna"
+   ],
+   "Ariciul e personajul.",
+   "🦔"
+  ],
+  [
+   "Care e personajul? Ploaia udă grădina lui Dan.",
+   "Dan",
+   [
+    "ploaia",
+    "grădina"
+   ],
+   "Dan e personajul.",
+   "👦"
+  ],
+  [
+   "Care e locul? Pisica doarme lângă sobă.",
+   "lângă sobă",
+   [
+    "pisica",
+    "doarme"
+   ],
+   "Lângă sobă e locul.",
+   "🔥"
+  ],
+  [
+   "Care e locul? Copiii aleargă pe stadion.",
+   "pe stadion",
+   [
+    "copiii",
+    "aleargă"
+   ],
+   "Pe stadion e locul.",
+   "🏟️"
+  ],
+  [
+   "Dan merge la bunici cu trenul. Dan merge cu mașina.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Merge cu trenul.",
+   "🚂"
+  ],
+  [
+   "Veverița ascunde alune în scorbură. Veverița ascunde alune.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Așa am auzit.",
+   "🐿️"
+  ],
+  [
+   "Pisica urcă repede în copac. Pisica urcă încet.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Urcă repede.",
+   "🐈"
+  ],
+  [
+   "„Unde?” întreabă de loc.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Unde? cere locul.",
+   "📍"
+  ],
+  [
+   "„Cum?” întreabă de personaj.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Cum? întreabă de fel.",
+   "❓"
+  ],
+  [
+   "Bunicul repară gardul. Bunicul repară gardul cu ciocanul.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Folosește ciocanul.",
+   "🔨"
+  ],
+  [
+   "Ploaia bate în geam toată noaptea. Când plouă?",
+   "noaptea",
+   [
+    "dimineața",
+    "la prânz"
+   ],
+   "Toată noaptea.",
+   "🌧️"
+  ],
+  [
+   "Matei citește în pat, sub pătură. Unde citește?",
+   "în pat",
+   [
+    "în parc",
+    "la masă"
+   ],
+   "Citește în pat.",
+   "🛏️"
+  ],
+  [
+   "Lia îi scrie bunicii o felicitare. Cui îi scrie?",
+   "bunicii",
+   [
+    "mamei",
+    "colegei"
+   ],
+   "Îi scrie bunicii.",
+   "💌"
+  ],
+  [
+   "Elefantul bea apă cu trompa. Cu ce bea apă?",
+   "cu trompa",
+   [
+    "cu urechile",
+    "cu coada"
+   ],
+   "Bea cu trompa.",
+   "🐘"
+  ],
+  [
+   "Puiul de urs se cațără pe copac. Ce face puiul de urs?",
+   "se cațără",
+   [
+    "înoată",
+    "doarme"
+   ],
+   "Se cațără pe copac.",
+   "🐻"
+  ],
+  [
+   "Fetița merge vesel la serbare. Cum merge fetița?",
+   "vesel",
+   [
+    "trist",
+    "supărat"
+   ],
+   "Merge vesel.",
+   "👧"
+  ]
+ ],
+ "greu": [
+  [
+   "Ana și Ioana merg la parc. Ana se dă în leagăn. Cine se dă în leagăn?",
+   "Ana",
+   [
+    "Ioana",
+    "amândouă"
+   ],
+   "Doar Ana se dă în leagăn.",
+   "🛝"
+  ],
+  [
+   "Ana și Ioana merg la parc. Ioana se dă pe tobogan. Pe ce se dă Ioana?",
+   "pe tobogan",
+   [
+    "în leagăn",
+    "pe balansoar"
+   ],
+   "Ioana se dă pe tobogan.",
+   "🛝"
+  ],
+  [
+   "Vulpea l-a păcălit pe urs. Cine a fost păcălit?",
+   "ursul",
+   [
+    "vulpea",
+    "lupul"
+   ],
+   "Ursul a fost păcălit.",
+   "🐻"
+  ],
+  [
+   "Vulpea l-a păcălit pe urs. Cine a păcălit?",
+   "vulpea",
+   [
+    "ursul",
+    "iepurele"
+   ],
+   "Vulpea a păcălit.",
+   "🦊"
+  ],
+  [
+   "Dan îi dă o minge lui Radu. Cine primește mingea?",
+   "Radu",
+   [
+    "Dan",
+    "mama"
+   ],
+   "Radu primește mingea.",
+   "⚽"
+  ],
+  [
+   "Dan îi dă o minge lui Radu. Cine dă mingea?",
+   "Dan",
+   [
+    "Radu",
+    "tata"
+   ],
+   "Dan dă mingea.",
+   "⚽"
+  ],
+  [
+   "Mama o îmbracă pe Lia. Pe cine îmbracă mama?",
+   "pe Lia",
+   [
+    "pe ea",
+    "pe tata"
+   ],
+   "Mama o îmbracă pe Lia.",
+   "👗"
+  ],
+  [
+   "Pisica fuge de câine, sus în pom. Unde ajunge pisica?",
+   "sus în pom",
+   [
+    "în casă",
+    "sub mașină"
+   ],
+   "Fuge sus în pom.",
+   "🌳"
+  ],
+  [
+   "Pisica fuge de câine, sus în pom. De cine fuge?",
+   "de câine",
+   [
+    "de șoarece",
+    "de pasăre"
+   ],
+   "Fuge de câine.",
+   "🐕"
+  ],
+  [
+   "Țup a găsit un morcov și l-a dus mamei. Ce a făcut întâi?",
+   "a găsit morcovul",
+   [
+    "l-a dus mamei",
+    "l-a mâncat"
+   ],
+   "Întâi l-a găsit, apoi l-a dus.",
+   "🥕"
+  ],
+  [
+   "Țup a găsit un morcov și l-a dus mamei. Ce a făcut apoi?",
+   "l-a dus mamei",
+   [
+    "l-a găsit",
+    "l-a mâncat"
+   ],
+   "Apoi l-a dus mamei.",
+   "🐰"
+  ],
+  [
+   "Bunica a pus masa, apoi a chemat copiii. Ce a făcut la sfârșit?",
+   "a chemat copiii",
+   [
+    "a pus masa",
+    "a gătit"
+   ],
+   "La sfârșit a chemat copiii.",
+   "🍽️"
+  ],
+  [
+   "Fluturele zboară de pe floare pe frunză. Unde ajunge?",
+   "pe frunză",
+   [
+    "pe floare",
+    "în cuib"
+   ],
+   "Ajunge pe frunză.",
+   "🦋"
+  ],
+  [
+   "Fluturele zboară de pe floare pe frunză. De unde pleacă?",
+   "de pe floare",
+   [
+    "de pe frunză",
+    "din cuib"
+   ],
+   "Pleacă de pe floare.",
+   "🌸"
+  ],
+  [
+   "Matei e trist pentru că a pierdut mingea. De ce e trist?",
+   "a pierdut mingea",
+   [
+    "a câștigat",
+    "e bolnav"
+   ],
+   "Pentru că a pierdut mingea.",
+   "⚽"
+  ],
+  [
+   "Ioana e bucuroasă pentru că vine bunica. De ce e bucuroasă?",
+   "vine bunica",
+   [
+    "plouă",
+    "a căzut"
+   ],
+   "Pentru că vine bunica.",
+   "👵"
+  ],
+  [
+   "Mara poartă cizme pentru că e noroi. De ce poartă cizme?",
+   "e noroi",
+   [
+    "e cald",
+    "e duminică"
+   ],
+   "Cizmele ne feresc de noroi.",
+   "🥾"
+  ],
+  [
+   "Ursul și iepurele merg la râu. Ursul prinde un pește. Cine prinde peștele?",
+   "ursul",
+   [
+    "iepurele",
+    "amândoi"
+   ],
+   "Ursul prinde peștele.",
+   "🐻"
+  ],
+  [
+   "Ce întrebare ai pus, dacă răspunsul e „cu bicicleta”?",
+   "Cum merge?",
+   [
+    "Cine merge?",
+    "Unde merge?"
+   ],
+   "Cu bicicleta spune cum merge.",
+   "🚲"
+  ],
+  [
+   "Ce întrebare ai pus, dacă răspunsul e „în curte”?",
+   "Unde se joacă?",
+   [
+    "Cine se joacă?",
+    "Cum se joacă?"
+   ],
+   "În curte e un loc.",
+   "🏡"
+  ],
+  [
+   "Ce întrebare ai pus, dacă răspunsul e „Mihai”?",
+   "Cine se joacă?",
+   [
+    "Unde se joacă?",
+    "Cum se joacă?"
+   ],
+   "Mihai e un personaj.",
+   "👦"
+  ],
+  [
+   "Ce întrebare ai pus, dacă răspunsul e „cântă”?",
+   "Ce face pasărea?",
+   [
+    "Unde e pasărea?",
+    "Cine cântă?"
+   ],
+   "Cântă e fapta.",
+   "🐦"
+  ],
+  [
+   "Ce întrebare ai pus, dacă răspunsul e „încet și atent”?",
+   "Cum traversează?",
+   [
+    "Unde traversează?",
+    "Cine traversează?"
+   ],
+   "Încet și atent spune felul.",
+   "🚸"
+  ],
+  [
+   "Cum aflăm de ce plânge bebelușul?",
+   "De ce plânge?",
+   [
+    "Unde plânge?",
+    "Cine plânge?"
+   ],
+   "De ce? cere motivul.",
+   "👶"
+  ],
+  [
+   "Care întrebare NU are răspuns în: Pisica doarme pe pernă?",
+   "Cum o cheamă?",
+   [
+    "Cine doarme?",
+    "Unde doarme?"
+   ],
+   "Numele pisicii nu se spune.",
+   "🐱"
+  ],
+  [
+   "Care întrebare NU are răspuns în: Dan aleargă în parc?",
+   "Ce culoare are tricoul?",
+   [
+    "Cine aleargă?",
+    "Unde aleargă?"
+   ],
+   "Culoarea nu se spune.",
+   "🏃"
+  ],
+  [
+   "Care întrebare NU are răspuns în: Bunica face supă?",
+   "Unde face supa?",
+   [
+    "Cine face supă?",
+    "Ce face bunica?"
+   ],
+   "Locul nu se spune.",
+   "🍲"
+  ],
+  [
+   "Care întrebare are răspuns în: Lupul urlă noaptea în pădure?",
+   "Unde urlă lupul?",
+   [
+    "Cum îl cheamă?",
+    "Câți ani are?"
+   ],
+   "Urlă în pădure.",
+   "🐺"
+  ],
+  [
+   "Care e personajul principal? Lia își caută pisica peste tot.",
+   "Lia",
+   [
+    "pisica",
+    "casa"
+   ],
+   "Povestea e despre Lia care caută.",
+   "👧"
+  ],
+  [
+   "Care e personajul principal? Cocoșul găsește o punguță cu doi bani.",
+   "cocoșul",
+   [
+    "punguța",
+    "banii"
+   ],
+   "Cocoșul găsește punguța.",
+   "🐓"
+  ],
+  [
+   "Câte personaje sunt? Bunicul, bunica, nepoata, cățelul și pisica trag ridichea.",
+   "cinci",
+   [
+    "patru",
+    "șase"
+   ],
+   "Bunicul, bunica, nepoata, cățelul, pisica: cinci.",
+   "🥕"
+  ],
+  [
+   "Câte personaje sunt? Scufița Roșie, bunica, lupul și vânătorul.",
+   "patru",
+   [
+    "trei",
+    "cinci"
+   ],
+   "Scufița, bunica, lupul, vânătorul: patru.",
+   "👧"
+  ],
+  [
+   "Câte personaje sunt? Trei purceluși și un lup.",
+   "patru",
+   [
+    "trei",
+    "cinci"
+   ],
+   "Trei purceluși și un lup: patru.",
+   "🐷"
+  ],
+  [
+   "Care cuvânt răspunde la „Cum?”: Ana scrie frumos la școală.",
+   "frumos",
+   [
+    "Ana",
+    "la școală"
+   ],
+   "Frumos spune cum scrie.",
+   "✏️"
+  ],
+  [
+   "Care cuvânt răspunde la „Unde?”: Ana scrie frumos la școală.",
+   "la școală",
+   [
+    "frumos",
+    "Ana"
+   ],
+   "La școală e locul.",
+   "🏫"
+  ],
+  [
+   "Care cuvânt răspunde la „Cine?”: Ana scrie frumos la școală.",
+   "Ana",
+   [
+    "frumos",
+    "scrie"
+   ],
+   "Ana e personajul.",
+   "👧"
+  ],
+  [
+   "Care cuvânt răspunde la „Ce face?”: Ana scrie frumos la școală.",
+   "scrie",
+   [
+    "frumos",
+    "la școală"
+   ],
+   "Scrie e fapta.",
+   "✍️"
+  ],
+  [
+   "Care cuvânt răspunde la „Cum?”: Melcul urcă încet pe zid.",
+   "încet",
+   [
+    "melcul",
+    "pe zid"
+   ],
+   "Încet spune cum urcă.",
+   "🐌"
+  ],
+  [
+   "Care cuvânt răspunde la „Unde?”: Melcul urcă încet pe zid.",
+   "pe zid",
+   [
+    "încet",
+    "urcă"
+   ],
+   "Pe zid e locul.",
+   "🧱"
+  ],
+  [
+   "Care cuvânt răspunde la „Cine?”: Câinele latră tare la poștaș.",
+   "câinele",
+   [
+    "poștașul",
+    "tare"
+   ],
+   "Câinele latră.",
+   "🐕"
+  ],
+  [
+   "Care cuvânt răspunde la „Cum?”: Câinele latră tare la poștaș.",
+   "tare",
+   [
+    "câinele",
+    "la poștaș"
+   ],
+   "Tare spune cum latră.",
+   "🔊"
+  ],
+  [
+   "Vulpea l-a păcălit pe urs. Ursul a păcălit-o pe vulpe.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Vulpea l-a păcălit pe urs.",
+   "🦊"
+  ],
+  [
+   "Dan îi dă o minge lui Radu. Radu primește mingea.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Dan i-o dă lui Radu.",
+   "⚽"
+  ],
+  [
+   "Țup a dus morcovul mamei, apoi l-a găsit.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Întâi l-a găsit, apoi l-a dus.",
+   "🥕"
+  ],
+  [
+   "În „Melcul urcă încet”, încet răspunde la „Cum?”.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Încet spune felul.",
+   "🐌"
+  ],
+  [
+   "În „Ana scrie la școală”, la școală răspunde la „Cine?”.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "La școală răspunde la Unde?.",
+   "🏫"
+  ],
+  [
+   "Pisica fuge de câine în pom. Câinele e în pom.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Pisica e în pom.",
+   "🌳"
+  ],
+  [
+   "Cine a vorbit? „Ham-ham!”, a zis Azor.",
+   "Azor",
+   [
+    "Mițu",
+    "Bipo"
+   ],
+   "Azor a zis ham-ham.",
+   "🐶"
+  ],
+  [
+   "Cine a vorbit? „Miau, mi-e foame!”, a zis pisica.",
+   "pisica",
+   [
+    "câinele",
+    "șoarecele"
+   ],
+   "Pisica a zis miau.",
+   "🐱"
+  ],
+  [
+   "Cine a vorbit? „Mă duc la bunica”, a spus Scufița.",
+   "Scufița",
+   [
+    "lupul",
+    "bunica"
+   ],
+   "Scufița a spus.",
+   "👧"
+  ],
+  [
+   "Ce face personajul? Ariciul rostogolește un măr.",
+   "rostogolește",
+   [
+    "mănâncă",
+    "doarme"
+   ],
+   "Ariciul rostogolește mărul.",
+   "🦔"
+  ],
+  [
+   "Ce face personajul? Cocoșul cântă pe gard.",
+   "cântă",
+   [
+    "doarme",
+    "zboară departe"
+   ],
+   "Cocoșul cântă.",
+   "🐓"
+  ],
+  [
+   "Unde se întâmplă? Copiii fac castele de nisip lângă valuri.",
+   "la mare",
+   [
+    "la munte",
+    "în pădure"
+   ],
+   "Nisip și valuri: la mare.",
+   "🌊"
+  ],
+  [
+   "Unde se întâmplă? Copiii se dau cu sania pe pârtie.",
+   "pe deal",
+   [
+    "la mare",
+    "în bucătărie"
+   ],
+   "Sania merge pe deal, pe pârtie.",
+   "🛷"
+  ],
+  [
+   "Unde se întâmplă? Ana alege cărți de pe rafturi și citește în liniște.",
+   "la bibliotecă",
+   [
+    "la piață",
+    "la stadion"
+   ],
+   "Rafturi cu cărți: biblioteca.",
+   "📚"
+  ]
+ ]
+}

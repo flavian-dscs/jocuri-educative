@@ -1,0 +1,1497 @@
+{
+ "id": "0-limba-moderna-ce-este-aceasta",
+ "titlu": "Ce este aceasta? Obiectele din clasă",
+ "clasa": 0,
+ "materie": "limba-moderna",
+ "usor": [
+  [
+   "Cum se spune carte în engleză? 📖",
+   "book",
+   [
+    "bag",
+    "chair"
+   ],
+   "Cartea: book."
+  ],
+  [
+   "Cum se spune creion în engleză? ✏️",
+   "pencil",
+   [
+    "book",
+    "chair"
+   ],
+   "Creionul: pencil."
+  ],
+  [
+   "Cum se spune ghiozdan în engleză? 🎒",
+   "bag",
+   [
+    "book",
+    "pencil"
+   ],
+   "Ghiozdanul: bag."
+  ],
+  [
+   "Cum se spune scaun în engleză? 🪑",
+   "chair",
+   [
+    "bag",
+    "book"
+   ],
+   "Scaunul: chair."
+  ],
+  [
+   "Ce înseamnă book?",
+   "carte",
+   [
+    "creion",
+    "scaun"
+   ],
+   "Book: carte."
+  ],
+  [
+   "Ce înseamnă pencil?",
+   "creion",
+   [
+    "ghiozdan",
+    "carte"
+   ],
+   "Pencil: creion."
+  ],
+  [
+   "Ce înseamnă bag?",
+   "ghiozdan",
+   [
+    "carte",
+    "creion"
+   ],
+   "Bag: ghiozdan."
+  ],
+  [
+   "Ce înseamnă chair?",
+   "scaun",
+   [
+    "carte",
+    "creion"
+   ],
+   "Chair: scaun."
+  ],
+  [
+   "📖 What is this?",
+   "It's a book.",
+   [
+    "It's a bag.",
+    "It's a chair."
+   ],
+   "E o carte: book."
+  ],
+  [
+   "✏️ What is this?",
+   "It's a pencil.",
+   [
+    "It's a bag.",
+    "It's a chair."
+   ],
+   "E un creion: pencil."
+  ],
+  [
+   "🎒 What is this?",
+   "It's a bag.",
+   [
+    "It's a book.",
+    "It's a pencil."
+   ],
+   "E un ghiozdan: bag."
+  ],
+  [
+   "🪑 What is this?",
+   "It's a chair.",
+   [
+    "It's a book.",
+    "It's a pencil."
+   ],
+   "E un scaun: chair."
+  ],
+  [
+   "Ce întrebăm cu What is this?",
+   "ce este aceasta",
+   [
+    "cine ești",
+    "câți ani ai"
+   ],
+   "What is this: ce este aceasta?"
+  ],
+  [
+   "Ce înseamnă It's a book?",
+   "Este o carte.",
+   [
+    "Este un scaun.",
+    "Am o carte."
+   ],
+   "It's a: este un/o."
+  ],
+  [
+   "Ca să întrebăm ce e un lucru, spunem...",
+   "What is this?",
+   [
+    "Goodbye!",
+    "Jump!"
+   ],
+   "What is this?"
+  ],
+  [
+   "Cu ce scriem? ✏️",
+   "pencil",
+   [
+    "chair",
+    "bag"
+   ],
+   "Scriem cu creionul."
+  ],
+  [
+   "Pe ce stăm în clasă? 🪑",
+   "chair",
+   [
+    "book",
+    "pencil"
+   ],
+   "Stăm pe scaun."
+  ],
+  [
+   "Ce citim? 📖",
+   "book",
+   [
+    "chair",
+    "bag"
+   ],
+   "Citim o carte."
+  ],
+  [
+   "În ce punem caietele? 🎒",
+   "bag",
+   [
+    "chair",
+    "pencil"
+   ],
+   "În ghiozdan."
+  ],
+  [
+   "Ce ducem în spate la școală?",
+   "bag",
+   [
+    "chair",
+    "book"
+   ],
+   "Ghiozdanul în spate."
+  ],
+  [
+   "Ce lucru e în clasă?",
+   "chair",
+   [
+    "cat",
+    "rain"
+   ],
+   "Scaunul e în clasă."
+  ],
+  [
+   "Ce cuvânt e un lucru din clasă?",
+   "pencil",
+   [
+    "dog",
+    "nose"
+   ],
+   "Creionul e în clasă."
+  ],
+  [
+   "Ce cuvânt NU e lucru din clasă?",
+   "dog",
+   [
+    "book",
+    "chair"
+   ],
+   "Dog e câine."
+  ],
+  [
+   "Ce cuvânt NU e lucru din clasă?",
+   "rain",
+   [
+    "pencil",
+    "bag"
+   ],
+   "Rain e ploaie."
+  ],
+  [
+   "Cine ne arată lucrurile din clasă?",
+   "Feni",
+   [
+    "Cifo",
+    "Iepu"
+   ],
+   "Vulpița Feni.",
+   "🦊"
+  ],
+  [
+   "Ce are pagini?",
+   "book",
+   [
+    "chair",
+    "pencil"
+   ],
+   "Cartea are pagini."
+  ],
+  [
+   "Ce are vârf?",
+   "pencil",
+   [
+    "book",
+    "chair"
+   ],
+   "Creionul are vârf."
+  ],
+  [
+   "Ce are picioare și spătar?",
+   "chair",
+   [
+    "bag",
+    "book"
+   ],
+   "Scaunul."
+  ],
+  [
+   "Ce are fermoar și bretele?",
+   "bag",
+   [
+    "pencil",
+    "chair"
+   ],
+   "Ghiozdanul."
+  ],
+  [
+   "Ce se ascute?",
+   "pencil",
+   [
+    "book",
+    "bag"
+   ],
+   "Creionul se ascute."
+  ],
+  [
+   "Ce se deschide ca să citim?",
+   "book",
+   [
+    "chair",
+    "pencil"
+   ],
+   "Deschidem cartea."
+  ],
+  [
+   "Ce e mai mare: chair sau pencil?",
+   "chair",
+   [
+    "pencil",
+    "la fel"
+   ],
+   "Scaunul e mai mare."
+  ],
+  [
+   "Ce e mai mic: pencil sau bag?",
+   "pencil",
+   [
+    "bag",
+    "la fel"
+   ],
+   "Creionul e mic."
+  ],
+  [
+   "Câte creioane? ✏️✏️✏️",
+   "3",
+   [
+    "2",
+    "4"
+   ],
+   "Trei creioane."
+  ],
+  [
+   "Câte cărți? 📖📖",
+   "2",
+   [
+    "1",
+    "3"
+   ],
+   "Două cărți."
+  ],
+  [
+   "Câte scaune? 🪑🪑🪑🪑",
+   "4",
+   [
+    "3",
+    "5"
+   ],
+   "Patru scaune."
+  ],
+  [
+   "Câte ghiozdane? 🎒",
+   "1",
+   [
+    "2",
+    "0"
+   ],
+   "Un ghiozdan."
+  ],
+  [
+   "It's a pencil. Ce lucru e?",
+   "creion",
+   [
+    "carte",
+    "scaun"
+   ],
+   "Pencil: creion."
+  ],
+  [
+   "It's a chair. Ce lucru e?",
+   "scaun",
+   [
+    "ghiozdan",
+    "carte"
+   ],
+   "Chair: scaun."
+  ],
+  [
+   "It's a bag. Ce lucru e?",
+   "ghiozdan",
+   [
+    "creion",
+    "scaun"
+   ],
+   "Bag: ghiozdan."
+  ],
+  [
+   "It's a book. Ce lucru e?",
+   "carte",
+   [
+    "scaun",
+    "creion"
+   ],
+   "Book: carte."
+  ],
+  [
+   "What is this? e o...",
+   "întrebare",
+   [
+    "răspuns",
+    "comandă"
+   ],
+   "What is this? e o întrebare."
+  ],
+  [
+   "It's a book. e un...",
+   "răspuns",
+   [
+    "salut",
+    "cântec"
+   ],
+   "It's a book: răspuns."
+  ],
+  [
+   "Ce lucru e în ghiozdan, de obicei?",
+   "book",
+   [
+    "chair",
+    "dog"
+   ],
+   "Cartea e în ghiozdan."
+  ],
+  [
+   "Ce lucru nu încape în ghiozdan?",
+   "chair",
+   [
+    "pencil",
+    "book"
+   ],
+   "Scaunul e prea mare."
+  ],
+  [
+   "Ce e pe bancă la ora de desen?",
+   "pencil",
+   [
+    "chair",
+    "bag"
+   ],
+   "Creionul colorat."
+  ],
+  [
+   "Ce lucru ai în spate la școală? 🎒",
+   "bag",
+   [
+    "chair",
+    "pencil"
+   ],
+   "Ghiozdanul."
+  ],
+  [
+   "Ce lucru ții în mână când scrii?",
+   "pencil",
+   [
+    "book",
+    "chair"
+   ],
+   "Creionul."
+  ],
+  [
+   "Ce lucru ții deschis în mâini când citești?",
+   "book",
+   [
+    "chair",
+    "bag"
+   ],
+   "Cartea."
+  ],
+  [
+   "Ce lucru ai pe masă când citești? 📖",
+   "book",
+   [
+    "chair",
+    "bag"
+   ],
+   "Cartea."
+  ],
+  [
+   "Ce lucru din clasă are 4 picioare?",
+   "chair",
+   [
+    "pencil",
+    "book"
+   ],
+   "Scaunul."
+  ],
+  [
+   "Ce cuvânt e despre clasă: book sau ball?",
+   "book",
+   [
+    "ball",
+    "dog"
+   ],
+   "Book e la școală."
+  ],
+  [
+   "Ce cuvânt e despre clasă: pencil sau cat?",
+   "pencil",
+   [
+    "cat",
+    "doll"
+   ],
+   "Pencil e la școală."
+  ],
+  [
+   "Ce înseamnă „a pencil”?",
+   "un creion",
+   [
+    "o carte",
+    "un scaun"
+   ],
+   "A pencil: un creion."
+  ],
+  [
+   "Ce înseamnă „a chair”?",
+   "un scaun",
+   [
+    "un creion",
+    "o carte"
+   ],
+   "A chair: un scaun."
+  ]
+ ],
+ "normal": [
+  [
+   "Ce lipsește? What is ___?",
+   "this",
+   [
+    "book",
+    "a"
+   ],
+   "What is this?"
+  ],
+  [
+   "Ce lipsește? It's a ___. 📖",
+   "book",
+   [
+    "bag",
+    "chair"
+   ],
+   "Book."
+  ],
+  [
+   "Ce lipsește? It's a ___. ✏️",
+   "pencil",
+   [
+    "chair",
+    "book"
+   ],
+   "Pencil."
+  ],
+  [
+   "Ce lipsește? It's a ___. 🎒",
+   "bag",
+   [
+    "pencil",
+    "book"
+   ],
+   "Bag."
+  ],
+  [
+   "Ce lipsește? It's a ___. 🪑",
+   "chair",
+   [
+    "bag",
+    "pencil"
+   ],
+   "Chair."
+  ],
+  [
+   "Ce lipsește? ___ a book.",
+   "It's",
+   [
+    "What",
+    "This"
+   ],
+   "It's a book."
+  ],
+  [
+   "Ce lipsește? ___ is this?",
+   "What",
+   [
+    "It's",
+    "Book"
+   ],
+   "What is this?"
+  ],
+  [
+   "Care nu se potrivește? book, pencil, bag, dog",
+   "dog",
+   [
+    "book",
+    "pencil"
+   ],
+   "Dog nu e lucru din clasă."
+  ],
+  [
+   "Care nu se potrivește? chair, bag, pencil, nose",
+   "nose",
+   [
+    "chair",
+    "bag"
+   ],
+   "Nose e parte a corpului."
+  ],
+  [
+   "Care nu se potrivește? pencil, book, chair, rain",
+   "rain",
+   [
+    "pencil",
+    "book"
+   ],
+   "Rain e ploaie."
+  ],
+  [
+   "What is this? Feni arată un creion.",
+   "It's a pencil.",
+   [
+    "It's a book.",
+    "It's a bag."
+   ],
+   "Creion: pencil."
+  ],
+  [
+   "What is this? Feni arată o carte.",
+   "It's a book.",
+   [
+    "It's a chair.",
+    "It's a pencil."
+   ],
+   "Carte: book."
+  ],
+  [
+   "What is this? Feni arată un ghiozdan.",
+   "It's a bag.",
+   [
+    "It's a book.",
+    "It's a chair."
+   ],
+   "Ghiozdan: bag."
+  ],
+  [
+   "What is this? Feni arată un scaun.",
+   "It's a chair.",
+   [
+    "It's a bag.",
+    "It's a pencil."
+   ],
+   "Scaun: chair."
+  ],
+  [
+   "Răspunsul „It's a bag.” A fost întrebarea...",
+   "What is this?",
+   [
+    "How are you?",
+    "What's your name?"
+   ],
+   "Întrebăm ce este."
+  ],
+  [
+   "Cum întrebi ce e un lucru?",
+   "What is this?",
+   [
+    "How old are you?",
+    "Come here!"
+   ],
+   "What is this?"
+  ],
+  [
+   "Ce spui ca să răspunzi?",
+   "It's a...",
+   [
+    "What is this?",
+    "Goodbye!"
+   ],
+   "Răspundem cu It's a…"
+  ],
+  [
+   "Tom arată 🎒 și spune „It's a book.” E corect?",
+   "nu",
+   [
+    "da"
+   ],
+   "E ghiozdan: bag."
+  ],
+  [
+   "Ana arată 📖 și spune „It's a book.” E corect?",
+   "da",
+   [
+    "nu"
+   ],
+   "Da, e o carte."
+  ],
+  [
+   "Dan arată ✏️ și spune „It's a chair.” E corect?",
+   "nu",
+   [
+    "da"
+   ],
+   "E creion: pencil."
+  ],
+  [
+   "Ioana arată 🪑 și spune „It's a chair.” E corect?",
+   "da",
+   [
+    "nu"
+   ],
+   "Da, e scaun."
+  ],
+  [
+   "Ce cuvânt începe ca „book”?",
+   "bag",
+   [
+    "pencil",
+    "chair"
+   ],
+   "Book și bag încep cu b."
+  ],
+  [
+   "Ce cuvânt începe cu sunetul p?",
+   "pencil",
+   [
+    "book",
+    "chair"
+   ],
+   "Pencil: p."
+  ],
+  [
+   "Ce cuvânt are în el sunetul „ce”, ca în cer?",
+   "chair",
+   [
+    "bag",
+    "book"
+   ],
+   "Chair începe cu sunetul „ce”."
+  ],
+  [
+   "Ce lucruri ai în ghiozdan?",
+   "book și pencil",
+   [
+    "chair și bag",
+    "chair și dog"
+   ],
+   "Cartea și creionul încap."
+  ],
+  [
+   "Ai 2 books și 1 pencil. Câte lucruri?",
+   "3",
+   [
+    "2",
+    "4"
+   ],
+   "2 și 1 fac 3."
+  ],
+  [
+   "Ai 3 pencils. Pierzi unul. Câte rămân?",
+   "2",
+   [
+    "3",
+    "1"
+   ],
+   "3 fără 1 fac 2."
+  ],
+  [
+   "În clasă sunt 5 chairs. Mai aducem 1. Câte?",
+   "6",
+   [
+    "5",
+    "7"
+   ],
+   "5 și 1 fac 6."
+  ],
+  [
+   "Pe bancă: 📖✏️✏️ Câte pencils?",
+   "2",
+   [
+    "1",
+    "3"
+   ],
+   "Două creioane."
+  ],
+  [
+   "Pe bancă: 📖📖✏️ Câte books?",
+   "2",
+   [
+    "1",
+    "3"
+   ],
+   "Două cărți."
+  ],
+  [
+   "Ce lucru folosești la scris?",
+   "pencil",
+   [
+    "chair",
+    "bag"
+   ],
+   "Pencil."
+  ],
+  [
+   "Ce lucru folosești la citit?",
+   "book",
+   [
+    "pencil",
+    "chair"
+   ],
+   "Book."
+  ],
+  [
+   "Ce lucru folosești ca să stai?",
+   "chair",
+   [
+    "book",
+    "bag"
+   ],
+   "Chair."
+  ],
+  [
+   "Ce lucru folosești ca să cari cărțile?",
+   "bag",
+   [
+    "chair",
+    "pencil"
+   ],
+   "Bag."
+  ],
+  [
+   "Feni întreabă What is this? arătând 📖. Tu spui...",
+   "It's a book.",
+   [
+    "It's a bag.",
+    "Goodbye!"
+   ],
+   "Răspundem cu It's a book."
+  ],
+  [
+   "Ce înseamnă „What is this? It's a chair.”?",
+   "Ce e asta? E un scaun.",
+   [
+    "Ce e asta? E o carte.",
+    "Cine e? E Ana."
+   ],
+   "Chair: scaun."
+  ],
+  [
+   "Ce cuvânt e diferit? book, bag, chair, pencil, jump",
+   "jump",
+   [
+    "book",
+    "bag"
+   ],
+   "Jump e comandă."
+  ],
+  [
+   "Câte lucruri am învățat: pencil, book, bag, chair?",
+   "4",
+   [
+    "3",
+    "5"
+   ],
+   "Patru lucruri."
+  ],
+  [
+   "Ce cuvânt e în toate răspunsurile?",
+   "It's",
+   [
+    "What",
+    "this"
+   ],
+   "It's a…"
+  ],
+  [
+   "Ce cuvânt e în întrebare?",
+   "What",
+   [
+    "It's",
+    "book"
+   ],
+   "What is this?"
+  ],
+  [
+   "Ce cuvânt e mai lung: pencil sau bag?",
+   "pencil",
+   [
+    "bag",
+    "la fel"
+   ],
+   "Pencil are mai multe sunete."
+  ],
+  [
+   "Ce lucru e de lemn, de obicei?",
+   "chair",
+   [
+    "bag",
+    "book"
+   ],
+   "Scaunul e de lemn."
+  ],
+  [
+   "Ce lucru e de hârtie?",
+   "book",
+   [
+    "chair",
+    "bag"
+   ],
+   "Cartea e de hârtie."
+  ],
+  [
+   "Ce lucru are mină?",
+   "pencil",
+   [
+    "book",
+    "chair"
+   ],
+   "Creionul are mină."
+  ],
+  [
+   "Ce ascuțim cu ascuțitoarea?",
+   "pencil",
+   [
+    "book",
+    "bag"
+   ],
+   "Creionul."
+  ],
+  [
+   "Unde punem pencil după oră?",
+   "în penar",
+   [
+    "pe jos",
+    "sub scaun"
+   ],
+   "Creionul în penar."
+  ],
+  [
+   "Unde punem book după oră?",
+   "în bag",
+   [
+    "pe chair, jos",
+    "în coș"
+   ],
+   "Cartea în ghiozdan."
+  ],
+  [
+   "Ce iei la școală în spate?",
+   "bag",
+   [
+    "chair",
+    "desk"
+   ],
+   "Ghiozdanul."
+  ],
+  [
+   "Ce împingi sub bancă la final?",
+   "chair",
+   [
+    "pencil",
+    "book"
+   ],
+   "Împingem scaunul la loc."
+  ],
+  [
+   "Ce e mai greu: bag plin sau pencil?",
+   "bag plin",
+   [
+    "pencil",
+    "la fel"
+   ],
+   "Ghiozdanul plin e greu."
+  ],
+  [
+   "Ce lucru e pentru desen?",
+   "pencil",
+   [
+    "chair",
+    "bag"
+   ],
+   "Desenăm cu creionul.",
+   "🖍️"
+  ],
+  [
+   "Ce lucru are povești?",
+   "book",
+   [
+    "pencil",
+    "chair"
+   ],
+   "Cartea are povești.",
+   "📚"
+  ],
+  [
+   "Ce lucru pui pe umeri?",
+   "bag",
+   [
+    "chair",
+    "pencil"
+   ],
+   "Ghiozdanul are bretele."
+  ],
+  [
+   "Ce lucru tragi de sub bancă ca să stai?",
+   "chair",
+   [
+    "bag",
+    "book"
+   ],
+   "Scaunul."
+  ],
+  [
+   "Ce înseamnă „a book”?",
+   "o carte",
+   [
+    "un creion",
+    "un scaun"
+   ],
+   "A book: o carte."
+  ]
+ ],
+ "greu": [
+  [
+   "Ce lipsește? What ___ this?",
+   "is",
+   [
+    "a",
+    "it"
+   ],
+   "What is this?"
+  ],
+  [
+   "Ce lipsește? It's ___ pencil.",
+   "a",
+   [
+    "is",
+    "this"
+   ],
+   "It's a pencil."
+  ],
+  [
+   "Ce lipsește? What is this? ___ a bag.",
+   "It's",
+   [
+    "What",
+    "This"
+   ],
+   "It's a bag."
+  ],
+  [
+   "Ordinea corectă a întrebării:",
+   "What is this?",
+   [
+    "This is what?",
+    "Is what this?"
+   ],
+   "What is this?"
+  ],
+  [
+   "Ordinea corectă a răspunsului:",
+   "It's a book.",
+   [
+    "A book it's.",
+    "Book a it's."
+   ],
+   "It's a book."
+  ],
+  [
+   "Ce e greșit? „It's a Feni.”",
+   "Feni nu e un lucru",
+   [
+    "e corect",
+    "trebuie pencil"
+   ],
+   "Feni e un nume, nu un lucru."
+  ],
+  [
+   "Ce e greșit? Arăți 🎒 și spui „It's a pencil.”",
+   "trebuie bag",
+   [
+    "e corect",
+    "trebuie book"
+   ],
+   "Ghiozdan: bag."
+  ],
+  [
+   "Ce e greșit? Arăți 📖 și spui „It's a chair.”",
+   "trebuie book",
+   [
+    "e corect",
+    "trebuie bag"
+   ],
+   "Carte: book."
+  ],
+  [
+   "Ce e greșit? Arăți 🪑 și spui „It's a book.”",
+   "trebuie chair",
+   [
+    "e corect",
+    "trebuie pencil"
+   ],
+   "Scaun: chair."
+  ],
+  [
+   "Ce e greșit? Arăți ✏️ și spui „It's a bag.”",
+   "trebuie pencil",
+   [
+    "e corect",
+    "trebuie chair"
+   ],
+   "Creion: pencil."
+  ],
+  [
+   "Ce întrebare are răspunsul „It's a chair.”?",
+   "What is this?",
+   [
+    "What's your name?",
+    "How old are you?"
+   ],
+   "Întrebăm ce e."
+  ],
+  [
+   "Ce răspuns are întrebarea „What is this?” cu 🎒?",
+   "It's a bag.",
+   [
+    "My name is bag.",
+    "I'm a bag."
+   ],
+   "It's a bag."
+  ],
+  [
+   "Care e întrebare, nu răspuns?",
+   "What is this?",
+   [
+    "It's a pencil.",
+    "It's a book."
+   ],
+   "Întrebarea începe cu What."
+  ],
+  [
+   "Care e răspuns, nu întrebare?",
+   "It's a chair.",
+   [
+    "What is this?",
+    "What's your name?"
+   ],
+   "Răspunsul începe cu It's."
+  ],
+  [
+   "Ce lucru pe scaun? 🪑📖 Ce e pe chair?",
+   "book",
+   [
+    "bag",
+    "pencil"
+   ],
+   "Pe scaun e o carte."
+  ],
+  [
+   "Ce lucru în ghiozdan? 🎒✏️ Ce e în bag?",
+   "pencil",
+   [
+    "chair",
+    "book"
+   ],
+   "În ghiozdan e un creion."
+  ],
+  [
+   "Ce lucru lipsește? pencil, book, bag, ... (pe care stai)",
+   "chair",
+   [
+    "desk",
+    "dog"
+   ],
+   "Stăm pe chair."
+  ],
+  [
+   "Ce lucru lipsește? book, chair, bag, ... (cu care scrii)",
+   "pencil",
+   [
+    "ball",
+    "nose"
+   ],
+   "Scriem cu pencil."
+  ],
+  [
+   "Ce lucru lipsește? pencil, chair, bag, ... (pe care o citești)",
+   "book",
+   [
+    "car",
+    "doll"
+   ],
+   "Citim book."
+  ],
+  [
+   "Ce lucru lipsește? pencil, book, chair, ... (în spate)",
+   "bag",
+   [
+    "ball",
+    "train"
+   ],
+   "Ducem bag."
+  ],
+  [
+   "Ghicitoare: are pagini și povești.",
+   "book",
+   [
+    "bag",
+    "chair"
+   ],
+   "Cartea."
+  ],
+  [
+   "Ghicitoare: are vârf și scrie.",
+   "pencil",
+   [
+    "chair",
+    "book"
+   ],
+   "Creionul."
+  ],
+  [
+   "Ghicitoare: are spătar și 4 picioare.",
+   "chair",
+   [
+    "bag",
+    "pencil"
+   ],
+   "Scaunul."
+  ],
+  [
+   "Ghicitoare: are bretele și ține cărți.",
+   "bag",
+   [
+    "book",
+    "chair"
+   ],
+   "Ghiozdanul."
+  ],
+  [
+   "Ai 2 bags și 2 books. Câte lucruri?",
+   "4",
+   [
+    "3",
+    "5"
+   ],
+   "2 și 2 fac 4."
+  ],
+  [
+   "Ai 4 pencils. Dai 2 Anei. Câte îți rămân?",
+   "2",
+   [
+    "1",
+    "3"
+   ],
+   "4 fără 2 fac 2."
+  ],
+  [
+   "Sunt 3 chairs și 4 copii. Câte chairs lipsesc?",
+   "1",
+   [
+    "2",
+    "0"
+   ],
+   "3 și 1 fac 4."
+  ],
+  [
+   "Sunt 5 books. Citim 3. Câte necitite?",
+   "2",
+   [
+    "3",
+    "1"
+   ],
+   "5 fără 3 fac 2."
+  ],
+  [
+   "Ce lucruri au pagini?",
+   "book",
+   [
+    "chair",
+    "pencil"
+   ],
+   "Doar cartea."
+  ],
+  [
+   "Care lucru e cel mai mare?",
+   "chair",
+   [
+    "pencil",
+    "book"
+   ],
+   "Scaunul e cel mai mare."
+  ],
+  [
+   "Care lucru e cel mai mic?",
+   "pencil",
+   [
+    "bag",
+    "chair"
+   ],
+   "Creionul e cel mai mic."
+  ],
+  [
+   "Ordinea de la mic la mare:",
+   "pencil, book, chair",
+   [
+    "chair, book, pencil",
+    "book, chair, pencil"
+   ],
+   "Creion, carte, scaun."
+  ],
+  [
+   "Ce cuvinte încep cu același sunet?",
+   "book, bag",
+   [
+    "pencil, chair",
+    "chair, book"
+   ],
+   "Book și bag: b."
+  ],
+  [
+   "Ce cuvânt nu începe cu b?",
+   "pencil",
+   [
+    "book",
+    "bag"
+   ],
+   "Pencil începe cu p."
+  ],
+  [
+   "Ce înseamnă „It's a bag”?",
+   "e un ghiozdan",
+   [
+    "e o carte",
+    "e un scaun"
+   ],
+   "Bag: ghiozdan."
+  ],
+  [
+   "Ce înseamnă „It's a pencil”?",
+   "e un creion",
+   [
+    "e un ghiozdan",
+    "e o carte"
+   ],
+   "Pencil: creion."
+  ],
+  [
+   "Ce înseamnă „It's a chair”?",
+   "e un scaun",
+   [
+    "e un creion",
+    "e o carte"
+   ],
+   "Chair: scaun."
+  ],
+  [
+   "Feni arată 📖📖. Ce sunt?",
+   "două cărți",
+   [
+    "două scaune",
+    "doi ghiozdani"
+   ],
+   "📖📖: două cărți."
+  ],
+  [
+   "Ce faci cu un pencil rupt?",
+   "îl ascut",
+   [
+    "îl citesc",
+    "stau pe el"
+   ],
+   "Creionul se ascute."
+  ],
+  [
+   "Ce înseamnă „It's”?",
+   "este",
+   [
+    "ce",
+    "asta"
+   ],
+   "It's: este."
+  ],
+  [
+   "Ce înseamnă „this”?",
+   "aceasta",
+   [
+    "ce",
+    "este"
+   ],
+   "This: aceasta."
+  ],
+  [
+   "Ce înseamnă „What”?",
+   "ce",
+   [
+    "este",
+    "asta"
+   ],
+   "What: ce."
+  ],
+  [
+   "Feni arată un câine 🐶 și întreabă What is this? Ce e?",
+   "It's a dog.",
+   [
+    "It's a book.",
+    "It's a chair."
+   ],
+   "Câinele: dog."
+  ],
+  [
+   "Feni arată o minge ⚽ și întreabă What is this? Ce e?",
+   "It's a ball.",
+   [
+    "It's a bag.",
+    "It's a book."
+   ],
+   "Mingea: ball."
+  ],
+  [
+   "Ce întrebare pui ca să afli ce e un obiect necunoscut?",
+   "What is this?",
+   [
+    "How are you?",
+    "Stand up!"
+   ],
+   "Întrebăm What is this?"
+  ],
+  [
+   "Ana întreabă What is this? Tom spune „Goodbye!”. Ce e greșit?",
+   "răspunsul",
+   [
+    "întrebarea",
+    "nimic"
+   ],
+   "Trebuia It's a…"
+  ],
+  [
+   "Ce lucru din clasă e pe 🧒 în spate?",
+   "bag",
+   [
+    "chair",
+    "book"
+   ],
+   "Ghiozdanul se poartă în spate."
+  ],
+  [
+   "Ce lucru pui în bag, nu în chair?",
+   "book",
+   [
+    "desk",
+    "dog"
+   ],
+   "Cartea în ghiozdan."
+  ],
+  [
+   "Ce lucru e și în ghiozdan, și pe bancă?",
+   "pencil",
+   [
+    "chair",
+    "door"
+   ],
+   "Creionul îl punem peste tot."
+  ],
+  [
+   "Ce lucru e pentru cititul unei povești seara?",
+   "book",
+   [
+    "chair",
+    "pencil"
+   ],
+   "Cartea de povești.",
+   "🌙"
+  ],
+  [
+   "Ce lucru e pentru a colora un desen?",
+   "pencil",
+   [
+    "chair",
+    "bag"
+   ],
+   "Creionul colorat."
+  ],
+  [
+   "Câte lucruri vezi? 🎒📖✏️🪑",
+   "4",
+   [
+    "3",
+    "5"
+   ],
+   "Patru lucruri."
+  ],
+  [
+   "Câte lucruri de scris vezi? ✏️✏️📖🪑",
+   "2",
+   [
+    "1",
+    "3"
+   ],
+   "Două creioane."
+  ],
+  [
+   "Feni spune: „It's a...” și arată ✏️. Ce adaugi?",
+   "pencil",
+   [
+    "chair",
+    "bag"
+   ],
+   "Pencil."
+  ],
+  [
+   "Feni spune: „It's a...” și arată 🪑. Ce adaugi?",
+   "chair",
+   [
+    "book",
+    "bag"
+   ],
+   "Chair."
+  ]
+ ]
+}

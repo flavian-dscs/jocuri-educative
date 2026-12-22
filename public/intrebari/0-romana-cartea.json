@@ -1,0 +1,1667 @@
+{
+ "id": "0-romana-cartea",
+ "titlu": "Cartea: copertă, foaie, pagină, text, ilustrații",
+ "clasa": 0,
+ "materie": "romana",
+ "usor": [
+  [
+   "Cum se numesc desenele din carte?",
+   "ilustrații",
+   [
+    "coperte",
+    "litere"
+   ],
+   "Desenele din carte sunt ilustrațiile.",
+   "🖼️"
+  ],
+  [
+   "Cum se numește partea de afară a cărții?",
+   "coperta",
+   [
+    "pagina",
+    "textul"
+   ],
+   "Coperta este „haina” cărții.",
+   "📕"
+  ],
+  [
+   "Unde scrie titlul cărții?",
+   "pe copertă",
+   [
+    "pe ultima pagină",
+    "nicăieri"
+   ],
+   "Titlul îl găsim pe coperta din față.",
+   "📘"
+  ],
+  [
+   "Câte coperte are o carte?",
+   "2",
+   [
+    "1",
+    "5"
+   ],
+   "Coperta din față și coperta din spate.",
+   "📗"
+  ],
+  [
+   "Ce apără foile cărții, ca o haină?",
+   "coperta",
+   [
+    "ilustrația",
+    "textul"
+   ],
+   "Coperta apără foile.",
+   "🧥"
+  ],
+  [
+   "Rândurile scrise cu litere sunt…",
+   "textul",
+   [
+    "ilustrațiile",
+    "coperta"
+   ],
+   "Textul e scris cu litere.",
+   "📄"
+  ],
+  [
+   "Câte pagini are o foaie?",
+   "2",
+   [
+    "1",
+    "10"
+   ],
+   "O foaie are două fețe, adică două pagini.",
+   "📄"
+  ],
+  [
+   "Cum se numește o față a foii?",
+   "pagină",
+   [
+    "copertă",
+    "titlu"
+   ],
+   "Fiecare față a foii este o pagină.",
+   "📃"
+  ],
+  [
+   "Unde găsim numărul paginii?",
+   "jos, pe pagină",
+   [
+    "pe copertă",
+    "în desen"
+   ],
+   "Numărul paginii e jos.",
+   "🔢"
+  ],
+  [
+   "Cum întoarcem foile cărții?",
+   "cu grijă, de colț",
+   [
+    "repede, trăgând",
+    "le îndoim"
+   ],
+   "Întoarcem foile cu grijă, de colț.",
+   "👆"
+  ],
+  [
+   "Ce ne arată ilustrația?",
+   "ce scrie în text",
+   [
+    "numărul paginii",
+    "cât costă"
+   ],
+   "Ilustrația arată ce se întâmplă în poveste.",
+   "🏰"
+  ],
+  [
+   "Ce găsim pe pagină?",
+   "text și ilustrații",
+   [
+    "doar coperta",
+    "doar titlul"
+   ],
+   "Pe pagină sunt textul și ilustrațiile.",
+   "📖"
+  ],
+  [
+   "Ce este textul?",
+   "rândurile cu litere",
+   [
+    "desenele",
+    "coperta"
+   ],
+   "Textul este scris cu litere.",
+   "🔤"
+  ],
+  [
+   "Ce este ilustrația?",
+   "un desen",
+   [
+    "un rând scris",
+    "o copertă"
+   ],
+   "Ilustrația este un desen din carte.",
+   "🎨"
+  ],
+  [
+   "Ce este înăuntrul cărții?",
+   "foile",
+   [
+    "coperta",
+    "ghiozdanul"
+   ],
+   "Între coperte sunt foile.",
+   "📖"
+  ],
+  [
+   "Pe ce copertă scrie titlul?",
+   "pe cea din față",
+   [
+    "pe cea din spate",
+    "pe niciuna"
+   ],
+   "Titlul e pe coperta din față.",
+   "📕"
+  ],
+  [
+   "Ce se vede primul la o carte închisă?",
+   "coperta",
+   [
+    "pagina 5",
+    "textul"
+   ],
+   "Cartea închisă ne arată coperta.",
+   "📘"
+  ],
+  [
+   "Rupem foile cărții?",
+   "nu",
+   [
+    "da"
+   ],
+   "Foile le păstrăm întregi.",
+   "📖"
+  ],
+  [
+   "Îndoim foile cărții?",
+   "nu",
+   [
+    "da"
+   ],
+   "Nu îndoim foile, le întoarcem cu grijă.",
+   "📄"
+  ],
+  [
+   "Cartea are coperte?",
+   "da",
+   [
+    "nu"
+   ],
+   "Cartea are coperta din față și din spate.",
+   "📚"
+  ],
+  [
+   "Desenele din carte se numesc ilustrații?",
+   "da",
+   [
+    "nu"
+   ],
+   "Da, desenele sunt ilustrații.",
+   "🖼️"
+  ],
+  [
+   "Numărul paginii este pe copertă?",
+   "nu",
+   [
+    "da"
+   ],
+   "Numărul paginii e jos, pe pagină.",
+   "🔢"
+  ],
+  [
+   "📖 Ce ai în mână?",
+   "o carte",
+   [
+    "o minge",
+    "un creion"
+   ],
+   "E o carte deschisă.",
+   "📖"
+  ],
+  [
+   "📚 Ce vezi aici?",
+   "cărți",
+   [
+    "mingi",
+    "flori"
+   ],
+   "Sunt mai multe cărți.",
+   "📚"
+  ],
+  [
+   "Cum este cartea cu multe foi?",
+   "groasă",
+   [
+    "subțire",
+    "goală"
+   ],
+   "Multe foi fac o carte groasă.",
+   "📚"
+  ],
+  [
+   "Cum este cartea cu puține foi?",
+   "subțire",
+   [
+    "groasă",
+    "grea"
+   ],
+   "Puține foi fac o carte subțire.",
+   "📒"
+  ],
+  [
+   "Cărțile sunt toate la fel de mari?",
+   "nu",
+   [
+    "da"
+   ],
+   "Sunt cărți mari și cărți mici.",
+   "📚"
+  ],
+  [
+   "Ce citim din carte?",
+   "textul",
+   [
+    "coperta din spate",
+    "numărul paginii"
+   ],
+   "Citim rândurile scrise, adică textul.",
+   "👀"
+  ],
+  [
+   "Ce privim în carte, când nu știm să citim?",
+   "ilustrațiile",
+   [
+    "numerele",
+    "coperta din spate"
+   ],
+   "Ilustrațiile ne spun povestea în desene.",
+   "🖼️"
+  ],
+  [
+   "Pagina 1, pagina 2, pagina…",
+   "3",
+   [
+    "5",
+    "1"
+   ],
+   "După 2 vine 3.",
+   "🔢"
+  ],
+  [
+   "Pagina 4, pagina 5, pagina…",
+   "6",
+   [
+    "4",
+    "8"
+   ],
+   "După 5 vine 6.",
+   "🔢"
+  ],
+  [
+   "Ce pagină vine după pagina 1?",
+   "2",
+   [
+    "3",
+    "10"
+   ],
+   "După 1 vine 2.",
+   "🔢"
+  ],
+  [
+   "Ce pagină vine după pagina 7?",
+   "8",
+   [
+    "6",
+    "9"
+   ],
+   "După 7 vine 8.",
+   "🔢"
+  ],
+  [
+   "Ce pagină vine după pagina 9?",
+   "10",
+   [
+    "8",
+    "7"
+   ],
+   "După 9 vine 10.",
+   "🔢"
+  ],
+  [
+   "Unde punem cartea după ce citim?",
+   "la locul ei",
+   [
+    "pe jos",
+    "în ploaie"
+   ],
+   "Cartea stă pe raft, la locul ei.",
+   "📚"
+  ],
+  [
+   "Cu ce mâini luăm cartea?",
+   "curate",
+   [
+    "murdare",
+    "ude"
+   ],
+   "Mâinile curate nu pătează cartea.",
+   "🧼"
+  ],
+  [
+   "Unde stă coperta din spate?",
+   "la sfârșitul cărții",
+   [
+    "la mijloc",
+    "pe prima pagină"
+   ],
+   "Coperta din spate închide cartea.",
+   "📕"
+  ],
+  [
+   "Unde stă coperta din față?",
+   "la începutul cărții",
+   [
+    "la sfârșit",
+    "la mijloc"
+   ],
+   "Coperta din față e prima.",
+   "📘"
+  ],
+  [
+   "Ce are o carte de povești?",
+   "text și desene",
+   [
+    "doar numere",
+    "roți"
+   ],
+   "Povestea are text și ilustrații.",
+   "📖"
+  ],
+  [
+   "Ce citește mama din carte?",
+   "textul",
+   [
+    "coperta din spate",
+    "colțul"
+   ],
+   "Mama citește rândurile scrise.",
+   "👩"
+  ],
+  [
+   "Ilustrația e scrisă cu litere?",
+   "nu",
+   [
+    "da"
+   ],
+   "Ilustrația e un desen.",
+   "🖼️"
+  ],
+  [
+   "Textul e scris cu litere?",
+   "da",
+   [
+    "nu"
+   ],
+   "Textul are rânduri cu litere.",
+   "🔤"
+  ],
+  [
+   "Ce citim primul pe copertă?",
+   "titlul",
+   [
+    "pagina 10",
+    "sfârșitul"
+   ],
+   "Pe copertă scrie titlul.",
+   "📕"
+  ],
+  [
+   "Ce este „Scufița Roșie” pe copertă?",
+   "titlul",
+   [
+    "ilustrația",
+    "numărul"
+   ],
+   "Numele cărții este titlul.",
+   "👧"
+  ],
+  [
+   "Ce desen are coperta cărții „Ursul păcălit”?",
+   "un urs",
+   [
+    "o barcă",
+    "un tren"
+   ],
+   "Desenul de pe copertă arată povestea.",
+   "🐻"
+  ],
+  [
+   "Cu ce semn ținem pagina unde am rămas?",
+   "semn de carte",
+   [
+    "foaie îndoită",
+    "creion pus"
+   ],
+   "Semnul de carte nu strică foile.",
+   "🔖"
+  ],
+  [
+   "Unde punem semnul de carte?",
+   "între pagini",
+   [
+    "pe copertă, lipit",
+    "pe masă"
+   ],
+   "Semnul stă între paginile unde am rămas.",
+   "🔖"
+  ],
+  [
+   "Ce face coperta pentru foi?",
+   "le apără",
+   [
+    "le rupe",
+    "le udă"
+   ],
+   "Coperta apără foile.",
+   "🛡️"
+  ],
+  [
+   "Ce are fiecare pagină jos?",
+   "un număr",
+   [
+    "o copertă",
+    "un titlu mare"
+   ],
+   "Paginile au numere jos.",
+   "🔢"
+  ],
+  [
+   "O foaie are două…",
+   "pagini",
+   [
+    "coperte",
+    "titluri"
+   ],
+   "Fiecare foaie are două pagini.",
+   "📄"
+  ],
+  [
+   "Cartea are foi și…",
+   "coperte",
+   [
+    "roți",
+    "aripi"
+   ],
+   "Cartea are coperte și foi.",
+   "📕"
+  ],
+  [
+   "Desenul de lângă text este…",
+   "ilustrația",
+   [
+    "titlul",
+    "numărul"
+   ],
+   "Desenul din carte este ilustrația.",
+   "🖼️"
+  ],
+  [
+   "Unde citim cărți la școală?",
+   "la bibliotecă",
+   [
+    "la piscină",
+    "la magazin"
+   ],
+   "Biblioteca are multe cărți.",
+   "🏫"
+  ],
+  [
+   "Ce parte a cărții e cea mai tare?",
+   "coperta",
+   [
+    "foaia",
+    "pagina"
+   ],
+   "Coperta e tare, ca să apere foile.",
+   "📕"
+  ],
+  [
+   "Ce are o foaie: o pagină sau două?",
+   "două",
+   [
+    "una",
+    "niciuna"
+   ],
+   "Foaia are două fețe, două pagini.",
+   "📄"
+  ]
+ ],
+ "normal": [
+  [
+   "Pe coperta din față scrie titlul și…",
+   "numele autorului",
+   [
+    "numărul paginii",
+    "ultima pagină"
+   ],
+   "Pe copertă găsim titlul și autorul.",
+   "📘"
+  ],
+  [
+   "Cum se numește cel care a scris cartea?",
+   "autor",
+   [
+    "cititor",
+    "ilustrație"
+   ],
+   "Autorul este cel care a scris cartea.",
+   "✍️"
+  ],
+  [
+   "Ilustrația poate sta deasupra textului?",
+   "da",
+   [
+    "nu"
+   ],
+   "Ilustrația stă deasupra, dedesubt sau lângă text.",
+   "🖼️"
+  ],
+  [
+   "Ilustrația poate sta lângă text?",
+   "da",
+   [
+    "nu"
+   ],
+   "Ilustrația poate sta și lângă text.",
+   "🖼️"
+  ],
+  [
+   "🏰 sus, rânduri jos. Unde e ilustrația?",
+   "deasupra textului",
+   [
+    "sub text",
+    "pe copertă"
+   ],
+   "Desenul e sus, textul e jos.",
+   "🏰"
+  ],
+  [
+   "Rânduri sus, 🐉 jos. Unde e ilustrația?",
+   "sub text",
+   [
+    "deasupra textului",
+    "pe copertă"
+   ],
+   "Desenul e jos, sub rânduri.",
+   "🐉"
+  ],
+  [
+   "Rânduri în stânga, 🐻 în dreapta. Unde e desenul?",
+   "lângă text",
+   [
+    "sub text",
+    "deasupra textului"
+   ],
+   "Desenul stă alături de text.",
+   "🐻"
+  ],
+  [
+   "O carte are 2 foi. Câte pagini are?",
+   "4",
+   [
+    "2",
+    "3"
+   ],
+   "Fiecare foaie are 2 pagini: 2 și cu 2 fac 4.",
+   "📄📄"
+  ],
+  [
+   "O carte are 3 foi. Câte pagini are?",
+   "6",
+   [
+    "3",
+    "5"
+   ],
+   "2 + 2 + 2 = 6 pagini.",
+   "📄"
+  ],
+  [
+   "Am citit pagina 3 și pagina 4. Ce pagină urmează?",
+   "5",
+   [
+    "6",
+    "2"
+   ],
+   "După 4 vine 5.",
+   "🔢"
+  ],
+  [
+   "Pagina 8, pagina 9, pagina…",
+   "10",
+   [
+    "7",
+    "11"
+   ],
+   "După 9 vine 10.",
+   "🔢"
+  ],
+  [
+   "Ce pagină e înainte de pagina 5?",
+   "4",
+   [
+    "6",
+    "3"
+   ],
+   "Înainte de 5 este 4.",
+   "🔢"
+  ],
+  [
+   "Ce pagină e înainte de pagina 10?",
+   "9",
+   [
+    "11",
+    "8"
+   ],
+   "Înainte de 10 este 9.",
+   "🔢"
+  ],
+  [
+   "Ce pagină e între 6 și 8?",
+   "7",
+   [
+    "5",
+    "9"
+   ],
+   "6, 7, 8.",
+   "🔢"
+  ],
+  [
+   "Pagina 2 e la începutul cărții sau la sfârșit?",
+   "la început",
+   [
+    "la sfârșit",
+    "la mijloc"
+   ],
+   "Numerele mici sunt la început.",
+   "📖"
+  ],
+  [
+   "O carte groasă are…",
+   "multe foi",
+   [
+    "puține foi",
+    "nicio foaie"
+   ],
+   "Multe foi fac cartea groasă.",
+   "📚"
+  ],
+  [
+   "O carte subțire are…",
+   "puține foi",
+   [
+    "multe foi",
+    "trei coperte"
+   ],
+   "Puține foi fac cartea subțire.",
+   "📒"
+  ],
+  [
+   "Pentru cei mici, cartea are mai mult…",
+   "ilustrații",
+   [
+    "rânduri",
+    "numere"
+   ],
+   "Cărțile pentru cei mici au multe desene.",
+   "🧸"
+  ],
+  [
+   "Ce carte e mai ușor de ținut în mână?",
+   "cartea mică",
+   [
+    "cartea foarte mare",
+    "enciclopedia grea"
+   ],
+   "Cartea mică e ușoară.",
+   "📒"
+  ],
+  [
+   "Ce NU găsim pe o pagină de poveste?",
+   "coperta din spate",
+   [
+    "text",
+    "ilustrații"
+   ],
+   "Coperta e afară, nu pe pagină.",
+   "📖"
+  ],
+  [
+   "Ce NU este o parte a cărții?",
+   "ghiozdanul",
+   [
+    "coperta",
+    "pagina"
+   ],
+   "Ghiozdanul nu e parte a cărții.",
+   "🎒"
+  ],
+  [
+   "Ce NU este o parte a cărții?",
+   "penarul",
+   [
+    "foaia",
+    "ilustrația"
+   ],
+   "Penarul nu e parte a cărții.",
+   "✏️"
+  ],
+  [
+   "Ce NU este o parte a cărții?",
+   "radiera",
+   [
+    "textul",
+    "coperta"
+   ],
+   "Radiera ține de penar, nu de carte.",
+   "🧽"
+  ],
+  [
+   "Ana vrea să afle numele cărții. Unde se uită?",
+   "pe coperta din față",
+   [
+    "pe pagina 9",
+    "sub masă"
+   ],
+   "Titlul e pe coperta din față.",
+   "👧"
+  ],
+  [
+   "Radu caută pagina 7. Unde se uită?",
+   "la numărul de jos",
+   [
+    "la titlu",
+    "la copertă"
+   ],
+   "Numărul paginii e jos.",
+   "👦"
+  ],
+  [
+   "Ioana nu știe să citească. Cum află povestea?",
+   "din ilustrații",
+   [
+    "din numere",
+    "din copertă, spate"
+   ],
+   "Ilustrațiile arată ce se întâmplă.",
+   "👧"
+  ],
+  [
+   "Mihai vrea să-și amintească pagina. Ce folosește?",
+   "semn de carte",
+   [
+    "îndoaie colțul",
+    "rupe foaia"
+   ],
+   "Semnul de carte păstrează locul.",
+   "🔖"
+  ],
+  [
+   "Elena a citit cartea până la capăt. Ce vede?",
+   "coperta din spate",
+   [
+    "coperta din față",
+    "pagina 1"
+   ],
+   "La sfârșit e coperta din spate.",
+   "📕"
+  ],
+  [
+   "Andrei mănâncă și citește. E bine?",
+   "nu",
+   [
+    "da"
+   ],
+   "Mâncarea poate păta foile.",
+   "🍔"
+  ],
+  [
+   "Maria citește cu mâini curate. E bine?",
+   "da",
+   [
+    "nu"
+   ],
+   "Mâinile curate păstrează cartea frumoasă.",
+   "🧼"
+  ],
+  [
+   "Vlad desenează pe paginile cărții. E bine?",
+   "nu",
+   [
+    "da"
+   ],
+   "Nu mâzgălim cărțile.",
+   "✏️"
+  ],
+  [
+   "Ce faci dacă o foaie s-a desprins?",
+   "o lipesc cu grijă",
+   [
+    "o arunc",
+    "o mototolesc"
+   ],
+   "Reparăm cartea cu grijă.",
+   "🩹"
+  ],
+  [
+   "Cum este o carte de colorat?",
+   "cu desene de colorat",
+   [
+    "fără foi",
+    "fără copertă"
+   ],
+   "Cartea de colorat are desene goale.",
+   "🖍️"
+  ],
+  [
+   "Ce carte are multe hărți?",
+   "atlasul",
+   [
+    "abecedarul",
+    "caietul"
+   ],
+   "Atlasul are hărți.",
+   "🗺️"
+  ],
+  [
+   "Din ce carte învață copiii literele?",
+   "abecedar",
+   [
+    "atlas",
+    "calendar"
+   ],
+   "Abecedarul ne învață literele.",
+   "🔤"
+  ],
+  [
+   "Ce citim în cartea de bucate?",
+   "rețete",
+   [
+    "povești cu zâne",
+    "hărți"
+   ],
+   "Cartea de bucate are rețete.",
+   "🍲"
+  ],
+  [
+   "Unde găsim cele mai multe cărți?",
+   "la bibliotecă",
+   [
+    "la brutărie",
+    "în parc"
+   ],
+   "Biblioteca e casa cărților.",
+   "🏛️"
+  ],
+  [
+   "Ce cuvânt se potrivește cu desenele din carte?",
+   "ilustrații",
+   [
+    "pagini",
+    "titluri"
+   ],
+   "Desenele din carte sunt ilustrații.",
+   "🖼️"
+  ],
+  [
+   "Cartea fără ilustrații are doar…",
+   "text",
+   [
+    "desene",
+    "coperte de hârtie"
+   ],
+   "Fără desene rămâne doar textul.",
+   "📄"
+  ],
+  [
+   "Pe o pagină: un rând scris și un desen. Ce sunt?",
+   "text și ilustrație",
+   [
+    "două coperte",
+    "două titluri"
+   ],
+   "Rândul e text, desenul e ilustrație.",
+   "📖"
+  ],
+  [
+   "Prima foaie după copertă are pagina…",
+   "1",
+   [
+    "10",
+    "5"
+   ],
+   "Numărătoarea începe de la 1.",
+   "1️⃣"
+  ],
+  [
+   "Ce citește bunicul primul pe carte?",
+   "titlul",
+   [
+    "ultima pagină",
+    "numărul 9"
+   ],
+   "Mai întâi citim titlul.",
+   "👴"
+  ],
+  [
+   "De ce are cartea coperte tari?",
+   "ca să apere foile",
+   [
+    "ca să fie grea",
+    "ca să se rupă"
+   ],
+   "Coperta tare apără foile.",
+   "📕"
+  ],
+  [
+   "Ce face ilustrația frumoasă?",
+   "ne ajută să înțelegem",
+   [
+    "ascunde textul",
+    "rupe pagina"
+   ],
+   "Ilustrația arată ce spune textul.",
+   "🎨"
+  ],
+  [
+   "Unde este numele autorului?",
+   "pe copertă",
+   [
+    "pe pagina 8",
+    "pe semnul de carte"
+   ],
+   "Numele autorului e pe copertă.",
+   "📘"
+  ],
+  [
+   "Textul de poveste: „Ursul doarme.” Ce ilustrație se potrivește?",
+   "un urs care doarme",
+   [
+    "o vulpe care fuge",
+    "un tren"
+   ],
+   "Ilustrația arată ce scrie în text.",
+   "🐻"
+  ],
+  [
+   "Textul: „Soarele strălucește.” Ce desen se potrivește?",
+   "☀️",
+   [
+    "🌧️",
+    "🌙"
+   ],
+   "Desenul arată soarele din text.",
+   "📖"
+  ],
+  [
+   "Textul: „Ninge afară.” Ce desen se potrivește?",
+   "❄️",
+   [
+    "☀️",
+    "🌷"
+   ],
+   "Desenul arată zăpada din text.",
+   "📖"
+  ],
+  [
+   "Textul: „Pisica bea lapte.” Ce desen se potrivește?",
+   "🐱🥛",
+   [
+    "🐶🦴",
+    "🐟🌊"
+   ],
+   "Ilustrația arată pisica și laptele.",
+   "📖"
+  ],
+  [
+   "Unde punem cărțile în clasă?",
+   "pe raft",
+   [
+    "pe jos",
+    "pe calorifer"
+   ],
+   "Raftul ține cărțile în ordine.",
+   "📚"
+  ],
+  [
+   "Ce carte e mai groasă: cu 10 foi sau cu 2 foi?",
+   "cu 10 foi",
+   [
+    "cu 2 foi",
+    "la fel"
+   ],
+   "10 foi sunt mai multe decât 2.",
+   "📚"
+  ],
+  [
+   "Ce carte e mai subțire: cu 3 foi sau cu 8 foi?",
+   "cu 3 foi",
+   [
+    "cu 8 foi",
+    "la fel"
+   ],
+   "3 foi sunt mai puține decât 8.",
+   "📒"
+  ],
+  [
+   "Copertele sunt mai tari decât foile?",
+   "da",
+   [
+    "nu"
+   ],
+   "Copertele sunt mai tari, ca să apere foile.",
+   "📕"
+  ],
+  [
+   "Cartea are 5 foi. Fiecare foaie are…",
+   "2 pagini",
+   [
+    "5 pagini",
+    "1 pagină"
+   ],
+   "Orice foaie are două pagini.",
+   "📄"
+  ],
+  [
+   "Ilustrația arată un măr roșu. Ce scrie, probabil, în text?",
+   "despre un măr",
+   [
+    "despre o mașină",
+    "despre ploaie"
+   ],
+   "Ilustrația arată ce spune textul.",
+   "🍎"
+  ]
+ ],
+ "greu": [
+  [
+   "O carte are 4 foi. Câte pagini are?",
+   "8",
+   [
+    "4",
+    "6"
+   ],
+   "4 foi a câte 2 pagini fac 8.",
+   "📄"
+  ],
+  [
+   "O carte are 5 foi. Câte pagini are?",
+   "10",
+   [
+    "5",
+    "7"
+   ],
+   "5 foi a câte 2 pagini fac 10.",
+   "📄"
+  ],
+  [
+   "O carte are 1 foaie. Câte pagini are?",
+   "2",
+   [
+    "1",
+    "3"
+   ],
+   "O foaie are 2 fețe.",
+   "📄"
+  ],
+  [
+   "Cartea are 6 pagini. Câte foi are?",
+   "3",
+   [
+    "6",
+    "2"
+   ],
+   "2 + 2 + 2 = 6, deci 3 foi.",
+   "📄"
+  ],
+  [
+   "Cartea are 4 pagini. Câte foi are?",
+   "2",
+   [
+    "4",
+    "1"
+   ],
+   "2 foi au 4 pagini.",
+   "📄"
+  ],
+  [
+   "Pe o față a foii e pagina 1. Pe cealaltă față e…",
+   "pagina 2",
+   [
+    "pagina 3",
+    "coperta"
+   ],
+   "Foaia are pagina 1 și pagina 2.",
+   "📄"
+  ],
+  [
+   "Pe o față a foii e pagina 3. Pe spatele ei e…",
+   "pagina 4",
+   [
+    "pagina 2",
+    "pagina 5"
+   ],
+   "Pe spatele paginii 3 e pagina 4.",
+   "📄"
+  ],
+  [
+   "Pagina 2, pagina …, pagina 4. Ce pagină lipsește?",
+   "3",
+   [
+    "5",
+    "1"
+   ],
+   "Între 2 și 4 este 3.",
+   "🔢"
+  ],
+  [
+   "Sunt la pagina 5. Câte pagini mai am până la 8?",
+   "3",
+   [
+    "2",
+    "8"
+   ],
+   "6, 7, 8: încă 3 pagini.",
+   "📖"
+  ],
+  [
+   "Cartea are 10 pagini. Am citit 7. Câte mai am?",
+   "3",
+   [
+    "10",
+    "7"
+   ],
+   "10 − 7 = 3.",
+   "📖"
+  ],
+  [
+   "Ce urmează: copertă, foi cu pagini, …?",
+   "coperta din spate",
+   [
+    "coperta din față",
+    "titlul"
+   ],
+   "Cartea se termină cu coperta din spate.",
+   "📕"
+  ],
+  [
+   "Ordinea: ce vedem întâi?",
+   "coperta din față",
+   [
+    "pagina 1",
+    "coperta din spate"
+   ],
+   "Mai întâi vedem coperta din față.",
+   "📘"
+  ],
+  [
+   "Ordinea: ce vedem ultima dată?",
+   "coperta din spate",
+   [
+    "coperta din față",
+    "pagina 1"
+   ],
+   "La final vedem coperta din spate.",
+   "📕"
+  ],
+  [
+   "Titlul cărții e „Capra cu trei iezi”. Ce desen are coperta?",
+   "o capră cu iezi",
+   [
+    "un urs",
+    "un dragon"
+   ],
+   "Desenul de pe copertă arată povestea.",
+   "🐐"
+  ],
+  [
+   "Pe copertă e un pește auriu. Despre ce e povestea?",
+   "despre un pește",
+   [
+    "despre un tren",
+    "despre o casă"
+   ],
+   "Ilustrația ne spune despre ce e cartea.",
+   "🐟"
+  ],
+  [
+   "Pe copertă sunt o fetiță și un lup. Ce poveste e?",
+   "Scufița Roșie",
+   [
+    "Albă ca Zăpada",
+    "Motanul încălțat"
+   ],
+   "În Scufița Roșie e un lup.",
+   "👧🐺"
+  ],
+  [
+   "Pe copertă sunt trei purcei. Ce poveste e?",
+   "Cei trei purceluși",
+   [
+    "Ursul păcălit",
+    "Scufița Roșie"
+   ],
+   "Trei purcei: Cei trei purceluși.",
+   "🐷"
+  ],
+  [
+   "Ilustrația arată o vulpe și un urs. Ce poveste e?",
+   "Ursul păcălit de vulpe",
+   [
+    "Capra cu trei iezi",
+    "Fata babei"
+   ],
+   "Vulpea îl păcălește pe urs.",
+   "🦊🐻"
+  ],
+  [
+   "Ce NU putem afla doar de pe copertă?",
+   "tot textul poveștii",
+   [
+    "titlul",
+    "autorul"
+   ],
+   "Povestea întreagă e pe pagini.",
+   "📖"
+  ],
+  [
+   "Ce lucru NU e bun pentru carte?",
+   "să stea în ploaie",
+   [
+    "să stea pe raft",
+    "semnul de carte"
+   ],
+   "Apa strică foile.",
+   "🌧️"
+  ],
+  [
+   "Ce lucru NU e bun pentru carte?",
+   "să îndoim colțul",
+   [
+    "mâini curate",
+    "să o închidem"
+   ],
+   "Colțul îndoit strică foaia.",
+   "📄"
+  ],
+  [
+   "Ce lucru e bun pentru carte?",
+   "s-o punem la loc",
+   [
+    "s-o lăsăm jos",
+    "s-o mâzgălim"
+   ],
+   "Cartea pusă la loc rămâne frumoasă.",
+   "📚"
+  ],
+  [
+   "Un cuvânt care NU ține de carte:",
+   "roată",
+   [
+    "copertă",
+    "pagină"
+   ],
+   "Roata nu e o parte a cărții.",
+   "🛞"
+  ],
+  [
+   "Un cuvânt care NU ține de carte:",
+   "ușă",
+   [
+    "foaie",
+    "ilustrație"
+   ],
+   "Ușa nu e o parte a cărții.",
+   "🚪"
+  ],
+  [
+   "Ce e la fel la toate cărțile?",
+   "au foi",
+   [
+    "sunt mari",
+    "sunt groase"
+   ],
+   "Cărțile pot fi mari sau mici, dar toate au foi.",
+   "📚"
+  ],
+  [
+   "Prin ce se deosebesc cărțile?",
+   "prin mărime",
+   [
+    "toate au foi",
+    "toate au pagini"
+   ],
+   "Cărțile pot fi mari sau mici.",
+   "📚"
+  ],
+  [
+   "Cartea Mariei are 3 foi, a lui Dan 7 foi. A cui e mai groasă?",
+   "a lui Dan",
+   [
+    "a Mariei",
+    "la fel"
+   ],
+   "7 foi sunt mai multe decât 3.",
+   "📚"
+  ],
+  [
+   "O carte are 9 foi, alta 9 foi. Cum sunt?",
+   "la fel de groase",
+   [
+    "prima e groasă",
+    "a doua e groasă"
+   ],
+   "Același număr de foi.",
+   "📚"
+  ],
+  [
+   "Cartea are puțin text și multe desene. Pentru cine e?",
+   "pentru cei mici",
+   [
+    "pentru bunici",
+    "pentru nimeni"
+   ],
+   "Cei mici înțeleg din desene.",
+   "🧸"
+  ],
+  [
+   "Desenul e sus, textul sub el. Textul stă…",
+   "sub ilustrație",
+   [
+    "deasupra ilustrației",
+    "pe copertă"
+   ],
+   "Dacă desenul e sus, textul e dedesubt.",
+   "📖"
+  ],
+  [
+   "Textul e sus, desenul jos. Desenul stă…",
+   "sub text",
+   [
+    "deasupra textului",
+    "pe copertă"
+   ],
+   "Desenul e dedesubt.",
+   "📖"
+  ],
+  [
+   "Desenul e în dreapta. Textul e…",
+   "în stânga",
+   [
+    "deasupra",
+    "pe spate"
+   ],
+   "Textul stă lângă desen, în stânga.",
+   "📖"
+  ],
+  [
+   "Mihai a pierdut pagina. Ce trebuia să folosească?",
+   "semn de carte",
+   [
+    "îndoit colțul",
+    "rupt foaia"
+   ],
+   "Semnul de carte păstrează locul.",
+   "🔖"
+  ],
+  [
+   "Dacă rupem coperta, ce se poate întâmpla cu foile?",
+   "se pot strica",
+   [
+    "cresc",
+    "se colorează"
+   ],
+   "Fără copertă, foile nu mai sunt apărate.",
+   "📕"
+  ],
+  [
+   "De ce pune bibliotecara cărțile pe raft?",
+   "să le găsim ușor",
+   [
+    "să cadă",
+    "să se ude"
+   ],
+   "Pe raft sunt în ordine.",
+   "📚"
+  ],
+  [
+   "Ce face ilustratorul?",
+   "desenează cartea",
+   [
+    "scrie textul",
+    "vinde cartea"
+   ],
+   "Ilustratorul face ilustrațiile.",
+   "🎨"
+  ],
+  [
+   "Ce face autorul?",
+   "scrie cartea",
+   [
+    "desenează coperta",
+    "repară foi"
+   ],
+   "Autorul scrie textul cărții.",
+   "✍️"
+  ],
+  [
+   "„Ilustrație” înseamnă tot ce înseamnă…",
+   "desen din carte",
+   [
+    "rând scris",
+    "număr de pagină"
+   ],
+   "Ilustrația e desenul din carte.",
+   "🖼️"
+  ],
+  [
+   "„Pagină” e o parte a…",
+   "foii",
+   [
+    "copertei",
+    "titlului"
+   ],
+   "Fiecare foaie are două pagini.",
+   "📄"
+  ],
+  [
+   "Pe pagina 10 e un desen cu un castel. Ce e desenul?",
+   "o ilustrație",
+   [
+    "un titlu",
+    "o copertă"
+   ],
+   "Desenul de pe pagină e o ilustrație.",
+   "🏰"
+  ],
+  [
+   "Textul spune: „Băiatul joacă fotbal.” Ce desen lipsește?",
+   "un băiat cu minge",
+   [
+    "o pisică",
+    "o barcă"
+   ],
+   "Ilustrația arată ce spune textul.",
+   "⚽"
+  ],
+  [
+   "Textul: „Cățelul latră la poștaș.” Desenul arată…",
+   "un cățel",
+   [
+    "un pește",
+    "o floare"
+   ],
+   "În text e un cățel.",
+   "🐶"
+  ],
+  [
+   "Mama citește 2 pagini, tata 3. Câte au citit?",
+   "5",
+   [
+    "4",
+    "6"
+   ],
+   "2 + 3 = 5 pagini.",
+   "📖"
+  ],
+  [
+   "Ce întoarcem când citim mai departe?",
+   "foaia",
+   [
+    "coperta din spate",
+    "raftul"
+   ],
+   "Întoarcem foaia, cu grijă.",
+   "👆"
+  ],
+  [
+   "De unde prindem foaia ca s-o întoarcem?",
+   "de colț",
+   [
+    "de mijloc",
+    "cu dinții"
+   ],
+   "O prindem ușor, de colț.",
+   "👆"
+  ],
+  [
+   "Copilul udă degetul cu limba ca să întoarcă foaia. E bine?",
+   "nu",
+   [
+    "da"
+   ],
+   "Nu e curat și strică foaia.",
+   "👅"
+  ],
+  [
+   "Pe copertă scrie „Ion Creangă”. Ce este?",
+   "numele autorului",
+   [
+    "titlul",
+    "numărul paginii"
+   ],
+   "Ion Creangă a scris povești.",
+   "✍️"
+  ],
+  [
+   "Pe copertă scrie „Punguța cu doi bani”. Ce este?",
+   "titlul",
+   [
+    "autorul",
+    "ilustrația"
+   ],
+   "Numele cărții este titlul.",
+   "👛"
+  ],
+  [
+   "O carte mică încape…",
+   "în buzunarul ghiozdanului",
+   [
+    "nicăieri",
+    "doar pe raft mare"
+   ],
+   "Cărțile mici se pot lua ușor.",
+   "🎒"
+  ],
+  [
+   "Cartea cu pagini care se ridică e bună pentru…",
+   "a vedea desene mari",
+   [
+    "a rupe foi",
+    "a o uda"
+   ],
+   "Paginile se ridică și arată desene.",
+   "📖"
+  ],
+  [
+   "Copertele cărții sunt două. Foile sunt…",
+   "multe",
+   [
+    "niciuna",
+    "tot două"
+   ],
+   "Între coperte sunt multe foi.",
+   "📚"
+  ],
+  [
+   "Ce lucru se găsește atât pe copertă, cât și pe pagini?",
+   "ilustrații",
+   [
+    "numărul paginii",
+    "semnul de carte"
+   ],
+   "Desene pot fi și pe copertă, și pe pagini.",
+   "🎨"
+  ],
+  [
+   "Unde NU scriem cu creionul?",
+   "în cartea bibliotecii",
+   [
+    "în caiet",
+    "pe foaia de desen"
+   ],
+   "Cărțile bibliotecii sunt pentru toți.",
+   "📚"
+  ],
+  [
+   "Radu a citit pagina 1 și 2. A întors câte foi?",
+   "1",
+   [
+    "2",
+    "3"
+   ],
+   "Paginile 1 și 2 sunt pe aceeași foaie.",
+   "📄"
+  ],
+  [
+   "Cartea are 8 pagini. Câte foi are?",
+   "4",
+   [
+    "8",
+    "6"
+   ],
+   "2 + 2 + 2 + 2 = 8, deci 4 foi.",
+   "📄"
+  ],
+  [
+   "O carte are 2 coperte și 3 foi. Câte pagini are?",
+   "6",
+   [
+    "5",
+    "3"
+   ],
+   "Doar foile au pagini: 3 foi au 6 pagini.",
+   "📚"
+  ],
+  [
+   "Elena vrea o poveste pe care s-o „citească” singură. Ce carte alege?",
+   "cu multe ilustrații",
+   [
+    "doar cu text",
+    "fără desene"
+   ],
+   "Din desene înțelege povestea.",
+   "👧"
+  ]
+ ]
+}

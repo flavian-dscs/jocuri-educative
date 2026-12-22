@@ -3,7 +3,7 @@
 > Fișier generat de `node scripts/curriculum.mjs`. Nu-l edita de mână: bifele vin din lecțiile animate
 > (câmpul `programa` din `LECTIE`), iar lista de lecții din `curriculum/programe/` și `curriculum/optionale/`.
 
-**936 din 1308 lecții din programă au lecție animată publicată (72%).**
+**1033 din 1308 lecții din programă au lecție animată publicată (79%).**
 
 Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepublicată (fără voci sau neverificată) · `[ ]` de făcut · ⚠️ lecția animată acoperă doar parțial programa (vezi „Lecții animate de corectat”) · 🚀 are și varianta Completă (lecția pe larg).
 
@@ -31,18 +31,18 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 | Disciplina | CP | I | II | III | IV | Total |
 |---|---:|---:|---:|---:|---:|---:|
-| Aventuri în lumea sunetelor | [0/14](#clasa-pregatitoare-aventuri-in-lumea-sunetelor) |  |  |  |  | 0/14 |
-| Comunicare relațională |  |  | [0/12](#clasa-a-ii-a-comunicare-relationala) | [0/11](#clasa-a-iii-a-comunicare-relationala) | [0/13](#clasa-a-iv-a-comunicare-relationala) | 0/36 |
+| Aventuri în lumea sunetelor | [14/14](#clasa-pregatitoare-aventuri-in-lumea-sunetelor) |  |  |  |  | 14/14 |
+| Comunicare relațională |  |  | [12/12](#clasa-a-ii-a-comunicare-relationala) | [0/11](#clasa-a-iii-a-comunicare-relationala) | [0/13](#clasa-a-iv-a-comunicare-relationala) | 12/36 |
 | De-a arhitectura. Educație pentru arhitectură și mediu construit |  |  |  | [0/12](#clasele-iiiiv-de-a-arhitectura-educatie-pentru-arhitectura-si-mediu-construit) | ↔ | 0/12 |
 | Design Thinking – Eu fac schimbarea! |  |  |  | [0/11](#clasa-a-iii-a-design-thinking-eu-fac-schimbarea) | [0/12](#clasa-a-iv-a-design-thinking-eu-fac-schimbarea) | 0/23 |
 | Educație audiovizuală |  |  |  | [0/15](#clasele-iiiiv-educatie-audiovizuala) | ↔ | 0/15 |
-| Educație nutrițională | [0/14](#clasa-pregatitoare-educatie-nutritionala) | [0/14](#clasa-i-educatie-nutritionala) | [0/14](#clasa-a-ii-a-educatie-nutritionala) |  |  | 0/42 |
-| Educație pentru prevenirea riscului rutier |  | [0/10](#clasa-i-educatie-pentru-prevenirea-riscului-rutier) | [0/10](#clasa-a-ii-a-educatie-pentru-prevenirea-riscului-rutier) | [0/8](#clasa-a-iii-a-educatie-pentru-prevenirea-riscului-rutier) | [0/9](#clasa-a-iv-a-educatie-pentru-prevenirea-riscului-rutier) | 0/37 |
-| Educație pentru sănătate |  | [0/21](#clasele-iii-educatie-pentru-sanatate) | ↔ | [0/20](#clasele-iiiiv-educatie-pentru-sanatate) | ↔ | 0/41 |
+| Educație nutrițională | [14/14](#clasa-pregatitoare-educatie-nutritionala) | [14/14](#clasa-i-educatie-nutritionala) | [0/14](#clasa-a-ii-a-educatie-nutritionala) |  |  | 28/42 |
+| Educație pentru prevenirea riscului rutier |  | [10/10](#clasa-i-educatie-pentru-prevenirea-riscului-rutier) | [0/10](#clasa-a-ii-a-educatie-pentru-prevenirea-riscului-rutier) | [0/8](#clasa-a-iii-a-educatie-pentru-prevenirea-riscului-rutier) | [0/9](#clasa-a-iv-a-educatie-pentru-prevenirea-riscului-rutier) | 10/37 |
+| Educație pentru sănătate |  | [21/21](#clasele-iii-educatie-pentru-sanatate) | ↔ | [0/20](#clasele-iiiiv-educatie-pentru-sanatate) | ↔ | 21/41 |
 | Educație prin minibaschet |  |  |  | [0/13](#clasa-a-iii-a-educatie-prin-minibaschet) | [0/14](#clasa-a-iv-a-educatie-prin-minibaschet) | 0/27 |
 | Minihandbal – mișcare, joc și fair-play |  |  |  | [0/13](#clasa-a-iii-a-minihandbal-miscare-joc-si-fair-play) | [0/13](#clasa-a-iv-a-minihandbal-miscare-joc-si-fair-play) | 0/26 |
 | Ora de fotbal | [0/12](#clasa-pregatitoare-ora-de-fotbal) | [0/12](#clasa-i-ora-de-fotbal) | [0/12](#clasa-a-ii-a-ora-de-fotbal) | [0/12](#clasa-a-iii-a-ora-de-fotbal) | [0/12](#clasa-a-iv-a-ora-de-fotbal) | 0/60 |
-| Start în aventura cunoașterii Universului | ↔ | [0/12](#clasele-cpii-start-in-aventura-cunoasterii-universului) | ↔ | [0/13](#clasele-iiiiv-start-in-aventura-cunoasterii-universului) | ↔ | 0/25 |
+| Start în aventura cunoașterii Universului | ↔ | [12/12](#clasele-cpii-start-in-aventura-cunoasterii-universului) | ↔ | [0/13](#clasele-iiiiv-start-in-aventura-cunoasterii-universului) | ↔ | 12/25 |
 | Viitorii olimpioni |  |  |  |  | [0/14](#clasa-a-iv-a-viitorii-olimpioni) | 0/14 |
 
 ## Trunchi comun
@@ -1904,75 +1904,75 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 ### Clasa pregătitoare · Aventuri în lumea sunetelor
 
-0/14 gata · 1 oră/săptămână · [Anexa nr. 1 la OMEC nr. 6073/16.11.2026 (Monitorul Oficial, Partea I, nr. 998 bis/04.12.2026), CDEOȘ; se aplică din anul școlar 2027–2028](https://cdn.edupedu.ro/wp-content/uploads/2026/12/Monitorul-Oficial-Partea-I-nr.-998Bis.pdf)
+14/14 gata · 1 oră/săptămână · [Anexa nr. 1 la OMEC nr. 6073/16.11.2026 (Monitorul Oficial, Partea I, nr. 998 bis/04.12.2026), CDEOȘ; se aplică din anul școlar 2027–2028](https://cdn.edupedu.ro/wp-content/uploads/2026/12/Monitorul-Oficial-Partea-I-nr.-998Bis.pdf)
 
 **Sunete din jurul nostru**
 
-- [ ] Sunetele din natură și glasurile animalelor <sub>`0-aventuri-lumea-sunetelor-sunetele-naturii`</sub>
-- [ ] Vocea fiecăruia sună altfel: timbrul vocal <sub>`0-aventuri-lumea-sunetelor-vocile-oamenilor`</sub>
-- [ ] Ghicește instrumentul după sunet <sub>`0-aventuri-lumea-sunetelor-glasul-instrumentelor`</sub>
+- [x] Sunetele din natură și glasurile animalelor <sub>`0-aventuri-lumea-sunetelor-sunetele-naturii`</sub> → 🎬 `opt0-sunete-natura`
+- [x] Vocea fiecăruia sună altfel: timbrul vocal <sub>`0-aventuri-lumea-sunetelor-vocile-oamenilor`</sub> → 🎬 `opt0-sunete-vocile`
+- [x] Ghicește instrumentul după sunet <sub>`0-aventuri-lumea-sunetelor-glasul-instrumentelor`</sub> → 🎬 `opt0-sunete-instrumente`
 
 **Însușirile sunetelor**
 
-- [ ] Sunete sus, sunete jos: înălțimea <sub>`0-aventuri-lumea-sunetelor-sus-si-jos`</sub>
-- [ ] Sunete lungi și sunete scurte: ritmul <sub>`0-aventuri-lumea-sunetelor-lung-si-scurt`</sub>
-- [ ] Tare, încet sau mediu: intensitatea <sub>`0-aventuri-lumea-sunetelor-tare-incet`</sub>
+- [x] Sunete sus, sunete jos: înălțimea <sub>`0-aventuri-lumea-sunetelor-sus-si-jos`</sub> → 🎬 `opt0-sunete-sus-jos`
+- [x] Sunete lungi și sunete scurte: ritmul <sub>`0-aventuri-lumea-sunetelor-lung-si-scurt`</sub> → 🎬 `opt0-sunete-lung-scurt`
+- [x] Tare, încet sau mediu: intensitatea <sub>`0-aventuri-lumea-sunetelor-tare-incet`</sub> → 🎬 `opt0-sunete-tare-incet`
 
 **Intonare vocală**
 
-- [ ] Cum cânt frumos: poziția corpului, respirația și vocea <sub>`0-aventuri-lumea-sunetelor-vocea-mea`</sub>
-- [ ] Jocul ecoului: repetăm ritmuri și melodii <sub>`0-aventuri-lumea-sunetelor-ecoul`</sub>
+- [x] Cum cânt frumos: poziția corpului, respirația și vocea <sub>`0-aventuri-lumea-sunetelor-vocea-mea`</sub> → 🎬 `opt0-sunete-vocea-mea`
+- [x] Jocul ecoului: repetăm ritmuri și melodii <sub>`0-aventuri-lumea-sunetelor-ecoul`</sub> → 🎬 `opt0-sunete-ecoul`
 
 **Cântare instrumentală**
 
-- [ ] Corpul meu e un instrument: palme, pași, degete <sub>`0-aventuri-lumea-sunetelor-percutia-corporala`</sub>
-- [ ] Acompaniem cântecul cu jucării muzicale <sub>`0-aventuri-lumea-sunetelor-jucarii-muzicale`</sub>
-- [ ] Două ritmuri deodată: cântăm în grup <sub>`0-aventuri-lumea-sunetelor-ritmuri-impreuna`</sub>
+- [x] Corpul meu e un instrument: palme, pași, degete <sub>`0-aventuri-lumea-sunetelor-percutia-corporala`</sub> → 🎬 `opt0-sunete-percutia`
+- [x] Acompaniem cântecul cu jucării muzicale <sub>`0-aventuri-lumea-sunetelor-jucarii-muzicale`</sub> → 🎬 `opt0-sunete-jucarii`
+- [x] Două ritmuri deodată: cântăm în grup <sub>`0-aventuri-lumea-sunetelor-ritmuri-impreuna`</sub> → 🎬 `opt0-sunete-ritmuri-grup`
 
 **Cântece și expresivitate**
 
-- [ ] Cântece pentru copii: folclor, colinde, muzică din desene animate <sub>`0-aventuri-lumea-sunetelor-cantecele-copiilor`</sub>
-- [ ] Vesel, trist, duios sau de leagăn: caracterul cântecelor <sub>`0-aventuri-lumea-sunetelor-vesel-sau-trist`</sub>
-- [ ] Inventăm o poveste cu sunete <sub>`0-aventuri-lumea-sunetelor-povestea-sonora`</sub>
+- [x] Cântece pentru copii: folclor, colinde, muzică din desene animate <sub>`0-aventuri-lumea-sunetelor-cantecele-copiilor`</sub> → 🎬 `opt0-sunete-cantece-copii`
+- [x] Vesel, trist, duios sau de leagăn: caracterul cântecelor <sub>`0-aventuri-lumea-sunetelor-vesel-sau-trist`</sub> → 🎬 `opt0-sunete-caracter`
+- [x] Inventăm o poveste cu sunete <sub>`0-aventuri-lumea-sunetelor-povestea-sonora`</sub> → 🎬 `opt0-sunete-poveste`
 
 ### Clasa pregătitoare · Educație nutrițională
 
-0/14 gata · 1 oră/săptămână · [Anexa nr. 6 la OMEC nr. 3595/20.03.2025](https://isjilfov.ro/img/atasamente/67f75a6a7759f_anexele_nr._1-7_la_omec_nr._3.595-2025.pdf)
+14/14 gata · 1 oră/săptămână · [Anexa nr. 6 la OMEC nr. 3595/20.03.2025](https://isjilfov.ro/img/atasamente/67f75a6a7759f_anexele_nr._1-7_la_omec_nr._3.595-2025.pdf)
 
 **Grupele de alimente**
 
-- [ ] Carnea, peștele și ouăle <sub>`0-educatie-nutritionala-carne-peste-oua`</sub>
-- [ ] Laptele, lactatele și pâinea <sub>`0-educatie-nutritionala-lactate-si-paine`</sub>
-- [ ] Legumele și fructele. Ce e „de sezon”? <sub>`0-educatie-nutritionala-legume-si-fructe`</sub>
-- [ ] Dulciurile și băuturile <sub>`0-educatie-nutritionala-dulciuri-si-bauturi`</sub>
-- [ ] Piramida alimentelor <sub>`0-educatie-nutritionala-piramida-alimentelor`</sub>
+- [x] Carnea, peștele și ouăle <sub>`0-educatie-nutritionala-carne-peste-oua`</sub> → 🎬 `opt0-nutritie-carne-peste-oua`
+- [x] Laptele, lactatele și pâinea <sub>`0-educatie-nutritionala-lactate-si-paine`</sub> → 🎬 `opt0-nutritie-lactate-paine`
+- [x] Legumele și fructele. Ce e „de sezon”? <sub>`0-educatie-nutritionala-legume-si-fructe`</sub> → 🎬 `opt0-nutritie-legume-fructe`
+- [x] Dulciurile și băuturile <sub>`0-educatie-nutritionala-dulciuri-si-bauturi`</sub> → 🎬 `opt0-nutritie-dulciuri-bauturi`
+- [x] Piramida alimentelor <sub>`0-educatie-nutritionala-piramida-alimentelor`</sub> → 🎬 `opt0-nutritie-piramida`
 
 **Igiena alimentară de bază**
 
-- [ ] Mâini curate și dinți curați: igiena înainte, în timpul și după masă <sub>`0-educatie-nutritionala-maini-curate-dinti-curati`</sub>
-- [ ] Fructe spălate, alimente păstrate corect <sub>`0-educatie-nutritionala-alimente-spalate-si-pastrate`</sub>
+- [x] Mâini curate și dinți curați: igiena înainte, în timpul și după masă <sub>`0-educatie-nutritionala-maini-curate-dinti-curati`</sub> → 🎬 `opt0-nutritie-maini-dinti`
+- [x] Fructe spălate, alimente păstrate corect <sub>`0-educatie-nutritionala-alimente-spalate-si-pastrate`</sub> → 🎬 `opt0-nutritie-alimente-spalate`
 
 **Locul și obiectele necesare pregătirii și servirii mesei**
 
-- [ ] În bucătărie: obiecte, vase, veselă și tacâmuri <sub>`0-educatie-nutritionala-bucataria-si-obiectele-ei`</sub>
+- [x] În bucătărie: obiecte, vase, veselă și tacâmuri <sub>`0-educatie-nutritionala-bucataria-si-obiectele-ei`</sub> → 🎬 `opt0-nutritie-bucataria`
 
 **Procedee de preparare a hranei**
 
-- [ ] Preparăm hrana: de la fructe curățate la gustări sănătoase <sub>`0-educatie-nutritionala-preparate-simple`</sub>
+- [x] Preparăm hrana: de la fructe curățate la gustări sănătoase <sub>`0-educatie-nutritionala-preparate-simple`</sub> → 🎬 `opt0-nutritie-preparate-simple`
 
 **Comportamente alimentare sănătoase**
 
-- [ ] Apa și hidratarea <sub>`0-educatie-nutritionala-hidratarea`</sub>
-- [ ] Mesele zilei: mic dejun, prânz, cină și gustări <sub>`0-educatie-nutritionala-mesele-zilei`</sub>
+- [x] Apa și hidratarea <sub>`0-educatie-nutritionala-hidratarea`</sub> → 🎬 `opt0-nutritie-hidratarea`
+- [x] Mesele zilei: mic dejun, prânz, cină și gustări <sub>`0-educatie-nutritionala-mesele-zilei`</sub> → 🎬 `opt0-nutritie-mesele-zilei`
 
 **Obiceiuri alimentare socio-culturale**
 
-- [ ] La masă: așezăm masa, servim și vorbim frumos <sub>`0-educatie-nutritionala-la-masa`</sub>
+- [x] La masă: așezăm masa, servim și vorbim frumos <sub>`0-educatie-nutritionala-la-masa`</sub> → 🎬 `opt0-nutritie-la-masa`
 
 **Relația alimentației cu celelalte componente ale stilului de viață**
 
-- [ ] Ce mâncăm când facem sport <sub>`0-educatie-nutritionala-mancare-si-miscare`</sub>
-- [ ] Ce mâncăm seara, ca să dormim bine <sub>`0-educatie-nutritionala-mancare-si-somn`</sub>
+- [x] Ce mâncăm când facem sport <sub>`0-educatie-nutritionala-mancare-si-miscare`</sub> → 🎬 `opt0-nutritie-mancare-miscare`
+- [x] Ce mâncăm seara, ca să dormim bine <sub>`0-educatie-nutritionala-mancare-si-somn`</sub> → 🎬 `opt0-nutritie-mancare-somn`
 
 ### Clasa pregătitoare · Ora de fotbal
 
@@ -2007,117 +2007,117 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 ### Clasa I · Educație nutrițională
 
-0/14 gata · 1 oră/săptămână · [Anexa nr. 6 la OMEC nr. 3595/20.03.2025](https://isjilfov.ro/img/atasamente/67f75a6a7759f_anexele_nr._1-7_la_omec_nr._3.595-2025.pdf)
+14/14 gata · 1 oră/săptămână · [Anexa nr. 6 la OMEC nr. 3595/20.03.2025](https://isjilfov.ro/img/atasamente/67f75a6a7759f_anexele_nr._1-7_la_omec_nr._3.595-2025.pdf)
 
 **Grupele de alimente**
 
-- [ ] Peștele, ouăle și lactatele <sub>`1-educatie-nutritionala-peste-oua-lactate`</sub>
-- [ ] Cerealele, legumele verzi, fructele uscate și leguminoasele <sub>`1-educatie-nutritionala-cereale-legume-leguminoase`</sub>
-- [ ] Zahărul și băuturile: ce bem în fiecare zi? <sub>`1-educatie-nutritionala-zahar-si-bauturi`</sub>
-- [ ] Piramida alimentelor: cât din fiecare grupă? <sub>`1-educatie-nutritionala-piramida-ponderea`</sub>
+- [x] Peștele, ouăle și lactatele <sub>`1-educatie-nutritionala-peste-oua-lactate`</sub> → 🎬 `opt1-nutritie-peste-oua-lactate`
+- [x] Cerealele, legumele verzi, fructele uscate și leguminoasele <sub>`1-educatie-nutritionala-cereale-legume-leguminoase`</sub> → 🎬 `opt1-nutritie-cereale-legume`
+- [x] Zahărul și băuturile: ce bem în fiecare zi? <sub>`1-educatie-nutritionala-zahar-si-bauturi`</sub> → 🎬 `opt1-nutritie-zahar-bauturi`
+- [x] Piramida alimentelor: cât din fiecare grupă? <sub>`1-educatie-nutritionala-piramida-ponderea`</sub> → 🎬 `opt1-nutritie-piramida`
 
 **Igiena alimentară de bază**
 
-- [ ] Igiena la pregătirea mâncării, dinții și ambalajul verificat <sub>`1-educatie-nutritionala-igiena-si-ambalajul`</sub>
-- [ ] De unde vin fructele și legumele? Produse locale, de sezon și exotice <sub>`1-educatie-nutritionala-local-de-sezon-exotic`</sub>
+- [x] Igiena la pregătirea mâncării, dinții și ambalajul verificat <sub>`1-educatie-nutritionala-igiena-si-ambalajul`</sub> → 🎬 `opt1-nutritie-igiena-ambalaj`
+- [x] De unde vin fructele și legumele? Produse locale, de sezon și exotice <sub>`1-educatie-nutritionala-local-de-sezon-exotic`</sub> → 🎬 `opt1-nutritie-local-sezon`
 
 **Locul și obiectele necesare pregătirii și servirii mesei**
 
-- [ ] Bucătăria: aparate, ustensile, vase și curățenia lor <sub>`1-educatie-nutritionala-bucataria-curata`</sub>
+- [x] Bucătăria: aparate, ustensile, vase și curățenia lor <sub>`1-educatie-nutritionala-bucataria-curata`</sub> → 🎬 `opt1-nutritie-bucataria`
 
 **Procedee de preparare a hranei**
 
-- [ ] Fierbem, coacem, prăjim: procedee și rețete simple <sub>`1-educatie-nutritionala-fierbem-coacem-prajim`</sub>
-- [ ] Fără risipă: cumpărăm și păstrăm cu grijă <sub>`1-educatie-nutritionala-fara-risipa`</sub>
+- [x] Fierbem, coacem, prăjim: procedee și rețete simple <sub>`1-educatie-nutritionala-fierbem-coacem-prajim`</sub> → 🎬 `opt1-nutritie-fierbem-coacem`
+- [x] Fără risipă: cumpărăm și păstrăm cu grijă <sub>`1-educatie-nutritionala-fara-risipa`</sub> → 🎬 `opt1-nutritie-fara-risipa`
 
 **Comportamente alimentare sănătoase**
 
-- [ ] Masa echilibrată, jurnalul alimentar și mâncatul fără ecrane <sub>`1-educatie-nutritionala-masa-echilibrata`</sub>
-- [ ] Alergenii alimentari: ce sunt și cum îi recunoaștem <sub>`1-educatie-nutritionala-alergeni`</sub>
+- [x] Masa echilibrată, jurnalul alimentar și mâncatul fără ecrane <sub>`1-educatie-nutritionala-masa-echilibrata`</sub> → 🎬 `opt1-nutritie-masa-echilibrata`
+- [x] Alergenii alimentari: ce sunt și cum îi recunoaștem <sub>`1-educatie-nutritionala-alergeni`</sub> → 🎬 `opt1-nutritie-alergeni`
 
 **Obiceiuri alimentare socio-culturale**
 
-- [ ] La masă acasă și în locuri publice <sub>`1-educatie-nutritionala-la-masa-acasa-si-in-oras`</sub>
+- [x] La masă acasă și în locuri publice <sub>`1-educatie-nutritionala-la-masa-acasa-si-in-oras`</sub> → 🎬 `opt1-nutritie-la-masa`
 
 **Relația alimentației cu celelalte componente ale stilului de viață**
 
-- [ ] Mâncarea, sportul și somnul <sub>`1-educatie-nutritionala-mancare-sport-somn`</sub>
-- [ ] Mâncarea pentru învățat <sub>`1-educatie-nutritionala-mancare-pentru-invatat`</sub>
+- [x] Mâncarea, sportul și somnul <sub>`1-educatie-nutritionala-mancare-sport-somn`</sub> → 🎬 `opt1-nutritie-sport-somn`
+- [x] Mâncarea pentru învățat <sub>`1-educatie-nutritionala-mancare-pentru-invatat`</sub> → 🎬 `opt1-nutritie-pentru-invatat`
 
 ### Clasa I · Educație pentru prevenirea riscului rutier
 
-0/10 gata · 1 oră/săptămână · [Anexa nr. 2 la OMECS nr. 3542/27.03.2015 (programa școlară pentru disciplina opțională „Educație pentru prevenirea riscului rutier”, curriculum la decizia școlii pentru învățământul primar)](https://media.hotnews.ro/media_server1/document-2015-05-4-20072494-0-educatie-pentru-prevenirea-riscului-rutier-primar.pdf)
+10/10 gata · 1 oră/săptămână · [Anexa nr. 2 la OMECS nr. 3542/27.03.2015 (programa școlară pentru disciplina opțională „Educație pentru prevenirea riscului rutier”, curriculum la decizia școlii pentru învățământul primar)](https://media.hotnews.ro/media_server1/document-2015-05-4-20072494-0-educatie-pentru-prevenirea-riscului-rutier-primar.pdf)
 
 **Participant ca pieton la circulația rutieră**
 
-- [ ] Drumul public: stradă, șosea, carosabil, trotuar, intersecție <sub>`1-prevenirea-riscului-rutier-drumul-public`</sub>
-- [ ] Cine circulă pe stradă: pietoni, bicicliști, mașini, motociclete <sub>`1-prevenirea-riscului-rutier-participantii-la-trafic`</sub>
-- [ ] Indicatoare și marcaje pentru pietoni: ce ne spun <sub>`1-prevenirea-riscului-rutier-indicatoare-marcaje-pietoni`</sub>
-- [ ] Semaforul de la trecerea de pietoni (și ce faci dacă e defect) <sub>`1-prevenirea-riscului-rutier-semaforul-pietoni`</sub>
-- [ ] Pericole pe drumul spre școală <sub>`1-prevenirea-riscului-rutier-riscuri-pieton`</sub>
+- [x] Drumul public: stradă, șosea, carosabil, trotuar, intersecție <sub>`1-prevenirea-riscului-rutier-drumul-public`</sub> → 🎬 `opt1-rutier-drumul-public`
+- [x] Cine circulă pe stradă: pietoni, bicicliști, mașini, motociclete <sub>`1-prevenirea-riscului-rutier-participantii-la-trafic`</sub> → 🎬 `opt1-rutier-participantii`
+- [x] Indicatoare și marcaje pentru pietoni: ce ne spun <sub>`1-prevenirea-riscului-rutier-indicatoare-marcaje-pietoni`</sub> → 🎬 `opt1-rutier-indicatoare-marcaje`
+- [x] Semaforul de la trecerea de pietoni (și ce faci dacă e defect) <sub>`1-prevenirea-riscului-rutier-semaforul-pietoni`</sub> → 🎬 `opt1-rutier-semaforul`
+- [x] Pericole pe drumul spre școală <sub>`1-prevenirea-riscului-rutier-riscuri-pieton`</sub> → 🎬 `opt1-rutier-pericole-drum-scoala`
 
 **Reguli de circulație – norme de conduită ca pieton**
 
-- [ ] Pietonul merge pe trotuar <sub>`1-prevenirea-riscului-rutier-pe-trotuar`</sub>
-- [ ] Traversăm strada corect <sub>`1-prevenirea-riscului-rutier-traversarea-strazii`</sub>
-- [ ] Pietonul prevăzător: cum evit riscul pe stradă <sub>`1-prevenirea-riscului-rutier-conduita-preventiva`</sub>
+- [x] Pietonul merge pe trotuar <sub>`1-prevenirea-riscului-rutier-pe-trotuar`</sub> → 🎬 `opt1-rutier-pe-trotuar`
+- [x] Traversăm strada corect <sub>`1-prevenirea-riscului-rutier-traversarea-strazii`</sub> → 🎬 `opt1-rutier-traversarea`
+- [x] Pietonul prevăzător: cum evit riscul pe stradă <sub>`1-prevenirea-riscului-rutier-conduita-preventiva`</sub> → 🎬 `opt1-rutier-pieton-prevazator`
 
 **Comportamente corecte/incorecte**
 
-- [ ] Respect și politețe pe stradă <sub>`1-prevenirea-riscului-rutier-politete-in-trafic`</sub>
-- [ ] Când strada nu e sigură: fără trecere, marcaje șterse, semafor stricat <sub>`1-prevenirea-riscului-rutier-locuri-nesigure`</sub>
+- [x] Respect și politețe pe stradă <sub>`1-prevenirea-riscului-rutier-politete-in-trafic`</sub> → 🎬 `opt1-rutier-politete`
+- [x] Când strada nu e sigură: fără trecere, marcaje șterse, semafor stricat <sub>`1-prevenirea-riscului-rutier-locuri-nesigure`</sub> → 🎬 `opt1-rutier-locuri-nesigure`
 
 ### Clasele I–II · Educație pentru sănătate
 
-0/21 gata · 1 oră/săptămână · [OMEC nr. 4496/11.08.2004 (programe școlare revizuite pentru disciplina opțională „Educație pentru sănătate”, clasele I–a XII-a, variantă modulară) — modulul „Educație pentru sănătate, clasele I–a II-a”](https://cdn.edupedu.ro/wp-content/uploads/2019/01/Educatie-pentru-sanatate_clasele-I-a-XII-a.pdf)
+21/21 gata · 1 oră/săptămână · [OMEC nr. 4496/11.08.2004 (programe școlare revizuite pentru disciplina opțională „Educație pentru sănătate”, clasele I–a XII-a, variantă modulară) — modulul „Educație pentru sănătate, clasele I–a II-a”](https://cdn.edupedu.ro/wp-content/uploads/2019/01/Educatie-pentru-sanatate_clasele-I-a-XII-a.pdf)
 
 **Noțiuni elementare de anatomie și fiziologie**
 
-- [ ] Corpul meu: părțile corpului și organele din interior <sub>`1-educatie-sanatate-corpul-uman`</sub>
-- [ ] Organele de simț: văd, aud, miros, gust, pipăi <sub>`1-educatie-sanatate-organele-de-simt`</sub>
-- [ ] Ce înseamnă să fii sănătos? Starea de sănătate și boala <sub>`1-educatie-sanatate-sanatos-bolnav`</sub>
-- [ ] Creștem și ne schimbăm: copilăria <sub>`1-educatie-sanatate-crestem`</sub>
-- [ ] Mă îngrijesc singur: deprinderi care îmi protejează sănătatea <sub>`1-educatie-sanatate-ma-ingrijesc-singur`</sub>
+- [x] Corpul meu: părțile corpului și organele din interior <sub>`1-educatie-sanatate-corpul-uman`</sub> → 🎬 `opt1-sanatate-corpul-uman`
+- [x] Organele de simț: văd, aud, miros, gust, pipăi <sub>`1-educatie-sanatate-organele-de-simt`</sub> → 🎬 `opt1-sanatate-organele-de-simt`
+- [x] Ce înseamnă să fii sănătos? Starea de sănătate și boala <sub>`1-educatie-sanatate-sanatos-bolnav`</sub> → 🎬 `opt1-sanatate-sanatos-bolnav`
+- [x] Creștem și ne schimbăm: copilăria <sub>`1-educatie-sanatate-crestem`</sub> → 🎬 `opt1-sanatate-crestem`
+- [x] Mă îngrijesc singur: deprinderi care îmi protejează sănătatea <sub>`1-educatie-sanatate-ma-ingrijesc-singur`</sub> → 🎬 `opt1-sanatate-ma-ingrijesc-singur`
 
 **Igiena personală**
 
-- [ ] Dinți curați, dinți sănătoși: igiena gurii <sub>`1-educatie-sanatate-dintii`</sub>
-- [ ] Mâini, unghii și păr curate <sub>`1-educatie-sanatate-maini-unghii-par`</sub>
-- [ ] Corpul, hainele și încălțămintea curate <sub>`1-educatie-sanatate-corp-haine-incaltaminte`</sub>
-- [ ] Microbii și bolile mâinilor murdare <sub>`1-educatie-sanatate-boli-lipsa-igiena`</sub>
-- [ ] Gripa și răceala: cum ne ferim de viroze <sub>`1-educatie-sanatate-gripa-viroze`</sub>
+- [x] Dinți curați, dinți sănătoși: igiena gurii <sub>`1-educatie-sanatate-dintii`</sub> → 🎬 `opt1-sanatate-dintii`
+- [x] Mâini, unghii și păr curate <sub>`1-educatie-sanatate-maini-unghii-par`</sub> → 🎬 `opt1-sanatate-maini-unghii-par`
+- [x] Corpul, hainele și încălțămintea curate <sub>`1-educatie-sanatate-corp-haine-incaltaminte`</sub> → 🎬 `opt1-sanatate-corp-haine-incaltaminte`
+- [x] Microbii și bolile mâinilor murdare <sub>`1-educatie-sanatate-boli-lipsa-igiena`</sub> → 🎬 `opt1-sanatate-boli-lipsa-igiena`
+- [x] Gripa și răceala: cum ne ferim de viroze <sub>`1-educatie-sanatate-gripa-viroze`</sub> → 🎬 `opt1-sanatate-gripa-viroze`
 
 **Activitate și odihnă**
 
-- [ ] Programul meu zilnic: învățătură, joacă, mișcare și somn <sub>`1-educatie-sanatate-programul-zilei`</sub>
+- [x] Programul meu zilnic: învățătură, joacă, mișcare și somn <sub>`1-educatie-sanatate-programul-zilei`</sub> → 🎬 `opt1-sanatate-programul-zilei`
 
 **Sănătatea mediului**
 
-- [ ] Un mediu sănătos: curățenia în clasa și școala mea <sub>`1-educatie-sanatate-mediu-curat`</sub>
+- [x] Un mediu sănătos: curățenia în clasa și școala mea <sub>`1-educatie-sanatate-mediu-curat`</sub> → 🎬 `opt1-sanatate-mediu-curat`
 
 **Sănătate mintală**
 
-- [ ] Cine sunt eu? Locul meu în colectiv <sub>`1-educatie-sanatate-eu-si-ceilalti`</sub>
-- [ ] Diferiți și totuși la fel: solidaritatea cu persoanele cu nevoi <sub>`1-educatie-sanatate-diferiti-la-fel`</sub>
-- [ ] Emoțiile mele: le recunosc și le controlez <sub>`1-educatie-sanatate-emotiile`</sub>
+- [x] Cine sunt eu? Locul meu în colectiv <sub>`1-educatie-sanatate-eu-si-ceilalti`</sub> → 🎬 `opt1-sanatate-eu-si-ceilalti`
+- [x] Diferiți și totuși la fel: solidaritatea cu persoanele cu nevoi <sub>`1-educatie-sanatate-diferiti-la-fel`</sub> → 🎬 `opt1-sanatate-diferiti-la-fel`
+- [x] Emoțiile mele: le recunosc și le controlez <sub>`1-educatie-sanatate-emotiile`</sub> → 🎬 `opt1-sanatate-emotiile`
 
 **Sănătatea alimentației**
 
-- [ ] Alimente variate pentru un corp sănătos: vitamine și iod <sub>`1-educatie-sanatate-tipuri-alimente`</sub>
-- [ ] Termenul de valabilitate și păstrarea alimentelor <sub>`1-educatie-sanatate-termen-valabilitate`</sub>
+- [x] Alimente variate pentru un corp sănătos: vitamine și iod <sub>`1-educatie-sanatate-tipuri-alimente`</sub> → 🎬 `opt1-sanatate-tipuri-alimente`
+- [x] Termenul de valabilitate și păstrarea alimentelor <sub>`1-educatie-sanatate-termen-valabilitate`</sub> → 🎬 `opt1-sanatate-termen-valabilitate`
 
 **Sănătatea reproducerii și a familiei**
 
-- [ ] Eu și familia mea: roluri în familie; fete și băieți <sub>`1-educatie-sanatate-familia`</sub>
+- [x] Eu și familia mea: roluri în familie; fete și băieți <sub>`1-educatie-sanatate-familia`</sub> → 🎬 `opt1-sanatate-familia`
 
 **Consumul și abuzul de substanțe toxice**
 
-- [ ] Substanțe care ne fac rău: le recunosc și le evit <sub>`1-educatie-sanatate-substante-daunatoare`</sub>
+- [x] Substanțe care ne fac rău: le recunosc și le evit <sub>`1-educatie-sanatate-substante-daunatoare`</sub> → 🎬 `opt1-sanatate-substante-daunatoare`
 
 **Accidente, violență, abuz fizic**
 
-- [ ] Cum previn accidentele acasă, la școală și pe stradă <sub>`1-educatie-sanatate-prevenirea-accidentelor`</sub>
-- [ ] Fără violență la școală: drepturile mele și ale colegilor <sub>`1-educatie-sanatate-agresivitate-drepturi`</sub>
+- [x] Cum previn accidentele acasă, la școală și pe stradă <sub>`1-educatie-sanatate-prevenirea-accidentelor`</sub> → 🎬 `opt1-sanatate-prevenirea-accidentelor`
+- [x] Fără violență la școală: drepturile mele și ale colegilor <sub>`1-educatie-sanatate-agresivitate-drepturi`</sub> → 🎬 `opt1-sanatate-agresivitate-drepturi`
 
 ### Clasa I · Ora de fotbal
 
@@ -2149,68 +2149,68 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 ### Clasele CP–II · Start în aventura cunoașterii Universului
 
-0/12 gata · 1 oră/săptămână · [Anexa la OME nr. 4096/22.06.2022 (Monitorul Oficial nr. 670/05.07.2022)](https://spotmedia.ro/wp-content/uploads/2023/02/Ordin-programa-astro-primar.pdf)
+12/12 gata · 1 oră/săptămână · [Anexa la OME nr. 4096/22.06.2022 (Monitorul Oficial nr. 670/05.07.2022)](https://spotmedia.ro/wp-content/uploads/2023/02/Ordin-programa-astro-primar.pdf)
 
 **Timpul**
 
-- [ ] Ziua și noaptea: de ce e întuneric noaptea? <sub>`1-aventura-universului-ziua-si-noaptea`</sub>
-- [ ] Anotimpurile și vremea: cum se adaptează plantele și animalele <sub>`1-aventura-universului-anotimpurile-si-vremea`</sub>
+- [x] Ziua și noaptea: de ce e întuneric noaptea? <sub>`1-aventura-universului-ziua-si-noaptea`</sub> → 🎬 `opt1-univers-zi-noapte`
+- [x] Anotimpurile și vremea: cum se adaptează plantele și animalele <sub>`1-aventura-universului-anotimpurile-si-vremea`</sub> → 🎬 `opt1-univers-anotimpuri-vremea`
 
 **Sistemul Solar**
 
-- [ ] Sistemul Solar: Soarele și planetele <sub>`1-aventura-universului-sistemul-solar`</sub>
-- [ ] Pământul, planeta noastră <sub>`1-aventura-universului-pamantul`</sub>
-- [ ] Luna și fazele ei <sub>`1-aventura-universului-luna`</sub>
+- [x] Sistemul Solar: Soarele și planetele <sub>`1-aventura-universului-sistemul-solar`</sub> → 🎬 `opt1-univers-sistemul-solar`
+- [x] Pământul, planeta noastră <sub>`1-aventura-universului-pamantul`</sub> → 🎬 `opt1-univers-pamantul`
+- [x] Luna și fazele ei <sub>`1-aventura-universului-luna`</sub> → 🎬 `opt1-univers-luna`
 
 **Sunet, lumină**
 
-- [ ] Surse de lumină și poluarea luminoasă <sub>`1-aventura-universului-surse-de-lumina-poluare`</sub>
-- [ ] Cine ajunge primul? Viteza sunetului și viteza luminii <sub>`1-aventura-universului-viteza-sunetului-luminii`</sub>
+- [x] Surse de lumină și poluarea luminoasă <sub>`1-aventura-universului-surse-de-lumina-poluare`</sub> → 🎬 `opt1-univers-lumina-poluare`
+- [x] Cine ajunge primul? Viteza sunetului și viteza luminii <sub>`1-aventura-universului-viteza-sunetului-luminii`</sub> → 🎬 `opt1-univers-sunet-lumina-viteza`
 
 **Viața în spațiu**
 
-- [ ] Ce îi trebuie vieții? Apa, aerul, lumina <sub>`1-aventura-universului-conditiile-vietii`</sub>
-- [ ] Plutind în spațiu: imponderabilitatea și hrana astronauților <sub>`1-aventura-universului-imponderabilitatea`</sub>
+- [x] Ce îi trebuie vieții? Apa, aerul, lumina <sub>`1-aventura-universului-conditiile-vietii`</sub> → 🎬 `opt1-univers-conditiile-vietii`
+- [x] Plutind în spațiu: imponderabilitatea și hrana astronauților <sub>`1-aventura-universului-imponderabilitatea`</sub> → 🎬 `opt1-univers-imponderabilitatea`
 
 **Roboți în spațiu**
 
-- [ ] Sateliți artificiali și rachete <sub>`1-aventura-universului-sateliti-si-rachete`</sub>
-- [ ] Stația Spațială Internațională <sub>`1-aventura-universului-statia-spatiala`</sub>
+- [x] Sateliți artificiali și rachete <sub>`1-aventura-universului-sateliti-si-rachete`</sub> → 🎬 `opt1-univers-sateliti-rachete`
+- [x] Stația Spațială Internațională <sub>`1-aventura-universului-statia-spatiala`</sub> → 🎬 `opt1-univers-statia-spatiala`
 
 **Vreau să fiu astronaut!**
 
-- [ ] Vreau să fiu astronaut! Astronaut, cosmonaut, taikonaut, costumul și meseriile spațiale <sub>`1-aventura-universului-vreau-sa-fiu-astronaut`</sub>
+- [x] Vreau să fiu astronaut! Astronaut, cosmonaut, taikonaut, costumul și meseriile spațiale <sub>`1-aventura-universului-vreau-sa-fiu-astronaut`</sub> → 🎬 `opt1-univers-astronaut`
 
 ### Clasa a II-a · Comunicare relațională
 
-0/12 gata · 1 oră/săptămână · [Anexa nr. 1 la OME nr. 4165/05.04.2024](https://cdn.edupedu.ro/wp-content/uploads/2024/04/ordinul-ministrului-Educatiei-nr.-4.165-din-5-aprilie-2024.pdf)
+12/12 gata · 1 oră/săptămână · [Anexa nr. 1 la OME nr. 4165/05.04.2024](https://cdn.edupedu.ro/wp-content/uploads/2024/04/ordinul-ministrului-Educatiei-nr.-4.165-din-5-aprilie-2024.pdf)
 
 **Ce este comunicarea relațională? Instrumente, reguli și tehnici de bază**
 
-- [ ] Ce este comunicarea relațională? Comunicarea verbală și nonverbală <sub>`2-comunicare-relationala-ce-este-comunicarea-relationala`</sub>
-- [ ] Bastonul cuvântului și regula celor 3 C <sub>`2-comunicare-relationala-bastonul-cuvantului`</sub>
-- [ ] Mesaje pozitive și negative. Emițătorul și receptorul <sub>`2-comunicare-relationala-mesaje-emitator-receptor`</sub>
-- [ ] Comunicăm online și offline <sub>`2-comunicare-relationala-online-offline`</sub>
+- [x] Ce este comunicarea relațională? Comunicarea verbală și nonverbală <sub>`2-comunicare-relationala-ce-este-comunicarea-relationala`</sub> → 🎬 `opt2-comunicare-verbal-nonverbal`
+- [x] Bastonul cuvântului și regula celor 3 C <sub>`2-comunicare-relationala-bastonul-cuvantului`</sub> → 🎬 `opt2-comunicare-bastonul-cuvantului`
+- [x] Mesaje pozitive și negative. Emițătorul și receptorul <sub>`2-comunicare-relationala-mesaje-emitator-receptor`</sub> → 🎬 `opt2-comunicare-emitator-receptor`
+- [x] Comunicăm online și offline <sub>`2-comunicare-relationala-online-offline`</sub> → 🎬 `opt2-comunicare-online-offline`
 
 **Universul meu relațional**
 
-- [ ] Universul meu relațional și rolurile mele: ecusoanele <sub>`2-comunicare-relationala-rolurile-mele`</sub>
-- [ ] Eu și celălalt: persoana nu este comportamentul ei <sub>`2-comunicare-relationala-persoana-si-comportamentul`</sub>
+- [x] Universul meu relațional și rolurile mele: ecusoanele <sub>`2-comunicare-relationala-rolurile-mele`</sub> → 🎬 `opt2-comunicare-rolurile-mele`
+- [x] Eu și celălalt: persoana nu este comportamentul ei <sub>`2-comunicare-relationala-persoana-si-comportamentul`</sub> → 🎬 `opt2-comunicare-persoana-comportament`
 
 **Corpul meu, nevoile și dorințele mele**
 
-- [ ] Nevoile corpului: respirație, hrană, hidratare, somn, mișcare <sub>`2-comunicare-relationala-nevoile-corpului`</sub>
-- [ ] Ce, cum și de ce învăț? Piramida nevoilor <sub>`2-comunicare-relationala-nevoile-de-invatare-maslow`</sub>
-- [ ] Nevoi relaționale și dorințe: carnețelul cu valorizări și cutia dorințelor <sub>`2-comunicare-relationala-nevoi-si-dorinte`</sub>
+- [x] Nevoile corpului: respirație, hrană, hidratare, somn, mișcare <sub>`2-comunicare-relationala-nevoile-corpului`</sub> → 🎬 `opt2-comunicare-nevoile-corpului`
+- [x] Ce, cum și de ce învăț? Piramida nevoilor <sub>`2-comunicare-relationala-nevoile-de-invatare-maslow`</sub> → 🎬 `opt2-comunicare-ce-cum-invat`
+- [x] Nevoi relaționale și dorințe: carnețelul cu valorizări și cutia dorințelor <sub>`2-comunicare-relationala-nevoi-si-dorinte`</sub> → 🎬 `opt2-comunicare-nevoi-dorinte`
 
 **Cum mă comport eu și cum se comportă ceilalți?**
 
-- [ ] Comportamentele mele și ale celorlalți. Gândurile și emoțiile din spatele lor <sub>`2-comunicare-relationala-tipuri-de-comportamente`</sub>
-- [ ] Situația-problemă: tu ce ai fi spus? <sub>`2-comunicare-relationala-situatia-problema`</sub>
+- [x] Comportamentele mele și ale celorlalți. Gândurile și emoțiile din spatele lor <sub>`2-comunicare-relationala-tipuri-de-comportamente`</sub> → 🎬 `opt2-comunicare-comportamente`
+- [x] Situația-problemă: tu ce ai fi spus? <sub>`2-comunicare-relationala-situatia-problema`</sub> → 🎬 `opt2-comunicare-situatia-problema`
 
 **Eu, actorul în societate**
 
-- [ ] Eu, actorul în societate: devin ceea ce fac, sunt, gândesc <sub>`2-comunicare-relationala-eu-actorul-in-societate`</sub>
+- [x] Eu, actorul în societate: devin ceea ce fac, sunt, gândesc <sub>`2-comunicare-relationala-eu-actorul-in-societate`</sub> → 🎬 `opt2-comunicare-actor-in-societate`
 
 ### Clasa a II-a · Educație nutrițională
 
@@ -2882,3 +2882,103 @@ Lecții animate care nu au încă `programa` completat (sau sunt în afara progr
 - `sah-piesele` — Piesele de șah (Clasa a II-a, sah)
 - `siguranta-112` — Urgențe: sun la 112 (Clasa a II-a, siguranta)
 - `traditii-iarna` — Obiceiuri de iarnă (Clasa a II-a, traditii)
+
+## Publicate fără voci
+
+- `opt0-nutritie-alimente-spalate`
+- `opt0-nutritie-bucataria`
+- `opt0-nutritie-carne-peste-oua`
+- `opt0-nutritie-dulciuri-bauturi`
+- `opt0-nutritie-hidratarea`
+- `opt0-nutritie-la-masa`
+- `opt0-nutritie-lactate-paine`
+- `opt0-nutritie-legume-fructe`
+- `opt0-nutritie-maini-dinti`
+- `opt0-nutritie-mancare-miscare`
+- `opt0-nutritie-mancare-somn`
+- `opt0-nutritie-mesele-zilei`
+- `opt0-nutritie-piramida`
+- `opt0-nutritie-preparate-simple`
+- `opt0-sunete-cantece-copii`
+- `opt0-sunete-caracter`
+- `opt0-sunete-ecoul`
+- `opt0-sunete-instrumente`
+- `opt0-sunete-jucarii`
+- `opt0-sunete-lung-scurt`
+- `opt0-sunete-natura`
+- `opt0-sunete-percutia`
+- `opt0-sunete-poveste`
+- `opt0-sunete-ritmuri-grup`
+- `opt0-sunete-sus-jos`
+- `opt0-sunete-tare-incet`
+- `opt0-sunete-vocea-mea`
+- `opt0-sunete-vocile`
+- `opt1-nutritie-alergeni`
+- `opt1-nutritie-bucataria`
+- `opt1-nutritie-cereale-legume`
+- `opt1-nutritie-fara-risipa`
+- `opt1-nutritie-fierbem-coacem`
+- `opt1-nutritie-igiena-ambalaj`
+- `opt1-nutritie-la-masa`
+- `opt1-nutritie-local-sezon`
+- `opt1-nutritie-masa-echilibrata`
+- `opt1-nutritie-pentru-invatat`
+- `opt1-nutritie-peste-oua-lactate`
+- `opt1-nutritie-piramida`
+- `opt1-nutritie-sport-somn`
+- `opt1-nutritie-zahar-bauturi`
+- `opt1-rutier-drumul-public`
+- `opt1-rutier-indicatoare-marcaje`
+- `opt1-rutier-locuri-nesigure`
+- `opt1-rutier-participantii`
+- `opt1-rutier-pe-trotuar`
+- `opt1-rutier-pericole-drum-scoala`
+- `opt1-rutier-pieton-prevazator`
+- `opt1-rutier-politete`
+- `opt1-rutier-semaforul`
+- `opt1-rutier-traversarea`
+- `opt1-sanatate-agresivitate-drepturi`
+- `opt1-sanatate-boli-lipsa-igiena`
+- `opt1-sanatate-corp-haine-incaltaminte`
+- `opt1-sanatate-corpul-uman`
+- `opt1-sanatate-crestem`
+- `opt1-sanatate-diferiti-la-fel`
+- `opt1-sanatate-dintii`
+- `opt1-sanatate-emotiile`
+- `opt1-sanatate-eu-si-ceilalti`
+- `opt1-sanatate-familia`
+- `opt1-sanatate-gripa-viroze`
+- `opt1-sanatate-ma-ingrijesc-singur`
+- `opt1-sanatate-maini-unghii-par`
+- `opt1-sanatate-mediu-curat`
+- `opt1-sanatate-organele-de-simt`
+- `opt1-sanatate-prevenirea-accidentelor`
+- `opt1-sanatate-programul-zilei`
+- `opt1-sanatate-sanatos-bolnav`
+- `opt1-sanatate-substante-daunatoare`
+- `opt1-sanatate-termen-valabilitate`
+- `opt1-sanatate-tipuri-alimente`
+- `opt1-univers-anotimpuri-vremea`
+- `opt1-univers-astronaut`
+- `opt1-univers-conditiile-vietii`
+- `opt1-univers-imponderabilitatea`
+- `opt1-univers-lumina-poluare`
+- `opt1-univers-luna`
+- `opt1-univers-pamantul`
+- `opt1-univers-sateliti-rachete`
+- `opt1-univers-sistemul-solar`
+- `opt1-univers-statia-spatiala`
+- `opt1-univers-sunet-lumina-viteza`
+- `opt1-univers-zi-noapte`
+- `opt2-comunicare-actor-in-societate`
+- `opt2-comunicare-bastonul-cuvantului`
+- `opt2-comunicare-ce-cum-invat`
+- `opt2-comunicare-comportamente`
+- `opt2-comunicare-emitator-receptor`
+- `opt2-comunicare-nevoi-dorinte`
+- `opt2-comunicare-nevoile-corpului`
+- `opt2-comunicare-online-offline`
+- `opt2-comunicare-persoana-comportament`
+- `opt2-comunicare-rolurile-mele`
+- `opt2-comunicare-situatia-problema`
+- `opt2-comunicare-verbal-nonverbal`

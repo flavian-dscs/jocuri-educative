@@ -1,0 +1,1634 @@
+{
+ "id": "0-romana-spunem-intrebam-ne-miram",
+ "titlu": "Spunem, întrebăm, ne bucurăm: același mesaj cu altă intonație",
+ "clasa": 0,
+ "materie": "romana",
+ "usor": [
+  [
+   "„Vine bunica?” Ce facem?",
+   "întrebăm",
+   [
+    "spunem",
+    "ne bucurăm"
+   ],
+   "Vocea urcă: întrebăm.",
+   "👵"
+  ],
+  [
+   "„Am câștigat!” Ce facem?",
+   "ne bucurăm",
+   [
+    "întrebăm",
+    "spunem"
+   ],
+   "Spunem cu bucurie.",
+   "🏆"
+  ],
+  [
+   "„Pisica doarme.” Ce facem?",
+   "spunem",
+   [
+    "întrebăm",
+    "ne bucurăm"
+   ],
+   "Doar spunem, liniștit.",
+   "🐱"
+  ],
+  [
+   "„Unde e mingea?” Ce facem?",
+   "întrebăm",
+   [
+    "spunem",
+    "ne bucurăm"
+   ],
+   "Vrem să aflăm: întrebăm.",
+   "⚽"
+  ],
+  [
+   "„Ce frumos ninge!” Ce facem?",
+   "ne bucurăm",
+   [
+    "spunem",
+    "întrebăm"
+   ],
+   "Ne bucurăm de zăpadă.",
+   "❄️"
+  ],
+  [
+   "„Eu am un frate.” Ce facem?",
+   "spunem",
+   [
+    "întrebăm",
+    "ne bucurăm"
+   ],
+   "Doar spunem ceva.",
+   "👦"
+  ],
+  [
+   "„Mergem în parc?” Ce facem?",
+   "întrebăm",
+   [
+    "ne bucurăm",
+    "spunem"
+   ],
+   "Vocea urcă la sfârșit: întrebăm.",
+   "🌳"
+  ],
+  [
+   "„Ura, e ziua mea!” Ce facem?",
+   "ne bucurăm",
+   [
+    "spunem",
+    "întrebăm"
+   ],
+   "Ura! arată bucurie.",
+   "🎂"
+  ],
+  [
+   "„Soarele strălucește.” Ce facem?",
+   "spunem",
+   [
+    "ne bucurăm",
+    "întrebăm"
+   ],
+   "Spunem liniștit.",
+   "☀️"
+  ],
+  [
+   "„Plouă?” Ce facem?",
+   "întrebăm",
+   [
+    "spunem",
+    "ne bucurăm"
+   ],
+   "Vocea urcă: întrebăm.",
+   "🌧️"
+  ],
+  [
+   "„Plouă.” Ce facem?",
+   "spunem",
+   [
+    "întrebăm",
+    "ne bucurăm"
+   ],
+   "Vocea coboară: spunem.",
+   "🌧️"
+  ],
+  [
+   "„Plouă! Florile au apă!” Ce facem?",
+   "ne bucurăm",
+   [
+    "spunem",
+    "întrebăm"
+   ],
+   "Spunem cu bucurie.",
+   "🌸"
+  ],
+  [
+   "„Mama gătește.” Ce facem?",
+   "spunem",
+   [
+    "întrebăm",
+    "ne bucurăm"
+   ],
+   "Doar spunem ce face mama.",
+   "👩"
+  ],
+  [
+   "„Cine a venit?” Ce facem?",
+   "întrebăm",
+   [
+    "spunem",
+    "ne bucurăm"
+   ],
+   "Vrem să aflăm cine: întrebăm.",
+   "🚪"
+  ],
+  [
+   "„Bravo, am reușit!” Ce facem?",
+   "ne bucurăm",
+   [
+    "întrebăm",
+    "spunem"
+   ],
+   "Bravo! arată bucurie.",
+   "🎉"
+  ],
+  [
+   "„Câinele latră.” Ce facem?",
+   "spunem",
+   [
+    "întrebăm",
+    "ne bucurăm"
+   ],
+   "Spunem ce face câinele.",
+   "🐶"
+  ],
+  [
+   "„Ce faci?” Ce facem?",
+   "întrebăm",
+   [
+    "spunem",
+    "ne bucurăm"
+   ],
+   "Vrem să aflăm: întrebăm.",
+   "❓"
+  ],
+  [
+   "„Vine Moș Crăciun!” Ce facem?",
+   "ne bucurăm",
+   [
+    "spunem",
+    "întrebăm"
+   ],
+   "Ne bucurăm mult.",
+   "🎅"
+  ],
+  [
+   "„Eu am șase ani.” Ce facem?",
+   "spunem",
+   [
+    "ne bucurăm",
+    "întrebăm"
+   ],
+   "Doar spunem vârsta.",
+   "🎂"
+  ],
+  [
+   "„Câți ani ai?” Ce facem?",
+   "întrebăm",
+   [
+    "spunem",
+    "ne bucurăm"
+   ],
+   "Vrem să aflăm vârsta.",
+   "🎂"
+  ],
+  [
+   "„Am primit un cățel!” Ce facem?",
+   "ne bucurăm",
+   [
+    "spunem",
+    "întrebăm"
+   ],
+   "E o mare bucurie.",
+   "🐶"
+  ],
+  [
+   "„Afară e frig.” Ce facem?",
+   "spunem",
+   [
+    "întrebăm",
+    "ne bucurăm"
+   ],
+   "Spunem cum e afară.",
+   "🥶"
+  ],
+  [
+   "„E frig afară?” Ce facem?",
+   "întrebăm",
+   [
+    "spunem",
+    "ne bucurăm"
+   ],
+   "Vocea urcă: întrebăm.",
+   "🥶"
+  ],
+  [
+   "„Ce zăpadă mare!” Ce facem?",
+   "ne mirăm",
+   [
+    "spunem",
+    "întrebăm"
+   ],
+   "Ne mirăm, cu putere în glas.",
+   "⛄"
+  ],
+  [
+   "Ce semn punem când doar spunem ceva?",
+   "punctul",
+   [
+    "semnul întrebării",
+    "semnul exclamării"
+   ],
+   "Când spunem, punem punct.",
+   "⏺️"
+  ],
+  [
+   "Ce semn punem când întrebăm?",
+   "semnul întrebării",
+   [
+    "punctul",
+    "semnul exclamării"
+   ],
+   "Când întrebăm, punem semnul întrebării.",
+   "❓"
+  ],
+  [
+   "Ce semn punem când ne bucurăm?",
+   "semnul exclamării",
+   [
+    "punctul",
+    "semnul întrebării"
+   ],
+   "Bucuria are semnul exclamării.",
+   "❗"
+  ],
+  [
+   "Ce facem când la sfârșit e semnul întrebării?",
+   "întrebăm",
+   [
+    "spunem",
+    "ne bucurăm"
+   ],
+   "Semnul întrebării: întrebăm.",
+   "❓"
+  ],
+  [
+   "Ce facem când la sfârșit e punct?",
+   "spunem",
+   [
+    "întrebăm",
+    "ne bucurăm"
+   ],
+   "Punctul: spunem liniștit.",
+   "⏺️"
+  ],
+  [
+   "Ce facem când la sfârșit e semnul exclamării?",
+   "ne bucurăm",
+   [
+    "spunem",
+    "întrebăm"
+   ],
+   "Semnul exclamării: ne bucurăm sau ne mirăm.",
+   "❗"
+  ],
+  [
+   "Cum e vocea când întrebăm?",
+   "urcă la sfârșit",
+   [
+    "e foarte joasă",
+    "tace"
+   ],
+   "Când întrebăm, vocea urcă.",
+   "📈"
+  ],
+  [
+   "Cum e vocea când doar spunem?",
+   "liniștită",
+   [
+    "strigă",
+    "urcă mult"
+   ],
+   "Vocea e liniștită și coboară.",
+   "📉"
+  ],
+  [
+   "Cum e vocea când ne bucurăm?",
+   "puternică",
+   [
+    "tristă",
+    "în șoaptă"
+   ],
+   "Bucuria are putere în glas.",
+   "😄"
+  ],
+  [
+   "Cum vorbim în bibliotecă?",
+   "încet",
+   [
+    "tare",
+    "strigând"
+   ],
+   "La bibliotecă vorbim încet.",
+   "📚"
+  ],
+  [
+   "Cum vorbim când bebelușul doarme?",
+   "în șoaptă",
+   [
+    "tare",
+    "strigând"
+   ],
+   "Șoptim ca să nu-l trezim.",
+   "👶"
+  ],
+  [
+   "Cum vorbim pe terenul de joacă, departe de prieten?",
+   "tare",
+   [
+    "în șoaptă",
+    "foarte încet"
+   ],
+   "Prietenul e departe: vorbim tare.",
+   "🛝"
+  ],
+  [
+   "Cum spunem o poezie la serbare?",
+   "tare și rar",
+   [
+    "în șoaptă",
+    "foarte repede"
+   ],
+   "Tare și rar, să înțeleagă toți.",
+   "🎤"
+  ],
+  [
+   "„Unde e pisica?” este o întrebare.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Vrem să aflăm unde e.",
+   "🐱"
+  ],
+  [
+   "„Ura, am câștigat!” spune cu bucurie.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Ura arată bucurie.",
+   "🏆"
+  ],
+  [
+   "„Pisica doarme.” este o întrebare.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Doar spunem: pisica doarme.",
+   "🐱"
+  ],
+  [
+   "Când întrebăm, vocea urcă la sfârșit.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Vocea urcă: întrebăm.",
+   "📈"
+  ],
+  [
+   "La bibliotecă strigăm tare.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "La bibliotecă vorbim încet.",
+   "📚"
+  ],
+  [
+   "Când ne bucurăm, vorbim cu putere în glas.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Bucuria se aude în glas.",
+   "😄"
+  ],
+  [
+   "„Ce bine!” Ce facem?",
+   "ne bucurăm",
+   [
+    "întrebăm",
+    "spunem"
+   ],
+   "Ce bine! arată bucurie.",
+   "😄"
+  ],
+  [
+   "„Ce zi frumoasă!” Ce facem?",
+   "ne bucurăm",
+   [
+    "întrebăm",
+    "spunem"
+   ],
+   "Ne bucurăm de ziua frumoasă.",
+   "🌞"
+  ],
+  [
+   "„Vrei un măr?” Ce facem?",
+   "întrebăm",
+   [
+    "spunem",
+    "ne bucurăm"
+   ],
+   "Vrem să aflăm dacă vrea.",
+   "🍎"
+  ],
+  [
+   "„Am un măr.” Ce facem?",
+   "spunem",
+   [
+    "întrebăm",
+    "ne bucurăm"
+   ],
+   "Doar spunem ce avem.",
+   "🍎"
+  ],
+  [
+   "„Ce măr mare!” Ce facem?",
+   "ne mirăm",
+   [
+    "spunem",
+    "întrebăm"
+   ],
+   "Ne mirăm de mărul mare.",
+   "🍎"
+  ],
+  [
+   "„Unde mergem?” Ce facem?",
+   "întrebăm",
+   [
+    "spunem",
+    "ne bucurăm"
+   ],
+   "Vrem să aflăm locul.",
+   "🗺️"
+  ],
+  [
+   "„Mergem la mare!” Ce facem?",
+   "ne bucurăm",
+   [
+    "întrebăm",
+    "spunem"
+   ],
+   "E o veste bună: ne bucurăm.",
+   "🏖️"
+  ],
+  [
+   "„Mergem la școală.” Ce facem?",
+   "spunem",
+   [
+    "întrebăm",
+    "ne bucurăm"
+   ],
+   "Doar spunem unde mergem.",
+   "🏫"
+  ],
+  [
+   "„Ai văzut-o pe Ana?” Ce facem?",
+   "întrebăm",
+   [
+    "spunem",
+    "ne bucurăm"
+   ],
+   "Vrem să aflăm.",
+   "👧"
+  ],
+  [
+   "„Ana a venit!” Ce facem?",
+   "ne bucurăm",
+   [
+    "întrebăm",
+    "spunem"
+   ],
+   "Ne bucurăm că a venit.",
+   "👧"
+  ],
+  [
+   "„Ana citește.” Ce facem?",
+   "spunem",
+   [
+    "întrebăm",
+    "ne bucurăm"
+   ],
+   "Doar spunem ce face Ana.",
+   "📖"
+  ],
+  [
+   "Câte semne învățăm: punct, semnul întrebării, semnul exclamării?",
+   "trei",
+   [
+    "două",
+    "patru"
+   ],
+   "Punct, întrebare, exclamare: trei.",
+   "❓"
+  ]
+ ],
+ "normal": [
+  [
+   "„Of, s-a rupt creionul!” Cum ne simțim?",
+   "supărați",
+   [
+    "bucuroși",
+    "liniștiți"
+   ],
+   "Of! arată supărare.",
+   "✏️"
+  ],
+  [
+   "„Vai, ce cadou frumos!” Cum ne simțim?",
+   "bucuroși",
+   [
+    "supărați",
+    "obosiți"
+   ],
+   "Ne bucurăm de cadou.",
+   "🎁"
+  ],
+  [
+   "„Iar plouă!” spus cu necaz. Cum ne simțim?",
+   "supărați",
+   [
+    "bucuroși",
+    "mirați"
+   ],
+   "Iar plouă, spus cu necaz: supărare.",
+   "🌧️"
+  ],
+  [
+   "„Ura, ninge!” Cum ne simțim?",
+   "bucuroși",
+   [
+    "supărați",
+    "triști"
+   ],
+   "Ura! arată bucurie.",
+   "❄️"
+  ],
+  [
+   "„Of, am pierdut mingea!” Cum ne simțim?",
+   "supărați",
+   [
+    "bucuroși",
+    "veseli"
+   ],
+   "Of! arată supărare.",
+   "⚽"
+  ],
+  [
+   "„Ce mare e elefantul!” Ce facem?",
+   "ne mirăm",
+   [
+    "întrebăm",
+    "spunem"
+   ],
+   "Ne mirăm de cât e de mare.",
+   "🐘"
+  ],
+  [
+   "„Cât de mare e elefantul?” Ce facem?",
+   "întrebăm",
+   [
+    "ne mirăm",
+    "spunem"
+   ],
+   "Vrem să aflăm cât e de mare.",
+   "🐘"
+  ],
+  [
+   "„Elefantul e mare.” Ce facem?",
+   "spunem",
+   [
+    "ne mirăm",
+    "întrebăm"
+   ],
+   "Doar spunem, liniștit.",
+   "🐘"
+  ],
+  [
+   "Ce semn punem la sfârșit? „Cine a mâncat plăcinta”",
+   "semnul întrebării",
+   [
+    "punctul",
+    "semnul exclamării"
+   ],
+   "Cine? este o întrebare.",
+   "🥧"
+  ],
+  [
+   "Ce semn punem la sfârșit? „Bunica a făcut plăcintă”",
+   "punctul",
+   [
+    "semnul întrebării",
+    "semnul exclamării"
+   ],
+   "Doar spunem: punct.",
+   "🥧"
+  ],
+  [
+   "Ce semn punem la sfârșit? „Ura, avem plăcintă”",
+   "semnul exclamării",
+   [
+    "punctul",
+    "semnul întrebării"
+   ],
+   "Ura! arată bucurie.",
+   "🥧"
+  ],
+  [
+   "Ce semn punem la sfârșit? „Unde ai fost”",
+   "semnul întrebării",
+   [
+    "punctul",
+    "semnul exclamării"
+   ],
+   "Unde? este o întrebare.",
+   "❓"
+  ],
+  [
+   "Ce semn punem la sfârșit? „Am fost la bunici”",
+   "punctul",
+   [
+    "semnul exclamării",
+    "semnul întrebării"
+   ],
+   "Doar spunem: punct.",
+   "⏺️"
+  ],
+  [
+   "Ce semn punem la sfârșit? „Bravo, ai reușit”",
+   "semnul exclamării",
+   [
+    "punctul",
+    "semnul întrebării"
+   ],
+   "Bravo arată bucurie.",
+   "❗"
+  ],
+  [
+   "Ce semn punem la sfârșit? „Când vine vacanța”",
+   "semnul întrebării",
+   [
+    "punctul",
+    "semnul exclamării"
+   ],
+   "Când? este o întrebare.",
+   "❓"
+  ],
+  [
+   "Ce semn punem la sfârșit? „Mâine e vacanță”",
+   "punctul",
+   [
+    "semnul întrebării",
+    "semnul exclamării"
+   ],
+   "Doar spunem: punct.",
+   "⏺️"
+  ],
+  [
+   "Care propoziție este o întrebare?",
+   "Ai o minge?",
+   [
+    "Am o minge.",
+    "Ce minge frumoasă!"
+   ],
+   "Ai o minge? cere un răspuns.",
+   "⚽"
+  ],
+  [
+   "Care propoziție arată bucurie?",
+   "Ura, am o minge!",
+   [
+    "Am o minge.",
+    "Ai o minge?"
+   ],
+   "Ura! arată bucurie.",
+   "⚽"
+  ],
+  [
+   "Care propoziție doar spune ceva?",
+   "Am o minge.",
+   [
+    "Ai o minge?",
+    "Ura, o minge!"
+   ],
+   "Spunem liniștit: punct.",
+   "⚽"
+  ],
+  [
+   "Care propoziție este o întrebare?",
+   "Vine tata?",
+   [
+    "Vine tata.",
+    "Vine tata!"
+   ],
+   "Vocea urcă: întrebăm.",
+   "👨"
+  ],
+  [
+   "Care propoziție arată bucurie?",
+   "Vine tata!",
+   [
+    "Vine tata?",
+    "Vine tata."
+   ],
+   "Cu bucurie: semnul exclamării.",
+   "👨"
+  ],
+  [
+   "Care propoziție doar spune ceva?",
+   "Vine tata.",
+   [
+    "Vine tata?",
+    "Vine tata!"
+   ],
+   "Punctul: doar spunem.",
+   "👨"
+  ],
+  [
+   "La ce semn vocea urcă la sfârșit?",
+   "semnul întrebării",
+   [
+    "punctul",
+    "semnul exclamării"
+   ],
+   "Când întrebăm, vocea urcă.",
+   "📈"
+  ],
+  [
+   "La ce semn vocea coboară, liniștită?",
+   "punctul",
+   [
+    "semnul întrebării",
+    "semnul exclamării"
+   ],
+   "La punct, vocea coboară.",
+   "📉"
+  ],
+  [
+   "La ce semn vocea e puternică, plină de bucurie?",
+   "semnul exclamării",
+   [
+    "punctul",
+    "semnul întrebării"
+   ],
+   "Exclamarea are putere în glas.",
+   "❗"
+  ],
+  [
+   "Cum vorbim la spital?",
+   "încet",
+   [
+    "tare",
+    "strigând"
+   ],
+   "La spital, oamenii se odihnesc.",
+   "🏥"
+  ],
+  [
+   "Cum strigăm după ajutor?",
+   "tare",
+   [
+    "în șoaptă",
+    "foarte încet"
+   ],
+   "Când avem nevoie de ajutor, strigăm tare.",
+   "🆘"
+  ],
+  [
+   "Cum spunem un secret prietenului?",
+   "în șoaptă",
+   [
+    "strigând",
+    "tare"
+   ],
+   "Secretele se spun în șoaptă.",
+   "🤫"
+  ],
+  [
+   "Cum citim o poveste celor mici?",
+   "rar și clar",
+   [
+    "foarte repede",
+    "în șoaptă"
+   ],
+   "Rar și clar, ca să înțeleagă.",
+   "📖"
+  ],
+  [
+   "Cum vorbim când cineva e departe, în curte?",
+   "tare",
+   [
+    "în șoaptă",
+    "foarte încet"
+   ],
+   "Ca să ne audă, vorbim tare.",
+   "🏡"
+  ],
+  [
+   "Cum vorbim în clasă, când răspundem?",
+   "tare și clar",
+   [
+    "strigând",
+    "în șoaptă"
+   ],
+   "Tare și clar, să ne audă toți.",
+   "🏫"
+  ],
+  [
+   "De ce vorbim încet la bibliotecă?",
+   "ca să nu-i deranjăm pe alții",
+   [
+    "ca să cântăm",
+    "ca să ne certăm"
+   ],
+   "Alții citesc acolo.",
+   "📚"
+  ],
+  [
+   "Ce schimbăm ca să întrebăm în loc să spunem?",
+   "vocea",
+   [
+    "cuvintele toate",
+    "numele"
+   ],
+   "Aceleași cuvinte, altă voce.",
+   "🗣️"
+  ],
+  [
+   "„Ai terminat?” Cum e vocea la sfârșit?",
+   "urcă",
+   [
+    "coboară",
+    "tace"
+   ],
+   "Întrebăm: vocea urcă.",
+   "📈"
+  ],
+  [
+   "„Am terminat.” Cum e vocea la sfârșit?",
+   "coboară",
+   [
+    "urcă",
+    "strigă"
+   ],
+   "Spunem: vocea coboară.",
+   "📉"
+  ],
+  [
+   "„Am terminat!” Cum ne simțim?",
+   "bucuroși",
+   [
+    "supărați",
+    "triști"
+   ],
+   "Am terminat! cu bucurie.",
+   "🎉"
+  ],
+  [
+   "Ce înseamnă să vorbim rar?",
+   "încet, fără grabă",
+   [
+    "foarte repede",
+    "în șoaptă"
+   ],
+   "Rar înseamnă fără grabă.",
+   "🐢"
+  ],
+  [
+   "Ce înseamnă să vorbim repede?",
+   "cu grabă",
+   [
+    "fără grabă",
+    "în șoaptă"
+   ],
+   "Repede înseamnă cu grabă.",
+   "🐇"
+  ],
+  [
+   "Cum spunem „Mulțumesc!” cuiva?",
+   "cu voce caldă",
+   [
+    "strigând supărați",
+    "în șoaptă, întorși"
+   ],
+   "Mulțumim cu voce caldă și zâmbet.",
+   "🙏"
+  ],
+  [
+   "„Of, am pierdut mingea!” arată supărare.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Of! arată supărare.",
+   "⚽"
+  ],
+  [
+   "„Plouă?” și „Plouă.” se spun la fel.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Una întreabă, alta spune.",
+   "🌧️"
+  ],
+  [
+   "Un secret se spune în șoaptă.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Șoptim ca să audă doar prietenul.",
+   "🤫"
+  ],
+  [
+   "La punct, vocea urcă.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "La punct, vocea coboară.",
+   "⏺️"
+  ],
+  [
+   "Același mesaj poate fi spus, întrebat sau strigat cu bucurie.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Se schimbă doar vocea.",
+   "🗣️"
+  ],
+  [
+   "La spital vorbim tare.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "La spital vorbim încet.",
+   "🏥"
+  ],
+  [
+   "„Ce rece e apa!” Ce facem?",
+   "ne mirăm",
+   [
+    "întrebăm",
+    "spunem"
+   ],
+   "Ne mirăm de apa rece.",
+   "💧"
+  ],
+  [
+   "„E rece apa?” Ce facem?",
+   "întrebăm",
+   [
+    "ne mirăm",
+    "spunem"
+   ],
+   "Vrem să aflăm.",
+   "💧"
+  ],
+  [
+   "„Apa e rece.” Ce facem?",
+   "spunem",
+   [
+    "ne mirăm",
+    "întrebăm"
+   ],
+   "Doar spunem.",
+   "💧"
+  ],
+  [
+   "„Ce ai în ghiozdan?” Ce facem?",
+   "întrebăm",
+   [
+    "spunem",
+    "ne bucurăm"
+   ],
+   "Vrem să aflăm ce are.",
+   "🎒"
+  ],
+  [
+   "„Am o carte nouă!” Ce facem?",
+   "ne bucurăm",
+   [
+    "întrebăm",
+    "ne supărăm"
+   ],
+   "Cartea nouă ne bucură.",
+   "📕"
+  ],
+  [
+   "„Of, mi-am uitat caietul!” Ce facem?",
+   "ne supărăm",
+   [
+    "ne bucurăm",
+    "întrebăm"
+   ],
+   "Of! arată necaz.",
+   "📓"
+  ],
+  [
+   "„Cine vrea să se joace?” Ce facem?",
+   "întrebăm",
+   [
+    "spunem",
+    "ne supărăm"
+   ],
+   "Cine? este o întrebare.",
+   "🧸"
+  ]
+ ],
+ "greu": [
+  [
+   "Vrei să afli dacă plouă. Cum spui?",
+   "Plouă?",
+   [
+    "Plouă.",
+    "Plouă!"
+   ],
+   "Întrebăm: vocea urcă.",
+   "🌧️"
+  ],
+  [
+   "Vrei să spui doar că plouă. Cum spui?",
+   "Plouă.",
+   [
+    "Plouă?",
+    "Plouă!"
+   ],
+   "Spunem: punct, voce liniștită.",
+   "🌧️"
+  ],
+  [
+   "Te bucuri că plouă și florile au apă. Cum spui?",
+   "Plouă!",
+   [
+    "Plouă?",
+    "Plouă."
+   ],
+   "Bucuria: semnul exclamării.",
+   "🌸"
+  ],
+  [
+   "Vrei să afli dacă vine mama. Cum spui?",
+   "Vine mama?",
+   [
+    "Vine mama.",
+    "Vine mama!"
+   ],
+   "Întrebăm: semnul întrebării.",
+   "👩"
+  ],
+  [
+   "Te bucuri mult că vine mama. Cum spui?",
+   "Vine mama!",
+   [
+    "Vine mama?",
+    "Vine mama."
+   ],
+   "Bucuria: semnul exclamării.",
+   "👩"
+  ],
+  [
+   "Doar anunți că vine mama. Cum spui?",
+   "Vine mama.",
+   [
+    "Vine mama?",
+    "Vine mama!"
+   ],
+   "Doar spunem: punct.",
+   "👩"
+  ],
+  [
+   "Vrei să afli dacă e gata masa. Cum spui?",
+   "E gata masa?",
+   [
+    "E gata masa.",
+    "E gata masa!"
+   ],
+   "Întrebăm, vocea urcă.",
+   "🍽️"
+  ],
+  [
+   "Ești bucuros că e gata masa. Cum spui?",
+   "E gata masa!",
+   [
+    "E gata masa?",
+    "E gata masa."
+   ],
+   "Bucuria: exclamare.",
+   "🍽️"
+  ],
+  [
+   "Ce e diferit între „Ninge.” și „Ninge?”",
+   "vocea",
+   [
+    "cuvântul",
+    "culoarea"
+   ],
+   "Cuvântul e același, se schimbă vocea.",
+   "❄️"
+  ],
+  [
+   "Ce e la fel în „Ninge.”, „Ninge?” și „Ninge!”?",
+   "cuvântul",
+   [
+    "semnul",
+    "vocea"
+   ],
+   "Același cuvânt, spus altfel.",
+   "❄️"
+  ],
+  [
+   "Câte feluri de a spune „Ninge” am învățat?",
+   "trei",
+   [
+    "unu",
+    "două"
+   ],
+   "Spunem, întrebăm, ne bucurăm: trei.",
+   "❄️"
+  ],
+  [
+   "Cum spune Ioana, supărată, că s-a rupt jucăria?",
+   "Of, s-a rupt!",
+   [
+    "S-a rupt?",
+    "Ura, s-a rupt!"
+   ],
+   "Of! arată supărare.",
+   "🧸"
+  ],
+  [
+   "Cum spune Radu, mirat, că a văzut un arici?",
+   "Uite, un arici!",
+   [
+    "Uite un arici?",
+    "Un arici."
+   ],
+   "Mirarea are semnul exclamării.",
+   "🦔"
+  ],
+  [
+   "Cum întreabă Mara unde e pisica?",
+   "Unde e pisica?",
+   [
+    "Pisica e aici.",
+    "Ce pisică!"
+   ],
+   "Unde? cere un răspuns.",
+   "🐱"
+  ],
+  [
+   "Care propoziție NU este o întrebare?",
+   "Ce frumos cântă!",
+   [
+    "Cine cântă?",
+    "Cântă cineva?"
+   ],
+   "Ce frumos cântă! arată mirare.",
+   "🎵"
+  ],
+  [
+   "Care propoziție NU arată bucurie?",
+   "Plec acasă.",
+   [
+    "Ura, plec acasă!",
+    "Ce bine, plec acasă!"
+   ],
+   "Plec acasă. doar spune.",
+   "🏠"
+  ],
+  [
+   "Care propoziție NU doar spune ceva?",
+   "Ai temele făcute?",
+   [
+    "Am temele făcute.",
+    "Temele sunt grele."
+   ],
+   "Ai temele făcute? este o întrebare.",
+   "📓"
+  ],
+  [
+   "Care propoziție arată supărare?",
+   "Of, iar am greșit!",
+   [
+    "Ura, am reușit!",
+    "Am scris tema."
+   ],
+   "Of! arată supărare.",
+   "✏️"
+  ],
+  [
+   "Care propoziție arată mirare?",
+   "Ce mare e luna azi!",
+   [
+    "Luna e pe cer.",
+    "Unde e luna?"
+   ],
+   "Ne mirăm, cu exclamare.",
+   "🌕"
+  ],
+  [
+   "Ce semn punem după „Vai, ce surpriză”?",
+   "semnul exclamării",
+   [
+    "semnul întrebării",
+    "punctul"
+   ],
+   "Vai! arată mirare.",
+   "🎁"
+  ],
+  [
+   "Ce semn punem după „Ți-a plăcut surpriza”?",
+   "semnul întrebării",
+   [
+    "punctul",
+    "semnul exclamării"
+   ],
+   "Vrem să aflăm: întrebăm.",
+   "🎁"
+  ],
+  [
+   "Ce semn punem după „Surpriza e în cutie”?",
+   "punctul",
+   [
+    "semnul întrebării",
+    "semnul exclamării"
+   ],
+   "Doar spunem.",
+   "🎁"
+  ],
+  [
+   "Ce semn punem după „De ce plângi”?",
+   "semnul întrebării",
+   [
+    "punctul",
+    "semnul exclamării"
+   ],
+   "De ce? este o întrebare.",
+   "😢"
+  ],
+  [
+   "Ce semn punem după „Bebelușul plânge”?",
+   "punctul",
+   [
+    "semnul exclamării",
+    "semnul întrebării"
+   ],
+   "Doar spunem ce face.",
+   "👶"
+  ],
+  [
+   "Ce semn punem după „Ce mult am râs”?",
+   "semnul exclamării",
+   [
+    "semnul întrebării",
+    "punctul"
+   ],
+   "Ne bucurăm, cu putere în glas.",
+   "😂"
+  ],
+  [
+   "Dan spune „Mergem la film” cu vocea urcând la sfârșit. Ce face?",
+   "întreabă",
+   [
+    "spune",
+    "se supără"
+   ],
+   "Vocea urcă: întreabă.",
+   "🎬"
+  ],
+  [
+   "Ana spune „Mergem la film” cu bucurie mare. Ce semn punem?",
+   "semnul exclamării",
+   [
+    "punctul",
+    "semnul întrebării"
+   ],
+   "Bucuria: semnul exclamării.",
+   "🎬"
+  ],
+  [
+   "Matei spune „Mergem la film” liniștit. Ce semn punem?",
+   "punctul",
+   [
+    "semnul exclamării",
+    "semnul întrebării"
+   ],
+   "Liniștit: punct.",
+   "🎬"
+  ],
+  [
+   "Bebelușul doarme, iar tu vrei să-i spui ceva mamei. Cum vorbești?",
+   "în șoaptă",
+   [
+    "tare",
+    "strigând"
+   ],
+   "Șoptim ca să nu-l trezim.",
+   "👶"
+  ],
+  [
+   "Prietenul e în celălalt capăt al curții. Cum îl chemi?",
+   "tare",
+   [
+    "în șoaptă",
+    "foarte încet"
+   ],
+   "E departe: vorbim tare.",
+   "📢"
+  ],
+  [
+   "Spui o poezie în fața clasei. Cum o spui?",
+   "tare, rar și clar",
+   [
+    "repede și încet",
+    "în șoaptă"
+   ],
+   "Să audă și să înțeleagă toți.",
+   "🎤"
+  ],
+  [
+   "Bunicul aude mai greu. Cum îi vorbești?",
+   "mai tare și rar",
+   [
+    "în șoaptă",
+    "foarte repede"
+   ],
+   "Bunicul înțelege mai bine așa.",
+   "👴"
+  ],
+  [
+   "Ești la teatru, în timpul spectacolului. Cum vorbești?",
+   "nu vorbesc",
+   [
+    "tare",
+    "strigând"
+   ],
+   "La spectacol stăm în liniște.",
+   "🎭"
+  ],
+  [
+   "Ce greșește Bogdan? Strigă în bibliotecă.",
+   "deranjează pe cei care citesc",
+   [
+    "citește",
+    "vorbește încet"
+   ],
+   "La bibliotecă vorbim încet.",
+   "📚"
+  ],
+  [
+   "Ce greșește Irina? Spune poezia foarte repede.",
+   "nu se înțelege",
+   [
+    "vorbește clar",
+    "e rară"
+   ],
+   "Poezia se spune rar și clar.",
+   "🎤"
+  ],
+  [
+   "Ce greșește Andrei? Vorbește în șoaptă când răspunde la tablă.",
+   "nu-l aude clasa",
+   [
+    "strigă",
+    "vorbește clar"
+   ],
+   "La tablă vorbim tare și clar.",
+   "🏫"
+  ],
+  [
+   "Ce schimbăm când vrem să fim auziți de departe?",
+   "volumul vocii",
+   [
+    "cuvintele",
+    "numele"
+   ],
+   "Vorbim mai tare.",
+   "🔊"
+  ],
+  [
+   "Ce schimbăm când vrem să fim înțeleși mai ușor?",
+   "vorbim mai rar",
+   [
+    "vorbim mai repede",
+    "tăcem"
+   ],
+   "Rar înseamnă mai clar.",
+   "🐢"
+  ],
+  [
+   "Colega spune: „Am luat premiul!” Tu ce simți pentru ea?",
+   "bucurie",
+   [
+    "supărare",
+    "frică"
+   ],
+   "Ne bucurăm pentru prieteni.",
+   "🏅"
+  ],
+  [
+   "Colegul spune: „Of, am căzut!” Ce îi spui?",
+   "Te-ai lovit?",
+   [
+    "Ura!",
+    "Ce bine!"
+   ],
+   "Întrebăm cu grijă.",
+   "🩹"
+  ],
+  [
+   "Fratele spune: „Ce tort mare!” Ce face el?",
+   "se miră",
+   [
+    "întreabă",
+    "se supără"
+   ],
+   "Ce tort mare! arată mirare.",
+   "🎂"
+  ],
+  [
+   "Sora spune: „Unde e tortul?” Ce face ea?",
+   "întreabă",
+   [
+    "se miră",
+    "se bucură"
+   ],
+   "Unde? este o întrebare.",
+   "🎂"
+  ],
+  [
+   "Tata spune: „Tortul e în frigider.” Ce face el?",
+   "spune",
+   [
+    "întreabă",
+    "se supără"
+   ],
+   "Doar spune, liniștit.",
+   "🎂"
+  ],
+  [
+   "Mama spune: „Of, s-a ars tortul!” Ce face ea?",
+   "se supără",
+   [
+    "se bucură",
+    "întreabă"
+   ],
+   "Of! arată necaz.",
+   "🎂"
+  ],
+  [
+   "Ce cuvânt arată, de obicei, bucurie?",
+   "ura",
+   [
+    "of",
+    "unde"
+   ],
+   "Ura! spunem când ne bucurăm.",
+   "🎉"
+  ],
+  [
+   "Ce cuvânt arată, de obicei, supărare?",
+   "of",
+   [
+    "ura",
+    "bravo"
+   ],
+   "Of! spunem când ne supărăm.",
+   "😞"
+  ],
+  [
+   "Ce cuvânt începe, de obicei, o întrebare?",
+   "cine",
+   [
+    "ura",
+    "of"
+   ],
+   "Cine? începe o întrebare.",
+   "❓"
+  ],
+  [
+   "Ce cuvânt începe, de obicei, o întrebare?",
+   "unde",
+   [
+    "bravo",
+    "vai"
+   ],
+   "Unde? începe o întrebare.",
+   "❓"
+  ],
+  [
+   "„Bravo, ai câștigat!” se spune cu vocea tristă.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Se spune cu bucurie.",
+   "🏆"
+  ],
+  [
+   "„Cine a sunat?” se termină cu semnul întrebării.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Cine? este o întrebare.",
+   "❓"
+  ],
+  [
+   "„Of, am pierdut!” se termină cu punct.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Se termină cu semnul exclamării.",
+   "❗"
+  ],
+  [
+   "Bunicului care aude greu îi vorbim mai tare și rar.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Așa ne înțelege mai ușor.",
+   "👴"
+  ],
+  [
+   "La teatru, în timpul spectacolului, strigăm.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Stăm în liniște.",
+   "🎭"
+  ],
+  [
+   "„Ce frumos!” arată mirare sau bucurie.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Exclamarea arată bucurie, mirare.",
+   "❗"
+  ],
+  [
+   "Ce semn arată ca un cârlig cu un punct jos?",
+   "semnul întrebării",
+   [
+    "punctul",
+    "semnul exclamării"
+   ],
+   "Semnul întrebării are un cârlig și un punct.",
+   "❓"
+  ],
+  [
+   "Ce semn este doar un punct mic?",
+   "punctul",
+   [
+    "semnul întrebării",
+    "semnul exclamării"
+   ],
+   "Punctul e un singur punct mic.",
+   "⏺️"
+  ],
+  [
+   "Ce semn arată ca o liniuță cu un punct jos?",
+   "semnul exclamării",
+   [
+    "semnul întrebării",
+    "punctul"
+   ],
+   "Semnul exclamării e o liniuță și un punct.",
+   "❗"
+  ]
+ ]
+}

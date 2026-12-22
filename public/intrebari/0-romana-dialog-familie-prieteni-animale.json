@@ -1,0 +1,1724 @@
+{
+ "id": "0-romana-dialog-familie-prieteni-animale",
+ "titlu": "Dialog despre familie, prieteni și animale",
+ "clasa": 0,
+ "materie": "romana",
+ "usor": [
+  [
+   "Cine este mama mamei tale?",
+   "bunica",
+   [
+    "sora",
+    "mătușa"
+   ],
+   "Mama mamei este bunica.",
+   "👵"
+  ],
+  [
+   "Cine este tatăl tatălui tău?",
+   "bunicul",
+   [
+    "fratele",
+    "vărul"
+   ],
+   "Tatăl tatălui este bunicul.",
+   "👴"
+  ],
+  [
+   "Cine este tatăl mamei tale?",
+   "bunicul",
+   [
+    "unchiul",
+    "fratele"
+   ],
+   "Părinții mamei sunt bunicii.",
+   "👴"
+  ],
+  [
+   "Cine este mama tatălui tău?",
+   "bunica",
+   [
+    "mătușa",
+    "sora"
+   ],
+   "Părinții tatălui sunt bunicii.",
+   "👵"
+  ],
+  [
+   "Un băiat din familia ta, copil al părinților tăi, este...",
+   "fratele",
+   [
+    "bunicul",
+    "tata"
+   ],
+   "Copiii acelorași părinți sunt frați.",
+   "👦"
+  ],
+  [
+   "O fată din familia ta, copil al părinților tăi, este...",
+   "sora",
+   [
+    "mama",
+    "bunica"
+   ],
+   "Copiii acelorași părinți sunt frați și surori.",
+   "👧"
+  ],
+  [
+   "Cum îi spunem tatălui cu drag?",
+   "tăticul",
+   [
+    "bunicuța",
+    "frățiorul"
+   ],
+   "Tăticul este tata, spus cu drag.",
+   "👨"
+  ],
+  [
+   "Cum îi spunem mamei cu drag?",
+   "mămica",
+   [
+    "surioara",
+    "bunicul"
+   ],
+   "Mămica este mama, spusă cu drag.",
+   "👩"
+  ],
+  [
+   "Mama și tata sunt...",
+   "părinții",
+   [
+    "frații",
+    "prietenii"
+   ],
+   "Mama și tata sunt părinții.",
+   "👩👨"
+  ],
+  [
+   "Bunicul și bunica sunt...",
+   "bunicii",
+   [
+    "frații",
+    "vecinii"
+   ],
+   "Bunicul și bunica sunt bunicii.",
+   "👴👵"
+  ],
+  [
+   "Ce întrebare pui ca să afli numele unui copil?",
+   "Cum te cheamă?",
+   [
+    "Cât e ceasul?",
+    "Unde e mingea?"
+   ],
+   "Numele îl aflăm întrebând: Cum te cheamă?",
+   "🧒"
+  ],
+  [
+   "Ce întrebare pui ca să afli vârsta unui copil?",
+   "Câți ani ai?",
+   [
+    "Cum te cheamă?",
+    "Ce mănânci?"
+   ],
+   "Vârsta o aflăm întrebând: Câți ani ai?",
+   "🎂"
+  ],
+  [
+   "Ce spui când îl întâlnești pe prietenul tău?",
+   "Bună!",
+   [
+    "La revedere!",
+    "Noapte bună!"
+   ],
+   "Când ne întâlnim, salutăm: Bună!",
+   "👋"
+  ],
+  [
+   "Ce spui când pleci de la prietenul tău?",
+   "La revedere!",
+   [
+    "Bună dimineața!",
+    "Poftă bună!"
+   ],
+   "Când plecăm, spunem: La revedere!",
+   "👋"
+  ],
+  [
+   "Ce spui când prietenul îți dă o jucărie?",
+   "Mulțumesc!",
+   [
+    "Pleacă!",
+    "Nu!"
+   ],
+   "Când primim ceva, spunem mulțumesc.",
+   "🧸"
+  ],
+  [
+   "Ascultă: Ham-ham! Ce animal face așa?",
+   "cățelul",
+   [
+    "pisica",
+    "vaca"
+   ],
+   "Cățelul face ham-ham.",
+   "🐶"
+  ],
+  [
+   "Ascultă: Miau! Ce animal face așa?",
+   "pisica",
+   [
+    "cățelul",
+    "rața"
+   ],
+   "Pisica face miau.",
+   "🐱"
+  ],
+  [
+   "Ce animal ține un copil acasă, într-un acvariu?",
+   "peștișorul",
+   [
+    "vaca",
+    "ursul"
+   ],
+   "Peștișorul trăiește în acvariu.",
+   "🐠"
+  ],
+  [
+   "Ce animal de companie toarce?",
+   "pisica",
+   [
+    "peștișorul",
+    "papagalul"
+   ],
+   "Pisica toarce când e mulțumită.",
+   "🐱"
+  ],
+  [
+   "Ce animal de companie latră?",
+   "cățelul",
+   [
+    "pisica",
+    "hamsterul"
+   ],
+   "Cățelul latră: ham-ham!",
+   "🐶"
+  ],
+  [
+   "Ce bea pisica cu plăcere?",
+   "lapte",
+   [
+    "suc",
+    "ceai"
+   ],
+   "Pisicilor le place laptele.",
+   "🥛"
+  ],
+  [
+   "Ce roade cățelul cu plăcere?",
+   "un os",
+   [
+    "o carte",
+    "o lingură"
+   ],
+   "Cățelul roade un os.",
+   "🦴"
+  ],
+  [
+   "Unde trăiește peștișorul de acasă?",
+   "în acvariu",
+   [
+    "în cușcă",
+    "pe canapea"
+   ],
+   "Peștișorul înoată în acvariu.",
+   "🐠"
+  ],
+  [
+   "Ce animal de companie are pene și cântă?",
+   "papagalul",
+   [
+    "hamsterul",
+    "cățelul"
+   ],
+   "Papagalul are pene și cântă.",
+   "🦜"
+  ],
+  [
+   "Ce animal mic are obrajii plini cu semințe?",
+   "hamsterul",
+   [
+    "peștișorul",
+    "cățelul"
+   ],
+   "Hamsterul își umple obrajii cu semințe.",
+   "🐹"
+  ],
+  [
+   "Câți membri sunt aici? 👩👨👧",
+   "trei",
+   [
+    "doi",
+    "patru"
+   ],
+   "Mama, tata și fetița: trei.",
+   "👩👨👧"
+  ],
+  [
+   "Câți frați sunt aici? 👦👦",
+   "doi",
+   [
+    "trei",
+    "unu"
+   ],
+   "Sunt doi frați.",
+   "👦👦"
+  ],
+  [
+   "Ana spune: „Prietena mea se numește Ioana.” Cum se numește prietena?",
+   "Ioana",
+   [
+    "Ana",
+    "Maria"
+   ],
+   "Ana a spus: Ioana.",
+   "👧"
+  ],
+  [
+   "Matei spune: „Am un cățel.” Ce animal are Matei?",
+   "un cățel",
+   [
+    "o pisică",
+    "un pește"
+   ],
+   "Matei are un cățel.",
+   "🐶"
+  ],
+  [
+   "Ioana spune: „Am o pisică.” Ce animal are Ioana?",
+   "o pisică",
+   [
+    "un cățel",
+    "un hamster"
+   ],
+   "Ioana are o pisică.",
+   "🐱"
+  ],
+  [
+   "Cine are grijă de tine acasă?",
+   "părinții",
+   [
+    "vecinii",
+    "colegii"
+   ],
+   "Părinții au grijă de copii.",
+   "🏠"
+  ],
+  [
+   "Cu cine te joci în pauză?",
+   "cu prietenii",
+   [
+    "cu bunicul",
+    "cu doctorul"
+   ],
+   "În pauză ne jucăm cu prietenii.",
+   "🧒👧"
+  ],
+  [
+   "Pe cine întrebi: Ce ți-a plăcut azi la școală?",
+   "pe un coleg",
+   [
+    "pe pisică",
+    "pe pește"
+   ],
+   "Întrebăm un coleg, el poate răspunde.",
+   "🏫"
+  ],
+  [
+   "Cine e prietenul tău?",
+   "un copil drag",
+   [
+    "un străin",
+    "o jucărie"
+   ],
+   "Prietenul este un copil drag, cu care te joci.",
+   "💛"
+  ],
+  [
+   "Care este un animal de companie?",
+   "pisica",
+   [
+    "lupul",
+    "ursul"
+   ],
+   "Pisica trăiește în casă, cu noi.",
+   "🐱"
+  ],
+  [
+   "Care este un animal de companie?",
+   "cățelul",
+   [
+    "vulpea",
+    "leul"
+   ],
+   "Cățelul trăiește lângă oameni.",
+   "🐶"
+  ],
+  [
+   "Care este un membru al familiei?",
+   "bunica",
+   [
+    "colegul",
+    "vecinul"
+   ],
+   "Bunica face parte din familie.",
+   "👵"
+  ],
+  [
+   "Care este un membru al familiei?",
+   "fratele",
+   [
+    "învățătorul",
+    "poștașul"
+   ],
+   "Fratele face parte din familie.",
+   "👦"
+  ],
+  [
+   "Cum se cheamă fratele mic, spus cu drag?",
+   "frățiorul",
+   [
+    "bunicuțul",
+    "tăticul"
+   ],
+   "Fratele mic e frățiorul.",
+   "👶"
+  ],
+  [
+   "Cum se cheamă sora mică, spusă cu drag?",
+   "surioara",
+   [
+    "mămica",
+    "bunica"
+   ],
+   "Sora mică e surioara.",
+   "👶"
+  ],
+  [
+   "Ce îi spui bunicii dimineața?",
+   "Bună dimineața!",
+   [
+    "Noapte bună!",
+    "Pa!"
+   ],
+   "Dimineața spunem: Bună dimineața!",
+   "🌅"
+  ],
+  [
+   "Ce îi spui mamei seara, la culcare?",
+   "Noapte bună!",
+   [
+    "Bună dimineața!",
+    "Poftă bună!"
+   ],
+   "Seara, la culcare, spunem: Noapte bună!",
+   "🌙"
+  ],
+  [
+   "Ce animal se plimbă cu tine în lesă?",
+   "cățelul",
+   [
+    "peștișorul",
+    "papagalul"
+   ],
+   "Cățelul se plimbă în lesă.",
+   "🐕"
+  ],
+  [
+   "Mama mamei este bunica.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Părinții mamei sunt bunicii.",
+   "👵"
+  ],
+  [
+   "Pisica face ham-ham.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Pisica face miau.",
+   "🐱"
+  ],
+  [
+   "Cățelul este un animal de companie.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Cățelul trăiește lângă noi, acasă.",
+   "🐶"
+  ],
+  [
+   "Prietenul se salută cu „La revedere” când vine.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Când vine, spunem Bună!",
+   "👋"
+  ],
+  [
+   "Ca să aflăm numele, întrebăm: Cum te cheamă?",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Așa aflăm numele cuiva.",
+   "🧒"
+  ],
+  [
+   "Peștișorul trăiește în cușcă.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Peștișorul trăiește în acvariu.",
+   "🐠"
+  ],
+  [
+   "Ce întrebare pui ca să afli ce animal are prietenul?",
+   "Ai un animal?",
+   [
+    "Câți ani ai?",
+    "Unde stai?"
+   ],
+   "Întrebăm: Ai un animal?",
+   "🐾"
+  ],
+  [
+   "Ce face cățelul când e bucuros?",
+   "dă din coadă",
+   [
+    "toarce",
+    "cântă"
+   ],
+   "Cățelul bucuros dă din coadă.",
+   "🐕"
+  ],
+  [
+   "Ce face pisica când e mulțumită?",
+   "toarce",
+   [
+    "latră",
+    "ciripește"
+   ],
+   "Pisica mulțumită toarce.",
+   "🐈"
+  ],
+  [
+   "Cine îți citește povești seara?",
+   "mama",
+   [
+    "colegul",
+    "vânzătorul"
+   ],
+   "Mama citește povești seara.",
+   "📖"
+  ],
+  [
+   "Ce mănâncă iepurașul de casă?",
+   "morcovi",
+   [
+    "oase",
+    "pește"
+   ],
+   "Iepurașul mănâncă morcovi.",
+   "🐰"
+  ],
+  [
+   "Câte animale sunt? 🐶🐱🐹",
+   "trei",
+   [
+    "două",
+    "patru"
+   ],
+   "Cățel, pisică, hamster: trei.",
+   "🐶🐱🐹"
+  ],
+  [
+   "Câți bunici sunt? 👴👵",
+   "doi",
+   [
+    "unu",
+    "trei"
+   ],
+   "Bunicul și bunica: doi.",
+   "👴👵"
+  ]
+ ],
+ "normal": [
+  [
+   "Cine este fratele mamei tale?",
+   "unchiul",
+   [
+    "bunicul",
+    "vărul"
+   ],
+   "Fratele mamei este unchiul.",
+   "👨"
+  ],
+  [
+   "Cine este sora tatălui tău?",
+   "mătușa",
+   [
+    "bunica",
+    "sora"
+   ],
+   "Sora tatălui este mătușa.",
+   "👩"
+  ],
+  [
+   "Cine este sora mamei tale?",
+   "mătușa",
+   [
+    "bunica",
+    "verișoara"
+   ],
+   "Sora mamei este mătușa.",
+   "👩"
+  ],
+  [
+   "Cine este fratele tatălui tău?",
+   "unchiul",
+   [
+    "bunicul",
+    "fratele"
+   ],
+   "Fratele tatălui este unchiul.",
+   "👨"
+  ],
+  [
+   "Fiul mamei tale, în afară de tine, este...",
+   "fratele tău",
+   [
+    "bunicul tău",
+    "vecinul tău"
+   ],
+   "Fiul mamei tale este fratele tău.",
+   "👦"
+  ],
+  [
+   "Fiica tatălui tău, în afară de tine, este...",
+   "sora ta",
+   [
+    "mătușa ta",
+    "bunica ta"
+   ],
+   "Fiica tatălui tău este sora ta.",
+   "👧"
+  ],
+  [
+   "Cine sunt părinții mamei tale?",
+   "bunicii",
+   [
+    "unchii",
+    "frații"
+   ],
+   "Părinții mamei sunt bunicii.",
+   "👴👵"
+  ],
+  [
+   "Copilul unchiului tău este...",
+   "vărul tău",
+   [
+    "fratele tău",
+    "bunicul tău"
+   ],
+   "Copiii unchilor sunt verii noștri.",
+   "🧒"
+  ],
+  [
+   "Care e un răspuns cu propoziție întreagă?",
+   "Mă numesc Ana.",
+   [
+    "Ana.",
+    "Da."
+   ],
+   "Propoziția întreagă spune totul: Mă numesc Ana.",
+   "👧"
+  ],
+  [
+   "Care e un răspuns cu propoziție întreagă?",
+   "Am șase ani.",
+   [
+    "Șase.",
+    "Mulți."
+   ],
+   "Răspundem întreg: Am șase ani.",
+   "🎂"
+  ],
+  [
+   "Care e un răspuns cu propoziție întreagă?",
+   "Pisica mea se numește Mițu.",
+   [
+    "Mițu.",
+    "Pisică."
+   ],
+   "Spunem tot: Pisica mea se numește Mițu.",
+   "🐱"
+  ],
+  [
+   "Care e un răspuns cu propoziție întreagă?",
+   "Îmi place să desenez.",
+   [
+    "Desen.",
+    "Da."
+   ],
+   "Spunem tot: Îmi place să desenez.",
+   "🖍️"
+  ],
+  [
+   "Ce întrebi ca să afli ce îi place prietenului?",
+   "Ce îți place să faci?",
+   [
+    "Cât e ceasul?",
+    "Unde e strada?"
+   ],
+   "Așa aflăm ce îi place: Ce îți place să faci?",
+   "💛"
+  ],
+  [
+   "Ce întrebi ca să afli unde locuiește prietenul?",
+   "Unde locuiești?",
+   [
+    "Câți ani ai?",
+    "Ce mănânci?"
+   ],
+   "Locul îl aflăm cu: Unde?",
+   "🏠"
+  ],
+  [
+   "Ce întrebi ca să afli cum îl cheamă pe cățel?",
+   "Cum îl cheamă?",
+   [
+    "Ce culoare are?",
+    "Cât e de mare?"
+   ],
+   "Numele îl aflăm: Cum îl cheamă?",
+   "🐶"
+  ],
+  [
+   "Ce întrebi ca să afli câți frați are colegul?",
+   "Câți frați ai?",
+   [
+    "Cum te cheamă?",
+    "Unde e banca?"
+   ],
+   "Numărul îl aflăm cu: Câți?",
+   "👦👦"
+  ],
+  [
+   "Răspunsul este: „Mă numesc Radu.” Care a fost întrebarea?",
+   "Cum te cheamă?",
+   [
+    "Câți ani ai?",
+    "Unde stai?"
+   ],
+   "La Cum te cheamă? spunem numele.",
+   "👦"
+  ],
+  [
+   "Răspunsul este: „Am șapte ani.” Care a fost întrebarea?",
+   "Câți ani ai?",
+   [
+    "Cum te cheamă?",
+    "Ce îți place?"
+   ],
+   "La Câți ani ai? spunem vârsta.",
+   "🎂"
+  ],
+  [
+   "Răspunsul este: „Am un hamster.” Care a fost întrebarea?",
+   "Ce animal ai?",
+   [
+    "Câți ani ai?",
+    "Unde e școala?"
+   ],
+   "Am răspuns despre animal.",
+   "🐹"
+  ],
+  [
+   "Răspunsul este: „Îmi place să cânt.” Care a fost întrebarea?",
+   "Ce îți place să faci?",
+   [
+    "Cum te cheamă?",
+    "Unde locuiești?"
+   ],
+   "Am răspuns ce îmi place.",
+   "🎤"
+  ],
+  [
+   "Răspunsul este: „Locuiesc la bloc.” Care a fost întrebarea?",
+   "Unde locuiești?",
+   [
+    "Câți ani ai?",
+    "Ce animal ai?"
+   ],
+   "Am răspuns unde locuiesc.",
+   "🏢"
+  ],
+  [
+   "Răspunsul este: „Pisica mea e albă.” Care a fost întrebarea?",
+   "Ce culoare are pisica?",
+   [
+    "Cum o cheamă?",
+    "Ce mănâncă?"
+   ],
+   "Am spus culoarea pisicii.",
+   "🐈"
+  ],
+  [
+   "Care propoziție spune ceva despre un animal?",
+   "Cățelul aleargă după minge.",
+   [
+    "Mama gătește.",
+    "Eu desenez."
+   ],
+   "Cățelul este animalul.",
+   "🐶"
+  ],
+  [
+   "Care propoziție spune ceva despre un prieten?",
+   "Prietenul meu e vesel.",
+   [
+    "Plouă afară.",
+    "Masa e mare."
+   ],
+   "E vorba despre prieten.",
+   "🧒"
+  ],
+  [
+   "Care propoziție spune ceva despre familie?",
+   "Bunica face plăcinte.",
+   [
+    "Pisica doarme.",
+    "Soarele strălucește."
+   ],
+   "Bunica face parte din familie.",
+   "👵"
+  ],
+  [
+   "Care propoziție spune ceva despre familie?",
+   "Tata repară bicicleta.",
+   [
+    "Pasărea zboară.",
+    "Câinele latră."
+   ],
+   "Tata face parte din familie.",
+   "👨"
+  ],
+  [
+   "Care propoziție spune ceva despre un animal?",
+   "Papagalul vorbește.",
+   [
+    "Fratele citește.",
+    "Bunicul doarme."
+   ],
+   "Papagalul este animalul.",
+   "🦜"
+  ],
+  [
+   "Ce întrebi politicos ca să te joci cu un copil?",
+   "Vrei să ne jucăm?",
+   [
+    "Dă-mi mingea!",
+    "Pleacă de aici!"
+   ],
+   "Întrebăm frumos: Vrei să ne jucăm?",
+   "⚽"
+  ],
+  [
+   "Colegul tău e trist. Ce îl întrebi?",
+   "Ce s-a întâmplat?",
+   [
+    "Cât e ceasul?",
+    "Ce culoare ai?"
+   ],
+   "Arătăm grijă: Ce s-a întâmplat?",
+   "😢"
+  ],
+  [
+   "Ce faci când prietenul îți vorbește?",
+   "îl asculți",
+   [
+    "pleci",
+    "strigi"
+   ],
+   "Într-un dialog, ascultăm pe rând.",
+   "👂"
+  ],
+  [
+   "Când răspunzi într-un dialog?",
+   "după ce termină celălalt",
+   [
+    "în timp ce vorbește",
+    "niciodată"
+   ],
+   "Vorbim pe rând, nu ne întrerupem.",
+   "💬"
+  ],
+  [
+   "Ce înseamnă un dialog?",
+   "vorbim pe rând",
+   [
+    "vorbim toți odată",
+    "tăcem toți"
+   ],
+   "În dialog, unul întreabă, altul răspunde.",
+   "💬"
+  ],
+  [
+   "Ce simte cățelul când dă din coadă?",
+   "bucurie",
+   [
+    "frică",
+    "somn"
+   ],
+   "Coada care se mișcă arată bucurie.",
+   "🐕"
+  ],
+  [
+   "Cum avem grijă de animalul de companie?",
+   "îi dăm mâncare și apă",
+   [
+    "îl lăsăm flămând",
+    "îl tragem de coadă"
+   ],
+   "Animalul are nevoie de mâncare, apă și blândețe.",
+   "🐾"
+  ],
+  [
+   "Ce animal de companie are nevoie de plimbare zilnică?",
+   "cățelul",
+   [
+    "peștișorul",
+    "hamsterul"
+   ],
+   "Cățelul are nevoie de plimbare.",
+   "🐕"
+  ],
+  [
+   "Ce îi trebuie peștișorului ca să trăiască?",
+   "apă curată",
+   [
+    "un culcuș",
+    "un os"
+   ],
+   "Peștișorul trăiește în apă curată.",
+   "🐠"
+  ],
+  [
+   "Ce mănâncă papagalul?",
+   "semințe",
+   [
+    "oase",
+    "lapte"
+   ],
+   "Papagalul mănâncă semințe.",
+   "🦜"
+  ],
+  [
+   "Bunica Ilinca are o vacă. Ce îi dă vaca?",
+   "lapte",
+   [
+    "ouă",
+    "lână"
+   ],
+   "Vaca ne dă lapte.",
+   "🐄"
+  ],
+  [
+   "Bunicul are găini. Ce îi dau găinile?",
+   "ouă",
+   [
+    "lapte",
+    "lână"
+   ],
+   "Găinile ne dau ouă.",
+   "🐔"
+  ],
+  [
+   "Ce animal păzește curtea bunicilor?",
+   "câinele",
+   [
+    "pisica",
+    "găina"
+   ],
+   "Câinele păzește curtea.",
+   "🐕"
+  ],
+  [
+   "Ce animal prinde șoareci în casa bunicilor?",
+   "pisica",
+   [
+    "vaca",
+    "rața"
+   ],
+   "Pisica prinde șoareci.",
+   "🐈"
+  ],
+  [
+   "Mara îi spune lui Dan: „Ce faci?” Ce poate răspunde Dan?",
+   "Desenez o casă.",
+   [
+    "Pe mâine!",
+    "Mara."
+   ],
+   "Răspundem la întrebare cu o propoziție.",
+   "✏️"
+  ],
+  [
+   "Dan întreabă: „Ai un animal?” Care e cel mai bun răspuns?",
+   "Da, am un cățel.",
+   [
+    "Cățel.",
+    "Pe mâine!"
+   ],
+   "Spunem da și ce animal avem.",
+   "🐶"
+  ],
+  [
+   "Sora ta te întreabă: „Unde e mingea?” Ce răspunzi?",
+   "Mingea e sub pat.",
+   [
+    "Mingea.",
+    "Bună!"
+   ],
+   "Spunem locul, cu propoziție întreagă.",
+   "⚽"
+  ],
+  [
+   "Bunicul te întreabă: „Ce ai învățat azi?” Ce răspunzi?",
+   "Am învățat o poezie.",
+   [
+    "Azi.",
+    "Nimic, pa!"
+   ],
+   "Răspundem frumos, cu propoziție întreagă.",
+   "📖"
+  ],
+  [
+   "Ce cuvânt folosim când îi cerem ceva prietenului?",
+   "te rog",
+   [
+    "pleacă",
+    "gata"
+   ],
+   "Cerem frumos, cu te rog.",
+   "🙏"
+  ],
+  [
+   "Ce spui dacă ai lovit din greșeală un coleg?",
+   "Scuze!",
+   [
+    "Ura!",
+    "Poftim!"
+   ],
+   "Ne cerem iertare: Scuze!",
+   "🙇"
+  ],
+  [
+   "Ce spui când prietenul pleacă în vacanță?",
+   "Drum bun!",
+   [
+    "Poftă bună!",
+    "Noapte bună!"
+   ],
+   "Celui care pleacă îi urăm: Drum bun!",
+   "🚗"
+  ],
+  [
+   "Ce îi spui prietenului de ziua lui?",
+   "La mulți ani!",
+   [
+    "Drum bun!",
+    "Noapte bună!"
+   ],
+   "De ziua cuiva spunem: La mulți ani!",
+   "🎂"
+  ],
+  [
+   "Fratele mamei este unchiul.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Frații părinților sunt unchii.",
+   "👨"
+  ],
+  [
+   "Sora tatălui este bunica.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Sora tatălui este mătușa.",
+   "👩"
+  ],
+  [
+   "Într-un dialog vorbim toți deodată.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "În dialog vorbim pe rând.",
+   "💬"
+  ],
+  [
+   "„Mițu.” este un răspuns cu propoziție întreagă.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Întreg ar fi: Pisica mea se numește Mițu.",
+   "🐱"
+  ],
+  [
+   "Animalul de companie are nevoie de apă.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Toate animalele au nevoie de apă.",
+   "💧"
+  ],
+  [
+   "Bunicii sunt părinții părinților noștri.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Mama și tata au și ei părinți: bunicii.",
+   "👴👵"
+  ],
+  [
+   "Care e un răspuns cu propoziție întreagă?",
+   "Cățelul meu e alb.",
+   [
+    "Alb.",
+    "Cățel."
+   ],
+   "Spunem tot: Cățelul meu e alb.",
+   "🐕"
+  ],
+  [
+   "Care animal NU este de companie?",
+   "lupul",
+   [
+    "pisica",
+    "hamsterul"
+   ],
+   "Lupul trăiește liber, în pădure.",
+   "🐺"
+  ],
+  [
+   "Care NU este membru al familiei?",
+   "vânzătorul",
+   [
+    "bunicul",
+    "sora"
+   ],
+   "Vânzătorul lucrează la magazin.",
+   "🛒"
+  ]
+ ],
+ "greu": [
+  [
+   "Mama mamei tale este bunica. Atunci tu pentru ea ești...",
+   "nepotul ei",
+   [
+    "fratele ei",
+    "tatăl ei"
+   ],
+   "Copilul copilului este nepot.",
+   "👵"
+  ],
+  [
+   "Cine este fiul bunicilor tăi, alt copil decât părinții tăi?",
+   "unchiul",
+   [
+    "vărul",
+    "fratele"
+   ],
+   "Fratele mamei sau al tatălui e unchiul.",
+   "👨"
+  ],
+  [
+   "Copiii mătușii tale sunt...",
+   "verii tăi",
+   [
+    "frații tăi",
+    "nepoții tăi"
+   ],
+   "Copiii unchilor și mătușilor sunt verii.",
+   "🧒👧"
+  ],
+  [
+   "Ana are un frate și o soră. Câți copii sunt în familie?",
+   "trei",
+   [
+    "doi",
+    "patru"
+   ],
+   "Ana, fratele și sora: trei copii.",
+   "👧👦👧"
+  ],
+  [
+   "Radu are doi frați. Câți băieți sunt cu tot cu Radu?",
+   "trei",
+   [
+    "doi",
+    "patru"
+   ],
+   "Doi frați și Radu: trei băieți.",
+   "👦👦👦"
+  ],
+  [
+   "Mihai are o soră, Ioana. Cine este fratele Ioanei?",
+   "Mihai",
+   [
+    "tatăl",
+    "bunicul"
+   ],
+   "Mihai este fratele Ioanei.",
+   "👦👧"
+  ],
+  [
+   "Sora mamei tale are o fetiță. Cine este fetița pentru tine?",
+   "verișoara",
+   [
+    "sora",
+    "mătușa"
+   ],
+   "Copilul mătușii e verișoară.",
+   "👧"
+  ],
+  [
+   "Bunica e mama tatălui. Tatăl e pentru bunica...",
+   "fiul ei",
+   [
+    "fratele ei",
+    "vărul ei"
+   ],
+   "Tatăl e copilul bunicii: fiul ei.",
+   "👨"
+  ],
+  [
+   "Ce întrebare NU e potrivită când cunoști un copil nou?",
+   "Ce cauți aici?",
+   [
+    "Cum te cheamă?",
+    "Vrei să ne jucăm?"
+   ],
+   "Ne purtăm prietenos cu copiii noi.",
+   "🧒"
+  ],
+  [
+   "Care întrebare află ce animal are colegul?",
+   "Ce animal ai acasă?",
+   [
+    "Unde e animalul?",
+    "Cum e vremea?"
+   ],
+   "Întrebăm direct despre animal.",
+   "🐾"
+  ],
+  [
+   "Care întrebare află ce mănâncă iepurașul?",
+   "Ce mănâncă iepurașul?",
+   [
+    "Unde doarme iepurașul?",
+    "Cum îl cheamă?"
+   ],
+   "Întrebarea Ce? află hrana.",
+   "🐰"
+  ],
+  [
+   "Care întrebare află unde doarme pisica?",
+   "Unde doarme pisica?",
+   [
+    "Ce mănâncă pisica?",
+    "Cum e pisica?"
+   ],
+   "Locul îl aflăm cu Unde?",
+   "🐱"
+  ],
+  [
+   "Răspunsul este: „Mergem în parc cu bunicul.” Care a fost întrebarea?",
+   "Unde mergeți?",
+   [
+    "Câți ani ai?",
+    "Ce mănânci?"
+   ],
+   "Am spus locul: în parc.",
+   "🌳"
+  ],
+  [
+   "Răspunsul este: „Ne place să desenăm.” Care a fost întrebarea?",
+   "Ce vă place să faceți?",
+   [
+    "Unde stați?",
+    "Cum vă cheamă?"
+   ],
+   "Am spus ce ne place.",
+   "🖍️"
+  ],
+  [
+   "Răspunsul este: „Cățelul doarme în cușcă.” Care a fost întrebarea?",
+   "Unde doarme cățelul?",
+   [
+    "Ce mănâncă cățelul?",
+    "Cum îl cheamă?"
+   ],
+   "Am spus locul: în cușcă.",
+   "🐕"
+  ],
+  [
+   "Răspunsul este: „Am doi frați.” Care a fost întrebarea?",
+   "Câți frați ai?",
+   [
+    "Câți ani ai?",
+    "Cum îi cheamă?"
+   ],
+   "Am spus câți frați.",
+   "👦👦"
+  ],
+  [
+   "Răspunsul este: „Pentru că mi-e foame.” Care a fost întrebarea?",
+   "De ce mănânci?",
+   [
+    "Ce mănânci?",
+    "Unde mănânci?"
+   ],
+   "La De ce? răspundem cu pentru că.",
+   "🍽️"
+  ],
+  [
+   "Răspunsul este: „Bunica mea se numește Elena.” Care a fost întrebarea?",
+   "Cum o cheamă pe bunica?",
+   [
+    "Câți ani are bunica?",
+    "Unde e bunica?"
+   ],
+   "Am spus numele bunicii.",
+   "👵"
+  ],
+  [
+   "Răspunsul este: „Ne jucăm cu mingea.” Care a fost întrebarea?",
+   "Cu ce vă jucați?",
+   [
+    "Unde vă jucați?",
+    "Când vă jucați?"
+   ],
+   "Am spus cu ce ne jucăm.",
+   "⚽"
+  ],
+  [
+   "Matei spune: „Cățelul meu are o pată neagră.” Ce aflăm?",
+   "cum arată cățelul",
+   [
+    "ce mănâncă cățelul",
+    "unde doarme"
+   ],
+   "O pată neagră spune cum arată.",
+   "🐕"
+  ],
+  [
+   "Ioana spune: „Pisica mea doarme pe pernă.” Ce aflăm?",
+   "unde doarme pisica",
+   [
+    "cum o cheamă",
+    "ce culoare are"
+   ],
+   "Pe pernă spune locul.",
+   "🐈"
+  ],
+  [
+   "Dan spune: „Cu Mihai mă joc fotbal.” Cine e prietenul lui Dan?",
+   "Mihai",
+   [
+    "Dan",
+    "fotbalul"
+   ],
+   "Dan se joacă cu Mihai.",
+   "⚽"
+  ],
+  [
+   "Elena spune: „Bunicul meu are o capră.” Al cui este capra?",
+   "al bunicului",
+   [
+    "al Elenei",
+    "al vecinului"
+   ],
+   "Capra este a bunicului.",
+   "🐐"
+  ],
+  [
+   "Care e cel mai bun răspuns la „Cum e prietena ta?”",
+   "Prietena mea e veselă.",
+   [
+    "Prietena.",
+    "Ioana."
+   ],
+   "Răspundem cum este ea, întreg.",
+   "👧"
+  ],
+  [
+   "Care e cel mai bun răspuns la „Ce face fratele tău?”",
+   "Fratele meu citește.",
+   [
+    "Fratele.",
+    "Da."
+   ],
+   "Spunem ce face, cu propoziție întreagă.",
+   "📖"
+  ],
+  [
+   "Care e cel mai bun răspuns la „Unde e bunica?”",
+   "Bunica e în grădină.",
+   [
+    "Grădină.",
+    "Bunica."
+   ],
+   "Spunem locul, cu propoziție întreagă.",
+   "🌻"
+  ],
+  [
+   "Care e cel mai bun răspuns la „Ce mănâncă hamsterul?”",
+   "Hamsterul mănâncă semințe.",
+   [
+    "Semințe.",
+    "Hamster."
+   ],
+   "Propoziția întreagă e cel mai bun răspuns.",
+   "🐹"
+  ],
+  [
+   "Prietenul spune: „Am căzut și mă doare genunchiul.” Ce întrebi?",
+   "Te pot ajuta?",
+   [
+    "Ce culoare ai?",
+    "Vrei bomboane?"
+   ],
+   "Arătăm grijă și oferim ajutor.",
+   "🩹"
+  ],
+  [
+   "Andrei vorbește, iar Bianca îl întrerupe. Ce ar trebui să facă Bianca?",
+   "să aștepte rândul",
+   [
+    "să strige",
+    "să plece"
+   ],
+   "În dialog așteptăm să ne vină rândul.",
+   "💬"
+  ],
+  [
+   "Ce face un bun prieten?",
+   "te ajută",
+   [
+    "te păcălește",
+    "râde de tine"
+   ],
+   "Prietenul bun ajută.",
+   "🤝"
+  ],
+  [
+   "Ce NU face un bun prieten?",
+   "te lovește",
+   [
+    "te ajută",
+    "se joacă cu tine"
+   ],
+   "Prietenii nu se lovesc.",
+   "🤝"
+  ],
+  [
+   "Cățelul tău scâncește lângă bol. Ce vrea?",
+   "mâncare",
+   [
+    "o carte",
+    "să doarmă"
+   ],
+   "Bolul gol arată că îi e foame.",
+   "🐕"
+  ],
+  [
+   "Pisica stă lângă ușă și miaună. Ce vrea, probabil?",
+   "să iasă",
+   [
+    "să mănânce pește",
+    "să cânte"
+   ],
+   "Stă la ușă: vrea afară.",
+   "🐈"
+  ],
+  [
+   "Ce animal NU poate trăi într-un acvariu?",
+   "pisica",
+   [
+    "peștișorul",
+    "melcul de apă"
+   ],
+   "Pisica nu trăiește în apă.",
+   "🐠"
+  ],
+  [
+   "Care animal trăiește la bunici, la țară, nu în apartament?",
+   "vaca",
+   [
+    "peștișorul",
+    "hamsterul"
+   ],
+   "Vaca stă în grajd, la țară.",
+   "🐄"
+  ],
+  [
+   "Ce trebuie să facă un copil care are un cățel?",
+   "să-l plimbe",
+   [
+    "să-l închidă mereu",
+    "să-l uite"
+   ],
+   "Cățelul are nevoie de plimbare.",
+   "🐕"
+  ],
+  [
+   "Care pereche e greșită?",
+   "sora mamei – unchiul",
+   [
+    "fratele tatălui – unchiul",
+    "mama tatălui – bunica"
+   ],
+   "Sora mamei este mătușa.",
+   "👩"
+  ],
+  [
+   "Care pereche e corectă?",
+   "tatăl mamei – bunicul",
+   [
+    "sora tatălui – vărul",
+    "fratele mamei – bunica"
+   ],
+   "Tatăl mamei este bunicul.",
+   "👴"
+  ],
+  [
+   "Care propoziție vorbește despre prieteni?",
+   "Eu și Ana ne jucăm.",
+   [
+    "Bunica gătește supă.",
+    "Pisica bea lapte."
+   ],
+   "Ana este prietena.",
+   "👧"
+  ],
+  [
+   "Care propoziție vorbește despre un animal de companie?",
+   "Hamsterul meu aleargă în roată.",
+   [
+    "Ursul doarme în bârlog.",
+    "Lupul urlă la lună."
+   ],
+   "Hamsterul trăiește acasă, cu noi.",
+   "🐹"
+  ],
+  [
+   "Care propoziție e o întrebare despre familie?",
+   "Câți frați ai?",
+   [
+    "Am doi frați.",
+    "Fratele meu e mare."
+   ],
+   "Întrebarea se termină cu semnul întrebării.",
+   "❓"
+  ],
+  [
+   "Care propoziție e o întrebare despre animale?",
+   "Ce animal îți place?",
+   [
+    "Îmi plac pisicile.",
+    "Pisica e albă."
+   ],
+   "Întrebarea cere un răspuns.",
+   "❓"
+  ],
+  [
+   "Ce cuvânt lipsește? „Bunica mea ___ plăcinte.”",
+   "face",
+   [
+    "latră",
+    "zboară"
+   ],
+   "Bunica face plăcinte.",
+   "🥧"
+  ],
+  [
+   "Ce cuvânt lipsește? „Cățelul meu ___ după minge.”",
+   "aleargă",
+   [
+    "toarce",
+    "înoată"
+   ],
+   "Cățelul aleargă după minge.",
+   "🐕"
+  ],
+  [
+   "Ce cuvânt lipsește? „Prietena mea ___ frumos.”",
+   "desenează",
+   [
+    "latră",
+    "miaună"
+   ],
+   "Prietena desenează.",
+   "🖍️"
+  ],
+  [
+   "Ce cuvânt lipsește? „Peștișorul ___ în acvariu.”",
+   "înoată",
+   [
+    "zboară",
+    "aleargă"
+   ],
+   "Peștișorul înoată.",
+   "🐠"
+  ],
+  [
+   "Ce cuvânt lipsește? „Tata ___ ziarul.”",
+   "citește",
+   [
+    "miaună",
+    "ciripește"
+   ],
+   "Tata citește.",
+   "📰"
+  ],
+  [
+   "Ce cuvânt lipsește? „Papagalul ___ pe creangă.”",
+   "cântă",
+   [
+    "înoată",
+    "latră"
+   ],
+   "Papagalul cântă.",
+   "🦜"
+  ],
+  [
+   "Bogdan vrea să afle dacă Irina are frați. Ce întreabă?",
+   "Ai frați?",
+   [
+    "Ai ani?",
+    "Ai minge?"
+   ],
+   "Întrebăm direct: Ai frați?",
+   "👦👧"
+  ],
+  [
+   "Colegul nou nu cunoaște pe nimeni. Ce îi spui?",
+   "Vino să ne jucăm!",
+   [
+    "Nu te vreau aici!",
+    "Taci!"
+   ],
+   "Copiii noi sunt bineveniți.",
+   "🤗"
+  ],
+  [
+   "Copiii unchiului sunt frații mei.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Copiii unchiului sunt verii mei.",
+   "🧒"
+  ],
+  [
+   "Tata este fiul bunicilor din partea tatălui.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Bunicii sunt părinții tatălui.",
+   "👨"
+  ],
+  [
+   "„Ne place să desenăm” răspunde la „Ce vă place?”",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Răspunsul spune ce ne place.",
+   "🖍️"
+  ],
+  [
+   "Răspunsul „În parc.” este o propoziție întreagă.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Întreg ar fi: Mergem în parc.",
+   "🌳"
+  ],
+  [
+   "Un bun prieten ascultă când îi vorbești.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Prietenii se ascultă unul pe altul.",
+   "👂"
+  ],
+  [
+   "Mătușa este sora mamei sau a tatălui.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Surorile părinților sunt mătușile noastre.",
+   "👩"
+  ],
+  [
+   "Care întrebare are răspunsul „Mițu”?",
+   "Cum se numește pisica?",
+   [
+    "Câți ani are pisica?",
+    "Ce mănâncă pisica?"
+   ],
+   "Mițu este un nume.",
+   "🐱"
+  ],
+  [
+   "Care întrebare are răspunsul „trei”?",
+   "Câți frați ai?",
+   [
+    "Cum te cheamă?",
+    "Unde stai?"
+   ],
+   "Trei arată câți.",
+   "3️⃣"
+  ],
+  [
+   "Care întrebare are răspunsul „în grădină”?",
+   "Unde e bunicul?",
+   [
+    "Cine e bunicul?",
+    "Ce face bunicul?"
+   ],
+   "În grădină arată un loc.",
+   "🌻"
+  ]
+ ]
+}

@@ -77,7 +77,7 @@ export default [
     id: 'kf1-05', nr: 5, icon: '🌧️', titlu: 'Ploaia din parc',
     panouri: [
       { loc: 'parc-ploaie', actori: [B('bosumflat', 50, 36, 34, { a: 'pluteste' })], text: 'Luni plouă în parc. Doar în parc!' },
-      { loc: 'parc-ploaie', actori: [B('bosumflat', 50, 36, 34, { a: 'pluteste' }), E('📅', 82, 30, 12)], text: 'Marți plouă iar. Și miercuri.' },
+      { loc: 'parc-ploaie', actori: [B('bosumflat', 50, 36, 34, { a: 'pluteste' }), E('🗓️', 82, 30, 12)], text: 'Marți plouă iar. Și miercuri.' },
       { loc: 'oras', actori: [ANA(30, 90, 26), MATEI(50, 90, 26), E('☂️', 40, 62, 18)], text: 'Copiii nu se mai pot juca afară.' },
       { loc: 'oras', actori: [KE('ganditor', 40, 92, 48), Z('mirat', 66, 48, 12, { a: 'pluteste' })], text: 'Kooli se întreabă: „De ce plouă numai în parc?”' },
       { loc: 'cer', actori: [KE('curios', 28, 78, 40, { a: 'zboara' }), B('bosumflat', 70, 62, 44)], text: 'Zboară sus, la Bombănel.' },

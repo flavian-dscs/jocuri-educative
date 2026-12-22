@@ -1,0 +1,1459 @@
+{
+ "id": "0-matematica-comparare-ordonare-0-10",
+ "titlu": "Comparăm și ordonăm numerele de la 0 la 10; vecinii unui număr",
+ "clasa": 0,
+ "materie": "matematica",
+ "usor": [
+  [
+   "Care număr este mai mare: 1 sau 5?",
+   "5",
+   [
+    "1",
+    "sunt egale"
+   ],
+   "Numărând, 5 vine după 1."
+  ],
+  [
+   "Care număr este mai mare: 8 sau 2?",
+   "8",
+   [
+    "2",
+    "sunt egale"
+   ],
+   "Numărând, 8 vine după 2."
+  ],
+  [
+   "Care număr este mai mare: 3 sau 9?",
+   "9",
+   [
+    "3",
+    "sunt egale"
+   ],
+   "Numărând, 9 vine după 3."
+  ],
+  [
+   "Care număr este mai mare: 7 sau 1?",
+   "7",
+   [
+    "1",
+    "sunt egale"
+   ],
+   "Numărând, 7 vine după 1."
+  ],
+  [
+   "Care număr este mai mare: 2 sau 6?",
+   "6",
+   [
+    "2",
+    "sunt egale"
+   ],
+   "Numărând, 6 vine după 2."
+  ],
+  [
+   "Care număr este mai mare: 10 sau 4?",
+   "10",
+   [
+    "4",
+    "sunt egale"
+   ],
+   "Numărând, 10 vine după 4."
+  ],
+  [
+   "Care număr este mai mare: 0 sau 3?",
+   "3",
+   [
+    "0",
+    "sunt egale"
+   ],
+   "Numărând, 3 vine după 0."
+  ],
+  [
+   "Care număr este mai mare: 9 sau 5?",
+   "9",
+   [
+    "5",
+    "sunt egale"
+   ],
+   "Numărând, 9 vine după 5."
+  ],
+  [
+   "Care număr este mai mic: 2 sau 8?",
+   "2",
+   [
+    "8",
+    "sunt egale"
+   ],
+   "2 vine înainte de 8."
+  ],
+  [
+   "Care număr este mai mic: 6 sau 1?",
+   "1",
+   [
+    "6",
+    "sunt egale"
+   ],
+   "1 vine înainte de 6."
+  ],
+  [
+   "Care număr este mai mic: 4 sau 9?",
+   "4",
+   [
+    "9",
+    "sunt egale"
+   ],
+   "4 vine înainte de 9."
+  ],
+  [
+   "Care număr este mai mic: 10 sau 3?",
+   "3",
+   [
+    "10",
+    "sunt egale"
+   ],
+   "3 vine înainte de 10."
+  ],
+  [
+   "Care număr este mai mic: 5 sau 0?",
+   "0",
+   [
+    "5",
+    "sunt egale"
+   ],
+   "0 vine înainte de 5."
+  ],
+  [
+   "Care număr este mai mic: 7 sau 2?",
+   "2",
+   [
+    "7",
+    "sunt egale"
+   ],
+   "2 vine înainte de 7."
+  ],
+  [
+   "Care număr este mai mic: 1 sau 6?",
+   "1",
+   [
+    "6",
+    "sunt egale"
+   ],
+   "1 vine înainte de 6."
+  ],
+  [
+   "Care număr este mai mic: 8 sau 4?",
+   "4",
+   [
+    "8",
+    "sunt egale"
+   ],
+   "4 vine înainte de 8."
+  ],
+  [
+   "Ce număr vine după 1?",
+   "2",
+   [
+    "0",
+    "3"
+   ],
+   "Pe axă, după 1 vine 2."
+  ],
+  [
+   "Ce număr vine după 2?",
+   "3",
+   [
+    "1",
+    "4"
+   ],
+   "Pe axă, după 2 vine 3."
+  ],
+  [
+   "Ce număr vine după 3?",
+   "4",
+   [
+    "2",
+    "5"
+   ],
+   "Pe axă, după 3 vine 4."
+  ],
+  [
+   "Ce număr vine după 4?",
+   "5",
+   [
+    "3",
+    "6"
+   ],
+   "Pe axă, după 4 vine 5."
+  ],
+  [
+   "Ce număr vine după 5?",
+   "6",
+   [
+    "4",
+    "7"
+   ],
+   "Pe axă, după 5 vine 6."
+  ],
+  [
+   "Ce număr vine după 6?",
+   "7",
+   [
+    "5",
+    "8"
+   ],
+   "Pe axă, după 6 vine 7."
+  ],
+  [
+   "Ce număr vine după 7?",
+   "8",
+   [
+    "6",
+    "9"
+   ],
+   "Pe axă, după 7 vine 8."
+  ],
+  [
+   "Ce număr vine după 8?",
+   "9",
+   [
+    "7",
+    "10"
+   ],
+   "Pe axă, după 8 vine 9."
+  ],
+  [
+   "Ce număr vine după 9?",
+   "10",
+   [
+    "8",
+    "7"
+   ],
+   "Pe axă, după 9 vine 10."
+  ],
+  [
+   "Ce număr este înainte de 1?",
+   "0",
+   [
+    "2",
+    "3"
+   ],
+   "Pe axă, înainte de 1 este 0."
+  ],
+  [
+   "Ce număr este înainte de 2?",
+   "1",
+   [
+    "3",
+    "0"
+   ],
+   "Pe axă, înainte de 2 este 1."
+  ],
+  [
+   "Ce număr este înainte de 3?",
+   "2",
+   [
+    "4",
+    "1"
+   ],
+   "Pe axă, înainte de 3 este 2."
+  ],
+  [
+   "Ce număr este înainte de 4?",
+   "3",
+   [
+    "5",
+    "2"
+   ],
+   "Pe axă, înainte de 4 este 3."
+  ],
+  [
+   "Ce număr este înainte de 5?",
+   "4",
+   [
+    "6",
+    "3"
+   ],
+   "Pe axă, înainte de 5 este 4."
+  ],
+  [
+   "Ce număr este înainte de 6?",
+   "5",
+   [
+    "7",
+    "4"
+   ],
+   "Pe axă, înainte de 6 este 5."
+  ],
+  [
+   "Ce număr este înainte de 7?",
+   "6",
+   [
+    "8",
+    "5"
+   ],
+   "Pe axă, înainte de 7 este 6."
+  ],
+  [
+   "Ce număr este înainte de 8?",
+   "7",
+   [
+    "9",
+    "6"
+   ],
+   "Pe axă, înainte de 8 este 7."
+  ],
+  [
+   "Ce număr este înainte de 9?",
+   "8",
+   [
+    "10",
+    "7"
+   ],
+   "Pe axă, înainte de 9 este 8."
+  ],
+  [
+   "Ce număr este înainte de 10?",
+   "9",
+   [
+    "8",
+    "7"
+   ],
+   "Pe axă, înainte de 10 este 9."
+  ],
+  [
+   "Unde stau numerele în ordine, ca la coadă?",
+   "pe axa numerelor",
+   [
+    "în coș",
+    "pe tablă, amestecate"
+   ],
+   "Pe axă: 0, 1, 2… 10."
+  ],
+  [
+   "Cu ce număr începe axa?",
+   "0",
+   [
+    "1",
+    "10"
+   ],
+   "Axa începe cu 0."
+  ],
+  [
+   "Cu ce număr se termină axa noastră?",
+   "10",
+   [
+    "9",
+    "0"
+   ],
+   "Axa noastră merge până la 10."
+  ],
+  [
+   "Numărul de după este mai...",
+   "mare",
+   [
+    "mic",
+    "la fel"
+   ],
+   "Pe axă, cel de după e mai mare."
+  ],
+  [
+   "Numărul dinainte este mai...",
+   "mic",
+   [
+    "mare",
+    "la fel"
+   ],
+   "Pe axă, cel dinainte e mai mic."
+  ],
+  [
+   "Cum se numesc numărul dinainte și cel de după?",
+   "vecinii",
+   [
+    "frații",
+    "prietenii"
+   ],
+   "Ei sunt vecinii numărului."
+  ],
+  [
+   "Care e mai mult: 🍎🍎🍎 sau 🍎🍎🍎🍎🍎?",
+   "🍎🍎🍎🍎🍎",
+   [
+    "🍎🍎🍎",
+    "la fel"
+   ],
+   "5 e mai mare decât 3."
+  ],
+  [
+   "Care număr este mai mare: 4 sau 6?",
+   "6",
+   [
+    "4",
+    "sunt egale"
+   ],
+   "Numărând, 6 vine după 4."
+  ],
+  [
+   "Care număr este mai mare: 9 sau 7?",
+   "9",
+   [
+    "7",
+    "sunt egale"
+   ],
+   "Numărând, 9 vine după 7."
+  ],
+  [
+   "Care număr este mai mare: 3 sau 10?",
+   "10",
+   [
+    "3",
+    "sunt egale"
+   ],
+   "Numărând, 10 vine după 3."
+  ],
+  [
+   "Care număr este mai mare: 5 sau 2?",
+   "5",
+   [
+    "2",
+    "sunt egale"
+   ],
+   "Numărând, 5 vine după 2."
+  ],
+  [
+   "Care număr este mai mare: 0 sau 8?",
+   "8",
+   [
+    "0",
+    "sunt egale"
+   ],
+   "Numărând, 8 vine după 0."
+  ],
+  [
+   "Care număr este mai mic: 9 sau 1?",
+   "1",
+   [
+    "9",
+    "sunt egale"
+   ],
+   "1 vine înainte de 9."
+  ],
+  [
+   "Care număr este mai mic: 3 sau 7?",
+   "3",
+   [
+    "7",
+    "sunt egale"
+   ],
+   "3 vine înainte de 7."
+  ],
+  [
+   "Care număr este mai mic: 10 sau 5?",
+   "5",
+   [
+    "10",
+    "sunt egale"
+   ],
+   "5 vine înainte de 10."
+  ],
+  [
+   "Care număr este mai mic: 0 sau 4?",
+   "0",
+   [
+    "4",
+    "sunt egale"
+   ],
+   "0 vine înainte de 4."
+  ],
+  [
+   "Unde sunt mai multe? 🍎🍎 sau 🍎🍎🍎🍎🍎",
+   "🍎🍎🍎🍎🍎",
+   [
+    "🍎🍎",
+    "la fel"
+   ],
+   "5 e mai mult decât 2."
+  ],
+  [
+   "Unde sunt mai multe? ⭐⭐⭐⭐ sau ⭐",
+   "⭐⭐⭐⭐",
+   [
+    "⭐",
+    "la fel"
+   ],
+   "4 e mai mult decât 1."
+  ],
+  [
+   "Unde sunt mai multe? 🐟🐟🐟 sau 🐟🐟🐟🐟🐟🐟",
+   "🐟🐟🐟🐟🐟🐟",
+   [
+    "🐟🐟🐟",
+    "la fel"
+   ],
+   "6 e mai mult decât 3."
+  ],
+  [
+   "Unde sunt mai multe? 🌸🌸🌸🌸🌸 sau 🌸🌸",
+   "🌸🌸🌸🌸🌸",
+   [
+    "🌸🌸",
+    "la fel"
+   ],
+   "5 e mai mult decât 2."
+  ]
+ ],
+ "normal": [
+  [
+   "Care număr este mai mare: 6 sau 4?",
+   "6",
+   [
+    "4",
+    "sunt egale"
+   ],
+   "Numărând, 6 vine după 4."
+  ],
+  [
+   "Care număr este mai mare: 7 sau 8?",
+   "8",
+   [
+    "7",
+    "sunt egale"
+   ],
+   "Numărând, 8 vine după 7."
+  ],
+  [
+   "Care număr este mai mare: 5 sau 3?",
+   "5",
+   [
+    "3",
+    "sunt egale"
+   ],
+   "Numărând, 5 vine după 3."
+  ],
+  [
+   "Care număr este mai mare: 9 sau 10?",
+   "10",
+   [
+    "9",
+    "sunt egale"
+   ],
+   "Numărând, 10 vine după 9."
+  ],
+  [
+   "Care număr este mai mare: 4 sau 5?",
+   "5",
+   [
+    "4",
+    "sunt egale"
+   ],
+   "Numărând, 5 vine după 4."
+  ],
+  [
+   "Care număr este mai mare: 2 sau 3?",
+   "3",
+   [
+    "2",
+    "sunt egale"
+   ],
+   "Numărând, 3 vine după 2."
+  ],
+  [
+   "Care număr este mai mic: 8 sau 7?",
+   "7",
+   [
+    "8",
+    "sunt egale"
+   ],
+   "7 vine înainte de 8."
+  ],
+  [
+   "Care număr este mai mic: 3 sau 4?",
+   "3",
+   [
+    "4",
+    "sunt egale"
+   ],
+   "3 vine înainte de 4."
+  ],
+  [
+   "Care număr este mai mic: 6 sau 5?",
+   "5",
+   [
+    "6",
+    "sunt egale"
+   ],
+   "5 vine înainte de 6."
+  ],
+  [
+   "Care număr este mai mic: 9 sau 8?",
+   "8",
+   [
+    "9",
+    "sunt egale"
+   ],
+   "8 vine înainte de 9."
+  ],
+  [
+   "Care număr este mai mic: 1 sau 2?",
+   "1",
+   [
+    "2",
+    "sunt egale"
+   ],
+   "1 vine înainte de 2."
+  ],
+  [
+   "Care număr este mai mic: 10 sau 9?",
+   "9",
+   [
+    "10",
+    "sunt egale"
+   ],
+   "9 vine înainte de 10."
+  ],
+  [
+   "Care sunt vecinii lui 1?",
+   "0 și 2",
+   [
+    "1 și 3",
+    "1 și 2"
+   ],
+   "Înainte de 1 e 0, după 1 e 2."
+  ],
+  [
+   "Care sunt vecinii lui 2?",
+   "1 și 3",
+   [
+    "0 și 4",
+    "2 și 3"
+   ],
+   "Înainte de 2 e 1, după 2 e 3."
+  ],
+  [
+   "Care sunt vecinii lui 3?",
+   "2 și 4",
+   [
+    "1 și 5",
+    "3 și 4"
+   ],
+   "Înainte de 3 e 2, după 3 e 4."
+  ],
+  [
+   "Care sunt vecinii lui 4?",
+   "3 și 5",
+   [
+    "2 și 6",
+    "4 și 5"
+   ],
+   "Înainte de 4 e 3, după 4 e 5."
+  ],
+  [
+   "Care sunt vecinii lui 5?",
+   "4 și 6",
+   [
+    "3 și 7",
+    "5 și 6"
+   ],
+   "Înainte de 5 e 4, după 5 e 6."
+  ],
+  [
+   "Care sunt vecinii lui 6?",
+   "5 și 7",
+   [
+    "4 și 8",
+    "6 și 7"
+   ],
+   "Înainte de 6 e 5, după 6 e 7."
+  ],
+  [
+   "Care sunt vecinii lui 7?",
+   "6 și 8",
+   [
+    "5 și 9",
+    "7 și 8"
+   ],
+   "Înainte de 7 e 6, după 7 e 8."
+  ],
+  [
+   "Care sunt vecinii lui 8?",
+   "7 și 9",
+   [
+    "6 și 10",
+    "8 și 9"
+   ],
+   "Înainte de 8 e 7, după 8 e 9."
+  ],
+  [
+   "Care sunt vecinii lui 9?",
+   "8 și 10",
+   [
+    "7 și 9",
+    "9 și 10"
+   ],
+   "Înainte de 9 e 8, după 9 e 10."
+  ],
+  [
+   "Ce număr lipsește? 3, 4, ?, 6",
+   "5",
+   [
+    "4",
+    "6"
+   ],
+   "Numerele stau în ordine, ca pe axă."
+  ],
+  [
+   "Ce număr lipsește? 0, 1, 2, ?",
+   "3",
+   [
+    "2",
+    "4"
+   ],
+   "Numerele stau în ordine, ca pe axă."
+  ],
+  [
+   "Ce număr lipsește? ?, 7, 8, 9",
+   "6",
+   [
+    "5",
+    "7"
+   ],
+   "Numerele stau în ordine, ca pe axă."
+  ],
+  [
+   "Ce număr lipsește? 5, ?, 7, 8",
+   "6",
+   [
+    "5",
+    "7"
+   ],
+   "Numerele stau în ordine, ca pe axă."
+  ],
+  [
+   "Ce număr lipsește? 8, 9, ?",
+   "10",
+   [
+    "9",
+    "8"
+   ],
+   "Numerele stau în ordine, ca pe axă."
+  ],
+  [
+   "Ce număr lipsește? 1, ?, 3, 4",
+   "2",
+   [
+    "1",
+    "3"
+   ],
+   "Numerele stau în ordine, ca pe axă."
+  ],
+  [
+   "Ce număr lipsește? 6, 7, ?, 9",
+   "8",
+   [
+    "7",
+    "9"
+   ],
+   "Numerele stau în ordine, ca pe axă."
+  ],
+  [
+   "Ce număr lipsește? ?, 2, 3",
+   "1",
+   [
+    "0",
+    "2"
+   ],
+   "Numerele stau în ordine, ca pe axă."
+  ],
+  [
+   "Pune în ordine, de la mic la mare: 8, 2, 5",
+   "2, 5, 8",
+   [
+    "8, 5, 2",
+    "5, 2, 8"
+   ],
+   "De la cel mai mic la cel mai mare, ca pe axă."
+  ],
+  [
+   "Pune în ordine, de la mic la mare: 7, 3, 1",
+   "1, 3, 7",
+   [
+    "7, 3, 1",
+    "3, 1, 7"
+   ],
+   "De la cel mai mic la cel mai mare, ca pe axă."
+  ],
+  [
+   "Pune în ordine, de la mic la mare: 9, 4, 6",
+   "4, 6, 9",
+   [
+    "9, 6, 4",
+    "6, 4, 9"
+   ],
+   "De la cel mai mic la cel mai mare, ca pe axă."
+  ],
+  [
+   "Pune în ordine, de la mic la mare: 5, 10, 0",
+   "0, 5, 10",
+   [
+    "10, 5, 0",
+    "5, 0, 10"
+   ],
+   "De la cel mai mic la cel mai mare, ca pe axă."
+  ],
+  [
+   "Pune în ordine, de la mic la mare: 3, 6, 2",
+   "2, 3, 6",
+   [
+    "6, 3, 2",
+    "3, 2, 6"
+   ],
+   "De la cel mai mic la cel mai mare, ca pe axă."
+  ],
+  [
+   "Pune în ordine, de la mic la mare: 4, 9, 7",
+   "4, 7, 9",
+   [
+    "9, 7, 4",
+    "7, 4, 9"
+   ],
+   "De la cel mai mic la cel mai mare, ca pe axă."
+  ],
+  [
+   "Care număr este mai mare: 5 sau 5?",
+   "sunt egale",
+   [
+    "5",
+    "6"
+   ],
+   "5 și 5 sunt același număr."
+  ],
+  [
+   "Care număr este mai mare: 3 sau 3?",
+   "sunt egale",
+   [
+    "3",
+    "4"
+   ],
+   "3 și 3 sunt același număr."
+  ],
+  [
+   "Ce număr e mai mare decât 4, dar mai mic decât 6?",
+   "5",
+   [
+    "3",
+    "7"
+   ],
+   "4, 5, 6."
+  ],
+  [
+   "Ce număr e mai mare decât 8, dar mai mic decât 10?",
+   "9",
+   [
+    "7",
+    "10"
+   ],
+   "8, 9, 10."
+  ],
+  [
+   "Ce număr e mai mare decât 0, dar mai mic decât 2?",
+   "1",
+   [
+    "3",
+    "0"
+   ],
+   "0, 1, 2."
+  ],
+  [
+   "Care număr este mai mare: 0 sau 1?",
+   "1",
+   [
+    "0",
+    "sunt egale"
+   ],
+   "Numărând, 1 vine după 0."
+  ],
+  [
+   "Care număr este mai mare: 3 sau 2?",
+   "3",
+   [
+    "2",
+    "sunt egale"
+   ],
+   "Numărând, 3 vine după 2."
+  ],
+  [
+   "Care număr este mai mare: 7 sau 6?",
+   "7",
+   [
+    "6",
+    "sunt egale"
+   ],
+   "Numărând, 7 vine după 6."
+  ],
+  [
+   "Care număr este mai mare: 4 sau 3?",
+   "4",
+   [
+    "3",
+    "sunt egale"
+   ],
+   "Numărând, 4 vine după 3."
+  ],
+  [
+   "Care număr este mai mare: 10 sau 8?",
+   "10",
+   [
+    "8",
+    "sunt egale"
+   ],
+   "Numărând, 10 vine după 8."
+  ],
+  [
+   "Care număr este mai mic: 5 sau 6?",
+   "5",
+   [
+    "6",
+    "sunt egale"
+   ],
+   "5 vine înainte de 6."
+  ],
+  [
+   "Care număr este mai mic: 2 sau 1?",
+   "1",
+   [
+    "2",
+    "sunt egale"
+   ],
+   "1 vine înainte de 2."
+  ],
+  [
+   "Care număr este mai mic: 7 sau 9?",
+   "7",
+   [
+    "9",
+    "sunt egale"
+   ],
+   "7 vine înainte de 9."
+  ],
+  [
+   "Care număr este mai mic: 4 sau 3?",
+   "3",
+   [
+    "4",
+    "sunt egale"
+   ],
+   "3 vine înainte de 4."
+  ],
+  [
+   "Care număr este mai mic: 0 sau 2?",
+   "0",
+   [
+    "2",
+    "sunt egale"
+   ],
+   "0 vine înainte de 2."
+  ],
+  [
+   "Ce vecin are 0 pe axa 0-10?",
+   "1",
+   [
+    "2",
+    "10"
+   ],
+   "După 0 vine 1."
+  ],
+  [
+   "Ce vecin are 10 pe axa 0-10?",
+   "9",
+   [
+    "8",
+    "0"
+   ],
+   "Înainte de 10 este 9."
+  ],
+  [
+   "Pune în ordine, de la mic la mare: 6, 2, 4",
+   "2, 4, 6",
+   [
+    "6, 4, 2",
+    "4, 2, 6"
+   ],
+   "De la cel mai mic la cel mai mare, ca pe axă."
+  ],
+  [
+   "Pune în ordine, de la mic la mare: 10, 7, 8",
+   "7, 8, 10",
+   [
+    "10, 8, 7",
+    "8, 7, 10"
+   ],
+   "De la cel mai mic la cel mai mare, ca pe axă."
+  ],
+  [
+   "Pune în ordine, de la mic la mare: 1, 0, 5",
+   "0, 1, 5",
+   [
+    "5, 1, 0",
+    "1, 0, 5"
+   ],
+   "De la cel mai mic la cel mai mare, ca pe axă."
+  ]
+ ],
+ "greu": [
+  [
+   "Care este cel mai mare: 2, 9, 5?",
+   "9",
+   [
+    "2",
+    "5"
+   ],
+   "Cel mai mare e cel mai departe pe axă."
+  ],
+  [
+   "Care este cel mai mare: 7, 4, 8?",
+   "8",
+   [
+    "7",
+    "4"
+   ],
+   "Cel mai mare e cel mai departe pe axă."
+  ],
+  [
+   "Care este cel mai mare: 6, 1, 3?",
+   "6",
+   [
+    "1",
+    "3"
+   ],
+   "Cel mai mare e cel mai departe pe axă."
+  ],
+  [
+   "Care este cel mai mare: 10, 7, 9?",
+   "10",
+   [
+    "7",
+    "9"
+   ],
+   "Cel mai mare e cel mai departe pe axă."
+  ],
+  [
+   "Care este cel mai mare: 3, 8, 6?",
+   "8",
+   [
+    "3",
+    "6"
+   ],
+   "Cel mai mare e cel mai departe pe axă."
+  ],
+  [
+   "Care este cel mai mare: 0, 4, 2?",
+   "4",
+   [
+    "0",
+    "2"
+   ],
+   "Cel mai mare e cel mai departe pe axă."
+  ],
+  [
+   "Care este cel mai mic: 5, 3, 8?",
+   "3",
+   [
+    "5",
+    "8"
+   ],
+   "Cel mai mic e cel mai aproape de 0."
+  ],
+  [
+   "Care este cel mai mic: 9, 6, 2?",
+   "2",
+   [
+    "9",
+    "6"
+   ],
+   "Cel mai mic e cel mai aproape de 0."
+  ],
+  [
+   "Care este cel mai mic: 4, 7, 1?",
+   "1",
+   [
+    "4",
+    "7"
+   ],
+   "Cel mai mic e cel mai aproape de 0."
+  ],
+  [
+   "Care este cel mai mic: 10, 0, 6?",
+   "0",
+   [
+    "10",
+    "6"
+   ],
+   "Cel mai mic e cel mai aproape de 0."
+  ],
+  [
+   "Care este cel mai mic: 7, 9, 5?",
+   "5",
+   [
+    "7",
+    "9"
+   ],
+   "Cel mai mic e cel mai aproape de 0."
+  ],
+  [
+   "Care este cel mai mic: 8, 3, 4?",
+   "3",
+   [
+    "8",
+    "4"
+   ],
+   "Cel mai mic e cel mai aproape de 0."
+  ],
+  [
+   "Pune în ordine, de la mare la mic: 6, 9, 2",
+   "9, 6, 2",
+   [
+    "2, 6, 9",
+    "9, 2, 6"
+   ],
+   "Descrescător: întâi cel mai mare."
+  ],
+  [
+   "Pune în ordine, de la mare la mic: 1, 8, 4",
+   "8, 4, 1",
+   [
+    "1, 4, 8",
+    "8, 1, 4"
+   ],
+   "Descrescător: întâi cel mai mare."
+  ],
+  [
+   "Pune în ordine, de la mare la mic: 7, 3, 10",
+   "10, 7, 3",
+   [
+    "3, 7, 10",
+    "10, 3, 7"
+   ],
+   "Descrescător: întâi cel mai mare."
+  ],
+  [
+   "Pune în ordine, de la mare la mic: 5, 0, 2",
+   "5, 2, 0",
+   [
+    "0, 2, 5",
+    "5, 0, 2"
+   ],
+   "Descrescător: întâi cel mai mare."
+  ],
+  [
+   "Ce număr lipsește? 10, 9, ?, 7",
+   "8",
+   [
+    "9",
+    "7"
+   ],
+   "Uită-te cum cresc sau scad numerele."
+  ],
+  [
+   "Ce număr lipsește? 6, 5, 4, ?",
+   "3",
+   [
+    "4",
+    "2"
+   ],
+   "Uită-te cum cresc sau scad numerele."
+  ],
+  [
+   "Ce număr lipsește? ?, 2, 1, 0",
+   "3",
+   [
+    "4",
+    "2"
+   ],
+   "Uită-te cum cresc sau scad numerele."
+  ],
+  [
+   "Ce număr lipsește? 9, ?, 7, 6",
+   "8",
+   [
+    "9",
+    "7"
+   ],
+   "Uită-te cum cresc sau scad numerele."
+  ],
+  [
+   "Ce număr lipsește? 2, 4, ?, 8",
+   "6",
+   [
+    "7",
+    "5"
+   ],
+   "Uită-te cum cresc sau scad numerele."
+  ],
+  [
+   "Ce număr lipsește? 1, 3, 5, ?",
+   "7",
+   [
+    "8",
+    "6"
+   ],
+   "Uită-te cum cresc sau scad numerele."
+  ],
+  [
+   "Ce număr lipsește? 0, 2, ?, 6",
+   "4",
+   [
+    "5",
+    "3"
+   ],
+   "Uită-te cum cresc sau scad numerele."
+  ],
+  [
+   "Ce număr lipsește? 5, 7, ?",
+   "9",
+   [
+    "10",
+    "8"
+   ],
+   "Uită-te cum cresc sau scad numerele."
+  ],
+  [
+   "Vecinii unui număr sunt 5 și 7. Ce număr e?",
+   "6",
+   [
+    "4",
+    "8"
+   ],
+   "Între 5 și 7 stă 6."
+  ],
+  [
+   "Vecinii unui număr sunt 2 și 4. Ce număr e?",
+   "3",
+   [
+    "1",
+    "5"
+   ],
+   "Între 2 și 4 stă 3."
+  ],
+  [
+   "Vecinii unui număr sunt 7 și 9. Ce număr e?",
+   "8",
+   [
+    "6",
+    "10"
+   ],
+   "Între 7 și 9 stă 8."
+  ],
+  [
+   "Vecinii unui număr sunt 0 și 2. Ce număr e?",
+   "1",
+   [
+    "3",
+    "2"
+   ],
+   "Între 0 și 2 stă 1."
+  ],
+  [
+   "Vecinii unui număr sunt 8 și 10. Ce număr e?",
+   "9",
+   [
+    "7",
+    "6"
+   ],
+   "Între 8 și 10 stă 9."
+  ],
+  [
+   "Vecinii unui număr sunt 4 și 6. Ce număr e?",
+   "5",
+   [
+    "3",
+    "7"
+   ],
+   "Între 4 și 6 stă 5."
+  ],
+  [
+   "Câte numere sunt între 3 și 7?",
+   "3",
+   [
+    "4",
+    "5"
+   ],
+   "4, 5, 6: trei numere."
+  ],
+  [
+   "Câte numere sunt între 5 și 9?",
+   "3",
+   [
+    "4",
+    "2"
+   ],
+   "6, 7, 8: trei numere."
+  ],
+  [
+   "Câte numere sunt între 0 și 4?",
+   "3",
+   [
+    "4",
+    "2"
+   ],
+   "1, 2, 3: trei numere."
+  ],
+  [
+   "Ce număr e cu 2 mai mare decât 5?",
+   "7",
+   [
+    "6",
+    "3"
+   ],
+   "5, 6, 7."
+  ],
+  [
+   "Ce număr e cu 2 mai mic decât 8?",
+   "6",
+   [
+    "7",
+    "10"
+   ],
+   "8, 7, 6."
+  ],
+  [
+   "Ana are 6 ani, Dan 7. Cine e mai mare?",
+   "Dan",
+   [
+    "Ana",
+    "au aceeași vârstă"
+   ],
+   "7 e mai mare decât 6."
+  ],
+  [
+   "Ioana a sărit de 9 ori, Radu de 5. Cine a sărit mai puțin?",
+   "Radu",
+   [
+    "Ioana",
+    "la fel"
+   ],
+   "5 e mai mic decât 9."
+  ],
+  [
+   "Echipa roșie: 4 puncte. Albastră: 4. Cine câștigă?",
+   "egalitate",
+   [
+    "roșii",
+    "albaștrii"
+   ],
+   "4 și 4: egal."
+  ],
+  [
+   "Ce număr e mai mare decât 7 și mai mic decât 9?",
+   "8",
+   [
+    "6",
+    "10"
+   ],
+   "7, 8, 9."
+  ],
+  [
+   "Care număr e cel mai aproape de 10?",
+   "9",
+   [
+    "7",
+    "5"
+   ],
+   "9 e chiar înainte de 10."
+  ],
+  [
+   "Andrei spune că 3 e mai mare decât 5. Are dreptate?",
+   "nu",
+   [
+    "da"
+   ],
+   "3 vine înainte de 5: e mai mic."
+  ],
+  [
+   "Maria spune că 8 e mai mare decât 6. Are dreptate?",
+   "da",
+   [
+    "nu"
+   ],
+   "8 vine după 6."
+  ],
+  [
+   "Care șir e de la mic la mare?",
+   "1, 4, 7",
+   [
+    "7, 4, 1",
+    "4, 1, 7"
+   ],
+   "Crescător: 1, 4, 7."
+  ],
+  [
+   "Care șir e de la mare la mic?",
+   "9, 5, 2",
+   [
+    "2, 5, 9",
+    "5, 9, 2"
+   ],
+   "Descrescător: 9, 5, 2."
+  ],
+  [
+   "Ce număr e și vecin cu 4, și vecin cu 6?",
+   "5",
+   [
+    "3",
+    "7"
+   ],
+   "5 e între 4 și 6."
+  ],
+  [
+   "Ce număr e cu 2 mai mare decât 3?",
+   "5",
+   [
+    "4",
+    "1"
+   ],
+   "3, 4, 5."
+  ],
+  [
+   "Ce număr e cu 2 mai mic decât 10?",
+   "8",
+   [
+    "9",
+    "12"
+   ],
+   "10, 9, 8."
+  ],
+  [
+   "Ce număr e cu 3 mai mare decât 4?",
+   "7",
+   [
+    "6",
+    "1"
+   ],
+   "4, 5, 6, 7."
+  ],
+  [
+   "Câte numere sunt între 2 și 6?",
+   "3",
+   [
+    "4",
+    "2"
+   ],
+   "3, 4, 5: trei numere."
+  ],
+  [
+   "Câte numere sunt între 6 și 10?",
+   "3",
+   [
+    "4",
+    "5"
+   ],
+   "7, 8, 9: trei numere."
+  ],
+  [
+   "Ce număr e mai mare decât 9?",
+   "10",
+   [
+    "8",
+    "0"
+   ],
+   "Doar 10 vine după 9 pe axa noastră."
+  ]
+ ]
+}

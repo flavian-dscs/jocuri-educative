@@ -4,6 +4,10 @@ export const MASCOTA = {
   matematica: 'cifo', romana: 'bipo', engleza: 'feni', franceza: 'feni', germana: 'feni', stiinte: 'labo', istorie: 'clepsi', geografie: 'globi',
   muzica: 'noti', arte: 'penso', rutiera: 'semi', financiara: 'banu', ecologie: 'frunzi', sport: 'iepu', sah: 'poni', online: 'scutu',
   civica: 'bali', dezvoltare: 'inimi', siguranta: 'trusi', cultura: 'bufi', traditii: 'ursi', stiai: 'sclipi',
+  // opționalele (curriculum/optionale)
+  'aventuri-lumea-sunetelor': 'noti', 'educatie-nutritionala': 'labo', 'aventura-universului': 'labo', 'educatie-sanatate': 'trusi',
+  'prevenirea-riscului-rutier': 'semi', 'comunicare-relationala': 'inimi', 'de-a-arhitectura': 'penso', 'design-thinking': 'bufi',
+  'educatie-audiovizuala': 'scutu', 'ora-de-fotbal': 'iepu', minibaschet: 'iepu', minihandbal: 'iepu', 'viitorii-olimpioni': 'iepu',
 };
 export const NUME_MASCOTA = {
   kooli: 'Kooli', koolif: 'Kooli', cifo: 'Cifo', bipo: 'Bipo', feni: 'Feni', labo: 'Labo', clepsi: 'Clepsi', globi: 'Globi', noti: 'Noti', penso: 'Penso', semi: 'Semi',

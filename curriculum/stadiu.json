@@ -9794,20 +9794,26 @@
       {
        "id": "0-aventuri-lumea-sunetelor-sunetele-naturii",
        "titlu": "Sunetele din natură și glasurile animalelor",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt0-sunete-natura"
+       ]
       },
       {
        "id": "0-aventuri-lumea-sunetelor-vocile-oamenilor",
        "titlu": "Vocea fiecăruia sună altfel: timbrul vocal",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt0-sunete-vocile"
+       ]
       },
       {
        "id": "0-aventuri-lumea-sunetelor-glasul-instrumentelor",
        "titlu": "Ghicește instrumentul după sunet",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt0-sunete-instrumente"
+       ]
       }
      ]
     },
@@ -9818,20 +9824,26 @@
       {
        "id": "0-aventuri-lumea-sunetelor-sus-si-jos",
        "titlu": "Sunete sus, sunete jos: înălțimea",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt0-sunete-sus-jos"
+       ]
       },
       {
        "id": "0-aventuri-lumea-sunetelor-lung-si-scurt",
        "titlu": "Sunete lungi și sunete scurte: ritmul",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt0-sunete-lung-scurt"
+       ]
       },
       {
        "id": "0-aventuri-lumea-sunetelor-tare-incet",
        "titlu": "Tare, încet sau mediu: intensitatea",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt0-sunete-tare-incet"
+       ]
       }
      ]
     },
@@ -9842,14 +9854,18 @@
       {
        "id": "0-aventuri-lumea-sunetelor-vocea-mea",
        "titlu": "Cum cânt frumos: poziția corpului, respirația și vocea",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt0-sunete-vocea-mea"
+       ]
       },
       {
        "id": "0-aventuri-lumea-sunetelor-ecoul",
        "titlu": "Jocul ecoului: repetăm ritmuri și melodii",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt0-sunete-ecoul"
+       ]
       }
      ]
     },
@@ -9860,20 +9876,26 @@
       {
        "id": "0-aventuri-lumea-sunetelor-percutia-corporala",
        "titlu": "Corpul meu e un instrument: palme, pași, degete",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt0-sunete-percutia"
+       ]
       },
       {
        "id": "0-aventuri-lumea-sunetelor-jucarii-muzicale",
        "titlu": "Acompaniem cântecul cu jucării muzicale",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt0-sunete-jucarii"
+       ]
       },
       {
        "id": "0-aventuri-lumea-sunetelor-ritmuri-impreuna",
        "titlu": "Două ritmuri deodată: cântăm în grup",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt0-sunete-ritmuri-grup"
+       ]
       }
      ]
     },
@@ -9884,26 +9906,32 @@
       {
        "id": "0-aventuri-lumea-sunetelor-cantecele-copiilor",
        "titlu": "Cântece pentru copii: folclor, colinde, muzică din desene animate",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt0-sunete-cantece-copii"
+       ]
       },
       {
        "id": "0-aventuri-lumea-sunetelor-vesel-sau-trist",
        "titlu": "Vesel, trist, duios sau de leagăn: caracterul cântecelor",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt0-sunete-caracter"
+       ]
       },
       {
        "id": "0-aventuri-lumea-sunetelor-povestea-sonora",
        "titlu": "Inventăm o poveste cu sunete",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt0-sunete-poveste"
+       ]
       }
      ]
     }
    ],
    "total": 14,
-   "gata": 0,
+   "gata": 14,
    "lucru": 0
   },
   {
@@ -9927,26 +9955,34 @@
       {
        "id": "2-comunicare-relationala-ce-este-comunicarea-relationala",
        "titlu": "Ce este comunicarea relațională? Comunicarea verbală și nonverbală",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt2-comunicare-verbal-nonverbal"
+       ]
       },
       {
        "id": "2-comunicare-relationala-bastonul-cuvantului",
        "titlu": "Bastonul cuvântului și regula celor 3 C",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt2-comunicare-bastonul-cuvantului"
+       ]
       },
       {
        "id": "2-comunicare-relationala-mesaje-emitator-receptor",
        "titlu": "Mesaje pozitive și negative. Emițătorul și receptorul",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt2-comunicare-emitator-receptor"
+       ]
       },
       {
        "id": "2-comunicare-relationala-online-offline",
        "titlu": "Comunicăm online și offline",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt2-comunicare-online-offline"
+       ]
       }
      ]
     },
@@ -9957,14 +9993,18 @@
       {
        "id": "2-comunicare-relationala-rolurile-mele",
        "titlu": "Universul meu relațional și rolurile mele: ecusoanele",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt2-comunicare-rolurile-mele"
+       ]
       },
       {
        "id": "2-comunicare-relationala-persoana-si-comportamentul",
        "titlu": "Eu și celălalt: persoana nu este comportamentul ei",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt2-comunicare-persoana-comportament"
+       ]
       }
      ]
     },
@@ -9975,20 +10015,26 @@
       {
        "id": "2-comunicare-relationala-nevoile-corpului",
        "titlu": "Nevoile corpului: respirație, hrană, hidratare, somn, mișcare",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt2-comunicare-nevoile-corpului"
+       ]
       },
       {
        "id": "2-comunicare-relationala-nevoile-de-invatare-maslow",
        "titlu": "Ce, cum și de ce învăț? Piramida nevoilor",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt2-comunicare-ce-cum-invat"
+       ]
       },
       {
        "id": "2-comunicare-relationala-nevoi-si-dorinte",
        "titlu": "Nevoi relaționale și dorințe: carnețelul cu valorizări și cutia dorințelor",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt2-comunicare-nevoi-dorinte"
+       ]
       }
      ]
     },
@@ -9999,14 +10045,18 @@
       {
        "id": "2-comunicare-relationala-tipuri-de-comportamente",
        "titlu": "Comportamentele mele și ale celorlalți. Gândurile și emoțiile din spatele lor",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt2-comunicare-comportamente"
+       ]
       },
       {
        "id": "2-comunicare-relationala-situatia-problema",
        "titlu": "Situația-problemă: tu ce ai fi spus?",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt2-comunicare-situatia-problema"
+       ]
       }
      ]
     },
@@ -10017,14 +10067,16 @@
       {
        "id": "2-comunicare-relationala-eu-actorul-in-societate",
        "titlu": "Eu, actorul în societate: devin ceea ce fac, sunt, gândesc",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt2-comunicare-actor-in-societate"
+       ]
       }
      ]
     }
    ],
    "total": 12,
-   "gata": 0,
+   "gata": 12,
    "lucru": 0
   },
   {
@@ -10798,32 +10850,42 @@
       {
        "id": "0-educatie-nutritionala-carne-peste-oua",
        "titlu": "Carnea, peștele și ouăle",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt0-nutritie-carne-peste-oua"
+       ]
       },
       {
        "id": "0-educatie-nutritionala-lactate-si-paine",
        "titlu": "Laptele, lactatele și pâinea",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt0-nutritie-lactate-paine"
+       ]
       },
       {
        "id": "0-educatie-nutritionala-legume-si-fructe",
        "titlu": "Legumele și fructele. Ce e „de sezon”?",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt0-nutritie-legume-fructe"
+       ]
       },
       {
        "id": "0-educatie-nutritionala-dulciuri-si-bauturi",
        "titlu": "Dulciurile și băuturile",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt0-nutritie-dulciuri-bauturi"
+       ]
       },
       {
        "id": "0-educatie-nutritionala-piramida-alimentelor",
        "titlu": "Piramida alimentelor",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt0-nutritie-piramida"
+       ]
       }
      ]
     },
@@ -10834,14 +10896,18 @@
       {
        "id": "0-educatie-nutritionala-maini-curate-dinti-curati",
        "titlu": "Mâini curate și dinți curați: igiena înainte, în timpul și după masă",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt0-nutritie-maini-dinti"
+       ]
       },
       {
        "id": "0-educatie-nutritionala-alimente-spalate-si-pastrate",
        "titlu": "Fructe spălate, alimente păstrate corect",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt0-nutritie-alimente-spalate"
+       ]
       }
      ]
     },
@@ -10852,8 +10918,10 @@
       {
        "id": "0-educatie-nutritionala-bucataria-si-obiectele-ei",
        "titlu": "În bucătărie: obiecte, vase, veselă și tacâmuri",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt0-nutritie-bucataria"
+       ]
       }
      ]
     },
@@ -10864,8 +10932,10 @@
       {
        "id": "0-educatie-nutritionala-preparate-simple",
        "titlu": "Preparăm hrana: de la fructe curățate la gustări sănătoase",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt0-nutritie-preparate-simple"
+       ]
       }
      ]
     },
@@ -10876,14 +10946,18 @@
       {
        "id": "0-educatie-nutritionala-hidratarea",
        "titlu": "Apa și hidratarea",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt0-nutritie-hidratarea"
+       ]
       },
       {
        "id": "0-educatie-nutritionala-mesele-zilei",
        "titlu": "Mesele zilei: mic dejun, prânz, cină și gustări",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt0-nutritie-mesele-zilei"
+       ]
       }
      ]
     },
@@ -10894,8 +10968,10 @@
       {
        "id": "0-educatie-nutritionala-la-masa",
        "titlu": "La masă: așezăm masa, servim și vorbim frumos",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt0-nutritie-la-masa"
+       ]
       }
      ]
     },
@@ -10906,20 +10982,24 @@
       {
        "id": "0-educatie-nutritionala-mancare-si-miscare",
        "titlu": "Ce mâncăm când facem sport",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt0-nutritie-mancare-miscare"
+       ]
       },
       {
        "id": "0-educatie-nutritionala-mancare-si-somn",
        "titlu": "Ce mâncăm seara, ca să dormim bine",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt0-nutritie-mancare-somn"
+       ]
       }
      ]
     }
    ],
    "total": 14,
-   "gata": 0,
+   "gata": 14,
    "lucru": 0
   },
   {
@@ -10943,26 +11023,34 @@
       {
        "id": "1-educatie-nutritionala-peste-oua-lactate",
        "titlu": "Peștele, ouăle și lactatele",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt1-nutritie-peste-oua-lactate"
+       ]
       },
       {
        "id": "1-educatie-nutritionala-cereale-legume-leguminoase",
        "titlu": "Cerealele, legumele verzi, fructele uscate și leguminoasele",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt1-nutritie-cereale-legume"
+       ]
       },
       {
        "id": "1-educatie-nutritionala-zahar-si-bauturi",
        "titlu": "Zahărul și băuturile: ce bem în fiecare zi?",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt1-nutritie-zahar-bauturi"
+       ]
       },
       {
        "id": "1-educatie-nutritionala-piramida-ponderea",
        "titlu": "Piramida alimentelor: cât din fiecare grupă?",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt1-nutritie-piramida"
+       ]
       }
      ]
     },
@@ -10973,14 +11061,18 @@
       {
        "id": "1-educatie-nutritionala-igiena-si-ambalajul",
        "titlu": "Igiena la pregătirea mâncării, dinții și ambalajul verificat",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt1-nutritie-igiena-ambalaj"
+       ]
       },
       {
        "id": "1-educatie-nutritionala-local-de-sezon-exotic",
        "titlu": "De unde vin fructele și legumele? Produse locale, de sezon și exotice",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt1-nutritie-local-sezon"
+       ]
       }
      ]
     },
@@ -10991,8 +11083,10 @@
       {
        "id": "1-educatie-nutritionala-bucataria-curata",
        "titlu": "Bucătăria: aparate, ustensile, vase și curățenia lor",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt1-nutritie-bucataria"
+       ]
       }
      ]
     },
@@ -11003,14 +11097,18 @@
       {
        "id": "1-educatie-nutritionala-fierbem-coacem-prajim",
        "titlu": "Fierbem, coacem, prăjim: procedee și rețete simple",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt1-nutritie-fierbem-coacem"
+       ]
       },
       {
        "id": "1-educatie-nutritionala-fara-risipa",
        "titlu": "Fără risipă: cumpărăm și păstrăm cu grijă",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt1-nutritie-fara-risipa"
+       ]
       }
      ]
     },
@@ -11021,14 +11119,18 @@
       {
        "id": "1-educatie-nutritionala-masa-echilibrata",
        "titlu": "Masa echilibrată, jurnalul alimentar și mâncatul fără ecrane",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt1-nutritie-masa-echilibrata"
+       ]
       },
       {
        "id": "1-educatie-nutritionala-alergeni",
        "titlu": "Alergenii alimentari: ce sunt și cum îi recunoaștem",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt1-nutritie-alergeni"
+       ]
       }
      ]
     },
@@ -11039,8 +11141,10 @@
       {
        "id": "1-educatie-nutritionala-la-masa-acasa-si-in-oras",
        "titlu": "La masă acasă și în locuri publice",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt1-nutritie-la-masa"
+       ]
       }
      ]
     },
@@ -11051,20 +11155,24 @@
       {
        "id": "1-educatie-nutritionala-mancare-sport-somn",
        "titlu": "Mâncarea, sportul și somnul",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt1-nutritie-sport-somn"
+       ]
       },
       {
        "id": "1-educatie-nutritionala-mancare-pentru-invatat",
        "titlu": "Mâncarea pentru învățat",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt1-nutritie-pentru-invatat"
+       ]
       }
      ]
     }
    ],
    "total": 14,
-   "gata": 0,
+   "gata": 14,
    "lucru": 0
   },
   {
@@ -11233,32 +11341,42 @@
       {
        "id": "1-prevenirea-riscului-rutier-drumul-public",
        "titlu": "Drumul public: stradă, șosea, carosabil, trotuar, intersecție",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt1-rutier-drumul-public"
+       ]
       },
       {
        "id": "1-prevenirea-riscului-rutier-participantii-la-trafic",
        "titlu": "Cine circulă pe stradă: pietoni, bicicliști, mașini, motociclete",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt1-rutier-participantii"
+       ]
       },
       {
        "id": "1-prevenirea-riscului-rutier-indicatoare-marcaje-pietoni",
        "titlu": "Indicatoare și marcaje pentru pietoni: ce ne spun",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt1-rutier-indicatoare-marcaje"
+       ]
       },
       {
        "id": "1-prevenirea-riscului-rutier-semaforul-pietoni",
        "titlu": "Semaforul de la trecerea de pietoni (și ce faci dacă e defect)",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt1-rutier-semaforul"
+       ]
       },
       {
        "id": "1-prevenirea-riscului-rutier-riscuri-pieton",
        "titlu": "Pericole pe drumul spre școală",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt1-rutier-pericole-drum-scoala"
+       ]
       }
      ]
     },
@@ -11269,20 +11387,26 @@
       {
        "id": "1-prevenirea-riscului-rutier-pe-trotuar",
        "titlu": "Pietonul merge pe trotuar",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt1-rutier-pe-trotuar"
+       ]
       },
       {
        "id": "1-prevenirea-riscului-rutier-traversarea-strazii",
        "titlu": "Traversăm strada corect",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt1-rutier-traversarea"
+       ]
       },
       {
        "id": "1-prevenirea-riscului-rutier-conduita-preventiva",
        "titlu": "Pietonul prevăzător: cum evit riscul pe stradă",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt1-rutier-pieton-prevazator"
+       ]
       }
      ]
     },
@@ -11293,20 +11417,24 @@
       {
        "id": "1-prevenirea-riscului-rutier-politete-in-trafic",
        "titlu": "Respect și politețe pe stradă",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt1-rutier-politete"
+       ]
       },
       {
        "id": "1-prevenirea-riscului-rutier-locuri-nesigure",
        "titlu": "Când strada nu e sigură: fără trecere, marcaje șterse, semafor stricat",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt1-rutier-locuri-nesigure"
+       ]
       }
      ]
     }
    ],
    "total": 10,
-   "gata": 0,
+   "gata": 10,
    "lucru": 0
   },
   {
@@ -11618,32 +11746,42 @@
       {
        "id": "1-educatie-sanatate-corpul-uman",
        "titlu": "Corpul meu: părțile corpului și organele din interior",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt1-sanatate-corpul-uman"
+       ]
       },
       {
        "id": "1-educatie-sanatate-organele-de-simt",
        "titlu": "Organele de simț: văd, aud, miros, gust, pipăi",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt1-sanatate-organele-de-simt"
+       ]
       },
       {
        "id": "1-educatie-sanatate-sanatos-bolnav",
        "titlu": "Ce înseamnă să fii sănătos? Starea de sănătate și boala",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt1-sanatate-sanatos-bolnav"
+       ]
       },
       {
        "id": "1-educatie-sanatate-crestem",
        "titlu": "Creștem și ne schimbăm: copilăria",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt1-sanatate-crestem"
+       ]
       },
       {
        "id": "1-educatie-sanatate-ma-ingrijesc-singur",
        "titlu": "Mă îngrijesc singur: deprinderi care îmi protejează sănătatea",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt1-sanatate-ma-ingrijesc-singur"
+       ]
       }
      ]
     },
@@ -11654,32 +11792,42 @@
       {
        "id": "1-educatie-sanatate-dintii",
        "titlu": "Dinți curați, dinți sănătoși: igiena gurii",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt1-sanatate-dintii"
+       ]
       },
       {
        "id": "1-educatie-sanatate-maini-unghii-par",
        "titlu": "Mâini, unghii și păr curate",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt1-sanatate-maini-unghii-par"
+       ]
       },
       {
        "id": "1-educatie-sanatate-corp-haine-incaltaminte",
        "titlu": "Corpul, hainele și încălțămintea curate",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt1-sanatate-corp-haine-incaltaminte"
+       ]
       },
       {
        "id": "1-educatie-sanatate-boli-lipsa-igiena",
        "titlu": "Microbii și bolile mâinilor murdare",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt1-sanatate-boli-lipsa-igiena"
+       ]
       },
       {
        "id": "1-educatie-sanatate-gripa-viroze",
        "titlu": "Gripa și răceala: cum ne ferim de viroze",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt1-sanatate-gripa-viroze"
+       ]
       }
      ]
     },
@@ -11690,8 +11838,10 @@
       {
        "id": "1-educatie-sanatate-programul-zilei",
        "titlu": "Programul meu zilnic: învățătură, joacă, mișcare și somn",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt1-sanatate-programul-zilei"
+       ]
       }
      ]
     },
@@ -11702,8 +11852,10 @@
       {
        "id": "1-educatie-sanatate-mediu-curat",
        "titlu": "Un mediu sănătos: curățenia în clasa și școala mea",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt1-sanatate-mediu-curat"
+       ]
       }
      ]
     },
@@ -11714,20 +11866,26 @@
       {
        "id": "1-educatie-sanatate-eu-si-ceilalti",
        "titlu": "Cine sunt eu? Locul meu în colectiv",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt1-sanatate-eu-si-ceilalti"
+       ]
       },
       {
        "id": "1-educatie-sanatate-diferiti-la-fel",
        "titlu": "Diferiți și totuși la fel: solidaritatea cu persoanele cu nevoi",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt1-sanatate-diferiti-la-fel"
+       ]
       },
       {
        "id": "1-educatie-sanatate-emotiile",
        "titlu": "Emoțiile mele: le recunosc și le controlez",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt1-sanatate-emotiile"
+       ]
       }
      ]
     },
@@ -11738,14 +11896,18 @@
       {
        "id": "1-educatie-sanatate-tipuri-alimente",
        "titlu": "Alimente variate pentru un corp sănătos: vitamine și iod",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt1-sanatate-tipuri-alimente"
+       ]
       },
       {
        "id": "1-educatie-sanatate-termen-valabilitate",
        "titlu": "Termenul de valabilitate și păstrarea alimentelor",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt1-sanatate-termen-valabilitate"
+       ]
       }
      ]
     },
@@ -11756,8 +11918,10 @@
       {
        "id": "1-educatie-sanatate-familia",
        "titlu": "Eu și familia mea: roluri în familie; fete și băieți",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt1-sanatate-familia"
+       ]
       }
      ]
     },
@@ -11768,8 +11932,10 @@
       {
        "id": "1-educatie-sanatate-substante-daunatoare",
        "titlu": "Substanțe care ne fac rău: le recunosc și le evit",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt1-sanatate-substante-daunatoare"
+       ]
       }
      ]
     },
@@ -11780,20 +11946,24 @@
       {
        "id": "1-educatie-sanatate-prevenirea-accidentelor",
        "titlu": "Cum previn accidentele acasă, la școală și pe stradă",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt1-sanatate-prevenirea-accidentelor"
+       ]
       },
       {
        "id": "1-educatie-sanatate-agresivitate-drepturi",
        "titlu": "Fără violență la școală: drepturile mele și ale colegilor",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt1-sanatate-agresivitate-drepturi"
+       ]
       }
      ]
     }
    ],
    "total": 21,
-   "gata": 0,
+   "gata": 21,
    "lucru": 0
   },
   {
@@ -13154,14 +13324,18 @@
       {
        "id": "1-aventura-universului-ziua-si-noaptea",
        "titlu": "Ziua și noaptea: de ce e întuneric noaptea?",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt1-univers-zi-noapte"
+       ]
       },
       {
        "id": "1-aventura-universului-anotimpurile-si-vremea",
        "titlu": "Anotimpurile și vremea: cum se adaptează plantele și animalele",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt1-univers-anotimpuri-vremea"
+       ]
       }
      ]
     },
@@ -13172,20 +13346,26 @@
       {
        "id": "1-aventura-universului-sistemul-solar",
        "titlu": "Sistemul Solar: Soarele și planetele",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt1-univers-sistemul-solar"
+       ]
       },
       {
        "id": "1-aventura-universului-pamantul",
        "titlu": "Pământul, planeta noastră",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt1-univers-pamantul"
+       ]
       },
       {
        "id": "1-aventura-universului-luna",
        "titlu": "Luna și fazele ei",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt1-univers-luna"
+       ]
       }
      ]
     },
@@ -13196,14 +13376,18 @@
       {
        "id": "1-aventura-universului-surse-de-lumina-poluare",
        "titlu": "Surse de lumină și poluarea luminoasă",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt1-univers-lumina-poluare"
+       ]
       },
       {
        "id": "1-aventura-universului-viteza-sunetului-luminii",
        "titlu": "Cine ajunge primul? Viteza sunetului și viteza luminii",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt1-univers-sunet-lumina-viteza"
+       ]
       }
      ]
     },
@@ -13214,14 +13398,18 @@
       {
        "id": "1-aventura-universului-conditiile-vietii",
        "titlu": "Ce îi trebuie vieții? Apa, aerul, lumina",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt1-univers-conditiile-vietii"
+       ]
       },
       {
        "id": "1-aventura-universului-imponderabilitatea",
        "titlu": "Plutind în spațiu: imponderabilitatea și hrana astronauților",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt1-univers-imponderabilitatea"
+       ]
       }
      ]
     },
@@ -13232,14 +13420,18 @@
       {
        "id": "1-aventura-universului-sateliti-si-rachete",
        "titlu": "Sateliți artificiali și rachete",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt1-univers-sateliti-rachete"
+       ]
       },
       {
        "id": "1-aventura-universului-statia-spatiala",
        "titlu": "Stația Spațială Internațională",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt1-univers-statia-spatiala"
+       ]
       }
      ]
     },
@@ -13250,14 +13442,16 @@
       {
        "id": "1-aventura-universului-vreau-sa-fiu-astronaut",
        "titlu": "Vreau să fiu astronaut! Astronaut, cosmonaut, taikonaut, costumul și meseriile spațiale",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt1-univers-astronaut"
+       ]
       }
      ]
     }
    ],
    "total": 12,
-   "gata": 0,
+   "gata": 12,
    "lucru": 0
   },
   {

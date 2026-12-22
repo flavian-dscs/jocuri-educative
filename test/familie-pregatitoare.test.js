@@ -32,7 +32,7 @@ test('familie: drumul de la clasa pregătitoare', async () => {
 
     let d = (await p('GET', `/copii/${id}/drum`)).body;
     assert.equal(d.grade, 0);
-    const cp = LA.toate().filter((l) => l.clasa === 0);
+    const cp = LA.toate().filter((l) => l.clasa === 0 && !l.id.startsWith('opt')); // opționalele nu sunt pe drum
     const toate = d.materii.filter((m) => m.subject !== 'stiai').flatMap((m) => m.unitati.flatMap((u) => u.lectii)); // 💡 „Știai că?” e din catalog, nu animată
     assert.equal(toate.length, cp.length, 'toate lecțiile animate de la pregătitoare sunt pe drum');
     assert.equal(new Set(toate.map((l) => l.id)).size, toate.length, 'fiecare lecție o singură dată');

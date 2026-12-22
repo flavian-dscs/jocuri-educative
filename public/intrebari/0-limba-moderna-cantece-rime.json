@@ -1,0 +1,1514 @@
+{
+ "id": "0-limba-moderna-cantece-rime",
+ "titlu": "Cântece, rime și mesaje trăsnite",
+ "clasa": 0,
+ "materie": "limba-moderna",
+ "usor": [
+  [
+   "Ce înseamnă shoe? 👞",
+   "pantof",
+   [
+    "ușă",
+    "ploaie"
+   ],
+   "Shoe: pantof."
+  ],
+  [
+   "Ce înseamnă door? 🚪",
+   "ușă",
+   [
+    "pantof",
+    "masă"
+   ],
+   "Door: ușă."
+  ],
+  [
+   "Ce înseamnă rain? 🌧️",
+   "ploaie",
+   [
+    "soare",
+    "zăpadă"
+   ],
+   "Rain: ploaie."
+  ],
+  [
+   "Ce rimează cu two?",
+   "shoe",
+   [
+    "door",
+    "rain"
+   ],
+   "Two și shoe se termină la fel."
+  ],
+  [
+   "Ce rimează cu four?",
+   "door",
+   [
+    "shoe",
+    "rain"
+   ],
+   "Four și door se termină la fel."
+  ],
+  [
+   "Rain, rain, ...",
+   "go away!",
+   [
+    "buckle my shoe!",
+    "knock at the door!"
+   ],
+   "Rain, rain, go away!"
+  ],
+  [
+   "One, two, ...",
+   "buckle my shoe",
+   [
+    "knock at the door",
+    "go away"
+   ],
+   "One, two, buckle my shoe."
+  ],
+  [
+   "Three, four, ...",
+   "knock at the door",
+   [
+    "buckle my shoe",
+    "go away"
+   ],
+   "Three, four, knock at the door."
+  ],
+  [
+   "Cuvintele care se termină la fel fac o...",
+   "rimă",
+   [
+    "ceartă",
+    "pauză"
+   ],
+   "Rima: cuvinte care sună la fel la final."
+  ],
+  [
+   "Ce facem la Three, four?",
+   "bat la ușă",
+   [
+    "îmi închei pantoful",
+    "dorm"
+   ],
+   "Knock at the door: bat la ușă."
+  ],
+  [
+   "Ce facem la One, two?",
+   "îmi închei pantoful",
+   [
+    "bat la ușă",
+    "cânt"
+   ],
+   "Buckle my shoe: îmi închei pantoful."
+  ],
+  [
+   "Ce îi spunem ploii?",
+   "Go away!",
+   [
+    "Hello!",
+    "Come here!"
+   ],
+   "Rain, rain, go away!"
+  ],
+  [
+   "Ce înseamnă go away?",
+   "du-te",
+   [
+    "vino",
+    "stai"
+   ],
+   "Go away: du-te."
+  ],
+  [
+   "Cum se spune pantof în engleză?",
+   "shoe",
+   [
+    "door",
+    "rain"
+   ],
+   "Pantof: shoe."
+  ],
+  [
+   "Cum se spune ușă în engleză?",
+   "door",
+   [
+    "shoe",
+    "four"
+   ],
+   "Ușă: door."
+  ],
+  [
+   "Cum se spune ploaie în engleză?",
+   "rain",
+   [
+    "shoe",
+    "door"
+   ],
+   "Ploaie: rain."
+  ],
+  [
+   "👞 Ce e?",
+   "shoe",
+   [
+    "door",
+    "rain"
+   ],
+   "Shoe."
+  ],
+  [
+   "🚪 Ce e?",
+   "door",
+   [
+    "shoe",
+    "two"
+   ],
+   "Door."
+  ],
+  [
+   "🌧️ Ce e?",
+   "rain",
+   [
+    "door",
+    "shoe"
+   ],
+   "Rain."
+  ],
+  [
+   "Ce cântăm când plouă?",
+   "Rain, rain, go away",
+   [
+    "One, two, buckle my shoe",
+    "Head, shoulders"
+   ],
+   "Rima ploii."
+  ],
+  [
+   "Rimele se spun cu...",
+   "ritm",
+   [
+    "tăcere",
+    "supărare"
+   ],
+   "Le spunem cu ritm și batem din palme."
+  ],
+  [
+   "Ce facem cu palmele când spunem rima?",
+   "batem ritmul",
+   [
+    "le ascundem",
+    "le spălăm"
+   ],
+   "Batem din palme în ritm.",
+   "👏"
+  ],
+  [
+   "Cine ne învață rimele?",
+   "Feni",
+   [
+    "Cifo",
+    "Iepu"
+   ],
+   "Vulpița Feni.",
+   "🦊"
+  ],
+  [
+   "Rimele noastre românești seamănă cu...",
+   "numărătorile",
+   [
+    "știrile",
+    "rețetele"
+   ],
+   "Ca numărătorile noastre."
+  ],
+  [
+   "Ce numere sunt în rimă?",
+   "one, two, three, four",
+   [
+    "six, seven",
+    "nine, ten"
+   ],
+   "One, two, three, four."
+  ],
+  [
+   "Ce sună la fel: two și shoe?",
+   "da",
+   [
+    "nu"
+   ],
+   "Two și shoe rimează."
+  ],
+  [
+   "Ce sună la fel: four și door?",
+   "da",
+   [
+    "nu"
+   ],
+   "Four și door rimează."
+  ],
+  [
+   "Sună la fel: two și door?",
+   "nu",
+   [
+    "da"
+   ],
+   "Two rimează cu shoe, nu cu door."
+  ],
+  [
+   "Ce înseamnă knock?",
+   "bat (la ușă)",
+   [
+    "sar",
+    "dorm"
+   ],
+   "Knock: bat la ușă."
+  ],
+  [
+   "Ce facem cu mâna la knock at the door?",
+   "ciocănim",
+   [
+    "facem cu mâna",
+    "aplaudăm"
+   ],
+   "Ciocănim în ușă: cioc-cioc.",
+   "🚪"
+  ],
+  [
+   "Ce facem la buckle my shoe?",
+   "închidem pantoful",
+   [
+    "ne descălțăm",
+    "sărim"
+   ],
+   "Închidem catarama pantofului."
+  ],
+  [
+   "Rain e vremea cu...",
+   "picături",
+   [
+    "soare",
+    "zăpadă"
+   ],
+   "Rain: ploaie.",
+   "💧"
+  ],
+  [
+   "Ce rimă e pentru zilele ploioase?",
+   "Rain, rain, go away",
+   [
+    "One, two, buckle my shoe",
+    "Three, four"
+   ],
+   "Rima ploii."
+  ],
+  [
+   "Ce rimă are numere?",
+   "One, two, buckle my shoe",
+   [
+    "Rain, rain, go away",
+    "Hello!"
+   ],
+   "Rima cu numere."
+  ],
+  [
+   "În ce limbă sunt rimele?",
+   "engleză",
+   [
+    "română",
+    "germană"
+   ],
+   "Rimele sunt în engleză."
+  ],
+  [
+   "Ce putem face pe un cântec?",
+   "ne mișcăm",
+   [
+    "dormim",
+    "tăcem"
+   ],
+   "Ne mișcăm și mimăm."
+  ],
+  [
+   "Ce e un cântec?",
+   "muzică cu cuvinte",
+   [
+    "un desen",
+    "o carte"
+   ],
+   "Cântecul are muzică și cuvinte.",
+   "🎵"
+  ],
+  [
+   "Ce instrument folosim? Palmele! Cum?",
+   "batem ritmul",
+   [
+    "le ascundem",
+    "le punem pe ochi"
+   ],
+   "Palmele țin ritmul."
+  ],
+  [
+   "Ce cuvânt e despre vreme?",
+   "rain",
+   [
+    "shoe",
+    "door"
+   ],
+   "Rain: ploaie."
+  ],
+  [
+   "Ce cuvânt e o haină de picior?",
+   "shoe",
+   [
+    "door",
+    "rain"
+   ],
+   "Shoe: pantof."
+  ],
+  [
+   "Ce cuvânt e o parte a casei?",
+   "door",
+   [
+    "shoe",
+    "rain"
+   ],
+   "Door: ușă."
+  ],
+  [
+   "Ce cuvânt e un număr?",
+   "two",
+   [
+    "shoe",
+    "door"
+   ],
+   "Two: doi."
+  ],
+  [
+   "Ce cuvânt e un număr?",
+   "four",
+   [
+    "rain",
+    "shoe"
+   ],
+   "Four: patru."
+  ],
+  [
+   "Ce spunem cu „gurița ca un peștișor”?",
+   "sunete rotunde",
+   [
+    "țipete",
+    "nimic"
+   ],
+   "Facem gura rotundă la sunete ca „u”.",
+   "🐟"
+  ],
+  [
+   "Ce sunet rotund e în two și shoe?",
+   "u",
+   [
+    "a",
+    "i"
+   ],
+   "Two și shoe se termină cu „u”."
+  ],
+  [
+   "Ce sunet e la finalul lui four și door?",
+   "„or”",
+   [
+    "„u”",
+    "„ein”"
+   ],
+   "Four și door se termină la fel."
+  ],
+  [
+   "Elefantul zboară. E adevărat?",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Elefantul nu zboară: e un mesaj trăsnit.",
+   "🐘"
+  ],
+  [
+   "Peștele cântă la pian. E adevărat?",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "E un mesaj trăsnit, de râs.",
+   "🐟"
+  ],
+  [
+   "Pisica face miau. E adevărat?",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Pisica chiar face miau.",
+   "🐱"
+  ],
+  [
+   "Ce e un „mesaj trăsnit”?",
+   "o glumă imposibilă",
+   [
+    "o știre",
+    "o regulă"
+   ],
+   "Mesajele trăsnite ne fac să râdem."
+  ],
+  [
+   "Ce mesaj e trăsnit?",
+   "Vaca zboară.",
+   [
+    "Câinele latră.",
+    "Pisica toarce."
+   ],
+   "Vaca nu zboară."
+  ],
+  [
+   "Ce mesaj e trăsnit?",
+   "Melcul aleargă repede.",
+   [
+    "Pasărea zboară.",
+    "Peștele înoată."
+   ],
+   "Melcul e foarte încet."
+  ],
+  [
+   "Ce mesaj e adevărat?",
+   "Peștele înoată.",
+   [
+    "Peștele zboară.",
+    "Peștele latră."
+   ],
+   "Peștele înoată."
+  ],
+  [
+   "Ce mesaj e adevărat?",
+   "Pasărea zboară.",
+   [
+    "Pasărea înoată sub pământ.",
+    "Pasărea latră."
+   ],
+   "Pasărea zboară."
+  ]
+ ],
+ "normal": [
+  [
+   "Ce lipsește? One, two, buckle my ___",
+   "shoe",
+   [
+    "door",
+    "rain"
+   ],
+   "One, two, buckle my shoe."
+  ],
+  [
+   "Ce lipsește? Three, four, knock at the ___",
+   "door",
+   [
+    "shoe",
+    "rain"
+   ],
+   "Knock at the door."
+  ],
+  [
+   "Ce lipsește? Rain, rain, go ___!",
+   "away",
+   [
+    "door",
+    "shoe"
+   ],
+   "Rain, rain, go away!"
+  ],
+  [
+   "Ce lipsește? ___, two, buckle my shoe",
+   "One",
+   [
+    "Three",
+    "Rain"
+   ],
+   "One, two."
+  ],
+  [
+   "Ce lipsește? Three, ___, knock at the door",
+   "four",
+   [
+    "two",
+    "one"
+   ],
+   "Three, four."
+  ],
+  [
+   "Ce lipsește? ___, rain, go away!",
+   "Rain",
+   [
+    "Shoe",
+    "Door"
+   ],
+   "Rain, rain."
+  ],
+  [
+   "Ce lipsește? One, two, ___ my shoe",
+   "buckle",
+   [
+    "knock",
+    "go"
+   ],
+   "Buckle my shoe."
+  ],
+  [
+   "Ce lipsește? Three, four, ___ at the door",
+   "knock",
+   [
+    "buckle",
+    "go"
+   ],
+   "Knock at the door."
+  ],
+  [
+   "Ce vine după „One, two, buckle my shoe”?",
+   "Three, four, knock at the door",
+   [
+    "Rain, rain, go away",
+    "One, two"
+   ],
+   "Rima continuă cu three, four."
+  ],
+  [
+   "Ce rimează: two și...",
+   "shoe",
+   [
+    "four",
+    "rain"
+   ],
+   "Two – shoe."
+  ],
+  [
+   "Ce rimează: four și...",
+   "door",
+   [
+    "two",
+    "shoe"
+   ],
+   "Four – door."
+  ],
+  [
+   "Ce rimează: door și...",
+   "four",
+   [
+    "two",
+    "rain"
+   ],
+   "Door – four."
+  ],
+  [
+   "Ce rimează: shoe și...",
+   "two",
+   [
+    "four",
+    "door"
+   ],
+   "Shoe – two."
+  ],
+  [
+   "Care pereche rimează?",
+   "two – shoe",
+   [
+    "two – door",
+    "four – shoe"
+   ],
+   "Two și shoe."
+  ],
+  [
+   "Care pereche rimează?",
+   "four – door",
+   [
+    "four – shoe",
+    "two – rain"
+   ],
+   "Four și door."
+  ],
+  [
+   "Care pereche nu rimează?",
+   "two – door",
+   [
+    "two – shoe",
+    "four – door"
+   ],
+   "Two nu rimează cu door."
+  ],
+  [
+   "Care nu se potrivește? shoe, door, rain, two",
+   "rain",
+   [
+    "shoe",
+    "door"
+   ],
+   "Rain nu e în rima cu numere."
+  ],
+  [
+   "Ce mimăm la „knock at the door”?",
+   "ciocănim",
+   [
+    "sărim",
+    "dormim"
+   ],
+   "Ciocănim.",
+   "🚪"
+  ],
+  [
+   "Ce mimăm la „buckle my shoe”?",
+   "închidem pantoful",
+   [
+    "ciocănim",
+    "înotăm"
+   ],
+   "Ne aplecăm la pantof.",
+   "👞"
+  ],
+  [
+   "Ce mimăm la „go away”?",
+   "facem semn „du-te”",
+   [
+    "chemăm",
+    "aplaudăm"
+   ],
+   "Facem cu mâna: du-te."
+  ],
+  [
+   "Ce cuvânt din rimă e despre pantof?",
+   "shoe",
+   [
+    "door",
+    "rain"
+   ],
+   "Shoe."
+  ],
+  [
+   "Ce cuvânt din rimă e despre ușă?",
+   "door",
+   [
+    "shoe",
+    "four"
+   ],
+   "Door."
+  ],
+  [
+   "Câte numere sunt în rimă? one, two, three, four",
+   "4",
+   [
+    "3",
+    "5"
+   ],
+   "Patru numere."
+  ],
+  [
+   "Câte cuvinte are „Rain, rain, go away”?",
+   "4",
+   [
+    "3",
+    "5"
+   ],
+   "Rain, rain, go, away."
+  ],
+  [
+   "De câte ori spunem rain?",
+   "2",
+   [
+    "1",
+    "3"
+   ],
+   "Rain, rain: de două ori."
+  ],
+  [
+   "Câte rime am învățat? buckle my shoe, knock at the door, go away",
+   "3",
+   [
+    "2",
+    "4"
+   ],
+   "Trei rime."
+  ],
+  [
+   "Ce numere sunt în „One, two, buckle my shoe”?",
+   "1 și 2",
+   [
+    "3 și 4",
+    "5 și 6"
+   ],
+   "One și two."
+  ],
+  [
+   "Ce numere sunt în „Three, four, knock at the door”?",
+   "3 și 4",
+   [
+    "1 și 2",
+    "4 și 5"
+   ],
+   "Three și four."
+  ],
+  [
+   "Ce zi e bună pentru „Rain, rain, go away”?",
+   "o zi ploioasă",
+   [
+    "o zi însorită",
+    "o zi cu zăpadă"
+   ],
+   "Când plouă.",
+   "🌧️"
+  ],
+  [
+   "De ce spunem „go away” ploii?",
+   "vrem soare",
+   [
+    "vrem mai multă ploaie",
+    "ne place ploaia"
+   ],
+   "Vrem să iasă soarele.",
+   "☀️"
+  ],
+  [
+   "Ce sunet bate ritmul?",
+   "👏",
+   [
+    "🔇",
+    "💤"
+   ],
+   "Batem din palme."
+  ],
+  [
+   "Ce facem când spunem rima: stăm sau ne mișcăm?",
+   "ne mișcăm",
+   [
+    "stăm nemișcați",
+    "dormim"
+   ],
+   "Ne mișcăm și mimăm."
+  ],
+  [
+   "Ce cuvânt rimează cu „mere”, în română?",
+   "pere",
+   [
+    "mașină",
+    "ploaie"
+   ],
+   "Mere – pere: rimează."
+  ],
+  [
+   "Ce cuvânt rimează cu „pisică”, în română?",
+   "furnică",
+   [
+    "câine",
+    "masă"
+   ],
+   "Pisică – furnică."
+  ],
+  [
+   "Ce cuvânt rimează cu „soare”, în română?",
+   "floare",
+   [
+    "lună",
+    "apă"
+   ],
+   "Soare – floare."
+  ],
+  [
+   "Ce cuvânt rimează cu „casă”, în română?",
+   "masă",
+   [
+    "ușă",
+    "pom"
+   ],
+   "Casă – masă."
+  ],
+  [
+   "Ce rimează cu „box”, cutie, în engleză?",
+   "fox",
+   [
+    "cat",
+    "dog"
+   ],
+   "Fox – box: rimează.",
+   "🦊"
+  ],
+  [
+   "Ce înseamnă fox?",
+   "vulpe",
+   [
+    "cutie",
+    "câine"
+   ],
+   "Fox: vulpe, ca Feni!",
+   "🦊"
+  ],
+  [
+   "Ce animal e Feni, în engleză?",
+   "fox",
+   [
+    "cat",
+    "dog"
+   ],
+   "Feni e o vulpiță: fox."
+  ],
+  [
+   "Ce mesaj e trăsnit?",
+   "Elefantul zboară.",
+   [
+    "Elefantul are trompă.",
+    "Elefantul e mare."
+   ],
+   "Elefantul nu zboară."
+  ],
+  [
+   "Ce mesaj e trăsnit?",
+   "Ploaia e uscată.",
+   [
+    "Ploaia e udă.",
+    "Ploaia cade din nori."
+   ],
+   "Ploaia e udă."
+  ],
+  [
+   "Ce mesaj e trăsnit?",
+   "Pantoful cântă.",
+   [
+    "Pantoful e în picior.",
+    "Pantoful are șiret."
+   ],
+   "Pantoful nu cântă."
+  ],
+  [
+   "Ce mesaj e trăsnit?",
+   "Ușa mănâncă.",
+   [
+    "Ușa se deschide.",
+    "Ușa se închide."
+   ],
+   "Ușa nu mănâncă."
+  ],
+  [
+   "De ce râdem la mesajele trăsnite?",
+   "sunt imposibile",
+   [
+    "sunt triste",
+    "sunt adevărate"
+   ],
+   "Lucrurile imposibile sunt amuzante."
+  ],
+  [
+   "Ce face gura la sunetul „u” din two?",
+   "se face rotundă",
+   [
+    "se deschide larg",
+    "se închide"
+   ],
+   "Ca un peștișor.",
+   "🐟"
+  ],
+  [
+   "Ce animal imităm cu gurița rotundă?",
+   "peștișorul",
+   [
+    "leul",
+    "elefantul"
+   ],
+   "Gurița ca un peștișor."
+  ],
+  [
+   "Ce cântec e despre corp?",
+   "Head, shoulders, knees and toes",
+   [
+    "Rain, rain, go away",
+    "One, two, buckle my shoe"
+   ],
+   "Cântecul corpului."
+  ],
+  [
+   "Cum spunem rima: tare și urât sau cu ritm?",
+   "cu ritm",
+   [
+    "tare și urât",
+    "foarte încet"
+   ],
+   "Cu ritm, frumos."
+  ],
+  [
+   "Ce cuvinte se termină la fel?",
+   "two, shoe",
+   [
+    "two, rain",
+    "door, shoe"
+   ],
+   "Two și shoe."
+  ],
+  [
+   "Ce cuvinte se termină la fel?",
+   "four, door",
+   [
+    "four, rain",
+    "two, door"
+   ],
+   "Four și door."
+  ],
+  [
+   "Ce cuvânt se termină ca two?",
+   "shoe",
+   [
+    "rain",
+    "door"
+   ],
+   "Two și shoe se termină cu „u”."
+  ],
+  [
+   "Ce cuvânt rimează cu „lună”, în română?",
+   "furtună",
+   [
+    "soare",
+    "stea"
+   ],
+   "Lună – furtună."
+  ],
+  [
+   "Ce cuvânt rimează cu „cal”, în română?",
+   "val",
+   [
+    "vacă",
+    "cap"
+   ],
+   "Cal – val."
+  ],
+  [
+   "Ce face corpul pe cântec?",
+   "se mișcă în ritm",
+   [
+    "doarme",
+    "se ascunde"
+   ],
+   "Ne mișcăm pe muzică."
+  ],
+  [
+   "Ce spunem la final, după rimă?",
+   "Very good!",
+   [
+    "Go away!",
+    "Knock!"
+   ],
+   "Feni ne laudă: Very good!"
+  ],
+  [
+   "Ce face Feni la „knock at the door”?",
+   "ciocănește",
+   [
+    "sare",
+    "doarme"
+   ],
+   "Cioc-cioc la ușă.",
+   "🚪"
+  ]
+ ],
+ "greu": [
+  [
+   "Rima întreagă: One, two, buckle my shoe. Three, four, ...",
+   "knock at the door",
+   [
+    "go away",
+    "buckle my shoe"
+   ],
+   "Three, four, knock at the door."
+  ],
+  [
+   "Ce vine înainte de „knock at the door”?",
+   "Three, four",
+   [
+    "One, two",
+    "Rain, rain"
+   ],
+   "Three, four, knock at the door."
+  ],
+  [
+   "Ce vine înainte de „buckle my shoe”?",
+   "One, two",
+   [
+    "Three, four",
+    "Rain, rain"
+   ],
+   "One, two, buckle my shoe."
+  ],
+  [
+   "Ce vine înainte de „go away”?",
+   "Rain, rain",
+   [
+    "One, two",
+    "Three, four"
+   ],
+   "Rain, rain, go away."
+  ],
+  [
+   "Ce urmează? One, two, buckle my...",
+   "shoe",
+   [
+    "door",
+    "rain"
+   ],
+   "One, two, buckle my shoe."
+  ],
+  [
+   "Ce urmează? Three, four, knock at the...",
+   "door",
+   [
+    "shoe",
+    "rain"
+   ],
+   "Knock at the door."
+  ],
+  [
+   "Ce e greșit? „One, two, knock at the door”",
+   "trebuie buckle my shoe",
+   [
+    "e corect",
+    "trebuie go away"
+   ],
+   "La one, two: buckle my shoe."
+  ],
+  [
+   "Ce e greșit? „Three, four, buckle my shoe”",
+   "trebuie knock at the door",
+   [
+    "e corect",
+    "trebuie go away"
+   ],
+   "La three, four: knock at the door."
+  ],
+  [
+   "Ce e greșit? „Rain, rain, come here!”",
+   "trebuie go away",
+   [
+    "e corect",
+    "trebuie buckle"
+   ],
+   "Ploii îi spunem go away."
+  ],
+  [
+   "De ce shoe merge după two?",
+   "rimează",
+   [
+    "e mai lung",
+    "e un număr"
+   ],
+   "Two și shoe rimează."
+  ],
+  [
+   "De ce door merge după four?",
+   "rimează",
+   [
+    "e un pantof",
+    "e un număr"
+   ],
+   "Four și door rimează."
+  ],
+  [
+   "Ce rimă începe cu cuvântul rain?",
+   "Rain, rain, go away",
+   [
+    "One, two",
+    "Three, four"
+   ],
+   "Rain, rain, go away."
+  ],
+  [
+   "Ce cuvânt englezesc rimează cu „cat”?",
+   "hat",
+   [
+    "dog",
+    "ball"
+   ],
+   "Cat – hat.",
+   "🎩"
+  ],
+  [
+   "Ce cuvânt englezesc rimează cu „ball”?",
+   "wall",
+   [
+    "car",
+    "doll"
+   ],
+   "Ball – wall."
+  ],
+  [
+   "Ce cuvânt englezesc rimează cu „fox”?",
+   "box",
+   [
+    "dog",
+    "cat"
+   ],
+   "Fox – box.",
+   "📦"
+  ],
+  [
+   "Ce cuvânt englezesc rimează cu „rain”?",
+   "train",
+   [
+    "car",
+    "ball"
+   ],
+   "Rain – train!",
+   "🚂"
+  ],
+  [
+   "Ce cuvânt englezesc rimează cu „door”?",
+   "four",
+   [
+    "two",
+    "shoe"
+   ],
+   "Door – four."
+  ],
+  [
+   "Ce cuvânt englezesc rimează cu „two”?",
+   "shoe",
+   [
+    "four",
+    "rain"
+   ],
+   "Two – shoe."
+  ],
+  [
+   "Ce cuvânt românesc rimează cu „nor”?",
+   "dor",
+   [
+    "cer",
+    "ploaie"
+   ],
+   "Nor – dor: se termină la fel."
+  ],
+  [
+   "Ce cuvânt românesc rimează cu „ușă”?",
+   "mătușă",
+   [
+    "casă",
+    "geam"
+   ],
+   "Ușă – mătușă."
+  ],
+  [
+   "Ce cuvânt românesc rimează cu „pantof”?",
+   "cartof",
+   [
+    "pantă",
+    "pantalon"
+   ],
+   "Pantof – cartof."
+  ],
+  [
+   "Ce cuvânt românesc rimează cu „floare”?",
+   "soare",
+   [
+    "floricică",
+    "pom"
+   ],
+   "Floare – soare."
+  ],
+  [
+   "Ce cuvânt românesc rimează cu „ceas”?",
+   "nas",
+   [
+    "ochi",
+    "timp"
+   ],
+   "Ceas – nas."
+  ],
+  [
+   "Ce cuvânt românesc rimează cu „pisoi”?",
+   "apoi",
+   [
+    "pisică",
+    "lapte"
+   ],
+   "Pisoi – apoi."
+  ],
+  [
+   "Ce cuvânt românesc rimează cu „carte”?",
+   "parte",
+   [
+    "caiet",
+    "pagină"
+   ],
+   "Carte – parte."
+  ],
+  [
+   "Ce cuvânt englezesc rimează cu „dog”?",
+   "frog",
+   [
+    "cat",
+    "car"
+   ],
+   "Dog – frog (broască).",
+   "🐸"
+  ],
+  [
+   "Ce cuvânt englezesc rimează cu „car”?",
+   "star",
+   [
+    "train",
+    "ball"
+   ],
+   "Car – star (stea).",
+   "⭐"
+  ],
+  [
+   "Ce urmează în rimă după „go”?",
+   "away",
+   [
+    "door",
+    "shoe"
+   ],
+   "Go away."
+  ],
+  [
+   "Care pereche rimează?",
+   "rain – train",
+   [
+    "rain – door",
+    "rain – shoe"
+   ],
+   "Rain și train."
+  ],
+  [
+   "Care pereche rimează?",
+   "cat – hat",
+   [
+    "cat – dog",
+    "cat – ball"
+   ],
+   "Cat și hat."
+  ],
+  [
+   "Care pereche NU rimează?",
+   "dog – door",
+   [
+    "fox – box",
+    "two – shoe"
+   ],
+   "Dog și door nu se termină la fel."
+  ],
+  [
+   "Care pereche NU rimează?",
+   "shoe – rain",
+   [
+    "four – door",
+    "cat – hat"
+   ],
+   "Shoe și rain sunt diferite."
+  ],
+  [
+   "Care mesaj e trăsnit?",
+   "Ploaia cântă la vioară.",
+   [
+    "Ploaia udă florile.",
+    "Ploaia cade."
+   ],
+   "Ploaia nu cântă."
+  ],
+  [
+   "Care mesaj e trăsnit?",
+   "Feni conduce un tren.",
+   [
+    "Feni e o vulpiță.",
+    "Feni vorbește engleză."
+   ],
+   "E o glumă: vulpea nu conduce trenul."
+  ],
+  [
+   "Care mesaj NU e trăsnit?",
+   "Ușa se deschide.",
+   [
+    "Ușa zboară.",
+    "Ușa mănâncă supă."
+   ],
+   "Ușile se deschid."
+  ],
+  [
+   "Care mesaj NU e trăsnit?",
+   "Pantoful e în picior.",
+   [
+    "Pantoful cântă.",
+    "Pantoful zboară."
+   ],
+   "Pantofii se pun în picior."
+  ],
+  [
+   "Câte numere spunem în rima cu shoe și door?",
+   "4",
+   [
+    "2",
+    "3"
+   ],
+   "One, two, three, four."
+  ],
+  [
+   "Ce număr ar veni după four în rimă?",
+   "five",
+   [
+    "three",
+    "ten"
+   ],
+   "One, two, three, four, five."
+  ],
+  [
+   "One, two + three, four: câte numere?",
+   "4",
+   [
+    "2",
+    "6"
+   ],
+   "2 și 2 fac 4."
+  ],
+  [
+   "De câte ori spunem „rain” în „Rain, rain, go away”?",
+   "2",
+   [
+    "1",
+    "3"
+   ],
+   "Rain, rain."
+  ],
+  [
+   "Spunem rima de 2 ori. De câte ori spunem „rain”?",
+   "4",
+   [
+    "2",
+    "3"
+   ],
+   "2 și 2 fac 4."
+  ],
+  [
+   "Rima are „one, two” și „three, four”. Câte perechi?",
+   "2",
+   [
+    "1",
+    "4"
+   ],
+   "Două perechi de numere."
+  ],
+  [
+   "Ce mimezi în ordine? One, two, buckle my shoe. Three, four, knock at the door.",
+   "pantof, apoi ușă",
+   [
+    "ușă, apoi pantof",
+    "ploaie, apoi ușă"
+   ],
+   "Întâi pantoful, apoi ușa."
+  ],
+  [
+   "Ce îți trebuie ca să cânți „Rain, rain”?",
+   "vreme ploioasă",
+   [
+    "un pantof",
+    "o ușă"
+   ],
+   "Rima e despre ploaie."
+  ],
+  [
+   "Ce ai face după „go away”, dacă vine soarele?",
+   "mă joc afară",
+   [
+    "stau în casă",
+    "dorm"
+   ],
+   "Când pleacă ploaia, ieșim.",
+   "☀️"
+  ],
+  [
+   "Ce înseamnă „Rain, rain, go away”?",
+   "Ploaie, du-te!",
+   [
+    "Ploaie, vino!",
+    "Ușă, du-te!"
+   ],
+   "Go away: du-te."
+  ],
+  [
+   "Ce înseamnă „knock at the door”?",
+   "bat la ușă",
+   [
+    "închid ușa",
+    "deschid fereastra"
+   ],
+   "Knock: bat."
+  ],
+  [
+   "Ce înseamnă „buckle my shoe”?",
+   "îmi închei pantoful",
+   [
+    "îmi scot pantoful",
+    "îmi spăl pantoful"
+   ],
+   "Buckle: închei."
+  ],
+  [
+   "Ce cuvânt din „knock at the door” e ușa?",
+   "door",
+   [
+    "knock",
+    "the"
+   ],
+   "Door: ușă."
+  ],
+  [
+   "Ce cuvânt din „buckle my shoe” e pantoful?",
+   "shoe",
+   [
+    "buckle",
+    "my"
+   ],
+   "Shoe: pantof."
+  ],
+  [
+   "Ce cuvânt din „go away” înseamnă „du-te”?",
+   "go",
+   [
+    "away",
+    "rain"
+   ],
+   "Go: du-te."
+  ],
+  [
+   "Ce sunete fac rima: începutul sau finalul cuvântului?",
+   "finalul",
+   [
+    "începutul",
+    "mijlocul"
+   ],
+   "Rima e la final."
+  ],
+  [
+   "Ce sunete fac rima în two – shoe?",
+   "„u”",
+   [
+    "„t”",
+    "„ș”"
+   ],
+   "Se termină cu „u”."
+  ],
+  [
+   "De ce sunt bune rimele pentru învățat?",
+   "le ținem minte ușor",
+   [
+    "sunt lungi",
+    "sunt grele"
+   ],
+   "Ritmul și rima ne ajută să ținem minte."
+  ],
+  [
+   "Ce mai putem face cu o rimă, pe lângă spus?",
+   "o cântăm și o mimăm",
+   [
+    "o mâncăm",
+    "o ascundem"
+   ],
+   "Cântăm, mimăm, batem ritmul."
+  ]
+ ]
+}
