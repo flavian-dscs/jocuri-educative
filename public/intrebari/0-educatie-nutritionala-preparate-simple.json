@@ -631,7 +631,7 @@
    "Ce facem cu lintea?",
    "supă",
    [
-    "omletă",
+    "ceai",
     "salată de fructe"
    ],
    "Din linte facem supă."
@@ -752,7 +752,7 @@
    "tăiem",
    [
     "fierbem",
-    "prăjim"
+    "uscăm"
    ],
    "Salata de fructe: spălăm, decojim, tăiem, amestecăm."
   ],
@@ -770,7 +770,7 @@
    "banana",
    [
     "strugurele",
-    "cireașa"
+    "vișina"
    ],
    "Banana are coajă."
   ],
@@ -796,7 +796,7 @@
   ],
   [
    "Ce carne se face la grătar, la lecție?",
-   "pui",
+   "puiul",
    [
     "vită în supă",
     "linte"
@@ -855,7 +855,7 @@
    "compotul",
    [
     "salata de fructe",
-    "sucul stors"
+    "sucul"
    ],
    "Compotul e cald, fiert."
   ],
@@ -898,7 +898,7 @@
   ],
   [
    "Ce e mai sănătos la gustare?",
-   "un măr",
+   "un măr spălat",
    [
     "o acadea mare",
     "un suc cu bule"
@@ -966,7 +966,7 @@
    "Ce preparat se face pe grătar?",
    "friptura de pui",
    [
-    "compotul de mere",
+    "compotul",
     "salata de fructe"
    ],
    "Puiul se face la grătar.",
@@ -986,7 +986,7 @@
    "Elena vrea o gustare rece. Ce alege?",
    "un sendviș",
    [
-    "o ciorbă caldă",
+    "o ciorbă",
     "o supă fierbinte"
    ],
    "Sendvișul e rece.",
@@ -1081,7 +1081,7 @@
    "Ce urmează după „decojim”?",
    "tăiem",
    [
-    "spălăm iar",
+    "uscăm",
     "mâncăm coaja"
    ],
    "Apoi tăiem bucăți."
@@ -1099,7 +1099,7 @@
    "Ce e la fel la supă și compot?",
    "se fierb",
    [
-    "sunt reci",
+    "se coc",
     "sunt din ouă"
    ],
    "Amândouă se gătesc."
@@ -1117,7 +1117,7 @@
    "Ce e diferit între oul fiert moale și cel tare?",
    "gălbenușul",
    [
-    "culoarea cojii",
+    "coaja",
     "mărimea oului"
    ],
    "Moale: gălbenuș curgător.",
@@ -1127,7 +1127,7 @@
    "Ce preparat folosește lintea?",
    "supa",
    [
-    "compotul",
+    "ceai",
     "sendvișul"
    ],
    "Supă de linte."
@@ -1145,7 +1145,7 @@
    "Ce nu e o gustare sănătoasă?",
    "bomboane multe",
    [
-    "iaurt cu fructe",
+    "iaurtul",
     "biscuiți din ovăz"
    ],
    "Bomboanele au mult zahăr."
@@ -1209,7 +1209,7 @@
    "iaurtul",
    [
     "brânza topită",
-    "smântâna"
+    "untul"
    ],
    "Iaurt cu afine și banană.",
    "🥣"
@@ -1257,7 +1257,7 @@
    "suc",
    [
     "compot",
-    "ceai"
+    "apă"
    ],
    "Sucul e din fructe stoarse."
   ],
@@ -1275,7 +1275,7 @@
    "omleta",
    [
     "ouăle fierte tari",
-    "compotul"
+    "supa"
    ],
    "Omleta se face în tigaie.",
    "🍳"
@@ -1329,7 +1329,7 @@
    "Ce e asemănător la sendviș și salată?",
    "sunt reci",
    [
-    "se fierb în oală",
+    "se fierb",
     "se coc în cuptor"
    ],
    "Nu se gătesc."
@@ -1376,7 +1376,7 @@
    "banana",
    [
     "sarea grunjoasă",
-    "oțetul acru"
+    "oțetul"
    ],
    "Banana îi face dulci.",
    "🍌"
@@ -1394,7 +1394,7 @@
    "Ce preparat ar fi potrivit vara, la picnic?",
    "sendvișuri",
    [
-    "ciorbă fierbinte",
+    "ciorbă",
     "ceai fierbinte"
    ],
    "Sendvișurile sunt reci și ușor de luat.",
@@ -1415,7 +1415,7 @@
    "roșia",
    [
     "ceaiul",
-    "compotul"
+    "supa"
    ],
    "Roșia merge în ambele.",
    "🍅"
@@ -1524,7 +1524,7 @@
    "leguminoase",
    [
     "fructe de pădure",
-    "lactate proaspete"
+    "lactate"
    ],
    "Din ele facem supe și ciorbe."
   ]

@@ -593,7 +593,7 @@
    "o ține trează",
    [
     "o face să doarmă",
-    "nu e nimic greșit"
+    "nimic"
    ],
    "Băuturile energizante nu sunt pentru copii."
   ],
@@ -602,7 +602,7 @@
    "sunt grei",
    [
     "sunt prea puțini în farfurie",
-    "sunt reci și fără sare"
+    "sunt reci"
    ],
    "Prăjelile strică somnul."
   ],
@@ -638,7 +638,7 @@
    "o banană",
    [
     "o ciocolată",
-    "o pungă de chipsuri"
+    "chipsuri"
    ],
    "Banana ne liniștește.",
    "🍌"
@@ -665,7 +665,7 @@
    "Ce aliment din cămară e bun seara?",
    "migdalele",
    [
-    "cafeaua măcinată",
+    "cafeaua",
     "cacaoa cu zahăr"
    ],
    "Migdalele ajută odihna."
@@ -675,7 +675,7 @@
    "stăm treji",
    [
     "dormim imediat",
-    "creștem mai repede"
+    "creștem"
    ],
    "Cafeaua ne ține treji."
   ],
@@ -780,7 +780,7 @@
   ],
   [
    "Când e mai bine să mâncăm ciocolată?",
-   "ziua",
+   "ziua, puțină",
    [
     "seara în pat",
     "noaptea"
@@ -807,7 +807,7 @@
   ],
   [
    "Ce bea un copil seara, în loc de cafea?",
-   "lapte",
+   "lapte cald",
    [
     "cafea mai slabă",
     "băutură energizantă"
@@ -953,7 +953,7 @@
    "Ce aliment din frigider e bun seara?",
    "iaurtul",
    [
-    "cola rece cu gheață",
+    "cola",
     "ciocolata rece"
    ],
    "Iaurtul e ușor."
@@ -1036,7 +1036,7 @@
    "Ce e greșit: „Cina mea e cartofi prăjiți și cola”?",
    "alegerea mâncării",
    [
-    "nimic, e o cină bună",
+    "nimic",
     "lipsește sarea din cartofi"
    ],
    "E grea și ne ține treji."
@@ -1046,7 +1046,7 @@
    "ora cinei",
    [
     "felul de mâncare",
-    "nimic, e foarte bine"
+    "nimic"
    ],
    "Cina se ia mai devreme."
   ],
@@ -1055,7 +1055,7 @@
    "ciocolata",
    [
     "cuvântul „gustare”",
-    "nimic, e adevărat"
+    "nimic"
    ],
    "Ciocolata ne poate ține treji."
   ],
@@ -1073,7 +1073,7 @@
    "ajută odihna",
    [
     "ne ține treji noaptea",
-    "e o băutură energizantă"
+    "e o băutură"
    ],
    "Spanacul ajută corpul să se odihnească."
   ],
@@ -1081,7 +1081,7 @@
    "Ana are la cină supă și iaurt cu banană. Cum e cina ei?",
    "ușoară",
    [
-    "grea și foarte grasă",
+    "grea",
     "plină de cafea și cola"
    ],
    "Alimente ușoare, bune pentru somn."
@@ -1145,7 +1145,7 @@
    "ne ține treji",
    [
     "e prea rece pentru copii",
-    "e un fruct din pădure"
+    "e un fruct"
    ],
    "Cafeaua are cofeină."
   ],
@@ -1199,7 +1199,7 @@
    "banana",
    [
     "cafeaua",
-    "băutura energizantă"
+    "cola"
    ],
    "Banana e bună oricând."
   ],
@@ -1379,7 +1379,7 @@
    "nuca",
    [
     "banana",
-    "iaurtul"
+    "cola"
    ],
    "Nucile ajută odihna."
   ],
@@ -1423,7 +1423,7 @@
    "De ce laptele și banana sunt prieteni ai somnului?",
    "ne liniștesc",
    [
-    "ne trezesc dimineața",
+    "ne trezesc",
     "ne fac agitați seara"
    ],
    "Sunt bune seara."

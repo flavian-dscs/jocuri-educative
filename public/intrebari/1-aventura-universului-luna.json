@@ -592,7 +592,7 @@
    [
     "Luna crește și mai mult",
     "vine imediat lună nouă",
-    "Luna se oprește pe cer"
+    "se oprește"
    ],
    "Scade seară de seară."
   ],
@@ -631,7 +631,7 @@
    "gropi pe Lună",
    [
     "munți de gheață pe Lună",
-    "lacuri cu apă pe Lună",
+    "lacuri",
     "nori de praf pe Lună"
    ],
    "Gropi rotunde pe Lună."
@@ -641,7 +641,7 @@
    "nu e vânt",
    [
     "le acoperă zăpada",
-    "le udă ploaia",
+    "plouă des",
     "le păzesc roboții"
    ],
    "Nu e aer, nici vânt."
@@ -702,7 +702,7 @@
    [
     "pe Lună bate vântul doar seara",
     "pe Lună plouă des, nu bate vânt",
-    "nu greșește deloc"
+    "nu greșește"
    ],
    "Fără aer, fără vânt."
   ],
@@ -832,7 +832,7 @@
    [
     "o stea căzătoare, grăbită",
     "un nor subțire de seară",
-    "o planetă cu inele"
+    "o planetă"
    ],
    "O fază subțire, ca un corn."
   ],
@@ -841,7 +841,7 @@
    "s-ar șterge",
    [
     "ar rămâne acolo mereu, neatinse",
-    "ar zbura până pe Lună",
+    "ar zbura",
     "s-ar face tot mai adânci"
    ],
    "Le-ar șterge vântul și valurile."
@@ -912,7 +912,7 @@
    [
     "roboți cu aripi mari",
     "păsări migratoare",
-    "nimeni, niciodată"
+    "nimeni"
    ],
    "Oameni în costume speciale."
   ],
@@ -941,7 +941,7 @@
    "rotundă",
    [
     "tot de seceră, subțire",
-    "pătrată, ca o cutie",
+    "pătrată",
     "plată, ca o farfurie"
    ],
    "Rotundă, ca o minge."

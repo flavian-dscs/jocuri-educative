@@ -8,7 +8,7 @@
    "Care este prima masă a zilei?",
    "micul dejun",
    [
-    "cina de seară, înainte de somn",
+    "cina",
     "prânzul de la amiază",
     "gustarea de după școală"
    ],
@@ -17,11 +17,11 @@
   ],
   [
    "Care este ultima masă a zilei?",
-   "cina",
+   "cina de seară",
    [
     "micul dejun de dimineață",
     "gustarea de la ora 10",
-    "prânzul de la școală"
+    "prânzul"
    ],
    "Seara luăm cina.",
    "🍲"
@@ -41,7 +41,7 @@
    "Un copil de vârsta ta doarme cam...",
    "zece ore",
    [
-    "două ore, ca un adult grăbit",
+    "două ore",
     "o oră, doar cât să se odihnească",
     "douăzeci de ore"
    ],
@@ -52,7 +52,7 @@
    "Ne trezim și ne culcăm...",
    "la aceeași oră",
    [
-    "când vrem noi, oricând",
+    "oricând",
     "foarte târziu, după miezul nopții",
     "de fiecare dată la altă oră"
    ],
@@ -73,7 +73,7 @@
    "Temele le facem...",
    "cu pauze scurte",
    [
-    "fără nicio pauză, ore întregi",
+    "fără pauze",
     "noaptea, înainte de miezul nopții",
     "în timp ce ne uităm la televizor"
    ],
@@ -85,7 +85,7 @@
    "mă joc afară",
    [
     "stau toată ziua la televizor",
-    "nu mă mișc deloc din pat",
+    "stau în pat",
     "stau pe tabletă până seara"
    ],
    "Joaca în aer liber e sănătoasă.",
@@ -95,7 +95,7 @@
    "Ce e mai sănătos în timpul liber?",
    "joaca în aer liber",
    [
-    "statul toată ziua pe tabletă",
+    "statul pe tabletă",
     "uitatul la televizor până seara",
     "somnul toată după-amiaza"
    ],
@@ -117,7 +117,7 @@
    "un fruct",
    [
     "o pungă mare de bomboane",
-    "un suc dulce cu bule",
+    "un suc",
     "o ciocolată întreagă"
    ],
    "Fructul e o gustare sănătoasă.",
@@ -137,7 +137,7 @@
    "Ce facem dimineața, după ce ne trezim?",
    "ne spălăm",
    [
-    "ne culcăm la loc",
+    "ne culcăm",
     "ne uităm la desene în pat",
     "plecăm la școală nespălați"
    ],
@@ -145,9 +145,9 @@
   ],
   [
    "Unde mergem dimineața, după micul dejun?",
-   "la școală",
+   "la școală, la ore",
    [
-    "la culcare din nou",
+    "la culcare",
     "la cumpărături, singuri",
     "la piscină, cu colegii"
    ],
@@ -191,7 +191,7 @@
    "o poveste",
    [
     "un mesaj pe telefon, mult timp",
-    "un joc pe tabletă",
+    "un joc",
     "o reclamă la televizor"
    ],
    "O poveste ne liniștește.",
@@ -212,7 +212,7 @@
    "Cât stăm pe tabletă?",
    "puțin",
    [
-    "toată ziua, până seara",
+    "mult",
     "toată noaptea, în pat",
     "cât vrem, fără să întrebăm"
    ],
@@ -253,7 +253,7 @@
    [
     "dormim până a doua zi",
     "stăm doar pe tabletă",
-    "nu facem nimic"
+    "nimic"
    ],
    "Timpul liber e și pentru joacă."
   ],
@@ -388,7 +388,7 @@
    "Ce facem la școală?",
    "învățăm",
    [
-    "dormim toată ziua",
+    "dormim",
     "ne uităm la desene",
     "stăm pe telefon"
    ],

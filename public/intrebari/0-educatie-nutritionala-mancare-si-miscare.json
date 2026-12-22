@@ -562,7 +562,7 @@
    "La ce ne ajută proteinele?",
    "la mușchi",
    [
-    "la culoarea părului",
+    "la păr",
     "la vederea pe întuneric"
    ],
    "Mușchii se refac și cresc."
@@ -626,7 +626,7 @@
    "o banană",
    [
     "friptură cu cartofi",
-    "un tort cu frișcă"
+    "un tort"
    ],
    "Banana e ușoară și dă energie.",
    "🍌"
@@ -644,7 +644,7 @@
    "De ce bem apă după sport?",
    "am pierdut apă",
    [
-    "ne face mai grei și mai leneși",
+    "ne îngrașă",
     "ne face să adormim pe loc"
    ],
    "Transpirând pierdem apă."
@@ -699,7 +699,7 @@
    "pește și lapte",
    [
     "bomboane și suc",
-    "chipsuri și gumă"
+    "chipsuri"
    ],
    "Proteine pentru mușchi."
   ],
@@ -734,7 +734,7 @@
    "Ce leguminoasă are proteine?",
    "fasolea",
    [
-    "morcovul",
+    "mărul",
     "castravetele"
    ],
    "Fasolea are proteine."
@@ -743,7 +743,7 @@
    "Ce fruct uscat are grăsimi bune?",
    "migdala",
    [
-    "stafida dulce",
+    "stafida",
     "bomboana"
    ],
    "Migdalele și nucile au grăsimi bune."
@@ -771,7 +771,7 @@
    "se refac",
    [
     "se strică pentru totdeauna",
-    "dispar încet"
+    "dispar"
    ],
    "Se refac și cresc, cu ajutorul proteinelor."
   ],
@@ -807,7 +807,7 @@
    "Ce aliment e și energie, și dulce, și sănătos?",
    "banana",
    [
-    "bomboana",
+    "tortul",
     "acadeaua"
    ],
    "Banana are carbohidrați buni.",
@@ -835,7 +835,7 @@
   ],
   [
    "Ce aliment pentru mușchi are coajă și gălbenuș?",
-   "oul",
+   "un ou",
    [
     "nuca",
     "banana"
@@ -892,7 +892,7 @@
    "Ce face un sportiv după meci?",
    "bea apă",
    [
-    "bea suc cu bule și zahăr",
+    "bea suc",
     "nu mănâncă deloc până mâine"
    ],
    "Apă și proteine pentru refacere."
@@ -921,7 +921,7 @@
    "proteine",
    [
     "carbohidrați",
-    "grăsimi sănătoase"
+    "zahăr"
    ],
    "Ajută mușchii."
   ],
@@ -997,7 +997,7 @@
    "banană, apă",
    [
     "un tort, apoi suc cu bule",
-    "nimic, apoi o cafea"
+    "nimic, suc"
    ],
    "Gustare ușoară și apă."
   ],
@@ -1024,7 +1024,7 @@
    "pâine cu ou",
    [
     "pâine cu zahăr",
-    "pâine cu gem"
+    "doar gem"
    ],
    "Pâinea dă energie, oul proteine.",
    "🥪"
@@ -1067,7 +1067,7 @@
   ],
   [
    "Ce lipsește: energie – pâine; mușchi – ...?",
-   "ouă",
+   "ouăle",
    [
     "paste",
     "orez"
@@ -1168,7 +1168,7 @@
    "De ce o banană e bună înainte de sport?",
    "e ușoară",
    [
-    "e foarte grea și grasă",
+    "e grea",
     "are multe grăsimi din carne"
    ],
    "Banana dă energie și e ușoară."
@@ -1177,7 +1177,7 @@
    "De ce peștele e un aliment bun pentru sportivi?",
    "are proteine",
    [
-    "are mult zahăr și sare",
+    "are zahăr",
     "are doar apă și oase"
    ],
    "Are proteine și grăsimi bune."
@@ -1286,7 +1286,7 @@
    "obosit",
    [
     "plin de putere",
-    "mai rapid"
+    "rapid"
    ],
    "Energia vine din mâncare."
   ],
@@ -1319,7 +1319,7 @@
   ],
   [
    "Ce aliment e potrivit și înainte, și după sport?",
-   "apa",
+   "apa plată",
    [
     "ciocolata",
     "sucul cu bule"
@@ -1340,7 +1340,7 @@
    "nuca",
    [
     "biscuitul",
-    "chipsul"
+    "guma"
    ],
    "Nucile au grăsimi bune."
   ],

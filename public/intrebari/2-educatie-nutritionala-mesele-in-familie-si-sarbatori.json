@@ -672,7 +672,7 @@
    "Crăciunul",
    [
     "Ziua Copilului, 1 Iunie",
-    "Paștele, în primăvară",
+    "Paștele",
     "Mărțișorul, 1 Martie"
    ],
    "Sarmalele și piftia sunt de Crăciun."
@@ -739,7 +739,7 @@
   ],
   [
    "Cu ce mână ținem de obicei furculița?",
-   "stânga",
+   "cu stânga",
    [
     "dreapta",
     "cu amândouă",
@@ -873,7 +873,7 @@
    [
     "taie cu cuțitul mare",
     "ia oala de pe foc",
-    "aprinde aragazul"
+    "aprinde focul"
    ],
    "Spălatul legumelor e sigur."
   ],
@@ -1021,7 +1021,7 @@
    "Ce tacâm stă în stânga farfuriei?",
    "furculița",
    [
-    "cuțitul de friptură",
+    "cuțitul",
     "lingura de supă",
     "lingurița de desert"
    ],
@@ -1033,15 +1033,15 @@
    [
     "„Dă-mi repede, acum!”",
     "„Aruncă-mi-o încoace!”",
-    "nimic, o luăm singuri"
+    "nimic"
    ],
    "Cerem politicos."
   ],
   [
    "Ce face copilul cu legumele înainte de masă?",
-   "le spală",
+   "le spală bine",
    [
-    "le aruncă la gunoi",
+    "le aruncă",
     "le taie cu cuțitul mare",
     "le pune pe foc"
    ],
@@ -1053,17 +1053,17 @@
    [
     "copilul mic, singur",
     "toți copiii, cu chibrituri",
-    "nimeni, se aprind singure"
+    "nimeni"
    ],
    "Focul e treaba adulților."
   ],
   [
    "Ce mâncare de Paște se vopsește?",
-   "ouăle",
+   "ouăle fierte",
    [
     "sarmalele de porc și vită",
     "cârnații afumați",
-    "piftia din oală"
+    "piftia"
    ],
    "Ouăle se vopsesc."
   ],

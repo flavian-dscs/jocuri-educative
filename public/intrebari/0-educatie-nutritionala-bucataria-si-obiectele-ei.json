@@ -1072,7 +1072,7 @@
    "Ce obiect nu e veselă?",
    "tigaia",
    [
-    "farfuria",
+    "cana",
     "castronul"
    ],
    "Tigaia e vas de gătit."
@@ -1127,7 +1127,7 @@
    "cuptor",
    [
     "farfurie",
-    "lingură"
+    "tel"
    ],
    "Toate sunt obiecte mari de bucătărie."
   ],
@@ -1136,7 +1136,7 @@
    "mixer",
    [
     "farfurie",
-    "furculiță"
+    "cană"
    ],
    "Ustensile: polonic, tel, mixer."
   ],
@@ -1217,7 +1217,7 @@
    "Ce e greșit: „Mănânc supa cu furculița”?",
    "furculița",
    [
-    "supa caldă",
+    "supa",
     "mâncatul la masă"
    ],
    "Supa se mănâncă cu lingura."
@@ -1227,7 +1227,7 @@
    "telul",
    [
     "farfuria adâncă",
-    "supa de pui"
+    "supa"
    ],
    "Supa se pune cu polonicul; telul e pentru amestecat."
   ],
@@ -1236,7 +1236,7 @@
    "telul",
    [
     "strecurătoarea",
-    "polonicul"
+    "oala"
    ],
    "Telul bate ouăle."
   ],
@@ -1280,7 +1280,7 @@
    "Ce obiect folosește un copil, nu doar adultul?",
    "lingura",
    [
-    "cuțitul mare",
+    "cuțitul",
     "aragazul"
    ],
    "Lingura e sigură."
@@ -1452,7 +1452,7 @@
    "Ce obiect se folosește pentru ceai cald la masă?",
    "cana",
    [
-    "tigaia",
+    "oala",
     "strecurătoarea"
    ],
    "Ceaiul se bea din cană."
@@ -1525,7 +1525,7 @@
    "tigaie",
    [
     "strecurătoare",
-    "polonic"
+    "tel"
    ],
    "Ochiurile se fac în tigaie."
   ]

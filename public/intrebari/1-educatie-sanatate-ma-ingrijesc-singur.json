@@ -10,7 +10,7 @@
    [
     "mă îmbrac cu hainele de ieri",
     "plec direct la școală",
-    "mă joc pe tabletă"
+    "mă joc"
    ],
    "Dimineața mergi la toaletă, apoi te speli.",
    "🌅"
@@ -19,7 +19,7 @@
    "După toaletă, ce faci?",
    "mă spăl pe mâini",
    [
-    "mă culc la loc în pat",
+    "mă culc la loc",
     "plec imediat la joacă",
     "mănânc ceva repede"
    ],
@@ -84,7 +84,7 @@
    "Unde pui hainele murdare?",
    "la spălat",
    [
-    "sub pat, ascunse",
+    "sub pat",
     "înapoi în dulap",
     "în ghiozdan"
    ],
@@ -106,7 +106,7 @@
    "Ți-e sete. Ce faci?",
    "beau apă",
    [
-    "aștept până seara",
+    "aștept",
     "nu beau nimic toată ziua",
     "mănânc o bomboană"
    ],
@@ -118,7 +118,7 @@
    "îmi pun haina",
    [
     "stau în tricou afară",
-    "îmi dau jos căciula",
+    "mă dezbrac",
     "mă plimb desculț"
    ],
    "Ascultă-ți corpul și îmbracă-te mai gros.",
@@ -128,7 +128,7 @@
    "Ești obosit. Ce faci?",
    "mă odihnesc",
    [
-    "alerg și mai mult",
+    "alerg",
     "stau treaz până târziu",
     "mă joc pe tabletă"
    ],
@@ -414,7 +414,7 @@
    "Cine îți face ghiozdanul, acum că ești școlar?",
    "eu, singur",
    [
-    "bunica, mereu",
+    "bunica",
     "colegul de bancă",
     "învățătoarea"
    ],
@@ -434,7 +434,7 @@
   ],
   [
    "Dimineața te îmbraci...",
-   "singur",
+   "singur, cu grijă",
    [
     "doar cu ajutorul mamei",
     "cu pijamaua",
@@ -488,7 +488,7 @@
    "Ce faci dimineața cu părul?",
    "îl pieptăn",
    [
-    "îl tai singur",
+    "îl tai",
     "îl ud cu suc",
     "îl las încâlcit"
    ],

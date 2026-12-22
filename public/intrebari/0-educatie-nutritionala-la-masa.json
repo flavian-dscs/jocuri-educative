@@ -124,7 +124,7 @@
    "Ce punem lângă farfurie, pentru gură și mâini?",
    "un șervețel",
    [
-    "un creion colorat",
+    "un creion",
     "o jucărie mică"
    ],
    "Șervețelul e lângă farfurie."
@@ -171,7 +171,7 @@
    "Ce spunem când cineva ne dă pâinea?",
    "mulțumesc",
    [
-    "nimic, tăcem",
+    "nimic",
     "pleacă de aici"
    ],
    "Mulțumim politicos."
@@ -236,7 +236,7 @@
    "Cu ce luăm supa pentru toți?",
    "cu polonicul",
    [
-    "cu mâna goală",
+    "cu mâna",
     "cu paharul de apă"
    ],
    "Polonicul servește supa."
@@ -255,7 +255,7 @@
    "Ce spunem ca să ne ridicăm de la masă?",
    "cerem voie",
    [
-    "fugim repede",
+    "fugim",
     "strigăm „gata”"
    ],
    "Cerem voie să ne ridicăm."
@@ -264,14 +264,14 @@
    "Ce facem la final, după „Mulțumesc pentru masă”?",
    "cerem voie",
    [
-    "fugim imediat afară",
+    "fugim",
     "lăsăm totul murdar"
    ],
    "Cerem voie să ne ridicăm."
   ],
   [
    "Ce strângem după masă?",
-   "masa",
+   "masa și vasele",
    [
     "patul",
     "jucăriile din parc"
@@ -405,7 +405,7 @@
    "Cine ajută acasă la așezarea mesei?",
    "copilul",
    [
-    "nimeni din casă",
+    "nimeni",
     "doar pisica, singură"
    ],
    "Copiii pot ajuta."
@@ -469,7 +469,7 @@
    "Cum stă copilul la masă?",
    "liniștit",
    [
-    "pe masă, în picioare",
+    "pe masă",
     "cu spatele la masă"
    ],
    "Stăm frumos la masă."

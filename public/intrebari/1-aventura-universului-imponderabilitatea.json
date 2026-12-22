@@ -604,7 +604,7 @@
    [
     "beau apă din palme",
     "nu beau deloc apă în spațiu",
-    "nu greșește deloc"
+    "nu greșește"
    ],
    "Dintr-o pungă specială."
   ],
@@ -614,7 +614,7 @@
    [
     "dorm pe podea, pe covor",
     "nu dorm deloc în spațiu",
-    "nu greșește deloc"
+    "nu greșește"
    ],
    "Saci prinși de perete."
   ],
@@ -663,7 +663,7 @@
    "nu simt greutatea",
    [
     "mănâncă mult mai mult",
-    "dorm mult mai mult",
+    "dorm mult",
     "fac sport mai mult ca acasă"
    ],
    "Gravitația nu le mai apasă corpul în jos."
@@ -762,7 +762,7 @@
    "Ce s-ar întâmpla cu un astronaut care doarme fără sac prins de perete?",
    "ar pluti",
    [
-    "ar cădea pe podea",
+    "ar cădea",
     "ar zbura până pe Lună",
     "ar îngheța de frig"
    ],
@@ -832,7 +832,7 @@
    "Unde e imponderabilitate: în clasă sau în stația spațială?",
    "în stație",
    [
-    "în clasă, la pauză",
+    "în clasă",
     "în parc, pe leagăn",
     "în piscină, la înot"
    ],
@@ -1052,7 +1052,7 @@
    "Ce face o bilă de apă în stație?",
    "plutește",
    [
-    "cade pe podea",
+    "cade jos",
     "curge pe perete",
     "se evaporă imediat"
    ],
@@ -1116,7 +1116,7 @@
    [
     "ploaia nu există deloc",
     "gravitația face doar vânt",
-    "nu e nimic greșit aici"
+    "nimic"
    ],
    "Gravitația trage în jos."
   ],
@@ -1126,7 +1126,7 @@
    [
     "apa îngheață imediat",
     "apa dispare de tot",
-    "nu e nimic greșit aici"
+    "nimic"
    ],
    "Se adună în bile care plutesc."
   ],
@@ -1136,7 +1136,7 @@
    [
     "are gust de ciocolată",
     "nu are deloc gust, niciodată",
-    "nu e nimic greșit aici"
+    "nimic"
    ],
    "Nasul se înfundă."
   ],
@@ -1146,7 +1146,7 @@
    [
     "devin mult mai grași",
     "devin foarte bătrâni",
-    "nu e nimic greșit aici"
+    "nimic"
    ],
    "Cresc puțin în înălțime."
   ],
@@ -1272,7 +1272,7 @@
   ],
   [
    "Ce s-ar întâmpla cu oasele unui astronaut care nu face sport mult timp?",
-   "ar slăbi",
+   "ar slăbi încet",
    [
     "s-ar face mai tari",
     "ar crește mult",
@@ -1394,7 +1394,7 @@
    "Ce ar face un fulg scăpat în stație?",
    "ar pluti",
    [
-    "ar cădea lin",
+    "ar cădea",
     "ar zbura în sus mereu",
     "ar dispărea"
    ],
@@ -1522,7 +1522,7 @@
   ],
   [
    "Ce ar alege un astronaut la micul dejun: lipie sau cornuri sfărâmicioase?",
-   "lipie",
+   "lipie moale",
    [
     "cornuri sfărâmicioase",
     "biscuiți uscați",

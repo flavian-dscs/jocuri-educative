@@ -9,14 +9,14 @@
    "apa",
    [
     "sucul cu bule",
-    "siropul dulce"
+    "suc"
    ],
    "Apa potolește setea.",
    "💧"
   ],
   [
    "Când ți-e sete, cel mai bine bei...",
-   "apă",
+   "apă curată",
    [
     "suc cu bule",
     "sirop"
@@ -68,7 +68,7 @@
    "sticla mea cu apă",
    [
     "suc cu bule și zahăr",
-    "nimic de băut, deloc"
+    "nimic"
    ],
    "Sticla ta, numai a ta.",
    "🍶"
@@ -141,7 +141,7 @@
   ],
   [
    "Ce bem înainte de joacă?",
-   "apă",
+   "puțină apă",
    [
     "sirop gros",
     "suc cu bule"
@@ -150,7 +150,7 @@
   ],
   [
    "Ce bem după joacă?",
-   "apă",
+   "multă apă",
    [
     "ciocolată",
     "nimic"
@@ -223,7 +223,7 @@
   ],
   [
    "Al cui e sticla de apă de la școală?",
-   "a mea",
+   "doar a mea",
    [
     "a colegului",
     "a tuturor"
@@ -333,7 +333,7 @@
    "Cine vorbește azi despre apă?",
    "Labo",
    [
-    "bunica",
+    "Ana",
     "Mihai"
    ],
    "Labo ne învață despre apă."
@@ -349,7 +349,7 @@
   ],
   [
    "Ce e mai sănătos?",
-   "apa",
+   "apa plată",
    [
     "sucul cu bule",
     "siropul"
@@ -415,13 +415,13 @@
    "apă",
    [
     "cafea fierbinte",
-    "suc cu bule"
+    "suc"
    ],
    "Apa e cea mai bună."
   ],
   [
    "Vara, la mare, ce bem des?",
-   "apă",
+   "apă curată",
    [
     "nimic",
     "sirop dulce"
@@ -1033,7 +1033,7 @@
    "Ce s-ar întâmpla vara, fără apă toată ziua?",
    "ai obosi",
    [
-    "ai crește mai repede",
+    "ai crește",
     "ai alerga mult mai bine"
    ],
    "Fără apă, corpul obosește și ne e sete."
@@ -1097,7 +1097,7 @@
    "transpirăm",
    [
     "ne răcim de tot",
-    "ne vine somn"
+    "dormim"
    ],
    "Pierdem apă în ambele."
   ],
@@ -1105,7 +1105,7 @@
    "Ce e diferit între apă și sucul cu bule?",
    "zahărul",
    [
-    "culoarea paharului",
+    "paharul",
     "forma sticlei"
    ],
    "Sucul are zahăr, apa nu."
@@ -1132,7 +1132,7 @@
    "Ce faci dacă simți oboseală după alergat?",
    "beau apă",
    [
-    "alerg iar",
+    "alerg",
     "mănânc o pungă de bomboane"
    ],
    "Apa și odihna ne redau energia."
@@ -1141,7 +1141,7 @@
    "De ce e bine ca fiecare copil să aibă sticla lui?",
    "e curată",
    [
-    "e mai scumpă decât altele",
+    "e scumpă",
     "ca să facă schimb cu colegii"
    ],
    "Sticla ta e curată și la îndemână."
@@ -1151,7 +1151,7 @@
    "pepenele",
    [
     "biscuiții sărați uscați",
-    "chipsurile din pungă"
+    "chipsuri"
    ],
    "Pepenele are multă apă.",
    "🍉"
@@ -1179,7 +1179,7 @@
    "are putere",
    [
     "doarme toată ziua la ore",
-    "e mereu obosit și trist"
+    "e obosit"
    ],
    "Apa ne dă putere și gândim limpede."
   ],
@@ -1221,7 +1221,7 @@
   ],
   [
    "Ce băutură aleg la masă, ca obicei bun?",
-   "apa",
+   "apa plată",
    [
     "sucul cu bule",
     "siropul"
@@ -1239,7 +1239,7 @@
   ],
   [
    "Care băutură are cel mai puțin zahăr?",
-   "apa",
+   "apa plată",
    [
     "siropul",
     "sucul cu bule"
@@ -1367,7 +1367,7 @@
    "Ce simte corpul după joacă, fără apă?",
    "oboseală",
    [
-    "putere foarte mare",
+    "putere",
     "frig și tremur"
    ],
    "Apa ajută corpul să se refacă."
@@ -1413,7 +1413,7 @@
    "bem apă",
    [
     "nu bem deloc",
-    "bem doar suc"
+    "bem suc"
    ],
    "Bem apă în fiecare zi."
   ],

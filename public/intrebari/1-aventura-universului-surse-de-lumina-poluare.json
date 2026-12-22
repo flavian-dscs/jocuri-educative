@@ -644,7 +644,7 @@
    [
     "Luna e de fapt o stea",
     "Luna are becuri pe ea",
-    "nu greșește deloc"
+    "nu greșește"
    ],
    "Luna doar trimite lumina Soarelui."
   ],
@@ -684,7 +684,7 @@
    [
     "dormim mai bine ziua, la prânz",
     "nu dormim deloc noaptea",
-    "nu greșește deloc"
+    "e corect"
    ],
    "Dormim mai bine pe întuneric."
   ],
@@ -694,7 +694,7 @@
    [
     "zboară mult mai repede",
     "cântă mai frumos noaptea",
-    "găsesc mai multă hrană"
+    "dorm adânc"
    ],
    "Păsările care zboară noaptea se încurcă."
   ],
@@ -732,7 +732,7 @@
    "Unde ar vedea Ana mai multe stele: în oraș sau la bunici, la țară?",
    "la țară",
    [
-    "în oraș, lângă felinare",
+    "în oraș",
     "la fel în ambele locuri",
     "nicăieri, stelele nu se văd"
    ],
@@ -800,7 +800,7 @@
   ],
   [
    "Ce sursă de lumină ai lua în cort, noaptea?",
-   "o lanternă",
+   "o lanternă cu baterii",
    [
     "o lumânare aprinsă lângă cort",
     "un bec din priză",
@@ -813,7 +813,7 @@
    "o veioză",
    [
     "lumina Lunii de pe geam",
-    "un fulger din furtună",
+    "fulgerul",
     "un licurici din borcan"
    ],
    "Veioza are bec."
@@ -832,7 +832,7 @@
    "Ce sursă naturală e o vietate?",
    "licuriciul",
    [
-    "Soarele de pe cer",
+    "Soarele",
     "fulgerul din furtună",
     "stelele de noapte"
    ],

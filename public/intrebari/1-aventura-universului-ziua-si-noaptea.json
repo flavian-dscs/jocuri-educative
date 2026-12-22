@@ -1217,7 +1217,7 @@
   ],
   [
    "Ce se întâmplă de la răsărit până la apus?",
-   "e zi",
+   "e zi, e lumină",
    [
     "e noapte",
     "e miezul nopții",
@@ -1227,7 +1227,7 @@
   ],
   [
    "Ce se întâmplă de la apus până la răsărit?",
-   "e noapte",
+   "e noapte, întuneric",
    [
     "e zi senină",
     "e prânz, cu soare sus",
@@ -1437,7 +1437,7 @@
   ],
   [
    "Ce animal am vedea în parc ziua, nu noaptea?",
-   "vrabia",
+   "vrăbiuța",
    [
     "bufnița",
     "liliacul",
@@ -1539,7 +1539,7 @@
    "Ce face Pământul de 365 de ori într-un an?",
    "se rotește",
    [
-    "se oprește din rotit",
+    "se oprește",
     "doarme o noapte întreagă",
     "se stinge și se aprinde"
    ],
@@ -1617,7 +1617,7 @@
   ],
   [
    "Elena vede Soarele jos, la vest, și cerul roșiatic. Ce moment e?",
-   "apusul",
+   "e apusul",
    [
     "răsăritul",
     "prânzul",

@@ -6,9 +6,9 @@
  "usor": [
   [
    "Fiecare om este...",
-   "unic",
+   "unic și special",
    [
-    "la fel cu toți ceilalți oameni",
+    "la fel",
     "greșit, dacă e diferit de noi",
     "o copie a vecinului său"
    ],
@@ -39,7 +39,7 @@
    "E ceva rău dacă un coleg nu seamănă cu tine?",
    "nu, e firesc",
    [
-    "da, e foarte rău și urât",
+    "da, e rău",
     "da, trebuie să se schimbe",
     "da, nu mai putem fi prieteni"
    ],
@@ -50,7 +50,7 @@
    "un baston alb",
    [
     "o umbrelă colorată de ploaie",
-    "o minge mare de fotbal",
+    "o minge",
     "o trotinetă cu roți"
    ],
    "Bastonul alb o ajută să meargă în siguranță.",
@@ -60,7 +60,7 @@
    "Aparatul auditiv ajută o persoană să...",
    "audă mai bine",
    [
-    "alerge mult mai repede",
+    "alerge",
     "vadă mai bine noaptea",
     "cânte mai frumos la pian"
    ],
@@ -71,7 +71,7 @@
    "Unde se poartă aparatul auditiv?",
    "la ureche",
    [
-    "la mână, ca un ceas",
+    "la mână",
     "pe nas, ca ochelarii",
     "la picior, ca un pantof"
    ],
@@ -83,7 +83,7 @@
    [
     "un aparat la ureche",
     "un baston de schi",
-    "o căciulă groasă"
+    "mănuși"
    ],
    "Ochelarii ajută vederea.",
    "👓"
@@ -103,7 +103,7 @@
    "Ce vor toți copiii, oricât de diferiți ar fi?",
    "prieteni și joacă",
    [
-    "să fie lăsați singuri mereu",
+    "să fie singuri",
     "să râdă alții de ei",
     "să nu vorbească nimeni cu ei"
    ],
@@ -144,7 +144,7 @@
    "Un coleg stă singur în pauză. Ce faci?",
    "îl chem la joacă",
    [
-    "râd de el cu prietenii mei",
+    "râd de el",
     "îl ocolesc toată pauza",
     "îi spun că nu are loc la noi"
    ],
@@ -221,7 +221,7 @@
    [
     "îl trag de mână fără să aștept",
     "plec repede, fără să ascult",
-    "râd de răspunsul lui"
+    "râd de el"
    ],
    "Uneori persoana se descurcă singură."
   ],
@@ -229,7 +229,7 @@
    "Uneori, persoana pe care vrei s-o ajuți...",
    "se descurcă singură",
    [
-    "nu știe deloc ce vrea",
+    "nu știe ce vrea",
     "trebuie mereu trasă de mână",
     "nu are voie să răspundă"
    ],
@@ -241,14 +241,14 @@
    [
     "nu se joace niciodată",
     "râdă de alții",
-    "stea mereu singur"
+    "stea singur"
    ],
    "Ne plac lucruri diferite.",
    "⚽"
   ],
   [
    "Ce vrem toți să facem?",
-   "să ne jucăm",
+   "să ne jucăm împreună",
    [
     "să fim certați des",
     "să stăm singuri mereu",
@@ -268,7 +268,7 @@
   ],
   [
    "Ce mai vrem toți, la școală?",
-   "să învățăm",
+   "să învățăm lucruri noi",
    [
     "să nu mai învățăm nimic, niciodată",
     "să fim certați",
@@ -301,7 +301,7 @@
    "cine nu vede",
    [
     "cine aude mai greu",
-    "cine aleargă repede",
+    "cine aleargă",
     "cine nu poate cânta"
    ],
    "Bastonul alb ajută persoanele care nu văd."
@@ -310,7 +310,7 @@
    "Ce simte cineva de care se râde?",
    "tristețe",
    [
-    "bucurie mare și mândrie",
+    "bucurie",
     "liniște deplină",
     "plictiseală"
    ],
@@ -358,10 +358,10 @@
   ],
   [
    "Pe cine chemăm la joacă?",
-   "pe toți",
+   "pe toți copiii",
    [
     "doar pe cei care seamănă cu noi",
-    "doar pe cei mai rapizi",
+    "pe nimeni",
     "doar pe cei mai înalți"
    ],
    "Nu lăsăm pe nimeni deoparte."
@@ -509,7 +509,7 @@
    "bucurie",
    [
     "tristețe adâncă",
-    "frică mare",
+    "frică",
     "furie pe toți"
    ],
    "Invitația aduce bucurie."

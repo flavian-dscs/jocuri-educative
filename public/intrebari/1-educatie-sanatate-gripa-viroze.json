@@ -21,7 +21,7 @@
    [
     "alergii de vară",
     "fracturi de iarnă",
-    "carii la dinți"
+    "carii"
    ],
    "Le produc virusurile."
   ],
@@ -39,7 +39,7 @@
    "Când suntem răciți, ne curge...",
    "nasul",
    [
-    "sângele din deget",
+    "sânge",
     "apa din urechi",
     "lacrimi de bucurie"
    ],
@@ -82,7 +82,7 @@
    "Cu ce măsurăm febra?",
    "cu termometrul",
    [
-    "cu rigla de la școală",
+    "cu rigla",
     "cu ceasul de mână",
     "cu cântarul din baie"
    ],
@@ -167,7 +167,7 @@
    "Când ești bolnav, bei...",
    "multe lichide",
    [
-    "nimic toată ziua",
+    "nimic",
     "doar suc dulce cu bule",
     "foarte puțin, o gură"
    ],
@@ -202,7 +202,7 @@
    [
     "o bomboană de mentă",
     "o căciulă nouă",
-    "un suc dulce"
+    "un suc"
    ],
    "Vaccinul ajută corpul să se apere.",
    "💉"
@@ -211,7 +211,7 @@
    "Cine poate recomanda vaccinul împotriva gripei?",
    "medicul",
    [
-    "colegul de bancă",
+    "colegul",
     "vânzătorul de la magazin",
     "vecinul de bloc"
    ],
@@ -220,7 +220,7 @@
   ],
   [
    "Iarna, mulți copii...",
-   "răcesc",
+   "răcesc sau au gripă",
    [
     "se bronzează la soare",
     "merg la mare",
@@ -333,7 +333,7 @@
    "Ce faci dacă ai febră?",
    "spun unui adult",
    [
-    "ascund asta de toți",
+    "ascund asta",
     "merg la joacă afară",
     "iau singur medicamente"
    ],
@@ -402,7 +402,7 @@
    "un virus",
    [
     "un mic țânțar de vară",
-    "soarele de iarnă",
+    "soarele",
     "o bomboană stricată"
    ],
    "Gripa e produsă de un virus."

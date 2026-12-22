@@ -19,7 +19,7 @@
    "Hârtiile le aruncăm...",
    "la coș",
    [
-    "pe jos, lângă bancă",
+    "pe jos",
     "în bancă, ascunse",
     "pe fereastră, afară"
    ],
@@ -31,7 +31,7 @@
    "la coș",
    [
     "sub bancă, să nu se vadă",
-    "pe jos, lângă ușă",
+    "pe jos",
     "în banca colegului"
    ],
    "Ambalajele se aruncă la coș.",
@@ -62,7 +62,7 @@
    "Copacii ne dau...",
    "aer curat",
    [
-    "fum și gălăgie",
+    "fum",
     "gunoi și praf",
     "apă murdară"
    ],
@@ -136,7 +136,7 @@
    "toți elevii",
    [
     "doar elevul de serviciu, singur",
-    "nimeni din clasă",
+    "nimeni",
     "doar femeia de serviciu"
    ],
    "Curățenia o păstrăm toți."
@@ -214,7 +214,7 @@
    "Ce respirăm într-un mediu sănătos?",
    "aer curat",
    [
-    "fum de la mașini",
+    "fum",
     "praf de pe stradă",
     "aer stătut, închis"
    ],
@@ -277,7 +277,7 @@
    "Ce intră în clasă când deschidem geamul?",
    "aer curat",
    [
-    "praf de cretă",
+    "praf",
     "gunoi de pe hol",
     "apă de ploaie mereu"
    ],

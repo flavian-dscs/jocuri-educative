@@ -548,7 +548,7 @@
    [
     "Luna e făcută de oameni",
     "satelitul artificial e natural",
-    "nu e nicio diferență între ei"
+    "nimic"
    ],
    "Luna e naturală, satelitul e făcut de oameni."
   ],
@@ -608,7 +608,7 @@
    [
     "Luna e de fapt o stea",
     "Luna e de fapt o planetă",
-    "nu greșește deloc"
+    "nu greșește"
    ],
    "Luna nu e făcută de oameni."
   ],
@@ -618,7 +618,7 @@
    [
     "racheta e trasă cu o funie",
     "racheta e împinsă de vânt",
-    "nu greșește deloc"
+    "nu greșește"
    ],
    "Gazele aruncate în jos de motoare."
   ],
@@ -628,7 +628,7 @@
    [
     "treptele se topesc în aer",
     "treptele nu există la rachete",
-    "nu greșește deloc"
+    "nu greșește"
    ],
    "Se desprind când se termină combustibilul."
   ],
@@ -648,7 +648,7 @@
    [
     "prind zăpada de iarnă",
     "prind vântul de toamnă",
-    "nu greșește deloc"
+    "nu greșește"
    ],
    "Lumina Soarelui devine curent."
   ],
@@ -688,7 +688,7 @@
    [
     "balonul are trepte, racheta nu",
     "racheta scoate aer rece, ca balonul",
-    "nu e nicio diferență"
+    "nimic"
    ],
    "Balonul scoate aer, racheta gaze fierbinți."
   ],
@@ -786,7 +786,7 @@
    "De ce folosim materiale reciclabile la machetă?",
    "le refolosim",
    [
-    "sunt mai grele și mai tari",
+    "sunt grele",
     "se pot mânca la final",
     "strălucesc în întuneric"
    ],
@@ -807,7 +807,7 @@
    "conul",
    [
     "aripioarele de jos",
-    "tubul de carton",
+    "tubul",
     "numele scris pe ea"
    ],
    "Conul din hârtie, sus."
@@ -816,7 +816,7 @@
    "Ce parte a machetei e corpul rachetei?",
    "tubul",
    [
-    "conul de hârtie",
+    "conul",
     "aripioarele de carton",
     "culoarea albă"
    ],
@@ -826,7 +826,7 @@
    "Ce parte a machetei stă jos?",
    "aripioarele",
    [
-    "conul de hârtie",
+    "conul",
     "vârful rachetei",
     "antena satelitului"
    ],
@@ -836,7 +836,7 @@
    "Ce împinge balonul înainte?",
    "aerul care iese",
    [
-    "un motor mic, ascuns",
+    "un motor",
     "vântul care bate din față",
     "un fir legat de el"
    ],
@@ -887,7 +887,7 @@
    "ne pregătim",
    [
     "ca să nu mergem la școală",
-    "ca să stăm în casă mereu",
+    "să dormim",
     "ca să nu mâncăm nimic"
    ],
    "Luăm umbrelă sau haine potrivite."
@@ -896,7 +896,7 @@
    "Ce ar fotografia un satelit deasupra unei furtuni?",
    "norii furtunii",
    [
-    "peștii din mare",
+    "peștii",
     "copacii din parc",
     "oamenii de pe stradă"
    ],
@@ -1036,7 +1036,7 @@
    "Ce face o treaptă după ce se termină combustibilul?",
    "se desprinde",
    [
-    "se aprinde din nou",
+    "se aprinde",
     "rămâne lipită",
     "se face mai mare"
    ],
@@ -1058,7 +1058,7 @@
    [
     "stă lipit de pământ",
     "cade pe Soare",
-    "înoată în ocean"
+    "înoată"
    ],
    "Ca Luna."
   ],

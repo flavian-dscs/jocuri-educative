@@ -10,7 +10,7 @@
    [
     "se face albastră și rece",
     "crește mai repede ca de obicei",
-    "se usucă de tot"
+    "se usucă"
    ],
    "Pielea face picături mici de apă.",
    "💦"
@@ -31,7 +31,7 @@
    "după sport",
    [
     "doar o dată pe lună, duminica",
-    "niciodată vara, când e cald",
+    "niciodată",
     "doar de ziua mea"
    ],
    "După sport pielea e transpirată.",
@@ -43,7 +43,7 @@
    [
     "foarte fierbinte, care arde",
     "rece ca gheața din frigider",
-    "murdară, din găleată"
+    "murdară"
    ],
    "Apa călduță e plăcută și curăță bine."
   ],
@@ -126,7 +126,7 @@
    "Ce schimbăm în fiecare zi?",
    "ciorapii",
    [
-    "geaca groasă de iarnă",
+    "geaca",
     "căciula de lână",
     "ghiozdanul de școală"
    ],
@@ -138,7 +138,7 @@
    "la spălat",
    [
     "înapoi în dulap, printre cele curate",
-    "sub pat, ascunse",
+    "sub pat",
     "în ghiozdan"
    ],
    "Hainele murdare se spală.",
@@ -146,7 +146,7 @@
   ],
   [
    "Iarna ne îmbrăcăm...",
-   "gros",
+   "gros, cu haine calde",
    [
     "în tricou și pantaloni scurți",
     "în costum de baie",
@@ -157,7 +157,7 @@
   ],
   [
    "Vara ne îmbrăcăm...",
-   "subțire",
+   "subțire, cu haine ușoare",
    [
     "cu geacă groasă și fular",
     "cu căciulă și mănuși",
@@ -183,7 +183,7 @@
    [
     "o căciulă groasă de lână",
     "o cască de schi",
-    "un fular gros"
+    "un fular"
    ],
    "Pălăria te apără de soare.",
    "👒"
@@ -213,7 +213,7 @@
    "Seara punem pantofii...",
    "la aerisit",
    [
-    "în patul nostru, sub pătură",
+    "în pat",
     "în ghiozdan, lângă caiete",
     "în frigider"
    ],
@@ -277,7 +277,7 @@
    "Pielea transpiră mai mult când...",
    "alergăm",
    [
-    "dormim liniștiți",
+    "dormim",
     "citim o carte",
     "ne uităm pe geam"
    ],
@@ -286,7 +286,7 @@
   ],
   [
    "Facem baie sau duș...",
-   "des",
+   "des, regulat",
    [
     "o dată pe an",
     "doar de sărbători",
@@ -358,7 +358,7 @@
    "cu un prosop",
    [
     "cu perdeaua de la duș",
-    "cu tricoul murdar",
+    "cu tricoul",
     "cu pătura de pe pat"
    ],
    "Prosopul ne usucă.",
@@ -398,7 +398,7 @@
    "Iarna, ce încălțăm?",
    "cizme calde",
    [
-    "sandale de plajă",
+    "sandale",
     "papuci de casă",
     "pantofi de vară, subțiri"
    ],
@@ -468,7 +468,7 @@
    [
     "ochelarii de soare",
     "costumul de baie",
-    "mingea de plajă"
+    "mingea"
    ],
    "Umbrela te ferește de ploaie.",
    "☂️"

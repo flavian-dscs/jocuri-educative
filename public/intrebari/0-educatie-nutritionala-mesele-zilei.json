@@ -533,7 +533,7 @@
    "Ce lipsește: micul dejun, ..., cina?",
    "prânzul",
    [
-    "desertul",
+    "supa",
     "gustarea"
    ],
    "Prânzul e la mijloc."
@@ -552,7 +552,7 @@
    "cina",
    [
     "gustarea",
-    "felul doi"
+    "supa"
    ],
    "Ziua se termină cu cina."
   ],
@@ -597,7 +597,7 @@
    "un fruct",
    [
     "o oală cu sarmale",
-    "un tort întreg cu cremă"
+    "un tort"
    ],
    "Gustarea e mică și sănătoasă."
   ],
@@ -767,7 +767,7 @@
   ],
   [
    "Ce e potrivit ca gustare?",
-   "un măr",
+   "un măr spălat",
    [
     "o friptură mare",
     "o ciorbă"
@@ -863,7 +863,7 @@
    "Mihai vrea ceva între prânz și cină. Ce alege?",
    "o pară",
    [
-    "încă un prânz",
+    "o cină",
     "o pungă de bomboane"
    ],
    "Gustarea e mică și sănătoasă.",
@@ -892,7 +892,7 @@
    "friptură",
    [
     "supă de pui cu tăiței",
-    "compot de mere"
+    "compot"
    ],
    "Felul doi după supă."
   ],
@@ -901,7 +901,7 @@
    "fructe",
    [
     "o cutie de bomboane",
-    "un tort mare"
+    "tortul"
    ],
    "Fructele sunt un desert bun."
   ],
@@ -946,7 +946,7 @@
    "e prea mult",
    [
     "tortul e prea rece",
-    "tortul e sărat"
+    "e sărat"
    ],
    "Gustările sunt mici."
   ],

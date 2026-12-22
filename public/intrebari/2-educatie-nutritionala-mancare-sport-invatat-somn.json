@@ -624,7 +624,7 @@
    "în cantități mici",
    [
     "în cantități foarte mari, la fiecare gustare",
-    "deloc, sunt interzise",
+    "deloc",
     "doar la miezul nopții"
    ],
    "Puține, dar bune."
@@ -763,7 +763,7 @@
    "Ce aliment ar fi o gustare bună înainte de antrenament?",
    "o banană",
    [
-    "o ciocolată mare",
+    "un tort",
     "o băutură energizantă",
     "un suc cu bule"
    ],
@@ -1033,7 +1033,7 @@
    "Ce aliment are proteine?",
    "peștele",
    [
-    "pâinea albă de la brutărie",
+    "pâinea",
     "orezul fiert cu sare",
     "cartofii copți în coajă"
    ],
@@ -1043,7 +1043,7 @@
    "Ce aliment are carbohidrați?",
    "orezul",
    [
-    "ouăle fierte tari",
+    "ouăle",
     "peștele la grătar",
     "brânza de vaci"
    ],
@@ -1081,10 +1081,10 @@
   ],
   [
    "Ce cină ușoară are ouă?",
-   "omleta",
+   "omleta cu legume",
    [
     "supa de legume, fără ouă",
-    "iaurtul cu fructe de pădure",
+    "iaurtul",
     "salata de fructe cu banană"
    ],
    "Omleta e din ouă."
@@ -1094,7 +1094,7 @@
    "cofeina",
    [
     "vitamina din portocale",
-    "calciul din lapte",
+    "calciul",
     "fibrele din mere"
    ],
    "Cofeina strică somnul."
@@ -1103,7 +1103,7 @@
    "Ce grupă e uleiul de măsline?",
    "grăsimi sănătoase",
    [
-    "carbohidrați, ca pâinea",
+    "carbohidrați",
     "proteine, ca ouăle",
     "vitamine, ca afinele"
    ],

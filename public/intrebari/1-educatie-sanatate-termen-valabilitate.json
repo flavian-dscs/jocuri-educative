@@ -20,7 +20,7 @@
    [
     "vitaminele bune pentru corp",
     "bomboanele din pachet",
-    "florile din grădină"
+    "florile"
    ],
    "Microbii nu se văd."
   ],
@@ -50,7 +50,7 @@
    [
     "urechea stângă",
     "unghia de la picior",
-    "părul de pe cap"
+    "părul"
    ],
    "Mâncarea stricată ne îmbolnăvește."
   ],
@@ -68,7 +68,7 @@
    "Data de pe ambalaj are ziua, luna și...",
    "anul",
    [
-    "ora exactă",
+    "ora",
     "minutul",
     "numele vânzătorului"
    ],
@@ -120,7 +120,7 @@
    [
     "cu litere uriașe, colorate",
     "cu desene de animale",
-    "cu note muzicale"
+    "cu note"
    ],
    "Data e scrisă cu cifre mici."
   ],
@@ -130,7 +130,7 @@
    [
     "un pisoi din vecini",
     "colegul mai mic",
-    "nimeni, n-ai voie să întrebi"
+    "nimeni"
    ],
    "Roagă un adult să te ajute."
   ],
@@ -149,7 +149,7 @@
    "mucegai",
    [
     "vitamine pentru creștere",
-    "zahăr colorat",
+    "zahăr",
     "bucăți de salată"
    ],
    "Mucegaiul arată că pâinea s-a stricat.",
@@ -180,7 +180,7 @@
    "s-a stricat",
    [
     "e mai gustos și mai bun",
-    "e foarte proaspăt",
+    "e proaspăt",
     "are mai multe vitamine"
    ],
    "Mirosul urât e un semn de stricare."
@@ -189,7 +189,7 @@
    "O conservă cu capacul umflat...",
    "nu se mănâncă",
    [
-    "e mai bună decât celelalte",
+    "e mai bună",
     "se mănâncă repede",
     "se dă la copii"
    ],
@@ -202,7 +202,7 @@
    [
     "mai proaspăt",
     "mai sănătos",
-    "mai dulce"
+    "mai bun"
    ],
    "Culoarea schimbată e un semn de stricare."
   ],
@@ -232,7 +232,7 @@
    [
     "pe calorifer, la cald",
     "în ghiozdan, toată săptămâna",
-    "pe pervaz, la soare"
+    "pe pervaz"
    ],
    "Lactatele stau în frigider.",
    "🥛"

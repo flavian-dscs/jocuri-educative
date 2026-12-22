@@ -572,7 +572,7 @@
    "De ce au nevoie plantele de lumină, mai mult decât animalele?",
    "își fac hrana",
    [
-    "ca să doarmă mai bine",
+    "ca să doarmă",
     "ca să se joace cu vântul",
     "ca să înoate în ploaie"
    ],
@@ -602,7 +602,7 @@
    "Ce ai observa după o săptămână în paharul uscat?",
    "nimic n-a încolțit",
    [
-    "a crescut o floare mare",
+    "o floare mare",
     "au apărut fructe coapte",
     "a ieșit un pui de găină"
    ],
@@ -633,7 +633,7 @@
    "are blană deasă",
    [
     "are tulpină groasă cu apă",
-    "are branhii pentru apă",
+    "are branhii",
     "are spini în loc de păr"
    ],
    "Blana îl ține de cald."
@@ -642,7 +642,7 @@
    "Cum se potrivesc peștii cu apa?",
    "au branhii",
    [
-    "au blană deasă și caldă",
+    "au blană",
     "au spini ca un cactus",
     "au tulpină groasă"
    ],
@@ -654,7 +654,7 @@
    [
     "plantele au nevoie doar de nisip",
     "plantele nu sunt viețuitoare",
-    "nu greșește deloc"
+    "nu greșește"
    ],
    "Toate viețuitoarele au nevoie de apă."
   ],
@@ -662,7 +662,7 @@
    "Ce greșește Radu: „Peștii respiră cu aripi”?",
    "au branhii",
    [
-    "respiră cu coada lungă",
+    "cu coada",
     "nu respiră deloc",
     "nu greșește deloc"
    ],
@@ -674,7 +674,7 @@
    [
     "cactusul ține apa în flori",
     "cactusul nu are deloc apă",
-    "nu greșește deloc"
+    "nu greșește"
    ],
    "Tulpina groasă."
   ],
@@ -684,7 +684,7 @@
    [
     "pe Marte sunt păduri mari",
     "pe Marte sunt pești în râuri",
-    "nu greșește deloc"
+    "nu greșește"
    ],
    "Pământul e singurul loc știut."
   ],
@@ -754,7 +754,7 @@
    [
     "sămânță de măr",
     "floare de câmp",
-    "fruct copt"
+    "fruct"
    ],
    "Puiul crește și devine găină sau cocoș."
   ],
@@ -762,7 +762,7 @@
    "Ce vine după pui, în ciclul găinii?",
    "găina",
    [
-    "oul cel nou",
+    "oul",
     "sămânța din fruct",
     "floarea din grădină"
    ],
@@ -782,7 +782,7 @@
    "Care nu se potrivește: ou, pui, găină, floare (ciclul găinii)?",
    "floarea",
    [
-    "oul cel alb",
+    "oul",
     "puiul cel galben",
     "găina cea mare"
    ],
@@ -792,7 +792,7 @@
    "Care nu se potrivește: apă, aer, hrană, jucării (condițiile vieții)?",
    "jucăriile",
    [
-    "apa de băut",
+    "apa",
     "aerul de respirat",
     "hrana de zi cu zi"
    ],
@@ -832,7 +832,7 @@
    "Ce au găsit cercetătorii pe Marte și pe Lună care ne dă speranță?",
    "gheață",
    [
-    "păduri verzi și dese",
+    "păduri",
     "animale ciudate",
     "oameni mici, verzi"
    ],
@@ -852,7 +852,7 @@
    "Ce face o plantă ca ciclul să se repete?",
    "face semințe",
    [
-    "face ouă în cuib",
+    "face ouă",
     "face blană deasă",
     "face branhii ca peștii"
    ],
@@ -912,7 +912,7 @@
    "De ce nu ar trăi bine un cactus la Polul Nord?",
    "e prea frig",
    [
-    "are blană prea deasă",
+    "are blană",
     "are branhii, nu rădăcini",
     "nu are destui spini"
    ],
@@ -982,7 +982,7 @@
    "Ce e o viețuitoare?",
    "o ființă vie",
    [
-    "o piatră de pe drum",
+    "o piatră",
     "un nor de pe cer",
     "o jucărie din cutie"
    ],
@@ -1010,7 +1010,7 @@
   ],
   [
    "Ce condiție a vieții ajută plantele să își facă hrana?",
-   "lumina",
+   "lumina Soarelui",
    [
     "zgomotul",
     "vântul puternic",
@@ -1166,7 +1166,7 @@
    [
     "plantele nu fac niciodată hrană",
     "plantele au nevoie de nisip",
-    "nu e nimic greșit aici"
+    "nimic"
    ],
    "Lumina le ajută."
   ],
@@ -1176,7 +1176,7 @@
    [
     "ursul polar nu are deloc blană",
     "ursul polar trăiește în deșert",
-    "nu e nimic greșit aici"
+    "nimic"
    ],
    "Blana deasă îl ține de cald."
   ],
@@ -1196,7 +1196,7 @@
    [
     "fructele nu există în natură",
     "ciclul se oprește la floare",
-    "nu e nimic greșit aici"
+    "nimic"
    ],
    "Semințele din fructe încep ciclul din nou."
   ],
@@ -1374,7 +1374,7 @@
    "Un măr are semințe. Ce poate crește din ele?",
    "un măr nou",
    [
-    "o găină cu pui",
+    "o găină",
     "un pește auriu",
     "un cactus cu spini"
    ],
@@ -1382,10 +1382,10 @@
   ],
   [
    "Ce ar face un fermier ca plantele să crească bine?",
-   "le udă",
+   "le udă la timp",
    [
     "le ține în întuneric, în pivniță",
-    "nu le udă deloc",
+    "nu le udă",
     "le pune în frigider"
    ],
    "Și le lasă la soare."
@@ -1404,7 +1404,7 @@
    "Ce ar trebui să aibă un animal care trăiește pe gheață?",
    "blană deasă",
    [
-    "branhii ca peștii",
+    "branhii",
     "spini ca un cactus",
     "tulpină groasă cu apă"
    ],
@@ -1432,7 +1432,7 @@
   ],
   [
    "Ce condiție e mai ales pentru plante?",
-   "lumina",
+   "lumina Soarelui",
    [
     "zgomotul mare",
     "întunericul de noapte",
@@ -1536,7 +1536,7 @@
    [
     "doar întuneric și liniște",
     "doar gheață și frig",
-    "doar nisip uscat"
+    "doar nisip"
    ],
    "Și căldură potrivită."
   ],
