@@ -582,19 +582,19 @@
    "Ana cântă și ridică umerii la fiecare respirație. Ce îi spui?",
    "umerii rămân jos, relaxați",
    [
-    "ridică-i mai sus",
-    "ține-ți respirația",
-    "cântă fără aer"
+    "ridică-i și mai sus, până la urechi",
+    "ține-ți respirația cât mai mult",
+    "cântă fără aer, ca să meargă repede"
    ],
    "Respirăm fără să ridicăm umerii."
   ],
   [
    "Matei termină cântecul înaintea tuturor. Ce ar trebui să facă?",
-   "să asculte corul și să se uite la semnal",
+   "să asculte corul și semnalul",
    [
-    "să cânte mai repede",
-    "să strige ultimul vers",
-    "să plece"
+    "să cânte și mai repede, ca să câștige",
+    "să strige ultimul vers, cât mai tare",
+    "să plece din cor, după ce a terminat"
    ],
    "Nu câștigă cine termină primul."
   ],
@@ -622,9 +622,9 @@
    "Care e o greșeală la cântat?",
    "luăm aer în mijlocul cuvântului",
    [
-    "stăm drept",
-    "rostim clar",
-    "pornim la semnal"
+    "stăm drept, cu tălpile pe podea",
+    "rostim clar fiecare cuvânt",
+    "pornim toți la semnalul doamnei"
    ],
    "Cuvintele nu se rup."
   ],
@@ -632,9 +632,9 @@
    "Care NU este un sfat bun pentru cântat?",
    "ridicăm bărbia foarte sus",
    [
-    "stăm drept",
-    "umerii relaxați",
-    "tălpile pe podea"
+    "stăm drept, cu spatele lipit",
+    "umerii lăsați jos, relaxați",
+    "tălpile așezate pe podea"
    ],
    "Bărbia stă dreaptă, nu prea sus."
   ],
@@ -662,9 +662,9 @@
    "De ce luăm aer la capătul versului?",
    "ca să nu rupem cuvintele",
    [
-    "ca să terminăm primii",
-    "ca să cântăm mai tare",
-    "ca să ne odihnim ochii"
+    "ca să terminăm primii cântecul",
+    "ca să cântăm mult mai tare",
+    "ca să ne odihnim puțin ochii"
    ],
    "Cuvintele rămân întregi."
   ],
@@ -710,11 +710,11 @@
   ],
   [
    "Ce facem dacă ne pierdem în cântec?",
-   "ascultăm corul și intrăm din nou",
+   "ascultăm corul și intrăm iar",
    [
-    "ne oprim de tot",
-    "strigăm",
-    "începem alt cântec"
+    "ne oprim de tot și tăcem",
+    "strigăm cât de tare putem",
+    "începem alt cântec, singuri"
    ],
    "Ascultăm și ne prindem din nou."
   ],
@@ -770,9 +770,9 @@
    "Ce faci când doamna învățătoare coboară mâna la final?",
    "te oprești odată cu toți",
    [
-    "mai cânți un vers",
-    "strigi",
-    "începi alt cântec"
+    "mai cânți încă un vers, singur",
+    "strigi ultimul cuvânt tare",
+    "începi alt cântec, mai vesel"
    ],
    "Semnalul de oprire e pentru toți."
   ],
@@ -790,9 +790,9 @@
    "De ce nu e cântatul o întrecere?",
    "scopul e să cântăm frumos împreună",
    [
-    "câștigă cine termină primul",
-    "câștigă cine strigă tare",
-    "câștigă cine nu ascultă"
+    "câștigă cine termină primul cântecul",
+    "câștigă cine strigă cel mai tare din cor",
+    "câștigă cine nu-i ascultă pe ceilalți"
    ],
    "Cântăm împreună, nu ne întrecem."
   ],
@@ -844,21 +844,21 @@
   ],
   [
    "Ce poziție e potrivită pentru cântat, pe scaun?",
-   "spatele drept, tălpile pe podea",
+   "spatele drept, tălpile jos",
    [
-    "picioarele pe bancă",
-    "capul pe mână",
-    "spatele aplecat"
+    "picioarele urcate pe bancă",
+    "capul sprijinit în mână",
+    "spatele aplecat în față"
    ],
    "Poziția dreaptă ajută vocea."
   ],
   [
    "Ce faci înainte de primul vers?",
-   "tragi aer liniștit, pe nas",
+   "tragi aer liniștit",
    [
-    "ții aerul în gât",
-    "strigi",
-    "ridici umerii"
+    "ții aerul blocat în gât",
+    "strigi tare primul cuvânt",
+    "ridici umerii până sus"
    ],
    "Respirăm liniștit, apoi pornim."
   ],
@@ -894,11 +894,11 @@
   ],
   [
    "Pe cine ascultăm când cântăm în cor?",
-   "pe colegi și pe doamna învățătoare",
+   "pe colegi și pe doamna",
    [
-    "doar pe noi",
-    "pe nimeni",
-    "zgomotul de afară"
+    "doar pe noi înșine",
+    "pe nimeni, cântăm cum vrem",
+    "zgomotul mașinilor de afară"
    ],
    "Ne ascultăm unii pe alții."
   ],
@@ -924,11 +924,11 @@
   ],
   [
    "Ce faci dacă vocea ta se aude peste a tuturor?",
-   "cânți mai încet, ca să te unești cu corul",
+   "cânți mai încet, cu corul",
    [
-    "cânți și mai tare",
-    "te oprești de tot",
-    "pleci"
+    "cânți și mai tare, ca să te audă toți",
+    "te oprești de tot și nu mai cânți",
+    "pleci din cor, supărat pe colegi"
    ],
    "În cor vocile se unesc."
   ],
@@ -936,9 +936,9 @@
    "Ce ne ajută să nu rămânem fără aer la mijlocul versului?",
    "respirăm liniștit înainte de vers",
    [
-    "cântăm foarte tare",
-    "ridicăm umerii",
-    "ținem gura închisă"
+    "cântăm foarte tare, din toate puterile",
+    "ridicăm umerii sus, la fiecare vers",
+    "ținem gura închisă tot timpul"
    ],
    "Aerul luat bine ne ajunge pe tot versul."
   ],
@@ -992,11 +992,11 @@
   ],
   [
    "Care sfat ajută sincronizarea?",
-   "ne uităm la semnal și ascultăm colegii",
+   "ne uităm la semnal, ascultăm colegii",
    [
-    "cântăm cât mai tare",
-    "pornim primii",
-    "ne acoperim urechile"
+    "cântăm cât mai tare, peste ceilalți",
+    "pornim primii, înaintea semnalului",
+    "ne acoperim urechile cu mâinile"
    ],
    "Așa cântăm toți deodată."
   ],
@@ -1004,9 +1004,9 @@
    "Care sfat ajută respirația?",
    "tragem aer pe nas, fără să ridicăm umerii",
    [
-    "ținem aerul cât putem",
-    "ridicăm umerii sus",
-    "respirăm pe gură în grabă"
+    "ținem aerul în piept cât de mult putem",
+    "ridicăm umerii sus la fiecare vers",
+    "respirăm pe gură, în grabă și cu zgomot"
    ],
    "Respirația liniștită ajută vocea."
   ],
@@ -1014,9 +1014,9 @@
    "Ce greșește corul care se oprește pe rând, unul câte unul?",
    "nu se opresc împreună, la semnal",
    [
-    "cântă prea clar",
-    "au tonul bun",
-    "respiră bine"
+    "cântă prea clar și prea frumos",
+    "au tonul bun, dat de doamnă",
+    "respiră bine, la capăt de vers"
    ],
    "Ne oprim toți la semnal."
   ],
@@ -1080,11 +1080,11 @@
   ],
   [
    "Ce faci dacă un cuvânt din cântec e greu?",
-   "îl spui rar, pe silabe, apoi îl cânți clar",
+   "îl spui rar, pe silabe",
    [
-    "îl sari",
-    "îl mormăi",
-    "îl strigi"
+    "îl sari și cânți mai departe",
+    "îl mormăi cu gura închisă",
+    "îl strigi cât poți de tare"
    ],
    "Așa exersăm dicția."
   ]
@@ -1164,9 +1164,9 @@
    "Andrei spune: „Cine termină primul câștigă.” Ce îi răspunzi?",
    "cântatul nu e o întrecere, terminăm împreună",
    [
-    "ai dreptate",
-    "termină și mai repede",
-    "cântă singur"
+    "ai dreptate, cine termină primul e cel mai bun",
+    "termină și mai repede, ca să câștigi tu",
+    "cântă singur, ca să nu te încurce ceilalți"
    ],
    "Cântăm toți ca unul."
   ],
@@ -1222,21 +1222,21 @@
   ],
   [
    "Ce s-a întâmplat înainte ca toți să pornească la fel?",
-   "au ascultat tonul și au așteptat semnalul",
+   "au ascultat tonul și semnalul",
    [
-    "au strigat",
-    "au pornit pe rând",
-    "au cântat cu gura închisă"
+    "au strigat tare primul cuvânt, fără ton",
+    "au pornit pe rând, fiecare când a vrut",
+    "au cântat cu gura închisă și fără semnal"
    ],
    "Tonul și semnalul ne unesc."
   ],
   [
    "De ce fredonăm tonul cu gura închisă, nu strigând?",
-   "ca să-l ascultăm și să-l ținem minte liniștit",
+   "ca să-l ascultăm și să-l ținem minte",
    [
-    "ca să-l acoperim",
-    "ca să nu-l auzim",
-    "ca să ne grăbim"
+    "ca să-l acoperim cu vocile noastre tari",
+    "ca să nu-l mai auzim deloc pe pian",
+    "ca să ne grăbim să terminăm cântecul"
    ],
    "Fredonatul încet ne ajută să prindem sunetul."
   ],
@@ -1244,9 +1244,9 @@
    "Maria are poziție bună, dar ia aer în mijlocul cuvintelor. Ce sfat îi dai?",
    "ia aer la capătul versului",
    [
-    "stai și mai dreaptă",
-    "cântă mai repede",
-    "nu mai respira"
+    "stai și mai dreaptă, cu bărbia sus",
+    "cântă mai repede, ca să nu obosești",
+    "nu mai respira deloc până la final"
    ],
    "Cuvintele rămân întregi."
   ],
@@ -1254,9 +1254,9 @@
    "Radu respiră corect, dar se apleacă pe bancă. Ce sfat îi dai?",
    "să stea drept, cu tălpile pe podea",
    [
-    "să respire altfel",
-    "să cânte mai tare",
-    "să închidă gura"
+    "să respire altfel, pe gură, repede",
+    "să cânte mult mai tare decât toți",
+    "să închidă bine gura când cântă"
    ],
    "Poziția dreaptă ajută vocea."
   ],
@@ -1264,9 +1264,9 @@
    "Ilinca stă drept și respiră bine, dar cântă cu gura aproape închisă. Ce sfat îi dai?",
    "să deschidă bine gura la vocale",
    [
-    "să ridice umerii",
-    "să cânte mai repede",
-    "să stea aplecată"
+    "să ridice umerii la fiecare vers",
+    "să cânte mai repede decât colegii",
+    "să stea aplecată peste bancă"
    ],
    "Dicția bună cere gura deschisă."
   ],
@@ -1284,9 +1284,9 @@
    "Care faptă strică „toți ca unul”?",
    "un copil cântă mai repede ca ceilalți",
    [
-    "toți pornesc la semnal",
-    "toți se ascultă",
-    "toți se opresc împreună"
+    "toți pornesc odată, la semnalul doamnei",
+    "toți se ascultă cu atenție unii pe alții",
+    "toți se opresc împreună, la final"
    ],
    "Ne potrivim viteza cu corul."
   ],
@@ -1294,9 +1294,9 @@
    "De ce ne ascultăm colegii în cor?",
    "ca să cântăm la fel, în același timp",
    [
-    "ca să cântăm peste ei",
-    "ca să terminăm primii",
-    "ca să cântăm alt cântec"
+    "ca să cântăm mai tare, peste vocile lor",
+    "ca să terminăm noi primii cântecul",
+    "ca să cântăm alt cântec decât ei"
    ],
    "Ascultarea face corul sincron."
   ],
@@ -1312,11 +1312,11 @@
   ],
   [
    "Ce fac doi copii care cântă sincron?",
-   "încep, respiră și termină în același timp",
+   "încep și termină în același timp",
    [
-    "cântă pe rând",
-    "cântă cântece diferite",
-    "unul cântă, altul vorbește"
+    "cântă pe rând, întâi unul, apoi celălalt",
+    "cântă două cântece diferite, deodată",
+    "unul cântă, iar celălalt vorbește tare"
    ],
    "Sincron = împreună."
   ],
@@ -1384,19 +1384,19 @@
    "Un copil spune: „Ca să cânt frumos, ridic umerii și trag aer cât pot de repede.” Ce greșește?",
    "umerii rămân jos și respirăm liniștit",
    [
-    "nimic",
-    "trebuie să ridice și bărbia",
-    "trebuie să tragă aer pe ureche"
+    "nimic, așa e corect să respire",
+    "trebuie să ridice și bărbia foarte sus",
+    "trebuie să tragă aerul pe gură, cu zgomot"
    ],
    "Respirația e liniștită, cu umerii jos."
   ],
   [
    "De ce se spune că un cor bun sună „ca o singură voce mare”?",
-   "vocile pornesc, respiră și se opresc împreună",
+   "vocile pornesc și se opresc împreună",
    [
-    "un singur copil cântă tare",
-    "toți strigă",
-    "fiecare cântă altceva"
+    "un singur copil cântă tare, ceilalți tac",
+    "toți strigă cât pot, fiecare mai tare",
+    "fiecare cântă alt cântec, în același timp"
    ],
    "Toți ca unul."
   ],
@@ -1414,19 +1414,19 @@
    "Ce se întâmplă dacă nu ascultăm tonul înainte?",
    "putem porni de la sunete diferite",
    [
-    "pornim toți la fel",
-    "cântăm mai clar",
-    "terminăm împreună"
+    "pornim toți exact la fel, ca unul",
+    "cântăm mult mai clar și mai frumos",
+    "terminăm cu toții împreună, la semnal"
    ],
    "Tonul ne pune pe toți pe același sunet."
   ],
   [
    "Sara cântă frumos singură, dar în cor o acoperă pe colega ei. Ce ar trebui să facă?",
-   "să se asculte cu colegii și să-și unească vocea cu ei",
+   "să-și unească vocea cu a colegilor",
    [
-    "să cânte și mai tare",
-    "să plece din cor",
-    "să cânte alt cântec"
+    "să cânte și mai tare, ca să se audă doar ea",
+    "să plece din cor și să cânte doar singură",
+    "să cânte alt cântec, ca să nu se încurce"
    ],
    "În cor nimeni nu strigă peste ceilalți."
   ],
@@ -1452,11 +1452,11 @@
   ],
   [
    "Dacă tot corul ia aer la capătul versului, ce se întâmplă?",
-   "toți respiră împreună și cântecul curge frumos",
+   "toți respiră împreună, frumos",
    [
-    "cântecul se rupe",
-    "nimeni nu mai înțelege",
-    "corul se oprește"
+    "cântecul se rupe în bucăți, la fiecare vers",
+    "nimeni nu mai înțelege niciun cuvânt",
+    "corul se oprește și nu mai poate cânta"
    ],
    "Respirăm împreună."
   ],
@@ -1490,9 +1490,9 @@
    "Ce înseamnă „emisie naturală” a vocii, când cântăm?",
    "cântăm firesc, fără să țipăm",
    [
-    "cântăm cât mai tare",
-    "cântăm forțat",
-    "cântăm cu gura închisă"
+    "cântăm cât mai tare, din tot pieptul",
+    "cântăm forțat, cu gâtul încordat",
+    "cântăm cu gura închisă, doar pe nas"
    ],
    "Vocea iese liniștit, firesc."
   ],
@@ -1500,19 +1500,19 @@
    "Care copil cântă fără să-și forțeze vocea?",
    "Ana, care cântă liniștit și clar",
    [
-    "Dan, care țipă",
-    "Radu, care urlă la final",
-    "Vlad, care strigă peste toți"
+    "Dan, care țipă la fiecare vers",
+    "Radu, care urlă tare la final",
+    "Vlad, care strigă peste toți colegii"
    ],
    "Cântăm firesc, fără țipete."
   ],
   [
    "Ce poți face dacă ai rămas fără aer la mijlocul versului?",
-   "data viitoare iei aer bun înainte de vers",
+   "data viitoare iei aer înainte de vers",
    [
-    "iei aer în mijlocul cuvântului",
-    "te oprești și pleci",
-    "strigi restul"
+    "iei aer chiar în mijlocul cuvântului",
+    "te oprești din cântat și pleci din cor",
+    "strigi restul versului, ca să termini"
    ],
    "Respirația bună se face înainte de vers."
   ],
@@ -1520,9 +1520,9 @@
    "Cum arată un copil pregătit să cânte?",
    "drept, liniștit, cu ochii la învățătoare",
    [
-    "aplecat pe bancă, vorbind",
-    "cu spatele la clasă",
-    "jucându-se cu creionul"
+    "aplecat pe bancă, vorbind cu colegul",
+    "cu spatele la clasă, uitându-se afară",
+    "jucându-se cu creionul, fără să asculte"
    ],
    "Poziția și atenția ne pregătesc."
   ],
@@ -1541,7 +1541,7 @@
    "ne ascultăm colegii",
    [
     "strigăm peste toți",
-    "ne grăbim",
+    "ne grăbim tare",
     "ne oprim primii"
    ],
    "Ascultarea ne ține împreună."
@@ -1550,9 +1550,9 @@
    "Ce nu se potrivește cu celelalte?",
    "cântăm cât mai repede, să terminăm primii",
    [
-    "rostim clar",
-    "pornim la semnal",
-    "ne ascultăm colegii"
+    "rostim clar fiecare cuvânt din vers",
+    "pornim toți la semnalul doamnei",
+    "ne ascultăm colegii de lângă noi"
    ],
    "Cântatul nu e o întrecere."
   ],
@@ -1588,11 +1588,11 @@
   ],
   [
    "De ce la cântecele cu cuvinte grele le spunem întâi rar, pe silabe?",
-   "ca să le putem rosti clar apoi, cântând",
+   "ca să le rostim clar, cântând",
    [
-    "ca să le uităm",
-    "ca să cântăm mai tare",
-    "ca să le sărim"
+    "ca să le uităm până la ora următoare",
+    "ca să le cântăm apoi mult mai tare",
+    "ca să le sărim când cântăm cu toții"
    ],
    "Exersăm dicția."
   ],
@@ -1600,9 +1600,9 @@
    "Care copil e cel mai bun coleg de cor?",
    "cel care ascultă, pornește și se oprește cu ceilalți",
    [
-    "cel care strigă cel mai tare",
-    "cel care termină primul",
-    "cel care cântă alt cântec"
+    "cel care strigă cel mai tare dintre toți colegii",
+    "cel care termină primul și apoi stă și așteaptă",
+    "cel care cântă alt cântec, pe care îl știe mai bine"
    ],
    "Cântăm împreună."
   ],
@@ -1610,9 +1610,9 @@
    "De ce nu ridicăm bărbia foarte sus când cântăm?",
    "gâtul se încordează și vocea sună forțat",
    [
-    "ca să vedem tavanul",
-    "ca să cântăm mai repede",
-    "ca să nu vedem semnalul"
+    "ca să vedem mai bine tavanul clasei, sus",
+    "ca să putem cânta mult mai repede decât alții",
+    "ca să nu vedem semnalul doamnei învățătoare"
    ],
    "Bărbia dreaptă lasă vocea liberă."
   ],
@@ -1620,9 +1620,9 @@
    "Ce facem la semnalul de început, dacă n-am auzit bine tonul?",
    "fredonăm încet împreună cu corul",
    [
-    "strigăm alt sunet",
-    "nu cântăm deloc",
-    "cântăm cu alt ton"
+    "strigăm alt sunet, mai tare decât toți",
+    "nu cântăm deloc, până la sfârșit",
+    "cântăm cu alt ton, cum ne vine nouă"
    ],
    "Ne potrivim cu colegii."
   ],

@@ -12,7 +12,7 @@
     "1",
     "1000"
    ],
-   "o sută = 1 sute, se scrie 100.",
+   "O sută = 1 sută, se scrie 100.",
    "💯"
   ],
   [
@@ -23,7 +23,7 @@
     "2",
     "2000"
    ],
-   "două sute = 2 sute, se scrie 200.",
+   "Două sute = 2 sute, se scrie 200.",
    "💯"
   ],
   [
@@ -34,7 +34,7 @@
     "3",
     "3000"
    ],
-   "trei sute = 3 sute, se scrie 300.",
+   "Trei sute = 3 sute, se scrie 300.",
    "💯"
   ],
   [
@@ -45,7 +45,7 @@
     "4",
     "4000"
    ],
-   "patru sute = 4 sute, se scrie 400.",
+   "Patru sute = 4 sute, se scrie 400.",
    "💯"
   ],
   [
@@ -56,7 +56,7 @@
     "5",
     "5000"
    ],
-   "cinci sute = 5 sute, se scrie 500.",
+   "Cinci sute = 5 sute, se scrie 500.",
    "💯"
   ],
   [
@@ -67,7 +67,7 @@
     "6",
     "6000"
    ],
-   "șase sute = 6 sute, se scrie 600.",
+   "Șase sute = 6 sute, se scrie 600.",
    "💯"
   ],
   [
@@ -78,7 +78,7 @@
     "7",
     "7000"
    ],
-   "șapte sute = 7 sute, se scrie 700.",
+   "Șapte sute = 7 sute, se scrie 700.",
    "💯"
   ],
   [
@@ -89,7 +89,7 @@
     "8",
     "8000"
    ],
-   "opt sute = 8 sute, se scrie 800.",
+   "Opt sute = 8 sute, se scrie 800.",
    "💯"
   ],
   [
@@ -100,7 +100,7 @@
     "9",
     "9000"
    ],
-   "nouă sute = 9 sute, se scrie 900.",
+   "Nouă sute = 9 sute, se scrie 900.",
    "💯"
   ],
   [
@@ -111,7 +111,7 @@
     "100",
     "2"
    ],
-   "100 înseamnă 1 sute, 0 zeci și 0 unități."
+   "100 înseamnă 1 sută, 0 zeci și 0 unități."
   ],
   [
    "Câte sute are numărul 200?",
@@ -697,7 +697,7 @@
     "200",
     "30"
    ],
-   "O sută are 10 zeci, deci 200 are 20 zeci."
+   "O sută are 10 zeci, deci 200 are 20 de zeci."
   ],
   [
    "Câte zeci are în total 300?",
@@ -707,7 +707,7 @@
     "300",
     "40"
    ],
-   "O sută are 10 zeci, deci 300 are 30 zeci."
+   "O sută are 10 zeci, deci 300 are 30 de zeci."
   ],
   [
    "Câte zeci are în total 500?",
@@ -717,7 +717,7 @@
     "500",
     "60"
    ],
-   "O sută are 10 zeci, deci 500 are 50 zeci."
+   "O sută are 10 zeci, deci 500 are 50 de zeci."
   ],
   [
    "Câte zeci are în total 700?",
@@ -727,7 +727,7 @@
     "700",
     "80"
    ],
-   "O sută are 10 zeci, deci 700 are 70 zeci."
+   "O sută are 10 zeci, deci 700 are 70 de zeci."
   ],
   [
    "Câte zeci are în total 900?",
@@ -737,7 +737,7 @@
     "900",
     "100"
    ],
-   "O sută are 10 zeci, deci 900 are 90 zeci."
+   "O sută are 10 zeci, deci 900 are 90 de zeci."
   ],
   [
    "Care sută întreagă este cea mai mare: 500, 800, 300, 700?",

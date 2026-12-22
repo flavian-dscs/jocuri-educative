@@ -583,17 +583,17 @@
   ],
   [
    "Clasa e împărțită în două. O jumătate întreabă, cealaltă răspunde. Ce fac copiii?",
-   "cântă pe grupe care alternează",
+   "cântă pe grupe, pe rând",
    [
-    "cântă toți deodată",
-    "cântă un solist",
-    "nu cântă"
+    "cântă toți deodată, tare",
+    "cântă doar un solist, singur",
+    "nu cântă deloc, doar ascultă"
    ],
    "Grupele cântă pe rând."
   ],
   [
    "Ce înseamnă că grupele „alternează”?",
-   "cântă pe rând, una după alta",
+   "cântă pe rând",
    [
     "cântă toate odată",
     "nu cântă deloc",
@@ -613,7 +613,7 @@
   ],
   [
    "De ce nimeni nu strigă în cor?",
-   "ca vocile să se unească frumos",
+   "ca vocile să se unească",
    [
     "ca să câștige cineva",
     "ca să se audă un singur copil",
@@ -623,7 +623,7 @@
   ],
   [
    "Ce înseamnă că vocile se unesc ca firele unei funii?",
-   "împreună sunt mai puternice și frumoase",
+   "împreună sunt mai puternice",
    [
     "se rup ușor",
     "se încurcă",
@@ -633,21 +633,21 @@
   ],
   [
    "Andrei e solist și îi tremură vocea. Ce îl ajută?",
-   "respiră adânc și se uită la un prieten",
+   "respiră adânc, apoi cântă",
    [
-    "fuge din clasă",
-    "cântă în șoaptă neclară",
-    "renunță"
+    "fuge repede din clasă",
+    "cântă în șoaptă, neclar, ascuns",
+    "renunță și se așază în bancă"
    ],
    "Emoția trece când respiri și începi."
   ],
   [
    "Ce fac colegii buni când cântă un solist emoționat?",
-   "ascultă în liniște și îl aplaudă la final",
+   "ascultă și îl aplaudă",
    [
-    "râd de el",
-    "vorbesc",
-    "îl întrerup"
+    "râd de el și îl arată",
+    "vorbesc între ei, tare",
+    "îl întrerup cu glume"
    ],
    "Îl ajutăm prin ascultare."
   ],
@@ -685,9 +685,9 @@
    "Grupa 1 cântă: „Cine bate la fereastră?” Ce răspunde grupa 2?",
    "Vântul serii, vântul serii!",
    [
-    "Cocoșul din curte!",
-    "Ploaia mare!",
-    "Pisica din casă!"
+    "Cocoșul cel mare din curte!",
+    "Ploaia mare de afară, ploaia!",
+    "Pisica cea mică din casă!"
    ],
    "Așa sună cântecul din lecție."
   ],
@@ -703,7 +703,7 @@
   ],
   [
    "Care nu este o regulă pentru solist?",
-   "să cânte în șoaptă, să nu-l audă nimeni",
+   "să cânte în șoaptă",
    [
     "să cânte clar",
     "să cânte destul de tare",
@@ -743,11 +743,11 @@
   ],
   [
    "Ce face corul cât cântă solistul?",
-   "ascultă și își așteaptă rândul",
+   "ascultă și așteaptă",
    [
-    "cântă peste solist",
-    "vorbește",
-    "pleacă"
+    "cântă peste solist, tare",
+    "vorbește despre pauză",
+    "pleacă din rând"
    ],
    "Corul intră când îi vine rândul."
   ],
@@ -763,7 +763,7 @@
   ],
   [
    "De ce e bine ca fiecare copil să fie solist pe rând?",
-   "toți învață să cânte singuri și curajoși",
+   "toți învață să fie curajoși",
    [
     "ca să se certe",
     "ca să nu cânte nimeni",
@@ -847,7 +847,7 @@
   ],
   [
    "Care faptă ajută corul să sune frumos?",
-   "fiecare se ascultă cu colegii",
+   "ne ascultăm unii pe alții",
    [
     "fiecare cântă cât mai tare",
     "fiecare cântă alt cântec",
@@ -929,8 +929,8 @@
    "Care propoziție e adevărată?",
    "Corul cântă împreună același cântec.",
    [
-    "Corul este un singur copil.",
-    "Solistul cântă cu toată clasa.",
+    "Corul este mereu un singur copil.",
+    "Solistul cântă cu toată clasa, deodată.",
     "Grupele cântă toate odată, mereu."
    ],
    "Așa ne-a spus Noti."
@@ -949,9 +949,9 @@
    "Ce trebuie să audă bine corul ca să răspundă la timp?",
    "întrebarea solistului",
    [
-    "zgomotul de afară",
-    "claxonul",
-    "ceasul"
+    "zgomotul mașinilor de afară",
+    "claxonul de pe stradă",
+    "ticăitul ceasului din clasă"
    ],
    "Corul ascultă întrebarea."
   ],
@@ -969,9 +969,9 @@
    "Ce simte un solist când colegii îl aplaudă?",
    "bucurie și curaj",
    [
-    "tristețe",
-    "frică",
-    "plictiseală"
+    "tristețe și supărare",
+    "frică și rușine",
+    "plictiseală și somn"
    ],
    "Aplauzele încurajează."
   ],
@@ -997,11 +997,11 @@
   ],
   [
    "Ce înseamnă „a intra la timp”?",
-   "a începe exact când îți vine rândul",
+   "a începe când îți vine rândul",
    [
-    "a veni la școală",
-    "a cânta mereu",
-    "a cânta înaintea tuturor"
+    "a veni dimineața la școală",
+    "a cânta mereu, fără nicio pauză",
+    "a cânta înaintea tuturor colegilor"
    ],
    "Intrăm când ne vine rândul."
   ],
@@ -1019,9 +1019,9 @@
    "Un copil vrea să fie mereu solist, niciodată în cor. Ce îi spui?",
    "fiecare e solist pe rând",
    [
-    "ai dreptate",
-    "ceilalți nu contează",
-    "cântă doar tu"
+    "ai dreptate, doar tu ești bun",
+    "ceilalți colegi nu contează",
+    "cântă doar tu, mereu, singur"
    ],
    "Toți avem rândul."
   ],
@@ -1029,19 +1029,19 @@
    "Ce se întâmplă dacă ambele grupe cântă în același timp versuri diferite?",
    "nu se mai înțelege nimic",
    [
-    "sună ca un dialog",
-    "cântecul e mai clar",
-    "e corect"
+    "sună ca un dialog frumos",
+    "cântecul devine mai clar",
+    "e corect, așa se cântă pe grupe"
    ],
    "Grupele cântă pe rând."
   ],
   [
    "Ce face un solist curajos?",
-   "cântă chiar dacă are emoții",
+   "cântă, deși are emoții",
    [
     "fuge când are emoții",
-    "nu cântă deloc",
-    "plânge"
+    "nu mai cântă deloc, niciodată",
+    "plânge și se ascunde"
    ],
    "Emoția trece când începi."
   ],
@@ -1059,9 +1059,9 @@
    "Cine poate fi solist la o serbare?",
    "orice copil care a exersat",
    [
-    "doar adulții",
-    "nimeni",
-    "doar cel care strigă"
+    "doar adulții din sală",
+    "nimeni, doar corul cântă",
+    "doar cel care strigă mai tare"
    ],
    "Fiecare poate fi solist."
   ],
@@ -1289,7 +1289,7 @@
   ],
   [
    "Care e cea mai bună purtare a corului cât cântă solistul?",
-   "ascultă în liniște și se pregătește să răspundă",
+   "ascultă în liniște",
    [
     "fredonează tare peste solist",
     "vorbește despre pauză",
@@ -1299,7 +1299,7 @@
   ],
   [
    "Radu e solist și uită un cuvânt. Ce e cel mai bine să facă colegii?",
-   "să aștepte liniștiți și să-l încurajeze",
+   "să-l încurajeze liniștiți",
    [
     "să râdă",
     "să cânte în locul lui, țipând",
@@ -1339,7 +1339,7 @@
   ],
   [
    "Care afirmație despre emoție e adevărată?",
-   "o au și marii cântăreți și trece când începi",
+   "o au și marii cântăreți",
    [
     "doar copiii o au",
     "înseamnă că nu știi să cânți",
@@ -1349,7 +1349,7 @@
   ],
   [
    "Care e ordinea bună pentru un solist?",
-   "respiră, se uită la un prieten, începe să cânte",
+   "respiră, apoi începe să cânte",
    [
     "începe, apoi respiră la mijloc de cuvânt",
     "fuge, apoi cântă",
@@ -1389,21 +1389,21 @@
   ],
   [
    "Cum seamănă cântatul pe grupe cu o convorbire la telefon?",
-   "unul vorbește, celălalt ascultă, apoi răspunde",
+   "unul vorbește, apoi celălalt",
    [
-    "amândoi vorbesc deodată",
-    "nimeni nu vorbește",
-    "unul vorbește mereu"
+    "amândoi vorbesc deodată, tare",
+    "nimeni nu vorbește, doar ascultă",
+    "unul vorbește mereu, fără oprire"
    ],
    "Pe rând, ca într-o discuție."
   ],
   [
    "În ce moment intră corul în cântecul cu cocoșul?",
-   "după ce solistul termină întrebarea",
+   "după întrebarea solistului",
    [
-    "înainte de solist",
-    "în mijlocul întrebării",
-    "niciodată"
+    "înainte ca solistul să înceapă",
+    "în mijlocul întrebării solistului",
+    "niciodată, corul doar ascultă"
    ],
    "Corul răspunde după întrebare."
   ],
@@ -1419,11 +1419,11 @@
   ],
   [
    "Care copil e un bun corist?",
-   "Tudor, care își unește vocea cu ceilalți",
+   "Tudor, care cântă cu ceilalți",
    [
-    "Eva, care strigă peste toți",
-    "Ion, care cântă alt cântec",
-    "Bianca, care vorbește"
+    "Eva, care strigă peste toți colegii",
+    "Ion, care cântă alt cântec, al lui",
+    "Bianca, care vorbește cât cântă corul"
    ],
    "Coristul cântă împreună cu ceilalți."
   ],
@@ -1449,7 +1449,7 @@
   ],
   [
    "De ce spune Noti că „fiecare voce contează” în cor?",
-   "fără fiecare voce corul ar suna altfel",
+   "fără ea, corul ar suna altfel",
    [
     "doar vocea cea mai tare contează",
     "vocile nu contează",
@@ -1483,7 +1483,7 @@
   ],
   [
    "Ce înseamnă „dialog între grupe, sugerat de textul cântecului”?",
-   "textul cu întrebări și răspunsuri ne arată cum cântăm pe rând",
+   "textul ne arată cine cântă",
    [
     "fiecare grupă cântă alt cântec",
     "grupele se ceartă",
@@ -1493,7 +1493,7 @@
   ],
   [
    "Ce s-ar întâmpla dacă solistul ar cânta și răspunsul corului?",
-   "corul n-ar mai avea partea lui",
+   "corul n-ar mai avea parte",
    [
     "cântecul ar fi mai frumos",
     "corul ar cânta mai bine",
@@ -1583,7 +1583,7 @@
   ],
   [
    "De ce copiii din cor stau liniștiți când cântă solistul?",
-   "ca solistul să se audă și să se simtă sprijinit",
+   "ca solistul să se audă bine",
    [
     "ca să adoarmă",
     "ca să-l sperie",
@@ -1593,7 +1593,7 @@
   ],
   [
    "Ce înseamnă „solist și cor” pe scurt?",
-   "unul cântă singur, ceilalți răspund împreună",
+   "unul singur, apoi toți",
    [
     "toți tac",
     "doi copii se ceartă",
@@ -1613,7 +1613,7 @@
   ],
   [
    "Care e cea mai bună explicație pentru „grupe care alternează”?",
-   "grupele cântă pe rând, una după alta",
+   "grupele cântă pe rând",
    [
     "grupele cântă toate deodată",
     "o grupă cântă mereu",
@@ -1623,7 +1623,7 @@
   ],
   [
    "Ce s-ar întâmpla dacă nimeni n-ar vrea să fie solist?",
-   "n-ar avea cine să cânte întrebarea singur",
+   "n-ar cânta nimeni întrebarea",
    [
     "corul ar cânta mai bine",
     "cântecul ar fi mai scurt și la fel",

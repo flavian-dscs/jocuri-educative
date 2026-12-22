@@ -523,7 +523,7 @@
    "Ce culori are semaforul pentru pietoni?",
    "roșu și verde",
    [
-    "alb și negru",
+    "alb și negru, ca zebra",
     "roz și mov"
    ],
    "Omulețul e roșu sau verde.",
@@ -543,7 +543,7 @@
    "Ce desen are semnul farmaciei?",
    "o cruce verde",
    [
-    "un cerc roșu",
+    "un cerc roșu mare",
     "o stea"
    ],
    "Farmacia are o cruce verde.",
@@ -1144,7 +1144,7 @@
    "i – informații",
    [
     "i – ieșire",
-    "i – intrare"
+    "i – intrare în magazin"
    ],
    "i arată informațiile.",
    "ℹ️"
@@ -1153,7 +1153,7 @@
    "Ce pereche e corectă?",
    "cruce verde – farmacie",
    [
-    "cruce verde – metrou",
+    "cruce verde – metroul orașului",
     "H – farmacie"
    ],
    "Crucea verde arată farmacia.",
@@ -1213,7 +1213,7 @@
    "Andrei vede H și crucea verde. Unde cumpără un plasture?",
    "la farmacie",
    [
-    "la spital",
+    "la spitalul mare",
     "la metrou"
    ],
    "Plasturii se cumpără de la farmacie.",
@@ -1303,7 +1303,7 @@
    "Cum arată semnul metroului?",
    "litera M mare",
    [
-    "cruce verde",
+    "o cruce verde mare",
     "dungi albe"
    ],
    "M e o literă mare.",
@@ -1313,7 +1313,7 @@
    "Ce au la fel semnele H și M?",
    "sunt litere mari",
    [
-    "sunt cruci",
+    "sunt cruci colorate",
     "sunt lumini"
    ],
    "H și M sunt litere mari.",
@@ -1323,7 +1323,7 @@
    "Ce au la fel semaforul și trecerea?",
    "ne ajută să traversăm",
    [
-    "arată spitalul",
+    "arată unde e spitalul",
     "arată metroul"
    ],
    "Amândouă ne ajută pe stradă.",
@@ -1484,7 +1484,7 @@
    "la informații",
    [
     "la farmacie",
-    "la ieșire"
+    "la ușa de ieșire"
    ],
    "Semnul i ne răspunde la întrebări.",
    "❓"
@@ -1513,7 +1513,7 @@
    "Semnul H ne arată un loc unde…",
    "se vindecă bolnavii",
    [
-    "se cumpără pâine",
+    "se cumpără pâine caldă",
     "pleacă trenuri"
    ],
    "La spital se vindecă bolnavii.",
@@ -1629,7 +1629,7 @@
    "De ce mergem pe trecere?",
    "mașinile ne lasă",
    [
-    "e mai lung",
+    "e mai lung drumul",
     "e mai colorat"
    ],
    "Mașinile opresc la trecere.",

@@ -8,7 +8,7 @@
    "Cum se numește povestea de la lecție?",
    "Umbrela galbenă",
    [
-    "Pisoiul fricos",
+    "Pisoiul fricos din pădure",
     "Ploaia de vară",
     "Curcubeul roșu"
    ],
@@ -19,7 +19,7 @@
    "Cine a găsit umbrela?",
    "pisoiul Mustăcel",
    [
-    "cățelul Bubu",
+    "cățelul cel mic, Bubu",
     "rățușca Lili",
     "Bipo"
    ],
@@ -416,7 +416,7 @@
    "Ascultă: „Sara poartă o rochie albastră.” Ce poartă Sara?",
    "o rochie albastră",
    [
-    "o fustă roșie",
+    "o fustă roșie cu buline",
     "o geacă verde",
     "o rochie galbenă"
    ],
@@ -449,7 +449,7 @@
    "De ce a rămas Lili sub umbrelă?",
    "ca să nu fie singuri prietenii ei",
    [
-    "pentru că îi era frică",
+    "pentru că îi era frică de ploaie",
     "pentru că îi era frig",
     "pentru că dormea"
    ],
@@ -460,7 +460,7 @@
    "Ce s-a întâmplat după ce s-a oprit ploaia?",
    "a apărut un curcubeu",
    [
-    "a nins",
+    "a nins cu fulgi mari și albi",
     "s-a făcut noapte",
     "a venit vulpea"
    ],
@@ -471,7 +471,7 @@
    "Ce s-a întâmplat la începutul poveștii?",
    "Mustăcel a găsit o umbrelă",
    [
-    "a apărut curcubeul",
+    "a apărut curcubeul pe cerul senin",
     "a venit Lili",
     "s-a oprit ploaia"
    ],
@@ -482,7 +482,7 @@
    "Ce ne învață povestea?",
    "prietenii stau împreună la bine și la greu",
    [
-    "ploaia e rea",
+    "ploaia e rea și ne strică ziua de joacă",
     "umbrelele sunt galbene",
     "rațele nu iubesc ploaia"
    ],
@@ -625,7 +625,7 @@
    "Ascultă: „Sâmbătă, Ilinca a fost la circ cu tatăl ei.” Cu cine a fost Ilinca?",
    "cu tatăl ei",
    [
-    "cu mama ei",
+    "cu mama ei, Ilinca",
     "cu bunica",
     "cu colegii"
    ],
@@ -724,7 +724,7 @@
    "Ce s-a întâmplat după ce a început ploaia?",
    "Bubu și Lili au venit sub umbrelă",
    [
-    "a apărut curcubeul",
+    "a apărut curcubeul colorat pe cer",
     "Mustăcel a găsit umbrela",
     "au mers la școală"
    ],
@@ -746,7 +746,7 @@
    "Care propoziție este adevărată despre poveste?",
    "Lili a râs: „Mie îmi place ploaia!”",
    [
-    "Bubu a găsit umbrela.",
+    "Bubu a găsit umbrela galbenă în curte.",
     "Umbrela era albastră.",
     "Povestea se petrece vara."
    ],
@@ -757,7 +757,7 @@
    "Care propoziție este falsă despre poveste?",
    "Mustăcel a găsit umbrela în pădure.",
    [
-    "Mustăcel a găsit umbrela în curte.",
+    "Mustăcel a găsit umbrela galbenă în curte.",
     "A apărut un curcubeu.",
     "Bubu e un cățel."
    ],
@@ -779,7 +779,7 @@
    "Ce întrebare are răspunsul „în curte”?",
    "Unde a găsit Mustăcel umbrela?",
    [
-    "Cine a găsit umbrela?",
+    "Cine a găsit umbrela cea galbenă?",
     "Ce culoare avea umbrela?",
     "Când a plouat?"
    ],
@@ -801,7 +801,7 @@
    "Ce întrebare are răspunsul „pisoiul Mustăcel”?",
    "Cine a găsit umbrela?",
    [
-    "Unde era umbrela?",
+    "Unde era umbrela galbenă?",
     "Ce a apărut pe cer?",
     "Cui îi place ploaia?"
    ],
@@ -812,7 +812,7 @@
    "Ce întrebare are răspunsul „ca să nu fie singuri”?",
    "De ce a rămas Lili sub umbrelă?",
    [
-    "Cine a găsit umbrela?",
+    "Cine a găsit umbrela galbenă în curte?",
     "Unde era umbrela?",
     "Ce culoare avea umbrela?"
    ],
@@ -883,7 +883,7 @@
    "Ascultă: „Andrei a găsit un portofel și l-a dus la poliție.” Ce a făcut Andrei cu portofelul?",
    "l-a dus la poliție",
    [
-    "l-a păstrat",
+    "l-a păstrat pentru el",
     "l-a aruncat",
     "l-a dat colegului"
    ],
@@ -916,7 +916,7 @@
    "Ascultă: „Furnica a muncit toată vara, iar iarna a avut mâncare.” De ce a avut mâncare iarna?",
    "pentru că a muncit vara",
    [
-    "pentru că a cumpărat",
+    "pentru că a cumpărat mâncare",
     "pentru că a furat",
     "pentru că a dormit"
    ],
@@ -1048,7 +1048,7 @@
    "Ascultă: „Ploua, așa că Ana și-a luat umbrela.” Care propoziție e adevărată?",
    "Ana și-a luat umbrela.",
    [
-    "Ana și-a luat sania.",
+    "Ana și-a luat sania de iarnă.",
     "Era soare.",
     "Ana a stat acasă."
    ],
@@ -1136,7 +1136,7 @@
    "Ascultă: „Seara, Ioana s-a spălat pe dinți și s-a culcat.” Ce a făcut Ioana înainte să se culce?",
    "s-a spălat pe dinți",
    [
-    "a mâncat bomboane",
+    "a mâncat bomboane în pat",
     "s-a jucat afară",
     "a mers la școală"
    ],

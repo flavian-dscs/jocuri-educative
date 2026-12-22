@@ -1,0 +1,1847 @@
+{
+ "id": "1-romana-sunetele-cuvantului",
+ "titlu": "Sunetele din cuvânt: primul, ultimul, al câtelea?",
+ "clasa": 1,
+ "materie": "romana",
+ "usor": [
+  [
+   "Câte sunete are cuvântul „pom”?",
+   "3",
+   [
+    "2",
+    "4",
+    "5"
+   ],
+   "p-o-m: 3 sunete.",
+   "🌳"
+  ],
+  [
+   "Câte sunete are cuvântul „nas”?",
+   "3",
+   [
+    "2",
+    "4",
+    "5"
+   ],
+   "n-a-s: 3 sunete.",
+   "👃"
+  ],
+  [
+   "Câte sunete are cuvântul „mama”?",
+   "4",
+   [
+    "3",
+    "2",
+    "5"
+   ],
+   "m-a-m-a: 4 sunete.",
+   "👩"
+  ],
+  [
+   "Câte sunete are cuvântul „urs”?",
+   "3",
+   [
+    "2",
+    "4",
+    "5"
+   ],
+   "u-r-s: 3 sunete.",
+   "🐻"
+  ],
+  [
+   "Câte sunete are cuvântul „rață”?",
+   "4",
+   [
+    "3",
+    "5",
+    "2"
+   ],
+   "r-a-ț-ă: 4 sunete.",
+   "🦆"
+  ],
+  [
+   "Câte sunete are cuvântul „cal”?",
+   "3",
+   [
+    "2",
+    "4",
+    "5"
+   ],
+   "c-a-l: 3 sunete.",
+   "🐴"
+  ],
+  [
+   "Câte sunete are cuvântul „os”?",
+   "2",
+   [
+    "1",
+    "3",
+    "4"
+   ],
+   "o-s: 2 sunete.",
+   "🦴"
+  ],
+  [
+   "Câte sunete are cuvântul „lup”?",
+   "3",
+   [
+    "2",
+    "4",
+    "5"
+   ],
+   "l-u-p: 3 sunete.",
+   "🐺"
+  ],
+  [
+   "Câte sunete are cuvântul „casă”?",
+   "4",
+   [
+    "3",
+    "5",
+    "2"
+   ],
+   "c-a-s-ă: 4 sunete.",
+   "🏠"
+  ],
+  [
+   "Câte sunete are cuvântul „apă”?",
+   "3",
+   [
+    "2",
+    "4",
+    "5"
+   ],
+   "a-p-ă: 3 sunete.",
+   "💧"
+  ],
+  [
+   "Câte sunete are cuvântul „ac”?",
+   "2",
+   [
+    "1",
+    "3",
+    "4"
+   ],
+   "a-c: 2 sunete.",
+   "🪡"
+  ],
+  [
+   "Câte sunete are cuvântul „lună”?",
+   "4",
+   [
+    "3",
+    "5",
+    "2"
+   ],
+   "l-u-n-ă: 4 sunete.",
+   "🌙"
+  ],
+  [
+   "Cu ce sunet începe cuvântul „rață”?",
+   "r",
+   [
+    "a",
+    "ț",
+    "ă"
+   ],
+   "Rață începe cu r.",
+   "🦆"
+  ],
+  [
+   "Cu ce sunet începe cuvântul „pepene”?",
+   "p",
+   [
+    "e",
+    "n",
+    "a"
+   ],
+   "Pepene începe cu p.",
+   "🍉"
+  ],
+  [
+   "Cu ce sunet începe cuvântul „lup”?",
+   "l",
+   [
+    "u",
+    "p",
+    "a"
+   ],
+   "Lup începe cu l.",
+   "🐺"
+  ],
+  [
+   "Cu ce sunet începe cuvântul „mașină”?",
+   "m",
+   [
+    "a",
+    "ș",
+    "n"
+   ],
+   "Mașină începe cu m.",
+   "🚗"
+  ],
+  [
+   "Cu ce sunet începe cuvântul „urs”?",
+   "u",
+   [
+    "r",
+    "s",
+    "o"
+   ],
+   "Urs începe cu u.",
+   "🐻"
+  ],
+  [
+   "Cu ce sunet începe cuvântul „albină”?",
+   "a",
+   [
+    "l",
+    "b",
+    "n"
+   ],
+   "Albină începe cu a.",
+   "🐝"
+  ],
+  [
+   "Cu ce sunet începe cuvântul „sanie”?",
+   "s",
+   [
+    "a",
+    "n",
+    "e"
+   ],
+   "Sanie începe cu s.",
+   "🛷"
+  ],
+  [
+   "Cu ce sunet începe cuvântul „tată”?",
+   "t",
+   [
+    "a",
+    "ă",
+    "d"
+   ],
+   "Tată începe cu t.",
+   "👨"
+  ],
+  [
+   "Cu ce sunet se termină cuvântul „cal”?",
+   "l",
+   [
+    "c",
+    "a",
+    "n"
+   ],
+   "Cal se termină cu l.",
+   "🐴"
+  ],
+  [
+   "Cu ce sunet se termină cuvântul „pisică”?",
+   "ă",
+   [
+    "p",
+    "c",
+    "a"
+   ],
+   "Pisică se termină cu ă.",
+   "🐱"
+  ],
+  [
+   "Cu ce sunet se termină cuvântul „casă”?",
+   "ă",
+   [
+    "c",
+    "s",
+    "a"
+   ],
+   "Casă se termină cu ă.",
+   "🏠"
+  ],
+  [
+   "Cu ce sunet se termină cuvântul „lup”?",
+   "p",
+   [
+    "l",
+    "u",
+    "b"
+   ],
+   "Lup se termină cu p.",
+   "🐺"
+  ],
+  [
+   "Cu ce sunet se termină cuvântul „nas”?",
+   "s",
+   [
+    "n",
+    "a",
+    "z"
+   ],
+   "Nas se termină cu s.",
+   "👃"
+  ],
+  [
+   "Cu ce sunet se termină cuvântul „pom”?",
+   "m",
+   [
+    "p",
+    "o",
+    "n"
+   ],
+   "Pom se termină cu m.",
+   "🌳"
+  ],
+  [
+   "Cu ce sunet se termină cuvântul „mare”?",
+   "e",
+   [
+    "m",
+    "a",
+    "r"
+   ],
+   "Mare se termină cu e.",
+   "🌊"
+  ],
+  [
+   "Cu ce sunet se termină cuvântul „brad”?",
+   "d",
+   [
+    "b",
+    "r",
+    "t"
+   ],
+   "Brad se termină cu d.",
+   "🌲"
+  ],
+  [
+   "Al câtelea sunet este „u” în cuvântul „urs”?",
+   "primul",
+   [
+    "al doilea",
+    "al treilea",
+    "ultimul"
+   ],
+   "u-r-s: u e primul.",
+   "🐻"
+  ],
+  [
+   "Al câtelea sunet este „m” în cuvântul „pom”?",
+   "al treilea",
+   [
+    "primul",
+    "al doilea",
+    "al patrulea"
+   ],
+   "p-o-m: m e al treilea.",
+   "🌳"
+  ],
+  [
+   "Al câtelea sunet este „a” în cuvântul „cal”?",
+   "al doilea",
+   [
+    "primul",
+    "al treilea",
+    "al patrulea"
+   ],
+   "c-a-l: a e al doilea.",
+   "🐴"
+  ],
+  [
+   "Al câtelea sunet este „r” în cuvântul „rac”?",
+   "primul",
+   [
+    "al doilea",
+    "al treilea",
+    "ultimul"
+   ],
+   "r-a-c: r e primul.",
+   "🦞"
+  ],
+  [
+   "Al câtelea sunet este „c” în cuvântul „rac”?",
+   "al treilea",
+   [
+    "primul",
+    "al doilea",
+    "al patrulea"
+   ],
+   "r-a-c: c e al treilea.",
+   "🦞"
+  ],
+  [
+   "Ce cuvânt se formează din sunetele p-o-m?",
+   "pom",
+   [
+    "mop",
+    "om",
+    "pod"
+   ],
+   "p + o + m = pom.",
+   "🌳"
+  ],
+  [
+   "Ce cuvânt se formează din sunetele n-a-s?",
+   "nas",
+   [
+    "san",
+    "sac",
+    "vas"
+   ],
+   "n + a + s = nas.",
+   "👃"
+  ],
+  [
+   "Ce cuvânt se formează din sunetele c-a-l?",
+   "cal",
+   [
+    "lac",
+    "car",
+    "sac"
+   ],
+   "c + a + l = cal.",
+   "🐴"
+  ],
+  [
+   "Ce cuvânt se formează din sunetele l-u-p?",
+   "lup",
+   [
+    "pui",
+    "nuc",
+    "lac"
+   ],
+   "l + u + p = lup.",
+   "🐺"
+  ],
+  [
+   "Ce cuvânt se formează din sunetele m-a-m-a?",
+   "mama",
+   [
+    "tata",
+    "masa",
+    "mare"
+   ],
+   "m + a + m + a = mama.",
+   "👩"
+  ],
+  [
+   "Ce cuvânt se formează din sunetele o-s?",
+   "os",
+   [
+    "ou",
+    "ac",
+    "so"
+   ],
+   "o + s = os.",
+   "🦴"
+  ],
+  [
+   "Ce cuvânt începe cu sunetul „m”?",
+   "măr",
+   [
+    "pară",
+    "nucă",
+    "prună"
+   ],
+   "Măr începe cu m.",
+   "🍎"
+  ],
+  [
+   "Ce cuvânt începe cu sunetul „s”?",
+   "soare",
+   [
+    "lună",
+    "nor",
+    "vânt"
+   ],
+   "Soare începe cu s.",
+   "☀️"
+  ],
+  [
+   "Ce cuvânt începe cu sunetul „p”?",
+   "pește",
+   [
+    "broască",
+    "rac",
+    "melc"
+   ],
+   "Pește începe cu p.",
+   "🐟"
+  ],
+  [
+   "Ce cuvânt începe cu sunetul „a”?",
+   "avion",
+   [
+    "tren",
+    "vapor",
+    "mașină"
+   ],
+   "Avion începe cu a.",
+   "✈️"
+  ],
+  [
+   "Ce cuvânt se termină cu sunetul „l”?",
+   "cal",
+   [
+    "lup",
+    "urs",
+    "leu"
+   ],
+   "Cal se termină cu l.",
+   "🐴"
+  ],
+  [
+   "Ce cuvânt se termină cu sunetul „s”?",
+   "urs",
+   [
+    "lup",
+    "cal",
+    "pom"
+   ],
+   "Urs se termină cu s.",
+   "🐻"
+  ],
+  [
+   "Ce cuvânt se termină cu sunetul „ă”?",
+   "pisică",
+   [
+    "cal",
+    "urs",
+    "pom"
+   ],
+   "Pisică se termină cu ă.",
+   "🐱"
+  ],
+  [
+   "Cum aflăm câte sunete are un cuvânt?",
+   "îl spunem rar și numărăm sunetele pe degete",
+   [
+    "îl scriem repede pe tablă de trei ori",
+    "batem din palme o singură dată",
+    "ne uităm la imaginea lui"
+   ],
+   "Spunem rar și numărăm.",
+   "✋"
+  ],
+  [
+   "Ce se întâmplă dacă amestecăm sunetele unui cuvânt?",
+   "cuvântul nu mai înseamnă nimic",
+   [
+    "cuvântul devine mai lung și mai frumos",
+    "cuvântul înseamnă exact același lucru",
+    "cuvântul se aude mai tare"
+   ],
+   "Sunetele au ordinea lor.",
+   "🔀"
+  ],
+  [
+   "Cuvântul „pom” are 3 sunete.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "p-o-m.",
+   "✅"
+  ],
+  [
+   "Cuvântul „lup” începe cu sunetul „p”.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Începe cu l.",
+   "❌"
+  ],
+  [
+   "Cuvântul „nas” se termină cu sunetul „s”.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "n-a-s.",
+   "✅"
+  ],
+  [
+   "Cuvântul „mama” are 3 sunete.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "m-a-m-a: 4 sunete.",
+   "❌"
+  ],
+  [
+   "Ce cuvânt are 2 sunete?",
+   "ou",
+   [
+    "cal",
+    "nas",
+    "lup"
+   ],
+   "o-u: 2 sunete.",
+   "🥚"
+  ],
+  [
+   "Ce cuvânt are 3 sunete?",
+   "sac",
+   [
+    "mamă",
+    "casă",
+    "lună"
+   ],
+   "s-a-c: 3 sunete.",
+   "🎒"
+  ],
+  [
+   "Ce cuvânt are 4 sunete?",
+   "masă",
+   [
+    "os",
+    "pom",
+    "ac"
+   ],
+   "m-a-s-ă: 4 sunete.",
+   "🪑"
+  ]
+ ],
+ "normal": [
+  [
+   "Câte sunete are cuvântul „banană”?",
+   "6",
+   [
+    "5",
+    "7",
+    "4"
+   ],
+   "b-a-n-a-n-ă: 6 sunete.",
+   "🍌"
+  ],
+  [
+   "Câte sunete are cuvântul „pisică”?",
+   "6",
+   [
+    "5",
+    "7",
+    "4"
+   ],
+   "p-i-s-i-c-ă: 6 sunete.",
+   "🐱"
+  ],
+  [
+   "Câte sunete are cuvântul „lapte”?",
+   "5",
+   [
+    "4",
+    "6",
+    "3"
+   ],
+   "l-a-p-t-e: 5 sunete.",
+   "🥛"
+  ],
+  [
+   "Câte sunete are cuvântul „balon”?",
+   "5",
+   [
+    "4",
+    "6",
+    "3"
+   ],
+   "b-a-l-o-n: 5 sunete.",
+   "🎈"
+  ],
+  [
+   "Câte sunete are cuvântul „copac”?",
+   "5",
+   [
+    "4",
+    "6",
+    "3"
+   ],
+   "c-o-p-a-c: 5 sunete.",
+   "🌳"
+  ],
+  [
+   "Câte sunete are cuvântul „melc”?",
+   "4",
+   [
+    "3",
+    "5",
+    "2"
+   ],
+   "m-e-l-c: 4 sunete.",
+   "🐌"
+  ],
+  [
+   "Câte sunete are cuvântul „vulpe”?",
+   "5",
+   [
+    "4",
+    "6",
+    "3"
+   ],
+   "v-u-l-p-e: 5 sunete.",
+   "🦊"
+  ],
+  [
+   "Câte sunete are cuvântul „mașină”?",
+   "6",
+   [
+    "5",
+    "7",
+    "4"
+   ],
+   "m-a-ș-i-n-ă: 6 sunete.",
+   "🚗"
+  ],
+  [
+   "Câte sunete are cuvântul „brad”?",
+   "4",
+   [
+    "3",
+    "5",
+    "2"
+   ],
+   "b-r-a-d: 4 sunete.",
+   "🌲"
+  ],
+  [
+   "Câte sunete are cuvântul „fular”?",
+   "5",
+   [
+    "4",
+    "6",
+    "3"
+   ],
+   "f-u-l-a-r: 5 sunete.",
+   "🧣"
+  ],
+  [
+   "Al câtelea sunet este „s” în cuvântul „casă”?",
+   "al treilea",
+   [
+    "primul",
+    "al doilea",
+    "al patrulea"
+   ],
+   "c-a-s-ă: s e al treilea.",
+   "🏠"
+  ],
+  [
+   "Al câtelea sunet este „ă” în cuvântul „lună”?",
+   "al patrulea",
+   [
+    "al doilea",
+    "al treilea",
+    "primul"
+   ],
+   "l-u-n-ă: ă e al patrulea.",
+   "🌙"
+  ],
+  [
+   "Al câtelea sunet este „o” în cuvântul „pom”?",
+   "al doilea",
+   [
+    "primul",
+    "al treilea",
+    "al patrulea"
+   ],
+   "p-o-m: o e al doilea.",
+   "🌳"
+  ],
+  [
+   "Al câtelea sunet este „ț” în cuvântul „rață”?",
+   "al treilea",
+   [
+    "primul",
+    "al doilea",
+    "al patrulea"
+   ],
+   "r-a-ț-ă: ț e al treilea.",
+   "🦆"
+  ],
+  [
+   "Al câtelea sunet este „l” în cuvântul „balon”?",
+   "al treilea",
+   [
+    "al doilea",
+    "al patrulea",
+    "primul"
+   ],
+   "b-a-l-o-n: l e al treilea.",
+   "🎈"
+  ],
+  [
+   "Al câtelea sunet este „p” în cuvântul „lapte”?",
+   "al treilea",
+   [
+    "al doilea",
+    "al patrulea",
+    "primul"
+   ],
+   "l-a-p-t-e: p e al treilea.",
+   "🥛"
+  ],
+  [
+   "Care este al doilea sunet din cuvântul „melc”?",
+   "e",
+   [
+    "m",
+    "l",
+    "c"
+   ],
+   "m-e-l-c: al doilea e „e”.",
+   "🐌"
+  ],
+  [
+   "Care este al treilea sunet din cuvântul „vulpe”?",
+   "l",
+   [
+    "u",
+    "p",
+    "v"
+   ],
+   "v-u-l-p-e: al treilea e „l”.",
+   "🦊"
+  ],
+  [
+   "Care este al patrulea sunet din cuvântul „copac”?",
+   "a",
+   [
+    "p",
+    "c",
+    "o"
+   ],
+   "c-o-p-a-c: al patrulea e „a”.",
+   "🌳"
+  ],
+  [
+   "Care este sunetul din mijloc în cuvântul „sac”?",
+   "a",
+   [
+    "s",
+    "c",
+    "o"
+   ],
+   "s-a-c: mijlocul e „a”.",
+   "🎒"
+  ],
+  [
+   "Care este sunetul din mijloc în cuvântul „nor”?",
+   "o",
+   [
+    "n",
+    "r",
+    "u"
+   ],
+   "n-o-r: mijlocul e „o”.",
+   "☁️"
+  ],
+  [
+   "Ce cuvânt se formează din sunetele b-a-l-o-n?",
+   "balon",
+   [
+    "baston",
+    "ban",
+    "bolnav"
+   ],
+   "b-a-l-o-n = balon.",
+   "🎈"
+  ],
+  [
+   "Ce cuvânt se formează din sunetele l-a-p-t-e?",
+   "lapte",
+   [
+    "lapă",
+    "plete",
+    "pate"
+   ],
+   "l-a-p-t-e = lapte.",
+   "🥛"
+  ],
+  [
+   "Ce cuvânt se formează din sunetele m-e-l-c?",
+   "melc",
+   [
+    "mere",
+    "lemn",
+    "mic"
+   ],
+   "m-e-l-c = melc.",
+   "🐌"
+  ],
+  [
+   "Ce cuvânt se formează din sunetele c-o-p-a-c?",
+   "copac",
+   [
+    "capac",
+    "copil",
+    "capră"
+   ],
+   "c-o-p-a-c = copac.",
+   "🌳"
+  ],
+  [
+   "Ce cuvânt se formează din sunetele f-u-l-a-r?",
+   "fular",
+   [
+    "fulg",
+    "furnal",
+    "flaut"
+   ],
+   "f-u-l-a-r = fular.",
+   "🧣"
+  ],
+  [
+   "Ce cuvânt începe cu „b” și se termină cu „d”?",
+   "brad",
+   [
+    "bob",
+    "bec",
+    "bun"
+   ],
+   "b...d: brad.",
+   "🌲"
+  ],
+  [
+   "Ce cuvânt începe cu „m” și se termină cu „ă”?",
+   "mamă",
+   [
+    "mare",
+    "măr",
+    "mac"
+   ],
+   "m...ă: mamă.",
+   "👩"
+  ],
+  [
+   "Ce cuvânt începe cu „c” și se termină cu „l”?",
+   "cal",
+   [
+    "cap",
+    "cuc",
+    "sal"
+   ],
+   "c...l: cal.",
+   "🐴"
+  ],
+  [
+   "Ce cuvânt începe cu „l” și se termină cu „p”?",
+   "lup",
+   [
+    "lac",
+    "pui",
+    "lut"
+   ],
+   "l...p: lup.",
+   "🐺"
+  ],
+  [
+   "Ce cuvânt are 5 sunete?",
+   "balon",
+   [
+    "pom",
+    "os",
+    "lună"
+   ],
+   "b-a-l-o-n: 5.",
+   "🎈"
+  ],
+  [
+   "Ce cuvânt are 6 sunete?",
+   "banană",
+   [
+    "balon",
+    "casă",
+    "mare"
+   ],
+   "b-a-n-a-n-ă: 6.",
+   "🍌"
+  ],
+  [
+   "Ce cuvânt are 4 sunete și începe cu „l”?",
+   "lună",
+   [
+    "lup",
+    "lac",
+    "lapte"
+   ],
+   "l-u-n-ă: 4.",
+   "🌙"
+  ],
+  [
+   "Ce cuvânt are 3 sunete și se termină cu „c”?",
+   "sac",
+   [
+    "lapte",
+    "casă",
+    "copil"
+   ],
+   "s-a-c: 3 sunete.",
+   "🎒"
+  ],
+  [
+   "Care cuvânt are cele mai multe sunete?",
+   "banană",
+   [
+    "pom",
+    "nas",
+    "os"
+   ],
+   "b-a-n-a-n-ă: 6.",
+   "🍌"
+  ],
+  [
+   "Care cuvânt are cele mai puține sunete?",
+   "ou",
+   [
+    "pom",
+    "lună",
+    "casă"
+   ],
+   "o-u: 2.",
+   "🥚"
+  ],
+  [
+   "Ce sunet se aude de două ori în „mama”?",
+   "m și a",
+   [
+    "doar m",
+    "doar a",
+    "niciunul"
+   ],
+   "m-a-m-a: m și a de câte două ori.",
+   "👩"
+  ],
+  [
+   "De câte ori se aude sunetul „a” în „banana”?",
+   "de 3 ori",
+   [
+    "o dată",
+    "de 2 ori",
+    "de 4 ori"
+   ],
+   "b-a-n-a-n-a.",
+   "🍌"
+  ],
+  [
+   "De câte ori se aude sunetul „i” în „pisică”?",
+   "de 2 ori",
+   [
+    "o dată",
+    "de 3 ori",
+    "niciodată"
+   ],
+   "p-i-s-i-c-ă.",
+   "🐱"
+  ],
+  [
+   "De câte ori se aude sunetul „p” în „pepene”?",
+   "de 2 ori",
+   [
+    "o dată",
+    "de 3 ori",
+    "niciodată"
+   ],
+   "p-e-p-e-n-e.",
+   "🍉"
+  ],
+  [
+   "De câte ori se aude sunetul „e” în „pepene”?",
+   "de 3 ori",
+   [
+    "o dată",
+    "de 2 ori",
+    "de 4 ori"
+   ],
+   "p-e-p-e-n-e.",
+   "🍉"
+  ],
+  [
+   "Ce cuvânt are sunetul „s” la mijloc?",
+   "casă",
+   [
+    "sac",
+    "urs",
+    "sanie"
+   ],
+   "c-a-s-ă.",
+   "🏠"
+  ],
+  [
+   "Ce cuvânt are sunetul „r” la început?",
+   "rac",
+   [
+    "car",
+    "mare",
+    "urs"
+   ],
+   "r-a-c.",
+   "🦞"
+  ],
+  [
+   "Ce cuvânt are sunetul „r” la sfârșit?",
+   "car",
+   [
+    "rac",
+    "rață",
+    "mare"
+   ],
+   "c-a-r.",
+   "🛒"
+  ],
+  [
+   "Cuvântul „banană” are 6 sunete.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "b-a-n-a-n-ă.",
+   "✅"
+  ],
+  [
+   "În cuvântul „cal”, sunetul „l” este primul.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "l e ultimul.",
+   "❌"
+  ],
+  [
+   "„Nas” și „san” au aceleași sunete, dar în altă ordine.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "n-a-s, s-a-n.",
+   "✅"
+  ],
+  [
+   "Cuvântul „melc” se termină cu sunetul „l”.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Se termină cu c.",
+   "❌"
+  ],
+  [
+   "Ce cuvânt obții dacă spui sunetele din „cal” de la sfârșit spre început?",
+   "lac",
+   [
+    "cal",
+    "acl",
+    "lca"
+   ],
+   "l-a-c.",
+   "🏞️"
+  ],
+  [
+   "Ce cuvânt obții dacă spui sunetele din „rac” de la sfârșit spre început?",
+   "car",
+   [
+    "rac",
+    "arc",
+    "cra"
+   ],
+   "c-a-r.",
+   "🛒"
+  ],
+  [
+   "Ce sunet lipsește? „l-u-…-ă” (lună)",
+   "n",
+   [
+    "m",
+    "l",
+    "ă"
+   ],
+   "l-u-n-ă.",
+   "🌙"
+  ],
+  [
+   "Ce sunet lipsește? „c-…-s-ă” (casă)",
+   "a",
+   [
+    "o",
+    "ă",
+    "s"
+   ],
+   "c-a-s-ă.",
+   "🏠"
+  ],
+  [
+   "Ce sunet lipsește? „…-o-m” (pom)",
+   "p",
+   [
+    "m",
+    "b",
+    "o"
+   ],
+   "p-o-m.",
+   "🌳"
+  ],
+  [
+   "Ce sunet lipsește? „m-e-l-…” (melc)",
+   "c",
+   [
+    "l",
+    "m",
+    "e"
+   ],
+   "m-e-l-c.",
+   "🐌"
+  ],
+  [
+   "Câte sunete are cuvântul „pară”?",
+   "4",
+   [
+    "3",
+    "5",
+    "2"
+   ],
+   "p-a-r-ă: 4 sunete.",
+   "🍐"
+  ],
+  [
+   "Cu ce sunet începe cuvântul „fular”?",
+   "f",
+   [
+    "u",
+    "l",
+    "v"
+   ],
+   "f-u-l-a-r.",
+   "🧣"
+  ]
+ ],
+ "greu": [
+  [
+   "Câte sunete are cuvântul „albină”?",
+   "6",
+   [
+    "5",
+    "7",
+    "4"
+   ],
+   "a-l-b-i-n-ă: 6.",
+   "🐝"
+  ],
+  [
+   "Câte sunete are cuvântul „papuc”?",
+   "5",
+   [
+    "4",
+    "6",
+    "3"
+   ],
+   "p-a-p-u-c: 5.",
+   "🩴"
+  ],
+  [
+   "Câte sunete are cuvântul „toamnă”?",
+   "6",
+   [
+    "5",
+    "7",
+    "4"
+   ],
+   "t-o-a-m-n-ă: 6.",
+   "🍂"
+  ],
+  [
+   "Câte sunete are cuvântul „fluture”?",
+   "7",
+   [
+    "6",
+    "8",
+    "5"
+   ],
+   "f-l-u-t-u-r-e: 7.",
+   "🦋"
+  ],
+  [
+   "Câte sunete are cuvântul „ușă”?",
+   "3",
+   [
+    "2",
+    "4",
+    "5"
+   ],
+   "u-ș-ă: 3.",
+   "🚪"
+  ],
+  [
+   "Câte sunete au împreună „os” și „nas”?",
+   "5",
+   [
+    "4",
+    "6",
+    "3"
+   ],
+   "2 + 3 = 5.",
+   "➕"
+  ],
+  [
+   "Câte sunete au împreună „pom” și „lup”?",
+   "6",
+   [
+    "5",
+    "7",
+    "4"
+   ],
+   "3 + 3 = 6.",
+   "➕"
+  ],
+  [
+   "Cu câte sunete are mai mult „banană” decât „nas”?",
+   "cu 3",
+   [
+    "cu 2",
+    "cu 4",
+    "cu 1"
+   ],
+   "6 - 3 = 3.",
+   "➖"
+  ],
+  [
+   "Cu câte sunete are mai mult „mama” decât „os”?",
+   "cu 2",
+   [
+    "cu 1",
+    "cu 3",
+    "cu 4"
+   ],
+   "4 - 2 = 2.",
+   "➖"
+  ],
+  [
+   "Ce cuvânt are tot atâtea sunete ca „pom”?",
+   "sac",
+   [
+    "casă",
+    "ou",
+    "banană"
+   ],
+   "3 și 3.",
+   "⚖️"
+  ],
+  [
+   "Ce cuvânt are tot atâtea sunete ca „lună”?",
+   "masă",
+   [
+    "lup",
+    "os",
+    "balon"
+   ],
+   "4 și 4.",
+   "⚖️"
+  ],
+  [
+   "Ce cuvânt are tot atâtea sunete ca „balon”?",
+   "lapte",
+   [
+    "pom",
+    "casă",
+    "ou"
+   ],
+   "5 și 5.",
+   "⚖️"
+  ],
+  [
+   "Ce cuvânt obții dacă adaugi sunetul „ă” la sfârșitul lui „cas”?",
+   "casă",
+   [
+    "cască",
+    "case",
+    "cas"
+   ],
+   "c-a-s + ă.",
+   "🏠"
+  ],
+  [
+   "Ce cuvânt obții dacă adaugi sunetul „p” la începutul lui „om”?",
+   "pom",
+   [
+    "dom",
+    "om",
+    "mop"
+   ],
+   "p + o-m.",
+   "🌳"
+  ],
+  [
+   "Ce cuvânt obții dacă scoți primul sunet din „pom”?",
+   "om",
+   [
+    "po",
+    "pm",
+    "mo"
+   ],
+   "p-o-m fără p: om.",
+   "🧍"
+  ],
+  [
+   "Ce cuvânt obții dacă scoți primul sunet din „lac”?",
+   "ac",
+   [
+    "la",
+    "lc",
+    "ca"
+   ],
+   "l-a-c fără l: ac.",
+   "🪡"
+  ],
+  [
+   "Ce cuvânt obții dacă scoți ultimul sunet din „lupă”?",
+   "lup",
+   [
+    "lună",
+    "lapă",
+    "upă"
+   ],
+   "l-u-p-ă fără ă: lup.",
+   "🐺"
+  ],
+  [
+   "Ce cuvânt obții dacă adaugi „s” la sfârșitul lui „ur”?",
+   "urs",
+   [
+    "uri",
+    "rus",
+    "sur"
+   ],
+   "u-r + s.",
+   "🐻"
+  ],
+  [
+   "Ce cuvânt începe cu ultimul sunet din „cal”?",
+   "lup",
+   [
+    "pom",
+    "cuc",
+    "rac"
+   ],
+   "cal → l → lup.",
+   "🐺"
+  ],
+  [
+   "Ce cuvânt începe cu ultimul sunet din „nas”?",
+   "sac",
+   [
+    "nor",
+    "cal",
+    "pod"
+   ],
+   "nas → s → sac.",
+   "🎒"
+  ],
+  [
+   "Ce cuvânt începe cu ultimul sunet din „pom”?",
+   "mare",
+   [
+    "pod",
+    "nor",
+    "lac"
+   ],
+   "pom → m → mare.",
+   "🌊"
+  ],
+  [
+   "Ce cuvânt începe cu ultimul sunet din „rac”?",
+   "cal",
+   [
+    "rac",
+    "lup",
+    "nor"
+   ],
+   "rac → c → cal.",
+   "🐴"
+  ],
+  [
+   "Ce cuvânt se termină cu primul sunet din „lup”?",
+   "cal",
+   [
+    "pom",
+    "nas",
+    "rac"
+   ],
+   "lup → l; cal se termină cu l.",
+   "🐴"
+  ],
+  [
+   "Ce cuvânt se termină cu primul sunet din „sat”?",
+   "nas",
+   [
+    "pom",
+    "lup",
+    "cal"
+   ],
+   "sat → s; nas se termină cu s.",
+   "👃"
+  ],
+  [
+   "Care cuvânt are al doilea sunet „a”?",
+   "cal",
+   [
+    "pom",
+    "urs",
+    "lup"
+   ],
+   "c-a-l.",
+   "🐴"
+  ],
+  [
+   "Care cuvânt are al doilea sunet „o”?",
+   "pom",
+   [
+    "lup",
+    "nas",
+    "urs"
+   ],
+   "p-o-m.",
+   "🌳"
+  ],
+  [
+   "Care cuvânt are al treilea sunet „s”?",
+   "casă",
+   [
+    "sac",
+    "pom",
+    "lup"
+   ],
+   "c-a-s-ă.",
+   "🏠"
+  ],
+  [
+   "Care cuvânt are 4 sunete și se termină cu „ă”?",
+   "lună",
+   [
+    "lup",
+    "balon",
+    "banană"
+   ],
+   "l-u-n-ă.",
+   "🌙"
+  ],
+  [
+   "Care cuvânt are 5 sunete și începe cu „v”?",
+   "vulpe",
+   [
+    "vas",
+    "vapor mare",
+    "vacă"
+   ],
+   "v-u-l-p-e: 5.",
+   "🦊"
+  ],
+  [
+   "Care cuvânt are 3 sunete și începe cu „n”?",
+   "nor",
+   [
+    "nucă",
+    "nisip",
+    "noapte"
+   ],
+   "n-o-r: 3 sunete.",
+   "☁️"
+  ],
+  [
+   "Ordonează după numărul de sunete, de la cel mai scurt: „lapte, os, pom”",
+   "os, pom, lapte",
+   [
+    "pom, os, lapte",
+    "lapte, pom, os",
+    "os, lapte, pom"
+   ],
+   "2, 3, 5 sunete.",
+   "📊"
+  ],
+  [
+   "Ordonează de la cel mai lung: „ac, banană, lună”",
+   "banană, lună, ac",
+   [
+    "ac, lună, banană",
+    "lună, banană, ac",
+    "banană, ac, lună"
+   ],
+   "6, 4, 2 sunete.",
+   "📊"
+  ],
+  [
+   "Ce sunet e comun la începutul cuvintelor „mare”, „măr”, „mașină”?",
+   "m",
+   [
+    "a",
+    "ă",
+    "r"
+   ],
+   "Toate încep cu m.",
+   "🔍"
+  ],
+  [
+   "Ce sunet e comun la sfârșitul cuvintelor „casă”, „lună”, „pisică”?",
+   "ă",
+   [
+    "a",
+    "e",
+    "s"
+   ],
+   "Toate se termină cu ă.",
+   "🔍"
+  ],
+  [
+   "Ce sunet e comun la sfârșitul cuvintelor „car”, „nor”, „fular”?",
+   "r",
+   [
+    "a",
+    "o",
+    "u"
+   ],
+   "Toate se termină cu r.",
+   "🔍"
+  ],
+  [
+   "Ce cuvânt NU începe cu același sunet ca celelalte? „pom, pisică, pește, lup”",
+   "lup",
+   [
+    "pom",
+    "pisică",
+    "pește"
+   ],
+   "Celelalte încep cu p.",
+   "🔍"
+  ],
+  [
+   "Ce cuvânt NU se termină cu același sunet ca celelalte? „casă, lună, masă, urs”",
+   "urs",
+   [
+    "casă",
+    "lună",
+    "masă"
+   ],
+   "Celelalte se termină cu ă.",
+   "🔍"
+  ],
+  [
+   "Ce cuvânt NU are 3 sunete? „pom, lup, nas, casă”",
+   "casă",
+   [
+    "pom",
+    "lup",
+    "nas"
+   ],
+   "casă are 4.",
+   "🔍"
+  ],
+  [
+   "Sunetele din „cal” spuse invers formează tot un cuvânt cu înțeles.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "l-a-c: lac.",
+   "✅"
+  ],
+  [
+   "Toate cuvintele care încep cu „m” au același număr de sunete.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "măr (3), mamă (4), mașină (6).",
+   "❌"
+  ],
+  [
+   "„Os” are mai puține sunete decât „ou”.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Ambele au 2.",
+   "❌"
+  ],
+  [
+   "Cuvântul „casă” are sunetul „s” pe locul 3.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "c-a-s-ă.",
+   "✅"
+  ],
+  [
+   "Ce cuvânt formezi din sunetele „a”, „r”, „c” puse în altă ordine, care e un animal?",
+   "rac",
+   [
+    "car",
+    "arc",
+    "cra"
+   ],
+   "r-a-c: racul.",
+   "🦞"
+  ],
+  [
+   "Ce cuvânt formezi din sunetele „l”, „a”, „c” puse în altă ordine, care e un animal?",
+   "cal",
+   [
+    "lac",
+    "alc",
+    "cla"
+   ],
+   "c-a-l: calul.",
+   "🐴"
+  ],
+  [
+   "Ce cuvânt formezi din sunetele „s”, „a”, „n” puse în altă ordine, care e parte a feței?",
+   "nas",
+   [
+    "san",
+    "ans",
+    "sna"
+   ],
+   "n-a-s: nasul.",
+   "👃"
+  ],
+  [
+   "Care e al cincilea sunet din „pisică”?",
+   "c",
+   [
+    "s",
+    "i",
+    "ă"
+   ],
+   "p-i-s-i-c-ă.",
+   "🐱"
+  ],
+  [
+   "Care e al patrulea sunet din „banană”?",
+   "a",
+   [
+    "n",
+    "b",
+    "ă"
+   ],
+   "b-a-n-a-n-ă.",
+   "🍌"
+  ],
+  [
+   "Care e penultimul sunet din „lapte”?",
+   "t",
+   [
+    "e",
+    "p",
+    "a"
+   ],
+   "l-a-p-t-e.",
+   "🥛"
+  ],
+  [
+   "Al câtelea sunet este „n” în cuvântul „banană”? (prima dată)",
+   "al treilea",
+   [
+    "al doilea",
+    "al cincilea",
+    "al patrulea"
+   ],
+   "b-a-n: al treilea.",
+   "🍌"
+  ],
+  [
+   "Ce cuvânt obții dacă schimbi primul sunet din „nas” cu „v”?",
+   "vas",
+   [
+    "nas",
+    "sac",
+    "vis"
+   ],
+   "v-a-s.",
+   "🏺"
+  ],
+  [
+   "Ce cuvânt obții dacă schimbi ultimul sunet din „sac” cu „t”?",
+   "sat",
+   [
+    "sac",
+    "pat",
+    "tac"
+   ],
+   "s-a-t.",
+   "🏘️"
+  ],
+  [
+   "Câte sunete are cuvântul „lalea”?",
+   "5",
+   [
+    "4",
+    "6",
+    "3"
+   ],
+   "l-a-l-e-a: 5.",
+   "🌷"
+  ],
+  [
+   "Câte sunete are cuvântul „sanie”?",
+   "5",
+   [
+    "4",
+    "6",
+    "3"
+   ],
+   "s-a-n-i-e: 5.",
+   "🛷"
+  ],
+  [
+   "Care e ultimul sunet din cuvântul care se formează din m-a-s-ă?",
+   "ă",
+   [
+    "m",
+    "a",
+    "s"
+   ],
+   "masă se termină cu ă.",
+   "🪑"
+  ],
+  [
+   "Ce cuvânt are primul sunet „a” și ultimul sunet „ă”?",
+   "apă",
+   [
+    "ac",
+    "os",
+    "urs"
+   ],
+   "a-p-ă.",
+   "💧"
+  ],
+  [
+   "Ce cuvânt are primul sunet „o” și 2 sunete?",
+   "os",
+   [
+    "ac",
+    "urs",
+    "oală"
+   ],
+   "o-s.",
+   "🦴"
+  ],
+  [
+   "Câte sunete au împreună „ac” și „casă”?",
+   "6",
+   [
+    "5",
+    "7",
+    "4"
+   ],
+   "2 + 4 = 6.",
+   "➕"
+  ],
+  [
+   "Cu câte sunete are mai mult „fluture” decât „pom”?",
+   "cu 4",
+   [
+    "cu 3",
+    "cu 5",
+    "cu 2"
+   ],
+   "7 - 3 = 4.",
+   "➖"
+  ]
+ ]
+}

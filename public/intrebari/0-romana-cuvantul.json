@@ -564,8 +564,8 @@
    "Ce înseamnă cuvântul „pompier”?",
    "omul care stinge focul",
    [
-    "omul care coase",
-    "omul care gătește"
+    "omul care coase haine",
+    "omul care gătește supa"
    ],
    "Pompierul stinge focul.",
    "🧑‍🚒"
@@ -584,7 +584,7 @@
    "Ce înseamnă cuvântul „poștaș”?",
    "aduce scrisori",
    [
-    "coace pâine",
+    "coace pâine dimineața",
     "stinge focul"
    ],
    "Poștașul aduce scrisori.",
@@ -644,7 +644,7 @@
    "Ce înseamnă cuvântul „stup”?",
    "casa albinelor",
    [
-    "casa peștilor",
+    "casa peștilor din lac",
     "o jucărie"
    ],
    "Albinele stau în stup.",
@@ -654,7 +654,7 @@
    "Ce înseamnă cuvântul „acvariu”?",
    "vas cu apă și pești",
    [
-    "o cutie cu jucării",
+    "o cutie mare cu jucării",
     "un dulap"
    ],
    "În acvariu trăiesc pești.",
@@ -694,7 +694,7 @@
    "Ce înseamnă cuvântul „mănuși”?",
    "le purtăm pe mâini",
    [
-    "le purtăm pe cap",
+    "le purtăm pe cap iarna",
     "le mâncăm"
    ],
    "Mănușile țin mâinile calde.",
@@ -1232,7 +1232,7 @@
    "Eschimosul doarme în iglu.",
    [
     "Iglu zboară pe cer.",
-    "Am mâncat un iglu."
+    "Am mâncat un iglu la micul dejun."
    ],
    "Iglu e o casă din gheață.",
    "🧊"
@@ -1241,7 +1241,7 @@
    "Care propoziție folosește bine cuvântul „stup”?",
    "Albinele zboară spre stup.",
    [
-    "Peștele înoată în stup.",
+    "Peștele înoată liniștit în stup.",
     "Port un stup pe cap."
    ],
    "Stupul e casa albinelor.",
@@ -1251,7 +1251,7 @@
    "Care propoziție folosește bine cuvântul „ghiozdan”?",
    "Îmi pun caietele în ghiozdan.",
    [
-    "Beau apă din ghiozdan.",
+    "Beau apă rece din ghiozdanul meu.",
     "Ghiozdanul cântă."
    ],
    "În ghiozdan punem caiete.",
@@ -1451,7 +1451,7 @@
    "Ce înseamnă „a culege”?",
    "a lua fructele din pom",
    [
-    "a planta",
+    "a pune semințe în pământ",
     "a uda"
    ],
    "Culegem fructele coapte.",
@@ -1462,7 +1462,7 @@
    "a pune în pământ",
    [
     "a tăia",
-    "a mânca"
+    "a mânca un măr din pom"
    ],
    "Plantăm semințe și flori.",
    "🌱"
@@ -1471,7 +1471,7 @@
    "Ce înseamnă „a împărți”?",
    "a da și altora",
    [
-    "a lua tot",
+    "a lua tot pentru tine",
     "a ascunde"
    ],
    "Împărțim cu prietenii.",
@@ -1481,7 +1481,7 @@
    "Ce înseamnă „a șopti”?",
    "a vorbi foarte încet",
    [
-    "a striga",
+    "a striga cât poți de tare",
     "a cânta tare"
    ],
    "Șoptim foarte încet.",
@@ -1492,7 +1492,7 @@
    "a face ceva repede",
    [
     "a dormi mult",
-    "a merge încet"
+    "a merge încet, agale"
    ],
    "Ne grăbim când e târziu.",
    "⏰"
@@ -1501,7 +1501,7 @@
    "Ce înseamnă „a se odihni”?",
    "a sta liniștit, fără efort",
    [
-    "a alerga",
+    "a alerga și a sări toată ziua",
     "a munci mult"
    ],
    "Ne odihnim când suntem obosiți.",
@@ -1635,7 +1635,7 @@
    "Ce înseamnă „a mulțumi”?",
    "a spune mulțumesc",
    [
-    "a cere ceva",
+    "a cere ceva cuiva",
     "a pleca"
    ],
    "Mulțumim când primim ceva.",

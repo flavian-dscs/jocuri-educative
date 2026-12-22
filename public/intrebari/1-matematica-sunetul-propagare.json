@@ -558,8 +558,8 @@
    "Ce au la fel toba, chitara și vocea noastră?",
    "toate fac sunet prin vibrații",
    [
-    "toate sunt din lemn",
-    "toate au corzi",
+    "toate sunt făcute din lemn",
+    "toate au corzi care se ciupesc",
     "toate sunt din metal"
    ],
    "Orice sunet se naște din vibrații."
@@ -660,7 +660,7 @@
    "Ce se întâmplă dacă sfoara telefonului cu fir e moale, nu întinsă?",
    "sunetul nu mai ajunge bine",
    [
-    "sunetul se aude mai tare",
+    "sunetul se aude și mai tare",
     "paharele se sparg",
     "sunetul devine lumină"
    ],
@@ -679,11 +679,11 @@
   ],
   [
    "Ce rol au paharele la telefonul cu fir?",
-   "primesc și dau mai departe vibrațiile",
+   "duc vibrațiile mai departe",
    [
-    "luminează sfoara",
-    "țin apă",
-    "țin sfoara udă"
+    "luminează sfoara ca o lanternă",
+    "țin apă pentru telefon",
+    "țin sfoara udă și moale"
    ],
    "Vocea face paharul să vibreze, apoi sfoara."
   ],
@@ -701,8 +701,8 @@
    "Ce nu face sunet, pentru că nu vibrează nimic?",
    "o carte care stă pe bancă",
    [
-    "o tobă lovită",
-    "o coardă ciupită",
+    "o tobă lovită cu bățul",
+    "o coardă de chitară ciupită",
     "un clopoțel scuturat"
    ],
    "Fără vibrație nu se aude nimic."
@@ -752,7 +752,7 @@
    "Valurile apei pornesc din locul unde cade pietricica. De unde pornesc vibrațiile sunetului?",
    "de la lucrul care vibrează",
    [
-    "de la urechea noastră",
+    "de la urechea celui care ascultă",
     "de la soare",
     "de la nori"
    ],
@@ -783,7 +783,7 @@
    "Sunetul de departe se aude mai tare.",
    [
     "Sunetul se naște din vibrații.",
-    "Sunetul trece prin lemn.",
+    "Sunetul trece prin lemn și prin apă.",
     "Sunetul trece prin aer."
    ],
    "De departe, sunetul se aude mai încet."
@@ -880,9 +880,9 @@
    "Care dintre acestea scoate sunet prin vibrații?",
    "toate cele trei: tobă, chitară, voce",
    [
-    "doar toba",
-    "doar vocea",
-    "niciuna"
+    "doar toba, pentru că o lovim",
+    "doar vocea, pentru că e a noastră",
+    "niciuna dintre ele, nimic nu vibrează"
    ],
    "Toate sunetele se nasc din vibrații."
   ],
@@ -1110,9 +1110,9 @@
    "Toba sună, apoi o atingi cu palma și sunetul se oprește. De ce?",
    "palma oprește vibrația",
    [
-    "palma face lumină",
-    "palma udă toba",
-    "toba se sperie"
+    "palma face lumină pe tobă",
+    "palma udă pielea tobei",
+    "toba se sperie de palmă"
    ],
    "Fără vibrație, sunetul se oprește."
   ],
@@ -1182,9 +1182,9 @@
    "Ce au în comun corzile vocale și coarda chitarei?",
    "amândouă vibrează și fac sunet",
    [
-    "amândouă sunt din lemn",
-    "amândouă stau în gât",
-    "amândouă sunt lovite"
+    "amândouă sunt făcute din lemn",
+    "amândouă stau ascunse în gât",
+    "amândouă sunt lovite cu bețe"
    ],
    "Sunetul se naște din vibrații."
   ],
@@ -1212,9 +1212,9 @@
    "Matei vrea să audă bătaia colegului cât mai bine. Ce face?",
    "își lipește urechea de bancă",
    [
-    "pleacă în altă cameră",
-    "își astupă urechile",
-    "închide ochii"
+    "pleacă repede în altă cameră",
+    "își astupă bine urechile cu mâinile",
+    "închide ochii și stă departe"
    ],
    "Lemnul băncii duce bine sunetul."
   ],
@@ -1250,9 +1250,9 @@
    "Ce greșeală face un copil care ascultă desene animate în căști, la volum maxim?",
    "își poate răni urechile",
    [
-    "învață mai bine",
-    "ocrotește urechile",
-    "aude mai încet"
+    "învață mult mai bine așa",
+    "își ocrotește astfel urechile",
+    "aude totul mai încet"
    ],
    "Sunetele foarte puternice rănesc urechile."
   ],
@@ -1260,9 +1260,9 @@
    "De ce se aude mai încet un copil care strigă din capătul celălalt al curții?",
    "sunetul slăbește pe drum",
    [
-    "copilul nu vibrează",
-    "aerul oprește tot",
-    "ochii nu văd bine"
+    "copilul de departe nu vibrează",
+    "aerul curții oprește tot sunetul",
+    "ochii noștri nu-l văd bine"
    ],
    "Cu cât sunetul vine de mai departe, cu atât e mai slab."
   ],
@@ -1290,9 +1290,9 @@
    "Bunicul lovește o țeavă din grădină. Nepotul, cu urechea pe țeavă la celălalt capăt, aude. Prin ce a trecut sunetul?",
    "prin metalul țevii",
    [
-    "prin lumină",
-    "prin miros",
-    "prin nori"
+    "prin lumina soarelui",
+    "prin mirosul florilor",
+    "prin norii de pe cer"
    ],
    "Sunetul trece prin lucruri tari, ca metalul."
   ],
@@ -1334,7 +1334,7 @@
   ],
   [
    "Care e cea mai bună explicație pentru „auzim toba”?",
-   "pielea tobei vibrează și vibrațiile vin prin aer la urechi",
+   "pielea tobei vibrează",
    [
     "toba trimite lumină la ochi",
     "urechea lovește toba",
@@ -1366,9 +1366,9 @@
    "Ce s-ar întâmpla dacă tai sfoara telefonului cu fir?",
    "sunetul nu mai ajunge pe sfoară",
    [
-    "se aude mai tare",
-    "se aude mai bine",
-    "paharele cântă singure"
+    "vocea s-ar auzi mult mai tare",
+    "vocea s-ar auzi mult mai bine",
+    "paharele ar cânta singure"
    ],
    "Vibrațiile nu mai au pe unde să meargă."
   ],
@@ -1396,9 +1396,9 @@
    "Care afirmație despre vibrații este corectă?",
    "sunt tremurări foarte repezi",
    [
-    "sunt raze de lumină",
-    "sunt culori",
-    "sunt mirosuri"
+    "sunt raze de lumină colorată",
+    "sunt culori care se amestecă",
+    "sunt mirosuri care zboară"
    ],
    "Vibrația este un tremurat foarte repede."
   ],
@@ -1406,9 +1406,9 @@
    "De ce ne astupăm urechile la artificii foarte puternice?",
    "sunetul foarte tare poate răni urechile",
    [
-    "ca să vedem mai bine",
-    "ca să auzim mai tare",
-    "ca să nu ne fie frig"
+    "ca să vedem mai bine artificiile pe cer",
+    "ca să auzim mult mai tare zgomotul",
+    "ca să nu ne fie frig la urechi"
    ],
    "Ocrotim urechile de sunetele puternice.",
    "🎆"
@@ -1417,9 +1417,9 @@
    "Bianca zice: „Vibrațiile seamănă cu valurile apei.” În ce fel?",
    "pornesc dintr-un loc și se întind",
    [
-    "sunt ude",
-    "sunt albastre",
-    "sunt reci"
+    "sunt ude, ca apa",
+    "sunt albastre și sărate, ca valurile mării",
+    "sunt reci, ca gheața"
    ],
    "Ca valurile, vibrațiile se întind prin aer."
   ],
@@ -1455,9 +1455,9 @@
   ],
   [
    "Care e regula lecției, spusă corect?",
-   "Sunetul se naște din vibrații și călătorește prin aer, apă și solide.",
+   "Sunetul vine din vibrații și merge prin aer, apă, solide.",
    [
-    "Sunetul se naște din lumină și merge prin nori.",
+    "Sunetul se naște din lumină și merge doar prin nori și ceață.",
     "Sunetul se naște din culori.",
     "Sunetul merge doar prin aer."
    ],
@@ -1497,9 +1497,9 @@
    "Ce greșeală e în propoziție: „Sunetul se naște când lucrurile stau nemișcate.”",
    "sunetul se naște când lucrurile vibrează",
    [
-    "sunetul se naște din lumină",
-    "sunetul nu se naște",
-    "nu e nicio greșeală"
+    "sunetul se naște din lumina zilei, de la soare",
+    "sunetul nu se naște niciodată",
+    "nu e nicio greșeală în propoziție"
    ],
    "Sunetul apare doar din vibrații."
   ],
@@ -1517,9 +1517,9 @@
    "Telefonul cu fir nu are baterii. Atunci cum ajunge vocea?",
    "prin vibrațiile sforii",
    [
-    "prin lumină",
-    "prin curent electric",
-    "prin vânt"
+    "prin lumina din pahare",
+    "prin curent electric ascuns",
+    "prin vântul de afară"
    ],
    "Vibrațiile vocii merg pe sfoară."
   ],
@@ -1527,7 +1527,7 @@
    "Ce două lucruri ne arată experimentul cu banca?",
    "sunetul trece prin lemn și se aude bine",
    [
-    "lemnul face lumină și miros",
+    "lemnul face lumină și are miros de brad",
     "sunetul trece doar prin aer",
     "banca nu duce sunetul"
    ],
@@ -1559,9 +1559,9 @@
    "Ce trebuie să vibreze ca să-l auzi pe bunicul cântând?",
    "corzile lui vocale",
    [
-    "ochelarii lui",
-    "pălăria lui",
-    "bastonul lui"
+    "ochelarii de pe nas",
+    "pălăria de pe cap",
+    "bastonul din mână"
    ],
    "Vocea se naște din vibrațiile corzilor vocale."
   ],
@@ -1605,9 +1605,9 @@
    "De ce se oprește sunetul unui clopot după o vreme, chiar dacă nu îl atingem?",
    "vibrația scade până se oprește",
    [
-    "clopotul adoarme",
-    "aerul se termină",
-    "clopotul se topește"
+    "clopotul obosește și adoarme",
+    "aerul din jur se termină",
+    "clopotul se topește încet"
    ],
    "Vibrația scade încetul cu încetul."
   ],
@@ -1625,7 +1625,7 @@
    "Care e o regulă bună la telefonul cu fir?",
    "vorbim în pahar și ascultăm pe rând",
    [
-    "vorbim amândoi odată, tare",
+    "vorbim amândoi odată, cât putem de tare",
     "tăiem sfoara",
     "ținem sfoara moale"
    ],
@@ -1655,9 +1655,9 @@
    "Labo bate toba în curte. Tu ești în clasă, cu geamul închis, și tot o auzi. De ce?",
    "sunetul trece prin aer și prin geam",
    [
-    "toba strălucește",
-    "geamul face sunetul",
-    "ghicești"
+    "toba strălucește prin geamul clasei",
+    "geamul face singur sunetul",
+    "tu doar ghicești că bate"
    ],
    "Sunetul trece prin aer și prin lucruri tari."
   ],

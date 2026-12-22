@@ -1,0 +1,1788 @@
+{
+ "id": "1-romana-aceeasi-forma",
+ "titlu": "Același cuvânt, înțelesuri diferite: broască, toc, lac",
+ "clasa": 1,
+ "materie": "romana",
+ "usor": [
+  [
+   "Câte înțelesuri are cuvântul „lac” în lecție?",
+   "două",
+   [
+    "unul",
+    "trei",
+    "niciunul"
+   ],
+   "Lacul cu apă și lacul de unghii.",
+   "🏞️"
+  ],
+  [
+   "Câte înțelesuri are cuvântul „broască” în lecție?",
+   "două",
+   [
+    "unul",
+    "trei",
+    "patru"
+   ],
+   "Animalul și încuietoarea ușii.",
+   "🐸"
+  ],
+  [
+   "Câte înțelesuri are cuvântul „toc” în lecție?",
+   "două",
+   [
+    "unul",
+    "trei",
+    "cinci"
+   ],
+   "Tocul pantofului și tocul de scris.",
+   "👠"
+  ],
+  [
+   "Câte înțelesuri are cuvântul „corn” în lecție?",
+   "două",
+   [
+    "unul",
+    "trei",
+    "patru"
+   ],
+   "Cornul cerbului și cornul de mâncat.",
+   "🥐"
+  ],
+  [
+   "Ce poate fi o „broască”?",
+   "un animal sau încuietoarea ușii",
+   [
+    "doar un animal",
+    "o floare sau un pom",
+    "un pantof"
+   ],
+   "Broasca are două înțelesuri.",
+   "🐸"
+  ],
+  [
+   "Ce poate fi un „liliac”?",
+   "un animal sau o floare",
+   [
+    "doar o floare",
+    "o pâine dulce",
+    "un lac mare"
+   ],
+   "Liliacul zboară noaptea sau înflorește primăvara.",
+   "🦇"
+  ],
+  [
+   "Ce poate fi o „cheie”?",
+   "cheia ușii sau cheia sol",
+   [
+    "doar un instrument muzical",
+    "un animal sau o floare",
+    "o pâine"
+   ],
+   "Cheia are două înțelesuri în lecție.",
+   "🔑"
+  ],
+  [
+   "Ce poate fi un „corn”?",
+   "pe capul cerbului sau de mâncat",
+   [
+    "doar o floare",
+    "un animal care zboară",
+    "apa unui lac"
+   ],
+   "Cornul are două înțelesuri.",
+   "🦌"
+  ],
+  [
+   "Ce poate fi un „toc”?",
+   "al pantofului sau de scris",
+   [
+    "doar o pâine",
+    "un animal",
+    "o încuietoare"
+   ],
+   "Tocul are două înțelesuri."
+  ],
+  [
+   "Ce poate fi un „lac”?",
+   "o apă sau o vopsea de unghii",
+   [
+    "doar o pâine",
+    "un animal din pădure",
+    "o cheie"
+   ],
+   "Lacul are două înțelesuri."
+  ],
+  [
+   "Ce ne arată ce înțeles are cuvântul?",
+   "propoziția",
+   [
+    "prima literă",
+    "numărul de litere",
+    "culoarea"
+   ],
+   "Citim toată propoziția."
+  ],
+  [
+   "Cuvintele cu aceeași formă se scriu…",
+   "la fel",
+   [
+    "diferit",
+    "cu cifre",
+    "pe dos"
+   ],
+   "Se scriu la fel, dar înseamnă lucruri diferite."
+  ],
+  [
+   "„Broasca sare în baltă.” Despre ce broască este vorba?",
+   "animalul din baltă",
+   [
+    "încuietoarea ușii",
+    "tocul pantofului",
+    "tocul de scris"
+   ],
+   "Propoziția ne arată ce înțeles are cuvântul.",
+   "🐸"
+  ],
+  [
+   "„Tata a reparat broasca ușii.” Despre ce broască este vorba?",
+   "încuietoarea ușii",
+   [
+    "animalul din baltă",
+    "tocul pantofului",
+    "tocul de scris"
+   ],
+   "Propoziția ne arată ce înțeles are cuvântul.",
+   "🚪"
+  ],
+  [
+   "„Mi s-a rupt tocul de la sandală.” Despre ce toc este vorba?",
+   "tocul pantofului",
+   [
+    "tocul de scris",
+    "animalul din baltă",
+    "încuietoarea ușii"
+   ],
+   "Propoziția ne arată ce înțeles are cuvântul.",
+   "👡"
+  ],
+  [
+   "„Am înotat în lac.” Despre ce lac este vorba?",
+   "lacul cu apă",
+   [
+    "lacul de unghii",
+    "animalul din baltă",
+    "încuietoarea ușii"
+   ],
+   "Propoziția ne arată ce înțeles are cuvântul.",
+   "🏊"
+  ],
+  [
+   "„Mama își dă cu lac pe unghii.” Despre ce lac este vorba?",
+   "lacul de unghii",
+   [
+    "lacul cu apă",
+    "animalul din baltă",
+    "încuietoarea ușii"
+   ],
+   "Propoziția ne arată ce înțeles are cuvântul.",
+   "💅"
+  ],
+  [
+   "„Am pierdut cheia de la casă.” Despre ce cheie este vorba?",
+   "cheia de la ușă",
+   [
+    "cheia sol",
+    "animalul din baltă",
+    "încuietoarea ușii"
+   ],
+   "Propoziția ne arată ce înțeles are cuvântul.",
+   "🔑"
+  ],
+  [
+   "„Liliacul a înflorit în grădină.” Despre ce liliac este vorba?",
+   "floarea mov",
+   [
+    "animalul care zboară noaptea",
+    "animalul din baltă",
+    "încuietoarea ușii"
+   ],
+   "Propoziția ne arată ce înțeles are cuvântul.",
+   "💜"
+  ],
+  [
+   "„Am mâncat un corn cu gem.” Despre ce corn este vorba?",
+   "cornul de mâncat",
+   [
+    "cornul cerbului",
+    "animalul din baltă",
+    "încuietoarea ușii"
+   ],
+   "Propoziția ne arată ce înțeles are cuvântul.",
+   "🥐"
+  ],
+  [
+   "„Cerbul are coarne mari.” Despre ce corn este vorba?",
+   "cornul cerbului",
+   [
+    "cornul de mâncat",
+    "animalul din baltă",
+    "încuietoarea ușii"
+   ],
+   "Propoziția ne arată ce înțeles are cuvântul.",
+   "🦌"
+  ],
+  [
+   "„Liliacul doarme ziua în peșteră.” Despre ce liliac este vorba?",
+   "animalul care zboară noaptea",
+   [
+    "floarea mov",
+    "animalul din baltă",
+    "încuietoarea ușii"
+   ],
+   "Propoziția ne arată ce înțeles are cuvântul.",
+   "🦇"
+  ],
+  [
+   "Ce face broasca din baltă?",
+   "oac",
+   [
+    "ham",
+    "miau",
+    "cucurigu"
+   ],
+   "Broasca face oac.",
+   "🐸"
+  ],
+  [
+   "Unde punem cheia ca să deschidem ușa?",
+   "în broasca ușii",
+   [
+    "în lac",
+    "în toc",
+    "în corn"
+   ],
+   "Broasca ușii este încuietoarea.",
+   "🔑"
+  ],
+  [
+   "Ce culoare are floarea de liliac?",
+   "mov",
+   [
+    "roșie",
+    "galbenă",
+    "neagră"
+   ],
+   "Liliacul are flori mov.",
+   "💜"
+  ],
+  [
+   "Când zboară liliacul, animalul?",
+   "noaptea",
+   [
+    "la prânz",
+    "dimineața",
+    "niciodată"
+   ],
+   "Liliacul zboară noaptea.",
+   "🦇"
+  ],
+  [
+   "Unde găsim tocul unui pantof?",
+   "jos, la călcâi",
+   [
+    "sus, la șiret",
+    "în vârf",
+    "înăuntru"
+   ],
+   "Tocul e partea de jos, de la călcâi.",
+   "👠"
+  ],
+  [
+   "Cuvântul „lac” poate fi o apă mare.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Lacul e o apă înconjurată de uscat.",
+   "🏞️"
+  ],
+  [
+   "Cuvântul „broască” are un singur înțeles.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Are două: animalul și încuietoarea."
+  ],
+  [
+   "Cornul cu gem se mănâncă.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "E un fel de pâine dulce.",
+   "🥐"
+  ],
+  [
+   "Cuvintele cu aceeași formă se scriu diferit.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Se scriu la fel, dar au înțelesuri diferite."
+  ],
+  [
+   "„Luna strălucește pe cer.” Ce înseamnă aici „lună”?",
+   "luna de pe cer",
+   [
+    "luna din calendar",
+    "pana de pasăre",
+    "frunza plantei"
+   ],
+   "Restul propoziției ne arată înțelesul.",
+   "🌙"
+  ],
+  [
+   "„Ianuarie este prima lună a anului.” Ce înseamnă aici „lună”?",
+   "luna din calendar",
+   [
+    "luna de pe cer",
+    "banca de stat jos",
+    "puiul de câine"
+   ],
+   "Restul propoziției ne arată înțelesul.",
+   "📅"
+  ],
+  [
+   "„Vara mergem la mare.” Ce înseamnă aici „mare”?",
+   "marea cu valuri",
+   [
+    "ceva foarte mare",
+    "banca de stat jos",
+    "puiul de câine"
+   ],
+   "Restul propoziției ne arată înțelesul.",
+   "🌊"
+  ],
+  [
+   "„Elefantul e un animal mare.” Ce înseamnă aici „mare”?",
+   "ceva foarte mare",
+   [
+    "marea cu valuri",
+    "foaia de hârtie",
+    "mâncarea"
+   ],
+   "Restul propoziției ne arată înțelesul.",
+   "🐘"
+  ],
+  [
+   "„Mama pune sare în supă.” Ce înseamnă aici „sare”?",
+   "sarea din bucătărie",
+   [
+    "face un salt",
+    "cățelul de usturoi",
+    "pana de mașină"
+   ],
+   "Restul propoziției ne arată înțelesul.",
+   "🧂"
+  ],
+  [
+   "„Iepurele sare peste gard.” Ce înseamnă aici „sare”?",
+   "face un salt",
+   [
+    "sarea din bucătărie",
+    "pana de mașină",
+    "foaia de hârtie"
+   ],
+   "Restul propoziției ne arată înțelesul.",
+   "🐇"
+  ],
+  [
+   "„Leul e regele animalelor.” Ce înseamnă aici „leu”?",
+   "animalul",
+   [
+    "banul",
+    "pana de mașină",
+    "foaia de hârtie"
+   ],
+   "Restul propoziției ne arată înțelesul.",
+   "🦁"
+  ],
+  [
+   "„Am un leu în pușculiță.” Ce înseamnă aici „leu”?",
+   "banul",
+   [
+    "animalul",
+    "cățelul de usturoi",
+    "pana de mașină"
+   ],
+   "Restul propoziției ne arată înțelesul.",
+   "🪙"
+  ],
+  [
+   "„Elevii stau în bancă.” Ce înseamnă aici „bancă”?",
+   "banca de stat jos",
+   [
+    "banca unde se țin banii",
+    "banul",
+    "cățelul de usturoi"
+   ],
+   "Restul propoziției ne arată înțelesul.",
+   "🪑"
+  ],
+  [
+   "„Tata a scos bani de la bancă.” Ce înseamnă aici „bancă”?",
+   "banca unde se țin banii",
+   [
+    "banca de stat jos",
+    "luna din calendar",
+    "ceva foarte mare"
+   ],
+   "Restul propoziției ne arată înțelesul.",
+   "🏦"
+  ],
+  [
+   "„Cățelul dă din coadă.” Ce înseamnă aici „cățel”?",
+   "puiul de câine",
+   [
+    "cățelul de usturoi",
+    "banul",
+    "banca unde se țin banii"
+   ],
+   "Restul propoziției ne arată înțelesul.",
+   "🐶"
+  ],
+  [
+   "„Bunica a pus un cățel de usturoi în mâncare.” Ce înseamnă aici „cățel”?",
+   "cățelul de usturoi",
+   [
+    "puiul de câine",
+    "marea cu valuri",
+    "sarea din bucătărie"
+   ],
+   "Restul propoziției ne arată înțelesul.",
+   "🧄"
+  ],
+  [
+   "Ce cuvânt se scrie la fel și înseamnă și luna de pe cer, și luna din calendar?",
+   "lună",
+   [
+    "soare",
+    "stea",
+    "zi"
+   ],
+   "Luna are două înțelesuri.",
+   "🌙"
+  ],
+  [
+   "Ce cuvânt înseamnă și puiul de câine, și o bucățică de usturoi?",
+   "cățel",
+   [
+    "cățeluș",
+    "bulb",
+    "pisoi"
+   ],
+   "Cățel are două înțelesuri.",
+   "🐶"
+  ],
+  [
+   "Ce cuvânt înseamnă și o apă mare, și ceva foarte mare?",
+   "mare",
+   [
+    "lac",
+    "uriaș",
+    "ocean"
+   ],
+   "Mare are două înțelesuri.",
+   "🌊"
+  ],
+  [
+   "Ce cuvânt înseamnă și un animal, și un ban?",
+   "leu",
+   [
+    "tigru",
+    "monedă",
+    "urs"
+   ],
+   "Leu are două înțelesuri.",
+   "🦁"
+  ],
+  [
+   "Ce cuvânt înseamnă și mâncarea pusă în supă, și „face un salt”?",
+   "sare",
+   [
+    "piper",
+    "aleargă",
+    "zahăr"
+   ],
+   "Sare are două înțelesuri.",
+   "🧂"
+  ],
+  [
+   "Cuvântul „lună” poate fi și luna de pe cer, și luna din calendar.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Are două înțelesuri.",
+   "🌙"
+  ],
+  [
+   "În „Iepurele sare.” e vorba de sarea din bucătărie.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Iepurele face un salt.",
+   "🐇"
+  ],
+  [
+   "Ce animal face „oac”?",
+   "broasca",
+   [
+    "liliacul",
+    "cerbul",
+    "leul"
+   ],
+   "Broasca face oac.",
+   "🐸"
+  ],
+  [
+   "Pe capul cărui animal crește cornul?",
+   "cerbul",
+   [
+    "broasca",
+    "liliacul",
+    "iepurele"
+   ],
+   "Cerbul are coarne.",
+   "🦌"
+  ],
+  [
+   "Cu ce deschidem broasca ușii?",
+   "cu cheia",
+   [
+    "cu tocul",
+    "cu cornul",
+    "cu lacul"
+   ],
+   "Cheia intră în broasca ușii.",
+   "🔑"
+  ],
+  [
+   "Unde cumpărăm cornuri?",
+   "la brutărie",
+   [
+    "la farmacie",
+    "la lac",
+    "în peșteră"
+   ],
+   "Cornurile se coc la brutărie.",
+   "🥐"
+  ],
+  [
+   "Cu ce se colorează unghiile?",
+   "cu lac de unghii",
+   [
+    "cu cheia",
+    "cu tocul",
+    "cu liliac"
+   ],
+   "Lacul de unghii le colorează.",
+   "💅"
+  ]
+ ],
+ "normal": [
+  [
+   "„Broasca a sărit în iaz.” Despre ce broască este vorba?",
+   "animalul din baltă",
+   [
+    "încuietoarea ușii",
+    "tocul de scris",
+    "floarea mov"
+   ],
+   "Propoziția ne arată ce înțeles are cuvântul.",
+   "🐸"
+  ],
+  [
+   "„S-a stricat broasca de la poartă.” Despre ce broască este vorba?",
+   "încuietoarea ușii",
+   [
+    "animalul din baltă",
+    "cornul cerbului",
+    "lacul de unghii"
+   ],
+   "Propoziția ne arată ce înțeles are cuvântul.",
+   "🚪"
+  ],
+  [
+   "„Broasca orăcăie toată noaptea.” Despre ce broască este vorba?",
+   "animalul din baltă",
+   [
+    "încuietoarea ușii",
+    "cheia sol",
+    "tocul pantofului"
+   ],
+   "Propoziția ne arată ce înțeles are cuvântul.",
+   "🐸"
+  ],
+  [
+   "„Bunicul a uns broasca ușii, că scârțâia.” Despre ce broască este vorba?",
+   "încuietoarea ușii",
+   [
+    "animalul din baltă",
+    "floarea mov",
+    "lacul cu apă"
+   ],
+   "Propoziția ne arată ce înțeles are cuvântul.",
+   "🚪"
+  ],
+  [
+   "„Bunicul scria cu tocul și cu cerneală.” Despre ce toc este vorba?",
+   "tocul de scris",
+   [
+    "tocul pantofului",
+    "cheia de la ușă",
+    "cornul de mâncat"
+   ],
+   "Propoziția ne arată ce înțeles are cuvântul.",
+   "✒️"
+  ],
+  [
+   "„Pantofii mamei au tocuri înalte.” Despre ce toc este vorba?",
+   "tocul pantofului",
+   [
+    "tocul de scris",
+    "lacul de unghii",
+    "cheia sol"
+   ],
+   "Propoziția ne arată ce înțeles are cuvântul.",
+   "👠"
+  ],
+  [
+   "„Penița tocului s-a stricat și nu mai scrie.” Despre ce toc este vorba?",
+   "tocul de scris",
+   [
+    "tocul pantofului",
+    "animalul din baltă",
+    "floarea mov"
+   ],
+   "Propoziția ne arată ce înțeles are cuvântul.",
+   "✒️"
+  ],
+  [
+   "„Cizma are un toc de lemn.” Despre ce toc este vorba?",
+   "tocul pantofului",
+   [
+    "tocul de scris",
+    "animalul care zboară noaptea",
+    "lacul cu apă"
+   ],
+   "Propoziția ne arată ce înțeles are cuvântul.",
+   "👢"
+  ],
+  [
+   "„Pe lac plutesc lebede.” Despre ce lac este vorba?",
+   "lacul cu apă",
+   [
+    "lacul de unghii",
+    "cheia de la ușă",
+    "tocul de scris"
+   ],
+   "Propoziția ne arată ce înțeles are cuvântul.",
+   "🦢"
+  ],
+  [
+   "„Lacul de unghii miroase tare.” Despre ce lac este vorba?",
+   "lacul de unghii",
+   [
+    "lacul cu apă",
+    "cornul cerbului",
+    "floarea mov"
+   ],
+   "Propoziția ne arată ce înțeles are cuvântul.",
+   "💅"
+  ],
+  [
+   "„Iarna, lacul a înghețat.” Despre ce lac este vorba?",
+   "lacul cu apă",
+   [
+    "lacul de unghii",
+    "încuietoarea ușii",
+    "tocul pantofului"
+   ],
+   "Propoziția ne arată ce înțeles are cuvântul.",
+   "⛸️"
+  ],
+  [
+   "„Sora mea are lac roz pe unghii.” Despre ce lac este vorba?",
+   "lacul de unghii",
+   [
+    "lacul cu apă",
+    "animalul din baltă",
+    "cornul de mâncat"
+   ],
+   "Propoziția ne arată ce înțeles are cuvântul.",
+   "💅"
+  ],
+  [
+   "„Doamna a desenat cheia sol pe portativ.” Despre ce cheie este vorba?",
+   "cheia sol",
+   [
+    "cheia de la ușă",
+    "încuietoarea ușii",
+    "cornul cerbului"
+   ],
+   "Propoziția ne arată ce înțeles are cuvântul.",
+   "🎼"
+  ],
+  [
+   "„Cu cheia asta deschidem dulapul.” Despre ce cheie este vorba?",
+   "cheia de la ușă",
+   [
+    "cheia sol",
+    "floarea mov",
+    "lacul de unghii"
+   ],
+   "Propoziția ne arată ce înțeles are cuvântul.",
+   "🔑"
+  ],
+  [
+   "„La ora de muzică, am învățat cheia sol.” Despre ce cheie este vorba?",
+   "cheia sol",
+   [
+    "cheia de la ușă",
+    "tocul pantofului",
+    "animalul din baltă"
+   ],
+   "Propoziția ne arată ce înțeles are cuvântul.",
+   "🎵"
+  ],
+  [
+   "„Tata a încuiat ușa cu cheia.” Despre ce cheie este vorba?",
+   "cheia de la ușă",
+   [
+    "cheia sol",
+    "cornul de mâncat",
+    "tocul de scris"
+   ],
+   "Propoziția ne arată ce înțeles are cuvântul.",
+   "🔑"
+  ],
+  [
+   "„Liliacul miroase frumos primăvara.” Despre ce liliac este vorba?",
+   "floarea mov",
+   [
+    "animalul care zboară noaptea",
+    "lacul cu apă",
+    "cheia sol"
+   ],
+   "Propoziția ne arată ce înțeles are cuvântul.",
+   "💜"
+  ],
+  [
+   "„Liliacul zboară noaptea și prinde insecte.” Despre ce liliac este vorba?",
+   "animalul care zboară noaptea",
+   [
+    "floarea mov",
+    "cornul de mâncat",
+    "tocul pantofului"
+   ],
+   "Propoziția ne arată ce înțeles are cuvântul.",
+   "🦇"
+  ],
+  [
+   "„Bunica a pus un buchet de liliac în vază.” Despre ce liliac este vorba?",
+   "floarea mov",
+   [
+    "animalul care zboară noaptea",
+    "încuietoarea ușii",
+    "cornul cerbului"
+   ],
+   "Propoziția ne arată ce înțeles are cuvântul.",
+   "💐"
+  ],
+  [
+   "„În peșteră atârnă un liliac cu capul în jos.” Despre ce liliac este vorba?",
+   "animalul care zboară noaptea",
+   [
+    "floarea mov",
+    "lacul de unghii",
+    "cheia de la ușă"
+   ],
+   "Propoziția ne arată ce înțeles are cuvântul.",
+   "🦇"
+  ],
+  [
+   "„Bunica a cumpărat cornuri calde de la brutărie.” Despre ce corn este vorba?",
+   "cornul de mâncat",
+   [
+    "cornul cerbului",
+    "animalul din baltă",
+    "cheia sol"
+   ],
+   "Propoziția ne arată ce înțeles are cuvântul.",
+   "🥐"
+  ],
+  [
+   "„Cerbul își mișcă mândru coarnele.” Despre ce corn este vorba?",
+   "cornul cerbului",
+   [
+    "cornul de mâncat",
+    "tocul de scris",
+    "lacul cu apă"
+   ],
+   "Propoziția ne arată ce înțeles are cuvântul.",
+   "🦌"
+  ],
+  [
+   "„La micul dejun am mâncat un corn cu ciocolată.” Despre ce corn este vorba?",
+   "cornul de mâncat",
+   [
+    "cornul cerbului",
+    "floarea mov",
+    "încuietoarea ușii"
+   ],
+   "Propoziția ne arată ce înțeles are cuvântul.",
+   "🥐"
+  ],
+  [
+   "„Țapul are două coarne ascuțite.” Despre ce corn este vorba?",
+   "cornul cerbului",
+   [
+    "cornul de mâncat",
+    "lacul de unghii",
+    "tocul pantofului"
+   ],
+   "Propoziția ne arată ce înțeles are cuvântul.",
+   "🐐"
+  ],
+  [
+   "Ce cuvânt se potrivește în ambele propoziții? „Tata a deschis ușa cu ___.” și „Am desenat ___ sol.”",
+   "cheia",
+   [
+    "tocul",
+    "lacul",
+    "cornul"
+   ],
+   "Cheia ușii și cheia sol.",
+   "🔑"
+  ],
+  [
+   "Ce cuvânt se potrivește în ambele propoziții? „Am înotat în ___.” și „Mama are ___ roșu pe unghii.”",
+   "lac",
+   [
+    "toc",
+    "corn",
+    "liliac"
+   ],
+   "Lacul cu apă și lacul de unghii.",
+   "🏞️"
+  ],
+  [
+   "Ce cuvânt se potrivește în ambele propoziții? „Cerbul are un ___ rupt.” și „Am mâncat un ___ cald.”",
+   "corn",
+   [
+    "lac",
+    "toc",
+    "liliac"
+   ],
+   "Cornul cerbului și cornul de mâncat.",
+   "🦌"
+  ],
+  [
+   "Ce cuvânt se potrivește în ambele propoziții? „___ face oac.” și „___ ușii s-a blocat.”",
+   "Broasca",
+   [
+    "Cheia",
+    "Lacul",
+    "Cornul"
+   ],
+   "Broasca animal și broasca ușii.",
+   "🐸"
+  ],
+  [
+   "Ce cuvânt se potrivește în ambele propoziții? „Pantoful are ___ înalt.” și „Bunicul scria cu ___.”",
+   "toc",
+   [
+    "lac",
+    "corn",
+    "liliac"
+   ],
+   "Tocul pantofului și tocul de scris.",
+   "👠"
+  ],
+  [
+   "Ce cuvânt se potrivește în ambele propoziții? „___ a înflorit.” și „___ zboară noaptea.”",
+   "Liliacul",
+   [
+    "Lacul",
+    "Cornul",
+    "Tocul"
+   ],
+   "Liliacul floare și liliacul animal.",
+   "🦇"
+  ],
+  [
+   "În „Broasca sare în baltă.” e vorba de broasca ușii.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Sare în baltă, deci e animalul.",
+   "🐸"
+  ],
+  [
+   "În „Bunicul scria cu tocul.” e vorba de tocul pantofului.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "E vorba de tocul de scris.",
+   "✒️"
+  ],
+  [
+   "În „Liliacul miroase frumos.” e vorba de floare.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Floarea de liliac miroase frumos.",
+   "💜"
+  ],
+  [
+   "„Găina a pierdut o pană.” Ce înseamnă aici „pană”?",
+   "pana de pasăre",
+   [
+    "pana de mașină",
+    "banca unde se țin banii",
+    "cățelul de usturoi"
+   ],
+   "Restul propoziției ne arată înțelesul.",
+   "🪶"
+  ],
+  [
+   "„Mașina a făcut pană pe drum.” Ce înseamnă aici „pană”?",
+   "pana de mașină",
+   [
+    "pana de pasăre",
+    "luna de pe cer",
+    "marea cu valuri"
+   ],
+   "Restul propoziției ne arată înțelesul.",
+   "🚗"
+  ],
+  [
+   "„Am scris pe o foaie albă.” Ce înseamnă aici „foaie”?",
+   "foaia de hârtie",
+   [
+    "frunza plantei",
+    "cățelul de usturoi",
+    "pana de mașină"
+   ],
+   "Restul propoziției ne arată înțelesul.",
+   "📄"
+  ],
+  [
+   "„Pe varză sunt foi verzi și mari.” Ce înseamnă aici „foaie”?",
+   "frunza plantei",
+   [
+    "foaia de hârtie",
+    "sarea din bucătărie",
+    "animalul"
+   ],
+   "Restul propoziției ne arată înțelesul.",
+   "🥬"
+  ],
+  [
+   "„Pune vaza pe masă.” Ce înseamnă aici „masă”?",
+   "mobila din cameră",
+   [
+    "mâncarea",
+    "sarea din bucătărie",
+    "animalul"
+   ],
+   "Restul propoziției ne arată înțelesul.",
+   "🪑"
+  ],
+  [
+   "„Bunica ne-a chemat la masă: e gata supa!” Ce înseamnă aici „masă”?",
+   "mâncarea",
+   [
+    "mobila din cameră",
+    "pana de pasăre",
+    "frunza plantei"
+   ],
+   "Restul propoziției ne arată înțelesul.",
+   "🍲"
+  ],
+  [
+   "„În luna mai înfloresc florile.” Ce înseamnă aici „lună”?",
+   "luna din calendar",
+   [
+    "luna de pe cer",
+    "sarea din bucătărie",
+    "animalul"
+   ],
+   "Restul propoziției ne arată înțelesul.",
+   "📅"
+  ],
+  [
+   "„Noaptea, luna e plină.” Ce înseamnă aici „lună”?",
+   "luna de pe cer",
+   [
+    "luna din calendar",
+    "puiul de câine",
+    "pana de pasăre"
+   ],
+   "Restul propoziției ne arată înțelesul.",
+   "🌕"
+  ],
+  [
+   "„Ne-am bălăcit în mare.” Ce înseamnă aici „mare”?",
+   "marea cu valuri",
+   [
+    "ceva foarte mare",
+    "puiul de câine",
+    "pana de pasăre"
+   ],
+   "Restul propoziției ne arată înțelesul.",
+   "🏖️"
+  ],
+  [
+   "„Am primit un cadou mare.” Ce înseamnă aici „mare”?",
+   "ceva foarte mare",
+   [
+    "marea cu valuri",
+    "pana de pasăre",
+    "frunza plantei"
+   ],
+   "Restul propoziției ne arată înțelesul.",
+   "🎁"
+  ],
+  [
+   "„Mingea sare pe asfalt.” Ce înseamnă aici „sare”?",
+   "face un salt",
+   [
+    "sarea din bucătărie",
+    "puiul de câine",
+    "pana de pasăre"
+   ],
+   "Restul propoziției ne arată înțelesul.",
+   "⚽"
+  ],
+  [
+   "„Bunicul a pus sare pe roșii.” Ce înseamnă aici „sare”?",
+   "sarea din bucătărie",
+   [
+    "face un salt",
+    "luna de pe cer",
+    "marea cu valuri"
+   ],
+   "Restul propoziției ne arată înțelesul.",
+   "🍅"
+  ],
+  [
+   "„Leul doarme în cușca de la zoo.” Ce înseamnă aici „leu”?",
+   "animalul",
+   [
+    "banul",
+    "ceva foarte mare",
+    "face un salt"
+   ],
+   "Restul propoziției ne arată înțelesul.",
+   "🦁"
+  ],
+  [
+   "„O bomboană costă un leu.” Ce înseamnă aici „leu”?",
+   "banul",
+   [
+    "animalul",
+    "pana de pasăre",
+    "frunza plantei"
+   ],
+   "Restul propoziției ne arată înțelesul.",
+   "🍬"
+  ],
+  [
+   "„Am pus banii la bancă.” Ce înseamnă aici „bancă”?",
+   "banca unde se țin banii",
+   [
+    "banca de stat jos",
+    "puiul de câine",
+    "pana de pasăre"
+   ],
+   "Restul propoziției ne arată înțelesul.",
+   "🏦"
+  ],
+  [
+   "„Cățelul se joacă cu mingea.” Ce înseamnă aici „cățel”?",
+   "puiul de câine",
+   [
+    "cățelul de usturoi",
+    "foaia de hârtie",
+    "mâncarea"
+   ],
+   "Restul propoziției ne arată înțelesul.",
+   "🐕"
+  ],
+  [
+   "„Toamna cad foile din copaci.” Ce înseamnă aici „foaie”?",
+   "frunza plantei",
+   [
+    "foaia de hârtie",
+    "luna de pe cer",
+    "marea cu valuri"
+   ],
+   "Restul propoziției ne arată înțelesul.",
+   "🍂"
+  ],
+  [
+   "„Perna e umplută cu pene moi.” Ce înseamnă aici „pană”?",
+   "pana de pasăre",
+   [
+    "pana de mașină",
+    "luna de pe cer",
+    "marea cu valuri"
+   ],
+   "Restul propoziției ne arată înțelesul.",
+   "🪶"
+  ],
+  [
+   "„Am șters masa cu o cârpă.” Ce înseamnă aici „masă”?",
+   "mobila din cameră",
+   [
+    "mâncarea",
+    "cățelul de usturoi",
+    "pana de mașină"
+   ],
+   "Restul propoziției ne arată înțelesul.",
+   "🧽"
+  ],
+  [
+   "„Leul din poveste era bun.” Ce înseamnă aici „leu”?",
+   "animalul",
+   [
+    "banul",
+    "pana de mașină",
+    "foaia de hârtie"
+   ],
+   "Restul propoziției ne arată înțelesul.",
+   "🦁"
+  ],
+  [
+   "„Peste o lună vine vacanța.” Ce înseamnă aici „lună”?",
+   "luna din calendar",
+   [
+    "luna de pe cer",
+    "frunza plantei",
+    "mobila din cameră"
+   ],
+   "Restul propoziției ne arată înțelesul.",
+   "🗓️"
+  ],
+  [
+   "„Ce copac mare!” Ce înseamnă aici „mare”?",
+   "ceva foarte mare",
+   [
+    "marea cu valuri",
+    "luna de pe cer",
+    "sarea din bucătărie"
+   ],
+   "Restul propoziției ne arată înțelesul.",
+   "🌳"
+  ]
+ ],
+ "greu": [
+  [
+   "În care propoziție „broască” înseamnă încuietoarea ușii?",
+   "Cheia nu intră în broască.",
+   [
+    "Broasca a sărit în lacul mare.",
+    "Broasca orăcăie seara.",
+    "Broasca prinde muște."
+   ],
+   "Cheia intră în broasca ușii.",
+   "🔑"
+  ],
+  [
+   "În care propoziție „broască” înseamnă animalul?",
+   "Broasca prinde o muscă.",
+   [
+    "Broasca ușii e stricată.",
+    "Am pus cheia în broască.",
+    "Tata a schimbat broasca."
+   ],
+   "Doar animalul prinde muște.",
+   "🐸"
+  ],
+  [
+   "În care propoziție „toc” înseamnă tocul de scris?",
+   "Am scris o scrisoare cu tocul.",
+   [
+    "Tocul cizmei s-a rupt.",
+    "Mama are pantofi cu toc foarte înalt.",
+    "Tocul sandalei e înalt."
+   ],
+   "Cu tocul de scris, scriem.",
+   "✒️"
+  ],
+  [
+   "În care propoziție „lac” înseamnă apa?",
+   "Rațele înoată pe lac.",
+   [
+    "Lacul de unghii s-a vărsat.",
+    "Mama cumpără lac roșu.",
+    "Lacul de pe unghii s-a uscat."
+   ],
+   "Rațele înoată în apă.",
+   "🦆"
+  ],
+  [
+   "În care propoziție „cheie” înseamnă cheia sol?",
+   "Notele stau după cheie, pe portativ.",
+   [
+    "Cheia de la ușă e în buzunarul hainei.",
+    "Am încuiat cu cheia.",
+    "Cheia s-a pierdut."
+   ],
+   "Cheia sol e la începutul portativului.",
+   "🎼"
+  ],
+  [
+   "În care propoziție „liliac” înseamnă animalul?",
+   "Liliacul vânează insecte noaptea.",
+   [
+    "Liliacul are flori mov.",
+    "Am cules liliac înflorit pentru mama mea.",
+    "Liliacul miroase frumos."
+   ],
+   "Animalul vânează noaptea.",
+   "🦇"
+  ],
+  [
+   "În care propoziție „corn” înseamnă cel de mâncat?",
+   "Cornul cu gem e încă cald.",
+   [
+    "Cerbul și-a pierdut un corn.",
+    "Țapul a lovit cu cornul.",
+    "Coarnele cerbului sunt mari."
+   ],
+   "Cornul cald, cu gem, se mănâncă.",
+   "🥐"
+  ],
+  [
+   "În care propoziție „corn” înseamnă cel al cerbului?",
+   "Cerbul are un corn rupt.",
+   [
+    "Am mâncat un corn.",
+    "Cornul are ciocolată.",
+    "Brutarul a copt cornuri."
+   ],
+   "Cerbul are coarne pe cap.",
+   "🦌"
+  ],
+  [
+   "Care cuvânt are două înțelesuri în lecție?",
+   "liliac",
+   [
+    "măr",
+    "masă",
+    "creion"
+   ],
+   "Liliacul: animal și floare."
+  ],
+  [
+   "Care cuvânt are două înțelesuri în lecție?",
+   "toc",
+   [
+    "pix",
+    "scaun",
+    "perete"
+   ],
+   "Tocul: al pantofului și de scris."
+  ],
+  [
+   "Care cuvânt NU a fost în lecția despre cuvinte cu aceeași formă?",
+   "creion",
+   [
+    "broască",
+    "lac",
+    "corn"
+   ],
+   "Creionul nu a fost în lecție."
+  ],
+  [
+   "Ce au la fel „broasca” din baltă și „broasca” ușii?",
+   "se scriu la fel",
+   [
+    "fac oac",
+    "se deschid cu cheia",
+    "trăiesc în apă"
+   ],
+   "Doar forma e aceeași; înțelesul diferă."
+  ],
+  [
+   "De ce se poate încurca un copil când aude „Am găsit un corn”?",
+   "nu știe ce fel de corn",
+   [
+    "nu știe ce e găsit",
+    "nu cunoaște cuvântul",
+    "cuvântul e scris greșit"
+   ],
+   "Fără mai multe cuvinte, nu știm care corn."
+  ],
+  [
+   "Ce cuvinte ne ajută să știm care lac? „Mama a cumpărat un lac roz.”",
+   "cumpărat și roz",
+   [
+    "mama și un",
+    "a și un",
+    "niciun cuvânt nu ne ajută"
+   ],
+   "Un lac roz, cumpărat, e lac de unghii.",
+   "💅"
+  ],
+  [
+   "Ce cuvinte ne ajută să știm care liliac? „Liliacul doarme agățat cu capul în jos.”",
+   "doarme și agățat",
+   [
+    "liliacul și cu",
+    "în și jos",
+    "niciun cuvânt"
+   ],
+   "Doar animalul doarme agățat.",
+   "🦇"
+  ],
+  [
+   "Ce cuvinte ne ajută să știm care broască? „Broasca a orăcăit în baltă.”",
+   "a orăcăit și baltă",
+   [
+    "broasca și în",
+    "a și în",
+    "niciun cuvânt nu ne ajută"
+   ],
+   "Doar animalul orăcăie în baltă.",
+   "🐸"
+  ],
+  [
+   "„Cerbul a pierdut un ___, iar eu am mâncat un ___.” Ce cuvânt lipsește de două ori?",
+   "corn",
+   [
+    "lac",
+    "toc",
+    "liliac"
+   ],
+   "Același cuvânt, înțelesuri diferite.",
+   "🦌"
+  ],
+  [
+   "„Rățuștele înoată pe ___, iar sora mea își dă cu ___ pe unghii.” Ce cuvânt lipsește de două ori?",
+   "lac",
+   [
+    "toc",
+    "corn",
+    "cheie"
+   ],
+   "Același cuvânt, înțelesuri diferite.",
+   "🦆"
+  ],
+  [
+   "„În grădină a înflorit ___, iar în pod doarme un ___.” Ce cuvânt lipsește de două ori?",
+   "liliac",
+   [
+    "lac",
+    "corn",
+    "toc"
+   ],
+   "Liliacul floare și liliacul animal.",
+   "💜"
+  ],
+  [
+   "„Cu ___ deschid ușa, iar la muzică desenez ___ sol.” Ce cuvânt lipsește de două ori?",
+   "cheia",
+   [
+    "tocul",
+    "cornul",
+    "lacul"
+   ],
+   "Cheia ușii și cheia sol.",
+   "🔑"
+  ],
+  [
+   "„Mi s-a rupt ___ de la pantof, iar bunicul scrie cu ___.” Ce cuvânt lipsește de două ori?",
+   "tocul",
+   [
+    "cheia",
+    "cornul",
+    "lacul"
+   ],
+   "Tocul pantofului și tocul de scris.",
+   "👠"
+  ],
+  [
+   "Care propoziție vorbește despre ceva de mâncat?",
+   "Brutarul a copt cornuri.",
+   [
+    "Cerbul are coarne mari și grele.",
+    "Liliacul a înflorit.",
+    "Lacul a înghețat."
+   ],
+   "Cornurile de la brutărie se mănâncă.",
+   "🥐"
+  ],
+  [
+   "Care propoziție vorbește despre un animal?",
+   "Liliacul zboară în întuneric.",
+   [
+    "Liliacul are flori mov și parfumate.",
+    "Cornul are gem.",
+    "Lacul de unghii e roz."
+   ],
+   "Liliacul care zboară este animalul.",
+   "🦇"
+  ],
+  [
+   "Care propoziție vorbește despre o floare?",
+   "Am rupt o crenguță de liliac înflorit.",
+   [
+    "Liliacul doarme ziua.",
+    "Broasca sare.",
+    "Cerbul are corn."
+   ],
+   "Liliacul înflorit este floarea.",
+   "💜"
+  ],
+  [
+   "Care propoziție vorbește despre muzică?",
+   "Cheia sol stă pe portativ.",
+   [
+    "Cheia ușii e mică și ruginită.",
+    "Broasca ușii e nouă.",
+    "Tocul e înalt."
+   ],
+   "Cheia sol e la muzică.",
+   "🎼"
+  ],
+  [
+   "Elena spune: „Am văzut o broască.” Ce întrebare o ajută pe mama să înțeleagă?",
+   "Era în baltă sau la ușă?",
+   [
+    "Câți ani ai?",
+    "Ce culoare are cerul azi dimineață?",
+    "Unde e caietul?"
+   ],
+   "Așa aflăm ce fel de broască.",
+   "🐸"
+  ],
+  [
+   "În „Am înotat în lac.” și „Mama are lac roșu.” cuvântul „lac” are același înțeles.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Primul e apa, al doilea e lacul de unghii."
+  ],
+  [
+   "Același cuvânt poate numi lucruri diferite.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "De exemplu: broasca din baltă și broasca ușii."
+  ],
+  [
+   "În „Cerbul are coarne mari.” e vorba de cornul de mâncat.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "E vorba de cornul cerbului.",
+   "🦌"
+  ],
+  [
+   "În care propoziție „lună” înseamnă luna din calendar?",
+   "Decembrie e ultima lună a anului.",
+   [
+    "Luna luminează noaptea.",
+    "Astronauții au fost pe Lună.",
+    "Luna e plină azi."
+   ],
+   "Decembrie e o lună din calendar.",
+   "📅"
+  ],
+  [
+   "În care propoziție „mare” înseamnă apa cu valuri?",
+   "Peștii înoată în mare.",
+   [
+    "Fratele meu e mare.",
+    "Am o minge mare și foarte grea.",
+    "Casa e mare."
+   ],
+   "Peștii înoată în apa mării.",
+   "🐟"
+  ],
+  [
+   "În care propoziție „sare” înseamnă că face un salt?",
+   "Broasca sare în lac.",
+   [
+    "Supa are prea multă sare.",
+    "Sarea e albă.",
+    "Am cumpărat sare."
+   ],
+   "Broasca face un salt.",
+   "🐸"
+  ],
+  [
+   "În care propoziție „leu” înseamnă banul?",
+   "Mi-a rămas un leu de la piață.",
+   [
+    "Leul are o coamă mare și deasă.",
+    "Leul rage.",
+    "Leul doarme."
+   ],
+   "Leul de la piață este un ban.",
+   "🪙"
+  ],
+  [
+   "În care propoziție „bancă” înseamnă locul unde stăm jos?",
+   "Bunicii stau pe o bancă în parc.",
+   [
+    "Mama lucrează la bancă.",
+    "Banca are mulți bani.",
+    "Tata a mers la bancă după bani."
+   ],
+   "Pe bancă ne așezăm.",
+   "🪑"
+  ],
+  [
+   "În care propoziție „pană” înseamnă pana de pasăre?",
+   "Pana păunului e colorată.",
+   [
+    "Bicicleta a făcut pană pe drum.",
+    "Mașina are pană.",
+    "Tata a reparat pana."
+   ],
+   "Păunul are pene colorate.",
+   "🦚"
+  ],
+  [
+   "În care propoziție „cățel” înseamnă puiul de câine?",
+   "Cățelul a lătrat la poștaș.",
+   [
+    "Am curățat un cățel de usturoi.",
+    "Mama a tocat un cățel.",
+    "Usturoiul are mulți căței."
+   ],
+   "Cățelul care latră e câinele.",
+   "🐶"
+  ],
+  [
+   "„Ciorba are prea multă ___, iar capra ___ peste pârleaz.” Ce cuvânt lipsește de două ori?",
+   "sare",
+   [
+    "ardei",
+    "fuge",
+    "apă"
+   ],
+   "Sarea din ciorbă și saltul caprei.",
+   "🐐"
+  ],
+  [
+   "„În ___ iunie mergem la ___.” Care pereche de cuvinte se potrivește?",
+   "luna și mare",
+   [
+    "ziua și școală",
+    "anul și munte",
+    "ora și bunici"
+   ],
+   "Luna iunie, la mare.",
+   "🌊"
+  ],
+  [
+   "Câte înțelesuri are „leu” în: „Leul de la zoo nu costă un leu.”?",
+   "două",
+   [
+    "unul",
+    "trei",
+    "niciunul"
+   ],
+   "Animalul și banul.",
+   "🦁"
+  ],
+  [
+   "Câte înțelesuri are „mare” în: „Marea e mare.”?",
+   "două",
+   [
+    "unul",
+    "trei",
+    "niciunul"
+   ],
+   "Apa mării și „foarte mare”.",
+   "🌊"
+  ],
+  [
+   "Care cuvânt NU are două înțelesuri dintre acestea?",
+   "creion",
+   [
+    "lună",
+    "cheie",
+    "broască"
+   ],
+   "Creionul are un singur înțeles aici."
+  ],
+  [
+   "Care cuvânt NU are două înțelesuri dintre acestea?",
+   "pisică",
+   [
+    "sare",
+    "leu",
+    "corn"
+   ],
+   "Pisica are un singur înțeles aici."
+  ],
+  [
+   "„Liliacul ___ doarme ziua.” Ce cuvânt arată că e animalul?",
+   "doarme",
+   [
+    "ziua",
+    "liliacul",
+    "niciunul"
+   ],
+   "Doar animalul doarme.",
+   "🦇"
+  ],
+  [
+   "„Am mâncat un corn.” Ce cuvânt arată că e cornul de mâncat?",
+   "mâncat",
+   [
+    "am",
+    "un",
+    "corn"
+   ],
+   "Cornul cerbului nu se mănâncă.",
+   "🥐"
+  ],
+  [
+   "„Rațele înoată pe lac.” Ce cuvânt arată că e lacul cu apă?",
+   "înoată",
+   [
+    "rațele",
+    "pe",
+    "lac"
+   ],
+   "Înotăm doar în apă.",
+   "🦆"
+  ],
+  [
+   "„Cheia nu intră în broască.” Ce cuvânt arată care broască?",
+   "cheia",
+   [
+    "nu",
+    "în",
+    "intră"
+   ],
+   "Cheia intră în broasca ușii.",
+   "🔑"
+  ],
+  [
+   "„Bunicul scrie cu tocul.” Ce cuvânt arată care toc?",
+   "scrie",
+   [
+    "bunicul",
+    "cu",
+    "tocul"
+   ],
+   "Cu tocul de scris, scriem.",
+   "✒️"
+  ],
+  [
+   "„La muzică învățăm cheia sol.” Ce cuvânt arată care cheie?",
+   "sol",
+   [
+    "la",
+    "învățăm",
+    "cheia"
+   ],
+   "Cheia sol e la muzică.",
+   "🎼"
+  ],
+  [
+   "„Cerbul are un corn rupt.” Ce cuvânt arată care corn?",
+   "cerbul",
+   [
+    "are",
+    "rupt",
+    "un"
+   ],
+   "Cornul cerbului e pe capul lui.",
+   "🦌"
+  ],
+  [
+   "„Mama pune sare în ciorbă.” Ce cuvânt arată ce înseamnă „sare”?",
+   "ciorbă",
+   [
+    "mama",
+    "pune",
+    "în"
+   ],
+   "Sarea se pune în mâncare.",
+   "🧂"
+  ],
+  [
+   "„Mingea sare.” Aici „sare” înseamnă…",
+   "face un salt",
+   [
+    "sarea din bucătărie",
+    "mingea e sărată",
+    "mingea se sparge"
+   ],
+   "Mingea sare în sus.",
+   "⚽"
+  ],
+  [
+   "„Luna mai are 31 de zile.” Aici „luna” înseamnă…",
+   "luna din calendar",
+   [
+    "luna de pe cer",
+    "o lampă",
+    "o stea"
+   ],
+   "Mai e o lună din an.",
+   "📅"
+  ],
+  [
+   "„Tata a schimbat broasca.” Ce e, cel mai probabil, broasca?",
+   "încuietoarea",
+   [
+    "animalul",
+    "o jucărie",
+    "o floare de grădină"
+   ],
+   "Tata a schimbat încuietoarea ușii.",
+   "🚪"
+  ],
+  [
+   "„Am cules liliac.” Ce am cules?",
+   "flori",
+   [
+    "animale",
+    "pâine",
+    "chei"
+   ],
+   "Liliacul se culege ca floare.",
+   "💜"
+  ],
+  [
+   "„Copilul a desenat un toc înalt.” Ce a desenat, probabil?",
+   "un pantof cu toc",
+   [
+    "un toc de scris cu peniță",
+    "un lac",
+    "o cheie"
+   ],
+   "Tocul înalt e la pantofi.",
+   "👠"
+  ]
+ ]
+}

@@ -21,7 +21,7 @@
    [
     "în parc",
     "acasă",
-    "la școală"
+    "la școala din sat"
    ],
    "Locul răspunde la întrebarea: unde?",
    "🎣"
@@ -43,7 +43,7 @@
    [
     "citesc",
     "dorm",
-    "înoată"
+    "înoată în lac"
    ],
    "Caută în text ce s-a întâmplat.",
    "🎣"
@@ -131,7 +131,7 @@
    [
     "covorul",
     "cățelul",
-    "Mihai"
+    "Mihai și sora lui"
    ],
    "Personajele răspund la întrebarea: cine?",
    "🐈"
@@ -252,7 +252,7 @@
    [
     "titluri",
     "alineate",
-    "autori"
+    "semne de punctuație"
    ],
    "Personajele răspund la întrebarea: cine?"
   ],
@@ -368,7 +368,7 @@
    [
     "mama și tata",
     "Bipo și Ana",
-    "Ionuț și mama"
+    "Ionuț și mama lui"
    ],
    "Personajele răspund la întrebarea: cine?",
    "⛄"
@@ -456,7 +456,7 @@
    [
     "în pădure",
     "pe lac",
-    "în copac"
+    "în copacul din curte"
    ],
    "Locul răspunde la întrebarea: unde?",
    "🐦"
@@ -533,7 +533,7 @@
    [
     "calul",
     "oaia",
-    "ciobanul"
+    "ciobanul din sat"
    ],
    "Personajele răspund la întrebarea: cine?",
    "🐄"
@@ -1281,7 +1281,7 @@
    [
     "la magazin",
     "în parc",
-    "la bibliotecă"
+    "la biblioteca orașului"
    ],
    "Tabla, învățătoarea și elevii arată școala.",
    "🏫"
@@ -1325,7 +1325,7 @@
    [
     "la bibliotecă",
     "la teatru",
-    "la grădiniță"
+    "la grădinița de copii"
    ],
    "Doctorul lucrează la cabinet.",
    "🩺"
@@ -1347,7 +1347,7 @@
    [
     "lupul și vulpea",
     "capra și ursul",
-    "iezii și ursul"
+    "iezii, ursul și vulpea"
    ],
    "Toți cei trei fac ceva în text.",
    "🐐"
@@ -1369,7 +1369,7 @@
    [
     "tata și mama",
     "Ilinca și pisica",
-    "Pufi și bunica"
+    "Pufi, bunica și mama"
    ],
    "Tata, Ilinca și cățelul Pufi sunt personajele.",
    "🐶"
@@ -1595,7 +1595,7 @@
    "în scorbura stejarului",
    [
     "în cuibul de pe casă",
-    "în podul casei",
+    "în podul casei vechi",
     "pe creanga bradului"
    ],
    "Locul răspunde la întrebarea: unde?",
@@ -1617,7 +1617,7 @@
    "să plece la vânătoare",
    [
     "să se culce",
-    "să-și facă un cuib",
+    "să-și facă un cuib nou în pod",
     "să cânte lunii"
    ],
    "Caută în text ce s-a întâmplat.",
@@ -1683,7 +1683,7 @@
    "sub o rădăcină",
    [
     "în scorbură",
-    "sub zăpadă",
+    "sub zăpada de pe deal",
     "în cuib"
    ],
    "Caută în text ce s-a întâmplat.",
@@ -1727,7 +1727,7 @@
    [
     "s-a trezit",
     "a mâncat",
-    "s-a culcat"
+    "s-a culcat din nou"
    ],
    "Ultima acțiune din text este plecarea la școală."
   ],

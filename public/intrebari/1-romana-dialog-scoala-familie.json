@@ -618,7 +618,7 @@
    "Care răspuns NU răspunde la întrebarea „Ce oră îți place?”",
    "Am un ghiozdan albastru.",
    [
-    "Îmi place ora de sport.",
+    "Îmi place ora de sport, cu mingea.",
     "Îmi place matematica.",
     "Prefer ora de muzică."
    ],
@@ -651,7 +651,7 @@
    "Ce întrebare îi poți pune mamei când vine de la serviciu?",
    "Mamă, cum ți-a fost ziua?",
    [
-    "Ce mi-ai cumpărat?",
+    "Ce mi-ai cumpărat azi de la magazin?",
     "De ce ai venit târziu?",
     "Unde e tableta?"
    ],
@@ -673,7 +673,7 @@
    "Colegul spune: „Am fost la bunici.” Ce întrebare continuă dialogul?",
    "Ce ai făcut la bunici?",
    [
-    "Ce am eu pe bancă?",
+    "Ce am eu pe bancă acum?",
     "Ai creion?",
     "Cât e ceasul?"
    ],
@@ -739,7 +739,7 @@
    "Ce întrebare îi pui doamnei învățătoare dacă nu ai înțeles?",
    "Vă rog, puteți să repetați?",
    [
-    "Ce zici acolo?",
+    "Ce zici acolo, că nu aud?",
     "Nu înțeleg nimic, gata!",
     "De ce?"
    ],
@@ -904,7 +904,7 @@
    "Ce face dialogul mai frumos?",
    "să ne privim și să ne ascultăm",
    [
-    "să ne întrerupem",
+    "să ne întrerupem des, ca să terminăm repede",
     "să ne strâmbăm",
     "să ne întoarcem spatele"
    ],
@@ -962,7 +962,7 @@
    "Ce răspuns dai când colegul te întreabă dacă vrei să te joci, dar tu nu poți acum?",
    "Mulțumesc, acum nu pot, poate în pauza următoare.",
    [
-    "Nu, nu vreau, nu mă joc cu tine niciodată!",
+    "Nu, nu vreau, nu mă joc cu tine niciodată, pleacă!",
     "Lasă-mă!",
     "Nu mă joc cu tine!"
    ],
@@ -1028,7 +1028,7 @@
    "Doamna învățătoare întreabă: „Cine te aduce la școală?” Ce răspunzi?",
    "Mă aduce bunica, pe jos.",
    [
-    "Îmi place la școală.",
+    "Îmi place la școală, e frumos.",
     "Am 7 ani.",
     "Sunt în clasa I."
    ],
@@ -1149,7 +1149,7 @@
    "Ce întrebare pui ca să afli cine e în familia colegului?",
    "Cine e în familia ta?",
    [
-    "Ce oră îți place?",
+    "Ce oră îți place la școală?",
     "Ce ai mâncat?",
     "Unde e banca ta?"
    ],
@@ -1217,7 +1217,7 @@
    "Ce lipsește din dialogul: „– Bună! – Bună! – ___ – Mă cheamă Dan.”",
    "Cum te cheamă?",
    [
-    "Câți ani ai?",
+    "Câți ani ai împliniți?",
     "Unde stai?",
     "Ce îți place?"
    ],
@@ -1228,7 +1228,7 @@
    "Ce lipsește: „– Câți frați ai? – ___ – Și eu am unul!”",
    "Am un singur frate.",
    [
-    "Am trei surori.",
+    "Am trei surori și un frate.",
     "Am o pisică.",
     "Am 7 ani."
    ],
@@ -1338,7 +1338,7 @@
    "Ce întrebare NU e potrivită pentru un coleg nou?",
    "De ce vorbești așa ciudat?",
    [
-    "De unde vii?",
+    "De unde vii, din ce oraș?",
     "Ce îți place să faci?",
     "Ai frați?"
    ],
@@ -1393,7 +1393,7 @@
    "Ce greșeală e în dialog? „– Ai un animal? – Îmi place pizza.”",
    "răspunsul nu e la întrebare",
    [
-    "întrebarea e nepoliticoasă",
+    "întrebarea e nepoliticoasă, nu e bună",
     "nu există greșeală",
     "răspunsul e prea lung"
    ],
@@ -1415,7 +1415,7 @@
    "Ce greșeală e în dialog? „– Bună, sunt Ana! – ...” (Dan tace și pleacă)",
    "Dan nu a răspuns la salut",
    [
-    "Ana nu trebuia să salute",
+    "Ana nu trebuia să salute deloc",
     "nu există greșeală",
     "Ana a vorbit prea mult"
    ],
@@ -1448,7 +1448,7 @@
    "Care e o întrebare bună pentru un coleg ca să-l cunoști, NU ca să-l superi?",
    "Care e jocul tău preferat?",
    [
-    "De ce ai pantofi vechi?",
+    "De ce ai pantofi vechi și murdari?",
     "De ce nu ai frați?",
     "De ce ai luat notă mică?"
    ],
@@ -1602,7 +1602,7 @@
    "Ce informație despre tine poți spune la o prezentare în clasă?",
    "Îmi place să citesc povești cu animale.",
    [
-    "Știu parola telefonului mamei.",
+    "Știu parola telefonului mamei mele, pe de rost.",
     "Unde ține tata cheile.",
     "Cât câștigă părinții."
    ],
@@ -1759,7 +1759,7 @@
    "Care întrebare cere un răspuns mai lung decât „da” sau „nu”?",
    "Ce ai făcut în pauză?",
    [
-    "Ai fost în pauză?",
+    "Ai fost și tu afară în pauză?",
     "Ți-a plăcut?",
     "Ai mâncat?"
    ],

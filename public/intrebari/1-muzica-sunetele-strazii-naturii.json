@@ -1156,9 +1156,9 @@
    "Andrei aude întâi cocoșul, apoi clopoțelul de la școală. Ce s-a întâmplat?",
    "a plecat de acasă, de la țară, la școală",
    [
-    "a stat toată ziua în pădure",
-    "a dormit în clasă",
-    "s-a urcat în avion"
+    "a stat toată ziua în pădure, la cules",
+    "a dormit toată ziua în clasă, în bancă",
+    "a stat acasă, lângă pârâu, toată ziua"
    ],
    "Sunetele arată locurile prin care trece."
   ],
@@ -1206,9 +1206,9 @@
    "Un câine latră tot mai tare. Ce faci, ca un detectiv?",
    "înțelegi că se apropie",
    [
-    "înțelegi că pleacă",
-    "înțelegi că doarme",
-    "nu înțelegi nimic"
+    "înțelegi că pleacă departe",
+    "înțelegi că doarme liniștit",
+    "nu înțelegi nimic din sunet"
    ],
    "Sunetul crește când se apropie."
   ],
@@ -1236,9 +1236,9 @@
    "De ce e periculos să traversăm cu căștile în urechi, cu muzică tare?",
    "nu auzim claxonul și mașinile",
    [
-    "auzim prea bine",
-    "vedem mai puțin",
-    "nu e periculos"
+    "auzim mult prea bine strada",
+    "vedem mai puțin semaforul",
+    "nu e deloc periculos așa"
    ],
    "Pe stradă ascultăm în jur."
   ],
@@ -1256,9 +1256,9 @@
    "Ce înseamnă că fiecare loc are sunetele lui?",
    "după sunete putem ghici locul",
    [
-    "toate locurile sună la fel",
-    "sunetele nu ne spun nimic",
-    "doar clasa are sunete"
+    "toate locurile sună exact la fel",
+    "sunetele nu ne spun nimic despre loc",
+    "doar clasa are sunete, restul nu"
    ],
    "Ascultăm și aflăm unde suntem."
   ],
@@ -1286,9 +1286,9 @@
    "Cum ți-ai da seama, cu ochii închiși, că e pauză la școală?",
    "aud clopoțelul și copiii vorbind",
    [
-    "aud greierii",
-    "aud pârâul",
-    "aud cocoșul"
+    "aud greierii din iarbă, noaptea",
+    "aud susurul pârâului din pădure",
+    "aud cocoșul din curte, dimineața"
    ],
    "Clopoțelul anunță pauza."
   ],
@@ -1540,9 +1540,9 @@
    "De ce ne odihnim mai bine lângă pârâu decât lângă o stradă aglomerată?",
    "sunetele naturii sunt mai liniștite",
    [
-    "strada e mai liniștită",
-    "pârâul e mai zgomotos",
-    "e la fel"
+    "strada e de fapt mult mai liniștită",
+    "pârâul e mai zgomotos decât strada",
+    "e exact la fel în ambele locuri"
    ],
    "Natura ne odihnește urechile."
   ],
@@ -1641,9 +1641,9 @@
    "Ce face Noti ca un detectiv?",
    "află unde e doar ascultând",
    [
-    "află totul mirosind",
-    "închide urechile",
-    "nu ascultă"
+    "află totul doar mirosind",
+    "își închide bine urechile",
+    "nu ascultă nimic din jur"
    ],
    "Detectivul de sunete ascultă."
   ],
@@ -1651,9 +1651,9 @@
    "Ce faci dacă auzi un claxon în spatele tău pe trotuar, lângă o bicicletă?",
    "te dai la o parte cu grijă",
    [
-    "te oprești în mijloc",
-    "alergi înapoi",
-    "te întorci și cânți"
+    "te oprești în mijlocul drumului",
+    "alergi înapoi, spre bicicletă",
+    "te întorci și începi să cânți"
    ],
    "Claxonul ne avertizează."
   ],

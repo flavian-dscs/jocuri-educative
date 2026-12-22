@@ -627,7 +627,7 @@
    "Ce informație lipsește? „Mă numesc Dan. Am 7 ani. ___ Îmi place fotbalul.”",
    "Sunt în clasa I.",
    [
-    "Mă numesc Dan.",
+    "Mă numesc Dan, așa mă cheamă.",
     "La revedere!",
     "El este Dan."
    ],
@@ -748,7 +748,7 @@
    "Intri în vizită la colegul tău, unde sunt și părinții lui. Cine salută primul?",
    "eu, pentru că intru",
    [
-    "părinții colegului",
+    "părinții colegului, pentru că sunt acasă",
     "colegul meu",
     "nimeni"
    ],
@@ -803,7 +803,7 @@
    "Este ora 9 dimineața. Cum o saluți pe vecină?",
    "Bună dimineața!",
    [
-    "Bună seara!",
+    "Bună seara, vecină!",
     "Noapte bună!",
     "La revedere!"
    ],
@@ -847,7 +847,7 @@
    "Ordinea bună într-o întâlnire cu un copil nou este:",
    "salut, mă prezint, ascult",
    [
-    "mă prezint, plec, salut",
+    "mă prezint, plec repede, apoi salut",
     "plec, salut, tac",
     "ascult, plec, salut"
    ],
@@ -880,7 +880,7 @@
    "Ce poți spune despre activitatea ta preferată?",
    "Cel mai mult îmi place să înot.",
    [
-    "Mă numesc Luca Popescu.",
+    "Mă numesc Luca Popescu, din clasa I.",
     "Am 7 ani împliniți.",
     "Sunt în clasa I, la școală."
    ],
@@ -924,7 +924,7 @@
    "Un copil te întreabă: „Ce îți place să faci?” Ce răspunzi?",
    "Îmi place să construiesc cu cuburi.",
    [
-    "Am 7 ani și sunt în clasa I.",
+    "Am 7 ani și sunt în clasa I, la școală.",
     "Sunt în clasa I, la școala nouă.",
     "Mă numesc Dan și stau la bloc."
    ],
@@ -957,7 +957,7 @@
    "Pe stradă, mama se oprește să vorbească cu o prietenă. Ce faci tu?",
    "o salut pe prietena mamei",
    [
-    "mă joc cu telefonul",
+    "mă joc cu telefonul până pleacă mama",
     "trag de mama să plecăm",
     "tac și mă uit în jos"
    ],
@@ -1012,7 +1012,7 @@
    "Când salutăm o persoană mare, putem adăuga:",
    "doamnă sau domnule",
    [
-    "frate sau măi",
+    "frate sau măi, ca la colegi",
     "tu sau hei",
     "fată sau băiete"
    ],
@@ -1248,7 +1248,7 @@
    "Care este greșeala: „Bună seara, doamna învățătoare!” spus la ora 8 dimineața?",
    "salutul nu se potrivește cu momentul zilei",
    [
-    "nu trebuia spus cuvântul „doamna”",
+    "nu trebuia spus deloc cuvântul „doamna”",
     "nu trebuia salutată doamna învățătoare",
     "nu există nicio greșeală în salut"
    ],
@@ -1259,7 +1259,7 @@
    "Care este greșeala: „Salut, frate!” spus directorului școlii?",
    "salutul e prea familiar pentru un om mare",
    [
-    "e un salut mult prea politicos",
+    "e un salut mult prea politicos pentru director",
     "directorul școlii nu se salută niciodată",
     "nu e nicio greșeală, e un salut bun"
    ],
@@ -1315,7 +1315,7 @@
    "Sunt Ilie, am 7 ani, sunt în clasa I.",
    [
     "Sunt Ilie și îmi place mult mingea.",
-    "Am 7 ani și am un cățel negru.",
+    "Am 7 ani și am un cățel negru, pe Rex.",
     "Sunt în clasa I și am o soră mică."
    ],
    "Doar prima are toate cele trei informații.",
@@ -1347,7 +1347,7 @@
    "Cine vorbește corect când îl prezintă pe Luca doamnei învățătoare?",
    "Doamna învățătoare, el este Luca, vărul meu.",
    [
-    "Luca, ea este o doamnă de la școala mea.",
+    "Luca, ea este o doamnă de la școala mea, cea nouă.",
     "Doamna învățătoare, ea este Luca, vara mea.",
     "Luca, pleacă de aici, vine doamna!"
    ],
@@ -1468,7 +1468,7 @@
    "Care propoziție are o informație despre familie?",
    "Locuiesc cu mama, tata și fratele meu.",
    [
-    "Colegul meu de bancă se numește Dan.",
+    "Colegul meu de bancă se numește Dan Ionescu.",
     "Sunt în clasa I la școala din sat.",
     "Îmi place să cânt la chitară."
    ],
@@ -1479,7 +1479,7 @@
    "Care propoziție are o informație despre activitatea preferată?",
    "Sâmbăta merg cu plăcere la înot.",
    [
-    "Sunt în clasa I la școala nouă.",
+    "Sunt în clasa I la școala cea nouă.",
     "Am 7 ani și locuiesc la bloc.",
     "Bunica mea se numește Ana."
    ],
@@ -1556,7 +1556,7 @@
    "Luca o salută pe doamna învățătoare cu „Pa!” la plecare. Ce era mai potrivit?",
    "La revedere, doamna învățătoare!",
    [
-    "Noapte bună, fată, la revedere!",
+    "Noapte bună, fată, la revedere, pa-pa!",
     "Salut, frate, pa-pa!",
     "Bună dimineața, ne vedem!"
    ],
@@ -1578,7 +1578,7 @@
    "Ce spune corect un copil care se prezintă la un concurs?",
    "Mă numesc Ioan, am 8 ani și sunt în clasa I.",
    [
-    "El este Ioan, are 8 ani și e în clasa I.",
+    "El este Ioan, are 8 ani și e în clasa I, la noi.",
     "Ea este Ioan, în clasa I.",
     "Ioan, vino aici la concurs!"
    ],
@@ -1677,7 +1677,7 @@
    "Ce faci dacă uiți numele unui coleg nou?",
    "îl întreb politicos: „Cum te numești?”",
    [
-    "îl strig „Hei, tu de acolo!”",
+    "îl strig „Hei, tu de acolo, cum te cheamă?”",
     "nu mai vorbesc deloc cu el",
     "îi dau alt nume, inventat de mine"
    ],
@@ -1688,7 +1688,7 @@
    "Care pereche salut–moment este corectă?",
    "„Noapte bună!” – la culcare",
    [
-    "„Bună dimineața!” – seara",
+    "„Bună dimineața!” – seara, la cină",
     "„Bună seara!” – dimineața",
     "„Noapte bună!” – la prânz"
    ],
@@ -1757,7 +1757,7 @@
    "Care propoziție are două informații despre copil?",
    "Mă numesc Paula și am 7 ani.",
    [
-    "Mă numesc Paula Ionescu.",
+    "Mă numesc Paula Ionescu, așa mă cheamă.",
     "Am 7 ani, de ieri.",
     "Bună, eu sunt Paula!"
    ],

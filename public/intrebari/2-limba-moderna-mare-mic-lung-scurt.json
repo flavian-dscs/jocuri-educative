@@ -1,0 +1,1808 @@
+{
+ "id": "2-limba-moderna-mare-mic-lung-scurt",
+ "titlu": "Mare sau mic? Lung, scurt, înalt, scund",
+ "clasa": 2,
+ "materie": "limba-moderna",
+ "usor": [
+  [
+   "Ce înseamnă „big”?",
+   "mare",
+   [
+    "mic",
+    "lung",
+    "înalt"
+   ],
+   "Big = mare.",
+   "🐘"
+  ],
+  [
+   "Ce înseamnă „small”?",
+   "mic",
+   [
+    "mare",
+    "scurt",
+    "lung"
+   ],
+   "Small = mic.",
+   "🐭"
+  ],
+  [
+   "Ce înseamnă „long”?",
+   "lung",
+   [
+    "scurt",
+    "mare",
+    "înalt"
+   ],
+   "Long = lung.",
+   "📏"
+  ],
+  [
+   "Ce înseamnă „tall”?",
+   "înalt",
+   [
+    "scund",
+    "mic",
+    "lung"
+   ],
+   "Tall = înalt.",
+   "🦒"
+  ],
+  [
+   "Cum spui „mare” în engleză?",
+   "big",
+   [
+    "small",
+    "long",
+    "tall"
+   ],
+   "Mare = big.",
+   "🐘"
+  ],
+  [
+   "Cum spui „mic” în engleză?",
+   "small",
+   [
+    "big",
+    "short",
+    "tall"
+   ],
+   "Mic = small.",
+   "🐭"
+  ],
+  [
+   "Cum spui „lung” în engleză?",
+   "long",
+   [
+    "short",
+    "big",
+    "tall"
+   ],
+   "Lung = long.",
+   "📏"
+  ],
+  [
+   "Cum spui „înalt” în engleză?",
+   "tall",
+   [
+    "short",
+    "small",
+    "long"
+   ],
+   "Înalt = tall.",
+   "🦒"
+  ],
+  [
+   "Cum spui „scurt” în engleză?",
+   "short",
+   [
+    "long",
+    "small",
+    "tall"
+   ],
+   "Scurt = short.",
+   "✏️"
+  ],
+  [
+   "Elefantul e mare. The elephant is…",
+   "big",
+   [
+    "small",
+    "short",
+    "long"
+   ],
+   "Mare = big.",
+   "🐘"
+  ],
+  [
+   "Șoricelul e mic. The mouse is…",
+   "small",
+   [
+    "big",
+    "tall",
+    "long"
+   ],
+   "Mic = small.",
+   "🐭"
+  ],
+  [
+   "Girafa e înaltă. The giraffe is…",
+   "tall",
+   [
+    "short",
+    "small",
+    "big"
+   ],
+   "Înalt = tall.",
+   "🦒"
+  ],
+  [
+   "Creionul nou e lung. This pencil is…",
+   "long",
+   [
+    "short",
+    "small",
+    "tall"
+   ],
+   "Lung = long.",
+   "✏️"
+  ],
+  [
+   "Creionul vechi e scurt. This pencil is…",
+   "short",
+   [
+    "long",
+    "big",
+    "tall"
+   ],
+   "Scurt = short.",
+   "✏️"
+  ],
+  [
+   "„The elephant is big” înseamnă…",
+   "Elefantul e mare.",
+   [
+    "Elefantul e mic.",
+    "Șoricelul e mare.",
+    "Elefantul e înalt."
+   ],
+   "Big = mare.",
+   "🐘"
+  ],
+  [
+   "„The mouse is small” înseamnă…",
+   "Șoricelul e mic.",
+   [
+    "Șoricelul e mare.",
+    "Pisica e mică.",
+    "Șoricelul e scurt."
+   ],
+   "Small = mic.",
+   "🐭"
+  ],
+  [
+   "„The giraffe is tall” înseamnă…",
+   "Girafa e înaltă.",
+   [
+    "Girafa e scundă.",
+    "Girafa e mică.",
+    "Elefantul e înalt."
+   ],
+   "Tall = înalt.",
+   "🦒"
+  ],
+  [
+   "„Dad is tall” înseamnă…",
+   "Tata e înalt.",
+   [
+    "Tata e scund.",
+    "Tata e mare.",
+    "Mama e înaltă."
+   ],
+   "Dad = tata; tall = înalt.",
+   "👨"
+  ],
+  [
+   "„The boy is short” înseamnă…",
+   "Băiatul e scund.",
+   [
+    "Băiatul e înalt.",
+    "Băiatul e lung.",
+    "Fata e scundă."
+   ],
+   "Pentru oameni, short = scund.",
+   "👦"
+  ],
+  [
+   "Ce înseamnă „elephant”?",
+   "elefant",
+   [
+    "girafă",
+    "șoarece",
+    "leu"
+   ],
+   "Elephant = elefant.",
+   "🐘"
+  ],
+  [
+   "Ce înseamnă „mouse”?",
+   "șoarece",
+   [
+    "pisică",
+    "casă",
+    "elefant"
+   ],
+   "Mouse = șoarece.",
+   "🐭"
+  ],
+  [
+   "Ce înseamnă „giraffe”?",
+   "girafă",
+   [
+    "elefant",
+    "zebră",
+    "maimuță"
+   ],
+   "Giraffe = girafă.",
+   "🦒"
+  ],
+  [
+   "Contrariul lui „big” este…",
+   "small",
+   [
+    "tall",
+    "long",
+    "short"
+   ],
+   "Mare ↔ mic.",
+   "↔️"
+  ],
+  [
+   "Contrariul lui „small” este…",
+   "big",
+   [
+    "short",
+    "long",
+    "tall"
+   ],
+   "Mic ↔ mare.",
+   "↔️"
+  ],
+  [
+   "Contrariul lui „long” este…",
+   "short",
+   [
+    "small",
+    "big",
+    "tall"
+   ],
+   "Lung ↔ scurt.",
+   "↔️"
+  ],
+  [
+   "Contrariul lui „tall” este…",
+   "short",
+   [
+    "small",
+    "long",
+    "big"
+   ],
+   "Înalt ↔ scund (short).",
+   "↔️"
+  ],
+  [
+   "„Big” înseamnă mare.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Big = mare.",
+   "🐘"
+  ],
+  [
+   "„Small” înseamnă lung.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Small = mic.",
+   "🐭"
+  ],
+  [
+   "„Short” poate însemna scurt sau scund.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Lucruri: scurt; oameni: scund.",
+   "✏️"
+  ],
+  [
+   "„Tall” înseamnă mic.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Tall = înalt.",
+   "🦒"
+  ],
+  [
+   "Care animal e „big”?",
+   "elefantul",
+   [
+    "șoricelul",
+    "furnica",
+    "buburuza"
+   ],
+   "Elefantul e foarte mare.",
+   "🐘"
+  ],
+  [
+   "Care animal e „small”?",
+   "șoricelul",
+   [
+    "elefantul",
+    "girafa",
+    "ursul"
+   ],
+   "Șoricelul e mic.",
+   "🐭"
+  ],
+  [
+   "Care animal e „tall”?",
+   "girafa",
+   [
+    "șoricelul",
+    "melcul",
+    "broasca"
+   ],
+   "Girafa are gâtul lung și e înaltă.",
+   "🦒"
+  ],
+  [
+   "Ce cuvânt potrivești cu 🐘?",
+   "big",
+   [
+    "small",
+    "short",
+    "long"
+   ],
+   "Elefantul e mare.",
+   "🐘"
+  ],
+  [
+   "Ce cuvânt potrivești cu 🐭?",
+   "small",
+   [
+    "big",
+    "tall",
+    "long"
+   ],
+   "Șoricelul e mic.",
+   "🐭"
+  ],
+  [
+   "Ce cuvânt potrivești cu 🦒?",
+   "tall",
+   [
+    "short",
+    "small",
+    "long"
+   ],
+   "Girafa e înaltă.",
+   "🦒"
+  ],
+  [
+   "Ce cuvânt potrivești cu ▬▬▬▬▬▬▬▬▶?",
+   "long",
+   [
+    "short",
+    "small",
+    "tall"
+   ],
+   "Linia e lungă.",
+   "📏"
+  ],
+  [
+   "Ce cuvânt potrivești cu ▬▶?",
+   "short",
+   [
+    "long",
+    "big",
+    "tall"
+   ],
+   "Linia e scurtă.",
+   "📏"
+  ],
+  [
+   "Ce înseamnă „Big or small?”?",
+   "Mare sau mic?",
+   [
+    "Lung sau scurt?",
+    "Înalt sau scund?",
+    "Mic sau scurt?"
+   ],
+   "Big or small = mare sau mic.",
+   "❓"
+  ],
+  [
+   "Ce înseamnă „or”?",
+   "sau",
+   [
+    "și",
+    "nu",
+    "dar"
+   ],
+   "Big or small? = mare sau mic?",
+   "❓"
+  ],
+  [
+   "Cum spui „Elefantul e mare”?",
+   "The elephant is big.",
+   [
+    "The elephant is small.",
+    "The mouse is big.",
+    "The elephant is tall."
+   ],
+   "Big = mare.",
+   "🐘"
+  ],
+  [
+   "Cum spui „Șoricelul e mic”?",
+   "The mouse is small.",
+   [
+    "The mouse is big.",
+    "The mouse is short.",
+    "The cat is small."
+   ],
+   "Small = mic.",
+   "🐭"
+  ],
+  [
+   "Cum spui „Girafa e înaltă”?",
+   "The giraffe is tall.",
+   [
+    "The giraffe is short.",
+    "The giraffe is long.",
+    "The giraffe is small."
+   ],
+   "Tall = înalt.",
+   "🦒"
+  ],
+  [
+   "Cum spui „Tata e înalt”?",
+   "Dad is tall.",
+   [
+    "Dad is short.",
+    "Dad is long.",
+    "Mum is tall."
+   ],
+   "Tall = înalt.",
+   "👨"
+  ],
+  [
+   "Cum spui „Băiatul e scund”?",
+   "The boy is short.",
+   [
+    "The boy is tall.",
+    "The boy is small.",
+    "The boy is long."
+   ],
+   "Pentru oameni: short = scund.",
+   "👦"
+  ],
+  [
+   "Un creion „short” este…",
+   "scurt",
+   [
+    "lung",
+    "înalt",
+    "mare"
+   ],
+   "Pentru lucruri: short = scurt.",
+   "✏️"
+  ],
+  [
+   "Un copil „short” este…",
+   "scund",
+   [
+    "înalt",
+    "lung",
+    "mare"
+   ],
+   "Pentru oameni: short = scund.",
+   "👦"
+  ],
+  [
+   "Un copac „tall” este…",
+   "înalt",
+   [
+    "scund",
+    "scurt",
+    "mic"
+   ],
+   "Tall = înalt.",
+   "🌳"
+  ],
+  [
+   "O minge „big” este…",
+   "mare",
+   [
+    "mică",
+    "lungă",
+    "înaltă"
+   ],
+   "Big = mare.",
+   "⚽"
+  ],
+  [
+   "O minge „small” este…",
+   "mică",
+   [
+    "mare",
+    "scurtă",
+    "înaltă"
+   ],
+   "Small = mic.",
+   "⚽"
+  ],
+  [
+   "Un șarpe „long” este…",
+   "lung",
+   [
+    "scurt",
+    "scund",
+    "mic"
+   ],
+   "Long = lung.",
+   "🐍"
+  ],
+  [
+   "Feni spune: „The elephant is big!” Are dreptate?",
+   "da",
+   [
+    "nu"
+   ],
+   "Elefantul este mare.",
+   "🐘"
+  ],
+  [
+   "Feni spune: „The mouse is big!” Are dreptate?",
+   "nu",
+   [
+    "da"
+   ],
+   "Șoricelul este mic: small.",
+   "🐭"
+  ],
+  [
+   "Ce cuvânt lipsește? „The elephant is ___.” (mare)",
+   "big",
+   [
+    "small",
+    "tall",
+    "long"
+   ],
+   "Mare = big.",
+   "🐘"
+  ],
+  [
+   "Ce cuvânt lipsește? „The mouse is ___.” (mic)",
+   "small",
+   [
+    "big",
+    "long",
+    "short"
+   ],
+   "Mic = small.",
+   "🐭"
+  ],
+  [
+   "Ce cuvânt lipsește? „This pencil is ___.” (lung)",
+   "long",
+   [
+    "short",
+    "tall",
+    "big"
+   ],
+   "Lung = long.",
+   "✏️"
+  ]
+ ],
+ "normal": [
+  [
+   "Ce înseamnă „The snake is long”?",
+   "Șarpele e lung.",
+   [
+    "Șarpele e scurt.",
+    "Șarpele e mare.",
+    "Șarpele e mic."
+   ],
+   "Snake = șarpe; long = lung.",
+   "🐍"
+  ],
+  [
+   "Ce înseamnă „The tree is tall”?",
+   "Copacul e înalt.",
+   [
+    "Copacul e scund.",
+    "Copacul e mare.",
+    "Copacul e lung."
+   ],
+   "Tall = înalt.",
+   "🌳"
+  ],
+  [
+   "Ce înseamnă „My ruler is short”?",
+   "Rigla mea e scurtă.",
+   [
+    "Rigla mea e lungă.",
+    "Rigla mea e mică.",
+    "Creionul meu e scurt."
+   ],
+   "Ruler = riglă; short = scurt.",
+   "📏"
+  ],
+  [
+   "Ce înseamnă „The house is small”?",
+   "Casa e mică.",
+   [
+    "Casa e mare.",
+    "Casa e scundă.",
+    "Șoarecele e mic."
+   ],
+   "Small = mic.",
+   "🏠"
+  ],
+  [
+   "Ce înseamnă „Granny is short”?",
+   "Bunica e scundă.",
+   [
+    "Bunica e înaltă.",
+    "Bunica e scurtă.",
+    "Bunica e mică."
+   ],
+   "Pentru oameni, short = scund.",
+   "👵"
+  ],
+  [
+   "Cum spui „Copacul e înalt”?",
+   "The tree is tall.",
+   [
+    "The tree is long.",
+    "The tree is short.",
+    "The tree is big."
+   ],
+   "Pentru copaci: tall.",
+   "🌳"
+  ],
+  [
+   "Cum spui „Șarpele e lung”?",
+   "The snake is long.",
+   [
+    "The snake is tall.",
+    "The snake is short.",
+    "The snake is big."
+   ],
+   "Long = lung.",
+   "🐍"
+  ],
+  [
+   "Cum spui „Mingea e mică”?",
+   "The ball is small.",
+   [
+    "The ball is big.",
+    "The ball is short.",
+    "The ball is tall."
+   ],
+   "Small = mic.",
+   "⚽"
+  ],
+  [
+   "Cum spui „Casa e mare”?",
+   "The house is big.",
+   [
+    "The house is small.",
+    "The house is long.",
+    "The mouse is big."
+   ],
+   "Big = mare.",
+   "🏠"
+  ],
+  [
+   "Cum spui „Rigla e lungă”?",
+   "The ruler is long.",
+   [
+    "The ruler is short.",
+    "The ruler is tall.",
+    "The pencil is long."
+   ],
+   "Long = lung.",
+   "📏"
+  ],
+  [
+   "Cum spui „Fata e înaltă”?",
+   "The girl is tall.",
+   [
+    "The girl is short.",
+    "The girl is long.",
+    "The boy is tall."
+   ],
+   "Tall = înalt.",
+   "👧"
+  ],
+  [
+   "Cum spui „Bunicul e scund”?",
+   "Grandpa is short.",
+   [
+    "Grandpa is tall.",
+    "Grandpa is small.",
+    "Granny is short."
+   ],
+   "Short = scund (oameni).",
+   "👴"
+  ],
+  [
+   "Ce cuvânt folosim pentru un om înalt?",
+   "tall",
+   [
+    "long",
+    "big",
+    "short"
+   ],
+   "Pentru oameni înalți spunem tall.",
+   "🧍"
+  ],
+  [
+   "Care cuvânt NU e potrivit pentru o riglă?",
+   "tall",
+   [
+    "long",
+    "short",
+    "big"
+   ],
+   "Rigla e lungă sau scurtă, nu înaltă.",
+   "📏"
+  ],
+  [
+   "Care cuvânt NU e potrivit pentru tata?",
+   "long",
+   [
+    "tall",
+    "short",
+    "big"
+   ],
+   "Tata e înalt sau scund, nu „lung”.",
+   "👨"
+  ],
+  [
+   "În „The boy is short”, „short” înseamnă…",
+   "scund",
+   [
+    "scurt",
+    "mic",
+    "lung"
+   ],
+   "Pentru oameni: scund.",
+   "👦"
+  ],
+  [
+   "În „The pencil is short”, „short” înseamnă…",
+   "scurt",
+   [
+    "scund",
+    "mic",
+    "înalt"
+   ],
+   "Pentru lucruri: scurt.",
+   "✏️"
+  ],
+  [
+   "În „The rope is short”, „short” înseamnă…",
+   "scurt",
+   [
+    "scund",
+    "înalt",
+    "mare"
+   ],
+   "Rope = frânghie, deci scurtă.",
+   "🪢"
+  ],
+  [
+   "În „Ana is short”, „short” înseamnă…",
+   "scundă",
+   [
+    "scurtă",
+    "mică",
+    "lungă"
+   ],
+   "Ana este om: scundă.",
+   "👧"
+  ],
+  [
+   "Perechea de contrarii corectă este…",
+   "big – small",
+   [
+    "big – tall",
+    "long – small",
+    "tall – long"
+   ],
+   "Mare ↔ mic.",
+   "↔️"
+  ],
+  [
+   "Perechea de contrarii corectă este…",
+   "long – short",
+   [
+    "long – small",
+    "tall – big",
+    "short – small"
+   ],
+   "Lung ↔ scurt.",
+   "↔️"
+  ],
+  [
+   "Perechea de contrarii corectă este…",
+   "tall – short",
+   [
+    "tall – long",
+    "big – long",
+    "short – long"
+   ],
+   "Înalt ↔ scund.",
+   "↔️"
+  ],
+  [
+   "Care propoziție e corectă pentru 🐘 și 🐭?",
+   "The elephant is big. The mouse is small.",
+   [
+    "The elephant is small. The mouse is big.",
+    "The elephant is tall. The mouse is long.",
+    "The elephant is big. The mouse is big."
+   ],
+   "Elefantul mare, șoricelul mic.",
+   "🐘"
+  ],
+  [
+   "Care propoziție e corectă pentru 👨 și 👦?",
+   "Dad is tall. The boy is short.",
+   [
+    "Dad is short. The boy is tall.",
+    "Dad is long. The boy is small.",
+    "Dad is tall. The boy is long."
+   ],
+   "Tata înalt, băiatul scund.",
+   "👨"
+  ],
+  [
+   "Care propoziție e corectă pentru ▬▬▬▬▶ și ▬▶?",
+   "The first line is long. The second is short.",
+   [
+    "The first line is short. The second is long.",
+    "The first line is tall. The second is small.",
+    "Both lines are long."
+   ],
+   "Prima e lungă, a doua scurtă.",
+   "📏"
+  ],
+  [
+   "Ce cuvânt lipsește? „The giraffe is ___.” (înaltă)",
+   "tall",
+   [
+    "long",
+    "big",
+    "short"
+   ],
+   "Înalt = tall.",
+   "🦒"
+  ],
+  [
+   "Ce cuvânt lipsește? „The boy is ___.” (scund)",
+   "short",
+   [
+    "small",
+    "long",
+    "tall"
+   ],
+   "Pentru oameni: short.",
+   "👦"
+  ],
+  [
+   "Ce cuvânt lipsește? „The snake is ___.” (lung)",
+   "long",
+   [
+    "tall",
+    "big",
+    "short"
+   ],
+   "Lung = long.",
+   "🐍"
+  ],
+  [
+   "Ce cuvânt lipsește? „The ant is ___.” (mică)",
+   "small",
+   [
+    "short",
+    "big",
+    "long"
+   ],
+   "Mic = small; ant = furnică.",
+   "🐜"
+  ],
+  [
+   "Ce cuvânt lipsește? „The whale is ___.” (mare)",
+   "big",
+   [
+    "small",
+    "tall",
+    "long"
+   ],
+   "Whale = balenă: e mare.",
+   "🐋"
+  ],
+  [
+   "Ce înseamnă „ant”?",
+   "furnică",
+   [
+    "albină",
+    "elefant",
+    "melc"
+   ],
+   "Ant = furnică.",
+   "🐜"
+  ],
+  [
+   "Ce înseamnă „snake”?",
+   "șarpe",
+   [
+    "melc",
+    "pește",
+    "șoarece"
+   ],
+   "Snake = șarpe.",
+   "🐍"
+  ],
+  [
+   "Ce înseamnă „ruler”?",
+   "riglă",
+   [
+    "creion",
+    "gumă",
+    "caiet"
+   ],
+   "Ruler = riglă.",
+   "📏"
+  ],
+  [
+   "Ce înseamnă „hair”?",
+   "păr",
+   [
+    "ureche",
+    "mână",
+    "cap"
+   ],
+   "Hair = păr (de pe cap).",
+   "💇"
+  ],
+  [
+   "Fata are părul lung. „Her hair is…”",
+   "long",
+   [
+    "tall",
+    "big",
+    "short"
+   ],
+   "Păr lung = long hair.",
+   "👧"
+  ],
+  [
+   "Băiatul are părul scurt. „His hair is…”",
+   "short",
+   [
+    "small",
+    "long",
+    "tall"
+   ],
+   "Păr scurt = short hair.",
+   "👦"
+  ],
+  [
+   "Ce înseamnă „a big dog”?",
+   "un câine mare",
+   [
+    "un câine mic",
+    "o pisică mare",
+    "un câine înalt"
+   ],
+   "Big = mare.",
+   "🐶"
+  ],
+  [
+   "Ce înseamnă „a small cat”?",
+   "o pisică mică",
+   [
+    "o pisică mare",
+    "un câine mic",
+    "o pisică scurtă"
+   ],
+   "Small = mic.",
+   "🐱"
+  ],
+  [
+   "Ce înseamnă „a long train”?",
+   "un tren lung",
+   [
+    "un tren scurt",
+    "un tren mare",
+    "un autobuz lung"
+   ],
+   "Long = lung; train = tren.",
+   "🚆"
+  ],
+  [
+   "Ce înseamnă „a tall man”?",
+   "un om înalt",
+   [
+    "un om scund",
+    "un om mare",
+    "un copac înalt"
+   ],
+   "Tall = înalt.",
+   "🧍"
+  ],
+  [
+   "Cum spui „un creion scurt”?",
+   "a short pencil",
+   [
+    "a small pencil",
+    "a long pencil",
+    "a tall pencil"
+   ],
+   "Scurt = short.",
+   "✏️"
+  ],
+  [
+   "Cum spui „un elefant mare”?",
+   "a big elephant",
+   [
+    "a small elephant",
+    "a tall elephant",
+    "a long elephant"
+   ],
+   "Mare = big.",
+   "🐘"
+  ],
+  [
+   "Cum spui „un copac înalt”?",
+   "a tall tree",
+   [
+    "a long tree",
+    "a short tree",
+    "a small tree"
+   ],
+   "Înalt = tall.",
+   "🌳"
+  ],
+  [
+   "„The giraffe is short.” Este adevărat?",
+   "nu",
+   [
+    "da"
+   ],
+   "Girafa este înaltă: tall.",
+   "🦒"
+  ],
+  [
+   "„The elephant is small.” Este adevărat?",
+   "nu",
+   [
+    "da"
+   ],
+   "Elefantul este mare: big.",
+   "🐘"
+  ],
+  [
+   "„The ant is small.” Este adevărat?",
+   "da",
+   [
+    "nu"
+   ],
+   "Furnica este mică.",
+   "🐜"
+  ],
+  [
+   "„A snake is long.” Este adevărat?",
+   "da",
+   [
+    "nu"
+   ],
+   "Șarpele este lung.",
+   "🐍"
+  ],
+  [
+   "„Short” se folosește și pentru creioane, și pentru oameni.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Creion scurt, om scund: short.",
+   "✏️"
+  ],
+  [
+   "Ce animal e „big”?",
+   "ursul",
+   [
+    "furnica",
+    "șoricelul",
+    "buburuza"
+   ],
+   "Ursul e mare.",
+   "🐻"
+  ],
+  [
+   "Ce cuvânt nu se potrivește: big, small, long, mouse?",
+   "mouse",
+   [
+    "big",
+    "small",
+    "long"
+   ],
+   "Mouse e un animal; restul descriu mărimea.",
+   "🐭"
+  ],
+  [
+   "Ce cuvânt nu se potrivește: tall, short, giraffe, long?",
+   "giraffe",
+   [
+    "tall",
+    "short",
+    "long"
+   ],
+   "Giraffe e un animal.",
+   "🦒"
+  ],
+  [
+   "Ce cuvânt nu se potrivește: elephant, mouse, giraffe, big?",
+   "big",
+   [
+    "elephant",
+    "mouse",
+    "giraffe"
+   ],
+   "Big descrie, celelalte sunt animale.",
+   "🐘"
+  ],
+  [
+   "Ce întrebi ca să afli dacă un lucru e mare sau mic?",
+   "Big or small?",
+   [
+    "Long or short?",
+    "Tall or short?",
+    "Where is it?"
+   ],
+   "Big or small? = mare sau mic?",
+   "❓"
+  ],
+  [
+   "Ce întrebi ca să afli dacă o frânghie e lungă sau scurtă?",
+   "Long or short?",
+   [
+    "Big or small?",
+    "Tall or short?",
+    "Who is it?"
+   ],
+   "Long or short? = lungă sau scurtă?",
+   "❓"
+  ],
+  [
+   "„Big or small?” – 🐘. Ce răspunzi?",
+   "Big!",
+   [
+    "Small!",
+    "Short!",
+    "Long!"
+   ],
+   "Elefantul e mare.",
+   "🐘"
+  ],
+  [
+   "„Long or short?” – 🐍. Ce răspunzi?",
+   "Long!",
+   [
+    "Short!",
+    "Small!",
+    "Tall!"
+   ],
+   "Șarpele e lung.",
+   "🐍"
+  ]
+ ],
+ "greu": [
+  [
+   "Care propoziție este corectă?",
+   "The giraffe is tall.",
+   [
+    "The giraffe is long.",
+    "The mouse is tall.",
+    "The elephant is short."
+   ],
+   "Girafa e înaltă: tall.",
+   "🦒"
+  ],
+  [
+   "Care propoziție este corectă?",
+   "My pencil is short.",
+   [
+    "My pencil is tall.",
+    "My pencil is small long.",
+    "My pencil is a short."
+   ],
+   "Creion scurt = short pencil.",
+   "✏️"
+  ],
+  [
+   "Care propoziție este greșită?",
+   "The boy is long.",
+   [
+    "The boy is short.",
+    "The boy is tall.",
+    "The boy is small."
+   ],
+   "Pentru oameni nu spunem long.",
+   "👦"
+  ],
+  [
+   "Care propoziție este greșită?",
+   "The ruler is tall.",
+   [
+    "The ruler is long.",
+    "The ruler is short.",
+    "The ruler is small."
+   ],
+   "Rigla e lungă sau scurtă.",
+   "📏"
+  ],
+  [
+   "Care propoziție este greșită?",
+   "The tree is long.",
+   [
+    "The tree is tall.",
+    "The tree is big.",
+    "The tree is small."
+   ],
+   "Pentru copaci spunem tall.",
+   "🌳"
+  ],
+  [
+   "Ce greșeală are „The giraffe is long”?",
+   "Trebuia „tall”, pentru înălțime.",
+   [
+    "Trebuia „short”.",
+    "Trebuia „small”.",
+    "Nu are nicio greșeală."
+   ],
+   "Girafa e înaltă: tall.",
+   "🦒"
+  ],
+  [
+   "Ce greșeală are „Dad is long”?",
+   "Trebuia „tall”: tata e înalt.",
+   [
+    "Trebuia „small”.",
+    "Trebuia „big”.",
+    "Nu are nicio greșeală."
+   ],
+   "Pentru oameni: tall/short.",
+   "👨"
+  ],
+  [
+   "Ce greșeală are „The mouse is big”?",
+   "Trebuia „small”: șoarecele e mic.",
+   [
+    "Trebuia „tall”.",
+    "Trebuia „long”.",
+    "Nu are nicio greșeală."
+   ],
+   "Mouse = small.",
+   "🐭"
+  ],
+  [
+   "Tom e mai înalt decât Dan. Ce spunem despre Dan?",
+   "Dan is short.",
+   [
+    "Dan is tall.",
+    "Dan is long.",
+    "Dan is big."
+   ],
+   "Cel mai mic de înălțime e scund.",
+   "👦"
+  ],
+  [
+   "Creionul roșu e mai lung decât cel albastru. Cum e cel albastru?",
+   "short",
+   [
+    "long",
+    "tall",
+    "big"
+   ],
+   "Mai puțin lung = scurt.",
+   "✏️"
+  ],
+  [
+   "Elefantul e mai mare decât câinele. Cum e câinele, lângă elefant?",
+   "small",
+   [
+    "big",
+    "tall",
+    "long"
+   ],
+   "Lângă elefant, câinele e mic.",
+   "🐶"
+  ],
+  [
+   "Ce cuvânt descrie și un creion, și un om?",
+   "short",
+   [
+    "long",
+    "tall",
+    "big"
+   ],
+   "Short: creion scurt, om scund.",
+   "🤔"
+  ],
+  [
+   "Ce cuvânt descrie un om, un copac și o girafă?",
+   "tall",
+   [
+    "long",
+    "small",
+    "short pencil"
+   ],
+   "Toate pot fi înalte.",
+   "🌳"
+  ],
+  [
+   "Ce cuvânt descrie un șarpe, o frânghie și un tren?",
+   "long",
+   [
+    "tall",
+    "big",
+    "small"
+   ],
+   "Toate pot fi lungi.",
+   "🐍"
+  ],
+  [
+   "Ce cuvânt descrie o furnică, un șoricel și o buburuză?",
+   "small",
+   [
+    "big",
+    "tall",
+    "long"
+   ],
+   "Toate sunt mici.",
+   "🐜"
+  ],
+  [
+   "Ce cuvânt descrie un elefant, o balenă și o casă?",
+   "big",
+   [
+    "small",
+    "short",
+    "long"
+   ],
+   "Toate sunt mari.",
+   "🐘"
+  ],
+  [
+   "„The elephant is big. The mouse is ___.”",
+   "small",
+   [
+    "big",
+    "tall",
+    "long"
+   ],
+   "Contrariul lui big.",
+   "🐭"
+  ],
+  [
+   "„Dad is tall. The boy is ___.”",
+   "short",
+   [
+    "small",
+    "long",
+    "big"
+   ],
+   "Contrariul lui tall pentru oameni.",
+   "👦"
+  ],
+  [
+   "„This pencil is long. That pencil is ___.”",
+   "short",
+   [
+    "small",
+    "tall",
+    "big"
+   ],
+   "Contrariul lui long.",
+   "✏️"
+  ],
+  [
+   "„The house is small. The castle is ___.”",
+   "big",
+   [
+    "tall",
+    "long",
+    "short"
+   ],
+   "Castelul e mare.",
+   "🏰"
+  ],
+  [
+   "Traduce: „Girafa e înaltă, iar șoricelul e mic.”",
+   "The giraffe is tall and the mouse is small.",
+   [
+    "The giraffe is short and the mouse is big.",
+    "The giraffe is long and the mouse is short.",
+    "The mouse is tall and the giraffe is small."
+   ],
+   "Tall = înalt; small = mic.",
+   "🦒"
+  ],
+  [
+   "Traduce: „Rigla e lungă, iar creionul e scurt.”",
+   "The ruler is long and the pencil is short.",
+   [
+    "The ruler is short and the pencil is long.",
+    "The ruler is tall and the pencil is small.",
+    "The pencil is long and the ruler is short."
+   ],
+   "Long = lung; short = scurt.",
+   "📏"
+  ],
+  [
+   "Traduce: „Tata e înalt, iar eu sunt scund.”",
+   "Dad is tall and I am short.",
+   [
+    "Dad is short and I am tall.",
+    "Dad is long and I am small.",
+    "Dad is big and I am long."
+   ],
+   "Pentru oameni: tall/short.",
+   "👨"
+  ],
+  [
+   "Ce înseamnă „The elephant is big and the mouse is small”?",
+   "Elefantul e mare, iar șoricelul e mic.",
+   [
+    "Elefantul e mic, iar șoricelul e mare.",
+    "Elefantul e înalt, iar șoricelul e scurt.",
+    "Elefantul și șoricelul sunt mari."
+   ],
+   "Big = mare; small = mic.",
+   "🐘"
+  ],
+  [
+   "Ce înseamnă „My sister is tall, but I am short”?",
+   "Sora mea e înaltă, dar eu sunt scund.",
+   [
+    "Sora mea e scundă, dar eu sunt înalt.",
+    "Sora mea e mare, dar eu sunt mic.",
+    "Fratele meu e înalt, iar eu sunt scund."
+   ],
+   "Tall = înalt; short = scund.",
+   "👧"
+  ],
+  [
+   "Ce înseamnă „but”?",
+   "dar",
+   [
+    "și",
+    "sau",
+    "nu"
+   ],
+   "But = dar.",
+   "❓"
+  ],
+  [
+   "Ce înseamnă „and”?",
+   "și",
+   [
+    "sau",
+    "dar",
+    "nu"
+   ],
+   "And = și.",
+   "➕"
+  ],
+  [
+   "Câte cuvinte despre mărime sunt aici: big, cat, long, tall, dog?",
+   "3",
+   [
+    "2",
+    "4",
+    "5"
+   ],
+   "Big, long, tall descriu mărimea.",
+   "🔢"
+  ],
+  [
+   "Câte animale sunt aici: elephant, big, mouse, giraffe, small?",
+   "3",
+   [
+    "2",
+    "4",
+    "5"
+   ],
+   "Elephant, mouse, giraffe.",
+   "🔢"
+  ],
+  [
+   "Care animal ar spune: „I am tall and my neck is long”?",
+   "girafa",
+   [
+    "elefantul",
+    "șoricelul",
+    "melcul"
+   ],
+   "Girafa e înaltă, cu gâtul lung.",
+   "🦒"
+  ],
+  [
+   "Care animal ar spune: „I am small and I like cheese”?",
+   "șoricelul",
+   [
+    "elefantul",
+    "girafa",
+    "ursul"
+   ],
+   "Șoricelului îi place brânza.",
+   "🐭"
+  ],
+  [
+   "Care animal ar spune: „I am big and I am grey”?",
+   "elefantul",
+   [
+    "șoricelul",
+    "girafa",
+    "buburuza"
+   ],
+   "Elefantul e mare și gri.",
+   "🐘"
+  ],
+  [
+   "Care animal ar spune: „I am long and I have no legs”?",
+   "șarpele",
+   [
+    "girafa",
+    "câinele",
+    "elefantul"
+   ],
+   "Șarpele e lung și nu are picioare.",
+   "🐍"
+  ],
+  [
+   "Ce înseamnă „neck”?",
+   "gât",
+   [
+    "cap",
+    "picior",
+    "coadă"
+   ],
+   "Neck = gât.",
+   "🦒"
+  ],
+  [
+   "Ce înseamnă „The giraffe has a long neck”?",
+   "Girafa are gâtul lung.",
+   [
+    "Girafa are gâtul scurt.",
+    "Girafa e scundă.",
+    "Girafa are coada lungă."
+   ],
+   "Long neck = gât lung.",
+   "🦒"
+  ],
+  [
+   "Ce înseamnă „The rabbit has long ears”?",
+   "Iepurele are urechi lungi.",
+   [
+    "Iepurele are urechi scurte.",
+    "Iepurele e lung.",
+    "Iepurele are picioare lungi."
+   ],
+   "Ears = urechi.",
+   "🐰"
+  ],
+  [
+   "Ce înseamnă „The elephant has big ears”?",
+   "Elefantul are urechi mari.",
+   [
+    "Elefantul are urechi mici.",
+    "Elefantul are trompă mare.",
+    "Elefantul e mic."
+   ],
+   "Big ears = urechi mari.",
+   "🐘"
+  ],
+  [
+   "Cum spui „Iepurele are urechi lungi”?",
+   "The rabbit has long ears.",
+   [
+    "The rabbit has short ears.",
+    "The rabbit is long ears.",
+    "The rabbit has tall ears."
+   ],
+   "Long = lung.",
+   "🐰"
+  ],
+  [
+   "În joc, Feni arată un creion scurt și întreabă „Long or short?” Ce răspunzi?",
+   "Short!",
+   [
+    "Long!",
+    "Small!",
+    "Tall!"
+   ],
+   "Creionul e scurt.",
+   "✏️"
+  ],
+  [
+   "În joc, Feni arată un copac foarte înalt și întreabă „Tall or short?” Ce răspunzi?",
+   "Tall!",
+   [
+    "Short!",
+    "Long!",
+    "Small!"
+   ],
+   "Copacul e înalt.",
+   "🌳"
+  ],
+  [
+   "În joc, Feni arată o furnică și întreabă „Big or small?” Ce răspunzi?",
+   "Small!",
+   [
+    "Big!",
+    "Short!",
+    "Tall!"
+   ],
+   "Furnica e mică.",
+   "🐜"
+  ],
+  [
+   "„Short” are același sens în „short pencil” și „short boy”.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Short pencil = creion scurt; short boy = băiat scund.",
+   "🤔"
+  ],
+  [
+   "„Tall” se folosește pentru oameni și copaci.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Om înalt, copac înalt.",
+   "🌳"
+  ],
+  [
+   "„Long” se folosește pentru oameni înalți.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Pentru oameni spunem tall.",
+   "🧍"
+  ],
+  [
+   "„Big” și „small” sunt contrarii.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Mare ↔ mic.",
+   "↔️"
+  ],
+  [
+   "Ce cuvânt e scris corect?",
+   "small",
+   [
+    "smal",
+    "smoll",
+    "smaal"
+   ],
+   "Mic = small.",
+   "✏️"
+  ],
+  [
+   "Ce cuvânt e scris corect?",
+   "giraffe",
+   [
+    "jiraf",
+    "girafe",
+    "giraf"
+   ],
+   "Girafă = giraffe.",
+   "🦒"
+  ],
+  [
+   "Ce cuvânt e scris corect?",
+   "elephant",
+   [
+    "elefant",
+    "elephent",
+    "elifant"
+   ],
+   "Elefant = elephant.",
+   "🐘"
+  ],
+  [
+   "Ordonează de la mic la mare: elephant, mouse, cat.",
+   "mouse, cat, elephant",
+   [
+    "elephant, cat, mouse",
+    "cat, mouse, elephant",
+    "mouse, elephant, cat"
+   ],
+   "Șoarece < pisică < elefant.",
+   "📊"
+  ],
+  [
+   "Ordonează de la mare la mic: ant, dog, whale.",
+   "whale, dog, ant",
+   [
+    "ant, dog, whale",
+    "dog, whale, ant",
+    "whale, ant, dog"
+   ],
+   "Balenă > câine > furnică.",
+   "📊"
+  ],
+  [
+   "Care e cel mai înalt?",
+   "the giraffe",
+   [
+    "the mouse",
+    "the cat",
+    "the ant"
+   ],
+   "Girafa e cea mai înaltă.",
+   "🦒"
+  ],
+  [
+   "Care e cel mai lung?",
+   "the train",
+   [
+    "the pencil",
+    "the rubber",
+    "the ant"
+   ],
+   "Trenul e cel mai lung.",
+   "🚆"
+  ],
+  [
+   "Descrie-l pe tata: e înalt și are păr scurt.",
+   "He is tall. His hair is short.",
+   [
+    "He is short. His hair is long.",
+    "He is long. His hair is small.",
+    "He is tall. His hair is tall."
+   ],
+   "Tall = înalt; short hair = păr scurt.",
+   "👨"
+  ],
+  [
+   "Descrie-o pe Ana: e scundă și are păr lung.",
+   "She is short. Her hair is long.",
+   [
+    "She is tall. Her hair is short.",
+    "She is long. Her hair is tall.",
+    "She is small. Her hair is big."
+   ],
+   "Short = scund; long = lung.",
+   "👧"
+  ]
+ ]
+}

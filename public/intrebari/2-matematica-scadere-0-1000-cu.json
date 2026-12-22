@@ -31,7 +31,7 @@
     ["620 − 330 = ?","290",["390","310","300"],"La zeci desfacem o sută: 620 − 330 = 290."],
     ["722 − 305 = 417. Facem proba: 417 + 305 = ?","722",["712","732","822"],"Proba scăderii: rezultatul plus numărul scăzut dă numărul de la început, 722."],
     ["La zeci, sus avem 1, iar jos avem 5. Ce facem?","desfacem o sută",["scădem 1 din 5","scriem 0 la zeci","desfacem o zece"],"Din 1 zece nu putem lua 5 zeci, așa că desfacem o sută în 10 zeci."],
-    ["955 − 128 = 827. Facem proba: 827 + 128 = ?","955",["945","965","1055"],"Proba scăderii: rezultatul plus numărul scăzut dă numărul de la început, 955."],
+    ["955 − 128 = 827. Facem proba: 827 + 128 = ?","955",["945","965","956"],"Proba scăderii: rezultatul plus numărul scăzut dă numărul de la început, 955."],
     ["În scăderea 352 − 127, sus la unități avem 2. După ce desfacem o zece, devin…","12 unități",["7 unități","2 zeci","20 de unități"],"Cele 2 unități primesc încă 10: devin 12."],
     ["260 − 190 = ?","70",["170","130","80"],"La zeci desfacem o sută: 260 − 190 = 70."],
     ["În scăderea 622 − 205 desfacem o zece. Câte zeci rămân sus, la 622?","1",["2","3","0"],"Am luat o zece din cele 2, deci rămân 1 zeci."],

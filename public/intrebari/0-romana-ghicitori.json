@@ -59,7 +59,7 @@
    "elefantul",
    [
     "girafa",
-    "ursul"
+    "rinocerul"
    ],
    "Elefantul are trompă.",
    "🎁"
@@ -259,7 +259,7 @@
    "bicicleta",
    [
     "mașina",
-    "trenul"
+    "trotineta"
    ],
    "Bicicleta are pedale.",
    "🎁"
@@ -339,7 +339,7 @@
    "pieptenele",
    [
     "foarfeca",
-    "periuța"
+    "periuța de dinți"
    ],
    "Pieptenele are dinți.",
    "🎁"
@@ -514,7 +514,7 @@
    "șoricelul",
    [
     "câinele",
-    "iepurele"
+    "iepurașul"
    ],
    "Șoricelul fuge de pisică.",
    "🎁"
@@ -585,7 +585,7 @@
    "Are dinți, dar nu mănâncă; taie lemnul. Ce este?",
    "fierăstrăul",
    [
-    "pieptenele",
+    "pieptenele mic",
     "furculița"
    ],
    "Fierăstrăul are dinți și taie.",
@@ -606,7 +606,7 @@
    "trandafirul",
    [
     "ghiocelul",
-    "laleaua"
+    "laleaua roșie"
    ],
    "Trandafirul are spini.",
    "🎁"
@@ -716,7 +716,7 @@
    "bucătarul",
    [
     "doctorul",
-    "poștașul"
+    "poștașul cu geanta"
    ],
    "Bucătarul gătește.",
    "🎁"
@@ -855,7 +855,7 @@
    "E verde pe dinafară, roșu înăuntru, cu semințe negre. Ce este?",
    "pepenele roșu",
    [
-    "castravetele",
+    "castravetele lung",
     "ardeiul"
    ],
    "Pepenele e roșu înăuntru.",
@@ -965,7 +965,7 @@
    "Ține mâncarea rece în bucătărie. Ce este?",
    "frigiderul",
    [
-    "cuptorul",
+    "cuptorul încins",
     "dulapul"
    ],
    "Frigiderul răcește.",
@@ -995,7 +995,7 @@
    "Ce întrebare ne ajută la cutiuța fermecată?",
    "La ce folosește?",
    [
-    "Cum te cheamă?",
+    "Cum te cheamă pe tine?",
     "Ce zi e azi?"
    ],
    "Aflăm la ce folosește.",
@@ -1005,7 +1005,7 @@
    "Ce întrebare ne ajută la cutiuța fermecată?",
    "Ce culoare are?",
    [
-    "Unde e școala?",
+    "Unde e școala noastră?",
     "Cine e mama?"
    ],
    "Culoarea e un indiciu.",
@@ -1211,7 +1211,7 @@
    "Ce întrebare ne ajută să aflăm dacă e o jucărie?",
    "Ne jucăm cu el?",
    [
-    "Se mănâncă?",
+    "Se mănâncă la prânz?",
     "Crește în pom?"
    ],
    "Cu jucăriile ne jucăm.",
@@ -1471,7 +1471,7 @@
    "Ce ghicitoare descrie peștele?",
    "Înoată și are solzi.",
    [
-    "Zboară și are pene.",
+    "Zboară sus și are pene.",
     "Latră și păzește."
    ],
    "Peștele are solzi.",
@@ -1491,7 +1491,7 @@
    "Ce indiciu NU se potrivește cu mingea?",
    "are pagini",
    [
-    "e rotundă",
+    "e rotundă și ușoară",
     "sare"
    ],
    "Mingea nu are pagini.",

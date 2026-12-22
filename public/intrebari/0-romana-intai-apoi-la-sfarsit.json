@@ -119,7 +119,7 @@
    "deschizi ușa",
    [
     "intri",
-    "închizi ușa"
+    "închizi ușa bine"
    ],
    "Întâi deschidem ușa.",
    "🚪"
@@ -129,7 +129,7 @@
    "speli mâinile",
    [
     "mănânci",
-    "strângi masa"
+    "strângi masa toată"
    ],
    "Întâi ne spălăm pe mâini.",
    "🧼"
@@ -298,7 +298,7 @@
    "Ce faci întâi: îți pui geaca sau ieși afară?",
    "îmi pun geaca",
    [
-    "ies afară",
+    "ies afară la joacă",
     "mă dezbrac"
    ],
    "Întâi ne îmbrăcăm.",
@@ -319,7 +319,7 @@
    "aprinzi lumina",
    [
     "citești",
-    "stingi lumina"
+    "stingi lumina din nou"
    ],
    "Întâi aprindem lumina.",
    "💡"
@@ -1121,7 +1121,7 @@
    "găsește un morcov",
    [
     "se plimbă",
-    "îl duce acasă"
+    "îl duce acasă la mama"
    ],
    "Apoi găsește morcovul.",
    "🥕"
@@ -1131,7 +1131,7 @@
    "capra se întoarce",
    [
     "lupul vine",
-    "capra pleacă"
+    "capra pleacă de acasă"
    ],
    "La sfârșit capra se întoarce.",
    "🐐"
@@ -1160,7 +1160,7 @@
    "Purcelușii construiesc casele, apoi vine lupul. Ce e întâi?",
    "construiesc casele",
    [
-    "vine lupul",
+    "vine lupul cel rău",
     "lupul suflă"
    ],
    "Întâi construiesc.",
@@ -1260,7 +1260,7 @@
    "Care e ordinea bună?",
    "ciorapi, pantofi, șireturi legate",
    [
-    "pantofi, ciorapi, șireturi",
+    "pantofi, ciorapi, șireturi legate",
     "șireturi, ciorapi, pantofi"
    ],
    "Ciorapii, pantofii, apoi legăm.",
@@ -1270,7 +1270,7 @@
    "Care e ordinea bună?",
    "scriem, punem în plic, trimitem",
    [
-    "trimitem, scriem, plic",
+    "trimitem, scriem, punem în plic",
     "plic, trimitem, scriem"
    ],
    "Scriem, punem în plic, trimitem.",
@@ -1320,7 +1320,7 @@
    "Ce lipsește la sfârșit? Ne trezim, ne spălăm, ___.",
    "mâncăm micul dejun",
    [
-    "ne culcăm",
+    "ne culcăm înapoi în pat",
     "ne trezim iar"
    ],
    "Apoi micul dejun.",
@@ -1330,8 +1330,8 @@
    "Dacă pui întâi pantofii, apoi ciorapii, ce se întâmplă?",
    "nu poți pune ciorapii",
    [
-    "e foarte bine",
-    "pantofii zboară"
+    "e foarte bine așa",
+    "pantofii zboară pe geam"
    ],
    "Ordinea greșită nu merge.",
    "🧦"

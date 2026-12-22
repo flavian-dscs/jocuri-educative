@@ -8,7 +8,7 @@
    "Ce spune mesajul? 🧒 ➡️ 🏫",
    "Merg la școală.",
    [
-    "Mănânc un măr.",
+    "Mănânc un măr roșu.",
     "Dorm."
    ],
    "Copilul, săgeata și școala: merg la școală.",
@@ -28,7 +28,7 @@
    "Ce spune mesajul? ❌ 🍬",
    "Nu vreau bomboane.",
    [
-    "Vreau bomboane.",
+    "Vreau multe bomboane.",
     "Bomboana e dulce."
    ],
    "Semnul ❌ înseamnă nu.",
@@ -48,8 +48,8 @@
    "Ce spune mesajul? ❤️ ➡️ 👩",
    "Te iubesc, mama!",
    [
-    "Mama doarme.",
-    "Nu e mama."
+    "Mama doarme acum.",
+    "Nu e mama acasă."
    ],
    "Inima și săgeata spre mama.",
    "❤️"
@@ -68,7 +68,7 @@
    "Ce spune mesajul? ❤️ 🐱",
    "Iubesc pisica.",
    [
-    "Pisica fuge.",
+    "Pisica fuge repede.",
     "Nu am pisică."
    ],
    "Inima înseamnă iubesc.",
@@ -78,7 +78,7 @@
    "Ce spune mesajul? ❌ 🥦",
    "Nu vreau broccoli.",
    [
-    "Vreau broccoli.",
+    "Vreau broccoli verde.",
     "Broccoli e verde."
    ],
    "❌ înseamnă nu.",
@@ -98,7 +98,7 @@
    "Ce spune mesajul? ❤️ 🍎",
    "Îmi plac merele.",
    [
-    "Nu vreau mere.",
+    "Nu vreau mere deloc.",
     "Mărul e roșu."
    ],
    "Inima: îmi place.",
@@ -108,7 +108,7 @@
    "Ce spune mesajul? 🧒 🍎 😋",
    "Mănânc un măr gustos.",
    [
-    "Plantez un măr.",
+    "Plantez un măr în grădină.",
     "Nu vreau măr."
    ],
    "Fața mulțumită arată că e gustos.",
@@ -158,7 +158,7 @@
    "Ce arată săgeata ➡️ într-un mesaj?",
    "încotro mergem",
    [
-    "cât e ceasul",
+    "cât e ceasul acum",
     "ce mâncăm"
    ],
    "Săgeata arată direcția.",
@@ -394,7 +394,7 @@
    "Pentru cine faci un mesaj desenat?",
    "pentru cineva drag",
    [
-    "pentru nimeni",
+    "pentru nimeni anume",
     "pentru perete"
    ],
    "Mesajul e pentru cineva drag.",
@@ -404,7 +404,7 @@
    "Ce spune mesajul? 👩 ❤️ 🧒",
    "Mama mă iubește.",
    [
-    "Mama pleacă.",
+    "Mama pleacă la lucru.",
     "Nu am mamă."
    ],
    "Inima între mama și copil.",
@@ -414,7 +414,7 @@
    "Ce spune mesajul? 🧒 ➡️ 🛏️",
    "Merg la culcare.",
    [
-    "Merg la școală.",
+    "Merg la școală azi.",
     "Mănânc."
    ],
    "Patul înseamnă somn.",
@@ -424,7 +424,7 @@
    "Ce spune mesajul? 🧒 ⚽",
    "Mă joc cu mingea.",
    [
-    "Dorm.",
+    "Dorm în patul meu.",
     "Citesc."
    ],
    "Copilul și mingea: joacă.",
@@ -575,7 +575,7 @@
    "Ce spune mesajul? ❌ 🧒 ➡️ 🏫",
    "Nu merg la școală.",
    [
-    "Merg la școală.",
+    "Merg la școală azi.",
     "Iubesc școala."
    ],
    "❌ înseamnă nu.",
@@ -606,7 +606,7 @@
    "Tata merge la magazin.",
    [
     "Tata doarme.",
-    "Tata e la școală."
+    "Tata e la școală cu mine."
    ],
    "Săgeata spre magazin.",
    "👨"
@@ -615,8 +615,8 @@
    "Ce spune mesajul? 👩 ➡️ 🚗",
    "Mama pleacă cu mașina.",
    [
-    "Mama gătește.",
-    "Mama citește."
+    "Mama gătește o supă.",
+    "Mama citește o carte lungă."
    ],
    "Săgeata spre mașină.",
    "👩"
@@ -655,7 +655,7 @@
    "Ce spune mesajul? 🧒 🤒 🛏️",
    "Bolnav, stau în pat.",
    [
-    "Merg la școală.",
+    "Merg la școală vesel.",
     "Mă joc afară."
    ],
    "Fața bolnavă și patul.",
@@ -666,7 +666,7 @@
    "Ne jucăm în parc.",
    [
     "Dormim acasă.",
-    "Citim la școală."
+    "Citim la școală, în clasă."
    ],
    "Doi copii, minge și parc.",
    "👫"
@@ -1327,7 +1327,7 @@
    "Mara desenează ❓ 👩 ➡️ 🏠. Ce întreabă?",
    "Vine mama acasă?",
    [
-    "Mama e bolnavă.",
+    "Mama e bolnavă acasă.",
     "Unde e școala?"
    ],
    "❓ și săgeata spre casă.",
@@ -1367,7 +1367,7 @@
    "Mesajul 🙏 🧸 spune…",
    "Ursulețul, te rog.",
    [
-    "Nu vreau ursuleț.",
+    "Nu vreau ursulețul meu.",
     "Ursulețul doarme."
    ],
    "🙏 înseamnă te rog.",

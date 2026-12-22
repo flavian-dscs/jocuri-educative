@@ -18,7 +18,7 @@
    "Cui lăsăm un bilet?",
    "cuiva care lipsește",
    [
-    "cuiva de lângă noi",
+    "cuiva care stă lângă noi",
     "nimănui"
    ],
    "Biletul e pentru cine nu e lângă noi.",
@@ -28,7 +28,7 @@
    "Cum este mesajul din bilet?",
    "scurt și clar",
    [
-    "foarte lung",
+    "foarte lung și încâlcit",
     "fără înțeles"
    ],
    "Mesajul e scurt și clar.",
@@ -88,7 +88,7 @@
    "Mama nu e acasă și vrei să-i spui ceva. Ce faci?",
    "îi las un bilet",
    [
-    "nu spun nimic",
+    "nu spun nimic nimănui",
     "strig tare"
    ],
    "Un bilet îi spune ce vrem.",
@@ -129,7 +129,7 @@
    "Am plecat la bunica.",
    [
     "Bunica doarme.",
-    "Sunt la școală."
+    "Sunt toată ziua la școală."
    ],
    "Săgeata spre casa bunicii.",
    "🧒"
@@ -168,7 +168,7 @@
    "Citește biletul desenat: 🧒 ➡️ 🏪",
    "Sunt la magazin.",
    [
-    "Sunt la bunica.",
+    "Sunt la bunica acum.",
     "Sunt în pat."
    ],
    "Săgeata spre magazin.",
@@ -188,7 +188,7 @@
    "Ce înseamnă săgeata pe bilet?",
    "unde am plecat",
    [
-    "ce culoare am",
+    "ce culoare îmi place",
     "cât e ceasul"
    ],
    "Săgeata arată încotro.",
@@ -394,7 +394,7 @@
    "Mi-am făcut temele.",
    [
     "Nu am teme.",
-    "Am pierdut cartea."
+    "Am pierdut cartea azi."
    ],
    "Cărțile și semnul bifat.",
    "🧒"
@@ -423,7 +423,7 @@
    "Citește biletul desenat: 🙏 🐱 🍽️",
    "Hrănește pisica.",
    [
-    "Pisica doarme.",
+    "Pisica doarme pe pat.",
     "Nu am pisică."
    ],
    "Te rog, hrănește pisica.",
@@ -623,7 +623,7 @@
    "Ce mai spune un bilet bun?",
    "ce rugăminte avem",
    [
-    "ce vis am avut",
+    "ce vis frumos am avut",
     "toată ziua mea"
    ],
    "Poate spune o rugăminte.",
@@ -633,7 +633,7 @@
    "Ce NU punem într-un bilet?",
    "o poveste lungă",
    [
-    "unde suntem",
+    "unde suntem acum",
     "numele nostru"
    ],
    "Biletul e scurt.",
@@ -664,7 +664,7 @@
    "Sunt la un prieten.",
    [
     "Sunt la școală.",
-    "Sunt singur acasă."
+    "Sunt singur acasă azi."
    ],
    "Săgeata spre casa prietenilor.",
    "👦"
@@ -713,7 +713,7 @@
    "Citește biletul desenat: ❤️ 👩",
    "Te iubesc, mama!",
    [
-    "Mama pleacă.",
+    "Mama pleacă la lucru.",
     "Unde e mama?"
    ],
    "Inima pentru mama.",
@@ -723,8 +723,8 @@
    "Citește biletul desenat: 🧒 ➡️ 👴 🎣",
    "La pescuit cu bunicul.",
    [
-    "Sunt la școală.",
-    "Bunicul doarme."
+    "Sunt la școală azi.",
+    "Bunicul doarme liniștit."
    ],
    "Bunicul și undița.",
    "🧒"
@@ -733,7 +733,7 @@
    "Citește biletul desenat: 🙏 🧸 🛏️",
    "Pune ursulețul în pat.",
    [
-    "Ursulețul e pierdut.",
+    "Ursulețul e pierdut acum.",
     "Nu vreau ursulețul."
    ],
    "🙏, ursulețul și patul.",
@@ -871,7 +871,7 @@
    "De ce lăsăm un bilet?",
    "să nu se îngrijoreze",
    [
-    "să se supere",
+    "să se supere foarte tare",
     "să se piardă"
    ],
    "Mama știe unde suntem.",
@@ -941,7 +941,7 @@
    "Ce desen înseamnă „am plecat la bunica”?",
    "săgeată spre bunica",
    [
-    "inimă și tort",
+    "inimă și tort cu lumânări",
     "pat și lună"
    ],
    "Săgeata spre casa bunicii.",
@@ -1151,7 +1151,7 @@
    "Biletul: „Mama, sunt în parc cu Ana. Ion”. Pentru cine e?",
    "pentru mama",
    [
-    "pentru Ana",
+    "pentru Ana, prietena",
     "pentru Ion"
    ],
    "„Mama” e la început.",
@@ -1171,7 +1171,7 @@
    "Biletul: „Tata, am hrănit pisica. Dan”. Ce a făcut Dan?",
    "a hrănit pisica",
    [
-    "a plecat",
+    "a plecat la școală",
     "a dormit"
    ],
    "Mesajul spune ce a făcut.",
@@ -1231,7 +1231,7 @@
    "Care bilet e cel mai clar?",
    "„Sunt la bunica. Ana”",
    [
-    "„Eu… acolo… poate.”",
+    "„Eu… acolo… poate… mai târziu.”",
     "„Bla bla.”"
    ],
    "Spune clar unde e.",
@@ -1261,7 +1261,7 @@
    "Citește biletul desenat: 🙏 🧺 👕 ➡️ 🧺",
    "Pune hainele la spălat.",
    [
-    "Hainele sunt curate.",
+    "Hainele sunt deja curate.",
     "Nu am haine."
    ],
    "🙏 și hainele spre coș.",
@@ -1281,7 +1281,7 @@
    "Citește biletul desenat: 👧 ➡️ 🎂 👫",
    "Sunt la o petrecere.",
    [
-    "Sunt bolnavă.",
+    "Sunt bolnavă, în pat.",
     "Sunt la școală."
    ],
    "Tortul și prietenii.",
@@ -1301,8 +1301,8 @@
    "Citește biletul desenat: 🧒 🤒 🛏️ 🙏 🍵",
    "Sunt bolnav, vreau ceai.",
    [
-    "Mă joc afară.",
-    "Nu vreau ceai."
+    "Mă joc afară cu mingea.",
+    "Nu vreau ceai, mulțumesc."
    ],
    "Bolnav, pat, te rog ceai.",
    "🧒"
@@ -1311,7 +1311,7 @@
    "Citește biletul desenat: 🐶 ❌ 🍽️ 🙏",
    "Cățelul n-a mâncat, hrănește-l.",
    [
-    "Cățelul e sătul.",
+    "Cățelul e sătul, nu-i da nimic.",
     "Nu am cățel."
    ],
    "❌ la mâncare și 🙏.",
@@ -1461,7 +1461,7 @@
    "De ce e bine să scrii ora pe bilet?",
    "să știe când vii",
    [
-    "să fie lung",
+    "să fie lung și frumos",
     "să fie colorat"
    ],
    "Ora arată când ne întoarcem.",
@@ -1472,7 +1472,7 @@
    "să știe unde ești",
    [
     "să te caute mult",
-    "să se supere"
+    "să se supere pe tine"
    ],
    "Ca familia să nu se îngrijoreze.",
    "🏠"
@@ -1501,7 +1501,7 @@
    "Bunica găsește biletul 🙏 🐱 🍽️. Ce face?",
    "hrănește pisica",
    [
-    "plimbă cățelul",
+    "plimbă cățelul prin parc",
     "udă florile"
    ],
    "Rugămintea e să hrănească pisica.",
@@ -1627,7 +1627,7 @@
    "Biletul desenat îl „citim” cu voce tare împreună. Ce exersăm?",
    "să vorbim clar",
    [
-    "să alergăm",
+    "să alergăm repede",
     "să dormim"
    ],
    "Spunem mesajul cu voce tare.",

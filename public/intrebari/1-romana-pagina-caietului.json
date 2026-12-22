@@ -1,0 +1,1669 @@
+{
+ "id": "1-romana-pagina-caietului",
+ "titlu": "Pagina caietului: data, titlul, alineatul",
+ "clasa": 1,
+ "materie": "romana",
+ "usor": [
+  [
+   "Unde scriem data pe pagina caietului?",
+   "sus, în dreapta",
+   [
+    "jos, în stânga",
+    "la mijlocul paginii",
+    "pe margine"
+   ],
+   "Data stă sus, în partea dreaptă.",
+   "📓"
+  ],
+  [
+   "Ce scriem primul pe pagină?",
+   "data",
+   [
+    "titlul",
+    "textul",
+    "semnătura"
+   ],
+   "Întâi data, apoi titlul, apoi textul."
+  ],
+  [
+   "Ce scriem după dată?",
+   "titlul",
+   [
+    "semnătura",
+    "nimic",
+    "ultimul rând"
+   ],
+   "După dată urmează titlul."
+  ],
+  [
+   "Ce scriem după titlu?",
+   "textul, cu alineat",
+   [
+    "data",
+    "semnătura",
+    "încă un titlu"
+   ],
+   "După titlu începe textul."
+  ],
+  [
+   "Unde scriem titlul?",
+   "la mijlocul rândului",
+   [
+    "pe margine",
+    "în colț, jos",
+    "sus, în dreapta"
+   ],
+   "Titlul stă la mijlocul rândului."
+  ],
+  [
+   "Ce este alineatul?",
+   "spațiul de la începutul primului rând",
+   [
+    "o literă mare",
+    "un desen",
+    "linia roșie de pe marginea paginii"
+   ],
+   "Alineatul e spațiul lăsat la început."
+  ],
+  [
+   "Cât spațiu lăsăm la alineat?",
+   "cam cât două degete",
+   [
+    "o pagină întreagă",
+    "niciun spațiu",
+    "jumătate de rând"
+   ],
+   "Un spațiu mic, cam cât două degete."
+  ],
+  [
+   "Ce scriem pe margine?",
+   "nimic",
+   [
+    "titlul",
+    "data",
+    "semnătura"
+   ],
+   "Pe margine nu scriem."
+  ],
+  [
+   "De unde pornesc rândurile de după primul rând?",
+   "de lângă margine",
+   [
+    "de la mijloc",
+    "de la dreapta",
+    "cu alineat"
+   ],
+   "Doar primul rând are alineat."
+  ],
+  [
+   "Ce ne arată data scrisă în caiet?",
+   "în ce zi am lucrat",
+   [
+    "câte pagini are caietul",
+    "cine a scris",
+    "ce titlu are textul"
+   ],
+   "Data ne ajută să știm ziua."
+  ],
+  [
+   "Din ce părți e făcută data?",
+   "ziua, luna și anul",
+   [
+    "ora, minutul și secunda",
+    "titlul și autorul",
+    "numele și clasa"
+   ],
+   "Exemplu: 17 decembrie 2026."
+  ],
+  [
+   "Cum scriem numele lunii în dată?",
+   "cu literă mică",
+   [
+    "cu literă mare",
+    "cu cifre romane",
+    "nu o scriem"
+   ],
+   "Ex.: 17 decembrie 2026."
+  ],
+  [
+   "Cu ce literă începe titlul?",
+   "cu literă mare",
+   [
+    "cu literă mică",
+    "cu o cifră",
+    "cu linie de dialog"
+   ],
+   "Titlul începe cu literă mare."
+  ],
+  [
+   "Ce lăsăm între cuvinte când scriem?",
+   "un spațiu",
+   [
+    "un punct",
+    "nimic",
+    "o linie"
+   ],
+   "Cuvintele nu se lipesc unele de altele."
+  ],
+  [
+   "Ce culoare are, de obicei, linia marginii din caiet?",
+   "roșie",
+   [
+    "verde",
+    "albastră",
+    "galbenă"
+   ],
+   "Marginea e marcată cu o linie roșie."
+  ],
+  [
+   "În ce parte a paginii e marginea?",
+   "în stânga",
+   [
+    "în dreapta",
+    "sus",
+    "la mijloc"
+   ],
+   "Marginea e în partea stângă."
+  ],
+  [
+   "Care este o dată?",
+   "17 decembrie 2026",
+   [
+    "Iarna",
+    "Ana Pop",
+    "pagina 5"
+   ],
+   "Data are zi, lună și an."
+  ],
+  [
+   "Care este un titlu?",
+   "Iarna",
+   [
+    "17 decembrie 2026",
+    "sus, în dreapta",
+    "pagina 5"
+   ],
+   "Titlul spune despre ce e textul.",
+   "❄️"
+  ],
+  [
+   "Ce lună este scrisă în data „5 mai 2026”?",
+   "mai",
+   [
+    "5",
+    "2026",
+    "luni"
+   ],
+   "Luna este mai."
+  ],
+  [
+   "Ce zi este scrisă în data „12 martie 2026”?",
+   "12",
+   [
+    "martie",
+    "2026",
+    "21"
+   ],
+   "Ziua este 12."
+  ],
+  [
+   "Ce an este scris în data „3 octombrie 2026”?",
+   "2026",
+   [
+    "3",
+    "octombrie",
+    "2025"
+   ],
+   "Anul este 2026."
+  ],
+  [
+   "Unde stă textul față de titlu?",
+   "sub titlu",
+   [
+    "deasupra titlului",
+    "pe margine",
+    "lângă dată"
+   ],
+   "Textul începe sub titlu."
+  ],
+  [
+   "Unde stă titlul față de dată?",
+   "sub dată",
+   [
+    "deasupra datei",
+    "pe margine",
+    "în stânga datei"
+   ],
+   "Întâi data, sus; dedesubt, titlul."
+  ],
+  [
+   "Care propoziție are spații între cuvinte?",
+   "Ana are mere.",
+   [
+    "Anaare mere.",
+    "Ana aremere.",
+    "Anaaremere."
+   ],
+   "Între cuvinte lăsăm un spațiu.",
+   "🍎"
+  ],
+  [
+   "Care propoziție are spații între cuvinte?",
+   "Afară ninge.",
+   [
+    "Afarăninge.",
+    "Afa răninge.",
+    "A fară ninge."
+   ],
+   "Între cuvinte lăsăm un spațiu.",
+   "❄️"
+  ],
+  [
+   "Data se scrie sus, în dreapta.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Acolo e locul datei."
+  ],
+  [
+   "Pe margine scriem titlul.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Pe margine nu scriem nimic."
+  ],
+  [
+   "Primul rând al textului începe cu alineat.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Lăsăm un spațiu mic la început."
+  ],
+  [
+   "Titlul se scrie în colțul de jos.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Titlul se scrie la mijlocul rândului."
+  ],
+  [
+   "Ce lună este scrisă în data „4 ianuarie 2026”?",
+   "ianuarie",
+   [
+    "februarie",
+    "4",
+    "2026"
+   ],
+   "Luna este ianuarie."
+  ],
+  [
+   "Ce lună este scrisă în data „19 februarie 2026”?",
+   "februarie",
+   [
+    "martie",
+    "19",
+    "2026"
+   ],
+   "Luna este februarie."
+  ],
+  [
+   "Ce lună este scrisă în data „7 aprilie 2026”?",
+   "aprilie",
+   [
+    "mai",
+    "7",
+    "2026"
+   ],
+   "Luna este aprilie."
+  ],
+  [
+   "Ce lună este scrisă în data „26 iulie 2026”?",
+   "iulie",
+   [
+    "august",
+    "26",
+    "2026"
+   ],
+   "Luna este iulie."
+  ],
+  [
+   "Ce lună este scrisă în data „11 august 2026”?",
+   "august",
+   [
+    "septembrie",
+    "11",
+    "2026"
+   ],
+   "Luna este august."
+  ],
+  [
+   "Ce lună este scrisă în data „2 noiembrie 2026”?",
+   "noiembrie",
+   [
+    "decembrie",
+    "2",
+    "2026"
+   ],
+   "Luna este noiembrie."
+  ],
+  [
+   "Ce zi este scrisă în data „23 iunie 2027”?",
+   "23",
+   [
+    "iunie",
+    "2027",
+    "24"
+   ],
+   "Ziua este 23."
+  ],
+  [
+   "Ce zi este scrisă în data „15 ianuarie 2027”?",
+   "15",
+   [
+    "ianuarie",
+    "2027",
+    "16"
+   ],
+   "Ziua este 15."
+  ],
+  [
+   "Ce zi este scrisă în data „9 octombrie 2027”?",
+   "9",
+   [
+    "octombrie",
+    "2027",
+    "10"
+   ],
+   "Ziua este 9."
+  ],
+  [
+   "Ce scriem sus, în dreapta?",
+   "data",
+   [
+    "titlul",
+    "textul",
+    "nimic"
+   ],
+   "Data stă sus, în dreapta."
+  ],
+  [
+   "Ce scriem la mijlocul rândului, sub dată?",
+   "titlul",
+   [
+    "data",
+    "semnătura",
+    "nimic"
+   ],
+   "Titlul stă la mijloc."
+  ],
+  [
+   "Ce lăsăm liber, în stânga paginii?",
+   "marginea",
+   [
+    "titlul",
+    "data",
+    "primul cuvânt"
+   ],
+   "Pe margine nu scriem."
+  ],
+  [
+   "Ce facem la începutul primului rând al textului?",
+   "lăsăm un spațiu mic",
+   [
+    "scriem data și numele nostru",
+    "desenăm o floare",
+    "scriem pe margine"
+   ],
+   "Acesta este alineatul."
+  ],
+  [
+   "Care propoziție are spații între cuvinte?",
+   "Tata citește.",
+   [
+    "Tatacitește.",
+    "Ta tacitește.",
+    "Tatacit ește."
+   ],
+   "Între cuvinte lăsăm un spațiu."
+  ],
+  [
+   "Care propoziție are spații între cuvinte?",
+   "Câinele latră.",
+   [
+    "Câinelelatră.",
+    "Câi nele latră.",
+    "Câinele la tră."
+   ],
+   "Între cuvinte lăsăm un spațiu.",
+   "🐕"
+  ],
+  [
+   "Care propoziție are spații între cuvinte?",
+   "Eu am o minge.",
+   [
+    "Euam o minge.",
+    "Eu amo minge.",
+    "Eu am ominge."
+   ],
+   "Între cuvinte lăsăm un spațiu.",
+   "⚽"
+  ],
+  [
+   "Cu ce scriem anul în dată?",
+   "cu cifre",
+   [
+    "cu litere mari",
+    "cu desene",
+    "nu îl scriem"
+   ],
+   "Ex.: 2026."
+  ],
+  [
+   "Cu ce scriem ziua în dată?",
+   "cu cifre",
+   [
+    "cu litere mari",
+    "cu desene",
+    "nu o scriem"
+   ],
+   "Ex.: 17."
+  ],
+  [
+   "Data are ziua, luna și anul.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Ex.: 17 decembrie 2026."
+  ],
+  [
+   "Rândurile de după primul rând pornesc de lângă margine.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Doar primul rând are alineat."
+  ],
+  [
+   "Titlul se scrie înaintea datei.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Întâi scriem data, apoi titlul."
+  ],
+  [
+   "Marginea este în partea dreaptă a paginii.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Marginea e în stânga."
+  ],
+  [
+   "Ce instrument ne ajută să știm data de azi?",
+   "calendarul",
+   [
+    "rigla",
+    "guma",
+    "penarul"
+   ],
+   "În calendar găsim ziua, luna și anul.",
+   "📅"
+  ],
+  [
+   "Ce scriem pe pagină, în dreapta sus, în fiecare zi de lucru?",
+   "data zilei",
+   [
+    "numele colegului",
+    "un desen",
+    "o întrebare"
+   ],
+   "Data ne arată ziua în care am lucrat."
+  ],
+  [
+   "Cum arată o pagină îngrijită?",
+   "ordonată, cu fiecare lucru la locul lui",
+   [
+    "plină de scris, chiar și pe margine, peste tot",
+    "cu cuvinte lipite",
+    "fără dată și fără titlu"
+   ],
+   "Așa o citește ușor oricine."
+  ],
+  [
+   "Ce lună e prima din an?",
+   "ianuarie",
+   [
+    "decembrie",
+    "martie",
+    "septembrie"
+   ],
+   "Anul începe cu ianuarie."
+  ],
+  [
+   "Ce lună e ultima din an?",
+   "decembrie",
+   [
+    "ianuarie",
+    "noiembrie",
+    "iunie"
+   ],
+   "Anul se termină cu decembrie."
+  ]
+ ],
+ "normal": [
+  [
+   "Care dată este scrisă complet, în ordinea corectă?",
+   "17 decembrie 2026",
+   [
+    "decembrie 2026",
+    "17 decembrie",
+    "2026 17 decembrie"
+   ],
+   "Data: ziua, luna, anul."
+  ],
+  [
+   "Care dată este scrisă complet, în ordinea corectă?",
+   "5 mai 2026",
+   [
+    "mai 2026",
+    "5 mai",
+    "mai 5 2026"
+   ],
+   "Data: ziua, luna, anul."
+  ],
+  [
+   "Care dată este scrisă complet, în ordinea corectă?",
+   "21 septembrie 2026",
+   [
+    "21 septembrie",
+    "septembrie 2026",
+    "2026 septembrie 21"
+   ],
+   "Data: ziua, luna, anul."
+  ],
+  [
+   "Care dată este scrisă complet, în ordinea corectă?",
+   "8 martie 2027",
+   [
+    "8 martie",
+    "martie 2027",
+    "2027 martie 8"
+   ],
+   "Data: ziua, luna, anul."
+  ],
+  [
+   "Care dată este scrisă complet, în ordinea corectă?",
+   "1 iunie 2026",
+   [
+    "1 iunie",
+    "iunie 2026",
+    "2026 1 iunie"
+   ],
+   "Data: ziua, luna, anul."
+  ],
+  [
+   "Care dată este scrisă complet, în ordinea corectă?",
+   "14 ianuarie 2027",
+   [
+    "ianuarie 2027",
+    "14 ianuarie",
+    "2027 ianuarie"
+   ],
+   "Data: ziua, luna, anul."
+  ],
+  [
+   "Ce greșeală are data „17 Decembrie 2026”?",
+   "luna trebuie scrisă cu literă mică",
+   [
+    "lipsește ziua",
+    "lipsește anul",
+    "nu are nicio greșeală"
+   ],
+   "Data completă: ziua, luna (cu literă mică), anul."
+  ],
+  [
+   "Ce greșeală are data „decembrie 2026”?",
+   "lipsește ziua",
+   [
+    "luna trebuie scrisă cu literă mică",
+    "lipsește anul",
+    "nu are nicio greșeală"
+   ],
+   "Data completă: ziua, luna (cu literă mică), anul."
+  ],
+  [
+   "Ce greșeală are data „5 mai”?",
+   "lipsește anul",
+   [
+    "luna trebuie scrisă cu literă mică",
+    "lipsește ziua",
+    "nu are nicio greșeală"
+   ],
+   "Data completă: ziua, luna (cu literă mică), anul."
+  ],
+  [
+   "Ce greșeală are data „10 octombrie 2026”?",
+   "nu are nicio greșeală",
+   [
+    "luna trebuie scrisă cu literă mică",
+    "lipsește ziua",
+    "lipsește anul"
+   ],
+   "Data completă: ziua, luna (cu literă mică), anul."
+  ],
+  [
+   "Ce greșeală are data „22 Mai 2026”?",
+   "luna trebuie scrisă cu literă mică",
+   [
+    "lipsește ziua",
+    "lipsește anul",
+    "nu are nicio greșeală, e scrisă foarte bine"
+   ],
+   "Data completă: ziua, luna (cu literă mică), anul."
+  ],
+  [
+   "Ce greșeală are data „3 aprilie 2026”?",
+   "nu are nicio greșeală",
+   [
+    "luna trebuie scrisă cu literă mică",
+    "lipsește ziua",
+    "lipsește anul"
+   ],
+   "Data completă: ziua, luna (cu literă mică), anul."
+  ],
+  [
+   "Ce greșeală are data „martie 2027”?",
+   "lipsește ziua",
+   [
+    "luna trebuie scrisă cu literă mică",
+    "lipsește anul",
+    "nu are nicio greșeală"
+   ],
+   "Data completă: ziua, luna (cu literă mică), anul."
+  ],
+  [
+   "Ce greșeală are data „30 noiembrie”?",
+   "lipsește anul",
+   [
+    "luna trebuie scrisă cu literă mică",
+    "lipsește ziua",
+    "nu are nicio greșeală"
+   ],
+   "Data completă: ziua, luna (cu literă mică), anul."
+  ],
+  [
+   "Care este ordinea corectă pe pagină, de sus în jos?",
+   "data, titlul, textul",
+   [
+    "titlul, data, textul",
+    "textul, titlul, data",
+    "data, textul, titlul"
+   ],
+   "Întâi data, apoi titlul, apoi textul."
+  ],
+  [
+   "Ce lipsește dacă textul începe chiar de la margine?",
+   "alineatul",
+   [
+    "data",
+    "titlul",
+    "punctul"
+   ],
+   "Primul rând începe cu alineat."
+  ],
+  [
+   "De ce nu scriem pe margine?",
+   "ca pagina să fie ordonată",
+   [
+    "ca să terminăm mai repede tema",
+    "ca să rupem foaia",
+    "ca să nu mai scriem data"
+   ],
+   "Marginea păstrează pagina curată."
+  ],
+  [
+   "Elena a scris data la mijlocul paginii. Unde trebuia s-o scrie?",
+   "sus, în dreapta",
+   [
+    "jos, în stânga paginii",
+    "pe margine",
+    "după text"
+   ],
+   "Data se scrie sus, în dreapta."
+  ],
+  [
+   "Radu a scris titlul pe margine. Unde trebuia să-l scrie?",
+   "la mijlocul rândului",
+   [
+    "sus, în dreapta",
+    "în colțul de jos al paginii",
+    "după text"
+   ],
+   "Titlul stă la mijlocul rândului."
+  ],
+  [
+   "Mara a început textul fără spațiu la primul rând. Ce a uitat?",
+   "alineatul",
+   [
+    "data",
+    "titlul",
+    "marginea"
+   ],
+   "Primul rând începe cu alineat."
+  ],
+  [
+   "Ce rând al textului are alineat?",
+   "primul rând",
+   [
+    "toate rândurile",
+    "ultimul rând",
+    "niciun rând"
+   ],
+   "Doar primul rând începe mai la dreapta."
+  ],
+  [
+   "Azi e 17 decembrie 2026. Ce scrii sus, în dreapta?",
+   "17 decembrie 2026",
+   [
+    "Decembrie",
+    "Iarna",
+    "17 decembrie"
+   ],
+   "Data completă: zi, lună, an.",
+   "📅"
+  ],
+  [
+   "Scrii o compunere despre iarnă. Ce scrii la mijlocul rândului, sub dată?",
+   "Iarna",
+   [
+    "17 decembrie 2026",
+    "Ana Pop",
+    "Clasa I"
+   ],
+   "Titlul stă la mijloc.",
+   "❄️"
+  ],
+  [
+   "Ce lună vine după „noiembrie”?",
+   "decembrie",
+   [
+    "octombrie",
+    "ianuarie",
+    "septembrie"
+   ],
+   "Noiembrie, apoi decembrie."
+  ],
+  [
+   "Ce lună vine după „februarie”?",
+   "martie",
+   [
+    "ianuarie",
+    "aprilie",
+    "mai"
+   ],
+   "Februarie, apoi martie."
+  ],
+  [
+   "În ce lună începe școala?",
+   "septembrie",
+   [
+    "iunie",
+    "august",
+    "decembrie"
+   ],
+   "Școala începe în septembrie.",
+   "🏫"
+  ],
+  [
+   "Care cuvinte sunt scrise cu spații corecte?",
+   "Copiii merg la școală.",
+   [
+    "Copiii mergla școală.",
+    "Copiiimerg la școală.",
+    "Copiii merg laș coală."
+   ],
+   "Între cuvinte lăsăm un spațiu."
+  ],
+  [
+   "Care cuvinte sunt scrise cu spații corecte?",
+   "Bunica face plăcinte.",
+   [
+    "Bunicaface plăcinte.",
+    "Bunica faceplăcinte.",
+    "Buni ca face plăcinte."
+   ],
+   "Între cuvinte lăsăm un spațiu.",
+   "🥧"
+  ],
+  [
+   "Care cuvinte sunt scrise cu spații corecte?",
+   "Pisica bea lapte.",
+   [
+    "Pisicabea lapte.",
+    "Pisica bealapte.",
+    "Pi sica bea lapte."
+   ],
+   "Între cuvinte lăsăm un spațiu, nu în interiorul cuvântului.",
+   "🐈"
+  ],
+  [
+   "Câte cuvinte sunt lipite în „Mamagătește supă.”?",
+   "două",
+   [
+    "unul",
+    "trei",
+    "niciunul"
+   ],
+   "Mama și gătește sunt lipite."
+  ],
+  [
+   "Câte cuvinte sunt lipite în „Afară plouătare.”?",
+   "două",
+   [
+    "unul",
+    "trei",
+    "niciunul"
+   ],
+   "Plouă și tare sunt lipite."
+  ],
+  [
+   "Unde punem titlul „Toamna”?",
+   "la mijlocul rândului, sub dată",
+   [
+    "sus, în dreapta, chiar lângă dată",
+    "pe margine, în stânga",
+    "la sfârșitul paginii"
+   ],
+   "Titlul e la mijloc, sub dată.",
+   "🍂"
+  ],
+  [
+   "Numele lunii se scrie cu literă mare în dată.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Luna se scrie cu literă mică: 17 decembrie 2026."
+  ],
+  [
+   "Toate rândurile textului încep cu alineat.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Doar primul rând are alineat."
+  ],
+  [
+   "Pagina are locurile ei, ca o casă cu camere.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Data, titlul și textul au fiecare locul lor."
+  ],
+  [
+   "Care dată este scrisă complet, în ordinea corectă?",
+   "12 februarie 2027",
+   [
+    "12 februarie",
+    "februarie 2027",
+    "2027 12 februarie"
+   ],
+   "Data: ziua, luna, anul."
+  ],
+  [
+   "Care dată este scrisă complet, în ordinea corectă?",
+   "30 aprilie 2026",
+   [
+    "30 aprilie",
+    "aprilie 2026",
+    "aprilie 30"
+   ],
+   "Data: ziua, luna, anul."
+  ],
+  [
+   "Care dată este scrisă complet, în ordinea corectă?",
+   "25 decembrie 2026",
+   [
+    "25 decembrie",
+    "Crăciunul 2026",
+    "decembrie 25 2026"
+   ],
+   "Data: ziua, luna, anul."
+  ],
+  [
+   "Care dată este scrisă complet, în ordinea corectă?",
+   "9 iulie 2026",
+   [
+    "iulie 2026",
+    "9 iulie",
+    "2026 iulie 9"
+   ],
+   "Data: ziua, luna, anul."
+  ],
+  [
+   "Ce greșeală are data „15 Octombrie 2026”?",
+   "luna trebuie scrisă cu literă mică",
+   [
+    "lipsește ziua",
+    "lipsește anul",
+    "nu are nicio greșeală"
+   ],
+   "Data completă: ziua, luna (cu literă mică), anul."
+  ],
+  [
+   "Ce greșeală are data „ianuarie 2027”?",
+   "lipsește ziua",
+   [
+    "luna trebuie scrisă cu literă mică",
+    "lipsește anul",
+    "nu are nicio greșeală"
+   ],
+   "Data completă: ziua, luna (cu literă mică), anul."
+  ],
+  [
+   "Ce greșeală are data „20 august”?",
+   "lipsește anul",
+   [
+    "luna trebuie scrisă cu literă mică",
+    "lipsește ziua",
+    "nu are nicio greșeală"
+   ],
+   "Data completă: ziua, luna (cu literă mică), anul."
+  ],
+  [
+   "Ce greșeală are data „6 decembrie 2026”?",
+   "nu are nicio greșeală",
+   [
+    "luna trebuie scrisă cu literă mică",
+    "lipsește ziua",
+    "lipsește anul"
+   ],
+   "Data completă: ziua, luna (cu literă mică), anul."
+  ],
+  [
+   "Ce lună vine după „martie”?",
+   "aprilie",
+   [
+    "februarie",
+    "mai",
+    "septembrie"
+   ],
+   "Martie, apoi aprilie."
+  ],
+  [
+   "Ce lună vine după „iunie”?",
+   "iulie",
+   [
+    "mai",
+    "august",
+    "decembrie"
+   ],
+   "Iunie, apoi iulie."
+  ],
+  [
+   "Ce lună vine după „august”?",
+   "septembrie",
+   [
+    "iulie",
+    "octombrie",
+    "februarie"
+   ],
+   "August, apoi septembrie."
+  ],
+  [
+   "Ce lună vine după „octombrie”?",
+   "noiembrie",
+   [
+    "septembrie",
+    "decembrie",
+    "aprilie"
+   ],
+   "Octombrie, apoi noiembrie."
+  ],
+  [
+   "Ce lună vine după „ianuarie”?",
+   "februarie",
+   [
+    "decembrie",
+    "martie",
+    "iulie"
+   ],
+   "Ianuarie, apoi februarie."
+  ],
+  [
+   "Câte cuvinte sunt lipite în „Ursuldoarme iarna.”?",
+   "două",
+   [
+    "unul",
+    "trei",
+    "niciunul"
+   ],
+   "Ursul și doarme sunt lipite.",
+   "🐻"
+  ],
+  [
+   "Câte cuvinte sunt lipite în „Vaca dă lapte.”?",
+   "niciunul",
+   [
+    "două",
+    "trei",
+    "unul"
+   ],
+   "Toate cuvintele au spații între ele.",
+   "🐄"
+  ],
+  [
+   "Câte cuvinte sunt lipite în „Albinafacemiere.”?",
+   "trei",
+   [
+    "două",
+    "unul",
+    "niciunul"
+   ],
+   "Albina, face, miere sunt lipite.",
+   "🐝"
+  ],
+  [
+   "Ce semn de pe pagină ne arată unde începe marginea?",
+   "linia roșie",
+   [
+    "data",
+    "titlul",
+    "punctul"
+   ],
+   "Linia roșie desparte marginea."
+  ],
+  [
+   "Ana scrie: data sus, în dreapta, apoi titlul la mijloc. Ce scrie mai departe?",
+   "textul, cu alineat",
+   [
+    "încă o dată",
+    "pe margine",
+    "titlul, din nou"
+   ],
+   "După titlu urmează textul."
+  ],
+  [
+   "În data „5 mai 2026”, luna e scrisă corect.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Luna se scrie cu literă mică."
+  ],
+  [
+   "Titlul „Iarna” se scrie cu literă mică.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Titlul începe cu literă mare."
+  ]
+ ],
+ "greu": [
+  [
+   "Pe pagina Anei: titlul sus, în dreapta; data la mijloc. Ce a greșit?",
+   "a inversat locul datei cu al titlului",
+   [
+    "a uitat alineatul",
+    "a scris pe margine",
+    "nu a greșit nimic"
+   ],
+   "Data sus în dreapta, titlul la mijloc, textul cu alineat, nimic pe margine."
+  ],
+  [
+   "Pe pagina lui Dan: data sus, în dreapta; titlul la mijloc; primul rând de la margine. Ce a greșit?",
+   "a uitat alineatul",
+   [
+    "a pus data greșit",
+    "a pus titlul greșit",
+    "nu a greșit nimic"
+   ],
+   "Data sus în dreapta, titlul la mijloc, textul cu alineat, nimic pe margine."
+  ],
+  [
+   "Pe pagina Ioanei: data sus, în dreapta; titlul la mijloc; textul cu alineat; câteva cuvinte pe margine. Ce a greșit?",
+   "a scris pe margine",
+   [
+    "a uitat data",
+    "a uitat alineatul",
+    "nu a greșit nimic"
+   ],
+   "Data sus în dreapta, titlul la mijloc, textul cu alineat, nimic pe margine."
+  ],
+  [
+   "Pe pagina lui Matei: data sus, în dreapta; titlul la mijloc; textul cu alineat. Ce a greșit?",
+   "nu a greșit nimic",
+   [
+    "a uitat alineatul",
+    "a pus titlul greșit",
+    "a scris pe margine"
+   ],
+   "Data sus în dreapta, titlul la mijloc, textul cu alineat, nimic pe margine."
+  ],
+  [
+   "Pe pagina Sarei: titlul la mijloc; textul cu alineat; nicio dată. Ce a uitat?",
+   "data",
+   [
+    "titlul",
+    "alineatul",
+    "marginea"
+   ],
+   "Data sus în dreapta, titlul la mijloc, textul cu alineat, nimic pe margine."
+  ],
+  [
+   "Pe pagina lui Luca: data sus, în dreapta; textul cu alineat; niciun titlu. Ce a uitat?",
+   "titlul",
+   [
+    "data",
+    "alineatul",
+    "semnătura"
+   ],
+   "Data sus în dreapta, titlul la mijloc, textul cu alineat, nimic pe margine."
+  ],
+  [
+   "Pe pagina Elenei: data sus, în dreapta, „5 Mai 2026”; titlul la mijloc. Ce a greșit?",
+   "a scris luna cu literă mare",
+   [
+    "a pus data jos",
+    "a uitat anul",
+    "nu a greșit nimic"
+   ],
+   "Data sus în dreapta, titlul la mijloc, textul cu alineat, nimic pe margine."
+  ],
+  [
+   "Pe pagina lui Victor, toate rândurile textului încep mai la dreapta. Ce a greșit?",
+   "doar primul rând are alineat",
+   [
+    "niciun rând nu are alineat",
+    "titlul trebuia pe margine",
+    "nu a greșit nimic"
+   ],
+   "Data sus în dreapta, titlul la mijloc, textul cu alineat, nimic pe margine."
+  ],
+  [
+   "Ieri a fost 16 decembrie 2026. Ce dată scrii azi?",
+   "17 decembrie 2026",
+   [
+    "16 decembrie 2026",
+    "18 decembrie 2026",
+    "17 noiembrie 2026"
+   ],
+   "Ne gândim la ziua următoare sau la cea dinainte.",
+   "📅"
+  ],
+  [
+   "Mâine va fi 10 martie 2027. Ce dată scrii azi?",
+   "9 martie 2027",
+   [
+    "10 martie 2027",
+    "11 martie 2027",
+    "9 februarie 2027"
+   ],
+   "Ne gândim la ziua următoare sau la cea dinainte.",
+   "📅"
+  ],
+  [
+   "Azi e ultima zi din mai 2026, a 31-a. Ce dată scrii mâine?",
+   "1 iunie 2026",
+   [
+    "32 mai 2026",
+    "1 mai 2026",
+    "31 iunie 2026"
+   ],
+   "Ne gândim la ziua următoare sau la cea dinainte.",
+   "📅"
+  ],
+  [
+   "Azi e 30 septembrie 2026. Ce dată scrii mâine?",
+   "1 octombrie 2026",
+   [
+    "31 septembrie 2026",
+    "1 septembrie 2026",
+    "30 octombrie 2026"
+   ],
+   "Ne gândim la ziua următoare sau la cea dinainte.",
+   "📅"
+  ],
+  [
+   "Azi e 31 decembrie 2026. Ce dată va fi mâine?",
+   "1 ianuarie 2027",
+   [
+    "32 decembrie 2026",
+    "1 ianuarie 2026",
+    "1 decembrie 2027"
+   ],
+   "Ne gândim la ziua următoare sau la cea dinainte.",
+   "📅"
+  ],
+  [
+   "Ce lună vine înainte de „ianuarie”?",
+   "decembrie",
+   [
+    "februarie",
+    "noiembrie",
+    "martie"
+   ],
+   "Anul se termină cu decembrie și începe cu ianuarie."
+  ],
+  [
+   "Câte luni are un an?",
+   "12",
+   [
+    "10",
+    "7",
+    "31"
+   ],
+   "Ianuarie … decembrie: 12 luni."
+  ],
+  [
+   "În ce lună e ziua de 1 Iunie, Ziua Copilului?",
+   "iunie",
+   [
+    "iulie",
+    "mai",
+    "ianuarie"
+   ],
+   "Ziua Copilului e pe 1 iunie.",
+   "🎈"
+  ],
+  [
+   "În ce lună sărbătorim Crăciunul?",
+   "decembrie",
+   [
+    "ianuarie",
+    "noiembrie",
+    "februarie"
+   ],
+   "Crăciunul e pe 25 decembrie.",
+   "🎄"
+  ],
+  [
+   "Cum arată corect partea de sus a paginii?",
+   "data în dreapta, titlul la mijloc",
+   [
+    "titlul în dreapta, data la mijloc",
+    "data pe margine, titlul jos",
+    "titlul în stânga, data jos"
+   ],
+   "Așa așezăm pagina."
+  ],
+  [
+   "Ce scrie Ana pe margine?",
+   "nimic",
+   [
+    "data",
+    "titlul",
+    "primul cuvânt"
+   ],
+   "Marginea rămâne liberă."
+  ],
+  [
+   "Ce se întâmplă dacă lipim cuvintele între ele?",
+   "textul se citește greu",
+   [
+    "textul e mai frumos",
+    "textul e mai scurt și corect",
+    "nu se întâmplă nimic"
+   ],
+   "Spațiile ne ajută să citim."
+  ],
+  [
+   "Unde trebuie spațiu în „Bunicultaielemne.”?",
+   "după „Bunicul” și după „taie”",
+   [
+    "doar după „Bunicul”",
+    "doar după „taie”",
+    "nicăieri"
+   ],
+   "Corect: Bunicul taie lemne."
+  ],
+  [
+   "Unde trebuie spațiu în „Mărul eroșu.”?",
+   "după „e”",
+   [
+    "după „Mărul”",
+    "după „roșu”",
+    "nicăieri"
+   ],
+   "Corect: Mărul e roșu.",
+   "🍎"
+  ],
+  [
+   "Mihai a scris data „17 decembrie 2026” jos, sub text. Ce trebuie să schimbe?",
+   "locul datei",
+   [
+    "luna, cu literă mare",
+    "anul",
+    "nimic"
+   ],
+   "Data se scrie sus, în dreapta."
+  ],
+  [
+   "Unde scrii titlul dacă pagina are deja data sus, în dreapta?",
+   "pe rândul de dedesubt, la mijloc",
+   [
+    "lângă dată, în dreapta",
+    "pe margine",
+    "la sfârșitul paginii"
+   ],
+   "Titlul e sub dată, la mijloc."
+  ],
+  [
+   "De câte ori scriem data pe aceeași pagină, într-o zi?",
+   "o dată, sus",
+   [
+    "la fiecare rând",
+    "de trei ori",
+    "niciodată"
+   ],
+   "Data se scrie o singură dată, sus."
+  ],
+  [
+   "Ce scriem cu literă mare: titlul sau luna din dată?",
+   "titlul",
+   [
+    "luna din dată",
+    "amândouă",
+    "niciunul"
+   ],
+   "Titlul începe cu literă mare; luna din dată, cu literă mică."
+  ],
+  [
+   "Care pagină e așezată corect?",
+   "data sus dreapta, titlu la mijloc, text cu alineat",
+   [
+    "titlu sus dreapta, data la mijloc, text",
+    "data jos, titlu sus, text pe margine",
+    "text sus, titlu jos, fără dată"
+   ],
+   "Așa arată o pagină îngrijită."
+  ],
+  [
+   "Ce urmează în caiet după ce ai scris data și titlul?",
+   "primul rând, cu alineat",
+   [
+    "încă o dată",
+    "semnătura",
+    "un rând gol pe margine"
+   ],
+   "Începem textul cu alineat."
+  ],
+  [
+   "În data „17 decembrie 2026”, anul este 17.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "17 este ziua; anul este 2026."
+  ],
+  [
+   "O pagină îngrijită are data, titlul și textul cu alineat.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Fiecare are locul lui."
+  ],
+  [
+   "Dacă azi e 1 martie, ieri a fost 31 martie.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Ieri a fost ultima zi din februarie."
+  ],
+  [
+   "Între două cuvinte lăsăm un spațiu.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Ca să nu se lipească."
+  ],
+  [
+   "Ieri a fost 4 aprilie 2026. Ce dată e azi?",
+   "5 aprilie 2026",
+   [
+    "4 aprilie 2026",
+    "3 aprilie 2026",
+    "5 martie 2026"
+   ],
+   "După 4 vine 5.",
+   "📅"
+  ],
+  [
+   "Mâine va fi 1 noiembrie 2026. Ce dată e azi?",
+   "31 octombrie 2026",
+   [
+    "30 octombrie 2026",
+    "1 octombrie 2026",
+    "31 noiembrie 2026"
+   ],
+   "Ziua dinainte de 1 noiembrie e 31 octombrie.",
+   "📅"
+  ],
+  [
+   "Azi e 15 ianuarie 2027. Ce dată a fost ieri?",
+   "14 ianuarie 2027",
+   [
+    "16 ianuarie 2027",
+    "14 decembrie 2027",
+    "15 decembrie 2026"
+   ],
+   "Ieri: ziua dinainte.",
+   "📅"
+  ],
+  [
+   "Azi e 28 februarie 2027 și mâine e o lună nouă. Ce dată e mâine?",
+   "1 martie 2027",
+   [
+    "29 februarie 2027",
+    "1 februarie 2027",
+    "28 martie 2027"
+   ],
+   "După ultima zi din februarie vine 1 martie.",
+   "📅"
+  ],
+  [
+   "Ce lună vine la două luni după „octombrie”?",
+   "decembrie",
+   [
+    "noiembrie",
+    "ianuarie",
+    "august"
+   ],
+   "Octombrie, noiembrie, decembrie."
+  ],
+  [
+   "Ce lună e între „aprilie” și „iunie”?",
+   "mai",
+   [
+    "martie",
+    "iulie",
+    "august"
+   ],
+   "Aprilie, mai, iunie."
+  ],
+  [
+   "Care șir de luni este în ordine?",
+   "martie, aprilie, mai",
+   [
+    "mai, aprilie, martie",
+    "aprilie, martie, mai",
+    "martie, mai, aprilie"
+   ],
+   "Lunile merg în ordine."
+  ],
+  [
+   "Care șir de luni este în ordine?",
+   "septembrie, octombrie, noiembrie",
+   [
+    "octombrie, septembrie, noiembrie",
+    "noiembrie, octombrie, septembrie",
+    "septembrie, noiembrie, octombrie"
+   ],
+   "Lunile merg în ordine."
+  ],
+  [
+   "Unde trebuie spațiu în „Copiiicântă.”?",
+   "după „Copiii”",
+   [
+    "după „cântă”",
+    "în mijlocul lui „cântă”",
+    "nicăieri"
+   ],
+   "Corect: Copiii cântă."
+  ],
+  [
+   "Unde trebuie spațiu în „Florilesunt galbene.”?",
+   "după „Florile”",
+   [
+    "după „sunt”",
+    "după „galbene”",
+    "nicăieri"
+   ],
+   "Corect: Florile sunt galbene.",
+   "🌼"
+  ],
+  [
+   "Pe pagina lui Radu: data sus, în dreapta, „8 Martie 2027”. Ce trebuie să corecteze?",
+   "Martie, cu literă mică",
+   [
+    "ziua 8",
+    "anul 2027",
+    "locul datei"
+   ],
+   "Luna se scrie cu literă mică."
+  ],
+  [
+   "Pe pagina Ilincăi, titlul „primăvara” e la mijloc. Ce trebuie să corecteze?",
+   "prima literă a titlului, mare",
+   [
+    "locul titlului",
+    "data",
+    "nimic"
+   ],
+   "Titlul începe cu literă mare."
+  ],
+  [
+   "Pe pagina lui Tudor, cuvintele „Amfost lamare” sunt lipite. Ce trebuie să corecteze?",
+   "să lase spații între cuvinte",
+   [
+    "să scrie data jos",
+    "să șteargă titlul",
+    "nimic"
+   ],
+   "Corect: Am fost la mare."
+  ],
+  [
+   "Ce lipsește de pe pagina: „Iarna” (la mijloc), apoi textul cu alineat?",
+   "data",
+   [
+    "titlul",
+    "alineatul",
+    "marginea"
+   ],
+   "Data trebuie scrisă sus, în dreapta."
+  ],
+  [
+   "Mama vede pagina lui Dan după o lună. Ce o ajută să știe ziua în care a scris?",
+   "data de sus",
+   [
+    "titlul",
+    "alineatul",
+    "marginea"
+   ],
+   "Data ne arată ziua în care am lucrat."
+  ],
+  [
+   "În ce lună este ziua de 1 Decembrie, Ziua Națională a României?",
+   "decembrie",
+   [
+    "noiembrie",
+    "ianuarie",
+    "octombrie"
+   ],
+   "Ziua Națională e pe 1 decembrie.",
+   "🇷🇴"
+  ],
+  [
+   "Ce lună vine la trei luni după „septembrie”?",
+   "decembrie",
+   [
+    "noiembrie",
+    "octombrie",
+    "ianuarie"
+   ],
+   "Octombrie, noiembrie, decembrie."
+  ],
+  [
+   "Ce lună vine înainte de „martie”?",
+   "februarie",
+   [
+    "aprilie",
+    "ianuarie",
+    "mai"
+   ],
+   "Februarie, apoi martie."
+  ],
+  [
+   "Câte greșeli are data „Mai 2026”?",
+   "două",
+   [
+    "una",
+    "trei",
+    "niciuna"
+   ],
+   "Lipsește ziua, iar luna trebuie cu literă mică."
+  ],
+  [
+   "Câte greșeli are data „3 Iunie”?",
+   "două",
+   [
+    "una",
+    "trei",
+    "niciuna"
+   ],
+   "Luna trebuie cu literă mică, iar anul lipsește."
+  ],
+  [
+   "Câte greșeli are data „21 noiembrie 2026”?",
+   "niciuna",
+   [
+    "una",
+    "două",
+    "trei"
+   ],
+   "Are zi, lună cu literă mică și an."
+  ],
+  [
+   "Ana începe fiecare rând de lângă margine, chiar și primul. Ce trebuie să schimbe?",
+   "primul rând să înceapă cu alineat",
+   [
+    "toate rândurile cu alineat",
+    "să scrie pe margine",
+    "nimic"
+   ],
+   "Doar primul rând are alineat."
+  ],
+  [
+   "Ce scrii pe pagină dacă azi e ziua de Crăciun din 2026?",
+   "25 decembrie 2026",
+   [
+    "Crăciun 2026",
+    "25 decembrie",
+    "24 decembrie 2026"
+   ],
+   "Crăciunul e pe 25 decembrie.",
+   "🎄"
+  ]
+ ]
+}

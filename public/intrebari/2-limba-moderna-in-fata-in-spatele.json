@@ -1,0 +1,1784 @@
+{
+ "id": "2-limba-moderna-in-fata-in-spatele",
+ "titlu": "În fața și în spatele: desenăm după instrucțiuni",
+ "clasa": 2,
+ "materie": "limba-moderna",
+ "usor": [
+  [
+   "Ce înseamnă „in front of”?",
+   "în fața",
+   [
+    "în spatele",
+    "lângă",
+    "sub"
+   ],
+   "In front of = în fața.",
+   "🏠"
+  ],
+  [
+   "Ce înseamnă „behind”?",
+   "în spatele",
+   [
+    "în fața",
+    "lângă",
+    "pe"
+   ],
+   "Behind = în spatele.",
+   "🌳"
+  ],
+  [
+   "Ce înseamnă „next to”?",
+   "lângă",
+   [
+    "în spatele",
+    "în fața",
+    "sub"
+   ],
+   "Next to = lângă.",
+   "🐱"
+  ],
+  [
+   "Cum spui „în fața” în engleză?",
+   "in front of",
+   [
+    "behind",
+    "next to",
+    "under"
+   ],
+   "În fața = in front of.",
+   "🏠"
+  ],
+  [
+   "Cum spui „în spatele” în engleză?",
+   "behind",
+   [
+    "in front of",
+    "next to",
+    "on"
+   ],
+   "În spatele = behind.",
+   "🌳"
+  ],
+  [
+   "Cum spui „lângă” în engleză?",
+   "next to",
+   [
+    "behind",
+    "in front of",
+    "in"
+   ],
+   "Lângă = next to.",
+   "🐱"
+  ],
+  [
+   "Câinele e în fața casei. The dog is ___ the house.",
+   "in front of",
+   [
+    "behind",
+    "next to",
+    "under"
+   ],
+   "În fața = in front of.",
+   "🐶"
+  ],
+  [
+   "Copacul e în spatele casei. The tree is ___ the house.",
+   "behind",
+   [
+    "in front of",
+    "next to",
+    "on"
+   ],
+   "În spatele = behind.",
+   "🌳"
+  ],
+  [
+   "Pisica e lângă câine. The cat is ___ the dog.",
+   "next to",
+   [
+    "behind",
+    "in front of",
+    "under"
+   ],
+   "Lângă = next to.",
+   "🐱"
+  ],
+  [
+   "Ce înseamnă „Draw”?",
+   "desenează",
+   [
+    "scrie",
+    "citește",
+    "colorează"
+   ],
+   "Draw = desenează.",
+   "🖍️"
+  ],
+  [
+   "Ce înseamnă „Draw a house!”?",
+   "Desenează o casă!",
+   [
+    "Deschide ușa casei!",
+    "Mergi acasă repede!",
+    "Colorează casa!"
+   ],
+   "Draw a house!",
+   "🏠"
+  ],
+  [
+   "Ce înseamnă „Draw a tree!”?",
+   "Desenează un copac!",
+   [
+    "Urcă în copacul mare!",
+    "Udă copacul!",
+    "Taie copacul!"
+   ],
+   "Tree = copac.",
+   "🌳"
+  ],
+  [
+   "Ce înseamnă „Draw a sun!”?",
+   "Desenează un soare!",
+   [
+    "Desenează o lună!",
+    "Privește soarele cald!",
+    "Desenează o stea!"
+   ],
+   "Sun = soare.",
+   "☀️"
+  ],
+  [
+   "Ce înseamnă „house”?",
+   "casă",
+   [
+    "copac",
+    "câine",
+    "soare"
+   ],
+   "House = casă.",
+   "🏠"
+  ],
+  [
+   "Ce înseamnă „tree”?",
+   "copac",
+   [
+    "trei",
+    "casă",
+    "floare"
+   ],
+   "Tree = copac (three = trei).",
+   "🌳"
+  ],
+  [
+   "Ce înseamnă „dog”?",
+   "câine",
+   [
+    "pisică",
+    "casă",
+    "rață"
+   ],
+   "Dog = câine.",
+   "🐶"
+  ],
+  [
+   "Ce înseamnă „sun”?",
+   "soare",
+   [
+    "lună",
+    "nor",
+    "stea mare"
+   ],
+   "Sun = soare.",
+   "☀️"
+  ],
+  [
+   "Cum spui „casă”?",
+   "house",
+   [
+    "mouse",
+    "horse",
+    "hat"
+   ],
+   "Casă = house.",
+   "🏠"
+  ],
+  [
+   "Cum spui „copac”?",
+   "tree",
+   [
+    "three",
+    "flower",
+    "free"
+   ],
+   "Copac = tree.",
+   "🌳"
+  ],
+  [
+   "Cum spui „câine”?",
+   "dog",
+   [
+    "cat",
+    "duck",
+    "dot"
+   ],
+   "Câine = dog.",
+   "🐶"
+  ],
+  [
+   "Cum spui „soare”?",
+   "sun",
+   [
+    "son",
+    "star",
+    "moon"
+   ],
+   "Soare = sun.",
+   "☀️"
+  ],
+  [
+   "Behind înseamnă „în spatele”.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Behind = în spatele.",
+   "🌳"
+  ],
+  [
+   "Next to înseamnă „sub”.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Next to = lângă.",
+   "🐱"
+  ],
+  [
+   "In front of înseamnă „în fața”.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "In front of = în fața.",
+   "🏠"
+  ],
+  [
+   "🐶 în fața 🏠. Ce spui?",
+   "The dog is in front of the house.",
+   [
+    "The dog is behind the house.",
+    "The dog is next to the house.",
+    "The house is in front of the dog."
+   ],
+   "În fața casei = in front of the house.",
+   "🐶"
+  ],
+  [
+   "🌳 în spatele 🏠. Ce spui?",
+   "The tree is behind the house.",
+   [
+    "The tree is in front of the house.",
+    "The tree is next to the house.",
+    "The house is behind the tree."
+   ],
+   "În spatele casei = behind the house.",
+   "🌳"
+  ],
+  [
+   "🐱 lângă 🐶. Ce spui?",
+   "The cat is next to the dog.",
+   [
+    "The cat is behind the dog.",
+    "The cat is in front of the dog.",
+    "The dog is behind the cat."
+   ],
+   "Lângă = next to.",
+   "🐱"
+  ],
+  [
+   "„The dog is in front of the house.” Unde e câinele?",
+   "în fața casei",
+   [
+    "în spatele casei",
+    "lângă copac",
+    "în casă"
+   ],
+   "In front of = în fața.",
+   "🐶"
+  ],
+  [
+   "„The tree is behind the house.” Unde e copacul?",
+   "în spatele casei",
+   [
+    "în fața casei",
+    "lângă câinele mic",
+    "pe casă"
+   ],
+   "Behind = în spatele.",
+   "🌳"
+  ],
+  [
+   "„The cat is next to the dog.” Unde e pisica?",
+   "lângă câine",
+   [
+    "în spatele câinelui",
+    "în fața casei",
+    "sub câine"
+   ],
+   "Next to = lângă.",
+   "🐱"
+  ],
+  [
+   "„Draw a sun next to the tree.” Unde desenezi soarele?",
+   "lângă copac",
+   [
+    "în spatele casei",
+    "în fața casei",
+    "sub copac"
+   ],
+   "Next to the tree = lângă copac.",
+   "☀️"
+  ],
+  [
+   "„Draw a dog in front of the house.” Unde desenezi câinele?",
+   "în fața casei",
+   [
+    "în spatele casei",
+    "lângă soare",
+    "pe casă"
+   ],
+   "In front of = în fața.",
+   "🐶"
+  ],
+  [
+   "„Draw a tree behind the house.” Unde desenezi copacul?",
+   "în spatele casei",
+   [
+    "în fața casei",
+    "lângă câinele alb",
+    "sub casă"
+   ],
+   "Behind = în spatele.",
+   "🌳"
+  ],
+  [
+   "Feni stă în fața tablei. „I am ___ the board.”",
+   "in front of",
+   [
+    "behind",
+    "next to",
+    "under"
+   ],
+   "În fața tablei = in front of the board.",
+   "🦊"
+  ],
+  [
+   "Ce înseamnă „board”?",
+   "tablă",
+   [
+    "bancă",
+    "ușă",
+    "carte"
+   ],
+   "Board = tabla din clasă.",
+   "🏫"
+  ],
+  [
+   "Ce înseamnă „cat”?",
+   "pisică",
+   [
+    "câine",
+    "casă",
+    "cățeluș"
+   ],
+   "Cat = pisică.",
+   "🐱"
+  ],
+  [
+   "Care cuvânt înseamnă „lângă”?",
+   "next to",
+   [
+    "behind",
+    "in front of",
+    "on"
+   ],
+   "Lângă = next to.",
+   "↔️"
+  ],
+  [
+   "Care cuvânt înseamnă „în spatele”?",
+   "behind",
+   [
+    "next to",
+    "under",
+    "in"
+   ],
+   "Behind = în spatele.",
+   "🔙"
+  ],
+  [
+   "Care cuvinte înseamnă „în fața”?",
+   "in front of",
+   [
+    "behind",
+    "next to",
+    "on top of the"
+   ],
+   "În fața = in front of.",
+   "🔜"
+  ],
+  [
+   "Ce cuvânt lipsește? „Draw a ___!” (casă)",
+   "house",
+   [
+    "tree",
+    "dog",
+    "sun"
+   ],
+   "Casă = house.",
+   "🏠"
+  ],
+  [
+   "Ce cuvânt lipsește? „Draw a ___!” (copac)",
+   "tree",
+   [
+    "house",
+    "cat",
+    "sun"
+   ],
+   "Copac = tree.",
+   "🌳"
+  ],
+  [
+   "Ce cuvânt lipsește? „___ a dog!” (desenează)",
+   "Draw",
+   [
+    "Where",
+    "Is",
+    "Next"
+   ],
+   "Draw = desenează.",
+   "🖍️"
+  ],
+  [
+   "Ce înseamnă „Where is the dog?”?",
+   "Unde e câinele?",
+   [
+    "Ce e câinele?",
+    "Cine e câinele?",
+    "Al cui e câinele?"
+   ],
+   "Where = unde.",
+   "🐶"
+  ],
+  [
+   "Răspunsul la „Where is the cat?” poate fi…",
+   "It's next to the dog.",
+   [
+    "It's a cat.",
+    "This is my cat and dog.",
+    "I like cats."
+   ],
+   "Spunem locul: It's next to the dog.",
+   "🐱"
+  ],
+  [
+   "„Behind the tree” înseamnă în spatele copacului.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Behind = în spatele.",
+   "🌳"
+  ],
+  [
+   "„Next to the house” înseamnă în fața casei.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Next to = lângă.",
+   "🏠"
+  ],
+  [
+   "Copilul stă în fața ușii. „The boy is ___ the door.”",
+   "in front of",
+   [
+    "behind",
+    "next to",
+    "under"
+   ],
+   "În fața = in front of.",
+   "🚪"
+  ],
+  [
+   "Pisica stă în spatele ușii. „The cat is ___ the door.”",
+   "behind",
+   [
+    "in front of",
+    "next to",
+    "on"
+   ],
+   "În spatele = behind.",
+   "🚪"
+  ],
+  [
+   "Ana stă lângă Tom. „Ana is ___ Tom.”",
+   "next to",
+   [
+    "behind",
+    "in front of",
+    "under"
+   ],
+   "Lângă = next to.",
+   "👧"
+  ],
+  [
+   "Ce desenezi pentru „Draw a dog”?",
+   "un câine",
+   [
+    "o pisică",
+    "o casă",
+    "un copac"
+   ],
+   "Dog = câine.",
+   "🐶"
+  ],
+  [
+   "Ce desenezi pentru „Draw a cat”?",
+   "o pisică",
+   [
+    "un câine",
+    "un soare",
+    "o casă"
+   ],
+   "Cat = pisică.",
+   "🐱"
+  ],
+  [
+   "Ce desenezi pentru „Draw a sun”?",
+   "un soare",
+   [
+    "o lună",
+    "o stea",
+    "un nor mare"
+   ],
+   "Sun = soare.",
+   "☀️"
+  ],
+  [
+   "Opusul lui „în fața” este…",
+   "în spatele",
+   [
+    "lângă",
+    "pe",
+    "dedesubtul"
+   ],
+   "În fața ↔ în spatele.",
+   "↔️"
+  ],
+  [
+   "Opusul lui „in front of” este…",
+   "behind",
+   [
+    "next to",
+    "on",
+    "in"
+   ],
+   "In front of ↔ behind.",
+   "↔️"
+  ],
+  [
+   "„Draw” înseamnă „scrie”.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Draw = desenează.",
+   "🖍️"
+  ]
+ ],
+ "normal": [
+  [
+   "Where is the cat? Pisica e lângă câine.",
+   "It's next to the dog.",
+   [
+    "It's behind the dog.",
+    "It's in front of the dog.",
+    "It's next to the house."
+   ],
+   "Lângă = next to.",
+   "🐱"
+  ],
+  [
+   "Where is the dog? Câinele e în fața casei.",
+   "It's in front of the house.",
+   [
+    "It's behind the house.",
+    "It's next to the house.",
+    "It's in front of the tree."
+   ],
+   "În fața = in front of.",
+   "🐶"
+  ],
+  [
+   "Where is the tree? Copacul e în spatele casei.",
+   "It's behind the house.",
+   [
+    "It's in front of the house.",
+    "It's next to the house.",
+    "It's behind the dog."
+   ],
+   "În spatele = behind.",
+   "🌳"
+  ],
+  [
+   "Where is the sun? Soarele e lângă copac.",
+   "It's next to the tree.",
+   [
+    "It's behind the tree.",
+    "It's in front of the tree.",
+    "It's next to the house."
+   ],
+   "Lângă = next to.",
+   "☀️"
+  ],
+  [
+   "Where is the ball? Mingea e în spatele scaunului.",
+   "It's behind the chair.",
+   [
+    "It's in front of the chair.",
+    "It's next to the chair.",
+    "It's on the chair."
+   ],
+   "În spatele = behind.",
+   "⚽"
+  ],
+  [
+   "Where is the bag? Ghiozdanul e lângă bancă.",
+   "It's next to the desk.",
+   [
+    "It's on the desk.",
+    "It's behind the desk.",
+    "It's in the desk."
+   ],
+   "Lângă = next to.",
+   "🎒"
+  ],
+  [
+   "Cum spui „Desenează un copac în spatele casei”?",
+   "Draw a tree behind the house.",
+   [
+    "Draw a tree in front of the house.",
+    "Draw a house behind the tree.",
+    "Draw a tree next to the house."
+   ],
+   "Behind = în spatele.",
+   "🌳"
+  ],
+  [
+   "Cum spui „Desenează un câine în fața casei”?",
+   "Draw a dog in front of the house.",
+   [
+    "Draw a dog behind the house.",
+    "Draw a house in front of the dog.",
+    "Draw a dog next to the house."
+   ],
+   "In front of = în fața.",
+   "🐶"
+  ],
+  [
+   "Cum spui „Desenează un soare lângă copac”?",
+   "Draw a sun next to the tree.",
+   [
+    "Draw a sun behind the tree.",
+    "Draw a tree next to the sun.",
+    "Draw a sun in front of the tree."
+   ],
+   "Next to = lângă.",
+   "☀️"
+  ],
+  [
+   "Cum spui „Desenează o pisică lângă câine”?",
+   "Draw a cat next to the dog.",
+   [
+    "Draw a dog next to the cat.",
+    "Draw a cat behind the dog.",
+    "Draw a cat in front of the dog."
+   ],
+   "Pisica e cea pe care o desenăm.",
+   "🐱"
+  ],
+  [
+   "Ce înseamnă „Draw a tree in front of the house”?",
+   "Desenează un copac în fața casei.",
+   [
+    "Desenează un copac în spatele casei.",
+    "Desenează o casă în fața copacului.",
+    "Desenează un copac lângă casă."
+   ],
+   "In front of = în fața.",
+   "🌳"
+  ],
+  [
+   "Ce înseamnă „Draw a flower next to the tree”?",
+   "Desenează o floare lângă copac.",
+   [
+    "Desenează un copac lângă floare.",
+    "Desenează o floare în spatele copacului.",
+    "Desenează o floare în fața casei."
+   ],
+   "Flower = floare; next to = lângă.",
+   "🌸"
+  ],
+  [
+   "Ce înseamnă „Is the dog behind the tree?”?",
+   "Este câinele în spatele copacului?",
+   [
+    "Este câinele în fața copacului?",
+    "Este copacul în spatele câinelui?",
+    "Unde este câinele?"
+   ],
+   "Is…? = este…?",
+   "🐶"
+  ],
+  [
+   "Câinele e în spatele copacului. „Is the dog behind the tree?”",
+   "Yes, it is.",
+   [
+    "No, it isn't.",
+    "Yes, it's a tree.",
+    "No, it's a dog."
+   ],
+   "Este, deci: Yes, it is.",
+   "🐶"
+  ],
+  [
+   "Câinele e în fața copacului. „Is the dog behind the tree?”",
+   "No, it isn't.",
+   [
+    "Yes, it is.",
+    "Yes, it's behind.",
+    "No, it's a tree."
+   ],
+   "Nu este în spatele, deci: No, it isn't.",
+   "🐶"
+  ],
+  [
+   "Pisica e lângă casă. „Is the cat next to the house?”",
+   "Yes, it is.",
+   [
+    "No, it isn't.",
+    "Yes, it's a house.",
+    "No, it's a cat."
+   ],
+   "Este lângă: Yes, it is.",
+   "🐱"
+  ],
+  [
+   "Pisica e pe casă. „Is the cat in front of the house?”",
+   "No, it isn't.",
+   [
+    "Yes, it is.",
+    "Yes, it's in front.",
+    "No, it's a house."
+   ],
+   "E pe casă, nu în fața ei.",
+   "🐱"
+  ],
+  [
+   "Ce înseamnă „Yes, it is”?",
+   "Da, este.",
+   [
+    "Nu, nu este.",
+    "Da, am.",
+    "Nu știu."
+   ],
+   "Yes = da.",
+   "✅"
+  ],
+  [
+   "Ce înseamnă „No, it isn't”?",
+   "Nu, nu este.",
+   [
+    "Da, este.",
+    "Nu, nu am.",
+    "Poate."
+   ],
+   "No = nu.",
+   "❌"
+  ],
+  [
+   "Ce cuvânt lipsește? „The dog is in front ___ the house.”",
+   "of",
+   [
+    "to",
+    "is",
+    "on"
+   ],
+   "In front of: nu uita „of”!",
+   "🐶"
+  ],
+  [
+   "Ce cuvânt lipsește? „The cat is next ___ the dog.”",
+   "to",
+   [
+    "of",
+    "is",
+    "on"
+   ],
+   "Next to: nu uita „to”!",
+   "🐱"
+  ],
+  [
+   "Ce cuvânt lipsește? „The tree is ___ the house.” (în spatele)",
+   "behind",
+   [
+    "next",
+    "front",
+    "in front"
+   ],
+   "În spatele = behind.",
+   "🌳"
+  ],
+  [
+   "Ce cuvânt lipsește? „I am in front of the ___.” (tablă)",
+   "board",
+   [
+    "door",
+    "book",
+    "bed"
+   ],
+   "Tablă = board.",
+   "🏫"
+  ],
+  [
+   "Care afirmație este corectă pentru 🐶 lângă 🐱?",
+   "The dog is next to the cat.",
+   [
+    "The dog is behind the cat.",
+    "The dog is on the cat.",
+    "The dog is in the cat."
+   ],
+   "Lângă = next to.",
+   "🐶"
+  ],
+  [
+   "Care afirmație este corectă pentru 🚗 în fața 🏠?",
+   "The car is in front of the house.",
+   [
+    "The car is behind the house.",
+    "The house is in front of the car.",
+    "The car is in the house."
+   ],
+   "În fața = in front of.",
+   "🚗"
+  ],
+  [
+   "Care afirmație este corectă pentru 👦 în spatele 🌳?",
+   "The boy is behind the tree.",
+   [
+    "The boy is in front of the tree.",
+    "The tree is behind the boy.",
+    "The boy is next to the dog."
+   ],
+   "În spatele = behind.",
+   "👦"
+  ],
+  [
+   "La un afiș cu poziții, ce etichetă pui sub poza cu pisica în spatele cutiei?",
+   "behind",
+   [
+    "in front of",
+    "next to",
+    "under"
+   ],
+   "În spatele = behind.",
+   "🏷️"
+  ],
+  [
+   "La un afiș cu poziții, ce etichetă pui la poza cu mingea în cutie?",
+   "in",
+   [
+    "on",
+    "behind",
+    "next to"
+   ],
+   "În = in.",
+   "🏷️"
+  ],
+  [
+   "La un afiș cu poziții, ce etichetă pui la poza cu cartea pe masă?",
+   "on",
+   [
+    "in",
+    "under",
+    "behind"
+   ],
+   "Pe = on.",
+   "🏷️"
+  ],
+  [
+   "La un afiș cu poziții, ce etichetă pui la poza cu câinele sub masă?",
+   "under",
+   [
+    "on",
+    "behind",
+    "next to"
+   ],
+   "Sub = under.",
+   "🏷️"
+  ],
+  [
+   "La un afiș cu poziții, ce etichetă pui la poza cu copilul în fața tablei?",
+   "in front of",
+   [
+    "behind",
+    "next to",
+    "on"
+   ],
+   "În fața = in front of.",
+   "🏷️"
+  ],
+  [
+   "Ce cuvânt nu se potrivește: behind, next to, in front of, house?",
+   "house",
+   [
+    "behind",
+    "next to",
+    "in front of"
+   ],
+   "Celelalte arată poziția.",
+   "🏠"
+  ],
+  [
+   "Ce cuvânt nu se potrivește: house, tree, sun, behind?",
+   "behind",
+   [
+    "house",
+    "tree",
+    "sun"
+   ],
+   "Behind arată poziția.",
+   "🌳"
+  ],
+  [
+   "„The tree is behind the house” și „The house is in front of the tree” spun același lucru.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Dacă copacul e în spate, casa e în față.",
+   "🌳"
+  ],
+  [
+   "„The cat is next to the dog” înseamnă că pisica e pe câine.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Next to = lângă.",
+   "🐱"
+  ],
+  [
+   "„Draw a sun next to the tree” îți cere să desenezi un copac.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Îți cere să desenezi un soare.",
+   "☀️"
+  ],
+  [
+   "Tu stai în fața tablei. Ce spui?",
+   "I am in front of the board.",
+   [
+    "I am behind the board.",
+    "I am next to the board.",
+    "The board is in front of me."
+   ],
+   "În fața = in front of.",
+   "🏫"
+  ],
+  [
+   "Tu stai lângă prietenul tău. Ce spui?",
+   "I am next to my friend.",
+   [
+    "I am behind my friend.",
+    "I am in front of my friend.",
+    "My friend is behind me."
+   ],
+   "Lângă = next to.",
+   "🤝"
+  ],
+  [
+   "Tu stai în spatele Anei. Ce spui?",
+   "I am behind Ana.",
+   [
+    "I am in front of Ana.",
+    "I am next to Ana.",
+    "Ana is behind me."
+   ],
+   "În spatele = behind.",
+   "👧"
+  ],
+  [
+   "Ce desenezi primul pentru „Draw a house. Draw a tree behind the house.”?",
+   "casa",
+   [
+    "copacul",
+    "soarele",
+    "câinele"
+   ],
+   "Întâi casa, apoi copacul în spatele ei.",
+   "🏠"
+  ],
+  [
+   "Ce desenezi al doilea pentru „Draw a house. Draw a dog in front of the house.”?",
+   "câinele, în fața casei",
+   [
+    "câinele, în spatele casei",
+    "casa, lângă câine",
+    "un copac, lângă casă"
+   ],
+   "In front of = în fața.",
+   "🐶"
+  ],
+  [
+   "Ce înseamnă „The car is behind the bus”?",
+   "Mașina e în spatele autobuzului.",
+   [
+    "Mașina e în fața autobuzului.",
+    "Autobuzul e în spatele mașinii.",
+    "Mașina e lângă autobuz."
+   ],
+   "Behind = în spatele.",
+   "🚗"
+  ],
+  [
+   "Ce înseamnă „The bike is next to the tree”?",
+   "Bicicleta e lângă copac.",
+   [
+    "Bicicleta e în spatele copacului.",
+    "Copacul e lângă casă.",
+    "Bicicleta e în fața copacului."
+   ],
+   "Next to = lângă.",
+   "🚲"
+  ],
+  [
+   "Ce înseamnă „The girl is in front of the door”?",
+   "Fata e în fața ușii.",
+   [
+    "Fata e în spatele ușii.",
+    "Fata e lângă ușă.",
+    "Ușa e în fața fetei."
+   ],
+   "In front of = în fața.",
+   "🚪"
+  ],
+  [
+   "În rând: 🐶 🐱 🐭. Cine e lângă pisică?",
+   "câinele și șoricelul",
+   [
+    "doar câinele",
+    "doar șoricelul",
+    "nimeni"
+   ],
+   "Pisica e la mijloc.",
+   "🐱"
+  ],
+  [
+   "În rând: 🐶 🐱 🐭. Ce animal e la mijloc?",
+   "the cat",
+   [
+    "the dog",
+    "the mouse",
+    "the house"
+   ],
+   "Pisica e între câine și șoarece.",
+   "🐱"
+  ],
+  [
+   "În rând: 🍎 🍌 🍐. Ce fruct e „next to the apple”?",
+   "the banana",
+   [
+    "the pear",
+    "the orange",
+    "the cake"
+   ],
+   "Banana e lângă măr.",
+   "🍌"
+  ],
+  [
+   "Ce poziție e opusă lui „behind”?",
+   "in front of",
+   [
+    "next to",
+    "under",
+    "in"
+   ],
+   "În spatele ↔ în fața.",
+   "↔️"
+  ],
+  [
+   "Ce înseamnă „flower”?",
+   "floare",
+   [
+    "copac",
+    "frunză",
+    "fluture"
+   ],
+   "Flower = floare.",
+   "🌸"
+  ],
+  [
+   "Ce înseamnă „car”?",
+   "mașină",
+   [
+    "casă",
+    "pisică",
+    "autobuz"
+   ],
+   "Car = mașină.",
+   "🚗"
+  ],
+  [
+   "Cum întrebi dacă pisica e lângă copac?",
+   "Is the cat next to the tree?",
+   [
+    "Where is the tree?",
+    "The cat is next to the tree.",
+    "Is the tree a cat?"
+   ],
+   "Întrebarea începe cu Is…?",
+   "❓"
+  ],
+  [
+   "Cum întrebi dacă mingea e în spatele scaunului?",
+   "Is the ball behind the chair?",
+   [
+    "The ball is behind the chair.",
+    "Where is the chair?",
+    "Is the chair a ball?"
+   ],
+   "Is…? = este…?",
+   "❓"
+  ],
+  [
+   "Ana spune „Draw a cat behind the tree.” Tom desenează pisica în fața copacului. A greșit?",
+   "da",
+   [
+    "nu"
+   ],
+   "Behind = în spatele, nu în fața.",
+   "🐱"
+  ],
+  [
+   "Dan spune „Draw a sun next to the house.” Ioana desenează soarele lângă casă. A greșit?",
+   "nu",
+   [
+    "da"
+   ],
+   "Next to = lângă: corect!",
+   "☀️"
+  ]
+ ],
+ "greu": [
+  [
+   "Desenul are: 🏠 la mijloc, 🌳 în spatele casei, 🐶 în fața casei. Ce instrucțiune lipsește? „Draw a house. Draw a tree behind the house. ___”",
+   "Draw a dog in front of the house.",
+   [
+    "Draw a dog behind the house.",
+    "Draw a tree in front of the house.",
+    "Draw a house next to the dog."
+   ],
+   "Câinele e în fața casei.",
+   "🖍️"
+  ],
+  [
+   "Ce desen se potrivește cu „Draw a sun next to the tree”?",
+   "☀️ lângă 🌳",
+   [
+    "☀️ în spatele 🌳",
+    "🌳 sub ☀️",
+    "☀️ în fața 🏠"
+   ],
+   "Next to = lângă.",
+   "☀️"
+  ],
+  [
+   "Ce desen se potrivește cu „Draw a cat in front of the dog”?",
+   "🐱 în fața 🐶",
+   [
+    "🐶 în fața 🐱",
+    "🐱 în spatele 🐶",
+    "🐱 lângă 🏠"
+   ],
+   "Pisica e în față.",
+   "🐱"
+  ],
+  [
+   "Ce desen se potrivește cu „Draw a tree behind the dog”?",
+   "🌳 în spatele 🐶",
+   [
+    "🐶 în spatele 🌳",
+    "🌳 în fața 🐶",
+    "🌳 lângă 🏠"
+   ],
+   "Copacul e în spate.",
+   "🌳"
+  ],
+  [
+   "„The dog is in front of the house.” Atunci casa este…",
+   "behind the dog",
+   [
+    "in front of the dog",
+    "next to the dog",
+    "on the dog"
+   ],
+   "Dacă câinele e în față, casa e în spatele lui.",
+   "🏠"
+  ],
+  [
+   "„The cat is behind the box.” Atunci cutia este…",
+   "in front of the cat",
+   [
+    "behind the cat",
+    "on the cat",
+    "under the cat"
+   ],
+   "Ce e în spate are ceva în fața lui.",
+   "📦"
+  ],
+  [
+   "„Ana is next to Tom.” Atunci Tom este…",
+   "next to Ana",
+   [
+    "behind Ana",
+    "in front of Ana",
+    "under Ana"
+   ],
+   "Lângă merge în ambele sensuri.",
+   "👫"
+  ],
+  [
+   "La coadă: Ana, apoi Tom, apoi Dan. Cine e în spatele lui Tom?",
+   "Dan",
+   [
+    "Ana",
+    "Tom",
+    "nimeni"
+   ],
+   "Ordinea: Ana, Tom, Dan.",
+   "🚶"
+  ],
+  [
+   "La coadă: Ana, apoi Tom, apoi Dan. Cine e în fața lui Tom?",
+   "Ana",
+   [
+    "Dan",
+    "Tom",
+    "nimeni"
+   ],
+   "Ana e prima, Tom al doilea.",
+   "🚶"
+  ],
+  [
+   "La coadă: Ana, apoi Tom, apoi Dan. „Dan is behind…”",
+   "Tom",
+   [
+    "Ana",
+    "Dan",
+    "the house"
+   ],
+   "Dan e imediat după Tom.",
+   "🚶"
+  ],
+  [
+   "La coadă: Ana, apoi Tom, apoi Dan. „Ana is in front of…”",
+   "Tom",
+   [
+    "Dan",
+    "Ana",
+    "the tree"
+   ],
+   "Ana e chiar în fața lui Tom.",
+   "🚶"
+  ],
+  [
+   "Pe bancă: 📖 ✏️ 🧽. Ce e „next to the pencil”?",
+   "cartea și guma",
+   [
+    "doar cartea",
+    "doar guma",
+    "nimic"
+   ],
+   "Creionul e la mijloc.",
+   "✏️"
+  ],
+  [
+   "Pe bancă: 📖 ✏️ 🧽. Ce e lângă carte?",
+   "the pencil",
+   [
+    "the rubber",
+    "the book",
+    "the desk"
+   ],
+   "Lângă carte e doar creionul.",
+   "📖"
+  ],
+  [
+   "Ce greșeală are „The dog is in front the house”?",
+   "Lipsește „of”: in front of.",
+   [
+    "Lipsește „to”: in front to.",
+    "Trebuia „behind of”.",
+    "Nu are nicio greșeală."
+   ],
+   "Spunem in front of.",
+   "🐶"
+  ],
+  [
+   "Ce greșeală are „The cat is next the dog”?",
+   "Lipsește „to”: next to.",
+   [
+    "Lipsește „of”: next of.",
+    "Trebuia „behind to”.",
+    "Nu are nicio greșeală."
+   ],
+   "Spunem next to.",
+   "🐱"
+  ],
+  [
+   "Ce greșeală are „The tree is behind of the house”?",
+   "„Of” e în plus: behind the house.",
+   [
+    "Lipsește „to”: behind to.",
+    "Trebuia „in front”.",
+    "Nu are nicio greșeală."
+   ],
+   "Spunem doar behind.",
+   "🌳"
+  ],
+  [
+   "Ce greșeală are „Draw a tree in front of the house” dacă desenul arată copacul în spatele casei?",
+   "Trebuia „behind the house”.",
+   [
+    "Trebuia „next to the house”.",
+    "Trebuia „Draw a house”.",
+    "Nu are nicio greșeală."
+   ],
+   "În spatele = behind.",
+   "🌳"
+  ],
+  [
+   "Cum spui „Desenează o floare în fața copacului și un soare lângă casă”?",
+   "Draw a flower in front of the tree and a sun next to the house.",
+   [
+    "Draw a flower behind the tree and a sun next to the house.",
+    "Draw a flower in front of the tree and a sun behind the house.",
+    "Draw a tree in front of the flower and a house next to the sun."
+   ],
+   "Floarea în fața copacului, soarele lângă casă.",
+   "🖍️"
+  ],
+  [
+   "Ce înseamnă „Draw a cat behind the tree and a dog next to the cat”?",
+   "O pisică în spatele copacului și un câine lângă pisică.",
+   [
+    "O pisică în fața copacului și un câine lângă pisică.",
+    "Un copac în spatele pisicii și un câine lângă copac.",
+    "O pisică lângă copac și un câine în spatele pisicii."
+   ],
+   "Behind = în spatele; next to = lângă.",
+   "🖍️"
+  ],
+  [
+   "Câte animale desenezi? „Draw a dog next to the house. Draw a cat behind the tree. Draw a sun.”",
+   "2",
+   [
+    "1",
+    "3",
+    "4"
+   ],
+   "Câinele și pisica; soarele nu e animal.",
+   "🔢"
+  ],
+  [
+   "Câte lucruri desenezi? „Draw a house. Draw a tree behind the house. Draw a sun next to the tree.”",
+   "3",
+   [
+    "2",
+    "4",
+    "1"
+   ],
+   "Casa, copacul, soarele.",
+   "🔢"
+  ],
+  [
+   "Ce trebuie să desenezi „behind the house”? „Draw a house. Draw a tree behind the house. Draw a dog in front of the house.”",
+   "copacul",
+   [
+    "câinele",
+    "soarele",
+    "casa"
+   ],
+   "Copacul e în spatele casei.",
+   "🌳"
+  ],
+  [
+   "Ce trebuie să desenezi „in front of the house”? „Draw a house. Draw a cat in front of the house. Draw a tree next to the house.”",
+   "pisica",
+   [
+    "copacul",
+    "casa",
+    "soarele"
+   ],
+   "Pisica e în fața casei.",
+   "🐱"
+  ],
+  [
+   "Care propoziție descrie: 🐶 în fața 🏠, 🌳 în spatele 🏠?",
+   "The dog is in front of the house. The tree is behind the house.",
+   [
+    "The dog is behind the house. The tree is in front of the house.",
+    "The house is in front of the dog. The tree is behind the dog.",
+    "The dog is next to the house. The tree is next to the house."
+   ],
+   "Câinele în față, copacul în spate.",
+   "🏠"
+  ],
+  [
+   "Care propoziție descrie: 🐱 lângă 🐶, ☀️ în spatele 🌳?",
+   "The cat is next to the dog. The sun is behind the tree.",
+   [
+    "The cat is behind the dog. The sun is next to the tree.",
+    "The dog is next to the sun. The cat is behind the tree.",
+    "The cat is in front of the dog. The sun is behind the house."
+   ],
+   "Pisica lângă câine, soarele în spatele copacului.",
+   "🌳"
+  ],
+  [
+   "Te uiți la casă. Copacul nu se vede bine, e ascuns. Unde e copacul, probabil?",
+   "behind the house",
+   [
+    "in front of the house",
+    "next to you",
+    "on the house"
+   ],
+   "Ce e în spatele casei e ascuns de ea.",
+   "🌳"
+  ],
+  [
+   "În clasă, profesorul stă de obicei…",
+   "in front of the board",
+   [
+    "behind the board",
+    "under the board",
+    "in the board"
+   ],
+   "Profesorul e în fața tablei.",
+   "🏫"
+  ],
+  [
+   "În clasă, colegul de bancă stă…",
+   "next to me",
+   [
+    "behind the board",
+    "under the desk",
+    "on the desk"
+   ],
+   "Colegul de bancă e lângă tine.",
+   "🤝"
+  ],
+  [
+   "În autobuz, șoferul stă…",
+   "in front of the children",
+   [
+    "behind the children",
+    "under the children",
+    "on the bus"
+   ],
+   "Șoferul e în față.",
+   "🚌"
+  ],
+  [
+   "Ce cuvânt e scris corect?",
+   "behind",
+   [
+    "behaind",
+    "bihind",
+    "behint"
+   ],
+   "În spatele = behind.",
+   "✏️"
+  ],
+  [
+   "Ce cuvinte sunt scrise corect?",
+   "next to",
+   [
+    "nex to",
+    "next too",
+    "nekst to"
+   ],
+   "Lângă = next to.",
+   "✏️"
+  ],
+  [
+   "Ce cuvinte sunt scrise corect?",
+   "in front of",
+   [
+    "in fornt of",
+    "in front off",
+    "in frond of"
+   ],
+   "În fața = in front of.",
+   "✏️"
+  ],
+  [
+   "Pe afiș, ce etichetă pui la poza cu pisica pe cutie?",
+   "on",
+   [
+    "in",
+    "under",
+    "behind"
+   ],
+   "Pe = on.",
+   "🏷️"
+  ],
+  [
+   "Pe afiș sunt etichetele: in, on, under, behind. Care arată „în”?",
+   "in",
+   [
+    "on",
+    "under",
+    "behind"
+   ],
+   "In = în.",
+   "🏷️"
+  ],
+  [
+   "Care dintre poziții arată un obiect ascuns de altul?",
+   "behind",
+   [
+    "next to",
+    "on",
+    "in front of"
+   ],
+   "Ce e în spate poate fi ascuns.",
+   "🙈"
+  ],
+  [
+   "Care poziție arată că două lucruri stau unul lângă altul?",
+   "next to",
+   [
+    "behind",
+    "under",
+    "in"
+   ],
+   "Next to = lângă.",
+   "↔️"
+  ],
+  [
+   "„Is the dog behind the tree?” Câinele e lângă copac. Ce răspunzi?",
+   "No, it's next to the tree.",
+   [
+    "Yes, it is.",
+    "No, it's behind the tree.",
+    "Yes, it's next to the tree."
+   ],
+   "Nu e în spate, e lângă.",
+   "🐶"
+  ],
+  [
+   "„Is the cat in front of the house?” Pisica e în spatele casei. Ce răspunzi?",
+   "No, it's behind the house.",
+   [
+    "Yes, it is.",
+    "No, it's in front of the house.",
+    "Yes, it's behind the house."
+   ],
+   "Nu e în față, e în spate.",
+   "🐱"
+  ],
+  [
+   "„Is the ball next to the box?” Mingea e lângă cutie. Ce răspunzi?",
+   "Yes, it is.",
+   [
+    "No, it isn't.",
+    "No, it's behind the box.",
+    "Yes, it's under the box."
+   ],
+   "E lângă: Yes, it is.",
+   "⚽"
+  ],
+  [
+   "„Is the sun behind the tree?” Soarele e în spatele copacului. Ce răspunzi?",
+   "Yes, it is.",
+   [
+    "No, it isn't.",
+    "No, it's next to the tree.",
+    "Yes, it's in front."
+   ],
+   "E în spate: Yes, it is.",
+   "☀️"
+  ],
+  [
+   "Ce înseamnă „The dog is behind the car”?",
+   "Câinele e în spatele mașinii.",
+   [
+    "Câinele e în fața mașinii.",
+    "Mașina e în spatele câinelui.",
+    "Câinele e în mașină."
+   ],
+   "Behind = în spatele.",
+   "🐶"
+  ],
+  [
+   "Ce înseamnă „The bus is in front of the school”?",
+   "Autobuzul e în fața școlii.",
+   [
+    "Autobuzul e în spatele școlii.",
+    "Școala e în fața autobuzului.",
+    "Autobuzul e lângă parc."
+   ],
+   "In front of = în fața.",
+   "🚌"
+  ],
+  [
+   "Tom stă în fața Anei. Ana stă în fața lui Dan. Cine e primul?",
+   "Tom",
+   [
+    "Ana",
+    "Dan",
+    "nu putem ști"
+   ],
+   "Tom, Ana, Dan.",
+   "🚶"
+  ],
+  [
+   "Pisica e în spatele câinelui. Câinele e în spatele copilului. Cine e ultimul?",
+   "pisica",
+   [
+    "câinele",
+    "copilul",
+    "nu putem ști"
+   ],
+   "Copilul, câinele, pisica.",
+   "🐱"
+  ],
+  [
+   "„In front of” are trei cuvinte.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "in + front + of.",
+   "🔢"
+  ],
+  [
+   "„Next to” are un singur cuvânt.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Next to are două cuvinte: next și to.",
+   "🔢"
+  ],
+  [
+   "„Behind” și „in front of” au sensuri opuse.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "În spatele ↔ în fața.",
+   "↔️"
+  ],
+  [
+   "Dacă A e lângă B, atunci și B e lângă A.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Lângă merge în ambele sensuri.",
+   "↔️"
+  ],
+  [
+   "Dacă A e în fața lui B, atunci și B e în fața lui A.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "B e în spatele lui A.",
+   "↔️"
+  ],
+  [
+   "Ce poziție lipsește din afiș: in, on, under, behind, ___?",
+   "in front of",
+   [
+    "in",
+    "on",
+    "under"
+   ],
+   "Cele cinci poziții: in, on, under, in front of, behind.",
+   "🏷️"
+  ],
+  [
+   "Ce înseamnă „The teacher is in front of the class”?",
+   "Profesorul e în fața clasei.",
+   [
+    "Profesorul e în spatele clasei.",
+    "Clasa e în fața profesorului.",
+    "Profesorul e lângă clasă."
+   ],
+   "In front of = în fața.",
+   "👩‍🏫"
+  ],
+  [
+   "Ce înseamnă „My bag is behind my chair”?",
+   "Ghiozdanul meu e în spatele scaunului.",
+   [
+    "Ghiozdanul meu e în fața scaunului.",
+    "Scaunul e în spatele ghiozdanului.",
+    "Ghiozdanul meu e pe scaun."
+   ],
+   "Behind = în spatele.",
+   "🎒"
+  ],
+  [
+   "Ce înseamnă „Draw a ball under the tree and a bird on the tree”?",
+   "O minge sub copac și o pasăre pe copac.",
+   [
+    "O minge pe copac și o pasăre sub copac.",
+    "O pasăre sub copac și o minge în copac.",
+    "O minge lângă copac și o pasăre în spatele lui."
+   ],
+   "Under = sub; on = pe.",
+   "🖍️"
+  ],
+  [
+   "Ce înseamnă „Draw a box in front of the chair”?",
+   "Desenează o cutie în fața scaunului.",
+   [
+    "Desenează o cutie în spatele scaunului.",
+    "Desenează un scaun în fața cutiei.",
+    "Desenează o cutie pe scaun."
+   ],
+   "In front of = în fața.",
+   "🖍️"
+  ],
+  [
+   "Ce înseamnă „Draw a mouse behind the box”?",
+   "Desenează un șoarece în spatele cutiei.",
+   [
+    "Desenează un șoarece în fața cutiei.",
+    "Desenează o cutie în spatele șoarecelui.",
+    "Desenează un șoarece în cutie."
+   ],
+   "Behind = în spatele.",
+   "🖍️"
+  ]
+ ]
+}

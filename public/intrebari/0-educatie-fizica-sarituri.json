@@ -37,7 +37,7 @@
    "Cu ce ne împingem când sărim?",
    "cu picioarele",
    [
-    "cu urechile",
+    "cu urechile lungi",
     "cu nasul"
    ],
    "Picioarele ne împing în sus."
@@ -73,7 +73,7 @@
    "Genunchii la aterizare sunt...",
    "puțin îndoiți",
    [
-    "țepeni",
+    "complet țepeni",
     "pe jos"
    ],
    "Genunchii îndoiți sunt ca niște arcuri."
@@ -332,7 +332,7 @@
    "sare înapoi",
    [
     "doarme",
-    "se topește"
+    "se topește pe loc"
    ],
    "Și mingea poate sări!",
    "🏀"
@@ -341,7 +341,7 @@
    "Cum se numește săritura departe?",
    "în lungime",
    [
-    "pe loc",
+    "în înălțime",
     "în somn"
    ],
    "Săritura departe e săritura în lungime."
@@ -377,7 +377,7 @@
    "Săritura e mai ușoară pe...",
    "podeaua sălii",
    [
-    "gheața",
+    "gheața alunecoasă",
     "noroi"
    ],
    "Pe podeaua curată și uscată sărim în siguranță."
@@ -466,7 +466,7 @@
    "Săritura pe loc o facem fără să...",
    "plecăm din loc",
    [
-    "respirăm",
+    "ne mișcăm picioarele",
     "zâmbim"
    ],
    "Pe loc rămânem în același loc."
@@ -476,7 +476,7 @@
    "spune profesorului",
    [
     "ascunde",
-    "râde de alții"
+    "râde și nu spune nimic"
    ],
    "Spunem imediat dacă ne doare ceva."
   ],
@@ -1088,7 +1088,7 @@
    "Care e corect pentru aterizare?",
    "vârfuri, genunchi îndoiți",
    [
-    "călcâie, genunchi drepți",
+    "pe călcâie, genunchi drepți",
     "mâini, cap"
    ],
    "Vârfuri și genunchi îndoiți."
@@ -1240,7 +1240,7 @@
    "Dacă vrei să sari mai departe, ce schimbi?",
    "balansez mai tare",
    [
-    "sar cu un deget",
+    "sar doar cu un deget",
     "închid ochii"
    ],
    "Un balans bun ne duce mai departe."
@@ -1467,7 +1467,7 @@
    "„Îndoaie genunchii!”",
    [
     "„Închide ochii!”",
-    "„Sari peste mine!”"
+    "„Sari cu ochii închiși!”"
    ],
    "Sfatul bun îl ajută să sară corect."
   ],
@@ -1502,7 +1502,7 @@
    "Picioarele puternice ne ajută să...",
    "alergăm și sărim",
    [
-    "vedem mai bine",
+    "vedem mai bine noaptea",
     "auzim mai bine"
    ],
    "Picioarele puternice ne ajută la mișcare."

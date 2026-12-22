@@ -1,0 +1,1825 @@
+{
+ "id": "1-romana-silaba",
+ "titlu": "Silaba: despărțim cuvintele în silabe",
+ "clasa": 1,
+ "materie": "romana",
+ "usor": [
+  [
+   "Câte silabe are cuvântul „lalea”?",
+   "2",
+   [
+    "1",
+    "3",
+    "4"
+   ],
+   "la-lea: 2 silabe.",
+   "🌷"
+  ],
+  [
+   "Câte silabe are cuvântul „elefant”?",
+   "3",
+   [
+    "2",
+    "4",
+    "1"
+   ],
+   "e-le-fant: 3 silabe.",
+   "🐘"
+  ],
+  [
+   "Câte silabe are cuvântul „căpșună”?",
+   "3",
+   [
+    "2",
+    "4",
+    "1"
+   ],
+   "căp-șu-nă: 3 silabe.",
+   "🍓"
+  ],
+  [
+   "Câte silabe are cuvântul „urs”?",
+   "1",
+   [
+    "2",
+    "3",
+    "4"
+   ],
+   "urs: o singură silabă.",
+   "🐻"
+  ],
+  [
+   "Câte silabe are cuvântul „păpușă”?",
+   "3",
+   [
+    "2",
+    "4",
+    "1"
+   ],
+   "pă-pu-șă: 3 silabe.",
+   "🪆"
+  ],
+  [
+   "Câte silabe are cuvântul „banană”?",
+   "3",
+   [
+    "2",
+    "4",
+    "1"
+   ],
+   "ba-na-nă: 3 silabe.",
+   "🍌"
+  ],
+  [
+   "Câte silabe are cuvântul „mamă”?",
+   "2",
+   [
+    "1",
+    "3",
+    "4"
+   ],
+   "ma-mă: 2 silabe.",
+   "👩"
+  ],
+  [
+   "Câte silabe are cuvântul „casă”?",
+   "2",
+   [
+    "1",
+    "3",
+    "4"
+   ],
+   "ca-să: 2 silabe.",
+   "🏠"
+  ],
+  [
+   "Câte silabe are cuvântul „cal”?",
+   "1",
+   [
+    "2",
+    "3",
+    "4"
+   ],
+   "cal: o silabă.",
+   "🐴"
+  ],
+  [
+   "Câte silabe are cuvântul „pisică”?",
+   "3",
+   [
+    "2",
+    "4",
+    "1"
+   ],
+   "pi-si-că: 3 silabe.",
+   "🐱"
+  ],
+  [
+   "Câte silabe are cuvântul „minge”?",
+   "2",
+   [
+    "1",
+    "3",
+    "4"
+   ],
+   "min-ge: 2 silabe.",
+   "⚽"
+  ],
+  [
+   "Câte silabe are cuvântul „măr”?",
+   "1",
+   [
+    "2",
+    "3",
+    "4"
+   ],
+   "măr: o silabă.",
+   "🍎"
+  ],
+  [
+   "Câte silabe are cuvântul „fluture”?",
+   "3",
+   [
+    "2",
+    "4",
+    "1"
+   ],
+   "flu-tu-re: 3 silabe.",
+   "🦋"
+  ],
+  [
+   "Câte silabe are cuvântul „rață”?",
+   "2",
+   [
+    "1",
+    "3",
+    "4"
+   ],
+   "ra-ță: 2 silabe.",
+   "🦆"
+  ],
+  [
+   "Câte silabe are cuvântul „nor”?",
+   "1",
+   [
+    "2",
+    "3",
+    "4"
+   ],
+   "nor: o silabă.",
+   "☁️"
+  ],
+  [
+   "Câte silabe are cuvântul „copil”?",
+   "2",
+   [
+    "1",
+    "3",
+    "4"
+   ],
+   "co-pil: 2 silabe.",
+   "🧒"
+  ],
+  [
+   "Câte silabe are cuvântul „ciocolată”?",
+   "4",
+   [
+    "3",
+    "5",
+    "2"
+   ],
+   "cio-co-la-tă: 4 silabe.",
+   "🍫"
+  ],
+  [
+   "Care este prima silabă din cuvântul „lună”?",
+   "lu",
+   [
+    "nă",
+    "la",
+    "un"
+   ],
+   "lu-nă: prima e „lu”.",
+   "🌙"
+  ],
+  [
+   "Care este ultima silabă din cuvântul „roată”?",
+   "tă",
+   [
+    "roa",
+    "ta",
+    "ro"
+   ],
+   "roa-tă: ultima e „tă”.",
+   "🛞"
+  ],
+  [
+   "Care este prima silabă din „vulpe”?",
+   "vul",
+   [
+    "pe",
+    "vu",
+    "ul"
+   ],
+   "vul-pe: prima e „vul”.",
+   "🦊"
+  ],
+  [
+   "Care este ultima silabă din „copac”?",
+   "pac",
+   [
+    "co",
+    "ac",
+    "cop"
+   ],
+   "co-pac: ultima e „pac”.",
+   "🌳"
+  ],
+  [
+   "Care este prima silabă din „capră”?",
+   "ca",
+   [
+    "pră",
+    "cap",
+    "ra"
+   ],
+   "ca-pră: prima e „ca”.",
+   "🐐"
+  ],
+  [
+   "Care este ultima silabă din „pisică”?",
+   "că",
+   [
+    "pi",
+    "si",
+    "ca"
+   ],
+   "pi-si-că: ultima e „că”.",
+   "🐱"
+  ],
+  [
+   "Care este silaba din mijloc în „pisică”?",
+   "si",
+   [
+    "pi",
+    "că",
+    "is"
+   ],
+   "pi-si-că: mijlocul e „si”.",
+   "🐱"
+  ],
+  [
+   "Care este prima silabă din „mașină”?",
+   "ma",
+   [
+    "și",
+    "nă",
+    "maș"
+   ],
+   "ma-și-nă: prima e „ma”.",
+   "🚗"
+  ],
+  [
+   "Care este ultima silabă din „minge”?",
+   "ge",
+   [
+    "min",
+    "mi",
+    "ne"
+   ],
+   "min-ge: ultima e „ge”.",
+   "⚽"
+  ],
+  [
+   "Care este prima silabă din „soare”?",
+   "soa",
+   [
+    "re",
+    "so",
+    "are"
+   ],
+   "soa-re: prima e „soa”.",
+   "☀️"
+  ],
+  [
+   "Care este ultima silabă din „floare”?",
+   "re",
+   [
+    "floa",
+    "flo",
+    "are"
+   ],
+   "floa-re: ultima e „re”.",
+   "🌸"
+  ],
+  [
+   "Lipește silabele: ma-și-nă. Ce cuvânt obții?",
+   "mașină",
+   [
+    "mătură",
+    "mamă",
+    "masă"
+   ],
+   "ma + și + nă = mașină.",
+   "🚗"
+  ],
+  [
+   "Lipește silabele: ca-să. Ce cuvânt obții?",
+   "casă",
+   [
+    "cană",
+    "capră",
+    "cară"
+   ],
+   "ca + să = casă.",
+   "🏠"
+  ],
+  [
+   "Lipește silabele: lu-nă. Ce cuvânt obții?",
+   "lună",
+   [
+    "lână",
+    "lupă",
+    "nulă"
+   ],
+   "lu + nă = lună.",
+   "🌙"
+  ],
+  [
+   "Lipește silabele: pă-pu-șă. Ce cuvânt obții?",
+   "păpușă",
+   [
+    "păpădie",
+    "pușcă",
+    "pușculiță"
+   ],
+   "pă + pu + șă = păpușă.",
+   "🪆"
+  ],
+  [
+   "Lipește silabele: ba-lon. Ce cuvânt obții?",
+   "balon",
+   [
+    "baston",
+    "balaur",
+    "lonba"
+   ],
+   "ba + lon = balon.",
+   "🎈"
+  ],
+  [
+   "Lipește silabele: ra-ță. Ce cuvânt obții?",
+   "rață",
+   [
+    "rază",
+    "ramă",
+    "rece"
+   ],
+   "ra + ță = rață.",
+   "🦆"
+  ],
+  [
+   "Cum batem din palme cuvântul „mama”?",
+   "de 2 ori",
+   [
+    "o dată",
+    "de 3 ori",
+    "de 4 ori"
+   ],
+   "ma-ma: 2 bătăi.",
+   "👏"
+  ],
+  [
+   "Cum batem din palme cuvântul „pisică”?",
+   "de 3 ori",
+   [
+    "o dată",
+    "de 2 ori",
+    "de 4 ori"
+   ],
+   "pi-si-că: 3 bătăi.",
+   "👏"
+  ],
+  [
+   "Cum batem din palme cuvântul „leu”?",
+   "o dată",
+   [
+    "de 2 ori",
+    "de 3 ori",
+    "de 4 ori"
+   ],
+   "leu: o bătaie.",
+   "👏"
+  ],
+  [
+   "Ce sunt silabele?",
+   "bucățelele în care se desparte un cuvânt rostit rar",
+   [
+    "cuvintele dintr-o propoziție lungă",
+    "semnele de la sfârșitul propoziției",
+    "desenele care arată un cuvânt"
+   ],
+   "Silabele sunt bucăți din cuvânt.",
+   "🧩"
+  ],
+  [
+   "Ce truc ne arată Bipo ca să numărăm silabele?",
+   "punem mâna sub bărbie și spunem cuvântul rar",
+   [
+    "numărăm literele cu degetul pe bancă",
+    "închidem ochii și ascultăm muzica",
+    "scriem cuvântul de trei ori"
+   ],
+   "Bărbia coboară la fiecare silabă.",
+   "✋"
+  ],
+  [
+   "De câte ori coboară bărbia la cuvântul „banană”?",
+   "de 3 ori",
+   [
+    "o dată",
+    "de 2 ori",
+    "de 4 ori"
+   ],
+   "ba-na-nă: 3.",
+   "✋"
+  ],
+  [
+   "Fazan! Ce cuvânt începe cu ultima silabă din „iepure”?",
+   "rechin",
+   [
+    "urs",
+    "minge",
+    "lup"
+   ],
+   "ie-pu-re → re-chin.",
+   "🦈"
+  ],
+  [
+   "Fazan! Ce cuvânt începe cu ultima silabă din „pisică”?",
+   "cățel",
+   [
+    "minge",
+    "soare",
+    "lup"
+   ],
+   "pi-si-că → că-țel.",
+   "🐶"
+  ],
+  [
+   "Fazan! Ce cuvânt începe cu ultima silabă din „lămâie”?",
+   "iepure",
+   [
+    "lămâie",
+    "urs",
+    "măr"
+   ],
+   "lă-mâ-ie → ie-pu-re.",
+   "🐇"
+  ],
+  [
+   "Fazan! Ce cuvânt începe cu ultima silabă din „cămilă”?",
+   "lămâie",
+   [
+    "cămilă",
+    "pisică",
+    "banană"
+   ],
+   "că-mi-lă → lă-mâ-ie.",
+   "🍋"
+  ],
+  [
+   "Cuvântul „urs” are o singură silabă.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "urs: o bătaie din palme.",
+   "✅"
+  ],
+  [
+   "Cuvântul „pisică” are 2 silabe.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "pi-si-că: 3 silabe.",
+   "❌"
+  ],
+  [
+   "Fiecare silabă se aude când gura se deschide.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Gura se deschide la fiecare silabă.",
+   "✅"
+  ],
+  [
+   "Cuvântul „mașină” are 4 silabe.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "ma-și-nă: 3 silabe.",
+   "❌"
+  ],
+  [
+   "Care cuvânt are o singură silabă?",
+   "pom",
+   [
+    "pisică",
+    "mamă",
+    "banană"
+   ],
+   "pom: o bătaie.",
+   "🌳"
+  ],
+  [
+   "Care cuvânt are 2 silabe?",
+   "vacă",
+   [
+    "urs",
+    "pisică",
+    "elefant"
+   ],
+   "va-că: 2 silabe.",
+   "🐄"
+  ],
+  [
+   "Care cuvânt are 3 silabe?",
+   "albină",
+   [
+    "cal",
+    "vacă",
+    "nor"
+   ],
+   "al-bi-nă: 3 silabe.",
+   "🐝"
+  ],
+  [
+   "Care cuvânt are 4 silabe?",
+   "bicicletă",
+   [
+    "balon",
+    "pisică",
+    "tren"
+   ],
+   "bi-ci-cle-tă: 4 silabe.",
+   "🚲"
+  ],
+  [
+   "Câte silabe are cuvântul „tren”?",
+   "1",
+   [
+    "2",
+    "3",
+    "4"
+   ],
+   "tren: o silabă.",
+   "🚂"
+  ],
+  [
+   "Câte silabe are cuvântul „zebră”?",
+   "2",
+   [
+    "1",
+    "3",
+    "4"
+   ],
+   "ze-bră: 2 silabe.",
+   "🦓"
+  ],
+  [
+   "Câte silabe are cuvântul „girafă”?",
+   "3",
+   [
+    "2",
+    "4",
+    "1"
+   ],
+   "gi-ra-fă: 3 silabe.",
+   "🦒"
+  ]
+ ],
+ "normal": [
+  [
+   "Care despărțire în silabe este corectă?",
+   "pi-si-că",
+   [
+    "pis-i-că",
+    "p-isi-că",
+    "pisi-că"
+   ],
+   "pi-si-că.",
+   "🐱"
+  ],
+  [
+   "Care despărțire în silabe este corectă? (cuvântul „banană”)",
+   "ba-na-nă",
+   [
+    "ban-a-nă",
+    "b-ana-nă",
+    "bana-nă"
+   ],
+   "ba-na-nă.",
+   "🍌"
+  ],
+  [
+   "Care despărțire în silabe este corectă? (cuvântul „păpușă”)",
+   "pă-pu-șă",
+   [
+    "păp-u-șă",
+    "pă-puș-ă",
+    "p-ăpu-șă"
+   ],
+   "pă-pu-șă.",
+   "🪆"
+  ],
+  [
+   "Care despărțire în silabe este corectă? (cuvântul „mașină”)",
+   "ma-și-nă",
+   [
+    "maș-i-nă",
+    "m-așin-ă",
+    "ma-ș-ină"
+   ],
+   "ma-și-nă.",
+   "🚗"
+  ],
+  [
+   "Care despărțire în silabe este corectă? (cuvântul „copac”)",
+   "co-pac",
+   [
+    "cop-ac",
+    "c-opac",
+    "copa-c"
+   ],
+   "co-pac.",
+   "🌳"
+  ],
+  [
+   "Care despărțire în silabe este corectă? (cuvântul „elefant”)",
+   "e-le-fant",
+   [
+    "el-e-fant",
+    "ele-fa-nt",
+    "e-lef-ant"
+   ],
+   "e-le-fant.",
+   "🐘"
+  ],
+  [
+   "Câte silabe are cuvântul „telefon”?",
+   "3",
+   [
+    "2",
+    "4",
+    "5"
+   ],
+   "te-le-fon: 3 silabe.",
+   "📞"
+  ],
+  [
+   "Câte silabe are cuvântul „televizor”?",
+   "4",
+   [
+    "3",
+    "5",
+    "2"
+   ],
+   "te-le-vi-zor: 4 silabe.",
+   "📺"
+  ],
+  [
+   "Câte silabe are cuvântul „crocodil”?",
+   "3",
+   [
+    "2",
+    "4",
+    "5"
+   ],
+   "cro-co-dil: 3 silabe.",
+   "🐊"
+  ],
+  [
+   "Câte silabe are cuvântul „hipopotam”?",
+   "4",
+   [
+    "3",
+    "5",
+    "2"
+   ],
+   "hi-po-po-tam: 4 silabe.",
+   "🦛"
+  ],
+  [
+   "Câte silabe are cuvântul „umbrelă”?",
+   "3",
+   [
+    "2",
+    "4",
+    "1"
+   ],
+   "um-bre-lă: 3 silabe.",
+   "☂️"
+  ],
+  [
+   "Câte silabe are cuvântul „ghiozdan”?",
+   "2",
+   [
+    "1",
+    "3",
+    "4"
+   ],
+   "ghioz-dan: 2 silabe.",
+   "🎒"
+  ],
+  [
+   "Câte silabe are cuvântul „portocală”?",
+   "4",
+   [
+    "3",
+    "5",
+    "2"
+   ],
+   "por-to-ca-lă: 4 silabe.",
+   "🍊"
+  ],
+  [
+   "Câte silabe are cuvântul „zăpadă”?",
+   "3",
+   [
+    "2",
+    "4",
+    "1"
+   ],
+   "ză-pa-dă: 3 silabe.",
+   "❄️"
+  ],
+  [
+   "Câte silabe are cuvântul „veveriță”?",
+   "4",
+   [
+    "3",
+    "5",
+    "2"
+   ],
+   "ve-ve-ri-ță: 4 silabe.",
+   "🐿️"
+  ],
+  [
+   "Câte silabe are cuvântul „zmeu”?",
+   "1",
+   [
+    "2",
+    "3",
+    "4"
+   ],
+   "zmeu: o silabă.",
+   "🪁"
+  ],
+  [
+   "Care este silaba din mijloc în „banană”?",
+   "na",
+   [
+    "ba",
+    "nă",
+    "an"
+   ],
+   "ba-na-nă: mijlocul e „na”.",
+   "🍌"
+  ],
+  [
+   "Care este silaba din mijloc în „păpușă”?",
+   "pu",
+   [
+    "pă",
+    "șă",
+    "uș"
+   ],
+   "pă-pu-șă: mijlocul e „pu”.",
+   "🪆"
+  ],
+  [
+   "Care este silaba din mijloc în „albină”?",
+   "bi",
+   [
+    "al",
+    "nă",
+    "lb"
+   ],
+   "al-bi-nă: mijlocul e „bi”.",
+   "🐝"
+  ],
+  [
+   "Care este a doua silabă din „ciocolată”?",
+   "co",
+   [
+    "cio",
+    "la",
+    "tă"
+   ],
+   "cio-co-la-tă: a doua e „co”.",
+   "🍫"
+  ],
+  [
+   "Care este a treia silabă din „televizor”?",
+   "vi",
+   [
+    "te",
+    "le",
+    "zor"
+   ],
+   "te-le-vi-zor: a treia e „vi”.",
+   "📺"
+  ],
+  [
+   "Ce cuvânt începe cu silaba „ma”?",
+   "mașină",
+   [
+    "lună",
+    "capră",
+    "pisică"
+   ],
+   "ma-și-nă.",
+   "🚗"
+  ],
+  [
+   "Ce cuvânt începe cu silaba „pi”?",
+   "pisică",
+   [
+    "copil",
+    "lună",
+    "soare"
+   ],
+   "pi-si-că.",
+   "🐱"
+  ],
+  [
+   "Ce cuvânt se termină cu silaba „că”?",
+   "vacă",
+   [
+    "lună",
+    "capră",
+    "casă"
+   ],
+   "va-că.",
+   "🐄"
+  ],
+  [
+   "Ce cuvânt se termină cu silaba „re”?",
+   "soare",
+   [
+    "lună",
+    "vacă",
+    "mamă"
+   ],
+   "soa-re.",
+   "☀️"
+  ],
+  [
+   "Ce cuvânt se termină cu silaba „nă”?",
+   "lună",
+   [
+    "soare",
+    "casă",
+    "floare"
+   ],
+   "lu-nă.",
+   "🌙"
+  ],
+  [
+   "Ce silabă lipsește? „pi-…-că”",
+   "si",
+   [
+    "sa",
+    "ca",
+    "pi"
+   ],
+   "pi-si-că.",
+   "🐱"
+  ],
+  [
+   "Ce silabă lipsește? „ba-…-nă”",
+   "na",
+   [
+    "ba",
+    "ma",
+    "ne"
+   ],
+   "ba-na-nă.",
+   "🍌"
+  ],
+  [
+   "Ce silabă lipsește? „…-pac”",
+   "co",
+   [
+    "ca",
+    "pa",
+    "cu"
+   ],
+   "co-pac.",
+   "🌳"
+  ],
+  [
+   "Ce silabă lipsește? „ma-și-…”",
+   "nă",
+   [
+    "na",
+    "ma",
+    "ne"
+   ],
+   "ma-și-nă.",
+   "🚗"
+  ],
+  [
+   "Ce silabă lipsește? „e-…-fant”",
+   "le",
+   [
+    "la",
+    "fe",
+    "ne"
+   ],
+   "e-le-fant.",
+   "🐘"
+  ],
+  [
+   "Ce cuvânt obții dacă pui silaba „ma” înaintea silabei „re”?",
+   "mare",
+   [
+    "rema",
+    "masă",
+    "mere"
+   ],
+   "ma + re = mare.",
+   "🌊"
+  ],
+  [
+   "Ce cuvânt obții din silabele „să” și „ca” puse invers?",
+   "casă",
+   [
+    "sacă",
+    "cană",
+    "masă"
+   ],
+   "să-ca invers: ca-să.",
+   "🏠"
+  ],
+  [
+   "Ce cuvânt obții dacă schimbi ordinea silabelor „te” și „car”?",
+   "carte",
+   [
+    "terca",
+    "cartof",
+    "certe"
+   ],
+   "car + te = carte.",
+   "📕"
+  ],
+  [
+   "Ce cuvânt obții din silabele „co”, „pil”?",
+   "copil",
+   [
+    "copac",
+    "pilot",
+    "colac"
+   ],
+   "co + pil = copil.",
+   "🧒"
+  ],
+  [
+   "Ce cuvânt obții din silabele „flu”, „tu”, „re”?",
+   "fluture",
+   [
+    "flutur",
+    "turture",
+    "flaut"
+   ],
+   "flu + tu + re = fluture.",
+   "🦋"
+  ],
+  [
+   "Ce cuvânt obții din silabele „gi”, „ra”, „fă”?",
+   "girafă",
+   [
+    "garaj",
+    "grăunță",
+    "garofă"
+   ],
+   "gi + ra + fă = girafă.",
+   "🦒"
+  ],
+  [
+   "Fazan! Ce cuvânt începe cu ultima silabă din „mamă”?",
+   "măgar",
+   [
+    "lună",
+    "soare",
+    "câine"
+   ],
+   "ma-mă → mă-gar.",
+   "🫏"
+  ],
+  [
+   "Fazan! Ce cuvânt începe cu ultima silabă din „carte”?",
+   "telefon",
+   [
+    "caiet",
+    "ușă",
+    "penar"
+   ],
+   "car-te → te-le-fon.",
+   "📞"
+  ],
+  [
+   "Fazan! Ce cuvânt începe cu ultima silabă din „vulpe”?",
+   "pește",
+   [
+    "lup",
+    "vulpe",
+    "urs"
+   ],
+   "vul-pe → peș-te.",
+   "🐟"
+  ],
+  [
+   "Fazan! Ce cuvânt începe cu ultima silabă din „masă”?",
+   "săpun",
+   [
+    "masă",
+    "lună",
+    "ceas"
+   ],
+   "ma-să → să-pun.",
+   "🧼"
+  ],
+  [
+   "Fazan! Ce cuvânt începe cu ultima silabă din „capră”?",
+   "prăjitură",
+   [
+    "capră",
+    "banană",
+    "urs"
+   ],
+   "ca-pră → pră-ji-tu-ră.",
+   "🍰"
+  ],
+  [
+   "Fazan! Ce cuvânt începe cu ultima silabă din „oaie”?",
+   "iepure",
+   [
+    "oaie",
+    "vacă",
+    "lup"
+   ],
+   "oa-ie → ie-pu-re.",
+   "🐇"
+  ],
+  [
+   "Câte jetoane pui pentru cuvântul „floare”?",
+   "2",
+   [
+    "1",
+    "3",
+    "4"
+   ],
+   "floa-re: 2 jetoane.",
+   "🟦"
+  ],
+  [
+   "Câte jetoane pui pentru cuvântul „crocodil”?",
+   "3",
+   [
+    "2",
+    "4",
+    "1"
+   ],
+   "cro-co-dil: 3 jetoane.",
+   "🟦"
+  ],
+  [
+   "Câte jetoane pui pentru cuvântul „pom”?",
+   "1",
+   [
+    "2",
+    "3",
+    "4"
+   ],
+   "pom: 1 jeton.",
+   "🟦"
+  ],
+  [
+   "Care cuvânt are mai multe silabe?",
+   "elefant",
+   [
+    "urs",
+    "cal",
+    "lup"
+   ],
+   "e-le-fant: 3.",
+   "🐘"
+  ],
+  [
+   "Care cuvânt are mai puține silabe?",
+   "leu",
+   [
+    "pisică",
+    "banană",
+    "albină"
+   ],
+   "leu: 1 silabă.",
+   "🦁"
+  ],
+  [
+   "Care cuvânt are tot atâtea silabe ca „mamă”?",
+   "tată",
+   [
+    "pisică",
+    "urs",
+    "elefant"
+   ],
+   "ma-mă, ta-tă: 2 și 2.",
+   "👨"
+  ],
+  [
+   "Care cuvânt are tot atâtea silabe ca „pisică”?",
+   "lămâie",
+   [
+    "vacă",
+    "cal",
+    "minge"
+   ],
+   "lă-mâ-ie: 3 silabe.",
+   "🍋"
+  ],
+  [
+   "Cuvântul „elefant” are mai multe silabe decât „urs”.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "3 față de 1.",
+   "✅"
+  ],
+  [
+   "Cuvântul „ciocolată” are 3 silabe.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "cio-co-la-tă: 4 silabe.",
+   "❌"
+  ],
+  [
+   "Cuvintele „casă” și „masă” au același număr de silabe.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Ambele au 2.",
+   "✅"
+  ],
+  [
+   "Prima silabă din „lună” este „nă”.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Prima e „lu”.",
+   "❌"
+  ],
+  [
+   "Care despărțire în silabe este corectă? (cuvântul „albină”)",
+   "al-bi-nă",
+   [
+    "alb-i-nă",
+    "a-lbi-nă",
+    "albi-nă"
+   ],
+   "al-bi-nă.",
+   "🐝"
+  ],
+  [
+   "Câte silabe are cuvântul „bunica”?",
+   "3",
+   [
+    "2",
+    "4",
+    "1"
+   ],
+   "bu-ni-ca: 3 silabe.",
+   "👵"
+  ]
+ ],
+ "greu": [
+  [
+   "Câte silabe au împreună cuvintele „pisică” și „cal”?",
+   "4",
+   [
+    "3",
+    "5",
+    "2"
+   ],
+   "3 + 1 = 4.",
+   "➕"
+  ],
+  [
+   "Câte silabe au împreună cuvintele „mamă” și „tată”?",
+   "4",
+   [
+    "3",
+    "5",
+    "2"
+   ],
+   "2 + 2 = 4.",
+   "➕"
+  ],
+  [
+   "Câte silabe au împreună „banană” și „măr”?",
+   "4",
+   [
+    "3",
+    "5",
+    "2"
+   ],
+   "3 + 1 = 4.",
+   "➕"
+  ],
+  [
+   "Cu câte silabe are mai mult „ciocolată” decât „casă”?",
+   "cu 2",
+   [
+    "cu 1",
+    "cu 3",
+    "cu 4"
+   ],
+   "4 - 2 = 2.",
+   "➖"
+  ],
+  [
+   "Cu câte silabe are mai mult „elefant” decât „urs”?",
+   "cu 2",
+   [
+    "cu 1",
+    "cu 3",
+    "cu 0"
+   ],
+   "3 - 1 = 2.",
+   "➖"
+  ],
+  [
+   "Ce cuvânt nou obții dacă schimbi prima silabă din „masă” cu „ca”?",
+   "casă",
+   [
+    "cană",
+    "capră",
+    "mască"
+   ],
+   "ca-să.",
+   "🏠"
+  ],
+  [
+   "Ce cuvânt nou obții dacă schimbi prima silabă din „pere” cu „me”?",
+   "mere",
+   [
+    "mare",
+    "pere",
+    "mure"
+   ],
+   "me-re.",
+   "🍎"
+  ],
+  [
+   "Ce cuvânt nou obții dacă schimbi ultima silabă din „casă” cu „pră”?",
+   "capră",
+   [
+    "cană",
+    "carte",
+    "cară"
+   ],
+   "ca-pră.",
+   "🐐"
+  ],
+  [
+   "Ce cuvânt nou obții dacă schimbi ultima silabă din „mare” cu „să”?",
+   "masă",
+   [
+    "mamă",
+    "mască",
+    "mere"
+   ],
+   "ma-să.",
+   "🪑"
+  ],
+  [
+   "Ce cuvânt obții dacă pui silaba „să” după silaba „ma”?",
+   "masă",
+   [
+    "mamă",
+    "mare",
+    "mască"
+   ],
+   "ma + să = masă.",
+   "🪑"
+  ],
+  [
+   "Ce cuvânt obții dacă pui silaba „so” înaintea silabei „ră”?",
+   "soră",
+   [
+    "oră",
+    "rasă",
+    "sare"
+   ],
+   "so + ră = soră.",
+   "👧"
+  ],
+  [
+   "Care cuvânt are 2 silabe și începe cu „ca”?",
+   "cană",
+   [
+    "cal",
+    "copac",
+    "cămilă"
+   ],
+   "ca-nă.",
+   "🫖"
+  ],
+  [
+   "Care cuvânt are 3 silabe și începe cu „pi”?",
+   "pisică",
+   [
+    "pisoi",
+    "pită",
+    "pian"
+   ],
+   "pi-si-că.",
+   "🐱"
+  ],
+  [
+   "Care cuvânt are 1 silabă și numește un animal?",
+   "lup",
+   [
+    "lupoaică",
+    "vulpe",
+    "iepure"
+   ],
+   "lup: o silabă.",
+   "🐺"
+  ],
+  [
+   "Care cuvânt are 4 silabe și numește un animal?",
+   "hipopotam",
+   [
+    "elefant",
+    "girafă",
+    "crocodil"
+   ],
+   "hi-po-po-tam: 4.",
+   "🦛"
+  ],
+  [
+   "Care cuvânt are 4 silabe și numește un fruct?",
+   "portocală",
+   [
+    "banană",
+    "căpșună",
+    "cireașă"
+   ],
+   "por-to-ca-lă: 4.",
+   "🍊"
+  ],
+  [
+   "Care cuvânt are 3 silabe și numește o legumă?",
+   "roșie",
+   [
+    "ardei",
+    "morcov",
+    "ceapă"
+   ],
+   "ro-și-e: 3 silabe.",
+   "🍅"
+  ],
+  [
+   "Care șir de cuvinte este un fazan corect?",
+   "pisică – cămilă – lămâie",
+   [
+    "pisică – lămâie – cămilă",
+    "cămilă – pisică – lămâie",
+    "lămâie – pisică – cămilă"
+   ],
+   "că, apoi lă.",
+   "🔗"
+  ],
+  [
+   "Care șir de cuvinte, cu „lămâie”, este un fazan corect?",
+   "lămâie – iepure – rechin",
+   [
+    "iepure – lămâie – rechin",
+    "rechin – iepure – lămâie",
+    "lămâie – rechin – iepure"
+   ],
+   "ie, apoi re.",
+   "🔗"
+  ],
+  [
+   "Care șir este un fazan corect?",
+   "vulpe – pește – telefon",
+   [
+    "vulpe – telefon – pește",
+    "pește – vulpe – telefon",
+    "telefon – pește – vulpe"
+   ],
+   "pe, apoi te.",
+   "🔗"
+  ],
+  [
+   "Ce cuvânt continuă fazanul „casă – săpun – …”?",
+   "punte",
+   [
+    "pisică",
+    "masă",
+    "urs"
+   ],
+   "să-pun → pun-te.",
+   "🌉"
+  ],
+  [
+   "Ce cuvânt continuă fazanul „pisică – cămilă – …”?",
+   "lămâie",
+   [
+    "lup",
+    "masă",
+    "soare"
+   ],
+   "că-mi-lă → lă-mâ-ie.",
+   "🍋"
+  ],
+  [
+   "Ce cuvânt continuă fazanul „mătură – rățușcă – …”?",
+   "cămilă",
+   [
+    "lup",
+    "masă",
+    "urs"
+   ],
+   "ră-țuș-că → că-mi-lă.",
+   "🐪"
+  ],
+  [
+   "Ce cuvânt continuă fazanul „capră – prăjitură – …”?",
+   "rățușcă",
+   [
+    "urs",
+    "leu",
+    "pisică"
+   ],
+   "pră-ji-tu-ră → ră-țuș-că.",
+   "🦆"
+  ],
+  [
+   "Care pereche de cuvinte are același număr de silabe?",
+   "pisică și banană",
+   [
+    "pisică și urs",
+    "banană și cal",
+    "mamă și elefant"
+   ],
+   "3 și 3.",
+   "⚖️"
+  ],
+  [
+   "Care pereche are același număr de silabe?",
+   "lup și pom",
+   [
+    "lup și lupoaică",
+    "pom și pomușor",
+    "cal și căluț"
+   ],
+   "1 și 1.",
+   "⚖️"
+  ],
+  [
+   "Care pereche de cuvinte lungi are același număr de silabe?",
+   "televizor și portocală",
+   [
+    "televizor și minge",
+    "portocală și pom",
+    "televizor și urs"
+   ],
+   "4 și 4.",
+   "⚖️"
+  ],
+  [
+   "Ordonează cuvintele după numărul de silabe, de la cel mai scurt: „pisică, urs, minge”",
+   "urs, minge, pisică",
+   [
+    "pisică, minge, urs",
+    "minge, urs, pisică",
+    "urs, pisică, minge"
+   ],
+   "1, 2, 3 silabe.",
+   "📊"
+  ],
+  [
+   "Ordonează de la cel mai lung: „cal, ciocolată, casă”",
+   "ciocolată, casă, cal",
+   [
+    "cal, casă, ciocolată",
+    "casă, cal, ciocolată",
+    "ciocolată, cal, casă"
+   ],
+   "4, 2, 1 silabe.",
+   "📊"
+  ],
+  [
+   "Câte silabe are cuvântul „pisici”?",
+   "3",
+   [
+    "2",
+    "4",
+    "1"
+   ],
+   "pi-si-ci: 3 silabe.",
+   "🐈"
+  ],
+  [
+   "Câte silabe are cuvântul „cireașă”?",
+   "3",
+   [
+    "2",
+    "4",
+    "1"
+   ],
+   "ci-rea-șă: 3 silabe.",
+   "🍒"
+  ],
+  [
+   "Câte silabe are cuvântul „pălărie”?",
+   "4",
+   [
+    "3",
+    "5",
+    "2"
+   ],
+   "pă-lă-ri-e: 4 silabe.",
+   "👒"
+  ],
+  [
+   "Câte silabe are cuvântul „rândunică”?",
+   "4",
+   [
+    "3",
+    "5",
+    "2"
+   ],
+   "rân-du-ni-că: 4 silabe.",
+   "🐦"
+  ],
+  [
+   "Câte silabe are cuvântul „ciocănitoare”?",
+   "5",
+   [
+    "4",
+    "6",
+    "3"
+   ],
+   "cio-că-ni-toa-re: 5 silabe.",
+   "🐦"
+  ],
+  [
+   "Câte silabe are cuvântul „dinozaur”?",
+   "4",
+   [
+    "3",
+    "5",
+    "2"
+   ],
+   "di-no-za-ur: 4 silabe.",
+   "🦖"
+  ],
+  [
+   "Câte silabe are cuvântul „autobuz”?",
+   "3",
+   [
+    "2",
+    "4",
+    "5"
+   ],
+   "au-to-buz: 3 silabe.",
+   "🚌"
+  ],
+  [
+   "Câte bătăi din palme are propoziția „Ana are mere.”?",
+   "6",
+   [
+    "5",
+    "4",
+    "7"
+   ],
+   "A-na a-re me-re: 6.",
+   "👏"
+  ],
+  [
+   "Câte silabe are în total „Pisica bea lapte.”?",
+   "6",
+   [
+    "5",
+    "7",
+    "4"
+   ],
+   "pi-si-ca (3) bea (1) lap-te (2) = 6.",
+   "👏"
+  ],
+  [
+   "Câte silabe are în total „Ursul doarme.”?",
+   "4",
+   [
+    "3",
+    "5",
+    "2"
+   ],
+   "ur-sul (2) doar-me (2) = 4.",
+   "👏"
+  ],
+  [
+   "Ce silabă lipsește din ambele cuvinte? „…-să” și „…-pră”",
+   "ca",
+   [
+    "ma",
+    "pa",
+    "ra"
+   ],
+   "ca-să, ca-pră.",
+   "🧩"
+  ],
+  [
+   "Ce silabă lipsește din ambele cuvinte? „ma-…” și „ca-…”",
+   "să",
+   [
+    "nă",
+    "ră",
+    "mă"
+   ],
+   "ma-să, ca-să.",
+   "🧩"
+  ],
+  [
+   "Ce silabă lipsește din ambele? „lu-…” și „ba-na-…”",
+   "nă",
+   [
+    "lă",
+    "mă",
+    "să"
+   ],
+   "lu-nă, ba-na-nă.",
+   "🧩"
+  ],
+  [
+   "Ce silabă e comună în „pisică” și „vacă”?",
+   "că",
+   [
+    "pi",
+    "si",
+    "va"
+   ],
+   "Ambele se termină în „că”.",
+   "🔍"
+  ],
+  [
+   "Ce silabă e comună în „masă” și „mașină”?",
+   "ma",
+   [
+    "să",
+    "și",
+    "nă"
+   ],
+   "Ambele încep cu „ma”.",
+   "🔍"
+  ],
+  [
+   "Ce silabă e comună în „copac” și „copil”?",
+   "co",
+   [
+    "pac",
+    "pil",
+    "op"
+   ],
+   "Ambele încep cu „co”.",
+   "🔍"
+  ],
+  [
+   "Cuvântul „ciocănitoare” are cele mai multe silabe dintre „urs, casă, ciocănitoare, banană”.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "5 silabe.",
+   "✅"
+  ],
+  [
+   "Cuvântul „pom” are mai multe silabe decât „pisică”.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "1 față de 3.",
+   "❌"
+  ],
+  [
+   "Dacă adaugi o silabă la un cuvânt de 2 silabe, obții 3 silabe.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "2 + 1 = 3.",
+   "✅"
+  ],
+  [
+   "„Ca-să” și „să-ca” sunt același cuvânt.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Doar „casă” are înțeles.",
+   "❌"
+  ],
+  [
+   "Ce cuvânt obții din silabele „ca” și „pră”?",
+   "capră",
+   [
+    "cară",
+    "capac",
+    "carte"
+   ],
+   "ca + pră = capră.",
+   "🐐"
+  ],
+  [
+   "Care cuvânt are prima silabă „ie”?",
+   "iepure",
+   [
+    "lămâie",
+    "oaie",
+    "pâine"
+   ],
+   "ie-pu-re.",
+   "🐇"
+  ],
+  [
+   "Care cuvânt are ultima silabă „ie”?",
+   "lămâie",
+   [
+    "iepure",
+    "iarnă",
+    "ied"
+   ],
+   "lă-mâ-ie.",
+   "🍋"
+  ],
+  [
+   "Care cuvânt are 2 silabe și se termină cu „re”?",
+   "soare",
+   [
+    "iepure",
+    "fluture",
+    "mere de vară"
+   ],
+   "soa-re: 2 silabe.",
+   "☀️"
+  ],
+  [
+   "Câte silabe are în total „Mama gătește.”?",
+   "5",
+   [
+    "4",
+    "6",
+    "3"
+   ],
+   "ma-ma (2) gă-teș-te (3) = 5.",
+   "👏"
+  ],
+  [
+   "Ce silabă lipsește din ambele? „pi-si-…” și „va-…”",
+   "că",
+   [
+    "ca",
+    "să",
+    "nă"
+   ],
+   "pi-si-că, va-că.",
+   "🧩"
+  ],
+  [
+   "Care despărțire în silabe este corectă pentru „ciocolată”?",
+   "cio-co-la-tă",
+   [
+    "ci-oco-la-tă",
+    "cioc-ol-a-tă",
+    "cio-col-a-tă"
+   ],
+   "cio-co-la-tă: 4 silabe.",
+   "🍫"
+  ]
+ ]
+}

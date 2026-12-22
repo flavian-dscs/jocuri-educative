@@ -1,0 +1,1814 @@
+{
+ "id": "1-romana-sunete-care-se-canta",
+ "titlu": "Sunete pe care le putem cânta și sunete care se opresc",
+ "clasa": 1,
+ "materie": "romana",
+ "usor": [
+  [
+   "Pe care sunet îl putem cânta lung, cu gura deschisă?",
+   "o",
+   [
+    "p",
+    "t",
+    "c"
+   ],
+   "Ooooo! Se poate cânta.",
+   "🎵"
+  ],
+  [
+   "Pe care sunet îl putem cânta lung?",
+   "e",
+   [
+    "c",
+    "p",
+    "t"
+   ],
+   "Eeeee! Se poate cânta.",
+   "🎶"
+  ],
+  [
+   "Ce sunet putem cânta cât vrem?",
+   "a",
+   [
+    "p",
+    "t",
+    "c"
+   ],
+   "Aaaaa! Aerul iese liber.",
+   "🎤"
+  ],
+  [
+   "Care sunet se poate cânta, ca într-un cântec?",
+   "u",
+   [
+    "p",
+    "c",
+    "t"
+   ],
+   "Uuuuu! Se cântă.",
+   "🎼"
+  ],
+  [
+   "Care sunet cântă?",
+   "i",
+   [
+    "t",
+    "p",
+    "c"
+   ],
+   "Iiiii! Se cântă.",
+   "🎵"
+  ],
+  [
+   "Care sunet se cântă lung?",
+   "ă",
+   [
+    "p",
+    "t",
+    "c"
+   ],
+   "Ăăăăă! Se cântă.",
+   "🎶"
+  ],
+  [
+   "Ce sunet se poate ține lung, cu gura deschisă?",
+   "î",
+   [
+    "c",
+    "t",
+    "p"
+   ],
+   "Îîîîî! Se cântă.",
+   "🎤"
+  ],
+  [
+   "Care sunet se oprește imediat?",
+   "t",
+   [
+    "a",
+    "u",
+    "o"
+   ],
+   "Sunetul t se oprește.",
+   "✋"
+  ],
+  [
+   "Care sunet nu se poate cânta lung?",
+   "p",
+   [
+    "i",
+    "u",
+    "e"
+   ],
+   "Sunetul p se oprește.",
+   "✋"
+  ],
+  [
+   "Ce sunet se termină imediat, nu îl putem cânta?",
+   "c",
+   [
+    "a",
+    "o",
+    "e"
+   ],
+   "Sunetul c se oprește.",
+   "✋"
+  ],
+  [
+   "Când cântăm sunetul „a”, cum este gura?",
+   "larg deschisă",
+   [
+    "strâns închisă",
+    "cu buzele lipite",
+    "cu dinții strânși"
+   ],
+   "Gura e larg deschisă.",
+   "😮"
+  ],
+  [
+   "Când spunem sunetul „p”, ce fac buzele?",
+   "se lipesc, apoi se deschid",
+   [
+    "stau larg deschise tot timpul",
+    "nu se mișcă deloc",
+    "se țuguie ca la „u”"
+   ],
+   "Buzele se lipesc la p.",
+   "👄"
+  ],
+  [
+   "Cum iese aerul când cântăm „aaaa”?",
+   "liber, fără să se lovească",
+   [
+    "se lovește de buze și se oprește",
+    "nu iese deloc din gură",
+    "iese doar pe nas"
+   ],
+   "Aerul iese liber.",
+   "💨"
+  ],
+  [
+   "De ce se lovește aerul când spunem sunetul „s”?",
+   "de dinți",
+   [
+    "de buzele lipite",
+    "de nas",
+    "de urechi"
+   ],
+   "La s aerul șuieră printre dinți.",
+   "🦷"
+  ],
+  [
+   "Ce sunet cântă în silaba „ma”?",
+   "a",
+   [
+    "m",
+    "n",
+    "p"
+   ],
+   "În ma cântă a.",
+   "🎵"
+  ],
+  [
+   "Ce sunet cântă în silaba „ti”?",
+   "i",
+   [
+    "t",
+    "d",
+    "p"
+   ],
+   "În ti cântă i.",
+   "🎵"
+  ],
+  [
+   "Ce sunet cântă în silaba „pu”?",
+   "u",
+   [
+    "p",
+    "b",
+    "t"
+   ],
+   "În pu cântă u.",
+   "🎵"
+  ],
+  [
+   "Ce sunet cântă în silaba „lo”?",
+   "o",
+   [
+    "l",
+    "n",
+    "m"
+   ],
+   "În lo cântă o.",
+   "🎵"
+  ],
+  [
+   "Ce sunet cântă în silaba „ne”?",
+   "e",
+   [
+    "n",
+    "m",
+    "l"
+   ],
+   "În ne cântă e.",
+   "🎵"
+  ],
+  [
+   "Ce sunet cântă în silaba „ră”?",
+   "ă",
+   [
+    "r",
+    "l",
+    "n"
+   ],
+   "În ră cântă ă.",
+   "🎵"
+  ],
+  [
+   "Ce sunet cântă în silaba „cu”?",
+   "u",
+   [
+    "c",
+    "g",
+    "p"
+   ],
+   "În cu cântă u.",
+   "🎵"
+  ],
+  [
+   "Ce sunet cântă în silaba „sa”?",
+   "a",
+   [
+    "s",
+    "z",
+    "ș"
+   ],
+   "În sa cântă a.",
+   "🎵"
+  ],
+  [
+   "Ce sunet cântă în silaba „bo”?",
+   "o",
+   [
+    "b",
+    "p",
+    "d"
+   ],
+   "În bo cântă o.",
+   "🎵"
+  ],
+  [
+   "Ce sunet se sprijină pe „a” în silaba „pa”?",
+   "p",
+   [
+    "a",
+    "o",
+    "u"
+   ],
+   "p se sprijină pe a.",
+   "🤝"
+  ],
+  [
+   "Câte sunete care cântă are cuvântul „urs”?",
+   "1",
+   [
+    "2",
+    "3",
+    "0"
+   ],
+   "u-r-s: cântă doar u.",
+   "🐻"
+  ],
+  [
+   "Câte sunete care cântă are cuvântul „pisică”?",
+   "3",
+   [
+    "2",
+    "4",
+    "1"
+   ],
+   "p-i-s-i-c-ă: i, i, ă.",
+   "🐱"
+  ],
+  [
+   "Câte sunete care cântă are cuvântul „banană”?",
+   "3",
+   [
+    "2",
+    "4",
+    "1"
+   ],
+   "a, a, ă.",
+   "🍌"
+  ],
+  [
+   "Câte sunete care cântă are cuvântul „mama”?",
+   "2",
+   [
+    "1",
+    "3",
+    "4"
+   ],
+   "a și a.",
+   "👩"
+  ],
+  [
+   "Câte sunete care cântă are cuvântul „pom”?",
+   "1",
+   [
+    "2",
+    "3",
+    "0"
+   ],
+   "Doar o cântă.",
+   "🌳"
+  ],
+  [
+   "Câte sunete care cântă are cuvântul „casă”?",
+   "2",
+   [
+    "1",
+    "3",
+    "4"
+   ],
+   "a și ă.",
+   "🏠"
+  ],
+  [
+   "Câte sunete care cântă are cuvântul „lup”?",
+   "1",
+   [
+    "2",
+    "3",
+    "0"
+   ],
+   "Doar u.",
+   "🐺"
+  ],
+  [
+   "În fiecare silabă se ascunde un sunet care cântă.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Fiecare silabă are sunetul ei care cântă.",
+   "✅"
+  ],
+  [
+   "Sunetul „p” se poate cânta lung, ca „a”.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "p se oprește imediat.",
+   "❌"
+  ],
+  [
+   "Sunetul „o” se poate cânta lung.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Ooooo!",
+   "✅"
+  ],
+  [
+   "Sunetul „t” se poate cânta cât vrem.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "t se oprește imediat.",
+   "❌"
+  ],
+  [
+   "Ce sunete cântă în cuvântul „motan”?",
+   "o și a",
+   [
+    "m și t",
+    "t și n",
+    "m și n"
+   ],
+   "mo-tan: o și a.",
+   "🐱"
+  ],
+  [
+   "Ce sunet cântă în cuvântul „cal”?",
+   "a",
+   [
+    "c",
+    "l",
+    "n"
+   ],
+   "c-a-l: cântă a.",
+   "🐴"
+  ],
+  [
+   "Ce sunet cântă în cuvântul „nor”?",
+   "o",
+   [
+    "n",
+    "r",
+    "m"
+   ],
+   "n-o-r: cântă o.",
+   "☁️"
+  ],
+  [
+   "Ce sunet cântă în cuvântul „pui”?",
+   "u",
+   [
+    "p",
+    "t",
+    "c"
+   ],
+   "p-u-i: cântă u.",
+   "🐥"
+  ],
+  [
+   "Ce sunet cântă în cuvântul „nas”?",
+   "a",
+   [
+    "n",
+    "s",
+    "m"
+   ],
+   "n-a-s: cântă a.",
+   "👃"
+  ],
+  [
+   "Care grup are numai sunete care cântă?",
+   "a, o, u",
+   [
+    "p, t, c",
+    "a, p, o",
+    "m, a, t"
+   ],
+   "a, o, u se cântă.",
+   "🎶"
+  ],
+  [
+   "Care grup are numai sunete care se opresc?",
+   "p, t, c",
+   [
+    "a, o, u",
+    "e, i, ă",
+    "a, t, o"
+   ],
+   "p, t, c se opresc.",
+   "✋"
+  ],
+  [
+   "Cu ce sunet care cântă începe cuvântul „arici”?",
+   "a",
+   [
+    "r",
+    "i",
+    "c"
+   ],
+   "a-rici.",
+   "🦔"
+  ],
+  [
+   "Cu ce sunet care cântă începe cuvântul „ursuleț”?",
+   "u",
+   [
+    "r",
+    "s",
+    "e"
+   ],
+   "ur-su-leț.",
+   "🧸"
+  ],
+  [
+   "Cu ce sunet care cântă începe cuvântul „elefant”?",
+   "e",
+   [
+    "l",
+    "f",
+    "a"
+   ],
+   "e-le-fant.",
+   "🐘"
+  ],
+  [
+   "Cu ce sunet care cântă începe cuvântul „inimă”?",
+   "i",
+   [
+    "n",
+    "m",
+    "ă"
+   ],
+   "i-ni-mă.",
+   "❤️"
+  ],
+  [
+   "Cu ce sunet care cântă începe cuvântul „înghețată”?",
+   "î",
+   [
+    "n",
+    "g",
+    "a"
+   ],
+   "în-ghe-ța-tă.",
+   "🍦"
+  ],
+  [
+   "Ce sunet cântă la sfârșitul cuvântului „casă”?",
+   "ă",
+   [
+    "c",
+    "s",
+    "a"
+   ],
+   "ca-să: ă.",
+   "🏠"
+  ],
+  [
+   "Ce sunet cântă la sfârșitul cuvântului „mare”?",
+   "e",
+   [
+    "m",
+    "r",
+    "a"
+   ],
+   "ma-re: e.",
+   "🌊"
+  ],
+  [
+   "Ce sunet cântă la sfârșitul cuvântului „taxi”?",
+   "i",
+   [
+    "t",
+    "x",
+    "a"
+   ],
+   "ta-xi: i.",
+   "🚕"
+  ],
+  [
+   "Ce sunet cântă la sfârșitul cuvântului „pisica”?",
+   "a",
+   [
+    "p",
+    "s",
+    "c"
+   ],
+   "pi-si-ca: a.",
+   "🐈"
+  ],
+  [
+   "Mai târziu, sunetele care cântă se vor numi...",
+   "vocale",
+   [
+    "silabe",
+    "propoziții",
+    "cuvinte"
+   ],
+   "Le vei numi vocale.",
+   "📚"
+  ],
+  [
+   "Ce sunet cântă în silaba „fu”?",
+   "u",
+   [
+    "f",
+    "v",
+    "o"
+   ],
+   "În fu cântă u.",
+   "🎵"
+  ],
+  [
+   "Ce sunet cântă în silaba „di”?",
+   "i",
+   [
+    "d",
+    "t",
+    "e"
+   ],
+   "În di cântă i.",
+   "🎵"
+  ],
+  [
+   "Ce sunet cântă în cuvântul „pod”?",
+   "o",
+   [
+    "p",
+    "d",
+    "b"
+   ],
+   "p-o-d: cântă o.",
+   "🌉"
+  ]
+ ],
+ "normal": [
+  [
+   "Câte sunete care cântă are cuvântul „lapte”?",
+   "2",
+   [
+    "1",
+    "3",
+    "4"
+   ],
+   "lap-te: a și e.",
+   "🥛"
+  ],
+  [
+   "Câte sunete care cântă are cuvântul „balon”?",
+   "2",
+   [
+    "1",
+    "3",
+    "4"
+   ],
+   "ba-lon: a și o.",
+   "🎈"
+  ],
+  [
+   "Câte sunete care cântă are cuvântul „copac”?",
+   "2",
+   [
+    "1",
+    "3",
+    "4"
+   ],
+   "co-pac: o și a.",
+   "🌳"
+  ],
+  [
+   "Câte sunete care cântă are cuvântul „mașină”?",
+   "3",
+   [
+    "2",
+    "4",
+    "1"
+   ],
+   "ma-și-nă: a, i, ă.",
+   "🚗"
+  ],
+  [
+   "Câte sunete care cântă are cuvântul „brad”?",
+   "1",
+   [
+    "2",
+    "3",
+    "0"
+   ],
+   "Doar a.",
+   "🌲"
+  ],
+  [
+   "Câte sunete care cântă are cuvântul „melc”?",
+   "1",
+   [
+    "2",
+    "3",
+    "0"
+   ],
+   "Doar e.",
+   "🐌"
+  ],
+  [
+   "Câte sunete care cântă are cuvântul „telefon”?",
+   "3",
+   [
+    "2",
+    "4",
+    "1"
+   ],
+   "e, e, o.",
+   "📞"
+  ],
+  [
+   "Câte sunete care cântă are cuvântul „pepene”?",
+   "3",
+   [
+    "2",
+    "4",
+    "1"
+   ],
+   "e, e, e.",
+   "🍉"
+  ],
+  [
+   "Câte sunete care cântă are cuvântul „rață”?",
+   "2",
+   [
+    "1",
+    "3",
+    "4"
+   ],
+   "a și ă.",
+   "🦆"
+  ],
+  [
+   "Câte sunete care nu cântă are cuvântul „pom”?",
+   "2",
+   [
+    "1",
+    "3",
+    "0"
+   ],
+   "p și m.",
+   "🌳"
+  ],
+  [
+   "Câte sunete care nu cântă are cuvântul „nas”?",
+   "2",
+   [
+    "1",
+    "3",
+    "0"
+   ],
+   "n și s.",
+   "👃"
+  ],
+  [
+   "Câte sunete care nu cântă are cuvântul „banană”?",
+   "3",
+   [
+    "2",
+    "4",
+    "1"
+   ],
+   "b, n, n.",
+   "🍌"
+  ],
+  [
+   "Câte sunete care nu cântă are cuvântul „urs”?",
+   "2",
+   [
+    "1",
+    "3",
+    "0"
+   ],
+   "r și s.",
+   "🐻"
+  ],
+  [
+   "Ce sunet cântă în silaba „mi”?",
+   "i",
+   [
+    "m",
+    "n",
+    "a"
+   ],
+   "În mi cântă i.",
+   "🎵"
+  ],
+  [
+   "Ce sunet cântă în silaba „tă”?",
+   "ă",
+   [
+    "t",
+    "d",
+    "a"
+   ],
+   "În tă cântă ă.",
+   "🎵"
+  ],
+  [
+   "Ce sunet cântă în silaba „lon”?",
+   "o",
+   [
+    "l",
+    "n",
+    "a"
+   ],
+   "În lon cântă o.",
+   "🎵"
+  ],
+  [
+   "Ce sunet cântă în silaba „pac”?",
+   "a",
+   [
+    "p",
+    "c",
+    "o"
+   ],
+   "În pac cântă a.",
+   "🎵"
+  ],
+  [
+   "Ce sunet cântă în silaba „fant”?",
+   "a",
+   [
+    "f",
+    "n",
+    "t"
+   ],
+   "În fant cântă a.",
+   "🎵"
+  ],
+  [
+   "Ce sunet cântă în silaba „mur”?",
+   "u",
+   [
+    "m",
+    "r",
+    "o"
+   ],
+   "În mur cântă u.",
+   "🎵"
+  ],
+  [
+   "Ce sunete cântă în cuvântul „lună”?",
+   "u și ă",
+   [
+    "l și n",
+    "u și n",
+    "l și ă"
+   ],
+   "lu-nă: u și ă.",
+   "🌙"
+  ],
+  [
+   "Ce sunete cântă în cuvântul „masă”?",
+   "a și ă",
+   [
+    "m și s",
+    "a și s",
+    "m și ă"
+   ],
+   "ma-să: a și ă.",
+   "🪑"
+  ],
+  [
+   "Ce sunete cântă în cuvântul „copil”?",
+   "o și i",
+   [
+    "c și p",
+    "p și l",
+    "c și o"
+   ],
+   "co-pil: o și i.",
+   "🧒"
+  ],
+  [
+   "Ce sunete cântă în cuvântul „vulpe”?",
+   "u și e",
+   [
+    "v și l",
+    "l și p",
+    "v și e"
+   ],
+   "vul-pe: u și e.",
+   "🦊"
+  ],
+  [
+   "Care sunet NU cântă în cuvântul „lapte”?",
+   "p",
+   [
+    "a",
+    "e",
+    "nici a, nici e"
+   ],
+   "p se oprește.",
+   "🥛"
+  ],
+  [
+   "Care sunet NU cântă în cuvântul „mare”?",
+   "r",
+   [
+    "a",
+    "e",
+    "nici a, nici e"
+   ],
+   "r nu cântă.",
+   "🌊"
+  ],
+  [
+   "Care sunet cântă în cuvântul „tren”?",
+   "e",
+   [
+    "t",
+    "r",
+    "n"
+   ],
+   "t-r-e-n: cântă e.",
+   "🚂"
+  ],
+  [
+   "Pe ce sunet se sprijină „t” în silaba „to”?",
+   "o",
+   [
+    "t",
+    "p",
+    "c"
+   ],
+   "t se sprijină pe o.",
+   "🤝"
+  ],
+  [
+   "Pe ce sunet se sprijină „m” în silaba „mi”?",
+   "i",
+   [
+    "m",
+    "n",
+    "a"
+   ],
+   "m se sprijină pe i.",
+   "🤝"
+  ],
+  [
+   "Pe ce sunet se sprijină „c” în silaba „că”?",
+   "ă",
+   [
+    "c",
+    "a",
+    "t"
+   ],
+   "c se sprijină pe ă.",
+   "🤝"
+  ],
+  [
+   "Ce silabă formezi dacă „p” se sprijină pe „o”?",
+   "po",
+   [
+    "op",
+    "pu",
+    "pa"
+   ],
+   "p + o = po.",
+   "🧩"
+  ],
+  [
+   "Ce silabă formezi dacă „m” se sprijină pe „u”?",
+   "mu",
+   [
+    "um",
+    "ma",
+    "mi"
+   ],
+   "m + u = mu.",
+   "🧩"
+  ],
+  [
+   "Ce silabă formezi dacă „t” se sprijină pe „e”?",
+   "te",
+   [
+    "et",
+    "ta",
+    "ti"
+   ],
+   "t + e = te.",
+   "🧩"
+  ],
+  [
+   "Ce silabă formezi dacă „l” se sprijină pe „a”?",
+   "la",
+   [
+    "al",
+    "le",
+    "lu"
+   ],
+   "l + a = la.",
+   "🧩"
+  ],
+  [
+   "Ce sunet care cântă lipsește? „m-…-r” (măr)",
+   "ă",
+   [
+    "a",
+    "o",
+    "e"
+   ],
+   "m-ă-r.",
+   "🍎"
+  ],
+  [
+   "Ce sunet care cântă lipsește? „p-…-m” (pom)",
+   "o",
+   [
+    "a",
+    "u",
+    "e"
+   ],
+   "p-o-m.",
+   "🌳"
+  ],
+  [
+   "Ce sunet care cântă lipsește? „l-…-p” (lup)",
+   "u",
+   [
+    "o",
+    "a",
+    "i"
+   ],
+   "l-u-p.",
+   "🐺"
+  ],
+  [
+   "Ce sunet care cântă lipsește? „n-…-s” (nas)",
+   "a",
+   [
+    "o",
+    "u",
+    "e"
+   ],
+   "n-a-s.",
+   "👃"
+  ],
+  [
+   "Care cuvânt are un singur sunet care cântă?",
+   "lup",
+   [
+    "lună",
+    "casă",
+    "balon"
+   ],
+   "l-u-p: doar u.",
+   "🐺"
+  ],
+  [
+   "Care cuvânt are 2 sunete care cântă?",
+   "casă",
+   [
+    "urs",
+    "pom",
+    "pisică"
+   ],
+   "a și ă.",
+   "🏠"
+  ],
+  [
+   "Care cuvânt are 3 sunete care cântă?",
+   "pisică",
+   [
+    "urs",
+    "casă",
+    "nas"
+   ],
+   "i, i, ă.",
+   "🐱"
+  ],
+  [
+   "Câte silabe și câte sunete care cântă are „banană”?",
+   "3 silabe și 3 sunete care cântă",
+   [
+    "3 silabe și 2 sunete care cântă",
+    "2 silabe și 3 sunete care cântă",
+    "6 silabe și 6 sunete care cântă"
+   ],
+   "Fiecare silabă are sunetul ei care cântă.",
+   "🍌"
+  ],
+  [
+   "Câte silabe și câte sunete care cântă are „mamă”?",
+   "2 silabe și 2 sunete care cântă",
+   [
+    "2 silabe și 4 sunete care cântă",
+    "4 silabe și 2 sunete care cântă",
+    "1 silabă și 2 sunete care cântă"
+   ],
+   "ma-mă: a și ă.",
+   "👩"
+  ],
+  [
+   "Când spunem „mmmm”, cum sunt buzele?",
+   "lipite, iar aerul iese pe nas",
+   [
+    "larg deschise, ca la „a”",
+    "rotunjite, ca la „o”",
+    "despărțite, cu limba afară"
+   ],
+   "La m buzele sunt lipite.",
+   "👄"
+  ],
+  [
+   "Când spunem „ssss”, ce auzim?",
+   "un șuierat, ca de șarpe",
+   [
+    "un cântec cu gura deschisă",
+    "un sunet care se oprește brusc",
+    "un bâzâit de albină"
+   ],
+   "s șuieră ca șarpele.",
+   "🐍"
+  ],
+  [
+   "Când spunem „zzzz”, ce auzim?",
+   "un bâzâit, ca de albină",
+   [
+    "un șuierat de șarpe",
+    "un cântec cu gura larg deschisă",
+    "un sunet care se oprește brusc"
+   ],
+   "z bâzâie ca albina.",
+   "🐝"
+  ],
+  [
+   "Un cuvânt poate avea mai multe sunete care cântă.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "banană are 3.",
+   "✅"
+  ],
+  [
+   "Sunetul „m” cântă cu gura larg deschisă, ca „a”.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "La m buzele sunt lipite.",
+   "❌"
+  ],
+  [
+   "Sunetul „t” se sprijină pe un sunet care cântă ca să formeze silaba.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "ta, to, tu.",
+   "✅"
+  ],
+  [
+   "Cuvântul „lup” are 2 sunete care cântă.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Are doar u.",
+   "❌"
+  ],
+  [
+   "Ce sunete cântă în cuvântul „ursuleț”?",
+   "u, u, e",
+   [
+    "r, s, l",
+    "u, s, e",
+    "r, u, ț"
+   ],
+   "ur-su-leț: u, u, e.",
+   "🧸"
+  ],
+  [
+   "Câte sunete care cântă are cuvântul „albină”?",
+   "3",
+   [
+    "2",
+    "4",
+    "1"
+   ],
+   "al-bi-nă: a, i, ă.",
+   "🐝"
+  ],
+  [
+   "Câte sunete care cântă are cuvântul „hipopotam”?",
+   "4",
+   [
+    "3",
+    "5",
+    "2"
+   ],
+   "hi-po-po-tam: i, o, o, a.",
+   "🦛"
+  ],
+  [
+   "Ce sunete cântă în cuvântul „papuc”?",
+   "a și u",
+   [
+    "p și c",
+    "a și p",
+    "u și c"
+   ],
+   "pa-puc: a și u.",
+   "🩴"
+  ],
+  [
+   "Ce sunete cântă în cuvântul „ramă”?",
+   "a și ă",
+   [
+    "r și m",
+    "a și m",
+    "r și ă"
+   ],
+   "ra-mă: a și ă.",
+   "🖼️"
+  ],
+  [
+   "Ce silabă formezi dacă „s” se sprijină pe „o”?",
+   "so",
+   [
+    "os",
+    "sa",
+    "su"
+   ],
+   "s + o = so.",
+   "🧩"
+  ],
+  [
+   "Care sunet seamănă cu suflatul în lumânare și nu se cântă cu gura deschisă?",
+   "f",
+   [
+    "a",
+    "o",
+    "e"
+   ],
+   "ffff: aerul trece printre buze și dinți.",
+   "🕯️"
+  ]
+ ],
+ "greu": [
+  [
+   "Câte sunete care cântă au împreună „pom” și „casă”?",
+   "3",
+   [
+    "2",
+    "4",
+    "5"
+   ],
+   "1 + 2 = 3.",
+   "➕"
+  ],
+  [
+   "Câte sunete care cântă au împreună „pisică” și „lup”?",
+   "4",
+   [
+    "3",
+    "5",
+    "2"
+   ],
+   "3 + 1 = 4.",
+   "➕"
+  ],
+  [
+   "Cu câte sunete care cântă are mai mult „banană” decât „urs”?",
+   "cu 2",
+   [
+    "cu 1",
+    "cu 3",
+    "cu 0"
+   ],
+   "3 - 1 = 2.",
+   "➖"
+  ],
+  [
+   "Ce cuvânt are tot atâtea sunete care cântă ca „mamă”?",
+   "tată",
+   [
+    "urs",
+    "pisică",
+    "banană"
+   ],
+   "2 și 2.",
+   "⚖️"
+  ],
+  [
+   "Ce cuvânt are tot atâtea sunete care cântă ca „pisică”?",
+   "mașină",
+   [
+    "casă",
+    "lup",
+    "mamă"
+   ],
+   "i, i, ă și a, i, ă.",
+   "⚖️"
+  ],
+  [
+   "Care cuvânt are mai multe sunete care nu cântă decât sunete care cântă?",
+   "brad",
+   [
+    "apă",
+    "ac",
+    "os"
+   ],
+   "b, r, d față de a.",
+   "🌲"
+  ],
+  [
+   "Care cuvânt are numai sunete care cântă?",
+   "ou",
+   [
+    "os",
+    "ac",
+    "urs"
+   ],
+   "o și u cântă.",
+   "🥚"
+  ],
+  [
+   "Care cuvânt are un singur sunet care nu cântă?",
+   "apă",
+   [
+    "brad",
+    "melc",
+    "tren"
+   ],
+   "a-p-ă: doar p.",
+   "💧"
+  ],
+  [
+   "Ce cuvânt obții dacă schimbi sunetul care cântă din „pui” (u) cu „a”?",
+   "pai",
+   [
+    "pom",
+    "pui",
+    "poi"
+   ],
+   "p-a-i.",
+   "🌾"
+  ],
+  [
+   "Ce cuvânt obții dacă schimbi sunetul care cântă din „vas” cu „i”?",
+   "vis",
+   [
+    "vas",
+    "vos",
+    "vus"
+   ],
+   "v-i-s.",
+   "💭"
+  ],
+  [
+   "Ce cuvânt obții dacă schimbi sunetul care cântă din „sac” cu „u”?",
+   "suc",
+   [
+    "sac",
+    "soc",
+    "sec"
+   ],
+   "s-u-c: sucul.",
+   "🧃"
+  ],
+  [
+   "Ce cuvânt obții dacă schimbi sunetul care cântă din „mere” (primul e) cu „a”?",
+   "mare",
+   [
+    "mere",
+    "mure",
+    "more"
+   ],
+   "m-a-r-e.",
+   "🌊"
+  ],
+  [
+   "Ce cuvânt obții dacă schimbi primul sunet care cântă din „mare” cu „u”?",
+   "mure",
+   [
+    "mare",
+    "mere",
+    "mire"
+   ],
+   "m-u-r-e.",
+   "🫐"
+  ],
+  [
+   "Ce cuvânt obții dacă schimbi sunetul care cântă din „lac” cu „o”?",
+   "loc",
+   [
+    "lac",
+    "luc",
+    "lec"
+   ],
+   "l-o-c.",
+   "📍"
+  ],
+  [
+   "Ce cuvânt obții dacă schimbi sunetul care cântă din „mac” cu „i”?",
+   "mic",
+   [
+    "mac",
+    "moc",
+    "mec"
+   ],
+   "m-i-c.",
+   "🤏"
+  ],
+  [
+   "Ce cuvânt obții dacă schimbi sunetul care cântă din „dor” cu „a”?",
+   "dar",
+   [
+    "dor",
+    "dur",
+    "dir"
+   ],
+   "d-a-r: un dar e un cadou.",
+   "🎁"
+  ],
+  [
+   "Ce cuvânt obții dacă schimbi sunetul care cântă din „bun” cu „a”?",
+   "ban",
+   [
+    "bun",
+    "bin",
+    "bon"
+   ],
+   "b-a-n.",
+   "🪙"
+  ],
+  [
+   "Ce cuvânt obții dacă schimbi sunetul care cântă din „fir” cu „a”?",
+   "far",
+   [
+    "fir",
+    "fur",
+    "fer"
+   ],
+   "f-a-r.",
+   "🗼"
+  ],
+  [
+   "Ce cuvânt obții dacă schimbi primul sunet care cântă din „lună” cu „â”?",
+   "lână",
+   [
+    "lună",
+    "lenă",
+    "lină"
+   ],
+   "l-â-n-ă.",
+   "🧶"
+  ],
+  [
+   "Ce cuvânt obții dacă schimbi sunetul care cântă din „sac” cu „e”?",
+   "sec",
+   [
+    "sac",
+    "sic",
+    "sâc"
+   ],
+   "s-e-c: uscat.",
+   "🏜️"
+  ],
+  [
+   "Ce cuvânt are 3 sunete, începe cu „p”, se termină cu „m”, iar la mijloc cântă „o”?",
+   "pom",
+   [
+    "pas",
+    "pod",
+    "mop"
+   ],
+   "p-o-m.",
+   "🌳"
+  ],
+  [
+   "Ce cuvânt are 3 sunete, începe cu „l”, se termină cu „p”, iar la mijloc cântă „u”?",
+   "lup",
+   [
+    "lac",
+    "lut",
+    "pul"
+   ],
+   "l-u-p.",
+   "🐺"
+  ],
+  [
+   "Ce cuvânt are 4 sunete, iar sunetele care cântă sunt „a” și „ă”?",
+   "casă",
+   [
+    "pisică",
+    "lup",
+    "pepene"
+   ],
+   "c-a-s-ă.",
+   "🏠"
+  ],
+  [
+   "Ce cuvânt are 6 sunete, iar sunetele care cântă sunt „a”, „a”, „ă”?",
+   "banană",
+   [
+    "pisică",
+    "casă",
+    "mașină"
+   ],
+   "b-a-n-a-n-ă.",
+   "🍌"
+  ],
+  [
+   "Câte sunete care cântă are propoziția „Ana are mere.”?",
+   "6",
+   [
+    "5",
+    "4",
+    "3"
+   ],
+   "A-na a-re me-re: 6.",
+   "🍎"
+  ],
+  [
+   "Care cuvânt începe cu un sunet care cântă?",
+   "arici",
+   [
+    "lup",
+    "brad",
+    "casă"
+   ],
+   "a-rici începe cu a.",
+   "🦔"
+  ],
+  [
+   "Care cuvânt se termină cu un sunet care nu cântă?",
+   "melc",
+   [
+    "casă",
+    "mare",
+    "lună"
+   ],
+   "m-e-l-c: c nu cântă.",
+   "🐌"
+  ],
+  [
+   "Care cuvânt începe și se termină cu un sunet care cântă?",
+   "apă",
+   [
+    "lup",
+    "urs",
+    "brad"
+   ],
+   "a...ă.",
+   "💧"
+  ],
+  [
+   "Care cuvânt are la mijloc un sunet care cântă, între două care nu cântă?",
+   "sac",
+   [
+    "apă",
+    "urs",
+    "ac"
+   ],
+   "s-a-c.",
+   "🎒"
+  ],
+  [
+   "Ce sunet care cântă se repetă în „banană”?",
+   "a",
+   [
+    "n",
+    "b",
+    "ă"
+   ],
+   "b-a-n-a-n-ă: a de 2 ori.",
+   "🍌"
+  ],
+  [
+   "Ce sunet care cântă se repetă în „pepene”?",
+   "e",
+   [
+    "p",
+    "n",
+    "a"
+   ],
+   "e de 3 ori.",
+   "🍉"
+  ],
+  [
+   "Ce sunet care cântă se repetă în „pisică”?",
+   "i",
+   [
+    "s",
+    "c",
+    "ă"
+   ],
+   "i de 2 ori.",
+   "🐱"
+  ],
+  [
+   "Câte silabe are un cuvânt cu 3 sunete care cântă, ca „pisică”?",
+   "3",
+   [
+    "2",
+    "4",
+    "6"
+   ],
+   "Fiecare silabă are sunetul ei care cântă.",
+   "🐱"
+  ],
+  [
+   "De ce sunetul „p” nu poate forma singur o silabă?",
+   "se oprește și are nevoie de un sunet care cântă",
+   [
+    "e prea lung și obosește gura",
+    "se cântă prea tare",
+    "se aude doar pe nas"
+   ],
+   "p se sprijină pe a, o, u.",
+   "🤝"
+  ],
+  [
+   "Ce silabă formezi dacă „c” se sprijină pe „a”, iar după ea vine „să”?",
+   "ca, iar cuvântul e „casă”",
+   [
+    "ac, iar cuvântul e „acsă”",
+    "co, iar cuvântul e „coasă”",
+    "ca, iar cuvântul e „casa mare”"
+   ],
+   "ca + să = casă.",
+   "🏠"
+  ],
+  [
+   "Ce cuvânt formezi din silabele „p” + „i”, „s” + „i”, „c” + „ă”?",
+   "pisică",
+   [
+    "păsică",
+    "pisici",
+    "pisicuță"
+   ],
+   "pi-si-că.",
+   "🐱"
+  ],
+  [
+   "Ce cuvânt formezi din „m” + „a” și „s” + „ă”?",
+   "masă",
+   [
+    "mase",
+    "mamă",
+    "casă"
+   ],
+   "ma-să.",
+   "🪑"
+  ],
+  [
+   "Ce cuvânt formezi din „l” + „u” și „n” + „ă”?",
+   "lună",
+   [
+    "lână",
+    "lame",
+    "nulă"
+   ],
+   "lu-nă.",
+   "🌙"
+  ],
+  [
+   "Ce sunet care cântă lipsește din ambele? „p-…-m” și „n-…-r”",
+   "o",
+   [
+    "a",
+    "u",
+    "e"
+   ],
+   "pom și nor.",
+   "🔍"
+  ],
+  [
+   "Ce sunet care cântă lipsește din ambele? „c-…-l” și „n-…-s”",
+   "a",
+   [
+    "o",
+    "u",
+    "e"
+   ],
+   "cal și nas.",
+   "🔍"
+  ],
+  [
+   "Ce sunet care cântă lipsește din ambele? „l-…-p” și „…-r-s”",
+   "u",
+   [
+    "o",
+    "a",
+    "e"
+   ],
+   "lup și urs.",
+   "🔍"
+  ],
+  [
+   "Sunetele care cântă se pot spune fără ajutorul altui sunet.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "a, o, u se spun singure.",
+   "✅"
+  ],
+  [
+   "Cuvântul „brad” are mai multe sunete care cântă decât „apă”.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "brad 1, apă 2.",
+   "❌"
+  ],
+  [
+   "„Pisică” și „mașină” au același număr de sunete care cântă.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Ambele au 3.",
+   "✅"
+  ],
+  [
+   "Fiecare sunet care nu cântă formează singur o silabă.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Se sprijină pe un sunet care cântă.",
+   "❌"
+  ],
+  [
+   "Care pereche are același număr de sunete care cântă?",
+   "lup și pom",
+   [
+    "lup și casă",
+    "pom și banană",
+    "casă și pisică"
+   ],
+   "1 și 1.",
+   "⚖️"
+  ],
+  [
+   "Care pereche are același număr de sunete care cântă? (2 și 2)",
+   "casă și lună",
+   [
+    "casă și urs",
+    "lună și banană",
+    "urs și pisică"
+   ],
+   "a, ă și u, ă.",
+   "⚖️"
+  ],
+  [
+   "Ordonează după numărul de sunete care cântă, de la cel mai mic: „pisică, urs, casă”",
+   "urs, casă, pisică",
+   [
+    "pisică, casă, urs",
+    "casă, urs, pisică",
+    "urs, pisică, casă"
+   ],
+   "1, 2, 3.",
+   "📊"
+  ],
+  [
+   "Care sunet NU cântă în cuvântul „ursuleț”?",
+   "s",
+   [
+    "u",
+    "e",
+    "nici u, nici e"
+   ],
+   "s șuieră, nu cântă.",
+   "🧸"
+  ],
+  [
+   "Care sunet cântă în silaba „bre” din „umbrelă”?",
+   "e",
+   [
+    "b",
+    "r",
+    "l"
+   ],
+   "În bre cântă e.",
+   "☂️"
+  ],
+  [
+   "Câte sunete care nu cântă are cuvântul „brad”?",
+   "3",
+   [
+    "2",
+    "4",
+    "1"
+   ],
+   "b, r, d.",
+   "🌲"
+  ],
+  [
+   "Câte sunete care nu cântă are cuvântul „tren”?",
+   "3",
+   [
+    "2",
+    "4",
+    "1"
+   ],
+   "t, r, n.",
+   "🚂"
+  ],
+  [
+   "Ce cuvânt formezi din „c” + „o” și „p” + „i” + „l”?",
+   "copil",
+   [
+    "copac",
+    "capul",
+    "cupa"
+   ],
+   "co-pil.",
+   "🧒"
+  ],
+  [
+   "Care cuvânt are 2 sunete care cântă și 2 care nu cântă?",
+   "casă",
+   [
+    "brad",
+    "pisică",
+    "urs"
+   ],
+   "c, s și a, ă.",
+   "🏠"
+  ],
+  [
+   "Care cuvânt are 1 sunet care cântă și 3 care nu cântă?",
+   "melc",
+   [
+    "lup",
+    "casă",
+    "apă"
+   ],
+   "m, l, c și e.",
+   "🐌"
+  ]
+ ]
+}

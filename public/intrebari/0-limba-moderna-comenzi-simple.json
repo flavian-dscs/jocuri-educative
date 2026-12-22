@@ -1003,7 +1003,7 @@
    "Ce faci? Stand up! Clap your hands! Sit down!",
    "mă ridic, bat, stau",
    [
-    "stau, sar, bat",
+    "stau jos, sar, bat din palme",
     "sar, stau, bat"
    ],
    "Ordinea comenzilor."
@@ -1120,7 +1120,7 @@
    "Care pereche e corectă?",
    "Come here – vino aici",
    [
-    "Come here – pleacă",
+    "Come here – pleacă de aici",
     "Come here – sari"
    ],
    "Come here: vino aici."
@@ -1274,7 +1274,7 @@
    "trebuia să se ridice",
    [
     "nimic",
-    "trebuia să sară"
+    "trebuia să sară în sus"
    ],
    "Stand up: ridică-te."
   ],
@@ -1283,7 +1283,7 @@
    "trebuia din palme",
    [
     "nimic",
-    "trebuia să stea"
+    "trebuia să stea jos"
    ],
    "Hands: mâinile."
   ],
@@ -1390,7 +1390,7 @@
    "Ce comenzi ai făcut? 🧍👏🪑",
    "Stand up, clap, sit down",
    [
-    "Jump, clap, stand up",
+    "Jump, clap, stand up, sit down",
     "Sit down, jump, clap"
    ],
    "Ridică-te, bate, stai jos."
@@ -1400,7 +1400,7 @@
    "Jump, touch your nose",
    [
     "Sit down, clap",
-    "Come here, jump"
+    "Come here, jump, clap your hands"
    ],
    "Sari, apoi nasul."
   ],

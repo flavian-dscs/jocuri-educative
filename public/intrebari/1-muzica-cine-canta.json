@@ -646,11 +646,11 @@
   ],
   [
    "Ce întrebare ne punem dacă auzim cuvinte?",
-   "Vocea e groasă, mai subțire sau de copil?",
+   "Vocea e groasă, subțire sau de copil?",
    [
-    "E pian sau vioară?",
-    "Ce culoare are haina?",
-    "Cât de mare e sala?"
+    "E pian sau vioară? Are clape?",
+    "Ce culoare are haina celui care cântă?",
+    "Cât de mare e sala de concert?"
    ],
    "Ascultăm vocea."
   ],
@@ -778,8 +778,8 @@
    "Fiecare om are vocea lui, ca și chipul lui. Ce înseamnă?",
    "vocile oamenilor sunt diferite",
    [
-    "toți au aceeași voce",
-    "doar copiii au voce",
+    "toți oamenii au aceeași voce",
+    "doar copiii au voce, adulții nu",
     "vocile nu se aud"
    ],
    "Fiecare voce e unică."
@@ -788,7 +788,7 @@
    "Cum poți ghici că la telefon e bunicul, nu bunica?",
    "vocea e mai groasă și mai joasă",
    [
-    "vocea e mai subțire",
+    "vocea e mai subțire și mai înaltă",
     "vorbește mai repede",
     "are ochelari"
    ],
@@ -798,9 +798,9 @@
    "Cum poți ghici că la telefon e verișoara ta mică?",
    "vocea e subțire și luminoasă",
    [
-    "vocea e groasă",
+    "vocea e groasă și joasă",
     "vocea e joasă",
-    "vocea e ca a unchiului"
+    "vocea e ca a unchiului ei, groasă"
    ],
    "Vocea de copil e subțire."
   ],
@@ -893,7 +893,7 @@
    "asculți și spui cine cântă",
    [
     "cânți tu mereu",
-    "desenezi",
+    "desenezi pe foaie ce auzi la radio",
     "dansezi"
    ],
    "Ghicim după voce sau instrument."
@@ -983,7 +983,7 @@
    "o voce de bărbat și o chitară",
    [
     "doar o chitară",
-    "doar o voce de copil",
+    "doar o voce de copil și o tobă",
     "o vioară și o femeie"
    ],
    "Doi interpreți: om și instrument."
@@ -992,7 +992,7 @@
    "De ce ne ajută melodia fără cuvinte să ghicim un instrument?",
    "instrumentele nu rostesc cuvinte",
    [
-    "instrumentele cântă versuri",
+    "instrumentele cântă versuri lungi",
     "oamenii nu cântă fără cuvinte",
     "nu ne ajută"
    ],
@@ -1122,11 +1122,11 @@
   ],
   [
    "Care e ordinea bună de ghicit?",
-   "ascult dacă are cuvinte, apoi ascult vocea sau instrumentul",
+   "întâi ascult dacă are cuvinte, apoi vocea",
    [
-    "ghicesc înainte să ascult",
-    "mă uit pe geam, apoi ghicesc",
-    "ascult doar începutul și plec"
+    "ghicesc înainte să ascult melodia până la capăt",
+    "mă uit pe geam, apoi ghicesc repede",
+    "ascult doar începutul și plec din sală"
    ],
    "Ascultăm pas cu pas."
   ],
@@ -1195,8 +1195,8 @@
    "a bărbatului",
    [
     "a copilului",
-    "la fel",
-    "niciuna"
+    "la fel de joase",
+    "niciuna nu e joasă"
    ],
    "Vocea de bărbat e joasă."
   ],
@@ -1244,9 +1244,9 @@
    "De ce nu putem spune că toți oamenii au aceeași voce?",
    "fiecare om are vocea lui",
    [
-    "toți vorbesc la fel",
-    "vocile nu se aud",
-    "doar copiii au voce"
+    "toți oamenii vorbesc exact la fel",
+    "vocile oamenilor nu se aud",
+    "doar copiii au voce, adulții nu"
    ],
    "Ca și chipul, vocea e a fiecăruia."
   ],
@@ -1254,7 +1254,7 @@
    "Un copil spune: „Melodia nu are cuvinte, deci cântă sigur un bărbat.” Ce greșește?",
    "fără cuvinte e mai probabil un instrument",
    [
-    "nimic",
+    "nimic, are dreptate, cântă sigur un bărbat",
     "trebuia să spună femeie",
     "trebuia să spună copil"
    ],
@@ -1264,9 +1264,9 @@
    "Un copil spune: „Vocea e subțire, deci cântă bunicul.” Ce greșește?",
    "bunicul are de obicei voce groasă",
    [
-    "nimic",
-    "bunicul e un instrument",
-    "vocea subțire e de bărbat"
+    "nimic, e corect ce spune el",
+    "bunicul e de fapt un instrument mare",
+    "vocea subțire e mereu de bărbat"
    ],
    "Vocea subțire e de copil sau de femeie."
   ],
@@ -1274,9 +1274,9 @@
    "Care descriere se potrivește cu vocea de copil?",
    "subțire, ușoară, luminoasă",
    [
-    "groasă, joasă, adâncă",
-    "fără cuvinte, cu arcuș",
-    "cu clape"
+    "groasă, joasă și adâncă",
+    "fără cuvinte, cântată cu arcuș",
+    "cântată pe clape albe și negre"
    ],
    "Vocea copiilor e ușoară."
   ],
@@ -1284,9 +1284,9 @@
    "Care descriere se potrivește cu vioara?",
    "melodie lină, fără cuvinte, cu arcuș",
    [
-    "voce groasă cu versuri",
-    "clape albe și negre",
-    "suflat într-un tub"
+    "voce groasă de bărbat, cu versuri",
+    "clape albe și negre, apăsate",
+    "suflat într-un tub de lemn, cu găuri"
    ],
    "Vioara cântă cu arcușul."
   ],
@@ -1294,9 +1294,9 @@
    "Care descriere se potrivește cu pianul?",
    "melodie fără cuvinte, cântată pe clape",
    [
-    "voce subțire de copil",
-    "corzi ciupite",
-    "arcuș"
+    "voce subțire de copil, cu versuri",
+    "corzi ciupite cu degetele, ca la chitară",
+    "arcuș tras lin pe corzile viorii"
    ],
    "Pianul are clape."
   ],
@@ -1374,9 +1374,9 @@
    "Ce greșeală e aici: „Vioara cântă cu clapele.”",
    "vioara cântă cu arcușul",
    [
-    "vioara cântă cu vocea",
-    "nu e nicio greșeală",
-    "vioara se suflă"
+    "vioara cântă doar cu vocea",
+    "nu e nicio greșeală în propoziție",
+    "vioara se cântă suflând în ea"
    ],
    "Clapele sunt ale pianului."
   ],
@@ -1480,9 +1480,9 @@
    "Ce te ajută să recunoști vocea mamei la telefon, fără s-o vezi?",
    "felul vocii ei, pe care îl cunoști",
    [
-    "culoarea rochiei",
-    "numele telefonului",
-    "ora"
+    "culoarea rochiei pe care o poartă",
+    "numele scris pe telefonul ei",
+    "ora la care te sună de obicei"
    ],
    "Fiecare om are vocea lui."
   ],
@@ -1522,7 +1522,7 @@
    [
     "bunicul",
     "amândoi la fel",
-    "niciunul"
+    "niciunul dintre ei"
    ],
    "Amândoi aveți voce de copil."
   ],
@@ -1538,10 +1538,10 @@
   ],
   [
    "O fetiță cântă un colind și un pian o însoțește. Ce faci ca să le deosebești?",
-   "ascult cine rostește cuvinte și cine cântă doar melodia",
+   "ascult cine rostește cuvinte",
    [
     "mă uit la culoarea pianului",
-    "închid urechile",
+    "îmi astup urechile cu mâinile",
     "ghicesc la întâmplare"
    ],
    "Fetița cântă cuvinte, pianul melodia."
@@ -1588,11 +1588,11 @@
   ],
   [
    "Care e regula lecției?",
-   "ascultăm și recunoaștem cine cântă după voce sau după instrument",
+   "recunoaștem cine cântă după voce sau instrument",
    [
-    "ghicim după haine",
-    "nu ascultăm",
-    "toate vocile sunt la fel"
+    "ghicim cine cântă după hainele pe care le poartă",
+    "nu ascultăm deloc, doar ne uităm la poze",
+    "toate vocile sunt la fel, nu le putem deosebi"
    ],
    "Ascultarea atentă ne spune cine cântă."
   ],
@@ -1620,9 +1620,9 @@
    "De ce vioara poate cânta „lin”?",
    "arcușul alunecă ușor pe corzi",
    [
-    "o lovim tare",
-    "are clape",
-    "suflăm în ea"
+    "o lovim tare cu bețele",
+    "are clape albe și negre",
+    "suflăm cu putere în ea"
    ],
    "Arcușul face sunete line."
   ],

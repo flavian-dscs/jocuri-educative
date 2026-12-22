@@ -29,7 +29,7 @@
    "Good morning!",
    [
     "Goodbye!",
-    "Bye-bye!"
+    "Goodbye, Feni!"
    ],
    "Dimineața spunem Good morning.",
    "🌅"
@@ -74,7 +74,7 @@
    "Ce înseamnă Good morning?",
    "Bună dimineața!",
    [
-    "Noapte bună!",
+    "Noapte bună, Feni!",
     "Pa!"
    ],
    "Good morning e Bună dimineața!"
@@ -138,7 +138,7 @@
    "Good morning!",
    [
     "Goodbye!",
-    "Hello, bye!"
+    "Goodbye, Feni!"
    ],
    "Dimineața: Good morning!"
   ],
@@ -166,7 +166,7 @@
    "I'm fine, thank you!",
    [
     "Goodbye!",
-    "Good morning!"
+    "Good morning, teacher!"
    ],
    "Răspundem I'm fine, thank you."
   ],
@@ -185,7 +185,7 @@
    "Goodbye, Feni!",
    [
     "Hello, Feni!",
-    "Good morning!"
+    "Good morning, Feni!"
    ],
    "Când pleacă cineva, spunem Goodbye."
   ],
@@ -285,7 +285,7 @@
    "Very good! înseamnă...",
    "Foarte bine!",
    [
-    "Foarte rău!",
+    "Foarte rău, Feni!",
     "Pa!"
    ],
    "Very good înseamnă foarte bine."
@@ -305,7 +305,7 @@
    "vulpița Feni",
    [
     "ursul",
-    "iepurele"
+    "iepurașul alb"
    ],
    "Feni e vulpița poliglotă.",
    "🦊"
@@ -428,7 +428,7 @@
    "Good morning!",
    [
     "Goodbye!",
-    "Hi, bye!"
+    "Goodbye, sun!"
    ],
    "Dimineața spunem Good morning."
   ],
@@ -464,7 +464,7 @@
    "Ce înseamnă „Goodbye, Tom!”?",
    "La revedere, Tom!",
    [
-    "Bună, Tom!",
+    "Bună dimineața, Tom!",
     "Da, Tom!"
    ],
    "Goodbye înseamnă La revedere."
@@ -474,7 +474,7 @@
    "Mulțumesc, Feni!",
    [
     "Pa, Feni!",
-    "Bună, Feni!"
+    "Bună dimineața, Feni!"
    ],
    "Thank you înseamnă mulțumesc."
   ],
@@ -521,7 +521,7 @@
    "I'm fine, thank you!",
    [
     "Goodbye!",
-    "Good morning!"
+    "Good morning, teacher!"
    ],
    "La How are you răspundem I'm fine, thank you."
   ],
@@ -538,7 +538,7 @@
    "Feni spune: How are you? Ce spui?",
    "I'm fine, thank you!",
    [
-    "Hello, how are you!",
+    "Hello, how are you, Feni?",
     "Bye-bye!"
    ],
    "Răspundem că suntem bine."
@@ -646,7 +646,7 @@
    "Tom îți dă creionul. Ce îi spui?",
    "Thank you, Tom!",
    [
-    "Goodbye, Tom!",
+    "Good morning, Tom!",
     "Hello, Tom!"
    ],
    "Mulțumim când primim ceva.",
@@ -711,7 +711,7 @@
    "Sunt bine, mulțumesc!",
    [
     "Pa, mulțumesc!",
-    "Bună, ce faci?"
+    "Bună, ce mai faci azi?"
    ],
    "I'm fine, thank you: sunt bine, mulțumesc."
   ],
@@ -747,7 +747,7 @@
    "Thank you, Ana!",
    [
     "Hello, Ana!",
-    "Goodbye, Ana!"
+    "Good morning, Ana!"
    ],
    "Mulțumesc se spune thank you."
   ],
@@ -765,7 +765,7 @@
    "Good morning, Tom!",
    [
     "Goodbye, Tom!",
-    "Thank you, Tom!"
+    "Thank you very much, Tom!"
    ],
    "Dimineața: Good morning."
   ],
@@ -810,7 +810,7 @@
    "I'm fine, thank you!",
    [
     "Hello!",
-    "Good morning!"
+    "Good morning, teacher!"
    ],
    "După întrebare vine răspunsul."
   ],
@@ -1007,7 +1007,7 @@
    "Pe cine întrebăm How are you?",
    "pe un prieten",
    [
-    "pe o carte",
+    "pe o carte de povești",
     "pe o masă"
    ],
    "Întrebăm oamenii ce mai fac."
@@ -1091,7 +1091,7 @@
    "trebuia I'm fine",
    [
     "e corect",
-    "trebuia Hello"
+    "trebuia Good morning"
    ],
    "Răspundem I'm fine, thank you."
   ],
@@ -1200,7 +1200,7 @@
    "Bună dimineața, Feni!",
    [
     "Pa, Feni!",
-    "Mulțumesc, Feni!"
+    "La revedere, dragă Feni!"
    ],
    "Good morning: bună dimineața."
   ],
@@ -1236,7 +1236,7 @@
    "How are you, Tom?",
    [
     "Goodbye, Tom!",
-    "Thank you, Tom!"
+    "Thank you very much, Tom!"
    ],
    "Întrebăm How are you?"
   ],
@@ -1334,7 +1334,7 @@
    "Cum spui „Bună dimineața, doamna!”?",
    "Good morning!",
    [
-    "Goodbye!",
+    "Goodbye, teacher!",
     "Bye-bye!"
    ],
    "Bună dimineața: Good morning."
@@ -1353,7 +1353,7 @@
    "How are you, Feni?",
    [
     "Hello, Feni!",
-    "Bye-bye, Feni!"
+    "Good morning, Feni!"
    ],
    "Ce mai faci: How are you?"
   ],
@@ -1404,7 +1404,7 @@
    "Bună, ce mai faci?",
    [
     "Pa, mulțumesc!",
-    "Bună dimineața!"
+    "Bună dimineața, Ana!"
    ],
    "Hi: bună; how are you: ce mai faci."
   ],
@@ -1485,7 +1485,7 @@
    "I'm fine, thank you.",
    [
     "How are you?",
-    "How are you, Tom?"
+    "How are you today, Tom?"
    ],
    "I'm fine e răspuns."
   ],

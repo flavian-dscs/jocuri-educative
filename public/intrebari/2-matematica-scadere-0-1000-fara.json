@@ -1,0 +1,1662 @@
+{
+ "id": "2-matematica-scadere-0-1000-fara",
+ "titlu": "Scăderea până la 1000, fără trecere peste ordin",
+ "clasa": 2,
+ "materie": "matematica",
+ "usor": [
+  [
+   "155 − 5 = ?",
+   "150",
+   [
+    "105",
+    "151",
+    "50"
+   ],
+   "Unitățile sub unități, zecile sub zeci, sutele sub sute; scădem întâi unitățile."
+  ],
+  [
+   "758 − 1 = ?",
+   "757",
+   [
+    "748",
+    "747",
+    "767"
+   ],
+   "Unitățile sub unități, zecile sub zeci, sutele sub sute; scădem întâi unitățile."
+  ],
+  [
+   "727 − 6 = ?",
+   "721",
+   [
+    "667",
+    "621",
+    "722"
+   ],
+   "Unitățile sub unități, zecile sub zeci, sutele sub sute; scădem întâi unitățile."
+  ],
+  [
+   "955 − 4 = ?",
+   "951",
+   [
+    "915",
+    "961",
+    "952"
+   ],
+   "Unitățile sub unități, zecile sub zeci, sutele sub sute; scădem întâi unitățile."
+  ],
+  [
+   "748 − 1 = ?",
+   "747",
+   [
+    "738",
+    "737",
+    "647"
+   ],
+   "Unitățile sub unități, zecile sub zeci, sutele sub sute; scădem întâi unitățile."
+  ],
+  [
+   "117 − 3 = ?",
+   "114",
+   [
+    "87",
+    "214",
+    "115"
+   ],
+   "Unitățile sub unități, zecile sub zeci, sutele sub sute; scădem întâi unitățile."
+  ],
+  [
+   "852 − 2 = ?",
+   "850",
+   [
+    "832",
+    "840",
+    "851"
+   ],
+   "Unitățile sub unități, zecile sub zeci, sutele sub sute; scădem întâi unitățile."
+  ],
+  [
+   "453 − 3 = ?",
+   "450",
+   [
+    "423",
+    "350",
+    "460"
+   ],
+   "Unitățile sub unități, zecile sub zeci, sutele sub sute; scădem întâi unitățile."
+  ],
+  [
+   "504 − 3 = ?",
+   "501",
+   [
+    "474",
+    "401",
+    "601"
+   ],
+   "Unitățile sub unități, zecile sub zeci, sutele sub sute; scădem întâi unitățile."
+  ],
+  [
+   "267 − 2 = ?",
+   "265",
+   [
+    "247",
+    "266",
+    "255"
+   ],
+   "Unitățile sub unități, zecile sub zeci, sutele sub sute; scădem întâi unitățile."
+  ],
+  [
+   "854 − 2 = ?",
+   "852",
+   [
+    "834",
+    "842",
+    "752"
+   ],
+   "Unitățile sub unități, zecile sub zeci, sutele sub sute; scădem întâi unitățile."
+  ],
+  [
+   "352 − 2 = ?",
+   "350",
+   [
+    "332",
+    "450",
+    "340"
+   ],
+   "Unitățile sub unități, zecile sub zeci, sutele sub sute; scădem întâi unitățile."
+  ],
+  [
+   "359 − 6 = ?",
+   "353",
+   [
+    "299",
+    "453",
+    "354"
+   ],
+   "Unitățile sub unități, zecile sub zeci, sutele sub sute; scădem întâi unitățile."
+  ],
+  [
+   "288 − 5 = ?",
+   "283",
+   [
+    "238",
+    "273",
+    "284"
+   ],
+   "Unitățile sub unități, zecile sub zeci, sutele sub sute; scădem întâi unitățile."
+  ],
+  [
+   "716 − 4 = ?",
+   "712",
+   [
+    "676",
+    "612",
+    "722"
+   ],
+   "Unitățile sub unități, zecile sub zeci, sutele sub sute; scădem întâi unitățile."
+  ],
+  [
+   "745 − 3 = ?",
+   "742",
+   [
+    "715",
+    "743",
+    "732"
+   ],
+   "Unitățile sub unități, zecile sub zeci, sutele sub sute; scădem întâi unitățile."
+  ],
+  [
+   "316 − 2 = ?",
+   "314",
+   [
+    "296",
+    "304",
+    "414"
+   ],
+   "Unitățile sub unități, zecile sub zeci, sutele sub sute; scădem întâi unitățile."
+  ],
+  [
+   "467 − 6 = ?",
+   "461",
+   [
+    "407",
+    "361",
+    "451"
+   ],
+   "Unitățile sub unități, zecile sub zeci, sutele sub sute; scădem întâi unitățile."
+  ],
+  [
+   "610 − 410 = ?",
+   "200",
+   [
+    "201",
+    "300",
+    "100"
+   ],
+   "Unitățile sub unități, zecile sub zeci, sutele sub sute; scădem întâi unitățile."
+  ],
+  [
+   "330 − 120 = ?",
+   "210",
+   [
+    "220",
+    "211",
+    "110"
+   ],
+   "Unitățile sub unități, zecile sub zeci, sutele sub sute; scădem întâi unitățile."
+  ],
+  [
+   "760 − 540 = ?",
+   "220",
+   [
+    "210",
+    "320",
+    "120"
+   ],
+   "Unitățile sub unități, zecile sub zeci, sutele sub sute; scădem întâi unitățile."
+  ],
+  [
+   "410 − 110 = ?",
+   "300",
+   [
+    "290",
+    "200",
+    "310"
+   ],
+   "Unitățile sub unități, zecile sub zeci, sutele sub sute; scădem întâi unitățile."
+  ],
+  [
+   "810 − 200 = ?",
+   "610",
+   [
+    "600",
+    "510",
+    "710"
+   ],
+   "Unitățile sub unități, zecile sub zeci, sutele sub sute; scădem întâi unitățile."
+  ],
+  [
+   "450 − 150 = ?",
+   "300",
+   [
+    "400",
+    "200",
+    "301"
+   ],
+   "Unitățile sub unități, zecile sub zeci, sutele sub sute; scădem întâi unitățile."
+  ],
+  [
+   "430 − 230 = ?",
+   "200",
+   [
+    "190",
+    "100",
+    "210"
+   ],
+   "Unitățile sub unități, zecile sub zeci, sutele sub sute; scădem întâi unitățile."
+  ],
+  [
+   "250 − 110 = ?",
+   "140",
+   [
+    "141",
+    "240",
+    "130"
+   ],
+   "Unitățile sub unități, zecile sub zeci, sutele sub sute; scădem întâi unitățile."
+  ],
+  [
+   "310 − 110 = ?",
+   "200",
+   [
+    "300",
+    "190",
+    "201"
+   ],
+   "Unitățile sub unități, zecile sub zeci, sutele sub sute; scădem întâi unitățile."
+  ],
+  [
+   "360 − 230 = ?",
+   "130",
+   [
+    "30",
+    "230",
+    "140"
+   ],
+   "Unitățile sub unități, zecile sub zeci, sutele sub sute; scădem întâi unitățile."
+  ],
+  [
+   "670 − 250 = ?",
+   "420",
+   [
+    "421",
+    "520",
+    "430"
+   ],
+   "Unitățile sub unități, zecile sub zeci, sutele sub sute; scădem întâi unitățile."
+  ],
+  [
+   "440 − 120 = ?",
+   "320",
+   [
+    "220",
+    "321",
+    "310"
+   ],
+   "Unitățile sub unități, zecile sub zeci, sutele sub sute; scădem întâi unitățile."
+  ],
+  [
+   "447 − 214 = ?",
+   "233",
+   [
+    "234",
+    "333",
+    "223"
+   ],
+   "Unitățile sub unități, zecile sub zeci, sutele sub sute; scădem întâi unitățile."
+  ],
+  [
+   "419 − 103 = ?",
+   "316",
+   [
+    "326",
+    "416",
+    "216"
+   ],
+   "Unitățile sub unități, zecile sub zeci, sutele sub sute; scădem întâi unitățile."
+  ],
+  [
+   "854 − 824 = ?",
+   "30",
+   [
+    "31",
+    "40",
+    "130"
+   ],
+   "Unitățile sub unități, zecile sub zeci, sutele sub sute; scădem întâi unitățile."
+  ],
+  [
+   "389 − 103 = ?",
+   "286",
+   [
+    "186",
+    "386",
+    "287"
+   ],
+   "Unitățile sub unități, zecile sub zeci, sutele sub sute; scădem întâi unitățile."
+  ],
+  [
+   "576 − 420 = ?",
+   "156",
+   [
+    "166",
+    "157",
+    "56"
+   ],
+   "Unitățile sub unități, zecile sub zeci, sutele sub sute; scădem întâi unitățile."
+  ],
+  [
+   "569 − 326 = ?",
+   "243",
+   [
+    "143",
+    "244",
+    "253"
+   ],
+   "Unitățile sub unități, zecile sub zeci, sutele sub sute; scădem întâi unitățile."
+  ],
+  [
+   "456 − 355 = ?",
+   "101",
+   [
+    "102",
+    "111",
+    "1"
+   ],
+   "Unitățile sub unități, zecile sub zeci, sutele sub sute; scădem întâi unitățile."
+  ],
+  [
+   "658 − 238 = ?",
+   "420",
+   [
+    "520",
+    "320",
+    "410"
+   ],
+   "Unitățile sub unități, zecile sub zeci, sutele sub sute; scădem întâi unitățile."
+  ],
+  [
+   "219 − 119 = ?",
+   "100",
+   [
+    "110",
+    "0",
+    "101"
+   ],
+   "Unitățile sub unități, zecile sub zeci, sutele sub sute; scădem întâi unitățile."
+  ],
+  [
+   "538 − 523 = ?",
+   "15",
+   [
+    "16",
+    "115",
+    "5"
+   ],
+   "Unitățile sub unități, zecile sub zeci, sutele sub sute; scădem întâi unitățile."
+  ],
+  [
+   "482 − 242 = ?",
+   "240",
+   [
+    "241",
+    "250",
+    "230"
+   ],
+   "Unitățile sub unități, zecile sub zeci, sutele sub sute; scădem întâi unitățile."
+  ],
+  [
+   "859 − 422 = ?",
+   "437",
+   [
+    "537",
+    "438",
+    "427"
+   ],
+   "Unitățile sub unități, zecile sub zeci, sutele sub sute; scădem întâi unitățile."
+  ],
+  [
+   "809 − 507: cât fac unitățile?",
+   "2",
+   [
+    "0",
+    "3",
+    "16"
+   ],
+   "Scădem ultima cifră din ultima cifră."
+  ],
+  [
+   "653 − 143: cât fac unitățile?",
+   "0",
+   [
+    "1",
+    "5",
+    "6"
+   ],
+   "Scădem ultima cifră din ultima cifră."
+  ],
+  [
+   "891 − 251: cât fac unitățile?",
+   "0",
+   [
+    "4",
+    "6",
+    "2"
+   ],
+   "Scădem ultima cifră din ultima cifră."
+  ],
+  [
+   "380 − 110: cât fac unitățile?",
+   "0",
+   [
+    "7",
+    "2",
+    "1"
+   ],
+   "Scădem ultima cifră din ultima cifră."
+  ],
+  [
+   "522 − 322: cât fac unitățile?",
+   "0",
+   [
+    "2",
+    "4",
+    "1"
+   ],
+   "Scădem ultima cifră din ultima cifră."
+  ],
+  [
+   "498 − 116: cât fac unitățile?",
+   "2",
+   [
+    "8",
+    "3",
+    "14"
+   ],
+   "Scădem ultima cifră din ultima cifră."
+  ],
+  [
+   "801 − 201: cât fac unitățile?",
+   "0",
+   [
+    "6",
+    "2",
+    "1"
+   ],
+   "Scădem ultima cifră din ultima cifră."
+  ],
+  [
+   "106 − 105: cât fac unitățile?",
+   "1",
+   [
+    "0",
+    "11",
+    "2"
+   ],
+   "Scădem ultima cifră din ultima cifră."
+  ],
+  [
+   "Cum se numește numărul din care scădem?",
+   "descăzut",
+   [
+    "scăzător",
+    "diferență",
+    "sumă"
+   ],
+   "Descăzutul stă sus, scăzătorul dedesubt."
+  ],
+  [
+   "Cum se numește rezultatul scăderii?",
+   "diferență",
+   [
+    "sumă",
+    "descăzut",
+    "scăzător"
+   ],
+   "La scădere, rezultatul este diferența."
+  ],
+  [
+   "Cu ce începem scăderea în coloană?",
+   "cu unitățile",
+   [
+    "cu sutele",
+    "cu zecile",
+    "cu cifra cea mai mică"
+   ],
+   "Unitățile sub unități, zecile sub zeci, sutele sub sute; scădem întâi unitățile."
+  ],
+  [
+   "586 − 243 = 343",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "6 − 3 = 3, 8 − 4 = 4, 5 − 2 = 3."
+  ],
+  [
+   "469 − 7 = 399",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "7 se scade din unități: 469 − 7 = 462."
+  ]
+ ],
+ "normal": [
+  [
+   "319 − 219 = ?",
+   "100",
+   [
+    "110",
+    "101",
+    "90"
+   ],
+   "Unitățile sub unități, zecile sub zeci, sutele sub sute; scădem întâi unitățile."
+  ],
+  [
+   "587 − 142 = ?",
+   "445",
+   [
+    "545",
+    "345",
+    "435"
+   ],
+   "Unitățile sub unități, zecile sub zeci, sutele sub sute; scădem întâi unitățile."
+  ],
+  [
+   "220 − 110 = ?",
+   "110",
+   [
+    "120",
+    "210",
+    "100"
+   ],
+   "Unitățile sub unități, zecile sub zeci, sutele sub sute; scădem întâi unitățile."
+  ],
+  [
+   "352 − 350 = ?",
+   "2",
+   [
+    "12",
+    "102",
+    "3"
+   ],
+   "Unitățile sub unități, zecile sub zeci, sutele sub sute; scădem întâi unitățile."
+  ],
+  [
+   "698 − 622 = ?",
+   "76",
+   [
+    "77",
+    "66",
+    "86"
+   ],
+   "Unitățile sub unități, zecile sub zeci, sutele sub sute; scădem întâi unitățile."
+  ],
+  [
+   "725 − 305 = ?",
+   "420",
+   [
+    "520",
+    "430",
+    "421"
+   ],
+   "Unitățile sub unități, zecile sub zeci, sutele sub sute; scădem întâi unitățile."
+  ],
+  [
+   "453 − 431 = ?",
+   "22",
+   [
+    "122",
+    "32",
+    "12"
+   ],
+   "Unitățile sub unități, zecile sub zeci, sutele sub sute; scădem întâi unitățile."
+  ],
+  [
+   "864 − 754 = ?",
+   "110",
+   [
+    "120",
+    "111",
+    "210"
+   ],
+   "Unitățile sub unități, zecile sub zeci, sutele sub sute; scădem întâi unitățile."
+  ],
+  [
+   "857 − 430 = ?",
+   "427",
+   [
+    "417",
+    "327",
+    "527"
+   ],
+   "Unitățile sub unități, zecile sub zeci, sutele sub sute; scădem întâi unitățile."
+  ],
+  [
+   "587 − 357 = ?",
+   "230",
+   [
+    "330",
+    "231",
+    "130"
+   ],
+   "Unitățile sub unități, zecile sub zeci, sutele sub sute; scădem întâi unitățile."
+  ],
+  [
+   "455 − 421 = ?",
+   "34",
+   [
+    "35",
+    "134",
+    "44"
+   ],
+   "Unitățile sub unități, zecile sub zeci, sutele sub sute; scădem întâi unitățile."
+  ],
+  [
+   "229 − 120 = ?",
+   "109",
+   [
+    "9",
+    "110",
+    "209"
+   ],
+   "Unitățile sub unități, zecile sub zeci, sutele sub sute; scădem întâi unitățile."
+  ],
+  [
+   "390 − 300 = ?",
+   "90",
+   [
+    "91",
+    "80",
+    "100"
+   ],
+   "Unitățile sub unități, zecile sub zeci, sutele sub sute; scădem întâi unitățile."
+  ],
+  [
+   "404 − 203 = ?",
+   "201",
+   [
+    "301",
+    "191",
+    "211"
+   ],
+   "Unitățile sub unități, zecile sub zeci, sutele sub sute; scădem întâi unitățile."
+  ],
+  [
+   "632 − 201 = ?",
+   "431",
+   [
+    "441",
+    "531",
+    "421"
+   ],
+   "Unitățile sub unități, zecile sub zeci, sutele sub sute; scădem întâi unitățile."
+  ],
+  [
+   "638 − 300 = ?",
+   "338",
+   [
+    "328",
+    "238",
+    "348"
+   ],
+   "Unitățile sub unități, zecile sub zeci, sutele sub sute; scădem întâi unitățile."
+  ],
+  [
+   "889 − 701 = ?",
+   "188",
+   [
+    "88",
+    "178",
+    "189"
+   ],
+   "Unitățile sub unități, zecile sub zeci, sutele sub sute; scădem întâi unitățile."
+  ],
+  [
+   "818 − 604 = ?",
+   "214",
+   [
+    "114",
+    "314",
+    "224"
+   ],
+   "Unitățile sub unități, zecile sub zeci, sutele sub sute; scădem întâi unitățile."
+  ],
+  [
+   "172 − 172 = ?",
+   "0",
+   [
+    "100",
+    "1",
+    "10"
+   ],
+   "Unitățile sub unități, zecile sub zeci, sutele sub sute; scădem întâi unitățile."
+  ],
+  [
+   "706 − 104 = ?",
+   "602",
+   [
+    "592",
+    "612",
+    "502"
+   ],
+   "Unitățile sub unități, zecile sub zeci, sutele sub sute; scădem întâi unitățile."
+  ],
+  [
+   "591 − 190 = ?",
+   "401",
+   [
+    "501",
+    "391",
+    "301"
+   ],
+   "Unitățile sub unități, zecile sub zeci, sutele sub sute; scădem întâi unitățile."
+  ],
+  [
+   "190 − 20 = ?",
+   "170",
+   [
+    "171",
+    "70",
+    "270"
+   ],
+   "Unitățile sub unități, zecile sub zeci, sutele sub sute; scădem întâi unitățile."
+  ],
+  [
+   "378 − 10 = ?",
+   "368",
+   [
+    "278",
+    "268",
+    "468"
+   ],
+   "Unitățile sub unități, zecile sub zeci, sutele sub sute; scădem întâi unitățile."
+  ],
+  [
+   "359 − 20 = ?",
+   "339",
+   [
+    "159",
+    "349",
+    "329"
+   ],
+   "Unitățile sub unități, zecile sub zeci, sutele sub sute; scădem întâi unitățile."
+  ],
+  [
+   "850 − 20 = ?",
+   "830",
+   [
+    "650",
+    "730",
+    "930"
+   ],
+   "Unitățile sub unități, zecile sub zeci, sutele sub sute; scădem întâi unitățile."
+  ],
+  [
+   "212 − 11 = ?",
+   "201",
+   [
+    "102",
+    "101",
+    "202"
+   ],
+   "Unitățile sub unități, zecile sub zeci, sutele sub sute; scădem întâi unitățile."
+  ],
+  [
+   "574 − 50 = ?",
+   "524",
+   [
+    "74",
+    "525",
+    "514"
+   ],
+   "Unitățile sub unități, zecile sub zeci, sutele sub sute; scădem întâi unitățile."
+  ],
+  [
+   "823 − 21 = ?",
+   "802",
+   [
+    "613",
+    "812",
+    "902"
+   ],
+   "Unitățile sub unități, zecile sub zeci, sutele sub sute; scădem întâi unitățile."
+  ],
+  [
+   "598 − 97 = ?",
+   "501",
+   [
+    "601",
+    "502",
+    "511"
+   ],
+   "Unitățile sub unități, zecile sub zeci, sutele sub sute; scădem întâi unitățile."
+  ],
+  [
+   "590 − 50 = ?",
+   "540",
+   [
+    "90",
+    "541",
+    "530"
+   ],
+   "Unitățile sub unități, zecile sub zeci, sutele sub sute; scădem întâi unitățile."
+  ],
+  [
+   "753 − 42 = ?",
+   "711",
+   [
+    "333",
+    "611",
+    "701"
+   ],
+   "Unitățile sub unități, zecile sub zeci, sutele sub sute; scădem întâi unitățile."
+  ],
+  [
+   "554 − 40 = ?",
+   "514",
+   [
+    "154",
+    "414",
+    "524"
+   ],
+   "Unitățile sub unități, zecile sub zeci, sutele sub sute; scădem întâi unitățile."
+  ],
+  [
+   "460 − 30 = ?",
+   "430",
+   [
+    "160",
+    "440",
+    "420"
+   ],
+   "Unitățile sub unități, zecile sub zeci, sutele sub sute; scădem întâi unitățile."
+  ],
+  [
+   "299 − 97 = ?",
+   "202",
+   [
+    "102",
+    "212",
+    "192"
+   ],
+   "Unitățile sub unități, zecile sub zeci, sutele sub sute; scădem întâi unitățile."
+  ],
+  [
+   "979 − 54 = ?",
+   "925",
+   [
+    "439",
+    "935",
+    "915"
+   ],
+   "Unitățile sub unități, zecile sub zeci, sutele sub sute; scădem întâi unitățile."
+  ],
+  [
+   "172 − 152 = 20. Proba: 20 + 152 = ?",
+   "172",
+   [
+    "20",
+    "152",
+    "182"
+   ],
+   "Proba: diferența plus scăzătorul dă descăzutul."
+  ],
+  [
+   "187 − 185 = 2. Proba: 2 + 185 = ?",
+   "187",
+   [
+    "2",
+    "185",
+    "197"
+   ],
+   "Proba: diferența plus scăzătorul dă descăzutul."
+  ],
+  [
+   "871 − 620 = 251. Proba: 251 + 620 = ?",
+   "871",
+   [
+    "251",
+    "620",
+    "881"
+   ],
+   "Proba: diferența plus scăzătorul dă descăzutul."
+  ],
+  [
+   "695 − 322 = 373. Proba: 373 + 322 = ?",
+   "695",
+   [
+    "373",
+    "322",
+    "705"
+   ],
+   "Proba: diferența plus scăzătorul dă descăzutul."
+  ],
+  [
+   "790 − 190 = 600. Proba: 600 + 190 = ?",
+   "790",
+   [
+    "600",
+    "190",
+    "800"
+   ],
+   "Proba: diferența plus scăzătorul dă descăzutul."
+  ],
+  [
+   "709 − 207 = 502. Proba: 502 + 207 = ?",
+   "709",
+   [
+    "502",
+    "207",
+    "719"
+   ],
+   "Proba: diferența plus scăzătorul dă descăzutul."
+  ],
+  [
+   "720 − 100 = 620. Proba: 620 + 100 = ?",
+   "720",
+   [
+    "620",
+    "100",
+    "730"
+   ],
+   "Proba: diferența plus scăzătorul dă descăzutul."
+  ],
+  [
+   "593 − 132 = 461. Proba: 461 + 132 = ?",
+   "593",
+   [
+    "461",
+    "132",
+    "603"
+   ],
+   "Proba: diferența plus scăzătorul dă descăzutul."
+  ],
+  [
+   "280 − 130: cât fac sutele?",
+   "1",
+   [
+    "5",
+    "0",
+    "2"
+   ],
+   "Unitățile sub unități, zecile sub zeci, sutele sub sute; scădem întâi unitățile."
+  ],
+  [
+   "457 − 143: cât fac zecile?",
+   "1",
+   [
+    "3",
+    "4",
+    "2"
+   ],
+   "Unitățile sub unități, zecile sub zeci, sutele sub sute; scădem întâi unitățile."
+  ],
+  [
+   "894 − 513: cât fac sutele?",
+   "3",
+   [
+    "8",
+    "1",
+    "4"
+   ],
+   "Unitățile sub unități, zecile sub zeci, sutele sub sute; scădem întâi unitățile."
+  ],
+  [
+   "469 − 264: cât fac zecile?",
+   "0",
+   [
+    "2",
+    "5",
+    "1"
+   ],
+   "Unitățile sub unități, zecile sub zeci, sutele sub sute; scădem întâi unitățile."
+  ],
+  [
+   "635 − 532: cât fac sutele?",
+   "1",
+   [
+    "0",
+    "3",
+    "2"
+   ],
+   "Unitățile sub unități, zecile sub zeci, sutele sub sute; scădem întâi unitățile."
+  ],
+  [
+   "362 − 220: cât fac zecile?",
+   "4",
+   [
+    "1",
+    "2",
+    "5"
+   ],
+   "Unitățile sub unități, zecile sub zeci, sutele sub sute; scădem întâi unitățile."
+  ],
+  [
+   "537 − 537 = ?",
+   "0",
+   [
+    "537",
+    "1",
+    "100"
+   ],
+   "Un număr minus el însuși dă 0."
+  ],
+  [
+   "390 − 390 = ?",
+   "0",
+   [
+    "390",
+    "1",
+    "100"
+   ],
+   "Un număr minus el însuși dă 0."
+  ],
+  [
+   "954 − 954 = ?",
+   "0",
+   [
+    "954",
+    "1",
+    "100"
+   ],
+   "Un număr minus el însuși dă 0."
+  ],
+  [
+   "224 − 224 = ?",
+   "0",
+   [
+    "224",
+    "1",
+    "100"
+   ],
+   "Un număr minus el însuși dă 0."
+  ],
+  [
+   "Cum verificăm o scădere?",
+   "prin adunare",
+   [
+    "prin scădere",
+    "prin numărare",
+    "nu se poate"
+   ],
+   "Proba scăderii se face prin adunare."
+  ],
+  [
+   "845 − 0 = 845",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Dacă scădem 0, numărul rămâne la fel."
+  ],
+  [
+   "Proba pentru 658 − 420 = 238 este 238 + 420 = 658.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Diferența + scăzătorul = descăzutul."
+  ]
+ ],
+ "greu": [
+  [
+   "127 − ? = 7",
+   "120",
+   [
+    "134",
+    "130",
+    "110"
+   ],
+   "Scăzătorul: 127 − 7 = 120."
+  ],
+  [
+   "184 − ? = 74",
+   "110",
+   [
+    "258",
+    "120",
+    "100"
+   ],
+   "Scăzătorul: 184 − 74 = 110."
+  ],
+  [
+   "824 − ? = 600",
+   "224",
+   [
+    "225",
+    "234",
+    "214"
+   ],
+   "Scăzătorul: 824 − 600 = 224."
+  ],
+  [
+   "161 − ? = 31",
+   "130",
+   [
+    "192",
+    "140",
+    "120"
+   ],
+   "Scăzătorul: 161 − 31 = 130."
+  ],
+  [
+   "582 − ? = 1",
+   "581",
+   [
+    "583",
+    "591",
+    "571"
+   ],
+   "Scăzătorul: 582 − 1 = 581."
+  ],
+  [
+   "774 − ? = 103",
+   "671",
+   [
+    "877",
+    "681",
+    "661"
+   ],
+   "Scăzătorul: 774 − 103 = 671."
+  ],
+  [
+   "943 − ? = 133",
+   "810",
+   [
+    "811",
+    "820",
+    "800"
+   ],
+   "Scăzătorul: 943 − 133 = 810."
+  ],
+  [
+   "578 − ? = 336",
+   "242",
+   [
+    "914",
+    "252",
+    "232"
+   ],
+   "Scăzătorul: 578 − 336 = 242."
+  ],
+  [
+   "420 − ? = 300",
+   "120",
+   [
+    "720",
+    "130",
+    "110"
+   ],
+   "Scăzătorul: 420 − 300 = 120."
+  ],
+  [
+   "504 − ? = 104",
+   "400",
+   [
+    "608",
+    "410",
+    "390"
+   ],
+   "Scăzătorul: 504 − 104 = 400."
+  ],
+  [
+   "452 − ? = 111",
+   "341",
+   [
+    "563",
+    "351",
+    "331"
+   ],
+   "Scăzătorul: 452 − 111 = 341."
+  ],
+  [
+   "507 − ? = 103",
+   "404",
+   [
+    "610",
+    "414",
+    "394"
+   ],
+   "Scăzătorul: 507 − 103 = 404."
+  ],
+  [
+   "? − 302 = 380",
+   "682",
+   [
+    "78",
+    "692",
+    "672"
+   ],
+   "Descăzutul: 380 + 302 = 682."
+  ],
+  [
+   "? − 235 = 110",
+   "345",
+   [
+    "346",
+    "355",
+    "335"
+   ],
+   "Descăzutul: 110 + 235 = 345."
+  ],
+  [
+   "? − 159 = 120",
+   "279",
+   [
+    "280",
+    "289",
+    "269"
+   ],
+   "Descăzutul: 120 + 159 = 279."
+  ],
+  [
+   "? − 202 = 31",
+   "233",
+   [
+    "234",
+    "243",
+    "223"
+   ],
+   "Descăzutul: 31 + 202 = 233."
+  ],
+  [
+   "? − 215 = 33",
+   "248",
+   [
+    "249",
+    "258",
+    "238"
+   ],
+   "Descăzutul: 33 + 215 = 248."
+  ],
+  [
+   "? − 721 = 115",
+   "836",
+   [
+    "837",
+    "846",
+    "826"
+   ],
+   "Descăzutul: 115 + 721 = 836."
+  ],
+  [
+   "? − 503 = 400",
+   "903",
+   [
+    "904",
+    "913",
+    "893"
+   ],
+   "Descăzutul: 400 + 503 = 903."
+  ],
+  [
+   "? − 321 = 541",
+   "862",
+   [
+    "220",
+    "872",
+    "852"
+   ],
+   "Descăzutul: 541 + 321 = 862."
+  ],
+  [
+   "? − 160 = 700",
+   "860",
+   [
+    "540",
+    "870",
+    "850"
+   ],
+   "Descăzutul: 700 + 160 = 860."
+  ],
+  [
+   "? − 160 = 631",
+   "791",
+   [
+    "471",
+    "801",
+    "781"
+   ],
+   "Descăzutul: 631 + 160 = 791."
+  ],
+  [
+   "? − 140 = 101",
+   "241",
+   [
+    "242",
+    "251",
+    "231"
+   ],
+   "Descăzutul: 101 + 140 = 241."
+  ],
+  [
+   "769 − 212 − 111 = ?",
+   "446",
+   [
+    "456",
+    "436",
+    "546"
+   ],
+   "Scădem pe rând."
+  ],
+  [
+   "965 − 211 − 111 = ?",
+   "643",
+   [
+    "653",
+    "633",
+    "743"
+   ],
+   "Scădem pe rând."
+  ],
+  [
+   "975 − 222 − 111 = ?",
+   "642",
+   [
+    "652",
+    "632",
+    "742"
+   ],
+   "Scădem pe rând."
+  ],
+  [
+   "657 − 212 − 212 = ?",
+   "233",
+   [
+    "243",
+    "223",
+    "333"
+   ],
+   "Scădem pe rând."
+  ],
+  [
+   "778 − 122 − 122 = ?",
+   "534",
+   [
+    "544",
+    "524",
+    "634"
+   ],
+   "Scădem pe rând."
+  ],
+  [
+   "797 − 221 − 111 = ?",
+   "465",
+   [
+    "475",
+    "455",
+    "565"
+   ],
+   "Scădem pe rând."
+  ],
+  [
+   "Mara a calculat 590 − 220 = 360. Ce arată proba?",
+   "360 + 220 = 580, deci e greșit",
+   [
+    "360 + 220 = 590, deci e corect",
+    "360 − 220 = 590, deci e corect",
+    "590 + 220 = 360, deci e corect"
+   ],
+   "Corect: 590 − 220 = 370."
+  ],
+  [
+   "Mara a calculat 875 − 105 = 870. Ce arată proba?",
+   "870 + 105 = 975, deci e greșit",
+   [
+    "870 + 105 = 875, deci e corect",
+    "870 − 105 = 875, deci e corect",
+    "875 + 105 = 870, deci e corect"
+   ],
+   "Corect: 875 − 105 = 770."
+  ],
+  [
+   "Mara a calculat 955 − 415 = 550. Ce arată proba?",
+   "550 + 415 = 965, deci e greșit",
+   [
+    "550 + 415 = 955, deci e corect",
+    "550 − 415 = 955, deci e corect",
+    "955 + 415 = 550, deci e corect"
+   ],
+   "Corect: 955 − 415 = 540."
+  ],
+  [
+   "Mara a calculat 420 − 100 = 310. Ce arată proba?",
+   "310 + 100 = 410, deci e greșit",
+   [
+    "310 + 100 = 420, deci e corect",
+    "310 − 100 = 420, deci e corect",
+    "420 + 100 = 310, deci e corect"
+   ],
+   "Corect: 420 − 100 = 320."
+  ],
+  [
+   "Mara a calculat 392 − 331 = 51. Ce arată proba?",
+   "51 + 331 = 382, deci e greșit",
+   [
+    "51 + 331 = 392, deci e corect",
+    "51 − 331 = 392, deci e corect",
+    "392 + 331 = 51, deci e corect"
+   ],
+   "Corect: 392 − 331 = 61."
+  ],
+  [
+   "Mara a calculat 308 − 202 = 116. Ce arată proba?",
+   "116 + 202 = 318, deci e greșit",
+   [
+    "116 + 202 = 308, deci e corect",
+    "116 − 202 = 308, deci e corect",
+    "308 + 202 = 116, deci e corect"
+   ],
+   "Corect: 308 − 202 = 106."
+  ],
+  [
+   "Puzzle-ul are 586 de piese. Am așezat 243. Câte piese mai am de pus?",
+   "343",
+   [
+    "443",
+    "333",
+    "353"
+   ],
+   "586 − 243 = 343.",
+   "🧩"
+  ],
+  [
+   "O școală are 768 de elevi. 45 sunt în excursie. Câți elevi sunt la școală?",
+   "723",
+   [
+    "733",
+    "823",
+    "713"
+   ],
+   "768 − 45 = 723.",
+   "🏫"
+  ],
+  [
+   "Un fermier avea 975 de saci de grâu. A vândut 305. Câți saci i-au rămas?",
+   "670",
+   [
+    "770",
+    "680",
+    "660"
+   ],
+   "975 − 305 = 670.",
+   "🌾"
+  ],
+  [
+   "Într-o livadă sunt 689 de pomi. 254 sunt meri, restul pruni. Câți pruni sunt?",
+   "435",
+   [
+    "425",
+    "535",
+    "445"
+   ],
+   "689 − 254 = 435.",
+   "🌳"
+  ],
+  [
+   "Bunicul avea 950 de lei. A cumpărat lemne de 420 de lei. Câți lei i-au rămas?",
+   "530",
+   [
+    "630",
+    "520",
+    "540"
+   ],
+   "950 − 420 = 530.",
+   "🪵"
+  ],
+  [
+   "Un autocar parcurge 796 de kilometri. A mers deja 54. Câți kilometri mai are?",
+   "742",
+   [
+    "732",
+    "752",
+    "842"
+   ],
+   "796 − 54 = 742.",
+   "🚌"
+  ],
+  [
+   "Pe un câmp erau 587 de baloți de fân. Au fost duși 234. Câți au rămas?",
+   "353",
+   [
+    "453",
+    "343",
+    "363"
+   ],
+   "587 − 234 = 353.",
+   "🌾"
+  ],
+  [
+   "Ioana a strâns 469 de puncte, iar Dan cu 7 mai puține. Câte puncte are Dan?",
+   "462",
+   [
+    "562",
+    "472",
+    "452"
+   ],
+   "469 − 7 = 462.",
+   "🎯"
+  ],
+  [
+   "O carte are 348 de pagini. Radu a citit 126. Câte pagini mai are de citit?",
+   "222",
+   [
+    "322",
+    "232",
+    "212"
+   ],
+   "348 − 126 = 222.",
+   "📖"
+  ],
+  [
+   "La un spectacol erau 895 de locuri. S-au vândut 670 de bilete. Câte locuri au rămas libere?",
+   "225",
+   [
+    "325",
+    "215",
+    "235"
+   ],
+   "895 − 670 = 225.",
+   "🎭"
+  ],
+  [
+   "Andrei are 657 de timbre, iar Mihai are 432. Cu câte timbre are Andrei mai multe?",
+   "225",
+   [
+    "325",
+    "215",
+    "235"
+   ],
+   "657 − 432 = 225.",
+   "📮"
+  ],
+  [
+   "Un magazin avea 999 de caiete. A vândut 555. Câte caiete au rămas?",
+   "444",
+   [
+    "544",
+    "434",
+    "454"
+   ],
+   "999 − 555 = 444.",
+   "📓"
+  ],
+  [
+   "Diferența a două numere este 315. Scăzătorul este 241. Care este descăzutul?",
+   "556",
+   [
+    "74",
+    "566",
+    "546"
+   ],
+   "315 + 241 = 556."
+  ],
+  [
+   "Ce cifră lipsește? 7_8 − 425 = 343",
+   "6",
+   [
+    "2",
+    "8",
+    "7"
+   ],
+   "Zecile: _ − 2 = 4, deci _ = 6."
+  ],
+  [
+   "Ce cifră lipsește? 9_7 − 304 = 653",
+   "5",
+   [
+    "6",
+    "3",
+    "4"
+   ],
+   "Zecile: _ − 0 = 5, deci _ = 5."
+  ],
+  [
+   "Ce cifră lipsește? 87_ − 541 = 333",
+   "4",
+   [
+    "3",
+    "5",
+    "2"
+   ],
+   "Unitățile: _ − 1 = 3, deci _ = 4."
+  ],
+  [
+   "Cu cât este mai mic 432 decât 987?",
+   "555",
+   [
+    "1419",
+    "545",
+    "565"
+   ],
+   "987 − 432 = 555."
+  ],
+  [
+   "587 − 234 = 353, iar proba este 353 + 234 = 587.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Proba confirmă rezultatul."
+  ],
+  [
+   "Dacă din 760 scădem 50, apoi încă 10, obținem 700.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "760 − 50 = 710, 710 − 10 = 700."
+  ]
+ ]
+}

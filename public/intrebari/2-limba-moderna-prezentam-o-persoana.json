@@ -1,0 +1,1841 @@
+{
+ "id": "2-limba-moderna-prezentam-o-persoana",
+ "titlu": "Prezentăm o persoană sau un personaj: nume, vârstă, ce îi place",
+ "clasa": 2,
+ "materie": "limba-moderna",
+ "usor": [
+  [
+   "Arăți spre un băiat pe nume Tom. Cum îl prezinți?",
+   "This is Tom.",
+   [
+    "This is Ana.",
+    "Hello, Ana.",
+    "He likes Tom."
+   ],
+   "Arătăm spre el și spunem: This is Tom.",
+   "👦"
+  ],
+  [
+   "Arăți spre o fată pe nume Ana. Cum o prezinți?",
+   "This is Ana.",
+   [
+    "This is Tom.",
+    "She is Tom.",
+    "Hello, Tom."
+   ],
+   "Arătăm spre ea și spunem: This is Ana.",
+   "👧"
+  ],
+  [
+   "Pentru un băiat spunem…",
+   "He",
+   [
+    "She",
+    "This",
+    "Hello"
+   ],
+   "He = el (băiat).",
+   "👦"
+  ],
+  [
+   "Pentru o fată spunem…",
+   "She",
+   [
+    "He",
+    "This",
+    "Is"
+   ],
+   "She = ea (fată).",
+   "👧"
+  ],
+  [
+   "Ce înseamnă „This is Tom”?",
+   "Acesta este Tom.",
+   [
+    "Tom are șapte ani.",
+    "Lui Tom îi plac merele.",
+    "Salut, Tom!"
+   ],
+   "This is… = acesta/aceasta este…",
+   "👉"
+  ],
+  [
+   "Ce înseamnă „He is seven”?",
+   "El are șapte ani.",
+   [
+    "Ea are opt ani.",
+    "El este Tom.",
+    "Lui îi plac merele."
+   ],
+   "He is seven = el are șapte ani.",
+   "7️⃣"
+  ],
+  [
+   "Ce înseamnă „She is eight”?",
+   "Ea are opt ani.",
+   [
+    "El are opt ani.",
+    "Ea este Ana.",
+    "Ea are șapte ani."
+   ],
+   "She is eight = ea are opt ani.",
+   "8️⃣"
+  ],
+  [
+   "Ce înseamnă „He likes apples”?",
+   "Lui îi plac merele.",
+   [
+    "Ei îi place tortul.",
+    "El are mere.",
+    "El are șapte ani."
+   ],
+   "He likes… = lui îi place/plac…",
+   "🍎"
+  ],
+  [
+   "Ce înseamnă „She likes cake”?",
+   "Ei îi place tortul.",
+   [
+    "Lui îi plac merele.",
+    "Ea are un tort.",
+    "Ea are opt ani."
+   ],
+   "She likes… = ei îi place…",
+   "🍰"
+  ],
+  [
+   "Ce număr este „seven”?",
+   "7",
+   [
+    "8",
+    "6",
+    "9"
+   ],
+   "Seven = șapte.",
+   "7️⃣"
+  ],
+  [
+   "Ce număr este „eight”?",
+   "8",
+   [
+    "7",
+    "3",
+    "10"
+   ],
+   "Eight = opt.",
+   "8️⃣"
+  ],
+  [
+   "Cum spui „șapte” în engleză?",
+   "seven",
+   [
+    "eight",
+    "six",
+    "five"
+   ],
+   "Șapte = seven.",
+   "7️⃣"
+  ],
+  [
+   "Cum spui „opt” în engleză?",
+   "eight",
+   [
+    "seven",
+    "nine",
+    "ten"
+   ],
+   "Opt = eight.",
+   "8️⃣"
+  ],
+  [
+   "Tom are șapte ani. Cum spui?",
+   "He is seven.",
+   [
+    "She is seven.",
+    "He is eight.",
+    "He likes seven."
+   ],
+   "Băiat = He; șapte = seven.",
+   "👦"
+  ],
+  [
+   "Ana are opt ani. Cum spui?",
+   "She is eight.",
+   [
+    "He is eight.",
+    "She is seven.",
+    "She likes eight."
+   ],
+   "Fată = She; opt = eight.",
+   "👧"
+  ],
+  [
+   "Lui Tom îi plac merele. Cum spui?",
+   "He likes apples.",
+   [
+    "She likes apples.",
+    "He likes cake.",
+    "He is apples."
+   ],
+   "He likes apples.",
+   "🍎"
+  ],
+  [
+   "Anei îi place tortul. Cum spui?",
+   "She likes cake.",
+   [
+    "He likes cake.",
+    "She likes apples.",
+    "She is cake."
+   ],
+   "She likes cake.",
+   "🍰"
+  ],
+  [
+   "„Apples” înseamnă…",
+   "mere",
+   [
+    "tort",
+    "pere",
+    "banane"
+   ],
+   "Apples = mere.",
+   "🍎"
+  ],
+  [
+   "„Cake” înseamnă…",
+   "tort",
+   [
+    "mere",
+    "lapte",
+    "pâine"
+   ],
+   "Cake = tort, prăjitură.",
+   "🍰"
+  ],
+  [
+   "Ce cuvânt folosim când arătăm spre cineva și îl prezentăm?",
+   "This is",
+   [
+    "He likes",
+    "Hello",
+    "She is"
+   ],
+   "This is… = acesta este…",
+   "👉"
+  ],
+  [
+   "Pentru Ana spunem He.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Ana este fată, deci spunem She.",
+   "👧"
+  ],
+  [
+   "Pentru Tom spunem He.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Tom este băiat: He.",
+   "👦"
+  ],
+  [
+   "„He likes apples” înseamnă că lui îi plac merele.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Likes = îi place / îi plac.",
+   "🍎"
+  ],
+  [
+   "Cum completezi? „___ is Ana.”",
+   "This",
+   [
+    "He",
+    "Likes",
+    "Hello"
+   ],
+   "This is Ana.",
+   "👧"
+  ],
+  [
+   "Cum completezi? „He ___ seven.”",
+   "is",
+   [
+    "likes",
+    "this",
+    "she"
+   ],
+   "He is seven.",
+   "7️⃣"
+  ],
+  [
+   "Cum completezi? „She ___ cake.”",
+   "likes",
+   [
+    "is",
+    "this",
+    "he"
+   ],
+   "She likes cake.",
+   "🍰"
+  ],
+  [
+   "Cum completezi? „___ is eight.” (Ana)",
+   "She",
+   [
+    "He",
+    "This",
+    "Likes"
+   ],
+   "Ana este fată: She is eight.",
+   "👧"
+  ],
+  [
+   "Cum completezi? „___ is seven.” (Tom)",
+   "He",
+   [
+    "She",
+    "This",
+    "Likes"
+   ],
+   "Tom este băiat: He is seven.",
+   "👦"
+  ],
+  [
+   "Ce spune Feni când salută?",
+   "Hello!",
+   [
+    "Goodbye!",
+    "Thank you!",
+    "Seven!"
+   ],
+   "Hello = salut, bună.",
+   "👋"
+  ],
+  [
+   "Ce număr este „ten”?",
+   "10",
+   [
+    "2",
+    "7",
+    "8"
+   ],
+   "Ten = zece.",
+   "🔟"
+  ],
+  [
+   "Ce număr este „five”?",
+   "5",
+   [
+    "4",
+    "9",
+    "8"
+   ],
+   "Five = cinci.",
+   "5️⃣"
+  ],
+  [
+   "Ce număr este „nine”?",
+   "9",
+   [
+    "5",
+    "8",
+    "6"
+   ],
+   "Nine = nouă.",
+   "9️⃣"
+  ],
+  [
+   "Ce număr este „six”?",
+   "6",
+   [
+    "7",
+    "9",
+    "3"
+   ],
+   "Six = șase.",
+   "6️⃣"
+  ],
+  [
+   "Cum spui „zece” în engleză?",
+   "ten",
+   [
+    "two",
+    "eight",
+    "seven"
+   ],
+   "Zece = ten.",
+   "🔟"
+  ],
+  [
+   "Cum spui „nouă” (numărul) în engleză?",
+   "nine",
+   [
+    "five",
+    "new",
+    "ten"
+   ],
+   "9 = nine.",
+   "9️⃣"
+  ],
+  [
+   "Ce înseamnă „He”?",
+   "el",
+   [
+    "ea",
+    "eu",
+    "tu"
+   ],
+   "He = el.",
+   "👦"
+  ],
+  [
+   "Ce înseamnă „She”?",
+   "ea",
+   [
+    "el",
+    "noi",
+    "tu"
+   ],
+   "She = ea.",
+   "👧"
+  ],
+  [
+   "Ce înseamnă „likes”?",
+   "îi place",
+   [
+    "are",
+    "este",
+    "vrea"
+   ],
+   "He likes… = lui îi place…",
+   "❤️"
+  ],
+  [
+   "„This is Ana” se spune când o prezentăm pe Ana.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "This is… = aceasta este…",
+   "👧"
+  ],
+  [
+   "„She is eight” înseamnă că Ana are șapte ani.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Eight = opt, deci are opt ani.",
+   "8️⃣"
+  ],
+  [
+   "Lui Dan îi place mingea. „He likes the…”",
+   "ball",
+   [
+    "cake",
+    "apples",
+    "doll"
+   ],
+   "Ball = minge.",
+   "⚽"
+  ],
+  [
+   "Maria are o păpușă: „This is my…”",
+   "doll",
+   [
+    "ball",
+    "cat",
+    "cake"
+   ],
+   "Doll = păpușă.",
+   "🪆"
+  ],
+  [
+   "Lui Victor îi plac pisicile. „He likes…”",
+   "cats",
+   [
+    "dogs",
+    "apples",
+    "cake"
+   ],
+   "Cats = pisici.",
+   "🐱"
+  ],
+  [
+   "Ioanei îi plac câinii. „She likes…”",
+   "dogs",
+   [
+    "cats",
+    "cake",
+    "balls"
+   ],
+   "Dogs = câini.",
+   "🐶"
+  ],
+  [
+   "Ce înseamnă „flowers”?",
+   "flori",
+   [
+    "fructe",
+    "fluturi",
+    "mere"
+   ],
+   "Flowers = flori.",
+   "🌸"
+  ],
+  [
+   "Ce înseamnă „football”?",
+   "fotbal",
+   [
+    "baschet",
+    "înot",
+    "tenis"
+   ],
+   "Football = fotbal.",
+   "⚽"
+  ],
+  [
+   "Ce înseamnă „my friend”?",
+   "prietenul meu",
+   [
+    "fratele meu",
+    "tatăl meu",
+    "câinele meu"
+   ],
+   "Friend = prieten.",
+   "🤝"
+  ],
+  [
+   "„This is my friend” înseamnă…",
+   "Acesta este prietenul meu.",
+   [
+    "Acesta este fratele meu.",
+    "Prietenul meu are mere.",
+    "Salut, prietene!"
+   ],
+   "My friend = prietenul meu.",
+   "🤝"
+  ],
+  [
+   "Arăți spre Luca. Ce spui?",
+   "This is Luca.",
+   [
+    "He is Luca seven.",
+    "She is Luca.",
+    "Luca likes this."
+   ],
+   "This is + nume.",
+   "👦"
+  ],
+  [
+   "Arăți spre Elena. Ce spui?",
+   "This is Elena.",
+   [
+    "He is Elena.",
+    "Elena is this.",
+    "She likes Elena."
+   ],
+   "This is + nume.",
+   "👧"
+  ],
+  [
+   "Ce număr este „four”?",
+   "4",
+   [
+    "5",
+    "3",
+    "14"
+   ],
+   "Four = patru.",
+   "4️⃣"
+  ],
+  [
+   "Ce număr este „three”?",
+   "3",
+   [
+    "13",
+    "2",
+    "30"
+   ],
+   "Three = trei.",
+   "3️⃣"
+  ],
+  [
+   "Cum spui „patru” în engleză?",
+   "four",
+   [
+    "five",
+    "for you",
+    "fourteen"
+   ],
+   "Patru = four.",
+   "4️⃣"
+  ],
+  [
+   "Pentru tata spunem He.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Tata este bărbat: He.",
+   "👨"
+  ],
+  [
+   "Pentru mama spunem He.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Mama este femeie: She.",
+   "👩"
+  ],
+  [
+   "Pentru bunica spunem…",
+   "She",
+   [
+    "He",
+    "This",
+    "It is"
+   ],
+   "Bunica = femeie: She.",
+   "👵"
+  ]
+ ],
+ "normal": [
+  [
+   "Alege prezentarea corectă: Ana, 8 ani, îi place tortul.",
+   "This is Ana. She is eight. She likes cake.",
+   [
+    "This is Ana. He is eight. He likes cake.",
+    "This is Ana. She is seven. She likes apples.",
+    "This is Tom. She is eight. She likes cake."
+   ],
+   "Fată = She; 8 = eight; tort = cake.",
+   "👧"
+  ],
+  [
+   "Alege prezentarea corectă: Tom, 7 ani, îi plac merele.",
+   "This is Tom. He is seven. He likes apples.",
+   [
+    "This is Tom. She is seven. She likes apples.",
+    "This is Tom. He is eight. He likes cake.",
+    "This is Ana. He is seven. He likes apples."
+   ],
+   "Băiat = He; 7 = seven; mere = apples.",
+   "👦"
+  ],
+  [
+   "Ce înseamnă „She is ten”?",
+   "Ea are zece ani.",
+   [
+    "El are zece ani.",
+    "Ea are doi ani.",
+    "Ea este Zece."
+   ],
+   "Ten = zece.",
+   "🔟"
+  ],
+  [
+   "Ce înseamnă „He is nine”?",
+   "El are nouă ani.",
+   [
+    "Ea are nouă ani.",
+    "El are cinci ani.",
+    "El este nou."
+   ],
+   "Nine = nouă.",
+   "9️⃣"
+  ],
+  [
+   "Ce înseamnă „He likes football”?",
+   "Lui îi place fotbalul.",
+   [
+    "Ei îi place fotbalul.",
+    "El are o minge.",
+    "El joacă tenis."
+   ],
+   "Football = fotbal.",
+   "⚽"
+  ],
+  [
+   "Ce înseamnă „She likes flowers”?",
+   "Ei îi plac florile.",
+   [
+    "Lui îi plac florile.",
+    "Ea are flori.",
+    "Ea udă florile."
+   ],
+   "Flowers = flori.",
+   "🌸"
+  ],
+  [
+   "Marius are 8 ani. Cum spui?",
+   "He is eight.",
+   [
+    "She is eight.",
+    "He is eighty.",
+    "He likes eight."
+   ],
+   "Marius = băiat: He is eight.",
+   "👦"
+  ],
+  [
+   "Alice, păpușa, are 4 ani. Cum spui?",
+   "She is four.",
+   [
+    "He is four.",
+    "She is five.",
+    "She likes four."
+   ],
+   "Păpușa Alice: She is four.",
+   "🪆"
+  ],
+  [
+   "Lui Marius îi place fotbalul. Cum spui?",
+   "He likes football.",
+   [
+    "She likes football.",
+    "He is football.",
+    "He likes flowers."
+   ],
+   "He likes football.",
+   "⚽"
+  ],
+  [
+   "Păpușii Alice îi plac florile. Cum spui?",
+   "She likes flowers.",
+   [
+    "He likes flowers.",
+    "She is flowers.",
+    "She likes football."
+   ],
+   "She likes flowers.",
+   "🌸"
+  ],
+  [
+   "Care propoziție spune VÂRSTA?",
+   "She is six.",
+   [
+    "She likes milk.",
+    "This is Ana.",
+    "Hello, Ana!"
+   ],
+   "She is + număr = câți ani are.",
+   "🎂"
+  ],
+  [
+   "Care propoziție spune CE ÎI PLACE?",
+   "He likes bananas.",
+   [
+    "He is six.",
+    "This is Dan.",
+    "Hello, Dan!"
+   ],
+   "Likes = îi place.",
+   "🍌"
+  ],
+  [
+   "Care propoziție spune CINE ESTE?",
+   "This is Maria.",
+   [
+    "She is nine.",
+    "She likes dogs.",
+    "She likes cake."
+   ],
+   "This is… arată cine este.",
+   "👧"
+  ],
+  [
+   "Ce cuvânt lipsește? „This is Dan. ___ is seven.”",
+   "He",
+   [
+    "She",
+    "This",
+    "Likes"
+   ],
+   "Dan este băiat: He.",
+   "👦"
+  ],
+  [
+   "Ce cuvânt lipsește? „This is Irina. ___ likes cats.”",
+   "She",
+   [
+    "He",
+    "This",
+    "Is"
+   ],
+   "Irina este fată: She.",
+   "👧"
+  ],
+  [
+   "Ce cuvânt lipsește? „This is my brother. He ___ ten.”",
+   "is",
+   [
+    "likes",
+    "this",
+    "she"
+   ],
+   "Vârsta: He is ten.",
+   "👦"
+  ],
+  [
+   "Ce cuvânt lipsește? „This is Vlad. He ___ pizza.”",
+   "likes",
+   [
+    "is",
+    "this",
+    "she"
+   ],
+   "He likes pizza = lui îi place pizza.",
+   "🍕"
+  ],
+  [
+   "Ce cuvânt lipsește? „___ Bogdan. He is eight.”",
+   "This is",
+   [
+    "He likes",
+    "She is",
+    "Hello is"
+   ],
+   "This is Bogdan.",
+   "👦"
+  ],
+  [
+   "Ordinea bună pentru a prezenta pe cineva este…",
+   "nume, vârstă, ce îi place",
+   [
+    "ce îi place, nume, vârstă",
+    "vârstă, ce îi place, nume",
+    "ce îi place, vârstă, nume"
+   ],
+   "This is…, He/She is…, He/She likes…",
+   "📋"
+  ],
+  [
+   "Cum spui „Ea este Ana”?",
+   "She is Ana.",
+   [
+    "He is Ana.",
+    "She likes Ana.",
+    "Ana is she."
+   ],
+   "She is = ea este.",
+   "👧"
+  ],
+  [
+   "Cum spui „El este Tom”?",
+   "He is Tom.",
+   [
+    "She is Tom.",
+    "He likes Tom.",
+    "Tom is he."
+   ],
+   "He is = el este.",
+   "👦"
+  ],
+  [
+   "„He is seven” și „She is seven” arată amândouă vârsta.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "He/She is + număr = câți ani are.",
+   "7️⃣"
+  ],
+  [
+   "Pentru păpușa Alice spunem He.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Alice este „ea”: She.",
+   "🪆"
+  ],
+  [
+   "Pentru colegul Marius spunem He.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Marius este băiat: He.",
+   "👦"
+  ],
+  [
+   "„She likes apples” înseamnă că ea are mere.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Likes = îi place, nu „are”.",
+   "🍎"
+  ],
+  [
+   "Ana arată spre fratele ei: „This is my brother.” Ce înseamnă „brother”?",
+   "frate",
+   [
+    "soră",
+    "tată",
+    "prieten"
+   ],
+   "Brother = frate.",
+   "👦"
+  ],
+  [
+   "Tom arată spre sora lui: „This is my sister.” Ce înseamnă „sister”?",
+   "soră",
+   [
+    "frate",
+    "mamă",
+    "bunică"
+   ],
+   "Sister = soră.",
+   "👧"
+  ],
+  [
+   "„My brother” este băiat. Ce spunem mai departe?",
+   "He is five.",
+   [
+    "She is five.",
+    "This is five.",
+    "Likes is five."
+   ],
+   "Fratele = băiat: He.",
+   "👦"
+  ],
+  [
+   "„My sister” este fată. Ce spunem mai departe?",
+   "She likes dolls.",
+   [
+    "He likes dolls.",
+    "She is dolls.",
+    "This likes dolls."
+   ],
+   "Sora = fată: She.",
+   "👧"
+  ],
+  [
+   "Ce înseamnă „He likes ice cream”?",
+   "Lui îi place înghețata.",
+   [
+    "Ei îi place înghețata.",
+    "El are o înghețată.",
+    "El vrea un tort."
+   ],
+   "Ice cream = înghețată.",
+   "🍦"
+  ],
+  [
+   "Ce înseamnă „She likes music”?",
+   "Ei îi place muzica.",
+   [
+    "Lui îi place muzica.",
+    "Ea cântă la pian.",
+    "Ea are o chitară."
+   ],
+   "Music = muzică.",
+   "🎵"
+  ],
+  [
+   "Cum spui „Lui îi plac câinii”?",
+   "He likes dogs.",
+   [
+    "She likes dogs.",
+    "He is dogs.",
+    "He likes cats."
+   ],
+   "Dogs = câini.",
+   "🐶"
+  ],
+  [
+   "Cum spui „Ei îi plac pisicile”?",
+   "She likes cats.",
+   [
+    "He likes cats.",
+    "She likes dogs.",
+    "She is cats."
+   ],
+   "Cats = pisici.",
+   "🐱"
+  ],
+  [
+   "Cum spui „Ea are trei ani”?",
+   "She is three.",
+   [
+    "He is three.",
+    "She is tree.",
+    "She likes three."
+   ],
+   "Three = trei. Atenție: tree = copac!",
+   "3️⃣"
+  ],
+  [
+   "Cum spui „El are șase ani”?",
+   "He is six.",
+   [
+    "She is six.",
+    "He is seven.",
+    "He likes six."
+   ],
+   "Six = șase.",
+   "6️⃣"
+  ],
+  [
+   "Ce număr urmează? „six, seven, …”",
+   "eight",
+   [
+    "nine",
+    "five",
+    "ten"
+   ],
+   "Six, seven, eight.",
+   "🔢"
+  ],
+  [
+   "Ce număr lipsește? „seven, …, nine”",
+   "eight",
+   [
+    "six",
+    "ten",
+    "eleven"
+   ],
+   "Seven, eight, nine.",
+   "🔢"
+  ],
+  [
+   "Ce număr este înainte de „ten”?",
+   "nine",
+   [
+    "eight",
+    "eleven",
+    "seven"
+   ],
+   "Nine, ten.",
+   "🔢"
+  ],
+  [
+   "Câți ani are Tom? „He is five.”",
+   "5 ani",
+   [
+    "4 ani",
+    "15 ani",
+    "9 ani"
+   ],
+   "Five = cinci.",
+   "5️⃣"
+  ],
+  [
+   "Câți ani are Ana? „She is nine.”",
+   "9 ani",
+   [
+    "5 ani",
+    "19 ani",
+    "6 ani"
+   ],
+   "Nine = nouă.",
+   "9️⃣"
+  ],
+  [
+   "„This is my friend Alex. He likes football.” Ce îi place lui Alex?",
+   "fotbalul",
+   [
+    "florile",
+    "tortul",
+    "pisicile"
+   ],
+   "Football = fotbal.",
+   "⚽"
+  ],
+  [
+   "„This is Ioana. She likes bananas.” Ce îi place Ioanei?",
+   "bananele",
+   [
+    "merele",
+    "câinii",
+    "muzica"
+   ],
+   "Bananas = banane.",
+   "🍌"
+  ],
+  [
+   "„This is Radu. He is ten.” Câți ani are Radu?",
+   "zece",
+   [
+    "doi",
+    "opt",
+    "șapte"
+   ],
+   "Ten = zece.",
+   "🔟"
+  ],
+  [
+   "„This is Mara. She is six.” Câți ani are Mara?",
+   "șase",
+   [
+    "șapte",
+    "trei",
+    "zece"
+   ],
+   "Six = șase.",
+   "6️⃣"
+  ],
+  [
+   "„This is Tom.” Tom este…",
+   "băiat",
+   [
+    "fată",
+    "pisică",
+    "păpușă"
+   ],
+   "Numele Tom e de băiat, apoi spunem He.",
+   "👦"
+  ],
+  [
+   "Prezentarea „This is Ana. He is eight.” are o greșeală. Care e corect?",
+   "She is eight.",
+   [
+    "He is eight.",
+    "Ana is he.",
+    "This is eight."
+   ],
+   "Ana este fată: She.",
+   "👧"
+  ],
+  [
+   "Prezentarea „This is Tom. She likes cake.” are o greșeală. Care e corect?",
+   "He likes cake.",
+   [
+    "She likes cake.",
+    "Tom likes she.",
+    "This likes cake."
+   ],
+   "Tom este băiat: He.",
+   "👦"
+  ],
+  [
+   "Ce urmează după „This is Elena.”?",
+   "She is seven.",
+   [
+    "He is seven.",
+    "This is seven.",
+    "Hello, Elena is."
+   ],
+   "După nume spunem vârsta cu She is…",
+   "👧"
+  ],
+  [
+   "Ce urmează după „This is Matei.”?",
+   "He is eight.",
+   [
+    "She is eight.",
+    "This is eight.",
+    "He eight is."
+   ],
+   "După nume spunem vârsta cu He is…",
+   "👦"
+  ],
+  [
+   "Ce înseamnă „He likes milk”?",
+   "Lui îi place laptele.",
+   [
+    "Lui îi place mierea.",
+    "El are lapte.",
+    "El vrea apă."
+   ],
+   "Milk = lapte.",
+   "🥛"
+  ],
+  [
+   "Ce înseamnă „She likes pizza”?",
+   "Ei îi place pizza.",
+   [
+    "Lui îi place pizza.",
+    "Ea face pizza.",
+    "Ea are o pizza."
+   ],
+   "She likes pizza.",
+   "🍕"
+  ],
+  [
+   "Cum spui „Aceasta este bunica mea”?",
+   "This is my granny.",
+   [
+    "This is my mum.",
+    "She is granny.",
+    "This granny is my."
+   ],
+   "Granny = bunica.",
+   "👵"
+  ],
+  [
+   "Cum spui „Acesta este tata”?",
+   "This is my dad.",
+   [
+    "This is my mum.",
+    "He is dad my.",
+    "This is my brother."
+   ],
+   "Dad = tata.",
+   "👨"
+  ],
+  [
+   "Cum spui „Aceasta este mama”?",
+   "This is my mum.",
+   [
+    "This is my dad.",
+    "She is my sister.",
+    "This mum is my."
+   ],
+   "Mum = mama.",
+   "👩"
+  ],
+  [
+   "„Hobby-ul lui este fotbalul.” Cum spui simplu?",
+   "He likes football.",
+   [
+    "She likes football.",
+    "He is football.",
+    "He likes flowers."
+   ],
+   "He likes… = îi place…",
+   "⚽"
+  ],
+  [
+   "Ce cuvânt nu se potrivește: He, She, This, Apples?",
+   "Apples",
+   [
+    "He",
+    "She",
+    "This"
+   ],
+   "Apples este un fruct; celelalte arată persoane.",
+   "🍎"
+  ]
+ ],
+ "greu": [
+  [
+   "Completează prezentarea: „This is Ana. ___ is eight. ___ likes cake.”",
+   "She, She",
+   [
+    "He, He",
+    "She, He",
+    "He, She"
+   ],
+   "Ana este fată: She de fiecare dată.",
+   "👧"
+  ],
+  [
+   "Completează prezentarea: „This is Tom. ___ is seven. ___ likes apples.”",
+   "He, He",
+   [
+    "She, She",
+    "He, She",
+    "She, He"
+   ],
+   "Tom este băiat: He de fiecare dată.",
+   "👦"
+  ],
+  [
+   "Care prezentare este complet corectă?",
+   "This is Dan. He is nine. He likes dogs.",
+   [
+    "This is Dan. She is nine. He likes dogs.",
+    "This is Dan. He is nine. She likes dogs.",
+    "This is Dan. He nine. He likes dogs."
+   ],
+   "Băiat = He peste tot și nu uităm „is”.",
+   "👦"
+  ],
+  [
+   "Care prezentare este complet corectă?",
+   "This is Sara. She is six. She likes flowers.",
+   [
+    "This is Sara. He is six. She likes flowers.",
+    "This is Sara. She six. She likes flowers.",
+    "This Sara. She is six. She likes flowers."
+   ],
+   "Fată = She și nu uităm „is”.",
+   "👧"
+  ],
+  [
+   "Ce greșeală are „He likes seven”?",
+   "Pentru vârstă spunem „He is seven”.",
+   [
+    "Trebuia „She likes seven”.",
+    "Trebuia „This likes seven”.",
+    "Nu are nicio greșeală."
+   ],
+   "Vârsta: He is + număr.",
+   "7️⃣"
+  ],
+  [
+   "Ce greșeală are „She is cake”?",
+   "Trebuia „She likes cake”.",
+   [
+    "Trebuia „He is cake”.",
+    "Trebuia „This is cake she”.",
+    "Nu are nicio greșeală."
+   ],
+   "Ce îi place: She likes…",
+   "🍰"
+  ],
+  [
+   "Ce greșeală are „This is Maria. He is five.”?",
+   "Trebuia „She is five”.",
+   [
+    "Trebuia „He is four”.",
+    "Trebuia „This is five”.",
+    "Nu are nicio greșeală."
+   ],
+   "Maria este fată: She.",
+   "👧"
+  ],
+  [
+   "Ce greșeală are „This is Mihai. She likes pizza.”?",
+   "Trebuia „He likes pizza”.",
+   [
+    "Trebuia „She is pizza”.",
+    "Trebuia „He is pizza”.",
+    "Nu are nicio greșeală."
+   ],
+   "Mihai este băiat: He.",
+   "👦"
+  ],
+  [
+   "Joc în lanț: Ana spune „This is Tom.” Tom continuă despre el însuși. Ce spune Ana mai departe despre Tom?",
+   "He is seven.",
+   [
+    "I is seven.",
+    "She is seven.",
+    "This seven."
+   ],
+   "Despre Tom (băiat): He is…",
+   "🔗"
+  ],
+  [
+   "Vrei să spui că păpușa ta, Alice, are 4 ani și îi plac florile. Ce spui?",
+   "She is four. She likes flowers.",
+   [
+    "He is four. He likes flowers.",
+    "She is flowers. She likes four.",
+    "She likes four. She is flowers."
+   ],
+   "Vârsta cu „is”, ce îi place cu „likes”.",
+   "🪆"
+  ],
+  [
+   "Vrei să spui că prietenul tău are 9 ani și îi place fotbalul. Ce spui?",
+   "He is nine. He likes football.",
+   [
+    "She is nine. She likes football.",
+    "He likes nine. He is football.",
+    "He is nine. She likes football."
+   ],
+   "Prietenul = He.",
+   "⚽"
+  ],
+  [
+   "Ana: „This is my brother. He is ten.” Ce știm despre fratele Anei?",
+   "Are zece ani.",
+   [
+    "Are doi ani.",
+    "Îi place tortul.",
+    "Este fată."
+   ],
+   "He is ten = el are zece ani.",
+   "👦"
+  ],
+  [
+   "Tom: „This is my sister. She likes cats.” Ce știm despre sora lui Tom?",
+   "Îi plac pisicile.",
+   [
+    "Are opt ani.",
+    "Îi plac câinii.",
+    "Este băiat."
+   ],
+   "Cats = pisici.",
+   "🐱"
+  ],
+  [
+   "„This is my granny. She likes flowers.” Cine iubește florile?",
+   "bunica",
+   [
+    "bunicul",
+    "fratele",
+    "tata"
+   ],
+   "Granny = bunica.",
+   "👵"
+  ],
+  [
+   "„This is my dad. He likes football.” Cui îi place fotbalul?",
+   "tatălui",
+   [
+    "mamei",
+    "bunicii",
+    "surorii"
+   ],
+   "Dad = tata.",
+   "👨"
+  ],
+  [
+   "Care cuvânt e potrivit pentru Ionuț, Vlad și Matei?",
+   "He",
+   [
+    "She",
+    "This",
+    "Likes"
+   ],
+   "Toți sunt băieți: He.",
+   "👦"
+  ],
+  [
+   "Care cuvânt e potrivit pentru Ioana, Elena și Maria?",
+   "She",
+   [
+    "He",
+    "This",
+    "Is"
+   ],
+   "Toate sunt fete: She.",
+   "👧"
+  ],
+  [
+   "Ce înseamnă „This is my friend Ana. She is eight.”?",
+   "Aceasta e prietena mea Ana. Are opt ani.",
+   [
+    "Aceasta e sora mea Ana. Are opt ani.",
+    "Aceasta e prietena mea Ana. Are șapte ani.",
+    "Ana are o prietenă de opt ani."
+   ],
+   "Friend = prieten(ă); eight = opt.",
+   "👧"
+  ],
+  [
+   "Ce înseamnă „He is seven. He likes apples.”?",
+   "Are șapte ani. Îi plac merele.",
+   [
+    "Are opt ani. Îi plac merele.",
+    "Are șapte mere. Îi place tortul.",
+    "Are șapte ani. Îi place tortul."
+   ],
+   "Seven = șapte; apples = mere.",
+   "🍎"
+  ],
+  [
+   "Câte propoziții are prezentarea „This is Tom. He is seven. He likes apples.”?",
+   "3",
+   [
+    "2",
+    "4",
+    "7"
+   ],
+   "Fiecare propoziție se termină cu punct.",
+   "📋"
+  ],
+  [
+   "În „She likes cake”, ce cuvânt arată ce îi place?",
+   "cake",
+   [
+    "she",
+    "likes",
+    "is"
+   ],
+   "Cake = tort: asta îi place.",
+   "🍰"
+  ],
+  [
+   "În „He is nine”, ce cuvânt arată vârsta?",
+   "nine",
+   [
+    "he",
+    "is",
+    "this"
+   ],
+   "Nine = nouă (ani).",
+   "9️⃣"
+  ],
+  [
+   "Ce întrebi ca să afli numele unui copil?",
+   "What’s your name?",
+   [
+    "How old are you?",
+    "What do you like?",
+    "Where is it?"
+   ],
+   "What’s your name? = cum te cheamă?",
+   "❓"
+  ],
+  [
+   "Ce întrebi ca să afli câți ani are un copil?",
+   "How old are you?",
+   [
+    "What’s your name?",
+    "What do you like?",
+    "Who is this?"
+   ],
+   "How old are you? = câți ani ai?",
+   "🎂"
+  ],
+  [
+   "Un copil te întreabă „How old are you?” Ai 8 ani. Ce răspunzi?",
+   "I am eight.",
+   [
+    "He is eight.",
+    "She is eight.",
+    "I like eight."
+   ],
+   "Despre tine spui I am…",
+   "8️⃣"
+  ],
+  [
+   "Despre tine spui „I am eight”. Despre colegul tău Marius spui…",
+   "He is eight.",
+   [
+    "I am eight.",
+    "She is eight.",
+    "He like eight."
+   ],
+   "Despre altcineva (băiat): He is…",
+   "👦"
+  ],
+  [
+   "Ana se prezintă singură: „I am Ana. I am eight.” Cum o prezinți tu pe Ana?",
+   "This is Ana. She is eight.",
+   [
+    "I am Ana. I am eight.",
+    "This is Ana. He is eight.",
+    "She is Ana. This is eight."
+   ],
+   "Despre ea: This is…, She is…",
+   "👧"
+  ],
+  [
+   "Ce număr este mai mare: „seven” sau „nine”?",
+   "nine",
+   [
+    "seven",
+    "sunt egale",
+    "eight"
+   ],
+   "Nine = 9, seven = 7.",
+   "🔢"
+  ],
+  [
+   "Ce număr este mai mic: „six” sau „four”?",
+   "four",
+   [
+    "six",
+    "five",
+    "sunt egale"
+   ],
+   "Four = 4, six = 6.",
+   "🔢"
+  ],
+  [
+   "Tom are „seven”, Ana are „eight”. Cine e mai mare?",
+   "Ana",
+   [
+    "Tom",
+    "au aceeași vârstă",
+    "nu putem ști"
+   ],
+   "Eight (8) > seven (7).",
+   "🎂"
+  ],
+  [
+   "Dan „is nine”, Ioana „is six”. Cu câți ani e mai mare Dan?",
+   "3 ani",
+   [
+    "2 ani",
+    "4 ani",
+    "15 ani"
+   ],
+   "9 − 6 = 3.",
+   "🎂"
+  ],
+  [
+   "Ce propoziție se potrivește cu 👧🌸?",
+   "She likes flowers.",
+   [
+    "He likes flowers.",
+    "She likes football.",
+    "She is flowers."
+   ],
+   "Fată + flori.",
+   "🌸"
+  ],
+  [
+   "Ce propoziție se potrivește cu 👦⚽?",
+   "He likes football.",
+   [
+    "She likes football.",
+    "He likes flowers.",
+    "He is football."
+   ],
+   "Băiat + fotbal.",
+   "⚽"
+  ],
+  [
+   "Ce propoziție se potrivește cu 👦🍦?",
+   "He likes ice cream.",
+   [
+    "She likes ice cream.",
+    "He likes apples.",
+    "He is ice cream."
+   ],
+   "Băiat + înghețată.",
+   "🍦"
+  ],
+  [
+   "Ce propoziție se potrivește cu 👧🐶?",
+   "She likes dogs.",
+   [
+    "He likes dogs.",
+    "She likes cats.",
+    "She is a dog."
+   ],
+   "Fată + câini.",
+   "🐶"
+  ],
+  [
+   "Care propoziție NU este despre o fată?",
+   "He likes cars.",
+   [
+    "She likes cats.",
+    "She is ten.",
+    "She likes dolls."
+   ],
+   "He = băiat.",
+   "🚗"
+  ],
+  [
+   "Care propoziție NU este despre un băiat?",
+   "She is five.",
+   [
+    "He is five.",
+    "He likes milk.",
+    "He likes dogs."
+   ],
+   "She = fată.",
+   "👧"
+  ],
+  [
+   "Ce cuvânt lipsește? „This is my cat Tom. ___ likes milk.”",
+   "He",
+   [
+    "She",
+    "This",
+    "Is"
+   ],
+   "Motanul Tom: He.",
+   "🐱"
+  ],
+  [
+   "Ce cuvânt lipsește? „This is my doll Alice. She ___ four.”",
+   "is",
+   [
+    "likes",
+    "are",
+    "am"
+   ],
+   "Vârsta: She is four.",
+   "🪆"
+  ],
+  [
+   "Ce cuvânt lipsește? „This is my friend Ana. She ___ bananas.”",
+   "likes",
+   [
+    "is",
+    "am",
+    "this"
+   ],
+   "Ce îi place: She likes…",
+   "🍌"
+  ],
+  [
+   "Ce cuvinte lipsesc? „___ Elena. She is ten.”",
+   "This is",
+   [
+    "He is",
+    "She likes",
+    "Hello is"
+   ],
+   "Prezentăm: This is Elena.",
+   "👧"
+  ],
+  [
+   "Care întrebare se potrivește cu răspunsul „She is eight.”?",
+   "How old is she?",
+   [
+    "What’s her name?",
+    "What does she like?",
+    "Who is he?"
+   ],
+   "How old…? = câți ani are?",
+   "❓"
+  ],
+  [
+   "Care întrebare se potrivește cu răspunsul „This is Tom.”?",
+   "Who is this?",
+   [
+    "How old is he?",
+    "What does he like?",
+    "Where is Tom?"
+   ],
+   "Who is this? = cine este acesta?",
+   "❓"
+  ],
+  [
+   "Ce înseamnă „Who is this?”?",
+   "Cine este acesta?",
+   [
+    "Câți ani are?",
+    "Ce îi place?",
+    "Unde este?"
+   ],
+   "Who = cine.",
+   "❓"
+  ],
+  [
+   "Care este traducerea corectă pentru „Lui Andrei îi place muzica”?",
+   "Andrei likes music.",
+   [
+    "Andrei is music.",
+    "Andrei like music.",
+    "Andrei likes football."
+   ],
+   "Likes = îi place.",
+   "🎵"
+  ],
+  [
+   "Care este traducerea corectă pentru „Elena are șapte ani”?",
+   "Elena is seven.",
+   [
+    "Elena likes seven.",
+    "Elena is eleven.",
+    "Elena are seven."
+   ],
+   "Vârsta: is + număr.",
+   "7️⃣"
+  ],
+  [
+   "Într-un joc în lanț, fiecare copil prezintă pe cineva. Ce spune primul cuvânt?",
+   "This is…",
+   [
+    "She likes…",
+    "He is…",
+    "Goodbye…"
+   ],
+   "Prezentarea începe cu This is…",
+   "🔗"
+  ],
+  [
+   "„He is ten. He likes football. This is Victor.” Ce propoziție ar trebui să fie prima?",
+   "This is Victor.",
+   [
+    "He is ten.",
+    "He likes football.",
+    "oricare"
+   ],
+   "Întâi spunem cine este.",
+   "📋"
+  ],
+  [
+   "„She likes cake. This is Ana. She is eight.” Ce propoziție ar trebui să fie a doua?",
+   "She is eight.",
+   [
+    "She likes cake.",
+    "This is Ana.",
+    "oricare"
+   ],
+   "Nume, vârstă, apoi ce îi place.",
+   "📋"
+  ],
+  [
+   "Ce număr este „eleven”?",
+   "11",
+   [
+    "7",
+    "12",
+    "10"
+   ],
+   "Eleven = unsprezece.",
+   "🔢"
+  ],
+  [
+   "Ce număr este „twelve”?",
+   "12",
+   [
+    "20",
+    "11",
+    "2"
+   ],
+   "Twelve = doisprezece.",
+   "🔢"
+  ],
+  [
+   "Pentru un băiat și pentru tata folosim același cuvânt: He.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Amândoi sunt „el”: He.",
+   "👨"
+  ],
+  [
+   "„She likes football” poate fi spus și despre o fată căreia îi place fotbalul.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Fetelor le poate plăcea fotbalul: She likes football.",
+   "⚽"
+  ],
+  [
+   "„He is cake” este o propoziție corectă.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Corect: He likes cake.",
+   "🍰"
+  ],
+  [
+   "„This is my sister. He is six.” este corect.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Sora este fată: She is six.",
+   "👧"
+  ],
+  [
+   "Ce înseamnă „She likes dancing”?",
+   "Ei îi place dansul.",
+   [
+    "Lui îi place dansul.",
+    "Ea are o rochie.",
+    "Ei îi place cântatul."
+   ],
+   "Dancing = dans.",
+   "💃"
+  ],
+  [
+   "Ce înseamnă „He likes drawing”?",
+   "Lui îi place să deseneze.",
+   [
+    "Ei îi place să deseneze.",
+    "El are un desen.",
+    "Lui îi place să cânte."
+   ],
+   "Drawing = desen, a desena.",
+   "🖍️"
+  ]
+ ]
+}

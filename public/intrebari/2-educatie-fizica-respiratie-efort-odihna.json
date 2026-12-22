@@ -1,0 +1,1671 @@
+{
+ "id": "2-educatie-fizica-respiratie-efort-odihna",
+ "titlu": "Respirația, încălzirea și odihna activă",
+ "clasa": 2,
+ "materie": "educatie-fizica",
+ "usor": [
+  [
+   "Ce facem înainte de efort?",
+   "încălzirea",
+   [
+    "dormim un pic",
+    "mâncăm mult",
+    "stăm nemișcați pe bancă"
+   ],
+   "Încălzirea pregătește corpul.",
+   "🔥"
+  ],
+  [
+   "Pe unde inspirăm aerul când alergăm?",
+   "pe nas",
+   [
+    "pe urechi",
+    "nu respirăm deloc",
+    "pe ochi"
+   ],
+   "Inspirăm pe nas.",
+   "👃"
+  ],
+  [
+   "Pe unde expirăm aerul?",
+   "pe gură",
+   [
+    "pe urechi",
+    "pe nas, ținut închis",
+    "deloc"
+   ],
+   "Expirăm pe gură.",
+   "💨"
+  ],
+  [
+   "Încălzirea ne ajută să...",
+   "nu ne accidentăm",
+   [
+    "obosim repede",
+    "ne plictisim",
+    "dormim mai bine"
+   ],
+   "Mușchii încălziți se rănesc mai greu.",
+   "🛡️"
+  ],
+  [
+   "Ce facem după o alergare obositoare?",
+   "mergem ușor și respirăm adânc",
+   [
+    "alergăm și mai tare",
+    "ne culcăm pe jos",
+    "ne oprim brusc și stăm"
+   ],
+   "Asta e odihna activă.",
+   "🚶"
+  ],
+  [
+   "Cum se numește odihna în care ne mișcăm încet?",
+   "odihnă activă",
+   [
+    "somn adânc",
+    "încălzire",
+    "sprint"
+   ],
+   "Ne odihnim mișcându-ne încet.",
+   "🚶"
+  ],
+  [
+   "Când alergăm, respirăm mai...",
+   "repede",
+   [
+    "încet",
+    "deloc",
+    "rar, o dată pe minut"
+   ],
+   "Corpul are nevoie de mai mult aer.",
+   "🫁"
+  ],
+  [
+   "Ce trezește încălzirea?",
+   "mușchii și inima",
+   [
+    "doar ochii",
+    "doar urechile",
+    "nimic"
+   ],
+   "Încălzirea pregătește corpul.",
+   "❤️"
+  ],
+  [
+   "Ce exercițiu facem la încălzire?",
+   "rotim brațele",
+   [
+    "dormim pe bancă",
+    "mâncăm un sandviș",
+    "ne uităm la telefon"
+   ],
+   "Rotiri, genuflexiuni, sărituri ușoare.",
+   "🔄"
+  ],
+  [
+   "Ce mai facem la încălzire?",
+   "genuflexiuni",
+   [
+    "un pui de somn",
+    "un sprint de la început",
+    "nimic"
+   ],
+   "Genuflexiunile încălzesc picioarele.",
+   "🦵"
+  ],
+  [
+   "Ce înseamnă repaus?",
+   "pauză după efort",
+   [
+    "efort mare",
+    "încălzire",
+    "sprint"
+   ],
+   "Repausul vine după efort.",
+   "⏸️"
+  ],
+  [
+   "După efort, ne oprim brusc.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Mergem ușor până ne liniștim.",
+   "❌"
+  ],
+  [
+   "Respirația ne dă putere în efort.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Aerul e energie pentru corp.",
+   "✅"
+  ],
+  [
+   "Încălzirea o facem după alergare.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "O facem înainte de efort.",
+   "❌"
+  ],
+  [
+   "Ce ne dă respirația în timpul efortului?",
+   "putere",
+   [
+    "sete",
+    "somn",
+    "foame"
+   ],
+   "Aerul ne dă putere.",
+   "💪"
+  ],
+  [
+   "Ce facem cu respirația când suntem obosiți după efort?",
+   "respirăm adânc",
+   [
+    "ne ținem respirația",
+    "respirăm doar pe urechi",
+    "respirăm foarte scurt"
+   ],
+   "Respirațiile adânci ne liniștesc.",
+   "🌬️"
+  ],
+  [
+   "Ce vine întâi?",
+   "încălzirea",
+   [
+    "efortul mare",
+    "odihna activă",
+    "dușul"
+   ],
+   "Încălzirea, apoi efortul.",
+   "1️⃣"
+  ],
+  [
+   "Ce vine la final?",
+   "odihna activă",
+   [
+    "încălzirea",
+    "efortul mare",
+    "startul"
+   ],
+   "După efort, odihna.",
+   "🏁"
+  ],
+  [
+   "Cum se numește aerul tras în piept?",
+   "inspirație",
+   [
+    "expirație",
+    "transpirație",
+    "respirare inversă"
+   ],
+   "Inspirăm = tragem aer.",
+   "👃"
+  ],
+  [
+   "Cum se numește aerul dat afară?",
+   "expirație",
+   [
+    "inspirație",
+    "încălzire",
+    "înviorare"
+   ],
+   "Expirăm = dăm aerul afară.",
+   "💨"
+  ],
+  [
+   "Ce se umflă când inspirăm adânc?",
+   "pieptul",
+   [
+    "genunchii",
+    "tălpile",
+    "urechile"
+   ],
+   "Pieptul se umple de aer.",
+   "🫁"
+  ],
+  [
+   "Ce facem cu brațele când inspirăm adânc?",
+   "le ridicăm",
+   [
+    "le lăsăm jos și strângem",
+    "le punem la spate",
+    "le ținem nemișcate"
+   ],
+   "Brațele sus deschid pieptul.",
+   "🙆"
+  ],
+  [
+   "Ce facem cu brațele când expirăm?",
+   "le coborâm",
+   [
+    "le ridicăm",
+    "le rotim repede",
+    "le punem pe cap"
+   ],
+   "Brațele jos ne ajută să dăm aerul afară.",
+   "💨"
+  ],
+  [
+   "Cum respirăm când stăm liniștiți?",
+   "rar și ușor",
+   [
+    "foarte repede",
+    "deloc",
+    "gâfâind"
+   ],
+   "În repaus respirația e liniștită.",
+   "😌"
+  ],
+  [
+   "Ce face inima când alergăm?",
+   "bate mai repede",
+   [
+    "se oprește",
+    "bate mai încet",
+    "nu se schimbă"
+   ],
+   "Efortul grăbește inima.",
+   "❤️"
+  ],
+  [
+   "Ce face inima după odihna activă?",
+   "se liniștește treptat",
+   [
+    "bate tot mai tare",
+    "se oprește",
+    "sare din piept"
+   ],
+   "Odihna activă o liniștește.",
+   "❤️"
+  ],
+  [
+   "Unde ne oprim după o cursă?",
+   "mergem ușor, nu ne culcăm",
+   [
+    "ne culcăm pe iarbă",
+    "ne așezăm brusc",
+    "stăm nemișcați"
+   ],
+   "Mergem încet.",
+   "🚶"
+  ],
+  [
+   "Cât timp mergem încet după alergare?",
+   "cam un minut",
+   [
+    "o secundă",
+    "o oră",
+    "o zi"
+   ],
+   "Până ni se liniștește respirația.",
+   "⏱️"
+  ],
+  [
+   "De ce nu ne culcăm imediat după efort?",
+   "inima bate încă repede",
+   [
+    "ne e prea frig",
+    "e interzis să dormim",
+    "nu e niciun motiv"
+   ],
+   "Mersul ușor ajută inima.",
+   "❤️"
+  ],
+  [
+   "Ce simțim după un efort mare?",
+   "că obosim",
+   [
+    "că ne e somn de dimineață",
+    "că ne e foarte frig",
+    "nimic"
+   ],
+   "Corpul are nevoie de odihnă.",
+   "😮‍💨"
+  ],
+  [
+   "Când facem o pauză la sport?",
+   "după un efort",
+   [
+    "înainte de încălzire",
+    "niciodată",
+    "doar acasă"
+   ],
+   "Alternăm efortul cu pauza.",
+   "⏸️"
+  ],
+  [
+   "Încălzirea durează...",
+   "câteva minute",
+   [
+    "o zi",
+    "o secundă",
+    "o oră întreagă"
+   ],
+   "O încălzire scurtă, dar făcută bine.",
+   "⏱️"
+  ],
+  [
+   "Săriturile ușoare fac parte din...",
+   "încălzire",
+   [
+    "odihnă",
+    "somn",
+    "masa de prânz"
+   ],
+   "Sărim ușor la încălzire.",
+   "🐇"
+  ],
+  [
+   "Ce facem dacă ne e foarte greu să respirăm la efort?",
+   "încetinim și ne odihnim",
+   [
+    "grăbim și mai tare",
+    "ne ținem respirația",
+    "continuăm la fel"
+   ],
+   "Ne ascultăm corpul.",
+   "🐢"
+  ],
+  [
+   "Cine e cel mai sportiv iepuraș din lecție?",
+   "Iepu",
+   [
+    "Inimi",
+    "Ariciul",
+    "Vulpița"
+   ],
+   "Iepu ne învață sport.",
+   "🐰"
+  ],
+  [
+   "Ordinea bună la sport este:",
+   "încălzire, efort, odihnă",
+   [
+    "efort, încălzire, odihnă",
+    "odihnă, efort, încălzire",
+    "efort, odihnă, încălzire"
+   ],
+   "Întâi încălzirea, apoi efortul, apoi odihna.",
+   "🔢"
+  ],
+  [
+   "Respirăm prin nas pentru că...",
+   "aerul se încălzește și se curăță",
+   [
+    "nasul e mai mare",
+    "gura e închisă mereu",
+    "nu respirăm pe nas"
+   ],
+   "Nasul pregătește aerul.",
+   "👃"
+  ],
+  [
+   "Când ne odihnim, respirația devine...",
+   "mai liniștită",
+   [
+    "mai rapidă",
+    "mai gălăgioasă",
+    "se oprește"
+   ],
+   "Odihna liniștește respirația.",
+   "😌"
+  ],
+  [
+   "Ce face un sportiv înainte de cursă?",
+   "se încălzește",
+   [
+    "doarme",
+    "mănâncă mult",
+    "stă pe telefon"
+   ],
+   "Încălzirea e obligatorie.",
+   "🏃"
+  ],
+  [
+   "Încălzirea pregătește corpul pentru efort.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Mușchii și inima se trezesc.",
+   "✅"
+  ],
+  [
+   "Odihna activă înseamnă să stăm culcați pe jos.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Înseamnă să ne mișcăm încet.",
+   "❌"
+  ],
+  [
+   "Ce simți în mușchi după încălzire?",
+   "că sunt calzi și pregătiți",
+   [
+    "că sunt înghețați",
+    "că dorm",
+    "că s-au rupt"
+   ],
+   "Mușchii încălziți lucrează bine.",
+   "🔥"
+  ],
+  [
+   "Ce bem după efort, când ne e sete?",
+   "apă",
+   [
+    "suc foarte dulce",
+    "nimic",
+    "suc acidulat"
+   ],
+   "Apa ne ajută refacerea.",
+   "💧"
+  ],
+  [
+   "Ce sunt mișcările încete după efort?",
+   "odihnă activă",
+   [
+    "încălzire",
+    "sprint",
+    "efort maxim"
+   ],
+   "Ne refacem mișcându-ne.",
+   "🚶"
+  ],
+  [
+   "Ce facem dacă ne doare ceva la încălzire?",
+   "ne oprim și spunem profesorului",
+   [
+    "continuăm repede",
+    "ascundem durerea",
+    "alergăm mai tare"
+   ],
+   "Durerea e un semnal.",
+   "🛑"
+  ],
+  [
+   "Ce face o încălzire bună cu inima?",
+   "o trezește ușor",
+   [
+    "o oprește",
+    "o obosește tare",
+    "o face să doarmă"
+   ],
+   "Inima se pregătește de efort.",
+   "❤️"
+  ],
+  [
+   "Ce înseamnă efort?",
+   "o activitate grea, cu mișcare",
+   [
+    "un somn lung",
+    "o pauză",
+    "o masă"
+   ],
+   "Alergarea e un efort.",
+   "💪"
+  ],
+  [
+   "Ce exercițiu ne arată că respirăm mai repede?",
+   "alergarea",
+   [
+    "statul pe bancă",
+    "cititul",
+    "dormitul"
+   ],
+   "La alergare respirăm repede.",
+   "🏃"
+  ],
+  [
+   "Ce fac plămânii?",
+   "primesc aerul",
+   [
+    "digeră mâncarea",
+    "pompează sângele",
+    "ne ajută să auzim"
+   ],
+   "Plămânii se umplu cu aer.",
+   "🫁"
+  ],
+  [
+   "Care organ pompează sângele mai repede la efort?",
+   "inima",
+   [
+    "plămânii",
+    "stomacul",
+    "creierul"
+   ],
+   "Inima bate mai repede.",
+   "❤️"
+  ],
+  [
+   "După efort, mergem ușor până ni se liniștește respirația.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Asta e odihna activă.",
+   "✅"
+  ]
+ ],
+ "normal": [
+  [
+   "Ce înseamnă o inspirație profundă?",
+   "tragem mult aer, adânc",
+   [
+    "dăm aerul afară tare",
+    "ne ținem respirația",
+    "respirăm scurt și des"
+   ],
+   "Umplem bine plămânii.",
+   "🫁"
+  ],
+  [
+   "Ce înseamnă o expirație forțată?",
+   "dăm aerul afară cu putere",
+   [
+    "tragem aer pe nas încet",
+    "nu respirăm deloc",
+    "înghițim aer"
+   ],
+   "Suflăm puternic tot aerul.",
+   "💨"
+  ],
+  [
+   "Care sunt cele două faze ale respirației?",
+   "inspirația și expirația",
+   [
+    "încălzirea și odihna",
+    "efortul și pauza",
+    "alergarea și mersul"
+   ],
+   "Tragem aer, dăm aer afară.",
+   "🔄"
+  ],
+  [
+   "De ce facem încălzirea?",
+   "ca să nu ne accidentăm",
+   [
+    "ca să obosim înainte de joc",
+    "ca să ne plictisim",
+    "ca să ne răcim"
+   ],
+   "Încălzirea ne protejează.",
+   "🛡️"
+  ],
+  [
+   "Ce se poate întâmpla dacă alergăm fără încălzire?",
+   "ne putem întinde un mușchi",
+   [
+    "alergăm mai repede ca oricând",
+    "nu obosim deloc",
+    "nimic"
+   ],
+   "Mușchii reci se rănesc mai ușor.",
+   "⚠️"
+  ],
+  [
+   "Ce rol are respirația după efort?",
+   "ne ajută să ne refacem",
+   [
+    "ne obosește și mai tare",
+    "ne încălzește",
+    "nu are niciun rol"
+   ],
+   "Respirația adâncă ne reface.",
+   "🌬️"
+  ],
+  [
+   "De ce respirăm mai repede la alergare?",
+   "corpul are nevoie de mai mult aer",
+   [
+    "nasul e înfundat de răceală",
+    "ne e frig",
+    "ne e somn"
+   ],
+   "Mușchii cer mai mult aer la efort.",
+   "🏃"
+  ],
+  [
+   "Ce înseamnă „igiena efortului”?",
+   "să alternăm efortul cu odihna",
+   [
+    "să facem doar efort, fără pauză",
+    "să ne spălăm pe mâini la alergare",
+    "să stăm doar în pauză"
+   ],
+   "Efort și repaus, pe rând.",
+   "⚖️"
+  ],
+  [
+   "Care e un exemplu de odihnă activă?",
+   "mers ușor după alergare",
+   [
+    "culcat pe iarbă după sprint",
+    "un alt sprint",
+    "o oră la televizor"
+   ],
+   "Ne mișcăm încet.",
+   "🚶"
+  ],
+  [
+   "Care e un exemplu de încălzire?",
+   "rotiri de brațe și sărituri ușoare",
+   [
+    "un sprint de la start, cu toată viteza",
+    "o oră de somn",
+    "o cursă de rezistență"
+   ],
+   "Mișcări ușoare, care trezesc corpul.",
+   "🔄"
+  ],
+  [
+   "Ce greșeală face Dan: aleargă tare, apoi se culcă imediat pe iarbă?",
+   "se oprește brusc, fără odihnă activă",
+   [
+    "se încălzește prea mult înainte de cursă",
+    "merge prea încet",
+    "respiră prea adânc"
+   ],
+   "După efort mergem ușor.",
+   "⚠️"
+  ],
+  [
+   "Ce greșeală face Ana: începe meciul fără să se încălzească?",
+   "n-a pregătit corpul pentru efort",
+   [
+    "s-a încălzit prea mult",
+    "a respirat prea bine",
+    "a făcut odihnă activă"
+   ],
+   "Întâi încălzirea.",
+   "⚠️"
+  ],
+  [
+   "Cum ajută mersul ușor inima după efort?",
+   "o liniștește treptat",
+   [
+    "o oprește brusc",
+    "o grăbește",
+    "nu o ajută"
+   ],
+   "Inima se liniștește încet.",
+   "❤️"
+  ],
+  [
+   "Ce simți dacă nu faci pauze între eforturi?",
+   "obosești foarte tare",
+   [
+    "ai tot mai multă putere",
+    "nu simți nimic",
+    "te odihnești"
+   ],
+   "Pauzele ne refac puterea.",
+   "😮‍💨"
+  ],
+  [
+   "Când e potrivit să faci o pauză în timpul jocului?",
+   "când respirația e foarte grea",
+   [
+    "niciodată, nu e voie la sport",
+    "doar când câștigi",
+    "doar la final"
+   ],
+   "Ne ascultăm corpul.",
+   "⏸️"
+  ],
+  [
+   "Ce face expirația forțată cu aerul vechi din plămâni?",
+   "îl scoate afară",
+   [
+    "îl ține înăuntru",
+    "îl înghite",
+    "îl încălzește"
+   ],
+   "Facem loc pentru aer proaspăt.",
+   "💨"
+  ],
+  [
+   "Ce exercițiu de respirație facem cu brațele?",
+   "brațele sus inspir, brațele jos expir",
+   [
+    "brațele sus expir, brațele jos inspir",
+    "brațele la spate, nu respir",
+    "brațele în buzunare"
+   ],
+   "Mișcarea ajută respirația.",
+   "🙆"
+  ],
+  [
+   "De ce inspirăm pe nas când alergăm afară, iarna?",
+   "aerul se încălzește în nas",
+   [
+    "nasul e mai rapid",
+    "gura e înghețată",
+    "nu inspirăm pe nas"
+   ],
+   "Nasul încălzește și curăță aerul.",
+   "❄️"
+  ],
+  [
+   "Care e ordinea corectă a orei de sport?",
+   "încălzire, joc, odihnă activă",
+   [
+    "joc, odihnă activă, încălzire",
+    "odihnă activă, încălzire, joc",
+    "joc, încălzire, odihnă"
+   ],
+   "Încălzirea, efortul, odihna.",
+   "🔢"
+  ],
+  [
+   "Ce faci după o cursă de rezistență?",
+   "merg încet cam un minut",
+   [
+    "mă așez imediat pe bancă",
+    "alerg încă o cursă",
+    "mă culc pe pământ"
+   ],
+   "Odihna activă.",
+   "🚶"
+  ],
+  [
+   "Care e semnul că trebuie să încetinim?",
+   "respirăm foarte greu și ne doare",
+   [
+    "zâmbim și ne simțim bine",
+    "respirăm liniștit",
+    "vorbim ușor"
+   ],
+   "Încetinim și ne odihnim.",
+   "🐢"
+  ],
+  [
+   "Ce faci cu respirația la o alergare lungă?",
+   "păstrez un ritm liniștit",
+   [
+    "mă țin fără aer cât pot",
+    "respir doar o dată pe tur",
+    "gâfâi cât mai tare"
+   ],
+   "Respirația în ritm ne ajută.",
+   "🌬️"
+  ],
+  [
+   "Cât timp durează de obicei încălzirea la ora de sport?",
+   "câteva minute",
+   [
+    "câteva secunde",
+    "toată ora",
+    "o zi"
+   ],
+   "Încălzirea e scurtă.",
+   "⏱️"
+  ],
+  [
+   "Ce parte a încălzirii pregătește picioarele?",
+   "genuflexiunile",
+   [
+    "rotirile de brațe",
+    "aplecările capului",
+    "respirațiile"
+   ],
+   "Genuflexiunile lucrează picioarele.",
+   "🦵"
+  ],
+  [
+   "Ce parte a încălzirii pregătește brațele?",
+   "rotirile de brațe",
+   [
+    "genuflexiunile",
+    "săriturile pe loc",
+    "mersul pe vârfuri"
+   ],
+   "Rotim brațele.",
+   "🔄"
+  ],
+  [
+   "Ce înseamnă „refacere” după efort?",
+   "corpul își revine",
+   [
+    "corpul obosește și mai tare",
+    "corpul se răcește brusc",
+    "corpul se încălzește"
+   ],
+   "Ne refacem cu odihnă și respirație.",
+   "🔋"
+  ],
+  [
+   "De ce alternăm efortul cu repausul?",
+   "ca să nu obosim prea tare",
+   [
+    "ca să ne plictisim",
+    "ca să pierdem",
+    "nu alternăm"
+   ],
+   "Corpul are nevoie de pauze.",
+   "⚖️"
+  ],
+  [
+   "Ce simte un copil încălzit, la începutul jocului?",
+   "că e gata de mișcare",
+   [
+    "că e înghețat și țeapăn",
+    "că vrea să doarmă",
+    "că îl doare tot"
+   ],
+   "Încălzirea ne pregătește.",
+   "💪"
+  ],
+  [
+   "Ce faci dacă ai înțepături în coastă la alergare?",
+   "încetinesc și respir adânc",
+   [
+    "alerg mai tare",
+    "mă opresc și mă culc pe pământ",
+    "țin aerul în piept"
+   ],
+   "Respirația adâncă ajută.",
+   "🫁"
+  ],
+  [
+   "Ce face odihna activă cu respirația?",
+   "o liniștește",
+   [
+    "o oprește",
+    "o grăbește",
+    "nu o schimbă"
+   ],
+   "Respirăm tot mai liniștit.",
+   "😌"
+  ],
+  [
+   "Ce face un copil care respiră corect la efort?",
+   "inspiră pe nas, expiră pe gură",
+   [
+    "inspiră pe gură, expiră pe urechi",
+    "își ține respirația",
+    "gâfâie fără ritm"
+   ],
+   "Așa ne-a învățat Iepu.",
+   "👃"
+  ],
+  [
+   "Ce faci după odihna activă, la sfârșitul orei?",
+   "mă spăl și beau apă",
+   [
+    "alerg din nou",
+    "mă culc pe podeaua sălii",
+    "nu fac nimic"
+   ],
+   "Igiena după efort.",
+   "💧"
+  ],
+  [
+   "Cum ne simțim după o odihnă activă bună?",
+   "liniștiți și refăcuți",
+   [
+    "mai obosiți decât înainte",
+    "cu inima în gât",
+    "amețiți"
+   ],
+   "Odihna ne reface.",
+   "😊"
+  ],
+  [
+   "De ce nu bem multă apă rece dintr-odată imediat după efort?",
+   "e mai bine să bem încet, câte puțin",
+   [
+    "apa e periculoasă mereu",
+    "nu bem niciodată după sport",
+    "ca să ne fie sete"
+   ],
+   "Bem câte puțin.",
+   "💧"
+  ],
+  [
+   "Ce este „repausul”?",
+   "perioada de odihnă",
+   [
+    "perioada de efort",
+    "încălzirea",
+    "alergarea"
+   ],
+   "Repaus = odihnă.",
+   "⏸️"
+  ],
+  [
+   "Ce se întâmplă cu inima după încălzire?",
+   "bate puțin mai repede, pregătită",
+   [
+    "bate foarte încet, ca în somn",
+    "se oprește",
+    "nu se schimbă"
+   ],
+   "Inima e gata de efort.",
+   "❤️"
+  ],
+  [
+   "Ce greșeală face un copil care își ține respirația la exerciții?",
+   "obosește mai repede",
+   [
+    "lucrează mai bine",
+    "are mai multă putere",
+    "nimic"
+   ],
+   "Respirăm tot timpul.",
+   "⚠️"
+  ],
+  [
+   "Care exercițiu e potrivit pentru odihna activă?",
+   "mersul ușor",
+   [
+    "sprintul",
+    "săritura în lungime",
+    "aruncarea mingii"
+   ],
+   "Mișcare ușoară.",
+   "🚶"
+  ],
+  [
+   "Care exercițiu e potrivit pentru încălzire?",
+   "săriturile ușoare pe loc",
+   [
+    "sprintul maxim",
+    "culcatul pe saltea",
+    "statul pe bancă"
+   ],
+   "Mișcări ușoare.",
+   "🐇"
+  ],
+  [
+   "Care exercițiu e un efort mare?",
+   "alergarea de viteză",
+   [
+    "mersul ușor",
+    "respirația adâncă",
+    "statul pe bancă"
+   ],
+   "Viteza cere efort mare.",
+   "🏃"
+  ],
+  [
+   "Odihna activă ne ajută să ne refacem după efort.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Mersul ușor liniștește respirația și inima.",
+   "✅"
+  ],
+  [
+   "Expirația forțată înseamnă să tragem aer încet pe nas.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Înseamnă să dăm aerul afară cu putere.",
+   "❌"
+  ],
+  [
+   "Inspirația și expirația sunt fazele respirației.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Tragem aer și îl dăm afară.",
+   "✅"
+  ],
+  [
+   "Ce exercițiu ne învață expirația forțată?",
+   "suflăm tare într-o lumânare imaginară",
+   [
+    "inspirăm încet pe nas",
+    "ne ținem respirația cât putem de mult",
+    "căscăm"
+   ],
+   "Suflăm puternic.",
+   "🕯️"
+  ],
+  [
+   "Ce exercițiu ne învață inspirația profundă?",
+   "mirosim o floare imaginară, adânc",
+   [
+    "suflăm tare o lumânare",
+    "tușim",
+    "ne ținem nasul strâns cu degetele"
+   ],
+   "Tragem aer adânc pe nas.",
+   "🌸"
+  ],
+  [
+   "Ce se întâmplă dacă facem doar efort, fără odihnă?",
+   "obosim și ne putem îmbolnăvi",
+   [
+    "devenim tot mai puternici",
+    "nu se întâmplă nimic",
+    "ne odihnim"
+   ],
+   "Corpul are nevoie de odihnă.",
+   "⚠️"
+  ],
+  [
+   "Ce faci după un joc obositor de leapșa?",
+   "mă plimb ușor și respir adânc",
+   [
+    "mă culc pe asfalt",
+    "încep alt joc imediat",
+    "beau un litru de suc"
+   ],
+   "Odihnă activă.",
+   "🚶"
+  ],
+  [
+   "Unde ne simțim inima bătând după alergare?",
+   "în piept",
+   [
+    "în genunchi",
+    "în urechi doar",
+    "în tălpi"
+   ],
+   "Inima e în piept.",
+   "❤️"
+  ],
+  [
+   "Unde simțim efortul la alergare?",
+   "în respirație și în inimă",
+   [
+    "doar în urechi și în nas",
+    "doar în degetele mâinilor",
+    "nicăieri, efortul nu se simte"
+   ],
+   "Respirăm repede și inima bate tare.",
+   "🏃"
+  ],
+  [
+   "Ce exercițiu e o încălzire pentru gât?",
+   "aplecări ușoare ale capului",
+   [
+    "rotiri rapide ale capului",
+    "sărituri cu capul jos",
+    "culcat pe burtă"
+   ],
+   "Gâtul se încălzește ușor.",
+   "🙂"
+  ],
+  [
+   "Ce înseamnă „efort”?",
+   "muncă grea a corpului",
+   [
+    "odihnă lungă în pat",
+    "un somn de prânz",
+    "o masă bogată"
+   ],
+   "Alergarea, săriturile sunt efort.",
+   "💪"
+  ]
+ ],
+ "greu": [
+  [
+   "Ordonează o oră de sport sănătoasă:",
+   "încălzire, joc, odihnă activă, igienă",
+   [
+    "joc, igienă, încălzire, odihnă activă",
+    "odihnă activă, joc, încălzire, igienă",
+    "igienă, joc, odihnă activă, încălzire"
+   ],
+   "Așa se pregătește și se reface corpul.",
+   "🔢"
+  ],
+  [
+   "Care e diferența dintre încălzire și odihna activă?",
+   "una e înainte de efort, alta după",
+   [
+    "sunt la fel, au doar nume diferite",
+    "încălzirea e după efort, odihna înainte",
+    "amândouă sunt în timpul efortului"
+   ],
+   "Înainte și după efort.",
+   "⚖️"
+  ],
+  [
+   "Care e diferența dintre inspirație și expirație?",
+   "la inspirație intră aerul",
+   [
+    "la inspirație iese aerul din piept",
+    "sunt la fel, doar nume diferite",
+    "la inspirație ne ținem respirația"
+   ],
+   "Două faze opuse.",
+   "🔄"
+  ],
+  [
+   "Care e cuvântul care lipsește? „Întâi încălzirea, apoi efortul, apoi ___.”",
+   "odihna activă",
+   [
+    "încălzirea din nou",
+    "sprintul",
+    "somnul"
+   ],
+   "Așa spune regula lecției.",
+   "🧩"
+  ],
+  [
+   "Care e cuvântul care lipsește? „Inspirăm pe ___, expirăm pe gură.”",
+   "nas",
+   [
+    "ureche",
+    "gură",
+    "ochi"
+   ],
+   "Inspirăm pe nas.",
+   "👃"
+  ],
+  [
+   "Care e cuvântul care lipsește? „După efort: mers ___, respirăm adânc.”",
+   "ușor",
+   [
+    "rapid",
+    "înapoi",
+    "pe mâini"
+   ],
+   "Mers ușor.",
+   "🚶"
+  ],
+  [
+   "Mara aleargă 3 minute, apoi merge ușor 1 minut. Cât durează tot?",
+   "4 minute",
+   [
+    "3 minute",
+    "2 minute",
+    "5 minute"
+   ],
+   "3 + 1 = 4.",
+   "⏱️"
+  ],
+  [
+   "Încălzirea durează 5 minute, jocul 20 de minute, odihna activă 5 minute. Cât durează tot?",
+   "30 de minute",
+   [
+    "25 de minute",
+    "20 de minute",
+    "35 de minute"
+   ],
+   "5 + 20 + 5 = 30.",
+   "⏱️"
+  ],
+  [
+   "Ion face 10 rotiri de brațe și 10 genuflexiuni la încălzire. Câte mișcări face?",
+   "20",
+   [
+    "10",
+    "30",
+    "15"
+   ],
+   "10 + 10 = 20.",
+   "🔢"
+  ],
+  [
+   "Andrei face 4 respirații adânci de 3 ori. Câte respirații face?",
+   "12",
+   [
+    "7",
+    "4",
+    "10"
+   ],
+   "4 + 4 + 4 = 12.",
+   "🌬️"
+  ],
+  [
+   "Un copil fuge 2 ture, odihnă, apoi 2 ture. Câte ture fuge?",
+   "4",
+   [
+    "2",
+    "3",
+    "5"
+   ],
+   "2 + 2 = 4.",
+   "🏃"
+  ],
+  [
+   "Ce s-ar întâmpla dacă am sări peste încălzire înaintea unei curse?",
+   "ne-am putea accidenta",
+   [
+    "am alerga mai bine ca oricând",
+    "am obosi mai greu",
+    "nimic deosebit"
+   ],
+   "Încălzirea ne protejează.",
+   "⚠️"
+  ],
+  [
+   "De ce după o cursă nu ne așezăm imediat?",
+   "inima bate încă foarte repede",
+   [
+    "ne-ar fi prea cald",
+    "e interzis să stăm jos la sport",
+    "ca să alergăm iar"
+   ],
+   "Mersul ușor o ajută să se liniștească.",
+   "❤️"
+  ],
+  [
+   "Care afirmație e adevărată?",
+   "respirația ne ajută în efort și în refacere",
+   [
+    "respirația contează doar în somn",
+    "ne ținem respirația la efort",
+    "respirația ne obosește"
+   ],
+   "Respirația ne dă putere și ne reface.",
+   "✅"
+  ],
+  [
+   "Care listă e doar despre încălzire?",
+   "rotiri de brațe, genuflexiuni, sărituri ușoare",
+   [
+    "sprint, joc, culcat",
+    "mers ușor, respirație adâncă, apă rece",
+    "somn, masă, televizor după meci"
+   ],
+   "Mișcări care trezesc corpul.",
+   "🔥"
+  ],
+  [
+   "Care listă e doar despre odihna activă?",
+   "mers ușor, respirație adâncă, întinderi ușoare",
+   [
+    "sprint, sărituri mari, aruncări la țintă",
+    "culcat pe iarbă, stat nemișcat pe bancă",
+    "joc de fotbal"
+   ],
+   "Mișcare ușoară după efort.",
+   "🚶"
+  ],
+  [
+   "Elena simte că inima îi bate tare după alergare. Ce face?",
+   "merge ușor și respiră adânc",
+   [
+    "se culcă pe iarbă imediat, pe spate",
+    "mai aleargă un tur",
+    "își ține respirația"
+   ],
+   "Odihna activă.",
+   "❤️"
+  ],
+  [
+   "Dan nu face niciodată pauze la antrenament. Ce i se poate întâmpla?",
+   "obosește tare și se poate accidenta",
+   [
+    "devine cel mai rapid din echipă",
+    "nu obosește deloc",
+    "se odihnește mai bine"
+   ],
+   "Efortul alternează cu odihna.",
+   "⚠️"
+  ],
+  [
+   "Ce exercițiu e potrivit pentru a învăța expirația forțată?",
+   "suflăm o pană pe masă cât mai departe",
+   [
+    "mirosim o floare adânc, pe nas",
+    "ne ținem nasul",
+    "căscăm"
+   ],
+   "Suflăm aerul cu putere.",
+   "🪶"
+  ],
+  [
+   "Ce exercițiu e potrivit pentru a învăța inspirația profundă?",
+   "tragem aer încet pe nas, cu brațele sus",
+   [
+    "suflăm repede o lumânare",
+    "tușim de trei ori",
+    "ne ținem respirația"
+   ],
+   "Umplem plămânii.",
+   "🌬️"
+  ],
+  [
+   "Ce faci dacă după încălzire te simți amețit?",
+   "mă opresc și spun profesorului",
+   [
+    "continui mai repede",
+    "ascund asta de toți",
+    "alerg o tură în plus ca să treacă"
+   ],
+   "Semnalele corpului contează.",
+   "🛑"
+  ],
+  [
+   "Care e rolul încălzirii pentru inimă?",
+   "o pregătește treptat pentru efort",
+   [
+    "o obosește înainte de joc",
+    "o oprește",
+    "nu are rol"
+   ],
+   "Treptat, nu brusc.",
+   "❤️"
+  ],
+  [
+   "Ce înseamnă „raportul dintre activitate și repaus”?",
+   "cât lucrăm și cât ne odihnim",
+   [
+    "cât de repede alergăm",
+    "câți colegi sunt în echipă",
+    "ce culoare are tricoul"
+   ],
+   "Echilibrul dintre lucru și odihnă.",
+   "⚖️"
+  ],
+  [
+   "De ce ne liniștim respirația înainte de a ne așeza?",
+   "ca inima și plămânii să revină treptat",
+   [
+    "ca să ne fie frig",
+    "ca să ne grăbim spre clasă",
+    "ca să obosim mai tare"
+   ],
+   "Revenirea se face treptat.",
+   "🌬️"
+  ],
+  [
+   "Ce face un sportiv înțelept la un concurs?",
+   "se încălzește, concurează, se reface",
+   [
+    "concurează fără nicio încălzire",
+    "se culcă pe pistă după cursă",
+    "nu respiră"
+   ],
+   "Pregătire, efort, refacere.",
+   "🏅"
+  ],
+  [
+   "Ce schimbare face mai sănătos programul: „sprint, sprint, sprint, culcat pe iarbă”?",
+   "încălzire la început și mers ușor la final",
+   [
+    "încă un sprint, la început",
+    "mai mult culcat pe iarbă",
+    "fără nicio schimbare"
+   ],
+   "Încălzire și odihnă activă.",
+   "🔄"
+  ],
+  [
+   "Ce greșeală e în: „Inspirăm pe gură, expirăm pe nas, la alergare”?",
+   "inspirăm pe nas, expirăm pe gură",
+   [
+    "e corect așa",
+    "nu respirăm la alergare",
+    "respirăm doar pe urechi"
+   ],
+   "Așa ne-a învățat Iepu.",
+   "❌"
+  ],
+  [
+   "Ce greșeală e în: „Încălzirea o facem la sfârșitul orei”?",
+   "încălzirea e la început",
+   [
+    "e corect așa",
+    "încălzirea e la mijloc",
+    "nu facem încălzire"
+   ],
+   "Înainte de efort.",
+   "❌"
+  ],
+  [
+   "Ce greșeală e în: „După alergare ne oprim brusc și ne culcăm”?",
+   "mergem ușor și respirăm adânc",
+   [
+    "e corect așa",
+    "alergăm mai tare",
+    "stăm în picioare nemișcați"
+   ],
+   "Odihna activă.",
+   "❌"
+  ],
+  [
+   "De ce respirăm adânc după efort și nu scurt?",
+   "ca să intre mult aer și să ne refacem",
+   [
+    "ca să obosim mai tare",
+    "ca să tușim",
+    "nu contează cum respirăm"
+   ],
+   "Respirațiile adânci ne refac.",
+   "🫁"
+  ],
+  [
+   "Care e un semn că am făcut încălzirea bine?",
+   "ne simțim calzi și ușori",
+   [
+    "ne simțim înghețați și țepeni",
+    "ne doare tot",
+    "vrem să dormim"
+   ],
+   "Corpul e pregătit.",
+   "🔥"
+  ],
+  [
+   "Care e un semn că avem nevoie de odihnă?",
+   "respirăm greu și obosim",
+   [
+    "respirăm liniștit și rar",
+    "zâmbim",
+    "avem multă putere în picioare"
+   ],
+   "Ne ascultăm corpul.",
+   "😮‍💨"
+  ],
+  [
+   "Ce faci întâi dacă vrei să joci fotbal în parc cu prietenii?",
+   "o încălzire scurtă",
+   [
+    "un sprint maxim",
+    "un meci fără pauză",
+    "nimic"
+   ],
+   "Încălzirea e prima.",
+   "⚽"
+  ],
+  [
+   "Ce faci după meciul din parc?",
+   "mă plimb ușor și beau apă",
+   [
+    "mă culc pe iarbă imediat",
+    "încep alt meci",
+    "mănânc multe dulciuri"
+   ],
+   "Refacerea după efort.",
+   "🚶"
+  ],
+  [
+   "Care e legătura dintre respirație și efort?",
+   "cu cât efortul e mai mare, respirăm mai repede",
+   [
+    "cu cât efortul e mai mare, respirăm mai rar",
+    "nu au legătură",
+    "la efort nu respirăm"
+   ],
+   "Mușchii cer aer.",
+   "🫁"
+  ],
+  [
+   "Care e mai bună pentru refacere: odihna activă sau statul nemișcat imediat?",
+   "odihna activă",
+   [
+    "statul nemișcat imediat",
+    "culcatul pe iarbă",
+    "sprintul"
+   ],
+   "Mersul ușor reface corpul.",
+   "🚶"
+  ],
+  [
+   "Câte faze are respirația?",
+   "două",
+   [
+    "una",
+    "trei",
+    "patru"
+   ],
+   "Inspirația și expirația.",
+   "2️⃣"
+  ],
+  [
+   "Ce rol are nasul în respirație?",
+   "încălzește și curăță aerul",
+   [
+    "ne ajută să auzim",
+    "ne ține de cald urechile",
+    "nu are rol"
+   ],
+   "Aerul ajunge pregătit în plămâni.",
+   "👃"
+  ],
+  [
+   "Ion se încălzește 2 minute, Ana 5 minute. Cu câte minute se încălzește Ana mai mult?",
+   "3",
+   [
+    "7",
+    "2",
+    "5"
+   ],
+   "5 − 2 = 3.",
+   "⏱️"
+  ],
+  [
+   "Ce urmează în exercițiul: „brațele sus – inspir, brațele jos – ...”?",
+   "expir",
+   [
+    "inspir",
+    "țin aerul",
+    "tușesc"
+   ],
+   "Brațele jos, dăm aerul afară.",
+   "💨"
+  ],
+  [
+   "Încălzirea ne pregătește corpul, iar odihna activă îl reface.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Înainte și după efort.",
+   "✅"
+  ],
+  [
+   "Respirația contează doar când suntem în repaus.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Contează și în efort, și în refacere.",
+   "❌"
+  ],
+  [
+   "Igiena efortului înseamnă să alternăm munca și odihna.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Efort, apoi repaus.",
+   "✅"
+  ],
+  [
+   "De ce odihna activă e mai bună decât culcatul imediat?",
+   "corpul se liniștește treptat",
+   [
+    "culcatul e mai obositor",
+    "odihna activă e mai rapidă",
+    "nu e mai bună"
+   ],
+   "Treptat e mai sănătos.",
+   "🚶"
+  ],
+  [
+   "Ce exercițiu ai pune la începutul unei ore de sport?",
+   "mers și alergare ușoară",
+   [
+    "sprint de la start",
+    "meciul direct, fără pregătire",
+    "culcat pe saltea"
+   ],
+   "Încălzire ușoară.",
+   "🏃"
+  ],
+  [
+   "Ce faci la ora de sport dacă ți-e sete după efort?",
+   "beau câteva înghițituri de apă",
+   [
+    "beau o sticlă întreagă dintr-odată",
+    "nu beau nimic toată ziua",
+    "beau suc acidulat"
+   ],
+   "Câte puțin.",
+   "💧"
+  ],
+  [
+   "Ce se întâmplă cu respirația pe măsură ce mergem ușor după cursă?",
+   "devine tot mai liniștită",
+   [
+    "devine tot mai rapidă și mai grea",
+    "se oprește",
+    "nu se schimbă"
+   ],
+   "Odihna activă o liniștește.",
+   "🌬️"
+  ],
+  [
+   "Ce exercițiu nu e potrivit înainte de încălzire?",
+   "un sprint cu toată viteza",
+   [
+    "rotiri de brațe",
+    "mers ușor prin sală",
+    "sărituri mici pe loc"
+   ],
+   "Efortul mare vine după încălzire.",
+   "⚠️"
+  ],
+  [
+   "Unde simțim cel mai clar că respirăm adânc?",
+   "în piept și burtă",
+   [
+    "în genunchi",
+    "în vârful urechilor",
+    "în degete"
+   ],
+   "Pieptul și burta se umflă.",
+   "🫁"
+  ],
+  [
+   "Cât timp merge Iepu încet după alergare?",
+   "cam un minut",
+   [
+    "cam o secundă, apoi stă",
+    "cam o oră, fără oprire",
+    "deloc, se așază"
+   ],
+   "Până se liniștește respirația.",
+   "⏱️"
+  ],
+  [
+   "Ce cuvânt se potrivește cu „repaus”?",
+   "odihnă",
+   [
+    "efort",
+    "viteză",
+    "încălzire"
+   ],
+   "Repaus înseamnă odihnă.",
+   "⏸️"
+  ]
+ ]
+}

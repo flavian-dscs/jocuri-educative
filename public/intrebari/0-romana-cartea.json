@@ -98,7 +98,7 @@
    "Cum întoarcem foile cărții?",
    "cu grijă, de colț",
    [
-    "repede, trăgând",
+    "repede, trăgând de ea",
     "le îndoim"
    ],
    "Întoarcem foile cu grijă, de colț.",
@@ -108,7 +108,7 @@
    "Ce ne arată ilustrația?",
    "ce scrie în text",
    [
-    "numărul paginii",
+    "numărul fiecărei pagini",
     "cât costă"
    ],
    "Ilustrația arată ce se întâmplă în poveste.",
@@ -363,7 +363,7 @@
    "la sfârșitul cărții",
    [
     "la mijloc",
-    "pe prima pagină"
+    "pe prima pagină, sus"
    ],
    "Coperta din spate închide cartea.",
    "📕"
@@ -372,7 +372,7 @@
    "Unde stă coperta din față?",
    "la începutul cărții",
    [
-    "la sfârșit",
+    "la sfârșitul cărții",
     "la mijloc"
    ],
    "Coperta din față e prima.",
@@ -520,7 +520,7 @@
    "Unde citim cărți la școală?",
    "la bibliotecă",
    [
-    "la piscină",
+    "la piscina școlii",
     "la magazin"
    ],
    "Biblioteca are multe cărți.",
@@ -552,7 +552,7 @@
    "Pe coperta din față scrie titlul și…",
    "numele autorului",
    [
-    "numărul paginii",
+    "numărul fiecărei pagini",
     "ultima pagină"
    ],
    "Pe copertă găsim titlul și autorul.",
@@ -821,7 +821,7 @@
    "coperta din spate",
    [
     "coperta din față",
-    "pagina 1"
+    "prima pagină cu titlul"
    ],
    "La sfârșit e coperta din spate.",
    "📕"
@@ -967,7 +967,7 @@
    "De ce are cartea coperte tari?",
    "ca să apere foile",
    [
-    "ca să fie grea",
+    "ca să fie grea de cărat",
     "ca să se rupă"
    ],
    "Coperta tare apără foile.",
@@ -997,7 +997,7 @@
    "Textul de poveste: „Ursul doarme.” Ce ilustrație se potrivește?",
    "un urs care doarme",
    [
-    "o vulpe care fuge",
+    "o vulpe care fuge repede",
     "un tren"
    ],
    "Ilustrația arată ce scrie în text.",
@@ -1219,7 +1219,7 @@
    "coperta din spate",
    [
     "coperta din față",
-    "pagina 1"
+    "prima pagină cu titlul"
    ],
    "La final vedem coperta din spate.",
    "📕"
@@ -1238,7 +1238,7 @@
    "Pe copertă e un pește auriu. Despre ce e povestea?",
    "despre un pește",
    [
-    "despre un tren",
+    "despre un tren mare",
     "despre o casă"
    ],
    "Ilustrația ne spune despre ce e cartea.",
@@ -1258,7 +1258,7 @@
    "Pe copertă sunt trei purcei. Ce poveste e?",
    "Cei trei purceluși",
    [
-    "Ursul păcălit",
+    "Ursul păcălit de vulpe",
     "Scufița Roșie"
    ],
    "Trei purcei: Cei trei purceluși.",
@@ -1269,7 +1269,7 @@
    "Ursul păcălit de vulpe",
    [
     "Capra cu trei iezi",
-    "Fata babei"
+    "Fata babei și fata moșneagului"
    ],
    "Vulpea îl păcălește pe urs.",
    "🦊🐻"
@@ -1288,7 +1288,7 @@
    "Ce lucru NU e bun pentru carte?",
    "să stea în ploaie",
    [
-    "să stea pe raft",
+    "să stea frumos pe raft",
     "semnul de carte"
    ],
    "Apa strică foile.",
@@ -1308,7 +1308,7 @@
    "Ce lucru e bun pentru carte?",
    "s-o punem la loc",
    [
-    "s-o lăsăm jos",
+    "s-o lăsăm jos, pe podea",
     "s-o mâzgălim"
    ],
    "Cartea pusă la loc rămâne frumoasă.",
@@ -1368,8 +1368,8 @@
    "O carte are 9 foi, alta 9 foi. Cum sunt?",
    "la fel de groase",
    [
-    "prima e groasă",
-    "a doua e groasă"
+    "prima e mai groasă",
+    "a doua e mai groasă"
    ],
    "Același număr de foi.",
    "📚"
@@ -1379,7 +1379,7 @@
    "pentru cei mici",
    [
     "pentru bunici",
-    "pentru nimeni"
+    "pentru oamenii de știință"
    ],
    "Cei mici înțeleg din desene.",
    "🧸"
@@ -1448,7 +1448,7 @@
    "Ce face ilustratorul?",
    "desenează cartea",
    [
-    "scrie textul",
+    "scrie textul poveștii",
     "vinde cartea"
    ],
    "Ilustratorul face ilustrațiile.",
@@ -1618,7 +1618,7 @@
    "în cartea bibliotecii",
    [
     "în caiet",
-    "pe foaia de desen"
+    "pe foaia de desen, acasă"
    ],
    "Cărțile bibliotecii sunt pentru toți.",
    "📚"

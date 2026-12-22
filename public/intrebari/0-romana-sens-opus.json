@@ -556,7 +556,7 @@
    "scund",
    [
     "mare",
-    "gras"
+    "subțire"
    ],
    "Pe dos de înalt este scund.",
    "🦒"
@@ -686,7 +686,7 @@
    "înăuntru",
    [
     "sus",
-    "departe"
+    "pe acoperiș"
    ],
    "Pe dos de afară este înăuntru.",
    "🏠"
@@ -725,7 +725,7 @@
    "Ce spune pe dos de „lumină”?",
    "întuneric",
    [
-    "umbră",
+    "strălucire",
     "seară"
    ],
    "Pe dos de lumină este întuneric.",
@@ -765,7 +765,7 @@
    "Ce spune pe dos de „mereu”?",
    "niciodată",
    [
-    "uneori",
+    "întotdeauna",
     "azi"
    ],
    "Pe dos de mereu este niciodată.",
@@ -905,7 +905,7 @@
    "Ce spune pe dos de „se îmbracă”?",
    "se dezbracă",
    [
-    "se spală",
+    "se spală pe mâini",
     "se joacă"
    ],
    "Pe dos de se îmbracă este se dezbracă.",
@@ -1222,7 +1222,7 @@
    "Care pereche NU spune pe dos?",
    "mare – uriaș",
    [
-    "mare – mic",
+    "mare – mititel",
     "sus – jos"
    ],
    "Mare și uriaș spun aproape la fel.",
@@ -1232,7 +1232,7 @@
    "Care pereche NU spune pe dos?",
    "vesel – bucuros",
    [
-    "vesel – trist",
+    "vesel – supărat",
     "zi – noapte"
    ],
    "Vesel și bucuros spun aproape la fel.",
@@ -1242,7 +1242,7 @@
    "Care pereche NU spune pe dos?",
    "mic – mititel",
    [
-    "mic – mare",
+    "mic – foarte mare",
     "plin – gol"
    ],
    "Mic și mititel spun aproape la fel.",
@@ -1253,7 +1253,7 @@
    "casă – locuință",
    [
     "cald – rece",
-    "nou – vechi"
+    "deschis – închis"
    ],
    "Casă și locuință spun aproape la fel.",
    "🏠"
@@ -1373,7 +1373,7 @@
    "mă dezbrac",
    [
     "mă spăl",
-    "mă îmbrac"
+    "mă îmbrac iar"
    ],
    "Pe dos de mă îmbrac este mă dezbrac.",
    "👕"
@@ -1582,7 +1582,7 @@
    "Ioana e cuminte. Pisoiul care sparge vaza e…",
    "neastâmpărat",
    [
-    "cuminte",
+    "foarte cuminte",
     "liniștit"
    ],
    "Cuminte și neastâmpărat spun pe dos.",

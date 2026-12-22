@@ -8,7 +8,7 @@
    "Unde traversăm strada?",
    "pe trecerea de pietoni",
    [
-    "oriunde",
+    "oriunde, unde e drumul mai scurt",
     "printre mașini",
     "pe la colț, în fugă"
    ],
@@ -107,7 +107,7 @@
    "Când ne spălăm pe mâini?",
    "după ce mângâiem animale",
    [
-    "doar de ziua noastră",
+    "doar de ziua noastră, o dată pe an",
     "niciodată",
     "doar vara"
    ],
@@ -162,7 +162,7 @@
    "Ce înseamnă semaforul verde pentru pietoni?",
    "poți traversa, cu atenție",
    [
-    "stai",
+    "stai pe loc și aștepți roșul",
     "fugi înapoi",
     "oprește-te în mijloc"
    ],
@@ -173,7 +173,7 @@
    "Ce faci când tușești?",
    "îmi acopăr gura cu cotul sau cu un șervețel",
    [
-    "tușesc spre colegi",
+    "tușesc spre colegi, ca să audă toți",
     "nu fac nimic",
     "tușesc în palmă și dau mâna"
    ],
@@ -228,7 +228,7 @@
    "Copilul întreabă: „De ce ne oprim?” Ce răspunde tata?",
    "Pentru că semaforul e roșu.",
    [
-    "Pentru că plouă.",
+    "Pentru că plouă și e frig afară.",
     "Pentru că da.",
     "Pentru că e seară."
    ],
@@ -385,7 +385,7 @@
    "Unde ne jucăm în siguranță?",
    "în parc, pe locul de joacă",
    [
-    "pe stradă, printre mașini",
+    "pe stradă, printre mașinile parcate",
     "pe calea ferată",
     "pe marginea drumului"
    ],
@@ -407,7 +407,7 @@
    "Ce facem cu apa de la robinet după ce ne spălăm?",
    "închidem robinetul",
    [
-    "îl lăsăm deschis",
+    "îl lăsăm deschis toată ziua",
     "îl stricăm",
     "îl uităm"
    ],
@@ -418,7 +418,7 @@
    "Ce vezi în natură când te plimbi în parc?",
    "copaci, flori și păsări",
    [
-    "mașini în iarbă",
+    "mașini parcate în iarbă și pe flori",
     "gunoaie peste tot",
     "semafoare în copaci"
    ],
@@ -429,7 +429,7 @@
    "Ce faci cu frunzele căzute toamna în parc?",
    "le admir sau mă joc cu ele",
    [
-    "le dau foc",
+    "le dau foc, ca să facă fum",
     "le arunc pe stradă",
     "le mănânc"
    ],
@@ -594,7 +594,7 @@
    "Ce poți vedea în pădure?",
    "copaci, ciuperci și veverițe",
    [
-    "semafoare și treceri",
+    "semafoare și treceri de pietoni",
     "autobuze",
     "magazine"
    ],

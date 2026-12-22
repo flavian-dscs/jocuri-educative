@@ -585,7 +585,7 @@
    "Care cerere este pentru un om mare?",
    "Vă rog, îmi dați voie să intru?",
    [
-    "Te rog, îmi dai voie, frate?",
+    "Te rog, îmi dai voie să intru, frate?",
     "Dă-mi voie să intru acum!",
     "Intru și gata, nu mai întreb!"
    ],
@@ -640,7 +640,7 @@
    "Ce urmează după „Eu cred că iarna e frumoasă, pentru că...”?",
    "facem oameni de zăpadă",
    [
-    "te rog frumos, doamnă",
+    "te rog frumos, doamnă dragă",
     "mulțumesc",
     "la revedere"
    ],
@@ -695,7 +695,7 @@
    "Care propoziție începe o părere?",
    "Mie mi se pare că...",
    [
-    "Aș vrea...",
+    "Aș vrea și eu, te rog...",
     "Vă rog...",
     "Îmi dați voie...?"
    ],
@@ -717,7 +717,7 @@
    "Care propoziție începe o cerere de voie?",
    "Îmi dați voie...?",
    [
-    "Eu cred că...",
+    "Eu cred că e bine...",
     "La mulți ani...",
     "Îmi pare rău..."
    ],
@@ -827,7 +827,7 @@
    "Care este diferența dintre „vreau” și „aș vrea”?",
    "„aș vrea” e mai politicos",
    [
-    "„vreau” e mai politicos",
+    "„vreau” e mai politicos, e mai scurt",
     "nu e nicio diferență",
     "„aș vrea” e un salut"
    ],
@@ -970,7 +970,7 @@
    "Ce faci dacă mama spune „nu” când îi ceri voie?",
    "accept și o întreb politicos de ce",
    [
-    "țip și plâng până zice „da”",
+    "țip și plâng până zice și ea „da”",
     "fac oricum ce am vrut eu",
     "trântesc ușa și mă supăr"
    ],
@@ -1003,7 +1003,7 @@
    "Ce spui când vrei să întrebi ceva în clasă?",
    "ridic mâna și spun: Vă rog, pot să întreb ceva?",
    [
-    "strig întrebarea din bancă, fără să ridic mâna",
+    "strig întrebarea din bancă, fără să ridic deloc mâna",
     "vorbesc peste ceilalți",
     "tac mereu"
    ],
@@ -1116,7 +1116,7 @@
    "Ce poți spune ca să-ți spui părerea despre o carte?",
    "Mie mi s-a părut frumoasă, pentru că are multe animale.",
    [
-    "Dă-mi cartea aceea cu animale, ca s-o citesc acum!",
+    "Dă-mi cartea aceea cu animale, ca s-o citesc chiar acum!",
     "Citește-mi!",
     "Pot s-o iau?"
    ],
@@ -1195,7 +1195,7 @@
    "Ce lipsește din părerea: „Eu cred că parcul e frumos.”?",
    "motivul, cu „pentru că”",
    [
-    "salutul de la început",
+    "salutul de la începutul părerii",
     "cuvintele „vă rog”",
     "cuvântul „mulțumesc”"
    ],
@@ -1305,7 +1305,7 @@
    "Care propoziție este o urare pentru cineva bolnav?",
    "Să te faci bine repede!",
    [
-    "Ai întârziat!",
+    "Ai întârziat iar la școală!",
     "Dă-mi jucăria!",
     "Eu cred că e soare."
    ],
@@ -1360,7 +1360,7 @@
    "Doi copii se ceartă: „Eu am dreptate!” „Ba eu!” Ce ar fi mai bine să facă?",
    "să se asculte și să-și spună motivele",
    [
-    "să strige mai tare decât celălalt",
+    "să strige mai tare decât celălalt, ca să câștige",
     "să plece supărați fiecare acasă",
     "să nu mai vorbească niciodată"
    ],
@@ -1371,7 +1371,7 @@
    "Ce spui ca să-ți spui părerea despre mâncarea de la cantină, politicos?",
    "Mie mi se pare puțin sărată supa.",
    [
-    "Supa e oribilă, nu o mănânc!",
+    "Supa e oribilă, nu o mănânc deloc!",
     "Bleah, ce supă urâtă!",
     "Nu mănânc așa ceva niciodată!"
    ],
@@ -1481,7 +1481,7 @@
    "Cum te poți scuza când îl întrerupi pe colegul care vorbea?",
    "Scuză-mă că te-am întrerupt, continuă!",
    [
-    "Taci, acum vorbesc eu, gata!",
+    "Taci, acum vorbesc eu, gata, ascultă-mă!",
     "Nu mă interesează ce spui!",
     "Gata, ajunge, e rândul meu!"
    ],
@@ -1525,7 +1525,7 @@
    "Ce cuvinte ai folosi ca să inviți un coleg să lucreze cu tine?",
    "Vrei să lucrăm împreună la proiect?",
    [
-    "Lucrezi cu mine și gata!",
+    "Lucrezi cu mine și gata, nu cu altul!",
     "Fă tu proiectul, eu mă uit!",
     "Nu lucra cu alții, doar cu mine!"
    ],
@@ -1616,7 +1616,7 @@
    "Care e cea mai potrivită rugăminte pentru un frate care face zgomot când citești?",
    "Te rog, poți să faci mai încet? Citesc.",
    [
-    "Taci din gură, că citesc!",
+    "Taci din gură, că citesc și mă deranjezi!",
     "Pleacă de aici cu zgomotul tău!",
     "Ești enervant, mă deranjezi!"
    ],
@@ -1638,7 +1638,7 @@
    "Ce faci dacă îți schimbi părerea după ce asculți un coleg?",
    "spun: „Ai dreptate, m-ai convins.”",
    [
-    "mă prefac că nu am auzit",
+    "mă prefac că nu am auzit nimic din ce a spus",
     "mă supăr",
     "tac"
    ],
@@ -1704,7 +1704,7 @@
    "Ce spui ca să-i ceri vecinului mingea căzută în curtea lui?",
    "Bună ziua! Vă rog, îmi dați mingea înapoi?",
    [
-    "Dați mingea înapoi, repede!",
+    "Dați mingea înapoi, repede, că ne jucăm!",
     "Hei, mingea noastră, aruncați-o!",
     "Sar gardul și o iau singur."
    ],

@@ -8,7 +8,7 @@
    "Ana mănâncă un măr. Despre ce este vorba?",
    "despre Ana și un măr",
    [
-    "despre o pisică",
+    "despre o pisică pe gard",
     "despre mare"
    ],
    "Ana mănâncă un măr.",
@@ -18,7 +18,7 @@
    "Pisica bea lapte. Despre cine este vorba?",
    "despre pisică",
    [
-    "despre câine",
+    "despre câinele vecinului",
     "despre vacă"
    ],
    "Pisica bea lapte.",
@@ -38,7 +38,7 @@
    "Copiii fac un om de zăpadă. Ce fac copiii?",
    "un om de zăpadă",
    [
-    "o prăjitură",
+    "o prăjitură cu mere",
     "un desen"
    ],
    "Copiii fac un om de zăpadă.",
@@ -198,7 +198,7 @@
    "Andrei se joacă cu trenulețul. Cu ce se joacă?",
    "cu trenulețul",
    [
-    "cu mingea",
+    "cu mingea roșie",
     "cu păpușa"
    ],
    "Andrei se joacă cu trenulețul.",
@@ -218,7 +218,7 @@
    "Peștele înoată în acvariu. Unde înoată peștele?",
    "în acvariu",
    [
-    "în copac",
+    "în copacul înalt",
     "pe masă"
    ],
    "Peștele înoată în acvariu.",
@@ -228,7 +228,7 @@
    "Mihai merge la școală. Unde merge Mihai?",
    "la școală",
    [
-    "la mare",
+    "la mare, cu tata",
     "la munte"
    ],
    "Mihai merge la școală.",
@@ -540,8 +540,8 @@
    "Maria are un cățel, Lăbuș. Lăbuș o așteaptă la poartă. Despre ce e vorba?",
    "despre Maria și cățelul ei",
    [
-    "despre o pisică",
-    "despre o excursie"
+    "despre o pisică pe gard",
+    "despre o excursie la munte"
    ],
    "Povestea e despre Maria și Lăbuș.",
    "🐶"
@@ -960,7 +960,7 @@
    "Ce titlu se potrivește? Bunica face plăcinte cu mere.",
    "Plăcinta bunicii",
    [
-    "Mingea pierdută",
+    "Mingea pierdută în iarbă",
     "La școală"
    ],
    "E vorba despre plăcinta bunicii.",

@@ -39,9 +39,9 @@
    "Ce greșeală are propoziția „Soarele Strălucește.”?",
    "un cuvânt din mijloc nu trebuie cu literă mare",
    [
-    "primul cuvânt trebuie cu literă mare",
+    "primul cuvânt trebuie scris cu literă mică",
     "nu are nicio greșeală",
-    "lipsește punctul de la sfârșit"
+    "lipsește punctul de la sfârșitul propoziției ei"
    ],
    "Propoziția începe cu literă mare; restul cuvintelor, cu literă mică."
   ],
@@ -90,9 +90,9 @@
    "Ce greșeală are propoziția „Trenul Pleacă din gară.”?",
    "un cuvânt din mijloc nu trebuie cu literă mare",
    [
-    "primul cuvânt trebuie cu literă mare",
+    "primul cuvânt trebuie scris cu literă mică",
     "nu are nicio greșeală",
-    "lipsește punctul de la sfârșit"
+    "lipsește punctul de la sfârșitul propoziției ei"
    ],
    "Propoziția începe cu literă mare; restul cuvintelor, cu literă mică.",
    "✏️"
@@ -131,9 +131,9 @@
    "Ce greșeală are propoziția „Vântul Bate tare.”?",
    "un cuvânt din mijloc nu trebuie cu literă mare",
    [
-    "primul cuvânt trebuie cu literă mare",
+    "primul cuvânt trebuie scris cu literă mică",
     "nu are nicio greșeală",
-    "lipsește punctul de la sfârșit"
+    "lipsește punctul de la sfârșitul propoziției ei"
    ],
    "Propoziția începe cu literă mare; restul cuvintelor, cu literă mică.",
    "✏️"
@@ -153,8 +153,8 @@
    "fluturele",
    [
     "zboară",
-    "azi",
-    "mult"
+    "toate cuvintele",
+    "niciunul"
    ],
    "Primul cuvânt din propoziție începe cu literă mare."
   ],
@@ -164,7 +164,7 @@
    [
     "este",
     "roșu",
-    "azi"
+    "toate cuvintele"
    ],
    "Primul cuvânt din propoziție începe cu literă mare."
   ],
@@ -184,7 +184,7 @@
    [
     "face",
     "miere",
-    "azi"
+    "toate cuvintele"
    ],
    "Primul cuvânt din propoziție începe cu literă mare."
   ],
@@ -194,7 +194,7 @@
    [
     "mult",
     "azi",
-    "acum"
+    "toate cuvintele"
    ],
    "Primul cuvânt din propoziție începe cu literă mare."
   ],
@@ -204,7 +204,7 @@
    [
     "cad",
     "toamna",
-    "azi"
+    "toate cuvintele"
    ],
    "Primul cuvânt din propoziție începe cu literă mare."
   ],
@@ -224,7 +224,7 @@
    [
     "este",
     "verde",
-    "azi"
+    "toate cuvintele"
    ],
    "Primul cuvânt din propoziție începe cu literă mare."
   ],
@@ -262,7 +262,7 @@
    "Ce greșeală are titlul „capra cu trei iezi”?",
    "nu începe cu literă mare",
    [
-    "nu are punct la sfârșit",
+    "trebuie să aibă punct la sfârșit",
     "are prea multe cuvinte",
     "nu are nicio greșeală"
    ],
@@ -295,7 +295,7 @@
    "Ce greșeală are titlul „primăvara”?",
    "nu începe cu literă mare",
    [
-    "trebuie să aibă punct",
+    "trebuie să aibă punct la sfârșit",
     "e prea scurt",
     "nu are nicio greșeală"
    ],
@@ -378,9 +378,9 @@
    "Ce greșeală are propoziția „Bunicul Taie lemne.”?",
    "un cuvânt din mijloc nu trebuie cu literă mare",
    [
-    "primul cuvânt trebuie cu literă mare",
+    "primul cuvânt trebuie scris cu literă mică",
     "nu are nicio greșeală",
-    "lipsește punctul de la sfârșit"
+    "lipsește punctul de la sfârșitul propoziției ei"
    ],
    "Propoziția începe cu literă mare; restul cuvintelor, cu literă mică."
   ],
@@ -418,9 +418,9 @@
    "Ce greșeală are propoziția „Mama Face ceai.”?",
    "un cuvânt din mijloc nu trebuie cu literă mare",
    [
-    "primul cuvânt trebuie cu literă mare",
+    "primul cuvânt trebuie scris cu literă mică",
     "nu are nicio greșeală",
-    "lipsește punctul de la sfârșit"
+    "lipsește punctul de la sfârșitul propoziției ei"
    ],
    "Propoziția începe cu literă mare; restul cuvintelor, cu literă mică."
   ],
@@ -448,9 +448,9 @@
    "Ce greșeală are propoziția „Rața Înoată pe lac.”?",
    "un cuvânt din mijloc nu trebuie cu literă mare",
    [
-    "primul cuvânt trebuie cu literă mare",
+    "primul cuvânt trebuie scris cu literă mică",
     "nu are nicio greșeală",
-    "lipsește punctul de la sfârșit"
+    "lipsește punctul de la sfârșitul propoziției ei"
    ],
    "Propoziția începe cu literă mare; restul cuvintelor, cu literă mică."
   ],
@@ -500,7 +500,7 @@
    [
     "taie",
     "lemne",
-    "azi"
+    "toate cuvintele"
    ],
    "Primul cuvânt din propoziție începe cu literă mare."
   ],
@@ -520,7 +520,7 @@
    [
     "doarme",
     "sub",
-    "frunze"
+    "toate cuvintele"
    ],
    "Primul cuvânt din propoziție începe cu literă mare."
   ],
@@ -550,7 +550,7 @@
    [
     "bea",
     "lapte",
-    "azi"
+    "toate cuvintele"
    ],
    "Primul cuvânt din propoziție începe cu literă mare."
   ],
@@ -560,7 +560,7 @@
    [
     "adună",
     "alune",
-    "azi"
+    "toate cuvintele"
    ],
    "Primul cuvânt din propoziție începe cu literă mare."
   ]
@@ -570,9 +570,9 @@
    "Ce greșeală are propoziția „Fluturele Zboară.”?",
    "un cuvânt din mijloc nu trebuie cu literă mare",
    [
-    "primul cuvânt trebuie cu literă mare",
+    "primul cuvânt trebuie scris cu literă mică",
     "nu are nicio greșeală",
-    "lipsește punctul de la sfârșit"
+    "lipsește punctul de la sfârșitul propoziției ei"
    ],
    "Doar primul cuvânt are literă mare."
   ],
@@ -600,9 +600,9 @@
    "Ce greșeală are propoziția „Albina Face miere.”?",
    "un cuvânt din mijloc nu trebuie cu literă mare",
    [
-    "primul cuvânt trebuie cu literă mare",
+    "primul cuvânt trebuie scris cu literă mică",
     "nu are nicio greșeală",
-    "lipsește punctul de la sfârșit"
+    "lipsește punctul de la sfârșitul propoziției ei"
    ],
    "Doar primul cuvânt are literă mare."
   ],
@@ -620,9 +620,9 @@
    "Ce greșeală are propoziția „Frunzele Cad toamna.”?",
    "un cuvânt din mijloc nu trebuie cu literă mare",
    [
-    "primul cuvânt trebuie cu literă mare",
+    "primul cuvânt trebuie scris cu literă mică",
     "nu are nicio greșeală",
-    "lipsește punctul de la sfârșit"
+    "lipsește punctul de la sfârșitul propoziției ei"
    ],
    "Doar primul cuvânt are literă mare."
   ],
@@ -650,9 +650,9 @@
    "Ce greșeală are propoziția „Zăpada E albă.”?",
    "un cuvânt din mijloc nu trebuie cu literă mare",
    [
-    "primul cuvânt trebuie cu literă mare",
+    "primul cuvânt trebuie scris cu literă mică",
     "nu are nicio greșeală",
-    "lipsește punctul de la sfârșit"
+    "lipsește punctul de la sfârșitul propoziției ei"
    ],
    "Doar primul cuvânt are literă mare."
   ],
@@ -954,9 +954,9 @@
    "Ce greșeală are propoziția „Cocoșul Cântă devreme.”?",
    "un cuvânt din mijloc nu trebuie cu literă mare",
    [
-    "primul cuvânt trebuie cu literă mare",
+    "primul cuvânt trebuie scris cu literă mică",
     "nu are nicio greșeală",
-    "lipsește punctul de la sfârșit"
+    "lipsește punctul de la sfârșitul propoziției ei"
    ],
    "Propoziția începe cu literă mare; restul cuvintelor, cu literă mică."
   ],
@@ -984,9 +984,9 @@
    "Ce greșeală are propoziția „Avionul Zboară sus.”?",
    "un cuvânt din mijloc nu trebuie cu literă mare",
    [
-    "primul cuvânt trebuie cu literă mare",
+    "primul cuvânt trebuie scris cu literă mică",
     "nu are nicio greșeală",
-    "lipsește punctul de la sfârșit"
+    "lipsește punctul de la sfârșitul propoziției ei"
    ],
    "Propoziția începe cu literă mare; restul cuvintelor, cu literă mică."
   ],
@@ -1024,9 +1024,9 @@
    "Ce greșeală are propoziția „Sora Mea cântă.”?",
    "un cuvânt din mijloc nu trebuie cu literă mare",
    [
-    "primul cuvânt trebuie cu literă mare",
+    "primul cuvânt trebuie scris cu literă mică",
     "nu are nicio greșeală",
-    "lipsește punctul de la sfârșit"
+    "lipsește punctul de la sfârșitul propoziției ei"
    ],
    "Propoziția începe cu literă mare; restul cuvintelor, cu literă mică."
   ],
@@ -1649,7 +1649,7 @@
   ],
   [
    "Ce greșeală are titlul „Ziua Mea De Naștere”?",
-   "De și Naștere și Mea, cu literă mică",
+   "Mea, De și Naștere, cu literă mică",
    [
     "doar Ziua, cu literă mică",
     "lipsește punctul",

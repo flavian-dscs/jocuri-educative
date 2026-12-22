@@ -1185,7 +1185,7 @@
    "Îmi place iarna, pentru că mă dau cu sania.",
    [
     "Îmi place vara.",
-    "Am o sanie roșie și o bicicletă.",
+    "Am o sanie roșie și o bicicletă albastră.",
     "Iarna e iarnă."
    ],
    "Vorbește despre iarnă și spune de ce.",
@@ -1195,7 +1195,7 @@
    "Mara povestește despre cățelul ei. Care întrebare e cea mai potrivită?",
    "Ce rasă e cățelul tău?",
    [
-    "Ce ai mâncat azi?",
+    "Ce ai mâncat azi la prânz?",
     "Ai și tu creion?",
     "Câți ani are doamna?"
    ],
@@ -1228,7 +1228,7 @@
    "Ascultă: „Am plantat o floare. Am udat-o. Fratele meu are 10 ani. A înflorit.” Care nu se potrivește?",
    "Fratele meu are 10 ani.",
    [
-    "Am plantat o floare.",
+    "Am plantat o floare roșie.",
     "Am udat-o.",
     "A înflorit."
    ],
@@ -1294,7 +1294,7 @@
    "Ce faci dacă trei colegi vor să vorbească deodată în echipă?",
    "stabilim ordinea și vorbim pe rând",
    [
-    "vorbește cine strigă mai tare",
+    "vorbește primul cine strigă mai tare",
     "nu vorbește nimeni",
     "ne certăm"
    ],
@@ -1360,7 +1360,7 @@
    "Toma tot spune „Și eu!” în timp ce povestește Ana. Ce ar fi mai bine?",
    "să aștepte, apoi să-și spună povestea",
    [
-    "să spună mai tare „Și eu!”",
+    "să spună și mai tare „Și eu! Și eu!”",
     "să plece",
     "să o oprească pe Ana"
    ],
@@ -1393,7 +1393,7 @@
    "La telefon, bunica îți povestește despre grădina ei. Ce întrebare pui?",
    "Ce legume ai plantat anul acesta?",
    [
-    "Ai văzut filmul meu preferat?",
+    "Ai văzut și tu filmul meu preferat?",
     "Unde e telecomanda?",
     "Cât costă o minge?"
    ],
@@ -1415,7 +1415,7 @@
    "Care propoziție arată că NU ai rămas la subiect?",
    "Vorbeam despre pești și eu am spus despre trenul meu.",
    [
-    "Vorbeam despre pești și am spus că trăiesc în apă.",
+    "Vorbeam despre pești și am spus că ei trăiesc în apă.",
     "Vorbeam despre pești și am întrebat ce mănâncă.",
     "Vorbeam despre pești și am spus că au solzi."
    ],
@@ -1459,7 +1459,7 @@
    "Care propoziție amestecă două subiecte?",
    "Ursul doarme iarna, iar eu am căști noi.",
    [
-    "Ursul doarme iarna în bârlog.",
+    "Ursul doarme iarna, în bârlogul lui cald.",
     "Ursul mănâncă miere și fructe.",
     "Ursul are blana groasă."
    ],
@@ -1481,7 +1481,7 @@
    "Ce spune un copil care respectă rândul la vorbit?",
    "Tu ai fost primul, spune tu!",
    [
-    "Eu primul, gata!",
+    "Eu primul, gata, voi așteptați!",
     "Taci, vorbesc eu!",
     "Nu vă las să vorbiți!"
    ],
@@ -1514,7 +1514,7 @@
    "Vorbim despre fructe. Andrei spune: „Îmi plac merele și... aaa, am văzut un film!” Ce a greșit?",
    "a schimbat subiectul",
    [
-    "a vorbit pe rând",
+    "a vorbit frumos, pe rând",
     "a fost politicos",
     "a rămas la subiect"
    ],
@@ -1558,7 +1558,7 @@
    "Ce înseamnă „a cere cuvântul”?",
    "a cere voie să vorbești",
    [
-    "a cere un cuvânt scris",
+    "a cere un cuvânt scris pe tablă",
     "a lua cuvântul altuia",
     "a tăcea"
    ],
@@ -1580,7 +1580,7 @@
    "Cine a rămas la subiect, dacă vorbim despre animale domestice?",
    "Vlad: „Calul trage căruța.”",
    [
-    "Eva: „Lupul urlă.”",
+    "Eva: „Lupul urlă în pădure.”",
     "Sara: „Mașina e rapidă.”",
     "Ilie: „Ursul doarme.”"
    ],
@@ -1759,8 +1759,8 @@
    "Care copil vorbește potrivit în clasă?",
    "Sara răspunde clar, nici tare, nici încet.",
    [
+    "Mia șoptește atât de încet, încât nu o aude nimeni.",
     "Radu strigă răspunsul.",
-    "Mia șoptește încât nu o aude nimeni.",
     "Dan mormăie cu capul în bancă."
    ],
    "Vorbim clar, ca să ne audă toți.",

@@ -9,8 +9,8 @@
    "aer curat și umbră",
    [
     "fum și gunoi",
-    "zgomot",
-    "praf"
+    "zgomot și praf pe stradă",
+    "noroi și pietre"
    ],
    "Copacii ne dau aer curat și umbră.",
    "🌳"
@@ -19,9 +19,9 @@
    "Ce e bine să facem în parc?",
    "aruncăm gunoiul la coș",
    [
-    "rupem florile",
-    "rupem crengile",
-    "călcăm pe straturi"
+    "rupem florile din straturi",
+    "rupem crengile copacilor",
+    "călcăm pe straturile cu flori"
    ],
    "Un parc curat e bun pentru toți.",
    "🗑️"
@@ -30,9 +30,9 @@
    "Unde aruncăm un ambalaj, în parc?",
    "la coșul de gunoi",
    [
-    "pe iarbă",
-    "în tufiș",
-    "pe alee"
+    "pe iarbă, lângă bancă",
+    "în tufiș, să nu se vadă",
+    "pe alee, lângă coș"
    ],
    "Gunoiul merge doar la coș."
   ],
@@ -71,9 +71,9 @@
    "Ce putem face dintr-un borcan gol?",
    "un suport de creioane",
    [
-    "îl aruncăm în parc",
-    "îl spargem",
-    "îl îngropăm"
+    "îl aruncăm în parc, după folosire",
+    "îl spargem în bucăți mici",
+    "îl îngropăm în grădina școlii"
    ],
    "Borcanul gol primește o nouă treabă.",
    "🫙"
@@ -93,9 +93,9 @@
    "Ce putem face dintr-o cutie?",
    "o căsuță pentru păsări",
    [
-    "un pește",
-    "o ploaie",
-    "o rochie"
+    "un pește de mâncat la cină",
+    "o ploaie de vară",
+    "o rochie de bal"
    ],
    "Din cutie facem căsuță pentru păsări.",
    "📦"
@@ -183,9 +183,9 @@
    "Cine își face casă în copaci?",
    "păsările și veverițele",
    [
-    "peștii",
-    "vacile",
-    "caii"
+    "peștii și broaștele din lac",
+    "vacile și oile",
+    "caii și porcii"
    ],
    "Copacii sunt casă pentru multe viețuitoare.",
    "🐿️"
@@ -194,9 +194,9 @@
    "Ce facem cu florile din parc?",
    "le lăsăm să crească",
    [
-    "le rupem",
-    "le călcăm",
-    "le smulgem"
+    "le rupem pentru acasă",
+    "le călcăm când alergăm",
+    "le smulgem cu rădăcină"
    ],
    "Florile din parc sunt pentru toți."
   ],
@@ -255,9 +255,9 @@
    "Ce înseamnă să reciclăm?",
    "facem lucruri noi din materiale vechi",
    [
-    "aruncăm totul în parc",
-    "ardem gunoiul",
-    "îngropăm sticlele"
+    "aruncăm totul în parc, la întâmplare, pe iarbă",
+    "ardem gunoiul în curte, cu frunzele",
+    "îngropăm sticlele în grădină, adânc"
    ],
    "Din materialele sortate se fac lucruri noi."
   ],
@@ -306,7 +306,7 @@
    [
     "îl lăsăm acolo",
     "îl împrăștiem",
-    "îl călcăm"
+    "îl călcăm cu piciorul"
    ],
    "Păstrăm curat locul unde ne jucăm."
   ],
@@ -382,9 +382,9 @@
    "Ce materiale sortăm la coșuri?",
    "hârtie, plastic, metal, sticlă",
    [
-    "frunze și flori",
-    "apă",
-    "pietre"
+    "frunze uscate, flori, crengi și iarbă",
+    "apă de ploaie și zăpadă",
+    "pietre și nisip din curte"
    ],
    "Le sortăm ca să le putem recicla."
   ],
@@ -542,9 +542,9 @@
    "Ce facem cu sticla de suc după ce o bem?",
    "o punem la coșul pentru plastic",
    [
-    "o aruncăm în iarbă",
-    "o lăsăm pe bancă",
-    "o aruncăm în lac"
+    "o aruncăm în iarbă, după gardul școlii",
+    "o lăsăm pe bancă, în parc",
+    "o aruncăm în lac, la rațe"
    ],
    "Sticla de plastic merge la coșul galben."
   ],
@@ -616,8 +616,8 @@
    "Care faptă ajută spațiul verde?",
    "udăm florile din parc",
    [
-    "călcăm pe straturi",
-    "rupem crengi",
+    "călcăm pe straturile cu flori",
+    "rupem crengile copacilor",
     "lăsăm gunoi pe iarbă"
    ],
    "Florile udate cresc frumos."
@@ -666,9 +666,9 @@
    "De ce reciclăm hârtia?",
    "ca să tăiem mai puțini copaci",
    [
-    "ca să facem mai mult gunoi",
-    "ca să ardem hârtia",
-    "ca să umplem parcul"
+    "ca să facem mai mult gunoi acasă",
+    "ca să ardem hârtia în curte",
+    "ca să umplem parcul cu foi"
    ],
    "Din hârtia veche se face hârtie nouă."
   ],
@@ -676,9 +676,9 @@
    "De ce e periculoasă o sticlă de plastic lăsată în natură?",
    "rămâne acolo sute de ani",
    [
-    "dispare imediat",
-    "hrănește copacii",
-    "face flori"
+    "dispare imediat, peste noapte",
+    "hrănește copacii din jur",
+    "face flori noi în iarbă"
    ],
    "Plasticul se strică foarte greu."
   ],
@@ -686,9 +686,9 @@
    "De ce mergem la cumpărături cu sacoșa de pânză?",
    "ca să folosim mai puține pungi",
    [
-    "ca să cumpărăm mai mult",
-    "ca să rupem pungi",
-    "ca să aruncăm sacoșa"
+    "ca să cumpărăm mult mai mult",
+    "ca să rupem pungile de plastic",
+    "ca să aruncăm sacoșa la final"
    ],
    "Sacoșa se folosește de multe ori."
   ],
@@ -706,9 +706,9 @@
    "Ce se potrivește cu reciclarea?",
    "sortăm hârtia la coșul albastru",
    [
-    "rupem florile",
-    "aruncăm gunoiul pe jos",
-    "ardem frunzele"
+    "rupem florile din straturi",
+    "aruncăm gunoiul pe jos, în parc",
+    "ardem frunzele din curte"
    ],
    "Sortăm materialele, iar din ele se fac lucruri noi."
   ],
@@ -716,9 +716,9 @@
    "Ce poți face pentru păsări iarna, la fereastră?",
    "pui o căsuță cu semințe",
    [
-    "le alungi",
-    "bați în geam",
-    "le arunci pietre"
+    "le alungi cu mâna",
+    "bați tare în geam",
+    "le arunci cu pietre"
    ],
    "Iarna păsările au nevoie de hrană.",
    "❄️"
@@ -727,9 +727,9 @@
    "Ioana vede o pungă pe iarbă, în parc. Ce e bine să facă?",
    "o ia și o pune la coș",
    [
-    "o lasă acolo",
-    "o împinge în tufiș",
-    "o calcă"
+    "o lasă acolo, pe iarbă",
+    "o împinge adânc în tufiș",
+    "o calcă și pleacă"
    ],
    "Păstrăm parcul curat."
   ],
@@ -737,7 +737,7 @@
    "Vlad vrea să culeagă flori din parc pentru mama. Ce e mai bine să facă?",
    "să le lase în parc, să le vadă toți",
    [
-    "să rupă toate florile",
+    "să rupă toate florile și să le ducă acasă",
     "să calce straturile",
     "să smulgă florile cu rădăcină"
    ],
@@ -747,9 +747,9 @@
    "Ce face Labo cu o sticlă de plastic, ca s-o refolosească?",
    "o taie și face un ghiveci",
    [
-    "o aruncă în lac",
-    "o lasă pe stradă",
-    "o arde"
+    "o aruncă departe, în lac",
+    "o lasă pe stradă, lângă bordură",
+    "o arde în curte, la foc"
    ],
    "Sticla tăiată devine ghiveci."
   ],
@@ -777,9 +777,9 @@
    "De ce sunt importante parcurile în oraș?",
    "au copaci care dau aer curat",
    [
-    "sunt pline de mașini",
-    "fac zgomot",
-    "au mult fum"
+    "sunt pline de mașini parcate",
+    "fac zgomot mare toată ziua",
+    "au mult fum și praf"
    ],
    "Spațiile verzi fac aerul mai curat."
   ],
@@ -788,8 +788,8 @@
    "umbră și aer curat",
    [
     "fum și zgomot",
-    "gunoi",
-    "praf"
+    "gunoi pe alee",
+    "praf și noroi"
    ],
    "Copacii ne dau aer curat și umbră.",
    "🌳"
@@ -818,19 +818,19 @@
    "Pe o bancă din parc sunt coji de semințe. Ce facem?",
    "le strângem și le punem la coș",
    [
-    "le aruncăm pe iarbă",
-    "le lăsăm acolo",
-    "le suflăm pe alee"
+    "le aruncăm pe iarbă, sub bancă",
+    "le lăsăm acolo, pentru alții",
+    "le suflăm pe alee, departe"
    ],
    "Locul de joacă rămâne curat."
   ],
   [
    "Care e cel mai bun lucru de făcut cu o cutie de pantofi goală?",
-   "o căsuță pentru păsări sau o cutie pentru jucării",
+   "facem din ea o căsuță pentru păsări",
    [
     "o aruncăm în pădure",
-    "o ardem",
-    "o lăsăm în ploaie pe stradă"
+    "o ardem în sobă",
+    "o lăsăm în ploaie pe stradă, să se ude"
    ],
    "O refolosim."
   ],
@@ -886,9 +886,9 @@
    "Ce face Andrei după ce a terminat caietul vechi, scris pe toate paginile?",
    "îl pune la coșul albastru",
    [
-    "îl aruncă în pădure",
-    "îl pune la coșul verde",
-    "îl lasă pe bancă în parc"
+    "îl aruncă în pădure, sub copac",
+    "îl pune la coșul verde, de sticlă",
+    "îl lasă pe o bancă în parc"
    ],
    "Hârtia se reciclează."
   ],
@@ -896,9 +896,9 @@
    "Ce poți face cu un tub de carton de la hârtia igienică?",
    "îl refolosești la o jucărie",
    [
-    "îl arunci în iarbă",
-    "îl arzi",
-    "îl arunci în lac"
+    "îl arunci în iarbă, în parc",
+    "îl arzi în curte, cu frunzele",
+    "îl arunci în lac, la rațe"
    ],
    "Tubul poate fi refolosit."
   ],
@@ -906,9 +906,9 @@
    "De ce iarna hrănim păsările?",
    "găsesc greu hrană",
    [
-    "vor să înoate",
-    "le e cald",
-    "nu le place vara"
+    "vor să înoate în lac",
+    "le e prea cald iarna",
+    "nu le place deloc vara"
    ],
    "Iarna hrana e acoperită de zăpadă."
   ],
@@ -927,8 +927,8 @@
    "ne luăm gunoiul cu noi acasă",
    [
     "lăsăm sticlele sub copaci",
-    "rupem puieții",
-    "facem zgomot mare"
+    "rupem puieții mici de pe margine",
+    "facem zgomot mare, cu strigăte"
    ],
    "Pădurea rămâne curată."
   ],
@@ -946,9 +946,9 @@
    "Ce lucru e o refolosire?",
    "scrii pe partea curată a unei foi",
    [
-    "rupi foaia",
-    "arunci foaia curată",
-    "arzi foaia"
+    "rupi foaia în bucăți mici",
+    "arunci foaia curată la gunoi",
+    "arzi foaia în sobă"
    ],
    "Folosim foaia din nou."
   ],
@@ -1010,9 +1010,9 @@
    "De ce e bine să avem căsuțe pentru păsări în parc?",
    "păsările găsesc adăpost și hrană",
    [
-    "păsările nu mai zboară",
-    "parcul devine gri",
-    "păsările pleacă"
+    "păsările nu mai zboară deloc",
+    "parcul devine gri și urât",
+    "păsările pleacă din oraș"
    ],
    "Păsările au nevoie de adăpost."
   ],
@@ -1078,11 +1078,11 @@
   ],
   [
    "Pentru cine sunt spațiile verzi?",
-   "pentru toți: oameni, plante și animale",
+   "pentru toți: oameni, plante, animale",
    [
-    "doar pentru mașini",
-    "doar pentru un singur om",
-    "pentru nimeni"
+    "doar pentru mașini și pentru camioane",
+    "doar pentru un singur om, care le are",
+    "pentru nimeni, sunt doar de privit"
    ],
    "Toți ne bucurăm de spațiile verzi."
   ],
@@ -1090,9 +1090,9 @@
    "Ce facem cu frunzele copacilor din parc?",
    "le lăsăm pe ramuri",
    [
-    "le smulgem toate",
-    "le ardem",
-    "le tăiem"
+    "le smulgem pe toate",
+    "le ardem pe alee",
+    "le tăiem cu foarfeca"
    ],
    "Frunzele sunt ale copacului."
   ],
@@ -1112,9 +1112,9 @@
    "Ana a băut sucul dintr-o sticlă de plastic. Ce e cel mai bine întâi?",
    "să se întrebe dacă o mai poate folosi",
    [
-    "să o arunce în iarbă",
-    "să o ardă",
-    "să o arunce în lac"
+    "să o arunce în iarbă, după bancă, în parc",
+    "să o ardă în curte, cu frunzele",
+    "să o arunce în lac, la rațe"
    ],
    "Întâi refolosim, apoi reciclăm."
   ],
@@ -1182,9 +1182,9 @@
    "Ce lucru e o reciclare, nu o refolosire?",
    "ziarul vechi devine hârtie nouă la fabrică",
    [
-    "borcanul devine suport de creioane",
-    "cutia devine căsuță",
-    "sticla devine ghiveci"
+    "borcanul devine suport pentru creioane colorate",
+    "cutia devine căsuță pentru păsări",
+    "sticla tăiată devine ghiveci"
    ],
    "Reciclarea face materiale noi din cele vechi."
   ],
@@ -1192,9 +1192,9 @@
    "De ce sortăm gunoiul pe culori?",
    "ca materialele să poată fi reciclate",
    [
-    "ca să arate frumos",
-    "ca să facem mai mult gunoi",
-    "ca să nu-l ridice nimeni"
+    "ca să arate frumos coșurile colorate",
+    "ca să facem și mai mult gunoi acasă",
+    "ca să nu-l mai ridice nimeni de acolo"
    ],
    "Din materialele sortate se fac lucruri noi."
   ],
@@ -1202,9 +1202,9 @@
    "De ce reciclarea hârtiei ajută pădurile?",
    "se taie mai puțini copaci pentru hârtie nouă",
    [
-    "copacii cresc din hârtie",
-    "hârtia udă copacii",
-    "copacii mănâncă hârtie"
+    "copacii cresc din hârtia veche îngropată",
+    "hârtia reciclată udă copacii din pădure",
+    "copacii se hrănesc cu hârtie de ziar"
    ],
    "Hârtia nouă din hârtie veche cruță copacii."
   ],
@@ -1212,29 +1212,29 @@
    "O familie merge mereu la cumpărături cu sacoșe de pânză. Ce câștigă natura?",
    "mai puține pungi de plastic aruncate",
    [
-    "mai mult gunoi",
-    "mai mulți copaci tăiați",
-    "mai mult fum"
+    "mai mult gunoi aruncat pe străzi",
+    "mai mulți copaci tăiați pentru pungi",
+    "mai mult fum în aerul orașului"
    ],
    "Folosim mai puțin."
   ],
   [
    "Care faptă ajută natura de două ori: refolosește și ajută păsările?",
-   "o cutie veche devine căsuță pentru păsări",
+   "o cutie veche devine căsuță de păsări",
    [
-    "rupi crengi pentru cuiburi",
-    "arunci cutia în parc",
-    "arzi cutia"
+    "rupi crengi din copac pentru cuiburi noi",
+    "arunci cutia veche în parc, lângă bancă",
+    "arzi cutia în curte, ca să nu mai fie"
    ],
    "Refolosim cutia și ajutăm păsările."
   ],
   [
    "Care faptă ajută și plantele, și refolosește un lucru?",
-   "o sticlă tăiată devine ghiveci pentru o floare",
+   "o sticlă tăiată devine ghiveci de flori",
    [
-    "arunci sticla lângă flori",
-    "rupi floarea și o pui în sticlă",
-    "calci floarea"
+    "arunci sticla goală lângă flori, în parc",
+    "rupi floarea și o pui în sticlă cu apă",
+    "calci floarea cu sticla în mână"
    ],
    "Sticla primește o nouă treabă și floarea crește."
   ],
@@ -1252,8 +1252,8 @@
    "Ce greșeală e aici: „Am pus borcanul la coșul albastru.”",
    "borcanul merge la coșul verde",
    [
-    "borcanul merge la galben",
-    "nu e nicio greșeală",
+    "borcanul merge la coșul galben",
+    "nu e nicio greșeală aici",
     "borcanul se aruncă în parc"
    ],
    "Sticla merge la verde."
@@ -1262,8 +1262,8 @@
    "Ce greșeală e aici: „Am pus ziarul la coșul galben.”",
    "ziarul merge la coșul albastru",
    [
-    "ziarul merge la verde",
-    "nu e nicio greșeală",
+    "ziarul merge la coșul verde",
+    "nu e nicio greșeală aici",
     "ziarul se aruncă pe stradă"
    ],
    "Hârtia merge la albastru."
@@ -1272,8 +1272,8 @@
    "Ce greșeală e aici: „Am pus punga de plastic la coșul verde.”",
    "punga merge la coșul galben",
    [
-    "punga merge la albastru",
-    "nu e nicio greșeală",
+    "punga merge la coșul albastru",
+    "nu e nicio greșeală aici",
     "punga se lasă în parc"
    ],
    "Plasticul merge la galben."
@@ -1282,9 +1282,9 @@
    "De ce o sticlă de plastic aruncată în pădure e o problemă mare?",
    "stă acolo sute de ani",
    [
-    "dispare peste noapte",
-    "hrănește animalele",
-    "devine copac"
+    "dispare singură peste noapte",
+    "hrănește animalele din pădure",
+    "devine un copac mic"
    ],
    "Plasticul se strică foarte greu."
   ],
@@ -1360,11 +1360,11 @@
   ],
   [
    "Care e ordinea bună cu o sticlă de plastic?",
-   "o folosim, o refolosim ca ghiveci, apoi o punem la galben",
+   "o folosim, o refolosim, apoi la galben",
    [
-    "o aruncăm în parc, apoi o căutăm",
+    "o aruncăm în parc, apoi o căutăm prin iarbă",
     "o punem la verde, apoi o refolosim",
-    "o ardem, apoi o reciclăm"
+    "o ardem, apoi o reciclăm la galben"
    ],
    "Folosim, refolosim, reciclăm."
   ],
@@ -1382,9 +1382,9 @@
    "Un copil spune: „Florile din parc sunt ale mele, le pot rupe.” Ce îi răspunzi?",
    "florile din parc sunt pentru toți",
    [
-    "ai dreptate",
-    "rupe-le pe toate",
-    "rupe doar crengile"
+    "ai dreptate, sunt ale tale",
+    "rupe-le pe toate, sunt multe",
+    "rupe doar crengile, nu florile"
    ],
    "Spațiul verde e al tuturor."
   ],
@@ -1412,9 +1412,9 @@
    "Pentru ce e bun un copac, în afară de aer curat și umbră?",
    "e casă pentru păsări și veverițe",
    [
-    "dă fum",
-    "dă gunoi",
-    "face zgomot"
+    "dă fum și miros urât",
+    "adună gunoi la rădăcină",
+    "face zgomot mare noaptea"
    ],
    "Copacii adăpostesc viețuitoare."
   ],
@@ -1472,9 +1472,9 @@
    "De ce nu lăsăm un borcan de sticlă în pădure?",
    "se poate sparge și răni animalele",
    [
-    "ajută copacii să crească",
-    "e casă pentru veverițe",
-    "dispare singur"
+    "ajută copacii să crească mai repede",
+    "e o casă bună pentru veverițe",
+    "dispare singur după o ploaie"
    ],
    "Cioburile sunt periculoase."
   ],
@@ -1528,9 +1528,9 @@
    "Ce faptă e la fel de bună ca plantarea unui copac?",
    "să ocrotim un copac care există",
    [
-    "să rupem crengile",
-    "să tăiem copacul",
-    "să aruncăm gunoi lângă el"
+    "să rupem crengile cele mai mici",
+    "să tăiem copacul pentru lemne",
+    "să aruncăm gunoi lângă tulpină"
    ],
    "Ocrotim spațiul verde."
   ],
@@ -1598,9 +1598,9 @@
    "Un copil vrea să facă o jucărie dintr-un borcan spart. Ce îi spui?",
    "cioburile sunt periculoase, alegem altceva",
    [
-    "e o idee foarte bună",
-    "ia mai multe cioburi",
-    "pune cioburile în buzunar"
+    "e o idee foarte bună, începe",
+    "ia și mai multe cioburi mari",
+    "pune cioburile în buzunar, să nu se piardă"
    ],
    "Nu folosim sticlă spartă."
   ],
@@ -1618,9 +1618,9 @@
    "Cum ajută o căsuță pentru păsări făcută dintr-o cutie?",
    "refolosește cutia și adăpostește păsările",
    [
-    "strică parcul",
-    "sperie păsările",
-    "face gunoi"
+    "strică parcul și copacii din jurul ei",
+    "sperie păsările și le alungă din parc",
+    "face mai mult gunoi pe aleile parcului, peste tot"
    ],
    "O faptă cu două foloase."
   ],
@@ -1656,9 +1656,9 @@
    "Ce grupă de lucruri merge toată la coșul verde?",
    "borcan, sticlă de sirop, sticluță",
    [
-    "doză, pungă",
-    "ziar, caiet",
-    "carton, revistă"
+    "doză, pungă, sticlă de plastic, capac",
+    "ziar, caiet, carton",
+    "carton, revistă, cutie"
    ],
    "Sticla merge la verde."
   ]

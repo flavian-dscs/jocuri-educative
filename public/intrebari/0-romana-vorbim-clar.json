@@ -68,7 +68,7 @@
    "Ce face cocoșul?",
    "cucurigu",
    [
-    "mac-mac",
+    "ham-ham-ham",
     "miau"
    ],
    "Cocoșul cântă cucurigu.",
@@ -119,7 +119,7 @@
    "chiț-chiț",
    [
     "muu",
-    "oac-oac"
+    "ham-ham-ham"
    ],
    "Șoricelul face chiț-chiț.",
    "🐭"
@@ -189,7 +189,7 @@
    "puișorul",
    [
     "vaca",
-    "cățelul"
+    "cățelușul"
    ],
    "Piu-piu face puișorul.",
    "🐥"
@@ -219,7 +219,7 @@
    "șoricelul",
    [
     "cocoșul",
-    "vaca"
+    "porumbelul"
    ],
    "Chiț-chiț face șoricelul.",
    "🐭"
@@ -289,7 +289,7 @@
    "cioc-cioc",
    [
     "muu",
-    "mac-mac"
+    "ham-ham-ham"
    ],
    "La ușă batem: cioc-cioc.",
    "🚪"
@@ -348,7 +348,7 @@
    "Cum ținem gura când vorbim clar?",
    "deschisă",
    [
-    "închisă",
+    "închisă bine",
     "plină"
    ],
    "Deschidem bine gura.",
@@ -594,7 +594,7 @@
    "Ce face măgarul?",
    "i-a, i-a",
    [
-    "ham-ham",
+    "ham-ham-ham",
     "oac-oac"
    ],
    "Măgarul face i-a.",
@@ -614,7 +614,7 @@
    "Cine face glu-glu?",
    "curcanul",
    [
-    "cățelul",
+    "cățelușul",
     "vaca"
    ],
    "Glu-glu face curcanul.",
@@ -665,7 +665,7 @@
    "porumbelul",
    [
     "vaca",
-    "greierele"
+    "greierașul"
    ],
    "Porumbelul face gru-gru.",
    "🕊️"

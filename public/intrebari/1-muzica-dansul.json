@@ -1,0 +1,1645 @@
+{
+ "id": "1-muzica-dansul",
+ "titlu": "Dansul cu pași egali",
+ "clasa": 1,
+ "materie": "muzica",
+ "usor": [
+  [
+   "Ce înseamnă pași egali?",
+   "pași la fel de mari",
+   [
+    "pași uriași și mititei",
+    "pași la întâmplare",
+    "pași doar cu un picior"
+   ],
+   "Câte unul pe fiecare bătaie."
+  ],
+  [
+   "Câți pași facem pe o bătaie?",
+   "1",
+   [
+    "2",
+    "3",
+    "4"
+   ],
+   "Câte un pas pe fiecare bătaie."
+  ],
+  [
+   "Câte bătăi numărăm într-o grupă de pași?",
+   "4",
+   [
+    "2",
+    "3",
+    "10"
+   ],
+   "Unu, doi, trei, patru."
+  ],
+  [
+   "Am făcut 4 pași la dreapta. Ce urmează?",
+   "4 pași la stânga",
+   [
+    "4 pași la dreapta, iar",
+    "un salt mare",
+    "o plecăciune"
+   ],
+   "Dreapta, apoi stânga."
+  ],
+  [
+   "Am făcut 4 pași înainte. Ce urmează?",
+   "4 pași înapoi",
+   [
+    "4 pași înainte, iar",
+    "2 pași la stânga",
+    "o săritură"
+   ],
+   "Înainte, apoi înapoi."
+  ],
+  [
+   "Cum numărăm pașii când dansăm?",
+   "în gând",
+   [
+    "strigând tare",
+    "pe degetele colegului",
+    "nu numărăm deloc"
+   ],
+   "Unu, doi, trei, patru, în gând."
+  ],
+  [
+   "De ce facem pași egali în cerc?",
+   "să nu se rupă cercul",
+   [
+    "să obosim repede",
+    "să câștigăm o întrecere",
+    "să ne împiedicăm"
+   ],
+   "Toți împreună."
+  ],
+  [
+   "Cum ne ținem când dansăm în cerc?",
+   "de mână",
+   [
+    "de urechi",
+    "de haine",
+    "nu ne ținem deloc"
+   ],
+   "Ne ținem de mână.",
+   "🤝"
+  ],
+  [
+   "Cu ce seamănă bătăile egale ale muzicii?",
+   "cu limbile ceasului",
+   [
+    "cu un fulger",
+    "cu un tunet",
+    "cu un strigăt"
+   ],
+   "Tic-tac, egal.",
+   "🕐"
+  ],
+  [
+   "Cum ne mulțumim unul altuia la finalul dansului în perechi?",
+   "cu o plecăciune",
+   [
+    "cu o îmbrâncire",
+    "cu un strigăt",
+    "plecând în fugă"
+   ],
+   "Plecăciunea e mulțumirea."
+  ],
+  [
+   "Ce facem la dansul în perechi?",
+   "ne prindem de mâini și ne învârtim",
+   [
+    "fugim unul de altul",
+    "ne certăm",
+    "stăm pe scaun"
+   ],
+   "Cu pași mici și egali."
+  ],
+  [
+   "Ce fel de pași facem când ne învârtim în perechi?",
+   "mici și egali",
+   [
+    "uriași și repezi",
+    "inegali și grăbiți",
+    "sărituri mari"
+   ],
+   "Pași mici și egali."
+  ],
+  [
+   "Ce facem cu piciorul celălalt după fiecare pas?",
+   "îl alăturăm",
+   [
+    "îl ridicăm sus",
+    "îl lăsăm în urmă",
+    "îl ascundem"
+   ],
+   "Pășim și alăturăm."
+  ],
+  [
+   "Ce se întâmplă dacă un pas e uriaș și altul mititel?",
+   "dansul se împiedică",
+   [
+    "dansul e perfect",
+    "muzica se oprește",
+    "cercul crește"
+   ],
+   "Pașii trebuie să fie la fel."
+  ],
+  [
+   "Cine ne învață dansul cu pași egali?",
+   "Noti",
+   [
+    "Labo",
+    "Inimi",
+    "Moș Martin"
+   ],
+   "Profesoara de muzică Noti."
+  ],
+  [
+   "Pașii egali sunt la fel de mari.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Nici uriași, nici mititei."
+  ],
+  [
+   "Facem câte doi pași pe fiecare bătaie.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Câte un pas pe fiecare bătaie."
+  ],
+  [
+   "În cerc, toți facem pași în același timp.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Ca să nu se rupă cercul."
+  ],
+  [
+   "Numărăm pașii strigând cât mai tare.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Numărăm în gând."
+  ],
+  [
+   "La final, în perechi, facem o plecăciune.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Ne mulțumim unul altuia."
+  ],
+  [
+   "În ce direcție mergem după 4 pași la stânga?",
+   "la dreapta",
+   [
+    "tot la stânga",
+    "în sus",
+    "nicăieri"
+   ],
+   "Dreapta și stânga alternează."
+  ],
+  [
+   "În ce direcție mergem după 4 pași înapoi?",
+   "înainte",
+   [
+    "tot înapoi",
+    "în sus",
+    "nicăieri"
+   ],
+   "Înainte și înapoi."
+  ],
+  [
+   "Ce formă face clasa când dansăm ținându-ne de mână?",
+   "un cerc",
+   [
+    "un pătrat",
+    "un triunghi",
+    "o linie frântă"
+   ],
+   "Dansul în cerc.",
+   "⭕"
+  ],
+  [
+   "Câți copii dansează într-o pereche?",
+   "2",
+   [
+    "1",
+    "3",
+    "4"
+   ],
+   "Pereche = doi."
+  ],
+  [
+   "Când facem pasul?",
+   "pe bătaia muzicii",
+   [
+    "când vrem noi",
+    "după ce se oprește muzica",
+    "înainte de muzică"
+   ],
+   "Nici mai devreme, nici mai târziu."
+  ],
+  [
+   "Dansăm pe...",
+   "muzică",
+   [
+    "tăcere",
+    "zgomot de mașini",
+    "telefon"
+   ],
+   "Muzica ne dă bătăile.",
+   "🎶"
+  ],
+  [
+   "Ce strică cercul?",
+   "când unul fuge înainte și altul rămâne în urmă",
+   [
+    "când toți pășim la fel",
+    "când ne ținem de mână",
+    "când numărăm în gând"
+   ],
+   "Pașii egali ne țin împreună."
+  ],
+  [
+   "Ce ne ține împreună în dans?",
+   "pașii egali",
+   [
+    "pașii la întâmplare",
+    "strigătele",
+    "fuga"
+   ],
+   "Toți la fel."
+  ],
+  [
+   "Ce numere spunem în gând?",
+   "unu, doi, trei, patru",
+   [
+    "unu, cinci, nouă, zece",
+    "zece, nouă, opt",
+    "a, b, c, d"
+   ],
+   "Patru bătăi."
+  ],
+  [
+   "Ce dans se joacă în cerc, la noi în țară?",
+   "hora",
+   [
+    "valsul pe gheață",
+    "baletul pe scenă",
+    "tangoul"
+   ],
+   "Hora e un dans românesc în cerc."
+  ],
+  [
+   "Ce facem când muzica se oprește?",
+   "ne oprim",
+   [
+    "dansăm mai repede",
+    "fugim",
+    "strigăm"
+   ],
+   "Fără muzică, fără pași."
+  ],
+  [
+   "Ce facem înainte să pornim în dans în perechi?",
+   "ne prindem de mâini",
+   [
+    "ne întoarcem spatele",
+    "plecăm din clasă",
+    "ne așezăm jos"
+   ],
+   "Apoi ne învârtim."
+  ],
+  [
+   "Ce înseamnă „nici mai devreme, nici mai târziu”?",
+   "pasul cade exact pe bătaie",
+   [
+    "pasul cade când vrem",
+    "pasul cade după muzică",
+    "nu facem pași"
+   ],
+   "Ca limbile ceasului."
+  ],
+  [
+   "Cum sunt pașii în dansul cu pași egali?",
+   "la fel de mari",
+   [
+    "unul mare, unul mic",
+    "toți uriași",
+    "toți la întâmplare"
+   ],
+   "Pași egali."
+  ],
+  [
+   "Câți pași facem la dreapta, într-o grupă?",
+   "4",
+   [
+    "2",
+    "3",
+    "8"
+   ],
+   "Unu, doi, trei, patru."
+  ],
+  [
+   "Câți pași facem înapoi, într-o grupă?",
+   "4",
+   [
+    "1",
+    "6",
+    "10"
+   ],
+   "O grupă are 4 pași."
+  ],
+  [
+   "Ce facem cu mâinile în cerc?",
+   "ne ținem de mână cu vecinii",
+   [
+    "le ținem în buzunare",
+    "le fluturăm sus",
+    "aplaudăm tot timpul"
+   ],
+   "Cercul nu se rupe."
+  ],
+  [
+   "Cu cine dansăm în perechi?",
+   "cu un coleg",
+   [
+    "singuri",
+    "cu o minge",
+    "cu un scaun"
+   ],
+   "O pereche = doi copii."
+  ],
+  [
+   "Ce face un copil care dansează frumos în cerc?",
+   "pășește odată cu ceilalți",
+   [
+    "fuge înaintea tuturor",
+    "rămâne mult în urmă",
+    "trage de mâini"
+   ],
+   "Toți împreună."
+  ],
+  [
+   "Ce sunet ne ajută să pășim egal?",
+   "bătaia muzicii",
+   [
+    "claxonul mașinii",
+    "lătratul câinelui",
+    "telefonul"
+   ],
+   "Pe fiecare bătaie, un pas."
+  ],
+  [
+   "Dacă numărăm „unu, doi, trei, patru”, câți pași facem?",
+   "4",
+   [
+    "1",
+    "2",
+    "5"
+   ],
+   "Un pas pe fiecare număr."
+  ],
+  [
+   "Ce parte a corpului face pașii?",
+   "picioarele",
+   [
+    "urechile",
+    "nasul",
+    "ochii"
+   ],
+   "Pășim cu picioarele.",
+   "🦶"
+  ],
+  [
+   "Ce fel de dans e dansul în perechi?",
+   "un dans în doi",
+   [
+    "un dans de unul singur",
+    "un dans fără muzică",
+    "un dans pe scaun"
+   ],
+   "Doi copii împreună."
+  ],
+  [
+   "Când e gata dansul în perechi, ce urmează?",
+   "plecăciunea",
+   [
+    "o ceartă",
+    "o fugă",
+    "un strigăt"
+   ],
+   "Ne mulțumim."
+  ],
+  [
+   "Pe ce dansăm la ora de muzică?",
+   "pe muzică populară sau pe un cântec",
+   [
+    "pe zgomot de motor",
+    "în liniște totală",
+    "pe un fluier de arbitru"
+   ],
+   "Muzica ne dă ritmul."
+  ],
+  [
+   "Ce facem ca să nu ne încurcăm la pași?",
+   "numărăm în gând",
+   [
+    "închidem ochii",
+    "strigăm",
+    "ne grăbim"
+   ],
+   "Număr în gând și nu mă încurc!"
+  ],
+  [
+   "Ce face piciorul care stă, după ce celălalt pășește?",
+   "vine lângă el",
+   [
+    "rămâne în urmă",
+    "sare peste",
+    "se ridică"
+   ],
+   "Alăturăm piciorul."
+  ],
+  [
+   "Ce face cercul când toți pășesc egal?",
+   "rămâne întreg",
+   [
+    "se rupe",
+    "se face pătrat",
+    "dispare"
+   ],
+   "Pașii egali ne țin împreună."
+  ],
+  [
+   "Ce e o grupă de pași?",
+   "4 pași într-o direcție",
+   [
+    "un singur pas, mare",
+    "100 de pași, fără oprire",
+    "un salt"
+   ],
+   "Patru la dreapta, patru la stânga."
+  ],
+  [
+   "Unde stăm când dansăm hora?",
+   "în cerc, de mână cu ceilalți",
+   [
+    "în rând, unul în spatele altuia",
+    "fiecare în colțul lui",
+    "pe scaune"
+   ],
+   "Hora e în cerc."
+  ],
+  [
+   "În cerc, dacă unul fuge, ce se strică?",
+   "cercul",
+   [
+    "muzica",
+    "tobele",
+    "lumina"
+   ],
+   "Ne ținem împreună."
+  ],
+  [
+   "Ce simțim când dansăm împreună?",
+   "bucurie",
+   [
+    "frică",
+    "supărare",
+    "plictiseală"
+   ],
+   "Dansul ne unește."
+  ],
+  [
+   "Pașii egali sunt câte unul pe fiecare...",
+   "bătaie",
+   [
+    "pauză",
+    "cântec",
+    "zi"
+   ],
+   "Câte unul pe bătaie."
+  ],
+  [
+   "La dansul în perechi ne învârtim.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Cu pași mici și egali."
+  ],
+  [
+   "Ce facem după 4 pași la stânga, în grupa dreapta–stânga?",
+   "reluăm, 4 la dreapta",
+   [
+    "ne culcăm",
+    "plecăm acasă",
+    "sărim pe bancă"
+   ],
+   "Grupele se repetă."
+  ]
+ ],
+ "normal": [
+  [
+   "Ce lipsește: Pași la fel de ___ .",
+   "mari",
+   [
+    "grei",
+    "rari",
+    "lungi și scurți"
+   ],
+   "Pași egali."
+  ],
+  [
+   "Ce lipsește: Câte unul pe fiecare ___ .",
+   "bătaie",
+   [
+    "pauză",
+    "zi",
+    "cântec"
+   ],
+   "Un pas pe bătaie."
+  ],
+  [
+   "Ce lipsește: Unu, doi, trei, ___ .",
+   "patru",
+   [
+    "cinci",
+    "zece",
+    "unu"
+   ],
+   "Numărăm până la patru."
+  ],
+  [
+   "Ce lipsește: Numărați în ___ .",
+   "gând",
+   [
+    "gura mare",
+    "caiet",
+    "telefon"
+   ],
+   "Numărăm în gând."
+  ],
+  [
+   "Ana face un pas uriaș și unul mititel. Ce greșește?",
+   "pașii nu sunt egali",
+   [
+    "pașii ei sunt prea egali",
+    "trebuia să sară pe loc",
+    "trebuia să stea jos"
+   ],
+   "Pașii egali sunt la fel de mari."
+  ],
+  [
+   "Matei pășește înainte de bătaie. Ce greșește?",
+   "pasul trebuie să cadă pe bătaie",
+   [
+    "pasul trebuie să cadă după cântec",
+    "trebuia să pășească de două ori",
+    "nu greșește nimic"
+   ],
+   "Nici mai devreme, nici mai târziu."
+  ],
+  [
+   "Ioana strigă „unu, doi, trei” cât poate. Ce ar fi mai bine?",
+   "să numere în gând",
+   [
+    "să strige și mai tare",
+    "să nu numere deloc",
+    "să numere până la o sută"
+   ],
+   "Număr în gând."
+  ],
+  [
+   "Radu fuge înainte în cerc. Ce se întâmplă?",
+   "se rupe cercul",
+   [
+    "cercul crește frumos",
+    "muzica se oprește",
+    "nu se întâmplă nimic"
+   ],
+   "Toți pășim în același timp."
+  ],
+  [
+   "Care e ordinea pașilor la dreapta–stânga?",
+   "4 la dreapta, apoi 4 la stânga",
+   [
+    "4 la stânga, apoi 8 la dreapta",
+    "2 la dreapta, apoi 6 la stânga",
+    "4 la dreapta, apoi 4 la dreapta"
+   ],
+   "Patru și patru."
+  ],
+  [
+   "Care e ordinea pașilor înainte–înapoi?",
+   "4 înainte, apoi 4 înapoi",
+   [
+    "4 înapoi, apoi 2 înainte",
+    "8 înainte, apoi nimic",
+    "4 înainte, apoi 4 înainte"
+   ],
+   "Patru și patru."
+  ],
+  [
+   "Câți pași facem în total la 4 la dreapta și 4 la stânga?",
+   "8",
+   [
+    "4",
+    "6",
+    "16"
+   ],
+   "4 + 4 = 8."
+  ],
+  [
+   "Câți pași facem la 4 înainte și 4 înapoi?",
+   "8",
+   [
+    "4",
+    "2",
+    "10"
+   ],
+   "4 + 4 = 8."
+  ],
+  [
+   "Facem 4 pași la dreapta de 2 ori. Câți pași la dreapta am făcut?",
+   "8",
+   [
+    "4",
+    "6",
+    "2"
+   ],
+   "4 + 4 = 8."
+  ],
+  [
+   "Am numărat „unu, doi” și ne-am oprit. Câți pași mai sunt până la grupă?",
+   "2",
+   [
+    "1",
+    "3",
+    "4"
+   ],
+   "4 − 2 = 2."
+  ],
+  [
+   "Am făcut 3 pași dintr-o grupă de 4. Câți mai sunt?",
+   "1",
+   [
+    "2",
+    "3",
+    "0"
+   ],
+   "4 − 3 = 1."
+  ],
+  [
+   "Ce înseamnă „alăturăm piciorul”?",
+   "îl aducem lângă celălalt",
+   [
+    "îl ducem departe",
+    "îl ridicăm sus",
+    "îl lăsăm pe loc"
+   ],
+   "Pășim și alăturăm."
+  ],
+  [
+   "De ce numărăm în gând și nu cu voce tare?",
+   "ca să auzim muzica și să nu-i încurcăm pe alții",
+   [
+    "ca să nu știm câți pași am făcut",
+    "ca să ne grăbim mai tare decât muzica",
+    "ca să adormim ascultând muzica"
+   ],
+   "Numărăm liniștit."
+  ],
+  [
+   "De ce trebuie ca toți să facă pași la fel de mari în cerc?",
+   "ca să ne mișcăm împreună și cercul să rămână rotund",
+   [
+    "ca să câștige cine e mai repede",
+    "ca să obosim",
+    "ca să se rupă cercul"
+   ],
+   "Pașii egali ne țin împreună."
+  ],
+  [
+   "Ce face un copil care se uită la colegi și pășește odată cu ei?",
+   "dansează în cerc corect",
+   [
+    "strică tot cercul clasei",
+    "fuge din dans, singur",
+    "numără greșit pașii"
+   ],
+   "Toți în același timp."
+  ],
+  [
+   "Cu ce seamănă pașii egali?",
+   "cu tic-tac-ul unui ceas",
+   [
+    "cu un fulger, deodată",
+    "cu o minge sărind la întâmplare",
+    "cu o mașină care frânează"
+   ],
+   "Egali, ca limbile ceasului."
+  ],
+  [
+   "Ce mișcare facem la dansul în perechi?",
+   "ne învârtim cu pași mici",
+   [
+    "sărim cu pași uriași",
+    "alergăm prin clasă",
+    "stăm nemișcați"
+   ],
+   "Ne prindem de mâini."
+  ],
+  [
+   "De ce facem pași mici când ne învârtim în perechi?",
+   "ca să nu ne împiedicăm și să rămânem împreună",
+   [
+    "ca să terminăm repede",
+    "ca să ne despărțim",
+    "ca să cădem"
+   ],
+   "Pași mici și egali."
+  ],
+  [
+   "Ce înseamnă plecăciunea de la final?",
+   "mulțumesc pentru dans",
+   [
+    "nu mai vreau să dansez",
+    "ești supărat",
+    "pleacă de aici"
+   ],
+   "Ne mulțumim unul altuia."
+  ],
+  [
+   "Care pereche e corectă?",
+   "pas – o bătaie",
+   [
+    "pas – două bătăi",
+    "grupă – 10 pași",
+    "cerc – un singur copil"
+   ],
+   "Un pas pe o bătaie."
+  ],
+  [
+   "Ce nu se potrivește cu dansul cu pași egali?",
+   "un pas uriaș, apoi unul mititel",
+   [
+    "4 pași la dreapta",
+    "numărat în gând",
+    "un pas pe bătaie"
+   ],
+   "Pașii trebuie să fie la fel."
+  ],
+  [
+   "Ce greșește un copil care pășește când vrea el?",
+   "nu ascultă bătaia muzicii",
+   [
+    "ascultă perfect bătaia muzicii",
+    "pășește mult prea egal",
+    "nu greșește nimic, e bine"
+   ],
+   "Pasul cade pe bătaie."
+  ],
+  [
+   "Când dansăm în cerc, mergem cu toții...",
+   "în aceeași direcție, în același timp",
+   [
+    "fiecare în altă parte",
+    "unul înainte, altul înapoi",
+    "cine cum vrea"
+   ],
+   "Altfel se rupe cercul."
+  ],
+  [
+   "Ce facem după 4 pași la dreapta și 4 la stânga?",
+   "4 înainte și 4 înapoi",
+   [
+    "ne oprim de tot",
+    "10 pași la dreapta",
+    "o săritură în sus"
+   ],
+   "Apoi înainte și înapoi."
+  ],
+  [
+   "Pe muzica unui ceas care face tic-tac, câți pași faci la 4 tic-tac-uri?",
+   "4",
+   [
+    "2",
+    "8",
+    "1"
+   ],
+   "Un pas pe fiecare."
+  ],
+  [
+   "Ce dans popular românesc se joacă în cerc, ținându-ne de mână?",
+   "hora",
+   [
+    "valsul",
+    "tangoul",
+    "baletul"
+   ],
+   "Hora unește oamenii."
+  ],
+  [
+   "Unde se joacă hora?",
+   "la sărbători, nunți și serbări",
+   [
+    "doar la piscină",
+    "doar la magazin",
+    "doar în mașină"
+   ],
+   "Hora e dans de bucurie."
+  ],
+  [
+   "De ce pașii trebuie să fie nici prea mari, nici prea mici?",
+   "ca să fie egali cu ai colegilor",
+   [
+    "ca să fie diferiți de ai colegilor",
+    "ca să ne grăbim",
+    "ca să ne oprim"
+   ],
+   "Toți la fel."
+  ],
+  [
+   "Ce poate face un copil dacă se încurcă la pași?",
+   "ascultă bătaia și reîncepe numărătoarea",
+   [
+    "se oprește și pleacă din dans",
+    "strigă la ceilalți să se oprească",
+    "trage tare de cerc, ca să-l oprească"
+   ],
+   "Număr în gând și reiau."
+  ],
+  [
+   "Pașii egali sunt doar pentru dansul în cerc.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Îi facem și în perechi, și în grupe."
+  ],
+  [
+   "Într-o grupă numărăm până la patru.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Unu, doi, trei, patru."
+  ],
+  [
+   "Dacă unul rămâne în urmă, cercul se strică.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Pașii egali ne țin împreună."
+  ],
+  [
+   "Ce lucru îi faci partenerului la finalul dansului în perechi?",
+   "o plecăciune",
+   [
+    "o îmbrâncire",
+    "o grimasă",
+    "o întoarcere de spate"
+   ],
+   "Mulțumim pentru dans."
+  ],
+  [
+   "Ce urmează după 4 pași la stânga?",
+   "4 pași înainte",
+   [
+    "încă 10 pași la stânga",
+    "o săritură mare",
+    "ne așezăm jos"
+   ],
+   "Apoi înainte și înapoi."
+  ],
+  [
+   "Câte direcții de mers am învățat în dans?",
+   "4: dreapta, stânga, înainte, înapoi",
+   [
+    "2: doar sus și jos",
+    "1: doar înainte",
+    "3: sus, jos, înainte"
+   ],
+   "Patru direcții."
+  ],
+  [
+   "Ce direcție e opusă dreptei?",
+   "stânga",
+   [
+    "înainte",
+    "sus",
+    "tot dreapta"
+   ],
+   "Dreapta și stânga."
+  ],
+  [
+   "Ce direcție e opusă lui „înainte”?",
+   "înapoi",
+   [
+    "la dreapta",
+    "la stânga",
+    "în sus"
+   ],
+   "Înainte și înapoi."
+  ],
+  [
+   "Câți copii sunt în 3 perechi?",
+   "6",
+   [
+    "3",
+    "5",
+    "9"
+   ],
+   "2 + 2 + 2 = 6."
+  ],
+  [
+   "În cerc sunt 10 copii. Câte perechi se pot face?",
+   "5",
+   [
+    "10",
+    "2",
+    "8"
+   ],
+   "10 copii, câte 2."
+  ],
+  [
+   "Ce greșește un copil care, în perechi, se învârte cu pași uriași?",
+   "poate să-l tragă și să-l împiedice pe partener",
+   [
+    "dansează perfect, exact cum trebuie",
+    "trebuia să stea pe loc, nemișcat",
+    "trebuia să strige numerele tare"
+   ],
+   "Pași mici și egali."
+  ],
+  [
+   "Ce face un copil care dansează bine în pereche?",
+   "ține ritmul și are grijă de partener",
+   [
+    "îl trage tare pe partener",
+    "fuge singur",
+    "râde de partener"
+   ],
+   "Ne ajutăm."
+  ],
+  [
+   "Cum arată pașii pe muzica unui marș?",
+   "egali, câte unul pe bătaie",
+   [
+    "inegali, la întâmplare",
+    "doar sărituri",
+    "niciun pas"
+   ],
+   "Marșul are bătăi egale."
+  ],
+  [
+   "Ce ne spune bătaia muzicii?",
+   "când facem fiecare pas",
+   [
+    "ce culoare au hainele",
+    "ce mâncăm",
+    "cât de mare e clasa"
+   ],
+   "Un pas pe bătaie."
+  ],
+  [
+   "De ce facem dans în cerc la serbare?",
+   "ca să dansăm toți împreună",
+   [
+    "ca să ne certăm",
+    "ca să stea fiecare singur",
+    "ca să nu se vadă nimeni"
+   ],
+   "Cercul ne unește."
+  ],
+  [
+   "Ce poți face ca să-ți iasă pașii egali?",
+   "asculți muzica și numeri în gând",
+   [
+    "te uiți pe geam și visezi",
+    "vorbești cu colegul",
+    "închizi urechile"
+   ],
+   "Ascult și număr."
+  ],
+  [
+   "Care afirmație e adevărată despre pașii egali?",
+   "sunt la fel de mari și cad pe bătăi",
+   [
+    "sunt mari și mici, amestecați",
+    "cad când vrem noi",
+    "se fac fără muzică"
+   ],
+   "Așa dansăm împreună."
+  ],
+  [
+   "Ce greșește un copil care face 6 pași la dreapta, nu 4?",
+   "nu a numărat corect grupa de 4",
+   [
+    "a numărat perfect grupa lui",
+    "trebuia să facă 10 pași la dreapta",
+    "nu greșește nimic, e foarte bine"
+   ],
+   "O grupă are 4 pași."
+  ],
+  [
+   "Ce face un copil la bătaia „patru”?",
+   "ultimul pas din grupă",
+   [
+    "primul pas din grupă",
+    "o pauză lungă",
+    "o săritură mare"
+   ],
+   "Apoi schimbăm direcția."
+  ],
+  [
+   "Ce face un copil la bătaia „unu”?",
+   "primul pas din grupă",
+   [
+    "ultimul pas din grupă",
+    "o plecăciune",
+    "o oprire"
+   ],
+   "Începe grupa."
+  ],
+  [
+   "Ce lipsește: 4 la dreapta, 4 la ___ .",
+   "stânga",
+   [
+    "dreapta",
+    "sus",
+    "ușă"
+   ],
+   "Dreapta, apoi stânga."
+  ],
+  [
+   "Ce lipsește: 4 înainte, 4 ___ .",
+   "înapoi",
+   [
+    "înainte",
+    "la dreapta",
+    "în sus"
+   ],
+   "Înainte, apoi înapoi."
+  ]
+ ],
+ "greu": [
+  [
+   "Am făcut 4 pași la dreapta, 4 la stânga, 4 înainte și 4 înapoi. Câți pași în total?",
+   "16",
+   [
+    "8",
+    "12",
+    "4"
+   ],
+   "4 + 4 + 4 + 4 = 16."
+  ],
+  [
+   "Dansul are 2 grupe de câte 4 pași. Câte bătăi numărăm?",
+   "8",
+   [
+    "4",
+    "6",
+    "2"
+   ],
+   "O bătaie pentru fiecare pas."
+  ],
+  [
+   "Am făcut 4 pași la dreapta și 4 la stânga. Unde am ajuns?",
+   "înapoi de unde am plecat",
+   [
+    "mult mai la dreapta",
+    "mult mai la stânga",
+    "în afara clasei"
+   ],
+   "Dreapta și stânga se anulează."
+  ],
+  [
+   "Am făcut 4 pași înainte și 4 înapoi. Unde am ajuns?",
+   "la locul de pornire",
+   [
+    "mult mai în față",
+    "mult mai în spate",
+    "lângă ușă"
+   ],
+   "Înainte și înapoi se anulează."
+  ],
+  [
+   "Am făcut 4 pași la dreapta și doar 2 la stânga. Unde suntem?",
+   "puțin mai la dreapta decât la început",
+   [
+    "exact la locul de pornire",
+    "puțin mai la stânga decât la început",
+    "mult mai în față"
+   ],
+   "4 − 2 = 2 pași la dreapta."
+  ],
+  [
+   "Sunt 12 copii. Câte perechi se fac?",
+   "6",
+   [
+    "12",
+    "4",
+    "10"
+   ],
+   "12 copii câte 2."
+  ],
+  [
+   "Cercul are 9 copii. Mai vin 3. Câți copii sunt acum în cerc?",
+   "12",
+   [
+    "9",
+    "6",
+    "11"
+   ],
+   "9 + 3 = 12."
+  ],
+  [
+   "Dansăm de 3 ori grupa de 4 pași la dreapta. Câți pași la dreapta?",
+   "12",
+   [
+    "4",
+    "7",
+    "8"
+   ],
+   "4 + 4 + 4 = 12."
+  ],
+  [
+   "Am numărat 7 bătăi și am făcut un pas pe fiecare. Câți pași am făcut?",
+   "7",
+   [
+    "4",
+    "8",
+    "14"
+   ],
+   "Un pas pe bătaie."
+  ],
+  [
+   "Ce greșeală e aici: „Pașii egali sunt unul mare și unul mic.”",
+   "pașii egali sunt la fel de mari",
+   [
+    "pașii egali sunt toți uriași",
+    "pașii egali sunt doar mici",
+    "nu e nicio greșeală aici"
+   ],
+   "La fel de mari."
+  ],
+  [
+   "Ce greșeală e aici: „Facem doi pași pe fiecare bătaie.”",
+   "facem câte un pas pe fiecare bătaie",
+   [
+    "facem câte trei pași pe bătaie",
+    "nu facem pași pe bătaie",
+    "nu e nicio greșeală aici"
+   ],
+   "Un pas, o bătaie."
+  ],
+  [
+   "Ce greșeală e aici: „La finalul dansului în perechi, fugim.”",
+   "la final facem o plecăciune",
+   [
+    "la final ne certăm cu partenerul",
+    "la final ne întoarcem spatele",
+    "nu e nicio greșeală aici"
+   ],
+   "Ne mulțumim."
+  ],
+  [
+   "Ce greșeală e aici: „Numărăm pașii strigând.”",
+   "numărăm pașii în gând",
+   [
+    "numărăm pașii pe hârtie",
+    "nu numărăm pașii deloc",
+    "nu e nicio greșeală aici"
+   ],
+   "În gând."
+  ],
+  [
+   "Ce s-ar întâmpla dacă fiecare copil din cerc ar număra altfel?",
+   "pașii n-ar mai fi împreună și cercul s-ar rupe",
+   [
+    "cercul ar fi mai frumos și mai rotund",
+    "toți ar pași perfect deodată",
+    "nu s-ar întâmpla nimic"
+   ],
+   "Toți la fel."
+  ],
+  [
+   "Un coleg spune: „Pot face pași cât de mari vreau.” Ce îi răspunzi?",
+   "pașii trebuie să fie egali cu ai celorlalți",
+   [
+    "ai dreptate, oricât de mari",
+    "fă-i și mai mari, uriași",
+    "nu face pași deloc"
+   ],
+   "Pași la fel de mari."
+  ],
+  [
+   "Un coleg spune: „Pășesc când vreau eu, nu pe muzică.” Ce îi răspunzi?",
+   "pasul cade pe bătaia muzicii",
+   [
+    "ai dreptate, pășește oricând",
+    "pășește doar în pauze",
+    "pășește înaintea muzicii"
+   ],
+   "Nici mai devreme, nici mai târziu."
+  ],
+  [
+   "Ce au în comun dansul în cerc și dansul în perechi?",
+   "pașii egali și ținutul de mâini",
+   [
+    "amândouă se fac singur",
+    "amândouă se fac fără muzică",
+    "amândouă au pași uriași"
+   ],
+   "Pași egali, împreună."
+  ],
+  [
+   "Ce e diferit la dansul în perechi față de cel în cerc?",
+   "ne învârtim doi câte doi",
+   [
+    "dansăm toți ținându-ne în cerc",
+    "nu ne ținem de mână",
+    "nu avem muzică"
+   ],
+   "Perechea e din doi copii."
+  ],
+  [
+   "Care e ordinea întregului dans din lecție?",
+   "dreapta–stânga, înainte–înapoi, cerc, perechi și plecăciune",
+   [
+    "plecăciune, perechi, cerc, dreapta–stânga",
+    "perechi, plecăciune, apoi înainte–înapoi",
+    "cerc, apoi dreapta, apoi plecăciune la început"
+   ],
+   "Așa am învățat pas cu pas."
+  ],
+  [
+   "Ce urmează după ce ne învârtim în perechi?",
+   "plecăciunea",
+   [
+    "4 pași la dreapta",
+    "dansul în cerc",
+    "o pauză lungă"
+   ],
+   "La final, plecăciune."
+  ],
+  [
+   "Care e primul lucru pe care îl ascultăm înainte să pășim?",
+   "bătaia muzicii",
+   [
+    "vorbele colegului",
+    "ușa care se închide",
+    "zgomotul de afară"
+   ],
+   "Pe bătaie, un pas."
+  ],
+  [
+   "Care pereche e greșită?",
+   "cerc – fiecare pășește cum vrea",
+   [
+    "cerc – ne ținem de mână",
+    "perechi – ne învârtim",
+    "final – plecăciune"
+   ],
+   "În cerc pășim toți la fel."
+  ],
+  [
+   "Care pereche fel de dans – mișcare e corectă?",
+   "perechi – pași mici și egali",
+   [
+    "perechi – pași uriași",
+    "cerc – fugim înainte",
+    "grupă – 10 pași"
+   ],
+   "Ne învârtim cu pași mici."
+  ],
+  [
+   "Ce nu se potrivește cu celelalte?",
+   "un pas sărit, la întâmplare",
+   [
+    "un pas pe bătaie",
+    "numărat în gând",
+    "pași la fel de mari"
+   ],
+   "Dansul cu pași egali e ordonat."
+  ],
+  [
+   "Ce nu se potrivește cu dansul în cerc?",
+   "să fugi înaintea tuturor",
+   [
+    "să te ții de mână",
+    "să pășești egal",
+    "să pășești odată cu ceilalți"
+   ],
+   "Altfel se rupe cercul."
+  ],
+  [
+   "Ce s-ar întâmpla dacă am face 4 pași la dreapta și 4 tot la dreapta?",
+   "am pleca departe de cerc",
+   [
+    "am rămâne exact pe loc",
+    "am ajunge la stânga",
+    "nu s-ar întâmpla nimic"
+   ],
+   "Dreapta, apoi stânga ne aduce înapoi."
+  ],
+  [
+   "De ce alternăm dreapta cu stânga?",
+   "ca să ne întoarcem la locul nostru",
+   [
+    "ca să ieșim din clasă",
+    "ca să obosim mai tare",
+    "ca să ne pierdem"
+   ],
+   "Ne întoarcem unde am pornit."
+  ],
+  [
+   "De ce un ceas e un model bun pentru pași egali?",
+   "limbile lui merg mereu la fel de des",
+   [
+    "merge când vrea el",
+    "sună tare la fiecare pas",
+    "se oprește des"
+   ],
+   "Tic-tac egal."
+  ],
+  [
+   "Câte grupe de 4 pași sunt în 12 pași?",
+   "3",
+   [
+    "4",
+    "2",
+    "12"
+   ],
+   "4 + 4 + 4 = 12."
+  ],
+  [
+   "Câte grupe de 4 pași sunt în 8 pași?",
+   "2",
+   [
+    "4",
+    "1",
+    "8"
+   ],
+   "4 + 4 = 8."
+  ],
+  [
+   "Muzica are 16 bătăi. Câte grupe de 4 pași facem?",
+   "4",
+   [
+    "2",
+    "8",
+    "16"
+   ],
+   "4 + 4 + 4 + 4 = 16."
+  ],
+  [
+   "Sunt 8 copii în cerc. 2 pleacă să facă o pereche. Câți rămân în cerc?",
+   "6",
+   [
+    "8",
+    "10",
+    "4"
+   ],
+   "8 − 2 = 6."
+  ],
+  [
+   "Pe ce bătaie schimbăm direcția, după grupa de la dreapta?",
+   "după bătaia patru",
+   [
+    "după bătaia unu",
+    "după bătaia doi",
+    "nu schimbăm deloc"
+   ],
+   "După 4 pași, stânga."
+  ],
+  [
+   "Un copil numără „unu, doi, trei, patru, cinci”. Ce greșește?",
+   "grupa are doar 4 bătăi",
+   [
+    "grupa are de fapt 10 bătăi",
+    "grupa are doar 2 bătăi",
+    "nu greșește nimic"
+   ],
+   "Numărăm până la patru."
+  ],
+  [
+   "Muzica bate mai rar. Cum se schimbă pașii egali?",
+   "rămân egali, dar mai rari",
+   [
+    "devin uriași și mititei, amestecați",
+    "se fac doi pe bătaie",
+    "ne oprim de tot"
+   ],
+   "Pasul urmează bătaia."
+  ],
+  [
+   "Muzica bate mai repede. Cum se schimbă pașii egali?",
+   "rămân egali, dar mai deși",
+   [
+    "devin unul uriaș, unul mititel",
+    "se fac fără bătaie",
+    "ne oprim de tot"
+   ],
+   "Pasul urmează bătaia."
+  ],
+  [
+   "Ce faci dacă partenerul tău de pereche se împiedică?",
+   "te oprești, îl ajuți și reluați pe bătaie",
+   [
+    "râzi de el și pleci",
+    "îl tragi mai tare",
+    "continui singur"
+   ],
+   "Ne ajutăm."
+  ],
+  [
+   "Ce faci dacă colegul din cerc rămâne în urmă?",
+   "îl aștepți și pășiți iar împreună",
+   [
+    "îl lași în urmă și fugi",
+    "îi dai drumul la mână",
+    "strigi la el"
+   ],
+   "Cercul rămâne întreg."
+  ],
+  [
+   "Cum ai arăta unui frate mic ce sunt pașii egali?",
+   "bat din palme și fac câte un pas, la fel de mare, pe fiecare bătaie",
+   [
+    "fac un pas uriaș și apoi unul mititel",
+    "fug repede prin cameră, fără ritm",
+    "stau nemișcat și cânt la tobă"
+   ],
+   "Un pas pe bătaie."
+  ],
+  [
+   "Ce instrument ți-ar da cel mai bine bătăile pentru pași egali?",
+   "toba, bătută egal",
+   [
+    "un clopoțel sunând la întâmplare",
+    "un fluier ce strigă o dată",
+    "un pian cu note rare și neregulate"
+   ],
+   "Toba bate egal."
+  ],
+  [
+   "Ce mișcare se potrivește cu „pășim și alăturăm”?",
+   "pas la dreapta, apoi piciorul stâng vine lângă",
+   [
+    "pas la dreapta, apoi săritură înapoi",
+    "pas uriaș, fără să alăturăm",
+    "stăm pe un picior"
+   ],
+   "Pășim și alăturăm."
+  ],
+  [
+   "Ce cuvânt descrie cel mai bine dansul din lecție?",
+   "împreună",
+   [
+    "singur",
+    "la întâmplare",
+    "repede-repede"
+   ],
+   "Pașii egali ne țin împreună."
+  ],
+  [
+   "Hora se dansează cu pași egali, în cerc.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Ca dansul nostru în cerc."
+  ],
+  [
+   "Dansul în perechi se termină cu 4 pași la dreapta.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Se termină cu o plecăciune."
+  ],
+  [
+   "Ce greșeală e aici: „În perechi ne învârtim cu pași uriași.”",
+   "ne învârtim cu pași mici și egali",
+   [
+    "ne învârtim doar sărind",
+    "nu ne învârtim deloc",
+    "nu e nicio greșeală aici"
+   ],
+   "Pași mici."
+  ],
+  [
+   "Care e regula lecției?",
+   "pași la fel de mari, câte unul pe bătaie, numărați în gând",
+   [
+    "pași cât de mari vrem, când vrem",
+    "doi pași pe bătaie, strigați tare",
+    "pași doar înainte, fără muzică"
+   ],
+   "Așa dansăm toți împreună."
+  ],
+  [
+   "La o serbare, clasa dansează în cerc. Ce e cel mai important?",
+   "toți pășim egal, odată, ținându-ne de mână",
+   [
+    "fiecare dansează altfel, cum vrea",
+    "cei mari fug înainte",
+    "nu ne ținem de mână"
+   ],
+   "Cercul rămâne întreg."
+  ],
+  [
+   "4 perechi dansează. Câți copii dansează?",
+   "8",
+   [
+    "4",
+    "6",
+    "10"
+   ],
+   "2 + 2 + 2 + 2 = 8."
+  ],
+  [
+   "5 perechi fac plecăciunea. Câte plecăciuni sunt, dacă fiecare copil face una?",
+   "10",
+   [
+    "5",
+    "2",
+    "15"
+   ],
+   "5 perechi, câte 2 copii."
+  ],
+  [
+   "De la „unu” la „patru” facem câți pași, dacă numărăm și „unu”?",
+   "4",
+   [
+    "3",
+    "5",
+    "2"
+   ],
+   "Unu, doi, trei, patru."
+  ],
+  [
+   "Dacă grupa ar avea 3 bătăi, câți pași am face într-o grupă?",
+   "3",
+   [
+    "4",
+    "6",
+    "1"
+   ],
+   "Un pas pe fiecare bătaie."
+  ],
+  [
+   "Ce direcții se anulează una pe alta în dans?",
+   "dreapta cu stânga și înainte cu înapoi",
+   [
+    "dreapta cu înainte și stânga cu înapoi",
+    "dreapta cu dreapta",
+    "nicio direcție nu se anulează"
+   ],
+   "Ne întoarcem pe loc."
+  ],
+  [
+   "Ce copil respectă dansul în cerc?",
+   "Sara, care pășește odată cu toți",
+   [
+    "Ionuț, care fuge înaintea tuturor",
+    "Maria, care dă drumul la mâini",
+    "Tudor, care se oprește când vrea"
+   ],
+   "Toți împreună."
+  ],
+  [
+   "Am făcut 2 grupe la dreapta și 1 grupă la stânga, de câte 4 pași. Câți pași în total?",
+   "12",
+   [
+    "8",
+    "4",
+    "16"
+   ],
+   "4 + 4 + 4 = 12."
+  ],
+  [
+   "Ce lipsește: dreapta, stânga, dreapta, ___ ?",
+   "stânga",
+   [
+    "dreapta",
+    "înainte",
+    "înapoi"
+   ],
+   "Se repetă dreapta, stânga."
+  ]
+ ]
+}

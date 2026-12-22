@@ -158,7 +158,7 @@
    "Mama gătește în bucătărie. Unde gătește?",
    "în bucătărie",
    [
-    "în dormitor",
+    "în dormitorul ei",
     "în curte"
    ],
    "Gătește în bucătărie.",
@@ -208,7 +208,7 @@
    "Ursul doarme în bârlog. Unde doarme ursul?",
    "în bârlog",
    [
-    "în copac",
+    "în copacul înalt",
     "în cuib"
    ],
    "Ursul doarme în bârlog.",
@@ -564,7 +564,7 @@
    "Țup a găsit un morcov mare și portocaliu. Cum era morcovul?",
    "mare și portocaliu",
    [
-    "mic și verde",
+    "mic, verde și uscat",
     "mare și roșu"
    ],
    "Morcovul era mare și portocaliu.",
@@ -574,7 +574,7 @@
    "Țup a sărit de bucurie. De ce a sărit?",
    "de bucurie",
    [
-    "de frică",
+    "de frica lupului",
     "de frig"
    ],
    "A sărit de bucurie.",
@@ -584,7 +584,7 @@
    "Ana și bunica fac plăcinte în bucătărie. Cine face plăcinte?",
    "Ana și bunica",
    [
-    "Ana și mama",
+    "Ana și mama ei",
     "doar bunica"
    ],
    "Ana și bunica fac plăcinte.",
@@ -694,7 +694,7 @@
    "Ioana pictează un curcubeu cu acuarele. Cu ce pictează?",
    "cu acuarele",
    [
-    "cu creta",
+    "cu creta colorată",
     "cu cărbune"
    ],
    "Pictează cu acuarele.",
@@ -704,7 +704,7 @@
    "Ioana pictează un curcubeu cu acuarele. Ce pictează?",
    "un curcubeu",
    [
-    "un soare",
+    "un soare galben",
     "o floare"
    ],
    "Pictează un curcubeu.",
@@ -714,7 +714,7 @@
    "Rândunelele pleacă toamna spre țările calde. Cine pleacă?",
    "rândunelele",
    [
-    "vrăbiile",
+    "vrăbiile cenușii",
     "ciorile"
    ],
    "Rândunelele pleacă.",
@@ -754,7 +754,7 @@
    "Puiul de rață merge după mama lui. După cine merge?",
    "după mama lui",
    [
-    "după vulpe",
+    "după vulpea roșcată",
     "după câine"
    ],
    "Merge după mama lui.",
@@ -794,7 +794,7 @@
    "Pisica Mițu bea lapte din castron. Din ce bea?",
    "din castron",
    [
-    "din pahar",
+    "din paharul mare",
     "din sticlă"
    ],
    "Bea din castron.",
@@ -1160,7 +1160,7 @@
    "Țup a găsit un morcov și l-a dus mamei. Ce a făcut întâi?",
    "a găsit morcovul",
    [
-    "l-a dus mamei",
+    "l-a dus la mama lui",
     "l-a mâncat"
    ],
    "Întâi l-a găsit, apoi l-a dus.",
@@ -1280,7 +1280,7 @@
    "Ce întrebare ai pus, dacă răspunsul e „cântă”?",
    "Ce face pasărea?",
    [
-    "Unde e pasărea?",
+    "Unde stă pasărea acum?",
     "Cine cântă?"
    ],
    "Cântă e fapta.",

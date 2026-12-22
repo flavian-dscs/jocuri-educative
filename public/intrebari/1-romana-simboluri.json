@@ -1229,7 +1229,7 @@
    "Andrei aleargă pe stradă printre mașini, departe de trecere. Ce greșeală face?",
    "nu traversează pe trecerea de pietoni",
    [
-    "nu aleargă destul de repede",
+    "nu aleargă destul de repede printre mașini",
     "nu are bicicletă",
     "nu se uită la semnul P"
    ],
@@ -1241,7 +1241,7 @@
    "aștept omulețul verde",
    [
     "traversez în fugă",
-    "traversez fără grijă",
+    "traversez fără grijă, că e liber",
     "mă întorc acasă"
    ],
    "Respectăm semaforul mereu.",
@@ -1297,7 +1297,7 @@
    [
     "📵",
     "🚯",
-    "🚭"
+    "cerc roșu cu țigara tăiată"
    ],
    "P ne arată parcarea, nu interzice.",
    "🅿️"
@@ -1339,7 +1339,7 @@
    [
     "toate interzic ceva",
     "toate sunt triunghiuri",
-    "toate sunt pentru mașini"
+    "toate sunt doar pentru mașinile mari"
    ],
    "Literele ne arată unde e parcarea, metroul, informațiile."
   ],
@@ -1370,7 +1370,7 @@
    [
     "semnul M",
     "semnul P",
-    "triunghiul"
+    "triunghiul cu semnul exclamării"
    ],
    "Medicamentele sunt la farmacie.",
    "💊"
@@ -1391,8 +1391,8 @@
    "ca să le înțelegem repede",
    [
     "ca să fie greu de citit",
-    "ca să le citim seara",
-    "ca să fie frumoase doar"
+    "ca să le citim doar seara",
+    "ca să fie doar frumoase, colorate"
    ],
    "Semnul se înțelege repede, chiar de departe."
   ],
@@ -1411,7 +1411,7 @@
    "Rebus: 🚦 + 🦓. Unde suntem?",
    "la trecerea de pietoni",
    [
-    "în parcarea mare",
+    "în parcarea mare a magazinului",
     "la metrou",
     "în farmacie"
    ],
@@ -1432,7 +1432,7 @@
    "lăsăm mașina în parcare",
    [
     "luăm metroul",
-    "cumpărăm medicamente",
+    "cumpărăm medicamente de la farmacie",
     "traversăm strada"
    ],
    "P înseamnă parcare."
@@ -1592,7 +1592,7 @@
    "De ce semnele care interzic sunt roșii?",
    "roșul se vede ușor și ne oprește",
    [
-    "roșul e culoarea preferată",
+    "roșul e culoarea preferată a tuturor",
     "așa sunt mai ieftine",
     "nu au alt motiv"
    ],
@@ -1741,7 +1741,7 @@
    "coboară scările spre metrou",
    [
     "urcă pe acoperiș",
-    "caută o farmacie",
+    "caută o farmacie în apropiere",
     "parchează mașina"
    ],
    "Săgeata arată direcția spre metrou.",

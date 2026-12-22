@@ -1,0 +1,1662 @@
+{
+ "id": "2-matematica-adunare-0-1000-cu",
+ "titlu": "Adunarea până la 1000, cu trecere peste ordin",
+ "clasa": 2,
+ "materie": "matematica",
+ "usor": [
+  [
+   "155 + 5 = ?",
+   "160",
+   [
+    "150",
+    "170",
+    "260"
+   ],
+   "Zece unități formează o zece, iar zece zeci fac o sută: o mutăm în coloana următoare."
+  ],
+  [
+   "108 + 6 = ?",
+   "114",
+   [
+    "104",
+    "115",
+    "214"
+   ],
+   "Zece unități formează o zece, iar zece zeci fac o sută: o mutăm în coloana următoare."
+  ],
+  [
+   "557 + 8 = ?",
+   "565",
+   [
+    "555",
+    "564",
+    "665"
+   ],
+   "Zece unități formează o zece, iar zece zeci fac o sută: o mutăm în coloana următoare."
+  ],
+  [
+   "677 + 9 = ?",
+   "686",
+   [
+    "676",
+    "687",
+    "696"
+   ],
+   "Zece unități formează o zece, iar zece zeci fac o sută: o mutăm în coloana următoare."
+  ],
+  [
+   "109 + 2 = ?",
+   "111",
+   [
+    "101",
+    "112",
+    "110"
+   ],
+   "Zece unități formează o zece, iar zece zeci fac o sută: o mutăm în coloana următoare."
+  ],
+  [
+   "311 + 9 = ?",
+   "320",
+   [
+    "310",
+    "420",
+    "330"
+   ],
+   "Zece unități formează o zece, iar zece zeci fac o sută: o mutăm în coloana următoare."
+  ],
+  [
+   "259 + 5 = ?",
+   "264",
+   [
+    "254",
+    "364",
+    "274"
+   ],
+   "Zece unități formează o zece, iar zece zeci fac o sută: o mutăm în coloana următoare."
+  ],
+  [
+   "226 + 6 = ?",
+   "232",
+   [
+    "222",
+    "233",
+    "332"
+   ],
+   "Zece unități formează o zece, iar zece zeci fac o sută: o mutăm în coloana următoare."
+  ],
+  [
+   "116 + 4 = ?",
+   "120",
+   [
+    "110",
+    "130",
+    "119"
+   ],
+   "Zece unități formează o zece, iar zece zeci fac o sută: o mutăm în coloana următoare."
+  ],
+  [
+   "357 + 5 = ?",
+   "362",
+   [
+    "352",
+    "372",
+    "363"
+   ],
+   "Zece unități formează o zece, iar zece zeci fac o sută: o mutăm în coloana următoare."
+  ],
+  [
+   "878 + 7 = ?",
+   "885",
+   [
+    "875",
+    "884",
+    "895"
+   ],
+   "Zece unități formează o zece, iar zece zeci fac o sută: o mutăm în coloana următoare."
+  ],
+  [
+   "689 + 2 = ?",
+   "691",
+   [
+    "681",
+    "692",
+    "701"
+   ],
+   "Zece unități formează o zece, iar zece zeci fac o sută: o mutăm în coloana următoare."
+  ],
+  [
+   "679 + 4 = ?",
+   "683",
+   [
+    "673",
+    "684",
+    "693"
+   ],
+   "Zece unități formează o zece, iar zece zeci fac o sută: o mutăm în coloana următoare."
+  ],
+  [
+   "869 + 6 = ?",
+   "875",
+   [
+    "865",
+    "874",
+    "975"
+   ],
+   "Zece unități formează o zece, iar zece zeci fac o sută: o mutăm în coloana următoare."
+  ],
+  [
+   "349 + 8 = ?",
+   "357",
+   [
+    "347",
+    "358",
+    "457"
+   ],
+   "Zece unități formează o zece, iar zece zeci fac o sută: o mutăm în coloana următoare."
+  ],
+  [
+   "858 + 6 = ?",
+   "864",
+   [
+    "854",
+    "865",
+    "863"
+   ],
+   "Zece unități formează o zece, iar zece zeci fac o sută: o mutăm în coloana următoare."
+  ],
+  [
+   "127 + 3 = ?",
+   "130",
+   [
+    "120",
+    "140",
+    "230"
+   ],
+   "Zece unități formează o zece, iar zece zeci fac o sută: o mutăm în coloana următoare."
+  ],
+  [
+   "367 + 24 = ?",
+   "391",
+   [
+    "381",
+    "491",
+    "390"
+   ],
+   "Zece unități formează o zece, iar zece zeci fac o sută: o mutăm în coloana următoare."
+  ],
+  [
+   "113 + 57 = ?",
+   "170",
+   [
+    "160",
+    "180",
+    "169"
+   ],
+   "Zece unități formează o zece, iar zece zeci fac o sută: o mutăm în coloana următoare."
+  ],
+  [
+   "319 + 45 = ?",
+   "364",
+   [
+    "354",
+    "464",
+    "374"
+   ],
+   "Zece unități formează o zece, iar zece zeci fac o sută: o mutăm în coloana următoare."
+  ],
+  [
+   "508 + 42 = ?",
+   "550",
+   [
+    "540",
+    "549",
+    "551"
+   ],
+   "Zece unități formează o zece, iar zece zeci fac o sută: o mutăm în coloana următoare."
+  ],
+  [
+   "437 + 29 = ?",
+   "466",
+   [
+    "456",
+    "566",
+    "467"
+   ],
+   "Zece unități formează o zece, iar zece zeci fac o sută: o mutăm în coloana următoare."
+  ],
+  [
+   "615 + 39 = ?",
+   "654",
+   [
+    "644",
+    "655",
+    "653"
+   ],
+   "Zece unități formează o zece, iar zece zeci fac o sută: o mutăm în coloana următoare."
+  ],
+  [
+   "306 + 64 = ?",
+   "370",
+   [
+    "360",
+    "369",
+    "470"
+   ],
+   "Zece unități formează o zece, iar zece zeci fac o sută: o mutăm în coloana următoare."
+  ],
+  [
+   "606 + 87 = ?",
+   "693",
+   [
+    "683",
+    "793",
+    "694"
+   ],
+   "Zece unități formează o zece, iar zece zeci fac o sută: o mutăm în coloana următoare."
+  ],
+  [
+   "836 + 28 = ?",
+   "864",
+   [
+    "854",
+    "964",
+    "874"
+   ],
+   "Zece unități formează o zece, iar zece zeci fac o sută: o mutăm în coloana următoare."
+  ],
+  [
+   "838 + 12 = ?",
+   "850",
+   [
+    "840",
+    "851",
+    "849"
+   ],
+   "Zece unități formează o zece, iar zece zeci fac o sută: o mutăm în coloana următoare."
+  ],
+  [
+   "618 + 25 = ?",
+   "643",
+   [
+    "633",
+    "644",
+    "653"
+   ],
+   "Zece unități formează o zece, iar zece zeci fac o sută: o mutăm în coloana următoare."
+  ],
+  [
+   "106 + 66 = ?",
+   "172",
+   [
+    "162",
+    "171",
+    "182"
+   ],
+   "Zece unități formează o zece, iar zece zeci fac o sută: o mutăm în coloana următoare."
+  ],
+  [
+   "209 + 35 = ?",
+   "244",
+   [
+    "234",
+    "243",
+    "245"
+   ],
+   "Zece unități formează o zece, iar zece zeci fac o sută: o mutăm în coloana următoare."
+  ],
+  [
+   "169 + 19 = ?",
+   "188",
+   [
+    "178",
+    "187",
+    "288"
+   ],
+   "Zece unități formează o zece, iar zece zeci fac o sută: o mutăm în coloana următoare."
+  ],
+  [
+   "108 + 39 = ?",
+   "147",
+   [
+    "137",
+    "157",
+    "148"
+   ],
+   "Zece unități formează o zece, iar zece zeci fac o sută: o mutăm în coloana următoare."
+  ],
+  [
+   "306 + 357 = ?",
+   "663",
+   [
+    "653",
+    "662",
+    "763"
+   ],
+   "Zece unități formează o zece, iar zece zeci fac o sută: o mutăm în coloana următoare."
+  ],
+  [
+   "123 + 658 = ?",
+   "781",
+   [
+    "771",
+    "780",
+    "782"
+   ],
+   "Zece unități formează o zece, iar zece zeci fac o sută: o mutăm în coloana următoare."
+  ],
+  [
+   "249 + 114 = ?",
+   "363",
+   [
+    "353",
+    "364",
+    "463"
+   ],
+   "Zece unități formează o zece, iar zece zeci fac o sută: o mutăm în coloana următoare."
+  ],
+  [
+   "567 + 216 = ?",
+   "783",
+   [
+    "773",
+    "793",
+    "784"
+   ],
+   "Zece unități formează o zece, iar zece zeci fac o sută: o mutăm în coloana următoare."
+  ],
+  [
+   "413 + 539 = ?",
+   "952",
+   [
+    "942",
+    "953",
+    "951"
+   ],
+   "Zece unități formează o zece, iar zece zeci fac o sută: o mutăm în coloana următoare."
+  ],
+  [
+   "417 + 317 = ?",
+   "734",
+   [
+    "724",
+    "744",
+    "735"
+   ],
+   "Zece unități formează o zece, iar zece zeci fac o sută: o mutăm în coloana următoare."
+  ],
+  [
+   "217 + 139 = ?",
+   "356",
+   [
+    "346",
+    "355",
+    "456"
+   ],
+   "Zece unități formează o zece, iar zece zeci fac o sută: o mutăm în coloana următoare."
+  ],
+  [
+   "206 + 174 = ?",
+   "380",
+   [
+    "370",
+    "381",
+    "480"
+   ],
+   "Zece unități formează o zece, iar zece zeci fac o sută: o mutăm în coloana următoare."
+  ],
+  [
+   "Unitățile: 6 + 8 = ? Ce scriem la unități?",
+   "4",
+   [
+    "14",
+    "1",
+    "5"
+   ],
+   "6 + 8 = 14: scriem 4 și mutăm o zece."
+  ],
+  [
+   "Unitățile: 4 + 7 = ? Ce scriem la unități?",
+   "1",
+   [
+    "11",
+    "2",
+    "7"
+   ],
+   "4 + 7 = 11: scriem 1 și mutăm o zece."
+  ],
+  [
+   "Unitățile: 4 + 8 = ? Ce scriem la unități?",
+   "2",
+   [
+    "12",
+    "1",
+    "3"
+   ],
+   "4 + 8 = 12: scriem 2 și mutăm o zece."
+  ],
+  [
+   "Unitățile: 4 + 9 = ? Ce scriem la unități?",
+   "3",
+   [
+    "13",
+    "1",
+    "4"
+   ],
+   "4 + 9 = 13: scriem 3 și mutăm o zece."
+  ],
+  [
+   "Unitățile: 3 + 8 = ? Ce scriem la unități?",
+   "1",
+   [
+    "11",
+    "2",
+    "8"
+   ],
+   "3 + 8 = 11: scriem 1 și mutăm o zece."
+  ],
+  [
+   "Unitățile: 8 + 8 = ? Ce scriem la unități?",
+   "6",
+   [
+    "16",
+    "1",
+    "7"
+   ],
+   "8 + 8 = 16: scriem 6 și mutăm o zece."
+  ],
+  [
+   "Unitățile: 7 + 3 = ? Ce scriem la unități?",
+   "0",
+   [
+    "10",
+    "1",
+    "3"
+   ],
+   "7 + 3 = 10: scriem 0 și mutăm o zece."
+  ],
+  [
+   "Unitățile: 6 + 5 = ? Ce scriem la unități?",
+   "1",
+   [
+    "11",
+    "2",
+    "5"
+   ],
+   "6 + 5 = 11: scriem 1 și mutăm o zece."
+  ],
+  [
+   "La unități avem 7 + 5 = 12. Ce facem cu zecea?",
+   "o mutăm la zeci",
+   [
+    "o scriem la unități",
+    "o ștergem",
+    "o mutăm la sute"
+   ],
+   "Zece unități formează o zece, iar zece zeci fac o sută: o mutăm în coloana următoare."
+  ],
+  [
+   "Câte unități formează o zece?",
+   "10",
+   [
+    "100",
+    "1",
+    "5"
+   ],
+   "Zece unități formează o zece, iar zece zeci fac o sută: o mutăm în coloana următoare."
+  ],
+  [
+   "Câte zeci formează o sută?",
+   "10",
+   [
+    "100",
+    "1",
+    "20"
+   ],
+   "Zece unități formează o zece, iar zece zeci fac o sută: o mutăm în coloana următoare."
+  ],
+  [
+   "Cu ce coloană începem adunarea?",
+   "cu unitățile",
+   [
+    "cu sutele",
+    "cu zecile",
+    "cu cea mai mare"
+   ],
+   "Începem mereu cu unitățile."
+  ],
+  [
+   "245 + 37 = 282",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "5 + 7 = 12: scriem 2, mutăm 1; 1 + 4 + 3 = 8."
+  ],
+  [
+   "128 + 5 = 123",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "8 + 5 = 13: scriem 3 și mutăm o zece: 133."
+  ]
+ ],
+ "normal": [
+  [
+   "537 + 324 = ?",
+   "861",
+   [
+    "851",
+    "860",
+    "961"
+   ],
+   "Zece unități formează o zece, iar zece zeci fac o sută: o mutăm în coloana următoare."
+  ],
+  [
+   "506 + 164 = ?",
+   "670",
+   [
+    "660",
+    "669",
+    "770"
+   ],
+   "Zece unități formează o zece, iar zece zeci fac o sută: o mutăm în coloana următoare."
+  ],
+  [
+   "708 + 245 = ?",
+   "953",
+   [
+    "943",
+    "1053",
+    "963"
+   ],
+   "Zece unități formează o zece, iar zece zeci fac o sută: o mutăm în coloana următoare."
+  ],
+  [
+   "417 + 177 = ?",
+   "594",
+   [
+    "584",
+    "593",
+    "604"
+   ],
+   "Zece unități formează o zece, iar zece zeci fac o sută: o mutăm în coloana următoare."
+  ],
+  [
+   "677 + 303 = ?",
+   "980",
+   [
+    "970",
+    "1080",
+    "981"
+   ],
+   "Zece unități formează o zece, iar zece zeci fac o sută: o mutăm în coloana următoare."
+  ],
+  [
+   "164 + 208 = ?",
+   "372",
+   [
+    "362",
+    "371",
+    "472"
+   ],
+   "Zece unități formează o zece, iar zece zeci fac o sută: o mutăm în coloana următoare."
+  ],
+  [
+   "565 + 129 = ?",
+   "694",
+   [
+    "684",
+    "794",
+    "695"
+   ],
+   "Zece unități formează o zece, iar zece zeci fac o sută: o mutăm în coloana următoare."
+  ],
+  [
+   "408 + 312 = ?",
+   "720",
+   [
+    "710",
+    "730",
+    "820"
+   ],
+   "Zece unități formează o zece, iar zece zeci fac o sută: o mutăm în coloana următoare."
+  ],
+  [
+   "718 + 242 = ?",
+   "960",
+   [
+    "950",
+    "959",
+    "1060"
+   ],
+   "Zece unități formează o zece, iar zece zeci fac o sută: o mutăm în coloana următoare."
+  ],
+  [
+   "245 + 115 = ?",
+   "360",
+   [
+    "350",
+    "359",
+    "361"
+   ],
+   "Zece unități formează o zece, iar zece zeci fac o sută: o mutăm în coloana următoare."
+  ],
+  [
+   "367 + 117 = ?",
+   "484",
+   [
+    "474",
+    "494",
+    "483"
+   ],
+   "Zece unități formează o zece, iar zece zeci fac o sută: o mutăm în coloana următoare."
+  ],
+  [
+   "712 + 228 = ?",
+   "940",
+   [
+    "930",
+    "950",
+    "941"
+   ],
+   "Zece unități formează o zece, iar zece zeci fac o sută: o mutăm în coloana următoare."
+  ],
+  [
+   "429 + 218 = ?",
+   "647",
+   [
+    "637",
+    "657",
+    "648"
+   ],
+   "Zece unități formează o zece, iar zece zeci fac o sută: o mutăm în coloana următoare."
+  ],
+  [
+   "205 + 706 = ?",
+   "911",
+   [
+    "901",
+    "1011",
+    "921"
+   ],
+   "Zece unități formează o zece, iar zece zeci fac o sută: o mutăm în coloana următoare."
+  ],
+  [
+   "147 + 745 = ?",
+   "892",
+   [
+    "882",
+    "893",
+    "902"
+   ],
+   "Zece unități formează o zece, iar zece zeci fac o sută: o mutăm în coloana următoare."
+  ],
+  [
+   "421 + 239 = ?",
+   "660",
+   [
+    "650",
+    "670",
+    "760"
+   ],
+   "Zece unități formează o zece, iar zece zeci fac o sută: o mutăm în coloana următoare."
+  ],
+  [
+   "349 + 236 = ?",
+   "585",
+   [
+    "575",
+    "584",
+    "595"
+   ],
+   "Zece unități formează o zece, iar zece zeci fac o sută: o mutăm în coloana următoare."
+  ],
+  [
+   "763 + 191 = ?",
+   "954",
+   [
+    "854",
+    "955",
+    "964"
+   ],
+   "Zece unități formează o zece, iar zece zeci fac o sută: o mutăm în coloana următoare."
+  ],
+  [
+   "181 + 584 = ?",
+   "765",
+   [
+    "665",
+    "764",
+    "865"
+   ],
+   "Zece unități formează o zece, iar zece zeci fac o sută: o mutăm în coloana următoare."
+  ],
+  [
+   "189 + 190 = ?",
+   "379",
+   [
+    "279",
+    "479",
+    "380"
+   ],
+   "Zece unități formează o zece, iar zece zeci fac o sută: o mutăm în coloana următoare."
+  ],
+  [
+   "288 + 460 = ?",
+   "748",
+   [
+    "648",
+    "848",
+    "747"
+   ],
+   "Zece unități formează o zece, iar zece zeci fac o sută: o mutăm în coloana următoare."
+  ],
+  [
+   "543 + 160 = ?",
+   "703",
+   [
+    "603",
+    "704",
+    "702"
+   ],
+   "Zece unități formează o zece, iar zece zeci fac o sută: o mutăm în coloana următoare."
+  ],
+  [
+   "385 + 393 = ?",
+   "778",
+   [
+    "678",
+    "777",
+    "878"
+   ],
+   "Zece unități formează o zece, iar zece zeci fac o sută: o mutăm în coloana următoare."
+  ],
+  [
+   "553 + 154 = ?",
+   "707",
+   [
+    "607",
+    "708",
+    "706"
+   ],
+   "Zece unități formează o zece, iar zece zeci fac o sută: o mutăm în coloana următoare."
+  ],
+  [
+   "362 + 343 = ?",
+   "705",
+   [
+    "605",
+    "805",
+    "704"
+   ],
+   "Zece unități formează o zece, iar zece zeci fac o sută: o mutăm în coloana următoare."
+  ],
+  [
+   "497 + 190 = ?",
+   "687",
+   [
+    "587",
+    "688",
+    "697"
+   ],
+   "Zece unități formează o zece, iar zece zeci fac o sută: o mutăm în coloana următoare."
+  ],
+  [
+   "283 + 584 = ?",
+   "867",
+   [
+    "767",
+    "877",
+    "868"
+   ],
+   "Zece unități formează o zece, iar zece zeci fac o sută: o mutăm în coloana următoare."
+  ],
+  [
+   "162 + 140 = ?",
+   "302",
+   [
+    "202",
+    "303",
+    "402"
+   ],
+   "Zece unități formează o zece, iar zece zeci fac o sută: o mutăm în coloana următoare."
+  ],
+  [
+   "296 + 171 = ?",
+   "467",
+   [
+    "367",
+    "468",
+    "567"
+   ],
+   "Zece unități formează o zece, iar zece zeci fac o sută: o mutăm în coloana următoare."
+  ],
+  [
+   "723 + 190 = ?",
+   "913",
+   [
+    "813",
+    "923",
+    "912"
+   ],
+   "Zece unități formează o zece, iar zece zeci fac o sută: o mutăm în coloana următoare."
+  ],
+  [
+   "160 + 259 = ?",
+   "419",
+   [
+    "319",
+    "418",
+    "519"
+   ],
+   "Zece unități formează o zece, iar zece zeci fac o sută: o mutăm în coloana următoare."
+  ],
+  [
+   "292 + 57 = ?",
+   "349",
+   [
+    "249",
+    "359",
+    "449"
+   ],
+   "Zece unități formează o zece, iar zece zeci fac o sută: o mutăm în coloana următoare."
+  ],
+  [
+   "230 + 82 = ?",
+   "312",
+   [
+    "212",
+    "311",
+    "322"
+   ],
+   "Zece unități formează o zece, iar zece zeci fac o sută: o mutăm în coloana următoare."
+  ],
+  [
+   "768 + 60 = ?",
+   "828",
+   [
+    "728",
+    "829",
+    "928"
+   ],
+   "Zece unități formează o zece, iar zece zeci fac o sută: o mutăm în coloana următoare."
+  ],
+  [
+   "753 + 85 = ?",
+   "838",
+   [
+    "738",
+    "938",
+    "837"
+   ],
+   "Zece unități formează o zece, iar zece zeci fac o sută: o mutăm în coloana următoare."
+  ],
+  [
+   "190 + 88 = ?",
+   "278",
+   [
+    "178",
+    "378",
+    "288"
+   ],
+   "Zece unități formează o zece, iar zece zeci fac o sută: o mutăm în coloana următoare."
+  ],
+  [
+   "764 + 92 = ?",
+   "856",
+   [
+    "756",
+    "857",
+    "855"
+   ],
+   "Zece unități formează o zece, iar zece zeci fac o sută: o mutăm în coloana următoare."
+  ],
+  [
+   "682 + 71 = ?",
+   "753",
+   [
+    "653",
+    "853",
+    "763"
+   ],
+   "Zece unități formează o zece, iar zece zeci fac o sută: o mutăm în coloana următoare."
+  ],
+  [
+   "470 + 92 = ?",
+   "562",
+   [
+    "462",
+    "561",
+    "662"
+   ],
+   "Zece unități formează o zece, iar zece zeci fac o sută: o mutăm în coloana următoare."
+  ],
+  [
+   "541 + 192: zecile fac 4 + 9. Ce scriem la zeci?",
+   "3",
+   [
+    "13",
+    "1",
+    "4"
+   ],
+   "Zece zeci fac o sută: o mutăm la sute."
+  ],
+  [
+   "683 + 133: zecile fac 8 + 3. Ce scriem la zeci?",
+   "1",
+   [
+    "11",
+    "2",
+    "8"
+   ],
+   "Zece zeci fac o sută: o mutăm la sute."
+  ],
+  [
+   "292 + 432: zecile fac 9 + 3. Ce scriem la zeci?",
+   "2",
+   [
+    "12",
+    "1",
+    "3"
+   ],
+   "Zece zeci fac o sută: o mutăm la sute."
+  ],
+  [
+   "296 + 262: zecile fac 9 + 6. Ce scriem la zeci?",
+   "5",
+   [
+    "15",
+    "1",
+    "6"
+   ],
+   "Zece zeci fac o sută: o mutăm la sute."
+  ],
+  [
+   "593 + 292: zecile fac 9 + 9. Ce scriem la zeci?",
+   "8",
+   [
+    "18",
+    "1",
+    "9"
+   ],
+   "Zece zeci fac o sută: o mutăm la sute."
+  ],
+  [
+   "596 + 343: zecile fac 9 + 4. Ce scriem la zeci?",
+   "3",
+   [
+    "13",
+    "1",
+    "4"
+   ],
+   "Zece zeci fac o sută: o mutăm la sute."
+  ],
+  [
+   "190 + 642: zecile fac 9 + 4. Ce scriem la zeci?",
+   "3",
+   [
+    "13",
+    "1",
+    "4"
+   ],
+   "Zece zeci fac o sută: o mutăm la sute."
+  ],
+  [
+   "281 + 520: zecile fac 8 + 2. Ce scriem la zeci?",
+   "0",
+   [
+    "10",
+    "1",
+    "8"
+   ],
+   "Zece zeci fac o sută: o mutăm la sute."
+  ],
+  [
+   "557 + 319 = 876. Proba: 876 − 319 = ?",
+   "557",
+   [
+    "319",
+    "876",
+    "567"
+   ],
+   "Proba adunării: suma minus un termen dă celălalt termen."
+  ],
+  [
+   "143 + 449 = 592. Proba: 592 − 449 = ?",
+   "143",
+   [
+    "449",
+    "592",
+    "153"
+   ],
+   "Proba adunării: suma minus un termen dă celălalt termen."
+  ],
+  [
+   "117 + 766 = 883. Proba: 883 − 766 = ?",
+   "117",
+   [
+    "766",
+    "883",
+    "127"
+   ],
+   "Proba adunării: suma minus un termen dă celălalt termen."
+  ],
+  [
+   "146 + 635 = 781. Proba: 781 − 635 = ?",
+   "146",
+   [
+    "635",
+    "781",
+    "156"
+   ],
+   "Proba adunării: suma minus un termen dă celălalt termen."
+  ],
+  [
+   "449 + 232 = 681. Proba: 681 − 232 = ?",
+   "449",
+   [
+    "232",
+    "681",
+    "459"
+   ],
+   "Proba adunării: suma minus un termen dă celălalt termen."
+  ],
+  [
+   "434 + 327 = 761. Proba: 761 − 327 = ?",
+   "434",
+   [
+    "327",
+    "761",
+    "444"
+   ],
+   "Proba adunării: suma minus un termen dă celălalt termen."
+  ],
+  [
+   "Ce facem când zecile dau 11 zeci?",
+   "scriem 1 și mutăm o sută",
+   [
+    "scriem 11 la zeci",
+    "scriem 1 și mutăm o zece",
+    "ștergem o zece"
+   ],
+   "10 zeci fac o sută."
+  ],
+  [
+   "164 + 253 = 417",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "4 + 3 = 7; 6 + 5 = 11: scriem 1, mutăm 1; 1 + 1 + 2 = 4."
+  ],
+  [
+   "258 + 136 = 384",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Am uitat zecea mutată: corect este 394."
+  ]
+ ],
+ "greu": [
+  [
+   "277 + 497 = ?",
+   "774",
+   [
+    "764",
+    "674",
+    "664"
+   ],
+   "Zece unități formează o zece, iar zece zeci fac o sută: o mutăm în coloana următoare."
+  ],
+  [
+   "467 + 139 = ?",
+   "606",
+   [
+    "596",
+    "506",
+    "496"
+   ],
+   "Zece unități formează o zece, iar zece zeci fac o sută: o mutăm în coloana următoare."
+  ],
+  [
+   "131 + 599 = ?",
+   "730",
+   [
+    "720",
+    "630",
+    "620"
+   ],
+   "Zece unități formează o zece, iar zece zeci fac o sută: o mutăm în coloana următoare."
+  ],
+  [
+   "237 + 678 = ?",
+   "915",
+   [
+    "905",
+    "815",
+    "805"
+   ],
+   "Zece unități formează o zece, iar zece zeci fac o sută: o mutăm în coloana următoare."
+  ],
+  [
+   "185 + 618 = ?",
+   "803",
+   [
+    "793",
+    "703",
+    "693"
+   ],
+   "Zece unități formează o zece, iar zece zeci fac o sută: o mutăm în coloana următoare."
+  ],
+  [
+   "568 + 366 = ?",
+   "934",
+   [
+    "924",
+    "834",
+    "824"
+   ],
+   "Zece unități formează o zece, iar zece zeci fac o sută: o mutăm în coloana următoare."
+  ],
+  [
+   "297 + 124 = ?",
+   "421",
+   [
+    "411",
+    "321",
+    "311"
+   ],
+   "Zece unități formează o zece, iar zece zeci fac o sută: o mutăm în coloana următoare."
+  ],
+  [
+   "495 + 295 = ?",
+   "790",
+   [
+    "780",
+    "690",
+    "680"
+   ],
+   "Zece unități formează o zece, iar zece zeci fac o sută: o mutăm în coloana următoare."
+  ],
+  [
+   "165 + 259 = ?",
+   "424",
+   [
+    "414",
+    "324",
+    "314"
+   ],
+   "Zece unități formează o zece, iar zece zeci fac o sută: o mutăm în coloana următoare."
+  ],
+  [
+   "298 + 615 = ?",
+   "913",
+   [
+    "903",
+    "813",
+    "803"
+   ],
+   "Zece unități formează o zece, iar zece zeci fac o sută: o mutăm în coloana următoare."
+  ],
+  [
+   "367 + 576 = ?",
+   "943",
+   [
+    "933",
+    "843",
+    "833"
+   ],
+   "Zece unități formează o zece, iar zece zeci fac o sută: o mutăm în coloana următoare."
+  ],
+  [
+   "569 + 136 = ?",
+   "705",
+   [
+    "695",
+    "605",
+    "595"
+   ],
+   "Zece unități formează o zece, iar zece zeci fac o sută: o mutăm în coloana următoare."
+  ],
+  [
+   "156 + 387 = ?",
+   "543",
+   [
+    "533",
+    "443",
+    "433"
+   ],
+   "Zece unități formează o zece, iar zece zeci fac o sută: o mutăm în coloana următoare."
+  ],
+  [
+   "507 + 297 = ?",
+   "804",
+   [
+    "794",
+    "704",
+    "694"
+   ],
+   "Zece unități formează o zece, iar zece zeci fac o sută: o mutăm în coloana următoare."
+  ],
+  [
+   "687 + 63 = ?",
+   "750",
+   [
+    "740",
+    "650",
+    "640"
+   ],
+   "Zece unități formează o zece, iar zece zeci fac o sută: o mutăm în coloana următoare."
+  ],
+  [
+   "699 + 22 = ?",
+   "721",
+   [
+    "711",
+    "621",
+    "611"
+   ],
+   "Zece unități formează o zece, iar zece zeci fac o sută: o mutăm în coloana următoare."
+  ],
+  [
+   "896 + 29 = ?",
+   "925",
+   [
+    "915",
+    "825",
+    "815"
+   ],
+   "Zece unități formează o zece, iar zece zeci fac o sută: o mutăm în coloana următoare."
+  ],
+  [
+   "435 + 65 = ?",
+   "500",
+   [
+    "490",
+    "400",
+    "390"
+   ],
+   "Zece unități formează o zece, iar zece zeci fac o sută: o mutăm în coloana următoare."
+  ],
+  [
+   "157 + 47 = ?",
+   "204",
+   [
+    "194",
+    "104",
+    "94"
+   ],
+   "Zece unități formează o zece, iar zece zeci fac o sută: o mutăm în coloana următoare."
+  ],
+  [
+   "176 + 98 = ?",
+   "274",
+   [
+    "264",
+    "174",
+    "164"
+   ],
+   "Zece unități formează o zece, iar zece zeci fac o sută: o mutăm în coloana următoare."
+  ],
+  [
+   "194 + 698: cât fac zecile, cu zecea mutată de la unități?",
+   "19",
+   [
+    "18",
+    "20",
+    "9"
+   ],
+   "1 + 9 + 9 = 19."
+  ],
+  [
+   "255 + 447: cât fac zecile, cu zecea mutată de la unități?",
+   "10",
+   [
+    "9",
+    "11",
+    "0"
+   ],
+   "1 + 5 + 4 = 10."
+  ],
+  [
+   "537 + 269: cât fac zecile, cu zecea mutată de la unități?",
+   "10",
+   [
+    "9",
+    "11",
+    "0"
+   ],
+   "1 + 3 + 6 = 10."
+  ],
+  [
+   "497 + 129: cât fac zecile, cu zecea mutată de la unități?",
+   "12",
+   [
+    "11",
+    "13",
+    "2"
+   ],
+   "1 + 9 + 2 = 12."
+  ],
+  [
+   "243 + 388: cât fac zecile, cu zecea mutată de la unități?",
+   "13",
+   [
+    "12",
+    "14",
+    "3"
+   ],
+   "1 + 4 + 8 = 13."
+  ],
+  [
+   "155 + 595 = 750. Cum facem proba?",
+   "750 − 595 = 155",
+   [
+    "750 + 595 = 155",
+    "155 − 595 = 750",
+    "750 + 155 = 595"
+   ],
+   "Proba adunării se face prin scădere."
+  ],
+  [
+   "678 + 275 = 953. Cum facem proba?",
+   "953 − 275 = 678",
+   [
+    "953 + 275 = 678",
+    "678 − 275 = 953",
+    "953 + 678 = 275"
+   ],
+   "Proba adunării se face prin scădere."
+  ],
+  [
+   "173 + 757 = 930. Cum facem proba?",
+   "930 − 757 = 173",
+   [
+    "930 + 757 = 173",
+    "173 − 757 = 930",
+    "930 + 173 = 757"
+   ],
+   "Proba adunării se face prin scădere."
+  ],
+  [
+   "623 + 197 = 820. Cum facem proba?",
+   "820 − 197 = 623",
+   [
+    "820 + 197 = 623",
+    "623 − 197 = 820",
+    "820 + 623 = 197"
+   ],
+   "Proba adunării se face prin scădere."
+  ],
+  [
+   "189 + 769 = 958. Cum facem proba?",
+   "958 − 769 = 189",
+   [
+    "958 + 769 = 189",
+    "189 − 769 = 958",
+    "958 + 189 = 769"
+   ],
+   "Proba adunării se face prin scădere."
+  ],
+  [
+   "289 + 151 = 440. Cum facem proba?",
+   "440 − 151 = 289",
+   [
+    "440 + 151 = 289",
+    "289 − 151 = 440",
+    "440 + 289 = 151"
+   ],
+   "Proba adunării se face prin scădere."
+  ],
+  [
+   "Ce număr este cu 170 mai mare decât 334?",
+   "504",
+   [
+    "494",
+    "404",
+    "164"
+   ],
+   "334 + 170 = 504."
+  ],
+  [
+   "Ce număr este cu 293 mai mare decât 335?",
+   "628",
+   [
+    "618",
+    "528",
+    "42"
+   ],
+   "335 + 293 = 628."
+  ],
+  [
+   "Ce număr este cu 138 mai mare decât 768?",
+   "906",
+   [
+    "896",
+    "806",
+    "630"
+   ],
+   "768 + 138 = 906."
+  ],
+  [
+   "Ce număr este cu 482 mai mare decât 486?",
+   "968",
+   [
+    "958",
+    "868",
+    "4"
+   ],
+   "486 + 482 = 968."
+  ],
+  [
+   "Ce număr este cu 529 mai mare decât 143?",
+   "672",
+   [
+    "662",
+    "572",
+    "682"
+   ],
+   "143 + 529 = 672."
+  ],
+  [
+   "695 + 205 = ?",
+   "900",
+   [
+    "800",
+    "890",
+    "790"
+   ],
+   "Trecem peste ordin de două ori și ajungem la 1000."
+  ],
+  [
+   "348 + 652 = ?",
+   "1000",
+   [
+    "900",
+    "990",
+    "890"
+   ],
+   "Trecem peste ordin de două ori și ajungem la 1000."
+  ],
+  [
+   "499 + 501 = ?",
+   "1000",
+   [
+    "900",
+    "990",
+    "890"
+   ],
+   "Trecem peste ordin de două ori și ajungem la 1000."
+  ],
+  [
+   "575 + 425 = ?",
+   "1000",
+   [
+    "900",
+    "990",
+    "890"
+   ],
+   "Trecem peste ordin de două ori și ajungem la 1000."
+  ],
+  [
+   "Biblioteca avea 348 de cărți. A primit încă 275. Câte cărți are acum?",
+   "623",
+   [
+    "613",
+    "523",
+    "513"
+   ],
+   "348 + 275 = 623.",
+   "📚"
+  ],
+  [
+   "Un grădinar a plantat 476 de lalele și 258 de narcise. Câte flori a plantat?",
+   "734",
+   [
+    "724",
+    "634",
+    "624"
+   ],
+   "476 + 258 = 734.",
+   "🌷"
+  ],
+  [
+   "Într-un tren sunt 389 de călători. La o stație urcă 146. Câți călători sunt acum?",
+   "535",
+   [
+    "525",
+    "435",
+    "425"
+   ],
+   "389 + 146 = 535.",
+   "🚆"
+  ],
+  [
+   "Mama a plătit 567 de lei pentru un frigider și 85 de lei pentru transport. Cât a plătit în total?",
+   "652",
+   [
+    "642",
+    "552",
+    "542"
+   ],
+   "567 + 85 = 652.",
+   "🧊"
+  ],
+  [
+   "Elevii au strâns 258 de kilograme de mere și 136 de kilograme de pere. Câte kilograme de fructe au strâns?",
+   "394",
+   [
+    "384",
+    "404",
+    "395"
+   ],
+   "258 + 136 = 394.",
+   "🍎"
+  ],
+  [
+   "Radu a parcurs cu bicicleta 164 de kilometri luna trecută și 253 luna aceasta. Câți kilometri a parcurs?",
+   "417",
+   [
+    "317",
+    "517",
+    "416"
+   ],
+   "164 + 253 = 417.",
+   "🚲"
+  ],
+  [
+   "La un concurs, Ioana a obținut 489 de puncte în prima probă și 337 în a doua. Câte puncte are în total?",
+   "826",
+   [
+    "816",
+    "726",
+    "716"
+   ],
+   "489 + 337 = 826.",
+   "🏆"
+  ],
+  [
+   "O fermă are 371 de găini și 245 de rațe. Câte păsări sunt la fermă?",
+   "616",
+   [
+    "516",
+    "615",
+    "617"
+   ],
+   "371 + 245 = 616.",
+   "🐔"
+  ],
+  [
+   "Matei avea 296 de lei. A primit de ziua lui 155 de lei. Câți lei are acum?",
+   "451",
+   [
+    "441",
+    "351",
+    "341"
+   ],
+   "296 + 155 = 451.",
+   "🎂"
+  ],
+  [
+   "Andreea are 187 de mărgele, iar sora ei cu 128 mai multe. Câte mărgele are sora ei?",
+   "315",
+   [
+    "305",
+    "215",
+    "205"
+   ],
+   "187 + 128 = 315.",
+   "📿"
+  ],
+  [
+   "Ce cifră lipsește? 3_8 + 256 = 624",
+   "6",
+   [
+    "7",
+    "5",
+    "3"
+   ],
+   "8 + 6 = 14: scriem 4, mutăm 1. 1 + _ + 5 = 12, deci _ = 6."
+  ],
+  [
+   "Ce cifră lipsește? 47_ + 158 = 634",
+   "6",
+   [
+    "4",
+    "7",
+    "8"
+   ],
+   "_ + 8 = 14, deci _ = 6."
+  ],
+  [
+   "Suma a două numere este 734. Unul dintre ele este 476. Care este celălalt?",
+   "258",
+   [
+    "358",
+    "268",
+    "1210"
+   ],
+   "734 − 476 = 258."
+  ],
+  [
+   "Ana a calculat 476 + 258 = 624. A uitat să mute…",
+   "o sută la sute",
+   [
+    "o zece la zeci",
+    "nimic, e corect",
+    "două zeci"
+   ],
+   "Corect este 734: a uitat suta din coloana zecilor."
+  ],
+  [
+   "489 + 337 = 826",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "9 + 7 = 16; 1 + 8 + 3 = 12; 1 + 4 + 3 = 8."
+  ]
+ ]
+}

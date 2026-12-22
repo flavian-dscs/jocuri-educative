@@ -1,0 +1,1723 @@
+{
+ "id": "1-romana-linia-de-dialog",
+ "titlu": "Linia de dialog: cine vorbește?",
+ "clasa": 1,
+ "materie": "romana",
+ "usor": [
+  [
+   "Ce semn arată că vorbește un personaj?",
+   "linia de dialog",
+   [
+    "punctul",
+    "virgula",
+    "semnul întrebării"
+   ],
+   "Linia de dialog anunță că vorbește cineva.",
+   "💬"
+  ],
+  [
+   "Cum arată linia de dialog?",
+   "—",
+   [
+    ".",
+    "?",
+    ","
+   ],
+   "Este o liniuță mai lungă."
+  ],
+  [
+   "Unde punem linia de dialog?",
+   "la începutul replicii",
+   [
+    "la sfârșitul replicii",
+    "după fiecare cuvânt",
+    "în titlu"
+   ],
+   "Linia de dialog stă la începutul rândului."
+  ],
+  [
+   "Cum se numește ce spune un personaj?",
+   "replică",
+   [
+    "titlu",
+    "autor",
+    "alineat"
+   ],
+   "Ce spune un personaj este o replică."
+  ],
+  [
+   "Ce arată linia de dialog?",
+   "că vorbește cineva",
+   [
+    "că s-a terminat textul",
+    "că urmează un titlu",
+    "că e o întrebare"
+   ],
+   "După ea scriem ce spune personajul."
+  ],
+  [
+   "Unde scriem replica unui personaj nou?",
+   "pe rând nou",
+   [
+    "pe același rând",
+    "în titlu",
+    "pe margine"
+   ],
+   "Fiecare replică începe pe rând nou."
+  ],
+  [
+   "Ce scriem după linia de dialog?",
+   "ce spune personajul",
+   [
+    "numele autorului",
+    "titlul textului",
+    "numărul paginii"
+   ],
+   "După linie urmează replica."
+  ],
+  [
+   "Ce cuvinte arată că un personaj întreabă?",
+   "a întrebat",
+   [
+    "a dormit",
+    "a fugit",
+    "a mâncat"
+   ],
+   "A întrebat ne spune că urmează o întrebare."
+  ],
+  [
+   "Ce cuvinte arată că un personaj răspunde?",
+   "a răspuns",
+   [
+    "a sărit",
+    "a plâns",
+    "a desenat"
+   ],
+   "A răspuns ne spune că urmează un răspuns."
+  ],
+  [
+   "Ce cuvinte ne arată că cineva vorbește?",
+   "a spus",
+   [
+    "a alergat",
+    "a dormit",
+    "a înotat"
+   ],
+   "A spus, a zis, a întrebat, a răspuns."
+  ],
+  [
+   "„Mama a întrebat: — Ai mâncat?” Cine vorbește?",
+   "mama",
+   [
+    "copilul",
+    "bunicul",
+    "tata"
+   ],
+   "Înainte de replică scrie: Mama a întrebat."
+  ],
+  [
+   "„Tata a spus: — Plecăm la munte!” Cine vorbește?",
+   "tata",
+   [
+    "mama",
+    "bunica",
+    "copilul"
+   ],
+   "Înainte de replică scrie: Tata a spus.",
+   "⛰️"
+  ],
+  [
+   "„Iepurașul a întrebat: — Vii la joacă?” Cine vorbește?",
+   "iepurașul",
+   [
+    "ursulețul",
+    "vulpea",
+    "bufnița"
+   ],
+   "Scrie: Iepurașul a întrebat.",
+   "🐰"
+  ],
+  [
+   "„Ursulețul a răspuns: — Vin imediat!” Cine vorbește?",
+   "ursulețul",
+   [
+    "iepurașul",
+    "vulpea",
+    "bufnița"
+   ],
+   "Scrie: Ursulețul a răspuns.",
+   "🐻"
+  ],
+  [
+   "„Bufnița a zis: — Eu vreau să dorm.” Cine vorbește?",
+   "bufnița",
+   [
+    "vulpea",
+    "ursulețul",
+    "iepurașul"
+   ],
+   "Scrie: Bufnița a zis.",
+   "🦉"
+  ],
+  [
+   "„Vulpea a spus: — Ce zi frumoasă!” Cine vorbește?",
+   "vulpea",
+   [
+    "bufnița",
+    "lupul",
+    "ursul"
+   ],
+   "Scrie: Vulpea a spus.",
+   "🦊"
+  ],
+  [
+   "„Ana a întrebat: — Unde e pisica?” Ce a spus Ana?",
+   "Unde e pisica?",
+   [
+    "Ana a întrebat.",
+    "Pisica e aici.",
+    "Unde e Ana?"
+   ],
+   "Replica este după linia de dialog.",
+   "🐈"
+  ],
+  [
+   "„Dan a răspuns: — E sub masă.” Ce a spus Dan?",
+   "E sub masă.",
+   [
+    "Dan a răspuns.",
+    "Unde e masa?",
+    "E pe masă."
+   ],
+   "Replica este după linia de dialog."
+  ],
+  [
+   "Un dialog are două linii de dialog. Câte replici are?",
+   "două",
+   [
+    "una",
+    "trei",
+    "patru"
+   ],
+   "Fiecare linie de dialog începe o replică."
+  ],
+  [
+   "Un dialog are trei linii de dialog. Câte replici are?",
+   "trei",
+   [
+    "una",
+    "două",
+    "patru"
+   ],
+   "Fiecare linie de dialog începe o replică."
+  ],
+  [
+   "Un dialog are patru linii de dialog. Câte replici are?",
+   "patru",
+   [
+    "două",
+    "trei",
+    "cinci"
+   ],
+   "Fiecare linie de dialog începe o replică."
+  ],
+  [
+   "Ce semn pui la începutul replicii? „_ Bună dimineața!”",
+   "—",
+   [
+    ".",
+    "?",
+    ","
+   ],
+   "Când vorbește cineva, punem linia de dialog."
+  ],
+  [
+   "Cum citim un dialog cu voce tare?",
+   "schimbăm puțin vocea",
+   [
+    "citim totul în șoaptă",
+    "sărim replicile",
+    "citim doar titlul"
+   ],
+   "Pentru fiecare personaj, altă voce."
+  ],
+  [
+   "Câte personaje vorbesc, de obicei, într-un dialog?",
+   "cel puțin două",
+   [
+    "niciunul",
+    "doar autorul",
+    "doar unul, mereu"
+   ],
+   "Dialogul e o discuție între personaje."
+  ],
+  [
+   "Cum se numește discuția dintre personaje?",
+   "dialog",
+   [
+    "titlu",
+    "cuprins",
+    "semnătură"
+   ],
+   "Personajele care vorbesc între ele fac un dialog."
+  ],
+  [
+   "Linia de dialog stă la începutul replicii.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Ea anunță că vorbește cineva."
+  ],
+  [
+   "Toate replicile se scriu pe același rând.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Fiecare replică începe pe rând nou."
+  ],
+  [
+   "„A întrebat” ne arată că un personaj pune o întrebare.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Urmează o întrebare."
+  ],
+  [
+   "Linia de dialog se pune la sfârșitul propoziției.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Se pune la începutul replicii."
+  ],
+  [
+   "„Ariciul a întrebat: — Ai văzut un măr?” Cine vorbește?",
+   "ariciul",
+   [
+    "veverița",
+    "melcul",
+    "furnica"
+   ],
+   "Înainte de replică scrie: Ariciul a întrebat.",
+   "🦔"
+  ],
+  [
+   "„Veverița a răspuns: — E sub stejar.” Ce spune veverița?",
+   "E sub stejar.",
+   [
+    "Ai văzut un măr?",
+    "Veverița a răspuns.",
+    "Nu spune nimic."
+   ],
+   "Replica este după linia de dialog.",
+   "🦔"
+  ],
+  [
+   "„Mihai a întrebat: — Pot să mă joc afară?” Cine vorbește?",
+   "Mihai",
+   [
+    "tata",
+    "mama",
+    "vânzătoarea"
+   ],
+   "Înainte de replică scrie: Mihai a întrebat.",
+   "⚽"
+  ],
+  [
+   "„Tata a răspuns: — Da, până la cină.” Ce spune tata?",
+   "Da, până la cină.",
+   [
+    "Pot să mă joc afară?",
+    "Tata a răspuns.",
+    "Nu spune nimic."
+   ],
+   "Replica este după linia de dialog.",
+   "⚽"
+  ],
+  [
+   "„Bunica a spus: — Am făcut cozonac.” Cine vorbește?",
+   "bunica",
+   [
+    "Elena",
+    "Moș Crăciun",
+    "ursul"
+   ],
+   "Înainte de replică scrie: Bunica a spus.",
+   "🍞"
+  ],
+  [
+   "„Elena a strigat: — Ce bine miroase!” Ce spune Elena?",
+   "Ce bine miroase!",
+   [
+    "Am făcut cozonac.",
+    "Elena a strigat.",
+    "Nu spune nimic."
+   ],
+   "Replica este după linia de dialog.",
+   "🍞"
+  ],
+  [
+   "„Cocoșul a cântat: — Cucurigu!” Cine vorbește?",
+   "cocoșul",
+   [
+    "găina",
+    "doctorul",
+    "veverița"
+   ],
+   "Înainte de replică scrie: Cocoșul a cântat.",
+   "🐓"
+  ],
+  [
+   "„Găina a zis: — Ne-ai trezit pe toți!” Ce spune găina?",
+   "Ne-ai trezit pe toți!",
+   [
+    "Cucurigu!",
+    "Găina a zis.",
+    "Nu spune nimic."
+   ],
+   "Replica este după linia de dialog.",
+   "🐓"
+  ],
+  [
+   "„Profesoara a întrebat: — Cine a terminat?” Cine vorbește?",
+   "profesoara",
+   [
+    "Sara",
+    "furnica",
+    "tata"
+   ],
+   "Înainte de replică scrie: Profesoara a întrebat.",
+   "🏫"
+  ],
+  [
+   "„Sara a răspuns: — Eu am terminat.” Ce spune Sara?",
+   "Eu am terminat.",
+   [
+    "Cine a terminat?",
+    "Sara a răspuns.",
+    "Nu spune nimic."
+   ],
+   "Replica este după linia de dialog.",
+   "🏫"
+  ],
+  [
+   "„Melcul a spus: — Merg încet, dar ajung.” Cine vorbește?",
+   "melcul",
+   [
+    "iepurele",
+    "vânzătoarea",
+    "Elena"
+   ],
+   "Înainte de replică scrie: Melcul a spus.",
+   "🐌"
+  ],
+  [
+   "„Iepurele a râs: — Eu ajung primul!” Ce spune iepurele?",
+   "Eu ajung primul!",
+   [
+    "Merg încet, dar ajung.",
+    "Iepurele a râs.",
+    "Nu spune nimic."
+   ],
+   "Replica este după linia de dialog.",
+   "🐌"
+  ],
+  [
+   "„Mama a întrebat: — Ce vrei la micul dejun?” Cine vorbește?",
+   "mama",
+   [
+    "Luca",
+    "ursul",
+    "găina"
+   ],
+   "Înainte de replică scrie: Mama a întrebat.",
+   "🥞"
+  ],
+  [
+   "„Moș Crăciun a întrebat: — Ai fost cuminte?” Cine vorbește?",
+   "Moș Crăciun",
+   [
+    "Ilinca",
+    "veverița",
+    "Sara"
+   ],
+   "Înainte de replică scrie: Moș Crăciun a întrebat.",
+   "🎅"
+  ],
+  [
+   "„Doctorul a spus: — Deschide gura.” Cine vorbește?",
+   "doctorul",
+   [
+    "Andrei",
+    "tata",
+    "iepurele"
+   ],
+   "Înainte de replică scrie: Doctorul a spus.",
+   "🩺"
+  ],
+  [
+   "„Furnica a spus: — Eu adun grâne pentru iarnă.” Cine vorbește?",
+   "furnica",
+   [
+    "greierele",
+    "Elena",
+    "Luca"
+   ],
+   "Înainte de replică scrie: Furnica a spus.",
+   "🐜"
+  ],
+  [
+   "„Vânzătoarea a întrebat: — Ce doriți?” Cine vorbește?",
+   "vânzătoarea",
+   [
+    "bunicul",
+    "găina",
+    "Ilinca"
+   ],
+   "Înainte de replică scrie: Vânzătoarea a întrebat.",
+   "🛒"
+  ],
+  [
+   "„Ursul a mormăit: — Mi-e somn.” Cine vorbește?",
+   "ursul",
+   [
+    "vulpea",
+    "Sara",
+    "Andrei"
+   ],
+   "Înainte de replică scrie: Ursul a mormăit.",
+   "🐻"
+  ],
+  [
+   "Ce semn lipsește? „Elena a întrebat: _ Ce faci?”",
+   "—",
+   [
+    ".",
+    "?",
+    ","
+   ],
+   "Replica începe cu linia de dialog."
+  ],
+  [
+   "Ce semn pui după „Mama a spus”, înainte de replică?",
+   "două puncte",
+   [
+    "semnul întrebării",
+    "linia de dialog",
+    "virgula"
+   ],
+   "Scriem: Mama a spus: apoi, pe rând nou, — replica."
+  ],
+  [
+   "Ce cuvânt NU arată că un personaj vorbește?",
+   "a dormit",
+   [
+    "a spus",
+    "a zis",
+    "a răspuns"
+   ],
+   "Dormind, nu vorbim."
+  ],
+  [
+   "Ce cuvânt NU arată că un personaj vorbește?",
+   "a alergat",
+   [
+    "a întrebat",
+    "a strigat",
+    "a șoptit"
+   ],
+   "Alergând nu înseamnă că vorbim."
+  ],
+  [
+   "Cine poate vorbi într-o poveste?",
+   "oamenii și animalele",
+   [
+    "doar autorul",
+    "doar titlul",
+    "nimeni"
+   ],
+   "În povești și animalele vorbesc.",
+   "🐻"
+  ],
+  [
+   "Ce este „— Bună ziua!”?",
+   "o replică",
+   [
+    "un titlu",
+    "un autor",
+    "un cuprins"
+   ],
+   "Începe cu linia de dialog."
+  ],
+  [
+   "Câte linii de dialog are o replică?",
+   "una, la început",
+   [
+    "două, la capete",
+    "niciuna",
+    "trei"
+   ],
+   "O singură linie, la începutul replicii."
+  ],
+  [
+   "Și animalele din povești pot avea replici.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "De exemplu: Vulpea a spus: — Ce zi frumoasă!",
+   "🦊"
+  ]
+ ],
+ "normal": [
+  [
+   "„Ilinca a întrebat: — Mergem în parc? Mama a răspuns: — Da, după ce mâncăm.” Cine întreabă?",
+   "Ilinca",
+   [
+    "mama",
+    "tata",
+    "bunica"
+   ],
+   "Scrie: Ilinca a întrebat.",
+   "🌳"
+  ],
+  [
+   "„Ilinca a întrebat: — Mergem în parc? Mama a răspuns: — Da, după ce mâncăm.” Ce a răspuns mama?",
+   "Da, după ce mâncăm.",
+   [
+    "Mergem în parc?",
+    "Nu, rămânem acasă.",
+    "Da, chiar acum."
+   ],
+   "Replica mamei este după a doua linie.",
+   "🌳"
+  ],
+  [
+   "„Ilinca a întrebat: — Mergem în parc? Mama a răspuns: — Da, după ce mâncăm.” Câte replici are dialogul?",
+   "două",
+   [
+    "una",
+    "trei",
+    "patru"
+   ],
+   "Două linii de dialog, două replici."
+  ],
+  [
+   "„Lupul a zis: — Deschideți ușa! Iedul cel mic a spus: — Nu deschidem!” Cine spune „Deschideți ușa!”?",
+   "lupul",
+   [
+    "iedul cel mic",
+    "capra",
+    "iedul cel mare"
+   ],
+   "Scrie: Lupul a zis.",
+   "🐺"
+  ],
+  [
+   "„Lupul a zis: — Deschideți ușa! Iedul cel mic a spus: — Nu deschidem!” Cine spune „Nu deschidem!”?",
+   "iedul cel mic",
+   [
+    "lupul",
+    "capra",
+    "ursul"
+   ],
+   "Scrie: Iedul cel mic a spus.",
+   "🐐"
+  ],
+  [
+   "„Bunicul a întrebat: — Cine vrea mere? Radu a strigat: — Eu! Sora lui a spus: — Și eu!” Câte replici are dialogul?",
+   "trei",
+   [
+    "două",
+    "patru",
+    "una"
+   ],
+   "Trei linii de dialog, trei replici.",
+   "🍎"
+  ],
+  [
+   "„Bunicul a întrebat: — Cine vrea mere? Radu a strigat: — Eu! Sora lui a spus: — Și eu!” Cine spune „Și eu!”?",
+   "sora lui Radu",
+   [
+    "Radu",
+    "bunicul",
+    "bunica"
+   ],
+   "Scrie: Sora lui a spus.",
+   "🍎"
+  ],
+  [
+   "„Bunicul a întrebat: — Cine vrea mere? Radu a strigat: — Eu! Sora lui a spus: — Și eu!” Cine spune „Eu!”?",
+   "Radu",
+   [
+    "sora lui Radu",
+    "bunicul",
+    "mama"
+   ],
+   "Scrie: Radu a strigat.",
+   "🍎"
+  ],
+  [
+   "„Bunicul a întrebat: — Cine vrea mere? Radu a strigat: — Eu! Sora lui a spus: — Și eu!” Ce cuvânt arată că Radu vorbește tare?",
+   "a strigat",
+   [
+    "a întrebat",
+    "a spus",
+    "a șoptit"
+   ],
+   "A striga înseamnă a vorbi foarte tare."
+  ],
+  [
+   "„Profesoara a întrebat: — Cine știe răspunsul? Matei a zis: — Eu știu!” Unde are loc, probabil, dialogul?",
+   "la școală",
+   [
+    "la piață",
+    "la doctor",
+    "în pădure"
+   ],
+   "Profesoara și elevul Matei sunt la școală.",
+   "🏫"
+  ],
+  [
+   "„Profesoara a întrebat: — Cine știe răspunsul? Matei a zis: — Eu știu!” Cine răspunde?",
+   "Matei",
+   [
+    "profesoara",
+    "colegul lui Matei",
+    "directorul"
+   ],
+   "Scrie: Matei a zis.",
+   "🏫"
+  ],
+  [
+   "„Câinele a lătrat: — Ham!” Cine vorbește?",
+   "câinele",
+   [
+    "pisica",
+    "bunica",
+    "fratele meu"
+   ],
+   "Înainte de replică scrie cine vorbește."
+  ],
+  [
+   "„Pisica a mieunat: — Miau!” Cine vorbește?",
+   "pisica",
+   [
+    "bunica",
+    "fratele meu",
+    "doamna învățătoare"
+   ],
+   "Înainte de replică scrie cine vorbește."
+  ],
+  [
+   "„Bunica a spus: — Vă fac plăcinte.” Cine vorbește?",
+   "bunica",
+   [
+    "fratele meu",
+    "doamna învățătoare",
+    "vecinul"
+   ],
+   "Înainte de replică scrie cine vorbește."
+  ],
+  [
+   "„Fratele meu a strigat: — Am câștigat!” Cine vorbește?",
+   "fratele meu",
+   [
+    "doamna învățătoare",
+    "vecinul",
+    "mama"
+   ],
+   "Înainte de replică scrie cine vorbește."
+  ],
+  [
+   "„Doamna învățătoare a zis: — Deschideți cărțile.” Cine vorbește?",
+   "doamna învățătoare",
+   [
+    "vecinul",
+    "mama",
+    "tata"
+   ],
+   "Înainte de replică scrie cine vorbește."
+  ],
+  [
+   "„Vecinul a întrebat: — Ați văzut motanul meu?” Cine vorbește?",
+   "vecinul",
+   [
+    "mama",
+    "tata",
+    "câinele"
+   ],
+   "Înainte de replică scrie cine vorbește."
+  ],
+  [
+   "Ce lipsește la începutul replicii? „Mama a spus: _ Hai la masă!”",
+   "linia de dialog",
+   [
+    "punctul",
+    "semnul întrebării",
+    "titlul"
+   ],
+   "Replica începe cu linia de dialog."
+  ],
+  [
+   "Ce cuvinte se potrivesc înainte de „— Cât e ceasul?”",
+   "Ana a întrebat:",
+   [
+    "Ana a răspuns:",
+    "Ana a dormit:",
+    "Ana a desenat:"
+   ],
+   "Replica este o întrebare.",
+   "⏰"
+  ],
+  [
+   "Ce cuvinte se potrivesc înainte de „— Este ora cinci.”",
+   "Tata a răspuns:",
+   [
+    "Tata a întrebat:",
+    "Tata a alergat:",
+    "Tata a fugit:"
+   ],
+   "Replica este un răspuns.",
+   "⏰"
+  ],
+  [
+   "Ce cuvinte se potrivesc înainte de „— Ce frumos ai desenat!”",
+   "Mama a spus:",
+   [
+    "Mama a întrebat:",
+    "Mama a dormit:",
+    "Mama a plecat:"
+   ],
+   "Mama spune ceva."
+  ],
+  [
+   "Ce semn de la sfârșit are replica „— Vii la joacă?”",
+   "semnul întrebării",
+   [
+    "punctul",
+    "linia de dialog",
+    "virgula"
+   ],
+   "Replica întreabă ceva."
+  ],
+  [
+   "Ce semn de la sfârșit are replica „— Vin imediat.”",
+   "punctul",
+   [
+    "semnul întrebării",
+    "linia de dialog",
+    "virgula"
+   ],
+   "Replica spune ceva."
+  ],
+  [
+   "Unde punem replica celui de-al doilea personaj?",
+   "pe un rând nou, cu linie de dialog",
+   [
+    "în continuarea primei replici",
+    "la sfârșitul textului",
+    "în titlu, sus"
+   ],
+   "Fiecare personaj are rândul lui."
+  ],
+  [
+   "Ce este „Ursulețul a răspuns:” înainte de replică?",
+   "ne arată cine vorbește",
+   [
+    "replica ursulețului",
+    "titlul textului",
+    "numele autorului"
+   ],
+   "Aceste cuvinte ne spun cine vorbește."
+  ],
+  [
+   "Care rând este o replică?",
+   "— Unde mergi?",
+   [
+    "Ana a întrebat:",
+    "Ursul și iepurele",
+    "de Bipo"
+   ],
+   "Replica începe cu linia de dialog."
+  ],
+  [
+   "Care rând este o replică?",
+   "— Merg la bunica.",
+   [
+    "Scufița a răspuns:",
+    "Scufița Roșie",
+    "Era o zi frumoasă."
+   ],
+   "Replica începe cu linia de dialog."
+  ],
+  [
+   "De ce schimbăm vocea când citim un dialog?",
+   "ca să se înțeleagă cine vorbește",
+   [
+    "ca să citim mai repede",
+    "ca să nu obosim",
+    "ca să sărim replicile"
+   ],
+   "Fiecare personaj are vocea lui."
+  ],
+  [
+   "Replica unui personaj nou începe pe același rând cu replica primului.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Trecem pe rând nou."
+  ],
+  [
+   "În „Bunica a spus: — Vă fac plăcinte.” vorbește bunica.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Scrie: Bunica a spus.",
+   "🥧"
+  ],
+  [
+   "Un dialog cu cinci linii de dialog are cinci replici.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Fiecare linie începe o replică."
+  ],
+  [
+   "Cuvintele „a răspuns” arată că personajul pune o întrebare.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "A răspuns arată un răspuns."
+  ],
+  [
+   "„Ariciul a întrebat: — Ai văzut un măr? Veverița a răspuns: — E sub stejar.” Cine spune „E sub stejar.”?",
+   "veverița",
+   [
+    "ariciul",
+    "melcul",
+    "furnica"
+   ],
+   "Scrie: Veverița a răspuns.",
+   "🦔"
+  ],
+  [
+   "„Ariciul a întrebat: — Ai văzut un măr? Veverița a răspuns: — E sub stejar.” Ce a spus ariciul?",
+   "Ai văzut un măr?",
+   [
+    "E sub stejar.",
+    "Ariciul a întrebat.",
+    "Veverița a răspuns."
+   ],
+   "Replica este după linia de dialog.",
+   "🦔"
+  ],
+  [
+   "„Mihai a întrebat: — Pot să mă joc afară? Tata a răspuns: — Da, până la cină.” Cine spune „Da, până la cină.”?",
+   "tata",
+   [
+    "Mihai",
+    "mama",
+    "vânzătoarea"
+   ],
+   "Scrie: Tata a răspuns.",
+   "⚽"
+  ],
+  [
+   "„Bunica a spus: — Am făcut cozonac. Elena a strigat: — Ce bine miroase!” Cine spune „Ce bine miroase!”?",
+   "Elena",
+   [
+    "bunica",
+    "Moș Crăciun",
+    "ursul"
+   ],
+   "Scrie: Elena a strigat.",
+   "🍞"
+  ],
+  [
+   "„Bunica a spus: — Am făcut cozonac. Elena a strigat: — Ce bine miroase!” Ce a spus bunica?",
+   "Am făcut cozonac.",
+   [
+    "Ce bine miroase!",
+    "Bunica a spus.",
+    "Elena a strigat."
+   ],
+   "Replica este după linia de dialog.",
+   "🍞"
+  ],
+  [
+   "„Cocoșul a cântat: — Cucurigu! Găina a zis: — Ne-ai trezit pe toți!” Cine spune „Ne-ai trezit pe toți!”?",
+   "găina",
+   [
+    "cocoșul",
+    "doctorul",
+    "veverița"
+   ],
+   "Scrie: Găina a zis.",
+   "🐓"
+  ],
+  [
+   "„Profesoara a întrebat: — Cine a terminat? Sara a răspuns: — Eu am terminat.” Cine spune „Eu am terminat.”?",
+   "Sara",
+   [
+    "profesoara",
+    "furnica",
+    "tata"
+   ],
+   "Scrie: Sara a răspuns.",
+   "🏫"
+  ],
+  [
+   "„Profesoara a întrebat: — Cine a terminat? Sara a răspuns: — Eu am terminat.” Ce a spus profesoara?",
+   "Cine a terminat?",
+   [
+    "Eu am terminat.",
+    "Profesoara a întrebat.",
+    "Sara a răspuns."
+   ],
+   "Replica este după linia de dialog.",
+   "🏫"
+  ],
+  [
+   "„Melcul a spus: — Merg încet, dar ajung. Iepurele a râs: — Eu ajung primul!” Cine spune „Eu ajung primul!”?",
+   "iepurele",
+   [
+    "melcul",
+    "vânzătoarea",
+    "Elena"
+   ],
+   "Scrie: Iepurele a râs.",
+   "🐌"
+  ],
+  [
+   "„Mama a întrebat: — Ce vrei la micul dejun? Luca a răspuns: — Vreau clătite.” Cine spune „Vreau clătite.”?",
+   "Luca",
+   [
+    "mama",
+    "ursul",
+    "găina"
+   ],
+   "Scrie: Luca a răspuns.",
+   "🥞"
+  ],
+  [
+   "„Mama a întrebat: — Ce vrei la micul dejun? Luca a răspuns: — Vreau clătite.” Ce a spus mama?",
+   "Ce vrei la micul dejun?",
+   [
+    "Vreau clătite.",
+    "Mama a întrebat.",
+    "Luca a răspuns."
+   ],
+   "Replica este după linia de dialog.",
+   "🥞"
+  ],
+  [
+   "„Moș Crăciun a întrebat: — Ai fost cuminte? Ilinca a răspuns: — Da, foarte cuminte!” Cine spune „Da, foarte cuminte!”?",
+   "Ilinca",
+   [
+    "Moș Crăciun",
+    "veverița",
+    "Sara"
+   ],
+   "Scrie: Ilinca a răspuns.",
+   "🎅"
+  ],
+  [
+   "„Doctorul a spus: — Deschide gura. Andrei a zis: — Aaa!” Cine spune „Aaa!”?",
+   "Andrei",
+   [
+    "doctorul",
+    "tata",
+    "iepurele"
+   ],
+   "Scrie: Andrei a zis.",
+   "🩺"
+  ],
+  [
+   "„Doctorul a spus: — Deschide gura. Andrei a zis: — Aaa!” Ce a spus doctorul?",
+   "Deschide gura.",
+   [
+    "Aaa!",
+    "Doctorul a spus.",
+    "Andrei a zis."
+   ],
+   "Replica este după linia de dialog.",
+   "🩺"
+  ],
+  [
+   "„Furnica a spus: — Eu adun grâne pentru iarnă. Greierele a răspuns: — Eu cânt toată vara.” Cine spune „Eu cânt toată vara.”?",
+   "greierele",
+   [
+    "furnica",
+    "Elena",
+    "Luca"
+   ],
+   "Scrie: Greierele a răspuns.",
+   "🐜"
+  ],
+  [
+   "„Vânzătoarea a întrebat: — Ce doriți? Bunicul a răspuns: — O pâine, vă rog.” Cine spune „O pâine, vă rog.”?",
+   "bunicul",
+   [
+    "vânzătoarea",
+    "găina",
+    "Ilinca"
+   ],
+   "Scrie: Bunicul a răspuns.",
+   "🛒"
+  ],
+  [
+   "„Vânzătoarea a întrebat: — Ce doriți? Bunicul a răspuns: — O pâine, vă rog.” Ce a spus vânzătoarea?",
+   "Ce doriți?",
+   [
+    "O pâine, vă rog.",
+    "Vânzătoarea a întrebat.",
+    "Bunicul a răspuns."
+   ],
+   "Replica este după linia de dialog.",
+   "🛒"
+  ],
+  [
+   "„Ursul a mormăit: — Mi-e somn. Vulpea a zis: — Atunci culcă-te!” Cine spune „Atunci culcă-te!”?",
+   "vulpea",
+   [
+    "ursul",
+    "Sara",
+    "Andrei"
+   ],
+   "Scrie: Vulpea a zis.",
+   "🐻"
+  ],
+  [
+   "Ce cuvinte se potrivesc înainte de „— Bine ați venit!”?",
+   "Gazda a spus:",
+   [
+    "Gazda a întrebat:",
+    "Gazda a fugit:",
+    "Gazda a dormit:"
+   ],
+   "Gazda spune ceva."
+  ],
+  [
+   "Ce cuvinte se potrivesc înainte de „— Unde e cheia?”?",
+   "Tata a întrebat:",
+   [
+    "Tata a răspuns:",
+    "Tata a cântat:",
+    "Tata a sărit:"
+   ],
+   "Replica este o întrebare.",
+   "🔑"
+  ],
+  [
+   "Ce cuvinte se potrivesc înainte de „— E în buzunar.”?",
+   "Mama a răspuns:",
+   [
+    "Mama a întrebat:",
+    "Mama a plecat:",
+    "Mama a dormit:"
+   ],
+   "Replica este un răspuns.",
+   "🔑"
+  ],
+  [
+   "Cum citești replica unui urs mare?",
+   "cu voce groasă",
+   [
+    "cu voce subțire",
+    "fără voce",
+    "cântând"
+   ],
+   "Schimbăm vocea după personaj.",
+   "🐻"
+  ],
+  [
+   "Cum citești replica unui șoricel?",
+   "cu voce subțire",
+   [
+    "cu voce groasă",
+    "strigând tare",
+    "fără voce"
+   ],
+   "Schimbăm vocea după personaj.",
+   "🐭"
+  ]
+ ],
+ "greu": [
+  [
+   "„Scufița a întrebat: — De ce ai urechi așa mari? Lupul a răspuns: — Ca să te aud mai bine! Scufița a întrebat: — De ce ai ochi așa mari?” Câte replici are Scufița?",
+   "două",
+   [
+    "una",
+    "trei",
+    "patru"
+   ],
+   "Scufița a întrebat de două ori.",
+   "🐺"
+  ],
+  [
+   "„Scufița a întrebat: — De ce ai urechi așa mari? Lupul a răspuns: — Ca să te aud mai bine! Scufița a întrebat: — De ce ai ochi așa mari?” Câte replici are dialogul?",
+   "trei",
+   [
+    "două",
+    "patru",
+    "cinci"
+   ],
+   "Trei linii de dialog.",
+   "🐺"
+  ],
+  [
+   "„Scufița a întrebat: — De ce ai urechi așa mari? Lupul a răspuns: — Ca să te aud mai bine! Scufița a întrebat: — De ce ai ochi așa mari?” Cine spune „Ca să te aud mai bine!”?",
+   "lupul",
+   [
+    "Scufița",
+    "bunica",
+    "vânătorul"
+   ],
+   "Scrie: Lupul a răspuns.",
+   "🐺"
+  ],
+  [
+   "Dialog: „Ioana: — Ai temele făcute? / Dan: — Nu încă. / — Te ajut eu! / — Mulțumesc!” Cine spune „Te ajut eu!”?",
+   "Ioana",
+   [
+    "Dan",
+    "mama",
+    "nimeni"
+   ],
+   "Replicile se schimbă pe rând: Ioana, Dan, Ioana, Dan."
+  ],
+  [
+   "Dialog: „Ioana: — Ai temele făcute? / Dan: — Nu încă. / — Te ajut eu! / — Mulțumesc!” Cine spune „Mulțumesc!”?",
+   "Dan",
+   [
+    "Ioana",
+    "mama",
+    "învățătoarea"
+   ],
+   "Replicile se schimbă pe rând: Ioana, Dan, Ioana, Dan."
+  ],
+  [
+   "Dialog: „Ioana: — Ai temele făcute? / Dan: — Nu încă. / — Te ajut eu! / — Mulțumesc!” Câte replici are Ioana?",
+   "două",
+   [
+    "una",
+    "trei",
+    "patru"
+   ],
+   "Ioana vorbește prima și a treia."
+  ],
+  [
+   "Ce greșeală are textul: „Mama a întrebat: Ai mâncat?”",
+   "lipsește linia de dialog",
+   [
+    "lipsește titlul",
+    "lipsește autorul",
+    "nu are nicio greșeală"
+   ],
+   "Corect: Mama a întrebat: — Ai mâncat?"
+  ],
+  [
+   "Ce greșeală are textul: „— Vii? — Vin!”, scris pe un singur rând?",
+   "replicile trebuie pe rânduri diferite",
+   [
+    "lipsesc liniile de dialog",
+    "nu are semne la sfârșit",
+    "nu are nicio greșeală"
+   ],
+   "Fiecare replică începe pe rând nou."
+  ],
+  [
+   "Ce greșeală are replica „Ana a răspuns: — Cât e ceasul?”",
+   "replica e întrebare, nu răspuns",
+   [
+    "lipsește linia de dialog",
+    "lipsește semnul întrebării",
+    "nu are nicio greșeală"
+   ],
+   "Dacă întreabă, scriem: Ana a întrebat."
+  ],
+  [
+   "Ce greșeală are textul: „Tata a spus — Hai acasă!”",
+   "lipsesc cele două puncte",
+   [
+    "lipsește linia de dialog",
+    "replica e pe rând nou",
+    "nu are nicio greșeală"
+   ],
+   "Corect: Tata a spus: — Hai acasă!"
+  ],
+  [
+   "Ce cuvinte se potrivesc? „Bunica ___: — Cine a mâncat dulceața?”",
+   "a întrebat",
+   [
+    "a răspuns",
+    "a dormit",
+    "a gustat"
+   ],
+   "Replica este o întrebare.",
+   "🍯"
+  ],
+  [
+   "Ce cuvinte se potrivesc? „Mihai ___: — Eu am mâncat-o.”",
+   "a recunoscut",
+   [
+    "a întrebat",
+    "a alergat",
+    "a înotat"
+   ],
+   "Mihai spune că el a făcut asta.",
+   "🍯"
+  ],
+  [
+   "Ce cuvinte se potrivesc? „Bebelușul ___: — Mama!”",
+   "a strigat",
+   [
+    "a întrebat",
+    "a citit",
+    "a scris"
+   ],
+   "Bebelușul cheamă tare.",
+   "👶"
+  ],
+  [
+   "Ce cuvinte se potrivesc? „Ana ___ încet, ca să nu trezească bebelușul: — Taci!”",
+   "a șoptit",
+   [
+    "a strigat",
+    "a cântat tare",
+    "a țipat"
+   ],
+   "Încet înseamnă în șoaptă.",
+   "🤫"
+  ],
+  [
+   "În ce ordine scriem un dialog?",
+   "cine vorbește, două puncte, rând nou, linie, replică",
+   [
+    "replică, linie, cine vorbește",
+    "linie, titlu, autor, replică",
+    "replică, două puncte, linie"
+   ],
+   "Ex.: Mama a spus: (rând nou) — Hai!"
+  ],
+  [
+   "Elena vrea să scrie ce i-a spus fratele ei. Ce pune la începutul replicii?",
+   "linia de dialog",
+   [
+    "punct",
+    "semnul întrebării",
+    "nimic"
+   ],
+   "Replica începe cu linia de dialog."
+  ],
+  [
+   "Câte personaje vorbesc? „Mama a întrebat: — Cine vine? Ana a zis: — Eu! Dan a zis: — Și eu! Mama a spus: — Bine.”",
+   "trei",
+   [
+    "două",
+    "patru",
+    "unul"
+   ],
+   "Mama, Ana și Dan."
+  ],
+  [
+   "Câte replici sunt? „Mama a întrebat: — Cine vine? Ana a zis: — Eu! Dan a zis: — Și eu! Mama a spus: — Bine.”",
+   "patru",
+   [
+    "trei",
+    "două",
+    "cinci"
+   ],
+   "Patru linii de dialog."
+  ],
+  [
+   "Cine vorbește de două ori? „Mama a întrebat: — Cine vine? Ana a zis: — Eu! Dan a zis: — Și eu! Mama a spus: — Bine.”",
+   "mama",
+   [
+    "Ana",
+    "Dan",
+    "nimeni"
+   ],
+   "Mama vorbește la început și la sfârșit."
+  ],
+  [
+   "Ce replică se potrivește ca răspuns la „— Ce ai primit de Crăciun?”",
+   "— Am primit o sanie.",
+   [
+    "— Ce ai primit?",
+    "— Mergem la colindat?",
+    "— Unde e bradul?"
+   ],
+   "Răspunsul spune ce a primit.",
+   "🎄"
+  ],
+  [
+   "Ce replică se potrivește ca întrebare înainte de „— Mă cheamă Sara.”",
+   "— Cum te cheamă?",
+   [
+    "— Câți ani ai?",
+    "— Unde locuiești?",
+    "— Mă cheamă Ana."
+   ],
+   "Răspunsul spune numele."
+  ],
+  [
+   "Ce replică se potrivește ca întrebare înainte de „— Am șapte ani.”",
+   "— Câți ani ai?",
+   [
+    "— Cum te cheamă?",
+    "— Unde mergi?",
+    "— Am opt ani."
+   ],
+   "Răspunsul spune vârsta."
+  ],
+  [
+   "Ce lipsește? „Vulpea a spus: — Bună ziua, cioară! Cioara a răspuns:”",
+   "replica cioarei",
+   [
+    "replica vulpii",
+    "titlul",
+    "linia vulpii"
+   ],
+   "După „a răspuns:” urmează replica.",
+   "🦊"
+  ],
+  [
+   "Ce semn pui la sfârșitul replicii? „Ursul a întrebat: — Unde e mierea_”",
+   "?",
+   [
+    ".",
+    "—",
+    ","
+   ],
+   "Ursul întreabă.",
+   "🍯"
+  ],
+  [
+   "Ce semn pui la sfârșitul replicii? „Albina a răspuns: — E în stup_”",
+   ".",
+   [
+    "?",
+    "—",
+    ","
+   ],
+   "Albina răspunde, spune ceva.",
+   "🐝"
+  ],
+  [
+   "În dialog, după „a întrebat:” urmează de obicei o replică cu semnul întrebării.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Personajul pune o întrebare."
+  ],
+  [
+   "Fără linia de dialog nu am ști ușor unde începe replica.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Linia de dialog arată începutul replicii."
+  ],
+  [
+   "Dacă două personaje vorbesc pe rând, scriem replicile lor una după alta, pe același rând.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Fiecare replică pe rând nou."
+  ],
+  [
+   "În „— Vino aici!”, linia de dialog arată că cineva vorbește.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Așa începe o replică."
+  ],
+  [
+   "Dialog: „Ana: — Ai un creion? / Dan: — Am două. / — Îmi dai unul? / — Sigur, poftim!” Cine spune „Îmi dai unul?”?",
+   "Ana",
+   [
+    "Dan",
+    "mama",
+    "nu putem ști"
+   ],
+   "Replicile se schimbă pe rând: primul, al doilea, iar primul…",
+   "✏️"
+  ],
+  [
+   "Dialog: „Ana: — Ai un creion? / Dan: — Am două. / — Îmi dai unul? / — Sigur, poftim!” Cine spune „Sigur, poftim!”?",
+   "Dan",
+   [
+    "Ana",
+    "tata",
+    "nu putem ști"
+   ],
+   "A patra replică este a celui de-al doilea personaj.",
+   "✏️"
+  ],
+  [
+   "Dialog: „Bunicul: — Mergem la pescuit? / Victor: — Da! Când? / — Mâine, în zori. / — Abia aștept!” Cine spune „Mâine, în zori.”?",
+   "bunicul",
+   [
+    "Victor",
+    "mama",
+    "nu putem ști"
+   ],
+   "Replicile se schimbă pe rând: primul, al doilea, iar primul…",
+   "🎣"
+  ],
+  [
+   "Dialog: „Bunicul: — Mergem la pescuit? / Victor: — Da! Când? / — Mâine, în zori. / — Abia aștept!” Cine spune „Abia aștept!”?",
+   "Victor",
+   [
+    "bunicul",
+    "tata",
+    "nu putem ști"
+   ],
+   "A patra replică este a celui de-al doilea personaj.",
+   "🎣"
+  ],
+  [
+   "Dialog: „Iepurele: — Unde sari? / Broasca: — În lac. / — Nu ți-e frig? / — Nu, apa e caldă.” Cine spune „Nu ți-e frig?”?",
+   "iepurele",
+   [
+    "broasca",
+    "mama",
+    "nu putem ști"
+   ],
+   "Replicile se schimbă pe rând: primul, al doilea, iar primul…",
+   "🐸"
+  ],
+  [
+   "Dialog: „Iepurele: — Unde sari? / Broasca: — În lac. / — Nu ți-e frig? / — Nu, apa e caldă.” Cine spune „Nu, apa e caldă.”?",
+   "broasca",
+   [
+    "iepurele",
+    "tata",
+    "nu putem ști"
+   ],
+   "A patra replică este a celui de-al doilea personaj.",
+   "🐸"
+  ],
+  [
+   "Dialog: „Mama: — Ți-ai strâns jucăriile? / Sara: — Încă nu. / — Te ajut? / — Da, te rog!” Cine spune „Te ajut?”?",
+   "mama",
+   [
+    "Sara",
+    "tata",
+    "nu putem ști"
+   ],
+   "Replicile se schimbă pe rând: primul, al doilea, iar primul…",
+   "🧸"
+  ],
+  [
+   "Dialog: „Mama: — Ți-ai strâns jucăriile? / Sara: — Încă nu. / — Te ajut? / — Da, te rog!” Cine spune „Da, te rog!”?",
+   "Sara",
+   [
+    "mama",
+    "bunica",
+    "nu putem ști"
+   ],
+   "A patra replică este a celui de-al doilea personaj.",
+   "🧸"
+  ],
+  [
+   "Dialog: „Pisica: — Ieși afară? / Șoricelul: — Nu ies! / — Am un cașcaval. / — Tot nu ies!” Cine spune „Am un cașcaval.”?",
+   "pisica",
+   [
+    "șoricelul",
+    "mama",
+    "nu putem ști"
+   ],
+   "Replicile se schimbă pe rând: primul, al doilea, iar primul…",
+   "🧀"
+  ],
+  [
+   "Dialog: „Pisica: — Ieși afară? / Șoricelul: — Nu ies! / — Am un cașcaval. / — Tot nu ies!” Cine spune „Tot nu ies!”?",
+   "șoricelul",
+   [
+    "pisica",
+    "tata",
+    "nu putem ști"
+   ],
+   "A patra replică este a celui de-al doilea personaj.",
+   "🧀"
+  ],
+  [
+   "Ce greșeală are textul: „Bunicul a spus: — Hai la masă! — Vin! a răspuns Mara.”, scris pe un rând?",
+   "replica Marei trebuie pe rând nou",
+   [
+    "lipsesc liniile de dialog",
+    "lipsește titlul",
+    "nu are nicio greșeală"
+   ],
+   "Fiecare personaj, pe rândul lui."
+  ],
+  [
+   "Ce greșeală are textul: „Ana a întrebat: — Vii la mine. Dan a răspuns: — Vin.”",
+   "replica Anei trebuia cu semnul întrebării",
+   [
+    "replica lui Dan trebuia cu „?”",
+    "lipsesc liniile de dialog",
+    "nu are nicio greșeală"
+   ],
+   "Ana întreabă: — Vii la mine?"
+  ],
+  [
+   "Câte replici sunt? „Lupul: — Deschide! Iedul: — Nu! Lupul: — Te rog! Iedul: — Nu și nu! Capra: — Bravo!”",
+   "cinci",
+   [
+    "patru",
+    "trei",
+    "șase"
+   ],
+   "Cinci linii de dialog.",
+   "🐐"
+  ],
+  [
+   "Câte personaje vorbesc? „Lupul: — Deschide! Iedul: — Nu! Lupul: — Te rog! Iedul: — Nu și nu! Capra: — Bravo!”",
+   "trei",
+   [
+    "două",
+    "cinci",
+    "patru"
+   ],
+   "Lupul, iedul și capra.",
+   "🐐"
+  ],
+  [
+   "Cine vorbește ultimul? „Lupul: — Deschide! Iedul: — Nu! Lupul: — Te rog! Iedul: — Nu și nu! Capra: — Bravo!”",
+   "capra",
+   [
+    "lupul",
+    "iedul",
+    "nimeni"
+   ],
+   "Ultima replică este a caprei.",
+   "🐐"
+  ],
+  [
+   "Dan citește un dialog fără să schimbe vocea. Ce nu se înțelege bine?",
+   "cine vorbește",
+   [
+    "titlul textului",
+    "numele autorului",
+    "câte pagini are"
+   ],
+   "Vocea diferită ne ajută să știm cine vorbește."
+  ],
+  [
+   "De unde știm cine vorbește, dacă nu e scris numele înainte de replică?",
+   "replicile se schimbă pe rând",
+   [
+    "după lungimea replicii",
+    "după titlu",
+    "nu putem ști niciodată"
+   ],
+   "Într-un dialog între doi, personajele vorbesc pe rând."
+  ],
+  [
+   "Ce replică NU se potrivește după „Mama a întrebat:”?",
+   "— Am mâncat tot.",
+   [
+    "— Ai mâncat tot?",
+    "— Ce ai mâncat?",
+    "— Mai vrei supă?"
+   ],
+   "După „a întrebat” urmează o întrebare."
+  ],
+  [
+   "Ce replică NU se potrivește după „Copilul a răspuns:”?",
+   "— Unde e mingea?",
+   [
+    "— Da, am terminat.",
+    "— Nu încă.",
+    "— Mingea e în curte."
+   ],
+   "După „a răspuns” urmează un răspuns, nu o întrebare."
+  ],
+  [
+   "Elena a scris: „Elena a întrebat: — Ce faci?” Cine pune întrebarea?",
+   "Elena",
+   [
+    "alt copil",
+    "nimeni",
+    "cititorul"
+   ],
+   "Scrie: Elena a întrebat."
+  ],
+  [
+   "Câte linii de dialog lipsesc? „Ana a întrebat: Vii? Dan a răspuns: Vin.”",
+   "două",
+   [
+    "una",
+    "trei",
+    "niciuna"
+   ],
+   "Fiecare replică are nevoie de linia ei."
+  ],
+  [
+   "Câte linii de dialog lipsesc? „Ana a întrebat: — Vii? Dan a răspuns: Vin.”",
+   "una",
+   [
+    "două",
+    "trei",
+    "niciuna"
+   ],
+   "Lipsește linia dinaintea lui „Vin”."
+  ],
+  [
+   "Ce replică se potrivește ca răspuns la „— De ce plângi?”",
+   "— Mi-am pierdut mingea.",
+   [
+    "— De ce plângi?",
+    "— Unde e mingea?",
+    "— Ce faci acum?"
+   ],
+   "Răspunsul spune motivul.",
+   "⚽"
+  ],
+  [
+   "Ce replică se potrivește ca răspuns la „— Unde mergi?”",
+   "— Merg la bibliotecă.",
+   [
+    "— Mâine dimineață.",
+    "— Cu bunica mea.",
+    "— Unde mergi tu?"
+   ],
+   "Unde? cere un loc.",
+   "📚"
+  ],
+  [
+   "Ce replică se potrivește ca răspuns la „— Când vii?”",
+   "— Vin mâine seară.",
+   [
+    "— Vin cu trenul.",
+    "— Vin la tine.",
+    "— Când vii tu?"
+   ],
+   "Când? cere timpul."
+  ],
+  [
+   "Ce replică se potrivește ca răspuns la „— Cu cine te joci?”",
+   "— Mă joc cu Ana.",
+   [
+    "— Mă joc în curte.",
+    "— Mă joc acum.",
+    "— Cu cine te joci?"
+   ],
+   "Cu cine? cere o persoană."
+  ]
+ ]
+}
