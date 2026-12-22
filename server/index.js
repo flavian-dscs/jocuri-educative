@@ -127,6 +127,7 @@ function createApp() {
   app.use('/api', require('./routes/classes'));
   app.use('/api', require('./routes/clasa-extra')); // steluțele clasei și planul zilei
   app.use('/api', require('./routes/evaluare')); // testele de unitate și calificativele
+  app.use('/api', require('./routes/remediere')); // învățarea remedială (ÎR): evaluare inițială, grupe, ora remedială, catalog, fișe de progres
   app.use('/api', require('./routes/album'));
   app.use('/api', require('./routes/desene').prof);
   app.use('/api', require('./routes/questions'));

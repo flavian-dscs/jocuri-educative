@@ -771,4 +771,4 @@ pub.get('/parinte/:token', (req, res) => {
   });
 });
 
-module.exports = { prof, pub, recompensaTema };
+module.exports = { prof, pub, recompensaTema, codNou, temaOut };

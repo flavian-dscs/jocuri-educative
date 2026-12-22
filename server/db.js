@@ -737,6 +737,42 @@ CREATE INDEX IF NOT EXISTS idx_students_class ON students(class_id);
 CREATE INDEX IF NOT EXISTS idx_students_org ON students(org_id);
 CREATE INDEX IF NOT EXISTS idx_sessions_org ON game_sessions(org_id, started_at);
 CREATE INDEX IF NOT EXISTS idx_results_student ON game_results(student_id);
+-- învățarea remedială (ÎR): grupele, ședințele (cu prezența) și datele fiecărui copil (acordul părintelui, obiective, observații)
+CREATE TABLE IF NOT EXISTS ir_grupe (
+  id         INTEGER PRIMARY KEY,
+  org_id     INTEGER NOT NULL REFERENCES organizations(id) ON DELETE CASCADE,
+  class_id   INTEGER NOT NULL REFERENCES classes(id) ON DELETE CASCADE,
+  nume       TEXT NOT NULL,
+  materie    TEXT NOT NULL DEFAULT 'ambele',
+  zile       TEXT NOT NULL DEFAULT '[]',
+  ora        TEXT,
+  elevi      TEXT NOT NULL DEFAULT '[]',
+  active     INTEGER NOT NULL DEFAULT 1,
+  created_by INTEGER REFERENCES users(id) ON DELETE SET NULL,
+  created_at TEXT NOT NULL DEFAULT (datetime('now'))
+);
+CREATE TABLE IF NOT EXISTS ir_sedinte (
+  grupa_id   INTEGER NOT NULL REFERENCES ir_grupe(id) ON DELETE CASCADE,
+  zi         TEXT NOT NULL,
+  materie    TEXT,
+  lectie     TEXT,
+  tema       TEXT NOT NULL DEFAULT '',
+  inscrisi   TEXT NOT NULL DEFAULT '[]',
+  prezenti   TEXT NOT NULL DEFAULT '[]',
+  created_by INTEGER REFERENCES users(id) ON DELETE SET NULL,
+  updated_at TEXT NOT NULL DEFAULT (datetime('now')),
+  PRIMARY KEY (grupa_id, zi)
+);
+CREATE TABLE IF NOT EXISTS ir_elevi (
+  student_id INTEGER PRIMARY KEY REFERENCES students(id) ON DELETE CASCADE,
+  class_id   INTEGER REFERENCES classes(id) ON DELETE CASCADE,
+  acord_la   TEXT,
+  retras_la  TEXT,
+  obiective  TEXT NOT NULL DEFAULT '',
+  observatii TEXT NOT NULL DEFAULT '',
+  updated_at TEXT NOT NULL DEFAULT (datetime('now'))
+);
+CREATE INDEX IF NOT EXISTS idx_ir_grupe_clasa ON ir_grupe(class_id, active);
 CREATE INDEX IF NOT EXISTS idx_results_session ON game_results(session_id);
 CREATE INDEX IF NOT EXISTS idx_sticker_events ON sticker_events(student_id, kind);
 CREATE INDEX IF NOT EXISTS idx_questions_org ON questions(org_id, grade, subject);
