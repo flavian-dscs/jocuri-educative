@@ -1,0 +1,1805 @@
+{
+ "id": "3-romana-sensul-cuvantului",
+ "titlu": "Ce înseamnă cuvântul? Aflăm sensul din mesaj",
+ "clasa": 3,
+ "materie": "romana",
+ "usor": [
+  [
+   "„Câinele era flămând. Nu mâncase nimic de dimineață.” Ce înseamnă flămând?",
+   "foarte înfometat",
+   [
+    "foarte obosit de drum",
+    "foarte vesel",
+    "foarte murdar"
+   ],
+   "Indiciul: nu mâncase nimic de dimineață.",
+   "🐕"
+  ],
+  [
+   "„Bunica a pus ciorba într-o strachină.” Ce este o strachină?",
+   "o farfurie adâncă",
+   [
+    "o lingură mare",
+    "o oală de fiert",
+    "o cană cu toartă"
+   ],
+   "Ciorba o punem într-o farfurie adâncă.",
+   "🥣"
+  ],
+  [
+   "„Ciobanul a urcat la stână, adică la locul unde se face brânza.” Ce este stâna?",
+   "locul unde se face brânza",
+   [
+    "un vârf de munte foarte înalt",
+    "o casă de vacanță",
+    "un drum prin pădure"
+   ],
+   "După „adică” vine explicația.",
+   "🐑"
+  ],
+  [
+   "„Pisica era zburdalnică: nu stătea o clipă locului.” Ce înseamnă zburdalnică?",
+   "neastâmpărată",
+   [
+    "leneșă",
+    "supărată pe toți",
+    "adormită"
+   ],
+   "Cine nu stă locului e neastâmpărat.",
+   "🐈"
+  ],
+  [
+   "„Afară bate vântul.” Ce înseamnă aici „bate”?",
+   "suflă",
+   [
+    "lovește",
+    "câștigă",
+    "sună"
+   ],
+   "Vântul bate, adică suflă.",
+   "🌬️"
+  ],
+  [
+   "„Radu a prins mingea.” Ce înseamnă aici „a prins”?",
+   "a apucat",
+   [
+    "a ajuns la timp",
+    "s-a îmbolnăvit",
+    "a agățat"
+   ],
+   "Mingea a apucat-o cu mâinile.",
+   "⚽"
+  ],
+  [
+   "„Am prins trenul în ultima clipă.” Ce înseamnă aici „am prins”?",
+   "am ajuns la timp",
+   [
+    "am apucat cu mâna",
+    "m-am îmbolnăvit",
+    "am oprit trenul"
+   ],
+   "Am ajuns la tren înainte să plece.",
+   "🚆"
+  ],
+  [
+   "„Bunica a prins o răceală.” Ce înseamnă aici „a prins”?",
+   "s-a îmbolnăvit",
+   [
+    "a apucat ceva",
+    "a ajuns la timp",
+    "a agățat rufe"
+   ],
+   "Răceala este o boală.",
+   "🤧"
+  ],
+  [
+   "Unde găsim sigur înțelesul unui cuvânt?",
+   "în dicționar",
+   [
+    "în orarul clasei",
+    "în cuprins",
+    "pe hartă"
+   ],
+   "Dicționarul explică înțelesul cuvintelor.",
+   "📖"
+  ],
+  [
+   "În dicționar, cuvintele sunt așezate în ordine…",
+   "alfabetică",
+   [
+    "numerică",
+    "întâmplătoare",
+    "după mărime"
+   ],
+   "Cuvintele sunt puse după alfabet: a, b, c…",
+   "📖"
+  ],
+  [
+   "Ce cuvânt ne aduce de obicei explicația unui cuvânt nou din text?",
+   "adică",
+   [
+    "dar",
+    "sau",
+    "însă"
+   ],
+   "După „adică” urmează explicația.",
+   "🔎"
+  ],
+  [
+   "„Drumețul era istovit după urcușul lung.” Ce înseamnă istovit?",
+   "foarte obosit",
+   [
+    "foarte vesel",
+    "foarte flămând",
+    "foarte grăbit"
+   ],
+   "După un urcuș lung, ești foarte obosit.",
+   "🥾"
+  ],
+  [
+   "„Fântâna era secată, adică nu mai avea apă.” Ce înseamnă secată?",
+   "fără apă",
+   [
+    "plină ochi",
+    "nouă-nouță",
+    "adâncă"
+   ],
+   "După „adică” scrie: nu mai avea apă.",
+   "🪣"
+  ],
+  [
+   "„Iepurele a zbughit-o în tufiș, cât ai clipi.” Ce a făcut iepurele?",
+   "a fugit repede",
+   [
+    "a dormit",
+    "a mâncat",
+    "s-a ascuns încet"
+   ],
+   "„Cât ai clipi” arată că a fugit foarte repede.",
+   "🐇"
+  ],
+  [
+   "„Mama a prins rufele pe sârmă.” Ce înseamnă aici „a prins”?",
+   "a agățat",
+   [
+    "a ajuns la timp",
+    "s-a îmbolnăvit",
+    "a spălat"
+   ],
+   "Rufele se agață pe sârmă cu cârlige.",
+   "👕"
+  ],
+  [
+   "„Ceasul din turn a bătut ora prânzului.” Ce înseamnă aici „a bătut”?",
+   "a sunat",
+   [
+    "a lovit pe cineva",
+    "a câștigat",
+    "a suflat"
+   ],
+   "Ceasul bate, adică sună ora.",
+   "🕛"
+  ],
+  [
+   "„Copilul era vesel: râdea și cânta toată ziua.” Ce înseamnă vesel?",
+   "bucuros",
+   [
+    "trist",
+    "supărat",
+    "obosit"
+   ],
+   "Cine râde și cântă este bucuros.",
+   "😄"
+  ],
+  [
+   "„Ana era tristă: plângea în colțul camerei.” Ce înseamnă tristă?",
+   "supărată",
+   [
+    "fericită",
+    "grăbită",
+    "flămândă"
+   ],
+   "Cine plânge este supărat, trist.",
+   "😢"
+  ],
+  [
+   "„Ceaiul era fierbinte: scotea aburi.” Ce înseamnă fierbinte?",
+   "foarte cald",
+   [
+    "foarte rece",
+    "foarte dulce",
+    "foarte amar"
+   ],
+   "Aburii arată că ceaiul e foarte cald.",
+   "🍵"
+  ],
+  [
+   "„Lacul era înghețat: copiii patinau pe el.” Ce înseamnă înghețat?",
+   "acoperit cu gheață",
+   [
+    "plin cu pești mari",
+    "foarte adânc",
+    "cu apă caldă"
+   ],
+   "Pe gheață se poate patina.",
+   "⛸️"
+  ],
+  [
+   "„Bunicul a cosit iarba cu coasa.” Ce este coasa?",
+   "o unealtă de tăiat iarba",
+   [
+    "o mașină de spălat rufe",
+    "o găleată pentru apă",
+    "o greblă pentru frunze"
+   ],
+   "Cu coasa se cosește, adică se taie iarba.",
+   "🌾"
+  ],
+  [
+   "„Vulpea era vicleană: îi păcălea pe toți.” Ce înseamnă vicleană?",
+   "șireată",
+   [
+    "cinstită",
+    "fricoasă",
+    "leneșă"
+   ],
+   "Cine păcălește pe alții este șiret.",
+   "🦊"
+  ],
+  [
+   "„Băiatul era harnic: muncea de dimineața până seara.” Ce înseamnă harnic?",
+   "muncitor",
+   [
+    "leneș",
+    "somnoros",
+    "zgomotos"
+   ],
+   "Cine muncește mult este harnic.",
+   "💪"
+  ],
+  [
+   "„Ursul cel leneș dormea toată ziua.” Ce înseamnă leneș?",
+   "care nu vrea să muncească",
+   [
+    "care muncește foarte mult",
+    "care aleargă repede",
+    "care cântă frumos"
+   ],
+   "Leneșul doarme și nu muncește.",
+   "🐻"
+  ],
+  [
+   "„Camera era întunecoasă: nu se vedea nimic.” Ce înseamnă întunecoasă?",
+   "fără lumină",
+   [
+    "foarte mare",
+    "foarte curată",
+    "plină de jucării"
+   ],
+   "Unde nu se vede nimic, nu e lumină.",
+   "🌑"
+  ],
+  [
+   "„Puiul era mititel, cât un pumn.” Ce înseamnă mititel?",
+   "foarte mic",
+   [
+    "foarte mare",
+    "foarte gras",
+    "foarte bătrân"
+   ],
+   "Cât un pumn înseamnă foarte mic.",
+   "🐤"
+  ],
+  [
+   "„Copacul era uriaș: atingea norii.” Ce înseamnă uriaș?",
+   "foarte mare",
+   [
+    "foarte mic",
+    "foarte uscat",
+    "foarte tânăr"
+   ],
+   "Un copac care atinge norii e foarte mare.",
+   "🌳"
+  ],
+  [
+   "Adevărat sau fals? Același cuvânt poate avea înțelesuri diferite în propoziții diferite.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "De exemplu „a prins mingea” și „a prins o răceală”.",
+   "✅"
+  ],
+  [
+   "Adevărat sau fals? Când nu știm un cuvânt, trebuie să ne oprim din citit și să renunțăm.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Căutăm indicii în cuvintele din jur.",
+   "🔎"
+  ],
+  [
+   "Adevărat sau fals? În dicționar, lângă fiecare cuvânt scrie ce înseamnă.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Dicționarul explică înțelesul cuvintelor.",
+   "📖"
+  ],
+  [
+   "Ce ne ajută să aflăm sensul unui cuvânt nou din text?",
+   "cuvintele din jurul lui",
+   [
+    "numărul paginii",
+    "culoarea copertei cărții",
+    "titlul cărții"
+   ],
+   "Cuvintele din jur sunt indicii.",
+   "🕵️"
+  ],
+  [
+   "„Gheorghe a căzut și s-a lovit. Îl durea genunchiul.” Ce înseamnă „s-a lovit”?",
+   "s-a rănit",
+   [
+    "s-a bucurat",
+    "s-a ascuns",
+    "s-a spălat"
+   ],
+   "Îl durea genunchiul, deci s-a rănit.",
+   "🩹"
+  ],
+  [
+   "„Ploua cu găleata: străzile erau pline de apă.” Cum ploua?",
+   "foarte tare",
+   [
+    "foarte puțin",
+    "deloc",
+    "doar noaptea"
+   ],
+   "„Cu găleata” înseamnă foarte tare.",
+   "🌧️"
+  ],
+  [
+   "„Mărul era acru: Ioana s-a strâmbat.” Ce gust avea mărul?",
+   "acru, ca lămâia",
+   [
+    "dulce, ca mierea",
+    "sărat, ca murătura",
+    "amar, ca medicamentul"
+   ],
+   "Ne strâmbăm la gustul acru.",
+   "🍏"
+  ],
+  [
+   "„Ograda bunicii era plină cu găini și rațe.” Ce este ograda?",
+   "curtea casei",
+   [
+    "camera de zi",
+    "pădurea satului",
+    "drumul spre oraș"
+   ],
+   "Găinile și rațele stau în curte.",
+   "🐔"
+  ],
+  [
+   "„Grădinarul a udat răsadurile, plantele mici de roșii.” Ce sunt răsadurile?",
+   "plante mici",
+   [
+    "flori uscate",
+    "semințe de măr",
+    "copaci bătrâni"
+   ],
+   "Textul spune: plantele mici de roșii.",
+   "🌱"
+  ],
+  [
+   "„Lupul urla la lună.” Ce înseamnă „urla”?",
+   "scotea un sunet lung și tare",
+   [
+    "dormea liniștit în vizuină",
+    "alerga după oi",
+    "mânca o pradă"
+   ],
+   "Urletul este sunetul lung al lupului.",
+   "🐺"
+  ],
+  [
+   "„Fata era sfioasă: se ascundea după mama ei.” Ce înseamnă sfioasă?",
+   "rușinoasă",
+   [
+    "curajoasă",
+    "obraznică",
+    "gălăgioasă"
+   ],
+   "Cine se ascunde este rușinos, sfios.",
+   "🙈"
+  ],
+  [
+   "„Elevul era atent: asculta fiecare cuvânt al doamnei învățătoare.” Ce înseamnă atent?",
+   "care ascultă cu grijă",
+   [
+    "care vorbește mult",
+    "care doarme în bancă",
+    "care se joacă"
+   ],
+   "Cine ascultă fiecare cuvânt e atent.",
+   "👂"
+  ],
+  [
+   "„Cățelul era murdar: se tăvălise prin noroi.” Ce înseamnă murdar?",
+   "plin de noroi",
+   [
+    "foarte curat",
+    "foarte ud",
+    "foarte cald"
+   ],
+   "Noroiul te murdărește.",
+   "🐶"
+  ],
+  [
+   "„Bunicul are o barbă albă și deasă.” Ce înseamnă deasă?",
+   "cu fire multe, apropiate",
+   [
+    "cu fire puține și rare",
+    "foarte scurtă",
+    "colorată în negru"
+   ],
+   "Deasă e opusul lui rară.",
+   "🧔"
+  ],
+  [
+   "„Soarele era arzător: toată lumea căuta umbră.” Ce înseamnă arzător?",
+   "foarte fierbinte",
+   [
+    "foarte slab",
+    "foarte frumos",
+    "foarte mic"
+   ],
+   "Căutăm umbră când soarele ne arde.",
+   "☀️"
+  ],
+  [
+   "„Căruța scârțâia pe drumul de țară.” Ce înseamnă „scârțâia”?",
+   "scotea un sunet ascuțit",
+   [
+    "mergea foarte repede la vale",
+    "stătea pe loc",
+    "era trasă de cai albi"
+   ],
+   "Scârțâitul e un sunet.",
+   "🛞"
+  ],
+  [
+   "„Ionel era curajos: nu se temea de întuneric.” Ce înseamnă curajos?",
+   "care nu se teme",
+   [
+    "care se teme de tot",
+    "care plânge des",
+    "care e obosit"
+   ],
+   "Curajos e cel care nu se teme.",
+   "🦁"
+  ],
+  [
+   "„Livada era plină de meri și peri.” Ce este livada?",
+   "locul cu pomi fructiferi",
+   [
+    "un lan mare de grâu și porumb",
+    "o pădure de brazi",
+    "un parc cu bănci"
+   ],
+   "Merii și perii sunt pomi fructiferi.",
+   "🍎"
+  ],
+  [
+   "„Pâinea era proaspătă, scoasă chiar atunci din cuptor.” Ce înseamnă proaspătă?",
+   "făcută de curând",
+   [
+    "veche și tare",
+    "arsă de tot",
+    "foarte sărată"
+   ],
+   "Scoasă atunci din cuptor înseamnă de curând.",
+   "🍞"
+  ],
+  [
+   "„Râul era învolburat după ploaie: apa curgea cu putere.” Ce înseamnă învolburat?",
+   "agitat, cu valuri",
+   [
+    "liniștit și limpede",
+    "secat",
+    "înghețat"
+   ],
+   "Apa curgea cu putere, cu valuri.",
+   "🌊"
+  ],
+  [
+   "„Cartea era groasă, cu multe pagini.” Ce înseamnă groasă?",
+   "cu multe pagini",
+   [
+    "cu poze colorate",
+    "foarte veche",
+    "foarte ușoară"
+   ],
+   "Textul ne spune: cu multe pagini.",
+   "📚"
+  ],
+  [
+   "„Ana șopti: «Taci, doarme bebelușul!»” Ce înseamnă „șopti”?",
+   "vorbi foarte încet",
+   [
+    "strigă tare",
+    "cântă vesel un cântec",
+    "plânse"
+   ],
+   "Lângă un bebeluș care doarme vorbim încet.",
+   "🤫"
+  ],
+  [
+   "„Toamna, frunzele se îngălbenesc.” Ce înseamnă „se îngălbenesc”?",
+   "devin galbene",
+   [
+    "cad din copac",
+    "cresc mari",
+    "devin verzi"
+   ],
+   "Îngălbenit vine de la galben.",
+   "🍂"
+  ],
+  [
+   "„Mihai a câștigat cursa: a ajuns primul.” Ce înseamnă „a câștigat”?",
+   "a fost învingător",
+   [
+    "a pierdut",
+    "a căzut pe pista de alergare",
+    "a renunțat"
+   ],
+   "Primul care ajunge câștigă.",
+   "🏆"
+  ],
+  [
+   "„Fluturele zbura din floare în floare.” Ce înseamnă „zbura”?",
+   "se mișca prin aer",
+   [
+    "se târa pe jos",
+    "înota în apă",
+    "dormea"
+   ],
+   "Fluturii zboară cu aripile.",
+   "🦋"
+  ],
+  [
+   "„Sacul era greu: abia îl ridica tata.” Ce înseamnă greu?",
+   "care cântărește mult",
+   [
+    "care cântărește puțin",
+    "foarte colorat",
+    "foarte mic"
+   ],
+   "Dacă abia îl ridici, e greu.",
+   "🎒"
+  ],
+  [
+   "„Pe masă era un coș cu nuci, mere și struguri.” Ce era în coș?",
+   "fructe",
+   [
+    "jucării",
+    "haine",
+    "cărți"
+   ],
+   "Nucile, merele și strugurii sunt fructe.",
+   "🧺"
+  ],
+  [
+   "„Băiețelul s-a speriat de tunet și a fugit la mama.” Ce înseamnă „s-a speriat”?",
+   "s-a temut",
+   [
+    "s-a bucurat",
+    "s-a plictisit",
+    "s-a supărat pe cineva"
+   ],
+   "Fugim la mama când ne e frică.",
+   "⛈️"
+  ]
+ ],
+ "normal": [
+  [
+   "„Afară bate vântul.” Ce cuvânt poate înlocui „bate” fără să schimbe înțelesul?",
+   "suflă",
+   [
+    "lovește",
+    "învinge",
+    "bătăuș"
+   ],
+   "Vântul bate, adică suflă.",
+   "🌬️"
+  ],
+  [
+   "„Echipa noastră a bătut echipa vecinilor.” Ce înseamnă aici „a bătut”?",
+   "a învins",
+   [
+    "a lovit",
+    "a sunat",
+    "a suflat"
+   ],
+   "În sport, a bate înseamnă a învinge.",
+   "⚽"
+  ],
+  [
+   "„Inima îmi bătea tare de emoție.” Ce înseamnă aici „bătea”?",
+   "pulsa",
+   [
+    "lovea pe cineva",
+    "învingea",
+    "suna ora"
+   ],
+   "Inima bate, adică pulsează.",
+   "❤️"
+  ],
+  [
+   "„Bunica bate covorul în curte.” Ce înseamnă aici „bate”?",
+   "scutură de praf lovind",
+   [
+    "învinge la un joc de fotbal",
+    "sună la ușă",
+    "suflă tare"
+   ],
+   "Covorul se curăță lovindu-l.",
+   "🧹"
+  ],
+  [
+   "„Cineva bate la ușă.” Ce înseamnă aici „bate”?",
+   "ciocănește",
+   [
+    "suflă tare",
+    "învinge",
+    "pulsează repede"
+   ],
+   "La ușă batem, adică ciocănim.",
+   "🚪"
+  ],
+  [
+   "În care propoziție „a prins” înseamnă „s-a îmbolnăvit”?",
+   "Bunica a prins o răceală.",
+   [
+    "Radu a prins mingea din zbor.",
+    "Am prins trenul.",
+    "Mama a prins rufele."
+   ],
+   "Răceala este o boală.",
+   "🤧"
+  ],
+  [
+   "În care propoziție „a prins” înseamnă „a apucat”?",
+   "Portarul a prins mingea.",
+   [
+    "Am prins autobuzul de ora opt.",
+    "Tata a prins gripa.",
+    "A prins un loc bun."
+   ],
+   "Portarul a apucat mingea cu mâinile.",
+   "🧤"
+  ],
+  [
+   "„Pisica a prins un șoarece.” Ce înseamnă aici „a prins”?",
+   "l-a apucat",
+   [
+    "s-a îmbolnăvit",
+    "a ajuns la timp",
+    "l-a agățat"
+   ],
+   "Pisica l-a apucat cu ghearele.",
+   "🐈"
+  ],
+  [
+   "„Puiul de pisică doarme ghemuit.” Ce înseamnă ghemuit?",
+   "strâns ca un ghem",
+   [
+    "întins pe spate",
+    "în picioare",
+    "lângă câine"
+   ],
+   "Ghemuit vine de la ghem: strâns, rotund.",
+   "🧶"
+  ],
+  [
+   "„Trandafirul era ofilit, cu petalele căzute.” Ce înseamnă ofilit?",
+   "veștejit",
+   [
+    "înflorit",
+    "proaspăt",
+    "înalt"
+   ],
+   "Petalele căzute arată o floare veștejită.",
+   "🥀"
+  ],
+  [
+   "„Ploaia măruntă, adică ploaia cu picături mici, a ținut toată ziua.” Ce înseamnă „măruntă”?",
+   "cu picături mici",
+   [
+    "foarte rece",
+    "foarte puternică",
+    "cu grindină"
+   ],
+   "După „adică” e explicația.",
+   "🌦️"
+  ],
+  [
+   "„Copiii s-au adăpostit sub șopron, un acoperiș fără pereți.” Ce este șopronul?",
+   "un acoperiș fără pereți",
+   [
+    "o cameră încălzită cu sobă",
+    "un pod de lemn",
+    "o fântână veche"
+   ],
+   "Textul explică chiar după virgulă.",
+   "🏚️"
+  ],
+  [
+   "„Spre deosebire de fratele lui, care era zgârcit, Dan era darnic.” Ce înseamnă darnic?",
+   "care dă cu plăcere",
+   [
+    "care păstrează tot",
+    "care e supărat",
+    "care e foarte mic"
+   ],
+   "Darnic este opusul lui zgârcit.",
+   "🎁"
+  ],
+  [
+   "„Nu era timid, ci îndrăzneț: vorbea cu oricine.” Ce înseamnă îndrăzneț?",
+   "curajos",
+   [
+    "rușinos",
+    "liniștit",
+    "fricos"
+   ],
+   "Îndrăzneț e opusul lui timid.",
+   "🙋"
+  ],
+  [
+   "„Apa nu era tulbure, ci limpede: vedeam pietrele de pe fund.” Ce înseamnă limpede?",
+   "curată, clară",
+   [
+    "murdară și plină de noroi",
+    "adâncă",
+    "rece"
+   ],
+   "Dacă vezi pietrele, apa e limpede.",
+   "💧"
+  ],
+  [
+   "„Bunica are multe păsări: găini, rațe, gâște.” Ce cuvânt e explicat prin exemple?",
+   "păsări",
+   [
+    "bunica",
+    "multe",
+    "rațe"
+   ],
+   "Găinile, rațele, gâștele sunt exemple de păsări.",
+   "🦆"
+  ],
+  [
+   "„Am cumpărat legume: morcovi, ceapă și cartofi.” Ce ne ajută să înțelegem cuvântul „legume”?",
+   "exemplele date",
+   [
+    "numele magazinului",
+    "prețul lor",
+    "culoarea lor"
+   ],
+   "Exemplele ne arată ce sunt legumele.",
+   "🥕"
+  ],
+  [
+   "Cum aflăm cel mai repede sensul unui cuvânt nou, în timp ce citim?",
+   "căutăm indicii în propoziție",
+   [
+    "sărim peste pagina aceea întreagă",
+    "închidem cartea",
+    "citim alt text"
+   ],
+   "Cuvintele din jur ne dau indicii.",
+   "🕵️"
+  ],
+  [
+   "Ce facem dacă indiciile din text nu ne ajung?",
+   "căutăm cuvântul în dicționar",
+   [
+    "ghicim la întâmplare un înțeles",
+    "sărim tot capitolul",
+    "nu mai citim"
+   ],
+   "Dicționarul ne explică sigur sensul.",
+   "📖"
+  ],
+  [
+   "Ce cuvânt vine primul în dicționar?",
+   "albină",
+   [
+    "casă",
+    "minge",
+    "zebră"
+   ],
+   "„A” este prima literă din alfabet.",
+   "🐝"
+  ],
+  [
+   "Ce cuvânt vine ultimul în dicționar?",
+   "vulpe",
+   [
+    "arici",
+    "fluture",
+    "munte"
+   ],
+   "„V” este după a, f, m în alfabet.",
+   "🦊"
+  ],
+  [
+   "Care este ordinea alfabetică corectă?",
+   "arici, cal, lup",
+   [
+    "cal, arici, lup",
+    "lup, cal, arici",
+    "arici, lup, cal"
+   ],
+   "a, c, l: ordinea literelor din alfabet.",
+   "🔤"
+  ],
+  [
+   "„Fata a cules o tufă de bujori.” Ce sunt bujorii?",
+   "flori",
+   [
+    "fructe",
+    "păsări",
+    "jucării"
+   ],
+   "Culegem flori dintr-o tufă.",
+   "🌸"
+  ],
+  [
+   "„Moș Ion a înhămat calul la căruță.” Ce înseamnă „a înhămat”?",
+   "l-a legat de căruță",
+   [
+    "l-a hrănit cu ovăz",
+    "l-a vândut",
+    "l-a spălat"
+   ],
+   "Calul înhămat trage căruța.",
+   "🐴"
+  ],
+  [
+   "„Ploaia torențială a inundat străzile.” Ce înseamnă torențială?",
+   "foarte puternică",
+   [
+    "foarte slabă",
+    "foarte scurtă",
+    "foarte caldă"
+   ],
+   "Ploaia care inundă străzile e foarte puternică.",
+   "🌧️"
+  ],
+  [
+   "„Cerul era senin, fără niciun nor.” Ce înseamnă senin?",
+   "fără nori",
+   [
+    "plin de nori",
+    "întunecat",
+    "ploios"
+   ],
+   "Textul explică: fără niciun nor.",
+   "🌤️"
+  ],
+  [
+   "„Ciupercile cresc în locuri umede, adică ude puțin.” Ce înseamnă umede?",
+   "ude puțin",
+   [
+    "foarte uscate",
+    "foarte calde",
+    "luminoase"
+   ],
+   "După „adică” vine explicația.",
+   "🍄"
+  ],
+  [
+   "„Gâsca sâsâia la oricine intra în curte.” De ce sâsâia gâsca?",
+   "ca să-i sperie pe străini",
+   [
+    "pentru că îi era foame",
+    "ca să cânte",
+    "pentru că dormea"
+   ],
+   "Gâsca sâsâie ca să se apere.",
+   "🪿"
+  ],
+  [
+   "„Lili a privit pe geam cu nerăbdare: aștepta musafirii.” Ce înseamnă nerăbdare?",
+   "dorința ca ceva să vină repede",
+   [
+    "supărarea pe cineva drag",
+    "frica de întuneric",
+    "oboseala de după o zi lungă de joacă"
+   ],
+   "Când aștepți ceva cu drag, ești nerăbdător.",
+   "🪟"
+  ],
+  [
+   "„Robert s-a lăudat că el e cel mai bun la toate.” Ce înseamnă „s-a lăudat”?",
+   "a spus despre sine că e grozav",
+   [
+    "a mulțumit cuiva pentru un ajutor primit",
+    "a cerut iertare",
+    "a plâns de rușine"
+   ],
+   "A te lăuda înseamnă a vorbi frumos despre tine.",
+   "🗣️"
+  ],
+  [
+   "„Pe pajiște pășteau oile.” Ce este o pajiște?",
+   "un loc acoperit cu iarbă",
+   [
+    "o pădure deasă de brazi bătrâni",
+    "un lac mic",
+    "un deal de piatră"
+   ],
+   "Oile pasc iarbă pe pajiște.",
+   "🌿"
+  ],
+  [
+   "„Mama a împăturit hainele și le-a pus în dulap.” Ce înseamnă „a împăturit”?",
+   "le-a îndoit frumos",
+   [
+    "le-a spălat cu apă și săpun",
+    "le-a rupt",
+    "le-a călcat"
+   ],
+   "Hainele împăturite sunt îndoite frumos.",
+   "👚"
+  ],
+  [
+   "„Corina a fost mândră de nota ei bună.” Ce înseamnă mândră?",
+   "mulțumită de sine",
+   [
+    "supărată pe toți",
+    "rușinată",
+    "speriată"
+   ],
+   "Ești mândru când ai reușit ceva.",
+   "😊"
+  ],
+  [
+   "„Ana a fost generoasă: și-a împărțit prăjitura cu toți colegii.” Ce înseamnă generoasă?",
+   "darnică",
+   [
+    "lacomă",
+    "zgârcită",
+    "supărată"
+   ],
+   "Cine împarte cu alții este darnic, generos.",
+   "🍰"
+  ],
+  [
+   "„Câinele a lătrat până a răgușit.” Ce înseamnă „a răgușit”?",
+   "i-a slăbit vocea",
+   [
+    "a adormit",
+    "a fugit",
+    "s-a îngrășat"
+   ],
+   "Când strigi mult, vocea se răgușește.",
+   "🐕"
+  ],
+  [
+   "„Peste sat s-a lăsat o ceață deasă: nu vedeai la doi pași.” Ce este ceața?",
+   "nori joși prin care nu vezi bine",
+   [
+    "ploaie cu grindină care cade repede",
+    "vânt puternic",
+    "un soare arzător"
+   ],
+   "Prin ceață nu vezi la doi pași.",
+   "🌫️"
+  ],
+  [
+   "„Pădurea era tăcută: nu se auzea nicio pasăre.” Ce înseamnă tăcută?",
+   "liniștită",
+   [
+    "gălăgioasă",
+    "luminoasă",
+    "înaltă"
+   ],
+   "Unde nu se aude nimic, e liniște.",
+   "🌲"
+  ],
+  [
+   "„Mircea a dat un răspuns greșit, nu corect.” Care cuvânt e opusul lui „greșit”?",
+   "corect",
+   [
+    "greu",
+    "răspuns",
+    "Mircea"
+   ],
+   "Textul spune: greșit, nu corect.",
+   "❌"
+  ],
+  [
+   "„Bătrânul mergea agale, nu se grăbea deloc.” Ce înseamnă agale?",
+   "încet, fără grabă",
+   [
+    "foarte repede",
+    "în fugă",
+    "șchiopătând"
+   ],
+   "Textul spune: nu se grăbea deloc.",
+   "🚶"
+  ],
+  [
+   "„Ninsoarea a acoperit satul cu un covor alb.” Ce este „covorul alb”?",
+   "zăpada",
+   [
+    "un preș nou",
+    "norii",
+    "laptele"
+   ],
+   "Ninsoarea lasă zăpadă albă peste tot.",
+   "❄️"
+  ],
+  [
+   "„Elena a primit un ghiozdan nou, de școală.” Ce înseamnă „de școală” aici?",
+   "pentru a merge la școală",
+   [
+    "cumpărat de la școală",
+    "făcut de elevi",
+    "vechi"
+   ],
+   "Ghiozdanul de școală îl folosim la școală.",
+   "🎒"
+  ],
+  [
+   "Cum verificăm că am înțeles bine un cuvânt nou?",
+   "îl folosim într-o propoziție a noastră",
+   [
+    "îl scriem de zece ori în caiet",
+    "îl uităm repede",
+    "îl citim invers, de la coadă la cap"
+   ],
+   "Folosindu-l, vedem dacă îl înțelegem.",
+   "✍️"
+  ],
+  [
+   "Care propoziție folosește corect cuvântul „strachină”?",
+   "Bunicul mi-a pus supa în strachină.",
+   [
+    "Am urcat pe strachină în copac.",
+    "Strachina a lătrat la poștaș.",
+    "Am îmbrăcat o strachină nouă."
+   ],
+   "Strachina e o farfurie adâncă.",
+   "🥣"
+  ],
+  [
+   "Care propoziție folosește corect cuvântul „istovit”?",
+   "După meci, eram istovit.",
+   [
+    "Ceaiul era istovit și dulce.",
+    "Am pictat un istovit.",
+    "Pisica a istovit laptele."
+   ],
+   "Istovit înseamnă foarte obosit.",
+   "😩"
+  ],
+  [
+   "„Ceasul deșteptător a sunat la ora șapte.” Ce face un ceas deșteptător?",
+   "ne trezește",
+   [
+    "ne adoarme",
+    "ne spală",
+    "ne hrănește"
+   ],
+   "A deștepta înseamnă a trezi.",
+   "⏰"
+  ],
+  [
+   "„Bunica toarce lâna la furcă.” Ce face bunica?",
+   "face fir din lână",
+   [
+    "spală oile",
+    "coase o haină",
+    "tunde oile"
+   ],
+   "A toarce înseamnă a face fir.",
+   "🧶"
+  ],
+  [
+   "„Toți vecinii au venit la clacă să-l ajute pe moș Vasile.” Ce înseamnă clacă?",
+   "muncă făcută împreună, ca ajutor",
+   [
+    "o petrecere cu dans și cântece populare",
+    "o ceartă mare",
+    "un concurs de cântece"
+   ],
+   "Vecinii au venit să-l ajute.",
+   "🤝"
+  ],
+  [
+   "Adevărat sau fals? În propoziția „Vântul bate”, „bate” înseamnă „lovește pe cineva”.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Aici „bate” înseamnă „suflă”.",
+   "🌬️"
+  ],
+  [
+   "Adevărat sau fals? Cuvintele opuse din propoziție ne pot ajuta să înțelegem un cuvânt nou.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "De exemplu: „nu era timid, ci îndrăzneț”.",
+   "✅"
+  ],
+  [
+   "Adevărat sau fals? În dicționar, cuvântul „cireașă” vine înaintea cuvântului „banană”.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "„B” este înaintea lui „c” în alfabet.",
+   "🔤"
+  ],
+  [
+   "Adevărat sau fals? Exemplele dintr-o propoziție ne pot arăta sensul unui cuvânt.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "„Legume: morcovi, ceapă” ne arată ce sunt legumele.",
+   "✅"
+  ],
+  [
+   "„Ilinca a rămas fără glas de uimire.” Ce înseamnă „uimire”?",
+   "mirare mare",
+   [
+    "somn adânc",
+    "foame mare",
+    "frică de câini"
+   ],
+   "Rămâi fără glas când ești foarte mirat.",
+   "😮"
+  ],
+  [
+   "„Copiii au plantat puieți de stejar.” Ce sunt puieții?",
+   "copaci tineri, mici",
+   [
+    "pui de găină abia ieșiți din ou",
+    "frunze uscate",
+    "ghinde coapte"
+   ],
+   "Se plantează copăcei tineri.",
+   "🌱"
+  ],
+  [
+   "„Ploaia a încetat, iar soarele a ieșit dintre nori.” Ce înseamnă „a încetat”?",
+   "s-a oprit",
+   [
+    "a început",
+    "s-a întețit",
+    "a înghețat"
+   ],
+   "Soarele iese când ploaia se oprește.",
+   "🌈"
+  ],
+  [
+   "„Sora mea mai mică e ageră: învață repede orice joc.” Ce înseamnă ageră?",
+   "isteață",
+   [
+    "leneșă",
+    "neatentă",
+    "obosită"
+   ],
+   "Cine învață repede e isteț, ager.",
+   "🧠"
+  ]
+ ],
+ "greu": [
+  [
+   "„Ceasul din turn a bătut de douăsprezece ori.” În care altă propoziție „a bate” are același sens?",
+   "Clopotul bate de ziua satului.",
+   [
+    "Echipa noastră a bătut-o pe a lor.",
+    "Vântul bate dinspre munte.",
+    "Bunica bate covorul."
+   ],
+   "Ceasul și clopotul bat, adică sună.",
+   "🔔"
+  ],
+  [
+   "În care propoziție „a prinde” înseamnă „a ajunge la timp”?",
+   "Abia am prins ultimul autobuz.",
+   [
+    "Pisica a prins vrabia.",
+    "Vara, bradul a prins rădăcini.",
+    "Ioana a prins o gripă urâtă."
+   ],
+   "Ai ajuns la autobuz înainte să plece.",
+   "🚌"
+  ],
+  [
+   "„Puiul a prins putere și a zburat.” Ce înseamnă aici „a prins putere”?",
+   "a devenit mai puternic",
+   [
+    "a apucat ceva greu în cioc",
+    "s-a îmbolnăvit",
+    "a ajuns la timp"
+   ],
+   "„A prinde putere” înseamnă a se întări.",
+   "🐦"
+  ],
+  [
+   "„Pomul a prins rădăcini în grădină.” Ce înseamnă aici?",
+   "a început să crească acolo",
+   [
+    "a fost tăiat de pădurar",
+    "s-a uscat de tot în vară",
+    "a fost mutat"
+   ],
+   "Rădăcinile îl fac să crească pe loc.",
+   "🌳"
+  ],
+  [
+   "„Copilul s-a ascuns sub plapumă, căci îi era frig.” Ce este plapuma?",
+   "o pătură groasă de pat",
+   [
+    "o haină groasă de iarnă",
+    "o căciulă de lână",
+    "o pernă mică"
+   ],
+   "Ne încălzim sub plapumă în pat.",
+   "🛏️"
+  ],
+  [
+   "„Era o zi mohorâtă: cerul era cenușiu și nimeni nu zâmbea.” Ce înseamnă mohorâtă?",
+   "tristă și întunecată",
+   [
+    "însorită și veselă",
+    "foarte caldă",
+    "plină de culori"
+   ],
+   "Cerul cenușiu și lipsa zâmbetelor sunt indicii.",
+   "🌥️"
+  ],
+  [
+   "„Ursul era hămesit, așa că a mâncat toată mierea din stup.” Ce cuvânt are același sens cu hămesit?",
+   "flămând",
+   [
+    "obosit",
+    "supărat",
+    "curajos"
+   ],
+   "A mâncat tot, deci era foarte flămând.",
+   "🐻"
+  ],
+  [
+   "Ce cuvânt are aproape același sens cu „istovit”?",
+   "sleit de puteri",
+   [
+    "plin de energie",
+    "bine dispus",
+    "odihnit"
+   ],
+   "Istovit înseamnă foarte obosit.",
+   "😴"
+  ],
+  [
+   "„Ea nu era zgârcită, ci darnică.” Ce cuvânt e explicat prin opusul lui?",
+   "darnică",
+   [
+    "zgârcită",
+    "nu",
+    "ea"
+   ],
+   "Darnică înseamnă opusul lui zgârcită.",
+   "🎁"
+  ],
+  [
+   "„Spre deosebire de Ana, care era guralivă, Maria era tăcută.” Ce înseamnă guralivă?",
+   "care vorbește mult",
+   [
+    "care tace mereu",
+    "care cântă frumos",
+    "care e foarte înaltă"
+   ],
+   "Guraliv e opusul lui tăcut.",
+   "🗣️"
+  ],
+  [
+   "„Ion nu era un elev neatent, ci unul sârguincios.” Ce înseamnă sârguincios?",
+   "care învață cu grijă și efort",
+   [
+    "care chiulește des",
+    "care e foarte înalt",
+    "care vorbește neîncetat în ore"
+   ],
+   "Sârguincios e opusul lui neatent.",
+   "📚"
+  ],
+  [
+   "„Bunicul mi-a dat un sfat înțelept: «Gândește înainte să vorbești.»” Ce înseamnă înțelept?",
+   "plin de minte, bun de urmat",
+   [
+    "glumeț și fără rost",
+    "foarte scurt",
+    "spus în grabă"
+   ],
+   "Un sfat înțelept e un sfat bun.",
+   "🧓"
+  ],
+  [
+   "„Ana a ezitat la răspuns: nu știa dacă să spună «da» sau «nu».” Ce înseamnă „a ezitat”?",
+   "a șovăit",
+   [
+    "a strigat",
+    "a râs",
+    "a fugit"
+   ],
+   "Nu știa ce să aleagă, deci a șovăit.",
+   "🤔"
+  ],
+  [
+   "„Băiatul a descifrat mesajul secret, adică a reușit să-l citească.” Ce înseamnă „a descifrat”?",
+   "a reușit să-l citească",
+   [
+    "l-a rupt în bucăți mici",
+    "l-a scris din nou",
+    "l-a ascuns în bancă"
+   ],
+   "După „adică” scrie explicația.",
+   "🗝️"
+  ],
+  [
+   "„Vulpea a dat târcoale cotețului toată noaptea.” Ce înseamnă „a dat târcoale”?",
+   "s-a învârtit pe lângă el",
+   [
+    "a intrat și a furat",
+    "a dormit lângă el",
+    "a reparat gardul"
+   ],
+   "A da târcoale înseamnă a se învârti în jur.",
+   "🦊"
+  ],
+  [
+   "„Spre seară, cerul s-a înnorat și a început să tune.” Ce înseamnă „s-a înnorat”?",
+   "s-a acoperit cu nori",
+   [
+    "s-a luminat brusc",
+    "s-a înroșit de la apus",
+    "s-a înstelat"
+   ],
+   "Înnorat vine de la nor.",
+   "☁️"
+  ],
+  [
+   "Ce cuvânt e format din „nor”, la fel cum „îngălbenit” e format din „galben”?",
+   "înnorat",
+   [
+    "norocos",
+    "nordic",
+    "normal"
+   ],
+   "Înnorat = acoperit cu nori.",
+   "☁️"
+  ],
+  [
+   "„Mama a pregătit o mâncare gustoasă.” Ce înseamnă gustoasă?",
+   "care are gust bun",
+   [
+    "care e foarte sărată",
+    "care e rece",
+    "care s-a ars"
+   ],
+   "Gustos înseamnă cu gust bun.",
+   "🍲"
+  ],
+  [
+   "În ce ordine vin cuvintele în dicționar: „mamă”, „lac”, „nucă”, „munte”?",
+   "lac, mamă, munte, nucă",
+   [
+    "mamă, munte, lac, nucă",
+    "lac, munte, mamă, nucă",
+    "nucă, munte, mamă, lac"
+   ],
+   "L, apoi „ma”, „mu”, apoi n.",
+   "🔤"
+  ],
+  [
+   "Ce cuvânt vine în dicționar între „pădure” și „pește”?",
+   "pătrat",
+   [
+    "pom",
+    "ploaie",
+    "arici"
+   ],
+   "„pă” e după „pă-d” și înainte de „pe”: pătrat.",
+   "🔤"
+  ],
+  [
+   "Care cuvânt vine primul în dicționar?",
+   "casă",
+   [
+    "cireș",
+    "cântec",
+    "copil"
+   ],
+   "La „c”, ne uităm la a doua literă: a, â, i, o.",
+   "🔤"
+  ],
+  [
+   "În dicționar scrie: „STRĂBUN – bunicul bunicilor noștri”. Ce înseamnă „străbun”?",
+   "un înaintaș din vechime",
+   [
+    "un vecin de-al nostru de pe stradă",
+    "un frate mai mare",
+    "un unchi îndepărtat"
+   ],
+   "Bunicul bunicilor a trăit demult.",
+   "👴"
+  ],
+  [
+   "„Ilie a privit lung, cu ochii mari, ca un copil uimit.” Ce cuvânt poate înlocui „uimit”?",
+   "mirat",
+   [
+    "adormit",
+    "supărat",
+    "plictisit"
+   ],
+   "Ochii mari arată mirarea.",
+   "😲"
+  ],
+  [
+   "„Mă doare capul de atâta zarvă!” Ce înseamnă zarvă?",
+   "gălăgie mare",
+   [
+    "lumină puternică",
+    "frig mare",
+    "ploaie deasă"
+   ],
+   "De la zgomot te doare capul.",
+   "📢"
+  ],
+  [
+   "„Grădina era îngrijită: florile erau udate și buruienile smulse.” Ce înseamnă îngrijită?",
+   "ținută în ordine",
+   [
+    "părăsită",
+    "uscată",
+    "neîngrădită"
+   ],
+   "Florile udate și buruienile smulse arată grijă.",
+   "🌷"
+  ],
+  [
+   "În care propoziție „lin” este folosit corect?",
+   "Barca plutea lin pe lac.",
+   [
+    "Lin mi-a dat un măr.",
+    "Am mâncat un lin cu brânză.",
+    "Lin a lătrat la poartă."
+   ],
+   "Lin înseamnă încet, fără zguduituri.",
+   "🚣"
+  ],
+  [
+   "„A pus cartea pe raft.” și „A pus mâna pe un măr.” Are „a pus” același sens?",
+   "da, înseamnă a așeza",
+   [
+    "nu, al doilea înseamnă a ascunde",
+    "nu, primul înseamnă a scrie",
+    "nu, al doilea înseamnă a mânca"
+   ],
+   "În ambele propoziții, a pus = a așezat.",
+   "📚"
+  ],
+  [
+   "„Vara, Ana se scaldă în râu.” Ce înseamnă „se scaldă”?",
+   "face baie, înoată",
+   [
+    "se uită la râu",
+    "prinde pești",
+    "se plimbă cu barca"
+   ],
+   "A se scălda înseamnă a face baie în apă.",
+   "🏊"
+  ],
+  [
+   "„Afară e un ger cumplit: îngheață și apa din găleată.” Ce înseamnă ger?",
+   "frig foarte mare",
+   [
+    "căldură mare de vară",
+    "vânt cald",
+    "ploaie slabă"
+   ],
+   "Dacă îngheață apa, e foarte frig.",
+   "🥶"
+  ],
+  [
+   "„Moș Toma era un om cumsecade: îi ajuta pe toți.” Ce înseamnă cumsecade?",
+   "bun și cinstit",
+   [
+    "rău și certăreț",
+    "bogat și zgârcit",
+    "bătrân și bolnav"
+   ],
+   "Cine îi ajută pe toți e un om bun.",
+   "🧓"
+  ],
+  [
+   "„Dintr-odată, ușa s-a deschis.” Ce înseamnă „dintr-odată”?",
+   "brusc, pe neașteptate",
+   [
+    "foarte încet",
+    "de mai multe ori",
+    "după mult timp"
+   ],
+   "Dintr-odată = pe neașteptate.",
+   "🚪"
+  ],
+  [
+   "„Seara, satul era cufundat în liniște.” Ce înseamnă „cufundat în liniște”?",
+   "foarte liniștit",
+   [
+    "plin de zgomot",
+    "acoperit cu apă",
+    "luminat puternic"
+   ],
+   "E ca și cum liniștea l-ar acoperi tot.",
+   "🌙"
+  ],
+  [
+   "„Pălăria i-a zburat din cap.” Ce înseamnă aici „a zburat”?",
+   "a fost luată de vânt",
+   [
+    "a prins aripi",
+    "s-a rupt",
+    "a căzut în apa din găleată"
+   ],
+   "Pălăria nu are aripi, o duce vântul.",
+   "👒"
+  ],
+  [
+   "Ce înseamnă „a avea mâini de aur”?",
+   "a fi foarte priceput",
+   [
+    "a purta inele de aur",
+    "a fi foarte bogat",
+    "a avea mâinile galbene"
+   ],
+   "E o expresie: cine face lucruri frumoase cu mâinile.",
+   "🛠️"
+  ],
+  [
+   "Ce înseamnă „a fi cu capul în nori”?",
+   "a fi neatent, visător",
+   [
+    "a fi foarte înalt",
+    "a zbura cu avionul",
+    "a urca pe munte"
+   ],
+   "Expresia arată că ești cu gândul în altă parte.",
+   "☁️"
+  ],
+  [
+   "Ce înseamnă „a tăia frunză la câini”?",
+   "a pierde vremea",
+   [
+    "a lucra în grădină",
+    "a hrăni câinii",
+    "a tunde gardul viu"
+   ],
+   "E o expresie despre cel care nu face nimic util.",
+   "🐕"
+  ],
+  [
+   "„Radu a tras un pui de somn după prânz.” Ce a făcut Radu?",
+   "a dormit puțin",
+   [
+    "a tras de un pui",
+    "a hrănit puii",
+    "a alergat"
+   ],
+   "„Pui de somn” = somn scurt.",
+   "😴"
+  ],
+  [
+   "„Copilul plângea în hohote.” Cum plângea?",
+   "foarte tare",
+   [
+    "foarte încet",
+    "în glumă",
+    "fără lacrimi"
+   ],
+   "„În hohote” înseamnă tare, cu suspine.",
+   "😭"
+  ],
+  [
+   "Care pereche are cuvinte cu sens asemănător?",
+   "vesel – bucuros",
+   [
+    "vesel – trist",
+    "mare – mic",
+    "cald – rece"
+   ],
+   "Vesel și bucuros înseamnă cam același lucru.",
+   "😄"
+  ],
+  [
+   "Care pereche are cuvinte cu sens opus?",
+   "harnic – leneș",
+   [
+    "harnic – muncitor",
+    "mic – mititel",
+    "frumos – arătos"
+   ],
+   "Harnic și leneș sunt opuse.",
+   "↔️"
+  ],
+  [
+   "„Mama s-a bucurat nespus de mult de cadou.” Ce înseamnă „nespus de mult”?",
+   "foarte, foarte mult",
+   [
+    "deloc",
+    "puțin",
+    "fără să vorbească"
+   ],
+   "Nespus = atât de mult încât nu se poate spune.",
+   "🎁"
+  ],
+  [
+   "„Andrei a dat un examen și a reușit.” Ce înseamnă aici „a dat un examen”?",
+   "a susținut o probă",
+   [
+    "a oferit cadou o hârtie",
+    "a aruncat un caiet",
+    "a pierdut un test"
+   ],
+   "„A da un examen” = a fi verificat.",
+   "📝"
+  ],
+  [
+   "În care propoziție „broasca” înseamnă încuietoarea ușii?",
+   "Cheia s-a blocat în broasca ușii.",
+   [
+    "Broasca a sărit în lac.",
+    "Broasca orăcăie seara.",
+    "Am văzut o broască verde."
+   ],
+   "Ușa și cheia sunt indicii.",
+   "🔑"
+  ],
+  [
+   "În care propoziție „lacul” înseamnă vopseaua lucioasă?",
+   "Tata a dat cu lac pe masa de lemn.",
+   [
+    "Ne-am scăldat în lac.",
+    "Lacul era înghețat bocnă iarna trecută.",
+    "Lebedele înotau pe lac."
+   ],
+   "Cu lac se vopsește lemnul ca să lucească.",
+   "🪵"
+  ],
+  [
+   "În care propoziție „toc” înseamnă cutia pentru creioane?",
+   "Și-a pus creioanele în toc.",
+   [
+    "Pantoful are un toc înalt.",
+    "Ușa are tocul strâmb.",
+    "Tocul ușii e alb."
+   ],
+   "Creioanele sunt indiciul.",
+   "✏️"
+  ],
+  [
+   "„Cocoșul a cântat în zori.” Ce înseamnă „în zori”?",
+   "dimineața devreme",
+   [
+    "la prânz",
+    "seara târziu",
+    "la miezul nopții"
+   ],
+   "Cocoșul cântă când se luminează.",
+   "🐓"
+  ],
+  [
+   "„Ilinca a aflat vestea și s-a întristat.” Ce înseamnă „s-a întristat”?",
+   "a devenit tristă",
+   [
+    "s-a bucurat",
+    "s-a speriat de tot",
+    "a adormit"
+   ],
+   "Întristat vine de la trist.",
+   "😔"
+  ],
+  [
+   "„Am citit un cuvânt nou: «a zburda». Mieii zburdau pe pajiște.” Ce făceau mieii?",
+   "săreau veseli",
+   [
+    "dormeau la umbră",
+    "pășteau liniștiți",
+    "behăiau de frică"
+   ],
+   "Mieii care zburdă sar și se joacă.",
+   "🐑"
+  ],
+  [
+   "Care este cel mai bun pas, după ce aflăm sensul unui cuvânt nou?",
+   "îl folosim într-o propoziție nouă",
+   [
+    "îl tăiem din carte",
+    "îl uităm",
+    "îl scriem cu roșu în caiet, de multe ori"
+   ],
+   "Așa îl ținem minte.",
+   "✍️"
+  ],
+  [
+   "Adevărat sau fals? „A bate vântul” și „a bate covorul” au același înțeles al lui „a bate”.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Vântul suflă, covorul îl lovim ca să-l curățăm.",
+   "↔️"
+  ],
+  [
+   "Adevărat sau fals? Dacă textul spune „x, adică y”, atunci y explică ce înseamnă x.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "După „adică” vine explicația.",
+   "✅"
+  ],
+  [
+   "Adevărat sau fals? În dicționar, „pară” vine înaintea lui „măr”.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "„M” este înaintea lui „p” în alfabet.",
+   "🔤"
+  ],
+  [
+   "Adevărat sau fals? Un cuvânt nou îl înțelegem mai bine dacă ne gândim la tot mesajul.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Mesajul întreg ne dă indicii.",
+   "✅"
+  ],
+  [
+   "„Ciorba era cam searbădă, fără sare.” Ce înseamnă searbădă?",
+   "fără gust",
+   [
+    "foarte picantă",
+    "foarte dulce",
+    "prea fierbinte"
+   ],
+   "Fără sare, mâncarea nu are gust.",
+   "🥄"
+  ],
+  [
+   "„Toți copiii s-au strâns roată în jurul povestitorului.” Cum s-au așezat copiii?",
+   "în cerc",
+   [
+    "în linie dreaptă",
+    "unul după altul",
+    "departe de el"
+   ],
+   "„Roată” arată forma de cerc.",
+   "⭕"
+  ]
+ ]
+}

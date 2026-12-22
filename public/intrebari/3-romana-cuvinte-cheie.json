@@ -1,0 +1,1803 @@
+{
+ "id": "3-romana-cuvinte-cheie",
+ "titlu": "Cuvintele-cheie ale unui text",
+ "clasa": 3,
+ "materie": "romana",
+ "usor": [
+  [
+   "Ce sunt cuvintele-cheie ale unui text?",
+   "cele mai importante cuvinte",
+   [
+    "cele mai lungi cuvinte din text",
+    "primele cuvinte din text",
+    "cuvintele scrise cu litere mari"
+   ],
+   "Fără ele textul nu se înțelege.",
+   "🔑"
+  ],
+  [
+   "„Veverița trăiește în pădure.” Care este cuvânt-cheie?",
+   "veverița",
+   [
+    "în",
+    "trăiește în",
+    "și"
+   ],
+   "Textul e despre veveriță.",
+   "🐿️"
+  ],
+  [
+   "„Toamna adună alune și ghinde.” Care cuvânt NU este cuvânt-cheie?",
+   "și",
+   [
+    "alune",
+    "adună",
+    "ghinde"
+   ],
+   "Cuvintele mici de legătură nu sunt cheie.",
+   "🌰"
+  ],
+  [
+   "„Albina culege nectar din flori.” Care este cuvânt-cheie?",
+   "nectar",
+   [
+    "din",
+    "pe",
+    "dintre"
+   ],
+   "Nectarul e lucrul important cules de albină.",
+   "🐝"
+  ],
+  [
+   "„Ploaia udă câmpul și grădina.” Care NU este cuvânt-cheie?",
+   "și",
+   [
+    "ploaia",
+    "câmpul",
+    "grădina"
+   ],
+   "„Și” doar leagă cuvintele.",
+   "🌧️"
+  ],
+  [
+   "„Ursul doarme toată iarna în bârlog.” Ce cuvânt-cheie arată locul?",
+   "bârlog",
+   [
+    "iarna",
+    "toată",
+    "doarme"
+   ],
+   "Bârlogul este locul unde doarme ursul.",
+   "🐻"
+  ],
+  [
+   "„Ursul doarme toată iarna în bârlog.” Ce cuvânt-cheie arată timpul?",
+   "iarna",
+   [
+    "bârlog",
+    "ursul",
+    "toată"
+   ],
+   "Iarna răspunde la întrebarea „Când?”.",
+   "❄️"
+  ],
+  [
+   "„Ursul doarme toată iarna în bârlog.” Ce cuvânt-cheie arată ce face ursul?",
+   "doarme",
+   [
+    "toată",
+    "în",
+    "iarna"
+   ],
+   "Doarme răspunde la „Ce face?”.",
+   "😴"
+  ],
+  [
+   "La ce ne ajută cuvintele-cheie?",
+   "să facem notițe",
+   [
+    "să scriem mai urât",
+    "să uităm repede textul",
+    "să citim mai încet"
+   ],
+   "Scriem doar cuvintele importante.",
+   "📝"
+  ],
+  [
+   "Cuvintele-cheie sunt: furnică, grăunțe, mușuroi, iarnă. Despre ce este textul?",
+   "o furnică harnică",
+   [
+    "un pește auriu",
+    "o vacanță la mare",
+    "un urs somnoros"
+   ],
+   "Furnica e cuvântul despre cine e vorba.",
+   "🐜"
+  ],
+  [
+   "Care dintre aceste cuvinte NU poate fi cuvânt-cheie?",
+   "pe",
+   [
+    "pisica",
+    "grădina",
+    "zboară"
+   ],
+   "Cuvintele mici ca „pe”, „în”, „și” nu sunt cheie.",
+   "🔑"
+  ],
+  [
+   "Care dintre aceste cuvinte NU poate fi cuvânt-cheie?",
+   "în",
+   [
+    "barza",
+    "cuibul",
+    "primăvara"
+   ],
+   "„În” este un cuvânt mic, de legătură.",
+   "🔑"
+  ],
+  [
+   "Care cuvânt este, de obicei, cuvânt-cheie?",
+   "numele personajului",
+   [
+    "cuvântul „și”",
+    "cuvântul „pe”",
+    "cuvântul „la”"
+   ],
+   "Personajul ne spune despre cine e textul.",
+   "🔑"
+  ],
+  [
+   "Ce se întâmplă dacă ascundem cuvintele-cheie dintr-un text?",
+   "nu mai înțelegem textul",
+   [
+    "textul devine mai clar",
+    "nu se schimbă nimic",
+    "textul devine mai frumos"
+   ],
+   "Rămân doar cuvinte mici, fără înțeles.",
+   "🙈"
+  ],
+  [
+   "Ce se întâmplă dacă păstrăm doar cuvintele-cheie?",
+   "textul se înțelege aproape tot",
+   [
+    "nu mai înțelegem nimic",
+    "textul devine o poezie",
+    "rămân doar cuvintele mici"
+   ],
+   "Cuvintele-cheie poartă înțelesul.",
+   "👀"
+  ],
+  [
+   "„Barza își face cuibul pe acoperiș.” Care este cuvânt-cheie?",
+   "barza",
+   [
+    "își",
+    "pe",
+    "face își"
+   ],
+   "Textul e despre barză.",
+   "🪺"
+  ],
+  [
+   "„Delfinul înoată repede în mare.” Care cuvânt-cheie arată locul?",
+   "mare",
+   [
+    "repede",
+    "în",
+    "înoată"
+   ],
+   "Marea e locul unde înoată delfinul.",
+   "🐬"
+  ],
+  [
+   "„Delfinul înoată repede în mare.” Despre cine este propoziția?",
+   "delfinul",
+   [
+    "marea",
+    "repede",
+    "înoată"
+   ],
+   "Delfinul e personajul.",
+   "🐬"
+  ],
+  [
+   "„Pisica prinde șoareci în hambar.” Care NU este cuvânt-cheie?",
+   "în",
+   [
+    "pisica",
+    "șoareci",
+    "hambar"
+   ],
+   "„În” e cuvânt mic.",
+   "🐈"
+  ],
+  [
+   "„Copiii fac un om de zăpadă iarna.” Care cuvânt-cheie arată timpul?",
+   "iarna",
+   [
+    "zăpadă",
+    "un",
+    "fac"
+   ],
+   "Iarna răspunde la „Când?”.",
+   "⛄"
+  ],
+  [
+   "„Melcul își poartă casa în spate.” Care este cuvânt-cheie?",
+   "casa",
+   [
+    "își",
+    "în",
+    "poartă își"
+   ],
+   "Casa e lucrul important din propoziție.",
+   "🐌"
+  ],
+  [
+   "Cu ce putem compara cuvintele-cheie, după numele lor?",
+   "cu niște chei care deschid înțelesul",
+   [
+    "cu niște lacăte",
+    "cu o ușă închisă",
+    "cu un sertar gol"
+   ],
+   "Ele „deschid” înțelesul textului.",
+   "🗝️"
+  ],
+  [
+   "Ce întrebare ne ajută să găsim cuvintele-cheie?",
+   "Despre cine e textul?",
+   [
+    "Câte litere are textul?",
+    "Ce culoare are cartea?",
+    "Câte pagini are cartea?"
+   ],
+   "Răspunsul arată un cuvânt-cheie.",
+   "❓"
+  ],
+  [
+   "„Furnica duce o grăunță în mușuroi.” Ce cuvânt-cheie arată unde o duce?",
+   "mușuroi",
+   [
+    "duce",
+    "o",
+    "în"
+   ],
+   "Mușuroiul răspunde la „Unde?”.",
+   "🐜"
+  ],
+  [
+   "„Ariciul se hrănește cu insecte.” Care este cuvânt-cheie?",
+   "insecte",
+   [
+    "se",
+    "cu",
+    "hrănește cu"
+   ],
+   "Insectele sunt hrana ariciului.",
+   "🦔"
+  ],
+  [
+   "„Toamna, rândunelele pleacă spre țările calde.” Ce cuvânt-cheie arată timpul?",
+   "toamna",
+   [
+    "spre",
+    "calde",
+    "pleacă"
+   ],
+   "Toamna răspunde la „Când?”.",
+   "🐦"
+  ],
+  [
+   "„Toamna, rândunelele pleacă spre țările calde.” Despre cine e vorba?",
+   "rândunelele",
+   [
+    "țările",
+    "toamna",
+    "calde"
+   ],
+   "Rândunelele sunt cele care pleacă.",
+   "🐦"
+  ],
+  [
+   "„Mama coace cozonac de Crăciun.” Ce cuvânt-cheie arată ce coace mama?",
+   "cozonac",
+   [
+    "de",
+    "coace",
+    "Crăciun"
+   ],
+   "Cozonacul e lucrul copt.",
+   "🍞"
+  ],
+  [
+   "„Mama coace cozonac de Crăciun.” Ce cuvânt-cheie arată când?",
+   "Crăciun",
+   [
+    "cozonac",
+    "mama",
+    "de"
+   ],
+   "De Crăciun răspunde la „Când?”.",
+   "🎄"
+  ],
+  [
+   "Adevărat sau fals? Cuvântul „și” este cuvânt-cheie.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "„Și” doar leagă alte cuvinte.",
+   "❌"
+  ],
+  [
+   "Adevărat sau fals? Cuvintele-cheie ne ajută să povestim textul.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Cu ele ne amintim ce s-a întâmplat.",
+   "✅"
+  ],
+  [
+   "Adevărat sau fals? Cuvintele-cheie sunt mereu cele mai lungi cuvinte.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Sunt cele mai importante, nu cele mai lungi.",
+   "❌"
+  ],
+  [
+   "Adevărat sau fals? Un cuvânt-cheie poate arăta locul unde se petrece ceva.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "De exemplu: pădure, școală, bârlog.",
+   "✅"
+  ],
+  [
+   "„Gâsca păzește curtea.” Care este cuvânt-cheie?",
+   "gâsca",
+   [
+    "o",
+    "pe",
+    "în"
+   ],
+   "Gâsca e personajul.",
+   "🪿"
+  ],
+  [
+   "„Albinele fac miere în stup.” Ce cuvânt-cheie arată locul?",
+   "stup",
+   [
+    "miere",
+    "fac",
+    "în"
+   ],
+   "Stupul e casa albinelor.",
+   "🐝"
+  ],
+  [
+   "„Albinele fac miere în stup.” Ce fac albinele? Alege cuvintele-cheie.",
+   "fac miere",
+   [
+    "în stup albinele",
+    "în și fac",
+    "albinele în"
+   ],
+   "„Fac miere” spune ce fac albinele.",
+   "🍯"
+  ],
+  [
+   "„Vântul a rupt o creangă din nuc.” Care este cuvânt-cheie?",
+   "creangă",
+   [
+    "o",
+    "din",
+    "a"
+   ],
+   "Creanga a fost ruptă de vânt.",
+   "🌬️"
+  ],
+  [
+   "„Peștii respiră prin branhii.” Care este cuvânt-cheie?",
+   "branhii",
+   [
+    "prin",
+    "cu",
+    "pe"
+   ],
+   "Branhiile ajută peștii să respire.",
+   "🐟"
+  ],
+  [
+   "„Ioana citește o carte în bibliotecă.” Ce cuvânt-cheie arată locul?",
+   "bibliotecă",
+   [
+    "o",
+    "carte",
+    "în"
+   ],
+   "Biblioteca răspunde la „Unde?”.",
+   "📚"
+  ],
+  [
+   "„Bunicul plantează un măr în livadă.” Ce plantează bunicul?",
+   "un măr",
+   [
+    "în livadă",
+    "bunicul",
+    "plantează"
+   ],
+   "Mărul e lucrul plantat.",
+   "🍎"
+  ],
+  [
+   "„Lupul urlă noaptea, sub lună.” Ce cuvânt-cheie arată timpul?",
+   "noaptea",
+   [
+    "lupul",
+    "sub",
+    "lună"
+   ],
+   "Noaptea răspunde la „Când?”.",
+   "🐺"
+  ],
+  [
+   "Care listă conține DOAR cuvinte-cheie din „Veverița ascunde alune în pământ”?",
+   "veverița, ascunde, alune, pământ",
+   [
+    "veverița, în, alune",
+    "ascunde, în, pământ",
+    "în, alune, pământ"
+   ],
+   "„În” nu este cuvânt-cheie.",
+   "🐿️"
+  ],
+  [
+   "Unde scriem cuvintele-cheie ca să nu le uităm?",
+   "în caietul de notițe",
+   [
+    "pe tablă cu creta colorată",
+    "pe ușa clasei",
+    "pe banca colegului"
+   ],
+   "Notițele ne ajută să ținem minte.",
+   "📒"
+  ],
+  [
+   "Ce copiem când facem notițe după un text?",
+   "doar cuvintele importante",
+   [
+    "tot textul cuvânt cu cuvânt",
+    "doar cuvintele mici",
+    "doar titlul și autorul"
+   ],
+   "Notițele au doar cuvintele-cheie.",
+   "📝"
+  ],
+  [
+   "„Cățelul latră la poștaș.” Care este cuvânt-cheie?",
+   "cățelul",
+   [
+    "la",
+    "pe",
+    "în"
+   ],
+   "Cățelul e personajul.",
+   "🐶"
+  ],
+  [
+   "„Fluturele zboară din floare în floare.” Care NU este cuvânt-cheie?",
+   "din",
+   [
+    "fluturele",
+    "zboară",
+    "floare"
+   ],
+   "„Din” este un cuvânt mic.",
+   "🦋"
+  ],
+  [
+   "„Melcul iese după ploaie.” Ce cuvânt-cheie arată când iese?",
+   "ploaie",
+   [
+    "iese",
+    "după",
+    "melcul"
+   ],
+   "„După ploaie” arată timpul.",
+   "🐌"
+  ],
+  [
+   "„Trenul pleacă din gară la ora opt.” Ce cuvânt-cheie arată locul?",
+   "gară",
+   [
+    "ora",
+    "opt",
+    "trenul"
+   ],
+   "Gara răspunde la „Unde?”.",
+   "🚆"
+  ],
+  [
+   "„Ciocănitoarea scobește trunchiul copacului.” Care este cuvânt-cheie?",
+   "ciocănitoarea",
+   [
+    "copacului de",
+    "scobește de",
+    "pe trunchiul"
+   ],
+   "Ciocănitoarea e personajul.",
+   "🐦"
+  ],
+  [
+   "Cuvintele-cheie sunt: albină, floare, nectar, miere. Despre ce e textul?",
+   "cum fac albinele miere",
+   [
+    "cum zboară păsările călătoare",
+    "cum se coace pâinea",
+    "cum cresc copacii"
+   ],
+   "Cuvintele-cheie arată subiectul.",
+   "🐝"
+  ],
+  [
+   "Cuvintele-cheie sunt: zăpadă, sanie, deal, copii. În ce anotimp e textul?",
+   "iarna",
+   [
+    "vara",
+    "primăvara",
+    "toamna"
+   ],
+   "Zăpada și sania sunt de iarnă.",
+   "🛷"
+  ],
+  [
+   "Cuvintele-cheie sunt: plajă, valuri, nisip, scoici. Unde se petrece textul?",
+   "la mare",
+   [
+    "la munte",
+    "în pădure",
+    "la școală"
+   ],
+   "Valurile și nisipul sunt la mare.",
+   "🏖️"
+  ],
+  [
+   "„Pițigoiul ciugulește semințe.” Care este cuvânt-cheie?",
+   "semințe",
+   [
+    "ciugulește din",
+    "de",
+    "și"
+   ],
+   "Semințele sunt hrana pițigoiului.",
+   "🐦"
+  ],
+  [
+   "„Ana udă florile dimineața.” Ce cuvânt-cheie arată timpul?",
+   "dimineața",
+   [
+    "florile",
+    "udă",
+    "Ana"
+   ],
+   "Dimineața răspunde la „Când?”.",
+   "🌷"
+  ],
+  [
+   "„Ana udă florile dimineața.” Ce cuvânt-cheie arată ce face Ana?",
+   "udă",
+   [
+    "florile",
+    "dimineața",
+    "Ana"
+   ],
+   "Udă răspunde la „Ce face?”.",
+   "💧"
+  ]
+ ],
+ "normal": [
+  [
+   "„Veverița ascunde alunele în pământ, pentru iarnă.” Ce cuvânt-cheie arată de ce le ascunde?",
+   "iarnă",
+   [
+    "pământ",
+    "le",
+    "pentru"
+   ],
+   "Le păstrează pentru iarnă.",
+   "🐿️"
+  ],
+  [
+   "Ce titlu nou s-ar potrivi textului despre veverița care uită alunele din care cresc copaci?",
+   "Veverița grădinar",
+   [
+    "Iepurele cel fricos",
+    "Vacanța la mare",
+    "Ursul și mierea"
+   ],
+   "Veverița „plantează” copaci fără să știe.",
+   "🌳"
+  ],
+  [
+   "Cum găsim cuvintele-cheie? Ne întrebăm:",
+   "despre cine e, ce face, unde, când, de ce",
+   [
+    "câte cuvinte are textul",
+    "cine a scris cartea și când a scris-o",
+    "câte pagini are cartea"
+   ],
+   "Cuvintele care răspund sunt cheie.",
+   "❓"
+  ],
+  [
+   "„Iarna, ursul doarme în bârlog, ca să nu-i fie frig și foame.” Ce cuvinte-cheie aleg pentru notițe?",
+   "iarna, ursul, doarme, bârlog",
+   [
+    "iarna, în, ca, nu",
+    "ursul, să, și, foame, frig, ca",
+    "în, bârlog, să, nu"
+   ],
+   "Cuvintele mici nu intră în notițe.",
+   "📝"
+  ],
+  [
+   "Care nu este un motiv pentru care căutăm cuvintele-cheie?",
+   "ca să scriem mai multe cuvinte",
+   [
+    "ca să ținem minte textul",
+    "ca să povestim textul pe scurt, cu ușurință",
+    "ca să alegem un titlu"
+   ],
+   "Notițele au mai puține cuvinte, nu mai multe.",
+   "🤔"
+  ],
+  [
+   "„Castorul construiește baraje din crengi pe râuri.” Ce cuvânt-cheie arată din ce construiește?",
+   "crengi",
+   [
+    "râuri",
+    "din",
+    "pe"
+   ],
+   "Crengile sunt materialul.",
+   "🦫"
+  ],
+  [
+   "„Castorul construiește baraje din crengi pe râuri.” Ce cuvânt-cheie arată locul?",
+   "râuri",
+   [
+    "crengi",
+    "baraje",
+    "pe"
+   ],
+   "Pe râuri răspunde la „Unde?”.",
+   "🦫"
+  ],
+  [
+   "„Primăvara, barzele se întorc din țările calde.” Ce cuvânt-cheie arată de unde vin?",
+   "țările calde",
+   [
+    "primăvara",
+    "se întorc acasă",
+    "barzele"
+   ],
+   "Răspunde la „De unde?”.",
+   "🐦"
+  ],
+  [
+   "„Mihai a plantat o lalea în ghiveci, ca să i-o dăruiască mamei de 8 Martie.” De ce a plantat-o? Alege cuvântul-cheie.",
+   "8 Martie",
+   [
+    "ghiveci",
+    "lalea",
+    "Mihai"
+   ],
+   "Laleaua e un cadou de 8 Martie.",
+   "🌷"
+  ],
+  [
+   "„Cărăbușul zboară seara în jurul lămpii.” Care NU este cuvânt-cheie?",
+   "în",
+   [
+    "cărăbușul",
+    "seara",
+    "lămpii"
+   ],
+   "„În” e un cuvânt mic.",
+   "🪲"
+  ],
+  [
+   "Ce cuvinte-cheie lipsesc din notițe? Text: „Bufnița vânează noaptea șoareci.” Notițe: bufnița, șoareci.",
+   "vânează, noaptea",
+   [
+    "în, pe",
+    "și, cu, la, din, o",
+    "ea, o"
+   ],
+   "Lipsesc „ce face” și „când”.",
+   "🦉"
+  ],
+  [
+   "Text: „Cerbul are coarne mari și trăiește în pădure.” Care listă de cuvinte-cheie e cea mai bună?",
+   "cerbul, coarne mari, pădure",
+   [
+    "are, și, în",
+    "cerbul, și, în, care, are, mari",
+    "mari, și, trăiește"
+   ],
+   "Răspund la „cine”, „cum arată”, „unde”.",
+   "🦌"
+  ],
+  [
+   "Ce întrebare NU ne ajută să găsim cuvintele-cheie?",
+   "Câte virgule are textul?",
+   [
+    "Despre cine e textul?",
+    "Ce face personajul?",
+    "Unde se petrece?"
+   ],
+   "Virgulele nu ne arată ce e important.",
+   "❓"
+  ],
+  [
+   "Ce fel de cuvinte NU sunt, de obicei, cuvinte-cheie?",
+   "cuvintele mici, ca „și”, „în”, „pe”",
+   [
+    "numele personajelor din text",
+    "cuvintele care arată locul acțiunii",
+    "cuvintele care arată acțiunea"
+   ],
+   "Ele doar leagă alte cuvinte.",
+   "🔗"
+  ],
+  [
+   "„Cămila poate trăi multe zile fără apă în deșert.” Ce cuvânt-cheie arată locul?",
+   "deșert",
+   [
+    "zile",
+    "apă",
+    "multe"
+   ],
+   "Deșertul răspunde la „Unde?”.",
+   "🐫"
+  ],
+  [
+   "„Cămila poate trăi multe zile fără apă în deșert.” Ce cuvinte-cheie arată ce poate face cămila?",
+   "trăi fără apă",
+   [
+    "multe zile în",
+    "poate și în",
+    "în deșert apă"
+   ],
+   "Acesta e faptul important.",
+   "🐫"
+  ],
+  [
+   "Notițe: „pinguin, gheață, nu zboară, înoată”. Ce aflăm despre pinguin?",
+   "trăiește pe gheață, nu zboară, dar înoată",
+   [
+    "zboară sus pe cer și trăiește la tropice, în copaci",
+    "trăiește în deșert și nu bea apă",
+    "doarme iarna în bârlog"
+   ],
+   "Notițele ne spun faptele importante.",
+   "🐧"
+  ],
+  [
+   "Cu notițele „veveriță, alune, ascunde, uită, copaci noi”, ce putem face?",
+   "putem povesti textul",
+   [
+    "putem desena o hartă a orașului",
+    "putem rezolva o problemă de matematică",
+    "nu putem face nimic"
+   ],
+   "Cuvintele-cheie ne ajută să povestim.",
+   "🗣️"
+  ],
+  [
+   "Text: „Ariciul se strânge ghem când se sperie.” Care este cuvântul-cheie care arată ce face ariciul?",
+   "se strânge ghem",
+   [
+    "când",
+    "se sperie când",
+    "ariciul se"
+   ],
+   "Acesta e faptul important.",
+   "🦔"
+  ],
+  [
+   "„Copiii au strâns hârtii din parc, ca parcul să fie curat.” Ce cuvânt-cheie arată de ce?",
+   "curat",
+   [
+    "parc",
+    "hârtii",
+    "copiii"
+   ],
+   "Au făcut-o ca parcul să fie curat.",
+   "🧹"
+  ],
+  [
+   "Ce cuvinte-cheie aleg din: „Duminică, toată familia a mers la bunici, la țară”?",
+   "duminică, familia, bunici, țară",
+   [
+    "toată, a, la, la",
+    "a mers, la, la, toată familia, a",
+    "duminică, toată, a"
+   ],
+   "Cine, când, unde: acestea sunt cheie.",
+   "🏡"
+  ],
+  [
+   "Ce titlu se potrivește cu cuvintele-cheie: „cățel, pierdut, parc, găsit, stăpân fericit”?",
+   "Cățelul regăsit",
+   [
+    "Pisica neagră",
+    "O zi la mare",
+    "Ursul și albinele"
+   ],
+   "Titlul pornește de la cuvintele-cheie.",
+   "🐶"
+  ],
+  [
+   "Ce titlu se potrivește cu cuvintele-cheie: „sămânță, ghiveci, apă, soare, floare”?",
+   "Floarea din ghiveci",
+   [
+    "Iarna la munte",
+    "Pescarul și peștele",
+    "Ziua mea de naștere"
+   ],
+   "Titlul arată ce e important.",
+   "🌼"
+  ],
+  [
+   "Ce titlu se potrivește cu cuvintele-cheie: „Ana, bicicletă, căzut, genunchi, curajoasă”?",
+   "Ana și bicicleta",
+   [
+    "Vulpea cea vicleană",
+    "O seară la teatru",
+    "Pomul de Crăciun"
+   ],
+   "Ana și bicicleta sunt cuvintele principale.",
+   "🚲"
+  ],
+  [
+   "Ce cuvânt-cheie din „Furnicile lucrează vara, ca să aibă hrană iarna” arată scopul?",
+   "hrană",
+   [
+    "vara",
+    "ca",
+    "aibă"
+   ],
+   "Lucrează ca să aibă hrană.",
+   "🐜"
+  ],
+  [
+   "„Liliacul doarme ziua și zboară noaptea.” Care sunt cuvintele-cheie de timp?",
+   "ziua, noaptea",
+   [
+    "doarme, zboară",
+    "și, liliacul",
+    "liliacul, ziua"
+   ],
+   "Ziua și noaptea arată când.",
+   "🦇"
+  ],
+  [
+   "Care cuvânt din „Bunica a tricotat un fular roșu pentru Dan” este cel mai puțin important?",
+   "un",
+   [
+    "bunica",
+    "fular",
+    "tricotat"
+   ],
+   "„Un” nu adaugă înțeles important.",
+   "🧣"
+  ],
+  [
+   "„Bunica a tricotat un fular roșu pentru Dan.” Pentru cine a tricotat?",
+   "Dan",
+   [
+    "bunica",
+    "fularul",
+    "roșu"
+   ],
+   "Pentru Dan răspunde la „Pentru cine?”.",
+   "🧣"
+  ],
+  [
+   "Adevărat sau fals? Într-un text, cuvintele-cheie pot fi și verbe, ca „adună” sau „ascunde”.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Ele arată ce face personajul.",
+   "✅"
+  ],
+  [
+   "Adevărat sau fals? Ca să facem notițe, copiem tot textul.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Scriem doar cuvintele-cheie.",
+   "❌"
+  ],
+  [
+   "Adevărat sau fals? Cuvintele-cheie ne ajută să găsim repede un răspuns în text.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Știm unde sunt informațiile importante.",
+   "✅"
+  ],
+  [
+   "Adevărat sau fals? „Pe”, „la”, „cu” sunt cuvinte-cheie.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Sunt cuvinte mici, de legătură.",
+   "❌"
+  ],
+  [
+   "„Țânțarii se înmulțesc lângă bălți, vara.” Ce cuvânt-cheie arată unde?",
+   "bălți",
+   [
+    "vara",
+    "lângă",
+    "se"
+   ],
+   "Bălțile răspund la „Unde?”.",
+   "🦟"
+  ],
+  [
+   "„Ploaia multă a umflat râul, iar apa a acoperit drumul.” Care este cel mai important cuvânt?",
+   "ploaia",
+   [
+    "iar",
+    "a",
+    "multă"
+   ],
+   "Ploaia a cauzat totul.",
+   "🌧️"
+  ],
+  [
+   "Cuvintele-cheie sunt: Crăciun, brad, globuri, cadouri, colinde. Ce sărbătoare e în text?",
+   "Crăciunul",
+   [
+    "Paștele",
+    "1 Iunie",
+    "8 Martie"
+   ],
+   "Bradul și colindele sunt de Crăciun.",
+   "🎄"
+  ],
+  [
+   "Cuvintele-cheie sunt: ouă roșii, cozonac, iepuraș, primăvară. Ce sărbătoare e în text?",
+   "Paștele",
+   [
+    "Crăciunul",
+    "Anul Nou",
+    "Ziua Copilului"
+   ],
+   "Ouăle roșii sunt de Paște.",
+   "🥚"
+  ],
+  [
+   "Care listă are numai cuvinte-cheie din „Elevii au plantat copaci în curtea școlii”?",
+   "elevii, plantat, copaci, curtea școlii",
+   [
+    "elevii, au, în",
+    "au, plantat, în, curtea, școlii, elevii au",
+    "copaci, în, școlii"
+   ],
+   "Cuvintele mici nu sunt cheie.",
+   "🌳"
+  ],
+  [
+   "„Leul este numit regele animalelor.” Care este cuvântul-cheie principal?",
+   "leul",
+   [
+    "este",
+    "numit",
+    "animalelor"
+   ],
+   "Textul e despre leu.",
+   "🦁"
+  ],
+  [
+   "„Bradul rămâne verde și iarna.” Ce aflăm din cuvintele-cheie?",
+   "bradul e verde tot anul",
+   [
+    "bradul își pierde frunzele",
+    "bradul crește doar vara",
+    "bradul înflorește iarna"
+   ],
+   "„Rămâne verde și iarna” e faptul important.",
+   "🌲"
+  ],
+  [
+   "„Gârbovul moș Ilie a urcat greu dealul, sprijinit în toiag.” Ce cuvânt-cheie arată pe ce se sprijinea?",
+   "toiag",
+   [
+    "dealul",
+    "greu",
+    "moș"
+   ],
+   "Toiagul e un baston.",
+   "🦯"
+  ],
+  [
+   "Ce ajută cel mai mult să ținem minte un text lung?",
+   "o listă cu cuvintele-cheie",
+   [
+    "o listă cu toate cuvintele mici",
+    "desenul copertei cărții",
+    "numărul de pagini ale cărții"
+   ],
+   "Cuvintele-cheie sunt ca niște repere.",
+   "🧠"
+  ],
+  [
+   "„Mierea este făcută de albine din nectarul florilor.” Care NU e cuvânt-cheie?",
+   "din",
+   [
+    "mierea",
+    "albine",
+    "nectarul"
+   ],
+   "„Din” e un cuvânt mic.",
+   "🍯"
+  ],
+  [
+   "Text: „Delfinii sunt animale istețe care trăiesc în grupuri.” Ce cuvinte-cheie aleg?",
+   "delfinii, istețe, grupuri",
+   [
+    "sunt, care, în",
+    "delfinii, care, în, animale, sunt",
+    "animale, sunt, în"
+   ],
+   "Răspund la „cine” și „cum”.",
+   "🐬"
+  ],
+  [
+   "„În septembrie începe școala.” Ce cuvinte-cheie aleg?",
+   "septembrie, școala",
+   [
+    "în, începe",
+    "în, școala, în septembrie",
+    "începe, în"
+   ],
+   "Cele două cuvinte spun tot.",
+   "🏫"
+  ],
+  [
+   "Care pereche arată un cuvânt-cheie și întrebarea la care răspunde?",
+   "pădure – Unde?",
+   [
+    "pădure – Cine?",
+    "mâine – Unde?",
+    "ursul – Când?"
+   ],
+   "Pădurea arată locul.",
+   "🌲"
+  ],
+  [
+   "Care pereche arată un cuvânt-cheie și întrebarea la care răspunde?",
+   "dimineața – Când?",
+   [
+    "dimineața – Cine?",
+    "școala – Când?",
+    "Maria – Unde?"
+   ],
+   "Dimineața arată timpul.",
+   "🌅"
+  ],
+  [
+   "Care pereche arată un cuvânt-cheie și întrebarea la care răspunde?",
+   "Matei – Cine?",
+   [
+    "Matei – Unde?",
+    "parcul – Cine?",
+    "seara – Ce face?"
+   ],
+   "Matei este personajul.",
+   "👦"
+  ],
+  [
+   "„Codrin a uitat ghiozdanul în autobuz.” Ce cuvânt-cheie arată ce a uitat?",
+   "ghiozdanul",
+   [
+    "autobuz",
+    "a",
+    "în"
+   ],
+   "Ghiozdanul e obiectul uitat.",
+   "🎒"
+  ],
+  [
+   "„Codrin a uitat ghiozdanul în autobuz.” Ce cuvânt-cheie arată unde?",
+   "autobuz",
+   [
+    "ghiozdanul",
+    "uitat",
+    "Codrin"
+   ],
+   "În autobuz răspunde la „Unde?”.",
+   "🚌"
+  ],
+  [
+   "Notițe: „fluture, omidă, cocon, aripi”. Despre ce poate fi textul?",
+   "cum devine omida fluture",
+   [
+    "cum zboară avionul prin nori",
+    "cum se face pâinea",
+    "cum crește un brad"
+   ],
+   "Omida, coconul, apoi fluturele.",
+   "🦋"
+  ],
+  [
+   "Notițe: „semințe, pământ, apă, răsad”. Ce poate povesti textul?",
+   "cum crește o plantă",
+   [
+    "cum se face o prăjitură",
+    "cum se construiește o casă",
+    "cum se repară o bicicletă"
+   ],
+   "Sămânța încolțește și crește.",
+   "🌱"
+  ],
+  [
+   "„Pentru serbare, copiii au învățat un dans popular.” Ce cuvânt-cheie arată de ce?",
+   "serbare",
+   [
+    "pentru",
+    "dans",
+    "copiii"
+   ],
+   "Au învățat dansul pentru serbare.",
+   "💃"
+  ],
+  [
+   "„Pentru serbare, copiii au învățat un dans popular.” Ce au învățat?",
+   "un dans popular",
+   [
+    "pentru serbare de iarnă",
+    "copiii au",
+    "au învățat"
+   ],
+   "Dansul popular e lucrul învățat.",
+   "💃"
+  ],
+  [
+   "„Rândunica zboară jos înainte de ploaie.” Ce ne anunță rândunica?",
+   "ploaia",
+   [
+    "jos",
+    "zboară",
+    "înainte"
+   ],
+   "Zborul jos anunță ploaia.",
+   "🐦"
+  ]
+ ],
+ "greu": [
+  [
+   "„Veverița trăiește în pădure, în scorburi. Toamna adună alune. Le ascunde în pământ.” Câte cuvinte-cheie sunt în lista: veverița, în, scorburi, și, alune, pe?",
+   "3",
+   [
+    "6",
+    "2",
+    "4"
+   ],
+   "Veverița, scorburi, alune; „în”, „și”, „pe” nu.",
+   "🐿️"
+  ],
+  [
+   "Text: „Veverița uită uneori unde a ascuns alunele. Din ele cresc copaci noi.” Ce cuvinte-cheie arată urmarea?",
+   "copaci noi",
+   [
+    "uneori unde",
+    "din ele",
+    "a ascuns"
+   ],
+   "Copacii noi sunt urmarea uitării.",
+   "🌳"
+  ],
+  [
+   "De ce este „iarnă” cuvânt-cheie în „Veverița ascunde alune pentru iarnă”?",
+   "arată de ce le ascunde",
+   [
+    "este un cuvânt foarte lung",
+    "e primul cuvânt din text",
+    "arată culoarea alunelor"
+   ],
+   "Răspunde la întrebarea „De ce?”.",
+   "❄️"
+  ],
+  [
+   "Ce titlu potrivit poți alege din cuvintele-cheie: „vrabie, iarnă, frig, firimituri, copii, hrănitoare”?",
+   "Hrănitoarea păsărelelor",
+   [
+    "Vara la bunici",
+    "Pisica și ghemul de lână roșie",
+    "Trenul de noapte"
+   ],
+   "Copiii hrănesc vrăbiile iarna.",
+   "🐦"
+  ],
+  [
+   "Care propoziție o poți scrie folosind cuvintele-cheie „Matei, zmeu, deal, vânt”?",
+   "Matei a înălțat zmeul pe deal, în vânt.",
+   [
+    "Matei a citit o carte în pat, seara.",
+    "Zmeul a dormit în bârlog toată iarna.",
+    "Vântul a mâncat un măr."
+   ],
+   "Folosim toate cuvintele-cheie corect.",
+   "🪁"
+  ],
+  [
+   "Text: „Pinguinii nu zboară, dar înoată foarte bine.” Ce cuvinte-cheie arată ce NU pot face?",
+   "nu zboară",
+   [
+    "înoată bine",
+    "foarte bine",
+    "dar înoată"
+   ],
+   "„Nu zboară” arată ce nu pot.",
+   "🐧"
+  ],
+  [
+   "În „Bunicul repară gardul cu ciocanul și cuie”, ce cuvinte-cheie arată cu ce lucrează?",
+   "ciocanul, cuie",
+   [
+    "bunicul, gardul",
+    "repară, cu",
+    "și, cu"
+   ],
+   "Uneltele sunt ciocanul și cuiele.",
+   "🔨"
+  ],
+  [
+   "Care cuvânt este cheie în propoziția „Și Ana a venit la petrecere”?",
+   "petrecere",
+   [
+    "și",
+    "la",
+    "a"
+   ],
+   "Petrecerea arată unde a venit.",
+   "🎉"
+  ],
+  [
+   "„Cucul nu își face cuib, ci își lasă ouăle în cuiburile altor păsări.” Care este faptul cel mai important?",
+   "cucul își lasă ouăle în alte cuiburi",
+   [
+    "cucul face cuiburi foarte mari în stejari",
+    "cucul nu are deloc ouă",
+    "cucul trăiește doar iarna"
+   ],
+   "Cuvintele-cheie: cucul, ouăle, alte cuiburi.",
+   "🪺"
+  ],
+  [
+   "Elevul a notat: „și, pe, în, la, cu”. Ce greșeală a făcut?",
+   "a ales doar cuvinte mici, fără înțeles",
+   [
+    "a ales prea multe nume de personaje",
+    "a ales cuvintele cele mai importante",
+    "nu a scris nimic"
+   ],
+   "Cuvintele mici nu sunt cheie.",
+   "🚫"
+  ],
+  [
+   "Text: „Vara, la mare, Irina a construit un castel de nisip.” Care cuvânt-cheie lipsește din notițe: „vara, Irina, castel de nisip”?",
+   "mare",
+   [
+    "a",
+    "un",
+    "de"
+   ],
+   "Lipsește locul: la mare.",
+   "🏰"
+  ],
+  [
+   "Text: „Duminică, la târg, tata a cumpărat un cățel.” Care cuvânt-cheie lipsește din notițe: „tata, cumpărat, cățel”?",
+   "duminică, târg",
+   [
+    "un, a",
+    "la, a, un, cățel a cumpărat",
+    "tata, un"
+   ],
+   "Lipsesc „când” și „unde”.",
+   "🐶"
+  ],
+  [
+   "Ce poate face un copil care are doar cuvintele-cheie ale unui text, fără carte?",
+   "să povestească textul pe scurt",
+   [
+    "să recite textul cuvânt cu cuvânt",
+    "să știe culoarea copertei",
+    "să știe numărul paginii"
+   ],
+   "Cuvintele-cheie păstrează esențialul.",
+   "🗣️"
+  ],
+  [
+   "Care dintre aceste titluri NU se potrivește cu cuvintele-cheie: „fântână, apă, găleată, sete, drumeț”?",
+   "Zăpada din parc",
+   [
+    "Drumețul însetat",
+    "Apa din fântână",
+    "Găleata cu apă rece"
+   ],
+   "Nimic din cuvinte nu vorbește de zăpadă.",
+   "🪣"
+  ],
+  [
+   "„Cârtița trăiește sub pământ și vede foarte slab.” Ce cuvinte-cheie descriu cârtița?",
+   "sub pământ, vede slab",
+   [
+    "și, foarte",
+    "trăiește, și, foarte, slab, sub",
+    "foarte, slab și"
+   ],
+   "Acestea sunt faptele importante.",
+   "🐀"
+  ],
+  [
+   "Ce cuvânt-cheie din „Fiindcă a plouat, meciul a fost amânat” arată cauza?",
+   "a plouat",
+   [
+    "meciul",
+    "amânat",
+    "fiindcă"
+   ],
+   "Ploaia a fost cauza amânării.",
+   "⚽"
+  ],
+  [
+   "Ce cuvânt-cheie din „Fiindcă a plouat, meciul a fost amânat” arată ce s-a întâmplat?",
+   "amânat",
+   [
+    "fiindcă",
+    "a plouat",
+    "a fost"
+   ],
+   "Meciul a fost amânat.",
+   "📅"
+  ],
+  [
+   "Ce poți afla din notițele „Ștefan, ghiozdan uitat, autobuz, șofer, returnat”?",
+   "șoferul i-a returnat ghiozdanul uitat",
+   [
+    "Ștefan a cumpărat un autobuz nou și roșu",
+    "ghiozdanul a fost furat din clasă",
+    "Ștefan a mers pe jos la școală"
+   ],
+   "Cuvintele-cheie spun povestea pe scurt.",
+   "🚌"
+  ],
+  [
+   "Care listă de notițe este cea mai bună pentru „Lupul și cei șapte iezi”?",
+   "capra, iezi, lupul, ușa, păcăleală",
+   [
+    "și, pe, la, cu, în",
+    "capra, și, în, pe, la, la, cu, și",
+    "una, era, odată, ca, niciodată"
+   ],
+   "Personajele și faptele sunt cheie.",
+   "🐐"
+  ],
+  [
+   "„Mama, adică o mamă-rață, își duce bobocii la lac.” Ce cuvânt-cheie arată unde?",
+   "lac",
+   [
+    "mama",
+    "adică",
+    "își"
+   ],
+   "Lacul arată locul.",
+   "🦆"
+  ],
+  [
+   "Care dintre aceste cuvinte poate fi cheie într-un text despre iarnă?",
+   "zăpadă",
+   [
+    "foarte",
+    "dar",
+    "atunci"
+   ],
+   "Zăpada e importantă într-un text de iarnă.",
+   "❄️"
+  ],
+  [
+   "Care dintre aceste cuvinte poate fi cheie într-un text despre școală?",
+   "învățătoare",
+   [
+    "totuși",
+    "pentru",
+    "deodată"
+   ],
+   "Învățătoarea e un personaj al școlii.",
+   "🏫"
+  ],
+  [
+   "De ce cuvântul „și” nu este cuvânt-cheie?",
+   "doar leagă cuvintele, nu spune ceva important",
+   [
+    "e prea lung pentru notițe",
+    "nu se scrie cu litere de tipar, ci de mână",
+    "apare doar în poezii"
+   ],
+   "El doar leagă alte cuvinte.",
+   "🔗"
+  ],
+  [
+   "Cuvintele-cheie ale unei povești: „Scufița Roșie, bunica, lupul, pădure, vânător”. Ce personaj o salvează pe Scufiță?",
+   "vânătorul",
+   [
+    "lupul",
+    "pădurea",
+    "bunica"
+   ],
+   "Vânătorul e personajul care ajută.",
+   "🌲"
+  ],
+  [
+   "Text: „Coralii trăiesc în mări calde și formează recife colorate.” Ce cuvinte-cheie arată unde trăiesc?",
+   "mări calde",
+   [
+    "recife colorate",
+    "formează",
+    "și în"
+   ],
+   "Mările calde sunt locul.",
+   "🪸"
+  ],
+  [
+   "Ce cuvânt-cheie poate fi titlul unui text despre stup, nectar, polen, regină?",
+   "Albinele",
+   [
+    "Furnicile",
+    "Delfinii",
+    "Iarna"
+   ],
+   "Toate cuvintele sunt despre albine.",
+   "🐝"
+  ],
+  [
+   "Text: „Bogdan s-a trezit târziu, a pierdut autobuzul și a întârziat la școală.” Care cuvânt-cheie arată cauza întârzierii?",
+   "târziu",
+   [
+    "școală",
+    "Bogdan",
+    "și"
+   ],
+   "S-a trezit târziu, de aceea a întârziat.",
+   "⏰"
+  ],
+  [
+   "Text: „Bogdan s-a trezit târziu, a pierdut autobuzul și a întârziat la școală.” Ce cuvânt-cheie arată urmarea?",
+   "a întârziat",
+   [
+    "s-a trezit",
+    "târziu",
+    "Bogdan"
+   ],
+   "Întârzierea este urmarea.",
+   "🏫"
+  ],
+  [
+   "Ordonează cuvintele-cheie ca să povestești: „a plantat, a crescut, sămânța, floarea”.",
+   "sămânța, a plantat, a crescut, floarea",
+   [
+    "floarea, a crescut, sămânța, a plantat",
+    "a crescut, floarea, a plantat, sămânța",
+    "a plantat, floarea, sămânța, a crescut"
+   ],
+   "Întâi sămânța e plantată, apoi crește floarea.",
+   "🌻"
+  ],
+  [
+   "Care pereche de cuvinte-cheie e opusă?",
+   "ziua – noaptea",
+   [
+    "ziua – soarele",
+    "noaptea – luna",
+    "vara – soarele"
+   ],
+   "Ziua și noaptea sunt opuse.",
+   "🌗"
+  ],
+  [
+   "Adevărat sau fals? Un text poate avea mai multe cuvinte-cheie.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "De obicei sunt mai multe: cine, ce, unde, când.",
+   "✅"
+  ],
+  [
+   "Adevărat sau fals? Același cuvânt poate fi cheie într-un text și neimportant în altul.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Depinde despre ce e textul.",
+   "✅"
+  ],
+  [
+   "Adevărat sau fals? Dacă scot cuvintele-cheie, textul rămâne la fel de clar.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Fără ele nu mai înțelegem textul.",
+   "❌"
+  ],
+  [
+   "Adevărat sau fals? Titlul unui text conține adesea un cuvânt-cheie.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Titlul ne spune despre ce e textul.",
+   "✅"
+  ],
+  [
+   "„Pe 1 Decembrie, sărbătorim Ziua Națională a României.” Ce cuvinte-cheie arată ce sărbătorim?",
+   "Ziua Națională",
+   [
+    "Pe 1",
+    "sărbătorim pe",
+    "a României pe"
+   ],
+   "Acesta este numele sărbătorii.",
+   "🇷🇴"
+  ],
+  [
+   "„În fiecare primăvară, Ilinca ajută la plantarea florilor din parc.” Ce cuvânt NU e necesar în notițe?",
+   "fiecare",
+   [
+    "Ilinca",
+    "plantarea",
+    "parc"
+   ],
+   "„Fiecare” nu e esențial.",
+   "🌷"
+  ],
+  [
+   "„Moș Nicolae lasă dulciuri în ghetuțele copiilor cuminți.” Ce cuvânt-cheie arată pentru cine?",
+   "copiilor cuminți",
+   [
+    "dulciuri",
+    "ghetuțele lustruite",
+    "lasă"
+   ],
+   "Copiii cuminți primesc dulciuri.",
+   "👢"
+  ],
+  [
+   "„Moș Nicolae lasă dulciuri în ghetuțele copiilor cuminți.” Ce cuvânt-cheie arată unde lasă?",
+   "ghetuțele",
+   [
+    "dulciuri",
+    "copiilor",
+    "Moș"
+   ],
+   "În ghetuțe răspunde la „Unde?”.",
+   "👢"
+  ],
+  [
+   "Ce cuvânt-cheie poți folosi drept titlu pentru: „Bradul e verde. Are ace, nu frunze. Crește la munte.”?",
+   "Bradul",
+   [
+    "Muntele",
+    "Verdele",
+    "Acele frunze"
+   ],
+   "Totul este despre brad.",
+   "🌲"
+  ],
+  [
+   "Ce informație se pierde dacă scoți cuvântul „noaptea” din „Bufnița vânează noaptea”?",
+   "când vânează",
+   [
+    "cine vânează",
+    "ce face",
+    "unde trăiește"
+   ],
+   "„Noaptea” arată timpul.",
+   "🦉"
+  ],
+  [
+   "Ce informație se pierde dacă scoți cuvântul „bufnița” din „Bufnița vânează noaptea”?",
+   "cine vânează",
+   [
+    "când vânează",
+    "ce face",
+    "cât de des"
+   ],
+   "„Bufnița” arată despre cine e vorba.",
+   "🦉"
+  ],
+  [
+   "Notițe: „Petru, bunici, sat, vacanță, cal, căruță”. Care propoziție se potrivește?",
+   "În vacanță, Petru a mers cu căruța la bunici.",
+   [
+    "Petru a cumpărat un cal la mare.",
+    "Bunicii au mers la Petru la școală, cu trenul de noapte.",
+    "Calul a condus mașina în oraș."
+   ],
+   "Toate cuvintele-cheie se potrivesc.",
+   "🐴"
+  ],
+  [
+   "Text: „Pentru că era frig, Ana și-a luat mănușile.” Care este cuvântul-cheie al cauzei?",
+   "frig",
+   [
+    "mănușile",
+    "Ana",
+    "pentru"
+   ],
+   "Frigul e motivul.",
+   "🧤"
+  ],
+  [
+   "Care listă NU conține niciun cuvânt-cheie?",
+   "și, pe, cu, la",
+   [
+    "vulpe, coadă, pădure",
+    "Ana, școală, carte",
+    "munte, iarnă, schi"
+   ],
+   "Toate sunt cuvinte mici, de legătură.",
+   "🔗"
+  ],
+  [
+   "Ce faci prima dată, ca să găsești cuvintele-cheie?",
+   "citești atent tot textul",
+   [
+    "scrii repede primele cuvinte",
+    "numeri literele textului",
+    "alegi cuvintele cele mai lungi"
+   ],
+   "Întâi înțelegi textul, apoi alegi.",
+   "📖"
+  ],
+  [
+   "„Florin a câștigat concursul de șah al școlii.” Ce cuvânt-cheie arată la ce a câștigat?",
+   "șah",
+   [
+    "concursul",
+    "a",
+    "al"
+   ],
+   "Concursul era de șah.",
+   "♟️"
+  ],
+  [
+   "„Florin a câștigat concursul de șah al școlii.” Ce titlu se potrivește?",
+   "Campionul de șah",
+   [
+    "O zi ploioasă",
+    "Vacanța la munte",
+    "Câinele pierdut"
+   ],
+   "Cuvintele-cheie: Florin, câștigat, șah.",
+   "🏆"
+  ],
+  [
+   "Text: „Primăvara, mugurii se deschid și apar frunze noi.” Ce cuvânt-cheie arată timpul?",
+   "primăvara",
+   [
+    "mugurii",
+    "frunze",
+    "se"
+   ],
+   "Primăvara răspunde la „Când?”.",
+   "🌱"
+  ],
+  [
+   "Text: „Primăvara, mugurii se deschid și apar frunze noi.” Ce se întâmplă?",
+   "mugurii se deschid",
+   [
+    "apar frunze uscate",
+    "cad mugurii",
+    "îngheață frunzele"
+   ],
+   "Acesta e faptul principal.",
+   "🌿"
+  ],
+  [
+   "Care este diferența dintre „cheie” la ușă și „cuvânt-cheie”?",
+   "cuvântul-cheie „deschide” înțelesul textului",
+   [
+    "cuvântul-cheie se ține în buzunar, pe un inel de fier",
+    "amândouă se fac din fier",
+    "cuvântul-cheie încuie ușa"
+   ],
+   "Ne ajută să înțelegem textul.",
+   "🗝️"
+  ],
+  [
+   "Ce întrebare pui ca să găsești cuvântul-cheie „seara” din „Seara, bunica ne citește povești”?",
+   "Când?",
+   [
+    "Cine citește povești?",
+    "Ce citește bunica?",
+    "Cui citește bunica?"
+   ],
+   "„Seara” răspunde la „Când?”.",
+   "🌙"
+  ],
+  [
+   "„Seara, bunica ne citește povești.” Ce întrebare are răspunsul „povești”?",
+   "Ce citește?",
+   [
+    "Când citește bunica povești?",
+    "Cine citește seara?",
+    "Unde stă bunica seara?"
+   ],
+   "Poveștile sunt ce citește bunica.",
+   "📖"
+  ],
+  [
+   "Care cuvânt este cheie în „Pe la amiază, a sosit poștașul cu o scrisoare”?",
+   "scrisoare",
+   [
+    "pe la",
+    "cu o",
+    "a sosit cu"
+   ],
+   "Scrisoarea este lucrul important adus.",
+   "✉️"
+  ],
+  [
+   "Text: „Cartea lui Radu s-a udat în ploaie, dar el a uscat-o pe calorifer.” Ce cuvinte-cheie spun problema?",
+   "cartea s-a udat",
+   [
+    "pe calorifer, dar el",
+    "el a uscat-o, dar",
+    "lui Radu, dar"
+   ],
+   "Problema e că s-a udat cartea.",
+   "📕"
+  ],
+  [
+   "Text: „Cartea lui Radu s-a udat în ploaie, dar el a uscat-o pe calorifer.” Ce cuvinte-cheie spun rezolvarea?",
+   "a uscat-o",
+   [
+    "s-a udat în ploaie",
+    "cartea lui Radu",
+    "în ploaie, dar"
+   ],
+   "Rezolvarea: a uscat-o pe calorifer.",
+   "🔥"
+  ],
+  [
+   "Care cuvânt e în plus în notițele „furnică, harnică, și, mușuroi, iarnă”?",
+   "și",
+   [
+    "furnică",
+    "mușuroi",
+    "iarnă"
+   ],
+   "„Și” nu e cuvânt-cheie.",
+   "🐜"
+  ]
+ ]
+}

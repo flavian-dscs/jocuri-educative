@@ -1,0 +1,1770 @@
+{
+ "id": "3-romana-descrierea-fiintei",
+ "titlu": "Descriem o ființă: animalul preferat, colegul de bancă",
+ "clasa": 3,
+ "materie": "romana",
+ "usor": [
+  [
+   "Care cuvânt spune cum arată cineva?",
+   "scund",
+   [
+    "harnic, la treburile din casă",
+    "darnic",
+    "curajos"
+   ],
+   "Arată înfățișarea.",
+   "📏"
+  ],
+  [
+   "Care cuvânt spune cum este cineva?",
+   "curajos",
+   [
+    "blond, cu părul ca spicul",
+    "înalt",
+    "scund"
+   ],
+   "Arată caracterul.",
+   "🦁"
+  ],
+  [
+   "Ce faptă arată că o fetiță e grijulie?",
+   "udă florile zilnic",
+   [
+    "are ochi verzi ca frunzele de tei",
+    "e scundă",
+    "are părul lung"
+   ],
+   "Fapta dovedește însușirea.",
+   "🌷"
+  ],
+  [
+   "Care e o comparație despre un animal?",
+   "iute ca vântul",
+   [
+    "foarte iute și mic, de tot",
+    "iute și mic",
+    "iute"
+   ],
+   "Comparația folosește „ca”.",
+   "🌬️"
+  ],
+  [
+   "Ce facem înainte ca alții să citească descrierea colegului?",
+   "îi cerem acordul",
+   [
+    "o ascundem de el, ca să nu afle",
+    "nu îi spunem nimic",
+    "o rupem"
+   ],
+   "Îl întrebăm dacă e de acord.",
+   "🤝"
+  ],
+  [
+   "Cu ce se încheie descrierea unei ființe?",
+   "ce simțim",
+   [
+    "cum arată ființa, la început",
+    "cine este",
+    "ce mănâncă"
+   ],
+   "Ultimul pas.",
+   "💛"
+  ],
+  [
+   "Cum se numește motanul lui Bipo?",
+   "Fulg",
+   [
+    "Bobiță, cățelul cu urechi lungi",
+    "Pufi",
+    "Tom"
+   ],
+   "„Pornim de la motanul meu, Fulg.”",
+   "🐱"
+  ],
+  [
+   "Ce culoare are blana lui Fulg?",
+   "albă",
+   [
+    "maro, ca a lui Bobiță",
+    "neagră",
+    "portocalie"
+   ],
+   "„Are blana albă ca neaua.”",
+   "⚪"
+  ],
+  [
+   "Ce comparație descrie blana lui Fulg?",
+   "albă ca neaua",
+   [
+    "verzi ca frunzele, ca ochii lui",
+    "lungi și subțiri",
+    "mic și pufos"
+   ],
+   "„Albă ca neaua.”",
+   "❄️"
+  ],
+  [
+   "Ce culoare au ochii lui Fulg?",
+   "verzi",
+   [
+    "albaștri ca cerul de vară, senin",
+    "căprui",
+    "negri"
+   ],
+   "„Ochii verzi ca frunzele.”",
+   "🟢"
+  ],
+  [
+   "Cu ce sunt comparați ochii lui Fulg?",
+   "cu frunzele",
+   [
+    "cu neaua albă, ca blana lui",
+    "cu cerul",
+    "cu marea"
+   ],
+   "„Verzi ca frunzele.”",
+   "🍃"
+  ],
+  [
+   "Când îi tremură mustățile lui Fulg?",
+   "când simte miros de pește",
+   [
+    "când doarme toată după-amiaza la soare",
+    "când plouă",
+    "când latră"
+   ],
+   "„...când simte miros de pește.”",
+   "🐟"
+  ],
+  [
+   "Ce faptă arată că Fulg e jucăuș?",
+   "aleargă după ghemul de lână",
+   [
+    "doarme toată după-amiaza la soare",
+    "are blana albă",
+    "toarce"
+   ],
+   "Fapta dovedește însușirea.",
+   "🧶"
+  ],
+  [
+   "Ce faptă arată că Fulg e leneș?",
+   "doarme toată după-amiaza la soare",
+   [
+    "aleargă după ghemul de lână ore întregi",
+    "are ochi verzi",
+    "toarce"
+   ],
+   "Fapta dovedește însușirea.",
+   "😴"
+  ],
+  [
+   "Ce simte Bipo când Fulg toarce în brațele lui?",
+   "că e cel mai bun prieten al lui",
+   [
+    "că e un motan rău și supărat pe toată lumea",
+    "frică",
+    "plictiseală"
+   ],
+   "Ultimul pas: ce simțim.",
+   "💛"
+  ],
+  [
+   "Cum este Fulg, după mărime?",
+   "mic și pufos",
+   [
+    "mare și slab, cu blana aspră",
+    "uriaș",
+    "fără blană"
+   ],
+   "„Fulg este un motan mic și pufos.”",
+   "🐱"
+  ],
+  [
+   "Pe cine descrie Ioana?",
+   "pe colegul ei de bancă, Andrei",
+   [
+    "pe motanul lui Bipo, pe Fulg",
+    "pe cățelul Bobiță",
+    "pe doamna învățătoare"
+   ],
+   "Descrie o persoană.",
+   "👦"
+  ],
+  [
+   "Cum arată Andrei, după înălțime?",
+   "înalt",
+   [
+    "scund, cel mai mic din clasă",
+    "mijlociu",
+    "nu se spune"
+   ],
+   "„Andrei este înalt.”",
+   "📏"
+  ],
+  [
+   "Ce fel de păr are Andrei?",
+   "castaniu, mereu ciufulit",
+   [
+    "blond și pieptănat mereu cu grijă",
+    "negru și lung",
+    "roșcat"
+   ],
+   "„Părul castaniu, mereu ciufulit.”",
+   "💇"
+  ],
+  [
+   "Ce culoare au ochii lui Andrei?",
+   "căprui",
+   [
+    "verzi ca frunzele, ca ochii lui Fulg",
+    "albaștri",
+    "negri"
+   ],
+   "„Are ochii căprui.”",
+   "👀"
+  ],
+  [
+   "Ce fel de zâmbet are Andrei?",
+   "larg",
+   [
+    "trist și mic, abia vizibil",
+    "supărat",
+    "fără dinți"
+   ],
+   "„Un zâmbet larg.”",
+   "😁"
+  ],
+  [
+   "Ce faptă arată că Andrei e darnic?",
+   "îi împrumută mereu creioanele colorate",
+   [
+    "a recitat primul la serbare, deși îi era frică",
+    "e înalt",
+    "are zâmbet larg"
+   ],
+   "Fapta dovedește însușirea.",
+   "🖍️"
+  ],
+  [
+   "Ce faptă arată că Andrei e curajos?",
+   "a recitat primul la serbare",
+   [
+    "îi împrumută mereu creioanele colorate Ioanei",
+    "e înalt",
+    "are ochi căprui"
+   ],
+   "Deși îi tremurau genunchii.",
+   "🎤"
+  ],
+  [
+   "Care propoziție spune cum ESTE Andrei, nu cum arată?",
+   "Este darnic.",
+   [
+    "Este înalt.",
+    "Are ochii căprui.",
+    "Are părul ciufulit."
+   ],
+   "Arată caracterul.",
+   "💝"
+  ],
+  [
+   "Ce faptă arată că un copil e harnic?",
+   "își face temele la timp",
+   [
+    "are părul blond și cârlionțat",
+    "e cel mai înalt",
+    "are ochi albaștri"
+   ],
+   "Fapta dovedește hărnicia.",
+   "📚"
+  ],
+  [
+   "Ce urmează în plan după „Cum arată?”?",
+   "cum este și ce face",
+   [
+    "ce simțim pentru el, la sfârșit",
+    "cine este",
+    "unde locuiește"
+   ],
+   "Pasul trei.",
+   "➡️"
+  ],
+  [
+   "Cum se numește cățelul copilului din lecție?",
+   "Bobiță",
+   [
+    "Fulg, motanul alb al lui Bipo",
+    "Grivei",
+    "Azorel"
+   ],
+   "„Eu am un cățel, Bobiță.”",
+   "🐶"
+  ],
+  [
+   "Ce culoare are blana lui Bobiță?",
+   "maro",
+   [
+    "albă ca neaua, ca a lui Fulg",
+    "neagră",
+    "gri"
+   ],
+   "„...cu blana maro.”",
+   "🟫"
+  ],
+  [
+   "Ce fac urechile lui Bobiță când aleargă?",
+   "fâlfâie",
+   [
+    "stau drepte și nemișcate, ca la pisică",
+    "cad",
+    "tremură de frică"
+   ],
+   "„Urechi lungi, care fâlfâie.”",
+   "🐕"
+  ],
+  [
+   "Ce faptă arată că Bobiță e credincios?",
+   "așteaptă la poartă",
+   [
+    "are urechi lungi care fâlfâie",
+    "are blana maro",
+    "e mic"
+   ],
+   "Îl așteaptă în fiecare zi.",
+   "🏡"
+  ],
+  [
+   "Ce însușire are Bobiță, dovedită prin faptă?",
+   "credincios",
+   [
+    "leneș, pentru că doarme toată ziua",
+    "răutăcios",
+    "fricos"
+   ],
+   "Așteaptă la poartă.",
+   "🐾"
+  ],
+  [
+   "Ce simte copilul pentru Bobiță?",
+   "îl iubește mult",
+   [
+    "îi e frică de el și fuge",
+    "nu-i pasă",
+    "e supărat pe el"
+   ],
+   "„Îl iubesc mult!”",
+   "💛"
+  ],
+  [
+   "Cu ce începe descrierea unei ființe?",
+   "cine este",
+   [
+    "ce simțim pentru ea, la început",
+    "cum este",
+    "ce face"
+   ],
+   "Pasul unu.",
+   "1️⃣"
+  ],
+  [
+   "Ce sunt „înalt”, „blond”, „ochi căprui”?",
+   "trăsături fizice",
+   [
+    "trăsături de caracter, ale sufletului",
+    "fapte",
+    "sentimente"
+   ],
+   "Arată cum arată cineva.",
+   "👤"
+  ],
+  [
+   "Ce sunt „darnic”, „curajos”, „harnic”?",
+   "trăsături de caracter",
+   [
+    "trăsături fizice, ca înălțimea",
+    "fapte",
+    "obiecte"
+   ],
+   "Arată cum este cineva.",
+   "💝"
+  ],
+  [
+   "Ce fel de cuvinte folosim când descriem un coleg?",
+   "frumoase și adevărate",
+   [
+    "urâte și inventate, ca să râdă lumea",
+    "glume despre cum arată",
+    "jigniri"
+   ],
+   "Așa spune Bipo.",
+   "🌟"
+  ],
+  [
+   "Ce nu facem când descriem un coleg?",
+   "nu glumim pe seama felului în care arată",
+   [
+    "nu spunem cum îl cheamă pe colegul nostru",
+    "nu spunem ce simțim",
+    "nu spunem nimic"
+   ],
+   "Respectăm colegul.",
+   "🚫"
+  ],
+  [
+   "Cum arătăm că cineva e harnic, nu doar spunem?",
+   "dăm o faptă care dovedește",
+   [
+    "spunem de mai multe ori că e harnic, tare",
+    "desenăm",
+    "tăcem"
+   ],
+   "Fapta face descrierea ușor de crezut.",
+   "🔍"
+  ],
+  [
+   "Adevărat sau fals? „Înalt” este o trăsătură fizică.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Arată cum arată cineva.",
+   "✅"
+  ],
+  [
+   "Adevărat sau fals? „Curajos” este o trăsătură fizică.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "E o trăsătură de caracter.",
+   "❌"
+  ],
+  [
+   "Adevărat sau fals? E bine să glumim pe seama felului în care arată un coleg.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Folosim cuvinte frumoase.",
+   "❌"
+  ],
+  [
+   "Adevărat sau fals? O faptă face descrierea mai ușor de crezut.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Așa spune Bipo.",
+   "✅"
+  ],
+  [
+   "Ce ființe descriem în lecție?",
+   "un animal drag și un coleg",
+   [
+    "doar obiecte din clasă, ca lampa",
+    "doar plante",
+    "doar personaje din basme"
+   ],
+   "Fulg, Bobiță și Andrei.",
+   "🐾"
+  ],
+  [
+   "Care e o comparație despre o persoană?",
+   "ochi albaștri ca cerul",
+   [
+    "ochi foarte albaștri și mari",
+    "ochi albaștri",
+    "ochii mei"
+   ],
+   "Comparația folosește „ca”.",
+   "👁️"
+  ],
+  [
+   "Ce comparație ar descrie un iepure rapid?",
+   "fuge ca fulgerul",
+   [
+    "fuge foarte repede prin iarbă",
+    "un iepure rapid",
+    "fuge"
+   ],
+   "Comparația folosește „ca”.",
+   "⚡"
+  ],
+  [
+   "Ce cuvânt arată o trăsătură fizică?",
+   "cârlionțat",
+   [
+    "vesel, mereu cu zâmbetul pe buze",
+    "harnic",
+    "cinstit"
+   ],
+   "Arată cum arată părul.",
+   "💇"
+  ],
+  [
+   "Ce cuvânt arată o trăsătură de caracter?",
+   "cinstit",
+   [
+    "cârlionțat, cu bucle mari",
+    "înalt",
+    "slab"
+   ],
+   "Arată cum este cineva.",
+   "💝"
+  ],
+  [
+   "Ce ar trebui să spui ca să arăți că pisica ta e curioasă?",
+   "miroase tot ce aduc acasă",
+   [
+    "are blana gri și ochii galbeni ca mierea",
+    "e mică",
+    "are coadă lungă"
+   ],
+   "O faptă dovedește.",
+   "🐈"
+  ],
+  [
+   "Ce faptă arată că o colegă e prietenoasă?",
+   "se joacă cu copiii noi",
+   [
+    "are părul blond și lung, prins în codițe",
+    "e înaltă",
+    "are ochi verzi"
+   ],
+   "Fapta dovedește însușirea.",
+   "🤝"
+  ],
+  [
+   "Care e o însușire potrivită pentru un cățel care sare mereu în jurul tău?",
+   "jucăuș",
+   [
+    "leneș, care doarme toată ziua",
+    "trist",
+    "fricos"
+   ],
+   "Fapta arată însușirea.",
+   "🐕"
+  ]
+ ],
+ "normal": [
+  [
+   "„Are blana albă ca neaua.” Ce pas din plan este?",
+   "cum arată",
+   [
+    "cum este și ce face Fulg",
+    "ce simțim",
+    "cine este"
+   ],
+   "Trăsătură fizică.",
+   "❄️"
+  ],
+  [
+   "„Aleargă după ghemul de lână ore întregi.” Ce pas din plan este?",
+   "cum este și ce face",
+   [
+    "cum arată Fulg, alb și pufos",
+    "ce simțim",
+    "cine este"
+   ],
+   "O faptă care arată că e jucăuș.",
+   "🧶"
+  ],
+  [
+   "„Când toarce în brațele mele, simt că e cel mai bun prieten.” Ce pas este?",
+   "ce simțim",
+   [
+    "cum arată Fulg când toarce",
+    "cum este",
+    "cine este"
+   ],
+   "Ultimul pas.",
+   "💛"
+  ],
+  [
+   "„Fulg este un motan.” Ce pas din plan este?",
+   "cine este",
+   [
+    "cum arată motanul, mic și pufos",
+    "cum este",
+    "ce simțim"
+   ],
+   "Primul pas.",
+   "🐱"
+  ],
+  [
+   "Ce lipsește din: „Bobiță e mic, cu blana maro. Îl iubesc mult!”?",
+   "cum este și ce face",
+   [
+    "cine este și cum arată",
+    "ce simțim",
+    "nimic"
+   ],
+   "Lipsește însușirea dovedită printr-o faptă.",
+   "🐶"
+  ],
+  [
+   "Ce lipsește din: „Andrei e darnic: îmi împrumută creioanele. Îl îndrăgesc.”?",
+   "cum arată",
+   [
+    "cum este și ce face Andrei",
+    "ce simțim",
+    "nimic"
+   ],
+   "Lipsesc trăsăturile fizice.",
+   "👦"
+  ],
+  [
+   "Ce lipsește din: „Mara e scundă, cu codițe. E harnică: își face mereu temele.”?",
+   "ce simțim",
+   [
+    "cum arată Mara, scundă, cu codițe",
+    "cum este",
+    "cine este"
+   ],
+   "Lipsește ultimul pas.",
+   "👧"
+  ],
+  [
+   "Care e ordinea corectă a planului?",
+   "cine este, cum arată, cum este și ce face, ce simțim",
+   [
+    "ce simțim, cum este, cum arată, cine este",
+    "cum arată, ce simțim",
+    "cine este, ce simțim"
+   ],
+   "Planul din lecție.",
+   "🔢"
+  ],
+  [
+   "Care e diferența dintre „cum arată” și „cum este”?",
+   "„cum arată” e înfățișarea, „cum este” e caracterul",
+   [
+    "„cum arată” e caracterul, „cum este” e înfățișarea",
+    "sunt la fel",
+    "niciuna"
+   ],
+   "Trăsături fizice și de caracter.",
+   "⚖️"
+  ],
+  [
+   "Care propoziție arată o trăsătură de caracter?",
+   "Este curajos.",
+   [
+    "Este înalt.",
+    "Are ochi căprui.",
+    "Are părul ciufulit."
+   ],
+   "Curajul ține de caracter.",
+   "🦁"
+  ],
+  [
+   "Care propoziție arată o trăsătură fizică?",
+   "Are ochi verzi.",
+   [
+    "Este darnic și bun.",
+    "Este harnic.",
+    "Este curajos."
+   ],
+   "Arată înfățișarea.",
+   "👀"
+  ],
+  [
+   "Ce faptă ar dovedi că un copil e politicos?",
+   "salută și mulțumește mereu",
+   [
+    "are pantofi noi, lucioși și roșii",
+    "e înalt",
+    "are ochelari"
+   ],
+   "Fapta arată politețea.",
+   "🙏"
+  ],
+  [
+   "Ce faptă ar dovedi că un copil e ordonat?",
+   "își aranjează mereu ghiozdanul",
+   [
+    "are părul negru și ochii negri, mari",
+    "e slab",
+    "e vesel"
+   ],
+   "Fapta arată ordinea.",
+   "🎒"
+  ],
+  [
+   "Ce faptă ar dovedi că o pisică e curioasă?",
+   "se uită în fiecare cutie nouă",
+   [
+    "are blana tărcată și coada lungă și stufoasă",
+    "e mică",
+    "are ochi galbeni"
+   ],
+   "Fapta arată curiozitatea.",
+   "📦"
+  ],
+  [
+   "Ce însușire arată fapta: „Îmi împarte mereu pachețelul cu colegii”?",
+   "darnic",
+   [
+    "curajos, pentru că nu se teme",
+    "leneș",
+    "fricos"
+   ],
+   "A împărți arată dărnicia.",
+   "🥪"
+  ],
+  [
+   "Ce însușire arată fapta: „A intrat primul în apă, deși era rece”?",
+   "curajos",
+   [
+    "darnic, pentru că dă din lucrurile lui",
+    "leneș",
+    "zgârcit"
+   ],
+   "Fapta arată curajul.",
+   "🌊"
+  ],
+  [
+   "Ce însușire arată fapta: „Doarme toată ziua pe canapea”?",
+   "leneș",
+   [
+    "harnic, pentru că muncește mereu",
+    "curajos",
+    "ordonat"
+   ],
+   "Fapta arată lenea.",
+   "🛋️"
+  ],
+  [
+   "Ce însușire arată fapta: „Își ajută bunica la treburi în fiecare zi”?",
+   "harnic",
+   [
+    "leneș, pentru că doarme mult",
+    "fricos",
+    "supărat"
+   ],
+   "Fapta arată hărnicia.",
+   "🧹"
+  ],
+  [
+   "De ce Ioana spune o faptă după „Este darnic”?",
+   "ca descrierea să fie adevărată și ușor de crezut",
+   [
+    "ca descrierea să fie mai lungă și mai plictisitoare",
+    "din obicei",
+    "ca să-l laude prea mult"
+   ],
+   "Fapta dovedește.",
+   "✔️"
+  ],
+  [
+   "De ce îi tremurau genunchii lui Andrei la serbare?",
+   "îi era emoție, dar a recitat totuși",
+   [
+    "pentru că era frig în sală și nu avea haină",
+    "pentru că a căzut",
+    "pentru că dansa"
+   ],
+   "Curajul înseamnă să faci ceva deși îți e frică.",
+   "🎤"
+  ],
+  [
+   "Ce înseamnă „ciufulit”?",
+   "nepieptănat, cu firele în toate părțile",
+   [
+    "pieptănat frumos, cu cărare pe mijloc",
+    "tuns scurt",
+    "vopsit"
+   ],
+   "Așa e părul lui Andrei.",
+   "💇"
+  ],
+  [
+   "Ce înseamnă „darnic”?",
+   "care dă cu drag din ce are",
+   [
+    "care păstrează totul doar pentru el",
+    "care e înalt",
+    "care e leneș"
+   ],
+   "Andrei împrumută creioanele.",
+   "🎁"
+  ],
+  [
+   "Ce înseamnă „credincios”, când vorbim de un câine?",
+   "rămâne mereu lângă stăpânul lui",
+   [
+    "fuge de acasă de fiecare dată când poate",
+    "e mic",
+    "latră mult"
+   ],
+   "Bobiță așteaptă la poartă.",
+   "🐕"
+  ],
+  [
+   "Ce comparație ai folosi pentru o pisică neagră?",
+   "neagră ca tăciunele",
+   [
+    "neagră, mică și foarte frumoasă",
+    "o pisică neagră",
+    "neagră"
+   ],
+   "Comparația folosește „ca”.",
+   "🐈‍⬛"
+  ],
+  [
+   "Ce comparație ai folosi pentru un cățel blând?",
+   "blând ca un mielușel",
+   [
+    "blând, mic și foarte cuminte",
+    "un cățel blând",
+    "blând"
+   ],
+   "Comparația folosește „ca”.",
+   "🐑"
+  ],
+  [
+   "Ce comparație ai folosi pentru obrajii unui copil?",
+   "roșii ca merele",
+   [
+    "roșii, rotunzi și calzi",
+    "obraji roșii",
+    "roșii"
+   ],
+   "Comparația folosește „ca”.",
+   "🍎"
+  ],
+  [
+   "Ce comparație ai folosi pentru vocea unei colege care cântă frumos?",
+   "ca un clopoțel",
+   [
+    "frumoasă, subțire și clară",
+    "o voce frumoasă",
+    "frumoasă"
+   ],
+   "Comparația face descrierea vie.",
+   "🔔"
+  ],
+  [
+   "Adevărat sau fals? În descrierea unei ființe spunem și cum este, nu doar cum arată.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Trăsături de caracter.",
+   "✅"
+  ],
+  [
+   "Adevărat sau fals? Dacă descrierea colegului va fi citită de alții, nu trebuie să-l întrebăm nimic.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Îi cerem acordul.",
+   "❌"
+  ],
+  [
+   "Adevărat sau fals? „Are ochii căprui” spune cum este Andrei.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Spune cum arată.",
+   "❌"
+  ],
+  [
+   "Adevărat sau fals? Bipo descrie întâi cum arată Fulg, apoi cum este.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Așa e planul.",
+   "✅"
+  ],
+  [
+   "Ce poți spune despre descrierea lui Bobiță făcută de copil?",
+   "e completă",
+   [
+    "îi lipsește cum arată Bobiță",
+    "îi lipsește ce simte copilul",
+    "îi lipsește fapta"
+   ],
+   "Bipo o laudă.",
+   "✅"
+  ],
+  [
+   "Ce ai spune despre un coleg ca să-l descrii frumos și adevărat?",
+   "E vesel: ne face mereu să râdem în pauză.",
+   [
+    "Are urechile mari ca de elefant, haha!",
+    "E cel mai urât",
+    "Nu-mi place de el"
+   ],
+   "Cuvinte frumoase și adevărate.",
+   "😊"
+  ],
+  [
+   "Ce propoziție NU e potrivită în descrierea unui coleg?",
+   "Are nasul mare și caraghios, haha!",
+   [
+    "E harnic: își face temele la timp.",
+    "Are ochi căprui.",
+    "Îl prețuiesc."
+   ],
+   "Nu glumim pe seama înfățișării.",
+   "🚫"
+  ],
+  [
+   "De ce cerem acordul colegului înainte să citim descrierea lui în fața clasei?",
+   "din respect pentru el",
+   [
+    "ca să-l facem să se simtă rușinat în fața clasei",
+    "din obicei",
+    "nu trebuie"
+   ],
+   "Respectăm colegul.",
+   "🤝"
+  ],
+  [
+   "Ce trăsătură fizică ai putea spune despre un cal?",
+   "coama lungă și deasă",
+   [
+    "e harnic și ascultător la muncă",
+    "e curajos",
+    "e credincios"
+   ],
+   "Arată cum arată.",
+   "🐴"
+  ],
+  [
+   "Ce trăsătură de caracter ai putea spune despre un cal care trage căruța toată ziua?",
+   "harnic",
+   [
+    "cu coama lungă și deasă, maro",
+    "înalt",
+    "puternic la picioare"
+   ],
+   "Fapta arată hărnicia.",
+   "🐴"
+  ],
+  [
+   "Ce ar descrie „cum arată” un pește?",
+   "solzi aurii, strălucitori",
+   [
+    "înoată vesel toată ziua prin acvariu",
+    "e jucăuș",
+    "îl iubesc"
+   ],
+   "Trăsături fizice.",
+   "🐠"
+  ],
+  [
+   "Cum îți dai seama dacă o propoziție spune cum arată cineva?",
+   "o poți vedea cu ochii",
+   [
+    "o afli doar dacă îl cunoști bine și vezi ce face",
+    "e un sentiment",
+    "nu se poate"
+   ],
+   "Înfățișarea se vede.",
+   "👁️"
+  ],
+  [
+   "Cum îți dai seama dacă o propoziție spune cum este cineva?",
+   "o afli din faptele lui",
+   [
+    "o vezi imediat, uitându-te la el o secundă",
+    "din culoarea părului",
+    "nu se poate"
+   ],
+   "Caracterul se vede din fapte.",
+   "💡"
+  ],
+  [
+   "„Andrei este înalt și are părul castaniu.” Ce pas din plan este?",
+   "cum arată",
+   [
+    "cum este și ce face Andrei",
+    "ce simțim",
+    "cine este"
+   ],
+   "Trăsături fizice.",
+   "📏"
+  ],
+  [
+   "„Este curajos: a recitat primul la serbare.” Ce pas din plan este?",
+   "cum este și ce face",
+   [
+    "cum arată Andrei la serbare",
+    "ce simțim",
+    "cine este"
+   ],
+   "Însușire + faptă.",
+   "🎤"
+  ],
+  [
+   "„Îl iubesc mult!” Ce pas din plan este, în descrierea lui Bobiță?",
+   "ce simțim",
+   [
+    "cum este și ce face Bobiță",
+    "cum arată",
+    "cine este"
+   ],
+   "Ultimul pas.",
+   "💛"
+  ],
+  [
+   "„Eu am un cățel, Bobiță.” Ce pas din plan este?",
+   "cine este",
+   [
+    "cum arată cățelul, mic și maro",
+    "cum este",
+    "ce simțim"
+   ],
+   "Primul pas.",
+   "🐶"
+  ],
+  [
+   "Ce trăsătură fizică are Bobiță?",
+   "urechi lungi",
+   [
+    "e credincios și își așteaptă stăpânul",
+    "e jucăuș",
+    "e iubit"
+   ],
+   "Se vede cu ochii.",
+   "🐶"
+  ],
+  [
+   "Ce trăsătură de caracter are Bobiță?",
+   "credincios",
+   [
+    "mic, cu blana maro și urechi lungi",
+    "maro",
+    "mic"
+   ],
+   "Se vede din faptă.",
+   "🐾"
+  ],
+  [
+   "Ce ar putea face un cățel ca să arate că e jucăuș?",
+   "aduce mingea înapoi de fiecare dată",
+   [
+    "are blana albă cu pete negre, ca o vacă",
+    "are coada scurtă",
+    "e mare"
+   ],
+   "Fapta arată însușirea.",
+   "🎾"
+  ],
+  [
+   "Ce ar putea face o colegă ca să arate că e harnică?",
+   "își termină mereu lucrul la timp",
+   [
+    "are ochi verzi și părul roșcat, prins în coc",
+    "e înaltă",
+    "e veselă"
+   ],
+   "Fapta arată însușirea.",
+   "📝"
+  ],
+  [
+   "Ce cuvânt arată o trăsătură fizică a unui animal?",
+   "pufos",
+   [
+    "jucăuș, care aleargă mereu după ghem",
+    "leneș",
+    "credincios"
+   ],
+   "Se vede și se simte la atingere.",
+   "🐰"
+  ],
+  [
+   "Ce cuvânt arată o trăsătură de caracter a unui animal?",
+   "jucăuș",
+   [
+    "pufos, cu blana moale ca un nor",
+    "mic",
+    "alb"
+   ],
+   "Se vede din ce face.",
+   "🧶"
+  ],
+  [
+   "Ce face descrierea unei ființe vie, în afară de fapte?",
+   "comparațiile",
+   [
+    "numărul mare de propoziții, chiar repetate",
+    "vorbitul repede",
+    "titlul lung"
+   ],
+   "„Alb ca neaua, verzi ca frunzele”.",
+   "✨"
+  ],
+  [
+   "Ce comparație a folosit Bipo pentru ochii lui Fulg?",
+   "verzi ca frunzele",
+   [
+    "albă ca neaua, ca blana lui",
+    "lungi și subțiri",
+    "mici și rotunzi"
+   ],
+   "O comparație despre ochi.",
+   "🍃"
+  ],
+  [
+   "Ce simți când citești „îmi împrumută mereu creioanele colorate”?",
+   "că Andrei e un coleg bun",
+   [
+    "că Andrei e un coleg zgârcit care nu dă nimic",
+    "nimic",
+    "frică"
+   ],
+   "Fapta arată dărnicia.",
+   "🖍️"
+  ],
+  [
+   "Ce înseamnă „toarce” când vorbim de o pisică?",
+   "scoate un sunet mulțumit, ca un motoraș",
+   [
+    "latră tare la străini, ca un câine",
+    "zgârie",
+    "fuge"
+   ],
+   "Pisica toarce când e fericită.",
+   "🐱"
+  ],
+  [
+   "Ce ai spune despre un coleg ca să arăți că e cinstit?",
+   "spune mereu adevărul, chiar dacă a greșit",
+   [
+    "are ochii căprui și părul ciufulit, castaniu",
+    "e înalt",
+    "e vesel"
+   ],
+   "Fapta arată cinstea.",
+   "🤞"
+  ],
+  [
+   "Ce trăsătură ar putea descrie un pui de găină?",
+   "galben și pufos ca o păpădie",
+   [
+    "e harnic și ciugulește boabe toată ziua din curte",
+    "e mic",
+    "e pui"
+   ],
+   "Trăsătură fizică, cu comparație.",
+   "🐥"
+  ]
+ ],
+ "greu": [
+  [
+   "Ce faptă ai alege ca să dovedești că sora ta e grijulie?",
+   "mă învelește când adorm pe canapea",
+   [
+    "are părul lung și negru, prins într-o coadă",
+    "e înaltă",
+    "are ochi verzi"
+   ],
+   "Fapta arată grija.",
+   "🛌"
+  ],
+  [
+   "Ce faptă ai alege ca să dovedești că bunicul e răbdător?",
+   "mă învață să pescuiesc, fără să se supere când greșesc",
+   [
+    "are mustață albă și ochelari rotunzi, pe nas",
+    "e înalt",
+    "e bătrân"
+   ],
+   "Fapta arată răbdarea.",
+   "🎣"
+  ],
+  [
+   "Ce greșeală face descrierea: „Andrei e darnic. Are ochii căprui. Îl prețuiesc. Andrei e colegul meu.”?",
+   "ordinea planului nu e respectată",
+   [
+    "lipsește o trăsătură fizică a lui Andrei",
+    "nu are nicio greșeală",
+    "lipsește ce simțim"
+   ],
+   "„Cine este” trebuia la început.",
+   "🔀"
+  ],
+  [
+   "Ce lipsește ca descrierea „Mara e harnică.” să fie ușor de crezut?",
+   "o faptă care dovedește hărnicia",
+   [
+    "o trăsătură fizică, de exemplu culoarea ochilor",
+    "o comparație",
+    "nimic"
+   ],
+   "Arătăm, nu doar spunem.",
+   "🔍"
+  ],
+  [
+   "Care descriere arată, nu doar spune, că un copil e curajos?",
+   "A intrat primul în sala de concurs, deși îi era emoție.",
+   [
+    "Este foarte, foarte curajos.",
+    "E curajos și înalt.",
+    "E cel mai curajos din lume."
+   ],
+   "Fapta dovedește.",
+   "🦁"
+  ],
+  [
+   "Care descriere doar spune, fără să arate, că o pisică e jucăușă?",
+   "Pisica mea e jucăușă.",
+   [
+    "Pisica sare după fluturi toată ziua.",
+    "Se joacă cu ghemul ore întregi.",
+    "Aleargă după minge."
+   ],
+   "Lipsește fapta.",
+   "🐈"
+  ],
+  [
+   "Ce comparație ar face mai vie descrierea unui cățel cu blană creață?",
+   "creț ca o oaie",
+   [
+    "creț, mic și maro, cu urechi lungi",
+    "un cățel creț",
+    "creț"
+   ],
+   "Comparația cu „ca”.",
+   "🐑"
+  ],
+  [
+   "Ce trăsătură de caracter dovedește fapta: „A găsit un portofel și l-a dus la doamna învățătoare”?",
+   "cinstit",
+   [
+    "darnic, pentru că dă din lucrurile lui",
+    "leneș",
+    "fricos"
+   ],
+   "A înapoiat ce nu era al lui.",
+   "💰"
+  ],
+  [
+   "Ce trăsătură de caracter dovedește fapta: „Își spune părerea, chiar dacă ceilalți nu sunt de acord”?",
+   "curajos",
+   [
+    "leneș, pentru că nu vrea să muncească",
+    "zgârcit",
+    "fricos"
+   ],
+   "Curajul de a spune adevărul.",
+   "🗣️"
+  ],
+  [
+   "Ce trăsătură de caracter dovedește fapta: „Nu dă nimănui nici măcar o gumă”?",
+   "zgârcit",
+   [
+    "darnic, pentru că dă din lucrurile lui",
+    "curajos",
+    "harnic"
+   ],
+   "Opusul dărniciei.",
+   "🚫"
+  ],
+  [
+   "Ce cuvânt e opusul lui „darnic”?",
+   "zgârcit",
+   [
+    "generos, care dă cu drag din tot ce are",
+    "harnic",
+    "vesel"
+   ],
+   "Opusul.",
+   "↔️"
+  ],
+  [
+   "Ce cuvânt e opusul lui „harnic”?",
+   "leneș",
+   [
+    "muncitor, care lucrează toată ziua",
+    "darnic",
+    "curajos"
+   ],
+   "Opusul.",
+   "↔️"
+  ],
+  [
+   "Ce cuvânt e opusul lui „curajos”?",
+   "fricos",
+   [
+    "viteaz, care nu se teme de nimic",
+    "harnic",
+    "darnic"
+   ],
+   "Opusul.",
+   "↔️"
+  ],
+  [
+   "Cum ai transforma „Fulg e alb” într-o propoziție cu comparație?",
+   "Fulg e alb ca neaua.",
+   [
+    "Fulg e alb, mic și foarte pufos.",
+    "Fulg e un motan alb.",
+    "Fulg e foarte alb."
+   ],
+   "Folosim „ca”.",
+   "❄️"
+  ],
+  [
+   "Ce ar trebui să facă Ioana dacă vrea să citească descrierea lui Andrei la serbare?",
+   "să-l întrebe dacă e de acord",
+   [
+    "să o citească fără să-i spună nimic, ca surpriză",
+    "să-l lase pe el să o scrie",
+    "nimic"
+   ],
+   "Îi cerem acordul.",
+   "🤝"
+  ],
+  [
+   "Ce descriere a unui coleg e potrivită?",
+   "Radu e scund și vesel. Ne ajută mereu la matematică. Îl prețuiesc.",
+   [
+    "Radu e mic și caraghios, ca un pitic, haha!",
+    "Radu e urât.",
+    "Nu-mi place Radu."
+   ],
+   "Frumoasă și adevărată.",
+   "😊"
+  ],
+  [
+   "Care trăsătură fizică a lui Fulg e descrisă printr-o comparație?",
+   "ochii verzi ca frunzele",
+   [
+    "e jucăuș și aleargă după ghem",
+    "e leneș",
+    "toarce în brațe"
+   ],
+   "Comparație despre înfățișare.",
+   "🍃"
+  ],
+  [
+   "Fulg e și jucăuș, și leneș. Cum le dovedește Bipo pe amândouă?",
+   "dă câte o faptă pentru fiecare",
+   [
+    "spune de două ori că e jucăuș și leneș, fără fapte",
+    "nu le dovedește",
+    "desenează"
+   ],
+   "Ghemul și somnul la soare.",
+   "⚖️"
+  ],
+  [
+   "Ce plan ai folosi ca să descrii bunica?",
+   "cine este, cum arată, cum este și ce face, ce simți",
+   [
+    "ce simți, cum este, cum arată, cine este",
+    "doar cum arată",
+    "doar ce simți"
+   ],
+   "Planul lecției.",
+   "👵"
+  ],
+  [
+   "Ce ai spune la „cum arată” despre bunica?",
+   "are părul alb și ochii blânzi",
+   [
+    "e harnică și coace cele mai bune plăcinte",
+    "o iubesc",
+    "e bunica mea"
+   ],
+   "Trăsături fizice.",
+   "👵"
+  ],
+  [
+   "Ce ai spune la „cum este și ce face” despre bunica?",
+   "e harnică: coace plăcinte în fiecare duminică",
+   [
+    "are părul alb și ochii blânzi, căprui",
+    "o iubesc",
+    "e bunica mea"
+   ],
+   "Însușire + faptă.",
+   "🥧"
+  ],
+  [
+   "Ce ai spune la „ce simți” despre bunica?",
+   "Lângă ea mă simt mereu în siguranță.",
+   [
+    "Are părul alb ca zăpada și ochii blânzi.",
+    "E harnică.",
+    "E bunica mea."
+   ],
+   "Sentimentul.",
+   "💛"
+  ],
+  [
+   "Adevărat sau fals? O însușire spusă fără nicio faptă e mai ușor de crezut.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Fapta o face ușor de crezut.",
+   "❌"
+  ],
+  [
+   "Adevărat sau fals? „Alb ca neaua” descrie cum arată Fulg.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "E o trăsătură fizică, cu comparație.",
+   "✅"
+  ],
+  [
+   "Adevărat sau fals? „Așteaptă la poartă în fiecare zi” arată că Bobiță e credincios.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Fapta dovedește însușirea.",
+   "✅"
+  ],
+  [
+   "Adevărat sau fals? Putem descrie un coleg cu cuvinte urâte, dacă sunt adevărate.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Folosim cuvinte frumoase și adevărate.",
+   "❌"
+  ],
+  [
+   "Ce cuvinte ai folosi pentru a descrie frumos un coleg scund?",
+   "scund și sprinten ca o veveriță",
+   [
+    "mic și caraghios ca un pitic de grădină, haha",
+    "urât",
+    "pitic"
+   ],
+   "Cuvinte frumoase și adevărate.",
+   "🐿️"
+  ],
+  [
+   "De ce e mai bine să spui „îmi împrumută mereu creioanele” decât doar „e bun”?",
+   "fapta arată clar cum este",
+   [
+    "pentru că așa descrierea devine mai scurtă și mai grea",
+    "nu e mai bine",
+    "din obicei"
+   ],
+   "Arătăm, nu doar spunem.",
+   "🖍️"
+  ],
+  [
+   "Ce asemănare e între descrierea unui obiect și a unei ființe?",
+   "amândouă încep cu ce/cine este și se încheie cu ce simțim",
+   [
+    "amândouă au „la ce folosește” la sfârșit, după sentimente",
+    "nu se aseamănă",
+    "amândouă au fapte"
+   ],
+   "Planurile sunt asemănătoare.",
+   "⭕"
+  ],
+  [
+   "Ce deosebire e între descrierea unui obiect și a unei ființe?",
+   "la ființă spunem cum este și ce face",
+   [
+    "la ființă spunem la ce folosește, ca la obiect",
+    "nu e nicio deosebire",
+    "obiectul are caracter"
+   ],
+   "Ființele au caracter.",
+   "⚖️"
+  ],
+  [
+   "Ce trăsătură de caracter ai pune pentru un papagal care repetă tot ce aude?",
+   "vorbăreț",
+   [
+    "tăcut, care nu scoate niciun sunet",
+    "leneș",
+    "fricos"
+   ],
+   "Fapta arată însușirea.",
+   "🦜"
+  ],
+  [
+   "Ce faptă ar dovedi că un frate mai mic e curios?",
+   "pune mereu întrebări despre toate",
+   [
+    "are ochi mari și albaștri ca cerul",
+    "e mic",
+    "are părul blond"
+   ],
+   "Fapta arată curiozitatea.",
+   "❓"
+  ],
+  [
+   "Ce ai schimba la „Andrei are urechi mari, ca un elefant, haha!”?",
+   "aș scrie o trăsătură frumoasă și adevărată",
+   [
+    "aș adăuga încă o glumă despre nasul lui, ca să râdă toți",
+    "nimic",
+    "aș scrie mai tare"
+   ],
+   "Nu glumim pe seama înfățișării.",
+   "🔄"
+  ],
+  [
+   "Ce comparație ar descrie un coleg care aleargă repede la ora de sport?",
+   "iute ca o săgeată",
+   [
+    "iute, sprinten și înalt",
+    "un coleg iute",
+    "iute"
+   ],
+   "Comparația cu „ca”.",
+   "🏹"
+  ],
+  [
+   "Ce informație ar fi nepotrivită în descrierea motanului Fulg?",
+   "ce am mâncat eu ieri la prânz",
+   [
+    "că are blana albă ca neaua",
+    "că e jucăuș",
+    "că toarce"
+   ],
+   "Nu are legătură cu Fulg.",
+   "❌"
+  ],
+  [
+   "Câte însușiri ale lui Fulg dovedește Bipo prin fapte?",
+   "două: jucăuș și leneș",
+   [
+    "una singură: doar că e alb",
+    "trei: alb, mic și verde",
+    "niciuna"
+   ],
+   "Ghemul și somnul.",
+   "2️⃣"
+  ],
+  [
+   "Câte trăsături de caracter ale lui Andrei descrie Ioana?",
+   "două: darnic și curajos",
+   [
+    "patru: înalt, castaniu, căprui și larg",
+    "una",
+    "niciuna"
+   ],
+   "Fiecare cu fapta ei.",
+   "2️⃣"
+  ],
+  [
+   "Ce ar trebui adăugat la „Ana e veselă.” ca să fie o descriere ușor de crezut?",
+   "o faptă, de exemplu „cântă mereu în pauză”",
+   [
+    "încă o propoziție: „Ana e foarte, foarte, foarte veselă.”",
+    "o glumă",
+    "nimic"
+   ],
+   "Fapta dovedește.",
+   "🎶"
+  ],
+  [
+   "Ce greșeală e în descrierea: „Fulg e harnic. Îl iubesc. Are blana albă.”?",
+   "ordinea și lipsa faptei care dovedește însușirea",
+   [
+    "lipsește trăsătura fizică a lui Fulg, culoarea",
+    "nu are greșeli",
+    "are prea multe fapte"
+   ],
+   "Planul și dovada.",
+   "🔀"
+  ],
+  [
+   "Ce ar descrie corect pasul „cum este” pentru motanul Fulg?",
+   "jucăuș: aleargă după ghem ore întregi",
+   [
+    "alb ca neaua, cu ochii verzi ca frunzele",
+    "mic",
+    "pufos"
+   ],
+   "Însușire + faptă.",
+   "🧶"
+  ],
+  [
+   "Ce faptă ar dovedi că un copil e prietenos cu animalele?",
+   "hrănește păsările iarna",
+   [
+    "are o geacă verde și o căciulă cu ciucure roșu",
+    "e înalt",
+    "e blond"
+   ],
+   "Fapta arată însușirea.",
+   "🐦"
+  ],
+  [
+   "Ce trăsătură de caracter dovedește fapta: „Își ajută colegul care a căzut”?",
+   "săritor",
+   [
+    "zgârcit, care nu dă nimic nimănui",
+    "leneș",
+    "fricos"
+   ],
+   "Fapta arată însușirea.",
+   "🤝"
+  ],
+  [
+   "Ce trăsătură de caracter dovedește fapta: „Râde și glumește toată ziua”?",
+   "vesel",
+   [
+    "trist, care plânge mereu fără motiv",
+    "leneș",
+    "zgârcit"
+   ],
+   "Fapta arată însușirea.",
+   "😄"
+  ],
+  [
+   "Ce comparație ar descrie un motan gras și leneș?",
+   "rotund ca un ghemotoc",
+   [
+    "rotund, gras și foarte leneș",
+    "un motan gras",
+    "gras"
+   ],
+   "Comparația cu „ca”.",
+   "🧶"
+  ],
+  [
+   "Ce comparație ar descrie părul cârlionțat al unei fetițe?",
+   "cârlionțat ca lâna mieilor",
+   [
+    "cârlionțat, lung și blond",
+    "păr cârlionțat",
+    "cârlionțat"
+   ],
+   "Comparația cu „ca”.",
+   "🐑"
+  ],
+  [
+   "Ce trăsături ar folosi un copil ca să descrie frumos un bunic cu barbă?",
+   "barbă albă ca zăpada și ochi blânzi",
+   [
+    "barbă țepoasă ca un arici, de care râdem toți, haha",
+    "bătrân",
+    "urât"
+   ],
+   "Cuvinte frumoase și adevărate.",
+   "👴"
+  ],
+  [
+   "Ce ar spune un copil despre ce simte pentru colegul darnic?",
+   "Mă bucur că e colegul meu de bancă.",
+   [
+    "Are părul castaniu și ochii căprui, mari.",
+    "E înalt.",
+    "E darnic."
+   ],
+   "Ultimul pas.",
+   "💛"
+  ],
+  [
+   "Ce pas din plan arată că un coleg e important pentru noi?",
+   "ce simțim",
+   [
+    "cum arată colegul, înălțimea și părul",
+    "cine este",
+    "cum este"
+   ],
+   "Sentimentul.",
+   "💛"
+  ],
+  [
+   "De ce nu e de ajuns doar „cum arată” într-o descriere a unei ființe?",
+   "ființele au și un caracter, care se vede din fapte",
+   [
+    "pentru că ființele nu au înfățișare, doar caracter",
+    "este de ajuns",
+    "din obicei"
+   ],
+   "Planul are și „cum este”.",
+   "💡"
+  ],
+  [
+   "Ce ai spune despre pisica ta, la „cum este și ce face”, dacă stă mereu lângă tine când ești bolnav?",
+   "grijulie: stă lângă mine când sunt bolnav",
+   [
+    "gri, cu ochi galbeni ca mierea și coada lungă",
+    "mică",
+    "a mea"
+   ],
+   "Însușire + faptă.",
+   "🐈"
+  ],
+  [
+   "Ce faptă ar dovedi că un copil e răbdător?",
+   "așteaptă liniștit la rând",
+   [
+    "are ochelari rotunzi și o șapcă albastră pe cap",
+    "e slab",
+    "e vesel"
+   ],
+   "Fapta arată răbdarea.",
+   "⏳"
+  ],
+  [
+   "Care descriere a unui coleg e completă?",
+   "Dan e colegul meu. E înalt, cu ochi negri. E săritor: mă ajută la teme. Îl prețuiesc.",
+   [
+    "Dan e înalt.",
+    "Dan e săritor.",
+    "Îl prețuiesc pe Dan."
+   ],
+   "Toți pașii planului.",
+   "✅"
+  ],
+  [
+   "Ce ar trebui să facă un copil care descrie un coleg și uită fapta?",
+   "să adauge o faptă care dovedește însușirea",
+   [
+    "să repete însușirea de mai multe ori, mai tare",
+    "să schimbe colegul",
+    "nimic"
+   ],
+   "Arătăm, nu doar spunem.",
+   "➕"
+  ],
+  [
+   "Ce ar face o descriere a unei ființe greu de crezut?",
+   "însușiri spuse fără nicio faptă",
+   [
+    "fapte adevărate care dovedesc fiecare însușire spusă",
+    "comparații",
+    "ordinea"
+   ],
+   "Fapta dă încredere.",
+   "🤔"
+  ],
+  [
+   "Ce trăsătură fizică ai alege pentru o vrabie?",
+   "mică și cenușie",
+   [
+    "neastâmpărată, care ciripește toată ziua prin curte",
+    "vorbăreață",
+    "curajoasă"
+   ],
+   "Se vede cu ochii.",
+   "🐦"
+  ],
+  [
+   "Ce trăsătură de caracter ai alege pentru o vrabie care ciripește toată ziua?",
+   "vorbăreață",
+   [
+    "mică și cenușie, cu ciocul scurt",
+    "maro",
+    "ușoară"
+   ],
+   "Fapta arată însușirea.",
+   "🐦"
+  ]
+ ]
+}

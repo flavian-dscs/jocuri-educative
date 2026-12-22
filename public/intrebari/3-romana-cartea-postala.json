@@ -1,0 +1,1781 @@
+{
+ "id": "3-romana-cartea-postala",
+ "titlu": "Cartea poștală",
+ "clasa": 3,
+ "materie": "romana",
+ "usor": [
+  [
+   "Cum se mai numește cartea poștală?",
+   "vedere",
+   [
+    "plic cu timbru și adresă",
+    "afiș",
+    "fluturaș"
+   ],
+   "Pe o față are o imagine, o vedere.",
+   "🏞️"
+  ],
+  [
+   "Ce găsim pe o față a cărții poștale?",
+   "o imagine",
+   [
+    "un plic lipit cu grijă",
+    "un cuprins",
+    "o adresă de e-mail"
+   ],
+   "Adesea, locul în care ne aflăm.",
+   "🖼️"
+  ],
+  [
+   "Ce formă are cartea poștală?",
+   "dreptunghiulară",
+   [
+    "rotundă, ca o farfurie mică",
+    "triunghiulară",
+    "ca o inimă"
+   ],
+   "E un cartonaș dreptunghiular.",
+   "▭"
+  ],
+  [
+   "Din ce e făcută cartea poștală?",
+   "dintr-un cartonaș",
+   [
+    "dintr-o bucată de pânză colorată",
+    "din sticlă",
+    "din plastic moale"
+   ],
+   "Un cartonaș dreptunghiular.",
+   "📇"
+  ],
+  [
+   "Unde scriem mesajul pe cartea poștală?",
+   "în stânga",
+   [
+    "în dreapta, sub timbru",
+    "pe imagine",
+    "pe plic"
+   ],
+   "Fața de scris e împărțită în două.",
+   "⬅️"
+  ],
+  [
+   "Unde lipim timbrul?",
+   "sus, în dreapta",
+   [
+    "jos, în stânga, sub semnătură",
+    "pe imagine",
+    "în mijloc"
+   ],
+   "Timbrul stă sus, în dreapta.",
+   "📮"
+  ],
+  [
+   "Unde scriem adresa destinatarului?",
+   "în dreapta, sub timbru",
+   [
+    "în stânga, deasupra mesajului",
+    "pe imagine",
+    "nicăieri"
+   ],
+   "Adresa stă în dreapta.",
+   "➡️"
+  ],
+  [
+   "Cum se numește cel care primește cartea poștală?",
+   "destinatarul",
+   [
+    "poștașul care o duce",
+    "expeditorul",
+    "vânzătorul"
+   ],
+   "Destinatarul primește.",
+   "📬"
+  ],
+  [
+   "Ce scriem sus, înainte de adresare?",
+   "locul și data",
+   [
+    "semnătura și încheierea",
+    "timbrul",
+    "codul poștal"
+   ],
+   "„Constanța, 10 iulie.”",
+   "📅"
+  ],
+  [
+   "Ce se scrie la sfârșitul adresei?",
+   "codul poștal",
+   [
+    "numele destinatarului",
+    "strada",
+    "numărul casei"
+   ],
+   "Codul poștal încheie adresa.",
+   "🔢"
+  ],
+  [
+   "Ce scriem mai întâi în adresă?",
+   "numele destinatarului",
+   [
+    "codul poștal al orașului",
+    "județul",
+    "strada"
+   ],
+   "Întâi numele.",
+   "👤"
+  ],
+  [
+   "Vrei să-i spui prietenei un secret. Ce trimiți?",
+   "o scrisoare în plic",
+   [
+    "o carte poștală, fără plic",
+    "un afiș",
+    "un fluturaș"
+   ],
+   "În plic, secretul e ferit.",
+   "✉️"
+  ],
+  [
+   "Ce nu scriem pe o carte poștală?",
+   "un secret",
+   [
+    "o urare pentru cei dragi",
+    "data",
+    "locul"
+   ],
+   "Oricine o poate citi.",
+   "🤫"
+  ],
+  [
+   "Cum se trimite cartea poștală?",
+   "prin poștă, fără plic",
+   [
+    "prin poștă, în plic sigilat",
+    "pe telefon",
+    "prin radio"
+   ],
+   "Merge fără plic.",
+   "📮"
+  ],
+  [
+   "De ce scriem pe scurt pe cartea poștală?",
+   "locul e mic",
+   [
+    "e mai frumos așa, fără motiv",
+    "nu avem ce spune",
+    "e interzis să scriem mult"
+   ],
+   "Locul de scris e mic.",
+   "✏️"
+  ],
+  [
+   "Ce se întâmplă dacă nu punem timbru?",
+   "poștașul nu o duce",
+   [
+    "ajunge mai repede la destinatar",
+    "poștașul o duce oricum",
+    "se face plic"
+   ],
+   "Fără timbru nu pleacă.",
+   "📮"
+  ],
+  [
+   "De unde a trimis Luca vederea?",
+   "de la mare",
+   [
+    "de la munte, de la cabană",
+    "de la bunici, din sat",
+    "de la școală"
+   ],
+   "Salutări de la mare!",
+   "🌊"
+  ],
+  [
+   "Din ce oraș scrie Luca?",
+   "Constanța",
+   [
+    "Brașov, de la munte",
+    "Cluj",
+    "Iași"
+   ],
+   "„Constanța, 10 iulie.”",
+   "🏖️"
+  ],
+  [
+   "Ce dată are vederea lui Luca?",
+   "10 iulie",
+   [
+    "10 iunie, la începutul vacanței",
+    "20 iulie",
+    "1 septembrie"
+   ],
+   "„Constanța, 10 iulie.”",
+   "📅"
+  ],
+  [
+   "Cui îi scrie Luca?",
+   "bunicii",
+   [
+    "doamnei învățătoare, de la școală",
+    "prietenului Radu",
+    "mamei"
+   ],
+   "„Dragă bunico,”",
+   "👵"
+  ],
+  [
+   "Cu ce adresare începe Luca?",
+   "Dragă bunico,",
+   [
+    "Stimată doamnă bunică,",
+    "Hei, bunico!",
+    "Te îmbrățișez,"
+   ],
+   "Adresarea vine după loc și dată.",
+   "💌"
+  ],
+  [
+   "Ce i-a scris Luca bunicii despre vacanță?",
+   "castelele din nisip și delfinii",
+   [
+    "lecțiile de la școală și temele grele",
+    "ploaia",
+    "un film"
+   ],
+   "Doar ce e mai frumos.",
+   "🐬"
+  ],
+  [
+   "Cu ce încheiere termină Luca?",
+   "Te îmbrățișez,",
+   [
+    "Dragă bunico,",
+    "Constanța, 10 iulie",
+    "Salutări de la mare!"
+   ],
+   "Încheierea vine la sfârșit.",
+   "🤗"
+  ],
+  [
+   "Cum semnează Luca?",
+   "Luca",
+   [
+    "bunica, cu numele ei întreg",
+    "Bipo",
+    "Radu"
+   ],
+   "Semnătura e numele celui care scrie.",
+   "✍️"
+  ],
+  [
+   "Ce scrie pe imaginea vederii lui Luca?",
+   "Salutări de la mare!",
+   [
+    "Te îmbrățișez, Luca",
+    "Dragă bunico,",
+    "Constanța, 10 iulie"
+   ],
+   "E vederea de la mare.",
+   "🏖️"
+  ],
+  [
+   "Ce poate arăta imaginea de pe o vedere?",
+   "marea, munții sau un oraș",
+   [
+    "tema de casă la matematică",
+    "adresa bunicii",
+    "timbrul"
+   ],
+   "Locul în care ne aflăm.",
+   "⛰️"
+  ],
+  [
+   "Ce rămâne cartea poștală pentru cel care o primește?",
+   "o amintire",
+   [
+    "o temă pentru acasă",
+    "o factură de plătit",
+    "un bilet de tren"
+   ],
+   "O poate păstra ani întregi.",
+   "💝"
+  ],
+  [
+   "Unde punem cartea poștală ca s-o trimitem?",
+   "în cutia poștală",
+   [
+    "în coșul de gunoi de lângă ușă",
+    "în ghiozdan",
+    "în frigider"
+   ],
+   "De acolo o ia poștașul.",
+   "📮"
+  ],
+  [
+   "Ce verificăm înainte să punem vederea în cutia poștală?",
+   "adresa",
+   [
+    "culoarea imaginii de pe față",
+    "mărimea literelor",
+    "vremea"
+   ],
+   "Adresa trebuie să fie corectă.",
+   "✔️"
+  ],
+  [
+   "Cine duce cartea poștală?",
+   "poștașul",
+   [
+    "destinatarul, singur, de acasă",
+    "vecinul",
+    "șoferul de autobuz"
+   ],
+   "Poștașul o duce la destinatar.",
+   "🧑‍✈️"
+  ],
+  [
+   "Ce urmează în adresă după nume?",
+   "strada și numărul",
+   [
+    "codul poștal, la sfârșit",
+    "județul",
+    "data"
+   ],
+   "Nume, stradă, localitate, județ, cod.",
+   "🏠"
+  ],
+  [
+   "Ce urmează în adresă după stradă și număr?",
+   "localitatea și județul",
+   [
+    "numele destinatarului, din nou",
+    "data",
+    "semnătura"
+   ],
+   "Apoi codul poștal.",
+   "🏙️"
+  ],
+  [
+   "Unde scriem semnătura pe cartea poștală?",
+   "în stânga, la sfârșitul mesajului",
+   [
+    "în dreapta, sub timbru",
+    "pe imagine",
+    "în adresă"
+   ],
+   "Semnătura încheie mesajul.",
+   "✍️"
+  ],
+  [
+   "Ce e timbrul?",
+   "o mică etichetă lipită pentru poștă",
+   [
+    "un desen mare pe fața cu imaginea",
+    "un plic",
+    "o adresă"
+   ],
+   "Fără el, poștașul nu duce vederea.",
+   "🏷️"
+  ],
+  [
+   "De ce nu scriem secrete pe cartea poștală?",
+   "oricine o ține în mână o poate citi",
+   [
+    "pentru că secretele nu încap pe cartonaș",
+    "pentru că poștașul le șterge",
+    "din obicei"
+   ],
+   "Nu are plic.",
+   "👀"
+  ],
+  [
+   "Unde scriem secretele?",
+   "într-o scrisoare, în plic",
+   [
+    "pe o carte poștală, cu litere mici",
+    "pe un afiș",
+    "pe timbru"
+   ],
+   "Plicul le ascunde.",
+   "✉️"
+  ],
+  [
+   "Adevărat sau fals? Cartea poștală se trimite fără plic.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "De aceea nu scriem secrete.",
+   "✅"
+  ],
+  [
+   "Adevărat sau fals? Adresa se scrie în stânga, lângă mesaj.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Adresa se scrie în dreapta.",
+   "❌"
+  ],
+  [
+   "Adevărat sau fals? Pe cartea poștală scriem pe scurt, pentru că locul e mic.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Scriem doar ce e mai frumos.",
+   "✅"
+  ],
+  [
+   "Adevărat sau fals? Codul poștal se scrie primul în adresă.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Codul poștal e la sfârșit.",
+   "❌"
+  ],
+  [
+   "Unde va trimite copilul din lecție o vedere, data viitoare?",
+   "bunicului, de la munte",
+   [
+    "bunicii, de la mare, din nou",
+    "doamnei învățătoare",
+    "colegului"
+   ],
+   "„Când merg la munte...”",
+   "⛰️"
+  ],
+  [
+   "Ce face fața cu imaginea a vederii?",
+   "arată locul frumos în care suntem",
+   [
+    "spune adresa destinatarului",
+    "are timbrul",
+    "are mesajul"
+   ],
+   "Imaginea ne arată locul.",
+   "🏞️"
+  ],
+  [
+   "Cum e împărțită fața pe care scriem?",
+   "în două părți",
+   [
+    "în patru părți egale, ca un tabel",
+    "nu e împărțită",
+    "în trei"
+   ],
+   "Stânga mesajul, dreapta adresa.",
+   "➗"
+  ],
+  [
+   "Cum se numește cel care trimite cartea poștală?",
+   "expeditorul",
+   [
+    "destinatarul, care o primește",
+    "poștașul",
+    "vânzătorul"
+   ],
+   "Luca e expeditorul.",
+   "📤"
+  ],
+  [
+   "Ce poți trimite din vacanță celor dragi, scris de mână?",
+   "o carte poștală",
+   [
+    "un afiș pentru un concurs",
+    "un orar",
+    "un fluturaș cu rezultate"
+   ],
+   "O vedere din locul vizitat.",
+   "🏖️"
+  ],
+  [
+   "Ce înseamnă „localitate” în adresă?",
+   "orașul sau satul",
+   [
+    "strada și numărul casei",
+    "țara",
+    "județul"
+   ],
+   "Localitatea e orașul sau satul.",
+   "🏘️"
+  ],
+  [
+   "Ce cuvânt lipsește: „Dragă bunico, ___ de la mare!” (salut)?",
+   "salutări",
+   [
+    "mulțumiri pentru cadou și pentru tort",
+    "scuze",
+    "condoleanțe"
+   ],
+   "Trimitem salutări.",
+   "👋"
+  ],
+  [
+   "Ce mesaj e potrivit pe o vedere?",
+   "Aici e foarte frumos. Mă gândesc la tine!",
+   [
+    "Îți scriu tot ce am făcut în fiecare minut al vacanței, pe trei pagini.",
+    "Secretul meu e...",
+    "Nimic"
+   ],
+   "Scurt și frumos.",
+   "💌"
+  ],
+  [
+   "Ce desen am vedea pe o vedere de la munte?",
+   "brazi și vârfuri înzăpezite",
+   [
+    "valuri, scoici și o plajă cu umbrele",
+    "un bloc",
+    "o școală"
+   ],
+   "Imaginea arată locul.",
+   "🏔️"
+  ],
+  [
+   "Ce desen am vedea pe o vedere de la mare?",
+   "valuri și plajă",
+   [
+    "brazi și vârfuri cu zăpadă, la cabană",
+    "un sat",
+    "o pădure"
+   ],
+   "Imaginea arată locul.",
+   "🌊"
+  ]
+ ],
+ "normal": [
+  [
+   "Care e ordinea pe partea stângă a cărții poștale?",
+   "locul și data, adresarea, mesajul, încheierea, semnătura",
+   [
+    "semnătura, mesajul, adresarea, încheierea, locul și data, apoi timbrul",
+    "adresa, timbrul, mesajul",
+    "mesajul, data"
+   ],
+   "Ordinea din lecție.",
+   "🔢"
+  ],
+  [
+   "Care e ordinea în adresa destinatarului?",
+   "numele, strada și numărul, localitatea, județul, codul poștal",
+   [
+    "codul poștal, județul, localitatea, strada și numărul, numele destinatarului",
+    "strada, numele, codul",
+    "județul, numele"
+   ],
+   "Ordinea din lecție.",
+   "🏠"
+  ],
+  [
+   "Ce scrie Luca primul pe partea de mesaj?",
+   "Constanța, 10 iulie",
+   [
+    "Dragă bunico,",
+    "Te îmbrățișez,",
+    "Luca, nepotul tău de la Constanța"
+   ],
+   "Locul și data, sus.",
+   "📅"
+  ],
+  [
+   "Ce scrie Luca după „Dragă bunico,”?",
+   "câteva rânduri despre vacanță",
+   [
+    "semnătura și încheierea, cu litere mari",
+    "adresa bunicii",
+    "codul poștal"
+   ],
+   "Mesajul.",
+   "✏️"
+  ],
+  [
+   "De ce scrie Luca doar despre castele și delfini?",
+   "locul e mic, așa că scrie doar ce e mai frumos",
+   [
+    "pentru că nu a făcut nimic altceva toată vacanța",
+    "pentru că bunica a cerut",
+    "din greșeală"
+   ],
+   "Scriem pe scurt.",
+   "🏰"
+  ],
+  [
+   "Care e diferența dintre o carte poștală și o scrisoare?",
+   "scrisoarea se pune în plic, vederea nu",
+   [
+    "vederea se pune în plic, scrisoarea nu",
+    "sunt la fel",
+    "scrisoarea are imagine"
+   ],
+   "Plicul face diferența.",
+   "⚖️"
+  ],
+  [
+   "Ce au în comun cartea poștală și scrisoarea?",
+   "adresarea, mesajul, încheierea și semnătura",
+   [
+    "imaginea de pe o față și lipsa plicului",
+    "codul de bare",
+    "nimic"
+   ],
+   "Amândouă au aceste părți.",
+   "⭕"
+  ],
+  [
+   "Ce mesaj e prea lung pentru o vedere?",
+   "povestea întregii vacanțe, zi cu zi",
+   [
+    "„Aici e minunat! Te îmbrățișez.”",
+    "„Salutări de la munte!”",
+    "„Mi-e dor de tine!”"
+   ],
+   "Locul e mic.",
+   "📜"
+  ],
+  [
+   "Ce mesaj NU e potrivit pe o vedere?",
+   "Parola de la tableta mea e 1234.",
+   [
+    "Aici e minunat și marea e caldă!",
+    "Mi-e dor de tine!",
+    "Am văzut delfini!"
+   ],
+   "Oricine o poate citi.",
+   "🤫"
+  ],
+  [
+   "Ce informație din adresă ajută poștașul să găsească orașul?",
+   "localitatea",
+   [
+    "numele destinatarului, scris primul",
+    "strada",
+    "semnătura"
+   ],
+   "Localitatea = orașul sau satul.",
+   "🏙️"
+  ],
+  [
+   "Ce informație din adresă ajută poștașul să găsească casa?",
+   "strada și numărul",
+   [
+    "numele județului, mare și clar",
+    "codul poștal",
+    "data"
+   ],
+   "Strada și numărul arată casa.",
+   "🏠"
+  ],
+  [
+   "De ce verificăm adresa înainte să trimitem vederea?",
+   "ca să ajungă la omul potrivit",
+   [
+    "ca să arate mai frumos imaginea de pe față",
+    "ca să nu mai trebuiască timbru",
+    "fără motiv"
+   ],
+   "O adresă greșită o rătăcește.",
+   "✔️"
+  ],
+  [
+   "Ce s-ar întâmpla dacă Luca ar uita numele bunicii din adresă?",
+   "poștașul n-ar ști cui s-o dea",
+   [
+    "vederea ar ajunge mai repede",
+    "poștașul ar ghici",
+    "nimic"
+   ],
+   "Numele e primul în adresă.",
+   "❓"
+  ],
+  [
+   "Ce s-ar întâmpla dacă Luca ar scrie adresa în stânga, peste mesaj?",
+   "poștașul s-ar încurca, iar mesajul nu s-ar înțelege",
+   [
+    "vederea ar ajunge mai repede la bunica, pentru că se vede adresa mai bine",
+    "nimic",
+    "ar fi mai frumoasă"
+   ],
+   "Fiecare parte are locul ei.",
+   "🤯"
+  ],
+  [
+   "Ce poți spune despre o vedere scrisă de mână?",
+   "e un dar mic, dar foarte drag",
+   [
+    "e o temă grea pe care o faci din obligație",
+    "e ceva urât",
+    "e un afiș"
+   ],
+   "Așa spune Bipo.",
+   "💝"
+  ],
+  [
+   "Ce urare se potrivește la sfârșitul unei vederi pentru bunici?",
+   "Vă îmbrățișez cu drag!",
+   [
+    "Stimate domnule director,",
+    "Termen: 20 mai",
+    "Premii: cărți"
+   ],
+   "O încheiere caldă.",
+   "🤗"
+  ],
+  [
+   "Ce adresare e potrivită pe o vedere pentru doamna învățătoare?",
+   "Stimată doamnă învățătoare,",
+   [
+    "Hei, doamnă, salut de la mare!",
+    "Dragă învățătoareo,",
+    "Bunico,"
+   ],
+   "Forma de politețe.",
+   "👩‍🏫"
+  ],
+  [
+   "Ce scrii sus pe vedere, dacă ești la Sinaia pe 5 august?",
+   "Sinaia, 5 august",
+   [
+    "Dragă bunico, sunt la Sinaia, pe 5 august",
+    "Te îmbrățișez",
+    "Luca"
+   ],
+   "Locul și data.",
+   "📅"
+  ],
+  [
+   "Ce înseamnă „județul” în adresă?",
+   "o parte mai mare a țării, cu mai multe localități",
+   [
+    "strada pe care locuiește destinatarul, cu numărul casei lui",
+    "numele casei",
+    "numele poștașului"
+   ],
+   "De exemplu, județul Cluj.",
+   "🗺️"
+  ],
+  [
+   "Ce afli din „Constanța, 10 iulie”?",
+   "locul și ziua în care s-a scris vederea",
+   [
+    "adresa bunicii la care merge vederea",
+    "numele celui care scrie",
+    "timbrul"
+   ],
+   "Sus scriem locul și data.",
+   "📍"
+  ],
+  [
+   "Ce informație NU apare pe partea de mesaj?",
+   "codul poștal al destinatarului",
+   [
+    "locul și data scrierii, sus, în stânga",
+    "adresarea",
+    "semnătura"
+   ],
+   "Codul e în adresă, în dreapta.",
+   "❌"
+  ],
+  [
+   "Ce informație NU apare în adresa destinatarului?",
+   "ce am făcut în vacanță",
+   [
+    "numele destinatarului",
+    "strada și numărul",
+    "localitatea"
+   ],
+   "Mesajul e în stânga.",
+   "❌"
+  ],
+  [
+   "De ce Luca nu scrie un secret bunicii pe vedere?",
+   "oricine ține vederea în mână o poate citi",
+   [
+    "pentru că bunica nu știe să citească secrete",
+    "pentru că nu are timbru",
+    "pentru că e prea mic"
+   ],
+   "Nu are plic.",
+   "👀"
+  ],
+  [
+   "Ce ar putea scrie Luca pe o vedere de la munte?",
+   "Aici sunt brazi înalți și aer curat!",
+   [
+    "Aici e plajă cu nisip și valuri mari!",
+    "Parola mea e...",
+    "Mâine am test"
+   ],
+   "Mesajul se potrivește cu locul.",
+   "🌲"
+  ],
+  [
+   "Adevărat sau fals? Pe vedere scriem doar ce e mai frumos, pe scurt.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Locul e mic.",
+   "✅"
+  ],
+  [
+   "Adevărat sau fals? Timbrul se lipește pe partea cu imaginea.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Se lipește sus, în dreapta, pe partea de scris.",
+   "❌"
+  ],
+  [
+   "Adevărat sau fals? Numele destinatarului se scrie primul în adresă.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Apoi strada, localitatea...",
+   "✅"
+  ],
+  [
+   "Adevărat sau fals? Cartea poștală poate fi păstrată ca amintire ani întregi.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Așa spune Bipo.",
+   "✅"
+  ],
+  [
+   "Ce diferență e între o vedere și o fotografie trimisă pe telefon?",
+   "vederea e scrisă de mână și se poate păstra",
+   [
+    "vederea ajunge într-o secundă, ca un mesaj pe telefon",
+    "sunt la fel",
+    "fotografia are timbru"
+   ],
+   "Vederea e un dar de mână.",
+   "📱"
+  ],
+  [
+   "Ce parte a vederii îi arată bunicii unde este Luca?",
+   "imaginea și locul scris sus",
+   [
+    "doar semnătura de la sfârșit",
+    "doar timbrul",
+    "doar codul poștal"
+   ],
+   "Imaginea și locul arată unde e.",
+   "📍"
+  ],
+  [
+   "Ce încheiere e potrivită pe o vedere pentru un prieten?",
+   "Pe curând!",
+   [
+    "Stimate domnule,",
+    "Constanța, 10 iulie",
+    "Dragă Radu,"
+   ],
+   "Încheierea vine înainte de semnătură.",
+   "👋"
+  ],
+  [
+   "Ce faci după ce ai scris vederea și ai pus timbrul?",
+   "verifici adresa și o pui în cutia poștală",
+   [
+    "o pui în plic și o lipești bine, ca o scrisoare",
+    "o arunci",
+    "o ții în ghiozdan"
+   ],
+   "Apoi o ia poștașul.",
+   "📮"
+  ],
+  [
+   "Ce informație lipsește: „Dragă Ana, aici e minunat! Pe curând, Mara.”?",
+   "locul și data",
+   [
+    "adresarea „Dragă Ana,”",
+    "încheierea",
+    "semnătura"
+   ],
+   "Sus scriem locul și data.",
+   "📅"
+  ],
+  [
+   "Ce informație lipsește: „Brașov, 3 august. Dragă Ana, aici e minunat! Mara.”?",
+   "încheierea",
+   [
+    "locul și data, sus",
+    "adresarea",
+    "semnătura"
+   ],
+   "Lipsește „Pe curând!” sau „Te îmbrățișez”.",
+   "🤗"
+  ],
+  [
+   "Ce informație lipsește din adresa: „Ana Pop, Strada Florilor nr. 5, 400123”?",
+   "localitatea și județul",
+   [
+    "numele destinatarului",
+    "strada și numărul",
+    "codul poștal"
+   ],
+   "Poștașul nu știe orașul.",
+   "🏙️"
+  ],
+  [
+   "Ce informație lipsește din adresa: „Strada Mare nr. 2, Sibiu, județul Sibiu, 550000”?",
+   "numele destinatarului",
+   [
+    "strada și numărul casei",
+    "localitatea",
+    "codul poștal"
+   ],
+   "Nu știm cui e trimisă.",
+   "👤"
+  ],
+  [
+   "Ce ar trebui să facă Luca dacă vrea să-i spună bunicii o veste secretă?",
+   "să-i scrie o scrisoare în plic",
+   [
+    "să scrie secretul pe vedere, cu litere foarte mici",
+    "să-l scrie pe timbru",
+    "să-l scrie pe imagine"
+   ],
+   "Plicul ferește secretul.",
+   "✉️"
+  ],
+  [
+   "Ce mai poate primi bunica, pe lângă cuvinte, prin vedere?",
+   "o imagine cu locul în care e Luca",
+   [
+    "un cadou mare, pus în cutie, lângă vedere",
+    "un tort",
+    "o jucărie"
+   ],
+   "Fața cu imaginea.",
+   "🖼️"
+  ],
+  [
+   "Ce ar putea fi pe imaginea unei vederi din București?",
+   "o clădire cunoscută din oraș",
+   [
+    "o pădure de brazi pe un munte înalt",
+    "o plajă",
+    "un sat de pescari"
+   ],
+   "Imaginea arată orașul.",
+   "🏛️"
+  ],
+  [
+   "De ce cartea poștală nu are nevoie de plic?",
+   "e un cartonaș gros, făcut să meargă așa prin poștă",
+   [
+    "pentru că plicurile sunt interzise la poștă pentru cărțile poștale colorate",
+    "pentru că e prea mare",
+    "din greșeală"
+   ],
+   "Așa e făcută.",
+   "📇"
+  ],
+  [
+   "Ce scrie Luca între adresare și încheiere?",
+   "mesajul",
+   [
+    "adresa bunicii, cu stradă, număr și cod poștal",
+    "timbrul",
+    "data"
+   ],
+   "Mesajul e în mijloc.",
+   "✏️"
+  ],
+  [
+   "Ce adresare ai scrie pe o vedere pentru un prieten?",
+   "Dragă Andrei,",
+   [
+    "Stimate domnule Andrei, cu deosebit respect",
+    "Domnule,",
+    "Hei!"
+   ],
+   "„Dragă” pentru prieteni.",
+   "💌"
+  ],
+  [
+   "Ce ai scrie sus pe o vedere de la Sibiu, pe 1 iulie?",
+   "Sibiu, 1 iulie",
+   [
+    "Dragă bunico, sunt în Sibiu, e întâi iulie azi și e cald",
+    "Sibiu",
+    "1 iulie"
+   ],
+   "Locul și data.",
+   "📅"
+  ],
+  [
+   "Ce parte a vederii vede prima poștașul?",
+   "adresa și timbrul",
+   [
+    "mesajul și semnătura, scrise în stânga, de mână",
+    "imaginea",
+    "data"
+   ],
+   "Poștașul se uită la adresă.",
+   "🧑‍✈️"
+  ],
+  [
+   "Cum ar trebui să fie scrisul pe o vedere?",
+   "îngrijit și citeț",
+   [
+    "cât mai mărunt și înghesuit, ca să încapă tot ce vrei",
+    "mâzgălit",
+    "cu greșeli"
+   ],
+   "Să se poată citi ușor.",
+   "✍️"
+  ],
+  [
+   "Unde s-ar putea cumpăra o vedere în vacanță?",
+   "de la un chioșc sau de la poștă",
+   [
+    "de la doctor, din cabinetul medical",
+    "de la școală",
+    "din pădure"
+   ],
+   "Acolo se vând vederi și timbre.",
+   "🏪"
+  ],
+  [
+   "Ce înseamnă „expeditor”?",
+   "cel care trimite",
+   [
+    "cel care primește vederea și o păstrează",
+    "poștașul",
+    "vânzătorul de timbre"
+   ],
+   "Expeditorul trimite.",
+   "📤"
+  ],
+  [
+   "Ce înseamnă „destinatar”?",
+   "cel care primește",
+   [
+    "cel care trimite vederea din vacanță",
+    "poștașul",
+    "vânzătorul"
+   ],
+   "Destinatarul primește.",
+   "📥"
+  ],
+  [
+   "Ce s-ar întâmpla dacă Luca ar uita localitatea din adresă?",
+   "poștașul n-ar ști în ce oraș s-o ducă",
+   [
+    "vederea ar ajunge oricum la bunica, fără nicio problemă",
+    "ar ajunge mai repede",
+    "nimic"
+   ],
+   "Localitatea e obligatorie.",
+   "🏙️"
+  ],
+  [
+   "Ce ai scrie pe o vedere pentru un coleg bolnav?",
+   "Fă-te bine repede! Te așteptăm la școală!",
+   [
+    "Termen: 20 mai, premii: cărți și diplome pentru toți elevii",
+    "Secretul meu",
+    "Nimic"
+   ],
+   "O urare caldă.",
+   "🤒"
+  ],
+  [
+   "Ce imagine ai alege pe o vedere pentru o prietenă care iubește florile?",
+   "un câmp cu flori",
+   [
+    "un tren de marfă care trece pe un pod de fier, iarna",
+    "un bloc",
+    "o mașină"
+   ],
+   "Alegem ce îi place.",
+   "🌸"
+  ],
+  [
+   "Ce se scrie în dreapta pe vedere, în afară de adresă?",
+   "timbrul, sus",
+   [
+    "mesajul pentru bunica, despre vacanță",
+    "semnătura",
+    "data"
+   ],
+   "Timbrul e sus, în dreapta.",
+   "📮"
+  ],
+  [
+   "Ce face poștașul cu vederea?",
+   "o duce la adresa scrisă",
+   [
+    "o citește și o păstrează pentru el, ca amintire",
+    "o aruncă",
+    "o rupe"
+   ],
+   "O duce destinatarului.",
+   "🚲"
+  ],
+  [
+   "Ce ai alege ca să trimiți o poză cu locul unde ești, scrisă de mână?",
+   "o vedere",
+   [
+    "un afiș lipit pe ușa școlii, cu titlu mare",
+    "un fluturaș",
+    "un orar"
+   ],
+   "Vederea are imagine.",
+   "🖼️"
+  ],
+  [
+   "Ce nu are o carte poștală?",
+   "plic",
+   [
+    "imagine pe o față, cu locul vizitat",
+    "timbru",
+    "adresă"
+   ],
+   "Merge fără plic.",
+   "❌"
+  ],
+  [
+   "Ce încheiere ai scrie pe o vedere pentru doamna învățătoare?",
+   "Cu drag, eleva dumneavoastră, Ana",
+   [
+    "Pa, pa, ne vedem, te pup!",
+    "Dragă Ana,",
+    "Hei!"
+   ],
+   "Încheiere respectuoasă.",
+   "👩‍🏫"
+  ],
+  [
+   "Ce scrie la sfârșitul mesajului, după încheiere?",
+   "semnătura",
+   [
+    "adresa bunicii, cu codul poștal",
+    "locul și data",
+    "timbrul"
+   ],
+   "Numele celui care scrie.",
+   "✍️"
+  ]
+ ],
+ "greu": [
+  [
+   "Ce greșeală e pe vedere: „Te îmbrățișez, Luca. Constanța, 10 iulie. Dragă bunico, aici e frumos.”?",
+   "ordinea părților e greșită",
+   [
+    "lipsește timbrul de pe imagine",
+    "adresarea e nepoliticoasă",
+    "nicio greșeală"
+   ],
+   "Întâi locul și data, apoi adresarea.",
+   "🔀"
+  ],
+  [
+   "Ce greșeală e în adresa: „400123, județul Cluj, Cluj-Napoca, Strada Lungă nr. 7, Maria Pop”?",
+   "ordinea e inversată",
+   [
+    "lipsește numele destinatarului",
+    "lipsește codul poștal",
+    "e corectă"
+   ],
+   "Numele e primul, codul ultimul.",
+   "🔀"
+  ],
+  [
+   "Ce vedere e scrisă corect, pe partea de mesaj?",
+   "Sinaia, 2 august. Dragă bunicule, aici sunt brazi înalți și aer curat. Te îmbrățișez, Ana",
+   [
+    "Ana. Te îmbrățișez. Aici e frumos. Dragă bunicule. Sinaia",
+    "Dragă bunicule, secretul meu e...",
+    "Aici e frumos"
+   ],
+   "Ordinea corectă.",
+   "✔️"
+  ],
+  [
+   "Ce poți scrie pe o vedere de la bunici, de la țară?",
+   "Aici am hrănit găinile și am cules mere. Mi-e dor de tine!",
+   [
+    "Aici am văzut delfini în mare și am făcut castele din nisip!",
+    "Parola mea e...",
+    "Nimic"
+   ],
+   "Mesajul se potrivește cu locul.",
+   "🐔"
+  ],
+  [
+   "Luca vrea să-i scrie bunicii tot ce a făcut în cele 10 zile de vacanță. Ce ar trebui să aleagă?",
+   "o scrisoare, pentru că are mai mult loc",
+   [
+    "o carte poștală cu litere foarte mici, ca să încapă",
+    "un afiș",
+    "un timbru"
+   ],
+   "Vederea e pentru mesaje scurte.",
+   "✉️"
+  ],
+  [
+   "Ce ai alege pentru un mesaj scurt dintr-o excursie, cu o imagine a locului?",
+   "o carte poștală",
+   [
+    "o scrisoare lungă, în plic, fără imagine",
+    "un afiș",
+    "un fluturaș"
+   ],
+   "Vederea arată locul.",
+   "🏞️"
+  ],
+  [
+   "De ce nu e bine să scrii pe vedere adresa ta și că ai plecat toată familia de acasă?",
+   "oricine o citește ar afla că locuința e goală",
+   [
+    "pentru că poștașul nu are voie să citească adrese",
+    "pentru că nu încape",
+    "e foarte bine"
+   ],
+   "Fără plic, oricine o citește.",
+   "🔒"
+  ],
+  [
+   "Ce informații ar trebui să conțină adresa pentru bunica din satul Rășinari, județul Sibiu?",
+   "numele bunicii, strada și numărul, Rășinari, județul Sibiu, codul poștal",
+   [
+    "doar „Bunica, Rășinari”, fără stradă, fără număr, fără județ și fără cod poștal",
+    "doar codul poștal",
+    "doar județul"
+   ],
+   "Adresa completă.",
+   "🏠"
+  ],
+  [
+   "Ce ar trebui schimbat la vederea: „Stimată bunico, vă scriu de la mare”?",
+   "adresarea, pentru că bunicii îi scriem „Dragă bunico,”",
+   [
+    "nimic, e perfectă pentru bunica, așa scriem tuturor celor din familie",
+    "data",
+    "timbrul"
+   ],
+   "„Stimată” e pentru adulții străini respectați.",
+   "💌"
+  ],
+  [
+   "Pe o vedere scrii: „Aici e minunat! Am văzut delfini și am făcut castele din nisip.” Unde ești probabil?",
+   "la mare",
+   [
+    "la munte, la o cabană printre brazi",
+    "la bunici, la țară",
+    "acasă"
+   ],
+   "Delfinii și nisipul arată marea.",
+   "🌊"
+  ],
+  [
+   "Pe o vedere scrii: „Am urcat pe munte și am văzut o cascadă.” Ce imagine s-ar potrivi pe față?",
+   "munți și o cascadă",
+   [
+    "o plajă cu umbrele și scoici",
+    "un oraș mare",
+    "un tren"
+   ],
+   "Imaginea și mesajul se potrivesc.",
+   "🏔️"
+  ],
+  [
+   "Ce verifici înainte să pui vederea în cutia poștală?",
+   "timbrul și adresa completă",
+   [
+    "culoarea imaginii și grosimea cartonașului",
+    "dacă e frumos scrisul",
+    "nimic"
+   ],
+   "Fără ele, nu ajunge.",
+   "✔️"
+  ],
+  [
+   "Ce s-ar întâmpla dacă Luca ar scrie codul poștal greșit?",
+   "vederea s-ar putea rătăci sau ar întârzia",
+   [
+    "vederea ar ajunge mai repede decât de obicei",
+    "nimic",
+    "poștașul ar ghici"
+   ],
+   "Codul ajută la sortare.",
+   "📮"
+  ],
+  [
+   "De ce se numește partea cu adresa „pentru destinatar”?",
+   "acolo scriem datele celui care primește",
+   [
+    "acolo scriem tot ce am făcut în vacanță",
+    "acolo semnăm",
+    "acolo lipim imaginea"
+   ],
+   "Destinatarul primește.",
+   "📬"
+  ],
+  [
+   "Ce informație e mai potrivită pe vedere: „Aici e soare și marea e caldă” sau „Mâine plecăm de acasă la ora 6, ușa rămâne descuiată”?",
+   "Aici e soare și marea e caldă.",
+   [
+    "Mâine plecăm de acasă la ora 6, ușa rămâne descuiată.",
+    "amândouă",
+    "niciuna"
+   ],
+   "A doua e periculoasă, oricine o citește.",
+   "☀️"
+  ],
+  [
+   "Ce urare ai scrie pe o vedere de Crăciun pentru bunici?",
+   "Crăciun fericit! Vă îmbrățișez!",
+   [
+    "Stimați bunici, vă anunțăm că termenul e 20 mai.",
+    "La mulți ani de ziua ta!",
+    "Nimic"
+   ],
+   "Urarea se potrivește cu sărbătoarea.",
+   "🎄"
+  ],
+  [
+   "Ce s-ar întâmpla dacă ai pune vederea în plic, fără timbru?",
+   "n-ar pleca, pentru că lipsește timbrul",
+   [
+    "ar ajunge oricum, plicul ajunge fără timbru",
+    "ar ajunge mai repede",
+    "nimic"
+   ],
+   "Fără timbru nu pleacă.",
+   "📮"
+  ],
+  [
+   "Care e asemănarea dintre vedere și invitație?",
+   "amândouă au adresare, încheiere și semnătură",
+   [
+    "amândouă au timbru și imagine pe o față",
+    "amândouă se lipesc pe perete",
+    "nimic"
+   ],
+   "Sunt mesaje către o persoană.",
+   "⭕"
+  ],
+  [
+   "Care e deosebirea dintre vedere și invitație?",
+   "vederea trimite salutări, invitația cheamă la un eveniment",
+   [
+    "vederea cheamă la un eveniment, invitația trimite salutări",
+    "sunt la fel",
+    "invitația are timbru mereu"
+   ],
+   "Scopuri diferite.",
+   "⚖️"
+  ],
+  [
+   "Adevărat sau fals? Pe vedere, locul și data se scriu sus, în stânga.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Înainte de adresare.",
+   "✅"
+  ],
+  [
+   "Adevărat sau fals? Pe vedere putem scrie liniștiți orice secret, pentru că o citește doar destinatarul.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Oricine o poate citi.",
+   "❌"
+  ],
+  [
+   "Adevărat sau fals? Adresa de pe tablă din lecție era una adevărată.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Era inventată.",
+   "❌"
+  ],
+  [
+   "Adevărat sau fals? O vedere scrisă de mână e un dar mic, dar drag.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Așa spune Bipo.",
+   "✅"
+  ],
+  [
+   "Ce ar trebui scris în adresă înainte de localitate?",
+   "strada și numărul",
+   [
+    "codul poștal, care se scrie primul",
+    "județul",
+    "semnătura"
+   ],
+   "Ordinea: nume, stradă, localitate...",
+   "🏠"
+  ],
+  [
+   "Ce ar trebui scris în adresă după localitate?",
+   "județul",
+   [
+    "numele destinatarului, din nou",
+    "strada",
+    "mesajul"
+   ],
+   "Apoi codul poștal.",
+   "🗺️"
+  ],
+  [
+   "Câte părți are fața pe care scriem?",
+   "două: mesajul în stânga, adresa în dreapta",
+   [
+    "trei: imaginea, mesajul și plicul, fiecare cu locul ei",
+    "una",
+    "patru"
+   ],
+   "Așa e împărțită.",
+   "➗"
+  ],
+  [
+   "Luca pune vederea în cutia poștală pe 10 iulie și ajunge pe 14 iulie. În câte zile a ajuns?",
+   "4",
+   [
+    "14, cât arată data sosirii",
+    "10",
+    "24"
+   ],
+   "14 − 10 = 4.",
+   "🔢"
+  ],
+  [
+   "Ana trimite 3 vederi: bunicii, bunicului și mătușii. Câte timbre îi trebuie?",
+   "3",
+   [
+    "1, pentru că sunt toate de la mare",
+    "2",
+    "6"
+   ],
+   "Fiecare vedere are timbrul ei.",
+   "📮"
+  ],
+  [
+   "Fiecare timbru costă 2 lei. Cât plătește Ana pentru 3 timbre?",
+   "6 lei",
+   [
+    "5 lei, adică trei plus doi",
+    "2 lei",
+    "8 lei"
+   ],
+   "3 × 2 = 6.",
+   "💰"
+  ],
+  [
+   "Ce ar face o vedere să fie „o amintire” pentru bunica?",
+   "imaginea locului și cuvintele scrise de nepot",
+   [
+    "timbrul scump și codul poștal lung",
+    "mărimea cartonașului",
+    "adresa"
+   ],
+   "Cuvintele de mână sunt prețioase.",
+   "💝"
+  ],
+  [
+   "Ce mesaj e cel mai potrivit pentru spațiul mic de pe vedere?",
+   "Aici e minunat, mă gândesc la voi!",
+   [
+    "Vreau să vă povestesc pe larg tot ce s-a întâmplat de dimineață până seara, în fiecare zi.",
+    "Nimic",
+    "Parola mea"
+   ],
+   "Scurt și cald.",
+   "💌"
+  ],
+  [
+   "Ce ar putea scrie Ana sus pe vedere, dacă e la Brașov pe 15 august?",
+   "Brașov, 15 august",
+   [
+    "Dragă bunico, sunt la Brașov și e 15 august azi",
+    "Te îmbrățișez, Ana",
+    "Ana"
+   ],
+   "Locul și data.",
+   "📅"
+  ],
+  [
+   "Ce parte lipsește din vederea: „Iași, 2 iulie. Aici e frumos! Te îmbrățișez, Dan.”?",
+   "adresarea",
+   [
+    "locul și data, sus, în stânga",
+    "încheierea",
+    "semnătura"
+   ],
+   "Lipsește „Dragă...,”.",
+   "💌"
+  ],
+  [
+   "De ce e bine ca mesajul de pe vedere să fie citeț?",
+   "ca destinatarul să-l poată citi ușor",
+   [
+    "ca poștașul să-l poată copia pentru el",
+    "ca să ocupe mai mult loc",
+    "fără motiv"
+   ],
+   "Scriem îngrijit.",
+   "✍️"
+  ],
+  [
+   "Ce asemănare e între adresa de pe vedere și cea de pe plicul unei scrisori?",
+   "au aceleași părți: nume, stradă, localitate, județ, cod",
+   [
+    "adresa de pe plic nu are nume și nici cod poștal",
+    "nu se aseamănă",
+    "plicul nu are adresă"
+   ],
+   "Poștașul are nevoie de aceleași date.",
+   "🏠"
+  ],
+  [
+   "Ce ai face dacă nu știi codul poștal al bunicii?",
+   "îl cauți împreună cu un adult sau îl întrebi pe bunica",
+   [
+    "inventezi un cod poștal, oricare, ca să nu rămână gol",
+    "nu mai trimiți",
+    "scrii 0000"
+   ],
+   "Adresa trebuie corectă.",
+   "🔎"
+  ],
+  [
+   "Ce ai scrie pe o vedere ca bunica să știe când ai fost la mare?",
+   "data, sus, lângă loc",
+   [
+    "o poezie lungă despre valuri, pe toată fața cu imaginea",
+    "codul poștal",
+    "nimic"
+   ],
+   "Data arată când.",
+   "📅"
+  ],
+  [
+   "De ce imaginea e pe o față și mesajul pe cealaltă?",
+   "ca să se vadă bine locul și să rămână loc de scris",
+   [
+    "pentru că imaginea trebuie ascunsă de poștaș, ca să nu o vadă",
+    "din întâmplare",
+    "nu e așa"
+   ],
+   "Fiecare față are rolul ei.",
+   "🔄"
+  ],
+  [
+   "Ce greșeală face Ana care scrie adresa în stânga și mesajul în dreapta?",
+   "a inversat părțile feței de scris",
+   [
+    "a pus timbrul unde trebuie, sus în dreapta",
+    "nicio greșeală",
+    "a uitat imaginea"
+   ],
+   "Mesajul e în stânga, adresa în dreapta.",
+   "🔀"
+  ],
+  [
+   "Ce greșeală face Dan care lipește timbrul jos, în stânga?",
+   "timbrul se lipește sus, în dreapta",
+   [
+    "timbrul se lipește pe imagine, în mijloc",
+    "nicio greșeală",
+    "timbrul nu e necesar"
+   ],
+   "Locul timbrului e sus, în dreapta.",
+   "📮"
+  ],
+  [
+   "Ce vedere ar fi potrivită de trimis din excursia la Peleș?",
+   "una cu imaginea castelului",
+   [
+    "una cu o plajă cu umbrele și valuri mari la mare",
+    "una cu un deșert",
+    "una albă"
+   ],
+   "Imaginea arată locul vizitat.",
+   "🏰"
+  ],
+  [
+   "Luca a scris „Constanța, 10 iulie” sus. Ce informație i-ar mai trebui bunicii ca să-i răspundă?",
+   "adresa lui Luca de la mare",
+   [
+    "culoarea vederii și forma timbrului",
+    "numele poștașului",
+    "nimic"
+   ],
+   "Ca să-i răspundă, are nevoie de adresă.",
+   "🏠"
+  ],
+  [
+   "Ce ar trebui să scrii mai întâi pe vedere, înainte de mesaj?",
+   "locul, data și adresarea",
+   [
+    "semnătura și încheierea, ca să nu le uiți",
+    "adresa",
+    "timbrul"
+   ],
+   "Ordinea din lecție.",
+   "🔢"
+  ],
+  [
+   "Ce mesaj e prea personal pentru o vedere?",
+   "Mă tem de întuneric, dar nu spune nimănui.",
+   [
+    "Aici e frumos!",
+    "Am făcut castele din nisip!",
+    "Mi-e dor de tine!"
+   ],
+   "E un secret, oricine îl poate citi.",
+   "🤫"
+  ],
+  [
+   "Ce rol are imaginea de pe vedere pentru destinatar?",
+   "îi arată locul frumos unde ești",
+   [
+    "îi spune adresa la care să trimită răspunsul",
+    "îi arată timbrul",
+    "îi spune data"
+   ],
+   "Imaginea arată locul.",
+   "🏞️"
+  ],
+  [
+   "Ce s-ar întâmpla dacă ai uita semnătura de pe vedere?",
+   "destinatarul n-ar ști cine i-a scris",
+   [
+    "vederea n-ar mai pleca la poștă deloc, fără semnătură",
+    "poștașul ar semna",
+    "nimic"
+   ],
+   "Semnătura arată expeditorul.",
+   "✍️"
+  ],
+  [
+   "Ana scrie 4 vederi în vacanță și 2 în tabără. Câte vederi a scris în total?",
+   "6",
+   [
+    "8, adică patru ori doi",
+    "2",
+    "4"
+   ],
+   "4 + 2 = 6.",
+   "🔢"
+  ],
+  [
+   "Ce poți scrie pe o vedere de Paști pentru bunici?",
+   "Paște fericit! Vă îmbrățișăm cu drag!",
+   [
+    "Crăciun fericit și un an nou bun, cu sănătate!",
+    "La mulți ani!",
+    "Termen: 20 mai"
+   ],
+   "Urarea potrivită sărbătorii.",
+   "🐣"
+  ],
+  [
+   "Ce face un copil grijuliu după ce primește o vedere?",
+   "o păstrează și îi răspunde celui care a trimis-o",
+   [
+    "o aruncă imediat, fără s-o citească până la capăt",
+    "o rupe",
+    "o desenează"
+   ],
+   "Vederea e o amintire.",
+   "💝"
+  ],
+  [
+   "Ce poți afla de pe o vedere primită, fără să citești mesajul?",
+   "locul de unde a fost trimisă, din imagine",
+   [
+    "ce a mâncat expeditorul în fiecare zi a vacanței",
+    "parola lui",
+    "nimic"
+   ],
+   "Imaginea arată locul.",
+   "🖼️"
+  ],
+  [
+   "Ce parte a vederii nu are legătură cu poștașul?",
+   "mesajul",
+   [
+    "adresa destinatarului, scrisă în dreapta",
+    "timbrul",
+    "codul poștal"
+   ],
+   "Mesajul e pentru destinatar.",
+   "✉️"
+  ],
+  [
+   "Ce ai scrie pe vedere ca să-i spui prietenei că te-ai gândit la ea?",
+   "Mă gândesc la tine!",
+   [
+    "Strada Florilor nr. 5, Cluj-Napoca, județul Cluj, cod 400123",
+    "Timbru",
+    "Nimic"
+   ],
+   "Mesaj scurt și cald.",
+   "💭"
+  ],
+  [
+   "Ce ar fi greșit să scrii pe vedere, dacă bunica locuiește în Iași?",
+   "numele altui oraș la localitate",
+   [
+    "numele bunicii la începutul adresei",
+    "strada ei",
+    "codul ei poștal"
+   ],
+   "Localitatea trebuie să fie Iași.",
+   "❌"
+  ],
+  [
+   "Ce cuvânt lipsește: „Te ___, Luca” (încheiere caldă)?",
+   "îmbrățișez",
+   [
+    "invit la ziua mea, sâmbătă, la ora 16, în parc",
+    "rog",
+    "aștept la serbare"
+   ],
+   "„Te îmbrățișez, Luca.”",
+   "🤗"
+  ],
+  [
+   "Ce informație ai scrie dacă vrei ca bunica să știe când te întorci?",
+   "Mă întorc acasă pe 20 iulie.",
+   [
+    "Ușa casei noastre rămâne descuiată toată vacanța.",
+    "Parola mea e...",
+    "Nimic"
+   ],
+   "Informație utilă, dar nu periculoasă.",
+   "🏠"
+  ],
+  [
+   "Ce e mai potrivit pentru a-i trimite bunicii o salutare de la mare: o vedere sau un afiș?",
+   "o vedere",
+   [
+    "un afiș cu titlu mare, lipit pe peretele școlii",
+    "amândouă",
+    "niciunul"
+   ],
+   "Vederea e pentru o persoană dragă.",
+   "🏖️"
+  ]
+ ]
+}
