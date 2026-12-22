@@ -1,0 +1,1602 @@
+{
+ "id": "4-design-thinking-imagineaza-solutii",
+ "titlu": "Imaginează: brainstorming și alegerea soluției",
+ "clasa": 4,
+ "materie": "design-thinking",
+ "usor": [
+  [
+   "Cum se numește pasul în care căutăm soluții?",
+   "Imaginează",
+   [
+    "Empatizează, pasul în care observăm",
+    "Reflectează",
+    "Comunică"
+   ],
+   "În pasul Imaginează căutăm soluții."
+  ],
+  [
+   "Cum se numește metoda prin care adunăm în grup cât mai multe idei?",
+   "brainstorming",
+   [
+    "interviu cu îngrijitoarea școlii",
+    "reflecție",
+    "vot"
+   ],
+   "Brainstormingul este o furtună de idei."
+  ],
+  [
+   "Ce înseamnă „brainstorming”?",
+   "furtună de idei",
+   [
+    "o ploaie de bilețele care cad de pe tablă",
+    "o ceartă",
+    "un joc de fotbal"
+   ],
+   "Cuvântul înseamnă „furtună în creier”."
+  ],
+  [
+   "Din ce limbă vine cuvântul „brainstorming”?",
+   "engleză",
+   [
+    "franceză, ca multe cuvinte din școală",
+    "latină",
+    "italiană"
+   ],
+   "Cuvântul vine din limba engleză."
+  ],
+  [
+   "Câte reguli are brainstormingul?",
+   "cinci",
+   [
+    "trei, scrise pe tablă de doamna",
+    "zece",
+    "una"
+   ],
+   "Brainstormingul are cinci reguli."
+  ],
+  [
+   "Un coleg spune o idee ciudată. Ce facem în brainstorming?",
+   "o notăm și ne gândim cum o putem dezvolta",
+   [
+    "râdem de ea și trecem la altă idee mai bună",
+    "îi spunem să tacă",
+    "o ștergem"
+   ],
+   "Ideile ciudate sunt binevenite."
+  ],
+  [
+   "Câte idei spunem în brainstorming?",
+   "cât mai multe",
+   [
+    "doar una, cea mai bună dintre toate ideile clasei",
+    "exact două",
+    "niciuna"
+   ],
+   "Prima regulă: cât mai multe idei."
+  ],
+  [
+   "Criticăm ideile în timpul brainstormingului?",
+   "nu",
+   [
+    "da"
+   ],
+   "Nu criticăm nicio idee."
+  ],
+  [
+   "Ce spunem în brainstorming când auzim o idee?",
+   "„Da, și…”",
+   [
+    "„Nu, pentru că nu se poate face așa ceva…”",
+    "„Gata!”",
+    "„Nu-mi place!”"
+   ],
+   "Construim pe idee cu „Da, și…”."
+  ],
+  [
+   "Pe ce scriem ideile în brainstorming?",
+   "pe bilețele colorate",
+   [
+    "pe pereții clasei, cu markerul permanent",
+    "pe bănci",
+    "pe mâini"
+   ],
+   "Fiecare scrie ideile pe bilețele colorate."
+  ],
+  [
+   "Unde lipim bilețelele cu idei?",
+   "pe tablă",
+   [
+    "pe geamul de la intrare în școală",
+    "pe spatele colegului",
+    "pe ușă, afară"
+   ],
+   "Bilețelele se lipesc pe tablă."
+  ],
+  [
+   "Cât timp poate dura un brainstorming, ca exemplu?",
+   "zece minute",
+   [
+    "o săptămână întreagă, fără pauză",
+    "o secundă",
+    "un an"
+   ],
+   "Avem un timp stabilit, de exemplu zece minute."
+  ],
+  [
+   "Cu cine facem brainstormingul?",
+   "în grup",
+   [
+    "singuri, fiecare în colțul lui, în liniște",
+    "cu un necunoscut",
+    "cu nimeni"
+   ],
+   "Brainstormingul se face în grup."
+  ],
+  [
+   "Ideile ciudate sunt binevenite în brainstorming.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "O idee ciudată îi poate da altcuiva o idee bună."
+  ],
+  [
+   "Notăm toate ideile, chiar și pe cele ciudate.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "A cincea regulă: notăm tot."
+  ],
+  [
+   "Ce înseamnă impactul unei soluții?",
+   "cât de mult ajută",
+   [
+    "cât costă materialele cumpărate de la magazin",
+    "cât de frumoasă e",
+    "cât de veche e"
+   ],
+   "Impactul arată cât de mult ajută soluția."
+  ],
+  [
+   "Ce înseamnă efortul unei soluții?",
+   "cât timp, materiale și oameni ne trebuie",
+   [
+    "cât de mult ajută soluția în curte",
+    "cât de veselă e",
+    "cât de nouă e"
+   ],
+   "Efortul arată de ce avem nevoie."
+  ],
+  [
+   "Ce soluție alegem de obicei?",
+   "efort mic și impact mare",
+   [
+    "efort mare și impact mic",
+    "cea mai amuzantă",
+    "cea mai scumpă"
+   ],
+   "Cele mai bune sunt în căsuța verde."
+  ],
+  [
+   "Câte criterii folosește clasa ca să aleagă soluția?",
+   "două",
+   [
+    "șapte, câte unul pentru fiecare zi a săptămânii",
+    "zece",
+    "niciunul"
+   ],
+   "Criteriile sunt efortul și impactul."
+  ],
+  [
+   "Câte căsuțe are tabelul pentru alegerea soluției?",
+   "patru",
+   [
+    "două, una pentru idei bune și una pentru rele",
+    "opt",
+    "una"
+   ],
+   "Tabelul are patru căsuțe."
+  ],
+  [
+   "Ce culoare are căsuța cu cele mai bune idei?",
+   "verde",
+   [
+    "roșie, ca semnalul de oprire de la semafor",
+    "neagră",
+    "gri"
+   ],
+   "Căsuța verde: efort mic, impact mare."
+  ],
+  [
+   "Câte idei a avut clasa din exemplu?",
+   "opt",
+   [
+    "două, adică cererea și robotul",
+    "o sută",
+    "una"
+   ],
+   "Clasa a avut opt idei."
+  ],
+  [
+   "Ce idee îi place lui Cipi la început?",
+   "robotul",
+   [
+    "cererea către director, scrisă frumos",
+    "sceneta",
+    "concursul"
+   ],
+   "Lui Cipi îi place robotul."
+  ],
+  [
+   "Robotul care strânge gunoiul are efort...",
+   "mare",
+   [
+    "mic, pentru că se construiește într-o oră",
+    "zero",
+    "nul"
+   ],
+   "Robotul e foarte greu de construit."
+  ],
+  [
+   "Unde se află cererea către director în tabel?",
+   "efort mic, impact mare",
+   [
+    "efort mare, impact mic, lângă robot",
+    "efort mare, impact mare",
+    "în afara tabelului"
+   ],
+   "Cererea e o idee din căsuța verde."
+  ],
+  [
+   "Ce idee este în căsuța verde, alături de cerere?",
+   "coșurile pictate",
+   [
+    "robotul care strânge gunoiul din curte",
+    "sceneta",
+    "concursul"
+   ],
+   "Coșurile pictate au efort mic și impact mare."
+  ],
+  [
+   "Ce face robotul, după Bufi?",
+   "strânge doar gunoiul, fără să schimbe cauza",
+   [
+    "schimbă cauza și învață copiii să arunce la coș",
+    "pictează coșurile",
+    "scrie cererea"
+   ],
+   "Robotul ar strânge gunoiul, dar nu rezolvă cauza."
+  ],
+  [
+   "Ce înseamnă „criterii”?",
+   "regulile după care alegem",
+   [
+    "ideile cele mai ciudate de pe tablă",
+    "numele colegilor",
+    "bilețelele"
+   ],
+   "Criteriile sunt regulile după care alegem."
+  ],
+  [
+   "Când stabilim criteriile de alegere?",
+   "dinainte",
+   [
+    "după ce am ales deja soluția, la final",
+    "niciodată",
+    "la întâmplare"
+   ],
+   "Criteriile se stabilesc dinainte."
+  ],
+  [
+   "De ce mai multe minți sunt mai bune decât una?",
+   "au mai multe idei",
+   [
+    "se ceartă mai mult și termină mai repede",
+    "vorbesc mai tare",
+    "stau mai mult"
+   ],
+   "Mai multe minți au mai multe idei."
+  ],
+  [
+   "Ce face clasa după furtuna de idei?",
+   "grupează ideile asemănătoare",
+   [
+    "aruncă toate ideile la coș, fără să le citească",
+    "începe să certe ideile",
+    "pleacă"
+   ],
+   "După furtună, grupăm ideile asemănătoare."
+  ],
+  [
+   "Afișele și sceneta au același scop. Care?",
+   "să explice colegilor de ce nu aruncăm gunoaie pe jos",
+   [
+    "să facă bani pentru excursia clasei",
+    "să-l distreze pe director",
+    "să umple tabla"
+   ],
+   "Ambele explică de ce nu aruncăm gunoaie."
+  ],
+  [
+   "Care este o idee din brainstormingul clasei?",
+   "o patrulă eco în pauze",
+   [
+    "o piscină în curtea școlii, pentru toți copiii",
+    "o mașină",
+    "un avion"
+   ],
+   "Patrula eco e una dintre cele opt idei."
+  ],
+  [
+   "Care NU este o idee din brainstormingul clasei?",
+   "o piscină",
+   [
+    "flori în colț",
+    "o scenetă",
+    "un concurs"
+   ],
+   "Piscina nu e printre cele opt idei."
+  ],
+  [
+   "Ce sfat dă Bufi la final?",
+   "întâi multe idei, apoi alegem cu înțelepciune",
+   [
+    "alegem prima idee care ne vine în minte",
+    "nu avem nevoie de idei",
+    "ascultăm doar un coleg"
+   ],
+   "Bufi spune: întâi multe idei, apoi alegem."
+  ],
+  [
+   "Ce întrebare pune grupa în activitatea practică?",
+   "Cum am putea face pauza mai veselă pentru toți?",
+   [
+    "Cine e cel mai bun la fotbal din toată școala?",
+    "Când sună?",
+    "Cât e ceasul?"
+   ],
+   "Activitatea are această întrebare."
+  ],
+  [
+   "Câți copii sunt într-o grupă la activitatea practică?",
+   "patru",
+   [
+    "doisprezece, adică jumătate de clasă",
+    "unul",
+    "două sute"
+   ],
+   "Activitatea se face în grupe de patru."
+  ],
+  [
+   "Câte idei a avut grupa lui Cipi?",
+   "douăzeci",
+   [
+    "două, pentru că s-au certat tot timpul",
+    "una",
+    "nicio idee"
+   ],
+   "Cipi spune: „Noi am avut douăzeci de idei!”."
+  ],
+  [
+   "Care a fost cea mai bună idee a grupei lui Cipi?",
+   "o cutie cu jocuri de curte",
+   [
+    "o pauză de trei ore în fiecare zi de școală",
+    "un robot",
+    "o televiziune"
+   ],
+   "Cutia cu jocuri de curte o pot face chiar ei."
+  ],
+  [
+   "Ce idee din lecție are efort mare și impact mic?",
+   "robotul",
+   [
+    "cererea către director",
+    "coșurile pictate",
+    "sceneta"
+   ],
+   "Robotul e greu de făcut și nu schimbă cauza."
+  ],
+  [
+   "Ce idee din lecție are efort mic și impact mic?",
+   "afișele",
+   [
+    "coșurile pictate de copii, puse lângă bănci",
+    "robotul",
+    "cererea"
+   ],
+   "Afișele sunt în căsuța cu efort mic și impact mic."
+  ],
+  [
+   "Ce idee din lecție are efort mare și impact mare?",
+   "patrula eco",
+   [
+    "afișele despre plastic, lipite pe hol",
+    "robotul",
+    "sceneta"
+   ],
+   "Patrula eco cere mult efort, dar ajută mult."
+  ],
+  [
+   "Brainstormingul se face fără timp stabilit, cât vrem.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Avem un timp stabilit, de exemplu zece minute."
+  ],
+  [
+   "Care regulă ne cere să ascultăm ideile celorlalți și să le continuăm?",
+   "construim pe ideile altora",
+   [
+    "spunem doar ideile noastre, fără să ascultăm",
+    "criticăm",
+    "tăcem"
+   ],
+   "Construim pe ideile altora."
+  ],
+  [
+   "Ce problemă rezolvă clasa în această lecție?",
+   "gunoaiele din colțul curții",
+   [
+    "lipsa cărților din biblioteca orașului",
+    "gălăgia de pe hol",
+    "frigul"
+   ],
+   "Problema e gunoiul din colț."
+  ],
+  [
+   "Ce cauză a ales clasa în lecția trecută?",
+   "nimeni nu a cerut coșuri",
+   [
+    "vântul care aduce gunoaie din parc",
+    "soarele",
+    "ploaia"
+   ],
+   "Clasa a ales această cauză."
+  ],
+  [
+   "Cine ne ajută să găsim mai multe idei?",
+   "colegii din grup",
+   [
+    "nimeni, ideile vin doar când suntem singuri",
+    "televizorul",
+    "un robot"
+   ],
+   "Mai multe minți au mai multe idei."
+  ],
+  [
+   "Cuvântul „impact” se referă la...",
+   "cât de mult ajută",
+   [
+    "câți bani avem în pușculiță",
+    "câți copii sunt în clasă",
+    "cât de mare e tabla"
+   ],
+   "Impactul arată cât de mult ajută."
+  ],
+  [
+   "Cuvântul „efort” se referă la...",
+   "cât muncim ca s-o facem",
+   [
+    "cât de mult ajută soluția în curte",
+    "cât e de frumos",
+    "cât de des plouă"
+   ],
+   "Efortul: timp, materiale și oameni."
+  ],
+  [
+   "Ce simbol arată brainstormingul în lecție?",
+   "un nor cu fulger și un creier",
+   [
+    "un copac cu rădăcini și frunze",
+    "o stea",
+    "o lupă"
+   ],
+   "Brainstorming = furtună în creier."
+  ],
+  [
+   "Ce lecție vine după ce am găsit problema și cauza?",
+   "Imaginează: căutăm soluții",
+   [
+    "Empatizează: observăm din nou curtea",
+    "Reflectează",
+    "Comunică"
+   ],
+   "Acum căutăm soluții."
+  ],
+  [
+   "Ce face un copil în brainstorming dacă nu-i place o idee?",
+   "nu o critică și o notează",
+   [
+    "o critică imediat, ca să nu se piardă timpul",
+    "pleacă din grup",
+    "o rupe"
+   ],
+   "Regula a doua: fără critici."
+  ],
+  [
+   "Ce cuvânt lipsește? Nu spunem „Nu, pentru că…”, ci „___”.",
+   "Da, și…",
+   [
+    "Poate mâine, dacă mai avem timp…",
+    "Gata!",
+    "Nu!"
+   ],
+   "Spunem „Da, și…”."
+  ],
+  [
+   "Ce cuvânt lipsește? Alegem ideea cu efort mic și impact ___.",
+   "mare",
+   [
+    "mic, ca să nu ne obosim deloc",
+    "zero",
+    "mijlociu"
+   ],
+   "Căsuța verde: efort mic, impact mare."
+  ]
+ ],
+ "normal": [
+  [
+   "Care este ordinea corectă a pașilor?",
+   "brainstorming → grupăm ideile → alegem după criterii",
+   [
+    "alegem după criterii → brainstorming → grupăm",
+    "grupăm → alegem → brainstorming",
+    "alegem → uităm → brainstorming"
+   ],
+   "Întâi multe idei, apoi le grupăm și alegem."
+  ],
+  [
+   "De ce nu criticăm ideile în brainstorming?",
+   "o idee ciudată îi poate da altcuiva o idee bună",
+   [
+    "criticile fac ideile mai bune, dar se aud prea tare",
+    "nu avem voie să vorbim",
+    "ca să terminăm mai repede"
+   ],
+   "Criticile opresc curgerea ideilor."
+  ],
+  [
+   "Care răspuns respectă regula „construim pe ideile altora”?",
+   "Da, și putem picta coșurile în culorile școlii!",
+   [
+    "Nu, coșurile pictate sunt o idee proastă.",
+    "Asta e ideea mea, nu a ta.",
+    "Nu mai vreau să vorbesc."
+   ],
+   "„Da, și…” continuă ideea colegului."
+  ],
+  [
+   "Care răspuns încalcă regulile brainstormingului?",
+   "Robotul e o prostie, n-o scrie!",
+   [
+    "Da, și robotul ar putea fi o mascotă pictată pe coș!",
+    "Hai s-o notăm și pe asta!",
+    "Încă o idee: flori!"
+   ],
+   "Nu criticăm nicio idee."
+  ],
+  [
+   "Ce face clasa cu afișele și sceneta?",
+   "le pune în același grup, au același scop",
+   [
+    "le aruncă pe amândouă, pentru că sunt prea ușoare",
+    "alege doar sceneta",
+    "le desparte"
+   ],
+   "Ideile asemănătoare se grupează."
+  ],
+  [
+   "Ce înseamnă să alegem „cu înțelepciune”?",
+   "după criterii stabilite dinainte",
+   [
+    "după ce idee ne place cel mai mult la prima vedere",
+    "la întâmplare",
+    "după cine strigă"
+   ],
+   "Folosim efortul și impactul."
+  ],
+  [
+   "De ce lăsăm deoparte robotul?",
+   "e foarte greu de construit și nu schimbă cauza",
+   [
+    "e prea ușor de făcut și oricine l-ar putea face",
+    "e urât",
+    "nu e ciudat"
+   ],
+   "Efort mare, impact mic."
+  ],
+  [
+   "De ce cererea către director e o idee bună?",
+   "cere puțin efort și poate aduce coșuri",
+   [
+    "e foarte greu de scris, deci e o provocare bună",
+    "e amuzantă",
+    "e lungă"
+   ],
+   "Efort mic, impact mare."
+  ],
+  [
+   "De ce patrula eco nu e în căsuța verde?",
+   "cere mult efort, deși ajută mult",
+   [
+    "nu ajută deloc și cere puțin efort de la copii",
+    "e prea simplă",
+    "e interzisă"
+   ],
+   "Patrula are efort mare și impact mare."
+  ],
+  [
+   "Ce înseamnă efort mic?",
+   "ne trebuie puțin timp, puține materiale și oameni",
+   [
+    "ajută foarte puțin colegii și curtea",
+    "e foarte greu",
+    "costă mult"
+   ],
+   "Efortul mic înseamnă puține resurse."
+  ],
+  [
+   "Ce înseamnă impact mare?",
+   "soluția ajută foarte mult",
+   [
+    "soluția costă foarte mult și durează un an",
+    "soluția e grea",
+    "soluția e mică"
+   ],
+   "Impactul mare înseamnă că ajută mult."
+  ],
+  [
+   "Care idee ar avea, probabil, efort mic și impact mare pentru o clasă fără loc de citit?",
+   "o cutie cu cărți aduse de acasă",
+   [
+    "o bibliotecă nouă construită de clasă, cu etaj",
+    "nimic",
+    "o mutare a școlii"
+   ],
+   "Puțină muncă, mult ajutor."
+  ],
+  [
+   "Care idee ar avea efort mare și impact mic pentru pauza mai veselă?",
+   "un parc de distracții construit de clasă",
+   [
+    "o cutie cu jocuri de curte făcută de noi",
+    "jocuri cu coarda",
+    "o minge"
+   ],
+   "Efortul uriaș nu se potrivește cu ajutorul mic."
+  ],
+  [
+   "Ce face o grupă când timpul de brainstorming s-a terminat?",
+   "se oprește și trece la gruparea ideilor",
+   [
+    "continuă încă o oră, ca să aibă mai multe idei",
+    "pleacă acasă",
+    "ascunde bilețelele"
+   ],
+   "Timpul e stabilit dinainte."
+  ],
+  [
+   "De ce scriem ideile pe bilețele colorate?",
+   "le putem muta și grupa ușor pe tablă",
+   [
+    "ca să arate frumos în pozele pentru revista școlii",
+    "ca să le ducem acasă",
+    "ca să nu le citim"
+   ],
+   "Bilețelele se mută ușor."
+  ],
+  [
+   "Ce face un copil care spune „Da, și…”?",
+   "completează ideea colegului",
+   [
+    "respinge ideea colegului cu un motiv",
+    "schimbă subiectul",
+    "tace"
+   ],
+   "„Da, și…” construiește pe ideea altuia."
+  ],
+  [
+   "Care este diferența dintre brainstorming și alegere?",
+   "întâi adunăm idei, apoi alegem după criterii",
+   [
+    "întâi alegem, apoi adunăm idei noi",
+    "sunt același lucru",
+    "nu alegem niciodată"
+   ],
+   "Furtuna de idei vine înaintea alegerii."
+  ],
+  [
+   "Ce idee ar construi pe „coșuri pictate”?",
+   "coșuri pictate cu animale și un mesaj",
+   [
+    "să nu mai avem deloc coșuri în curtea școlii",
+    "un robot",
+    "o piscină"
+   ],
+   "Continuăm ideea colegului."
+  ],
+  [
+   "Ce greșeală face o grupă care alege doar ideea cea mai amuzantă?",
+   "nu folosește criteriile efort și impact",
+   [
+    "folosește prea multe criterii de alegere",
+    "are prea multe idei",
+    "lucrează prea repede"
+   ],
+   "Alegem după criterii, nu după amuzament."
+  ],
+  [
+   "Ce face clasa cu ideea robotului după ce o lasă deoparte?",
+   "o păstrează ca idee pentru viitor",
+   [
+    "râde de cel care a spus-o, în fața clasei",
+    "o rupe",
+    "o critică"
+   ],
+   "Bufi spune: poate îl inventezi tu când vei fi mare."
+  ],
+  [
+   "Cine stabilește criteriile de alegere?",
+   "grupul, dinainte",
+   [
+    "un singur copil, după ce vede ideile",
+    "nimeni",
+    "robotul"
+   ],
+   "Criteriile se stabilesc împreună, înainte."
+  ],
+  [
+   "Care e întrebarea de pornire a brainstormingului din lecție?",
+   "Cum am putea face ca în curte să fie coșuri și mai puține gunoaie?",
+   [
+    "Cine a aruncat gunoaiele în colț?",
+    "Ce culoare au coșurile?",
+    "De ce plouă?"
+   ],
+   "Brainstormingul pornește de la o întrebare „Cum am putea”."
+  ],
+  [
+   "Ce greșeală e în brainstormingul: „Fiecare spune o idee, apoi votăm repede”?",
+   "nu adună cât mai multe idei",
+   [
+    "adună prea multe idei",
+    "nu are nicio greșeală",
+    "e prea lung"
+   ],
+   "Regula întâi: cât mai multe idei."
+  ],
+  [
+   "De ce e bine să avem un timp stabilit?",
+   "ne concentrăm și nu ne lungim",
+   [
+    "ca să nu mai avem idei deloc",
+    "ca să ne grăbim să criticăm",
+    "ca să plecăm"
+   ],
+   "Timpul ne ajută să lucrăm concentrat."
+  ],
+  [
+   "Care este rolul tabelului cu patru căsuțe?",
+   "să vedem ușor efortul și impactul fiecărei idei",
+   [
+    "să desenăm ideile cele mai frumoase",
+    "să notăm numele",
+    "să ascundem ideile"
+   ],
+   "Tabelul compară ideile după criterii."
+  ],
+  [
+   "Ce idee din căsuța verde pot face copiii chiar ei?",
+   "coșurile pictate",
+   [
+    "un robot care strânge gunoiul",
+    "mașini de gunoi",
+    "un parc"
+   ],
+   "Coșurile pictate cer efort mic."
+  ],
+  [
+   "Care idee s-ar potrivi în grupul „să le explicăm colegilor”?",
+   "o scenetă despre plastic",
+   [
+    "un robot care strânge gunoiul",
+    "flori în colț",
+    "o cerere"
+   ],
+   "Sceneta explică de ce nu aruncăm gunoaie."
+  ],
+  [
+   "Florile în colț ar face locul...",
+   "mai plăcut",
+   [
+    "mai murdar",
+    "mai periculos",
+    "mai gol"
+   ],
+   "Florile fac colțul mai frumos."
+  ],
+  [
+   "Care e o regulă a brainstormingului?",
+   "notăm tot",
+   [
+    "ascultăm doar ideile bune",
+    "spunem o singură idee",
+    "criticăm tot"
+   ],
+   "Regula a cincea: notăm tot."
+  ],
+  [
+   "Ce ar spune Bufi despre o idee ciudată ca „coșuri care vorbesc”?",
+   "e binevenită, poate porni alte idei",
+   [
+    "e o prostie, nu o notăm",
+    "e interzisă",
+    "nu e o idee"
+   ],
+   "Ideile ciudate sunt binevenite."
+  ],
+  [
+   "Ce înseamnă să grupăm ideile?",
+   "punem împreună ideile asemănătoare",
+   [
+    "alegem una și le ștergem pe celelalte",
+    "le punem în ordinea alfabetului",
+    "le numărăm"
+   ],
+   "Ideile cu același scop stau împreună."
+  ],
+  [
+   "Câte reguli are brainstormingul și câte criterii are alegerea?",
+   "cinci reguli, două criterii",
+   [
+    "două reguli, cinci criterii",
+    "trei reguli, trei criterii",
+    "patru reguli, un criteriu"
+   ],
+   "Cinci reguli pentru idei, două criterii pentru alegere."
+  ],
+  [
+   "Ce face o soluție să aibă impact mare asupra gunoaielor?",
+   "schimbă cauza problemei",
+   [
+    "doar ascunde gunoaiele sub o pătură",
+    "e foarte scumpă",
+    "e veselă"
+   ],
+   "Soluțiile care schimbă cauza ajută cel mai mult."
+  ],
+  [
+   "Care regulă e încălcată: „Eu nu mai spun nimic, că ideile mele sunt ciudate.”?",
+   "ideile ciudate sunt binevenite",
+   [
+    "notăm tot",
+    "construim pe ideile altora",
+    "nicio regulă"
+   ],
+   "Și ideile ciudate sunt bune în brainstorming."
+  ],
+  [
+   "Ce face cel care notează ideile în brainstorming?",
+   "scrie tot ce se spune",
+   [
+    "scrie doar ideile care îi plac lui personal",
+    "alege soluția",
+    "critică"
+   ],
+   "Notăm tot, fără să alegem încă."
+  ],
+  [
+   "Ce idee din lecție e o acțiune de explicare pentru colegi?",
+   "sceneta",
+   [
+    "cererea către director, trimisă prin poștă",
+    "robotul",
+    "coșurile"
+   ],
+   "Sceneta le explică colegilor de ce nu aruncăm gunoaie."
+  ],
+  [
+   "Unde se află afișele în tabelul lecției?",
+   "efort mic, impact mic",
+   [
+    "efort mic, impact mare, în căsuța verde",
+    "efort mare, impact mic",
+    "efort mare, impact mare"
+   ],
+   "Afișele sunt ușor de făcut, dar ajută mai puțin."
+  ],
+  [
+   "Unde se află patrula eco în tabel?",
+   "efort mare, impact mare",
+   [
+    "efort mic, impact mic, cu afișele",
+    "efort mare, impact mic",
+    "efort mic, impact mare"
+   ],
+   "Patrula ajută mult, dar cere multă muncă."
+  ],
+  [
+   "Ce face o regulă de timp, de 10 minute, în brainstorming?",
+   "ne ajută să lucrăm concentrați",
+   [
+    "ne obligă să avem o singură idee foarte bună",
+    "ne oprește să scriem",
+    "nimic"
+   ],
+   "Timpul stabilit ne concentrează."
+  ],
+  [
+   "Brainstormingul înlocuiește alegerea soluției.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Întâi adunăm idei, apoi alegem separat."
+  ],
+  [
+   "Ce idee nouă ar putea construi un coleg pe „concurs clasa curată”?",
+   "un premiu pictat pentru clasa câștigătoare",
+   [
+    "să nu mai facem niciun concurs în școală",
+    "un robot",
+    "să certăm clasele"
+   ],
+   "„Da, și…” completează ideea."
+  ],
+  [
+   "Ce înseamnă efort mare?",
+   "multă muncă, timp sau materiale",
+   [
+    "ajutor foarte mare pentru toată curtea școlii",
+    "puțină muncă",
+    "nimic"
+   ],
+   "Efort mare = multe resurse."
+  ],
+  [
+   "Ce înseamnă impact mic?",
+   "ajută puțin",
+   [
+    "ajută foarte mult și pe foarte mulți oameni din școală",
+    "costă puțin",
+    "e ușor"
+   ],
+   "Impactul mic înseamnă că ajută puțin."
+  ],
+  [
+   "Ce face o clasă după ce alege soluția?",
+   "trece la planul de acțiune",
+   [
+    "începe un brainstorming nou, despre aceeași problemă",
+    "uită soluția",
+    "se ceartă"
+   ],
+   "După alegere urmează planificarea."
+  ],
+  [
+   "De ce sceneta și afișele nu sunt ideile principale ale clasei?",
+   "ajută mai puțin decât coșurile",
+   [
+    "sunt interzise la școală de director",
+    "sunt prea grele",
+    "nu sunt idei"
+   ],
+   "Efort mic, dar impact mic."
+  ],
+  [
+   "Câte idei au fost lipite pe tablă de clasa din lecție?",
+   "opt",
+   [
+    "trei, adică doar cele din căsuța verde",
+    "douăzeci",
+    "una"
+   ],
+   "Clasa din lecție a avut opt idei."
+  ],
+  [
+   "Care este un exemplu de resursă care face parte din efort?",
+   "timpul",
+   [
+    "impactul soluției asupra curții școlii",
+    "ideea ciudată",
+    "regula"
+   ],
+   "Efortul înseamnă timp, materiale și oameni."
+  ],
+  [
+   "Ce idee din cele opt e o competiție între clase?",
+   "concursul „clasa curată”",
+   [
+    "sceneta pentru colegi, jucată în sala de festivități",
+    "patrula",
+    "robotul"
+   ],
+   "Concursul e o idee din listă."
+  ],
+  [
+   "Ce nu facem cu ideea unui coleg în brainstorming?",
+   "nu râdem de ea",
+   [
+    "o notăm pe un bilețel colorat",
+    "o continuăm cu „Da, și…”",
+    "o lipim pe tablă"
+   ],
+   "Fără critici și fără râsete."
+  ],
+  [
+   "Ce se poate întâmpla dacă alegem fără criterii?",
+   "alegem o idee grea care ajută puțin",
+   [
+    "alegem mereu cea mai bună idee, fără nicio greșeală",
+    "nu se întâmplă nimic",
+    "terminăm mai bine"
+   ],
+   "Criteriile ne feresc de alegeri proaste."
+  ],
+  [
+   "Ce face Bufi când Cipi spune că îi place robotul?",
+   "îi explică efortul și impactul",
+   [
+    "îl ceartă pentru idee în fața clasei",
+    "alege robotul",
+    "îl ignoră"
+   ],
+   "Bufi explică de ce robotul nu e ales acum."
+  ],
+  [
+   "Ce spune Cipi că pot face chiar ei la pauza mai veselă?",
+   "o cutie cu jocuri de curte",
+   [
+    "un parc de distracții cu roller-coaster",
+    "o piscină",
+    "un teren nou"
+   ],
+   "Cutia cu jocuri e ușor de făcut și bucură pe toți."
+  ]
+ ],
+ "greu": [
+  [
+   "O grupă are ideile: „joc de șotron”, „coardă” și „șotron colorat pe asfalt”. Ce fac cu ele?",
+   "le grupează, sunt jocuri de curte",
+   [
+    "aleg doar coarda, fără criterii",
+    "le critică",
+    "le șterg pe toate"
+   ],
+   "Ideile asemănătoare se grupează."
+  ],
+  [
+   "Ce idee din tabel ar alege o clasă cu foarte puțin timp, dar care vrea să ajute mult?",
+   "cererea către director",
+   [
+    "patrula eco, cu ture în fiecare pauză",
+    "robotul",
+    "sceneta"
+   ],
+   "Efort mic, impact mare."
+  ],
+  [
+   "Care e cea mai potrivită continuare „Da, și…” pentru „Să facem afișe”?",
+   "Da, și să le facem cu desene despre plastic!",
+   [
+    "Nu, afișele nu ajută deloc la nimic.",
+    "Mai bine nu facem nimic.",
+    "Asta e prea ușor."
+   ],
+   "Construim pe ideea colegului."
+  ],
+  [
+   "Ce idee are probabil impact mai mare pentru gunoaie: un afiș sau coșuri lângă bănci?",
+   "coșurile lângă bănci",
+   [
+    "afișul, pentru că e mai colorat și vesel",
+    "sunt la fel",
+    "niciuna"
+   ],
+   "Coșurile schimbă direct cauza."
+  ],
+  [
+   "O idee cere materiale scumpe și multe luni de muncă. Ce efort are?",
+   "mare",
+   [
+    "mic, dacă ne place mult ideea",
+    "zero",
+    "nu se poate ști"
+   ],
+   "Timpul și materialele multe înseamnă efort mare."
+  ],
+  [
+   "De ce criteriile se stabilesc ÎNAINTE de alegere?",
+   "ca să alegem corect, nu după preferințe",
+   [
+    "ca să putem schimba criteriile după ce alegem",
+    "ca să pierdem timp",
+    "nu contează"
+   ],
+   "Criteriile stabilite dinainte fac alegerea dreaptă."
+  ],
+  [
+   "Pentru întrebarea „Cum am putea face pauza mai veselă?”, care idee e efort mic, impact mare?",
+   "o cutie cu jocuri de curte",
+   [
+    "un tobogan uriaș construit de copii",
+    "o piscină",
+    "un teren nou"
+   ],
+   "Cutia o fac chiar copiii și îi bucură pe toți."
+  ],
+  [
+   "Ce problemă are o soluție care doar strânge gunoiul, fără să schimbe cauza?",
+   "gunoiul apare iar",
+   [
+    "rezolvă cauza pentru totdeauna",
+    "e prea ieftină",
+    "nu are nicio problemă"
+   ],
+   "Robotul strânge gunoiul, dar copiii tot aruncă pe jos."
+  ],
+  [
+   "Care brainstorming respectă toate regulile?",
+   "multe idei, fără critici, notate pe bilețele",
+   [
+    "o idee, aleasă repede de un copil",
+    "multe idei, criticate pe rând",
+    "idei spuse, dar nescrise"
+   ],
+   "Respectăm toate cele cinci reguli."
+  ],
+  [
+   "Ce greșeală face grupa care critică fiecare idee pe loc?",
+   "oprește furtuna de idei",
+   [
+    "adună prea multe idei",
+    "grupează prea bine",
+    "lucrează prea încet"
+   ],
+   "Fără critici, ideile curg."
+  ],
+  [
+   "Un coleg spune „un câine care păzește colțul”. Ce construiești pe idee?",
+   "o mascotă pictată pe coș, care ne amintește regula",
+   [
+    "nimic, ideea e o prostie",
+    "o ceartă",
+    "o pedeapsă"
+   ],
+   "Din idei ciudate pot ieși idei bune."
+  ],
+  [
+   "Unde ai pune „flori în colț” în tabel, dacă plantarea e ușoară dar ajută puțin la gunoaie?",
+   "efort mic, impact mic",
+   [
+    "efort mare, impact mare",
+    "efort mic, impact mare",
+    "efort mare, impact mic"
+   ],
+   "Ușor de făcut, dar ajută puțin la gunoaie."
+  ],
+  [
+   "Ce idee merită aleasă dintre: A) efort mic, impact mare; B) efort mare, impact mic?",
+   "A",
+   [
+    "B",
+    "amândouă la fel",
+    "niciuna"
+   ],
+   "Căsuța verde e cea mai bună."
+  ],
+  [
+   "De ce Bufi spune despre robot: „Poate îl inventezi tu când vei fi mare”?",
+   "respectă ideea, chiar dacă nu o alegem acum",
+   [
+    "vrea să-l certe pe Cipi pentru idee",
+    "robotul e interzis",
+    "nu-i place ideea"
+   ],
+   "Nu criticăm ideile, chiar dacă nu le alegem."
+  ],
+  [
+   "Ce face o grupă când două idei au același scop?",
+   "le grupează împreună",
+   [
+    "le șterge pe amândouă de pe tablă",
+    "alege la întâmplare",
+    "se ceartă"
+   ],
+   "Grupăm ideile asemănătoare."
+  ],
+  [
+   "Care e scopul comun al patrulei eco și al afișelor?",
+   "să-i facă pe colegi să arunce la coș",
+   [
+    "să decoreze holul școlii pentru serbare",
+    "să-i sperie pe copii",
+    "să facă bani"
+   ],
+   "Ambele urmăresc să reducă gunoaiele."
+  ],
+  [
+   "Ce criterii ar folosi clasa pentru alegerea unei excursii, după metoda lecției?",
+   "efortul și impactul",
+   [
+    "culoarea autocarului și ora plecării",
+    "numele",
+    "vremea"
+   ],
+   "Aceleași criterii: efort și impact."
+  ],
+  [
+   "Clasa are 30 de minute pentru proiect. Ce idee e mai potrivită?",
+   "una cu efort mic",
+   [
+    "una care cere trei luni de lucru",
+    "una scumpă",
+    "una imposibilă"
+   ],
+   "Efortul trebuie să se potrivească cu timpul."
+  ],
+  [
+   "Ce înseamnă „furtună” în „furtună de idei”?",
+   "idei multe, care vin repede, una după alta",
+   [
+    "idei triste, ca vremea rea de toamnă",
+    "idei puține",
+    "idei certate"
+   ],
+   "Ca o furtună, ideile vin multe și repede."
+  ],
+  [
+   "Care pas lipsește? Brainstorming → ___ → Alegem după efort și impact",
+   "Grupăm ideile asemănătoare",
+   [
+    "Ne certăm pe idei",
+    "Ștergem tabla",
+    "Plecăm acasă"
+   ],
+   "După furtună, grupăm ideile."
+  ],
+  [
+   "Care pas lipsește? ___ → Grupăm ideile → Alegem după criterii",
+   "Brainstorming: cât mai multe idei",
+   [
+    "Alegem o idee la întâmplare",
+    "Criticăm ideile",
+    "Votăm robotul"
+   ],
+   "Întâi furtuna de idei."
+  ],
+  [
+   "Ce ar face patrula eco mai ușor de realizat?",
+   "să facă ture pe rând, câte doi copii",
+   [
+    "să stea toți copiii în fiecare pauză",
+    "să lucreze singur un copil",
+    "să nu aibă reguli"
+   ],
+   "Împărțirea muncii scade efortul."
+  ],
+  [
+   "Ce întrebare îți pui ca să afli efortul unei idei?",
+   "De cât timp, materiale și oameni e nevoie?",
+   [
+    "Cât de mult ne place ideea?",
+    "Cine a spus-o?",
+    "E amuzantă?"
+   ],
+   "Efortul se măsoară în timp, materiale și oameni."
+  ],
+  [
+   "Ce întrebare îți pui ca să afli impactul unei idei?",
+   "Cât de mult ajută la problemă?",
+   [
+    "Cât de greu e de făcut?",
+    "Câți bani costă?",
+    "Cine o face?"
+   ],
+   "Impactul arată cât ajută."
+  ],
+  [
+   "O grupă a avut 3 idei în 10 minute, alta 20. Ce a făcut probabil a doua grupă?",
+   "a respectat regula „fără critici”",
+   [
+    "a criticat fiecare idee",
+    "a lucrat singură",
+    "a ales prima idee"
+   ],
+   "Fără critici, ideile curg mai multe."
+  ],
+  [
+   "Care afirmație despre ideile ciudate e adevărată?",
+   "pot porni idei foarte bune",
+   [
+    "trebuie șterse imediat de pe tablă",
+    "sunt mereu cele alese",
+    "sunt interzise"
+   ],
+   "Ideile ciudate sunt binevenite."
+  ],
+  [
+   "Clasa alege coșurile pictate. Cum se potrivesc cu cauza „nimeni nu a cerut coșuri”?",
+   "aduc coșuri aproape de bănci",
+   [
+    "nu au nicio legătură cu cauza",
+    "fac curtea mai urâtă",
+    "mută problema"
+   ],
+   "Soluția răspunde cauzei."
+  ],
+  [
+   "Ce face un copil timid în brainstorming, după reguli?",
+   "își scrie ideile pe bilețele",
+   [
+    "nu spune nimic, pentru că ideile lui ar fi criticate",
+    "pleacă",
+    "tace"
+   ],
+   "Fiecare scrie ideile, fără teamă de critici."
+  ],
+  [
+   "Ce înseamnă „Notăm tot”?",
+   "nicio idee nu se pierde",
+   [
+    "scriem doar ideile cele mai bune",
+    "scriem doar numele",
+    "notăm cu note"
+   ],
+   "Toate ideile ajung pe bilețele."
+  ],
+  [
+   "Care idee NU ar intra în căsuța verde?",
+   "un robot inventat de copii",
+   [
+    "o cerere scrisă",
+    "coșuri pictate",
+    "o cutie de jocuri"
+   ],
+   "Robotul are efort mare."
+  ],
+  [
+   "De ce construim pe ideile altora?",
+   "ideile se completează și devin mai bune",
+   [
+    "ca să le luăm ideile ca fiind ale noastre",
+    "ca să le criticăm",
+    "ca să terminăm"
+   ],
+   "Împreună facem ideile mai bune."
+  ],
+  [
+   "Ce face mai întâi o clasă care vrea un colț de citit, după lecție?",
+   "un brainstorming cu multe idei",
+   [
+    "alege direct cea mai scumpă idee",
+    "cumpără rafturi",
+    "votează robotul"
+   ],
+   "Pasul Imaginează începe cu multe idei."
+  ],
+  [
+   "Care idee pentru colțul de citit are, probabil, impact mare și efort mic?",
+   "aducem cărți și perne de acasă",
+   [
+    "construim o bibliotecă nouă în curte",
+    "angajăm un bibliotecar",
+    "facem un etaj"
+   ],
+   "Puțină muncă, mult folos."
+  ],
+  [
+   "Ce greșeală face un copil care spune „Ideea mea e cea mai bună, nu mai ascult”?",
+   "nu construiește pe ideile altora",
+   [
+    "notează prea multe idei",
+    "e prea timid",
+    "nicio greșeală"
+   ],
+   "Ascultăm și continuăm ideile colegilor."
+  ],
+  [
+   "Ce întrebare ar porni un brainstorming bun pentru holul gălăgios?",
+   "Cum am putea face holul mai liniștit?",
+   [
+    "Cine țipă cel mai tare pe hol în pauza mare?",
+    "E gălăgie?",
+    "De ce țipă?"
+   ],
+   "Brainstormingul pornește de la „Cum am putea”."
+  ],
+  [
+   "Patrula eco are impact mare, dar efort mare. Ce ar face-o mai ușoară?",
+   "împărțirea pe ture",
+   [
+    "să patruleze toată clasa în fiecare pauză, toată săptămâna",
+    "să fie un singur copil",
+    "renunțarea la reguli"
+   ],
+   "Turele micșorează efortul fiecăruia."
+  ],
+  [
+   "Clasa are o idee cu efort mic și impact mic și una cu efort mare și impact mare. Pe care o încearcă întâi, cu timp puțin?",
+   "pe cea cu efort mic",
+   [
+    "pe cea cu efort mare, chiar dacă nu au timp destul",
+    "pe niciuna",
+    "pe amândouă deodată"
+   ],
+   "Cu timp puțin, începem cu ce putem face."
+  ],
+  [
+   "Ce idee îmbunătățește direct cauza „nimeni nu a cerut coșuri”?",
+   "cererea",
+   [
+    "sceneta despre plastic, jucată pentru clasele mici",
+    "florile",
+    "concursul"
+   ],
+   "Cererea cere coșuri."
+  ],
+  [
+   "Care idee e cea mai potrivită pentru cauza „copiii nu știu cât strică plasticul”?",
+   "afișele",
+   [
+    "cererea către director pentru coșuri noi, pictate",
+    "robotul",
+    "florile"
+   ],
+   "Afișele explică efectele plasticului."
+  ],
+  [
+   "Ce idee ar avea impact mare și pentru alte școli, dacă e făcută bine?",
+   "concursul între clase",
+   [
+    "un robot pe care nu îl poate construi nimeni din clasă",
+    "nimic",
+    "o piscină"
+   ],
+   "Un concurs poate fi extins."
+  ],
+  [
+   "Ce se întâmplă cu ideile dacă nu notăm tot?",
+   "se pierd idei bune",
+   [
+    "apar mai multe idei bune",
+    "ideile devin mai bune",
+    "nimic"
+   ],
+   "Notăm tot ca să nu pierdem nimic."
+  ],
+  [
+   "Care e problema cu regula „fiecare spune doar o idee”?",
+   "ar fi prea puține idei",
+   [
+    "ar fi prea multe idei pe tablă, de nu mai încap",
+    "e regula corectă",
+    "nicio problemă"
+   ],
+   "Brainstormingul cere cât mai multe idei."
+  ],
+  [
+   "Ce criteriu lipsește? Alegem soluția după efort și ___.",
+   "impact",
+   [
+    "cât de amuzantă e pentru cel care a spus-o",
+    "culoare",
+    "nume"
+   ],
+   "Cele două criterii: efort și impact."
+  ],
+  [
+   "Doi copii vor robotul, restul cererea. Ce face clasa, după lecție?",
+   "se uită la efort și impact",
+   [
+    "alege robotul, pentru că e mai interesant",
+    "se ceartă",
+    "renunță"
+   ],
+   "Criteriile decid, nu preferințele."
+  ],
+  [
+   "De ce o idee „ciudată” poate fi de folos chiar dacă nu e aleasă?",
+   "poate da altcuiva o idee bună",
+   [
+    "o putem folosi ca să râdem de cel care a spus-o",
+    "e mereu cea aleasă",
+    "nu e de folos"
+   ],
+   "O idee duce la alta."
+  ],
+  [
+   "Ce înseamnă că două idei sunt „asemănătoare”?",
+   "au același scop",
+   [
+    "au aceeași culoare a bilețelului pe care sunt scrise",
+    "sunt spuse de același copil",
+    "sunt lungi"
+   ],
+   "Le grupăm după scop."
+  ],
+  [
+   "Ce face greșit o grupă care alege robotul pentru că e „cel mai tare”?",
+   "ignoră efortul mare și impactul mic",
+   [
+    "ține cont de efort și impact",
+    "adună prea multe idei",
+    "nicio greșeală"
+   ],
+   "Alegem după criterii."
+  ],
+  [
+   "Care idee ar fi în căsuța „efort mare, impact mic” pentru pauza mai veselă?",
+   "o fântână cântătoare construită de copii",
+   [
+    "o minge adusă de acasă de un coleg",
+    "coarda",
+    "o cretă"
+   ],
+   "Efort uriaș, folos mic."
+  ],
+  [
+   "Ce face un copil care a avut o idee, dar a uitat-o până îi vine rândul?",
+   "o scrie imediat pe bilețel",
+   [
+    "o spune peste ceilalți, ca să nu o uite",
+    "tace",
+    "pleacă"
+   ],
+   "Notăm tot, pe bilețele."
+  ],
+  [
+   "Ce ar fi un exemplu de „Da, și…” pentru ideea cutiei de jocuri?",
+   "Da, și putem face un program cine o îngrijește!",
+   [
+    "Nu, o cutie nu ajută la nimic, e prea mică.",
+    "Nu-mi place.",
+    "E ideea mea."
+   ],
+   "Construim pe ideea colegului."
+  ],
+  [
+   "O clasă a avut 25 de idei și le-a grupat în 5 grupuri. Ce urmează?",
+   "alegerea după efort și impact",
+   [
+    "un alt brainstorming de o oră, cu aceeași întrebare",
+    "ștergem tabla",
+    "votăm robotul"
+   ],
+   "După grupare urmează alegerea."
+  ],
+  [
+   "Ce idee are efort mic, după lecție?",
+   "o cerere scrisă de mână",
+   [
+    "un robot programat de elevi să strângă gunoiul",
+    "o clădire",
+    "un parc nou"
+   ],
+   "Cererea se scrie repede, cu hârtie și pix."
+  ],
+  [
+   "De ce coșurile pictate au impact mare?",
+   "aduc coșuri lângă bănci, unde e nevoie",
+   [
+    "sunt colorate, deși sunt puse la poartă, departe",
+    "sunt scumpe",
+    "sunt grele"
+   ],
+   "Coșurile aproape schimbă cauza."
+  ],
+  [
+   "Care regulă ajută un copil timid să participe?",
+   "fără critici",
+   [
+    "doar ideile bune se spun, celelalte se păstrează",
+    "doar unul vorbește",
+    "fără bilețele"
+   ],
+   "Când nu sunt critici, toți îndrăznesc."
+  ]
+ ]
+}

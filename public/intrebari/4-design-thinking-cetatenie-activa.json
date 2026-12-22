@@ -1,0 +1,1562 @@
+{
+ "id": "4-design-thinking-cetatenie-activa",
+ "titlu": "Rolul meu în comunitate: decizii democratice și participare activă",
+ "clasa": 4,
+ "materie": "design-thinking",
+ "usor": [
+  [
+   "Ce este un cetățean activ?",
+   "o persoană care se implică în viața comunității",
+   [
+    "o persoană care doar privește ce fac alții, de pe margine",
+    "un om foarte grăbit",
+    "un sportiv"
+   ],
+   "Cetățeanul activ se implică."
+  ],
+  [
+   "Pot copiii să fie cetățeni activi?",
+   "da",
+   [
+    "nu"
+   ],
+   "Și copiii pot fi cetățeni activi."
+  ],
+  [
+   "Din câte comunități face parte copilul, după lecție?",
+   "din mai multe",
+   [
+    "doar dintr-una singură, familia",
+    "din niciuna",
+    "doar din clasă"
+   ],
+   "Copilul face parte din familie, clasă, școală și localitate."
+  ],
+  [
+   "Care este o comunitate din care faci parte?",
+   "clasa",
+   [
+    "un oraș din altă țară, pe care nu l-ai vizitat",
+    "un film",
+    "un joc video"
+   ],
+   "Clasa este o comunitate."
+  ],
+  [
+   "Care este un drept al elevului?",
+   "să fie ascultat",
+   [
+    "să facă doar ce vrea, fără reguli",
+    "să nu învețe",
+    "să strice lucrurile"
+   ],
+   "Elevul are dreptul să fie ascultat."
+  ],
+  [
+   "Care este o responsabilitate a elevului în școală?",
+   "să aibă grijă de lucrurile comune",
+   [
+    "să facă doar ce vrea el, oricând",
+    "să nu asculte pe nimeni",
+    "să strice băncile"
+   ],
+   "Grija pentru lucrurile comune e o responsabilitate."
+  ],
+  [
+   "Care este un alt drept al elevului?",
+   "să fie în siguranță",
+   [
+    "să-i jignească pe colegii lui",
+    "să nu vină la școală",
+    "să strige în oră"
+   ],
+   "Siguranța este un drept."
+  ],
+  [
+   "Care este o altă responsabilitate a elevului?",
+   "să-i respecte pe ceilalți",
+   [
+    "să ceară mereu să fie primul la toate",
+    "să-i certe pe alții",
+    "să nu se implice"
+   ],
+   "Respectul e o responsabilitate."
+  ],
+  [
+   "Ce înseamnă o decizie democratică?",
+   "fiecare își spune părerea și decide majoritatea",
+   [
+    "decide copilul cel mai înalt din clasă",
+    "decide cine strigă mai tare",
+    "decide unul singur"
+   ],
+   "Democrația înseamnă vot și majoritate."
+  ],
+  [
+   "Cum se ia o decizie democratică?",
+   "prin vot",
+   [
+    "prin ceartă, până obosesc ceilalți",
+    "prin forță",
+    "la întâmplare"
+   ],
+   "Decide majoritatea, prin vot."
+  ],
+  [
+   "Cine câștigă un vot?",
+   "majoritatea",
+   [
+    "cel care a propus primul o idee",
+    "cel mai mare",
+    "cel mai mic"
+   ],
+   "Câștigă propunerea cu cele mai multe voturi."
+  ],
+  [
+   "Paisprezece voturi pentru Colțul Poveștilor, zece pentru Cuibul Cititorilor. Ce nume câștigă?",
+   "Colțul Poveștilor",
+   [
+    "Cuibul Cititorilor, pentru că sună mai frumos",
+    "niciunul",
+    "amândouă"
+   ],
+   "14 voturi sunt mai multe decât 10."
+  ],
+  [
+   "Câte voturi a primit Colțul Poveștilor?",
+   "14",
+   [
+    "10",
+    "24",
+    "4"
+   ],
+   "Colțul Poveștilor a primit 14 voturi."
+  ],
+  [
+   "Câte voturi a primit Cuibul Cititorilor?",
+   "10",
+   [
+    "14",
+    "24",
+    "4"
+   ],
+   "Cuibul Cititorilor a primit 10 voturi."
+  ],
+  [
+   "Cei zece care au votat altfel au pierdut și nu mai contează.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Părerea lor a fost ascultată și respectată."
+  ],
+  [
+   "Ce facem după ce s-a votat?",
+   "respectăm decizia, cu toții",
+   [
+    "ne supărăm și nu mai vorbim cu cei care au câștigat",
+    "votăm iar și iar",
+    "plecăm"
+   ],
+   "Toată clasa respectă decizia."
+  ],
+  [
+   "Care este primul pas al unei decizii democratice?",
+   "fiecare își spune părerea",
+   [
+    "votăm imediat, fără să ascultăm",
+    "câștigă majoritatea",
+    "respectăm decizia"
+   ],
+   "Întâi fiecare își spune părerea."
+  ],
+  [
+   "Care este ultimul pas al unei decizii democratice?",
+   "respectăm decizia, cu toții",
+   [
+    "fiecare își spune părerea pe rând",
+    "ascultăm propunerile",
+    "votăm"
+   ],
+   "La final respectăm decizia."
+  ],
+  [
+   "Pe cine alegem ca reprezentant?",
+   "pe cineva care ascultă și e corect",
+   [
+    "doar pe cel mai bun prieten al nostru",
+    "pe cel mai înalt",
+    "pe cel care strigă"
+   ],
+   "Alegem un reprezentant corect."
+  ],
+  [
+   "Cum se numește grupul de elevi care îi reprezintă pe toți copiii școlii?",
+   "consiliul elevilor",
+   [
+    "echipa de fotbal a școlii, cu antrenorul",
+    "corul",
+    "clubul de șah"
+   ],
+   "Consiliul elevilor reprezintă elevii."
+  ],
+  [
+   "Ce face un cetățean activ când vede o problemă?",
+   "caută soluții și se implică",
+   [
+    "se plânge și atât, apoi pleacă",
+    "se preface că nu a văzut-o",
+    "râde"
+   ],
+   "Cetățeanul activ caută soluții."
+  ],
+  [
+   "Care este un exemplu de participare activă?",
+   "votez în clasă și îmi spun părerea",
+   [
+    "nu mă interesează nimic din ce se întâmplă",
+    "aștept să facă alții totul",
+    "stau deoparte"
+   ],
+   "Participarea înseamnă implicare."
+  ],
+  [
+   "Ce idee a propus consiliul elevilor în lecție?",
+   "o zi a jocurilor de altădată",
+   [
+    "o zi fără școală, pentru toți copiii",
+    "un concurs de mâncat",
+    "o excursie în străinătate"
+   ],
+   "Consiliul a propus o zi a jocurilor de altădată."
+  ],
+  [
+   "Cine ajută la organizarea zilei jocurilor?",
+   "profesorii și părinții",
+   [
+    "nimeni, copiii fac totul singuri, noaptea",
+    "primarul",
+    "un străin"
+   ],
+   "Profesorii și părinții ajută."
+  ],
+  [
+   "Ce votează clasele pentru ziua jocurilor?",
+   "data",
+   [
+    "culoarea pereților școlii",
+    "meniul de la cantină",
+    "numele directorului"
+   ],
+   "Clasele votează data."
+  ],
+  [
+   "Ce pregătește fiecare clasă pentru ziua jocurilor?",
+   "un joc",
+   [
+    "un tort mare pentru director",
+    "o lucrare de control",
+    "un film"
+   ],
+   "Fiecare clasă pregătește un joc."
+  ],
+  [
+   "Unde își pot spune copiii părerea în unele localități?",
+   "în consiliul copiilor",
+   [
+    "la o emisiune de televiziune, în fiecare seară",
+    "nicăieri",
+    "doar acasă"
+   ],
+   "În consiliul copiilor, primăria îi ascultă."
+  ],
+  [
+   "Despre ce vorbesc copiii în consiliul copiilor?",
+   "despre parcuri, străzi sau școli",
+   [
+    "despre jocurile video preferate",
+    "despre vacanțe în străinătate",
+    "despre filme"
+   ],
+   "Copiii vorbesc despre locurile din localitate."
+  ],
+  [
+   "Cine îi ascultă pe copiii din consiliul copiilor?",
+   "primăria",
+   [
+    "un magazin de jucării din oraș",
+    "nimeni",
+    "un cinematograf"
+   ],
+   "Primăria ascultă părerea copiilor."
+  ],
+  [
+   "Cum votează clasa la activitatea practică?",
+   "cu bilețele",
+   [
+    "strigând cât mai tare numele propunerii",
+    "prin ceartă",
+    "la întâmplare"
+   ],
+   "Votăm cu bilețele."
+  ],
+  [
+   "Ce propune Cipi pentru ultima zi de școală?",
+   "un picnic în parc",
+   [
+    "o excursie cu avionul la mare",
+    "o lucrare",
+    "un film"
+   ],
+   "Cipi propune un picnic."
+  ],
+  [
+   "Ce face Cipi dacă majoritatea alege altceva?",
+   "se bucură și așa",
+   [
+    "se supără și nu mai vine la școală",
+    "strigă",
+    "plânge"
+   ],
+   "Important e că a fost ascultat."
+  ],
+  [
+   "Ce cuvânt lipsește? Fiecare ___ contează.",
+   "voce",
+   [
+    "ceartă dintre colegi",
+    "notă",
+    "bancă"
+   ],
+   "Fiecare voce contează."
+  ],
+  [
+   "Ce înseamnă „majoritate”?",
+   "cei mai mulți",
+   [
+    "cei mai puțini, adică minoritatea",
+    "unul singur",
+    "nimeni"
+   ],
+   "Majoritatea înseamnă cei mai mulți."
+  ],
+  [
+   "Ce faci cu familia ca să ajuți comunitatea?",
+   "voluntariat",
+   [
+    "o listă de reclamații despre vecini",
+    "nimic",
+    "gălăgie"
+   ],
+   "Voluntariatul ajută comunitatea."
+  ],
+  [
+   "Ce acțiune de mediu poți face, cu adulții?",
+   "o plantare de copaci",
+   [
+    "o tăiere de copaci, singuri, în parc",
+    "aruncarea gunoaielor",
+    "nimic"
+   ],
+   "Ajutăm la plantări, cu adulții."
+  ],
+  [
+   "Ce rol are șeful clasei?",
+   "vorbește în numele colegilor",
+   [
+    "face doar ce vrea el, fără să întrebe",
+    "dă note",
+    "ceartă colegii"
+   ],
+   "Reprezentantul vorbește în numele nostru."
+  ],
+  [
+   "Cum se alege șeful clasei, după lecție?",
+   "prin vot",
+   [
+    "de doamna, singură, fără să întrebe",
+    "prin ceartă",
+    "la sorți mereu"
+   ],
+   "Reprezentantul se alege prin vot."
+  ],
+  [
+   "Familia este o comunitate în care ai un rol.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Și în familie avem roluri și responsabilități."
+  ],
+  [
+   "Localitatea este una dintre comunitățile copilului.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Copilul face parte și din localitate."
+  ],
+  [
+   "Ce face un cetățean activ în loc să se plângă?",
+   "imaginează soluții și le pune în practică",
+   [
+    "se plânge și mai tare, ca să-l audă toți",
+    "pleacă",
+    "doarme"
+   ],
+   "Cetățeanul activ acționează."
+  ],
+  [
+   "Ce pași ai metodei folosește un cetățean activ?",
+   "observăm, căutăm idei, ne organizăm, acționăm",
+   [
+    "ne plângem, așteptăm, uităm, renunțăm",
+    "ne certăm, plecăm",
+    "votăm, uităm"
+   ],
+   "Exact ca în pașii metodei."
+  ],
+  [
+   "Cine e profesorul din lecția despre cetățenie?",
+   "Bufi",
+   [
+    "Semi, semaforul cel prietenos",
+    "Cipi",
+    "primarul"
+   ],
+   "Lecția e predată de Bufi."
+  ],
+  [
+   "Ce credea Cipi despre rolul lui la început?",
+   "că doar învață și se joacă",
+   [
+    "că este primarul orașului lor",
+    "că nu face nimic",
+    "că e adult"
+   ],
+   "Bufi îi arată că face parte din comunitate."
+  ],
+  [
+   "Ce înseamnă „a vota”?",
+   "a-ți alege propunerea preferată",
+   [
+    "a te certa cu cei care nu sunt de acord",
+    "a pleca",
+    "a tăcea"
+   ],
+   "Votul exprimă alegerea fiecăruia."
+  ],
+  [
+   "Ce se întâmplă cu ideea celor care n-au câștigat votul?",
+   "poate fi folosită altă dată",
+   [
+    "se aruncă la coș și nu mai e amintită niciodată",
+    "e interzisă",
+    "e pedepsită"
+   ],
+   "Ideea poate fi numele revistei clasei."
+  ],
+  [
+   "Pentru ce poate fi folosit numele Cuibul Cititorilor mai târziu?",
+   "pentru revista clasei",
+   [
+    "pentru numele școlii, schimbat de primar",
+    "pentru o echipă de fotbal",
+    "pentru nimic"
+   ],
+   "Ideea poate fi folosită altă dată."
+  ],
+  [
+   "Un elev are dreptul să-și spună părerea.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "E unul dintre drepturile elevului."
+  ],
+  [
+   "Ce face un elev responsabil cu băncile din clasă?",
+   "are grijă de ele",
+   [
+    "le desenează cu pixul, ca să fie frumoase",
+    "le strică",
+    "le mută afară"
+   ],
+   "Grija pentru lucrurile comune."
+  ],
+  [
+   "Ce faci la vot în clasă?",
+   "îmi aleg propunerea",
+   [
+    "votez de mai multe ori, ca să câștige propunerea mea",
+    "strig",
+    "plec"
+   ],
+   "Fiecare votează o dată."
+  ],
+  [
+   "Cine respectă decizia democratică?",
+   "toată clasa",
+   [
+    "doar cei care au câștigat votul în clasă",
+    "nimeni",
+    "doar doamna"
+   ],
+   "Toți respectăm decizia."
+  ],
+  [
+   "Ce înseamnă să te implici?",
+   "să participi",
+   [
+    "să stai deoparte și să privești de la distanță",
+    "să dormi",
+    "să te superi"
+   ],
+   "Implicarea înseamnă participare."
+  ]
+ ],
+ "normal": [
+  [
+   "Care este ordinea pașilor unei decizii democratice?",
+   "părerea fiecăruia, ascultăm, votăm, câștigă majoritatea, respectăm",
+   [
+    "votăm, ne certăm, plecăm",
+    "câștigă cel mai mare, ceilalți tac",
+    "ascultăm, plecăm, votăm"
+   ],
+   "Cinci pași în ordine."
+  ],
+  [
+   "Câți copii au votat în total pentru numele colțului de lectură?",
+   "24",
+   [
+    "14",
+    "10",
+    "4"
+   ],
+   "14 + 10 = 24 de copii."
+  ],
+  [
+   "Cu câte voturi a câștigat Colțul Poveștilor?",
+   "cu 4 voturi mai mult",
+   [
+    "cu 14 voturi mai mult decât celălalt nume",
+    "cu 10 voturi",
+    "cu 24 de voturi"
+   ],
+   "14 − 10 = 4."
+  ],
+  [
+   "De ce cei zece nu au pierdut, după Bufi?",
+   "părerea lor a fost ascultată și respectată",
+   [
+    "pentru că au primit un premiu de consolare",
+    "pentru că s-a votat din nou",
+    "au pierdut"
+   ],
+   "În democrație, toate părerile contează."
+  ],
+  [
+   "Care este diferența dintre un drept și o responsabilitate?",
+   "dreptul e ce mi se cuvine, responsabilitatea e ce trebuie să fac",
+   [
+    "sunt exact același lucru, cu alt nume",
+    "dreptul e o pedeapsă",
+    "responsabilitatea e un premiu"
+   ],
+   "Avem și drepturi, și responsabilități."
+  ],
+  [
+   "„Să fiu ascultat” este...",
+   "un drept",
+   [
+    "o responsabilitate a celorlalți față de lucruri",
+    "o pedeapsă",
+    "un joc"
+   ],
+   "Elevul are dreptul să fie ascultat."
+  ],
+  [
+   "„Să am grijă de lucrurile comune” este...",
+   "o responsabilitate",
+   [
+    "un drept pe care îl primesc fără să fac nimic",
+    "o pedeapsă",
+    "un joc"
+   ],
+   "Grija e o responsabilitate."
+  ],
+  [
+   "„Să mă implic” este...",
+   "o responsabilitate",
+   [
+    "un drept pe care nu trebuie să-l folosesc niciodată",
+    "o pedeapsă",
+    "un premiu"
+   ],
+   "Implicarea e o responsabilitate."
+  ],
+  [
+   "„Să fiu în siguranță” este...",
+   "un drept",
+   [
+    "o responsabilitate a mea față de băncile clasei",
+    "o regulă de joc",
+    "o pedeapsă"
+   ],
+   "Siguranța e un drept."
+  ],
+  [
+   "De ce nu alegem ca reprezentant doar pe cel mai bun prieten?",
+   "reprezentantul trebuie să fie corect și să-i asculte pe toți",
+   [
+    "pentru că prietenii nu au voie să candideze niciodată",
+    "pentru că e prea ușor",
+    "nu contează"
+   ],
+   "Alegem după calități."
+  ],
+  [
+   "Care e o calitate bună a unui reprezentant?",
+   "ascultă și e corect",
+   [
+    "strigă cel mai tare din toată clasa",
+    "e cel mai înalt",
+    "are cele mai multe jucării"
+   ],
+   "Reprezentantul ascultă și e corect."
+  ],
+  [
+   "Ce face un reprezentant în consiliul elevilor?",
+   "spune părerea colegilor pe care îi reprezintă",
+   [
+    "spune doar ce vrea el, fără să-i întrebe",
+    "nimic",
+    "ceartă"
+   ],
+   "Vorbește în numele nostru."
+  ],
+  [
+   "Care e un mod de participare activă în clasă?",
+   "îmi spun părerea când se ia o hotărâre",
+   [
+    "stau deoparte și nu spun nimic niciodată",
+    "mă supăr",
+    "plec"
+   ],
+   "Părerea mea contează."
+  ],
+  [
+   "Ce diferență e între un cetățean activ și unul pasiv?",
+   "cel activ se implică, cel pasiv doar privește",
+   [
+    "cel activ doar privește, cel pasiv se implică",
+    "sunt la fel",
+    "niciunul nu face nimic"
+   ],
+   "Activ = se implică."
+  ],
+  [
+   "Care exemplu arată un copil cetățean activ?",
+   "propune coșuri noi și ajută la pictat",
+   [
+    "se plânge că e murdar, dar nu face nimic",
+    "aruncă gunoaie",
+    "strică băncile"
+   ],
+   "Implicarea aduce schimbare."
+  ],
+  [
+   "Cum ar decide democratic clasa unde merge în excursie?",
+   "fiecare propune, ascultăm, votăm, respectăm",
+   [
+    "hotărăște copilul care strigă cel mai tare",
+    "hotărăște unul la întâmplare",
+    "nu decide nimeni"
+   ],
+   "Aceiași pași democratici."
+  ],
+  [
+   "Ce faci dacă propunerea ta pierde la vot?",
+   "respect decizia, iar ideea mea poate fi folosită altă dată",
+   [
+    "mă supăr și nu mai particip la nimic",
+    "cer să se voteze până câștig",
+    "strig"
+   ],
+   "Respectăm decizia majorității."
+  ],
+  [
+   "Ce înseamnă „să ascultăm toate propunerile”?",
+   "fiecare idee e auzită înainte de vot",
+   [
+    "ascultăm doar propunerile prietenilor noștri",
+    "nu ascultăm nimic",
+    "ascultăm doar doamna"
+   ],
+   "Toate ideile sunt ascultate."
+  ],
+  [
+   "De ce votăm cu bilețele în activitatea practică?",
+   "fiecare votează liber, fără să fie influențat",
+   [
+    "ca să nu știe nimeni rezultatul votului",
+    "ca să pierdem bilețele",
+    "fără motiv"
+   ],
+   "Votul pe bilețele e liber."
+  ],
+  [
+   "Ce rol are un copil în familie, ca membru al comunității?",
+   "ajută la treburile casei",
+   [
+    "nu are niciun rol, adulții fac totul",
+    "doar se joacă",
+    "doar doarme"
+   ],
+   "În fiecare comunitate avem un rol."
+  ],
+  [
+   "Ce rol are un copil în localitate?",
+   "păstrează curățenia și respectă locurile comune",
+   [
+    "strică locurile comune când nu-l vede nimeni",
+    "nu are rol",
+    "se plânge"
+   ],
+   "Și în localitate avem un rol."
+  ],
+  [
+   "Ce face consiliul copiilor dintr-o localitate?",
+   "spune primăriei părerea copiilor despre locuri",
+   [
+    "conduce primăria în locul primarului",
+    "face temele",
+    "nimic"
+   ],
+   "Copiii sunt ascultați de primărie."
+  ],
+  [
+   "Care propunere ar putea fi discutată în consiliul copiilor?",
+   "un loc de joacă nou în cartier",
+   [
+    "un program de televiziune mai lung",
+    "mai multe bomboane",
+    "nimic"
+   ],
+   "Copiii vorbesc despre parcuri, străzi și școli."
+  ],
+  [
+   "Ce înseamnă voluntariat?",
+   "ajut fără să fiu plătit, pentru binele comunității",
+   [
+    "muncesc ca să primesc mulți bani",
+    "stau acasă",
+    "mă joc"
+   ],
+   "Voluntariatul e ajutor dat de bunăvoie."
+  ],
+  [
+   "Care e un exemplu de voluntariat potrivit pentru copii?",
+   "ajut cu familia la o acțiune de curățenie",
+   [
+    "curăț singur un râu adânc, fără adulți",
+    "lucrez noaptea",
+    "nimic"
+   ],
+   "Voluntariatul se face cu familia."
+  ],
+  [
+   "Ce face toată clasa după ce câștigă Colțul Poveștilor?",
+   "folosește numele ales",
+   [
+    "continuă să-l numească Cuibul Cititorilor",
+    "se ceartă",
+    "votează iar"
+   ],
+   "Respectăm decizia, cu toții."
+  ],
+  [
+   "Ce înseamnă „a respecta decizia”?",
+   "o acceptăm, chiar dacă am votat altfel",
+   [
+    "o schimbăm dacă nu ne place",
+    "o ignorăm",
+    "ne supărăm"
+   ],
+   "Respectăm decizia majorității."
+  ],
+  [
+   "Care e un drept care vine cu o responsabilitate?",
+   "să-mi spun părerea, dar și să-i ascult pe alții",
+   [
+    "să fac ce vreau, fără nicio grijă",
+    "să stric",
+    "să nu ascult"
+   ],
+   "Drepturile vin cu responsabilități."
+  ],
+  [
+   "De ce e important ca fiecare să-și spună părerea înainte de vot?",
+   "ca să alegem cunoscând toate ideile",
+   [
+    "ca să dureze mai mult ora de dirigenție",
+    "ca să ne certăm",
+    "nu e important"
+   ],
+   "Ascultăm toate propunerile."
+  ],
+  [
+   "Ce face un cetățean activ în pasul „ne organizăm”?",
+   "face un plan cu ceilalți",
+   [
+    "se plânge că nu are cine să-l ajute",
+    "pleacă",
+    "doarme"
+   ],
+   "Ne organizăm înainte să acționăm."
+  ],
+  [
+   "Ce ar face un copil activ care vede o bancă ruptă în parc?",
+   "anunță un adult sau propune repararea ei",
+   [
+    "o rupe și mai tare",
+    "nu spune nimic",
+    "se plânge"
+   ],
+   "Cetățeanul activ caută soluții."
+  ],
+  [
+   "Ce înseamnă „a reprezenta” clasa?",
+   "a vorbi în numele colegilor",
+   [
+    "a face doar ce-ți place ție",
+    "a lua notele colegilor",
+    "a pleca"
+   ],
+   "Reprezentantul duce părerea clasei mai departe."
+  ],
+  [
+   "Care e o greșeală la alegerea șefului clasei?",
+   "votez doar pentru că e prietenul meu",
+   [
+    "votez pentru cineva corect",
+    "ascult toți candidații",
+    "votez liber"
+   ],
+   "Alegem după calități, nu după prietenie."
+  ],
+  [
+   "Ce fac profesorii și părinții în ziua jocurilor?",
+   "ajută la organizare",
+   [
+    "se uită doar de la fereastră",
+    "nu vin",
+    "aleg jocurile"
+   ],
+   "Profesorii și părinții ajută."
+  ],
+  [
+   "Ce înseamnă „jocuri de altădată”?",
+   "jocurile pe care le jucau bunicii",
+   [
+    "jocurile video noi de pe telefon",
+    "jocuri de masă scumpe",
+    "nimic"
+   ],
+   "Jocuri ca șotronul sau coarda."
+  ],
+  [
+   "De ce e bine ca toate clasele să voteze data zilei jocurilor?",
+   "toți au cuvânt în decizie",
+   [
+    "ca să dureze mai mult hotărârea",
+    "ca să nu se decidă niciodată",
+    "nu e bine"
+   ],
+   "Decizia democratică include pe toți."
+  ],
+  [
+   "Ce urmează după vot, în pașii democrației?",
+   "câștigă majoritatea",
+   [
+    "fiecare își spune iar părerea",
+    "ascultăm din nou propunerile",
+    "ne certăm"
+   ],
+   "După vot, câștigă majoritatea."
+  ],
+  [
+   "Ce comunitate e cea mai mică, dintre acestea?",
+   "familia",
+   [
+    "localitatea, cu toate cartierele ei",
+    "școala",
+    "orașul"
+   ],
+   "Familia e o comunitate mică."
+  ],
+  [
+   "Ce comunitate cuprinde toate celelalte din lecție?",
+   "localitatea",
+   [
+    "familia, cu părinții și frații",
+    "clasa",
+    "banca"
+   ],
+   "Localitatea cuprinde școli și familii."
+  ],
+  [
+   "Câte propuneri de nume au fost pentru colțul de lectură?",
+   "două",
+   [
+    "zece, câte una pentru fiecare copil",
+    "una",
+    "niciuna"
+   ],
+   "Au fost două propuneri."
+  ],
+  [
+   "Ce face consiliul elevilor?",
+   "propune idei pentru școală",
+   [
+    "dă note elevilor la sfârșit de an",
+    "conduce primăria",
+    "nimic"
+   ],
+   "Consiliul elevilor propune activități."
+  ],
+  [
+   "Ce e un vot corect?",
+   "fiecare votează o singură dată",
+   [
+    "unii votează de două ori, dacă vor",
+    "votează doar prietenii",
+    "votează doamna"
+   ],
+   "Un copil, un vot."
+  ],
+  [
+   "Ce face un copil activ în clasă?",
+   "propune idei",
+   [
+    "tace mereu, chiar și când are o idee bună",
+    "doarme",
+    "se supără"
+   ],
+   "Își spune părerea."
+  ],
+  [
+   "Cine alege reprezentantul clasei?",
+   "colegii, prin vot",
+   [
+    "directorul, fără să-i întrebe pe copii",
+    "părinții",
+    "nimeni"
+   ],
+   "Reprezentantul e ales prin vot."
+  ],
+  [
+   "Ce înseamnă „hotărâre”?",
+   "decizie",
+   [
+    "ceartă între doi colegi de bancă",
+    "joc",
+    "temă"
+   ],
+   "O hotărâre este o decizie."
+  ],
+  [
+   "Ce drept are elevul la școală?",
+   "să învețe",
+   [
+    "să lipsească oricând, fără motiv",
+    "să strice",
+    "să jignească"
+   ],
+   "Elevul are dreptul să învețe."
+  ],
+  [
+   "Ce greșeală face un copil care rupe cărțile bibliotecii?",
+   "nu are grijă de lucrurile comune",
+   [
+    "are prea multă grijă de cărți",
+    "nu face nicio greșeală",
+    "citește prea mult"
+   ],
+   "Avem grijă de lucrurile comune."
+  ],
+  [
+   "Ce face un cetățean activ la o acțiune de curățenie din cartier?",
+   "participă cu familia",
+   [
+    "se uită de la geam cum lucrează alții",
+    "nu iese din casă",
+    "aruncă gunoaie"
+   ],
+   "Participarea activă."
+  ],
+  [
+   "Cine poate fi cetățean activ?",
+   "oricine, și copiii",
+   [
+    "doar adulții care au mașină și casă",
+    "doar primarul",
+    "nimeni"
+   ],
+   "Și copiii pot fi cetățeni activi."
+  ],
+  [
+   "Câte comunități numește Bufi?",
+   "patru",
+   [
+    "două, adică familia și clasa",
+    "zece",
+    "una"
+   ],
+   "Familia, clasa, școala și localitatea."
+  ],
+  [
+   "Ce poți face pentru clasă ca cetățean activ?",
+   "să ajut la ordinea din clasă",
+   [
+    "să las dezordine, că face altcineva curat",
+    "să mă cert",
+    "să lipsesc"
+   ],
+   "Fiecare ajută comunitatea lui."
+  ],
+  [
+   "Ce înseamnă „participare”?",
+   "să iei parte",
+   [
+    "să privești de departe, fără să ajuți",
+    "să pleci",
+    "să dormi"
+   ],
+   "Participarea înseamnă implicare."
+  ]
+ ],
+ "greu": [
+  [
+   "Într-o clasă de 26 de copii, 15 aleg teatru, 11 aleg excursie. Ce se alege?",
+   "teatrul",
+   [
+    "excursia, pentru că e mai distractivă",
+    "niciuna",
+    "amândouă"
+   ],
+   "15 > 11, câștigă teatrul."
+  ],
+  [
+   "Într-o clasă votează 22 de copii: 12 pentru picnic, 10 pentru film. Cu cât a câștigat picnicul?",
+   "cu 2 voturi",
+   [
+    "cu 12 voturi mai mult decât filmul",
+    "cu 10 voturi",
+    "cu 22 de voturi"
+   ],
+   "12 − 10 = 2."
+  ],
+  [
+   "La vot, 9 copii aleg „Steluțele”, 9 aleg „Albinuțele”. Ce face clasa?",
+   "discută și votează din nou",
+   [
+    "alege numele propus de cel mai înalt copil",
+    "renunță la nume",
+    "se ceartă"
+   ],
+   "La egalitate, discutăm și votăm iar."
+  ],
+  [
+   "Clasa a votat. Un copil nemulțumit spune: „Nu mă interesează, nu particip!”. Ce greșește?",
+   "nu respectă decizia majorității",
+   [
+    "a vorbit prea încet",
+    "a votat de prea multe ori și a încurcat numărătoarea voturilor",
+    "a ascultat prea mult"
+   ],
+   "Toată clasa respectă decizia."
+  ],
+  [
+   "Care pereche drept–responsabilitate se potrivește?",
+   "să fiu ascultat – să-i ascult și eu pe alții",
+   [
+    "să fiu în siguranță – să-i împing pe colegi",
+    "să-mi spun părerea – să nu-i las pe alții să vorbească",
+    "să învăț – să stric cărțile"
+   ],
+   "Drepturile vin cu responsabilități."
+  ],
+  [
+   "De ce un vot fără ca fiecare să-și spună părerea nu e complet democratic?",
+   "nu toate ideile au fost ascultate",
+   [
+    "votul e mereu greșit",
+    "pentru că votul e mereu greșit când sunt mulți copii în clasă",
+    "e complet democratic"
+   ],
+   "Primul pas e ca fiecare să-și spună părerea."
+  ],
+  [
+   "Andrei e cel mai bun prieten al tău, dar Ioana ascultă pe toți și e corectă. Pe cine votezi ca reprezentant?",
+   "pe Ioana",
+   [
+    "pe Andrei, pentru că e prietenul tău",
+    "pe nimeni",
+    "pe cel mai înalt"
+   ],
+   "Alegem pe cine ascultă și e corect."
+  ],
+  [
+   "Ce greșeală face un reprezentant care spune în consiliu doar ce vrea el?",
+   "nu-și reprezintă colegii",
+   [
+    "ascultă prea mult părerea colegilor",
+    "vorbește prea politicos",
+    "nicio greșeală"
+   ],
+   "Reprezentantul duce părerea colegilor."
+  ],
+  [
+   "Cum ar arăta pașii metodei pentru o problemă din parc, ca cetățean activ?",
+   "observăm, căutăm idei, ne organizăm, acționăm",
+   [
+    "ne plângem, așteptăm, uităm, renunțăm",
+    "votăm, uităm, plecăm",
+    "nimic"
+   ],
+   "Exact ca în pașii metodei."
+  ],
+  [
+   "Ce face un copil care își spune părerea, dar nu ascultă propunerile altora?",
+   "sare peste un pas democratic",
+   [
+    "respectă toți pașii democrației",
+    "votează greșit",
+    "nimic greșit"
+   ],
+   "Ascultăm toate propunerile."
+  ],
+  [
+   "Clasa vrea să schimbe ceva în parc. Cui îi duce propunerea, după lecție?",
+   "consiliului copiilor sau primăriei",
+   [
+    "unui magazin de jucării din centru",
+    "nimănui",
+    "doar colegilor"
+   ],
+   "Primăria ascultă consiliul copiilor."
+  ],
+  [
+   "Care situație arată un drept încălcat?",
+   "un coleg nu e lăsat să-și spună părerea",
+   [
+    "un coleg vorbește politicos",
+    "un coleg ascultă",
+    "un coleg votează"
+   ],
+   "Fiecare are dreptul să fie ascultat."
+  ],
+  [
+   "Care situație arată o responsabilitate neîndeplinită?",
+   "un elev desenează pe băncile clasei",
+   [
+    "un elev are grijă de cărțile din bibliotecă",
+    "un elev își ajută colegul",
+    "un elev votează"
+   ],
+   "Grija pentru lucrurile comune e o responsabilitate."
+  ],
+  [
+   "Ce ar face un cetățean activ dacă nu e de acord cu o decizie a clasei?",
+   "o respectă și propune altă idee data viitoare",
+   [
+    "se supără și pleacă din clasă",
+    "se ceartă",
+    "o strică pe ascuns, fără să spună nimănui, apoi se face că nu știe"
+   ],
+   "Respectăm decizia și ne spunem părerea politicos."
+  ],
+  [
+   "Ce face votul cu bilețele mai corect decât ridicarea mâinii?",
+   "fiecare votează fără să fie influențat de alții",
+   [
+    "e mai rapid și nimeni nu numără voturile",
+    "nu e mai corect",
+    "e mai rapid și nimeni nu mai trebuie să numere voturile la sfârșit"
+   ],
+   "Votul secret e liber."
+  ],
+  [
+   "De ce e importantă ziua jocurilor de altădată pentru cetățenie?",
+   "arată cum elevii propun, votează și organizează împreună",
+   [
+    "arată că doar adulții pot organiza ceva",
+    "e doar o zi liberă",
+    "nu e importantă"
+   ],
+   "E un exemplu de participare activă."
+  ],
+  [
+   "Care e ordinea corectă?",
+   "propunerea consiliului → votul claselor → pregătirea jocurilor",
+   [
+    "pregătirea jocurilor → votul → propunerea",
+    "votul → propunerea → nimic",
+    "votul claselor → propunerea consiliului → nimic altceva, apoi uitarea"
+   ],
+   "Ordinea din exemplul lecției."
+  ],
+  [
+   "Ce lipsește? Fiecare își spune părerea → ___ → Votăm → Câștigă majoritatea → Respectăm decizia",
+   "Ascultăm toate propunerile",
+   [
+    "Alege doamna singură, fără să mai întrebe pe nimeni",
+    "Plecăm acasă",
+    "Ne certăm"
+   ],
+   "Al doilea pas: ascultăm propunerile."
+  ],
+  [
+   "Ce lipsește? Fiecare își spune părerea → Ascultăm propunerile → Votăm → ___ → Respectăm decizia",
+   "Câștigă majoritatea",
+   [
+    "Câștigă cel mai mare",
+    "Votăm din nou",
+    "Ne supărăm"
+   ],
+   "Al patrulea pas: câștigă majoritatea."
+  ],
+  [
+   "Un copil spune: „Eu sunt doar copil, părerea mea nu contează.” Ce îi răspunzi?",
+   "fiecare voce contează, și a copiilor",
+   [
+    "să tacă și să asculte",
+    "nu contează nimic",
+    "are dreptate, doar adulții contează când se iau hotărâri"
+   ],
+   "Și copiii pot fi cetățeni activi."
+  ],
+  [
+   "Ce face un cetățean activ într-o acțiune de plantare?",
+   "ajută alături de adulți",
+   [
+    "plantează singur, noaptea, în parc",
+    "se uită",
+    "pleacă"
+   ],
+   "Ajutăm la plantări, cu adulții."
+  ],
+  [
+   "Ce idee din activitatea practică arată respectul pentru decizie?",
+   "Cipi se bucură chiar dacă majoritatea alege altceva",
+   [
+    "Cipi cere să se voteze până câștigă picnicul",
+    "Cipi pleacă",
+    "Cipi se supără"
+   ],
+   "Important e că am fost ascultați."
+  ],
+  [
+   "Care afirmație despre democrație e falsă?",
+   "decide cine strigă mai tare",
+   [
+    "decide majoritatea",
+    "fiecare își spune părerea",
+    "respectăm decizia"
+   ],
+   "Strigătul nu e democrație."
+  ],
+  [
+   "Care afirmație despre comunități e adevărată?",
+   "poți face parte din mai multe deodată",
+   [
+    "faci parte dintr-una singură, toată viața",
+    "copiii nu fac parte din nicio comunitate",
+    "comunitatea e doar familia"
+   ],
+   "Familia, clasa, școala, localitatea."
+  ],
+  [
+   "Ce are în comun clasa, școala și localitatea?",
+   "sunt comunități în care am un rol",
+   [
+    "sunt clădiri în care nu am voie să intru",
+    "nu au nimic în comun",
+    "sunt jocuri"
+   ],
+   "În fiecare avem un rol."
+  ],
+  [
+   "Ce face un copil care respectă dreptul colegilor de a fi ascultați?",
+   "nu-i întrerupe când vorbesc",
+   [
+    "vorbește peste ei ca să-și spună ideea",
+    "râde de ei",
+    "pleacă"
+   ],
+   "Respectul înseamnă ascultare."
+  ],
+  [
+   "Ce face o clasă cu ideea care a pierdut votul?",
+   "o păstrează pentru altă ocazie",
+   [
+    "o rupe și o aruncă",
+    "râde de ea",
+    "o interzice pentru totdeauna și nu mai vorbește despre ea"
+   ],
+   "Ideea poate fi folosită altă dată."
+  ],
+  [
+   "Care e o propunere potrivită pentru consiliul elevilor?",
+   "coșuri de reciclare pe fiecare hol",
+   [
+    "o vacanță de o lună în plus",
+    "pauze de o oră",
+    "fără teme pentru totdeauna, pentru toți elevii școlii"
+   ],
+   "O propunere realistă pentru școală."
+  ],
+  [
+   "Ce face un cetățean activ după ce a votat?",
+   "ajută la punerea deciziei în practică",
+   [
+    "se laudă că a votat",
+    "se plânge",
+    "uită de vot și nu mai face nimic până la votul următor"
+   ],
+   "Participarea continuă după vot."
+  ],
+  [
+   "De ce primăria ascultă consiliul copiilor?",
+   "copiii știu ce le trebuie în parcuri și școli",
+   [
+    "pentru că primarul e un copil",
+    "pentru că primarul este și el un copil care merge la școală",
+    "ca să se joace"
+   ],
+   "Copiii cunosc nevoile copiilor."
+  ],
+  [
+   "Ce sfat dă Bufi la finalul lecției?",
+   "fiecare voce contează, iar tu poți face schimbarea",
+   [
+    "doar adulții pot schimba ceva",
+    "nu te implica",
+    "stai deoparte"
+   ],
+   "Fiecare voce contează."
+  ],
+  [
+   "Ce ar face o clasă democratică dacă doi copii nu au apucat să-și spună propunerea?",
+   "îi ascultă înainte de vot",
+   [
+    "votează fără ei, ca să termine mai repede",
+    "îi ignoră",
+    "îi trimite afară"
+   ],
+   "Toți trebuie ascultați."
+  ],
+  [
+   "Ce arată faptul că ideea „Cuibul Cititorilor” poate deveni numele revistei?",
+   "ideile minorității nu se pierd",
+   [
+    "ideile minorității se aruncă mereu la coș",
+    "revista nu are nume",
+    "nimic"
+   ],
+   "Părerile tuturor sunt respectate."
+  ],
+  [
+   "O clasă votează: 8 pentru teatru, 12 pentru muzeu, 4 pentru parc. Ce câștigă?",
+   "muzeul",
+   [
+    "teatrul, pentru că a fost propus primul",
+    "parcul",
+    "niciuna"
+   ],
+   "12 e cel mai mare număr."
+  ],
+  [
+   "O clasă votează: 8 pentru teatru, 12 pentru muzeu, 4 pentru parc. Câți copii au votat?",
+   "24",
+   [
+    "20",
+    "12",
+    "16"
+   ],
+   "8 + 12 + 4 = 24."
+  ],
+  [
+   "Ce greșeală face un copil care votează de două ori?",
+   "încalcă regula „un copil, un vot”",
+   [
+    "respectă votul de două ori mai bine",
+    "nicio greșeală",
+    "votează prea puțin"
+   ],
+   "Fiecare votează o singură dată."
+  ],
+  [
+   "Care exemplu arată un cetățean activ în familie?",
+   "propune un program de reciclare acasă",
+   [
+    "lasă toate treburile pe seama părinților",
+    "se ceartă cu frații",
+    "nimic"
+   ],
+   "Și în familie putem fi activi."
+  ],
+  [
+   "Ce face un reprezentant bun după o ședință a consiliului elevilor?",
+   "le spune colegilor ce s-a hotărât",
+   [
+    "păstrează secret tot ce s-a discutat",
+    "uită",
+    "pleacă"
+   ],
+   "Reprezentantul comunică."
+  ],
+  [
+   "Ce nu e o decizie democratică?",
+   "doamna alege singură, fără să întrebe",
+   [
+    "toată clasa votează cu bilețele, pe rând",
+    "fiecare își spune părerea",
+    "respectăm majoritatea"
+   ],
+   "Democrația înseamnă vot."
+  ],
+  [
+   "Ce face un copil care s-a plâns de gunoi, dacă vrea să devină cetățean activ?",
+   "propune o soluție și ajută",
+   [
+    "se plânge și mai tare, la toată lumea",
+    "pleacă",
+    "nu face nimic"
+   ],
+   "Trecem de la plângere la acțiune."
+  ],
+  [
+   "De ce ascultăm propunerile înainte de vot?",
+   "ca să votăm știind toate variantele",
+   [
+    "ca să ne plictisim",
+    "ca să ne certăm",
+    "ca votul să dureze cât mai mult și să pierdem ora"
+   ],
+   "Votul informat e mai bun."
+  ],
+  [
+   "De ce e bine ca reprezentantul să fie corect?",
+   "ia în seamă părerea tuturor",
+   [
+    "îi favorizează doar pe prietenii lui",
+    "e mai înalt",
+    "nu contează"
+   ],
+   "Corectitudinea e importantă."
+  ],
+  [
+   "Ce face un copil activ la ședința consiliului copiilor?",
+   "spune ce le trebuie copiilor în parc",
+   [
+    "cere bomboane pentru toți copiii",
+    "doarme",
+    "se joacă pe telefon"
+   ],
+   "Își spune părerea despre locuri."
+  ],
+  [
+   "Ce ar putea propune un copil primăriei, prin consiliul copiilor?",
+   "o trecere de pietoni lângă școală",
+   [
+    "o vacanță în plus pentru toți elevii",
+    "mai multe jocuri video",
+    "nimic"
+   ],
+   "O propunere utilă pentru siguranță."
+  ],
+  [
+   "Ce înseamnă că un drept vine cu o responsabilitate?",
+   "dacă am dreptul să vorbesc, am și datoria să ascult",
+   [
+    "dacă am un drept, nu am nicio datorie",
+    "drepturile sunt pedepse",
+    "nimic"
+   ],
+   "Drepturile și responsabilitățile merg împreună."
+  ],
+  [
+   "De ce nu decidem prin ceartă?",
+   "nu e corect și nu toți sunt ascultați",
+   [
+    "pentru că e prea liniștită",
+    "e la fel de corect",
+    "pentru că cearta durează prea puțin și nu ajunge timpul"
+   ],
+   "Decizia democratică e corectă."
+  ],
+  [
+   "Ce face clasa dacă majoritatea a ales o activitate care unora nu le place?",
+   "o fac toți împreună, respectând decizia",
+   [
+    "o fac doar cei care au votat-o",
+    "nu o face nimeni",
+    "o schimbă"
+   ],
+   "Respectăm decizia, cu toții."
+  ],
+  [
+   "Ce face un cetățean activ după ce găsește o soluție?",
+   "o pune în practică",
+   [
+    "o ține pentru el, ca să nu i-o ia alții",
+    "o uită",
+    "se laudă"
+   ],
+   "Cetățeanul activ acționează."
+  ],
+  [
+   "Ce dovedește ziua jocurilor de altădată?",
+   "elevii pot organiza lucruri, cu sprijinul adulților",
+   [
+    "adulții nu au nevoie de copii",
+    "elevii nu pot face nimic",
+    "nimic"
+   ],
+   "Participarea activă a elevilor."
+  ],
+  [
+   "Ce face o clasă la egalitate de voturi?",
+   "discută și votează din nou",
+   [
+    "dă cu banul fără să discute",
+    "aruncă bilețelele",
+    "alege numele cel mai lung, ca să fie corect pentru toți"
+   ],
+   "La egalitate, mai discutăm."
+  ],
+  [
+   "Ce face un copil care a câștigat votul față de cei care au pierdut?",
+   "îi respectă și nu râde de ei",
+   [
+    "se laudă și râde de ei",
+    "se laudă tot restul zilei și râde de ei în pauză",
+    "îi ceartă"
+   ],
+   "Respectăm pe cei cu altă părere."
+  ],
+  [
+   "Ce comunitate e afectată când un copil strică un leagăn din parc?",
+   "localitatea",
+   [
+    "doar familia lui, nimeni altcineva",
+    "nimeni",
+    "doar clasa"
+   ],
+   "Parcul e al localității."
+  ]
+ ]
+}

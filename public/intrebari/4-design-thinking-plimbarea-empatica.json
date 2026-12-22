@@ -1,0 +1,1564 @@
+{
+ "id": "4-design-thinking-plimbarea-empatica",
+ "titlu": "Empatizează: localitatea mea, nevoile și problemele ei",
+ "clasa": 4,
+ "materie": "design-thinking",
+ "usor": [
+  [
+   "Care este primul pas al metodei Design Thinking învățat în lecție?",
+   "Empatizează",
+   [
+    "Acționează",
+    "Comunică",
+    "Reflectează"
+   ],
+   "Primul pas este Empatizează: ne uităm cu ochi noi la locul în care trăim."
+  ],
+  [
+   "Localitatea în care trăiesc oamenii împreună este o...",
+   "comunitate",
+   [
+    "clădire",
+    "familie",
+    "o singură familie mare"
+   ],
+   "Satul, comuna sau orașul sunt o comunitate."
+  ],
+  [
+   "Care dintre acestea este un loc comun al localității?",
+   "biblioteca",
+   [
+    "dormitorul meu",
+    "ghiozdanul",
+    "penarul colegului"
+   ],
+   "Biblioteca o folosesc toți oamenii din localitate."
+  ],
+  [
+   "Leagănele din parc sunt stricate de mult timp. Ce este aceasta?",
+   "o problemă a comunității",
+   [
+    "o nevoie împlinită a copiilor",
+    "o regulă a parcului",
+    "un joc nou al copiilor"
+   ],
+   "Copiii au nevoie de un loc de joacă sigur, iar nevoia nu e împlinită."
+  ],
+  [
+   "Ce culoare primește pe hartă o zonă cu o problemă care cere schimbare?",
+   "roșu",
+   [
+    "verde",
+    "galben",
+    "albastru"
+   ],
+   "Roșul arată o problemă care cere o schimbare."
+  ],
+  [
+   "Ce culoare primește pe hartă o zonă care funcționează bine și ne place?",
+   "verde",
+   [
+    "roșu",
+    "galben",
+    "negru"
+   ],
+   "Verde înseamnă că acolo lucrurile merg bine."
+  ],
+  [
+   "Ce culoare primește o zonă care merge, dar se poate îmbunătăți?",
+   "galben",
+   [
+    "verde",
+    "roșu",
+    "albastru"
+   ],
+   "Galbenul arată ce se poate face mai bine."
+  ],
+  [
+   "Cu cine facem plimbarea empatică?",
+   "cu grupul și doamna învățătoare",
+   [
+    "singuri, fiecare pe drumul lui",
+    "cu un necunoscut de pe stradă",
+    "cu un necunoscut întâlnit pe stradă"
+   ],
+   "Plimbarea se face în grup, împreună cu un adult."
+  ],
+  [
+   "Cum mergem în timpul plimbării empatice?",
+   "încet, observând cu atenție",
+   [
+    "cu ochii în telefon",
+    "în fugă, ca să terminăm mai repede",
+    "fiecare în altă parte"
+   ],
+   "Mergem încet ca să observăm detaliile."
+  ],
+  [
+   "Ce folosim în plimbarea empatică pentru a observa?",
+   "toate simțurile",
+   [
+    "doar telefonul cu care facem poze",
+    "doar ochii",
+    "doar mâinile"
+   ],
+   "Ne uităm, ascultăm, mirosim și observăm cum se simt oamenii."
+  ],
+  [
+   "Unde notăm ce am observat în plimbare?",
+   "în caiet sau într-un desen",
+   [
+    "pe pereții școlii",
+    "pe mâna colegului",
+    "nicăieri, ținem minte"
+   ],
+   "Notăm în caiet sau desenăm."
+  ],
+  [
+   "Cine poate face fotografii în timpul plimbării empatice?",
+   "doamna învățătoare",
+   [
+    "un trecător oarecare",
+    "oricine de pe stradă",
+    "copilul care fuge primul"
+   ],
+   "Adultul care ne însoțește poate face fotografii."
+  ],
+  [
+   "Cum se numește discuția în care punem întrebări oamenilor ca să aflăm ce cred?",
+   "interviu",
+   [
+    "concurs",
+    "serbare",
+    "ghicitoare"
+   ],
+   "Când întrebăm oamenii și îi ascultăm, facem un interviu."
+  ],
+  [
+   "Ce facem la finalul unui interviu?",
+   "mulțumim",
+   [
+    "plecăm fără un cuvânt",
+    "ne certăm",
+    "cerem un cadou"
+   ],
+   "Ultimul pas al interviului este mulțumirea."
+  ],
+  [
+   "Care este primul pas al unui interviu?",
+   "pregătim întrebările",
+   [
+    "plecăm",
+    "notăm răspunsurile",
+    "mulțumim persoanei pentru răspunsuri"
+   ],
+   "Înainte de interviu ne pregătim întrebările."
+  ],
+  [
+   "Care este o întrebare deschisă, bună pentru interviu?",
+   "Ce ați schimba în curtea școlii?",
+   [
+    "Vă place curtea?",
+    "Aveți o bancă?",
+    "E curată curtea?"
+   ],
+   "La o întrebare deschisă nu se răspunde doar cu da sau nu."
+  ],
+  [
+   "O întrebare deschisă primește ca răspuns doar „da” sau „nu”.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Întrebarea deschisă cere un răspuns mai lung, cu păreri și motive."
+  ],
+  [
+   "Plimbarea empatică ne ajută să descoperim nevoile și problemele locului.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Așa observăm ce merge bine și ce trebuie schimbat."
+  ],
+  [
+   "Terenul de sport pe care toți îl îndrăgesc primește pe hartă culoarea...",
+   "verde",
+   [
+    "roșu",
+    "galben",
+    "gri"
+   ],
+   "Ce funcționează bine și ne place primește verde."
+  ],
+  [
+   "Colțul curții în care se adună ambalaje primește culoarea...",
+   "roșu",
+   [
+    "verde",
+    "galben",
+    "albastru"
+   ],
+   "Gunoaiele sunt o problemă care cere o schimbare."
+  ],
+  [
+   "Banca ruptă din curte primește culoarea...",
+   "galben",
+   [
+    "verde",
+    "negru",
+    "albastru"
+   ],
+   "Banca se poate repara, deci se poate îmbunătăți: galben."
+  ],
+  [
+   "Care dintre acestea este o nevoie a comunității?",
+   "aer și apă curate",
+   [
+    "o jucărie scumpă",
+    "o mașină nouă pentru mine",
+    "un telefon pentru fiecare"
+   ],
+   "Toți oamenii au nevoie de aer și apă curate."
+  ],
+  [
+   "Ce simț folosim când ascultăm zgomotele din jur?",
+   "auzul",
+   [
+    "mirosul",
+    "gustul",
+    "pipăitul"
+   ],
+   "Cu urechile auzim ce se întâmplă în jur."
+  ],
+  [
+   "Ce simț folosim când simțim un miros urât lângă tomberoane?",
+   "mirosul",
+   [
+    "auzul",
+    "văzul",
+    "gustul"
+   ],
+   "Nasul ne ajută să simțim mirosurile."
+  ],
+  [
+   "Grădina de flori a școlii e îngrijită și frumoasă. Ce culoare primește?",
+   "verde",
+   [
+    "roșu",
+    "galben",
+    "portocaliu"
+   ],
+   "Ce e bine și ne place primește verde."
+  ],
+  [
+   "Satul, comuna și orașul sunt exemple de...",
+   "localități",
+   [
+    "școli",
+    "familii",
+    "parcuri"
+   ],
+   "Sat, comună, oraș: toate sunt localități."
+  ],
+  [
+   "În timpul plimbării, putem atinge lucrurile murdare ca să le cercetăm.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Nu atingem lucruri murdare sau periculoase."
+  ],
+  [
+   "În plimbarea empatică, stăm tot timpul cu grupul.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Stăm cu grupul ca să fim în siguranță."
+  ],
+  [
+   "Cui îi putem lua un interviu despre curtea școlii?",
+   "îngrijitoarei școlii",
+   [
+    "unui necunoscut din autobuz",
+    "unei persoane de la televizor",
+    "nimănui, e interzis"
+   ],
+   "Îi întrebăm pe colegi, profesori, îngrijitoare sau părinți."
+  ],
+  [
+   "Ce înseamnă să empatizezi?",
+   "să înțelegi ce simt și ce le trebuie altora",
+   [
+    "să faci un desen frumos",
+    "să câștigi un concurs cu ajutorul colegilor",
+    "să rezolvi repede totul"
+   ],
+   "Empatia înseamnă să te pui în locul celorlalți."
+  ],
+  [
+   "Ce desenăm după plimbarea empatică?",
+   "harta locului, cu zone colorate",
+   [
+    "un peisaj de munte",
+    "un portret al doamnei învățătoare, în culori",
+    "un animal fantastic"
+   ],
+   "Facem harta și colorăm zonele cu verde, galben și roșu."
+  ],
+  [
+   "Ce facem în al treilea pas al interviului?",
+   "ascultăm și notăm",
+   [
+    "ne prezentăm",
+    "mulțumim",
+    "pregătim întrebările"
+   ],
+   "Pasul trei: ascultăm atent și notăm."
+  ],
+  [
+   "Ce facem în al doilea pas al interviului?",
+   "ne prezentăm și cerem voie",
+   [
+    "mulțumim și plecăm",
+    "pregătim întrebările",
+    "desenăm harta"
+   ],
+   "Pasul doi: ne prezentăm și cerem voie."
+  ],
+  [
+   "Când o nevoie a comunității nu e împlinită, spunem că avem o...",
+   "problemă",
+   [
+    "soluție",
+    "sărbătoare",
+    "hartă"
+   ],
+   "O nevoie neîmplinită este o problemă a comunității."
+  ],
+  [
+   "Care loc ajută oamenii bolnavi din localitate?",
+   "dispensarul",
+   [
+    "biblioteca",
+    "sala de sport a școlii",
+    "primăria"
+   ],
+   "La dispensar primesc ajutor cei bolnavi."
+  ],
+  [
+   "Unde găsesc copiii cărți de împrumutat în localitate?",
+   "la bibliotecă",
+   [
+    "la dispensar",
+    "la primărie",
+    "în parc"
+   ],
+   "Biblioteca este locul cărților."
+  ],
+  [
+   "Primăria este un loc comun al localității.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Primăria e a tuturor locuitorilor."
+  ],
+  [
+   "Ce scrie bine întrebarea deschisă din lecție?",
+   "Ce vă place la curtea școlii?",
+   [
+    "Vă place curtea școlii?",
+    "Curtea e mare?",
+    "Aveți coș de gunoi?"
+   ],
+   "Întrebarea care începe cu „Ce” cere o părere, nu doar da sau nu."
+  ],
+  [
+   "Care este o întrebare închisă, la care se răspunde doar cu da sau nu?",
+   "Vă place curtea?",
+   [
+    "Ce ați schimba aici?",
+    "De ce se adună gunoaie?",
+    "Ce vă place cel mai mult?"
+   ],
+   "„Vă place curtea?” primește doar da sau nu."
+  ],
+  [
+   "În timpul plimbării, vorbim singuri cu necunoscuții?",
+   "nu",
+   [
+    "da"
+   ],
+   "Nu vorbim singuri cu necunoscuți; stăm cu grupul și cu adultul."
+  ],
+  [
+   "Ce animal-profesor ne învață lecția despre Design Thinking?",
+   "Bufi, bufnița",
+   [
+    "Semi, semaforul",
+    "un pisoi",
+    "un cățel"
+   ],
+   "Profesorul din lecție este Bufi, bufnița."
+  ],
+  [
+   "Prin ce locuri se face plimbarea empatică din lecție?",
+   "prin curtea școlii sau prin cartier",
+   [
+    "prin pădure, noaptea",
+    "pe autostradă",
+    "prin alt oraș, singuri"
+   ],
+   "Mergem prin curtea școlii sau prin cartier."
+  ],
+  [
+   "Ce vrea să spună „ochi noi” în lecție?",
+   "să privim ca un explorator",
+   [
+    "să purtăm ochelari noi",
+    "să închidem ochii",
+    "să ne uităm doar la televizor"
+   ],
+   "Privim atent, ca și cum am vedea locul prima dată."
+  ],
+  [
+   "Ce observăm când ne întrebăm „cum se simt oamenii”?",
+   "starea oamenilor pe care îi întâlnim",
+   [
+    "culoarea mașinilor",
+    "câte case sunt",
+    "prețul lucrurilor"
+   ],
+   "Observăm și cum se simt oamenii, nu doar locurile."
+  ],
+  [
+   "Care este o nevoie a copiilor dintr-un oraș?",
+   "un loc de joacă sigur",
+   [
+    "o stradă fără trotuar",
+    "un parc închis mereu",
+    "o școală fără bănci"
+   ],
+   "Copiii au nevoie de locuri de joacă sigure."
+  ],
+  [
+   "Străzile sigure sunt o nevoie a comunității.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Toți oamenii au nevoie de străzi sigure."
+  ],
+  [
+   "Când facem harta în trei culori?",
+   "după plimbarea empatică",
+   [
+    "înainte să ieșim din clasă",
+    "în timpul interviului",
+    "la sfârșitul anului"
+   ],
+   "Întâi plimbarea, apoi desenăm harta."
+  ],
+  [
+   "Ce cuvânt lipsește? Verde: ce funcționează ___ și ne place.",
+   "bine",
+   [
+    "rău",
+    "greu",
+    "puțin"
+   ],
+   "Verde arată ce funcționează bine."
+  ],
+  [
+   "Ce cuvânt lipsește? Roșu: o problemă care cere o ___.",
+   "schimbare",
+   [
+    "pauză",
+    "poză",
+    "lecție"
+   ],
+   "Roșul arată o problemă care cere schimbare."
+  ],
+  [
+   "Ce instrument te ajută să privești ca un explorator?",
+   "lupa",
+   [
+    "ciocanul",
+    "foarfeca",
+    "umbrela"
+   ],
+   "Lupa arată că ne uităm atent la detalii."
+  ],
+  [
+   "Ce cuvânt lipsește? Interviul se încheie cu un „___”.",
+   "mulțumesc",
+   [
+    "la revedere, grăbit",
+    "nimic",
+    "pa, gata"
+   ],
+   "La final mulțumim persoanei."
+  ],
+  [
+   "Ce face un explorator atent pe drumul cunoscut?",
+   "observă detaliile",
+   [
+    "trece în grabă",
+    "se uită doar în jos",
+    "nu vede nimic nou"
+   ],
+   "Exploratorul observă detaliile pe care alții nu le văd."
+  ],
+  [
+   "Care loc NU este un loc comun al localității?",
+   "camera mea",
+   [
+    "școala",
+    "parcul",
+    "primăria"
+   ],
+   "Camera mea e un loc al familiei, nu al întregii localități."
+  ],
+  [
+   "Ce poate desena un copil în loc să scrie, în timpul plimbării?",
+   "ce a observat",
+   [
+    "un personaj din desene",
+    "o mașină inventată",
+    "orice altceva"
+   ],
+   "Putem desena ce am observat."
+  ]
+ ],
+ "normal": [
+  [
+   "De ce este nevoie de „ochi noi” pe drumul pe care mergem zilnic?",
+   "pentru că nu mai observăm detaliile",
+   [
+    "pentru că drumul se schimbă zilnic",
+    "pentru că drumul se schimbă în fiecare zi",
+    "pentru că locul e mereu nou"
+   ],
+   "Când trecem zilnic pe lângă ceva, nu mai vedem detaliile."
+  ],
+  [
+   "Care este diferența dintre o nevoie și o problemă?",
+   "problema e o nevoie neîmplinită",
+   [
+    "problema este o nevoie care a fost împlinită",
+    "problema e o nevoie împlinită",
+    "nu există nicio diferență"
+   ],
+   "Când nevoia nu e împlinită, apare problema."
+  ],
+  [
+   "Nevoie: cărți pentru copii. Care este problema?",
+   "biblioteca nu are cărți pentru copii",
+   [
+    "copiii împrumută multe cărți de la bibliotecă",
+    "biblioteca are rafturi pline",
+    "copiii merg des la bibliotecă"
+   ],
+   "Problema apare când nevoia de cărți nu e împlinită."
+  ],
+  [
+   "Nevoie: aer curat. Care situație este o problemă?",
+   "fumul de la arderea gunoaielor",
+   [
+    "florile din grădina școlii și copacii din parc",
+    "vântul de primăvară",
+    "florile din grădină"
+   ],
+   "Fumul strică aerul curat de care avem nevoie."
+  ],
+  [
+   "Care este o regulă de siguranță în plimbarea empatică?",
+   "nu atingem lucruri murdare",
+   [
+    "alergăm înaintea grupului",
+    "vorbim cu orice necunoscut",
+    "ne ascundem de doamna"
+   ],
+   "Nu atingem lucruri periculoase sau murdare."
+  ],
+  [
+   "Cum facem plimbarea empatică?",
+   "în grup, cu un adult, observând atent",
+   [
+    "fiecare singur, pe unde vrea, fără niciun adult",
+    "în fugă, ca să terminăm repede",
+    "doar privind pe fereastra clasei"
+   ],
+   "Mergem încet, în grup, cu un adult."
+  ],
+  [
+   "Pe hartă, locul de joacă e curat, dar un tobogan scârțâie. Ce culoare primește?",
+   "galben",
+   [
+    "verde",
+    "roșu",
+    "albastru"
+   ],
+   "Merge, dar se poate îmbunătăți: galben."
+  ],
+  [
+   "Pe hartă: lângă poartă e o groapă mare plină cu apă. Ce culoare?",
+   "roșu",
+   [
+    "verde",
+    "galben",
+    "alb"
+   ],
+   "O groapă periculoasă e o problemă care cere schimbare."
+  ],
+  [
+   "Biblioteca școlii e luminoasă și copiii citesc cu plăcere. Ce culoare?",
+   "verde",
+   [
+    "galben",
+    "roșu",
+    "gri"
+   ],
+   "Ce merge bine și ne place primește verde."
+  ],
+  [
+   "Toaleta școlii are un robinet care curge mereu, dar funcționează. Ce culoare?",
+   "galben",
+   [
+    "verde",
+    "roșu",
+    "negru"
+   ],
+   "Se poate folosi, dar ar trebui reparat: galben."
+  ],
+  [
+   "De ce nu ne ajunge doar ce vedem în plimbare?",
+   "ce vedem nu ne spune de ce se întâmplă",
+   [
+    "ce vedem e mereu greșit",
+    "ochii obosesc repede și nu mai vedem nimic",
+    "nu avem voie să privim"
+   ],
+   "De aceea îi întrebăm și pe oameni, prin interviu."
+  ],
+  [
+   "Gunoaiele se adună în colț. Ce facem ca să aflăm de ce?",
+   "îi întrebăm pe oameni într-un interviu",
+   [
+    "îl mutăm în alt colț",
+    "ghicim singuri, fără să întrebăm pe nimeni din școală",
+    "punem o pedeapsă colegilor"
+   ],
+   "Interviul ne ajută să aflăm cauzele."
+  ],
+  [
+   "Care este ordinea corectă a pașilor interviului?",
+   "pregătesc, mă prezint, ascult, mulțumesc",
+   [
+    "mulțumesc, ascult, mă prezint, pregătesc",
+    "mă prezint, mulțumesc, pregătesc, ascult",
+    "ascult, pregătesc, mulțumesc, mă prezint"
+   ],
+   "Cei patru pași: pregătim, ne prezentăm, ascultăm, mulțumim."
+  ],
+  [
+   "Ce faci înainte să-i pui întrebări îngrijitoarei școlii?",
+   "mă prezint și îi cer voie",
+   [
+    "încep direct cu întrebările",
+    "îi dau o foaie să scrie",
+    "o rog să se grăbească"
+   ],
+   "Întâi ne prezentăm și cerem voie."
+  ],
+  [
+   "Care întrebare e deschisă?",
+   "De ce credeți că se adună gunoaie acolo?",
+   [
+    "Vă deranjează gunoaiele din colțul curții școlii?",
+    "Vă deranjează gunoaiele?",
+    "E murdar în colțul curții?"
+   ],
+   "Întrebarea cu „De ce” cere o explicație, nu doar da sau nu."
+  ],
+  [
+   "Care întrebare NU este deschisă?",
+   "Vă place parcul?",
+   [
+    "Ce vă place în parc?",
+    "Ce ați schimba în parc?",
+    "De ce veniți în parc?"
+   ],
+   "„Vă place parcul?” primește doar da sau nu."
+  ],
+  [
+   "De ce sunt mai bune întrebările deschise la interviu?",
+   "aflăm păreri și motive",
+   [
+    "sunt mai scurte",
+    "se termină repede",
+    "nu trebuie ascultat răspunsul"
+   ],
+   "Răspunsurile lungi ne spun mai multe."
+  ],
+  [
+   "Ce faci în timp ce persoana îți răspunde la interviu?",
+   "ascult atent și notez",
+   [
+    "mă uit în altă parte",
+    "o întrerup des",
+    "pun următoarea întrebare"
+   ],
+   "Ascultăm atent și notăm."
+  ],
+  [
+   "Ce înseamnă „comunitate”, după lecție?",
+   "oamenii care trăiesc împreună într-un loc",
+   [
+    "o singură familie mare",
+    "o singură familie care locuiește într-o casă mare",
+    "o clădire mare din oraș"
+   ],
+   "Comunitatea e formată din oamenii unei localități."
+  ],
+  [
+   "Care pereche conține doar locuri comune ale localității?",
+   "școala și parcul",
+   [
+    "parcul și bucătăria mea",
+    "școala și camera mea",
+    "balconul și primăria"
+   ],
+   "Școala și parcul sunt folosite de toți."
+  ],
+  [
+   "Care NU este o regulă a plimbării empatice?",
+   "fiecare pleacă unde vrea",
+   [
+    "stăm cu grupul",
+    "nu atingem lucruri murdare",
+    "nu vorbim singuri cu necunoscuți"
+   ],
+   "În plimbare stăm mereu împreună."
+  ],
+  [
+   "Care pereche simț–observație e corectă?",
+   "auzul: claxoanele de la poartă",
+   [
+    "mirosul: culoarea florilor",
+    "gustul: mirosul de pâine",
+    "văzul: zgomotul mașinilor de pe stradă"
+   ],
+   "Claxoanele le auzim cu urechile."
+  ],
+  [
+   "Ce înseamnă culoarea galbenă pe harta locului?",
+   "merge, dar se poate îmbunătăți",
+   [
+    "e foarte bine, nu schimbăm",
+    "e o problemă gravă",
+    "aici nu am ajuns"
+   ],
+   "Galben: se poate mai bine."
+  ],
+  [
+   "De ce colorăm harta în trei culori?",
+   "ca să vedem repede ce e bine și ce trebuie schimbat",
+   [
+    "ca să fie harta mai frumoasă",
+    "ca să folosim toate creioanele",
+    "ca harta să fie mai frumoasă și să folosim toate creioanele"
+   ],
+   "Culorile ne arată dintr-o privire unde sunt problemele."
+  ],
+  [
+   "Ce sfat dă lecția: ce facem întâi?",
+   "observăm și ascultăm",
+   [
+    "căutăm soluții",
+    "reparăm totul",
+    "votăm"
+   ],
+   "Întâi observăm și ascultăm, apoi căutăm soluții."
+  ],
+  [
+   "Căutăm soluții înainte să observăm și să ascultăm oamenii.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Întâi observăm și ascultăm, abia apoi căutăm soluții."
+  ],
+  [
+   "Cine poate ajuta clasa să afle de ce se adună gunoaiele?",
+   "îngrijitoarea, profesorii, colegii",
+   [
+    "un turist",
+    "doar un copil din altă școală, care n-a văzut curtea",
+    "nimeni nu poate ajuta"
+   ],
+   "Oamenii din școală știu multe despre curte."
+  ],
+  [
+   "Ce ar fi un exemplu de problemă a comunității?",
+   "lipsa luminii pe strada școlii",
+   [
+    "parcul îngrijit al orașului",
+    "biblioteca cu multe cărți",
+    "trotuarele curate"
+   ],
+   "O stradă neluminată nu împlinește nevoia de siguranță."
+  ],
+  [
+   "Ce faci dacă, în plimbare, un necunoscut te cheamă deoparte?",
+   "rămân cu grupul și îi spun doamnei",
+   [
+    "vorbesc cu el singur",
+    "îi spun unde locuiesc",
+    "merg cu el să văd ce vrea, apoi mă întorc"
+   ],
+   "Nu plecăm cu necunoscuți și anunțăm adultul."
+  ],
+  [
+   "În practica de acasă, cu ce culori colorezi drumul spre școală?",
+   "verde, galben și roșu",
+   [
+    "albastru, mov și alb",
+    "doar cu negru",
+    "roz și maro"
+   ],
+   "Folosim aceleași trei culori ca la harta școlii."
+  ],
+  [
+   "Ce întrebare îi pui unui adult despre o zonă roșie de pe drum?",
+   "Ce ați schimba la acest loc?",
+   [
+    "Vă place acest loc?",
+    "Treceți des pe aici?",
+    "E departe acest loc?"
+   ],
+   "O întrebare deschisă ne dă cele mai multe idei."
+  ],
+  [
+   "Mama spune că nu are unde să stea la umbră în stație. Ce ai aflat?",
+   "o nevoie neîmplinită a oamenilor din stație",
+   [
+    "o idee de joc nou pentru pauza mare de la școală",
+    "culoarea stației de autobuz",
+    "ora la care vine autobuzul"
+   ],
+   "Lipsa umbrei e o problemă pentru cei care așteaptă."
+  ],
+  [
+   "De ce se numește plimbarea „empatică”?",
+   "ne punem în locul celor care folosesc locul",
+   [
+    "e o plimbare foarte rapidă",
+    "e plimbarea preferată a lui Bufi, pentru că e lungă",
+    "mergem foarte repede"
+   ],
+   "Empatia înseamnă să înțelegem ce simt și ce le trebuie altora."
+  ],
+  [
+   "Care este scopul plimbării empatice?",
+   "descoperim nevoile și problemele locului",
+   [
+    "alegem cea mai bună soluție",
+    "facem curățenie în curte",
+    "facem curățenie în toată curtea școlii, singuri"
+   ],
+   "Plimbarea ne ajută să descoperim nevoi și probleme."
+  ],
+  [
+   "Doamna învățătoare face fotografii în plimbare. De ce ne ajută?",
+   "ne amintim exact ce am văzut",
+   [
+    "facem un album pentru vacanță",
+    "le punem pe internet imediat",
+    "ca să ne vedem pe noi"
+   ],
+   "Pozele ne arată mai târziu locurile observate."
+  ],
+  [
+   "Care loc ar primi probabil verde pe harta școlii?",
+   "sala de sport curată și luminoasă",
+   [
+    "gardul rupt de lângă poartă",
+    "colțul cu ambalaje",
+    "băncile cu cuie ieșite"
+   ],
+   "Ce funcționează bine primește verde."
+  ],
+  [
+   "Care situație ar primi roșu pe harta școlii?",
+   "o sârmă ruptă care atârnă în curte",
+   [
+    "un tobogan vechi și decolorat, dar bun și sigur",
+    "o tablă care scârțâie ușor",
+    "un tobogan vechi, dar bun"
+   ],
+   "O sârmă ruptă e un pericol care cere schimbare."
+  ],
+  [
+   "Ce faci dacă persoana nu vrea să răspundă la interviu?",
+   "îi mulțumesc și o las în pace",
+   [
+    "mă supăr pe ea",
+    "insist până răspunde, pentru că am nevoie de răspunsuri",
+    "o întreb altceva, tare"
+   ],
+   "Am cerut voie; dacă spune nu, respectăm."
+  ],
+  [
+   "Care e un loc comun pe care îl folosesc toți copiii școlii?",
+   "curtea școlii",
+   [
+    "geanta mea",
+    "camera bunicii",
+    "mașina vecinului"
+   ],
+   "Curtea e a tuturor copiilor."
+  ],
+  [
+   "Interviul se face cu un adult de încredere în preajmă.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Și la interviu suntem în siguranță, cu un adult aproape."
+  ],
+  [
+   "Ce poți observa cu ochii în curtea școlii?",
+   "coșurile de gunoi lipsă",
+   [
+    "zgomotul de la stradă",
+    "mirosul de flori",
+    "gustul apei"
+   ],
+   "Lipsa coșurilor se vede cu ochii."
+  ],
+  [
+   "Ce trebuie să conțină notițele din plimbare?",
+   "ce am văzut, auzit și simțit",
+   [
+    "doar numele colegilor",
+    "numai lucrurile frumoase",
+    "doar ora plecării"
+   ],
+   "Notăm tot ce am observat cu simțurile."
+  ],
+  [
+   "Pe ce întrebare ne concentrăm după ce colorăm o zonă cu roșu?",
+   "De ce se întâmplă asta acolo?",
+   [
+    "Cine a colorat zona?",
+    "Ce culoare e mai frumoasă?",
+    "Când e pauza mare?"
+   ],
+   "Pentru zona roșie căutăm să aflăm de ce apare problema."
+  ],
+  [
+   "Un copil spune: „Știu tot despre școală, nu trebuie să observ.” Ce îi spui?",
+   "că mereu putem descoperi detalii noi",
+   [
+    "că are dreptate, nu mai observăm",
+    "că are dreptate și nu mai trebuie să observe nimic",
+    "că plimbarea e doar o joacă"
+   ],
+   "Chiar și locurile cunoscute au detalii pe care nu le-am văzut."
+  ],
+  [
+   "Care exemplu arată o comunitate?",
+   "oamenii unei comune",
+   [
+    "un singur copil în cameră",
+    "două mașini în parcare",
+    "o carte pe raft"
+   ],
+   "Comunitatea înseamnă oameni care trăiesc împreună."
+  ],
+  [
+   "În ce caiet notăm observațiile, ca să nu le uităm?",
+   "în caietul nostru",
+   [
+    "pe o frunză de copac",
+    "pe banca din parc",
+    "pe tablă, fără să mai ștergem"
+   ],
+   "Notițele din caiet ne ajută la harta de mai târziu."
+  ],
+  [
+   "Ce întrebi la interviu ca să afli cauza unei probleme?",
+   "De ce credeți că se întâmplă asta?",
+   [
+    "E adevărat că se întâmplă?",
+    "E adevărat că se întâmplă asta în fiecare zi aici?",
+    "Ați văzut asta azi?"
+   ],
+   "Întrebarea „De ce” caută cauza."
+  ],
+  [
+   "Ce urmează după ce descoperim nevoile și problemele?",
+   "căutăm soluții",
+   [
+    "uităm de ele",
+    "plecăm acasă",
+    "ne certăm"
+   ],
+   "După ce observăm și ascultăm, căutăm soluții."
+  ],
+  [
+   "Care NU este un pas al interviului?",
+   "să ne lăudăm",
+   [
+    "să pregătim întrebările",
+    "să ascultăm și să notăm",
+    "să mulțumim"
+   ],
+   "Interviul are patru pași, iar lăudatul nu e unul dintre ei."
+  ],
+  [
+   "Ce înseamnă să „asculți atent” la interviu?",
+   "nu întrerupi și reții ce spune persoana",
+   [
+    "te gândești la ce vei mânca",
+    "te uiți pe geam",
+    "vorbești în același timp, ca să arăți că ești interesat"
+   ],
+   "Ascultarea atentă înseamnă să fii cu mintea la ce ți se spune."
+  ],
+  [
+   "Lângă școală e o trecere de pietoni foarte ștearsă. Ce culoare pe hartă?",
+   "roșu",
+   [
+    "verde",
+    "galben",
+    "albastru"
+   ],
+   "O trecere ștearsă e un pericol: problemă care cere schimbare."
+  ]
+ ],
+ "greu": [
+  [
+   "Un loc de joacă are leagăne bune, dar o bancă ruptă. Cum colorezi banca pe hartă?",
+   "galben, se poate îmbunătăți",
+   [
+    "roșu, ca tot locul de joacă",
+    "verde, ca leagănele",
+    "nu o colorezi deloc"
+   ],
+   "Banca se poate repara: galben."
+  ],
+  [
+   "Care întrebare l-ar ajuta pe Bufi să afle cauza gunoaielor din colț?",
+   "De ce credeți că se adună gunoaie acolo?",
+   [
+    "Vă plac gunoaiele din colț?",
+    "Sunt multe gunoaie în colț?",
+    "Ați văzut gunoaiele azi?"
+   ],
+   "Întrebarea deschisă cu „De ce” caută cauza."
+  ],
+  [
+   "Ce ar transforma întrebarea „Vă place parcul?” într-o întrebare deschisă?",
+   "Ce vă place cel mai mult în parc?",
+   [
+    "Vă place parcul mult?",
+    "Vă place parcul azi?",
+    "Nu vă place parcul?"
+   ],
+   "Întrebarea cu „Ce” cere o părere mai lungă."
+  ],
+  [
+   "Elevii au văzut gunoaie, dar nu știu de unde vin. Care e pasul potrivit?",
+   "iau interviuri colegilor și îngrijitoarei",
+   [
+    "aleg imediat o soluție",
+    "colorează colțul cu verde",
+    "uită de problemă"
+   ],
+   "Ce vedem nu ne spune totul; întrebăm oamenii."
+  ],
+  [
+   "Matei vrea să ia un interviu vânzătorului din magazin. Ce trebuie să facă întâi?",
+   "să meargă cu un adult și să-și pregătească întrebările",
+   [
+    "să intre singur și să întrebe repede",
+    "să-i ceară vânzătorului numărul de telefon",
+    "să scrie răspunsurile din imaginație"
+   ],
+   "Interviul se pregătește și se face în siguranță, cu un adult."
+  ],
+  [
+   "Care situație arată o nevoie împlinită a comunității?",
+   "strada școlii are trotuare și lumină",
+   [
+    "coșurile sunt pline",
+    "apa de la robinet e tulbure",
+    "parcul are bănci rupte și leagăne stricate de mult"
+   ],
+   "Trotuarele și lumina fac strada sigură."
+  ],
+  [
+   "Care situație arată o problemă a comunității, nu o nevoie împlinită?",
+   "dispensarul satului nu are medic",
+   [
+    "școala are un teren de sport nou",
+    "biblioteca are cărți noi",
+    "parcul are leagăne sigure"
+   ],
+   "Oamenii bolnavi au nevoie de ajutor; lipsa medicului e o problemă."
+  ],
+  [
+   "Ana scrie: „Curtea e murdară. Gata!” De ce nu e suficient pentru a schimba ceva?",
+   "nu știm încă de ce e murdară curtea",
+   [
+    "a scris prea puțin în caiet",
+    "trebuia să folosească alt pix",
+    "a scris prea puțin și trebuia să folosească alt pix colorat"
+   ],
+   "Întâi aflăm cauza, prin observare și interviuri."
+  ],
+  [
+   "Care grup conține doar pași ai interviului?",
+   "pregătim, ne prezentăm, ascultăm, mulțumim",
+   [
+    "pregătim, votăm, ascultăm, mulțumim",
+    "ne prezentăm, criticăm, notăm, plecăm",
+    "ne prezentăm, criticăm răspunsurile, notăm, plecăm grăbiți"
+   ],
+   "Interviul are patru pași: pregătim, ne prezentăm, ascultăm, mulțumim."
+  ],
+  [
+   "Care grup conține doar întrebări deschise?",
+   "Ce vă place? De ce? Ce ați schimba?",
+   [
+    "Ce vă place? Veniți des aici? Este mare curtea?",
+    "E curat? Vă place? Veniți des?",
+    "Ce vă place? Veniți des? E mare?"
+   ],
+   "Toate cer păreri și explicații, nu doar da sau nu."
+  ],
+  [
+   "Copiii au mirosit fum lângă gardul școlii. Ce nevoie e neîmplinită?",
+   "aerul curat",
+   [
+    "locurile de joacă",
+    "cărțile pentru copii",
+    "străzile luminate"
+   ],
+   "Fumul strică aerul curat."
+  ],
+  [
+   "Ce greșeală face un copil care pleacă singur din grup ca să vadă un câine?",
+   "încalcă regula de a sta cu grupul",
+   [
+    "merge prea încet",
+    "pune o întrebare închisă",
+    "colorează greșit harta zonelor și uită culorile"
+   ],
+   "În plimbare stăm mereu cu grupul."
+  ],
+  [
+   "Ce zone colorează cu roșu un copil care face harta drumului spre școală?",
+   "locurile cu probleme care cer schimbare",
+   [
+    "locurile liniștite",
+    "toate locurile pe lângă care trece",
+    "locurile care îi plac cel mai mult pe drumul spre școală"
+   ],
+   "Roșu înseamnă problemă care cere schimbare."
+  ],
+  [
+   "Care întrebare arată că un copil ascultă cu empatie?",
+   "Cum vă simțiți când așteptați în stație?",
+   [
+    "Cât e ceasul acum, vă rog?",
+    "Vreți să plecați mai repede?",
+    "Ați terminat de vorbit, ca să pot pleca la joacă?"
+   ],
+   "Empatia înseamnă să afli ce simt ceilalți."
+  ],
+  [
+   "Ce face un intervievator bun când primește un răspuns neașteptat?",
+   "ascultă și notează, fără să-l critice",
+   [
+    "râde de răspuns",
+    "spune că răspunsul e greșit și îl corectează imediat",
+    "nu-l mai notează"
+   ],
+   "Ascultăm toate părerile cu respect."
+  ],
+  [
+   "Care este ordinea corectă a activităților din lecție?",
+   "plimbarea, harta în culori, interviul",
+   [
+    "interviul, soluția, plimbarea",
+    "interviul, apoi soluția aleasă, apoi plimbarea prin curte",
+    "soluția, interviul, harta"
+   ],
+   "Observăm, colorăm harta, apoi aflăm mai mult prin interviu."
+  ],
+  [
+   "De ce îi întrebăm pe mai mulți oameni, nu doar pe unul?",
+   "fiecare vede problema altfel",
+   [
+    "ca să terminăm mai repede",
+    "ca să facem gălăgie",
+    "ca să avem mai puține notițe"
+   ],
+   "Mai multe păreri ne arată imaginea completă."
+  ],
+  [
+   "Bunica spune că trotuarul din fața blocului e plin de gropi. Ce nevoie nu e împlinită?",
+   "străzi și trotuare sigure",
+   [
+    "apă curată în casă",
+    "cărți la bibliotecă",
+    "cărți noi la biblioteca orașului"
+   ],
+   "Gropile fac drumul nesigur."
+  ],
+  [
+   "Care observație o putem face doar cu auzul?",
+   "mașinile claxonează des la poartă",
+   [
+    "coșul de gunoi e plin",
+    "florile sunt ofilite",
+    "banca e vopsită"
+   ],
+   "Claxoanele se aud, nu se văd."
+  ],
+  [
+   "Ce poate afla clasa de la îngrijitoarea școlii, dar nu și dintr-o fotografie?",
+   "de ce se adună gunoaiele în colț",
+   [
+    "câte gunoaie sunt acolo",
+    "ce culoare au ambalajele",
+    "câte ambalaje sunt aruncate în colțul acela al curții"
+   ],
+   "Fotografia arată ce e, interviul explică de ce."
+  ],
+  [
+   "Ce înseamnă „Empatizează” pentru un grup care vrea să schimbe parcul?",
+   "să afle ce simt și ce le trebuie celor care merg în parc",
+   [
+    "să deseneze parcul",
+    "să cumpere imediat leagăne noi, fără să întrebe pe nimeni",
+    "să voteze cine e șeful parcului"
+   ],
+   "Întâi înțelegem nevoile oamenilor."
+  ],
+  [
+   "Pe hartă sunt 3 zone verzi, 2 galbene și 1 roșie. Unde lucrăm mai întâi?",
+   "în zona roșie",
+   [
+    "în zonele verzi",
+    "în toate deodată",
+    "nicăieri"
+   ],
+   "Zona roșie are o problemă care cere schimbare."
+  ],
+  [
+   "Care e cea mai bună întrebare pentru șoferul de autobuz despre stație?",
+   "Ce ar face stația mai bună pentru călători?",
+   [
+    "Oprește autobuzul aici?",
+    "Vă place să conduceți autobuzul în fiecare zi de lucru?",
+    "Vă place să conduceți?"
+   ],
+   "Întrebarea deschisă despre stație ne dă idei."
+  ],
+  [
+   "Un coleg vrea să atingă o sticlă spartă găsită în plimbare. Ce îi spui?",
+   "să n-o atingă și să-i spună doamnei",
+   [
+    "să o ia acasă, ca s-o arate părinților după-amiază",
+    "să o arunce peste gard",
+    "să o ascundă în ghiozdan"
+   ],
+   "Nu atingem lucruri periculoase; anunțăm adultul."
+  ],
+  [
+   "Care pas lipsește? Pregătesc întrebările → ___ → Ascult și notez → Mulțumesc",
+   "Mă prezint și cer voie",
+   [
+    "Desenez harta",
+    "Aleg singur soluția potrivită",
+    "Colorez cu roșu"
+   ],
+   "Al doilea pas e să ne prezentăm și să cerem voie."
+  ],
+  [
+   "Care pas lipsește? Pregătesc întrebările → Mă prezint și cer voie → ___ → Mulțumesc",
+   "Ascult și notez",
+   [
+    "Aleg o soluție",
+    "Plec acasă",
+    "Votez"
+   ],
+   "Al treilea pas: ascultăm atent și notăm."
+  ],
+  [
+   "Care e diferența dintre a vedea și a observa, în lecție?",
+   "a observa înseamnă a privi atent, cu toate simțurile",
+   [
+    "a observa înseamnă a privi foarte repede, din mers, fără oprire",
+    "a observa înseamnă a privi repede",
+    "a observa se face doar cu lupa"
+   ],
+   "Exploratorul observă detaliile pe care alții nu le văd."
+  ],
+  [
+   "Ce face un copil care folosește TOATE simțurile în plimbare?",
+   "privește, ascultă, miroase și observă oamenii",
+   [
+    "merge cu ochii închiși",
+    "doar fotografiază locurile și nu se uită la nimic altceva",
+    "doar desenează din memorie"
+   ],
+   "Folosim toate simțurile."
+  ],
+  [
+   "Ce putem afla din răspunsul la întrebarea „Ce ați schimba?”",
+   "idei de îmbunătățire de la oameni",
+   [
+    "numele persoanei",
+    "ora la care a venit",
+    "dacă persoana e grăbită"
+   ],
+   "Oamenii ne spun ce ar trebui îmbunătățit."
+  ],
+  [
+   "De ce ne prezentăm înainte de interviu?",
+   "ca persoana să știe cine suntem și de ce întrebăm",
+   [
+    "ca să ne lăudăm cu clasa noastră și să pară interviul mai lung",
+    "ca să pară interviul mai lung",
+    "ca să nu mai punem întrebări"
+   ],
+   "Prezentarea arată respect și creează încredere."
+  ],
+  [
+   "Ce greșeală e în acest interviu: „Vă place școala? E curată? Aveți copii?”",
+   "toate întrebările sunt închise",
+   [
+    "sunt prea multe întrebări deschise",
+    "lipsesc întrebările cu „Ce” la început",
+    "nu e nicio greșeală aici"
+   ],
+   "La toate se răspunde doar cu da sau nu."
+  ],
+  [
+   "Care situație e bine colorată pe harta școlii?",
+   "gardul cu o scândură lipsă: galben",
+   [
+    "sala de sport curată: roșu",
+    "colțul cu ambalaje aruncate: verde",
+    "terenul preferat: galben"
+   ],
+   "Gardul merge, dar se poate repara: galben."
+  ],
+  [
+   "Care situație e GREȘIT colorată pe hartă?",
+   "colțul plin de ambalaje: verde",
+   [
+    "terenul de sport îndrăgit: verde",
+    "banca ruptă: galben",
+    "colțul cu gunoaie: roșu"
+   ],
+   "Gunoaiele sunt o problemă: roșu, nu verde."
+  ],
+  [
+   "De ce stăm cu grupul în plimbarea empatică, chiar dacă vrem să vedem ceva mai departe?",
+   "ca să fim în siguranță",
+   [
+    "ca să facem gălăgie",
+    "ca să mergem mai repede",
+    "ca să nu mai observăm nimic"
+   ],
+   "Grupul și adultul ne țin în siguranță."
+  ],
+  [
+   "Ce faci cu notițele și desenele după plimbare?",
+   "le folosim ca să facem harta zonelor",
+   [
+    "le dăm unui necunoscut de pe stradă, ca să le păstreze",
+    "le ascundem în bancă",
+    "le aruncăm"
+   ],
+   "Notițele ne ajută să facem harta."
+  ],
+  [
+   "Ce ar spune un copil care a învățat regula lecției?",
+   "„Întâi aflu, apoi propun soluții.”",
+   [
+    "„Repar tot, fără să întreb.”",
+    "„Nu mă interesează ce cred alții.”",
+    "„Doar eu știu ce e bine.”"
+   ],
+   "Întâi observăm și ascultăm, apoi căutăm soluții."
+  ],
+  [
+   "Care lucru NU îl facem la interviu?",
+   "vorbim tot timpul, fără să ascultăm",
+   [
+    "ne prezentăm",
+    "punem întrebări deschise",
+    "mulțumim la final"
+   ],
+   "La interviu ascultăm mai mult decât vorbim."
+  ],
+  [
+   "De unde știi că o întrebare e deschisă?",
+   "nu se poate răspunde doar cu da sau nu",
+   [
+    "are mai puțin de trei cuvinte",
+    "începe cu „Vă place”",
+    "începe mereu cu „Vă place” și are un semn de întrebare"
+   ],
+   "Întrebarea deschisă cere un răspuns mai bogat."
+  ],
+  [
+   "Care e o problemă găsită în stația de autobuz din lecție?",
+   "nu are unde să stai la umbră",
+   [
+    "are prea mulți copaci",
+    "e prea aproape de casă",
+    "e vopsită frumos"
+   ],
+   "Mama spune că nu are unde să stea la umbră."
+  ],
+  [
+   "Ce afli dacă întrebi mai multe persoane despre același loc?",
+   "păreri diferite care se completează",
+   [
+    "nimic nou",
+    "doar același răspuns, repetat de fiecare persoană în parte",
+    "doar numele lor"
+   ],
+   "Fiecare om observă alte lucruri."
+  ],
+  [
+   "Care NU e un loc comun al localității din lecție?",
+   "grădina vecinului",
+   [
+    "dispensarul",
+    "parcul",
+    "primăria"
+   ],
+   "Grădina vecinului e a unei familii."
+  ],
+  [
+   "Care afirmație despre harta în trei culori e adevărată?",
+   "arată ce e bine, ce se poate și ce e problemă",
+   [
+    "are o singură culoare",
+    "arată doar locurile frumoase, ca să le vadă turiștii",
+    "arată unde locuiește fiecare"
+   ],
+   "Verde, galben și roșu au fiecare un sens."
+  ],
+  [
+   "De ce e important să notăm imediat ce observăm?",
+   "ca să nu uităm detaliile",
+   [
+    "ca să terminăm caietul",
+    "ca să ne vadă doamna",
+    "ca să nu mai mergem"
+   ],
+   "Detaliile se uită repede."
+  ],
+  [
+   "Ce faci dacă interviul îl dai unui coleg mai mic?",
+   "vorbesc clar, cu blândețe, și îl ascult",
+   [
+    "îi spun eu ce să răspundă, ca să terminăm mai repede",
+    "îi spun ce să răspundă",
+    "nu îl las să vorbească"
+   ],
+   "Ascultăm cu respect pe oricine."
+  ],
+  [
+   "O clasă a observat o curte fără umbră. Care întrebare de interviu e cea mai potrivită?",
+   "Unde ați vrea să stați la umbră în pauză?",
+   [
+    "Este soare în curte?",
+    "Vă place soarele?",
+    "Vă place soarele care bate în curtea școlii în pauză?"
+   ],
+   "Întrebarea deschisă ne dă idei despre nevoie."
+  ],
+  [
+   "Ce grup de cuvinte descrie plimbarea empatică?",
+   "încet, în grup, atent, cu un adult",
+   [
+    "repede, singur, fără notițe și fără adult",
+    "noaptea, fără adult, în fugă",
+    "în tăcere, cu ochii închiși"
+   ],
+   "Așa facem plimbarea, în siguranță și cu atenție."
+  ],
+  [
+   "Ce greșeală face un copil care pune întrebări fără să se prezinte?",
+   "sare peste pasul doi al interviului",
+   [
+    "sare peste ultimul pas",
+    "pune doar întrebări deschise",
+    "ascultă prea atent"
+   ],
+   "Pasul doi: ne prezentăm și cerem voie."
+  ],
+  [
+   "Bufi spune că nevoile comunității sunt mai multe. Care listă e corectă?",
+   "străzi sigure, apă curată, cărți",
+   [
+    "jucării scumpe, telefoane, dulciuri",
+    "mașini noi, piscine, palate",
+    "jocuri video, bomboane, filme"
+   ],
+   "Acestea sunt nevoi ale tuturor oamenilor."
+  ],
+  [
+   "Ce înveți din exemplul cu stația de autobuz fără umbră?",
+   "că familia poate fi intervievată",
+   [
+    "că stațiile nu sunt importante",
+    "că nu avem voie să întrebăm",
+    "că stațiile de autobuz nu sunt locuri importante"
+   ],
+   "Întrebăm și un adult din familie despre o zonă roșie."
+  ],
+  [
+   "Ce urmează imediat după ce am colorat o zonă cu roșu?",
+   "aflăm prin interviu de ce apare problema",
+   [
+    "alegem imediat cea mai scumpă soluție",
+    "ștergem harta și o luăm de la capăt",
+    "colorăm cu verde tot restul hărții"
+   ],
+   "Ce vedem nu ne spune totul; întrebăm oamenii."
+  ],
+  [
+   "Ce rol are lupa lui Bufi la începutul lecției?",
+   "arată că privim atent, ca un explorator",
+   [
+    "arată că locul e foarte mic",
+    "arată că trebuie să citim mult",
+    "arată că locul nostru este foarte mic și greu de văzut"
+   ],
+   "Lupa e semnul observării atente."
+  ],
+  [
+   "Care întrebare e potrivită pentru un interviu cu bibliotecara?",
+   "Ce cărți cer copiii și nu le găsesc?",
+   [
+    "Este biblioteca deschisă și sâmbăta dimineața?",
+    "E biblioteca deschisă?",
+    "Vă place să citiți?"
+   ],
+   "O întrebare deschisă ne arată ce nevoie nu e împlinită."
+  ]
+ ]
+}
