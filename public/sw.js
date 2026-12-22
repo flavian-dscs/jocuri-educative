@@ -1,6 +1,6 @@
 // Funcționare fără internet: paginile, scripturile și jocurile deschise o dată (sau descărcate dinainte) rămân în cache.
 // Mereu întâi rețeaua (ca să vină ultima versiune), cache-ul doar când nu e conexiune. API-ul nu se pune în cache.
-const CACHE = 'jocuri-v123';
+const CACHE = 'jocuri-v124';
 // Imaginile și vocile (fișiere mari, care se schimbă rar) stau într-un cache separat, care NU se șterge la fiecare
 // versiune nouă: se arată imediat din cache și se verifică în fundal (dacă s-au schimbat, data viitoare vine cea nouă).
 const MEDIA = 'jocuri-media-v1';
