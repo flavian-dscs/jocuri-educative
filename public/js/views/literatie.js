@@ -9,6 +9,7 @@ import { bulina } from './remediere.js';
 const TABURI = [
   ['fluenta', '⏱️ Citire fluentă'],
   ['intelegere', '🔎 Înțelegerea textului'],
+  ['sunete', '🔤 Sunete și silabe'],
   ['texte', '📰 Texte din viața de zi cu zi'],
   ['resurse', '📚 Resurse de citit și scris'],
 ];
@@ -28,7 +29,7 @@ export async function literatiePagina({ params }) {
     crumbs: [{ label: cls.name, href: `/clasa/${cls.id}` }, { label: 'Literație' }],
     sub: 'Citit, înțeles și scris, la clasă și la orele remediale: proba de citire fluentă, texte din viața de zi cu zi cu întrebări pe trei niveluri și toate cărțile și exercițiile de scris ale platformei.',
   }), h('div', { class: 'eval-taburi' }, TABURI.map(([k, t]) => h('a', { class: `btn ${k === tab ? 'btn-primary' : ''}`, href: `/clasa/${cls.id}/literatie?t=${k}`, 'data-link': '' }, t))));
-  const deseneaza = async () => corp.replaceChildren(await ({ fluenta, intelegere, texte, resurse }[tab])(cls, q, deseneaza));
+  const deseneaza = async () => corp.replaceChildren(await ({ fluenta, intelegere, sunete, texte, resurse }[tab])(cls, q, deseneaza));
   await deseneaza();
   return h('div', { class: 'literatie' }, sus, corp);
 }
@@ -302,6 +303,86 @@ function fisaCarte(carte, intrebari, cls) {
   <ol class="q">${q.map((x) => `<li><small>${NIVEL[x.nivel]?.[0] || ''}</small> <b>${esc(x.prompt)}</b><div class="var">${x.v.map((v, k) => `<span>${'ABCD'[k]}) ${esc(v)}</span>`).join('')}</div></li>`).join('')}</ol>
   <div class="rasp">Răspunsuri: ${q.map((x, i) => `${i + 1}${'ABCD'[x.k]}`).join(' · ')} · 📍 literal · 🔎 inferențial · 💭 critic</div></body></html>`);
   w.document.close();
+}
+
+
+// =====================================================================  🔤 SUNETE ȘI SILABE (CP, clasa I)
+// [imagine, cuvânt despărțit în silabe]; cuvintele care încep cu ce, ci, che, chi, ge, gi, ghe, ghi nu intră la „primul sunet”
+const CUVINTE = [
+  ['🏠', 'ca-să'], ['🍎', 'măr'], ['🐱', 'pi-si-că'], ['🐕', 'câi-ne'], ['🐟', 'peș-te'], ['🥚', 'ou'], ['☀️', 'soa-re'], ['🌙', 'lu-nă'],
+  ['⭐', 'stea'], ['☁️', 'nor'], ['🌸', 'floa-re'], ['🌳', 'co-pac'], ['📖', 'car-te'], ['🐴', 'cal'], ['🐑', 'oa-ie'], ['🐄', 'va-că'],
+  ['🦆', 'ra-ță'], ['🐻', 'urs'], ['🐺', 'lup'], ['🦊', 'vul-pe'], ['🦔', 'a-ri-ci'], ['🐇', 'ie-pu-re'], ['🍌', 'ba-na-nă'], ['🍋', 'lă-mâ-ie'],
+  ['🍐', 'pa-ră'], ['🚗', 'ma-și-nă'], ['✈️', 'a-vi-on'], ['🚂', 'tren'], ['🚲', 'bi-ci-cle-tă'], ['🔑', 'chei-e'], ['🚪', 'u-șă'], ['🛏️', 'pat'],
+  ['🥄', 'lin-gu-ră'], ['👃', 'nas'], ['✋', 'mâ-nă'], ['🦶', 'pi-cior'], ['❤️', 'i-ni-mă'], ['💧', 'a-pă'], ['🔥', 'foc'], ['☂️', 'um-bre-lă'],
+  ['🎁', 'ca-dou'], ['🎂', 'tort'], ['🍬', 'bom-boa-nă'], ['🥛', 'lap-te'], ['🍞', 'pâi-ne'], ['🧀', 'brân-ză'], ['🥕', 'mor-cov'], ['🍄', 'ciu-per-că'],
+  ['🐝', 'al-bi-nă'], ['🦋', 'flu-tu-re'], ['🐜', 'fur-ni-că'], ['🐌', 'melc'], ['🐸', 'broas-că'], ['🐍', 'șar-pe'], ['🐳', 'ba-le-nă'], ['🐬', 'del-fin'],
+  ['🚀', 'ra-che-tă'], ['🤖', 'ro-bot'], ['⚽', 'min-ge'], ['🎈', 'ba-lon'], ['🥁', 'to-bă'], ['🎸', 'chi-ta-ră'], ['🏰', 'cas-tel'], ['👑', 'co-roa-nă'],
+  ['🪁', 'zmeu'], ['✏️', 'cre-ion'], ['🎒', 'ghioz-dan'], ['⌚', 'ceas'], ['🐘', 'e-le-fant'], ['🦁', 'leu'], ['🐯', 'ti-gru'], ['🐵', 'mai-mu-ță'],
+];
+const fara = (w) => w.replace(/-/g, '');
+const silabe = (w) => w.split('-').length;
+const FARA_PRIMUL = /^(ce|ci|che|chi|ge|gi|ghe|ghi)/;
+const LITERE = 'ABCDEFGHIÎJLMNOPRSȘTȚUVZ'.split('');
+
+function sunete(cls) {
+  const scena = h('div', { class: 'lit-sunete' });
+  let mod = 'primul';
+  let runda = 0;
+  let bune = 0;
+  const RUNDE = 10;
+  const amesteca = (a) => a.map((x) => [Math.random(), x]).sort((x, y) => x[0] - y[0]).map((x) => x[1]);
+  const moduri = [['primul', '🔤 Primul sunet'], ['silabe', '👏 Câte silabe?'], ['citeste', '📖 Citește cuvântul']];
+  const alegeMod = h('div', { class: 'actions', style: { flexWrap: 'wrap' } });
+  function deseneazaModuri() {
+    alegeMod.replaceChildren(...moduri.map(([k, t]) => h('button', { class: `btn ${k === mod ? 'btn-primary' : ''}`, onclick: () => ((mod = k), (runda = 0), (bune = 0), deseneazaModuri(), intrebare()) }, t)));
+  }
+  function intrebare() {
+    if (runda >= RUNDE) {
+      return scena.replaceChildren(h('div', { class: 'lit-final' }, h('div', { class: 'lit-mare' }, bune >= 8 ? '🌟' : bune >= 5 ? '👍' : '💪'), h('h2', {}, `${bune} din ${RUNDE}`),
+        h('button', { class: 'btn btn-primary btn-mare', onclick: () => ((runda = 0), (bune = 0), intrebare()) }, '🔁 Încă o dată')));
+    }
+    const pool = mod === 'primul' ? CUVINTE.filter(([, w]) => !FARA_PRIMUL.test(w)) : CUVINTE;
+    const [img, w] = pool[Math.floor(Math.random() * pool.length)];
+    const cuvant = fara(w);
+    let corect;
+    let variante;
+    let enunt;
+    let arata;
+    if (mod === 'primul') {
+      corect = cuvant[0].toUpperCase();
+      variante = amesteca([corect, ...amesteca(LITERE.filter((l) => l !== corect)).slice(0, 3)]);
+      enunt = 'Cu ce sunet începe cuvântul?';
+      arata = h('div', { class: 'lit-mare' }, img);
+    } else if (mod === 'silabe') {
+      corect = String(silabe(w));
+      variante = ['1', '2', '3', '4'];
+      enunt = 'Spunem cuvântul și batem din palme. Câte silabe are?';
+      arata = h('div', { class: 'lit-mare' }, img);
+    } else {
+      corect = img;
+      variante = amesteca([img, ...amesteca(CUVINTE.filter(([i]) => i !== img)).slice(0, 3).map(([i]) => i)]);
+      enunt = 'Citește cuvântul și alege imaginea.';
+      arata = h('div', { class: 'lit-cuvant' }, cuvant.toUpperCase());
+    }
+    let gata = false;
+    const nota = h('div', { class: 'lit-nota' });
+    const butoane = variante.map((v) => h('button', { class: 'lit-varianta', onclick: (e) => {
+      if (gata) return;
+      gata = true;
+      const ok = v === corect;
+      if (ok) bune++;
+      e.currentTarget.classList.add(ok ? 'bine' : 'gresit');
+      butoane.find((b) => b.dataset.v === corect)?.classList.add('bine');
+      nota.replaceChildren(h('b', {}, ok ? '✅ Bravo!' : '🙂 Aproape!'), ' ', h('span', { class: 'lit-desp' }, `${img} ${w.toUpperCase().replace(/-/g, ' - ')}`), ' ',
+        h('button', { class: 'btn btn-primary', onclick: () => (runda++, intrebare()) }, runda + 1 < RUNDE ? 'Mai departe ▶' : 'Gata ▶'));
+    }, 'data-v': v }, v));
+    scena.replaceChildren(h('div', { class: 'muted' }, `Runda ${runda + 1} din ${RUNDE} · ${bune} corecte`), h('h3', {}, enunt), arata, h('div', { class: 'lit-variante' }, butoane), nota);
+  }
+  deseneazaModuri();
+  intrebare();
+  return h('div', { class: 'stack' },
+    h('p', { class: 'muted small' }, 'Pentru clasa pregătitoare și clasa I, pe tablă: copiii spun cuvântul cu voce tare, apoi aleg răspunsul. Conștiința fonologică (sunete, silabe) e baza cititului.'),
+    alegeMod, card('', scena));
 }
 
 // =====================================================================  📰 TEXTE DIN VIAȚA DE ZI CU ZI

@@ -1054,3 +1054,12 @@ img.emoji-rezerva { display: inline-block; width: 1.1em; height: 1.1em; margin: 
 .lit-intrebari li { margin-bottom: 8px; }
 .lit-alege { display: inline-flex; align-items: center; gap: 6px; cursor: pointer; }
 .ir-niv.niv-L { color: #1d3f9a; } .ir-niv.niv-I { color: #6b4e00; } .ir-niv.niv-C { color: #6a2a9b; }
+.lit-sunete { display: flex; flex-direction: column; align-items: center; gap: 12px; text-align: center; padding: 10px 0; }
+.lit-mare { font-size: 110px; line-height: 1.1; }
+.lit-cuvant { font: 800 64px/1.2 system-ui, sans-serif; letter-spacing: 4px; color: #1d3f9a; }
+.lit-variante { display: flex; gap: 14px; flex-wrap: wrap; justify-content: center; }
+.lit-varianta { min-width: 96px; min-height: 96px; font: 800 48px/1 system-ui, sans-serif; border-radius: 18px; border: 3px solid #d5dbea; background: #fff; cursor: pointer; }
+.lit-varianta.bine { border-color: #1f9d55; background: #e6f6ed; } .lit-varianta.gresit { border-color: #d64545; background: #fdecec; }
+.lit-nota { min-height: 48px; display: flex; gap: 10px; align-items: center; flex-wrap: wrap; justify-content: center; font-size: 20px; }
+.lit-desp { font-weight: 800; letter-spacing: 1px; }
+.lit-final { display: flex; flex-direction: column; align-items: center; gap: 8px; }
