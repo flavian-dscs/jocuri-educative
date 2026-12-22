@@ -773,6 +773,19 @@ CREATE TABLE IF NOT EXISTS ir_elevi (
   updated_at TEXT NOT NULL DEFAULT (datetime('now'))
 );
 CREATE INDEX IF NOT EXISTS idx_ir_grupe_clasa ON ir_grupe(class_id, active);
+-- ÎR: planul individualizat de învățare (PII) al copilului
+CREATE TABLE IF NOT EXISTS ir_pii (
+  student_id  INTEGER PRIMARY KEY REFERENCES students(id) ON DELETE CASCADE,
+  class_id    INTEGER REFERENCES classes(id) ON DELETE CASCADE,
+  inceput     TEXT NOT NULL,
+  revizuire   TEXT,
+  obiective   TEXT NOT NULL DEFAULT '[]',
+  sprijin     TEXT NOT NULL DEFAULT '',
+  familie     TEXT NOT NULL DEFAULT '',
+  responsabil TEXT NOT NULL DEFAULT '',
+  updated_by  INTEGER REFERENCES users(id) ON DELETE SET NULL,
+  updated_at  TEXT NOT NULL DEFAULT (datetime('now'))
+);
 -- literație: probele de citire fluentă (un minut, învățătorul bifează greșelile)
 CREATE TABLE IF NOT EXISTS lectura_fluenta (
   id         INTEGER PRIMARY KEY,

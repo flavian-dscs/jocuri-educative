@@ -1070,3 +1070,10 @@ img.emoji-rezerva { display: inline-block; width: 1.1em; height: 1.1em; margin: 
 .primii-copii-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 4px 12px; margin-top: 6px; max-height: 260px; overflow: auto; }
 .primii-evidenta td.num, .primii-evidenta th.num { text-align: center; width: 44px; }
 .primii-evidenta tr.primii-gol td:first-child { color: #b45309; font-weight: 600; }
+.ir-pii-ob { border: 1px solid var(--border, #ddd); border-radius: 12px; padding: 10px 12px; background: #fff; display: flex; flex-direction: column; gap: 6px; }
+.ir-pii-ob textarea { width: 100%; }
+.ir-dom-alege { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 4px 12px; margin-top: 6px; }
+.ir-cifre { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 10px; }
+.ir-cifra { background: #fff; border: 1px solid var(--border, #ddd); border-radius: 14px; padding: 12px; display: flex; flex-direction: column; }
+.ir-cifra b { font-size: 1.6rem; } .ir-cifra span { color: var(--muted, #667); font-size: .85rem; }
+.ir-sus { color: #15803d; } .ir-jos { color: #b91c1c; }

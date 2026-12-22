@@ -79,7 +79,8 @@ function raportElev(cls, s, week, C = clasaSaptamana(cls, week), N = note(cls.id
     week,
     pana: Z.plus(week, 4),
     provocare: { zile: lucratoare.filter((z) => zile.has(z)).length, din: lucratoare.length, total: Z.totalZile(s.id) },
-    teme: C.teme.map((h) => ({ title: h.title, due_on: h.due_on, facuta: rezTeme.has(h.id), corecte: rezTeme.get(h.id)?.best_correct ?? null, total: rezTeme.get(h.id)?.total ?? null })),
+    // temele date doar unor copii (ex.: tema de recuperare) apar numai la ei
+    teme: C.teme.filter((h) => { const d = JSON.parse(h.only_students || '[]'); return !d.length || d.includes(s.id); }).map((h) => ({ title: h.title, due_on: h.due_on, facuta: rezTeme.has(h.id), corecte: rezTeme.get(h.id)?.best_correct ?? null, total: rezTeme.get(h.id)?.total ?? null })),
     lectii: C.lectii,
     raspunsuri: tot.n,
     procent: procent(tot.ok, tot.n),

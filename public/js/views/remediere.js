@@ -10,7 +10,7 @@ const TABURI = [
   ['grupe', '👥 Grupele ÎR'],
   ['ora', '🕘 Ora remedială'],
   ['catalog', '📒 Catalogul ÎR'],
-  ['fise', '📄 Fișe și acorduri'],
+  ['fise', '📄 PII, fișe și acorduri'],
 ];
 const MATERIE = { romana: 'Limba română', matematica: 'Matematică', ambele: 'Română și matematică' };
 const ZILE = ['', 'Luni', 'Marți', 'Miercuri', 'Joi', 'Vineri'];
@@ -459,6 +459,7 @@ async function fise(d, incarca) {
   const grupa = new Map(d.grupe.map((g) => [g.id, g.nume]));
   return h('div', { class: 'stack' },
     card('Documentele pentru părinți', h('div', { class: 'stack' },
+      h('p', { class: 'muted small' }, 'Pentru fiecare copil din ÎR: 📋 planul individualizat de învățare (PII, cu obiective pe domenii, propuse din evaluare), 🏠 tema de recuperare acasă (doar pentru el; părintele o vede în linkul pentru părinți) și 📈 fișa de progres. '),
       h('p', { class: 'muted small' }, 'Participarea la ÎR se face cu acordul scris al părintelui. Tipărește formularul pentru toți copiii din grupe (sau pentru unul singur, din rândul lui) și notează data la care l-ai primit semnat.'),
       h('div', { class: 'actions', style: { flexWrap: 'wrap' } },
         h('button', { class: 'btn', onclick: () => acordDoc(d, d.elevi.filter((e) => e.grupa)) }, '🖨️ Acordurile copiilor din grupe'),
@@ -472,7 +473,9 @@ async function fise(d, incarca) {
         h('td', {}, h('input', { type: 'date', value: e.acord_la || '', max: azi(), onchange: (ev) => salveaza(e, 'acord_la', ev.target.value) })),
         h('td', {}, h('input', { type: 'date', value: e.retras_la || '', max: azi(), onchange: (ev) => salveaza(e, 'retras_la', ev.target.value) })),
         h('td', {}, h('div', { class: 'actions' },
-          h('button', { class: 'btn btn-sm btn-primary', onclick: () => fisaProgres(e.id) }, '📈 Fișa de progres'),
+          h('button', { class: 'btn btn-sm btn-primary', onclick: () => planPii(e.id) }, '📋 PII'),
+          h('button', { class: 'btn btn-sm', onclick: () => temaRecuperare(e, d) }, '🏠 Temă acasă'),
+          h('button', { class: 'btn btn-sm', onclick: () => fisaProgres(e.id) }, '📈 Fișa de progres'),
           h('button', { class: 'btn btn-sm', onclick: () => acordDoc(d, [e]) }, 'Acord'),
           h('button', { class: 'btn btn-sm', onclick: () => retragereDoc(d, [e]) }, 'Retragere'))))))))),
   );
@@ -565,6 +568,148 @@ function fisaHtml(f, obiective, observatii) {
   <h2>Observații</h2><div class="cutie">${esc(observatii) || '&nbsp;'}</div>
   <p class="sub">✅ formată (75%+) · 🟡 în curs de formare (50–74%) · 🔴 neformată (sub 50%). Fișa nu conține note sau calificative.</p>
   <div class="semn"><span>Cadru didactic: ____________________</span><span>Părinte: ____________________</span></div>`;
+}
+
+// =====================================================================  📋 PLANUL INDIVIDUALIZAT DE ÎNVĂȚARE (PII)
+const fmt = (z) => (z ? z.split('-').reverse().join('.') : '—');
+
+async function planPii(id) {
+  let f;
+  try {
+    f = await api.get(`/ir/elevi/${id}/pii`);
+  } catch (ex) {
+    return toast(ex.message, 'error');
+  }
+  const p = structuredClone(f.pii || f.propunere);
+  const nou = !f.pii;
+  const inceput = h('input', { type: 'date', value: p.inceput || azi() });
+  const revizuire = h('input', { type: 'date', value: p.revizuire || '' });
+  const sprijin = h('textarea', { rows: 2, maxlength: 1500 }, p.sprijin || '');
+  const familie = h('textarea', { rows: 2, maxlength: 1500 }, p.familie || '');
+  const responsabil = h('input', { value: p.responsabil || '', maxlength: 120 });
+  const lista = h('div', { class: 'stack' });
+  const err = h('div', { class: 'form-error' });
+  const nume = (m, k) => f.domenii[m]?.find((x) => x.cheie === k);
+  const deseneaza = () => lista.replaceChildren(
+    ...p.obiective.map((o, i) => {
+      const dom = h('select', { onchange: (e) => { const [m, k] = e.target.value.split(':'); Object.assign(o, { materie: m, domeniu: k }); } },
+        Object.entries(f.domenii).map(([m, l]) => h('optgroup', { label: MATERIE[m] }, l.map((x) => h('option', { value: `${m}:${x.cheie}`, selected: o.materie === m && o.domeniu === x.cheie }, `${x.icon} ${x.nume}`)))));
+      const camp = (k, rows, max) => {
+        const t = h('textarea', { rows, maxlength: max, oninput: (e) => (o[k] = e.target.value) }, o[k] || '');
+        t.value = o[k] || '';
+        return t;
+      };
+      return h('div', { class: 'ir-pii-ob' },
+        h('div', { class: 'actions', style: { flexWrap: 'wrap', alignItems: 'end' } },
+          h('b', {}, `${i + 1}.`),
+          h('label', {}, 'Domeniul', dom),
+          h('label', {}, 'Termen', h('input', { type: 'date', value: o.termen || '', onchange: (e) => (o.termen = e.target.value) })),
+          h('label', {}, 'Stare', h('select', { onchange: (e) => (o.stare = e.target.value) }, Object.entries(f.stari_obiectiv).map(([k, t]) => h('option', { value: k, selected: (o.stare || 'nou') === k }, t)))),
+          o.start != null ? h('span', { class: 'muted small' }, `punct de plecare: ${o.start}%`) : null,
+          h('button', { class: 'btn btn-ghost btn-sm', title: 'Scoate obiectivul', onclick: () => { p.obiective.splice(i, 1); deseneaza(); } }, '🗑️')),
+        h('label', {}, 'Obiectivul', camp('obiectiv', 2, 400)),
+        h('label', {}, 'Activități și metode', camp('activitati', 2, 600)));
+    }),
+    h('button', { class: 'btn btn-sm', onclick: () => { p.obiective.push({ materie: 'romana', domeniu: 'citire', obiectiv: '', activitati: '', termen: p.revizuire || '', stare: 'nou' }); deseneaza(); } }, '➕ Obiectiv'));
+  deseneaza();
+  const lucru = f.lucru.length
+    ? h('p', { class: 'muted small' }, 'De lucrat (din evaluări și din ce a lucrat recent): ', f.lucru.map((x) => `${nume(x.materie, x.domeniu)?.icon || ''} ${nume(x.materie, x.domeniu)?.nume || x.domeniu} ${x.procent}%`).join(' · '))
+    : null;
+  const m = modal({
+    title: `📋 PII: ${f.elev.nume}`,
+    wide: true,
+    body: h('div', { class: 'stack' },
+      nou ? h('div', { class: 'note' }, f.lucru.length ? 'Planul de mai jos e o propunere făcută din evaluarea copilului. Schimbă ce crezi și salvează.' : 'Planul de mai jos e un punct de plecare (citire și calcul). După evaluarea inițială, platforma propune obiectivele pe domeniile de lucru ale copilului.') : h('p', { class: 'muted small' }, `Salvat ultima dată: ${fmtDate(f.pii.updated_at.slice(0, 10))}`),
+      lucru,
+      h('div', { class: 'actions', style: { flexWrap: 'wrap', alignItems: 'end' } }, h('label', {}, 'Începe la', inceput), h('label', {}, 'Revizuirea planului', revizuire), h('label', { style: { flex: 1 } }, 'Responsabil', responsabil)),
+      h('h3', {}, 'Obiectivele'), lista,
+      h('label', {}, 'Măsuri de sprijin', sprijin),
+      h('label', {}, 'Implicarea familiei', familie),
+      f.teme.length ? h('p', { class: 'muted small' }, `Teme de recuperare: ${f.teme.map((t) => `${fmtDate(t.data)} ${t.facuta ? `✓ ${t.corecte}/${t.total}` : '⏳'}`).join(' · ')}`) : null,
+      err),
+    actions: [
+      h('button', { class: 'btn', onclick: () => tiparit('PII', piiHtml(f, { ...p, inceput: inceput.value, revizuire: revizuire.value, sprijin: sprijin.value, familie: familie.value, responsabil: responsabil.value })) }, '🖨️ Tipărește'),
+      h('button', { class: 'btn btn-primary', onclick: async () => {
+        try {
+          const r = await api.put(`/ir/elevi/${id}/pii`, { inceput: inceput.value, revizuire: revizuire.value || null, obiective: p.obiective, sprijin: sprijin.value, familie: familie.value, responsabil: responsabil.value });
+          f.pii = r.pii;
+          m.close();
+          toast('Planul e salvat.');
+        } catch (ex) {
+          err.textContent = ex.message;
+        }
+      } }, '💾 Salvează planul'),
+    ],
+  });
+}
+
+function piiHtml(f, p) {
+  const dom = (o) => f.domenii[o.materie]?.find((x) => x.cheie === o.domeniu);
+  return `<div class="antet"><div>${esc(f.scoala)}</div><div>Anul școlar ${esc(f.clasa.an || '')}</div></div>
+  <h1>Plan individualizat de învățare (PII) – învățare remedială</h1>
+  <p class="sub">Elevul/eleva: <b>${esc(f.elev.nume)}</b> · ${esc(f.clasa.name)} · Cadrul didactic: ${esc(f.profesor)}<br>
+  Perioada: ${fmt(p.inceput)} – ${fmt(p.revizuire)} · Acordul părintelui: ${fmt(f.acord_la)} · Responsabil: ${esc(p.responsabil) || '—'}</p>
+  <h2>Obiectivele de învățare</h2>
+  <table class="grila"><thead><tr><th>Nr.</th><th>Domeniul</th><th>Obiectivul</th><th>Activități și metode</th><th>Termen</th><th>Stare</th></tr></thead>
+  <tbody>${p.obiective.map((o, i) => `<tr><td>${i + 1}</td><td class="st">${dom(o)?.icon || ''} ${esc(dom(o)?.nume || '')}<br><small>${MATERIE[o.materie]}${o.start != null ? ` · plecare ${o.start}%` : ''}</small></td><td class="st">${esc(o.obiectiv)}</td><td class="st">${esc(o.activitati)}</td><td>${fmt(o.termen)}</td><td>${esc(f.stari_obiectiv[o.stare || 'nou'])}</td></tr>`).join('')}</tbody></table>
+  <h2>Măsuri de sprijin</h2><div class="cutie">${esc(p.sprijin) || '&nbsp;'}</div>
+  <h2>Implicarea familiei</h2><div class="cutie">${esc(p.familie) || '&nbsp;'}</div>
+  <h2>Revizuirea planului</h2><div class="cutie">Data: ${fmt(p.revizuire)}. Ce s-a atins / ce se schimbă: &nbsp;</div>
+  <p class="sub">Planul nu conține note sau calificative. Progresul se urmărește în fișa de progres individual.</p>
+  <div class="semn"><span>Cadru didactic: ____________________</span><span>Părinte: ____________________</span></div>`;
+}
+
+// =====================================================================  🏠 TEMA DE RECUPERARE ACASĂ
+async function temaRecuperare(e, d) {
+  let f;
+  try {
+    f = await api.get(`/ir/elevi/${e.id}/pii`);
+  } catch (ex) {
+    return toast(ex.message, 'error');
+  }
+  const deLucru = new Set(f.lucru.map((x) => x.domeniu));
+  const materie = h('select', {}, Object.keys(f.domenii).map((m) => h('option', { value: m, selected: f.lucru[0]?.materie === m }, MATERIE[m])));
+  const dom = h('div', { class: 'ir-dom-alege' });
+  const alese = new Set();
+  const deseneaza = () => {
+    alese.clear();
+    const l = f.domenii[materie.value];
+    l.filter((x) => deLucru.has(x.cheie)).forEach((x) => alese.add(x.cheie));
+    if (!alese.size) alese.add(l[0].cheie);
+    dom.replaceChildren(...l.map((x) => h('label', { class: 'check' }, h('input', { type: 'checkbox', checked: alese.has(x.cheie), onchange: (ev) => (ev.target.checked ? alese.add(x.cheie) : alese.delete(x.cheie)) }), `${x.icon} ${x.nume}`, deLucru.has(x.cheie) ? h('span', { class: 'muted small' }, ' (de lucrat)') : null)));
+  };
+  materie.onchange = deseneaza;
+  deseneaza();
+  const count = h('select', {}, [5, 10, 15].map((n) => h('option', { value: n, selected: n === 10 }, `${n} întrebări`)));
+  const nivel = h('select', {}, h('option', { value: 'usor' }, 'Ușor, apoi normal'), h('option', { value: 'normal' }, 'Normal'));
+  const err = h('div', { class: 'form-error' });
+  const m = modal({
+    title: `🏠 Temă de recuperare: ${e.nume}`,
+    body: h('div', { class: 'stack' },
+      h('p', { class: 'muted small' }, 'O temă doar pentru acest copil, cu întrebări din lecțiile clasei, pe domeniile alese. Copilul o face acasă cu linkul temei (are 7 zile); părintele o vede în linkul pentru părinți. Vezi rezultatul în „Teme” și în PII.'),
+      h('div', { class: 'actions', style: { flexWrap: 'wrap', alignItems: 'end' } }, h('label', {}, 'Materia', materie), h('label', {}, 'Câte', count), h('label', {}, 'Nivelul', nivel)),
+      h('div', {}, h('b', {}, 'Domeniile'), dom),
+      err),
+    actions: [
+      h('button', { class: 'btn', onclick: () => m.close() }, 'Renunță'),
+      h('button', { class: 'btn btn-primary', onclick: async () => {
+        try {
+          const r = await api.post(`/ir/elevi/${e.id}/tema`, { materie: materie.value, domenii: [...alese], count: Number(count.value), nivel: nivel.value });
+          m.close();
+          const link = linkTema(r.homework.code);
+          modal({
+            title: '✅ Tema e gata',
+            body: h('div', { class: 'stack' },
+              h('p', {}, `„${r.homework.title}” pentru ${e.nume}, ${r.homework.count} întrebări, până la ${fmtDate(r.homework.due_on)}.`),
+              h('p', { class: 'muted small' }, 'Trimite linkul părintelui (sau dă-i codul temei). Copilul își alege numele și răspunde; vede explicațiile la greșeli.'),
+              h('div', { class: 'actions' }, h('input', { value: link, readonly: true, style: { flex: 1 }, onfocus: (ev) => ev.target.select() }), h('button', { class: 'btn', onclick: () => navigator.clipboard?.writeText(link).then(() => toast('Linkul e copiat.')) }, '📋 Copiază'))),
+          });
+        } catch (ex) {
+          err.textContent = ex.message;
+        }
+      } }, '🏠 Dă tema'),
+    ],
+  });
 }
 
 const CSS_TIPAR = `

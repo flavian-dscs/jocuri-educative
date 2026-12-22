@@ -25,6 +25,7 @@ import { greseliPagina } from './views/greseli.js';
 import { remedierePagina } from './views/remediere.js';
 import { literatiePagina } from './views/literatie.js';
 import { primiiPagina } from './views/primii.js';
+import { raportIrPagina } from './views/raport-ir.js';
 import { invitaPagina, invitatiePagina } from './views/invita.js';
 import { sunetePornite, comutaSunete } from './sunete.js';
 import { pornesteGhid, ghidLaPrimaIntrare } from './ghid.js';
@@ -61,6 +62,7 @@ const routes = [
   ['/scoala/:orgId/jurnal', school.activity],
   ['/scoala/:orgId/intrebari', questions.questionsPage],
   ['/scoala/:orgId/primii', primiiPagina],
+  ['/scoala/:orgId/raport-ir', raportIrPagina],
   ['/clasa/:id', classroom.classPage],
   ['/clasa/:id/joaca/:gameId', classroom.playPage],
   ['/clasa/:id/raport', raport.raportPage],
@@ -361,6 +363,7 @@ function layout(main, path, routeOrgId) {
         navLink(`${base}/jocuri`, '🎮', 'Jocuri'),
         navLink(`${base}/intrebari`, '❓', 'Întrebări'),
         navLink(`${base}/primii`, '🎯', 'PRIMII'),
+        isAdmin ? navLink(`${base}/raport-ir`, '📈', 'Raportul ÎR') : null,
         isAdmin ? navLink(`${base}/jurnal`, '📜', 'Jurnal') : null,
       ),
     );

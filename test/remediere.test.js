@@ -163,3 +163,70 @@ test('ÎR: evaluare inițială, grupe, ora remedială, bilet, catalog și fișa 
     server.close();
   }
 });
+
+test('ÎR etapa 3: PII, tema de recuperare (doar la copilul ales, vizibilă părintelui lui) și raportul directorului', async () => {
+  const server = createApp().listen(0);
+  await new Promise((r) => server.once('listening', r));
+  const root = `http://localhost:${server.address().port}`;
+  const sesiune = () => {
+    let cookie = '';
+    return async (method, url, body) => {
+      const res = await fetch(root + '/api' + url, { method, headers: { 'Content-Type': 'application/json', cookie }, body: body && JSON.stringify(body) });
+      const set = res.headers.get('set-cookie');
+      if (set) cookie = set.split(';')[0];
+      return { status: res.status, body: res.headers.get('content-type')?.includes('json') ? await res.json() : await res.text() };
+    };
+  };
+  const inv = sesiune();
+  const dir = sesiune();
+  const anonim = sesiune();
+  try {
+    assert.equal((await inv('POST', '/auth/login', { email: 'invatatoare@scoala-demo.ro', password: 'demo1234' })).status, 200);
+    assert.equal((await dir('POST', '/auth/login', { email: 'director@scoala-demo.ro', password: 'demo1234' })).status, 200);
+    const org = one("SELECT id FROM organizations WHERE email = 'secretariat@scoala-demo.ro'").id;
+    const cls = one('SELECT id FROM classes WHERE org_id = ? AND grade = 2', org).id;
+    const [a, b] = all('SELECT id FROM students WHERE class_id = ? AND active = 1 ORDER BY id LIMIT 2', cls).map((x) => x.id);
+
+    // PII: propunerea din domeniile de lucru, apoi salvarea
+    let r = await inv('GET', `/ir/elevi/${a}/pii`);
+    assert.equal(r.status, 200);
+    assert.equal(r.body.pii, null);
+    assert.ok(r.body.propunere.revizuire > r.body.propunere.inceput);
+    assert.equal((await inv('PUT', `/ir/elevi/${a}/pii`, { inceput: '2026-10-01', obiective: [] })).status, 400);
+    assert.equal((await inv('PUT', `/ir/elevi/${a}/pii`, { inceput: '2026-10-01', obiective: [{ materie: 'romana', domeniu: 'calcul', obiectiv: 'x' }] })).status, 400);
+    r = await inv('PUT', `/ir/elevi/${a}/pii`, { inceput: '2026-10-01', revizuire: '2027-01-15', obiective: [{ materie: 'romana', domeniu: 'citire', obiectiv: 'Să citească fluent un text scurt.', activitati: 'ora remedială', stare: 'in_curs', start: 40 }], sprijin: 'grupă mică', familie: 'citim seara', responsabil: 'Carmen Dobre' });
+    assert.equal(r.status, 200, JSON.stringify(r.body));
+    assert.equal((await inv('GET', `/ir/elevi/${a}/pii`)).body.pii.obiective[0].stare, 'in_curs');
+
+    // tema de recuperare: doar pentru copilul a
+    assert.equal((await inv('POST', `/ir/elevi/${a}/tema`, { materie: 'matematica', domenii: [] })).status, 400);
+    r = await inv('POST', `/ir/elevi/${a}/tema`, { materie: 'matematica', domenii: ['calcul', 'numere'], count: 10 });
+    assert.equal(r.status, 201, JSON.stringify(r.body));
+    const tema = r.body.homework;
+    assert.deepEqual(tema.only_students, [a]);
+    assert.equal(tema.kind, 'tema');
+    const t = await anonim('GET', `/tema/${tema.code}`);
+    assert.deepEqual(t.body.students.map((x) => x.id), [a]);
+    assert.equal(t.body.fixed.length, 10);
+    assert.ok(t.body.fixed.every((q) => ['calcul', 'numere'].includes(IR.lectiaProgramei(q.lectie).domeniu)));
+    assert.equal((await inv('GET', `/ir/elevi/${a}/pii`)).body.teme.length, 1);
+    // părintele copilului a o vede, părintele copilului b nu
+    const link = async (id) => (await inv('POST', `/students/${id}/parent-link`)).body.token;
+    const pa = await anonim('GET', `/parinte/${await link(a)}`);
+    const pb = await anonim('GET', `/parinte/${await link(b)}`);
+    assert.ok(pa.body.teme.some((x) => x.title === tema.title));
+    assert.ok(!pb.body.teme.some((x) => x.title === tema.title));
+
+    // raportul școlii: directorul îl vede, învățătoarea (în afara echipei PRIMII) nu
+    assert.equal((await inv('GET', `/orgs/${org}/ir/raport`)).status, 403);
+    r = await dir('GET', `/orgs/${org}/ir/raport`);
+    assert.equal(r.status, 200);
+    const c = r.body.clase.find((x) => x.id === cls);
+    assert.equal(c.pii, 1);
+    assert.equal(c.teme_recuperare, 1);
+    assert.ok(r.body.clase.every((x) => x.grade <= 4));
+    assert.equal(r.body.total.pii, 1);
+  } finally {
+    server.close();
+  }
+});

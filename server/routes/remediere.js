@@ -2,7 +2,7 @@
 // Rutele pentru învățarea remedială (ÎR): evaluarea inițială, grupele, ora remedială, catalogul ÎR și fișa de progres.
 const express = require('express');
 const { one, all, run, tx, log } = require('../db');
-const { HttpError, requireUser, getClassOr404, requireClassAccess } = require('../auth');
+const { HttpError, requireUser, getClassOr404, requireClassAccess, isOrgAdmin, requireOrgMember } = require('../auth');
 const { className, licenseState } = require('../domain');
 const { str, int, oneOf, date } = require('../validate');
 const IR = require('../remediere');
@@ -297,6 +297,181 @@ router.get('/ir/elevi/:sid/fisa', (req, res) => {
     sedinte: sedinte.slice(-30),
     bilete: bilete.slice(-20),
     fluenta: require('./literatie').aleElevului(s.id, 12),
+  });
+});
+
+// ---------- planul individualizat de învățare (PII) ----------
+const STARI_OBIECTIV = { nou: 'neînceput', in_curs: 'în lucru', atins: 'atins' };
+const plus = (zi, luni) => {
+  const d = new Date(`${zi}T12:00:00Z`);
+  d.setUTCMonth(d.getUTCMonth() + luni);
+  return d.toISOString().slice(0, 10);
+};
+
+/** Domeniile de lucru propuse: din ultimele evaluări ÎR ale copilului (ce nu e formată), altfel din răspunsurile recente. */
+function domeniiDeLucru(s, cls) {
+  const u = ultimele(cls);
+  const out = [];
+  for (const m of IR.MATERII) {
+    const r = u.progres[m]?.rez.get(s.id) || u.initiala[m]?.rez.get(s.id);
+    const dom = r ? r.domenii : IR.curent(s.id, m);
+    for (const d of Object.values(dom)) if (d.stare && d.stare !== 'formata') out.push({ materie: m, domeniu: d.domeniu, procent: d.procent, stare: d.stare, din: r ? 'evaluare' : 'activitate' });
+  }
+  return out.sort((a, b) => a.procent - b.procent);
+}
+
+const piiOut = (p) => p && ({ inceput: p.inceput, revizuire: p.revizuire, obiective: json(p.obiective, []), sprijin: p.sprijin, familie: p.familie, responsabil: p.responsabil, updated_at: p.updated_at });
+
+router.get('/ir/elevi/:sid/pii', (req, res) => {
+  const { s, cls } = elev(req);
+  const p = one('SELECT * FROM ir_pii WHERE student_id = ?', s.id);
+  const lucru = domeniiDeLucru(s, cls);
+  const org = one('SELECT name FROM organizations WHERE id = ?', cls.org_id);
+  const prof = one('SELECT name FROM users WHERE id = ?', cls.homeroom_user_id || req.user.id);
+  const x = one('SELECT * FROM ir_elevi WHERE student_id = ?', s.id);
+  const teme = all("SELECT h.id, h.title, h.created_at, h.due_on, r.best_correct, r.total FROM homework h LEFT JOIN homework_results r ON r.homework_id = h.id AND r.student_id = ? WHERE h.class_id = ? AND h.kind = 'tema' AND json_extract(h.options, '$.ir_recuperare') IS NOT NULL AND EXISTS (SELECT 1 FROM json_each(h.only_students) WHERE value = ?) ORDER BY h.id DESC LIMIT 12", s.id, cls.id, s.id);
+  res.json({
+    elev: elevOut(s),
+    clasa: { id: cls.id, name: className(cls), grade: cls.grade, an: cls.school_year },
+    scoala: org?.name || '',
+    profesor: prof?.name || '',
+    acord_la: x?.acord_la || null,
+    domenii: domeniiOut(),
+    stari: IR.STARI,
+    stari_obiectiv: STARI_OBIECTIV,
+    pii: piiOut(p),
+    // propunerea, dacă nu există încă un plan: câte un obiectiv pentru fiecare domeniu de lucru (cel mult 4)
+    propunere: {
+      inceput: azi(),
+      revizuire: plus(azi(), 3),
+      obiective: (lucru.length ? lucru : [{ materie: 'romana', domeniu: 'citire', procent: null }, { materie: 'matematica', domeniu: 'calcul', procent: null }]).slice(0, 4).map((d) => ({ materie: d.materie, domeniu: d.domeniu, obiectiv: IR.OBIECTIV[d.domeniu] || '', activitati: IR.ACTIVITATI, termen: plus(azi(), 3), stare: 'nou', start: d.procent })),
+      sprijin: 'Ore remediale în grupă mică, de 2 ori pe săptămână; sarcini scurte, cu sprijin vizual; lauda pentru fiecare pas.',
+      familie: 'Părintele vede tema de recuperare în linkul pentru părinți și îl încurajează pe copil să o facă (10–15 minute pe zi).',
+      responsabil: prof?.name || '',
+    },
+    lucru,
+    acum: Object.fromEntries(IR.MATERII.map((m) => [m, IR.curent(s.id, m)])),
+    teme: teme.map((t) => ({ id: t.id, title: t.title, data: t.created_at.slice(0, 10), due_on: t.due_on, facuta: t.total != null, corecte: t.best_correct, total: t.total })),
+  });
+});
+
+router.put('/ir/elevi/:sid/pii', (req, res) => {
+  const { s, cls } = elev(req);
+  const b = req.body || {};
+  const inceput = date(b.inceput, 'Data începerii');
+  const revizuire = b.revizuire ? date(b.revizuire, 'Data revizuirii') : null;
+  const lista = Array.isArray(b.obiective) ? b.obiective : [];
+  if (lista.length > 12) throw new HttpError(400, 'Un plan are cel mult 12 obiective.');
+  const obiective = lista.map((o, i) => {
+    const materie = oneOf(o?.materie, `Materia (obiectivul ${i + 1})`, IR.MATERII);
+    const domeniu = oneOf(o?.domeniu, `Domeniul (obiectivul ${i + 1})`, IR.DOMENII[materie].map(([k]) => k));
+    return {
+      materie, domeniu,
+      obiectiv: str(o.obiectiv, `Obiectivul ${i + 1}`, { max: 400 }),
+      activitati: str(o.activitati, 'Activitățile', { required: false, max: 600 }) || '',
+      termen: o.termen ? date(o.termen, 'Termenul') : null,
+      stare: oneOf(o.stare || 'nou', 'Starea', Object.keys(STARI_OBIECTIV)),
+      start: o.start == null || o.start === '' ? null : int(o.start, 'Punctul de plecare', { min: 0, max: 100 }),
+    };
+  });
+  if (!obiective.length) throw new HttpError(400, 'Planul are nevoie de cel puțin un obiectiv.');
+  const txt = (k, label) => str(b[k], label, { required: false, max: 1500 }) || '';
+  run(
+    `INSERT INTO ir_pii (student_id, class_id, inceput, revizuire, obiective, sprijin, familie, responsabil, updated_by) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)
+     ON CONFLICT (student_id) DO UPDATE SET class_id = excluded.class_id, inceput = excluded.inceput, revizuire = excluded.revizuire, obiective = excluded.obiective, sprijin = excluded.sprijin, familie = excluded.familie, responsabil = excluded.responsabil, updated_by = excluded.updated_by, updated_at = datetime('now')`,
+    s.id, cls.id, inceput, revizuire, JSON.stringify(obiective), txt('sprijin', 'Măsurile de sprijin'), txt('familie', 'Implicarea familiei'), str(b.responsabil, 'Responsabilul', { required: false, max: 120 }) || '', req.user.id,
+  );
+  log(req.user.id, cls.org_id, 'PII salvat', { elev: `${s.first_name} ${s.last_name}`.trim(), clasa: className(cls) });
+  res.json({ pii: piiOut(one('SELECT * FROM ir_pii WHERE student_id = ?', s.id)) });
+});
+
+// ---------- tema de recuperare acasă (doar pentru copilul ales; părintele o vede în linkul lui) ----------
+router.post('/ir/elevi/:sid/tema', (req, res) => {
+  const { s, cls } = elev(req);
+  if (!licentaOk(cls.org_id)) throw new HttpError(402, 'Licența școlii nu este activă.');
+  if (!(cls.grade >= 0 && cls.grade <= 4)) throw new HttpError(400, 'Tema de recuperare este pentru clasele CP–IV.');
+  const b = req.body || {};
+  const materie = oneOf(b.materie, 'Materia', IR.MATERII);
+  const chei = IR.DOMENII[materie].map(([k]) => k);
+  const domenii = [...new Set((Array.isArray(b.domenii) ? b.domenii : []).map(String))].filter((d) => chei.includes(d));
+  if (!domenii.length) throw new HttpError(400, 'Alege domeniile de lucru.');
+  const count = oneOf(Number(b.count) || 10, 'Numărul de întrebări', [5, 10, 15]);
+  const nivel = oneOf(b.nivel || 'usor', 'Nivelul', ['usor', 'normal']);
+  const intrebari = IR.intrebariRecuperare(cls.grade, materie, domenii, count, nivel);
+  if (intrebari.length < Math.min(count, 5)) throw new HttpError(409, 'Nu am destule întrebări pentru domeniile alese. Alege și alt domeniu.');
+  if (one("SELECT COUNT(*) AS n FROM homework WHERE class_id = ? AND active = 1 AND kind = 'tema'", cls.id).n >= 30) throw new HttpError(409, 'Clasa are deja 30 de teme deschise. Închide-le pe cele vechi.');
+  const numeDom = domenii.map((d) => IR.DOMENIU[d].nume.split(/[ /(]/)[0]).join(', ');
+  const title = str(b.title || `Tema de recuperare · ${IR.NUME_MATERIE[materie]} · ${numeDom}`, 'Titlul', { max: 80 });
+  const dueOn = new Date(Date.now() + 7 * 864e5).toISOString().slice(0, 10);
+  const r = run(
+    'INSERT INTO homework (org_id, class_id, created_by, code, title, grade, lessons, subjects, level, count, due_on, kind, show_answers, feedback, only_students, options, fixed) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, 1, 1, ?, ?, ?)',
+    cls.org_id, cls.id, req.user.id, codNou(), title, cls.grade, JSON.stringify([...new Set(intrebari.map((q) => q.lectie))]), JSON.stringify([materie]), nivel, intrebari.length, dueOn, 'tema',
+    JSON.stringify([s.id]), JSON.stringify({ ir_recuperare: true, subject: materie, domenii }), JSON.stringify(intrebari),
+  );
+  log(req.user.id, cls.org_id, 'temă de recuperare', { elev: `${s.first_name} ${s.last_name}`.trim(), tema: title });
+  res.status(201).json({ homework: temaOut(one('SELECT * FROM homework WHERE id = ?', Number(r.lastInsertRowid))) });
+});
+
+// ---------- raportul ÎR al școlii (pentru director și echipa PRIMII) ----------
+router.get('/orgs/:orgId/ir/raport', (req, res) => {
+  const orgId = Number(req.params.orgId);
+  requireOrgMember(req.user, orgId);
+  if (!isOrgAdmin(req.user, orgId) && !require('./primii').inEchipa(req.user, orgId)) throw new HttpError(403, 'Raportul îl văd directorul și echipa de proiect.');
+  const an = /^\d{4}-\d{4}$/.test(String(req.query.an || '')) ? String(req.query.an) : null;
+  const clase = all('SELECT * FROM classes WHERE org_id = ? AND active = 1 AND grade BETWEEN 0 AND 4 ORDER BY grade, letter', orgId);
+  const out = clase.map((cls) => {
+    const elevi = eleviClasa(cls);
+    const u = ultimele(cls);
+    const ids = new Set(elevi.map((x) => x.id));
+    const ir = all('SELECT * FROM ir_elevi WHERE class_id = ?', cls.id).filter((x) => ids.has(x.student_id));
+    const grupe = all('SELECT * FROM ir_grupe WHERE class_id = ? AND active = 1', cls.id);
+    const inGrupe = new Set(grupe.flatMap((g) => json(g.elevi, [])));
+    const sed = all('SELECT s.* FROM ir_sedinte s JOIN ir_grupe g ON g.id = s.grupa_id WHERE g.class_id = ?', cls.id);
+    const inscrieri = sed.reduce((n, x) => n + json(x.inscrisi, []).length, 0);
+    const prezente = sed.reduce((n, x) => n + json(x.prezenti, []).length, 0);
+    const pe = (tip, m) => u[tip][m]?.rez || new Map();
+    const materii = Object.fromEntries(IR.MATERII.map((m) => {
+      const ini = pe('initiala', m);
+      const prog = pe('progres', m);
+      const ambele = [...prog.keys()].filter((id) => ini.has(id) && ids.has(id));
+      const medie = (map, lista) => (lista.length ? Math.round(lista.reduce((t, id) => t + map.get(id).procent, 0) / lista.length) : null);
+      const evaluati = [...ini.keys()].filter((id) => ids.has(id));
+      return [m, {
+        evaluati: evaluati.length,
+        nevoie: evaluati.filter((id) => ini.get(id).nevoie).length,
+        initial: medie(ini, evaluati),
+        // progresul: aceiași copii, la evaluarea inițială și la cea de progres
+        reevaluati: ambele.length,
+        de_la: medie(ini, ambele),
+        la: medie(prog, ambele),
+        au_crescut: ambele.filter((id) => prog.get(id).procent > ini.get(id).procent).length,
+      }];
+    }));
+    const fl = all('SELECT student_id, cpm, acuratete FROM lectura_fluenta WHERE class_id = ? ORDER BY zi DESC, id DESC', cls.id);
+    const ultimaFl = new Map();
+    for (const f of fl) if (!ultimaFl.has(f.student_id) && ids.has(f.student_id)) ultimaFl.set(f.student_id, f);
+    const L = require('./literatie');
+    const reper = L.REPERE[cls.grade];
+    return {
+      id: cls.id, nume: className(cls), grade: cls.grade, elevi: elevi.length,
+      in_ir: ir.filter((x) => x.acord_la && !x.retras_la).length,
+      in_grupe: [...inGrupe].filter((id) => ids.has(id)).length,
+      grupe: grupe.length,
+      pii: one('SELECT COUNT(*) AS n FROM ir_pii WHERE class_id = ?', cls.id).n,
+      sedinte: sed.length,
+      prezenta: inscrieri ? Math.round((100 * prezente) / inscrieri) : null,
+      teme_recuperare: one("SELECT COUNT(*) AS n FROM homework WHERE class_id = ? AND kind = 'tema' AND json_extract(options, '$.ir_recuperare') IS NOT NULL", cls.id).n,
+      materii,
+      fluenta: ultimaFl.size ? { masurati: ultimaFl.size, sub_reper: reper ? [...ultimaFl.values()].filter((f) => f.cpm < reper[0]).length : null, reper } : null,
+    };
+  });
+  const sum = (k) => out.reduce((t, c) => t + (c[k] || 0), 0);
+  res.json({
+    scoala: one('SELECT name FROM organizations WHERE id = ?', orgId)?.name || '',
+    an,
+    total: { clase: out.length, elevi: sum('elevi'), in_ir: sum('in_ir'), in_grupe: sum('in_grupe'), grupe: sum('grupe'), pii: sum('pii'), sedinte: sum('sedinte'), teme_recuperare: sum('teme_recuperare') },
+    clase: out,
+    materii: IR.NUME_MATERIE,
   });
 });
 

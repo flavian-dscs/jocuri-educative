@@ -749,9 +749,10 @@ pub.get('/parinte/:token', (req, res) => {
   const teme = cls
     ? all(
         `SELECT h.*, r.best_correct, r.total AS r_total, r.first_at FROM homework h LEFT JOIN homework_results r ON r.homework_id = h.id AND r.student_id = ?
-         WHERE h.class_id = ? AND h.kind = 'tema' ORDER BY h.id DESC LIMIT 8`,
+         WHERE h.class_id = ? AND h.kind = 'tema' AND (h.only_students IS NULL OR h.only_students = '[]' OR EXISTS (SELECT 1 FROM json_each(h.only_students) WHERE value = ?)) ORDER BY h.id DESC LIMIT 8`,
         s.id,
         cls.id,
+        s.id,
       ).map((h) => ({ ...temaOut(h), code: undefined, facuta: !!h.first_at, corecte: h.best_correct, total: h.r_total }))
     : [];
   const lipite = one('SELECT COUNT(*) AS n FROM student_stickers WHERE student_id = ? AND count > 0', s.id).n;

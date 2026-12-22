@@ -31,6 +31,21 @@ const DOMENII = {
 };
 const DOMENIU = Object.fromEntries(Object.entries(DOMENII).flatMap(([m, l]) => l.map(([k, nume, icon, pondere]) => [k, { cheie: k, materie: m, nume, icon, pondere }])));
 
+/** Obiectivele propuse în PII pentru fiecare domeniu (învățătorul le poate schimba). */
+const OBIECTIV = {
+  citire: 'Să citească corect și cursiv un text scurt, potrivit clasei, și să răspundă la întrebări despre ce a citit.',
+  limba: 'Să recunoască sunetele, literele, silabele, cuvintele și propozițiile și să scrie corect ortogramele studiate.',
+  scriere: 'Să scrie lizibil și corect propoziții și texte scurte, după model sau după o cerință dată.',
+  oral: 'Să povestească pe scurt o întâmplare și să răspundă clar, în propoziții, la întrebări.',
+  calcul: 'Să facă fără greșeli operațiile studiate cu numerele din concentrul clasei.',
+  numere: 'Să citească, să scrie, să compare și să ordoneze numerele din concentrul clasei.',
+  probleme: 'Să rezolve probleme simple, înțelegând ce se dă și ce se cere, și să aleagă operația potrivită.',
+  geometrie: 'Să recunoască și să descrie figurile și corpurile geometrice studiate.',
+  masurari: 'Să măsoare și să compare lungimi, mase, capacități, timpul și banii, cu unitățile studiate.',
+  date: 'Să citească și să completeze tabele și grafice simple.',
+};
+const ACTIVITATI = 'Ora remedială în grupă (lecția animată și exerciții pe nivel), biletul de ieșire, tema de recuperare acasă, jocurile din platformă pe acest domeniu.';
+
 /** Pragurile (procent de răspunsuri corecte) pentru starea unei competențe. */
 const PRAG_FORMAT = 75;
 const PRAG_IN_CURS = 50;
@@ -232,6 +247,24 @@ function rezultateEvaluare(h) {
   return out;
 }
 
+/**
+ * Tema de recuperare pentru un copil: întrebări din lecțiile programei clasei, doar din domeniile alese,
+ * întâi ușoare, apoi de nivel normal, împărțite între lecții.
+ */
+function intrebariRecuperare(gradeClasa, materie, domenii, total, nivel = 'usor') {
+  const lectii = amesteca(lectiiPe(gradeClasa, materie).filter((l) => domenii.includes(l.domeniu)));
+  const niveluri = nivel === 'normal' ? ['normal', 'usor'] : ['usor', 'normal'];
+  const vazute = new Set();
+  const out = [];
+  for (let tura = 0; tura < 6 && out.length < total && lectii.length; tura++)
+    for (const l of lectii) {
+      if (out.length >= total) break;
+      const [q] = dinLectie(l, tura % 2 ? [...niveluri].reverse() : niveluri, 1, vazute);
+      if (q) out.push(q);
+    }
+  return amesteca(out);
+}
+
 /** Cum merge acum fiecare domeniu, din toate răspunsurile copilului (jocuri, teme, bilete) din ultimele zile. */
 function curent(studentId, materie, zile = 45) {
   const rs = all(`SELECT lesson, correct FROM answers WHERE student_id = ? AND subject = ? AND lesson IS NOT NULL AND created_at >= datetime('now', ?)`, studentId, materie, `-${zile} days`);
@@ -335,5 +368,6 @@ function intrebariBilet(lectieId) {
 
 module.exports = {
   MATERII, NUME_MATERIE, DOMENII, DOMENIU, STARI, PRAG_FORMAT, PRAG_IN_CURS,
+  OBIECTIV, ACTIVITATI, intrebariRecuperare,
   programa, lectiaProgramei, lectiiPe, banca, intrebariEvaluare, peDomenii, areNevoie, evaluari, rezultateEvaluare, curent, propuneGrupe, planOra, intrebariBilet, stare,
 };
