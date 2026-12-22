@@ -1,0 +1,1468 @@
+{
+ "id": "0-limba-moderna-jucarii-personaje",
+ "titlu": "Jucăriile mele și personajele din desene animate",
+ "clasa": 0,
+ "materie": "limba-moderna",
+ "usor": [
+  [
+   "Cum se spune minge în engleză? ⚽",
+   "ball",
+   [
+    "doll",
+    "car"
+   ],
+   "Mingea: ball."
+  ],
+  [
+   "Cum se spune păpușă în engleză? 🪆",
+   "doll",
+   [
+    "ball",
+    "train"
+   ],
+   "Păpușa: doll."
+  ],
+  [
+   "Cum se spune mașinuță în engleză? 🚗",
+   "car",
+   [
+    "train",
+    "ball"
+   ],
+   "Mașinuța: car."
+  ],
+  [
+   "Cum se spune tren în engleză? 🚂",
+   "train",
+   [
+    "car",
+    "doll"
+   ],
+   "Trenul: train."
+  ],
+  [
+   "Cum se spune ursuleț în engleză? 🧸",
+   "teddy bear",
+   [
+    "doll",
+    "dog"
+   ],
+   "Ursulețul: teddy bear."
+  ],
+  [
+   "Cum se spune pisică în engleză? 🐱",
+   "cat",
+   [
+    "dog",
+    "car"
+   ],
+   "Pisica: cat."
+  ],
+  [
+   "Cum se spune câine în engleză? 🐶",
+   "dog",
+   [
+    "cat",
+    "doll"
+   ],
+   "Câinele: dog."
+  ],
+  [
+   "Ce înseamnă ball?",
+   "minge",
+   [
+    "păpușă",
+    "tren"
+   ],
+   "Ball: minge."
+  ],
+  [
+   "Ce înseamnă doll?",
+   "păpușă",
+   [
+    "minge",
+    "câine"
+   ],
+   "Doll: păpușă."
+  ],
+  [
+   "Ce înseamnă car?",
+   "mașinuță",
+   [
+    "păpușă",
+    "minge"
+   ],
+   "Car: mașinuță."
+  ],
+  [
+   "Ce înseamnă train?",
+   "tren",
+   [
+    "mașină",
+    "pisică"
+   ],
+   "Train: tren."
+  ],
+  [
+   "Ce înseamnă teddy bear?",
+   "ursuleț",
+   [
+    "câine",
+    "păpușă"
+   ],
+   "Teddy bear: ursuleț."
+  ],
+  [
+   "Ce înseamnă cat?",
+   "pisică",
+   [
+    "câine",
+    "urs"
+   ],
+   "Cat: pisică."
+  ],
+  [
+   "Ce înseamnă dog?",
+   "câine",
+   [
+    "pisică",
+    "tren"
+   ],
+   "Dog: câine."
+  ],
+  [
+   "Ce înseamnă I like?",
+   "îmi place",
+   [
+    "mă doare",
+    "la revedere"
+   ],
+   "I like: îmi place."
+  ],
+  [
+   "⚽ Ce jucărie e?",
+   "ball",
+   [
+    "car",
+    "doll"
+   ],
+   "Ball."
+  ],
+  [
+   "🚗 Ce jucărie e?",
+   "car",
+   [
+    "train",
+    "ball"
+   ],
+   "Car."
+  ],
+  [
+   "🚂 Ce jucărie e?",
+   "train",
+   [
+    "car",
+    "dog"
+   ],
+   "Train."
+  ],
+  [
+   "🧸 Ce jucărie e?",
+   "teddy bear",
+   [
+    "doll",
+    "cat"
+   ],
+   "Teddy bear."
+  ],
+  [
+   "🪆 Ce jucărie e?",
+   "doll",
+   [
+    "ball",
+    "train"
+   ],
+   "Doll."
+  ],
+  [
+   "🐱 Ce animal e?",
+   "cat",
+   [
+    "dog",
+    "doll"
+   ],
+   "Cat."
+  ],
+  [
+   "🐶 Ce animal e?",
+   "dog",
+   [
+    "cat",
+    "car"
+   ],
+   "Dog."
+  ],
+  [
+   "Ce animal face miau?",
+   "cat",
+   [
+    "dog",
+    "train"
+   ],
+   "Pisica: cat.",
+   "🐱"
+  ],
+  [
+   "Ce animal face ham?",
+   "dog",
+   [
+    "cat",
+    "doll"
+   ],
+   "Câinele: dog.",
+   "🐶"
+  ],
+  [
+   "Ce jucărie face tu-tu, pe șine?",
+   "train",
+   [
+    "car",
+    "ball"
+   ],
+   "Trenul: train.",
+   "🚂"
+  ],
+  [
+   "Ce jucărie face bip-bip?",
+   "car",
+   [
+    "doll",
+    "train"
+   ],
+   "Mașinuța: car.",
+   "🚗"
+  ],
+  [
+   "Ce jucărie sare și se rostogolește?",
+   "ball",
+   [
+    "train",
+    "teddy bear"
+   ],
+   "Mingea: ball."
+  ],
+  [
+   "Ce jucărie e moale și pufoasă?",
+   "teddy bear",
+   [
+    "car",
+    "train"
+   ],
+   "Ursulețul."
+  ],
+  [
+   "Cu ce jucărie se joacă de-a mama?",
+   "doll",
+   [
+    "ball",
+    "car"
+   ],
+   "Păpușa: doll."
+  ],
+  [
+   "Ce jucărie are roți?",
+   "car",
+   [
+    "doll",
+    "teddy bear"
+   ],
+   "Mașinuța are roți."
+  ],
+  [
+   "Ce jucărie are vagoane?",
+   "train",
+   [
+    "ball",
+    "doll"
+   ],
+   "Trenul are vagoane."
+  ],
+  [
+   "Ce cuvânt e o jucărie?",
+   "ball",
+   [
+    "nose",
+    "chair"
+   ],
+   "Ball."
+  ],
+  [
+   "Ce cuvânt e un animal?",
+   "dog",
+   [
+    "doll",
+    "train"
+   ],
+   "Dog."
+  ],
+  [
+   "Ce cuvânt NU e jucărie?",
+   "nose",
+   [
+    "ball",
+    "car"
+   ],
+   "Nose e nas."
+  ],
+  [
+   "Ce cuvânt NU e animal?",
+   "car",
+   [
+    "cat",
+    "dog"
+   ],
+   "Car e mașină."
+  ],
+  [
+   "Câte mingi? ⚽⚽⚽",
+   "3",
+   [
+    "2",
+    "4"
+   ],
+   "Trei mingi."
+  ],
+  [
+   "Câte mașinuțe? 🚗🚗",
+   "2",
+   [
+    "1",
+    "3"
+   ],
+   "Două mașinuțe."
+  ],
+  [
+   "Câte pisici? 🐱🐱🐱🐱",
+   "4",
+   [
+    "3",
+    "5"
+   ],
+   "Patru pisici."
+  ],
+  [
+   "Câți ursuleți? 🧸",
+   "1",
+   [
+    "2",
+    "0"
+   ],
+   "Un ursuleț."
+  ],
+  [
+   "Câți câini? 🐶🐶🐶🐶🐶",
+   "5",
+   [
+    "4",
+    "6"
+   ],
+   "Cinci câini."
+  ],
+  [
+   "Ce spune Feni? I like my teddy bear. Ce îi place?",
+   "ursulețul",
+   [
+    "mașina",
+    "mingea"
+   ],
+   "Teddy bear: ursulețul."
+  ],
+  [
+   "Tom spune: I like my car! Ce îi place?",
+   "mașinuța",
+   [
+    "trenul",
+    "păpușa"
+   ],
+   "Car: mașinuța."
+  ],
+  [
+   "Ana spune: I like my doll! Ce îi place?",
+   "păpușa",
+   [
+    "mingea",
+    "câinele"
+   ],
+   "Doll: păpușa."
+  ],
+  [
+   "Cum spui „Îmi place mingea mea”?",
+   "I like my ball.",
+   [
+    "I like my car.",
+    "It's a ball."
+   ],
+   "Ball: minge."
+  ],
+  [
+   "În desene animate, multe personaje sunt...",
+   "animale",
+   [
+    "scaune",
+    "creioane"
+   ],
+   "Pisici, câini, urși."
+  ],
+  [
+   "Ce animal e des personaj de desen animat?",
+   "cat",
+   [
+    "chair",
+    "book"
+   ],
+   "Pisica."
+  ],
+  [
+   "Ce înseamnă „My toys”?",
+   "jucăriile mele",
+   [
+    "cărțile mele",
+    "hainele mele"
+   ],
+   "Toys: jucării."
+  ],
+  [
+   "Ce jucărie e mare și pufoasă, ca un urs?",
+   "teddy bear",
+   [
+    "ball",
+    "car"
+   ],
+   "Teddy bear."
+  ],
+  [
+   "Ce jucărie e rotundă?",
+   "ball",
+   [
+    "train",
+    "doll"
+   ],
+   "Mingea e rotundă."
+  ],
+  [
+   "Ce jucărie are păr și rochiță?",
+   "doll",
+   [
+    "car",
+    "ball"
+   ],
+   "Păpușa."
+  ],
+  [
+   "Ce animal are mustăți și toarce?",
+   "cat",
+   [
+    "dog",
+    "train"
+   ],
+   "Pisica.",
+   "🐱"
+  ],
+  [
+   "Ce animal dă din coadă și latră?",
+   "dog",
+   [
+    "cat",
+    "doll"
+   ],
+   "Câinele.",
+   "🐶"
+  ],
+  [
+   "Pisica e cat. Câinele e...",
+   "dog",
+   [
+    "doll",
+    "car"
+   ],
+   "Dog."
+  ],
+  [
+   "Mașina e car. Trenul e...",
+   "train",
+   [
+    "ball",
+    "cat"
+   ],
+   "Train."
+  ],
+  [
+   "Mingea e ball. Păpușa e...",
+   "doll",
+   [
+    "dog",
+    "car"
+   ],
+   "Doll."
+  ]
+ ],
+ "normal": [
+  [
+   "Ce lipsește? I ___ my teddy bear.",
+   "like",
+   [
+    "am",
+    "is"
+   ],
+   "I like my teddy bear."
+  ],
+  [
+   "Ce lipsește? I like my ___. 🚗",
+   "car",
+   [
+    "train",
+    "ball"
+   ],
+   "Car."
+  ],
+  [
+   "Ce lipsește? I like my ___. 🪆",
+   "doll",
+   [
+    "ball",
+    "dog"
+   ],
+   "Doll."
+  ],
+  [
+   "Ce lipsește? I like my ___. ⚽",
+   "ball",
+   [
+    "car",
+    "cat"
+   ],
+   "Ball."
+  ],
+  [
+   "Ce lipsește? I like my ___. 🚂",
+   "train",
+   [
+    "car",
+    "doll"
+   ],
+   "Train."
+  ],
+  [
+   "Ce lipsește? I like my ___. 🐶",
+   "dog",
+   [
+    "cat",
+    "doll"
+   ],
+   "Dog."
+  ],
+  [
+   "Ce lipsește? I like my ___. 🐱",
+   "cat",
+   [
+    "dog",
+    "car"
+   ],
+   "Cat."
+  ],
+  [
+   "Ce lipsește? Teddy ___",
+   "bear",
+   [
+    "ball",
+    "car"
+   ],
+   "Teddy bear."
+  ],
+  [
+   "Care nu se potrivește? ball, doll, car, chair",
+   "chair",
+   [
+    "ball",
+    "doll"
+   ],
+   "Chair e scaun."
+  ],
+  [
+   "Care nu se potrivește? cat, dog, train",
+   "train",
+   [
+    "cat",
+    "dog"
+   ],
+   "Train nu e animal."
+  ],
+  [
+   "Care nu se potrivește? car, train, cat",
+   "cat",
+   [
+    "car",
+    "train"
+   ],
+   "Car și train au roți."
+  ],
+  [
+   "Care nu se potrivește? doll, teddy bear, ball, nose",
+   "nose",
+   [
+    "doll",
+    "ball"
+   ],
+   "Nose e nas."
+  ],
+  [
+   "What is this? 🧸",
+   "It's a teddy bear.",
+   [
+    "It's a doll.",
+    "It's a dog."
+   ],
+   "Teddy bear."
+  ],
+  [
+   "What is this? 🚂",
+   "It's a train.",
+   [
+    "It's a car.",
+    "It's a ball."
+   ],
+   "Train."
+  ],
+  [
+   "What is this? ⚽",
+   "It's a ball.",
+   [
+    "It's a doll.",
+    "It's a cat."
+   ],
+   "Ball."
+  ],
+  [
+   "What is this? 🐶",
+   "It's a dog.",
+   [
+    "It's a cat.",
+    "It's a doll."
+   ],
+   "Dog."
+  ],
+  [
+   "What is this? 🐱",
+   "It's a cat.",
+   [
+    "It's a dog.",
+    "It's a car."
+   ],
+   "Cat."
+  ],
+  [
+   "What is this? 🪆",
+   "It's a doll.",
+   [
+    "It's a ball.",
+    "It's a train."
+   ],
+   "Doll."
+  ],
+  [
+   "What is this? 🚗",
+   "It's a car.",
+   [
+    "It's a train.",
+    "It's a cat."
+   ],
+   "Car."
+  ],
+  [
+   "Ce jucării au roți?",
+   "car și train",
+   [
+    "doll și ball",
+    "cat și dog"
+   ],
+   "Mașina și trenul."
+  ],
+  [
+   "Ce animale sunt în desene?",
+   "cat și dog",
+   [
+    "car și train",
+    "ball și doll"
+   ],
+   "Pisica și câinele."
+  ],
+  [
+   "Ce jucărie e moale pentru somn?",
+   "teddy bear",
+   [
+    "car",
+    "train"
+   ],
+   "Dormim cu ursulețul.",
+   "😴"
+  ],
+  [
+   "Ce jucărie aruncăm și prindem?",
+   "ball",
+   [
+    "train",
+    "doll"
+   ],
+   "Mingea."
+  ],
+  [
+   "Ce jucărie merge pe șine?",
+   "train",
+   [
+    "car",
+    "ball"
+   ],
+   "Trenul."
+  ],
+  [
+   "Ce jucărie merge pe drum?",
+   "car",
+   [
+    "train",
+    "doll"
+   ],
+   "Mașinuța."
+  ],
+  [
+   "Tom are 2 cars și 1 train. Câte jucării cu roți?",
+   "3",
+   [
+    "2",
+    "4"
+   ],
+   "2 și 1 fac 3."
+  ],
+  [
+   "Ana are 3 dolls. Primește 1. Câte dolls?",
+   "4",
+   [
+    "3",
+    "5"
+   ],
+   "3 și 1 fac 4."
+  ],
+  [
+   "Sunt 4 balls. Una se pierde. Câte rămân?",
+   "3",
+   [
+    "4",
+    "2"
+   ],
+   "4 fără 1 fac 3."
+  ],
+  [
+   "2 cats și 2 dogs. Câte animale?",
+   "4",
+   [
+    "3",
+    "5"
+   ],
+   "2 și 2 fac 4."
+  ],
+  [
+   "🚗🚗🚂 Câte cars?",
+   "2",
+   [
+    "3",
+    "1"
+   ],
+   "Două mașinuțe."
+  ],
+  [
+   "🐱🐶🐶 Câți dogs?",
+   "2",
+   [
+    "1",
+    "3"
+   ],
+   "Doi câini."
+  ],
+  [
+   "⚽🪆🧸 Câte jucării?",
+   "3",
+   [
+    "2",
+    "4"
+   ],
+   "Trei jucării."
+  ],
+  [
+   "Ce spune copilul care iubește trenul?",
+   "I like my train.",
+   [
+    "I like my car.",
+    "It's a train?"
+   ],
+   "I like my train."
+  ],
+  [
+   "Ce spune copilul care iubește pisica?",
+   "I like my cat.",
+   [
+    "I like my dog.",
+    "I'm a cat."
+   ],
+   "I like my cat."
+  ],
+  [
+   "Feni: „I like my cat and my ball.” Ce desenezi?",
+   "🐱 și ⚽",
+   [
+    "🐶 și 🚗",
+    "🧸 și 🚂"
+   ],
+   "Cat: pisică, ball: minge."
+  ],
+  [
+   "Desenează: un dog. Ce desenezi?",
+   "🐶",
+   [
+    "🐱",
+    "🚗"
+   ],
+   "Dog: câine."
+  ],
+  [
+   "Desenează: un train. Ce desenezi?",
+   "🚂",
+   [
+    "🚗",
+    "⚽"
+   ],
+   "Train: tren."
+  ],
+  [
+   "Desenează: o doll. Ce desenezi?",
+   "🪆",
+   [
+    "🧸",
+    "⚽"
+   ],
+   "Doll: păpușă."
+  ],
+  [
+   "Colegul mimează un animal care face miau. Ce e?",
+   "cat",
+   [
+    "dog",
+    "doll"
+   ],
+   "Cat."
+  ],
+  [
+   "Colegul mimează un animal care latră. Ce e?",
+   "dog",
+   [
+    "cat",
+    "train"
+   ],
+   "Dog."
+  ],
+  [
+   "Colegul mimează un tren: tu-tu! Ce e?",
+   "train",
+   [
+    "car",
+    "ball"
+   ],
+   "Train."
+  ],
+  [
+   "Colegul mimează că conduce un volan. Ce e?",
+   "car",
+   [
+    "train",
+    "doll"
+   ],
+   "Car."
+  ],
+  [
+   "Colegul mimează că leagănă o păpușă. Ce e?",
+   "doll",
+   [
+    "ball",
+    "dog"
+   ],
+   "Doll."
+  ],
+  [
+   "Colegul mimează că aruncă și prinde. Ce e?",
+   "ball",
+   [
+    "car",
+    "cat"
+   ],
+   "Ball."
+  ],
+  [
+   "Ce cuvânt începe ca „dog”?",
+   "doll",
+   [
+    "cat",
+    "ball"
+   ],
+   "Dog și doll încep cu d."
+  ],
+  [
+   "Ce cuvânt începe ca „cat”?",
+   "car",
+   [
+    "dog",
+    "ball"
+   ],
+   "Cat și car încep cu c."
+  ],
+  [
+   "Ce cuvânt e mai lung: teddy bear sau car?",
+   "teddy bear",
+   [
+    "car",
+    "la fel"
+   ],
+   "Teddy bear are două cuvinte."
+  ],
+  [
+   "Ce scrie pe etichetă la 🧸?",
+   "teddy bear",
+   [
+    "doll",
+    "ball"
+   ],
+   "Eticheta: teddy bear."
+  ],
+  [
+   "Ce scrie pe etichetă la ⚽?",
+   "ball",
+   [
+    "car",
+    "dog"
+   ],
+   "Eticheta: ball."
+  ],
+  [
+   "Ce scrie pe etichetă la 🚗?",
+   "car",
+   [
+    "train",
+    "cat"
+   ],
+   "Eticheta: car."
+  ],
+  [
+   "Ce jucărie preferată are cine spune „I like my ball”?",
+   "mingea",
+   [
+    "trenul",
+    "păpușa"
+   ],
+   "Ball: minge."
+  ],
+  [
+   "Ce înseamnă „I like my dog”?",
+   "Îmi place câinele meu.",
+   [
+    "Am o pisică.",
+    "E un câine."
+   ],
+   "I like: îmi place."
+  ]
+ ],
+ "greu": [
+  [
+   "Ce e greșit? Arăți 🐱 și spui „It's a dog.”",
+   "trebuie cat",
+   [
+    "e corect",
+    "trebuie doll"
+   ],
+   "Pisica: cat."
+  ],
+  [
+   "Ce e greșit? Arăți 🚂 și spui „It's a car.”",
+   "trebuie train",
+   [
+    "e corect",
+    "trebuie ball"
+   ],
+   "Trenul: train."
+  ],
+  [
+   "Ce e greșit? Arăți 🪆 și spui „It's a ball.”",
+   "trebuie doll",
+   [
+    "e corect",
+    "trebuie dog"
+   ],
+   "Păpușa: doll."
+  ],
+  [
+   "Ce e greșit? Arăți 🧸 și spui „It's a cat.”",
+   "trebuie teddy bear",
+   [
+    "e corect",
+    "trebuie car"
+   ],
+   "Ursulețul: teddy bear."
+  ],
+  [
+   "Ce e greșit? „I like my ball” și arăți 🚗.",
+   "trebuie car",
+   [
+    "e corect",
+    "trebuie doll"
+   ],
+   "Mașinuța: car."
+  ],
+  [
+   "Ghicitoare: e rotundă și sare.",
+   "ball",
+   [
+    "car",
+    "doll"
+   ],
+   "Mingea."
+  ],
+  [
+   "Ghicitoare: are roți și claxon.",
+   "car",
+   [
+    "train",
+    "ball"
+   ],
+   "Mașinuța."
+  ],
+  [
+   "Ghicitoare: are vagoane și locomotivă.",
+   "train",
+   [
+    "car",
+    "doll"
+   ],
+   "Trenul."
+  ],
+  [
+   "Ghicitoare: e pufos și doarme cu tine.",
+   "teddy bear",
+   [
+    "ball",
+    "train"
+   ],
+   "Ursulețul."
+  ],
+  [
+   "Ghicitoare: are mustăți și prinde șoareci.",
+   "cat",
+   [
+    "dog",
+    "doll"
+   ],
+   "Pisica."
+  ],
+  [
+   "Ghicitoare: păzește casa și latră.",
+   "dog",
+   [
+    "cat",
+    "car"
+   ],
+   "Câinele."
+  ],
+  [
+   "Ghicitoare: are rochiță și codițe.",
+   "doll",
+   [
+    "ball",
+    "train"
+   ],
+   "Păpușa."
+  ],
+  [
+   "Care e animal și jucărie în același timp?",
+   "teddy bear",
+   [
+    "car",
+    "ball"
+   ],
+   "Ursulețul e jucărie în formă de urs."
+  ],
+  [
+   "Ce jucărie seamănă cu un animal?",
+   "teddy bear",
+   [
+    "car",
+    "train"
+   ],
+   "Teddy bear e un urs."
+  ],
+  [
+   "Grupează: car, train sunt...",
+   "cu roți",
+   [
+    "animale",
+    "moi"
+   ],
+   "Au roți."
+  ],
+  [
+   "Grupează: cat, dog sunt...",
+   "animale",
+   [
+    "jucării cu roți",
+    "lucruri din clasă"
+   ],
+   "Sunt animale."
+  ],
+  [
+   "Grupează: ball, doll, teddy bear sunt...",
+   "jucării",
+   [
+    "animale",
+    "lucruri din clasă"
+   ],
+   "Sunt jucării."
+  ],
+  [
+   "Care jucărie nu are roți?",
+   "doll",
+   [
+    "car",
+    "train"
+   ],
+   "Păpușa nu are roți."
+  ],
+  [
+   "Ce urmează? ball, doll, ball, doll, ...",
+   "ball",
+   [
+    "doll",
+    "car"
+   ],
+   "Se repetă ball, doll."
+  ],
+  [
+   "Ce urmează? cat, dog, cat, dog, ...",
+   "cat",
+   [
+    "dog",
+    "train"
+   ],
+   "Se repetă cat, dog."
+  ],
+  [
+   "Ce urmează? 🚗🚂🚗🚂🚗 ...",
+   "train",
+   [
+    "car",
+    "ball"
+   ],
+   "După car vine train."
+  ],
+  [
+   "Ce urmează? 🐱🐱🐶🐱🐱 ...",
+   "dog",
+   [
+    "cat",
+    "doll"
+   ],
+   "Se repetă: cat, cat, dog."
+  ],
+  [
+   "Tom: „I like my car and my train.” Câte jucării îi plac?",
+   "2",
+   [
+    "1",
+    "3"
+   ],
+   "Car și train."
+  ],
+  [
+   "Ana: „I like my doll, my ball and my cat.” Câte lucruri?",
+   "3",
+   [
+    "2",
+    "4"
+   ],
+   "Doll, ball, cat."
+  ],
+  [
+   "Ai 3 balls și 2 dolls. Câte jucării?",
+   "5",
+   [
+    "4",
+    "6"
+   ],
+   "3 și 2 fac 5."
+  ],
+  [
+   "Ai 5 cars. Dai 2 lui Tom. Câte îți rămân?",
+   "3",
+   [
+    "2",
+    "4"
+   ],
+   "5 fără 2 fac 3."
+  ],
+  [
+   "Sunt 6 toys. 4 sunt balls. Câte nu sunt balls?",
+   "2",
+   [
+    "3",
+    "4"
+   ],
+   "6 fără 4 fac 2."
+  ],
+  [
+   "🐶🐶🐱 Ce sunt mai multe: dogs sau cats?",
+   "dogs",
+   [
+    "cats",
+    "la fel"
+   ],
+   "2 câini, 1 pisică."
+  ],
+  [
+   "🚗🚂🚂🚂 Ce sunt mai multe: cars sau trains?",
+   "trains",
+   [
+    "cars",
+    "la fel"
+   ],
+   "3 trenuri, 1 mașină."
+  ],
+  [
+   "⚽⚽🪆🪆 Ce sunt mai multe?",
+   "la fel",
+   [
+    "balls",
+    "dolls"
+   ],
+   "2 și 2: tot atâtea."
+  ],
+  [
+   "Ce spui ca să arăți ce îți place?",
+   "I like...",
+   [
+    "What is this?",
+    "Goodbye!"
+   ],
+   "I like: îmi place."
+  ],
+  [
+   "Ce spui ca să întrebi ce e o jucărie?",
+   "What is this?",
+   [
+    "I like...",
+    "How are you?"
+   ],
+   "What is this?"
+  ],
+  [
+   "Ce întrebare are răspunsul „It's a doll.”?",
+   "What is this?",
+   [
+    "How old are you?",
+    "What's your name?"
+   ],
+   "Întrebăm ce e."
+  ],
+  [
+   "Ce spune Feni despre ursulețul ei?",
+   "I like my teddy bear.",
+   [
+    "It's a dog.",
+    "I'm a teddy bear."
+   ],
+   "Îi place ursulețul."
+  ],
+  [
+   "Ce înseamnă „I like my cat”?",
+   "Îmi place pisica mea.",
+   [
+    "E un câine.",
+    "Am o minge."
+   ],
+   "Cat: pisică."
+  ],
+  [
+   "Feni: „It's a teddy bear.” Ce arată Feni?",
+   "🧸",
+   [
+    "🪆",
+    "🐶"
+   ],
+   "Teddy bear: ursuleț."
+  ],
+  [
+   "Feni: „It's a train.” Ce arată Feni?",
+   "🚂",
+   [
+    "🚗",
+    "⚽"
+   ],
+   "Train: tren."
+  ],
+  [
+   "Feni: „It's a doll.” Ce arată Feni?",
+   "🪆",
+   [
+    "🧸",
+    "🐱"
+   ],
+   "Doll: păpușă."
+  ],
+  [
+   "Feni: „I like my dog.” Ce animal are?",
+   "🐶",
+   [
+    "🐱",
+    "🧸"
+   ],
+   "Dog: câine."
+  ],
+  [
+   "Ce cuvânt e în ambele: teddy bear și bear?",
+   "bear",
+   [
+    "teddy",
+    "ball"
+   ],
+   "Bear înseamnă urs."
+  ],
+  [
+   "Ce înseamnă bear?",
+   "urs",
+   [
+    "minge",
+    "tren"
+   ],
+   "Bear: urs."
+  ],
+  [
+   "Ce cuvinte încep cu c?",
+   "cat, car",
+   [
+    "dog, doll",
+    "ball, bear"
+   ],
+   "Cat și car."
+  ],
+  [
+   "Ce cuvinte încep cu d?",
+   "dog, doll",
+   [
+    "cat, car",
+    "ball, train"
+   ],
+   "Dog și doll."
+  ],
+  [
+   "Ce cuvinte încep cu b?",
+   "ball, bear",
+   [
+    "cat, car",
+    "dog, train"
+   ],
+   "Ball și bear."
+  ],
+  [
+   "Care animal nu e jucărie, ci animal adevărat? 🐶",
+   "dog",
+   [
+    "teddy bear",
+    "doll"
+   ],
+   "Câinele e animal."
+  ],
+  [
+   "Ce animal de desen animat ar spune „Miau”?",
+   "cat",
+   [
+    "dog",
+    "bear"
+   ],
+   "Pisica face miau."
+  ],
+  [
+   "Ce animal de desen animat ar spune „Ham”?",
+   "dog",
+   [
+    "cat",
+    "teddy bear"
+   ],
+   "Câinele latră."
+  ],
+  [
+   "Jocul: un coleg mimează, tu ghicești în engleză. Pisica?",
+   "cat",
+   [
+    "dog",
+    "doll"
+   ],
+   "Cat."
+  ],
+  [
+   "Jocul: un coleg mimează, tu ghicești în engleză. Câinele?",
+   "dog",
+   [
+    "cat",
+    "car"
+   ],
+   "Dog."
+  ],
+  [
+   "Pe eticheta jucăriei tale preferate scrie „car”. Ce e?",
+   "o mașinuță",
+   [
+    "o păpușă",
+    "un tren"
+   ],
+   "Car: mașinuță."
+  ],
+  [
+   "Pe eticheta jucăriei scrie „train”. Ce desenezi?",
+   "un tren",
+   [
+    "o minge",
+    "o pisică"
+   ],
+   "Train: tren."
+  ],
+  [
+   "Pe eticheta jucăriei scrie „doll”. Ce desenezi?",
+   "o păpușă",
+   [
+    "un câine",
+    "o mașină"
+   ],
+   "Doll: păpușă."
+  ],
+  [
+   "Pe eticheta jucăriei scrie „ball”. Ce desenezi?",
+   "o minge",
+   [
+    "un urs",
+    "o pisică"
+   ],
+   "Ball: minge."
+  ],
+  [
+   "Ce înseamnă „I like my car and my ball”?",
+   "Îmi plac mașina și mingea.",
+   [
+    "Am un tren.",
+    "E o pisică."
+   ],
+   "Car și ball."
+  ]
+ ]
+}

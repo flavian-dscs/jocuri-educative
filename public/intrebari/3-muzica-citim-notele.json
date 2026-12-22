@@ -1,0 +1,1826 @@
+{
+ "id": "3-muzica-citim-notele",
+ "titlu": "Citim notele unui cântec cunoscut",
+ "clasa": 3,
+ "materie": "muzica",
+ "usor": [
+  [
+   "Cum citim notele de pe portativ?",
+   "de la stânga la dreapta",
+   [
+    "de la dreapta la stânga",
+    "de jos în sus",
+    "pe sărite"
+   ],
+   "Notele se citesc ca un text.",
+   "📖"
+  ],
+  [
+   "Cântatul cu numele notelor se numește…",
+   "solfegiu",
+   [
+    "refren",
+    "dirijat",
+    "acompaniament"
+   ],
+   "Solfegiem: cântăm do, re, mi…",
+   "🎤"
+  ],
+  [
+   "Nota cu capul gol, doar conturat, este…",
+   "doimea",
+   [
+    "pătrimea",
+    "cheia sol",
+    "optimea"
+   ],
+   "Capul gol arată doimea, ta-a.",
+   "🎶"
+  ],
+  [
+   "Nota cu capul plin și codiță este…",
+   "pătrimea",
+   [
+    "doimea",
+    "cheia sol",
+    "bara de măsură"
+   ],
+   "Pătrimea, ta, ține o bătaie.",
+   "🎵"
+  ],
+  [
+   "Linia verticală dintre grupurile de note se numește…",
+   "bară de măsură",
+   [
+    "portativ",
+    "cheie",
+    "linie suplimentară"
+   ],
+   "Ea împarte cântecul în bucăți egale.",
+   "📏"
+  ],
+  [
+   "Câte bătăi ține doimea?",
+   "două",
+   [
+    "una",
+    "trei",
+    "patru"
+   ],
+   "Doimea, ta-a, ține două bătăi.",
+   "🥁"
+  ],
+  [
+   "Câte bătăi ține pătrimea?",
+   "una",
+   [
+    "două",
+    "trei",
+    "jumătate"
+   ],
+   "Pătrimea, ta, ține o bătaie.",
+   "🥁"
+  ],
+  [
+   "Cum se citește doimea?",
+   "ta-a",
+   [
+    "ta",
+    "ti-ti",
+    "tu"
+   ],
+   "Ta-a ține două bătăi.",
+   "🎶"
+  ],
+  [
+   "Cum se citește pătrimea?",
+   "ta",
+   [
+    "ta-a",
+    "ti-ti",
+    "tu-tu"
+   ],
+   "Ta ține o bătaie.",
+   "🎵"
+  ],
+  [
+   "Pe ce linie stă sol, reperul nostru?",
+   "pe linia a doua",
+   [
+    "pe linia întâi",
+    "pe linia a treia",
+    "pe linia a cincea"
+   ],
+   "Acolo pornește cheia sol.",
+   "🔑"
+  ],
+  [
+   "Unde stă do de jos, al doilea reper?",
+   "pe o linie mică, sub portativ",
+   [
+    "pe linia a cincea",
+    "în spațiul al doilea",
+    "pe linia a doua"
+   ],
+   "Do de jos are linia lui suplimentară.",
+   "➖"
+  ],
+  [
+   "Frate Ioane începe cu notele…",
+   "do, re, mi, do",
+   [
+    "do, mi, sol, do",
+    "sol, la, sol, fa",
+    "mi, fa, sol, sol"
+   ],
+   "Fra-te Ioa-ne: do, re, mi, do.",
+   "🔔"
+  ],
+  [
+   "Ce cântec cunoscut citim azi la început?",
+   "Frate Ioane",
+   [
+    "Cucul din pădure",
+    "Toamna în livadă",
+    "Trei păstori"
+   ],
+   "Un cântec vechi, cunoscut în toată lumea.",
+   "🔔"
+  ],
+  [
+   "Ce facem prima dată când citim note noi?",
+   "spunem numele notelor",
+   [
+    "cântăm direct cu versuri",
+    "batem tare din picior",
+    "închidem caietul"
+   ],
+   "Întâi numele notelor, apoi solfegiul, apoi versurile.",
+   "1️⃣"
+  ],
+  [
+   "Ce facem la urmă, după solfegiu?",
+   "cântăm cu versuri",
+   [
+    "spunem iar numele notelor",
+    "ștergem notele",
+    "ne oprim"
+   ],
+   "La final punem cuvintele.",
+   "🎤"
+  ],
+  [
+   "Care este cea mai înaltă notă din grupul do, re, mi, do?",
+   "mi",
+   [
+    "re",
+    "do",
+    "fa"
+   ],
+   "Mi stă cel mai sus, pe linia întâi.",
+   "⬆️"
+  ],
+  [
+   "Care este cea mai joasă notă din grupul mi, fa, sol?",
+   "mi",
+   [
+    "fa",
+    "sol",
+    "la"
+   ],
+   "Mi stă pe linia întâi, cel mai jos dintre ele.",
+   "⬇️"
+  ],
+  [
+   "Nota sol din „mi, fa, sol” are capul gol. Cât o ținem?",
+   "două bătăi",
+   [
+    "o bătaie",
+    "trei bătăi",
+    "jumătate de bătaie"
+   ],
+   "Capul gol = doime = două bătăi.",
+   "🎶"
+  ],
+  [
+   "Pe ce notă se termină „do, re, mi, do”?",
+   "do",
+   [
+    "mi",
+    "re",
+    "sol"
+   ],
+   "Vocea se întoarce „acasă”, la do.",
+   "🏠"
+  ],
+  [
+   "Cine a scris variațiuni pe melodia veche franceză pe care o citim?",
+   "Mozart",
+   [
+    "Vivaldi",
+    "Grieg",
+    "Guido din Arezzo"
+   ],
+   "Compozitorul Mozart a scris variațiuni pe ea.",
+   "🎹"
+  ],
+  [
+   "Melodia veche franceză se cântă la noi și cu versuri despre o…",
+   "steluță",
+   [
+    "vrăbiuță",
+    "ploaie",
+    "pisicuță"
+   ],
+   "O știi poate cu versuri despre o steluță.",
+   "⭐"
+  ],
+  [
+   "Melodia veche franceză începe cu…",
+   "do, do, sol, sol",
+   [
+    "do, do, mi, mi",
+    "sol, sol, do, do",
+    "do, re, mi, do"
+   ],
+   "Două note pe do, apoi două pe sol.",
+   "⭐"
+  ],
+  [
+   "Adevărat sau fals? Notele se citesc de la dreapta la stânga.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Se citesc de la stânga la dreapta.",
+   "📖"
+  ],
+  [
+   "Adevărat sau fals? Doimea are capul gol.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Capul gol, doar conturat: doimea.",
+   "🎶"
+  ],
+  [
+   "Ce ne arată forma unei note?",
+   "cât o ținem",
+   [
+    "cum se numește",
+    "cât de tare o cântăm",
+    "cine o cântă"
+   ],
+   "Forma notei arată durata.",
+   "⏳"
+  ],
+  [
+   "Ce ne arată locul unei note pe portativ?",
+   "ce notă este",
+   [
+    "cât de tare o cântăm",
+    "cât o ținem",
+    "ce instrument cântă"
+   ],
+   "Locul arată înălțimea, adică numele notei.",
+   "📍"
+  ],
+  [
+   "Câte note are primul grup din Frate Ioane?",
+   "patru",
+   [
+    "trei",
+    "două",
+    "opt"
+   ],
+   "Do, re, mi, do: patru note.",
+   "🔢"
+  ],
+  [
+   "De câte ori cântăm „do, re, mi, do” la începutul cântecului Frate Ioane?",
+   "de două ori",
+   [
+    "o dată",
+    "de trei ori",
+    "de patru ori"
+   ],
+   "Fra-te Ioa-ne, fra-te Ioa-ne.",
+   "🔁"
+  ],
+  [
+   "Pe câte bătăi ținem fiecare notă cu capul plin din Frate Ioane?",
+   "una",
+   [
+    "două",
+    "trei",
+    "patru"
+   ],
+   "Notele cu cap plin sunt pătrimi: câte o bătaie.",
+   "🥁"
+  ],
+  [
+   "Pe ce notă cântăm silaba „te” din „Fra-te Ioa-ne”?",
+   "re",
+   [
+    "do",
+    "mi",
+    "fa"
+   ],
+   "Fra (do), te (re).",
+   "🎵"
+  ],
+  [
+   "Pe ce notă cântăm silaba „ne” din „Fra-te Ioa-ne”?",
+   "do",
+   [
+    "mi",
+    "re",
+    "sol"
+   ],
+   "Ultima silabă se întoarce pe do.",
+   "🎵"
+  ],
+  [
+   "Ce urmează după „do, re, mi, do, do, re, mi, do” în Frate Ioane?",
+   "mi, fa, sol",
+   [
+    "sol, la, sol",
+    "do, mi, sol",
+    "fa, mi, re"
+   ],
+   "Apoi: mi, fa, sooool.",
+   "🔔"
+  ],
+  [
+   "Ce notă cântăm de două ori la începutul melodiei franceze?",
+   "do",
+   [
+    "re",
+    "mi",
+    "la"
+   ],
+   "Do, do, apoi sol, sol.",
+   "⭐"
+  ],
+  [
+   "Ce notă stă pe linia a doua, reperul de lângă cheie?",
+   "sol",
+   [
+    "mi",
+    "la",
+    "si"
+   ],
+   "Cheia sol pornește de pe linia a doua.",
+   "🔑"
+  ],
+  [
+   "Câte repere folosim ca să găsim notele?",
+   "două",
+   [
+    "unul",
+    "trei",
+    "cinci"
+   ],
+   "Sol (linia a doua) și do de jos (linia suplimentară).",
+   "📍"
+  ],
+  [
+   "Pe ce notă cântăm, de obicei, la început, ca să „pornim de acasă”?",
+   "do",
+   [
+    "si",
+    "la",
+    "fa"
+   ],
+   "Multe melodii simple pornesc de la do.",
+   "🏠"
+  ],
+  [
+   "Ce cântă un muzician când citește notele?",
+   "ce scrie pe portativ",
+   [
+    "ce vrea el, fără note",
+    "doar refrenul",
+    "doar ultimul rând"
+   ],
+   "Citim partitura și cântăm ce scrie.",
+   "🎼"
+  ],
+  [
+   "Cum citim notele unui cântec nou?",
+   "încet, una câte una",
+   [
+    "foarte repede, pe sărite",
+    "doar prima și ultima",
+    "de la sfârșit"
+   ],
+   "Fără grabă, notă cu notă.",
+   "🐢"
+  ],
+  [
+   "Citim o notă care stă pe linia suplimentară. Ce notă este?",
+   "do",
+   [
+    "mi",
+    "fa",
+    "re"
+   ],
+   "Nota pe linia suplimentară este do.",
+   "📖"
+  ],
+  [
+   "Citim o notă care stă pe linia întâi. Ce notă este?",
+   "mi",
+   [
+    "fa",
+    "do",
+    "re"
+   ],
+   "Nota pe linia întâi este mi.",
+   "📖"
+  ],
+  [
+   "Citim o notă care stă pe linia a doua. Ce notă este?",
+   "sol",
+   [
+    "mi",
+    "fa",
+    "la"
+   ],
+   "Nota pe linia a doua este sol.",
+   "📖"
+  ],
+  [
+   "Citim o notă care stă în spațiul întâi. Ce notă este?",
+   "fa",
+   [
+    "sol",
+    "mi",
+    "re"
+   ],
+   "Nota în spațiul întâi este fa.",
+   "📖"
+  ],
+  [
+   "Citim o notă care stă în spațiul al doilea. Ce notă este?",
+   "la",
+   [
+    "si",
+    "fa",
+    "sol"
+   ],
+   "Nota în spațiul al doilea este la.",
+   "📖"
+  ],
+  [
+   "Citim o notă care stă pe linia a treia. Ce notă este?",
+   "si",
+   [
+    "sol",
+    "do de sus",
+    "la"
+   ],
+   "Nota pe linia a treia este si.",
+   "📖"
+  ],
+  [
+   "Citim o notă care stă în spațiul al treilea. Ce notă este?",
+   "do de sus",
+   [
+    "si",
+    "sol",
+    "la"
+   ],
+   "Nota în spațiul al treilea este do de sus.",
+   "📖"
+  ],
+  [
+   "Citim o notă care stă lipită sub linia întâi. Ce notă este?",
+   "re",
+   [
+    "do",
+    "mi",
+    "fa"
+   ],
+   "Nota lipită sub linia întâi este re.",
+   "📖"
+  ],
+  [
+   "Câte bătăi țin împreună: pătrime și pătrime?",
+   "2 bătăi",
+   [
+    "o bătaie",
+    "4 bătăi",
+    "3 bătăi"
+   ],
+   "Pătrimea ține o bătaie, doimea două: 2.",
+   "🥁"
+  ],
+  [
+   "Câte bătăi țin împreună: doime și pătrime?",
+   "3 bătăi",
+   [
+    "4 bătăi",
+    "2 bătăi",
+    "5 bătăi"
+   ],
+   "Pătrimea ține o bătaie, doimea două: 3.",
+   "🥁"
+  ],
+  [
+   "Câte bătăi țin împreună: doime și doime?",
+   "4 bătăi",
+   [
+    "3 bătăi",
+    "5 bătăi",
+    "2 bătăi"
+   ],
+   "Pătrimea ține o bătaie, doimea două: 4.",
+   "🥁"
+  ],
+  [
+   "Câte bătăi țin împreună: pătrime și pătrime și pătrime?",
+   "3 bătăi",
+   [
+    "2 bătăi",
+    "4 bătăi",
+    "5 bătăi"
+   ],
+   "Pătrimea ține o bătaie, doimea două: 3.",
+   "🥁"
+  ],
+  [
+   "Câte bătăi țin împreună: pătrime și doime?",
+   "3 bătăi",
+   [
+    "5 bătăi",
+    "2 bătăi",
+    "4 bătăi"
+   ],
+   "Pătrimea ține o bătaie, doimea două: 3.",
+   "🥁"
+  ],
+  [
+   "Câte bătăi țin împreună: doime și pătrime și pătrime?",
+   "4 bătăi",
+   [
+    "6 bătăi",
+    "3 bătăi",
+    "5 bătăi"
+   ],
+   "Pătrimea ține o bătaie, doimea două: 4.",
+   "🥁"
+  ]
+ ],
+ "normal": [
+  [
+   "Cântăm cu cuvintele: „Fra-te Ioa-ne”. Câte silabe are, deci câte note?",
+   "patru",
+   [
+    "trei",
+    "două",
+    "cinci"
+   ],
+   "Fiecare silabă are nota ei: fra-te-ioa-ne.",
+   "🗣️"
+  ],
+  [
+   "Pe ce notă cântăm silaba „Fra” din „Frate Ioane”?",
+   "do",
+   [
+    "re",
+    "mi",
+    "sol"
+   ],
+   "Fra (do), te (re), Ioa (mi), ne (do).",
+   "🎵"
+  ],
+  [
+   "Pe ce notă cântăm silaba „Ioa” din „Frate Ioane”?",
+   "mi",
+   [
+    "do",
+    "re",
+    "fa"
+   ],
+   "Fra (do), te (re), Ioa (mi), ne (do).",
+   "🎵"
+  ],
+  [
+   "În „do, re, mi, do”, cu câte trepte urcă vocea până la mi?",
+   "două",
+   [
+    "una",
+    "trei",
+    "patru"
+   ],
+   "Do → re → mi.",
+   "🪜"
+  ],
+  [
+   "Urmează în Frate Ioane: „mi, fa, sooool”. Cum solfegiem?",
+   "mi, fa, sooool, ținând sol două bătăi",
+   [
+    "mi, fa, sol, toate scurte",
+    "sol, fa, mi, coborând",
+    "mi, mi, fa, fa, repetând"
+   ],
+   "Sol e doime: o ținem două bătăi.",
+   "🎤"
+  ],
+  [
+   "Grupul „mi, fa, sol”, cu sol doime, câte bătăi ține?",
+   "patru",
+   [
+    "trei",
+    "două",
+    "cinci"
+   ],
+   "Mi (1) + fa (1) + sol (2) = 4.",
+   "🥁"
+  ],
+  [
+   "Grupul „do, re, mi, do”, toate pătrimi, câte bătăi ține?",
+   "patru",
+   [
+    "trei",
+    "opt",
+    "două"
+   ],
+   "4 pătrimi × 1 bătaie = 4.",
+   "🥁"
+  ],
+  [
+   "La ce ne ajută bara de măsură?",
+   "împarte cântecul în bucăți egale",
+   [
+    "arată unde stă sol",
+    "arată cât de tare cântăm",
+    "spune cine cântă"
+   ],
+   "Așa citim mai ușor.",
+   "📏"
+  ],
+  [
+   "Ajungem la o bară de măsură. Ce facem?",
+   "cântăm mai departe",
+   [
+    "ne oprim și respirăm lung",
+    "cântăm mai tare",
+    "ne întoarcem la început"
+   ],
+   "Bara de măsură nu este o pauză.",
+   "➡️"
+  ],
+  [
+   "Cum se numește bucata de cântec dintre două bare de măsură?",
+   "măsură",
+   [
+    "strofă",
+    "refren",
+    "portativ"
+   ],
+   "Barele împart cântecul în măsuri.",
+   "📏"
+  ],
+  [
+   "Cum arată sfârșitul unui cântec scris pe portativ?",
+   "două bare, una groasă",
+   [
+    "o cheie sol",
+    "un cerc gol",
+    "o linie suplimentară"
+   ],
+   "Bara finală: una subțire și una groasă.",
+   "🏁"
+  ],
+  [
+   "Melodia franceză: „do, do, sol, sol, la, la, sooool”. Ce notă e doimea de la sfârșit?",
+   "sol",
+   [
+    "la",
+    "do",
+    "fa"
+   ],
+   "La, la, apoi sol ținut două bătăi.",
+   "⭐"
+  ],
+  [
+   "În melodia franceză, după „do, do, sol, sol” urmează două note în spațiul al doilea. Ce notă e?",
+   "la",
+   [
+    "si",
+    "fa",
+    "sol"
+   ],
+   "În spațiul al doilea stă la.",
+   "⭐"
+  ],
+  [
+   "Melodia franceză: de la do la sol, vocea…",
+   "urcă printr-un salt",
+   [
+    "coboară treaptă cu treaptă",
+    "stă pe loc",
+    "urcă o singură treaptă"
+   ],
+   "Do → sol: un salt peste re, mi, fa.",
+   "📈"
+  ],
+  [
+   "A doua parte a melodiei franceze începe cu două note în spațiul întâi. Ce notă este?",
+   "fa",
+   [
+    "mi",
+    "sol",
+    "la"
+   ],
+   "În spațiul întâi stă fa.",
+   "⭐"
+  ],
+  [
+   "A doua parte a melodiei franceze: „fa, fa, mi, mi, re, re, …”. Pe ce notă se oprește?",
+   "do",
+   [
+    "sol",
+    "mi",
+    "fa"
+   ],
+   "Coboară pas cu pas până „acasă”, pe do.",
+   "🏠"
+  ],
+  [
+   "Ce cântăm întâi când citim un ritm nou: ritmul sau versurile?",
+   "ritmul și numele notelor",
+   [
+    "versurile, direct",
+    "doar refrenul",
+    "nimic, ascultăm"
+   ],
+   "Pas cu pas: ritm, note, solfegiu, versuri.",
+   "📝"
+  ],
+  [
+   "Ce înseamnă să solfegiem „mi, fa, sol”?",
+   "să cântăm notele cu numele lor",
+   [
+    "să le batem din palme",
+    "să le citim în gând",
+    "să le scriem pe portativ"
+   ],
+   "Solfegiu = cântat cu numele notelor.",
+   "🎤"
+  ],
+  [
+   "Do de sus are codița în jos. Este mai jos decât sol?",
+   "nu, e mai înalt",
+   [
+    "da, e mai jos",
+    "sunt la fel de înalte",
+    "nu se poate ști"
+   ],
+   "Ne uităm doar la locul capului, nu la codiță.",
+   "⬆️"
+  ],
+  [
+   "Cum deosebim do de jos de re, pe portativ?",
+   "do are linia trasă prin cap",
+   [
+    "re are linia trasă prin cap",
+    "do e lipit sub linia întâi",
+    "nu se pot deosebi"
+   ],
+   "Re stă doar lipit sub linia întâi.",
+   "🔍"
+  ],
+  [
+   "Pe nota cu capul gol batem din palme…",
+   "o dată și ținem",
+   [
+    "de două ori repede",
+    "de patru ori",
+    "deloc"
+   ],
+   "Doimea: o bătaie, apoi ținem încă una.",
+   "👏"
+  ],
+  [
+   "Adevărat sau fals? Bara de măsură înseamnă că ne oprim din cântat.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Cântăm mai departe, în același ritm.",
+   "➡️"
+  ],
+  [
+   "Adevărat sau fals? Codița în jos înseamnă că sunetul e mai jos.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Înălțimea o arată locul capului notei.",
+   "🎵"
+  ],
+  [
+   "Ce trebuie să ne întrebăm despre fiecare notă?",
+   "stă pe o linie sau într-un spațiu?",
+   [
+    "ce culoare are?",
+    "cine a scris-o?",
+    "câte codițe are portativul?"
+   ],
+   "Apoi aflăm pe care linie sau în care spațiu.",
+   "🤔"
+  ],
+  [
+   "Notele din spațiile portativului, în gama Do, sunt…",
+   "fa, la, do de sus",
+   [
+    "mi, sol, si",
+    "do, re, mi",
+    "re, fa, la"
+   ],
+   "Trucul spațiilor: fa, la, do.",
+   "💡"
+  ],
+  [
+   "Notele de pe liniile portativului, în gama Do, sunt…",
+   "mi, sol, si",
+   [
+    "fa, la, do",
+    "re, mi, fa",
+    "do, mi, sol"
+   ],
+   "Trucul liniilor: mi, sol, si.",
+   "💡"
+  ],
+  [
+   "Citim de la stânga la dreapta notele: pe linia suplimentară; lipită sub linia întâi; pe linia întâi; pe linia suplimentară. Ce cântăm?",
+   "do, re, mi, do",
+   [
+    "re, mi, fa, re",
+    "do, re, sol, do",
+    "do, do, re, do"
+   ],
+   "Citim fiecare notă, pe rând: do, re, mi, do.",
+   "📖"
+  ],
+  [
+   "Citim de la stânga la dreapta notele: pe linia întâi; în spațiul întâi; pe linia a doua; pe linia a doua. Ce cântăm?",
+   "mi, fa, sol, sol",
+   [
+    "fa, sol, la, la",
+    "sol, sol, fa, mi",
+    "mi, fa, si, sol"
+   ],
+   "Citim fiecare notă, pe rând: mi, fa, sol, sol.",
+   "📖"
+  ],
+  [
+   "Citim de la stânga la dreapta notele: pe linia suplimentară; pe linia suplimentară; pe linia a doua; pe linia a doua. Ce cântăm?",
+   "do, do, sol, sol",
+   [
+    "re, re, la, la",
+    "do, do, si, sol",
+    "sol, sol, do, do"
+   ],
+   "Citim fiecare notă, pe rând: do, do, sol, sol.",
+   "📖"
+  ],
+  [
+   "Citim de la stânga la dreapta notele: în spațiul al doilea; în spațiul al doilea; pe linia a doua; în spațiul întâi. Ce cântăm?",
+   "la, la, sol, fa",
+   [
+    "sol, sol, fa, mi",
+    "fa, sol, la, la",
+    "la, la, si, fa"
+   ],
+   "Citim fiecare notă, pe rând: la, la, sol, fa.",
+   "📖"
+  ],
+  [
+   "Citim de la stânga la dreapta notele: în spațiul întâi; în spațiul întâi; pe linia întâi; pe linia întâi. Ce cântăm?",
+   "fa, fa, mi, mi",
+   [
+    "sol, sol, fa, fa",
+    "mi, mi, re, re",
+    "mi, mi, fa, fa"
+   ],
+   "Citim fiecare notă, pe rând: fa, fa, mi, mi.",
+   "📖"
+  ],
+  [
+   "Citim de la stânga la dreapta notele: lipită sub linia întâi; lipită sub linia întâi; pe linia suplimentară; pe linia suplimentară. Ce cântăm?",
+   "re, re, do, do",
+   [
+    "do, do, do, do",
+    "mi, mi, re, re",
+    "re, re, mi, do"
+   ],
+   "Citim fiecare notă, pe rând: re, re, do, do.",
+   "📖"
+  ],
+  [
+   "Citim de la stânga la dreapta notele: pe linia a doua; în spațiul al doilea; pe linia a treia; în spațiul al treilea. Ce cântăm?",
+   "sol, la, si, do de sus",
+   [
+    "do de sus, si, la, sol",
+    "sol, la, do de sus, do de sus",
+    "fa, sol, la, si"
+   ],
+   "Citim fiecare notă, pe rând: sol, la, si, do de sus.",
+   "📖"
+  ],
+  [
+   "Citim de la stânga la dreapta notele: în spațiul al treilea; pe linia a treia; în spațiul al doilea; pe linia a doua. Ce cântăm?",
+   "do de sus, si, la, sol",
+   [
+    "do de sus, si, do de sus, sol",
+    "do de sus, do de sus, si, la",
+    "si, la, sol, fa"
+   ],
+   "Citim fiecare notă, pe rând: do de sus, si, la, sol.",
+   "📖"
+  ],
+  [
+   "Citim de la stânga la dreapta notele: pe linia întâi; lipită sub linia întâi; pe linia suplimentară; lipită sub linia întâi. Ce cântăm?",
+   "mi, re, do, re",
+   [
+    "re, do, re, mi",
+    "mi, re, mi, re",
+    "re, do, do, do"
+   ],
+   "Citim fiecare notă, pe rând: mi, re, do, re.",
+   "📖"
+  ],
+  [
+   "Citim de la stânga la dreapta notele: pe linia a doua; pe linia întâi; pe linia a doua; pe linia întâi. Ce cântăm?",
+   "sol, mi, sol, mi",
+   [
+    "fa, re, fa, re",
+    "la, fa, la, fa",
+    "sol, mi, si, mi"
+   ],
+   "Citim fiecare notă, pe rând: sol, mi, sol, mi.",
+   "📖"
+  ],
+  [
+   "Citim de la stânga la dreapta notele: pe linia suplimentară; pe linia întâi; pe linia a doua; pe linia întâi. Ce cântăm?",
+   "do, mi, sol, mi",
+   [
+    "re, fa, la, fa",
+    "do, mi, si, mi",
+    "mi, sol, mi, do"
+   ],
+   "Citim fiecare notă, pe rând: do, mi, sol, mi.",
+   "📖"
+  ],
+  [
+   "Citim de la stânga la dreapta notele: pe linia a treia; în spațiul al doilea; pe linia a doua; pe linia întâi. Ce cântăm?",
+   "si, la, sol, mi",
+   [
+    "do de sus, si, la, fa",
+    "mi, sol, la, si",
+    "la, sol, fa, re"
+   ],
+   "Citim fiecare notă, pe rând: si, la, sol, mi.",
+   "📖"
+  ],
+  [
+   "Citim de la stânga la dreapta notele: pe linia a doua; pe linia a doua; în spațiul al doilea; în spațiul al doilea. Ce cântăm?",
+   "sol, sol, la, la",
+   [
+    "la, la, si, si",
+    "sol, sol, do de sus, la",
+    "la, la, sol, sol"
+   ],
+   "Citim fiecare notă, pe rând: sol, sol, la, la.",
+   "📖"
+  ],
+  [
+   "Citim de la stânga la dreapta notele: pe linia întâi; pe linia întâi; lipită sub linia întâi; lipită sub linia întâi. Ce cântăm?",
+   "mi, mi, re, re",
+   [
+    "mi, mi, fa, re",
+    "re, re, mi, mi",
+    "fa, fa, mi, mi"
+   ],
+   "Citim fiecare notă, pe rând: mi, mi, re, re.",
+   "📖"
+  ],
+  [
+   "Citim de la stânga la dreapta notele: pe linia suplimentară; pe linia a doua; pe linia suplimentară; pe linia a doua. Ce cântăm?",
+   "do, sol, do, sol",
+   [
+    "do, sol, mi, sol",
+    "re, la, re, la",
+    "sol, do, sol, do"
+   ],
+   "Citim fiecare notă, pe rând: do, sol, do, sol.",
+   "📖"
+  ],
+  [
+   "Citim de la stânga la dreapta notele: în spațiul întâi; pe linia a doua; în spațiul al doilea; pe linia a treia. Ce cântăm?",
+   "fa, sol, la, si",
+   [
+    "si, la, sol, fa",
+    "sol, la, si, do de sus",
+    "mi, fa, sol, la"
+   ],
+   "Citim fiecare notă, pe rând: fa, sol, la, si.",
+   "📖"
+  ],
+  [
+   "Citim de la stânga la dreapta notele: în spațiul al treilea; în spațiul al treilea; pe linia a treia; pe linia a treia. Ce cântăm?",
+   "do de sus, do de sus, si, si",
+   [
+    "si, si, do de sus, do de sus",
+    "do de sus, do de sus, do de sus, do de sus",
+    "do de sus, do de sus, do de sus, si"
+   ],
+   "Citim fiecare notă, pe rând: do de sus, do de sus, si, si.",
+   "📖"
+  ],
+  [
+   "Citim de la stânga la dreapta notele: în spațiul al doilea; pe linia a doua; în spațiul întâi; pe linia întâi. Ce cântăm?",
+   "la, sol, fa, mi",
+   [
+    "si, la, sol, fa",
+    "la, sol, la, mi",
+    "mi, fa, sol, la"
+   ],
+   "Citim fiecare notă, pe rând: la, sol, fa, mi.",
+   "📖"
+  ],
+  [
+   "Citim de la stânga la dreapta notele: lipită sub linia întâi; pe linia întâi; în spațiul întâi; pe linia a doua. Ce cântăm?",
+   "re, mi, fa, sol",
+   [
+    "do, re, mi, fa",
+    "sol, fa, mi, re",
+    "mi, fa, sol, la"
+   ],
+   "Citim fiecare notă, pe rând: re, mi, fa, sol.",
+   "📖"
+  ],
+  [
+   "Citim de la stânga la dreapta notele: pe linia a doua; pe linia a treia; pe linia a doua; pe linia întâi. Ce cântăm?",
+   "sol, si, sol, mi",
+   [
+    "sol, si, si, mi",
+    "mi, sol, si, sol",
+    "fa, la, fa, re"
+   ],
+   "Citim fiecare notă, pe rând: sol, si, sol, mi.",
+   "📖"
+  ],
+  [
+   "O măsură are: pătrime, pătrime, doime. Câte bătăi are măsura?",
+   "4 bătăi",
+   [
+    "3 bătăi",
+    "5 bătăi",
+    "6 bătăi"
+   ],
+   "Pătrimea ține o bătaie, doimea două: total 4.",
+   "🥁"
+  ],
+  [
+   "O măsură are: doime, doime. Câte bătăi are măsura?",
+   "4 bătăi",
+   [
+    "3 bătăi",
+    "5 bătăi",
+    "2 bătăi"
+   ],
+   "Pătrimea ține o bătaie, doimea două: total 4.",
+   "🥁"
+  ],
+  [
+   "O măsură are: pătrime, pătrime, pătrime, pătrime. Câte bătăi are măsura?",
+   "4 bătăi",
+   [
+    "6 bătăi",
+    "5 bătăi",
+    "3 bătăi"
+   ],
+   "Pătrimea ține o bătaie, doimea două: total 4.",
+   "🥁"
+  ],
+  [
+   "O măsură are: doime, pătrime, pătrime. Câte bătăi are măsura?",
+   "4 bătăi",
+   [
+    "5 bătăi",
+    "6 bătăi",
+    "3 bătăi"
+   ],
+   "Pătrimea ține o bătaie, doimea două: total 4.",
+   "🥁"
+  ],
+  [
+   "O măsură are: pătrime, doime, pătrime. Câte bătăi are măsura?",
+   "4 bătăi",
+   [
+    "3 bătăi",
+    "5 bătăi",
+    "6 bătăi"
+   ],
+   "Pătrimea ține o bătaie, doimea două: total 4.",
+   "🥁"
+  ],
+  [
+   "O măsură are: pătrime, pătrime, pătrime. Câte bătăi are măsura?",
+   "3 bătăi",
+   [
+    "5 bătăi",
+    "4 bătăi",
+    "2 bătăi"
+   ],
+   "Pătrimea ține o bătaie, doimea două: total 3.",
+   "🥁"
+  ],
+  [
+   "O măsură are: doime, pătrime. Câte bătăi are măsura?",
+   "3 bătăi",
+   [
+    "2 bătăi",
+    "5 bătăi",
+    "4 bătăi"
+   ],
+   "Pătrimea ține o bătaie, doimea două: total 3.",
+   "🥁"
+  ],
+  [
+   "O măsură are: pătrime, doime. Câte bătăi are măsura?",
+   "3 bătăi",
+   [
+    "4 bătăi",
+    "5 bătăi",
+    "2 bătăi"
+   ],
+   "Pătrimea ține o bătaie, doimea două: total 3.",
+   "🥁"
+  ]
+ ],
+ "greu": [
+  [
+   "Frate Ioane are 4 măsuri: două cu „do, re, mi, do” și două cu „mi, fa, sooool”. Câte bătăi au cele 4 măsuri?",
+   "16",
+   [
+    "12",
+    "14",
+    "8"
+   ],
+   "Fiecare măsură are 4 bătăi: 4 × 4 = 16.",
+   "🥁"
+  ],
+  [
+   "Câte note cântăm în primele patru măsuri din Frate Ioane?",
+   "14",
+   [
+    "16",
+    "12",
+    "8"
+   ],
+   "4 + 4 + 3 + 3 = 14 note.",
+   "🔢"
+  ],
+  [
+   "Melodia franceză, prima parte: do, do, sol, sol, la, la, sooool. Câte bătăi ține, dacă primele șase sunt pătrimi?",
+   "8",
+   [
+    "7",
+    "6",
+    "9"
+   ],
+   "6 pătrimi (6) + o doime (2) = 8.",
+   "🥁"
+  ],
+  [
+   "Melodia franceză, prima parte: do, do, sol, sol, la, la, sol. Care este cea mai înaltă notă?",
+   "la",
+   [
+    "sol",
+    "do",
+    "si"
+   ],
+   "La stă în spațiul al doilea, deasupra lui sol.",
+   "⬆️"
+  ],
+  [
+   "Melodia franceză, a doua parte: fa, fa, mi, mi, re, re, do. Ce face melodia?",
+   "coboară treaptă cu treaptă",
+   [
+    "urcă treaptă cu treaptă",
+    "sare în sus",
+    "stă pe aceeași notă"
+   ],
+   "Fa → mi → re → do.",
+   "📉"
+  ],
+  [
+   "O măsură are patru bătăi. Are deja trei pătrimi. Ce notă mai încape?",
+   "o pătrime",
+   [
+    "o doime",
+    "două doimi",
+    "trei pătrimi"
+   ],
+   "3 + 1 = 4 bătăi.",
+   "🧩"
+  ],
+  [
+   "O măsură are patru bătăi. Are deja o doime. Ce mai încape?",
+   "o doime sau două pătrimi",
+   [
+    "trei pătrimi",
+    "două doimi",
+    "nimic"
+   ],
+   "2 + 2 = 4 bătăi.",
+   "🧩"
+  ],
+  [
+   "O măsură de patru bătăi are: pătrime, pătrime, ___. Ce lipsește?",
+   "o doime",
+   [
+    "o pătrime",
+    "trei pătrimi",
+    "două doimi"
+   ],
+   "1 + 1 + 2 = 4.",
+   "🧩"
+  ],
+  [
+   "Un coleg citește „mi, fa, sol” și ține sol doar o bătaie. Ce a greșit?",
+   "ritmul: sol e doime",
+   [
+    "notele: nu e sol",
+    "ordinea notelor",
+    "nimic"
+   ],
+   "Notele sunt bune, dar sol trebuie ținut două bătăi.",
+   "🔍"
+  ],
+  [
+   "Un coleg citește notele de la dreapta la stânga: „do, mi, re, do”. Ce cântec voia să cânte?",
+   "do, re, mi, do",
+   [
+    "do, mi, sol, do",
+    "mi, re, do, do",
+    "re, mi, do, re"
+   ],
+   "Citite corect, de la stânga: do, re, mi, do.",
+   "🔍"
+  ],
+  [
+   "Pe portativ: do de jos, apoi o notă pe linia a doua. Cu câte trepte urcă vocea?",
+   "patru",
+   [
+    "două",
+    "trei",
+    "cinci"
+   ],
+   "Do → re → mi → fa → sol.",
+   "🪜"
+  ],
+  [
+   "Pe portativ: o notă pe linia a doua, apoi una în spațiul al doilea. Ce face vocea?",
+   "urcă o treaptă",
+   [
+    "coboară o treaptă",
+    "sare două trepte",
+    "rămâne pe loc"
+   ],
+   "Sol → la: o treaptă mai sus.",
+   "🪜"
+  ],
+  [
+   "Pe portativ: o notă în spațiul întâi, apoi una pe linia întâi. Ce face vocea?",
+   "coboară o treaptă",
+   [
+    "urcă o treaptă",
+    "sare trei trepte",
+    "rămâne pe loc"
+   ],
+   "Fa → mi: o treaptă mai jos.",
+   "🪜"
+  ],
+  [
+   "În jocul de poziționare a corpului, la do de jos ne ghemuim, la do de sus ne întindem. Ce facem la sol?",
+   "stăm pe la mijloc, puțin aplecați",
+   [
+    "ne ghemuim de tot",
+    "ne întindem pe vârfuri",
+    "ne culcăm pe jos"
+   ],
+   "Sol e cam la mijlocul gamei.",
+   "🙆"
+  ],
+  [
+   "În joc, colegii se ridică pe rând, tot mai sus, la do, re, mi, fa, sol. Ce face melodia?",
+   "urcă",
+   [
+    "coboară",
+    "stă pe loc",
+    "se oprește"
+   ],
+   "Corpul urmează înălțimea notelor.",
+   "🙆"
+  ],
+  [
+   "În citirea în ștafetă, fiecare copil citește o notă. Ana citește do, Radu re, Ioana mi. Ce citește Mihai, în Frate Ioane?",
+   "do",
+   [
+    "fa",
+    "re",
+    "sol"
+   ],
+   "Frate Ioane: do, re, mi, do.",
+   "🏃"
+  ],
+  [
+   "În ștafetă, la „mi, fa, sooool”, cine trebuie să țină nota mai mult?",
+   "cel care citește sol",
+   [
+    "cel care citește mi",
+    "cel care citește fa",
+    "toți la fel"
+   ],
+   "Sol este doime: două bătăi.",
+   "🏃"
+  ],
+  [
+   "Care grup are două doimi?",
+   "sol, sol cu capul gol",
+   [
+    "do, re, mi, do cu capul plin",
+    "mi, fa cu capul plin",
+    "do, do cu capul plin"
+   ],
+   "Capul gol arată doimea.",
+   "🎶"
+  ],
+  [
+   "Ce notă cântăm mai sus: cea de pe linia a treia sau cea din spațiul al doilea?",
+   "cea de pe linia a treia",
+   [
+    "cea din spațiul al doilea",
+    "sunt la fel",
+    "nu se poate ști"
+   ],
+   "Si (linia 3) e mai sus decât la (spațiul 2).",
+   "⬆️"
+  ],
+  [
+   "Ce notă lipsește din Frate Ioane: „do, re, ___, do”?",
+   "mi",
+   [
+    "fa",
+    "sol",
+    "re"
+   ],
+   "Fra-te Ioa-ne: do, re, mi, do.",
+   "❓"
+  ],
+  [
+   "Ce note lipsesc din melodia franceză: „do, do, ___, ___, la, la, sol”?",
+   "sol, sol",
+   [
+    "mi, mi",
+    "fa, fa",
+    "la, la"
+   ],
+   "Do, do, sol, sol, la, la, sol.",
+   "❓"
+  ],
+  [
+   "Ce notă lipsește: „fa, fa, mi, mi, re, re, ___”?",
+   "do",
+   [
+    "si",
+    "sol",
+    "fa"
+   ],
+   "Melodia coboară și se oprește pe do.",
+   "❓"
+  ],
+  [
+   "Ce are în plus „mi, fa, sooool” față de „mi, fa, sol, sol”?",
+   "nimic: durează la fel, dar e o singură notă",
+   [
+    "o notă în plus",
+    "o bătaie în plus",
+    "o bătaie în minus"
+   ],
+   "O doime ține cât două pătrimi.",
+   "🤔"
+  ],
+  [
+   "Un coleg cântă Frate Ioane: „do, re, mi, do, do, re, mi, do, mi, fa, sol, mi, fa, sol”, toate scurte. Ce a uitat?",
+   "să țină sol două bătăi",
+   [
+    "să cânte notele în ordine",
+    "să înceapă cu do",
+    "nimic, e perfect"
+   ],
+   "Sol, cu capul gol, este doime.",
+   "🔍"
+  ],
+  [
+   "De ce este utilă bara de măsură când citim?",
+   "ne ajută să nu ne pierdem printre note",
+   [
+    "ne spune să ne oprim",
+    "arată cea mai înaltă notă",
+    "schimbă numele notelor"
+   ],
+   "Împarte cântecul în bucăți egale, ușor de urmărit.",
+   "📏"
+  ],
+  [
+   "Două note pe linia a doua, una cu capul gol, alta cu capul plin. Ce au la fel?",
+   "numele: amândouă sunt sol",
+   [
+    "durata: țin la fel",
+    "nimic",
+    "forma"
+   ],
+   "Același loc = aceeași notă; forma diferă = durata diferă.",
+   "🔍"
+  ],
+  [
+   "Două note cu capul plin: una pe linia întâi, alta pe linia a doua. Ce au la fel?",
+   "durata: câte o bătaie",
+   [
+    "numele: amândouă sunt sol",
+    "locul",
+    "nimic"
+   ],
+   "Capul plin = pătrime; locul diferit = note diferite.",
+   "🔍"
+  ],
+  [
+   "Adevărat sau fals? Frate Ioane și melodia franceză încep amândouă cu do.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Do, re, mi, do și do, do, sol, sol.",
+   "🎵"
+  ],
+  [
+   "Adevărat sau fals? În „do, do, sol, sol”, vocea urcă treaptă cu treaptă.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "De la do la sol vocea face un salt.",
+   "📈"
+  ],
+  [
+   "Pe portativ scrie: do, re, mi, do. Un coleg cântă: mi, re, mi, do. A câta notă a cântat-o greșit?",
+   "prima",
+   [
+    "a treia",
+    "a doua",
+    "a patra"
+   ],
+   "Prima notă trebuia să fie do, nu mi.",
+   "👂"
+  ],
+  [
+   "Pe portativ scrie: mi, fa, sol, sol. Un coleg cântă: fa, fa, sol, sol. A câta notă a cântat-o greșit?",
+   "prima",
+   [
+    "a doua",
+    "a treia",
+    "a patra"
+   ],
+   "Prima notă trebuia să fie mi, nu fa.",
+   "👂"
+  ],
+  [
+   "Pe portativ scrie: do, do, sol, sol. Un coleg cântă: do, do, sol, la. A câta notă a cântat-o greșit?",
+   "a patra",
+   [
+    "a doua",
+    "a treia",
+    "prima"
+   ],
+   "A patra notă trebuia să fie sol, nu la.",
+   "👂"
+  ],
+  [
+   "Pe portativ scrie: la, la, sol, fa. Un coleg cântă: la, si, sol, fa. A câta notă a cântat-o greșit?",
+   "a doua",
+   [
+    "prima",
+    "a patra",
+    "a treia"
+   ],
+   "A doua notă trebuia să fie la, nu si.",
+   "👂"
+  ],
+  [
+   "Pe portativ scrie: fa, fa, mi, mi. Un coleg cântă: fa, fa, mi, re. A câta notă a cântat-o greșit?",
+   "a patra",
+   [
+    "prima",
+    "a doua",
+    "a treia"
+   ],
+   "A patra notă trebuia să fie mi, nu re.",
+   "👂"
+  ],
+  [
+   "Pe portativ scrie: re, re, do, do. Un coleg cântă: re, do, do, do. A câta notă a cântat-o greșit?",
+   "a doua",
+   [
+    "a patra",
+    "a treia",
+    "prima"
+   ],
+   "A doua notă trebuia să fie re, nu do.",
+   "👂"
+  ],
+  [
+   "Pe portativ scrie: sol, la, si, do de sus. Un coleg cântă: sol, la, do de sus, do de sus. A câta notă a cântat-o greșit?",
+   "a treia",
+   [
+    "a doua",
+    "a patra",
+    "prima"
+   ],
+   "A treia notă trebuia să fie si, nu do de sus.",
+   "👂"
+  ],
+  [
+   "Pe portativ scrie: do de sus, si, la, sol. Un coleg cântă: do de sus, si, la, si. A câta notă a cântat-o greșit?",
+   "a patra",
+   [
+    "a doua",
+    "a treia",
+    "prima"
+   ],
+   "A patra notă trebuia să fie sol, nu si.",
+   "👂"
+  ],
+  [
+   "Pe portativ scrie: mi, re, do, re. Un coleg cântă: mi, do, do, re. A câta notă a cântat-o greșit?",
+   "a doua",
+   [
+    "a treia",
+    "a patra",
+    "prima"
+   ],
+   "A doua notă trebuia să fie re, nu do.",
+   "👂"
+  ],
+  [
+   "Pe portativ scrie: sol, mi, sol, mi. Un coleg cântă: sol, mi, sol, fa. A câta notă a cântat-o greșit?",
+   "a patra",
+   [
+    "prima",
+    "a doua",
+    "a treia"
+   ],
+   "A patra notă trebuia să fie mi, nu fa.",
+   "👂"
+  ],
+  [
+   "Pe portativ scrie: do, mi, sol, mi. Un coleg cântă: do, mi, sol, fa. A câta notă a cântat-o greșit?",
+   "a patra",
+   [
+    "a treia",
+    "prima",
+    "a doua"
+   ],
+   "A patra notă trebuia să fie mi, nu fa.",
+   "👂"
+  ],
+  [
+   "Pe portativ scrie: si, la, sol, mi. Un coleg cântă: do de sus, la, sol, mi. A câta notă a cântat-o greșit?",
+   "prima",
+   [
+    "a treia",
+    "a doua",
+    "a patra"
+   ],
+   "Prima notă trebuia să fie si, nu do de sus.",
+   "👂"
+  ],
+  [
+   "Pe portativ scrie: sol, sol, la, la. Un coleg cântă: sol, sol, do de sus, la. A câta notă a cântat-o greșit?",
+   "a treia",
+   [
+    "a patra",
+    "a doua",
+    "prima"
+   ],
+   "A treia notă trebuia să fie la, nu do de sus.",
+   "👂"
+  ],
+  [
+   "Pe portativ scrie: mi, mi, re, re. Un coleg cântă: fa, mi, re, re. A câta notă a cântat-o greșit?",
+   "prima",
+   [
+    "a doua",
+    "a patra",
+    "a treia"
+   ],
+   "Prima notă trebuia să fie mi, nu fa.",
+   "👂"
+  ],
+  [
+   "Pe portativ scrie: do, sol, do, sol. Un coleg cântă: re, sol, do, sol. A câta notă a cântat-o greșit?",
+   "prima",
+   [
+    "a treia",
+    "a doua",
+    "a patra"
+   ],
+   "Prima notă trebuia să fie do, nu re.",
+   "👂"
+  ],
+  [
+   "Pe portativ scrie: fa, sol, la, si. Un coleg cântă: mi, sol, la, si. A câta notă a cântat-o greșit?",
+   "prima",
+   [
+    "a treia",
+    "a patra",
+    "a doua"
+   ],
+   "Prima notă trebuia să fie fa, nu mi.",
+   "👂"
+  ],
+  [
+   "Pe portativ scrie: do de sus, do de sus, si, si. Un coleg cântă: si, do de sus, si, si. A câta notă a cântat-o greșit?",
+   "prima",
+   [
+    "a patra",
+    "a treia",
+    "a doua"
+   ],
+   "Prima notă trebuia să fie do de sus, nu si.",
+   "👂"
+  ],
+  [
+   "Pe portativ scrie: la, sol, fa, mi. Un coleg cântă: la, sol, fa, re. A câta notă a cântat-o greșit?",
+   "a patra",
+   [
+    "a doua",
+    "a treia",
+    "prima"
+   ],
+   "A patra notă trebuia să fie mi, nu re.",
+   "👂"
+  ],
+  [
+   "Pe portativ scrie: re, mi, fa, sol. Un coleg cântă: fa, mi, fa, sol. A câta notă a cântat-o greșit?",
+   "prima",
+   [
+    "a treia",
+    "a doua",
+    "a patra"
+   ],
+   "Prima notă trebuia să fie re, nu fa.",
+   "👂"
+  ],
+  [
+   "Pe portativ scrie: sol, si, sol, mi. Un coleg cântă: sol, la, sol, mi. A câta notă a cântat-o greșit?",
+   "a doua",
+   [
+    "prima",
+    "a patra",
+    "a treia"
+   ],
+   "A doua notă trebuia să fie si, nu la.",
+   "👂"
+  ],
+  [
+   "Prima notă stă pe linia suplimentară, a doua pe linia întâi. Ce face vocea?",
+   "urcă două trepte",
+   [
+    "urcă trei trepte",
+    "urcă o treaptă",
+    "coboară două trepte"
+   ],
+   "do → mi: urcă două trepte.",
+   "📈"
+  ],
+  [
+   "Prima notă stă pe linia întâi, a doua pe linia a doua. Ce face vocea?",
+   "urcă două trepte",
+   [
+    "urcă trei trepte",
+    "coboară două trepte",
+    "urcă o treaptă"
+   ],
+   "mi → sol: urcă două trepte.",
+   "📈"
+  ],
+  [
+   "Prima notă stă pe linia a doua, a doua în spațiul al treilea. Ce face vocea?",
+   "urcă trei trepte",
+   [
+    "urcă două trepte",
+    "coboară trei trepte",
+    "urcă patru trepte"
+   ],
+   "sol → do de sus: urcă trei trepte.",
+   "📈"
+  ],
+  [
+   "Prima notă stă în spațiul întâi, a doua pe linia a treia. Ce face vocea?",
+   "urcă trei trepte",
+   [
+    "urcă patru trepte",
+    "urcă două trepte",
+    "coboară trei trepte"
+   ],
+   "fa → si: urcă trei trepte.",
+   "📈"
+  ],
+  [
+   "Prima notă stă în spațiul al treilea, a doua pe linia a doua. Ce face vocea?",
+   "coboară trei trepte",
+   [
+    "coboară patru trepte",
+    "urcă trei trepte",
+    "coboară două trepte"
+   ],
+   "do de sus → sol: coboară trei trepte.",
+   "📉"
+  ],
+  [
+   "Prima notă stă pe linia a treia, a doua pe linia întâi. Ce face vocea?",
+   "coboară patru trepte",
+   [
+    "urcă patru trepte",
+    "coboară trei trepte",
+    "coboară cinci trepte"
+   ],
+   "si → mi: coboară patru trepte.",
+   "📉"
+  ],
+  [
+   "Prima notă stă în spațiul al doilea, a doua în spațiul întâi. Ce face vocea?",
+   "coboară două trepte",
+   [
+    "coboară o treaptă",
+    "urcă două trepte",
+    "coboară trei trepte"
+   ],
+   "la → fa: coboară două trepte.",
+   "📉"
+  ],
+  [
+   "Prima notă stă pe linia suplimentară, a doua pe linia a doua. Ce face vocea?",
+   "urcă patru trepte",
+   [
+    "urcă cinci trepte",
+    "coboară patru trepte",
+    "urcă trei trepte"
+   ],
+   "do → sol: urcă patru trepte.",
+   "📈"
+  ],
+  [
+   "Prima notă stă pe linia a doua, a doua pe linia suplimentară. Ce face vocea?",
+   "coboară patru trepte",
+   [
+    "urcă patru trepte",
+    "coboară trei trepte",
+    "coboară cinci trepte"
+   ],
+   "sol → do: coboară patru trepte.",
+   "📉"
+  ],
+  [
+   "Prima notă stă lipită sub linia întâi, a doua în spațiul al doilea. Ce face vocea?",
+   "urcă patru trepte",
+   [
+    "coboară patru trepte",
+    "urcă trei trepte",
+    "urcă cinci trepte"
+   ],
+   "re → la: urcă patru trepte.",
+   "📈"
+  ],
+  [
+   "Prima notă stă pe linia întâi, a doua în spațiul al treilea. Ce face vocea?",
+   "urcă cinci trepte",
+   [
+    "urcă șase trepte",
+    "urcă patru trepte",
+    "coboară cinci trepte"
+   ],
+   "mi → do de sus: urcă cinci trepte.",
+   "📈"
+  ]
+ ]
+}

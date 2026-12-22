@@ -1,0 +1,1522 @@
+{
+ "id": "3-limba-moderna-descriem-o-persoana",
+ "titlu": "Descriem o persoană: prietenul, colegul de bancă",
+ "clasa": 3,
+ "materie": "limba-moderna",
+ "usor": [
+  [
+   "Ce înseamnă tall?",
+   "înalt",
+   [
+    "scund",
+    "blond",
+    "isteț"
+   ],
+   "Tall = înalt."
+  ],
+  [
+   "Ce înseamnă short (despre înălțime)?",
+   "scund",
+   [
+    "înalt",
+    "lung",
+    "amuzant"
+   ],
+   "Short = scund."
+  ],
+  [
+   "Ce înseamnă hair?",
+   "păr",
+   [
+    "ochi",
+    "față",
+    "mână"
+   ],
+   "Hair = păr."
+  ],
+  [
+   "Ce înseamnă eyes?",
+   "ochi",
+   [
+    "urechi",
+    "păr",
+    "nas"
+   ],
+   "Eyes = ochi."
+  ],
+  [
+   "Ce înseamnă long hair?",
+   "păr lung",
+   [
+    "păr scurt",
+    "ochi mari",
+    "păr blond"
+   ],
+   "Long = lung."
+  ],
+  [
+   "Ce înseamnă short hair?",
+   "păr scurt",
+   [
+    "păr lung",
+    "scund",
+    "păr roșcat"
+   ],
+   "Short hair = păr scurt."
+  ],
+  [
+   "Ce înseamnă blonde hair?",
+   "păr blond",
+   [
+    "păr roșcat",
+    "păr negru",
+    "păr șaten"
+   ],
+   "Blonde = blond."
+  ],
+  [
+   "Ce înseamnă red hair?",
+   "păr roșcat",
+   [
+    "păr blond",
+    "păr negru",
+    "păr șaten"
+   ],
+   "Red hair = păr roșcat."
+  ],
+  [
+   "Ce înseamnă brown hair?",
+   "păr șaten",
+   [
+    "păr blond",
+    "păr roșcat",
+    "păr negru"
+   ],
+   "Brown hair = păr șaten."
+  ],
+  [
+   "Ce înseamnă black hair?",
+   "păr negru",
+   [
+    "păr blond",
+    "păr șaten",
+    "păr alb"
+   ],
+   "Black hair = păr negru."
+  ],
+  [
+   "Ce înseamnă blue eyes?",
+   "ochi albaștri",
+   [
+    "ochi verzi",
+    "ochi căprui",
+    "păr albastru"
+   ],
+   "Blue eyes."
+  ],
+  [
+   "Ce înseamnă green eyes?",
+   "ochi verzi",
+   [
+    "ochi albaștri",
+    "ochi căprui",
+    "păr verde"
+   ],
+   "Green eyes."
+  ],
+  [
+   "Ce înseamnă brown eyes?",
+   "ochi căprui",
+   [
+    "ochi verzi",
+    "păr șaten",
+    "ochi albaștri"
+   ],
+   "Brown eyes."
+  ],
+  [
+   "👀 Ochi căprui se spune...",
+   "brown eyes",
+   [
+    "blue eyes",
+    "brown hair",
+    "green eyes"
+   ],
+   "Brown eyes."
+  ],
+  [
+   "Ochi verzi se spune...",
+   "green eyes",
+   [
+    "blue eyes",
+    "green hair",
+    "brown eyes"
+   ],
+   "Green eyes."
+  ],
+  [
+   "Ochi albaștri se spune...",
+   "blue eyes",
+   [
+    "green eyes",
+    "blue hair",
+    "brown eyes"
+   ],
+   "Blue eyes."
+  ],
+  [
+   "Păr lung se spune...",
+   "long hair",
+   [
+    "short hair",
+    "tall hair",
+    "long eyes"
+   ],
+   "Long hair."
+  ],
+  [
+   "Păr scurt se spune...",
+   "short hair",
+   [
+    "long hair",
+    "tall hair",
+    "short eyes"
+   ],
+   "Short hair."
+  ],
+  [
+   "Păr blond se spune...",
+   "blonde hair",
+   [
+    "red hair",
+    "brown hair",
+    "black hair"
+   ],
+   "Blonde hair."
+  ],
+  [
+   "Păr roșcat se spune...",
+   "red hair",
+   [
+    "blonde hair",
+    "brown hair",
+    "pink hair"
+   ],
+   "Red hair."
+  ],
+  [
+   "Înalt se spune...",
+   "tall",
+   [
+    "short",
+    "long",
+    "kind"
+   ],
+   "Tall = înalt."
+  ],
+  [
+   "Scund se spune...",
+   "short",
+   [
+    "tall",
+    "small hair",
+    "clever"
+   ],
+   "Short = scund."
+  ],
+  [
+   "Ce înseamnă kind?",
+   "bun la suflet",
+   [
+    "amuzant",
+    "isteț",
+    "înalt"
+   ],
+   "Kind = bun la suflet."
+  ],
+  [
+   "Ce înseamnă funny?",
+   "amuzant",
+   [
+    "înalt",
+    "bun la suflet",
+    "trist"
+   ],
+   "Funny = amuzant."
+  ],
+  [
+   "Ce înseamnă clever?",
+   "isteț",
+   [
+    "scund",
+    "amuzant",
+    "bun la suflet"
+   ],
+   "Clever = isteț."
+  ],
+  [
+   "Bun la suflet se spune...",
+   "kind",
+   [
+    "funny",
+    "clever",
+    "tall"
+   ],
+   "Kind."
+  ],
+  [
+   "Amuzant se spune...",
+   "funny",
+   [
+    "kind",
+    "clever",
+    "short"
+   ],
+   "Funny."
+  ],
+  [
+   "Isteț se spune...",
+   "clever",
+   [
+    "kind",
+    "funny",
+    "tall"
+   ],
+   "Clever."
+  ],
+  [
+   "Ce folosim pentru un băiat: He’s got sau She’s got?",
+   "He’s got",
+   [
+    "She’s got",
+    "I’ve got",
+    "You’ve got"
+   ],
+   "He = el."
+  ],
+  [
+   "Ce folosim pentru o fată: He’s got sau She’s got?",
+   "She’s got",
+   [
+    "He’s got",
+    "I’ve got",
+    "They’ve got"
+   ],
+   "She = ea."
+  ],
+  [
+   "Vorbim despre Ana: ___ got blue eyes.",
+   "She’s",
+   [
+    "He’s",
+    "I’m",
+    "It’s"
+   ],
+   "Ana e fată."
+  ],
+  [
+   "Vorbim despre Tom: ___ got green eyes.",
+   "He’s",
+   [
+    "She’s",
+    "I’m",
+    "You’re"
+   ],
+   "Tom e băiat."
+  ],
+  [
+   "👧 O fată are părul lung.",
+   "She’s got long hair.",
+   [
+    "He’s got long hair.",
+    "She’s got short hair.",
+    "She’s long hair."
+   ],
+   "She’s got."
+  ],
+  [
+   "👦 Un băiat are părul scurt.",
+   "He’s got short hair.",
+   [
+    "She’s got short hair.",
+    "He’s got long hair.",
+    "He’s short hair."
+   ],
+   "He’s got."
+  ],
+  [
+   "He’s got și She’s got sunt forme scurte de la...",
+   "has got",
+   [
+    "have got",
+    "is got",
+    "was got"
+   ],
+   "He has got = He’s got."
+  ],
+  [
+   "Ce înseamnă best friend?",
+   "cel mai bun prieten",
+   [
+    "colegul de bancă",
+    "fratele mai mare",
+    "un prieten nou"
+   ],
+   "Best friend."
+  ],
+  [
+   "Pe cine descriem în lecție?",
+   "cel mai bun prieten sau colegul de bancă",
+   [
+    "doar învățătoarea",
+    "un animal de companie",
+    "un personaj de film"
+   ],
+   "My best friend."
+  ],
+  [
+   "Cine este profesorul din lecție?",
+   "Feni",
+   [
+    "Iepu",
+    "Labo",
+    "Ursi"
+   ],
+   "Feni ne învață engleza."
+  ],
+  [
+   "Cum e colegul de bancă al copilului din lecție?",
+   "cel mai amuzant din clasă",
+   [
+    "cel mai înalt din clasă",
+    "cel mai scund",
+    "cel mai tăcut"
+   ],
+   "„Colegul meu de bancă e cel mai amuzant!”"
+  ],
+  [
+   "Ana este...",
+   "short",
+   [
+    "tall",
+    "blonde",
+    "red"
+   ],
+   "She’s short."
+  ],
+  [
+   "Ce păr are Ana?",
+   "lung și șaten",
+   [
+    "scurt și negru",
+    "lung și blond",
+    "scurt și roșcat"
+   ],
+   "Long brown hair."
+  ],
+  [
+   "Ce ochi are Ana?",
+   "albaștri",
+   [
+    "verzi",
+    "căprui",
+    "negri"
+   ],
+   "Blue eyes."
+  ],
+  [
+   "Tom este...",
+   "tall",
+   [
+    "short",
+    "small",
+    "blonde"
+   ],
+   "He’s tall."
+  ],
+  [
+   "Ce păr are Tom?",
+   "scurt și negru",
+   [
+    "lung și șaten",
+    "scurt și blond",
+    "lung și negru"
+   ],
+   "Short black hair."
+  ],
+  [
+   "Ce ochi are Tom?",
+   "verzi",
+   [
+    "albaștri",
+    "căprui",
+    "gri"
+   ],
+   "Green eyes."
+  ],
+  [
+   "Tall înseamnă scund.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Tall = înalt."
+  ],
+  [
+   "Funny înseamnă amuzant.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Funny = amuzant."
+  ],
+  [
+   "Ce cuvânt descrie înălțimea?",
+   "tall",
+   [
+    "blonde",
+    "kind",
+    "green"
+   ],
+   "Tall/short."
+  ],
+  [
+   "Ce cuvânt descrie firea, caracterul?",
+   "kind",
+   [
+    "tall",
+    "long",
+    "brown"
+   ],
+   "Kind = bun la suflet."
+  ],
+  [
+   "Ce cuvânt descrie culoarea părului?",
+   "blonde",
+   [
+    "tall",
+    "funny",
+    "clever"
+   ],
+   "Blonde = blond."
+  ]
+ ],
+ "normal": [
+  [
+   "👦 Care descriere este pentru Tom?",
+   "He’s got short black hair.",
+   [
+    "She’s got long brown hair.",
+    "He’s got long red hair.",
+    "She’s got short black hair."
+   ],
+   "Tom: short black hair."
+  ],
+  [
+   "Care descriere e pentru Ana?",
+   "She’s got long brown hair.",
+   [
+    "He’s got short black hair.",
+    "She’s got short blonde hair.",
+    "He’s got long brown hair."
+   ],
+   "Ana: long brown hair."
+  ],
+  [
+   "Mia: My best friend is Ioana. Cine e Ioana?",
+   "cea mai bună prietenă a Miei",
+   [
+    "sora Miei",
+    "învățătoarea",
+    "mama Miei"
+   ],
+   "Best friend."
+  ],
+  [
+   "Ce fel de păr are Ioana?",
+   "lung și blond",
+   [
+    "scurt și negru",
+    "lung și roșcat",
+    "scurt și blond"
+   ],
+   "Long blonde hair."
+  ],
+  [
+   "Ce ochi are Ioana?",
+   "verzi",
+   [
+    "albaștri",
+    "căprui",
+    "negri"
+   ],
+   "Green eyes."
+  ],
+  [
+   "Cum e Ioana, ca înălțime?",
+   "înaltă",
+   [
+    "scundă",
+    "mică",
+    "nu se spune"
+   ],
+   "She’s tall."
+  ],
+  [
+   "Cum e Ioana, ca fire?",
+   "bună la suflet și amuzantă",
+   [
+    "isteață și tăcută",
+    "rea și tristă",
+    "doar isteață"
+   ],
+   "Kind and funny."
+  ],
+  [
+   "Completează: She’s ___ long hair.",
+   "got",
+   [
+    "get",
+    "go",
+    "have"
+   ],
+   "She’s got."
+  ],
+  [
+   "Completează: He’s ___. (înalt)",
+   "tall",
+   [
+    "long",
+    "tallest hair",
+    "high hair"
+   ],
+   "Înălțimea: tall."
+  ],
+  [
+   "Completează: She’s got blue ___. (ochi)",
+   "eyes",
+   [
+    "hair",
+    "ears",
+    "eye’s"
+   ],
+   "Eyes = ochi."
+  ],
+  [
+   "Completează: He’s got short black ___. (păr)",
+   "hair",
+   [
+    "hairs",
+    "eyes",
+    "head"
+   ],
+   "Hair = păr."
+  ],
+  [
+   "Completează: My friend is ___. (amuzant)",
+   "funny",
+   [
+    "kind",
+    "clever",
+    "tall"
+   ],
+   "Funny."
+  ],
+  [
+   "Completează: My friend is ___. (isteț)",
+   "clever",
+   [
+    "funny",
+    "kind",
+    "short"
+   ],
+   "Clever."
+  ],
+  [
+   "Cum spui: Ea are ochi verzi?",
+   "She’s got green eyes.",
+   [
+    "He’s got green eyes.",
+    "She’s got green hair.",
+    "She’s green eyes."
+   ],
+   "She’s got + ochi."
+  ],
+  [
+   "Cum spui: El are păr blond?",
+   "He’s got blonde hair.",
+   [
+    "She’s got blonde hair.",
+    "He’s got blonde eyes.",
+    "He’s blonde got hair."
+   ],
+   "He’s got + păr."
+  ],
+  [
+   "Cum spui: El e scund?",
+   "He’s short.",
+   [
+    "He’s got short.",
+    "She’s short.",
+    "He’s small hair."
+   ],
+   "Înălțimea: He’s + short."
+  ],
+  [
+   "Cum spui: Ea e înaltă?",
+   "She’s tall.",
+   [
+    "She’s got tall.",
+    "He’s tall.",
+    "She’s long."
+   ],
+   "She’s tall."
+  ],
+  [
+   "Cum spui: Prietenul meu e bun la suflet?",
+   "My friend is kind.",
+   [
+    "My friend is funny.",
+    "My friend has kind.",
+    "My kind is friend."
+   ],
+   "Kind = bun la suflet."
+  ],
+  [
+   "Pentru înălțime folosim...",
+   "He’s / She’s",
+   [
+    "He’s got / She’s got",
+    "I’ve got",
+    "They’re got"
+   ],
+   "He’s tall."
+  ],
+  [
+   "Pentru păr și ochi folosim...",
+   "He’s got / She’s got",
+   [
+    "He’s / She’s",
+    "He is / She is",
+    "I am"
+   ],
+   "She’s got blue eyes."
+  ],
+  [
+   "Ce înseamnă She’s got long blonde hair?",
+   "Are părul lung și blond.",
+   [
+    "Are părul scurt și blond.",
+    "E înaltă și blondă.",
+    "Are ochi blonzi."
+   ],
+   "Long blonde hair."
+  ],
+  [
+   "Ce înseamnă He’s got brown eyes?",
+   "Are ochi căprui.",
+   [
+    "Are păr șaten.",
+    "Are ochi verzi.",
+    "E brunet."
+   ],
+   "Brown eyes = ochi căprui."
+  ],
+  [
+   "Ce înseamnă He’s tall and funny?",
+   "E înalt și amuzant.",
+   [
+    "E scund și amuzant.",
+    "E înalt și isteț.",
+    "Are păr lung."
+   ],
+   "Tall and funny."
+  ],
+  [
+   "Ce înseamnă She’s short and kind?",
+   "E scundă și bună la suflet.",
+   [
+    "E înaltă și bună.",
+    "E scundă și amuzantă.",
+    "Are părul scurt."
+   ],
+   "Short and kind."
+  ],
+  [
+   "Care e ordinea în descriere, după lecție?",
+   "înălțimea, părul, ochii, firea",
+   [
+    "firea, ochii, înălțimea",
+    "ochii, înălțimea, părul",
+    "doar firea"
+   ],
+   "Feni: înălțime, păr, ochi, apoi fire."
+  ],
+  [
+   "Care cuvânt e de prisos: tall, short, kind, eyes?",
+   "eyes",
+   [
+    "tall",
+    "short",
+    "kind"
+   ],
+   "Eyes e o parte a corpului."
+  ],
+  [
+   "Care cuvânt e de prisos: kind, funny, clever, blonde?",
+   "blonde",
+   [
+    "kind",
+    "funny",
+    "clever"
+   ],
+   "Blonde e culoarea părului."
+  ],
+  [
+   "Care cuvânt e de prisos: blonde, red, brown, tall?",
+   "tall",
+   [
+    "blonde",
+    "red",
+    "brown"
+   ],
+   "Tall e înălțimea."
+  ],
+  [
+   "Care pereche e corectă?",
+   "brown hair – păr șaten",
+   [
+    "brown hair – ochi căprui",
+    "red hair – păr blond",
+    "blonde hair – păr negru"
+   ],
+   "Brown hair = șaten."
+  ],
+  [
+   "Care pereche e greșită?",
+   "clever – amuzant",
+   [
+    "clever – isteț",
+    "kind – bun la suflet",
+    "funny – amuzant"
+   ],
+   "Clever = isteț."
+  ],
+  [
+   "În engleză, culoarea părului stă înaintea cuvântului hair.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Long brown hair."
+  ],
+  [
+   "Pentru o fată spunem He’s got.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Pentru fată: She’s got."
+  ],
+  [
+   "Short poate însemna și scund, și scurt.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Short = scund (persoană), scurt (păr)."
+  ],
+  [
+   "Ce întrebare îți pune Feni despre colegul de bancă?",
+   "E tall sau short?",
+   [
+    "Câți ani are?",
+    "Unde locuiește?",
+    "Ce mănâncă?"
+   ],
+   "Înălțimea."
+  ],
+  [
+   "Ce înseamnă My best friend is funny and kind!?",
+   "Cel mai bun prieten al meu e amuzant și bun la suflet!",
+   [
+    "Cel mai bun prieten al meu e înalt și isteț!",
+    "Prietenul meu e trist.",
+    "Am un prieten nou!"
+   ],
+   "Funny and kind."
+  ],
+  [
+   "Care propoziție e corectă?",
+   "She’s got blue eyes.",
+   [
+    "She’s blue eyes.",
+    "She got blue eye.",
+    "She’s got eyes blue."
+   ],
+   "She’s got + culoare + eyes."
+  ],
+  [
+   "Care propoziție e corectă?",
+   "He’s tall.",
+   [
+    "He’s got tall.",
+    "He tall.",
+    "He’s tall hair."
+   ],
+   "Înălțimea: He’s tall."
+  ],
+  [
+   "Care propoziție e greșită?",
+   "He’s got hair short.",
+   [
+    "He’s got short hair.",
+    "She’s got long hair.",
+    "He’s tall."
+   ],
+   "Lungimea stă înaintea lui hair."
+  ],
+  [
+   "Ce culoare de păr NU e în lecție?",
+   "green",
+   [
+    "black",
+    "brown",
+    "red"
+   ],
+   "În lecție: black, brown, blonde, red."
+  ],
+  [
+   "Ce culoare de ochi NU e în lecție?",
+   "red",
+   [
+    "blue",
+    "green",
+    "brown"
+   ],
+   "Blue, green, brown eyes."
+  ],
+  [
+   "Cum descrii un coleg cu ochi albaștri?",
+   "He’s got blue eyes.",
+   [
+    "He’s blue eyes.",
+    "He’s got blue hair.",
+    "She’s got blue eyes."
+   ],
+   "Băiat: He’s got."
+  ],
+  [
+   "Cum descrii o colegă roșcată?",
+   "She’s got red hair.",
+   [
+    "She’s red eyes.",
+    "He’s got red hair.",
+    "She’s got brown hair."
+   ],
+   "Red hair = păr roșcat."
+  ],
+  [
+   "Completează: He’s got brown ___. (ochi)",
+   "eyes",
+   [
+    "hair",
+    "eye’s",
+    "nose"
+   ],
+   "Brown eyes."
+  ],
+  [
+   "Completează: She’s ___. (scundă)",
+   "short",
+   [
+    "tall",
+    "long",
+    "small hair"
+   ],
+   "She’s short."
+  ],
+  [
+   "Ce înseamnă He’s got red hair?",
+   "Are păr roșcat.",
+   [
+    "Are ochi roșii.",
+    "Are păr blond.",
+    "E roșu la față."
+   ],
+   "Red hair = roșcat."
+  ],
+  [
+   "Ce înseamnă She’s clever?",
+   "E isteață.",
+   [
+    "E amuzantă.",
+    "E înaltă.",
+    "E bună la suflet."
+   ],
+   "Clever = isteț."
+  ],
+  [
+   "Ce înseamnă He’s kind?",
+   "E bun la suflet.",
+   [
+    "E amuzant.",
+    "E isteț.",
+    "E scund."
+   ],
+   "Kind."
+  ],
+  [
+   "Cum spui: Ea are păr negru?",
+   "She’s got black hair.",
+   [
+    "He’s got black hair.",
+    "She’s black hair.",
+    "She’s got black eyes."
+   ],
+   "She’s got + păr."
+  ],
+  [
+   "Cum spui: El are ochi căprui?",
+   "He’s got brown eyes.",
+   [
+    "She’s got brown eyes.",
+    "He’s got brown hair.",
+    "He’s brown eyes."
+   ],
+   "Brown eyes."
+  ],
+  [
+   "Ce culoare au ochii, în brown eyes?",
+   "căprui",
+   [
+    "șaten",
+    "negri",
+    "verzi"
+   ],
+   "Brown eyes = căprui."
+  ],
+  [
+   "Ce culoare are părul, în brown hair?",
+   "șaten",
+   [
+    "căprui",
+    "blond",
+    "roșcat"
+   ],
+   "Brown hair = șaten."
+  ]
+ ],
+ "greu": [
+  [
+   "Ordonează: got / She’s / blue / eyes",
+   "She’s got blue eyes.",
+   [
+    "She’s blue got eyes.",
+    "Blue eyes she’s got.",
+    "She’s got eyes blue."
+   ],
+   "She’s got + culoare + eyes."
+  ],
+  [
+   "Ordonează: hair / He’s / short / got / black",
+   "He’s got short black hair.",
+   [
+    "He’s got black short hair.",
+    "He’s short got black hair.",
+    "He’s got hair short black."
+   ],
+   "Lungime, apoi culoare, apoi hair."
+  ],
+  [
+   "Ordonează: is / friend / My / kind / best",
+   "My best friend is kind.",
+   [
+    "My kind friend is best.",
+    "Best my friend is kind.",
+    "My friend best is kind."
+   ],
+   "My best friend is kind."
+  ],
+  [
+   "Ordonează: long / She’s / brown / got / hair",
+   "She’s got long brown hair.",
+   [
+    "She’s got brown long hair.",
+    "She’s long got brown hair.",
+    "She’s got hair long brown."
+   ],
+   "Long brown hair."
+  ],
+  [
+   "Ce greșeală e în „She’s got eyes green.”?",
+   "culoarea trebuie înainte: green eyes",
+   [
+    "trebuia He’s got",
+    "trebuia eye",
+    "nu e nicio greșeală"
+   ],
+   "Green eyes."
+  ],
+  [
+   "Ce greșeală e în „Ana is tall. He’s got blue eyes.”?",
+   "trebuia She’s got",
+   [
+    "trebuia Ana are tall",
+    "trebuia blue eye",
+    "nu e nicio greșeală"
+   ],
+   "Ana e fată: She’s."
+  ],
+  [
+   "Ce greșeală e în „Tom is got short hair.”?",
+   "trebuia Tom has got",
+   [
+    "trebuia Tom is short got",
+    "trebuia short hairs",
+    "nu e nicio greșeală"
+   ],
+   "Pentru păr: has got."
+  ],
+  [
+   "Ce greșeală e în „He’s got tall.”?",
+   "trebuia He’s tall.",
+   [
+    "trebuia He’s got talls.",
+    "trebuia She’s got tall.",
+    "nu e nicio greșeală"
+   ],
+   "Înălțimea: fără got."
+  ],
+  [
+   "Ce greșeală e în „She’s got brown hair long.”?",
+   "trebuia long brown hair",
+   [
+    "trebuia hair long brown",
+    "trebuia He’s got",
+    "nu e nicio greșeală"
+   ],
+   "Lungime, culoare, hair."
+  ],
+  [
+   "Tradu: Prietena mea e înaltă. Are păr blond și ochi albaștri.",
+   "My friend is tall. She’s got blonde hair and blue eyes.",
+   [
+    "My friend is short. She’s got blonde hair and blue eyes.",
+    "My friend is tall. He’s got blonde hair and blue eyes.",
+    "My friend is tall. She’s got blue hair and blonde eyes."
+   ],
+   "She’s tall, she’s got..."
+  ],
+  [
+   "Tradu: El e scund și amuzant.",
+   "He’s short and funny.",
+   [
+    "He’s tall and funny.",
+    "She’s short and funny.",
+    "He’s got short and funny."
+   ],
+   "Short and funny."
+  ],
+  [
+   "Tradu: Are păr scurt și roșcat (băiat).",
+   "He’s got short red hair.",
+   [
+    "He’s got long red hair.",
+    "She’s got short red hair.",
+    "He’s got short brown hair."
+   ],
+   "Short red hair."
+  ],
+  [
+   "Tradu: E isteață și bună la suflet.",
+   "She’s clever and kind.",
+   [
+    "She’s funny and kind.",
+    "He’s clever and kind.",
+    "She’s clever and tall."
+   ],
+   "Clever and kind."
+  ],
+  [
+   "Descriere: „He’s tall. He’s got short black hair and green eyes.” Despre cine e?",
+   "Tom",
+   [
+    "Ana",
+    "Ioana",
+    "Mia"
+   ],
+   "Exact descrierea lui Tom."
+  ],
+  [
+   "Descriere: „She’s short. She’s got long brown hair and blue eyes.” Despre cine e?",
+   "Ana",
+   [
+    "Ioana",
+    "Tom",
+    "Mia"
+   ],
+   "Exact descrierea Anei."
+  ],
+  [
+   "Descriere: „She’s tall. She’s got long blonde hair and green eyes.” Despre cine e?",
+   "Ioana",
+   [
+    "Ana",
+    "Tom",
+    "Feni"
+   ],
+   "Descrierea Ioanei, de la Mia."
+  ],
+  [
+   "Ce au în comun Tom și Ioana?",
+   "amândoi sunt înalți și au ochi verzi",
+   [
+    "amândoi au păr blond",
+    "amândoi sunt scunzi",
+    "amândoi au ochi albaștri"
+   ],
+   "Tall, green eyes."
+  ],
+  [
+   "Ce au în comun Ana și Ioana?",
+   "amândouă au păr lung",
+   [
+    "amândouă sunt înalte",
+    "amândouă au ochi verzi",
+    "amândouă sunt blonde"
+   ],
+   "Long hair."
+  ],
+  [
+   "Care e diferența dintre Ana și Ioana la înălțime?",
+   "Ana e scundă, Ioana e înaltă",
+   [
+    "Ana e înaltă, Ioana e scundă",
+    "amândouă sunt înalte",
+    "amândouă sunt scunde"
+   ],
+   "Short vs tall."
+  ],
+  [
+   "Cine are ochi albaștri: Ana, Tom sau Ioana?",
+   "Ana",
+   [
+    "Tom",
+    "Ioana",
+    "niciunul"
+   ],
+   "Ana: blue eyes."
+  ],
+  [
+   "Cine are păr negru: Ana, Tom sau Ioana?",
+   "Tom",
+   [
+    "Ana",
+    "Ioana",
+    "niciunul"
+   ],
+   "Tom: black hair."
+  ],
+  [
+   "Cine are păr blond: Ana, Tom sau Ioana?",
+   "Ioana",
+   [
+    "Ana",
+    "Tom",
+    "niciunul"
+   ],
+   "Ioana: blonde hair."
+  ],
+  [
+   "Câte lucruri spune Mia despre Ioana: tall, long blonde hair, green eyes, kind, funny?",
+   "cinci",
+   [
+    "trei",
+    "patru",
+    "două"
+   ],
+   "Cinci informații."
+  ],
+  [
+   "Ce cuvinte arată firea Ioanei?",
+   "kind and funny",
+   [
+    "tall and blonde",
+    "green and long",
+    "short and clever"
+   ],
+   "Kind, funny."
+  ],
+  [
+   "Care descriere e completă (înălțime, păr, ochi, fire)?",
+   "She’s tall. She’s got short red hair and brown eyes. She’s clever.",
+   [
+    "She’s tall. She’s clever.",
+    "She’s got red hair. She’s funny.",
+    "She’s got brown eyes and short hair."
+   ],
+   "Toate patru părțile."
+  ],
+  [
+   "Ce lipsește din descrierea „He’s short. He’s got brown eyes. He’s funny.”?",
+   "părul",
+   [
+    "înălțimea",
+    "ochii",
+    "firea"
+   ],
+   "Nu spune ce păr are."
+  ],
+  [
+   "Ce lipsește din descrierea „She’s got long black hair and blue eyes. She’s kind.”?",
+   "înălțimea",
+   [
+    "părul",
+    "ochii",
+    "firea"
+   ],
+   "Nu spune tall sau short."
+  ],
+  [
+   "Ce întrebare are răspunsul She’s got green eyes.?",
+   "What colour are her eyes?",
+   [
+    "What colour is his hair?",
+    "Is she tall?",
+    "How old is she?"
+   ],
+   "Despre ochii ei."
+  ],
+  [
+   "Ce întrebare are răspunsul He’s tall.?",
+   "Is he tall or short?",
+   [
+    "What colour are his eyes?",
+    "Has he got long hair?",
+    "Is she kind?"
+   ],
+   "Despre înălțime."
+  ],
+  [
+   "Ce schimbi în „He’s got blue eyes” ca să fie despre o fată?",
+   "He’s în She’s",
+   [
+    "blue în pink",
+    "eyes în hair",
+    "nimic"
+   ],
+   "She’s got blue eyes."
+  ],
+  [
+   "Ce schimbi în „She’s got long hair” ca să fie păr scurt?",
+   "long în short",
+   [
+    "She’s în He’s",
+    "hair în eyes",
+    "got în is"
+   ],
+   "She’s got short hair."
+  ],
+  [
+   "Un coleg e mereu gata să te ajute. Ce cuvânt îl descrie?",
+   "kind",
+   [
+    "funny",
+    "tall",
+    "short"
+   ],
+   "Bun la suflet."
+  ],
+  [
+   "Un coleg te face mereu să râzi. Ce cuvânt îl descrie?",
+   "funny",
+   [
+    "kind",
+    "clever",
+    "tall"
+   ],
+   "Amuzant."
+  ],
+  [
+   "Un coleg rezolvă repede orice problemă. Ce cuvânt îl descrie?",
+   "clever",
+   [
+    "funny",
+    "kind",
+    "short"
+   ],
+   "Isteț."
+  ],
+  [
+   "Feni încheie: înălțimea cu He’s/She’s, părul și ochii cu He’s got/She’s got. Ce urmează la sfârșit?",
+   "cum e la suflet",
+   [
+    "culoarea hainelor",
+    "câți ani are",
+    "ce mănâncă"
+   ],
+   "Kind, funny, clever."
+  ],
+  [
+   "Tradu: Ea are ochi căprui și păr scurt.",
+   "She’s got brown eyes and short hair.",
+   [
+    "He’s got brown eyes and short hair.",
+    "She’s got brown hair and short eyes.",
+    "She’s brown eyes and short hair."
+   ],
+   "She’s got..."
+  ],
+  [
+   "Tradu: Cel mai bun prieten al meu e isteț.",
+   "My best friend is clever.",
+   [
+    "My best friend is funny.",
+    "My friend is the best.",
+    "My clever is best friend."
+   ],
+   "Clever = isteț."
+  ],
+  [
+   "Ce lipsește? He’s tall. He’s ___ short black hair.",
+   "got",
+   [
+    "is",
+    "tall",
+    "has"
+   ],
+   "He’s got."
+  ],
+  [
+   "Ce lipsește? She’s ___. She’s got long hair. (înaltă)",
+   "tall",
+   [
+    "got",
+    "long",
+    "kind"
+   ],
+   "She’s tall."
+  ],
+  [
+   "Ce lipsește? My best friend is Dan. ___ got green eyes.",
+   "He’s",
+   [
+    "She’s",
+    "I’m",
+    "It’s"
+   ],
+   "Dan e băiat."
+  ],
+  [
+   "Ce lipsește? My best friend is Lily. ___ got red hair.",
+   "She’s",
+   [
+    "He’s",
+    "I’m",
+    "You’re"
+   ],
+   "Lily e fată."
+  ],
+  [
+   "Ce cuvânt descrie aspectul, nu firea?",
+   "tall",
+   [
+    "kind",
+    "funny",
+    "clever"
+   ],
+   "Tall arată cum arată cineva."
+  ],
+  [
+   "Ce cuvânt descrie firea, nu aspectul?",
+   "funny",
+   [
+    "tall",
+    "blonde",
+    "short"
+   ],
+   "Funny = amuzant."
+  ],
+  [
+   "Câte informații despre aspect sunt în: He’s tall. He’s got short black hair. He’s funny.?",
+   "trei: tall, short, black",
+   [
+    "una: tall",
+    "două: tall, funny",
+    "patru"
+   ],
+   "Funny e despre fire."
+  ],
+  [
+   "Ce cuvinte despre fire sunt în lecție?",
+   "kind, funny, clever",
+   [
+    "tall, short, long",
+    "black, brown, red",
+    "blue, green, brown"
+   ],
+   "Trei cuvinte despre fire."
+  ],
+  [
+   "Care propoziție descrie corect un băiat cu păr lung și roșcat?",
+   "He’s got long red hair.",
+   [
+    "He’s got red long hair.",
+    "She’s got long red hair.",
+    "He’s long red hair."
+   ],
+   "Long red hair."
+  ],
+  [
+   "Care propoziție descrie corect o fată cu ochi verzi?",
+   "She’s got green eyes.",
+   [
+    "He’s got green eyes.",
+    "She’s got eyes green.",
+    "She’s green eyes."
+   ],
+   "She’s got green eyes."
+  ],
+  [
+   "Mara: My friend is short. He’s got brown hair and blue eyes. He’s clever. Prietenul Marei e băiat sau fată?",
+   "băiat",
+   [
+    "fată",
+    "nu se poate ști",
+    "amândoi"
+   ],
+   "He’s = el."
+  ],
+  [
+   "Mara: My friend is short. He’s got brown hair and blue eyes. He’s clever. Cum e prietenul Marei?",
+   "isteț",
+   [
+    "amuzant",
+    "bun la suflet",
+    "înalt"
+   ],
+   "He’s clever."
+  ],
+  [
+   "Mara: My friend is short. He’s got brown hair and blue eyes. He’s clever. Ce păr are?",
+   "șaten",
+   [
+    "blond",
+    "negru",
+    "roșcat"
+   ],
+   "Brown hair."
+  ],
+  [
+   "Mara: My friend is short. He’s got brown hair and blue eyes. He’s clever. Ce ochi are?",
+   "albaștri",
+   [
+    "căprui",
+    "verzi",
+    "negri"
+   ],
+   "Blue eyes."
+  ]
+ ]
+}

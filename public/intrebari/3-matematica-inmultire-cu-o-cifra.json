@@ -1,0 +1,1837 @@
+{
+ "id": "3-matematica-inmultire-cu-o-cifra",
+ "titlu": "Înmulțirea unui număr de două sau trei cifre cu un număr de o cifră",
+ "clasa": 3,
+ "materie": "matematica",
+ "usor": [
+  [
+   "32 × 4 = ?",
+   "128",
+   [
+    "124",
+    "36",
+    "138"
+   ],
+   "30 × 4 = 120; 2 × 4 = 8.",
+   "✖️"
+  ],
+  [
+   "La înmulțirea în coloană începem cu…",
+   "unitățile",
+   [
+    "sutele",
+    "zecile",
+    "cifra cea mai mare"
+   ],
+   "Începem din dreapta.",
+   "👉"
+  ],
+  [
+   "23 × 3 = ?",
+   "69",
+   [
+    "66",
+    "26",
+    "96"
+   ],
+   "20 × 3 + 3 × 3.",
+   "✖️"
+  ],
+  [
+   "5 × 4 = 20. La 245 × 4, ce cifră scriem la unități?",
+   "0",
+   [
+    "2",
+    "20",
+    "5"
+   ],
+   "Scriem 0, ținem minte 2.",
+   "✏️"
+  ],
+  [
+   "Cifra ținută minte o adunăm…",
+   "după înmulțire",
+   [
+    "înainte de înmulțire",
+    "la sfârșit, la sute",
+    "niciodată"
+   ],
+   "Înmulțim, apoi adunăm ce am ținut minte.",
+   "🧠"
+  ],
+  [
+   "11 × 2 = ?",
+   "22",
+   [
+    "24",
+    "12",
+    "13"
+   ],
+   "Înmulțim fiecare cifră cu 2.",
+   "✖️"
+  ],
+  [
+   "44 × 3 = 40 × 3 + 4 × ?",
+   "3",
+   [
+    "4",
+    "44",
+    "2"
+   ],
+   "Desfacem 44 în 40 și 4; fiecare parte ori 3.",
+   "✂️"
+  ],
+  [
+   "80 × 5 + 4 × 5 = ?",
+   "420",
+   [
+    "89",
+    "4020",
+    "425"
+   ],
+   "400 + 20 = 420.",
+   "✂️"
+  ],
+  [
+   "55 × 4 = 50 × 4 + 5 × ?",
+   "4",
+   [
+    "5",
+    "55",
+    "3"
+   ],
+   "Desfacem 55 în 50 și 5; fiecare parte ori 4.",
+   "✂️"
+  ],
+  [
+   "50 × 3 + 9 × 3 = ?",
+   "177",
+   [
+    "57",
+    "187",
+    "1527"
+   ],
+   "150 + 27 = 177.",
+   "✂️"
+  ],
+  [
+   "431 × 2 = ?",
+   "862",
+   [
+    "864",
+    "852",
+    "872"
+   ],
+   "Înmulțim fiecare cifră cu 2.",
+   "✖️"
+  ],
+  [
+   "35 × 2 = 30 × 2 + 5 × ?",
+   "2",
+   [
+    "5",
+    "3",
+    "35"
+   ],
+   "Desfacem 35 în 30 și 5; fiecare parte ori 2.",
+   "✂️"
+  ],
+  [
+   "50 × 3 + 6 × 3 = ?",
+   "168",
+   [
+    "178",
+    "171",
+    "1518"
+   ],
+   "150 + 18 = 168.",
+   "✂️"
+  ],
+  [
+   "32 × 2 = 30 × 2 + 2 × ?",
+   "2",
+   [
+    "3",
+    "32",
+    "1"
+   ],
+   "Desfacem 32 în 30 și 2; fiecare parte ori 2.",
+   "✂️"
+  ],
+  [
+   "10 × 5 + 3 × 5 = ?",
+   "65",
+   [
+    "75",
+    "18",
+    "55"
+   ],
+   "50 + 15 = 65.",
+   "✂️"
+  ],
+  [
+   "22 × 2 = 20 × 2 + 2 × ?",
+   "2",
+   [
+    "22",
+    "3",
+    "1"
+   ],
+   "Desfacem 22 în 20 și 2; fiecare parte ori 2.",
+   "✂️"
+  ],
+  [
+   "40 × 4 + 3 × 4 = ?",
+   "172",
+   [
+    "102",
+    "176",
+    "1612"
+   ],
+   "160 + 12 = 172.",
+   "✂️"
+  ],
+  [
+   "33 × 3 = ?",
+   "99",
+   [
+    "109",
+    "102",
+    "89"
+   ],
+   "Înmulțim fiecare cifră cu 3.",
+   "✖️"
+  ],
+  [
+   "79 × 3 = 70 × 3 + 9 × ?",
+   "3",
+   [
+    "9",
+    "7",
+    "79"
+   ],
+   "Desfacem 79 în 70 și 9; fiecare parte ori 3.",
+   "✂️"
+  ],
+  [
+   "20 × 4 + 1 × 4 = ?",
+   "84",
+   [
+    "25",
+    "88",
+    "74"
+   ],
+   "80 + 4 = 84.",
+   "✂️"
+  ],
+  [
+   "32 × 2 = ?",
+   "64",
+   [
+    "74",
+    "54",
+    "34"
+   ],
+   "Înmulțim fiecare cifră cu 2.",
+   "✖️"
+  ],
+  [
+   "414 × 2 = ?",
+   "828",
+   [
+    "818",
+    "838",
+    "830"
+   ],
+   "Înmulțim fiecare cifră cu 2.",
+   "✖️"
+  ],
+  [
+   "39 × 2 = 30 × 2 + 9 × ?",
+   "2",
+   [
+    "9",
+    "3",
+    "39"
+   ],
+   "Desfacem 39 în 30 și 9; fiecare parte ori 2.",
+   "✂️"
+  ],
+  [
+   "20 × 3 + 4 × 3 = ?",
+   "72",
+   [
+    "92",
+    "75",
+    "82"
+   ],
+   "60 + 12 = 72.",
+   "✂️"
+  ],
+  [
+   "12 × 4 = ?",
+   "48",
+   [
+    "16",
+    "52",
+    "58"
+   ],
+   "Înmulțim fiecare cifră cu 4.",
+   "✖️"
+  ],
+  [
+   "103 × 2 = ?",
+   "206",
+   [
+    "216",
+    "196",
+    "208"
+   ],
+   "Înmulțim fiecare cifră cu 2.",
+   "✖️"
+  ],
+  [
+   "81 × 5 = 80 × 5 + 1 × ?",
+   "5",
+   [
+    "1",
+    "8",
+    "81"
+   ],
+   "Desfacem 81 în 80 și 1; fiecare parte ori 5.",
+   "✂️"
+  ],
+  [
+   "30 × 4 + 3 × 4 = ?",
+   "132",
+   [
+    "37",
+    "1212",
+    "162"
+   ],
+   "120 + 12 = 132.",
+   "✂️"
+  ],
+  [
+   "322 × 3 = ?",
+   "966",
+   [
+    "969",
+    "976",
+    "325"
+   ],
+   "Înmulțim fiecare cifră cu 3.",
+   "✖️"
+  ],
+  [
+   "82 × 3 = 80 × 3 + 2 × ?",
+   "3",
+   [
+    "2",
+    "8",
+    "82"
+   ],
+   "Desfacem 82 în 80 și 2; fiecare parte ori 3.",
+   "✂️"
+  ],
+  [
+   "80 × 3 + 7 × 3 = ?",
+   "261",
+   [
+    "264",
+    "251",
+    "90"
+   ],
+   "240 + 21 = 261.",
+   "✂️"
+  ],
+  [
+   "24 × 2 = ?",
+   "48",
+   [
+    "38",
+    "50",
+    "58"
+   ],
+   "Înmulțim fiecare cifră cu 2.",
+   "✖️"
+  ],
+  [
+   "223 × 2 = ?",
+   "446",
+   [
+    "225",
+    "436",
+    "448"
+   ],
+   "Înmulțim fiecare cifră cu 2.",
+   "✖️"
+  ],
+  [
+   "17 × 5 = 10 × 5 + 7 × ?",
+   "5",
+   [
+    "7",
+    "1",
+    "17"
+   ],
+   "Desfacem 17 în 10 și 7; fiecare parte ori 5.",
+   "✂️"
+  ],
+  [
+   "50 × 4 + 1 × 4 = ?",
+   "204",
+   [
+    "194",
+    "55",
+    "214"
+   ],
+   "200 + 4 = 204.",
+   "✂️"
+  ],
+  [
+   "121 × 2 = ?",
+   "242",
+   [
+    "252",
+    "232",
+    "123"
+   ],
+   "Înmulțim fiecare cifră cu 2.",
+   "✖️"
+  ],
+  [
+   "69 × 2 = 60 × 2 + 9 × ?",
+   "2",
+   [
+    "9",
+    "6",
+    "69"
+   ],
+   "Desfacem 69 în 60 și 9; fiecare parte ori 2.",
+   "✂️"
+  ],
+  [
+   "70 × 4 + 2 × 4 = ?",
+   "288",
+   [
+    "278",
+    "76",
+    "88"
+   ],
+   "280 + 8 = 288.",
+   "✂️"
+  ],
+  [
+   "43 × 5 = 40 × 5 + 3 × ?",
+   "5",
+   [
+    "3",
+    "4",
+    "43"
+   ],
+   "Desfacem 43 în 40 și 3; fiecare parte ori 5.",
+   "✂️"
+  ],
+  [
+   "30 × 4 + 7 × 4 = ?",
+   "148",
+   [
+    "108",
+    "41",
+    "152"
+   ],
+   "120 + 28 = 148.",
+   "✂️"
+  ],
+  [
+   "94 × 4 = 90 × 4 + 4 × ?",
+   "4",
+   [
+    "9",
+    "94",
+    "5"
+   ],
+   "Desfacem 94 în 90 și 4; fiecare parte ori 4.",
+   "✂️"
+  ],
+  [
+   "16 × 5 = 10 × 5 + 6 × ?",
+   "5",
+   [
+    "6",
+    "1",
+    "16"
+   ],
+   "Desfacem 16 în 10 și 6; fiecare parte ori 5.",
+   "✂️"
+  ],
+  [
+   "10 × 2 + 9 × 2 = ?",
+   "38",
+   [
+    "48",
+    "28",
+    "21"
+   ],
+   "20 + 18 = 38.",
+   "✂️"
+  ],
+  [
+   "13 × 3 = ?",
+   "39",
+   [
+    "16",
+    "42",
+    "29"
+   ],
+   "Înmulțim fiecare cifră cu 3.",
+   "✖️"
+  ],
+  [
+   "66 × 4 = 60 × 4 + 6 × ?",
+   "4",
+   [
+    "6",
+    "66",
+    "5"
+   ],
+   "Desfacem 66 în 60 și 6; fiecare parte ori 4.",
+   "✂️"
+  ],
+  [
+   "30 × 2 + 7 × 2 = ?",
+   "74",
+   [
+    "84",
+    "614",
+    "76"
+   ],
+   "60 + 14 = 74.",
+   "✂️"
+  ],
+  [
+   "21 × 2 = ?",
+   "42",
+   [
+    "32",
+    "52",
+    "23"
+   ],
+   "Înmulțim fiecare cifră cu 2.",
+   "✖️"
+  ],
+  [
+   "53 × 3 = 50 × 3 + 3 × ?",
+   "3",
+   [
+    "5",
+    "53",
+    "4"
+   ],
+   "Desfacem 53 în 50 și 3; fiecare parte ori 3.",
+   "✂️"
+  ],
+  [
+   "70 × 5 + 9 × 5 = ?",
+   "395",
+   [
+    "400",
+    "84",
+    "55"
+   ],
+   "350 + 45 = 395.",
+   "✂️"
+  ],
+  [
+   "32 × 3 = ?",
+   "96",
+   [
+    "99",
+    "35",
+    "106"
+   ],
+   "Înmulțim fiecare cifră cu 3.",
+   "✖️"
+  ],
+  [
+   "20 × 3 + 8 × 3 = ?",
+   "84",
+   [
+    "94",
+    "74",
+    "624"
+   ],
+   "60 + 24 = 84.",
+   "✂️"
+  ],
+  [
+   "32 × 5 = 30 × 5 + 2 × ?",
+   "5",
+   [
+    "2",
+    "3",
+    "32"
+   ],
+   "Desfacem 32 în 30 și 2; fiecare parte ori 5.",
+   "✂️"
+  ],
+  [
+   "30 × 4 + 5 × 4 = ?",
+   "140",
+   [
+    "39",
+    "20",
+    "144"
+   ],
+   "120 + 20 = 140.",
+   "✂️"
+  ],
+  [
+   "15 × 4 = 10 × 4 + 5 × ?",
+   "4",
+   [
+    "5",
+    "1",
+    "15"
+   ],
+   "Desfacem 15 în 10 și 5; fiecare parte ori 4.",
+   "✂️"
+  ],
+  [
+   "40 × 5 + 2 × 5 = ?",
+   "210",
+   [
+    "215",
+    "200",
+    "2010"
+   ],
+   "200 + 10 = 210.",
+   "✂️"
+  ],
+  [
+   "55 × 2 = 50 × 2 + 5 × ?",
+   "2",
+   [
+    "5",
+    "55",
+    "3"
+   ],
+   "Desfacem 55 în 50 și 5; fiecare parte ori 2.",
+   "✂️"
+  ]
+ ],
+ "normal": [
+  [
+   "213 × 3 = ?",
+   "639",
+   [
+    "636",
+    "216",
+    "939"
+   ],
+   "Fiecare cifră ori 3.",
+   "✖️"
+  ],
+  [
+   "108 × 6 = ?",
+   "648",
+   [
+    "608",
+    "114",
+    "6048"
+   ],
+   "8 × 6 = 48; scriem 8, ținem 4; 0 × 6 + 4 = 4; 1 × 6 = 6.",
+   "✖️"
+  ],
+  [
+   "🚌 5 autobuze a câte 45 de locuri. Câte locuri?",
+   "225",
+   [
+    "205",
+    "2025",
+    "50"
+   ],
+   "45 × 5 = 225.",
+   "🚌"
+  ],
+  [
+   "126 × 3 = ?",
+   "378",
+   [
+    "368",
+    "3618",
+    "129"
+   ],
+   "6 × 3 = 18: scriem 8, ținem 1.",
+   "✖️"
+  ],
+  [
+   "245 × 4 = ?",
+   "980",
+   [
+    "8160",
+    "960",
+    "249"
+   ],
+   "20, scriem 0 ținem 2; 16 + 2 = 18; 8 + 1 = 9.",
+   "✖️"
+  ],
+  [
+   "19 × 5 = ?",
+   "95",
+   [
+    "55",
+    "24",
+    "545"
+   ],
+   "9 × 5 = 45; 1 × 5 + 4 = 9.",
+   "✖️"
+  ],
+  [
+   "98 × 8 = ?",
+   "784",
+   [
+    "704",
+    "24",
+    "794"
+   ],
+   "Înmulțim de la unități; ce ținem minte adunăm după înmulțire.",
+   "✖️"
+  ],
+  [
+   "71 × 2 = ?",
+   "142",
+   [
+    "152",
+    "132",
+    "73"
+   ],
+   "Înmulțim de la unități; ce ținem minte adunăm după înmulțire.",
+   "✖️"
+  ],
+  [
+   "959 × 5 = ?",
+   "4795",
+   [
+    "4785",
+    "4805",
+    "964"
+   ],
+   "Înmulțim de la unități; ce ținem minte adunăm după înmulțire.",
+   "✖️"
+  ],
+  [
+   "📚 Pe 6 rafturi sunt câte 61 de cărți. Câte cărți în total?",
+   "366",
+   [
+    "66",
+    "356",
+    "67"
+   ],
+   "61 × 6 = 366."
+  ],
+  [
+   "📚 Pe 2 rafturi sunt câte 446 de cărți. Câte cărți în total?",
+   "892",
+   [
+    "894",
+    "448",
+    "882"
+   ],
+   "446 × 2 = 892."
+  ],
+  [
+   "72 × 2 = ?",
+   "144",
+   [
+    "154",
+    "146",
+    "74"
+   ],
+   "Înmulțim de la unități; ce ținem minte adunăm după înmulțire.",
+   "✖️"
+  ],
+  [
+   "24 × 7 = ?",
+   "168",
+   [
+    "48",
+    "188",
+    "31"
+   ],
+   "Înmulțim de la unități; ce ținem minte adunăm după înmulțire.",
+   "✖️"
+  ],
+  [
+   "342 × 6 = ?",
+   "2052",
+   [
+    "2062",
+    "2042",
+    "2058"
+   ],
+   "Înmulțim de la unități; ce ținem minte adunăm după înmulțire.",
+   "✖️"
+  ],
+  [
+   "🧃 Un magazin primește 6 baxuri a câte 57 de sucuri. Câte sucuri?",
+   "342",
+   [
+    "352",
+    "332",
+    "348"
+   ],
+   "57 × 6 = 342."
+  ],
+  [
+   "🚌 3 autobuze au câte 454 de locuri. Câte locuri în total?",
+   "1362",
+   [
+    "1352",
+    "1372",
+    "252"
+   ],
+   "454 × 3 = 1362."
+  ],
+  [
+   "29 × 4 = ?",
+   "116",
+   [
+    "106",
+    "126",
+    "86"
+   ],
+   "Înmulțim de la unități; ce ținem minte adunăm după înmulțire.",
+   "✖️"
+  ],
+  [
+   "206 × 2 = ?",
+   "412",
+   [
+    "422",
+    "4012",
+    "402"
+   ],
+   "Înmulțim de la unități; ce ținem minte adunăm după înmulțire.",
+   "✖️"
+  ],
+  [
+   "786 × 4 = ?",
+   "3144",
+   [
+    "3148",
+    "3134",
+    "790"
+   ],
+   "Înmulțim de la unități; ce ținem minte adunăm după înmulțire.",
+   "✖️"
+  ],
+  [
+   "75 × 8 = ?",
+   "600",
+   [
+    "83",
+    "590",
+    "5640"
+   ],
+   "Înmulțim de la unități; ce ținem minte adunăm după înmulțire.",
+   "✖️"
+  ],
+  [
+   "13 × 5 = ?",
+   "65",
+   [
+    "5",
+    "55",
+    "70"
+   ],
+   "Înmulțim de la unități; ce ținem minte adunăm după înmulțire.",
+   "✖️"
+  ],
+  [
+   "192 × 5 = ?",
+   "960",
+   [
+    "970",
+    "197",
+    "950"
+   ],
+   "Înmulțim de la unități; ce ținem minte adunăm după înmulțire.",
+   "✖️"
+  ],
+  [
+   "869 × 6 = ?",
+   "5214",
+   [
+    "5204",
+    "875",
+    "864"
+   ],
+   "Înmulțim de la unități; ce ținem minte adunăm după înmulțire.",
+   "✖️"
+  ],
+  [
+   "📚 Pe 2 rafturi sunt câte 99 de cărți. Câte cărți în total?",
+   "198",
+   [
+    "1818",
+    "108",
+    "101"
+   ],
+   "99 × 2 = 198."
+  ],
+  [
+   "🚌 9 autobuze au câte 198 de locuri. Câte locuri în total?",
+   "1782",
+   [
+    "142",
+    "912",
+    "1772"
+   ],
+   "198 × 9 = 1782."
+  ],
+  [
+   "17 × 3 = ?",
+   "51",
+   [
+    "321",
+    "61",
+    "91"
+   ],
+   "Înmulțim de la unități; ce ținem minte adunăm după înmulțire.",
+   "✖️"
+  ],
+  [
+   "97 × 2 = ?",
+   "194",
+   [
+    "104",
+    "84",
+    "204"
+   ],
+   "Înmulțim de la unități; ce ținem minte adunăm după înmulțire.",
+   "✖️"
+  ],
+  [
+   "451 × 4 = ?",
+   "1804",
+   [
+    "604",
+    "1404",
+    "1794"
+   ],
+   "Înmulțim de la unități; ce ținem minte adunăm după înmulțire.",
+   "✖️"
+  ],
+  [
+   "173 × 7 = ?",
+   "1211",
+   [
+    "1201",
+    "1218",
+    "180"
+   ],
+   "Înmulțim de la unități; ce ținem minte adunăm după înmulțire.",
+   "✖️"
+  ],
+  [
+   "📚 Pe 8 rafturi sunt câte 52 de cărți. Câte cărți în total?",
+   "416",
+   [
+    "486",
+    "406",
+    "6"
+   ],
+   "52 × 8 = 416."
+  ],
+  [
+   "🍎 2 lăzi au câte 358 de mere. Câte mere în total?",
+   "716",
+   [
+    "360",
+    "726",
+    "826"
+   ],
+   "358 × 2 = 716."
+  ],
+  [
+   "55 × 5 = ?",
+   "275",
+   [
+    "255",
+    "280",
+    "265"
+   ],
+   "Înmulțim de la unități; ce ținem minte adunăm după înmulțire.",
+   "✖️"
+  ],
+  [
+   "45 × 9 = ?",
+   "405",
+   [
+    "54",
+    "65",
+    "414"
+   ],
+   "Înmulțim de la unități; ce ținem minte adunăm după înmulțire.",
+   "✖️"
+  ],
+  [
+   "107 × 2 = ?",
+   "214",
+   [
+    "109",
+    "204",
+    "216"
+   ],
+   "Înmulțim de la unități; ce ținem minte adunăm după înmulțire.",
+   "✖️"
+  ],
+  [
+   "🍎 8 lăzi au câte 53 de mere. Câte mere în total?",
+   "424",
+   [
+    "434",
+    "4",
+    "464"
+   ],
+   "53 × 8 = 424."
+  ],
+  [
+   "🧃 Un magazin primește 3 baxuri a câte 156 de sucuri. Câte sucuri?",
+   "468",
+   [
+    "458",
+    "471",
+    "478"
+   ],
+   "156 × 3 = 468."
+  ],
+  [
+   "39 × 4 = ?",
+   "156",
+   [
+    "166",
+    "160",
+    "146"
+   ],
+   "Înmulțim de la unități; ce ținem minte adunăm după înmulțire.",
+   "✖️"
+  ],
+  [
+   "28 × 2 = ?",
+   "56",
+   [
+    "66",
+    "416",
+    "30"
+   ],
+   "Înmulțim de la unități; ce ținem minte adunăm după înmulțire.",
+   "✖️"
+  ],
+  [
+   "389 × 3 = ?",
+   "1167",
+   [
+    "1157",
+    "1170",
+    "947"
+   ],
+   "Înmulțim de la unități; ce ținem minte adunăm după înmulțire.",
+   "✖️"
+  ],
+  [
+   "186 × 9 = ?",
+   "1674",
+   [
+    "1683",
+    "1684",
+    "274"
+   ],
+   "Înmulțim de la unități; ce ținem minte adunăm după înmulțire.",
+   "✖️"
+  ],
+  [
+   "🚌 7 autobuze au câte 82 de locuri. Câte locuri în total?",
+   "574",
+   [
+    "534",
+    "64",
+    "5614"
+   ],
+   "82 × 7 = 574."
+  ],
+  [
+   "🧃 Un magazin primește 9 baxuri a câte 398 de sucuri. Câte sucuri?",
+   "3582",
+   [
+    "3592",
+    "3591",
+    "712"
+   ],
+   "398 × 9 = 3582."
+  ],
+  [
+   "43 × 8 = ?",
+   "344",
+   [
+    "24",
+    "51",
+    "3224"
+   ],
+   "Înmulțim de la unități; ce ținem minte adunăm după înmulțire.",
+   "✖️"
+  ],
+  [
+   "64 × 4 = ?",
+   "256",
+   [
+    "246",
+    "260",
+    "266"
+   ],
+   "Înmulțim de la unități; ce ținem minte adunăm după înmulțire.",
+   "✖️"
+  ],
+  [
+   "266 × 3 = ?",
+   "798",
+   [
+    "688",
+    "918",
+    "808"
+   ],
+   "Înmulțim de la unități; ce ținem minte adunăm după înmulțire.",
+   "✖️"
+  ],
+  [
+   "794 × 9 = ?",
+   "7146",
+   [
+    "7156",
+    "7155",
+    "6586"
+   ],
+   "Înmulțim de la unități; ce ținem minte adunăm după înmulțire.",
+   "✖️"
+  ],
+  [
+   "📚 Pe 5 rafturi sunt câte 399 de cărți. Câte cărți în total?",
+   "1995",
+   [
+    "1555",
+    "2000",
+    "555"
+   ],
+   "399 × 5 = 1995."
+  ],
+  [
+   "67 × 2 = ?",
+   "134",
+   [
+    "144",
+    "1214",
+    "124"
+   ],
+   "Înmulțim de la unități; ce ținem minte adunăm după înmulțire.",
+   "✖️"
+  ],
+  [
+   "91 × 4 = ?",
+   "364",
+   [
+    "95",
+    "64",
+    "354"
+   ],
+   "Înmulțim de la unități; ce ținem minte adunăm după înmulțire.",
+   "✖️"
+  ],
+  [
+   "462 × 5 = ?",
+   "2310",
+   [
+    "2315",
+    "2300",
+    "2320"
+   ],
+   "Înmulțim de la unități; ce ținem minte adunăm după înmulțire.",
+   "✖️"
+  ],
+  [
+   "496 × 5 = ?",
+   "2480",
+   [
+    "2470",
+    "2490",
+    "501"
+   ],
+   "Înmulțim de la unități; ce ținem minte adunăm după înmulțire.",
+   "✖️"
+  ],
+  [
+   "🚌 2 autobuze au câte 44 de locuri. Câte locuri în total?",
+   "88",
+   [
+    "46",
+    "90",
+    "78"
+   ],
+   "44 × 2 = 88."
+  ],
+  [
+   "🧃 Un magazin primește 5 baxuri a câte 452 de sucuri. Câte sucuri?",
+   "2260",
+   [
+    "2265",
+    "457",
+    "2270"
+   ],
+   "452 × 5 = 2260."
+  ],
+  [
+   "99 × 7 = ?",
+   "693",
+   [
+    "703",
+    "106",
+    "6363"
+   ],
+   "Înmulțim de la unități; ce ținem minte adunăm după înmulțire.",
+   "✖️"
+  ],
+  [
+   "43 × 5 = ?",
+   "215",
+   [
+    "5",
+    "225",
+    "205"
+   ],
+   "Înmulțim de la unități; ce ținem minte adunăm după înmulțire.",
+   "✖️"
+  ],
+  [
+   "449 × 5 = ?",
+   "2245",
+   [
+    "454",
+    "2255",
+    "2250"
+   ],
+   "Înmulțim de la unități; ce ținem minte adunăm după înmulțire.",
+   "✖️"
+  ]
+ ],
+ "greu": [
+  [
+   "📚 3 rafturi cu câte 124 de cărți. Câte cărți?",
+   "372",
+   [
+    "127",
+    "362",
+    "3612"
+   ],
+   "124 × 3 = 372.",
+   "📚"
+  ],
+  [
+   "125 × 6 = ?",
+   "750",
+   [
+    "720",
+    "131",
+    "6120"
+   ],
+   "5 × 6 = 30: 0, ținem 3; 2 × 6 + 3 = 15: 5, ținem 1; 1 × 6 + 1 = 7.",
+   "✖️"
+  ],
+  [
+   "Care adunare repetată verifică 124 × 3 = 372?",
+   "124 + 124 + 124",
+   [
+    "124 + 3",
+    "372 + 124 + 124",
+    "124 + 124"
+   ],
+   "De 3 ori câte 124.",
+   "✔️"
+  ],
+  [
+   "Care adunare repetată verifică 215 × 4 = 860?",
+   "215 + 215 + 215 + 215",
+   [
+    "215 + 4",
+    "215 + 215 + 215",
+    "860 + 215"
+   ],
+   "De 4 ori câte 215.",
+   "✔️"
+  ],
+  [
+   "Ana a calculat 47 × 3 = 1221. Ce greșeală a făcut?",
+   "a scris 12 și 21 unul lângă altul",
+   [
+    "a înmulțit corect",
+    "a adunat 47 + 3",
+    "a uitat să înmulțească zecile"
+   ],
+   "Corect: 7 × 3 = 21 (scriem 1, ținem 2); 4 × 3 + 2 = 14; 141.",
+   "🧐"
+  ],
+  [
+   "496 × 4 = ?",
+   "1984",
+   [
+    "1844",
+    "500",
+    "1988"
+   ],
+   "Înmulțim de la unități; ce ținem minte adunăm după înmulțire.",
+   "✖️"
+  ],
+  [
+   "1813 × 3 = ?",
+   "5439",
+   [
+    "9439",
+    "1816",
+    "5449"
+   ],
+   "Înmulțim de la unități; ce ținem minte adunăm după înmulțire.",
+   "✖️"
+  ],
+  [
+   "🧃 Un magazin primește 7 baxuri a câte 888 de sucuri. Câte sucuri?",
+   "6216",
+   [
+    "6223",
+    "5116",
+    "6226"
+   ],
+   "888 × 7 = 6216."
+  ],
+  [
+   "Ai 1393 de lei și cumperi 5 jucării a câte 275 de lei. Câți lei îți rămân?",
+   "18",
+   [
+    "1375",
+    "1118",
+    "28"
+   ],
+   "275 × 5 = 1375; 1393 − 1375 = 18.",
+   "🛒"
+  ],
+  [
+   "Luni s-au vândut 5 cutii a câte 47 de ouă, marți 6 cutii. Câte ouă în total?",
+   "517",
+   [
+    "235",
+    "282",
+    "58"
+   ],
+   "47 × 5 + 47 × 6 = 517.",
+   "🥚"
+  ],
+  [
+   "Radu a calculat 42 × 7 = 84. Ce a uitat?",
+   "să adune ce a ținut minte",
+   [
+    "să înceapă de la sute",
+    "să scrie un zero la sfârșit",
+    "să adune factorii"
+   ],
+   "Corect: 42 × 7 = 294.",
+   "🧐"
+  ],
+  [
+   "Cam cât face 778 × 3? (rotunjim 778 la sute)",
+   "2400",
+   [
+    "2700",
+    "2100",
+    "3400"
+   ],
+   "778 ≈ 800; ori 3.",
+   "🔮"
+  ],
+  [
+   "471 × 4 = ?",
+   "1884",
+   [
+    "684",
+    "1888",
+    "1874"
+   ],
+   "Înmulțim de la unități; ce ținem minte adunăm după înmulțire.",
+   "✖️"
+  ],
+  [
+   "🚌 9 autobuze au câte 452 de locuri. Câte locuri în total?",
+   "4068",
+   [
+    "4058",
+    "3248",
+    "4078"
+   ],
+   "452 × 9 = 4068."
+  ],
+  [
+   "Ai 409 lei și cumperi 2 jucării a câte 185 de lei. Câți lei îți rămân?",
+   "39",
+   [
+    "370",
+    "224",
+    "49"
+   ],
+   "185 × 2 = 370; 409 − 370 = 39.",
+   "🛒"
+  ],
+  [
+   "Luni s-au vândut 2 cutii a câte 38 de ouă, marți 8 cutii. Câte ouă în total?",
+   "380",
+   [
+    "76",
+    "304",
+    "48"
+   ],
+   "38 × 2 + 38 × 8 = 380.",
+   "🥚"
+  ],
+  [
+   "Radu a calculat 12 × 7 = 74. Ce a uitat?",
+   "să adune ce a ținut minte",
+   [
+    "să înceapă de la sute",
+    "să scrie un zero la sfârșit",
+    "să adune factorii"
+   ],
+   "Corect: 12 × 7 = 84.",
+   "🧐"
+  ],
+  [
+   "Cam cât face 521 × 3? (rotunjim 521 la sute)",
+   "1500",
+   [
+    "1800",
+    "1200",
+    "2500"
+   ],
+   "521 ≈ 500; ori 3.",
+   "🔮"
+  ],
+  [
+   "734 × 4 = ?",
+   "2936",
+   [
+    "2266",
+    "738",
+    "2946"
+   ],
+   "Înmulțim de la unități; ce ținem minte adunăm după înmulțire.",
+   "✖️"
+  ],
+  [
+   "1994 × 4 = ?",
+   "7976",
+   [
+    "7980",
+    "4666",
+    "7966"
+   ],
+   "Înmulțim de la unități; ce ținem minte adunăm după înmulțire.",
+   "✖️"
+  ],
+  [
+   "🍎 6 lăzi au câte 726 de mere. Câte mere în total?",
+   "4356",
+   [
+    "4366",
+    "4806",
+    "226"
+   ],
+   "726 × 6 = 4356."
+  ],
+  [
+   "Ai 2802 lei și cumperi 9 jucării a câte 307 lei. Câți lei îți rămân?",
+   "39",
+   [
+    "2763",
+    "2495",
+    "49"
+   ],
+   "307 × 9 = 2763; 2802 − 2763 = 39.",
+   "🛒"
+  ],
+  [
+   "Luni s-au vândut 8 cutii a câte 53 de ouă, marți 7 cutii. Câte ouă în total?",
+   "795",
+   [
+    "424",
+    "371",
+    "68"
+   ],
+   "53 × 8 + 53 × 7 = 795.",
+   "🥚"
+  ],
+  [
+   "Radu a calculat 81 × 9 = 29. Ce a uitat?",
+   "să adune ce a ținut minte",
+   [
+    "să înceapă de la sute",
+    "să scrie un zero la sfârșit",
+    "să adune factorii"
+   ],
+   "Corect: 81 × 9 = 729.",
+   "🧐"
+  ],
+  [
+   "Cam cât face 692 × 2? (rotunjim 692 la sute)",
+   "1400",
+   [
+    "1600",
+    "1200",
+    "2400"
+   ],
+   "692 ≈ 700; ori 2.",
+   "🔮"
+  ],
+  [
+   "646 × 6 = ?",
+   "3876",
+   [
+    "3882",
+    "3866",
+    "646"
+   ],
+   "Înmulțim de la unități; ce ținem minte adunăm după înmulțire.",
+   "✖️"
+  ],
+  [
+   "1418 × 4 = ?",
+   "5672",
+   [
+    "5662",
+    "5682",
+    "1422"
+   ],
+   "Înmulțim de la unități; ce ținem minte adunăm după înmulțire.",
+   "✖️"
+  ],
+  [
+   "🚌 8 autobuze au câte 723 de locuri. Câte locuri în total?",
+   "5784",
+   [
+    "664",
+    "5424",
+    "731"
+   ],
+   "723 × 8 = 5784."
+  ],
+  [
+   "Ai 1322 de lei și cumperi 5 jucării a câte 255 de lei. Câți lei îți rămân?",
+   "47",
+   [
+    "1275",
+    "1067",
+    "57"
+   ],
+   "255 × 5 = 1275; 1322 − 1275 = 47.",
+   "🛒"
+  ],
+  [
+   "Luni s-au vândut 3 cutii a câte 45 de ouă, marți 9 cutii. Câte ouă în total?",
+   "540",
+   [
+    "135",
+    "405",
+    "57"
+   ],
+   "45 × 3 + 45 × 9 = 540.",
+   "🥚"
+  ],
+  [
+   "Radu a calculat 20 × 8 = 60. Ce a uitat?",
+   "să adune ce a ținut minte",
+   [
+    "să înceapă de la sute",
+    "să scrie un zero la sfârșit",
+    "să adune factorii"
+   ],
+   "Corect: 20 × 8 = 160.",
+   "🧐"
+  ],
+  [
+   "Cam cât face 387 × 3? (rotunjim 387 la sute)",
+   "1200",
+   [
+    "1500",
+    "900",
+    "2200"
+   ],
+   "387 ≈ 400; ori 3.",
+   "🔮"
+  ],
+  [
+   "692 × 3 = ?",
+   "2076",
+   [
+    "2066",
+    "2079",
+    "2086"
+   ],
+   "Înmulțim de la unități; ce ținem minte adunăm după înmulțire.",
+   "✖️"
+  ],
+  [
+   "🧃 Un magazin primește 9 baxuri a câte 142 de sucuri. Câte sucuri?",
+   "1278",
+   [
+    "1288",
+    "1268",
+    "658"
+   ],
+   "142 × 9 = 1278."
+  ],
+  [
+   "Ai 418 lei și cumperi 2 jucării a câte 175 de lei. Câți lei îți rămân?",
+   "68",
+   [
+    "350",
+    "243",
+    "78"
+   ],
+   "175 × 2 = 350; 418 − 350 = 68.",
+   "🛒"
+  ],
+  [
+   "Luni s-au vândut 9 cutii a câte 24 de ouă, marți 3 cutii. Câte ouă în total?",
+   "288",
+   [
+    "216",
+    "72",
+    "36"
+   ],
+   "24 × 9 + 24 × 3 = 288.",
+   "🥚"
+  ],
+  [
+   "Radu a calculat 63 × 6 = 68. Ce a uitat?",
+   "să adune ce a ținut minte",
+   [
+    "să înceapă de la sute",
+    "să scrie un zero la sfârșit",
+    "să adune factorii"
+   ],
+   "Corect: 63 × 6 = 378.",
+   "🧐"
+  ],
+  [
+   "Cam cât face 806 × 7? (rotunjim 806 la sute)",
+   "5600",
+   [
+    "6300",
+    "4900",
+    "6600"
+   ],
+   "806 ≈ 800; ori 7.",
+   "🔮"
+  ],
+  [
+   "519 × 3 = ?",
+   "1557",
+   [
+    "537",
+    "1567",
+    "1547"
+   ],
+   "Înmulțim de la unități; ce ținem minte adunăm după înmulțire.",
+   "✖️"
+  ],
+  [
+   "1186 × 4 = ?",
+   "4744",
+   [
+    "4604",
+    "4424",
+    "4748"
+   ],
+   "Înmulțim de la unități; ce ținem minte adunăm după înmulțire.",
+   "✖️"
+  ],
+  [
+   "🧃 Un magazin primește 3 baxuri a câte 179 de sucuri. Câte sucuri?",
+   "537",
+   [
+    "182",
+    "547",
+    "317"
+   ],
+   "179 × 3 = 537."
+  ],
+  [
+   "Ai 2048 de lei și cumperi 4 jucării a câte 499 de lei. Câți lei îți rămân?",
+   "52",
+   [
+    "1996",
+    "1549",
+    "62"
+   ],
+   "499 × 4 = 1996; 2048 − 1996 = 52.",
+   "🛒"
+  ],
+  [
+   "Luni s-au vândut 2 cutii a câte 33 de ouă, marți 5 cutii. Câte ouă în total?",
+   "231",
+   [
+    "66",
+    "165",
+    "40"
+   ],
+   "33 × 2 + 33 × 5 = 231.",
+   "🥚"
+  ],
+  [
+   "Radu a calculat 14 × 6 = 64. Ce a uitat?",
+   "să adune ce a ținut minte",
+   [
+    "să înceapă de la sute",
+    "să scrie un zero la sfârșit",
+    "să adune factorii"
+   ],
+   "Corect: 14 × 6 = 84.",
+   "🧐"
+  ],
+  [
+   "Cam cât face 133 × 9? (rotunjim 133 la sute)",
+   "900",
+   [
+    "1800",
+    "2700",
+    "9000"
+   ],
+   "133 ≈ 100; ori 9.",
+   "🔮"
+  ],
+  [
+   "268 × 7 = ?",
+   "1876",
+   [
+    "1276",
+    "426",
+    "275"
+   ],
+   "Înmulțim de la unități; ce ținem minte adunăm după înmulțire.",
+   "✖️"
+  ],
+  [
+   "2082 × 2 = ?",
+   "4164",
+   [
+    "2084",
+    "4264",
+    "4166"
+   ],
+   "Înmulțim de la unități; ce ținem minte adunăm după înmulțire.",
+   "✖️"
+  ],
+  [
+   "🚌 6 autobuze au câte 402 locuri. Câte locuri în total?",
+   "2412",
+   [
+    "408",
+    "2402",
+    "402"
+   ],
+   "402 × 6 = 2412."
+  ],
+  [
+   "Ai 455 de lei și cumperi 2 jucării a câte 181 de lei. Câți lei îți rămân?",
+   "93",
+   [
+    "362",
+    "274",
+    "103"
+   ],
+   "181 × 2 = 362; 455 − 362 = 93.",
+   "🛒"
+  ],
+  [
+   "Radu a calculat 92 × 7 = 34. Ce a uitat?",
+   "să adune ce a ținut minte",
+   [
+    "să înceapă de la sute",
+    "să scrie un zero la sfârșit",
+    "să adune factorii"
+   ],
+   "Corect: 92 × 7 = 644.",
+   "🧐"
+  ],
+  [
+   "Cam cât face 840 × 7? (rotunjim 840 la sute)",
+   "5600",
+   [
+    "6300",
+    "4900",
+    "6600"
+   ],
+   "840 ≈ 800; ori 7.",
+   "🔮"
+  ],
+  [
+   "258 × 4 = ?",
+   "1032",
+   [
+    "622",
+    "1036",
+    "1042"
+   ],
+   "Înmulțim de la unități; ce ținem minte adunăm după înmulțire.",
+   "✖️"
+  ],
+  [
+   "🧃 Un magazin primește 9 baxuri a câte 701 sucuri. Câte sucuri?",
+   "6309",
+   [
+    "6319",
+    "710",
+    "309"
+   ],
+   "701 × 9 = 6309."
+  ],
+  [
+   "Ai 1009 lei și cumperi 7 jucării a câte 130 de lei. Câți lei îți rămân?",
+   "99",
+   [
+    "910",
+    "879",
+    "109"
+   ],
+   "130 × 7 = 910; 1009 − 910 = 99.",
+   "🛒"
+  ],
+  [
+   "Luni s-au vândut 3 cutii a câte 50 de ouă, marți 6 cutii. Câte ouă în total?",
+   "450",
+   [
+    "150",
+    "300",
+    "59"
+   ],
+   "50 × 3 + 50 × 6 = 450.",
+   "🥚"
+  ],
+  [
+   "Radu a calculat 60 × 6 = 60. Ce a uitat?",
+   "să adune ce a ținut minte",
+   [
+    "să înceapă de la sute",
+    "să scrie un zero la sfârșit",
+    "să adune factorii"
+   ],
+   "Corect: 60 × 6 = 360.",
+   "🧐"
+  ]
+ ]
+}

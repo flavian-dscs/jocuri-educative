@@ -1,0 +1,1777 @@
+{
+ "id": "2-limba-moderna-cine-are",
+ "titlu": "Cine are…? Ce ai în mână? Întrebăm și răspundem",
+ "clasa": 2,
+ "materie": "limba-moderna",
+ "usor": [
+  [
+   "Ce înseamnă „I have got a pencil”?",
+   "Am un creion.",
+   [
+    "Vreau un creion.",
+    "Tom are un creion.",
+    "Dă-mi un creion."
+   ],
+   "I have got = eu am.",
+   "✏️"
+  ],
+  [
+   "Ce înseamnă „I have got a book”?",
+   "Am o carte.",
+   [
+    "Citesc o carte.",
+    "Vreau o carte.",
+    "Ana are o carte."
+   ],
+   "I have got a book.",
+   "📖"
+  ],
+  [
+   "Ce înseamnă „I have got a ruler”?",
+   "Am o riglă.",
+   [
+    "Vreau o riglă.",
+    "Am un creion.",
+    "Tom are o riglă."
+   ],
+   "Ruler = riglă.",
+   "📏"
+  ],
+  [
+   "Ce înseamnă „Who has got a ball?”?",
+   "Cine are o minge?",
+   [
+    "Unde e mingea?",
+    "Ce ai în mână?",
+    "A cui e mingea?"
+   ],
+   "Who = cine.",
+   "⚽"
+  ],
+  [
+   "Ce înseamnă „What have you got in your hand?”?",
+   "Ce ai în mână?",
+   [
+    "Cine are o minge?",
+    "Unde e mâna?",
+    "Ce vrei în mână?"
+   ],
+   "What = ce; hand = mână.",
+   "✋"
+  ],
+  [
+   "Ce înseamnă „key”?",
+   "cheie",
+   [
+    "riglă",
+    "minge",
+    "carte"
+   ],
+   "Key = cheie.",
+   "🔑"
+  ],
+  [
+   "Ce înseamnă „hand”?",
+   "mână",
+   [
+    "picior",
+    "cap",
+    "ochi"
+   ],
+   "Hand = mână.",
+   "✋"
+  ],
+  [
+   "Ce înseamnă „ruler”?",
+   "riglă",
+   [
+    "creion",
+    "gumă",
+    "penar"
+   ],
+   "Ruler = riglă.",
+   "📏"
+  ],
+  [
+   "Ce înseamnă „doll”?",
+   "păpușă",
+   [
+    "minge",
+    "pisică",
+    "cheie"
+   ],
+   "Doll = păpușă.",
+   "🪆"
+  ],
+  [
+   "Ce înseamnă „ball”?",
+   "minge",
+   [
+    "păpușă",
+    "cheie",
+    "carte"
+   ],
+   "Ball = minge.",
+   "⚽"
+  ],
+  [
+   "Cum spui „cheie”?",
+   "key",
+   [
+    "kite",
+    "ball",
+    "doll"
+   ],
+   "Cheie = key.",
+   "🔑"
+  ],
+  [
+   "Cum spui „riglă”?",
+   "ruler",
+   [
+    "rubber",
+    "pencil",
+    "book"
+   ],
+   "Riglă = ruler.",
+   "📏"
+  ],
+  [
+   "Cum spui „mână”?",
+   "hand",
+   [
+    "head",
+    "leg",
+    "foot"
+   ],
+   "Mână = hand.",
+   "✋"
+  ],
+  [
+   "Ai o riglă. „I have got a…”",
+   "ruler",
+   [
+    "book",
+    "pencil",
+    "ball"
+   ],
+   "Riglă = ruler.",
+   "📏"
+  ],
+  [
+   "Ai o carte. „I have got a…”",
+   "book",
+   [
+    "ball",
+    "key",
+    "doll"
+   ],
+   "Carte = book.",
+   "📖"
+  ],
+  [
+   "Ai o cheie. „I have got a…”",
+   "key",
+   [
+    "pencil",
+    "ruler",
+    "doll"
+   ],
+   "Cheie = key.",
+   "🔑"
+  ],
+  [
+   "Ai o minge. „I have got a…”",
+   "ball",
+   [
+    "doll",
+    "book",
+    "key"
+   ],
+   "Minge = ball.",
+   "⚽"
+  ],
+  [
+   "Ai o păpușă. „I have got a…”",
+   "doll",
+   [
+    "ball",
+    "ruler",
+    "book"
+   ],
+   "Păpușă = doll.",
+   "🪆"
+  ],
+  [
+   "Despre mine spun…",
+   "I have got",
+   [
+    "Tom has got",
+    "She has got",
+    "He has got"
+   ],
+   "Eu: I have got.",
+   "🙋"
+  ],
+  [
+   "Despre Tom spun…",
+   "Tom has got",
+   [
+    "Tom have got",
+    "I have got",
+    "Tom got has"
+   ],
+   "Despre altcineva: has got.",
+   "👦"
+  ],
+  [
+   "Despre Ana spun…",
+   "Ana has got",
+   [
+    "Ana have got",
+    "I have got",
+    "Ana got have"
+   ],
+   "Despre altcineva: has got.",
+   "👧"
+  ],
+  [
+   "Ce cuvânt lipsește? „I ___ got a ruler.”",
+   "have",
+   [
+    "has",
+    "is",
+    "am"
+   ],
+   "Eu: I have got.",
+   "📏"
+  ],
+  [
+   "Ce cuvânt lipsește? „Tom ___ got a key.”",
+   "has",
+   [
+    "have",
+    "is",
+    "am"
+   ],
+   "Despre Tom: has got.",
+   "🔑"
+  ],
+  [
+   "Ce cuvânt lipsește? „Ana ___ got a doll.”",
+   "has",
+   [
+    "have",
+    "is",
+    "are"
+   ],
+   "Despre Ana: has got.",
+   "🪆"
+  ],
+  [
+   "Ce cuvânt lipsește? „I have ___ a pencil.”",
+   "got",
+   [
+    "has",
+    "have",
+    "is"
+   ],
+   "I have got a pencil.",
+   "✏️"
+  ],
+  [
+   "„Who has got a ball?” Tu ai mingea. Ce răspunzi?",
+   "I have!",
+   [
+    "Tom has!",
+    "Thank you!",
+    "Hello!"
+   ],
+   "I have! = eu am!",
+   "⚽"
+  ],
+  [
+   "Ce înseamnă „I have!”?",
+   "Eu am!",
+   [
+    "Eu vreau!",
+    "Tu ai!",
+    "El are!"
+   ],
+   "I have! = eu am!",
+   "🙋"
+  ],
+  [
+   "„Tom has got a ball” înseamnă…",
+   "Tom are o minge.",
+   [
+    "Tom vrea o minge.",
+    "Eu am o minge.",
+    "Tom aruncă mingea."
+   ],
+   "Has got = are.",
+   "⚽"
+  ],
+  [
+   "„Ana has got a doll” înseamnă…",
+   "Ana are o păpușă.",
+   [
+    "Ana vrea o păpușă.",
+    "Eu am o păpușă.",
+    "Ana e o păpușă."
+   ],
+   "Has got = are.",
+   "🪆"
+  ],
+  [
+   "„I have got a key” înseamnă că eu am o cheie.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "I have got = eu am.",
+   "🔑"
+  ],
+  [
+   "„Tom has got a ball” înseamnă că eu am o minge.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Tom are o minge, nu eu.",
+   "⚽"
+  ],
+  [
+   "„Who” înseamnă „cine”.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Who has got…? = cine are…?",
+   "❓"
+  ],
+  [
+   "„What” înseamnă „cine”.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "What = ce; who = cine.",
+   "❓"
+  ],
+  [
+   "Ce înseamnă „Who”?",
+   "cine",
+   [
+    "ce",
+    "unde",
+    "când"
+   ],
+   "Who = cine.",
+   "❓"
+  ],
+  [
+   "Ce înseamnă „What”?",
+   "ce",
+   [
+    "cine",
+    "unde",
+    "cum"
+   ],
+   "What = ce.",
+   "❓"
+  ],
+  [
+   "Cum întrebi „Cine are o minge?”",
+   "Who has got a ball?",
+   [
+    "What has got a ball?",
+    "Where is the ball?",
+    "I have got a ball."
+   ],
+   "Who = cine.",
+   "⚽"
+  ],
+  [
+   "Cum întrebi „Ce ai în mână?”",
+   "What have you got in your hand?",
+   [
+    "Who has got a hand?",
+    "Where is your hand?",
+    "I have got a hand."
+   ],
+   "What = ce.",
+   "✋"
+  ],
+  [
+   "Feni are o cheie în mână. Ce spune Feni?",
+   "I have got a key!",
+   [
+    "I have got a ball!",
+    "Tom has got a key!",
+    "Who has got a key?"
+   ],
+   "Feni vorbește despre el: I have got.",
+   "🔑"
+  ],
+  [
+   "Ai un creion și o riglă. Ce spui?",
+   "I have got a pencil and a ruler.",
+   [
+    "I have got a pencil and a book.",
+    "Tom has got a pencil and a ruler.",
+    "I have got a ruler and a ball."
+   ],
+   "Pencil = creion; ruler = riglă.",
+   "✏️"
+  ],
+  [
+   "Ce înseamnă „and”?",
+   "și",
+   [
+    "sau",
+    "dar",
+    "nu"
+   ],
+   "A pencil and a ruler = un creion și o riglă.",
+   "➕"
+  ],
+  [
+   "„Who has got a book?” Ce întreabă profesorul?",
+   "Cine are o carte?",
+   [
+    "Unde e cartea?",
+    "Ce carte ai?",
+    "Cine citește?"
+   ],
+   "Who has got = cine are.",
+   "📖"
+  ],
+  [
+   "„Who has got a pencil?” Ce întreabă profesorul?",
+   "Cine are un creion?",
+   [
+    "Unde e creionul?",
+    "Ce ai în mână?",
+    "Cine scrie?"
+   ],
+   "Who has got = cine are.",
+   "✏️"
+  ],
+  [
+   "Ce înseamnă „pencil case”?",
+   "penar",
+   [
+    "creion",
+    "ghiozdan",
+    "carte"
+   ],
+   "Pencil case = penar.",
+   "✏️"
+  ],
+  [
+   "Ce înseamnă „red”?",
+   "roșu",
+   [
+    "albastru",
+    "verde",
+    "galben"
+   ],
+   "Red = roșu.",
+   "🔴"
+  ],
+  [
+   "Ce înseamnă „blue”?",
+   "albastru",
+   [
+    "roșu",
+    "verde",
+    "negru"
+   ],
+   "Blue = albastru.",
+   "🔵"
+  ],
+  [
+   "Ce înseamnă „a red pencil case”?",
+   "un penar roșu",
+   [
+    "un penar albastru",
+    "un creion roșu",
+    "o carte roșie"
+   ],
+   "Red = roșu; pencil case = penar.",
+   "🔴"
+  ],
+  [
+   "Ce înseamnă „a blue ball”?",
+   "o minge albastră",
+   [
+    "o minge roșie",
+    "o păpușă albastră",
+    "o minge verde"
+   ],
+   "Blue = albastru.",
+   "🔵"
+  ],
+  [
+   "Ai o gumă în mână. „What have you got?” Răspunzi:",
+   "A rubber.",
+   [
+    "A ruler.",
+    "A pencil.",
+    "A key."
+   ],
+   "Gumă = rubber.",
+   "🧽"
+  ],
+  [
+   "Ai o cheie în mână. „What have you got?” Răspunzi:",
+   "A key.",
+   [
+    "A kite.",
+    "A ball.",
+    "A book."
+   ],
+   "Cheie = key.",
+   "🔑"
+  ],
+  [
+   "Ai o carte în mână. „What have you got?” Răspunzi:",
+   "A book.",
+   [
+    "A ball.",
+    "A doll.",
+    "A ruler."
+   ],
+   "Carte = book.",
+   "📖"
+  ],
+  [
+   "Ai o minge în mână. „What have you got?” Răspunzi:",
+   "A ball.",
+   [
+    "A doll.",
+    "A key.",
+    "A pencil."
+   ],
+   "Minge = ball.",
+   "⚽"
+  ],
+  [
+   "Ce înseamnă „Thank you”?",
+   "Mulțumesc",
+   [
+    "Te rog",
+    "Salut",
+    "La revedere"
+   ],
+   "Thank you = mulțumesc.",
+   "🙏"
+  ],
+  [
+   "Pentru „eu” folosim „have got”.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "I have got.",
+   "🙋"
+  ],
+  [
+   "Pentru Tom folosim „have got”.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Tom has got.",
+   "👦"
+  ],
+  [
+   "Pentru Ana folosim „has got”.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Ana has got.",
+   "👧"
+  ],
+  [
+   "Ce cuvânt lipsește? „Who ___ got a key?”",
+   "has",
+   [
+    "have",
+    "is",
+    "are"
+   ],
+   "Who has got…?",
+   "🔑"
+  ]
+ ],
+ "normal": [
+  [
+   "Ce înseamnă „Tom has got a red ball”?",
+   "Tom are o minge roșie.",
+   [
+    "Tom are o minge albastră.",
+    "Eu am o minge roșie.",
+    "Tom vrea o minge roșie."
+   ],
+   "Red = roșu.",
+   "⚽"
+  ],
+  [
+   "Ce înseamnă „I have got a blue ruler”?",
+   "Am o riglă albastră.",
+   [
+    "Am o riglă roșie.",
+    "Tom are o riglă albastră.",
+    "Am un creion albastru."
+   ],
+   "Blue = albastru.",
+   "📏"
+  ],
+  [
+   "Ce înseamnă „Ana has got a green book”?",
+   "Ana are o carte verde.",
+   [
+    "Ana are o carte roșie.",
+    "Eu am o carte verde.",
+    "Ana are un caiet verde."
+   ],
+   "Green = verde.",
+   "📗"
+  ],
+  [
+   "Ce înseamnă „Who has got a red pencil case?”?",
+   "Cine are un penar roșu?",
+   [
+    "Cine are un creion roșu?",
+    "Unde e penarul roșu?",
+    "Ce are în penar?"
+   ],
+   "Cine = who; penar = pencil case.",
+   "🔴"
+  ],
+  [
+   "Cum spui „Am o cheie”?",
+   "I have got a key.",
+   [
+    "I has got a key.",
+    "Tom has got a key.",
+    "I have a got key."
+   ],
+   "Eu: I have got.",
+   "🔑"
+  ],
+  [
+   "Cum spui „Tom are o minge”?",
+   "Tom has got a ball.",
+   [
+    "Tom have got a ball.",
+    "I have got a ball.",
+    "Tom has a got ball."
+   ],
+   "Despre Tom: has got.",
+   "⚽"
+  ],
+  [
+   "Cum spui „Ana are o păpușă”?",
+   "Ana has got a doll.",
+   [
+    "Ana have got a doll.",
+    "Ana has got a ball.",
+    "I have got a doll."
+   ],
+   "Despre Ana: has got.",
+   "🪆"
+  ],
+  [
+   "Cum spui „Mama are o cheie”?",
+   "Mum has got a key.",
+   [
+    "Mum have got a key.",
+    "I have got a key.",
+    "Mum has got a kite."
+   ],
+   "Despre mama: has got.",
+   "🔑"
+  ],
+  [
+   "Cum spui „Cine are o riglă?”",
+   "Who has got a ruler?",
+   [
+    "Who have got a ruler?",
+    "What has got a ruler?",
+    "I have got a ruler."
+   ],
+   "Who has got…?",
+   "📏"
+  ],
+  [
+   "Cum spui „Cine are o carte?”",
+   "Who has got a book?",
+   [
+    "Who have got a book?",
+    "Where is a book?",
+    "What is a book?"
+   ],
+   "Who has got…?",
+   "📖"
+  ],
+  [
+   "Profesorul: „Who has got a ruler?” Ana are rigla. Ce spune Ana?",
+   "I have!",
+   [
+    "Ana has!",
+    "You have!",
+    "Who has!"
+   ],
+   "Despre ea însăși: I have!",
+   "📏"
+  ],
+  [
+   "Profesorul: „Who has got a ruler?” Ana are rigla. Ce spui tu despre Ana?",
+   "Ana has got a ruler.",
+   [
+    "I have got a ruler.",
+    "Ana have got a ruler.",
+    "Who has got Ana?"
+   ],
+   "Despre altcineva: has got.",
+   "📏"
+  ],
+  [
+   "Profesorul: „Who has got a key?” Dan are cheia. Ce spui tu despre Dan?",
+   "Dan has got a key.",
+   [
+    "Dan have got a key.",
+    "I have got a key.",
+    "Dan has got a kite."
+   ],
+   "Has got = are.",
+   "🔑"
+  ],
+  [
+   "„What have you got in your hand?” Ai o păpușă. Ce spui?",
+   "I have got a doll.",
+   [
+    "I has got a doll.",
+    "Ana has got a doll.",
+    "I have got a ball."
+   ],
+   "I have got a doll.",
+   "🪆"
+  ],
+  [
+   "„What have you got in your hand?” Ai o riglă. Ce spui?",
+   "I have got a ruler.",
+   [
+    "I have got a rubber.",
+    "Tom has got a ruler.",
+    "I has got a ruler."
+   ],
+   "Riglă = ruler.",
+   "📏"
+  ],
+  [
+   "„What have you got in your hand?” Ai un măr. Ce spui?",
+   "I have got an apple.",
+   [
+    "I have got a apple.",
+    "Tom has got an apple.",
+    "I has got an apple."
+   ],
+   "Înainte de „apple” spunem „an”.",
+   "🍎"
+  ],
+  [
+   "Ce cuvânt lipsește? „I have got ___ apple.”",
+   "an",
+   [
+    "a",
+    "the",
+    "got"
+   ],
+   "Apple începe cu vocală: an apple.",
+   "🍎"
+  ],
+  [
+   "Ce cuvânt lipsește? „What have you got in your ___?”",
+   "hand",
+   [
+    "head",
+    "bag",
+    "book"
+   ],
+   "In your hand = în mâna ta.",
+   "✋"
+  ],
+  [
+   "Ce cuvânt lipsește? „___ has got a ball? – I have!”",
+   "Who",
+   [
+    "What",
+    "Where",
+    "How"
+   ],
+   "Who = cine.",
+   "⚽"
+  ],
+  [
+   "Ce cuvânt lipsește? „___ have you got? – A key.”",
+   "What",
+   [
+    "Who",
+    "Where",
+    "How"
+   ],
+   "What = ce.",
+   "🔑"
+  ],
+  [
+   "Care propoziție e corectă?",
+   "I have got a pencil.",
+   [
+    "I has got a pencil.",
+    "I have a got pencil.",
+    "I got have a pencil."
+   ],
+   "I have got…",
+   "✏️"
+  ],
+  [
+   "Care propoziție e corectă?",
+   "Tom has got a doll.",
+   [
+    "Tom have got a doll.",
+    "Tom has a got doll.",
+    "Tom got has a doll."
+   ],
+   "Tom has got…",
+   "🪆"
+  ],
+  [
+   "Care propoziție e corectă?",
+   "Who has got a ball?",
+   [
+    "Who have got a ball?",
+    "Who has a got ball?",
+    "Who got has a ball?"
+   ],
+   "Who has got…?",
+   "⚽"
+  ],
+  [
+   "Care propoziție e greșită?",
+   "Ana have got a book.",
+   [
+    "Ana has got a book.",
+    "I have got a book.",
+    "Tom has got a book."
+   ],
+   "Despre Ana: has got.",
+   "📖"
+  ],
+  [
+   "Care propoziție e greșită?",
+   "I has got a key.",
+   [
+    "I have got a key.",
+    "Dan has got a key.",
+    "Mum has got a key."
+   ],
+   "Eu: I have got.",
+   "🔑"
+  ],
+  [
+   "Ce întrebare se potrivește cu răspunsul „I have!”?",
+   "Who has got a ball?",
+   [
+    "What have you got?",
+    "Where is the ball?",
+    "Is it a ball?"
+   ],
+   "„I have!” răspunde la Who…?",
+   "⚽"
+  ],
+  [
+   "Ce întrebare se potrivește cu răspunsul „A key.”?",
+   "What have you got in your hand?",
+   [
+    "Who has got a key?",
+    "Where is the key?",
+    "Who are you?"
+   ],
+   "„A key” răspunde la What…?",
+   "🔑"
+  ],
+  [
+   "Ce înseamnă „green”?",
+   "verde",
+   [
+    "galben",
+    "roșu",
+    "albastru"
+   ],
+   "Green = verde.",
+   "🟢"
+  ],
+  [
+   "Ce înseamnă „yellow”?",
+   "galben",
+   [
+    "verde",
+    "alb",
+    "roșu"
+   ],
+   "Yellow = galben.",
+   "🟡"
+  ],
+  [
+   "Cum spui „o minge galbenă”?",
+   "a yellow ball",
+   [
+    "a green ball",
+    "a yellow doll",
+    "a red ball"
+   ],
+   "Yellow = galben.",
+   "🟡"
+  ],
+  [
+   "Cum spui „un creion verde”?",
+   "a green pencil",
+   [
+    "a blue pencil",
+    "a green ruler",
+    "a red pencil"
+   ],
+   "Green = verde.",
+   "🟢"
+  ],
+  [
+   "Cum spui „o carte roșie”?",
+   "a red book",
+   [
+    "a blue book",
+    "a red ball",
+    "a green book"
+   ],
+   "Red = roșu.",
+   "🔴"
+  ],
+  [
+   "Ana are o minge roșie. Tom are o minge albastră. „Who has got a blue ball?”",
+   "Tom",
+   [
+    "Ana",
+    "amândoi",
+    "nimeni"
+   ],
+   "Blue = albastru: Tom.",
+   "🔵"
+  ],
+  [
+   "Ana are o riglă verde. Tom are o carte verde. „Who has got a green ruler?”",
+   "Ana",
+   [
+    "Tom",
+    "amândoi",
+    "nimeni"
+   ],
+   "Ruler = riglă: Ana.",
+   "🟢"
+  ],
+  [
+   "Dan are o cheie. Ioana are o păpușă. „Who has got a doll?”",
+   "Ioana",
+   [
+    "Dan",
+    "amândoi",
+    "nimeni"
+   ],
+   "Doll = păpușă.",
+   "🪆"
+  ],
+  [
+   "Dan are o cheie. Ioana are o păpușă. „What has Dan got?”",
+   "a key",
+   [
+    "a doll",
+    "a ball",
+    "a book"
+   ],
+   "Dan are o cheie.",
+   "🔑"
+  ],
+  [
+   "„I have got a ball” și „I have a ball” înseamnă amândouă „am o minge”.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Have got și have înseamnă „a avea”.",
+   "⚽"
+  ],
+  [
+   "„Who has got a pencil?” înseamnă „Unde e creionul?”.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Înseamnă „Cine are un creion?”.",
+   "✏️"
+  ],
+  [
+   "„Tom has got” se spune despre Tom.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Despre altcineva: has got.",
+   "👦"
+  ],
+  [
+   "Ce cuvânt nu se potrivește: pencil, ruler, rubber, hand?",
+   "hand",
+   [
+    "pencil",
+    "ruler",
+    "rubber"
+   ],
+   "Hand e o parte a corpului.",
+   "✋"
+  ],
+  [
+   "Ce cuvânt nu se potrivește: ball, doll, key, red?",
+   "red",
+   [
+    "ball",
+    "doll",
+    "key"
+   ],
+   "Red este o culoare.",
+   "🔴"
+  ],
+  [
+   "Ce cuvânt nu se potrivește: red, blue, green, book?",
+   "book",
+   [
+    "red",
+    "blue",
+    "green"
+   ],
+   "Book e un obiect.",
+   "📖"
+  ],
+  [
+   "Ce înseamnă „in my hand”?",
+   "în mâna mea",
+   [
+    "în ghiozdanul meu",
+    "pe mâna ta",
+    "în mâna lui"
+   ],
+   "My = meu/mea; hand = mână.",
+   "✋"
+  ],
+  [
+   "Ce înseamnă „in your hand”?",
+   "în mâna ta",
+   [
+    "în mâna mea",
+    "în mâna lui",
+    "în ghiozdanul tău"
+   ],
+   "Your = tău/ta.",
+   "✋"
+  ],
+  [
+   "Ce înseamnă „schoolbag”?",
+   "ghiozdan",
+   [
+    "penar",
+    "carte",
+    "bancă"
+   ],
+   "Schoolbag = ghiozdan.",
+   "🎒"
+  ],
+  [
+   "Ce înseamnă „What have you got in your bag?”?",
+   "Ce ai în ghiozdan?",
+   [
+    "Cine are un ghiozdan?",
+    "Unde e ghiozdanul?",
+    "Ce ai în mână?"
+   ],
+   "Bag = ghiozdan, geantă.",
+   "🎒"
+  ],
+  [
+   "Ce înseamnă „I have got a pencil in my hand”?",
+   "Am un creion în mână.",
+   [
+    "Am un creion în ghiozdan.",
+    "Tom are un creion în mână.",
+    "Am o riglă în mână."
+   ],
+   "In my hand = în mâna mea.",
+   "✏️"
+  ],
+  [
+   "Tom spune: „I have got a ball.” Ce afirmație e adevărată?",
+   "Tom has got a ball.",
+   [
+    "Tom has got a doll.",
+    "Ana has got a ball.",
+    "Tom has got a key."
+   ],
+   "Ce spune Tom despre el: I have got… Noi spunem: Tom has got.",
+   "⚽"
+  ],
+  [
+   "Ana spune: „I have got a key.” Ce spui tu despre Ana?",
+   "Ana has got a key.",
+   [
+    "Ana have got a key.",
+    "I have got a key.",
+    "Ana has got a kite."
+   ],
+   "Despre Ana: has got.",
+   "🔑"
+  ],
+  [
+   "Câte lucruri are Dan? „Dan has got a book, a pencil and a ruler.”",
+   "3",
+   [
+    "2",
+    "4",
+    "1"
+   ],
+   "Book, pencil, ruler.",
+   "🔢"
+  ],
+  [
+   "Câte lucruri are Ana? „Ana has got a doll and a ball.”",
+   "2",
+   [
+    "1",
+    "3",
+    "4"
+   ],
+   "Doll și ball.",
+   "🔢"
+  ],
+  [
+   "Ce are Mihai? „Mihai has got a yellow pencil.”",
+   "un creion galben",
+   [
+    "un creion verde",
+    "o riglă galbenă",
+    "o minge galbenă"
+   ],
+   "Yellow = galben.",
+   "🟡"
+  ],
+  [
+   "Ce are Sara? „Sara has got a blue pencil case.”",
+   "un penar albastru",
+   [
+    "un penar roșu",
+    "un creion albastru",
+    "o carte albastră"
+   ],
+   "Pencil case = penar.",
+   "🔵"
+  ]
+ ],
+ "greu": [
+  [
+   "Joc: Ana ascunde ceva. Tu întrebi ce are în mână. Ce spui?",
+   "What have you got in your hand?",
+   [
+    "Who has got a hand?",
+    "What has she got in my hand?",
+    "Where is your hand?"
+   ],
+   "What have you got…? = ce ai…?",
+   "🎲"
+  ],
+  [
+   "Joc: vrei să afli cine are mingea. Ce întrebi?",
+   "Who has got the ball?",
+   [
+    "What have you got?",
+    "Where is your hand?",
+    "I have got the ball."
+   ],
+   "Who has got…? = cine are…?",
+   "🎲"
+  ],
+  [
+   "Răspunsul „I have!” e scurt pentru…",
+   "I have got a ball.",
+   [
+    "Tom has got a ball.",
+    "Who has got a ball?",
+    "What have you got?"
+   ],
+   "I have! = I have got (it)!",
+   "⚽"
+  ],
+  [
+   "Ce greșeală are „Tom have got a key”?",
+   "Trebuia „Tom has got a key”.",
+   [
+    "Trebuia „Tom is got a key”.",
+    "Trebuia „I has got a key”.",
+    "Nu are nicio greșeală."
+   ],
+   "Despre Tom: has got.",
+   "🔑"
+  ],
+  [
+   "Ce greșeală are „I has got a ruler”?",
+   "Trebuia „I have got a ruler”.",
+   [
+    "Trebuia „I is got a ruler”.",
+    "Trebuia „Tom have got a ruler”.",
+    "Nu are nicio greșeală."
+   ],
+   "Eu: I have got.",
+   "📏"
+  ],
+  [
+   "Ce greșeală are „Who have got a ball?”?",
+   "Trebuia „Who has got a ball?”",
+   [
+    "Trebuia „What have got a ball?”",
+    "Trebuia „Who is got a ball?”",
+    "Nu are nicio greșeală."
+   ],
+   "Who has got…?",
+   "⚽"
+  ],
+  [
+   "Ce greșeală are „I have got a apple”?",
+   "Trebuia „an apple”.",
+   [
+    "Trebuia „the apples”.",
+    "Trebuia „I has got”.",
+    "Nu are nicio greșeală."
+   ],
+   "Înainte de vocală: an.",
+   "🍎"
+  ],
+  [
+   "Completează: „I ___ got a doll and Ana ___ got a ball.”",
+   "have, has",
+   [
+    "has, have",
+    "have, have",
+    "has, has"
+   ],
+   "Eu: have; Ana: has.",
+   "🪆"
+  ],
+  [
+   "Completează: „Tom ___ got a key and I ___ got a book.”",
+   "has, have",
+   [
+    "have, has",
+    "has, has",
+    "have, have"
+   ],
+   "Tom: has; eu: have.",
+   "🔑"
+  ],
+  [
+   "Completează: „___ has got a ruler? – I have!”",
+   "Who",
+   [
+    "What",
+    "Where",
+    "How"
+   ],
+   "Who = cine.",
+   "📏"
+  ],
+  [
+   "Completează: „___ have you got in your hand? – A ball.”",
+   "What",
+   [
+    "Who",
+    "Where",
+    "How"
+   ],
+   "What = ce.",
+   "⚽"
+  ],
+  [
+   "Traduce: „Cine are o cheie? – Eu am!”",
+   "Who has got a key? – I have!",
+   [
+    "What has got a key? – I have!",
+    "Who has got a key? – Tom has!",
+    "Who have got a key? – I has!"
+   ],
+   "Who has got…? – I have!",
+   "🔑"
+  ],
+  [
+   "Traduce: „Ce ai în mână? – O riglă.”",
+   "What have you got in your hand? – A ruler.",
+   [
+    "Who has got a hand? – A ruler.",
+    "What have you got in your hand? – A rubber.",
+    "Where is your hand? – A ruler."
+   ],
+   "What… – A ruler.",
+   "📏"
+  ],
+  [
+   "Traduce: „Tom are o minge roșie.”",
+   "Tom has got a red ball.",
+   [
+    "Tom have got a red ball.",
+    "Tom has got a blue ball.",
+    "I have got a red ball."
+   ],
+   "Has got = are; red = roșu.",
+   "⚽"
+  ],
+  [
+   "Traduce: „Am o păpușă și o minge.”",
+   "I have got a doll and a ball.",
+   [
+    "I has got a doll and a ball.",
+    "I have got a doll or a ball.",
+    "Ana has got a doll and a ball."
+   ],
+   "And = și.",
+   "🪆"
+  ],
+  [
+   "Ana: „I have got a red pencil.” Dan: „I have got a blue pencil.” Cine are creionul albastru?",
+   "Dan",
+   [
+    "Ana",
+    "amândoi",
+    "nimeni"
+   ],
+   "Blue = albastru.",
+   "🔵"
+  ],
+  [
+   "Ana: „I have got a ruler.” Dan: „I have got a ruler, too.” Cine are riglă?",
+   "amândoi",
+   [
+    "doar Ana",
+    "doar Dan",
+    "nimeni"
+   ],
+   "Too = și eu, la fel.",
+   "📏"
+  ],
+  [
+   "Ce înseamnă „too” în „I have got a ball, too”?",
+   "și eu, de asemenea",
+   [
+    "nu am",
+    "prea mult",
+    "doi"
+   ],
+   "Too = și (eu), de asemenea.",
+   "➕"
+  ],
+  [
+   "Ce înseamnă „I haven't got a key”?",
+   "Nu am o cheie.",
+   [
+    "Am o cheie.",
+    "Tom nu are o cheie.",
+    "Unde e cheia?"
+   ],
+   "Haven't = nu am.",
+   "🔑"
+  ],
+  [
+   "Ce înseamnă „Tom hasn't got a ball”?",
+   "Tom nu are o minge.",
+   [
+    "Tom are o minge.",
+    "Eu nu am o minge.",
+    "Tom vrea o minge."
+   ],
+   "Hasn't = nu are.",
+   "⚽"
+  ],
+  [
+   "„Who has got a book?” Nimeni nu are carte. Ce răspunzi tu?",
+   "I haven't got a book.",
+   [
+    "I have!",
+    "Tom has got a book.",
+    "I have got a book."
+   ],
+   "Haven't got = nu am.",
+   "📖"
+  ],
+  [
+   "„Have you got a pencil?” Ai un creion. Ce răspunzi?",
+   "Yes, I have.",
+   [
+    "No, I haven't.",
+    "Yes, I am.",
+    "Yes, he has."
+   ],
+   "Have you got…? – Yes, I have.",
+   "✏️"
+  ],
+  [
+   "„Have you got a key?” Nu ai cheie. Ce răspunzi?",
+   "No, I haven't.",
+   [
+    "Yes, I have.",
+    "No, I am not.",
+    "No, he hasn't."
+   ],
+   "No, I haven't = nu, nu am.",
+   "🔑"
+  ],
+  [
+   "„Has Tom got a ball?” Tom are minge. Ce răspunzi?",
+   "Yes, he has.",
+   [
+    "Yes, I have.",
+    "No, he hasn't.",
+    "Yes, she has."
+   ],
+   "Despre Tom: Yes, he has.",
+   "⚽"
+  ],
+  [
+   "„Has Ana got a doll?” Ana nu are păpușă. Ce răspunzi?",
+   "No, she hasn't.",
+   [
+    "Yes, she has.",
+    "No, he hasn't.",
+    "No, I haven't."
+   ],
+   "Despre Ana: No, she hasn't.",
+   "🪆"
+  ],
+  [
+   "Ce înseamnă „Have you got a ruler?”?",
+   "Ai o riglă?",
+   [
+    "Cine are o riglă?",
+    "Unde e rigla?",
+    "Vrei o riglă?"
+   ],
+   "Have you got…? = ai…?",
+   "📏"
+  ],
+  [
+   "Care întrebare are răspunsul „Yes, I have”?",
+   "Have you got a book?",
+   [
+    "Who has got a book?",
+    "What have you got?",
+    "Where is your book?"
+   ],
+   "Have you got…? – Yes, I have.",
+   "❓"
+  ],
+  [
+   "Care întrebare are răspunsul „Mihai has.”?",
+   "Who has got a ball?",
+   [
+    "What has Mihai got?",
+    "Has Mihai got a ball?",
+    "Where is Mihai?"
+   ],
+   "La „Who…?” răspundem cu numele.",
+   "❓"
+  ],
+  [
+   "În penarul lui Dan sunt: un creion, o gumă, o riglă. „What has Dan got in his pencil case?”",
+   "a pencil, a rubber and a ruler",
+   [
+    "a pencil, a book and a ruler",
+    "a pen, a rubber and a key",
+    "a doll, a rubber and a ruler"
+   ],
+   "Pencil, rubber, ruler.",
+   "✏️"
+  ],
+  [
+   "În ghiozdanul Anei sunt: o carte și o păpușă. „Has Ana got a ball in her bag?”",
+   "No, she hasn't.",
+   [
+    "Yes, she has.",
+    "Yes, she is.",
+    "No, he hasn't."
+   ],
+   "Ana are carte și păpușă, nu minge.",
+   "🎒"
+  ],
+  [
+   "În mâna lui Tom e o cheie. „What has Tom got in his hand?”",
+   "He has got a key.",
+   [
+    "She has got a key.",
+    "He has got a kite.",
+    "I have got a key."
+   ],
+   "Tom = he; key = cheie.",
+   "🔑"
+  ],
+  [
+   "În mâna Ioanei e o minge. „What has Ioana got in her hand?”",
+   "She has got a ball.",
+   [
+    "He has got a ball.",
+    "She has got a doll.",
+    "I have got a ball."
+   ],
+   "Ioana = she.",
+   "⚽"
+  ],
+  [
+   "Ce înseamnă „his hand”?",
+   "mâna lui",
+   [
+    "mâna ei",
+    "mâna mea",
+    "mâna ta"
+   ],
+   "His = al lui.",
+   "✋"
+  ],
+  [
+   "Ce înseamnă „her hand”?",
+   "mâna ei",
+   [
+    "mâna lui",
+    "mâna mea",
+    "mâna ta"
+   ],
+   "Her = al ei.",
+   "✋"
+  ],
+  [
+   "Ce înseamnă „my pencil”?",
+   "creionul meu",
+   [
+    "creionul tău",
+    "creionul lui",
+    "creionul ei"
+   ],
+   "My = meu.",
+   "✏️"
+  ],
+  [
+   "Ce înseamnă „your book”?",
+   "cartea ta",
+   [
+    "cartea mea",
+    "cartea lui",
+    "cartea ei"
+   ],
+   "Your = tău/ta.",
+   "📖"
+  ],
+  [
+   "Ce cuvânt se potrivește? „I have got a key in ___ hand.”",
+   "my",
+   [
+    "your",
+    "his",
+    "her"
+   ],
+   "Eu → my.",
+   "🔑"
+  ],
+  [
+   "Ce cuvânt se potrivește? „Tom has got a ball in ___ hand.”",
+   "his",
+   [
+    "her",
+    "my",
+    "your"
+   ],
+   "Tom → his.",
+   "⚽"
+  ],
+  [
+   "Ce cuvânt se potrivește? „Ana has got a doll in ___ hand.”",
+   "her",
+   [
+    "his",
+    "my",
+    "your"
+   ],
+   "Ana → her.",
+   "🪆"
+  ],
+  [
+   "Ce urmează în dialog? A: „What have you got?” B: „___”",
+   "I have got a ball.",
+   [
+    "Who has got a ball?",
+    "Tom has got?",
+    "Yes, I am."
+   ],
+   "Răspundem cu I have got…",
+   "💬"
+  ],
+  [
+   "Ce urmează în dialog? A: „Who has got a red pencil?” B: „___”",
+   "I have!",
+   [
+    "What have you got?",
+    "Yes, I am!",
+    "A red!"
+   ],
+   "Răspundem cu I have!",
+   "💬"
+  ],
+  [
+   "Ce urmează în dialog? A: „Have you got a rubber?” B: „Yes, ___.”",
+   "I have",
+   [
+    "I am",
+    "he has",
+    "I has"
+   ],
+   "Yes, I have.",
+   "💬"
+  ],
+  [
+   "„I have got” și „Tom has got” sunt la fel de corecte.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Eu: have; Tom: has.",
+   "✅"
+  ],
+  [
+   "„Ana have got a doll” este corect.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Corect: Ana has got a doll.",
+   "❌"
+  ],
+  [
+   "„What have you got in your hand?” se răspunde cu numele unui coleg.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Se răspunde cu un obiect: A key.",
+   "❌"
+  ],
+  [
+   "„Who has got…?” se răspunde cu „I have!” sau cu un nume.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Who = cine: răspundem cine.",
+   "✅"
+  ],
+  [
+   "Câte lucruri are Ana dacă spune: „I have got a ruler, a rubber, a book and a pencil”?",
+   "4",
+   [
+    "3",
+    "5",
+    "2"
+   ],
+   "Ruler, rubber, book, pencil.",
+   "🔢"
+  ],
+  [
+   "Tom are 2 mingi, Dan are 3 mingi. „Who has got more balls?”",
+   "Dan",
+   [
+    "Tom",
+    "au la fel",
+    "nimeni"
+   ],
+   "3 > 2.",
+   "⚽"
+  ],
+  [
+   "Ce înseamnă „I have got two keys”?",
+   "Am două chei.",
+   [
+    "Am o cheie.",
+    "Am trei chei.",
+    "Tom are două chei."
+   ],
+   "Two = doi/două; keys = chei.",
+   "🔑"
+  ],
+  [
+   "Cum spui „Am trei creioane”?",
+   "I have got three pencils.",
+   [
+    "I have got three pencil.",
+    "I has got three pencils.",
+    "I have got tree pencils."
+   ],
+   "La mai multe adăugăm -s: pencils.",
+   "✏️"
+  ],
+  [
+   "Cum spui „Tom are două cărți”?",
+   "Tom has got two books.",
+   [
+    "Tom have got two books.",
+    "Tom has got two book.",
+    "Tom has got too books."
+   ],
+   "Has got; books.",
+   "📖"
+  ],
+  [
+   "Ce cuvânt e scris corect?",
+   "ruler",
+   [
+    "ruller",
+    "rular",
+    "rouler"
+   ],
+   "Riglă = ruler.",
+   "📏"
+  ],
+  [
+   "Ce cuvânt e scris corect?",
+   "pencil",
+   [
+    "pensil",
+    "pencel",
+    "pencyl"
+   ],
+   "Creion = pencil.",
+   "✏️"
+  ],
+  [
+   "Ce cuvânt e scris corect?",
+   "key",
+   [
+    "kee",
+    "kei",
+    "ki"
+   ],
+   "Cheie = key.",
+   "🔑"
+  ]
+ ]
+}

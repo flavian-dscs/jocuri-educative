@@ -1,0 +1,1552 @@
+{
+ "id": "3-joc-miscare-roluri-victorie-infrangere",
+ "titlu": "Căpitan, arbitru, starter: regulile echipei; acceptăm victoria și înfrângerea",
+ "clasa": 3,
+ "materie": "joc-miscare",
+ "usor": [
+  [
+   "Cine pornește întrecerea?",
+   "starterul",
+   [
+    "căpitanul echipei care a câștigat data trecută",
+    "arbitrul de la poartă",
+    "spectatorul"
+   ],
+   "Starterul dă comenzile de start."
+  ],
+  [
+   "Care sunt comenzile starterului?",
+   "Pe locuri! Atenție! Start!",
+   [
+    "Gata! Plecați! Stop! Gol!",
+    "Unu, doi, trei, gata!",
+    "Fugiți toți, acum!"
+   ],
+   "Comenzile se spun tare și clar."
+  ],
+  [
+   "Cum dă starterul comenzile?",
+   "tare și clar",
+   [
+    "în șoaptă, la urechea unui singur copil",
+    "pe un bilet",
+    "fără să vorbească"
+   ],
+   "Toți concurenții trebuie să le audă."
+  ],
+  [
+   "Ce lasă starterul între comenzi?",
+   "o mică pauză",
+   [
+    "o pauză de o oră întreagă",
+    "un cântec",
+    "nimic, le spune pe toate deodată"
+   ],
+   "Pauza e mereu la fel."
+  ],
+  [
+   "Ce comandă urmează după „Pe locuri! Atenție!”?",
+   "Start!",
+   [
+    "Stop!",
+    "Gol!",
+    "Pauză!"
+   ],
+   "Ultima comandă e „Start!”."
+  ],
+  [
+   "Ce este un start greșit?",
+   "pornirea înainte de „Start!”",
+   [
+    "pornirea după „Start!”, la timp",
+    "o cădere",
+    "un gol"
+   ],
+   "Cine pleacă înainte face start greșit."
+  ],
+  [
+   "Ce face starterul la un start greșit?",
+   "reia startul",
+   [
+    "lasă cursa să continue până la final",
+    "îl ceartă pe copil",
+    "pleacă din sală"
+   ],
+   "Întrecerea se reia de la început."
+  ],
+  [
+   "Aleargă starterul în cursă?",
+   "nu",
+   [
+    "da"
+   ],
+   "Starterul nu aleargă și nu ține cu nimeni."
+  ],
+  [
+   "Ține starterul cu o echipă?",
+   "nu",
+   [
+    "da"
+   ],
+   "Starterul e corect cu toți."
+  ],
+  [
+   "Cine veghează ca regulile să fie respectate?",
+   "arbitrul",
+   [
+    "starterul care a pornit cursa",
+    "spectatorii din tribună",
+    "căpitanul echipei"
+   ],
+   "Arbitrul aplică regulile."
+  ],
+  [
+   "Ce face arbitrul când cineva greșește?",
+   "fluieră",
+   [
+    "aplaudă și râde",
+    "pleacă de pe teren",
+    "se face că nu vede"
+   ],
+   "Arbitrul fluieră greșelile."
+  ],
+  [
+   "Cine numără punctele și anunță rezultatul?",
+   "arbitrul",
+   [
+    "starterul",
+    "un spectator",
+    "căpitanul echipei care conduce"
+   ],
+   "Arbitrul ține scorul."
+  ],
+  [
+   "Nu ești de acord cu decizia arbitrului. Ce faci?",
+   "o respect",
+   [
+    "mă cert cu el până se răzgândește",
+    "părăsesc jocul",
+    "strig la el"
+   ],
+   "Decizia arbitrului se respectă."
+  ],
+  [
+   "Cum trebuie să fie un arbitru?",
+   "corect",
+   [
+    "prieten doar cu echipa lui",
+    "grăbit",
+    "supărat pe toți"
+   ],
+   "Arbitrul e corect, ca un judecător."
+  ],
+  [
+   "Cu cine seamănă arbitrul?",
+   "cu un judecător",
+   [
+    "cu un bucătar",
+    "cu un pilot",
+    "cu un actor de teatru"
+   ],
+   "Judecă corect, după reguli."
+  ],
+  [
+   "Se schimbă rolurile de la un joc la altul?",
+   "da",
+   [
+    "nu"
+   ],
+   "Fiecare ajunge, pe rând, arbitru și jucător."
+  ],
+  [
+   "Cine vorbește în numele echipei?",
+   "căpitanul",
+   [
+    "arbitrul de pe teren",
+    "toți deodată",
+    "nimeni"
+   ],
+   "Căpitanul e vocea echipei."
+  ],
+  [
+   "Ce fac căpitanii la începutul jocului?",
+   "își strâng mâna",
+   [
+    "se ceartă pe minge",
+    "se ignoră",
+    "pleacă"
+   ],
+   "Strângerea de mână arată respect."
+  ],
+  [
+   "Ce aruncă arbitrul la început?",
+   "o monedă",
+   [
+    "o minge în tribună",
+    "un fluier",
+    "un tricou"
+   ],
+   "Moneda hotărăște alegerea."
+  ],
+  [
+   "Ce alege căpitanul care ghicește fața monedei?",
+   "terenul sau mingea",
+   [
+    "arbitrul și starterul",
+    "câștigătorul jocului",
+    "culoarea tricourilor adversarilor"
+   ],
+   "Cine ghicește alege terenul sau mingea."
+  ],
+  [
+   "Ce face căpitanul cu colegii?",
+   "îi organizează și îi încurajează",
+   [
+    "le poruncește ca un șef supărat",
+    "îi ceartă la fiecare greșeală",
+    "îi ignoră"
+   ],
+   "Căpitanul ajută echipa să lucreze împreună."
+  ],
+  [
+   "Cum vorbește căpitanul cu arbitrul?",
+   "politicos",
+   [
+    "strigând și certându-se",
+    "cu spatele la el",
+    "deloc"
+   ],
+   "Căpitanul e politicos."
+  ],
+  [
+   "Căpitanul e un șef care poruncește.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Căpitanul ajută echipa, nu poruncește."
+  ],
+  [
+   "Unde își poate scrie echipa regulile?",
+   "pe un afiș",
+   [
+    "pe tricoul adversarilor",
+    "pe podea, cu creta",
+    "nicăieri"
+   ],
+   "Regulile se scriu pe un afiș."
+  ],
+  [
+   "Cine semnează afișul echipei?",
+   "toți membrii echipei",
+   [
+    "doar căpitanul",
+    "doar arbitrul",
+    "nimeni"
+   ],
+   "Toți semnează regulile."
+  ],
+  [
+   "Care e o regulă bună pentru afișul echipei?",
+   "jucăm cinstit",
+   [
+    "câștigăm cu orice preț",
+    "pasăm doar prietenilor",
+    "râdem de adversari"
+   ],
+   "Jucăm cinstit, pasăm tuturor."
+  ],
+  [
+   "Ce își spun echipele la final?",
+   "Mulțumim pentru joc!",
+   [
+    "Ați pierdut, ha-ha!",
+    "Nu mai jucăm cu voi!",
+    "Nimic"
+   ],
+   "Ambele echipe își strâng mâna."
+  ],
+  [
+   "Fără cealaltă echipă, întrecerea...",
+   "nici n-ar fi existat",
+   [
+    "ar fi fost mai frumoasă și mai lungă",
+    "ar fi câștigată de noi",
+    "ar fi la fel"
+   ],
+   "Adversarii fac jocul posibil."
+  ],
+  [
+   "Echipa ta a câștigat. Ce le spui adversarilor?",
+   "Ați jucat bine!",
+   [
+    "Ați pierdut, sunteți slabi!",
+    "Nu știți să jucați!",
+    "Nimic, plecăm"
+   ],
+   "Un câștigător bun e politicos."
+  ],
+  [
+   "Când câștigăm, ce nu facem?",
+   "nu râdem de ceilalți",
+   [
+    "nu ne bucurăm deloc",
+    "nu dăm mâna",
+    "nu mulțumim"
+   ],
+   "Ne bucurăm, dar nu râdem de ceilalți."
+  ],
+  [
+   "Echipa ta a pierdut. Ce face un sportiv bun?",
+   "felicită și învață",
+   [
+    "dă vina pe arbitru, care n-a văzut",
+    "nu mai joacă",
+    "plânge și pleacă"
+   ],
+   "O înfrângere poate fi o lecție."
+  ],
+  [
+   "Ce face echipa după joc?",
+   "se adună",
+   [
+    "pleacă fiecare în altă parte",
+    "se ceartă",
+    "aruncă mingea"
+   ],
+   "Echipa se adună să vorbească despre joc."
+  ],
+  [
+   "Ce spune fiecare jucător după joc?",
+   "un lucru bun și unul de îmbunătățit",
+   [
+    "doar ce au greșit colegii",
+    "numai scorul",
+    "nimic"
+   ],
+   "Așa înfrângerea devine o lecție."
+  ],
+  [
+   "Ce devine o înfrângere când învățăm din ea?",
+   "o lecție",
+   [
+    "o ceartă",
+    "un motiv de supărare",
+    "un secret"
+   ],
+   "Învățăm pentru data viitoare."
+  ],
+  [
+   "Cine este profesorul din lecție?",
+   "Iepu",
+   [
+    "Bipo",
+    "Cifo",
+    "Labo"
+   ],
+   "Iepu predă jocurile de mișcare."
+  ],
+  [
+   "Ce rol are cel care spune „Pe locuri! Atenție! Start!”?",
+   "starter",
+   [
+    "arbitru",
+    "căpitan",
+    "spectator"
+   ],
+   "Starterul pornește cursa."
+  ],
+  [
+   "Ce rol are cel care fluieră greșelile?",
+   "arbitru",
+   [
+    "starter",
+    "căpitan",
+    "portar"
+   ],
+   "Arbitrul aplică regulile."
+  ],
+  [
+   "Ce rol are cel care vorbește politicos cu arbitrul, pentru echipă?",
+   "căpitan",
+   [
+    "starter",
+    "arbitru",
+    "suporter"
+   ],
+   "Căpitanul vorbește în numele echipei."
+  ],
+  [
+   "Câte roluri învățăm în lecție?",
+   "trei",
+   [
+    "unul",
+    "două",
+    "zece"
+   ],
+   "Starter, arbitru și căpitan."
+  ],
+  [
+   "La final, ambele echipe își strâng mâna.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Atât cei care au câștigat, cât și cei care au pierdut."
+  ],
+  [
+   "Pe cine respectăm, chiar dacă nu ne place decizia?",
+   "arbitrul",
+   [
+    "doar pe colegul cel mai bun",
+    "doar pe noi",
+    "pe nimeni"
+   ],
+   "Decizia arbitrului se respectă."
+  ],
+  [
+   "Ce arată strângerea de mână?",
+   "respect",
+   [
+    "supărare",
+    "frică",
+    "plictiseală"
+   ],
+   "Ne arătăm respectul."
+  ],
+  [
+   "Cine pornește cursa la ora de sport, dacă nu e profesorul?",
+   "un coleg starter",
+   [
+    "un adversar care vrea să câștige",
+    "nimeni",
+    "cel care aleargă primul"
+   ],
+   "Un coleg poate fi starter."
+  ],
+  [
+   "Starterul spune comenzile de fiecare dată cu altă pauză.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Pauza dintre comenzi e mereu la fel."
+  ],
+  [
+   "Ce facem la comanda „Atenție!”?",
+   "ne pregătim, nemișcați",
+   [
+    "pornim în fugă",
+    "ne așezăm jos",
+    "plecăm de la start"
+   ],
+   "La „Atenție!” așteptăm nemișcați."
+  ],
+  [
+   "Ce facem la comanda „Pe locuri!”?",
+   "ne așezăm la linia de start",
+   [
+    "alergăm la sosire",
+    "ne ascundem",
+    "plecăm acasă"
+   ],
+   "Ne ocupăm locul la start."
+  ],
+  [
+   "Ce facem la comanda „Start!”?",
+   "pornim",
+   [
+    "ne oprim",
+    "ne întoarcem",
+    "ne așezăm"
+   ],
+   "La „Start!” pornim."
+  ],
+  [
+   "Câștigătorul bun se laudă și râde de adversari.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Câștigătorul bun spune „Ați jucat bine!”."
+  ],
+  [
+   "Ce simte un sportiv bun după ce a pierdut?",
+   "dorința de a se îmbunătăți",
+   [
+    "dorința de a se răzbuna",
+    "ură",
+    "nimic"
+   ],
+   "Pierderea ne ajută să creștem."
+  ],
+  [
+   "Cum se numește o întrecere jucată cinstit?",
+   "fair-play",
+   [
+    "trișare",
+    "ceartă",
+    "pauză"
+   ],
+   "Fair-play înseamnă joc corect."
+  ],
+  [
+   "Ce face căpitanul când un coleg greșește?",
+   "îl încurajează",
+   [
+    "îl ceartă în fața tuturor",
+    "îl scoate din echipă",
+    "râde"
+   ],
+   "Căpitanul ajută echipa."
+  ]
+ ],
+ "normal": [
+  [
+   "De ce lasă starterul o pauză egală între comenzi?",
+   "ca nimeni să nu ghicească startul",
+   [
+    "ca să se odihnească el între comenzi",
+    "ca să uite comenzile",
+    "ca să fie amuzant"
+   ],
+   "Pauza mereu la fel e dreaptă pentru toți."
+  ],
+  [
+   "De ce reluăm cursa după un start greșit?",
+   "ca întrecerea să fie dreaptă",
+   [
+    "ca să obosească cei care au pornit corect",
+    "ca să pierdem timp",
+    "ca să fie pedepsit starterul"
+   ],
+   "Nimeni nu trebuie să plece cu avantaj."
+  ],
+  [
+   "Andrei pornește la „Atenție!”. Ce s-a întâmplat?",
+   "un start greșit",
+   [
+    "un start perfect",
+    "o victorie",
+    "o pauză"
+   ],
+   "A pornit înainte de „Start!”."
+  ],
+  [
+   "De ce nu ține starterul cu nimeni?",
+   "trebuie să fie corect cu toți",
+   [
+    "starterul nu are prieteni în clasă",
+    "ca să nu aibă de lucru",
+    "nu contează"
+   ],
+   "Starterul e neutru."
+  ],
+  [
+   "Ce greșeală face un starter care strigă „Start!” mai devreme pentru prietenul lui?",
+   "nu e corect cu toți",
+   [
+    "e prea corect cu toți concurenții",
+    "strigă prea tare",
+    "nu greșește"
+   ],
+   "Starterul nu ajută pe nimeni."
+  ],
+  [
+   "De ce respectăm decizia arbitrului, chiar dacă nu ne place?",
+   "fără arbitru respectat, jocul devine ceartă",
+   [
+    "arbitrul are mereu dreptate absolută",
+    "ca să nu primim notă mică",
+    "nu e nevoie"
+   ],
+   "Respectul pentru arbitru ține jocul în ordine."
+  ],
+  [
+   "Ce face un arbitru corect dacă greșește colegul lui de echipă?",
+   "fluieră greșeala",
+   [
+    "se face că nu vede, ca să-l ajute",
+    "îl laudă",
+    "pleacă"
+   ],
+   "Arbitrul e corect cu toți."
+  ],
+  [
+   "De ce e important ca arbitrul să fie corect, chiar dacă e colegul nostru?",
+   "ca jocul să fie drept pentru ambele echipe",
+   [
+    "ca echipa lui să câștige mai ușor",
+    "ca să fie lăudat de colegi și de profesor",
+    "nu e important"
+   ],
+   "Arbitrul e ca un judecător."
+  ],
+  [
+   "De ce se schimbă rolurile de la un joc la altul?",
+   "ca fiecare să fie și arbitru, și jucător",
+   [
+    "ca să se termine ora mai repede",
+    "ca să ne certăm pe roluri",
+    "ca să pierdem"
+   ],
+   "Fiecare încearcă toate rolurile."
+  ],
+  [
+   "De ce aruncăm o monedă la început?",
+   "ca alegerea să fie dreaptă",
+   [
+    "ca să câștige căpitanul mai mare",
+    "ca s-o păstrăm",
+    "ca să ne jucăm"
+   ],
+   "Moneda decide la întâmplare."
+  ],
+  [
+   "Ce alege căpitanul care a câștigat aruncarea monedei?",
+   "terenul sau mingea",
+   [
+    "câștigătorul jocului",
+    "arbitrul",
+    "jucătorii adversarilor"
+   ],
+   "Moneda dă dreptul de alegere."
+  ],
+  [
+   "Ce înseamnă că căpitanul nu e un șef care poruncește?",
+   "ajută echipa să lucreze împreună",
+   [
+    "face tot ce vrea el, fără să întrebe",
+    "ceartă colegii",
+    "joacă singur"
+   ],
+   "Căpitanul organizează și încurajează."
+  ],
+  [
+   "Ce greșeală face o căpitană care țipă la arbitru?",
+   "nu vorbește politicos",
+   [
+    "vorbește prea politicos",
+    "apără echipa corect",
+    "nu greșește"
+   ],
+   "Căpitanul vorbește politicos cu arbitrul."
+  ],
+  [
+   "Ce ar face un căpitan bun când echipa pierde la pauză?",
+   "îi încurajează pe colegi",
+   [
+    "îi ceartă pe toți la pauză",
+    "renunță la joc",
+    "dă vina pe arbitru"
+   ],
+   "Încurajarea dă putere."
+  ],
+  [
+   "De ce semnează toți membrii afișul cu regulile?",
+   "toți se angajează să le respecte",
+   [
+    "doar ca să aibă autografele colegilor",
+    "ca să fie afișul colorat",
+    "nu contează"
+   ],
+   "Semnătura e o promisiune."
+  ],
+  [
+   "Care regulă NU ar fi bună pe afișul echipei?",
+   "câștigăm cu orice preț",
+   [
+    "jucăm cinstit",
+    "pasăm tuturor colegilor din echipă",
+    "ne încurajăm"
+   ],
+   "Fair-play e mai important decât victoria."
+  ],
+  [
+   "De ce spunem „Mulțumim pentru joc!” adversarilor?",
+   "fără ei n-am fi avut întrecere",
+   [
+    "ca să-i păcălim",
+    "pentru că am pierdut",
+    "pentru că așa cere arbitrul la final"
+   ],
+   "Adversarii ne-au ajutat să jucăm."
+  ],
+  [
+   "Ce arată un câștigător bun?",
+   "bucurie fără să râdă de ceilalți",
+   [
+    "bucurie și glume pe seama celor care au pierdut",
+    "supărare",
+    "tăcere totală"
+   ],
+   "Ne bucurăm, dar respectăm adversarii."
+  ],
+  [
+   "Ce ar spune un câștigător bun?",
+   "Ați jucat bine!",
+   [
+    "Ați pierdut, sunteți slabi!",
+    "Nu mai jucați niciodată!",
+    "Noi suntem cei mai buni, voi nimic!"
+   ],
+   "Un compliment pentru adversari."
+  ],
+  [
+   "Ce ar face un sportiv bun care a pierdut?",
+   "îi felicită pe câștigători",
+   [
+    "dă vina pe arbitru",
+    "pleacă fără să dea mâna",
+    "aruncă mingea departe"
+   ],
+   "Felicitarea arată fair-play."
+  ],
+  [
+   "Ce înseamnă că o înfrângere devine o lecție?",
+   "învățăm ce să facem mai bine",
+   [
+    "uităm repede jocul",
+    "ne supărăm pe colegi și nu mai vorbim",
+    "nu mai jucăm"
+   ],
+   "Fiecare înfrângere ne învață ceva."
+  ],
+  [
+   "Ce greșeală face Vlad: după înfrângere spune „E vina arbitrului”?",
+   "dă vina pe altul",
+   [
+    "învață din greșeală",
+    "își felicită adversarii",
+    "nu greșește"
+   ],
+   "Căutăm ce putem face mai bine, nu un vinovat."
+  ],
+  [
+   "Ce greșeală face Ana: după victorie îi arată pe adversari și râde?",
+   "nu respectă adversarii",
+   [
+    "joacă prea cinstit",
+    "se bucură corect, ca un sportiv",
+    "nu greșește"
+   ],
+   "Nu râdem de cei care au pierdut."
+  ],
+  [
+   "Ce spui la discuția de după joc?",
+   "un lucru bun și unul de îmbunătățit",
+   [
+    "doar ce au greșit ceilalți",
+    "doar cât de buni suntem",
+    "nimic"
+   ],
+   "Analiza ne ajută să creștem."
+  ],
+  [
+   "Care e ordinea corectă a comenzilor?",
+   "Pe locuri, Atenție, Start",
+   [
+    "Start, Atenție, Pe locuri",
+    "Atenție, Start, Pe locuri",
+    "Pe locuri, Start, Atenție"
+   ],
+   "Comenzile au o ordine fixă."
+  ],
+  [
+   "Care rol cere să fii corect ca un judecător?",
+   "arbitrul",
+   [
+    "căpitanul",
+    "starterul",
+    "spectatorul"
+   ],
+   "Arbitrul aplică regulile cu dreptate."
+  ],
+  [
+   "Care rol cere să vorbești în numele echipei?",
+   "căpitanul",
+   [
+    "arbitrul",
+    "starterul",
+    "cronometrorul"
+   ],
+   "Căpitanul reprezintă echipa."
+  ],
+  [
+   "Care rol cere comenzi clare și pauze egale?",
+   "starterul",
+   [
+    "arbitrul",
+    "căpitanul",
+    "portarul"
+   ],
+   "Starterul pornește corect."
+  ],
+  [
+   "Care e diferența dintre arbitru și căpitan?",
+   "arbitrul e neutru, căpitanul e din echipă",
+   [
+    "arbitrul e din echipă, căpitanul e neutru",
+    "sunt la fel",
+    "niciunul nu contează"
+   ],
+   "Arbitrul nu ține cu nimeni."
+  ],
+  [
+   "Ce faci dacă ești arbitru și nu ai văzut bine o fază?",
+   "o spun cinstit și hotărăsc corect",
+   [
+    "dau dreptate prietenului meu",
+    "mă fac că nu s-a întâmplat nimic",
+    "plec"
+   ],
+   "Arbitrul e cinstit."
+  ],
+  [
+   "Ce face un jucător bun când arbitrul fluieră o greșeală a lui?",
+   "acceptă și continuă jocul",
+   [
+    "se ceartă cu arbitrul până la final",
+    "plânge și pleacă",
+    "aruncă mingea"
+   ],
+   "Acceptăm decizia."
+  ],
+  [
+   "Ce i-ai spune unui coleg supărat că a pierdut?",
+   "data viitoare va fi mai bine",
+   [
+    "ai pierdut din cauza ta, numai a ta",
+    "nu mai juca",
+    "e numai vina ta"
+   ],
+   "Îl încurajăm."
+  ],
+  [
+   "De ce își strâng mâna căpitanii la început?",
+   "ca semn de respect",
+   [
+    "ca să se certe",
+    "ca să-și ia mingea",
+    "ca să plece"
+   ],
+   "Jocul începe cu respect."
+  ],
+  [
+   "Ce s-ar întâmpla dacă n-ar exista arbitru?",
+   "ar fi mai multe certuri despre reguli",
+   [
+    "jocul ar fi mai corect",
+    "nimeni n-ar greși",
+    "nimic"
+   ],
+   "Arbitrul ține ordinea."
+  ],
+  [
+   "Ce s-ar întâmpla dacă n-ar exista starter?",
+   "n-ar ști nimeni când pornim",
+   [
+    "am porni toți la timp",
+    "cursa ar fi mai dreaptă",
+    "nimic"
+   ],
+   "Starterul ne dă startul comun."
+  ],
+  [
+   "Decizia arbitrului o respectăm doar când ne convine.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "O respectăm chiar dacă nu ne place."
+  ],
+  [
+   "Doar echipa care câștigă dă mâna la final.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Ambele echipe își strâng mâna."
+  ],
+  [
+   "Starterul aleargă și el în cursă.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Starterul doar pornește cursa."
+  ],
+  [
+   "Ce e mai important: să câștigi sau să joci cinstit?",
+   "să joci cinstit",
+   [
+    "să câștigi cu orice preț",
+    "să râzi de alții",
+    "să nu joci"
+   ],
+   "Fair-play e mai important."
+  ],
+  [
+   "Ce simte echipa când căpitanul o încurajează?",
+   "curaj",
+   [
+    "rușine",
+    "frică",
+    "plictiseală"
+   ],
+   "Încurajarea dă curaj."
+  ],
+  [
+   "Ce înseamnă „fair-play”?",
+   "joc cinstit și respectuos",
+   [
+    "joc cu trișare",
+    "joc fără reguli",
+    "joc doar pentru câștig, cu orice preț"
+   ],
+   "Fair-play înseamnă respect și corectitudine."
+  ],
+  [
+   "Ce înseamnă „adversar”?",
+   "jucătorul din echipa cealaltă",
+   [
+    "dușmanul pe viață",
+    "colegul din echipa mea",
+    "arbitrul"
+   ],
+   "Adversarul e cel cu care ne întrecem."
+  ],
+  [
+   "Ce înseamnă „înfrângere”?",
+   "pierderea jocului",
+   [
+    "câștigarea jocului",
+    "egalitatea",
+    "pauza"
+   ],
+   "Înfrângerea e opusul victoriei."
+  ],
+  [
+   "Ce înseamnă „victorie”?",
+   "câștigarea jocului",
+   [
+    "pierderea jocului",
+    "începutul jocului",
+    "o ceartă"
+   ],
+   "Victoria e câștigul."
+  ],
+  [
+   "Ce faci dacă colegul tău e starter și uită comanda „Atenție!”?",
+   "îi amintesc politicos",
+   [
+    "râd de el",
+    "pornesc oricum, fără comandă",
+    "mă supăr"
+   ],
+   "Ne ajutăm colegii."
+  ],
+  [
+   "Ce faci la sfârșitul jocului, indiferent de scor?",
+   "strâng mâna adversarilor",
+   [
+    "plec repede acasă",
+    "mă laud",
+    "îi ignor pe toți"
+   ],
+   "Ne strângem mâna."
+  ],
+  [
+   "Cine fluieră când un jucător greșește?",
+   "arbitrul",
+   [
+    "căpitanul echipei adverse",
+    "starterul de la linie",
+    "un spectator"
+   ],
+   "Arbitrul aplică regulile."
+  ],
+  [
+   "Ce face căpitanul după ce ghicește moneda?",
+   "alege",
+   [
+    "aruncă din nou moneda",
+    "pleacă de pe teren",
+    "dă moneda adversarului"
+   ],
+   "Alege terenul sau mingea."
+  ],
+  [
+   "Ce se scrie pe afișul echipei?",
+   "regulile",
+   [
+    "numele adversarilor, ca să râdem",
+    "scorul de anul trecut",
+    "nimic"
+   ],
+   "Regulile echipei."
+  ],
+  [
+   "Ce e mai important la final?",
+   "respectul",
+   [
+    "scorul, cu orice preț",
+    "cine a strigat mai tare",
+    "lauda"
+   ],
+   "Ne strângem mâna, indiferent de scor."
+  ],
+  [
+   "Cine e neutru în joc?",
+   "arbitrul",
+   [
+    "căpitanul echipei gazdă",
+    "jucătorii",
+    "suporterii"
+   ],
+   "Arbitrul nu ține cu nimeni."
+  ],
+  [
+   "Ce primește echipa al cărei căpitan ghicește moneda?",
+   "dreptul de a alege",
+   [
+    "un punct în plus, din start",
+    "victoria",
+    "o minge nouă"
+   ],
+   "Alege terenul sau mingea."
+  ]
+ ],
+ "greu": [
+  [
+   "Ce ordine e corectă la începutul unui meci pe echipe?",
+   "căpitanii dau mâna, arbitrul aruncă moneda, se alege terenul",
+   [
+    "se alege terenul, apoi căpitanii se ceartă pe minge, apoi pornim",
+    "arbitrul joacă, apoi aruncă moneda",
+    "jocul începe fără căpitani"
+   ],
+   "Strângere de mână, monedă, alegere."
+  ],
+  [
+   "Ce ordine e corectă la finalul unui joc?",
+   "dăm mâna, mulțumim, ne adunăm echipa",
+   [
+    "plecăm imediat, fără să vorbim cu nimeni",
+    "ne certăm, apoi dăm mâna",
+    "râdem, apoi plecăm"
+   ],
+   "Respect, apoi analiza jocului."
+  ],
+  [
+   "Ce greșeală e în propoziția: „Starterul strigă Start! când vrea prietenul lui”?",
+   "starterul trebuie să fie corect cu toți",
+   [
+    "starterul trebuie să alerge și el în cursă",
+    "nu există starter",
+    "nu e nicio greșeală"
+   ],
+   "Starterul nu ține cu nimeni."
+  ],
+  [
+   "Ce greșeală e în propoziția: „Căpitanul le poruncește colegilor”?",
+   "căpitanul ajută și încurajează",
+   [
+    "căpitanul nu vorbește deloc cu echipa",
+    "căpitanul e arbitru",
+    "nu e nicio greșeală"
+   ],
+   "Căpitanul nu e un șef care poruncește."
+  ],
+  [
+   "Ce greșeală e în propoziția: „După victorie râdem de adversari”?",
+   "ne bucurăm fără să râdem de ei",
+   [
+    "plângem",
+    "nu ne bucurăm deloc",
+    "nu e nicio greșeală în propoziție"
+   ],
+   "Câștigătorul bun respectă adversarii."
+  ],
+  [
+   "Ce greșeală e în propoziția: „Decizia arbitrului o respectăm doar dacă ne place”?",
+   "o respectăm mereu",
+   [
+    "n-o respectăm niciodată",
+    "arbitrul nu decide",
+    "nu e nicio greșeală"
+   ],
+   "Respectăm decizia și când nu ne place."
+  ],
+  [
+   "De ce ar fi nedrept un start fără pauze egale?",
+   "unii ar putea ghici startul",
+   [
+    "toți ar porni deodată, la fel",
+    "ar fi mai corect",
+    "nu ar fi nedrept"
+   ],
+   "Pauza egală e dreaptă."
+  ],
+  [
+   "Mihai pornește înainte de „Start!”, dar ajunge ultimul. Mai e nevoie de reluare?",
+   "da, startul greșit se reia",
+   [
+    "nu, oricum a pierdut cursa",
+    "nu, doar dacă era primul",
+    "nu, niciodată"
+   ],
+   "Regula e aceeași pentru toți."
+  ],
+  [
+   "Doi copii pornesc înainte de „Start!”. Câți au făcut start greșit?",
+   "2",
+   [
+    "1",
+    "0",
+    "3"
+   ],
+   "Fiecare a plecat înainte de comandă."
+  ],
+  [
+   "Sunt 2 echipe a câte 8 jucători, plus un arbitru și un starter. Câți copii sunt?",
+   "18",
+   [
+    "16",
+    "10",
+    "17"
+   ],
+   "8 + 8 + 1 + 1 = 18."
+  ],
+  [
+   "O echipă are 10 copii. Fiecare spune 2 lucruri după joc. Câte lucruri se spun?",
+   "20",
+   [
+    "12",
+    "10",
+    "8"
+   ],
+   "10 × 2 = 20."
+  ],
+  [
+   "Echipa Roșie a câștigat cu 5 la 3. Cu câte puncte a câștigat?",
+   "2",
+   [
+    "8",
+    "3",
+    "5"
+   ],
+   "5 − 3 = 2."
+  ],
+  [
+   "Arbitrul a numărat 7 puncte pentru A și 4 pentru B. Câte puncte s-au marcat în total?",
+   "11",
+   [
+    "3",
+    "7",
+    "10"
+   ],
+   "7 + 4 = 11."
+  ],
+  [
+   "Cum ar trebui să reacționeze o echipă care a pierdut la un singur punct?",
+   "felicită adversarii și caută ce să îmbunătățească",
+   [
+    "dă vina pe arbitru, care a numărat greșit punctele",
+    "refuză să dea mâna",
+    "nu mai joacă"
+   ],
+   "Înfrângerea e o lecție."
+  ],
+  [
+   "Ce lucru ar putea spune o echipă că „a mers bine” după o înfrângere?",
+   "am pasat tuturor colegilor",
+   [
+    "am câștigat",
+    "arbitrul a greșit",
+    "adversarii au trișat de câteva ori"
+   ],
+   "Găsim și lucrurile bune."
+  ],
+  [
+   "Ce lucru ar putea spune echipa că „putem face mai bine”?",
+   "să ne privim mai des înainte de pasă",
+   [
+    "să dăm vina pe arbitru data viitoare",
+    "să nu mai pasăm",
+    "să ne certăm mai tare"
+   ],
+   "Căutăm ce depinde de noi."
+  ],
+  [
+   "De ce e bine ca fiecare să fie, pe rând, și arbitru?",
+   "înțelege cât de greu e să judeci corect",
+   [
+    "ca să se odihnească de alergare un joc întreg",
+    "ca să aibă putere",
+    "ca să câștige echipa lui"
+   ],
+   "Înțelegem rolul arbitrului."
+  ],
+  [
+   "Ce calitate are un starter bun?",
+   "este clar și neutru",
+   [
+    "aleargă cel mai repede din clasă",
+    "aruncă bine",
+    "e cel mai înalt"
+   ],
+   "Comenzile clare și corectitudinea."
+  ],
+  [
+   "Ce calitate are un arbitru bun?",
+   "este corect cu ambele echipe",
+   [
+    "ține cu prietenii lui din echipă",
+    "fluieră doar uneori",
+    "nu știe regulile"
+   ],
+   "Arbitrul aplică regulile la fel pentru toți."
+  ],
+  [
+   "Ce calitate are un căpitan bun?",
+   "încurajează și organizează echipa",
+   [
+    "poruncește și ceartă",
+    "joacă singur",
+    "se ceartă cu arbitrul"
+   ],
+   "Căpitanul ajută echipa."
+  ],
+  [
+   "Ce rol ai, dacă spui „Pe locuri! Atenție! Start!”, apoi te uiți cine a plecat primul?",
+   "starter",
+   [
+    "căpitan",
+    "jucător",
+    "suporter"
+   ],
+   "Starterul pornește și urmărește startul."
+  ],
+  [
+   "Ce rol ai, dacă alegi terenul după ce ai ghicit moneda?",
+   "căpitan",
+   [
+    "arbitru",
+    "starter",
+    "spectator"
+   ],
+   "Căpitanul alege pentru echipă."
+  ],
+  [
+   "Ce rol ai, dacă numeri punctele și anunți rezultatul?",
+   "arbitru",
+   [
+    "starter",
+    "căpitan",
+    "suporter"
+   ],
+   "Arbitrul anunță rezultatul."
+  ],
+  [
+   "Moneda are două fețe. Câte variante poate alege căpitanul când ghicește?",
+   "2",
+   [
+    "1",
+    "3",
+    "4"
+   ],
+   "Una din cele două fețe."
+  ],
+  [
+   "Ce ar fi nedrept la aruncarea monedei?",
+   "să aleagă arbitrul tot timpul aceeași echipă",
+   [
+    "să arunce moneda în aer, sus, deasupra capului",
+    "să ghicească un căpitan",
+    "să se strângă mâna"
+   ],
+   "Moneda trebuie să decidă la întâmplare."
+  ],
+  [
+   "De ce spun câștigătorii „Ați jucat bine!”?",
+   "arată respect pentru efortul adversarilor",
+   [
+    "ca să-i păcălească",
+    "pentru că au pierdut",
+    "ca să-i supere"
+   ],
+   "Respectăm efortul tuturor."
+  ],
+  [
+   "Ce poate învăța o echipă care a câștigat?",
+   "ce a mers bine, ca să repete",
+   [
+    "nimic, pentru că a câștigat deja",
+    "să râdă de alții",
+    "să nu mai joace"
+   ],
+   "Și victoria ne învață ceva."
+  ],
+  [
+   "Ce ar face un copil care a greșit și a pierdut punctul echipei?",
+   "își cere scuze și încearcă din nou",
+   [
+    "se ascunde în vestiar până la final",
+    "dă vina pe altul",
+    "pleacă"
+   ],
+   "Recunoaștem greșeala."
+  ],
+  [
+   "Ce ar face colegii unui copil care a pierdut punctul echipei?",
+   "îl încurajează",
+   [
+    "îl ceartă",
+    "îl scot din echipă",
+    "râd"
+   ],
+   "Ne sprijinim colegii."
+  ],
+  [
+   "Ce s-ar întâmpla dacă echipele n-ar respecta arbitrul?",
+   "jocul s-ar transforma în ceartă",
+   [
+    "jocul ar fi mai frumos și mai liniștit",
+    "am câștiga toți",
+    "nimic"
+   ],
+   "Respectul ține jocul în ordine."
+  ],
+  [
+   "Ce regulă de pe afiș ajută un coleg nou?",
+   "pasăm tuturor",
+   [
+    "pasăm doar celor buni",
+    "jucăm fără el",
+    "nu-i explicăm nimic"
+   ],
+   "Toți primesc mingea."
+  ],
+  [
+   "Dacă tu ești arbitru și echipa ta greșește, ce faci?",
+   "fluier greșeala, ca la oricine",
+   [
+    "mă fac că nu văd, că e echipa mea",
+    "le dau puncte",
+    "ies din joc"
+   ],
+   "Arbitrul e corect cu toți."
+  ],
+  [
+   "Ce ar spune un căpitan politicos arbitrului?",
+   "„Vă rog, putem întreba ceva?”",
+   [
+    "„Ai greșit, nu știi nimic!”",
+    "„Pleacă de aici!”",
+    "nimic, doar țipă"
+   ],
+   "Vorbim politicos."
+  ],
+  [
+   "De ce un sportiv adevărat dă mâna și după o înfrângere grea?",
+   "arată respect și fair-play",
+   [
+    "e obligat de arbitru",
+    "vrea să se răzbune",
+    "nu are de ales"
+   ],
+   "Fair-play înseamnă respect."
+  ],
+  [
+   "Ce lipsește din comenzi: Pe locuri! ___ Start!",
+   "Atenție!",
+   [
+    "Gata!",
+    "Stop!",
+    "Gol!"
+   ],
+   "A doua comandă e „Atenție!”."
+  ],
+  [
+   "Ce lipsește: căpitanii își strâng mâna, iar arbitrul aruncă o ___.",
+   "monedă",
+   [
+    "minge",
+    "cretă",
+    "eșarfă"
+   ],
+   "Moneda decide alegerea."
+  ],
+  [
+   "Ce lipsește: după joc, echipa spune un lucru care a mers bine și unul de ___.",
+   "îmbunătățit",
+   [
+    "uitat repede",
+    "ascuns de profesor",
+    "aruncat"
+   ],
+   "Așa învățăm."
+  ],
+  [
+   "Ce lecție de viață ne dau rolurile din joc?",
+   "că fiecare are o responsabilitate",
+   [
+    "că doar câștigul contează în viață",
+    "că regulile nu contează",
+    "că arbitrul nu e necesar"
+   ],
+   "Fiecare rol e important."
+  ],
+  [
+   "Unde mai întâlnești un arbitru, în afara orei de sport?",
+   "la meciurile de fotbal de la televizor",
+   [
+    "la ora de muzică",
+    "la cumpărături",
+    "la masă"
+   ],
+   "Arbitrii conduc meciurile."
+  ],
+  [
+   "De ce e greu să fii arbitru?",
+   "trebuie să decizi corect și repede",
+   [
+    "nu faci nimic toată ora",
+    "doar fluieri",
+    "joci cu echipa"
+   ],
+   "Deciziile trebuie luate pe loc."
+  ],
+  [
+   "Ce faci dacă un coleg contestă decizia ta de arbitru?",
+   "explic calm regula",
+   [
+    "țip la el",
+    "schimb decizia ca să nu se supere",
+    "plec"
+   ],
+   "Explicăm calm."
+  ],
+  [
+   "Ana a fost starter, Dan arbitru. În jocul următor, ce roluri pot avea?",
+   "altele, de jucători sau alte roluri",
+   [
+    "aceleași pentru totdeauna",
+    "niciun rol",
+    "doar spectatori"
+   ],
+   "Rolurile se schimbă."
+  ],
+  [
+   "Ce s-ar întâmpla dacă un căpitan ar pasa doar prietenilor?",
+   "colegii s-ar simți lăsați deoparte",
+   [
+    "echipa ar fi mai unită și mai veselă",
+    "ar câștiga sigur",
+    "nimic"
+   ],
+   "Pasăm tuturor."
+  ],
+  [
+   "Ce înseamnă un sportiv „care știe să piardă”?",
+   "acceptă înfrângerea cu calm și învață",
+   [
+    "se ceartă cu toată lumea după fiecare meci",
+    "nu joacă niciodată",
+    "câștigă mereu"
+   ],
+   "Știe să piardă frumos."
+  ],
+  [
+   "Care propoziție e corectă?",
+   "ambele echipe își strâng mâna la final",
+   [
+    "doar câștigătorii dau mâna",
+    "nimeni nu dă mâna",
+    "doar arbitrul dă mâna"
+   ],
+   "Toți își strâng mâna."
+  ],
+  [
+   "Care propoziție e greșită?",
+   "starterul ține cu o echipă",
+   [
+    "arbitrul fluieră greșelile",
+    "căpitanul vorbește politicos",
+    "ne strângem mâna la final"
+   ],
+   "Starterul e neutru."
+  ],
+  [
+   "Iepu încheie: starterul pornește corect, arbitrul aplică regulile, căpitanul ajută echipa. Ce mai spune?",
+   "câștig sau pierd, dau mâna și învăț",
+   [
+    "câștig sau pierd, plec supărat",
+    "doar câștigătorii dau mâna",
+    "arbitrul nu contează"
+   ],
+   "Fair-play la final."
+  ],
+  [
+   "Care rol nu ia parte la alergare?",
+   "starterul",
+   [
+    "căpitanul echipei care aleargă",
+    "jucătorii",
+    "ultimul alergător"
+   ],
+   "Starterul doar pornește cursa."
+  ],
+  [
+   "Ce face starterul după un start greșit?",
+   "reia",
+   [
+    "lasă cursa să meargă până la capăt",
+    "dă un punct celui grăbit",
+    "pleacă"
+   ],
+   "Întrecerea se reia."
+  ],
+  [
+   "Câte comenzi spune starterul?",
+   "3",
+   [
+    "2",
+    "4",
+    "5"
+   ],
+   "Pe locuri, Atenție, Start."
+  ],
+  [
+   "Arbitrul aruncă moneda de 2 ori pe meci. Câte aruncări sunt în 3 meciuri?",
+   "6",
+   [
+    "5",
+    "3",
+    "9"
+   ],
+   "3 × 2 = 6."
+  ],
+  [
+   "Ce cuvânt descrie un arbitru bun?",
+   "corect",
+   [
+    "prietenos doar cu o echipă",
+    "grăbit",
+    "tăcut"
+   ],
+   "Arbitrul e corect cu toți."
+  ],
+  [
+   "Ce face echipa după ce dă mâna cu adversarii?",
+   "se adună",
+   [
+    "pleacă fiecare acasă, fără să vorbească",
+    "se ceartă",
+    "aruncă mingile"
+   ],
+   "Echipa discută jocul."
+  ]
+ ]
+}

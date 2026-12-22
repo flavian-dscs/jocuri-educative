@@ -1,0 +1,1552 @@
+{
+ "id": "3-limba-moderna-la-magazin",
+ "titlu": "La magazin: cerem un produs",
+ "clasa": 3,
+ "materie": "limba-moderna",
+ "usor": [
+  [
+   "Cum se spune „magazin” în engleză?",
+   "shop",
+   [
+    "school",
+    "sheep",
+    "shoe"
+   ],
+   "Magazinul = shop."
+  ],
+  [
+   "Ce înseamnă bread?",
+   "pâine",
+   [
+    "brânză",
+    "lapte",
+    "suc"
+   ],
+   "Bread = pâine."
+  ],
+  [
+   "Ce înseamnă milk?",
+   "lapte",
+   [
+    "miere",
+    "pâine",
+    "mere"
+   ],
+   "Milk = lapte."
+  ],
+  [
+   "Ce înseamnă cheese?",
+   "brânză",
+   [
+    "cireșe",
+    "pâine",
+    "lapte"
+   ],
+   "Cheese = brânză."
+  ],
+  [
+   "Ce înseamnă apples?",
+   "mere",
+   [
+    "pere",
+    "banane",
+    "ouă"
+   ],
+   "Apples = mere."
+  ],
+  [
+   "Ce înseamnă juice?",
+   "suc",
+   [
+    "apă",
+    "ceai",
+    "supă"
+   ],
+   "Juice = suc."
+  ],
+  [
+   "Ce înseamnă bananas?",
+   "banane",
+   [
+    "mere",
+    "portocale",
+    "prune"
+   ],
+   "Bananas = banane."
+  ],
+  [
+   "🍞 Cum se spune în engleză?",
+   "bread",
+   [
+    "milk",
+    "cheese",
+    "butter"
+   ],
+   "🍞 = bread."
+  ],
+  [
+   "🥛 Cum se spune în engleză?",
+   "milk",
+   [
+    "juice",
+    "bread",
+    "water melon"
+   ],
+   "🥛 = milk."
+  ],
+  [
+   "🧀 Cum se spune în engleză?",
+   "cheese",
+   [
+    "chips",
+    "bread",
+    "chicken"
+   ],
+   "🧀 = cheese."
+  ],
+  [
+   "🍎 Cum se spune în engleză?",
+   "apple",
+   [
+    "orange",
+    "banana",
+    "pineapple"
+   ],
+   "🍎 = apple."
+  ],
+  [
+   "🍌 Cum se spune în engleză?",
+   "banana",
+   [
+    "apple",
+    "lemon",
+    "strawberry"
+   ],
+   "🍌 = banana."
+  ],
+  [
+   "🧃 Cum se spune în engleză?",
+   "juice",
+   [
+    "milk",
+    "tea",
+    "cheese"
+   ],
+   "🧃 = juice."
+  ],
+  [
+   "Ce înseamnă shop assistant?",
+   "vânzător",
+   [
+    "cumpărător",
+    "bucătar",
+    "șofer"
+   ],
+   "Shop assistant = vânzătorul."
+  ],
+  [
+   "Ce înseamnă Can I help you?",
+   "Vă pot ajuta?",
+   [
+    "Pot să primesc?",
+    "Altceva?",
+    "Cât costă?"
+   ],
+   "Așa ne întâmpină vânzătorul."
+  ],
+  [
+   "Ce înseamnă Good morning!",
+   "Bună dimineața!",
+   [
+    "Bună seara!",
+    "Noapte bună!",
+    "La revedere!"
+   ],
+   "Good morning = bună dimineața."
+  ],
+  [
+   "Ce înseamnă please?",
+   "vă rog",
+   [
+    "mulțumesc",
+    "poftim",
+    "la revedere"
+   ],
+   "Please face cererea politicoasă."
+  ],
+  [
+   "Ce înseamnă Thank you?",
+   "Mulțumesc",
+   [
+    "Vă rog",
+    "Poftim",
+    "Bună ziua"
+   ],
+   "Thank you = mulțumesc."
+  ],
+  [
+   "Ce înseamnă Here you are?",
+   "Poftim.",
+   [
+    "Mulțumesc.",
+    "La revedere.",
+    "Vă rog."
+   ],
+   "Vânzătorul ne dă produsul."
+  ],
+  [
+   "Ce înseamnă Goodbye?",
+   "La revedere",
+   [
+    "Bună ziua",
+    "Mulțumesc",
+    "Vă rog"
+   ],
+   "Goodbye = la revedere."
+  ],
+  [
+   "Ce înseamnă Anything else?",
+   "Altceva?",
+   [
+    "Cât costă?",
+    "Vă pot ajuta?",
+    "Ce oră e?"
+   ],
+   "Vânzătorul întreabă dacă mai vrem ceva."
+  ],
+  [
+   "Ce înseamnă Sorry, no?",
+   "Îmi pare rău, nu.",
+   [
+    "Da, sigur.",
+    "Mulțumesc mult.",
+    "Poftim, avem."
+   ],
+   "Produsul lipsește."
+  ],
+  [
+   "Ce cuvânt face cererea politicoasă?",
+   "please",
+   [
+    "shop",
+    "some",
+    "cheese"
+   ],
+   "Please nu lipsește niciodată."
+  ],
+  [
+   "Vânzătorul spune Here you are. Ce îi răspunzi?",
+   "Thank you!",
+   [
+    "Can I help you?",
+    "Good morning!",
+    "Here you are!"
+   ],
+   "Mulțumim când primim."
+  ],
+  [
+   "Ce spune vânzătorul când intrăm?",
+   "Can I help you?",
+   [
+    "Here you are, goodbye.",
+    "Thank you, please.",
+    "Two apples, please."
+   ],
+   "Ne întreabă dacă ne poate ajuta."
+  ],
+  [
+   "Cum ceri pâine politicos?",
+   "Can I have some bread, please?",
+   [
+    "Bread! Give me!",
+    "Here you are, bread.",
+    "Can I help you, bread?"
+   ],
+   "Cerem cu Can I have... please."
+  ],
+  [
+   "Cum ceri lapte politicos?",
+   "Can I have some milk, please?",
+   [
+    "Milk, now!",
+    "Here you are, milk.",
+    "Can I help you with milk?"
+   ],
+   "Can I have some milk, please?"
+  ],
+  [
+   "Cum ceri brânză politicos?",
+   "Can I have some cheese, please?",
+   [
+    "Cheese! Give me cheese!",
+    "Here you are, cheese.",
+    "I like cheese, goodbye."
+   ],
+   "Please nu lipsește."
+  ],
+  [
+   "Cum ceri scurt două mere?",
+   "Two apples, please.",
+   [
+    "Two apples, goodbye.",
+    "Here you are, apples.",
+    "Apples two, thank."
+   ],
+   "Two apples, please."
+  ],
+  [
+   "Cum ceri o sticlă de suc?",
+   "A bottle of juice, please.",
+   [
+    "A juice of bottle, please.",
+    "Bottle juice give.",
+    "Here you are, juice."
+   ],
+   "A bottle of juice = o sticlă de suc."
+  ],
+  [
+   "Ce înseamnă A bottle of juice?",
+   "o sticlă de suc",
+   [
+    "un pahar cu lapte",
+    "o cutie de brânză",
+    "o felie de pâine"
+   ],
+   "Bottle = sticlă."
+  ],
+  [
+   "Ce înseamnă Two apples, please?",
+   "Două mere, vă rog.",
+   [
+    "Două mere, mulțumesc.",
+    "Douăsprezece mere.",
+    "Doi copii, vă rog."
+   ],
+   "Two = doi/două."
+  ],
+  [
+   "Nu mai vrei nimic. Ce răspunzi la Anything else?",
+   "No, thank you.",
+   [
+    "Yes, please, more.",
+    "Here you are.",
+    "Can I help you?"
+   ],
+   "No, thank you = nu, mulțumesc."
+  ],
+  [
+   "Cum întrebi „Aveți banane?”",
+   "Have you got any bananas?",
+   [
+    "Here you are, bananas.",
+    "I like bananas.",
+    "Two bananas are here."
+   ],
+   "Have you got any...?"
+  ],
+  [
+   "Ce înseamnă Have you got any apples?",
+   "Aveți mere?",
+   [
+    "Vreți mere?",
+    "Câte mere?",
+    "Îmi plac merele."
+   ],
+   "Have you got = aveți."
+  ],
+  [
+   "Cine este profesorul din lecție?",
+   "Feni",
+   [
+    "Iepu",
+    "Ursi",
+    "Cifo"
+   ],
+   "Feni ne învață engleza."
+  ],
+  [
+   "Cu cine îi place lui Feni să meargă la magazin?",
+   "cu bunica",
+   [
+    "cu un străin",
+    "singur noaptea",
+    "cu pisica"
+   ],
+   "Copilul din lecție merge cu bunica."
+  ],
+  [
+   "Când pleci din magazin, ce spui?",
+   "Goodbye!",
+   [
+    "Good morning!",
+    "Can I help you?",
+    "Here you are!"
+   ],
+   "Goodbye = la revedere."
+  ],
+  [
+   "Please și thank you sunt cuvinte politicoase.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Le folosim mereu la magazin."
+  ],
+  [
+   "Here you are înseamnă „mulțumesc”.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Here you are = poftim."
+  ],
+  [
+   "Ce produs NU este o mâncare?",
+   "shop",
+   [
+    "bread",
+    "cheese",
+    "apple"
+   ],
+   "Shop = magazin."
+  ],
+  [
+   "Care e o băutură?",
+   "milk",
+   [
+    "bread",
+    "cheese",
+    "apples"
+   ],
+   "Milk = lapte."
+  ],
+  [
+   "Care e un fruct?",
+   "banana",
+   [
+    "bread",
+    "cheese",
+    "milk"
+   ],
+   "Banana e un fruct."
+  ],
+  [
+   "Ce înseamnă some bread?",
+   "niște pâine",
+   [
+    "o pâine mare",
+    "două pâini",
+    "fără pâine"
+   ],
+   "Some = niște."
+  ],
+  [
+   "Unde cumpărăm pâine, mere și lapte?",
+   "la shop",
+   [
+    "la school",
+    "la clock",
+    "la bed"
+   ],
+   "Shop = magazin."
+  ],
+  [
+   "Ce spui când intri în magazin dimineața?",
+   "Good morning!",
+   [
+    "Goodbye!",
+    "Good night!",
+    "Sorry, no!"
+   ],
+   "Salutăm la intrare."
+  ],
+  [
+   "Ce spunem după ce primim produsul?",
+   "Thank you.",
+   [
+    "Please.",
+    "Sorry.",
+    "Anything else?"
+   ],
+   "Mulțumim."
+  ],
+  [
+   "Ce întreabă vânzătorul după ce ne dă pâinea?",
+   "Anything else?",
+   [
+    "Good morning?",
+    "How old are you?",
+    "What time is it?"
+   ],
+   "Altceva?"
+  ],
+  [
+   "Mai vrei lapte. Ce răspunzi la Anything else?",
+   "Yes, some milk, please.",
+   [
+    "No, thank you.",
+    "Here you are, milk.",
+    "Goodbye, milk."
+   ],
+   "Spunem ce mai vrem, cu please."
+  ],
+  [
+   "Cine întreabă Can I help you?",
+   "vânzătorul",
+   [
+    "cumpărătorul",
+    "profesorul",
+    "bunica"
+   ],
+   "Vânzătorul ne întâmpină."
+  ],
+  [
+   "Cine spune Here you are?",
+   "vânzătorul",
+   [
+    "cumpărătorul",
+    "bunicul",
+    "pisica"
+   ],
+   "Vânzătorul ne dă produsul."
+  ]
+ ],
+ "normal": [
+  [
+   "Ordonează dialogul: 1) Can I have some bread, please? 2) Good morning! Can I help you? 3) Here you are. Ce vine primul?",
+   "Good morning! Can I help you?",
+   [
+    "Can I have some bread, please?",
+    "Here you are.",
+    "Thank you. Goodbye!"
+   ],
+   "Vânzătorul ne întâmpină primul."
+  ],
+  [
+   "Vânzătorul: Good morning! Can I help you? Ce răspunzi?",
+   "Can I have some milk, please?",
+   [
+    "Here you are, thank you very much.",
+    "Goodbye, milk.",
+    "Anything else?"
+   ],
+   "Ceri ce ai nevoie."
+  ],
+  [
+   "Vânzătorul: Here you are. Anything else? Nu mai vrei nimic.",
+   "No, thank you. Goodbye!",
+   [
+    "Yes, here you are.",
+    "Can I help you?",
+    "Good morning! Anything else?"
+   ],
+   "Mulțumim și ne luăm rămas-bun."
+  ],
+  [
+   "Vânzătorul: Sorry, no. Ce spui frumos?",
+   "OK, thank you. Goodbye!",
+   [
+    "No! Why not?",
+    "Here you are.",
+    "Can I help you, please?"
+   ],
+   "Mulțumim chiar dacă nu au."
+  ],
+  [
+   "Ce întrebi ca să afli dacă au brânză?",
+   "Have you got any cheese?",
+   [
+    "Here you are, some cheese.",
+    "Can I help cheese?",
+    "I am cheese, please, thank you."
+   ],
+   "Have you got any...?"
+  ],
+  [
+   "Ce întrebi ca să afli dacă au suc?",
+   "Have you got any juice?",
+   [
+    "Here you are, juice.",
+    "Juice is good, goodbye.",
+    "Can you juice me?"
+   ],
+   "Have you got any juice?"
+  ],
+  [
+   "Ce înseamnă Can I have some cheese, please?",
+   "Pot să primesc niște brânză, vă rog?",
+   [
+    "Aveți brânză?",
+    "Îmi place foarte mult brânza, mulțumesc.",
+    "Poftim brânza."
+   ],
+   "Can I have = pot să primesc."
+  ],
+  [
+   "Ce înseamnă Have you got any milk?",
+   "Aveți lapte?",
+   [
+    "Vreți lapte?",
+    "Poftim lapte.",
+    "Îmi dați lapte?"
+   ],
+   "Have you got any = aveți."
+  ],
+  [
+   "Ce înseamnă Yes, some milk, please?",
+   "Da, niște lapte, vă rog.",
+   [
+    "Nu, mulțumesc.",
+    "Poftim laptele.",
+    "Aveți lapte?"
+   ],
+   "Mai cerem ceva."
+  ],
+  [
+   "Ce înseamnă No, thank you?",
+   "Nu, mulțumesc.",
+   [
+    "Da, vă rog.",
+    "Poftim.",
+    "Îmi pare foarte rău."
+   ],
+   "Răspuns politicos."
+  ],
+  [
+   "Ce înseamnă OK, thank you. Goodbye!?",
+   "Bine, mulțumesc. La revedere!",
+   [
+    "Bună dimineața, vă rog!",
+    "Poftim, altceva?",
+    "Îmi pare rău, nu."
+   ],
+   "Ne luăm rămas-bun politicos."
+  ],
+  [
+   "Completează: Can I ___ some bread, please?",
+   "have",
+   [
+    "help",
+    "got",
+    "are"
+   ],
+   "Can I have = pot să primesc."
+  ],
+  [
+   "Completează: Can I ___ you? (spune vânzătorul)",
+   "help",
+   [
+    "have",
+    "got",
+    "are"
+   ],
+   "Can I help you? = vă pot ajuta?"
+  ],
+  [
+   "Completează: Here you ___.",
+   "are",
+   [
+    "have",
+    "is",
+    "help"
+   ],
+   "Here you are = poftim."
+  ],
+  [
+   "Completează: Have you ___ any bananas?",
+   "got",
+   [
+    "have",
+    "help",
+    "are"
+   ],
+   "Have you got any...?"
+  ],
+  [
+   "Completează: Two apples, ___.",
+   "please",
+   [
+    "goodbye",
+    "sorry",
+    "here"
+   ],
+   "Cerem cu please."
+  ],
+  [
+   "Completează: A ___ of juice, please.",
+   "bottle",
+   [
+    "bread",
+    "cheese",
+    "shop"
+   ],
+   "O sticlă = a bottle."
+  ],
+  [
+   "Completează: No, thank ___.",
+   "you",
+   [
+    "me",
+    "please",
+    "are"
+   ],
+   "No, thank you."
+  ],
+  [
+   "Ce lipsește din cererea „Can I have some milk?” ca să fie politicoasă?",
+   "please",
+   [
+    "goodbye",
+    "here",
+    "sorry"
+   ],
+   "Please nu lipsește niciodată."
+  ],
+  [
+   "Ana vrea pâine și lapte. Ce spune?",
+   "Can I have some bread and milk, please?",
+   [
+    "Here you are, bread and milk.",
+    "Have you bread and milk, goodbye, thank you?",
+    "Bread and milk, sorry."
+   ],
+   "And = și."
+  ],
+  [
+   "Ce cere copilul: Can I have some apples, please?",
+   "mere",
+   [
+    "pâine",
+    "banane",
+    "lapte"
+   ],
+   "Apples = mere."
+  ],
+  [
+   "Ce cere copilul: A bottle of milk, please.",
+   "o sticlă de lapte",
+   [
+    "o sticlă de suc",
+    "o cutie de brânză",
+    "două pâini"
+   ],
+   "Bottle of milk."
+  ],
+  [
+   "Ce întreabă copilul: Have you got any bananas?",
+   "dacă au banane",
+   [
+    "câte banane sunt",
+    "dacă îi plac bananele",
+    "cât costă bananele"
+   ],
+   "Have you got = aveți."
+  ],
+  [
+   "Vânzătorul răspunde: Sorry, no. Ce înseamnă?",
+   "nu au produsul",
+   [
+    "au produsul",
+    "e închis magazinul",
+    "produsul e gratis"
+   ],
+   "Sorry, no = îmi pare rău, nu avem."
+  ],
+  [
+   "Cine spune Anything else?",
+   "vânzătorul",
+   [
+    "cumpărătorul",
+    "bunica",
+    "casierul de la bancă"
+   ],
+   "Vânzătorul întreabă dacă mai vrem ceva."
+  ],
+  [
+   "Cine spune Can I have some bread, please?",
+   "cumpărătorul",
+   [
+    "vânzătorul",
+    "brutarul care coace",
+    "nimeni"
+   ],
+   "Clientul cere pâine."
+  ],
+  [
+   "Care e răspunsul potrivit la Can I help you?",
+   "Yes, two apples, please.",
+   [
+    "Here you are.",
+    "Thank you, goodbye, see you.",
+    "Can I help you?"
+   ],
+   "Spunem ce vrem."
+  ],
+  [
+   "Care e răspunsul potrivit la Here you are.",
+   "Thank you!",
+   [
+    "Here you are!",
+    "Good morning!",
+    "Have you got any?"
+   ],
+   "Mulțumim."
+  ],
+  [
+   "Care e răspunsul potrivit la Anything else?",
+   "No, thank you.",
+   [
+    "Here you are.",
+    "Good morning!",
+    "Can I help you?"
+   ],
+   "Spunem dacă mai vrem ceva."
+  ],
+  [
+   "Care cerere e politicoasă?",
+   "Can I have some juice, please?",
+   [
+    "Juice! Now!",
+    "Give me some juice, quickly!",
+    "I want juice, go!"
+   ],
+   "Folosim Can I have și please."
+  ],
+  [
+   "Care cerere NU e politicoasă?",
+   "Give me bread!",
+   [
+    "Can I have some bread, please?",
+    "Some bread, please.",
+    "Two apples, please."
+   ],
+   "Lipsesc please și Can I have."
+  ],
+  [
+   "Unde se spune dialogul cu bread, Anything else?",
+   "la brutărie",
+   [
+    "la școală",
+    "la doctor",
+    "în parc"
+   ],
+   "Brutăria vinde pâine."
+  ],
+  [
+   "Ce înseamnă some?",
+   "niște",
+   [
+    "toate",
+    "niciuna",
+    "o sută"
+   ],
+   "Some bread = niște pâine."
+  ],
+  [
+   "Ce înseamnă any în întrebarea Have you got any bananas?",
+   "vreo / niște",
+   [
+    "toate, până la ultima",
+    "mari",
+    "galbene"
+   ],
+   "Aveți (niște) banane?"
+  ],
+  [
+   "Ce produs nu se cere cu some, ci se numără?",
+   "two apples",
+   [
+    "some milk",
+    "some cheese",
+    "some bread"
+   ],
+   "Merele le numărăm."
+  ],
+  [
+   "Care cuvânt e de prisos: bread, milk, cheese, shop?",
+   "shop",
+   [
+    "bread",
+    "milk",
+    "cheese"
+   ],
+   "Shop nu e mâncare."
+  ],
+  [
+   "Care cuvânt e de prisos: please, thank you, goodbye, cheese?",
+   "cheese",
+   [
+    "please",
+    "thank you",
+    "goodbye"
+   ],
+   "Cheese e mâncare, celelalte sunt formule politicoase."
+  ],
+  [
+   "Vânzătorul ne întâmpină cu Goodbye!",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Vânzătorul spune Can I help you?"
+  ],
+  [
+   "Când primim produsul spunem Here you are.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Here you are spune vânzătorul; noi spunem Thank you."
+  ],
+  [
+   "Have you got any bananas? înseamnă Aveți banane?",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Have you got = aveți."
+  ],
+  [
+   "Ce spune bunica dacă vrea două sticle de lapte?",
+   "Two bottles of milk, please.",
+   [
+    "Two milk of bottles, please.",
+    "Here you are, two milks.",
+    "Have you two milk?"
+   ],
+   "Bottles = sticle."
+  ],
+  [
+   "Ce spune Tom dacă vrea trei mere?",
+   "Three apples, please.",
+   [
+    "Three apple, goodbye.",
+    "Here you are, three.",
+    "Apples three, thank you."
+   ],
+   "Three apples, please."
+  ],
+  [
+   "Cum ceri politicos niște banane?",
+   "Can I have some bananas, please?",
+   [
+    "Bananas, give me some now!",
+    "Here you are, bananas.",
+    "Can I help you, bananas?"
+   ],
+   "Can I have... please."
+  ],
+  [
+   "Cum răspunzi dacă mai vrei și brânză?",
+   "Yes, some cheese, please.",
+   [
+    "No, thank you.",
+    "Here you are.",
+    "Sorry, no cheese."
+   ],
+   "Spunem ce mai vrem."
+  ],
+  [
+   "Ce spui la final, după cumpărături?",
+   "Thank you. Goodbye!",
+   [
+    "Good morning! Can I help you?",
+    "Anything else?",
+    "Here you are."
+   ],
+   "Mulțumim și ne luăm rămas-bun."
+  ],
+  [
+   "Ce înseamnă bottle?",
+   "sticlă",
+   [
+    "felie de pâine",
+    "cutie de carton",
+    "pungă de plastic"
+   ],
+   "A bottle of juice = o sticlă de suc."
+  ],
+  [
+   "Ce înseamnă Can I have some bread, please?",
+   "Pot primi pâine, vă rog?",
+   [
+    "Aveți pâine?",
+    "Poftim pâinea.",
+    "Îmi place pâinea."
+   ],
+   "Cerem politicos."
+  ],
+  [
+   "Cum ceri politicos niște suc?",
+   "Can I have some juice, please?",
+   [
+    "Juice, juice, give me now!",
+    "Here you are, juice.",
+    "Have you juice goodbye?"
+   ],
+   "Can I have... please."
+  ],
+  [
+   "Ce spune vânzătorul când îți dă merele?",
+   "Here you are.",
+   [
+    "Thank you very much.",
+    "Good morning!",
+    "Have you got any apples?"
+   ],
+   "Poftim."
+  ],
+  [
+   "Vânzătorul întreabă Anything else? Vrei și pâine.",
+   "Yes, some bread, please.",
+   [
+    "No, thank you, goodbye.",
+    "Here you are, bread.",
+    "Sorry, no bread."
+   ],
+   "Spunem ce mai vrem."
+  ],
+  [
+   "Ce produs ceri cu „Some cheese, please”?",
+   "brânză",
+   [
+    "lapte, într-o sticlă",
+    "pâine",
+    "mere roșii"
+   ],
+   "Cheese = brânză."
+  ],
+  [
+   "Ce produs ceri cu „Some milk, please”?",
+   "lapte",
+   [
+    "brânză, felii",
+    "suc de mere",
+    "banane"
+   ],
+   "Milk = lapte."
+  ]
+ ],
+ "greu": [
+  [
+   "Ordonează dialogul: Here you are. / Can I have some milk, please? / Thank you. Goodbye!",
+   "Can I have some milk, please? – Here you are. – Thank you. Goodbye!",
+   [
+    "Here you are. – Can I have some milk, please? – Thank you. Goodbye!",
+    "Thank you. Goodbye! – Here you are. – Can I have some milk, please?",
+    "Here you are. – Thank you. Goodbye! – Can I have some milk, please?"
+   ],
+   "Cerem, primim, mulțumim."
+  ],
+  [
+   "Ce lipsește din dialog? A: Good morning! Can I help you? B: ___ A: Here you are.",
+   "Can I have some cheese, please?",
+   [
+    "Thank you. Goodbye!",
+    "Anything else, please?",
+    "Sorry, no."
+   ],
+   "B cere ceva."
+  ],
+  [
+   "Ce lipsește? A: Here you are. Anything else? B: ___",
+   "No, thank you. Goodbye!",
+   [
+    "Can I help you?",
+    "Here you are.",
+    "Good morning! Can I help you?"
+   ],
+   "B nu mai vrea nimic."
+  ],
+  [
+   "Ce lipsește? A: Have you got any bananas? B: Sorry, no. A: ___",
+   "OK, thank you. Goodbye!",
+   [
+    "Here you are.",
+    "Can I help you?",
+    "Yes, some bananas, please."
+   ],
+   "Mulțumim frumos."
+  ],
+  [
+   "Ce lipsește? A: Can I have some juice, please? B: ___ A: Thank you!",
+   "Here you are.",
+   [
+    "Can I help you?",
+    "Anything else?",
+    "Have you got any juice?"
+   ],
+   "Vânzătorul ne dă sucul."
+  ],
+  [
+   "Vânzătorul spune Sorry, no. Ce întrebare a fost înainte?",
+   "Have you got any bananas?",
+   [
+    "Thank you very much. Goodbye!",
+    "Here you are.",
+    "Good morning!"
+   ],
+   "Sorry, no răspunde la „aveți...?”."
+  ],
+  [
+   "Vânzătorul spune Here you are. Ce s-a cerut înainte?",
+   "Can I have some bread, please?",
+   [
+    "Anything else?",
+    "Goodbye! See you tomorrow!",
+    "Sorry, no."
+   ],
+   "Here you are vine după o cerere."
+  ],
+  [
+   "Cumpărătorul spune No, thank you. Ce a întrebat vânzătorul?",
+   "Anything else?",
+   [
+    "Here you are.",
+    "Good morning!",
+    "Sorry, no."
+   ],
+   "No, thank you răspunde la „Altceva?”."
+  ],
+  [
+   "Ce greșeală e în „Can I have some bread?” spus la magazin?",
+   "lipsește please",
+   [
+    "lipsește bread",
+    "e greșit some",
+    "nu e nicio greșeală"
+   ],
+   "Please nu lipsește niciodată."
+  ],
+  [
+   "Ce greșeală e în „Here you are!” spus de cumpărător când primește pâinea?",
+   "trebuia Thank you!",
+   [
+    "trebuia Good morning!",
+    "trebuia Anything else?",
+    "nu e nicio greșeală"
+   ],
+   "Cumpărătorul mulțumește."
+  ],
+  [
+   "Ce greșeală e în „Have you got any cheese? – Here you are, sorry.”?",
+   "trebuia Here you are sau Sorry, no",
+   [
+    "trebuia Good morning",
+    "trebuia Can I help you",
+    "nu e nicio greșeală"
+   ],
+   "Ori are, ori nu are."
+  ],
+  [
+   "Ordonează cuvintele: have / I / some / Can / milk / please",
+   "Can I have some milk, please?",
+   [
+    "Can I milk have some, please?",
+    "I can have some milk, please?",
+    "Have I can some milk, please?"
+   ],
+   "Can I have some..., please?"
+  ],
+  [
+   "Ordonează cuvintele: got / you / Have / any / apples",
+   "Have you got any apples?",
+   [
+    "You have got any apples?",
+    "Have any you got apples?",
+    "Got you have any apples?"
+   ],
+   "Have you got any...?"
+  ],
+  [
+   "Ordonează cuvintele: you / are / Here",
+   "Here you are.",
+   [
+    "You are here.",
+    "Are you here?",
+    "Here are you."
+   ],
+   "Here you are = poftim."
+  ],
+  [
+   "Ordonează cuvintele: I / you / help / Can",
+   "Can I help you?",
+   [
+    "I can help you?",
+    "Can you help I?",
+    "Help I can you?"
+   ],
+   "Vânzătorul întreabă: Can I help you?"
+  ],
+  [
+   "Ana cere: Two apples and a bottle of juice, please. Ce cumpără?",
+   "două mere și o sticlă de suc",
+   [
+    "două sticle de suc și un măr",
+    "doisprezece mere",
+    "o pâine și lapte"
+   ],
+   "Two apples + a bottle of juice."
+  ],
+  [
+   "Dan cere: Some bread and some cheese, please. Ce cumpără?",
+   "pâine și brânză",
+   [
+    "lapte și suc",
+    "mere și banane",
+    "pâine și lapte de vacă"
+   ],
+   "Bread = pâine, cheese = brânză."
+  ],
+  [
+   "Bunica cere three apples, apoi încă two apples. Câte mere are?",
+   "cinci",
+   [
+    "trei",
+    "două",
+    "douăzeci"
+   ],
+   "3 + 2 = 5."
+  ],
+  [
+   "Tom cere two bottles of milk și one bottle of juice. Câte sticle are?",
+   "trei",
+   [
+    "două",
+    "una",
+    "patru"
+   ],
+   "2 + 1 = 3."
+  ],
+  [
+   "Vânzătorul are five bananas. Tu ceri two bananas. Câte îi rămân?",
+   "trei",
+   [
+    "două",
+    "cinci",
+    "șapte"
+   ],
+   "5 − 2 = 3."
+  ],
+  [
+   "Ce poți răspunde la Can I help you? dacă vrei doar să te uiți?",
+   "No, thank you.",
+   [
+    "Here you are.",
+    "Sorry, no.",
+    "Anything else?"
+   ],
+   "Răspuns politicos."
+  ],
+  [
+   "Ce formulă folosești ca să ceri ceva?",
+   "Can I have...?",
+   [
+    "Here you are...",
+    "Have you got... goodbye",
+    "Sorry, no..."
+   ],
+   "Can I have = pot să primesc."
+  ],
+  [
+   "Ce formulă folosești ca să afli dacă un produs există?",
+   "Have you got any...?",
+   [
+    "Can I help you?",
+    "Here you are.",
+    "No, thank you."
+   ],
+   "Have you got any = aveți?"
+  ],
+  [
+   "Care e diferența dintre Can I have? și Have you got?",
+   "Can I have cere, Have you got întreabă dacă există",
+   [
+    "sunt la fel, amândouă cer ceva",
+    "Have you got cere, Can I have mulțumește",
+    "amândouă înseamnă poftim"
+   ],
+   "Prima cere, a doua întreabă."
+  ],
+  [
+   "Care e diferența dintre Here you are și Thank you?",
+   "Here you are dă, Thank you mulțumește",
+   [
+    "sunt la fel, amândouă mulțumesc",
+    "Here you are mulțumește, Thank you dă produsul",
+    "Thank you înseamnă poftim"
+   ],
+   "Vânzătorul dă, clientul mulțumește."
+  ],
+  [
+   "Ce ar spune un vânzător politicos dacă nu are lapte?",
+   "Sorry, no.",
+   [
+    "Here you are.",
+    "Can I help you?",
+    "Yes, some milk."
+   ],
+   "Îmi pare rău, nu avem."
+  ],
+  [
+   "Ce ar spune un client politicos după Sorry, no?",
+   "OK, thank you.",
+   [
+    "Give me milk!",
+    "Here you are.",
+    "Why? Give me some!"
+   ],
+   "Rămânem politicoși."
+  ],
+  [
+   "Care dialog e cel mai politicos?",
+   "Can I have some bread, please? – Here you are. – Thank you!",
+   [
+    "Bread! – Here. – Bye.",
+    "Give me bread! – Here you are. – Goodbye.",
+    "Bread, now! – Sorry, no. – Why?"
+   ],
+   "Folosim please și thank you."
+  ],
+  [
+   "Ce înseamnă tot dialogul: Can I have some juice, please? – Sorry, no.",
+   "Pot primi suc? – Îmi pare rău, nu avem.",
+   [
+    "Aveți suc? – Poftim.",
+    "Vreau suc. – Mulțumesc.",
+    "Poftim suc. – Nu, mulțumesc."
+   ],
+   "Sucul lipsește."
+  ],
+  [
+   "Unde ai auzi Can I help you? în afara magazinului?",
+   "la biblioteca școlii",
+   [
+    "în pat, seara",
+    "în pădure, singur",
+    "sub apă"
+   ],
+   "Oricine ne poate oferi ajutor."
+  ],
+  [
+   "Ce cuvânt e de prisos: Here you are, Thank you, Goodbye, Bananas?",
+   "Bananas",
+   [
+    "Thank you",
+    "Goodbye",
+    "Here you are"
+   ],
+   "Bananas e un produs."
+  ],
+  [
+   "Ce cuvânt e de prisos: bread, cheese, milk, please?",
+   "please",
+   [
+    "bread",
+    "cheese",
+    "milk"
+   ],
+   "Please e cuvânt politicos."
+  ],
+  [
+   "Ce fac cuvintele please și thank you într-un dialog?",
+   "îl fac politicos",
+   [
+    "îl fac mai scurt",
+    "îl fac nepoliticos",
+    "nu schimbă nimic"
+   ],
+   "Politețea contează."
+  ],
+  [
+   "Ce spui dacă vrei o sticlă de lapte și o pâine?",
+   "A bottle of milk and some bread, please.",
+   [
+    "A milk of bottle and bread, goodbye.",
+    "Here you are, milk and bread.",
+    "Have you bread milk?"
+   ],
+   "And leagă produsele."
+  ],
+  [
+   "Feni încheie: cerem cu Can I have, spunem please și thank you. Ce întreabă vânzătorul la final?",
+   "Anything else?",
+   [
+    "Can I have?",
+    "Here you are?",
+    "How old are you?"
+   ],
+   "Altceva?"
+  ],
+  [
+   "Ce lipsește? A: Can I help you? B: Two apples, please. A: ___ B: Thank you!",
+   "Here you are.",
+   [
+    "Good morning! Can I help you?",
+    "Sorry, no apples.",
+    "Anything else, goodbye?"
+   ],
+   "Vânzătorul dă merele."
+  ],
+  [
+   "Vânzătorul are milk, bread și cheese, dar nu are bananas. Ce răspunde la Have you got any bananas?",
+   "Sorry, no.",
+   [
+    "Here you are, bananas.",
+    "Yes, here you are.",
+    "Can I help you, bananas?"
+   ],
+   "Nu are banane."
+  ],
+  [
+   "Vânzătorul are apples. Ce răspunde la Have you got any apples?",
+   "Yes, here you are.",
+   [
+    "Sorry, no apples here.",
+    "No, thank you.",
+    "Good morning, goodbye."
+   ],
+   "Are mere."
+  ],
+  [
+   "Ce produs NU e în lecție?",
+   "chocolate",
+   [
+    "bread",
+    "milk",
+    "cheese"
+   ],
+   "Lecția: bread, milk, cheese, apples, juice, bananas."
+  ],
+  [
+   "Ce produse sunt băuturi?",
+   "milk și juice",
+   [
+    "bread și cheese",
+    "apples și bananas",
+    "bread și milk"
+   ],
+   "Le bem."
+  ],
+  [
+   "Ce produse sunt fructe?",
+   "apples și bananas",
+   [
+    "bread și milk",
+    "cheese și juice",
+    "milk și cheese"
+   ],
+   "Le culegem din pomi."
+  ],
+  [
+   "Ai cerut 4 apples și primești doar 3. Câte mai ceri?",
+   "one",
+   [
+    "two",
+    "three",
+    "four"
+   ],
+   "4 − 3 = 1."
+  ],
+  [
+   "Ce spui dacă vrei încă o sticlă de suc?",
+   "One more bottle of juice, please.",
+   [
+    "One juice of bottle, goodbye.",
+    "Here you are, juice.",
+    "Sorry, no juice."
+   ],
+   "One more = încă unul."
+  ],
+  [
+   "Care propoziție e o întrebare a vânzătorului?",
+   "Anything else?",
+   [
+    "Can I have some milk, please?",
+    "Thank you. Goodbye!",
+    "Two apples, please."
+   ],
+   "Vânzătorul întreabă: altceva?"
+  ],
+  [
+   "Care propoziție e spusă de cumpărător?",
+   "Two apples, please.",
+   [
+    "Can I help you?",
+    "Here you are.",
+    "Anything else?"
+   ],
+   "Cumpărătorul cere."
+  ],
+  [
+   "De ce spune clientul OK, thank you, deși nu a primit nimic?",
+   "rămâne politicos",
+   [
+    "e supărat",
+    "a primit produsul",
+    "vrea să plece fără să plătească"
+   ],
+   "Politețea contează mereu."
+  ],
+  [
+   "Ce greșeală e în „Here you are bread, please”, spus de cumpărător?",
+   "trebuia Can I have some bread, please?",
+   [
+    "trebuia Goodbye, bread",
+    "trebuia Thank you, bread",
+    "nu e nicio greșeală"
+   ],
+   "Cumpărătorul cere, nu dă."
+  ],
+  [
+   "Ce răspuns NU se potrivește la Can I help you?",
+   "Here you are.",
+   [
+    "Yes, some milk, please.",
+    "Two apples, please.",
+    "Can I have some bread, please?"
+   ],
+   "Here you are spune vânzătorul."
+  ],
+  [
+   "Ordonează: else / Anything",
+   "Anything else?",
+   [
+    "Else anything?",
+    "Anything? Else.",
+    "Else, anything else?"
+   ],
+   "Anything else?"
+  ],
+  [
+   "Ce cuvânt lipsește: Have you got ___ bananas?",
+   "any",
+   [
+    "some of",
+    "a",
+    "the bottle"
+   ],
+   "Have you got any...?"
+  ],
+  [
+   "Ce cuvânt lipsește: Can I have ___ bread, please?",
+   "some",
+   [
+    "any of",
+    "a bottle",
+    "got"
+   ],
+   "Some bread = niște pâine."
+  ],
+  [
+   "Ce cuvânt lipsește: Good ___! Can I help you?",
+   "morning",
+   [
+    "goodbye",
+    "please",
+    "thank"
+   ],
+   "Good morning!"
+  ]
+ ]
+}

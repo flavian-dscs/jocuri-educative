@@ -1,0 +1,1509 @@
+{
+ "id": "3-educatie-fizica-atletism-alergare",
+ "titlu": "Școala alergării: alergarea de viteză cu start din picioare și alergarea de rezistență",
+ "clasa": 3,
+ "materie": "educatie-fizica",
+ "usor": [
+  [
+   "Ce facem înainte de orice alergare?",
+   "ne încălzim",
+   [
+    "alergăm direct cât putem de repede",
+    "mâncăm mult",
+    "ne culcăm puțin"
+   ],
+   "Mers, alergare ușoară, rotiri de glezne și genunchi."
+  ],
+  [
+   "Ce rotim la încălzire?",
+   "gleznele și genunchii",
+   [
+    "doar urechile și nasul",
+    "degetele de la mâini",
+    "nimic, stăm"
+   ],
+   "Rotirile pregătesc încheieturile."
+  ],
+  [
+   "Unde alergăm?",
+   "pe terenul de sport sau în parc",
+   [
+    "pe stradă, printre mașini",
+    "pe scările blocului",
+    "în parcare"
+   ],
+   "Nu alergăm pe stradă."
+  ],
+  [
+   "Cum exersăm alergarea acasă?",
+   "doar pe loc",
+   [
+    "pe hol, cât mai repede, dus-întors",
+    "pe scări",
+    "printre mobile"
+   ],
+   "Acasă doar exerciții pe loc."
+  ],
+  [
+   "Ce ne învață exercițiile școlii alergării?",
+   "pașii corecți",
+   [
+    "să stăm nemișcați cât mai mult",
+    "să aruncăm departe",
+    "să înotăm"
+   ],
+   "Pași corecți, alergare frumoasă."
+  ],
+  [
+   "La alergarea cu genunchii sus, până unde ridicăm genunchii?",
+   "la nivelul șoldului",
+   [
+    "până la bărbie, cât mai sus",
+    "puțin de tot, la gleznă",
+    "deloc"
+   ],
+   "La nivelul șoldului."
+  ],
+  [
+   "La alergarea cu genunchii sus, cum stăm?",
+   "pe vârfuri, cu spatele drept",
+   [
+    "pe călcâie, cu spatele cocoșat",
+    "culcați pe spate",
+    "pe genunchi"
+   ],
+   "Spatele drept, pe vârfuri."
+  ],
+  [
+   "La pendularea gambei înapoi, unde ducem călcâiele?",
+   "spre șezut",
+   [
+    "înainte, spre minge",
+    "lateral, spre coleg",
+    "în sus, spre umăr"
+   ],
+   "Călcâiele vin spre șezut."
+  ],
+  [
+   "La pendularea gambei, cum sunt orientați genunchii?",
+   "în jos",
+   [
+    "în sus, spre piept",
+    "lateral, în afară",
+    "spre spate"
+   ],
+   "Genunchii stau orientați în jos."
+  ],
+  [
+   "Ce este pasul săltat?",
+   "un pas și o mică săritură pe același picior",
+   [
+    "o săritură mare în lungime, cu elan",
+    "un pas înapoi",
+    "mers pe loc"
+   ],
+   "Apoi schimbăm piciorul."
+  ],
+  [
+   "Cât timp facem acasă fiecare exercițiu, pe loc?",
+   "câte 10 secunde",
+   [
+    "câte o oră, fără oprire",
+    "câte o secundă",
+    "câte o zi"
+   ],
+   "Zece secunde, cu pauză scurtă."
+  ],
+  [
+   "Pe ce fel de covor exersăm acasă?",
+   "pe unul care nu alunecă",
+   [
+    "pe unul ud, care alunecă",
+    "pe o pătură pe gresie",
+    "pe pat"
+   ],
+   "Covorul nu trebuie să alunece."
+  ],
+  [
+   "Cum sunt brațele la alergare?",
+   "îndoite din cot",
+   [
+    "întinse, ca două bețe de lemn",
+    "lipite de corp, nemișcate",
+    "deasupra capului"
+   ],
+   "Cam în unghi drept."
+  ],
+  [
+   "Cum se mișcă brațele la alergare?",
+   "înainte și înapoi",
+   [
+    "în cerc, ca o elice",
+    "peste piept, încrucișat",
+    "deloc"
+   ],
+   "Pe lângă corp."
+  ],
+  [
+   "Brațul stâng merge înainte odată cu piciorul...",
+   "drept",
+   [
+    "stâng, din aceeași parte",
+    "niciunul",
+    "amândouă"
+   ],
+   "Brațele în opoziție cu picioarele."
+  ],
+  [
+   "Cum stau umerii la alergare?",
+   "relaxați",
+   [
+    "ridicați până la urechi, încordați",
+    "lăsați mult în față",
+    "strânși tare"
+   ],
+   "Umerii relaxați."
+  ],
+  [
+   "Câte faze are o cursă de viteză?",
+   "4",
+   [
+    "2",
+    "3",
+    "6"
+   ],
+   "Start, accelerare, viteză maximă, sosire."
+  ],
+  [
+   "Prima fază a cursei de viteză este...",
+   "startul",
+   [
+    "sosirea la linie",
+    "accelerarea",
+    "viteza maximă"
+   ],
+   "Pornim din picioare."
+  ],
+  [
+   "Ultima fază a cursei de viteză este...",
+   "sosirea",
+   [
+    "startul din picioare",
+    "accelerarea",
+    "încălzirea"
+   ],
+   "Trecem linia de sosire."
+  ],
+  [
+   "Cum pornim la cursa de viteză în clasa a treia?",
+   "din picioare",
+   [
+    "culcați pe spate, de pe saltea",
+    "așezați pe bancă",
+    "din genunchi, rotindu-ne"
+   ],
+   "Startul din picioare."
+  ],
+  [
+   "Pe ce parte a tălpii alergăm la viteză?",
+   "pe pingea",
+   [
+    "pe călcâie, apăsat",
+    "pe marginea tălpii",
+    "pe degetele mici"
+   ],
+   "Pingeaua e partea din față a tălpii."
+  ],
+  [
+   "Cum sunt pașii la viteză?",
+   "repezi și elastici",
+   [
+    "lenți și apăsați, ca de uriaș",
+    "înapoi",
+    "pe loc"
+   ],
+   "Pași iuți."
+  ],
+  [
+   "Unde privim la viteză?",
+   "spre sosire",
+   [
+    "la picioare, în jos",
+    "în spate, la colegi",
+    "spre cer"
+   ],
+   "Privirea înainte."
+  ],
+  [
+   "La sosire încetinim?",
+   "nu, trecem linia în viteză",
+   [
+    "da, ne oprim chiar înainte de linie",
+    "da, la jumătatea cursei",
+    "da, de la start"
+   ],
+   "Încetinim abia după linie."
+  ],
+  [
+   "Când încetinim la o cursă de viteză?",
+   "după linia de sosire",
+   [
+    "înainte de linia de sosire",
+    "la jumătatea cursei",
+    "imediat după start"
+   ],
+   "Treptat, după linie.",
+   "🏁"
+  ],
+  [
+   "Ce își aruncă alergătorii buni înainte, pe linia de sosire?",
+   "pieptul",
+   [
+    "mâinile, ca să atingă panglica",
+    "un picior",
+    "capul pe spate"
+   ],
+   "Pieptul atinge primul linia."
+  ],
+  [
+   "Cum alergăm la rezistență?",
+   "mai încet, dar mult timp",
+   [
+    "cât mai repede, dar puțin",
+    "doar pe loc",
+    "doar înapoi"
+   ],
+   "Fără oprire, câteva minute."
+  ],
+  [
+   "Cum sunt pașii la alergarea de rezistență?",
+   "mai scurți",
+   [
+    "foarte lungi, ca la săritură",
+    "doar pe vârfuri, sus",
+    "înapoi"
+   ],
+   "Pași mai scurți, piciorul calcă moale."
+  ],
+  [
+   "Cum calcă piciorul la rezistență?",
+   "moale, pe toată talpa",
+   [
+    "apăsat, doar pe călcâie",
+    "doar pe degete",
+    "pe marginea tălpii"
+   ],
+   "Calcă moale, pe toată talpa."
+  ],
+  [
+   "Pe unde inspirăm la alergarea de rezistență?",
+   "pe nas",
+   [
+    "pe urechi",
+    "nu inspirăm deloc",
+    "doar pe gură, tare"
+   ],
+   "Inspirăm pe nas, expirăm pe gură."
+  ],
+  [
+   "Pe unde expirăm la alergarea de rezistență?",
+   "pe gură",
+   [
+    "pe urechi",
+    "nu expirăm deloc",
+    "pe ochi"
+   ],
+   "Expirăm pe gură."
+  ],
+  [
+   "Cum respirăm la rezistență?",
+   "în ritmul pașilor",
+   [
+    "la întâmplare, cum se nimerește",
+    "ținând aerul",
+    "foarte rar"
+   ],
+   "De exemplu, trei pași inspir, trei pași expir."
+  ],
+  [
+   "Ce e un junghi?",
+   "o înțepătură în coastă când alergi",
+   [
+    "o minge de alergare",
+    "un fel de start",
+    "o pauză lungă"
+   ],
+   "Junghiul trece de obicei repede."
+  ],
+  [
+   "Ai un junghi. Ce faci mai întâi?",
+   "încetinesc și respir adânc",
+   [
+    "alerg mai repede, ca să treacă",
+    "mă așez brusc pe jos",
+    "țin respirația"
+   ],
+   "Încetinim, respirăm adânc, apăsăm ușor locul."
+  ],
+  [
+   "Cu ce apeși ușor locul junghiului?",
+   "cu palma",
+   [
+    "cu pumnul, foarte tare",
+    "cu genunchiul",
+    "cu nimic"
+   ],
+   "Apăsăm ușor cu palma."
+  ],
+  [
+   "Ce faci dacă te doare tare sau amețești?",
+   "mă opresc și spun profesorului",
+   [
+    "continui, ca să termin cursa",
+    "alerg mai repede",
+    "nu spun nimic"
+   ],
+   "Ne oprim și anunțăm."
+  ],
+  [
+   "Exercițiul în care ducem călcâiele spre șezut se numește...",
+   "pendularea gambei",
+   [
+    "genunchii sus, la nivelul șoldului",
+    "pasul săltat",
+    "startul"
+   ],
+   "Pendularea gambei înapoi."
+  ],
+  [
+   "Pas, mică săritură pe același picior, apoi schimb. Este...",
+   "pasul săltat",
+   [
+    "pasul lateral, adăugat",
+    "pendularea gambei",
+    "mersul fandat"
+   ],
+   "Pasul săltat."
+  ],
+  [
+   "Câte exerciții are școala alergării din lecție?",
+   "3",
+   [
+    "1",
+    "5",
+    "10"
+   ],
+   "Genunchii sus, pendularea gambei, pasul săltat."
+  ],
+  [
+   "Care e un exercițiu din școala alergării?",
+   "genunchii sus",
+   [
+    "statul în echilibru pe un picior",
+    "aruncarea la coș",
+    "săritura de pe bancă"
+   ],
+   "Genunchii sus, pendularea gambei, pasul săltat."
+  ],
+  [
+   "Ce ne dă alergarea de rezistență?",
+   "o inimă puternică",
+   [
+    "mușchi mari la brațe, imediat",
+    "mai multă înălțime",
+    "ochi mai buni"
+   ],
+   "Rezistența antrenează inima și plămânii."
+  ],
+  [
+   "Ce faci între exercițiile de acasă?",
+   "o pauză scurtă și respir liniștit",
+   [
+    "un sprint pe hol",
+    "o săritură de pe pat",
+    "nimic, continui"
+   ],
+   "Pauza ne ajută."
+  ],
+  [
+   "Adevărat sau fals: la cursa de viteză încetinim înainte de linia de sosire.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Trecem linia în viteză maximă."
+  ],
+  [
+   "Adevărat sau fals: la alergarea de rezistență inspirăm pe nas.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Inspir pe nas, expir pe gură."
+  ],
+  [
+   "Adevărat sau fals: putem alerga pe stradă, dacă suntem atenți.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Alergăm pe teren sau în parc."
+  ],
+  [
+   "Ce fază vine după start la cursa de viteză?",
+   "accelerarea",
+   [
+    "sosirea, imediat",
+    "încălzirea",
+    "pauza"
+   ],
+   "După start accelerăm."
+  ],
+  [
+   "Ce fază vine înainte de sosire?",
+   "viteza maximă",
+   [
+    "startul din picioare",
+    "accelerarea, de la început",
+    "încălzirea"
+   ],
+   "Alergăm cu viteză maximă, apoi sosirea."
+  ],
+  [
+   "Unde e departe mobila când exersezi acasă?",
+   "departe de mine",
+   [
+    "lângă mine, ca să mă sprijin",
+    "sub picioare",
+    "deasupra mea"
+   ],
+   "Exersăm departe de mobilă."
+  ],
+  [
+   "Ce ținem drept la genunchii sus?",
+   "spatele",
+   [
+    "genunchii întinși, țepeni",
+    "gâtul aplecat",
+    "capul pe spate"
+   ],
+   "Spatele drept."
+  ],
+  [
+   "Ce unghi fac brațele îndoite din cot, cam?",
+   "unghi drept",
+   [
+    "niciun unghi, sunt întinse",
+    "un cerc",
+    "unghi foarte mic, strâns"
+   ],
+   "Cam în unghi drept, ca un L."
+  ],
+  [
+   "Ce înseamnă „accelerare”?",
+   "alergăm tot mai repede",
+   [
+    "alergăm tot mai încet",
+    "ne oprim",
+    "stăm pe loc"
+   ],
+   "Viteza crește."
+  ]
+ ],
+ "normal": [
+  [
+   "Ordonează fazele cursei de viteză.",
+   "start, accelerare, viteză maximă, sosire",
+   [
+    "accelerare, start, sosire, viteză maximă",
+    "sosire, start, accelerare, viteză maximă",
+    "start, sosire, accelerare, viteză maximă"
+   ],
+   "Startul primul, sosirea ultima."
+  ],
+  [
+   "Care fază lipsește: start, ___, viteză maximă, sosire?",
+   "accelerare",
+   [
+    "încălzire, înainte de start",
+    "pauză",
+    "săritură"
+   ],
+   "După start accelerăm."
+  ],
+  [
+   "Care fază lipsește: start, accelerare, ___, sosire?",
+   "viteză maximă",
+   [
+    "încetinire treptată, înainte de linie",
+    "pauză",
+    "start"
+   ],
+   "Alergăm cât putem de repede."
+  ],
+  [
+   "Andrei încetinește cu 3 pași înainte de linie. Ce pierde?",
+   "timp, ar putea fi depășit",
+   [
+    "nimic, e o idee foarte bună",
+    "câștigă timp",
+    "aleargă mai frumos"
+   ],
+   "Trecem linia în viteză."
+  ],
+  [
+   "Ioana aleargă la rezistență pe vârfuri, cu pași foarte lungi. Ce îi spui?",
+   "pași scurți, piciorul calcă moale",
+   [
+    "pași și mai lungi, pe vârfuri",
+    "aleargă pe călcâie, apăsat",
+    "sari la fiecare pas"
+   ],
+   "La rezistență, pași scurți, talpa moale."
+  ],
+  [
+   "Mihai aleargă la viteză pe călcâie. Ce îi spui?",
+   "aleargă pe pingea",
+   [
+    "aleargă și mai apăsat pe călcâie",
+    "aleargă pe marginea tălpii",
+    "mergi la pas"
+   ],
+   "La viteză, pe pingea."
+  ],
+  [
+   "Elena ține umerii ridicați și încordați. Ce schimbă?",
+   "îi relaxează",
+   [
+    "îi ridică și mai sus, la urechi",
+    "îi strânge tare",
+    "îi ține nemișcați"
+   ],
+   "Umerii relaxați."
+  ],
+  [
+   "Dan duce brațele prin fața pieptului. Ce schimbă?",
+   "le mișcă înainte și înapoi",
+   [
+    "le ține sus, deasupra capului",
+    "le ține lipite, nemișcate",
+    "le rotește"
+   ],
+   "Brațele pe lângă corp."
+  ],
+  [
+   "De ce trecem linia de sosire în viteză maximă?",
+   "ca să nu pierdem timp la final",
+   [
+    "ca să cădem frumos după linie",
+    "ca să obosim",
+    "nu contează"
+   ],
+   "Încetinim după linie."
+  ],
+  [
+   "De ce încetinim treptat, după linie, nu brusc?",
+   "ca să nu ne dezechilibrăm",
+   [
+    "ca să ne vadă profesorul",
+    "ca să ne odihnim imediat",
+    "nu contează"
+   ],
+   "Oprirea bruscă ne poate dezechilibra."
+  ],
+  [
+   "De ce respirăm în ritmul pașilor la rezistență?",
+   "respirația devine regulată și ușoară",
+   [
+    "ca să alergăm mai repede la sosire",
+    "ca să nu mai respirăm",
+    "e doar un joc"
+   ],
+   "Ritmul ne ajută să nu obosim."
+  ],
+  [
+   "Respiri: 3 pași inspiri, 3 pași expiri. Câți pași fac o respirație completă?",
+   "6",
+   [
+    "3",
+    "9",
+    "2"
+   ],
+   "3 + 3 = 6."
+  ],
+  [
+   "Respiri: 2 pași inspiri, 2 pași expiri. Câți pași fac o respirație completă?",
+   "4",
+   [
+    "2",
+    "6",
+    "3"
+   ],
+   "2 + 2 = 4."
+  ],
+  [
+   "Ce faci dacă la alergarea de rezistență gâfâi tare?",
+   "încetinesc puțin",
+   [
+    "grăbesc pasul, ca să termin",
+    "țin respirația",
+    "alerg pe vârfuri"
+   ],
+   "Ritmul trebuie să ne lase să respirăm."
+  ],
+  [
+   "Ce exercițiu din școala alergării ridică genunchii în față?",
+   "genunchii sus",
+   [
+    "pendularea gambei înapoi",
+    "pasul săltat",
+    "startul din picioare"
+   ],
+   "Genunchii urcă la șold."
+  ],
+  [
+   "Ce exercițiu din școala alergării îndoaie piciorul înapoi?",
+   "pendularea gambei",
+   [
+    "genunchii sus, în față",
+    "pasul săltat",
+    "accelerarea"
+   ],
+   "Călcâiele spre șezut."
+  ],
+  [
+   "Ce exercițiu combină pasul cu o săritură mică?",
+   "pasul săltat",
+   [
+    "pendularea gambei înapoi",
+    "genunchii sus",
+    "mersul pe vârfuri"
+   ],
+   "Pas și salt, pe rând."
+  ],
+  [
+   "Ce faci cu genunchii la pendularea gambei, ca să fie corect?",
+   "îi țin orientați în jos",
+   [
+    "îi ridic sus, la piept",
+    "îi duc lateral",
+    "îi țin întinși"
+   ],
+   "Doar gamba pendulează."
+  ],
+  [
+   "De ce exersăm acasă doar pe loc?",
+   "acasă nu e loc sigur de alergat",
+   [
+    "acasă e loc mai mult decât afară",
+    "alergarea pe loc e mai rapidă",
+    "nu e voie afară"
+   ],
+   "Mobila și pereții sunt aproape."
+  ],
+  [
+   "Care e ordinea bună a unei ore de alergare?",
+   "încălzire, școala alergării, alergări, revenire",
+   [
+    "alergări, încălzire, plecare",
+    "școala alergării, apoi încălzire",
+    "doar sprinturi"
+   ],
+   "Încălzirea la început."
+  ],
+  [
+   "Care pereche e corectă?",
+   "viteză – pe pingea",
+   [
+    "viteză – pe călcâie",
+    "rezistență – pași foarte lungi",
+    "rezistență – ținem aerul"
+   ],
+   "La viteză, pe pingea."
+  ],
+  [
+   "Care pereche se potrivește?",
+   "rezistență – inspir pe nas",
+   [
+    "rezistență – sprint maxim",
+    "viteză – pași lenți",
+    "sosire – încetinesc înainte"
+   ],
+   "La rezistență, nas și gură."
+  ],
+  [
+   "Care pereche nu se potrivește?",
+   "sosire – încetinesc înainte de linie",
+   [
+    "start – din picioare",
+    "viteză – pe pingea",
+    "rezistență – pași scurți"
+   ],
+   "Trecem linia în viteză."
+  ],
+  [
+   "Ce e diferit la alergarea de rezistență față de viteză?",
+   "mai încet, pași scurți, mult timp",
+   [
+    "mai repede, pași lungi, puțin timp",
+    "exact la fel",
+    "doar pe loc"
+   ],
+   "Ritm egal, mult timp."
+  ],
+  [
+   "Ce faci după ce trece junghiul?",
+   "continui alergarea în ritm ușor",
+   [
+    "sprintez imediat, din toate puterile",
+    "mă culc pe jos",
+    "plec acasă"
+   ],
+   "Revenim treptat."
+  ],
+  [
+   "Ce faci dacă junghiul nu trece și te doare tare?",
+   "mă opresc și spun profesorului",
+   [
+    "continui și mai repede",
+    "țin aerul",
+    "nu spun nimănui"
+   ],
+   "Ne oprim și anunțăm."
+  ],
+  [
+   "Ce înseamnă „ritm egal” la rezistență?",
+   "aceeași viteză tot timpul",
+   [
+    "tot mai repede, până la sprint",
+    "opriri și porniri bruște",
+    "foarte lent, apoi foarte rapid"
+   ],
+   "Ritm constant."
+  ],
+  [
+   "De ce alergăm pe pingea la viteză?",
+   "pașii sunt mai iuți și elastici",
+   [
+    "pe pingea e mai lent și mai sigur",
+    "e mai frumos",
+    "nu contează"
+   ],
+   "Pingeaua ne împinge."
+  ],
+  [
+   "De ce la rezistență piciorul calcă pe toată talpa?",
+   "e mai moale și obosește mai puțin",
+   [
+    "e mai rapid decât pe pingea",
+    "e o regulă fără motiv",
+    "ca să facem zgomot"
+   ],
+   "Calcă moale, economisim puterea."
+  ],
+  [
+   "Pe ce distanță e potrivită alergarea de rezistență la clasa a treia?",
+   "câteva minute de alergare ușoară",
+   [
+    "10 kilometri, fără pauză",
+    "10 metri, cât mai repede",
+    "o săritură"
+   ],
+   "Câteva minute, fără oprire."
+  ],
+  [
+   "Pe ce distanță e potrivită o cursă de viteză la clasa a treia?",
+   "câteva zeci de metri",
+   [
+    "câțiva kilometri, fără pauză",
+    "un metru",
+    "o oră"
+   ],
+   "Distanțe scurte."
+  ],
+  [
+   "Care e semnul că ritmul de rezistență e bun?",
+   "pot respira în ritmul pașilor",
+   [
+    "gâfâi și nu pot vorbi deloc",
+    "mă doare tot",
+    "am amețit"
+   ],
+   "Respirația regulată."
+  ],
+  [
+   "Ce faci cu brațele la start din picioare?",
+   "brațul opus piciorului din față e în față",
+   [
+    "ambele brațe în buzunare",
+    "ambele sus",
+    "ambele la spate"
+   ],
+   "Brațele în opoziție."
+  ],
+  [
+   "Ce picior e în față la startul din picioare?",
+   "unul dintre ele, cel mai puternic",
+   [
+    "ambele, unul lângă altul, la fel",
+    "niciunul",
+    "doar stângul, mereu"
+   ],
+   "Un picior în față, celălalt în spate."
+  ],
+  [
+   "Adevărat sau fals: la alergarea cu genunchii sus stăm pe vârfuri.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Pe vârfuri, spatele drept."
+  ],
+  [
+   "Adevărat sau fals: junghiul trece de obicei repede, dacă încetinim și respirăm adânc.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Încetinim, respirăm, apăsăm ușor."
+  ],
+  [
+   "Ce fază e cea mai lungă la o cursă de 50 de metri?",
+   "viteza maximă",
+   [
+    "startul, o clipă",
+    "sosirea, o linie",
+    "pauza"
+   ],
+   "Cea mai mare parte e alergarea rapidă."
+  ],
+  [
+   "Ce exercițiu poți face acasă, 10 secunde, pe covor?",
+   "genunchii sus, pe loc",
+   [
+    "sprint pe hol, dus-întors",
+    "săritură de pe pat",
+    "alergare pe scări"
+   ],
+   "Pe loc, pe covor."
+  ],
+  [
+   "Ce înseamnă „pași elastici”?",
+   "pași ușori, care sar ca un arc",
+   [
+    "pași apăsați, ca de elefant",
+    "pași foarte lenți",
+    "pași înapoi"
+   ],
+   "Ca un arc."
+  ],
+  [
+   "Ce înseamnă „încălzire”?",
+   "mișcări ușoare care pregătesc corpul",
+   [
+    "o alergare maximă, de la început",
+    "o pauză lungă",
+    "un somn"
+   ],
+   "Mers, alergare ușoară, rotiri."
+  ],
+  [
+   "Ce faci dacă e foarte cald la ora de alergare?",
+   "beau apă și alerg mai ușor",
+   [
+    "alerg mai repede ca să termin",
+    "nu beau apă",
+    "alerg în soare fără pauză"
+   ],
+   "Avem grijă de corp."
+  ],
+  [
+   "Ce greșește un copil care aleargă la rezistență ținând aerul?",
+   "trebuie să respire în ritmul pașilor",
+   [
+    "nu greșește, așa e corect",
+    "trebuia să respire doar pe gură",
+    "trebuia să sprinteze"
+   ],
+   "Respirația regulată."
+  ],
+  [
+   "Ce exercițiu e potrivit la finalul orei de alergare?",
+   "mers ușor și întinderi",
+   [
+    "un sprint maxim de 50 m",
+    "sărituri de pe bancă",
+    "un meci"
+   ],
+   "Revenirea liniștește corpul."
+  ],
+  [
+   "Câți pași faci în 10 secunde la genunchii sus, dacă faci 3 pe secundă?",
+   "30",
+   [
+    "13",
+    "10",
+    "3"
+   ],
+   "3 × 10 = 30."
+  ],
+  [
+   "Ai alergat 3 minute, apoi încă 2 minute. Cât ai alergat?",
+   "5 minute",
+   [
+    "1 minut",
+    "6 minute",
+    "32 de minute"
+   ],
+   "3 + 2 = 5."
+  ],
+  [
+   "La rezistență ai alergat 4 ture a câte 100 de metri. Câți metri?",
+   "400",
+   [
+    "104",
+    "40",
+    "1000"
+   ],
+   "4 × 100 = 400."
+  ],
+  [
+   "Ce exercițiu ne învață să ducem genunchiul sus, ca la sprint?",
+   "genunchii sus",
+   [
+    "pendularea gambei înapoi",
+    "mersul pe călcâie",
+    "mersul fandat"
+   ],
+   "Genunchiul sus dă pași mari."
+  ],
+  [
+   "Cine aleargă corect la viteză?",
+   "pe pingea, cu brațele active",
+   [
+    "pe călcâie, cu brațele nemișcate",
+    "cu spatele lăsat pe spate",
+    "privind în spate"
+   ],
+   "Pingea și brațe active."
+  ],
+  [
+   "Cine aleargă corect la rezistență?",
+   "ritm egal, respiră nas-gură",
+   [
+    "sprint la start, apoi se oprește",
+    "ține aerul",
+    "aleargă pe vârfuri"
+   ],
+   "Ritm egal și respirație."
+  ],
+  [
+   "Ce faci înainte de cursă dacă ai șiretul dezlegat?",
+   "îl leg",
+   [
+    "alerg oricum, repede",
+    "îl scot",
+    "îl țin în mână"
+   ],
+   "Șiretul ne poate împiedica."
+  ]
+ ],
+ "greu": [
+  [
+   "Care cuvânt nu e o fază a cursei de viteză?",
+   "elanul",
+   [
+    "startul",
+    "accelerarea",
+    "sosirea"
+   ],
+   "Elanul e la săritură."
+  ],
+  [
+   "Care exercițiu nu face parte din școala alergării?",
+   "mersul fandat",
+   [
+    "genunchii sus",
+    "pendularea gambei",
+    "pasul săltat"
+   ],
+   "Celelalte trei sunt din școala alergării."
+  ],
+  [
+   "Care regulă nu e pentru alergarea de rezistență?",
+   "trec linia aruncând pieptul înainte",
+   [
+    "ritm egal, de la început până la final",
+    "inspir pe nas, expir pe gură",
+    "pași mai scurți"
+   ],
+   "Aruncarea pieptului e la sosirea de viteză."
+  ],
+  [
+   "Care regulă nu e pentru alergarea de viteză?",
+   "respir 3 pași, calm",
+   [
+    "alerg pe pingea, cu pași repezi și elastici",
+    "trec linia în viteză",
+    "privesc spre sosire"
+   ],
+   "Respirația în ritmul pașilor e la rezistență."
+  ],
+  [
+   "Ordonează o oră bună: alergare de rezistență, încălzire, școala alergării, întinderi.",
+   "încălzire, școala alergării, rezistență, întinderi",
+   [
+    "rezistență, încălzire, întinderi, școala alergării",
+    "întinderi, rezistență, încălzire",
+    "școala alergării, întinderi, încălzire"
+   ],
+   "Încălzire primul, întinderi ultimul."
+  ],
+  [
+   "Ana inspiră 3 pași și expiră 3 pași. Câte respirații face în 30 de pași?",
+   "5",
+   [
+    "10",
+    "3",
+    "6"
+   ],
+   "O respirație = 6 pași; 30 : 6 = 5."
+  ],
+  [
+   "Paul inspiră 2 pași și expiră 2 pași. Câte respirații face în 20 de pași?",
+   "5",
+   [
+    "10",
+    "4",
+    "2"
+   ],
+   "O respirație = 4 pași; 20 : 4 = 5."
+  ],
+  [
+   "Ai alergat 50 m în 10 s, apoi în 9 s. Cu cât te-ai îmbunătățit?",
+   "1 secundă",
+   [
+    "9 secunde",
+    "19 secunde",
+    "10 secunde"
+   ],
+   "10 − 9 = 1."
+  ],
+  [
+   "Timpi la 50 m: Radu 10 s, Lia 9 s, Ion 11 s. Care e ordinea la sosire?",
+   "Lia, Radu, Ion",
+   [
+    "Ion, Radu, Lia",
+    "Radu, Lia, Ion",
+    "Lia, Ion, Radu"
+   ],
+   "Cel mai mic timp sosește primul."
+  ],
+  [
+   "Ai alergat de rezistență 3 minute luni, 4 miercuri și 5 vineri. Cât ai alergat în total?",
+   "12 minute",
+   [
+    "5 minute",
+    "9 minute",
+    "15 minute"
+   ],
+   "3 + 4 + 5 = 12."
+  ],
+  [
+   "Fiecare exercițiu durează 10 secunde, cu 20 de secunde de pauză. Cât durează 3 exerciții cu pauze între ele?",
+   "70 de secunde",
+   [
+    "30 de secunde",
+    "90 de secunde",
+    "60 de secunde"
+   ],
+   "3 × 10 + 2 × 20 = 70."
+  ],
+  [
+   "Doi copii ajung aproape deodată. Unul își aruncă pieptul înainte. Ce se întâmplă?",
+   "poate atinge linia primul",
+   [
+    "va pierde sigur cursa",
+    "va cădea înainte de linie",
+    "nu contează"
+   ],
+   "Pieptul atinge linia."
+  ],
+  [
+   "Un copil aleargă bine, dar încetinește la ultimii 5 metri. Ce schimbă?",
+   "păstrează viteza până după linie",
+   [
+    "încetinește și mai devreme, la 10 m",
+    "se oprește la 5 m",
+    "aleargă înapoi"
+   ],
+   "Trecem linia în viteză."
+  ],
+  [
+   "Un copil la rezistență pornește în sprint și se oprește după un minut. Ce schimbă?",
+   "pornește mai încet",
+   [
+    "pornește și mai repede, ca să aibă avans",
+    "nu mai aleargă deloc",
+    "ține respirația"
+   ],
+   "Ritmul egal ne ține mult timp."
+  ],
+  [
+   "De ce un copil cu umerii încordați obosește mai repede?",
+   "consumă putere fără folos",
+   [
+    "umerii încordați îl ajută să alerge",
+    "nu obosește mai repede",
+    "e mai rapid"
+   ],
+   "Umerii relaxați economisesc puterea."
+  ],
+  [
+   "De ce brațele se mișcă pe lângă corp, nu prin fața pieptului?",
+   "ca să nu răsucim corpul",
+   [
+    "ca să ne vadă colegii mai bine",
+    "ca să ne încălzim",
+    "nu contează"
+   ],
+   "Corpul merge drept înainte."
+  ],
+  [
+   "Ce asemănare e între genunchii sus și pasul săltat?",
+   "genunchiul urcă în față",
+   [
+    "amândouă duc călcâiul la șezut, în spate",
+    "amândouă se fac culcat",
+    "nu au nimic comun"
+   ],
+   "Genunchiul urcă."
+  ],
+  [
+   "Ce diferență e între genunchii sus și pendularea gambei?",
+   "față vs. spate",
+   [
+    "sunt exact la fel, doar numele e altul",
+    "genunchii sus se face culcat",
+    "pendularea ridică genunchiul"
+   ],
+   "Față vs. spate."
+  ],
+  [
+   "Care afirmație e corectă?",
+   "la viteză încetinim abia după linia de sosire",
+   [
+    "la viteză încetinim cu câțiva pași înainte de linie",
+    "la rezistență facem sprint",
+    "brațele merg peste piept"
+   ],
+   "Trecem linia în viteză."
+  ],
+  [
+   "Care afirmație e greșită?",
+   "la rezistență calcăm apăsat pe călcâie",
+   [
+    "la rezistență pașii sunt mai scurți",
+    "la viteză alergăm pe pingea",
+    "brațele sunt îndoite din cot"
+   ],
+   "Calcăm moale, pe toată talpa."
+  ],
+  [
+   "Care pereche e greșită?",
+   "pasul săltat – călcâiele spre șezut",
+   [
+    "genunchii sus – la nivelul șoldului",
+    "pendularea gambei – călcâiele spre șezut",
+    "pasul săltat – pas și salt"
+   ],
+   "Pasul săltat e pas plus salt."
+  ],
+  [
+   "Ce faci dacă ai junghi chiar la startul cursei?",
+   "încep mai ușor și respir adânc",
+   [
+    "sprintez cât pot, ca să treacă",
+    "țin aerul",
+    "plec acasă"
+   ],
+   "Încetinim și respirăm."
+  ],
+  [
+   "De ce junghiul apare mai ușor după o masă mare?",
+   "stomacul plin încurcă respirația",
+   [
+    "mâncarea ne face mai rapizi și mai ușori",
+    "nu are legătură",
+    "după masă alergăm mai bine"
+   ],
+   "Nu alergăm imediat după masă."
+  ],
+  [
+   "Ce plan e cel mai bun pentru a alerga mai mult la rezistență?",
+   "adaug câte un minut pe săptămână",
+   [
+    "alerg cât pot de mult din prima zi",
+    "alerg o dată pe lună",
+    "alerg doar sprint"
+   ],
+   "Creștere treptată."
+  ],
+  [
+   "Ce exercițiu ar ajuta un copil care aleargă cu genunchii jos, târșâind picioarele?",
+   "genunchii sus",
+   [
+    "pendularea gambei, încet",
+    "statul pe un picior",
+    "mersul pe loc"
+   ],
+   "Ridicăm genunchii."
+  ],
+  [
+   "Ce exercițiu ar ajuta un copil care nu împinge bine din tălpi?",
+   "pasul săltat",
+   [
+    "statul pe loc, nemișcat",
+    "mersul pe călcâie",
+    "târârea"
+   ],
+   "Pasul săltat cere împingere."
+  ],
+  [
+   "Completează: La viteză alergăm pe ___, nu pe călcâie.",
+   "pingea",
+   [
+    "genunchi",
+    "margine",
+    "vârful nasului"
+   ],
+   "Pingeaua e partea din față a tălpii."
+  ],
+  [
+   "Completează: La rezistență inspirăm pe nas și expirăm pe ___.",
+   "gură",
+   [
+    "urechi",
+    "nas",
+    "ochi"
+   ],
+   "Nas, apoi gură."
+  ],
+  [
+   "Completează: Brațul stâng merge înainte odată cu piciorul ___.",
+   "drept",
+   [
+    "stâng",
+    "din spate",
+    "ridicat"
+   ],
+   "Opoziția brațe-picioare."
+  ],
+  [
+   "Adevărat sau fals: o cursă de viteză începe cu accelerarea.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Începe cu startul."
+  ],
+  [
+   "Adevărat sau fals: alergătorii buni își aruncă pieptul înainte chiar pe linie.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Pieptul atinge primul linia."
+  ],
+  [
+   "Care e cel mai bun loc pentru alergare în weekend?",
+   "parcul, pe alei, cu un adult",
+   [
+    "strada, pe marginea drumului",
+    "parcarea mall-ului",
+    "acoperișul blocului"
+   ],
+   "Loc sigur, fără mașini."
+  ],
+  [
+   "Un copil aleargă de rezistență și vorbește ușor cu colegul. Ce înseamnă?",
+   "ritmul e bun pentru rezistență",
+   [
+    "aleargă prea repede, periculos",
+    "nu face efort deloc",
+    "trebuie să se oprească"
+   ],
+   "Poate vorbi, ritmul e potrivit."
+  ],
+  [
+   "Ce fază a cursei de viteză depinde cel mai mult de reacție?",
+   "startul",
+   [
+    "sosirea, aruncând pieptul",
+    "viteza maximă",
+    "încetinirea"
+   ],
+   "Pornim la semnal."
+  ],
+  [
+   "Ce fază a cursei de viteză are pașii tot mai lungi și mai repezi?",
+   "accelerarea",
+   [
+    "startul, nemișcat",
+    "sosirea",
+    "încetinirea"
+   ],
+   "Viteza crește treptat."
+  ],
+  [
+   "Ce greșește un copil care se oprește brusc exact pe linie?",
+   "trebuie să încetinească treptat",
+   [
+    "nu greșește, e perfect așa, e regula",
+    "trebuia să se oprească înainte",
+    "trebuia să sară"
+   ],
+   "Încetinim treptat după linie."
+  ],
+  [
+   "Ce exercițiu e potrivit la încălzirea pentru alergare?",
+   "rotiri de glezne și genunchi",
+   [
+    "un sprint maxim de la început",
+    "sărituri de pe bancă",
+    "stat culcat"
+   ],
+   "Rotirile pregătesc încheieturile."
+  ],
+  [
+   "Ce s-ar întâmpla dacă ai alerga la rezistență cu pași foarte lungi, pe vârfuri?",
+   "ai obosi foarte repede",
+   [
+    "ai alerga mai mult timp",
+    "ai respira mai ușor",
+    "nimic"
+   ],
+   "Pași scurți, talpa moale."
+  ],
+  [
+   "Pe un traseu de 400 m, faci câte 100 m pe tură. Câte ture faci?",
+   "4",
+   [
+    "100",
+    "40",
+    "2"
+   ],
+   "400 : 100 = 4."
+  ],
+  [
+   "Ai alergat 2 ture de 200 m. Câți metri ai alergat?",
+   "400",
+   [
+    "202",
+    "220",
+    "100"
+   ],
+   "2 × 200 = 400."
+  ],
+  [
+   "Care e mai potrivit pentru un începător la rezistență?",
+   "3 minute de alergare ușoară",
+   [
+    "30 de minute în sprint",
+    "10 sprinturi fără pauză",
+    "o oră, fără apă"
+   ],
+   "Începem cu puțin."
+  ],
+  [
+   "Care e motivul pentru care privim spre sosire, nu în spate?",
+   "ca să alergăm drept și repede",
+   [
+    "ca să vedem colegii din spate",
+    "ca să ne odihnim ochii",
+    "nu contează"
+   ],
+   "Privirea înainte."
+  ],
+  [
+   "Ce faci cu palma când ai junghi?",
+   "apăs ușor locul",
+   [
+    "lovesc tare locul",
+    "o țin în buzunar",
+    "o duc la gură"
+   ],
+   "Apăsarea ușoară ajută."
+  ],
+  [
+   "Un copil are amețeală la alergare. Ce face?",
+   "se oprește și anunță profesorul",
+   [
+    "continuă, ca să termine tura până la capăt",
+    "aleargă mai repede",
+    "închide ochii"
+   ],
+   "Ne oprim imediat."
+  ],
+  [
+   "Ce înseamnă „revenire” la final?",
+   "mers ușor și respirații",
+   [
+    "un ultim sprint maxim, cu toată puterea",
+    "o săritură în lungime",
+    "plecarea în fugă"
+   ],
+   "Corpul se liniștește."
+  ],
+  [
+   "Ce greșeală face un copil care începe cursa privind în jos, la pantofi?",
+   "nu vede sosirea și aleargă strâmb",
+   [
+    "nu greșește, vede mai bine",
+    "aleargă mai repede",
+    "respiră mai bine"
+   ],
+   "Privirea spre sosire."
+  ],
+  [
+   "Cum îți ajută brațele picioarele la alergare?",
+   "ritmul brațelor dă ritmul pașilor",
+   [
+    "brațele trag picioarele cu forța, ca niște sfori",
+    "nu ajută deloc",
+    "brațele frânează"
+   ],
+   "Picioarele urmează brațele."
+  ],
+  [
+   "Ce plan e mai bun pentru o oră cu viteză și rezistență?",
+   "întâi viteză, apoi rezistență, apoi revenire",
+   [
+    "întâi rezistență, apoi viteză, fără pauză",
+    "doar sprinturi",
+    "doar odihnă"
+   ],
+   "Viteza cere mușchi odihniți."
+  ],
+  [
+   "De ce viteza se face înainte de rezistență, în aceeași oră?",
+   "corpul e încă odihnit pentru sprint",
+   [
+    "rezistența e mai ușoară la început",
+    "nu contează ordinea",
+    "ca să obosim mai repede"
+   ],
+   "Sprintul cere prospețime."
+  ],
+  [
+   "Cum alergi pe teren dacă un coleg a căzut în fața ta?",
+   "îl ocolesc și anunț profesorul",
+   [
+    "sar peste el în viteză",
+    "îl împing",
+    "continui fără să mă uit"
+   ],
+   "Siguranța colegilor."
+  ]
+ ]
+}

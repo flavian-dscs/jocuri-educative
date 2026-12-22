@@ -1,0 +1,1661 @@
+{
+ "id": "4-stiinte-dieta-echilibrata",
+ "titlu": "Dieta echilibrată: piramida alimentelor și eticheta produselor",
+ "clasa": 4,
+ "materie": "stiinte",
+ "usor": [
+  [
+   "Ce înseamnă dieta, în științe?",
+   "tot ce mâncăm și bem, de obicei, zi de zi",
+   [
+    "să mănânci cât mai puțin, doar o dată pe zi, seara",
+    "doar mâncarea de la aniversări",
+    "doar fructele din grădină"
+   ],
+   "Orice om are o dietă.",
+   "🍽️"
+  ],
+  [
+   "Ce înseamnă o dietă echilibrată?",
+   "are din toate grupele, în cantități potrivite",
+   [
+    "are doar dulciuri și sucuri colorate, din belșug",
+    "are doar un singur aliment",
+    "nu are deloc apă"
+   ],
+   "Echilibrată = din toate, cât trebuie."
+  ],
+  [
+   "De ce ne hrănim?",
+   "ca să creștem, să avem energie și să fim sănătoși",
+   [
+    "doar ca să ne treacă timpul mai repede, când ne plictisim",
+    "ca să dormim toată ziua",
+    "ca să nu mai bem apă"
+   ],
+   "Hrana ne ajută să creștem și să învățăm."
+  ],
+  [
+   "Care aliment e de origine vegetală?",
+   "fasolea",
+   [
+    "laptele",
+    "ouăle",
+    "peștele"
+   ],
+   "Vine de la o plantă.",
+   "🫘"
+  ],
+  [
+   "Care aliment e de origine animală?",
+   "laptele",
+   [
+    "pâinea",
+    "mărul",
+    "fasolea"
+   ],
+   "Vine de la un animal.",
+   "🥛"
+  ],
+  [
+   "Unde mestecăm hrana?",
+   "în gură",
+   [
+    "în stomac",
+    "în intestine",
+    "în sânge"
+   ],
+   "Apoi trece prin stomac și intestine."
+  ],
+  [
+   "Cum se numesc substanțele hrănitoare din alimente?",
+   "nutrienți",
+   [
+    "ingrediente de bucătărie",
+    "aditivi",
+    "alergeni"
+   ],
+   "Glucide, proteine, grăsimi, vitamine..."
+  ],
+  [
+   "Ce nutrienți ne dau energie repede?",
+   "glucidele",
+   [
+    "proteinele",
+    "fibrele",
+    "mineralele"
+   ],
+   "Pâinea și orezul au multe glucide."
+  ],
+  [
+   "Din ce nutrienți se construiesc mușchii?",
+   "proteinele",
+   [
+    "glucidele",
+    "fibrele",
+    "apa"
+   ],
+   "Proteinele construiesc și repară corpul.",
+   "💪"
+  ],
+  [
+   "Ce ne dau grăsimile, în cantitate mică?",
+   "energie de rezervă",
+   [
+    "vitamine pentru ochi",
+    "fibre",
+    "calciu"
+   ],
+   "Grăsimile sunt rezerva de energie."
+  ],
+  [
+   "Ce întărește oasele și dinții?",
+   "calciul",
+   [
+    "zahărul",
+    "sarea",
+    "grăsimea"
+   ],
+   "Calciul e în lapte și brânză.",
+   "🦷"
+  ],
+  [
+   "Unde găsim calciu?",
+   "în lapte și brânză",
+   [
+    "în bomboane",
+    "în sucuri",
+    "în chipsuri"
+   ],
+   "Lactatele au calciu.",
+   "🧀"
+  ],
+  [
+   "Ce ajută digestia?",
+   "fibrele",
+   [
+    "zahărul",
+    "sarea",
+    "prăjelile"
+   ],
+   "Fibrele sunt în legume, fructe și pâine integrală."
+  ],
+  [
+   "Ce se află în tot corpul nostru?",
+   "apa",
+   [
+    "zahărul",
+    "sarea",
+    "uleiul"
+   ],
+   "Apa e peste tot în corp.",
+   "💧"
+  ],
+  [
+   "Ce se află la baza piramidei alimentelor?",
+   "cerealele: pâine, mămăligă, orez, paste",
+   [
+    "dulciurile, snacksurile și prăjelile, din belșug",
+    "carnea",
+    "lactatele"
+   ],
+   "Etajul unu."
+  ],
+  [
+   "Ce etaj al piramidei are legumele și fructele?",
+   "etajul doi",
+   [
+    "etajul unu",
+    "vârful",
+    "etajul trei"
+   ],
+   "De mai multe ori pe zi.",
+   "🥦"
+  ],
+  [
+   "Ce grupe sunt la etajul trei al piramidei?",
+   "lactatele și carnea, peștele, ouăle, fasolea",
+   [
+    "dulciurile și prăjelile",
+    "cerealele",
+    "legumele"
+   ],
+   "Le mâncăm zilnic, în porții mai mici."
+  ],
+  [
+   "Ce se află în vârful piramidei?",
+   "dulciurile și snacksurile",
+   [
+    "legumele",
+    "cerealele integrale",
+    "fructele"
+   ],
+   "Alimente de din când în când.",
+   "🍭"
+  ],
+  [
+   "Ce înseamnă un etaj mai lat în piramidă?",
+   "mâncăm mai des din el",
+   [
+    "mâncăm mai rar din el",
+    "e interzis",
+    "e doar pentru adulți"
+   ],
+   "Baza e cea mai lată."
+  ],
+  [
+   "Dulciurile sunt interzise?",
+   "nu",
+   [
+    "da"
+   ],
+   "Sunt de din când în când."
+  ],
+  [
+   "Ce aliment e o cereală?",
+   "orezul",
+   [
+    "mărul",
+    "brânza",
+    "oul"
+   ],
+   "Orezul e la baza piramidei.",
+   "🍚"
+  ],
+  [
+   "Ce înseamnă cereale integrale?",
+   "făcute din bobul întreg",
+   [
+    "făcute doar din zahăr",
+    "fără niciun bob",
+    "făcute din lapte"
+   ],
+   "Au și fibre.",
+   "🌾"
+  ],
+  [
+   "De ce mâncăm legume și fructe în multe culori?",
+   "fiecare culoare aduce alte vitamine",
+   [
+    "culorile sunt doar pentru frumusețe, nu ajută cu nimic",
+    "ca să fie mai dulci",
+    "ca să nu le mâncăm"
+   ],
+   "Mai multe culori, mai multe vitamine.",
+   "🌈"
+  ],
+  [
+   "Câte mese principale avem pe zi?",
+   "trei",
+   [
+    "una",
+    "șase",
+    "zece"
+   ],
+   "Plus una sau două gustări."
+  ],
+  [
+   "Ce masă ne dă energie pentru școală?",
+   "micul dejun",
+   [
+    "cina târzie",
+    "gustarea de la miezul nopții",
+    "niciuna"
+   ],
+   "Micul dejun e important.",
+   "🥣"
+  ],
+  [
+   "Ce facem înainte de masă?",
+   "ne spălăm pe mâini",
+   [
+    "ne uităm la ecran",
+    "alergăm",
+    "mâncăm dulciuri"
+   ],
+   "Mâinile curate țin microbii departe.",
+   "🧼"
+  ],
+  [
+   "Cum mâncăm la masă?",
+   "încet, mestecând bine",
+   [
+    "foarte repede, fără să mestecăm",
+    "în fața ecranului",
+    "în picioare, alergând"
+   ],
+   "Așa simțim când ne-am săturat."
+  ],
+  [
+   "Ce e cel mai bun pentru sete?",
+   "apa",
+   [
+    "sucul acidulat",
+    "siropul",
+    "limonada cu mult zahăr"
+   ],
+   "Câteva pahare pe zi.",
+   "💧"
+  ],
+  [
+   "Când bem mai multă apă?",
+   "când e cald sau după sport",
+   [
+    "doar iarna, când e frig",
+    "niciodată",
+    "doar la cină"
+   ],
+   "Corpul pierde apă prin transpirație."
+  ],
+  [
+   "Unde găsim eticheta unui aliment?",
+   "pe ambalaj",
+   [
+    "în frigider",
+    "pe masă",
+    "în farfurie"
+   ],
+   "Eticheta spune ce conține alimentul.",
+   "🏷️"
+  ],
+  [
+   "Cum se numesc ingredientele care pot face rău celor cu alergii?",
+   "alergeni",
+   [
+    "nutrienți",
+    "vitamine",
+    "fibre"
+   ],
+   "Sunt scriși cu litere îngroșate."
+  ],
+  [
+   "Cum sunt scriși alergenii pe etichetă?",
+   "cu litere îngroșate sau mari",
+   [
+    "cu litere foarte mici și ascunse",
+    "nu sunt scriși",
+    "doar pe dos, în altă limbă"
+   ],
+   "Ca să fie văzuți ușor."
+  ],
+  [
+   "În ce ordine sunt scrise ingredientele?",
+   "de la cel mai mult la cel mai puțin",
+   [
+    "de la cel mai puțin la cel mai mult",
+    "în ordine alfabetică",
+    "la întâmplare"
+   ],
+   "Primul ingredient e cel mai mult."
+  ],
+  [
+   "La ce cantitate sunt date valorile din tabelul nutrițional?",
+   "la o sută de grame",
+   [
+    "la un kilogram",
+    "la o lingură",
+    "la o cutie întreagă"
+   ],
+   "Așa comparăm corect."
+  ],
+  [
+   "Cu ce literă încep codurile aditivilor?",
+   "E",
+   [
+    "A",
+    "Z",
+    "X"
+   ],
+   "Aditivii au coduri E."
+  ],
+  [
+   "Unde păstrăm laptele și carnea?",
+   "la frigider",
+   [
+    "pe pervaz, la soare",
+    "în dulap, lângă pâine",
+    "în ghiozdan"
+   ],
+   "Se strică ușor.",
+   "🧊"
+  ],
+  [
+   "Ce facem cu fructele înainte să le mâncăm?",
+   "le spălăm",
+   [
+    "le punem la soare",
+    "le ținem în ghiozdan",
+    "le scuturăm doar"
+   ],
+   "Fructele spălate sunt curate.",
+   "🍎"
+  ],
+  [
+   "Cum se mănâncă carnea și peștele?",
+   "bine gătite",
+   [
+    "crude",
+    "pe jumătate gătite",
+    "nespălate"
+   ],
+   "Gătitul omoară microbii."
+  ],
+  [
+   "Ce facem cu un aliment care are mucegai?",
+   "nu-l mâncăm și îl arătăm unui adult",
+   [
+    "îl mâncăm repede",
+    "îl spălăm și îl mâncăm",
+    "îl dăm unui prieten"
+   ],
+   "Orice dată ar scrie."
+  ],
+  [
+   "Ce aliment e un lactat?",
+   "iaurtul",
+   [
+    "orezul",
+    "mărul",
+    "fasolea"
+   ],
+   "Lactatele vin din lapte.",
+   "🥛"
+  ],
+  [
+   "Ce aliment are proteine?",
+   "oul",
+   [
+    "bomboana",
+    "sucul",
+    "zahărul"
+   ],
+   "Oul e la etajul trei.",
+   "🥚"
+  ],
+  [
+   "Ce aliment are fibre?",
+   "pâinea integrală",
+   [
+    "bomboana",
+    "sucul",
+    "uleiul"
+   ],
+   "Bobul întreg are fibre.",
+   "🍞"
+  ],
+  [
+   "Mierea e tot un fel de zahăr?",
+   "da",
+   [
+    "nu"
+   ],
+   "Și siropurile sunt zahăr."
+  ],
+  [
+   "Sucul de fructe are fibrele fructului întreg?",
+   "nu",
+   [
+    "da"
+   ],
+   "Fructul întreg e alegerea de zi cu zi."
+  ],
+  [
+   "Ce facem dacă avem o alergie?",
+   "o spunem mereu adultului care ne dă de mâncare",
+   [
+    "o ascundem ca să nu ne fie rușine",
+    "nu spunem nimic nimănui",
+    "mâncăm orice ne dau colegii"
+   ],
+   "Nu e nicio rușine."
+  ],
+  [
+   "Ce fruct ai alege pentru o gustare?",
+   "un măr",
+   [
+    "un pachet de chipsuri",
+    "un suc acidulat",
+    "o bomboană"
+   ],
+   "Fructul întreg are fibre și vitamine.",
+   "🍏"
+  ],
+  [
+   "Care e o băutură de zi cu zi?",
+   "apa",
+   [
+    "siropul",
+    "sucul acidulat",
+    "băutura energizantă"
+   ],
+   "Sucurile sunt de din când în când."
+  ],
+  [
+   "Ce înseamnă arahide?",
+   "alune de pământ",
+   [
+    "ardei iuți",
+    "struguri",
+    "castraveți"
+   ],
+   "Unii copii au alergie la arahide.",
+   "🥜"
+  ],
+  [
+   "Ce aliment e de origine animală?",
+   "peștele",
+   [
+    "fasolea",
+    "pâinea",
+    "mărul"
+   ],
+   "Peștele vine de la un animal.",
+   "🐟"
+  ],
+  [
+   "Ce aliment are vitamine și fibre?",
+   "morcovul",
+   [
+    "bomboana",
+    "siropul",
+    "sarea"
+   ],
+   "Legumele au vitamine și fibre.",
+   "🥕"
+  ],
+  [
+   "Care e o gustare potrivită?",
+   "un iaurt",
+   [
+    "un pahar cu sirop",
+    "o bomboană mare",
+    "un pachet de chipsuri"
+   ],
+   "Gustările ne dau energie între mese."
+  ],
+  [
+   "Ce aliment e o cereală?",
+   "mămăliga",
+   [
+    "brânza",
+    "peștele",
+    "mărul"
+   ],
+   "Mămăliga e din porumb."
+  ],
+  [
+   "Ce facem cu un aliment stricat?",
+   "îl arătăm unui adult",
+   [
+    "îl mâncăm repede",
+    "îl ascundem",
+    "îl dăm la colegi"
+   ],
+   "Nu mâncăm alimente stricate."
+  ],
+  [
+   "Ce vedem pe etichetă la final?",
+   "producătorul",
+   [
+    "jucăria din cutie",
+    "rețeta bunicii",
+    "vremea de mâine"
+   ],
+   "Eticheta are mai multe părți."
+  ]
+ ],
+ "normal": [
+  [
+   "Prin ce trece hrana după gură?",
+   "prin stomac și intestine",
+   [
+    "direct în plămâni, prin nas",
+    "prin inimă",
+    "prin oase"
+   ],
+   "Apoi substanțele trec în sânge."
+  ],
+  [
+   "Unde trec substanțele bune din hrană, după intestine?",
+   "în sânge, care le duce în tot corpul",
+   [
+    "în plămâni, ca să respirăm",
+    "înapoi în gură",
+    "în păr"
+   ],
+   "Sângele duce nutrienții peste tot."
+  ],
+  [
+   "Ce nutrient e mai mult în pâine, orez și paste?",
+   "glucidele",
+   [
+    "proteinele",
+    "calciul",
+    "vitaminele"
+   ],
+   "Glucidele ne dau energie repede."
+  ],
+  [
+   "Ce nutrient construiește și repară corpul?",
+   "proteinele",
+   [
+    "glucidele",
+    "fibrele",
+    "zahărul"
+   ],
+   "Din proteine se fac mușchii."
+  ],
+  [
+   "De ce grăsimile se mănâncă în cantitate mică?",
+   "corpul are nevoie doar de puțină energie de rezervă",
+   [
+    "grăsimile sunt complet interzise copiilor și adulților",
+    "nu au niciun rost în corp",
+    "ne dau calciu"
+   ],
+   "Grăsimile puse din belșug sunt la vârf."
+  ],
+  [
+   "Ce rol au vitaminele și mineralele?",
+   "ne țin sănătoși",
+   [
+    "ne fac mai înalți într-o zi",
+    "ne dau sete",
+    "ne fac să dormim"
+   ],
+   "De exemplu, calciul întărește oasele."
+  ],
+  [
+   "Ce arată piramida, față de farfurie?",
+   "piramida arată cât de des, farfuria cât într-o masă",
+   [
+    "piramida arată cât costă alimentele, iar farfuria culorile",
+    "sunt exact la fel",
+    "farfuria arată doar dulciurile"
+   ],
+   "Amândouă spun același lucru."
+  ],
+  [
+   "Ce jumătate a farfuriei e pentru legume și fructe?",
+   "o jumătate întreagă",
+   [
+    "un sfert",
+    "o optime",
+    "nimic"
+   ],
+   "Jumătate legume și fructe."
+  ],
+  [
+   "Ce parte a farfuriei e pentru cereale?",
+   "un sfert",
+   [
+    "jumătate",
+    "toată farfuria",
+    "nimic"
+   ],
+   "Un sfert cereale, un sfert proteine."
+  ],
+  [
+   "Ce parte a farfuriei e pentru proteine?",
+   "un sfert",
+   [
+    "jumătate",
+    "trei sferturi",
+    "nimic"
+   ],
+   "Carne, pește, ouă, fasole."
+  ],
+  [
+   "Cum mâncăm alimentele din vârful piramidei?",
+   "puțin și nu în locul mesei",
+   [
+    "în fiecare zi, în locul prânzului și al cinei",
+    "niciodată, sunt interzise",
+    "doar la micul dejun"
+   ],
+   "Sunt de din când în când."
+  ],
+  [
+   "De ce e bine să mâncăm la ore cam aceleași?",
+   "corpul lucrează mai bine așa",
+   [
+    "ca să nu mai mâncăm deloc la școală",
+    "ca să dormim mai puțin",
+    "nu contează deloc"
+   ],
+   "Trei mese și una-două gustări."
+  ],
+  [
+   "De ce nu e bine ca cina să fie chiar înainte de somn?",
+   "corpul lucrează mai bine dacă nu mâncăm chiar înainte de culcare",
+   [
+    "cina trebuie sărită mereu, în fiecare seară",
+    "cina se mănâncă dimineața",
+    "nu contează deloc"
+   ],
+   "Cina, ceva mai devreme."
+  ],
+  [
+   "De ce nu ne uităm la ecran când mâncăm?",
+   "ca să simțim când ne-am săturat",
+   [
+    "ca să mâncăm mai repede, să ne întoarcem la joc",
+    "ca să ne fie mai foame",
+    "ca să nu mestecăm"
+   ],
+   "Mâncăm încet, atenți."
+  ],
+  [
+   "De ce sucurile sunt de din când în când?",
+   "au mult zahăr",
+   [
+    "au prea multă apă curată",
+    "au mult calciu",
+    "au multe fibre"
+   ],
+   "Pentru sete, apa e cea mai bună."
+  ],
+  [
+   "Ce părți are o etichetă?",
+   "denumirea, ingredientele, data, păstrarea, tabelul, producătorul",
+   [
+    "doar poza cu fructe mari și numele magazinului de unde l-am cumpărat",
+    "doar prețul",
+    "doar culoarea"
+   ],
+   "Fiecare parte ne spune ceva."
+  ],
+  [
+   "Pe eticheta iaurtului cu căpșuni, ce ingredient e cel mai mult?",
+   "laptele",
+   [
+    "căpșunile",
+    "zahărul",
+    "apa"
+   ],
+   "E primul în listă."
+  ],
+  [
+   "Pe eticheta iaurtului cu căpșuni, pe ce loc sunt căpșunile?",
+   "al treilea",
+   [
+    "primul",
+    "al doilea",
+    "nu sunt deloc"
+   ],
+   "Lapte, zahăr, apoi căpșuni."
+  ],
+  [
+   "Ce scrie pe lapte, carne sau pește?",
+   "a se consuma înainte de",
+   [
+    "a se consuma de preferință înainte de",
+    "a nu se deschide niciodată",
+    "fără dată"
+   ],
+   "După acea zi nu le mai mâncăm."
+  ],
+  [
+   "Ce scrie pe biscuiți, paste sau conserve?",
+   "a se consuma de preferință înainte de",
+   [
+    "a se consuma înainte de",
+    "a se arunca imediat",
+    "a nu se mânca"
+   ],
+   "După dată pot avea alt gust."
+  ],
+  [
+   "Cine hotărăște dacă mâncăm biscuiți trecuți de data „de preferință”?",
+   "un adult",
+   [
+    "copilul singur",
+    "colegul de bancă",
+    "nimeni"
+   ],
+   "Un adult verifică."
+  ],
+  [
+   "De ce valorile din tabel sunt date la o sută de grame?",
+   "ca să putem compara corect două produse",
+   [
+    "ca să fie scrise cu numere mai mari și mai frumoase",
+    "ca să mâncăm o sută de grame",
+    "nu are niciun motiv"
+   ],
+   "Aceeași cantitate, comparație corectă."
+  ],
+  [
+   "Câte grame de zaharuri are iaurtul simplu la o sută de grame, în lecție?",
+   "patru",
+   [
+    "treisprezece",
+    "o sută",
+    "zero"
+   ],
+   "Zaharurile vin din lapte."
+  ],
+  [
+   "Câte grame de zaharuri are iaurtul cu căpșuni la o sută de grame, în lecție?",
+   "treisprezece",
+   [
+    "patru",
+    "unu",
+    "o sută"
+   ],
+   "Are zahăr adăugat."
+  ],
+  [
+   "De unde vin zaharurile din iaurtul simplu?",
+   "din laptele însuși",
+   [
+    "din bomboanele puse înăuntru",
+    "din căpșuni",
+    "din sare"
+   ],
+   "Laptele are un zahăr natural."
+  ],
+  [
+   "De ce se pun aditivii E în alimente?",
+   "ca alimentul să țină mai mult sau să aibă alt gust și altă culoare",
+   [
+    "ca alimentul să aibă mai multe vitamine",
+    "ca să fie mai proaspăt",
+    "ca să crească"
+   ],
+   "Sunt coduri care încep cu E."
+  ],
+  [
+   "Ce alimente sunt cele mai bune zi de zi?",
+   "cele proaspete, puțin prelucrate",
+   [
+    "cele cu multe coduri E pe etichetă",
+    "cele mai colorate din magazin",
+    "cele cu poze mari pe cutie"
+   ],
+   "Proaspăt e mai bine."
+  ],
+  [
+   "Ce aliment nu mâncăm, orice dată ar scrie?",
+   "unul care miroase urât sau are ambalajul umflat",
+   [
+    "unul cu eticheta citită cu atenție",
+    "un măr spălat",
+    "o pâine proaspătă"
+   ],
+   "Îl arătăm unui adult."
+  ],
+  [
+   "De ce laptele și carnea stau la frigider?",
+   "se strică ușor",
+   [
+    "ca să fie mai dulci",
+    "ca să fie calde",
+    "nu e nevoie"
+   ],
+   "Frigul le păstrează."
+  ],
+  [
+   "Ce spune prima capcană despre mâncare?",
+   "nu există mâncare bună și rea, contează ce mâncăm de obicei",
+   [
+    "o singură prăjitură strică pentru totdeauna o dietă",
+    "dulciurile sunt interzise",
+    "doar legumele sunt mâncare"
+   ],
+   "O felie de tort la aniversare e bucurie."
+  ],
+  [
+   "Care e un alt nume al zahărului pe etichetă?",
+   "zaharoză",
+   [
+    "calciu",
+    "proteină",
+    "fibră"
+   ],
+   "Și siropul de glucoză-fructoză, dextroza."
+  ],
+  [
+   "Care e un alt nume al zahărului pe etichetă?",
+   "dextroză",
+   [
+    "vitamină",
+    "mineral",
+    "fibră"
+   ],
+   "Zahărul are multe nume."
+  ],
+  [
+   "Ce spune a treia capcană despre poza de pe ambalaj?",
+   "adevărul îl spune eticheta, nu poza",
+   [
+    "poza arată mereu exact ce e în cutie",
+    "poza e mai importantă",
+    "eticheta minte mereu"
+   ],
+   "Poza poate înșela."
+  ],
+  [
+   "Ce înseamnă „fără zahăr adăugat” la un suc de fructe?",
+   "nu s-a pus zahăr, dar are zahărul fructelor",
+   [
+    "nu are deloc zahăr, nici măcar din fructe",
+    "e apă curată",
+    "are fibrele fructului"
+   ],
+   "A patra capcană."
+  ],
+  [
+   "De ce fructul întreg e mai bun decât sucul?",
+   "are și fibrele fructului",
+   [
+    "are mult mai mult zahăr adăugat decât sucul",
+    "e mai colorat",
+    "nu are vitamine"
+   ],
+   "Sucul pierde fibrele."
+  ],
+  [
+   "De ce e echilibrat meniul Mariei?",
+   "are cereale, legume și fructe, lactate, ouă și pui",
+   [
+    "are doar dulciuri și sucuri, la fiecare masă din zi",
+    "are un singur aliment",
+    "nu are apă"
+   ],
+   "Are din toate grupele."
+  ],
+  [
+   "Ioana are alergie la arahide. Ce o interesează pe etichetă?",
+   "și urmele de arahide",
+   [
+    "doar culoarea biscuiților",
+    "doar prețul",
+    "doar poza de pe cutie"
+   ],
+   "La o alergie, contează și urmele."
+  ],
+  [
+   "Ce aliment din etajul trei vine de la o plantă?",
+   "fasolea",
+   [
+    "laptele",
+    "peștele",
+    "oul"
+   ],
+   "Fasolea și lintea au proteine."
+  ],
+  [
+   "Ce aliment are proteine, deși e de origine vegetală?",
+   "lintea",
+   [
+    "zahărul",
+    "uleiul",
+    "sucul"
+   ],
+   "Lintea e la etajul trei."
+  ],
+  [
+   "Care gustare e mai potrivită între mese?",
+   "un iaurt și un fruct",
+   [
+    "o pungă mare de chipsuri și un suc",
+    "doar o bomboană",
+    "nimic, niciodată"
+   ],
+   "Gustările ne dau energie."
+  ],
+  [
+   "Ce face un copil care s-a săturat?",
+   "se oprește din mâncat",
+   [
+    "mănâncă mai repede",
+    "mai ia o porție",
+    "mănâncă în fața ecranului"
+   ],
+   "Simțim sațietatea dacă mâncăm încet."
+  ],
+  [
+   "Ce grupă din piramidă se mănâncă de mai multe ori pe zi?",
+   "legumele și fructele",
+   [
+    "dulciurile",
+    "prăjelile",
+    "snacksurile"
+   ],
+   "Etajul doi."
+  ],
+  [
+   "Ce grupă e la vârful piramidei?",
+   "prăjelile și grăsimile puse din belșug",
+   [
+    "legumele verzi",
+    "pâinea integrală",
+    "fructele"
+   ],
+   "Vârful e cel mai îngust."
+  ],
+  [
+   "Unde e scris producătorul unui aliment?",
+   "pe etichetă",
+   [
+    "pe frigider",
+    "pe farfurie",
+    "nicăieri"
+   ],
+   "Eticheta are și producătorul."
+  ],
+  [
+   "De ce spălăm fructele și legumele?",
+   "ca să fie curate, fără murdărie și microbi",
+   [
+    "ca să fie mai dulci și mai colorate",
+    "ca să crească",
+    "ca să se strice"
+   ],
+   "Un aliment bun e și curat."
+  ],
+  [
+   "Care e un aliment proaspăt, puțin prelucrat?",
+   "un morcov",
+   [
+    "o pungă de chipsuri",
+    "o bomboană colorată",
+    "un suc cu coduri E"
+   ],
+   "Proaspăt, direct din natură."
+  ],
+  [
+   "Ce aduce calciul corpului?",
+   "oase și dinți tari",
+   [
+    "păr lung",
+    "ochi albaștri",
+    "somn mai lung"
+   ],
+   "Calciul e în lapte."
+  ],
+  [
+   "Ce masă e bine să nu sărim?",
+   "micul dejun",
+   [
+    "gustarea de la miezul nopții",
+    "a patra cină",
+    "niciuna nu contează"
+   ],
+   "Ne dă energie pentru școală."
+  ],
+  [
+   "Ce lactat ai alege pentru calciu?",
+   "brânza",
+   [
+    "sucul de mere",
+    "biscuiții cu cremă",
+    "pâinea albă"
+   ],
+   "Lactatele au calciu."
+  ],
+  [
+   "Ce aliment din etajul trei vine de la un animal?",
+   "peștele",
+   [
+    "fasolea",
+    "lintea",
+    "nucile"
+   ],
+   "Peștele are proteine."
+  ],
+  [
+   "Ce aliment are glucide care ne dau energie?",
+   "pastele",
+   [
+    "apa",
+    "sarea",
+    "uleiul"
+   ],
+   "Pastele sunt cereale."
+  ],
+  [
+   "Ce aliment e bine să bem de mai multe ori pe zi?",
+   "apa",
+   [
+    "siropul",
+    "sucul acidulat",
+    "băutura energizantă"
+   ],
+   "Câteva pahare pe zi."
+  ],
+  [
+   "Ce fel de alimente au multe coduri E?",
+   "alimentele mult prelucrate",
+   [
+    "fructele culese din pom",
+    "legumele proaspete",
+    "apa de izvor"
+   ],
+   "Aditivii se pun în fabrică."
+  ],
+  [
+   "Cum ajută fibrele corpul?",
+   "ajută digestia",
+   [
+    "întăresc oasele",
+    "dau culoare pielii",
+    "fac mușchii"
+   ],
+   "Fibrele sunt în legume și cereale integrale."
+  ]
+ ],
+ "greu": [
+  [
+   "Ionel mănâncă la micul dejun doar biscuiți și suc. Ce i-ai sugera?",
+   "să adauge lapte sau iaurt, pâine și un fruct",
+   [
+    "să mănânce mai mulți biscuiți și să bea două sucuri în loc de unul",
+    "să nu mai mănânce deloc",
+    "să bea doar sirop"
+   ],
+   "Masa echilibrată are din mai multe grupe."
+  ],
+  [
+   "Pe o etichetă scrie: zahăr, făină, lapte. Ce ingredient e cel mai mult?",
+   "zahărul",
+   [
+    "făina",
+    "laptele",
+    "sunt la fel"
+   ],
+   "Primul ingredient e cel mai mult."
+  ],
+  [
+   "Pe o etichetă scrie: lapte, zahăr, căpșuni. Ce e mai puțin decât zahărul?",
+   "căpșunile",
+   [
+    "laptele",
+    "nimic",
+    "zahărul e cel mai puțin"
+   ],
+   "Ordinea arată cantitatea."
+  ],
+  [
+   "Două iaurturi: unul are 4 g de zaharuri la 100 g, altul 13 g. Care are zahăr adăugat?",
+   "cel cu 13 g",
+   [
+    "cel cu 4 g",
+    "amândouă la fel",
+    "niciunul"
+   ],
+   "Laptele singur dă cam 4 g."
+  ],
+  [
+   "Pe o cutie sunt desenate fructe mari, dar fructele sunt pe locul cinci în listă. Ce înțelegi?",
+   "are puține fructe; adevărul e în listă",
+   [
+    "are foarte multe fructe, pentru că așa arată poza de pe cutie",
+    "nu are deloc zahăr",
+    "e doar fructe"
+   ],
+   "Poza poate înșela."
+  ],
+  [
+   "Pe un suc scrie „fără zahăr adăugat”. Ce înseamnă?",
+   "are totuși zahărul fructelor",
+   [
+    "nu are deloc zahăr și se poate bea oricât, în loc de apă",
+    "are fibre ca fructul",
+    "e apă curată"
+   ],
+   "A patra capcană."
+  ],
+  [
+   "Pe etichetă vezi „sirop de glucoză-fructoză”. Ce este?",
+   "un alt nume pentru zahăr",
+   [
+    "o vitamină pentru oase și dinți",
+    "o fibră",
+    "o proteină"
+   ],
+   "Zahărul are multe nume."
+  ],
+  [
+   "Un copil spune: „Am mâncat o prăjitură, deci azi am stricat totul.” Ce îi spui?",
+   "contează ce mâncăm de obicei, nu un singur aliment",
+   [
+    "are dreptate, o prăjitură strică totul și trebuie să nu mai mănânce nimic",
+    "dulciurile sunt interzise",
+    "trebuie să bea suc"
+   ],
+   "Nu există mâncare bună și rea."
+  ],
+  [
+   "Laptele are data „a se consuma înainte de” trecută de ieri. Ce faci?",
+   "nu-l mai bei",
+   [
+    "îl bei repede, ca să nu se strice mai tare",
+    "îl dai unui prieten",
+    "îl pui la soare"
+   ],
+   "Data aceasta e strictă."
+  ],
+  [
+   "Biscuiții au data „de preferință” trecută de o zi. Ce faci?",
+   "îi arăți unui adult, care hotărăște",
+   [
+    "îi arunci fără să-i arăți cuiva, chiar dacă arată bine",
+    "îi mănânci pe toți imediat",
+    "îi dai la pisică"
+   ],
+   "Pot avea alt gust."
+  ],
+  [
+   "Un borcan de iaurt are capacul umflat, deși data e bună. Ce faci?",
+   "nu-l mănânci și îl arăți unui adult",
+   [
+    "îl mănânci, pentru că data de pe capac e încă bună",
+    "îl agiți bine",
+    "îl pui la soare"
+   ],
+   "Ambalajul umflat e un semn rău."
+  ],
+  [
+   "Biscuiții nu au arahide în ingrediente, dar scrie „poate conține urme de arahide”. Îi poate mânca Ioana, care e alergică?",
+   "nu, la alergie contează și urmele",
+   [
+    "da, pentru că arahidele nu sunt în lista de ingrediente",
+    "da, dacă mănâncă doar unul",
+    "da, dacă îi spală"
+   ],
+   "Urmele pot face rău."
+  ],
+  [
+   "Ce greșeală e în farfuria: jumătate paste, un sfert carne, un sfert legume?",
+   "legumele și fructele trebuie să fie jumătate",
+   [
+    "carnea trebuie să fie toată farfuria",
+    "pastele trebuie să lipsească",
+    "nu e nicio greșeală"
+   ],
+   "Jumătate legume și fructe."
+  ],
+  [
+   "Care farfurie e echilibrată?",
+   "jumătate legume, un sfert orez, un sfert pește",
+   [
+    "jumătate cartofi prăjiți, jumătate prăjitură",
+    "doar orez",
+    "doar carne"
+   ],
+   "Regula farfuriei."
+  ],
+  [
+   "Care meniu de zi e mai echilibrat?",
+   "ovăz cu lapte, supă de legume cu pui, măr, omletă cu salată",
+   [
+    "biscuiți, suc, chipsuri, prăjitură și bomboane la fiecare masă",
+    "doar pâine toată ziua",
+    "doar fructe"
+   ],
+   "Are din toate grupele."
+  ],
+  [
+   "Ce lipsește din meniul: pâine, paste, orez, cartofi?",
+   "legumele, fructele și proteinele",
+   [
+    "mai multe paste și mai mult orez la cină",
+    "dulciurile",
+    "sucul"
+   ],
+   "Are doar cereale."
+  ],
+  [
+   "De ce piramida are baza lată și vârful îngust?",
+   "din bază mâncăm des, din vârf doar din când în când",
+   [
+    "din vârf mâncăm cel mai des, iar baza e doar pentru adulți",
+    "e doar un desen frumos",
+    "baza e interzisă"
+   ],
+   "Lățimea arată cât de des."
+  ],
+  [
+   "Ce aliment ai alege pentru oase puternice?",
+   "brânza",
+   [
+    "chipsurile",
+    "sucul acidulat",
+    "bomboanele"
+   ],
+   "Calciul e în lactate."
+  ],
+  [
+   "Ce aliment ai alege ca să ajuți digestia?",
+   "pâinea integrală",
+   [
+    "o prăjitură cu cremă",
+    "o bomboană",
+    "un suc"
+   ],
+   "Fibrele ajută digestia."
+  ],
+  [
+   "Ce aliment ai alege pentru mușchi puternici?",
+   "ouăle",
+   [
+    "bomboanele",
+    "siropul",
+    "chipsurile"
+   ],
+   "Proteinele construiesc mușchii."
+  ],
+  [
+   "Ce aliment ai alege pentru energie repede înainte de școală?",
+   "fulgi de ovăz",
+   [
+    "un pahar cu apă sărată",
+    "o felie de lămâie",
+    "nimic"
+   ],
+   "Cerealele au glucide."
+  ],
+  [
+   "De ce sportivii beau mai multă apă după antrenament?",
+   "corpul pierde apă când transpiră",
+   [
+    "apa le face mușchii mai mari peste noapte",
+    "le e foame",
+    "nu e nevoie"
+   ],
+   "Mai multă apă când e cald sau după sport."
+  ],
+  [
+   "Ce alegere e mai bună pentru o gustare la școală?",
+   "un măr și o felie de brânză",
+   [
+    "un suc acidulat mare și o ciocolată",
+    "nimic",
+    "un pachet de chipsuri"
+   ],
+   "Fructe și lactate."
+  ],
+  [
+   "Ce trebuie să facă un copil care are o alergie, la o petrecere?",
+   "să spună adultului care servește mâncarea",
+   [
+    "să mănânce orice, ca să nu fie diferit de ceilalți copii",
+    "să nu spună nimic",
+    "să ghicească"
+   ],
+   "Nu e nicio rușine."
+  ],
+  [
+   "Ce înseamnă codurile E de pe o etichetă?",
+   "aditivi, adică substanțe adăugate",
+   [
+    "vitamine naturale din fructe",
+    "fibre",
+    "nutrienți din lapte"
+   ],
+   "Țin alimentul mai mult sau îi schimbă gustul."
+  ],
+  [
+   "Ce aliment e mai puțin prelucrat?",
+   "un măr întreg",
+   [
+    "o prăjitură cu cremă și coloranți",
+    "o băutură carbogazoasă",
+    "niște chipsuri"
+   ],
+   "Proaspăt, direct din pom."
+  ],
+  [
+   "Ce greșeală e în: „Dulciurile sunt interzise copiilor.”?",
+   "nu sunt interzise, sunt de din când în când",
+   [
+    "sunt bune la fiecare masă",
+    "sunt la baza piramidei",
+    "nu e nicio greșeală"
+   ],
+   "Puțin și nu în locul mesei."
+  ],
+  [
+   "Ce greșeală e în: „Dietă înseamnă să mănânci mai puțin.”?",
+   "dieta e tot ce mâncăm și bem zi de zi",
+   [
+    "dieta înseamnă să bei doar suc",
+    "dieta e doar pentru sportivi",
+    "nu e nicio greșeală"
+   ],
+   "Orice om are o dietă."
+  ],
+  [
+   "Ce greșeală e în: „Ingredientele sunt scrise la întâmplare.”?",
+   "sunt scrise de la cel mai mult la cel mai puțin",
+   [
+    "sunt scrise după culoare",
+    "sunt scrise după preț",
+    "nu e nicio greșeală"
+   ],
+   "Ordinea arată cantitatea."
+  ],
+  [
+   "Ce greșeală e în: „Sucul de fructe e la fel de bun ca fructul.”?",
+   "sucul nu mai are fibrele fructului",
+   [
+    "sucul are mai multe fibre decât fructul",
+    "fructul nu are vitamine",
+    "nu e nicio greșeală"
+   ],
+   "Fructul întreg e alegerea de zi cu zi."
+  ],
+  [
+   "Ce grupă lipsește din farfuria: orez și pui?",
+   "legumele și fructele",
+   [
+    "cerealele, care sunt deja acolo",
+    "proteinele",
+    "nicio grupă"
+   ],
+   "Jumătate din farfurie ar trebui să fie legume."
+  ],
+  [
+   "De ce e bine ca legumele să aibă culori diferite într-o săptămână?",
+   "fiecare culoare aduce alte vitamine",
+   [
+    "culorile le fac mai dulci și mai sățioase",
+    "sunt mai ieftine",
+    "nu contează"
+   ],
+   "Mâncăm curcubeul."
+  ],
+  [
+   "Ce faci dacă ți-e sete după joacă, iar pe masă sunt apă și suc?",
+   "aleg apa",
+   [
+    "aleg sucul, pentru că are mai multă apă",
+    "nu beau nimic",
+    "aleg siropul"
+   ],
+   "Pentru sete, apa e cea mai bună."
+  ],
+  [
+   "De ce e important să mestecăm bine?",
+   "hrana se digeră mai ușor și simțim când ne-am săturat",
+   [
+    "ca să mâncăm mai repede, să terminăm primii",
+    "ca să ne doară dinții",
+    "nu e important"
+   ],
+   "Mâncăm încet."
+  ],
+  [
+   "Ce aliment din lista: lapte, ouă, fasole, pește e de origine vegetală?",
+   "fasolea",
+   [
+    "laptele",
+    "ouăle",
+    "peștele"
+   ],
+   "Fasolea vine de la o plantă."
+  ],
+  [
+   "Ce nutrient e mai mult în ulei și unt?",
+   "grăsimile",
+   [
+    "fibrele",
+    "calciul",
+    "apa"
+   ],
+   "Grăsimile, în cantitate mică."
+  ],
+  [
+   "De ce citim tabelul nutrițional când comparăm două cutii de cereale?",
+   "ca să vedem care are mai puțin zahăr la aceeași cantitate",
+   [
+    "ca să vedem care cutie are poza mai frumoasă",
+    "ca să aflăm culoarea",
+    "nu are rost"
+   ],
+   "Valorile sunt la 100 g."
+  ],
+  [
+   "Ce aliment trebuie gătit bine înainte de a fi mâncat?",
+   "carnea de pui",
+   [
+    "mărul spălat",
+    "iaurtul",
+    "pâinea"
+   ],
+   "Gătitul omoară microbii."
+  ],
+  [
+   "Cum păstrăm un iaurt deschis?",
+   "la frigider",
+   [
+    "în ghiozdan, toată ziua",
+    "la soare, pe pervaz",
+    "în dulap"
+   ],
+   "Lactatele se strică ușor."
+  ],
+  [
+   "Ce alegere e mai bună zi de zi: un măr sau un suc de mere?",
+   "mărul",
+   [
+    "sucul de mere, pentru că e mai dulce",
+    "amândouă la fel",
+    "niciunul"
+   ],
+   "Mărul are fibre."
+  ],
+  [
+   "Ce înseamnă că o mâncare e „de din când în când”?",
+   "o mâncăm rar și puțin, nu în locul mesei",
+   [
+    "e interzisă pentru totdeauna și nu o mâncăm niciodată",
+    "o mâncăm la fiecare masă",
+    "e doar pentru adulți"
+   ],
+   "Așa sunt dulciurile."
+  ],
+  [
+   "Ce i-ai spune unui coleg care vrea să bea doar suc toată ziua?",
+   "sucul are mult zahăr, pentru sete e mai bună apa",
+   [
+    "sucul e mai bun decât apa, pentru că are culoare",
+    "sucul are fibre",
+    "sucul e la baza piramidei"
+   ],
+   "Apa e cea mai bună."
+  ],
+  [
+   "Ce aliment din lista: mămăligă, orez, paste, iaurt nu e o cereală?",
+   "iaurtul",
+   [
+    "mămăliga",
+    "orezul",
+    "pastele"
+   ],
+   "Iaurtul e lactat."
+  ],
+  [
+   "Ce aliment din lista: morcov, ardei, măr, brânză nu e de origine vegetală?",
+   "brânza",
+   [
+    "morcovul",
+    "ardeiul",
+    "mărul"
+   ],
+   "Brânza e din lapte."
+  ],
+  [
+   "Ce aliment din lista: pește, ou, linte, bomboană nu are multe proteine?",
+   "bomboana",
+   [
+    "peștele",
+    "oul",
+    "lintea"
+   ],
+   "Bomboana e la vârful piramidei."
+  ],
+  [
+   "Câte mese pe zi avem cu tot cu gustări, de obicei?",
+   "patru sau cinci",
+   [
+    "una",
+    "zece",
+    "douăzeci"
+   ],
+   "Trei mese și una-două gustări."
+  ],
+  [
+   "Ce se întâmplă cu hrana în stomac și intestine?",
+   "se digeră, iar nutrienții trec în sânge",
+   [
+    "se transformă în pietre și rămâne acolo pentru totdeauna",
+    "iese pe nas",
+    "se face apă"
+   ],
+   "Drumul hranei."
+  ],
+  [
+   "De ce o felie de tort la o aniversare nu strică dieta?",
+   "contează ce mâncăm de obicei",
+   [
+    "tortul e la baza piramidei",
+    "tortul are multe fibre",
+    "tortul e o legumă"
+   ],
+   "Fără vinovăție."
+  ],
+  [
+   "Ce nutrient ne dă energie de rezervă?",
+   "grăsimile",
+   [
+    "fibrele",
+    "vitaminele",
+    "apa"
+   ],
+   "În cantitate mică."
+  ],
+  [
+   "Ce grupă din farfurie e pentru pește, ouă sau fasole?",
+   "sfertul de proteine",
+   [
+    "jumătatea de legume",
+    "sfertul de cereale",
+    "nicio grupă"
+   ],
+   "Un sfert proteine."
+  ],
+  [
+   "Ce grupă ar trebui să ocupe cel mai mult loc în farfurie?",
+   "legumele și fructele",
+   [
+    "dulciurile",
+    "carnea",
+    "pastele"
+   ],
+   "Jumătate din farfurie."
+  ],
+  [
+   "Ce înseamnă „alergen” scris cu litere îngroșate?",
+   "ingredient care poate face rău celor cu alergii",
+   [
+    "ingredient care se mănâncă cel mai mult",
+    "un fel de vitamină",
+    "un cod E"
+   ],
+   "Alergenii se văd ușor."
+  ],
+  [
+   "Pe un pachet scrie: făină integrală, apă, sare. Ce ingredient e cel mai mult?",
+   "făina integrală",
+   [
+    "apa",
+    "sarea",
+    "sunt la fel"
+   ],
+   "Primul din listă."
+  ],
+  [
+   "Ce băutură e potrivită la masa de prânz?",
+   "apa",
+   [
+    "un suc acidulat mare",
+    "o băutură energizantă",
+    "un sirop concentrat"
+   ],
+   "Pentru sete, apa."
+  ],
+  [
+   "Ce aliment se strică cel mai ușor, dacă nu e ținut la rece?",
+   "carnea crudă",
+   [
+    "pastele uscate",
+    "orezul crud",
+    "biscuiții"
+   ],
+   "Carnea stă la frigider."
+  ]
+ ]
+}

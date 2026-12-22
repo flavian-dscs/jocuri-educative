@@ -1,0 +1,1848 @@
+{
+ "id": "3-matematica-axa-simetrie",
+ "titlu": "Axa de simetrie",
+ "clasa": 3,
+ "materie": "matematica",
+ "usor": [
+  [
+   "Care literă are o axă de simetrie verticală?",
+   "X",
+   [
+    "P",
+    "L",
+    "D"
+   ],
+   "Litera X, îndoită pe o linie în picioare, se potrivește.",
+   "🔤"
+  ],
+  [
+   "Care literă are o axă de simetrie verticală?",
+   "T",
+   [
+    "S",
+    "L",
+    "N"
+   ],
+   "Litera T, îndoită pe o linie în picioare, se potrivește.",
+   "🔤"
+  ],
+  [
+   "Jumătatea unui desen simetric are 11 pătrățele colorate. Câte are desenul întreg?",
+   "22",
+   [
+    "11",
+    "12",
+    "23"
+   ],
+   "Cele două jumătăți sunt la fel: 11 + 11 = 22.",
+   "🟩"
+  ],
+  [
+   "Câte axe de simetrie are pătratul?",
+   "4",
+   [
+    "2",
+    "1",
+    "8"
+   ],
+   "Două pe mijloace și două pe diagonale.",
+   "🟥"
+  ],
+  [
+   "Ce figură are o singură axă de simetrie?",
+   "inimioara",
+   [
+    "pătratul",
+    "cercul",
+    "dreptunghiul"
+   ],
+   "Inimioara are doar axa verticală.",
+   "❤️"
+  ],
+  [
+   "Ce figură are cele mai multe axe de simetrie?",
+   "cercul",
+   [
+    "pătratul",
+    "triunghiul",
+    "dreptunghiul"
+   ],
+   "Cercul are nenumărate axe.",
+   "⭕"
+  ],
+  [
+   "Jumătatea unui desen simetric are 8 pătrățele colorate. Câte are desenul întreg?",
+   "16",
+   [
+    "8",
+    "9",
+    "17"
+   ],
+   "Cele două jumătăți sunt la fel: 8 + 8 = 16.",
+   "🟩"
+  ],
+  [
+   "O inimioară desenată are axa de simetrie…",
+   "verticală",
+   [
+    "orizontală",
+    "pe diagonală",
+    "nu are axă"
+   ],
+   "Partea stângă e la fel cu cea dreaptă.",
+   "❤️"
+  ],
+  [
+   "Care are o axă de simetrie?",
+   "inimioara desenată",
+   [
+    "o pată de cerneală oarecare",
+    "o baltă",
+    "un mototol de hârtie"
+   ],
+   "Inimioara desenată are două jumătăți la fel.",
+   "❤️"
+  ],
+  [
+   "Jumătatea unui desen simetric are 5 pătrățele colorate. Câte are desenul întreg?",
+   "10",
+   [
+    "5",
+    "6",
+    "11"
+   ],
+   "Cele două jumătăți sunt la fel: 5 + 5 = 10.",
+   "🟩"
+  ],
+  [
+   "Jumătatea unui desen simetric are 14 pătrățele colorate. Câte are desenul întreg?",
+   "28",
+   [
+    "14",
+    "15",
+    "29"
+   ],
+   "Cele două jumătăți sunt la fel: 14 + 14 = 28.",
+   "🟩"
+  ],
+  [
+   "Care literă are o axă de simetrie orizontală?",
+   "D",
+   [
+    "N",
+    "F",
+    "M"
+   ],
+   "Litera D, îndoită pe o linie culcată, se potrivește.",
+   "🔤"
+  ],
+  [
+   "Care literă are o axă de simetrie orizontală?",
+   "H",
+   [
+    "V",
+    "L",
+    "G"
+   ],
+   "Litera H, îndoită pe o linie culcată, se potrivește.",
+   "🔤"
+  ],
+  [
+   "Care literă are o axă de simetrie verticală?",
+   "O",
+   [
+    "S",
+    "G",
+    "L"
+   ],
+   "Litera O, îndoită pe o linie în picioare, se potrivește.",
+   "🔤"
+  ],
+  [
+   "Ce obiect ne ajută să vedem simetria fără să îndoim foaia?",
+   "oglinda",
+   [
+    "rigla",
+    "radiera",
+    "cântarul"
+   ],
+   "Oglinda arată jumătatea oglindită.",
+   "🪞"
+  ],
+  [
+   "Un desen simetric întreg are 20 de pătrățele colorate. Câte are o jumătate?",
+   "10",
+   [
+    "20",
+    "40",
+    "5"
+   ],
+   "20 : 2 = 10.",
+   "🟩"
+  ],
+  [
+   "Jumătatea unui desen simetric are 6 pătrățele colorate. Câte are desenul întreg?",
+   "12",
+   [
+    "6",
+    "7",
+    "13"
+   ],
+   "Cele două jumătăți sunt la fel: 6 + 6 = 12.",
+   "🟩"
+  ],
+  [
+   "Care are o axă de simetrie?",
+   "steluța de zăpadă",
+   [
+    "o piatră spartă",
+    "un nor",
+    "un mototol de hârtie"
+   ],
+   "Steluța de zăpadă are două jumătăți la fel.",
+   "❄️"
+  ],
+  [
+   "Care literă are o axă de simetrie verticală?",
+   "W",
+   [
+    "N",
+    "J",
+    "P"
+   ],
+   "Litera W, îndoită pe o linie în picioare, se potrivește.",
+   "🔤"
+  ],
+  [
+   "Care are o axă de simetrie?",
+   "buburuza văzută de sus",
+   [
+    "o baltă",
+    "un nor",
+    "un mototol de hârtie"
+   ],
+   "Buburuza văzută de sus are două jumătăți la fel.",
+   "🐞"
+  ],
+  [
+   "Axa de simetrie împarte figura în două jumătăți…",
+   "la fel",
+   [
+    "diferite",
+    "colorate",
+    "rupte"
+   ],
+   "Ca într-o oglindă.",
+   "🪞"
+  ],
+  [
+   "Care literă are o axă de simetrie verticală?",
+   "V",
+   [
+    "E",
+    "B",
+    "R"
+   ],
+   "Litera V, îndoită pe o linie în picioare, se potrivește.",
+   "🔤"
+  ],
+  [
+   "Linia pe care îndoim figura ca jumătățile să se suprapună se numește…",
+   "axă de simetrie",
+   [
+    "latură",
+    "diagonală oarecare",
+    "margine"
+   ],
+   "Axa de simetrie e ca o oglindă.",
+   "🪞"
+  ],
+  [
+   "Care literă are o axă de simetrie orizontală?",
+   "B",
+   [
+    "J",
+    "U",
+    "G"
+   ],
+   "Litera B, îndoită pe o linie culcată, se potrivește.",
+   "🔤"
+  ],
+  [
+   "Care are o axă de simetrie?",
+   "frunza de arțar",
+   [
+    "o baltă",
+    "cochilia răsucită a melcului",
+    "un mototol de hârtie"
+   ],
+   "Frunza de arțar are două jumătăți la fel.",
+   "🍁"
+  ],
+  [
+   "Jumătatea unui desen simetric are 9 pătrățele colorate. Câte are desenul întreg?",
+   "18",
+   [
+    "9",
+    "10",
+    "19"
+   ],
+   "Cele două jumătăți sunt la fel: 9 + 9 = 18.",
+   "🟩"
+  ],
+  [
+   "Jumătatea unui desen simetric are 15 pătrățele colorate. Câte are desenul întreg?",
+   "30",
+   [
+    "15",
+    "16",
+    "31"
+   ],
+   "Cele două jumătăți sunt la fel: 15 + 15 = 30.",
+   "🟩"
+  ],
+  [
+   "Jumătatea unui desen simetric are 3 pătrățele colorate. Câte are desenul întreg?",
+   "6",
+   [
+    "3",
+    "4",
+    "7"
+   ],
+   "Cele două jumătăți sunt la fel: 3 + 3 = 6.",
+   "🟩"
+  ],
+  [
+   "Care literă are o axă de simetrie orizontală?",
+   "O",
+   [
+    "T",
+    "U",
+    "N"
+   ],
+   "Litera O, îndoită pe o linie culcată, se potrivește.",
+   "🔤"
+  ],
+  [
+   "Câte axe de simetrie are litera H?",
+   "2",
+   [
+    "1",
+    "0",
+    "4"
+   ],
+   "O axă verticală și una orizontală.",
+   "🔤"
+  ],
+  [
+   "Care are o axă de simetrie?",
+   "fluturele",
+   [
+    "cochilia răsucită a melcului",
+    "o piatră spartă",
+    "o pată de cerneală oarecare"
+   ],
+   "Fluturele are două jumătăți la fel.",
+   "🦋"
+  ],
+  [
+   "Care are o axă de simetrie?",
+   "bradul desenat",
+   [
+    "o baltă",
+    "cochilia răsucită a melcului",
+    "un nor"
+   ],
+   "Bradul desenat are două jumătăți la fel.",
+   "🎄"
+  ],
+  [
+   "Care literă are o axă de simetrie verticală?",
+   "M",
+   [
+    "G",
+    "F",
+    "N"
+   ],
+   "Litera M, îndoită pe o linie în picioare, se potrivește.",
+   "🔤"
+  ],
+  [
+   "Adevărat sau fals? Litera A are o axă de simetrie verticală.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Jumătatea stângă se oglindește în cea dreaptă.",
+   "🔤"
+  ],
+  [
+   "Cum verificăm dacă o linie este axă de simetrie?",
+   "îndoim figura pe ea",
+   [
+    "o cântărim",
+    "o colorăm",
+    "o măsurăm cu ceasul"
+   ],
+   "Dacă jumătățile se suprapun exact, e axă.",
+   "📄"
+  ],
+  [
+   "Când îndoim figura pe axa de simetrie…",
+   "jumătățile se potrivesc",
+   [
+    "figura se rupe",
+    "jumătățile nu se potrivesc",
+    "figura dispare"
+   ],
+   "Jumătățile se suprapun exact.",
+   "📄"
+  ],
+  [
+   "Care are o axă de simetrie?",
+   "frunza de tei",
+   [
+    "o baltă",
+    "o pată de cerneală oarecare",
+    "o piatră spartă"
+   ],
+   "Frunza de tei are două jumătăți la fel.",
+   "🍃"
+  ],
+  [
+   "O axă orizontală stă…",
+   "culcată",
+   [
+    "în picioare",
+    "pe diagonală",
+    "în cerc"
+   ],
+   "Orizontală: de la stânga la dreapta.",
+   "↔️"
+  ],
+  [
+   "Jumătatea unui desen simetric are 4 pătrățele colorate. Câte are desenul întreg?",
+   "8",
+   [
+    "4",
+    "5",
+    "9"
+   ],
+   "Cele două jumătăți sunt la fel: 4 + 4 = 8.",
+   "🟩"
+  ],
+  [
+   "Care literă are o axă de simetrie orizontală?",
+   "X",
+   [
+    "A",
+    "S",
+    "Y"
+   ],
+   "Litera X, îndoită pe o linie culcată, se potrivește.",
+   "🔤"
+  ],
+  [
+   "Jumătatea unui desen simetric are 12 pătrățele colorate. Câte are desenul întreg?",
+   "24",
+   [
+    "12",
+    "13",
+    "25"
+   ],
+   "Cele două jumătăți sunt la fel: 12 + 12 = 24.",
+   "🟩"
+  ],
+  [
+   "Care literă are o axă de simetrie orizontală?",
+   "C",
+   [
+    "U",
+    "N",
+    "L"
+   ],
+   "Litera C, îndoită pe o linie culcată, se potrivește.",
+   "🔤"
+  ],
+  [
+   "Jumătatea unui desen simetric are 7 pătrățele colorate. Câte are desenul întreg?",
+   "14",
+   [
+    "7",
+    "8",
+    "15"
+   ],
+   "Cele două jumătăți sunt la fel: 7 + 7 = 14.",
+   "🟩"
+  ],
+  [
+   "Ce vietate are o axă de simetrie pe mijloc?",
+   "fluturele",
+   [
+    "melcul cu cochilia răsucită",
+    "o pată de cerneală oarecare",
+    "un nor"
+   ],
+   "Aripile fluturelui sunt la fel.",
+   "🦋"
+  ],
+  [
+   "Adevărat sau fals? Litera F are o axă de simetrie.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Oricum am îndoi-o, jumătățile nu se potrivesc.",
+   "🔤"
+  ],
+  [
+   "Care literă are o axă de simetrie verticală?",
+   "A",
+   [
+    "S",
+    "C",
+    "J"
+   ],
+   "Litera A, îndoită pe o linie în picioare, se potrivește.",
+   "🔤"
+  ],
+  [
+   "Care literă nu are nicio axă de simetrie?",
+   "L",
+   [
+    "T",
+    "O",
+    "A"
+   ],
+   "Litera L nu se potrivește oricum am îndoi-o.",
+   "🔤"
+  ],
+  [
+   "Care literă are o axă de simetrie orizontală?",
+   "E",
+   [
+    "L",
+    "R",
+    "P"
+   ],
+   "Litera E, îndoită pe o linie culcată, se potrivește.",
+   "🔤"
+  ],
+  [
+   "Jumătatea unui desen simetric are 13 pătrățele colorate. Câte are desenul întreg?",
+   "26",
+   [
+    "13",
+    "14",
+    "27"
+   ],
+   "Cele două jumătăți sunt la fel: 13 + 13 = 26.",
+   "🟩"
+  ],
+  [
+   "O axă verticală stă…",
+   "în picioare",
+   [
+    "culcată",
+    "pe diagonală",
+    "în cerc"
+   ],
+   "Verticală: de sus în jos.",
+   "↕️"
+  ],
+  [
+   "Care are o axă de simetrie?",
+   "fața unui om, văzută din față",
+   [
+    "un nor",
+    "o pată de cerneală oarecare",
+    "un mototol de hârtie"
+   ],
+   "Fața unui om, văzută din față are două jumătăți la fel.",
+   "🙂"
+  ],
+  [
+   "Care literă are o axă de simetrie verticală?",
+   "H",
+   [
+    "B",
+    "C",
+    "F"
+   ],
+   "Litera H, îndoită pe o linie în picioare, se potrivește.",
+   "🔤"
+  ],
+  [
+   "Care literă are o axă de simetrie verticală?",
+   "Y",
+   [
+    "Z",
+    "P",
+    "D"
+   ],
+   "Litera Y, îndoită pe o linie în picioare, se potrivește.",
+   "🔤"
+  ],
+  [
+   "Câte axe de simetrie are un fluture?",
+   "1",
+   [
+    "2",
+    "0",
+    "4"
+   ],
+   "O axă, pe mijlocul corpului.",
+   "🦋"
+  ],
+  [
+   "Unde găsim simetria în natură?",
+   "la o frunză",
+   [
+    "la o piatră spartă",
+    "la un nor",
+    "la o baltă"
+   ],
+   "Frunza are o axă pe nervura din mijloc.",
+   "🍃"
+  ],
+  [
+   "Câte axe de simetrie are cercul?",
+   "nenumărate",
+   [
+    "una",
+    "două",
+    "patru"
+   ],
+   "Orice dreaptă prin centru este axă.",
+   "⭕"
+  ]
+ ],
+ "normal": [
+  [
+   "Un pătrățel colorat este la 4 pătrățele de axă, în stânga. Unde va fi pătrățelul simetric?",
+   "la 4 pătrățele, în dreapta",
+   [
+    "la 4 pătrățele, în stânga",
+    "la 5 pătrățele, în dreapta",
+    "la 8 pătrățele, în dreapta"
+   ],
+   "Simetricul e la aceeași distanță, de partea cealaltă.",
+   "🪞"
+  ],
+  [
+   "Un desen simetric întreg are 32 de pătrățele colorate. Câte are o jumătate?",
+   "16",
+   [
+    "32",
+    "17",
+    "15"
+   ],
+   "32 : 2 = 16.",
+   "🟩"
+  ],
+  [
+   "Ce cifră are o axă de simetrie orizontală?",
+   "3",
+   [
+    "7",
+    "4",
+    "2"
+   ],
+   "Partea de sus a cifrei 3 se oglindește în cea de jos.",
+   "🔢"
+  ],
+  [
+   "Care literă are două axe de simetrie?",
+   "X",
+   [
+    "W",
+    "B",
+    "P"
+   ],
+   "X are o axă verticală și una orizontală.",
+   "🔤"
+  ],
+  [
+   "Un pătrățel colorat este la 6 pătrățele de axă, în stânga. Unde va fi pătrățelul simetric?",
+   "la 6 pătrățele, în dreapta",
+   [
+    "la 6 pătrățele, în stânga",
+    "la 7 pătrățele, în dreapta",
+    "la 12 pătrățele, în dreapta"
+   ],
+   "Simetricul e la aceeași distanță, de partea cealaltă.",
+   "🪞"
+  ],
+  [
+   "Un desen simetric întreg are 40 de pătrățele colorate. Câte are o jumătate?",
+   "20",
+   [
+    "40",
+    "21",
+    "19"
+   ],
+   "40 : 2 = 20.",
+   "🟩"
+  ],
+  [
+   "Câte axe de simetrie are litera G?",
+   "0",
+   [
+    "1",
+    "2",
+    "4"
+   ],
+   "G nu are nicio axă de simetrie.",
+   "🔤"
+  ],
+  [
+   "Câte axe de simetrie are litera W?",
+   "1",
+   [
+    "0",
+    "2",
+    "4"
+   ],
+   "W are o singură axă, verticală.",
+   "🔤"
+  ],
+  [
+   "Un desen simetric întreg are 26 de pătrățele colorate. Câte are o jumătate?",
+   "13",
+   [
+    "26",
+    "14",
+    "12"
+   ],
+   "26 : 2 = 13.",
+   "🟩"
+  ],
+  [
+   "Care literă NU are nicio axă de simetrie?",
+   "N",
+   [
+    "U",
+    "T",
+    "Y"
+   ],
+   "Litera N nu se potrivește oricum am îndoi-o.",
+   "🔤"
+  ],
+  [
+   "Câte axe de simetrie are litera X?",
+   "2",
+   [
+    "0",
+    "1",
+    "4"
+   ],
+   "X: o axă verticală și una orizontală.",
+   "🔤"
+  ],
+  [
+   "Adevărat sau fals? Fața unui om văzută din față are o axă de simetrie verticală.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Ochi, urechi: câte unul de fiecare parte.",
+   "🙂"
+  ],
+  [
+   "Care literă NU are nicio axă de simetrie?",
+   "R",
+   [
+    "D",
+    "Y",
+    "V"
+   ],
+   "Litera R nu se potrivește oricum am îndoi-o.",
+   "🔤"
+  ],
+  [
+   "Care literă are două axe de simetrie?",
+   "O",
+   [
+    "W",
+    "D",
+    "G"
+   ],
+   "O are o axă verticală și una orizontală.",
+   "🔤"
+  ],
+  [
+   "Câte axe de simetrie are litera T?",
+   "1",
+   [
+    "0",
+    "2",
+    "4"
+   ],
+   "T are o singură axă, verticală.",
+   "🔤"
+  ],
+  [
+   "Câte axe de simetrie are litera N?",
+   "0",
+   [
+    "1",
+    "2",
+    "4"
+   ],
+   "N nu are nicio axă de simetrie.",
+   "🔤"
+  ],
+  [
+   "Care literă NU are nicio axă de simetrie?",
+   "Z",
+   [
+    "X",
+    "E",
+    "M"
+   ],
+   "Litera Z nu se potrivește oricum am îndoi-o.",
+   "🔤"
+  ],
+  [
+   "Jumătatea bradului are 13 pătrățele colorate. Câte are bradul întreg?",
+   "26",
+   [
+    "13",
+    "24",
+    "27"
+   ],
+   "13 + 13 = 26.",
+   "🎄"
+  ],
+  [
+   "Un pătrățel colorat este la 4 pătrățele de axă, în dreapta. Unde va fi pătrățelul simetric?",
+   "la 4 pătrățele, în stânga",
+   [
+    "la 4 pătrățele, în dreapta",
+    "la 5 pătrățele, în stânga",
+    "la 8 pătrățele, în stânga"
+   ],
+   "Simetricul e la aceeași distanță, de partea cealaltă.",
+   "🪞"
+  ],
+  [
+   "Câte axe de simetrie are triunghiul cu toate laturile egale?",
+   "3",
+   [
+    "1",
+    "2",
+    "4"
+   ],
+   "Câte una din fiecare vârf.",
+   "🔺"
+  ],
+  [
+   "Ce putem face ca să obținem un desen simetric cu vopsea?",
+   "punem o pată și îndoim foaia",
+   [
+    "pictăm doar o parte",
+    "rupem foaia",
+    "suflăm pe foaie"
+   ],
+   "Pata se întipărește oglindit.",
+   "🎨"
+  ],
+  [
+   "Un pătrățel colorat este la 5 pătrățele de axă, în dreapta. Unde va fi pătrățelul simetric?",
+   "la 5 pătrățele, în stânga",
+   [
+    "la 5 pătrățele, în dreapta",
+    "la 6 pătrățele, în stânga",
+    "la 10 pătrățele, în stânga"
+   ],
+   "Simetricul e la aceeași distanță, de partea cealaltă.",
+   "🪞"
+  ],
+  [
+   "Câte axe de simetrie are litera R?",
+   "0",
+   [
+    "1",
+    "2",
+    "4"
+   ],
+   "R nu are nicio axă de simetrie.",
+   "🔤"
+  ],
+  [
+   "Un desen simetric întreg are 36 de pătrățele colorate. Câte are o jumătate?",
+   "18",
+   [
+    "36",
+    "19",
+    "17"
+   ],
+   "36 : 2 = 18.",
+   "🟩"
+  ],
+  [
+   "Câte axe de simetrie are un dreptunghi (care nu e pătrat)?",
+   "2",
+   [
+    "4",
+    "1",
+    "0"
+   ],
+   "Una verticală și una orizontală, prin mijloace.",
+   "▭"
+  ],
+  [
+   "Un desen simetric întreg are 38 de pătrățele colorate. Câte are o jumătate?",
+   "19",
+   [
+    "38",
+    "20",
+    "18"
+   ],
+   "38 : 2 = 19.",
+   "🟩"
+  ],
+  [
+   "Un pătrățel colorat este la 3 pătrățele de axă, în dreapta. Unde va fi pătrățelul simetric?",
+   "la 3 pătrățele, în stânga",
+   [
+    "la 3 pătrățele, în dreapta",
+    "la 4 pătrățele, în stânga",
+    "la 6 pătrățele, în stânga"
+   ],
+   "Simetricul e la aceeași distanță, de partea cealaltă.",
+   "🪞"
+  ],
+  [
+   "Un pătrățel lipit de axă, după oglindire, rămâne…",
+   "lipit de axă",
+   [
+    "departe de axă",
+    "șters",
+    "de aceeași parte"
+   ],
+   "Distanța lui până la axă e 0.",
+   "🪞"
+  ],
+  [
+   "Un desen simetric întreg are 18 pătrățele colorate. Câte are o jumătate?",
+   "9",
+   [
+    "18",
+    "10",
+    "8"
+   ],
+   "18 : 2 = 9.",
+   "🟩"
+  ],
+  [
+   "Litera M are axa de simetrie…",
+   "verticală",
+   [
+    "orizontală",
+    "pe diagonală",
+    "nu are"
+   ],
+   "Partea stângă se oglindește în cea dreaptă.",
+   "🔤"
+  ],
+  [
+   "Un desen simetric întreg are 28 de pătrățele colorate. Câte are o jumătate?",
+   "14",
+   [
+    "28",
+    "15",
+    "13"
+   ],
+   "28 : 2 = 14.",
+   "🟩"
+  ],
+  [
+   "Care literă NU are nicio axă de simetrie?",
+   "F",
+   [
+    "V",
+    "O",
+    "U"
+   ],
+   "Litera F nu se potrivește oricum am îndoi-o.",
+   "🔤"
+  ],
+  [
+   "Câte axe de simetrie are litera O?",
+   "2",
+   [
+    "0",
+    "1",
+    "4"
+   ],
+   "O: o axă verticală și una orizontală.",
+   "🔤"
+  ],
+  [
+   "Care literă NU are nicio axă de simetrie?",
+   "P",
+   [
+    "Y",
+    "A",
+    "H"
+   ],
+   "Litera P nu se potrivește oricum am îndoi-o.",
+   "🔤"
+  ],
+  [
+   "Un desen simetric întreg are 30 de pătrățele colorate. Câte are o jumătate?",
+   "15",
+   [
+    "30",
+    "16",
+    "14"
+   ],
+   "30 : 2 = 15.",
+   "🟩"
+  ],
+  [
+   "Câte axe de simetrie are litera S?",
+   "0",
+   [
+    "1",
+    "2",
+    "4"
+   ],
+   "S nu are nicio axă de simetrie.",
+   "🔤"
+  ],
+  [
+   "Ce cifră are două axe de simetrie (scrisă ca pe ceasul digital)?",
+   "8",
+   [
+    "6",
+    "9",
+    "7"
+   ],
+   "8 se potrivește și sus–jos, și stânga–dreapta.",
+   "🔢"
+  ],
+  [
+   "Un pătrățel colorat este la 5 pătrățele de axă, în stânga. Unde va fi pătrățelul simetric?",
+   "la 5 pătrățele, în dreapta",
+   [
+    "la 5 pătrățele, în stânga",
+    "la 6 pătrățele, în dreapta",
+    "la 10 pătrățele, în dreapta"
+   ],
+   "Simetricul e la aceeași distanță, de partea cealaltă.",
+   "🪞"
+  ],
+  [
+   "Câte axe de simetrie are litera F?",
+   "0",
+   [
+    "1",
+    "2",
+    "4"
+   ],
+   "F nu are nicio axă de simetrie.",
+   "🔤"
+  ],
+  [
+   "Un desen simetric întreg are 22 de pătrățele colorate. Câte are o jumătate?",
+   "11",
+   [
+    "22",
+    "12",
+    "10"
+   ],
+   "22 : 2 = 11.",
+   "🟩"
+  ],
+  [
+   "Câte axe de simetrie are litera E?",
+   "1",
+   [
+    "0",
+    "2",
+    "4"
+   ],
+   "E are o singură axă, orizontală.",
+   "🔤"
+  ],
+  [
+   "Adevărat sau fals? Litera O are o singură axă de simetrie.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Are cel puțin două: verticală și orizontală.",
+   "🔤"
+  ],
+  [
+   "Un pătrățel colorat este la 2 pătrățele de axă, în dreapta. Unde va fi pătrățelul simetric?",
+   "la 2 pătrățele, în stânga",
+   [
+    "la 2 pătrățele, în dreapta",
+    "la 3 pătrățele, în stânga",
+    "la 4 pătrățele, în stânga"
+   ],
+   "Simetricul e la aceeași distanță, de partea cealaltă.",
+   "🪞"
+  ],
+  [
+   "Litera B are axa de simetrie…",
+   "orizontală",
+   [
+    "verticală",
+    "și verticală, și orizontală",
+    "nu are"
+   ],
+   "Jumătatea de sus se oglindește în cea de jos.",
+   "🔤"
+  ],
+  [
+   "Câte axe de simetrie are litera U?",
+   "1",
+   [
+    "0",
+    "2",
+    "4"
+   ],
+   "U are o singură axă, verticală.",
+   "🔤"
+  ],
+  [
+   "Un desen simetric întreg are 12 pătrățele colorate. Câte are o jumătate?",
+   "6",
+   [
+    "12",
+    "7",
+    "5"
+   ],
+   "12 : 2 = 6.",
+   "🟩"
+  ],
+  [
+   "Care literă NU are nicio axă de simetrie?",
+   "S",
+   [
+    "Y",
+    "H",
+    "V"
+   ],
+   "Litera S nu se potrivește oricum am îndoi-o.",
+   "🔤"
+  ],
+  [
+   "Câte axe de simetrie are litera Z?",
+   "0",
+   [
+    "1",
+    "2",
+    "4"
+   ],
+   "Z nu are nicio axă de simetrie.",
+   "🔤"
+  ],
+  [
+   "Un desen simetric întreg are 14 pătrățele colorate. Câte are o jumătate?",
+   "7",
+   [
+    "14",
+    "8",
+    "6"
+   ],
+   "14 : 2 = 7.",
+   "🟩"
+  ],
+  [
+   "Câte axe de simetrie are litera L?",
+   "0",
+   [
+    "1",
+    "2",
+    "4"
+   ],
+   "L nu are nicio axă de simetrie.",
+   "🔤"
+  ],
+  [
+   "Care literă NU are nicio axă de simetrie?",
+   "G",
+   [
+    "E",
+    "D",
+    "O"
+   ],
+   "Litera G nu se potrivește oricum am îndoi-o.",
+   "🔤"
+  ],
+  [
+   "Un pătrățel colorat este la 6 pătrățele de axă, în dreapta. Unde va fi pătrățelul simetric?",
+   "la 6 pătrățele, în stânga",
+   [
+    "la 6 pătrățele, în dreapta",
+    "la 7 pătrățele, în stânga",
+    "la 12 pătrățele, în stânga"
+   ],
+   "Simetricul e la aceeași distanță, de partea cealaltă.",
+   "🪞"
+  ],
+  [
+   "Care literă are două axe de simetrie?",
+   "H",
+   [
+    "M",
+    "C",
+    "R"
+   ],
+   "H are o axă verticală și una orizontală.",
+   "🔤"
+  ],
+  [
+   "Câte axe de simetrie are litera V?",
+   "1",
+   [
+    "0",
+    "2",
+    "4"
+   ],
+   "V are o singură axă, verticală.",
+   "🔤"
+  ],
+  [
+   "Un desen simetric întreg are 24 de pătrățele colorate. Câte are o jumătate?",
+   "12",
+   [
+    "24",
+    "13",
+    "11"
+   ],
+   "24 : 2 = 12.",
+   "🟩"
+  ],
+  [
+   "Un pătrățel colorat este la 3 pătrățele de axă, în stânga. Unde va fi pătrățelul simetric?",
+   "la 3 pătrățele, în dreapta",
+   [
+    "la 3 pătrățele, în stânga",
+    "la 4 pătrățele, în dreapta",
+    "la 6 pătrățele, în dreapta"
+   ],
+   "Simetricul e la aceeași distanță, de partea cealaltă.",
+   "🪞"
+  ]
+ ],
+ "greu": [
+  [
+   "Câte axe de simetrie au împreună un dreptunghi și un pătrat?",
+   "6",
+   [
+    "7",
+    "5",
+    "8"
+   ],
+   "dreptunghi: 2; pătrat: 4; total 6.",
+   "🔷"
+  ],
+  [
+   "Câte dintre literele S, B, C, O, H au o axă de simetrie verticală?",
+   "2",
+   [
+    "3",
+    "1",
+    "4"
+   ],
+   "Au axă verticală: O, H.",
+   "🔤"
+  ],
+  [
+   "Un desen simetric are 28 de pătrățele colorate, iar 4 dintre ele sunt chiar lângă axă, câte 2 de fiecare parte. Câte pătrățele are o jumătate?",
+   "14",
+   [
+    "28",
+    "16",
+    "12"
+   ],
+   "28 : 2 = 14.",
+   "🟩"
+  ],
+  [
+   "Un desen simetric are 22 de pătrățele colorate, iar 4 dintre ele sunt chiar lângă axă, câte 2 de fiecare parte. Câte pătrățele are o jumătate?",
+   "11",
+   [
+    "22",
+    "13",
+    "9"
+   ],
+   "22 : 2 = 11.",
+   "🟩"
+  ],
+  [
+   "Câte dintre literele O, E, C, V, L au o axă de simetrie verticală?",
+   "2",
+   [
+    "3",
+    "1",
+    "4"
+   ],
+   "Au axă verticală: O, V.",
+   "🔤"
+  ],
+  [
+   "Ce literă are axă orizontală, dar nu verticală?",
+   "E",
+   [
+    "A",
+    "H",
+    "L"
+   ],
+   "E: sus și jos la fel; stânga și dreapta diferite.",
+   "🔤"
+  ],
+  [
+   "Câte dintre literele E, U, N, F, P NU au nicio axă de simetrie?",
+   "3",
+   [
+    "4",
+    "2",
+    "5"
+   ],
+   "Fără axă: N, F, P.",
+   "🔤"
+  ],
+  [
+   "Câte dintre literele A, O, S, L, T au o axă de simetrie verticală?",
+   "3",
+   [
+    "4",
+    "2",
+    "5"
+   ],
+   "Au axă verticală: A, O, T.",
+   "🔤"
+  ],
+  [
+   "Câte axe de simetrie au împreună un pătrat și un dreptunghi?",
+   "6",
+   [
+    "7",
+    "5",
+    "8"
+   ],
+   "pătrat: 4; dreptunghi: 2; total 6.",
+   "🔷"
+  ],
+  [
+   "Câte dintre literele O, N, T, M, R au o axă de simetrie verticală?",
+   "3",
+   [
+    "4",
+    "2",
+    "5"
+   ],
+   "Au axă verticală: O, T, M.",
+   "🔤"
+  ],
+  [
+   "Un desen simetric are 10 pătrățele colorate, iar 2 dintre ele sunt chiar lângă axă, câte 1 de fiecare parte. Câte pătrățele are o jumătate?",
+   "5",
+   [
+    "10",
+    "6",
+    "4"
+   ],
+   "10 : 2 = 5.",
+   "🟩"
+  ],
+  [
+   "Câte dintre literele P, U, H, J, R NU au nicio axă de simetrie?",
+   "3",
+   [
+    "4",
+    "2",
+    "5"
+   ],
+   "Fără axă: P, J, R.",
+   "🔤"
+  ],
+  [
+   "Câte dintre literele G, E, O, Y, L au o axă de simetrie verticală?",
+   "2",
+   [
+    "3",
+    "1",
+    "4"
+   ],
+   "Au axă verticală: O, Y.",
+   "🔤"
+  ],
+  [
+   "Câte dintre literele B, X, L, M, G NU au nicio axă de simetrie?",
+   "2",
+   [
+    "3",
+    "1",
+    "4"
+   ],
+   "Fără axă: L, G.",
+   "🔤"
+  ],
+  [
+   "Câte dintre literele U, Z, C, B, L au o axă de simetrie verticală?",
+   "1",
+   [
+    "2",
+    "0",
+    "4"
+   ],
+   "Au axă verticală: U.",
+   "🔤"
+  ],
+  [
+   "Câte dintre literele J, W, S, N, D au o axă de simetrie verticală?",
+   "1",
+   [
+    "2",
+    "0",
+    "4"
+   ],
+   "Au axă verticală: W.",
+   "🔤"
+  ],
+  [
+   "Care cuvânt, scris cu litere mari, are o axă verticală prin mijloc?",
+   "TOT",
+   [
+    "SAL",
+    "FIR",
+    "LAC"
+   ],
+   "T-O-T se oglindește: T cu T, O cu el însuși.",
+   "🔤"
+  ],
+  [
+   "Câte dintre literele E, G, F, A, W NU au nicio axă de simetrie?",
+   "2",
+   [
+    "3",
+    "1",
+    "4"
+   ],
+   "Fără axă: G, F.",
+   "🔤"
+  ],
+  [
+   "Câte dintre literele Z, C, S, G, Y au o axă de simetrie verticală?",
+   "1",
+   [
+    "2",
+    "0",
+    "4"
+   ],
+   "Au axă verticală: Y.",
+   "🔤"
+  ],
+  [
+   "Câte dintre literele X, W, B, S, T au o axă de simetrie verticală?",
+   "3",
+   [
+    "4",
+    "2",
+    "5"
+   ],
+   "Au axă verticală: X, W, T.",
+   "🔤"
+  ],
+  [
+   "Câte dintre literele R, V, U, T, B NU au nicio axă de simetrie?",
+   "1",
+   [
+    "2",
+    "0",
+    "4"
+   ],
+   "Fără axă: R.",
+   "🔤"
+  ],
+  [
+   "Un pătrat de hârtie îndoit pe diagonală. Se suprapun jumătățile?",
+   "da, diagonala e axă",
+   [
+    "nu, niciodată",
+    "doar la dreptunghi",
+    "doar dacă îl tăiem"
+   ],
+   "Pătratul are 2 axe pe diagonale.",
+   "🟥"
+  ],
+  [
+   "Câte dintre literele S, H, R, J, D au o axă de simetrie verticală?",
+   "1",
+   [
+    "2",
+    "0",
+    "4"
+   ],
+   "Au axă verticală: H.",
+   "🔤"
+  ],
+  [
+   "Câte dintre literele J, D, T, X, C NU au nicio axă de simetrie?",
+   "1",
+   [
+    "2",
+    "0",
+    "4"
+   ],
+   "Fără axă: J.",
+   "🔤"
+  ],
+  [
+   "Un desen simetric are 26 de pătrățele colorate, iar 2 dintre ele sunt chiar lângă axă, câte 1 de fiecare parte. Câte pătrățele are o jumătate?",
+   "13",
+   [
+    "26",
+    "14",
+    "12"
+   ],
+   "26 : 2 = 13.",
+   "🟩"
+  ],
+  [
+   "Câte dintre literele X, F, N, T, O au o axă de simetrie verticală?",
+   "3",
+   [
+    "4",
+    "2",
+    "5"
+   ],
+   "Au axă verticală: X, T, O.",
+   "🔤"
+  ],
+  [
+   "Câte dintre literele L, E, U, N, T au o axă de simetrie verticală?",
+   "2",
+   [
+    "3",
+    "1",
+    "4"
+   ],
+   "Au axă verticală: U, T.",
+   "🔤"
+  ],
+  [
+   "Câte dintre literele O, H, B, L, C NU au nicio axă de simetrie?",
+   "1",
+   [
+    "2",
+    "0",
+    "4"
+   ],
+   "Fără axă: L.",
+   "🔤"
+  ],
+  [
+   "Un desen simetric are 12 pătrățele colorate, iar 6 dintre ele sunt chiar lângă axă, câte 3 de fiecare parte. Câte pătrățele are o jumătate?",
+   "6",
+   [
+    "12",
+    "9",
+    "3"
+   ],
+   "12 : 2 = 6.",
+   "🟩"
+  ],
+  [
+   "Ce literă are axă verticală, dar nu orizontală?",
+   "T",
+   [
+    "B",
+    "O",
+    "F"
+   ],
+   "T: stânga și dreapta la fel; sus și jos diferite.",
+   "🔤"
+  ],
+  [
+   "Un desen simetric are 24 de pătrățele colorate, iar 2 dintre ele sunt chiar lângă axă, câte 1 de fiecare parte. Câte pătrățele are o jumătate?",
+   "12",
+   [
+    "24",
+    "13",
+    "11"
+   ],
+   "24 : 2 = 12.",
+   "🟩"
+  ],
+  [
+   "Câte dintre literele J, M, F, D, N NU au nicio axă de simetrie?",
+   "3",
+   [
+    "4",
+    "2",
+    "5"
+   ],
+   "Fără axă: J, F, N.",
+   "🔤"
+  ],
+  [
+   "Câte dintre literele T, A, P, Z, D au o axă de simetrie verticală?",
+   "2",
+   [
+    "3",
+    "1",
+    "4"
+   ],
+   "Au axă verticală: T, A.",
+   "🔤"
+  ],
+  [
+   "Câte axe de simetrie au împreună un pătrat și un triunghi echilateral?",
+   "7",
+   [
+    "8",
+    "6",
+    "12"
+   ],
+   "pătrat: 4; triunghi echilateral: 3; total 7.",
+   "🔷"
+  ],
+  [
+   "Câte dintre literele R, S, E, W, J NU au nicio axă de simetrie?",
+   "3",
+   [
+    "4",
+    "2",
+    "5"
+   ],
+   "Fără axă: R, S, J.",
+   "🔤"
+  ],
+  [
+   "Care cuvânt, scris cu litere mari, are o axă verticală prin mijloc?",
+   "AHA",
+   [
+    "ALA",
+    "BOB",
+    "NOR"
+   ],
+   "A-H-A: literele de la capete sunt la fel și simetrice.",
+   "🔤"
+  ],
+  [
+   "Un desen simetric are 22 de pătrățele colorate, iar 2 dintre ele sunt chiar lângă axă, câte 1 de fiecare parte. Câte pătrățele are o jumătate?",
+   "11",
+   [
+    "22",
+    "12",
+    "10"
+   ],
+   "22 : 2 = 11.",
+   "🟩"
+  ],
+  [
+   "Adevărat sau fals? Pătratul are mai multe axe de simetrie decât dreptunghiul.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Pătratul are 4, dreptunghiul 2.",
+   "🟥"
+  ],
+  [
+   "Câte dintre literele B, W, U, O, S NU au nicio axă de simetrie?",
+   "1",
+   [
+    "2",
+    "0",
+    "4"
+   ],
+   "Fără axă: S.",
+   "🔤"
+  ],
+  [
+   "Câte dintre literele G, E, F, M, X au o axă de simetrie verticală?",
+   "2",
+   [
+    "3",
+    "1",
+    "4"
+   ],
+   "Au axă verticală: M, X.",
+   "🔤"
+  ],
+  [
+   "Desenezi jumătatea unei inimioare lângă axă. Cealaltă jumătate trebuie să fie…",
+   "oglindită, la aceeași distanță",
+   [
+    "la fel, dar mai mare",
+    "întoarsă cu susul în jos",
+    "mutată mai departe"
+   ],
+   "Fiecare punct are pereche la aceeași distanță de axă.",
+   "❤️"
+  ],
+  [
+   "Câte axe de simetrie au împreună un triunghi echilateral și un dreptunghi?",
+   "5",
+   [
+    "6",
+    "4",
+    "3"
+   ],
+   "triunghi echilateral: 3; dreptunghi: 2; total 5.",
+   "🔷"
+  ],
+  [
+   "Un desen simetric are 20 de pătrățele colorate, iar 6 dintre ele sunt chiar lângă axă, câte 3 de fiecare parte. Câte pătrățele are o jumătate?",
+   "10",
+   [
+    "20",
+    "13",
+    "7"
+   ],
+   "20 : 2 = 10.",
+   "🟩"
+  ],
+  [
+   "Un desen simetric are 20 de pătrățele colorate, iar 2 dintre ele sunt chiar lângă axă, câte 1 de fiecare parte. Câte pătrățele are o jumătate?",
+   "10",
+   [
+    "20",
+    "11",
+    "9"
+   ],
+   "20 : 2 = 10.",
+   "🟩"
+  ],
+  [
+   "Un desen simetric are 8 pătrățele colorate, iar 6 dintre ele sunt chiar lângă axă, câte 3 de fiecare parte. Câte pătrățele are o jumătate?",
+   "4",
+   [
+    "8",
+    "7",
+    "1"
+   ],
+   "8 : 2 = 4.",
+   "🟩"
+  ],
+  [
+   "Un desen simetric are 22 de pătrățele colorate, iar 6 dintre ele sunt chiar lângă axă, câte 3 de fiecare parte. Câte pătrățele are o jumătate?",
+   "11",
+   [
+    "22",
+    "14",
+    "8"
+   ],
+   "22 : 2 = 11.",
+   "🟩"
+  ],
+  [
+   "Câte dintre literele P, W, G, R, M au o axă de simetrie verticală?",
+   "2",
+   [
+    "3",
+    "1",
+    "4"
+   ],
+   "Au axă verticală: W, M.",
+   "🔤"
+  ],
+  [
+   "Câte dintre literele V, O, B, M, G NU au nicio axă de simetrie?",
+   "1",
+   [
+    "2",
+    "0",
+    "4"
+   ],
+   "Fără axă: G.",
+   "🔤"
+  ],
+  [
+   "Un dreptunghi (nu pătrat) îndoit pe diagonală. Se suprapun jumătățile?",
+   "nu, diagonala nu e axă",
+   [
+    "da, perfect",
+    "da, mereu",
+    "doar dacă e mic"
+   ],
+   "Dreptunghiul are doar 2 axe, prin mijloacele laturilor.",
+   "▭"
+  ],
+  [
+   "Câte dintre literele J, P, G, V, F NU au nicio axă de simetrie?",
+   "4",
+   [
+    "5",
+    "3",
+    "1"
+   ],
+   "Fără axă: J, P, G, F.",
+   "🔤"
+  ],
+  [
+   "Câte dintre literele O, E, U, J, R NU au nicio axă de simetrie?",
+   "2",
+   [
+    "3",
+    "1",
+    "4"
+   ],
+   "Fără axă: J, R.",
+   "🔤"
+  ],
+  [
+   "Câte dintre literele L, E, B, J, P NU au nicio axă de simetrie?",
+   "3",
+   [
+    "4",
+    "2",
+    "5"
+   ],
+   "Fără axă: L, J, P.",
+   "🔤"
+  ],
+  [
+   "Câte axe de simetrie au împreună un triunghi echilateral și un pătrat?",
+   "7",
+   [
+    "8",
+    "6",
+    "12"
+   ],
+   "triunghi echilateral: 3; pătrat: 4; total 7.",
+   "🔷"
+  ],
+  [
+   "Câte dintre literele P, L, U, F, Y au o axă de simetrie verticală?",
+   "2",
+   [
+    "3",
+    "1",
+    "4"
+   ],
+   "Au axă verticală: U, Y.",
+   "🔤"
+  ],
+  [
+   "Adevărat sau fals? Dacă o figură are o axă orizontală, are sigur și una verticală.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Litera B are doar axă orizontală.",
+   "🔤"
+  ],
+  [
+   "Câte dintre literele O, X, R, Y, V NU au nicio axă de simetrie?",
+   "1",
+   [
+    "2",
+    "0",
+    "4"
+   ],
+   "Fără axă: R.",
+   "🔤"
+  ]
+ ]
+}

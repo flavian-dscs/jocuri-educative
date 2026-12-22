@@ -1,0 +1,1789 @@
+{
+ "id": "3-stiinte-efecte-interactiuni",
+ "titlu": "Efectele interacțiunilor: deformarea și punerea în mișcare",
+ "clasa": 3,
+ "materie": "stiinte",
+ "usor": [
+  [
+   "Câte efecte ale interacțiunilor am învățat?",
+   "două",
+   [
+    "trei",
+    "patru",
+    "cinci"
+   ],
+   "Deformarea și schimbarea mișcării.",
+   "📋"
+  ],
+  [
+   "Cum se numește schimbarea formei unui corp?",
+   "deformare",
+   [
+    "topire",
+    "evaporare",
+    "reciclare"
+   ],
+   "Când un corp își schimbă forma, se deformează.",
+   "🧽"
+  ],
+  [
+   "Ce se întâmplă cu buretele când îl strângi?",
+   "se deformează",
+   [
+    "se topește",
+    "se evaporă",
+    "se face mai greu"
+   ],
+   "Buretele își schimbă forma.",
+   "🧽"
+  ],
+  [
+   "Un elastic întins și lăsat liber:",
+   "revine la formă",
+   [
+    "rămâne lung pentru totdeauna",
+    "se topește",
+    "se face mai gros"
+   ],
+   "Elasticul e un corp elastic.",
+   "🪢"
+  ],
+  [
+   "Ce corp revine la forma lui după ce îl lași?",
+   "mingea",
+   [
+    "plastilina apăsată",
+    "doza strivită",
+    "sârma îndoită"
+   ],
+   "Mingea e elastică.",
+   "⚽"
+  ],
+  [
+   "Ce corp rămâne deformat după ce îl apeși?",
+   "plastilina",
+   [
+    "buretele",
+    "mingea",
+    "elasticul"
+   ],
+   "Plastilina are deformare plastică.",
+   "🟠"
+  ],
+  [
+   "Ce fel de deformare are plastilina apăsată?",
+   "plastică",
+   [
+    "elastică",
+    "magnetică",
+    "electrică"
+   ],
+   "Plastilina nu revine la forma de dinainte.",
+   "🟠"
+  ],
+  [
+   "Ce fel de deformare are un elastic întins?",
+   "elastică",
+   [
+    "plastică",
+    "magnetică",
+    "gravitațională"
+   ],
+   "Elasticul revine la formă.",
+   "🪢"
+  ],
+  [
+   "O doză strivită rămâne turtită. Deformarea este:",
+   "plastică",
+   [
+    "elastică",
+    "magnetică",
+    "electrică"
+   ],
+   "Doza nu își revine.",
+   "🥫"
+  ],
+  [
+   "Cum se numesc corpurile care revin la forma lor?",
+   "elastice",
+   [
+    "plastice",
+    "lichide",
+    "gazoase"
+   ],
+   "Buretele, mingea, arcul sunt elastice.",
+   "🧽"
+  ],
+  [
+   "Ce se poate întâmpla cu un pahar de sticlă lovit tare?",
+   "se sparge",
+   [
+    "se întinde ca elasticul",
+    "se face plastilină",
+    "se umflă ca balonul"
+   ],
+   "Dacă forța e prea mare, corpul se sparge.",
+   "🥛"
+  ],
+  [
+   "Cu ce instrument măsurăm forța?",
+   "dinamometrul",
+   [
+    "termometrul",
+    "rigla",
+    "balanța"
+   ],
+   "Dinamometrul are un arc înăuntru.",
+   "🔢"
+  ],
+  [
+   "Ce are dinamometrul înăuntru?",
+   "un arc",
+   [
+    "un magnet",
+    "un termometru",
+    "un bec"
+   ],
+   "Arcul se lungește când tragi.",
+   "🔢"
+  ],
+  [
+   "Tragem mai tare de cârligul dinamometrului. Ce face arcul?",
+   "se lungește mai mult",
+   [
+    "se scurtează de tot",
+    "rămâne exact la fel",
+    "se rupe imediat"
+   ],
+   "Cu cât tragem mai tare, arcul se lungește mai mult.",
+   "🔢"
+  ],
+  [
+   "Ce face o minge care stă pe loc, când o lovești?",
+   "pornește",
+   [
+    "rămâne pe loc",
+    "se topește",
+    "dispare"
+   ],
+   "Lovitura o pune în mișcare.",
+   "⚽"
+  ],
+  [
+   "Ce face o minge care vine spre tine, când o prinzi?",
+   "se oprește",
+   [
+    "pornește mai repede",
+    "se întoarce singură",
+    "zboară în sus"
+   ],
+   "Prinderea o oprește.",
+   "🧤"
+  ],
+  [
+   "Portarul prinde mingea. Ce efect are interacțiunea?",
+   "oprirea mingii",
+   [
+    "pornirea mingii",
+    "ruperea mingii",
+    "topirea mingii"
+   ],
+   "Portarul oprește mingea.",
+   "🥅"
+  ],
+  [
+   "Pedalezi mai tare. Ce se schimbă?",
+   "viteza bicicletei",
+   [
+    "forma roții",
+    "culoarea bicicletei",
+    "masa bicicletei"
+   ],
+   "Bicicleta merge mai repede.",
+   "🚲"
+  ],
+  [
+   "Frânezi bicicleta. Ce se întâmplă?",
+   "merge mai încet",
+   [
+    "merge mai repede",
+    "își schimbă culoarea",
+    "se face mai mare"
+   ],
+   "Frâna încetinește bicicleta.",
+   "🚲"
+  ],
+  [
+   "Racheta trimite mingea înapoi. Ce s-a schimbat?",
+   "direcția mingii",
+   [
+    "culoarea mingii",
+    "masa mingii",
+    "forma rachetei"
+   ],
+   "Mingea merge acum în altă direcție.",
+   "🎾"
+  ],
+  [
+   "Ce purtăm pe cap când mergem cu bicicleta?",
+   "cască",
+   [
+    "căciulă de lână",
+    "pălărie de paie",
+    "coroniță de flori"
+   ],
+   "Casca ne apără capul.",
+   "⛑️"
+  ],
+  [
+   "Ce ne oprește încet și sigur în mașină, la frânare?",
+   "centura de siguranță",
+   [
+    "radioul mașinii",
+    "oglinda retrovizoare",
+    "geamul deschis"
+   ],
+   "Centura ne oprește corpul încet.",
+   "🚗"
+  ],
+  [
+   "Ce face casca la o lovitură?",
+   "se deformează în locul capului",
+   [
+    "se face mai tare decât fierul",
+    "sare de pe cap departe",
+    "se topește"
+   ],
+   "Casca primește o parte din lovitură.",
+   "⛑️"
+  ],
+  [
+   "Când lovești mingea cu piciorul, ce efecte apar?",
+   "amândouă: se turtește și pornește",
+   [
+    "doar se deformează, fără să plece",
+    "doar pornește",
+    "niciun efect"
+   ],
+   "Adesea o interacțiune are ambele efecte.",
+   "⚽"
+  ],
+  [
+   "Ce face arcul apăsat?",
+   "se deformează",
+   [
+    "se topește",
+    "se evaporă",
+    "dispare"
+   ],
+   "Arcul își schimbă forma.",
+   "🌀"
+  ],
+  [
+   "Buretele strâns în mână rămâne mic pentru totdeauna.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Buretele revine la formă: e elastic.",
+   "🧽"
+  ],
+  [
+   "Plastilina apăsată revine singură la forma de dinainte.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Plastilina rămâne deformată.",
+   "🟠"
+  ],
+  [
+   "Dinamometrul măsoară forța.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Dinamometrul are un arc și un ac.",
+   "🔢"
+  ],
+  [
+   "O interacțiune poate opri un corp.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Portarul oprește mingea.",
+   "🧤"
+  ],
+  [
+   "Ce face o sârmă îndoită?",
+   "rămâne îndoită",
+   [
+    "revine singură dreaptă",
+    "se topește",
+    "se face elastic"
+   ],
+   "Sârma are deformare plastică.",
+   "〰️"
+  ],
+  [
+   "Ce corp e elastic?",
+   "arcul",
+   [
+    "doza strivită",
+    "plastilina",
+    "sârma îndoită"
+   ],
+   "Arcul revine la forma lui.",
+   "🌀"
+  ],
+  [
+   "Ce corp are deformare plastică?",
+   "plastilina apăsată",
+   [
+    "mingea apăsată cu mâna",
+    "buretele strâns",
+    "elasticul întins"
+   ],
+   "Plastilina rămâne deformată.",
+   "🟠"
+  ],
+  [
+   "Ce efect are lovitura de start la fotbal?",
+   "mingea pornește",
+   [
+    "mingea se oprește",
+    "mingea se topește",
+    "mingea dispare"
+   ],
+   "Mingea care stătea pornește.",
+   "⚽"
+  ],
+  [
+   "Ce efect are frâna unei mașini?",
+   "mașina încetinește",
+   [
+    "mașina accelerează",
+    "mașina zboară",
+    "mașina se deformează"
+   ],
+   "Frâna încetinește mașina.",
+   "🛑"
+  ],
+  [
+   "Ce efect are vântul asupra unei frunze de pe jos?",
+   "o pune în mișcare",
+   [
+    "o face de fier",
+    "o topește",
+    "o face mai grea"
+   ],
+   "Vântul mișcă frunza.",
+   "🍃"
+  ],
+  [
+   "Ce efect are apăsarea pe o minge de cauciuc?",
+   "o deformează",
+   [
+    "o topește",
+    "o evaporă",
+    "o colorează"
+   ],
+   "Mingea se turtește.",
+   "⚽"
+  ],
+  [
+   "Ce se întâmplă cu o minge de tenis lovită de rachetă?",
+   "își schimbă direcția",
+   [
+    "rămâne lipită de rachetă",
+    "se topește",
+    "se face pătrată"
+   ],
+   "Racheta o trimite înapoi.",
+   "🎾"
+  ],
+  [
+   "Cum se numește deformarea după care corpul revine?",
+   "elastică",
+   [
+    "plastică",
+    "topire",
+    "rupere"
+   ],
+   "Deformare elastică.",
+   "🧽"
+  ],
+  [
+   "Cum se numește deformarea după care corpul rămâne schimbat?",
+   "plastică",
+   [
+    "elastică",
+    "evaporare",
+    "înghețare"
+   ],
+   "Deformare plastică.",
+   "🟠"
+  ],
+  [
+   "Ce corp se rupe ușor dacă îl tragi prea tare?",
+   "o foaie de hârtie",
+   [
+    "o bilă de fier",
+    "un arc de oțel",
+    "o piatră mare"
+   ],
+   "Forța prea mare poate rupe corpul.",
+   "📄"
+  ],
+  [
+   "Ce face o trambulină când sari pe ea?",
+   "se îndoaie și revine",
+   [
+    "rămâne îndoită pentru totdeauna",
+    "se rupe mereu",
+    "se topește"
+   ],
+   "Trambulina e elastică.",
+   "🤸"
+  ],
+  [
+   "Ce face o minge aruncată de un copil și prinsă de altul?",
+   "pornește, apoi se oprește",
+   [
+    "rămâne pe loc tot timpul",
+    "se topește în aer",
+    "se deformează plastic"
+   ],
+   "Aruncarea o pornește, prinderea o oprește.",
+   "🏀"
+  ],
+  [
+   "Ce mișcare schimbă vâsla unei bărci?",
+   "pune barca în mișcare",
+   [
+    "face barca mult mai grea",
+    "deformează barca",
+    "colorează apa"
+   ],
+   "Vâsla împinge apa, barca pornește.",
+   "🚣"
+  ],
+  [
+   "Ce se întâmplă cu un arc de pix dacă îl apeși și îl lași?",
+   "revine",
+   [
+    "rămâne apăsat",
+    "se topește",
+    "se rupe"
+   ],
+   "Arcul pixului e elastic.",
+   "🖊️"
+  ],
+  [
+   "Ce face un copil care frânează pe role?",
+   "încetinește",
+   [
+    "accelerează",
+    "zboară",
+    "se deformează"
+   ],
+   "Frâna încetinește rolele.",
+   "🛼"
+  ],
+  [
+   "Ce interacțiune deformează aluatul de cozonac?",
+   "frământatul cu mâinile",
+   [
+    "lumina lămpii",
+    "căldura soarelui de afară",
+    "muzica de la radio"
+   ],
+   "Mâinile apasă aluatul și îl deformează.",
+   "🍞"
+  ],
+  [
+   "Ce efect are o minge care lovește un geam și îl sparge?",
+   "ruperea geamului",
+   [
+    "geamul se întinde",
+    "geamul revine",
+    "geamul se colorează"
+   ],
+   "Forța prea mare sparge geamul.",
+   "🪟"
+  ],
+  [
+   "Ce face o minge de baschet lăsată să cadă pe parchet?",
+   "sare înapoi",
+   [
+    "se lipește de parchet",
+    "se face plată pentru totdeauna",
+    "se topește"
+   ],
+   "Mingea se deformează și revine.",
+   "🏀"
+  ],
+  [
+   "Ce face o sticlă de plastic goală strivită cu piciorul?",
+   "rămâne turtită",
+   [
+    "revine imediat la formă",
+    "se face sticlă de geam",
+    "se topește"
+   ],
+   "Sticla turtită are deformare plastică.",
+   "🧴"
+  ],
+  [
+   "Ce instrument folosesc copiii ca să măsoare cât de tare trag de un cărucior?",
+   "dinamometrul",
+   [
+    "termometrul",
+    "rigla",
+    "busola"
+   ],
+   "Dinamometrul măsoară forța.",
+   "🔢"
+  ],
+  [
+   "Când tragi de cârligul dinamometrului, acul arată:",
+   "un număr mai mare",
+   [
+    "un număr mai mic",
+    "mereu zero",
+    "ora exactă"
+   ],
+   "Forța mai mare, număr mai mare.",
+   "🔢"
+  ],
+  [
+   "Ce efect are o interacțiune care face un corp să meargă mai repede?",
+   "schimbarea mișcării",
+   [
+    "deformarea plastică",
+    "topirea",
+    "ruperea"
+   ],
+   "Viteza se schimbă.",
+   "🏃"
+  ],
+  [
+   "Ce efect apare când îndoi o linguriță de plastic și rămâne îndoită?",
+   "deformare plastică",
+   [
+    "deformare elastică",
+    "topire",
+    "evaporare"
+   ],
+   "Rămâne îndoită: plastică.",
+   "🥄"
+  ],
+  [
+   "Ce efect apare când întinzi un elastic de păr?",
+   "deformare elastică",
+   [
+    "deformare plastică",
+    "topire",
+    "rupere"
+   ],
+   "Elasticul revine.",
+   "🎀"
+  ]
+ ],
+ "normal": [
+  [
+   "De ce purtăm cască pe bicicletă?",
+   "casca primește lovitura în locul capului",
+   [
+    "casca face bicicleta mult mai rapidă la vale",
+    "casca ține capul cald vara",
+    "casca e doar decor"
+   ],
+   "Casca se deformează și ne apără.",
+   "⛑️"
+  ],
+  [
+   "De ce purtăm centura de siguranță?",
+   "ne oprește corpul încet și sigur",
+   [
+    "ne ține de cald iarna în mașină",
+    "face mașina mai rapidă",
+    "e doar pentru adulți"
+   ],
+   "Centura ne oprește în siguranță.",
+   "🚗"
+  ],
+  [
+   "Ce diferență este între deformarea elastică și cea plastică?",
+   "la elastică, corpul revine",
+   [
+    "la plastică, corpul revine",
+    "nu e nicio diferență",
+    "la elastică, corpul se rupe"
+   ],
+   "Elastic: revine; plastic: rămâne.",
+   "🔄"
+  ],
+  [
+   "Mingea lovită cu piciorul se turtește, apoi zboară. Ce efecte vedem?",
+   "deformare și pornire",
+   [
+    "doar oprirea mingii",
+    "doar ruperea mingii în două",
+    "doar topire"
+   ],
+   "O interacțiune are adesea ambele efecte.",
+   "⚽"
+  ],
+  [
+   "O mașină lovește un stâlp și i se îndoaie bara. Ce efect vedem?",
+   "deformare plastică",
+   [
+    "deformare elastică",
+    "niciun efect",
+    "doar pornire"
+   ],
+   "Bara rămâne îndoită.",
+   "🚗"
+  ],
+  [
+   "O minge de tenis lovește peretele și se întoarce. Ce s-a schimbat?",
+   "direcția mingii",
+   [
+    "culoarea mingii",
+    "masa mingii",
+    "forma peretelui"
+   ],
+   "Peretele o trimite înapoi.",
+   "🎾"
+  ],
+  [
+   "Ce arată acul dinamometrului dacă tragi foarte ușor?",
+   "un număr mic",
+   [
+    "un număr foarte mare",
+    "zero mereu",
+    "ora"
+   ],
+   "Forța mică, număr mic.",
+   "🔢"
+  ],
+  [
+   "Ce măsoară dinamometrul, de fapt?",
+   "cât de tare tragi",
+   [
+    "cât de lung e arcul la vânzare",
+    "cât e de cald",
+    "cât de departe e"
+   ],
+   "Dinamometrul măsoară forța.",
+   "🔢"
+  ],
+  [
+   "Ce se întâmplă dacă tragi prea tare de un elastic?",
+   "se poate rupe",
+   [
+    "devine mai scurt",
+    "se face plastilină",
+    "devine magnet"
+   ],
+   "Forța prea mare rupe corpul.",
+   "🪢"
+  ],
+  [
+   "Ce corp NU este elastic?",
+   "plastilina",
+   [
+    "mingea",
+    "buretele",
+    "arcul"
+   ],
+   "Plastilina rămâne deformată.",
+   "❌"
+  ],
+  [
+   "Ce corp NU are deformare plastică?",
+   "mingea de cauciuc",
+   [
+    "plastilina apăsată",
+    "doza strivită",
+    "sârma îndoită"
+   ],
+   "Mingea revine la formă.",
+   "❌"
+  ],
+  [
+   "Ce NU este un efect al interacțiunilor?",
+   "schimbarea culorii pe întuneric",
+   [
+    "deformarea",
+    "pornirea mingii lovite de copil",
+    "oprirea"
+   ],
+   "Efectele sunt deformarea și schimbarea mișcării.",
+   "❌"
+  ],
+  [
+   "Ce efect are o interacțiune care oprește un corp?",
+   "schimbarea mișcării",
+   [
+    "deformarea elastică",
+    "ruperea",
+    "topirea"
+   ],
+   "Oprirea e o schimbare a mișcării.",
+   "🛑"
+  ],
+  [
+   "Ce efect are o interacțiune care schimbă direcția unui corp?",
+   "schimbarea mișcării",
+   [
+    "deformarea plastică",
+    "topirea",
+    "evaporarea"
+   ],
+   "Direcția e parte din mișcare.",
+   "↩️"
+  ],
+  [
+   "Completează: Corpurile care revin la forma lor sunt ___.",
+   "elastice",
+   [
+    "plastice",
+    "lichide",
+    "rupte"
+   ],
+   "Elastic înseamnă că revin.",
+   "🧽"
+  ],
+  [
+   "Completează: Deformarea care rămâne se numește ___.",
+   "plastică",
+   [
+    "elastică",
+    "mișcare",
+    "viteză"
+   ],
+   "Plastilina are deformare plastică.",
+   "🟠"
+  ],
+  [
+   "Completează: Forța se măsoară cu ___.",
+   "dinamometrul",
+   [
+    "termometrul",
+    "cântarul de lemn",
+    "busola"
+   ],
+   "Dinamometrul are arc.",
+   "🔢"
+  ],
+  [
+   "Completează: Portarul prinde mingea; efectul este ___ mingii.",
+   "oprirea",
+   [
+    "pornirea",
+    "deformarea plastică",
+    "topirea"
+   ],
+   "Mingea se oprește.",
+   "🧤"
+  ],
+  [
+   "Completează: Racheta schimbă ___ mingii.",
+   "direcția",
+   [
+    "culoarea",
+    "masa",
+    "materialul"
+   ],
+   "Mingea se întoarce.",
+   "🎾"
+  ],
+  [
+   "Care pereche este corectă?",
+   "burete – elastic",
+   [
+    "plastilină – elastic",
+    "doză strivită – elastic",
+    "sârmă îndoită – elastic"
+   ],
+   "Buretele revine la formă.",
+   "✅"
+  ],
+  [
+   "Care pereche este corectă?",
+   "doză strivită – plastic",
+   [
+    "minge – plastic",
+    "arc – plastic",
+    "elastic – plastic"
+   ],
+   "Doza rămâne turtită.",
+   "✅"
+  ],
+  [
+   "Care pereche este greșită?",
+   "arc – plastic",
+   [
+    "burete – elastic",
+    "plastilină – plastic",
+    "doză strivită – plastic"
+   ],
+   "Arcul e elastic.",
+   "❌"
+  ],
+  [
+   "Care pereche este greșită?",
+   "frână – pornire",
+   [
+    "frână – încetinire",
+    "lovitură – pornire",
+    "prindere – oprire"
+   ],
+   "Frâna încetinește, nu pornește.",
+   "❌"
+  ],
+  [
+   "O interacțiune poate avea două efecte deodată.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Mingea lovită se turtește și pornește.",
+   "⚽"
+  ],
+  [
+   "Arcul dinamometrului se scurtează când tragi mai tare.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Se lungește mai mult.",
+   "🔢"
+  ],
+  [
+   "Casca de bicicletă ne apără capul.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Casca primește o parte din lovitură.",
+   "⛑️"
+  ],
+  [
+   "Plastilina are deformare elastică.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Plastilina are deformare plastică.",
+   "🟠"
+  ],
+  [
+   "Ce corp folosim ca să arătăm deformarea elastică la clasă?",
+   "un elastic",
+   [
+    "o bucată de plastilină",
+    "o doză strivită",
+    "o sârmă moale"
+   ],
+   "Elasticul revine la formă.",
+   "🪢"
+  ],
+  [
+   "Ce corp folosim ca să arătăm deformarea plastică la clasă?",
+   "plastilina",
+   [
+    "mingea de tenis",
+    "buretele",
+    "arcul"
+   ],
+   "Plastilina rămâne cum o modelăm.",
+   "🟠"
+  ],
+  [
+   "Ce se întâmplă cu un nor de zăpadă bătut de vânt?",
+   "se mișcă",
+   [
+    "rămâne pe loc",
+    "se face de fier",
+    "se deformează plastic"
+   ],
+   "Vântul pune corpurile în mișcare.",
+   "💨"
+  ],
+  [
+   "Ce se întâmplă cu o bucată de aluat apăsată cu degetul?",
+   "rămâne gropița",
+   [
+    "revine imediat",
+    "sare în sus",
+    "se face elastic"
+   ],
+   "Aluatul are deformare plastică.",
+   "🍞"
+  ],
+  [
+   "Ce schimbă bila de biliard care lovește altă bilă?",
+   "o pune în mișcare",
+   [
+    "o colorează",
+    "o topește",
+    "o face elastică"
+   ],
+   "Bila lovită pornește.",
+   "🎱"
+  ],
+  [
+   "Ce efect are un vânt puternic asupra unei crengi subțiri?",
+   "o îndoaie",
+   [
+    "o colorează",
+    "o topește",
+    "o face de fier"
+   ],
+   "Vântul deformează creanga.",
+   "🌿"
+  ],
+  [
+   "Ce efect are un vânt foarte puternic asupra unei crengi uscate?",
+   "o poate rupe",
+   [
+    "o face mai elastică",
+    "o face să crească",
+    "o colorează"
+   ],
+   "Forța prea mare rupe corpul.",
+   "🌪️"
+  ],
+  [
+   "De ce un copil care sare pe trampolină ajunge sus?",
+   "trampolina se deformează și îl împinge",
+   [
+    "trampolina e un magnet foarte puternic",
+    "trampolina atrage copilul",
+    "copilul zboară singur"
+   ],
+   "Trampolina elastică revine și îl aruncă.",
+   "🤸"
+  ],
+  [
+   "Ce face o minge de plastilină aruncată pe podea?",
+   "se turtește și rămâne turtită",
+   [
+    "sare înapoi ca o minge de cauciuc",
+    "se face lichidă",
+    "dispare"
+   ],
+   "Plastilina are deformare plastică.",
+   "🟠"
+  ],
+  [
+   "Ce face o minge de cauciuc aruncată pe podea?",
+   "se turtește puțin și sare înapoi",
+   [
+    "rămâne turtită pentru totdeauna",
+    "se lipește de podea",
+    "se topește"
+   ],
+   "Mingea de cauciuc e elastică.",
+   "⚽"
+  ],
+  [
+   "Tragi cu 2 degete, apoi cu toată mâna de dinamometru. Când arată acul mai mult?",
+   "cu toată mâna",
+   [
+    "cu 2 degete",
+    "la fel",
+    "niciodată"
+   ],
+   "Forța mai mare, număr mai mare.",
+   "✋"
+  ],
+  [
+   "Ce schimbare a mișcării are loc când o mașină pornește de la semafor?",
+   "pornirea",
+   [
+    "oprirea",
+    "încetinirea",
+    "deformarea"
+   ],
+   "Mașina pornește.",
+   "🚦"
+  ],
+  [
+   "Ce schimbare a mișcării are loc când un copil oprește trotineta?",
+   "oprirea",
+   [
+    "pornirea",
+    "accelerarea",
+    "deformarea"
+   ],
+   "Trotineta se oprește.",
+   "🛴"
+  ],
+  [
+   "Ce schimbare a mișcării are loc când jucătorul deviază mingea cu capul?",
+   "schimbarea direcției",
+   [
+    "oprirea completă",
+    "topirea",
+    "înghețarea"
+   ],
+   "Mingea merge în altă parte.",
+   "⚽"
+  ],
+  [
+   "Ce schimbare are loc la o perniță apăsată cu cotul?",
+   "se deformează și revine",
+   [
+    "se rupe imediat în bucăți",
+    "se topește",
+    "se face de fier"
+   ],
+   "Perna e elastică.",
+   "🛏️"
+  ],
+  [
+   "Ce faci ca să schimbi forma unei bucăți de plastilină?",
+   "o apeși și o modelezi",
+   [
+    "o privești de departe",
+    "o lași pe masă",
+    "o pui la soare de dimineață"
+   ],
+   "Apăsarea o deformează.",
+   "🟠"
+  ],
+  [
+   "Ce face un patinator care se împinge de marginea patinoarului?",
+   "pornește",
+   [
+    "se oprește",
+    "se deformează",
+    "se topește"
+   ],
+   "Împingerea îl pune în mișcare.",
+   "⛸️"
+  ],
+  [
+   "Ce efect are frecarea asupra unei sănii care alunecă?",
+   "o încetinește",
+   [
+    "o face mai rapidă",
+    "o deformează plastic",
+    "o colorează"
+   ],
+   "Frecarea frânează sania.",
+   "🛷"
+  ],
+  [
+   "Ce efect are atracția Pământului asupra unei mingi scăpate?",
+   "o pune în mișcare în jos",
+   [
+    "o deformează plastic",
+    "o oprește în aer",
+    "o colorează"
+   ],
+   "Mingea cade, adică pornește în jos.",
+   "⚽"
+  ],
+  [
+   "Ce efect are magnetul asupra unei agrafe de pe masă?",
+   "o pune în mișcare spre el",
+   [
+    "o topește încet",
+    "o colorează în roșu",
+    "o face elastică ca un arc"
+   ],
+   "Magnetul o atrage și ea se mișcă.",
+   "🧲"
+  ],
+  [
+   "Ce efect are o lovitură de picior asupra unei pietricele de pe drum?",
+   "o pune în mișcare",
+   [
+    "o face mai elastică decât o minge",
+    "o topește",
+    "o face mai grea"
+   ],
+   "Lovitura o pornește.",
+   "🪨"
+  ],
+  [
+   "Ce se întâmplă cu un balon apăsat ușor și lăsat?",
+   "revine la formă",
+   [
+    "rămâne turtit pentru totdeauna",
+    "se face de plastilină",
+    "se topește"
+   ],
+   "Balonul e elastic.",
+   "🎈"
+  ],
+  [
+   "Ce efect are o rafală de vânt asupra unui zmeu?",
+   "îl ridică și îl mișcă",
+   [
+    "îl face să se topească în aer",
+    "îl transformă în plastilină",
+    "nu are niciun efect"
+   ],
+   "Vântul pune zmeul în mișcare.",
+   "🪁"
+  ],
+  [
+   "Ce face o minge rostogolită care se lovește de piciorul mesei?",
+   "își schimbă direcția",
+   [
+    "se oprește și se topește",
+    "se face pătrată",
+    "trece prin masă"
+   ],
+   "Masa îi schimbă direcția.",
+   "⚽"
+  ],
+  [
+   "Ce faci ca să schimbi forma unei sârme moi?",
+   "o îndoi",
+   [
+    "o privești de aproape",
+    "o pui într-un pahar gol",
+    "o măsori cu rigla"
+   ],
+   "Îndoind-o, o deformezi.",
+   "〰️"
+  ],
+  [
+   "Ce corp revine singur după ce îl îndoi puțin?",
+   "o riglă de plastic",
+   [
+    "o sârmă moale de cupru",
+    "o bucată de plastilină",
+    "o doză de aluminiu"
+   ],
+   "Rigla îndoită puțin revine.",
+   "📏"
+  ],
+  [
+   "Ce efect are interacțiunea dintre ciocan și cui?",
+   "cuiul intră în lemn",
+   [
+    "cuiul se face elastic",
+    "ciocanul se topește",
+    "cuiul rămâne pe loc"
+   ],
+   "Lovitura pune cuiul în mișcare.",
+   "🔨"
+  ]
+ ],
+ "greu": [
+  [
+   "Un copil apasă o minge și o lasă: revine. Apoi apasă plastilina: rămâne. Ce a descoperit?",
+   "o deformare elastică și una plastică",
+   [
+    "două deformări elastice, ca la un arc de pix",
+    "două deformări plastice",
+    "nicio deformare"
+   ],
+   "Mingea revine, plastilina nu.",
+   "🔍"
+  ],
+  [
+   "De ce un pahar de sticlă se sparge, dar o minge de cauciuc nu, la aceeași lovitură?",
+   "sticla nu e elastică și se rupe",
+   [
+    "sticla e mult mai elastică decât mingea",
+    "mingea e mai fragilă",
+    "lovitura e diferită"
+   ],
+   "Corpurile fragile se sparg.",
+   "🥛"
+  ],
+  [
+   "Care afirmație este adevărată?",
+   "o interacțiune poate deforma și pune în mișcare",
+   [
+    "o interacțiune are mereu un singur efect",
+    "deformarea e mereu plastică",
+    "mingea nu se deformează niciodată"
+   ],
+   "Adesea apar ambele efecte.",
+   "✅"
+  ],
+  [
+   "Care afirmație este adevărată?",
+   "casca se deformează ca să ne apere capul",
+   [
+    "casca nu se deformează niciodată, deloc",
+    "casca face capul mai greu",
+    "casca e magnetică"
+   ],
+   "Casca primește o parte din lovitură.",
+   "✅"
+  ],
+  [
+   "Care afirmație este greșită?",
+   "dinamometrul măsoară temperatura",
+   [
+    "dinamometrul are un arc care se lungește",
+    "dinamometrul măsoară forța",
+    "arcul se lungește când tragem"
+   ],
+   "Dinamometrul măsoară forța.",
+   "❌"
+  ],
+  [
+   "Care afirmație este greșită?",
+   "elasticul are deformare plastică",
+   [
+    "buretele strâns în mână e elastic, revine",
+    "doza strivită e plastică",
+    "plastilina apăsată e plastică"
+   ],
+   "Elasticul revine: deformare elastică.",
+   "❌"
+  ],
+  [
+   "Care afirmație este greșită?",
+   "o minge care stă nu poate fi pornită",
+   [
+    "portarul poate opri mingea",
+    "racheta schimbă direcția mingii",
+    "frâna încetinește"
+   ],
+   "O lovitură pune mingea în mișcare.",
+   "❌"
+  ],
+  [
+   "Ana trage de dinamometru și acul arată 2. Bogdan trage și arată 5. Cine a tras mai tare?",
+   "Bogdan",
+   [
+    "Ana",
+    "la fel",
+    "nu se poate ști"
+   ],
+   "Număr mai mare, forță mai mare.",
+   "🔢"
+  ],
+  [
+   "Ana trage și acul arată 3, apoi trage de 2 ori mai tare. Ce arată acum?",
+   "6",
+   [
+    "3",
+    "5",
+    "9"
+   ],
+   "3 × 2 = 6.",
+   "🔢"
+  ],
+  [
+   "Arcul unui dinamometru se lungește cu 2 cm pentru fiecare unitate. Cât se lungește la 4 unități?",
+   "8 cm",
+   [
+    "6 cm",
+    "4 cm",
+    "2 cm"
+   ],
+   "4 × 2 = 8 cm.",
+   "🔢"
+  ],
+  [
+   "Arcul se lungește cu 3 cm la fiecare unitate. S-a lungit 12 cm. Ce arată acul?",
+   "4",
+   [
+    "3",
+    "9",
+    "36"
+   ],
+   "12 : 3 = 4.",
+   "🔢"
+  ],
+  [
+   "Un portar a prins 7 mingi și a respins cu mâna 5. Câte mingi și-au schimbat mișcarea?",
+   "12",
+   [
+    "7",
+    "5",
+    "35"
+   ],
+   "Și prinderea, și respingerea schimbă mișcarea: 7 + 5 = 12.",
+   "🧤"
+  ],
+  [
+   "Ce efecte apar când o mașină de jucărie se lovește de perete și i se strâmbă bara?",
+   "oprire și deformare plastică",
+   [
+    "doar pornire, fără nimic altceva",
+    "doar deformare elastică",
+    "nimic"
+   ],
+   "Mașina se oprește și rămâne îndoită.",
+   "🚗"
+  ],
+  [
+   "Ce efecte apar când o minge lovește un geam și îl sparge?",
+   "mingea se oprește, geamul se sparge",
+   [
+    "doar mingea pornește mai repede",
+    "geamul se întinde ca elasticul",
+    "niciun efect"
+   ],
+   "Mingea își schimbă mișcarea, geamul se rupe.",
+   "🪟"
+  ],
+  [
+   "De ce centura de siguranță e făcută dintr-un material care se întinde puțin?",
+   "ca să ne oprească încet",
+   [
+    "ca să ne arunce în față",
+    "ca să se rupă ușor",
+    "ca să fie colorată"
+   ],
+   "Oprirea încetă e mai sigură.",
+   "🚗"
+  ],
+  [
+   "De ce mingile de fotbal sunt umflate și elastice, nu din plastilină?",
+   "ca să sară și să revină",
+   [
+    "ca să rămână turtite după lovire",
+    "ca să fie mai grele",
+    "ca să nu se miște"
+   ],
+   "Mingea elastică sare și revine.",
+   "⚽"
+  ],
+  [
+   "Ce s-ar întâmpla cu o cască de bicicletă după o lovitură puternică?",
+   "se poate deforma și trebuie schimbată",
+   [
+    "devine mult mai rezistentă după lovitură",
+    "se repară singură",
+    "rămâne nouă"
+   ],
+   "Casca a primit lovitura.",
+   "⛑️"
+  ],
+  [
+   "De ce un arc dintr-un pat vechi rămâne apăsat?",
+   "a fost apăsat prea mult și s-a deformat plastic",
+   [
+    "a devenit mult mai elastic decât un arc nou",
+    "s-a făcut magnet",
+    "s-a topit"
+   ],
+   "Forța prea mare face deformarea permanentă.",
+   "🛏️"
+  ],
+  [
+   "Ce instrument ai folosi ca să compari cât de tare trag doi colegi un cărucior?",
+   "dinamometrul",
+   [
+    "rigla",
+    "termometrul",
+    "ceasul"
+   ],
+   "Dinamometrul măsoară forța.",
+   "🔢"
+  ],
+  [
+   "Care este intrusul: burete, minge, elastic, plastilină?",
+   "plastilina",
+   [
+    "buretele",
+    "mingea",
+    "elasticul"
+   ],
+   "Plastilina e plastică, celelalte elastice.",
+   "❌"
+  ],
+  [
+   "Care este intrusul: pornire, oprire, schimbare de direcție, topire?",
+   "topirea",
+   [
+    "pornirea",
+    "oprirea",
+    "schimbarea de direcție"
+   ],
+   "Topirea nu e schimbare de mișcare.",
+   "❌"
+  ],
+  [
+   "Care este intrusul: doză strivită, sârmă îndoită, plastilină apăsată, arc apăsat?",
+   "arcul apăsat",
+   [
+    "doza strivită",
+    "sârma îndoită",
+    "plastilina apăsată"
+   ],
+   "Arcul revine, e elastic.",
+   "❌"
+  ],
+  [
+   "Ce efect are interacțiunea dintre o bâtă și o minge de oină?",
+   "mingea își schimbă mișcarea",
+   [
+    "mingea rămâne pe loc, lângă bâtă",
+    "bâta se topește",
+    "mingea devine pătrată"
+   ],
+   "Bâta trimite mingea departe.",
+   "🏏"
+  ],
+  [
+   "Un copil împinge un leagăn gol. Ce efect observă?",
+   "leagănul pornește",
+   [
+    "leagănul se rupe",
+    "leagănul se topește",
+    "nu se întâmplă nimic"
+   ],
+   "Împingerea pune leagănul în mișcare.",
+   "🎠"
+  ],
+  [
+   "De ce se îndoaie raftul cu prea multe cărți?",
+   "greutatea cărților îl deformează",
+   [
+    "raftul se topește încet de la cărți",
+    "cărțile îl atrag magnetic",
+    "raftul e elastic mereu"
+   ],
+   "Atracția Pământului trage cărțile, care apasă raftul.",
+   "📚"
+  ],
+  [
+   "Ce schimbare ar face un raft de lemn să se rupă?",
+   "prea multă greutate pe el",
+   [
+    "o carte ușoară de povești",
+    "o foaie de hârtie",
+    "o pană"
+   ],
+   "Forța prea mare rupe corpul.",
+   "📚"
+  ],
+  [
+   "Ce se întâmplă cu un elastic întins foarte mult, prea mult timp?",
+   "poate rămâne mai lung sau se rupe",
+   [
+    "devine mult mai scurt și mai gros decât era",
+    "se face plastilină",
+    "devine magnet"
+   ],
+   "Forța prea mare poate strica elasticitatea.",
+   "🪢"
+  ],
+  [
+   "De ce un fotbalist simte mingea în picior când o lovește?",
+   "și mingea acționează asupra piciorului",
+   [
+    "mingea e un magnet care atrage piciorul",
+    "piciorul se topește",
+    "mingea nu atinge piciorul"
+   ],
+   "Acțiunea e în ambele sensuri.",
+   "⚽"
+  ],
+  [
+   "Un bulgăre de zăpadă lovește peretele și rămâne turtit. Ce efecte au apărut?",
+   "oprire și deformare plastică",
+   [
+    "pornire și deformare elastică",
+    "doar pornire",
+    "nimic"
+   ],
+   "Bulgărele se oprește și se turtește.",
+   "❄️"
+  ],
+  [
+   "O minge de cauciuc lovește peretele și sare înapoi. Ce efecte au apărut?",
+   "deformare elastică și schimbare de direcție",
+   [
+    "deformare plastică și topire",
+    "doar oprire, fără nicio deformare a mingii",
+    "nimic"
+   ],
+   "Mingea se turtește, revine și se întoarce.",
+   "⚽"
+  ],
+  [
+   "De ce o mașină nu se oprește brusc la frânare, ci încet?",
+   "frânele o încetinesc treptat",
+   [
+    "frânele o accelerează mai mult",
+    "mașina e elastică",
+    "mașina e magnetică"
+   ],
+   "Frâna încetinește.",
+   "🚗"
+  ],
+  [
+   "De ce bara unei mașini e făcută să se deformeze la lovire?",
+   "ca să primească ea lovitura",
+   [
+    "ca să fie mai frumoasă la vedere",
+    "ca să meargă mai repede",
+    "ca să atragă magneți"
+   ],
+   "La fel ca o cască, apără pasagerii.",
+   "🚗"
+  ],
+  [
+   "Câte deformări plastice sunt în lista: plastilină apăsată, minge apăsată, sârmă îndoită, burete strâns?",
+   "2",
+   [
+    "1",
+    "3",
+    "4"
+   ],
+   "Plastilina și sârma rămân deformate.",
+   "🔢"
+  ],
+  [
+   "Câte deformări elastice sunt în lista: elastic întins, arc apăsat, doză strivită, burete strâns?",
+   "3",
+   [
+    "1",
+    "2",
+    "4"
+   ],
+   "Elasticul, arcul și buretele revin.",
+   "🔢"
+  ],
+  [
+   "Ce efect are interacțiunea gravitațională asupra unei sărituri de pe trambulină?",
+   "copilul cade înapoi",
+   [
+    "copilul urcă la nesfârșit",
+    "trampolina se topește",
+    "copilul se oprește în aer"
+   ],
+   "Pământul îl trage în jos.",
+   "🤸"
+  ],
+  [
+   "Mihai apasă o minge de spumă și o lasă. Ea revine încet. Ce fel de deformare a avut?",
+   "elastică",
+   [
+    "plastică",
+    "nicio deformare",
+    "ruperea"
+   ],
+   "A revenit la formă, deci e elastică.",
+   "🧽"
+  ],
+  [
+   "Elena modelează o vază din lut moale. Ce fel de deformare folosește?",
+   "plastică",
+   [
+    "elastică",
+    "topire",
+    "evaporare"
+   ],
+   "Lutul rămâne în forma dată.",
+   "🏺"
+  ],
+  [
+   "De ce nu facem mingi de baschet din lut?",
+   "lutul nu revine, nu ar sări",
+   [
+    "lutul e prea ușor pentru o minge mare",
+    "lutul e elastic",
+    "lutul e magnetic"
+   ],
+   "Lutul are deformare plastică.",
+   "🏀"
+  ],
+  [
+   "De ce copiii folosesc plastilina pentru figurine, nu elasticul?",
+   "plastilina rămâne cum o modelezi",
+   [
+    "elasticul rămâne mai bine în formă",
+    "plastilina revine",
+    "elasticul e mai moale"
+   ],
+   "Deformarea plastică păstrează forma.",
+   "🟠"
+  ],
+  [
+   "Ce efect are interacțiunea cu vântul asupra unei mori de vânt?",
+   "îi pune paletele în mișcare",
+   [
+    "îi deformează plastic paletele",
+    "o topește",
+    "o face elastică"
+   ],
+   "Vântul învârte paletele.",
+   "🌬️"
+  ],
+  [
+   "Ce două efecte poate avea o interacțiune?",
+   "deformarea și schimbarea mișcării",
+   [
+    "topirea și înghețarea apei",
+    "evaporarea și condensarea vaporilor",
+    "culoarea și mirosul"
+   ],
+   "Acestea sunt cele două efecte.",
+   "📋"
+  ],
+  [
+   "O minge e lovită de 3 ori, iar de fiecare dată își schimbă direcția. De câte ori și-a schimbat mișcarea?",
+   "de 3 ori",
+   [
+    "o dată",
+    "de 2 ori",
+    "niciodată"
+   ],
+   "Fiecare lovitură îi schimbă mișcarea.",
+   "🔢"
+  ],
+  [
+   "Ce s-ar întâmpla dacă mingile de tenis ar fi din plastilină?",
+   "n-ar mai sări de pe rachetă",
+   [
+    "ar sări mult mai sus decât acum",
+    "ar fi mai rapide",
+    "n-ar fi nicio diferență"
+   ],
+   "Plastilina nu revine.",
+   "🎾"
+  ],
+  [
+   "Ce efect folosește un olar când face un ulcior?",
+   "deformarea plastică a lutului",
+   [
+    "deformarea elastică a lutului",
+    "topirea lutului",
+    "evaporarea lutului"
+   ],
+   "Lutul rămâne în forma modelată.",
+   "🏺"
+  ],
+  [
+   "Un arc de jucărie e apăsat de 5 ori pe zi. Câte apăsări în 4 zile?",
+   "20",
+   [
+    "9",
+    "15",
+    "25"
+   ],
+   "5 × 4 = 20.",
+   "🌀"
+  ],
+  [
+   "Care dintre corpuri ar fi cel mai potrivit pentru o trambulină?",
+   "o pânză elastică",
+   [
+    "o foaie de lut",
+    "o placă de sticlă",
+    "un strat de plastilină"
+   ],
+   "Trambulina trebuie să revină.",
+   "🤸"
+  ],
+  [
+   "Care dintre corpuri ar fi cel mai potrivit pentru o figurină care să-și păstreze forma?",
+   "plastilina",
+   [
+    "un elastic",
+    "un burete",
+    "un arc"
+   ],
+   "Plastilina rămâne cum o modelezi.",
+   "🟠"
+  ],
+  [
+   "De ce cauciucurile bicicletei sunt umflate, nu tari ca piatra?",
+   "se deformează și înmoaie loviturile",
+   [
+    "ca să se spargă repede pe drum",
+    "ca să fie mai grele",
+    "ca să nu se miște"
+   ],
+   "Cauciucul elastic preia loviturile.",
+   "🚲"
+  ],
+  [
+   "Ce efecte vezi când cineva sare într-o baltă de noroi?",
+   "noroiul se deformează și stropii pornesc",
+   [
+    "noroiul se face elastic ca o minge",
+    "stropii se topesc",
+    "nu se întâmplă nimic"
+   ],
+   "Noroiul se deformează, stropii zboară.",
+   "💦"
+  ],
+  [
+   "De ce un copil simte o împingere în spate când se oprește brusc mașina, dacă nu poartă centură?",
+   "corpul vrea să meargă înainte",
+   [
+    "mașina îl atrage magnetic spre parbriz",
+    "centura îl împinge",
+    "scaunul e elastic"
+   ],
+   "Fără centură, corpul nu e oprit încet.",
+   "🚗"
+  ],
+  [
+   "Ce schimbare a mișcării face un jucător de volei când lovește mingea care vine spre el?",
+   "îi schimbă direcția",
+   [
+    "o oprește pentru totdeauna",
+    "o face de plastilină",
+    "o topește în aer"
+   ],
+   "Mingea pleacă în altă direcție.",
+   "🏐"
+  ],
+  [
+   "Un arc de 10 cm se lungește la 16 cm când tragi de el. Cu câți centimetri s-a lungit?",
+   "6",
+   [
+    "10",
+    "16",
+    "26"
+   ],
+   "16 - 10 = 6 cm.",
+   "🌀"
+  ],
+  [
+   "Un arc de 12 cm e apăsat și ajunge la 8 cm. Cu câți centimetri s-a scurtat?",
+   "4",
+   [
+    "8",
+    "12",
+    "20"
+   ],
+   "12 - 8 = 4 cm.",
+   "🌀"
+  ],
+  [
+   "Ce corp ai folosi într-un pix, ca vârful să iasă și să intre la loc?",
+   "un arc",
+   [
+    "o bucată de plastilină",
+    "o bilă de lut moale",
+    "o sârmă moale de cupru"
+   ],
+   "Arcul e elastic și revine.",
+   "🖊️"
+  ],
+  [
+   "Ce se întâmplă cu o minge de fotbal veche, dezumflată, lovită?",
+   "se turtește și sare puțin",
+   [
+    "sare mult mai sus decât una nouă",
+    "se face elastică ca nouă",
+    "se oprește în aer"
+   ],
+   "Fără aer, revine greu.",
+   "⚽"
+  ]
+ ]
+}

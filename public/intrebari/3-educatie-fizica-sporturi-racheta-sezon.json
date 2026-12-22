@@ -1,0 +1,1516 @@
+{
+ "id": "3-educatie-fizica-sporturi-racheta-sezon",
+ "titlu": "Sporturi cu racheta și sporturi de sezon",
+ "clasa": 3,
+ "materie": "educatie-fizica",
+ "usor": [
+  [
+   "Cum se numește felul în care ținem racheta?",
+   "priza",
+   [
+    "serviciul",
+    "fileul",
+    "mânerul"
+   ],
+   "Priza."
+  ],
+  [
+   "Cum ținem racheta la tenis și badminton?",
+   "ca la o strângere de mână",
+   [
+    "ca un pumn strâns, din toate puterile",
+    "ca o lingură",
+    "cu două degete"
+   ],
+   "Degetele cuprind mânerul.",
+   "🎾"
+  ],
+  [
+   "Cât de tare strângem mânerul rachetei?",
+   "fără să-l strângem prea tare",
+   [
+    "cât putem de tare, până ne albesc degetele",
+    "deloc, îl ținem pe palmă",
+    "cu dinții"
+   ],
+   "Prindere fermă, dar relaxată."
+  ],
+  [
+   "La tenisul de masă, cum ținem paleta?",
+   "tot ca la o strângere de mână",
+   [
+    "ca pe un creion, între două degete",
+    "cu ambele mâini",
+    "cu pumnul strâns"
+   ],
+   "Și paleta se ține așa.",
+   "🏓"
+  ],
+  [
+   "La tenisul de masă, unde stă degetul arătător?",
+   "pe spatele paletei",
+   [
+    "pe vârful paletei, în față",
+    "pe masă",
+    "în buzunar"
+   ],
+   "Arătătorul întins pe spatele paletei."
+  ],
+  [
+   "Cum stau picioarele în poziția de așteptare?",
+   "depărtate cât umerii",
+   [
+    "lipite unul de altul, drepte",
+    "unul în fața celuilalt, departe",
+    "încrucișate"
+   ],
+   "Depărtate cât umerii."
+  ],
+  [
+   "Cum sunt genunchii în poziția de așteptare?",
+   "puțin îndoiți",
+   [
+    "întinși, țepeni",
+    "pe jos, pe teren",
+    "foarte îndoiți, ghemuit"
+   ],
+   "Genunchii puțin îndoiți."
+  ],
+  [
+   "Pe ce parte a tălpii stă greutatea în poziția de așteptare?",
+   "pe partea din față",
+   [
+    "pe călcâie, în spate",
+    "pe marginea tălpii",
+    "pe degetul mare"
+   ],
+   "Gata să pornim."
+  ],
+  [
+   "Unde stă racheta în poziția de așteptare?",
+   "în față",
+   [
+    "la spate, ascunsă",
+    "pe jos",
+    "sub braț"
+   ],
+   "Racheta în față."
+  ],
+  [
+   "De ce stăm în poziția de așteptare?",
+   "ca să pornim repede în orice parte",
+   [
+    "ca să ne odihnim între puncte",
+    "ca să ne uităm la public",
+    "ca să dormim"
+   ],
+   "Din ea pornim repede."
+  ],
+  [
+   "Ții racheta în dreapta. Mingea vine în dreapta ta. Ce lovitură faci?",
+   "lovitura de dreapta",
+   [
+    "lovitura de stânga",
+    "serviciul",
+    "nicio lovitură"
+   ],
+   "Mingea pe partea mâinii cu racheta."
+  ],
+  [
+   "Ții racheta în dreapta, iar mingea vine în stânga ta. Ce lovitură faci?",
+   "lovitura de stânga",
+   [
+    "lovitura de dreapta",
+    "nicio lovitură",
+    "serviciul"
+   ],
+   "Mingea pe partea cealaltă."
+  ],
+  [
+   "La lovitura de dreapta, ce privește spre minge?",
+   "palma",
+   [
+    "dosul palmei",
+    "cotul",
+    "umărul"
+   ],
+   "Palma spre minge."
+  ],
+  [
+   "La lovitura de stânga, ce privește spre minge?",
+   "dosul palmei",
+   [
+    "palma",
+    "cotul",
+    "genunchiul"
+   ],
+   "Dosul palmei spre minge."
+  ],
+  [
+   "Unde lovim mingea la ambele lovituri?",
+   "în fața corpului",
+   [
+    "în spatele corpului, după ce trece",
+    "deasupra capului, mereu",
+    "lângă picioare"
+   ],
+   "În fața corpului."
+  ],
+  [
+   "Ce facem după ce lovim mingea?",
+   "continuăm mișcarea înainte",
+   [
+    "ne oprim brusc, cu racheta pe loc",
+    "aruncăm racheta",
+    "ne întoarcem cu spatele"
+   ],
+   "Continuăm mișcarea."
+  ],
+  [
+   "Ce întoarcem spre fileu înainte de lovitură?",
+   "umărul",
+   [
+    "spatele",
+    "fața",
+    "genunchiul"
+   ],
+   "Puțin cu umărul spre fileu."
+  ],
+  [
+   "La serviciul de tenis de masă, unde ținem mingea?",
+   "pe palma deschisă",
+   [
+    "strânsă în pumn",
+    "între degete",
+    "în gură"
+   ],
+   "Pe palma deschisă."
+  ],
+  [
+   "Cum aruncăm mingea la serviciul de tenis de masă?",
+   "drept în sus",
+   [
+    "spre adversar, direct",
+    "în fileu",
+    "pe jos"
+   ],
+   "Drept în sus."
+  ],
+  [
+   "Când lovim mingea la serviciu?",
+   "când coboară",
+   [
+    "când urcă, imediat",
+    "înainte s-o aruncăm",
+    "după ce cade pe jos"
+   ],
+   "O lovim când coboară."
+  ],
+  [
+   "Unde sare mingea întâi la serviciul de tenis de masă?",
+   "pe partea mea",
+   [
+    "pe partea adversarului",
+    "pe jos",
+    "în fileu"
+   ],
+   "Întâi pe partea noastră, apoi la adversar."
+  ],
+  [
+   "Cum exersăm acasă la tenis de masă?",
+   "lovim mingea în sus pe paletă",
+   [
+    "lovim mingea în geam, de pe hol",
+    "aruncăm paleta",
+    "jucăm pe masa din bucătărie cu farfurii"
+   ],
+   "De multe ori, fără s-o scăpăm."
+  ],
+  [
+   "Cu ce se joacă badmintonul?",
+   "cu fluturașul",
+   [
+    "cu mingea de fotbal",
+    "cu pucul",
+    "cu bila"
+   ],
+   "Fluturașul.",
+   "🏸"
+  ],
+  [
+   "Unde exersăm cu fluturașul și racheta acasă?",
+   "afară sau într-o cameră mare, liberă",
+   [
+    "în bucătărie, lângă vase",
+    "pe balcon, aplecați",
+    "în baie"
+   ],
+   "Loc liber."
+  ],
+  [
+   "Ce sporturi facem iarna?",
+   "schi, sanie, patinaj",
+   [
+    "înot în lac, afară",
+    "plajă",
+    "bicicletă pe gheață"
+   ],
+   "Sporturi de iarnă.",
+   "⛷️"
+  ],
+  [
+   "Ce sporturi facem vara?",
+   "înot, bicicletă, badminton",
+   [
+    "schi și sanie",
+    "patinaj pe lac",
+    "săniuș"
+   ],
+   "Sporturi de vară.",
+   "🏊"
+  ],
+  [
+   "Ce sporturi facem primăvara și toamna?",
+   "alergare, drumeții, bicicletă",
+   [
+    "schi pe pârtie",
+    "sanie",
+    "patinaj pe lac"
+   ],
+   "Afară, pe vreme bună."
+  ],
+  [
+   "Cu cine mergem la drumeții?",
+   "cu adulții",
+   [
+    "singuri, cu prietenii mici",
+    "cu un câine, singuri",
+    "cu nimeni"
+   ],
+   "Doar cu adulții, pe trasee marcate.",
+   "🥾"
+  ],
+  [
+   "Pe ce trasee mergem la drumeții?",
+   "pe trasee marcate",
+   [
+    "prin locuri necunoscute, fără potecă",
+    "pe stânci",
+    "prin râu"
+   ],
+   "Traseele marcate sunt sigure."
+  ],
+  [
+   "Unde pedalăm cu bicicleta?",
+   "în parc, pe alei",
+   [
+    "singuri, pe stradă",
+    "printre mașini",
+    "pe autostradă"
+   ],
+   "Cu un adult, cu cască.",
+   "🚲"
+  ],
+  [
+   "Ce purtăm pe cap la bicicletă?",
+   "cască",
+   [
+    "căciulă de lână",
+    "șapcă",
+    "nimic"
+   ],
+   "Casca ne protejează capul."
+  ],
+  [
+   "Cine merge cu noi la bicicletă?",
+   "un adult",
+   [
+    "un frate mai mic",
+    "un coleg de clasă, singur",
+    "nimeni"
+   ],
+   "Copiii nu merg singuri."
+  ],
+  [
+   "Iarna, afară, cum ne îmbrăcăm?",
+   "în straturi",
+   [
+    "cu un singur tricou subțire",
+    "în costum de baie",
+    "fără mănuși"
+   ],
+   "Straturile țin cald."
+  ],
+  [
+   "Iarna, afară, ne încălzim...",
+   "mai mult",
+   [
+    "mai puțin",
+    "deloc",
+    "doar la final"
+   ],
+   "Mușchii reci au nevoie de mai multă încălzire."
+  ],
+  [
+   "Vara, când evităm efortul?",
+   "la amiază",
+   [
+    "dimineața devreme",
+    "seara",
+    "niciodată"
+   ],
+   "Soarele e cel mai puternic la amiază.",
+   "☀️"
+  ],
+  [
+   "Ce bem des vara, la sport?",
+   "apă",
+   [
+    "suc foarte dulce",
+    "nimic",
+    "ceai fierbinte"
+   ],
+   "Apa ne răcorește."
+  ],
+  [
+   "Ce sport de sezon facem pe gheață?",
+   "patinajul",
+   [
+    "înotul",
+    "bicicleta",
+    "badmintonul"
+   ],
+   "Pe patinoar."
+  ],
+  [
+   "Ce sport de sezon facem pe pârtie?",
+   "schiul",
+   [
+    "înotul în piscină",
+    "tenisul",
+    "drumeția"
+   ],
+   "Pe pârtie, cu schiuri."
+  ],
+  [
+   "Ce sport de sezon facem în apă?",
+   "înotul",
+   [
+    "schiul",
+    "patinajul",
+    "sania"
+   ],
+   "La piscină sau la mare, cu un adult."
+  ],
+  [
+   "Ce sport se joacă la masă, cu paleta?",
+   "tenisul de masă",
+   [
+    "badmintonul",
+    "tenisul pe teren",
+    "schiul"
+   ],
+   "Ping-pong."
+  ],
+  [
+   "Ce sport se joacă cu fluturașul, peste fileu înalt?",
+   "badmintonul",
+   [
+    "tenisul de masă",
+    "tenisul",
+    "volei"
+   ],
+   "Badminton."
+  ],
+  [
+   "Ce desparte cele două jumătăți ale terenului la tenis?",
+   "fileul",
+   [
+    "linia de fund",
+    "mingea",
+    "racheta"
+   ],
+   "Fileul."
+  ],
+  [
+   "Adevărat sau fals: racheta se ține ca la o strângere de mână.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Priza corectă."
+  ],
+  [
+   "Adevărat sau fals: copiii merg singuri cu bicicleta pe stradă, printre mașini.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "În parc, cu un adult."
+  ],
+  [
+   "Adevărat sau fals: la serviciul de tenis de masă, mingea sare întâi pe partea mea.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Apoi pe partea adversarului."
+  ],
+  [
+   "Câte lovituri principale învățăm?",
+   "2",
+   [
+    "4",
+    "1",
+    "10"
+   ],
+   "Lovitura de dreapta și de stânga."
+  ],
+  [
+   "Care e o lovitură învățată?",
+   "lovitura de stânga",
+   [
+    "lovitura de cap",
+    "lovitura de colț",
+    "lovitura de la poartă"
+   ],
+   "De dreapta și de stânga."
+  ],
+  [
+   "Ce exersăm acasă cu paleta, după ce merge bine cu o față?",
+   "cu cealaltă față",
+   [
+    "cu piciorul",
+    "cu ochii închiși, pe hol",
+    "cu două mingi"
+   ],
+   "Ambele fețe ale paletei."
+  ],
+  [
+   "Ce sport faci iarna, cu familia, pe o pantă cu zăpadă?",
+   "sania",
+   [
+    "înotul",
+    "bicicleta",
+    "badmintonul"
+   ],
+   "Sania, cu grijă."
+  ],
+  [
+   "Ce facem înainte de orice sport de sezon?",
+   "ne încălzim",
+   [
+    "mâncăm mult",
+    "ne culcăm",
+    "nimic"
+   ],
+   "Încălzirea întâi."
+  ],
+  [
+   "Cine stabilește traseul la drumeție?",
+   "adulții",
+   [
+    "copilul cel mai mic",
+    "câinele",
+    "nimeni"
+   ],
+   "Adulții aleg trasee marcate."
+  ]
+ ],
+ "normal": [
+  [
+   "Andrei strânge racheta cât poate de tare. Ce i-ai spune?",
+   "ține-o ca la o strângere de mână",
+   [
+    "strânge-o și mai tare",
+    "ține-o cu două degete",
+    "ține-o cu ambele mâini"
+   ],
+   "Fără să strângă prea tare."
+  ],
+  [
+   "Ioana stă cu genunchii întinși și călcâiele pe teren. Ce schimbă?",
+   "îndoaie puțin genunchii",
+   [
+    "îi întinde și mai mult",
+    "se așază",
+    "stă pe un picior"
+   ],
+   "Poziția de așteptare."
+  ],
+  [
+   "Mihai ține racheta în dreapta. Mingea vine în stânga lui. Ce lovitură face?",
+   "de stânga",
+   [
+    "de dreapta, întorcându-se de tot",
+    "serviciu",
+    "niciuna"
+   ],
+   "Lovitura de stânga."
+  ],
+  [
+   "Elena aruncă mingea spre adversar la serviciul de tenis de masă. Ce schimbă?",
+   "o aruncă drept în sus",
+   [
+    "o aruncă și mai tare spre el",
+    "o aruncă în fileu",
+    "o ține în pumn"
+   ],
+   "Drept în sus."
+  ],
+  [
+   "Dan lovește mingea la serviciu și ea sare direct pe partea adversarului. E corect?",
+   "nu, întâi pe partea lui",
+   [
+    "da, așa e corect, dacă mingea trece fileul",
+    "da, oricum",
+    "da, dacă e rapid"
+   ],
+   "Întâi pe partea noastră."
+  ],
+  [
+   "Ana vrea să meargă singură cu bicicleta pe stradă. Ce îi spui?",
+   "doar în parc, cu un adult",
+   [
+    "sigur",
+    "doar seara",
+    "doar fără cască"
+   ],
+   "Siguranța pe bicicletă."
+  ],
+  [
+   "Radu vrea să alerge vara la ora 13, la soare. Ce îi spui?",
+   "mai bine dimineața sau seara",
+   [
+    "sigur",
+    "aleargă fără apă",
+    "aleargă cu geacă"
+   ],
+   "Evităm amiaza."
+  ],
+  [
+   "Maria iese iarna la sanie într-un tricou. Ce îi spui?",
+   "îmbracă-te în straturi",
+   [
+    "e perfect",
+    "ia doar o șapcă",
+    "nu-ți trebuie mănuși"
+   ],
+   "Straturi iarna."
+  ],
+  [
+   "Ordonează lovitura.",
+   "umărul spre fileu, racheta înapoi, lovesc în față, continui",
+   [
+    "lovesc, apoi duc racheta înapoi, apoi întorc umărul spre fileu",
+    "continui, apoi lovesc",
+    "mă întorc cu spatele"
+   ],
+   "Pregătire, lovire, continuare."
+  ],
+  [
+   "Ordonează serviciul de tenis de masă.",
+   "mingea pe palmă, în sus, lovesc la coborâre",
+   [
+    "o lovesc, apoi o arunc în sus, apoi o pun pe palmă",
+    "o arunc spre adversar",
+    "o țin în pumn"
+   ],
+   "Palmă, sus, lovire."
+  ],
+  [
+   "Care pereche e corectă?",
+   "iarna – schi",
+   [
+    "iarna – înot în lac",
+    "vara – sanie",
+    "vara – patinaj pe lac"
+   ],
+   "Schi iarna."
+  ],
+  [
+   "Care pereche se potrivește?",
+   "vara – înot, cu un adult",
+   [
+    "vara – schi pe pârtie, cu clăpari",
+    "iarna – plajă",
+    "toamna – sanie"
+   ],
+   "Înot vara."
+  ],
+  [
+   "Care pereche nu se potrivește?",
+   "vara – sanie",
+   [
+    "iarna – patinaj",
+    "toamna – drumeții",
+    "primăvara – bicicletă"
+   ],
+   "Sania e iarna."
+  ],
+  [
+   "De ce ținem racheta fără s-o strângem prea tare?",
+   "ca mâna să nu obosească",
+   [
+    "ca să ne scape racheta din mână la lovituri",
+    "ca să lovim slab",
+    "nu contează"
+   ],
+   "Prindere relaxată."
+  ],
+  [
+   "De ce îndoim puțin genunchii în așteptare?",
+   "ca să pornim repede",
+   [
+    "ca să ne odihnim mai bine între lovituri",
+    "ca să fim mai înalți",
+    "nu contează"
+   ],
+   "Gata de mișcare."
+  ],
+  [
+   "De ce lovim mingea în fața corpului?",
+   "o controlăm mai bine",
+   [
+    "ca s-o vedem mai târziu, din spate",
+    "ca să greșim",
+    "nu contează"
+   ],
+   "Lovitură controlată."
+  ],
+  [
+   "De ce continuăm mișcarea după lovitură?",
+   "mingea pleacă mai sigur",
+   [
+    "ca să ne oprim mai repede, cu racheta sus",
+    "ca să obosim",
+    "nu contează"
+   ],
+   "Mișcare continuă."
+  ],
+  [
+   "De ce aruncăm mingea drept în sus la serviciu?",
+   "ca s-o lovim corect, când coboară",
+   [
+    "ca s-o vadă adversarul mai bine și să fie pregătit",
+    "ca să fie mai greu",
+    "nu contează"
+   ],
+   "Aruncare corectă."
+  ],
+  [
+   "De ce purtăm cască la bicicletă?",
+   "ne apără capul dacă cădem",
+   [
+    "e frumoasă și ține de cald",
+    "e o modă",
+    "nu contează"
+   ],
+   "Siguranța capului."
+  ],
+  [
+   "De ce mergem doar pe trasee marcate la drumeții?",
+   "ca să nu ne rătăcim",
+   [
+    "sunt mai scurte și mai plictisitoare",
+    "e o regulă fără sens",
+    "nu contează"
+   ],
+   "Trasee sigure."
+  ],
+  [
+   "De ce bem apă des vara?",
+   "pierdem apă prin transpirație",
+   [
+    "apa ne face mai grei și mai puternici",
+    "ca să nu mâncăm",
+    "nu e nevoie"
+   ],
+   "Corpul are nevoie de apă."
+  ],
+  [
+   "De ce ne încălzim mai mult iarna?",
+   "mușchii reci se pot răni",
+   [
+    "iarna e mai cald, deci se poate",
+    "ca să ne fie frig",
+    "nu e nevoie"
+   ],
+   "Mai multă încălzire în frig."
+  ],
+  [
+   "Care e diferența dintre lovitura de dreapta și cea de stânga?",
+   "partea din care vine mingea",
+   [
+    "culoarea rachetei",
+    "mâna în care ținem paleta",
+    "nu există diferență"
+   ],
+   "Dreapta sau stânga corpului."
+  ],
+  [
+   "Ce e la fel la lovitura de dreapta și de stânga?",
+   "lovim în fața corpului",
+   [
+    "lovim cu dosul palmei spre minge",
+    "lovim în spate",
+    "lovim cu piciorul"
+   ],
+   "Și continuăm mișcarea."
+  ],
+  [
+   "Ce sport de sezon ai alege într-o zi caldă de vară?",
+   "înotul, cu un adult",
+   [
+    "schiul pe pârtie",
+    "sania",
+    "patinajul pe lac"
+   ],
+   "Vara înotăm."
+  ],
+  [
+   "Ce sport de sezon ai alege într-o zi cu zăpadă?",
+   "sania",
+   [
+    "înotul în râu",
+    "bicicleta pe stradă",
+    "badmintonul afară"
+   ],
+   "Iarna, pe zăpadă."
+  ],
+  [
+   "Ce sport de sezon ai alege toamna, cu familia?",
+   "o drumeție",
+   [
+    "schiul pe pârtie, cu clăpari și cască",
+    "patinajul pe lac",
+    "înotul în râu"
+   ],
+   "Toamna mergem la drumeții."
+  ],
+  [
+   "Unde e cel mai bine să joci badminton acasă?",
+   "afară, într-un loc liber",
+   [
+    "în sufragerie, lângă lustră",
+    "pe balcon",
+    "în bucătărie"
+   ],
+   "Spațiu liber."
+  ],
+  [
+   "Ce faci dacă fluturașul a căzut lângă un drum?",
+   "cer ajutorul unui adult",
+   [
+    "fug singur după el, pe drum",
+    "îl las",
+    "arunc racheta"
+   ],
+   "Nu ieșim în stradă."
+  ],
+  [
+   "Ce echipament ne trebuie la patinaj?",
+   "patine, cască și mănuși",
+   [
+    "sandale și costum de baie",
+    "doar o șapcă",
+    "nimic"
+   ],
+   "Echipament de iarnă."
+  ],
+  [
+   "Ce echipament ne trebuie la înot?",
+   "costum de baie și ochelari de înot",
+   [
+    "geacă și mănuși",
+    "patine",
+    "cască de bicicletă"
+   ],
+   "Echipament de piscină."
+  ],
+  [
+   "Ce echipament ne trebuie la bicicletă?",
+   "cască",
+   [
+    "patine",
+    "ochelari de înot",
+    "mănuși de box"
+   ],
+   "Casca întâi."
+  ],
+  [
+   "Ce înseamnă „poziția de așteptare”?",
+   "poziția din care pornim spre minge",
+   [
+    "poziția în care stăm jos între seturi",
+    "poziția de somn",
+    "salutul"
+   ],
+   "Gata să pornim."
+  ],
+  [
+   "Adevărat sau fals: vara facem efort mare la amiază, când e cel mai cald.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Evităm amiaza."
+  ],
+  [
+   "Adevărat sau fals: la lovitura de stânga, dosul palmei privește spre minge.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Așa e."
+  ],
+  [
+   "Ce faci dacă mingea de ping-pong îți cade mereu de pe paletă, acasă?",
+   "lovesc mai încet, mai jos",
+   [
+    "lovesc și mai tare, foarte sus",
+    "renunț",
+    "arunc paleta"
+   ],
+   "Exersăm cu răbdare."
+  ],
+  [
+   "Ce faci după ce ai reușit 10 lovituri în sus cu o față a paletei?",
+   "încerc cu cealaltă față",
+   [
+    "mă opresc pentru totdeauna",
+    "lovesc în geam",
+    "încerc cu piciorul"
+   ],
+   "Ambele fețe."
+  ],
+  [
+   "Ce sport de rachetă se joacă pe o masă?",
+   "tenisul de masă",
+   [
+    "badmintonul",
+    "tenisul pe teren",
+    "squash pe gheață"
+   ],
+   "Ping-pong."
+  ],
+  [
+   "Ce sport de rachetă folosește fluturaș, nu minge?",
+   "badmintonul",
+   [
+    "tenisul de masă",
+    "tenisul",
+    "baseball"
+   ],
+   "Fluturașul."
+  ],
+  [
+   "Ce faci dacă te-ai încălzit prea puțin iarna, afară?",
+   "mă mai încălzesc",
+   [
+    "încep direct cu sprinturi, ca să mă încălzesc din mers",
+    "stau nemișcat",
+    "nimic"
+   ],
+   "Mai multă încălzire."
+  ],
+  [
+   "Ce faci dacă ți-e foarte sete la sport vara?",
+   "fac pauză și beau apă",
+   [
+    "continui fără apă",
+    "beau suc acidulat",
+    "mănânc"
+   ],
+   "Pauză și apă."
+  ],
+  [
+   "Unde e cel mai sigur să patinezi?",
+   "pe patinoar, cu un adult",
+   [
+    "pe un lac înghețat, singur",
+    "pe stradă",
+    "pe un râu"
+   ],
+   "Patinoarul e sigur."
+  ],
+  [
+   "Ce fac schiorii înainte să coboare pe pârtie?",
+   "se încălzesc",
+   [
+    "coboară direct, fără să se uite în jur",
+    "își scot casca",
+    "nimic"
+   ],
+   "Pregătire și siguranță."
+  ],
+  [
+   "Câte anotimpuri are un an?",
+   "4",
+   [
+    "2",
+    "3",
+    "12"
+   ],
+   "Iarna, primăvara, vara, toamna."
+  ],
+  [
+   "Ce sport poți face în toate anotimpurile, la sală?",
+   "tenisul de masă",
+   [
+    "schiul pe pârtie",
+    "sania",
+    "înotul în mare"
+   ],
+   "La sală, tot anul."
+  ],
+  [
+   "Ce înseamnă „sport de sezon”?",
+   "un sport potrivit unui anotimp",
+   [
+    "un sport făcut o singură dată, la un concurs",
+    "un sport fără reguli",
+    "un sport la televizor"
+   ],
+   "Îl alegem după anotimp."
+  ],
+  [
+   "Ce faci cu racheta când nu joci?",
+   "o pun la locul ei",
+   [
+    "o arunc pe jos",
+    "o las în drum",
+    "o folosesc ca bâtă"
+   ],
+   "Grijă de echipament."
+  ],
+  [
+   "Ce faci dacă începe să tune în timpul unei drumeții?",
+   "ascult adultul",
+   [
+    "continui singur, mai repede, ca să ajung",
+    "urc pe un copac înalt",
+    "mă ascund sub un copac singur"
+   ],
+   "Adultul decide."
+  ],
+  [
+   "Cum se joacă tenisul de masă acasă, în siguranță, fără masă?",
+   "lovind mingea în sus pe paletă",
+   [
+    "pe masa din bucătărie, cu vasele pe ea",
+    "în geam",
+    "pe scări"
+   ],
+   "Exercițiul de control."
+  ],
+  [
+   "Ce sport ai face vara pe o alee din parc, cu un adult?",
+   "bicicleta",
+   [
+    "schiul",
+    "patinajul",
+    "sania"
+   ],
+   "Cu cască."
+  ]
+ ],
+ "greu": [
+  [
+   "Care sport nu e de iarnă?",
+   "înotul în mare",
+   [
+    "schiul",
+    "sania",
+    "patinajul"
+   ],
+   "Înotul în mare e vara."
+  ],
+  [
+   "Care sport nu e de rachetă?",
+   "handbalul",
+   [
+    "badmintonul",
+    "tenisul de masă",
+    "tenisul"
+   ],
+   "Handbalul se joacă cu mâna."
+  ],
+  [
+   "Care regulă nu e de la bicicletă?",
+   "patinez doar pe patinoar",
+   [
+    "port cască",
+    "merg cu un adult",
+    "pedalez în parc, pe alei"
+   ],
+   "Patinajul e alt sport."
+  ],
+  [
+   "Care regulă nu e de la serviciul de tenis de masă?",
+   "lovesc din colț",
+   [
+    "țin mingea pe palma deschisă, apoi o arunc",
+    "o arunc drept în sus",
+    "întâi pe partea mea"
+   ],
+   "Regula din colț nu există."
+  ],
+  [
+   "Ordonează un plan de sport pe anotimpuri, începând cu iarna.",
+   "sanie, drumeție, înot, alergare în parc",
+   [
+    "înot, sanie, schi și patinaj, toate iarna",
+    "sanie, schi, patinaj, sanie",
+    "înot, înot, înot, înot"
+   ],
+   "Iarna, primăvara, vara, toamna."
+  ],
+  [
+   "Ordonează lovitura de stânga, cu racheta în dreapta.",
+   "umărul spre fileu, racheta înapoi, lovesc",
+   [
+    "lovesc cu palma, apoi mă întorc cu spatele la fileu",
+    "lovesc în spate",
+    "mă întorc cu spatele"
+   ],
+   "Lovitura de stânga."
+  ],
+  [
+   "Ai reușit 8 lovituri în sus cu o față a paletei și 6 cu cealaltă. Câte în total?",
+   "14",
+   [
+    "2",
+    "12",
+    "86"
+   ],
+   "8 + 6 = 14."
+  ],
+  [
+   "Faci 3 drumeții primăvara și 4 toamna. Câte drumeții faci?",
+   "7",
+   [
+    "1",
+    "12",
+    "34"
+   ],
+   "3 + 4 = 7."
+  ],
+  [
+   "Bei câte un pahar de apă la fiecare 15 minute de sport. Câte pahare bei în 45 de minute?",
+   "3",
+   [
+    "4",
+    "15",
+    "45"
+   ],
+   "45 : 15 = 3."
+  ],
+  [
+   "La badminton câștigi 2 seturi, fiecare cu 21 de puncte. Câte puncte ai făcut în total?",
+   "42",
+   [
+    "21",
+    "23",
+    "40"
+   ],
+   "21 + 21 = 42."
+  ],
+  [
+   "Ai 4 mingi de ping-pong. Pierzi 1 și mai primești 3. Câte ai?",
+   "6",
+   [
+    "8",
+    "4",
+    "2"
+   ],
+   "4 − 1 + 3 = 6."
+  ],
+  [
+   "Ce s-ar întâmpla dacă ai strânge racheta foarte tare tot timpul?",
+   "mâna ar obosi",
+   [
+    "ai lovi mai precis și mai puternic de fiecare dată",
+    "ai câștiga mai ușor",
+    "nimic"
+   ],
+   "Prindere relaxată."
+  ],
+  [
+   "Ce s-ar întâmpla dacă ai sta cu greutatea pe călcâie?",
+   "ai porni încet spre minge",
+   [
+    "ai porni mai repede spre orice minge",
+    "ai sări mai sus",
+    "nimic"
+   ],
+   "Greutatea în față."
+  ],
+  [
+   "Ce s-ar întâmpla dacă ai lovi mingea după ce a trecut de corp?",
+   "mingea ar pleca greșit",
+   [
+    "lovitura ar fi mai puternică",
+    "ar fi corect",
+    "nimic"
+   ],
+   "Lovim în față."
+  ],
+  [
+   "Ce s-ar întâmpla dacă ai alerga vara la amiază, fără apă?",
+   "ți-ar putea fi rău",
+   [
+    "ai avea mai multă energie de la soare",
+    "ai alerga mai repede",
+    "nimic"
+   ],
+   "Evităm amiaza."
+  ],
+  [
+   "Un copil ține racheta în stânga. Mingea vine în stânga lui. Ce lovitură face?",
+   "lovitura de dreapta",
+   [
+    "lovitura de stânga, cu dosul palmei spre minge",
+    "serviciul",
+    "niciuna"
+   ],
+   "Mingea vine pe partea mâinii cu racheta."
+  ],
+  [
+   "Un copil ține racheta în stânga. Mingea vine în dreapta lui. Ce lovitură face?",
+   "lovitura de stânga",
+   [
+    "lovitura de dreapta, cu palma spre minge",
+    "serviciul",
+    "niciuna"
+   ],
+   "Partea opusă mâinii cu racheta."
+  ],
+  [
+   "Ce asemănare e între priza la tenis și la tenisul de masă?",
+   "amândouă sunt ca o strângere de mână",
+   [
+    "amândouă se țin cu pumnul strâns, cât putem de tare",
+    "amândouă se țin cu două degete",
+    "nu au nimic comun"
+   ],
+   "Strângerea de mână."
+  ],
+  [
+   "Ce diferență e între priza la tenis și la tenisul de masă?",
+   "la ping-pong, arătătorul e pe spate",
+   [
+    "la tenis ținem racheta cu dinții",
+    "sunt identice",
+    "la ping-pong ținem cu pumnul"
+   ],
+   "Arătătorul întins."
+  ],
+  [
+   "Ce asemănare e între bicicletă și patinaj?",
+   "la amândouă purtăm cască",
+   [
+    "amândouă se fac în apă",
+    "amândouă se fac singuri pe stradă",
+    "nu au nimic comun"
+   ],
+   "Casca protejează."
+  ],
+  [
+   "Care afirmație e corectă?",
+   "la serviciu, mingea sare întâi pe partea mea",
+   [
+    "la serviciu, mingea o arunc direct spre adversar",
+    "lovesc mingea când urcă",
+    "serviciul se face cu piciorul"
+   ],
+   "Regula serviciului."
+  ],
+  [
+   "Care afirmație e greșită?",
+   "iarna ne încălzim mai puțin",
+   [
+    "vara bem apă des",
+    "iarna ne îmbrăcăm în straturi",
+    "vara evităm amiaza"
+   ],
+   "Iarna ne încălzim mai mult."
+  ],
+  [
+   "Care pereche e greșită?",
+   "lovitura de stânga – palma spre minge",
+   [
+    "lovitura de dreapta – palma spre minge",
+    "lovitura de stânga – dosul palmei",
+    "serviciu – drept în sus"
+   ],
+   "Stânga = dosul palmei."
+  ],
+  [
+   "Completează: Felul în care ținem racheta se numește ___.",
+   "priza",
+   [
+    "serviciul",
+    "fileul",
+    "setul"
+   ],
+   "Priza."
+  ],
+  [
+   "Completează: Vara evităm efortul la ___.",
+   "amiază",
+   [
+    "dimineață",
+    "seară",
+    "noapte"
+   ],
+   "Soarele e puternic la amiază."
+  ],
+  [
+   "Completează: La drumeții mergem doar cu ___, pe trasee marcate.",
+   "adulții",
+   [
+    "prietenii mici",
+    "câinele",
+    "nimeni"
+   ],
+   "Adulții ne însoțesc."
+  ],
+  [
+   "Adevărat sau fals: la poziția de așteptare greutatea stă pe partea din față a tălpilor.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Gata de pornire."
+  ],
+  [
+   "Adevărat sau fals: iarna putem patina singuri pe orice lac înghețat.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Pe patinoar, cu un adult."
+  ],
+  [
+   "Ce plan de sport e cel mai sigur pentru vară?",
+   "înot cu un adult, dimineața, cu apă la îndemână",
+   [
+    "alergare la amiază, fără apă",
+    "înot singur în râu",
+    "bicicletă pe stradă"
+   ],
+   "Siguranța vara."
+  ],
+  [
+   "Ce plan de sport e cel mai sigur pentru iarnă?",
+   "sanie cu familia, îmbrăcat în straturi",
+   [
+    "patinaj singur pe lac",
+    "schi fără încălzire",
+    "alergare în tricou"
+   ],
+   "Siguranța iarna."
+  ],
+  [
+   "Ce greșește un copil care lovește mingea doar cu brațul, fără să-și întoarcă umărul?",
+   "lovitura iese slabă",
+   [
+    "lovitura e perfectă, brațul e de ajuns",
+    "nu greșește",
+    "ar trebui să stea cu spatele"
+   ],
+   "Umărul spre fileu."
+  ],
+  [
+   "Ce greșește un copil care se oprește brusc după lovitură?",
+   "mingea pleacă nesigur",
+   [
+    "lovitura e mai bună și mai sigură așa",
+    "nu greșește",
+    "trebuia să sară"
+   ],
+   "Continuăm mișcarea."
+  ],
+  [
+   "Ce ai face dacă vrei să joci badminton afară și bate vântul tare?",
+   "aleg alt joc sau un loc ferit",
+   [
+    "joc oricum, fluturașul zboară mai frumos",
+    "joc pe acoperiș",
+    "joc pe stradă"
+   ],
+   "Fluturașul e purtat de vânt."
+  ],
+  [
+   "Ce ai lua cu tine la o drumeție de toamnă?",
+   "apă, haine în straturi și un adult",
+   [
+    "doar telefonul, singur",
+    "doar o minge",
+    "nimic"
+   ],
+   "Pregătire pentru drumeție."
+  ],
+  [
+   "Ce poziție iei imediat după ce ai lovit mingea?",
+   "revin în poziția de așteptare",
+   [
+    "mă așez pe teren, să mă odihnesc puțin",
+    "mă întorc cu spatele",
+    "mă culc"
+   ],
+   "Gata pentru următoarea minge."
+  ],
+  [
+   "De ce exersăm acasă cu ambele fețe ale paletei?",
+   "pentru ambele lovituri",
+   [
+    "ca să uzăm paleta egal, pe ambele fețe",
+    "ca să fie mai greu",
+    "nu contează"
+   ],
+   "Ambele lovituri."
+  ],
+  [
+   "Ce sport ai alege pentru o zi ploioasă de toamnă?",
+   "tenisul de masă, la sală",
+   [
+    "drumeția pe munte, în furtună",
+    "înotul în râu",
+    "sania"
+   ],
+   "Sport în interior."
+  ],
+  [
+   "Ce sport se potrivește cel mai bine cu „pârtie, cască, clăpari”?",
+   "schiul",
+   [
+    "înotul",
+    "badmintonul",
+    "tenisul de masă"
+   ],
+   "Echipament de schi."
+  ],
+  [
+   "Ce sport se potrivește cel mai bine cu „masă, paletă, fileu mic”?",
+   "tenisul de masă",
+   [
+    "tenisul pe teren",
+    "badmintonul",
+    "fotbalul"
+   ],
+   "Ping-pong."
+  ],
+  [
+   "Ce sport se potrivește cel mai bine cu „fluturaș, rachetă ușoară”?",
+   "badmintonul",
+   [
+    "tenisul de masă",
+    "schiul",
+    "înotul"
+   ],
+   "Badminton."
+  ],
+  [
+   "Ce faci dacă ți-ai pierdut adultul la patinoar?",
+   "mă opresc și cer ajutor",
+   [
+    "plec singur acasă, pe drumul cunoscut",
+    "patinez mai departe",
+    "ies pe stradă"
+   ],
+   "Rămânem pe loc, în siguranță."
+  ],
+  [
+   "De ce se lovește mingea la serviciu abia când coboară?",
+   "e mai ușor de controlat",
+   [
+    "e o regulă fără motiv",
+    "ca s-o lovim mai sus",
+    "nu contează"
+   ],
+   "Lovim mingea stabilă."
+  ],
+  [
+   "Un copil vrea să facă înot, dar nu știe încă bine. Ce e cel mai potrivit?",
+   "lecții cu instructor",
+   [
+    "înot singur în lac, unde apa e mică",
+    "înot în mare, departe",
+    "să nu înoate niciodată"
+   ],
+   "Învățăm în siguranță."
+  ],
+  [
+   "Ce lovitură e potrivită pentru o minge care vine în partea mâinii cu racheta?",
+   "lovitura de dreapta",
+   [
+    "lovitura de stânga",
+    "serviciul",
+    "nicio lovitură"
+   ],
+   "Partea mâinii cu racheta."
+  ],
+  [
+   "Câte lovituri ai făcut dacă ai jucat 5 schimburi a câte 4 lovituri?",
+   "20",
+   [
+    "9",
+    "45",
+    "54"
+   ],
+   "5 × 4 = 20."
+  ],
+  [
+   "Ce înveți din regula „întâi pe partea mea” la serviciu?",
+   "serviciul are o ordine fixă",
+   [
+    "putem servi cum vrem, dacă trece fileul",
+    "mingea sare oriunde",
+    "regulile nu contează"
+   ],
+   "Respectăm regulile jocului."
+  ],
+  [
+   "Ce faci dacă adversarul face un serviciu greșit?",
+   "îi spun politicos regula",
+   [
+    "râd de el",
+    "mă supăr",
+    "plec"
+   ],
+   "Fair-play."
+  ],
+  [
+   "Ce sport de sezon ai alege dacă vrei să ridici pulsul iarna, afară?",
+   "schiul de fond sau patinajul",
+   [
+    "statul în casă",
+    "dormitul",
+    "jocurile pe telefon"
+   ],
+   "Mișcare iarna."
+  ],
+  [
+   "Care e cel mai important lucru la sporturile de sezon?",
+   "siguranța, cu un adult",
+   [
+    "viteza",
+    "câștigul",
+    "echipamentul cel mai scump"
+   ],
+   "Siguranța întâi."
+  ],
+  [
+   "Ce ai face acasă, într-o cameră mică, ca exercițiu de rachetă?",
+   "lovesc mingea în sus pe paletă",
+   [
+    "joc badminton cu putere",
+    "arunc racheta",
+    "joc tenis pe hol"
+   ],
+   "Exercițiu mic, sigur."
+  ]
+ ]
+}

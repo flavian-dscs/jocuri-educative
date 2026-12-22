@@ -1,0 +1,1640 @@
+{
+ "id": "0-romana-etichete",
+ "titlu": "Citim cuvinte pe etichete și numele nostru",
+ "clasa": 0,
+ "materie": "romana",
+ "usor": [
+  [
+   "Pe etichetă scrie MINGE. Ce imagine se potrivește?",
+   "⚽",
+   [
+    "🍎",
+    "🚗"
+   ],
+   "MINGE se potrivește cu ⚽."
+  ],
+  [
+   "Pe etichetă scrie UȘĂ. Ce imagine se potrivește?",
+   "🚪",
+   [
+    "🪑",
+    "🪟"
+   ],
+   "UȘĂ se potrivește cu 🚪."
+  ],
+  [
+   "Pe etichetă scrie CARTE. Ce imagine se potrivește?",
+   "📕",
+   [
+    "✏️",
+    "🎒"
+   ],
+   "CARTE se potrivește cu 📕."
+  ],
+  [
+   "Pe etichetă scrie OU. Ce imagine se potrivește?",
+   "🥚",
+   [
+    "🍐",
+    "🐟"
+   ],
+   "OU se potrivește cu 🥚."
+  ],
+  [
+   "Pe etichetă scrie NAS. Ce imagine se potrivește?",
+   "👃",
+   [
+    "👂",
+    "👁️"
+   ],
+   "NAS se potrivește cu 👃."
+  ],
+  [
+   "Pe etichetă scrie LUP. Ce imagine se potrivește?",
+   "🐺",
+   [
+    "🐻",
+    "🐶"
+   ],
+   "LUP se potrivește cu 🐺."
+  ],
+  [
+   "Pe etichetă scrie PEȘTE. Ce imagine se potrivește?",
+   "🐟",
+   [
+    "🐸",
+    "🐬"
+   ],
+   "PEȘTE se potrivește cu 🐟."
+  ],
+  [
+   "Pe etichetă scrie CAL. Ce imagine se potrivește?",
+   "🐴",
+   [
+    "🐄",
+    "🐑"
+   ],
+   "CAL se potrivește cu 🐴."
+  ],
+  [
+   "Pe etichetă scrie CASĂ. Ce imagine se potrivește?",
+   "🏠",
+   [
+    "🚗",
+    "🌳"
+   ],
+   "CASĂ se potrivește cu 🏠."
+  ],
+  [
+   "Pe etichetă scrie TREN. Ce imagine se potrivește?",
+   "🚂",
+   [
+    "🚗",
+    "✈️"
+   ],
+   "TREN se potrivește cu 🚂."
+  ],
+  [
+   "Pe etichetă scrie BRAD. Ce imagine se potrivește?",
+   "🎄",
+   [
+    "🌸",
+    "🌵"
+   ],
+   "BRAD se potrivește cu 🎄."
+  ],
+  [
+   "🥛 Ce etichetă pui sub lapte?",
+   "LAPTE",
+   [
+    "MINGE",
+    "PEȘTE"
+   ],
+   "Sub 🥛 scrie LAPTE, începe cu L.",
+   "🥛"
+  ],
+  [
+   "🪑 Ce etichetă pui sub scaun?",
+   "SCAUN",
+   [
+    "UȘĂ",
+    "CARTE"
+   ],
+   "Sub 🪑 scrie SCAUN, începe cu S.",
+   "🪑"
+  ],
+  [
+   "☀️ Ce etichetă pui sub soare?",
+   "SOARE",
+   [
+    "LUNĂ",
+    "NOR"
+   ],
+   "Sub ☀️ scrie SOARE, începe cu S.",
+   "☀️"
+  ],
+  [
+   "🍎 Ce etichetă pui sub măr?",
+   "MĂR",
+   [
+    "OU",
+    "PEȘTE"
+   ],
+   "Sub 🍎 scrie MĂR, începe cu M.",
+   "🍎"
+  ],
+  [
+   "🌳 Ce etichetă pui sub pom?",
+   "POM",
+   [
+    "CAL",
+    "NOR"
+   ],
+   "Sub 🌳 scrie POM, începe cu P.",
+   "🌳"
+  ],
+  [
+   "🌙 Ce etichetă pui sub lună?",
+   "LUNĂ",
+   [
+    "SOARE",
+    "NOR"
+   ],
+   "Sub 🌙 scrie LUNĂ, începe cu L.",
+   "🌙"
+  ],
+  [
+   "🐻 Ce etichetă pui sub urs?",
+   "URS",
+   [
+    "LUP",
+    "CAL"
+   ],
+   "Sub 🐻 scrie URS, începe cu U.",
+   "🐻"
+  ],
+  [
+   "☁️ Ce etichetă pui sub nor?",
+   "NOR",
+   [
+    "POM",
+    "SOARE"
+   ],
+   "Sub ☁️ scrie NOR, începe cu N.",
+   "☁️"
+  ],
+  [
+   "🎂 Ce etichetă pui sub tort?",
+   "TORT",
+   [
+    "CAL",
+    "PAT"
+   ],
+   "Sub 🎂 scrie TORT, începe cu T.",
+   "🎂"
+  ],
+  [
+   "🛏️ Ce etichetă pui sub pat?",
+   "PAT",
+   [
+    "TORT",
+    "UȘĂ"
+   ],
+   "Sub 🛏️ scrie PAT, începe cu P.",
+   "🛏️"
+  ],
+  [
+   "🖊️ Ce etichetă pui sub pix?",
+   "PIX",
+   [
+    "RAC",
+    "OU"
+   ],
+   "Sub 🖊️ scrie PIX, începe cu P.",
+   "🖊️"
+  ],
+  [
+   "⏰ Ce etichetă pui sub ceas?",
+   "CEAS",
+   [
+    "PAT",
+    "LUP"
+   ],
+   "Sub ⏰ scrie CEAS, începe cu C.",
+   "⏰"
+  ],
+  [
+   "🌸 Ce etichetă pui sub floare?",
+   "FLOARE",
+   [
+    "CEAS",
+    "MINGE"
+   ],
+   "Sub 🌸 scrie FLOARE, începe cu F.",
+   "🌸"
+  ],
+  [
+   "🐌 Ce etichetă pui sub melc?",
+   "MELC",
+   [
+    "CAL",
+    "OU"
+   ],
+   "Sub 🐌 scrie MELC, începe cu M.",
+   "🐌"
+  ],
+  [
+   "🦀 Ce etichetă pui sub rac?",
+   "RAC",
+   [
+    "PIX",
+    "MELC"
+   ],
+   "Sub 🦀 scrie RAC, începe cu R.",
+   "🦀"
+  ],
+  [
+   "🍞 Ce etichetă pui sub pâine?",
+   "PÂINE",
+   [
+    "LAPTE",
+    "OU"
+   ],
+   "Sub 🍞 scrie PÂINE, începe cu P.",
+   "🍞"
+  ],
+  [
+   "💧 Ce etichetă pui sub apă?",
+   "APĂ",
+   [
+    "NOR",
+    "LAPTE"
+   ],
+   "Sub 💧 scrie APĂ, începe cu A.",
+   "💧"
+  ],
+  [
+   "🎲 Ce etichetă pui sub zar?",
+   "ZAR",
+   [
+    "PIX",
+    "CAL"
+   ],
+   "Sub 🎲 scrie ZAR, începe cu Z.",
+   "🎲"
+  ],
+  [
+   "🦴 Ce etichetă pui sub os?",
+   "OS",
+   [
+    "URS",
+    "NAS"
+   ],
+   "Sub 🦴 scrie OS, începe cu O.",
+   "🦴"
+  ],
+  [
+   "Cu ce literă începe eticheta MINGE?",
+   "M",
+   [
+    "L",
+    "C"
+   ],
+   "MINGE începe cu M.",
+   "⚽"
+  ],
+  [
+   "Cu ce literă începe eticheta UȘĂ?",
+   "U",
+   [
+    "C",
+    "P"
+   ],
+   "UȘĂ începe cu U.",
+   "🚪"
+  ],
+  [
+   "Cu ce literă începe eticheta CARTE?",
+   "C",
+   [
+    "M",
+    "L"
+   ],
+   "CARTE începe cu C.",
+   "📕"
+  ],
+  [
+   "Cu ce literă începe eticheta OU?",
+   "O",
+   [
+    "C",
+    "P"
+   ],
+   "OU începe cu O.",
+   "🥚"
+  ],
+  [
+   "Cu ce literă începe eticheta NAS?",
+   "N",
+   [
+    "M",
+    "L"
+   ],
+   "NAS începe cu N.",
+   "👃"
+  ],
+  [
+   "Cu ce literă începe eticheta LUP?",
+   "L",
+   [
+    "P",
+    "S"
+   ],
+   "LUP începe cu L.",
+   "🐺"
+  ],
+  [
+   "Cu ce literă începe eticheta PEȘTE?",
+   "P",
+   [
+    "M",
+    "L"
+   ],
+   "PEȘTE începe cu P.",
+   "🐟"
+  ],
+  [
+   "Cu ce literă începe eticheta CAL?",
+   "C",
+   [
+    "P",
+    "S"
+   ],
+   "CAL începe cu C.",
+   "🐴"
+  ],
+  [
+   "Cu ce literă începe eticheta CASĂ?",
+   "C",
+   [
+    "M",
+    "L"
+   ],
+   "CASĂ începe cu C.",
+   "🏠"
+  ],
+  [
+   "Cu ce literă începe eticheta TREN?",
+   "T",
+   [
+    "C",
+    "P"
+   ],
+   "TREN începe cu T.",
+   "🚂"
+  ],
+  [
+   "Cu ce literă începe eticheta BRAD?",
+   "B",
+   [
+    "M",
+    "L"
+   ],
+   "BRAD începe cu B.",
+   "🎄"
+  ],
+  [
+   "Pe etichetă scrie CEAS. Ce imagine se potrivește?",
+   "⏰",
+   [
+    "📱",
+    "🔔"
+   ],
+   "CEAS se potrivește cu ⏰."
+  ],
+  [
+   "Pe etichetă scrie FLOARE. Ce imagine se potrivește?",
+   "🌸",
+   [
+    "🌳",
+    "🍄"
+   ],
+   "FLOARE se potrivește cu 🌸."
+  ],
+  [
+   "Pe etichetă scrie MELC. Ce imagine se potrivește?",
+   "🐌",
+   [
+    "🐢",
+    "🐛"
+   ],
+   "MELC se potrivește cu 🐌."
+  ],
+  [
+   "Pe etichetă scrie RAC. Ce imagine se potrivește?",
+   "🦀",
+   [
+    "🐟",
+    "🐙"
+   ],
+   "RAC se potrivește cu 🦀."
+  ],
+  [
+   "Pe etichetă scrie PÂINE. Ce imagine se potrivește?",
+   "🍞",
+   [
+    "🧀",
+    "🥛"
+   ],
+   "PÂINE se potrivește cu 🍞."
+  ],
+  [
+   "Pe etichetă scrie APĂ. Ce imagine se potrivește?",
+   "💧",
+   [
+    "🥛",
+    "🔥"
+   ],
+   "APĂ se potrivește cu 💧."
+  ],
+  [
+   "Ce scrie pe eticheta de sub 🍎?",
+   "MĂR",
+   [
+    "NAS",
+    "OU"
+   ],
+   "Mărul are eticheta MĂR.",
+   "🍎"
+  ],
+  [
+   "Pe etichetă e scris un cuvânt sau un desen?",
+   "un cuvânt",
+   [
+    "un desen",
+    "un număr"
+   ],
+   "Pe etichetă e scris cuvântul.",
+   "🏷️"
+  ],
+  [
+   "Unde punem eticheta UȘĂ?",
+   "pe ușă",
+   [
+    "pe scaun",
+    "pe tablă"
+   ],
+   "Eticheta stă pe lucrul ei.",
+   "🚪"
+  ],
+  [
+   "Unde punem eticheta SCAUN?",
+   "pe scaun",
+   [
+    "pe ușă",
+    "pe fereastră"
+   ],
+   "Eticheta stă pe lucrul ei.",
+   "🪑"
+  ],
+  [
+   "Cum privim eticheta?",
+   "ca pe o poză",
+   [
+    "cu ochii închiși",
+    "pe spate"
+   ],
+   "Privim cuvântul ca pe o poză.",
+   "👀"
+  ],
+  [
+   "Ce cuvânt citim cel mai des?",
+   "numele nostru",
+   [
+    "un cuvânt lung",
+    "nimic"
+   ],
+   "Numele nostru e cel mai important cuvânt.",
+   "🧒"
+  ],
+  [
+   "Unde e scris numele tău la școală?",
+   "pe caiet",
+   [
+    "pe nor",
+    "pe minge"
+   ],
+   "Numele e pe caiet sau pe dulăpior.",
+   "📒"
+  ],
+  [
+   "Cu ce litere e scris numele pe dulăpior?",
+   "de tipar",
+   [
+    "de mână, legate",
+    "în altă limbă"
+   ],
+   "Numele e scris cu litere de tipar.",
+   "🔠"
+  ]
+ ],
+ "normal": [
+  [
+   "🍎 Ce etichetă pui? Atenție, toate încep cu M!",
+   "MĂR",
+   [
+    "MAMA",
+    "MASĂ"
+   ],
+   "MĂR: uită-te la tot cuvântul, nu doar la prima literă.",
+   "🍎"
+  ],
+  [
+   "⚽ Ce etichetă pui? Atenție, toate încep cu M!",
+   "MINGE",
+   [
+    "MASĂ",
+    "MELC"
+   ],
+   "MINGE: uită-te la tot cuvântul, nu doar la prima literă.",
+   "⚽"
+  ],
+  [
+   "🏠 Ce etichetă pui? Atenție, toate încep cu C!",
+   "CASĂ",
+   [
+    "CAL",
+    "CARTE"
+   ],
+   "CASĂ: uită-te la tot cuvântul, nu doar la prima literă.",
+   "🏠"
+  ],
+  [
+   "🐴 Ce etichetă pui? Atenție, toate încep cu C!",
+   "CAL",
+   [
+    "CASĂ",
+    "CEAS"
+   ],
+   "CAL: uită-te la tot cuvântul, nu doar la prima literă.",
+   "🐴"
+  ],
+  [
+   "🌳 Ce etichetă pui? Atenție, toate încep cu P!",
+   "POM",
+   [
+    "PAT",
+    "PIX"
+   ],
+   "POM: uită-te la tot cuvântul, nu doar la prima literă.",
+   "🌳"
+  ],
+  [
+   "🛏️ Ce etichetă pui? Atenție, toate încep cu P!",
+   "PAT",
+   [
+    "POM",
+    "PEȘTE"
+   ],
+   "PAT: uită-te la tot cuvântul, nu doar la prima literă.",
+   "🛏️"
+  ],
+  [
+   "🌙 Ce etichetă pui? Atenție, toate încep cu L!",
+   "LUNĂ",
+   [
+    "LUP",
+    "LAPTE"
+   ],
+   "LUNĂ: uită-te la tot cuvântul, nu doar la prima literă.",
+   "🌙"
+  ],
+  [
+   "🐺 Ce etichetă pui? Atenție, toate încep cu L!",
+   "LUP",
+   [
+    "LUNĂ",
+    "LAC"
+   ],
+   "LUP: uită-te la tot cuvântul, nu doar la prima literă.",
+   "🐺"
+  ],
+  [
+   "☀️ Ce etichetă pui? Atenție, toate încep cu S!",
+   "SOARE",
+   [
+    "SCAUN",
+    "SARE"
+   ],
+   "SOARE: uită-te la tot cuvântul, nu doar la prima literă.",
+   "☀️"
+  ],
+  [
+   "🚂 Ce etichetă pui? Atenție, toate încep cu T!",
+   "TREN",
+   [
+    "TORT",
+    "TOBĂ"
+   ],
+   "TREN: uită-te la tot cuvântul, nu doar la prima literă.",
+   "🚂"
+  ],
+  [
+   "🐟 Ce etichetă pui? Atenție, toate încep cu P!",
+   "PEȘTE",
+   [
+    "PÂINE",
+    "PIX"
+   ],
+   "PEȘTE: uită-te la tot cuvântul, nu doar la prima literă.",
+   "🐟"
+  ],
+  [
+   "🦀 Ce etichetă pui? Atenție, toate încep cu R!",
+   "RAC",
+   [
+    "RAȚĂ",
+    "ROȚI"
+   ],
+   "RAC: uită-te la tot cuvântul, nu doar la prima literă.",
+   "🦀"
+  ],
+  [
+   "🐌 Ce etichetă pui? Atenție, toate încep cu M!",
+   "MELC",
+   [
+    "MĂR",
+    "MINGE"
+   ],
+   "MELC: uită-te la tot cuvântul, nu doar la prima literă.",
+   "🐌"
+  ],
+  [
+   "🎂 Ce etichetă pui? Atenție, toate încep cu T!",
+   "TORT",
+   [
+    "TREN",
+    "TOBĂ"
+   ],
+   "TORT: uită-te la tot cuvântul, nu doar la prima literă.",
+   "🎂"
+  ],
+  [
+   "🐻 Ce etichetă pui? Atenție, toate încep cu U!",
+   "URS",
+   [
+    "UȘĂ",
+    "UNU"
+   ],
+   "URS: uită-te la tot cuvântul, nu doar la prima literă.",
+   "🐻"
+  ],
+  [
+   "Ce cuvânt e mai lung: OU sau MINGE?",
+   "MINGE",
+   [
+    "OU",
+    "la fel"
+   ],
+   "MINGE are mai multe litere decât OU.",
+   "📏"
+  ],
+  [
+   "Ce cuvânt e mai lung: NAS sau FLOARE?",
+   "FLOARE",
+   [
+    "NAS",
+    "la fel"
+   ],
+   "FLOARE are mai multe litere decât NAS.",
+   "📏"
+  ],
+  [
+   "Ce cuvânt e mai lung: POM sau CARTE?",
+   "CARTE",
+   [
+    "POM",
+    "la fel"
+   ],
+   "CARTE are mai multe litere decât POM.",
+   "📏"
+  ],
+  [
+   "Ce cuvânt e mai lung: ANA sau IOANA?",
+   "IOANA",
+   [
+    "ANA",
+    "la fel"
+   ],
+   "IOANA are mai multe litere decât ANA.",
+   "📏"
+  ],
+  [
+   "Ce cuvânt e mai lung: DAN sau ALEXIA?",
+   "ALEXIA",
+   [
+    "DAN",
+    "la fel"
+   ],
+   "ALEXIA are mai multe litere decât DAN.",
+   "📏"
+  ],
+  [
+   "Ce cuvânt e mai lung: URS sau PEȘTE?",
+   "PEȘTE",
+   [
+    "URS",
+    "la fel"
+   ],
+   "PEȘTE are mai multe litere decât URS.",
+   "📏"
+  ],
+  [
+   "Ce cuvânt e mai lung: PIX sau SCAUN?",
+   "SCAUN",
+   [
+    "PIX",
+    "la fel"
+   ],
+   "SCAUN are mai multe litere decât PIX.",
+   "📏"
+  ],
+  [
+   "Ce cuvânt e mai lung: LUP sau LAPTE?",
+   "LAPTE",
+   [
+    "LUP",
+    "la fel"
+   ],
+   "LAPTE are mai multe litere decât LUP.",
+   "📏"
+  ],
+  [
+   "Câte litere are MĂR?",
+   "3",
+   [
+    "2",
+    "4"
+   ],
+   "M-Ă-R: 3 litere.",
+   "🔤"
+  ],
+  [
+   "Câte litere are LUNĂ?",
+   "4",
+   [
+    "3",
+    "5"
+   ],
+   "L-U-N-Ă: 4 litere.",
+   "🔤"
+  ],
+  [
+   "Câte litere are TREN?",
+   "4",
+   [
+    "3",
+    "5"
+   ],
+   "T-R-E-N: 4 litere.",
+   "🔤"
+  ],
+  [
+   "Câte litere are DAN?",
+   "3",
+   [
+    "2",
+    "4"
+   ],
+   "D-A-N: 3 litere.",
+   "🔤"
+  ],
+  [
+   "Câte litere are OU?",
+   "2",
+   [
+    "3",
+    "1"
+   ],
+   "O-U: 2 litere.",
+   "🔤"
+  ],
+  [
+   "Câte litere are NAS?",
+   "3",
+   [
+    "2",
+    "4"
+   ],
+   "N-A-S: 3 litere.",
+   "🔤"
+  ],
+  [
+   "Câte litere are ANA?",
+   "3",
+   [
+    "2",
+    "4"
+   ],
+   "A-N-A: 3 litere.",
+   "🔤"
+  ],
+  [
+   "Câte litere are CASĂ?",
+   "4",
+   [
+    "3",
+    "5"
+   ],
+   "C-A-S-Ă: 4 litere.",
+   "🔤"
+  ],
+  [
+   "Câte litere are RADU?",
+   "4",
+   [
+    "3",
+    "5"
+   ],
+   "R-A-D-U: 4 litere.",
+   "🔤"
+  ],
+  [
+   "Câte litere are IOANA?",
+   "5",
+   [
+    "4",
+    "3"
+   ],
+   "I-O-A-N-A: 5 litere.",
+   "🔤"
+  ],
+  [
+   "Câte litere are POM?",
+   "3",
+   [
+    "4",
+    "2"
+   ],
+   "P-O-M: 3 litere.",
+   "🔤"
+  ],
+  [
+   "Câte litere are OS?",
+   "2",
+   [
+    "3",
+    "1"
+   ],
+   "O-S: 2 litere.",
+   "🔤"
+  ],
+  [
+   "Bate din palme: câte silabe are „floare”?",
+   "2",
+   [
+    "1",
+    "3"
+   ],
+   "Două bătăi din palme.",
+   "👏"
+  ],
+  [
+   "Bate din palme: câte silabe are „cal”?",
+   "1",
+   [
+    "2",
+    "3"
+   ],
+   "cal: o bătaie din palme.",
+   "👏"
+  ],
+  [
+   "Bate din palme: câte silabe are „masă”?",
+   "2",
+   [
+    "1",
+    "3"
+   ],
+   "Două bătăi din palme.",
+   "👏"
+  ],
+  [
+   "Bate din palme: câte silabe are „pom”?",
+   "1",
+   [
+    "2",
+    "3"
+   ],
+   "pom: o bătaie din palme.",
+   "👏"
+  ],
+  [
+   "Bate din palme: câte silabe are „minge”?",
+   "2",
+   [
+    "1",
+    "3"
+   ],
+   "Două bătăi din palme.",
+   "👏"
+  ],
+  [
+   "Bate din palme: câte silabe are „lapte”?",
+   "2",
+   [
+    "1",
+    "3"
+   ],
+   "Două bătăi din palme.",
+   "👏"
+  ],
+  [
+   "Bate din palme: câte silabe are „nas”?",
+   "1",
+   [
+    "2",
+    "3"
+   ],
+   "nas: o bătaie din palme.",
+   "👏"
+  ],
+  [
+   "Bate din palme: câte silabe are „ușă”?",
+   "2",
+   [
+    "1",
+    "3"
+   ],
+   "Două bătăi din palme.",
+   "👏"
+  ],
+  [
+   "Bate din palme: câte silabe are „tren”?",
+   "1",
+   [
+    "2",
+    "3"
+   ],
+   "tren: o bătaie din palme.",
+   "👏"
+  ],
+  [
+   "Bate din palme: câte silabe are „casă”?",
+   "2",
+   [
+    "1",
+    "3"
+   ],
+   "Două bătăi din palme.",
+   "👏"
+  ],
+  [
+   "Bate din palme: câte silabe are „ou”?",
+   "1",
+   [
+    "2",
+    "3"
+   ],
+   "ou: o bătaie din palme.",
+   "👏"
+  ],
+  [
+   "Bate din palme: câte silabe are „pâine”?",
+   "2",
+   [
+    "1",
+    "3"
+   ],
+   "Două bătăi din palme.",
+   "👏"
+  ],
+  [
+   "Bate din palme: câte silabe are „urs”?",
+   "1",
+   [
+    "2",
+    "3"
+   ],
+   "urs: o bătaie din palme.",
+   "👏"
+  ],
+  [
+   "Pe care cartonaș scrie DAN?",
+   "DAN",
+   [
+    "ANA",
+    "RADU"
+   ],
+   "DAN începe cu D.",
+   "👦"
+  ],
+  [
+   "Pe care cartonaș scrie TUDOR?",
+   "TUDOR",
+   [
+    "ANA",
+    "MARA"
+   ],
+   "TUDOR începe cu T.",
+   "👦"
+  ],
+  [
+   "Ce etichetă pui pe tabla din clasă?",
+   "TABLĂ",
+   [
+    "TREN",
+    "TORT"
+   ],
+   "Tabla are eticheta TABLĂ.",
+   "🏫"
+  ],
+  [
+   "Pe care cartonaș scrie RADU?",
+   "RADU",
+   [
+    "DAN",
+    "MARA"
+   ],
+   "RADU începe cu R.",
+   "👦"
+  ],
+  [
+   "Pe care cartonaș scrie MARA?",
+   "MARA",
+   [
+    "ANA",
+    "SARA"
+   ],
+   "MARA începe cu M.",
+   "👧"
+  ],
+  [
+   "Pe care cartonaș scrie ANA?",
+   "ANA",
+   [
+    "IOANA",
+    "DAN"
+   ],
+   "ANA are trei litere și începe cu A.",
+   "👧"
+  ],
+  [
+   "Pe care cartonaș scrie IOANA?",
+   "IOANA",
+   [
+    "ANA",
+    "IOAN"
+   ],
+   "IOANA are cinci litere.",
+   "👧"
+  ]
+ ],
+ "greu": [
+  [
+   "Pe care cartonaș scrie SARA? Atenție la prima literă!",
+   "SARA",
+   [
+    "MARA",
+    "LARA"
+   ],
+   "SARA începe cu S.",
+   "👧"
+  ],
+  [
+   "Pe care cartonaș scrie DAN? E cel scurt.",
+   "DAN",
+   [
+    "DANIEL",
+    "DANA"
+   ],
+   "DAN are doar trei litere.",
+   "👦"
+  ],
+  [
+   "Pe care cartonaș scrie ANA? Are 3 litere.",
+   "ANA",
+   [
+    "ANDA",
+    "ANCA"
+   ],
+   "A-N-A: trei litere.",
+   "👧"
+  ],
+  [
+   "Pe care cartonaș scrie MIHAI?",
+   "MIHAI",
+   [
+    "MIHAELA",
+    "MATEI"
+   ],
+   "MIHAI începe cu MI și are 5 litere.",
+   "👦"
+  ],
+  [
+   "Pe care cartonaș scrie ELENA?",
+   "ELENA",
+   [
+    "ELISA",
+    "ALINA"
+   ],
+   "E-L-E-N-A: începe cu E și se termină cu A.",
+   "👧"
+  ],
+  [
+   "Pe care cartonaș scrie IOAN?",
+   "IOAN",
+   [
+    "IOANA",
+    "ION"
+   ],
+   "IOAN are 4 litere, fără A la sfârșit.",
+   "👦"
+  ],
+  [
+   "Pe care cartonaș scrie LUCA?",
+   "LUCA",
+   [
+    "LUCIA",
+    "LUCIAN"
+   ],
+   "LUCA are 4 litere.",
+   "👦"
+  ],
+  [
+   "Sub 🐟 scrie LUP. E bine?",
+   "nu",
+   [
+    "da"
+   ],
+   "Sub pește scrie PEȘTE.",
+   "🐟"
+  ],
+  [
+   "Sub 🐺 scrie LUP. E bine?",
+   "da",
+   [
+    "nu"
+   ],
+   "LUP se potrivește cu lupul.",
+   "🐺"
+  ],
+  [
+   "Sub ☀️ scrie LUNĂ. E bine?",
+   "nu",
+   [
+    "da"
+   ],
+   "Sub soare scrie SOARE.",
+   "☀️"
+  ],
+  [
+   "Sub 🥛 scrie LAPTE. E bine?",
+   "da",
+   [
+    "nu"
+   ],
+   "LAPTE se potrivește cu laptele.",
+   "🥛"
+  ],
+  [
+   "Sub 🐟 scrie LUP. Ce trebuia să scrie?",
+   "PEȘTE",
+   [
+    "PIX",
+    "PAT"
+   ],
+   "Peștele are eticheta PEȘTE.",
+   "🐟"
+  ],
+  [
+   "Sub 🚪 scrie SCAUN. Ce trebuia să scrie?",
+   "UȘĂ",
+   [
+    "URS",
+    "UNU"
+   ],
+   "Ușa are eticheta UȘĂ.",
+   "🚪"
+  ],
+  [
+   "Sub 🌳 scrie POM. Sub 🌸 ce scrie?",
+   "FLOARE",
+   [
+    "POM",
+    "FRUNZĂ"
+   ],
+   "Floarea are eticheta FLOARE.",
+   "🌸"
+  ],
+  [
+   "Care cuvânt are o singură silabă?",
+   "pom",
+   [
+    "minge",
+    "casă"
+   ],
+   "Pom: o singură bătaie din palme.",
+   "👏"
+  ],
+  [
+   "Care cuvânt are o singură silabă?",
+   "nas",
+   [
+    "lapte",
+    "ușă"
+   ],
+   "Nas: o singură bătaie din palme.",
+   "👏"
+  ],
+  [
+   "Care cuvânt are o singură silabă?",
+   "tren",
+   [
+    "soare",
+    "carte"
+   ],
+   "Tren: o singură bătaie din palme.",
+   "👏"
+  ],
+  [
+   "Care cuvânt are două silabe?",
+   "minge",
+   [
+    "pom",
+    "nas"
+   ],
+   "Min-ge: două bătăi din palme.",
+   "👏"
+  ],
+  [
+   "Care cuvânt are două silabe?",
+   "carte",
+   [
+    "urs",
+    "cal"
+   ],
+   "Car-te: două bătăi din palme.",
+   "👏"
+  ],
+  [
+   "Care cuvânt are două silabe?",
+   "lună",
+   [
+    "lup",
+    "tort"
+   ],
+   "Lu-nă: două bătăi din palme.",
+   "👏"
+  ],
+  [
+   "Ce etichetă NU punem în clasă?",
+   "TREN",
+   [
+    "UȘĂ",
+    "TABLĂ"
+   ],
+   "În clasă nu avem tren.",
+   "🏫"
+  ],
+  [
+   "Ce etichetă NU punem în clasă?",
+   "PAT",
+   [
+    "BANCĂ",
+    "SCAUN"
+   ],
+   "Patul e acasă, nu în clasă.",
+   "🏫"
+  ],
+  [
+   "Ce etichetă NU punem în bucătărie?",
+   "TABLĂ",
+   [
+    "FRIGIDER",
+    "MASĂ"
+   ],
+   "Tabla e în clasă.",
+   "🍳"
+  ],
+  [
+   "Cu ce literă se termină eticheta NAS?",
+   "S",
+   [
+    "N",
+    "A"
+   ],
+   "N-A-S: ultima literă e S.",
+   "👃"
+  ],
+  [
+   "Cu ce literă se termină eticheta POM?",
+   "M",
+   [
+    "P",
+    "O"
+   ],
+   "P-O-M: ultima literă e M.",
+   "🌳"
+  ],
+  [
+   "Cu ce literă se termină eticheta OU?",
+   "U",
+   [
+    "O",
+    "A"
+   ],
+   "O-U: ultima literă e U.",
+   "🥚"
+  ],
+  [
+   "Cu ce literă se termină numele ANA?",
+   "A",
+   [
+    "N",
+    "O"
+   ],
+   "A-N-A: începe și se termină cu A.",
+   "👧"
+  ],
+  [
+   "Cu ce literă se termină numele RADU?",
+   "U",
+   [
+    "R",
+    "D"
+   ],
+   "R-A-D-U: ultima literă e U.",
+   "👦"
+  ],
+  [
+   "Te cheamă Mara. Ce etichetă începe ca numele tău?",
+   "MĂR",
+   [
+    "NAS",
+    "POM"
+   ],
+   "MARA și MĂR încep cu M.",
+   "🍎"
+  ],
+  [
+   "Te cheamă Paul. Ce etichetă începe ca numele tău?",
+   "PAT",
+   [
+    "CAL",
+    "URS"
+   ],
+   "PAUL și PAT încep cu P.",
+   "🛏️"
+  ],
+  [
+   "Te cheamă Luca. Ce etichetă începe ca numele tău?",
+   "LUNĂ",
+   [
+    "NOR",
+    "OU"
+   ],
+   "LUCA și LUNĂ încep cu L.",
+   "🌙"
+  ],
+  [
+   "Te cheamă Ana. Ce etichetă începe ca numele tău?",
+   "APĂ",
+   [
+    "OU",
+    "URS"
+   ],
+   "ANA și APĂ încep cu A.",
+   "💧"
+  ],
+  [
+   "Te cheamă Tudor. Ce etichetă începe ca numele tău?",
+   "TORT",
+   [
+    "PAT",
+    "RAC"
+   ],
+   "TUDOR și TORT încep cu T.",
+   "🎂"
+  ],
+  [
+   "Te cheamă Sara. Ce etichetă începe ca numele tău?",
+   "SOARE",
+   [
+    "ZAR",
+    "CEAS"
+   ],
+   "SARA și SOARE încep cu S.",
+   "☀️"
+  ],
+  [
+   "ANA are 3 litere, IOANA are 5. Câte litere în plus are IOANA?",
+   "2",
+   [
+    "3",
+    "5"
+   ],
+   "5 − 3 = 2.",
+   "👧"
+  ],
+  [
+   "Ce nume e mai scurt: RADU sau DAN?",
+   "DAN",
+   [
+    "RADU",
+    "la fel"
+   ],
+   "DAN are 3 litere, RADU are 4.",
+   "👦"
+  ],
+  [
+   "Ce nume e mai lung: IOANA sau MARA?",
+   "IOANA",
+   [
+    "MARA",
+    "la fel"
+   ],
+   "IOANA are 5 litere, MARA are 4.",
+   "👧"
+  ],
+  [
+   "Ce nume au la fel de multe litere: ANA și…?",
+   "DAN",
+   [
+    "RADU",
+    "IOANA"
+   ],
+   "ANA și DAN au câte 3 litere.",
+   "🧒"
+  ],
+  [
+   "Ce etichetă e potrivită pentru 🍞?",
+   "PÂINE",
+   [
+    "PEȘTE",
+    "PATINE"
+   ],
+   "Pâinea are eticheta PÂINE.",
+   "🍞"
+  ],
+  [
+   "Ce etichetă e potrivită pentru 🦴?",
+   "OS",
+   [
+    "OU",
+    "OI"
+   ],
+   "Osul are eticheta OS.",
+   "🦴"
+  ],
+  [
+   "Ce etichetă e potrivită pentru 💧?",
+   "APĂ",
+   [
+    "ARC",
+    "ANA"
+   ],
+   "Apa are eticheta APĂ.",
+   "💧"
+  ],
+  [
+   "Ce etichetă e potrivită pentru ⏰?",
+   "CEAS",
+   [
+    "CAL",
+    "CASĂ"
+   ],
+   "Ceasul are eticheta CEAS.",
+   "⏰"
+  ],
+  [
+   "Ce etichetă e potrivită pentru 🎲?",
+   "ZAR",
+   [
+    "ZID",
+    "ZEBRĂ"
+   ],
+   "Zarul are eticheta ZAR.",
+   "🎲"
+  ],
+  [
+   "Ce etichetă e potrivită pentru 🖊️?",
+   "PIX",
+   [
+    "PAT",
+    "POM"
+   ],
+   "Pixul are eticheta PIX.",
+   "🖊️"
+  ],
+  [
+   "ANA scris invers e tot ANA?",
+   "da",
+   [
+    "nu"
+   ],
+   "A-N-A citit de la coadă e tot ANA.",
+   "🔄"
+  ],
+  [
+   "Eticheta MĂR are 3 litere. Ce literă e la mijloc?",
+   "Ă",
+   [
+    "M",
+    "R"
+   ],
+   "M-Ă-R: la mijloc e Ă.",
+   "🍎"
+  ],
+  [
+   "Eticheta NOR are 3 litere. Ce literă e la mijloc?",
+   "O",
+   [
+    "N",
+    "R"
+   ],
+   "N-O-R: la mijloc e O.",
+   "☁️"
+  ],
+  [
+   "Ce două etichete încep la fel?",
+   "CAL și CASĂ",
+   [
+    "CAL și PAT",
+    "NAS și OU"
+   ],
+   "CAL și CASĂ încep cu C.",
+   "🐴🏠"
+  ],
+  [
+   "Ce două etichete încep la fel?",
+   "POM și PAT",
+   [
+    "POM și TORT",
+    "LUP și OU"
+   ],
+   "POM și PAT încep cu P.",
+   "🌳🛏️"
+  ],
+  [
+   "Ce două etichete încep la fel?",
+   "LUP și LUNĂ",
+   [
+    "LUP și NOR",
+    "MĂR și OS"
+   ],
+   "LUP și LUNĂ încep cu L.",
+   "🐺🌙"
+  ],
+  [
+   "Pe dulăpior scrie MATEI. Al cui e dulăpiorul?",
+   "al lui Matei",
+   [
+    "al lui Mihai",
+    "al Mariei"
+   ],
+   "Pe dulăpior e numele copilului.",
+   "👦"
+  ],
+  [
+   "Pe caiet scrie IRINA. Al cui e caietul?",
+   "al Irinei",
+   [
+    "al Ioanei",
+    "al Elenei"
+   ],
+   "Pe caiet e numele copilului.",
+   "📒"
+  ],
+  [
+   "Eticheta are 2 litere și e sub 🥚. Ce scrie?",
+   "OU",
+   [
+    "OS",
+    "OI"
+   ],
+   "Oul are eticheta OU.",
+   "🥚"
+  ],
+  [
+   "Eticheta are 4 litere și e sub 🏠. Ce scrie?",
+   "CASĂ",
+   [
+    "CAL",
+    "CARTE"
+   ],
+   "C-A-S-Ă: patru litere.",
+   "🏠"
+  ],
+  [
+   "Eticheta are 3 litere și e sub 🐻. Ce scrie?",
+   "URS",
+   [
+    "UȘĂ",
+    "UNU"
+   ],
+   "U-R-S: trei litere.",
+   "🐻"
+  ]
+ ]
+}

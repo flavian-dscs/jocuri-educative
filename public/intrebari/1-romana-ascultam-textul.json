@@ -1,0 +1,1803 @@
+{
+ "id": "1-romana-ascultam-textul",
+ "titlu": "Ascultăm un text: personaje, întâmplări, adevărat sau fals",
+ "clasa": 1,
+ "materie": "romana",
+ "usor": [
+  [
+   "Cum se numește povestea de la lecție?",
+   "Umbrela galbenă",
+   [
+    "Pisoiul fricos din pădure",
+    "Ploaia de vară",
+    "Curcubeul roșu"
+   ],
+   "Titlul este „Umbrela galbenă”.",
+   "☂️"
+  ],
+  [
+   "Cine a găsit umbrela?",
+   "pisoiul Mustăcel",
+   [
+    "cățelul cel mic, Bubu",
+    "rățușca Lili",
+    "Bipo"
+   ],
+   "Mustăcel a găsit umbrela.",
+   "🐱"
+  ],
+  [
+   "Ce culoare avea umbrela?",
+   "galbenă",
+   [
+    "roșie",
+    "albastră",
+    "verde"
+   ],
+   "Umbrela era galbenă.",
+   "💛"
+  ],
+  [
+   "Unde a găsit Mustăcel umbrela?",
+   "în curte",
+   [
+    "în pădure",
+    "la școală",
+    "în magazin"
+   ],
+   "A găsit-o în curte.",
+   "🏡"
+  ],
+  [
+   "Ce a apărut pe cer la sfârșit?",
+   "un curcubeu",
+   [
+    "luna",
+    "un avion",
+    "un nor negru"
+   ],
+   "După ploaie a apărut curcubeul.",
+   "🌈"
+  ],
+  [
+   "Câte personaje are povestea?",
+   "trei",
+   [
+    "două",
+    "patru",
+    "cinci"
+   ],
+   "Mustăcel, Bubu și Lili.",
+   "3️⃣"
+  ],
+  [
+   "Ce animal este Mustăcel?",
+   "pisoi",
+   [
+    "cățel",
+    "rățușcă",
+    "iepuraș"
+   ],
+   "Mustăcel este un pisoi.",
+   "🐱"
+  ],
+  [
+   "Ce animal este Bubu?",
+   "cățel",
+   [
+    "pisoi",
+    "rățușcă",
+    "arici"
+   ],
+   "Bubu este un cățel.",
+   "🐶"
+  ],
+  [
+   "Ce animal este Lili?",
+   "rățușcă",
+   [
+    "pisică",
+    "găină",
+    "vrabie"
+   ],
+   "Lili este o rățușcă.",
+   "🦆"
+  ],
+  [
+   "Cui îi place ploaia?",
+   "rățuștei Lili",
+   [
+    "pisoiului Mustăcel",
+    "cățelului Bubu",
+    "nimănui"
+   ],
+   "Lili a spus: „Mie îmi place ploaia!”.",
+   "🦆"
+  ],
+  [
+   "În ce anotimp se petrece povestea?",
+   "toamna",
+   [
+    "iarna",
+    "vara",
+    "primăvara"
+   ],
+   "Era o dimineață de toamnă.",
+   "🍂"
+  ],
+  [
+   "În ce parte a zilei începe povestea?",
+   "dimineața",
+   [
+    "seara",
+    "noaptea",
+    "la prânz"
+   ],
+   "„Într-o dimineață de toamnă...”.",
+   "🌅"
+  ],
+  [
+   "Ce vreme a fost în poveste?",
+   "a plouat",
+   [
+    "a nins",
+    "a fost caniculă",
+    "a bătut grindina"
+   ],
+   "A început să plouă.",
+   "🌧️"
+  ],
+  [
+   "Cine sunt personajele unei povești?",
+   "cei care iau parte la întâmplări",
+   [
+    "titlul poveștii",
+    "locul poveștii",
+    "anotimpul"
+   ],
+   "Personajele sunt cei care iau parte.",
+   "👥"
+  ],
+  [
+   "Ce întrebare pui ca să afli personajele?",
+   "Cine?",
+   [
+    "Unde?",
+    "Când?",
+    "Cât?"
+   ],
+   "„Cine?” întreabă despre personaje.",
+   "❓"
+  ],
+  [
+   "Ce întrebare pui ca să afli locul?",
+   "Unde?",
+   [
+    "Cine?",
+    "Când?",
+    "Cum?"
+   ],
+   "„Unde?” întreabă despre loc.",
+   "📍"
+  ],
+  [
+   "Ce întrebare pui ca să afli timpul?",
+   "Când?",
+   [
+    "Unde?",
+    "Cine?",
+    "Ce?"
+   ],
+   "„Când?” întreabă despre timp.",
+   "⏰"
+  ],
+  [
+   "Ce întrebare pui ca să afli motivul?",
+   "De ce?",
+   [
+    "Cine?",
+    "Unde?",
+    "Când?"
+   ],
+   "„De ce?” întreabă despre motiv.",
+   "🤔"
+  ],
+  [
+   "Umbrela era roșie.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Umbrela era galbenă.",
+   "❌"
+  ],
+  [
+   "Rățușcăi Lili îi place ploaia.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Lili a spus că îi place ploaia.",
+   "✅"
+  ],
+  [
+   "Bubu este un cățel.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Bubu este un cățel.",
+   "🐶"
+  ],
+  [
+   "Povestea se petrece iarna.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Se petrece toamna.",
+   "❌"
+  ],
+  [
+   "La sfârșit a apărut un curcubeu.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "După ploaie a apărut curcubeul.",
+   "🌈"
+  ],
+  [
+   "Cine a venit sub umbrelă când a început ploaia?",
+   "Bubu și Lili",
+   [
+    "doar Bipo",
+    "o vulpe și un urs",
+    "nimeni"
+   ],
+   "Bubu și Lili au venit sub umbrelă.",
+   "☂️"
+  ],
+  [
+   "Ce faci când asculți o poveste?",
+   "sunt atent și îmi închipui povestea ca pe un film",
+   [
+    "vorbesc cu colegul",
+    "mă joc",
+    "mă uit pe geam"
+   ],
+   "Ne închipuim povestea în minte.",
+   "🎬"
+  ],
+  [
+   "Ascultă: „Ana are o minge roșie.” Ce culoare are mingea?",
+   "roșie",
+   [
+    "albastră",
+    "verde",
+    "galbenă"
+   ],
+   "Textul spune „minge roșie”.",
+   "🔴"
+  ],
+  [
+   "Ascultă: „Dan merge la bunici.” Cine merge la bunici?",
+   "Dan",
+   [
+    "Ana",
+    "bunicii",
+    "mama"
+   ],
+   "Dan merge la bunici.",
+   "👦"
+  ],
+  [
+   "Ascultă: „Pisica doarme pe covor.” Unde doarme pisica?",
+   "pe covor",
+   [
+    "pe pat",
+    "în curte",
+    "pe masă"
+   ],
+   "Pisica doarme pe covor.",
+   "🐈"
+  ],
+  [
+   "Ascultă: „Duminică mergem la mare.” Când mergem la mare?",
+   "duminică",
+   [
+    "luni",
+    "sâmbătă",
+    "mâine"
+   ],
+   "Textul spune „duminică”.",
+   "📅"
+  ],
+  [
+   "Ascultă: „Mara mănâncă un măr.” Ce mănâncă Mara?",
+   "un măr",
+   [
+    "o pară",
+    "o banană",
+    "o prună"
+   ],
+   "Mara mănâncă un măr.",
+   "🍎"
+  ],
+  [
+   "Ascultă: „Câinele latră la poștaș.” La cine latră câinele?",
+   "la poștaș",
+   [
+    "la pisică",
+    "la vecin",
+    "la mașină"
+   ],
+   "Câinele latră la poștaș.",
+   "📮"
+  ],
+  [
+   "Ascultă: „Ioana citește o carte în parc.” Unde citește Ioana?",
+   "în parc",
+   [
+    "acasă",
+    "la școală",
+    "în tren"
+   ],
+   "Ioana citește în parc.",
+   "🌳"
+  ],
+  [
+   "Ascultă: „Seara, bunicul spune o poveste.” Cine spune povestea?",
+   "bunicul",
+   [
+    "bunica",
+    "mama",
+    "tata"
+   ],
+   "Bunicul spune povestea.",
+   "👴"
+  ],
+  [
+   "Ascultă: „Toma plânge, pentru că a căzut.” De ce plânge Toma?",
+   "pentru că a căzut",
+   [
+    "pentru că i-e foame",
+    "pentru că e obosit",
+    "pentru că plouă"
+   ],
+   "Motivul: a căzut.",
+   "😢"
+  ],
+  [
+   "Ascultă: „Ariciul are trei pui.” Câți pui are ariciul?",
+   "trei",
+   [
+    "doi",
+    "patru",
+    "unul"
+   ],
+   "Ariciul are trei pui.",
+   "🦔"
+  ],
+  [
+   "Ascultă: „Vlad se joacă cu trenulețul.” Cu ce se joacă Vlad?",
+   "cu trenulețul",
+   [
+    "cu mingea",
+    "cu păpușa",
+    "cu zmeul"
+   ],
+   "Vlad se joacă cu trenulețul.",
+   "🚂"
+  ],
+  [
+   "Ascultă: „Iarna, Mihai face un om de zăpadă.” Ce face Mihai?",
+   "un om de zăpadă",
+   [
+    "un castel de nisip",
+    "un zmeu",
+    "o prăjitură"
+   ],
+   "Mihai face un om de zăpadă.",
+   "⛄"
+  ],
+  [
+   "Ascultă: „Fluturele stă pe o floare.” Pe ce stă fluturele?",
+   "pe o floare",
+   [
+    "pe o frunză",
+    "pe o piatră",
+    "pe un gard"
+   ],
+   "Fluturele stă pe o floare.",
+   "🦋"
+  ],
+  [
+   "Ascultă: „Sara poartă o rochie albastră.” Ce poartă Sara?",
+   "o rochie albastră",
+   [
+    "o fustă roșie cu buline",
+    "o geacă verde",
+    "o rochie galbenă"
+   ],
+   "Textul spune „rochie albastră”.",
+   "👗"
+  ],
+  [
+   "Ascultă: „Bunica a făcut clătite.” Ce a făcut bunica?",
+   "clătite",
+   [
+    "plăcinte",
+    "supă",
+    "cozonac"
+   ],
+   "Bunica a făcut clătite.",
+   "🥞"
+  ],
+  [
+   "Cine a stat sub umbrelă, deși îi plăcea ploaia?",
+   "Lili",
+   [
+    "Mustăcel",
+    "Bubu",
+    "Bipo"
+   ],
+   "Lili a rămas cu prietenii.",
+   "🦆"
+  ],
+  [
+   "De ce a rămas Lili sub umbrelă?",
+   "ca să nu fie singuri prietenii ei",
+   [
+    "pentru că îi era frică de ploaie",
+    "pentru că îi era frig",
+    "pentru că dormea"
+   ],
+   "A rămas cu ei din prietenie.",
+   "💛"
+  ],
+  [
+   "Ce s-a întâmplat după ce s-a oprit ploaia?",
+   "a apărut un curcubeu",
+   [
+    "a nins cu fulgi mari și albi",
+    "s-a făcut noapte",
+    "a venit vulpea"
+   ],
+   "După ploaie, curcubeul.",
+   "🌈"
+  ],
+  [
+   "Ce s-a întâmplat la începutul poveștii?",
+   "Mustăcel a găsit o umbrelă",
+   [
+    "a apărut curcubeul pe cerul senin",
+    "a venit Lili",
+    "s-a oprit ploaia"
+   ],
+   "Povestea începe cu umbrela găsită.",
+   "1️⃣"
+  ],
+  [
+   "Ce ne învață povestea?",
+   "prietenii stau împreună la bine și la greu",
+   [
+    "ploaia e rea și ne strică ziua de joacă",
+    "umbrelele sunt galbene",
+    "rațele nu iubesc ploaia"
+   ],
+   "Prietenii stau împreună.",
+   "🤝"
+  ],
+  [
+   "Mustăcel este un cățel.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Mustăcel este un pisoi.",
+   "❌"
+  ],
+  [
+   "Ascultă: „Gâsca are cinci boboci.” Câți boboci are gâsca?",
+   "cinci",
+   [
+    "trei",
+    "patru",
+    "șase"
+   ],
+   "Gâsca are cinci boboci.",
+   "🪿"
+  ],
+  [
+   "Ascultă: „Radu a uitat caietul acasă.” Ce a uitat Radu?",
+   "caietul",
+   [
+    "penarul",
+    "ghiozdanul",
+    "cartea"
+   ],
+   "Radu a uitat caietul.",
+   "📒"
+  ],
+  [
+   "Ascultă: „Copiii cântă la serbare.” Unde cântă copiii?",
+   "la serbare",
+   [
+    "în parc",
+    "în autobuz",
+    "acasă"
+   ],
+   "Copiii cântă la serbare.",
+   "🎤"
+  ],
+  [
+   "Ascultă: „Veverița strânge alune.” Ce strânge veverița?",
+   "alune",
+   [
+    "mere",
+    "frunze",
+    "ghinde de stejar"
+   ],
+   "Veverița strânge alune.",
+   "🐿️"
+  ],
+  [
+   "Ascultă: „Elena merge la școală cu autobuzul.” Cu ce merge Elena la școală?",
+   "cu autobuzul",
+   [
+    "pe jos",
+    "cu bicicleta",
+    "cu trenul"
+   ],
+   "Elena merge cu autobuzul.",
+   "🚌"
+  ],
+  [
+   "Ascultă: „Mama udă florile seara.” Când udă mama florile?",
+   "seara",
+   [
+    "dimineața",
+    "la prânz",
+    "noaptea"
+   ],
+   "Mama udă florile seara.",
+   "🌷"
+  ],
+  [
+   "Ascultă: „Cocoșul cântă dimineața.” Când cântă cocoșul?",
+   "dimineața",
+   [
+    "seara",
+    "noaptea",
+    "la prânz"
+   ],
+   "Cocoșul cântă dimineața.",
+   "🐓"
+  ],
+  [
+   "Ascultă: „Paul are un ghiozdan verde.” Ce culoare are ghiozdanul?",
+   "verde",
+   [
+    "roșu",
+    "galben",
+    "albastru"
+   ],
+   "Ghiozdanul e verde.",
+   "🎒"
+  ],
+  [
+   "Ce întrebare pui ca să afli ce s-a întâmplat?",
+   "Ce s-a întâmplat?",
+   [
+    "Cine?",
+    "Unde?",
+    "Când?"
+   ],
+   "„Ce?” întreabă despre întâmplare.",
+   "❓"
+  ]
+ ],
+ "normal": [
+  [
+   "Ascultă: „Ana și Dan au plantat un brad în curtea școlii.” Cine a plantat bradul?",
+   "Ana și Dan",
+   [
+    "doar Ana",
+    "doar Dan",
+    "doamna învățătoare"
+   ],
+   "Amândoi au plantat bradul.",
+   "🌲"
+  ],
+  [
+   "Ascultă: „Ana și Dan au plantat un brad în curtea școlii.” Unde au plantat bradul?",
+   "în curtea școlii",
+   [
+    "în parc",
+    "în pădure",
+    "acasă"
+   ],
+   "Textul spune „în curtea școlii”.",
+   "🏫"
+  ],
+  [
+   "Ascultă: „Sâmbătă, Ilinca a fost la circ cu tatăl ei.” Cu cine a fost Ilinca?",
+   "cu tatăl ei",
+   [
+    "cu mama ei, Ilinca",
+    "cu bunica",
+    "cu colegii"
+   ],
+   "A fost cu tatăl ei.",
+   "🎪"
+  ],
+  [
+   "Ascultă: „Sâmbătă, Ilinca a fost la circ cu tatăl ei.” Când a fost Ilinca la circ?",
+   "sâmbătă",
+   [
+    "duminică",
+    "vineri",
+    "ieri"
+   ],
+   "Textul spune „sâmbătă”.",
+   "📅"
+  ],
+  [
+   "Ascultă: „Matei a alergat repede, ca să prindă autobuzul.” De ce a alergat Matei?",
+   "ca să prindă autobuzul",
+   [
+    "ca să câștige o cursă",
+    "pentru că ploua",
+    "pentru că îl fugărea un câine"
+   ],
+   "Motivul e autobuzul.",
+   "🚌"
+  ],
+  [
+   "Ascultă: „Cățelul a ascuns osul sub tufiș.” Ce a ascuns cățelul?",
+   "osul",
+   [
+    "mingea",
+    "papucul",
+    "jucăria"
+   ],
+   "A ascuns osul.",
+   "🦴"
+  ],
+  [
+   "Ascultă: „Cățelul a ascuns osul sub tufiș.” Unde a ascuns cățelul osul?",
+   "sub tufiș",
+   [
+    "în cușcă",
+    "sub pat",
+    "în grădina vecinului"
+   ],
+   "Sub tufiș.",
+   "🌿"
+  ],
+  [
+   "Ascultă: „Bunica tricotează încet un fular roșu.” Cum tricotează bunica?",
+   "încet",
+   [
+    "repede",
+    "supărată",
+    "în grabă"
+   ],
+   "Textul spune „încet”.",
+   "🧶"
+  ],
+  [
+   "Ascultă: „Toma a mâncat toate bomboanele și l-a durut burta.” Ce a pățit Toma?",
+   "l-a durut burta",
+   [
+    "l-a durut capul",
+    "a căzut",
+    "a adormit"
+   ],
+   "L-a durut burta.",
+   "🍬"
+  ],
+  [
+   "Ascultă: „Toma a mâncat toate bomboanele și l-a durut burta.” De ce l-a durut burta?",
+   "pentru că a mâncat toate bomboanele",
+   [
+    "pentru că a alergat",
+    "pentru că a căzut",
+    "pentru că era frig"
+   ],
+   "Prea multe bomboane.",
+   "🤢"
+  ],
+  [
+   "Ordonează întâmplările din „Umbrela galbenă”: 1. curcubeul 2. umbrela găsită 3. ploaia",
+   "2, 3, 1",
+   [
+    "1, 2, 3",
+    "3, 2, 1",
+    "2, 1, 3"
+   ],
+   "Umbrela, ploaia, curcubeul.",
+   "🔢"
+  ],
+  [
+   "Ce s-a întâmplat după ce a început ploaia?",
+   "Bubu și Lili au venit sub umbrelă",
+   [
+    "a apărut curcubeul colorat pe cer",
+    "Mustăcel a găsit umbrela",
+    "au mers la școală"
+   ],
+   "Întâi ploaia, apoi prietenii sub umbrelă.",
+   "🌧️"
+  ],
+  [
+   "Ce s-a întâmplat înainte de ploaie?",
+   "Mustăcel a găsit umbrela",
+   [
+    "a apărut curcubeul",
+    "Lili a râs",
+    "Bubu a venit sub umbrelă"
+   ],
+   "Umbrela a fost găsită înainte de ploaie.",
+   "⬅️"
+  ],
+  [
+   "Care propoziție este adevărată despre poveste?",
+   "Lili a râs: „Mie îmi place ploaia!”",
+   [
+    "Bubu a găsit umbrela galbenă în curte.",
+    "Umbrela era albastră.",
+    "Povestea se petrece vara."
+   ],
+   "Lili a spus că îi place ploaia.",
+   "✅"
+  ],
+  [
+   "Care propoziție este falsă despre poveste?",
+   "Mustăcel a găsit umbrela în pădure.",
+   [
+    "Mustăcel a găsit umbrela galbenă în curte.",
+    "A apărut un curcubeu.",
+    "Bubu e un cățel."
+   ],
+   "A găsit-o în curte, nu în pădure.",
+   "❌"
+  ],
+  [
+   "Care propoziție este adevărată?",
+   "În poveste sunt un pisoi, un cățel și o rățușcă.",
+   [
+    "În poveste sunt doi pisoi.",
+    "În poveste e o vulpe.",
+    "În poveste e un urs."
+   ],
+   "Acestea sunt cele trei personaje.",
+   "✅"
+  ],
+  [
+   "Ce întrebare are răspunsul „în curte”?",
+   "Unde a găsit Mustăcel umbrela?",
+   [
+    "Cine a găsit umbrela cea galbenă?",
+    "Ce culoare avea umbrela?",
+    "Când a plouat?"
+   ],
+   "„Unde?” – în curte.",
+   "📍"
+  ],
+  [
+   "Ce întrebare are răspunsul „toamna”?",
+   "Când se petrece povestea?",
+   [
+    "Unde se petrece povestea?",
+    "Cine e Lili?",
+    "Ce a apărut pe cer?"
+   ],
+   "„Când?” – toamna.",
+   "🍂"
+  ],
+  [
+   "Ce întrebare are răspunsul „pisoiul Mustăcel”?",
+   "Cine a găsit umbrela?",
+   [
+    "Unde era umbrela galbenă?",
+    "Ce a apărut pe cer?",
+    "Cui îi place ploaia?"
+   ],
+   "„Cine?” – Mustăcel.",
+   "🐱"
+  ],
+  [
+   "Ce întrebare are răspunsul „ca să nu fie singuri”?",
+   "De ce a rămas Lili sub umbrelă?",
+   [
+    "Cine a găsit umbrela galbenă în curte?",
+    "Unde era umbrela?",
+    "Ce culoare avea umbrela?"
+   ],
+   "„De ce?” – motivul.",
+   "💛"
+  ],
+  [
+   "Ce întrebare are răspunsul „galbenă”?",
+   "Ce culoare avea umbrela?",
+   [
+    "Unde era umbrela?",
+    "Cine avea umbrela?",
+    "Când a plouat?"
+   ],
+   "Culoarea umbrelei.",
+   "💛"
+  ],
+  [
+   "Mustăcel a găsit umbrela într-o seară de vară.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Era o dimineață de toamnă.",
+   "❌"
+  ],
+  [
+   "Bubu și Lili au venit sub umbrelă când a început ploaia.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Așa spune povestea.",
+   "✅"
+  ],
+  [
+   "Lili a plecat singură prin ploaie.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Lili a rămas cu prietenii.",
+   "❌"
+  ],
+  [
+   "Ascultă: „Ursul s-a trezit primăvara și a ieșit flămând din bârlog.” Când s-a trezit ursul?",
+   "primăvara",
+   [
+    "iarna",
+    "toamna",
+    "vara"
+   ],
+   "Textul spune „primăvara”.",
+   "🐻"
+  ],
+  [
+   "Ascultă: „Ursul s-a trezit primăvara și a ieșit flămând din bârlog.” Cum era ursul?",
+   "flămând",
+   [
+    "sătul",
+    "vesel",
+    "somnoros"
+   ],
+   "Ursul era flămând.",
+   "🍯"
+  ],
+  [
+   "Ascultă: „Andrei a găsit un portofel și l-a dus la poliție.” Ce a făcut Andrei cu portofelul?",
+   "l-a dus la poliție",
+   [
+    "l-a păstrat pentru el",
+    "l-a aruncat",
+    "l-a dat colegului"
+   ],
+   "L-a dus la poliție.",
+   "👮"
+  ],
+  [
+   "Ascultă: „Andrei a găsit un portofel și l-a dus la poliție.” Cum este Andrei?",
+   "cinstit",
+   [
+    "lacom",
+    "leneș",
+    "fricos"
+   ],
+   "Cine dă înapoi ce găsește e cinstit.",
+   "🌟"
+  ],
+  [
+   "Ascultă: „Furnica a muncit toată vara, iar iarna a avut mâncare.” Când a muncit furnica?",
+   "vara",
+   [
+    "iarna",
+    "toamna",
+    "noaptea"
+   ],
+   "A muncit vara.",
+   "🐜"
+  ],
+  [
+   "Ascultă: „Furnica a muncit toată vara, iar iarna a avut mâncare.” De ce a avut mâncare iarna?",
+   "pentru că a muncit vara",
+   [
+    "pentru că a cumpărat mâncare",
+    "pentru că a furat",
+    "pentru că a dormit"
+   ],
+   "Munca din vară a ajutat-o.",
+   "🐜"
+  ],
+  [
+   "Ascultă: „Pe drum, Ema a văzut un pui de pisică care mieuna.” Ce a văzut Ema?",
+   "un pui de pisică",
+   [
+    "un cățel",
+    "o pasăre",
+    "un iepure"
+   ],
+   "A văzut un pui de pisică.",
+   "🐱"
+  ],
+  [
+   "Ascultă: „Mihai s-a trezit târziu și a întârziat la școală.” De ce a întârziat Mihai?",
+   "s-a trezit târziu",
+   [
+    "a pierdut autobuzul",
+    "a plouat",
+    "a uitat ghiozdanul"
+   ],
+   "Motivul: s-a trezit târziu.",
+   "⏰"
+  ],
+  [
+   "Ascultă: „Vulpea a sărit gardul și a intrat în coteț.” Pe unde a intrat vulpea?",
+   "a sărit gardul",
+   [
+    "a intrat pe poartă",
+    "a săpat un tunel",
+    "a zburat"
+   ],
+   "A sărit gardul.",
+   "🦊"
+  ],
+  [
+   "Ascultă: „Clopoțelul a sunat și copiii au ieșit în curte.” Ce s-a întâmplat după ce a sunat clopoțelul?",
+   "copiii au ieșit în curte",
+   [
+    "copiii au intrat în clasă",
+    "a început ora",
+    "a venit doamna"
+   ],
+   "Întâi clopoțelul, apoi ieșirea.",
+   "🔔"
+  ],
+  [
+   "Ascultă: „Luni, clasa I merge la teatru, iar marți la muzeu.” Unde merge clasa marți?",
+   "la muzeu",
+   [
+    "la teatru",
+    "la circ",
+    "la parc"
+   ],
+   "Marți – muzeu.",
+   "🏛️"
+  ],
+  [
+   "Ascultă: „Luni, clasa I merge la teatru, iar marți la muzeu.” Când merge clasa la teatru?",
+   "luni",
+   [
+    "marți",
+    "miercuri",
+    "duminică"
+   ],
+   "Luni – teatru.",
+   "🎭"
+  ],
+  [
+   "Ascultă: „Pisica albă și pisica neagră beau lapte.” Câte pisici beau lapte?",
+   "două",
+   [
+    "una",
+    "trei",
+    "patru"
+   ],
+   "O pisică albă și una neagră.",
+   "🐈"
+  ],
+  [
+   "Ascultă: „Tata a reparat bicicleta cu o cheie.” Cu ce a reparat tata bicicleta?",
+   "cu o cheie",
+   [
+    "cu un ciocan",
+    "cu lipici",
+    "cu o sfoară"
+   ],
+   "Cu o cheie.",
+   "🔧"
+  ],
+  [
+   "Ascultă: „Bunicul a cules mere, pere și prune.” Ce fruct NU a cules bunicul?",
+   "cireșe",
+   [
+    "mere",
+    "pere",
+    "prune"
+   ],
+   "Cireșele nu sunt în text.",
+   "🍒"
+  ],
+  [
+   "Ascultă: „În pădure trăiesc ursul, vulpea și lupul.” Ce animal NU e în text?",
+   "iepurele",
+   [
+    "ursul",
+    "vulpea",
+    "lupul"
+   ],
+   "Iepurele nu e pomenit.",
+   "🐇"
+  ],
+  [
+   "Ascultă: „Ploua, așa că Ana și-a luat umbrela.” De ce și-a luat Ana umbrela?",
+   "pentru că ploua",
+   [
+    "pentru că era soare",
+    "pentru că ningea",
+    "pentru că era frumoasă"
+   ],
+   "Motivul: ploua.",
+   "☔"
+  ],
+  [
+   "Ascultă: „Ploua, așa că Ana și-a luat umbrela.” Care propoziție e adevărată?",
+   "Ana și-a luat umbrela.",
+   [
+    "Ana și-a luat sania de iarnă.",
+    "Era soare.",
+    "Ana a stat acasă."
+   ],
+   "Textul spune că și-a luat umbrela.",
+   "✅"
+  ],
+  [
+   "Ascultă: „Radu are un frate mai mic, pe Vlad.” Care propoziție e falsă?",
+   "Vlad este mai mare decât Radu.",
+   [
+    "Radu are un frate.",
+    "Fratele lui Radu se numește Vlad.",
+    "Vlad e mai mic."
+   ],
+   "Vlad e mai mic, nu mai mare.",
+   "❌"
+  ],
+  [
+   "Ascultă: „Iedul cel mic s-a ascuns în horn.” Unde s-a ascuns iedul?",
+   "în horn",
+   [
+    "sub pat",
+    "în dulap",
+    "în pod"
+   ],
+   "S-a ascuns în horn.",
+   "🐐"
+  ],
+  [
+   "Ce înseamnă un enunț adevărat despre un text?",
+   "spune ce s-a întâmplat cu adevărat în text",
+   [
+    "spune ce ne dorim",
+    "spune ceva inventat de noi",
+    "e cel mai lung"
+   ],
+   "Adevărat = așa a fost în text.",
+   "✅"
+  ],
+  [
+   "Ce înseamnă un enunț fals despre un text?",
+   "spune ceva ce nu a fost în text",
+   [
+    "e scris frumos",
+    "e scurt",
+    "e la final"
+   ],
+   "Fals = nu a fost așa în text.",
+   "❌"
+  ],
+  [
+   "Câte personaje sunt aici? „Pisoiul și cățelul s-au jucat cu mingea.”",
+   "două",
+   [
+    "unul",
+    "trei",
+    "patru"
+   ],
+   "Pisoiul și cățelul.",
+   "2️⃣"
+  ],
+  [
+   "Câte personaje sunt aici? „Bunica, mama și Ana au făcut cozonac.”",
+   "trei",
+   [
+    "două",
+    "patru",
+    "unul"
+   ],
+   "Bunica, mama și Ana.",
+   "3️⃣"
+  ],
+  [
+   "Ascultă: „Gheorghe a pus semințe în pământ și le-a udat.” Ce a făcut Gheorghe după ce a pus semințele?",
+   "le-a udat",
+   [
+    "le-a mâncat",
+    "le-a aruncat",
+    "a plecat"
+   ],
+   "Întâi semințele, apoi apa.",
+   "🌱"
+  ],
+  [
+   "Ascultă: „Seara, Ioana s-a spălat pe dinți și s-a culcat.” Ce a făcut Ioana înainte să se culce?",
+   "s-a spălat pe dinți",
+   [
+    "a mâncat bomboane în pat",
+    "s-a jucat afară",
+    "a mers la școală"
+   ],
+   "Întâi dinții, apoi somnul.",
+   "🪥"
+  ],
+  [
+   "Ascultă: „Copiii au construit un castel de nisip la mare.” Unde au construit copiii castelul?",
+   "la mare",
+   [
+    "în parc",
+    "la munte",
+    "în curte"
+   ],
+   "La mare.",
+   "🏖️"
+  ],
+  [
+   "Ascultă: „Copiii au construit un castel de nisip la mare.” Din ce era castelul?",
+   "din nisip",
+   [
+    "din zăpadă",
+    "din lemn",
+    "din cuburi"
+   ],
+   "Castel de nisip.",
+   "🏰"
+  ],
+  [
+   "Ascultă: „Rățușca Lili înoată pe lac cu frații ei.” Unde înoată Lili?",
+   "pe lac",
+   [
+    "în mare",
+    "în cadă",
+    "în râu"
+   ],
+   "Lili înoată pe lac.",
+   "🦆"
+  ],
+  [
+   "Ascultă: „Ema a primit de ziua ei o păpușă și o carte.” Ce NU a primit Ema?",
+   "o minge",
+   [
+    "o păpușă",
+    "o carte",
+    "nimic, a primit tot"
+   ],
+   "Mingea nu e în text.",
+   "🎁"
+  ],
+  [
+   "Ascultă: „Afară ningea, iar Vlad s-a îmbrăcat gros.” De ce s-a îmbrăcat Vlad gros?",
+   "pentru că ningea",
+   [
+    "pentru că era vară",
+    "pentru că mergea la mare",
+    "pentru că ploua cald"
+   ],
+   "Motivul: ningea.",
+   "❄️"
+  ]
+ ],
+ "greu": [
+  [
+   "Ascultă: „Dimineața, Sara a hrănit găinile. La prânz a ajutat-o pe bunica. Seara a citit.” Ce a făcut Sara la prânz?",
+   "a ajutat-o pe bunica",
+   [
+    "a hrănit găinile",
+    "a citit",
+    "a dormit"
+   ],
+   "La prânz – a ajutat-o pe bunica.",
+   "🕛"
+  ],
+  [
+   "Ascultă: „Dimineața, Sara a hrănit găinile. La prânz a ajutat-o pe bunica. Seara a citit.” Ce a făcut Sara prima dată?",
+   "a hrănit găinile",
+   [
+    "a citit",
+    "a ajutat-o pe bunica",
+    "a mers la școală"
+   ],
+   "Dimineața, primul lucru.",
+   "🐔"
+  ],
+  [
+   "Ascultă: „Dimineața, Sara a hrănit găinile. La prânz a ajutat-o pe bunica. Seara a citit.” Care enunț e fals?",
+   "Sara a citit dimineața.",
+   [
+    "Sara a hrănit găinile.",
+    "Sara a ajutat-o pe bunica.",
+    "Sara a citit seara."
+   ],
+   "A citit seara, nu dimineața.",
+   "❌"
+  ],
+  [
+   "Ascultă: „Lupul a bătut la ușă și a spus că e mama. Iezii cei mari i-au deschis.” Cine a bătut la ușă?",
+   "lupul",
+   [
+    "capra",
+    "iedul cel mic",
+    "vulpea"
+   ],
+   "Lupul a bătut la ușă.",
+   "🐺"
+  ],
+  [
+   "Ascultă: „Lupul a bătut la ușă și a spus că e mama. Iezii cei mari i-au deschis.” Ce a spus lupul?",
+   "că e mama",
+   [
+    "că e un prieten",
+    "că e poștașul",
+    "că e vulpea"
+   ],
+   "Lupul a mințit că e mama.",
+   "🐺"
+  ],
+  [
+   "Ascultă: „Lupul a bătut la ușă și a spus că e mama. Iezii cei mari i-au deschis.” Cine i-a deschis lupului?",
+   "iezii cei mari",
+   [
+    "iedul cel mic",
+    "capra",
+    "nimeni"
+   ],
+   "Iezii cei mari au deschis ușa.",
+   "🚪"
+  ],
+  [
+   "Ascultă: „Dan a câștigat concursul, dar și-a ajutat colegul care căzuse.” Care enunț e adevărat?",
+   "Dan și-a ajutat colegul.",
+   [
+    "Dan a pierdut concursul.",
+    "Colegul l-a ajutat pe Dan.",
+    "Dan a căzut."
+   ],
+   "Dan a câștigat și a ajutat.",
+   "✅"
+  ],
+  [
+   "Ascultă: „Mia a vrut să deseneze, dar creioanele erau la Ilinca, așa că i le-a cerut.” De ce i-a cerut Mia creioanele?",
+   "voia să deseneze, iar creioanele erau la Ilinca",
+   [
+    "voia să le ia de la Ilinca pentru totdeauna, ca să fie ale ei",
+    "voia să le strice",
+    "voia să scrie o temă"
+   ],
+   "Motivul are două părți.",
+   "🖍️"
+  ],
+  [
+   "Ascultă: „Pisoiul s-a urcat în copac și nu mai putea coborî. Tata a adus o scară.” De ce a adus tata scara?",
+   "ca să coboare pisoiul din copac",
+   [
+    "ca să culeagă mere",
+    "ca să repare acoperișul",
+    "ca să se joace"
+   ],
+   "Pisoiul nu mai putea coborî.",
+   "🪜"
+  ],
+  [
+   "Ascultă: „Pisoiul s-a urcat în copac și nu mai putea coborî. Tata a adus o scară.” Ce problemă a avut pisoiul?",
+   "nu mai putea coborî din copac",
+   [
+    "era flămând și mieuna după mâncare",
+    "se rătăcise în pădure",
+    "căzuse în apă"
+   ],
+   "Era blocat în copac.",
+   "🐱"
+  ],
+  [
+   "Ascultă: „Ploua tare. Andrei a stat în casă și a construit un turn din cuburi.” Ce a făcut Andrei pentru că ploua?",
+   "a stat în casă",
+   [
+    "a mers la mare",
+    "a ieșit cu bicicleta",
+    "a făcut un om de zăpadă"
+   ],
+   "Ploaia l-a ținut în casă.",
+   "🏠"
+  ],
+  [
+   "Ascultă: „Ana a găsit un pui de vrabie căzut. L-a dus la mama, care a chemat un medic veterinar.” Cine a chemat medicul veterinar?",
+   "mama",
+   [
+    "Ana",
+    "vrabia",
+    "tata"
+   ],
+   "Mama l-a chemat.",
+   "🩺"
+  ],
+  [
+   "Ascultă: „Ana a găsit un pui de vrabie căzut. L-a dus la mama, care a chemat un medic veterinar.” Ce a făcut Ana după ce a găsit puiul?",
+   "l-a dus la mama",
+   [
+    "l-a lăsat acolo",
+    "a chemat veterinarul",
+    "l-a pus în cuib"
+   ],
+   "Întâi l-a dus la mama.",
+   "🐦"
+  ],
+  [
+   "Care întrebare se potrivește pentru răspunsul „pentru că era flămând”?",
+   "De ce a ieșit ursul din bârlog?",
+   [
+    "Când doarme ursul și unde stă el?",
+    "Unde stă ursul?",
+    "Cine e ursul?"
+   ],
+   "„De ce?” cere motivul.",
+   "🐻"
+  ],
+  [
+   "Care întrebare se potrivește pentru răspunsul „încet, pe vârfuri”?",
+   "Cum a intrat Ana în cameră?",
+   [
+    "Când a intrat Ana?",
+    "Unde a intrat Ana?",
+    "Cine a intrat?"
+   ],
+   "„Cum?” cere felul.",
+   "🦶"
+  ],
+  [
+   "Ascultă: „Toți copiii au venit la serbare, în afară de Matei, care era bolnav.” Care enunț e adevărat?",
+   "Matei nu a venit la serbare.",
+   [
+    "Toți copiii au venit, inclusiv Matei.",
+    "Matei a cântat la serbare.",
+    "Matei a fost cel mai vesel."
+   ],
+   "Matei a lipsit.",
+   "✅"
+  ],
+  [
+   "Ascultă: „Toți copiii au venit la serbare, în afară de Matei, care era bolnav.” De ce a lipsit Matei?",
+   "era bolnav",
+   [
+    "era în vacanță",
+    "a uitat",
+    "nu a vrut"
+   ],
+   "Matei era bolnav.",
+   "🤒"
+  ],
+  [
+   "Ascultă: „Pe masă erau trei mere. Dan a mâncat unul.” Câte mere au rămas?",
+   "două",
+   [
+    "trei",
+    "unul",
+    "patru"
+   ],
+   "3 mere minus unul = 2.",
+   "🍎"
+  ],
+  [
+   "Ascultă: „Pe creangă stăteau patru vrăbii. Una a zburat.” Câte vrăbii au rămas?",
+   "trei",
+   [
+    "patru",
+    "două",
+    "cinci"
+   ],
+   "4 vrăbii minus una = 3.",
+   "🐦"
+  ],
+  [
+   "Ascultă: „Bunica avea o rață. A mai cumpărat două.” Câte rațe are acum bunica?",
+   "trei",
+   [
+    "două",
+    "una",
+    "patru"
+   ],
+   "1 + 2 = 3.",
+   "🦆"
+  ],
+  [
+   "Dacă Lili nu ar fi rămas sub umbrelă, ce ar fi arătat?",
+   "că nu îi pasă de prietenii ei",
+   [
+    "că e un prieten bun",
+    "că îi e frică de ploaie",
+    "că umbrela e mică"
+   ],
+   "Rămânând, a arătat prietenie.",
+   "🤔"
+  ],
+  [
+   "Care întrebare NU are răspuns în povestea „Umbrela galbenă”?",
+   "Câți ani avea Mustăcel?",
+   [
+    "Cine a găsit umbrela?",
+    "Ce culoare avea umbrela?",
+    "Ce a apărut pe cer?"
+   ],
+   "Povestea nu spune vârsta lui.",
+   "❓"
+  ],
+  [
+   "Care întrebare are răspuns în povestea „Umbrela galbenă”?",
+   "Ce a apărut pe cer la sfârșit?",
+   [
+    "Ce a mâncat Bubu?",
+    "Unde locuiește Lili?",
+    "Câte umbrele avea Mustăcel acasă?"
+   ],
+   "Povestea spune: un curcubeu.",
+   "✅"
+  ],
+  [
+   "Care enunț despre „Umbrela galbenă” e fals?",
+   "Lui Bubu îi plăcea ploaia.",
+   [
+    "Lui Lili îi plăcea ploaia.",
+    "Umbrela era galbenă.",
+    "Mustăcel a găsit umbrela."
+   ],
+   "Doar despre Lili se spune că îi place ploaia.",
+   "❌"
+  ],
+  [
+   "Care enunț despre „Umbrela galbenă” e adevărat?",
+   "Lili nu avea nevoie de umbrelă, dar a stat cu prietenii.",
+   [
+    "Lili s-a speriat de ploaie și a fugit acasă, la mama ei.",
+    "Mustăcel a plecat singur.",
+    "Bubu a luat umbrela."
+   ],
+   "Lili a rămas din prietenie.",
+   "✅"
+  ],
+  [
+   "De ce nu avea Lili nevoie de umbrelă?",
+   "rățuștelor le place apa",
+   [
+    "avea altă umbrelă",
+    "era în casă",
+    "nu ploua la ea"
+   ],
+   "Rațele iubesc apa.",
+   "🦆"
+  ],
+  [
+   "Ascultă: „Radu a spart vaza și a spus imediat adevărul.” Ce trăsătură arată Radu?",
+   "sinceritate",
+   [
+    "lene",
+    "lăcomie",
+    "frică"
+   ],
+   "A spus adevărul.",
+   "🏺"
+  ],
+  [
+   "Ascultă: „Ina împarte sandvișul cu colega care nu avea mâncare.” Ce trăsătură arată Ina?",
+   "bunătate",
+   [
+    "lăcomie",
+    "neatenție",
+    "răutate"
+   ],
+   "A împărțit mâncarea.",
+   "🥪"
+  ],
+  [
+   "Ascultă: „Ilie a căzut de pe bicicletă, dar s-a ridicat și a încercat din nou.” Ce a făcut Ilie după ce a căzut?",
+   "a încercat din nou",
+   [
+    "a renunțat",
+    "a plâns toată ziua",
+    "a aruncat bicicleta"
+   ],
+   "S-a ridicat și a încercat iar.",
+   "🚲"
+  ],
+  [
+   "Ascultă: „Era iarnă. Copiii s-au dat cu sania pe deal, apoi au băut ceai cald la bunica.” Ce au făcut copiii la urmă?",
+   "au băut ceai cald",
+   [
+    "s-au dat cu sania",
+    "au făcut un om de zăpadă",
+    "au mers la școală"
+   ],
+   "Ceaiul a fost la final.",
+   "☕"
+  ],
+  [
+   "Ascultă: „Era iarnă. Copiii s-au dat cu sania pe deal, apoi au băut ceai cald la bunica.” Unde s-au dat cu sania?",
+   "pe deal",
+   [
+    "în curte",
+    "pe stradă",
+    "în parc"
+   ],
+   "Pe deal.",
+   "🛷"
+  ],
+  [
+   "Ascultă: „Era iarnă. Copiii s-au dat cu sania pe deal, apoi au băut ceai cald la bunica.” Care enunț e fals?",
+   "Copiii au mers la mare.",
+   [
+    "Era iarnă.",
+    "Copiii s-au dat cu sania.",
+    "Au băut ceai la bunica."
+   ],
+   "Marea nu e în text.",
+   "❌"
+  ],
+  [
+   "Ascultă: „Matei voia să meargă în parc, dar a început furtuna.” Ce crezi că a făcut Matei?",
+   "a rămas acasă",
+   [
+    "a mers la plajă",
+    "a plecat în parc fără grijă",
+    "a zburat zmeul"
+   ],
+   "Pe furtună rămânem acasă.",
+   "⛈️"
+  ],
+  [
+   "Ascultă: „Clopoțelul a sunat. Copiii și-au strâns cărțile.” Ce s-a întâmplat probabil?",
+   "s-a terminat ora",
+   [
+    "a început vacanța de vară",
+    "a venit Moș Crăciun",
+    "s-a făcut noapte"
+   ],
+   "Clopoțelul arată sfârșitul orei.",
+   "🔔"
+  ],
+  [
+   "Ascultă: „Veverița a strâns alune toată toamna.” De ce a strâns alune?",
+   "ca să aibă mâncare iarna",
+   [
+    "ca să le arunce",
+    "ca să se joace",
+    "ca să le vândă"
+   ],
+   "Veverițele fac provizii.",
+   "🐿️"
+  ],
+  [
+   "Ce faci ca să ții minte ordinea întâmplărilor dintr-o poveste?",
+   "îmi închipui povestea ca pe un film, pas cu pas",
+   [
+    "mă gândesc la altceva și ascult doar finalul poveștii",
+    "ascult doar finalul",
+    "ascult doar titlul"
+   ],
+   "Filmul din minte ne ajută.",
+   "🎞️"
+  ],
+  [
+   "Ascultă: „Eva a plantat o floare. A udat-o zilnic. Floarea a înflorit.” De ce a înflorit floarea?",
+   "pentru că Eva a udat-o zilnic",
+   [
+    "pentru că a plouat",
+    "pentru că a fost iarnă",
+    "pentru că Eva a uitat-o"
+   ],
+   "Grija Evei a ajutat.",
+   "🌸"
+  ],
+  [
+   "Ascultă: „Andrei și Mara s-au certat pe o minge, apoi au hotărât să se joace împreună.” Cum s-a terminat întâmplarea?",
+   "s-au împăcat și s-au jucat împreună",
+   [
+    "s-au supărat definitiv și au plecat fiecare acasă",
+    "au rupt mingea",
+    "au plecat acasă"
+   ],
+   "Finalul e fericit.",
+   "⚽"
+  ],
+  [
+   "Ascultă: „Andrei și Mara s-au certat pe o minge, apoi au hotărât să se joace împreună.” Care e ordinea bună?",
+   "ceartă, apoi joacă împreună",
+   [
+    "joacă, apoi ceartă",
+    "doar ceartă",
+    "doar joacă"
+   ],
+   "Întâi cearta, apoi împăcarea.",
+   "🔢"
+  ],
+  [
+   "Ascultă: „Bunicul a adus de la piață roșii, ardei și un pepene.” Câte lucruri a adus bunicul?",
+   "trei feluri",
+   [
+    "două feluri",
+    "patru feluri",
+    "unul"
+   ],
+   "Roșii, ardei, pepene.",
+   "🛒"
+  ],
+  [
+   "Care enunț NU poate fi adevărat după textul „Ana are 7 ani și e în clasa I.”?",
+   "Ana e în clasa a IV-a.",
+   [
+    "Ana are 7 ani.",
+    "Ana e școlăriță.",
+    "Ana e în clasa I."
+   ],
+   "Textul spune clasa I.",
+   "❌"
+  ],
+  [
+   "Ascultă: „Pe drum, Dan a văzut un semafor roșu și s-a oprit.” Care enunț e adevărat?",
+   "Dan a respectat semaforul.",
+   [
+    "Dan a traversat pe roșu.",
+    "Semaforul era verde.",
+    "Dan a fugit."
+   ],
+   "S-a oprit la roșu.",
+   "🚦"
+  ],
+  [
+   "Ascultă: „Doamna a citit o poveste, iar copiii au desenat personajele.” Ce au făcut copiii?",
+   "au desenat personajele",
+   [
+    "au citit povestea",
+    "au cântat",
+    "au alergat"
+   ],
+   "Doamna a citit, copiii au desenat.",
+   "🖍️"
+  ],
+  [
+   "Ascultă: „Doamna a citit o poveste, iar copiii au desenat personajele.” Cine a citit?",
+   "doamna",
+   [
+    "copiii",
+    "Bipo",
+    "directorul"
+   ],
+   "Doamna a citit.",
+   "👩‍🏫"
+  ],
+  [
+   "Care întrebare te ajută să afli când s-a petrecut povestea?",
+   "Când s-a întâmplat?",
+   [
+    "Cine a fost acolo?",
+    "De ce s-a întâmplat?",
+    "Unde s-a întâmplat?"
+   ],
+   "„Când?” întreabă de timp.",
+   "🕐"
+  ],
+  [
+   "Care întrebare te ajută să afli cum s-a simțit un personaj?",
+   "Cum s-a simțit?",
+   [
+    "Unde era?",
+    "Când a plecat?",
+    "Cine e?"
+   ],
+   "„Cum?” întreabă despre stare.",
+   "😊"
+  ],
+  [
+   "Un enunț e adevărat doar dacă așa scrie sau așa s-a spus în text.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Verificăm cu textul.",
+   "✅"
+  ],
+  [
+   "Dacă un enunț ne place, înseamnă că e adevărat.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Adevărat înseamnă că e ca în text.",
+   "❌"
+  ],
+  [
+   "Personajele pot fi și animale.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Mustăcel, Bubu și Lili sunt animale.",
+   "🐾"
+  ],
+  [
+   "Ascultă: „Ionuț a uitat cheia, așa că a sunat la vecina.” Care enunț e fals?",
+   "Ionuț a deschis ușa cu cheia lui.",
+   [
+    "Ionuț a uitat cheia.",
+    "Ionuț a sunat la vecina.",
+    "Ionuț nu avea cheia."
+   ],
+   "El uitase cheia.",
+   "🔑"
+  ],
+  [
+   "Ascultă: „Bubu latră când vine poștașul, dar nu mușcă.” Care enunț e adevărat?",
+   "Bubu latră la poștaș.",
+   [
+    "Bubu mușcă poștașul.",
+    "Bubu doarme când vine poștașul.",
+    "Bubu e o pisică."
+   ],
+   "Latră, dar nu mușcă.",
+   "🐶"
+  ],
+  [
+   "Ascultă: „Cățelul Bubu a găsit o minge în parc și i-a dus-o băiatului care o pierduse.” Cum este Bubu?",
+   "cinstit și săritor",
+   [
+    "lacom și răutăcios",
+    "leneș",
+    "răutăcios"
+   ],
+   "A dat mingea înapoi.",
+   "🐶"
+  ],
+  [
+   "Ascultă: „Mara a deschis geamul. A intrat o albină. Mara a ieșit liniștită din cameră.” Ce a făcut Mara după ce a intrat albina?",
+   "a ieșit liniștită din cameră",
+   [
+    "a deschis geamul",
+    "a lovit albina",
+    "a țipat"
+   ],
+   "Ordinea: geam, albină, ieșire.",
+   "🐝"
+  ],
+  [
+   "Ascultă: „Tudor a terminat tema, apoi a ieșit la joacă.” Care enunț e fals?",
+   "Tudor a ieșit la joacă înainte de temă.",
+   [
+    "Tudor a ieșit la joacă după ce a făcut tema.",
+    "Tudor a făcut tema.",
+    "Tema a fost prima."
+   ],
+   "Tema a fost înainte de joacă.",
+   "❌"
+  ],
+  [
+   "Ascultă: „Doi pui de urs se jucau. Unul a căzut în pârâu. Celălalt l-a tras afară.” Câți pui de urs sunt în text?",
+   "doi",
+   [
+    "unul",
+    "trei",
+    "patru"
+   ],
+   "„Doi pui de urs”.",
+   "🐻"
+  ]
+ ]
+}

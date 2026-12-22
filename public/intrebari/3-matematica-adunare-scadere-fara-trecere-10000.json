@@ -1,0 +1,1843 @@
+{
+ "id": "3-matematica-adunare-scadere-fara-trecere-10000",
+ "titlu": "Adunarea și scăderea până la 10 000, fără trecere peste ordin",
+ "clasa": 3,
+ "materie": "matematica",
+ "usor": [
+  [
+   "8000 − 5000 = ?",
+   "3000",
+   [
+    "300",
+    "13000",
+    "2000"
+   ],
+   "8 mii − 5 mii = 3 mii.",
+   "➖"
+  ],
+  [
+   "4600 − 400 = ?",
+   "4200",
+   [
+    "4560",
+    "600",
+    "4000"
+   ],
+   "Se schimbă doar sutele: 6 − 4 = 2.",
+   "➖"
+  ],
+  [
+   "3000 + 4000 = ?",
+   "7000",
+   [
+    "700",
+    "1000",
+    "6000"
+   ],
+   "3 mii + 4 mii = 7 mii.",
+   "➕"
+  ],
+  [
+   "2300 + 500 = ?",
+   "2800",
+   [
+    "2350",
+    "7300",
+    "2900"
+   ],
+   "300 + 500 = 800.",
+   "➕"
+  ],
+  [
+   "Când adunăm în coloană, începem cu…",
+   "unitățile",
+   [
+    "miile",
+    "sutele",
+    "zecile"
+   ],
+   "Începem din dreapta, cu unitățile.",
+   "👉"
+  ],
+  [
+   "În coloană, cifra unităților se scrie sub…",
+   "cifra unităților",
+   [
+    "cifra miilor",
+    "cifra zecilor",
+    "cifra sutelor"
+   ],
+   "Unități sub unități, zeci sub zeci.",
+   "📐"
+  ],
+  [
+   "1000 + 6000 = ?",
+   "7000",
+   [
+    "700",
+    "8000",
+    "6000"
+   ],
+   "1 mie + 6 mii = 7 mii.",
+   "➕"
+  ],
+  [
+   "4000 − 1000 = ?",
+   "3000",
+   [
+    "300",
+    "4000",
+    "5000"
+   ],
+   "4 mii − 1 mie = 3 mii.",
+   "➖"
+  ],
+  [
+   "7600 + 200 = ?",
+   "7800",
+   [
+    "9600",
+    "7620",
+    "7900"
+   ],
+   "Se schimbă doar sutele.",
+   "➕"
+  ],
+  [
+   "1600 − 200 = ?",
+   "1400",
+   [
+    "1500",
+    "1580",
+    "1300"
+   ],
+   "Se schimbă doar sutele.",
+   "➖"
+  ],
+  [
+   "3 + 6 = ? (coloana miilor)",
+   "9",
+   [
+    "10",
+    "8",
+    "3"
+   ],
+   "În fiecare coloană adunăm cifrele.",
+   "➕"
+  ],
+  [
+   "7241 + 717 = ?",
+   "7958",
+   [
+    "7959",
+    "7968",
+    "8958"
+   ],
+   "Scriem unitățile sub unități; la mii, al doilea număr nu are nimic.",
+   "➕"
+  ],
+  [
+   "8292 − 181 = ?",
+   "8111",
+   [
+    "6482",
+    "9111",
+    "8011"
+   ],
+   "Scădem coloană cu coloană, de la unități spre mii.",
+   "➖"
+  ],
+  [
+   "6000 + 3000 = ?",
+   "9000",
+   [
+    "900",
+    "10000",
+    "8000"
+   ],
+   "6 mii + 3 mii = 9 mii.",
+   "➕"
+  ],
+  [
+   "5000 − 1000 = ?",
+   "4000",
+   [
+    "400",
+    "5000",
+    "6000"
+   ],
+   "5 mii − 1 mie = 4 mii.",
+   "➖"
+  ],
+  [
+   "4400 + 200 = ?",
+   "4600",
+   [
+    "6400",
+    "4420",
+    "4700"
+   ],
+   "Se schimbă doar sutele.",
+   "➕"
+  ],
+  [
+   "5900 − 200 = ?",
+   "5700",
+   [
+    "3900",
+    "5880",
+    "5800"
+   ],
+   "Se schimbă doar sutele.",
+   "➖"
+  ],
+  [
+   "3430 + 227 = ?",
+   "3657",
+   [
+    "5700",
+    "2657",
+    "3667"
+   ],
+   "Scriem unitățile sub unități; la mii, al doilea număr nu are nimic.",
+   "➕"
+  ],
+  [
+   "9778 − 318 = ?",
+   "9460",
+   [
+    "6598",
+    "9470",
+    "9450"
+   ],
+   "Scădem coloană cu coloană, de la unități spre mii.",
+   "➖"
+  ],
+  [
+   "4000 + 3000 = ?",
+   "7000",
+   [
+    "700",
+    "8000",
+    "6000"
+   ],
+   "4 mii + 3 mii = 7 mii.",
+   "➕"
+  ],
+  [
+   "7000 − 3000 = ?",
+   "4000",
+   [
+    "400",
+    "5000",
+    "10000"
+   ],
+   "7 mii − 3 mii = 4 mii.",
+   "➖"
+  ],
+  [
+   "1300 + 500 = ?",
+   "1800",
+   [
+    "6300",
+    "1350",
+    "1900"
+   ],
+   "Se schimbă doar sutele.",
+   "➕"
+  ],
+  [
+   "8400 − 200 = ?",
+   "8200",
+   [
+    "6400",
+    "8380",
+    "8300"
+   ],
+   "Se schimbă doar sutele.",
+   "➖"
+  ],
+  [
+   "2212 + 763 = ?",
+   "2975",
+   [
+    "9842",
+    "3975",
+    "2965"
+   ],
+   "Scriem unitățile sub unități; la mii, al doilea număr nu are nimic.",
+   "➕"
+  ],
+  [
+   "6364 − 360 = ?",
+   "6004",
+   [
+    "2764",
+    "7004",
+    "6014"
+   ],
+   "Scădem coloană cu coloană, de la unități spre mii.",
+   "➖"
+  ],
+  [
+   "2000 + 4000 = ?",
+   "6000",
+   [
+    "600",
+    "7000",
+    "5000"
+   ],
+   "2 mii + 4 mii = 6 mii.",
+   "➕"
+  ],
+  [
+   "3000 − 1000 = ?",
+   "2000",
+   [
+    "200",
+    "3000",
+    "4000"
+   ],
+   "3 mii − 1 mie = 2 mii.",
+   "➖"
+  ],
+  [
+   "4500 + 300 = ?",
+   "4800",
+   [
+    "7500",
+    "4530",
+    "4900"
+   ],
+   "Se schimbă doar sutele.",
+   "➕"
+  ],
+  [
+   "9300 − 300 = ?",
+   "9000",
+   [
+    "6300",
+    "9270",
+    "9100"
+   ],
+   "Se schimbă doar sutele.",
+   "➖"
+  ],
+  [
+   "2 + 6 = ? (coloana miilor)",
+   "8",
+   [
+    "9",
+    "7",
+    "4"
+   ],
+   "În fiecare coloană adunăm cifrele.",
+   "➕"
+  ],
+  [
+   "9360 + 508 = ?",
+   "9868",
+   [
+    "9869",
+    "9878",
+    "9968"
+   ],
+   "Scriem unitățile sub unități; la mii, al doilea număr nu are nimic.",
+   "➕"
+  ],
+  [
+   "6959 − 440 = ?",
+   "6519",
+   [
+    "2559",
+    "5519",
+    "7519"
+   ],
+   "Scădem coloană cu coloană, de la unități spre mii.",
+   "➖"
+  ],
+  [
+   "7000 + 1000 = ?",
+   "8000",
+   [
+    "800",
+    "9000",
+    "7000"
+   ],
+   "7 mii + 1 mie = 8 mii.",
+   "➕"
+  ],
+  [
+   "9000 − 7000 = ?",
+   "2000",
+   [
+    "200",
+    "3000",
+    "1000"
+   ],
+   "9 mii − 7 mii = 2 mii.",
+   "➖"
+  ],
+  [
+   "5300 + 600 = ?",
+   "5900",
+   [
+    "5800",
+    "5360",
+    "6000"
+   ],
+   "Se schimbă doar sutele.",
+   "➕"
+  ],
+  [
+   "6700 − 300 = ?",
+   "6400",
+   [
+    "3700",
+    "6670",
+    "6500"
+   ],
+   "Se schimbă doar sutele.",
+   "➖"
+  ],
+  [
+   "2 + 1 = ? (coloana miilor)",
+   "3",
+   [
+    "4",
+    "2",
+    "1"
+   ],
+   "În fiecare coloană adunăm cifrele.",
+   "➕"
+  ],
+  [
+   "4620 + 160 = ?",
+   "4780",
+   [
+    "6220",
+    "5780",
+    "4790"
+   ],
+   "Scriem unitățile sub unități; la mii, al doilea număr nu are nimic.",
+   "➕"
+  ],
+  [
+   "8846 − 824 = ?",
+   "8022",
+   [
+    "606",
+    "8032",
+    "8122"
+   ],
+   "Scădem coloană cu coloană, de la unități spre mii.",
+   "➖"
+  ],
+  [
+   "5000 + 2000 = ?",
+   "7000",
+   [
+    "700",
+    "8000",
+    "6000"
+   ],
+   "5 mii + 2 mii = 7 mii.",
+   "➕"
+  ],
+  [
+   "7000 − 6000 = ?",
+   "1000",
+   [
+    "100",
+    "2000",
+    "0"
+   ],
+   "7 mii − 6 mii = 1 mie.",
+   "➖"
+  ],
+  [
+   "1100 + 400 = ?",
+   "1500",
+   [
+    "5100",
+    "1140",
+    "1600"
+   ],
+   "Se schimbă doar sutele.",
+   "➕"
+  ],
+  [
+   "7300 − 100 = ?",
+   "7200",
+   [
+    "6300",
+    "7290",
+    "7300"
+   ],
+   "Se schimbă doar sutele.",
+   "➖"
+  ],
+  [
+   "5214 + 423 = ?",
+   "5637",
+   [
+    "9444",
+    "5627",
+    "5737"
+   ],
+   "Scriem unitățile sub unități; la mii, al doilea număr nu are nimic.",
+   "➕"
+  ],
+  [
+   "8686 − 376 = ?",
+   "8310",
+   [
+    "4926",
+    "9310",
+    "7310"
+   ],
+   "Scădem coloană cu coloană, de la unități spre mii.",
+   "➖"
+  ],
+  [
+   "7000 − 4000 = ?",
+   "3000",
+   [
+    "300",
+    "4000",
+    "2000"
+   ],
+   "7 mii − 4 mii = 3 mii.",
+   "➖"
+  ],
+  [
+   "8500 + 100 = ?",
+   "8600",
+   [
+    "9500",
+    "8510",
+    "8700"
+   ],
+   "Se schimbă doar sutele.",
+   "➕"
+  ],
+  [
+   "5100 − 100 = ?",
+   "5000",
+   [
+    "4100",
+    "5090",
+    "5100"
+   ],
+   "Se schimbă doar sutele.",
+   "➖"
+  ],
+  [
+   "7331 + 600 = ?",
+   "7931",
+   [
+    "7932",
+    "7921",
+    "7831"
+   ],
+   "Scriem unitățile sub unități; la mii, al doilea număr nu are nimic.",
+   "➕"
+  ],
+  [
+   "9886 − 124 = ?",
+   "9762",
+   [
+    "8646",
+    "9752",
+    "9662"
+   ],
+   "Scădem coloană cu coloană, de la unități spre mii.",
+   "➖"
+  ],
+  [
+   "2000 − 1000 = ?",
+   "1000",
+   [
+    "100",
+    "2000",
+    "3000"
+   ],
+   "2 mii − 1 mie = 1 mie.",
+   "➖"
+  ],
+  [
+   "2200 + 100 = ?",
+   "2300",
+   [
+    "3200",
+    "2210",
+    "2400"
+   ],
+   "Se schimbă doar sutele.",
+   "➕"
+  ],
+  [
+   "3800 − 700 = ?",
+   "3100",
+   [
+    "3200",
+    "3730",
+    "3000"
+   ],
+   "Se schimbă doar sutele.",
+   "➖"
+  ],
+  [
+   "5 + 2 = ? (coloana miilor)",
+   "7",
+   [
+    "8",
+    "6",
+    "3"
+   ],
+   "În fiecare coloană adunăm cifrele.",
+   "➕"
+  ],
+  [
+   "9182 + 102 = ?",
+   "9284",
+   [
+    "9285",
+    "8284",
+    "9274"
+   ],
+   "Scriem unitățile sub unități; la mii, al doilea număr nu are nimic.",
+   "➕"
+  ],
+  [
+   "7999 − 912 = ?",
+   "7087",
+   [
+    "8087",
+    "7077",
+    "6087"
+   ],
+   "Scădem coloană cu coloană, de la unități spre mii.",
+   "➖"
+  ]
+ ],
+ "normal": [
+  [
+   "3245 + 4512 = ?",
+   "7757",
+   [
+    "7657",
+    "7747",
+    "8757"
+   ],
+   "5 + 2, 4 + 1, 2 + 5, 3 + 4.",
+   "➕"
+  ],
+  [
+   "8769 − 5347 = ?",
+   "3422",
+   [
+    "3322",
+    "3412",
+    "4422"
+   ],
+   "9 − 7, 6 − 4, 7 − 3, 8 − 5.",
+   "➖"
+  ],
+  [
+   "6438 + 351 = ?",
+   "6789",
+   [
+    "9948",
+    "6779",
+    "6889"
+   ],
+   "Unitățile sub unități: 8 + 1, 3 + 5, 4 + 3.",
+   "➕"
+  ],
+  [
+   "2134 + 5652 = ?",
+   "7786",
+   [
+    "7776",
+    "7886",
+    "6786"
+   ],
+   "Adunăm coloană cu coloană.",
+   "➕"
+  ],
+  [
+   "9876 − 4352 = ?",
+   "5524",
+   [
+    "5534",
+    "4524",
+    "5424"
+   ],
+   "Scădem coloană cu coloană.",
+   "➖"
+  ],
+  [
+   "3631 + 5121 = ?",
+   "8752",
+   [
+    "8753",
+    "9752",
+    "8742"
+   ],
+   "Adunăm coloană cu coloană: unități, zeci, sute, mii.",
+   "➕"
+  ],
+  [
+   "2043 + 2256 = ?",
+   "4299",
+   [
+    "4300",
+    "4399",
+    "4289"
+   ],
+   "Adunăm coloană cu coloană: unități, zeci, sute, mii.",
+   "➕"
+  ],
+  [
+   "6847 − 4347 = ?",
+   "2500",
+   [
+    "2490",
+    "2510",
+    "2400"
+   ],
+   "Scădem coloană cu coloană, de la unități spre mii.",
+   "➖"
+  ],
+  [
+   "3567 − 1125 = ?",
+   "2442",
+   [
+    "2432",
+    "3442",
+    "2542"
+   ],
+   "Scădem coloană cu coloană, de la unități spre mii.",
+   "➖"
+  ],
+  [
+   "2156 + 241 = ?",
+   "2397",
+   [
+    "4566",
+    "3397",
+    "2497"
+   ],
+   "Scriem unitățile sub unități; la mii, al doilea număr nu are nimic.",
+   "➕"
+  ],
+  [
+   "9593 − 482 = ?",
+   "9111",
+   [
+    "4773",
+    "8111",
+    "9211"
+   ],
+   "Scădem coloană cu coloană, de la unități spre mii.",
+   "➖"
+  ],
+  [
+   "2061 + 27 = ?",
+   "2088",
+   [
+    "2331",
+    "2188",
+    "2078"
+   ],
+   "Scriem unitățile sub unități; la mii, al doilea număr nu are nimic.",
+   "➕"
+  ],
+  [
+   "5048 − 27 = ?",
+   "5021",
+   [
+    "4778",
+    "5011",
+    "4021"
+   ],
+   "Scădem coloană cu coloană, de la unități spre mii.",
+   "➖"
+  ],
+  [
+   "🚌 Luni au călătorit 1083 de oameni, marți 6715. Câți oameni în cele două zile?",
+   "7798",
+   [
+    "7898",
+    "7808",
+    "7788"
+   ],
+   "Adunăm: 1083 + 6715 = 7798."
+  ],
+  [
+   "📦 Într-un depozit erau 9939 de cutii. S-au vândut 7502. Câte au rămas?",
+   "2437",
+   [
+    "2447",
+    "2537",
+    "2438"
+   ],
+   "Scădem: 9939 − 7502 = 2437."
+  ],
+  [
+   "1472 + 4321 = ?",
+   "5793",
+   [
+    "5794",
+    "5693",
+    "5783"
+   ],
+   "Adunăm coloană cu coloană: unități, zeci, sute, mii.",
+   "➕"
+  ],
+  [
+   "6851 + 1122 = ?",
+   "7973",
+   [
+    "7974",
+    "8073",
+    "7873"
+   ],
+   "Adunăm coloană cu coloană: unități, zeci, sute, mii.",
+   "➕"
+  ],
+  [
+   "7361 − 4120 = ?",
+   "3241",
+   [
+    "3341",
+    "3231",
+    "4241"
+   ],
+   "Scădem coloană cu coloană, de la unități spre mii.",
+   "➖"
+  ],
+  [
+   "4938 − 2830 = ?",
+   "2108",
+   [
+    "2118",
+    "2098",
+    "2208"
+   ],
+   "Scădem coloană cu coloană, de la unități spre mii.",
+   "➖"
+  ],
+  [
+   "8000 + 207 = ?",
+   "8207",
+   [
+    "8208",
+    "8307",
+    "7207"
+   ],
+   "Scriem unitățile sub unități; la mii, al doilea număr nu are nimic.",
+   "➕"
+  ],
+  [
+   "4779 − 178 = ?",
+   "4601",
+   [
+    "2999",
+    "4591",
+    "5601"
+   ],
+   "Scădem coloană cu coloană, de la unități spre mii.",
+   "➖"
+  ],
+  [
+   "1320 + 16 = ?",
+   "1336",
+   [
+    "1480",
+    "1346",
+    "2336"
+   ],
+   "Scriem unitățile sub unități; la mii, al doilea număr nu are nimic.",
+   "➕"
+  ],
+  [
+   "9080 − 60 = ?",
+   "9020",
+   [
+    "8480",
+    "9010",
+    "9030"
+   ],
+   "Scădem coloană cu coloană, de la unități spre mii.",
+   "➖"
+  ],
+  [
+   "🍎 Într-o livadă sunt 7407 meri și 2130 de peri. Câți pomi sunt în total?",
+   "9537",
+   [
+    "9637",
+    "9547",
+    "8537"
+   ],
+   "Adunăm: 7407 + 2130 = 9537."
+  ],
+  [
+   "🎟️ La spectacol erau 6956 de bilete. S-au vândut 3756. Câte bilete au rămas?",
+   "3200",
+   [
+    "3210",
+    "3300",
+    "3201"
+   ],
+   "Scădem: 6956 − 3756 = 3200."
+  ],
+  [
+   "2361 + 5434 = ?",
+   "7795",
+   [
+    "7796",
+    "7695",
+    "7895"
+   ],
+   "Adunăm coloană cu coloană: unități, zeci, sute, mii.",
+   "➕"
+  ],
+  [
+   "4150 + 5423 = ?",
+   "9573",
+   [
+    "9574",
+    "8573",
+    "9673"
+   ],
+   "Adunăm coloană cu coloană: unități, zeci, sute, mii.",
+   "➕"
+  ],
+  [
+   "3065 − 1044 = ?",
+   "2021",
+   [
+    "3021",
+    "1021",
+    "1921"
+   ],
+   "Scădem coloană cu coloană, de la unități spre mii.",
+   "➖"
+  ],
+  [
+   "6491 − 2040 = ?",
+   "4451",
+   [
+    "4351",
+    "4551",
+    "4441"
+   ],
+   "Scădem coloană cu coloană, de la unități spre mii.",
+   "➖"
+  ],
+  [
+   "1226 + 232 = ?",
+   "1458",
+   [
+    "3546",
+    "2458",
+    "1468"
+   ],
+   "Scriem unitățile sub unități; la mii, al doilea număr nu are nimic.",
+   "➕"
+  ],
+  [
+   "5589 − 424 = ?",
+   "5165",
+   [
+    "1349",
+    "5065",
+    "6165"
+   ],
+   "Scădem coloană cu coloană, de la unități spre mii.",
+   "➖"
+  ],
+  [
+   "1805 + 54 = ?",
+   "1859",
+   [
+    "2345",
+    "1959",
+    "1869"
+   ],
+   "Scriem unitățile sub unități; la mii, al doilea număr nu are nimic.",
+   "➕"
+  ],
+  [
+   "6878 − 50 = ?",
+   "6828",
+   [
+    "6378",
+    "6838",
+    "5828"
+   ],
+   "Scădem coloană cu coloană, de la unități spre mii.",
+   "➖"
+  ],
+  [
+   "🍎 Într-o livadă sunt 1101 meri și 3127 de peri. Câți pomi sunt în total?",
+   "4228",
+   [
+    "4128",
+    "3228",
+    "4328"
+   ],
+   "Adunăm: 1101 + 3127 = 4228."
+  ],
+  [
+   "💰 Luca avea 6356 de lei și a cheltuit 1334. Câți lei au rămas?",
+   "5022",
+   [
+    "7690",
+    "5032",
+    "5122"
+   ],
+   "Scădem: 6356 − 1334 = 5022."
+  ],
+  [
+   "5002 + 3880 = ?",
+   "8882",
+   [
+    "8883",
+    "8872",
+    "7882"
+   ],
+   "Adunăm coloană cu coloană: unități, zeci, sute, mii.",
+   "➕"
+  ],
+  [
+   "1243 + 7721 = ?",
+   "8964",
+   [
+    "8965",
+    "8864",
+    "9064"
+   ],
+   "Adunăm coloană cu coloană: unități, zeci, sute, mii.",
+   "➕"
+  ],
+  [
+   "9794 − 5513 = ?",
+   "4281",
+   [
+    "4381",
+    "5281",
+    "4271"
+   ],
+   "Scădem coloană cu coloană, de la unități spre mii.",
+   "➖"
+  ],
+  [
+   "6742 − 3400 = ?",
+   "3342",
+   [
+    "2342",
+    "3242",
+    "4342"
+   ],
+   "Scădem coloană cu coloană, de la unități spre mii.",
+   "➖"
+  ],
+  [
+   "1706 + 130 = ?",
+   "1836",
+   [
+    "3006",
+    "1736",
+    "836"
+   ],
+   "Scriem unitățile sub unități; la mii, al doilea număr nu are nimic.",
+   "➕"
+  ],
+  [
+   "8986 − 100 = ?",
+   "8886",
+   [
+    "7986",
+    "8896",
+    "9886"
+   ],
+   "Scădem coloană cu coloană, de la unități spre mii.",
+   "➖"
+  ],
+  [
+   "9604 + 74 = ?",
+   "9678",
+   [
+    "9679",
+    "9688",
+    "8678"
+   ],
+   "Scriem unitățile sub unități; la mii, al doilea număr nu are nimic.",
+   "➕"
+  ],
+  [
+   "8787 − 65 = ?",
+   "8722",
+   [
+    "8137",
+    "8712",
+    "8822"
+   ],
+   "Scădem coloană cu coloană, de la unități spre mii.",
+   "➖"
+  ],
+  [
+   "💰 Ion a strâns 7075 de lei, apoi încă 1602. Câți lei are?",
+   "8677",
+   [
+    "8577",
+    "7677",
+    "8687"
+   ],
+   "Adunăm: 7075 + 1602 = 8677."
+  ],
+  [
+   "📖 O carte are 4474 de pagini. Am citit 3244. Câte pagini mai am de citit?",
+   "1230",
+   [
+    "7718",
+    "1240",
+    "1330"
+   ],
+   "Scădem: 4474 − 3244 = 1230."
+  ],
+  [
+   "1410 + 2414 = ?",
+   "3824",
+   [
+    "3825",
+    "2824",
+    "3724"
+   ],
+   "Adunăm coloană cu coloană: unități, zeci, sute, mii.",
+   "➕"
+  ],
+  [
+   "8034 + 1600 = ?",
+   "9634",
+   [
+    "9635",
+    "9734",
+    "9633"
+   ],
+   "Adunăm coloană cu coloană: unități, zeci, sute, mii.",
+   "➕"
+  ],
+  [
+   "8845 − 5423 = ?",
+   "3422",
+   [
+    "3432",
+    "3412",
+    "4422"
+   ],
+   "Scădem coloană cu coloană, de la unități spre mii.",
+   "➖"
+  ],
+  [
+   "8359 − 7357 = ?",
+   "1002",
+   [
+    "1012",
+    "2002",
+    "992"
+   ],
+   "Scădem coloană cu coloană, de la unități spre mii.",
+   "➖"
+  ],
+  [
+   "2184 + 614 = ?",
+   "2798",
+   [
+    "8324",
+    "2788",
+    "3798"
+   ],
+   "Scriem unitățile sub unități; la mii, al doilea număr nu are nimic.",
+   "➕"
+  ],
+  [
+   "4867 − 215 = ?",
+   "4652",
+   [
+    "2717",
+    "5652",
+    "4552"
+   ],
+   "Scădem coloană cu coloană, de la unități spre mii.",
+   "➖"
+  ],
+  [
+   "3550 + 15 = ?",
+   "3565",
+   [
+    "3700",
+    "3665",
+    "3575"
+   ],
+   "Scriem unitățile sub unități; la mii, al doilea număr nu are nimic.",
+   "➕"
+  ],
+  [
+   "3884 − 63 = ?",
+   "3821",
+   [
+    "3254",
+    "2821",
+    "4821"
+   ],
+   "Scădem coloană cu coloană, de la unități spre mii.",
+   "➖"
+  ],
+  [
+   "💰 Sofia a strâns 1243 de lei, apoi încă 7030. Câți lei are?",
+   "8273",
+   [
+    "7273",
+    "8263",
+    "8173"
+   ],
+   "Adunăm: 1243 + 7030 = 8273."
+  ],
+  [
+   "📖 O carte are 9697 de pagini. Am citit 4600. Câte pagini mai am de citit?",
+   "5097",
+   [
+    "5107",
+    "5197",
+    "5098"
+   ],
+   "Scădem: 9697 − 4600 = 5097."
+  ],
+  [
+   "1402 + 7287 = ?",
+   "8689",
+   [
+    "8690",
+    "8789",
+    "9689"
+   ],
+   "Adunăm coloană cu coloană: unități, zeci, sute, mii.",
+   "➕"
+  ]
+ ],
+ "greu": [
+  [
+   "📦 Erau 2468 de cutii. S-au vândut 1235. Câte au rămas?",
+   "1233",
+   [
+    "1333",
+    "3703",
+    "1223"
+   ],
+   "2468 − 1235 = 1233.",
+   "📦"
+  ],
+  [
+   "Care sumă se face FĂRĂ trecere peste ordin?",
+   "3214 + 4523",
+   [
+    "3218 + 4523",
+    "3294 + 4523",
+    "3814 + 4523"
+   ],
+   "Fiecare coloană dă cel mult 9.",
+   "🔎"
+  ],
+  [
+   "Care scădere se face FĂRĂ trecere peste ordin?",
+   "8765 − 4321",
+   [
+    "8725 − 4361",
+    "8765 − 4329",
+    "8165 − 4321"
+   ],
+   "Sus, fiecare cifră e cel puțin cât cea de jos.",
+   "🔎"
+  ],
+  [
+   "3507 + 1250 = ?",
+   "4757",
+   [
+    "4707",
+    "4857",
+    "4657"
+   ],
+   "7 + 0, 0 + 5, 5 + 2, 3 + 1.",
+   "➕"
+  ],
+  [
+   "Ce număr adunat cu 2000 dă 7500?",
+   "5500",
+   [
+    "9500",
+    "5000",
+    "5700"
+   ],
+   "7500 − 2000 = 5500.",
+   "❓"
+  ],
+  [
+   "7645 − 4103 = 3542. Care este proba?",
+   "3542 + 4103",
+   [
+    "4103 − 3542",
+    "7645 + 4103",
+    "7645 + 3542"
+   ],
+   "Proba scăderii: diferența + scăzătorul = 7645.",
+   "✔️"
+  ],
+  [
+   "7553 + 1111 = 8664. Care este proba?",
+   "8664 − 1111",
+   [
+    "8664 + 1111",
+    "7553 − 1111",
+    "8664 + 7553"
+   ],
+   "Proba adunării: suma − un termen = celălalt termen (7553).",
+   "✔️"
+  ],
+  [
+   "6519 + 170 − 107 = ?",
+   "6582",
+   [
+    "6796",
+    "6682",
+    "6572"
+   ],
+   "Întâi 6519 + 170 = 6689, apoi − 107.",
+   "🧮"
+  ],
+  [
+   "🥚 O fermă a strâns luni 5630 de ouă, iar marți 3365. Câte ouă în cele două zile?",
+   "8995",
+   [
+    "8996",
+    "7995",
+    "8895"
+   ],
+   "5630 + 3365 = 8995."
+  ],
+  [
+   "Un oraș are 5927 de copii și 4203 bunici. Cu câți copii sunt mai mulți decât bunici?",
+   "1724",
+   [
+    "1734",
+    "2724",
+    "1725"
+   ],
+   "„Cu câți mai mulți” se află prin scădere.",
+   "🏙️"
+  ],
+  [
+   "Luca a parcurs 3123 m, iar Elena cu 3203 m mai mult. Câți metri a parcurs al doilea copil?",
+   "6326",
+   [
+    "6327",
+    "5326",
+    "6336"
+   ],
+   "„Cu 3203 mai mult” înseamnă 3123 + 3203.",
+   "🚶"
+  ],
+  [
+   "Un magazin avea 9897 de caiete. Altul are cu 4882 mai puține. Câte caiete are al doilea?",
+   "5015",
+   [
+    "6015",
+    "4015",
+    "5005"
+   ],
+   "„Cu 4882 mai puține” înseamnă 9897 − 4882.",
+   "📒"
+  ],
+  [
+   "2882 − 1262 = 1620. Care este proba?",
+   "1620 + 1262",
+   [
+    "1620 − 1262",
+    "2882 + 1262",
+    "2882 + 1620"
+   ],
+   "Proba scăderii: diferența + scăzătorul = 2882.",
+   "✔️"
+  ],
+  [
+   "8126 + 1402 = 9528. Care este proba?",
+   "9528 − 1402",
+   [
+    "9528 + 1402",
+    "8126 − 1402",
+    "9528 + 8126"
+   ],
+   "Proba adunării: suma − un termen = celălalt termen (8126).",
+   "✔️"
+  ],
+  [
+   "2031 + 306 − 201 = ?",
+   "2136",
+   [
+    "2538",
+    "2236",
+    "2126"
+   ],
+   "Întâi 2031 + 306 = 2337, apoi − 201.",
+   "🧮"
+  ],
+  [
+   "🥚 O fermă a strâns luni 3100 de ouă, iar marți 1890. Câte ouă în cele două zile?",
+   "4990",
+   [
+    "4991",
+    "5990",
+    "3990"
+   ],
+   "3100 + 1890 = 4990."
+  ],
+  [
+   "Un oraș are 2795 de copii și 1511 bunici. Cu câți copii sunt mai mulți decât bunici?",
+   "1284",
+   [
+    "4306",
+    "2284",
+    "1294"
+   ],
+   "„Cu câți mai mulți” se află prin scădere.",
+   "🏙️"
+  ],
+  [
+   "Luca a parcurs 2441 m, iar Andrei cu 5525 m mai mult. Câți metri a parcurs al doilea copil?",
+   "7966",
+   [
+    "7967",
+    "7956",
+    "8066"
+   ],
+   "„Cu 5525 mai mult” înseamnă 2441 + 5525.",
+   "🚶"
+  ],
+  [
+   "Un magazin avea 3959 de caiete. Altul are cu 3357 mai puține. Câte caiete are al doilea?",
+   "602",
+   [
+    "592",
+    "502",
+    "612"
+   ],
+   "„Cu 3357 mai puține” înseamnă 3959 − 3357.",
+   "📒"
+  ],
+  [
+   "Radu a calculat 8112 + 172 = 9832. Ce rezultat corect trebuia să obțină?",
+   "8284",
+   [
+    "8294",
+    "8384",
+    "8274"
+   ],
+   "Radu a așezat greșit cifrele: unitățile se scriu sub unități.",
+   "🧐"
+  ],
+  [
+   "4730 − 4600 = 130. Care este proba?",
+   "130 + 4600",
+   [
+    "4600 − 130",
+    "4730 + 4600",
+    "4730 + 130"
+   ],
+   "Proba scăderii: diferența + scăzătorul = 4730.",
+   "✔️"
+  ],
+  [
+   "1513 + 2225 = 3738. Care este proba?",
+   "3738 − 2225",
+   [
+    "3738 + 2225",
+    "2225 − 1513",
+    "3738 + 1513"
+   ],
+   "Proba adunării: suma − un termen = celălalt termen (1513).",
+   "✔️"
+  ],
+  [
+   "🥚 O fermă a strâns luni 5784 de ouă, iar marți 3000. Câte ouă în cele două zile?",
+   "8784",
+   [
+    "8785",
+    "8794",
+    "8774"
+   ],
+   "5784 + 3000 = 8784."
+  ],
+  [
+   "Un oraș are 7277 de copii și 2057 de bunici. Cu câți copii sunt mai mulți decât bunici?",
+   "5220",
+   [
+    "9334",
+    "6220",
+    "5230"
+   ],
+   "„Cu câți mai mulți” se află prin scădere.",
+   "🏙️"
+  ],
+  [
+   "Ioana a parcurs 2218 m, iar Ion cu 3700 m mai mult. Câți metri a parcurs al doilea copil?",
+   "5918",
+   [
+    "5919",
+    "5928",
+    "5908"
+   ],
+   "„Cu 3700 mai mult” înseamnă 2218 + 3700.",
+   "🚶"
+  ],
+  [
+   "Un magazin avea 9828 de caiete. Altul are cu 2228 mai puține. Câte caiete are al doilea?",
+   "7600",
+   [
+    "8600",
+    "6600",
+    "7700"
+   ],
+   "„Cu 2228 mai puține” înseamnă 9828 − 2228.",
+   "📒"
+  ],
+  [
+   "Radu a calculat 2520 + 379 = 6310. Ce rezultat corect trebuia să obțină?",
+   "2899",
+   [
+    "2909",
+    "2999",
+    "2889"
+   ],
+   "Radu a așezat greșit cifrele: unitățile se scriu sub unități.",
+   "🧐"
+  ],
+  [
+   "4393 − 4330 = 63. Care este proba?",
+   "63 + 4330",
+   [
+    "4330 − 63",
+    "4393 + 4330",
+    "4393 + 63"
+   ],
+   "Proba scăderii: diferența + scăzătorul = 4393.",
+   "✔️"
+  ],
+  [
+   "3121 + 5177 = 8298. Care este proba?",
+   "8298 − 5177",
+   [
+    "8298 + 5177",
+    "5177 − 3121",
+    "8298 + 3121"
+   ],
+   "Proba adunării: suma − un termen = celălalt termen (3121).",
+   "✔️"
+  ],
+  [
+   "8841 + 157 − 308 = ?",
+   "8690",
+   [
+    "9306",
+    "8790",
+    "8680"
+   ],
+   "Întâi 8841 + 157 = 8998, apoi − 308.",
+   "🧮"
+  ],
+  [
+   "🥚 O fermă a strâns luni 4151 de ouă, iar marți 5141. Câte ouă în cele două zile?",
+   "9292",
+   [
+    "9293",
+    "9302",
+    "9392"
+   ],
+   "4151 + 5141 = 9292."
+  ],
+  [
+   "Un oraș are 3327 de copii și 2222 de bunici. Cu câți copii sunt mai mulți decât bunici?",
+   "1105",
+   [
+    "5549",
+    "2105",
+    "1115"
+   ],
+   "„Cu câți mai mulți” se află prin scădere.",
+   "🏙️"
+  ],
+  [
+   "Mihai a parcurs 2682 m, iar Ioana cu 6213 m mai mult. Câți metri a parcurs al doilea copil?",
+   "8895",
+   [
+    "8896",
+    "9895",
+    "8885"
+   ],
+   "„Cu 6213 mai mult” înseamnă 2682 + 6213.",
+   "🚶"
+  ],
+  [
+   "Un magazin avea 9169 de caiete. Altul are cu 3033 mai puține. Câte caiete are al doilea?",
+   "6136",
+   [
+    "6126",
+    "6036",
+    "5136"
+   ],
+   "„Cu 3033 mai puține” înseamnă 9169 − 3033.",
+   "📒"
+  ],
+  [
+   "7254 − 6044 = 1210. Care este proba?",
+   "1210 + 6044",
+   [
+    "6044 − 1210",
+    "7254 + 6044",
+    "7254 + 1210"
+   ],
+   "Proba scăderii: diferența + scăzătorul = 7254.",
+   "✔️"
+  ],
+  [
+   "2057 + 2401 = 4458. Care este proba?",
+   "4458 − 2401",
+   [
+    "4458 + 2401",
+    "2401 − 2057",
+    "4458 + 2057"
+   ],
+   "Proba adunării: suma − un termen = celălalt termen (2057).",
+   "✔️"
+  ],
+  [
+   "8720 + 233 − 300 = ?",
+   "8653",
+   [
+    "9253",
+    "8753",
+    "8643"
+   ],
+   "Întâi 8720 + 233 = 8953, apoi − 300.",
+   "🧮"
+  ],
+  [
+   "🥚 O fermă a strâns luni 1728 de ouă, iar marți 3151. Câte ouă în cele două zile?",
+   "4879",
+   [
+    "4880",
+    "4889",
+    "4869"
+   ],
+   "1728 + 3151 = 4879."
+  ],
+  [
+   "Un oraș are 4627 de copii și 1417 bunici. Cu câți copii sunt mai mulți decât bunici?",
+   "3210",
+   [
+    "6044",
+    "4210",
+    "3220"
+   ],
+   "„Cu câți mai mulți” se află prin scădere.",
+   "🏙️"
+  ],
+  [
+   "Maria a parcurs 3616 m, iar Andrei cu 5022 m mai mult. Câți metri a parcurs al doilea copil?",
+   "8638",
+   [
+    "8639",
+    "9638",
+    "8738"
+   ],
+   "„Cu 5022 mai mult” înseamnă 3616 + 5022.",
+   "🚶"
+  ],
+  [
+   "Un magazin avea 2895 de caiete. Altul are cu 2715 mai puține. Câte caiete are al doilea?",
+   "180",
+   [
+    "1180",
+    "80",
+    "280"
+   ],
+   "„Cu 2715 mai puține” înseamnă 2895 − 2715.",
+   "📒"
+  ],
+  [
+   "Radu a calculat 2310 + 678 = 9090. Ce rezultat corect trebuia să obțină?",
+   "2988",
+   [
+    "2998",
+    "3088",
+    "2978"
+   ],
+   "Radu a așezat greșit cifrele: unitățile se scriu sub unități.",
+   "🧐"
+  ],
+  [
+   "5608 − 2002 = 3606. Care este proba?",
+   "3606 + 2002",
+   [
+    "3606 − 2002",
+    "5608 + 2002",
+    "5608 + 3606"
+   ],
+   "Proba scăderii: diferența + scăzătorul = 5608.",
+   "✔️"
+  ],
+  [
+   "5430 + 2219 = 7649. Care este proba?",
+   "7649 − 2219",
+   [
+    "7649 + 2219",
+    "5430 − 2219",
+    "7649 + 5430"
+   ],
+   "Proba adunării: suma − un termen = celălalt termen (5430).",
+   "✔️"
+  ],
+  [
+   "🥚 O fermă a strâns luni 6074 de ouă, iar marți 3422. Câte ouă în cele două zile?",
+   "9496",
+   [
+    "9497",
+    "9596",
+    "9495"
+   ],
+   "6074 + 3422 = 9496."
+  ],
+  [
+   "Un oraș are 2693 de copii și 2652 de bunici. Cu câți copii sunt mai mulți decât bunici?",
+   "41",
+   [
+    "5345",
+    "1041",
+    "51"
+   ],
+   "„Cu câți mai mulți” se află prin scădere.",
+   "🏙️"
+  ],
+  [
+   "Luca a parcurs 1355 m, iar Maria cu 7611 m mai mult. Câți metri a parcurs al doilea copil?",
+   "8966",
+   [
+    "8967",
+    "7966",
+    "9066"
+   ],
+   "„Cu 7611 mai mult” înseamnă 1355 + 7611.",
+   "🚶"
+  ],
+  [
+   "Un magazin avea 7346 de caiete. Altul are cu 5233 mai puține. Câte caiete are al doilea?",
+   "2113",
+   [
+    "1113",
+    "2213",
+    "2123"
+   ],
+   "„Cu 5233 mai puține” înseamnă 7346 − 5233.",
+   "📒"
+  ],
+  [
+   "3957 − 1615 = 2342. Care este proba?",
+   "2342 + 1615",
+   [
+    "2342 − 1615",
+    "3957 + 1615",
+    "3957 + 2342"
+   ],
+   "Proba scăderii: diferența + scăzătorul = 3957.",
+   "✔️"
+  ],
+  [
+   "1531 + 7216 = 8747. Care este proba?",
+   "8747 − 7216",
+   [
+    "8747 + 7216",
+    "7216 − 1531",
+    "8747 + 1531"
+   ],
+   "Proba adunării: suma − un termen = celălalt termen (1531).",
+   "✔️"
+  ],
+  [
+   "🥚 O fermă a strâns luni 5658 de ouă, iar marți 3121. Câte ouă în cele două zile?",
+   "8779",
+   [
+    "8780",
+    "8769",
+    "8679"
+   ],
+   "5658 + 3121 = 8779."
+  ],
+  [
+   "Un oraș are 3985 de copii și 3625 de bunici. Cu câți copii sunt mai mulți decât bunici?",
+   "360",
+   [
+    "7610",
+    "1360",
+    "370"
+   ],
+   "„Cu câți mai mulți” se află prin scădere.",
+   "🏙️"
+  ],
+  [
+   "Ana a parcurs 3332 m, iar Mihai cu 3367 m mai mult. Câți metri a parcurs al doilea copil?",
+   "6699",
+   [
+    "6700",
+    "5699",
+    "6799"
+   ],
+   "„Cu 3367 mai mult” înseamnă 3332 + 3367.",
+   "🚶"
+  ],
+  [
+   "Un magazin avea 7723 de caiete. Altul are cu 1213 mai puține. Câte caiete are al doilea?",
+   "6510",
+   [
+    "6410",
+    "5510",
+    "6500"
+   ],
+   "„Cu 1213 mai puține” înseamnă 7723 − 1213.",
+   "📒"
+  ],
+  [
+   "Radu a calculat 5283 + 101 = 6293. Ce rezultat corect trebuia să obțină?",
+   "5384",
+   [
+    "5394",
+    "5484",
+    "5374"
+   ],
+   "Radu a așezat greșit cifrele: unitățile se scriu sub unități.",
+   "🧐"
+  ],
+  [
+   "2965 − 1151 = 1814. Care este proba?",
+   "1814 + 1151",
+   [
+    "1814 − 1151",
+    "2965 + 1151",
+    "2965 + 1814"
+   ],
+   "Proba scăderii: diferența + scăzătorul = 2965.",
+   "✔️"
+  ]
+ ]
+}

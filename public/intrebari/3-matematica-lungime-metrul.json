@@ -1,0 +1,1850 @@
+{
+ "id": "3-matematica-lungime-metrul",
+ "titlu": "Măsurarea lungimii: metrul, multiplii și submultiplii",
+ "clasa": 3,
+ "materie": "matematica",
+ "usor": [
+  [
+   "Cu ce instrument măsurăm o scândură, la tâmplărie?",
+   "metrul de tâmplărie",
+   [
+    "rigla",
+    "metrul de croitorie",
+    "ruleta"
+   ],
+   "Fiecare instrument are rostul lui.",
+   "📐"
+  ],
+  [
+   "20 km + 23 km = ?",
+   "43 km",
+   [
+    "53 km",
+    "42 km",
+    "3 km"
+   ],
+   "20 + 23 = 43; unitatea rămâne km.",
+   "➕"
+  ],
+  [
+   "26 km + 16 km = ?",
+   "42 km",
+   [
+    "52 km",
+    "41 km",
+    "10 km"
+   ],
+   "26 + 16 = 42; unitatea rămâne km.",
+   "➕"
+  ],
+  [
+   "În ce unitate măsurăm grosimea unei foi de carton?",
+   "milimetri",
+   [
+    "kilometri",
+    "metri",
+    "centimetri"
+   ],
+   "Alegem unitatea potrivită mărimii.",
+   "📏"
+  ],
+  [
+   "40 dm + 20 dm = ?",
+   "60 dm",
+   [
+    "70 dm",
+    "59 dm",
+    "20 dm"
+   ],
+   "40 + 20 = 60; unitatea rămâne dm.",
+   "➕"
+  ],
+  [
+   "Care este mai lung: 1 km sau 900 m?",
+   "1 km",
+   [
+    "900 m",
+    "sunt egale",
+    "nu se poate ști"
+   ],
+   "1 km = 1000 m > 900 m.",
+   "⚖️"
+  ],
+  [
+   "Adevărat sau fals? Milimetrul este mai mare decât centimetrul.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "1 cm = 10 mm: milimetrul e mai mic.",
+   "📏"
+  ],
+  [
+   "În ce unitate măsurăm înălțimea unui bloc?",
+   "metri",
+   [
+    "kilometri",
+    "centimetri",
+    "milimetri"
+   ],
+   "Alegem unitatea potrivită mărimii.",
+   "📏"
+  ],
+  [
+   "12 cm + 3 cm = ?",
+   "15 cm",
+   [
+    "25 cm",
+    "14 cm",
+    "9 cm"
+   ],
+   "12 + 3 = 15; unitatea rămâne cm.",
+   "➕"
+  ],
+  [
+   "Cu ce instrument măsurăm lungimea caietului?",
+   "rigla",
+   [
+    "metrul de croitorie",
+    "ruleta",
+    "metrul de tâmplărie"
+   ],
+   "Fiecare instrument are rostul lui.",
+   "📐"
+  ],
+  [
+   "În ce unitate măsurăm grosimea unei monede?",
+   "milimetri",
+   [
+    "kilometri",
+    "metri",
+    "centimetri"
+   ],
+   "Alegem unitatea potrivită mărimii.",
+   "📏"
+  ],
+  [
+   "Adevărat sau fals? Un metru are 10 decimetri.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "1 m = 10 dm.",
+   "📏"
+  ],
+  [
+   "„Kilo” înseamnă…",
+   "o mie",
+   [
+    "o sută",
+    "zece",
+    "o zecime"
+   ],
+   "Kilometru = 1000 de metri; kilogram = 1000 de grame.",
+   "🔢"
+  ],
+  [
+   "Cum se scrie prescurtat kilometrul?",
+   "km",
+   [
+    "kg",
+    "kl",
+    "m"
+   ],
+   "km = kilometru.",
+   "✍️"
+  ],
+  [
+   "Câți metri are un kilometru?",
+   "1000",
+   [
+    "100",
+    "10",
+    "10 000"
+   ],
+   "1 km = 1000 m.",
+   "🛣️"
+  ],
+  [
+   "Câți centimetri are un decimetru?",
+   "10",
+   [
+    "100",
+    "1",
+    "1000"
+   ],
+   "1 dm = 10 cm.",
+   "📏"
+  ],
+  [
+   "Cu ce instrument măsurăm talia pentru o haină?",
+   "metrul de croitorie",
+   [
+    "rigla",
+    "ruleta",
+    "metrul de tâmplărie"
+   ],
+   "Fiecare instrument are rostul lui.",
+   "📐"
+  ],
+  [
+   "36 m + 22 m = ?",
+   "58 m",
+   [
+    "68 m",
+    "57 m",
+    "14 m"
+   ],
+   "36 + 22 = 58; unitatea rămâne m.",
+   "➕"
+  ],
+  [
+   "Care unitate este cea mai mică?",
+   "milimetrul",
+   [
+    "decimetrul",
+    "metrul",
+    "centimetrul"
+   ],
+   "Milimetrul e cel mai mic frate.",
+   "🐜"
+  ],
+  [
+   "20 dm + 26 dm = ?",
+   "46 dm",
+   [
+    "56 dm",
+    "45 dm",
+    "6 dm"
+   ],
+   "20 + 26 = 46; unitatea rămâne dm.",
+   "➕"
+  ],
+  [
+   "3 km + 35 km = ?",
+   "38 km",
+   [
+    "48 km",
+    "37 km",
+    "32 km"
+   ],
+   "3 + 35 = 38; unitatea rămâne km.",
+   "➕"
+  ],
+  [
+   "34 cm + 6 cm = ?",
+   "40 cm",
+   [
+    "50 cm",
+    "39 cm",
+    "28 cm"
+   ],
+   "34 + 6 = 40; unitatea rămâne cm.",
+   "➕"
+  ],
+  [
+   "34 m + 19 m = ?",
+   "53 m",
+   [
+    "63 m",
+    "52 m",
+    "15 m"
+   ],
+   "34 + 19 = 53; unitatea rămâne m.",
+   "➕"
+  ],
+  [
+   "În ce unitate măsurăm lungimea unui râu?",
+   "kilometri",
+   [
+    "metri",
+    "centimetri",
+    "milimetri"
+   ],
+   "Alegem unitatea potrivită mărimii.",
+   "📏"
+  ],
+  [
+   "32 m + 2 m = ?",
+   "34 m",
+   [
+    "44 m",
+    "33 m",
+    "30 m"
+   ],
+   "32 + 2 = 34; unitatea rămâne m.",
+   "➕"
+  ],
+  [
+   "În ce unitate măsurăm lungimea unei radiere?",
+   "centimetri",
+   [
+    "kilometri",
+    "metri",
+    "milimetri"
+   ],
+   "Alegem unitatea potrivită mărimii.",
+   "📏"
+  ],
+  [
+   "18 dm + 22 dm = ?",
+   "40 dm",
+   [
+    "50 dm",
+    "39 dm",
+    "4 dm"
+   ],
+   "18 + 22 = 40; unitatea rămâne dm.",
+   "➕"
+  ],
+  [
+   "Cam cât e lățimea palmei unui om mare?",
+   "un decimetru",
+   [
+    "un kilometru",
+    "un milimetru",
+    "un metru"
+   ],
+   "Palma are cam 10 cm.",
+   "✋"
+  ],
+  [
+   "În ce unitate măsurăm distanța dintre două orașe?",
+   "kilometri",
+   [
+    "metri",
+    "centimetri",
+    "milimetri"
+   ],
+   "Alegem unitatea potrivită mărimii.",
+   "📏"
+  ],
+  [
+   "3 km + 4 km = ?",
+   "7 km",
+   [
+    "17 km",
+    "6 km",
+    "1 km"
+   ],
+   "3 + 4 = 7; unitatea rămâne km.",
+   "➕"
+  ],
+  [
+   "37 m + 4 m = ?",
+   "41 m",
+   [
+    "51 m",
+    "40 m",
+    "33 m"
+   ],
+   "37 + 4 = 41; unitatea rămâne m.",
+   "➕"
+  ],
+  [
+   "37 dm + 27 dm = ?",
+   "64 dm",
+   [
+    "74 dm",
+    "63 dm",
+    "10 dm"
+   ],
+   "37 + 27 = 64; unitatea rămâne dm.",
+   "➕"
+  ],
+  [
+   "12 m + 17 m = ?",
+   "29 m",
+   [
+    "39 m",
+    "28 m",
+    "5 m"
+   ],
+   "12 + 17 = 29; unitatea rămâne m.",
+   "➕"
+  ],
+  [
+   "În ce unitate măsurăm lungimea unui caiet?",
+   "centimetri",
+   [
+    "kilometri",
+    "metri",
+    "milimetri"
+   ],
+   "Alegem unitatea potrivită mărimii.",
+   "📏"
+  ],
+  [
+   "37 cm + 14 cm = ?",
+   "51 cm",
+   [
+    "61 cm",
+    "50 cm",
+    "23 cm"
+   ],
+   "37 + 14 = 51; unitatea rămâne cm.",
+   "➕"
+  ],
+  [
+   "19 m + 21 m = ?",
+   "40 m",
+   [
+    "50 m",
+    "39 m",
+    "2 m"
+   ],
+   "19 + 21 = 40; unitatea rămâne m.",
+   "➕"
+  ],
+  [
+   "36 km + 10 km = ?",
+   "46 km",
+   [
+    "56 km",
+    "45 km",
+    "26 km"
+   ],
+   "36 + 10 = 46; unitatea rămâne km.",
+   "➕"
+  ],
+  [
+   "Câți decimetri are un metru?",
+   "10",
+   [
+    "100",
+    "1000",
+    "1"
+   ],
+   "1 m = 10 dm.",
+   "📏"
+  ],
+  [
+   "3 km + 13 km = ?",
+   "16 km",
+   [
+    "26 km",
+    "15 km",
+    "10 km"
+   ],
+   "3 + 13 = 16; unitatea rămâne km.",
+   "➕"
+  ],
+  [
+   "În ce unitate măsurăm lungimea unui teren de fotbal?",
+   "metri",
+   [
+    "kilometri",
+    "centimetri",
+    "milimetri"
+   ],
+   "Alegem unitatea potrivită mărimii.",
+   "📏"
+  ],
+  [
+   "Cum se scrie prescurtat centimetrul?",
+   "cm",
+   [
+    "ml",
+    "dm",
+    "c"
+   ],
+   "cm = centimetru.",
+   "✍️"
+  ],
+  [
+   "Câți milimetri are un centimetru?",
+   "10",
+   [
+    "100",
+    "1",
+    "1000"
+   ],
+   "1 cm = 10 mm.",
+   "📏"
+  ],
+  [
+   "23 mm + 9 mm = ?",
+   "32 mm",
+   [
+    "42 mm",
+    "31 mm",
+    "14 mm"
+   ],
+   "23 + 9 = 32; unitatea rămâne mm.",
+   "➕"
+  ],
+  [
+   "În ce unitate măsurăm lungimea clasei?",
+   "metri",
+   [
+    "kilometri",
+    "centimetri",
+    "milimetri"
+   ],
+   "Alegem unitatea potrivită mărimii.",
+   "📏"
+  ],
+  [
+   "Cu ce instrument măsurăm lungimea unui dulap din cameră?",
+   "ruleta",
+   [
+    "rigla",
+    "metrul de croitorie",
+    "metrul de tâmplărie"
+   ],
+   "Fiecare instrument are rostul lui.",
+   "📐"
+  ],
+  [
+   "21 km + 23 km = ?",
+   "44 km",
+   [
+    "54 km",
+    "43 km",
+    "2 km"
+   ],
+   "21 + 23 = 44; unitatea rămâne km.",
+   "➕"
+  ],
+  [
+   "6 cm + 28 cm = ?",
+   "34 cm",
+   [
+    "44 cm",
+    "33 cm",
+    "22 cm"
+   ],
+   "6 + 28 = 34; unitatea rămâne cm.",
+   "➕"
+  ],
+  [
+   "În ce unitate măsurăm lungimea unui creion?",
+   "centimetri",
+   [
+    "kilometri",
+    "metri",
+    "milimetri"
+   ],
+   "Alegem unitatea potrivită mărimii.",
+   "📏"
+  ],
+  [
+   "Unitatea principală pentru lungime este…",
+   "metrul",
+   [
+    "litrul",
+    "kilogramul",
+    "ora"
+   ],
+   "Metrul măsoară lungimi.",
+   "📏"
+  ],
+  [
+   "În ce unitate măsurăm drumul cu mașina până la bunici, în alt oraș?",
+   "kilometri",
+   [
+    "metri",
+    "centimetri",
+    "milimetri"
+   ],
+   "Alegem unitatea potrivită mărimii.",
+   "📏"
+  ],
+  [
+   "Care unitate este mai mare decât metrul?",
+   "kilometrul",
+   [
+    "decimetrul",
+    "milimetrul",
+    "centimetrul"
+   ],
+   "1 km = 1000 m.",
+   "🛣️"
+  ],
+  [
+   "39 dm + 2 dm = ?",
+   "41 dm",
+   [
+    "51 dm",
+    "40 dm",
+    "37 dm"
+   ],
+   "39 + 2 = 41; unitatea rămâne dm.",
+   "➕"
+  ],
+  [
+   "23 km + 35 km = ?",
+   "58 km",
+   [
+    "68 km",
+    "57 km",
+    "12 km"
+   ],
+   "23 + 35 = 58; unitatea rămâne km.",
+   "➕"
+  ],
+  [
+   "29 km + 30 km = ?",
+   "59 km",
+   [
+    "69 km",
+    "58 km",
+    "1 km"
+   ],
+   "29 + 30 = 59; unitatea rămâne km.",
+   "➕"
+  ],
+  [
+   "26 dm + 22 dm = ?",
+   "48 dm",
+   [
+    "58 dm",
+    "47 dm",
+    "4 dm"
+   ],
+   "26 + 22 = 48; unitatea rămâne dm.",
+   "➕"
+  ],
+  [
+   "21 m + 23 m = ?",
+   "44 m",
+   [
+    "54 m",
+    "43 m",
+    "2 m"
+   ],
+   "21 + 23 = 44; unitatea rămâne m.",
+   "➕"
+  ]
+ ],
+ "normal": [
+  [
+   "430 km + 360 km = ?",
+   "790 km",
+   [
+    "890 km",
+    "780 km",
+    "800 km"
+   ],
+   "430 + 360 = 790 km.",
+   "➕"
+  ],
+  [
+   "305 km − 137 km = ?",
+   "168 km",
+   [
+    "442 km",
+    "178 km",
+    "158 km"
+   ],
+   "305 − 137 = 168 km.",
+   "➖"
+  ],
+  [
+   "712 m − 199 m = ?",
+   "513 m",
+   [
+    "911 m",
+    "523 m",
+    "503 m"
+   ],
+   "712 − 199 = 513 m.",
+   "➖"
+  ],
+  [
+   "Câți metri are un hectometru?",
+   "100",
+   [
+    "10",
+    "1000",
+    "1"
+   ],
+   "1 hm = 100 m.",
+   "📏"
+  ],
+  [
+   "574 m − 321 m = ?",
+   "253 m",
+   [
+    "895 m",
+    "263 m",
+    "243 m"
+   ],
+   "574 − 321 = 253 m.",
+   "➖"
+  ],
+  [
+   "326 km − 154 km = ?",
+   "172 km",
+   [
+    "480 km",
+    "182 km",
+    "162 km"
+   ],
+   "326 − 154 = 172 km.",
+   "➖"
+  ],
+  [
+   "Multiplii metrului sunt…",
+   "decametrul, hectometrul, kilometrul",
+   [
+    "decimetrul, centimetrul, milimetrul",
+    "litrul, decilitrul, mililitrul",
+    "gramul, kilogramul, tona"
+   ],
+   "Multiplii sunt mai mari decât metrul.",
+   "⬆️"
+  ],
+  [
+   "185 m − 164 m = ?",
+   "21 m",
+   [
+    "349 m",
+    "31 m",
+    "11 m"
+   ],
+   "185 − 164 = 21 m.",
+   "➖"
+  ],
+  [
+   "O sfoară de 16 m se taie în 4 bucăți egale. Cât are o bucată?",
+   "4 m",
+   [
+    "12 m",
+    "5 m",
+    "8 m"
+   ],
+   "16 : 4 = 4 m.",
+   "✂️"
+  ],
+  [
+   "Care unitate este mai mare: centimetrul sau decametrul?",
+   "decametrul",
+   [
+    "centimetrul",
+    "sunt egale",
+    "depinde de obiect"
+   ],
+   "Ordinea: mm, cm, dm, m, dam, hm, km.",
+   "⚖️"
+  ],
+  [
+   "800 cm − 695 cm = ?",
+   "105 cm",
+   [
+    "1495 cm",
+    "115 cm",
+    "95 cm"
+   ],
+   "800 − 695 = 105 cm.",
+   "➖"
+  ],
+  [
+   "Câți metri are un decametru?",
+   "10",
+   [
+    "100",
+    "1000",
+    "1"
+   ],
+   "1 dam = 10 m.",
+   "📏"
+  ],
+  [
+   "271 cm + 138 cm = ?",
+   "409 cm",
+   [
+    "509 cm",
+    "399 cm",
+    "419 cm"
+   ],
+   "271 + 138 = 409 cm.",
+   "➕"
+  ],
+  [
+   "Maria merge 2 km până la școală și 2 km înapoi. Câți kilometri merge?",
+   "4 km",
+   [
+    "2 km",
+    "22 km",
+    "3 km"
+   ],
+   "2 + 2 = 4 km.",
+   "🎒"
+  ],
+  [
+   "Un drum are 148 de km. Mașina a parcurs 136 km. Câți kilometri mai are de parcurs?",
+   "12 km",
+   [
+    "284 km",
+    "22 km",
+    "2 km"
+   ],
+   "148 − 136 = 12 km.",
+   "🚗"
+  ],
+  [
+   "Submultiplii metrului sunt…",
+   "decimetrul, centimetrul, milimetrul",
+   [
+    "decametrul, hectometrul, kilometrul",
+    "kilometrul și metrul",
+    "litrul și mililitrul"
+   ],
+   "Submultiplii sunt mai mici decât metrul.",
+   "⬇️"
+  ],
+  [
+   "4 panglici au câte 4 cm. Câți centimetri au împreună?",
+   "16 cm",
+   [
+    "8 cm",
+    "20 cm",
+    "12 cm"
+   ],
+   "4 × 4 = 16 cm.",
+   "🎀"
+  ],
+  [
+   "Un drum are 77 de km. Mașina a parcurs 62 km. Câți kilometri mai are de parcurs?",
+   "15 km",
+   [
+    "139 km",
+    "25 km",
+    "5 km"
+   ],
+   "77 − 62 = 15 km.",
+   "🚗"
+  ],
+  [
+   "O sfoară de 24 de m se taie în 4 bucăți egale. Cât are o bucată?",
+   "6 m",
+   [
+    "20 m",
+    "7 m",
+    "4 m"
+   ],
+   "24 : 4 = 6 m.",
+   "✂️"
+  ],
+  [
+   "O sfoară de 63 de m se taie în 7 bucăți egale. Cât are o bucată?",
+   "9 m",
+   [
+    "56 m",
+    "10 m",
+    "7 m"
+   ],
+   "63 : 7 = 9 m.",
+   "✂️"
+  ],
+  [
+   "O sfoară de 32 de m se taie în 8 bucăți egale. Cât are o bucată?",
+   "4 m",
+   [
+    "24 m",
+    "5 m",
+    "8 m"
+   ],
+   "32 : 8 = 4 m.",
+   "✂️"
+  ],
+  [
+   "O sfoară de 27 de m se taie în 3 bucăți egale. Cât are o bucată?",
+   "9 m",
+   [
+    "24 m",
+    "10 m",
+    "3 m"
+   ],
+   "27 : 3 = 9 m.",
+   "✂️"
+  ],
+  [
+   "Un drum are 116 km. Mașina a parcurs 58 km. Câți kilometri mai are de parcurs?",
+   "58 km",
+   [
+    "174 km",
+    "68 km",
+    "48 km"
+   ],
+   "116 − 58 = 58 km.",
+   "🚗"
+  ],
+  [
+   "Care unitate este mai mare: metrul sau hectometrul?",
+   "hectometrul",
+   [
+    "metrul",
+    "sunt egale",
+    "depinde de obiect"
+   ],
+   "Ordinea: mm, cm, dm, m, dam, hm, km.",
+   "⚖️"
+  ],
+  [
+   "Care unitate este mai mare: milimetrul sau hectometrul?",
+   "hectometrul",
+   [
+    "milimetrul",
+    "sunt egale",
+    "depinde de obiect"
+   ],
+   "Ordinea: mm, cm, dm, m, dam, hm, km.",
+   "⚖️"
+  ],
+  [
+   "Ce aparat din mașină numără kilometrii parcurși?",
+   "kilometrajul",
+   [
+    "termometrul",
+    "ceasul",
+    "cântarul"
+   ],
+   "Arată câți kilometri a mers mașina.",
+   "🚗"
+  ],
+  [
+   "Care unitate este mai mare: milimetrul sau decametrul?",
+   "decametrul",
+   [
+    "milimetrul",
+    "sunt egale",
+    "depinde de obiect"
+   ],
+   "Ordinea: mm, cm, dm, m, dam, hm, km.",
+   "⚖️"
+  ],
+  [
+   "Un drum are 76 de km. Mașina a parcurs 37 km. Câți kilometri mai are de parcurs?",
+   "39 km",
+   [
+    "113 km",
+    "49 km",
+    "29 km"
+   ],
+   "76 − 37 = 39 km.",
+   "🚗"
+  ],
+  [
+   "4 panglici au câte 11 cm. Câți centimetri au împreună?",
+   "44 cm",
+   [
+    "15 cm",
+    "55 cm",
+    "40 cm"
+   ],
+   "4 × 11 = 44 cm.",
+   "🎀"
+  ],
+  [
+   "594 cm + 275 cm = ?",
+   "869 cm",
+   [
+    "969 cm",
+    "859 cm",
+    "879 cm"
+   ],
+   "594 + 275 = 869 cm.",
+   "➕"
+  ],
+  [
+   "458 km + 60 km = ?",
+   "518 km",
+   [
+    "618 km",
+    "508 km",
+    "528 km"
+   ],
+   "458 + 60 = 518 km.",
+   "➕"
+  ],
+  [
+   "O sfoară de 6 m se taie în 2 bucăți egale. Cât are o bucată?",
+   "3 m",
+   [
+    "4 m",
+    "2 m",
+    "6 m"
+   ],
+   "6 : 2 = 3 m.",
+   "✂️"
+  ],
+  [
+   "Care unitate este mai mare: decimetrul sau kilometrul?",
+   "kilometrul",
+   [
+    "decimetrul",
+    "sunt egale",
+    "depinde de obiect"
+   ],
+   "Ordinea: mm, cm, dm, m, dam, hm, km.",
+   "⚖️"
+  ],
+  [
+   "Un drum are 96 de km. Mașina a parcurs 74 km. Câți kilometri mai are de parcurs?",
+   "22 km",
+   [
+    "170 km",
+    "32 km",
+    "12 km"
+   ],
+   "96 − 74 = 22 km.",
+   "🚗"
+  ],
+  [
+   "Un drum are 257 de km. Mașina a parcurs 65 km. Câți kilometri mai are de parcurs?",
+   "192 km",
+   [
+    "322 km",
+    "202 km",
+    "182 km"
+   ],
+   "257 − 65 = 192 km.",
+   "🚗"
+  ],
+  [
+   "Un drum are 244 de km. Mașina a parcurs 186 km. Câți kilometri mai are de parcurs?",
+   "58 km",
+   [
+    "430 km",
+    "68 km",
+    "48 km"
+   ],
+   "244 − 186 = 58 km.",
+   "🚗"
+  ],
+  [
+   "236 cm + 52 cm = ?",
+   "288 cm",
+   [
+    "388 cm",
+    "278 cm",
+    "298 cm"
+   ],
+   "236 + 52 = 288 cm.",
+   "➕"
+  ],
+  [
+   "Un drum are 274 de km. Mașina a parcurs 212 km. Câți kilometri mai are de parcurs?",
+   "62 km",
+   [
+    "486 km",
+    "72 km",
+    "52 km"
+   ],
+   "274 − 212 = 62 km.",
+   "🚗"
+  ],
+  [
+   "224 cm + 236 cm = ?",
+   "460 cm",
+   [
+    "560 cm",
+    "450 cm",
+    "470 cm"
+   ],
+   "224 + 236 = 460 cm.",
+   "➕"
+  ],
+  [
+   "Ce instrument folosește croitorul?",
+   "metrul de croitorie",
+   [
+    "ruleta de constructor",
+    "rigla de 20 cm",
+    "cântarul"
+   ],
+   "Metrul de croitorie e moale și se îndoaie.",
+   "🧵"
+  ],
+  [
+   "Care unitate este mai mare: metrul sau milimetrul?",
+   "metrul",
+   [
+    "milimetrul",
+    "sunt egale",
+    "depinde de obiect"
+   ],
+   "Ordinea: mm, cm, dm, m, dam, hm, km.",
+   "⚖️"
+  ],
+  [
+   "2 panglici au câte 3 cm. Câți centimetri au împreună?",
+   "6 cm",
+   [
+    "5 cm",
+    "9 cm",
+    "4 cm"
+   ],
+   "2 × 3 = 6 cm.",
+   "🎀"
+  ],
+  [
+   "O sfoară de 10 m se taie în 2 bucăți egale. Cât are o bucată?",
+   "5 m",
+   [
+    "8 m",
+    "6 m",
+    "2 m"
+   ],
+   "10 : 2 = 5 m.",
+   "✂️"
+  ],
+  [
+   "9 panglici au câte 5 cm. Câți centimetri au împreună?",
+   "45 cm",
+   [
+    "14 cm",
+    "50 cm",
+    "36 cm"
+   ],
+   "9 × 5 = 45 cm.",
+   "🎀"
+  ],
+  [
+   "446 cm − 172 cm = ?",
+   "274 cm",
+   [
+    "618 cm",
+    "284 cm",
+    "264 cm"
+   ],
+   "446 − 172 = 274 cm.",
+   "➖"
+  ],
+  [
+   "439 cm + 159 cm = ?",
+   "598 cm",
+   [
+    "698 cm",
+    "588 cm",
+    "608 cm"
+   ],
+   "439 + 159 = 598 cm.",
+   "➕"
+  ],
+  [
+   "Adevărat sau fals? 1 dm este mai lung decât 8 cm.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "1 dm = 10 cm > 8 cm.",
+   "⚖️"
+  ],
+  [
+   "588 m + 109 m = ?",
+   "697 m",
+   [
+    "797 m",
+    "687 m",
+    "707 m"
+   ],
+   "588 + 109 = 697 m.",
+   "➕"
+  ],
+  [
+   "641 m − 53 m = ?",
+   "588 m",
+   [
+    "694 m",
+    "598 m",
+    "578 m"
+   ],
+   "641 − 53 = 588 m.",
+   "➖"
+  ],
+  [
+   "5 panglici au câte 5 cm. Câți centimetri au împreună?",
+   "25 cm",
+   [
+    "10 cm",
+    "30 cm",
+    "20 cm"
+   ],
+   "5 × 5 = 25 cm.",
+   "🎀"
+  ],
+  [
+   "449 km + 50 km = ?",
+   "499 km",
+   [
+    "599 km",
+    "489 km",
+    "509 km"
+   ],
+   "449 + 50 = 499 km.",
+   "➕"
+  ],
+  [
+   "O sfoară de 63 de m se taie în 9 bucăți egale. Cât are o bucată?",
+   "7 m",
+   [
+    "54 m",
+    "8 m",
+    "9 m"
+   ],
+   "63 : 9 = 7 m.",
+   "✂️"
+  ],
+  [
+   "7 panglici au câte 11 cm. Câți centimetri au împreună?",
+   "77 cm",
+   [
+    "18 cm",
+    "88 cm",
+    "70 cm"
+   ],
+   "7 × 11 = 77 cm.",
+   "🎀"
+  ],
+  [
+   "Care este ordinea corectă, de la mare la mic?",
+   "kilometru, metru, centimetru",
+   [
+    "metru, kilometru, centimetru",
+    "centimetru, metru, kilometru",
+    "metru, centimetru, kilometru"
+   ],
+   "km > m > cm.",
+   "📶"
+  ],
+  [
+   "7 panglici au câte 8 cm. Câți centimetri au împreună?",
+   "56 cm",
+   [
+    "15 cm",
+    "64 cm",
+    "49 cm"
+   ],
+   "7 × 8 = 56 cm.",
+   "🎀"
+  ],
+  [
+   "Fiecare unitate de lungime este de câte ori mai mică decât cea dinaintea ei (mm, cm, dm, m)?",
+   "de 10 ori",
+   [
+    "de 2 ori",
+    "de 100 de ori",
+    "de 1000 de ori"
+   ],
+   "1 m = 10 dm; 1 dm = 10 cm; 1 cm = 10 mm.",
+   "🔟"
+  ]
+ ],
+ "greu": [
+  [
+   "Un melc urcă 55 cm dimineața și 61 cm seara, apoi alunecă 78 cm. Câți centimetri a urcat de fapt?",
+   "38 cm",
+   [
+    "194 cm",
+    "116 cm",
+    "48 cm"
+   ],
+   "55 + 61 = 116; 116 − 78 = 38 cm.",
+   "🐌"
+  ],
+  [
+   "Un melc urcă 61 cm dimineața și 45 cm seara, apoi alunecă 23 cm. Câți centimetri a urcat de fapt?",
+   "83 cm",
+   [
+    "129 cm",
+    "106 cm",
+    "93 cm"
+   ],
+   "61 + 45 = 106; 106 − 23 = 83 cm.",
+   "🐌"
+  ],
+  [
+   "O panglică are 33 cm. Ana taie 10 cm, apoi Ion taie 13 cm. Câți centimetri rămân?",
+   "10 cm",
+   [
+    "23 cm",
+    "20 cm",
+    "36 cm"
+   ],
+   "33 − 10 − 13 = 10 cm.",
+   "🎀"
+  ],
+  [
+   "Un biciclist merge 22 km pe zi, timp de 4 zile. Câți kilometri parcurge?",
+   "88 km",
+   [
+    "26 km",
+    "110 km",
+    "84 km"
+   ],
+   "4 × 22 = 88 km.",
+   "🚲"
+  ],
+  [
+   "Un melc urcă 33 cm dimineața și 30 cm seara, apoi alunecă 42 cm. Câți centimetri a urcat de fapt?",
+   "21 cm",
+   [
+    "105 cm",
+    "63 cm",
+    "31 cm"
+   ],
+   "33 + 30 = 63; 63 − 42 = 21 cm.",
+   "🐌"
+  ],
+  [
+   "O panglică are 53 cm. Ana taie 15 cm, apoi Ion taie 5 cm. Câți centimetri rămân?",
+   "33 cm",
+   [
+    "38 cm",
+    "48 cm",
+    "43 cm"
+   ],
+   "53 − 15 − 5 = 33 cm.",
+   "🎀"
+  ],
+  [
+   "Care este mai lung: 1 dm sau 15 cm?",
+   "15 cm",
+   [
+    "1 dm",
+    "sunt egale",
+    "nu se poate ști"
+   ],
+   "1 dm = 10 cm; comparăm 10 cu 15.",
+   "⚖️"
+  ],
+  [
+   "Un melc urcă 76 cm dimineața și 46 cm seara, apoi alunecă 91 cm. Câți centimetri a urcat de fapt?",
+   "31 cm",
+   [
+    "213 cm",
+    "122 cm",
+    "41 cm"
+   ],
+   "76 + 46 = 122; 122 − 91 = 31 cm.",
+   "🐌"
+  ],
+  [
+   "Care este mai lung: 1 hm sau 101 m?",
+   "101 m",
+   [
+    "1 hm",
+    "sunt egale",
+    "nu se poate ști"
+   ],
+   "1 hm = 100 m; comparăm 100 cu 101.",
+   "⚖️"
+  ],
+  [
+   "Un biciclist merge 24 km pe zi, timp de 4 zile. Câți kilometri parcurge?",
+   "96 km",
+   [
+    "28 km",
+    "120 km",
+    "92 km"
+   ],
+   "4 × 24 = 96 km.",
+   "🚲"
+  ],
+  [
+   "Care este mai lung: 1 m sau 99 cm?",
+   "1 m",
+   [
+    "99 cm",
+    "sunt egale",
+    "nu se poate ști"
+   ],
+   "1 m = 100 cm; comparăm 100 cu 99.",
+   "⚖️"
+  ],
+  [
+   "Care este mai lung: 1 dam sau 11 m?",
+   "11 m",
+   [
+    "1 dam",
+    "sunt egale",
+    "nu se poate ști"
+   ],
+   "1 dam = 10 m; comparăm 10 cu 11.",
+   "⚖️"
+  ],
+  [
+   "O panglică are 40 cm. Ana taie 18 cm, apoi Ion taie 20 cm. Câți centimetri rămân?",
+   "2 cm",
+   [
+    "22 cm",
+    "20 cm",
+    "42 cm"
+   ],
+   "40 − 18 − 20 = 2 cm.",
+   "🎀"
+  ],
+  [
+   "Care este mai lung: 1 m sau 12 dm?",
+   "12 dm",
+   [
+    "1 m",
+    "sunt egale",
+    "nu se poate ști"
+   ],
+   "1 m = 10 dm; comparăm 10 cu 12.",
+   "⚖️"
+  ],
+  [
+   "Un creion nou are cam 2 decimetri. Câți centimetri are, cam?",
+   "20",
+   [
+    "2",
+    "200",
+    "12"
+   ],
+   "1 dm = 10 cm; 2 dm = 20 cm.",
+   "✏️"
+  ],
+  [
+   "Care este mai lung: 1 cm sau 15 mm?",
+   "15 mm",
+   [
+    "1 cm",
+    "sunt egale",
+    "nu se poate ști"
+   ],
+   "1 cm = 10 mm; comparăm 10 cu 15.",
+   "⚖️"
+  ],
+  [
+   "Un melc urcă 31 cm dimineața și 26 cm seara, apoi alunecă 27 cm. Câți centimetri a urcat de fapt?",
+   "30 cm",
+   [
+    "84 cm",
+    "57 cm",
+    "40 cm"
+   ],
+   "31 + 26 = 57; 57 − 27 = 30 cm.",
+   "🐌"
+  ],
+  [
+   "Un biciclist merge 23 km pe zi, timp de 3 zile. Câți kilometri parcurge?",
+   "69 km",
+   [
+    "26 km",
+    "92 km",
+    "66 km"
+   ],
+   "3 × 23 = 69 km.",
+   "🚲"
+  ],
+  [
+   "O panglică are 88 cm. Ana taie 7 cm, apoi Ion taie 8 cm. Câți centimetri rămân?",
+   "73 cm",
+   [
+    "81 cm",
+    "80 cm",
+    "89 cm"
+   ],
+   "88 − 7 − 8 = 73 cm.",
+   "🎀"
+  ],
+  [
+   "Un melc urcă 40 cm dimineața și 35 cm seara, apoi alunecă 42 cm. Câți centimetri a urcat de fapt?",
+   "33 cm",
+   [
+    "117 cm",
+    "75 cm",
+    "43 cm"
+   ],
+   "40 + 35 = 75; 75 − 42 = 33 cm.",
+   "🐌"
+  ],
+  [
+   "Un melc urcă 35 cm dimineața și 84 cm seara, apoi alunecă 86 cm. Câți centimetri a urcat de fapt?",
+   "33 cm",
+   [
+    "205 cm",
+    "119 cm",
+    "43 cm"
+   ],
+   "35 + 84 = 119; 119 − 86 = 33 cm.",
+   "🐌"
+  ],
+  [
+   "Un biciclist merge 19 km pe zi, timp de 3 zile. Câți kilometri parcurge?",
+   "57 km",
+   [
+    "22 km",
+    "76 km",
+    "54 km"
+   ],
+   "3 × 19 = 57 km.",
+   "🚲"
+  ],
+  [
+   "Care este mai lung: 1 dam sau 12 m?",
+   "12 m",
+   [
+    "1 dam",
+    "sunt egale",
+    "nu se poate ști"
+   ],
+   "1 dam = 10 m; comparăm 10 cu 12.",
+   "⚖️"
+  ],
+  [
+   "Un melc urcă 70 cm dimineața și 70 cm seara, apoi alunecă 10 cm. Câți centimetri a urcat de fapt?",
+   "130 cm",
+   [
+    "150 cm",
+    "140 cm",
+    "60 cm"
+   ],
+   "70 + 70 = 140; 140 − 10 = 130 cm.",
+   "🐌"
+  ],
+  [
+   "Un biciclist merge 13 km pe zi, timp de 6 zile. Câți kilometri parcurge?",
+   "78 km",
+   [
+    "19 km",
+    "91 km",
+    "72 km"
+   ],
+   "6 × 13 = 78 km.",
+   "🚲"
+  ],
+  [
+   "Câți centimetri are un metru?",
+   "100",
+   [
+    "10",
+    "1000",
+    "50"
+   ],
+   "10 dm × 10 cm = 100 cm.",
+   "📏"
+  ],
+  [
+   "O panglică are 50 cm. Ana taie 14 cm, apoi Ion taie 15 cm. Câți centimetri rămân?",
+   "21 cm",
+   [
+    "36 cm",
+    "35 cm",
+    "51 cm"
+   ],
+   "50 − 14 − 15 = 21 cm.",
+   "🎀"
+  ],
+  [
+   "Care este mai lung: 1 cm sau 9 mm?",
+   "1 cm",
+   [
+    "9 mm",
+    "sunt egale",
+    "nu se poate ști"
+   ],
+   "1 cm = 10 mm; comparăm 10 cu 9.",
+   "⚖️"
+  ],
+  [
+   "Câți metri are jumătate de kilometru?",
+   "500",
+   [
+    "50",
+    "100",
+    "5000"
+   ],
+   "1000 : 2 = 500 m.",
+   "🛣️"
+  ],
+  [
+   "Care este mai lung: 1 hm sau 95 m?",
+   "1 hm",
+   [
+    "95 m",
+    "sunt egale",
+    "nu se poate ști"
+   ],
+   "1 hm = 100 m; comparăm 100 cu 95.",
+   "⚖️"
+  ],
+  [
+   "Un biciclist merge 16 km pe zi, timp de 6 zile. Câți kilometri parcurge?",
+   "96 km",
+   [
+    "22 km",
+    "112 km",
+    "90 km"
+   ],
+   "6 × 16 = 96 km.",
+   "🚲"
+  ],
+  [
+   "Un biciclist merge 28 km pe zi, timp de 3 zile. Câți kilometri parcurge?",
+   "84 km",
+   [
+    "31 km",
+    "112 km",
+    "81 km"
+   ],
+   "3 × 28 = 84 km.",
+   "🚲"
+  ],
+  [
+   "Care lungime e egală cu 1 m?",
+   "10 dm",
+   [
+    "10 cm",
+    "100 mm",
+    "1000 cm"
+   ],
+   "1 m = 10 dm = 100 cm.",
+   "🟰"
+  ],
+  [
+   "O panglică are 32 cm. Ana taie 7 cm, apoi Ion taie 7 cm. Câți centimetri rămân?",
+   "18 cm",
+   [
+    "25 cm",
+    "32 cm",
+    "28 cm"
+   ],
+   "32 − 7 − 7 = 18 cm.",
+   "🎀"
+  ],
+  [
+   "O panglică are 55 cm. Ana taie 19 cm, apoi Ion taie 8 cm. Câți centimetri rămân?",
+   "28 cm",
+   [
+    "36 cm",
+    "47 cm",
+    "44 cm"
+   ],
+   "55 − 19 − 8 = 28 cm.",
+   "🎀"
+  ],
+  [
+   "Un melc urcă 67 cm dimineața și 49 cm seara, apoi alunecă 104 cm. Câți centimetri a urcat de fapt?",
+   "12 cm",
+   [
+    "220 cm",
+    "116 cm",
+    "22 cm"
+   ],
+   "67 + 49 = 116; 116 − 104 = 12 cm.",
+   "🐌"
+  ],
+  [
+   "Adevărat sau fals? 1 km este mai lung decât 999 m.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "1 km = 1000 m.",
+   "⚖️"
+  ],
+  [
+   "O panglică are 59 cm. Ana taie 8 cm, apoi Ion taie 7 cm. Câți centimetri rămân?",
+   "44 cm",
+   [
+    "51 cm",
+    "52 cm",
+    "58 cm"
+   ],
+   "59 − 8 − 7 = 44 cm.",
+   "🎀"
+  ],
+  [
+   "O panglică are 34 cm. Ana taie 6 cm, apoi Ion taie 10 cm. Câți centimetri rămân?",
+   "18 cm",
+   [
+    "28 cm",
+    "24 cm",
+    "38 cm"
+   ],
+   "34 − 6 − 10 = 18 cm.",
+   "🎀"
+  ],
+  [
+   "O panglică are 39 cm. Ana taie 19 cm, apoi Ion taie 10 cm. Câți centimetri rămân?",
+   "10 cm",
+   [
+    "20 cm",
+    "29 cm",
+    "30 cm"
+   ],
+   "39 − 19 − 10 = 10 cm.",
+   "🎀"
+  ],
+  [
+   "Ordonează crescător: 1 m, 1 cm, 1 km, 1 dm",
+   "1 cm, 1 dm, 1 m, 1 km",
+   [
+    "1 km, 1 m, 1 dm, 1 cm",
+    "1 dm, 1 cm, 1 m, 1 km",
+    "1 cm, 1 m, 1 dm, 1 km"
+   ],
+   "cm < dm < m < km.",
+   "📶"
+  ],
+  [
+   "Care este mai lung: 1 m sau 8 dm?",
+   "1 m",
+   [
+    "8 dm",
+    "sunt egale",
+    "nu se poate ști"
+   ],
+   "1 m = 10 dm; comparăm 10 cu 8.",
+   "⚖️"
+  ],
+  [
+   "Un melc urcă 55 cm dimineața și 65 cm seara, apoi alunecă 32 cm. Câți centimetri a urcat de fapt?",
+   "88 cm",
+   [
+    "152 cm",
+    "120 cm",
+    "98 cm"
+   ],
+   "55 + 65 = 120; 120 − 32 = 88 cm.",
+   "🐌"
+  ],
+  [
+   "Ion a mers 3 km dimineața și de 2 ori mai mult după-amiaza. Câți kilometri a mers în total?",
+   "9 km",
+   [
+    "6 km",
+    "5 km",
+    "8 km"
+   ],
+   "După-amiaza 6 km; 3 + 6 = 9 km.",
+   "🚶"
+  ],
+  [
+   "Un biciclist merge 19 km pe zi, timp de 4 zile. Câți kilometri parcurge?",
+   "76 km",
+   [
+    "23 km",
+    "95 km",
+    "72 km"
+   ],
+   "4 × 19 = 76 km.",
+   "🚲"
+  ],
+  [
+   "O panglică are 43 cm. Ana taie 19 cm, apoi Ion taie 13 cm. Câți centimetri rămân?",
+   "11 cm",
+   [
+    "24 cm",
+    "30 cm",
+    "37 cm"
+   ],
+   "43 − 19 − 13 = 11 cm.",
+   "🎀"
+  ],
+  [
+   "Un melc urcă 89 cm dimineața și 33 cm seara, apoi alunecă 59 cm. Câți centimetri a urcat de fapt?",
+   "63 cm",
+   [
+    "181 cm",
+    "122 cm",
+    "73 cm"
+   ],
+   "89 + 33 = 122; 122 − 59 = 63 cm.",
+   "🐌"
+  ],
+  [
+   "Un melc urcă 68 cm dimineața și 59 cm seara, apoi alunecă 17 cm. Câți centimetri a urcat de fapt?",
+   "110 cm",
+   [
+    "144 cm",
+    "127 cm",
+    "120 cm"
+   ],
+   "68 + 59 = 127; 127 − 17 = 110 cm.",
+   "🐌"
+  ],
+  [
+   "Adevărat sau fals? 1 hm este mai scurt decât 1 dam.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "1 hm = 100 m, 1 dam = 10 m.",
+   "⚖️"
+  ],
+  [
+   "Care este mai lung: 1 m sau 95 cm?",
+   "1 m",
+   [
+    "95 cm",
+    "sunt egale",
+    "nu se poate ști"
+   ],
+   "1 m = 100 cm; comparăm 100 cu 95.",
+   "⚖️"
+  ],
+  [
+   "Un biciclist merge 20 km pe zi, timp de 5 zile. Câți kilometri parcurge?",
+   "100 km",
+   [
+    "25 km",
+    "120 km",
+    "95 km"
+   ],
+   "5 × 20 = 100 km.",
+   "🚲"
+  ],
+  [
+   "Ce unitate e de 1000 de ori mai mare decât metrul?",
+   "kilometrul",
+   [
+    "hectometrul",
+    "decametrul",
+    "decimetrul"
+   ],
+   "1 km = 1000 m.",
+   "🛣️"
+  ],
+  [
+   "O panglică are 33 cm. Ana taie 13 cm, apoi Ion taie 13 cm. Câți centimetri rămân?",
+   "7 cm",
+   [
+    "20 cm",
+    "33 cm",
+    "17 cm"
+   ],
+   "33 − 13 − 13 = 7 cm.",
+   "🎀"
+  ],
+  [
+   "Care este mai lung: 1 m sau 105 cm?",
+   "105 cm",
+   [
+    "1 m",
+    "sunt egale",
+    "nu se poate ști"
+   ],
+   "1 m = 100 cm; comparăm 100 cu 105.",
+   "⚖️"
+  ],
+  [
+   "Un biciclist merge 15 km pe zi, timp de 4 zile. Câți kilometri parcurge?",
+   "60 km",
+   [
+    "19 km",
+    "75 km",
+    "56 km"
+   ],
+   "4 × 15 = 60 km.",
+   "🚲"
+  ],
+  [
+   "Un melc urcă 71 cm dimineața și 78 cm seara, apoi alunecă 32 cm. Câți centimetri a urcat de fapt?",
+   "117 cm",
+   [
+    "181 cm",
+    "149 cm",
+    "127 cm"
+   ],
+   "71 + 78 = 149; 149 − 32 = 117 cm.",
+   "🐌"
+  ]
+ ]
+}

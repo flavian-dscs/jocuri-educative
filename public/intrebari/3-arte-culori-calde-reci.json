@@ -1,0 +1,1803 @@
+{
+ "id": "3-arte-culori-calde-reci",
+ "titlu": "Culori calde și culori reci",
+ "clasa": 3,
+ "materie": "arte",
+ "usor": [
+  [
+   "Care este o culoare caldă?",
+   "roșu",
+   [
+    "albastru",
+    "verde",
+    "violet"
+   ],
+   "Roșul ne amintește de foc.",
+   "🔥"
+  ],
+  [
+   "Care este o culoare caldă?",
+   "portocaliu",
+   [
+    "albastru",
+    "verde",
+    "violet"
+   ],
+   "Portocaliul e cald, ca soarele.",
+   "🍊"
+  ],
+  [
+   "Care este o culoare caldă?",
+   "galben",
+   [
+    "albastru",
+    "violet",
+    "verde-închis"
+   ],
+   "Galbenul e cald, ca lumina soarelui.",
+   "☀️"
+  ],
+  [
+   "Care este o culoare rece?",
+   "albastru",
+   [
+    "roșu",
+    "galben",
+    "portocaliu"
+   ],
+   "Albastrul ne amintește de apă și gheață.",
+   "❄️"
+  ],
+  [
+   "Care este o culoare rece?",
+   "verde",
+   [
+    "roșu",
+    "portocaliu",
+    "galben"
+   ],
+   "Verdele e rece.",
+   "🌲"
+  ],
+  [
+   "Care este o culoare rece?",
+   "violet",
+   [
+    "galben",
+    "portocaliu",
+    "roșu"
+   ],
+   "Violetul e rece.",
+   "🟣"
+  ],
+  [
+   "Care sunt culorile calde?",
+   "galben, portocaliu, roșu",
+   [
+    "verde, albastru, violet",
+    "alb, gri, negru",
+    "albastru, verde, gri"
+   ],
+   "Jumătatea caldă a roții.",
+   "🔥"
+  ],
+  [
+   "Care sunt culorile reci?",
+   "verde, albastru, violet",
+   [
+    "galben, portocaliu, roșu",
+    "alb, gri, negru",
+    "roșu, roz, galben"
+   ],
+   "Jumătatea rece a roții.",
+   "❄️"
+  ],
+  [
+   "Care culoare este neutră?",
+   "griul",
+   [
+    "roșul",
+    "verdele",
+    "galbenul"
+   ],
+   "Albul, negrul și griul sunt neutre.",
+   "⚪"
+  ],
+  [
+   "Care sunt culorile neutre?",
+   "alb, negru, gri",
+   [
+    "roșu, galben, albastru",
+    "verde, violet, portocaliu",
+    "roz, mov, bleu"
+   ],
+   "Ele nu sunt nici calde, nici reci.",
+   "⚫"
+  ],
+  [
+   "Albul este cald sau rece?",
+   "nici cald, nici rece",
+   [
+    "cald",
+    "rece",
+    "cald și rece în același timp"
+   ],
+   "Albul e neutru.",
+   "⚪"
+  ],
+  [
+   "De ce ne amintesc culorile calde?",
+   "de foc și soare",
+   [
+    "de gheață și zăpadă",
+    "de apă rece",
+    "de noapte"
+   ],
+   "Culorile calde sunt ca focul.",
+   "🔥"
+  ],
+  [
+   "De ce ne amintesc culorile reci?",
+   "de apă și gheață",
+   [
+    "de foc și soare",
+    "de un cuptor",
+    "de nisipul fierbinte"
+   ],
+   "Culorile reci sunt ca apa.",
+   "💧"
+  ],
+  [
+   "Ce culori are un apus de soare?",
+   "calde",
+   [
+    "reci",
+    "doar neutre",
+    "doar gri"
+   ],
+   "Apusul e roșu, portocaliu, galben.",
+   "🌅"
+  ],
+  [
+   "Ce culori are o noapte cu lună?",
+   "reci",
+   [
+    "calde",
+    "doar galben",
+    "doar portocaliu"
+   ],
+   "Noaptea e albastră și violetă.",
+   "🌃"
+  ],
+  [
+   "Câte culori calde sunt pe roata culorilor?",
+   "3",
+   [
+    "2",
+    "4",
+    "6"
+   ],
+   "Galben, portocaliu, roșu.",
+   "🎡"
+  ],
+  [
+   "Câte culori reci sunt pe roata culorilor?",
+   "3",
+   [
+    "1",
+    "5",
+    "6"
+   ],
+   "Verde, albastru, violet.",
+   "🎡"
+  ],
+  [
+   "Ce culoare pare că vine spre noi, în față?",
+   "roșul",
+   [
+    "albastrul",
+    "violetul",
+    "verdele"
+   ],
+   "Culorile calde par apropiate.",
+   "🔴"
+  ],
+  [
+   "Ce culoare pare că se depărtează?",
+   "albastrul",
+   [
+    "roșul",
+    "portocaliul",
+    "galbenul"
+   ],
+   "Culorile reci par departe.",
+   "🔵"
+  ],
+  [
+   "Cum par munții din depărtare?",
+   "albăstrui",
+   [
+    "roșii aprinși",
+    "portocalii",
+    "galbeni"
+   ],
+   "Ce e departe pare rece, albăstrui.",
+   "⛰️"
+  ],
+  [
+   "Cu ce culori pictăm zăpada?",
+   "reci",
+   [
+    "calde",
+    "doar roșu",
+    "doar portocaliu"
+   ],
+   "Zăpada e albă-albăstruie.",
+   "⛄"
+  ],
+  [
+   "Cu ce culori pictăm focul?",
+   "calde",
+   [
+    "reci",
+    "doar albastru",
+    "doar verde"
+   ],
+   "Focul e roșu, portocaliu, galben.",
+   "🔥"
+  ],
+  [
+   "Albastrul este o culoare caldă.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Albastrul e rece.",
+   "🔵"
+  ],
+  [
+   "Portocaliul este o culoare caldă.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Portocaliul e cald.",
+   "🟠"
+  ],
+  [
+   "Negrul este o culoare neutră.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Albul, negrul și griul sunt neutre.",
+   "⚫"
+  ],
+  [
+   "Violetul este o culoare caldă.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Violetul e rece.",
+   "🟣"
+  ],
+  [
+   "Ce culoare se potrivește cu orice culoare?",
+   "griul",
+   [
+    "roșul",
+    "verdele",
+    "portocaliul"
+   ],
+   "Neutrele se potrivesc cu orice.",
+   "⚪"
+  ],
+  [
+   "Ce simți la un tablou plin de roșu și portocaliu?",
+   "căldură",
+   [
+    "frig",
+    "răcoare",
+    "umezeală"
+   ],
+   "Culorile calde încălzesc.",
+   "🔥"
+  ],
+  [
+   "Ce simți la un tablou plin de albastru și verde?",
+   "răcoare",
+   [
+    "căldură",
+    "foc",
+    "arșiță"
+   ],
+   "Culorile reci răcoresc.",
+   "❄️"
+  ],
+  [
+   "Pe ce roată așezăm culorile?",
+   "pe roata culorilor",
+   [
+    "pe roata bicicletei",
+    "pe roata morii",
+    "pe un volan"
+   ],
+   "Roata culorilor e ca un tort cu felii.",
+   "🎡"
+  ],
+  [
+   "Câte felii are roata culorilor din lecție?",
+   "6",
+   [
+    "3",
+    "4",
+    "10"
+   ],
+   "Trei primare și trei binare.",
+   "🎡"
+  ],
+  [
+   "Cum se numește punerea unei culori calde lângă una rece?",
+   "contrast cald-rece",
+   [
+    "amestec de neutre",
+    "hașură",
+    "schiță"
+   ],
+   "Contrastul cald-rece face culorile vii.",
+   "🎨"
+  ],
+  [
+   "Ce culoare are flacăra lumânării?",
+   "galben-portocaliu",
+   [
+    "albastru-verzui",
+    "violet",
+    "gri închis"
+   ],
+   "Flacăra e caldă.",
+   "🕯️"
+  ],
+  [
+   "Ce culoare are marea?",
+   "albastru",
+   [
+    "portocaliu",
+    "roșu",
+    "galben"
+   ],
+   "Marea e rece.",
+   "🌊"
+  ],
+  [
+   "Ce culoare are un ghețar?",
+   "albastru-alb",
+   [
+    "roșu-aprins",
+    "portocaliu",
+    "galben-auriu"
+   ],
+   "Gheața e rece.",
+   "🧊"
+  ],
+  [
+   "Ce anotimp are mai multe culori calde, la frunze?",
+   "toamna",
+   [
+    "iarna",
+    "primăvara devreme",
+    "niciunul"
+   ],
+   "Frunzele de toamnă sunt galbene, roșii, portocalii.",
+   "🍂"
+  ],
+  [
+   "Ce anotimp are mai multe culori reci?",
+   "iarna",
+   [
+    "vara la plajă",
+    "toamna",
+    "nicio zi"
+   ],
+   "Iarna e albă și albăstruie.",
+   "❄️"
+  ],
+  [
+   "Ce culoare are soarele de amiază, în desene?",
+   "galben",
+   [
+    "albastru",
+    "violet",
+    "verde"
+   ],
+   "Galbenul e cald.",
+   "☀️"
+  ],
+  [
+   "Ce culoare are o frunză de mentă?",
+   "verde",
+   [
+    "portocaliu",
+    "roșu",
+    "galben"
+   ],
+   "Verdele e rece.",
+   "🌿"
+  ],
+  [
+   "Pe ce fond se vede bine o portocală?",
+   "albastru",
+   [
+    "galben",
+    "portocaliu",
+    "roșu-portocaliu"
+   ],
+   "Caldul lângă rece sare în ochi.",
+   "🍊"
+  ],
+  [
+   "Pe ce fond se pierde o portocală?",
+   "galben",
+   [
+    "albastru",
+    "violet",
+    "verde"
+   ],
+   "Culorile apropiate se confundă.",
+   "🍊"
+  ],
+  [
+   "Vrei ca un mac roșu să iasă în evidență. Ce fond alegi?",
+   "verde",
+   [
+    "portocaliu",
+    "roz",
+    "roșu-închis"
+   ],
+   "Roșul pe verde sare în ochi.",
+   "🌺"
+  ],
+  [
+   "În față pictăm cu culori…",
+   "calde, puternice",
+   [
+    "reci, palide",
+    "gri, șterse",
+    "doar albe"
+   ],
+   "Culorile calde aduc în față.",
+   "🖼️"
+  ],
+  [
+   "În depărtare pictăm cu culori…",
+   "reci, palide",
+   [
+    "calde, puternice",
+    "roșii, aprinse",
+    "galbene, vii"
+   ],
+   "Culorile reci depărtează.",
+   "🏔️"
+  ],
+  [
+   "Cum se văd munții apropiați?",
+   "verzi și cafenii",
+   [
+    "albăstrui și cenușii",
+    "violeți, pierduți în ceață",
+    "albi ca laptele"
+   ],
+   "Ce e aproape are culori mai vii.",
+   "⛰️"
+  ],
+  [
+   "Ce culori are o noapte de iarnă?",
+   "albastru și violet",
+   [
+    "roșu și portocaliu",
+    "galben și auriu",
+    "roșu și galben"
+   ],
+   "Noaptea de iarnă e rece.",
+   "🌌"
+  ],
+  [
+   "Ce culoare îi dai ferestrei luminate într-o seară de iarnă?",
+   "galben",
+   [
+    "albastru",
+    "violet",
+    "verde-închis"
+   ],
+   "Lumina din casă e caldă.",
+   "🪟"
+  ],
+  [
+   "Ce culori sunt pe o jumătate a roții?",
+   "culorile calde",
+   [
+    "toate neutrele",
+    "doar albul",
+    "doar negrul"
+   ],
+   "O jumătate caldă, una rece.",
+   "🎡"
+  ],
+  [
+   "Ce culoare are cerul la apus?",
+   "portocaliu",
+   [
+    "verde",
+    "albastru-închis",
+    "gri-albăstrui"
+   ],
+   "Apusul e cald.",
+   "🌇"
+  ],
+  [
+   "Ce culoare are un cub de gheață în desen?",
+   "bleu",
+   [
+    "roșu",
+    "portocaliu",
+    "galben"
+   ],
+   "Gheața e rece.",
+   "🧊"
+  ],
+  [
+   "Culorile calde și reci puse alături par mai vii.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Acesta e contrastul cald-rece.",
+   "🎨"
+  ],
+  [
+   "Griul este o culoare caldă.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Griul e neutru.",
+   "⚪"
+  ],
+  [
+   "Ce culoare e caldă: roșu sau albastru?",
+   "roșu",
+   [
+    "albastru",
+    "amândouă",
+    "niciuna"
+   ],
+   "Roșul e cald.",
+   "🔴"
+  ],
+  [
+   "Ce culoare e rece: galben sau verde?",
+   "verde",
+   [
+    "galben",
+    "amândouă",
+    "niciuna"
+   ],
+   "Verdele e rece.",
+   "🟢"
+  ],
+  [
+   "Ce culoare e caldă: violet sau portocaliu?",
+   "portocaliu",
+   [
+    "violet",
+    "amândouă",
+    "niciuna"
+   ],
+   "Portocaliul e cald.",
+   "🟠"
+  ]
+ ],
+ "normal": [
+  [
+   "Pictăm un peisaj. Cum colorăm dealurile din depărtare?",
+   "albăstrui și palid",
+   [
+    "roșu aprins",
+    "portocaliu puternic",
+    "galben strălucitor"
+   ],
+   "Culorile reci, palide, depărtează.",
+   "🏞️"
+  ],
+  [
+   "Pictăm un copac chiar în față. Ce culori folosim?",
+   "calde, puternice",
+   [
+    "reci, palide",
+    "doar gri",
+    "albăstrui, șterse"
+   ],
+   "Culorile calde par apropiate.",
+   "🌳"
+  ],
+  [
+   "Pe afiș scrii cu portocaliu. Ce fond alegi ca să se vadă de departe?",
+   "albastru",
+   [
+    "galben",
+    "roșu",
+    "portocaliu deschis"
+   ],
+   "Contrastul cald-rece se vede bine.",
+   "🪧"
+  ],
+  [
+   "Ce culoare face un măr roșu să „sară în ochi”?",
+   "un fond verde",
+   [
+    "un fond roșu",
+    "un fond portocaliu",
+    "un fond roz-aprins"
+   ],
+   "Roșul și verdele fac contrast cald-rece.",
+   "🍎"
+  ],
+  [
+   "Ce fond face o lămâie să se piardă?",
+   "un fond galben",
+   [
+    "un fond violet",
+    "un fond albastru",
+    "un fond verde-închis"
+   ],
+   "Galben pe galben nu se vede.",
+   "🍋"
+  ],
+  [
+   "Unde stă fiecare culoare binară pe roată?",
+   "între cele două primare ale ei",
+   [
+    "lângă culorile neutre",
+    "în centrul roții",
+    "în afara roții"
+   ],
+   "Portocaliul e între roșu și galben.",
+   "🎡"
+  ],
+  [
+   "Care culoare caldă stă între roșu și galben?",
+   "portocaliu",
+   [
+    "violet",
+    "verde",
+    "albastru"
+   ],
+   "Portocaliul e între ele.",
+   "🎡"
+  ],
+  [
+   "Care culoare rece stă între albastru și galben, pe roată?",
+   "verde",
+   [
+    "violet",
+    "portocaliu",
+    "roșu"
+   ],
+   "Verdele e între galben și albastru.",
+   "🎡"
+  ],
+  [
+   "Care culoare rece stă între roșu și albastru, pe roată?",
+   "violet",
+   [
+    "verde",
+    "portocaliu",
+    "galben"
+   ],
+   "Violetul e între roșu și albastru.",
+   "🎡"
+  ],
+  [
+   "Tăiem roata în două. Ce jumătate are galbenul?",
+   "pe cea caldă",
+   [
+    "pe cea rece",
+    "pe cea neutră",
+    "pe amândouă"
+   ],
+   "Galbenul e cald.",
+   "🎡"
+  ],
+  [
+   "Tăiem roata în două. Ce jumătate are violetul?",
+   "pe cea rece",
+   [
+    "pe cea caldă",
+    "pe cea neutră",
+    "nicio jumătate"
+   ],
+   "Violetul e rece.",
+   "🎡"
+  ],
+  [
+   "De ce munții îndepărtați par albăstrui?",
+   "aerul și ceața îi fac reci",
+   [
+    "sunt vopsiți albastru",
+    "sunt făcuți din gheață",
+    "sunt mai mici"
+   ],
+   "Distanța face culorile reci și palide.",
+   "🏔️"
+  ],
+  [
+   "Ce trucuri pot face culorile?",
+   "să apropie sau să depărteze",
+   [
+    "să cânte o melodie",
+    "să scrie singure",
+    "să miroasă frumos"
+   ],
+   "Caldele apropie, recile depărtează.",
+   "🪄"
+  ],
+  [
+   "Ce sentiment dă un tablou cu albastru și violet?",
+   "liniște, răcoare",
+   [
+    "veselie fierbinte",
+    "căldură de foc",
+    "arșiță de vară"
+   ],
+   "Culorile reci liniștesc.",
+   "🌙"
+  ],
+  [
+   "Ce sentiment dă un tablou cu roșu și portocaliu?",
+   "energie, căldură",
+   [
+    "liniște rece",
+    "frig de iarnă",
+    "somn"
+   ],
+   "Culorile calde energizează.",
+   "🔥"
+  ],
+  [
+   "Ce culori folosești pentru un tablou cu un foc de tabără noaptea?",
+   "foc cald, noapte rece",
+   [
+    "totul cald",
+    "totul rece",
+    "totul gri"
+   ],
+   "Contrastul cald-rece face focul să strălucească.",
+   "🏕️"
+  ],
+  [
+   "Ce culori folosești pentru o seară de iarnă cu fereastră luminată?",
+   "zăpadă rece, fereastră caldă",
+   [
+    "zăpadă caldă, fereastră rece",
+    "totul portocaliu",
+    "totul gri"
+   ],
+   "Contrastul face casa primitoare.",
+   "🏠"
+  ],
+  [
+   "Un pește portocaliu înoată în apă. Ce culoare are apa ca să-l vedem bine?",
+   "albastră",
+   [
+    "portocalie",
+    "galbenă",
+    "roșiatică"
+   ],
+   "Caldul pe rece se vede bine.",
+   "🐠"
+  ],
+  [
+   "Care pereche face contrast cald-rece?",
+   "roșu și verde",
+   [
+    "roșu și portocaliu",
+    "albastru și violet",
+    "galben și portocaliu"
+   ],
+   "Una caldă, una rece.",
+   "🎨"
+  ],
+  [
+   "Care pereche NU face contrast cald-rece?",
+   "albastru și verde",
+   [
+    "galben și violet",
+    "portocaliu și albastru",
+    "roșu și verde"
+   ],
+   "Amândouă sunt reci.",
+   "🎨"
+  ],
+  [
+   "Care pereche e formată din două culori calde?",
+   "galben și portocaliu",
+   [
+    "galben și verde",
+    "roșu și albastru",
+    "violet și roșu"
+   ],
+   "Amândouă sunt calde.",
+   "🔥"
+  ],
+  [
+   "Care pereche e formată din două culori reci?",
+   "verde și violet",
+   [
+    "verde și roșu",
+    "albastru și galben",
+    "portocaliu și violet"
+   ],
+   "Amândouă sunt reci.",
+   "❄️"
+  ],
+  [
+   "Ce culoare neutră pui lângă orice altă culoare, fără grijă?",
+   "alb, negru sau gri",
+   [
+    "roșu aprins",
+    "verde crud",
+    "portocaliu"
+   ],
+   "Neutrele se potrivesc cu orice.",
+   "⚪"
+  ],
+  [
+   "Ce culori folosești pentru o zi fierbinte de vară, pe plajă?",
+   "calde, cu galben și portocaliu",
+   [
+    "reci, cu albastru închis",
+    "doar gri",
+    "doar negru"
+   ],
+   "Căldura se arată cu culori calde.",
+   "🏖️"
+  ],
+  [
+   "Ce culori folosești pentru o pădure în ceață?",
+   "reci, palide",
+   [
+    "calde, aprinse",
+    "roșu și portocaliu",
+    "galben strălucitor"
+   ],
+   "Ceața răcește și estompează.",
+   "🌫️"
+  ],
+  [
+   "Care e intrusul: galben, portocaliu, roșu, …",
+   "albastru",
+   [
+    "roșu-aprins",
+    "galben-auriu",
+    "portocaliu-închis"
+   ],
+   "Albastrul e rece.",
+   "🔵"
+  ],
+  [
+   "Care e intrusul: verde, albastru, violet, …",
+   "portocaliu",
+   [
+    "verde-închis",
+    "albastru-deschis",
+    "violet-închis"
+   ],
+   "Portocaliul e cald.",
+   "🟠"
+  ],
+  [
+   "Care e intrusul: alb, negru, gri, …",
+   "roșu",
+   [
+    "gri-deschis",
+    "gri-închis",
+    "alb-murdar"
+   ],
+   "Roșul nu e neutru.",
+   "🔴"
+  ],
+  [
+   "Ce culoare pare mai aproape: un trandafir roșu sau un iris violet, la aceeași distanță?",
+   "trandafirul roșu",
+   [
+    "irisul violet",
+    "la fel de aproape",
+    "niciunul"
+   ],
+   "Roșul, cald, pare mai aproape.",
+   "🌹"
+  ],
+  [
+   "Ce culoare pare mai departe: o casă galbenă sau un deal albăstrui?",
+   "dealul albăstrui",
+   [
+    "casa galbenă",
+    "la fel de departe",
+    "niciuna"
+   ],
+   "Albăstruiul depărtează.",
+   "🏡"
+  ],
+  [
+   "Cum faci ca soarele să strălucească pe cer?",
+   "galben pe fond albastru",
+   [
+    "galben pe fond galben",
+    "galben pe fond portocaliu",
+    "gri pe fond gri"
+   ],
+   "Contrastul cald-rece îl face viu.",
+   "☀️"
+  ],
+  [
+   "Un desen are cerul albastru și un balon roșu. Ce iese în evidență?",
+   "balonul",
+   [
+    "cerul",
+    "amândouă la fel",
+    "nimic"
+   ],
+   "Caldul pe rece sare în ochi.",
+   "🎈"
+  ],
+  [
+   "Ce faci ca un nor să pară departe?",
+   "îl pictezi rece, palid",
+   [
+    "îl pictezi roșu aprins",
+    "îl pictezi portocaliu",
+    "îl pictezi foarte închis"
+   ],
+   "Culorile reci, palide, depărtează.",
+   "☁️"
+  ],
+  [
+   "Ce culoare are lumina unui bec în casă?",
+   "galbenă, caldă",
+   [
+    "albastră, rece",
+    "verde",
+    "violetă"
+   ],
+   "Lumina caldă e primitoare.",
+   "💡"
+  ],
+  [
+   "Ce culoare are umbra pe zăpadă, într-un tablou?",
+   "albăstruie",
+   [
+    "portocalie",
+    "roșie",
+    "galbenă"
+   ],
+   "Umbrele pe zăpadă sunt reci.",
+   "❄️"
+  ],
+  [
+   "Ce culori are o dimineață senină de iarnă?",
+   "reci, cu albastru și alb",
+   [
+    "calde, cu roșu și portocaliu",
+    "doar maro",
+    "doar negru"
+   ],
+   "Iarna dimineața e rece.",
+   "🌨️"
+  ],
+  [
+   "De ce un apus pare cald?",
+   "e plin de roșu și portocaliu",
+   [
+    "e plin de albastru",
+    "e plin de verde",
+    "e gri"
+   ],
+   "Culorile calde încălzesc imaginea.",
+   "🌅"
+  ],
+  [
+   "Pe care parte a roții e verdele?",
+   "pe partea rece",
+   [
+    "pe partea caldă",
+    "în mijloc",
+    "în afara roții"
+   ],
+   "Verdele e rece.",
+   "🎡"
+  ],
+  [
+   "Ce culoare neutră închide un desen?",
+   "negrul",
+   [
+    "albul",
+    "galbenul",
+    "portocaliul"
+   ],
+   "Negrul e neutru și închis.",
+   "⚫"
+  ],
+  [
+   "Ce culoare neutră luminează un desen?",
+   "albul",
+   [
+    "negrul",
+    "roșul",
+    "violetul"
+   ],
+   "Albul e neutru și luminos.",
+   "⚪"
+  ],
+  [
+   "Culorile neutre se găsesc pe roata culorilor din lecție.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Roata are doar trei primare și trei binare.",
+   "🎡"
+  ],
+  [
+   "Un deal albastru pare mai aproape decât unul roșu.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Roșul pare mai aproape.",
+   "⛰️"
+  ],
+  [
+   "Galbenul pe fond violet se vede foarte bine.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Cald pe rece = contrast puternic.",
+   "🟡"
+  ],
+  [
+   "Ce faci ca o portocală să nu se piardă pe masă?",
+   "pui o față de masă albastră",
+   [
+    "pui o față de masă galbenă",
+    "pui o față de masă portocalie",
+    "o pictezi gri"
+   ],
+   "Contrastul cald-rece o scoate în evidență.",
+   "🍊"
+  ],
+  [
+   "Pentru un afiș de iarnă, ce culori domină?",
+   "reci",
+   [
+    "calde",
+    "doar portocaliu",
+    "doar roșu"
+   ],
+   "Iarna o arătăm cu culori reci.",
+   "⛄"
+  ],
+  [
+   "Pentru un afiș de vară la mare, ce culori pui pentru soare și nisip?",
+   "calde",
+   [
+    "reci",
+    "doar neutre",
+    "doar violet"
+   ],
+   "Soarele și nisipul sunt calde.",
+   "🏖️"
+  ],
+  [
+   "Ce culori ai pune la o pictură cu o pădure de toamnă?",
+   "galben, portocaliu, roșu",
+   [
+    "albastru, violet, verde-albăstrui",
+    "alb și gri",
+    "doar negru"
+   ],
+   "Toamna frunzele sunt calde.",
+   "🍁"
+  ],
+  [
+   "Ce culori ai pune pentru un lac de munte?",
+   "albastru și verde",
+   [
+    "roșu și portocaliu",
+    "galben și roșu",
+    "portocaliu și roz"
+   ],
+   "Apa e rece.",
+   "🏞️"
+  ],
+  [
+   "Ce face o culoare caldă pusă lângă una rece?",
+   "amândouă par mai vii",
+   [
+    "amândouă se pierd",
+    "devin gri",
+    "dispar"
+   ],
+   "Contrastul le întărește.",
+   "✨"
+  ],
+  [
+   "Pictezi un deal aproape și unul departe. Ce dai celui din față?",
+   "verde-gălbui, cald",
+   [
+    "albastru palid",
+    "violet șters",
+    "gri-albăstrui"
+   ],
+   "Ce e în față are culori mai calde.",
+   "🏞️"
+  ],
+  [
+   "Ce culoare îi dai unei pisici roșcate, ca să iasă din iarba verde?",
+   "portocaliu",
+   [
+    "verde",
+    "verde-închis",
+    "albastru-verzui"
+   ],
+   "Portocaliul pe verde contrastează.",
+   "🐈"
+  ],
+  [
+   "Un tablou are doar albastru, verde și violet. Cum e?",
+   "rece, liniștit",
+   [
+    "cald, fierbinte",
+    "plin de foc",
+    "neutru, gri"
+   ],
+   "Toate trei sunt reci.",
+   "🌊"
+  ],
+  [
+   "Un tablou are doar galben, roșu și portocaliu. Cum e?",
+   "cald, plin de energie",
+   [
+    "rece, liniștit",
+    "gri, șters",
+    "înghețat"
+   ],
+   "Toate trei sunt calde.",
+   "🔥"
+  ],
+  [
+   "Ce culoare îi dai lunii pe un cer violet?",
+   "galben-pal",
+   [
+    "violet",
+    "albastru-închis",
+    "verde-închis"
+   ],
+   "Galbenul pe violet se vede bine.",
+   "🌕"
+  ],
+  [
+   "Cum pictezi un drum care se pierde în zare?",
+   "cald în față, rece în spate",
+   [
+    "rece în față, cald în spate",
+    "totul roșu",
+    "totul negru"
+   ],
+   "Culorile reci depărtează.",
+   "🛤️"
+  ]
+ ],
+ "greu": [
+  [
+   "Vrei ca munții din spate să pară foarte departe. Ce faci?",
+   "îi pictezi albăstrui, palizi",
+   [
+    "îi pictezi roșii, aprinși",
+    "îi pictezi cu contur negru gros",
+    "îi faci mai mari decât casa"
+   ],
+   "Culorile reci, palide depărtează.",
+   "🏔️"
+  ],
+  [
+   "Ai un fond albastru. Ce culoare alegi ca titlul să sară în ochi?",
+   "portocaliu",
+   [
+    "violet",
+    "verde",
+    "albastru-închis"
+   ],
+   "Portocaliul e opus albastrului.",
+   "🪧"
+  ],
+  [
+   "Ai un fond violet. Ce culoare alegi pentru o stea care să strălucească?",
+   "galben",
+   [
+    "albastru",
+    "verde-închis",
+    "violet-deschis"
+   ],
+   "Galbenul e opus violetului.",
+   "⭐"
+  ],
+  [
+   "Ai un fond verde. Ce culoare alegi pentru o floare care să se vadă?",
+   "roșu",
+   [
+    "albastru",
+    "verde-deschis",
+    "violet-închis"
+   ],
+   "Roșul e opus verdelui.",
+   "🌺"
+  ],
+  [
+   "Ce perechi sunt opuse pe roată și fac contrast cald-rece puternic?",
+   "roșu–verde, galben–violet",
+   [
+    "roșu–portocaliu, galben–roșu",
+    "verde–albastru, albastru–violet",
+    "alb–gri, negru–gri"
+   ],
+   "Fiecare caldă are în față o rece.",
+   "🎡"
+  ],
+  [
+   "Care e perechea opusă a portocaliului?",
+   "albastru",
+   [
+    "roșu",
+    "galben",
+    "verde-gălbui"
+   ],
+   "Portocaliul e opus albastrului.",
+   "🎡"
+  ],
+  [
+   "Un pictor vrea o noapte rece, dar cu un singur punct cald. Ce pune cald?",
+   "un felinar aprins",
+   [
+    "cerul înstelat",
+    "luna albăstruie",
+    "zăpada"
+   ],
+   "Un punct cald pe fond rece atrage privirea.",
+   "🏮"
+  ],
+  [
+   "Un tablou de vară e tot cald. Ce adaugi ca să-l faci mai viu?",
+   "puțin albastru pe cer",
+   [
+    "mai mult portocaliu",
+    "mai mult roșu",
+    "mai mult galben"
+   ],
+   "Contrastul cald-rece înviorează.",
+   "🌞"
+  ],
+  [
+   "De ce o portocală pe o masă galbenă aproape se pierde?",
+   "galbenul și portocaliul sunt calde, apropiate",
+   [
+    "galbenul e rece",
+    "portocala e prea mare",
+    "masa e neagră"
+   ],
+   "Culorile din aceeași jumătate nu contrastează.",
+   "🍊"
+  ],
+  [
+   "Ce face un pictor ca drumul să pară că duce departe?",
+   "culori calde jos, reci spre orizont",
+   [
+    "culori reci jos, calde sus",
+    "același roșu peste tot",
+    "doar negru"
+   ],
+   "Recile depărtează.",
+   "🛤️"
+  ],
+  [
+   "Un copil pictează munții din fund roșii și copacul din față albastru. Ce efect apare?",
+   "munții par prea aproape",
+   [
+    "munții par foarte departe",
+    "copacul pare foarte aproape",
+    "nimic nu se schimbă"
+   ],
+   "Roșul aduce în față.",
+   "⛰️"
+  ],
+  [
+   "Un verde „cald”, ca iarba în soare, are mai mult…",
+   "mai mult galben",
+   [
+    "mai mult albastru",
+    "mai mult violet",
+    "mai mult gri"
+   ],
+   "Galbenul încălzește verdele.",
+   "🌿"
+  ],
+  [
+   "Un violet mai „rece” are mai mult…",
+   "mai mult albastru",
+   [
+    "mai mult roșu",
+    "mai mult galben",
+    "mai mult portocaliu"
+   ],
+   "Albastrul răcește violetul.",
+   "🟣"
+  ],
+  [
+   "Ce culoare face un roșu mai „rece”, spre violet?",
+   "albastrul adăugat",
+   [
+    "galbenul adăugat",
+    "portocaliul adăugat",
+    "nimic"
+   ],
+   "Albastrul trage roșul spre rece.",
+   "🔴"
+  ],
+  [
+   "Ce culoare face un albastru mai „cald”, spre verde?",
+   "galbenul adăugat",
+   [
+    "violetul adăugat",
+    "roșul adăugat",
+    "negrul adăugat"
+   ],
+   "Galbenul trage albastrul spre verde.",
+   "🔵"
+  ],
+  [
+   "Pictezi un castel de gheață. Ce culoare pui la steagul din vârf, ca să atragă privirea?",
+   "roșu",
+   [
+    "albastru-deschis",
+    "violet-pal",
+    "alb-albăstrui"
+   ],
+   "Un punct cald pe un întreg rece.",
+   "🏰"
+  ],
+  [
+   "Ce culori dau impresia de dimineață rece, devreme?",
+   "albastru-pal și violet",
+   [
+    "roșu și portocaliu aprins",
+    "galben de amiază",
+    "maro"
+   ],
+   "Dimineața devreme e răcoroasă.",
+   "🌄"
+  ],
+  [
+   "Ce culori dau impresia de seară caldă de vară?",
+   "portocaliu și roșu",
+   [
+    "albastru și verde",
+    "alb și gri",
+    "violet și bleu"
+   ],
+   "Seara de vară e caldă.",
+   "🌇"
+  ],
+  [
+   "Pictorul pune lângă un trandafir roșu frunze verzi. De ce?",
+   "ca trandafirul să pară mai viu",
+   [
+    "ca să-l ascundă",
+    "ca să-l facă gri",
+    "ca să pară rece"
+   ],
+   "Contrastul cald-rece.",
+   "🌹"
+  ],
+  [
+   "Ce culoare neutră ai pune ca să nu strici contrastul cald-rece?",
+   "gri",
+   [
+    "violet",
+    "portocaliu",
+    "verde"
+   ],
+   "Neutrele se potrivesc cu orice.",
+   "⚪"
+  ],
+  [
+   "Un afiș are fond roșu și litere portocalii. Ce problemă are?",
+   "contrast slab, ambele calde",
+   [
+    "contrast prea puternic",
+    "literele sunt reci",
+    "fondul e neutru"
+   ],
+   "Culorile din aceeași jumătate se confundă.",
+   "🪧"
+  ],
+  [
+   "Un afiș are fond albastru și litere verzi. Ce problemă are?",
+   "contrast slab, ambele reci",
+   [
+    "contrast prea puternic",
+    "literele sunt calde",
+    "fondul e neutru"
+   ],
+   "Recile alăturate se confundă.",
+   "🪧"
+  ],
+  [
+   "Ce afiș se vede cel mai bine?",
+   "litere galbene pe violet",
+   [
+    "litere portocalii pe roșu",
+    "litere verzi pe albastru",
+    "litere galbene pe alb"
+   ],
+   "Galben–violet e contrast cald-rece puternic.",
+   "👀"
+  ],
+  [
+   "Care obiect ar fi pictat cel mai probabil cu culori reci?",
+   "un ghețar",
+   [
+    "un foc de tabără",
+    "un câmp de floarea-soarelui",
+    "un apus de vară"
+   ],
+   "Gheața e rece.",
+   "🧊"
+  ],
+  [
+   "Care obiect ar fi pictat cel mai probabil cu culori calde?",
+   "o sobă încinsă",
+   [
+    "o pădure de brazi iarna",
+    "un lac de munte",
+    "o noapte cu lună"
+   ],
+   "Soba e fierbinte.",
+   "🔥"
+  ],
+  [
+   "În ce ordine pui culorile, de aproape spre departe, într-un peisaj?",
+   "roșu, verde, albastru-pal",
+   [
+    "albastru-pal, verde, roșu",
+    "verde, albastru, roșu",
+    "gri, roșu, galben"
+   ],
+   "De la cald la rece.",
+   "🏞️"
+  ],
+  [
+   "Câte culori calde și câte reci sunt pe roata cu 6 felii?",
+   "3 calde și 3 reci",
+   [
+    "2 calde și 4 reci",
+    "4 calde și 2 reci",
+    "6 calde"
+   ],
+   "Roata se împarte în două jumătăți egale.",
+   "🎡"
+  ],
+  [
+   "Ce culoare e caldă, dar stă lângă una rece pe roată?",
+   "galbenul, lângă verde",
+   [
+    "roșul, lângă portocaliu",
+    "portocaliul, lângă galben",
+    "albastrul, lângă verde"
+   ],
+   "Galbenul e vecin cu verdele.",
+   "🎡"
+  ],
+  [
+   "Ce culoare rece stă lângă roșu pe roată?",
+   "violet",
+   [
+    "verde",
+    "albastru",
+    "galben"
+   ],
+   "Violetul e între roșu și albastru.",
+   "🎡"
+  ],
+  [
+   "Ce culoare rece stă lângă galben pe roată?",
+   "verde",
+   [
+    "violet",
+    "albastru",
+    "portocaliu"
+   ],
+   "Verdele e între galben și albastru.",
+   "🎡"
+  ],
+  [
+   "De ce munții apropiați par verzi și cafenii, iar cei de departe albăstrui?",
+   "aerul dintre noi și munte îi răcește",
+   [
+    "munții de departe sunt vopsiți",
+    "noaptea vine mai devreme acolo",
+    "sunt alți munți, de gheață"
+   ],
+   "Distanța face culorile mai reci și mai palide.",
+   "⛰️"
+  ],
+  [
+   "Pictezi un portret vesel. Ce culori domină?",
+   "calde",
+   [
+    "reci",
+    "doar neutre",
+    "doar negru"
+   ],
+   "Caldele dau veselie.",
+   "😊"
+  ],
+  [
+   "Pictezi un vis liniștit. Ce culori domină?",
+   "reci",
+   [
+    "calde",
+    "roșu aprins",
+    "portocaliu"
+   ],
+   "Recile dau liniște.",
+   "😴"
+  ],
+  [
+   "O casă galbenă pe fond albastru pare…",
+   "mai aproape, mai vie",
+   [
+    "mai departe, ștearsă",
+    "la fel ca fondul",
+    "invizibilă"
+   ],
+   "Galbenul cald iese în față.",
+   "🏠"
+  ],
+  [
+   "O casă albastră pe fond galben pare…",
+   "mai retrasă",
+   [
+    "sare în față mai mult decât fondul",
+    "fierbinte",
+    "neutră"
+   ],
+   "Albastrul rece se retrage.",
+   "🏠"
+  ],
+  [
+   "Ce face griul pus între roșu și verde?",
+   "le liniștește",
+   [
+    "le aprinde și mai tare",
+    "le face calde",
+    "le face reci"
+   ],
+   "Neutrul calmează contrastul.",
+   "⚪"
+  ],
+  [
+   "De ce în tablourile de iarnă fereastra luminată pare primitoare?",
+   "e caldă, pe fond rece",
+   [
+    "e rece, pe fond rece",
+    "e neutră",
+    "e neagră"
+   ],
+   "Contrastul o evidențiază.",
+   "🪟"
+  ],
+  [
+   "Care tablou dă cea mai mare senzație de adâncime?",
+   "față caldă, fund rece și palid",
+   [
+    "totul cald și puternic",
+    "totul rece și palid",
+    "față rece, fund cald"
+   ],
+   "Caldul aduce, recele depărtează.",
+   "🖼️"
+  ],
+  [
+   "Ce efect are o rochie roșie pe o scenă albastră?",
+   "rochia iese în evidență",
+   [
+    "rochia dispare",
+    "scena pare mai aproape",
+    "nu se vede nimic"
+   ],
+   "Contrastul cald-rece.",
+   "👗"
+  ],
+  [
+   "Culorile calde par să vină spre noi.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Ele par apropiate.",
+   "🔴"
+  ],
+  [
+   "Albul și negrul fac parte din jumătatea rece a roții.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Sunt neutre, nu sunt pe roată.",
+   "⚫"
+  ],
+  [
+   "Contrastul cald-rece face culorile mai șterse.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Le face mai vii.",
+   "✨"
+  ],
+  [
+   "Ce culoare alegi pentru un fular, ca să se vadă pe zăpadă albăstruie?",
+   "roșu",
+   [
+    "albastru",
+    "alb",
+    "violet-pal"
+   ],
+   "Roșul cald pe rece se vede.",
+   "🧣"
+  ],
+  [
+   "Ce culoare alegi pentru cer, ca o casă portocalie să iasă bine?",
+   "albastru",
+   [
+    "portocaliu",
+    "galben",
+    "roșu"
+   ],
+   "Albastrul e opus portocaliului.",
+   "🏠"
+  ],
+  [
+   "Ce culoare îi lipsește unui tablou cu galben, portocaliu, roșu, ca să aibă contrast?",
+   "o culoare rece",
+   [
+    "încă o culoare caldă",
+    "mai mult roșu",
+    "mai mult galben"
+   ],
+   "Fără rece, nu e contrast cald-rece.",
+   "🎨"
+  ],
+  [
+   "Ce ai pune în prim-plan, la un tablou cu marea?",
+   "nisip galben-portocaliu",
+   [
+    "un val albastru-pal în depărtare",
+    "orizontul gri",
+    "cerul albastru"
+   ],
+   "Caldul aduce în față.",
+   "🏖️"
+  ],
+  [
+   "Un deal e pictat cu violet palid. Unde pare că se află?",
+   "departe",
+   [
+    "chiar în față",
+    "lângă privitor",
+    "în mijlocul camerei"
+   ],
+   "Violetul palid e rece.",
+   "⛰️"
+  ],
+  [
+   "Un copac e pictat cu portocaliu puternic. Unde pare că se află?",
+   "aproape",
+   [
+    "foarte departe",
+    "în ceață",
+    "în spatele munților"
+   ],
+   "Caldul puternic aduce în față.",
+   "🌳"
+  ],
+  [
+   "Ce culoare e mai „caldă”: un verde-gălbui sau un verde-albăstrui?",
+   "verde-gălbui",
+   [
+    "verde-albăstrui",
+    "sunt la fel",
+    "niciunul"
+   ],
+   "Galbenul încălzește.",
+   "🌿"
+  ],
+  [
+   "Ce culoare e mai „rece”: un roșu-violet sau un roșu-portocaliu?",
+   "roșu-violet",
+   [
+    "roșu-portocaliu",
+    "sunt la fel",
+    "niciunul"
+   ],
+   "Violetul răcește roșul.",
+   "🔴"
+  ],
+  [
+   "Pictezi un nor la apus. Ce culori îi dai?",
+   "roz și portocaliu",
+   [
+    "albastru-închis",
+    "verde",
+    "gri-albăstrui"
+   ],
+   "La apus norii prind culori calde.",
+   "☁️"
+  ],
+  [
+   "Ce simt cei care privesc o cameră pictată toată în albastru-închis?",
+   "răcoare, poate tristețe",
+   [
+    "căldură puternică",
+    "foame",
+    "arșiță"
+   ],
+   "Recile răcoresc.",
+   "🔵"
+  ],
+  [
+   "Ce simt cei care privesc o cameră pictată în galben luminos?",
+   "veselie și căldură",
+   [
+    "frig",
+    "tristețe adâncă",
+    "teamă"
+   ],
+   "Galbenul încălzește.",
+   "🟡"
+  ],
+  [
+   "Pentru un contrast cald-rece cât mai puternic, alegi culori…",
+   "opuse pe roată",
+   [
+    "vecine pe roată",
+    "neutre",
+    "din aceeași jumătate"
+   ],
+   "Opusele contrastează cel mai mult.",
+   "🎡"
+  ],
+  [
+   "Pictezi o lumânare aprinsă într-o cameră albastră, întunecată. Ce culoare are flacăra?",
+   "galben-portocaliu",
+   [
+    "albastru-închis",
+    "violet-închis",
+    "verde-albăstrui"
+   ],
+   "Flacăra caldă strălucește pe fondul rece.",
+   "🕯️"
+  ]
+ ]
+}

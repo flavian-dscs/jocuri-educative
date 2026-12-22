@@ -1,0 +1,1863 @@
+{
+ "id": "4-matematica-ordinea-operatiilor-paranteze",
+ "titlu": "Ordinea efectuării operațiilor: paranteze rotunde și pătrate",
+ "clasa": 4,
+ "materie": "matematica",
+ "usor": [
+  [
+   "(20 + 13) × 6 = ?",
+   "198",
+   [
+    "98",
+    "39",
+    "208"
+   ],
+   "Întâi paranteza: 20 + 13 = 33, apoi × 6 = 198.",
+   "🔵"
+  ],
+  [
+   "26 − 3 × 3 = ?",
+   "17",
+   [
+    "69",
+    "20",
+    "18"
+   ],
+   "Întâi înmulțirea: 3 × 3 = 9, apoi 26 − 9 = 17.",
+   "✖️"
+  ],
+  [
+   "Adunarea și scăderea sunt operații de ordinul…",
+   "întâi",
+   [
+    "al doilea",
+    "al treilea",
+    "zero"
+   ],
+   "Ele se fac la urmă, dacă nu sunt paranteze.",
+   "1️⃣"
+  ],
+  [
+   "59 − 9 × 4 = ?",
+   "23",
+   [
+    "200",
+    "46",
+    "24"
+   ],
+   "Întâi înmulțirea: 9 × 4 = 36, apoi 59 − 36 = 23.",
+   "✖️"
+  ],
+  [
+   "Ce calculăm primul în 2 + 7 × 6?",
+   "7 × 6",
+   [
+    "2 + 7",
+    "2 + 6",
+    "oricare"
+   ],
+   "Întâi parantezele, apoi × și :, la urmă + și −.",
+   "🥇"
+  ],
+  [
+   "171 − 17 − 9 = ?",
+   "145",
+   [
+    "163",
+    "155",
+    "135"
+   ],
+   "De la stânga la dreapta: 171 − 17 = 154, apoi − 9 = 145.",
+   "➡️"
+  ],
+  [
+   "(11 + 18) × 6 = ?",
+   "174",
+   [
+    "119",
+    "35",
+    "184"
+   ],
+   "Întâi paranteza: 11 + 18 = 29, apoi × 6 = 174.",
+   "🔵"
+  ],
+  [
+   "86 − 24 + 8 = ?",
+   "70",
+   [
+    "54",
+    "118",
+    "71"
+   ],
+   "De la stânga la dreapta: 86 − 24 = 62, apoi + 8 = 70.",
+   "➡️"
+  ],
+  [
+   "Ce calculăm primul în (16 + 5) × 7?",
+   "16 + 5",
+   [
+    "5 × 7",
+    "16 × 7",
+    "oricare"
+   ],
+   "Întâi parantezele, apoi × și :, la urmă + și −.",
+   "🥇"
+  ],
+  [
+   "7 + 5 × 7 = ?",
+   "42",
+   [
+    "84",
+    "19",
+    "43"
+   ],
+   "Întâi înmulțirea: 5 × 7 = 35, apoi 7 + 35 = 42.",
+   "✖️"
+  ],
+  [
+   "40 − 7 × 4 = ?",
+   "12",
+   [
+    "132",
+    "29",
+    "13"
+   ],
+   "Întâi înmulțirea: 7 × 4 = 28, apoi 40 − 28 = 12.",
+   "✖️"
+  ],
+  [
+   "(19 + 3) × 8 = ?",
+   "176",
+   [
+    "43",
+    "30",
+    "186"
+   ],
+   "Întâi paranteza: 19 + 3 = 22, apoi × 8 = 176.",
+   "🔵"
+  ],
+  [
+   "20 + 9 × 3 = ?",
+   "47",
+   [
+    "87",
+    "32",
+    "48"
+   ],
+   "Întâi înmulțirea: 9 × 3 = 27, apoi 20 + 27 = 47.",
+   "✖️"
+  ],
+  [
+   "79 − 14 + 5 = ?",
+   "70",
+   [
+    "60",
+    "98",
+    "71"
+   ],
+   "De la stânga la dreapta: 79 − 14 = 65, apoi + 5 = 70.",
+   "➡️"
+  ],
+  [
+   "(18 + 15) × 8 = ?",
+   "264",
+   [
+    "138",
+    "41",
+    "274"
+   ],
+   "Întâi paranteza: 18 + 15 = 33, apoi × 8 = 264.",
+   "🔵"
+  ],
+  [
+   "(12 + 3) × 5 = ?",
+   "75",
+   [
+    "27",
+    "20",
+    "76"
+   ],
+   "Întâi paranteza: 12 + 3 = 15, apoi × 5 = 75.",
+   "🔵"
+  ],
+  [
+   "56 − 23 + 2 = ?",
+   "35",
+   [
+    "31",
+    "81",
+    "36"
+   ],
+   "De la stânga la dreapta: 56 − 23 = 33, apoi + 2 = 35.",
+   "➡️"
+  ],
+  [
+   "(7 + 8) × 8 = ?",
+   "120",
+   [
+    "71",
+    "23",
+    "130"
+   ],
+   "Întâi paranteza: 7 + 8 = 15, apoi × 8 = 120.",
+   "🔵"
+  ],
+  [
+   "(17 + 3) × 4 = ?",
+   "80",
+   [
+    "29",
+    "24",
+    "81"
+   ],
+   "Întâi paranteza: 17 + 3 = 20, apoi × 4 = 80.",
+   "🔵"
+  ],
+  [
+   "39 + 35 : 5 = ?",
+   "46",
+   [
+    "47",
+    "69",
+    "45"
+   ],
+   "Întâi împărțirea: 35 : 5 = 7, apoi 39 + 7 = 46.",
+   "➗"
+  ],
+  [
+   "25 + 4 × 4 = ?",
+   "41",
+   [
+    "116",
+    "33",
+    "42"
+   ],
+   "Întâi înmulțirea: 4 × 4 = 16, apoi 25 + 16 = 41.",
+   "✖️"
+  ],
+  [
+   "147 − 29 − 15 = ?",
+   "103",
+   [
+    "133",
+    "113",
+    "93"
+   ],
+   "De la stânga la dreapta: 147 − 29 = 118, apoi − 15 = 103.",
+   "➡️"
+  ],
+  [
+   "65 − 32 − 16 = ?",
+   "17",
+   [
+    "49",
+    "18",
+    "16"
+   ],
+   "De la stânga la dreapta: 65 − 32 = 33, apoi − 16 = 17.",
+   "➡️"
+  ],
+  [
+   "Când avem doar adunări și scăderi, calculăm…",
+   "de la stânga la dreapta",
+   [
+    "de la dreapta la stânga",
+    "întâi scăderile",
+    "întâi adunările"
+   ],
+   "Operațiile de același ordin se fac în ordinea în care apar.",
+   "➡️"
+  ],
+  [
+   "3 + 8 × 8 = ?",
+   "67",
+   [
+    "88",
+    "19",
+    "68"
+   ],
+   "Întâi înmulțirea: 8 × 8 = 64, apoi 3 + 64 = 67.",
+   "✖️"
+  ],
+  [
+   "20 + 36 : 6 = ?",
+   "26",
+   [
+    "27",
+    "50",
+    "25"
+   ],
+   "Întâi împărțirea: 36 : 6 = 6, apoi 20 + 6 = 26.",
+   "➗"
+  ],
+  [
+   "15 + 4 × 3 = ?",
+   "27",
+   [
+    "57",
+    "22",
+    "28"
+   ],
+   "Întâi înmulțirea: 4 × 3 = 12, apoi 15 + 12 = 27.",
+   "✖️"
+  ],
+  [
+   "10 : 5 × 2 = ?",
+   "4",
+   [
+    "1",
+    "5",
+    "3"
+   ],
+   "De la stânga la dreapta: 10 : 5 = 2, apoi × 2 = 4.",
+   "➡️"
+  ],
+  [
+   "Ce calculăm primul în (3 + 6) × 7?",
+   "3 + 6",
+   [
+    "6 × 7",
+    "3 × 7",
+    "oricare"
+   ],
+   "Întâi parantezele, apoi × și :, la urmă + și −.",
+   "🥇"
+  ],
+  [
+   "(7 + 2) × 6 = ?",
+   "54",
+   [
+    "19",
+    "15",
+    "55"
+   ],
+   "Întâi paranteza: 7 + 2 = 9, apoi × 6 = 54.",
+   "🔵"
+  ],
+  [
+   "2 + 3 × 4 = ?",
+   "14",
+   [
+    "20",
+    "9",
+    "24"
+   ],
+   "Întâi 3 × 4 = 12, apoi 2 + 12.",
+   "🧮"
+  ],
+  [
+   "33 − 5 × 6 = ?",
+   "3",
+   [
+    "168",
+    "22",
+    "4"
+   ],
+   "Întâi înmulțirea: 5 × 6 = 30, apoi 33 − 30 = 3.",
+   "✖️"
+  ],
+  [
+   "18 : 6 × 3 = ?",
+   "9",
+   [
+    "1",
+    "6",
+    "10"
+   ],
+   "De la stânga la dreapta: 18 : 6 = 3, apoi × 3 = 9.",
+   "➡️"
+  ],
+  [
+   "31 + 24 : 3 = ?",
+   "39",
+   [
+    "40",
+    "52",
+    "38"
+   ],
+   "Întâi împărțirea: 24 : 3 = 8, apoi 31 + 8 = 39.",
+   "➗"
+  ],
+  [
+   "53 − 37 − 5 = ?",
+   "11",
+   [
+    "21",
+    "12",
+    "10"
+   ],
+   "De la stânga la dreapta: 53 − 37 = 16, apoi − 5 = 11.",
+   "➡️"
+  ],
+  [
+   "28 + 7 × 7 = ?",
+   "77",
+   [
+    "245",
+    "42",
+    "78"
+   ],
+   "Întâi înmulțirea: 7 × 7 = 49, apoi 28 + 49 = 77.",
+   "✖️"
+  ],
+  [
+   "Care operație este de ordinul al doilea?",
+   "împărțirea",
+   [
+    "adunarea",
+    "scăderea",
+    "rotunjirea"
+   ],
+   "Înmulțirea și împărțirea sunt de ordinul al doilea.",
+   "2️⃣"
+  ],
+  [
+   "27 : 3 × 4 = ?",
+   "36",
+   [
+    "13",
+    "37",
+    "35"
+   ],
+   "De la stânga la dreapta: 27 : 3 = 9, apoi × 4 = 36.",
+   "➡️"
+  ],
+  [
+   "28 + 4 × 3 = ?",
+   "40",
+   [
+    "96",
+    "35",
+    "41"
+   ],
+   "Întâi înmulțirea: 4 × 3 = 12, apoi 28 + 12 = 40.",
+   "✖️"
+  ],
+  [
+   "53 − 4 × 8 = ?",
+   "21",
+   [
+    "392",
+    "41",
+    "22"
+   ],
+   "Întâi înmulțirea: 4 × 8 = 32, apoi 53 − 32 = 21.",
+   "✖️"
+  ],
+  [
+   "45 : 5 × 3 = ?",
+   "27",
+   [
+    "3",
+    "12",
+    "28"
+   ],
+   "De la stânga la dreapta: 45 : 5 = 9, apoi × 3 = 27.",
+   "➡️"
+  ],
+  [
+   "32 + 28 : 7 = ?",
+   "36",
+   [
+    "37",
+    "53",
+    "35"
+   ],
+   "Întâi împărțirea: 28 : 7 = 4, apoi 32 + 4 = 36.",
+   "➗"
+  ],
+  [
+   "93 − 16 + 3 = ?",
+   "80",
+   [
+    "74",
+    "112",
+    "81"
+   ],
+   "De la stânga la dreapta: 93 − 16 = 77, apoi + 3 = 80.",
+   "➡️"
+  ],
+  [
+   "Ce calculăm primul în 11 + 4 × 3?",
+   "4 × 3",
+   [
+    "11 + 4",
+    "11 + 3",
+    "oricare"
+   ],
+   "Întâi parantezele, apoi × și :, la urmă + și −.",
+   "🥇"
+  ],
+  [
+   "81 : 9 × 3 = ?",
+   "27",
+   [
+    "3",
+    "12",
+    "28"
+   ],
+   "De la stânga la dreapta: 81 : 9 = 9, apoi × 3 = 27.",
+   "➡️"
+  ],
+  [
+   "36 + 72 : 8 = ?",
+   "45",
+   [
+    "46",
+    "100",
+    "44"
+   ],
+   "Întâi împărțirea: 72 : 8 = 9, apoi 36 + 9 = 45.",
+   "➗"
+  ],
+  [
+   "46 − 8 × 5 = ?",
+   "6",
+   [
+    "190",
+    "33",
+    "7"
+   ],
+   "Întâi înmulțirea: 8 × 5 = 40, apoi 46 − 40 = 6.",
+   "✖️"
+  ],
+  [
+   "Care operație este de ordinul al doilea?",
+   "înmulțirea",
+   [
+    "adunarea",
+    "scăderea",
+    "compararea"
+   ],
+   "Înmulțirea și împărțirea sunt de ordinul al doilea.",
+   "2️⃣"
+  ],
+  [
+   "39 − 5 × 3 = ?",
+   "24",
+   [
+    "102",
+    "31",
+    "25"
+   ],
+   "Întâi înmulțirea: 5 × 3 = 15, apoi 39 − 15 = 24.",
+   "✖️"
+  ],
+  [
+   "7 + 9 × 7 = ?",
+   "70",
+   [
+    "112",
+    "23",
+    "71"
+   ],
+   "Întâi înmulțirea: 9 × 7 = 63, apoi 7 + 63 = 70.",
+   "✖️"
+  ],
+  [
+   "23 + 24 : 3 = ?",
+   "31",
+   [
+    "32",
+    "44",
+    "30"
+   ],
+   "Întâi împărțirea: 24 : 3 = 8, apoi 23 + 8 = 31.",
+   "➗"
+  ],
+  [
+   "Ce calculăm primul în 33 − 12 : 4?",
+   "12 : 4",
+   [
+    "33 − 12",
+    "33 : 4",
+    "oricare"
+   ],
+   "Întâi parantezele, apoi × și :, la urmă + și −.",
+   "🥇"
+  ],
+  [
+   "Ce calculăm primul în 15 + 5 × 3?",
+   "5 × 3",
+   [
+    "15 + 5",
+    "15 + 3",
+    "oricare"
+   ],
+   "Întâi parantezele, apoi × și :, la urmă + și −.",
+   "🥇"
+  ],
+  [
+   "12 + 5 × 5 = ?",
+   "37",
+   [
+    "85",
+    "22",
+    "38"
+   ],
+   "Întâi înmulțirea: 5 × 5 = 25, apoi 12 + 25 = 37.",
+   "✖️"
+  ],
+  [
+   "Ce se calculează primul într-un exercițiu?",
+   "ce este în paranteze",
+   [
+    "adunarea",
+    "ultima operație",
+    "scăderea"
+   ],
+   "Parantezele arată ce facem întâi.",
+   "🔵"
+  ],
+  [
+   "81 − 39 − 7 = ?",
+   "35",
+   [
+    "49",
+    "36",
+    "34"
+   ],
+   "De la stânga la dreapta: 81 − 39 = 42, apoi − 7 = 35.",
+   "➡️"
+  ],
+  [
+   "47 − 4 × 4 = ?",
+   "31",
+   [
+    "172",
+    "39",
+    "32"
+   ],
+   "Întâi înmulțirea: 4 × 4 = 16, apoi 47 − 16 = 31.",
+   "✖️"
+  ]
+ ],
+ "normal": [
+  [
+   "(4 + 5) : (2 + 1) = ?",
+   "3",
+   [
+    "4",
+    "2",
+    "5"
+   ],
+   "Întâi parantezele, apoi × și :, la urmă + și −: rezultatul este 3.",
+   "🔵"
+  ],
+  [
+   "9 × 4 − 16 : 2 = ?",
+   "28",
+   [
+    "10",
+    "34",
+    "29"
+   ],
+   "Întâi parantezele, apoi × și :, la urmă + și −: rezultatul este 28.",
+   "🧮"
+  ],
+  [
+   "Cum scriem: „Suma numerelor 39 și 9, înmulțită cu 2”?",
+   "(39 + 9) × 2",
+   [
+    "39 + 9 × 2",
+    "39 × 9 + 2",
+    "39 + (9 × 2)"
+   ],
+   "Suma trebuie făcută întâi, deci o punem în paranteză.",
+   "✍️"
+  ],
+  [
+   "(13 + 15) : (3 + 1) = ?",
+   "7",
+   [
+    "19",
+    "8",
+    "6"
+   ],
+   "Întâi parantezele, apoi × și :, la urmă + și −: rezultatul este 7.",
+   "🔵"
+  ],
+  [
+   "Schimbă paranteza rezultatul? 39 + (7 × 5)",
+   "nu",
+   [
+    "da"
+   ],
+   "Înmulțirea se făcea oricum prima: 74.",
+   "🔵"
+  ],
+  [
+   "Unde punem paranteza ca 5 + 8 × 10 să dea 130?",
+   "(5 + 8) × 10",
+   [
+    "5 + (8 × 10)",
+    "nicăieri",
+    "5 × (8 + 10)"
+   ],
+   "Fără paranteză dă 85; cu (5 + 8) × 10 dă 130.",
+   "🔵"
+  ],
+  [
+   "58 − 16 : 4 + 3 × 5 = ?",
+   "69",
+   [
+    "62",
+    "57",
+    "70"
+   ],
+   "Întâi parantezele, apoi × și :, la urmă + și −: rezultatul este 69.",
+   "🧮"
+  ],
+  [
+   "Unde punem paranteza ca 6 + 2 × 4 să dea 32?",
+   "(6 + 2) × 4",
+   [
+    "6 + (2 × 4)",
+    "nicăieri",
+    "6 × (2 + 4)"
+   ],
+   "Fără paranteză dă 14; cu (6 + 2) × 4 dă 32.",
+   "🔵"
+  ],
+  [
+   "8 × 2 − 30 : 5 = ?",
+   "10",
+   [
+    "11",
+    "9",
+    "12"
+   ],
+   "Întâi parantezele, apoi × și :, la urmă + și −: rezultatul este 10.",
+   "🧮"
+  ],
+  [
+   "7 × 3 − 24 : 4 = ?",
+   "15",
+   [
+    "1",
+    "17",
+    "16"
+   ],
+   "Întâi parantezele, apoi × și :, la urmă + și −: rezultatul este 15.",
+   "🧮"
+  ],
+  [
+   "46 − (9 + 8) × 2 = ?",
+   "12",
+   [
+    "90",
+    "53",
+    "58"
+   ],
+   "Întâi parantezele, apoi × și :, la urmă + și −: rezultatul este 12.",
+   "🔵"
+  ],
+  [
+   "4 × 7 − 6 : 2 = ?",
+   "25",
+   [
+    "11",
+    "26",
+    "24"
+   ],
+   "Întâi parantezele, apoi × și :, la urmă + și −: rezultatul este 25.",
+   "🧮"
+  ],
+  [
+   "96 : 4 × 4 = ?",
+   "96",
+   [
+    "6",
+    "28",
+    "97"
+   ],
+   "De la stânga: 96 : 4 = 24, apoi × 4 = 96.",
+   "⚠️"
+  ],
+  [
+   "119 − (7 + 5) × 8 = ?",
+   "23",
+   [
+    "936",
+    "152",
+    "856"
+   ],
+   "Întâi parantezele, apoi × și :, la urmă + și −: rezultatul este 23.",
+   "🔵"
+  ],
+  [
+   "2 × 6 − 36 : 6 = ?",
+   "6",
+   [
+    "7",
+    "5",
+    "8"
+   ],
+   "Întâi parantezele, apoi × și :, la urmă + și −: rezultatul este 6.",
+   "🧮"
+  ],
+  [
+   "Unde punem paranteza ca 9 + 4 × 2 să dea 26?",
+   "(9 + 4) × 2",
+   [
+    "9 + (4 × 2)",
+    "nicăieri",
+    "9 × (4 + 2)"
+   ],
+   "Fără paranteză dă 17; cu (9 + 4) × 2 dă 26.",
+   "🔵"
+  ],
+  [
+   "Cum scriem: „Din 82 scade produsul numerelor 2 și 5”?",
+   "82 − 2 × 5",
+   [
+    "(82 − 2) × 5",
+    "82 − 2 + 5",
+    "82 × 2 − 5"
+   ],
+   "Produsul se calculează primul, chiar fără paranteză.",
+   "✍️"
+  ],
+  [
+   "2 × 5 − 56 : 8 = ?",
+   "3",
+   [
+    "2",
+    "4",
+    "5"
+   ],
+   "Întâi parantezele, apoi × și :, la urmă + și −: rezultatul este 3.",
+   "🧮"
+  ],
+  [
+   "34 − (9 + 3) × 2 = ?",
+   "10",
+   [
+    "56",
+    "31",
+    "44"
+   ],
+   "Întâi parantezele, apoi × și :, la urmă + și −: rezultatul este 10.",
+   "🔵"
+  ],
+  [
+   "Cum scriem: „Din 92 scade produsul numerelor 7 și 7”?",
+   "92 − 7 × 7",
+   [
+    "(92 − 7) × 7",
+    "92 − 7 + 7",
+    "92 × 7 − 7"
+   ],
+   "Produsul se calculează primul, chiar fără paranteză.",
+   "✍️"
+  ],
+  [
+   "69 − (8 + 4) × 5 = ?",
+   "9",
+   [
+    "325",
+    "81",
+    "285"
+   ],
+   "Întâi parantezele, apoi × și :, la urmă + și −: rezultatul este 9.",
+   "🔵"
+  ],
+  [
+   "26 − 21 : 7 + 6 × 7 = ?",
+   "65",
+   [
+    "47",
+    "36",
+    "66"
+   ],
+   "Întâi parantezele, apoi × și :, la urmă + și −: rezultatul este 65.",
+   "🧮"
+  ],
+  [
+   "Cum scriem: „Suma numerelor 42 și 7, înmulțită cu 5”?",
+   "(42 + 7) × 5",
+   [
+    "42 + 7 × 5",
+    "42 × 7 + 5",
+    "42 + (7 × 5)"
+   ],
+   "Suma trebuie făcută întâi, deci o punem în paranteză.",
+   "✍️"
+  ],
+  [
+   "55 − 42 : 6 + 5 × 7 = ?",
+   "83",
+   [
+    "60",
+    "48",
+    "84"
+   ],
+   "Întâi parantezele, apoi × și :, la urmă + și −: rezultatul este 83.",
+   "🧮"
+  ],
+  [
+   "Cum scriem: „Din 63 scade produsul numerelor 2 și 6”?",
+   "63 − 2 × 6",
+   [
+    "(63 − 2) × 6",
+    "63 − 2 + 6",
+    "63 × 2 − 6"
+   ],
+   "Produsul se calculează primul, chiar fără paranteză.",
+   "✍️"
+  ],
+  [
+   "(17 + 15) : (2 + 2) = ?",
+   "8",
+   [
+    "18",
+    "9",
+    "7"
+   ],
+   "Întâi parantezele, apoi × și :, la urmă + și −: rezultatul este 8.",
+   "🔵"
+  ],
+  [
+   "8 × 5 − 16 : 4 = ?",
+   "36",
+   [
+    "6",
+    "37",
+    "35"
+   ],
+   "Întâi parantezele, apoi × și :, la urmă + și −: rezultatul este 36.",
+   "🧮"
+  ],
+  [
+   "3 × 2 − 8 : 4 = ?",
+   "4",
+   [
+    "2",
+    "5",
+    "3"
+   ],
+   "Întâi parantezele, apoi × și :, la urmă + și −: rezultatul este 4.",
+   "🧮"
+  ],
+  [
+   "41 − 28 : 7 + 5 × 5 = ?",
+   "62",
+   [
+    "47",
+    "38",
+    "63"
+   ],
+   "Întâi parantezele, apoi × și :, la urmă + și −: rezultatul este 62.",
+   "🧮"
+  ],
+  [
+   "(11 + 19) : (3 + 3) = ?",
+   "5",
+   [
+    "13",
+    "6",
+    "4"
+   ],
+   "Întâi parantezele, apoi × și :, la urmă + și −: rezultatul este 5.",
+   "🔵"
+  ],
+  [
+   "50 − 28 : 4 + 2 × 4 = ?",
+   "51",
+   [
+    "30",
+    "49",
+    "52"
+   ],
+   "Întâi parantezele, apoi × și :, la urmă + și −: rezultatul este 51.",
+   "🧮"
+  ],
+  [
+   "(24 + 11) : (2 + 3) = ?",
+   "7",
+   [
+    "8",
+    "6",
+    "9"
+   ],
+   "Întâi parantezele, apoi × și :, la urmă + și −: rezultatul este 7.",
+   "🔵"
+  ],
+  [
+   "(23 + 1) : (2 + 2) = ?",
+   "6",
+   [
+    "14",
+    "7",
+    "5"
+   ],
+   "Întâi parantezele, apoi × și :, la urmă + și −: rezultatul este 6.",
+   "🔵"
+  ],
+  [
+   "6 × 7 − 16 : 8 = ?",
+   "40",
+   [
+    "34",
+    "41",
+    "39"
+   ],
+   "Întâi parantezele, apoi × și :, la urmă + și −: rezultatul este 40.",
+   "🧮"
+  ],
+  [
+   "33 − 14 : 2 + 6 × 3 = ?",
+   "44",
+   [
+    "35",
+    "37",
+    "45"
+   ],
+   "Întâi parantezele, apoi × și :, la urmă + și −: rezultatul este 44.",
+   "🧮"
+  ],
+  [
+   "112 − (8 + 2) × 9 = ?",
+   "22",
+   [
+    "954",
+    "122",
+    "918"
+   ],
+   "Întâi parantezele, apoi × și :, la urmă + și −: rezultatul este 22.",
+   "🔵"
+  ],
+  [
+   "Cum scriem: „Suma numerelor 42 și 2, înmulțită cu 5”?",
+   "(42 + 2) × 5",
+   [
+    "42 + 2 × 5",
+    "42 × 2 + 5",
+    "42 + (2 × 5)"
+   ],
+   "Suma trebuie făcută întâi, deci o punem în paranteză.",
+   "✍️"
+  ],
+  [
+   "88 − (7 + 4) × 6 = ?",
+   "22",
+   [
+    "510",
+    "105",
+    "462"
+   ],
+   "Întâi parantezele, apoi × și :, la urmă + și −: rezultatul este 22.",
+   "🔵"
+  ],
+  [
+   "36 : 3 × 4 = ?",
+   "48",
+   [
+    "3",
+    "16",
+    "49"
+   ],
+   "De la stânga: 36 : 3 = 12, apoi × 4 = 48.",
+   "⚠️"
+  ],
+  [
+   "Cum scriem: „Suma numerelor 30 și 2, înmulțită cu 9”?",
+   "(30 + 2) × 9",
+   [
+    "30 + 2 × 9",
+    "30 × 2 + 9",
+    "30 + (2 × 9)"
+   ],
+   "Suma trebuie făcută întâi, deci o punem în paranteză.",
+   "✍️"
+  ],
+  [
+   "(20 + 28) : (4 + 2) = ?",
+   "8",
+   [
+    "14",
+    "29",
+    "9"
+   ],
+   "Întâi parantezele, apoi × și :, la urmă + și −: rezultatul este 8.",
+   "🔵"
+  ],
+  [
+   "Schimbă paranteza rezultatul? (38 + 3) × 5",
+   "da",
+   [
+    "nu"
+   ],
+   "Cu paranteză: 205; fără: 53.",
+   "🔵"
+  ],
+  [
+   "81 − (3 + 5) × 9 = ?",
+   "9",
+   [
+    "747",
+    "123",
+    "657"
+   ],
+   "Întâi parantezele, apoi × și :, la urmă + și −: rezultatul este 9.",
+   "🔵"
+  ],
+  [
+   "Schimbă paranteza rezultatul? (22 + 5) × 6",
+   "da",
+   [
+    "nu"
+   ],
+   "Cu paranteză: 162; fără: 52.",
+   "🔵"
+  ],
+  [
+   "Schimbă paranteza rezultatul? (30 + 7) × 9",
+   "da",
+   [
+    "nu"
+   ],
+   "Cu paranteză: 333; fără: 93.",
+   "🔵"
+  ],
+  [
+   "Unde punem paranteza ca 5 + 7 × 4 să dea 48?",
+   "(5 + 7) × 4",
+   [
+    "5 + (7 × 4)",
+    "nicăieri",
+    "5 × (7 + 4)"
+   ],
+   "Fără paranteză dă 33; cu (5 + 7) × 4 dă 48.",
+   "🔵"
+  ],
+  [
+   "80 : 4 × 5 = ?",
+   "100",
+   [
+    "4",
+    "25",
+    "110"
+   ],
+   "De la stânga: 80 : 4 = 20, apoi × 5 = 100.",
+   "⚠️"
+  ],
+  [
+   "102 − (6 + 9) × 6 = ?",
+   "12",
+   [
+    "630",
+    "150",
+    "522"
+   ],
+   "Întâi parantezele, apoi × și :, la urmă + și −: rezultatul este 12.",
+   "🔵"
+  ],
+  [
+   "Cum scriem: „Din 57 scade produsul numerelor 9 și 3”?",
+   "57 − 9 × 3",
+   [
+    "(57 − 9) × 3",
+    "57 − 9 + 3",
+    "57 × 9 − 3"
+   ],
+   "Produsul se calculează primul, chiar fără paranteză.",
+   "✍️"
+  ],
+  [
+   "8 × 8 − 54 : 9 = ?",
+   "58",
+   [
+    "19",
+    "55",
+    "59"
+   ],
+   "Întâi parantezele, apoi × și :, la urmă + și −: rezultatul este 58.",
+   "🧮"
+  ],
+  [
+   "25 − (3 + 3) × 2 = ?",
+   "13",
+   [
+    "50",
+    "28",
+    "38"
+   ],
+   "Întâi parantezele, apoi × și :, la urmă + și −: rezultatul este 13.",
+   "🔵"
+  ],
+  [
+   "(2 + 8) : (4 + 1) = ?",
+   "2",
+   [
+    "5",
+    "3",
+    "1"
+   ],
+   "Întâi parantezele, apoi × și :, la urmă + și −: rezultatul este 2.",
+   "🔵"
+  ],
+  [
+   "Unde punem paranteza ca 6 + 7 × 10 să dea 130?",
+   "(6 + 7) × 10",
+   [
+    "6 + (7 × 10)",
+    "nicăieri",
+    "6 × (7 + 10)"
+   ],
+   "Fără paranteză dă 76; cu (6 + 7) × 10 dă 130.",
+   "🔵"
+  ],
+  [
+   "54 : 6 × 3 = ?",
+   "27",
+   [
+    "3",
+    "12",
+    "28"
+   ],
+   "De la stânga: 54 : 6 = 9, apoi × 3 = 27.",
+   "⚠️"
+  ]
+ ],
+ "greu": [
+  [
+   "56 − [6 × (15 − 10) + 7] = ?",
+   "19",
+   [
+    "747",
+    "33",
+    "20"
+   ],
+   "Întâi parantezele, apoi × și :, la urmă + și −: rezultatul este 19.",
+   "🟦"
+  ],
+  [
+   "[5 + 4 × (9 − 4)] : 5 = ?",
+   "5",
+   [
+    "6",
+    "7",
+    "4"
+   ],
+   "Întâi parantezele, apoi × și :, la urmă + și −: rezultatul este 5.",
+   "🟦"
+  ],
+  [
+   "Ce calculăm primul în 2 × [165 − 8 × (7 + 9)]?",
+   "7 + 9",
+   [
+    "8 × 7",
+    "165 − 8",
+    "înmulțirea din față"
+   ],
+   "Lucrăm din interior: întâi paranteza rotundă.",
+   "🥇"
+  ],
+  [
+   "64 : [4 × (11 − 9)] = ?",
+   "8",
+   [
+    "167",
+    "32",
+    "9"
+   ],
+   "Întâi parantezele, apoi × și :, la urmă + și −: rezultatul este 8.",
+   "🟦"
+  ],
+  [
+   "[13 + 3 × (11 − 7)] : 5 = ?",
+   "5",
+   [
+    "6",
+    "7",
+    "4"
+   ],
+   "Întâi parantezele, apoi × și :, la urmă + și −: rezultatul este 5.",
+   "🟦"
+  ],
+  [
+   "[16 + 5 × (9 − 2)] : 3 = ?",
+   "17",
+   [
+    "18",
+    "19",
+    "16"
+   ],
+   "Întâi parantezele, apoi × și :, la urmă + și −: rezultatul este 17.",
+   "🟦"
+  ],
+  [
+   "[9 × 12 − (3 × 12 + 6)] : 3 = ?",
+   "22",
+   [
+    "422",
+    "74",
+    "26"
+   ],
+   "Prăjituri rămase: 108 − 42 = 66; în fiecare cutie: 66 : 3 = 22.",
+   "🍰"
+  ],
+  [
+   "[10 + 2 × (12 − 2)] : 2 = ?",
+   "15",
+   [
+    "71",
+    "33",
+    "16"
+   ],
+   "Întâi parantezele, apoi × și :, la urmă + și −: rezultatul este 15.",
+   "🟦"
+  ],
+  [
+   "108 : [3 × (7 − 1)] = ?",
+   "6",
+   [
+    "251",
+    "216",
+    "7"
+   ],
+   "Întâi parantezele, apoi × și :, la urmă + și −: rezultatul este 6.",
+   "🟦"
+  ],
+  [
+   "[8 × 18 − (2 × 18 + 12)] : 3 = ?",
+   "32",
+   [
+    "856",
+    "112",
+    "40"
+   ],
+   "Prăjituri rămase: 144 − 48 = 96; în fiecare cutie: 96 : 3 = 32.",
+   "🍰"
+  ],
+  [
+   "53 − [3 × (11 − 9) + 11] = ?",
+   "36",
+   [
+    "552",
+    "22",
+    "58"
+   ],
+   "Întâi parantezele, apoi × și :, la urmă + și −: rezultatul este 36.",
+   "🟦"
+  ],
+  [
+   "[22 + 3 × (11 − 5)] : 4 = ?",
+   "10",
+   [
+    "11",
+    "12",
+    "9"
+   ],
+   "Întâi parantezele, apoi × și :, la urmă + și −: rezultatul este 10.",
+   "🟦"
+  ],
+  [
+   "94 − [2 × (12 − 6) + 22] = ?",
+   "60",
+   [
+    "1 120",
+    "86",
+    "104"
+   ],
+   "Întâi parantezele, apoi × și :, la urmă + și −: rezultatul este 60.",
+   "🟦"
+  ],
+  [
+   "78 − [2 × (12 − 6) + 10] = ?",
+   "56",
+   [
+    "916",
+    "58",
+    "76"
+   ],
+   "Întâi parantezele, apoi × și :, la urmă + și −: rezultatul este 56.",
+   "🟦"
+  ],
+  [
+   "71 − [4 × (14 − 6) + 26] = ?",
+   "13",
+   [
+    "958",
+    "35",
+    "65"
+   ],
+   "Întâi parantezele, apoi × și :, la urmă + și −: rezultatul este 13.",
+   "🟦"
+  ],
+  [
+   "Care scriere dă 82?",
+   "(40 − 6 + 7) × 2",
+   [
+    "40 − 6 + 7 × 2",
+    "40 − (6 + 7) × 2",
+    "40 − 6 + (7 × 3)"
+   ],
+   "Parantezele schimbă ordinea, deci și rezultatul.",
+   "🔵"
+  ],
+  [
+   "Care scriere dă 124?",
+   "(30 − 3 + 4) × 4",
+   [
+    "30 − 3 + 4 × 4",
+    "30 − (3 + 4) × 4",
+    "30 − 3 + (4 × 5)"
+   ],
+   "Parantezele schimbă ordinea, deci și rezultatul.",
+   "🔵"
+  ],
+  [
+   "[9 × 24 − (4 × 24 + 12)] : 6 = ?",
+   "18",
+   [
+    "108",
+    "36",
+    "20"
+   ],
+   "216 − 108 = 108, apoi 108 : 6 = 18.",
+   "🍰"
+  ],
+  [
+   "Ce număr lipsește? 2 × (? + 4) = 24",
+   "8",
+   [
+    "12",
+    "20",
+    "9"
+   ],
+   "Paranteza valorează 24 : 2 = 12, deci ? = 12 − 4 = 8.",
+   "❓"
+  ],
+  [
+   "3 × [85 − (9 + 3) × 5] = ?",
+   "75",
+   [
+    "1 245",
+    "261",
+    "1 095"
+   ],
+   "Întâi parantezele, apoi × și :, la urmă + și −: rezultatul este 75.",
+   "🟦"
+  ],
+  [
+   "Parantezele pătrate le folosim când…",
+   "cuprind paranteze rotunde",
+   [
+    "avem o singură paranteză",
+    "avem doar adunări",
+    "vrem să înmulțim"
+   ],
+   "Paranteza de afară se scrie cu paranteze pătrate.",
+   "🟦"
+  ],
+  [
+   "Elena a calculat 2 × [22 − (3 + 2)] = 42. Unde a greșit?",
+   "a șters paranteza rotundă fără s-o calculeze",
+   [
+    "nicăieri, e corect",
+    "a înmulțit prea devreme",
+    "a uitat paranteza pătrată"
+   ],
+   "Întâi 3 + 2 = 5; corect: 2 × 17 = 34.",
+   "🕵️"
+  ],
+  [
+   "75 : [3 × (12 − 7)] = ?",
+   "5",
+   [
+    "293",
+    "125",
+    "6"
+   ],
+   "Întâi parantezele, apoi × și :, la urmă + și −: rezultatul este 5.",
+   "🟦"
+  ],
+  [
+   "Ce număr lipsește? 5 × (? + 7) = 65",
+   "6",
+   [
+    "13",
+    "58",
+    "7"
+   ],
+   "Paranteza valorează 65 : 5 = 13, deci ? = 13 − 7 = 6.",
+   "❓"
+  ],
+  [
+   "98 : [2 × (11 − 4)] = ?",
+   "7",
+   [
+    "535",
+    "343",
+    "8"
+   ],
+   "Întâi parantezele, apoi × și :, la urmă + și −: rezultatul este 7.",
+   "🟦"
+  ],
+  [
+   "Care scriere dă 141?",
+   "(43 − 3 + 7) × 3",
+   [
+    "43 − 3 + 7 × 3",
+    "43 − (3 + 7) × 3",
+    "43 − 3 + (7 × 4)"
+   ],
+   "Parantezele schimbă ordinea, deci și rezultatul.",
+   "🔵"
+  ],
+  [
+   "Elena a calculat 2 × [24 − (4 + 5)] = 50. Unde a greșit?",
+   "a șters paranteza rotundă fără s-o calculeze",
+   [
+    "nicăieri, e corect",
+    "a înmulțit prea devreme",
+    "a uitat paranteza pătrată"
+   ],
+   "Întâi 4 + 5 = 9; corect: 2 × 15 = 30.",
+   "🕵️"
+  ],
+  [
+   "64 − [2 × (12 − 10) + 24] = ?",
+   "36",
+   [
+    "758",
+    "54",
+    "84"
+   ],
+   "Întâi parantezele, apoi × și :, la urmă + și −: rezultatul este 36.",
+   "🟦"
+  ],
+  [
+   "Ordinea pașilor este…",
+   "rotunde, pătrate, ordinul II, ordinul I",
+   [
+    "ordinul I, ordinul II, paranteze",
+    "pătrate, rotunde, ordinul I",
+    "de la dreapta la stânga"
+   ],
+   "Lucrăm din interior spre exterior.",
+   "🪜"
+  ],
+  [
+   "69 − [3 × (11 − 5) + 9] = ?",
+   "42",
+   [
+    "730",
+    "40",
+    "60"
+   ],
+   "Întâi parantezele, apoi × și :, la urmă + și −: rezultatul este 42.",
+   "🟦"
+  ],
+  [
+   "Care scriere dă 76?",
+   "60 − 8 + 8 × 3",
+   [
+    "(60 − 8 + 8) × 3",
+    "60 − (8 + 8) × 3",
+    "60 − 8 + (8 × 4)"
+   ],
+   "Parantezele schimbă ordinea, deci și rezultatul.",
+   "🔵"
+  ],
+  [
+   "Ce număr lipsește? 2 × (? + 6) = 22",
+   "5",
+   [
+    "11",
+    "16",
+    "6"
+   ],
+   "Paranteza valorează 22 : 2 = 11, deci ? = 11 − 6 = 5.",
+   "❓"
+  ],
+  [
+   "Ce număr lipsește? 6 × (? + 5) = 78",
+   "8",
+   [
+    "13",
+    "73",
+    "9"
+   ],
+   "Paranteza valorează 78 : 6 = 13, deci ? = 13 − 5 = 8.",
+   "❓"
+  ],
+  [
+   "[6 + 2 × (6 − 3)] : 4 = ?",
+   "3",
+   [
+    "4",
+    "5",
+    "2"
+   ],
+   "Întâi parantezele, apoi × și :, la urmă + și −: rezultatul este 3.",
+   "🟦"
+  ],
+  [
+   "5 × [41 − (6 + 6) × 3] = ?",
+   "25",
+   [
+    "615",
+    "217",
+    "435"
+   ],
+   "Întâi parantezele, apoi × și :, la urmă + și −: rezultatul este 25.",
+   "🟦"
+  ],
+  [
+   "Ce număr lipsește? 5 × (? + 3) = 45",
+   "6",
+   [
+    "9",
+    "42",
+    "7"
+   ],
+   "Paranteza valorează 45 : 5 = 9, deci ? = 9 − 3 = 6.",
+   "❓"
+  ],
+  [
+   "[9 × 18 − (4 × 18 + 12)] : 6 = ?",
+   "13",
+   [
+    "476",
+    "92",
+    "17"
+   ],
+   "Prăjituri rămase: 162 − 84 = 78; în fiecare cutie: 78 : 6 = 13.",
+   "🍰"
+  ],
+  [
+   "3 × [68 − (6 + 9) × 4] = ?",
+   "24",
+   [
+    "828",
+    "234",
+    "636"
+   ],
+   "Întâi parantezele, apoi × și :, la urmă + și −: rezultatul este 24.",
+   "🟦"
+  ],
+  [
+   "[7 × 24 − (2 × 24 + 6)] : 6 = ?",
+   "19",
+   [
+    "665",
+    "121",
+    "21"
+   ],
+   "Prăjituri rămase: 168 − 54 = 114; în fiecare cutie: 114 : 6 = 19.",
+   "🍰"
+  ],
+  [
+   "48 : [3 × (5 − 1)] = ?",
+   "4",
+   [
+    "79",
+    "64",
+    "5"
+   ],
+   "Întâi parantezele, apoi × și :, la urmă + și −: rezultatul este 4.",
+   "🟦"
+  ],
+  [
+   "70 − [6 × (11 − 8) + 7] = ?",
+   "45",
+   [
+    "703",
+    "3",
+    "59"
+   ],
+   "Întâi parantezele, apoi × și :, la urmă + și −: rezultatul este 45.",
+   "🟦"
+  ],
+  [
+   "Ce calculăm primul în 8 × [163 − 9 × (6 + 10)]?",
+   "6 + 10",
+   [
+    "9 × 6",
+    "163 − 9",
+    "înmulțirea din față"
+   ],
+   "Lucrăm din interior: întâi paranteza rotundă.",
+   "🥇"
+  ],
+  [
+   "24 : 4 × 2 = ?",
+   "12",
+   [
+    "3",
+    "8",
+    "6"
+   ],
+   "De la stânga: 24 : 4 = 6, apoi 6 × 2 = 12.",
+   "⚠️"
+  ],
+  [
+   "5 × [75 − (9 + 4) × 5] = ?",
+   "50",
+   [
+    "1 850",
+    "386",
+    "1 550"
+   ],
+   "Întâi parantezele, apoi × și :, la urmă + și −: rezultatul este 50.",
+   "🟦"
+  ],
+  [
+   "3 × [33 − (3 + 3) × 2] = ?",
+   "63",
+   [
+    "198",
+    "102",
+    "162"
+   ],
+   "Întâi parantezele, apoi × și :, la urmă + și −: rezultatul este 63.",
+   "🟦"
+  ],
+  [
+   "Ce număr lipsește? 2 × (? + 2) = 20",
+   "8",
+   [
+    "10",
+    "18",
+    "9"
+   ],
+   "Paranteza valorează 20 : 2 = 10, deci ? = 10 − 2 = 8.",
+   "❓"
+  ],
+  [
+   "80 − [20 + 3 × (9 − 4)] = ?",
+   "45",
+   [
+    "75",
+    "65",
+    "35"
+   ],
+   "Rotunda: 5; pătrata: 20 + 15 = 35; 80 − 35 = 45.",
+   "🟦"
+  ],
+  [
+   "Ce număr lipsește? 6 × (? + 5) = 84",
+   "9",
+   [
+    "14",
+    "79",
+    "10"
+   ],
+   "Paranteza valorează 84 : 6 = 14, deci ? = 14 − 5 = 9.",
+   "❓"
+  ],
+  [
+   "3 × [45 − (5 + 7) × 2] = ?",
+   "63",
+   [
+    "274",
+    "144",
+    "198"
+   ],
+   "Întâi parantezele, apoi × și :, la urmă + și −: rezultatul este 63.",
+   "🟦"
+  ],
+  [
+   "32 : [2 × (6 − 4)] = ?",
+   "8",
+   [
+    "92",
+    "32",
+    "9"
+   ],
+   "Întâi parantezele, apoi × și :, la urmă + și −: rezultatul este 8.",
+   "🟦"
+  ],
+  [
+   "[8 × 24 − (2 × 24 + 6)] : 3 = ?",
+   "46",
+   [
+    "1 522",
+    "146",
+    "50"
+   ],
+   "Prăjituri rămase: 192 − 54 = 138; în fiecare cutie: 138 : 3 = 46.",
+   "🍰"
+  ],
+  [
+   "Ce calculăm primul în 2 × [128 − 7 × (9 + 8)]?",
+   "9 + 8",
+   [
+    "7 × 9",
+    "128 − 7",
+    "înmulțirea din față"
+   ],
+   "Lucrăm din interior: întâi paranteza rotundă.",
+   "🥇"
+  ],
+  [
+   "Elena a calculat 2 × [40 − (4 + 2)] = 76. Unde a greșit?",
+   "a șters paranteza rotundă fără s-o calculeze",
+   [
+    "nicăieri, e corect",
+    "a înmulțit prea devreme",
+    "a uitat paranteza pătrată"
+   ],
+   "Întâi 4 + 2 = 6; corect: 2 × 34 = 68.",
+   "🕵️"
+  ],
+  [
+   "71 − [3 × (7 − 1) + 17] = ?",
+   "36",
+   [
+    "492",
+    "66",
+    "70"
+   ],
+   "Întâi parantezele, apoi × și :, la urmă + și −: rezultatul este 36.",
+   "🟦"
+  ],
+  [
+   "Care scriere dă 55?",
+   "37 − 2 + 5 × 4",
+   [
+    "(37 − 2 + 5) × 4",
+    "37 − (2 + 5) × 4",
+    "37 − 2 + (5 × 5)"
+   ],
+   "Parantezele schimbă ordinea, deci și rezultatul.",
+   "🔵"
+  ],
+  [
+   "2 × [48 − (2 + 9) × 2] = ?",
+   "52",
+   [
+    "206",
+    "112",
+    "148"
+   ],
+   "Întâi parantezele, apoi × și :, la urmă + și −: rezultatul este 52.",
+   "🟦"
+  ],
+  [
+   "Ce număr lipsește? 2 × (? + 5) = 12",
+   "1",
+   [
+    "6",
+    "7",
+    "2"
+   ],
+   "Paranteza valorează 12 : 2 = 6, deci ? = 6 − 5 = 1.",
+   "❓"
+  ],
+  [
+   "Ce calculăm primul în 5 × [26 − 3 × (3 + 4)]?",
+   "3 + 4",
+   [
+    "3 × 3",
+    "26 − 3",
+    "înmulțirea din față"
+   ],
+   "Lucrăm din interior: întâi paranteza rotundă.",
+   "🥇"
+  ]
+ ]
+}

@@ -1,0 +1,1540 @@
+{
+ "id": "3-limba-moderna-familia-mea",
+ "titlu": "Familia mea: al meu, a mea (exprimarea posesiei)",
+ "clasa": 3,
+ "materie": "limba-moderna",
+ "usor": [
+  [
+   "Cum se spune „familie” în engleză?",
+   "family",
+   [
+    "friends",
+    "father",
+    "farm"
+   ],
+   "Familia = family."
+  ],
+  [
+   "Ce înseamnă mum?",
+   "mama",
+   [
+    "tata",
+    "bunica",
+    "mătușa"
+   ],
+   "Mum = mama."
+  ],
+  [
+   "Ce înseamnă dad?",
+   "tata",
+   [
+    "mama",
+    "bunicul",
+    "unchiul"
+   ],
+   "Dad = tata."
+  ],
+  [
+   "Ce înseamnă brother?",
+   "fratele",
+   [
+    "sora",
+    "tata",
+    "unchiul"
+   ],
+   "Brother = frate."
+  ],
+  [
+   "Ce înseamnă sister?",
+   "sora",
+   [
+    "fratele",
+    "mama",
+    "mătușa"
+   ],
+   "Sister = soră."
+  ],
+  [
+   "Ce înseamnă grandma?",
+   "bunica",
+   [
+    "mătușa",
+    "mama",
+    "sora"
+   ],
+   "Grandma = bunica."
+  ],
+  [
+   "Ce înseamnă grandpa?",
+   "bunicul",
+   [
+    "unchiul",
+    "tata",
+    "fratele"
+   ],
+   "Grandpa = bunicul."
+  ],
+  [
+   "Ce înseamnă aunt?",
+   "mătușa",
+   [
+    "mama",
+    "sora",
+    "bunica"
+   ],
+   "Aunt = mătușa."
+  ],
+  [
+   "Ce înseamnă uncle?",
+   "unchiul",
+   [
+    "bunicul",
+    "fratele",
+    "tata"
+   ],
+   "Uncle = unchiul."
+  ],
+  [
+   "👵 Grandma înseamnă...",
+   "bunica",
+   [
+    "mătușa",
+    "mama",
+    "sora mai mare"
+   ],
+   "Grandma = bunica."
+  ],
+  [
+   "👴 Grandpa înseamnă...",
+   "bunicul",
+   [
+    "unchiul",
+    "tatăl",
+    "vărul"
+   ],
+   "Grandpa = bunicul."
+  ],
+  [
+   "Cum se spune „mama” în engleză?",
+   "mum",
+   [
+    "dad",
+    "aunt",
+    "man"
+   ],
+   "Mum = mama."
+  ],
+  [
+   "Cum se spune „tata” în engleză?",
+   "dad",
+   [
+    "mum",
+    "uncle",
+    "day"
+   ],
+   "Dad = tata."
+  ],
+  [
+   "Cum se spune „sora” în engleză?",
+   "sister",
+   [
+    "brother",
+    "aunt",
+    "mister"
+   ],
+   "Sister = soră."
+  ],
+  [
+   "Cum se spune „fratele” în engleză?",
+   "brother",
+   [
+    "sister",
+    "uncle",
+    "mother"
+   ],
+   "Brother = frate."
+  ],
+  [
+   "Cum se spune „bunica” în engleză?",
+   "grandma",
+   [
+    "grandpa",
+    "aunt",
+    "grandmum’s"
+   ],
+   "Grandma = bunica."
+  ],
+  [
+   "Cum se spune „unchiul” în engleză?",
+   "uncle",
+   [
+    "aunt",
+    "grandpa",
+    "ankle"
+   ],
+   "Uncle = unchi."
+  ],
+  [
+   "Cum se spune „mătușa” în engleză?",
+   "aunt",
+   [
+    "uncle",
+    "ant-mum",
+    "grandma"
+   ],
+   "Aunt = mătușă."
+  ],
+  [
+   "Ce înseamnă my?",
+   "al meu, a mea",
+   [
+    "al tău, a ta",
+    "al lui",
+    "al ei"
+   ],
+   "My = al meu, a mea, ai mei."
+  ],
+  [
+   "Ce înseamnă your?",
+   "al tău, a ta",
+   [
+    "al meu, a mea",
+    "al lui",
+    "al ei"
+   ],
+   "Your = al tău."
+  ],
+  [
+   "Ce înseamnă his?",
+   "al lui",
+   [
+    "al ei",
+    "al meu",
+    "al tău"
+   ],
+   "His = al lui (băiat)."
+  ],
+  [
+   "Ce înseamnă her?",
+   "al ei",
+   [
+    "al lui",
+    "al meu",
+    "al tău"
+   ],
+   "Her = al ei (fată)."
+  ],
+  [
+   "Cum spui „sora mea”?",
+   "my sister",
+   [
+    "your sister",
+    "her sister",
+    "his sister"
+   ],
+   "My = al meu, a mea."
+  ],
+  [
+   "Cum spui „tatăl meu”?",
+   "my dad",
+   [
+    "your dad",
+    "my mum",
+    "his dad"
+   ],
+   "My dad."
+  ],
+  [
+   "Cum spui „mama ta”?",
+   "your mum",
+   [
+    "my mum",
+    "your dad",
+    "her mum"
+   ],
+   "Your = al tău, a ta."
+  ],
+  [
+   "Cum spui „fratele tău”?",
+   "your brother",
+   [
+    "my brother",
+    "your sister",
+    "his brother"
+   ],
+   "Your brother."
+  ],
+  [
+   "Cum spui: acesta este tatăl meu?",
+   "This is my dad.",
+   [
+    "This is your dad.",
+    "This is my mum.",
+    "This is his dad."
+   ],
+   "This is my dad."
+  ],
+  [
+   "Cum spui: aceasta este mama mea?",
+   "This is my mum.",
+   [
+    "This is your mum.",
+    "This is my dad.",
+    "This is her mum."
+   ],
+   "This is my mum."
+  ],
+  [
+   "Ce înseamnă Is this your sister?",
+   "Aceasta este sora ta?",
+   [
+    "Aceasta este sora mea.",
+    "Unde e sora ta?",
+    "Ai o soră?"
+   ],
+   "Is this...? = Acesta/aceasta este...?"
+  ],
+  [
+   "Ce înseamnă Her name is Ioana?",
+   "Numele ei este Ioana.",
+   [
+    "Numele lui este Ioana.",
+    "Numele meu este Ioana.",
+    "Ioana e acasă."
+   ],
+   "Her = al ei."
+  ],
+  [
+   "Vorbim despre Tom: ___ dog.",
+   "his",
+   [
+    "her",
+    "my",
+    "your"
+   ],
+   "Tom e băiat: his."
+  ],
+  [
+   "Vorbim despre Ana: This is ___ brother.",
+   "her",
+   [
+    "his",
+    "my",
+    "your"
+   ],
+   "Ana e fată: her."
+  ],
+  [
+   "Vorbim despre Dan: ___ sister.",
+   "his",
+   [
+    "her",
+    "your",
+    "my"
+   ],
+   "Dan e băiat: his."
+  ],
+  [
+   "Vorbim despre Mara: ___ grandma.",
+   "her",
+   [
+    "his",
+    "your",
+    "my"
+   ],
+   "Mara e fată: her."
+  ],
+  [
+   "⚽ Mingea Anei se spune...",
+   "Ana’s ball",
+   [
+    "Ana ball",
+    "ball’s Ana",
+    "Anas ball"
+   ],
+   "După nume: apostrof și S."
+  ],
+  [
+   "Tom’s dad înseamnă...",
+   "tatăl lui Tom",
+   [
+    "Tom și tatăl",
+    "tatăl meu",
+    "Tom e tată"
+   ],
+   "Tom’s = al lui Tom."
+  ],
+  [
+   "Ana’s grandma înseamnă...",
+   "bunica Anei",
+   [
+    "Ana și bunica",
+    "bunica mea",
+    "Ana e bunică"
+   ],
+   "Ana’s = al Anei."
+  ],
+  [
+   "Cine este profesorul din lecție?",
+   "Feni",
+   [
+    "Iepu",
+    "Bipo",
+    "Labo"
+   ],
+   "Feni ne învață engleza."
+  ],
+  [
+   "În textul lui Tom, cum îl cheamă pe tată?",
+   "Paul",
+   [
+    "Tom",
+    "Lily",
+    "Dan"
+   ],
+   "My dad is Paul."
+  ],
+  [
+   "În textul lui Tom, cum o cheamă pe mamă?",
+   "Maria",
+   [
+    "Lily",
+    "Ana",
+    "Ioana"
+   ],
+   "My mum is Maria."
+  ],
+  [
+   "Cum o cheamă pe sora lui Tom?",
+   "Lily",
+   [
+    "Maria",
+    "Ana",
+    "Ioana"
+   ],
+   "Her name is Lily."
+  ],
+  [
+   "Cine are un câine, în textul lui Tom?",
+   "bunicul",
+   [
+    "mama",
+    "tata",
+    "Lily"
+   ],
+   "My grandpa has got a dog!"
+  ],
+  [
+   "Ce are copilul din lecție?",
+   "o soră mai mică și un bunic glumeț",
+   [
+    "doi frați mai mari",
+    "o mătușă supărată",
+    "un câine și o pisică"
+   ],
+   "„Eu am o soră mai mică și un bunic tare glumeț!”"
+  ],
+  [
+   "Grandpa înseamnă bunica.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Grandpa = bunicul."
+  ],
+  [
+   "His se folosește pentru un băiat.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "His = al lui."
+  ],
+  [
+   "Her se folosește pentru un băiat.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Her = al ei, pentru o fată."
+  ],
+  [
+   "Ce înseamnă I love my family?",
+   "Îmi iubesc familia.",
+   [
+    "Îmi place familia ta.",
+    "Am o familie mare.",
+    "Familia mea e acasă."
+   ],
+   "Love = a iubi."
+  ],
+  [
+   "Ce înseamnă This is my family?",
+   "Aceasta este familia mea.",
+   [
+    "Aceasta este familia ta.",
+    "Familia mea e mare.",
+    "Unde e familia mea?"
+   ],
+   "My family."
+  ],
+  [
+   "Ce înseamnă I have got a sister?",
+   "Am o soră.",
+   [
+    "Sunt o soră.",
+    "Nu am soră.",
+    "Ai o soră?"
+   ],
+   "I have got = am."
+  ],
+  [
+   "Cine e sora mamei?",
+   "aunt",
+   [
+    "uncle",
+    "grandma",
+    "sister-dad"
+   ],
+   "Mătușa."
+  ],
+  [
+   "Cine e fratele tatei?",
+   "uncle",
+   [
+    "aunt",
+    "grandpa",
+    "brother-mum"
+   ],
+   "Unchiul."
+  ]
+ ],
+ "normal": [
+  [
+   "Ce înseamnă his sister?",
+   "sora lui",
+   [
+    "sora ei",
+    "sora mea",
+    "sora ta"
+   ],
+   "His = al lui."
+  ],
+  [
+   "Ce înseamnă her brother?",
+   "fratele ei",
+   [
+    "fratele lui",
+    "fratele meu",
+    "sora ei"
+   ],
+   "Her = al ei."
+  ],
+  [
+   "Ce înseamnă your grandma?",
+   "bunica ta",
+   [
+    "bunica mea",
+    "bunica lui",
+    "mătușa ta"
+   ],
+   "Your = al tău."
+  ],
+  [
+   "Ce înseamnă my uncle?",
+   "unchiul meu",
+   [
+    "unchiul tău",
+    "mătușa mea",
+    "bunicul meu"
+   ],
+   "My = al meu."
+  ],
+  [
+   "Cum spui „bunicul lui”?",
+   "his grandpa",
+   [
+    "her grandpa",
+    "my grandpa",
+    "his grandma"
+   ],
+   "Băiat: his."
+  ],
+  [
+   "Cum spui „mătușa ei”?",
+   "her aunt",
+   [
+    "his aunt",
+    "her uncle",
+    "your aunt"
+   ],
+   "Fată: her."
+  ],
+  [
+   "Cum spui „fratele lui Tom”?",
+   "Tom’s brother",
+   [
+    "Tom brother",
+    "brother’s Tom",
+    "Toms brother’s"
+   ],
+   "Apostrof și S după nume."
+  ],
+  [
+   "Cum spui „sora Mariei”?",
+   "Maria’s sister",
+   [
+    "Maria sister",
+    "sister’s Maria",
+    "Marias sister’s"
+   ],
+   "Maria’s sister."
+  ],
+  [
+   "Cum spui „câinele bunicului” (grandpa)?",
+   "grandpa’s dog",
+   [
+    "grandpa dog",
+    "dog’s grandpa",
+    "grandpas dog’s"
+   ],
+   "Apostrof și S."
+  ],
+  [
+   "Ce înseamnă Dan’s mum?",
+   "mama lui Dan",
+   [
+    "Dan și mama",
+    "mama mea",
+    "Dan e mamă"
+   ],
+   "Dan’s = al lui Dan."
+  ],
+  [
+   "Ce înseamnă Lily’s dad?",
+   "tatăl lui Lily",
+   [
+    "Lily și tatăl",
+    "tatăl meu",
+    "Lily e tată"
+   ],
+   "Lily’s = al lui Lily."
+  ],
+  [
+   "În română spunem mama mea, tatăl meu, frații mei. În engleză folosim...",
+   "un singur cuvânt: my",
+   [
+    "trei cuvinte diferite",
+    "your",
+    "his și her"
+   ],
+   "My pentru toate."
+  ],
+  [
+   "Pentru al tău, a ta, ai tăi folosim...",
+   "your",
+   [
+    "my",
+    "his",
+    "her"
+   ],
+   "Un singur cuvânt: your."
+  ],
+  [
+   "Vorbim despre Ioana. ___ name is Ioana.",
+   "Her",
+   [
+    "His",
+    "My",
+    "Your"
+   ],
+   "Ioana e fată: her."
+  ],
+  [
+   "Vorbim despre Mihai. ___ name is Mihai.",
+   "His",
+   [
+    "Her",
+    "My",
+    "Your"
+   ],
+   "Mihai e băiat: his."
+  ],
+  [
+   "Mă prezint. ___ name is Ana.",
+   "My",
+   [
+    "Her",
+    "His",
+    "Your"
+   ],
+   "Despre mine: my."
+  ],
+  [
+   "Întreb un prieten: What’s ___ name?",
+   "your",
+   [
+    "my",
+    "his",
+    "her"
+   ],
+   "Al tău: your."
+  ],
+  [
+   "Arăți o poză: ___ is my grandma.",
+   "This",
+   [
+    "His",
+    "Her",
+    "Your"
+   ],
+   "This is = aceasta este."
+  ],
+  [
+   "Completează: Is this ___ sister? (sora ta)",
+   "your",
+   [
+    "my",
+    "his",
+    "her"
+   ],
+   "Your = a ta."
+  ],
+  [
+   "Completează: Yes! This is ___ sister. (sora mea)",
+   "my",
+   [
+    "your",
+    "his",
+    "her"
+   ],
+   "My = a mea."
+  ],
+  [
+   "Completează: I have ___ a brother.",
+   "got",
+   [
+    "get",
+    "go",
+    "gave"
+   ],
+   "I have got = am."
+  ],
+  [
+   "Completează: My grandpa has ___ a dog.",
+   "got",
+   [
+    "get",
+    "go",
+    "gave"
+   ],
+   "Has got = are."
+  ],
+  [
+   "Tom: My dad is Paul and my mum is Maria. Ce e Paul pentru Tom?",
+   "tatăl",
+   [
+    "fratele",
+    "unchiul",
+    "bunicul"
+   ],
+   "My dad is Paul."
+  ],
+  [
+   "Tom: My dad is Paul and my mum is Maria. Ce e Maria pentru Tom?",
+   "mama",
+   [
+    "sora",
+    "mătușa",
+    "bunica"
+   ],
+   "My mum is Maria."
+  ],
+  [
+   "Tom: I have got a sister. Her name is Lily. Cine e Lily?",
+   "sora lui Tom",
+   [
+    "mama lui Tom",
+    "fratele lui Tom",
+    "bunica lui Tom"
+   ],
+   "Her name is Lily."
+  ],
+  [
+   "Tom: My grandpa has got a dog! Al cui e câinele?",
+   "al bunicului",
+   [
+    "al lui Lily",
+    "al mamei",
+    "al tatei"
+   ],
+   "Grandpa has got a dog."
+  ],
+  [
+   "Ce înseamnă Is this your dad? – Yes! This is my dad.",
+   "E tatăl tău? – Da, e tatăl meu.",
+   [
+    "E tatăl meu? – Da, e tatăl tău.",
+    "E mama ta? – Da.",
+    "Unde e tatăl tău? – Acasă."
+   ],
+   "Your – my."
+  ],
+  [
+   "Care pereche e corectă?",
+   "aunt – mătușa",
+   [
+    "aunt – unchiul",
+    "uncle – mătușa",
+    "aunt – bunica"
+   ],
+   "Aunt = mătușa."
+  ],
+  [
+   "Care pereche e greșită?",
+   "brother – sora",
+   [
+    "sister – sora",
+    "brother – fratele",
+    "mum – mama"
+   ],
+   "Brother = fratele."
+  ],
+  [
+   "Care cuvânt e de prisos: mum, dad, sister, dog?",
+   "dog",
+   [
+    "mum",
+    "dad",
+    "sister"
+   ],
+   "Dog e animal."
+  ],
+  [
+   "Care cuvânt e de prisos: my, your, his, uncle?",
+   "uncle",
+   [
+    "my",
+    "your",
+    "his"
+   ],
+   "Uncle e o rudă."
+  ],
+  [
+   "Care cuvânt e de prisos: grandma, grandpa, aunt, ball?",
+   "ball",
+   [
+    "grandma",
+    "grandpa",
+    "aunt"
+   ],
+   "Ball e un obiect."
+  ],
+  [
+   "Ce membru al familiei e băiat?",
+   "uncle",
+   [
+    "aunt",
+    "sister",
+    "grandma"
+   ],
+   "Uncle = unchi."
+  ],
+  [
+   "Ce membru al familiei e fată?",
+   "aunt",
+   [
+    "uncle",
+    "brother",
+    "grandpa"
+   ],
+   "Aunt = mătușă."
+  ],
+  [
+   "Pentru un băiat, folosim his. Pentru o fată, folosim...",
+   "her",
+   [
+    "his",
+    "my",
+    "your"
+   ],
+   "Her = al ei."
+  ],
+  [
+   "Ana vorbește despre fratele ei, Dan: ___ brother is Dan.",
+   "My",
+   [
+    "Her",
+    "His",
+    "Your"
+   ],
+   "Ana vorbește despre ea: my."
+  ],
+  [
+   "Tu vorbești despre Ana: ___ brother is Dan.",
+   "Her",
+   [
+    "My",
+    "His",
+    "Your"
+   ],
+   "Despre Ana: her."
+  ],
+  [
+   "Tu vorbești despre Dan: ___ sister is Ana.",
+   "His",
+   [
+    "Her",
+    "My",
+    "Your"
+   ],
+   "Despre Dan: his."
+  ],
+  [
+   "Tom’s dad înseamnă tatăl lui Tom.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Apostrof și S după nume."
+  ],
+  [
+   "My se folosește doar pentru mama, nu și pentru tata.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "My pentru toți: my mum, my dad."
+  ],
+  [
+   "Your înseamnă al tău, a ta, ai tăi.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Un singur cuvânt."
+  ],
+  [
+   "Ce înseamnă grandparents? (grand + parents)",
+   "bunicii",
+   [
+    "părinții",
+    "frații",
+    "unchii"
+   ],
+   "Grandma și grandpa."
+  ],
+  [
+   "Cine e mama mamei tale?",
+   "grandma",
+   [
+    "aunt",
+    "sister",
+    "mum’s sister"
+   ],
+   "Bunica."
+  ],
+  [
+   "Cine e tatăl tatălui tău?",
+   "grandpa",
+   [
+    "uncle",
+    "brother",
+    "dad’s brother"
+   ],
+   "Bunicul."
+  ],
+  [
+   "Cine e copilul părinților tăi, băiat, altul decât tine?",
+   "brother",
+   [
+    "uncle",
+    "grandpa",
+    "dad"
+   ],
+   "Fratele."
+  ],
+  [
+   "Ce înseamnă my brothers?",
+   "frații mei",
+   [
+    "fratele meu",
+    "frații tăi",
+    "surorile mele"
+   ],
+   "My e la fel și la plural."
+  ],
+  [
+   "Ce înseamnă your sisters?",
+   "surorile tale",
+   [
+    "sora ta",
+    "surorile mele",
+    "frații tăi"
+   ],
+   "Your e la fel și la plural."
+  ],
+  [
+   "Cum spui „bunicii mei” (grandma și grandpa)?",
+   "my grandma and my grandpa",
+   [
+    "your grandma and grandpa",
+    "his grandma and grandpa",
+    "her grandpa"
+   ],
+   "My pentru amândoi."
+  ],
+  [
+   "Cum spui „câinele ei”?",
+   "her dog",
+   [
+    "his dog",
+    "my dog",
+    "your dog"
+   ],
+   "Fată: her."
+  ],
+  [
+   "Cum spui „mingea lui”?",
+   "his ball",
+   [
+    "her ball",
+    "my ball",
+    "your ball"
+   ],
+   "Băiat: his."
+  ],
+  [
+   "Cum spui „mătușa Mariei”?",
+   "Maria’s aunt",
+   [
+    "Maria aunt",
+    "aunt’s Maria",
+    "Marias aunt’s"
+   ],
+   "Maria’s aunt."
+  ],
+  [
+   "Ce înseamnă Mihai’s grandpa?",
+   "bunicul lui Mihai",
+   [
+    "Mihai și bunicul",
+    "bunicul meu",
+    "Mihai e bunic"
+   ],
+   "Mihai’s = al lui Mihai."
+  ]
+ ],
+ "greu": [
+  [
+   "Ce greșeală e în „Ana and his brother”?",
+   "trebuia her",
+   [
+    "trebuia my",
+    "trebuia brothers",
+    "nu e nicio greșeală"
+   ],
+   "Ana e fată: her brother."
+  ],
+  [
+   "Ce greșeală e în „Tom and her dog”?",
+   "trebuia his",
+   [
+    "trebuia my",
+    "trebuia dogs",
+    "nu e nicio greșeală"
+   ],
+   "Tom e băiat: his dog."
+  ],
+  [
+   "Ce greșeală e în „Tom dad is Paul.”?",
+   "trebuia Tom’s dad",
+   [
+    "trebuia Tom’s is",
+    "trebuia his Paul",
+    "nu e nicio greșeală"
+   ],
+   "După nume: apostrof și S."
+  ],
+  [
+   "Ce greșeală e în „This is my mum. His name is Maria.”?",
+   "trebuia Her",
+   [
+    "trebuia Your",
+    "trebuia My mum’s",
+    "nu e nicio greșeală"
+   ],
+   "Mama e femeie: her name."
+  ],
+  [
+   "Ordonează: is / This / my / family",
+   "This is my family.",
+   [
+    "My family this is.",
+    "This my is family.",
+    "Is this family my."
+   ],
+   "This is my family."
+  ],
+  [
+   "Ordonează: your / Is / sister / this",
+   "Is this your sister?",
+   [
+    "This is your sister?",
+    "Your sister is this?",
+    "Is your this sister?"
+   ],
+   "Întrebare: Is this...?"
+  ],
+  [
+   "Ordonează: name / Her / Lily / is",
+   "Her name is Lily.",
+   [
+    "Lily her name is.",
+    "Name her is Lily.",
+    "Her is name Lily."
+   ],
+   "Her name is Lily."
+  ],
+  [
+   "Ordonează: got / grandpa / My / a / has / dog",
+   "My grandpa has got a dog.",
+   [
+    "My grandpa got has a dog.",
+    "A dog my grandpa has got.",
+    "Has my grandpa got a dog."
+   ],
+   "My grandpa has got a dog."
+  ],
+  [
+   "Tradu: Acesta este unchiul meu. Numele lui este Radu.",
+   "This is my uncle. His name is Radu.",
+   [
+    "This is my uncle. Her name is Radu.",
+    "This is your uncle. His name is Radu.",
+    "This is my aunt. His name is Radu."
+   ],
+   "Uncle, his."
+  ],
+  [
+   "Tradu: Aceasta este mătușa mea. Numele ei este Elena.",
+   "This is my aunt. Her name is Elena.",
+   [
+    "This is my aunt. His name is Elena.",
+    "This is my uncle. Her name is Elena.",
+    "This is your aunt. My name is Elena."
+   ],
+   "Aunt, her."
+  ],
+  [
+   "Tradu: Aceasta este bunica lui Tom.",
+   "This is Tom’s grandma.",
+   [
+    "This is Tom grandma.",
+    "This is grandma’s Tom.",
+    "This is his Tom grandma."
+   ],
+   "Tom’s grandma."
+  ],
+  [
+   "Tradu: Mingea lui Dan este roșie.",
+   "Dan’s ball is red.",
+   [
+    "Dan ball is red.",
+    "Ball’s Dan is red.",
+    "His Dan ball is red."
+   ],
+   "Dan’s ball."
+  ],
+  [
+   "Tom are o soră, Lily. Ce e Tom pentru Lily?",
+   "her brother",
+   [
+    "his brother",
+    "her sister",
+    "her dad"
+   ],
+   "Tom e fratele ei."
+  ],
+  [
+   "Lily are un frate, Tom. Ce e Lily pentru Tom?",
+   "his sister",
+   [
+    "her sister",
+    "his brother",
+    "his mum"
+   ],
+   "Lily e sora lui."
+  ],
+  [
+   "Mama lui Tom are o soră. Ce e ea pentru Tom?",
+   "his aunt",
+   [
+    "his sister",
+    "her aunt",
+    "his grandma"
+   ],
+   "Sora mamei = mătușa."
+  ],
+  [
+   "Tatăl Anei are un frate. Ce e el pentru Ana?",
+   "her uncle",
+   [
+    "his uncle",
+    "her brother",
+    "her grandpa"
+   ],
+   "Fratele tatălui = unchiul."
+  ],
+  [
+   "Bunicul lui Tom are un câine. Cum spui „câinele bunicului lui Tom”?",
+   "Tom’s grandpa’s dog",
+   [
+    "Tom grandpa dog",
+    "dog’s Tom grandpa",
+    "his grandpa dogs"
+   ],
+   "Apostrof și S de două ori."
+  ],
+  [
+   "În familia lui Tom: dad Paul, mum Maria, sister Lily, grandpa. Câte persoane sunt, cu Tom?",
+   "five",
+   [
+    "four",
+    "three",
+    "six"
+   ],
+   "Tom, Paul, Maria, Lily, grandpa."
+  ],
+  [
+   "În familia lui Tom, câte femei sunt numite?",
+   "two",
+   [
+    "one",
+    "three",
+    "four"
+   ],
+   "Maria și Lily."
+  ],
+  [
+   "Ana spune: My brother is ten. My sister is six. Câți frați are Ana?",
+   "doi: un frate și o soră",
+   [
+    "doi frați băieți",
+    "o singură soră",
+    "niciunul"
+   ],
+   "Brother și sister."
+  ],
+  [
+   "Ce întrebare are răspunsul Yes, this is my grandpa.?",
+   "Is this your grandpa?",
+   [
+    "Is this my grandpa?",
+    "Where is your grandpa?",
+    "How old is your grandpa?"
+   ],
+   "Is this your...?"
+  ],
+  [
+   "Ce întrebare are răspunsul No, this is my aunt.?",
+   "Is this your mum?",
+   [
+    "Is this my aunt?",
+    "How old is your aunt?",
+    "Where is your aunt?"
+   ],
+   "Răspunsul corectează: e mătușa."
+  ],
+  [
+   "Care propoziție e corectă despre Ana?",
+   "Her brother is Dan.",
+   [
+    "His brother is Dan.",
+    "Her brother are Dan.",
+    "Ana brother is Dan."
+   ],
+   "Ana: her."
+  ],
+  [
+   "Care propoziție e corectă despre Tom?",
+   "His sister is Lily.",
+   [
+    "Her sister is Lily.",
+    "His sister are Lily.",
+    "Tom sister is Lily."
+   ],
+   "Tom: his."
+  ],
+  [
+   "Care propoziție e greșită?",
+   "This is Ana ball.",
+   [
+    "This is Ana’s ball.",
+    "This is her ball.",
+    "This is my ball."
+   ],
+   "Lipsește ’s: Ana’s ball."
+  ],
+  [
+   "Cum îi prezinți un prieten pe fratele tău, Vlad?",
+   "This is my brother. His name is Vlad.",
+   [
+    "This is my brother. Her name is Vlad.",
+    "This is your brother. His name is Vlad.",
+    "This is my sister. His name is Vlad."
+   ],
+   "Brother, his."
+  ],
+  [
+   "Cum îi prezinți pe bunica ta, Elena?",
+   "This is my grandma. Her name is Elena.",
+   [
+    "This is my grandpa. Her name is Elena.",
+    "This is my grandma. His name is Elena.",
+    "This is your grandma, Elena."
+   ],
+   "Grandma, her."
+  ],
+  [
+   "Ce cuvânt folosești pentru „al tău”?",
+   "your",
+   [
+    "my",
+    "his",
+    "her"
+   ],
+   "Your = al tău."
+  ],
+  [
+   "Ce cuvânt NU arată posesia?",
+   "family",
+   [
+    "my",
+    "his",
+    "her"
+   ],
+   "Family e un substantiv."
+  ],
+  [
+   "Ce adaugi după un nume ca să arăți al cui e?",
+   "’s",
+   [
+    "s’",
+    "is",
+    "his"
+   ],
+   "Tom’s, Ana’s."
+  ],
+  [
+   "Ce înseamnă This is my dad’s car?",
+   "Aceasta e mașina tatălui meu.",
+   [
+    "Aceasta e mașina mea.",
+    "Tatăl meu e în mașină.",
+    "Aceasta e mașina tatălui tău."
+   ],
+   "Dad’s car."
+  ],
+  [
+   "Dacă Tom vorbește despre mama lui, spune...",
+   "my mum",
+   [
+    "his mum",
+    "her mum",
+    "your mum"
+   ],
+   "Despre propria mamă: my."
+  ],
+  [
+   "Dacă tu vorbești despre mama lui Tom, spui...",
+   "his mum",
+   [
+    "my mum",
+    "her mum",
+    "your mum"
+   ],
+   "Despre mama unui băiat: his."
+  ],
+  [
+   "Dacă vorbești cu Tom despre mama lui, îi spui...",
+   "your mum",
+   [
+    "my mum",
+    "his mum",
+    "her mum"
+   ],
+   "Vorbim direct cu el: your."
+  ],
+  [
+   "Feni încheie: my, your, his, her. Ce punem după un nume?",
+   "apostrof și S: Tom’s",
+   [
+    "doar S: Toms",
+    "is: Tom is",
+    "his: Tom his"
+   ],
+   "Tom’s dad."
+  ],
+  [
+   "Ce lipsește? A: Is this your sister? B: Yes! ___ name is Ioana.",
+   "Her",
+   [
+    "His",
+    "My",
+    "Your"
+   ],
+   "Sora e fată: her."
+  ],
+  [
+   "Ce lipsește? A: Is this your brother? B: Yes! ___ name is Vlad.",
+   "His",
+   [
+    "Her",
+    "My",
+    "Your"
+   ],
+   "Fratele e băiat: his."
+  ],
+  [
+   "Ce lipsește? A: What’s your name? B: ___ name is Tom.",
+   "My",
+   [
+    "His",
+    "Her",
+    "Your"
+   ],
+   "Despre mine: my."
+  ],
+  [
+   "Câte rude sunt în: mum, dad, aunt, uncle, grandma?",
+   "five",
+   [
+    "four",
+    "three",
+    "six"
+   ],
+   "Cinci membri ai familiei."
+  ],
+  [
+   "Câte cuvinte pentru băieți/bărbați sunt în: dad, aunt, uncle, sister, grandpa?",
+   "three",
+   [
+    "two",
+    "four",
+    "five"
+   ],
+   "Dad, uncle, grandpa."
+  ],
+  [
+   "Ce cuvânt e perechea lui uncle?",
+   "aunt",
+   [
+    "grandpa",
+    "brother",
+    "dad"
+   ],
+   "Unchi – mătușă."
+  ],
+  [
+   "Ce cuvânt e perechea lui grandma?",
+   "grandpa",
+   [
+    "uncle",
+    "mum",
+    "aunt"
+   ],
+   "Bunica – bunicul."
+  ],
+  [
+   "Ce cuvânt e perechea lui brother?",
+   "sister",
+   [
+    "uncle",
+    "mum",
+    "aunt"
+   ],
+   "Frate – soră."
+  ],
+  [
+   "Ce cuvânt e perechea lui his?",
+   "her",
+   [
+    "my",
+    "your",
+    "this"
+   ],
+   "Al lui – al ei."
+  ],
+  [
+   "Tradu: Fratele Mariei are zece ani.",
+   "Maria’s brother is ten.",
+   [
+    "Maria brother is ten.",
+    "Brother’s Maria is ten.",
+    "His Maria brother is ten."
+   ],
+   "Maria’s brother."
+  ],
+  [
+   "Tradu: Este aceasta mama ta?",
+   "Is this your mum?",
+   [
+    "This is your mum.",
+    "Is this my mum?",
+    "Is your this mum?"
+   ],
+   "Întrebare: Is this...?"
+  ],
+  [
+   "Mara spune: This is my uncle. Who is he?",
+   "fratele mamei sau al tatălui Marei",
+   [
+    "sora mamei",
+    "tatăl Marei",
+    "bunica Marei"
+   ],
+   "Uncle = unchi."
+  ],
+  [
+   "Ce propoziție vorbește despre familia altcuiva?",
+   "This is Tom’s family.",
+   [
+    "This is my family.",
+    "I love my family.",
+    "Is this your family?"
+   ],
+   "Tom’s family = familia lui Tom."
+  ],
+  [
+   "Care propoziție e corectă?",
+   "This is my grandpa’s dog.",
+   [
+    "This is my grandpa dog.",
+    "This is dog’s my grandpa.",
+    "This my grandpa’s is dog."
+   ],
+   "Grandpa’s dog."
+  ],
+  [
+   "Care propoziție e greșită?",
+   "Her name is Tom.",
+   [
+    "His name is Tom.",
+    "Her name is Lily.",
+    "My name is Ana."
+   ],
+   "Tom e băiat: his."
+  ],
+  [
+   "Ce spui când îți prezinți toată familia?",
+   "This is my family.",
+   [
+    "This is your family.",
+    "This is his family.",
+    "This is family my."
+   ],
+   "My family."
+  ]
+ ]
+}

@@ -1,0 +1,1702 @@
+{
+ "id": "3-romana-despartirea-capat-de-rand",
+ "titlu": "Despărțirea în silabe la capăt de rând",
+ "clasa": 3,
+ "materie": "romana",
+ "usor": [
+  [
+   "Ce faci când un cuvânt nu mai încape pe rând?",
+   "îl despart după silabe",
+   [
+    "îl înghesui lângă margine",
+    "îl scriu peste margine",
+    "îl scriu mai mic, cu litere mărunte"
+   ],
+   "Despărțim după silabe și continuăm pe rândul următor.",
+   "✏️"
+  ],
+  [
+   "Ce semn punem la sfârșitul rândului, când despărțim un cuvânt?",
+   "cratima",
+   [
+    "punctul",
+    "virgula",
+    "semnul întrebării"
+   ],
+   "Cratima (-) arată că restul cuvântului e pe rândul următor.",
+   "➖"
+  ],
+  [
+   "Unde punem cratima când despărțim un cuvânt la capăt de rând?",
+   "la sfârșitul rândului",
+   [
+    "la începutul rândului următor",
+    "în mijlocul rândului",
+    "la sfârșitul paginii"
+   ],
+   "Cratima stă după silaba de pe primul rând.",
+   "↩️"
+  ],
+  [
+   "Cum despărțim în silabe „pădure”?",
+   "pă-du-re",
+   [
+    "păd-ure",
+    "pă-dur-e",
+    "p-ădu-re"
+   ],
+   "O consoană între vocale trece la silaba următoare.",
+   "🌳"
+  ],
+  [
+   "Cum despărțim în silabe „carte”?",
+   "car-te",
+   [
+    "ca-rte",
+    "cart-e",
+    "c-arte"
+   ],
+   "Două consoane între vocale se despart.",
+   "📖"
+  ],
+  [
+   "Cum despărțim în silabe „pantof”?",
+   "pan-tof",
+   [
+    "pa-ntof",
+    "pant-of",
+    "p-antof"
+   ],
+   "N și t se despart: pan-tof.",
+   "👞"
+  ],
+  [
+   "Cum despărțim în silabe „tigru”?",
+   "ti-gru",
+   [
+    "tig-ru",
+    "tigr-u",
+    "t-igru"
+   ],
+   "G și r pleacă împreună la silaba următoare.",
+   "🐯"
+  ],
+  [
+   "Cum despărțim în silabe „capră”?",
+   "ca-pră",
+   [
+    "cap-ră",
+    "capr-ă",
+    "c-apră"
+   ],
+   "P și r pleacă împreună.",
+   "🐐"
+  ],
+  [
+   "Cum despărțim în silabe „castel”?",
+   "cas-tel",
+   [
+    "ca-stel",
+    "cast-el",
+    "c-astel"
+   ],
+   "Două consoane, s și t, se despart.",
+   "🏰"
+  ],
+  [
+   "Cum despărțim în silabe „castron”?",
+   "cas-tron",
+   [
+    "ca-stron",
+    "castr-on",
+    "cast-ron"
+   ],
+   "Trei consoane: prima rămâne, celelalte pleacă.",
+   "🥣"
+  ],
+  [
+   "Cum despărțim în silabe „aspru”?",
+   "as-pru",
+   [
+    "asp-ru",
+    "a-spru",
+    "aspr-u"
+   ],
+   "Trei consoane: s rămâne, pr pleacă.",
+   "🪨"
+  ],
+  [
+   "Cum despărțim în silabe „poet”?",
+   "po-et",
+   [
+    "poe-t",
+    "p-oet",
+    "poet"
+   ],
+   "O și e se rostesc separat, deci se despart.",
+   "✒️"
+  ],
+  [
+   "Cum despărțim în silabe „leul”?",
+   "le-ul",
+   [
+    "leu-l",
+    "l-eul",
+    "leul"
+   ],
+   "E și u se rostesc separat aici: le-ul.",
+   "🦁"
+  ],
+  [
+   "Cum despărțim în silabe „soare”?",
+   "soa-re",
+   [
+    "so-a-re",
+    "soar-e",
+    "s-oare"
+   ],
+   "„Oa” se rostește împreună, rămâne în aceeași silabă.",
+   "☀️"
+  ],
+  [
+   "Cum despărțim în silabe „pâine”?",
+   "pâi-ne",
+   [
+    "pâ-i-ne",
+    "pâin-e",
+    "p-âine"
+   ],
+   "„Âi” se rostește împreună.",
+   "🍞"
+  ],
+  [
+   "Cum despărțim în silabe „floare”?",
+   "floa-re",
+   [
+    "flo-a-re",
+    "floar-e",
+    "fl-oare"
+   ],
+   "„Oa” se citește împreună.",
+   "🌸"
+  ],
+  [
+   "Care cuvânt nu se desparte deloc?",
+   "ceas",
+   [
+    "carte",
+    "pădure",
+    "soare"
+   ],
+   "Cuvintele de o silabă nu se despart.",
+   "⏰"
+  ],
+  [
+   "Care cuvânt nu se desparte deloc?",
+   "pom",
+   [
+    "pisică",
+    "floare",
+    "copac"
+   ],
+   "„Pom” are o singură silabă.",
+   "🌲"
+  ],
+  [
+   "Care cuvânt nu se desparte deloc?",
+   "vânt",
+   [
+    "vântul",
+    "furtună",
+    "ploaie"
+   ],
+   "„Vânt” are o singură silabă.",
+   "🌬️"
+  ],
+  [
+   "Câte silabe are cuvântul „pădure”?",
+   "3",
+   [
+    "2",
+    "4",
+    "1"
+   ],
+   "pă-du-re: trei silabe.",
+   "🌳"
+  ],
+  [
+   "Câte silabe are cuvântul „poezie”?",
+   "4",
+   [
+    "3",
+    "2",
+    "5"
+   ],
+   "po-e-zi-e: patru silabe.",
+   "📜"
+  ],
+  [
+   "Câte silabe are cuvântul „tren”?",
+   "1",
+   [
+    "2",
+    "3",
+    "0"
+   ],
+   "„Tren” se rostește dintr-o dată: o silabă.",
+   "🚆"
+  ],
+  [
+   "Câte silabe are cuvântul „floare”?",
+   "2",
+   [
+    "3",
+    "1",
+    "4"
+   ],
+   "floa-re: două silabe.",
+   "🌼"
+  ],
+  [
+   "Care despărțire la capăt de rând este corectă?",
+   "fe-reastră",
+   [
+    "f-ereastră",
+    "fer-eastră",
+    "fereas-tr-ă"
+   ],
+   "Despărțim doar după silabe: fe-reas-tră.",
+   "🪟"
+  ],
+  [
+   "Care despărțire la capăt de rând este corectă?",
+   "pă-dure",
+   [
+    "păd-ure",
+    "p-ădure",
+    "pădur-e"
+   ],
+   "Despărțim după silabe: pă-du-re.",
+   "🌲"
+  ],
+  [
+   "Care despărțire la capăt de rând NU e bună?",
+   "o-chelari",
+   [
+    "oche-lari",
+    "ochela-ri",
+    "ochelari (trecut întreg)"
+   ],
+   "Nu lăsăm o literă singură la capăt de rând.",
+   "👓"
+  ],
+  [
+   "Cum scriem cuvântul „apă” când nu încape pe rând?",
+   "îl trecem întreg pe rândul următor",
+   [
+    "scriem „a-” și apoi „pă”",
+    "scriem „ap-” și apoi „ă”",
+    "îl înghesuim lângă margine"
+   ],
+   "Nu lăsăm o literă singură.",
+   "💧"
+  ],
+  [
+   "Ce facem cu un cuvânt de o silabă care nu încape pe rând?",
+   "îl scriem întreg pe rândul următor",
+   [
+    "îl despărțim în două bucăți",
+    "îl scriem peste margine",
+    "îl scriem mai mic"
+   ],
+   "Cuvintele de o silabă nu se despart.",
+   "📝"
+  ],
+  [
+   "Ce regulă e corectă?",
+   "Nu lăsăm o literă singură la capăt de rând.",
+   [
+    "Lăsăm o literă singură dacă nu e loc.",
+    "Punem cratima la început de rând.",
+    "Despărțim oricum, nu contează."
+   ],
+   "Cuvântul „apă” trece întreg pe rândul următor.",
+   "📏"
+  ],
+  [
+   "Cum despărțim „pernă”?",
+   "per-nă",
+   [
+    "pe-rnă",
+    "pern-ă",
+    "p-ernă"
+   ],
+   "Două consoane, r și n, se despart.",
+   "🛏️"
+  ],
+  [
+   "Cum despărțim „doarme”?",
+   "doar-me",
+   [
+    "doa-rme",
+    "doarm-e",
+    "d-oarme"
+   ],
+   "R și m se despart: doar-me.",
+   "😴"
+  ],
+  [
+   "Cum despărțim „șoarece”?",
+   "șoa-re-ce",
+   [
+    "șo-a-re-ce",
+    "șoar-e-ce",
+    "șoa-rec-e"
+   ],
+   "„Oa” rămâne împreună; o consoană trece la silaba următoare.",
+   "🐭"
+  ],
+  [
+   "Ce trece pe rândul următor la „pă-dure”, dacă despărțim după „pă”?",
+   "dure",
+   [
+    "ădure",
+    "pădure",
+    "re"
+   ],
+   "Pe primul rând rămâne „pă-”, pe al doilea „dure”.",
+   "🌳"
+  ],
+  [
+   "Ce rămâne pe primul rând la „car-te”, dacă despărțim după prima silabă?",
+   "car-",
+   [
+    "ca-",
+    "c-",
+    "cart-"
+   ],
+   "Pe primul rând: „car-”, pe al doilea: „te”.",
+   "📚"
+  ],
+  [
+   "Ce semn e cratima?",
+   "-",
+   [
+    ".",
+    ",",
+    "!"
+   ],
+   "Cratima e o liniuță scurtă.",
+   "➖"
+  ],
+  [
+   "Cum despărțim „codru”?",
+   "co-dru",
+   [
+    "cod-ru",
+    "codr-u",
+    "c-odru"
+   ],
+   "D și r pleacă împreună.",
+   "🌲"
+  ],
+  [
+   "Cum despărțim „negru”?",
+   "ne-gru",
+   [
+    "neg-ru",
+    "negr-u",
+    "n-egru"
+   ],
+   "G și r pleacă împreună.",
+   "⚫"
+  ],
+  [
+   "Cum despărțim „zebră”?",
+   "ze-bră",
+   [
+    "zeb-ră",
+    "zebr-ă",
+    "z-ebră"
+   ],
+   "B și r pleacă împreună.",
+   "🦓"
+  ],
+  [
+   "Cum despărțim „mamă”?",
+   "ma-mă",
+   [
+    "mam-ă",
+    "m-amă",
+    "ma-m-ă"
+   ],
+   "O consoană între vocale trece mai departe.",
+   "👩"
+  ],
+  [
+   "Cum despărțim „copac”?",
+   "co-pac",
+   [
+    "cop-ac",
+    "c-opac",
+    "copa-c"
+   ],
+   "O consoană între vocale trece la silaba următoare.",
+   "🌳"
+  ],
+  [
+   "Cum despărțim „frunză”?",
+   "frun-ză",
+   [
+    "fru-nză",
+    "frunz-ă",
+    "f-runză"
+   ],
+   "N și z se despart.",
+   "🍃"
+  ],
+  [
+   "Cum despărțim „gâscă”?",
+   "gâs-că",
+   [
+    "gâ-scă",
+    "gâsc-ă",
+    "g-âscă"
+   ],
+   "S și c se despart.",
+   "🪿"
+  ],
+  [
+   "Cum despărțim „pește”?",
+   "peș-te",
+   [
+    "pe-ște",
+    "peșt-e",
+    "p-ește"
+   ],
+   "Ș și t se despart.",
+   "🐟"
+  ],
+  [
+   "Care cuvânt are o singură silabă?",
+   "brad",
+   [
+    "bradul",
+    "brăduț",
+    "brazi verzi"
+   ],
+   "„Brad” se rostește dintr-o dată.",
+   "🎄"
+  ],
+  [
+   "Care cuvânt are o singură silabă?",
+   "lup",
+   [
+    "lupul",
+    "lupoaică",
+    "lupi mari"
+   ],
+   "„Lup” are o silabă.",
+   "🐺"
+  ],
+  [
+   "E corect să înghesui cuvântul lângă margine ca să încapă?",
+   "nu",
+   [
+    "da"
+   ],
+   "Îl despărțim după silabe sau îl trecem pe rândul următor.",
+   "🚫"
+  ],
+  [
+   "E corect să desparți cuvântul „ceas” la capăt de rând?",
+   "nu",
+   [
+    "da"
+   ],
+   "„Ceas” are o singură silabă, nu se desparte.",
+   "🚫"
+  ],
+  [
+   "Ce cuvânt lipsește? „Despărțim cuvântul după ___.”",
+   "silabe",
+   [
+    "litere",
+    "cuvinte",
+    "propoziții"
+   ],
+   "Despărțim după silabe.",
+   "🔤"
+  ],
+  [
+   "Ce cuvânt lipsește? „La sfârșitul rândului punem ___.”",
+   "cratima",
+   [
+    "punctul",
+    "virgula",
+    "ghilimelele"
+   ],
+   "Cratima arată că cuvântul continuă.",
+   "➖"
+  ],
+  [
+   "Cum despărțim „lingură”?",
+   "lin-gu-ră",
+   [
+    "li-ngu-ră",
+    "ling-u-ră",
+    "lin-gur-ă"
+   ],
+   "N și g se despart; o consoană trece mai departe.",
+   "🥄"
+  ],
+  [
+   "Cum despărțim „albină”?",
+   "al-bi-nă",
+   [
+    "a-lbi-nă",
+    "alb-i-nă",
+    "al-bin-ă"
+   ],
+   "L și b se despart.",
+   "🐝"
+  ]
+ ],
+ "normal": [
+  [
+   "Ce regulă e la „cas-tron”?",
+   "trei consoane: prima rămâne",
+   [
+    "două vocale se despart mereu",
+    "o consoană trece mai departe",
+    "l și r pleacă împreună"
+   ],
+   "Între vocale sunt s, t, r: s rămâne, tr pleacă.",
+   "🥣"
+  ],
+  [
+   "Ce regulă e la „ti-gru”?",
+   "r pleacă împreună cu g",
+   [
+    "două consoane se despart mereu",
+    "trei consoane: prima rămâne",
+    "vocalele se despart"
+   ],
+   "După b, c, d, f, g, p, t, v, consoanele l și r pleacă împreună cu ele.",
+   "🐯"
+  ],
+  [
+   "Ce regulă e la „po-et”?",
+   "vocalele rostite separat se despart",
+   [
+    "două consoane se despart",
+    "l și r pleacă cu perechea",
+    "cuvintele scurte nu se despart"
+   ],
+   "O și e se rostesc separat.",
+   "✒️"
+  ],
+  [
+   "Ce regulă e la „soa-re”?",
+   "vocalele rostite împreună rămân împreună",
+   [
+    "vocalele se despart mereu",
+    "trei consoane: prima rămâne",
+    "l și r pleacă cu perechea"
+   ],
+   "„Oa” se rostește dintr-o suflare.",
+   "☀️"
+  ],
+  [
+   "Cum despărțim „mândru”?",
+   "mân-dru",
+   [
+    "mând-ru",
+    "mâ-ndru",
+    "mândr-u"
+   ],
+   "Trei consoane n, d, r: n rămâne, dr pleacă.",
+   "😊"
+  ],
+  [
+   "Cum despărțim „umbrelă”?",
+   "um-bre-lă",
+   [
+    "u-mbre-lă",
+    "umb-re-lă",
+    "umbr-e-lă"
+   ],
+   "M rămâne, br pleacă împreună.",
+   "☂️"
+  ],
+  [
+   "Cum despărțim „oglindă”?",
+   "o-glin-dă",
+   [
+    "og-lin-dă",
+    "ogl-in-dă",
+    "o-gli-ndă"
+   ],
+   "G și l pleacă împreună; n și d se despart.",
+   "🪞"
+  ],
+  [
+   "Cum despărțim „suflet”?",
+   "su-flet",
+   [
+    "suf-let",
+    "sufl-et",
+    "s-uflet"
+   ],
+   "F și l pleacă împreună.",
+   "💛"
+  ],
+  [
+   "Cum despărțim „patru”?",
+   "pa-tru",
+   [
+    "pat-ru",
+    "patr-u",
+    "p-atru"
+   ],
+   "T și r pleacă împreună.",
+   "4️⃣"
+  ],
+  [
+   "Cum despărțim „metru”?",
+   "me-tru",
+   [
+    "met-ru",
+    "metr-u",
+    "m-etru"
+   ],
+   "T și r pleacă împreună.",
+   "📏"
+  ],
+  [
+   "Cum despărțim „bicicletă”?",
+   "bi-ci-cle-tă",
+   [
+    "bi-cic-le-tă",
+    "bic-ic-le-tă",
+    "bi-ci-clet-ă"
+   ],
+   "C și l pleacă împreună.",
+   "🚲"
+  ],
+  [
+   "Cum despărțim „teatru”?",
+   "te-a-tru",
+   [
+    "tea-tru",
+    "teat-ru",
+    "te-at-ru"
+   ],
+   "E și a se rostesc separat; t și r pleacă împreună.",
+   "🎭"
+  ],
+  [
+   "Cum despărțim „muzeu”?",
+   "mu-ze-u",
+   [
+    "mu-zeu",
+    "muz-eu",
+    "mu-z-eu"
+   ],
+   "E și u se rostesc separat aici.",
+   "🏛️"
+  ],
+  [
+   "Cum despărțim „aeroport”?",
+   "a-e-ro-port",
+   [
+    "ae-ro-port",
+    "a-er-o-port",
+    "aer-o-port"
+   ],
+   "A și e se rostesc separat.",
+   "✈️"
+  ],
+  [
+   "Cum despărțim „ploaie”?",
+   "ploa-ie",
+   [
+    "plo-a-ie",
+    "ploai-e",
+    "plo-aie"
+   ],
+   "„Oa” și „ie” rămân fiecare împreună.",
+   "🌧️"
+  ],
+  [
+   "Cum despărțim „noapte”?",
+   "noap-te",
+   [
+    "noa-pte",
+    "noapt-e",
+    "no-ap-te"
+   ],
+   "P și t se despart.",
+   "🌙"
+  ],
+  [
+   "Cum despărțim „toamnă”?",
+   "toam-nă",
+   [
+    "toa-mnă",
+    "toamn-ă",
+    "to-am-nă"
+   ],
+   "M și n se despart.",
+   "🍂"
+  ],
+  [
+   "Cum despărțim „seară”?",
+   "sea-ră",
+   [
+    "se-a-ră",
+    "sear-ă",
+    "s-ea-ră"
+   ],
+   "„Ea” se rostește împreună.",
+   "🌆"
+  ],
+  [
+   "Cum despărțim „cireașă”?",
+   "ci-rea-șă",
+   [
+    "cir-ea-șă",
+    "ci-re-a-șă",
+    "ci-reaș-ă"
+   ],
+   "„Ea” rămâne împreună.",
+   "🍒"
+  ],
+  [
+   "Cum despărțim „ministru”?",
+   "mi-nis-tru",
+   [
+    "mi-ni-stru",
+    "min-ist-ru",
+    "mi-nist-ru"
+   ],
+   "Trei consoane s, t, r: s rămâne, tr pleacă.",
+   "🏛️"
+  ],
+  [
+   "Cum despărțim „castravete”?",
+   "cas-tra-ve-te",
+   [
+    "ca-stra-ve-te",
+    "cast-ra-ve-te",
+    "cas-trav-e-te"
+   ],
+   "S rămâne, tr pleacă.",
+   "🥒"
+  ],
+  [
+   "Cum despărțim „cofetărie”?",
+   "co-fe-tă-ri-e",
+   [
+    "co-fe-tă-rie",
+    "cof-e-tă-ri-e",
+    "co-fet-ă-ri-e"
+   ],
+   "I și e se rostesc separat la final.",
+   "🧁"
+  ],
+  [
+   "Cum despărțim „ureche”?",
+   "u-re-che",
+   [
+    "ur-e-che",
+    "u-rec-he",
+    "ure-ch-e"
+   ],
+   "„Che” rămâne împreună.",
+   "👂"
+  ],
+  [
+   "Care despărțire la capăt de rând NU e bună?",
+   "e-lefant",
+   [
+    "ele-fant",
+    "e-le-fant (pe rânduri)",
+    "elefant (întreg)"
+   ],
+   "Nu lăsăm o literă singură pe rând.",
+   "🐘"
+  ],
+  [
+   "Care despărțire la capăt de rând NU e bună?",
+   "u-rechi",
+   [
+    "ure-chi",
+    "pă-dure",
+    "car-te"
+   ],
+   "„U” ar rămâne singur pe rând.",
+   "👂"
+  ],
+  [
+   "Care despărțire la capăt de rând e corectă?",
+   "um-brelă",
+   [
+    "umb-relă",
+    "u-mbrelă",
+    "umbr-elă"
+   ],
+   "Silabele: um-bre-lă.",
+   "☂️"
+  ],
+  [
+   "Care despărțire la capăt de rând e corectă?",
+   "mân-dru",
+   [
+    "mând-ru",
+    "mâ-ndru",
+    "mândr-u"
+   ],
+   "Silabele: mân-dru.",
+   "😊"
+  ],
+  [
+   "Care despărțire la capăt de rând e corectă?",
+   "bici-cletă",
+   [
+    "bicic-letă",
+    "bicicl-etă",
+    "b-icicletă"
+   ],
+   "Silabele: bi-ci-cle-tă.",
+   "🚲"
+  ],
+  [
+   "Care despărțire la capăt de rând e corectă?",
+   "aero-port",
+   [
+    "aer-oport",
+    "aeropo-rt",
+    "aerop-ort"
+   ],
+   "Silabele: a-e-ro-port.",
+   "✈️"
+  ],
+  [
+   "Care e greșeala în despărțirea „cap-ră”?",
+   "p și r trebuiau să plece împreună",
+   [
+    "cuvântul nu se desparte deloc",
+    "a și ă trebuiau despărțite",
+    "trebuia „c-apră”"
+   ],
+   "Corect: ca-pră.",
+   "🐐"
+  ],
+  [
+   "Care e greșeala în despărțirea „ca-stron”?",
+   "s trebuia să rămână pe primul rând",
+   [
+    "cuvântul are o singură silabă",
+    "trebuia „cast-ron”",
+    "„tr” trebuia despărțit"
+   ],
+   "Trei consoane: prima rămâne: cas-tron.",
+   "🥣"
+  ],
+  [
+   "Care e greșeala în despărțirea „poe-zie”?",
+   "o și e se despart",
+   [
+    "cuvântul nu se desparte",
+    "trebuia „p-oezie”",
+    "z și i se despart"
+   ],
+   "Corect: po-e-zi-e.",
+   "📜"
+  ],
+  [
+   "Care cuvânt e despărțit greșit?",
+   "pe-rnă",
+   [
+    "soa-re",
+    "car-te",
+    "ti-gru"
+   ],
+   "Corect: per-nă.",
+   "🔍"
+  ],
+  [
+   "Care cuvânt se desparte după regula „l și r pleacă cu perechea”?",
+   "acru",
+   [
+    "carte",
+    "pernă",
+    "soare"
+   ],
+   "a-cru: c și r pleacă împreună.",
+   "🍋"
+  ],
+  [
+   "Care cuvânt se desparte după regula „trei consoane: prima rămâne”?",
+   "astru",
+   [
+    "capră",
+    "pădure",
+    "poet"
+   ],
+   "as-tru: s rămâne, tr pleacă.",
+   "⭐"
+  ],
+  [
+   "Care cuvânt are vocale care se despart (se rostesc separat)?",
+   "poet",
+   [
+    "soare",
+    "pâine",
+    "floare"
+   ],
+   "po-et: o și e se rostesc separat.",
+   "✒️"
+  ],
+  [
+   "Care cuvânt are vocale care rămân împreună?",
+   "floare",
+   [
+    "poet",
+    "leul",
+    "poezie"
+   ],
+   "„Oa” din floare se rostește împreună.",
+   "🌸"
+  ],
+  [
+   "Câte silabe are cuvântul „bicicletă”?",
+   "4",
+   [
+    "3",
+    "5",
+    "2"
+   ],
+   "bi-ci-cle-tă.",
+   "🚲"
+  ],
+  [
+   "Câte silabe are cuvântul „aeroport”?",
+   "4",
+   [
+    "3",
+    "2",
+    "5"
+   ],
+   "a-e-ro-port.",
+   "✈️"
+  ],
+  [
+   "Câte silabe are cuvântul „teatru”?",
+   "3",
+   [
+    "2",
+    "4",
+    "1"
+   ],
+   "te-a-tru.",
+   "🎭"
+  ],
+  [
+   "Câte silabe are cuvântul „ploaie”?",
+   "2",
+   [
+    "3",
+    "4",
+    "1"
+   ],
+   "ploa-ie.",
+   "🌧️"
+  ],
+  [
+   "Câte silabe are cuvântul „stea”?",
+   "1",
+   [
+    "2",
+    "3",
+    "0"
+   ],
+   "„Stea” se rostește dintr-o suflare.",
+   "⭐"
+  ],
+  [
+   "Care cuvânt NU se poate despărți la capăt de rând?",
+   "urs",
+   [
+    "ursul",
+    "ursoaică",
+    "urși mari"
+   ],
+   "„Urs” are o singură silabă.",
+   "🐻"
+  ],
+  [
+   "Care cuvânt NU se poate despărți la capăt de rând, ca să nu rămână o literă singură?",
+   "apă",
+   [
+    "pâine",
+    "carte",
+    "mamă"
+   ],
+   "„A-pă” ar lăsa „a” singur; „apă” trece întreg.",
+   "💧"
+  ],
+  [
+   "Ce se întâmplă cu „elev” la capăt de rând, dacă nu încape?",
+   "trece întreg pe rândul următor",
+   [
+    "scriem „e-” și „lev”",
+    "scriem „el-” și „ev”",
+    "scriem „ele-” și „v”"
+   ],
+   "E-lev ar lăsa o literă singură.",
+   "🧒"
+  ],
+  [
+   "Pe primul rând a rămas „fe-”. Ce scriem pe rândul următor?",
+   "reastră",
+   [
+    "fereastră",
+    "eastră",
+    "stră"
+   ],
+   "Continuăm cu restul cuvântului.",
+   "🪟"
+  ],
+  [
+   "Pe primul rând a rămas „cas-”. Ce cuvânt ar putea continua cu „tron”?",
+   "castron",
+   [
+    "castel",
+    "castan",
+    "castor"
+   ],
+   "cas-tron.",
+   "🥣"
+  ],
+  [
+   "Care despărțire la capăt de rând e corectă pentru „poezie”?",
+   "po-ezie",
+   [
+    "p-oezie",
+    "poez-ie",
+    "poezi-e"
+   ],
+   "Silabele sunt po-e-zi-e; nu lăsăm „e” singur pe rând.",
+   "poezie"
+  ],
+  [
+   "Cum despărțim „iepure”?",
+   "ie-pu-re",
+   [
+    "i-e-pu-re",
+    "iep-u-re",
+    "ie-pur-e"
+   ],
+   "„Ie” se rostește împreună.",
+   "🐰"
+  ],
+  [
+   "Cum despărțim „luptă”?",
+   "lup-tă",
+   [
+    "lu-ptă",
+    "lupt-ă",
+    "l-uptă"
+   ],
+   "P și t se despart.",
+   "🥋"
+  ],
+  [
+   "Cum despărțim „cuptor”?",
+   "cup-tor",
+   [
+    "cu-ptor",
+    "cupt-or",
+    "c-uptor"
+   ],
+   "P și t se despart.",
+   "🔥"
+  ],
+  [
+   "Cum despărțim „trandafir”?",
+   "tran-da-fir",
+   [
+    "tra-nda-fir",
+    "trand-a-fir",
+    "tran-daf-ir"
+   ],
+   "N și d se despart.",
+   "🌹"
+  ]
+ ],
+ "greu": [
+  [
+   "Care cuvânt e despărțit corect după toate regulile?",
+   "as-pru",
+   [
+    "asp-ru",
+    "a-spru",
+    "aspr-u"
+   ],
+   "Trei consoane: s rămâne, pr pleacă.",
+   "✅"
+  ],
+  [
+   "Care despărțire e greșită?",
+   "ob-ra-jii",
+   [
+    "ca-pră",
+    "co-dru",
+    "ne-gru"
+   ],
+   "B și r pleacă împreună: o-bra-jii.",
+   "❌"
+  ],
+  [
+   "Care cuvânt are și o grupă de trei consoane, și o pereche cu r?",
+   "castron",
+   [
+    "capră",
+    "poet",
+    "soare"
+   ],
+   "cas-tron: s rămâne, „tr” pleacă împreună.",
+   "🥣"
+  ],
+  [
+   "Câte cuvinte sunt despărțite corect: ti-gru, cap-ră, po-et, soa-re?",
+   "3",
+   [
+    "4",
+    "2",
+    "1"
+   ],
+   "„Cap-ră” e greșit; corect: ca-pră.",
+   "🔢"
+  ],
+  [
+   "Câte cuvinte sunt despărțite corect: cas-tron, ae-ro-port, pâi-ne, le-ul?",
+   "3",
+   [
+    "4",
+    "2",
+    "1"
+   ],
+   "„Ae-ro-port” e greșit; corect: a-e-ro-port.",
+   "🔢"
+  ],
+  [
+   "Care cuvânt nu se desparte la capăt de rând, deși are două silabe?",
+   "ouă",
+   [
+    "carte",
+    "mamă",
+    "pâine"
+   ],
+   "O-uă ar lăsa „o” singur la capăt de rând.",
+   "🥚"
+  ],
+  [
+   "Ce greșeală e în textul: „Am văzut un ti- / gru la zoo.”?",
+   "nu e nicio greșeală",
+   [
+    "tig- / ru era corect",
+    "ti / gru fără cratimă",
+    "cratima trebuia pe al doilea rând"
+   ],
+   "Ti-gru se desparte corect.",
+   "🐯"
+  ],
+  [
+   "Ce greșeală e în textul: „Mama a cumpărat pâ- / ine.”?",
+   "trebuia „pâi- / ne”",
+   [
+    "trebuia „pâin- / e”",
+    "nu e nicio greșeală",
+    "trebuia „p- / âine”"
+   ],
+   "„Âi” rămâne împreună: pâi-ne.",
+   "🍞"
+  ],
+  [
+   "Ce greșeală e în textul: „Ne-am întâlnit cu un e- / lev nou.”?",
+   "rămâne o literă singură",
+   [
+    "trebuia „el- / ev”",
+    "nu e nicio greșeală",
+    "trebuia „elev-”"
+   ],
+   "„Elev” trece întreg pe rândul următor.",
+   "🧒"
+  ],
+  [
+   "Ce greșeală e în textul: „Am pus floarea în va- / să.”?",
+   "nu e nicio greșeală",
+   [
+    "trebuia „vas- / ă”",
+    "trebuia „v- / asă”",
+    "trebuia „vasă-”"
+   ],
+   "Va-să e corect.",
+   "🏺"
+  ],
+  [
+   "Ce greșeală e în textul: „Bunica a făcut cozo- / naci.”?",
+   "nu e nicio greșeală",
+   [
+    "trebuia „coz- / onaci”",
+    "trebuia „cozon- / aci”",
+    "trebuia „c- / ozonaci”"
+   ],
+   "Co-zo-naci; despărțirea e după o silabă.",
+   "🍞"
+  ],
+  [
+   "Ce greșeală e în textul: „Am văzut un pu- / i de urs.”?",
+   "„pui” are o silabă, nu se desparte",
+   [
+    "trebuia „p- / ui”",
+    "trebuia „pu-i”",
+    "nu e nicio greșeală"
+   ],
+   "„Pui” trece întreg pe rândul următor.",
+   "🐻"
+  ],
+  [
+   "Cum despărțim „septembrie”?",
+   "sep-tem-bri-e",
+   [
+    "se-ptem-bri-e",
+    "sep-temb-ri-e",
+    "sep-tem-brie"
+   ],
+   "M rămâne, br pleacă; i și e se despart.",
+   "📅"
+  ],
+  [
+   "Cum despărțim „decembrie”?",
+   "de-cem-bri-e",
+   [
+    "dec-em-bri-e",
+    "de-cemb-ri-e",
+    "de-ce-mbri-e"
+   ],
+   "M rămâne, br pleacă.",
+   "❄️"
+  ],
+  [
+   "Cum despărțim „registru”?",
+   "re-gis-tru",
+   [
+    "re-gi-stru",
+    "reg-ist-ru",
+    "re-gist-ru"
+   ],
+   "Trei consoane: s rămâne, tr pleacă.",
+   "📒"
+  ],
+  [
+   "Cum despărțim „vioară”?",
+   "vi-oa-ră",
+   [
+    "vio-a-ră",
+    "vi-o-a-ră",
+    "vioar-ă"
+   ],
+   "I se rostește separat de „oa”.",
+   "🎻"
+  ],
+  [
+   "Cum despărțim „fiecare”?",
+   "fi-e-ca-re",
+   [
+    "fie-ca-re",
+    "fi-ec-a-re",
+    "fie-car-e"
+   ],
+   "I și e se rostesc separat.",
+   "🔤"
+  ],
+  [
+   "Cum despărțim „miere”?",
+   "mie-re",
+   [
+    "mi-e-re",
+    "mier-e",
+    "m-ie-re"
+   ],
+   "„Ie” se rostește împreună.",
+   "🍯"
+  ],
+  [
+   "Cum despărțim „ziar”?",
+   "zi-ar",
+   [
+    "ziar",
+    "z-iar",
+    "zia-r"
+   ],
+   "I și a se rostesc separat.",
+   "📰"
+  ],
+  [
+   "Cum despărțim „pian”?",
+   "pi-an",
+   [
+    "pian",
+    "p-ian",
+    "pia-n"
+   ],
+   "I și a se rostesc separat.",
+   "🎹"
+  ],
+  [
+   "Cum despărțim „piatră”?",
+   "pia-tră",
+   [
+    "pi-a-tră",
+    "piat-ră",
+    "pi-at-ră"
+   ],
+   "„Ia” se rostește împreună; t și r pleacă împreună.",
+   "🪨"
+  ],
+  [
+   "Care pereche are aceeași regulă de despărțire?",
+   "capră și zebră",
+   [
+    "capră și carte",
+    "poet și soare",
+    "castron și mamă"
+   ],
+   "ca-pră, ze-bră: consoană + r pleacă împreună.",
+   "🔗"
+  ],
+  [
+   "Care pereche are aceeași regulă de despărțire?",
+   "poet și leul",
+   [
+    "poet și soare",
+    "leul și pâine",
+    "floare și poet"
+   ],
+   "po-et, le-ul: vocalele se despart.",
+   "🔗"
+  ],
+  [
+   "Care pereche are aceeași regulă de despărțire?",
+   "castron și mândru",
+   [
+    "castron și capră",
+    "mândru și soare",
+    "castron și poet"
+   ],
+   "cas-tron, mân-dru: trei consoane, prima rămâne.",
+   "🔗"
+  ],
+  [
+   "Unde se poate despărți „ochelari” la capăt de rând?",
+   "oche-lari sau ochela-ri",
+   [
+    "doar o-chelari",
+    "och-elari sau oc-helari",
+    "nicăieri, nu se desparte"
+   ],
+   "Nu lăsăm „o” singur la capăt de rând.",
+   "👓"
+  ],
+  [
+   "În câte locuri se poate despărți „pădure” la capăt de rând?",
+   "2",
+   [
+    "1",
+    "3",
+    "0"
+   ],
+   "pă-dure sau pădu-re.",
+   "🌳"
+  ],
+  [
+   "În câte locuri se poate despărți „castravete” la capăt de rând?",
+   "3",
+   [
+    "2",
+    "4",
+    "1"
+   ],
+   "cas-travete, castra-vete, castrave-te.",
+   "🥒"
+  ],
+  [
+   "În câte locuri se poate despărți „apă” la capăt de rând?",
+   "0",
+   [
+    "1",
+    "2",
+    "3"
+   ],
+   "„A-pă” ar lăsa o literă singură.",
+   "💧"
+  ],
+  [
+   "În câte locuri se poate despărți „vânt” la capăt de rând?",
+   "0",
+   [
+    "1",
+    "2",
+    "3"
+   ],
+   "„Vânt” are o silabă.",
+   "🌬️"
+  ],
+  [
+   "Care e despărțirea corectă pentru „astronaut”?",
+   "as-tro-na-ut",
+   [
+    "a-stro-na-ut",
+    "ast-ro-na-ut",
+    "as-tro-naut"
+   ],
+   "S rămâne, tr pleacă; a și u se despart.",
+   "👨‍🚀"
+  ],
+  [
+   "Care cuvânt e despărțit greșit în: „cas-tel, ti-gru, pâi-ne, poe-zi-e”?",
+   "poe-zi-e",
+   [
+    "cas-tel",
+    "ti-gru",
+    "pâi-ne"
+   ],
+   "Corect: po-e-zi-e.",
+   "🔍"
+  ],
+  [
+   "Care cuvânt e despărțit greșit în: „ca-pră, mân-dru, floa-re, umb-re-lă”?",
+   "umb-re-lă",
+   [
+    "ca-pră",
+    "mân-dru",
+    "floa-re"
+   ],
+   "Corect: um-bre-lă.",
+   "🔍"
+  ],
+  [
+   "Care cuvânt e despărțit greșit în: „ze-bră, pa-tru, so-a-re, cas-tron”?",
+   "so-a-re",
+   [
+    "ze-bră",
+    "pa-tru",
+    "cas-tron"
+   ],
+   "„Oa” rămâne împreună: soa-re.",
+   "🔍"
+  ],
+  [
+   "Care cuvânt e despărțit greșit în: „le-ul, te-a-tru, mu-zeu, co-dru”?",
+   "mu-zeu",
+   [
+    "le-ul",
+    "te-a-tru",
+    "co-dru"
+   ],
+   "Corect: mu-ze-u.",
+   "🔍"
+  ],
+  [
+   "Ce regulă încalcă „a-pă” la capăt de rând?",
+   "lasă o literă singură",
+   [
+    "desparte o pereche cu r",
+    "desparte vocale rostite împreună",
+    "desparte trei consoane greșit"
+   ],
+   "Nu lăsăm o literă singură.",
+   "🚫"
+  ],
+  [
+   "Ce regulă încalcă despărțirea „ce- / as”?",
+   "cuvântul de o silabă nu se desparte",
+   [
+    "cratima trebuia la început de rând",
+    "trebuia „cea- / s”",
+    "trebuia „c- / eas”"
+   ],
+   "„Ceas” trece întreg pe rândul următor.",
+   "⏰"
+  ],
+  [
+   "Ce regulă încalcă „ne-g / ru”?",
+   "despărțim doar după silabe",
+   [
+    "lasă o literă singură",
+    "cuvântul are o silabă",
+    "vocalele se despart"
+   ],
+   "Silabele sunt ne-gru.",
+   "🚫"
+  ],
+  [
+   "Cum despărțim „octombrie”?",
+   "oc-tom-bri-e",
+   [
+    "o-ctom-bri-e",
+    "oct-om-bri-e",
+    "oc-tomb-ri-e"
+   ],
+   "C și t se despart; m rămâne, br pleacă.",
+   "🍁"
+  ],
+  [
+   "Cum despărțim „lumânare”?",
+   "lu-mâ-na-re",
+   [
+    "lum-â-na-re",
+    "lu-mân-a-re",
+    "lu-mâ-nar-e"
+   ],
+   "O consoană între vocale trece mai departe.",
+   "🕯️"
+  ],
+  [
+   "Cum despărțim „leoaică”?",
+   "le-oai-că",
+   [
+    "leo-ai-că",
+    "le-o-ai-că",
+    "leoa-i-că"
+   ],
+   "E se rostește separat; „oai” e împreună.",
+   "🦁"
+  ],
+  [
+   "Care cuvânt are o grupă „bl”, „cl” sau „fl” care pleacă împreună?",
+   "bicicletă",
+   [
+    "carte",
+    "pernă",
+    "castel"
+   ],
+   "bi-ci-cle-tă: „cl” pleacă împreună.",
+   "🚲"
+  ],
+  [
+   "Care cuvânt se desparte ca „ca-pră”?",
+   "a-cru",
+   [
+    "car-te",
+    "as-pru",
+    "po-et"
+   ],
+   "Consoana + r pleacă împreună: a-cru.",
+   "🍋"
+  ],
+  [
+   "Care cuvânt se desparte ca „cas-tron”?",
+   "as-tru",
+   [
+    "ca-pră",
+    "po-et",
+    "soa-re"
+   ],
+   "as-tru: trei consoane, prima rămâne.",
+   "⭐"
+  ],
+  [
+   "Copiază corect pe două rânduri „umbrelă”, despărțind după prima silabă.",
+   "um- / brelă",
+   [
+    "u- / mbrelă",
+    "umb- / relă",
+    "umbr- / elă"
+   ],
+   "Prima silabă e „um”.",
+   "☂️"
+  ],
+  [
+   "Copiază corect pe două rânduri „fereastră”, despărțind după a doua silabă.",
+   "fereas- / tră",
+   [
+    "ferea- / stră",
+    "fereast- / ră",
+    "fe- / reastră"
+   ],
+   "Silabele: fe-reas-tră.",
+   "🪟"
+  ],
+  [
+   "Copiază corect pe două rânduri „poezie”, despărțind după a doua silabă.",
+   "poe- / zie",
+   [
+    "po- / ezie",
+    "poez- / ie",
+    "poezi- / e"
+   ],
+   "Silabele: po-e-zi-e; după a doua silabă rămâne „poe-”.",
+   "📜"
+  ],
+  [
+   "De ce scriem „floa-re”, nu „flo-a-re”?",
+   "„oa” se rostește împreună",
+   [
+    "„oa” se rostește separat",
+    "f și l se despart",
+    "cuvântul are o silabă"
+   ],
+   "Vocalele rostite împreună rămân împreună.",
+   "🌸"
+  ],
+  [
+   "De ce scriem „po-et”, nu „poet” dintr-o bucată?",
+   "o și e se rostesc separat",
+   [
+    "„oe” se rostește împreună",
+    "cuvântul are o silabă",
+    "p și o se despart"
+   ],
+   "Vocalele rostite separat se despart.",
+   "✒️"
+  ],
+  [
+   "De ce scriem „ti-gru”, nu „tig-ru”?",
+   "r pleacă împreună cu g",
+   [
+    "g și r se despart mereu",
+    "cuvântul are o silabă",
+    "i și u se despart"
+   ],
+   "L și r pleacă cu perechea.",
+   "🐯"
+  ],
+  [
+   "De ce scriem „cas-tron”, nu „ca-stron”?",
+   "din trei consoane, prima rămâne",
+   [
+    "două consoane pleacă mereu",
+    "s și t sunt pereche",
+    "cuvântul are o silabă"
+   ],
+   "Trei consoane: prima rămâne.",
+   "🥣"
+  ],
+  [
+   "Ce cuvânt se scrie întreg pe rândul următor dacă nu încape?",
+   "ou",
+   [
+    "ouă mari",
+    "ouăle",
+    "oușoare"
+   ],
+   "„Ou” are o singură silabă.",
+   "🥚"
+  ]
+ ]
+}

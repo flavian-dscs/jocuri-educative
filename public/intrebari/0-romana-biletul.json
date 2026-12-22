@@ -1,0 +1,1647 @@
+{
+ "id": "0-romana-biletul",
+ "titlu": "Biletul",
+ "clasa": 0,
+ "materie": "romana",
+ "usor": [
+  [
+   "Biletul este…",
+   "un mesaj scurt",
+   [
+    "o poveste lungă",
+    "o carte"
+   ],
+   "Biletul e un mesaj scurt, pe hârtie.",
+   "📝"
+  ],
+  [
+   "Cui lăsăm un bilet?",
+   "cuiva care lipsește",
+   [
+    "cuiva care stă lângă noi",
+    "nimănui"
+   ],
+   "Biletul e pentru cine nu e lângă noi.",
+   "📝"
+  ],
+  [
+   "Cum este mesajul din bilet?",
+   "scurt și clar",
+   [
+    "foarte lung și încâlcit",
+    "fără înțeles"
+   ],
+   "Mesajul e scurt și clar.",
+   "📝"
+  ],
+  [
+   "Ce scriem la sfârșitul biletului?",
+   "numele nostru",
+   [
+    "o poveste",
+    "nimic"
+   ],
+   "La sfârșit: de la cine e.",
+   "✍️"
+  ],
+  [
+   "Ce scriem la începutul biletului?",
+   "cui îi scriem",
+   [
+    "numele nostru",
+    "o urare"
+   ],
+   "Întâi: cui îi scriem.",
+   "👩"
+  ],
+  [
+   "Câte părți are biletul?",
+   "3",
+   [
+    "1",
+    "6"
+   ],
+   "Cui, mesajul, de la cine.",
+   "📝"
+  ],
+  [
+   "Pe ce scriem biletul?",
+   "pe o hârtie",
+   [
+    "pe perete",
+    "pe mână"
+   ],
+   "Biletul e scris pe hârtie.",
+   "📄"
+  ],
+  [
+   "Unde lași biletul pentru mama?",
+   "pe masă",
+   [
+    "în coșul de gunoi",
+    "sub covor"
+   ],
+   "Îl lăsăm unde îl vede.",
+   "🍽️"
+  ],
+  [
+   "Mama nu e acasă și vrei să-i spui ceva. Ce faci?",
+   "îi las un bilet",
+   [
+    "nu spun nimic nimănui",
+    "strig tare"
+   ],
+   "Un bilet îi spune ce vrem.",
+   "📝"
+  ],
+  [
+   "Dacă nu știm litere, cum scriem biletul?",
+   "cu desene",
+   [
+    "cu apă",
+    "nu-l scriem"
+   ],
+   "Desenele țin locul cuvintelor.",
+   "🖍️"
+  ],
+  [
+   "Citește biletul desenat: 👦 ➡️ ⚽ 🌳",
+   "Sunt în parc.",
+   [
+    "Dorm acasă.",
+    "Sunt la școală."
+   ],
+   "Mingea și copacul: parcul.",
+   "👦"
+  ],
+  [
+   "Citește biletul desenat: 👧 ➡️ 🏫",
+   "Sunt la școală.",
+   [
+    "Sunt la piscină.",
+    "Mă culc."
+   ],
+   "Săgeata spre școală.",
+   "👧"
+  ],
+  [
+   "Citește biletul desenat: 🧒 ➡️ 👵 🏡",
+   "Am plecat la bunica.",
+   [
+    "Bunica doarme.",
+    "Sunt toată ziua la școală."
+   ],
+   "Săgeata spre casa bunicii.",
+   "🧒"
+  ],
+  [
+   "Citește biletul desenat: 🙏 🥛 🍞",
+   "Cumpără lapte și pâine.",
+   [
+    "Am mâncat tot.",
+    "Nu-mi place laptele."
+   ],
+   "🙏 înseamnă te rog.",
+   "🙏"
+  ],
+  [
+   "Citește biletul desenat: 🙏 🐶 🚶",
+   "Plimbă cățelul.",
+   [
+    "Cățelul doarme.",
+    "Nu am cățel."
+   ],
+   "Te rog, plimbă cățelul.",
+   "🙏"
+  ],
+  [
+   "Citește biletul desenat: 👧 ➡️ 🏊",
+   "Sunt la înot.",
+   [
+    "Sunt la școală.",
+    "Dorm."
+   ],
+   "Săgeata spre piscină.",
+   "👧"
+  ],
+  [
+   "Citește biletul desenat: 🧒 ➡️ 🏪",
+   "Sunt la magazin.",
+   [
+    "Sunt la bunica acum.",
+    "Sunt în pat."
+   ],
+   "Săgeata spre magazin.",
+   "🧒"
+  ],
+  [
+   "Citește biletul desenat: 🧒 🛏️ 😴",
+   "Dorm.",
+   [
+    "Mă joc.",
+    "Sunt în parc."
+   ],
+   "Patul și somnul.",
+   "🧒"
+  ],
+  [
+   "Ce înseamnă săgeata pe bilet?",
+   "unde am plecat",
+   [
+    "ce culoare îmi place",
+    "cât e ceasul"
+   ],
+   "Săgeata arată încotro.",
+   "➡️"
+  ],
+  [
+   "Ce înseamnă 🙏 pe bilet?",
+   "te rog",
+   [
+    "nu vreau",
+    "unde ești"
+   ],
+   "Mâinile unite: te rog.",
+   "🙏"
+  ],
+  [
+   "Ce înseamnă ❤️ pe bilet?",
+   "te iubesc",
+   [
+    "nu vreau",
+    "te rog"
+   ],
+   "Inima înseamnă te iubesc.",
+   "❤️"
+  ],
+  [
+   "Biletul e pentru cineva care stă lângă noi?",
+   "nu",
+   [
+    "da"
+   ],
+   "Celui de lângă noi îi vorbim direct.",
+   "📝"
+  ],
+  [
+   "Biletul are un mesaj scurt?",
+   "da",
+   [
+    "nu"
+   ],
+   "Mesajul e scurt și clar.",
+   "📝"
+  ],
+  [
+   "Biletul se semnează cu numele nostru?",
+   "da",
+   [
+    "nu"
+   ],
+   "La sfârșit scriem numele.",
+   "✍️"
+  ],
+  [
+   "Biletul trebuie să fie foarte lung?",
+   "nu",
+   [
+    "da"
+   ],
+   "Biletul e scurt.",
+   "📝"
+  ],
+  [
+   "Cine citește biletul lăsat pentru mama?",
+   "mama",
+   [
+    "eu",
+    "vecinul"
+   ],
+   "Biletul e pentru mama.",
+   "👩"
+  ],
+  [
+   "Cu ce scriem sau desenăm biletul?",
+   "cu creionul",
+   [
+    "cu lingura",
+    "cu apa"
+   ],
+   "Folosim creionul.",
+   "✏️"
+  ],
+  [
+   "Ce linie desenezi pentru un drum șerpuit?",
+   "curbă",
+   [
+    "punct",
+    "nimic"
+   ],
+   "Drumul șerpuit e o linie curbă.",
+   "〰️"
+  ],
+  [
+   "Ce linie desenezi pentru un drum cu munți?",
+   "frântă",
+   [
+    "curbă",
+    "punct"
+   ],
+   "Munții fac o linie frântă.",
+   "⛰️"
+  ],
+  [
+   "Cu ce mai putem „scrie” un bilet?",
+   "cu semne",
+   [
+    "cu muzică",
+    "cu miros"
+   ],
+   "Folosim desene și semne.",
+   "❗"
+  ],
+  [
+   "Ce spune un bilet: „Sunt în parc”. Unde ești?",
+   "în parc",
+   [
+    "acasă",
+    "la școală"
+   ],
+   "Biletul spune unde suntem.",
+   "🌳"
+  ],
+  [
+   "Pe bilet scrie: „Te rog, udă florile”. Ce e asta?",
+   "o rugăminte",
+   [
+    "o urare",
+    "o poveste"
+   ],
+   "Te rog arată o rugăminte.",
+   "🌷"
+  ],
+  [
+   "Ce citim cu voce tare după ce lăsăm biletul?",
+   "mesajul",
+   [
+    "o carte",
+    "o poezie lungă"
+   ],
+   "Citim mesajul împreună.",
+   "🗣️"
+  ],
+  [
+   "Lăsăm biletul unde se vede?",
+   "da",
+   [
+    "nu"
+   ],
+   "Biletul trebuie găsit ușor.",
+   "👀"
+  ],
+  [
+   "Pentru tata, biletul începe cu…",
+   "Tata,",
+   [
+    "Cu drag, Ana",
+    "La mulți ani!"
+   ],
+   "Întâi scriem cui îi scriem.",
+   "👨"
+  ],
+  [
+   "Pentru mama, biletul începe cu…",
+   "Mama,",
+   [
+    "Cu drag, Radu",
+    "Pa!"
+   ],
+   "Întâi scriem cui îi scriem.",
+   "👩"
+  ],
+  [
+   "Biletul lui Dan se termină cu…",
+   "Dan",
+   [
+    "Mama",
+    "Tata"
+   ],
+   "La sfârșit scriem numele nostru.",
+   "👦"
+  ],
+  [
+   "Biletul Ioanei se termină cu…",
+   "Ioana",
+   [
+    "Bunica",
+    "Mama"
+   ],
+   "La sfârșit scriem numele nostru.",
+   "👧"
+  ],
+  [
+   "Citește biletul desenat: 🧒 🍎 😋",
+   "Am mâncat un măr.",
+   [
+    "Nu vreau mere.",
+    "Plantez un măr."
+   ],
+   "Copilul, mărul și fața mulțumită.",
+   "🧒"
+  ],
+  [
+   "Citește biletul desenat: 🧒 📚 ✅",
+   "Mi-am făcut temele.",
+   [
+    "Nu am teme.",
+    "Am pierdut cartea azi."
+   ],
+   "Cărțile și semnul bifat.",
+   "🧒"
+  ],
+  [
+   "Citește biletul desenat: 🧒 🧹 ✅",
+   "Am făcut curat.",
+   [
+    "E murdar.",
+    "Dorm."
+   ],
+   "Mătura și semnul bifat.",
+   "🧒"
+  ],
+  [
+   "Citește biletul desenat: 🙏 🌷 💧",
+   "Udă florile.",
+   [
+    "Florile sunt uscate.",
+    "Nu vreau flori."
+   ],
+   "Te rog, udă florile.",
+   "🙏"
+  ],
+  [
+   "Citește biletul desenat: 🙏 🐱 🍽️",
+   "Hrănește pisica.",
+   [
+    "Pisica doarme pe pat.",
+    "Nu am pisică."
+   ],
+   "Te rog, hrănește pisica.",
+   "🙏"
+  ],
+  [
+   "Ce desen alegi pentru „parc”?",
+   "🌳",
+   [
+    "🏫",
+    "🏥"
+   ],
+   "Copacul arată parcul.",
+   "🌳"
+  ],
+  [
+   "Ce desen alegi pentru „școală”?",
+   "🏫",
+   [
+    "🌳",
+    "🏪"
+   ],
+   "Clădirea școlii.",
+   "🏫"
+  ],
+  [
+   "Ce desen alegi pentru „acasă”?",
+   "🏠",
+   [
+    "🏫",
+    "🏪"
+   ],
+   "Casa.",
+   "🏠"
+  ],
+  [
+   "Ce desen alegi pentru „magazin”?",
+   "🏪",
+   [
+    "🏠",
+    "🏫"
+   ],
+   "Magazinul.",
+   "🏪"
+  ],
+  [
+   "Ce desen alegi pentru „te rog”?",
+   "🙏",
+   [
+    "❌",
+    "❓"
+   ],
+   "Mâinile unite: te rog.",
+   "🙏"
+  ],
+  [
+   "Biletul se scrie pe o hârtie mică sau pe un perete?",
+   "pe o hârtie mică",
+   [
+    "pe un perete",
+    "pe tablă"
+   ],
+   "Biletul e o hârtiuță.",
+   "📄"
+  ],
+  [
+   "Ce mai poate spune un bilet: unde suntem sau o poveste lungă?",
+   "unde suntem",
+   [
+    "o poveste lungă",
+    "o rețetă lungă"
+   ],
+   "Biletul spune unde suntem.",
+   "📍"
+  ],
+  [
+   "Pe bilet putem pune o rugăminte?",
+   "da",
+   [
+    "nu"
+   ],
+   "De exemplu: Te rog, cumpără pâine.",
+   "🙏"
+  ],
+  [
+   "Cine vrea să citească biletul tău?",
+   "cel căruia îi scrii",
+   [
+    "nimeni",
+    "un străin"
+   ],
+   "Biletul e pentru el.",
+   "👀"
+  ],
+  [
+   "Biletul e un mesaj scris sau doar spus?",
+   "scris",
+   [
+    "doar spus",
+    "cântat"
+   ],
+   "Biletul e scris pe hârtie.",
+   "✍️"
+  ],
+  [
+   "Ce lași pe frigider ca să vadă mama?",
+   "un bilet",
+   [
+    "o minge",
+    "o șosetă"
+   ],
+   "Biletul pe frigider se vede ușor.",
+   "🧲"
+  ],
+  [
+   "Biletul are la început numele celui căruia îi scrii?",
+   "da",
+   [
+    "nu"
+   ],
+   "Întâi scriem cui îi scriem.",
+   "📝"
+  ]
+ ],
+ "normal": [
+  [
+   "Care e prima parte a biletului?",
+   "cui îi scriem",
+   [
+    "mesajul",
+    "de la cine"
+   ],
+   "Întâi: Mama,",
+   "1️⃣"
+  ],
+  [
+   "Care e a doua parte a biletului?",
+   "mesajul",
+   [
+    "cui îi scriem",
+    "numele nostru"
+   ],
+   "La mijloc: mesajul scurt.",
+   "2️⃣"
+  ],
+  [
+   "Care e a treia parte a biletului?",
+   "de la cine e",
+   [
+    "cui îi scriem",
+    "mesajul"
+   ],
+   "La sfârșit: numele nostru.",
+   "3️⃣"
+  ],
+  [
+   "„Mama,” e ce parte a biletului?",
+   "cui îi scriem",
+   [
+    "mesajul",
+    "de la cine"
+   ],
+   "Arată cui îi scriem.",
+   "👩"
+  ],
+  [
+   "„Sunt la bunica.” e ce parte a biletului?",
+   "mesajul",
+   [
+    "cui îi scriem",
+    "de la cine"
+   ],
+   "Este mesajul scurt.",
+   "📝"
+  ],
+  [
+   "„Ana” la sfârșit e ce parte a biletului?",
+   "de la cine",
+   [
+    "cui îi scriem",
+    "mesajul"
+   ],
+   "Arată de la cine e.",
+   "✍️"
+  ],
+  [
+   "Ce spune un bilet bun?",
+   "unde suntem",
+   [
+    "o poveste lungă",
+    "nimic"
+   ],
+   "Unde suntem, ce am făcut sau ce rugăm.",
+   "📍"
+  ],
+  [
+   "Ce mai spune un bilet bun?",
+   "ce rugăminte avem",
+   [
+    "ce vis frumos am avut",
+    "toată ziua mea"
+   ],
+   "Poate spune o rugăminte.",
+   "🙏"
+  ],
+  [
+   "Ce NU punem într-un bilet?",
+   "o poveste lungă",
+   [
+    "unde suntem acum",
+    "numele nostru"
+   ],
+   "Biletul e scurt.",
+   "🚫"
+  ],
+  [
+   "Ce NU e un bilet bun?",
+   "un mesaj fără sens",
+   [
+    "„Sunt în parc. Ana”",
+    "„Te rog, sună-mă.”"
+   ],
+   "Mesajul trebuie să fie clar.",
+   "🚫"
+  ],
+  [
+   "Citește biletul desenat: 🧒 ➡️ 🏫 ⏰ 1️⃣2️⃣",
+   "Sunt la școală până la 12.",
+   [
+    "Dorm până la 12.",
+    "Sunt la piscină."
+   ],
+   "Școala și ceasul.",
+   "🧒"
+  ],
+  [
+   "Citește biletul desenat: 👦 ➡️ 👫 🏠",
+   "Sunt la un prieten.",
+   [
+    "Sunt la școală.",
+    "Sunt singur acasă azi."
+   ],
+   "Săgeata spre casa prietenilor.",
+   "👦"
+  ],
+  [
+   "Citește biletul desenat: 🙏 📞 👩",
+   "Mama, sună-mă!",
+   [
+    "Mama doarme.",
+    "Nu am telefon."
+   ],
+   "🙏 și telefonul: te rog, sună.",
+   "🙏"
+  ],
+  [
+   "Citește biletul desenat: 🧒 ➡️ 🚲 🌳",
+   "Cu bicicleta în parc.",
+   [
+    "Sunt în pat.",
+    "Sunt la magazin."
+   ],
+   "Bicicleta și parcul.",
+   "🧒"
+  ],
+  [
+   "Citește biletul desenat: 🧒 🍽️ ✅",
+   "Am mâncat.",
+   [
+    "Mi-e foame.",
+    "Nu am mâncat."
+   ],
+   "Farfuria și bifa: am mâncat.",
+   "🧒"
+  ],
+  [
+   "Citește biletul desenat: 🧒 🍽️ ❌",
+   "Nu am mâncat.",
+   [
+    "Am mâncat tot.",
+    "Gătesc."
+   ],
+   "❌ înseamnă nu.",
+   "🧒"
+  ],
+  [
+   "Citește biletul desenat: ❤️ 👩",
+   "Te iubesc, mama!",
+   [
+    "Mama pleacă la lucru.",
+    "Unde e mama?"
+   ],
+   "Inima pentru mama.",
+   "❤️"
+  ],
+  [
+   "Citește biletul desenat: 🧒 ➡️ 👴 🎣",
+   "La pescuit cu bunicul.",
+   [
+    "Sunt la școală azi.",
+    "Bunicul doarme liniștit."
+   ],
+   "Bunicul și undița.",
+   "🧒"
+  ],
+  [
+   "Citește biletul desenat: 🙏 🧸 🛏️",
+   "Pune ursulețul în pat.",
+   [
+    "Ursulețul e pierdut acum.",
+    "Nu vreau ursulețul."
+   ],
+   "🙏, ursulețul și patul.",
+   "🙏"
+  ],
+  [
+   "Citește biletul desenat: 🧒 🏠 ⏰ 5️⃣",
+   "Vin acasă la 5.",
+   [
+    "Plec la școală.",
+    "Dorm la 5."
+   ],
+   "Casa și ceasul cu 5.",
+   "🧒"
+  ],
+  [
+   "Ana vrea să-i spună tatei că e la bunica. Ce desenează?",
+   "👧 ➡️ 👵",
+   [
+    "👧 ➡️ 🏫",
+    "👧 ❌ 👵"
+   ],
+   "Săgeata spre bunica.",
+   "👧"
+  ],
+  [
+   "Radu vrea să ceară pâine. Ce desenează?",
+   "🙏 🍞",
+   [
+    "❌ 🍞",
+    "❤️ 🍞"
+   ],
+   "🙏 înseamnă te rog.",
+   "👦"
+  ],
+  [
+   "Mara vrea să spună că a plecat în parc. Ce desenează?",
+   "👧 ➡️ 🌳",
+   [
+    "👧 ➡️ 🏠",
+    "👧 🛏️"
+   ],
+   "Săgeata spre parc.",
+   "👧"
+  ],
+  [
+   "Dan vrea să spună că doarme. Ce desenează?",
+   "👦 🛏️ 😴",
+   [
+    "👦 ➡️ 🌳",
+    "👦 ⚽"
+   ],
+   "Patul și somnul.",
+   "👦"
+  ],
+  [
+   "Ioana vrea să spună că a făcut temele. Ce desenează?",
+   "📚 ✅",
+   [
+    "📚 ❌",
+    "📚 ❓"
+   ],
+   "Cărțile și bifa.",
+   "👧"
+  ],
+  [
+   "Cui îi scrie Luca biletul: „Bunico, sunt în curte. Luca”?",
+   "bunicii",
+   [
+    "lui Luca",
+    "mamei"
+   ],
+   "„Bunico” arată cui îi scrie.",
+   "👵"
+  ],
+  [
+   "Cine a scris biletul: „Tata, am plecat la școală. Maria”?",
+   "Maria",
+   [
+    "tata",
+    "școala"
+   ],
+   "Numele de la sfârșit.",
+   "👧"
+  ],
+  [
+   "Unde e copilul: „Mama, sunt la Andrei. Ion”?",
+   "la Andrei",
+   [
+    "acasă",
+    "la școală"
+   ],
+   "Mesajul spune unde e.",
+   "🏠"
+  ],
+  [
+   "Ce rugăminte are: „Mama, te rog, cumpără mere. Ana”?",
+   "să cumpere mere",
+   [
+    "să doarmă",
+    "să plece"
+   ],
+   "Te rog arată rugămintea.",
+   "🍎"
+  ],
+  [
+   "Biletul „Sunt în parc” e scurt și clar?",
+   "da",
+   [
+    "nu"
+   ],
+   "Spune repede unde suntem.",
+   "✅"
+  ],
+  [
+   "Biletul fără numele tău spune de la cine e?",
+   "nu",
+   [
+    "da"
+   ],
+   "Numele arată de la cine e.",
+   "❓"
+  ],
+  [
+   "Unde pui biletul ca să-l găsească mama?",
+   "pe masă",
+   [
+    "în buzunarul tău",
+    "sub pat"
+   ],
+   "Pe masă se vede ușor.",
+   "🍽️"
+  ],
+  [
+   "De ce lăsăm un bilet?",
+   "să nu se îngrijoreze",
+   [
+    "să se supere foarte tare",
+    "să se piardă"
+   ],
+   "Mama știe unde suntem.",
+   "🤗"
+  ],
+  [
+   "Prin ce se deosebește biletul de felicitare?",
+   "n-are urare",
+   [
+    "e mai lung",
+    "n-are mesaj"
+   ],
+   "Biletul spune ceva, felicitarea urează.",
+   "🔍"
+  ],
+  [
+   "Biletul are 3 părți. Felicitarea are câte?",
+   "4",
+   [
+    "3",
+    "2"
+   ],
+   "Felicitarea are și desen, și urare.",
+   "💌"
+  ],
+  [
+   "Ce linii pot desena un drum pe bilet?",
+   "curbe sau frânte",
+   [
+    "doar puncte",
+    "niciuna"
+   ],
+   "Linii curbe sau frânte, ca un drum.",
+   "🛤️"
+  ],
+  [
+   "Desenezi o linie frântă de la casă la munte. Ce arată?",
+   "drumul spre munte",
+   [
+    "ploaia",
+    "un tort"
+   ],
+   "Linia arată drumul.",
+   "⛰️"
+  ],
+  [
+   "Desenezi o linie curbă de la casă la lac. Ce arată?",
+   "drumul spre lac",
+   [
+    "o pisică",
+    "o carte"
+   ],
+   "Linia curbă e drumul.",
+   "🏞️"
+  ],
+  [
+   "Ce faci după ce lași biletul desenat?",
+   "îl citim împreună",
+   [
+    "îl rup",
+    "îl ascund"
+   ],
+   "Îl „citim” cu voce tare.",
+   "🗣️"
+  ],
+  [
+   "Ce desen înseamnă „am plecat la bunica”?",
+   "săgeată spre bunica",
+   [
+    "inimă și tort cu lumânări",
+    "pat și lună"
+   ],
+   "Săgeata spre casa bunicii.",
+   "👵"
+  ],
+  [
+   "Ce desen înseamnă „sunt în parc, la fotbal”?",
+   "minge și copac",
+   [
+    "pat și lună",
+    "tort"
+   ],
+   "Mingea și copacul.",
+   "⚽"
+  ],
+  [
+   "Ce desen înseamnă „te rog, cumpără pâine”?",
+   "🙏 și pâine",
+   [
+    "❌ și pâine",
+    "❤️ și pat"
+   ],
+   "🙏 înseamnă te rog.",
+   "🍞"
+  ],
+  [
+   "Biletul „Mama, sunt la școală” are numele copilului?",
+   "nu",
+   [
+    "da"
+   ],
+   "Lipsește numele de la sfârșit.",
+   "🧩"
+  ],
+  [
+   "Ce lipsește: „___, sunt în parc. Ana”?",
+   "cui îi scriem",
+   [
+    "mesajul",
+    "numele Anei"
+   ],
+   "Lipsește „Mama” sau „Tata”.",
+   "🧩"
+  ],
+  [
+   "Ce lipsește: „Mama, sunt în parc. ___”?",
+   "numele nostru",
+   [
+    "cui îi scriem",
+    "mesajul"
+   ],
+   "Lipsește de la cine e.",
+   "🧩"
+  ],
+  [
+   "Ce lipsește: „Tata, ___ Radu”?",
+   "mesajul",
+   [
+    "numele",
+    "cui îi scriem"
+   ],
+   "Lipsește ce vrem să spunem.",
+   "🧩"
+  ],
+  [
+   "Biletul e mai scurt decât o poveste?",
+   "da",
+   [
+    "nu"
+   ],
+   "Biletul e scurt.",
+   "📏"
+  ],
+  [
+   "Cine scrie bilete în familie?",
+   "oricine",
+   [
+    "nimeni",
+    "doar bunicul"
+   ],
+   "Oricine poate lăsa un bilet.",
+   "👨‍👩‍👧"
+  ],
+  [
+   "Ce lași pe bilet dacă ai plecat la vecina Maria?",
+   "unde ai plecat",
+   [
+    "ce ai visat",
+    "o urare"
+   ],
+   "Spunem unde suntem.",
+   "🏠"
+  ],
+  [
+   "Unde scrie numele copilului: la început sau la sfârșit?",
+   "la sfârșit",
+   [
+    "la început",
+    "nicăieri"
+   ],
+   "Numele nostru e la sfârșit.",
+   "✍️"
+  ],
+  [
+   "Unde scrie cui îi e biletul: la început sau la sfârșit?",
+   "la început",
+   [
+    "la sfârșit",
+    "la mijloc"
+   ],
+   "Întâi cui îi scriem.",
+   "📝"
+  ],
+  [
+   "Ce semn pui pe bilet pentru „nu am terminat”?",
+   "❌",
+   [
+    "✅",
+    "❤️"
+   ],
+   "❌ înseamnă nu.",
+   "❌"
+  ],
+  [
+   "Ce semn pui pe bilet pentru „am terminat”?",
+   "✅",
+   [
+    "❌",
+    "❓"
+   ],
+   "✅ înseamnă gata.",
+   "✅"
+  ],
+  [
+   "Ce semn pui pe bilet pentru o întrebare?",
+   "❓",
+   [
+    "✅",
+    "❤️"
+   ],
+   "❓ arată o întrebare.",
+   "❓"
+  ],
+  [
+   "Ce semn pui ca să arăți încotro ai plecat?",
+   "➡️",
+   [
+    "❓",
+    "❤️"
+   ],
+   "Săgeata arată direcția.",
+   "➡️"
+  ]
+ ],
+ "greu": [
+  [
+   "Ordonează: mesajul, Mama, Ana. Ce vine primul?",
+   "Mama",
+   [
+    "mesajul",
+    "Ana"
+   ],
+   "Întâi cui îi scriem.",
+   "1️⃣"
+  ],
+  [
+   "Ordonează: mesajul, Mama, Ana. Ce vine ultimul?",
+   "Ana",
+   [
+    "Mama",
+    "mesajul"
+   ],
+   "La sfârșit numele nostru.",
+   "🔚"
+  ],
+  [
+   "Ordonează: Radu, Tata, „Sunt la bunica”. Ce e la mijloc?",
+   "„Sunt la bunica”",
+   [
+    "Radu",
+    "Tata"
+   ],
+   "Mesajul stă la mijloc.",
+   "🔀"
+  ],
+  [
+   "Biletul: „Mama, sunt în parc cu Ana. Ion”. Cine e în parc?",
+   "Ion și Ana",
+   [
+    "mama",
+    "doar Ana"
+   ],
+   "Ion e cu Ana în parc.",
+   "🌳"
+  ],
+  [
+   "Biletul: „Mama, sunt în parc cu Ana. Ion”. Cine a scris?",
+   "Ion",
+   [
+    "Ana",
+    "mama"
+   ],
+   "Numele de la sfârșit.",
+   "✍️"
+  ],
+  [
+   "Biletul: „Mama, sunt în parc cu Ana. Ion”. Pentru cine e?",
+   "pentru mama",
+   [
+    "pentru Ana, prietena",
+    "pentru Ion"
+   ],
+   "„Mama” e la început.",
+   "👩"
+  ],
+  [
+   "Biletul: „Bunico, te rog, fă clătite! Mara”. Ce vrea Mara?",
+   "clătite",
+   [
+    "să doarmă",
+    "o minge"
+   ],
+   "Rugămintea: fă clătite.",
+   "🥞"
+  ],
+  [
+   "Biletul: „Tata, am hrănit pisica. Dan”. Ce a făcut Dan?",
+   "a hrănit pisica",
+   [
+    "a plecat la școală",
+    "a dormit"
+   ],
+   "Mesajul spune ce a făcut.",
+   "🐱"
+  ],
+  [
+   "Biletul: „Mama, am plecat la școală. Vin la 1. Ioana”. Când vine?",
+   "la 1",
+   [
+    "la 5",
+    "mâine"
+   ],
+   "Scrie „Vin la 1”.",
+   "⏰"
+  ],
+  [
+   "Biletul spune unde ești. Ce fel de mesaj e „Sunt la bunica”?",
+   "unde sunt",
+   [
+    "ce rog",
+    "ce urez"
+   ],
+   "Spune locul.",
+   "📍"
+  ],
+  [
+   "Ce fel de mesaj e „Te rog, udă florile”?",
+   "o rugăminte",
+   [
+    "unde sunt",
+    "o urare"
+   ],
+   "Te rog: rugăminte.",
+   "🙏"
+  ],
+  [
+   "Ce fel de mesaj e „Am spălat vasele”?",
+   "ce am făcut",
+   [
+    "o rugăminte",
+    "o urare"
+   ],
+   "Spune ce am făcut.",
+   "🍽️"
+  ],
+  [
+   "Ce fel de mesaj e „La mulți ani!”?",
+   "o urare",
+   [
+    "un bilet de plecare",
+    "o rugăminte"
+   ],
+   "E o urare, ca pe felicitare.",
+   "🎂"
+  ],
+  [
+   "Care bilet e cel mai clar?",
+   "„Sunt la bunica. Ana”",
+   [
+    "„Eu… acolo… poate… mai târziu.”",
+    "„Bla bla.”"
+   ],
+   "Spune clar unde e.",
+   "✅"
+  ],
+  [
+   "Care bilet spune unde ești?",
+   "Sunt la Ana.",
+   [
+    "Te iubesc.",
+    "La mulți ani!"
+   ],
+   "Spune locul unde ești.",
+   "📍"
+  ],
+  [
+   "Biletul are cui, mesajul, dar nu are numele. Ce lipsește?",
+   "de la cine",
+   [
+    "cui îi scriem",
+    "mesajul"
+   ],
+   "Lipsește numele nostru.",
+   "🧩"
+  ],
+  [
+   "Citește biletul desenat: 🙏 🧺 👕 ➡️ 🧺",
+   "Pune hainele la spălat.",
+   [
+    "Hainele sunt deja curate.",
+    "Nu am haine."
+   ],
+   "🙏 și hainele spre coș.",
+   "🙏"
+  ],
+  [
+   "Citește biletul desenat: 🧒 ➡️ 🏫 ➡️ 🏠 ⏰ 2️⃣",
+   "Vin acasă la 2.",
+   [
+    "Plec la școală.",
+    "Dorm la 2."
+   ],
+   "De la școală spre casă, la 2.",
+   "🧒"
+  ],
+  [
+   "Citește biletul desenat: 👧 ➡️ 🎂 👫",
+   "Sunt la o petrecere.",
+   [
+    "Sunt bolnavă, în pat.",
+    "Sunt la școală."
+   ],
+   "Tortul și prietenii.",
+   "👧"
+  ],
+  [
+   "Citește biletul desenat: ❌ 🔑 🙏 📞",
+   "N-am cheia, sună-mă!",
+   [
+    "Am cheia.",
+    "Nu sun."
+   ],
+   "❌ la cheie și 🙏 la telefon.",
+   "❌"
+  ],
+  [
+   "Citește biletul desenat: 🧒 🤒 🛏️ 🙏 🍵",
+   "Sunt bolnav, vreau ceai.",
+   [
+    "Mă joc afară cu mingea.",
+    "Nu vreau ceai, mulțumesc."
+   ],
+   "Bolnav, pat, te rog ceai.",
+   "🧒"
+  ],
+  [
+   "Citește biletul desenat: 🐶 ❌ 🍽️ 🙏",
+   "Cățelul n-a mâncat, hrănește-l.",
+   [
+    "Cățelul e sătul, nu-i da nimic.",
+    "Nu am cățel."
+   ],
+   "❌ la mâncare și 🙏.",
+   "🐶"
+  ],
+  [
+   "Desenezi 👦 ➡️ ⚽ 🌳. Vrei să spui „Sunt la școală”. Ce schimbi?",
+   "⚽ 🌳 cu 🏫",
+   [
+    "👦 cu 👧",
+    "➡️ cu ❌"
+   ],
+   "Schimbăm parcul cu școala.",
+   "🔄"
+  ],
+  [
+   "Desenezi 🙏 🥛. Vrei „Te rog, cumpără pâine”. Ce schimbi?",
+   "🥛 cu 🍞",
+   [
+    "🙏 cu ❌",
+    "🥛 cu ⚽"
+   ],
+   "Schimbăm laptele cu pâinea.",
+   "🔄"
+  ],
+  [
+   "Desenezi 🧒 ➡️ 🏠. Vrei „Nu merg acasă”. Ce adaugi?",
+   "❌",
+   [
+    "❤️",
+    "🙏"
+   ],
+   "❌ înseamnă nu.",
+   "➕"
+  ],
+  [
+   "Cum arăți că ai plecat la bunica, departe, peste deal?",
+   "săgeată și linie frântă",
+   [
+    "doar o inimă",
+    "un tort"
+   ],
+   "Linia frântă arată dealul, săgeata drumul.",
+   "⛰️"
+  ],
+  [
+   "Biletul are 3 părți. Ai scris 2. Câte mai ai?",
+   "1",
+   [
+    "2",
+    "0"
+   ],
+   "3 − 2 = 1.",
+   "📝"
+  ],
+  [
+   "Ai lăsat 2 bilete mamei și 1 tatei. Câte bilete?",
+   "3",
+   [
+    "2",
+    "4"
+   ],
+   "2 + 1 = 3.",
+   "📝"
+  ],
+  [
+   "Pe bilet ai desenat 3 pâini și 2 lapte. Câte lucruri să cumpere?",
+   "5",
+   [
+    "4",
+    "6"
+   ],
+   "3 + 2 = 5.",
+   "🛒"
+  ],
+  [
+   "Pe bilet ai desenat 🍎🍎🍎🍎. Mama a cumpărat 2. Câte mai trebuie?",
+   "2",
+   [
+    "4",
+    "6"
+   ],
+   "4 − 2 = 2.",
+   "🍎"
+  ],
+  [
+   "Bilet sau felicitare: „Dragă tată, La mulți ani! Ana”?",
+   "felicitare",
+   [
+    "bilet",
+    "carte"
+   ],
+   "Are urare: e felicitare.",
+   "💌"
+  ],
+  [
+   "Bilet sau felicitare: „Tata, sunt la bunica. Ana”?",
+   "bilet",
+   [
+    "felicitare",
+    "carte"
+   ],
+   "Spune unde e: e bilet.",
+   "📝"
+  ],
+  [
+   "Bilet sau felicitare: „Mama, te rog, cumpără ouă. Dan”?",
+   "bilet",
+   [
+    "felicitare",
+    "poveste"
+   ],
+   "O rugăminte scurtă: bilet.",
+   "📝"
+  ],
+  [
+   "Bilet sau felicitare: „Dragă bunico, Crăciun fericit! Ion”?",
+   "felicitare",
+   [
+    "bilet",
+    "rețetă"
+   ],
+   "Are urare de Crăciun: felicitare.",
+   "🎄"
+  ],
+  [
+   "Ce au la fel biletul și felicitarea?",
+   "cui și de la cine",
+   [
+    "urarea",
+    "un tort"
+   ],
+   "Amândouă spun cui și de la cine.",
+   "🔍"
+  ],
+  [
+   "Ce are felicitarea și biletul nu are?",
+   "urarea",
+   [
+    "numele nostru",
+    "cui îi scriem"
+   ],
+   "Urarea e pe felicitare.",
+   "🎉"
+  ],
+  [
+   "De ce e bine să scrii ora pe bilet?",
+   "să știe când vii",
+   [
+    "să fie lung și frumos",
+    "să fie colorat"
+   ],
+   "Ora arată când ne întoarcem.",
+   "⏰"
+  ],
+  [
+   "De ce lași bilet când pleci la vecini?",
+   "să știe unde ești",
+   [
+    "să te caute mult",
+    "să se supere pe tine"
+   ],
+   "Ca familia să nu se îngrijoreze.",
+   "🏠"
+  ],
+  [
+   "Mama găsește biletul 🧒 ➡️ 🌳. Unde te caută?",
+   "în parc",
+   [
+    "la școală",
+    "în pat"
+   ],
+   "Biletul arată parcul.",
+   "🌳"
+  ],
+  [
+   "Tata găsește biletul 🧒 ➡️ 👵 🏡. Unde te caută?",
+   "la bunica",
+   [
+    "la magazin",
+    "în parc"
+   ],
+   "Biletul arată casa bunicii.",
+   "👵"
+  ],
+  [
+   "Bunica găsește biletul 🙏 🐱 🍽️. Ce face?",
+   "hrănește pisica",
+   [
+    "plimbă cățelul prin parc",
+    "udă florile"
+   ],
+   "Rugămintea e să hrănească pisica.",
+   "🐱"
+  ],
+  [
+   "Sora găsește biletul 🙏 🌷 💧. Ce face?",
+   "udă florile",
+   [
+    "hrănește pisica",
+    "cumpără pâine"
+   ],
+   "Rugămintea e să ude florile.",
+   "🌷"
+  ],
+  [
+   "Biletul are mesajul înainte de „Mama,”. E în ordine?",
+   "nu",
+   [
+    "da"
+   ],
+   "Întâi cui îi scriem.",
+   "❌"
+  ],
+  [
+   "Biletul se termină cu numele nostru. E corect?",
+   "da",
+   [
+    "nu"
+   ],
+   "Numele e la sfârșit.",
+   "✅"
+  ],
+  [
+   "Biletul trebuie să fie lung ca să fie bun. Adevărat?",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Biletul bun e scurt și clar.",
+   "❌"
+  ],
+  [
+   "Un bilet poate fi desenat cu semne și linii. Adevărat?",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Putem folosi desene, linii curbe și frânte.",
+   "✅"
+  ],
+  [
+   "Ce cuvânt începe biletul pentru bunicul?",
+   "Bunicule,",
+   [
+    "Bunico,",
+    "Cu drag,"
+   ],
+   "Întâi cui îi scriem.",
+   "👴"
+  ],
+  [
+   "Ce cuvânt începe biletul pentru sora ta, Ema?",
+   "Ema,",
+   [
+    "Mama,",
+    "Tata,"
+   ],
+   "Întâi numele surorii.",
+   "👧"
+  ],
+  [
+   "Primul sunet din „bilet” este…",
+   "b",
+   [
+    "p",
+    "d"
+   ],
+   "Bi-let începe cu b.",
+   "📝"
+  ],
+  [
+   "Câte silabe are „bilet”? Bate din palme.",
+   "2",
+   [
+    "1",
+    "3"
+   ],
+   "Bi-let: două silabe.",
+   "👏"
+  ],
+  [
+   "Ce cuvânt NU ține de bilet?",
+   "urare",
+   [
+    "mesaj",
+    "nume"
+   ],
+   "Urarea ține de felicitare.",
+   "🚫"
+  ],
+  [
+   "Ce lucru NU scrii pe un bilet de plecare?",
+   "ce ai visat",
+   [
+    "unde ești",
+    "când vii"
+   ],
+   "Biletul spune doar ce e important.",
+   "🚫"
+  ],
+  [
+   "Ce semne fac biletul ușor de „citit” de un copil mic?",
+   "desenele",
+   [
+    "literele mici",
+    "nimic"
+   ],
+   "Desenele le înțelege oricine.",
+   "🖍️"
+  ],
+  [
+   "Biletul desenat îl „citim” cu voce tare împreună. Ce exersăm?",
+   "să vorbim clar",
+   [
+    "să alergăm repede",
+    "să dormim"
+   ],
+   "Spunem mesajul cu voce tare.",
+   "🗣️"
+  ],
+  [
+   "Pe bilet: 🧒 ➡️ 🏫 și o linie curbă. Ce arată linia?",
+   "drumul",
+   [
+    "ploaia",
+    "un nor"
+   ],
+   "Linia arată drumul spre școală.",
+   "〰️"
+  ]
+ ]
+}

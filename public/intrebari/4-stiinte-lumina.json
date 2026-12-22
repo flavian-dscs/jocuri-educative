@@ -1,0 +1,1659 @@
+{
+ "id": "4-stiinte-lumina",
+ "titlu": "Surse de lumină. Umbra, curcubeul, culorile, vizibilitatea corpurilor",
+ "clasa": 4,
+ "materie": "stiinte",
+ "usor": [
+  [
+   "Care este o sursă naturală de lumină?",
+   "Soarele",
+   [
+    "becul",
+    "lanterna",
+    "lumânarea"
+   ],
+   "Soarele produce singur lumină.",
+   "☀️"
+  ],
+  [
+   "Care este o sursă artificială de lumină?",
+   "becul",
+   [
+    "Soarele",
+    "stelele",
+    "fulgerul"
+   ],
+   "Becul este făcut de om.",
+   "💡"
+  ],
+  [
+   "Ce viețuitoare produce singură lumină?",
+   "licuriciul",
+   [
+    "fluturele",
+    "albina",
+    "furnica"
+   ],
+   "Licuriciul e o sursă naturală de lumină."
+  ],
+  [
+   "Luna produce singură lumină.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Luna e luminată de Soare.",
+   "🌙"
+  ],
+  [
+   "Cum se numesc corpurile care produc singure lumină?",
+   "surse de lumină",
+   [
+    "corpuri luminate",
+    "corpuri opace",
+    "umbre"
+   ],
+   "Soarele și becul sunt surse."
+  ],
+  [
+   "Cum se numește un corp care primește lumina și o întoarce, ca Luna?",
+   "corp luminat",
+   [
+    "sursă de lumină",
+    "umbră",
+    "prismă"
+   ],
+   "Luna și oglinda sunt corpuri luminate."
+  ],
+  [
+   "Cum merge lumina?",
+   "în linie dreaptă",
+   [
+    "în zigzag",
+    "în cerc",
+    "doar în sus"
+   ],
+   "Razele de lumină sunt drepte."
+  ],
+  [
+   "Cum se numesc drumurile drepte ale luminii?",
+   "raze de lumină",
+   [
+    "umbre lungi",
+    "curcubee",
+    "oglinzi"
+   ],
+   "Le vedem printre crengi."
+  ],
+  [
+   "Cât călătorește lumina de la Soare la noi?",
+   "cam 8 minute",
+   [
+    "o zi întreagă",
+    "un an",
+    "o secundă"
+   ],
+   "Lumina e foarte rapidă."
+  ],
+  [
+   "Fără lumină vedem obiectele.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "În întuneric deplin nu vedem nimic."
+  ],
+  [
+   "Prin ce corp vedem clar?",
+   "transparent",
+   [
+    "opac",
+    "translucid",
+    "întunecat"
+   ],
+   "Geamul curat e transparent."
+  ],
+  [
+   "Prin ce corp nu vedem deloc?",
+   "opac",
+   [
+    "transparent",
+    "translucid",
+    "limpede"
+   ],
+   "Scândura e opacă."
+  ],
+  [
+   "Prin ce corp vedem neclar?",
+   "translucid",
+   [
+    "transparent",
+    "opac",
+    "oglindă"
+   ],
+   "Hârtia de calc e translucidă."
+  ],
+  [
+   "Ce corp e transparent?",
+   "geamul curat",
+   [
+    "scândura",
+    "folia de aluminiu",
+    "cartea"
+   ],
+   "Prin geam vedem clar.",
+   "🪟"
+  ],
+  [
+   "Ce corp e opac?",
+   "scândura",
+   [
+    "geamul curat",
+    "apa limpede",
+    "punga transparentă"
+   ],
+   "Lumina nu trece prin scândură."
+  ],
+  [
+   "Ce corp e translucid?",
+   "hârtia de copt",
+   [
+    "geamul curat",
+    "scândura",
+    "folia de aluminiu"
+   ],
+   "Prin ea vedem neclar."
+  ],
+  [
+   "Unde se formează umbra?",
+   "în spatele unui corp opac",
+   [
+    "în fața sursei de lumină, lângă ea",
+    "în interiorul becului",
+    "doar pe apă"
+   ],
+   "Acolo lumina nu ajunge."
+  ],
+  [
+   "Umbra se află în partea opusă sursei de lumină.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Lumina vine dintr-o parte, umbra e în cealaltă."
+  ],
+  [
+   "Când sunt umbrele scurte?",
+   "la amiază",
+   [
+    "dimineața devreme",
+    "seara târziu",
+    "la răsărit"
+   ],
+   "Soarele e sus pe cer."
+  ],
+  [
+   "Când sunt umbrele lungi?",
+   "dimineața și seara",
+   [
+    "la amiază",
+    "doar iarna la prânz",
+    "niciodată"
+   ],
+   "Soarele e jos pe cer."
+  ],
+  [
+   "Ce culoare are umbra unei mingi roșii?",
+   "întunecată, ca orice umbră",
+   [
+    "roșie",
+    "roz",
+    "verde"
+   ],
+   "Umbra nu are culoarea corpului."
+  ],
+  [
+   "Ce desparte lumina albă în culori?",
+   "prisma",
+   [
+    "oglinda plană",
+    "scândura",
+    "folia de aluminiu"
+   ],
+   "Lumina iese ca un evantai de culori."
+  ],
+  [
+   "Ce apare pe cer când Soarele luminează picăturile de ploaie?",
+   "curcubeul",
+   [
+    "fulgerul",
+    "Luna",
+    "steaua"
+   ],
+   "Picăturile fac ca prisma.",
+   "🌈"
+  ],
+  [
+   "Care e prima culoare de sus a curcubeului?",
+   "roșu",
+   [
+    "violet",
+    "verde",
+    "albastru"
+   ],
+   "Ordinea începe cu roșu."
+  ],
+  [
+   "Care e ultima culoare a curcubeului?",
+   "violet",
+   [
+    "roșu",
+    "galben",
+    "portocaliu"
+   ],
+   "Ordinea se termină cu violet."
+  ],
+  [
+   "Ce culoare e la mijlocul curcubeului?",
+   "verde",
+   [
+    "roșu",
+    "violet",
+    "indigo"
+   ],
+   "Verdele e la mijloc."
+  ],
+  [
+   "Câte culori are curcubeul?",
+   "7",
+   [
+    "3",
+    "5",
+    "10"
+   ],
+   "Roșu, portocaliu, galben, verde, albastru, indigo, violet."
+  ],
+  [
+   "Unde trebuie să fie Soarele ca să vezi curcubeul?",
+   "în spatele tău",
+   [
+    "în fața ta",
+    "deasupra capului",
+    "sub pământ"
+   ],
+   "Soarele în spate, ploaia în față."
+  ],
+  [
+   "Lumina albă este un amestec de culori.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Prisma o desparte în culori."
+  ],
+  [
+   "Ce culoare întoarce mai ales frunza?",
+   "verde",
+   [
+    "roșu",
+    "albastru",
+    "violet"
+   ],
+   "De aceea o vedem verde.",
+   "🍃"
+  ],
+  [
+   "Ce culoare întoarce toate culorile luminii?",
+   "albul",
+   [
+    "negrul",
+    "verdele",
+    "roșul"
+   ],
+   "Corpul alb pare alb."
+  ],
+  [
+   "Ce culoare se încălzește mai tare la soare?",
+   "negrul",
+   [
+    "albul",
+    "galbenul deschis",
+    "argintiul"
+   ],
+   "Negrul păstrează aproape toată lumina."
+  ],
+  [
+   "Ce reflectă foarte bine lumina?",
+   "oglinda",
+   [
+    "scândura",
+    "pânza neagră",
+    "pământul"
+   ],
+   "Oglinda întoarce lumina.",
+   "🪞"
+  ],
+  [
+   "Oglinda este o sursă de lumină.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Oglinda doar reflectă lumina."
+  ],
+  [
+   "Ce purtăm seara pe ghiozdan, ca să fim văzuți?",
+   "benzi reflectorizante",
+   [
+    "panglici negre",
+    "etichete mici",
+    "nimic"
+   ],
+   "Ele întorc lumina farurilor.",
+   "🎒"
+  ],
+  [
+   "Ce culoare au hainele potrivite pentru seara, pe drum?",
+   "deschise",
+   [
+    "negre",
+    "bleumarin închis",
+    "maro închis"
+   ],
+   "Culorile deschise se văd mai bine."
+  ],
+  [
+   "Cum se numesc plăcuțele bicicletei care întorc lumina farurilor?",
+   "catadioptri",
+   [
+    "faruri",
+    "pedale",
+    "spițe"
+   ],
+   "Ei fac bicicleta vizibilă.",
+   "🚲"
+  ],
+  [
+   "Ce lumină are bicicleta în spate?",
+   "roșie",
+   [
+    "albă",
+    "verde",
+    "albastră"
+   ],
+   "În față albă, în spate roșie."
+  ],
+  [
+   "Ce lumină are bicicleta în față?",
+   "albă",
+   [
+    "roșie",
+    "verde",
+    "galbenă"
+   ],
+   "Lumina albă luminează drumul."
+  ],
+  [
+   "Privim direct spre Soare.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Lumina Soarelui ne poate răni ochii."
+  ],
+  [
+   "Ce e corect despre laser?",
+   "nu-l îndreptăm spre oameni",
+   [
+    "îl îndreptăm spre ochii colegilor",
+    "îl îndreptăm spre mașinile de pe stradă",
+    "îl îndreptăm spre pisică"
+   ],
+   "Laserul poate răni ochii."
+  ],
+  [
+   "Ochii pisicii produc singuri lumină.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Ei lucesc doar în lumina farurilor.",
+   "🐱"
+  ],
+  [
+   "Ce lucește noaptea doar în lumina farurilor?",
+   "ochii pisicii",
+   [
+    "licuriciul",
+    "becul",
+    "fulgerul"
+   ],
+   "Ochii pisicii nu sunt surse."
+  ],
+  [
+   "Când vedem un corp?",
+   "când lumina lui ajunge în ochi",
+   [
+    "când ochii noștri trimit raze spre el",
+    "doar când e negru",
+    "doar noaptea"
+   ],
+   "Lumina vine de la lucruri spre ochi."
+  ],
+  [
+   "În ceață vedem ___.",
+   "greu",
+   [
+    "foarte clar",
+    "mai bine ca ziua",
+    "la fel de bine"
+   ],
+   "Ceața oprește o parte din lumină.",
+   "🌫️"
+  ],
+  [
+   "Ce sursă de lumină stă pe țărm, pentru corăbii?",
+   "farul",
+   [
+    "Luna",
+    "oglinda",
+    "steaua polară"
+   ],
+   "Farul e o sursă artificială."
+  ],
+  [
+   "Ce sursă naturală apare la furtună?",
+   "fulgerul",
+   [
+    "becul",
+    "lanterna",
+    "lumânarea"
+   ],
+   "Fulgerul produce lumină.",
+   "⚡"
+  ],
+  [
+   "Stelele sunt surse de lumină.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Stelele produc singure lumină.",
+   "⭐"
+  ],
+  [
+   "Cum se numește despărțirea luminii albe în culori?",
+   "descompunerea luminii",
+   [
+    "reflexia luminii în oglindă",
+    "umbra luminii",
+    "stingerea luminii"
+   ],
+   "Prisma descompune lumina."
+  ],
+  [
+   "Cum se numește întoarcerea luminii de pe un corp?",
+   "reflexie",
+   [
+    "descompunere",
+    "umbră",
+    "ardere"
+   ],
+   "Oglinda reflectă lumina."
+  ],
+  [
+   "Ce corp face o umbră palidă?",
+   "hârtia de calc",
+   [
+    "scândura",
+    "cartea groasă",
+    "folia de aluminiu"
+   ],
+   "Prin corpurile translucide trece o parte din lumină."
+  ],
+  [
+   "Ce corp aproape nu face umbră?",
+   "geamul curat",
+   [
+    "scândura",
+    "cartea",
+    "mingea"
+   ],
+   "Lumina trece prin el."
+  ],
+  [
+   "Ce folosim pentru teatrul de umbre?",
+   "un cearșaf alb și o lampă",
+   [
+    "o oglindă mare și o lupă",
+    "un geam și o prismă",
+    "un laser și o cutie de carton"
+   ],
+   "Păpușile fac umbre pe cearșaf."
+  ],
+  [
+   "Ce sursă de lumină aprindem de ziua cuiva, pe tort?",
+   "lumânarea",
+   [
+    "oglinda",
+    "Luna",
+    "cartea"
+   ],
+   "Lumânarea e o sursă artificială."
+  ],
+  [
+   "Ce corp luminat strălucește noaptea pe cer?",
+   "Luna",
+   [
+    "Soarele",
+    "becul",
+    "lanterna"
+   ],
+   "Luna e luminată de Soare."
+  ]
+ ],
+ "normal": [
+  [
+   "Ce face un corp luminat cu lumina primită?",
+   "o întoarce spre noi",
+   [
+    "o produce singur",
+    "o stinge",
+    "o transformă în căldură toată"
+   ],
+   "Corpurile luminate reflectă lumina."
+  ],
+  [
+   "De ce strălucește Luna noaptea?",
+   "o luminează Soarele",
+   [
+    "produce lumină singură",
+    "are becuri pe ea",
+    "e un licurici mare"
+   ],
+   "Luna e un corp luminat."
+  ],
+  [
+   "Care grup are doar surse de lumină?",
+   "Soarele, becul, licuriciul",
+   [
+    "Luna, oglinda și cartea de pe masă",
+    "Soarele, Luna, oglinda",
+    "becul, oglinda, Luna"
+   ],
+   "Ele produc singure lumină."
+  ],
+  [
+   "Care grup are doar corpuri luminate?",
+   "Luna, oglinda, cartea",
+   [
+    "Soarele, stelele, fulgerul",
+    "becul, lanterna, lumânarea",
+    "licuriciul, farul, becul"
+   ],
+   "Ele doar primesc lumina."
+  ],
+  [
+   "Care grup are doar surse naturale?",
+   "Soarele, stelele, fulgerul",
+   [
+    "becul, lanterna, lumânarea",
+    "Soarele, becul, farul",
+    "Luna, oglinda, cartea"
+   ],
+   "Sunt date de natură."
+  ],
+  [
+   "Care grup are doar surse artificiale?",
+   "becul, lanterna, farul",
+   [
+    "Soarele, fulgerul, licuriciul",
+    "Luna, becul, stelele",
+    "oglinda, cartea, Luna"
+   ],
+   "Sunt făcute de om."
+  ],
+  [
+   "Ce arată proba cu trei cartoane cu găuri?",
+   "lumina merge în linie dreaptă",
+   [
+    "lumina ocolește cartoanele, pe după ele",
+    "lumina face zigzag",
+    "lumina trece prin carton"
+   ],
+   "Dacă mutăm un carton, lumina se oprește."
+  ],
+  [
+   "De ce se oprește lumina dacă mutăm puțin un carton?",
+   "lumina nu poate coti",
+   [
+    "cartonul devine transparent",
+    "lanterna se stinge",
+    "sfoara oprește lumina"
+   ],
+   "Razele merg drept."
+  ],
+  [
+   "De ce umbra e mereu în partea opusă sursei?",
+   "lumina merge drept",
+   [
+    "umbra fuge de lumină, ca un animal",
+    "corpul trage umbra după el",
+    "umbra e făcută din aer negru"
+   ],
+   "Lumina nu ajunge în spatele corpului."
+  ],
+  [
+   "Unde e umbra unui copac dacă Soarele e la est, dimineața?",
+   "spre vest",
+   [
+    "spre est",
+    "sub copac, deloc",
+    "deasupra copacului"
+   ],
+   "Umbra e în partea opusă Soarelui."
+  ],
+  [
+   "Unde e umbra unui stâlp dacă Soarele e la vest, seara?",
+   "spre est",
+   [
+    "spre vest",
+    "sub stâlp",
+    "spre cer"
+   ],
+   "Umbra e în partea opusă sursei."
+  ],
+  [
+   "Cum e umbra pe ecran când corpul e aproape de lanternă?",
+   "mare",
+   [
+    "mică, cât corpul",
+    "lipsește",
+    "colorată"
+   ],
+   "Razele de pe margini se depărtează mult."
+  ],
+  [
+   "Cum e umbra pe ecran când corpul e lângă ecran?",
+   "puțin mai mare decât corpul",
+   [
+    "uriașă, cât tot peretele camerei",
+    "cât un munte",
+    "dispare de tot"
+   ],
+   "Razele nu mai au loc să se depărteze."
+  ],
+  [
+   "De ce umbrele sunt lungi dimineața?",
+   "Soarele e jos pe cer",
+   [
+    "Soarele e sus pe cer",
+    "Soarele e mai mare",
+    "nu există Soare"
+   ],
+   "Razele vin mai culcate."
+  ],
+  [
+   "De ce umbrele sunt scurte la amiază?",
+   "Soarele e sus pe cer",
+   [
+    "Soarele e jos",
+    "Soarele e în spatele nostru",
+    "e noapte"
+   ],
+   "Razele cad aproape de sus."
+  ],
+  [
+   "Ce face prisma cu lumina albă?",
+   "o desparte în culori",
+   [
+    "o face neagră ca noaptea",
+    "o oprește complet",
+    "o face mai albă"
+   ],
+   "Lumina albă e un amestec de culori."
+  ],
+  [
+   "Cum se formează curcubeul?",
+   "picăturile de ploaie descompun lumina",
+   [
+    "Luna colorează norii noaptea",
+    "fulgerul pictează cerul",
+    "vântul amestecă culorile"
+   ],
+   "Picăturile fac ca prisma."
+  ],
+  [
+   "Care este ordinea corectă a culorilor curcubeului?",
+   "roșu, portocaliu, galben, verde, albastru, indigo, violet",
+   [
+    "roșu, galben, portocaliu, verde, albastru, violet, indigo",
+    "violet, roșu, verde, galben, albastru, indigo, portocaliu",
+    "galben, roșu, verde, albastru, portocaliu, indigo, violet"
+   ],
+   "Culorile calde sus, cele reci jos."
+  ],
+  [
+   "Ce culoare vine înaintea violetului în curcubeu?",
+   "indigo",
+   [
+    "roșu",
+    "galben",
+    "portocaliu"
+   ],
+   "Indigo, apoi violet."
+  ],
+  [
+   "Ce culori stau sus în curcubeu?",
+   "roșu, portocaliu, galben",
+   [
+    "albastru, indigo, violet",
+    "verde, albastru, indigo",
+    "violet, indigo, verde"
+   ],
+   "Culorile calde stau sus."
+  ],
+  [
+   "Ce culori stau jos în curcubeu?",
+   "albastru, indigo, violet",
+   [
+    "roșu, portocaliu, galben",
+    "galben, verde, roșu",
+    "portocaliu, roșu, verde"
+   ],
+   "Culorile reci stau jos."
+  ],
+  [
+   "Când vedem mai ales curcubeul?",
+   "dimineața sau după-amiaza",
+   [
+    "la miezul nopții",
+    "la amiază, cu Soarele sus",
+    "doar iarna, pe zăpadă"
+   ],
+   "Soarele trebuie să fie jos, în spatele nostru."
+  ],
+  [
+   "De ce un tricou negru se încălzește mai tare la soare decât unul alb?",
+   "negrul păstrează lumina",
+   [
+    "albul păstrează toată lumina",
+    "negrul e mai gros",
+    "albul e din metal"
+   ],
+   "Albul întoarce toate culorile."
+  ],
+  [
+   "De ce vedem frunza verde?",
+   "întoarce mai ales lumina verde",
+   [
+    "produce singură lumină verde",
+    "păstrează lumina verde",
+    "e vopsită de om"
+   ],
+   "Culorile vin din lumina albă."
+  ],
+  [
+   "Ce înseamnă că lumina se reflectă?",
+   "se întoarce de pe un corp",
+   [
+    "trece prin corp, ca prin geam",
+    "se transformă în umbră",
+    "se stinge"
+   ],
+   "Oglinda reflectă foarte bine."
+  ],
+  [
+   "Ce suprafață reflectă bine lumina, ca oglinda?",
+   "apa liniștită",
+   [
+    "pământul arat",
+    "pânza neagră",
+    "scândura veche"
+   ],
+   "Apa liniștită reflectă ca o oglindă."
+  ],
+  [
+   "De ce un geam foarte curat abia se vede?",
+   "lasă lumina să treacă",
+   [
+    "e opac, ca scândura",
+    "e negru",
+    "produce lumină"
+   ],
+   "Întoarce foarte puțină lumină spre noi."
+  ],
+  [
+   "Ce face un corp ușor de văzut?",
+   "e luminat, deschis la culoare, aproape",
+   [
+    "e în ceață și departe",
+    "e negru și în umbră",
+    "e în întuneric deplin"
+   ],
+   "Așa ajunge multă lumină de la el la ochi."
+  ],
+  [
+   "De ce purtăm haine deschise la culoare seara pe drum?",
+   "ca să fim văzuți",
+   [
+    "țin de cald mai bine",
+    "sunt mai frumoase",
+    "produc lumină"
+   ],
+   "Șoferii ne văd mai ușor."
+  ],
+  [
+   "Ce fac benzile reflectorizante?",
+   "întorc lumina farurilor spre șofer",
+   [
+    "produc lumină singure, ca becurile",
+    "fac umbră",
+    "încălzesc ghiozdanul"
+   ],
+   "Așa copilul e văzut seara."
+  ],
+  [
+   "De ce ochii pisicii nu sunt surse de lumină?",
+   "lucesc doar când primesc lumină",
+   [
+    "produc lumină singuri, ca licuriciul",
+    "sunt becuri mici",
+    "lucesc și în întuneric total"
+   ],
+   "Ei reflectă lumina farurilor."
+  ],
+  [
+   "Ce greșeală e în fraza „Ochii trimit raze spre lucruri”?",
+   "lumina vine spre ochi",
+   [
+    "ochii trimit lumină colorată",
+    "lucrurile nu au lumină",
+    "nu e nicio greșeală"
+   ],
+   "În întuneric deplin nimeni nu vede."
+  ],
+  [
+   "Poate vedea pisica în întuneric deplin?",
+   "nu",
+   [
+    "da, foarte bine",
+    "da, doar culorile",
+    "da, prin pereți"
+   ],
+   "Fără lumină nu vede nimeni."
+  ],
+  [
+   "Ce este curcubeul dublu?",
+   "un al doilea arc, cu culori inversate",
+   [
+    "două curcubee identice, la fel de clare",
+    "un curcubeu cu două culori",
+    "un curcubeu pe Lună"
+   ],
+   "Roșul e înăuntru la al doilea arc."
+  ],
+  [
+   "Cum e roșul la al doilea arc al curcubeului dublu?",
+   "înăuntru",
+   [
+    "afară, ca la primul",
+    "lipsește",
+    "la mijloc"
+   ],
+   "Culorile sunt în ordine inversă."
+  ],
+  [
+   "De ce nu privim spre Soare nici prin binoclu?",
+   "lumina lui ne poate răni ochii",
+   [
+    "binoclul e prea greu pentru ochi",
+    "Soarele se ascunde",
+    "binoclul îl face negru"
+   ],
+   "Ochii trebuie apărați."
+  ],
+  [
+   "Ce corp e transparent dintre acestea?",
+   "apa limpede",
+   [
+    "punga albă subțire",
+    "folia de aluminiu",
+    "scândura"
+   ],
+   "Prin apa limpede vedem clar."
+  ],
+  [
+   "Ce corp e translucid dintre acestea?",
+   "punga albă subțire",
+   [
+    "geamul curat",
+    "folia de aluminiu",
+    "scândura de stejar"
+   ],
+   "Prin ea vedem neclar."
+  ],
+  [
+   "Ce corp e opac dintre acestea?",
+   "folia de aluminiu",
+   [
+    "geamul curat",
+    "apa limpede",
+    "hârtia de copt subțire"
+   ],
+   "Lumina nu trece prin folie."
+  ],
+  [
+   "Cum vedem lumina pornind de la o sursă?",
+   "în toate direcțiile",
+   [
+    "doar în sus, spre cer",
+    "doar spre noi",
+    "doar în jos"
+   ],
+   "Becul luminează toată camera."
+  ],
+  [
+   "Ce culoare au umbrele unei mingi roșii și ale uneia albastre?",
+   "la fel de întunecate",
+   [
+    "roșie și albastră",
+    "roz și bleu",
+    "albă și neagră, cu dungi colorate"
+   ],
+   "Umbra păstrează doar conturul."
+  ],
+  [
+   "Ce păstrează umbra de la corp?",
+   "conturul",
+   [
+    "culoarea",
+    "mirosul",
+    "greutatea"
+   ],
+   "Umbra are forma corpului."
+  ],
+  [
+   "De ce în amurg vedem mai greu?",
+   "e mai puțină lumină",
+   [
+    "culorile dispar de tot",
+    "ochii obosesc dimineața",
+    "lumina e mai rapidă"
+   ],
+   "Mai puțină lumină ajunge la ochi."
+  ],
+  [
+   "De ce farul de pe țărm e o sursă de lumină?",
+   "produce singur lumină",
+   [
+    "reflectă lumina Lunii",
+    "e o oglindă mare",
+    "e un corp opac"
+   ],
+   "Farul e o sursă artificială."
+  ],
+  [
+   "Ce face o lupă îndreptată spre Soare cu ochii noștri?",
+   "i-ar putea răni grav",
+   [
+    "i-ar face mai buni",
+    "i-ar odihni după școală",
+    "nimic rău"
+   ],
+   "Nu privim spre Soare prin lupă."
+  ],
+  [
+   "Ce culoare are o foaie albă în lumina Soarelui?",
+   "albă",
+   [
+    "neagră",
+    "verde",
+    "roșie"
+   ],
+   "Albul întoarce toate culorile."
+  ],
+  [
+   "Ce corp luminat folosim ca să ne vedem fața?",
+   "oglinda",
+   [
+    "becul",
+    "lanterna",
+    "lumânarea"
+   ],
+   "Oglinda reflectă lumina."
+  ],
+  [
+   "Cum ajunge lumina în pădure printre crengi?",
+   "ca raze drepte",
+   [
+    "în cercuri",
+    "în zigzag",
+    "ca o ceață colorată"
+   ],
+   "Razele de lumină se văd printre crengi."
+  ],
+  [
+   "De ce bicicleta are catadioptri?",
+   "să fie văzută",
+   [
+    "să meargă mai repede",
+    "să aibă umbră",
+    "să producă lumină singuri"
+   ],
+   "Catadioptrii reflectă lumina."
+  ],
+  [
+   "Ce trebuie să ai ca să vezi curcubeul?",
+   "Soare în spate, picături în față",
+   [
+    "Soare în față și cer senin",
+    "Lună plină și ploaie",
+    "noapte și fulgere"
+   ],
+   "Picăturile descompun lumina."
+  ],
+  [
+   "De ce semaforul e o sursă de lumină?",
+   "are becuri care produc lumină",
+   [
+    "reflectă lumina Soarelui spre mașini",
+    "e o oglindă colorată",
+    "e un corp opac"
+   ],
+   "Semaforul e o sursă artificială."
+  ],
+  [
+   "Ce culoare e în curcubeu între verde și indigo?",
+   "albastru",
+   [
+    "galben",
+    "roșu",
+    "portocaliu"
+   ],
+   "Verde, albastru, indigo."
+  ],
+  [
+   "Ce corp e transparent: apa limpede sau laptele?",
+   "apa limpede",
+   [
+    "laptele",
+    "amândouă",
+    "niciunul"
+   ],
+   "Prin apa limpede vedem clar."
+  ],
+  [
+   "Ce corp ar face o umbră palidă: hârtia de calc sau cartea?",
+   "hârtia de calc",
+   [
+    "cartea",
+    "amândouă la fel",
+    "niciunul"
+   ],
+   "Hârtia de calc e translucidă."
+  ],
+  [
+   "Ce întoarce un corp negru din lumina primită?",
+   "aproape nimic",
+   [
+    "toate culorile",
+    "doar verdele",
+    "doar roșul"
+   ],
+   "Negrul păstrează aproape toată lumina."
+  ]
+ ],
+ "greu": [
+  [
+   "E dimineață, Soarele a răsărit la est. Încotro cade umbra stâlpului din curte?",
+   "spre vest, lungă",
+   [
+    "spre est, scurtă",
+    "spre vest, foarte scurtă",
+    "nu are umbră"
+   ],
+   "Soarele e jos, deci umbra e lungă, în partea opusă."
+  ],
+  [
+   "La amiază, Soarele e sus. Cum e umbra stâlpului?",
+   "scurtă",
+   [
+    "foarte lungă",
+    "la fel ca dimineața",
+    "nu există deloc umbră la amiază"
+   ],
+   "Soarele e sus pe cer."
+  ],
+  [
+   "Seara, Soarele apune la vest. Încotro cade umbra unui copac?",
+   "spre est, lungă",
+   [
+    "spre vest, lungă",
+    "spre est, scurtă",
+    "spre sud, scurtă"
+   ],
+   "Umbra e opusă Soarelui și lungă, fiindcă Soarele e jos."
+  ],
+  [
+   "În teatrul de umbre, apropii lupul de lampă. Ce se întâmplă cu umbra lui pe cearșaf?",
+   "devine mai mare",
+   [
+    "devine mai mică",
+    "dispare",
+    "devine colorată"
+   ],
+   "Aproape de sursă, umbra e mare."
+  ],
+  [
+   "În teatrul de umbre, apropii lupul de cearșaf. Ce se întâmplă cu umbra?",
+   "se micșorează",
+   [
+    "devine uriașă",
+    "dispare complet",
+    "se colorează"
+   ],
+   "Lângă ecran, umbra e cât corpul."
+  ],
+  [
+   "Unde stau spectatorii la teatrul de umbre?",
+   "de cealaltă parte a cearșafului",
+   [
+    "lângă lampă, în spatele păpușilor de carton",
+    "în spatele păpușilor",
+    "sub masă"
+   ],
+   "Ei văd umbrele pe cearșaf."
+  ],
+  [
+   "Andrei spune culorile curcubeului: roșu, portocaliu, galben, verde, albastru, violet, indigo. Ce a greșit?",
+   "a inversat indigo cu violet",
+   [
+    "roșul trebuie la sfârșit",
+    "verdele trebuie primul",
+    "galbenul trebuie după albastru"
+   ],
+   "Indigo, apoi violet."
+  ],
+  [
+   "Care pereche corp – fel e corectă?",
+   "hârtia de copt – translucid",
+   [
+    "geamul curat – opac",
+    "scândura – transparent",
+    "apa limpede din pahar – opac"
+   ],
+   "Prin hârtia de copt vedem neclar."
+  ],
+  [
+   "Care pereche corp – fel e corectă?",
+   "folia de aluminiu – opac",
+   [
+    "punga subțire – transparent",
+    "geamul – translucid",
+    "scândura – translucid"
+   ],
+   "Lumina nu trece prin folie."
+  ],
+  [
+   "Care afirmație este FALSĂ?",
+   "Luna e o sursă naturală de lumină",
+   [
+    "Soarele e o sursă naturală",
+    "becul e o sursă artificială",
+    "oglinda reflectă lumina"
+   ],
+   "Luna e luminată de Soare."
+  ],
+  [
+   "Care afirmație este FALSĂ?",
+   "umbra unei mingi roșii e roșie",
+   [
+    "lumina merge drept",
+    "umbra e opusă sursei",
+    "albul întoarce toate culorile"
+   ],
+   "Umbra nu are culoarea corpului."
+  ],
+  [
+   "Care afirmație este FALSĂ?",
+   "ochii trimit raze spre lucruri",
+   [
+    "lumina vine de la lucruri spre ochi",
+    "în întuneric nu vedem",
+    "oglinda reflectă"
+   ],
+   "Lumina vine spre ochi."
+  ],
+  [
+   "Care afirmație este ADEVĂRATĂ?",
+   "lumina albă e un amestec de culori",
+   [
+    "lumina albă are o singură culoare",
+    "prisma face lumina neagră",
+    "curcubeul e făcut de Lună"
+   ],
+   "Prisma o descompune."
+  ],
+  [
+   "Ce face un geam curat ca să aproape nu aibă umbră?",
+   "lasă lumina să treacă",
+   [
+    "oprește toată lumina",
+    "produce lumină",
+    "reflectă toată lumina"
+   ],
+   "Corpurile transparente fac umbre foarte slabe."
+  ],
+  [
+   "Trei corpuri: geam, hârtie de calc, scândură. Care șir arată umbrele de la cea mai slabă la cea mai întunecată?",
+   "geam, hârtie de calc, scândură",
+   [
+    "scândură, geam, hârtie de calc",
+    "hârtie de calc, scândură, geam",
+    "scândură, hârtie de calc, geam"
+   ],
+   "Opacul face umbra cea mai întunecată."
+  ],
+  [
+   "De ce un ciclist trebuie să aibă lumină roșie în spate?",
+   "ca mașinile din spate să-l vadă",
+   [
+    "ca să lumineze drumul din față",
+    "ca să fie mai frumos",
+    "ca să facă umbră"
+   ],
+   "În față albă, în spate roșie."
+  ],
+  [
+   "Ce poartă copilul cel mai ușor de văzut seara pe drum?",
+   "geacă galbenă cu benzi",
+   [
+    "geacă neagră, fără benzi",
+    "haină bleumarin",
+    "pelerină maro închis"
+   ],
+   "Culorile deschise și benzile întorc lumina."
+  ],
+  [
+   "Ce corp e mai greu de văzut seara: o minge albă sau una neagră?",
+   "mingea neagră",
+   [
+    "mingea albă",
+    "la fel de greu amândouă",
+    "niciuna"
+   ],
+   "Negrul întoarce foarte puțină lumină."
+  ],
+  [
+   "Lumina vine de la Soare în cam 8 minute. Câte secunde sunt în 8 minute?",
+   "480",
+   [
+    "80",
+    "48",
+    "800"
+   ],
+   "8 × 60 = 480 de secunde."
+  ],
+  [
+   "Lumina ar putea înconjura Pământul de peste 7 ori într-o secundă. De câte ori, cel puțin, în 2 secunde?",
+   "14",
+   [
+    "9",
+    "7",
+    "27"
+   ],
+   "7 × 2 = 14."
+  ],
+  [
+   "Un stâlp are umbra de 6 m dimineața și 2 m la amiază. Cu câți metri e mai scurtă la amiază?",
+   "4",
+   [
+    "8",
+    "6",
+    "3"
+   ],
+   "6 − 2 = 4 metri."
+  ],
+  [
+   "De ce în întuneric deplin nici pisica nu vede?",
+   "nu ajunge lumină la ochi",
+   [
+    "ochii pisicii sunt închiși",
+    "pisica doarme mereu",
+    "pisica vede doar ziua culorile"
+   ],
+   "Fără lumină nimeni nu vede."
+  ],
+  [
+   "Elena vrea un curcubeu acasă. Ce face, cu un adult?",
+   "pulverizează apă, cu spatele la Soare",
+   [
+    "stă cu fața la Soare și se uită direct",
+    "stă noaptea cu lanterna",
+    "stă în casă, fără lumină"
+   ],
+   "Picăturile descompun lumina Soarelui."
+  ],
+  [
+   "Ce mai poți folosi ca să faci un curcubeu pe o foaie albă?",
+   "un pahar cu apă, la soare",
+   [
+    "o scândură în umbră",
+    "o minge neagră",
+    "o folie de aluminiu, în întuneric"
+   ],
+   "Apa din pahar descompune lumina."
+  ],
+  [
+   "De ce o mașină neagră e mai fierbinte vara decât una albă?",
+   "negrul păstrează lumina",
+   [
+    "albul păstrează lumina",
+    "negrul întoarce lumina",
+    "culoarea nu contează"
+   ],
+   "Lumina păstrată se transformă în căldură."
+  ],
+  [
+   "Ce diferență e între Soare și Lună, ca surse?",
+   "Soarele produce lumină, Luna o reflectă",
+   [
+    "Luna produce lumină, Soarele o reflectă",
+    "amândouă sunt surse artificiale",
+    "amândouă sunt corpuri luminate"
+   ],
+   "Luna e un corp luminat."
+  ],
+  [
+   "Ce diferență e între bec și oglindă?",
+   "becul e sursă, oglinda reflectă",
+   [
+    "oglinda produce lumină",
+    "amândouă produc lumină",
+    "niciunul nu are legătură cu lumina"
+   ],
+   "Becul e sursă, oglinda e corp luminat."
+  ],
+  [
+   "Care obiect e și transparent, și reflectă puțin lumina?",
+   "geamul curat",
+   [
+    "scândura",
+    "folia de aluminiu",
+    "mingea neagră"
+   ],
+   "Aproape toată lumina trece prin geam."
+  ],
+  [
+   "De ce lumina farului se vede de departe pe mare?",
+   "e o sursă puternică",
+   [
+    "reflectă lumina Lunii",
+    "e o oglindă",
+    "marea produce lumină"
+   ],
+   "Lumina farului ajunge la corăbii."
+  ],
+  [
+   "Un copac are umbra spre vest. Unde e Soarele?",
+   "spre est",
+   [
+    "spre vest",
+    "exact deasupra",
+    "sub pământ"
+   ],
+   "Umbra e în partea opusă sursei."
+  ],
+  [
+   "De ce vedem curcubeul mai ales dimineața sau după-amiaza?",
+   "Soarele e jos pe cer",
+   [
+    "Soarele e sus la amiază",
+    "ploaia vine doar atunci",
+    "Luna ajută dimineața"
+   ],
+   "Soarele trebuie să fie în spatele nostru."
+  ],
+  [
+   "Ce culoare stă ultima, jos, în curcubeu?",
+   "violet",
+   [
+    "roșu",
+    "portocaliu",
+    "galben"
+   ],
+   "Jos sunt culorile reci, ultima e violetul."
+  ],
+  [
+   "Ce culoare e în curcubeu între galben și albastru?",
+   "verde",
+   [
+    "indigo",
+    "portocaliu",
+    "roșu"
+   ],
+   "Roșu, portocaliu, galben, verde, albastru."
+  ],
+  [
+   "Ce culoare e în curcubeu între roșu și galben?",
+   "portocaliu",
+   [
+    "verde deschis",
+    "indigo",
+    "violet"
+   ],
+   "Roșu, portocaliu, galben."
+  ],
+  [
+   "Ce greșeală face cine spune „Luna e o lampă a nopții”?",
+   "Luna nu produce lumină, o reflectă",
+   [
+    "Luna produce mai multă lumină decât Soarele",
+    "Luna nu se vede noaptea",
+    "nu e nicio greșeală"
+   ],
+   "Luna e un corp luminat."
+  ],
+  [
+   "Cum poate un șofer să vadă un copil care poartă benzi reflectorizante?",
+   "benzile întorc lumina farurilor",
+   [
+    "benzile produc lumina lor",
+    "benzile fac umbră",
+    "copilul trimite raze din ochi"
+   ],
+   "Lumina se întoarce spre ochii șoferului."
+  ],
+  [
+   "De ce ceața face drumurile periculoase?",
+   "vedem mai greu",
+   [
+    "ceața produce lumină puternică",
+    "ceața face lucrurile mai mari",
+    "ceața e transparentă"
+   ],
+   "Vedem mai greu în ceață."
+  ],
+  [
+   "Ce trei condiții fac un corp ușor de văzut?",
+   "lumină, culoare deschisă, aproape",
+   [
+    "întuneric, culoare închisă, departe",
+    "ceață, culoare neagră, aproape",
+    "amurg, culoare închisă, departe"
+   ],
+   "Așa ajunge multă lumină la ochi."
+  ],
+  [
+   "Ce s-ar întâmpla cu umbra dacă ai pune o minge între două lanterne aprinse din părți opuse?",
+   "ar face două umbre",
+   [
+    "n-ar face nicio umbră",
+    "ar face o umbră colorată",
+    "ar face umbra deasupra"
+   ],
+   "Fiecare sursă face umbra ei, în partea opusă."
+  ],
+  [
+   "Ce putem afla din mărimea umbrei pe ecran?",
+   "cât de aproape e de sursă",
+   [
+    "ce culoare are corpul",
+    "ce greutate are corpul",
+    "din ce material e"
+   ],
+   "Aproape de sursă, umbra e mare."
+  ],
+  [
+   "De ce lumina unui bec ajunge în toate colțurile camerei?",
+   "pleacă în toate direcțiile",
+   [
+    "ocolește colțurile",
+    "merge doar spre ușă",
+    "e reflectată doar de tavan"
+   ],
+   "Becul luminează în jur."
+  ],
+  [
+   "Ce greșeală e în desenul: „Soarele în față, ploaia în spate, curcubeu pe cer”?",
+   "Soarele trebuie să fie în spate",
+   [
+    "ploaia trebuie să lipsească de tot de pe cer",
+    "curcubeul apare noaptea",
+    "nu e nicio greșeală"
+   ],
+   "Soarele în spate, ploaia în față."
+  ],
+  [
+   "Ce corp face umbra cea mai întunecată?",
+   "o carte groasă",
+   [
+    "un geam curat",
+    "o pungă subțire albă",
+    "o foaie de calc"
+   ],
+   "Cartea e opacă."
+  ],
+  [
+   "Care pereche e corectă?",
+   "catadioptru – reflectă lumina farurilor",
+   [
+    "catadioptru – produce lumină",
+    "far – reflectă lumina Lunii",
+    "oglindă – sursă de lumină"
+   ],
+   "Catadioptrii fac bicicleta vizibilă."
+  ],
+  [
+   "Ce culoare de haine ar fi cea mai răcoroasă vara, la soare?",
+   "albă",
+   [
+    "neagră",
+    "bleumarin",
+    "maro închis"
+   ],
+   "Albul întoarce lumina."
+  ],
+  [
+   "Care dintre acestea este un fenomen de descompunere a luminii?",
+   "curcubeul",
+   [
+    "umbra copacului",
+    "imaginea din oglindă",
+    "lumina becului"
+   ],
+   "Picăturile despart culorile."
+  ],
+  [
+   "Care dintre acestea este un fenomen de reflexie a luminii?",
+   "imaginea din oglindă",
+   [
+    "curcubeul de după ploaie",
+    "umbra",
+    "fulgerul"
+   ],
+   "Oglinda întoarce lumina."
+  ],
+  [
+   "Un copil are umbra de 3 m la 8 dimineața și de 1 m la amiază. De câte ori e mai lungă dimineața?",
+   "de 3 ori",
+   [
+    "de 2 ori",
+    "de 4 ori",
+    "la fel"
+   ],
+   "3 : 1 = 3."
+  ],
+  [
+   "O lanternă e la 1 m de o minge, alta la 3 m de aceeași minge. Care face pe perete umbra mai mare?",
+   "cea de la 1 m",
+   [
+    "cea de la 3 m",
+    "la fel",
+    "niciuna"
+   ],
+   "Aproape de sursă, umbra e mare."
+  ],
+  [
+   "Ce culoare e a patra în curcubeu?",
+   "verde",
+   [
+    "galben",
+    "albastru",
+    "indigo"
+   ],
+   "Roșu, portocaliu, galben, verde."
+  ],
+  [
+   "Câte culori calde sunt în curcubeu, după lecție?",
+   "3",
+   [
+    "2",
+    "4",
+    "7"
+   ],
+   "Roșu, portocaliu, galben."
+  ],
+  [
+   "Ce sursă de lumină din lecție e o viețuitoare?",
+   "licuriciul",
+   [
+    "fulgerul",
+    "steaua",
+    "lumânarea"
+   ],
+   "Licuriciul produce singur lumină."
+  ],
+  [
+   "Ce nu reflectă bine lumina: oglinda, apa liniștită sau pânza neagră?",
+   "pânza neagră",
+   [
+    "oglinda",
+    "apa liniștită",
+    "toate reflectă la fel"
+   ],
+   "Negrul păstrează lumina."
+  ],
+  [
+   "Ce sursă de lumină e și naturală, și foarte scurtă?",
+   "fulgerul",
+   [
+    "Soarele",
+    "becul",
+    "farul"
+   ],
+   "Fulgerul durează o clipă."
+  ],
+  [
+   "Ce culoare are al doilea arc al curcubeului dublu, la interior?",
+   "roșu",
+   [
+    "violet",
+    "verde",
+    "albastru"
+   ],
+   "Culorile sunt inversate."
+  ]
+ ]
+}

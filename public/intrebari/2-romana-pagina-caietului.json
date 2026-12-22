@@ -1,0 +1,1560 @@
+{
+ "id": "2-romana-pagina-caietului",
+ "titlu": "Pagina caietului: tip II, dictando, titlu, autor, alineat",
+ "clasa": 2,
+ "materie": "romana",
+ "usor": [
+  [
+   "Care literă mică urcă în spațiul de sus?",
+   "b",
+   [
+    "g",
+    "s",
+    "r"
+   ],
+   "Litera b are o buclă care urcă în spațiul de sus."
+  ],
+  [
+   "Care literă mică urcă în spațiul de sus?",
+   "d",
+   [
+    "o",
+    "s",
+    "e"
+   ],
+   "Litera d are o buclă care urcă în spațiul de sus."
+  ],
+  [
+   "Care literă mică urcă în spațiul de sus?",
+   "h",
+   [
+    "g",
+    "p",
+    "i"
+   ],
+   "Litera h are o buclă care urcă în spațiul de sus."
+  ],
+  [
+   "Care literă mică urcă în spațiul de sus?",
+   "l",
+   [
+    "g",
+    "o",
+    "m"
+   ],
+   "Litera l are o buclă care urcă în spațiul de sus."
+  ],
+  [
+   "Care literă mică urcă în spațiul de sus?",
+   "t",
+   [
+    "e",
+    "g",
+    "o"
+   ],
+   "Litera t are o buclă care urcă în spațiul de sus."
+  ],
+  [
+   "Care literă mică coboară în spațiul de jos?",
+   "g",
+   [
+    "l",
+    "d",
+    "i"
+   ],
+   "Litera g are o codiță care coboară în spațiul de jos."
+  ],
+  [
+   "Care literă mică coboară în spațiul de jos?",
+   "j",
+   [
+    "h",
+    "t",
+    "a"
+   ],
+   "Litera j are o codiță care coboară în spațiul de jos."
+  ],
+  [
+   "Care literă mică coboară în spațiul de jos?",
+   "p",
+   [
+    "u",
+    "i",
+    "v"
+   ],
+   "Litera p are o codiță care coboară în spațiul de jos."
+  ],
+  [
+   "Care literă mică stă doar în spațiul din mijloc?",
+   "a",
+   [
+    "t",
+    "d",
+    "p"
+   ],
+   "Litera a nu urcă și nu coboară: stă în spațiul din mijloc."
+  ],
+  [
+   "Care literă mică stă doar în spațiul din mijloc?",
+   "o",
+   [
+    "h",
+    "l",
+    "j"
+   ],
+   "Litera o nu urcă și nu coboară: stă în spațiul din mijloc."
+  ],
+  [
+   "Care literă mică stă doar în spațiul din mijloc?",
+   "e",
+   [
+    "l",
+    "t",
+    "p"
+   ],
+   "Litera e nu urcă și nu coboară: stă în spațiul din mijloc."
+  ],
+  [
+   "Care literă mică stă doar în spațiul din mijloc?",
+   "m",
+   [
+    "d",
+    "h",
+    "j"
+   ],
+   "Litera m nu urcă și nu coboară: stă în spațiul din mijloc."
+  ],
+  [
+   "Care literă mică stă doar în spațiul din mijloc?",
+   "n",
+   [
+    "l",
+    "b",
+    "g"
+   ],
+   "Litera n nu urcă și nu coboară: stă în spațiul din mijloc."
+  ],
+  [
+   "Care literă mică stă doar în spațiul din mijloc?",
+   "u",
+   [
+    "h",
+    "d",
+    "g"
+   ],
+   "Litera u nu urcă și nu coboară: stă în spațiul din mijloc."
+  ],
+  [
+   "În caietul tip II, unde ajunge litera mică l?",
+   "în spațiul de sus",
+   [
+    "în spațiul de jos",
+    "doar în spațiul din mijloc",
+    "pe margine"
+   ],
+   "Literele b, d, h, l, t urcă. Literele g, j, p coboară. Celelalte stau în mijloc."
+  ],
+  [
+   "În caietul tip II, unde ajunge litera mică g?",
+   "în spațiul de jos",
+   [
+    "în spațiul de sus",
+    "doar în spațiul din mijloc",
+    "pe margine"
+   ],
+   "Literele b, d, h, l, t urcă. Literele g, j, p coboară. Celelalte stau în mijloc."
+  ],
+  [
+   "În caietul tip II, unde ajunge litera mică a?",
+   "doar în spațiul din mijloc",
+   [
+    "în spațiul de sus",
+    "în spațiul de jos",
+    "pe margine"
+   ],
+   "Literele b, d, h, l, t urcă. Literele g, j, p coboară. Celelalte stau în mijloc."
+  ],
+  [
+   "În caietul tip II, unde ajunge litera mică p?",
+   "în spațiul de jos",
+   [
+    "în spațiul de sus",
+    "doar în spațiul din mijloc",
+    "pe margine"
+   ],
+   "Literele b, d, h, l, t urcă. Literele g, j, p coboară. Celelalte stau în mijloc."
+  ],
+  [
+   "În caietul tip II, unde ajunge litera mică b?",
+   "în spațiul de sus",
+   [
+    "în spațiul de jos",
+    "doar în spațiul din mijloc",
+    "pe margine"
+   ],
+   "Literele b, d, h, l, t urcă. Literele g, j, p coboară. Celelalte stau în mijloc."
+  ],
+  [
+   "În caietul tip II, unde ajunge litera mică o?",
+   "doar în spațiul din mijloc",
+   [
+    "în spațiul de sus",
+    "în spațiul de jos",
+    "pe margine"
+   ],
+   "Literele b, d, h, l, t urcă. Literele g, j, p coboară. Celelalte stau în mijloc."
+  ],
+  [
+   "Câte litere urcă în spațiul de sus în cuvântul lup?",
+   "una",
+   [
+    "niciuna",
+    "două",
+    "trei"
+   ],
+   "În lup urcă: l."
+  ],
+  [
+   "Câte litere urcă în spațiul de sus în cuvântul bal?",
+   "două",
+   [
+    "niciuna",
+    "una",
+    "trei"
+   ],
+   "În bal urcă: b, l."
+  ],
+  [
+   "Câte litere urcă în spațiul de sus în cuvântul tata?",
+   "două",
+   [
+    "niciuna",
+    "una",
+    "trei"
+   ],
+   "În tata urcă: t, t."
+  ],
+  [
+   "Câte litere urcă în spațiul de sus în cuvântul mama?",
+   "niciuna",
+   [
+    "una",
+    "două",
+    "trei"
+   ],
+   "În mama nicio literă nu urcă."
+  ],
+  [
+   "Câte litere urcă în spațiul de sus în cuvântul bob?",
+   "două",
+   [
+    "niciuna",
+    "una",
+    "trei"
+   ],
+   "În bob urcă: b, b."
+  ],
+  [
+   "Câte litere coboară în spațiul de jos în cuvântul joc?",
+   "una",
+   [
+    "niciuna",
+    "două",
+    "trei"
+   ],
+   "În joc coboară: j."
+  ],
+  [
+   "Câte litere coboară în spațiul de jos în cuvântul pipă?",
+   "două",
+   [
+    "niciuna",
+    "una",
+    "trei"
+   ],
+   "În pipă coboară: p, p."
+  ],
+  [
+   "Câte litere coboară în spațiul de jos în cuvântul gol?",
+   "una",
+   [
+    "niciuna",
+    "două",
+    "trei"
+   ],
+   "În gol coboară: g."
+  ],
+  [
+   "Câte litere coboară în spațiul de jos în cuvântul mama?",
+   "niciuna",
+   [
+    "una",
+    "două",
+    "trei"
+   ],
+   "În mama nicio literă nu coboară."
+  ],
+  [
+   "În caietul tip II, unde ajunge litera mică n?",
+   "doar în spațiul din mijloc",
+   [
+    "în spațiul de sus",
+    "în spațiul de jos",
+    "pe margine"
+   ],
+   "Literele b, d, h, l, t urcă. Literele g, j, p coboară. Celelalte stau în mijloc."
+  ],
+  [
+   "În caietul tip II, unde ajunge litera mică r?",
+   "doar în spațiul din mijloc",
+   [
+    "în spațiul de sus",
+    "în spațiul de jos",
+    "pe margine"
+   ],
+   "Literele b, d, h, l, t urcă. Literele g, j, p coboară. Celelalte stau în mijloc."
+  ],
+  [
+   "În caietul tip II, unde ajunge litera mică u?",
+   "doar în spațiul din mijloc",
+   [
+    "în spațiul de sus",
+    "în spațiul de jos",
+    "pe margine"
+   ],
+   "Literele b, d, h, l, t urcă. Literele g, j, p coboară. Celelalte stau în mijloc."
+  ],
+  [
+   "Câte litere urcă în spațiul de sus în cuvântul pod?",
+   "una",
+   [
+    "niciuna",
+    "două",
+    "trei"
+   ],
+   "În pod urcă: d."
+  ],
+  [
+   "Câte litere urcă în spațiul de sus în cuvântul joc?",
+   "niciuna",
+   [
+    "una",
+    "două",
+    "trei"
+   ],
+   "În joc nicio literă nu urcă."
+  ],
+  [
+   "Câte litere urcă în spațiul de sus în cuvântul pâine?",
+   "niciuna",
+   [
+    "una",
+    "două",
+    "trei"
+   ],
+   "În pâine nicio literă nu urcă."
+  ],
+  [
+   "Câte litere coboară în spațiul de jos în cuvântul bal?",
+   "niciuna",
+   [
+    "una",
+    "două",
+    "trei"
+   ],
+   "În bal nicio literă nu coboară."
+  ],
+  [
+   "Câte litere coboară în spațiul de jos în cuvântul bob?",
+   "niciuna",
+   [
+    "una",
+    "două",
+    "trei"
+   ],
+   "În bob nicio literă nu coboară."
+  ],
+  [
+   "Câte linii are un rând în caietul dictando?",
+   "una",
+   [
+    "trei",
+    "niciuna",
+    "patru"
+   ],
+   "Dictando are o singură linie pe rând."
+  ],
+  [
+   "Ce caiet are pe fiecare rând mai multe linii ajutătoare?",
+   "tipul II",
+   [
+    "dictando",
+    "caietul de desen",
+    "caietul cu pătrățele mari"
+   ],
+   "Caietul tip II are linii ajutătoare."
+  ],
+  [
+   "Ce caiet are o singură linie pe rând?",
+   "dictando",
+   [
+    "tipul II",
+    "caietul de desen",
+    "caietul de muzică"
+   ],
+   "Dictando: o linie pe rând."
+  ],
+  [
+   "În ce spațiu stau literele mici a, o, e?",
+   "în cel din mijloc",
+   [
+    "în cel de sus",
+    "în cel de jos",
+    "pe margine"
+   ],
+   "Literele mici fără bucle stau în mijloc."
+  ],
+  [
+   "Unde urcă literele mari?",
+   "în spațiul de sus",
+   [
+    "în spațiul de jos",
+    "pe margine",
+    "nu urcă"
+   ],
+   "Literele mari urcă în spațiul de sus."
+  ],
+  [
+   "Unde scriem data?",
+   "sus, în dreapta",
+   [
+    "jos, în stânga",
+    "sus, în stânga",
+    "pe margine"
+   ],
+   "Data stă sus, în dreapta paginii."
+  ],
+  [
+   "Unde scriem titlul?",
+   "la mijlocul rândului",
+   [
+    "pe margine",
+    "în colțul de jos",
+    "la sfârșitul paginii"
+   ],
+   "Titlul stă la mijlocul rândului."
+  ],
+  [
+   "Unde scriem numele autorului?",
+   "sub titlu, spre dreapta",
+   [
+    "pe margine",
+    "înaintea datei",
+    "la sfârșitul paginii"
+   ],
+   "Autorul stă sub titlu, spre dreapta."
+  ],
+  [
+   "Cine este autorul unui text?",
+   "cel care l-a scris",
+   [
+    "cel care îl citește",
+    "eroul poveștii",
+    "cel care îl copiază"
+   ],
+   "Autorul a scris textul."
+  ],
+  [
+   "Cu ce începe textul?",
+   "cu alineat",
+   [
+    "cu un desen",
+    "cu semnătura",
+    "cu data"
+   ],
+   "Textul începe cu alineat, puțin mai la dreapta."
+  ],
+  [
+   "Ce lăsăm între cuvinte?",
+   "un spațiu mic",
+   [
+    "un rând liber",
+    "nimic",
+    "o virgulă"
+   ],
+   "Între cuvinte lăsăm un spațiu, ca să se citească ușor."
+  ],
+  [
+   "Pe margine nu scriem textul.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Marginea rămâne liberă."
+  ],
+  [
+   "Litera g coboară în spațiul de jos.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Codița lui g coboară."
+  ],
+  [
+   "Ce caiet folosim cât timp scrisul e încă nesigur?",
+   "tipul II",
+   [
+    "dictando",
+    "caietul de desen",
+    "caietul de muzică"
+   ],
+   "Liniile ajutătoare ne ajută să scriem frumos."
+  ],
+  [
+   "Unde nu scriem niciodată?",
+   "pe margine",
+   [
+    "sub titlu",
+    "pe rânduri",
+    "la mijlocul rândului"
+   ],
+   "Marginea rămâne liberă."
+  ],
+  [
+   "Litera l coboară în spațiul de jos.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Bucla lui l urcă în spațiul de sus."
+  ]
+ ],
+ "normal": [
+  [
+   "Care literă mică stă doar în spațiul din mijloc?",
+   "c",
+   [
+    "l",
+    "d",
+    "g"
+   ],
+   "Litera c nu urcă și nu coboară: stă în spațiul din mijloc."
+  ],
+  [
+   "Care literă mică stă doar în spațiul din mijloc?",
+   "i",
+   [
+    "l",
+    "t",
+    "g"
+   ],
+   "Litera i nu urcă și nu coboară: stă în spațiul din mijloc."
+  ],
+  [
+   "Care literă mică stă doar în spațiul din mijloc?",
+   "r",
+   [
+    "b",
+    "l",
+    "j"
+   ],
+   "Litera r nu urcă și nu coboară: stă în spațiul din mijloc."
+  ],
+  [
+   "Care literă mică stă doar în spațiul din mijloc?",
+   "s",
+   [
+    "l",
+    "h",
+    "g"
+   ],
+   "Litera s nu urcă și nu coboară: stă în spațiul din mijloc."
+  ],
+  [
+   "Care literă mică stă doar în spațiul din mijloc?",
+   "v",
+   [
+    "d",
+    "b",
+    "g"
+   ],
+   "Litera v nu urcă și nu coboară: stă în spațiul din mijloc."
+  ],
+  [
+   "În caietul tip II, unde ajunge litera mică d?",
+   "în spațiul de sus",
+   [
+    "în spațiul de jos",
+    "doar în spațiul din mijloc",
+    "pe margine"
+   ],
+   "Literele b, d, h, l, t urcă. Literele g, j, p coboară. Celelalte stau în mijloc."
+  ],
+  [
+   "În caietul tip II, unde ajunge litera mică j?",
+   "în spațiul de jos",
+   [
+    "în spațiul de sus",
+    "doar în spațiul din mijloc",
+    "pe margine"
+   ],
+   "Literele b, d, h, l, t urcă. Literele g, j, p coboară. Celelalte stau în mijloc."
+  ],
+  [
+   "În caietul tip II, unde ajunge litera mică h?",
+   "în spațiul de sus",
+   [
+    "în spațiul de jos",
+    "doar în spațiul din mijloc",
+    "pe margine"
+   ],
+   "Literele b, d, h, l, t urcă. Literele g, j, p coboară. Celelalte stau în mijloc."
+  ],
+  [
+   "În caietul tip II, unde ajunge litera mică e?",
+   "doar în spațiul din mijloc",
+   [
+    "în spațiul de sus",
+    "în spațiul de jos",
+    "pe margine"
+   ],
+   "Literele b, d, h, l, t urcă. Literele g, j, p coboară. Celelalte stau în mijloc."
+  ],
+  [
+   "În caietul tip II, unde ajunge litera mică t?",
+   "în spațiul de sus",
+   [
+    "în spațiul de jos",
+    "doar în spațiul din mijloc",
+    "pe margine"
+   ],
+   "Literele b, d, h, l, t urcă. Literele g, j, p coboară. Celelalte stau în mijloc."
+  ],
+  [
+   "În caietul tip II, unde ajunge litera mică m?",
+   "doar în spațiul din mijloc",
+   [
+    "în spațiul de sus",
+    "în spațiul de jos",
+    "pe margine"
+   ],
+   "Literele b, d, h, l, t urcă. Literele g, j, p coboară. Celelalte stau în mijloc."
+  ],
+  [
+   "Câte litere urcă în spațiul de sus în cuvântul hotel?",
+   "trei",
+   [
+    "niciuna",
+    "una",
+    "două"
+   ],
+   "În hotel urcă: h, t, l."
+  ],
+  [
+   "Câte litere urcă în spațiul de sus în cuvântul gol?",
+   "una",
+   [
+    "niciuna",
+    "două",
+    "trei"
+   ],
+   "În gol urcă: l."
+  ],
+  [
+   "Câte litere urcă în spațiul de sus în cuvântul lapte?",
+   "două",
+   [
+    "niciuna",
+    "una",
+    "trei"
+   ],
+   "În lapte urcă: l, t."
+  ],
+  [
+   "Câte litere urcă în spațiul de sus în cuvântul pădure?",
+   "una",
+   [
+    "niciuna",
+    "două",
+    "trei"
+   ],
+   "În pădure urcă: d."
+  ],
+  [
+   "Câte litere urcă în spațiul de sus în cuvântul balon?",
+   "două",
+   [
+    "niciuna",
+    "una",
+    "trei"
+   ],
+   "În balon urcă: b, l."
+  ],
+  [
+   "Câte litere urcă în spațiul de sus în cuvântul pahar?",
+   "una",
+   [
+    "niciuna",
+    "două",
+    "trei"
+   ],
+   "În pahar urcă: h."
+  ],
+  [
+   "Câte litere coboară în spațiul de jos în cuvântul lup?",
+   "una",
+   [
+    "niciuna",
+    "două",
+    "trei"
+   ],
+   "În lup coboară: p."
+  ],
+  [
+   "Câte litere coboară în spațiul de jos în cuvântul pod?",
+   "una",
+   [
+    "niciuna",
+    "două",
+    "trei"
+   ],
+   "În pod coboară: p."
+  ],
+  [
+   "Câte litere coboară în spațiul de jos în cuvântul geantă?",
+   "una",
+   [
+    "niciuna",
+    "două",
+    "trei"
+   ],
+   "În geantă coboară: g."
+  ],
+  [
+   "Câte litere coboară în spațiul de jos în cuvântul jucărie?",
+   "una",
+   [
+    "niciuna",
+    "două",
+    "trei"
+   ],
+   "În jucărie coboară: j."
+  ],
+  [
+   "Câte litere coboară în spațiul de jos în cuvântul pâine?",
+   "una",
+   [
+    "niciuna",
+    "două",
+    "trei"
+   ],
+   "În pâine coboară: p."
+  ],
+  [
+   "Câte litere coboară în spațiul de jos în cuvântul grădină?",
+   "una",
+   [
+    "niciuna",
+    "două",
+    "trei"
+   ],
+   "În grădină coboară: g."
+  ],
+  [
+   "Câte litere urcă în spațiul de sus în cuvântul dop?",
+   "una",
+   [
+    "niciuna",
+    "două",
+    "trei"
+   ],
+   "În dop urcă: d."
+  ],
+  [
+   "Câte litere urcă în spațiul de sus în cuvântul lalea?",
+   "două",
+   [
+    "niciuna",
+    "una",
+    "trei"
+   ],
+   "În lalea urcă: l, l."
+  ],
+  [
+   "Câte litere urcă în spațiul de sus în cuvântul piatră?",
+   "una",
+   [
+    "niciuna",
+    "două",
+    "trei"
+   ],
+   "În piatră urcă: t."
+  ],
+  [
+   "Câte litere urcă în spațiul de sus în cuvântul ghiocel?",
+   "două",
+   [
+    "niciuna",
+    "una",
+    "trei"
+   ],
+   "În ghiocel urcă: h, l."
+  ],
+  [
+   "Câte litere urcă în spațiul de sus în cuvântul baltă?",
+   "trei",
+   [
+    "niciuna",
+    "una",
+    "două"
+   ],
+   "În baltă urcă: b, l, t."
+  ],
+  [
+   "Câte litere coboară în spațiul de jos în cuvântul ploaie?",
+   "una",
+   [
+    "niciuna",
+    "două",
+    "trei"
+   ],
+   "În ploaie coboară: p."
+  ],
+  [
+   "Câte litere coboară în spațiul de jos în cuvântul găină?",
+   "una",
+   [
+    "niciuna",
+    "două",
+    "trei"
+   ],
+   "În găină coboară: g."
+  ],
+  [
+   "Câte litere coboară în spațiul de jos în cuvântul jeleu?",
+   "una",
+   [
+    "niciuna",
+    "două",
+    "trei"
+   ],
+   "În jeleu coboară: j."
+  ],
+  [
+   "Câte litere coboară în spațiul de jos în cuvântul ghiocel?",
+   "una",
+   [
+    "niciuna",
+    "două",
+    "trei"
+   ],
+   "În ghiocel coboară: g."
+  ],
+  [
+   "Ce facem când în carte începe o idee nouă cu alineat?",
+   "trecem pe rând nou, cu alineat",
+   [
+    "continuăm pe același rând",
+    "lăsăm o pagină goală",
+    "scriem un titlu nou"
+   ],
+   "La o idee nouă: rând nou și alineat."
+  ],
+  [
+   "Ce este alineatul?",
+   "un spațiu liber la începutul rândului",
+   [
+    "un rând gol între titlu și text",
+    "o linie trasă sub titlu",
+    "o literă scrisă mai mare"
+   ],
+   "Alineatul: începem rândul puțin mai la dreapta."
+  ],
+  [
+   "Ce scriem imediat după titlu, când copiem din carte?",
+   "numele autorului",
+   [
+    "semnătura noastră",
+    "data",
+    "ultimul rând"
+   ],
+   "Sub titlu, spre dreapta, scriem autorul."
+  ],
+  [
+   "Ce scriem primul pe pagină?",
+   "data",
+   [
+    "titlul",
+    "autorul",
+    "textul"
+   ],
+   "Întâi data, sus în dreapta."
+  ],
+  [
+   "Ce scriem după numele autorului?",
+   "textul, cu alineat",
+   [
+    "data",
+    "încă un titlu",
+    "semnătura"
+   ],
+   "După autor începe textul, cu alineat."
+  ],
+  [
+   "Pe pagină scrie: Gândăcelul, iar sub el: de Elena Farago. Care este titlul?",
+   "Gândăcelul",
+   [
+    "Elena Farago",
+    "de Elena",
+    "Farago"
+   ],
+   "Titlul este numele textului: Gândăcelul."
+  ],
+  [
+   "Pe pagină scrie: Gândăcelul, iar sub el: de Elena Farago. Cine este autorul?",
+   "Elena Farago",
+   [
+    "Gândăcelul",
+    "un gândăcel",
+    "cel care copiază"
+   ],
+   "Autorul este cel care a scris textul."
+  ],
+  [
+   "Copiezi poezia Somnoroase păsărele de Mihai Eminescu. Ce scrii la mijlocul rândului?",
+   "Somnoroase păsărele",
+   [
+    "Mihai Eminescu",
+    "data de azi",
+    "primul vers"
+   ],
+   "La mijlocul rândului scriem titlul."
+  ],
+  [
+   "Copiezi poezia Somnoroase păsărele de Mihai Eminescu. Ce scrii sub titlu, spre dreapta?",
+   "Mihai Eminescu",
+   [
+    "Somnoroase păsărele",
+    "data de azi",
+    "numele meu"
+   ],
+   "Sub titlu scriem autorul."
+  ],
+  [
+   "De ce lăsăm spațiu între cuvinte?",
+   "ca textul să se citească ușor",
+   [
+    "ca pagina să fie plină",
+    "ca să scriem mai repede",
+    "ca să nu avem margine"
+   ],
+   "Cuvintele lipite se citesc greu."
+  ],
+  [
+   "Ce ne ajută liniile caietului tip II?",
+   "să facem literele la fel de înalte",
+   [
+    "să scriem mai repede",
+    "să desenăm",
+    "să lăsăm margine"
+   ],
+   "Liniile ajutătoare țin literele la aceeași înălțime."
+  ],
+  [
+   "Când trecem la caietul dictando?",
+   "când scrisul nostru e sigur",
+   [
+    "din prima zi de școală",
+    "când nu avem tip II",
+    "niciodată"
+   ],
+   "Dictando e pentru un scris sigur."
+  ],
+  [
+   "Cum scriem în caietul dictando?",
+   "mai mărunt și mai repede",
+   [
+    "mai mare și mai rar",
+    "doar cu litere mari",
+    "doar cu creionul"
+   ],
+   "Fără linii ajutătoare, scriem mai mărunt."
+  ],
+  [
+   "Cum măsurăm înălțimea literelor în dictando?",
+   "cu ochiul",
+   [
+    "cu rigla",
+    "cu liniile ajutătoare",
+    "nu contează"
+   ],
+   "Dictando nu are linii ajutătoare."
+  ],
+  [
+   "Ce fac literele mari în caietul tip II?",
+   "urcă în spațiul de sus",
+   [
+    "coboară în spațiul de jos",
+    "stau doar în mijloc",
+    "stau pe margine"
+   ],
+   "Literele mari urcă în spațiul de sus."
+  ],
+  [
+   "Pagina are data, titlul și autorul. Ce urmează?",
+   "textul, cu alineat",
+   [
+    "semnătura",
+    "încă o dată",
+    "un desen mare"
+   ],
+   "După autor începe textul, cu alineat."
+  ],
+  [
+   "Ce ne arată alineatul?",
+   "că începe o idee nouă",
+   [
+    "că s-a terminat pagina",
+    "că urmează titlul",
+    "că avem o greșeală"
+   ],
+   "Fiecare idee nouă începe cu alineat."
+  ],
+  [
+   "Cum este scris titlul față de text?",
+   "la mijloc, pe rândul lui",
+   [
+    "la sfârșitul textului",
+    "pe margine",
+    "în același rând cu textul"
+   ],
+   "Titlul stă singur, la mijlocul rândului."
+  ],
+  [
+   "Unde este marginea paginii?",
+   "în stânga",
+   [
+    "în dreapta",
+    "sus",
+    "la mijloc"
+   ],
+   "Marginea e în partea stângă a paginii."
+  ]
+ ],
+ "greu": [
+  [
+   "Câte litere urcă în spațiul de sus în cuvântul lebădă?",
+   "trei",
+   [
+    "niciuna",
+    "una",
+    "două"
+   ],
+   "În lebădă urcă: l, b, d."
+  ],
+  [
+   "Câte litere urcă în spațiul de sus în cuvântul papagal?",
+   "una",
+   [
+    "niciuna",
+    "două",
+    "trei"
+   ],
+   "În papagal urcă: l."
+  ],
+  [
+   "Câte litere urcă în spațiul de sus în cuvântul dulap?",
+   "două",
+   [
+    "niciuna",
+    "una",
+    "trei"
+   ],
+   "În dulap urcă: d, l."
+  ],
+  [
+   "Câte litere urcă în spațiul de sus în cuvântul geantă?",
+   "una",
+   [
+    "niciuna",
+    "două",
+    "trei"
+   ],
+   "În geantă urcă: t."
+  ],
+  [
+   "Câte litere urcă în spațiul de sus în cuvântul pipă?",
+   "niciuna",
+   [
+    "una",
+    "două",
+    "trei"
+   ],
+   "În pipă nicio literă nu urcă."
+  ],
+  [
+   "Câte litere urcă în spațiul de sus în cuvântul grădină?",
+   "una",
+   [
+    "niciuna",
+    "două",
+    "trei"
+   ],
+   "În grădină urcă: d."
+  ],
+  [
+   "Câte litere urcă în spațiul de sus în cuvântul jucărie?",
+   "niciuna",
+   [
+    "una",
+    "două",
+    "trei"
+   ],
+   "În jucărie nicio literă nu urcă."
+  ],
+  [
+   "Câte litere coboară în spațiul de jos în cuvântul papagal?",
+   "trei",
+   [
+    "niciuna",
+    "una",
+    "două"
+   ],
+   "În papagal coboară: p, p, g."
+  ],
+  [
+   "Câte litere coboară în spațiul de jos în cuvântul lebădă?",
+   "niciuna",
+   [
+    "una",
+    "două",
+    "trei"
+   ],
+   "În lebădă nicio literă nu coboară."
+  ],
+  [
+   "Câte litere coboară în spațiul de jos în cuvântul dulap?",
+   "una",
+   [
+    "niciuna",
+    "două",
+    "trei"
+   ],
+   "În dulap coboară: p."
+  ],
+  [
+   "Câte litere coboară în spațiul de jos în cuvântul lapte?",
+   "una",
+   [
+    "niciuna",
+    "două",
+    "trei"
+   ],
+   "În lapte coboară: p."
+  ],
+  [
+   "Câte litere coboară în spațiul de jos în cuvântul pahar?",
+   "una",
+   [
+    "niciuna",
+    "două",
+    "trei"
+   ],
+   "În pahar coboară: p."
+  ],
+  [
+   "Câte litere coboară în spațiul de jos în cuvântul tata?",
+   "niciuna",
+   [
+    "una",
+    "două",
+    "trei"
+   ],
+   "În tata nicio literă nu coboară."
+  ],
+  [
+   "Câte litere coboară în spațiul de jos în cuvântul balon?",
+   "niciuna",
+   [
+    "una",
+    "două",
+    "trei"
+   ],
+   "În balon nicio literă nu coboară."
+  ],
+  [
+   "Câte litere urcă în spațiul de sus în cuvântul jeleu?",
+   "una",
+   [
+    "niciuna",
+    "două",
+    "trei"
+   ],
+   "În jeleu urcă: l."
+  ],
+  [
+   "Câte litere urcă în spațiul de sus în cuvântul ploaie?",
+   "una",
+   [
+    "niciuna",
+    "două",
+    "trei"
+   ],
+   "În ploaie urcă: l."
+  ],
+  [
+   "Câte litere urcă în spațiul de sus în cuvântul albină?",
+   "două",
+   [
+    "niciuna",
+    "una",
+    "trei"
+   ],
+   "În albină urcă: l, b."
+  ],
+  [
+   "Câte litere urcă în spațiul de sus în cuvântul oală?",
+   "una",
+   [
+    "niciuna",
+    "două",
+    "trei"
+   ],
+   "În oală urcă: l."
+  ],
+  [
+   "Câte litere coboară în spațiul de jos în cuvântul piatră?",
+   "una",
+   [
+    "niciuna",
+    "două",
+    "trei"
+   ],
+   "În piatră coboară: p."
+  ],
+  [
+   "Câte litere coboară în spațiul de jos în cuvântul albină?",
+   "niciuna",
+   [
+    "una",
+    "două",
+    "trei"
+   ],
+   "În albină nicio literă nu coboară."
+  ],
+  [
+   "Câte litere coboară în spațiul de jos în cuvântul dop?",
+   "una",
+   [
+    "niciuna",
+    "două",
+    "trei"
+   ],
+   "În dop coboară: p."
+  ],
+  [
+   "Câte litere coboară în spațiul de jos în cuvântul baltă?",
+   "niciuna",
+   [
+    "una",
+    "două",
+    "trei"
+   ],
+   "În baltă nicio literă nu coboară."
+  ],
+  [
+   "Ordinea pe pagină, de sus în jos, este:",
+   "data, titlul, autorul, textul",
+   [
+    "titlul, data, textul, autorul",
+    "autorul, titlul, data, textul",
+    "textul, titlul, autorul, data"
+   ],
+   "Data, titlul, autorul, apoi textul."
+  ],
+  [
+   "Ce lipsește de pe pagina: 17 decembrie, Iarna, textul cu alineat?",
+   "numele autorului",
+   [
+    "data",
+    "titlul",
+    "alineatul"
+   ],
+   "Sub titlu trebuie scris autorul."
+  ],
+  [
+   "Ce lipsește de pe pagina: Iarna, de Vasile Alecsandri, textul cu alineat?",
+   "data",
+   [
+    "titlul",
+    "autorul",
+    "alineatul"
+   ],
+   "Data stă sus, în dreapta."
+  ],
+  [
+   "Ce greșeală a făcut Ana? A scris autorul deasupra titlului.",
+   "autorul se scrie sub titlu",
+   [
+    "data trebuia la mijloc",
+    "titlul se scrie pe margine",
+    "nu a greșit"
+   ],
+   "Autorul stă sub titlu, spre dreapta."
+  ],
+  [
+   "Ce greșeală a făcut Dan? A scris titlul în colțul din stânga.",
+   "titlul se scrie la mijlocul rândului",
+   [
+    "titlul se scrie pe margine",
+    "titlul se scrie jos",
+    "nu a greșit"
+   ],
+   "Titlul stă la mijlocul rândului."
+  ],
+  [
+   "Ce greșeală a făcut Mara? A scris toată povestea într-un singur bloc, deși în carte avea trei alineate.",
+   "trebuia să facă alineat la fiecare idee nouă",
+   [
+    "trebuia să scrie fără titlu",
+    "trebuia să scrie mai mare",
+    "nu a greșit"
+   ],
+   "La fiecare idee nouă: rând nou, cu alineat."
+  ],
+  [
+   "Ce greșeală a făcut Victor? A scris: Afarăningeliniștit.",
+   "nu a lăsat spațiu între cuvinte",
+   [
+    "a uitat alineatul",
+    "a uitat data",
+    "nu a greșit"
+   ],
+   "Corect: Afară ninge liniștit."
+  ],
+  [
+   "Ce greșeală a făcut Ilinca? A început textul chiar de la margine.",
+   "a uitat alineatul",
+   [
+    "a uitat titlul",
+    "a uitat data",
+    "nu a greșit"
+   ],
+   "Textul începe cu alineat."
+  ],
+  [
+   "Câte alineate faci dacă textul din carte are trei idei, fiecare cu alineat?",
+   "trei",
+   [
+    "unul",
+    "două",
+    "patru"
+   ],
+   "La fiecare idee nouă: un alineat."
+  ],
+  [
+   "În cuvântul lapte, care literă coboară?",
+   "p",
+   [
+    "l",
+    "t",
+    "a"
+   ],
+   "Codița lui p coboară."
+  ],
+  [
+   "În cuvântul hotel, care literă NU urcă?",
+   "o",
+   [
+    "h",
+    "t",
+    "l"
+   ],
+   "Literele o și e stau în mijloc."
+  ],
+  [
+   "În cuvântul grădină, care literă coboară?",
+   "g",
+   [
+    "d",
+    "r",
+    "n"
+   ],
+   "Codița lui g coboară."
+  ],
+  [
+   "În care cuvânt nicio literă nu urcă și nu coboară?",
+   "mama",
+   [
+    "lupi",
+    "tata",
+    "pod"
+   ],
+   "Literele din mama stau toate în mijloc."
+  ],
+  [
+   "În care cuvânt o literă urcă și una coboară?",
+   "pod",
+   [
+    "mama",
+    "tata",
+    "ou"
+   ],
+   "P coboară, d urcă."
+  ],
+  [
+   "În care cuvânt sunt două litere care coboară?",
+   "pipă",
+   [
+    "lup",
+    "joc",
+    "mama"
+   ],
+   "P și p coboară."
+  ],
+  [
+   "Ce scrie Bipo sub titlul Ghiocelul, când e autorul?",
+   "de Bipo",
+   [
+    "Ghiocelul",
+    "17 decembrie 2026",
+    "A venit primăvara"
+   ],
+   "Sub titlu scriem autorul: de Bipo."
+  ],
+  [
+   "Ce scrie Bipo sus, în dreapta?",
+   "17 decembrie 2026",
+   [
+    "Ghiocelul",
+    "de Bipo",
+    "A venit primăvara"
+   ],
+   "Sus, în dreapta: data."
+  ],
+  [
+   "Primul rând din textul Ghiocelul este: A venit primăvara. Cum îl scriem?",
+   "cu alineat",
+   [
+    "lipit de margine",
+    "la mijlocul rândului",
+    "sub dată"
+   ],
+   "Textul începe cu alineat."
+  ],
+  [
+   "Pe ce scriem literele în dictando?",
+   "toate stau pe o singură linie",
+   [
+    "stau între trei linii",
+    "plutesc între rânduri",
+    "stau pe margine"
+   ],
+   "În dictando literele stau pe linie, ca pe o bancă."
+  ],
+  [
+   "Literele b și d au bucle care coboară.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Buclele lui b și d urcă în spațiul de sus."
+  ],
+  [
+   "Litera p are o codiță care coboară.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "P coboară în spațiul de jos."
+  ],
+  [
+   "Numele autorului se scrie înaintea datei.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Data e prima, sus în dreapta."
+  ],
+  [
+   "În cuvântul albină, care literă urcă prima?",
+   "l",
+   [
+    "b",
+    "a",
+    "n"
+   ],
+   "A-l-b: prima care urcă e l."
+  ],
+  [
+   "În cuvântul ploaie, care literă coboară?",
+   "p",
+   [
+    "l",
+    "o",
+    "a"
+   ],
+   "Codița lui p coboară."
+  ],
+  [
+   "În cuvântul jeleu, care literă urcă?",
+   "l",
+   [
+    "j",
+    "e",
+    "u"
+   ],
+   "Bucla lui l urcă. J coboară."
+  ],
+  [
+   "Care cuvânt începe cu o literă care urcă?",
+   "lac",
+   [
+    "apă",
+    "mac",
+    "nor"
+   ],
+   "L urcă în spațiul de sus."
+  ],
+  [
+   "Care cuvânt începe cu o literă care coboară?",
+   "gară",
+   [
+    "sară",
+    "mare",
+    "vară"
+   ],
+   "Codița lui g coboară."
+  ],
+  [
+   "Care cuvânt se termină cu o literă care urcă?",
+   "val",
+   [
+    "vaci",
+    "mere",
+    "nori"
+   ],
+   "L, la sfârșit, urcă."
+  ],
+  [
+   "Câte litere urcă în cuvintele lac și bol?",
+   "trei",
+   [
+    "două",
+    "patru",
+    "una"
+   ],
+   "L, b și l."
+  ],
+  [
+   "Ce scrii întâi când copiezi un text?",
+   "data",
+   [
+    "titlul",
+    "autorul",
+    "textul"
+   ],
+   "Întâi data, sus în dreapta."
+  ]
+ ]
+}

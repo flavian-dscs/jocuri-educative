@@ -1,0 +1,1747 @@
+{
+ "id": "0-romana-sens-opus",
+ "titlu": "Cuvinte cu sens opus",
+ "clasa": 0,
+ "materie": "romana",
+ "usor": [
+  [
+   "Ce cuvânt spune pe dos de „mare”?",
+   "mic",
+   [
+    "înalt",
+    "gras"
+   ],
+   "Pe dos de mare este mic.",
+   "🐘"
+  ],
+  [
+   "Ce cuvânt spune pe dos de „mic”?",
+   "mare",
+   [
+    "scund",
+    "slab"
+   ],
+   "Pe dos de mic este mare.",
+   "🐭"
+  ],
+  [
+   "Ce cuvânt spune pe dos de „zi”?",
+   "noapte",
+   [
+    "dimineață",
+    "soare"
+   ],
+   "Pe dos de zi este noapte.",
+   "☀️"
+  ],
+  [
+   "Ce cuvânt spune pe dos de „noapte”?",
+   "zi",
+   [
+    "lună",
+    "seară"
+   ],
+   "Pe dos de noapte este zi.",
+   "🌙"
+  ],
+  [
+   "Ce cuvânt spune pe dos de „cald”?",
+   "rece",
+   [
+    "fierbinte",
+    "dulce"
+   ],
+   "Pe dos de cald este rece.",
+   "🍵"
+  ],
+  [
+   "Ce cuvânt spune pe dos de „rece”?",
+   "cald",
+   [
+    "înghețat",
+    "ud"
+   ],
+   "Pe dos de rece este cald.",
+   "🍦"
+  ],
+  [
+   "Ce cuvânt spune pe dos de „sus”?",
+   "jos",
+   [
+    "aici",
+    "departe"
+   ],
+   "Pe dos de sus este jos.",
+   "🐦"
+  ],
+  [
+   "Ce cuvânt spune pe dos de „jos”?",
+   "sus",
+   [
+    "sub",
+    "aproape"
+   ],
+   "Pe dos de jos este sus.",
+   "🪱"
+  ],
+  [
+   "Ce cuvânt spune pe dos de „vesel”?",
+   "trist",
+   [
+    "bucuros",
+    "mic"
+   ],
+   "Pe dos de vesel este trist.",
+   "😀"
+  ],
+  [
+   "Ce cuvânt spune pe dos de „trist”?",
+   "vesel",
+   [
+    "supărat",
+    "obosit"
+   ],
+   "Pe dos de trist este vesel.",
+   "😢"
+  ],
+  [
+   "Ce cuvânt spune pe dos de „deschis”?",
+   "închis",
+   [
+    "larg",
+    "nou"
+   ],
+   "Pe dos de deschis este închis.",
+   "🚪"
+  ],
+  [
+   "Ce cuvânt spune pe dos de „lung”?",
+   "scurt",
+   [
+    "gros",
+    "mare"
+   ],
+   "Pe dos de lung este scurt.",
+   "🐍"
+  ],
+  [
+   "Ce cuvânt spune pe dos de „plin”?",
+   "gol",
+   [
+    "mare",
+    "greu"
+   ],
+   "Pe dos de plin este gol.",
+   "🥛"
+  ],
+  [
+   "Ce cuvânt spune pe dos de „curat”?",
+   "murdar",
+   [
+    "ud",
+    "frumos"
+   ],
+   "Pe dos de curat este murdar.",
+   "🧼"
+  ],
+  [
+   "Ce cuvânt spune pe dos de „nou”?",
+   "vechi",
+   [
+    "mare",
+    "curat"
+   ],
+   "Pe dos de nou este vechi.",
+   "👟"
+  ],
+  [
+   "Ce cuvânt spune pe dos de „greu”?",
+   "ușor",
+   [
+    "mare",
+    "tare"
+   ],
+   "Pe dos de greu este ușor.",
+   "🏋️"
+  ],
+  [
+   "Ce cuvânt spune pe dos de „alb”?",
+   "negru",
+   [
+    "roșu",
+    "gri"
+   ],
+   "Pe dos de alb este negru.",
+   "⚪"
+  ],
+  [
+   "Ce cuvânt spune pe dos de „repede”?",
+   "încet",
+   [
+    "tare",
+    "mult"
+   ],
+   "Pe dos de repede este încet.",
+   "🐇"
+  ],
+  [
+   "Ce cuvânt spune pe dos de „tare”?",
+   "moale",
+   [
+    "greu",
+    "rece"
+   ],
+   "Pe dos de tare este moale.",
+   "🪨"
+  ],
+  [
+   "Ce cuvânt spune pe dos de „ud”?",
+   "uscat",
+   [
+    "rece",
+    "curat"
+   ],
+   "Pe dos de ud este uscat.",
+   "💧"
+  ],
+  [
+   "Ce cuvânt spune pe dos de „dulce”?",
+   "amar",
+   [
+    "bun",
+    "cald"
+   ],
+   "Pe dos de dulce este amar.",
+   "🍯"
+  ],
+  [
+   "Ce cuvânt spune pe dos de „da”?",
+   "nu",
+   [
+    "poate",
+    "bine"
+   ],
+   "Pe dos de da este nu.",
+   "👍"
+  ],
+  [
+   "Elefantul este mare. Șoricelul este…",
+   "mic",
+   [
+    "mare",
+    "gras"
+   ],
+   "Mare și mic spun pe dos.",
+   "🐘🐭"
+  ],
+  [
+   "Înghețata este rece. Ceaiul este…",
+   "cald",
+   [
+    "rece",
+    "dulce"
+   ],
+   "Rece și cald spun pe dos.",
+   "🍦🍵"
+  ],
+  [
+   "Pasărea zboară sus. Viermele stă…",
+   "jos",
+   [
+    "sus",
+    "departe"
+   ],
+   "Sus și jos spun pe dos.",
+   "🐦🪱"
+  ],
+  [
+   "Ziua e lumină. Noaptea e…",
+   "întuneric",
+   [
+    "soare",
+    "lumină"
+   ],
+   "Lumină și întuneric spun pe dos.",
+   "🌙"
+  ],
+  [
+   "Girafa are gâtul lung. Rața are gâtul…",
+   "scurt",
+   [
+    "lung",
+    "subțire"
+   ],
+   "Lung și scurt spun pe dos.",
+   "🦒🦆"
+  ],
+  [
+   "Paharul cu lapte e plin. Paharul fără nimic e…",
+   "gol",
+   [
+    "plin",
+    "mare"
+   ],
+   "Plin și gol spun pe dos.",
+   "🥛"
+  ],
+  [
+   "Iepurele aleargă repede. Melcul merge…",
+   "încet",
+   [
+    "repede",
+    "sus"
+   ],
+   "Repede și încet spun pe dos.",
+   "🐇🐌"
+  ],
+  [
+   "Piatra este tare. Perna este…",
+   "moale",
+   [
+    "tare",
+    "grea"
+   ],
+   "Tare și moale spun pe dos.",
+   "🪨"
+  ],
+  [
+   "Copilul râde, e vesel. Copilul care plânge e…",
+   "trist",
+   [
+    "vesel",
+    "mare"
+   ],
+   "Vesel și trist spun pe dos.",
+   "😢"
+  ],
+  [
+   "Mâinile spălate sunt curate. Mâinile pline de noroi sunt…",
+   "murdare",
+   [
+    "curate",
+    "mici"
+   ],
+   "Curat și murdar spun pe dos.",
+   "🧼"
+  ],
+  [
+   "Mierea este dulce. Lămâia este…",
+   "acră",
+   [
+    "dulce",
+    "moale"
+   ],
+   "Dulce și acru spun pe dos.",
+   "🍋"
+  ],
+  [
+   "Zăpada e albă. Cărbunele e…",
+   "negru",
+   [
+    "alb",
+    "roșu"
+   ],
+   "Alb și negru spun pe dos.",
+   "⚫"
+  ],
+  [
+   "Ușa nu e închisă. Ușa este…",
+   "deschisă",
+   [
+    "închisă",
+    "mică"
+   ],
+   "Deschis și închis spun pe dos.",
+   "🚪"
+  ],
+  [
+   "„Mare” și „mic” spun pe dos?",
+   "da",
+   [
+    "nu"
+   ],
+   "Mare și mic sunt cuvinte pe dos.",
+   "🐘🐭"
+  ],
+  [
+   "„Sus” și „jos” spun pe dos?",
+   "da",
+   [
+    "nu"
+   ],
+   "Sus și jos sunt cuvinte pe dos.",
+   "⬆️⬇️"
+  ],
+  [
+   "„Mare” și „înalt” spun pe dos?",
+   "nu",
+   [
+    "da"
+   ],
+   "Pe dos de mare este mic, nu înalt.",
+   "🐘"
+  ],
+  [
+   "„Cald” și „rece” spun pe dos?",
+   "da",
+   [
+    "nu"
+   ],
+   "Cald și rece sunt cuvinte pe dos.",
+   "🍵🍦"
+  ],
+  [
+   "„Vesel” și „bucuros” spun pe dos?",
+   "nu",
+   [
+    "da"
+   ],
+   "Vesel și bucuros spun aproape la fel.",
+   "😀"
+  ],
+  [
+   "Ce pereche spune pe dos?",
+   "zi – noapte",
+   [
+    "zi – soare",
+    "noapte – lună"
+   ],
+   "Zi și noapte spun pe dos.",
+   "☀️🌙"
+  ],
+  [
+   "Ce pereche spune pe dos?",
+   "sus – jos",
+   [
+    "sus – cer",
+    "jos – podea"
+   ],
+   "Sus și jos spun pe dos.",
+   "⬆️⬇️"
+  ],
+  [
+   "Ce pereche spune pe dos?",
+   "plin – gol",
+   [
+    "plin – mare",
+    "gol – mic"
+   ],
+   "Plin și gol spun pe dos.",
+   "🥛"
+  ],
+  [
+   "Ce pereche spune pe dos?",
+   "lung – scurt",
+   [
+    "lung – mare",
+    "scurt – mic"
+   ],
+   "Lung și scurt spun pe dos.",
+   "📏"
+  ],
+  [
+   "Ce pereche spune pe dos?",
+   "cald – rece",
+   [
+    "cald – soare",
+    "rece – iarnă"
+   ],
+   "Cald și rece spun pe dos.",
+   "🌡️"
+  ],
+  [
+   "Ce pereche spune pe dos?",
+   "nou – vechi",
+   [
+    "nou – frumos",
+    "vechi – mare"
+   ],
+   "Nou și vechi spun pe dos.",
+   "👟"
+  ],
+  [
+   "Mingea e mare. Bila e…",
+   "mică",
+   [
+    "mare",
+    "rotundă"
+   ],
+   "Mare și mic spun pe dos.",
+   "⚽"
+  ],
+  [
+   "Pantofii din cutie sunt noi. Pantofii purtați mult sunt…",
+   "vechi",
+   [
+    "noi",
+    "mari"
+   ],
+   "Nou și vechi spun pe dos.",
+   "👟"
+  ],
+  [
+   "Prosopul din mașina de spălat e ud. Prosopul de pe sârmă, la soare, e…",
+   "uscat",
+   [
+    "ud",
+    "rece"
+   ],
+   "Ud și uscat spun pe dos.",
+   "🧺"
+  ],
+  [
+   "Pe dos de „zi” este…",
+   "noapte",
+   [
+    "seară",
+    "lună"
+   ],
+   "Zi și noapte spun pe dos.",
+   "🌙"
+  ],
+  [
+   "Pe dos de „vesel” este…",
+   "trist",
+   [
+    "bucuros",
+    "zâmbitor"
+   ],
+   "Vesel și trist spun pe dos.",
+   "😢"
+  ],
+  [
+   "Pe dos de „plin” este…",
+   "gol",
+   [
+    "greu",
+    "mare"
+   ],
+   "Plin și gol spun pe dos.",
+   "🫙"
+  ],
+  [
+   "Pe dos de „curat” este…",
+   "murdar",
+   [
+    "spălat",
+    "frumos"
+   ],
+   "Curat și murdar spun pe dos.",
+   "🧼"
+  ],
+  [
+   "Pe dos de „deschis” este…",
+   "închis",
+   [
+    "larg",
+    "mare"
+   ],
+   "Deschis și închis spun pe dos.",
+   "🚪"
+  ],
+  [
+   "Pe dos de „ușor” este…",
+   "greu",
+   [
+    "mic",
+    "moale"
+   ],
+   "Ușor și greu spun pe dos.",
+   "🪶"
+  ]
+ ],
+ "normal": [
+  [
+   "Ce spune pe dos de „înalt”?",
+   "scund",
+   [
+    "mare",
+    "subțire"
+   ],
+   "Pe dos de înalt este scund.",
+   "🦒"
+  ],
+  [
+   "Ce spune pe dos de „gras”?",
+   "slab",
+   [
+    "mic",
+    "scund"
+   ],
+   "Pe dos de gras este slab.",
+   "🐷"
+  ],
+  [
+   "Ce spune pe dos de „gros”?",
+   "subțire",
+   [
+    "mic",
+    "scurt"
+   ],
+   "Pe dos de gros este subțire.",
+   "📚"
+  ],
+  [
+   "Ce spune pe dos de „tânăr”?",
+   "bătrân",
+   [
+    "mic",
+    "mare"
+   ],
+   "Pe dos de tânăr este bătrân.",
+   "👴"
+  ],
+  [
+   "Ce spune pe dos de „aproape”?",
+   "departe",
+   [
+    "lângă",
+    "aici"
+   ],
+   "Pe dos de aproape este departe.",
+   "📍"
+  ],
+  [
+   "Ce spune pe dos de „bun”?",
+   "rău",
+   [
+    "frumos",
+    "mic"
+   ],
+   "Pe dos de bun este rău.",
+   "😇"
+  ],
+  [
+   "Ce spune pe dos de „frumos”?",
+   "urât",
+   [
+    "rău",
+    "mic"
+   ],
+   "Pe dos de frumos este urât.",
+   "🌸"
+  ],
+  [
+   "Ce spune pe dos de „ziua”?",
+   "noaptea",
+   [
+    "seara",
+    "dimineața"
+   ],
+   "Pe dos de ziua este noaptea.",
+   "☀️"
+  ],
+  [
+   "Ce spune pe dos de „larg”?",
+   "strâmt",
+   [
+    "scurt",
+    "mic"
+   ],
+   "Pe dos de larg este strâmt.",
+   "👕"
+  ],
+  [
+   "Ce spune pe dos de „sănătos”?",
+   "bolnav",
+   [
+    "slab",
+    "obosit"
+   ],
+   "Pe dos de sănătos este bolnav.",
+   "💪"
+  ],
+  [
+   "Ce spune pe dos de „flămând”?",
+   "sătul",
+   [
+    "gras",
+    "mare"
+   ],
+   "Pe dos de flămând este sătul.",
+   "🍽️"
+  ],
+  [
+   "Ce spune pe dos de „harnic”?",
+   "leneș",
+   [
+    "obosit",
+    "încet"
+   ],
+   "Pe dos de harnic este leneș.",
+   "🐝"
+  ],
+  [
+   "Ce spune pe dos de „devreme”?",
+   "târziu",
+   [
+    "seara",
+    "repede"
+   ],
+   "Pe dos de devreme este târziu.",
+   "⏰"
+  ],
+  [
+   "Ce spune pe dos de „afară”?",
+   "înăuntru",
+   [
+    "sus",
+    "pe acoperiș"
+   ],
+   "Pe dos de afară este înăuntru.",
+   "🏠"
+  ],
+  [
+   "Ce spune pe dos de „început”?",
+   "sfârșit",
+   [
+    "mijloc",
+    "jumătate"
+   ],
+   "Pe dos de început este sfârșit.",
+   "🏁"
+  ],
+  [
+   "Ce spune pe dos de „primul”?",
+   "ultimul",
+   [
+    "al doilea",
+    "mijlocul"
+   ],
+   "Pe dos de primul este ultimul.",
+   "🥇"
+  ],
+  [
+   "Ce spune pe dos de „multe”?",
+   "puține",
+   [
+    "mari",
+    "mici"
+   ],
+   "Pe dos de multe este puține.",
+   "🍎"
+  ],
+  [
+   "Ce spune pe dos de „lumină”?",
+   "întuneric",
+   [
+    "strălucire",
+    "seară"
+   ],
+   "Pe dos de lumină este întuneric.",
+   "💡"
+  ],
+  [
+   "Ce spune pe dos de „dimineața”?",
+   "seara",
+   [
+    "noaptea",
+    "ziua"
+   ],
+   "Pe dos de dimineața este seara.",
+   "🌅"
+  ],
+  [
+   "Ce spune pe dos de „vara”?",
+   "iarna",
+   [
+    "toamna",
+    "primăvara"
+   ],
+   "Pe dos de vara este iarna.",
+   "🏖️"
+  ],
+  [
+   "Ce spune pe dos de „liniște”?",
+   "gălăgie",
+   [
+    "muzică",
+    "somn"
+   ],
+   "Pe dos de liniște este gălăgie.",
+   "🤫"
+  ],
+  [
+   "Ce spune pe dos de „mereu”?",
+   "niciodată",
+   [
+    "întotdeauna",
+    "azi"
+   ],
+   "Pe dos de mereu este niciodată.",
+   "🔁"
+  ],
+  [
+   "Ce spune pe dos de „fierbinte”?",
+   "rece",
+   [
+    "cald",
+    "ud"
+   ],
+   "Pe dos de fierbinte este rece.",
+   "🔥"
+  ],
+  [
+   "Ce spune pe dos de „ascuțit”?",
+   "tocit",
+   [
+    "lung",
+    "subțire"
+   ],
+   "Pe dos de ascuțit este tocit.",
+   "✏️"
+  ],
+  [
+   "Ce spune pe dos de „înainte”?",
+   "înapoi",
+   [
+    "sus",
+    "repede"
+   ],
+   "Pe dos de înainte este înapoi.",
+   "⏩"
+  ],
+  [
+   "Ce spune pe dos de „cu”?",
+   "fără",
+   [
+    "și",
+    "lângă"
+   ],
+   "Pe dos de cu este fără.",
+   "🍕"
+  ],
+  [
+   "Ce spune pe dos de „urcă”?",
+   "coboară",
+   [
+    "aleargă",
+    "sare"
+   ],
+   "Pe dos de urcă este coboară.",
+   "🪜"
+  ],
+  [
+   "Ce spune pe dos de „intră”?",
+   "iese",
+   [
+    "vine",
+    "stă"
+   ],
+   "Pe dos de intră este iese.",
+   "🚪"
+  ],
+  [
+   "Ce spune pe dos de „râde”?",
+   "plânge",
+   [
+    "cântă",
+    "zâmbește"
+   ],
+   "Pe dos de râde este plânge.",
+   "😂"
+  ],
+  [
+   "Ce spune pe dos de „deschide”?",
+   "închide",
+   [
+    "spală",
+    "rupe"
+   ],
+   "Pe dos de deschide este închide.",
+   "📖"
+  ],
+  [
+   "Ce spune pe dos de „aprinde”?",
+   "stinge",
+   [
+    "taie",
+    "mută"
+   ],
+   "Pe dos de aprinde este stinge.",
+   "💡"
+  ],
+  [
+   "Ce spune pe dos de „vine”?",
+   "pleacă",
+   [
+    "stă",
+    "aleargă"
+   ],
+   "Pe dos de vine este pleacă.",
+   "👋"
+  ],
+  [
+   "Ce spune pe dos de „se trezește”?",
+   "adoarme",
+   [
+    "se spală",
+    "mănâncă"
+   ],
+   "Pe dos de se trezește este adoarme.",
+   "⏰"
+  ],
+  [
+   "Ce spune pe dos de „pierde”?",
+   "găsește",
+   [
+    "aruncă",
+    "ascunde"
+   ],
+   "Pe dos de pierde este găsește.",
+   "🔑"
+  ],
+  [
+   "Ce spune pe dos de „dă”?",
+   "ia",
+   [
+    "aruncă",
+    "arată"
+   ],
+   "Pe dos de dă este ia.",
+   "🎁"
+  ],
+  [
+   "Ce spune pe dos de „se îmbracă”?",
+   "se dezbracă",
+   [
+    "se spală pe mâini",
+    "se joacă"
+   ],
+   "Pe dos de se îmbracă este se dezbracă.",
+   "👕"
+  ],
+  [
+   "Vara este cald. Iarna este…",
+   "frig",
+   [
+    "soare",
+    "cald"
+   ],
+   "Cald și frig spun pe dos.",
+   "⛄"
+  ],
+  [
+   "Dimineața ne trezim. Seara…",
+   "adormim",
+   [
+    "ne trezim",
+    "mâncăm"
+   ],
+   "A se trezi și a adormi spun pe dos.",
+   "🌙"
+  ],
+  [
+   "Bunicul e bătrân. Nepotul e…",
+   "tânăr",
+   [
+    "bătrân",
+    "înalt"
+   ],
+   "Bătrân și tânăr spun pe dos.",
+   "👴👦"
+  ],
+  [
+   "Girafa e înaltă. Bursucul e…",
+   "scund",
+   [
+    "înalt",
+    "lung"
+   ],
+   "Înalt și scund spun pe dos.",
+   "🦒"
+  ],
+  [
+   "Școala e aproape. Muntele e…",
+   "departe",
+   [
+    "aproape",
+    "sus"
+   ],
+   "Aproape și departe spun pe dos.",
+   "⛰️"
+  ],
+  [
+   "Dicționarul e gros. Caietul e…",
+   "subțire",
+   [
+    "gros",
+    "mare"
+   ],
+   "Gros și subțire spun pe dos.",
+   "📚"
+  ],
+  [
+   "Ana a ajuns prima. Radu a ajuns…",
+   "ultimul",
+   [
+    "primul",
+    "repede"
+   ],
+   "Primul și ultimul spun pe dos.",
+   "🏁"
+  ],
+  [
+   "În clasă e liniște. În pauză e…",
+   "gălăgie",
+   [
+    "liniște",
+    "somn"
+   ],
+   "Liniște și gălăgie spun pe dos.",
+   "🔔"
+  ],
+  [
+   "Pulovărul vechi e strâmt. Pulovărul nou e…",
+   "larg",
+   [
+    "strâmt",
+    "mic"
+   ],
+   "Strâmt și larg spun pe dos.",
+   "🧶"
+  ],
+  [
+   "Mihai deschide cartea. La sfârșit, el o…",
+   "închide",
+   [
+    "deschide",
+    "citește"
+   ],
+   "A deschide și a închide spun pe dos.",
+   "📖"
+  ],
+  [
+   "Elena aprinde lumina. Seara, la culcare, o…",
+   "stinge",
+   [
+    "aprinde",
+    "mută"
+   ],
+   "A aprinde și a stinge spun pe dos.",
+   "💡"
+  ],
+  [
+   "Copiii intră în clasă. La sfârșitul orei…",
+   "ies",
+   [
+    "intră",
+    "scriu"
+   ],
+   "A intra și a ieși spun pe dos.",
+   "🏫"
+  ],
+  [
+   "Ionel urcă pe tobogan. Apoi…",
+   "coboară",
+   [
+    "urcă",
+    "stă"
+   ],
+   "A urca și a coborî spun pe dos.",
+   "🛝"
+  ],
+  [
+   "Pisica e afară. Cățelul doarme…",
+   "înăuntru",
+   [
+    "afară",
+    "sus"
+   ],
+   "Afară și înăuntru spun pe dos.",
+   "🏠"
+  ],
+  [
+   "Am mâncat mult, sunt sătul. Înainte de masă eram…",
+   "flămând",
+   [
+    "sătul",
+    "vesel"
+   ],
+   "Sătul și flămând spun pe dos.",
+   "🍽️"
+  ],
+  [
+   "Albina e harnică. Pisica ce doarme toată ziua e…",
+   "leneșă",
+   [
+    "harnică",
+    "mică"
+   ],
+   "Harnic și leneș spun pe dos.",
+   "🐝"
+  ],
+  [
+   "„Înalt” și „scund” spun pe dos?",
+   "da",
+   [
+    "nu"
+   ],
+   "Înalt și scund sunt cuvinte pe dos.",
+   "🦒"
+  ],
+  [
+   "„Gros” și „lung” spun pe dos?",
+   "nu",
+   [
+    "da"
+   ],
+   "Pe dos de gros este subțire.",
+   "📚"
+  ],
+  [
+   "„Urcă” și „coboară” spun pe dos?",
+   "da",
+   [
+    "nu"
+   ],
+   "A urca și a coborî spun pe dos.",
+   "🪜"
+  ],
+  [
+   "„Râde” și „zâmbește” spun pe dos?",
+   "nu",
+   [
+    "da"
+   ],
+   "Pe dos de râde este plânge.",
+   "😂"
+  ],
+  [
+   "„Aproape” și „departe” spun pe dos?",
+   "da",
+   [
+    "nu"
+   ],
+   "Aproape și departe spun pe dos.",
+   "📍"
+  ],
+  [
+   "Ce pereche spune pe dos?",
+   "tânăr – bătrân",
+   [
+    "tânăr – mic",
+    "bătrân – înalt"
+   ],
+   "Tânăr și bătrân spun pe dos.",
+   "👴"
+  ],
+  [
+   "Ce pereche spune pe dos?",
+   "intră – iese",
+   [
+    "intră – vine",
+    "iese – fuge"
+   ],
+   "A intra și a ieși spun pe dos.",
+   "🚪"
+  ],
+  [
+   "Ce pereche spune pe dos?",
+   "devreme – târziu",
+   [
+    "devreme – dimineața",
+    "târziu – seara"
+   ],
+   "Devreme și târziu spun pe dos.",
+   "⏰"
+  ],
+  [
+   "Ce pereche spune pe dos?",
+   "gros – subțire",
+   [
+    "gros – mare",
+    "subțire – lung"
+   ],
+   "Gros și subțire spun pe dos.",
+   "📚"
+  ],
+  [
+   "Ce pereche spune pe dos?",
+   "râde – plânge",
+   [
+    "râde – cântă",
+    "plânge – doarme"
+   ],
+   "A râde și a plânge spun pe dos.",
+   "😂😢"
+  ]
+ ],
+ "greu": [
+  [
+   "Care NU spune pe dos de „mare”?",
+   "uriaș",
+   [
+    "mic",
+    "mititel"
+   ],
+   "Uriaș spune tot mare, nu pe dos.",
+   "🐘"
+  ],
+  [
+   "Care NU spune pe dos de „trist”?",
+   "supărat",
+   [
+    "vesel",
+    "bucuros"
+   ],
+   "Supărat e tot ca trist.",
+   "😢"
+  ],
+  [
+   "Care NU spune pe dos de „rece”?",
+   "înghețat",
+   [
+    "cald",
+    "fierbinte"
+   ],
+   "Înghețat e tot ca rece.",
+   "🧊"
+  ],
+  [
+   "Care NU spune pe dos de „repede”?",
+   "iute",
+   [
+    "încet",
+    "lent"
+   ],
+   "Iute înseamnă tot repede.",
+   "🐇"
+  ],
+  [
+   "Care NU spune pe dos de „curat”?",
+   "spălat",
+   [
+    "murdar",
+    "mânjit"
+   ],
+   "Spălat e tot ca curat.",
+   "🧼"
+  ],
+  [
+   "Care pereche NU spune pe dos?",
+   "mare – uriaș",
+   [
+    "mare – mititel",
+    "sus – jos"
+   ],
+   "Mare și uriaș spun aproape la fel.",
+   "🐘"
+  ],
+  [
+   "Care pereche NU spune pe dos?",
+   "vesel – bucuros",
+   [
+    "vesel – supărat",
+    "zi – noapte"
+   ],
+   "Vesel și bucuros spun aproape la fel.",
+   "😀"
+  ],
+  [
+   "Care pereche NU spune pe dos?",
+   "mic – mititel",
+   [
+    "mic – foarte mare",
+    "plin – gol"
+   ],
+   "Mic și mititel spun aproape la fel.",
+   "🐭"
+  ],
+  [
+   "Care pereche NU spune pe dos?",
+   "casă – locuință",
+   [
+    "cald – rece",
+    "deschis – închis"
+   ],
+   "Casă și locuință spun aproape la fel.",
+   "🏠"
+  ],
+  [
+   "Care pereche NU spune pe dos?",
+   "repede – iute",
+   [
+    "repede – încet",
+    "intră – iese"
+   ],
+   "Repede și iute spun aproape la fel.",
+   "🐇"
+  ],
+  [
+   "Pe dos de „mare” e „mic”. Pe dos de „mic” e…",
+   "mare",
+   [
+    "mic",
+    "mijlociu"
+   ],
+   "Pe dos de pe dos ne întoarce la început.",
+   "🔄"
+  ],
+  [
+   "Pe dos de „sus” e „jos”. Pe dos de „jos” e…",
+   "sus",
+   [
+    "jos",
+    "sub"
+   ],
+   "Pe dos de jos este sus.",
+   "🔄"
+  ],
+  [
+   "Pe dos de „zi” e „noapte”. Pe dos de „noapte” e…",
+   "zi",
+   [
+    "noapte",
+    "lună"
+   ],
+   "Pe dos de noapte este zi.",
+   "🔄"
+  ],
+  [
+   "Mama spune „deschide”. Bipo face pe dos. Ce face Bipo?",
+   "închide",
+   [
+    "deschide",
+    "spală"
+   ],
+   "Pe dos de a deschide este a închide.",
+   "🤖"
+  ],
+  [
+   "Spun „urc”. Tu spui pe dos. Ce spui?",
+   "cobor",
+   [
+    "urc",
+    "sar"
+   ],
+   "Pe dos de urc este cobor.",
+   "🪜"
+  ],
+  [
+   "Spun „vin”. Tu spui pe dos. Ce spui?",
+   "plec",
+   [
+    "vin",
+    "stau"
+   ],
+   "Pe dos de vin este plec.",
+   "👋"
+  ],
+  [
+   "Spun „râd”. Tu spui pe dos. Ce spui?",
+   "plâng",
+   [
+    "râd",
+    "cânt"
+   ],
+   "Pe dos de râd este plâng.",
+   "😢"
+  ],
+  [
+   "Spun „dau”. Tu spui pe dos. Ce spui?",
+   "iau",
+   [
+    "dau",
+    "arunc"
+   ],
+   "Pe dos de dau este iau.",
+   "🎁"
+  ],
+  [
+   "Spun „găsesc”. Tu spui pe dos. Ce spui?",
+   "pierd",
+   [
+    "caut",
+    "găsesc"
+   ],
+   "Pe dos de găsesc este pierd.",
+   "🔑"
+  ],
+  [
+   "Spun „aprind”. Tu spui pe dos. Ce spui?",
+   "sting",
+   [
+    "aprind",
+    "ard"
+   ],
+   "Pe dos de aprind este sting.",
+   "🕯️"
+  ],
+  [
+   "Spun „mă îmbrac”. Tu spui pe dos. Ce spui?",
+   "mă dezbrac",
+   [
+    "mă spăl",
+    "mă îmbrac iar"
+   ],
+   "Pe dos de mă îmbrac este mă dezbrac.",
+   "👕"
+  ],
+  [
+   "Spun „întreb”. Tu spui pe dos. Ce spui?",
+   "răspund",
+   [
+    "vorbesc",
+    "întreb"
+   ],
+   "Pe dos de întreb este răspund.",
+   "❓"
+  ],
+  [
+   "Spun „câștig”. Tu spui pe dos. Ce spui?",
+   "pierd",
+   [
+    "joc",
+    "câștig"
+   ],
+   "Pe dos de câștig este pierd.",
+   "🏆"
+  ],
+  [
+   "Spun „împing”. Tu spui pe dos. Ce spui?",
+   "trag",
+   [
+    "împing",
+    "duc"
+   ],
+   "Pe dos de împing este trag.",
+   "🚪"
+  ],
+  [
+   "Spun „adun jucăriile”. Pe dos, le…",
+   "împrăștii",
+   [
+    "strâng",
+    "adun"
+   ],
+   "Pe dos de a aduna este a împrăștia.",
+   "🧸"
+  ],
+  [
+   "Spun „mă așez”. Tu spui pe dos. Ce spui?",
+   "mă ridic",
+   [
+    "stau jos",
+    "mă așez"
+   ],
+   "Pe dos de mă așez este mă ridic.",
+   "🪑"
+  ],
+  [
+   "Spun „mereu”. Tu spui pe dos. Ce spui?",
+   "niciodată",
+   [
+    "des",
+    "uneori"
+   ],
+   "Pe dos de mereu este niciodată.",
+   "🔁"
+  ],
+  [
+   "Spun „cineva”. Tu spui pe dos. Ce spui?",
+   "nimeni",
+   [
+    "oricine",
+    "toți"
+   ],
+   "Pe dos de cineva este nimeni.",
+   "👤"
+  ],
+  [
+   "Spun „totul”. Tu spui pe dos. Ce spui?",
+   "nimic",
+   [
+    "puțin",
+    "mult"
+   ],
+   "Pe dos de totul este nimic.",
+   "📦"
+  ],
+  [
+   "Spun „în față”. Tu spui pe dos. Ce spui?",
+   "în spate",
+   [
+    "în stânga",
+    "deasupra"
+   ],
+   "Pe dos de în față este în spate.",
+   "🧍"
+  ],
+  [
+   "Spun „deasupra”. Tu spui pe dos. Ce spui?",
+   "dedesubt",
+   [
+    "lângă",
+    "sus"
+   ],
+   "Pe dos de deasupra este dedesubt.",
+   "📦"
+  ],
+  [
+   "Spun „stânga”. Tu spui pe dos. Ce spui?",
+   "dreapta",
+   [
+    "sus",
+    "înainte"
+   ],
+   "Pe dos de stânga este dreapta.",
+   "⬅️"
+  ],
+  [
+   "Spun „prieten”. Tu spui pe dos. Ce spui?",
+   "dușman",
+   [
+    "coleg",
+    "frate"
+   ],
+   "Pe dos de prieten este dușman.",
+   "🤝"
+  ],
+  [
+   "Spun „adevăr”. Tu spui pe dos. Ce spui?",
+   "minciună",
+   [
+    "poveste",
+    "glumă"
+   ],
+   "Pe dos de adevăr este minciună.",
+   "🤥"
+  ],
+  [
+   "Spun „ieri”. Tu spui pe dos. Ce spui?",
+   "mâine",
+   [
+    "azi",
+    "acum"
+   ],
+   "Pe dos de ieri este mâine.",
+   "📅"
+  ],
+  [
+   "Vara purtăm haine subțiri. Iarna purtăm haine…",
+   "groase",
+   [
+    "subțiri",
+    "ude"
+   ],
+   "Subțire și gros spun pe dos.",
+   "🧥"
+  ],
+  [
+   "Melcul e încet, dar iepurele e…",
+   "rapid",
+   [
+    "lent",
+    "mic"
+   ],
+   "Încet și rapid spun pe dos.",
+   "🐌🐇"
+  ],
+  [
+   "Ghiozdanul cu cărți e greu. Ghiozdanul gol e…",
+   "ușor",
+   [
+    "greu",
+    "plin"
+   ],
+   "Greu și ușor spun pe dos.",
+   "🎒"
+  ],
+  [
+   "Creionul nou e ascuțit. Creionul folosit mult e…",
+   "tocit",
+   [
+    "ascuțit",
+    "lung"
+   ],
+   "Ascuțit și tocit spun pe dos.",
+   "✏️"
+  ],
+  [
+   "Cănile sunt pline. Copiii beau tot. Acum cănile sunt…",
+   "goale",
+   [
+    "pline",
+    "mari"
+   ],
+   "Plin și gol spun pe dos.",
+   "☕"
+  ],
+  [
+   "Andrei e sănătos. Fratele lui are febră, e…",
+   "bolnav",
+   [
+    "sănătos",
+    "vesel"
+   ],
+   "Sănătos și bolnav spun pe dos.",
+   "🤒"
+  ],
+  [
+   "Ioana e cuminte. Pisoiul care sparge vaza e…",
+   "neastâmpărat",
+   [
+    "foarte cuminte",
+    "liniștit"
+   ],
+   "Cuminte și neastâmpărat spun pe dos.",
+   "🐱"
+  ],
+  [
+   "Masa e lungă, dar banca e…",
+   "scurtă",
+   [
+    "lungă",
+    "înaltă"
+   ],
+   "Lung și scurt spun pe dos.",
+   "🪑"
+  ],
+  [
+   "Turnul e înalt. Căsuța câinelui e…",
+   "joasă",
+   [
+    "înaltă",
+    "lungă"
+   ],
+   "Înalt și jos spun pe dos.",
+   "🏰"
+  ],
+  [
+   "Spun „alb”. Tu spui pe dos. Ce spui?",
+   "negru",
+   [
+    "gri",
+    "alb"
+   ],
+   "Pe dos de alb este negru.",
+   "⚪"
+  ],
+  [
+   "Unul spune „cald”. Altul spune pe dos. Ce spune?",
+   "rece",
+   [
+    "fierbinte",
+    "călduț"
+   ],
+   "Pe dos de cald este rece.",
+   "🌡️"
+  ],
+  [
+   "Bipo spune: „Mâine e luni.” Pe dos de „mâine” e…",
+   "ieri",
+   [
+    "azi",
+    "luni"
+   ],
+   "Pe dos de mâine este ieri.",
+   "📅"
+  ],
+  [
+   "Ce cuvânt face pereche pe dos cu „încet”?",
+   "repede",
+   [
+    "puțin",
+    "slab"
+   ],
+   "Repede și încet spun pe dos.",
+   "🐢"
+  ],
+  [
+   "Ce cuvânt face pereche pe dos cu „închis”?",
+   "deschis",
+   [
+    "blocat",
+    "încuiat"
+   ],
+   "Deschis și închis spun pe dos.",
+   "🔒"
+  ],
+  [
+   "Ce cuvânt face pereche pe dos cu „bătrân”?",
+   "tânăr",
+   [
+    "vârstnic",
+    "bunic"
+   ],
+   "Tânăr și bătrân spun pe dos.",
+   "👵"
+  ],
+  [
+   "Mama a făcut paturile. Fratele le-a desfăcut. „Face” pe dos e…",
+   "desface",
+   [
+    "face",
+    "strică"
+   ],
+   "A face și a desface spun pe dos.",
+   "🛏️"
+  ],
+  [
+   "Dan leagă șiretul. Seara îl…",
+   "dezleagă",
+   [
+    "leagă",
+    "pierde"
+   ],
+   "A lega și a dezlega spun pe dos.",
+   "👟"
+  ],
+  [
+   "Maria încuie ușa. Dimineața o…",
+   "descuie",
+   [
+    "încuie",
+    "vopsește"
+   ],
+   "A încuia și a descuia spun pe dos.",
+   "🔑"
+  ],
+  [
+   "„Plin” și „gol” spun pe dos?",
+   "da",
+   [
+    "nu"
+   ],
+   "Plin și gol sunt cuvinte pe dos.",
+   "🥛"
+  ],
+  [
+   "„Rece” și „înghețat” spun pe dos?",
+   "nu",
+   [
+    "da"
+   ],
+   "Înghețat spune tot rece.",
+   "🧊"
+  ],
+  [
+   "„Primul” și „ultimul” spun pe dos?",
+   "da",
+   [
+    "nu"
+   ],
+   "Primul și ultimul spun pe dos.",
+   "🏁"
+  ],
+  [
+   "„Harnic” și „muncitor” spun pe dos?",
+   "nu",
+   [
+    "da"
+   ],
+   "Harnic și muncitor spun la fel.",
+   "🐝"
+  ],
+  [
+   "„Lumină” și „întuneric” spun pe dos?",
+   "da",
+   [
+    "nu"
+   ],
+   "Lumină și întuneric spun pe dos.",
+   "💡"
+  ]
+ ]
+}

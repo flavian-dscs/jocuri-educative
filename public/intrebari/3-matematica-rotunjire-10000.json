@@ -1,0 +1,1856 @@
+{
+ "id": "3-matematica-rotunjire-10000",
+ "titlu": "Rotunjirea numerelor la zeci, sute, mii",
+ "clasa": 3,
+ "materie": "matematica",
+ "usor": [
+  [
+   "Rotunjim în sus când cifra din dreapta este…",
+   "5 sau mai mare",
+   [
+    "mai mică decât 5",
+    "doar 9",
+    "doar 0"
+   ],
+   "De la 5 în sus urcăm.",
+   "⬆️"
+  ],
+  [
+   "Rotunjim în jos când cifra din dreapta este…",
+   "mai mică decât 5",
+   [
+    "5 sau mai mare",
+    "doar 5",
+    "doar 9"
+   ],
+   "Sub 5 coborâm.",
+   "⬇️"
+  ],
+  [
+   "Rotunjim la mii. La ce cifră ne uităm?",
+   "cifra sutelor",
+   [
+    "cifra miilor",
+    "cifra zecilor",
+    "cifra unităților"
+   ],
+   "La mii ne uităm la sute.",
+   "👀"
+  ],
+  [
+   "Rotunjește 6714 la mii.",
+   "7000",
+   [
+    "6000",
+    "6700",
+    "6710"
+   ],
+   "Sutele: 7 ≥ 5, urcăm la 7000.",
+   "🎯"
+  ],
+  [
+   "Rotunjește 5250 la sute.",
+   "5300",
+   [
+    "5200",
+    "5000",
+    "5250"
+   ],
+   "Zecile: 5, urcăm la 5300.",
+   "🎯"
+  ],
+  [
+   "Rotunjește 5627 la zeci.",
+   "5630",
+   [
+    "5620",
+    "5600",
+    "6000"
+   ],
+   "Unitățile: 7 ≥ 5, urcăm.",
+   "🎯"
+  ],
+  [
+   "Rotunjește 123 la zeci.",
+   "120",
+   [
+    "130",
+    "100",
+    "110"
+   ],
+   "Ne uităm la cifra din dreapta: 3 < 5, rotunjim în jos.",
+   "🎯"
+  ],
+  [
+   "Rotunjește 229 la sute.",
+   "200",
+   [
+    "300",
+    "230",
+    "100"
+   ],
+   "Ne uităm la cifra din dreapta: 2 < 5, rotunjim în jos.",
+   "🎯"
+  ],
+  [
+   "Rotunjește 6578 la zeci.",
+   "6580",
+   [
+    "6570",
+    "7000",
+    "6600"
+   ],
+   "Ne uităm la cifra din dreapta: 8 ≥ 5, rotunjim în sus.",
+   "🎯"
+  ],
+  [
+   "Rotunjește 2213 la sute.",
+   "2200",
+   [
+    "2300",
+    "2000",
+    "2210"
+   ],
+   "Ne uităm la cifra din dreapta: 1 < 5, rotunjim în jos.",
+   "🎯"
+  ],
+  [
+   "Rotunjește 3644 la mii.",
+   "4000",
+   [
+    "3000",
+    "3600",
+    "3640"
+   ],
+   "Ne uităm la cifra din dreapta: 6 ≥ 5, rotunjim în sus.",
+   "🎯"
+  ],
+  [
+   "Rotunjim 4344 la zeci. La ce cifră ne uităm?",
+   "cifra unităților",
+   [
+    "cifra zecilor",
+    "cifra sutelor",
+    "cifra miilor"
+   ],
+   "Ne uităm la cifra din dreapta locului la care rotunjim.",
+   "👀"
+  ],
+  [
+   "Rotunjește 299 la zeci.",
+   "300",
+   [
+    "290",
+    "310",
+    "301"
+   ],
+   "Ne uităm la cifra din dreapta: 9 ≥ 5, rotunjim în sus.",
+   "🎯"
+  ],
+  [
+   "Rotunjește 756 la sute.",
+   "800",
+   [
+    "700",
+    "1000",
+    "760"
+   ],
+   "Ne uităm la cifra din dreapta: 5 ≥ 5, rotunjim în sus.",
+   "🎯"
+  ],
+  [
+   "Rotunjește 5675 la sute.",
+   "5700",
+   [
+    "5600",
+    "6000",
+    "5680"
+   ],
+   "Ne uităm la cifra din dreapta: 7 ≥ 5, rotunjim în sus.",
+   "🎯"
+  ],
+  [
+   "Rotunjește 8711 la mii.",
+   "9000",
+   [
+    "8000",
+    "8710",
+    "8700"
+   ],
+   "Ne uităm la cifra din dreapta: 7 ≥ 5, rotunjim în sus.",
+   "🎯"
+  ],
+  [
+   "Rotunjim 7365 la sute. La ce cifră ne uităm?",
+   "cifra zecilor",
+   [
+    "cifra unităților",
+    "cifra sutelor",
+    "cifra miilor"
+   ],
+   "Ne uităm la cifra din dreapta locului la care rotunjim.",
+   "👀"
+  ],
+  [
+   "Rotunjește 443 la zeci.",
+   "440",
+   [
+    "450",
+    "400",
+    "430"
+   ],
+   "Ne uităm la cifra din dreapta: 3 < 5, rotunjim în jos.",
+   "🎯"
+  ],
+  [
+   "Rotunjește 620 la sute.",
+   "600",
+   [
+    "700",
+    "620",
+    "1000"
+   ],
+   "Ne uităm la cifra din dreapta: 2 < 5, rotunjim în jos.",
+   "🎯"
+  ],
+  [
+   "Rotunjește 7019 la zeci.",
+   "7020",
+   [
+    "7010",
+    "7000",
+    "7030"
+   ],
+   "Ne uităm la cifra din dreapta: 9 ≥ 5, rotunjim în sus.",
+   "🎯"
+  ],
+  [
+   "Rotunjește 5967 la sute.",
+   "6000",
+   [
+    "5900",
+    "5970",
+    "6100"
+   ],
+   "Ne uităm la cifra din dreapta: 6 ≥ 5, rotunjim în sus.",
+   "🎯"
+  ],
+  [
+   "Rotunjește 7824 la mii.",
+   "8000",
+   [
+    "7000",
+    "7820",
+    "7800"
+   ],
+   "Ne uităm la cifra din dreapta: 8 ≥ 5, rotunjim în sus.",
+   "🎯"
+  ],
+  [
+   "Rotunjim 7270 la zeci. La ce cifră ne uităm?",
+   "cifra unităților",
+   [
+    "cifra zecilor",
+    "cifra sutelor",
+    "cifra miilor"
+   ],
+   "Ne uităm la cifra din dreapta locului la care rotunjim.",
+   "👀"
+  ],
+  [
+   "Rotunjește 248 la zeci.",
+   "250",
+   [
+    "240",
+    "200",
+    "260"
+   ],
+   "Ne uităm la cifra din dreapta: 8 ≥ 5, rotunjim în sus.",
+   "🎯"
+  ],
+  [
+   "Rotunjește 802 la sute.",
+   "800",
+   [
+    "900",
+    "1000",
+    "700"
+   ],
+   "Ne uităm la cifra din dreapta: 0 < 5, rotunjim în jos.",
+   "🎯"
+  ],
+  [
+   "Rotunjește 1025 la zeci.",
+   "1030",
+   [
+    "1020",
+    "1000",
+    "1040"
+   ],
+   "Ne uităm la cifra din dreapta: 5 ≥ 5, rotunjim în sus.",
+   "🎯"
+  ],
+  [
+   "Rotunjește 1289 la sute.",
+   "1300",
+   [
+    "1200",
+    "1290",
+    "1000"
+   ],
+   "Ne uităm la cifra din dreapta: 8 ≥ 5, rotunjim în sus.",
+   "🎯"
+  ],
+  [
+   "Rotunjește 7112 la mii.",
+   "7000",
+   [
+    "8000",
+    "7100",
+    "7110"
+   ],
+   "Ne uităm la cifra din dreapta: 1 < 5, rotunjim în jos.",
+   "🎯"
+  ],
+  [
+   "Rotunjim 4761 la sute. La ce cifră ne uităm?",
+   "cifra zecilor",
+   [
+    "cifra unităților",
+    "cifra sutelor",
+    "cifra miilor"
+   ],
+   "Ne uităm la cifra din dreapta locului la care rotunjim.",
+   "👀"
+  ],
+  [
+   "Rotunjește 275 la zeci.",
+   "280",
+   [
+    "270",
+    "300",
+    "290"
+   ],
+   "Ne uităm la cifra din dreapta: 5 ≥ 5, rotunjim în sus.",
+   "🎯"
+  ],
+  [
+   "Rotunjește 982 la sute.",
+   "1000",
+   [
+    "900",
+    "980",
+    "1100"
+   ],
+   "Ne uităm la cifra din dreapta: 8 ≥ 5, rotunjim în sus.",
+   "🎯"
+  ],
+  [
+   "Rotunjește 8919 la zeci.",
+   "8920",
+   [
+    "8910",
+    "9000",
+    "8900"
+   ],
+   "Ne uităm la cifra din dreapta: 9 ≥ 5, rotunjim în sus.",
+   "🎯"
+  ],
+  [
+   "Rotunjește 2656 la sute.",
+   "2700",
+   [
+    "2600",
+    "3000",
+    "2660"
+   ],
+   "Ne uităm la cifra din dreapta: 5 ≥ 5, rotunjim în sus.",
+   "🎯"
+  ],
+  [
+   "Rotunjește 8152 la mii.",
+   "8000",
+   [
+    "9000",
+    "8150",
+    "8200"
+   ],
+   "Ne uităm la cifra din dreapta: 1 < 5, rotunjim în jos.",
+   "🎯"
+  ],
+  [
+   "Rotunjim 7085 la zeci. La ce cifră ne uităm?",
+   "cifra unităților",
+   [
+    "cifra zecilor",
+    "cifra sutelor",
+    "cifra miilor"
+   ],
+   "Ne uităm la cifra din dreapta locului la care rotunjim.",
+   "👀"
+  ],
+  [
+   "Rotunjește 668 la sute.",
+   "700",
+   [
+    "600",
+    "1000",
+    "670"
+   ],
+   "Ne uităm la cifra din dreapta: 6 ≥ 5, rotunjim în sus.",
+   "🎯"
+  ],
+  [
+   "Rotunjește 6951 la zeci.",
+   "6950",
+   [
+    "6960",
+    "7000",
+    "6940"
+   ],
+   "Ne uităm la cifra din dreapta: 1 < 5, rotunjim în jos.",
+   "🎯"
+  ],
+  [
+   "Rotunjește 5872 la sute.",
+   "5900",
+   [
+    "5800",
+    "5870",
+    "6000"
+   ],
+   "Ne uităm la cifra din dreapta: 7 ≥ 5, rotunjim în sus.",
+   "🎯"
+  ],
+  [
+   "Rotunjește 6436 la mii.",
+   "6000",
+   [
+    "7000",
+    "6400",
+    "6440"
+   ],
+   "Ne uităm la cifra din dreapta: 4 < 5, rotunjim în jos.",
+   "🎯"
+  ],
+  [
+   "Rotunjim 1683 la mii. La ce cifră ne uităm?",
+   "cifra sutelor",
+   [
+    "cifra unităților",
+    "cifra zecilor",
+    "cifra miilor"
+   ],
+   "Ne uităm la cifra din dreapta locului la care rotunjim.",
+   "👀"
+  ],
+  [
+   "Rotunjește 413 la zeci.",
+   "410",
+   [
+    "420",
+    "400",
+    "411"
+   ],
+   "Ne uităm la cifra din dreapta: 3 < 5, rotunjim în jos.",
+   "🎯"
+  ],
+  [
+   "Rotunjește 204 la sute.",
+   "200",
+   [
+    "300",
+    "100",
+    "201"
+   ],
+   "Ne uităm la cifra din dreapta: 0 < 5, rotunjim în jos.",
+   "🎯"
+  ],
+  [
+   "Rotunjește 9514 la zeci.",
+   "9510",
+   [
+    "9520",
+    "9500",
+    "10000"
+   ],
+   "Ne uităm la cifra din dreapta: 4 < 5, rotunjim în jos.",
+   "🎯"
+  ],
+  [
+   "Rotunjește 1038 la sute.",
+   "1000",
+   [
+    "1100",
+    "1040",
+    "900"
+   ],
+   "Ne uităm la cifra din dreapta: 3 < 5, rotunjim în jos.",
+   "🎯"
+  ],
+  [
+   "Rotunjește 6446 la mii.",
+   "6000",
+   [
+    "7000",
+    "6450",
+    "6400"
+   ],
+   "Ne uităm la cifra din dreapta: 4 < 5, rotunjim în jos.",
+   "🎯"
+  ],
+  [
+   "Rotunjim 7301 la sute. La ce cifră ne uităm?",
+   "cifra zecilor",
+   [
+    "cifra unităților",
+    "cifra sutelor",
+    "cifra miilor"
+   ],
+   "Ne uităm la cifra din dreapta locului la care rotunjim.",
+   "👀"
+  ],
+  [
+   "Rotunjește 782 la zeci.",
+   "780",
+   [
+    "790",
+    "800",
+    "1000"
+   ],
+   "Ne uităm la cifra din dreapta: 2 < 5, rotunjim în jos.",
+   "🎯"
+  ],
+  [
+   "Rotunjește 957 la sute.",
+   "1000",
+   [
+    "900",
+    "960",
+    "1100"
+   ],
+   "Ne uităm la cifra din dreapta: 5 ≥ 5, rotunjim în sus.",
+   "🎯"
+  ],
+  [
+   "Rotunjește 5037 la zeci.",
+   "5040",
+   [
+    "5030",
+    "5000",
+    "5050"
+   ],
+   "Ne uităm la cifra din dreapta: 7 ≥ 5, rotunjim în sus.",
+   "🎯"
+  ],
+  [
+   "Rotunjește 2435 la sute.",
+   "2400",
+   [
+    "2500",
+    "2440",
+    "2000"
+   ],
+   "Ne uităm la cifra din dreapta: 3 < 5, rotunjim în jos.",
+   "🎯"
+  ],
+  [
+   "Rotunjește 2185 la mii.",
+   "2000",
+   [
+    "3000",
+    "2200",
+    "2190"
+   ],
+   "Ne uităm la cifra din dreapta: 1 < 5, rotunjim în jos.",
+   "🎯"
+  ],
+  [
+   "Rotunjim 4429 la mii. La ce cifră ne uităm?",
+   "cifra sutelor",
+   [
+    "cifra unităților",
+    "cifra zecilor",
+    "cifra miilor"
+   ],
+   "Ne uităm la cifra din dreapta locului la care rotunjim.",
+   "👀"
+  ],
+  [
+   "Rotunjește 282 la zeci.",
+   "280",
+   [
+    "290",
+    "300",
+    "270"
+   ],
+   "Ne uităm la cifra din dreapta: 2 < 5, rotunjim în jos.",
+   "🎯"
+  ],
+  [
+   "Rotunjește 116 la sute.",
+   "100",
+   [
+    "200",
+    "120",
+    "101"
+   ],
+   "Ne uităm la cifra din dreapta: 1 < 5, rotunjim în jos.",
+   "🎯"
+  ],
+  [
+   "Rotunjește 2052 la zeci.",
+   "2050",
+   [
+    "2060",
+    "2100",
+    "2000"
+   ],
+   "Ne uităm la cifra din dreapta: 2 < 5, rotunjim în jos.",
+   "🎯"
+  ],
+  [
+   "Rotunjește 7739 la sute.",
+   "7700",
+   [
+    "7800",
+    "7740",
+    "8000"
+   ],
+   "Ne uităm la cifra din dreapta: 3 < 5, rotunjim în jos.",
+   "🎯"
+  ]
+ ],
+ "normal": [
+  [
+   "Rotunjește 3482 la zeci, la sute și la mii.",
+   "3480, 3500, 3000",
+   [
+    "3490, 3500, 4000",
+    "3480, 3400, 3000",
+    "3480, 3500, 4000"
+   ],
+   "Zeci: 2 < 5; sute: 8 ≥ 5; mii: 4 < 5.",
+   "🎯"
+  ],
+  [
+   "Rotunjește 4500 la mii.",
+   "5000",
+   [
+    "4000",
+    "4500",
+    "4600"
+   ],
+   "La 5 rotunjim mereu în sus.",
+   "🎯"
+  ],
+  [
+   "Rotunjește 7650 la sute.",
+   "7700",
+   [
+    "7600",
+    "8000",
+    "7650"
+   ],
+   "Zecile: 5, urcăm.",
+   "🎯"
+  ],
+  [
+   "Rotunjește 1499 la mii.",
+   "1000",
+   [
+    "2000",
+    "1500",
+    "1400"
+   ],
+   "Sutele: 4 < 5, coborâm.",
+   "🎯"
+  ],
+  [
+   "Rotunjește 5877 la zeci.",
+   "5880",
+   [
+    "5870",
+    "5900",
+    "6000"
+   ],
+   "Ne uităm la cifra din dreapta: 7 ≥ 5, rotunjim în sus.",
+   "🎯"
+  ],
+  [
+   "Rotunjește 6398 la sute.",
+   "6400",
+   [
+    "6300",
+    "6000",
+    "6500"
+   ],
+   "Ne uităm la cifra din dreapta: 9 ≥ 5, rotunjim în sus.",
+   "🎯"
+  ],
+  [
+   "Rotunjește 7122 la mii.",
+   "7000",
+   [
+    "8000",
+    "7100",
+    "7120"
+   ],
+   "Ne uităm la cifra din dreapta: 1 < 5, rotunjim în jos.",
+   "🎯"
+  ],
+  [
+   "Rotunjește 3054 la sute.",
+   "3100",
+   [
+    "3000",
+    "3050",
+    "3200"
+   ],
+   "Ne uităm la cifra din dreapta: 5 ≥ 5, rotunjim în sus.",
+   "🎯"
+  ],
+  [
+   "Rotunjește 2572 la mii.",
+   "3000",
+   [
+    "2000",
+    "2600",
+    "2570"
+   ],
+   "Ne uităm la cifra din dreapta: 5 ≥ 5, rotunjim în sus.",
+   "🎯"
+  ],
+  [
+   "Un oraș are 8612 copii. Cam câți, rotunjit la sute?",
+   "8600",
+   [
+    "8700",
+    "9000",
+    "8610"
+   ],
+   "Ne uităm la cifra din dreapta: 1 < 5, rotunjim în jos.",
+   "🎯"
+  ],
+  [
+   "8065 rotunjit la mii este…",
+   "8000",
+   [
+    "8070",
+    "9000",
+    "7000"
+   ],
+   "Ne uităm la cifra din dreapta locului mii.",
+   "🎯"
+  ],
+  [
+   "Rotunjește 8873 la zeci.",
+   "8870",
+   [
+    "8880",
+    "8900",
+    "9000"
+   ],
+   "Ne uităm la cifra din dreapta: 3 < 5, rotunjim în jos.",
+   "🎯"
+  ],
+  [
+   "Rotunjește 1121 la sute.",
+   "1100",
+   [
+    "1200",
+    "1120",
+    "1000"
+   ],
+   "Ne uităm la cifra din dreapta: 2 < 5, rotunjim în jos.",
+   "🎯"
+  ],
+  [
+   "Rotunjește 7693 la mii.",
+   "8000",
+   [
+    "7000",
+    "7690",
+    "7700"
+   ],
+   "Ne uităm la cifra din dreapta: 6 ≥ 5, rotunjim în sus.",
+   "🎯"
+  ],
+  [
+   "Rotunjește 8755 la sute.",
+   "8800",
+   [
+    "8700",
+    "8760",
+    "9000"
+   ],
+   "Ne uităm la cifra din dreapta: 5 ≥ 5, rotunjim în sus.",
+   "🎯"
+  ],
+  [
+   "Rotunjește 6516 la mii.",
+   "7000",
+   [
+    "6000",
+    "6500",
+    "6520"
+   ],
+   "Ne uităm la cifra din dreapta: 5 ≥ 5, rotunjim în sus.",
+   "🎯"
+  ],
+  [
+   "La un concert au venit 7275 de oameni. Cam câți, rotunjit la sute?",
+   "7300",
+   [
+    "7200",
+    "7280",
+    "7000"
+   ],
+   "Ne uităm la cifra din dreapta: 7 ≥ 5, rotunjim în sus.",
+   "🎯"
+  ],
+  [
+   "3654 rotunjit la zeci este…",
+   "3650",
+   [
+    "4000",
+    "3660",
+    "3640"
+   ],
+   "Ne uităm la cifra din dreapta locului zeci.",
+   "🎯"
+  ],
+  [
+   "Rotunjește 6802 la zeci.",
+   "6800",
+   [
+    "6810",
+    "7000",
+    "6790"
+   ],
+   "Ne uităm la cifra din dreapta: 2 < 5, rotunjim în jos.",
+   "🎯"
+  ],
+  [
+   "Rotunjește 4865 la sute.",
+   "4900",
+   [
+    "4800",
+    "5000",
+    "4870"
+   ],
+   "Ne uităm la cifra din dreapta: 6 ≥ 5, rotunjim în sus.",
+   "🎯"
+  ],
+  [
+   "Rotunjește 6115 la mii.",
+   "6000",
+   [
+    "7000",
+    "6120",
+    "6100"
+   ],
+   "Ne uităm la cifra din dreapta: 1 < 5, rotunjim în jos.",
+   "🎯"
+  ],
+  [
+   "Rotunjește 7750 la sute.",
+   "7800",
+   [
+    "7700",
+    "8000",
+    "7750"
+   ],
+   "Ne uităm la cifra din dreapta: 5 ≥ 5, rotunjim în sus.",
+   "🎯"
+  ],
+  [
+   "Rotunjește 1533 la mii.",
+   "2000",
+   [
+    "1000",
+    "1500",
+    "1530"
+   ],
+   "Ne uităm la cifra din dreapta: 5 ≥ 5, rotunjim în sus.",
+   "🎯"
+  ],
+  [
+   "O bicicletă costă 7319 lei. Cam cât, rotunjit la mii?",
+   "7000",
+   [
+    "8000",
+    "7320",
+    "7300"
+   ],
+   "Ne uităm la cifra din dreapta: 3 < 5, rotunjim în jos.",
+   "🎯"
+  ],
+  [
+   "1459 rotunjit la mii este…",
+   "1000",
+   [
+    "1460",
+    "2000",
+    "0"
+   ],
+   "Ne uităm la cifra din dreapta locului mii.",
+   "🎯"
+  ],
+  [
+   "Rotunjește 3736 la sute.",
+   "3700",
+   [
+    "3800",
+    "4000",
+    "3740"
+   ],
+   "Ne uităm la cifra din dreapta: 3 < 5, rotunjim în jos.",
+   "🎯"
+  ],
+  [
+   "Rotunjește 9369 la mii.",
+   "9000",
+   [
+    "10000",
+    "9400",
+    "9370"
+   ],
+   "Ne uităm la cifra din dreapta: 3 < 5, rotunjim în jos.",
+   "🎯"
+  ],
+  [
+   "Rotunjește 6250 la sute.",
+   "6300",
+   [
+    "6200",
+    "6000",
+    "6250"
+   ],
+   "Ne uităm la cifra din dreapta: 5 ≥ 5, rotunjim în sus.",
+   "🎯"
+  ],
+  [
+   "Rotunjește 8523 la mii.",
+   "9000",
+   [
+    "8000",
+    "8500",
+    "8520"
+   ],
+   "Ne uităm la cifra din dreapta: 5 ≥ 5, rotunjim în sus.",
+   "🎯"
+  ],
+  [
+   "La un concert au venit 8161 de oameni. Cam câți, rotunjit la mii?",
+   "8000",
+   [
+    "9000",
+    "8200",
+    "8160"
+   ],
+   "Ne uităm la cifra din dreapta: 1 < 5, rotunjim în jos.",
+   "🎯"
+  ],
+  [
+   "7348 rotunjit la sute este…",
+   "7300",
+   [
+    "7000",
+    "7400",
+    "7200"
+   ],
+   "Ne uităm la cifra din dreapta locului sute.",
+   "🎯"
+  ],
+  [
+   "Rotunjește 2109 la zeci.",
+   "2110",
+   [
+    "2100",
+    "2000",
+    "2120"
+   ],
+   "Ne uităm la cifra din dreapta: 9 ≥ 5, rotunjim în sus.",
+   "🎯"
+  ],
+  [
+   "Rotunjește 4944 la sute.",
+   "4900",
+   [
+    "5000",
+    "4940",
+    "4800"
+   ],
+   "Ne uităm la cifra din dreapta: 4 < 5, rotunjim în jos.",
+   "🎯"
+  ],
+  [
+   "Rotunjește 8685 la mii.",
+   "9000",
+   [
+    "8000",
+    "8700",
+    "8690"
+   ],
+   "Ne uităm la cifra din dreapta: 6 ≥ 5, rotunjim în sus.",
+   "🎯"
+  ],
+  [
+   "Rotunjește 8758 la sute.",
+   "8800",
+   [
+    "8700",
+    "9000",
+    "8760"
+   ],
+   "Ne uităm la cifra din dreapta: 5 ≥ 5, rotunjim în sus.",
+   "🎯"
+  ],
+  [
+   "Rotunjește 8509 la mii.",
+   "9000",
+   [
+    "8000",
+    "8510",
+    "8500"
+   ],
+   "Ne uităm la cifra din dreapta: 5 ≥ 5, rotunjim în sus.",
+   "🎯"
+  ],
+  [
+   "O bicicletă costă 8969 de lei. Cam cât, rotunjit la zeci?",
+   "8970",
+   [
+    "8960",
+    "9000",
+    "8980"
+   ],
+   "Ne uităm la cifra din dreapta: 9 ≥ 5, rotunjim în sus.",
+   "🎯"
+  ],
+  [
+   "2175 rotunjit la zeci este…",
+   "2180",
+   [
+    "2200",
+    "2190",
+    "2170"
+   ],
+   "Ne uităm la cifra din dreapta locului zeci.",
+   "🎯"
+  ],
+  [
+   "Rotunjește 5277 la zeci.",
+   "5280",
+   [
+    "5270",
+    "5000",
+    "5300"
+   ],
+   "Ne uităm la cifra din dreapta: 7 ≥ 5, rotunjim în sus.",
+   "🎯"
+  ],
+  [
+   "Rotunjește 8947 la sute.",
+   "8900",
+   [
+    "9000",
+    "8950",
+    "8800"
+   ],
+   "Ne uităm la cifra din dreapta: 4 < 5, rotunjim în jos.",
+   "🎯"
+  ],
+  [
+   "Rotunjește 7237 la mii.",
+   "7000",
+   [
+    "8000",
+    "7200",
+    "7240"
+   ],
+   "Ne uităm la cifra din dreapta: 2 < 5, rotunjim în jos.",
+   "🎯"
+  ],
+  [
+   "Rotunjește 2351 la sute.",
+   "2400",
+   [
+    "2300",
+    "2350",
+    "2000"
+   ],
+   "Ne uităm la cifra din dreapta: 5 ≥ 5, rotunjim în sus.",
+   "🎯"
+  ],
+  [
+   "Rotunjește 2598 la mii.",
+   "3000",
+   [
+    "2000",
+    "2600",
+    "4000"
+   ],
+   "Ne uităm la cifra din dreapta: 5 ≥ 5, rotunjim în sus.",
+   "🎯"
+  ],
+  [
+   "La un concert au venit 8601 oameni. Cam câți, rotunjit la mii?",
+   "9000",
+   [
+    "8000",
+    "8600",
+    "10000"
+   ],
+   "Ne uităm la cifra din dreapta: 6 ≥ 5, rotunjim în sus.",
+   "🎯"
+  ],
+  [
+   "1151 rotunjit la zeci este…",
+   "1150",
+   [
+    "1200",
+    "1160",
+    "1140"
+   ],
+   "Ne uităm la cifra din dreapta locului zeci.",
+   "🎯"
+  ],
+  [
+   "Rotunjește 1333 la zeci.",
+   "1330",
+   [
+    "1340",
+    "1300",
+    "1000"
+   ],
+   "Ne uităm la cifra din dreapta: 3 < 5, rotunjim în jos.",
+   "🎯"
+  ],
+  [
+   "Rotunjește 4619 la sute.",
+   "4600",
+   [
+    "4700",
+    "5000",
+    "4620"
+   ],
+   "Ne uităm la cifra din dreapta: 1 < 5, rotunjim în jos.",
+   "🎯"
+  ],
+  [
+   "Rotunjește 5257 la mii.",
+   "5000",
+   [
+    "6000",
+    "5300",
+    "5260"
+   ],
+   "Ne uităm la cifra din dreapta: 2 < 5, rotunjim în jos.",
+   "🎯"
+  ],
+  [
+   "Rotunjește 6757 la sute.",
+   "6800",
+   [
+    "6700",
+    "7000",
+    "6760"
+   ],
+   "Ne uităm la cifra din dreapta: 5 ≥ 5, rotunjim în sus.",
+   "🎯"
+  ],
+  [
+   "Rotunjește 5572 la mii.",
+   "6000",
+   [
+    "5000",
+    "5570",
+    "5600"
+   ],
+   "Ne uităm la cifra din dreapta: 5 ≥ 5, rotunjim în sus.",
+   "🎯"
+  ],
+  [
+   "Un oraș are 5398 de copii. Cam câți, rotunjit la zeci?",
+   "5400",
+   [
+    "5390",
+    "5000",
+    "5410"
+   ],
+   "Ne uităm la cifra din dreapta: 8 ≥ 5, rotunjim în sus.",
+   "🎯"
+  ],
+  [
+   "5511 rotunjit la mii este…",
+   "6000",
+   [
+    "5510",
+    "7000",
+    "5000"
+   ],
+   "Ne uităm la cifra din dreapta locului mii.",
+   "🎯"
+  ],
+  [
+   "Rotunjește 2647 la zeci.",
+   "2650",
+   [
+    "2640",
+    "2600",
+    "3000"
+   ],
+   "Ne uităm la cifra din dreapta: 7 ≥ 5, rotunjim în sus.",
+   "🎯"
+  ],
+  [
+   "Rotunjește 4918 la sute.",
+   "4900",
+   [
+    "5000",
+    "4920",
+    "4800"
+   ],
+   "Ne uităm la cifra din dreapta: 1 < 5, rotunjim în jos.",
+   "🎯"
+  ],
+  [
+   "Rotunjește 4771 la mii.",
+   "5000",
+   [
+    "4000",
+    "4800",
+    "4770"
+   ],
+   "Ne uităm la cifra din dreapta: 7 ≥ 5, rotunjim în sus.",
+   "🎯"
+  ],
+  [
+   "Rotunjește 4156 la sute.",
+   "4200",
+   [
+    "4100",
+    "4160",
+    "4000"
+   ],
+   "Ne uităm la cifra din dreapta: 5 ≥ 5, rotunjim în sus.",
+   "🎯"
+  ]
+ ],
+ "greu": [
+  [
+   "Rotunjește 2996 la zeci.",
+   "3000",
+   [
+    "2990",
+    "2900",
+    "2000"
+   ],
+   "9 zeci + 1 zece = o sută; toate cifrele de 9 devin 0.",
+   "🎯"
+  ],
+  [
+   "Rotunjește 3995 la zeci.",
+   "4000",
+   [
+    "3990",
+    "3900",
+    "3000"
+   ],
+   "5 → urcăm; 99 de zeci + 1 = 400 de zeci.",
+   "🎯"
+  ],
+  [
+   "Rotunjește 9600 la mii.",
+   "10 000",
+   [
+    "9000",
+    "9700",
+    "1000"
+   ],
+   "Sutele: 6 ≥ 5, urcăm la 10 000.",
+   "🎯"
+  ],
+  [
+   "Cam cât face 5890 + 2104?",
+   "8000",
+   [
+    "7000",
+    "9000",
+    "6000"
+   ],
+   "5890 ≈ 6000, 2104 ≈ 2000.",
+   "🔮"
+  ],
+  [
+   "Cam cât face 3010 + 1980?",
+   "5000",
+   [
+    "4000",
+    "6000",
+    "3000"
+   ],
+   "3000 + 2000 = 5000.",
+   "🔮"
+  ],
+  [
+   "2980 + 4030 = ? Care rezultat e sigur greșit?",
+   "9010",
+   [
+    "7010",
+    "7000",
+    "7020"
+   ],
+   "Estimăm: 3000 + 4000 = 7000; 9010 e prea departe.",
+   "🔮"
+  ],
+  [
+   "Ana rotunjește 4449 la mii și obține 5000. Este corect?",
+   "nu",
+   [
+    "da"
+   ],
+   "Sutele: 4 < 5, deci 4000.",
+   "🤔"
+  ],
+  [
+   "Ion rotunjește 4550 la mii și obține 5000. Este corect?",
+   "da",
+   [
+    "nu"
+   ],
+   "Sutele: 5 → urcăm la 5000.",
+   "🤔"
+  ],
+  [
+   "Un număr rotunjit la sute este 600. Care poate fi numărul?",
+   "589",
+   [
+    "549",
+    "651",
+    "690"
+   ],
+   "Între 550 și 649.",
+   "🔍"
+  ],
+  [
+   "Rotunjește 8996 la zeci.",
+   "9000",
+   [
+    "8990",
+    "9010",
+    "9001"
+   ],
+   "Ne uităm la cifra din dreapta: 6 ≥ 5, rotunjim în sus.",
+   "🎯"
+  ],
+  [
+   "Rotunjește 2968 la sute.",
+   "3000",
+   [
+    "2900",
+    "2970",
+    "3100"
+   ],
+   "Ne uităm la cifra din dreapta: 6 ≥ 5, rotunjim în sus.",
+   "🎯"
+  ],
+  [
+   "Rotunjește 9532 la mii.",
+   "10 000",
+   [
+    "9000",
+    "9900",
+    "1000"
+   ],
+   "Sutele: ≥ 5, urcăm la 10 000.",
+   "🎯"
+  ],
+  [
+   "Cam cât face 3889 + 3900? (rotunjim la mii)",
+   "8000",
+   [
+    "9000",
+    "7000",
+    "10000"
+   ],
+   "3889 ≈ 4000, 3900 ≈ 4000.",
+   "🔮"
+  ],
+  [
+   "Cam cât face 6703 − 3435? (rotunjim la mii)",
+   "4000",
+   [
+    "5000",
+    "3000",
+    "10000"
+   ],
+   "6703 ≈ 7000, 3435 ≈ 3000.",
+   "🔮"
+  ],
+  [
+   "Care este cel mai mic număr care, rotunjit la zeci, dă 250?",
+   "245",
+   [
+    "240",
+    "246",
+    "254"
+   ],
+   "De la 5 urcăm: cel mai mic este cu 5 mai mic.",
+   "🔍"
+  ],
+  [
+   "Care este cel mai mare număr care, rotunjit la zeci, dă 580?",
+   "584",
+   [
+    "585",
+    "589",
+    "583"
+   ],
+   "Cu 5 am urca la zecea următoare.",
+   "🔍"
+  ],
+  [
+   "Care număr, rotunjit la sute, dă 7800?",
+   "7802",
+   [
+    "7715",
+    "7688",
+    "7916"
+   ],
+   "Numerele de la 7750 la 7849 se rotunjesc la 7800.",
+   "🔍"
+  ],
+  [
+   "Care număr, rotunjit la mii, dă 9000?",
+   "8761",
+   [
+    "8278",
+    "9738",
+    "7800"
+   ],
+   "Numerele de la 8500 la 9499 se rotunjesc la 9000.",
+   "🔍"
+  ],
+  [
+   "Rotunjește 2998 la zeci.",
+   "3000",
+   [
+    "2990",
+    "3010",
+    "3001"
+   ],
+   "Ne uităm la cifra din dreapta: 8 ≥ 5, rotunjim în sus.",
+   "🎯"
+  ],
+  [
+   "Rotunjește 8997 la sute.",
+   "9000",
+   [
+    "8900",
+    "9100",
+    "9001"
+   ],
+   "Ne uităm la cifra din dreapta: 9 ≥ 5, rotunjim în sus.",
+   "🎯"
+  ],
+  [
+   "Rotunjește 9990 la mii.",
+   "10 000",
+   [
+    "9000",
+    "9900",
+    "1000"
+   ],
+   "Sutele: ≥ 5, urcăm la 10 000.",
+   "🎯"
+  ],
+  [
+   "Cam cât face 2059 + 4063? (rotunjim la mii)",
+   "6000",
+   [
+    "7000",
+    "5000",
+    "8000"
+   ],
+   "2059 ≈ 2000, 4063 ≈ 4000.",
+   "🔮"
+  ],
+  [
+   "Cam cât face 5106 − 3245? (rotunjim la mii)",
+   "2000",
+   [
+    "3000",
+    "1000",
+    "8000"
+   ],
+   "5106 ≈ 5000, 3245 ≈ 3000.",
+   "🔮"
+  ],
+  [
+   "Care este cel mai mic număr care, rotunjit la zeci, dă 150?",
+   "145",
+   [
+    "140",
+    "146",
+    "154"
+   ],
+   "De la 5 urcăm: cel mai mic este cu 5 mai mic.",
+   "🔍"
+  ],
+  [
+   "Care este cel mai mare număr care, rotunjit la zeci, dă 370?",
+   "374",
+   [
+    "375",
+    "379",
+    "373"
+   ],
+   "Cu 5 am urca la zecea următoare.",
+   "🔍"
+  ],
+  [
+   "Care număr, rotunjit la sute, dă 7600?",
+   "7563",
+   [
+    "7522",
+    "7490",
+    "7662"
+   ],
+   "Numerele de la 7550 la 7649 se rotunjesc la 7600.",
+   "🔍"
+  ],
+  [
+   "Care număr, rotunjit la mii, dă 6000?",
+   "6352",
+   [
+    "7302",
+    "6792",
+    "5220"
+   ],
+   "Numerele de la 5500 la 6499 se rotunjesc la 6000.",
+   "🔍"
+  ],
+  [
+   "Rotunjește 6998 la zeci.",
+   "7000",
+   [
+    "6990",
+    "7010",
+    "7001"
+   ],
+   "Ne uităm la cifra din dreapta: 8 ≥ 5, rotunjim în sus.",
+   "🎯"
+  ],
+  [
+   "Rotunjește 4974 la sute.",
+   "5000",
+   [
+    "4900",
+    "4970",
+    "5100"
+   ],
+   "Ne uităm la cifra din dreapta: 7 ≥ 5, rotunjim în sus.",
+   "🎯"
+  ],
+  [
+   "Rotunjește 9828 la mii.",
+   "10 000",
+   [
+    "9000",
+    "9900",
+    "1000"
+   ],
+   "Sutele: ≥ 5, urcăm la 10 000.",
+   "🎯"
+  ],
+  [
+   "Cam cât face 2962 + 1306? (rotunjim la mii)",
+   "4000",
+   [
+    "5000",
+    "3000",
+    "6000"
+   ],
+   "2962 ≈ 3000, 1306 ≈ 1000.",
+   "🔮"
+  ],
+  [
+   "Cam cât face 7790 − 2442? (rotunjim la mii)",
+   "6000",
+   [
+    "7000",
+    "5000",
+    "10000"
+   ],
+   "7790 ≈ 8000, 2442 ≈ 2000.",
+   "🔮"
+  ],
+  [
+   "Care este cel mai mic număr care, rotunjit la zeci, dă 470?",
+   "465",
+   [
+    "460",
+    "466",
+    "474"
+   ],
+   "De la 5 urcăm: cel mai mic este cu 5 mai mic.",
+   "🔍"
+  ],
+  [
+   "Care este cel mai mare număr care, rotunjit la zeci, dă 570?",
+   "574",
+   [
+    "575",
+    "579",
+    "573"
+   ],
+   "Cu 5 am urca la zecea următoare.",
+   "🔍"
+  ],
+  [
+   "Care număr, rotunjit la sute, dă 6000?",
+   "6032",
+   [
+    "6088",
+    "5874",
+    "5931"
+   ],
+   "Numerele de la 5950 la 6049 se rotunjesc la 6000.",
+   "🔍"
+  ],
+  [
+   "Care număr, rotunjit la mii, dă 8000?",
+   "7816",
+   [
+    "6800",
+    "8679",
+    "9007"
+   ],
+   "Numerele de la 7500 la 8499 se rotunjesc la 8000.",
+   "🔍"
+  ],
+  [
+   "Rotunjește 1999 la zeci.",
+   "2000",
+   [
+    "1990",
+    "2010",
+    "2001"
+   ],
+   "Ne uităm la cifra din dreapta: 9 ≥ 5, rotunjim în sus.",
+   "🎯"
+  ],
+  [
+   "Rotunjește 7975 la sute.",
+   "8000",
+   [
+    "7900",
+    "7980",
+    "8100"
+   ],
+   "Ne uităm la cifra din dreapta: 7 ≥ 5, rotunjim în sus.",
+   "🎯"
+  ],
+  [
+   "Rotunjește 9517 la mii.",
+   "10 000",
+   [
+    "9000",
+    "9900",
+    "1000"
+   ],
+   "Sutele: ≥ 5, urcăm la 10 000.",
+   "🎯"
+  ],
+  [
+   "Cam cât face 2118 + 2118? (rotunjim la mii)",
+   "4000",
+   [
+    "5000",
+    "3000",
+    "6000"
+   ],
+   "2118 ≈ 2000, 2118 ≈ 2000.",
+   "🔮"
+  ],
+  [
+   "Cam cât face 4703 − 1327? (rotunjim la mii)",
+   "4000",
+   [
+    "5000",
+    "3000",
+    "6000"
+   ],
+   "4703 ≈ 5000, 1327 ≈ 1000.",
+   "🔮"
+  ],
+  [
+   "Care este cel mai mic număr care, rotunjit la zeci, dă 640?",
+   "635",
+   [
+    "630",
+    "636",
+    "644"
+   ],
+   "De la 5 urcăm: cel mai mic este cu 5 mai mic.",
+   "🔍"
+  ],
+  [
+   "Care este cel mai mare număr care, rotunjit la zeci, dă 150?",
+   "154",
+   [
+    "155",
+    "159",
+    "153"
+   ],
+   "Cu 5 am urca la zecea următoare.",
+   "🔍"
+  ],
+  [
+   "Care număr, rotunjit la sute, dă 4100?",
+   "4131",
+   [
+    "4226",
+    "4179",
+    "4045"
+   ],
+   "Numerele de la 4050 la 4149 se rotunjesc la 4100.",
+   "🔍"
+  ],
+  [
+   "Care număr, rotunjit la mii, dă 4000?",
+   "4127",
+   [
+    "5166",
+    "2800",
+    "4618"
+   ],
+   "Numerele de la 3500 la 4499 se rotunjesc la 4000.",
+   "🔍"
+  ],
+  [
+   "Rotunjește 5998 la zeci.",
+   "6000",
+   [
+    "5990",
+    "6010",
+    "6001"
+   ],
+   "Ne uităm la cifra din dreapta: 8 ≥ 5, rotunjim în sus.",
+   "🎯"
+  ],
+  [
+   "Rotunjește 7954 la sute.",
+   "8000",
+   [
+    "7900",
+    "7950",
+    "8100"
+   ],
+   "Ne uităm la cifra din dreapta: 5 ≥ 5, rotunjim în sus.",
+   "🎯"
+  ],
+  [
+   "Rotunjește 9855 la mii.",
+   "10 000",
+   [
+    "9000",
+    "9900",
+    "1000"
+   ],
+   "Sutele: ≥ 5, urcăm la 10 000.",
+   "🎯"
+  ],
+  [
+   "Cam cât face 2127 + 1976? (rotunjim la mii)",
+   "4000",
+   [
+    "5000",
+    "3000",
+    "6000"
+   ],
+   "2127 ≈ 2000, 1976 ≈ 2000.",
+   "🔮"
+  ],
+  [
+   "Cam cât face 5149 − 1908? (rotunjim la mii)",
+   "3000",
+   [
+    "4000",
+    "2000",
+    "7000"
+   ],
+   "5149 ≈ 5000, 1908 ≈ 2000.",
+   "🔮"
+  ],
+  [
+   "Care este cel mai mic număr care, rotunjit la zeci, dă 330?",
+   "325",
+   [
+    "320",
+    "326",
+    "334"
+   ],
+   "De la 5 urcăm: cel mai mic este cu 5 mai mic.",
+   "🔍"
+  ],
+  [
+   "Care este cel mai mare număr care, rotunjit la zeci, dă 970?",
+   "974",
+   [
+    "975",
+    "979",
+    "973"
+   ],
+   "Cu 5 am urca la zecea următoare.",
+   "🔍"
+  ],
+  [
+   "Care număr, rotunjit la sute, dă 4100?",
+   "4142",
+   [
+    "3971",
+    "4175",
+    "4040"
+   ],
+   "Numerele de la 4050 la 4149 se rotunjesc la 4100.",
+   "🔍"
+  ],
+  [
+   "Care număr, rotunjit la mii, dă 7000?",
+   "7485",
+   [
+    "5800",
+    "7502",
+    "8232"
+   ],
+   "Numerele de la 6500 la 7499 se rotunjesc la 7000.",
+   "🔍"
+  ],
+  [
+   "Rotunjește 8999 la zeci.",
+   "9000",
+   [
+    "8990",
+    "9010",
+    "9001"
+   ],
+   "Ne uităm la cifra din dreapta: 9 ≥ 5, rotunjim în sus.",
+   "🎯"
+  ],
+  [
+   "Rotunjește 8989 la sute.",
+   "9000",
+   [
+    "8900",
+    "8990",
+    "9100"
+   ],
+   "Ne uităm la cifra din dreapta: 8 ≥ 5, rotunjim în sus.",
+   "🎯"
+  ]
+ ]
+}

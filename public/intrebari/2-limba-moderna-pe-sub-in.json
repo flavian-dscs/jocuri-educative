@@ -1,0 +1,1845 @@
+{
+ "id": "2-limba-moderna-pe-sub-in",
+ "titlu": "Unde este? Pe, sub, în",
+ "clasa": 2,
+ "materie": "limba-moderna",
+ "usor": [
+  [
+   "Ce înseamnă „on”?",
+   "pe",
+   [
+    "sub",
+    "în",
+    "lângă"
+   ],
+   "On = pe.",
+   "🔝"
+  ],
+  [
+   "Ce înseamnă „under”?",
+   "sub",
+   [
+    "pe",
+    "în",
+    "lângă"
+   ],
+   "Under = sub.",
+   "⬇️"
+  ],
+  [
+   "Ce înseamnă „in”?",
+   "în",
+   [
+    "pe",
+    "sub",
+    "lângă"
+   ],
+   "In = în, înăuntru.",
+   "📦"
+  ],
+  [
+   "Cum se spune „pe” în engleză?",
+   "on",
+   [
+    "in",
+    "under",
+    "at"
+   ],
+   "Pe = on.",
+   "🔝"
+  ],
+  [
+   "Cum se spune „sub” în engleză?",
+   "under",
+   [
+    "on",
+    "in",
+    "up"
+   ],
+   "Sub = under.",
+   "⬇️"
+  ],
+  [
+   "Cum se spune „în” în engleză?",
+   "in",
+   [
+    "on",
+    "under",
+    "to"
+   ],
+   "În = in.",
+   "📦"
+  ],
+  [
+   "Pisica stă pe scaun. The cat is ___ the chair.",
+   "on",
+   [
+    "under",
+    "in",
+    "at"
+   ],
+   "Pe = on.",
+   "🐱"
+  ],
+  [
+   "Pisica e sub pat. The cat is ___ the bed.",
+   "under",
+   [
+    "on",
+    "in",
+    "at"
+   ],
+   "Sub = under.",
+   "🛏️"
+  ],
+  [
+   "Pisica e în cutie. The cat is ___ the box.",
+   "in",
+   [
+    "on",
+    "under",
+    "at"
+   ],
+   "În = in.",
+   "📦"
+  ],
+  [
+   "Cartea e în ghiozdan. The book is ___ the bag.",
+   "in",
+   [
+    "on",
+    "under",
+    "to"
+   ],
+   "În = in.",
+   "🎒"
+  ],
+  [
+   "Mingea e sub scaun. The ball is ___ the chair.",
+   "under",
+   [
+    "on",
+    "in",
+    "up"
+   ],
+   "Sub = under.",
+   "⚽"
+  ],
+  [
+   "Creionul e pe carte. The pencil is ___ the book.",
+   "on",
+   [
+    "in",
+    "under",
+    "at"
+   ],
+   "Pe = on.",
+   "✏️"
+  ],
+  [
+   "Ce înseamnă „Where is the cat?”?",
+   "Unde e pisica?",
+   [
+    "Cine e pisica?",
+    "Ce face pisica?",
+    "A cui e pisica?"
+   ],
+   "Where = unde.",
+   "🐱"
+  ],
+  [
+   "Ce înseamnă „chair”?",
+   "scaun",
+   [
+    "pat",
+    "cutie",
+    "masă"
+   ],
+   "Chair = scaun.",
+   "🪑"
+  ],
+  [
+   "Ce înseamnă „bed”?",
+   "pat",
+   [
+    "scaun",
+    "cutie",
+    "ghiozdan"
+   ],
+   "Bed = pat.",
+   "🛏️"
+  ],
+  [
+   "Ce înseamnă „box”?",
+   "cutie",
+   [
+    "carte",
+    "minge",
+    "scaun"
+   ],
+   "Box = cutie.",
+   "📦"
+  ],
+  [
+   "Ce înseamnă „bag”?",
+   "ghiozdan",
+   [
+    "carte",
+    "cutie",
+    "pat"
+   ],
+   "Bag = ghiozdan, geantă.",
+   "🎒"
+  ],
+  [
+   "Ce înseamnă „book”?",
+   "carte",
+   [
+    "caiet",
+    "minge",
+    "creion"
+   ],
+   "Book = carte.",
+   "📖"
+  ],
+  [
+   "Ce înseamnă „ball”?",
+   "minge",
+   [
+    "cutie",
+    "păpușă",
+    "pat"
+   ],
+   "Ball = minge.",
+   "⚽"
+  ],
+  [
+   "Ce înseamnă „pencil”?",
+   "creion",
+   [
+    "carte",
+    "riglă",
+    "gumă"
+   ],
+   "Pencil = creion.",
+   "✏️"
+  ],
+  [
+   "Ce înseamnă „cat”?",
+   "pisică",
+   [
+    "câine",
+    "șoarece",
+    "pasăre"
+   ],
+   "Cat = pisică.",
+   "🐱"
+  ],
+  [
+   "Cum se spune „pisică” în engleză?",
+   "cat",
+   [
+    "dog",
+    "hat",
+    "bat"
+   ],
+   "Pisică = cat.",
+   "🐱"
+  ],
+  [
+   "Cum se spune „cutie” în engleză?",
+   "box",
+   [
+    "bag",
+    "bed",
+    "ball"
+   ],
+   "Cutie = box.",
+   "📦"
+  ],
+  [
+   "Cum se spune „scaun” în engleză?",
+   "chair",
+   [
+    "bed",
+    "table",
+    "box"
+   ],
+   "Scaun = chair.",
+   "🪑"
+  ],
+  [
+   "Cum se spune „pat” în engleză?",
+   "bed",
+   [
+    "bag",
+    "box",
+    "chair"
+   ],
+   "Pat = bed.",
+   "🛏️"
+  ],
+  [
+   "„It's on the chair” înseamnă…",
+   "E pe scaun.",
+   [
+    "E sub scaun.",
+    "E în scaun.",
+    "E lângă pat."
+   ],
+   "On = pe.",
+   "🪑"
+  ],
+  [
+   "„It's under the bed” înseamnă…",
+   "E sub pat.",
+   [
+    "E pe pat.",
+    "E în pat.",
+    "E sub scaun."
+   ],
+   "Under = sub.",
+   "🛏️"
+  ],
+  [
+   "„It's in the box” înseamnă…",
+   "E în cutie.",
+   [
+    "E pe cutie.",
+    "E sub cutie.",
+    "E în ghiozdan."
+   ],
+   "In = în.",
+   "📦"
+  ],
+  [
+   "On înseamnă „pe”.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "On = pe.",
+   "🔝"
+  ],
+  [
+   "Under înseamnă „în”.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Under = sub; în = in.",
+   "⬇️"
+  ],
+  [
+   "In seamănă cu „în” din română.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "In = în.",
+   "📦"
+  ],
+  [
+   "Pisica e sub masă. Unde e?",
+   "under the table",
+   [
+    "on the table",
+    "in the table",
+    "on the chair"
+   ],
+   "Sub = under; table = masă.",
+   "🐱"
+  ],
+  [
+   "Cartea e pe masă. Unde e?",
+   "on the table",
+   [
+    "under the table",
+    "in the bag",
+    "under the bed"
+   ],
+   "Pe = on.",
+   "📖"
+  ],
+  [
+   "Creionul e în cutie. Unde e?",
+   "in the box",
+   [
+    "on the box",
+    "under the box",
+    "in the bag"
+   ],
+   "În = in.",
+   "✏️"
+  ],
+  [
+   "Mingea e pe pat. Unde e?",
+   "on the bed",
+   [
+    "under the bed",
+    "in the bed",
+    "on the chair"
+   ],
+   "Pe = on.",
+   "⚽"
+  ],
+  [
+   "Ghiozdanul e sub bancă. „The bag is ___ the desk.”",
+   "under",
+   [
+    "on",
+    "in",
+    "at"
+   ],
+   "Sub = under; desk = bancă.",
+   "🎒"
+  ],
+  [
+   "Câinele e în coș. „The dog is ___ the basket.”",
+   "in",
+   [
+    "on",
+    "under",
+    "at"
+   ],
+   "În = in.",
+   "🐶"
+  ],
+  [
+   "Pasărea e pe casă. „The bird is ___ the house.”",
+   "on",
+   [
+    "in",
+    "under",
+    "at"
+   ],
+   "Pe = on.",
+   "🐦"
+  ],
+  [
+   "Ce întrebăm ca să aflăm unde e ceva?",
+   "Where is…?",
+   [
+    "What is…?",
+    "Who is…?",
+    "How is…?"
+   ],
+   "Where = unde.",
+   "❓"
+  ],
+  [
+   "Ce înseamnă „Where”?",
+   "unde",
+   [
+    "cine",
+    "ce",
+    "când"
+   ],
+   "Where is the cat? = unde e pisica?",
+   "❓"
+  ],
+  [
+   "Răspunsul la „Where is the cat?” începe cu…",
+   "It's",
+   [
+    "This is",
+    "He likes",
+    "I have"
+   ],
+   "It's under the bed.",
+   "🐱"
+  ],
+  [
+   "🐱 pe 🪑. Ce spui?",
+   "The cat is on the chair.",
+   [
+    "The cat is under the chair.",
+    "The cat is in the chair.",
+    "The cat is on the bed."
+   ],
+   "Pe scaun = on the chair.",
+   "🐱"
+  ],
+  [
+   "🐱 sub 🛏️. Ce spui?",
+   "The cat is under the bed.",
+   [
+    "The cat is on the bed.",
+    "The cat is in the bed.",
+    "The cat is under the box."
+   ],
+   "Sub pat = under the bed.",
+   "🐱"
+  ],
+  [
+   "🐱 în 📦. Ce spui?",
+   "The cat is in the box.",
+   [
+    "The cat is on the box.",
+    "The cat is under the box.",
+    "The cat is in the bag."
+   ],
+   "În cutie = in the box.",
+   "🐱"
+  ],
+  [
+   "Ce înseamnă „table”?",
+   "masă",
+   [
+    "scaun",
+    "pat",
+    "ușă"
+   ],
+   "Table = masă.",
+   "🪑"
+  ],
+  [
+   "Ce înseamnă „desk”?",
+   "bancă (de școală)",
+   [
+    "tablă",
+    "ușă",
+    "fereastră"
+   ],
+   "Desk = banca din clasă.",
+   "🏫"
+  ],
+  [
+   "Ce înseamnă „pencil case”?",
+   "penar",
+   [
+    "creion",
+    "ghiozdan",
+    "carte"
+   ],
+   "Pencil case = penar.",
+   "✏️"
+  ],
+  [
+   "Ce înseamnă „rubber”?",
+   "gumă (de șters)",
+   [
+    "riglă",
+    "creion",
+    "caiet"
+   ],
+   "Rubber = guma de șters.",
+   "🧽"
+  ],
+  [
+   "„The book is in the bag.” Unde e cartea?",
+   "în ghiozdan",
+   [
+    "pe ghiozdan",
+    "sub ghiozdan",
+    "pe masă"
+   ],
+   "In the bag = în ghiozdan.",
+   "📖"
+  ],
+  [
+   "„The ball is under the chair.” Unde e mingea?",
+   "sub scaun",
+   [
+    "pe scaun",
+    "în cutie",
+    "pe pat"
+   ],
+   "Under the chair = sub scaun.",
+   "⚽"
+  ],
+  [
+   "„The pencil is on the desk.” Unde e creionul?",
+   "pe bancă",
+   [
+    "sub bancă",
+    "în penar",
+    "în ghiozdan"
+   ],
+   "On the desk = pe bancă.",
+   "✏️"
+  ],
+  [
+   "„The cat is in the bag.” Unde e pisica?",
+   "în ghiozdan",
+   [
+    "pe ghiozdan",
+    "sub ghiozdan",
+    "în cutie"
+   ],
+   "In the bag = în ghiozdan.",
+   "🐱"
+  ],
+  [
+   "Care cuvânt înseamnă „sub”?",
+   "under",
+   [
+    "over",
+    "on",
+    "in"
+   ],
+   "Under = sub.",
+   "⬇️"
+  ],
+  [
+   "Care cuvânt înseamnă „pe”?",
+   "on",
+   [
+    "in",
+    "under",
+    "no"
+   ],
+   "On = pe.",
+   "🔝"
+  ],
+  [
+   "„Under the bed” înseamnă sub pat.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Under = sub; bed = pat.",
+   "🛏️"
+  ],
+  [
+   "„On the box” înseamnă în cutie.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "On = pe; în cutie = in the box.",
+   "📦"
+  ],
+  [
+   "Cartea e în penar? Nu, e în ghiozdan: „It's ___ the bag.”",
+   "in",
+   [
+    "on",
+    "under",
+    "at"
+   ],
+   "În = in.",
+   "🎒"
+  ]
+ ],
+ "normal": [
+  [
+   "Where is the cat? Pisica e sub pat.",
+   "It's under the bed.",
+   [
+    "It's on the bed.",
+    "It's in the bed.",
+    "It's under the box."
+   ],
+   "Sub pat = under the bed.",
+   "🐱"
+  ],
+  [
+   "Where is the cat? Pisica e pe scaun.",
+   "It's on the chair.",
+   [
+    "It's under the chair.",
+    "It's in the chair.",
+    "It's on the bed."
+   ],
+   "Pe scaun = on the chair.",
+   "🐱"
+  ],
+  [
+   "Where is the cat? Pisica e în cutie.",
+   "It's in the box.",
+   [
+    "It's on the box.",
+    "It's under the box.",
+    "It's in the bag."
+   ],
+   "În cutie = in the box.",
+   "🐱"
+  ],
+  [
+   "Where is the book? Cartea e în ghiozdan.",
+   "It's in the bag.",
+   [
+    "It's on the bag.",
+    "It's under the bag.",
+    "It's in the box."
+   ],
+   "În ghiozdan = in the bag.",
+   "📖"
+  ],
+  [
+   "Where is the ball? Mingea e sub scaun.",
+   "It's under the chair.",
+   [
+    "It's on the chair.",
+    "It's in the chair.",
+    "It's under the bed."
+   ],
+   "Sub scaun = under the chair.",
+   "⚽"
+  ],
+  [
+   "Where is my pencil? Creionul e în cutie.",
+   "It's in the box.",
+   [
+    "It's on the box.",
+    "It's under the box.",
+    "It's in the bag."
+   ],
+   "În = in.",
+   "✏️"
+  ],
+  [
+   "Where is the rubber? Guma e în penar.",
+   "It's in the pencil case.",
+   [
+    "It's on the pencil case.",
+    "It's under the pencil case.",
+    "It's in the box."
+   ],
+   "Penar = pencil case.",
+   "🧽"
+  ],
+  [
+   "Where is the rubber? Guma e pe carte.",
+   "It's on the book.",
+   [
+    "It's in the book.",
+    "It's under the book.",
+    "It's on the bag."
+   ],
+   "Pe carte = on the book.",
+   "🧽"
+  ],
+  [
+   "Where is the bag? Ghiozdanul e sub bancă.",
+   "It's under the desk.",
+   [
+    "It's on the desk.",
+    "It's in the desk.",
+    "It's under the bed."
+   ],
+   "Sub bancă = under the desk.",
+   "🎒"
+  ],
+  [
+   "Where is the dog? Câinele e pe pat.",
+   "It's on the bed.",
+   [
+    "It's under the bed.",
+    "It's in the bed.",
+    "It's on the chair."
+   ],
+   "Pe pat = on the bed.",
+   "🐶"
+  ],
+  [
+   "Ce înseamnă „The pencil is in the pencil case”?",
+   "Creionul e în penar.",
+   [
+    "Creionul e pe penar.",
+    "Creionul e sub penar.",
+    "Penarul e în creion."
+   ],
+   "In = în.",
+   "✏️"
+  ],
+  [
+   "Ce înseamnă „The rubber is on the book”?",
+   "Guma e pe carte.",
+   [
+    "Guma e în carte.",
+    "Guma e sub carte.",
+    "Cartea e pe gumă."
+   ],
+   "On = pe.",
+   "🧽"
+  ],
+  [
+   "Ce înseamnă „The ball is under the table”?",
+   "Mingea e sub masă.",
+   [
+    "Mingea e pe masă.",
+    "Masa e sub minge.",
+    "Mingea e în masă."
+   ],
+   "Under = sub.",
+   "⚽"
+  ],
+  [
+   "Ce înseamnă „The cat is on the bed”?",
+   "Pisica e pe pat.",
+   [
+    "Pisica e sub pat.",
+    "Pisica e în pat.",
+    "Patul e pe pisică."
+   ],
+   "On = pe.",
+   "🐱"
+  ],
+  [
+   "Ce înseamnă „Where is the ball?”?",
+   "Unde e mingea?",
+   [
+    "A cui e mingea?",
+    "Ce e mingea?",
+    "Cine are mingea?"
+   ],
+   "Where = unde.",
+   "⚽"
+  ],
+  [
+   "Ce înseamnă „Where is my bag?”?",
+   "Unde e ghiozdanul meu?",
+   [
+    "A cui e geanta?",
+    "Ce e în ghiozdan?",
+    "Cine are ghiozdanul?"
+   ],
+   "Where is my…? = unde e…-ul meu?",
+   "🎒"
+  ],
+  [
+   "Cum întrebi „Unde e guma?”",
+   "Where is the rubber?",
+   [
+    "What is the rubber?",
+    "Who is the rubber?",
+    "Where is the ruler?"
+   ],
+   "Guma = rubber.",
+   "🧽"
+  ],
+  [
+   "Cum întrebi „Unde e cartea?”",
+   "Where is the book?",
+   [
+    "Where is the bag?",
+    "What is the book?",
+    "Who is the book?"
+   ],
+   "Carte = book.",
+   "📖"
+  ],
+  [
+   "Cum întrebi „Unde e pisica?”",
+   "Where is the cat?",
+   [
+    "Where is the dog?",
+    "What is the cat?",
+    "Who is the cat?"
+   ],
+   "Where is the cat?",
+   "🐱"
+  ],
+  [
+   "Cum spui „Iat-o aici, în penar!”",
+   "Here it is, in the pencil case!",
+   [
+    "Here it is, on the pencil case!",
+    "Here it is, under the pencil case!",
+    "Here it is, in the box!"
+   ],
+   "In the pencil case = în penar.",
+   "✏️"
+  ],
+  [
+   "Care propoziție este corectă pentru 📖 sub 🪑?",
+   "The book is under the chair.",
+   [
+    "The book is on the chair.",
+    "The book is in the chair.",
+    "The chair is under the book."
+   ],
+   "Sub scaun = under the chair.",
+   "📖"
+  ],
+  [
+   "Care propoziție este corectă pentru ⚽ în 📦?",
+   "The ball is in the box.",
+   [
+    "The ball is on the box.",
+    "The box is in the ball.",
+    "The ball is under the box."
+   ],
+   "În cutie = in the box.",
+   "⚽"
+  ],
+  [
+   "Care propoziție este corectă pentru ✏️ pe 📖?",
+   "The pencil is on the book.",
+   [
+    "The pencil is in the book.",
+    "The book is on the pencil.",
+    "The pencil is under the book."
+   ],
+   "Pe carte = on the book.",
+   "✏️"
+  ],
+  [
+   "Care propoziție este corectă pentru 🐶 sub 🛏️?",
+   "The dog is under the bed.",
+   [
+    "The dog is on the bed.",
+    "The bed is under the dog.",
+    "The dog is in the bed."
+   ],
+   "Sub pat = under the bed.",
+   "🐶"
+  ],
+  [
+   "„It's on the chair.” Ce înseamnă „It's”?",
+   "este (el/ea)",
+   [
+    "sunt",
+    "avem",
+    "uite"
+   ],
+   "It's = it is = este.",
+   "❓"
+  ],
+  [
+   "Ce cuvânt lipsește? „Where ___ the cat?”",
+   "is",
+   [
+    "on",
+    "it",
+    "in"
+   ],
+   "Where is the cat?",
+   "🐱"
+  ],
+  [
+   "Ce cuvânt lipsește? „It's ___ the box.” (pisica e înăuntru)",
+   "in",
+   [
+    "on",
+    "under",
+    "is"
+   ],
+   "Înăuntru = in.",
+   "📦"
+  ],
+  [
+   "Ce cuvânt lipsește? „___ the cat? It's on the bed.”",
+   "Where is",
+   [
+    "What is",
+    "Who is",
+    "It's"
+   ],
+   "Întrebarea începe cu Where is.",
+   "🐱"
+  ],
+  [
+   "Ce cuvânt lipsește? „The cat is under the ___.” (pat)",
+   "bed",
+   [
+    "bag",
+    "box",
+    "book"
+   ],
+   "Pat = bed.",
+   "🛏️"
+  ],
+  [
+   "Ce cuvânt lipsește? „The book is in the ___.” (ghiozdan)",
+   "bag",
+   [
+    "bed",
+    "box",
+    "ball"
+   ],
+   "Ghiozdan = bag.",
+   "🎒"
+  ],
+  [
+   "Ce cuvânt lipsește? „The ball is on the ___.” (scaun)",
+   "chair",
+   [
+    "table",
+    "bed",
+    "box"
+   ],
+   "Scaun = chair.",
+   "🪑"
+  ],
+  [
+   "Ce cuvânt nu se potrivește: on, under, in, cat?",
+   "cat",
+   [
+    "on",
+    "under",
+    "in"
+   ],
+   "On, under, in arată locul.",
+   "🐱"
+  ],
+  [
+   "Ce cuvânt nu se potrivește: bed, chair, table, under?",
+   "under",
+   [
+    "bed",
+    "chair",
+    "table"
+   ],
+   "Bed, chair, table sunt mobile.",
+   "🪑"
+  ],
+  [
+   "Ce cuvânt nu se potrivește: book, pencil, rubber, on?",
+   "on",
+   [
+    "book",
+    "pencil",
+    "rubber"
+   ],
+   "Book, pencil, rubber sunt obiecte școlare.",
+   "✏️"
+  ],
+  [
+   "Pe ce etichetă scrii „sub”?",
+   "under",
+   [
+    "on",
+    "in",
+    "up"
+   ],
+   "Sub = under.",
+   "🏷️"
+  ],
+  [
+   "Pe ce etichetă scrii „înăuntru”?",
+   "in",
+   [
+    "on",
+    "under",
+    "out"
+   ],
+   "Înăuntru = in.",
+   "🏷️"
+  ],
+  [
+   "„The cat is in the box.” Pisica se vede deasupra cutiei.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "In the box = înăuntrul cutiei.",
+   "📦"
+  ],
+  [
+   "„The pencil is on the desk.” Creionul e deasupra băncii.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "On = pe, deasupra.",
+   "✏️"
+  ],
+  [
+   "„The ball is under the bed.” Mingea e pe pat.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Under = sub.",
+   "⚽"
+  ],
+  [
+   "„Where is the cat?” și „It's under the bed.” sunt întrebare și răspuns.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Întrebăm cu Where, răspundem cu It's…",
+   "🐱"
+  ],
+  [
+   "Pisica a sărit din cutie pe cutie. Acum: „It's ___ the box.”",
+   "on",
+   [
+    "in",
+    "under",
+    "at"
+   ],
+   "Acum e deasupra: on.",
+   "🐱"
+  ],
+  [
+   "Mingea s-a rostogolit sub masă. „It's ___ the table.”",
+   "under",
+   [
+    "on",
+    "in",
+    "at"
+   ],
+   "Sub = under.",
+   "⚽"
+  ],
+  [
+   "Ai pus creionul în penar. „The pencil is ___ the pencil case.”",
+   "in",
+   [
+    "on",
+    "under",
+    "at"
+   ],
+   "În penar = in.",
+   "✏️"
+  ],
+  [
+   "Ai pus caietul pe bancă. „The notebook is ___ the desk.”",
+   "on",
+   [
+    "in",
+    "under",
+    "at"
+   ],
+   "Pe bancă = on.",
+   "📓"
+  ],
+  [
+   "Ce înseamnă „Here it is!”?",
+   "Iată-l! / Iat-o!",
+   [
+    "Unde este?",
+    "Nu este aici!",
+    "Ce este?"
+   ],
+   "Here it is = iată-l.",
+   "👀"
+  ],
+  [
+   "Ce răspunzi când găsești guma?",
+   "Here it is!",
+   [
+    "Where is it?",
+    "What is it?",
+    "Who is it?"
+   ],
+   "Here it is! = iat-o!",
+   "🧽"
+  ],
+  [
+   "Ce înseamnă „It's under the box”?",
+   "E sub cutie.",
+   [
+    "E în cutie.",
+    "E pe cutie.",
+    "E sub pat."
+   ],
+   "Under = sub.",
+   "📦"
+  ],
+  [
+   "Ce înseamnă „It's on the bag”?",
+   "E pe ghiozdan.",
+   [
+    "E în ghiozdan.",
+    "E sub ghiozdan.",
+    "E pe cutie."
+   ],
+   "On = pe.",
+   "🎒"
+  ],
+  [
+   "Cum spui „E în pat”?",
+   "It's in the bed.",
+   [
+    "It's on the bed.",
+    "It's under the bed.",
+    "It's in the bag."
+   ],
+   "În pat = in the bed.",
+   "🛏️"
+  ],
+  [
+   "Cum spui „E sub ghiozdan”?",
+   "It's under the bag.",
+   [
+    "It's on the bag.",
+    "It's in the bag.",
+    "It's under the bed."
+   ],
+   "Sub = under.",
+   "🎒"
+  ],
+  [
+   "Cum spui „E pe cutie”?",
+   "It's on the box.",
+   [
+    "It's in the box.",
+    "It's under the box.",
+    "It's on the bag."
+   ],
+   "Pe = on.",
+   "📦"
+  ],
+  [
+   "Elena caută cartea. Cartea e pe scaun. Ce îi spui?",
+   "It's on the chair.",
+   [
+    "It's in the chair.",
+    "It's under the chair.",
+    "It's on the bed."
+   ],
+   "Pe scaun = on the chair.",
+   "📖"
+  ],
+  [
+   "Andrei caută mingea. Mingea e în cutie. Ce îi spui?",
+   "It's in the box.",
+   [
+    "It's on the box.",
+    "It's under the box.",
+    "It's in the bag."
+   ],
+   "În cutie = in the box.",
+   "⚽"
+  ],
+  [
+   "Ioana caută pisica. Pisica e sub masă. Ce îi spui?",
+   "It's under the table.",
+   [
+    "It's on the table.",
+    "It's in the table.",
+    "It's under the bed."
+   ],
+   "Sub masă = under the table.",
+   "🐱"
+  ],
+  [
+   "Care este opusul lui „on” (pe)?",
+   "under",
+   [
+    "in",
+    "at",
+    "up"
+   ],
+   "Pe ↔ sub: on ↔ under.",
+   "↕️"
+  ]
+ ],
+ "greu": [
+  [
+   "Pisica era pe pat, apoi a fugit sub pat. Unde e acum?",
+   "It's under the bed.",
+   [
+    "It's on the bed.",
+    "It's in the bed.",
+    "It's under the chair."
+   ],
+   "Acum e sub pat: under the bed.",
+   "🐱"
+  ],
+  [
+   "Mingea era sub scaun. Tom a pus-o în cutie. Unde e acum?",
+   "It's in the box.",
+   [
+    "It's under the chair.",
+    "It's on the box.",
+    "It's in the chair."
+   ],
+   "Acum e în cutie.",
+   "⚽"
+  ],
+  [
+   "Creionul era pe bancă. A căzut sub bancă. Unde e acum?",
+   "It's under the desk.",
+   [
+    "It's on the desk.",
+    "It's in the desk.",
+    "It's under the bed."
+   ],
+   "A căzut jos: under the desk.",
+   "✏️"
+  ],
+  [
+   "Guma era în penar. Ana a pus-o pe carte. Unde e acum?",
+   "It's on the book.",
+   [
+    "It's in the pencil case.",
+    "It's in the book.",
+    "It's under the book."
+   ],
+   "Acum e pe carte: on the book.",
+   "🧽"
+  ],
+  [
+   "Care propoziție descrie 🐱 sub 🛏️ și 🐶 pe 🛏️?",
+   "The cat is under the bed. The dog is on the bed.",
+   [
+    "The cat is on the bed. The dog is under the bed.",
+    "The cat is in the bed. The dog is on the bed.",
+    "The cat is under the bed. The dog is in the bed."
+   ],
+   "Pisica sub, câinele pe.",
+   "🛏️"
+  ],
+  [
+   "Care propoziție descrie 📖 în 🎒 și ✏️ pe 📖?",
+   "The book is in the bag. The pencil is on the book.",
+   [
+    "The book is on the bag. The pencil is in the book.",
+    "The book is in the bag. The pencil is in the book.",
+    "The bag is in the book. The pencil is on the book."
+   ],
+   "Cartea în, creionul pe.",
+   "🎒"
+  ],
+  [
+   "Ce greșeală are „The cat is on the box” dacă pisica e înăuntru?",
+   "Trebuia „in the box”.",
+   [
+    "Trebuia „under the box”.",
+    "Trebuia „on the bed”.",
+    "Nu are nicio greșeală."
+   ],
+   "Înăuntru = in.",
+   "📦"
+  ],
+  [
+   "Ce greșeală are „It's in the chair” dacă mingea e sub scaun?",
+   "Trebuia „under the chair”.",
+   [
+    "Trebuia „on the chair”.",
+    "Trebuia „in the bed”.",
+    "Nu are nicio greșeală."
+   ],
+   "Sub = under.",
+   "🪑"
+  ],
+  [
+   "Ce greșeală are „Where the cat is?”?",
+   "Corect este „Where is the cat?”",
+   [
+    "Corect este „Where cat is the?”",
+    "Corect este „The cat where is?”",
+    "Nu are nicio greșeală."
+   ],
+   "Întrebarea: Where is + obiectul?",
+   "❓"
+  ],
+  [
+   "Ce greșeală are „It's under the bed” dacă pisica doarme pe pat?",
+   "Trebuia „on the bed”.",
+   [
+    "Trebuia „in the box”.",
+    "Trebuia „under the chair”.",
+    "Nu are nicio greșeală."
+   ],
+   "Pe pat = on the bed.",
+   "🛏️"
+  ],
+  [
+   "Unde stă de obicei o pernă?",
+   "on the bed",
+   [
+    "under the bed",
+    "in the box",
+    "under the table"
+   ],
+   "Perna stă pe pat.",
+   "🛏️"
+  ],
+  [
+   "Unde stau de obicei creioanele?",
+   "in the pencil case",
+   [
+    "under the pencil case",
+    "on the bed",
+    "under the chair"
+   ],
+   "Creioanele stau în penar.",
+   "✏️"
+  ],
+  [
+   "Unde stau de obicei picioarele tale când stai pe scaun?",
+   "under the desk",
+   [
+    "on the desk",
+    "in the desk",
+    "in the bag"
+   ],
+   "Picioarele stau sub bancă.",
+   "🦶"
+  ],
+  [
+   "Unde pui cărțile când pleci la școală?",
+   "in the bag",
+   [
+    "under the bag",
+    "on the bed",
+    "under the bed"
+   ],
+   "Cărțile le punem în ghiozdan.",
+   "🎒"
+  ],
+  [
+   "Unde pui farfuria la masă?",
+   "on the table",
+   [
+    "under the table",
+    "in the table",
+    "in the box"
+   ],
+   "Farfuria stă pe masă.",
+   "🍽️"
+  ],
+  [
+   "Unde se ascunde de obicei un pantof pierdut?",
+   "under the bed",
+   [
+    "on the bed",
+    "in the pencil case",
+    "on the book"
+   ],
+   "Lucrurile pierdute ajung des sub pat.",
+   "👟"
+  ],
+  [
+   "Ce răspuns nu se potrivește cu „Where is the ball?”?",
+   "It's a ball.",
+   [
+    "It's under the chair.",
+    "It's in the box.",
+    "It's on the bed."
+   ],
+   "„It's a ball” spune ce e, nu unde e.",
+   "⚽"
+  ],
+  [
+   "Ce întrebare se potrivește cu „It's in the bag.”?",
+   "Where is the book?",
+   [
+    "What is the book?",
+    "Who is in the bag?",
+    "How is the book?"
+   ],
+   "Răspunsul spune locul: Where…?",
+   "❓"
+  ],
+  [
+   "Ce întrebare se potrivește cu „It's under the table.”?",
+   "Where is the cat?",
+   [
+    "What is the cat?",
+    "Who is the cat?",
+    "Is it a cat?"
+   ],
+   "Răspunsul spune unde.",
+   "❓"
+  ],
+  [
+   "Câte obiecte sunt „on the desk”? ✏️ pe bancă, 📖 pe bancă, 🎒 sub bancă.",
+   "2",
+   [
+    "1",
+    "3",
+    "0"
+   ],
+   "Creionul și cartea sunt pe bancă.",
+   "🏫"
+  ],
+  [
+   "Câte obiecte sunt „under the bed”? ⚽ sub pat, 🐱 pe pat, 👟 sub pat, 📦 sub pat.",
+   "3",
+   [
+    "2",
+    "4",
+    "1"
+   ],
+   "Mingea, pantoful și cutia sunt sub pat.",
+   "🛏️"
+  ],
+  [
+   "Câte animale sunt „in the box”? 🐱 în cutie, 🐶 pe cutie, 🐭 în cutie.",
+   "2",
+   [
+    "1",
+    "3",
+    "0"
+   ],
+   "Pisica și șoricelul sunt în cutie.",
+   "📦"
+  ],
+  [
+   "Ce este „on the chair”? 🐱 sub scaun, 📖 pe scaun, ⚽ în cutie.",
+   "the book",
+   [
+    "the cat",
+    "the ball",
+    "the box"
+   ],
+   "Cartea e pe scaun.",
+   "🪑"
+  ],
+  [
+   "Ce este „under the table”? 🍎 pe masă, 🐶 sub masă, 📖 în ghiozdan.",
+   "the dog",
+   [
+    "the apple",
+    "the book",
+    "the bag"
+   ],
+   "Câinele e sub masă.",
+   "🐶"
+  ],
+  [
+   "Ce este „in the bag”? ✏️ pe bancă, 📓 în ghiozdan, 🧽 sub bancă.",
+   "the notebook",
+   [
+    "the pencil",
+    "the rubber",
+    "the desk"
+   ],
+   "Caietul e în ghiozdan.",
+   "🎒"
+  ],
+  [
+   "Instrucțiune: „Put the pencil in the box.” Ce faci?",
+   "pun creionul în cutie",
+   [
+    "pun creionul pe cutie",
+    "pun cutia în creion",
+    "pun creionul sub cutie"
+   ],
+   "Put… in… = pune… în…",
+   "✏️"
+  ],
+  [
+   "Instrucțiune: „Put the book on the desk.” Ce faci?",
+   "pun cartea pe bancă",
+   [
+    "pun cartea sub bancă",
+    "pun banca pe carte",
+    "pun cartea în bancă"
+   ],
+   "Put… on… = pune… pe…",
+   "📖"
+  ],
+  [
+   "Instrucțiune: „Put the ball under the chair.” Ce faci?",
+   "pun mingea sub scaun",
+   [
+    "pun mingea pe scaun",
+    "pun scaunul sub minge",
+    "pun mingea în scaun"
+   ],
+   "Put… under… = pune… sub…",
+   "⚽"
+  ],
+  [
+   "Ce înseamnă „Put”?",
+   "pune",
+   [
+    "ia",
+    "caută",
+    "aruncă"
+   ],
+   "Put the book on the desk = pune cartea pe bancă.",
+   "👐"
+  ],
+  [
+   "Cum spui „Pune guma în penar”?",
+   "Put the rubber in the pencil case.",
+   [
+    "Put the rubber on the pencil case.",
+    "Put the pencil case in the rubber.",
+    "Put the ruler in the pencil case."
+   ],
+   "Gumă = rubber; în = in.",
+   "🧽"
+  ],
+  [
+   "Cum spui „Pune cartea sub ghiozdan”?",
+   "Put the book under the bag.",
+   [
+    "Put the book on the bag.",
+    "Put the bag under the book.",
+    "Put the book in the bag."
+   ],
+   "Sub = under.",
+   "📖"
+  ],
+  [
+   "„The cat is on the chair. The ball is under the chair.” Ce e mai jos?",
+   "mingea",
+   [
+    "pisica",
+    "scaunul",
+    "nu putem ști"
+   ],
+   "Under = sub, deci mingea e jos.",
+   "⚽"
+  ],
+  [
+   "„The book is on the box. The box is on the table.” Ce e cel mai sus?",
+   "cartea",
+   [
+    "cutia",
+    "masa",
+    "nu putem ști"
+   ],
+   "Cartea e pe cutie, cutia pe masă.",
+   "📖"
+  ],
+  [
+   "„The rubber is in the pencil case. The pencil case is in the bag.” Unde e guma?",
+   "în penar, în ghiozdan",
+   [
+    "pe ghiozdan",
+    "sub penar",
+    "pe bancă"
+   ],
+   "Guma e în penar, iar penarul în ghiozdan.",
+   "🎒"
+  ],
+  [
+   "Tu ești sub umbrelă când plouă. Cum spui?",
+   "I am under the umbrella.",
+   [
+    "I am on the umbrella.",
+    "I am in the umbrella.",
+    "The umbrella is under me."
+   ],
+   "Sub = under.",
+   "☂️"
+  ],
+  [
+   "Peștii înoată în apă. Cum spui?",
+   "The fish are in the water.",
+   [
+    "The fish are on the water.",
+    "The fish are under the bed.",
+    "The water is in the fish."
+   ],
+   "În apă = in the water.",
+   "🐟"
+  ],
+  [
+   "Pasărea stă pe creangă. Cum spui?",
+   "The bird is on the branch.",
+   [
+    "The bird is in the branch.",
+    "The bird is under the branch.",
+    "The branch is on the bird."
+   ],
+   "Pe = on.",
+   "🐦"
+  ],
+  [
+   "Care pereche are sensuri opuse?",
+   "on – under",
+   [
+    "in – în",
+    "on – pe",
+    "under – sub"
+   ],
+   "Pe și sub sunt opuse.",
+   "↕️"
+  ],
+  [
+   "Care cuvânt e scris corect?",
+   "under",
+   [
+    "ander",
+    "undr",
+    "unter"
+   ],
+   "Sub = under.",
+   "✏️"
+  ],
+  [
+   "„In”, „on” și „under” arată locul unui obiect.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Sunt cuvinte pentru poziție.",
+   "📍"
+  ],
+  [
+   "„The box is in the cat” înseamnă că pisica e în cutie.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Ar însemna că cutia e în pisică! Corect: The cat is in the box.",
+   "📦"
+  ],
+  [
+   "„It's on the bed” și „It's under the bed” arată același loc.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "On = pe, under = sub.",
+   "🛏️"
+  ],
+  [
+   "Pentru o carte pusă în ghiozdan spunem „in the bag”.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "În ghiozdan = in the bag.",
+   "🎒"
+  ],
+  [
+   "Ce urmează după „Where is the rubber?” ca răspuns potrivit?",
+   "Here it is, in the pencil case.",
+   [
+    "Hello, rubber!",
+    "This is a pencil.",
+    "I am under the table."
+   ],
+   "Răspundem unde e guma.",
+   "🧽"
+  ],
+  [
+   "Ce urmează după „Where are you?” dacă te-ai ascuns sub masă?",
+   "I'm under the table!",
+   [
+    "I'm on the table!",
+    "I'm in the box!",
+    "It's a table!"
+   ],
+   "Sub masă = under the table.",
+   "🙈"
+  ],
+  [
+   "Ce înseamnă „The mouse is in the shoe”?",
+   "Șoricelul e în pantof.",
+   [
+    "Șoricelul e pe pantof.",
+    "Șoricelul e sub pantof.",
+    "Pantoful e în șoricel."
+   ],
+   "In = în; shoe = pantof.",
+   "🐭"
+  ],
+  [
+   "Ce înseamnă „The hat is on the chair”?",
+   "Pălăria e pe scaun.",
+   [
+    "Pălăria e sub scaun.",
+    "Pălăria e în scaun.",
+    "Scaunul e pe pălărie."
+   ],
+   "Hat = pălărie; on = pe.",
+   "🎩"
+  ],
+  [
+   "Ce înseamnă „The cat is under the umbrella”?",
+   "Pisica e sub umbrelă.",
+   [
+    "Pisica e pe umbrelă.",
+    "Pisica e în umbrelă.",
+    "Umbrela e sub pisică."
+   ],
+   "Under = sub.",
+   "☂️"
+  ],
+  [
+   "Pune etichetele în ordine de sus în jos: pisica pe cutie, cutia, mingea sub cutie.",
+   "on – box – under",
+   [
+    "under – box – on",
+    "in – box – on",
+    "box – on – under"
+   ],
+   "Sus e „on”, jos e „under”.",
+   "🏷️"
+  ],
+  [
+   "Ana spune: „My ball is in the box.” Tom caută mingea. Unde se uită?",
+   "înăuntrul cutiei",
+   [
+    "deasupra cutiei",
+    "sub cutie",
+    "sub pat"
+   ],
+   "In the box = în cutie.",
+   "⚽"
+  ],
+  [
+   "Tom spune: „My cat is under the bed.” Unde se uită Ana?",
+   "sub pat",
+   [
+    "pe pat",
+    "în cutie",
+    "pe scaun"
+   ],
+   "Under the bed = sub pat.",
+   "🐱"
+  ],
+  [
+   "Ioana spune: „My book is on the chair.” Unde se uită Dan?",
+   "pe scaun",
+   [
+    "sub scaun",
+    "în ghiozdan",
+    "sub pat"
+   ],
+   "On the chair = pe scaun.",
+   "📖"
+  ],
+  [
+   "Care întrebare are răspunsul „Iat-o, sub scaun!”?",
+   "Where is the ball?",
+   [
+    "What is the ball?",
+    "Who is it?",
+    "Is it a ball?"
+   ],
+   "Iat-o = here it is.",
+   "⚽"
+  ],
+  [
+   "Câți „in” sunt în: „The cat is in the box and the book is in the bag”?",
+   "2",
+   [
+    "1",
+    "3",
+    "4"
+   ],
+   "„in the box” și „in the bag”.",
+   "🔢"
+  ],
+  [
+   "Câți „on” sunt în: „The pencil is on the book and the book is on the desk”?",
+   "2",
+   [
+    "1",
+    "3",
+    "0"
+   ],
+   "„on the book” și „on the desk”.",
+   "🔢"
+  ],
+  [
+   "Desenezi: „The ball is under the table.” Unde desenezi mingea?",
+   "sub masă",
+   [
+    "pe masă",
+    "în cutie",
+    "lângă ușă"
+   ],
+   "Under = sub.",
+   "🖍️"
+  ],
+  [
+   "Desenezi: „The cat is on the bed.” Unde desenezi pisica?",
+   "pe pat",
+   [
+    "sub pat",
+    "în cutie",
+    "sub masă"
+   ],
+   "On = pe.",
+   "🖍️"
+  ]
+ ]
+}

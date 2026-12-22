@@ -1,0 +1,1644 @@
+{
+ "id": "0-romana-intai-apoi-la-sfarsit",
+ "titlu": "Întâi, apoi, la sfârșit: ordonăm întâmplările",
+ "clasa": 0,
+ "materie": "romana",
+ "usor": [
+  [
+   "Ce vine întâi: oul, puiul sau găina?",
+   "oul",
+   [
+    "găina",
+    "puiul"
+   ],
+   "Puiul iese din ou.",
+   "🥚"
+  ],
+  [
+   "Ce vine întâi: sămânța, planta sau floarea?",
+   "sămânța",
+   [
+    "floarea",
+    "planta"
+   ],
+   "Totul începe cu sămânța.",
+   "🌰"
+  ],
+  [
+   "Ce vine la sfârșit: sămânța, planta sau floarea?",
+   "floarea",
+   [
+    "sămânța",
+    "planta"
+   ],
+   "La sfârșit se deschide floarea.",
+   "🌻"
+  ],
+  [
+   "Ce faci întâi dimineața?",
+   "mă trezesc",
+   [
+    "plec la școală",
+    "mă culc"
+   ],
+   "Întâi ne trezim.",
+   "⏰"
+  ],
+  [
+   "Ce faci la sfârșit seara?",
+   "mă culc",
+   [
+    "mă trezesc",
+    "mă îmbrac de școală"
+   ],
+   "La sfârșit dormim.",
+   "😴"
+  ],
+  [
+   "Vrei să mănânci o banană. Ce faci întâi?",
+   "o curăț",
+   [
+    "o mănânc",
+    "arunc coaja"
+   ],
+   "Întâi o curățăm.",
+   "🍌"
+  ],
+  [
+   "Ce vine întâi: omida sau fluturele?",
+   "omida",
+   [
+    "fluturele",
+    "nimic"
+   ],
+   "Din omidă iese fluturele.",
+   "🐛"
+  ],
+  [
+   "Ce vine întâi: ghinda sau stejarul?",
+   "ghinda",
+   [
+    "stejarul",
+    "frunzele uscate"
+   ],
+   "Din ghindă crește stejarul.",
+   "🌰"
+  ],
+  [
+   "Ce vine la sfârșit: ghinda, puiețul sau copacul mare?",
+   "copacul mare",
+   [
+    "ghinda",
+    "puiețul"
+   ],
+   "Copacul crește la sfârșit.",
+   "🌳"
+  ],
+  [
+   "Întâi ninge, apoi facem omul de zăpadă. Ce e la sfârșit, la soare?",
+   "se topește",
+   [
+    "crește",
+    "ninge iar"
+   ],
+   "Soarele topește omul de zăpadă.",
+   "⛄"
+  ],
+  [
+   "Ce faci întâi: pui ciorapii sau pantofii?",
+   "ciorapii",
+   [
+    "pantofii",
+    "nimic"
+   ],
+   "Întâi ciorapii, apoi pantofii.",
+   "🧦"
+  ],
+  [
+   "Ce faci întâi: deschizi ușa sau intri?",
+   "deschizi ușa",
+   [
+    "intri",
+    "închizi ușa bine"
+   ],
+   "Întâi deschidem ușa.",
+   "🚪"
+  ],
+  [
+   "Ce faci întâi: speli mâinile sau mănânci?",
+   "speli mâinile",
+   [
+    "mănânci",
+    "strângi masa toată"
+   ],
+   "Întâi ne spălăm pe mâini.",
+   "🧼"
+  ],
+  [
+   "Ce faci întâi: pui pastă pe periuță sau speli dinții?",
+   "pui pastă",
+   [
+    "speli dinții",
+    "clătești gura"
+   ],
+   "Întâi punem pastă.",
+   "🪥"
+  ],
+  [
+   "Ce faci întâi: desenezi sau colorezi?",
+   "desenezi",
+   [
+    "colorezi",
+    "lipești"
+   ],
+   "Întâi desenăm, apoi colorăm.",
+   "✏️"
+  ],
+  [
+   "Ce faci la sfârșit: urci în tren, cumperi bilet, cobori?",
+   "cobori",
+   [
+    "urci în tren",
+    "cumperi bilet"
+   ],
+   "La sfârșit coborâm.",
+   "🚂"
+  ],
+  [
+   "Ce faci întâi: umfli balonul sau te joci cu el?",
+   "umfli balonul",
+   [
+    "te joci",
+    "îl legi"
+   ],
+   "Întâi umflăm balonul.",
+   "🎈"
+  ],
+  [
+   "Ce faci întâi: deschizi cartea sau citești?",
+   "deschizi cartea",
+   [
+    "citești",
+    "o închizi"
+   ],
+   "Întâi deschidem cartea.",
+   "📖"
+  ],
+  [
+   "Ce faci la sfârșit: plantezi, uzi, culegi?",
+   "culegi",
+   [
+    "plantezi",
+    "uzi"
+   ],
+   "La sfârșit culegem.",
+   "🧺"
+  ],
+  [
+   "Ce faci la mijloc: plantezi, ___, culegi?",
+   "uzi",
+   [
+    "culegi",
+    "plantezi"
+   ],
+   "Apoi udăm.",
+   "🚿"
+  ],
+  [
+   "Ce vine apoi? Mă trezesc, ___, plec la școală.",
+   "mă spăl",
+   [
+    "mă culc",
+    "visez"
+   ],
+   "Apoi ne spălăm.",
+   "🪥"
+  ],
+  [
+   "Ce vine apoi? Întâi oul, apoi ___.",
+   "puiul",
+   [
+    "oul",
+    "cuibul"
+   ],
+   "Din ou iese puiul.",
+   "🐣"
+  ],
+  [
+   "Ce cuvânt folosim pentru primul lucru?",
+   "întâi",
+   [
+    "apoi",
+    "la sfârșit"
+   ],
+   "Primul lucru: întâi.",
+   "1️⃣"
+  ],
+  [
+   "Ce cuvânt folosim pentru ce urmează?",
+   "apoi",
+   [
+    "întâi",
+    "la început"
+   ],
+   "Ce urmează: apoi.",
+   "➡️"
+  ],
+  [
+   "Ce cuvânt folosim pentru ultimul lucru?",
+   "la sfârșit",
+   [
+    "întâi",
+    "apoi"
+   ],
+   "Ultimul lucru: la sfârșit.",
+   "🏁"
+  ],
+  [
+   "Ce vine întâi: dimineața sau seara?",
+   "dimineața",
+   [
+    "seara",
+    "noaptea"
+   ],
+   "Ziua începe dimineața.",
+   "🌅"
+  ],
+  [
+   "Ce vine după noapte?",
+   "dimineața",
+   [
+    "seara",
+    "amiaza"
+   ],
+   "După noapte vine dimineața.",
+   "🌄"
+  ],
+  [
+   "Ce vine după vară?",
+   "toamna",
+   [
+    "primăvara",
+    "iarna"
+   ],
+   "După vară vine toamna.",
+   "🍂"
+  ],
+  [
+   "Ce vine după iarnă?",
+   "primăvara",
+   [
+    "toamna",
+    "vara"
+   ],
+   "După iarnă vine primăvara.",
+   "🌷"
+  ],
+  [
+   "Ce faci întâi: îți pui geaca sau ieși afară?",
+   "îmi pun geaca",
+   [
+    "ies afară la joacă",
+    "mă dezbrac"
+   ],
+   "Întâi ne îmbrăcăm.",
+   "🧥"
+  ],
+  [
+   "Ce faci întâi: speli fructul sau îl mănânci?",
+   "îl speli",
+   [
+    "îl mănânci",
+    "arunci cotorul"
+   ],
+   "Întâi îl spălăm.",
+   "🍎"
+  ],
+  [
+   "Ce faci întâi: aprinzi lumina sau citești în cameră?",
+   "aprinzi lumina",
+   [
+    "citești",
+    "stingi lumina din nou"
+   ],
+   "Întâi aprindem lumina.",
+   "💡"
+  ],
+  [
+   "Ce faci la sfârșit: mănânci, strângi masa, pui masa?",
+   "strângi masa",
+   [
+    "mănânci",
+    "pui masa"
+   ],
+   "La sfârșit strângem masa.",
+   "🍽️"
+  ],
+  [
+   "Ce faci întâi: pui masa, mănânci sau strângi masa?",
+   "pui masa",
+   [
+    "mănânci",
+    "strângi masa"
+   ],
+   "Întâi punem masa.",
+   "🍽️"
+  ],
+  [
+   "Ce vine întâi: mugurul sau floarea?",
+   "mugurul",
+   [
+    "floarea",
+    "fructul"
+   ],
+   "Din mugur iese floarea.",
+   "🌸"
+  ],
+  [
+   "Ce vine la sfârșit: floarea sau mărul?",
+   "mărul",
+   [
+    "floarea",
+    "mugurul"
+   ],
+   "Din floare crește mărul.",
+   "🍎"
+  ],
+  [
+   "Ce vine întâi: mormolocul sau broasca?",
+   "mormolocul",
+   [
+    "broasca",
+    "lacul"
+   ],
+   "Din mormoloc crește broasca.",
+   "🐸"
+  ],
+  [
+   "Ce vine întâi: puiul de câine sau câinele mare?",
+   "puiul de câine",
+   [
+    "câinele mare",
+    "cușca"
+   ],
+   "Cățelușul crește mare.",
+   "🐶"
+  ],
+  [
+   "Ce vine întâi: bebelușul sau copilul de școală?",
+   "bebelușul",
+   [
+    "copilul de școală",
+    "bunicul"
+   ],
+   "Bebelușul crește.",
+   "👶"
+  ],
+  [
+   "Ce faci întâi: deschizi umbrela sau ieși în ploaie?",
+   "deschizi umbrela",
+   [
+    "ieși ud",
+    "o închizi"
+   ],
+   "Întâi deschidem umbrela.",
+   "☂️"
+  ],
+  [
+   "Întâi oul, apoi puiul.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Puiul iese din ou.",
+   "🐣"
+  ],
+  [
+   "Întâi fluturele, apoi omida.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Întâi omida, apoi fluturele.",
+   "🦋"
+  ],
+  [
+   "Întâi ne trezim, apoi ne spălăm.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Așa începe dimineața.",
+   "⏰"
+  ],
+  [
+   "Întâi mâncăm banana, apoi o curățăm.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Întâi o curățăm.",
+   "🍌"
+  ],
+  [
+   "La sfârșit, floarea se deschide.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Sămânța, planta, floarea.",
+   "🌻"
+  ],
+  [
+   "Pantofii îi punem înainte de ciorapi.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Întâi ciorapii.",
+   "🧦"
+  ],
+  [
+   "Ce faci apoi? Ai luat creionul.",
+   "scrii",
+   [
+    "dormi",
+    "înoți"
+   ],
+   "Cu creionul, scriem.",
+   "✏️"
+  ],
+  [
+   "Ce faci apoi? Ai pus apă în pahar.",
+   "bei",
+   [
+    "arunci paharul",
+    "dormi"
+   ],
+   "Apoi bem apa.",
+   "🥛"
+  ],
+  [
+   "Ce faci apoi? Ai cumpărat înghețată.",
+   "o mănânci",
+   [
+    "o plantezi",
+    "o speli"
+   ],
+   "Apoi o mâncăm.",
+   "🍦"
+  ],
+  [
+   "Ce faci apoi? Te-ai pus în pat.",
+   "dormi",
+   [
+    "mănânci",
+    "alergi"
+   ],
+   "Apoi dormim.",
+   "🛏️"
+  ],
+  [
+   "Ce faci apoi? Ai deschis ușa.",
+   "intri",
+   [
+    "o vopsești",
+    "o rupi"
+   ],
+   "Apoi intrăm.",
+   "🚪"
+  ],
+  [
+   "Ce faci întâi: suni la ușă sau intri la vecini?",
+   "suni la ușă",
+   [
+    "intri",
+    "pleci"
+   ],
+   "Întâi sunăm.",
+   "🔔"
+  ],
+  [
+   "Ce vine întâi: ploaia sau balta?",
+   "ploaia",
+   [
+    "balta",
+    "soarele"
+   ],
+   "Din ploaie se face balta.",
+   "🌧️"
+  ],
+  [
+   "Ce vine întâi: fulgerul sau curcubeul?",
+   "fulgerul",
+   [
+    "curcubeul",
+    "soarele"
+   ],
+   "Curcubeul apare după furtună.",
+   "🌈"
+  ],
+  [
+   "Ce faci întâi la o felicitare?",
+   "o desenezi",
+   [
+    "o dai",
+    "o primești"
+   ],
+   "Întâi o facem.",
+   "💌"
+  ]
+ ],
+ "normal": [
+  [
+   "Ordonează: puiul iese, oul, puișorul se plimbă. Ce e apoi?",
+   "puiul iese",
+   [
+    "oul",
+    "puișorul se plimbă"
+   ],
+   "Oul, apoi puiul iese, apoi se plimbă.",
+   "🐣"
+  ],
+  [
+   "Ordonează: mâncăm, frământăm aluatul, coacem. Ce e întâi?",
+   "frământăm aluatul",
+   [
+    "coacem",
+    "mâncăm"
+   ],
+   "Întâi frământăm.",
+   "🥖"
+  ],
+  [
+   "Ordonează: mâncăm, frământăm aluatul, coacem. Ce e apoi?",
+   "coacem",
+   [
+    "mâncăm",
+    "frământăm"
+   ],
+   "După frământat, coacem.",
+   "🔥"
+  ],
+  [
+   "Ordonează: mâncăm, frământăm aluatul, coacem. Ce e la sfârșit?",
+   "mâncăm",
+   [
+    "coacem",
+    "frământăm"
+   ],
+   "La sfârșit, mâncăm.",
+   "🍞"
+  ],
+  [
+   "Facem ceai. Ce facem întâi?",
+   "fierbem apa",
+   [
+    "bem ceaiul",
+    "punem zahăr"
+   ],
+   "Întâi fierbem apa.",
+   "🫖"
+  ],
+  [
+   "Facem ceai. Ce facem la sfârșit?",
+   "bem ceaiul",
+   [
+    "fierbem apa",
+    "punem plicul"
+   ],
+   "La sfârșit bem.",
+   "🍵"
+  ],
+  [
+   "Spălăm mâinile: udăm, săpunim, ___, ștergem.",
+   "clătim",
+   [
+    "mâncăm",
+    "desenăm"
+   ],
+   "Între săpun și prosop, clătim.",
+   "🚰"
+  ],
+  [
+   "Spălăm mâinile. Ce facem la sfârșit?",
+   "ne ștergem",
+   [
+    "ne săpunim",
+    "udăm mâinile"
+   ],
+   "La sfârșit ne ștergem.",
+   "🧻"
+  ],
+  [
+   "Plantăm o floare. Ce facem întâi?",
+   "săpăm o groapă",
+   [
+    "udăm floarea",
+    "culegem floarea"
+   ],
+   "Întâi săpăm.",
+   "🕳️"
+  ],
+  [
+   "Plantăm o floare: săpăm, punem floarea, ___.",
+   "udăm",
+   [
+    "culegem",
+    "mâncăm"
+   ],
+   "La sfârșit o udăm.",
+   "🚿"
+  ],
+  [
+   "Facem un desen: desenăm, colorăm, ___.",
+   "îl arătăm",
+   [
+    "îl ștergem",
+    "îl rupem"
+   ],
+   "La sfârșit îl arătăm.",
+   "🖼️"
+  ],
+  [
+   "Trimitem o scrisoare. Ce facem întâi?",
+   "o scriem",
+   [
+    "o punem la poștă",
+    "o citim"
+   ],
+   "Întâi o scriem.",
+   "✉️"
+  ],
+  [
+   "Trimitem o scrisoare: scriem, punem în plic, ___.",
+   "o trimitem",
+   [
+    "o rupem",
+    "o ardem"
+   ],
+   "La sfârșit o trimitem.",
+   "📮"
+  ],
+  [
+   "Facem baie: intrăm în cadă, ne săpunim, ___.",
+   "ne ștergem",
+   [
+    "intrăm în cadă",
+    "ne îmbrăcăm întâi"
+   ],
+   "La sfârșit ne ștergem.",
+   "🛁"
+  ],
+  [
+   "Seara: cina, spălatul pe dinți, ___.",
+   "somnul",
+   [
+    "micul dejun",
+    "școala"
+   ],
+   "La sfârșit dormim.",
+   "😴"
+  ],
+  [
+   "Dimineața: trezirea, micul dejun, ___.",
+   "plecarea la școală",
+   [
+    "cina",
+    "somnul"
+   ],
+   "Apoi plecăm la școală.",
+   "🎒"
+  ],
+  [
+   "Ce vine apoi? Toamna, iarna, ___.",
+   "primăvara",
+   [
+    "vara",
+    "toamna"
+   ],
+   "După iarnă vine primăvara.",
+   "🌷"
+  ],
+  [
+   "Ce vine apoi? Primăvara, vara, ___.",
+   "toamna",
+   [
+    "iarna",
+    "primăvara"
+   ],
+   "După vară vine toamna.",
+   "🍂"
+  ],
+  [
+   "Ce vine întâi? ___, apoi omida, la sfârșit fluturele.",
+   "oul",
+   [
+    "floarea",
+    "frunza"
+   ],
+   "Fluturele începe ca un ou mic.",
+   "🥚"
+  ],
+  [
+   "Ce vine apoi? Omida, ___, fluturele.",
+   "gogoașa",
+   [
+    "oul",
+    "frunza"
+   ],
+   "Omida face o gogoașă, apoi iese fluturele.",
+   "🦋"
+  ],
+  [
+   "Ce e la mijloc? Dimineața, ___, seara.",
+   "prânzul",
+   [
+    "noaptea",
+    "dimineața"
+   ],
+   "La mijlocul zilei e prânzul.",
+   "🕛"
+  ],
+  [
+   "Ce vine apoi? Ziua de luni, ___, miercuri.",
+   "marți",
+   [
+    "joi",
+    "duminică"
+   ],
+   "Luni, marți, miercuri.",
+   "📅"
+  ],
+  [
+   "Ce vine apoi? Unu, doi, ___.",
+   "trei",
+   [
+    "patru",
+    "cinci"
+   ],
+   "Numărăm: unu, doi, trei.",
+   "3️⃣"
+  ],
+  [
+   "Ce vine la sfârșit? Bunica pune făina, frământă, coace.",
+   "coace",
+   [
+    "pune făina",
+    "frământă"
+   ],
+   "La sfârșit coace.",
+   "🥧"
+  ],
+  [
+   "Ce vine întâi? Copilul se îmbracă, iese, se joacă.",
+   "se îmbracă",
+   [
+    "iese",
+    "se joacă"
+   ],
+   "Întâi se îmbracă.",
+   "🧥"
+  ],
+  [
+   "Ce vine apoi? Copilul se îmbracă, ___, se joacă.",
+   "iese afară",
+   [
+    "se dezbracă",
+    "doarme"
+   ],
+   "Apoi iese afară.",
+   "🚪"
+  ],
+  [
+   "Ce lipsește? Întâi luăm mingea, apoi ___, la sfârșit o strângem.",
+   "ne jucăm",
+   [
+    "o cumpărăm",
+    "o umflăm la sfârșit"
+   ],
+   "Ne jucăm cu ea.",
+   "⚽"
+  ],
+  [
+   "Ce lipsește? Întâi ___, apoi ne spălăm, la sfârșit mâncăm.",
+   "ne jucăm afară",
+   [
+    "dormim",
+    "strângem masa"
+   ],
+   "Ne murdărim la joacă, ne spălăm, mâncăm.",
+   "🧼"
+  ],
+  [
+   "Care cuvânt spune ce urmează după primul lucru?",
+   "apoi",
+   [
+    "întâi",
+    "la sfârșit"
+   ],
+   "Apoi spune ce urmează.",
+   "➡️"
+  ],
+  [
+   "Care cuvânt încheie povestea?",
+   "la sfârșit",
+   [
+    "întâi",
+    "apoi"
+   ],
+   "La sfârșit spune cum se termină.",
+   "🏁"
+  ],
+  [
+   "Care cuvânt începe povestea?",
+   "întâi",
+   [
+    "apoi",
+    "la sfârșit"
+   ],
+   "Întâi spune ce e primul.",
+   "1️⃣"
+  ],
+  [
+   "Ce trebuie mutat la început? Mă îmbrac, mă trezesc, plec.",
+   "mă trezesc",
+   [
+    "mă îmbrac",
+    "plec"
+   ],
+   "Trezitul trebuie să fie primul.",
+   "⏰"
+  ],
+  [
+   "Ce trebuie mutat la început? Mâncăm, punem masa, strângem masa.",
+   "punem masa",
+   [
+    "mâncăm",
+    "strângem masa"
+   ],
+   "Întâi punem masa.",
+   "🍽️"
+  ],
+  [
+   "Ce trebuie mutat la sfârșit? Udăm, săpăm, punem floarea.",
+   "udăm",
+   [
+    "săpăm",
+    "punem floarea"
+   ],
+   "Udăm la sfârșit.",
+   "🚿"
+  ],
+  [
+   "Ce trebuie mutat la sfârșit? Floarea, sămânța, planta.",
+   "floarea",
+   [
+    "sămânța",
+    "planta"
+   ],
+   "Floarea vine la sfârșit.",
+   "🌻"
+  ],
+  [
+   "Ce trebuie mutat la sfârșit? Ne ștergem, ne udăm mâinile, ne săpunim.",
+   "ne ștergem",
+   [
+    "ne udăm mâinile",
+    "ne săpunim"
+   ],
+   "Ne ștergem la sfârșit.",
+   "🧻"
+  ],
+  [
+   "Ce faci întâi la cumpărături?",
+   "iei coșul",
+   [
+    "plătești",
+    "pleci cu sacoșele"
+   ],
+   "Întâi luăm coșul.",
+   "🛒"
+  ],
+  [
+   "Ce faci la sfârșit la cumpărături?",
+   "pleci acasă",
+   [
+    "iei coșul",
+    "alegi pâinea"
+   ],
+   "La sfârșit plecăm acasă.",
+   "🏠"
+  ],
+  [
+   "Ce faci întâi când traversezi?",
+   "te oprești și te uiți",
+   [
+    "alergi",
+    "traversezi pe roșu"
+   ],
+   "Întâi ne oprim și ne uităm.",
+   "🚸"
+  ],
+  [
+   "Ce faci apoi, la culoarea verde a semaforului?",
+   "traversezi",
+   [
+    "te oprești",
+    "te întorci"
+   ],
+   "La verde traversăm.",
+   "🟢"
+  ],
+  [
+   "Întâi coacem pâinea, apoi frământăm aluatul.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Întâi frământăm.",
+   "🍞"
+  ],
+  [
+   "Întâi scriem scrisoarea, apoi o trimitem.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Așa e ordinea bună.",
+   "✉️"
+  ],
+  [
+   "După primăvară vine vara.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Primăvara, apoi vara.",
+   "☀️"
+  ],
+  [
+   "Întâi bem ceaiul, apoi fierbem apa.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Întâi fierbem apa.",
+   "🫖"
+  ],
+  [
+   "Omida devine fluture.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Din omidă iese fluturele.",
+   "🦋"
+  ],
+  [
+   "„La sfârșit” spune primul lucru.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "La sfârșit spune ultimul lucru.",
+   "🏁"
+  ],
+  [
+   "Câte momente are povestea: întâi, apoi, la sfârșit?",
+   "trei",
+   [
+    "două",
+    "patru"
+   ],
+   "Întâi, apoi, la sfârșit: trei.",
+   "3️⃣"
+  ],
+  [
+   "Ce vine apoi? Bradul e adus, ___, vine Moș Crăciun.",
+   "e împodobit",
+   [
+    "e tăiat",
+    "e plantat"
+   ],
+   "Apoi împodobim bradul.",
+   "🎄"
+  ],
+  [
+   "Ce vine întâi? Deschidem cadoul, îl primim, mulțumim.",
+   "îl primim",
+   [
+    "îl deschidem",
+    "mulțumim"
+   ],
+   "Întâi primim cadoul.",
+   "🎁"
+  ],
+  [
+   "Ce vine la sfârșit la ziua ta?",
+   "sufli în lumânări",
+   [
+    "se aprind lumânările",
+    "vine tortul"
+   ],
+   "La sfârșit sufli.",
+   "🎂"
+  ],
+  [
+   "Ce vine întâi la ziua ta?",
+   "vin invitații",
+   [
+    "sufli în lumânări",
+    "tai tortul"
+   ],
+   "Întâi vin invitații.",
+   "🎉"
+  ],
+  [
+   "Ce faci apoi? Ai terminat de desenat.",
+   "strângi creioanele",
+   [
+    "rupi foaia",
+    "începi să mănânci creioane"
+   ],
+   "Strângem după noi.",
+   "🖍️"
+  ],
+  [
+   "Ce vine apoi? Apa fierbe, ___, mâncăm supa.",
+   "punem legumele",
+   [
+    "spălăm vasele",
+    "punem masa la sfârșit"
+   ],
+   "Legumele fierb în apă.",
+   "🍲"
+  ],
+  [
+   "Ce faci întâi la școală, în clasă?",
+   "îți scoți caietul",
+   [
+    "strângi ghiozdanul",
+    "pleci acasă"
+   ],
+   "Întâi ne pregătim de lucru.",
+   "📓"
+  ],
+  [
+   "Ce faci la sfârșit, după ore?",
+   "pleci acasă",
+   [
+    "intri în clasă",
+    "scoți caietul"
+   ],
+   "La sfârșit plecăm acasă.",
+   "🏠"
+  ]
+ ],
+ "greu": [
+  [
+   "Turtița fuge de bunici. Pe cine întâlnește la sfârșit?",
+   "vulpea",
+   [
+    "iepurele",
+    "lupul"
+   ],
+   "La sfârșit o întâlnește pe vulpe.",
+   "🦊"
+  ],
+  [
+   "Turtița întâlnește iepurele, lupul, ursul, vulpea. Pe cine întâi?",
+   "iepurele",
+   [
+    "vulpea",
+    "ursul"
+   ],
+   "Întâi iepurele.",
+   "🐇"
+  ],
+  [
+   "Țup se plimbă, găsește un morcov, îl duce acasă. Ce e apoi?",
+   "găsește un morcov",
+   [
+    "se plimbă",
+    "îl duce acasă la mama"
+   ],
+   "Apoi găsește morcovul.",
+   "🥕"
+  ],
+  [
+   "Capra pleacă, lupul vine, capra se întoarce. Ce e la sfârșit?",
+   "capra se întoarce",
+   [
+    "lupul vine",
+    "capra pleacă de acasă"
+   ],
+   "La sfârșit capra se întoarce.",
+   "🐐"
+  ],
+  [
+   "Capra pleacă, lupul vine, capra se întoarce. Ce e apoi?",
+   "lupul vine",
+   [
+    "capra pleacă",
+    "capra se întoarce"
+   ],
+   "Apoi vine lupul.",
+   "🐺"
+  ],
+  [
+   "Scufița pleacă de acasă, merge prin pădure, ajunge la bunica. Ce e întâi?",
+   "pleacă de acasă",
+   [
+    "ajunge la bunica",
+    "merge prin pădure"
+   ],
+   "Întâi pleacă de acasă.",
+   "👧"
+  ],
+  [
+   "Purcelușii construiesc casele, apoi vine lupul. Ce e întâi?",
+   "construiesc casele",
+   [
+    "vine lupul cel rău",
+    "lupul suflă"
+   ],
+   "Întâi construiesc.",
+   "🏠"
+  ],
+  [
+   "Ce e greșit? Întâi mă culc, apoi îmi pun pijamaua.",
+   "ordinea",
+   [
+    "pijamaua",
+    "patul"
+   ],
+   "Întâi pijamaua, apoi ne culcăm.",
+   "🛏️"
+  ],
+  [
+   "Ce e greșit? Întâi plec la școală, apoi mă îmbrac.",
+   "ordinea",
+   [
+    "școala",
+    "hainele"
+   ],
+   "Întâi ne îmbrăcăm.",
+   "🎒"
+  ],
+  [
+   "Ce e greșit? Întâi mănânc supa, apoi o încălzesc.",
+   "ordinea",
+   [
+    "supa",
+    "lingura"
+   ],
+   "Întâi o încălzim.",
+   "🍲"
+  ],
+  [
+   "Care e ordinea bună?",
+   "sămânță, plantă, floare",
+   [
+    "floare, sămânță, plantă",
+    "plantă, floare, sămânță"
+   ],
+   "Sămânța crește în plantă, apoi floare.",
+   "🌱"
+  ],
+  [
+   "Care e ordinea bună?",
+   "ou, pui, găină",
+   [
+    "găină, pui, ou",
+    "pui, ou, găină"
+   ],
+   "Oul, puiul, găina.",
+   "🐔"
+  ],
+  [
+   "Care e ordinea bună?",
+   "omidă, gogoașă, fluture",
+   [
+    "fluture, omidă, gogoașă",
+    "gogoașă, fluture, omidă"
+   ],
+   "Omida, gogoașa, fluturele.",
+   "🦋"
+  ],
+  [
+   "Care e ordinea bună?",
+   "mormoloc, broscuță, broască",
+   [
+    "broască, mormoloc, broscuță",
+    "broscuță, broască, mormoloc"
+   ],
+   "Mormolocul crește în broască.",
+   "🐸"
+  ],
+  [
+   "Care e ordinea bună?",
+   "dimineață, prânz, seară",
+   [
+    "seară, prânz, dimineață",
+    "prânz, dimineață, seară"
+   ],
+   "Ziua începe dimineața.",
+   "🌅"
+  ],
+  [
+   "Care e ordinea bună?",
+   "iarnă, primăvară, vară",
+   [
+    "vară, iarnă, primăvară",
+    "primăvară, iarnă, vară"
+   ],
+   "După iarnă, primăvara, apoi vara.",
+   "🌷"
+  ],
+  [
+   "Care e ordinea bună?",
+   "ciorapi, pantofi, șireturi legate",
+   [
+    "pantofi, ciorapi, șireturi legate",
+    "șireturi, ciorapi, pantofi"
+   ],
+   "Ciorapii, pantofii, apoi legăm.",
+   "👟"
+  ],
+  [
+   "Care e ordinea bună?",
+   "scriem, punem în plic, trimitem",
+   [
+    "trimitem, scriem, punem în plic",
+    "plic, trimitem, scriem"
+   ],
+   "Scriem, punem în plic, trimitem.",
+   "✉️"
+  ],
+  [
+   "Ce lipsește la mijloc? Ninge, ___, omul de zăpadă se topește.",
+   "facem omul de zăpadă",
+   [
+    "vine vara",
+    "ploaia"
+   ],
+   "Între ninsoare și topire facem omul.",
+   "⛄"
+  ],
+  [
+   "Ce lipsește la mijloc? Sămânța, ___, floarea.",
+   "răsadul verde",
+   [
+    "fructul",
+    "rădăcina uscată"
+   ],
+   "Sămânța încolțește, apoi floarea.",
+   "🌱"
+  ],
+  [
+   "Ce lipsește la început? ___, puiul iese, puișorul crește.",
+   "oul",
+   [
+    "găina bătrână",
+    "cuibul gol"
+   ],
+   "Totul începe cu oul.",
+   "🥚"
+  ],
+  [
+   "Ce lipsește la sfârșit? Plantăm, udăm, ___.",
+   "culegem",
+   [
+    "săpăm",
+    "cumpărăm semințe"
+   ],
+   "La sfârșit culegem.",
+   "🧺"
+  ],
+  [
+   "Ce lipsește la sfârșit? Ne trezim, ne spălăm, ___.",
+   "mâncăm micul dejun",
+   [
+    "ne culcăm înapoi în pat",
+    "ne trezim iar"
+   ],
+   "Apoi micul dejun.",
+   "🥣"
+  ],
+  [
+   "Dacă pui întâi pantofii, apoi ciorapii, ce se întâmplă?",
+   "nu poți pune ciorapii",
+   [
+    "e foarte bine așa",
+    "pantofii zboară pe geam"
+   ],
+   "Ordinea greșită nu merge.",
+   "🧦"
+  ],
+  [
+   "De ce contează ordinea în poveste?",
+   "ca să aibă sens",
+   [
+    "ca să fie lungă",
+    "ca să fie scurtă"
+   ],
+   "Fără ordine, nu înțelegem.",
+   "📖"
+  ],
+  [
+   "Ce se întâmplă întâi: fulgeră sau se aude tunetul?",
+   "fulgeră",
+   [
+    "se aude tunetul",
+    "iese curcubeul"
+   ],
+   "Întâi vedem fulgerul, apoi tunetul.",
+   "⚡"
+  ],
+  [
+   "Ce vine apoi după o ploaie cu soare?",
+   "curcubeul",
+   [
+    "zăpada",
+    "luna"
+   ],
+   "După ploaie, cu soare, apare curcubeul.",
+   "🌈"
+  ],
+  [
+   "Ana face o plăcintă: ___, coace, mănâncă.",
+   "pregătește aluatul",
+   [
+    "spală vasele",
+    "servește"
+   ],
+   "Întâi aluatul, apoi coace.",
+   "🥧"
+  ],
+  [
+   "Ce vine al doilea? Mă spăl, mă îmbrac, mănânc, plec.",
+   "mă îmbrac",
+   [
+    "mă spăl",
+    "mănânc"
+   ],
+   "Al doilea: mă îmbrac.",
+   "👕"
+  ],
+  [
+   "Ce vine al treilea? Mă spăl, mă îmbrac, mănânc, plec.",
+   "mănânc",
+   [
+    "plec",
+    "mă îmbrac"
+   ],
+   "Al treilea: mănânc.",
+   "🥣"
+  ],
+  [
+   "Ce vine ultimul? Mă spăl, mă îmbrac, mănânc, plec.",
+   "plec",
+   [
+    "mănânc",
+    "mă spăl"
+   ],
+   "Ultimul: plec.",
+   "🚶"
+  ],
+  [
+   "Câte lucruri face Ana? Se trezește, se spală, mănâncă.",
+   "trei",
+   [
+    "două",
+    "patru"
+   ],
+   "Se trezește, se spală, mănâncă: trei.",
+   "3️⃣"
+  ],
+  [
+   "Câte lucruri face Dan? Desenează, colorează, decupează, lipește.",
+   "patru",
+   [
+    "trei",
+    "cinci"
+   ],
+   "Desenează, colorează, decupează, lipește: patru.",
+   "✂️"
+  ],
+  [
+   "Ce face Mara apoi? Întâi a căzut, apoi ___, la sfârșit a râs.",
+   "s-a ridicat",
+   [
+    "a dormit",
+    "a mâncat"
+   ],
+   "După ce cădem, ne ridicăm.",
+   "🤕"
+  ],
+  [
+   "Ce face Radu la sfârșit? Întâi plânge, apoi mama îl ajută, la sfârșit ___.",
+   "zâmbește",
+   [
+    "plânge iar",
+    "pleacă supărat"
+   ],
+   "Ajutorul îl face să zâmbească.",
+   "😊"
+  ],
+  [
+   "Cum povestim în ordine?",
+   "întâi, apoi, la sfârșit",
+   [
+    "la sfârșit, întâi, apoi",
+    "apoi, la sfârșit, întâi"
+   ],
+   "Așa e ordinea cuvintelor.",
+   "📖"
+  ],
+  [
+   "Ce cuvânt lipsește? ___ am mers la piață, apoi am gătit.",
+   "Întâi",
+   [
+    "La sfârșit",
+    "Apoi"
+   ],
+   "Primul lucru: întâi.",
+   "🛒"
+  ],
+  [
+   "Ce cuvânt lipsește? Întâi am gătit, ___ am mâncat.",
+   "apoi",
+   [
+    "întâi",
+    "la început"
+   ],
+   "Ce urmează: apoi.",
+   "🍽️"
+  ],
+  [
+   "Ce cuvânt lipsește? Întâi am mâncat, apoi am spălat vasele, ___ ne-am odihnit.",
+   "la sfârșit",
+   [
+    "întâi",
+    "la început"
+   ],
+   "Ultimul lucru: la sfârșit.",
+   "🛋️"
+  ],
+  [
+   "În povestea Turtiței, vulpea apare la sfârșit.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Vulpea o păcălește la sfârșit.",
+   "🦊"
+  ],
+  [
+   "Întâi vine fulgerul, apoi tunetul.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Lumina vine mai repede.",
+   "⚡"
+  ],
+  [
+   "„Ne culcăm, apoi ne punem pijamaua” e în ordine bună.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Întâi pijamaua.",
+   "🛏️"
+  ],
+  [
+   "Capra se întoarce acasă la sfârșit.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Capra pleacă, lupul vine, capra se întoarce.",
+   "🐐"
+  ],
+  [
+   "Gogoașa vine înaintea omizii.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Întâi omida, apoi gogoașa.",
+   "🦋"
+  ],
+  [
+   "Ordinea ne ajută să înțelegem povestea.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Fără ordine, povestea nu are sens.",
+   "📖"
+  ],
+  [
+   "Ce urmează? Bunicul pune grâul la moară. Se face ___.",
+   "făina",
+   [
+    "laptele",
+    "lâna"
+   ],
+   "Din grâu, la moară, se face făina.",
+   "🌾"
+  ],
+  [
+   "Ce urmează? Oaia e tunsă. Din lână se face ___.",
+   "un pulover",
+   [
+    "o pâine",
+    "un ou"
+   ],
+   "Din lână se tricotează puloverul.",
+   "🐑"
+  ],
+  [
+   "Ce urmează? Vaca e mulsă. Din lapte se face ___.",
+   "brânza",
+   [
+    "făina",
+    "lâna"
+   ],
+   "Din lapte se face brânza.",
+   "🧀"
+  ],
+  [
+   "Ce vine întâi: grâul, făina sau pâinea?",
+   "grâul",
+   [
+    "făina",
+    "pâinea"
+   ],
+   "Grâul, apoi făina, apoi pâinea.",
+   "🌾"
+  ],
+  [
+   "Ce vine la sfârșit: grâul, făina sau pâinea?",
+   "pâinea",
+   [
+    "grâul",
+    "făina"
+   ],
+   "Pâinea se coace la sfârșit.",
+   "🍞"
+  ],
+  [
+   "Ce vine apoi? Copilul cade, se lovește la genunchi, ___.",
+   "mama îi pune un plasture",
+   [
+    "merge la mare",
+    "cântă"
+   ],
+   "Rana se îngrijește.",
+   "🩹"
+  ],
+  [
+   "Ce vine apoi? Am pus sămânța în ghiveci, ___, a răsărit planta.",
+   "am udat-o",
+   [
+    "am mâncat-o",
+    "am aruncat-o"
+   ],
+   "Sămânța udată încolțește.",
+   "🪴"
+  ],
+  [
+   "Ce vine întâi: ne urcăm în avion sau aterizăm?",
+   "ne urcăm în avion",
+   [
+    "aterizăm",
+    "coborâm"
+   ],
+   "Întâi urcăm, apoi zburăm, apoi aterizăm.",
+   "✈️"
+  ],
+  [
+   "Ce e la mijloc? Ne urcăm în avion, ___, aterizăm.",
+   "zburăm",
+   [
+    "coborâm",
+    "cumpărăm bilet"
+   ],
+   "Între urcare și aterizare, zburăm.",
+   "✈️"
+  ],
+  [
+   "Ce vine la sfârșit? Dan face tema, o verifică, ___.",
+   "o pune în ghiozdan",
+   [
+    "o începe",
+    "ia creionul"
+   ],
+   "La sfârșit o strânge.",
+   "🎒"
+  ]
+ ]
+}

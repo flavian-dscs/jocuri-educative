@@ -34,7 +34,17 @@ export const kooliDupaVoce = (voce) => (voce === 'F' ? 'koolif' : 'kooli');
 // colegul din lecții: Dede la băieți, Ailra la fete (ei au doar stări animate, nu și o imagine fixă)
 export const colegul = (gen) => (gen === 'F' ? 'ailra' : 'dede');
 
-export const areEmotie = (nume, stare) => !!gata[nume]?.includes(stare);
+// pe „economisire date” sau pe o conexiune foarte lentă: doar poza în repaus (câțiva KB), fără animații (sute de KB)
+const LENT = (() => {
+  try {
+    const c = navigator.connection;
+    return !!c && (c.saveData || /(^|-)2g$/.test(c.effectiveType || ''));
+  } catch {
+    return false;
+  }
+})();
+
+export const areEmotie = (nume, stare) => !!gata[nume]?.includes(stare) && !(LENT && stare !== 'repaus');
 export const srcEmotie = (nume, stare) => `/img/mascote/emotii/${nume}-${stare}.webp`;
 
 /**
@@ -51,13 +61,23 @@ export function puneEmotie(img, nume, stare, mare = true) {
   return anim;
 }
 
-/** Încarcă din timp stările unui personaj (ca schimbarea să fie instantă în lecție). */
+/**
+ * Încarcă din timp stările unui personaj (ca schimbarea să fie instantă în lecție): întâi repausul și salutul,
+ * apoi celelalte pe rând, una după alta, ca să nu ocupe toată conexiunea la începutul lecției.
+ */
 export async function preincarca(nume) {
   const l = await incarcaEmotii();
-  for (const s of l?.[nume] || []) {
-    const i = new Image();
-    i.src = srcEmotie(nume, s);
-  }
+  const toate = (l?.[nume] || []).filter((s) => areEmotie(nume, s));
+  const intai = toate.filter((s) => s === 'repaus' || s === 'salut');
+  const apoi = toate.filter((s) => !intai.includes(s));
+  const una = (s) =>
+    new Promise((ok) => {
+      const i = new Image();
+      i.onload = i.onerror = ok;
+      i.src = srcEmotie(nume, s);
+    });
+  await Promise.all(intai.map(una));
+  for (const s of apoi) await una(s);
 }
 
 /**

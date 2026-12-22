@@ -1,0 +1,1739 @@
+{
+ "id": "3-stiinte-apa-aer-sol",
+ "titlu": "Apa, aerul și solul. Surse de apă: tipuri și utilizări",
+ "clasa": 3,
+ "materie": "stiinte",
+ "usor": [
+  [
+   "De ce gaz din aer avem nevoie ca să respirăm?",
+   "de oxigen",
+   [
+    "de vapori",
+    "de fum",
+    "de praf"
+   ],
+   "Respirăm oxigenul din aer.",
+   "🫁"
+  ],
+  [
+   "Ce este aerul?",
+   "un amestec de gaze",
+   [
+    "un lichid fără culoare",
+    "un metal ușor",
+    "o rocă moale"
+   ],
+   "Aerul este un amestec de gaze.",
+   "💨"
+  ],
+  [
+   "Putem vedea aerul?",
+   "nu",
+   [
+    "da"
+   ],
+   "Aerul ne înconjoară, dar nu îl vedem.",
+   "💨"
+  ],
+  [
+   "Cu ce se umflă un balon de jucărie?",
+   "cu aer",
+   [
+    "cu nisip",
+    "cu apă de ploaie",
+    "cu humus"
+   ],
+   "Suflăm aer în balon și el se umflă.",
+   "🎈"
+  ],
+  [
+   "Ce simțim când bate vântul?",
+   "aerul care se mișcă",
+   [
+    "apa care curge repede",
+    "solul care tremură",
+    "lumina caldă a soarelui"
+   ],
+   "Vântul este aer în mișcare.",
+   "🌬️"
+  ],
+  [
+   "Ce este solul?",
+   "stratul afânat în care cresc plantele",
+   [
+    "o piatră mare și foarte tare",
+    "apa adunată adânc sub pământ",
+    "aerul de deasupra câmpului"
+   ],
+   "Solul e stratul subțire și afânat de la suprafață.",
+   "🌱"
+  ],
+  [
+   "Ce sunt bulele care ies din pământul pus în apă?",
+   "aer",
+   [
+    "nisip",
+    "humus",
+    "argilă"
+   ],
+   "Solul are aer printre firișoarele lui.",
+   "🫧"
+  ],
+  [
+   "Ce face solul fertil?",
+   "humusul",
+   [
+    "pietrele",
+    "fumul",
+    "nisipul"
+   ],
+   "Humusul face solul bogat în hrană pentru plante.",
+   "🌿"
+  ],
+  [
+   "Din ce se formează humusul?",
+   "din resturi putrezite",
+   [
+    "din pietre sparte mărunt",
+    "din apă sărată de mare",
+    "din fumul de la sobă"
+   ],
+   "Humusul vine din frunze și viețuitoare putrezite.",
+   "🍂"
+  ],
+  [
+   "Care animal afânează solul?",
+   "râma",
+   [
+    "broasca",
+    "vrabia",
+    "peștele"
+   ],
+   "Râma sapă tuneluri prin care intră aer și apă.",
+   "🪱"
+  ],
+  [
+   "Unde găsim apă sărată?",
+   "în mări și oceane",
+   [
+    "în izvoarele de munte",
+    "în fântânile din sat",
+    "în picăturile de ploaie"
+   ],
+   "Apa mărilor și a oceanelor este sărată.",
+   "🌊"
+  ],
+  [
+   "Unde găsim apă dulce?",
+   "în râuri și lacuri",
+   [
+    "în mări și în oceane",
+    "în oceanul cel mare",
+    "în Marea Neagră"
+   ],
+   "Râurile, lacurile și izvoarele au apă dulce.",
+   "🏞️"
+  ],
+  [
+   "Cum se numește apa bună de băut?",
+   "potabilă",
+   [
+    "sărată",
+    "subterană",
+    "murdară"
+   ],
+   "Apa potabilă este curată și verificată.",
+   "🚰"
+  ],
+  [
+   "Locul unde apa iese singură din pământ se numește...",
+   "izvor",
+   [
+    "lac",
+    "fântână",
+    "mare"
+   ],
+   "Izvorul e locul unde apa subterană iese la suprafață.",
+   "⛲"
+  ],
+  [
+   "Ce apă este mai multă pe Pământ?",
+   "apa sărată",
+   [
+    "apa dulce",
+    "apa de fântână",
+    "apa de izvor"
+   ],
+   "Cea mai mare parte din apă e sărată, în mări și oceane.",
+   "🌍"
+  ],
+  [
+   "De unde vine apa din fântână?",
+   "de sub pământ",
+   [
+    "din nori direct",
+    "din mare",
+    "de pe acoperiș"
+   ],
+   "Fântâna ajunge la apa subterană.",
+   "🪣"
+  ],
+  [
+   "Apa din râu poate avea microbi, chiar dacă pare limpede.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Nu bem apă din râu sau lac.",
+   "🦠"
+  ],
+  [
+   "Bem apă direct din lac.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Apa din lac poate avea microbi.",
+   "🚫"
+  ],
+  [
+   "Ce se așază la fundul borcanului cu pământ și apă?",
+   "pietricelele",
+   [
+    "humusul",
+    "bulele de aer",
+    "frunzele"
+   ],
+   "Cele mai grele bucăți se așază jos.",
+   "🫙"
+  ],
+  [
+   "Ce plutește sus, în borcanul cu pământ și apă?",
+   "bucățele de humus",
+   [
+    "pietricele rotunde",
+    "nisip greu și ud",
+    "argilă fină și grea"
+   ],
+   "Humusul e ușor și plutește.",
+   "🫙"
+  ],
+  [
+   "Cum se numesc apele de sub pământ?",
+   "ape subterane",
+   [
+    "ape sărate",
+    "ape de mare",
+    "ape de ploaie"
+   ],
+   "Apele de sub pământ se numesc subterane.",
+   "💧"
+  ],
+  [
+   "Pentru ce folosim apa în casă?",
+   "la băut și la spălat",
+   [
+    "la umflat baloane mari",
+    "la vopsit pereții casei",
+    "la încălzit aerul"
+   ],
+   "Bem, gătim și ne spălăm cu apă.",
+   "🚿"
+  ],
+  [
+   "Cine are nevoie de apă, aer și sol?",
+   "plantele, animalele și oamenii",
+   [
+    "numai plantele din grădină",
+    "numai oamenii din orașe",
+    "numai peștii din apă"
+   ],
+   "Fără ele nicio viețuitoare n-ar putea trăi.",
+   "🌍"
+  ],
+  [
+   "Ce cresc în sol?",
+   "plantele",
+   [
+    "norii de ploaie",
+    "peștii",
+    "stelele"
+   ],
+   "Plantele cresc în sol și își iau hrana din el.",
+   "🌱"
+  ],
+  [
+   "Ce fac hidrocentralele cu ajutorul apei?",
+   "curent electric",
+   [
+    "apă sărată de mare",
+    "nisip fin și curat",
+    "humus pentru grădină"
+   ],
+   "Hidrocentralele produc curent cu ajutorul apei.",
+   "⚡"
+  ],
+  [
+   "Pe ce circulă vapoarele?",
+   "pe râuri și mări",
+   [
+    "pe câmpuri arate",
+    "pe vârfuri de munți",
+    "prin aer, ca avionul"
+   ],
+   "Apa e folosită și pentru transport.",
+   "🚢"
+  ],
+  [
+   "Paharul pus cu gura în jos în apă nu se umple. De ce?",
+   "e plin cu aer",
+   [
+    "e spart la fund",
+    "e prea mic",
+    "e făcut din plastic"
+   ],
+   "Aerul din pahar nu lasă apa să intre.",
+   "🥛"
+  ],
+  [
+   "Aerul ne înconjoară peste tot.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Aerul este peste tot în jurul nostru.",
+   "💨"
+  ],
+  [
+   "Solul este gros cât un munte.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Solul este un strat subțire de la suprafață.",
+   "🌱"
+  ],
+  [
+   "Unde se folosește apa la țară, vara?",
+   "la udatul grădinii",
+   [
+    "la umflat roți",
+    "la vopsit gardul",
+    "la uscat fânul"
+   ],
+   "Grădinile și câmpurile se udă cu apă.",
+   "🌻"
+  ],
+  [
+   "Ce înseamnă că solul e fertil?",
+   "e bogat în hrană pentru plante",
+   [
+    "e foarte tare și uscat",
+    "e plin de pietre mari",
+    "e acoperit cu zăpadă"
+   ],
+   "Solul fertil hrănește bine plantele.",
+   "🌾"
+  ],
+  [
+   "Ce face râma în sol?",
+   "sapă tuneluri",
+   [
+    "face cuiburi în copaci",
+    "depune icre",
+    "bea apa"
+   ],
+   "Prin tunelurile râmei intră aer și apă.",
+   "🪱"
+  ],
+  [
+   "Pe unde intră aerul și apa până la rădăcini?",
+   "prin tunelurile râmelor",
+   [
+    "prin frunzele căzute",
+    "prin florile de pe câmp",
+    "prin trunchiul copacilor"
+   ],
+   "Râmele afânează solul.",
+   "🌱"
+  ],
+  [
+   "Ce este o fântână?",
+   "o groapă adâncă până la apa subterană",
+   [
+    "un izvor care iese din munte",
+    "un lac mic din mijlocul satului",
+    "un râu îngust din pădure"
+   ],
+   "Fântâna ajunge la apa de sub pământ.",
+   "🪣"
+  ],
+  [
+   "Fabricile au nevoie de apă.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Multe fabrici folosesc apă.",
+   "🏭"
+  ],
+  [
+   "Ce culoare are aerul curat?",
+   "nu are culoare",
+   [
+    "e albastru închis",
+    "e gri",
+    "e verde"
+   ],
+   "Aerul curat e invizibil, fără culoare.",
+   "💨"
+  ],
+  [
+   "Ce mai conține solul, pe lângă nisip și argilă?",
+   "aer și apă",
+   [
+    "sare și zahăr",
+    "metale și sticlă",
+    "fum și praf"
+   ],
+   "Solul are humus, apă și aer.",
+   "🌱"
+  ],
+  [
+   "Unde găsim ghețari?",
+   "sus în munți și la poli",
+   [
+    "în grădina din spatele casei",
+    "în fântâna din curte",
+    "în pădurea de stejar"
+   ],
+   "Ghețarii sunt apă dulce înghețată.",
+   "🏔️"
+  ],
+  [
+   "Ce apă e într-un ghețar?",
+   "apă dulce înghețată",
+   [
+    "apă sărată de mare",
+    "apă murdară din baltă",
+    "apă caldă de izvor"
+   ],
+   "Ghețarii păstrează apă dulce.",
+   "🧊"
+  ],
+  [
+   "Unde se adună apa de ploaie care se strecoară prin sol?",
+   "sub pământ",
+   [
+    "în nori",
+    "în frunze",
+    "în aer"
+   ],
+   "Apa trece prin sol și se adună în apele subterane.",
+   "🌧️"
+  ],
+  [
+   "De ce avem nevoie de aer?",
+   "ca să respirăm",
+   [
+    "ca să bem",
+    "ca să mâncăm",
+    "ca să dormim pe el"
+   ],
+   "Respirăm oxigenul din aer.",
+   "🫁"
+  ],
+  [
+   "Care este o sursă de apă dulce?",
+   "izvorul",
+   [
+    "marea",
+    "oceanul",
+    "Marea Neagră"
+   ],
+   "Izvorul are apă dulce.",
+   "⛲"
+  ],
+  [
+   "Unde este nisipul în borcanul lăsat o zi?",
+   "jos, cu pietricelele",
+   [
+    "sus, plutind",
+    "la mijloc, cu humusul",
+    "în bule de aer"
+   ],
+   "Nisipul e greu și se așază jos.",
+   "🫙"
+  ],
+  [
+   "Unde este argila în borcan, după o zi?",
+   "deasupra nisipului",
+   [
+    "sub pietricele",
+    "plutind sus, la suprafață",
+    "în bulele de aer"
+   ],
+   "Argila fină se așază mai sus decât nisipul.",
+   "🫙"
+  ],
+  [
+   "Ce viețuitoare trăiesc în sol?",
+   "râmele",
+   [
+    "peștii",
+    "delfinii",
+    "rândunelele"
+   ],
+   "În sol trăiesc multe viețuitoare, ca râmele.",
+   "🪱"
+  ],
+  [
+   "Apa sărată se poate bea.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Apa mării e sărată și nu e bună de băut.",
+   "🌊"
+  ],
+  [
+   "Cu ce gătim mâncarea?",
+   "cu apă",
+   [
+    "cu nisip",
+    "cu argilă",
+    "cu humus"
+   ],
+   "Apa e folosită la gătit.",
+   "🍲"
+  ],
+  [
+   "Ce trebuie să facem cu apa, aerul și solul?",
+   "să avem grijă de ele",
+   [
+    "să le murdărim fără grijă",
+    "să le risipim mereu",
+    "să nu ne pese de ele"
+   ],
+   "Ele sunt mediul nostru de viață.",
+   "💚"
+  ],
+  [
+   "Lacul are apă...",
+   "dulce",
+   [
+    "sărată",
+    "de mare",
+    "potabilă mereu"
+   ],
+   "Lacurile au, de obicei, apă dulce.",
+   "🏞️"
+  ],
+  [
+   "Ce cuvânt înseamnă „apă de sub pământ”?",
+   "subterană",
+   [
+    "potabilă",
+    "sărată",
+    "de suprafață"
+   ],
+   "Subteran înseamnă sub pământ.",
+   "💧"
+  ],
+  [
+   "Cum este aerul de lângă o fabrică ce scoate fum?",
+   "murdar",
+   [
+    "curat ca la munte",
+    "fără niciun gaz",
+    "plin doar de oxigen"
+   ],
+   "Fumul murdărește aerul pe care îl respirăm.",
+   "🏭"
+  ],
+  [
+   "Care ape sunt sărate?",
+   "Marea Neagră",
+   [
+    "izvorul din munte",
+    "pârâul",
+    "fântâna"
+   ],
+   "Marea Neagră are apă sărată.",
+   "🌊"
+  ],
+  [
+   "Ce face aerul din cauciucul bicicletei?",
+   "îl ține umflat",
+   [
+    "îl face mai greu",
+    "îl udă pe dinăuntru",
+    "îl colorează"
+   ],
+   "Aerul umple cauciucul și îl ține tare.",
+   "🚲"
+  ],
+  [
+   "Cine verifică apa potabilă?",
+   "specialiștii, la stațiile de apă",
+   [
+    "copiii, în pauza mare",
+    "peștii care trăiesc în râu",
+    "vântul care bate peste lac"
+   ],
+   "Apa potabilă e curățată și verificată.",
+   "🚰"
+  ],
+  [
+   "Unde e apa în pământul de grădină?",
+   "printre firișoarele de sol",
+   [
+    "doar în pietrele mari",
+    "doar în humusul de sus",
+    "nicăieri, solul e uscat"
+   ],
+   "Solul conține apă și aer.",
+   "🌱"
+  ]
+ ],
+ "normal": [
+  [
+   "Cum dovedești că paharul „gol” are aer în el?",
+   "îl scufunzi cu gura în jos",
+   [
+    "îl umpli până sus cu suc",
+    "îl spargi cu un ciocan",
+    "îl încălzești în cuptor"
+   ],
+   "Apa nu intră în pahar, pentru că e plin cu aer.",
+   "🥛"
+  ],
+  [
+   "Ce se întâmplă dacă scufunzi un pahar gol cu gura în jos în apă?",
+   "apa nu intră în el",
+   [
+    "se umple repede cu apă",
+    "paharul plutește în aer",
+    "apa devine sărată"
+   ],
+   "Aerul din pahar ține apa afară.",
+   "🥛"
+  ],
+  [
+   "Ce dovedește că aerul există, deși nu îl vedem?",
+   "balonul se umflă",
+   [
+    "apa curge la vale",
+    "solul e afânat",
+    "plantele cresc"
+   ],
+   "Aerul umple balonul.",
+   "🎈"
+  ],
+  [
+   "Ce arată bulele care ies din pământul pus în apă?",
+   "că în sol e aer",
+   [
+    "că în sol e sare",
+    "că solul arde",
+    "că solul e metal"
+   ],
+   "Bulele sunt aerul din sol.",
+   "🫧"
+  ],
+  [
+   "Ordinea straturilor în borcan, de jos în sus:",
+   "pietricele, nisip, argilă",
+   [
+    "argilă, nisip, pietricele",
+    "humus, nisip, pietricele",
+    "nisip, humus, argilă"
+   ],
+   "Cele mai grele se așază jos.",
+   "🫙"
+  ],
+  [
+   "De ce se așază pietricelele la fundul borcanului?",
+   "sunt cele mai grele",
+   [
+    "sunt cele mai ușoare",
+    "sunt pline cu aer",
+    "sunt ude"
+   ],
+   "Bucățile grele cad primele.",
+   "🫙"
+  ],
+  [
+   "De ce plutește humusul la suprafață?",
+   "e foarte ușor",
+   [
+    "e foarte greu",
+    "e din metal",
+    "e din sare"
+   ],
+   "Resturile de frunze sunt ușoare și plutesc.",
+   "🍂"
+  ],
+  [
+   "Ce s-ar întâmpla cu plantele într-un sol fără humus?",
+   "ar crește greu",
+   [
+    "ar crește mai repede",
+    "ar face flori mari",
+    "ar avea mai multă hrană"
+   ],
+   "Humusul aduce hrana plantelor.",
+   "🥀"
+  ],
+  [
+   "De ce sunt folositoare râmele pentru grădină?",
+   "afânează solul",
+   [
+    "mănâncă florile",
+    "usucă solul",
+    "strică rădăcinile"
+   ],
+   "Tunelurile lor lasă aerul și apa la rădăcini.",
+   "🪱"
+  ],
+  [
+   "De ce nu bem apă din râu, chiar dacă pare limpede?",
+   "poate avea microbi",
+   [
+    "e prea rece pentru noi",
+    "e sărată",
+    "e prea dulce"
+   ],
+   "Apa limpede poate avea microbi.",
+   "🦠"
+  ],
+  [
+   "Ce deosebește apa potabilă de apa unui lac?",
+   "e curată și verificată",
+   [
+    "e mai sărată decât marea",
+    "e mai caldă",
+    "are mai mulți pești"
+   ],
+   "Apa potabilă e curățată și verificată.",
+   "🚰"
+  ],
+  [
+   "Ce este un izvor?",
+   "locul unde apa subterană iese singură",
+   [
+    "o groapă săpată de om în curte",
+    "un lac foarte mare și adânc",
+    "o mare mică cu apă sărată"
+   ],
+   "La izvor, apa iese singură la suprafață.",
+   "⛲"
+  ],
+  [
+   "Ce deosebire este între izvor și fântână?",
+   "la fântână omul a săpat",
+   [
+    "izvorul e sărat",
+    "fântâna e în mare",
+    "izvorul e făcut de om"
+   ],
+   "Fântâna e săpată de om până la apa subterană.",
+   "🪣"
+  ],
+  [
+   "De unde provine apa subterană?",
+   "din ploaia care trece prin sol",
+   [
+    "din apa sărată a mării",
+    "direct din norii de deasupra",
+    "din fântânile din sat"
+   ],
+   "Ploaia se strecoară prin sol și se adună jos.",
+   "🌧️"
+  ],
+  [
+   "Care sursă NU are apă dulce?",
+   "oceanul",
+   [
+    "izvorul",
+    "lacul",
+    "râul"
+   ],
+   "Oceanul are apă sărată.",
+   "🌊"
+  ],
+  [
+   "Care sursă de apă dulce e înghețată?",
+   "ghețarul",
+   [
+    "izvorul de munte",
+    "pârâul",
+    "fântâna"
+   ],
+   "Ghețarul e apă dulce înghețată.",
+   "🧊"
+  ],
+  [
+   "Care dintre acestea NU este o folosire a apei?",
+   "umflatul balonului",
+   [
+    "gătitul supei",
+    "spălatul pe mâini",
+    "udatul grădinii"
+   ],
+   "Balonul se umflă cu aer, nu cu apă.",
+   "🎈"
+  ],
+  [
+   "Care dintre acestea NU este o folosire a aerului?",
+   "udatul grădinii",
+   [
+    "respirația",
+    "umflatul roților",
+    "uscatul rufelor"
+   ],
+   "Grădina se udă cu apă.",
+   "💨"
+  ],
+  [
+   "Care dintre acestea folosește apa pentru curent electric?",
+   "hidrocentrala",
+   [
+    "fântâna",
+    "moara de vânt",
+    "panoul solar"
+   ],
+   "Hidrocentrala folosește apa.",
+   "⚡"
+  ],
+  [
+   "Care dintre acestea folosește apa pentru transport?",
+   "vaporul",
+   [
+    "avionul",
+    "trenul",
+    "camionul"
+   ],
+   "Vapoarele circulă pe râuri și mări.",
+   "🚢"
+  ],
+  [
+   "Ce se găsește în sol?",
+   "nisip, argilă, humus, apă, aer",
+   [
+    "doar pietre mari și grele",
+    "doar apă și nimic altceva",
+    "doar aer amestecat cu fum"
+   ],
+   "Solul este un amestec.",
+   "🌱"
+  ],
+  [
+   "Completează: Aerul este un amestec de ___.",
+   "gaze",
+   [
+    "lichide",
+    "pietre",
+    "metale"
+   ],
+   "Aerul e format din gaze.",
+   "💨"
+  ],
+  [
+   "Completează: Gazul din aer de care avem nevoie e ___.",
+   "oxigenul",
+   [
+    "fumul",
+    "praful",
+    "vaporii"
+   ],
+   "Respirăm oxigen.",
+   "🫁"
+  ],
+  [
+   "Completează: Solul fertil este bogat în ___.",
+   "humus",
+   [
+    "nisip",
+    "pietre",
+    "sare"
+   ],
+   "Humusul hrănește plantele.",
+   "🌿"
+  ],
+  [
+   "Completează: Apa bună de băut se numește apă ___.",
+   "potabilă",
+   [
+    "sărată",
+    "subterană",
+    "de ploaie"
+   ],
+   "Apa potabilă e sigură.",
+   "🚰"
+  ],
+  [
+   "Completează: Apa de sub pământ se numește apă ___.",
+   "subterană",
+   [
+    "potabilă",
+    "sărată",
+    "dulce de mare"
+   ],
+   "Subteran înseamnă sub pământ.",
+   "💧"
+  ],
+  [
+   "Aerul este un singur gaz.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Aerul e un amestec de gaze.",
+   "💨"
+  ],
+  [
+   "Solul conține și aer.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Bulele din borcan arată aerul din sol.",
+   "🫧"
+  ],
+  [
+   "Apa dulce este mult mai puțină decât apa sărată.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Cea mai mare parte e apă sărată.",
+   "🌍"
+  ],
+  [
+   "Humusul se formează din pietre.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Humusul vine din resturi putrezite de plante și animale.",
+   "🍂"
+  ],
+  [
+   "Ce apă folosim la gătit?",
+   "apa potabilă",
+   [
+    "apa din baltă",
+    "apa mării",
+    "apa din lac"
+   ],
+   "Gătim doar cu apă curată, potabilă.",
+   "🍲"
+  ],
+  [
+   "Ce s-ar întâmpla cu peștii dintr-un lac fără aer dizolvat în apă?",
+   "nu ar putea respira",
+   [
+    "ar crește mult mai mari",
+    "ar ieși din apă",
+    "ar zbura"
+   ],
+   "Peștii folosesc aerul dizolvat în apă.",
+   "🐟"
+  ],
+  [
+   "De ce se mișcă frunzele copacilor în vânt?",
+   "aerul se mișcă",
+   [
+    "apa le împinge",
+    "solul tremură",
+    "frunzele vor"
+   ],
+   "Vântul e aer în mișcare.",
+   "🍃"
+  ],
+  [
+   "Unde e cel mai mult humus: în pădure sau pe stâncă?",
+   "în pădure",
+   [
+    "pe stâncă",
+    "la fel în ambele",
+    "nicăieri"
+   ],
+   "În pădure cad multe frunze care putrezesc.",
+   "🌳"
+  ],
+  [
+   "Ce se întâmplă cu frunzele căzute care putrezesc?",
+   "devin humus",
+   [
+    "devin nisip",
+    "devin pietre",
+    "devin apă sărată"
+   ],
+   "Resturile putrezite formează humusul.",
+   "🍂"
+  ],
+  [
+   "De ce e afânat solul?",
+   "are aer printre firișoare",
+   [
+    "e plin de sare de bucătărie",
+    "e făcut dintr-un metal moale",
+    "e înghețat tot anul"
+   ],
+   "Aerul și tunelurile râmelor afânează solul.",
+   "🌱"
+  ],
+  [
+   "Ce animal te ajută să ai roșii frumoase în grădină?",
+   "râma",
+   [
+    "molia",
+    "păianjenul",
+    "țânțarul"
+   ],
+   "Râma afânează solul.",
+   "🍅"
+  ],
+  [
+   "Ce se întâmplă cu apa de ploaie care cade pe un câmp?",
+   "intră în sol",
+   [
+    "se face nor imediat",
+    "devine sărată",
+    "devine aer"
+   ],
+   "O parte din ploaie intră în sol.",
+   "🌧️"
+  ],
+  [
+   "Bunicii au o fântână în curte. De unde ia ea apa?",
+   "din apa subterană",
+   [
+    "din râul din sat",
+    "din ploaia de azi",
+    "din mare"
+   ],
+   "Fântâna ajunge la apa de sub pământ.",
+   "🪣"
+  ],
+  [
+   "Unde e apă potabilă în casă?",
+   "la robinetul de bucătărie",
+   [
+    "în acvariul cu pești",
+    "în vaza cu flori",
+    "în găleata cu apă de ploaie"
+   ],
+   "La robinet vine apă verificată.",
+   "🚰"
+  ],
+  [
+   "Care e un lucru pe care îl facem cu apa la câmp?",
+   "udăm culturile",
+   [
+    "umflăm baloane",
+    "suflăm frunzele",
+    "încălzim casa"
+   ],
+   "Câmpurile se irigă cu apă.",
+   "🌾"
+  ],
+  [
+   "Care este diferența dintre sol și o piatră mare?",
+   "solul e afânat",
+   [
+    "piatra e afânată",
+    "solul e tare ca fierul",
+    "piatra are humus"
+   ],
+   "Solul e afânat, cu aer și apă.",
+   "🪨"
+  ],
+  [
+   "Ce face soarele cu nisipul din borcan?",
+   "nimic, nisipul stă jos",
+   [
+    "îl transformă în humus",
+    "îl face să plutească",
+    "îl face aer"
+   ],
+   "Nisipul greu stă la fund.",
+   "🫙"
+  ],
+  [
+   "De ce e important solul pentru oameni?",
+   "în el cresc plantele pentru hrană",
+   [
+    "din el facem aerul curat",
+    "în el trăiesc peștii de râu",
+    "din el facem apa sărată"
+   ],
+   "Plantele care ne hrănesc cresc în sol.",
+   "🥕"
+  ],
+  [
+   "Ce simte un copil când suflă în palmă?",
+   "aer cald",
+   [
+    "apă rece",
+    "nisip fin",
+    "nimic"
+   ],
+   "Aerul expirat se simte pe palmă.",
+   "🤚"
+  ],
+  [
+   "Unde se află mările și oceanele pe hartă?",
+   "sunt colorate cu albastru",
+   [
+    "sunt colorate cu verde",
+    "sunt colorate cu maro",
+    "nu sunt pe hartă"
+   ],
+   "Pe hartă, apa e albastră.",
+   "🗺️"
+  ],
+  [
+   "Ce face apa la hidrocentrală?",
+   "învârte turbinele",
+   [
+    "se face sărată imediat",
+    "dispare",
+    "se usucă"
+   ],
+   "Apa învârte turbine care fac curent.",
+   "⚡"
+  ],
+  [
+   "Ce apă sărată este aproape de țara noastră?",
+   "Marea Neagră",
+   [
+    "Dunărea",
+    "lacul Snagov",
+    "Oltul"
+   ],
+   "Marea Neagră are apă sărată.",
+   "🌊"
+  ],
+  [
+   "Care este o apă curgătoare dulce?",
+   "Dunărea",
+   [
+    "Marea Neagră",
+    "oceanul",
+    "Marea Mediterană"
+   ],
+   "Dunărea e un fluviu cu apă dulce.",
+   "🏞️"
+  ],
+  [
+   "Ce ne arată că și solul are apă?",
+   "pământul umed se lipește",
+   [
+    "pământul e uscat mereu",
+    "nu crește nimic",
+    "pământul plutește"
+   ],
+   "Pământul de grădină e umed, conține apă.",
+   "💧"
+  ]
+ ],
+ "greu": [
+  [
+   "Un copil a pus pământ într-un borcan cu apă și l-a lăsat o zi. Ce vede jos?",
+   "pietricele și nisip",
+   [
+    "humus care plutește sus",
+    "bule de aer",
+    "doar apă limpede"
+   ],
+   "Bucățile grele se așază la fund.",
+   "🫙"
+  ],
+  [
+   "Ce arată experimentul cu borcanul despre sol?",
+   "e un amestec de mai multe lucruri",
+   [
+    "e făcut doar din nisip galben",
+    "e făcut doar din apă de ploaie",
+    "e un singur fel de pietricele"
+   ],
+   "Solul are pietre, nisip, argilă, humus, aer și apă.",
+   "🫙"
+  ],
+  [
+   "De ce pământul de pădure e mai negru decât nisipul de pe plajă?",
+   "are mult humus",
+   [
+    "are mult aer",
+    "are multă sare",
+    "e mai ud de mare"
+   ],
+   "Humusul, din frunze putrezite, e închis la culoare.",
+   "🌳"
+  ],
+  [
+   "De ce cresc plantele mai bine într-un sol cu multe râme?",
+   "solul e afânat și aerisit",
+   [
+    "râmele mănâncă buruienile",
+    "râmele udă florile",
+    "râmele fac umbră"
+   ],
+   "Tunelurile duc aer și apă la rădăcini.",
+   "🪱"
+  ],
+  [
+   "Ce s-ar întâmpla dacă solul ar fi complet tasat, fără aer?",
+   "rădăcinile s-ar sufoca",
+   [
+    "plantele ar crește mai repede",
+    "ar apărea mai mult humus",
+    "ar ploua mai des"
+   ],
+   "Rădăcinile au nevoie de aer în sol.",
+   "🥀"
+  ],
+  [
+   "Ana vrea să bea apă dintr-un pârâu limpede, la munte. Ce îi spui?",
+   "poate avea microbi",
+   [
+    "e mereu potabilă",
+    "e sărată, nu e bună",
+    "e prea dulce pentru copii"
+   ],
+   "Apa nefiartă și neverificată poate avea microbi.",
+   "🦠"
+  ],
+  [
+   "Care sursă de apă e potrivită pentru băut, fără grijă?",
+   "robinetul cu apă potabilă",
+   [
+    "balta din parcul de lângă școală",
+    "apa de mare de la plajă",
+    "lacul cu rațe din sat"
+   ],
+   "Apa potabilă e curată și verificată.",
+   "🚰"
+  ],
+  [
+   "De ce nu putem bea apa mării, deși e multă?",
+   "e sărată",
+   [
+    "e prea caldă",
+    "e prea adâncă",
+    "e prea albastră"
+   ],
+   "Apa mării e sărată, nu potabilă.",
+   "🌊"
+  ],
+  [
+   "De ce trebuie să avem grijă de apa dulce?",
+   "e mult mai puțină decât cea sărată",
+   [
+    "e mai multă decât cea sărată",
+    "se face singură din nimic",
+    "nu o folosim deloc"
+   ],
+   "Apa dulce e puțină și o folosim zilnic.",
+   "💧"
+  ],
+  [
+   "Care afirmație este adevărată?",
+   "izvorul aduce apă subterană la suprafață",
+   [
+    "izvorul este o apă foarte sărată",
+    "izvorul e o fântână săpată de om",
+    "izvorul este o parte a mării"
+   ],
+   "La izvor, apa subterană iese singură.",
+   "✅"
+  ],
+  [
+   "Care afirmație este greșită?",
+   "aerul e un singur gaz",
+   [
+    "aerul ne înconjoară",
+    "aerul are oxigen",
+    "vântul e aer care se mișcă"
+   ],
+   "Aerul e un amestec de gaze.",
+   "❌"
+  ],
+  [
+   "Care afirmație este greșită?",
+   "apa limpede e mereu bună de băut",
+   [
+    "apa potabilă e verificată",
+    "apa mării e sărată",
+    "izvorul are apă dulce"
+   ],
+   "Apa limpede poate avea microbi.",
+   "❌"
+  ],
+  [
+   "Care afirmație este adevărată?",
+   "solul conține aer și apă",
+   [
+    "solul conține doar pietre",
+    "solul e un metal",
+    "solul nu are viețuitoare"
+   ],
+   "Solul e un amestec.",
+   "✅"
+  ],
+  [
+   "Care pereche este corectă?",
+   "izvor – apă dulce",
+   [
+    "ocean – apă dulce",
+    "mare – apă potabilă",
+    "fântână – apă sărată"
+   ],
+   "Izvorul are apă dulce.",
+   "✅"
+  ],
+  [
+   "Care pereche este greșită?",
+   "humus – pietre",
+   [
+    "râmă – afânează solul",
+    "aer – oxigen",
+    "izvor – apă subterană"
+   ],
+   "Humusul vine din resturi putrezite, nu din pietre.",
+   "❌"
+  ],
+  [
+   "Care pereche este greșită?",
+   "hidrocentrală – vânt",
+   [
+    "vapor – transport pe apă",
+    "fântână – apă subterană",
+    "balon – aer"
+   ],
+   "Hidrocentrala folosește apa.",
+   "❌"
+  ],
+  [
+   "Ce leagă ploaia de apa din fântână?",
+   "ploaia trece prin sol și ajunge sub pământ",
+   [
+    "fântâna se umple doar din nori",
+    "ploaia face apa din fântână sărată",
+    "nu au nicio legătură între ele"
+   ],
+   "Apa de ploaie se strecoară și se adună sub pământ.",
+   "🪣"
+  ],
+  [
+   "De ce o plantă ținută într-un borcan închis, fără aer, s-ar ofili?",
+   "îi lipsește aerul",
+   [
+    "are prea mult aer",
+    "are prea mult humus",
+    "e prea curat"
+   ],
+   "Și plantele au nevoie de aer.",
+   "🌱"
+  ],
+  [
+   "De ce e bine să lăsăm frunzele să putrezească în colțul grădinii?",
+   "se face humus",
+   [
+    "se face nisip",
+    "se face sare",
+    "se face apă potabilă"
+   ],
+   "Humusul face solul fertil.",
+   "🍂"
+  ],
+  [
+   "Ce probă arată că aerul ocupă loc?",
+   "paharul răsturnat în apă rămâne uscat înăuntru",
+   [
+    "balonul se dezumflă singur în timp",
+    "apa curge mereu din robinet",
+    "nisipul cade la fundul paharului"
+   ],
+   "Aerul din pahar nu lasă apa să intre.",
+   "🥛"
+  ],
+  [
+   "Din ce motiv curge apa din izvor tot anul, chiar fără ploaie azi?",
+   "vine din apa subterană adunată",
+   [
+    "vine direct din norii de azi",
+    "vine din mare",
+    "o toarnă cineva acolo"
+   ],
+   "Apa subterană se adună în timp.",
+   "⛲"
+  ],
+  [
+   "Un copil scufundă un burete uscat în apă și ies bule. Ce arată asta?",
+   "în burete era aer",
+   [
+    "în burete era nisip",
+    "apa a fiert",
+    "buretele s-a topit"
+   ],
+   "Ca solul, buretele are aer în găurele.",
+   "🧽"
+  ],
+  [
+   "Ce animal ar avea de suferit dacă solul ar fi otrăvit?",
+   "râma",
+   [
+    "rândunica din zbor",
+    "peștele de mare",
+    "balena"
+   ],
+   "Râma trăiește în sol.",
+   "🪱"
+  ],
+  [
+   "Ce materie ar lipsi dintr-un sol sterp de deșert, față de cel de pădure?",
+   "humusul",
+   [
+    "nisipul",
+    "pietrele",
+    "aerul"
+   ],
+   "Deșertul are puțin humus.",
+   "🏜️"
+  ],
+  [
+   "De ce nu e bine să aruncăm gunoaie în izvor?",
+   "strică apa dulce",
+   [
+    "face apa mai curată",
+    "crește apa",
+    "ajută peștii"
+   ],
+   "Apa dulce trebuie păstrată curată.",
+   "🚯"
+  ],
+  [
+   "Care e drumul apei până în fântâna bunicii?",
+   "ploaie, sol, apă subterană, fântână",
+   [
+    "mare, nor, fântână, robinet",
+    "robinet, sol, nor, fântână",
+    "fântână, sol, nor, mare"
+   ],
+   "Ploaia se strecoară prin sol până la apa subterană.",
+   "🪣"
+  ],
+  [
+   "Care grupă conține doar ape dulci?",
+   "izvor, râu, lac",
+   [
+    "mare, ocean, lac",
+    "ocean, râu, mare",
+    "mare, izvor, ocean"
+   ],
+   "Marea și oceanul au apă sărată.",
+   "🏞️"
+  ],
+  [
+   "Care grupă conține doar folosiri ale apei?",
+   "băut, gătit, spălat",
+   [
+    "respirat, gătit, spălat",
+    "umflat baloane, băut, spălat",
+    "băut, respirat, zbor"
+   ],
+   "Respirăm aer, umflăm baloane cu aer.",
+   "🚰"
+  ],
+  [
+   "Care grupă conține doar părți ale solului?",
+   "nisip, argilă, humus",
+   [
+    "nisip, nori, humus",
+    "argilă, ploaie, oxigen",
+    "pietre, vânt, nori"
+   ],
+   "Nisip, argilă și humus sunt în sol.",
+   "🌱"
+  ],
+  [
+   "Care dintre acestea dovedește că aerul se mișcă?",
+   "vântul care îndoaie copacii",
+   [
+    "apa care curge încet în râu",
+    "nisipul care cade",
+    "plantele care cresc"
+   ],
+   "Vântul este aer în mișcare.",
+   "🌬️"
+  ],
+  [
+   "De ce un balon umflat e mai greu de strâns decât unul dezumflat?",
+   "aerul din el ocupă loc",
+   [
+    "balonul s-a făcut din fier",
+    "e plin de apă",
+    "e mai rece"
+   ],
+   "Aerul din balon ocupă loc și îl ține umflat.",
+   "🎈"
+  ],
+  [
+   "De ce plutește pe apă un balon umflat?",
+   "e plin de aer",
+   [
+    "e plin de nisip",
+    "e plin de humus",
+    "e foarte greu"
+   ],
+   "Aerul e ușor și ține balonul la suprafață.",
+   "🎈"
+  ],
+  [
+   "Ce înseamnă „mediu de viață” pentru apă, aer și sol?",
+   "locul și condițiile în care trăim",
+   [
+    "un fel de pește din râurile noastre",
+    "o hartă a țării cu munți",
+    "o lecție de matematică grea"
+   ],
+   "Apa, aerul și solul ne permit să trăim.",
+   "🌍"
+  ],
+  [
+   "Ce s-ar întâmpla dacă un lac s-ar murdări de tot?",
+   "n-ar mai fi bun pentru viețuitoare",
+   [
+    "ar deveni apă potabilă",
+    "ar avea mult mai mulți pești",
+    "s-ar face un izvor"
+   ],
+   "Apa murdară face rău viețuitoarelor.",
+   "⚠️"
+  ],
+  [
+   "Care este cea mai bună dovadă că solul conține apă?",
+   "pământul strâns în pumn lasă urme ude",
+   [
+    "pământul are o culoare maro",
+    "în sol cresc flori și legume",
+    "pământul are multe pietre mici"
+   ],
+   "Pământul umed lasă apă în palmă.",
+   "✋"
+  ],
+  [
+   "De ce argila se așază deasupra nisipului în borcan?",
+   "e mai fină și mai ușoară",
+   [
+    "e mai grea decât pietrele",
+    "plutește ca humusul",
+    "se topește în apă"
+   ],
+   "Bucățile fine cad mai încet și se așază deasupra.",
+   "🫙"
+  ],
+  [
+   "Câte straturi principale vezi în borcan, de la fund la humus: pietricele, nisip, argilă, humus?",
+   "4",
+   [
+    "2",
+    "3",
+    "5"
+   ],
+   "Pietricele, nisip, argilă și humus: 4.",
+   "🫙"
+  ],
+  [
+   "Mihai spune: „Aerul nu există, pentru că nu îl văd.” Cum îi arăți că greșește?",
+   "umfli un balon",
+   [
+    "bei un pahar cu apă",
+    "pui pământ în borcan",
+    "aprinzi lumina"
+   ],
+   "Balonul umflat arată că aerul ocupă loc.",
+   "🎈"
+  ],
+  [
+   "De ce e bine să plantăm copaci pe un deal?",
+   "rădăcinile țin solul pe loc",
+   [
+    "copacii fac apa din sol sărată",
+    "copacii usucă solul",
+    "copacii alungă râmele"
+   ],
+   "Rădăcinile împiedică ploaia să ia solul.",
+   "🌳"
+  ],
+  [
+   "Care sursă de apă se reface din ploaie și din apa subterană?",
+   "izvorul",
+   [
+    "marea moartă",
+    "apa din sticlă",
+    "apa din pahar"
+   ],
+   "Izvorul e alimentat de apa subterană.",
+   "⛲"
+  ],
+  [
+   "De ce trebuie fiartă apa luată dintr-o fântână veche, neverificată?",
+   "poate avea microbi",
+   [
+    "ca să fie sărată",
+    "ca să fie mai rece",
+    "ca să se facă humus"
+   ],
+   "Fierberea omoară microbii.",
+   "🦠"
+  ],
+  [
+   "Ce ar fi cel mai greu fără aer?",
+   "să respirăm",
+   [
+    "să citim",
+    "să desenăm",
+    "să ne pieptănăm"
+   ],
+   "Fără oxigen nu putem trăi.",
+   "🫁"
+  ],
+  [
+   "Ce viețuitoare au nevoie de apă?",
+   "toate viețuitoarele",
+   [
+    "doar peștii din apă",
+    "doar plantele",
+    "doar oamenii"
+   ],
+   "Fără apă, nimic viu nu poate trăi.",
+   "💧"
+  ],
+  [
+   "Ce se schimbă în borcan după o zi, față de primul minut?",
+   "apa se limpezește și apar straturi",
+   [
+    "apa devine sărată ca la mare",
+    "apar pești mici în borcan",
+    "pământul dispare de tot"
+   ],
+   "Bucățile se așază, apa se limpezește.",
+   "🫙"
+  ],
+  [
+   "Unde ar crește mai bine morcovii: în nisip curat sau în sol cu humus?",
+   "în sol cu humus",
+   [
+    "în nisip curat",
+    "pe o piatră",
+    "în apă sărată"
+   ],
+   "Humusul hrănește plantele.",
+   "🥕"
+  ],
+  [
+   "Ce culoare au bulele de aer care ies din sol în borcan?",
+   "sunt transparente",
+   [
+    "sunt negre ca fumul",
+    "sunt verzi",
+    "sunt maro"
+   ],
+   "Aerul nu are culoare.",
+   "🫧"
+  ],
+  [
+   "Ce fel de apă ar trebui să aibă un acvariu cu pești de râu?",
+   "apă dulce și curată",
+   [
+    "apă de mare, sărată",
+    "apă sărată",
+    "apă cu săpun"
+   ],
+   "Peștii de râu trăiesc în apă dulce.",
+   "🐟"
+  ],
+  [
+   "De ce în mare se plutește mai ușor decât în lac?",
+   "apa e sărată",
+   [
+    "apa e dulce",
+    "e mai puțină apă",
+    "apa e mai rece"
+   ],
+   "Apa sărată ține mai bine la suprafață.",
+   "🌊"
+  ],
+  [
+   "De ce ar fi greu de trăit pe un pământ fără sol?",
+   "n-ar crește plante",
+   [
+    "n-ar mai bate vântul",
+    "n-ar mai fi apă sărată",
+    "n-ar mai fi nori"
+   ],
+   "Plantele cresc în sol și ne hrănesc.",
+   "🌾"
+  ],
+  [
+   "Care este o sursă de apă subterană folosită de om?",
+   "fântâna",
+   [
+    "marea",
+    "oceanul",
+    "norul"
+   ],
+   "Fântâna ajunge la apa subterană.",
+   "🪣"
+  ],
+  [
+   "Ce se întâmplă cu bulele din borcan după ce pui pământul în apă?",
+   "ies la suprafață",
+   [
+    "cad la fundul borcanului",
+    "devin nisip",
+    "devin humus"
+   ],
+   "Aerul e ușor și urcă.",
+   "🫧"
+  ],
+  [
+   "De ce nu vedem aerul, dar îl simțim pe față la bicicletă?",
+   "aerul se mișcă pe lângă noi",
+   [
+    "aerul e albastru și rece",
+    "aerul e ud",
+    "aerul e cald mereu"
+   ],
+   "Când mergem repede, simțim aerul care ne lovește fața.",
+   "🚲"
+  ],
+  [
+   "Care e ordinea corectă: ploaia cade, ___, apa ajunge sub pământ.",
+   "apa trece prin sol",
+   [
+    "apa urcă în nori",
+    "apa devine sărată",
+    "apa se face humus"
+   ],
+   "Apa se strecoară prin sol.",
+   "🌧️"
+  ],
+  [
+   "Care este rolul argilei în sol?",
+   "ține apa în sol",
+   [
+    "face solul sărat",
+    "aduce aer",
+    "face bule"
+   ],
+   "Argila fină reține apa.",
+   "🫙"
+  ]
+ ]
+}

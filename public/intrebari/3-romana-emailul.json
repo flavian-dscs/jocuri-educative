@@ -1,0 +1,1770 @@
+{
+ "id": "3-romana-emailul",
+ "titlu": "Emailul: un mesaj trimis pe calculator",
+ "clasa": 3,
+ "materie": "romana",
+ "usor": [
+  [
+   "Ce este un email?",
+   "o scrisoare electronică",
+   [
+    "o carte poștală cu timbru, trimisă prin poștă",
+    "un afiș",
+    "o invitație pe hârtie"
+   ],
+   "Se trimite de pe calculator, tabletă sau telefon.",
+   "📧"
+  ],
+  [
+   "Cât de repede ajunge un email?",
+   "în câteva secunde",
+   [
+    "în câteva zile, ca o scrisoare pe hârtie",
+    "într-o lună",
+    "niciodată"
+   ],
+   "Ajunge oriunde în lume, repede.",
+   "⚡"
+  ],
+  [
+   "De pe ce putem trimite un email?",
+   "de pe calculator, tabletă sau telefon",
+   [
+    "doar de la oficiul poștal, cu timbru",
+    "de pe tablă",
+    "de pe o carte"
+   ],
+   "E o scrisoare electronică.",
+   "💻"
+  ],
+  [
+   "Ce ne trebuie ca să trimitem un email?",
+   "adresa de email a destinatarului",
+   [
+    "adresa casei lui, cu strada și numărul",
+    "un timbru",
+    "un plic"
+   ],
+   "Adresa de email.",
+   "📇"
+  ],
+  [
+   "Ce semn are orice adresă de email?",
+   "a rond",
+   [
+    "semnul întrebării, la sfârșit",
+    "linia de dialog",
+    "virgula"
+   ],
+   "Semnul @ arată ca un a încolăcit.",
+   "@"
+  ],
+  [
+   "Cum se scrie o adresă de email?",
+   "legat, fără spații",
+   [
+    "cu spații între cuvinte, ca o propoziție",
+    "cu litere de tipar mari",
+    "pe mai multe rânduri"
+   ],
+   "Adresa se scrie legat.",
+   "🔗"
+  ],
+  [
+   "Câte părți are o adresă de email?",
+   "trei",
+   [
+    "două, numele și parola",
+    "cinci",
+    "una"
+   ],
+   "Numele, a rond, serviciul.",
+   "3️⃣"
+  ],
+  [
+   "Ce e la începutul adresei de email?",
+   "un nume",
+   [
+    "semnul a rond, mereu primul",
+    "serviciul de email",
+    "parola"
+   ],
+   "Întâi numele.",
+   "👤"
+  ],
+  [
+   "Ce e la sfârșitul adresei de email?",
+   "numele serviciului de email",
+   [
+    "numele persoanei, după a rond",
+    "parola",
+    "data"
+   ],
+   "La sfârșit e serviciul.",
+   "🏁"
+  ],
+  [
+   "Cum arată semnul a rond?",
+   "ca un a încolăcit",
+   [
+    "ca un semn al întrebării întors",
+    "ca o stea",
+    "ca o linie"
+   ],
+   "Semnul @.",
+   "@"
+  ],
+  [
+   "În ce căsuță scriem adresa celui care primește?",
+   "Către",
+   [
+    "Subiect, unde scriem despre ce e mesajul",
+    "Atașament",
+    "Trimite"
+   ],
+   "Căsuța Către.",
+   "➡️"
+  ],
+  [
+   "Ce scriem în căsuța Subiect?",
+   "despre ce e mesajul",
+   [
+    "parola emailului nostru, ca s-o știe",
+    "adresa noastră",
+    "numele bunicii"
+   ],
+   "În câteva cuvinte.",
+   "📝"
+  ],
+  [
+   "Ce vede bunicul înainte să deschidă emailul?",
+   "subiectul",
+   [
+    "atașamentul deschis, cu desenul mare",
+    "tot mesajul",
+    "parola Sofiei"
+   ],
+   "Subiectul spune despre ce e.",
+   "👀"
+  ],
+  [
+   "Cum se numește fișierul trimis împreună cu emailul?",
+   "atașament",
+   [
+    "subiect, scris în căsuța lui",
+    "timbru",
+    "plic"
+   ],
+   "Un fișier prins de email.",
+   "📎"
+  ],
+  [
+   "Ce buton apăsăm ca să plece emailul?",
+   "Trimite",
+   [
+    "Șterge, ca să-l trimitem",
+    "Subiect",
+    "Către"
+   ],
+   "Apăsăm Trimite.",
+   "➤"
+  ],
+  [
+   "Ce înseamnă un mesaj scris numai cu majuscule?",
+   "pare strigat",
+   [
+    "e mai politicos și mai frumos",
+    "e mai scurt",
+    "e mai ușor de citit"
+   ],
+   "Pe internet, majusculele par strigăt.",
+   "📢"
+  ],
+  [
+   "Cui spui parola emailului?",
+   "doar părinților",
+   [
+    "colegilor de bancă, ca s-o știe și ei",
+    "oricui o cere",
+    "pe tablă, tuturor"
+   ],
+   "Parola e secretă, ca o cheie.",
+   "🔑"
+  ],
+  [
+   "Cum îi scrii unui adult pe care îl respecți?",
+   "cu forma de politețe",
+   [
+    "numai cu majuscule, ca să se vadă bine",
+    "fără salut",
+    "cu glume"
+   ],
+   "„Stimată doamnă...”",
+   "🎩"
+  ],
+  [
+   "Primești un email de la un necunoscut, cu un link. Ce faci?",
+   "îl arăt unui adult",
+   [
+    "apăs repede pe link, să văd ce e acolo",
+    "răspund imediat",
+    "îl trimit colegilor"
+   ],
+   "Nu apăsăm pe nimic din el.",
+   "⚠️"
+  ],
+  [
+   "Ce faci cu parola emailului tău?",
+   "o păstrez secretă",
+   [
+    "o spun colegilor ca să mă ajute",
+    "o scriu pe tablă",
+    "o pun pe un afiș"
+   ],
+   "Parola e ca o cheie.",
+   "🔒"
+  ],
+  [
+   "Cu cine scriem emailuri?",
+   "împreună cu un adult din familie",
+   [
+    "singuri, fără să știe nimeni din familie",
+    "cu oricine de pe internet",
+    "cu necunoscuți"
+   ],
+   "E o regulă de siguranță.",
+   "👨‍👩‍👧"
+  ],
+  [
+   "Cui trimitem emailuri?",
+   "doar persoanelor pe care le cunoaștem",
+   [
+    "oricui găsim pe internet, chiar dacă nu-l cunoaștem",
+    "necunoscuților",
+    "nimănui"
+   ],
+   "E o regulă de siguranță.",
+   "🤝"
+  ],
+  [
+   "Cui i-a scris Sofia emailul din lecție?",
+   "bunicului ei",
+   [
+    "doamnei învățătoare, despre proiect",
+    "verișoarei",
+    "colegului"
+   ],
+   "„Dragă bunicule,”",
+   "👴"
+  ],
+  [
+   "Ce i-a trimis Sofia bunicului?",
+   "desenul cu care a luat premiul al doilea",
+   [
+    "o carte poștală de la mare, cu timbru",
+    "un tort",
+    "o invitație"
+   ],
+   "Ca atașament: desen.jpg.",
+   "🎨"
+  ],
+  [
+   "Ce subiect a scris Sofia?",
+   "Desenul meu de la concurs",
+   [
+    "Salut, bunicule, ce mai faci?",
+    "Ceva pentru tine",
+    "Fără subiect"
+   ],
+   "Subiectul spune despre ce e mesajul.",
+   "📝"
+  ],
+  [
+   "Cu ce a pictat Sofia desenul?",
+   "cu acuarele",
+   [
+    "cu creioane cerate, colorate",
+    "cu cariocă",
+    "cu creionul"
+   ],
+   "„L-am pictat cu acuarele, ca tine!”",
+   "🖌️"
+  ],
+  [
+   "Ce premiu a luat Sofia la concurs?",
+   "premiul al doilea",
+   [
+    "premiul întâi, cel mai mare",
+    "premiul al treilea",
+    "o mențiune"
+   ],
+   "„...am luat premiul al doilea.”",
+   "🥈"
+  ],
+  [
+   "Cu ce adresare începe emailul Sofiei?",
+   "Dragă bunicule,",
+   [
+    "Stimate domnule bunic,",
+    "Te îmbrățișez,",
+    "Sofia"
+   ],
+   "Formula de adresare.",
+   "💌"
+  ],
+  [
+   "Cu ce încheiere termină Sofia?",
+   "Te îmbrățișez,",
+   [
+    "Dragă bunicule,",
+    "Desenul meu de la concurs",
+    "Trimite"
+   ],
+   "Încheierea vine înainte de nume.",
+   "🤗"
+  ],
+  [
+   "Cum se numește atașamentul Sofiei?",
+   "desen.jpg",
+   [
+    "bunicul.ion@exemplu.ro",
+    "Desenul meu de la concurs",
+    "Trimite"
+   ],
+   "Fișierul prins de email.",
+   "📎"
+  ],
+  [
+   "Care e adresa de email a bunicului din lecție?",
+   "bunicul.ion@exemplu.ro",
+   [
+    "bunicul ion exemplu ro, cu spații",
+    "Desenul meu de la concurs",
+    "desen.jpg"
+   ],
+   "Are nume, a rond și serviciu.",
+   "📧"
+  ],
+  [
+   "Îi trimiți doamnei învățătoare proiectul despre animale. Ce subiect alegi?",
+   "Proiectul despre animale",
+   [
+    "Salut",
+    "Ceva pentru tine",
+    "Bună ziua, doamna învățătoare, iată ceva"
+   ],
+   "Subiectul spune despre ce e.",
+   "🐾"
+  ],
+  [
+   "Ce părți are mesajul unui email?",
+   "adresare, conținut, încheiere, nume",
+   [
+    "doar un desen și un buton",
+    "timbru și plic",
+    "doar subiectul"
+   ],
+   "Ca la o scrisoare.",
+   "✉️"
+  ],
+  [
+   "Cum scrii un mesaj ca să nu pară strigat?",
+   "cu litere mici, cu majusculă la început",
+   [
+    "numai cu majuscule, ca să se vadă bine de departe pe ecran",
+    "cu zece semne ale exclamării",
+    "fără nicio literă mică, peste tot"
+   ],
+   "Majusculele par strigăt.",
+   "✔️"
+  ],
+  [
+   "Ce faci cu un email de la cineva necunoscut?",
+   "nu-l deschid și îl arăt unui adult",
+   [
+    "îl deschid repede și apăs pe tot ce găsesc în el",
+    "îi răspund",
+    "îl trimit mai departe"
+   ],
+   "Siguranța e importantă.",
+   "🛡️"
+  ],
+  [
+   "Cu ce seamănă parola emailului?",
+   "cu o cheie",
+   [
+    "cu un afiș pe care îl vede toată lumea",
+    "cu un timbru",
+    "cu un subiect"
+   ],
+   "Cheia se păstrează la tine.",
+   "🔑"
+  ],
+  [
+   "Ce poate fi un atașament?",
+   "fotografia unui desen",
+   [
+    "un timbru lipit pe ecranul calculatorului",
+    "o adresă de casă",
+    "un plic"
+   ],
+   "Un fișier prins de email.",
+   "🖼️"
+  ],
+  [
+   "Ce trebuie să verifici înainte să apeși Trimite?",
+   "adresa și mesajul",
+   [
+    "culoarea ecranului și luminozitatea lui",
+    "ora",
+    "vremea"
+   ],
+   "Recitim totul.",
+   "🔍"
+  ],
+  [
+   "Adevărat sau fals? Un email ajunge mai repede decât o scrisoare pe hârtie.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Ajunge în câteva secunde.",
+   "✅"
+  ],
+  [
+   "Adevărat sau fals? Adresa de email se scrie cu spații între cuvinte.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Se scrie legat.",
+   "❌"
+  ],
+  [
+   "Adevărat sau fals? Parola emailului o putem spune colegilor.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Parola e secretă.",
+   "❌"
+  ],
+  [
+   "Adevărat sau fals? Un email poate avea un atașament.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "De exemplu un desen.",
+   "✅"
+  ],
+  [
+   "Cui vrea copilul din lecție să-i scrie un email?",
+   "verișoarei, cu mama lângă el",
+   [
+    "bunicului, singur, noaptea",
+    "unui necunoscut",
+    "doamnei directoare"
+   ],
+   "„...cu mama lângă mine!”",
+   "👧"
+  ],
+  [
+   "Ce scrie Sofia după „Dragă bunicule,”?",
+   "conținutul mesajului",
+   [
+    "încheierea și numele ei, Sofia",
+    "subiectul",
+    "adresa"
+   ],
+   "Conținutul spune ce vrea să transmită.",
+   "✏️"
+  ],
+  [
+   "Cum semnează Sofia emailul?",
+   "Sofia",
+   [
+    "bunicul Ion, cu adresa lui",
+    "Bipo",
+    "Desenul meu"
+   ],
+   "Numele de la sfârșit.",
+   "✍️"
+  ],
+  [
+   "Ce adresare e potrivită pentru un email către doamna învățătoare?",
+   "Stimată doamnă învățătoare,",
+   [
+    "Hei, doamnă, ce faci?",
+    "Salut!",
+    "DRAGĂ DOAMNĂ!"
+   ],
+   "Forma de politețe.",
+   "👩‍🏫"
+  ],
+  [
+   "Ce adresare e potrivită pentru un email către un prieten?",
+   "Dragă Andrei,",
+   [
+    "Stimate domnule Andrei, cu respect",
+    "HEI ANDREI!",
+    "Domnule,"
+   ],
+   "Pentru prieteni: „Dragă”.",
+   "💌"
+  ],
+  [
+   "Unde e un email trimis mai repede: la bunicul din alt oraș sau la cel din altă țară?",
+   "la fel de repede",
+   [
+    "la cel din alt oraș, mult mai repede decât în altă țară",
+    "la cel din altă țară",
+    "niciunde"
+   ],
+   "Ajunge oriunde în câteva secunde.",
+   "🌍"
+  ],
+  [
+   "Ce lipsește din adresa „bunicul.ion exemplu.ro”?",
+   "semnul a rond",
+   [
+    "numele persoanei, la început",
+    "spațiile dintre cuvinte",
+    "parola"
+   ],
+   "Fără @, nu e adresă de email.",
+   "@"
+  ],
+  [
+   "Ce face butonul Trimite?",
+   "trimite emailul",
+   [
+    "șterge tot mesajul scris, ca să-l rescriem",
+    "deschide atașamentul",
+    "scrie subiectul"
+   ],
+   "Apăsăm Trimite, și gata!",
+   "➤"
+  ]
+ ],
+ "normal": [
+  [
+   "Care adresă de email e scrisă corect?",
+   "ana.pop@exemplu.ro",
+   [
+    "ana pop @ exemplu . ro",
+    "ana.pop.exemplu.ro",
+    "ANA POP EXEMPLU"
+   ],
+   "Legat, cu a rond.",
+   "✔️"
+  ],
+  [
+   "Care adresă de email NU e scrisă corect?",
+   "radu mihai@exemplu.ro",
+   [
+    "radu.mihai@exemplu.ro",
+    "radu@exemplu.ro",
+    "radum@exemplu.ro"
+   ],
+   "Are un spațiu.",
+   "❌"
+  ],
+  [
+   "Ce parte a adresei „maria.ion@exemplu.ro” e numele?",
+   "maria.ion",
+   [
+    "exemplu.ro, după semnul a rond",
+    "@",
+    ".ro"
+   ],
+   "Numele e înainte de @.",
+   "👤"
+  ],
+  [
+   "Ce parte a adresei „maria.ion@exemplu.ro” e serviciul de email?",
+   "exemplu.ro",
+   [
+    "maria.ion, la început, înainte de @",
+    "@",
+    "maria"
+   ],
+   "Serviciul e după @.",
+   "🏁"
+  ],
+  [
+   "Care subiect e cel mai clar pentru un email despre tema la română?",
+   "Tema la română",
+   [
+    "Salut, ce mai faci, ți-am trimis ceva interesant azi?",
+    "Ceva",
+    "Fără titlu"
+   ],
+   "Subiectul spune despre ce e mesajul, pe scurt.",
+   "📝"
+  ],
+  [
+   "Care subiect NU e clar?",
+   "Ceva pentru tine",
+   [
+    "Tema la matematică",
+    "Fotografiile din excursie",
+    "Invitație la ziua mea"
+   ],
+   "Nu spune despre ce e mesajul.",
+   "❓"
+  ],
+  [
+   "Ce subiect ai alege pentru un email cu fotografii din excursie?",
+   "Fotografiile din excursie",
+   [
+    "Salut, sunt eu, ți-am scris de pe tableta mamei, azi",
+    "Hei",
+    "Ceva"
+   ],
+   "Clar și scurt.",
+   "📸"
+  ],
+  [
+   "Ce ar trimite Sofia ca atașament dacă vrea să arate o poză de la mare?",
+   "fotografia de la mare",
+   [
+    "o scrisoare în plic, cu timbru și adresă",
+    "un timbru",
+    "o vedere de hârtie"
+   ],
+   "Atașamentul e un fișier.",
+   "🏖️"
+  ],
+  [
+   "Ce urmează după ce ai scris subiectul?",
+   "mesajul",
+   [
+    "butonul Trimite, apăsat imediat, fără mesaj",
+    "parola",
+    "adresa casei"
+   ],
+   "Apoi scriem mesajul.",
+   "✏️"
+  ],
+  [
+   "Care e ordinea pașilor ca să trimiți un email?",
+   "Către, Subiect, mesajul, atașamentul, Trimite",
+   [
+    "Trimite, Subiect, mesajul, Către, apoi atașamentul, la sfârșit",
+    "atașamentul, Trimite, Către",
+    "mesajul, Trimite"
+   ],
+   "Ordinea din lecție.",
+   "🔢"
+  ],
+  [
+   "Ce are în comun emailul cu scrisoarea pe hârtie?",
+   "adresarea, conținutul, încheierea și numele",
+   [
+    "timbrul, plicul lipit, poștașul și codul poștal al orașului",
+    "poștașul",
+    "codul poștal"
+   ],
+   "Mesajul are aceleași părți.",
+   "⭕"
+  ],
+  [
+   "Ce deosebește emailul de scrisoarea pe hârtie?",
+   "emailul ajunge în câteva secunde, fără poștaș",
+   [
+    "emailul are nevoie de timbru și de plic, ca scrisoarea",
+    "nimic",
+    "scrisoarea e electronică"
+   ],
+   "Emailul e electronic.",
+   "⚖️"
+  ],
+  [
+   "De ce nu scriem tot mesajul cu majuscule?",
+   "pe internet, textul cu litere mari pare strigat",
+   [
+    "pentru că literele mari nu se văd pe ecran",
+    "pentru că e interzis de lege",
+    "din obicei"
+   ],
+   "Nu vrem să părem că strigăm.",
+   "📢"
+  ],
+  [
+   "Ce ar trebui să schimbi la mesajul „MULȚUMESC PENTRU CADOU!”?",
+   "să-l scriu cu litere mici, doar cu majusculă la început",
+   [
+    "să-l scriu și mai mare, cu toate literele îngroșate",
+    "nimic",
+    "să-l șterg"
+   ],
+   "Majusculele par strigăt.",
+   "✏️"
+  ],
+  [
+   "Ce ar trebui să faci dacă un necunoscut îți cere parola pe email?",
+   "nu i-o dau și îi spun unui adult",
+   [
+    "i-o dau repede, ca să nu se supere pe mine",
+    "îi cer și eu parola lui",
+    "răspund cu majuscule"
+   ],
+   "Parola e secretă.",
+   "🚫"
+  ],
+  [
+   "De ce scriem emailuri împreună cu un adult din familie?",
+   "ca să fim în siguranță pe internet",
+   [
+    "pentru că emailurile sunt prea grele pentru copii mereu",
+    "ca să ne laude",
+    "fără motiv"
+   ],
+   "E o regulă de siguranță.",
+   "🛡️"
+  ],
+  [
+   "Ce faci dacă primești un email de la un necunoscut care spune că ai câștigat un premiu?",
+   "îl arăt unui adult și nu apăs pe nimic",
+   [
+    "apăs pe link ca să primesc premiul cât mai repede",
+    "răspund cu datele mele",
+    "îl trimit prietenilor"
+   ],
+   "Necunoscuții pot fi periculoși.",
+   "⚠️"
+  ],
+  [
+   "Ce formulă de încheiere e potrivită într-un email către doamna învățătoare?",
+   "Cu respect, Ana",
+   [
+    "Pa, pa, te pup, ne vedem mâine la școală!",
+    "HEI!",
+    "Te îmbrățișez, Ana"
+   ],
+   "Formă de politețe.",
+   "🎩"
+  ],
+  [
+   "Ce formulă de încheiere e potrivită într-un email către bunicul?",
+   "Te îmbrățișez,",
+   [
+    "Cu deosebit respect și considerație,",
+    "Stimate domn,",
+    "Hei!"
+   ],
+   "Pentru cei dragi.",
+   "🤗"
+  ],
+  [
+   "Ce faci după ce ai scris emailul, înainte de Trimite?",
+   "recitesc mesajul",
+   [
+    "apăs de mai multe ori pe Trimite, ca să plece mai repede",
+    "șterg subiectul",
+    "închid calculatorul"
+   ],
+   "Așa găsim greșelile.",
+   "🔍"
+  ],
+  [
+   "Ce s-ar întâmpla dacă greșești o literă în adresa de email?",
+   "emailul n-ar ajunge la persoana dorită",
+   [
+    "emailul ar ajunge oricum, calculatorul ghicește adresa",
+    "ar ajunge mai repede",
+    "nimic"
+   ],
+   "Adresa trebuie scrisă exact.",
+   "❌"
+  ],
+  [
+   "Ce ar trebui să scrie Sofia ca bunicul să știe cine i-a scris?",
+   "numele ei, la sfârșit",
+   [
+    "parola ei de la email, la început",
+    "adresa ei de acasă",
+    "nimic"
+   ],
+   "Numele încheie mesajul.",
+   "✍️"
+  ],
+  [
+   "Ce mesaj e potrivit pentru doamna învățătoare?",
+   "Stimată doamnă învățătoare, vă trimit proiectul despre animale. Cu respect, Radu",
+   [
+    "HEI, UITE PROIECTUL MEU DESPRE ANIMALE, SPER SĂ-ȚI PLACĂ MULT, PA PA!",
+    "Salut, ia proiectul.",
+    "Proiectul"
+   ],
+   "Forma de politețe.",
+   "🐾"
+  ],
+  [
+   "Ce mesaj NU e potrivit pentru doamna învățătoare?",
+   "HEI, VEZI CĂ ȚI-AM TRIMIS PROIECTUL!",
+   [
+    "Stimată doamnă învățătoare,",
+    "Vă trimit proiectul.",
+    "Cu respect, Radu"
+   ],
+   "E strigat și nepoliticos.",
+   "❌"
+  ],
+  [
+   "Ce înseamnă „electronic” în „scrisoare electronică”?",
+   "trimisă cu ajutorul calculatorului sau telefonului",
+   [
+    "scrisă de mână cu stiloul, pusă în plic și dusă de poștaș până acasă",
+    "trimisă cu porumbelul",
+    "lipită pe perete"
+   ],
+   "Emailul e electronic.",
+   "💻"
+  ],
+  [
+   "Adevărat sau fals? În căsuța Subiect scriem adresa destinatarului.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Adresa se scrie în căsuța Către.",
+   "❌"
+  ],
+  [
+   "Adevărat sau fals? Dacă scriem unui adult respectat, folosim forma de politețe.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "„Stimată doamnă...”",
+   "✅"
+  ],
+  [
+   "Adevărat sau fals? Un text scris numai cu majuscule pare strigat.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "De aceea nu-l scriem așa.",
+   "✅"
+  ],
+  [
+   "Adevărat sau fals? Putem deschide orice link primit de la necunoscuți.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Îl arătăm unui adult.",
+   "❌"
+  ],
+  [
+   "Ce scrie Sofia ca să-i spună bunicului cum a făcut desenul?",
+   "L-am pictat cu acuarele, ca tine!",
+   [
+    "Dragă bunicule,",
+    "Te îmbrățișez,",
+    "Desenul meu de la concurs, cel cu care am luat premiu"
+   ],
+   "Conținutul mesajului.",
+   "🖌️"
+  ],
+  [
+   "Ce ne arată fraza „ca tine!” din emailul Sofiei?",
+   "că și bunicul pictează cu acuarele",
+   [
+    "că bunicul nu a pictat niciodată nimic în viața lui",
+    "că Sofia e supărată",
+    "că desenul e al bunicului"
+   ],
+   "Sofia face legătura cu bunicul.",
+   "🎨"
+  ],
+  [
+   "Ce faci dacă nu știi adresa de email a verișoarei?",
+   "o întreb pe mama sau pe verișoară",
+   [
+    "inventez o adresă care sună frumos, oricare",
+    "o caut pe internet la întâmplare",
+    "nu-i mai scriu"
+   ],
+   "Adresa trebuie să fie exactă.",
+   "❓"
+  ],
+  [
+   "Ce nu scriem niciodată într-un email?",
+   "parola noastră",
+   [
+    "adresarea „Dragă bunicule,”",
+    "numele nostru",
+    "subiectul"
+   ],
+   "Parola e secretă.",
+   "🔒"
+  ],
+  [
+   "Ce informație e pusă la Către în emailul Sofiei?",
+   "bunicul.ion@exemplu.ro",
+   [
+    "Desenul meu de la concurs, despre premiu",
+    "desen.jpg",
+    "Sofia"
+   ],
+   "Adresa destinatarului.",
+   "➡️"
+  ],
+  [
+   "Ce informație e pusă la Subiect în emailul Sofiei?",
+   "Desenul meu de la concurs",
+   [
+    "bunicul.ion@exemplu.ro, adresa bunicului",
+    "desen.jpg",
+    "Te îmbrățișez"
+   ],
+   "Despre ce e mesajul.",
+   "📝"
+  ],
+  [
+   "Ce înseamnă că emailul ajunge „oriunde în lume”?",
+   "poate fi trimis și în altă țară",
+   [
+    "poate ajunge doar în orașul nostru, nu mai departe",
+    "doar la vecini",
+    "doar la școală"
+   ],
+   "Distanța nu contează.",
+   "🌍"
+  ],
+  [
+   "Ce semn folosește Bipo ca să arate atașamentul?",
+   "o agrafă",
+   [
+    "un timbru colorat, lipit în colț",
+    "o stea",
+    "un plic"
+   ],
+   "📎 desen.jpg",
+   "📎"
+  ],
+  [
+   "De ce bunicul vede subiectul înainte să deschidă emailul?",
+   "ca să știe despre ce e mesajul",
+   [
+    "ca să nu mai fie nevoie să citească mesajul deloc",
+    "ca să ghicească parola",
+    "din întâmplare"
+   ],
+   "Subiectul e ca un titlu.",
+   "👀"
+  ],
+  [
+   "Ce ar trebui să conțină un email de mulțumire pentru un cadou?",
+   "adresare, mulțumire, încheiere și nume",
+   [
+    "doar un atașament, fără niciun cuvânt",
+    "doar subiectul",
+    "parola"
+   ],
+   "Ca orice mesaj.",
+   "🎁"
+  ],
+  [
+   "Cu ce seamănă subiectul unui email?",
+   "cu titlul unui text",
+   [
+    "cu semnătura de la sfârșitul unei scrisori",
+    "cu timbrul",
+    "cu adresa"
+   ],
+   "Spune pe scurt despre ce e.",
+   "🔤"
+  ],
+  [
+   "Ce faci dacă primești un email de la bunica?",
+   "îl citesc împreună cu un adult și îi răspund",
+   [
+    "îl șterg fără să-l deschid, pentru că e de la cineva cunoscut",
+    "nu fac nimic",
+    "îl trimit unui necunoscut"
+   ],
+   "E de la o persoană cunoscută.",
+   "👵"
+  ],
+  [
+   "Ce formulă de adresare e potrivită într-un email către doamna directoare?",
+   "Stimată doamnă directoare,",
+   [
+    "Dragă directoareo, ce mai faci, bine?",
+    "SALUT!",
+    "Hei!"
+   ],
+   "Forma de politețe.",
+   "🎩"
+  ],
+  [
+   "Ce subiect ai scrie pentru un email în care ceri tema?",
+   "Tema pentru mâine",
+   [
+    "Bună ziua, vă rog frumos, aș vrea să vă întreb ceva important",
+    "Salut",
+    "Ceva"
+   ],
+   "Scurt și clar.",
+   "📝"
+  ],
+  [
+   "Unde se scrie numele celui care trimite emailul, în mesaj?",
+   "la sfârșit, după încheiere",
+   [
+    "la Subiect, în locul titlului mesajului",
+    "la Către",
+    "în atașament"
+   ],
+   "Ca la scrisoare.",
+   "✍️"
+  ],
+  [
+   "Ce poți trimite ca atașament unui prieten?",
+   "o fotografie cu cățelul meu",
+   [
+    "parola emailului meu și a părinților mei",
+    "adresa de acasă",
+    "nimic"
+   ],
+   "Un fișier nepericulos.",
+   "🐶"
+  ],
+  [
+   "Ce e „exemplu.ro” în adresa „bunicul.ion@exemplu.ro”?",
+   "serviciul de email",
+   [
+    "numele bunicului, scris legat, fără spații",
+    "parola",
+    "subiectul"
+   ],
+   "Serviciul e după @.",
+   "🏁"
+  ],
+  [
+   "Ce e „bunicul.ion” în adresa „bunicul.ion@exemplu.ro”?",
+   "numele",
+   [
+    "serviciul de email, de după semnul a rond",
+    "parola",
+    "subiectul"
+   ],
+   "Numele e înainte de @.",
+   "👤"
+  ],
+  [
+   "Ce arată cuvintele „Te îmbrățișez” în emailul Sofiei?",
+   "încheierea",
+   [
+    "adresarea de la început, cu virgulă",
+    "subiectul",
+    "atașamentul"
+   ],
+   "Încheierea, înainte de nume.",
+   "🤗"
+  ],
+  [
+   "Cum ar trebui scris un mesaj de felicitare prin email?",
+   "cu litere mici, cu majuscule doar unde trebuie",
+   [
+    "numai cu majuscule, ca să se vadă că ne bucurăm foarte mult",
+    "fără adresare",
+    "fără nume"
+   ],
+   "Majusculele par strigăt.",
+   "✏️"
+  ],
+  [
+   "Ce greșeală e în adresa „ana@@exemplu.ro”?",
+   "are doi a rond în loc de unul",
+   [
+    "nu are niciun a rond, deloc",
+    "are spații",
+    "e corectă"
+   ],
+   "Adresa are un singur @.",
+   "@"
+  ],
+  [
+   "Ce faci dacă vezi pe ecran un mesaj „Scrie-ți parola aici ca să câștigi”?",
+   "nu scriu nimic și chem un adult",
+   [
+    "scriu parola repede, ca să câștig premiul promis",
+    "scriu parola colegului",
+    "scriu adresa"
+   ],
+   "Parola e secretă.",
+   "🚫"
+  ],
+  [
+   "Ce e mai potrivit pentru un mesaj urgent către bunicul din altă țară: email sau scrisoare?",
+   "email",
+   [
+    "scrisoare pe hârtie, cu timbru, care ajunge în câteva zile",
+    "vedere",
+    "afiș"
+   ],
+   "Emailul ajunge în câteva secunde.",
+   "⚡"
+  ],
+  [
+   "Ce cuvânt lipsește: „Îți trimit ___ cu care am luat premiul al doilea.”?",
+   "desenul",
+   [
+    "parola mea de la emailul meu nou",
+    "timbrul",
+    "adresa"
+   ],
+   "Așa scrie Sofia.",
+   "🎨"
+  ],
+  [
+   "Câte căsuțe completezi înainte de mesaj în emailul din lecție?",
+   "două: Către și Subiect",
+   [
+    "trei: Către, Subiect și Parola, pentru siguranță",
+    "una",
+    "niciuna"
+   ],
+   "Apoi vine mesajul.",
+   "2️⃣"
+  ],
+  [
+   "Ce face un email scris cu forma de politețe?",
+   "arată respect față de cel care îl primește",
+   [
+    "arată că suntem supărați pe cel care îl primește",
+    "e mai scurt",
+    "pare strigat"
+   ],
+   "Pentru adulți respectați.",
+   "🎩"
+  ],
+  [
+   "Ce ar trebui să scrie Andrei la Subiect ca să-i trimită lui Mihai fotografia echipei?",
+   "Fotografia echipei",
+   [
+    "Salut, Mihai, ce mai faci, ți-am trimis ceva azi, uite",
+    "Hei",
+    "Fără subiect"
+   ],
+   "Spune despre ce e.",
+   "⚽"
+  ]
+ ],
+ "greu": [
+  [
+   "Ce greșeli are emailul: Către: „bunicul ion exemplu.ro”, Subiect: (gol)?",
+   "adresa nu are a rond și are spațiu, iar subiectul lipsește",
+   [
+    "adresa e perfectă, dar mesajul e prea scurt și nu are desen",
+    "nu are greșeli",
+    "lipsește parola"
+   ],
+   "Adresa legat, cu @, și un subiect clar.",
+   "🔍"
+  ],
+  [
+   "Ce greșeală are mesajul: „STIMATĂ DOAMNĂ ÎNVĂȚĂTOARE, VĂ TRIMIT TEMA.”?",
+   "e scris numai cu majuscule și pare strigat",
+   [
+    "nu folosește forma de politețe deloc, e prea familiar",
+    "nu are greșeli",
+    "e prea lung"
+   ],
+   "Scriem cu litere mici, cu majusculă la început.",
+   "📢"
+  ],
+  [
+   "Ce greșeală are emailul: „Hei, doamnă, uite tema. Pa!”?",
+   "nu folosește forma de politețe pentru un adult respectat",
+   [
+    "e scris numai cu majuscule și pare strigat, iar doamna se poate supăra",
+    "e prea politicos",
+    "nu are greșeli"
+   ],
+   "„Stimată doamnă învățătoare,”.",
+   "🎩"
+  ],
+  [
+   "Ce ai scrie la Subiect pentru un email cu invitația la ziua ta?",
+   "Invitație la ziua mea",
+   [
+    "Salut, ce mai faci, sper că bine, eu sunt bine, te aștept",
+    "Ceva",
+    "Nimic"
+   ],
+   "Clar și scurt.",
+   "🎂"
+  ],
+  [
+   "Ce mesaj ar scrie Radu bunicii, ca să-i trimită fotografiile din excursie?",
+   "Dragă bunico, îți trimit fotografiile din excursie. Te îmbrățișez, Radu",
+   [
+    "BUNICO, UITE POZELE DIN EXCURSIE, SUNT MULTE ȘI FRUMOASE, PA, PA, PA!",
+    "Poze.",
+    "Salut."
+   ],
+   "Adresare, conținut, încheiere, nume.",
+   "📸"
+  ],
+  [
+   "Primești un email de la „premiu@necunoscut.ro”: „Apasă aici și câștigi o tabletă!” Ce faci?",
+   "nu apăs și îl arăt unui adult",
+   [
+    "apăs repede, ca să nu pierd tableta câștigată",
+    "răspund cu adresa mea de acasă",
+    "îl trimit colegilor"
+   ],
+   "E un email de la un necunoscut.",
+   "⚠️"
+  ],
+  [
+   "Un coleg îți cere parola emailului „doar ca să vadă ceva”. Ce faci?",
+   "nu i-o spun",
+   [
+    "i-o spun, că doar e colegul meu și îl cunosc bine",
+    "i-o scriu pe un bilet",
+    "i-o spun în pauză"
+   ],
+   "Parola o știu doar părinții.",
+   "🔒"
+  ],
+  [
+   "Ce ar trebui să schimbi la adresa „Maria Pop@exemplu.ro”?",
+   "să scriu numele legat, fără spațiu",
+   [
+    "să adaug încă un semn a rond, pentru siguranță",
+    "să scot serviciul",
+    "nimic"
+   ],
+   "Adresa se scrie legat.",
+   "🔗"
+  ],
+  [
+   "Câte părți are adresa „dan@exemplu.ro” și care sunt ele?",
+   "trei: dan, a rond, exemplu.ro",
+   [
+    "două: dan și exemplu, fără semnul a rond, care nu se numără",
+    "una",
+    "cinci"
+   ],
+   "Nume, @, serviciu.",
+   "3️⃣"
+  ],
+  [
+   "De ce e bine să recitești emailul înainte să-l trimiți?",
+   "odată trimis, nu-l mai poți schimba",
+   [
+    "ca să-l faci mai lung și mai greu de citit pentru cel care îl primește",
+    "fără motiv",
+    "ca să-l ștergi"
+   ],
+   "Verificăm adresa și greșelile.",
+   "🔍"
+  ],
+  [
+   "Ce subiect e mai potrivit: „Tema” sau „Tema la matematică pentru luni”?",
+   "Tema la matematică pentru luni",
+   [
+    "Tema",
+    "amândouă la fel de clare",
+    "niciunul"
+   ],
+   "Al doilea spune mai precis despre ce e.",
+   "📝"
+  ],
+  [
+   "Ce informație NU trebuie scrisă într-un email către un necunoscut?",
+   "adresa de acasă și parola",
+   [
+    "nimic, putem scrie orice unui necunoscut, e sigur",
+    "numele bunicii",
+    "culoarea preferată"
+   ],
+   "Nu scriem necunoscuților deloc.",
+   "🚫"
+  ],
+  [
+   "Ce ai face dacă ai trimis din greșeală un email la o adresă greșită?",
+   "i-aș spune unui adult din familie",
+   [
+    "aș trimite din nou parola mea, la aceeași adresă",
+    "aș ascunde",
+    "nimic"
+   ],
+   "Un adult te ajută.",
+   "👨‍👩‍👧"
+  ],
+  [
+   "Cum ar suna emailul Sofiei scris unei doamne învățătoare?",
+   "Stimată doamnă învățătoare, vă trimit desenul cu care am luat premiul al doilea. Cu respect, Sofia",
+   [
+    "Dragă învățătoareo, uite desenul meu, am luat premiul al doilea, e tare, nu?",
+    "DESENUL MEU!",
+    "Hei, uite!"
+   ],
+   "Forma de politețe.",
+   "🎩"
+  ],
+  [
+   "Ce diferență e între Către și Subiect?",
+   "Către arată cui scriem, Subiect arată despre ce scriem",
+   [
+    "Către arată despre ce scriem, Subiect arată cui scriem",
+    "sunt la fel",
+    "Subiect e parola"
+   ],
+   "Fiecare căsuță are rolul ei.",
+   "⚖️"
+  ],
+  [
+   "Ce ar trebui să scrii la Către dacă îi trimiți email doamnei învățătoare?",
+   "adresa ei de email",
+   [
+    "numele școlii și adresa școlii, cu strada",
+    "subiectul",
+    "parola ta"
+   ],
+   "La Către scriem adresa destinatarului.",
+   "➡️"
+  ],
+  [
+   "Ce ai face dacă ai primi un email cu majuscule de la un prieten?",
+   "i-aș spune frumos că majusculele par strigăt",
+   [
+    "i-aș răspunde tot cu majuscule, și mai mari",
+    "m-aș supăra",
+    "aș șterge emailul"
+   ],
+   "Îl ajuți să învețe.",
+   "💬"
+  ],
+  [
+   "Ce asemănare e între parolă și cheia casei?",
+   "amândouă le păstrezi doar pentru tine și familie",
+   [
+    "amândouă le dai oricui ți le cere",
+    "amândouă se lipesc pe ușă",
+    "nimic"
+   ],
+   "Parola e ca o cheie.",
+   "🔑"
+  ],
+  [
+   "Ce emailuri sunt sigure?",
+   "cele de la persoane cunoscute, citite cu un adult",
+   [
+    "toate emailurile, chiar și de la necunoscuți, cu linkuri",
+    "cele cu premii",
+    "cele cu majuscule"
+   ],
+   "Siguranța e importantă.",
+   "🛡️"
+  ],
+  [
+   "Ce faci dacă ai uitat să atașezi desenul?",
+   "trimit încă un email, cu desenul atașat",
+   [
+    "trimit parola mea, ca să-l ia singur de pe calculatorul meu",
+    "nimic",
+    "îl desenez în mesaj"
+   ],
+   "Atașamentul se poate trimite separat.",
+   "📎"
+  ],
+  [
+   "Adevărat sau fals? Un email poate fi trimis fără adresa destinatarului.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Căsuța Către e obligatorie.",
+   "❌"
+  ],
+  [
+   "Adevărat sau fals? Subiectul ajută destinatarul să știe despre ce e mesajul înainte să-l deschidă.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Bunicul vede subiectul primul.",
+   "✅"
+  ],
+  [
+   "Adevărat sau fals? Dacă un email de la un necunoscut pare frumos, îl putem deschide fără grijă.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Îl arătăm unui adult.",
+   "❌"
+  ],
+  [
+   "Adevărat sau fals? Mesajul emailului are aceleași părți ca o scrisoare.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Adresare, conținut, încheiere, nume.",
+   "✅"
+  ],
+  [
+   "Sofia trimite emailul la ora 10:00 și bunicul îl primește după câteva secunde. La ce oră îl primește?",
+   "tot la ora 10:00",
+   [
+    "la ora 12:00, după două ore",
+    "mâine",
+    "peste o săptămână"
+   ],
+   "Emailul ajunge în câteva secunde.",
+   "⏱️"
+  ],
+  [
+   "O scrisoare pe hârtie ajunge în 3 zile. Emailul ajunge în câteva secunde. Care e mai rapid?",
+   "emailul",
+   [
+    "scrisoarea pe hârtie, cu timbru",
+    "amândouă la fel",
+    "niciunul"
+   ],
+   "Emailul ajunge aproape imediat.",
+   "⚡"
+  ],
+  [
+   "Ce mesaj e scris îngrijit pentru un email?",
+   "Dragă Ioana, mâine e ziua ta. La mulți ani! Te îmbrățișez, Ana",
+   [
+    "LA MULȚI ANI IOANA!!! SĂ TRĂIEȘTI ȘI SĂ AI MULTE CADOURI ȘI TORT MARE!!!",
+    "la multi ani",
+    "Ioana la mulți ani pa"
+   ],
+   "Adresare, conținut, încheiere, nume.",
+   "🎂"
+  ],
+  [
+   "Ce adresă ar putea avea doamna învățătoare?",
+   "doamna.invatatoare@exemplu.ro",
+   [
+    "doamna învățătoare exemplu ro",
+    "doamna.invatatoare.exemplu.ro",
+    "@doamna"
+   ],
+   "Fără spații, cu a rond.",
+   "📧"
+  ],
+  [
+   "Ce înseamnă că emailul trimis „nu se mai poate schimba”?",
+   "după Trimite, destinatarul îl primește așa cum e",
+   [
+    "după Trimite, emailul se corectează singur de greșeli",
+    "după Trimite, poți schimba tot",
+    "nimic"
+   ],
+   "Recitim înainte.",
+   "✉️"
+  ],
+  [
+   "Ce i-ai spune unui coleg care scrie emailuri singur, unor persoane necunoscute?",
+   "că e periculos și să scrie doar cu un adult",
+   [
+    "că e foarte bine și să mai scrie la cât mai mulți necunoscuți",
+    "că e corect",
+    "nimic"
+   ],
+   "Siguranța pe internet.",
+   "🛡️"
+  ],
+  [
+   "Ce poate fi atașat la un email pentru doamna învățătoare?",
+   "proiectul despre animale",
+   [
+    "parola emailului meu, ca s-o știe și ea",
+    "adresa casei",
+    "un timbru"
+   ],
+   "Un fișier util.",
+   "🐾"
+  ],
+  [
+   "De ce Sofia a trimis desenul ca atașament și nu l-a descris în cuvinte?",
+   "ca bunicul să-l poată vedea",
+   [
+    "pentru că nu știe să scrie despre desene, deloc",
+    "din greșeală",
+    "ca să-l ascundă"
+   ],
+   "Atașamentul trimite fișierul.",
+   "🖼️"
+  ],
+  [
+   "Ce ar trebui să aibă un subiect bun?",
+   "câteva cuvinte clare despre mesaj",
+   [
+    "toate cuvintele din mesaj, scrise încă o dată, cu majuscule",
+    "parola",
+    "nimic"
+   ],
+   "Scurt și clar.",
+   "📝"
+  ],
+  [
+   "Ce scrii în conținutul unui email de mulțumire pentru o carte primită?",
+   "Îți mulțumesc pentru carte, mi-a plăcut mult!",
+   [
+    "Dragă mătușă, îți scriu ca să-ți spun ceva important despre carte",
+    "Te îmbrățișez,",
+    "Ana"
+   ],
+   "Conținutul spune mesajul.",
+   "📚"
+  ],
+  [
+   "Ce faci dacă primești un email de la un prieten, dar cu un link ciudat?",
+   "îl arăt unui adult înainte să apăs",
+   [
+    "apăs pe link, pentru că e de la un prieten și e sigur oricum",
+    "îl șterg pe prieten",
+    "nimic"
+   ],
+   "Linkurile ciudate pot fi periculoase.",
+   "🔗"
+  ],
+  [
+   "Ce parte a emailului ar fi asemenea plicului cu adresă al unei scrisori?",
+   "căsuța Către",
+   [
+    "atașamentul, fișierul prins de email",
+    "Subiectul",
+    "butonul Trimite"
+   ],
+   "Arată cui ajunge.",
+   "✉️"
+  ],
+  [
+   "Ce ar trebui să facă Sofia dacă bunicul nu primește emailul?",
+   "să verifice dacă adresa e scrisă corect",
+   [
+    "să trimită parola ei bunicului, ca s-o caute el",
+    "să scrie cu majuscule",
+    "nimic"
+   ],
+   "Poate a greșit o literă.",
+   "🔍"
+  ],
+  [
+   "Ce ai scrie unui văr care ți-a cerut parola „ca să joace un joc”?",
+   "Îmi pare rău, parola e secretă.",
+   [
+    "Sigur, uite parola mea, joacă cât vrei tu, nu e nicio problemă!",
+    "Nu răspund",
+    "Îi dau parola mamei"
+   ],
+   "Parola nu se spune nimănui, în afară de părinți.",
+   "🔒"
+  ],
+  [
+   "Ce asemănare e între Subiect și titlul unui text?",
+   "amândouă spun pe scurt despre ce e vorba",
+   [
+    "amândouă se scriu la sfârșit, după semnătură",
+    "amândouă sunt secrete",
+    "nimic"
+   ],
+   "Subiectul e ca un titlu.",
+   "🔤"
+  ],
+  [
+   "Ce greșeală face Ana care pune adresa bunicii la Subiect?",
+   "adresa trebuia scrisă la Către",
+   [
+    "adresa trebuia scrisă în atașament, ca fișier",
+    "nicio greșeală",
+    "adresa nu trebuie scrisă"
+   ],
+   "Fiecare căsuță are rolul ei.",
+   "❌"
+  ],
+  [
+   "Ce greșeală face Dan care scrie la Către „Dragă bunicule”?",
+   "la Către se scrie adresa de email",
+   [
+    "la Către se scrie parola, nu adresarea",
+    "nicio greșeală",
+    "trebuia „Stimate”"
+   ],
+   "Adresarea e în mesaj.",
+   "❌"
+  ],
+  [
+   "Ce i-ai răspunde bunicului care te întreabă ce înseamnă semnul @?",
+   "e semnul a rond, din orice adresă de email",
+   [
+    "e semnul întrebării, pentru emailurile cu întrebări",
+    "e un desen",
+    "e o literă greșită"
+   ],
+   "Semnul a rond.",
+   "@"
+  ],
+  [
+   "Ce ar trebui să faci dacă un email de la un necunoscut te sperie?",
+   "să-l arăți imediat unui adult din familie",
+   [
+    "să-l ascunzi și să nu spui nimănui niciodată ce ai citit",
+    "să răspunzi",
+    "să-l trimiți"
+   ],
+   "Un adult te ajută.",
+   "🛡️"
+  ],
+  [
+   "Ce poate face bunicul după ce primește emailul Sofiei?",
+   "să-i răspundă tot printr-un email",
+   [
+    "să-i trimită parola lui, ca să-i citească emailurile",
+    "nimic",
+    "să șteargă atașamentul fără să-l vadă"
+   ],
+   "Emailul poate primi răspuns.",
+   "↩️"
+  ],
+  [
+   "Ce înseamnă „a atașa” un fișier?",
+   "a-l prinde de email ca să plece împreună",
+   [
+    "a-l șterge de pe calculator pentru totdeauna",
+    "a-l scrie la Subiect",
+    "a-l printa"
+   ],
+   "Atașamentul e prins de email.",
+   "📎"
+  ],
+  [
+   "Ce ar trebui să fie scris corect într-un email, ca la orice scrisoare?",
+   "cuvintele, cu diacritice și semne de punctuație",
+   [
+    "numai majusculele, restul nu contează deloc",
+    "doar adresa",
+    "doar subiectul"
+   ],
+   "Scriem îngrijit și corect.",
+   "✔️"
+  ],
+  [
+   "Ce mesaj e potrivit pentru verișoara ta?",
+   "Dragă Ioana, mi-e dor de tine! Te îmbrățișez, Ana",
+   [
+    "Stimată doamnă Ioana, vă transmit cu respect dorul meu.",
+    "IOANA, DOR!",
+    "Ana"
+   ],
+   "Pentru rude apropiate, „Dragă”.",
+   "💌"
+  ],
+  [
+   "Ce informație NU ar trebui să trimiți nici măcar prietenilor pe email?",
+   "parola emailului",
+   [
+    "o fotografie cu desenul tău de la concurs",
+    "o urare de ziua lor",
+    "o glumă"
+   ],
+   "Parola o știu doar părinții.",
+   "🔑"
+  ],
+  [
+   "Ce face un email care are subiect clar, adresare, conținut, încheiere și nume?",
+   "e un email complet și politicos",
+   [
+    "e un email greșit, care nu va ajunge la nimeni niciodată",
+    "pare strigat",
+    "e prea scurt"
+   ],
+   "Are toate părțile.",
+   "✅"
+  ],
+  [
+   "Ce s-ar întâmpla dacă ai apăsa Trimite înainte să scrii mesajul?",
+   "ar pleca un email gol sau neterminat",
+   [
+    "emailul s-ar scrie singur, frumos, fără greșeli",
+    "nimic",
+    "s-ar trimite peste o zi"
+   ],
+   "Recitim înainte de Trimite.",
+   "⚠️"
+  ],
+  [
+   "Ce asemănare e între Către și adresa de pe o vedere?",
+   "amândouă arată cui ajunge mesajul",
+   [
+    "amândouă arată ce simțim pentru cel care îl primește",
+    "amândouă sunt secrete",
+    "nimic"
+   ],
+   "Arată destinatarul.",
+   "⭕"
+  ],
+  [
+   "Ce mai trebuie adăugat la emailul: Către: corect, Subiect: „Proiect”, mesaj: „Vă trimit proiectul. Cu respect, Radu.”?",
+   "adresarea",
+   [
+    "un al doilea semn a rond la adresă, ca să fie sigur",
+    "parola",
+    "nimic"
+   ],
+   "Lipsește „Stimată doamnă învățătoare,”.",
+   "💌"
+  ],
+  [
+   "Ce ar trebui să conțină emailul Sofiei ca să fie complet?",
+   "Către, Subiect, mesajul și atașamentul",
+   [
+    "doar atașamentul, fără niciun cuvânt, ca să fie scurt",
+    "doar Subiect",
+    "parola"
+   ],
+   "Așa e emailul din lecție.",
+   "📧"
+  ],
+  [
+   "Ce faci dacă ai primit un email de la doamna învățătoare cu tema?",
+   "îl citesc cu atenție și fac tema",
+   [
+    "îl șterg fără să-l citesc, pentru că e de la școală",
+    "îi răspund cu majuscule",
+    "nimic"
+   ],
+   "E de la o persoană cunoscută.",
+   "📚"
+  ],
+  [
+   "Cum ar arăta corect subiectul unui email cu felicitări de Crăciun?",
+   "Felicitări de Crăciun",
+   [
+    "CRĂCIUN FERICIT TUTUROR, CU MULTĂ DRAGOSTE ȘI CADOURI!!!",
+    "Salut",
+    "Ceva"
+   ],
+   "Scurt și clar, fără strigăt.",
+   "🎄"
+  ],
+  [
+   "Ce i-ai spune unui coleg care crede că emailurile se scriu cu timbru?",
+   "că emailul e electronic și nu are nevoie de timbru",
+   [
+    "că are dreptate, emailul are nevoie de timbru și plic",
+    "că emailul are nevoie de poștaș",
+    "nimic"
+   ],
+   "Timbrul e pentru poștă.",
+   "💬"
+  ]
+ ]
+}

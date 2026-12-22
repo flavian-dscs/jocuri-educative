@@ -1,0 +1,1651 @@
+{
+ "id": "4-romana-persoana",
+ "titlu": "Cine vorbește? Persoana (eu, tu, el…)",
+ "clasa": 4,
+ "materie": "romana",
+ "usor": [
+  [
+   "Într-o discuție, cine este persoana întâi?",
+   "cel care vorbește",
+   [
+    "cel căruia îi vorbim",
+    "cel despre care vorbim",
+    "cel care ascultă din altă cameră"
+   ],
+   "Persoana întâi este vorbitorul: eu.",
+   "🗣️"
+  ],
+  [
+   "Într-o discuție, cine este persoana a doua?",
+   "cel căruia îi vorbim",
+   [
+    "cel care vorbește",
+    "cel despre care vorbim",
+    "cel care scrie povestea"
+   ],
+   "Persoana a doua este interlocutorul: tu.",
+   "👂"
+  ],
+  [
+   "Într-o discuție, cine este persoana a treia?",
+   "cel despre care vorbim",
+   [
+    "cel care vorbește",
+    "cel căruia îi vorbim",
+    "cel care pune întrebarea"
+   ],
+   "Persoana a treia este cel despre care vorbim: el, ea.",
+   "👤"
+  ],
+  [
+   "Ce pronume arată persoana întâi, singular?",
+   "eu",
+   [
+    "tu",
+    "el",
+    "voi"
+   ],
+   "Eu = cel care vorbește."
+  ],
+  [
+   "Ce pronume arată persoana a doua, singular?",
+   "tu",
+   [
+    "eu",
+    "ea",
+    "noi"
+   ],
+   "Tu = cel căruia îi vorbim."
+  ],
+  [
+   "Ce pronume arată persoana a treia, singular?",
+   "el",
+   [
+    "eu",
+    "tu",
+    "noi"
+   ],
+   "El, ea = cel despre care vorbim."
+  ],
+  [
+   "Ce pronume arată persoana întâi, plural?",
+   "noi",
+   [
+    "voi",
+    "ei",
+    "tu"
+   ],
+   "Noi = mai mulți vorbitori."
+  ],
+  [
+   "Ce pronume arată persoana a doua, plural?",
+   "voi",
+   [
+    "noi",
+    "ele",
+    "eu"
+   ],
+   "Voi = mai mulți cărora le vorbim."
+  ],
+  [
+   "Ce pronume arată persoana a treia, plural?",
+   "ei",
+   [
+    "noi",
+    "voi",
+    "tu"
+   ],
+   "Ei, ele = mai mulți despre care vorbim."
+  ],
+  [
+   "La ce persoană este pronumele „ea”?",
+   "persoana a III-a",
+   [
+    "persoana I",
+    "persoana a II-a",
+    "persoana I, plural"
+   ],
+   "Ea = cea despre care vorbim."
+  ],
+  [
+   "La ce persoană este pronumele „noi”?",
+   "persoana I",
+   [
+    "persoana a II-a",
+    "persoana a III-a",
+    "persoana a II-a, plural"
+   ],
+   "Noi = mai mulți vorbitori."
+  ],
+  [
+   "La ce persoană este pronumele „voi”?",
+   "persoana a II-a",
+   [
+    "persoana I",
+    "persoana a III-a",
+    "persoana a III-a, plural"
+   ],
+   "Voi = mai mulți cărora le vorbim."
+  ],
+  [
+   "La ce persoană este pronumele „ele”?",
+   "persoana a III-a",
+   [
+    "persoana I",
+    "persoana a II-a",
+    "persoana a II-a, plural"
+   ],
+   "Ele = mai multe despre care vorbim."
+  ],
+  [
+   "Eu și Ana înseamnă...",
+   "noi",
+   [
+    "voi",
+    "ei",
+    "ele"
+   ],
+   "Eu și altcineva: noi."
+  ],
+  [
+   "Tu și Dan înseamnă...",
+   "voi",
+   [
+    "noi",
+    "ei",
+    "eu"
+   ],
+   "Tu și altcineva: voi."
+  ],
+  [
+   "Ana și Dan înseamnă...",
+   "ei",
+   [
+    "ele",
+    "voi",
+    "noi"
+   ],
+   "Un băiat și o fată: ei."
+  ],
+  [
+   "Ana și Ioana înseamnă...",
+   "ele",
+   [
+    "ei",
+    "voi",
+    "noi"
+   ],
+   "Două fete: ele."
+  ],
+  [
+   "Cum se numește partea de la sfârșitul verbului care se schimbă după persoană?",
+   "terminație",
+   [
+    "început",
+    "silabă de mijloc",
+    "rădăcină de cuvânt"
+   ],
+   "Terminația ne spune persoana."
+  ],
+  [
+   "Completează: eu ___ (a cânta)",
+   "cânt",
+   [
+    "cânți",
+    "cântă",
+    "cântăm"
+   ],
+   "Eu cânt."
+  ],
+  [
+   "Completează: tu ___ (a cânta)",
+   "cânți",
+   [
+    "cânt",
+    "cântă",
+    "cântați"
+   ],
+   "Tu cânți."
+  ],
+  [
+   "Completează: el ___ (a cânta)",
+   "cântă",
+   [
+    "cânt",
+    "cânți",
+    "cântăm"
+   ],
+   "El cântă."
+  ],
+  [
+   "Completează: noi ___ (a cânta)",
+   "cântăm",
+   [
+    "cântați",
+    "cântă",
+    "cânt"
+   ],
+   "Noi cântăm."
+  ],
+  [
+   "Completează: voi ___ (a cânta)",
+   "cântați",
+   [
+    "cântăm",
+    "cânți",
+    "cântă"
+   ],
+   "Voi cântați."
+  ],
+  [
+   "Completează: ei ___ (a cânta)",
+   "cântă",
+   [
+    "cântăm",
+    "cântați",
+    "cânt"
+   ],
+   "Ei cântă."
+  ],
+  [
+   "Completează: eu ___ (a fi)",
+   "sunt",
+   [
+    "ești",
+    "este",
+    "suntem"
+   ],
+   "Eu sunt."
+  ],
+  [
+   "Completează: tu ___ (a fi)",
+   "ești",
+   [
+    "sunt",
+    "este",
+    "sunteți"
+   ],
+   "Tu ești."
+  ],
+  [
+   "Completează: noi ___ (a fi)",
+   "suntem",
+   [
+    "sunteți",
+    "sunt",
+    "este"
+   ],
+   "Noi suntem."
+  ],
+  [
+   "Completează: voi ___ (a fi)",
+   "sunteți",
+   [
+    "suntem",
+    "sunt",
+    "ești"
+   ],
+   "Voi sunteți."
+  ],
+  [
+   "Completează: eu ___ (a avea)",
+   "am",
+   [
+    "ai",
+    "are",
+    "avem"
+   ],
+   "Eu am."
+  ],
+  [
+   "Completează: tu ___ (a avea)",
+   "ai",
+   [
+    "am",
+    "are",
+    "aveți"
+   ],
+   "Tu ai."
+  ],
+  [
+   "Completează: el ___ (a avea)",
+   "are",
+   [
+    "ai",
+    "am",
+    "au"
+   ],
+   "El are."
+  ],
+  [
+   "Completează: ei ___ (a avea)",
+   "au",
+   [
+    "are",
+    "avem",
+    "aveți"
+   ],
+   "Ei au."
+  ],
+  [
+   "Completează: noi ___ (a avea)",
+   "avem",
+   [
+    "aveți",
+    "au",
+    "are"
+   ],
+   "Noi avem."
+  ],
+  [
+   "„Plecăm acum!” Cine pleacă?",
+   "noi",
+   [
+    "voi",
+    "ei",
+    "eu"
+   ],
+   "Se aude din verb: plecăm."
+  ],
+  [
+   "„Citesc o carte.” Cine citește?",
+   "eu",
+   [
+    "tu",
+    "el",
+    "noi"
+   ],
+   "Citesc: eu."
+  ],
+  [
+   "„Alergi repede!” Cine aleargă?",
+   "tu",
+   [
+    "eu",
+    "el",
+    "noi"
+   ],
+   "Alergi: tu."
+  ],
+  [
+   "„Desenați frumos.” Cine desenează?",
+   "voi",
+   [
+    "noi",
+    "ei",
+    "tu"
+   ],
+   "Desenați: voi."
+  ],
+  [
+   "Substantivul „bunica” este la persoana...",
+   "a treia",
+   [
+    "întâi",
+    "a doua",
+    "a patra"
+   ],
+   "Despre bunica vorbim."
+  ],
+  [
+   "Substantivul „pisica” poate fi înlocuit cu...",
+   "ea",
+   [
+    "eu",
+    "tu",
+    "noi"
+   ],
+   "Pisica = ea."
+  ],
+  [
+   "Substantivul „copiii” poate fi înlocuit cu...",
+   "ei",
+   [
+    "noi",
+    "voi",
+    "tu"
+   ],
+   "Copiii = ei."
+  ],
+  [
+   "Substantivul „florile” poate fi înlocuit cu...",
+   "ele",
+   [
+    "ei",
+    "voi",
+    "noi"
+   ],
+   "Florile = ele."
+  ],
+  [
+   "„Vino!” este spus pentru câte persoane?",
+   "una singură",
+   [
+    "mai multe",
+    "niciuna",
+    "exact trei"
+   ],
+   "Vino! spunem unei singure persoane."
+  ],
+  [
+   "„Veniți!” este spus pentru câte persoane?",
+   "mai multe",
+   [
+    "una singură",
+    "niciuna",
+    "doar pentru noi"
+   ],
+   "Veniți! spunem mai multora."
+  ],
+  [
+   "Care este cel mai respectuos pronume pentru un adult?",
+   "dumneavoastră",
+   [
+    "tu",
+    "dumneata",
+    "el"
+   ],
+   "Dumneavoastră e cel mai respectuos."
+  ],
+  [
+   "Completează: tu ___ (a scrie)",
+   "scrii",
+   [
+    "scri",
+    "scriu",
+    "scrie"
+   ],
+   "La persoana a doua singular: doi de i."
+  ],
+  [
+   "Completează: tu ___ (a ști)",
+   "știi",
+   [
+    "ști",
+    "știu",
+    "știe"
+   ],
+   "Tu știi, cu doi de i."
+  ],
+  [
+   "Completează: tu ___ (a veni)",
+   "vii",
+   [
+    "vi",
+    "vin",
+    "vine"
+   ],
+   "Tu vii, cu doi de i."
+  ],
+  [
+   "Verbul „cântăm” arată...",
+   "plural, mai mulți",
+   [
+    "singular, unul singur",
+    "persoana a doua",
+    "persoana a treia"
+   ],
+   "Cântăm = noi, mai mulți."
+  ],
+  [
+   "Verbul „cânt” arată...",
+   "singular, unul singur",
+   [
+    "plural, mai mulți",
+    "persoana a treia",
+    "persoana a doua"
+   ],
+   "Cânt = eu, unul singur."
+  ],
+  [
+   "Pronumele „eu” arată vorbitorul?",
+   "da",
+   [
+    "nu"
+   ],
+   "Eu = cel care vorbește."
+  ],
+  [
+   "Substantivele sunt la persoana a treia?",
+   "da",
+   [
+    "nu"
+   ],
+   "Despre ele vorbim."
+  ],
+  [
+   "Ce înseamnă „interlocutor”?",
+   "cel căruia îi vorbim",
+   [
+    "cel care vorbește",
+    "cel despre care vorbim",
+    "cel care nu ascultă"
+   ],
+   "Interlocutorul e persoana a doua."
+  ],
+  [
+   "Ce arată verbul, pe lângă acțiune?",
+   "persoana și numărul",
+   [
+    "culoarea și forma",
+    "locul și ora",
+    "doar titlul"
+   ],
+   "Verbul arată persoana și numărul."
+  ],
+  [
+   "„Ei cântă” – câți cântă?",
+   "mai mulți",
+   [
+    "unul singur",
+    "niciunul",
+    "doar eu"
+   ],
+   "Ei = plural."
+  ]
+ ],
+ "normal": [
+  [
+   "La ce persoană este verbul „citim”?",
+   "persoana I, plural",
+   [
+    "persoana a II-a, plural",
+    "persoana a III-a, singular",
+    "persoana I, singular"
+   ],
+   "Citim = noi."
+  ],
+  [
+   "La ce persoană este verbul „citești”?",
+   "persoana a II-a, singular",
+   [
+    "persoana I, singular",
+    "persoana a III-a, plural",
+    "persoana a II-a, plural"
+   ],
+   "Citești = tu."
+  ],
+  [
+   "La ce persoană este verbul „scrieți”?",
+   "persoana a II-a, plural",
+   [
+    "persoana I, plural",
+    "persoana a II-a, singular",
+    "persoana a III-a, plural"
+   ],
+   "Scrieți = voi."
+  ],
+  [
+   "La ce persoană este verbul „aleargă”, în „Copiii aleargă”?",
+   "persoana a III-a, plural",
+   [
+    "persoana a III-a, singular",
+    "persoana I, plural",
+    "persoana a II-a, plural"
+   ],
+   "Copiii = ei."
+  ],
+  [
+   "La ce persoană este verbul „mergem”?",
+   "persoana I, plural",
+   [
+    "persoana I, singular",
+    "persoana a II-a, plural",
+    "persoana a III-a, plural"
+   ],
+   "Mergem = noi."
+  ],
+  [
+   "La ce persoană este verbul „merg”, în „Eu merg la școală”?",
+   "persoana I, singular",
+   [
+    "persoana I, plural",
+    "persoana a II-a, singular",
+    "persoana a III-a, plural"
+   ],
+   "Eu merg."
+  ],
+  [
+   "La ce persoană este verbul „ești”?",
+   "persoana a II-a, singular",
+   [
+    "persoana I, singular",
+    "persoana a III-a, singular",
+    "persoana a II-a, plural"
+   ],
+   "Tu ești."
+  ],
+  [
+   "La ce persoană este verbul „aveți”?",
+   "persoana a II-a, plural",
+   [
+    "persoana I, plural",
+    "persoana a III-a, plural",
+    "persoana a II-a, singular"
+   ],
+   "Voi aveți."
+  ],
+  [
+   "„Bunica gătește.” La ce persoană este verbul?",
+   "a III-a, singular",
+   [
+    "I, singular",
+    "a II-a, singular",
+    "a III-a, plural"
+   ],
+   "Bunica = ea."
+  ],
+  [
+   "„Mergem la bunici.” Ce pronume lipsește?",
+   "noi",
+   [
+    "voi",
+    "ei",
+    "eu"
+   ],
+   "Terminația -em arată persoana I plural."
+  ],
+  [
+   "„Ai terminat tema?” Ce pronume lipsește?",
+   "tu",
+   [
+    "eu",
+    "el",
+    "voi"
+   ],
+   "Ai = tu."
+  ],
+  [
+   "„Sunteți gata?” Ce pronume lipsește?",
+   "voi",
+   [
+    "noi",
+    "ei",
+    "tu"
+   ],
+   "Sunteți = voi."
+  ],
+  [
+   "Irina îi spune lui Andrei: „Tu ai citit cartea?” Cine este persoana a II-a?",
+   "Andrei",
+   [
+    "Irina",
+    "cartea",
+    "autorul cărții"
+   ],
+   "Lui Andrei i se vorbește."
+  ],
+  [
+   "Irina îi spune lui Andrei: „Mara vine și ea.” Cine este persoana a III-a?",
+   "Mara",
+   [
+    "Irina",
+    "Andrei",
+    "nimeni"
+   ],
+   "Despre Mara se vorbește."
+  ],
+  [
+   "Andrei răspunde: „Eu am citit-o!” Cine este acum persoana întâi?",
+   "Andrei",
+   [
+    "Irina",
+    "cartea",
+    "Mara"
+   ],
+   "Rolurile se schimbă de la o replică la alta."
+  ],
+  [
+   "Schimbă persoana: „Eu scriu o scrisoare.” → „Noi ___ o scrisoare.”",
+   "scriem",
+   [
+    "scriu",
+    "scrieți",
+    "scrie"
+   ],
+   "Noi scriem."
+  ],
+  [
+   "Schimbă persoana: „Tu citești.” → „Voi ___.”",
+   "citiți",
+   [
+    "citim",
+    "citesc",
+    "citește"
+   ],
+   "Voi citiți."
+  ],
+  [
+   "Schimbă persoana: „El aleargă.” → „Eu ___.”",
+   "alerg",
+   [
+    "alergi",
+    "aleargă",
+    "alergăm"
+   ],
+   "Eu alerg."
+  ],
+  [
+   "Schimbă persoana: „Noi desenăm.” → „Ei ___.”",
+   "desenează",
+   [
+    "desenăm",
+    "desenați",
+    "desenezi"
+   ],
+   "Ei desenează."
+  ],
+  [
+   "Completează: el ___ (a fi) elev.",
+   "este",
+   [
+    "sunt",
+    "ești",
+    "suntem"
+   ],
+   "El este elev."
+  ],
+  [
+   "Completează: ei ___ (a fi) prieteni.",
+   "sunt",
+   [
+    "este",
+    "suntem",
+    "sunteți"
+   ],
+   "Ei sunt prieteni."
+  ],
+  [
+   "Completează la trecut: eu ___ cântat",
+   "am",
+   [
+    "ai",
+    "a",
+    "au"
+   ],
+   "Eu am cântat."
+  ],
+  [
+   "Completează la trecut: tu ___ cântat",
+   "ai",
+   [
+    "am",
+    "a",
+    "ați"
+   ],
+   "Tu ai cântat."
+  ],
+  [
+   "Completează la trecut: el ___ cântat",
+   "a",
+   [
+    "am",
+    "ai",
+    "au"
+   ],
+   "El a cântat."
+  ],
+  [
+   "Completează la trecut: voi ___ cântat",
+   "ați",
+   [
+    "am",
+    "ai",
+    "au"
+   ],
+   "Voi ați cântat."
+  ],
+  [
+   "Completează la trecut: ei ___ cântat",
+   "au",
+   [
+    "a",
+    "am",
+    "ați"
+   ],
+   "Ei au cântat."
+  ],
+  [
+   "Completează la viitor: eu ___ cânta",
+   "voi",
+   [
+    "vei",
+    "va",
+    "vom"
+   ],
+   "Eu voi cânta."
+  ],
+  [
+   "Completează la viitor: tu ___ cânta",
+   "vei",
+   [
+    "voi",
+    "va",
+    "veți"
+   ],
+   "Tu vei cânta."
+  ],
+  [
+   "Completează la viitor: el ___ cânta",
+   "va",
+   [
+    "vei",
+    "voi",
+    "vor"
+   ],
+   "El va cânta."
+  ],
+  [
+   "Completează la viitor: noi ___ cânta",
+   "vom",
+   [
+    "voi",
+    "veți",
+    "vor"
+   ],
+   "Noi vom cânta."
+  ],
+  [
+   "Completează la viitor: ei ___ cânta",
+   "vor",
+   [
+    "va",
+    "vom",
+    "veți"
+   ],
+   "Ei vor cânta."
+  ],
+  [
+   "„Am cântat” poate fi spus de...",
+   "eu sau noi",
+   [
+    "doar de tu",
+    "doar de el",
+    "doar de voi"
+   ],
+   "Eu am cântat; noi am cântat."
+  ],
+  [
+   "„Eu și Mara am cântat în cor.” Câți au cântat?",
+   "mai mulți: noi",
+   [
+    "unul singur: eu",
+    "doar Mara",
+    "nimeni"
+   ],
+   "Eu și Mara = noi."
+  ],
+  [
+   "„Citiți!” este un îndemn pentru...",
+   "mai multe persoane",
+   [
+    "o singură persoană",
+    "cel care vorbește",
+    "nimeni"
+   ],
+   "Citiți = voi."
+  ],
+  [
+   "„Citește!” este un îndemn pentru...",
+   "o singură persoană",
+   [
+    "mai multe persoane",
+    "cel care vorbește",
+    "toată clasa"
+   ],
+   "Citește! = tu."
+  ],
+  [
+   "Cu „dumneavoastră”, verbul stă la...",
+   "plural",
+   [
+    "singular",
+    "trecut",
+    "viitor"
+   ],
+   "Dumneavoastră cere verbul la plural."
+  ],
+  [
+   "Completează politicos: „Doamna învățătoare, dumneavoastră ___ dreptate.”",
+   "aveți",
+   [
+    "ai",
+    "are",
+    "am"
+   ],
+   "Cu dumneavoastră, verbul stă la plural."
+  ],
+  [
+   "Pronumele „dumneata” e mai potrivit pentru...",
+   "un vecin apropiat",
+   [
+    "o directoare necunoscută",
+    "un coleg mic",
+    "un pisoi"
+   ],
+   "Dumneata e mai apropiat."
+  ],
+  [
+   "Care verb e scris corect?",
+   "tu scrii",
+   [
+    "tu scri",
+    "tu scriii",
+    "tu scrie"
+   ],
+   "La persoana a II-a singular: doi de i."
+  ],
+  [
+   "Care verb e scris corect?",
+   "tu știi",
+   [
+    "tu ști",
+    "tu știii",
+    "tu știe"
+   ],
+   "Tu știi, cu doi de i."
+  ],
+  [
+   "Care verb e scris corect?",
+   "tu vii la mine",
+   [
+    "tu vi la mine",
+    "tu vin la mine",
+    "tu vine la mine"
+   ],
+   "Tu vii, cu doi de i."
+  ],
+  [
+   "Care verb are aceeași formă la persoana I singular și a III-a plural?",
+   "sunt",
+   [
+    "ești",
+    "este",
+    "suntem"
+   ],
+   "Eu sunt, ei sunt."
+  ],
+  [
+   "În „El cântă” și „Ei cântă”, verbul arată...",
+   "aceeași formă la două persoane",
+   [
+    "forme diferite",
+    "persoana întâi",
+    "persoana a doua"
+   ],
+   "Căutăm cine face acțiunea."
+  ],
+  [
+   "În „Voi citiți”, „voi” este...",
+   "pronume",
+   [
+    "semn de viitor",
+    "verb",
+    "substantiv"
+   ],
+   "Voi = voi, copiii."
+  ],
+  [
+   "În „Mâine voi citi”, cine citește?",
+   "eu",
+   [
+    "voi, copiii",
+    "ei",
+    "tu"
+   ],
+   "„Voi” arată aici viitorul."
+  ],
+  [
+   "Care propoziție are verbul la persoana întâi?",
+   "Ieri am plantat un brad.",
+   [
+    "Ieri, Vlad a plantat un brad.",
+    "Ieri ați plantat un brad.",
+    "Ieri au plantat un brad."
+   ],
+   "Am plantat = eu."
+  ],
+  [
+   "Care propoziție are verbul la persoana a treia?",
+   "Vlad a săpat o groapă.",
+   [
+    "Am săpat o groapă.",
+    "Ai săpat o groapă.",
+    "Am săpat o groapă împreună."
+   ],
+   "Vlad = el."
+  ],
+  [
+   "O povestire spusă cu „am plantat, am săpat” este la persoana...",
+   "întâi",
+   [
+    "a doua",
+    "a treia",
+    "a patra"
+   ],
+   "Povestitorul spune ce a făcut chiar el."
+  ],
+  [
+   "O povestire spusă cu „Vlad a plantat, a săpat” este la persoana...",
+   "a treia",
+   [
+    "întâi",
+    "a doua",
+    "nicio persoană"
+   ],
+   "Povestitorul spune ce face Vlad."
+  ],
+  [
+   "De ce mai punem uneori pronumele, deși verbul arată persoana?",
+   "ca să arătăm clar cine face acțiunea",
+   [
+    "pentru că verbul nu arată niciodată persoana",
+    "ca să fie propoziția mai lungă",
+    "din greșeală"
+   ],
+   "Eu am adus mingea, nu tu!"
+  ],
+  [
+   "Care verb este la persoana a II-a?",
+   "spui",
+   [
+    "spun",
+    "spune",
+    "spunem"
+   ],
+   "Tu spui."
+  ],
+  [
+   "Care verb este la persoana I plural?",
+   "ascultăm",
+   [
+    "ascultați",
+    "ascultă",
+    "ascult"
+   ],
+   "Noi ascultăm."
+  ],
+  [
+   "Care verb este la persoana a III-a singular?",
+   "doarme",
+   [
+    "dormi",
+    "dorm",
+    "dormim"
+   ],
+   "El doarme."
+  ],
+  [
+   "Ce persoană folosim când rugăm pe cineva să ne ajute?",
+   "a doua",
+   [
+    "întâi",
+    "a treia",
+    "nicio persoană"
+   ],
+   "Ajută-mă! = tu."
+  ],
+  [
+   "Care pronume nu e la persoana a III-a?",
+   "voi",
+   [
+    "el",
+    "ea",
+    "ele"
+   ],
+   "Voi e persoana a II-a."
+  ],
+  [
+   "Care pronume nu e la plural?",
+   "el",
+   [
+    "noi",
+    "voi",
+    "ele"
+   ],
+   "El e singular."
+  ]
+ ],
+ "greu": [
+  [
+   "Transformă la persoana a treia: „Am pregătit o salată și am pus masa.” (Mara)",
+   "Mara a pregătit o salată și a pus masa.",
+   [
+    "Mara am pregătit o salată și am pus masa.",
+    "Mara a pregătit o salată și am pus masa.",
+    "Mara ai pregătit o salată și ai pus masa."
+   ],
+   "Când schimbăm persoana, schimbăm toate verbele."
+  ],
+  [
+   "Transformă la persoana întâi: „Vlad a plantat un brad și a udat puietul.”",
+   "Am plantat un brad și am udat puietul.",
+   [
+    "Am plantat un brad și a udat puietul.",
+    "A plantat un brad și am udat puietul.",
+    "Ai plantat un brad și ai udat puietul."
+   ],
+   "Toate verbele trec la persoana întâi."
+  ],
+  [
+   "Ce greșeală are: „Ieri am mers la lac și a prins un pește.”?",
+   "verbele sunt la persoane diferite",
+   [
+    "lipsește subiectul",
+    "e la viitor",
+    "nu are greșeli"
+   ],
+   "Am mers (eu), a prins (el): nu se potrivesc."
+  ],
+  [
+   "Corectează: „Noi citește o poveste.”",
+   "Noi citim o poveste.",
+   [
+    "Noi citesc o poveste.",
+    "Noi citiți o poveste.",
+    "Noi citea o poveste."
+   ],
+   "Noi cere verbul la persoana I plural."
+  ],
+  [
+   "Corectează: „Tu scri frumos.”",
+   "Tu scrii frumos.",
+   [
+    "Tu scrie frumos.",
+    "Tu scriu frumos.",
+    "Tu scriii frumos."
+   ],
+   "Tu scrii, cu doi de i."
+  ],
+  [
+   "Corectează: „Voi este prietenii mei.”",
+   "Voi sunteți prietenii mei.",
+   [
+    "Voi suntem prietenii mei.",
+    "Voi sunt prietenii mei.",
+    "Voi ești prietenii mei."
+   ],
+   "Voi sunteți."
+  ],
+  [
+   "„Eu citesc” și „ei citesc”. Cum aflăm persoana?",
+   "căutăm cine face acțiunea",
+   [
+    "ne uităm doar la terminație",
+    "ghicim",
+    "nu se poate afla deloc"
+   ],
+   "Aceeași formă la două persoane."
+  ],
+  [
+   "„Am cântat la pian.” Cum aflăm dacă e eu sau noi?",
+   "căutăm în restul propoziției",
+   [
+    "ne uităm doar la „am”",
+    "nu se poate afla niciodată",
+    "e mereu eu"
+   ],
+   "Am cântat poate fi eu sau noi."
+  ],
+  [
+   "„Eu și Mara am cântat.” Cine a cântat?",
+   "noi",
+   [
+    "eu, singur",
+    "Mara, singură",
+    "voi"
+   ],
+   "Eu și Mara = noi."
+  ],
+  [
+   "„Mâine voi merge la bunici.” Ce rol are „voi”?",
+   "arată viitorul, iar persoana e eu",
+   [
+    "e pronume și înseamnă voi, copiii",
+    "arată trecutul",
+    "e un substantiv"
+   ],
+   "„Voi merge” = viitorul, persoana I."
+  ],
+  [
+   "„Voi mergeți la bunici.” Ce rol are „voi”?",
+   "pronume, persoana a II-a plural",
+   [
+    "semn de viitor, persoana I",
+    "semn de trecut",
+    "verb la persoana a III-a"
+   ],
+   "Aici voi = voi, copiii."
+  ],
+  [
+   "Care propoziție folosește „voi” ca semn al viitorului?",
+   "Voi desena o pisică.",
+   [
+    "Voi desenați o pisică.",
+    "Voi ați desenat o pisică.",
+    "Voi sunteți pictori."
+   ],
+   "Voi desena = eu, în viitor."
+  ],
+  [
+   "Care propoziție folosește „voi” ca pronume?",
+   "Voi alergați repede.",
+   [
+    "Voi alerga mâine.",
+    "Voi citi seara.",
+    "Voi scrie o scrisoare."
+   ],
+   "Voi alergați = voi, copiii."
+  ],
+  [
+   "Ce persoană și număr are verbul din „Ana și Dan pictează”?",
+   "a III-a, plural",
+   [
+    "a III-a, singular",
+    "I, plural",
+    "a II-a, plural"
+   ],
+   "Ana și Dan = ei."
+  ],
+  [
+   "Ce persoană și număr are verbul din „Tu și Dan pictați”?",
+   "a II-a, plural",
+   [
+    "a III-a, plural",
+    "I, plural",
+    "a II-a, singular"
+   ],
+   "Tu și Dan = voi."
+  ],
+  [
+   "Ce persoană și număr are verbul din „Eu și Ana pictăm”?",
+   "I, plural",
+   [
+    "I, singular",
+    "a III-a, plural",
+    "a II-a, plural"
+   ],
+   "Eu și Ana = noi."
+  ],
+  [
+   "Completează: „Eu și sora mea ___ la școală.” (a merge)",
+   "mergem",
+   [
+    "merg",
+    "mergeți",
+    "merge"
+   ],
+   "Eu și sora mea = noi."
+  ],
+  [
+   "Completează: „Tu și Ionuț ___ fotbal.” (a juca)",
+   "jucați",
+   [
+    "jucăm",
+    "joacă",
+    "joci"
+   ],
+   "Tu și Ionuț = voi."
+  ],
+  [
+   "Completează: „Bunicul și bunica ___ în grădină.” (a lucra)",
+   "lucrează",
+   [
+    "lucrăm",
+    "lucrați",
+    "lucrez"
+   ],
+   "Bunicul și bunica = ei."
+  ],
+  [
+   "Completează politicos: „Domnule director, ___ un minut?”",
+   "aveți",
+   [
+    "ai",
+    "are",
+    "avem"
+   ],
+   "Cu dumneavoastră, verbul stă la plural."
+  ],
+  [
+   "Care propoziție e politicoasă către un adult necunoscut?",
+   "Vă rog să ne ajutați.",
+   [
+    "Te rog să ne ajuți.",
+    "Ajută-ne!",
+    "Hai, ajută-ne odată!"
+   ],
+   "Folosim dumneavoastră și verbul la plural."
+  ],
+  [
+   "Care propoziție amestecă greșit persoanele?",
+   "Tu ai venit și au adus o carte.",
+   [
+    "Tu ai venit și ai adus o carte.",
+    "Ei au venit și au adus o carte.",
+    "Eu am venit și am adus o carte."
+   ],
+   "Ai (tu) și au (ei) nu se potrivesc."
+  ],
+  [
+   "Care propoziție este corectă?",
+   "Copiii se joacă în parc.",
+   [
+    "Copiii se joci în parc.",
+    "Copiii ne jucăm în parc.",
+    "Copiii vă jucați în parc."
+   ],
+   "Copiii = ei: se joacă."
+  ],
+  [
+   "Care propoziție este corectă?",
+   "Pisica doarme pe pernă.",
+   [
+    "Pisica dormi pe pernă.",
+    "Pisica dorm pe pernă.",
+    "Pisica dormim pe pernă."
+   ],
+   "Pisica = ea: doarme."
+  ],
+  [
+   "Într-un dialog, Ana spune: „Eu am o idee!” Apoi Dan spune: „Tu ai mereu idei!” Cine e „tu”?",
+   "Ana",
+   [
+    "Dan",
+    "ideea",
+    "un alt copil"
+   ],
+   "Dan îi vorbește Anei."
+  ],
+  [
+   "Ce persoană arată toate verbele din: „Vino! Ia-ți ghiozdanul! Grăbește-te!”?",
+   "a II-a, singular",
+   [
+    "a II-a, plural",
+    "I, singular",
+    "a III-a, singular"
+   ],
+   "Sunt îndemnuri pentru o singură persoană."
+  ],
+  [
+   "Transformă îndemnul pentru mai mulți copii: „Ascultă!”",
+   "Ascultați!",
+   [
+    "Ascultăm!",
+    "Ascultă-i!",
+    "Ascultai!"
+   ],
+   "Pentru mai mulți: ascultați."
+  ],
+  [
+   "Transformă îndemnul pentru un singur copil: „Scrieți!”",
+   "Scrie!",
+   [
+    "Scriem!",
+    "Scriu!",
+    "Scrieți-i!"
+   ],
+   "Pentru unul singur: scrie."
+  ],
+  [
+   "Care verb e la aceeași formă la persoana a III-a singular și plural?",
+   "cântă",
+   [
+    "cânt",
+    "cântăm",
+    "cântați"
+   ],
+   "El cântă, ei cântă."
+  ],
+  [
+   "Care pereche de verbe are aceeași formă?",
+   "eu citesc – ei citesc",
+   [
+    "eu citesc – tu citești",
+    "noi citim – voi citiți",
+    "el citește – ei citesc"
+   ],
+   "Citesc: eu sau ei."
+  ],
+  [
+   "Care e scrierea corectă?",
+   "tu iei o carte",
+   [
+    "tu iai o carte",
+    "tu ia o carte",
+    "tu iii o carte"
+   ],
+   "Tu iei."
+  ],
+  [
+   "„Spuneți-mi, vă rog, unde e biblioteca!” Cui i se vorbește?",
+   "unui adult sau mai multor persoane",
+   [
+    "unui singur prieten mic",
+    "nimănui",
+    "celui care vorbește"
+   ],
+   "Dumneavoastră și voi au verbul la plural."
+  ],
+  [
+   "De ce spune Bipo: „Când schimb persoana, schimb toate verbele”?",
+   "ca verbele să se potrivească",
+   [
+    "ca textul să fie mai lung",
+    "ca să schimbe timpul",
+    "ca să scoată pronumele"
+   ],
+   "Altfel verbele nu se mai potrivesc."
+  ],
+  [
+   "Care text e o povestire la persoana întâi?",
+   "Am ajuns la munte. Am urcat pe o potecă.",
+   [
+    "Matei a ajuns la munte. A urcat pe o potecă.",
+    "Ei au ajuns la munte. Au urcat.",
+    "Ați ajuns la munte. Ați urcat."
+   ],
+   "Povestitorul spune ce a făcut el."
+  ],
+  [
+   "Care text e o povestire la persoana a treia?",
+   "Ioana a găsit un arici și l-a hrănit.",
+   [
+    "Am găsit un arici și l-am hrănit.",
+    "Ai găsit un arici și l-ai hrănit.",
+    "Am găsit un arici și l-a hrănit."
+   ],
+   "Povestitorul spune ce face Ioana."
+  ],
+  [
+   "Ce persoană are verbul în „Ce frumos desenezi!”?",
+   "a II-a, singular",
+   [
+    "I, singular",
+    "a III-a, singular",
+    "a II-a, plural"
+   ],
+   "Desenezi = tu."
+  ],
+  [
+   "Ce persoană are verbul în „Plecăm devreme mâine.”?",
+   "I, plural",
+   [
+    "a II-a, plural",
+    "a III-a, plural",
+    "I, singular"
+   ],
+   "Plecăm = noi."
+  ],
+  [
+   "„Ai venit?” – „Da, ___ venit.” Ce cuvânt lipsește?",
+   "am",
+   [
+    "ai",
+    "a",
+    "ați"
+   ],
+   "Răspunde persoana întâi: am venit."
+  ],
+  [
+   "„Ați terminat?” – „Da, ___ terminat.” Ce cuvânt lipsește?",
+   "am",
+   [
+    "ați",
+    "au",
+    "ai"
+   ],
+   "Răspund mai mulți: noi am terminat."
+  ],
+  [
+   "„Vei veni la serbare?” – „Da, ___ veni.” Ce cuvânt lipsește?",
+   "voi",
+   [
+    "vei",
+    "va",
+    "vor"
+   ],
+   "Eu voi veni."
+  ],
+  [
+   "Care verb nu se potrivește cu „noi”?",
+   "cântați",
+   [
+    "cântăm",
+    "am cântat",
+    "vom cânta"
+   ],
+   "Cântați = voi."
+  ],
+  [
+   "Care verb nu se potrivește cu „el”?",
+   "au alergat",
+   [
+    "a alergat",
+    "va alerga",
+    "aleargă"
+   ],
+   "Au alergat = ei."
+  ],
+  [
+   "Care verb se potrivește cu „dumneavoastră”?",
+   "sunteți",
+   [
+    "ești",
+    "este",
+    "sunt"
+   ],
+   "Dumneavoastră sunteți."
+  ],
+  [
+   "Ce persoană arată „-ăm” din „lucrăm”?",
+   "persoana I, plural",
+   [
+    "persoana a II-a, plural",
+    "persoana a III-a, singular",
+    "persoana I, singular"
+   ],
+   "Terminația -ăm: noi."
+  ],
+  [
+   "Ce persoană arată „-ați” din „lucrați”?",
+   "persoana a II-a, plural",
+   [
+    "persoana I, plural",
+    "persoana a III-a, plural",
+    "persoana a II-a, singular"
+   ],
+   "Terminația -ați: voi."
+  ],
+  [
+   "„Mama gătește, iar noi ___ masa.” (a pune)",
+   "punem",
+   [
+    "pune",
+    "puneți",
+    "pun"
+   ],
+   "Noi punem."
+  ],
+  [
+   "„Eu am adus mingea, nu tu!” De ce apare pronumele „eu”?",
+   "ca să arate clar cine a adus-o",
+   [
+    "pentru că verbul nu arată persoana",
+    "e o greșeală",
+    "ca să fie plural"
+   ],
+   "Pronumele subliniază cine face acțiunea."
+  ],
+  [
+   "Care propoziție are un verb la persoana a II-a fără pronume?",
+   "Ce citești acum?",
+   [
+    "Ce citesc acum?",
+    "Ce citește acum?",
+    "Ce citim acum?"
+   ],
+   "Citești = tu."
+  ],
+  [
+   "Câte persoane diferite apar în: „Eu îți spun ție că Ana vine.”?",
+   "trei",
+   [
+    "una",
+    "două",
+    "patru"
+   ],
+   "Eu (I), ție (a II-a), Ana (a III-a)."
+  ],
+  [
+   "Care rând arată corect verbul a fi la toate persoanele de la singular?",
+   "sunt, ești, este",
+   [
+    "sunt, este, ești",
+    "ești, sunt, este",
+    "este, ești, sunt"
+   ],
+   "Eu sunt, tu ești, el este."
+  ],
+  [
+   "Care rând arată corect verbul a avea la plural?",
+   "avem, aveți, au",
+   [
+    "aveți, avem, au",
+    "au, avem, aveți",
+    "avem, au, aveți"
+   ],
+   "Noi avem, voi aveți, ei au."
+  ],
+  [
+   "Care e greșeala din: „Bunicii mei locuiește la țară.”?",
+   "verbul trebuie la plural: locuiesc",
+   [
+    "bunicii trebuie la singular",
+    "lipsește un pronume",
+    "nu e nicio greșeală"
+   ],
+   "Bunicii = ei: locuiesc."
+  ],
+  [
+   "Mara povestește: „Ieri ___ fost la teatru cu clasa.” Ce lipsește?",
+   "am",
+   [
+    "ai",
+    "ați",
+    "a"
+   ],
+   "Mara vorbește despre ea și clasă: am fost."
+  ],
+  [
+   "Ce înseamnă că „rolurile se schimbă” într-un dialog?",
+   "cel care vorbea devine cel căruia i se vorbește",
+   [
+    "toți vorbesc deodată",
+    "nimeni nu mai vorbește",
+    "rămâne mereu același vorbitor"
+   ],
+   "De la o replică la alta, rolurile se schimbă."
+  ]
+ ]
+}

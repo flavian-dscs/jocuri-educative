@@ -1,0 +1,1819 @@
+{
+ "id": "3-romana-stiu-vreau-am-invatat",
+ "titlu": "Știu – Vreau să știu – Am învățat: întrebări și răspunsuri despre text",
+ "clasa": 3,
+ "materie": "romana",
+ "usor": [
+  [
+   "Câte coloane are tabelul „Știu, vreau să știu, am învățat”?",
+   "trei",
+   [
+    "două",
+    "patru",
+    "cinci"
+   ],
+   "Știu, Vreau să știu, Am învățat.",
+   "📋"
+  ],
+  [
+   "Cum se numește prima coloană a tabelului?",
+   "Știu",
+   [
+    "Am învățat",
+    "Vreau să știu",
+    "Titlu"
+   ],
+   "În ea scriem ce știm deja.",
+   "1️⃣"
+  ],
+  [
+   "Cum se numește a doua coloană a tabelului?",
+   "Vreau să știu",
+   [
+    "Știu",
+    "Am învățat",
+    "Răspunsuri"
+   ],
+   "În ea scriem întrebări.",
+   "2️⃣"
+  ],
+  [
+   "Cum se numește a treia coloană a tabelului?",
+   "Am învățat",
+   [
+    "Știu",
+    "Vreau să știu",
+    "Întrebări"
+   ],
+   "În ea scriem ce am aflat.",
+   "3️⃣"
+  ],
+  [
+   "Ce scriem în coloana „Știu”?",
+   "ce știm deja, înainte să citim",
+   [
+    "întrebările noastre",
+    "ce am aflat din text",
+    "titlul textului"
+   ],
+   "Ce ne amintim despre subiect.",
+   "🧠"
+  ],
+  [
+   "Ce scriem în coloana „Vreau să știu”?",
+   "întrebări",
+   [
+    "răspunsuri din text",
+    "desene",
+    "titlul"
+   ],
+   "Ce am vrea să aflăm.",
+   "❓"
+  ],
+  [
+   "Ce scriem în coloana „Am învățat”?",
+   "ce am aflat nou din text",
+   [
+    "ce știam dinainte",
+    "întrebările",
+    "numele autorului"
+   ],
+   "Răspunsurile găsite în text.",
+   "✅"
+  ],
+  [
+   "Când completăm coloana „Știu”?",
+   "înainte de lectură",
+   [
+    "după lectură",
+    "în timpul pauzei",
+    "niciodată"
+   ],
+   "Ne pregătim mintea pentru lectură.",
+   "⏮️"
+  ],
+  [
+   "Când completăm coloana „Am învățat”?",
+   "după lectură",
+   [
+    "înainte de lectură",
+    "înainte să vedem titlul",
+    "niciodată"
+   ],
+   "Trecem răspunsurile găsite.",
+   "⏭️"
+  ],
+  [
+   "La ce ne ajută tabelul înainte să citim?",
+   "ne pregătește mintea pentru lectură",
+   [
+    "ne arată toate răspunsurile",
+    "ne scutește de citit",
+    "ne spune nota"
+   ],
+   "Știm dinainte ce căutăm.",
+   "🧭"
+  ],
+  [
+   "Ce scriem lângă o informație de care nu suntem siguri?",
+   "semnul întrebării",
+   [
+    "semnul exclamării",
+    "un punct",
+    "nimic"
+   ],
+   "Vom verifica după lectură.",
+   "❓"
+  ],
+  [
+   "Ce facem când textul nu răspunde la o întrebare?",
+   "căutăm în altă sursă",
+   [
+    "inventăm răspunsul",
+    "ștergem întrebarea",
+    "ne supărăm"
+   ],
+   "Enciclopedie, bibliotecă sau un adult.",
+   "📚"
+  ],
+  [
+   "Despre ce pasăre este textul din lecție?",
+   "barza albă",
+   [
+    "rândunica",
+    "cocorul",
+    "vrabia"
+   ],
+   "Textul se numește „Barza albă”.",
+   "🐦"
+  ],
+  [
+   "Ce știa deja copilul despre barză?",
+   "că e pasăre și are picioare lungi",
+   [
+    "că pleacă în Africa",
+    "că mănâncă broaște",
+    "că își face cuibul din crengi"
+   ],
+   "Asta scrie în coloana „Știu”.",
+   "🧠"
+  ],
+  [
+   "Ce credea un coleg, fără să fie sigur?",
+   "că barza doarme iarna",
+   [
+    "că barza e pasăre",
+    "că are picioare lungi",
+    "că zboară"
+   ],
+   "A scris cu semnul întrebării.",
+   "🤔"
+  ],
+  [
+   "Ce am aflat: doarme barza iarna?",
+   "nu, pleacă în Africa",
+   [
+    "da, doarme în cuib",
+    "da, doarme sub zăpadă",
+    "textul nu spune"
+   ],
+   "Toamna pleacă unde e cald.",
+   "✈️"
+  ],
+  [
+   "Cu ce citim textul, ca exploratori?",
+   "cu creionul în mână",
+   [
+    "cu ochii închiși",
+    "cu televizorul pornit",
+    "în grabă"
+   ],
+   "Marcăm răspunsurile.",
+   "✏️"
+  ],
+  [
+   "Ce surse putem folosi când textul nu ne răspunde?",
+   "o enciclopedie sau o carte despre animale",
+   [
+    "doar ghicitul",
+    "un joc pe telefon",
+    "un desen animat oarecare"
+   ],
+   "Sau întrebăm un adult.",
+   "📖"
+  ],
+  [
+   "Adevărat sau fals? În coloana „Vreau să știu” scriem întrebări.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Ce am vrea să aflăm.",
+   "❓"
+  ],
+  [
+   "Ce animal este în textul „Ariciul”?",
+   "ariciul",
+   [
+    "barza albă",
+    "albina",
+    "vulpea roșcată"
+   ],
+   "Titlul ne spune despre cine e textul.",
+   "🦔"
+  ],
+  [
+   "Ce are ariciul pe spate?",
+   "țepi",
+   [
+    "pene colorate",
+    "solzi",
+    "blană lungă și moale"
+   ],
+   "Spatele e acoperit de țepi.",
+   "🦔"
+  ],
+  [
+   "În ce anotimp pleacă barza în Africa?",
+   "toamna",
+   [
+    "primăvara",
+    "vara",
+    "iarna, după Crăciun"
+   ],
+   "Toamna pleacă unde e cald.",
+   "🍂"
+  ],
+  [
+   "În ce anotimp se întoarce barza?",
+   "primăvara",
+   [
+    "toamna",
+    "iarna",
+    "vara, în august"
+   ],
+   "Se întoarce adesea la același cuib.",
+   "🌸"
+  ],
+  [
+   "Ce primește un lucru confirmat din coloana „Știu”?",
+   "o bifă",
+   [
+    "o linie de tăiere",
+    "un semn al întrebării",
+    "o steluță"
+   ],
+   "Bifa arată că s-a confirmat.",
+   "✔️"
+  ],
+  [
+   "Ce facem cu o idee greșită din coloana „Știu”?",
+   "o tăiem",
+   [
+    "o bifăm de două ori",
+    "o lăsăm cum e",
+    "o colorăm frumos"
+   ],
+   "Apoi o corectăm.",
+   "✂️"
+  ],
+  [
+   "Cine ne poate ajuta când textul nu răspunde?",
+   "un adult",
+   [
+    "un personaj din desene",
+    "nimeni",
+    "colegul care ghicește"
+   ],
+   "Sau o enciclopedie, sau biblioteca.",
+   "🧑"
+  ],
+  [
+   "Unde putem căuta informații în plus?",
+   "la bibliotecă",
+   [
+    "în coșul de gunoi",
+    "sub bancă",
+    "în penar"
+   ],
+   "Acolo sunt enciclopedii și cărți.",
+   "🏛️"
+  ],
+  [
+   "Ce este o enciclopedie?",
+   "o carte cu multe informații",
+   [
+    "un instrument muzical",
+    "un joc de masă",
+    "un fel de prăjitură"
+   ],
+   "Ne ajută să aflăm lucruri noi.",
+   "📖"
+  ],
+  [
+   "Ce facem cu întrebările din coloana a doua, în timpul lecturii?",
+   "le căutăm răspunsul",
+   [
+    "le uităm",
+    "le ștergem",
+    "le copiem de trei ori"
+   ],
+   "Fiecare întrebare e un scop.",
+   "🔍"
+  ],
+  [
+   "Pe ce scriem cele trei coloane?",
+   "într-un tabel",
+   [
+    "pe tablă, fără ordine",
+    "pe mână",
+    "pe ușă"
+   ],
+   "Tabelul are trei coloane.",
+   "📋"
+  ],
+  [
+   "Cum citim, ca niște exploratori?",
+   "cu un scop",
+   [
+    "fără să ne gândim",
+    "doar titlul",
+    "cât mai repede, fără să înțelegem"
+   ],
+   "Știm dinainte ce căutăm.",
+   "🧭"
+  ],
+  [
+   "Ce culoare au ciocul și picioarele berzei?",
+   "roșii",
+   [
+    "albastre",
+    "galbene ca soarele",
+    "verzi"
+   ],
+   "„Ciocul și picioarele ei lungi sunt roșii.”",
+   "🐦"
+  ],
+  [
+   "Ce mănâncă barza?",
+   "broaște, insecte și pești mici",
+   [
+    "semințe, nuci și fructe uscate",
+    "doar iarbă",
+    "pâine și lapte"
+   ],
+   "Așa scrie în text.",
+   "🐸"
+  ],
+  [
+   "Ce face albina când găsește flori?",
+   "dansează în stup",
+   [
+    "doarme toată ziua",
+    "se ascunde în pământ",
+    "cântă un cântec"
+   ],
+   "Așa le arată drumul celorlalte.",
+   "💃"
+  ],
+  [
+   "Câte regine are o familie de albine?",
+   "una",
+   [
+    "două",
+    "zece",
+    "niciuna"
+   ],
+   "O singură regină, care depune ouăle.",
+   "👑"
+  ],
+  [
+   "Ce fac albinele din nectar?",
+   "miere",
+   [
+    "ceară de lumânări",
+    "suc de mere",
+    "lapte"
+   ],
+   "Din nectar, ele fac mierea.",
+   "🍯"
+  ],
+  [
+   "În ce coloană scrii: „Ce mănâncă barza?”",
+   "Vreau să știu",
+   [
+    "Știu",
+    "Am învățat",
+    "Titlu"
+   ],
+   "E o întrebare.",
+   "❓"
+  ],
+  [
+   "În ce coloană scrii: „Barza e o pasăre.”, înainte de lectură?",
+   "Știu",
+   [
+    "Vreau să știu",
+    "Am învățat",
+    "Întrebări"
+   ],
+   "Știai deja.",
+   "🧠"
+  ],
+  [
+   "În ce coloană scrii: „Barza pleacă în Africa.”, aflat din text?",
+   "Am învățat",
+   [
+    "Știu",
+    "Vreau să știu",
+    "Titlu"
+   ],
+   "Ai aflat din text.",
+   "✅"
+  ],
+  [
+   "Adevărat sau fals? Coloana „Știu” se completează după lectură.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Se completează înainte de lectură.",
+   "⏮️"
+  ],
+  [
+   "Ce semn pui când nu ești sigur de o informație?",
+   "?",
+   [
+    "!",
+    "+",
+    "."
+   ],
+   "Semnul întrebării: vom verifica.",
+   "❓"
+  ],
+  [
+   "Unde se întoarce adesea barza, primăvara?",
+   "la același cuib",
+   [
+    "într-o țară nouă, în fiecare an",
+    "în pădurea deasă",
+    "pe malul mării"
+   ],
+   "Așa scrie în text.",
+   "🪺"
+  ],
+  [
+   "Cu ce se apără ariciul când se sperie?",
+   "se face ghem",
+   [
+    "fuge în copac, sus",
+    "zboară departe",
+    "se ascunde sub apă"
+   ],
+   "Devine o minge cu țepi.",
+   "⚽"
+  ],
+  [
+   "În ce coloană scriem întrebarea „Ce mănâncă barza?”?",
+   "Vreau să știu",
+   [
+    "Știu",
+    "Am învățat",
+    "Titlul textului"
+   ],
+   "Întrebările sunt în coloana „Vreau să știu”.",
+   "❓"
+  ],
+  [
+   "În ce coloană scriem întrebarea „Unde își face barza cuibul?”?",
+   "Vreau să știu",
+   [
+    "Știu",
+    "Am învățat",
+    "Titlul textului"
+   ],
+   "Întrebările sunt în coloana „Vreau să știu”.",
+   "❓"
+  ],
+  [
+   "În ce coloană scriem întrebarea „Cât trăiește barza?”?",
+   "Vreau să știu",
+   [
+    "Știu",
+    "Am învățat",
+    "Titlul textului"
+   ],
+   "Întrebările sunt în coloana „Vreau să știu”.",
+   "❓"
+  ],
+  [
+   "În ce coloană scriem întrebarea „Cum se apără ariciul?”?",
+   "Vreau să știu",
+   [
+    "Știu",
+    "Am învățat",
+    "Titlul textului"
+   ],
+   "Întrebările sunt în coloana „Vreau să știu”.",
+   "❓"
+  ],
+  [
+   "Din textul despre barza: Unde pleacă barza toamna?",
+   "în Africa",
+   [
+    "în Asia",
+    "în munți",
+    "la Polul Nord"
+   ],
+   "Căutăm răspunsul în text și îl trecem în coloana „Am învățat”.",
+   "🐦"
+  ],
+  [
+   "Din textul despre barza: Ce culoare au ciocul și picioarele berzei?",
+   "roșii",
+   [
+    "negre",
+    "galbene",
+    "albe"
+   ],
+   "Căutăm răspunsul în text și îl trecem în coloana „Am învățat”.",
+   "🐦"
+  ],
+  [
+   "Din textul despre barza: Ce mănâncă barza?",
+   "broaște, insecte și pești mici",
+   [
+    "semințe și fructe",
+    "iarbă și flori",
+    "nuci și ghinde"
+   ],
+   "Căutăm răspunsul în text și îl trecem în coloana „Am învățat”.",
+   "🐦"
+  ],
+  [
+   "Din textul despre barza: Când se întoarce barza?",
+   "primăvara",
+   [
+    "iarna",
+    "toamna",
+    "vara târziu"
+   ],
+   "Căutăm răspunsul în text și îl trecem în coloana „Am învățat”.",
+   "🐦"
+  ],
+  [
+   "Din textul despre ariciul: Ce face ariciul când se sperie?",
+   "se strânge ghem",
+   [
+    "fuge în copac",
+    "latră",
+    "se ascunde în apă"
+   ],
+   "Căutăm răspunsul în text și îl trecem în coloana „Am învățat”.",
+   "🦔"
+  ],
+  [
+   "Din textul despre ariciul: Ce mănâncă ariciul?",
+   "insecte, râme și melci",
+   [
+    "lapte și pâine",
+    "fructe și semințe",
+    "pește și iarbă"
+   ],
+   "Căutăm răspunsul în text și îl trecem în coloana „Am învățat”.",
+   "🦔"
+  ],
+  [
+   "Din textul despre ariciul: De ce nu dăm lapte ariciului?",
+   "pentru că laptele îi face rău",
+   [
+    "pentru că nu-i place gustul",
+    "pentru că e prea rece",
+    "pentru că bea doar suc"
+   ],
+   "Căutăm răspunsul în text și îl trecem în coloana „Am învățat”.",
+   "🦔"
+  ],
+  [
+   "Din textul despre ariciul: Ce fel de animal este ariciul?",
+   "un mamifer mic",
+   [
+    "o pasăre",
+    "un pește",
+    "o insectă"
+   ],
+   "Căutăm răspunsul în text și îl trecem în coloana „Am învățat”.",
+   "🦔"
+  ]
+ ],
+ "normal": [
+  [
+   "Ce cuvinte ne ajută să scriem întrebări în coloana a doua?",
+   "ce, unde, când, cum, câți",
+   [
+    "și, sau, dar",
+    "pe, în, la",
+    "foarte, mult, puțin"
+   ],
+   "Cuvintele întrebătoare.",
+   "❓"
+  ],
+  [
+   "Ce devine fiecare întrebare din coloana „Vreau să știu”?",
+   "un scop al lecturii",
+   [
+    "un titlu nou",
+    "o părere",
+    "o greșeală"
+   ],
+   "Știm ce căutăm în text.",
+   "🎯"
+  ],
+  [
+   "Ce ne uităm înainte să completăm coloana „Știu”?",
+   "la titlu și la imagine",
+   [
+    "la ultima pagină",
+    "la numărul paginii",
+    "la numele editurii"
+   ],
+   "Ne amintim ce știm despre subiect.",
+   "🖼️"
+  ],
+  [
+   "Ce facem cu o informație din coloana „Știu” care s-a confirmat în text?",
+   "o bifăm",
+   [
+    "o tăiem",
+    "o ștergem",
+    "o mutăm la întrebări"
+   ],
+   "Bifa: s-a confirmat.",
+   "✔️"
+  ],
+  [
+   "Ce facem cu o informație din coloana „Știu” care s-a dovedit greșită?",
+   "o tăiem și o corectăm",
+   [
+    "o bifăm",
+    "o lăsăm așa",
+    "o subliniem de două ori"
+   ],
+   "Ca să nu rămânem cu o idee greșită.",
+   "✏️"
+  ],
+  [
+   "Cum scriem răspunsurile în coloana „Am învățat”?",
+   "pe scurt, cu cuvintele noastre",
+   [
+    "copiem tot rândul din text",
+    "scriem tot textul",
+    "desenăm doar"
+   ],
+   "Nu copiem tot rândul.",
+   "✍️"
+  ],
+  [
+   "Un coleg credea că ariciul bea lapte. Ce am aflat din text?",
+   "nu, laptele îi face rău",
+   [
+    "da, îi place mult",
+    "da, bea în fiecare zi",
+    "textul nu spune"
+   ],
+   "Îi punem un bol cu apă.",
+   "🥛"
+  ],
+  [
+   "Ce am aflat: doarme ariciul ziua sau noaptea?",
+   "ziua",
+   [
+    "noaptea",
+    "niciodată",
+    "tot timpul"
+   ],
+   "Ziua doarme, noaptea caută hrană.",
+   "😴"
+  ],
+  [
+   "Ce face ariciul iarna?",
+   "hibernează",
+   [
+    "pleacă în Africa",
+    "adună miere",
+    "își face cuib pe case"
+   ],
+   "Doarme adânc, într-un cuib de frunze.",
+   "❄️"
+  ],
+  [
+   "De ce spune textul că ariciul ajută grădinarii?",
+   "mănâncă insecte, râme și melci",
+   [
+    "sapă straturi",
+    "udă florile",
+    "păzește casa"
+   ],
+   "Mănâncă dăunătorii.",
+   "🌱"
+  ],
+  [
+   "Ce aflăm dintr-o enciclopedie despre țepii ariciului?",
+   "are câteva mii de țepi",
+   [
+    "are doar zece țepi",
+    "nu are țepi",
+    "are o sută de țepi"
+   ],
+   "Textul nu spunea, enciclopedia da.",
+   "📖"
+  ],
+  [
+   "Ce vrea să afle copilul după textul despre albine?",
+   "cât de departe zboară o albină",
+   [
+    "ce culoare are mierea",
+    "cum se numește stupul",
+    "ce zi e azi"
+   ],
+   "Apar întrebări noi.",
+   "🐝"
+  ],
+  [
+   "Ce se întâmplă după ce completăm coloana „Am învățat”?",
+   "apar întrebări noi",
+   [
+    "nu mai avem nimic de aflat",
+    "uităm tot",
+    "ștergem tabelul"
+   ],
+   "Metoda nu se termină niciodată.",
+   "🔁"
+  ],
+  [
+   "Ce știa deja copilul despre albine?",
+   "că fac miere și au ac",
+   [
+    "că regina depune ouăle",
+    "că dansează în stup",
+    "că adună polen"
+   ],
+   "Asta e în coloana „Știu”.",
+   "🐝"
+  ],
+  [
+   "Adevărat sau fals? În coloana „Am învățat” scriem doar lucrurile noi.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Ce știam deja e în coloana „Știu”.",
+   "✅"
+  ],
+  [
+   "Unde își face barza cuibul, după text?",
+   "pe stâlpi sau pe case",
+   [
+    "în scorburi, ca veverița",
+    "în vizuină, ca vulpea",
+    "în stup, ca albinele"
+   ],
+   "Cuibul e din crengi.",
+   "🏠"
+  ],
+  [
+   "Ce animal din lecție doarme adânc iarna, într-un cuib de frunze?",
+   "ariciul",
+   [
+    "barza albă, care zboară departe",
+    "albina din stup",
+    "vulpea, care vânează"
+   ],
+   "Ariciul hibernează.",
+   "🦔"
+  ],
+  [
+   "Ce animal din lecție pleacă iarna în Africa?",
+   "barza",
+   [
+    "ariciul, care hibernează",
+    "albina, care stă în stup",
+    "veverița"
+   ],
+   "Barza pleacă unde e cald.",
+   "🐦"
+  ],
+  [
+   "Ce diferență e între barză și arici, iarna?",
+   "barza pleacă, ariciul hibernează",
+   [
+    "amândoi pleacă în Africa",
+    "amândoi hibernează",
+    "barza hibernează, ariciul pleacă"
+   ],
+   "Fiecare trece iarna altfel.",
+   "❄️"
+  ],
+  [
+   "Ce întrebare e potrivită pentru coloana „Vreau să știu”, la textul despre arici?",
+   "Cât trăiește ariciul?",
+   [
+    "Ariciul are țepi.",
+    "Ariciul e drăguț.",
+    "Am citit despre arici."
+   ],
+   "E o întrebare despre ce vrem să aflăm.",
+   "❓"
+  ],
+  [
+   "Ce întrebare NU e potrivită pentru coloana „Vreau să știu”?",
+   "Ariciul are țepi.",
+   [
+    "Unde doarme ariciul?",
+    "Ce mănâncă ariciul?",
+    "Cât trăiește ariciul?"
+   ],
+   "Aceasta nu e o întrebare.",
+   "🚫"
+  ],
+  [
+   "Ce trebuie să conțină coloana „Am învățat”?",
+   "fapte noi din text",
+   [
+    "păreri despre animal",
+    "întrebări noi",
+    "ce știam deja"
+   ],
+   "Doar informații aflate din text.",
+   "✅"
+  ],
+  [
+   "Ce informație din textul despre albine ar fi nouă pentru un copil care știa doar că albinele fac miere?",
+   "regina depune ouăle",
+   [
+    "albinele fac miere",
+    "albinele au ac",
+    "albinele sunt insecte"
+   ],
+   "Asta trece la „Am învățat”.",
+   "🐝"
+  ],
+  [
+   "Ce mai poți face, dacă textul nu răspunde, pe lângă enciclopedie?",
+   "întrebi un adult",
+   [
+    "inventezi răspunsul",
+    "renunți la întrebare",
+    "copiezi de la colegul care ghicește"
+   ],
+   "Un adult te poate ajuta.",
+   "🧑"
+  ],
+  [
+   "Ce coloană completăm în timpul lecturii, căutând răspunsuri?",
+   "Am învățat",
+   [
+    "Știu",
+    "Titlul",
+    "niciuna"
+   ],
+   "Trecem răspunsurile pe măsură ce le găsim.",
+   "✍️"
+  ],
+  [
+   "Ce cuvinte întrebătoare cunoaștem din lecție?",
+   "ce, unde, când, cum, câți",
+   [
+    "da, nu, poate",
+    "și, sau",
+    "foarte, mult"
+   ],
+   "Ele ne ajută să scriem întrebări.",
+   "❓"
+  ],
+  [
+   "Ce înseamnă „a hiberna”?",
+   "a dormi adânc toată iarna",
+   [
+    "a zbura în Africa, toamna",
+    "a aduna miere",
+    "a dansa în stup"
+   ],
+   "Ariciul hibernează.",
+   "😴"
+  ],
+  [
+   "Ce înseamnă „a se confirma” o informație?",
+   "textul arată că e adevărată",
+   [
+    "textul arată că e greșită și o tăiem",
+    "textul nu spune nimic",
+    "o uităm"
+   ],
+   "Atunci o bifăm.",
+   "✔️"
+  ],
+  [
+   "Ce poate scrie un copil în „Vreau să știu” la textul despre albine?",
+   "Ce face regina?",
+   [
+    "Albinele fac miere.",
+    "Albinele sunt galbene.",
+    "Mi-e frică de albine."
+   ],
+   "O întrebare.",
+   "🐝"
+  ],
+  [
+   "În ce coloană scriem întrebarea „Ce face regina stupului?”?",
+   "Vreau să știu",
+   [
+    "Știu",
+    "Am învățat",
+    "Titlul textului"
+   ],
+   "Întrebările sunt în coloana „Vreau să știu”.",
+   "❓"
+  ],
+  [
+   "În ce coloană scriem întrebarea „Câte ouă depune barza?”?",
+   "Vreau să știu",
+   [
+    "Știu",
+    "Am învățat",
+    "Titlul textului"
+   ],
+   "Întrebările sunt în coloana „Vreau să știu”.",
+   "❓"
+  ],
+  [
+   "În ce coloană scriem întrebarea „Unde doarme ariciul iarna?”?",
+   "Vreau să știu",
+   [
+    "Știu",
+    "Am învățat",
+    "Titlul textului"
+   ],
+   "Întrebările sunt în coloana „Vreau să știu”.",
+   "❓"
+  ],
+  [
+   "„Barza mănâncă broaște.” Este un fapt sau o părere?",
+   "un fapt",
+   [
+    "o părere",
+    "o întrebare",
+    "un titlu"
+   ],
+   "Faptul se poate verifica în text.",
+   "🤔"
+  ],
+  [
+   "„Ariciul e cel mai drăguț animal.” Este un fapt sau o părere?",
+   "o părere",
+   [
+    "un fapt",
+    "o întrebare",
+    "un titlu"
+   ],
+   "Părerea spune ce crede cineva.",
+   "🤔"
+  ],
+  [
+   "„Albinele fac miere din nectar.” Este un fapt sau o părere?",
+   "un fapt",
+   [
+    "o părere",
+    "o întrebare",
+    "un titlu"
+   ],
+   "Faptul se poate verifica în text.",
+   "🤔"
+  ],
+  [
+   "„Barza e cea mai frumoasă pasăre.” Este un fapt sau o părere?",
+   "o părere",
+   [
+    "un fapt",
+    "o întrebare",
+    "un titlu"
+   ],
+   "Părerea spune ce crede cineva.",
+   "🤔"
+  ],
+  [
+   "Din textul despre barza: Din ce își face barza cuibul?",
+   "din crengi",
+   [
+    "din noroi",
+    "din pene",
+    "din frunze uscate"
+   ],
+   "Căutăm răspunsul în text și îl trecem în coloana „Am învățat”.",
+   "🐦"
+  ],
+  [
+   "Din textul despre barza: Ce culoare au penele de la vârful aripilor berzei?",
+   "negre",
+   [
+    "roșii",
+    "albe",
+    "cenușii"
+   ],
+   "Căutăm răspunsul în text și îl trecem în coloana „Am învățat”.",
+   "🐦"
+  ],
+  [
+   "Din textul despre barza: Unde își face barza cuibul?",
+   "pe stâlpi sau pe case",
+   [
+    "în scorburi de copac",
+    "în iarbă",
+    "sub pământ"
+   ],
+   "Căutăm răspunsul în text și îl trecem în coloana „Am învățat”.",
+   "🐦"
+  ],
+  [
+   "Din textul despre barza: La ce cuib se întoarce adesea barza?",
+   "la același cuib",
+   [
+    "la un cuib nou, mereu",
+    "la cuibul vecinilor",
+    "la niciun cuib"
+   ],
+   "Căutăm răspunsul în text și îl trecem în coloana „Am învățat”.",
+   "🐦"
+  ],
+  [
+   "Din textul despre ariciul: Când pleacă ariciul după hrană?",
+   "noaptea",
+   [
+    "dimineața",
+    "la prânz",
+    "ziua"
+   ],
+   "Căutăm răspunsul în text și îl trecem în coloana „Am învățat”.",
+   "🦔"
+  ],
+  [
+   "Din textul despre ariciul: Unde doarme ariciul iarna?",
+   "într-un cuib de frunze",
+   [
+    "într-un copac",
+    "în apă",
+    "pe crengi"
+   ],
+   "Căutăm răspunsul în text și îl trecem în coloana „Am învățat”.",
+   "🦔"
+  ],
+  [
+   "Din textul despre ariciul: Cu ce îl putem ajuta pe arici?",
+   "cu un bol cu apă",
+   [
+    "cu un pahar cu lapte",
+    "cu o felie de pâine",
+    "cu o bomboană"
+   ],
+   "Căutăm răspunsul în text și îl trecem în coloana „Am învățat”.",
+   "🦔"
+  ],
+  [
+   "Din textul despre albinele: Unde trăiesc albinele?",
+   "în stup",
+   [
+    "în cuib de crengi",
+    "în vizuină",
+    "în apă"
+   ],
+   "Căutăm răspunsul în text și îl trecem în coloana „Am învățat”.",
+   "🐝"
+  ],
+  [
+   "Din textul despre albinele: Ce face regina stupului?",
+   "depune ouăle",
+   [
+    "adună nectar",
+    "face miere",
+    "păzește intrarea"
+   ],
+   "Căutăm răspunsul în text și îl trecem în coloana „Am învățat”.",
+   "🐝"
+  ],
+  [
+   "Din textul despre albinele: Câte regine are o familie de albine?",
+   "una singură",
+   [
+    "două",
+    "zece",
+    "o sută"
+   ],
+   "Căutăm răspunsul în text și îl trecem în coloana „Am învățat”.",
+   "🐝"
+  ],
+  [
+   "Din textul despre albinele: Din ce fac albinele mierea?",
+   "din nectar",
+   [
+    "din apă",
+    "din frunze",
+    "din ceară"
+   ],
+   "Căutăm răspunsul în text și îl trecem în coloana „Am învățat”.",
+   "🐝"
+  ],
+  [
+   "Din textul despre albinele: Cum le arată o albină celorlalte drumul spre flori?",
+   "dansează în stup",
+   [
+    "cântă tare",
+    "desenează pe stup",
+    "zboară în cerc afară"
+   ],
+   "Căutăm răspunsul în text și îl trecem în coloana „Am învățat”.",
+   "🐝"
+  ],
+  [
+   "Din textul despre albinele: Ce adună albinele lucrătoare din flori?",
+   "nectar și polen",
+   [
+    "apă și frunze",
+    "semințe",
+    "petale"
+   ],
+   "Căutăm răspunsul în text și îl trecem în coloana „Am învățat”.",
+   "🐝"
+  ],
+  [
+   "Înainte să citești textul despre vulpe, îți amintești că vulpea are coada stufoasă. În ce coloană scrii?",
+   "Știu",
+   [
+    "Vreau să știu",
+    "Am învățat",
+    "Titlul textului"
+   ],
+   "Știu: înainte. Vreau să știu: întrebări. Am învățat: după lectură.",
+   "📋"
+  ],
+  [
+   "Înainte să citești textul despre vulpe, te întrebi unde își crește puii. În ce coloană scrii?",
+   "Vreau să știu",
+   [
+    "Știu",
+    "Am învățat",
+    "Titlul textului"
+   ],
+   "Știu: înainte. Vreau să știu: întrebări. Am învățat: după lectură.",
+   "📋"
+  ],
+  [
+   "După lectură, afli că vulpea își crește puii într-o vizuină. În ce coloană scrii?",
+   "Am învățat",
+   [
+    "Știu",
+    "Vreau să știu",
+    "Titlul textului"
+   ],
+   "Știu: înainte. Vreau să știu: întrebări. Am învățat: după lectură.",
+   "📋"
+  ],
+  [
+   "Înainte de lectură, îți amintești că veverița adună alune. În ce coloană scrii?",
+   "Știu",
+   [
+    "Vreau să știu",
+    "Am învățat",
+    "Titlul textului"
+   ],
+   "Știu: înainte. Vreau să știu: întrebări. Am învățat: după lectură.",
+   "📋"
+  ],
+  [
+   "Înainte de lectură, te întrebi cum trece veverița iarna. În ce coloană scrii?",
+   "Vreau să știu",
+   [
+    "Știu",
+    "Am învățat",
+    "Titlul textului"
+   ],
+   "Știu: înainte. Vreau să știu: întrebări. Am învățat: după lectură.",
+   "📋"
+  ],
+  [
+   "După lectură, afli că veverița își ascunde proviziile în scorburi. În ce coloană scrii?",
+   "Am învățat",
+   [
+    "Știu",
+    "Vreau să știu",
+    "Titlul textului"
+   ],
+   "Știu: înainte. Vreau să știu: întrebări. Am învățat: după lectură.",
+   "📋"
+  ]
+ ],
+ "greu": [
+  [
+   "Care întrebare ne aduce mai multe informații?",
+   "Cum se apără ariciul?",
+   [
+    "Ariciul se apără?",
+    "Ariciul are țepi?",
+    "Ariciul doarme?"
+   ],
+   "Întrebările cu da sau nu aduc puțin.",
+   "🤔"
+  ],
+  [
+   "Care întrebare ne aduce mai multe informații?",
+   "Ce mănâncă barza?",
+   [
+    "Barza mănâncă?",
+    "Barza zboară?",
+    "Barza are cioc?"
+   ],
+   "„Ce” ne aduce mai mult decât da sau nu.",
+   "🤔"
+  ],
+  [
+   "Un copil scrie în „Am învățat”: „Ariciul are țepi.” De ce nu e bine?",
+   "știa deja asta, era în coloana „Știu”",
+   [
+    "e o întrebare",
+    "e o părere",
+    "e scris prea scurt"
+   ],
+   "În „Am învățat” trecem doar lucruri noi.",
+   "🔍"
+  ],
+  [
+   "Un copil scrie în „Am învățat”: „Ariciul e cel mai drăguț animal.” Ce a greșit?",
+   "a scris o părere, nu un fapt din text",
+   [
+    "a scris o întrebare",
+    "a scris prea pe scurt",
+    "nimic, e corect"
+   ],
+   "Acolo scriem doar fapte.",
+   "🔍"
+  ],
+  [
+   "Un copil a copiat tot rândul: „Iarna hibernează, doarme adânc într-un cuib de frunze.” Cum e mai bine?",
+   "„Hibernează în frunze.”",
+   [
+    "„Iarna, ariciul.”",
+    "„Doarme.”",
+    "„Frunze, frunze, frunze.”"
+   ],
+   "Scriem pe scurt, cu cuvintele noastre.",
+   "✍️"
+  ],
+  [
+   "Textul nu spune cât trăiește ariciul. Ce facem?",
+   "căutăm în altă sursă",
+   [
+    "scriem un număr la întâmplare",
+    "ștergem întrebarea",
+    "scriem „zece ani”"
+   ],
+   "Nu inventăm.",
+   "📚"
+  ],
+  [
+   "De ce nu ghicim răspunsul când textul nu spune?",
+   "un răspuns inventat poate fi greșit",
+   [
+    "ghicitul e mai rapid",
+    "așa facem mereu",
+    "nu contează"
+   ],
+   "Ne poate încurca.",
+   "🚫"
+  ],
+  [
+   "Coloana „Știu”: „Barza doarme iarna?”. După lectură, ce facem cu această idee?",
+   "o tăiem și scriem că pleacă în Africa",
+   [
+    "o bifăm",
+    "o lăsăm cu semnul întrebării",
+    "o mutăm la „Vreau să știu”"
+   ],
+   "Ideea greșită se corectează.",
+   "✏️"
+  ],
+  [
+   "Coloana „Știu”: „Barza are picioare lungi.” Textul spune că picioarele sunt lungi și roșii. Ce facem?",
+   "bifăm, iar „roșii” trecem la „Am învățat”",
+   [
+    "tăiem tot",
+    "nu facem nimic",
+    "ștergem coloana"
+   ],
+   "Ce s-a confirmat bifăm, ce e nou trecem.",
+   "✔️"
+  ],
+  [
+   "În ce ordine completăm coloanele?",
+   "Știu, Vreau să știu, Am învățat",
+   [
+    "Am învățat, Știu, Vreau să știu",
+    "Vreau să știu, Am învățat, Știu",
+    "toate deodată, la final"
+   ],
+   "Înainte, în timpul și după lectură.",
+   "🔢"
+  ],
+  [
+   "Ce coloană completăm înainte de lectură, pe lângă „Știu”?",
+   "Vreau să știu",
+   [
+    "Am învățat",
+    "nicio alta",
+    "Titlul"
+   ],
+   "Întrebările ne dau scopul lecturii.",
+   "⏮️"
+  ],
+  [
+   "Ce înseamnă să citim „cu un scop”?",
+   "știm dinainte ce căutăm",
+   [
+    "citim cât mai repede",
+    "citim fără să ne gândim",
+    "citim doar titlul"
+   ],
+   "Întrebările ne arată scopul.",
+   "🎯"
+  ],
+  [
+   "Ce informație din textul despre barză e nouă, dacă știai doar că barza are picioare lungi?",
+   "ciocul și picioarele sunt roșii",
+   [
+    "barza are picioare lungi",
+    "barza e o pasăre",
+    "barza are aripi"
+   ],
+   "Asta trece la „Am învățat”.",
+   "🐦"
+  ],
+  [
+   "De ce scriem pe scurt în coloana „Am învățat”?",
+   "ca tabelul să fie clar și ușor de citit",
+   [
+    "ca să terminăm mai repede, înainte de pauză",
+    "ca să nu înțeleagă nimeni",
+    "pentru că așa cere enciclopedia"
+   ],
+   "Cu cuvintele noastre, pe scurt.",
+   "✍️"
+  ],
+  [
+   "Ce s-a confirmat din coloana „Știu”, dacă știai că ariciul are țepi?",
+   "că are țepi",
+   [
+    "că bea lapte",
+    "că zboară",
+    "că trăiește în stup"
+   ],
+   "Textul spune că are spatele acoperit de țepi.",
+   "✔️"
+  ],
+  [
+   "Ana a scris în „Știu”: „Albinele trăiesc în stup.” Textul confirmă. Ce face Ana?",
+   "bifează",
+   [
+    "taie",
+    "șterge",
+    "pune semnul întrebării"
+   ],
+   "Ce s-a confirmat bifăm.",
+   "✔️"
+  ],
+  [
+   "Radu a scris în „Știu”: „Ariciul bea lapte?” Textul spune că laptele îi face rău. Ce face Radu?",
+   "taie și corectează",
+   [
+    "bifează",
+    "lasă așa",
+    "mută la „Am învățat” fără să corecteze"
+   ],
+   "Ideea greșită se corectează.",
+   "✂️"
+  ],
+  [
+   "Un copil întreabă: „Cât de departe zboară o albină?” Textul nu spune. Unde caută?",
+   "într-o carte despre albine",
+   [
+    "în textul despre arici",
+    "în caietul de matematică",
+    "nicăieri"
+   ],
+   "Altă sursă: o carte, enciclopedia.",
+   "📚"
+  ],
+  [
+   "Ce întrebare nouă poate apărea după textul despre barză?",
+   "Cât durează zborul până în Africa?",
+   [
+    "Barza este o pasăre?",
+    "Barza are aripi?",
+    "Ce culoare are ciocul?"
+   ],
+   "Din ce am aflat apar întrebări noi.",
+   "🔁"
+  ],
+  [
+   "Ce trece în „Am învățat” din textul despre arici, pentru un copil care știa doar că are țepi?",
+   "caută hrană noaptea",
+   [
+    "are țepi",
+    "e un animal",
+    "e mic"
+   ],
+   "Doar lucrurile noi.",
+   "🌙"
+  ],
+  [
+   "Care e un fapt din textul despre arici?",
+   "ariciul mănâncă melci",
+   [
+    "ariciul e simpatic",
+    "ariciul e cel mai frumos",
+    "ariciul e prietenul meu"
+   ],
+   "Faptul e scris în text.",
+   "✅"
+  ],
+  [
+   "Care e o părere despre barză?",
+   "barza e foarte elegantă",
+   [
+    "barza pleacă în Africa",
+    "barza mănâncă broaște",
+    "barza are cioc roșu"
+   ],
+   "Părerea spune ce crede cineva.",
+   "💭"
+  ],
+  [
+   "Unde scrii o părere, în tabel?",
+   "nu o scriem în „Am învățat”",
+   [
+    "o scriem în „Am învățat”, cu roșu",
+    "o scriem în titlu",
+    "o scriem de trei ori"
+   ],
+   "În „Am învățat” scriem doar fapte.",
+   "🚫"
+  ],
+  [
+   "Care întrebare are doar răspunsul „da” sau „nu”?",
+   "Barza zboară?",
+   [
+    "Unde zboară barza?",
+    "Când zboară barza?",
+    "Cum își face barza cuibul?"
+   ],
+   "Întrebările cu da/nu aduc puțin.",
+   "🤔"
+  ],
+  [
+   "Care întrebare cere un loc?",
+   "Unde trăiește vulpea?",
+   [
+    "Când vânează vulpea?",
+    "Ce mănâncă vulpea?",
+    "Câți pui are vulpea?"
+   ],
+   "„Unde” cere locul.",
+   "📍"
+  ],
+  [
+   "Care întrebare cere un număr?",
+   "Câți pui are vulpea?",
+   [
+    "Unde trăiește vulpea?",
+    "Când vânează vulpea?",
+    "Cum arată vulpea?"
+   ],
+   "„Câți” cere un număr.",
+   "🔢"
+  ],
+  [
+   "Care întrebare cere timpul?",
+   "Când vânează vulpea?",
+   [
+    "Unde trăiește vulpea?",
+    "Câți pui are vulpea?",
+    "Ce mănâncă vulpea?"
+   ],
+   "„Când” cere timpul.",
+   "⏰"
+  ],
+  [
+   "Ce greșeală face cine scrie în „Știu” lucruri aflate abia după lectură?",
+   "încurcă momentul coloanelor",
+   [
+    "scrie prea frumos, cu litere mari",
+    "folosește prea multe întrebări",
+    "nu face nicio greșeală"
+   ],
+   "„Știu” se scrie înainte de lectură.",
+   "🔀"
+  ],
+  [
+   "Ce animal din lecție ajută grădinarii?",
+   "ariciul",
+   [
+    "barza, care pleacă",
+    "vulpea",
+    "veverița cu alune"
+   ],
+   "Mănâncă insecte, râme și melci.",
+   "🌱"
+  ],
+  [
+   "Ce face metoda să nu se termine niciodată?",
+   "apar mereu întrebări noi",
+   [
+    "tabelul e foarte lung, cu multe rânduri",
+    "textul e fără sfârșit",
+    "uităm ce am citit"
+   ],
+   "Căutăm mai departe.",
+   "🔁"
+  ],
+  [
+   "Adevărat sau fals? Metoda se termină când completăm a treia coloană.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Din ce am învățat apar întrebări noi.",
+   "🔁"
+  ],
+  [
+   "„Ariciul doarme ziua.” Este un fapt sau o părere?",
+   "un fapt",
+   [
+    "o părere",
+    "o întrebare",
+    "un titlu"
+   ],
+   "Faptul se poate verifica în text.",
+   "🤔"
+  ],
+  [
+   "„Mierea e cel mai bun desert.” Este un fapt sau o părere?",
+   "o părere",
+   [
+    "un fapt",
+    "o întrebare",
+    "un titlu"
+   ],
+   "Părerea spune ce crede cineva.",
+   "🤔"
+  ],
+  [
+   "„Ariciul are țepi pe spate.” Este un fapt sau o părere?",
+   "un fapt",
+   [
+    "o părere",
+    "o întrebare",
+    "un titlu"
+   ],
+   "Faptul se poate verifica în text.",
+   "🤔"
+  ],
+  [
+   "„Albinele sunt cele mai harnice insecte din lume, cred eu.” Este un fapt sau o părere?",
+   "o părere",
+   [
+    "un fapt",
+    "o întrebare",
+    "un titlu"
+   ],
+   "Părerea spune ce crede cineva.",
+   "🤔"
+  ],
+  [
+   "„Barza pleacă toamna în Africa.” Este un fapt sau o părere?",
+   "un fapt",
+   [
+    "o părere",
+    "o întrebare",
+    "un titlu"
+   ],
+   "Faptul se poate verifica în text.",
+   "🤔"
+  ],
+  [
+   "„Ariciul arată amuzant când se face ghem.” Este un fapt sau o părere?",
+   "o părere",
+   [
+    "un fapt",
+    "o întrebare",
+    "un titlu"
+   ],
+   "Părerea spune ce crede cineva.",
+   "🤔"
+  ],
+  [
+   "Înainte de lectură, îți amintești că delfinii trăiesc în mare. În ce coloană scrii?",
+   "Știu",
+   [
+    "Vreau să știu",
+    "Am învățat",
+    "Titlul textului"
+   ],
+   "Știu: înainte. Vreau să știu: întrebări. Am învățat: după lectură.",
+   "📋"
+  ],
+  [
+   "Înainte de lectură, te întrebi cum respiră delfinii. În ce coloană scrii?",
+   "Vreau să știu",
+   [
+    "Știu",
+    "Am învățat",
+    "Titlul textului"
+   ],
+   "Știu: înainte. Vreau să știu: întrebări. Am învățat: după lectură.",
+   "📋"
+  ],
+  [
+   "După lectură, afli că delfinii ies la suprafață ca să respire aer. În ce coloană scrii?",
+   "Am învățat",
+   [
+    "Știu",
+    "Vreau să știu",
+    "Titlul textului"
+   ],
+   "Știu: înainte. Vreau să știu: întrebări. Am învățat: după lectură.",
+   "📋"
+  ],
+  [
+   "Înainte de lectură, îți amintești că ursul este mare și puternic. În ce coloană scrii?",
+   "Știu",
+   [
+    "Vreau să știu",
+    "Am învățat",
+    "Titlul textului"
+   ],
+   "Știu: înainte. Vreau să știu: întrebări. Am învățat: după lectură.",
+   "📋"
+  ],
+  [
+   "Înainte de lectură, te întrebi ce mănâncă ursul primăvara. În ce coloană scrii?",
+   "Vreau să știu",
+   [
+    "Știu",
+    "Am învățat",
+    "Titlul textului"
+   ],
+   "Știu: înainte. Vreau să știu: întrebări. Am învățat: după lectură.",
+   "📋"
+  ],
+  [
+   "După lectură, afli că ursul mănâncă și fructe de pădure. În ce coloană scrii?",
+   "Am învățat",
+   [
+    "Știu",
+    "Vreau să știu",
+    "Titlul textului"
+   ],
+   "Știu: înainte. Vreau să știu: întrebări. Am învățat: după lectură.",
+   "📋"
+  ],
+  [
+   "„Vulpea trăiește în păduri și câmpii. Își crește puii într-o vizuină. Vânează noaptea șoareci și iepuri.” Unde își crește vulpea puii?",
+   "într-o vizuină",
+   [
+    "noaptea",
+    "șoareci și iepuri",
+    "textul nu spune, caut în altă sursă"
+   ],
+   "Căutăm în text rândul potrivit.",
+   "🦊"
+  ],
+  [
+   "„Vulpea trăiește în păduri și câmpii. Își crește puii într-o vizuină. Vânează noaptea șoareci și iepuri.” Când vânează vulpea?",
+   "noaptea",
+   [
+    "într-o vizuină",
+    "șoareci și iepuri",
+    "textul nu spune, caut în altă sursă"
+   ],
+   "Căutăm în text rândul potrivit.",
+   "🦊"
+  ],
+  [
+   "„Vulpea trăiește în păduri și câmpii. Își crește puii într-o vizuină. Vânează noaptea șoareci și iepuri.” Câți pui are vulpea?",
+   "textul nu spune, caut în altă sursă",
+   [
+    "șoareci și iepuri",
+    "într-o vizuină",
+    "noaptea"
+   ],
+   "Textul nu spune: nu inventăm, căutăm în altă sursă.",
+   "🦊"
+  ],
+  [
+   "„Vulpea trăiește în păduri și câmpii. Își crește puii într-o vizuină. Vânează noaptea șoareci și iepuri.” Ce vânează vulpea?",
+   "șoareci și iepuri",
+   [
+    "într-o vizuină",
+    "textul nu spune, caut în altă sursă",
+    "noaptea"
+   ],
+   "Căutăm în text rândul potrivit.",
+   "🦊"
+  ],
+  [
+   "„Veverița are coada stufoasă și roșcată. Toamna adună alune și ghinde. Le ascunde în scorburi, pentru iarnă.” Ce adună veverița toamna?",
+   "alune și ghinde",
+   [
+    "în scorburi",
+    "textul nu spune, caut în altă sursă",
+    "roșcată"
+   ],
+   "Căutăm în text rândul potrivit.",
+   "🐿️"
+  ],
+  [
+   "„Veverița are coada stufoasă și roșcată. Toamna adună alune și ghinde. Le ascunde în scorburi, pentru iarnă.” Unde ascunde veverița proviziile?",
+   "în scorburi",
+   [
+    "textul nu spune, caut în altă sursă",
+    "alune și ghinde",
+    "roșcată"
+   ],
+   "Căutăm în text rândul potrivit.",
+   "🐿️"
+  ],
+  [
+   "„Veverița are coada stufoasă și roșcată. Toamna adună alune și ghinde. Le ascunde în scorburi, pentru iarnă.” Cât cântărește o veveriță?",
+   "textul nu spune, caut în altă sursă",
+   [
+    "roșcată",
+    "în scorburi",
+    "alune și ghinde"
+   ],
+   "Textul nu spune: nu inventăm, căutăm în altă sursă.",
+   "🐿️"
+  ],
+  [
+   "„Veverița are coada stufoasă și roșcată. Toamna adună alune și ghinde. Le ascunde în scorburi, pentru iarnă.” Ce culoare are coada veveriței?",
+   "roșcată",
+   [
+    "textul nu spune, caut în altă sursă",
+    "în scorburi",
+    "alune și ghinde"
+   ],
+   "Căutăm în text rândul potrivit.",
+   "🐿️"
+  ],
+  [
+   "„Delfinii trăiesc în mări și oceane. Ies la suprafață ca să respire aer. Comunică între ei prin fluierături.” Cum comunică delfinii?",
+   "prin fluierături",
+   [
+    "în mări și oceane",
+    "textul nu spune, caut în altă sursă",
+    "ca să respire aer"
+   ],
+   "Căutăm în text rândul potrivit.",
+   "🐬"
+  ],
+  [
+   "„Delfinii trăiesc în mări și oceane. Ies la suprafață ca să respire aer. Comunică între ei prin fluierături.” De ce ies delfinii la suprafață?",
+   "ca să respire aer",
+   [
+    "în mări și oceane",
+    "textul nu spune, caut în altă sursă",
+    "prin fluierături"
+   ],
+   "Căutăm în text rândul potrivit.",
+   "🐬"
+  ],
+  [
+   "„Delfinii trăiesc în mări și oceane. Ies la suprafață ca să respire aer. Comunică între ei prin fluierături.” Cât de repede înoată un delfin?",
+   "textul nu spune, caut în altă sursă",
+   [
+    "ca să respire aer",
+    "în mări și oceane",
+    "prin fluierături"
+   ],
+   "Textul nu spune: nu inventăm, căutăm în altă sursă.",
+   "🐬"
+  ],
+  [
+   "„Delfinii trăiesc în mări și oceane. Ies la suprafață ca să respire aer. Comunică între ei prin fluierături.” Unde trăiesc delfinii?",
+   "în mări și oceane",
+   [
+    "prin fluierături",
+    "textul nu spune, caut în altă sursă",
+    "ca să respire aer"
+   ],
+   "Căutăm în text rândul potrivit.",
+   "🐬"
+  ]
+ ]
+}

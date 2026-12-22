@@ -1,0 +1,1650 @@
+{
+ "id": "4-muzica-citim-scriem-melodia",
+ "titlu": "Citim și scriem o melodie cunoscută",
+ "clasa": 4,
+ "materie": "muzica",
+ "usor": [
+  [
+   "Notele le citim...",
+   "de la stânga la dreapta",
+   [
+    "de la dreapta la stânga",
+    "de jos în sus",
+    "de sus în jos"
+   ],
+   "Ca la un text, urmărind cu degetul.",
+   "👉"
+  ],
+  [
+   "Ce notă stă pe linia a doua, unde pornește cheia sol?",
+   "sol",
+   [
+    "la",
+    "mi",
+    "fa"
+   ],
+   "Cheia sol îi dă numele notei de pe linia a doua."
+  ],
+  [
+   "Cântatul cu numele notelor, în ritmul lor, se numește...",
+   "solfegiu",
+   [
+    "refren",
+    "dirijat",
+    "acompaniament"
+   ],
+   "Solfegiul: do, re, mi cântate în ritm.",
+   "🎶"
+  ],
+  [
+   "Câte linii are portativul?",
+   "5",
+   [
+    "4",
+    "6",
+    "3"
+   ],
+   "Cinci linii și patru spații.",
+   "🎼"
+  ],
+  [
+   "Câte spații are portativul?",
+   "4",
+   [
+    "5",
+    "3",
+    "6"
+   ],
+   "Între cele cinci linii sunt patru spații."
+  ],
+  [
+   "Care e primul pas când citim o melodie nouă?",
+   "citim numele notelor",
+   [
+    "cântăm versurile",
+    "batem ritmul",
+    "scriem bara dublă"
+   ],
+   "Întâi înălțimile, adică numele notelor."
+  ],
+  [
+   "Care e al doilea pas când citim o melodie nouă?",
+   "batem ritmul",
+   [
+    "cântăm versurile",
+    "scriem cheia",
+    "citim titlul"
+   ],
+   "Al doilea pas: duratele, ritmul."
+  ],
+  [
+   "Care e al treilea pas când citim o melodie nouă?",
+   "cântăm notele în ritmul lor",
+   [
+    "cântăm doar versurile",
+    "batem doar din palme",
+    "ștergem notele"
+   ],
+   "Al treilea pas: înălțimi și durate împreună."
+  ],
+  [
+   "Versurile le punem...",
+   "la urmă",
+   [
+    "la început",
+    "deloc",
+    "înaintea notelor"
+   ],
+   "Întâi notele și ritmul, apoi versurile."
+  ],
+  [
+   "Când melodia trece la nota vecină, face...",
+   "un pas",
+   [
+    "un salt",
+    "o pauză",
+    "o bară"
+   ],
+   "Pasul duce la nota vecină."
+  ],
+  [
+   "Când melodia sare peste una sau mai multe note, face...",
+   "un salt",
+   [
+    "un pas",
+    "o pauză",
+    "un refren"
+   ],
+   "Saltul sare peste note."
+  ],
+  [
+   "De la do la re, melodia face...",
+   "un pas",
+   [
+    "un salt",
+    "o pauză",
+    "o octavă"
+   ],
+   "Do și re sunt vecine."
+  ],
+  [
+   "De la mi la do, sărind peste re, melodia face...",
+   "un salt",
+   [
+    "un pas",
+    "o pauză",
+    "o repetiție"
+   ],
+   "Am sărit peste re."
+  ],
+  [
+   "Ce scriem primul pe portativ?",
+   "cheia sol",
+   [
+    "bara dublă",
+    "notele",
+    "pauzele"
+   ],
+   "Ordinea: cheia, măsura, notele, barele, bara dublă."
+  ],
+  [
+   "Ce scriem la sfârșitul melodiei?",
+   "bara dublă",
+   [
+    "cheia sol",
+    "cifrele măsurii",
+    "prima notă"
+   ],
+   "Bara dublă arată sfârșitul."
+  ],
+  [
+   "Ce scriem imediat după cheia sol?",
+   "cifrele măsurii",
+   [
+    "bara dublă",
+    "pauza",
+    "ultima notă"
+   ],
+   "Cheia, apoi cifrele măsurii."
+  ],
+  [
+   "Cum scriem o tăcere de un timp?",
+   "cu o pauză de pătrime",
+   [
+    "lăsăm un loc gol",
+    "cu o bară de măsură",
+    "cu o doime"
+   ],
+   "Tăcerea se scrie cu o pauză.",
+   "🤫"
+  ],
+  [
+   "Câți timpi ține doimea?",
+   "2",
+   [
+    "1",
+    "4",
+    "3"
+   ],
+   "Doimea: capul gol cu codiță, doi timpi."
+  ],
+  [
+   "Câți timpi ține pătrimea?",
+   "1",
+   [
+    "2",
+    "4",
+    "3"
+   ],
+   "Pătrimea: ta, un timp."
+  ],
+  [
+   "Câți timpi ține nota întreagă?",
+   "4",
+   [
+    "2",
+    "1",
+    "3"
+   ],
+   "Nota întreagă: ta-a-a-a."
+  ],
+  [
+   "Două optimi unite țin...",
+   "un timp",
+   [
+    "doi timpi",
+    "jumătate de timp",
+    "patru timpi"
+   ],
+   "Ti-ti: un timp."
+  ],
+  [
+   "La 4/4, câți timpi are fiecare măsură?",
+   "4",
+   [
+    "2",
+    "3",
+    "8"
+   ],
+   "Cifra de sus arată câți timpi."
+  ],
+  [
+   "La 2/4, câți timpi are fiecare măsură?",
+   "2",
+   [
+    "4",
+    "3",
+    "1"
+   ],
+   "Cifra de sus: 2."
+  ],
+  [
+   "Ce notă stă în spațiul al doilea?",
+   "la",
+   [
+    "fa",
+    "si",
+    "sol"
+   ],
+   "Fa în spațiul întâi, la în al doilea."
+  ],
+  [
+   "Ce notă stă pe linia întâi?",
+   "mi",
+   [
+    "do",
+    "fa",
+    "sol"
+   ],
+   "Mi stă pe linia de jos."
+  ],
+  [
+   "Ce notă stă în spațiul întâi?",
+   "fa",
+   [
+    "mi",
+    "sol",
+    "la"
+   ],
+   "Fa: între linia întâi și a doua."
+  ],
+  [
+   "Ce notă stă pe linia a treia?",
+   "si",
+   [
+    "la",
+    "do",
+    "sol"
+   ],
+   "Si pe linia a treia."
+  ],
+  [
+   "Ce notă stă în spațiul al treilea?",
+   "do de sus",
+   [
+    "si",
+    "re de sus",
+    "la"
+   ],
+   "Do de sus, do2."
+  ],
+  [
+   "Do de jos stă...",
+   "pe o linie suplimentară, sub portativ",
+   [
+    "pe linia întâi",
+    "în spațiul întâi",
+    "deasupra portativului"
+   ],
+   "Do de jos nu încape pe portativ."
+  ],
+  [
+   "Primul rând din „Frate Ioane” are notele...",
+   "do, re, mi, do",
+   [
+    "do, mi, re, do",
+    "mi, fa, sol",
+    "do, sol, do"
+   ],
+   "Frate Ioa-ne: do, re, mi, do.",
+   "🔔"
+  ],
+  [
+   "Al doilea rând din „Frate Ioane” are notele...",
+   "mi, fa, sol",
+   [
+    "do, re, mi",
+    "sol, la, sol",
+    "do, sol, do"
+   ],
+   "Dormi tu oa-re: mi, fa, sol.",
+   "🔔"
+  ],
+  [
+   "Ultimul rând din „Frate Ioane” are notele...",
+   "do, sol, do",
+   [
+    "do, re, mi",
+    "mi, fa, sol",
+    "sol, la, sol"
+   ],
+   "Bim, bam, bum: do, sol, do.",
+   "🔔"
+  ],
+  [
+   "Primul rând din „Frate Ioane” are ritmul...",
+   "ta, ta, ta, ta",
+   [
+    "ta, ta, ta-a",
+    "ti-ti, ti-ti, ta, ta",
+    "ta-a, ta-a"
+   ],
+   "Numai pătrimi."
+  ],
+  [
+   "Rândul „mi, fa, sol” are ritmul...",
+   "ta, ta, ta-a",
+   [
+    "ta, ta, ta, ta",
+    "ti-ti, ta, ta",
+    "ta-a, ta, ta"
+   ],
+   "Sol e doime: ta-a."
+  ],
+  [
+   "O notă repetată se scrie mereu în același loc.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "De aceea o recunoști dintr-o privire."
+  ],
+  [
+   "Putem lăsa un loc gol în loc de pauză.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Tăcerea se scrie cu o pauză."
+  ],
+  [
+   "Cucul cântă „cu-cu” pe notele...",
+   "sol, mi",
+   [
+    "mi, sol",
+    "do, re",
+    "la, fa"
+   ],
+   "De sus în jos: sol, apoi mi.",
+   "🐦"
+  ],
+  [
+   "În cântecul cucului, sol stă pe linia a doua, iar mi pe...",
+   "linia întâi",
+   [
+    "spațiul întâi",
+    "linia a treia",
+    "spațiul al doilea"
+   ],
+   "Mi stă pe linia întâi.",
+   "🐦"
+  ],
+  [
+   "Cântecul cucului e scris în măsura de...",
+   "2 timpi",
+   [
+    "3 timpi",
+    "4 timpi",
+    "5 timpi"
+   ],
+   "Cifrele: doi sus, patru jos.",
+   "🐦"
+  ],
+  [
+   "Sol, mi, ambele pătrimi, într-o măsură de 2/4. Măsura e...",
+   "completă",
+   [
+    "incompletă",
+    "prea lungă",
+    "fără timpi"
+   ],
+   "1 + 1 = 2 timpi."
+  ],
+  [
+   "Înainte de fiecare bară de măsură, socotim...",
+   "timpii",
+   [
+    "notele de pe linii",
+    "liniile suplimentare",
+    "cheile"
+   ],
+   "Măsura trebuie să aibă exact câți timpi arată cifra."
+  ],
+  [
+   "Codița merge în sus, în dreapta capului, la notele...",
+   "de jos",
+   [
+    "de sus",
+    "de pe linia a cincea",
+    "de deasupra portativului"
+   ],
+   "La notele de jos codița urcă."
+  ],
+  [
+   "Codița merge în jos, în stânga capului, de la nota...",
+   "si în sus",
+   [
+    "do în sus",
+    "mi în sus",
+    "sol în jos"
+   ],
+   "De la linia a treia (si) în sus."
+  ],
+  [
+   "Nota cu capul gol și codiță este...",
+   "doimea",
+   [
+    "pătrimea",
+    "optimea",
+    "nota întreagă"
+   ],
+   "Capul gol cu codiță: doime."
+  ],
+  [
+   "Când citim prima dată numele notelor, cântăm și ritmul.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Întâi doar înălțimile, fără ritm."
+  ],
+  [
+   "Ca să citim mai ușor, urmărim notele...",
+   "cu degetul",
+   [
+    "cu ochii închiși",
+    "de la coadă",
+    "sărind rândurile"
+   ],
+   "Degetul ne ajută să nu pierdem locul.",
+   "👆"
+  ],
+  [
+   "Ce arată bara de măsură?",
+   "unde se termină o măsură",
+   [
+    "sfârșitul cântecului",
+    "o tăcere",
+    "cheia cântecului"
+   ],
+   "Bara desparte măsurile."
+  ],
+  [
+   "Câte rânduri are „Frate Ioane” în lecție?",
+   "4",
+   [
+    "2",
+    "3",
+    "8"
+   ],
+   "Patru rânduri, fiecare cu două măsuri.",
+   "🔔"
+  ],
+  [
+   "Câte măsuri are fiecare rând din „Frate Ioane”?",
+   "2",
+   [
+    "1",
+    "3",
+    "4"
+   ],
+   "Fiecare rând se repetă: două măsuri."
+  ],
+  [
+   "Melodia „mi, fa, sol” urcă...",
+   "pas cu pas",
+   [
+    "prin salturi mari",
+    "și apoi coboară",
+    "pe aceeași notă"
+   ],
+   "Mi, fa, sol sunt vecine."
+  ],
+  [
+   "În „do, sol, do”, melodia face...",
+   "salturi mari",
+   [
+    "numai pași",
+    "doar pauze",
+    "o singură notă"
+   ],
+   "Coboară la sol de jos și urcă înapoi."
+  ],
+  [
+   "Pauza de pătrime ține...",
+   "un timp",
+   [
+    "doi timpi",
+    "jumătate de timp",
+    "patru timpi"
+   ],
+   "Cât o pătrime."
+  ]
+ ],
+ "normal": [
+  [
+   "Al treilea rând din „Frate Ioane” începe pe linia a doua, urcă o treaptă și revine. Ce note sunt?",
+   "sol, la, sol",
+   [
+    "sol, fa, sol",
+    "la, si, la",
+    "mi, fa, mi"
+   ],
+   "Linia a doua: sol; spațiul al doilea: la."
+  ],
+  [
+   "Al treilea rând din „Frate Ioane”: sol-la-sol-fa, apoi...",
+   "mi, do",
+   [
+    "do, re",
+    "mi, fa",
+    "sol, do"
+   ],
+   "Sol-la-sol-fa, mi, do."
+  ],
+  [
+   "Ritmul rândului „sol-la-sol-fa, mi, do” este...",
+   "ti-ti, ti-ti, ta, ta",
+   [
+    "ta, ta, ti-ti, ti-ti",
+    "ta, ta, ta, ta",
+    "ti-ti, ta, ta-a"
+   ],
+   "Două perechi de optimi, apoi două pătrimi."
+  ],
+  [
+   "Ritmul rândului „do, sol, do” este...",
+   "ta, ta, ta-a",
+   [
+    "ta, ta, ta, ta",
+    "ti-ti, ta-a",
+    "ta-a, ta, ta"
+   ],
+   "Ultimul do e doime."
+  ],
+  [
+   "Măsura mi, fa, sol (pătrime, pătrime, doime) are câți timpi?",
+   "4",
+   [
+    "3",
+    "5",
+    "2"
+   ],
+   "1 + 1 + 2 = 4."
+  ],
+  [
+   "Măsura sol-la-sol-fa, mi, do are câți timpi?",
+   "4",
+   [
+    "6",
+    "5",
+    "3"
+   ],
+   "Patru optimi (2 timpi) + 2 pătrimi = 4."
+  ],
+  [
+   "În rândul do, sol, do, nota sol stă...",
+   "sub do, cu două linii suplimentare",
+   [
+    "pe linia a doua",
+    "deasupra portativului",
+    "în spațiul al doilea"
+   ],
+   "E sol din octava mică."
+  ],
+  [
+   "În rândul do, sol, do, ultima notă are capul gol și codiță. Cât o ținem?",
+   "2 timpi",
+   [
+    "1 timp",
+    "jumătate de timp",
+    "4 timpi"
+   ],
+   "E doime."
+  ],
+  [
+   "Frate Ioane are 4 rânduri, fiecare cu 2 măsuri. Câte măsuri are cântecul?",
+   "8",
+   [
+    "6",
+    "4",
+    "10"
+   ],
+   "4 × 2 = 8."
+  ],
+  [
+   "Frate Ioane e în 4/4 și are 8 măsuri. Câți timpi are?",
+   "32",
+   [
+    "12",
+    "16",
+    "24"
+   ],
+   "8 × 4 = 32."
+  ],
+  [
+   "Do apare de patru ori în ultimul rând. Stă mereu în același loc?",
+   "da",
+   [
+    "nu"
+   ],
+   "O notă repetată se scrie mereu în același loc."
+  ],
+  [
+   "Câte optimi sunt în rândul „sol-la-sol-fa, mi, do”?",
+   "4",
+   [
+    "2",
+    "6",
+    "3"
+   ],
+   "Sol, la, sol, fa."
+  ],
+  [
+   "În primul rând, „do, re, mi, do”, ce mișcări face melodia?",
+   "pas, pas, salt",
+   [
+    "salt, salt, pas",
+    "pas, salt, pas",
+    "pas, pas, pas"
+   ],
+   "Do-re pas, re-mi pas, mi-do salt."
+  ],
+  [
+   "Melodia „mi, fa, sol” face...",
+   "doar pași",
+   [
+    "doar salturi",
+    "un pas și un salt",
+    "nicio mișcare"
+   ],
+   "Notele sunt vecine."
+  ],
+  [
+   "De la sol la mi, în chemarea cucului, melodia face...",
+   "un salt",
+   [
+    "un pas",
+    "o pauză",
+    "o repetiție"
+   ],
+   "Sare peste fa."
+  ],
+  [
+   "Ce mișcare face melodia „sol, la, sol”?",
+   "pas în sus, pas în jos",
+   [
+    "salt în sus, salt în jos",
+    "pas în jos, pas în sus",
+    "stă pe loc"
+   ],
+   "Sol-la urcă, la-sol coboară."
+  ],
+  [
+   "Jocul detectivului: rândul copiat e „do, re, fa, do”. Care notă e greșită?",
+   "a treia",
+   [
+    "prima",
+    "a doua",
+    "a patra"
+   ],
+   "În cântec, a treia e mi, nu fa."
+  ],
+  [
+   "Jocul detectivului: a treia notă din primul rând stă în spațiul întâi. Ce notă e scrisă?",
+   "fa",
+   [
+    "mi",
+    "sol",
+    "re"
+   ],
+   "În spațiul întâi stă fa; corect ar fi mi, pe linia întâi."
+  ],
+  [
+   "Unde scriem nota mi?",
+   "pe linia întâi",
+   [
+    "în spațiul întâi",
+    "pe linia a doua",
+    "sub linia întâi"
+   ],
+   "Fa e în spațiul întâi, sol pe linia a doua."
+  ],
+  [
+   "Scrii nota do de sus, în spațiul al treilea. Încotro merge codița?",
+   "în jos, în stânga capului",
+   [
+    "în sus, în dreapta capului",
+    "în sus, în stânga capului",
+    "nu are codiță"
+   ],
+   "De la si în sus, codița coboară."
+  ],
+  [
+   "Scrii nota sol pe linia a doua. Încotro merge codița?",
+   "în sus, în dreapta capului",
+   [
+    "în jos, în stânga capului",
+    "în jos, în dreapta capului",
+    "nu are codiță"
+   ],
+   "Notele de jos au codița în sus."
+  ],
+  [
+   "Măsura sol-sol, mi-mi are patru optimi. Câți timpi are?",
+   "2",
+   [
+    "4",
+    "1",
+    "8"
+   ],
+   "Două optimi = un timp."
+  ],
+  [
+   "Cucul se grăbește: sol-sol, mi-mi. Ce valori au notele?",
+   "optimi unite cu bară",
+   [
+    "pătrimi separate",
+    "doimi cu cap gol",
+    "note întregi"
+   ],
+   "Patru optimi, două câte două."
+  ],
+  [
+   "La sfârșitul cântecului cucului avem sol și o pauză de pătrime. Câți timpi are măsura?",
+   "2",
+   [
+    "1",
+    "3",
+    "4"
+   ],
+   "1 + 1 = 2."
+  ],
+  [
+   "Răspunsul la cântecul cucului se încheie pe do, cu o doime. Unde stă do?",
+   "pe linia suplimentară de jos",
+   [
+    "în spațiul al doilea",
+    "pe linia întâi",
+    "în spațiul al treilea"
+   ],
+   "Do de jos stă pe linie suplimentară."
+  ],
+  [
+   "Răspunsul cucului: mi, sol, mi, sol. Melodia merge...",
+   "de jos în sus, întoarsă",
+   [
+    "de sus în jos, ca la cuc",
+    "numai pe o notă",
+    "doar cu pași"
+   ],
+   "Am întors chemarea cucului: mi, apoi sol."
+  ],
+  [
+   "Într-o măsură de doi timpi cineva a scris trei pătrimi. Ce s-a întâmplat?",
+   "are un timp în plus",
+   [
+    "măsura e corectă",
+    "îi lipsește un timp",
+    "are doi timpi în plus"
+   ],
+   "3 timpi față de 2."
+  ],
+  [
+   "Într-o măsură de 4/4 cineva a scris trei pătrimi. Ce s-a întâmplat?",
+   "îi lipsește un timp",
+   [
+    "are un timp în plus",
+    "măsura e corectă",
+    "îi lipsesc doi timpi"
+   ],
+   "3 timpi față de 4."
+  ],
+  [
+   "De ce nu cântăm direct cu versurile o melodie nouă?",
+   "așa repetăm doar ce știm pe dinafară",
+   [
+    "versurile sunt interzise",
+    "versurile nu au ritm",
+    "notele nu au nume"
+   ],
+   "Ca să înveți să citești, iei pașii la rând."
+  ],
+  [
+   "De ce o notă desenată pe jumătate între linie și spațiu e o problemă?",
+   "nu se poate citi",
+   [
+    "sună mai tare",
+    "ține mai mult",
+    "devine pauză"
+   ],
+   "Capul notei trebuie să fie exact pe linie sau în spațiu."
+  ],
+  [
+   "Care e ordinea corectă la scris?",
+   "cheia, măsura, notele, barele, bara dublă",
+   [
+    "notele, cheia, barele, măsura",
+    "bara dublă, notele, cheia",
+    "măsura, cheia, bara dublă, notele"
+   ],
+   "Așa scriem o melodie pas cu pas."
+  ],
+  [
+   "Ce lipsește dintr-o melodie scrisă fără cifrele măsurii?",
+   "nu știm câți timpi are măsura",
+   [
+    "nu știm numele notelor",
+    "nu știm unde e sol",
+    "nu se mai poate cânta deloc"
+   ],
+   "Cifrele ne spun timpii din măsură."
+  ],
+  [
+   "Ce citim în pasul al doilea?",
+   "duratele, adică ritmul",
+   [
+    "numele notelor",
+    "versurile",
+    "titlul cântecului"
+   ],
+   "Al doilea pas: ritmul."
+  ],
+  [
+   "Când spunem „do, re, mi, do” fără ritm, ce citim?",
+   "înălțimile",
+   [
+    "duratele",
+    "versurile",
+    "măsura"
+   ],
+   "Numele notelor arată înălțimile."
+  ],
+  [
+   "Când batem „ta, ta, ta-a” fără note, ce citim?",
+   "duratele",
+   [
+    "înălțimile",
+    "versurile",
+    "cheia"
+   ],
+   "Silabele ritmice arată duratele."
+  ],
+  [
+   "Ce înseamnă să solfegiem?",
+   "cântăm notele cu numele lor, în ritm",
+   [
+    "batem din palme fără note",
+    "spunem doar versurile",
+    "scriem cheia sol"
+   ],
+   "Solfegiu: nume + ritm."
+  ],
+  [
+   "Cântăm „do, re, mi, do” în ritm. Ce facem?",
+   "solfegiem",
+   [
+    "dirijăm",
+    "dansăm",
+    "scriem"
+   ],
+   "Cântăm cu numele notelor."
+  ],
+  [
+   "Unde stă re, între do de jos și mi?",
+   "sub linia întâi",
+   [
+    "pe linia întâi",
+    "în spațiul întâi",
+    "pe linia suplimentară"
+   ],
+   "Re atârnă sub linia întâi."
+  ],
+  [
+   "Notă cu capul plin, codiță și bară care o unește cu alta este...",
+   "optime",
+   [
+    "pătrime",
+    "doime",
+    "notă întreagă"
+   ],
+   "Optimile se unesc cu bară."
+  ],
+  [
+   "Ce semn pui la sfârșitul unei măsuri complete?",
+   "bara de măsură",
+   [
+    "bara dublă",
+    "cheia sol",
+    "o pauză"
+   ],
+   "Bara dublă doar la final."
+  ],
+  [
+   "Ce semn pui la sfârșitul întregii melodii?",
+   "bara dublă",
+   [
+    "o bară simplă",
+    "cheia sol",
+    "o pauză de optime"
+   ],
+   "Bara dublă = sfârșit."
+  ],
+  [
+   "În 2/4, după sol (pătrime) și mi (pătrime) punem...",
+   "o bară de măsură",
+   [
+    "încă o pătrime",
+    "bara dublă imediat",
+    "o pauză"
+   ],
+   "Doi timpi umplu măsura."
+  ],
+  [
+   "Ce notă stă cu o treaptă sub sol, în spațiul întâi?",
+   "fa",
+   [
+    "mi",
+    "la",
+    "re"
+   ],
+   "Fa e vecina de jos a lui sol."
+  ],
+  [
+   "Ce notă stă cu o treaptă peste sol, în spațiul al doilea?",
+   "la",
+   [
+    "fa",
+    "si",
+    "mi"
+   ],
+   "La e vecina de sus a lui sol."
+  ],
+  [
+   "În 4/4, „ta, ta, ta-a” e o măsură completă.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "1 + 1 + 2 = 4."
+  ],
+  [
+   "În 2/4, „ti-ti, ti-ti, ta” e o măsură completă.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "1 + 1 + 1 = 3 timpi, prea mult."
+  ],
+  [
+   "Primul rând din „Frate Ioane” are două măsuri la fel.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Do, re, mi, do de două ori."
+  ],
+  [
+   "Câte note diferite sunt în primul rând „do, re, mi, do”?",
+   "3",
+   [
+    "4",
+    "2",
+    "1"
+   ],
+   "Do, re, mi (do se repetă)."
+  ],
+  [
+   "Al patrulea rând „do, sol, do” are câte note în fiecare măsură?",
+   "3",
+   [
+    "4",
+    "2",
+    "5"
+   ],
+   "Do, sol, do."
+  ],
+  [
+   "Ce notă stă pe linia a cincea?",
+   "fa de sus",
+   [
+    "mi de sus",
+    "sol de sus",
+    "re de sus"
+   ],
+   "Pe linii: mi, sol, si, re, fa."
+  ],
+  [
+   "Ce notă stă pe linia a patra?",
+   "re de sus",
+   [
+    "do de sus",
+    "mi de sus",
+    "si"
+   ],
+   "Do de sus în spațiul al treilea, re pe linia a patra."
+  ],
+  [
+   "Măsura „ta-a, ta-a” are câți timpi?",
+   "4",
+   [
+    "2",
+    "3",
+    "6"
+   ],
+   "2 + 2 = 4."
+  ],
+  [
+   "Măsura „ti-ti, ta” are câți timpi?",
+   "2",
+   [
+    "3",
+    "1",
+    "4"
+   ],
+   "1 + 1 = 2."
+  ],
+  [
+   "În 2/4, ce încape după o pătrime?",
+   "încă o pătrime",
+   [
+    "o doime",
+    "o notă întreagă",
+    "trei optimi"
+   ],
+   "1 + 1 = 2."
+  ],
+  [
+   "Ce înseamnă să citim „înălțimile” unei melodii?",
+   "să spunem numele notelor",
+   [
+    "să batem ritmul",
+    "să cântăm versurile",
+    "să numărăm măsurile"
+   ],
+   "Înălțimea = cât de sus sau jos e nota."
+  ],
+  [
+   "Melodia „do, do, do” face...",
+   "repetă aceeași notă",
+   [
+    "un pas în sus",
+    "un salt mare",
+    "coboară treptat"
+   ],
+   "Nota se repetă pe loc."
+  ]
+ ],
+ "greu": [
+  [
+   "Rândul „sol-la-sol-fa, mi, do”: câte note are o măsură?",
+   "6",
+   [
+    "4",
+    "5",
+    "8"
+   ],
+   "Patru optimi și două pătrimi."
+  ],
+  [
+   "Câte note are tot „Frate Ioane”, dacă rândurile au 4, 3, 6 și 3 note pe măsură și fiecare se repetă?",
+   "32",
+   [
+    "16",
+    "28",
+    "36"
+   ],
+   "(4 + 3 + 6 + 3) × 2 = 32."
+  ],
+  [
+   "Câte doimi are tot „Frate Ioane”?",
+   "4",
+   [
+    "2",
+    "6",
+    "8"
+   ],
+   "Sol din rândul 2 și do din rândul 4, câte două ori."
+  ],
+  [
+   "Câte optimi are tot „Frate Ioane”?",
+   "8",
+   [
+    "4",
+    "6",
+    "16"
+   ],
+   "4 optimi în rândul 3, de două ori."
+  ],
+  [
+   "Melodia: do, mi, sol. Ce mișcări face?",
+   "două salturi",
+   [
+    "doi pași",
+    "un pas și un salt",
+    "nicio mișcare"
+   ],
+   "Do-mi sare peste re; mi-sol sare peste fa."
+  ],
+  [
+   "Melodia: sol, fa, mi, re, do. Ce face?",
+   "coboară pas cu pas",
+   [
+    "urcă pas cu pas",
+    "coboară prin salturi",
+    "urcă prin salturi"
+   ],
+   "Note vecine, în jos."
+  ],
+  [
+   "Melodia: do, re, mi, sol. Unde e saltul?",
+   "între mi și sol",
+   [
+    "între do și re",
+    "între re și mi",
+    "nu are salt"
+   ],
+   "Mi-sol sare peste fa."
+  ],
+  [
+   "Care melodie are doar pași?",
+   "la, sol, fa, mi",
+   [
+    "do, mi, sol, do",
+    "sol, mi, do, sol",
+    "do, sol, do, sol"
+   ],
+   "Notele sunt vecine."
+  ],
+  [
+   "Care melodie are doar salturi?",
+   "do, mi, sol, mi",
+   [
+    "do, re, mi, fa",
+    "sol, la, si, do",
+    "mi, fa, mi, re"
+   ],
+   "Fiecare notă sare peste una."
+  ],
+  [
+   "O melodie: prima notă pe linia întâi, a doua pe linia a doua, a treia pe linia a treia. Ce note sunt?",
+   "mi, sol, si",
+   [
+    "mi, fa, sol",
+    "do, mi, sol",
+    "fa, la, do"
+   ],
+   "Pe linii: mi, sol, si."
+  ],
+  [
+   "O melodie: spațiul întâi, spațiul al doilea, spațiul al treilea. Ce note sunt?",
+   "fa, la, do",
+   [
+    "mi, sol, si",
+    "fa, sol, la",
+    "sol, la, si"
+   ],
+   "În spații: fa, la, do."
+  ],
+  [
+   "O melodie: linia a doua, linia întâi, linia a doua, linia întâi. Ce cântă?",
+   "cu-cu, cu-cu: sol, mi, sol, mi",
+   [
+    "mi, sol, mi, sol",
+    "sol, fa, sol, fa",
+    "la, sol, la, sol"
+   ],
+   "Sol pe linia a doua, mi pe linia întâi."
+  ],
+  [
+   "Detectiv: rândul 2 copiat este „mi, sol, sol”. Ce e greșit?",
+   "a doua notă trebuia să fie fa",
+   [
+    "prima notă trebuia să fie do",
+    "a treia notă trebuia să fie la",
+    "nu e nimic greșit"
+   ],
+   "Corect: mi, fa, sol."
+  ],
+  [
+   "Detectiv: rândul 4 copiat e „do, sol, do”, dar sol stă pe linia a doua. Ce e greșit?",
+   "sol trebuia scris jos, sub do",
+   [
+    "do trebuia scris pe linia a doua",
+    "sol trebuia să fie la",
+    "nu e nimic greșit"
+   ],
+   "În Frate Ioane, aici e sol din octava mică."
+  ],
+  [
+   "Detectiv: în 4/4 cineva a scris „ta, ta, ta-a, ta”. Ce e greșit?",
+   "are un timp în plus",
+   [
+    "îi lipsește un timp",
+    "e corectă",
+    "îi lipsesc doi timpi"
+   ],
+   "1 + 1 + 2 + 1 = 5 timpi."
+  ],
+  [
+   "Detectiv: în 2/4 cineva a scris „ti-ti, ti”. Ce lipsește?",
+   "o optime",
+   [
+    "o pătrime",
+    "o doime",
+    "nimic"
+   ],
+   "1 + ½ = 1½; lipsește ½."
+  ],
+  [
+   "Detectiv: rândul 3 copiat are „ta, ta, ti-ti, ti-ti”. Ce e greșit?",
+   "ordinea: optimile vin primele",
+   [
+    "trebuia doar pătrimi",
+    "trebuia o doime",
+    "nu e nimic greșit"
+   ],
+   "Corect: ti-ti, ti-ti, ta, ta."
+  ],
+  [
+   "Ai scris în 2/4: sol, mi │ sol, mi │ sol-sol, mi-mi │ sol, pauză. Câte măsuri ai?",
+   "4",
+   [
+    "3",
+    "5",
+    "8"
+   ],
+   "Patru măsuri despărțite de bare."
+  ],
+  [
+   "În 2/4: sol, mi │ sol, mi │ sol-sol, mi-mi │ sol, pauză. Câte bare simple ai pus?",
+   "3",
+   [
+    "4",
+    "2",
+    "5"
+   ],
+   "Între 4 măsuri: 3 bare; la final, bara dublă."
+  ],
+  [
+   "Cântecul cucului în 2/4 are 4 măsuri. Câți timpi are?",
+   "8",
+   [
+    "4",
+    "6",
+    "16"
+   ],
+   "4 × 2 = 8."
+  ],
+  [
+   "Vrei să scrii „sol, tăcere de un timp” în 2/4. Ce scrii?",
+   "o pătrime sol și o pauză de pătrime",
+   [
+    "o doime sol",
+    "o pătrime sol și o pauză de optime",
+    "o pătrime sol și un loc gol"
+   ],
+   "1 + 1 = 2 timpi."
+  ],
+  [
+   "Vrei să scrii „mi, tăcere de jumătate de timp” într-un timp. Ce scrii?",
+   "o optime mi și o pauză de optime",
+   [
+    "o pătrime mi și o pauză de optime",
+    "o optime mi și o pauză de pătrime",
+    "o doime mi"
+   ],
+   "½ + ½ = 1 timp."
+  ],
+  [
+   "Ai o măsură de 4/4 cu do (doime) și re (pătrime). Ce mai încape?",
+   "o pătrime sau două optimi",
+   [
+    "o doime",
+    "o notă întreagă",
+    "nimic"
+   ],
+   "2 + 1 = 3; mai e 1 timp."
+  ],
+  [
+   "Scrii si pe linia a treia. Codița merge...",
+   "în jos, în stânga capului",
+   [
+    "în sus, în dreapta capului",
+    "în sus, în stânga capului",
+    "în jos, în dreapta capului"
+   ],
+   "De la si în sus, codița coboară."
+  ],
+  [
+   "Scrii la în spațiul al doilea. Codița merge...",
+   "în sus, în dreapta capului",
+   [
+    "în jos, în stânga capului",
+    "în jos, în dreapta capului",
+    "în sus, în stânga capului"
+   ],
+   "La e sub si, deci codița urcă."
+  ],
+  [
+   "Câte note au codița în jos în melodia „sol, la, si, do de sus”?",
+   "2",
+   [
+    "1",
+    "3",
+    "4"
+   ],
+   "Si și do de sus."
+  ],
+  [
+   "Câte note au codița în sus în „mi, fa, sol, la”?",
+   "4",
+   [
+    "2",
+    "3",
+    "0"
+   ],
+   "Toate sunt sub si."
+  ],
+  [
+   "Care melodie are cele mai multe salturi?",
+   "do, sol, do, sol",
+   [
+    "do, re, mi, do",
+    "mi, fa, sol, la",
+    "sol, la, sol, fa"
+   ],
+   "Do-sol e salt, de trei ori."
+  ],
+  [
+   "Ce rând din „Frate Ioane” are salturile cele mai mari?",
+   "do, sol, do",
+   [
+    "do, re, mi, do",
+    "mi, fa, sol",
+    "sol-la-sol-fa, mi, do"
+   ],
+   "Do coboară la sol de jos și urcă înapoi."
+  ],
+  [
+   "Ce rând din „Frate Ioane” e cel mai rapid?",
+   "sol-la-sol-fa, mi, do",
+   [
+    "do, re, mi, do",
+    "mi, fa, sol",
+    "do, sol, do"
+   ],
+   "Are optimi, cele mai scurte note."
+  ],
+  [
+   "Ce rând din „Frate Ioane” are cele mai puține note într-o măsură?",
+   "mi, fa, sol",
+   [
+    "do, re, mi, do",
+    "sol-la-sol-fa, mi, do",
+    "toate au la fel"
+   ],
+   "Mi, fa, sol are 3 note; celelalte rânduri din variante au 4 sau 6."
+  ],
+  [
+   "Un copil cântă direct versurile unei melodii noi și greșește notele. Ce sfat îi dai?",
+   "citește întâi notele, apoi ritmul",
+   [
+    "cântă mai tare",
+    "cântă mai repede",
+    "sari peste note"
+   ],
+   "Pașii: înălțimi, durate, apoi amândouă."
+  ],
+  [
+   "Ana citește notele de la dreapta la stânga. Ce se întâmplă?",
+   "melodia iese întoarsă",
+   [
+    "melodia sună la fel",
+    "ritmul se dublează",
+    "notele devin pauze"
+   ],
+   "Citim mereu de la stânga la dreapta."
+  ],
+  [
+   "O melodie începe pe sol de pe linia a doua și urcă 3 pași. Pe ce notă ajunge?",
+   "do de sus",
+   [
+    "si",
+    "la",
+    "re de sus"
+   ],
+   "Sol, la, si, do."
+  ],
+  [
+   "O melodie începe pe do de sus și coboară 4 pași. Pe ce notă ajunge?",
+   "fa",
+   [
+    "sol",
+    "mi",
+    "re"
+   ],
+   "Do, si, la, sol, fa."
+  ],
+  [
+   "O melodie pornește de la mi și face un salt peste fa. Unde ajunge?",
+   "sol",
+   [
+    "fa",
+    "la",
+    "re"
+   ],
+   "Sare peste fa: sol."
+  ],
+  [
+   "O melodie pornește de la la și face un salt în jos peste sol. Unde ajunge?",
+   "fa",
+   [
+    "sol",
+    "mi",
+    "si"
+   ],
+   "Sare peste sol: fa."
+  ],
+  [
+   "Câți timpi ține „do, re, mi, do │ do, re, mi, do” în pătrimi?",
+   "8",
+   [
+    "4",
+    "6",
+    "16"
+   ],
+   "8 pătrimi = 8 timpi."
+  ],
+  [
+   "Câți timpi ține rândul „mi, fa, sol │ mi, fa, sol” (pătrime, pătrime, doime)?",
+   "8",
+   [
+    "6",
+    "4",
+    "12"
+   ],
+   "(1 + 1 + 2) × 2 = 8."
+  ],
+  [
+   "Măsura 2/4 are „sol, pauză de pătrime”. Câți timpi cântăm efectiv?",
+   "1",
+   [
+    "2",
+    "0",
+    "jumătate"
+   ],
+   "Sol ține 1 timp; pauza e tăcere."
+  ],
+  [
+   "De ce scriem pauza în loc să lăsăm loc gol?",
+   "ca să știm exact cât tăcem",
+   [
+    "ca melodia să fie mai lungă",
+    "ca să sune mai tare",
+    "pentru că așa e mai frumos"
+   ],
+   "Pauza are o durată precisă."
+  ],
+  [
+   "Care șir e scris în ordinea corectă de la început?",
+   "cheia sol, 2/4, notele",
+   [
+    "2/4, cheia sol, notele",
+    "notele, cheia sol, 2/4",
+    "bara dublă, cheia sol, notele"
+   ],
+   "Cheia, apoi măsura, apoi notele."
+  ],
+  [
+   "Melodia ta: mi, sol, mi, sol, mi-mi, sol-sol, do (doime). Cum se încheie?",
+   "coboară acasă, pe do",
+   [
+    "urcă pe do de sus",
+    "se oprește pe sol",
+    "se oprește pe mi"
+   ],
+   "Răspunsul cucului se încheie pe do de jos."
+  ],
+  [
+   "Ritmul răspunsului cucului: ta, ta, ta, ta, ti-ti, ti-ti, ta-a. Câți timpi are?",
+   "8",
+   [
+    "7",
+    "9",
+    "6"
+   ],
+   "4 + 1 + 1 + 2 = 8."
+  ],
+  [
+   "Ritmul ta, ta, ta, ta, ti-ti, ti-ti, ta-a, în 2/4, are câte măsuri?",
+   "4",
+   [
+    "3",
+    "5",
+    "8"
+   ],
+   "8 timpi : 2 = 4 măsuri."
+  ],
+  [
+   "Care rând din „Frate Ioane” are o doime?",
+   "mi, fa, sol",
+   [
+    "do, re, mi, do",
+    "sol-la-sol-fa, mi, do",
+    "niciunul"
+   ],
+   "Sol din „mi, fa, sol” e doime (și ultimul do din rândul 4)."
+  ],
+  [
+   "Notele „do, re, mi, do” și „mi, fa, sol” au în comun nota...",
+   "mi",
+   [
+    "do",
+    "fa",
+    "sol"
+   ],
+   "Mi apare în ambele rânduri."
+  ],
+  [
+   "Rândul 2 începe cu nota cu care se termină...",
+   "a treia notă din rândul 1",
+   [
+    "ultima notă din rândul 1",
+    "prima notă din rândul 1",
+    "nicio notă"
+   ],
+   "Rândul 1: do, re, MI, do. Rândul 2: MI, fa, sol."
+  ],
+  [
+   "Melodia: mi, fa, sol, mi, do. Câte salturi are?",
+   "2",
+   [
+    "1",
+    "3",
+    "0"
+   ],
+   "Sol-mi și mi-do sunt salturi."
+  ],
+  [
+   "Melodia: do, re, mi, fa, sol, la. Câte pași face?",
+   "5",
+   [
+    "6",
+    "4",
+    "3"
+   ],
+   "Între 6 note sunt 5 pași."
+  ],
+  [
+   "Scrii o melodie în 3/4: do (doime), re (pătrime). Câte bare simple pui dacă scrii 3 asemenea măsuri?",
+   "2",
+   [
+    "3",
+    "1",
+    "4"
+   ],
+   "Între 3 măsuri: 2 bare; la final bara dublă."
+  ],
+  [
+   "În 4/4, cineva scrie: do, re, mi (pătrimi) și o pauză de optime. Ce mai lipsește?",
+   "o pauză de optime sau o optime",
+   [
+    "o pătrime",
+    "o doime",
+    "nimic"
+   ],
+   "3 + ½ = 3½; lipsește ½ timp."
+  ],
+  [
+   "Ritmul „ta, ta, ta, ta │ ta, ta, ta-a” e în ce măsură?",
+   "4/4",
+   [
+    "2/4",
+    "3/4",
+    "5/4"
+   ],
+   "Fiecare măsură are 4 timpi."
+  ],
+  [
+   "Ritmul „ta, ta │ ti-ti, ta │ ta-a” e în ce măsură?",
+   "2/4",
+   [
+    "3/4",
+    "4/4",
+    "5/4"
+   ],
+   "Fiecare măsură are 2 timpi."
+  ],
+  [
+   "O notă stă pe linia a treia, următoarea în spațiul al treilea. Ce mișcare face melodia?",
+   "un pas în sus",
+   [
+    "un salt în sus",
+    "un pas în jos",
+    "o repetiție"
+   ],
+   "Si → do de sus: note vecine."
+  ],
+  [
+   "O notă stă pe linia întâi, următoarea pe linia a treia. Ce mișcare face?",
+   "un salt în sus",
+   [
+    "un pas în sus",
+    "un salt în jos",
+    "o repetiție"
+   ],
+   "Mi → si: sare peste fa, sol, la."
+  ]
+ ]
+}

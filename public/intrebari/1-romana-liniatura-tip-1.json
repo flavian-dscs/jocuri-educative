@@ -1,0 +1,1795 @@
+{
+ "id": "1-romana-liniatura-tip-1",
+ "titlu": "Scriem pe liniatura tip I: elementele literelor de mână",
+ "clasa": 1,
+ "materie": "romana",
+ "usor": [
+  [
+   "Câte spații are un rând din caietul tip I?",
+   "3",
+   [
+    "2",
+    "4",
+    "5"
+   ],
+   "Sus, mijloc, jos: 3 spații.",
+   "📒"
+  ],
+  [
+   "Câte linii orizontale are un rând din caietul tip I?",
+   "4",
+   [
+    "3",
+    "2",
+    "5"
+   ],
+   "4 linii fac 3 spații.",
+   "📏"
+  ],
+  [
+   "Unde stau literele mici, ca m, n sau a?",
+   "în spațiul din mijloc",
+   [
+    "în spațiul de sus",
+    "în spațiul de jos",
+    "sub rând, pe marginea foii"
+   ],
+   "Literele mici stau la mijloc.",
+   "✏️"
+  ],
+  [
+   "Unde scriem zalele?",
+   "în spațiul din mijloc",
+   [
+    "în spațiul de sus",
+    "în spațiul de jos, sub rând",
+    "pe marginea foii"
+   ],
+   "Zalele stau la mijloc.",
+   "➰"
+  ],
+  [
+   "Ce element urcă în spațiul de sus?",
+   "bucla de sus",
+   [
+    "zala",
+    "ovalul",
+    "punctul"
+   ],
+   "Bucla de sus urcă.",
+   "⤴️"
+  ],
+  [
+   "Unde coboară bucla de jos?",
+   "în spațiul de jos",
+   [
+    "în spațiul de sus",
+    "în spațiul din mijloc",
+    "pe linia de sus"
+   ],
+   "Bucla de jos coboară.",
+   "⤵️"
+  ],
+  [
+   "Ce element găsim în litera e de mână?",
+   "zala",
+   [
+    "bucla de jos",
+    "bastonașul",
+    "ovalul"
+   ],
+   "e de mână are o zală.",
+   "✍️"
+  ],
+  [
+   "Ce element găsim în litera l de mână?",
+   "bucla de sus",
+   [
+    "zala",
+    "ovalul",
+    "bucla de jos"
+   ],
+   "l urcă sus cu o buclă.",
+   "✍️"
+  ],
+  [
+   "Ce element găsim în litera o de mână?",
+   "ovalul",
+   [
+    "bucla de jos",
+    "zala",
+    "bucla de sus"
+   ],
+   "o e un oval.",
+   "⭕"
+  ],
+  [
+   "Ce element găsim în litera j de mână?",
+   "bucla de jos",
+   [
+    "bucla de sus",
+    "zala",
+    "ovalul"
+   ],
+   "j coboară cu o buclă.",
+   "✍️"
+  ],
+  [
+   "Ce element găsim în literele i și u?",
+   "bastonașul cu întoarcere jos",
+   [
+    "bucla de sus a literei l",
+    "zala",
+    "ovalul"
+   ],
+   "i și u au bastonaș cu întoarcere jos.",
+   "✍️"
+  ],
+  [
+   "Ce ne arată liniile oblice?",
+   "cât de aplecat scriem",
+   [
+    "unde scriem titlul",
+    "câte litere scriem",
+    "unde se termină pagina"
+   ],
+   "Oblicele arată aplecarea.",
+   "📐"
+  ],
+  [
+   "Cum sunt liniile oblice din caiet?",
+   "subțiri și aplecate",
+   [
+    "groase și drepte",
+    "roșii și foarte ondulate",
+    "scurte și rotunde"
+   ],
+   "Oblicele sunt aplecate.",
+   "📐"
+  ],
+  [
+   "Cum se numesc liniile subțiri și aplecate din caiet?",
+   "linii oblice",
+   [
+    "linii orizontale",
+    "linii roșii",
+    "linii de margine"
+   ],
+   "Sunt linii oblice.",
+   "📐"
+  ],
+  [
+   "Cum se numesc liniile care merg de la stânga la dreapta?",
+   "linii orizontale",
+   [
+    "linii oblice",
+    "linii verticale",
+    "linii curbe și ondulate"
+   ],
+   "Orizontale, ca linia orizontului.",
+   "➖"
+  ],
+  [
+   "Care e spațiul cel mai folosit pentru literele mici?",
+   "spațiul din mijloc",
+   [
+    "spațiul de sus",
+    "spațiul de jos",
+    "marginea paginii"
+   ],
+   "Literele mici stau la mijloc.",
+   "📒"
+  ],
+  [
+   "Ce caiet folosim în clasa I pentru scris?",
+   "caietul cu liniatura tip I",
+   [
+    "caietul de matematică cu pătrățele",
+    "caietul cu foi albe",
+    "caietul de desen"
+   ],
+   "Liniatura tip I.",
+   "📓"
+  ],
+  [
+   "Cum stăm când scriem?",
+   "drept, cu spatele lipit de spătar",
+   [
+    "aplecați cu nasul lipit de caiet",
+    "întinși pe bancă",
+    "pe un picior"
+   ],
+   "Stăm drept.",
+   "🪑"
+  ],
+  [
+   "Cum ținem creionul?",
+   "între trei degete",
+   [
+    "în pumn, strâns tare",
+    "între două degete de la picior",
+    "cu toată palma"
+   ],
+   "Trei degete țin creionul.",
+   "✏️"
+  ],
+  [
+   "Cum ținem caietul când scriem?",
+   "puțin înclinat",
+   [
+    "întors cu susul în jos",
+    "pe genunchi",
+    "vertical, în aer"
+   ],
+   "Caietul stă puțin înclinat.",
+   "📓"
+  ],
+  [
+   "Unde pornește bastonașul cu întoarcere jos?",
+   "de la linia de sus a spațiului din mijloc",
+   [
+    "din spațiul de jos, de sub rândul nostru",
+    "din colțul paginii",
+    "de la marginea din stânga"
+   ],
+   "Pornește de sus, din mijloc.",
+   "✍️"
+  ],
+  [
+   "Unde face codița bastonașul cu întoarcere jos?",
+   "jos, la linia de jos a spațiului din mijloc",
+   [
+    "sus, în spațiul de sus, deasupra rândului",
+    "la mijlocul paginii",
+    "în spațiul de jos, sub rând"
+   ],
+   "Codița e jos.",
+   "✍️"
+  ],
+  [
+   "Literele scrise frumos stau toate aplecate la fel, ca...",
+   "soldații în rând",
+   [
+    "frunzele în vânt",
+    "mingile în coș",
+    "norii pe cer"
+   ],
+   "Ca soldații în rând.",
+   "💂"
+  ],
+  [
+   "Cum scriem elementele grafice pe rând?",
+   "la distanțe egale",
+   [
+    "lipite unele de altele",
+    "la distanțe foarte diferite",
+    "una peste alta"
+   ],
+   "Distanțe egale.",
+   "↔️"
+  ],
+  [
+   "Rândul din caiet are trei spații.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Sus, mijloc, jos.",
+   "✅"
+  ],
+  [
+   "Bucla de jos urcă în spațiul de sus.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Bucla de jos coboară jos.",
+   "❌"
+  ],
+  [
+   "Literele mici stau în spațiul din mijloc.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Așa le scriem.",
+   "✅"
+  ],
+  [
+   "Zala urcă în spațiul de sus.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Zala stă în mijloc.",
+   "❌"
+  ],
+  [
+   "Ce element seamănă cu un ou culcat sau cu litera o?",
+   "ovalul",
+   [
+    "zala",
+    "bucla de jos",
+    "bastonașul"
+   ],
+   "Ovalul e rotunjit.",
+   "🥚"
+  ],
+  [
+   "Ce element seamănă cu o verigă de lanț?",
+   "zala",
+   [
+    "ovalul",
+    "bastonașul",
+    "punctul"
+   ],
+   "Zala e ca o verigă.",
+   "⛓️"
+  ],
+  [
+   "Ce element seamănă cu un baston de bunic?",
+   "bastonașul",
+   [
+    "ovalul",
+    "zala",
+    "bucla"
+   ],
+   "Bastonașul e ca un baston.",
+   "🦯"
+  ],
+  [
+   "Ce spațiu este deasupra spațiului din mijloc?",
+   "spațiul de sus",
+   [
+    "spațiul de jos",
+    "marginea",
+    "titlul"
+   ],
+   "Sus e deasupra.",
+   "⬆️"
+  ],
+  [
+   "Ce spațiu este sub spațiul din mijloc?",
+   "spațiul de jos",
+   [
+    "spațiul de sus",
+    "marginea",
+    "titlul"
+   ],
+   "Jos e dedesubt.",
+   "⬇️"
+  ],
+  [
+   "Cu ce scriem la început în caietul tip I?",
+   "cu creionul",
+   [
+    "cu pensula",
+    "cu cretă",
+    "cu markerul"
+   ],
+   "Începem cu creionul.",
+   "✏️"
+  ],
+  [
+   "Ce facem înainte de scris, ca să nu obosească mâna?",
+   "exerciții de încălzire a degetelor",
+   [
+    "alergăm de trei ori în jurul clasei",
+    "mâncăm o gustare",
+    "închidem caietul"
+   ],
+   "Încălzim mâna.",
+   "🖐️"
+  ],
+  [
+   "Ce exercițiu ajută mâna înainte de scris?",
+   "deschidem și închidem pumnii",
+   [
+    "ne ascundem mâinile sub bancă, nemișcate",
+    "ne așezăm pe mâini",
+    "ne uităm pe geam"
+   ],
+   "Pumnii deschiși-închiși.",
+   "✊"
+  ],
+  [
+   "Ce element se scrie în spațiul din mijloc?",
+   "bastonașul",
+   [
+    "bucla de sus",
+    "bucla de jos",
+    "titlul"
+   ],
+   "Bastonașele stau la mijloc.",
+   "✍️"
+  ],
+  [
+   "Ce element nu stă doar în spațiul din mijloc?",
+   "bucla de sus",
+   [
+    "zala",
+    "ovalul",
+    "bastonașul"
+   ],
+   "Bucla de sus urcă.",
+   "⤴️"
+  ],
+  [
+   "Ce element coboară sub spațiul din mijloc?",
+   "bucla de jos",
+   [
+    "zala",
+    "ovalul",
+    "bastonașul mic"
+   ],
+   "Bucla de jos coboară.",
+   "⤵️"
+  ],
+  [
+   "Câte spații folosește litera j de mână?",
+   "2: mijloc și jos",
+   [
+    "doar sus",
+    "doar mijlocul rândului",
+    "sus și mijloc"
+   ],
+   "j coboară în spațiul de jos.",
+   "✍️"
+  ],
+  [
+   "Câte spații folosește litera l de mână?",
+   "2: mijloc și sus",
+   [
+    "doar jos",
+    "doar mijlocul rândului",
+    "mijloc și jos"
+   ],
+   "l urcă în spațiul de sus.",
+   "✍️"
+  ],
+  [
+   "Câte spații folosește litera e de mână?",
+   "1: doar mijlocul",
+   [
+    "sus și mijloc",
+    "mijloc și jos",
+    "toate trei"
+   ],
+   "e stă la mijloc.",
+   "✍️"
+  ],
+  [
+   "Unde ne uităm ca să aplecăm literele la fel?",
+   "la liniile oblice",
+   [
+    "la marginea mesei",
+    "pe geam",
+    "la coperta caietului"
+   ],
+   "Oblicele ne ghidează.",
+   "📐"
+  ],
+  [
+   "Ce facem dacă ne doare mâna când scriem?",
+   "facem o mică pauză și mișcăm degetele",
+   [
+    "strângem și mai tare creionul în pumn",
+    "scriem mai repede",
+    "ne culcăm pe bancă"
+   ],
+   "Pauză și mișcare.",
+   "🖐️"
+  ],
+  [
+   "De ce scriem frumos, cu grijă?",
+   "ca să putem citi ușor ce am scris",
+   [
+    "ca să terminăm primii, oricum ar ieși",
+    "ca să rupem foaia",
+    "ca să umplem pagina repede"
+   ],
+   "Scrisul frumos se citește ușor.",
+   "📖"
+  ],
+  [
+   "Cum trebuie să fie lumina când scriem?",
+   "să vină din partea stângă, nu din spate",
+   [
+    "să fie foarte slabă, aproape ca un întuneric",
+    "să ne bată direct în ochi",
+    "să lipsească de tot"
+   ],
+   "Lumina vine din stânga.",
+   "💡"
+  ],
+  [
+   "Ce ținem pe bancă când scriem?",
+   "ambele brațe, sprijinite ușor",
+   [
+    "picioarele, întinse pe bancă",
+    "capul, culcat pe caietul deschis",
+    "ghiozdanul, deschis"
+   ],
+   "Brațele stau sprijinite.",
+   "💪"
+  ],
+  [
+   "Ce element din litera a de mână seamănă cu un o?",
+   "ovalul",
+   [
+    "zala",
+    "bucla de sus",
+    "bucla de jos"
+   ],
+   "a = oval + bastonaș.",
+   "✍️"
+  ],
+  [
+   "Ce mai are litera a de mână, pe lângă oval?",
+   "un bastonaș cu întoarcere jos",
+   [
+    "o buclă de sus, ca la litera l",
+    "o zală mare",
+    "o buclă de jos"
+   ],
+   "a = oval + bastonaș.",
+   "✍️"
+  ],
+  [
+   "Din ce element este făcut m de mână?",
+   "bastonașe cu întoarcere sus",
+   [
+    "ovale lipite unul de altul, ca la o",
+    "zale legate",
+    "bucle de jos"
+   ],
+   "m e ca trei dealuri mici.",
+   "⛰️"
+  ],
+  [
+   "Bucla de jos o găsim la litera j.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "j coboară.",
+   "✅"
+  ],
+  [
+   "Liniile oblice arată cât de aplecat scriem.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Ca soldații în rând.",
+   "✅"
+  ],
+  [
+   "Ținem creionul în pumn, foarte strâns.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Între trei degete, ușor.",
+   "❌"
+  ],
+  [
+   "Câte spații are rândul dacă numeri sus, mijloc și jos?",
+   "3",
+   [
+    "2",
+    "4",
+    "1"
+   ],
+   "3 spații.",
+   "3️⃣"
+  ],
+  [
+   "Ce spațiu e între spațiul de sus și cel de jos?",
+   "spațiul din mijloc",
+   [
+    "marginea",
+    "titlul",
+    "rândul următor, de mai jos"
+   ],
+   "Mijlocul e între.",
+   "↕️"
+  ]
+ ],
+ "normal": [
+  [
+   "Câte linii orizontale mărginesc spațiul din mijloc?",
+   "2",
+   [
+    "1",
+    "3",
+    "4"
+   ],
+   "Linia de sus și linia de jos a mijlocului.",
+   "📏"
+  ],
+  [
+   "Între care linii stă spațiul din mijloc?",
+   "între a doua și a treia linie",
+   [
+    "între prima și a doua linie",
+    "între a treia și a patra linie",
+    "deasupra primei linii"
+   ],
+   "Liniile 2 și 3.",
+   "📏"
+  ],
+  [
+   "Între care linii stă spațiul de sus?",
+   "între prima și a doua linie",
+   [
+    "între a doua și a treia linie",
+    "între a treia și a patra linie",
+    "sub a patra linie"
+   ],
+   "Liniile 1 și 2.",
+   "📏"
+  ],
+  [
+   "Între care linii stă spațiul de jos?",
+   "între a treia și a patra linie",
+   [
+    "între prima și a doua linie",
+    "între a doua și a treia linie",
+    "deasupra primei linii"
+   ],
+   "Liniile 3 și 4.",
+   "📏"
+  ],
+  [
+   "Care literă de mână urcă în spațiul de sus?",
+   "l",
+   [
+    "e",
+    "o",
+    "a"
+   ],
+   "l are buclă de sus.",
+   "✍️"
+  ],
+  [
+   "Care literă de mână coboară în spațiul de jos?",
+   "j",
+   [
+    "e",
+    "o",
+    "u"
+   ],
+   "j are buclă de jos.",
+   "✍️"
+  ],
+  [
+   "Care literă de mână stă doar în spațiul din mijloc?",
+   "e",
+   [
+    "l",
+    "j",
+    "b"
+   ],
+   "e stă la mijloc.",
+   "✍️"
+  ],
+  [
+   "Care literă de mână NU urcă și nu coboară?",
+   "o",
+   [
+    "l",
+    "j",
+    "h"
+   ],
+   "o stă la mijloc.",
+   "✍️"
+  ],
+  [
+   "Ce literă mică are un singur bastonaș cu întoarcere jos și un punct?",
+   "i",
+   [
+    "u",
+    "e",
+    "o"
+   ],
+   "i = bastonaș + punct.",
+   "✍️"
+  ],
+  [
+   "Ce literă mică are două bastonașe cu întoarcere jos?",
+   "u",
+   [
+    "i",
+    "e",
+    "o"
+   ],
+   "u are două bastonașe.",
+   "✍️"
+  ],
+  [
+   "Ce literă e formată dintr-un oval și un bastonaș cu întoarcere jos?",
+   "a",
+   [
+    "o",
+    "e",
+    "u"
+   ],
+   "a = oval + bastonaș.",
+   "✍️"
+  ],
+  [
+   "Ce literă de mână seamănă cu trei dealuri mici?",
+   "m",
+   [
+    "n",
+    "u",
+    "e"
+   ],
+   "m are trei arcuri.",
+   "⛰️"
+  ],
+  [
+   "Ce literă e formată doar dintr-o zală?",
+   "e",
+   [
+    "o",
+    "i",
+    "u"
+   ],
+   "e e o zală.",
+   "➰"
+  ],
+  [
+   "Ce literă e formată doar dintr-un oval închis?",
+   "o",
+   [
+    "e",
+    "a",
+    "i"
+   ],
+   "o e un oval.",
+   "⭕"
+  ],
+  [
+   "Ce diferă între bastonașul cu întoarcere jos și cel cu întoarcere sus?",
+   "locul unde face întoarcerea: jos sau sus",
+   [
+    "culoarea creionului cu care îl scriem",
+    "spațiul de sus sau de jos al rândului",
+    "numărul de puncte de deasupra"
+   ],
+   "Întoarcerea e jos sau sus.",
+   "✍️"
+  ],
+  [
+   "În ce literă găsim bastonașul cu întoarcere sus?",
+   "m",
+   [
+    "i",
+    "e",
+    "o"
+   ],
+   "m are bastonașe cu întoarcere sus.",
+   "✍️"
+  ],
+  [
+   "În ce literă găsim bastonașul cu întoarcere jos?",
+   "i",
+   [
+    "m",
+    "e",
+    "o"
+   ],
+   "i are bastonaș cu întoarcere jos.",
+   "✍️"
+  ],
+  [
+   "Ce element scriem primul la litera a de mână?",
+   "ovalul",
+   [
+    "bastonașul",
+    "punctul",
+    "bucla"
+   ],
+   "Întâi ovalul, apoi bastonașul.",
+   "✍️"
+  ],
+  [
+   "Ce adăugăm la bastonaș ca să scriem litera i?",
+   "un punct deasupra",
+   [
+    "o buclă de jos",
+    "o zală",
+    "un oval"
+   ],
+   "i are punct.",
+   "✍️"
+  ],
+  [
+   "Cum arată un rând de bastonașe scrise corect?",
+   "aplecate la fel, la distanțe egale",
+   [
+    "drepte, unele culcate, altele în picioare",
+    "lipite între ele",
+    "de mărimi foarte diferite"
+   ],
+   "Ca soldații în rând.",
+   "💂"
+  ],
+  [
+   "Ce greșeală are un rând cu bastonașe care ies în spațiul de sus?",
+   "sunt prea înalte",
+   [
+    "sunt prea scurte",
+    "sunt prea aplecate",
+    "sunt prea departe"
+   ],
+   "Bastonașele stau la mijloc.",
+   "⚠️"
+  ],
+  [
+   "Ce greșeală are un rând cu zale care nu ating linia de jos?",
+   "sunt prea mici",
+   [
+    "sunt prea mari",
+    "sunt prea aplecate",
+    "sunt prea departe"
+   ],
+   "Zala atinge ambele linii ale mijlocului.",
+   "⚠️"
+  ],
+  [
+   "Ce greșeală are un rând cu bastonașe aplecate în toate părțile?",
+   "nu respectă liniile oblice",
+   [
+    "sunt prea mici",
+    "sunt în spațiul bun",
+    "sunt la distanțe egale"
+   ],
+   "Urmăm oblicele.",
+   "⚠️"
+  ],
+  [
+   "Ce greșeală are rândul dacă elementele sunt lipite unele de altele?",
+   "nu sunt la distanțe egale",
+   [
+    "sunt prea aplecate",
+    "sunt prea înalte",
+    "sunt prea frumoase"
+   ],
+   "Lăsăm spații egale.",
+   "⚠️"
+  ],
+  [
+   "Unde se află linia de jos a spațiului din mijloc?",
+   "este a treia linie de sus",
+   [
+    "este prima linie de sus",
+    "este a doua linie de sus",
+    "este a patra linie de sus"
+   ],
+   "Linia 3.",
+   "📏"
+  ],
+  [
+   "Ce element trece prin două spații: mijloc și sus?",
+   "bucla de sus",
+   [
+    "zala",
+    "ovalul",
+    "bastonașul cu întoarcere jos"
+   ],
+   "Bucla de sus urcă.",
+   "⤴️"
+  ],
+  [
+   "Ce element trece prin două spații: mijloc și jos?",
+   "bucla de jos",
+   [
+    "zala",
+    "ovalul",
+    "bucla de sus"
+   ],
+   "Bucla de jos coboară.",
+   "⤵️"
+  ],
+  [
+   "Ce scriem în toate trei spațiile?",
+   "nimic dintre zală, oval sau bastonaș",
+   [
+    "zala",
+    "ovalul",
+    "bastonașul"
+   ],
+   "Ele stau doar la mijloc.",
+   "📒"
+  ],
+  [
+   "Care element NU are nicio parte rotunjită?",
+   "linia oblică dreaptă",
+   [
+    "ovalul",
+    "zala",
+    "bucla de sus"
+   ],
+   "Oblica e dreaptă.",
+   "📐"
+  ],
+  [
+   "Care literă de mână urcă în spațiul de sus?",
+   "M mare",
+   [
+    "m mic",
+    "a mic",
+    "e mic"
+   ],
+   "Literele mari urcă sus.",
+   "✍️"
+  ],
+  [
+   "Ce diferă între m mic și M mare de mână?",
+   "M mare e mai înalt, urcă în spațiul de sus",
+   [
+    "M mare are alte elemente decât m",
+    "m mic coboară în spațiul de jos",
+    "M mare stă doar la mijloc"
+   ],
+   "M mare e mai înalt.",
+   "✍️"
+  ],
+  [
+   "Ce diferă între a mic și A mare de mână?",
+   "A mare e mai înalt",
+   [
+    "A mare nu are oval",
+    "a mic coboară jos",
+    "A mare stă doar la mijloc"
+   ],
+   "A mare urcă sus.",
+   "✍️"
+  ],
+  [
+   "Ce exercițiu e bun pentru degete înainte de scris?",
+   "„ploaia”: batem ușor cu degetele în bancă",
+   [
+    "ne frecăm ochii cu degetele",
+    "strângem creionul cât de tare putem",
+    "ținem mâinile în buzunar"
+   ],
+   "Ploaia încălzește degetele.",
+   "🌧️"
+  ],
+  [
+   "Cât de tare apăsăm creionul?",
+   "ușor, fără să rupem vârful",
+   [
+    "foarte tare, să găurim foaia",
+    "deloc, să nu se vadă",
+    "din ce în ce mai tare"
+   ],
+   "Apăsăm ușor.",
+   "✏️"
+  ],
+  [
+   "De ce stăm drept la scris?",
+   "ca să nu ne doară spatele și să vedem bine",
+   [
+    "ca să ne vadă doamna de departe",
+    "ca să terminăm mai repede",
+    "ca să nu ne doară picioarele"
+   ],
+   "Postura bună ajută.",
+   "🪑"
+  ],
+  [
+   "La ce distanță ținem ochii de caiet?",
+   "cam cât un antebraț",
+   [
+    "lipiți de foaie",
+    "la un metru",
+    "cât mai aproape"
+   ],
+   "Nu ne aplecăm prea tare.",
+   "👀"
+  ],
+  [
+   "Ce mână ține caietul cât scriem cu cealaltă?",
+   "mâna cu care nu scriem",
+   [
+    "niciuna, caietul stă singur",
+    "tot mâna cu care scriem",
+    "colegul de bancă"
+   ],
+   "O mână scrie, cealaltă ține.",
+   "🤚"
+  ],
+  [
+   "De unde începem să scriem pe rând?",
+   "din stânga",
+   [
+    "din dreapta",
+    "de la mijloc",
+    "de jos"
+   ],
+   "Scriem de la stânga la dreapta.",
+   "⬅️"
+  ],
+  [
+   "În ce direcție scriem pe rând?",
+   "de la stânga la dreapta",
+   [
+    "de la dreapta la stânga",
+    "de jos în sus",
+    "de sus în jos"
+   ],
+   "Stânga → dreapta.",
+   "➡️"
+  ],
+  [
+   "Bucla de sus și bucla de jos stau în același spațiu.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Una urcă, alta coboară.",
+   "❌"
+  ],
+  [
+   "Ovalul se scrie în spațiul din mijloc.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Ca litera o.",
+   "✅"
+  ],
+  [
+   "Litera l de mână coboară în spațiul de jos.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "l urcă în spațiul de sus.",
+   "❌"
+  ],
+  [
+   "Litera a de mână are un oval.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "a = oval + bastonaș.",
+   "✅"
+  ],
+  [
+   "Care literă are buclă de sus: l sau e?",
+   "l",
+   [
+    "e",
+    "amândouă",
+    "niciuna"
+   ],
+   "l urcă sus.",
+   "✍️"
+  ],
+  [
+   "Care literă are zală: e sau o?",
+   "e",
+   [
+    "o",
+    "amândouă",
+    "niciuna"
+   ],
+   "e are zală.",
+   "✍️"
+  ],
+  [
+   "Câte bastonașe cu întoarcere jos are litera u?",
+   "2",
+   [
+    "1",
+    "3",
+    "0"
+   ],
+   "u are două.",
+   "✍️"
+  ],
+  [
+   "Câte bastonașe cu întoarcere jos are litera i?",
+   "1",
+   [
+    "2",
+    "3",
+    "0"
+   ],
+   "i are unul.",
+   "✍️"
+  ],
+  [
+   "Câte puncte are litera i?",
+   "1",
+   [
+    "2",
+    "0",
+    "3"
+   ],
+   "Un punct deasupra.",
+   "✍️"
+  ],
+  [
+   "Ce element găsim și în a, și în o?",
+   "ovalul",
+   [
+    "zala",
+    "bucla de sus",
+    "bucla de jos"
+   ],
+   "Ambele au oval.",
+   "⭕"
+  ],
+  [
+   "Ce element găsim și în i, și în u?",
+   "bastonașul cu întoarcere jos",
+   [
+    "ovalul",
+    "zala",
+    "bucla de sus"
+   ],
+   "Ambele au bastonaș.",
+   "✍️"
+  ],
+  [
+   "Ce element găsim și în a, și în i?",
+   "bastonașul cu întoarcere jos",
+   [
+    "ovalul",
+    "punctul",
+    "zala"
+   ],
+   "a și i au bastonaș cu întoarcere jos.",
+   "✍️"
+  ],
+  [
+   "Ce element are litera i, dar nu și litera u?",
+   "punctul",
+   [
+    "bastonașul",
+    "ovalul",
+    "zala"
+   ],
+   "i are punct.",
+   "✍️"
+  ],
+  [
+   "Ce element are litera a, dar nu și litera i?",
+   "ovalul",
+   [
+    "bastonașul",
+    "punctul",
+    "zala"
+   ],
+   "a are oval.",
+   "✍️"
+  ],
+  [
+   "Ce fel de linii sunt liniile care fac spațiile?",
+   "orizontale",
+   [
+    "oblice",
+    "verticale",
+    "curbe"
+   ],
+   "Liniile orizontale fac spațiile.",
+   "➖"
+  ],
+  [
+   "Ce element are litera o, dar nu și litera e?",
+   "ovalul",
+   [
+    "zala",
+    "punctul",
+    "bastonașul"
+   ],
+   "o e un oval.",
+   "⭕"
+  ]
+ ],
+ "greu": [
+  [
+   "Dacă un rând are 4 linii orizontale, câte spații se formează între ele?",
+   "3",
+   [
+    "4",
+    "2",
+    "5"
+   ],
+   "4 linii → 3 spații.",
+   "🔢"
+  ],
+  [
+   "Câte spații străbate litera l de mână?",
+   "2",
+   [
+    "1",
+    "3",
+    "0"
+   ],
+   "Mijloc și sus.",
+   "🔢"
+  ],
+  [
+   "Câte spații străbate litera e de mână?",
+   "1",
+   [
+    "2",
+    "3",
+    "0"
+   ],
+   "Doar mijlocul.",
+   "🔢"
+  ],
+  [
+   "Câte spații străbate litera j de mână?",
+   "2",
+   [
+    "1",
+    "3",
+    "0"
+   ],
+   "Mijloc și jos.",
+   "🔢"
+  ],
+  [
+   "Care literă folosește spațiul din mijloc și spațiul de jos?",
+   "j",
+   [
+    "l",
+    "e",
+    "o"
+   ],
+   "j coboară.",
+   "✍️"
+  ],
+  [
+   "Care literă folosește spațiul din mijloc și spațiul de sus?",
+   "l",
+   [
+    "j",
+    "e",
+    "u"
+   ],
+   "l urcă.",
+   "✍️"
+  ],
+  [
+   "Care literă de mână are atât oval, cât și bastonaș?",
+   "a",
+   [
+    "o",
+    "e",
+    "u"
+   ],
+   "a = oval + bastonaș.",
+   "✍️"
+  ],
+  [
+   "Care literă de mână are două elemente identice?",
+   "u",
+   [
+    "a",
+    "e",
+    "o"
+   ],
+   "u = 2 bastonașe.",
+   "✍️"
+  ],
+  [
+   "Ordonează elementele literei a de mână:",
+   "oval, apoi bastonaș cu întoarcere jos",
+   [
+    "bastonaș, apoi oval",
+    "zală, apoi oval",
+    "oval, apoi buclă de sus"
+   ],
+   "Întâi ovalul.",
+   "✍️"
+  ],
+  [
+   "Ce literă obții dacă la bastonașul cu întoarcere jos adaugi un punct?",
+   "i",
+   [
+    "u",
+    "a",
+    "e"
+   ],
+   "Bastonaș + punct = i.",
+   "✍️"
+  ],
+  [
+   "Ce literă obții dacă scrii două bastonașe cu întoarcere jos legate?",
+   "u",
+   [
+    "i",
+    "m",
+    "a"
+   ],
+   "Două bastonașe = u.",
+   "✍️"
+  ],
+  [
+   "Ce literă obții dacă lipești un bastonaș cu întoarcere jos de un oval?",
+   "a",
+   [
+    "o",
+    "e",
+    "i"
+   ],
+   "Oval + bastonaș = a.",
+   "✍️"
+  ],
+  [
+   "Ce literă obții dacă scrii o singură zală?",
+   "e",
+   [
+    "o",
+    "l",
+    "a"
+   ],
+   "Zala = e.",
+   "✍️"
+  ],
+  [
+   "Ce literă obții dacă scrii o buclă care urcă în spațiul de sus?",
+   "l",
+   [
+    "j",
+    "e",
+    "o"
+   ],
+   "Bucla de sus = l.",
+   "✍️"
+  ],
+  [
+   "Ce literă obții dacă scrii o buclă care coboară în spațiul de jos?",
+   "j",
+   [
+    "l",
+    "e",
+    "a"
+   ],
+   "Bucla de jos = j.",
+   "✍️"
+  ],
+  [
+   "Mara a scris bastonașele drepte, nu aplecate. Ce n-a respectat?",
+   "liniile oblice",
+   [
+    "spațiul din mijloc",
+    "distanțele egale",
+    "linia de jos"
+   ],
+   "Aplecarea vine din oblice.",
+   "📐"
+  ],
+  [
+   "Dan a scris zale care urcă până în spațiul de sus. Ce greșeală a făcut?",
+   "zalele sunt prea înalte",
+   [
+    "zalele sunt prea mici",
+    "zalele sunt prea aplecate",
+    "zalele sunt prea depărtate"
+   ],
+   "Zala stă la mijloc.",
+   "⚠️"
+  ],
+  [
+   "Ana a scris litera l fără să urce în spațiul de sus. Ce a greșit?",
+   "bucla e prea scurtă",
+   [
+    "bucla e prea lungă",
+    "litera e prea aplecată",
+    "litera e prea departe"
+   ],
+   "l urcă în spațiul de sus.",
+   "⚠️"
+  ],
+  [
+   "Ioana a scris litera j cu bucla în spațiul de sus. Ce a greșit?",
+   "bucla trebuia să coboare în spațiul de jos",
+   [
+    "bucla trebuia să stea doar la mijloc",
+    "trebuia să scrie o zală în loc",
+    "bucla trebuia să fie mai mare sus"
+   ],
+   "j coboară.",
+   "⚠️"
+  ],
+  [
+   "Toma a scris litera i fără punct. Ce lipsește?",
+   "punctul",
+   [
+    "bastonașul",
+    "ovalul",
+    "zala"
+   ],
+   "i are punct.",
+   "⚠️"
+  ],
+  [
+   "Luca a scris litera a doar ca un oval. Ce lipsește?",
+   "bastonașul cu întoarcere jos",
+   [
+    "punctul de deasupra",
+    "bucla de sus",
+    "zala din mijloc"
+   ],
+   "a = oval + bastonaș.",
+   "⚠️"
+  ],
+  [
+   "Care rând e scris corect?",
+   "bastonașe aplecate la fel, în mijloc, la distanțe egale",
+   [
+    "bastonașe drepte, lipite unele de altele",
+    "bastonașe care ies în spațiul de sus",
+    "bastonașe de mărimi diferite, aplecate oricum"
+   ],
+   "Ca soldații în rând.",
+   "✅"
+  ],
+  [
+   "Care e ordinea bună a pregătirii pentru scris?",
+   "stau drept, înclin caietul, țin creionul între trei degete",
+   [
+    "țin creionul în pumn, apoi stau aplecat",
+    "îmi pun capul pe bancă, apoi scriu",
+    "întorc caietul, apoi scriu din dreapta"
+   ],
+   "Postură, caiet, creion.",
+   "📋"
+  ],
+  [
+   "Ce faci dacă bastonașele tale ies din spațiul din mijloc?",
+   "le scriu mai mici, până la linia de sus a mijlocului",
+   [
+    "le scriu și mai mari, până la margine",
+    "le scriu în spațiul de jos",
+    "nu contează, las așa"
+   ],
+   "Bastonașele stau la mijloc.",
+   "✍️"
+  ],
+  [
+   "De ce lăsăm distanțe egale între elemente?",
+   "ca rândul să fie ordonat și ușor de citit",
+   [
+    "ca să terminăm caietul mai repede",
+    "ca să încapă mai puține",
+    "ca să nu se vadă greșelile"
+   ],
+   "Distanțele egale dau ordine.",
+   "↔️"
+  ],
+  [
+   "Care literă NU folosește bastonașul cu întoarcere jos?",
+   "e",
+   [
+    "i",
+    "u",
+    "a"
+   ],
+   "e e doar zală.",
+   "✍️"
+  ],
+  [
+   "Care literă NU folosește ovalul?",
+   "u",
+   [
+    "a",
+    "o",
+    "nici a, nici o"
+   ],
+   "u are bastonașe.",
+   "✍️"
+  ],
+  [
+   "Care literă NU folosește bucle?",
+   "o",
+   [
+    "l",
+    "j",
+    "amândouă l și j"
+   ],
+   "o e oval.",
+   "✍️"
+  ],
+  [
+   "Ce elemente are cuvântul „ai” scris de mână?",
+   "oval, bastonaș, bastonaș și punct",
+   [
+    "oval și zală",
+    "două zale și un punct",
+    "buclă de sus și buclă de jos"
+   ],
+   "a = oval + bastonaș; i = bastonaș + punct.",
+   "✍️"
+  ],
+  [
+   "Câte bastonașe cu întoarcere jos are cuvântul „iu”?",
+   "3",
+   [
+    "2",
+    "4",
+    "1"
+   ],
+   "i are 1, u are 2.",
+   "🔢"
+  ],
+  [
+   "Câte bastonașe cu întoarcere jos are cuvântul „ai”?",
+   "2",
+   [
+    "1",
+    "3",
+    "4"
+   ],
+   "a are 1, i are 1.",
+   "🔢"
+  ],
+  [
+   "Câte ovale are cuvântul „oaia” scris de mână?",
+   "3",
+   [
+    "2",
+    "4",
+    "1"
+   ],
+   "o, a, a: 3 ovale.",
+   "🔢"
+  ],
+  [
+   "Câte puncte are cuvântul „ii”?",
+   "2",
+   [
+    "1",
+    "0",
+    "3"
+   ],
+   "Fiecare i are punct.",
+   "🔢"
+  ],
+  [
+   "Câte zale are cuvântul „ee”?",
+   "2",
+   [
+    "1",
+    "3",
+    "0"
+   ],
+   "Două e, două zale.",
+   "🔢"
+  ],
+  [
+   "Care cuvânt are numai litere care stau în spațiul din mijloc?",
+   "ou",
+   [
+    "lu",
+    "jo",
+    "la"
+   ],
+   "o și u stau la mijloc.",
+   "✍️"
+  ],
+  [
+   "Care cuvânt are o literă care urcă în spațiul de sus?",
+   "la",
+   [
+    "ou",
+    "ai",
+    "ea"
+   ],
+   "l urcă.",
+   "✍️"
+  ],
+  [
+   "Care cuvânt are o literă care coboară în spațiul de jos?",
+   "jo",
+   [
+    "ou",
+    "ai",
+    "la"
+   ],
+   "j coboară.",
+   "✍️"
+  ],
+  [
+   "Ce spațiu NU folosește cuvântul „ou” scris cu litere mici?",
+   "nici sus, nici jos",
+   [
+    "doar mijlocul",
+    "doar sus",
+    "toate trei"
+   ],
+   "o și u stau la mijloc.",
+   "✍️"
+  ],
+  [
+   "Dacă scriem „Ana” de mână, ce literă urcă în spațiul de sus?",
+   "A mare",
+   [
+    "n mic",
+    "a mic",
+    "niciuna"
+   ],
+   "Literele mari urcă.",
+   "✍️"
+  ],
+  [
+   "Rândul are 3 spații și 4 linii orizontale.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Corect.",
+   "✅"
+  ],
+  [
+   "Litera e de mână are un bastonaș cu întoarcere jos.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "e e o zală.",
+   "❌"
+  ],
+  [
+   "Literele mari urcă în spațiul de sus.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Sunt mai înalte.",
+   "✅"
+  ],
+  [
+   "Litera o de mână coboară în spațiul de jos.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "o stă la mijloc.",
+   "❌"
+  ],
+  [
+   "Ce literă are același oval ca litera o, dar și un bastonaș?",
+   "a",
+   [
+    "e",
+    "u",
+    "i"
+   ],
+   "a = o + bastonaș.",
+   "✍️"
+  ],
+  [
+   "Care pereche de litere are același element de bază?",
+   "i și u",
+   [
+    "e și l",
+    "o și j",
+    "a și e"
+   ],
+   "Ambele au bastonaș cu întoarcere jos.",
+   "🔗"
+  ],
+  [
+   "Care pereche de litere are ovalul?",
+   "o și a",
+   [
+    "i și u",
+    "e și l",
+    "j și l"
+   ],
+   "Ambele au oval.",
+   "🔗"
+  ],
+  [
+   "Care pereche de litere are bucle?",
+   "l și j",
+   [
+    "o și a",
+    "i și u",
+    "e și o"
+   ],
+   "l sus, j jos.",
+   "🔗"
+  ],
+  [
+   "Ce element unește literele m și n de mână?",
+   "bastonașul cu întoarcere sus",
+   [
+    "ovalul",
+    "zala",
+    "bucla de jos"
+   ],
+   "Amândouă au întoarcere sus.",
+   "🔗"
+  ],
+  [
+   "De ce caietul tip I are mai multe linii decât un caiet obișnuit?",
+   "ca să învățăm mărimea și aplecarea literelor",
+   [
+    "ca să fie mai greu de scris",
+    "ca să ne încurce",
+    "ca să scriem mai mult"
+   ],
+   "Liniile ne ghidează.",
+   "📒"
+  ],
+  [
+   "Ce poți face ca să-ți iasă un rând frumos de zale?",
+   "scriu rar, atent la linii și la oblice",
+   [
+    "scriu foarte repede, fără să mă uit",
+    "scriu cu ochii închiși",
+    "scriu cu mâna stângă și dreapta deodată"
+   ],
+   "Rar și atent.",
+   "✍️"
+  ],
+  [
+   "Câte litere din „lei” urcă în spațiul de sus?",
+   "1",
+   [
+    "2",
+    "3",
+    "0"
+   ],
+   "Doar l.",
+   "✍️"
+  ],
+  [
+   "Câte litere din „ou” coboară în spațiul de jos?",
+   "0",
+   [
+    "1",
+    "2",
+    "3"
+   ],
+   "Niciuna.",
+   "✍️"
+  ],
+  [
+   "Ce element din m mic de mână se repetă de 3 ori?",
+   "arcul bastonașului cu întoarcere sus",
+   [
+    "ovalul",
+    "zala",
+    "bucla de jos"
+   ],
+   "m = trei dealuri.",
+   "⛰️"
+  ],
+  [
+   "Bastonașul cu întoarcere jos pornește din spațiul de jos.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Pornește de sus, din mijloc.",
+   "❌"
+  ],
+  [
+   "Câte litere din „jale” coboară în spațiul de jos?",
+   "1",
+   [
+    "2",
+    "3",
+    "0"
+   ],
+   "Doar j.",
+   "✍️"
+  ]
+ ]
+}

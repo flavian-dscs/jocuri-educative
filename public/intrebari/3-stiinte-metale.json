@@ -1,0 +1,1750 @@
+{
+ "id": "3-stiinte-metale",
+ "titlu": "Proprietățile unor metale și utilizările lor",
+ "clasa": 3,
+ "materie": "stiinte",
+ "usor": [
+  [
+   "Din ce material sunt lingura, cheia și moneda?",
+   "metal",
+   [
+    "lemn uscat",
+    "sticlă colorată",
+    "plastic moale"
+   ],
+   "Lingura, cheia și moneda sunt din metal.",
+   "🔑"
+  ],
+  [
+   "Cum arată un metal curat sau lustruit?",
+   "lucios",
+   [
+    "mat și pătat",
+    "transparent ca geamul",
+    "moale ca buretele"
+   ],
+   "Metalele au luciu metalic.",
+   "✨"
+  ],
+  [
+   "Cum se numește strălucirea metalelor?",
+   "luciu metalic",
+   [
+    "culoare de curcubeu",
+    "umbră metalică",
+    "lumină de lună"
+   ],
+   "Metalele lustruite au luciu metalic.",
+   "✨"
+  ],
+  [
+   "Ce proprietate au metalele?",
+   "conduc căldura",
+   [
+    "sunt transparente",
+    "sunt moi ca plastilina",
+    "plutesc pe apă"
+   ],
+   "Metalele conduc bine căldura.",
+   "🔥"
+  ],
+  [
+   "Ce mai conduc metalele?",
+   "electricitatea",
+   [
+    "lumina ca geamul",
+    "sunetul deloc",
+    "nimic altceva"
+   ],
+   "Metalele conduc electricitatea.",
+   "⚡"
+  ],
+  [
+   "Din ce metal sunt firele din cablurile electrice?",
+   "cupru",
+   [
+    "aur",
+    "mercur",
+    "fier ruginit"
+   ],
+   "Firele din cabluri sunt din cupru.",
+   "🔌"
+  ],
+  [
+   "Ce culoare are cuprul?",
+   "roșiatică",
+   [
+    "albastră",
+    "verde ca iarba",
+    "neagră ca tăciunele"
+   ],
+   "Cuprul este un metal roșiatic.",
+   "🟤"
+  ],
+  [
+   "Din ce este învelișul cablurilor electrice?",
+   "plastic",
+   [
+    "cupru",
+    "fier",
+    "aur"
+   ],
+   "Învelișul e din plastic.",
+   "🔌"
+  ],
+  [
+   "De ce au oalele mânere de lemn sau de plastic?",
+   "ca să nu ne ardem",
+   [
+    "ca să fie mai frumoase",
+    "ca să fie mai grele",
+    "ca să fiarbă apa repede"
+   ],
+   "Lemnul și plasticul nu conduc bine căldura.",
+   "🍲"
+  ],
+  [
+   "Ce se întâmplă cu coada lingurii de metal lăsate în ceai fierbinte?",
+   "se încălzește",
+   [
+    "se răcește tare",
+    "se topește",
+    "se face de lemn"
+   ],
+   "Metalul conduce căldura până în coadă.",
+   "🥄"
+  ],
+  [
+   "Ce se întâmplă cu un metal încălzit foarte tare?",
+   "se topește",
+   [
+    "se evaporă imediat",
+    "arde ca lemnul",
+    "se face transparent"
+   ],
+   "La temperaturi foarte mari, metalul se topește.",
+   "🔥"
+  ],
+  [
+   "Care metal este lichid la temperatura camerei?",
+   "mercurul",
+   [
+    "fierul",
+    "aluminiul",
+    "cuprul"
+   ],
+   "Mercurul e singurul metal lichid la temperatura camerei.",
+   "🌡️"
+  ],
+  [
+   "Unde era folosit mercurul?",
+   "în termometrele vechi",
+   [
+    "în dozele de suc",
+    "în bijuterii",
+    "în firele electrice"
+   ],
+   "Mercurul era folosit în termometrele vechi.",
+   "🌡️"
+  ],
+  [
+   "Ce faci dacă se sparge un termometru cu mercur?",
+   "nu-l atingi, chemi un adult",
+   [
+    "îl strângi cu mâna",
+    "te joci cu bilele lucioase",
+    "îl arunci în chiuvetă"
+   ],
+   "Mercurul e otrăvitor.",
+   "⚠️"
+  ],
+  [
+   "Din ce metal ușor se fac dozele de suc?",
+   "aluminiu",
+   [
+    "aur",
+    "mercur",
+    "fier"
+   ],
+   "Dozele sunt din aluminiu, un metal ușor.",
+   "🥫"
+  ],
+  [
+   "Din ce metal se fac podurile și șinele?",
+   "fier",
+   [
+    "aur",
+    "aluminiu moale",
+    "mercur"
+   ],
+   "Fierul e tare.",
+   "🌉"
+  ],
+  [
+   "Ce devine fierul amestecat cu puțin cărbune?",
+   "oțel",
+   [
+    "aur",
+    "cupru",
+    "mercur"
+   ],
+   "Oțelul e și mai rezistent decât fierul.",
+   "🔩"
+  ],
+  [
+   "Din ce metale se fac bijuteriile?",
+   "aur și argint",
+   [
+    "fier și oțel",
+    "mercur și cupru",
+    "aluminiu și fier"
+   ],
+   "Aurul și argintul sunt rare și strălucitoare.",
+   "💍"
+  ],
+  [
+   "Care metal ruginește?",
+   "fierul",
+   [
+    "aurul",
+    "argintul",
+    "aluminiul"
+   ],
+   "Fierul ruginește la umezeală.",
+   "🟫"
+  ],
+  [
+   "Ce i se întâmplă fierului lăsat mult timp în ploaie?",
+   "ruginește",
+   [
+    "se topește",
+    "strălucește mai tare",
+    "se face aur"
+   ],
+   "Umezeala face fierul să ruginească.",
+   "🌧️"
+  ],
+  [
+   "Care metal nu ruginește niciodată?",
+   "aurul",
+   [
+    "fierul",
+    "un cui vechi",
+    "o sârmă de fier"
+   ],
+   "Aurul nu ruginește.",
+   "🥇"
+  ],
+  [
+   "De ce se vopsesc podurile de fier?",
+   "ca să nu ruginească",
+   [
+    "ca să fie mai ușoare",
+    "ca să conducă mai bine",
+    "ca să se topească"
+   ],
+   "Vopseaua apără fierul de umezeală.",
+   "🌉"
+  ],
+  [
+   "Ce metal este atras de magnet?",
+   "fierul",
+   [
+    "aluminiul",
+    "cuprul",
+    "aurul"
+   ],
+   "Magnetul atrage fierul.",
+   "🧲"
+  ],
+  [
+   "Ce se face din aluminiu bătut subțire?",
+   "folia de bucătărie",
+   [
+    "firele de cupru",
+    "șinele de tren",
+    "bijuteriile de aur"
+   ],
+   "Folia de aluminiu e metal bătut în foi subțiri.",
+   "🧻"
+  ],
+  [
+   "Ce se face din metal tras în fire lungi?",
+   "sârma",
+   [
+    "folia",
+    "moneda",
+    "doza"
+   ],
+   "Metalele pot fi trase în fire.",
+   "〰️"
+  ],
+  [
+   "În ce container aruncăm doza de suc?",
+   "galben",
+   [
+    "albastru",
+    "verde",
+    "maro"
+   ],
+   "Metalul merge la containerul galben.",
+   "🟡"
+  ],
+  [
+   "Metalele se pot recicla de multe ori.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Doza poate deveni o doză nouă.",
+   "♻️"
+  ],
+  [
+   "Metalele sunt transparente.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Metalele sunt lucioase, nu transparente.",
+   "✨"
+  ],
+  [
+   "Toate metalele sunt lichide.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Aproape toate sunt solide; doar mercurul e lichid.",
+   "🌡️"
+  ],
+  [
+   "Aurul ruginește în ploaie.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Aurul nu ruginește niciodată.",
+   "🥇"
+  ],
+  [
+   "Ce dușman are fierul?",
+   "umezeala",
+   [
+    "lumina",
+    "căldura mică",
+    "vopseaua"
+   ],
+   "Umezeala face fierul să ruginească.",
+   "💧"
+  ],
+  [
+   "Cum sunt metalele, de obicei?",
+   "tari și rezistente",
+   [
+    "moi ca vata",
+    "fragile ca sticla",
+    "ușoare ca pana"
+   ],
+   "Metalele sunt tari și rezistente.",
+   "💪"
+  ],
+  [
+   "Din ce metal se fac piesele de avion?",
+   "aluminiu",
+   [
+    "aur",
+    "mercur",
+    "plumb greu"
+   ],
+   "Aluminiul e ușor.",
+   "✈️"
+  ],
+  [
+   "Din ce se fac uneltele, ca ciocanul?",
+   "fier sau oțel",
+   [
+    "aur sau argint",
+    "mercur",
+    "hârtie"
+   ],
+   "Fierul și oțelul sunt tari.",
+   "🔨"
+  ],
+  [
+   "Care metal este rar și strălucitor?",
+   "aurul",
+   [
+    "fierul ruginit",
+    "aluminiul dozelor",
+    "cuprul din fire"
+   ],
+   "Aurul e rar și strălucitor.",
+   "🥇"
+  ],
+  [
+   "Ce face metalul topit turnat într-o formă, când se răcește?",
+   "se întărește în forma dorită",
+   [
+    "rămâne lichid pentru totdeauna",
+    "se evaporă",
+    "se face lemn"
+   ],
+   "Metalul topit ia forma și se întărește.",
+   "🏭"
+  ],
+  [
+   "Cum se numește metalul folosit pentru monede de colecție, alături de aur?",
+   "argintul",
+   [
+    "mercurul",
+    "fierul ruginit",
+    "plasticul"
+   ],
+   "Aurul și argintul se folosesc la bijuterii și monede.",
+   "🪙"
+  ],
+  [
+   "În ce stare sunt aproape toate metalele, la temperatura camerei?",
+   "solidă",
+   [
+    "lichidă",
+    "gazoasă",
+    "de vapori"
+   ],
+   "Doar mercurul e lichid.",
+   "🔩"
+  ],
+  [
+   "Ce poate deveni o doză de aluminiu reciclată?",
+   "o doză nouă",
+   [
+    "o sticlă de geam",
+    "o foaie de hârtie",
+    "o bucată de lemn"
+   ],
+   "Metalul se topește și se refolosește.",
+   "♻️"
+  ],
+  [
+   "Ce simți când atingi o balustradă de metal iarna?",
+   "e foarte rece",
+   [
+    "e caldă ca blana",
+    "e moale",
+    "e udă mereu"
+   ],
+   "Metalul conduce căldura din mână.",
+   "🥶"
+  ],
+  [
+   "Ce lucru din bucătărie e din metal?",
+   "oala",
+   [
+    "lingura de lemn",
+    "tocătorul de lemn",
+    "cana de lut"
+   ],
+   "Oala e din metal.",
+   "🍲"
+  ],
+  [
+   "Ce lucru din clasă e din metal?",
+   "piciorul de fier al băncii",
+   [
+    "tabla de lemn",
+    "caietul",
+    "creta"
+   ],
+   "Picioarele băncilor sunt adesea din metal.",
+   "🏫"
+  ],
+  [
+   "Cuprul conduce bine electricitatea.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "De aceea firele electrice sunt din cupru.",
+   "🔌"
+  ],
+  [
+   "Metalele pot fi bătute în foi subțiri.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Așa se face folia de aluminiu.",
+   "🧻"
+  ],
+  [
+   "Plasticul conduce căldura la fel de bine ca metalul.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Plasticul conduce slab căldura.",
+   "🔌"
+  ],
+  [
+   "Ce metal e în firele de lumină din casă?",
+   "cuprul",
+   [
+    "aurul",
+    "mercurul",
+    "fierul ruginit"
+   ],
+   "Firele sunt din cupru.",
+   "💡"
+  ],
+  [
+   "Ce face fierul ruginit în timp?",
+   "se fărâmițează",
+   [
+    "strălucește",
+    "se face aur",
+    "se întărește"
+   ],
+   "Rugina face fierul să se fărâmițeze încet.",
+   "🟫"
+  ],
+  [
+   "Ce culoare are rugina?",
+   "maro-roșcată",
+   [
+    "albastră",
+    "albă ca zăpada",
+    "verde ca frunza"
+   ],
+   "Rugina e maro-roșcată.",
+   "🟫"
+  ],
+  [
+   "Care metal e cel mai ușor dintre acestea?",
+   "aluminiul",
+   [
+    "fierul",
+    "plumbul",
+    "aurul"
+   ],
+   "Aluminiul e ușor.",
+   "🪶"
+  ],
+  [
+   "Care e un obiect din aur?",
+   "un inel",
+   [
+    "o șină de tren",
+    "o doză de suc",
+    "un fir electric"
+   ],
+   "Bijuteriile se fac din aur.",
+   "💍"
+  ],
+  [
+   "Ce material e bun pentru mânerul unei tigăi?",
+   "lemnul",
+   [
+    "fierul",
+    "cuprul",
+    "aluminiul"
+   ],
+   "Lemnul nu conduce bine căldura.",
+   "🍳"
+  ],
+  [
+   "Ce material e bun pentru fundul unei oale?",
+   "metalul",
+   [
+    "lemnul",
+    "plasticul",
+    "hârtia"
+   ],
+   "Metalul conduce căldura la mâncare.",
+   "🍲"
+  ],
+  [
+   "Ce dă luciu metalului?",
+   "lustruirea",
+   [
+    "rugina",
+    "praful",
+    "vopseaua mată"
+   ],
+   "Metalul curat, lustruit, strălucește.",
+   "✨"
+  ],
+  [
+   "Din ce metal sunt cuiele?",
+   "fier",
+   [
+    "aur",
+    "mercur",
+    "argint"
+   ],
+   "Cuiele sunt din fier sau oțel.",
+   "🔩"
+  ]
+ ],
+ "normal": [
+  [
+   "De ce coada lingurii de metal se încălzește în ceaiul fierbinte?",
+   "metalul conduce căldura",
+   [
+    "lingura e prea scurtă",
+    "ceaiul urcă pe lingură",
+    "lingura e din lemn"
+   ],
+   "Căldura trece prin metal.",
+   "🥄"
+  ],
+  [
+   "De ce firele electrice sunt din cupru?",
+   "cuprul conduce electricitatea",
+   [
+    "cuprul e cel mai rar metal",
+    "cuprul e lichid",
+    "cuprul nu se îndoaie"
+   ],
+   "Cuprul conduce bine curentul.",
+   "🔌"
+  ],
+  [
+   "De ce firele de cupru sunt învelite în plastic?",
+   "plasticul nu conduce curentul",
+   [
+    "plasticul conduce mai bine curentul",
+    "ca să strălucească",
+    "ca să fie mai grele"
+   ],
+   "Plasticul ne apără de curent.",
+   "🔌"
+  ],
+  [
+   "De ce se fac dozele de suc din aluminiu?",
+   "e ușor",
+   [
+    "e cel mai greu metal",
+    "e lichid",
+    "nu se poate recicla"
+   ],
+   "Aluminiul e un metal ușor.",
+   "🥫"
+  ],
+  [
+   "De ce se fac podurile din fier și oțel?",
+   "sunt tari și rezistente",
+   [
+    "sunt foarte ușoare și moi",
+    "sunt rare și scumpe",
+    "sunt lichide"
+   ],
+   "Fierul și oțelul sunt rezistente.",
+   "🌉"
+  ],
+  [
+   "De ce se fac bijuteriile din aur?",
+   "e strălucitor și nu ruginește",
+   [
+    "e foarte ușor, ca aluminiul dozelor",
+    "e lichid la cald",
+    "conduce curentul"
+   ],
+   "Aurul e rar și strălucitor.",
+   "💍"
+  ],
+  [
+   "Ce diferență este între fier și aur, lăsate în ploaie?",
+   "fierul ruginește, aurul nu",
+   [
+    "aurul ruginește, fierul nu",
+    "amândouă ruginesc",
+    "niciunul nu ruginește"
+   ],
+   "Aurul nu ruginește niciodată.",
+   "🌧️"
+  ],
+  [
+   "Ce diferență este între mercur și fier, la temperatura camerei?",
+   "mercurul e lichid",
+   [
+    "fierul e lichid",
+    "amândouă sunt gaze",
+    "mercurul e solid tare"
+   ],
+   "Mercurul e singurul metal lichid.",
+   "🌡️"
+  ],
+  [
+   "Ce diferență este între oțel și fier?",
+   "oțelul e mai rezistent",
+   [
+    "oțelul e lichid",
+    "oțelul ruginește mai repede",
+    "oțelul e din plastic"
+   ],
+   "Fierul cu puțin cărbune devine oțel.",
+   "🔩"
+  ],
+  [
+   "Cum se obține oțelul?",
+   "fier cu puțin cărbune",
+   [
+    "aur cu puțin argint",
+    "cupru cu apă",
+    "aluminiu cu nisip"
+   ],
+   "Fierul amestecat cu cărbune devine oțel.",
+   "🏭"
+  ],
+  [
+   "Ce facem în fabrică cu metalul topit?",
+   "îl turnăm în forme",
+   [
+    "îl bem",
+    "îl uscăm la soare",
+    "îl tăiem cu foarfeca"
+   ],
+   "Metalul topit se toarnă în forme și se răcește.",
+   "🏭"
+  ],
+  [
+   "Cum se fac sârmele?",
+   "metalul e tras în fire",
+   [
+    "metalul e topit în apă",
+    "metalul e vopsit",
+    "metalul e ruginit"
+   ],
+   "Metalele pot fi trase în fire lungi.",
+   "〰️"
+  ],
+  [
+   "Cum se face folia de aluminiu?",
+   "metalul e bătut în foi",
+   [
+    "metalul e tras în fire",
+    "metalul e topit în apă",
+    "metalul e ruginit"
+   ],
+   "Bătut subțire, aluminiul devine folie.",
+   "🧻"
+  ],
+  [
+   "Care proprietate NU este a metalelor?",
+   "sunt transparente",
+   [
+    "sunt lucioase",
+    "conduc căldura",
+    "conduc electricitatea"
+   ],
+   "Metalele nu lasă lumina să treacă.",
+   "❌"
+  ],
+  [
+   "Care metal NU este atras de magnet?",
+   "aluminiul",
+   [
+    "fierul",
+    "oțelul",
+    "un cui de fier"
+   ],
+   "Magnetul atrage fierul, nu aluminiul.",
+   "🧲"
+  ],
+  [
+   "Care obiect NU este din metal?",
+   "creionul de lemn",
+   [
+    "cheia de la ușă",
+    "moneda",
+    "agrafa de birou"
+   ],
+   "Creionul are lemn în jur.",
+   "✏️"
+  ],
+  [
+   "Care metal NU e potrivit pentru o bijuterie?",
+   "fierul care ruginește",
+   [
+    "aurul galben, lucios",
+    "argintul",
+    "aurul alb"
+   ],
+   "Bijuteriile se fac din metale care nu ruginesc.",
+   "💍"
+  ],
+  [
+   "Completează: Metalele au luciu ___.",
+   "metalic",
+   [
+    "mat",
+    "transparent",
+    "lemnos"
+   ],
+   "Metalele strălucesc.",
+   "✨"
+  ],
+  [
+   "Completează: Firele electrice sunt din ___.",
+   "cupru",
+   [
+    "aur",
+    "mercur",
+    "fier"
+   ],
+   "Cuprul conduce bine curentul.",
+   "🔌"
+  ],
+  [
+   "Completează: Singurul metal lichid la temperatura camerei este ___.",
+   "mercurul",
+   [
+    "fierul",
+    "cuprul",
+    "aurul"
+   ],
+   "Mercurul era în termometrele vechi.",
+   "🌡️"
+  ],
+  [
+   "Completează: Fierul amestecat cu puțin cărbune devine ___.",
+   "oțel",
+   [
+    "aur",
+    "argint",
+    "aluminiu"
+   ],
+   "Oțelul e foarte rezistent.",
+   "🔩"
+  ],
+  [
+   "Completează: Fierul lăsat în ploaie ___.",
+   "ruginește",
+   [
+    "se topește",
+    "strălucește",
+    "se face aur"
+   ],
+   "Umezeala face rugina.",
+   "🌧️"
+  ],
+  [
+   "Completează: Dozele de suc sunt din ___.",
+   "aluminiu",
+   [
+    "aur",
+    "fier ruginit",
+    "mercur"
+   ],
+   "Aluminiul e ușor.",
+   "🥫"
+  ],
+  [
+   "Care pereche este corectă?",
+   "aluminiu – doze de suc",
+   [
+    "aur – șine de tren",
+    "mercur – poduri",
+    "cupru – bijuterii de nuntă"
+   ],
+   "Dozele sunt din aluminiu.",
+   "✅"
+  ],
+  [
+   "Care pereche este corectă?",
+   "cupru – fire electrice",
+   [
+    "aluminiu – rugină",
+    "aur – poduri",
+    "mercur – doze"
+   ],
+   "Cuprul e în firele electrice.",
+   "✅"
+  ],
+  [
+   "Care pereche este greșită?",
+   "aur – ruginește",
+   [
+    "fier – ruginește",
+    "cupru – conduce curent",
+    "aluminiu – ușor"
+   ],
+   "Aurul nu ruginește.",
+   "❌"
+  ],
+  [
+   "Care pereche este greșită?",
+   "mercur – poduri",
+   [
+    "fier – poduri",
+    "aluminiu – avioane",
+    "aur – bijuterii"
+   ],
+   "Podurile sunt din fier și oțel.",
+   "❌"
+  ],
+  [
+   "Mercurul este otrăvitor.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Nu atingem mercurul.",
+   "⚠️"
+  ],
+  [
+   "Oțelul este mai rezistent decât fierul.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Fierul cu cărbune devine oțel, mai rezistent.",
+   "🔩"
+  ],
+  [
+   "Metalele conduc slab căldura.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Metalele conduc bine căldura.",
+   "🔥"
+  ],
+  [
+   "Aluminiul e atras de magnet.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Magnetul atrage fierul, nu aluminiul.",
+   "🧲"
+  ],
+  [
+   "Cum ferim gardul de fier de rugină?",
+   "îl vopsim",
+   [
+    "îl udăm zilnic",
+    "îl lăsăm în ploaie",
+    "îl îngropăm"
+   ],
+   "Vopseaua oprește umezeala.",
+   "🎨"
+  ],
+  [
+   "Ce s-ar întâmpla cu o bicicletă lăsată afară toată iarna?",
+   "ar rugini",
+   [
+    "ar străluci mai tare",
+    "s-ar face din aur",
+    "s-ar topi"
+   ],
+   "Umezeala ruginește fierul.",
+   "🚲"
+  ],
+  [
+   "Ce înseamnă că metalele se pot „modela”?",
+   "le putem schimba forma",
+   [
+    "se topesc singure",
+    "sunt moi ca apa",
+    "nu se pot îndoi"
+   ],
+   "Pot fi bătute în foi sau trase în fire.",
+   "🔨"
+  ],
+  [
+   "Ce material ai alege pentru o tigaie care încălzește repede?",
+   "metal",
+   [
+    "lemn",
+    "plastic",
+    "hârtie"
+   ],
+   "Metalul conduce căldura.",
+   "🍳"
+  ],
+  [
+   "Ce material ai alege pentru mânerul unei linguri de supă fierbinte?",
+   "plastic sau lemn",
+   [
+    "cupru",
+    "fier",
+    "aluminiu"
+   ],
+   "Ele nu conduc bine căldura.",
+   "🥄"
+  ],
+  [
+   "De ce poate fi reciclată o doză de multe ori?",
+   "metalul se topește și se reface",
+   [
+    "doza se face hârtie",
+    "doza crește la loc",
+    "doza devine sticlă"
+   ],
+   "Metalul topit primește o formă nouă.",
+   "♻️"
+  ],
+  [
+   "Ce obiect din casă arată că metalul conduce electricitatea?",
+   "firul unei lămpi",
+   [
+    "mânerul de lemn",
+    "geamul",
+    "perdeaua"
+   ],
+   "Prin firul de cupru trece curentul.",
+   "💡"
+  ],
+  [
+   "Ce proprietate a metalului folosește radiatorul care încălzește camera?",
+   "conduce căldura",
+   [
+    "e transparent",
+    "e moale",
+    "nu conduce nimic"
+   ],
+   "Radiatorul de metal dă căldura mai departe.",
+   "♨️"
+  ],
+  [
+   "Ce metal folosește un bijutier ca să facă un lanț care nu ruginește?",
+   "aur",
+   [
+    "fier",
+    "mercur",
+    "oțel nevopsit"
+   ],
+   "Aurul nu ruginește.",
+   "💍"
+  ],
+  [
+   "Ce metal folosește constructorul de poduri?",
+   "oțel",
+   [
+    "aur",
+    "mercur",
+    "argint"
+   ],
+   "Oțelul e foarte rezistent.",
+   "🌉"
+  ],
+  [
+   "Ce metal folosește electricianul pentru fire?",
+   "cupru",
+   [
+    "mercur",
+    "aur",
+    "plumb"
+   ],
+   "Cuprul conduce curentul.",
+   "🔌"
+  ],
+  [
+   "Cum arată o monedă veche, murdară, după ce o lustruiești?",
+   "lucioasă",
+   [
+    "transparentă",
+    "moale",
+    "lichidă"
+   ],
+   "Metalul lustruit are luciu metalic.",
+   "🪙"
+  ],
+  [
+   "Ce înseamnă că un metal e „rezistent”?",
+   "nu se rupe ușor",
+   [
+    "se topește repede",
+    "se îndoaie singur",
+    "e transparent"
+   ],
+   "Metalele tari rezistă la greutăți mari.",
+   "💪"
+  ],
+  [
+   "De ce nu ne jucăm cu bilele lucioase dintr-un termometru spart?",
+   "sunt de mercur, otrăvitor",
+   [
+    "sunt bomboane de argint",
+    "sunt foarte reci",
+    "sunt magneți"
+   ],
+   "Mercurul e otrăvitor.",
+   "⚠️"
+  ],
+  [
+   "Ce se poate face dintr-o doză reciclată?",
+   "o bicicletă",
+   [
+    "o carte",
+    "o sticlă de geam",
+    "o pâine"
+   ],
+   "Metalul reciclat devine alte obiecte de metal.",
+   "🚲"
+  ],
+  [
+   "Ce obiect s-ar putea face dintr-o bară de fier topită?",
+   "o unealtă",
+   [
+    "o pâine caldă de la cuptor",
+    "o carte cu povești",
+    "o pernă moale"
+   ],
+   "Metalul topit se toarnă în forma dorită.",
+   "🔨"
+  ],
+  [
+   "Ce s-ar întâmpla cu o lingură de aur lăsată în grădină un an?",
+   "ar rămâne strălucitoare",
+   [
+    "ar rugini de tot și s-ar fărâmița",
+    "s-ar topi la soare",
+    "s-ar face de fier"
+   ],
+   "Aurul nu ruginește.",
+   "🥄"
+  ],
+  [
+   "Care metal se folosește la folia de aluminiu și la avioane?",
+   "aluminiul",
+   [
+    "aurul strălucitor",
+    "mercurul",
+    "fierul ruginit"
+   ],
+   "Aluminiul e ușor.",
+   "✈️"
+  ],
+  [
+   "Ce metal din lecție este roșiatic?",
+   "cuprul",
+   [
+    "aluminiul argintiu",
+    "mercurul",
+    "argintul"
+   ],
+   "Cuprul e un metal roșiatic.",
+   "🟤"
+  ],
+  [
+   "Ce faci cu o doză goală de suc după ce ai băut?",
+   "o pui la galben",
+   [
+    "o arunci în iarbă, lângă bancă",
+    "o pui la verde, cu sticla",
+    "o îngropi în grădină"
+   ],
+   "Doza de metal se reciclează la galben.",
+   "🥫"
+  ]
+ ],
+ "greu": [
+  [
+   "Andrei pune în ceai fierbinte o linguriță de metal și una de plastic. Care se încălzește repede la coadă?",
+   "cea de metal",
+   [
+    "cea de plastic",
+    "amândouă la fel",
+    "niciuna"
+   ],
+   "Metalul conduce bine căldura.",
+   "🥄"
+  ],
+  [
+   "Un cablu electric are învelișul rupt și se vede cuprul. De ce e periculos?",
+   "cuprul conduce curentul",
+   [
+    "cuprul e prea lucios",
+    "cuprul ruginește repede",
+    "cuprul e lichid"
+   ],
+   "Plasticul ne apăra de curent.",
+   "⚠️"
+  ],
+  [
+   "Cum ai separa niște cuie de fier de niște doze de aluminiu?",
+   "cu un magnet",
+   [
+    "cu apă",
+    "cu o pensulă",
+    "cu o riglă"
+   ],
+   "Magnetul atrage fierul, nu aluminiul.",
+   "🧲"
+  ],
+  [
+   "Care afirmație este adevărată?",
+   "mercurul e lichid la temperatura camerei",
+   [
+    "aurul ruginește în ploaie",
+    "aluminiul e atras de magnet",
+    "metalele sunt transparente"
+   ],
+   "Mercurul e singurul metal lichid.",
+   "✅"
+  ],
+  [
+   "Care afirmație este adevărată?",
+   "metalele pot fi topite și turnate în forme",
+   [
+    "metalele nu se pot topi niciodată, oricât",
+    "metalele ard ca lemnul",
+    "metalele se evaporă la soare"
+   ],
+   "La temperaturi mari, metalele se topesc.",
+   "✅"
+  ],
+  [
+   "Care afirmație este greșită?",
+   "plasticul conduce bine căldura",
+   [
+    "metalul conduce bine căldura",
+    "fierul ruginește",
+    "cuprul conduce curentul"
+   ],
+   "Plasticul conduce slab căldura.",
+   "❌"
+  ],
+  [
+   "Care afirmație este greșită?",
+   "toate metalele sunt atrase de magnet",
+   [
+    "fierul e atras de magnet",
+    "aluminiul nu e atras de magnet deloc",
+    "metalele se reciclează"
+   ],
+   "Doar unele metale, ca fierul, sunt atrase.",
+   "❌"
+  ],
+  [
+   "De ce un pod de oțel trebuie vopsit din nou după câțiva ani?",
+   "vopseaua veche se strică și apare rugina",
+   [
+    "oțelul se transformă încet în aur curat",
+    "podul se topește",
+    "vopseaua îl face greu"
+   ],
+   "Vopseaua apără de umezeală.",
+   "🌉"
+  ],
+  [
+   "De ce avioanele se fac mai ales din aluminiu, nu din fier?",
+   "aluminiul e mai ușor",
+   [
+    "aluminiul e mai greu",
+    "fierul e lichid",
+    "aluminiul ruginește"
+   ],
+   "Un avion ușor zboară mai ușor.",
+   "✈️"
+  ],
+  [
+   "De ce un inel de aur găsit după 100 de ani strălucește încă?",
+   "aurul nu ruginește",
+   [
+    "aurul se lustruiește singur",
+    "aurul crește",
+    "aurul e din plastic"
+   ],
+   "Aurul nu e atacat de umezeală.",
+   "💍"
+  ],
+  [
+   "De ce un cui uitat în grădină devine maro și se fărâmițează?",
+   "ruginește din cauza umezelii",
+   [
+    "se topește încet la soarele de vară",
+    "îl mănâncă râmele",
+    "se face cupru"
+   ],
+   "Umezeala ruginește fierul.",
+   "🔩"
+  ],
+  [
+   "Ce proprietate a metalelor folosim când facem sârmă?",
+   "se pot trage în fire",
+   [
+    "sunt transparente",
+    "sunt lichide",
+    "nu conduc nimic"
+   ],
+   "Metalele pot fi trase în fire lungi.",
+   "〰️"
+  ],
+  [
+   "Ce proprietate a metalelor folosim la folia de copt?",
+   "se pot bate în foi subțiri",
+   [
+    "sunt lichide",
+    "sunt transparente ca geamul ferestrei",
+    "nu se pot îndoi"
+   ],
+   "Aluminiul e bătut în foi.",
+   "🧻"
+  ],
+  [
+   "Ce proprietăți are cuprul, folosit în fire?",
+   "conduce curentul, se trage în fire",
+   [
+    "e transparent, e moale ca vata",
+    "nu conduce, e lichid",
+    "e rar, ca aurul"
+   ],
+   "Cuprul conduce bine și poate fi tras în fire.",
+   "🔌"
+  ],
+  [
+   "Care pereche metal – folosire e cea mai potrivită?",
+   "oțel – șine de tren",
+   [
+    "aur – șine de tren",
+    "aluminiu – ciocan greu",
+    "mercur – lingură"
+   ],
+   "Oțelul e foarte rezistent.",
+   "🚆"
+  ],
+  [
+   "Care pereche este greșită?",
+   "aluminiu – atras de magnet",
+   [
+    "fier – atras de magnet",
+    "cupru – fire electrice",
+    "aur – nu ruginește"
+   ],
+   "Aluminiul nu e atras de magnet.",
+   "❌"
+  ],
+  [
+   "Clasa a strâns 24 de doze luni și 36 marți. Câte doze au strâns?",
+   "60",
+   [
+    "50",
+    "12",
+    "70"
+   ],
+   "24 + 36 = 60.",
+   "🥫"
+  ],
+  [
+   "La colectare, dozele se pun câte 5 într-o pungă. Câte pungi umplu 20 de doze?",
+   "4",
+   [
+    "5",
+    "15",
+    "100"
+   ],
+   "20 : 5 = 4 pungi.",
+   "♻️"
+  ],
+  [
+   "Un pod are 8 stâlpi de oțel pe fiecare parte. Câți stâlpi are pe ambele părți?",
+   "16",
+   [
+    "8",
+    "10",
+    "64"
+   ],
+   "8 + 8 = 16.",
+   "🌉"
+  ],
+  [
+   "O sârmă de 100 cm e tăiată în 4 bucăți egale. Cât are o bucată?",
+   "25 cm",
+   [
+    "20 cm",
+    "40 cm",
+    "96 cm"
+   ],
+   "100 : 4 = 25 cm.",
+   "〰️"
+  ],
+  [
+   "Ce material ai alege pentru o cutie care nu trebuie să ruginească niciodată și să fie prețioasă?",
+   "aur",
+   [
+    "fier nevopsit",
+    "oțel ruginit",
+    "hârtie"
+   ],
+   "Aurul nu ruginește.",
+   "🎁"
+  ],
+  [
+   "Ce s-ar întâmpla dacă oalele ar avea mânere de metal subțire?",
+   "ne-am arde la mâini",
+   [
+    "oala ar fierbe mai încet",
+    "oala ar fi mai ușoară",
+    "mânerul s-ar topi"
+   ],
+   "Metalul conduce căldura până la mână.",
+   "🔥"
+  ],
+  [
+   "Ce s-ar întâmpla dacă firele electrice ar fi din plastic, fără metal?",
+   "curentul n-ar trece",
+   [
+    "curentul ar trece mai bine",
+    "firele ar străluci",
+    "firele ar rugini"
+   ],
+   "Plasticul nu conduce curentul.",
+   "🔌"
+  ],
+  [
+   "De ce mercurul nu se mai folosește în termometrele noi?",
+   "e otrăvitor",
+   [
+    "e prea greu",
+    "e prea scump",
+    "nu e lichid"
+   ],
+   "Mercurul e periculos pentru sănătate.",
+   "🌡️"
+  ],
+  [
+   "Ce faci dacă un coleg vrea să atingă mercurul dintr-un termometru spart?",
+   "îl oprești și chemi un adult",
+   [
+    "îl ajuți să-l strângă",
+    "îl pui într-un pahar cu apă",
+    "îl arunci la gunoi"
+   ],
+   "Mercurul e otrăvitor.",
+   "⚠️"
+  ],
+  [
+   "Care este legătura dintre umezeală și rugină?",
+   "umezeala face fierul să ruginească",
+   [
+    "umezeala transformă fierul în aur",
+    "rugina face ploaie",
+    "nu au nicio legătură"
+   ],
+   "Fierul ruginește la umezeală.",
+   "🔗"
+  ],
+  [
+   "Ce obiect lăsat afară se va strica primul: un inel de aur sau un cui de fier?",
+   "cuiul de fier",
+   [
+    "inelul de aur",
+    "amândouă deodată",
+    "niciunul"
+   ],
+   "Fierul ruginește, aurul nu.",
+   "🔩"
+  ],
+  [
+   "Ce două metale din lecție sunt rare și strălucitoare?",
+   "aurul și argintul",
+   [
+    "fierul și oțelul",
+    "cuprul și aluminiul",
+    "mercurul și fierul"
+   ],
+   "Din ele se fac bijuterii.",
+   "💍"
+  ],
+  [
+   "Ce două metale din lecție sunt cele mai folosite la construcții?",
+   "fierul și oțelul",
+   [
+    "aurul și argintul",
+    "mercurul și aurul",
+    "argintul și cuprul"
+   ],
+   "Sunt tari și rezistente.",
+   "🏗️"
+  ],
+  [
+   "Care este intrusul: fier, cupru, aluminiu, lemn?",
+   "lemnul",
+   [
+    "fierul",
+    "cuprul",
+    "aluminiul"
+   ],
+   "Lemnul nu e metal.",
+   "❌"
+  ],
+  [
+   "Care este intrusul: luciu, conduce căldura, conduce curentul, transparent?",
+   "transparent",
+   [
+    "luciu",
+    "conduce căldura",
+    "conduce curentul"
+   ],
+   "Metalele nu sunt transparente.",
+   "❌"
+  ],
+  [
+   "Care este intrusul: aur, argint, mercur, sticlă?",
+   "sticla",
+   [
+    "aurul",
+    "argintul",
+    "mercurul"
+   ],
+   "Sticla nu este metal.",
+   "❌"
+  ],
+  [
+   "Ce pas lipsește din reciclarea dozei: colectare, ___, turnare în formă nouă?",
+   "topire",
+   [
+    "vopsire",
+    "înghețare",
+    "ardere ca lemnul"
+   ],
+   "Metalul e topit, apoi turnat.",
+   "♻️"
+  ],
+  [
+   "Ce înseamnă că metalul topit „ia forma dorită”?",
+   "se întărește în forma vasului",
+   [
+    "rămâne lichid pentru totdeauna, chiar rece",
+    "devine gaz",
+    "se face transparent"
+   ],
+   "Când se răcește, se întărește în formă.",
+   "🏭"
+  ],
+  [
+   "De ce iarna metalul pare mai rece decât lemnul, la aceeași temperatură?",
+   "metalul ia repede căldura mâinii",
+   [
+    "metalul e mereu mai rece decât orice altceva",
+    "lemnul e încălzit",
+    "metalul are gheață"
+   ],
+   "Metalul conduce bine căldura.",
+   "🥶"
+  ],
+  [
+   "Ce greșeală face Ion: „Pun doza de aluminiu la containerul verde”?",
+   "doza merge la galben",
+   [
+    "doza merge la albastru",
+    "doza merge în râu",
+    "nu a greșit"
+   ],
+   "Metalul merge la galben.",
+   "🟡"
+  ],
+  [
+   "Ce două proprietăți ale metalelor fac posibil un cablu electric?",
+   "conduc curentul, se trag în fire",
+   [
+    "sunt lucioase, sunt rare",
+    "ruginesc, sunt grele",
+    "sunt lichide, sunt moi"
+   ],
+   "Cuprul conduce și se poate trage în fire.",
+   "🔌"
+  ],
+  [
+   "Ce obiect ar fi cel mai potrivit să fie din oțel?",
+   "o macara",
+   [
+    "un inel",
+    "un termometru",
+    "o doză de suc"
+   ],
+   "Oțelul e foarte rezistent.",
+   "🏗️"
+  ],
+  [
+   "Ce obiect ar fi cel mai potrivit să fie din aluminiu?",
+   "o scară ușoară",
+   [
+    "un inel de nuntă",
+    "un fir de lumină",
+    "o monedă de colecție"
+   ],
+   "Aluminiul e ușor.",
+   "🪜"
+  ],
+  [
+   "Ce obiect ar fi cel mai potrivit să fie din argint?",
+   "o lingură de colecție",
+   [
+    "o șină de tren foarte lungă",
+    "un pod",
+    "un cablu"
+   ],
+   "Argintul e rar și strălucitor.",
+   "🥄"
+  ],
+  [
+   "Un fierar încălzește o bară de fier până devine roșie. Ce poate face cu ea?",
+   "o poate modela ușor",
+   [
+    "o poate bea",
+    "o face transparentă",
+    "o face aur"
+   ],
+   "Metalul încălzit se modelează mai ușor.",
+   "🔨"
+  ],
+  [
+   "De ce nu bem apă dintr-o cană de metal ruginită?",
+   "rugina strică metalul și apa",
+   [
+    "rugina face apa mai dulce și mai bună",
+    "rugina o face rece",
+    "rugina e de aur"
+   ],
+   "Rugina e semn că metalul s-a stricat.",
+   "⚠️"
+  ],
+  [
+   "O doză cântărește 15 g. Câte grame au 10 doze?",
+   "150",
+   [
+    "25",
+    "100",
+    "1500"
+   ],
+   "10 × 15 = 150 g.",
+   "🥫"
+  ],
+  [
+   "Care metal din lecție e cel mai potrivit pentru o monedă de colecție?",
+   "argintul",
+   [
+    "mercurul",
+    "fierul ruginit",
+    "aluminiul dozei"
+   ],
+   "Argintul e rar și strălucitor.",
+   "🪙"
+  ],
+  [
+   "De ce metalul reciclat e bun pentru natură?",
+   "se scot mai puține metale din roci",
+   [
+    "se taie mult mai mulți copaci din păduri",
+    "crește poluarea",
+    "se fac mai multe gunoaie"
+   ],
+   "Refolosim metalul, nu scoatem altul nou.",
+   "♻️"
+  ],
+  [
+   "Ce proprietate are o tigaie de aluminiu, pe care NU o are una de lut?",
+   "conduce bine căldura",
+   [
+    "e transparentă",
+    "e lichidă",
+    "se rupe ușor"
+   ],
+   "Metalul conduce bine căldura.",
+   "🍳"
+  ],
+  [
+   "Ce ar arăta că un obiect necunoscut e din metal?",
+   "luciu și conducerea căldurii",
+   [
+    "culoarea verde, ca a frunzelor",
+    "mirosul de flori",
+    "faptul că plutește"
+   ],
+   "Luciul și căldura sunt semne ale metalelor.",
+   "🔍"
+  ],
+  [
+   "Dintr-o doză s-a făcut o bicicletă, nu o carte. De ce?",
+   "doza e metal, cartea e hârtie",
+   [
+    "doza e de hârtie",
+    "bicicleta e din lemn",
+    "cartea e din aluminiu de doză"
+   ],
+   "Metalul reciclat devine obiecte din metal.",
+   "🚲"
+  ],
+  [
+   "Ce efect are vopseaua asupra unui gard de fier?",
+   "oprește umezeala să ajungă la fier",
+   [
+    "îl face să ruginească repede",
+    "îl face transparent",
+    "îl topește"
+   ],
+   "Fierul protejat nu ruginește.",
+   "🎨"
+  ],
+  [
+   "Ion are o bucată de metal necunoscută. Magnetul nu o atrage, iar ea e ușoară. Ce metal poate fi?",
+   "aluminiu",
+   [
+    "fier",
+    "oțel",
+    "un cui de fier"
+   ],
+   "Aluminiul e ușor și nu e atras de magnet.",
+   "🔍"
+  ],
+  [
+   "Un tâmplar și un electrician lucrează în aceeași casă. Cine folosește cuprul?",
+   "electricianul",
+   [
+    "tâmplarul, la mobilă",
+    "amândoi la fel, la ferestre",
+    "niciunul dintre ei"
+   ],
+   "Cuprul e în firele electrice.",
+   "🔌"
+  ],
+  [
+   "De ce mânerul fierului de călcat e din plastic?",
+   "ca să nu ne ardem",
+   [
+    "ca să încălzească mai tare hainele",
+    "ca să conducă curentul",
+    "ca să strălucească"
+   ],
+   "Plasticul nu conduce bine căldura.",
+   "👕"
+  ],
+  [
+   "Care e ordinea la fabrica de metal: topire, ___, răcire?",
+   "turnare în formă",
+   [
+    "vopsire cu pensula",
+    "ruginire în ploaie",
+    "tăiere cu foarfeca"
+   ],
+   "Metalul topit se toarnă, apoi se răcește.",
+   "🏭"
+  ],
+  [
+   "Mama a lăsat o tigaie de fier udă peste noapte. Ce poate apărea dimineața?",
+   "rugină",
+   [
+    "aur strălucitor pe fund",
+    "luciu nou și frumos",
+    "mercur lichid"
+   ],
+   "Fierul ruginește la umezeală.",
+   "🍳"
+  ],
+  [
+   "O sârmă de cupru de 60 cm se taie în 3 bucăți egale. Cât are o bucată?",
+   "20 cm",
+   [
+    "30 cm",
+    "57 cm",
+    "180 cm"
+   ],
+   "60 : 3 = 20 cm.",
+   "〰️"
+  ]
+ ]
+}

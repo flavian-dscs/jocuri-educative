@@ -1,0 +1,1788 @@
+{
+ "id": "2-limba-moderna-felicitarea",
+ "titlu": "Felicitarea: La mulți ani! Crăciun fericit!",
+ "clasa": 2,
+ "materie": "limba-moderna",
+ "usor": [
+  [
+   "Ce înseamnă „Happy Birthday!”?",
+   "La mulți ani!",
+   [
+    "Crăciun fericit!",
+    "Paște fericit!",
+    "Bună dimineața!"
+   ],
+   "Happy Birthday = la mulți ani, de ziua de naștere.",
+   "🎂"
+  ],
+  [
+   "Ce înseamnă „Merry Christmas!”?",
+   "Crăciun fericit!",
+   [
+    "Paște fericit!",
+    "La mulți ani!",
+    "Noapte bună, dragă!"
+   ],
+   "Merry Christmas = Crăciun fericit.",
+   "🎄"
+  ],
+  [
+   "Ce înseamnă „Happy Easter!”?",
+   "Paște fericit!",
+   [
+    "Crăciun fericit!",
+    "Anul Nou fericit!",
+    "Zi frumoasă!"
+   ],
+   "Easter = Paște.",
+   "🥚"
+  ],
+  [
+   "Ce înseamnă „Happy New Year!”?",
+   "La mulți ani, de Anul Nou!",
+   [
+    "Crăciun fericit, bunico!",
+    "Paște fericit, mamă!",
+    "Bun venit în clasă!"
+   ],
+   "New Year = Anul Nou.",
+   "🎆"
+  ],
+  [
+   "Pe felicitare e un brad împodobit. Ce urare scrii?",
+   "Merry Christmas!",
+   [
+    "Happy Easter!",
+    "Happy Birthday!",
+    "Happy New Year!"
+   ],
+   "Bradul = Crăciun.",
+   "🎄"
+  ],
+  [
+   "Pe felicitare e un tort cu lumânări. Ce urare scrii?",
+   "Happy Birthday!",
+   [
+    "Merry Christmas!",
+    "Happy Easter!",
+    "Happy New Year!"
+   ],
+   "Tortul cu lumânări = ziua de naștere.",
+   "🎂"
+  ],
+  [
+   "Pe felicitare sunt ouă roșii. Ce urare scrii?",
+   "Happy Easter!",
+   [
+    "Merry Christmas!",
+    "Happy Birthday!",
+    "Happy New Year!"
+   ],
+   "Ouăle roșii = Paște.",
+   "🥚"
+  ],
+  [
+   "Pe felicitare sunt artificii. Ce urare scrii?",
+   "Happy New Year!",
+   [
+    "Happy Easter!",
+    "Merry Christmas!",
+    "Happy Birthday!"
+   ],
+   "Artificiile = Anul Nou.",
+   "🎆"
+  ],
+  [
+   "E ziua Anei. Ce îi urezi?",
+   "Happy Birthday!",
+   [
+    "Happy Easter!",
+    "Merry Christmas!",
+    "Good night, Ana!"
+   ],
+   "Ziua de naștere: Happy Birthday!",
+   "🎂"
+  ],
+  [
+   "E Crăciunul. Ce urezi?",
+   "Merry Christmas!",
+   [
+    "Happy Birthday!",
+    "Happy Easter!",
+    "Good morning, all!"
+   ],
+   "Crăciun: Merry Christmas!",
+   "🎄"
+  ],
+  [
+   "E Paștele. Ce urezi?",
+   "Happy Easter!",
+   [
+    "Merry Christmas!",
+    "Happy Birthday!",
+    "Good night!"
+   ],
+   "Paște: Happy Easter!",
+   "🐣"
+  ],
+  [
+   "E noaptea de Anul Nou. Ce urezi?",
+   "Happy New Year!",
+   [
+    "Happy Easter!",
+    "Merry Christmas!",
+    "Happy Birthday!"
+   ],
+   "Anul Nou: Happy New Year!",
+   "🎆"
+  ],
+  [
+   "Ce înseamnă „Dear Ana”?",
+   "Dragă Ana",
+   [
+    "Cu drag, Ana",
+    "La revedere, Ana",
+    "Salut, Ana"
+   ],
+   "Dear = dragă.",
+   "💌"
+  ],
+  [
+   "Ce înseamnă „Love, Tom”?",
+   "Cu drag, Tom",
+   [
+    "Dragă Tom",
+    "La mulți ani, Tom",
+    "Salut, Tom"
+   ],
+   "Love = cu drag.",
+   "💌"
+  ],
+  [
+   "Ce înseamnă „Dear”?",
+   "dragă",
+   [
+    "cu drag",
+    "salut",
+    "urare"
+   ],
+   "Dear Ana = dragă Ana.",
+   "💌"
+  ],
+  [
+   "Ce înseamnă „Love” la finalul felicitării?",
+   "cu drag",
+   [
+    "dragă",
+    "la mulți ani",
+    "salut"
+   ],
+   "Love, Tom = cu drag, Tom.",
+   "❤️"
+  ],
+  [
+   "Cu ce începe felicitarea?",
+   "Dear Ana,",
+   [
+    "Love, Tom",
+    "Happy Easter!",
+    "The end"
+   ],
+   "Sus scriem: Dear + nume.",
+   "💌"
+  ],
+  [
+   "Cu ce se termină felicitarea?",
+   "Love, Tom",
+   [
+    "Dear Tom,",
+    "Hello, Tom!",
+    "Happy Birthday!"
+   ],
+   "Jos: Love + numele nostru.",
+   "💌"
+  ],
+  [
+   "Ce scriem la mijlocul felicitării?",
+   "urarea",
+   [
+    "numele nostru",
+    "data de azi",
+    "adresa casei"
+   ],
+   "Sus Dear, la mijloc urarea, jos Love.",
+   "💌"
+  ],
+  [
+   "Ce înseamnă „granny”?",
+   "bunica",
+   [
+    "mama",
+    "sora",
+    "mătușa"
+   ],
+   "Granny = bunica.",
+   "👵"
+  ],
+  [
+   "Ce înseamnă „mum”?",
+   "mama",
+   [
+    "bunica",
+    "tata",
+    "sora"
+   ],
+   "Mum = mama.",
+   "👩"
+  ],
+  [
+   "Ce înseamnă „dad”?",
+   "tata",
+   [
+    "mama",
+    "bunicul",
+    "fratele"
+   ],
+   "Dad = tata.",
+   "👨"
+  ],
+  [
+   "Cum spui „Dragă mamă”?",
+   "Dear Mum",
+   [
+    "Love, Mum",
+    "Hello, Mum",
+    "Happy Mum"
+   ],
+   "Dragă = dear.",
+   "👩"
+  ],
+  [
+   "Cum spui „Dragă bunico”?",
+   "Dear Granny",
+   [
+    "Love, Granny",
+    "Happy Granny",
+    "Granny Dear"
+   ],
+   "Bunica = granny.",
+   "👵"
+  ],
+  [
+   "„Happy Birthday!” se spune de ziua de naștere.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Birthday = zi de naștere.",
+   "🎂"
+  ],
+  [
+   "„Merry Christmas!” se spune de Paște.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Se spune de Crăciun.",
+   "🎄"
+  ],
+  [
+   "„Happy Easter!” se spune de Paște.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Easter = Paște.",
+   "🐣"
+  ],
+  [
+   "„Dear” se scrie la sfârșitul felicitării.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Dear se scrie la început.",
+   "💌"
+  ],
+  [
+   "„Love, Ana” se scrie la sfârșit.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Ne semnăm la final cu Love.",
+   "💌"
+  ],
+  [
+   "Ce înseamnă „birthday”?",
+   "zi de naștere",
+   [
+    "Crăciun",
+    "Anul Nou",
+    "Paște"
+   ],
+   "Birthday = zi de naștere.",
+   "🎂"
+  ],
+  [
+   "Ce înseamnă „Christmas”?",
+   "Crăciun",
+   [
+    "Paște",
+    "Anul Nou",
+    "aniversare"
+   ],
+   "Christmas = Crăciun.",
+   "🎄"
+  ],
+  [
+   "Ce înseamnă „Easter”?",
+   "Paște",
+   [
+    "Crăciun",
+    "iarnă",
+    "primăvară"
+   ],
+   "Easter = Paște.",
+   "🥚"
+  ],
+  [
+   "Ce înseamnă „New Year”?",
+   "Anul Nou",
+   [
+    "Crăciun",
+    "anul trecut",
+    "vacanța de vară"
+   ],
+   "New Year = Anul Nou.",
+   "🎆"
+  ],
+  [
+   "Cum spui „Crăciun fericit!”?",
+   "Merry Christmas!",
+   [
+    "Happy Easter!",
+    "Happy Birthday!",
+    "Merry Easter!"
+   ],
+   "Crăciun = Christmas.",
+   "🎄"
+  ],
+  [
+   "Cum spui „Paște fericit!”?",
+   "Happy Easter!",
+   [
+    "Merry Christmas!",
+    "Happy New Year!",
+    "Happy Birthday!"
+   ],
+   "Paște = Easter.",
+   "🐣"
+  ],
+  [
+   "Cum spui „La mulți ani!” de ziua cuiva?",
+   "Happy Birthday!",
+   [
+    "Happy New Year!",
+    "Merry Christmas!",
+    "Happy Easter!"
+   ],
+   "Birthday = zi de naștere.",
+   "🎂"
+  ],
+  [
+   "Cum spui „La mulți ani!” de Anul Nou?",
+   "Happy New Year!",
+   [
+    "Happy Birthday!",
+    "Merry Christmas!",
+    "Happy Easter!"
+   ],
+   "New Year = Anul Nou.",
+   "🎆"
+  ],
+  [
+   "Ce înseamnă „card”?",
+   "felicitare",
+   [
+    "scrisoare",
+    "carte",
+    "cadou"
+   ],
+   "Card = felicitare, carte poștală.",
+   "💌"
+  ],
+  [
+   "Ce înseamnă „Have a great day!”?",
+   "O zi minunată!",
+   [
+    "Noapte bună!",
+    "Pe mâine, prietene!",
+    "Bună dimineața!"
+   ],
+   "Great day = zi minunată.",
+   "☀️"
+  ],
+  [
+   "Ce simbol pui pe o felicitare de Crăciun?",
+   "un brad împodobit",
+   [
+    "un ou roșu",
+    "un tort cu lumânări",
+    "un iepuraș alb"
+   ],
+   "Bradul = Crăciun.",
+   "🎄"
+  ],
+  [
+   "Ce simbol pui pe o felicitare de Paște?",
+   "ouă colorate",
+   [
+    "un brad împodobit",
+    "un tort cu lumânări",
+    "un om de zăpadă"
+   ],
+   "Paștele: ouă colorate.",
+   "🐰"
+  ],
+  [
+   "Ce simbol pui pe o felicitare de ziua cuiva?",
+   "un tort",
+   [
+    "un brad împodobit",
+    "ouă roșii",
+    "un om de zăpadă"
+   ],
+   "Ziua de naștere: tort.",
+   "🎂"
+  ],
+  [
+   "Ce înseamnă „Merry”?",
+   "fericit, vesel",
+   [
+    "trist",
+    "bogat",
+    "frumos"
+   ],
+   "Merry Christmas = Crăciun fericit.",
+   "😊"
+  ],
+  [
+   "Ce înseamnă „Happy”?",
+   "fericit",
+   [
+    "trist",
+    "obosit",
+    "supărat"
+   ],
+   "Happy = fericit.",
+   "😊"
+  ],
+  [
+   "În ce lună e Crăciunul?",
+   "decembrie",
+   [
+    "aprilie",
+    "iunie",
+    "septembrie"
+   ],
+   "Crăciunul e pe 25 decembrie.",
+   "🎄"
+  ],
+  [
+   "Când spunem „Happy New Year!”?",
+   "la trecerea dintre ani",
+   [
+    "de ziua mamei",
+    "de Paște",
+    "la începutul școlii"
+   ],
+   "În noaptea de Anul Nou.",
+   "🎆"
+  ],
+  [
+   "Ce cuvânt lipsește? „Happy ___!” (zi de naștere)",
+   "Birthday",
+   [
+    "Christmas",
+    "Easter",
+    "Year"
+   ],
+   "Happy Birthday!",
+   "🎂"
+  ],
+  [
+   "Ce cuvânt lipsește? „Merry ___!”",
+   "Christmas",
+   [
+    "Birthday",
+    "Easter",
+    "New Year"
+   ],
+   "Merry Christmas!",
+   "🎄"
+  ],
+  [
+   "Ce cuvânt lipsește? „Happy ___!” (Paște)",
+   "Easter",
+   [
+    "Christmas",
+    "Birthday",
+    "Day"
+   ],
+   "Happy Easter!",
+   "🐣"
+  ],
+  [
+   "Ce cuvânt lipsește? „___ Ana,” (dragă)",
+   "Dear",
+   [
+    "Love",
+    "Happy",
+    "Hello"
+   ],
+   "Dear Ana.",
+   "💌"
+  ],
+  [
+   "Ce cuvânt lipsește? „___, Tom” (cu drag)",
+   "Love",
+   [
+    "Dear",
+    "Happy",
+    "Merry"
+   ],
+   "Love, Tom.",
+   "💌"
+  ],
+  [
+   "Cum se spune „bunica” în felicitare?",
+   "Granny",
+   [
+    "Mummy",
+    "Sister",
+    "Grandpa"
+   ],
+   "Granny = bunica.",
+   "👵"
+  ],
+  [
+   "Câte părți are o felicitare?",
+   "3",
+   [
+    "2",
+    "4",
+    "5"
+   ],
+   "Dear…, urarea, Love…",
+   "💌"
+  ],
+  [
+   "Ce urăm de 1 Iunie, Ziua Copiilor?",
+   "Happy Children's Day!",
+   [
+    "Happy Easter!",
+    "Merry Christmas!",
+    "Happy New Year!"
+   ],
+   "Children's Day = Ziua Copiilor.",
+   "🎈"
+  ],
+  [
+   "Ce înseamnă „Happy Children's Day!”?",
+   "La mulți ani, copii!",
+   [
+    "Crăciun fericit, copii!",
+    "Paște fericit, copii!",
+    "Bun venit, copii!"
+   ],
+   "Children = copii; day = zi.",
+   "🎈"
+  ]
+ ],
+ "normal": [
+  [
+   "O felicitare corectă are, în ordine:",
+   "Dear Ana, – Happy Birthday! – Love, Tom",
+   [
+    "Love, Tom – Happy Birthday! – Dear Ana,",
+    "Happy Birthday! – Dear Ana, – Love, Tom",
+    "Dear Ana, – Love, Tom – Happy Birthday!"
+   ],
+   "Dear sus, urarea la mijloc, Love jos.",
+   "💌"
+  ],
+  [
+   "Scrii mamei de ziua ei. Cum începi?",
+   "Dear Mum,",
+   [
+    "Love, Mum",
+    "Happy Mum,",
+    "Merry Mum,"
+   ],
+   "Începem cu Dear + Mum.",
+   "👩"
+  ],
+  [
+   "Scrii bunicii de Crăciun. Ce urare scrii?",
+   "Merry Christmas!",
+   [
+    "Happy Birthday!",
+    "Happy Easter!",
+    "Have a good night!"
+   ],
+   "Crăciun: Merry Christmas!",
+   "🎄"
+  ],
+  [
+   "Ești Tom și scrii bunicii. Cum te semnezi?",
+   "Love, Tom",
+   [
+    "Dear Tom,",
+    "Tom, Granny",
+    "Happy Tom"
+   ],
+   "Jos: Love + numele tău.",
+   "✍️"
+  ],
+  [
+   "Ești Ana și scrii tatălui. Cum te semnezi?",
+   "Love, Ana",
+   [
+    "Dear Ana,",
+    "Love, Dad",
+    "Happy Ana"
+   ],
+   "Te semnezi cu numele tău.",
+   "✍️"
+  ],
+  [
+   "Ce înseamnă „Dear Granny, Merry Christmas and a Happy New Year! Love, Tom.”?",
+   "Dragă bunico, Crăciun fericit și La mulți ani! Cu drag, Tom.",
+   [
+    "Dragă Tom, Crăciun fericit și La mulți ani! Cu drag, bunica.",
+    "Dragă bunico, Paște fericit și La mulți ani! Cu drag, Tom.",
+    "Dragă mamă, Crăciun fericit și La mulți ani! Cu drag, Tom."
+   ],
+   "Granny = bunica; Love = cu drag.",
+   "🎄"
+  ],
+  [
+   "Ce înseamnă „Dear Mum, Happy Birthday! Love, Ana.”?",
+   "Dragă mamă, la mulți ani! Cu drag, Ana.",
+   [
+    "Dragă Ana, la mulți ani! Cu drag, mama.",
+    "Dragă mamă, Crăciun fericit! Cu drag, Ana.",
+    "Dragă bunico, la mulți ani! Cu drag, Ana."
+   ],
+   "Mum = mama.",
+   "🎂"
+  ],
+  [
+   "Cine trimite felicitarea „Dear Dan, Happy Birthday! Love, Ioana.”?",
+   "Ioana",
+   [
+    "Dan",
+    "mama",
+    "bunica"
+   ],
+   "Cine trimite se semnează cu Love.",
+   "💌"
+  ],
+  [
+   "Cine primește felicitarea „Dear Dan, Happy Birthday! Love, Ioana.”?",
+   "Dan",
+   [
+    "Ioana",
+    "mama",
+    "Tom"
+   ],
+   "Cine primește e după Dear.",
+   "💌"
+  ],
+  [
+   "Pentru ce sărbătoare e „Dear Granny, Happy Easter! Love, Mihai.”?",
+   "Paște",
+   [
+    "Crăciun",
+    "ziua bunicii",
+    "Anul Nou"
+   ],
+   "Easter = Paște.",
+   "🐣"
+  ],
+  [
+   "Pentru ce sărbătoare e „Dear Ana, Merry Christmas! Love, Tom.”?",
+   "Crăciun",
+   [
+    "Paște",
+    "ziua Anei",
+    "Anul Nou"
+   ],
+   "Christmas = Crăciun.",
+   "🎄"
+  ],
+  [
+   "Ce urare se potrivește cu „Have a great day!”?",
+   "Happy Birthday!",
+   [
+    "Good night, Tom!",
+    "Goodbye, friend!",
+    "Sit down, please!"
+   ],
+   "De ziua cuiva urăm și o zi minunată.",
+   "🎂"
+  ],
+  [
+   "Ce urare lipsește? „Dear Sara, ___ Have a great day! Love, Matei.”",
+   "Happy Birthday!",
+   [
+    "Dear Sara!",
+    "Love, Matei!",
+    "Good night, Sara!"
+   ],
+   "La mijloc: urarea.",
+   "🎂"
+  ],
+  [
+   "Ce lipsește? „___ Bianca, Happy Easter! Love, Luca.”",
+   "Dear",
+   [
+    "Love",
+    "Happy",
+    "Merry"
+   ],
+   "Felicitarea începe cu Dear.",
+   "💌"
+  ],
+  [
+   "Ce lipsește? „Dear Vlad, Merry Christmas! ___, Irina.”",
+   "Love",
+   [
+    "Dear",
+    "Happy",
+    "Merry"
+   ],
+   "Felicitarea se termină cu Love.",
+   "💌"
+  ],
+  [
+   "Ce lipsește? „Dear Granny, Merry Christmas and a Happy ___ Year!”",
+   "New",
+   [
+    "Old",
+    "Easter",
+    "Merry"
+   ],
+   "Happy New Year!",
+   "🎆"
+  ],
+  [
+   "Care urare NU e pentru Crăciun?",
+   "Happy Easter!",
+   [
+    "Merry Christmas!",
+    "Happy holidays!",
+    "Merry Christmas, Granny!"
+   ],
+   "Happy Easter e pentru Paște.",
+   "🐣"
+  ],
+  [
+   "Care urare NU e pentru ziua de naștere?",
+   "Merry Christmas!",
+   [
+    "Happy Birthday!",
+    "Have a great day!",
+    "Happy Birthday, Ana!"
+   ],
+   "Merry Christmas e pentru Crăciun.",
+   "🎄"
+  ],
+  [
+   "Ce scrii pe o felicitare de 1 Iunie pentru un coleg?",
+   "Happy Children's Day!",
+   [
+    "Merry Christmas, friend!",
+    "Happy Easter, friend!",
+    "Happy New Year, friend!"
+   ],
+   "1 Iunie = Ziua Copiilor.",
+   "🎈"
+  ],
+  [
+   "„Dear” și „Love” au același sens.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Dear = dragă (la început); Love = cu drag (la final).",
+   "💌"
+  ],
+  [
+   "„Happy New Year!” se urează în noaptea dintre ani.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Atunci începe Anul Nou.",
+   "🎆"
+  ],
+  [
+   "Pe o felicitare de Paște desenăm un brad împodobit.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Bradul e pentru Crăciun; la Paște desenăm ouă.",
+   "🥚"
+  ],
+  [
+   "Pe o felicitare de ziua cuiva putem scrie „Have a great day!”.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "O zi minunată!",
+   "🎂"
+  ],
+  [
+   "Ce înseamnă „great”?",
+   "minunat",
+   [
+    "trist",
+    "scurt",
+    "mic"
+   ],
+   "Great day = zi minunată.",
+   "🌟"
+  ],
+  [
+   "Ce înseamnă „day”?",
+   "zi",
+   [
+    "noapte",
+    "an",
+    "lună"
+   ],
+   "Day = zi.",
+   "☀️"
+  ],
+  [
+   "Ce înseamnă „year”?",
+   "an",
+   [
+    "zi",
+    "lună",
+    "săptămână"
+   ],
+   "Year = an.",
+   "📅"
+  ],
+  [
+   "Ce înseamnă „friend”?",
+   "prieten",
+   [
+    "frate",
+    "vecin",
+    "profesor"
+   ],
+   "Dear friend = dragă prietene.",
+   "🤝"
+  ],
+  [
+   "Cum scrii „Dragă prietene”?",
+   "Dear friend,",
+   [
+    "Love, friend",
+    "Happy friend,",
+    "Friend dear,"
+   ],
+   "Dear + friend.",
+   "🤝"
+  ],
+  [
+   "Cum scrii „Cu drag, Maria”?",
+   "Love, Maria",
+   [
+    "Dear, Maria",
+    "Maria, love",
+    "Happy, Maria"
+   ],
+   "Love + numele.",
+   "✍️"
+  ],
+  [
+   "Cum scrii „Dragă tată”?",
+   "Dear Dad,",
+   [
+    "Love, Dad",
+    "Dad Dear,",
+    "Happy Dad,"
+   ],
+   "Dear + Dad.",
+   "👨"
+  ],
+  [
+   "De Crăciun îi scrii bunicului. Cum începi?",
+   "Dear Grandpa,",
+   [
+    "Love, Grandpa",
+    "Dear Granny,",
+    "Merry Grandpa,"
+   ],
+   "Grandpa = bunicul.",
+   "👴"
+  ],
+  [
+   "Ce înseamnă „Grandpa”?",
+   "bunicul",
+   [
+    "bunica",
+    "tata",
+    "unchiul"
+   ],
+   "Grandpa = bunicul.",
+   "👴"
+  ],
+  [
+   "Ana face o felicitare cu un tort și lumânări. Pentru ce zi e?",
+   "ziua de naștere",
+   [
+    "Crăciunul",
+    "Paștele",
+    "Anul Nou"
+   ],
+   "Tortul cu lumânări = birthday.",
+   "🎂"
+  ],
+  [
+   "Tom face o felicitare cu un iepuraș și ouă colorate. Pentru ce zi e?",
+   "Paștele",
+   [
+    "Crăciunul",
+    "ziua de naștere",
+    "Anul Nou"
+   ],
+   "Iepurașul și ouăle = Easter.",
+   "🐰"
+  ],
+  [
+   "Dan face o felicitare cu un om de zăpadă și un brad. Pentru ce zi e?",
+   "Crăciunul",
+   [
+    "Paștele",
+    "ziua de naștere",
+    "1 Iunie"
+   ],
+   "Bradul = Christmas.",
+   "⛄"
+  ],
+  [
+   "Ioana face o felicitare cu baloane și copii veseli pe 1 iunie. Ce scrie?",
+   "Happy Children's Day!",
+   [
+    "Merry Christmas, Mum!",
+    "Happy Easter, Granny!",
+    "Happy New Year, Dad!"
+   ],
+   "1 Iunie = Ziua Copiilor.",
+   "🎈"
+  ],
+  [
+   "Felicitarea prin colaj: lipești cuvintele „Dear”, „Granny”, „Merry Christmas”, „Love”, „Ana”. Ce cuvânt lipești primul?",
+   "Dear",
+   [
+    "Love",
+    "Ana",
+    "Merry Christmas"
+   ],
+   "Începem cu Dear.",
+   "✂️"
+  ],
+  [
+   "Felicitarea prin colaj: ce cuvinte lipești ultimele?",
+   "Love, Ana",
+   [
+    "Dear Granny",
+    "Merry Christmas",
+    "Happy Easter"
+   ],
+   "La final: Love + numele.",
+   "✂️"
+  ],
+  [
+   "Ce urare scrii pe felicitarea pentru ziua unui coleg?",
+   "Happy Birthday!",
+   [
+    "Merry Christmas!",
+    "Happy Easter!",
+    "Happy New Year!"
+   ],
+   "Ziua colegului = birthday.",
+   "🎂"
+  ],
+  [
+   "Ce înseamnă „Happy Birthday, dear friend!”?",
+   "La mulți ani, dragă prietene!",
+   [
+    "Crăciun fericit, dragă prietene!",
+    "La revedere, dragă prietene!",
+    "Cu drag, de la prietenul tău!"
+   ],
+   "Dear friend = dragă prietene.",
+   "🤝"
+  ],
+  [
+   "Ce înseamnă „Happy holidays!”?",
+   "Sărbători fericite!",
+   [
+    "Vacanță plăcută la mare!",
+    "Crăciun fericit!",
+    "La mulți ani!"
+   ],
+   "Holidays = sărbători, vacanță.",
+   "🎁"
+  ],
+  [
+   "„Merry Christmas and a Happy New Year!” are două urări.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Crăciun fericit + La mulți ani de Anul Nou.",
+   "🎄"
+  ],
+  [
+   "Câte urări sunt în „Happy Birthday! Have a great day!”?",
+   "2",
+   [
+    "1",
+    "3",
+    "4"
+   ],
+   "Happy Birthday și Have a great day.",
+   "🔢"
+  ],
+  [
+   "Ce cuvânt nu se potrivește: Christmas, Easter, Birthday, Granny?",
+   "Granny",
+   [
+    "Christmas",
+    "Easter",
+    "Birthday"
+   ],
+   "Granny e o persoană.",
+   "👵"
+  ],
+  [
+   "Ce cuvânt nu se potrivește: Mum, Dad, Granny, Easter?",
+   "Easter",
+   [
+    "Mum",
+    "Dad",
+    "Granny"
+   ],
+   "Easter e o sărbătoare.",
+   "🐣"
+  ],
+  [
+   "Ce cuvânt nu se potrivește: Dear, Love, Happy, tree?",
+   "tree",
+   [
+    "Dear",
+    "Love",
+    "Happy"
+   ],
+   "Tree = copac; celelalte apar în felicitări.",
+   "🌳"
+  ],
+  [
+   "Ce înseamnă „Thank you for the card!”?",
+   "Mulțumesc pentru felicitare!",
+   [
+    "Îmi place mult felicitarea ta!",
+    "Scrie-mi și mie o felicitare!",
+    "Unde ai pus felicitarea mea?"
+   ],
+   "Thank you = mulțumesc.",
+   "🙏"
+  ],
+  [
+   "Primești o felicitare. Ce spui?",
+   "Thank you!",
+   [
+    "Dear!",
+    "Love!",
+    "Sit down!"
+   ],
+   "Mulțumim pentru felicitare.",
+   "🙏"
+  ],
+  [
+   "Ce înseamnă „candles”?",
+   "lumânări",
+   [
+    "baloane",
+    "cadouri",
+    "bomboane"
+   ],
+   "Candles = lumânări.",
+   "🕯️"
+  ],
+  [
+   "Ce înseamnă „present”?",
+   "cadou",
+   [
+    "tort",
+    "felicitare",
+    "petrecere"
+   ],
+   "Present = cadou.",
+   "🎁"
+  ],
+  [
+   "Ce înseamnă „cake”?",
+   "tort",
+   [
+    "cadou",
+    "lumânare",
+    "balon"
+   ],
+   "Cake = tort.",
+   "🎂"
+  ],
+  [
+   "Ce înseamnă „tree” pe o felicitare de Crăciun?",
+   "brad",
+   [
+    "casă",
+    "stea",
+    "iepure"
+   ],
+   "Christmas tree = brad de Crăciun.",
+   "🎄"
+  ],
+  [
+   "Ce înseamnă „egg”?",
+   "ou",
+   [
+    "iepure",
+    "pui",
+    "floare"
+   ],
+   "Egg = ou.",
+   "🥚"
+  ],
+  [
+   "Ce înseamnă „bunny”?",
+   "iepuraș",
+   [
+    "pui",
+    "miel",
+    "cățel"
+   ],
+   "Easter bunny = iepurașul de Paște.",
+   "🐰"
+  ]
+ ],
+ "greu": [
+  [
+   "Care felicitare este scrisă corect?",
+   "Dear Ana, Happy Birthday! Love, Tom",
+   [
+    "Love Ana, Happy Birthday! Dear, Tom",
+    "Dear Ana, Merry Birthday! Love, Tom",
+    "Happy Ana, Dear Birthday! Love, Tom"
+   ],
+   "Dear…, urarea, Love…",
+   "💌"
+  ],
+  [
+   "Care felicitare este scrisă corect?",
+   "Dear Granny, Merry Christmas! Love, Mihai",
+   [
+    "Dear Granny, Happy Christmas Merry! Love, Mihai",
+    "Love Granny, Merry Christmas! Dear, Mihai",
+    "Dear Mihai, Merry Christmas! Love, Granny Mihai"
+   ],
+   "Ordinea și urarea corectă.",
+   "💌"
+  ],
+  [
+   "Ce greșeală are „Merry Birthday!”?",
+   "Spunem „Happy Birthday!”",
+   [
+    "Spunem „Merry Easter!”",
+    "Spunem „Happy Christmas Day!”",
+    "Nu are nicio greșeală."
+   ],
+   "Merry merge cu Christmas.",
+   "🎂"
+  ],
+  [
+   "Ce greșeală are „Love Ana, Happy Birthday! Dear, Tom”?",
+   "Dear și Love sunt inversate.",
+   [
+    "Lipsește urarea de la mijloc.",
+    "Trebuia „Merry Birthday”.",
+    "Nu are nicio greșeală."
+   ],
+   "Dear la început, Love la final.",
+   "💌"
+  ],
+  [
+   "Ce greșeală are o felicitare de Paște cu „Merry Christmas!”?",
+   "Urarea e greșită.",
+   [
+    "Lipsește „Dear” de la început.",
+    "Lipsește semnătura de la final.",
+    "Nu are nicio greșeală."
+   ],
+   "De Paște: Happy Easter!",
+   "🐣"
+  ],
+  [
+   "Ce greșeală are „Dear Mum, Happy Birthday! Love, Mum”?",
+   "Semnătura e greșită.",
+   [
+    "Trebuia „Merry Birthday” la mijloc.",
+    "Trebuia „Dear Dad” la început.",
+    "Nu are nicio greșeală."
+   ],
+   "Te semnezi cu numele tău, nu cu „Mum”.",
+   "✍️"
+  ],
+  [
+   "Tom vrea să-i scrie Anei de ziua ei și să-i ureze o zi minunată. Ce scrie la mijloc?",
+   "Happy Birthday! Have a great day!",
+   [
+    "Merry Christmas! Have a great day!",
+    "Happy Easter! Good night, Ana!",
+    "Dear Ana! Love, Tom! Goodbye!"
+   ],
+   "Urarea de ziua de naștere.",
+   "🎂"
+  ],
+  [
+   "Ioana scrie bunicii de Crăciun și de Anul Nou. Ce urare scrie?",
+   "Merry Christmas and a Happy New Year!",
+   [
+    "Happy Easter and a Merry Birthday!",
+    "Happy Birthday and a Happy Easter!",
+    "Merry New Year and a Happy Christmas Day!"
+   ],
+   "Două urări într-una.",
+   "🎄"
+  ],
+  [
+   "Pune în ordine: „Love, Dan” – „Dear Mum,” – „Happy Easter!”",
+   "Dear Mum, – Happy Easter! – Love, Dan",
+   [
+    "Love, Dan – Happy Easter! – Dear Mum,",
+    "Happy Easter! – Dear Mum, – Love, Dan",
+    "Dear Mum, – Love, Dan – Happy Easter!"
+   ],
+   "Dear, urarea, Love.",
+   "🔢"
+  ],
+  [
+   "Pune în ordine: „Merry Christmas!” – „Love, Sara” – „Dear Dad,”",
+   "Dear Dad, – Merry Christmas! – Love, Sara",
+   [
+    "Love, Sara – Dear Dad, – Merry Christmas!",
+    "Merry Christmas! – Love, Sara – Dear Dad,",
+    "Dear Dad, – Love, Sara – Merry Christmas!"
+   ],
+   "Dear, urarea, Love.",
+   "🔢"
+  ],
+  [
+   "Ce sărbătoare e în decembrie și are un brad?",
+   "Christmas",
+   [
+    "Easter",
+    "Children's Day",
+    "Birthday"
+   ],
+   "Crăciunul e în decembrie.",
+   "🎄"
+  ],
+  [
+   "Ce sărbătoare e primăvara și are ouă colorate?",
+   "Easter",
+   [
+    "Christmas",
+    "New Year",
+    "Children's Day"
+   ],
+   "Paștele e primăvara.",
+   "🥚"
+  ],
+  [
+   "Ce sărbătoare e pe 1 ianuarie?",
+   "New Year",
+   [
+    "Christmas",
+    "Easter",
+    "Children's Day"
+   ],
+   "1 ianuarie = Anul Nou.",
+   "🎆"
+  ],
+  [
+   "Ce sărbătoare e pe 1 iunie?",
+   "Children's Day",
+   [
+    "Christmas",
+    "Easter",
+    "New Year's Day"
+   ],
+   "1 iunie = Ziua Copiilor.",
+   "🎈"
+  ],
+  [
+   "Ce sărbătoare poate fi în orice lună, la fiecare om alta?",
+   "Birthday",
+   [
+    "Christmas",
+    "Easter",
+    "New Year"
+   ],
+   "Fiecare are ziua lui de naștere.",
+   "🎂"
+  ],
+  [
+   "Asociază: 🎄 – ?, 🎂 – ?, 🥚 – ?",
+   "Merry Christmas, Happy Birthday, Happy Easter",
+   [
+    "Happy Easter, Happy Birthday, Merry Christmas",
+    "Happy Birthday, Merry Christmas, Happy Easter",
+    "Merry Christmas, Happy Easter, Happy Birthday"
+   ],
+   "Brad = Crăciun, tort = ziua de naștere, ouă = Paște.",
+   "🔗"
+  ],
+  [
+   "Asociază: 🎆 – ?, 🎈 (1 Iunie) – ?",
+   "Happy New Year, Happy Children's Day",
+   [
+    "Happy Children's Day, Happy New Year",
+    "Merry Christmas, Happy Birthday to you",
+    "Happy Easter, Happy Birthday to you"
+   ],
+   "Artificii = Anul Nou; 1 Iunie = Ziua Copiilor.",
+   "🔗"
+  ],
+  [
+   "Ce scrie Tom pe felicitare? „Dear Ana, ___! I like your cake! Love, Tom.”",
+   "Happy Birthday",
+   [
+    "Happy Easter",
+    "Merry Christmas",
+    "Happy New Year"
+   ],
+   "Tortul arată ziua de naștere.",
+   "🎂"
+  ],
+  [
+   "Ce înseamnă „I like your cake”?",
+   "Îmi place tortul tău.",
+   [
+    "Am și eu un tort mare.",
+    "Vreau tortul tău acum.",
+    "Tortul tău e foarte mare."
+   ],
+   "I like = îmi place.",
+   "🍰"
+  ],
+  [
+   "Ce înseamnă „You are my best friend”?",
+   "Ești cel mai bun prieten al meu.",
+   [
+    "Ești fratele meu cel mai mic.",
+    "Ești un prieten nou al clasei.",
+    "Mulțumesc mult, dragă prietene."
+   ],
+   "Best friend = cel mai bun prieten.",
+   "🤝"
+  ],
+  [
+   "Ce înseamnă „Thank you for the present!”?",
+   "Mulțumesc pentru cadou!",
+   [
+    "Îmi place mult tortul tău!",
+    "Uite un cadou pentru tine!",
+    "Unde ai pus cadoul meu?"
+   ],
+   "Present = cadou.",
+   "🎁"
+  ],
+  [
+   "Ce înseamnă „With love from Ana”?",
+   "Cu drag, de la Ana",
+   [
+    "Dragă Ana, salut",
+    "Cu drag pentru Ana",
+    "La mulți ani, Ana"
+   ],
+   "From = de la.",
+   "💌"
+  ],
+  [
+   "Ce înseamnă „from”?",
+   "de la",
+   [
+    "pentru",
+    "cu",
+    "către"
+   ],
+   "From Ana = de la Ana.",
+   "💌"
+  ],
+  [
+   "Ce înseamnă „to” în „To: Granny”?",
+   "către",
+   [
+    "de la",
+    "cu",
+    "și"
+   ],
+   "To: Granny = către bunica.",
+   "💌"
+  ],
+  [
+   "Pe plic scrie „To: Granny, From: Tom”. Cine primește?",
+   "bunica",
+   [
+    "Tom",
+    "mama",
+    "tata"
+   ],
+   "To = către.",
+   "✉️"
+  ],
+  [
+   "Pe plic scrie „To: Granny, From: Tom”. Cine trimite?",
+   "Tom",
+   [
+    "bunica",
+    "mama",
+    "Ana"
+   ],
+   "From = de la.",
+   "✉️"
+  ],
+  [
+   "Vrei să-i urezi mamei Paște fericit. Ce scrii?",
+   "Dear Mum, Happy Easter! Love, …",
+   [
+    "Dear Mum, Merry Easter! Love, …",
+    "Love Mum, Happy Easter! Dear, …",
+    "Dear Mum, Happy Birthday! Love, …"
+   ],
+   "Paște = Happy Easter.",
+   "🐣"
+  ],
+  [
+   "Vrei să-i urezi colegului la mulți ani. Ce scrii?",
+   "Dear Matei, Happy Birthday! Love, …",
+   [
+    "Dear Matei, Merry Birthday! Love, …",
+    "Love Matei, Happy Birthday! Dear, …",
+    "Dear Matei, Happy Easter! Love, …"
+   ],
+   "Ziua colegului = Happy Birthday.",
+   "🎂"
+  ],
+  [
+   "„Happy” poate merge cu Birthday, Easter și New Year.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Happy Birthday, Happy Easter, Happy New Year.",
+   "😊"
+  ],
+  [
+   "„Merry” merge cu Birthday.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Merry merge cu Christmas.",
+   "🎄"
+  ],
+  [
+   "Pe o felicitare de 1 Iunie putem desena baloane.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Ziua Copiilor e veselă, cu baloane.",
+   "🎈"
+  ],
+  [
+   "„Love, Tom” înseamnă că Tom primește felicitarea.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Tom o trimite; se semnează la final.",
+   "✍️"
+  ],
+  [
+   "Ce cuvinte lipsesc? „___ Dad, ___ Christmas! ___, Ana.”",
+   "Dear, Merry, Love",
+   [
+    "Love, Happy, Dear",
+    "Dear, Happy, Merry",
+    "Merry, Dear, Love"
+   ],
+   "Dear…, Merry Christmas!, Love…",
+   "🎄"
+  ],
+  [
+   "Ce cuvinte lipsesc? „___ Granny, Happy ___! Love, Dan.” (de Paște)",
+   "Dear, Easter",
+   [
+    "Love, Easter",
+    "Dear, Christmas",
+    "Happy, Birthday"
+   ],
+   "Dear Granny, Happy Easter!",
+   "🐣"
+  ],
+  [
+   "Ce cuvinte lipsesc? „Dear Ana, Happy ___! Have a ___ day!”",
+   "Birthday, great",
+   [
+    "Christmas, great",
+    "Birthday, merry",
+    "Easter, happy"
+   ],
+   "Happy Birthday! Have a great day!",
+   "🎂"
+  ],
+  [
+   "Câte cuvinte are „Merry Christmas and a Happy New Year”?",
+   "7",
+   [
+    "5",
+    "6",
+    "8"
+   ],
+   "Merry, Christmas, and, a, Happy, New, Year.",
+   "🔢"
+  ],
+  [
+   "Câte felicitări face Ana? Una pentru mama (Paște), una pentru bunica (Paște), una pentru Dan (ziua lui).",
+   "3",
+   [
+    "2",
+    "4",
+    "1"
+   ],
+   "Trei felicitări.",
+   "🔢"
+  ],
+  [
+   "Câte felicitări de Paște face Ana? Una pentru mama (Paște), una pentru bunica (Paște), una pentru Dan (ziua lui).",
+   "2",
+   [
+    "1",
+    "3",
+    "0"
+   ],
+   "Mama și bunica primesc de Paște.",
+   "🔢"
+  ],
+  [
+   "Ce scrii pe felicitarea pentru Dan, de ziua lui?",
+   "Happy Birthday!",
+   [
+    "Happy Easter!",
+    "Merry Christmas!",
+    "Happy New Year!"
+   ],
+   "Ziua lui Dan = birthday.",
+   "🎂"
+  ],
+  [
+   "Ce cuvânt e scris corect?",
+   "Christmas",
+   [
+    "Crismas",
+    "Chrismas",
+    "Christmass"
+   ],
+   "Crăciun = Christmas.",
+   "✏️"
+  ],
+  [
+   "Ce cuvânt e scris corect?",
+   "Birthday",
+   [
+    "Birtday",
+    "Berthday",
+    "Birthdey"
+   ],
+   "Zi de naștere = birthday.",
+   "✏️"
+  ],
+  [
+   "Ce cuvânt e scris corect?",
+   "Easter",
+   [
+    "Ester",
+    "Eastir",
+    "Iister"
+   ],
+   "Paște = Easter.",
+   "✏️"
+  ],
+  [
+   "Ce cuvânt e scris corect?",
+   "Happy",
+   [
+    "Hapy",
+    "Heppy",
+    "Happi"
+   ],
+   "Fericit = happy.",
+   "✏️"
+  ],
+  [
+   "Ce cuvânt e scris corect?",
+   "Merry",
+   [
+    "Mery",
+    "Merri",
+    "Mary"
+   ],
+   "Merry Christmas.",
+   "✏️"
+  ],
+  [
+   "Ce înseamnă „Happy Birthday to you!”?",
+   "La mulți ani ție!",
+   [
+    "La mulți ani mie!",
+    "Crăciun fericit ție!",
+    "Mulțumesc pentru tort!"
+   ],
+   "To you = ție.",
+   "🎶"
+  ],
+  [
+   "Ce cântec cântăm la o zi de naștere?",
+   "Happy Birthday to you",
+   [
+    "Jingle Bells, Jingle Bells",
+    "Hickory Dickory Dock",
+    "Twinkle, Twinkle, Little Star"
+   ],
+   "Happy Birthday to you!",
+   "🎶"
+  ],
+  [
+   "Ce cântec cântăm de Crăciun?",
+   "Jingle Bells",
+   [
+    "Happy Birthday to you",
+    "Hickory Dickory Dock",
+    "Old MacDonald"
+   ],
+   "Jingle Bells e cântec de Crăciun.",
+   "🔔"
+  ],
+  [
+   "Ce înseamnă „snowman”?",
+   "om de zăpadă",
+   [
+    "fulg de nea",
+    "Moș Crăciun",
+    "brad"
+   ],
+   "Snow = zăpadă; man = om.",
+   "⛄"
+  ],
+  [
+   "Ce înseamnă „Santa”?",
+   "Moș Crăciun",
+   [
+    "om de zăpadă",
+    "iepurașul",
+    "bunicul"
+   ],
+   "Santa = Moș Crăciun.",
+   "🎅"
+  ],
+  [
+   "Ce înseamnă „Easter Bunny”?",
+   "iepurașul de Paște",
+   [
+    "Moș Crăciun cu sania",
+    "mielul",
+    "puiul"
+   ],
+   "Bunny = iepuraș.",
+   "🐰"
+  ],
+  [
+   "Ce înseamnă „Happy Birthday, Granny!”?",
+   "La mulți ani, bunico!",
+   [
+    "Crăciun fericit, bunico!",
+    "Cu drag, de la bunica!",
+    "Paște fericit, mamă!"
+   ],
+   "Granny = bunica.",
+   "👵"
+  ],
+  [
+   "Ce înseamnă „Merry Christmas, Dad!”?",
+   "Crăciun fericit, tată!",
+   [
+    "La mulți ani, tată!",
+    "Paște fericit, tată!",
+    "Crăciun fericit, mamă!"
+   ],
+   "Dad = tata.",
+   "🎄"
+  ],
+  [
+   "Scrii o felicitare pentru prietenul tău de Anul Nou. Ce urare pui?",
+   "Happy New Year!",
+   [
+    "Happy Easter!",
+    "Merry Birthday!",
+    "Happy Children's Day!"
+   ],
+   "Anul Nou = Happy New Year.",
+   "🎆"
+  ],
+  [
+   "Ce înseamnă „Happy Easter to you and your family!”?",
+   "Paște fericit ție și familiei tale!",
+   [
+    "Crăciun fericit ție și familiei!",
+    "La mulți ani ție și surorii tale!",
+    "Paște fericit doar ție!"
+   ],
+   "Family = familie.",
+   "🐣"
+  ],
+  [
+   "Ce înseamnă „family”?",
+   "familie",
+   [
+    "prieten",
+    "casă",
+    "vecin"
+   ],
+   "Family = familie.",
+   "👨‍👩‍👧"
+  ]
+ ]
+}

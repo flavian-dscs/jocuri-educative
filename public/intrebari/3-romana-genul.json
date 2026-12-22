@@ -1,0 +1,1680 @@
+{
+ "id": "3-romana-genul",
+ "titlu": "Un băiat, o fată: genul cuvintelor",
+ "clasa": 3,
+ "materie": "romana",
+ "usor": [
+  [
+   "O carte, două cărți. Ce gen are substantivul „carte”?",
+   "feminin",
+   [
+    "masculin",
+    "neutru",
+    "plural"
+   ],
+   "O și două: feminin.",
+   "📚"
+  ],
+  [
+   "Ce gen are substantivul „caiet”?",
+   "neutru",
+   [
+    "masculin",
+    "feminin",
+    "singular"
+   ],
+   "Un caiet, două caiete.",
+   "📒"
+  ],
+  [
+   "Ce gen are substantivul „câine”?",
+   "masculin",
+   [
+    "feminin",
+    "neutru",
+    "plural"
+   ],
+   "Un câine, doi câini.",
+   "🐕"
+  ],
+  [
+   "Ce gen are substantivul „masă”?",
+   "feminin",
+   [
+    "masculin",
+    "neutru",
+    "singular"
+   ],
+   "O masă, două mese.",
+   "🪑"
+  ],
+  [
+   "Ce gen are substantivul „pom”?",
+   "masculin",
+   [
+    "feminin",
+    "neutru",
+    "plural"
+   ],
+   "Un pom, doi pomi.",
+   "🌳"
+  ],
+  [
+   "Ce gen are substantivul „ou”?",
+   "neutru",
+   [
+    "masculin",
+    "feminin",
+    "singular"
+   ],
+   "Un ou, două ouă.",
+   "🥚"
+  ],
+  [
+   "Ce gen are substantivul „scaun”?",
+   "neutru",
+   [
+    "masculin",
+    "feminin",
+    "plural"
+   ],
+   "Un scaun, două scaune.",
+   "🪑"
+  ],
+  [
+   "Ce gen are substantivul „fată”?",
+   "feminin",
+   [
+    "masculin",
+    "neutru",
+    "singular"
+   ],
+   "O fată, două fete.",
+   "👧"
+  ],
+  [
+   "Ce gen are substantivul „băiat”?",
+   "masculin",
+   [
+    "feminin",
+    "neutru",
+    "plural"
+   ],
+   "Un băiat, doi băieți.",
+   "👦"
+  ],
+  [
+   "Ce gen are substantivul „creion”?",
+   "neutru",
+   [
+    "masculin",
+    "feminin",
+    "singular"
+   ],
+   "Un creion, două creioane.",
+   "✏️"
+  ],
+  [
+   "Ce gen are substantivul „floare”?",
+   "feminin",
+   [
+    "masculin",
+    "neutru",
+    "plural"
+   ],
+   "O floare, două flori.",
+   "🌸"
+  ],
+  [
+   "Ce gen are substantivul „lup”?",
+   "masculin",
+   [
+    "feminin",
+    "neutru",
+    "singular"
+   ],
+   "Un lup, doi lupi.",
+   "🐺"
+  ],
+  [
+   "Câte genuri are substantivul în limba română?",
+   "trei",
+   [
+    "două",
+    "patru",
+    "unul"
+   ],
+   "Masculin, feminin, neutru.",
+   "3️⃣"
+  ],
+  [
+   "Care sunt genurile substantivului?",
+   "masculin, feminin, neutru",
+   [
+    "singular, plural, neutru",
+    "mare, mic, mijlociu",
+    "unu, doi, trei"
+   ],
+   "Trei genuri.",
+   "🔤"
+  ],
+  [
+   "Cum recunoaștem genul unui substantiv?",
+   "numărăm până la doi",
+   [
+    "ne uităm la prima literă",
+    "numărăm literele",
+    "ne uităm la culoare"
+   ],
+   "Un/doi, o/două, un/două.",
+   "🔢"
+  ],
+  [
+   "Ce spunem la masculin?",
+   "un … doi …",
+   [
+    "o … două …",
+    "un … două …",
+    "o … doi …"
+   ],
+   "Un pom, doi pomi.",
+   "👦"
+  ],
+  [
+   "Ce spunem la feminin?",
+   "o … două …",
+   [
+    "un … doi …",
+    "un … două …",
+    "o … doi …"
+   ],
+   "O masă, două mese.",
+   "👧"
+  ],
+  [
+   "Ce spunem la neutru?",
+   "un … două …",
+   [
+    "un … doi …",
+    "o … două …",
+    "o … doi …"
+   ],
+   "Un ou, două ouă.",
+   "🥚"
+  ],
+  [
+   "Care este perechea de gen feminin a cuvântului „lup”?",
+   "lupoaică",
+   [
+    "lupă",
+    "lupiță",
+    "lupoasă"
+   ],
+   "Lup – lupoaică.",
+   "🐺"
+  ],
+  [
+   "Care este perechea de gen feminin a cuvântului „bunic”?",
+   "bunică",
+   [
+    "bunicoaică",
+    "bunicoasă",
+    "bunicuță mare"
+   ],
+   "Bunic – bunică.",
+   "👵"
+  ],
+  [
+   "Care este perechea de gen feminin a cuvântului „elev”?",
+   "elevă",
+   [
+    "elevoaică",
+    "elevesă",
+    "elevică"
+   ],
+   "Elev – elevă.",
+   "🧑‍🎓"
+  ],
+  [
+   "Care este perechea de gen feminin a cuvântului „învățător”?",
+   "învățătoare",
+   [
+    "învățătoră",
+    "învățătoaică",
+    "învățătorie"
+   ],
+   "Învățător – învățătoare.",
+   "👩‍🏫"
+  ],
+  [
+   "Care este perechea de gen feminin a cuvântului „leu”?",
+   "leoaică",
+   [
+    "leuă",
+    "leiță",
+    "leoasă"
+   ],
+   "Leu – leoaică.",
+   "🦁"
+  ],
+  [
+   "Care este perechea lui „tată”?",
+   "mamă",
+   [
+    "bunică",
+    "soră",
+    "mătușă"
+   ],
+   "Perechea e un cuvânt cu totul diferit.",
+   "👨‍👩"
+  ],
+  [
+   "Care este perechea lui „frate”?",
+   "soră",
+   [
+    "frată",
+    "frățică",
+    "frătoaică"
+   ],
+   "Frate – soră.",
+   "👫"
+  ],
+  [
+   "Care este perechea lui „berbec”?",
+   "oaie",
+   [
+    "berbecă",
+    "berbecoaică",
+    "berbeciță"
+   ],
+   "Berbec – oaie.",
+   "🐑"
+  ],
+  [
+   "Care este perechea lui „cocoș”?",
+   "găină",
+   [
+    "cocoașă",
+    "cocoșiță",
+    "cocoșoaică"
+   ],
+   "Cocoș – găină.",
+   "🐔"
+  ],
+  [
+   "Care grup de cuvinte este corect?",
+   "o rochie nouă",
+   [
+    "o rochie nou",
+    "un rochie nouă",
+    "un rochie nou"
+   ],
+   "Rochie e feminin: o rochie nouă.",
+   "👗"
+  ],
+  [
+   "Care grup de cuvinte este corect?",
+   "un măr roșu",
+   [
+    "un măr roșie",
+    "o măr roșu",
+    "o măr roșie"
+   ],
+   "Un măr roșu.",
+   "🍎"
+  ],
+  [
+   "Care grup de cuvinte este corect?",
+   "o lalea roșie",
+   [
+    "o lalea roșu",
+    "un lalea roșie",
+    "un lalea roșu"
+   ],
+   "O lalea roșie.",
+   "🌷"
+  ],
+  [
+   "Care grup de cuvinte este corect?",
+   "un trandafir alb",
+   [
+    "un trandafir albă",
+    "o trandafir alb",
+    "o trandafir albă"
+   ],
+   "Un trandafir alb.",
+   "🌹"
+  ],
+  [
+   "Care grup de cuvinte este corect?",
+   "o floare albă",
+   [
+    "o floare alb",
+    "un floare albă",
+    "un floare alb"
+   ],
+   "O floare albă.",
+   "🌼"
+  ],
+  [
+   "Ce cuvânt folosim despre un băiat?",
+   "el",
+   [
+    "ea",
+    "ele",
+    "noi"
+   ],
+   "El e băiat.",
+   "👦"
+  ],
+  [
+   "Ce cuvânt folosim despre o fată?",
+   "ea",
+   [
+    "el",
+    "ei",
+    "voi"
+   ],
+   "Ea e fată.",
+   "👧"
+  ],
+  [
+   "La lucruri, genul înseamnă băiat sau fată?",
+   "nu",
+   [
+    "da"
+   ],
+   "La lucruri, genul arată cum se potrivesc cuvintele.",
+   "🤔"
+  ],
+  [
+   "Masa e de genul feminin?",
+   "da",
+   [
+    "nu"
+   ],
+   "O masă, două mese.",
+   "✅"
+  ],
+  [
+   "Ce gen are „pisică”?",
+   "feminin",
+   [
+    "masculin",
+    "neutru",
+    "plural"
+   ],
+   "O pisică, două pisici.",
+   "🐈"
+  ],
+  [
+   "Ce gen are „cal”?",
+   "masculin",
+   [
+    "feminin",
+    "neutru",
+    "singular"
+   ],
+   "Un cal, doi cai.",
+   "🐴"
+  ],
+  [
+   "Ce gen are „tren”?",
+   "neutru",
+   [
+    "masculin",
+    "feminin",
+    "plural"
+   ],
+   "Un tren, două trenuri.",
+   "🚆"
+  ],
+  [
+   "Ce gen are „casă”?",
+   "feminin",
+   [
+    "masculin",
+    "neutru",
+    "singular"
+   ],
+   "O casă, două case.",
+   "🏠"
+  ],
+  [
+   "Ce gen are „nor”?",
+   "masculin",
+   [
+    "feminin",
+    "neutru",
+    "plural"
+   ],
+   "Un nor, doi nori.",
+   "☁️"
+  ],
+  [
+   "Ce gen are „joc”?",
+   "neutru",
+   [
+    "masculin",
+    "feminin",
+    "singular"
+   ],
+   "Un joc, două jocuri.",
+   "🎲"
+  ],
+  [
+   "Ce gen are „stea”?",
+   "feminin",
+   [
+    "masculin",
+    "neutru",
+    "plural"
+   ],
+   "O stea, două stele.",
+   "⭐"
+  ],
+  [
+   "Ce gen are „fluture”?",
+   "masculin",
+   [
+    "feminin",
+    "neutru",
+    "singular"
+   ],
+   "Un fluture, doi fluturi.",
+   "🦋"
+  ],
+  [
+   "Ce gen are „lac”?",
+   "neutru",
+   [
+    "masculin",
+    "feminin",
+    "plural"
+   ],
+   "Un lac, două lacuri.",
+   "🏞️"
+  ],
+  [
+   "Care cuvânt este de genul feminin?",
+   "bancă",
+   [
+    "ban",
+    "banc",
+    "bastonaș"
+   ],
+   "O bancă, două bănci.",
+   "🪑"
+  ],
+  [
+   "Care cuvânt este de genul masculin?",
+   "iepure",
+   [
+    "iapă",
+    "iarbă",
+    "iaurt"
+   ],
+   "Un iepure, doi iepuri.",
+   "🐇"
+  ],
+  [
+   "Care cuvânt este de genul neutru?",
+   "pix",
+   [
+    "pisică",
+    "pește",
+    "pâine"
+   ],
+   "Un pix, două pixuri.",
+   "🖊️"
+  ],
+  [
+   "Ce gen are „mamă”?",
+   "feminin",
+   [
+    "masculin",
+    "neutru",
+    "plural"
+   ],
+   "O mamă, două mame.",
+   "👩"
+  ],
+  [
+   "Ce gen are „unchi”?",
+   "masculin",
+   [
+    "feminin",
+    "neutru",
+    "plural"
+   ],
+   "Un unchi, doi unchi.",
+   "👨"
+  ]
+ ],
+ "normal": [
+  [
+   "Ce gen are „perete”?",
+   "masculin",
+   [
+    "feminin",
+    "neutru",
+    "plural"
+   ],
+   "Un perete, doi pereți.",
+   "🧱"
+  ],
+  [
+   "Ce gen are „scrisoare”?",
+   "feminin",
+   [
+    "masculin",
+    "neutru",
+    "singular"
+   ],
+   "O scrisoare, două scrisori.",
+   "✉️"
+  ],
+  [
+   "Ce gen are „dulap”?",
+   "neutru",
+   [
+    "masculin",
+    "feminin",
+    "singular"
+   ],
+   "Un dulap, două dulapuri.",
+   "🗄️"
+  ],
+  [
+   "Ce gen are „munte”?",
+   "masculin",
+   [
+    "feminin",
+    "neutru",
+    "plural"
+   ],
+   "Un munte, doi munți.",
+   "⛰️"
+  ],
+  [
+   "Ce gen are „covor”?",
+   "neutru",
+   [
+    "masculin",
+    "feminin",
+    "plural"
+   ],
+   "Un covor, două covoare.",
+   "🟥"
+  ],
+  [
+   "Ce gen are „pădure”?",
+   "feminin",
+   [
+    "masculin",
+    "neutru",
+    "singular"
+   ],
+   "O pădure, două păduri.",
+   "🌲"
+  ],
+  [
+   "Ce gen are „ochi”?",
+   "masculin",
+   [
+    "feminin",
+    "neutru",
+    "plural"
+   ],
+   "Un ochi, doi ochi.",
+   "👁️"
+  ],
+  [
+   "Ce gen are „ghiozdan”?",
+   "neutru",
+   [
+    "masculin",
+    "feminin",
+    "plural"
+   ],
+   "Un ghiozdan, două ghiozdane.",
+   "🎒"
+  ],
+  [
+   "Ce gen are „lingură”?",
+   "feminin",
+   [
+    "masculin",
+    "neutru",
+    "singular"
+   ],
+   "O lingură, două linguri.",
+   "🥄"
+  ],
+  [
+   "Ce gen are „ardei”?",
+   "masculin",
+   [
+    "feminin",
+    "neutru",
+    "plural"
+   ],
+   "Un ardei, doi ardei.",
+   "🫑"
+  ],
+  [
+   "Ce gen are „fruct”?",
+   "neutru",
+   [
+    "masculin",
+    "feminin",
+    "plural"
+   ],
+   "Un fruct, două fructe.",
+   "🍐"
+  ],
+  [
+   "Ce gen are „vulpe”?",
+   "feminin",
+   [
+    "masculin",
+    "neutru",
+    "plural"
+   ],
+   "O vulpe, două vulpi.",
+   "🦊"
+  ],
+  [
+   "Ce gen are „ceas”?",
+   "neutru",
+   [
+    "masculin",
+    "feminin",
+    "singular"
+   ],
+   "Un ceas, două ceasuri.",
+   "⏰"
+  ],
+  [
+   "Ce gen are „urs”?",
+   "masculin",
+   [
+    "feminin",
+    "neutru",
+    "singular"
+   ],
+   "Un urs, doi urși.",
+   "🐻"
+  ],
+  [
+   "Care este perechea de gen feminin a cuvântului „vecin”?",
+   "vecină",
+   [
+    "vecinoaică",
+    "vecinesă",
+    "vecinuță"
+   ],
+   "Vecin – vecină.",
+   "🏘️"
+  ],
+  [
+   "Care este perechea de gen feminin a cuvântului „prieten”?",
+   "prietenă",
+   [
+    "prietenoaică",
+    "prieteniță",
+    "prieteneasă"
+   ],
+   "Prieten – prietenă.",
+   "🤝"
+  ],
+  [
+   "Care este perechea de gen feminin a cuvântului „vânzător”?",
+   "vânzătoare",
+   [
+    "vânzătoră",
+    "vânzătoaică",
+    "vânzătorie"
+   ],
+   "Vânzător – vânzătoare.",
+   "🛒"
+  ],
+  [
+   "Care este perechea de gen feminin a cuvântului „urs”?",
+   "ursoaică",
+   [
+    "ursă",
+    "ursiță",
+    "ursoasă"
+   ],
+   "Urs – ursoaică.",
+   "🐻"
+  ],
+  [
+   "Care este perechea de gen feminin a cuvântului „cal”?",
+   "iapă",
+   [
+    "cală",
+    "căluță",
+    "caloaică"
+   ],
+   "Cal – iapă.",
+   "🐴"
+  ],
+  [
+   "Care este perechea de gen masculin a cuvântului „vacă”?",
+   "taur",
+   [
+    "văcar",
+    "văcuț",
+    "vac"
+   ],
+   "Vacă – taur.",
+   "🐄"
+  ],
+  [
+   "Care este perechea de gen masculin a cuvântului „găină”?",
+   "cocoș",
+   [
+    "găinoi",
+    "găinar",
+    "găinuș"
+   ],
+   "Găină – cocoș.",
+   "🐓"
+  ],
+  [
+   "Care este perechea de gen masculin a cuvântului „bunică”?",
+   "bunic",
+   [
+    "bunicoi",
+    "bunicel",
+    "bunicar"
+   ],
+   "Bunică – bunic.",
+   "👴"
+  ],
+  [
+   "Care este perechea de gen masculin a cuvântului „mătușă”?",
+   "unchi",
+   [
+    "mătuș",
+    "mătușoi",
+    "mătușel"
+   ],
+   "Mătușă – unchi.",
+   "👨"
+  ],
+  [
+   "Care este perechea de gen masculin a cuvântului „fiică”?",
+   "fiu",
+   [
+    "fiic",
+    "fiicoi",
+    "fiicel"
+   ],
+   "Fiică – fiu.",
+   "👦"
+  ],
+  [
+   "Care grup de cuvinte este corect?",
+   "un pom înalt",
+   [
+    "un pom înaltă",
+    "o pom înalt",
+    "o pom înaltă"
+   ],
+   "Pom e masculin.",
+   "🌳"
+  ],
+  [
+   "Care grup de cuvinte este corect?",
+   "o pisică albă",
+   [
+    "o pisică alb",
+    "un pisică albă",
+    "un pisică alb"
+   ],
+   "Pisică e feminin.",
+   "🐈"
+  ],
+  [
+   "Care grup de cuvinte este corect?",
+   "un scaun nou",
+   [
+    "un scaun nouă",
+    "o scaun nou",
+    "o scaun nouă"
+   ],
+   "La singular, neutrul se potrivește ca masculinul.",
+   "🪑"
+  ],
+  [
+   "Care grup de cuvinte este corect?",
+   "două scaune noi",
+   [
+    "doi scaune noi",
+    "două scaun noi",
+    "doi scaun nou"
+   ],
+   "La plural, neutrul se potrivește ca femininul.",
+   "🪑"
+  ],
+  [
+   "Care grup de cuvinte este corect?",
+   "doi câini mici",
+   [
+    "două câini mici",
+    "doi câine mici",
+    "două câine mic"
+   ],
+   "Câine e masculin.",
+   "🐕"
+  ],
+  [
+   "Care grup de cuvinte este corect?",
+   "două mese rotunde",
+   [
+    "doi mese rotunde",
+    "două masă rotundă",
+    "doi mese rotunzi"
+   ],
+   "Masă e feminin.",
+   "🪑"
+  ],
+  [
+   "Care grup de cuvinte este corect?",
+   "o zi frumoasă",
+   [
+    "o zi frumos",
+    "un zi frumoasă",
+    "un zi frumos"
+   ],
+   "Zi e feminin: o zi, două zile.",
+   "☀️"
+  ],
+  [
+   "Care grup de cuvinte este corect?",
+   "un creion verde",
+   [
+    "o creion verde",
+    "un creion verdă",
+    "doi creion verde"
+   ],
+   "Un creion verde.",
+   "✏️"
+  ],
+  [
+   "Care cuvânt e intrusul după gen în „masă, carte, pom, floare”?",
+   "pom",
+   [
+    "masă",
+    "carte",
+    "floare"
+   ],
+   "Pom e masculin, celelalte feminine.",
+   "🌳"
+  ],
+  [
+   "Care cuvânt e intrusul după gen în „cal, lup, urs, casă”?",
+   "casă",
+   [
+    "cal",
+    "lup",
+    "urs"
+   ],
+   "Casă e feminin.",
+   "🏠"
+  ],
+  [
+   "Care cuvânt e intrusul după gen în „caiet, scaun, ou, pisică”?",
+   "pisică",
+   [
+    "caiet",
+    "scaun",
+    "ou"
+   ],
+   "Pisică e feminin, celelalte neutre.",
+   "🐈"
+  ],
+  [
+   "Care grup are numai substantive de genul masculin?",
+   "pom, lup, nor",
+   [
+    "pom, masă, nor",
+    "lup, caiet, nor",
+    "nor, stea, pom"
+   ],
+   "Un/doi la toate.",
+   "👦"
+  ],
+  [
+   "Care grup are numai substantive de genul feminin?",
+   "fată, masă, stea",
+   [
+    "fată, pom, stea",
+    "masă, ou, stea",
+    "stea, nor, fată"
+   ],
+   "O/două la toate.",
+   "👧"
+  ],
+  [
+   "Care grup are numai substantive de genul neutru?",
+   "ou, scaun, caiet",
+   [
+    "ou, pom, caiet",
+    "scaun, masă, ou",
+    "caiet, lup, scaun"
+   ],
+   "Un/două la toate.",
+   "🥚"
+  ],
+  [
+   "Ce gen are „elev”?",
+   "masculin",
+   [
+    "feminin",
+    "neutru",
+    "plural"
+   ],
+   "Un elev, doi elevi.",
+   "🧑‍🎓"
+  ],
+  [
+   "Ce gen are „elevă”?",
+   "feminin",
+   [
+    "masculin",
+    "neutru",
+    "singular"
+   ],
+   "O elevă, două eleve.",
+   "👩‍🎓"
+  ],
+  [
+   "Ce cuvânt potrivit lipsește? „___ pisică doarme.”",
+   "O",
+   [
+    "Un",
+    "Doi",
+    "Două"
+   ],
+   "Pisică e feminin.",
+   "🐈"
+  ],
+  [
+   "Ce cuvânt potrivit lipsește? „___ trenuri pleacă.”",
+   "Două",
+   [
+    "Doi",
+    "Un",
+    "O"
+   ],
+   "Tren e neutru: un tren, două trenuri.",
+   "🚆"
+  ],
+  [
+   "Ce cuvânt potrivit lipsește? „___ nori acoperă soarele.”",
+   "Doi",
+   [
+    "Două",
+    "Un",
+    "O"
+   ],
+   "Nor e masculin.",
+   "☁️"
+  ],
+  [
+   "Ce cuvânt potrivit lipsește? „Am un ghiozdan ___.”",
+   "nou",
+   [
+    "nouă",
+    "noi",
+    "noul"
+   ],
+   "Ghiozdan e neutru: un ghiozdan nou.",
+   "🎒"
+  ],
+  [
+   "Ce cuvânt potrivit lipsește? „Am o rochie ___.”",
+   "nouă",
+   [
+    "nou",
+    "noi",
+    "noua"
+   ],
+   "Rochie e feminin: o rochie nouă.",
+   "👗"
+  ],
+  [
+   "Ce cuvânt potrivit lipsește? „Am două caiete ___.”",
+   "noi",
+   [
+    "nou",
+    "nouă",
+    "noile"
+   ],
+   "Caiete noi.",
+   "📒"
+  ],
+  [
+   "Ce cuvânt potrivit lipsește? „Am doi pantofi ___.”",
+   "noi",
+   [
+    "nou",
+    "nouă",
+    "noii"
+   ],
+   "Pantofi noi.",
+   "👟"
+  ],
+  [
+   "Ce gen are „pantof”?",
+   "masculin",
+   [
+    "feminin",
+    "neutru",
+    "plural"
+   ],
+   "Un pantof, doi pantofi.",
+   "👟"
+  ],
+  [
+   "Ce gen are „bicicletă”?",
+   "feminin",
+   [
+    "masculin",
+    "neutru",
+    "plural"
+   ],
+   "O bicicletă, două biciclete.",
+   "🚲"
+  ],
+  [
+   "Ce gen are „tablou”?",
+   "neutru",
+   [
+    "masculin",
+    "feminin",
+    "singular"
+   ],
+   "Un tablou, două tablouri.",
+   "🖼️"
+  ],
+  [
+   "Ce gen are „șoarece”?",
+   "masculin",
+   [
+    "feminin",
+    "neutru",
+    "plural"
+   ],
+   "Un șoarece, doi șoareci.",
+   "🐭"
+  ]
+ ],
+ "greu": [
+  [
+   "Ce gen are un substantiv care spune „un” la unul și „două” la două?",
+   "neutru",
+   [
+    "masculin",
+    "feminin",
+    "plural"
+   ],
+   "Ex.: un ou, două ouă.",
+   "🥚"
+  ],
+  [
+   "Ce gen are un substantiv care spune „o” la unul și „două” la două?",
+   "feminin",
+   [
+    "masculin",
+    "neutru",
+    "singular"
+   ],
+   "Ex.: o masă, două mese.",
+   "👧"
+  ],
+  [
+   "Ce gen are un substantiv care spune „un” la unul și „doi” la doi?",
+   "masculin",
+   [
+    "feminin",
+    "neutru",
+    "singular"
+   ],
+   "Ex.: un pom, doi pomi.",
+   "👦"
+  ],
+  [
+   "Ce greșeală e în „Am văzut doi trenuri.”?",
+   "„tren” e neutru: două trenuri",
+   [
+    "„tren” e feminin: o trenuri",
+    "„tren” e masculin: doi tren",
+    "nu e nicio greșeală"
+   ],
+   "Un tren, două trenuri.",
+   "🚆"
+  ],
+  [
+   "Ce greșeală e în „Am o măr roșu.”?",
+   "„măr” e neutru: un măr",
+   [
+    "„măr” e feminin: o măr roșie",
+    "„măr” e masculin: doi măr",
+    "nu e nicio greșeală"
+   ],
+   "Un măr, două mere.",
+   "🍎"
+  ],
+  [
+   "Ce greșeală e în „Pe cer e un stea strălucitor.”?",
+   "trebuie „o stea strălucitoare”",
+   [
+    "trebuie „doi stea strălucitori”",
+    "trebuie „un stea strălucitoare”",
+    "nu e nicio greșeală"
+   ],
+   "Stea e feminin.",
+   "⭐"
+  ],
+  [
+   "Ce gen are „ou”, dacă spunem „un ou, două ouă”?",
+   "neutru",
+   [
+    "masculin",
+    "feminin",
+    "nu are gen"
+   ],
+   "Un la unul, două la două.",
+   "🥚"
+  ],
+  [
+   "Ce gen are „zi”?",
+   "feminin",
+   [
+    "masculin",
+    "neutru",
+    "singular"
+   ],
+   "O zi, două zile.",
+   "📅"
+  ],
+  [
+   "Ce gen are „cuib”?",
+   "neutru",
+   [
+    "masculin",
+    "feminin",
+    "plural"
+   ],
+   "Un cuib, două cuiburi.",
+   "🪺"
+  ],
+  [
+   "Ce gen are „ac”?",
+   "neutru",
+   [
+    "masculin",
+    "feminin",
+    "singular"
+   ],
+   "Un ac, două ace.",
+   "🪡"
+  ],
+  [
+   "Ce gen are „pui”?",
+   "masculin",
+   [
+    "feminin",
+    "neutru",
+    "plural"
+   ],
+   "Un pui, doi pui.",
+   "🐥"
+  ],
+  [
+   "Ce gen are „nucă”?",
+   "feminin",
+   [
+    "masculin",
+    "neutru",
+    "singular"
+   ],
+   "O nucă, două nuci.",
+   "🌰"
+  ],
+  [
+   "Ce gen are „nuc” (copacul)?",
+   "masculin",
+   [
+    "feminin",
+    "neutru",
+    "plural"
+   ],
+   "Un nuc, doi nuci.",
+   "🌳"
+  ],
+  [
+   "Ce gen are „ochelari”, care are doar plural?",
+   "masculin",
+   [
+    "feminin",
+    "neutru",
+    "singular"
+   ],
+   "Doi ochelari… ca la masculin.",
+   "👓"
+  ],
+  [
+   "Care propoziție are toate cuvintele potrivite după gen?",
+   "O fetiță veselă cântă un cântec frumos.",
+   [
+    "Un fetiță vesel cântă o cântec frumoasă.",
+    "O fetiță vesel cântă un cântec frumoasă.",
+    "Un fetiță veselă cântă o cântec frumos."
+   ],
+   "Fetiță – feminin, cântec – neutru.",
+   "🎵"
+  ],
+  [
+   "Care propoziție are toate cuvintele potrivite după gen?",
+   "Doi băieți înalți duc două scaune grele.",
+   [
+    "Două băieți înalte duc doi scaune grei.",
+    "Doi băieți înalte duc două scaune grei.",
+    "Doi băieți înalți duc doi scaune grei."
+   ],
+   "Băieți – masculin, scaune – neutru.",
+   "🪑"
+  ],
+  [
+   "Ce cuvânt se potrivește? „Bunicul are o grădină ___.”",
+   "mare și frumoasă",
+   [
+    "mare și frumos",
+    "mari și frumoși",
+    "mare și frumoși"
+   ],
+   "Grădină e feminin.",
+   "🌻"
+  ],
+  [
+   "Ce cuvânt se potrivește? „În curte e un câine ___.”",
+   "mic și vesel",
+   [
+    "mică și veselă",
+    "mici și vesele",
+    "mică și vesel"
+   ],
+   "Câine e masculin.",
+   "🐕"
+  ],
+  [
+   "Ce cuvânt se potrivește? „Am două creioane ___.”",
+   "colorate",
+   [
+    "colorați",
+    "colorat",
+    "colorată"
+   ],
+   "La plural, neutrul se potrivește ca femininul.",
+   "🖍️"
+  ],
+  [
+   "Ce cuvânt se potrivește? „Am un creion ___.”",
+   "colorat",
+   [
+    "colorată",
+    "colorați",
+    "colorate"
+   ],
+   "La singular, neutrul se potrivește ca masculinul.",
+   "✏️"
+  ],
+  [
+   "Care e perechea feminină potrivită pentru „Un învățător bun”?",
+   "O învățătoare bună",
+   [
+    "O învățătoare bun",
+    "Un învățătoare bună",
+    "O învățătoră bună"
+   ],
+   "Și „bun” devine „bună”.",
+   "👩‍🏫"
+  ],
+  [
+   "Care e perechea feminină potrivită pentru „Un leu puternic”?",
+   "O leoaică puternică",
+   [
+    "O leoaică puternic",
+    "Un leoaică puternică",
+    "O leuă puternică"
+   ],
+   "Leu – leoaică.",
+   "🦁"
+  ],
+  [
+   "Care e perechea masculină potrivită pentru „O vecină harnică”?",
+   "Un vecin harnic",
+   [
+    "Un vecin harnică",
+    "O vecin harnic",
+    "Un vecinoi harnic"
+   ],
+   "Vecină – vecin.",
+   "🏘️"
+  ],
+  [
+   "Care pereche are cuvinte cu totul diferite?",
+   "tată – mamă",
+   [
+    "elev – elevă",
+    "bunic – bunică",
+    "vecin – vecină"
+   ],
+   "Nu seamănă deloc.",
+   "👨‍👩"
+  ],
+  [
+   "Care pereche are cuvinte cu totul diferite?",
+   "berbec – oaie",
+   [
+    "lup – lupoaică",
+    "leu – leoaică",
+    "urs – ursoaică"
+   ],
+   "Nu seamănă deloc.",
+   "🐑"
+  ],
+  [
+   "Care pereche se formează adăugând „-oaică”?",
+   "urs – ursoaică",
+   [
+    "tată – mamă",
+    "frate – soră",
+    "cocoș – găină"
+   ],
+   "Urs, ursoaică.",
+   "🐻"
+  ],
+  [
+   "Câte substantive de genul neutru sunt în „ou, pom, caiet, masă, scaun”?",
+   "3",
+   [
+    "2",
+    "4",
+    "1"
+   ],
+   "Ou, caiet, scaun.",
+   "🔢"
+  ],
+  [
+   "Câte substantive de genul feminin sunt în „stea, nor, fată, joc, casă”?",
+   "3",
+   [
+    "2",
+    "4",
+    "1"
+   ],
+   "Stea, fată, casă.",
+   "🔢"
+  ],
+  [
+   "Câte substantive de genul masculin sunt în „lup, carte, pom, ou, cal”?",
+   "3",
+   [
+    "2",
+    "4",
+    "1"
+   ],
+   "Lup, pom, cal.",
+   "🔢"
+  ],
+  [
+   "De ce spunem că „masa” are gen, deși nu e nici băiat, nici fată?",
+   "genul arată cum se potrivesc cuvintele",
+   [
+    "masa e o fată",
+    "genul arată mărimea lucrului",
+    "genul arată culoarea"
+   ],
+   "O masă rotundă, două mese rotunde.",
+   "🤔"
+  ],
+  [
+   "Ce gen are un cuvânt la care spui „un … frumos” și „două … frumoase”?",
+   "neutru",
+   [
+    "masculin",
+    "feminin",
+    "nu are gen"
+   ],
+   "Ex.: un cântec frumos, două cântece frumoase.",
+   "🎶"
+  ],
+  [
+   "Ce gen are un cuvânt la care spui „o … frumoasă” și „două … frumoase”?",
+   "feminin",
+   [
+    "masculin",
+    "neutru",
+    "nu are gen"
+   ],
+   "Ex.: o floare frumoasă, două flori frumoase.",
+   "🌸"
+  ],
+  [
+   "Ce gen are un cuvânt la care spui „un … frumos” și „doi … frumoși”?",
+   "masculin",
+   [
+    "feminin",
+    "neutru",
+    "nu are gen"
+   ],
+   "Ex.: un pom frumos, doi pomi frumoși.",
+   "🌳"
+  ],
+  [
+   "Ce corectezi în „Bunica are doi găini.”?",
+   "„doi” devine „două”",
+   [
+    "„găini” devine „găină”",
+    "„bunica” devine „bunicul”",
+    "nimic"
+   ],
+   "Găină e feminin: două găini.",
+   "🐔"
+  ],
+  [
+   "Ce corectezi în „Am cumpărat două ardei.”?",
+   "„două” devine „doi”",
+   [
+    "„ardei” devine „ardeie”",
+    "„am cumpărat” devine „cumpăr”",
+    "nimic"
+   ],
+   "Ardei e masculin.",
+   "🫑"
+  ],
+  [
+   "Ce corectezi în „Am găsit doi cuiburi.”?",
+   "„doi” devine „două”",
+   [
+    "„cuiburi” devine „cuib”",
+    "„am găsit” devine „găsesc”",
+    "nimic"
+   ],
+   "Cuib e neutru: două cuiburi.",
+   "🪺"
+  ],
+  [
+   "Ce corectezi în „Am o pix albastru.”?",
+   "„o” devine „un”",
+   [
+    "„pix” devine „pixă”",
+    "„albastru” devine „albastră”",
+    "nimic"
+   ],
+   "Pix e neutru: un pix.",
+   "🖊️"
+  ],
+  [
+   "Care cuvânt de genul feminin vine de la „pictor”?",
+   "pictoriță",
+   [
+    "pictoră",
+    "pictoaică",
+    "pictoresă"
+   ],
+   "Pictor – pictoriță.",
+   "🎨"
+  ],
+  [
+   "Care cuvânt de genul feminin vine de la „actor”?",
+   "actriță",
+   [
+    "actoră",
+    "actoaică",
+    "actoriță"
+   ],
+   "Actor – actriță.",
+   "🎭"
+  ],
+  [
+   "Care cuvânt de genul feminin vine de la „doctor”?",
+   "doctoriță",
+   [
+    "doctoră",
+    "doctoaică",
+    "doctoare"
+   ],
+   "Doctor – doctoriță.",
+   "🩺"
+  ],
+  [
+   "Care cuvânt de genul feminin vine de la „rege”?",
+   "regină",
+   [
+    "regă",
+    "regoaică",
+    "regiță"
+   ],
+   "Rege – regină.",
+   "👑"
+  ],
+  [
+   "Care cuvânt de genul feminin vine de la „împărat”?",
+   "împărăteasă",
+   [
+    "împărată",
+    "împărătoaică",
+    "împărățiță"
+   ],
+   "Împărat – împărăteasă.",
+   "👑"
+  ],
+  [
+   "Ce gen au toate cuvintele din „o lalea, o garoafă, o narcisă”?",
+   "feminin",
+   [
+    "masculin",
+    "neutru",
+    "plural"
+   ],
+   "Toate spun „o”.",
+   "🌷"
+  ],
+  [
+   "Ce gen au toate cuvintele din „un pix, un caiet, un penar”?",
+   "neutru",
+   [
+    "masculin",
+    "feminin",
+    "nu putem ști"
+   ],
+   "Două pixuri, două caiete, două penare.",
+   "✏️"
+  ],
+  [
+   "De ce nu ne ajunge doar „un” ca să știm genul?",
+   "și masculinul, și neutrul spun „un”",
+   [
+    "doar femininul spune „un”",
+    "„un” arată pluralul",
+    "„un” arată femininul"
+   ],
+   "Numărăm până la doi!",
+   "🤔"
+  ],
+  [
+   "Ce cuvânt ne ajută să deosebim masculinul de neutru?",
+   "doi sau două",
+   [
+    "un sau o",
+    "el sau ea",
+    "mic sau mare"
+   ],
+   "Doi pomi (m), două scaune (n).",
+   "🔢"
+  ],
+  [
+   "Ce gen are „cântec”?",
+   "neutru",
+   [
+    "masculin",
+    "feminin",
+    "plural"
+   ],
+   "Un cântec, două cântece.",
+   "🎵"
+  ],
+  [
+   "Ce gen are „cireș” (copacul)?",
+   "masculin",
+   [
+    "feminin",
+    "neutru",
+    "plural"
+   ],
+   "Un cireș, doi cireși.",
+   "🌳"
+  ],
+  [
+   "Ce gen are „cireașă” (fructul)?",
+   "feminin",
+   [
+    "masculin",
+    "neutru",
+    "singular"
+   ],
+   "O cireașă, două cireșe.",
+   "🍒"
+  ],
+  [
+   "Ce corectezi în „Am văzut o fluture galbenă.”?",
+   "„o fluture galbenă” devine „un fluture galben”",
+   [
+    "„fluture” devine „flutură”",
+    "„am văzut” devine „văd”",
+    "nimic"
+   ],
+   "Fluture e masculin.",
+   "🦋"
+  ],
+  [
+   "Care propoziție are cuvintele potrivite după gen?",
+   "Două ouă mari sunt în cuib.",
+   [
+    "Doi ouă mari sunt în cuib.",
+    "Două ou mari sunt în cuib.",
+    "Doi ou mare sunt în cuib."
+   ],
+   "Ou e neutru: două ouă.",
+   "🥚"
+  ]
+ ]
+}

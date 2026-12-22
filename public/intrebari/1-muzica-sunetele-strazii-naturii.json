@@ -1,0 +1,1671 @@
+{
+ "id": "1-muzica-sunetele-strazii-naturii",
+ "titlu": "Sunetele străzii, ale clasei și ale naturii",
+ "clasa": 1,
+ "materie": "muzica",
+ "usor": [
+  [
+   "Ce sunet ne anunță pauza?",
+   "clopoțelul",
+   [
+    "claxonul",
+    "tunetul",
+    "lătratul"
+   ],
+   "Clopoțelul de pauză sună la școală.",
+   "🔔"
+  ],
+  [
+   "Unde auzim clopoțelul de pauză?",
+   "la școală",
+   [
+    "în pădure",
+    "pe lac",
+    "pe munte"
+   ],
+   "Clopoțelul sună la școală."
+  ],
+  [
+   "Cine țârâie seara în iarbă?",
+   "greierii",
+   [
+    "mașinile",
+    "scaunele",
+    "peștii"
+   ],
+   "Greierii țârâie seara.",
+   "🦗"
+  ],
+  [
+   "Ce face apa pârâului?",
+   "susură",
+   [
+    "claxonează",
+    "latră",
+    "piuie"
+   ],
+   "Pârâul susură.",
+   "🏞️"
+  ],
+  [
+   "Cine cântă dimineața, în curte?",
+   "cocoșul",
+   [
+    "bufnița",
+    "greierele",
+    "liliacul"
+   ],
+   "Cocoșul cântă înainte să răsară soarele.",
+   "🐓"
+  ],
+  [
+   "Ce face câinele?",
+   "latră",
+   [
+    "mugește",
+    "ciripește",
+    "susură"
+   ],
+   "Câinele latră.",
+   "🐕"
+  ],
+  [
+   "Ce fac păsărelele?",
+   "ciripesc",
+   [
+    "latră",
+    "mugesc",
+    "claxonează"
+   ],
+   "Păsărelele ciripesc.",
+   "🐦"
+  ],
+  [
+   "Ce fac frunzele în vânt?",
+   "foșnesc",
+   [
+    "latră",
+    "claxonează",
+    "sună ca un clopoțel"
+   ],
+   "Frunzele foșnesc.",
+   "🍃"
+  ],
+  [
+   "Auzi claxoane și frâne. Unde ești?",
+   "pe stradă",
+   [
+    "în pădure",
+    "în clasă",
+    "la pârâu"
+   ],
+   "Claxonul și frânele sunt sunete ale străzii.",
+   "🚗"
+  ],
+  [
+   "Auzi foșnet de pagini și cretă pe tablă. Unde ești?",
+   "în clasă",
+   [
+    "pe stradă",
+    "la mare",
+    "în pădure"
+   ],
+   "Sunt sunete ale clasei."
+  ],
+  [
+   "Auzi susurul pârâului și ciripit. Unde ești?",
+   "în natură",
+   [
+    "în clasă",
+    "în autobuz",
+    "în magazin"
+   ],
+   "Sunt sunete ale naturii."
+  ],
+  [
+   "Ce sunet face creta pe tablă?",
+   "scârțâie",
+   [
+    "latră",
+    "susură",
+    "piuie"
+   ],
+   "Creta scârțâie pe tablă."
+  ],
+  [
+   "Ce fac paginile cărții când le întoarcem?",
+   "foșnesc",
+   [
+    "claxonează",
+    "latră",
+    "țârâie"
+   ],
+   "Paginile foșnesc.",
+   "📖"
+  ],
+  [
+   "Ce sunet face mașina pe stradă?",
+   "motorul torcând",
+   [
+    "ciripit",
+    "susur",
+    "mugetul"
+   ],
+   "Motorul mașinii se aude pe stradă.",
+   "🚗"
+  ],
+  [
+   "Pe stradă, claxonul ne...",
+   "avertizează",
+   [
+    "adoarme",
+    "învață să cântăm",
+    "liniștește"
+   ],
+   "Claxonul ne spune să fim atenți."
+  ],
+  [
+   "De ce piuie unele semafoare?",
+   "ajută nevăzătorii",
+   [
+    "cântă o melodie",
+    "sperie porumbeii",
+    "anunță pauza"
+   ],
+   "Semaforul care piuie îi ajută pe cei care nu văd.",
+   "🚦"
+  ],
+  [
+   "Ce ne cere sirena ambulanței?",
+   "să facem loc",
+   [
+    "să cântăm",
+    "să dormim",
+    "să ne jucăm"
+   ],
+   "Sirena cere să facem loc.",
+   "🚑"
+  ],
+  [
+   "Unde auzi greierii țârâind?",
+   "în natură",
+   [
+    "în clasă",
+    "la semafor",
+    "în autobuz"
+   ],
+   "Greierii trăiesc în iarbă."
+  ],
+  [
+   "Ce se aude când tragem scaunele în clasă?",
+   "un scârțâit",
+   [
+    "un ciripit",
+    "un susur",
+    "un lătrat"
+   ],
+   "Scaunele trase scârțâie.",
+   "🪑"
+  ],
+  [
+   "Fiecare loc are sunetele lui.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Clasa, strada și natura au sunete diferite."
+  ],
+  [
+   "Putem afla unde suntem doar ascultând.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Sunetele ne spun unde suntem."
+  ],
+  [
+   "Clopoțelul de pauză se aude în pădure.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Clopoțelul de pauză se aude la școală."
+  ],
+  [
+   "Greierii țârâie dimineața, în clasă.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Greierii țârâie seara, în iarbă."
+  ],
+  [
+   "Cu ce ascultăm sunetele din jur?",
+   "cu urechile",
+   [
+    "cu ochii",
+    "cu nasul",
+    "cu mâinile"
+   ],
+   "Urechile sunt detectivii sunetelor.",
+   "👂"
+  ],
+  [
+   "Ce facem ca să ascultăm mai bine?",
+   "închidem ochii și stăm liniștiți",
+   [
+    "vorbim tare cu toți colegii",
+    "batem din palme cât mai tare, toți odată",
+    "fugim prin curte și strigăm"
+   ],
+   "Liniștea ne ajută să auzim."
+  ],
+  [
+   "Cum se aude un sunet apropiat?",
+   "tare",
+   [
+    "slab",
+    "deloc",
+    "de departe"
+   ],
+   "Sunetul apropiat se aude tare."
+  ],
+  [
+   "Cum se aude un sunet depărtat?",
+   "slab",
+   [
+    "tare",
+    "foarte tare",
+    "chiar lângă noi"
+   ],
+   "Sunetul depărtat se aude slab."
+  ],
+  [
+   "Sirena se aude tot mai tare. Ambulanța...",
+   "se apropie",
+   [
+    "se îndepărtează",
+    "stă pe loc",
+    "s-a oprit"
+   ],
+   "Sunetul crește când vine spre noi."
+  ],
+  [
+   "Ce sunet e al străzii?",
+   "claxonul",
+   [
+    "foșnetul paginilor",
+    "susurul pârâului",
+    "ciripitul"
+   ],
+   "Claxonul se aude pe stradă."
+  ],
+  [
+   "Ce sunet e al clasei?",
+   "clopoțelul de pauză",
+   [
+    "claxonul",
+    "susurul pârâului",
+    "mugetul vacii"
+   ],
+   "Clopoțelul anunță pauza."
+  ],
+  [
+   "Ce sunet e al naturii?",
+   "susurul pârâului",
+   [
+    "claxonul",
+    "clopoțelul de pauză",
+    "frâna autobuzului"
+   ],
+   "Pârâul e în natură."
+  ],
+  [
+   "Cine face „ham-ham”?",
+   "câinele",
+   [
+    "pisica",
+    "vaca",
+    "rața"
+   ],
+   "Câinele latră.",
+   "🐕"
+  ],
+  [
+   "Cine face „cucurigu”?",
+   "cocoșul",
+   [
+    "rața",
+    "câinele",
+    "greierele"
+   ],
+   "Cocoșul cântă cucurigu.",
+   "🐓"
+  ],
+  [
+   "Cine face „cip-cirip”?",
+   "păsărica",
+   [
+    "vaca",
+    "câinele",
+    "ursul"
+   ],
+   "Păsărica ciripește.",
+   "🐦"
+  ],
+  [
+   "Cine face „mor-mor”, mormăind?",
+   "ursul",
+   [
+    "pisica",
+    "puiul",
+    "greierele"
+   ],
+   "Ursul mormăie.",
+   "🐻"
+  ],
+  [
+   "Ce auzim pe stradă când merg oamenii?",
+   "pașii trecătorilor",
+   [
+    "susurul apei",
+    "țârâitul greierilor",
+    "foșnetul paginilor"
+   ],
+   "Pașii se aud pe trotuar.",
+   "👣"
+  ],
+  [
+   "Ce face un autobuz când oprește brusc?",
+   "frânele scârțâie",
+   [
+    "ciripește",
+    "susură",
+    "latră"
+   ],
+   "Frânele se aud pe stradă.",
+   "🚌"
+  ],
+  [
+   "Ce ne odihnește urechile?",
+   "sunetele liniștite ale naturii",
+   [
+    "claxoanele multe de pe stradă",
+    "sirenele ambulanțelor care trec",
+    "frânele"
+   ],
+   "Sunetele naturii sunt adesea liniștite."
+  ],
+  [
+   "Ce facem pe stradă, ca să fim în siguranță?",
+   "ascultăm mereu în jur",
+   [
+    "ne astupăm urechile",
+    "ascultăm muzică foarte tare",
+    "nu ne uităm"
+   ],
+   "Sunetele străzii ne țin în siguranță."
+  ],
+  [
+   "Ce animal face „miau”?",
+   "pisica",
+   [
+    "câinele",
+    "vaca",
+    "oaia"
+   ],
+   "Pisica miaună.",
+   "🐱"
+  ],
+  [
+   "Ce animal face „muuu”?",
+   "vaca",
+   [
+    "oaia",
+    "rața",
+    "pisica"
+   ],
+   "Vaca mugește.",
+   "🐄"
+  ],
+  [
+   "Ce animal face „mac-mac”?",
+   "rața",
+   [
+    "găina",
+    "vaca",
+    "câinele"
+   ],
+   "Rața măcăie.",
+   "🦆"
+  ],
+  [
+   "Ce animal face „behehe”?",
+   "oaia",
+   [
+    "vaca",
+    "calul",
+    "porcul"
+   ],
+   "Oaia behăie.",
+   "🐑"
+  ],
+  [
+   "Ce sunet face ploaia pe acoperiș?",
+   "ropotește, pic-pic",
+   [
+    "latră",
+    "claxonează",
+    "mugește"
+   ],
+   "Picăturile de ploaie bat pe acoperiș.",
+   "🌧️"
+  ],
+  [
+   "Ce sunet face vântul printre copaci?",
+   "vâjâie",
+   [
+    "latră",
+    "claxonează",
+    "sună ca clopoțelul"
+   ],
+   "Vântul vâjâie și frunzele foșnesc.",
+   "🌬️"
+  ],
+  [
+   "Cine ne învață să fim detectivi de sunete?",
+   "Noti",
+   [
+    "Labo",
+    "poștașul",
+    "șoferul"
+   ],
+   "Noti ne învață să ascultăm."
+  ],
+  [
+   "Ce înseamnă să fii detectiv de sunete?",
+   "să afli lucruri ascultând",
+   [
+    "să vorbești tare cu toată lumea",
+    "să alergi",
+    "să desenezi"
+   ],
+   "Ascultăm și ghicim."
+  ],
+  [
+   "Unde auzi cocoșul cântând?",
+   "la țară, în curte",
+   [
+    "în clasă",
+    "în autobuz",
+    "la semafor"
+   ],
+   "Cocoșul trăiește în curte."
+  ],
+  [
+   "Ce face semaforul pentru nevăzători?",
+   "piuie",
+   [
+    "ciripește",
+    "latră",
+    "cântă la chitară"
+   ],
+   "Sunetul le spune când pot trece."
+  ],
+  [
+   "Ce sunet e liniștit?",
+   "susurul pârâului",
+   [
+    "sirena",
+    "claxonul",
+    "frâna"
+   ],
+   "Pârâul susură liniștit."
+  ],
+  [
+   "Ce sunet e puternic?",
+   "sirena ambulanței",
+   [
+    "foșnetul frunzelor",
+    "susurul pârâului",
+    "foșnetul paginilor"
+   ],
+   "Sirena e puternică, ca s-o auzim toți."
+  ],
+  [
+   "Ce sunet auzim când ploaia se oprește și iese soarele, în pădure?",
+   "ciripitul păsărilor",
+   [
+    "claxoane",
+    "frâne",
+    "clopoțelul de pauză"
+   ],
+   "Păsările cântă în pădure."
+  ],
+  [
+   "Ce se aude când cineva bate la ușa clasei?",
+   "ciocănitul în ușă",
+   [
+    "susurul apei",
+    "țârâitul greierilor",
+    "mugetul"
+   ],
+   "Bătaia în ușă e un sunet al clasei.",
+   "🚪"
+  ],
+  [
+   "Câinele latră.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Lătratul e sunetul câinelui."
+  ],
+  [
+   "Ce sunet face vaca?",
+   "mugește",
+   [
+    "latră",
+    "miaună",
+    "ciripește"
+   ],
+   "Vaca face „muuu”.",
+   "🐄"
+  ]
+ ],
+ "normal": [
+  [
+   "Ce lipsește: Clasa: clopoțelul, paginile, ___ .",
+   "creta",
+   [
+    "claxonul",
+    "pârâul",
+    "greierii"
+   ],
+   "Creta scârțâie pe tablă."
+  ],
+  [
+   "Ce lipsește: Strada: claxonul, frânele, ___ .",
+   "semaforul",
+   [
+    "greierii",
+    "creta",
+    "pârâul"
+   ],
+   "Semaforul piuie pe stradă."
+  ],
+  [
+   "Ce lipsește: Natura: pârâul, frunzele, ___ .",
+   "greierii",
+   [
+    "claxonul",
+    "clopoțelul",
+    "scaunele"
+   ],
+   "Greierii țârâie în natură."
+  ],
+  [
+   "Care sunet NU e al clasei?",
+   "claxonul",
+   [
+    "clopoțelul",
+    "creta pe tablă",
+    "foșnetul paginilor"
+   ],
+   "Claxonul e un sunet al străzii."
+  ],
+  [
+   "Care sunet NU e al străzii?",
+   "țârâitul greierilor",
+   [
+    "claxonul",
+    "frânele",
+    "motorul"
+   ],
+   "Greierii sunt în natură."
+  ],
+  [
+   "Care sunet NU e al naturii?",
+   "frânele autobuzului",
+   [
+    "susurul pârâului",
+    "foșnetul frunzelor",
+    "cântecul cocoșului"
+   ],
+   "Frânele sunt pe stradă."
+  ],
+  [
+   "Ana aude cocoșul, câinele și pârâul. Unde e Ana?",
+   "la țară, în natură",
+   [
+    "în clasă",
+    "în centrul orașului, pe bulevard",
+    "în autobuz"
+   ],
+   "Sunt sunete ale naturii și ale satului."
+  ],
+  [
+   "Matei aude motoare, claxoane și sirene. Unde e Matei?",
+   "pe stradă, în oraș",
+   [
+    "în pădure",
+    "la pârâu",
+    "în clasă, la ora de citire"
+   ],
+   "Sunt sunete ale străzii."
+  ],
+  [
+   "Ioana aude scaune trase, pagini și clopoțelul. Unde e Ioana?",
+   "la școală",
+   [
+    "în pădure",
+    "la piață",
+    "pe stradă"
+   ],
+   "Sunt sunete ale clasei."
+  ],
+  [
+   "Sirena se aude tot mai încet. Ce face ambulanța?",
+   "se îndepărtează",
+   [
+    "se apropie",
+    "stă lângă noi",
+    "pornește lângă noi"
+   ],
+   "Sunetul scade când pleacă de la noi."
+  ],
+  [
+   "Ce sunete ne țin în siguranță pe stradă?",
+   "claxonul și sirena",
+   [
+    "foșnetul paginilor",
+    "ciripitul",
+    "susurul"
+   ],
+   "Ne avertizează să fim atenți."
+  ],
+  [
+   "De ce nu mergem pe stradă cu căștile foarte tare în urechi?",
+   "nu am mai auzi claxonul",
+   [
+    "ne-ar fi frig la urechi",
+    "am vedea mai prost strada",
+    "e prea liniștit"
+   ],
+   "Sunetele străzii ne țin în siguranță."
+  ],
+  [
+   "Auzi un claxon chiar lângă tine. Ce faci?",
+   "te oprești și te uiți atent",
+   [
+    "alergi pe stradă, fără să te uiți",
+    "închizi ochii",
+    "cânți"
+   ],
+   "Claxonul ne avertizează."
+  ],
+  [
+   "Auzi sirena unei ambulanțe. Ce face mașina în care ești?",
+   "face loc ambulanței",
+   [
+    "merge mai repede în fața ei",
+    "se oprește în mijlocul drumului",
+    "claxonează la ea"
+   ],
+   "Sirena cere să facem loc."
+  ],
+  [
+   "Cine are nevoie de semaforul care piuie?",
+   "oamenii care nu văd",
+   [
+    "păsările",
+    "câinii",
+    "mașinile"
+   ],
+   "Sunetul le arată când e verde."
+  ],
+  [
+   "Ce sunet ne spune că e dimineață la țară?",
+   "cântecul cocoșului",
+   [
+    "țârâitul greierilor",
+    "clopoțelul de pauză",
+    "claxonul taxiului"
+   ],
+   "Cocoșul cântă înainte de răsărit."
+  ],
+  [
+   "Ce sunet ne spune că e seară, vara, la țară?",
+   "țârâitul greierilor",
+   [
+    "cântecul cocoșului",
+    "clopoțelul de pauză",
+    "frânele"
+   ],
+   "Greierii țârâie seara."
+  ],
+  [
+   "Ce sunet ne spune că s-a terminat ora?",
+   "clopoțelul",
+   [
+    "cocoșul",
+    "pârâul",
+    "claxonul"
+   ],
+   "Clopoțelul anunță pauza."
+  ],
+  [
+   "Ce animal latră la poartă când vine cineva?",
+   "câinele",
+   [
+    "pisica",
+    "găina",
+    "rața"
+   ],
+   "Câinele ne anunță oaspeții."
+  ],
+  [
+   "Pe ce sunet te bazezi ca să știi că plouă, cu ochii închiși?",
+   "picăturile care bat în geam",
+   [
+    "claxonul",
+    "clopoțelul",
+    "scaunele"
+   ],
+   "Ploaia are sunetul ei."
+  ],
+  [
+   "Cum sunt de obicei sunetele naturii?",
+   "liniștite",
+   [
+    "foarte puternice, mereu",
+    "ca sirenele",
+    "ca frânele"
+   ],
+   "Sunetele naturii ne odihnesc."
+  ],
+  [
+   "Cum sunt multe sunete ale străzii?",
+   "puternice și grăbite",
+   [
+    "foarte liniștite",
+    "ca susurul",
+    "ca foșnetul"
+   ],
+   "Strada e plină de motoare și claxoane."
+  ],
+  [
+   "Care pereche e corectă?",
+   "greieri, seara",
+   [
+    "cocoș, seara",
+    "clopoțel, în pădure",
+    "claxon, în clasă"
+   ],
+   "Greierii țârâie seara."
+  ],
+  [
+   "Care animal NU se aude de obicei în oraș, pe stradă?",
+   "cocoșul",
+   [
+    "porumbelul",
+    "câinele",
+    "vrabia"
+   ],
+   "Cocoșul trăiește la țară."
+  ],
+  [
+   "Ce sunet poate fi și la țară, și în oraș?",
+   "lătratul câinelui",
+   [
+    "claxonul taxiului",
+    "susurul pârâului de munte",
+    "mugetul vacii pe bulevard"
+   ],
+   "Câini sunt și la țară, și la oraș."
+  ],
+  [
+   "Ce sunet se aude mai tare: claxonul de lângă tine sau cel de pe strada de alături?",
+   "cel de lângă tine",
+   [
+    "cel de pe strada de alături",
+    "la fel",
+    "niciunul"
+   ],
+   "Sunetul apropiat e mai tare."
+  ],
+  [
+   "Clopoțelul de pauză se aude slab. Ce poți spune?",
+   "e departe",
+   [
+    "e chiar lângă tine",
+    "e stricat sigur",
+    "nu există"
+   ],
+   "Sunetul depărtat e slab."
+  ],
+  [
+   "Ce face un bun detectiv de sunete?",
+   "ascultă cu atenție",
+   [
+    "vorbește tare",
+    "își acoperă urechile",
+    "nu ascultă"
+   ],
+   "Ascultarea atentă ne spune multe."
+  ],
+  [
+   "Ce sunet e de la clasă, dar nu de la stradă?",
+   "scârțâitul cretei",
+   [
+    "claxonul",
+    "frânele",
+    "sirena"
+   ],
+   "Creta e pe tablă, în clasă."
+  ],
+  [
+   "Ce sunet e de la stradă, dar nu de la clasă?",
+   "frânele mașinii",
+   [
+    "foșnetul paginilor",
+    "scaunele trase",
+    "clopoțelul"
+   ],
+   "Frânele sunt pe stradă."
+  ],
+  [
+   "Ce sunet e din natură, dar nu din clasă?",
+   "susurul pârâului",
+   [
+    "clopoțelul",
+    "creta",
+    "scaunele"
+   ],
+   "Pârâul e în natură."
+  ],
+  [
+   "Vlad aude „cip-cirip” și frunze foșnind. Unde se plimbă?",
+   "prin parc sau prin pădure",
+   [
+    "pe autostradă, cu mașina",
+    "în clasă, la un test greu",
+    "în metrou"
+   ],
+   "Sunete ale naturii."
+  ],
+  [
+   "Sara aude motoare și pași grăbiți. Unde e?",
+   "pe stradă",
+   [
+    "într-o pădure liniștită",
+    "la pârâu",
+    "pe o pajiște"
+   ],
+   "Sunete ale străzii."
+  ],
+  [
+   "De ce sună clopoțelul la școală?",
+   "ca să anunțe pauza sau ora",
+   [
+    "ca să trezească păsările",
+    "ca să oprească mașinile",
+    "ca să cânte greierii"
+   ],
+   "Clopoțelul ne spune ce urmează."
+  ],
+  [
+   "De ce claxonează un șofer?",
+   "ca să avertizeze",
+   [
+    "ca să cânte",
+    "ca să adoarmă copiii",
+    "ca să cheme pisica"
+   ],
+   "Claxonul ne cere atenție."
+  ],
+  [
+   "De ce are ambulanța sirenă?",
+   "ca toți să-i facă loc",
+   [
+    "ca să cânte",
+    "ca să trezească cocoșii",
+    "ca să sperie păsările"
+   ],
+   "Sirena cere să facem loc."
+  ],
+  [
+   "Greierii, pârâul, frunzele: ce au în comun?",
+   "sunt sunete ale naturii",
+   [
+    "sunt sunete ale străzii",
+    "sunt sunete ale clasei",
+    "sunt instrumente"
+   ],
+   "Toate se aud în natură."
+  ],
+  [
+   "Clopoțelul, creta, paginile: ce au în comun?",
+   "sunt sunete ale clasei",
+   [
+    "sunt sunete ale naturii",
+    "sunt sunete ale străzii",
+    "sunt animale"
+   ],
+   "Toate se aud la școală."
+  ],
+  [
+   "Claxonul, frânele, semaforul: ce au în comun?",
+   "sunt sunete ale străzii",
+   [
+    "sunt sunete ale naturii",
+    "sunt sunete ale clasei",
+    "sunt păsări"
+   ],
+   "Toate se aud pe stradă."
+  ],
+  [
+   "Un sunet care se aude tot mai tare...",
+   "se apropie",
+   [
+    "se îndepărtează",
+    "se oprește",
+    "dispare"
+   ],
+   "Sunetul crește când vine spre noi."
+  ],
+  [
+   "Un sunet care se aude tot mai slab...",
+   "se îndepărtează",
+   [
+    "se apropie",
+    "e chiar lângă noi",
+    "pornește acum"
+   ],
+   "Sunetul scade când pleacă."
+  ],
+  [
+   "Unde e mai liniștit: în pădure sau pe bulevard?",
+   "în pădure",
+   [
+    "pe bulevard",
+    "la fel",
+    "în trafic"
+   ],
+   "Natura are sunete liniștite."
+  ],
+  [
+   "Ascultăm cu ochii închiși. Auzim „muuu” și „behehe”. Unde suntem?",
+   "la fermă, la țară",
+   [
+    "în clasă",
+    "în metrou",
+    "la cinema"
+   ],
+   "Vaca și oaia sunt la fermă."
+  ],
+  [
+   "Ce sunet poate fi pe stradă și ne spune să ne ferim?",
+   "claxonul",
+   [
+    "foșnetul frunzelor",
+    "ciripitul",
+    "susurul"
+   ],
+   "Claxonul avertizează."
+  ],
+  [
+   "Ce sunet ne spune că un coleg scrie pe tablă?",
+   "scârțâitul cretei",
+   [
+    "foșnetul frunzelor",
+    "lătratul",
+    "claxonul"
+   ],
+   "Creta scârțâie pe tablă."
+  ],
+  [
+   "Ce sunet ne spune că un coleg citește?",
+   "foșnetul paginilor",
+   [
+    "frâna",
+    "claxonul",
+    "mugetul"
+   ],
+   "Paginile foșnesc când citim."
+  ],
+  [
+   "Pârâul susură, iar vântul...",
+   "vâjâie",
+   [
+    "latră",
+    "claxonează",
+    "piuie"
+   ],
+   "Vântul vâjâie."
+  ],
+  [
+   "Câinele latră, iar pisica...",
+   "miaună",
+   [
+    "mugește",
+    "susură",
+    "claxonează"
+   ],
+   "Pisica miaună."
+  ],
+  [
+   "Cocoșul cântă, iar găina...",
+   "cotcodăcește",
+   [
+    "mugește",
+    "latră",
+    "behăie"
+   ],
+   "Găina cotcodăcește.",
+   "🐔"
+  ],
+  [
+   "Sunetele naturii ne odihnesc urechile.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Sunt adesea liniștite."
+  ],
+  [
+   "Pe stradă e bine să nu ascultăm nimic din jur.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Pe stradă ascultăm mereu în jur."
+  ],
+  [
+   "Semaforul care piuie este un sunet din natură.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Este un sunet al străzii."
+  ],
+  [
+   "Ce fel de sunet e cântecul cocoșului?",
+   "din natură",
+   [
+    "al străzii",
+    "al clasei",
+    "al unei mașini"
+   ],
+   "Cocoșul e o viețuitoare."
+  ],
+  [
+   "Ce faci când auzi clopoțelul de intrare la oră?",
+   "intri în clasă",
+   [
+    "pleci acasă",
+    "te ascunzi",
+    "alergi pe stradă"
+   ],
+   "Clopoțelul ne cheamă la oră."
+  ],
+  [
+   "Auzi „ting-ting” la tramvai pe stradă. Ce sunet e?",
+   "un sunet al străzii",
+   [
+    "un sunet al naturii",
+    "un sunet al clasei",
+    "un animal"
+   ],
+   "Tramvaiul e pe stradă.",
+   "🚋"
+  ]
+ ],
+ "greu": [
+  [
+   "Ce sunet nu se potrivește cu celelalte?",
+   "claxonul",
+   [
+    "foșnetul frunzelor",
+    "susurul pârâului",
+    "ciripitul"
+   ],
+   "Claxonul e al străzii, celelalte ale naturii."
+  ],
+  [
+   "Care sunet nu se aude în clasă, ca celelalte?",
+   "greierii",
+   [
+    "clopoțelul de pauză",
+    "creta pe tablă",
+    "scaunele trase"
+   ],
+   "Greierii sunt în natură, celelalte în clasă."
+  ],
+  [
+   "Care sunet nu e al străzii, ca celelalte?",
+   "foșnetul paginilor",
+   [
+    "claxonul",
+    "frânele",
+    "motorul mașinii"
+   ],
+   "Paginile sunt în clasă, celelalte pe stradă."
+  ],
+  [
+   "Andrei aude întâi cocoșul, apoi clopoțelul de la școală. Ce s-a întâmplat?",
+   "a plecat de acasă, de la țară, la școală",
+   [
+    "a stat toată ziua în pădure, la cules",
+    "a dormit toată ziua în clasă, în bancă, singur",
+    "a stat acasă, lângă pârâu, toată ziua"
+   ],
+   "Sunetele arată locurile prin care trece."
+  ],
+  [
+   "Maria aude întâi frâne și claxoane, apoi frunze și păsări. Unde a ajuns?",
+   "în parc",
+   [
+    "în clasă",
+    "pe autostradă",
+    "în magazin"
+   ],
+   "A trecut de pe stradă în parc."
+  ],
+  [
+   "Ce două sunete ne spun să fim atenți la siguranță?",
+   "claxonul și sirena",
+   [
+    "ciripitul și susurul",
+    "foșnetul și creta",
+    "clopoțelul și greierii"
+   ],
+   "Ne avertizează pe stradă."
+  ],
+  [
+   "Ce sunet te ajută dacă nu vezi semaforul?",
+   "semaforul care piuie",
+   [
+    "claxonul de departe",
+    "țârâitul greierilor",
+    "foșnetul frunzelor"
+   ],
+   "Piuitul arată când putem trece."
+  ],
+  [
+   "Sirena se aude întâi slab, apoi tare, apoi iar slab. Ce a făcut ambulanța?",
+   "s-a apropiat, a trecut și s-a îndepărtat",
+   [
+    "a stat pe loc tot timpul",
+    "doar s-a îndepărtat de noi",
+    "doar s-a apropiat, apoi s-a oprit lângă noi"
+   ],
+   "Tare = aproape, slab = departe."
+  ],
+  [
+   "Un câine latră tot mai tare. Ce faci, ca un detectiv?",
+   "înțelegi că se apropie",
+   [
+    "înțelegi că pleacă departe",
+    "înțelegi că doarme liniștit",
+    "nu înțelegi nimic din sunet"
+   ],
+   "Sunetul crește când se apropie."
+  ],
+  [
+   "Ce ar auzi un copil la ora 7 dimineața, la bunici, la țară?",
+   "cocoșul cântând",
+   [
+    "greierii țârâind la miezul nopții",
+    "clopoțelul școlii în curte",
+    "sirena metroului"
+   ],
+   "Cocoșul cântă dimineața."
+  ],
+  [
+   "Ce ar auzi un copil seara, vara, pe prispa bunicilor?",
+   "greierii țârâind",
+   [
+    "clopoțelul de pauză",
+    "creta pe tablă",
+    "frânele autobuzului de școală"
+   ],
+   "Greierii țârâie seara."
+  ],
+  [
+   "De ce e periculos să traversăm cu căștile în urechi, cu muzică tare?",
+   "nu auzim claxonul și mașinile",
+   [
+    "auzim mult prea bine toată strada",
+    "vedem mai puțin semaforul",
+    "nu e deloc periculos așa"
+   ],
+   "Pe stradă ascultăm în jur."
+  ],
+  [
+   "Ce sunet e mai bine să-l auzi devreme, ca să fii în siguranță?",
+   "sirena care se apropie",
+   [
+    "foșnetul frunzelor",
+    "ciripitul",
+    "susurul pârâului"
+   ],
+   "Facem loc la timp."
+  ],
+  [
+   "Ce înseamnă că fiecare loc are sunetele lui?",
+   "după sunete putem ghici locul",
+   [
+    "toate locurile sună exact la fel",
+    "sunetele nu ne spun nimic despre loc",
+    "doar clasa are sunete, restul nu"
+   ],
+   "Ascultăm și aflăm unde suntem."
+  ],
+  [
+   "Ce sunet e potrivit și pentru clasă, și pentru natură?",
+   "ciripitul păsărilor",
+   [
+    "claxonul mașinilor grăbite",
+    "frânele autobuzului",
+    "sirena ambulanței"
+   ],
+   "Prin geam auzim și natura."
+  ],
+  [
+   "Cum ți-ai da seama, cu ochii închiși, că ești lângă un pârâu?",
+   "aud susurul apei",
+   [
+    "aud clopoțelul",
+    "aud creta",
+    "aud frânele"
+   ],
+   "Pârâul susură."
+  ],
+  [
+   "Cum ți-ai da seama, cu ochii închiși, că e pauză la școală?",
+   "aud clopoțelul și copiii vorbind",
+   [
+    "aud greierii din iarbă, noaptea",
+    "aud susurul pârâului din pădure",
+    "aud cocoșul din curte, dimineața"
+   ],
+   "Clopoțelul anunță pauza."
+  ],
+  [
+   "Cum ți-ai da seama, cu ochii închiși, că ești lângă o stație de autobuz?",
+   "aud frâne, motoare și pași",
+   [
+    "aud susur și ciripit",
+    "aud creta",
+    "aud greierii"
+   ],
+   "Sunete ale străzii."
+  ],
+  [
+   "Ce sunet poate fi și pe stradă, și în parc?",
+   "pașii oamenilor",
+   [
+    "creta pe tablă",
+    "clopoțelul de pauză",
+    "foșnetul paginilor de caiet la oră"
+   ],
+   "Oamenii merg și pe stradă, și în parc."
+  ],
+  [
+   "Ce sunet din clasă ne poate deranja urechile?",
+   "creta care scârțâie tare",
+   [
+    "foșnetul încet al paginilor",
+    "vocea calmă a învățătoarei",
+    "liniștea"
+   ],
+   "Scârțâitul e neplăcut."
+  ],
+  [
+   "Care pereche sunet–loc e greșită?",
+   "greierii, clasa",
+   [
+    "clopoțelul, școala",
+    "claxonul, strada",
+    "pârâul, natura"
+   ],
+   "Greierii sunt în natură."
+  ],
+  [
+   "Care pereche sunet–loc e corectă?",
+   "frânele, strada",
+   [
+    "creta, pădurea",
+    "cocoșul, clasa",
+    "semaforul, pârâul"
+   ],
+   "Frânele se aud pe stradă."
+  ],
+  [
+   "Care pereche sunet–moment e corectă?",
+   "cocoșul, dimineața",
+   [
+    "greierii, dimineața la școală",
+    "clopoțelul, noaptea",
+    "cocoșul, miezul nopții"
+   ],
+   "Cocoșul cântă dimineața."
+  ],
+  [
+   "Un pisoi miaună slab, apoi tot mai tare. Ce face?",
+   "vine spre tine",
+   [
+    "pleacă",
+    "doarme",
+    "tace"
+   ],
+   "Sunetul crește când se apropie."
+  ],
+  [
+   "Toba de la parada din oraș se aude tot mai slab. Ce face parada?",
+   "se îndepărtează",
+   [
+    "se apropie",
+    "s-a oprit lângă noi",
+    "începe acum"
+   ],
+   "Sunetul depărtat e slab."
+  ],
+  [
+   "Auzi „pic-pic-pic” pe geam și „vâjj” printre copaci. Ce vreme e?",
+   "ploaie cu vânt",
+   [
+    "soare și liniște",
+    "ninsoare fără vânt",
+    "e noapte senină"
+   ],
+   "Sunetele ne spun vremea."
+  ],
+  [
+   "Ce sunet ne spune că pe stradă cineva are nevoie urgentă de ajutor?",
+   "sirena ambulanței",
+   [
+    "claxonul unui taxi care salută",
+    "motorul care pornește",
+    "pașii trecătorilor"
+   ],
+   "Ambulanța merge să ajute."
+  ],
+  [
+   "Ce sunet e făcut de oameni ca să ajute alți oameni?",
+   "semaforul care piuie",
+   [
+    "țârâitul greierilor",
+    "ciripitul",
+    "susurul"
+   ],
+   "Semaforul piuie pentru nevăzători."
+  ],
+  [
+   "Ce sunet e făcut de un animal?",
+   "lătratul",
+   [
+    "claxonul",
+    "scârțâitul cretei",
+    "frâna"
+   ],
+   "Câinele latră."
+  ],
+  [
+   "Ce sunet e făcut de apă?",
+   "susurul",
+   [
+    "ciripitul",
+    "lătratul",
+    "scârțâitul"
+   ],
+   "Pârâul susură."
+  ],
+  [
+   "Ce sunet e făcut de vânt și frunze?",
+   "foșnetul",
+   [
+    "lătratul",
+    "claxonul",
+    "țârâitul"
+   ],
+   "Frunzele foșnesc în vânt."
+  ],
+  [
+   "Ce sunet e făcut de un obiect din clasă?",
+   "scârțâitul scaunului",
+   [
+    "ciripitul",
+    "susurul",
+    "lătratul"
+   ],
+   "Scaunul tras scârțâie."
+  ],
+  [
+   "Ce sunet e făcut de o mașină?",
+   "claxonul",
+   [
+    "foșnetul paginilor",
+    "țârâitul",
+    "ciripitul"
+   ],
+   "Mașina claxonează."
+  ],
+  [
+   "Grupează: claxon, cocoș, cretă. Câte locuri diferite sunt?",
+   "3",
+   [
+    "1",
+    "2",
+    "4"
+   ],
+   "Strada, natura, clasa."
+  ],
+  [
+   "Grupează: greieri, pârâu, frunze. Câte locuri diferite sunt?",
+   "1",
+   [
+    "2",
+    "3",
+    "4"
+   ],
+   "Toate sunt din natură."
+  ],
+  [
+   "Ai auzit 3 claxoane și 2 sirene pe stradă. Câte sunete ale străzii ai auzit?",
+   "5",
+   [
+    "3",
+    "2",
+    "6"
+   ],
+   "3 + 2 = 5."
+  ],
+  [
+   "Cocoșul a cântat de 4 ori, iar câinele a lătrat de 3 ori. Câte sunete ai auzit în total?",
+   "7",
+   [
+    "4",
+    "3",
+    "12"
+   ],
+   "4 + 3 = 7."
+  ],
+  [
+   "Clopoțelul sună la începutul și la sfârșitul fiecărei ore. Câte sunete de clopoțel sunt pentru 2 ore?",
+   "4",
+   [
+    "2",
+    "3",
+    "1"
+   ],
+   "2 + 2 = 4."
+  ],
+  [
+   "Ascultăm sunetele din jur doar cu ochii deschiși.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Cu ochii închiși ascultăm și mai bine."
+  ],
+  [
+   "Sirena care se aude tot mai tare ne spune că mașina se apropie.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Sunetul crește când se apropie."
+  ],
+  [
+   "Toate sunetele străzii sunt doar zgomot fără rost.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Unele ne țin în siguranță, ca claxonul și sirena."
+  ],
+  [
+   "Ce sunet ar auzi un copil la ora de muzică, dar nu la ora de liniște?",
+   "cântecul colegilor",
+   [
+    "creta, mereu",
+    "nicio voce",
+    "claxonul"
+   ],
+   "La muzică cântăm."
+  ],
+  [
+   "De ce ne odihnim mai bine lângă pârâu decât lângă o stradă aglomerată?",
+   "sunetele naturii sunt mai liniștite",
+   [
+    "strada e de fapt mult mai liniștită",
+    "pârâul e mai zgomotos decât strada",
+    "e exact la fel în ambele locuri"
+   ],
+   "Natura ne odihnește urechile."
+  ],
+  [
+   "Ce sunet ar fi ciudat să-l auzi în clasă, în timpul orei?",
+   "mugetul unei vaci",
+   [
+    "foșnetul paginilor",
+    "creta pe tablă",
+    "vocea învățătoarei"
+   ],
+   "Vaca e la fermă, nu în clasă."
+  ],
+  [
+   "Ce sunet ar fi ciudat să-l auzi în mijlocul pădurii?",
+   "clopoțelul de pauză",
+   [
+    "ciripitul",
+    "foșnetul frunzelor",
+    "susurul pârâului"
+   ],
+   "Clopoțelul e la școală."
+  ],
+  [
+   "Ce sunet ar fi ciudat să-l auzi pe trotuar, în oraș?",
+   "mugetul vacii",
+   [
+    "claxonul",
+    "pașii trecătorilor",
+    "frânele"
+   ],
+   "Vaca e la țară."
+  ],
+  [
+   "Ce sunet e cel mai tare?",
+   "sirena de lângă tine",
+   [
+    "foșnetul frunzelor de departe",
+    "susurul pârâului",
+    "foșnetul paginilor"
+   ],
+   "Sirena e puternică și aproape."
+  ],
+  [
+   "Ce sunet e cel mai încet?",
+   "foșnetul unei pagini",
+   [
+    "sirena",
+    "claxonul",
+    "tunetul"
+   ],
+   "Foșnetul e un sunet slab."
+  ],
+  [
+   "Cum se schimbă sunetul unui avion care trece pe sus și pleacă?",
+   "crește, apoi scade",
+   [
+    "doar crește",
+    "rămâne la fel",
+    "dispare brusc mereu"
+   ],
+   "Aproape e tare, departe e slab.",
+   "✈️"
+  ],
+  [
+   "Ce sunete spun că e iarnă la sat?",
+   "scârțâitul zăpezii și clopoțeii săniei",
+   [
+    "greierii care țârâie și cocoșul la miezul nopții",
+    "susurul pârâului cald, vara",
+    "ciripitul rândunelelor, primăvara"
+   ],
+   "Iarna are sunetele ei."
+  ],
+  [
+   "În jocul de recunoaștere, auzi „ham-ham”, apoi „cucurigu”. Pe cine ai ghicit?",
+   "câinele și cocoșul",
+   [
+    "pisica și rața",
+    "vaca și oaia",
+    "câinele și găina"
+   ],
+   "Întâi câinele, apoi cocoșul."
+  ],
+  [
+   "Care e regula lecției?",
+   "fiecare loc are sunetele lui",
+   [
+    "toate locurile au aceleași sunete",
+    "nu ascultăm nimic",
+    "doar natura are sunete"
+   ],
+   "Așa aflăm unde suntem."
+  ],
+  [
+   "Ce face Noti ca un detectiv?",
+   "află unde e doar ascultând",
+   [
+    "află totul doar mirosind",
+    "își închide bine urechile",
+    "nu ascultă nimic din jur"
+   ],
+   "Detectivul de sunete ascultă."
+  ],
+  [
+   "Ce faci dacă auzi un claxon în spatele tău pe trotuar, lângă o bicicletă?",
+   "te dai la o parte cu grijă",
+   [
+    "te oprești în mijlocul drumului",
+    "alergi înapoi, spre bicicletă",
+    "te întorci și începi să cânți"
+   ],
+   "Claxonul ne avertizează."
+  ],
+  [
+   "Care dintre acestea NU e un sunet al naturii?",
+   "tamburina din clasă",
+   [
+    "ciripitul",
+    "lătratul",
+    "susurul"
+   ],
+   "Tamburina e o jucărie muzicală."
+  ]
+ ]
+}

@@ -1,0 +1,1781 @@
+{
+ "id": "3-romana-pretuim-cartile",
+ "titlu": "Prețuim cărțile: biblioteca și colțul de lectură",
+ "clasa": 3,
+ "materie": "romana",
+ "usor": [
+  [
+   "Ce facem la bibliotecă cu o carte?",
+   "o împrumutăm",
+   [
+    "o cumpărăm cu banii de buzunar",
+    "o vindem",
+    "o păstrăm pentru totdeauna"
+   ],
+   "La bibliotecă, cărțile se împrumută.",
+   "📚"
+  ],
+  [
+   "Ce facem cu o carte împrumutată, după ce am citit-o?",
+   "o returnăm la timp",
+   [
+    "o păstrăm acasă, pe raftul nostru",
+    "o dăm unui vecin",
+    "o aruncăm"
+   ],
+   "Și alți copii vor s-o citească.",
+   "↩️"
+  ],
+  [
+   "Unde găsești câteva rânduri despre ce este cartea?",
+   "pe coperta a patra",
+   [
+    "pe ultima pagină a cărții, la sfârșit",
+    "pe semnul de carte",
+    "în cuprins"
+   ],
+   "Coperta a patra e cea din spate.",
+   "📖"
+  ],
+  [
+   "Cu ce ții minte pagina la care ai rămas?",
+   "cu un semn de carte",
+   [
+    "îndoind colțul paginii, ca un triunghi",
+    "cu un creion în carte",
+    "lăsând-o deschisă"
+   ],
+   "Semnul de carte nu strică pagina.",
+   "🔖"
+  ],
+  [
+   "Ce scriem în jurnalul de lectură?",
+   "titlul și autorul",
+   [
+    "adresa noastră și numărul de telefon",
+    "prețul cărții",
+    "numele bibliotecarei"
+   ],
+   "Și personajele, și ce ne-a plăcut.",
+   "📓"
+  ],
+  [
+   "Nu ai terminat cartea până la termen. Ce faci?",
+   "cer o prelungire",
+   [
+    "o țin ascunsă sub pat, fără să spun",
+    "nu spun nimic",
+    "o arunc"
+   ],
+   "Prelungirea înseamnă s-o mai ții puțin.",
+   "⏳"
+  ],
+  [
+   "Ce nu dezvăluim când recomandăm o carte?",
+   "finalul",
+   [
+    "titlul cărții, scris pe copertă",
+    "autorul",
+    "de ce ne-a plăcut"
+   ],
+   "Lăsăm surpriza pentru alții.",
+   "🤫"
+  ],
+  [
+   "Cine ne face fișa de cititor la bibliotecă?",
+   "bibliotecara",
+   [
+    "doamna învățătoare de la clasă",
+    "poștașul",
+    "vânzătoarea"
+   ],
+   "Bibliotecara notează împrumuturile.",
+   "👩‍💼"
+  ],
+  [
+   "Ce notează bibliotecara în fișa cititorului?",
+   "ce carte ai împrumutat și până când",
+   [
+    "ce ai mâncat la prânz",
+    "ce note ai la școală",
+    "câți frați ai"
+   ],
+   "Fișa ține evidența împrumuturilor.",
+   "📋"
+  ],
+  [
+   "Cât timp poți ține cartea în exemplul din lecție?",
+   "două săptămâni",
+   [
+    "o zi",
+    "un an întreg, până în vacanță",
+    "o oră"
+   ],
+   "De pe 2 martie până pe 16 martie.",
+   "📅"
+  ],
+  [
+   "Vrei o carte despre planete. La ce raft cauți?",
+   "natură și știință",
+   [
+    "povești și basme cu zâne",
+    "poezii",
+    "desene animate"
+   ],
+   "Planetele țin de știință.",
+   "🪐"
+  ],
+  [
+   "Vrei să citești un basm cu Făt-Frumos. La ce raft cauți?",
+   "povești și basme",
+   [
+    "natură și știință, cu animale",
+    "dicționare",
+    "enciclopedii"
+   ],
+   "Basmele stau la povești.",
+   "👑"
+  ],
+  [
+   "Vrei o carte cu versuri. La ce raft cauți?",
+   "poezii",
+   [
+    "natură și știință, cu planete",
+    "dicționare",
+    "hărți"
+   ],
+   "Versurile sunt în poezii.",
+   "📜"
+  ],
+  [
+   "Unde citim de obicei dicționarele și enciclopediile?",
+   "în sala bibliotecii",
+   [
+    "acasă, sub plapumă, seara târziu",
+    "în parc",
+    "în autobuz"
+   ],
+   "Ele rămân de obicei la bibliotecă.",
+   "🏛️"
+  ],
+  [
+   "Pe ce parte a copertei găsim titlul și autorul?",
+   "pe prima copertă",
+   [
+    "pe coperta a patra, din spate",
+    "pe cotor doar",
+    "în interior"
+   ],
+   "Prima copertă are titlul și autorul.",
+   "📕"
+  ],
+  [
+   "Ce ne dau o idee despre carte, pe copertă?",
+   "titlul, autorul și imaginea",
+   [
+    "prețul și codul de bare",
+    "numărul paginilor",
+    "culoarea cotorului"
+   ],
+   "Coperta ne arată despre ce e vorba.",
+   "🖼️"
+  ],
+  [
+   "Ce citim la sfârșit, ca să vedem dacă ne place o carte?",
+   "prima pagină",
+   [
+    "ultima pagină, ca să aflăm finalul",
+    "cuprinsul",
+    "numărul de pagini"
+   ],
+   "Dacă prima pagină te prinde, e cartea potrivită.",
+   "📄"
+  ],
+  [
+   "Cum citim o carte ca s-o păstrăm curată?",
+   "cu mâinile curate",
+   [
+    "cu mâinile pline de ciocolată, mâncând",
+    "în cadă",
+    "în ploaie"
+   ],
+   "Mâinile curate nu pătează paginile.",
+   "🧼"
+  ],
+  [
+   "Ce NU facem lângă o carte?",
+   "nu mâncăm",
+   [
+    "nu citim",
+    "nu o deschidem",
+    "nu întoarcem pagina"
+   ],
+   "Mâncarea poate păta cartea.",
+   "🍫"
+  ],
+  [
+   "Ce este colțul de lectură?",
+   "un loc liniștit, cu cărți, în clasă",
+   [
+    "un colț al terenului de fotbal",
+    "o cameră de joacă cu mingi",
+    "un dulap cu haine"
+   ],
+   "Are un raft, perne și liniște.",
+   "🛋️"
+  ],
+  [
+   "Ce găsim în colțul de lectură al clasei?",
+   "un raft cu cărți și perne",
+   [
+    "o tablă cu exerciții de matematică",
+    "mingi și jucării",
+    "un televizor"
+   ],
+   "Și multă liniște.",
+   "📚"
+  ],
+  [
+   "Ce poate aduce fiecare copil în colțul de lectură?",
+   "o carte îndrăgită de acasă",
+   [
+    "o minge de fotbal, pentru pauză",
+    "mâncare",
+    "un joc video"
+   ],
+   "Ca s-o citească și colegii.",
+   "🎁"
+  ],
+  [
+   "Ce facem când recomandăm o carte?",
+   "spunem pe scurt despre ce e și de ce ne-a plăcut",
+   [
+    "povestim tot finalul, cu toate surprizele",
+    "o rupem",
+    "o ascundem"
+   ],
+   "Facem altora poftă de citit.",
+   "👍"
+  ],
+  [
+   "Cum numește Bipo cărțile, la începutul lecției?",
+   "prieteni tăcuți",
+   [
+    "dușmani zgomotoși, care țipă",
+    "jucării vechi",
+    "pietre grele"
+   ],
+   "Cărțile ne spun povești fără să vorbească.",
+   "🤫"
+  ],
+  [
+   "Ce înseamnă a returna o carte?",
+   "a o aduce înapoi",
+   [
+    "a o cumpăra pentru tine",
+    "a o rupe",
+    "a o citi a doua oară"
+   ],
+   "Returnăm cartea la bibliotecă.",
+   "↩️"
+  ],
+  [
+   "Ce înseamnă a împrumuta o carte?",
+   "a o lua pentru un timp și a o aduce înapoi",
+   [
+    "a o cumpăra de la magazin, cu bani",
+    "a o primi cadou",
+    "a o vinde"
+   ],
+   "Împrumutul are un termen.",
+   "🔄"
+  ],
+  [
+   "Cum se numește partea din spate a cărții?",
+   "coperta a patra",
+   [
+    "prima copertă, cu titlul",
+    "cuprinsul",
+    "prima pagină"
+   ],
+   "Coperta a patra e pe spate.",
+   "📘"
+  ],
+  [
+   "Ce stă pe coperta a patra a cărții „Vulpea și luna”?",
+   "O vulpiță visează să atingă luna.",
+   [
+    "O vulpe a mâncat toată brânza corbului.",
+    "Luna e un satelit al Pământului.",
+    "Titlul și autorul cărții."
+   ],
+   "Spune pe scurt despre ce e cartea.",
+   "🦊"
+  ],
+  [
+   "Cine a scris cartea „Vulpea și luna” din lecție?",
+   "Maria Ilie",
+   [
+    "Ion Creangă, marele povestitor",
+    "Bipo",
+    "vulpea"
+   ],
+   "Pe copertă scrie: de Maria Ilie.",
+   "✍️"
+  ],
+  [
+   "Ce titlu are cartea împrumutată din fișa cititorului?",
+   "Povești din pădure",
+   [
+    "Vulpea și luna, de Maria Ilie",
+    "Ursul brun",
+    "Iarna la fereastră"
+   ],
+   "Fișa scrie: Cartea: Povești din pădure.",
+   "📗"
+  ],
+  [
+   "Adevărat sau fals? La bibliotecă, cărțile se cumpără.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Se împrumută.",
+   "❌"
+  ],
+  [
+   "Adevărat sau fals? Îndoim colțul paginii ca să ținem minte unde am rămas.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Folosim un semn de carte.",
+   "❌"
+  ],
+  [
+   "Adevărat sau fals? Când recomandăm o carte, spunem titlul și autorul.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Așa știu alții ce carte să caute.",
+   "✅"
+  ],
+  [
+   "Adevărat sau fals? În jurnalul de lectură scriem ce ne-a plăcut cel mai mult.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Așa nu uităm cărțile citite.",
+   "✅"
+  ],
+  [
+   "Unde sunt așezate cărțile la bibliotecă?",
+   "pe rafturi, după domenii",
+   [
+    "într-o grămadă mare, pe jos",
+    "în cutii închise",
+    "la întâmplare"
+   ],
+   "Fiecare raft are un domeniu.",
+   "🗄️"
+  ],
+  [
+   "De ce returnăm cartea la timp?",
+   "ca s-o poată citi și alți copii",
+   [
+    "ca s-o putem cumpăra mai ieftin",
+    "ca s-o uităm",
+    "ca să ne laude"
+   ],
+   "Cartea e a tuturor cititorilor.",
+   "👫"
+  ],
+  [
+   "Ce faci dacă ai vărsat apă pe o carte de la bibliotecă?",
+   "îi spun bibliotecarei",
+   [
+    "o ascund și nu mai merg niciodată la bibliotecă",
+    "o arunc",
+    "nu spun nimic"
+   ],
+   "Spunem adevărul, ca la orice greșeală.",
+   "💧"
+  ],
+  [
+   "Care obiect te ajută să nu strici cartea?",
+   "semnul de carte",
+   [
+    "foarfeca, ca să tai pagini",
+    "markerul",
+    "lipiciul"
+   ],
+   "Îl punem între pagini.",
+   "🔖"
+  ],
+  [
+   "Ce pui la loc după ce ai citit o carte din colțul de lectură?",
+   "cartea, pe raft",
+   [
+    "perna, în ghiozdan",
+    "creioanele, pe jos",
+    "nimic"
+   ],
+   "Păstrăm ordinea în colțul de lectură.",
+   "📚"
+  ],
+  [
+   "Ce faci înainte să citești o carte nouă?",
+   "mă uit la copertă",
+   [
+    "o deschid direct la ultima pagină, la final",
+    "o rup",
+    "o miros"
+   ],
+   "Coperta îmi spune despre ce e.",
+   "👀"
+  ],
+  [
+   "Ce înseamnă „a prețui cărțile”?",
+   "a le îngriji și a le citi cu drag",
+   [
+    "a le arunca după ce le citim o dată",
+    "a le vinde",
+    "a le rupe"
+   ],
+   "Prețuim ce ne e drag.",
+   "💛"
+  ],
+  [
+   "Care dintre acestea este o faptă bună față de o carte?",
+   "o învelesc ca să nu se murdărească",
+   [
+    "desenez pe paginile ei cu pixul, peste text",
+    "îi rup paginile",
+    "o las în ploaie"
+   ],
+   "Învelitoarea o protejează.",
+   "📔"
+  ],
+  [
+   "Care dintre acestea strică o carte?",
+   "îndoirea colțurilor paginilor",
+   [
+    "citirea cu mâinile curate",
+    "folosirea unui semn de carte",
+    "păstrarea pe raft"
+   ],
+   "Colțurile îndoite se rup.",
+   "❌"
+  ],
+  [
+   "Ce se află în jurnalul de lectură, pe lângă titlu și autor?",
+   "personajele și ce ne-a plăcut",
+   [
+    "prețul și magazinul de unde a fost cumpărată",
+    "numărul de telefon",
+    "vremea"
+   ],
+   "Așa nu uităm cărțile citite.",
+   "📓"
+  ],
+  [
+   "Ce cuvânt înseamnă a lua cartea înapoi la bibliotecă?",
+   "a returna",
+   [
+    "a cumpăra o carte nouă, de la librărie",
+    "a vinde",
+    "a rupe"
+   ],
+   "Returnăm la termen.",
+   "↩️"
+  ],
+  [
+   "Unde cumpărăm cărți, dacă vrem să le păstrăm?",
+   "la librărie",
+   [
+    "la biblioteca școlii, de la bibliotecară",
+    "la farmacie",
+    "la brutărie"
+   ],
+   "Librăria vinde cărți, biblioteca le împrumută.",
+   "🏪"
+  ],
+  [
+   "Ce e diferit între bibliotecă și librărie?",
+   "la bibliotecă împrumuți, la librărie cumperi",
+   [
+    "la bibliotecă cumperi, la librărie împrumuți",
+    "sunt identice, la fel",
+    "amândouă vând pâine"
+   ],
+   "Două locuri cu cărți, dar diferite.",
+   "⚖️"
+  ],
+  [
+   "Cine poate folosi colțul de lectură al clasei?",
+   "toți copiii din clasă",
+   [
+    "doar doamna învățătoare, singură",
+    "doar directorul",
+    "nimeni"
+   ],
+   "E al întregii clase.",
+   "👧👦"
+  ],
+  [
+   "Ce facem în colțul de lectură?",
+   "citim în liniște",
+   [
+    "jucăm fotbal cu mingea, în cerc",
+    "strigăm",
+    "mâncăm"
+   ],
+   "E un loc liniștit.",
+   "🤫"
+  ],
+  [
+   "Ce îi spunem bibliotecarei când vrem o carte?",
+   "Vă rog, aș vrea să împrumut această carte.",
+   [
+    "Dă-mi cartea aia, repede, că mă grăbesc!",
+    "Vreau cartea, gata.",
+    "Nimic, o iau singur."
+   ],
+   "Vorbim politicos.",
+   "🙂"
+  ],
+  [
+   "Câte coperte are o carte?",
+   "două: prima și a patra (spatele)",
+   [
+    "una singură, doar în față",
+    "zece",
+    "niciuna"
+   ],
+   "Fața și spatele cărții.",
+   "📕"
+  ]
+ ],
+ "normal": [
+  [
+   "Ce scrie pe fișa cititorului din lecție la „Returnare”?",
+   "16 martie",
+   [
+    "2 martie, ziua împrumutului",
+    "16 aprilie",
+    "2 aprilie"
+   ],
+   "Data până când aducem cartea înapoi.",
+   "📅"
+  ],
+  [
+   "Ai împrumutat o carte pe 2 martie, pentru două săptămâni. Până când o returnezi?",
+   "pe 16 martie",
+   [
+    "pe 2 aprilie, după o lună întreagă",
+    "pe 9 martie",
+    "pe 4 martie"
+   ],
+   "2 + 14 zile = 16 martie.",
+   "📅"
+  ],
+  [
+   "Ce înseamnă „prelungire” la bibliotecă?",
+   "să ții cartea mai mult, cu acordul bibliotecarei",
+   [
+    "să returnezi cartea mai devreme decât trebuie",
+    "să cumperi cartea",
+    "să schimbi titlul"
+   ],
+   "Ceri să o mai ții puțin.",
+   "⏳"
+  ],
+  [
+   "De ce nu păstrăm cartea fără să spunem nimic?",
+   "poate o așteaptă alți copii",
+   [
+    "pentru că e prea grea de dus",
+    "pentru că bibliotecara o uită",
+    "pentru că se strică"
+   ],
+   "Cartea e a tuturor.",
+   "👫"
+  ],
+  [
+   "Care e ordinea în care alegem o carte, după lecție?",
+   "coperta, coperta a patra, prima pagină",
+   [
+    "ultima pagină, cuprinsul, prețul cărții",
+    "prima pagină, coperta, finalul",
+    "doar prețul"
+   ],
+   "Așa ne spune Bipo.",
+   "🔢"
+  ],
+  [
+   "Ce aflăm de pe coperta a patra a cărții „Vulpea și luna”?",
+   "că o vulpiță vrea să atingă luna",
+   [
+    "că vulpea mănâncă brânza corbului",
+    "cine a ilustrat cartea",
+    "cât costă cartea"
+   ],
+   "Coperta a patra rezumă povestea.",
+   "🦊"
+  ],
+  [
+   "De ce coperta a patra se termină cu întrebarea „Cine o va ajuta în noaptea cea lungă?”?",
+   "ca să ne facă curioși să citim",
+   [
+    "ca să aflăm imediat finalul",
+    "pentru că autorul nu știa răspunsul",
+    "din greșeală"
+   ],
+   "Întrebarea ne stârnește curiozitatea.",
+   "❓"
+  ],
+  [
+   "Care recomandare e corectă?",
+   "„Vulpea și luna”, de Maria Ilie: o vulpiță visează să atingă luna. Mi-a plăcut curajul ei!",
+   [
+    "La final, vulpița ajunge pe lună cu ajutorul bufniței.",
+    "E o carte. Atât.",
+    "Nu vă spun nimic despre ea."
+   ],
+   "Spunem titlul, autorul, despre ce e și de ce ne-a plăcut.",
+   "👍"
+  ],
+  [
+   "Ce greșeală face o recomandare care spune: „La sfârșit, prințul se căsătorește cu prințesa”?",
+   "dezvăluie finalul",
+   [
+    "nu spune finalul",
+    "e prea scurtă",
+    "spune titlul"
+   ],
+   "Nu stricăm surpriza celorlalți.",
+   "🤫"
+  ],
+  [
+   "Ce rubrici are un jurnal de lectură?",
+   "titlul, autorul, personajele, ce mi-a plăcut",
+   [
+    "prețul, magazinul, culoarea copertei și greutatea cărții",
+    "numele colegilor, notele, orarul",
+    "vremea, data, ora"
+   ],
+   "Ne ajută să ne amintim cartea.",
+   "📓"
+  ],
+  [
+   "Ce carte cauți la raftul „natură și știință”?",
+   "O carte despre viața albinelor",
+   [
+    "Basmul „Prâslea cel voinic”",
+    "O carte de poezii de iarnă",
+    "O carte de ghicitori"
+   ],
+   "Albinele țin de natură.",
+   "🐝"
+  ],
+  [
+   "Ce carte cauți la raftul „povești și basme”?",
+   "Capra cu trei iezi",
+   [
+    "Cum funcționează vulcanii",
+    "Atlasul planetelor",
+    "Dicționarul școlar"
+   ],
+   "E o poveste.",
+   "🐐"
+  ],
+  [
+   "Ce carte se citește de obicei doar în sala bibliotecii?",
+   "enciclopedia",
+   [
+    "o carte cu povești scurte",
+    "o carte de poezii pentru copii",
+    "o revistă cu benzi desenate"
+   ],
+   "Enciclopediile sunt mari și foarte căutate.",
+   "📚"
+  ],
+  [
+   "Ce ai pune în colțul de lectură, ca să fie mai plăcut?",
+   "perne și un raft cu cărți",
+   [
+    "un televizor mare și o consolă de jocuri",
+    "o minge",
+    "o tobă"
+   ],
+   "Colțul de lectură e liniștit și confortabil.",
+   "🛋️"
+  ],
+  [
+   "De ce aduce fiecare copil o carte îndrăgită în colțul de lectură?",
+   "ca s-o citească și colegii",
+   [
+    "ca s-o vândă colegilor la preț mic",
+    "ca s-o arunce",
+    "ca s-o ascundă"
+   ],
+   "Împărțim plăcerea lecturii.",
+   "🎁"
+  ],
+  [
+   "Ce te ajută să alegi o carte potrivită pentru tine?",
+   "să citești prima pagină și să vezi dacă te prinde",
+   [
+    "să alegi cartea cu cele mai multe pagini și cu cea mai grea copertă",
+    "să alegi după culoarea copertei",
+    "să alegi cea mai scumpă"
+   ],
+   "Dacă te prinde, e potrivită.",
+   "📄"
+  ],
+  [
+   "Ce faci dacă pagina unei cărți împrumutate s-a rupt?",
+   "îi spun bibliotecarei, ca să o repare",
+   [
+    "o lipesc cu gumă de mestecat și tac",
+    "o arunc",
+    "o ascund în ghiozdan"
+   ],
+   "Spunem adevărul și reparăm corect.",
+   "🩹"
+  ],
+  [
+   "Ce obicei arată că prețuiești cărțile?",
+   "le pui la loc pe raft după ce le citești",
+   [
+    "le lași pe jos, deschise, peste noapte",
+    "le folosești ca suport pentru pahare",
+    "le îndoi"
+   ],
+   "Ordinea le păstrează în stare bună.",
+   "📚"
+  ],
+  [
+   "De ce e bine să ținem un jurnal de lectură?",
+   "ca să nu uităm cărțile citite",
+   [
+    "ca să copiem textul cărții",
+    "ca să desenăm coperta",
+    "ca să calculăm prețul"
+   ],
+   "Jurnalul ne ajută să ne amintim.",
+   "📓"
+  ],
+  [
+   "Ce informație NU găsim de obicei pe coperta cărții?",
+   "finalul poveștii",
+   [
+    "titlul cărții",
+    "numele autorului",
+    "o imagine"
+   ],
+   "Finalul e în interior, la sfârșit.",
+   "❌"
+  ],
+  [
+   "Cine este autorul unei cărți?",
+   "cel care a scris-o",
+   [
+    "cel care a vândut-o la librărie",
+    "cel care a citit-o primul",
+    "bibliotecara"
+   ],
+   "Autorul scrie cartea.",
+   "✍️"
+  ],
+  [
+   "Ce poți face ca să-i convingi pe colegi să citească o carte?",
+   "să le spui de ce ți-a plăcut, fără să dezvălui finalul",
+   [
+    "să le povestești tot finalul, pe larg, cu toate surprizele lui",
+    "să le spui că e plictisitoare",
+    "să le-o ascunzi"
+   ],
+   "Recomandarea face poftă de citit.",
+   "📣"
+  ],
+  [
+   "„Am citit «Capra cu trei iezi». Mi-a plăcut iedul cel mic, care e isteț.” Ce mai lipsește din recomandare?",
+   "autorul cărții",
+   [
+    "finalul poveștii",
+    "prețul",
+    "numărul de pagini"
+   ],
+   "Recomandăm cu titlu și autor.",
+   "✍️"
+  ],
+  [
+   "Ce faci când bibliotecara îți dă o carte?",
+   "îi mulțumesc și o păstrez cu grijă",
+   [
+    "o arunc în ghiozdan, peste sandviș",
+    "o îndoi",
+    "nu spun nimic"
+   ],
+   "Politețea și grija contează.",
+   "🙏"
+  ],
+  [
+   "Adevărat sau fals? Putem cere o prelungire dacă nu am terminat cartea.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Prelungirea e voie, dacă o cerem.",
+   "✅"
+  ],
+  [
+   "Adevărat sau fals? Pe coperta a patra găsim finalul poveștii.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Găsim pe scurt despre ce e.",
+   "❌"
+  ],
+  [
+   "Adevărat sau fals? Cărțile de la bibliotecă sunt ale tuturor cititorilor.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "De aceea le îngrijim.",
+   "✅"
+  ],
+  [
+   "Adevărat sau fals? În colțul de lectură e bine să facem gălăgie.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "E un loc liniștit.",
+   "❌"
+  ],
+  [
+   "Ce înseamnă „termen” pe fișa cititorului?",
+   "data până la care returnezi cartea",
+   [
+    "ziua în care se deschide biblioteca",
+    "numele cărții",
+    "numărul raftului"
+   ],
+   "Termenul e data limită.",
+   "📅"
+  ],
+  [
+   "De ce ne uităm la imaginea de pe copertă?",
+   "ne dă o idee despre ce e cartea",
+   [
+    "ca să aflăm finalul poveștii, fără să mai citim cartea",
+    "ca să știm prețul",
+    "ca să vedem câte pagini are"
+   ],
+   "Imaginea sugerează povestea.",
+   "🖼️"
+  ],
+  [
+   "Ce faci cu o carte îndrăgită pe care ai citit-o de mai multe ori?",
+   "o recomand și altora",
+   [
+    "o arunc, fiindcă am citit-o deja",
+    "o rup",
+    "o ascund de toată lumea"
+   ],
+   "Bucuria lecturii se împarte.",
+   "💛"
+  ],
+  [
+   "Ce înseamnă „a răsfoi” o carte?",
+   "a întoarce paginile repede, ca să vezi ce conține",
+   [
+    "a citi cu atenție fiecare cuvânt, de la prima la ultima pagină",
+    "a rupe paginile",
+    "a închide cartea"
+   ],
+   "Răsfoim ca să ne facem o idee.",
+   "📖"
+  ],
+  [
+   "Unde ai căuta o carte cu ghicitori?",
+   "la raftul pentru copii, cu jocuri și ghicitori",
+   [
+    "la raftul de enciclopedii mari, groase, despre istoria lumii",
+    "la dicționare",
+    "la hărți"
+   ],
+   "Ghicitorile sunt pentru joacă.",
+   "❓"
+  ],
+  [
+   "De ce se numesc cărțile „prieteni tăcuți”?",
+   "ne spun povești fără să vorbească",
+   [
+    "sunt supărate pe noi și de aceea nu ne mai vorbesc",
+    "nu au nimic scris",
+    "sunt prea grele"
+   ],
+   "Ne învață și ne bucură în tăcere.",
+   "🤫"
+  ],
+  [
+   "Ce ar trebui să scrii în jurnal la „Ce mi-a plăcut”?",
+   "momentul sau personajul preferat",
+   [
+    "prețul cărții și magazinul din care a fost cumpărată",
+    "numele bibliotecii",
+    "numărul paginilor"
+   ],
+   "Scriem ce ne-a plăcut.",
+   "💛"
+  ],
+  [
+   "Ce faci dacă vrei o carte pe care a împrumutat-o deja alt copil?",
+   "aștept să fie returnată",
+   [
+    "i-o iau din ghiozdan fără să-i spun",
+    "mă supăr pe bibliotecară",
+    "nu mai citesc nimic"
+   ],
+   "Așteptăm cu răbdare.",
+   "⏳"
+  ],
+  [
+   "Ce faci cu cartea dacă te muți în alt oraș?",
+   "o returnez înainte să plec",
+   [
+    "o iau cu mine, fără să spun nimic",
+    "o las pe stradă",
+    "o vând"
+   ],
+   "Cartea trebuie returnată.",
+   "🚚"
+  ],
+  [
+   "Care e un comportament potrivit la bibliotecă?",
+   "vorbesc încet și pun cărțile la loc",
+   [
+    "alerg printre rafturi și strig la colegi",
+    "mănânc între rafturi",
+    "trântesc cărțile"
+   ],
+   "Biblioteca e un loc liniștit.",
+   "🤫"
+  ],
+  [
+   "Ce poți face ca să ai un colț de lectură și acasă?",
+   "un raft cu cărți îndrăgite și o pernă",
+   [
+    "o tobă și un televizor pornit tot timpul, cu desene",
+    "o minge și o poartă",
+    "nimic"
+   ],
+   "Un loc liniștit pentru citit.",
+   "🏡"
+  ],
+  [
+   "De ce nu e bine să citești o carte de la bibliotecă la masă, cu farfuria alături?",
+   "poți păta paginile cu mâncare",
+   [
+    "cartea se supără pe tine",
+    "mâncarea se răcește prea repede",
+    "nu se vede textul"
+   ],
+   "Mâncarea poate păta cartea.",
+   "🍝"
+  ],
+  [
+   "Ce faci la bibliotecă dacă nu găsești cartea pe care o cauți?",
+   "o întreb pe bibliotecară",
+   [
+    "răscolesc toate rafturile și las cărțile pe jos",
+    "plec supărat",
+    "strig"
+   ],
+   "Bibliotecara știe unde e fiecare carte.",
+   "🙋"
+  ],
+  [
+   "Ce carte de la raftul „natură și știință” ar fi potrivită pentru un proiect despre păsări?",
+   "Atlasul păsărilor din România",
+   [
+    "Basmul „Pasărea măiastră”, cu zâne și balauri",
+    "O carte de poezii",
+    "O carte de bucate"
+   ],
+   "Atlasul dă informații adevărate.",
+   "🐦"
+  ],
+  [
+   "Ce face un cititor cu o carte nouă, ca s-o păstreze frumoasă?",
+   "o învelește",
+   [
+    "o lasă la soare pe pervaz, ca să se usuce",
+    "o pune în ghiozdan cu sticla de apă deschisă",
+    "o îndoaie"
+   ],
+   "Învelitoarea o protejează.",
+   "📔"
+  ],
+  [
+   "Ce faci dacă ai uitat cartea acasă, iar azi e termenul?",
+   "o aduc mâine și îi spun bibliotecarei",
+   [
+    "nu mai merg deloc la bibliotecă, ca să nu mă certe",
+    "o păstrez",
+    "mint că am pierdut-o"
+   ],
+   "Spunem adevărul.",
+   "📚"
+  ],
+  [
+   "Ce înseamnă „domeniu” când vorbim de rafturi?",
+   "tema cărților de pe raft",
+   [
+    "culoarea raftului de lemn",
+    "numărul de cărți de pe raft",
+    "numele bibliotecarei"
+   ],
+   "Ex.: poezii, povești, știință.",
+   "🗂️"
+  ],
+  [
+   "Ce citești pe prima pagină a unei povești?",
+   "începutul întâmplării",
+   [
+    "finalul poveștii, cu toate surprizele",
+    "cuprinsul",
+    "prețul"
+   ],
+   "Prima pagină arată începutul.",
+   "📄"
+  ],
+  [
+   "Care e un loc potrivit pentru a păstra cărțile acasă?",
+   "un raft, departe de apă",
+   [
+    "podeaua de lângă cada cu apă, în baie",
+    "balconul, în ploaie",
+    "sub chiuvetă"
+   ],
+   "Cărțile se feresc de apă.",
+   "🗄️"
+  ],
+  [
+   "Care e numele cărții din fișa cititorului din lecție?",
+   "Povești din pădure",
+   [
+    "Vulpea și luna, cartea vulpiței",
+    "Ursul brun",
+    "Ciripel"
+   ],
+   "Fișa: „Cartea: Povești din pădure”.",
+   "📗"
+  ],
+  [
+   "Ce zi a fost împrumutată cartea din fișa cititorului?",
+   "2 martie",
+   [
+    "16 martie, ziua returnării",
+    "2 aprilie",
+    "16 aprilie"
+   ],
+   "„Împrumutată: 2 martie”.",
+   "📅"
+  ],
+  [
+   "Câte zile sunt între 2 martie și 16 martie?",
+   "14",
+   [
+    "16",
+    "2",
+    "7"
+   ],
+   "16 − 2 = 14 zile, adică două săptămâni.",
+   "🔢"
+  ],
+  [
+   "De ce nu cumpărăm toate cărțile pe care vrem să le citim?",
+   "putem să le împrumutăm gratuit de la bibliotecă",
+   [
+    "e interzis să cumperi cărți",
+    "cărțile nu se vând nicăieri",
+    "nu ne plac cărțile"
+   ],
+   "Biblioteca ne oferă cărți fără bani.",
+   "🏛️"
+  ],
+  [
+   "Ce informație de pe coperta întâi te ajută să cauți cartea la bibliotecă?",
+   "titlul și autorul",
+   [
+    "culoarea copertei și mărimea literelor de pe ea",
+    "imaginea",
+    "numărul paginilor"
+   ],
+   "Biblioteca le caută după titlu și autor.",
+   "🔍"
+  ],
+  [
+   "Ce faci cu cartea înainte s-o returnezi?",
+   "verific să nu fi rămas nimic în ea, ca semnul de carte",
+   [
+    "scriu numele meu pe fiecare pagină, cu pixul",
+    "rup pagina preferată",
+    "o îndoi"
+   ],
+   "O returnăm curată și întreagă.",
+   "🔖"
+  ],
+  [
+   "Ce ai alege pentru un coleg căruia îi plac animalele?",
+   "o carte despre animalele pădurii",
+   [
+    "o carte de poezii despre dragoste",
+    "un dicționar de rime",
+    "o carte de bucate"
+   ],
+   "Alegem după ce îi place.",
+   "🦊"
+  ],
+  [
+   "Care e o recomandare spusă politicos?",
+   "Vă recomand cartea asta, cred că o să vă placă!",
+   [
+    "Citiți-o și gata, nu discutăm!",
+    "Cine n-o citește e prost.",
+    "Nu vă spun nimic."
+   ],
+   "Recomandăm cu drag și politețe.",
+   "🙂"
+  ],
+  [
+   "Ce înseamnă „lectură”?",
+   "citire",
+   [
+    "scriere de mână, cu stiloul",
+    "desen",
+    "cântec"
+   ],
+   "Lectura înseamnă citirea unui text.",
+   "📖"
+  ]
+ ],
+ "greu": [
+  [
+   "Ai împrumutat o carte pe 10 aprilie, pentru două săptămâni. Când e termenul de returnare?",
+   "pe 24 aprilie",
+   [
+    "pe 20 aprilie, după zece zile",
+    "pe 17 aprilie",
+    "pe 10 mai"
+   ],
+   "10 + 14 = 24.",
+   "📅"
+  ],
+  [
+   "Ai împrumutat o carte pe 1 mai, pentru o săptămână. Când e termenul de returnare?",
+   "pe 8 mai",
+   [
+    "pe 7 mai, după șase zile",
+    "pe 15 mai",
+    "pe 1 iunie"
+   ],
+   "1 + 7 = 8.",
+   "📅"
+  ],
+  [
+   "Ce s-ar întâmpla dacă toți copiii ar ține cărțile de la bibliotecă mai mult, fără să spună?",
+   "ceilalți copii n-ar mai avea ce citi",
+   [
+    "biblioteca ar avea mai multe cărți",
+    "cărțile ar deveni mai noi",
+    "nu s-ar întâmpla nimic"
+   ],
+   "Cărțile trebuie să circule.",
+   "📚"
+  ],
+  [
+   "De ce recomandarea nu trebuie să dezvăluie finalul?",
+   "ca cititorul să aibă plăcerea surprizei",
+   [
+    "ca să fie mai lungă și mai plictisitoare",
+    "pentru că finalul nu contează",
+    "pentru că e interzis să vorbim"
+   ],
+   "Surpriza e parte din bucuria lecturii.",
+   "🎁"
+  ],
+  [
+   "Ce întrebare ar fi potrivită pe coperta a patra a unei cărți despre un cățel pierdut?",
+   "Își va găsi Azor drumul spre casă?",
+   [
+    "Azor ajunge acasă la final, fericit.",
+    "Cât costă cartea?",
+    "Ce culoare are coperta?"
+   ],
+   "O întrebare stârnește curiozitatea.",
+   "🐕"
+  ],
+  [
+   "Care text se potrivește pe coperta a patra?",
+   "Un băiat găsește o hartă veche. Unde îl va duce?",
+   [
+    "La final, băiatul găsește comoara și se întoarce bogat acasă, la mama.",
+    "Pagina 1. A fost odată...",
+    "Cuprins: capitolul 1, capitolul 2."
+   ],
+   "Spune pe scurt și nu dezvăluie finalul.",
+   "🗺️"
+  ],
+  [
+   "Ce greșeală face Dan: „Am îndoit colțul paginii, ca să știu unde am rămas”?",
+   "strică pagina, trebuia un semn de carte",
+   [
+    "nu greșește deloc, așa se face",
+    "trebuia să rupă pagina",
+    "trebuia să lase cartea deschisă"
+   ],
+   "Semnul de carte păstrează pagina.",
+   "🔖"
+  ],
+  [
+   "Ce greșeală face Ana: „Am citit o carte și am povestit colegilor tot finalul”?",
+   "le-a stricat surpriza",
+   [
+    "nu a spus titlul",
+    "nu a citit cartea",
+    "a vorbit prea încet"
+   ],
+   "Nu dezvăluim finalul.",
+   "🤫"
+  ],
+  [
+   "Ce trebuie să faci dacă termenul de returnare e mâine, iar tu ești bolnav?",
+   "cer cuiva să o returneze sau anunț biblioteca",
+   [
+    "o păstrez fără să spun nimănui, până mă fac bine, chiar dacă trec săptămâni",
+    "o arunc",
+    "o dau unui străin"
+   ],
+   "Anunțăm biblioteca sau cerem ajutor.",
+   "🤒"
+  ],
+  [
+   "Ce ai scrie la „Personaje” în jurnalul despre „Capra cu trei iezi”?",
+   "capra, cei trei iezi, lupul",
+   [
+    "pădurea, casa, hornul",
+    "Ion Creangă",
+    "ușa și fereastra"
+   ],
+   "Personajele sunt cele care acționează.",
+   "🐐"
+  ],
+  [
+   "Ce ai scrie la „Autor” în jurnalul despre „Capra cu trei iezi”?",
+   "Ion Creangă",
+   [
+    "capra",
+    "Mihai Eminescu",
+    "lupul"
+   ],
+   "Ion Creangă a scris povestea.",
+   "✍️"
+  ],
+  [
+   "Ce raft alegi pentru o carte despre cum se formează curcubeul?",
+   "natură și știință",
+   [
+    "povești și basme",
+    "poezii",
+    "romane de aventuri"
+   ],
+   "Curcubeul e un fenomen al naturii.",
+   "🌈"
+  ],
+  [
+   "Ce raft alegi pentru „Luceafărul” lui Eminescu?",
+   "poezii",
+   [
+    "natură și știință",
+    "povești pentru cei mici",
+    "enciclopedii"
+   ],
+   "„Luceafărul” e o poezie.",
+   "🌟"
+  ],
+  [
+   "Care e cea mai bună recomandare pentru „Fulger și Pufi”?",
+   "Doi iepurași frați, unul iute și unul atent. Ce se întâmplă când apare o vulpe? Citiți și aflați!",
+   [
+    "La final, Pufi îl salvează pe Fulger și ei se împacă.",
+    "E o carte cu iepuri. Atât.",
+    "Nu e bună, nu o citiți."
+   ],
+   "Fără final, cu curiozitate.",
+   "🐰"
+  ],
+  [
+   "Ce faptă arată că un copil NU prețuiește cartea?",
+   "o folosește ca suport sub cana cu ceai",
+   [
+    "o pune la loc pe raft după ce o citește",
+    "o citește cu mâinile curate",
+    "o învelește"
+   ],
+   "Cana poate păta cartea.",
+   "☕"
+  ],
+  [
+   "De ce dicționarele se citesc de obicei în sala bibliotecii?",
+   "multă lume are nevoie de ele",
+   [
+    "sunt interzise copiilor",
+    "nu au nimic scris în ele",
+    "sunt prea ușoare"
+   ],
+   "Sunt cărți de folosit de mulți cititori.",
+   "📖"
+  ],
+  [
+   "Ce poți face dacă o carte nu te prinde după prima pagină?",
+   "poți alege alta",
+   [
+    "trebuie s-o citești toată, oricât de mult nu-ți place",
+    "o rupi",
+    "o arunci"
+   ],
+   "Alegem cartea potrivită pentru noi.",
+   "🔄"
+  ],
+  [
+   "Ce ai face ca să amenajezi un colț de lectură în clasă?",
+   "aduc o carte, aranjez raftul, pun perne",
+   [
+    "aduc o minge și o poartă de fotbal",
+    "aduc jocuri video",
+    "mut tabla"
+   ],
+   "Colțul trebuie să invite la citit.",
+   "🛠️"
+  ],
+  [
+   "Ce regulă ai scrie pentru colțul de lectură?",
+   "Vorbim încet și punem cărțile la loc.",
+   [
+    "Strigăm cât de tare putem.",
+    "Mâncăm pe cărți.",
+    "Luăm cărțile acasă fără să spunem."
+   ],
+   "O regulă care păstrează liniștea și ordinea.",
+   "📝"
+  ],
+  [
+   "Ce înseamnă un „proiect de lectură” în clasă?",
+   "citim o carte împreună și facem activități despre ea",
+   [
+    "vindem cărțile vechi pe bani, ca să cumpărăm jucării noi pentru clasă",
+    "desenăm doar coperți",
+    "numărăm literele"
+   ],
+   "Proiectul ne apropie de cărți.",
+   "🤝"
+  ],
+  [
+   "Ce activitate potrivită pentru o vizită la bibliotecă ai alege?",
+   "să-ți faci fișă de cititor și să împrumuți o carte",
+   [
+    "să alergi printre rafturi și să strigi",
+    "să mănânci la masa de citit",
+    "să rupi afișe"
+   ],
+   "Vizita ne învață cum funcționează biblioteca.",
+   "🏛️"
+  ],
+  [
+   "Ce dovedește fișa cititorului?",
+   "ce carte ai luat și când trebuie s-o aduci",
+   [
+    "cât de bine citești tu, în comparație cu colegii din clasă",
+    "ce notă ai la română",
+    "câte cărți ai acasă"
+   ],
+   "Fișa ține evidența împrumutului.",
+   "📋"
+  ],
+  [
+   "Ce faci dacă vezi un coleg care îndoaie colțurile paginilor?",
+   "îi spun frumos că poate folosi un semn de carte",
+   [
+    "râd de el în fața clasei, ca să înțeleagă toată lumea ce face",
+    "îi rup cartea",
+    "mă prefac că n-am văzut"
+   ],
+   "Îl ajutăm cu un sfat.",
+   "🔖"
+  ],
+  [
+   "Ce cadou ar fi potrivit pentru un copil care iubește cărțile?",
+   "un semn de carte frumos",
+   [
+    "un pix care pătează paginile",
+    "o foarfecă mare",
+    "o gumă de mestecat"
+   ],
+   "Semnul de carte ajută cititorul.",
+   "🎁"
+  ],
+  [
+   "Ce se întâmplă dacă nu returnezi cartea și nici nu ceri prelungire?",
+   "alți copii nu o pot citi, iar biblioteca nu știe unde e",
+   [
+    "biblioteca îți dăruiește cartea pentru totdeauna, fără să-ți ceară nimic",
+    "primești o carte în plus",
+    "nimic"
+   ],
+   "Cartea „se pierde” pentru alți cititori.",
+   "⚠️"
+  ],
+  [
+   "Care e diferența dintre coperta întâi și coperta a patra?",
+   "prima are titlul și imaginea, a patra un scurt rezumat",
+   [
+    "prima are finalul poveștii, iar a patra are prețul și numele librăriei",
+    "sunt la fel",
+    "a patra are cuprinsul"
+   ],
+   "Fiecare copertă are rolul ei.",
+   "📕"
+  ],
+  [
+   "Ce ai scrie despre „Ciripel” în jurnalul de lectură, la „Ce mi-a plăcut”?",
+   "când Luca îl îngrijește pe pui toată iarna",
+   [
+    "prețul cărții și magazinul de unde a fost cumpărată de mama",
+    "numele bibliotecii",
+    "numărul de pagini"
+   ],
+   "Momentul preferat din carte.",
+   "🐦"
+  ],
+  [
+   "Adevărat sau fals? Recomandarea unei cărți poate face și pe alții să citească.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Le facem poftă de citit.",
+   "✅"
+  ],
+  [
+   "Adevărat sau fals? Dacă o carte e a bibliotecii, nu contează dacă o murdărim.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "O îngrijim pentru toți cititorii.",
+   "❌"
+  ],
+  [
+   "Adevărat sau fals? Termenul de returnare se poate prelungi doar dacă îl cerem.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Prelungirea se cere.",
+   "✅"
+  ],
+  [
+   "Adevărat sau fals? Ca să alegi o carte, e suficient să te uiți la prețul ei.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Ne uităm la copertă, coperta a patra și prima pagină.",
+   "❌"
+  ],
+  [
+   "Ce ai spune în recomandarea unei cărți despre dinozauri?",
+   "titlul, autorul, ce înveți din ea și de ce ți-a plăcut",
+   [
+    "doar câte pagini are, cât cântărește și cât a costat la librărie, în oraș",
+    "finalul fiecărui capitol",
+    "nimic"
+   ],
+   "Așa arată o recomandare bună.",
+   "🦕"
+  ],
+  [
+   "O carte cu „Vulpea și luna” pe copertă și „O vulpiță visează să atingă luna” pe spate. Ce fel de carte e?",
+   "o poveste",
+   [
+    "o enciclopedie despre planete",
+    "un dicționar",
+    "o carte de bucate"
+   ],
+   "O vulpiță care visează e o poveste.",
+   "🦊"
+  ],
+  [
+   "Cum ai completa jurnalul pentru „Vulpea și luna”: „Personajul principal: ___”?",
+   "vulpița",
+   [
+    "luna plină de pe cer",
+    "Maria Ilie",
+    "bibliotecara"
+   ],
+   "Personajul e vulpița.",
+   "🦊"
+  ],
+  [
+   "Cum ai completa jurnalul pentru „Vulpea și luna”: „Autor: ___”?",
+   "Maria Ilie",
+   [
+    "vulpița",
+    "luna",
+    "Bipo"
+   ],
+   "Autoarea e Maria Ilie.",
+   "✍️"
+  ],
+  [
+   "De ce scriem în jurnal și ce NU ne-a plăcut, uneori?",
+   "ca să ne amintim sincer ce am simțit",
+   [
+    "ca să supărăm autorul cărții, dacă o va citi vreodată",
+    "ca să nu mai citim",
+    "ca să rupem cartea"
+   ],
+   "Jurnalul e sincer.",
+   "📓"
+  ],
+  [
+   "Ce întrebare îți pui când alegi o carte pentru un prieten?",
+   "Ce îi place lui să citească?",
+   [
+    "Care e cea mai groasă carte?",
+    "Ce carte e cea mai scumpă?",
+    "Ce carte are coperta neagră?"
+   ],
+   "Alegem după gusturile lui.",
+   "🎁"
+  ],
+  [
+   "Care e partea cea mai sigură ca să afli despre ce e o carte, fără s-o citești toată?",
+   "coperta a patra",
+   [
+    "ultima pagină, cu finalul",
+    "cotorul",
+    "prețul"
+   ],
+   "Coperta a patra rezumă.",
+   "📘"
+  ],
+  [
+   "Ce faci dacă o carte de la bibliotecă are o pagină lipsă când o primești?",
+   "îi spun bibliotecarei de la început",
+   [
+    "nu spun nimic și o returnez așa",
+    "rup și eu o pagină",
+    "o păstrez"
+   ],
+   "Anunțăm, ca să nu credem că am stricat-o noi.",
+   "📄"
+  ],
+  [
+   "Ce ai pune în cuprinsul unui proiect „Cărțile clasei noastre”?",
+   "lista cărților, cu titlu și autor",
+   [
+    "lista notelor colegilor la toate materiile, pe semestrul întâi",
+    "orarul",
+    "meniul cantinei"
+   ],
+   "Proiectul e despre cărți.",
+   "📋"
+  ],
+  [
+   "Ce faptă arată că îți place cititul?",
+   "citești în fiecare seară câteva pagini",
+   [
+    "nu deschizi nicio carte niciodată",
+    "ascunzi cărțile",
+    "rupi cărțile"
+   ],
+   "Obiceiul de a citi arată dragul.",
+   "🌙"
+  ],
+  [
+   "De ce e bine să citim cărți diferite: povești, poezii, cărți despre natură?",
+   "aflăm lucruri noi și ne bucurăm în multe feluri",
+   [
+    "ca să avem multe cărți pe raft, fără să le citim",
+    "ca să nu ne placă niciuna",
+    "ca să obosim"
+   ],
+   "Fiecare fel de carte ne dă altceva.",
+   "📚"
+  ],
+  [
+   "Ce înseamnă că o carte „te prinde”?",
+   "vrei să citești mai departe",
+   [
+    "te prinde de mână și nu-ți mai dă drumul până nu termini",
+    "te plictisește",
+    "o închizi"
+   ],
+   "Te face curios să continui.",
+   "✨"
+  ],
+  [
+   "Ce faci când termini de citit o carte din colțul de lectură?",
+   "o pun la loc și scriu în jurnal",
+   [
+    "o las pe pernă, deschisă",
+    "o iau acasă pentru totdeauna",
+    "o ascund"
+   ],
+   "Ordine și amintire.",
+   "📚"
+  ],
+  [
+   "Ce ar spune bibliotecara despre un copil care returnează mereu cărțile la timp, curate?",
+   "e un cititor de încredere",
+   [
+    "e un cititor neglijent, care uită mereu de termen",
+    "nu mai poate împrumuta",
+    "nu-i plac cărțile"
+   ],
+   "Grija lui e un exemplu.",
+   "🌟"
+  ],
+  [
+   "Ai împrumutat o carte pe 20 martie și termenul e de două săptămâni. Ce zi e termenul, dacă martie are 31 de zile?",
+   "3 aprilie",
+   [
+    "4 aprilie, cu o zi mai târziu",
+    "34 martie",
+    "1 aprilie"
+   ],
+   "20 + 14 = 34; 34 − 31 = 3 aprilie.",
+   "📅"
+  ],
+  [
+   "Ce lipsește din această recomandare: „Mi-a plăcut mult, citiți-o!”?",
+   "titlul, autorul și despre ce e",
+   [
+    "finalul poveștii, cu toate amănuntele",
+    "prețul",
+    "nimic, e completă"
+   ],
+   "Fără titlu, nimeni nu știe ce carte e.",
+   "❓"
+  ],
+  [
+   "Ce ai scrie pe coperta a patra a unei cărți despre un dragon care nu poate scuipa foc?",
+   "Un dragon mic nu poate scuipa foc. Va găsi o cale?",
+   [
+    "La final, dragonul învață să scuipe foc și câștigă.",
+    "Cuprins: 1, 2, 3.",
+    "Preț: 20 de lei."
+   ],
+   "Fără final, cu o întrebare.",
+   "🐉"
+  ],
+  [
+   "Ce motiv bun ai da când recomanzi „Capra cu trei iezi”?",
+   "arată cât e de important să asculți sfatul părinților",
+   [
+    "are multe pagini și o copertă foarte groasă, grea",
+    "e veche",
+    "e scumpă"
+   ],
+   "Motivul ține de conținut.",
+   "🐐"
+  ],
+  [
+   "De ce e bine ca o carte îndrăgită din colțul de lectură să circule în clasă?",
+   "mai mulți colegi se pot bucura de ea",
+   [
+    "ca să se strice mai repede, fiindcă e veche",
+    "ca s-o pierdem",
+    "ca să nu mai fie a nimănui"
+   ],
+   "Cartea bună se împarte.",
+   "🔄"
+  ],
+  [
+   "Ce comportament ar avea un „cititor model”?",
+   "îngrijește cărțile, le returnează la timp și le recomandă",
+   [
+    "le păstrează pe toate la el, fără să spună nimic",
+    "le îndoaie",
+    "le uită în parc"
+   ],
+   "Un exemplu pentru ceilalți.",
+   "🌟"
+  ],
+  [
+   "Cum poți folosi jurnalul de lectură peste un an?",
+   "ca să-ți amintești ce ai citit și ce ți-a plăcut",
+   [
+    "ca să afli prețul cărților, care între timp s-au scumpit",
+    "ca să-l arunci",
+    "ca să-l rupi"
+   ],
+   "Jurnalul păstrează amintirile.",
+   "📓"
+  ],
+  [
+   "Ce carte ai căuta pentru un proiect despre planete?",
+   "o carte de astronomie pentru copii",
+   [
+    "un basm cu Făt-Frumos și zmei",
+    "o carte de poezii de iarnă",
+    "o carte de bucate"
+   ],
+   "Planetele țin de știință.",
+   "🪐"
+  ],
+  [
+   "Ce pas lipsește: „Mă uit la copertă → ___ → citesc prima pagină”?",
+   "citesc coperta a patra",
+   [
+    "citesc ultima pagină, cu finalul poveștii",
+    "returnez cartea",
+    "cumpăr cartea"
+   ],
+   "Ordinea din lecție.",
+   "➡️"
+  ],
+  [
+   "Ce înseamnă că o carte „a trecut prin zeci de mâini” și arată încă bine?",
+   "toți cititorii au îngrijit-o",
+   [
+    "a fost scrisă de zeci de autori deodată",
+    "a fost tipărită de zeci de ori",
+    "e foarte nouă"
+   ],
+   "Cartea prețuită rămâne frumoasă.",
+   "💛"
+  ],
+  [
+   "Ce faci dacă un coleg vrea să-ți spună finalul unei cărți pe care abia ai început-o?",
+   "îl rog politicos să nu-mi spună",
+   [
+    "îl las să-mi spună tot, ca să nu mai citesc cartea",
+    "mă supăr și țip",
+    "închid cartea"
+   ],
+   "Vreau surpriza.",
+   "🙉"
+  ]
+ ]
+}

@@ -1,0 +1,1737 @@
+{
+ "id": "1-romana-titlu-autor-alineat",
+ "titlu": "Textul: titlu, autor, alineate",
+ "clasa": 1,
+ "materie": "romana",
+ "usor": [
+  [
+   "„Capra cu trei iezi”, de Ion Creangă. Care este titlul?",
+   "Capra cu trei iezi",
+   [
+    "Ion Creangă",
+    "iezii",
+    "Cățelușul cel șchiop"
+   ],
+   "Titlul este numele textului; stă sus.",
+   "🐐"
+  ],
+  [
+   "„Puiul”, de Ioan Alexandru Brătescu-Voinești. Care este titlul?",
+   "Puiul",
+   [
+    "Ioan Alexandru Brătescu-Voinești",
+    "prepelița",
+    "Gândăcelul"
+   ],
+   "Titlul este numele textului; stă sus.",
+   "🐣"
+  ],
+  [
+   "„Căprioara”, de Emil Gârleanu. Care este titlul?",
+   "Căprioara",
+   [
+    "Emil Gârleanu",
+    "iedul",
+    "Zdreanță"
+   ],
+   "Titlul este numele textului; stă sus.",
+   "🦌"
+  ],
+  [
+   "„Cățelușul șchiop”, de Elena Farago. Care este titlul?",
+   "Cățelușul șchiop",
+   [
+    "Elena Farago",
+    "cățelușul",
+    "Iarna pe uliță"
+   ],
+   "Titlul este numele textului; stă sus.",
+   "🐶"
+  ],
+  [
+   "„Gândăcelul”, de Elena Farago. Care este titlul?",
+   "Gândăcelul",
+   [
+    "Elena Farago",
+    "gândacul",
+    "Ursul păcălit de vulpe"
+   ],
+   "Titlul este numele textului; stă sus.",
+   "🐞"
+  ],
+  [
+   "„Zdreanță”, de Tudor Arghezi. Care este titlul?",
+   "Zdreanță",
+   [
+    "Tudor Arghezi",
+    "câinele",
+    "Pisica somnoroasă"
+   ],
+   "Titlul este numele textului; stă sus.",
+   "🐕"
+  ],
+  [
+   "„Iarna pe uliță”, de George Coșbuc. Care este titlul?",
+   "Iarna pe uliță",
+   [
+    "George Coșbuc",
+    "copiii",
+    "Ghiocelul grăbit"
+   ],
+   "Titlul este numele textului; stă sus.",
+   "❄️"
+  ],
+  [
+   "„Ursul păcălit de vulpe”, de Ion Creangă. Care este titlul?",
+   "Ursul păcălit de vulpe",
+   [
+    "Ion Creangă",
+    "vulpea",
+    "Morcovul fugar și Grivei"
+   ],
+   "Titlul este numele textului; stă sus.",
+   "🦊"
+  ],
+  [
+   "„Pisica somnoroasă”, de Ilinca Mărgean. Care este titlul?",
+   "Pisica somnoroasă",
+   [
+    "Ilinca Mărgean",
+    "pisica",
+    "Fram, ursul polar"
+   ],
+   "Titlul este numele textului; stă sus.",
+   "🐈"
+  ],
+  [
+   "„Ghiocelul grăbit”, de Bipo. Care este titlul?",
+   "Ghiocelul grăbit",
+   [
+    "Bipo",
+    "ghiocelul",
+    "Bunicul"
+   ],
+   "Titlul este numele textului; stă sus.",
+   "🌱"
+  ],
+  [
+   "„Morcovul fugar”, de Bipo. Care este titlul?",
+   "Morcovul fugar",
+   [
+    "Bipo",
+    "Grivei",
+    "Somnoroase păsărele"
+   ],
+   "Titlul este numele textului; stă sus.",
+   "🥕"
+  ],
+  [
+   "„Fram, ursul polar”, de Cezar Petrescu. Care este titlul?",
+   "Fram, ursul polar",
+   [
+    "Cezar Petrescu",
+    "ursul",
+    "Capra cu trei iezi"
+   ],
+   "Titlul este numele textului; stă sus.",
+   "🐻‍❄️"
+  ],
+  [
+   "„Bunicul”, de Barbu Ștefănescu Delavrancea. Care este titlul?",
+   "Bunicul",
+   [
+    "Barbu Ștefănescu Delavrancea",
+    "nepoții",
+    "Puiul"
+   ],
+   "Titlul este numele textului; stă sus.",
+   "👴"
+  ],
+  [
+   "„Somnoroase păsărele”, de Mihai Eminescu. Care este titlul?",
+   "Somnoroase păsărele",
+   [
+    "Mihai Eminescu",
+    "păsările",
+    "Căprioara și puiul ei"
+   ],
+   "Titlul este numele textului; stă sus.",
+   "🐦"
+  ],
+  [
+   "„Capra cu trei iezi”, de Ion Creangă. Cine este autorul?",
+   "Ion Creangă",
+   [
+    "Capra cu trei iezi",
+    "iezii",
+    "Ioan Alexandru Brătescu-Voinești"
+   ],
+   "Autorul este cel care a scris textul.",
+   "🐐"
+  ],
+  [
+   "„Puiul”, de Ioan Alexandru Brătescu-Voinești. Cine este autorul?",
+   "Ioan Alexandru Brătescu-Voinești",
+   [
+    "Puiul",
+    "prepelița",
+    "Elena Farago"
+   ],
+   "Autorul este cel care a scris textul.",
+   "🐣"
+  ],
+  [
+   "„Căprioara”, de Emil Gârleanu. Cine este autorul?",
+   "Emil Gârleanu",
+   [
+    "Căprioara",
+    "iedul",
+    "Ioan Alexandru Brătescu-Voinești"
+   ],
+   "Autorul este cel care a scris textul.",
+   "🦌"
+  ],
+  [
+   "„Cățelușul șchiop”, de Elena Farago. Cine este autorul?",
+   "Elena Farago",
+   [
+    "Cățelușul șchiop",
+    "cățelușul",
+    "Cezar Petrescu"
+   ],
+   "Autorul este cel care a scris textul.",
+   "🐶"
+  ],
+  [
+   "„Gândăcelul”, de Elena Farago. Cine este autorul?",
+   "Elena Farago",
+   [
+    "Gândăcelul",
+    "gândacul",
+    "Ion Creangă"
+   ],
+   "Autorul este cel care a scris textul.",
+   "🐞"
+  ],
+  [
+   "„Zdreanță”, de Tudor Arghezi. Cine este autorul?",
+   "Tudor Arghezi",
+   [
+    "Zdreanță",
+    "câinele",
+    "Mihai Eminescu"
+   ],
+   "Autorul este cel care a scris textul.",
+   "🐕"
+  ],
+  [
+   "„Iarna pe uliță”, de George Coșbuc. Cine este autorul?",
+   "George Coșbuc",
+   [
+    "Iarna pe uliță",
+    "copiii",
+    "Ion Creangă"
+   ],
+   "Autorul este cel care a scris textul.",
+   "❄️"
+  ],
+  [
+   "„Ursul păcălit de vulpe”, de Ion Creangă. Cine este autorul?",
+   "Ion Creangă",
+   [
+    "Ursul păcălit de vulpe",
+    "vulpea",
+    "Cezar Petrescu"
+   ],
+   "Autorul este cel care a scris textul.",
+   "🦊"
+  ],
+  [
+   "„Pisica somnoroasă”, de Ilinca Mărgean. Cine este autorul?",
+   "Ilinca Mărgean",
+   [
+    "Pisica somnoroasă",
+    "pisica",
+    "Ion Creangă"
+   ],
+   "Autorul este cel care a scris textul.",
+   "🐈"
+  ],
+  [
+   "„Ghiocelul grăbit”, de Bipo. Cine este autorul?",
+   "Bipo",
+   [
+    "Ghiocelul grăbit",
+    "ghiocelul",
+    "Elena Farago"
+   ],
+   "Autorul este cel care a scris textul.",
+   "🌱"
+  ],
+  [
+   "Cum se numește cel care a scris un text?",
+   "autor",
+   [
+    "titlu",
+    "alineat",
+    "personaj"
+   ],
+   "Autorul scrie textul.",
+   "✍️"
+  ],
+  [
+   "Cum se numește numele textului, scris sus?",
+   "titlu",
+   [
+    "autor",
+    "alineat",
+    "rând"
+   ],
+   "Titlul stă sus și e scris mai mare."
+  ],
+  [
+   "Cum se numește rândul care începe mai la dreapta?",
+   "alineat",
+   [
+    "titlu",
+    "autor",
+    "cuprins"
+   ],
+   "Alineatul începe mai la dreapta."
+  ],
+  [
+   "Unde găsim de obicei titlul?",
+   "sus, la mijloc",
+   [
+    "jos, la sfârșit",
+    "în mijlocul textului",
+    "jos, în dreapta"
+   ],
+   "Titlul stă sus, la mijloc."
+  ],
+  [
+   "Cum e scris titlul, față de restul textului?",
+   "mai mare",
+   [
+    "mai mic",
+    "cu cifre",
+    "pe margine"
+   ],
+   "Titlul e scris mai mare, ca să-l vedem."
+  ],
+  [
+   "Ce citim primul dintr-un text?",
+   "titlul",
+   [
+    "ultimul alineat",
+    "numărul paginii",
+    "al doilea rând"
+   ],
+   "Titlul îl citim primul."
+  ],
+  [
+   "Ce ne spune titlul?",
+   "despre ce este textul",
+   [
+    "cine a scris textul",
+    "câte rânduri are textul",
+    "la ce oră citim"
+   ],
+   "Titlul spune despre ce sau despre cine e textul."
+  ],
+  [
+   "Unde găsim numele autorului?",
+   "sub titlu sau la sfârșit",
+   [
+    "în mijlocul unui rând",
+    "pe fiecare alineat",
+    "numai pe copertă"
+   ],
+   "Numele autorului stă sub titlu sau la sfârșitul textului."
+  ],
+  [
+   "Cum recunoaștem începutul unui alineat?",
+   "începe mai la dreapta",
+   [
+    "are un desen",
+    "e scris mai mare decât restul",
+    "începe cu o cifră"
+   ],
+   "La început rămâne un mic loc liber."
+  ],
+  [
+   "Ce aduce fiecare alineat?",
+   "ceva nou",
+   [
+    "un titlu nou",
+    "un desen",
+    "un autor nou"
+   ],
+   "Fiecare alineat spune ceva nou."
+  ],
+  [
+   "Un text are trei rânduri care încep mai la dreapta. Câte alineate are?",
+   "trei",
+   [
+    "unul",
+    "două",
+    "patru"
+   ],
+   "Fiecare rând mai la dreapta începe un alineat."
+  ],
+  [
+   "Un text are două rânduri care încep mai la dreapta. Câte alineate are?",
+   "două",
+   [
+    "unul",
+    "trei",
+    "patru"
+   ],
+   "Fiecare rând mai la dreapta începe un alineat."
+  ],
+  [
+   "Un text are cinci rânduri care încep mai la dreapta. Câte alineate are?",
+   "cinci",
+   [
+    "trei",
+    "patru",
+    "șase"
+   ],
+   "Fiecare rând mai la dreapta începe un alineat."
+  ],
+  [
+   "Titlul stă sus, la mijloc.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Acolo îl vedem primul."
+  ],
+  [
+   "Autorul este personajul principal al textului.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Autorul este cel care a scris textul."
+  ],
+  [
+   "Alineatul începe mai la dreapta.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "La începutul lui rămâne un mic loc liber."
+  ],
+  [
+   "Textul „Ghiocelul grăbit” a fost scris de Bipo.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Sub titlu scrie: de Bipo.",
+   "🌱"
+  ],
+  [
+   "„Mingea lui Radu”, de Ioana Mihai. Care este titlul?",
+   "Mingea lui Radu",
+   [
+    "Ioana Mihai",
+    "Radu",
+    "Trenulețul"
+   ],
+   "Titlul este numele textului.",
+   "⚽"
+  ],
+  [
+   "„Mingea lui Radu”, de Ioana Mihai. Cine a scris textul?",
+   "Ioana Mihai",
+   [
+    "Mingea lui Radu",
+    "Radu",
+    "Victor Ene"
+   ],
+   "Cel care a scris textul este autorul.",
+   "⚽"
+  ],
+  [
+   "„Ariciul curios”, de Dan Popa. Care este titlul?",
+   "Ariciul curios",
+   [
+    "Dan Popa",
+    "ariciul",
+    "Florile mamei mele"
+   ],
+   "Titlul este numele textului.",
+   "🦔"
+  ],
+  [
+   "„Ariciul curios”, de Dan Popa. Cine a scris textul?",
+   "Dan Popa",
+   [
+    "Ariciul curios",
+    "ariciul",
+    "Sorina Lazăr"
+   ],
+   "Cel care a scris textul este autorul.",
+   "🦔"
+  ],
+  [
+   "„Trenulețul”, de Maria Stan. Care este titlul?",
+   "Trenulețul",
+   [
+    "Maria Stan",
+    "trenul",
+    "Ziua lui Matei"
+   ],
+   "Titlul este numele textului.",
+   "🚂"
+  ],
+  [
+   "„Trenulețul”, de Maria Stan. Cine a scris textul?",
+   "Maria Stan",
+   [
+    "Trenulețul",
+    "trenul",
+    "Mihai Dobre"
+   ],
+   "Cel care a scris textul este autorul.",
+   "🚂"
+  ],
+  [
+   "„Florile mamei”, de Victor Ene. Care este titlul?",
+   "Florile mamei",
+   [
+    "Victor Ene",
+    "mama",
+    "Rățușca"
+   ],
+   "Titlul este numele textului.",
+   "🌷"
+  ],
+  [
+   "„Florile mamei”, de Victor Ene. Cine a scris textul?",
+   "Victor Ene",
+   [
+    "Florile mamei",
+    "mama",
+    "Ana Vlad"
+   ],
+   "Cel care a scris textul este autorul.",
+   "🌷"
+  ],
+  [
+   "„Ziua lui Matei”, de Sorina Lazăr. Care este titlul?",
+   "Ziua lui Matei",
+   [
+    "Sorina Lazăr",
+    "Matei",
+    "Melcul cel leneș"
+   ],
+   "Titlul este numele textului.",
+   "🎂"
+  ],
+  [
+   "„Ziua lui Matei”, de Sorina Lazăr. Cine a scris textul?",
+   "Sorina Lazăr",
+   [
+    "Ziua lui Matei",
+    "Matei",
+    "Ioana Mihai"
+   ],
+   "Cel care a scris textul este autorul.",
+   "🎂"
+  ],
+  [
+   "„Rățușca”, de Mihai Dobre. Care este titlul?",
+   "Rățușca",
+   [
+    "Mihai Dobre",
+    "rața",
+    "Mingea lui Radu"
+   ],
+   "Titlul este numele textului.",
+   "🦆"
+  ],
+  [
+   "„Rățușca”, de Mihai Dobre. Cine a scris textul?",
+   "Mihai Dobre",
+   [
+    "Rățușca",
+    "rața",
+    "Dan Popa"
+   ],
+   "Cel care a scris textul este autorul.",
+   "🦆"
+  ],
+  [
+   "„Melcul leneș”, de Ana Vlad. Care este titlul?",
+   "Melcul leneș",
+   [
+    "Ana Vlad",
+    "melcul",
+    "Ariciul curios"
+   ],
+   "Titlul este numele textului.",
+   "🐌"
+  ],
+  [
+   "„Melcul leneș”, de Ana Vlad. Cine a scris textul?",
+   "Ana Vlad",
+   [
+    "Melcul leneș",
+    "melcul",
+    "Maria Stan"
+   ],
+   "Cel care a scris textul este autorul.",
+   "🐌"
+  ],
+  [
+   "Ce stă sub titlu în „Ghiocelul grăbit”?",
+   "numele autorului",
+   [
+    "primul alineat",
+    "numărul paginii",
+    "un alt titlu, mai mic"
+   ],
+   "Sub titlu scrie: de Bipo.",
+   "🌱"
+  ]
+ ],
+ "normal": [
+  [
+   "„Ghiocelul grăbit”: 1) Era încă iarnă. Un ghiocel și-a scos capul din zăpadă. 2) Soarele l-a încălzit. 3) A doua zi, lângă el au răsărit trei ghiocei. Ce ne spune primul alineat?",
+   "ghiocelul iese din zăpadă",
+   [
+    "soarele îl încălzește",
+    "apar alți ghiocei lângă el",
+    "ghiocelul se ofilește"
+   ],
+   "Primul alineat: ghiocelul își scoate capul din zăpadă.",
+   "🌱"
+  ],
+  [
+   "„Ghiocelul grăbit”: 1) Era încă iarnă. Un ghiocel și-a scos capul din zăpadă. 2) Soarele l-a încălzit. 3) A doua zi, lângă el au răsărit trei ghiocei. Ce ne spune al doilea alineat?",
+   "soarele îl încălzește",
+   [
+    "ghiocelul iese din zăpadă",
+    "apar alți ghiocei",
+    "începe să ningă"
+   ],
+   "Al doilea alineat este despre soare.",
+   "☀️"
+  ],
+  [
+   "„Ghiocelul grăbit”: 1) Era încă iarnă. Un ghiocel și-a scos capul din zăpadă. 2) Soarele l-a încălzit. 3) A doua zi, lângă el au răsărit trei ghiocei. Ce ne spune al treilea alineat?",
+   "apar alți ghiocei",
+   [
+    "soarele îl încălzește",
+    "ghiocelul iese din zăpadă",
+    "ghiocelul doarme"
+   ],
+   "Al treilea alineat: au răsărit încă trei ghiocei."
+  ],
+  [
+   "„Ghiocelul grăbit”: 1) Era încă iarnă. Un ghiocel și-a scos capul din zăpadă. 2) Soarele l-a încălzit. 3) A doua zi, lângă el au răsărit trei ghiocei. Câte alineate are textul?",
+   "trei",
+   [
+    "două",
+    "patru",
+    "unul"
+   ],
+   "Fiecare alineat aduce ceva nou: sunt trei."
+  ],
+  [
+   "„Ghiocelul grăbit”: 1) Era încă iarnă. Un ghiocel și-a scos capul din zăpadă. 2) Soarele l-a încălzit. 3) A doua zi, lângă el au răsărit trei ghiocei. În ce alineat aflăm că era iarnă?",
+   "în primul",
+   [
+    "în al doilea",
+    "în al treilea",
+    "în titlu"
+   ],
+   "Primul alineat începe: Era încă iarnă."
+  ],
+  [
+   "„Ghiocelul grăbit”: 1) Era încă iarnă. Un ghiocel și-a scos capul din zăpadă. 2) Soarele l-a încălzit. 3) A doua zi, lângă el au răsărit trei ghiocei. De ce e „grăbit” ghiocelul?",
+   "a ieșit când era încă iarnă",
+   [
+    "a fugit de soare",
+    "a crescut foarte înalt și subțire",
+    "a plecat în altă grădină"
+   ],
+   "A răsărit înainte să plece iarna."
+  ],
+  [
+   "Ce titlu se potrivește textului? „Lia are o pisică albă. Pisica se joacă toată ziua cu un ghem.”",
+   "Pisica Liei",
+   [
+    "Câinele lui Dan",
+    "Ghemul pierdut",
+    "Iarna în sat"
+   ],
+   "Titlul spune despre ce sau despre cine e textul.",
+   "🐈"
+  ],
+  [
+   "Ce titlu se potrivește textului? „Toamna, frunzele se îngălbenesc. Vântul le scutură din copaci.”",
+   "Frunzele de toamnă",
+   [
+    "Vara la mare",
+    "Ziua de naștere a Anei",
+    "Copacul verde"
+   ],
+   "Titlul spune despre ce sau despre cine e textul.",
+   "🍂"
+  ],
+  [
+   "Ce titlu se potrivește textului? „Tudor și tata au făcut o căsuță pentru păsărele. Au pus-o în pom.”",
+   "Căsuța păsărelelor",
+   [
+    "Pomul cu mere",
+    "Tata la serviciu",
+    "Ploaia de vară"
+   ],
+   "Titlul spune despre ce sau despre cine e textul.",
+   "🐦"
+  ],
+  [
+   "Ce titlu se potrivește textului? „Bunica a făcut cozonac. Toată casa miroase a sărbătoare.”",
+   "Cozonacul bunicii",
+   [
+    "Grădina bunicului",
+    "Mere și pere",
+    "Drumul spre școală"
+   ],
+   "Titlul spune despre ce sau despre cine e textul.",
+   "🍞"
+  ],
+  [
+   "Ce titlu se potrivește textului? „Primăvara, berzele se întorc. Își fac cuib pe stâlpul din sat.”",
+   "Berzele s-au întors",
+   [
+    "Iarna în pădure",
+    "Rândunica cea pierdută",
+    "Stâlpul cel înalt"
+   ],
+   "Titlul spune despre ce sau despre cine e textul.",
+   "🪺"
+  ],
+  [
+   "Ce titlu se potrivește textului? „Mara a pierdut un dinte. Seara l-a pus sub pernă.”",
+   "Dintele Marei",
+   [
+    "Perna moale",
+    "Mara la dentist",
+    "Seara la bunici"
+   ],
+   "Titlul spune despre ce sau despre cine e textul.",
+   "🦷"
+  ],
+  [
+   "Ce titlu se potrivește textului? „Andrei a primit o bicicletă roșie. A învățat să meargă pe ea în parc.”",
+   "Bicicleta roșie",
+   [
+    "Parcul din oraș",
+    "Trotineta albastră",
+    "Mingea lui Andrei"
+   ],
+   "Titlul spune despre ce sau despre cine e textul.",
+   "🚲"
+  ],
+  [
+   "Ce titlu se potrivește textului? „Ninge mult. Copiii fac un om de zăpadă cu fular și căciulă.”",
+   "Omul de zăpadă",
+   [
+    "Vara la bunici",
+    "Căciula pierdută",
+    "Ploaia de toamnă"
+   ],
+   "Titlul spune despre ce sau despre cine e textul.",
+   "⛄"
+  ],
+  [
+   "Textul are titlul „Zdreanță”. Despre cine este, probabil, textul?",
+   "despre un câine",
+   [
+    "despre o floare",
+    "despre o școală",
+    "despre un tren"
+   ],
+   "Zdreanță este numele unui câine.",
+   "🐕"
+  ],
+  [
+   "Textul are titlul „Iarna pe uliță”. Când se petrece, probabil, întâmplarea?",
+   "iarna",
+   [
+    "vara",
+    "primăvara",
+    "toamna"
+   ],
+   "Titlul ne spune: iarna.",
+   "❄️"
+  ],
+  [
+   "Textul are titlul „Căprioara”. Despre cine este textul?",
+   "despre o căprioară",
+   [
+    "despre un urs",
+    "despre o vulpe",
+    "despre un iepure"
+   ],
+   "Titlul ne spune despre cine e textul.",
+   "🦌"
+  ],
+  [
+   "Textul are titlul „Puiul”. Despre cine este textul?",
+   "despre un pui de pasăre",
+   [
+    "despre un cățel",
+    "despre o pisică",
+    "despre un ghiocel din grădină"
+   ],
+   "Titlul ne spune despre cine e textul.",
+   "🐣"
+  ],
+  [
+   "Cine a scris povestea „Capra cu trei iezi”?",
+   "Ion Creangă",
+   [
+    "capra",
+    "lupul cel rău",
+    "Bipo"
+   ],
+   "Ion Creangă este autorul poveștii.",
+   "🐐"
+  ],
+  [
+   "În „Capra cu trei iezi”, de Ion Creangă, lupul este…",
+   "un personaj",
+   [
+    "autorul",
+    "titlul",
+    "un alineat"
+   ],
+   "Lupul face ceva în poveste, deci e personaj.",
+   "🐺"
+  ],
+  [
+   "În „Ghiocelul grăbit”, de Bipo, ghiocelul este…",
+   "un personaj",
+   [
+    "autorul",
+    "titlul",
+    "un alineat"
+   ],
+   "Autorul este Bipo; ghiocelul e în poveste."
+  ],
+  [
+   "Ce este „de Bipo” scris sub titlu?",
+   "numele autorului",
+   [
+    "un alt titlu",
+    "primul alineat",
+    "numărul paginii"
+   ],
+   "Sub titlu scrie cine a scris textul."
+  ],
+  [
+   "Ce rând dintr-un alineat începe mai la dreapta?",
+   "primul",
+   [
+    "ultimul",
+    "al doilea",
+    "toate rândurile"
+   ],
+   "Doar primul rând al alineatului începe mai la dreapta."
+  ],
+  [
+   "Câte alineate are un text care spune trei lucruri noi, fiecare pe rând nou?",
+   "trei",
+   [
+    "unul",
+    "două",
+    "patru"
+   ],
+   "Fiecare lucru nou e un alineat."
+  ],
+  [
+   "Ce face cititorul când ajunge la un alineat nou?",
+   "află ceva nou",
+   [
+    "citește titlul din nou",
+    "se oprește din citit",
+    "sare două rânduri"
+   ],
+   "Alineatul aduce ceva nou."
+  ],
+  [
+   "Unde scriem titlul când scriem și noi un text?",
+   "sus, la mijlocul rândului",
+   [
+    "jos, pe ultimul rând",
+    "pe margine, în stânga paginii",
+    "după primul alineat"
+   ],
+   "Titlul îl scriem sus, la mijloc."
+  ],
+  [
+   "Ce ne arată „de Elena Farago”, sub titlul „Gândăcelul”?",
+   "cine a scris textul",
+   [
+    "despre ce e textul",
+    "cine e personajul principal",
+    "câte alineate are"
+   ],
+   "Elena Farago este autoarea.",
+   "🐞"
+  ],
+  [
+   "„Cățelușul șchiop”, de Elena Farago. Despre cine este textul?",
+   "despre un cățeluș",
+   [
+    "despre Elena Farago",
+    "despre o pisicuță",
+    "despre un gândăcel"
+   ],
+   "Titlul spune despre cine e textul.",
+   "🐶"
+  ],
+  [
+   "„Zdreanță”, de Tudor Arghezi. Ce cuvânt este titlul?",
+   "Zdreanță",
+   [
+    "Tudor",
+    "Arghezi",
+    "de"
+   ],
+   "Titlul este numele textului."
+  ],
+  [
+   "Fiecare alineat aduce ceva nou.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "De aceea începe pe rând nou."
+  ],
+  [
+   "Toate rândurile unui alineat încep mai la dreapta.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Doar primul rând al alineatului începe mai la dreapta."
+  ],
+  [
+   "Autorul poate fi scris și la sfârșitul textului.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Uneori numele autorului e la sfârșit."
+  ],
+  [
+   "Titlul ne spune câte alineate are textul.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Titlul spune despre ce e textul."
+  ],
+  [
+   "În „Capra cu trei iezi”, de Ion Creangă, capra este autorul.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Capra este personaj; autorul este Ion Creangă."
+  ],
+  [
+   "Ilinca a scris un text despre flori. Pe caiet, sus, scrie „Grădina”, iar sub el „de Ana”. Ce este „Grădina”?",
+   "titlul",
+   [
+    "autorul",
+    "un alineat",
+    "data"
+   ],
+   "Sus, la mijloc, stă titlul."
+  ],
+  [
+   "Ilinca a scris un text despre mare. Pe caiet, sus, scrie „Vacanța”, iar sub el „de Mihai”. Ce este „Vacanța”?",
+   "titlul",
+   [
+    "autorul",
+    "un alineat",
+    "data"
+   ],
+   "Sus, la mijloc, stă titlul."
+  ],
+  [
+   "Ilinca a scris un text despre joacă. Pe caiet, sus, scrie „Prietenul meu”, iar sub el „de Sorin”. Ce este „Prietenul meu”?",
+   "titlul",
+   [
+    "autorul",
+    "un alineat",
+    "data"
+   ],
+   "Sus, la mijloc, stă titlul."
+  ],
+  [
+   "Ilinca a scris un text despre livadă. Pe caiet, sus, scrie „La bunici”, iar sub el „de Ilinca”. Ce este „La bunici”?",
+   "titlul",
+   [
+    "autorul",
+    "un alineat",
+    "data"
+   ],
+   "Sus, la mijloc, stă titlul."
+  ],
+  [
+   "Ce titlu se potrivește textului? „Matei a plantat o roșie. A udat-o în fiecare zi. Acum are roșii mari.”",
+   "Roșiile lui Matei",
+   [
+    "Matei la mare",
+    "Florile Ioanei din grădină",
+    "Ziua ploioasă"
+   ],
+   "Titlul spune despre ce sau despre cine e textul.",
+   "🍅"
+  ],
+  [
+   "Ce titlu se potrivește textului? „Pe lac înoată o rață cu șapte boboci. Bobocii o urmează în șir.”",
+   "Rața și bobocii",
+   [
+    "Lacul înghețat",
+    "Găina și puii",
+    "Peștii din lac"
+   ],
+   "Titlul spune despre ce sau despre cine e textul.",
+   "🦆"
+  ],
+  [
+   "Ce titlu se potrivește textului? „Azi am fost la teatru de păpuși. Am văzut povestea Scufiței Roșii.”",
+   "La teatru",
+   [
+    "La piață",
+    "Păpușa mea",
+    "Lupul cel rău"
+   ],
+   "Titlul spune despre ce sau despre cine e textul.",
+   "🎭"
+  ],
+  [
+   "Ce titlu se potrivește textului? „Ariciul doarme iarna sub frunze. Primăvara se trezește flămând.”",
+   "Somnul ariciului",
+   [
+    "Frunzele verzi",
+    "Vara în pădurea mare",
+    "Iepurele fricos"
+   ],
+   "Titlul spune despre ce sau despre cine e textul.",
+   "🦔"
+  ],
+  [
+   "Ce titlu se potrivește textului? „Mama și Ana au făcut biscuiți în formă de stea. I-au dus la vecini.”",
+   "Biscuiții-stea",
+   [
+    "Vecinii noi",
+    "Steaua din cer",
+    "Ana la școală"
+   ],
+   "Titlul spune despre ce sau despre cine e textul.",
+   "⭐"
+  ],
+  [
+   "Ce titlu se potrivește textului? „Vântul a luat zmeul lui Dan. Tata l-a prins din copac.”",
+   "Zmeul lui Dan",
+   [
+    "Copacul bătrân",
+    "Tata la serviciu",
+    "Vântul de vară"
+   ],
+   "Titlul spune despre ce sau despre cine e textul.",
+   "🪁"
+  ],
+  [
+   "Ce titlu se potrivește textului? „Melcul urcă încet pe o frunză. Ploaia îl udă, dar el merge mai departe.”",
+   "Melcul răbdător",
+   [
+    "Frunza căzută",
+    "Ploaia de iarnă",
+    "Melcul grăbit"
+   ],
+   "Titlul spune despre ce sau despre cine e textul.",
+   "🐌"
+  ],
+  [
+   "Ce titlu se potrivește textului? „În prima zi de școală, Sara și-a făcut o prietenă nouă. O cheamă Ilinca.”",
+   "O prietenă nouă",
+   [
+    "Vacanța de vară",
+    "Sara și bunica",
+    "Ghiozdanul nou"
+   ],
+   "Titlul spune despre ce sau despre cine e textul.",
+   "🏫"
+  ],
+  [
+   "Titlul este „Melcul grăbit”, dar în text melcul merge foarte încet. Se potrivește titlul?",
+   "nu se potrivește",
+   [
+    "da, se potrivește",
+    "da, e un titlu lung",
+    "nu are titlu"
+   ],
+   "Titlul trebuie să spună adevărul despre text.",
+   "🐌"
+  ],
+  [
+   "Ce scrie, de obicei, după cuvântul „de”, sub titlu?",
+   "numele autorului",
+   [
+    "numele personajului",
+    "numărul paginii",
+    "primul alineat"
+   ],
+   "De + numele celui care a scris."
+  ],
+  [
+   "Ce stă mai sus pe pagină?",
+   "titlul",
+   [
+    "primul alineat",
+    "al doilea alineat",
+    "ultimul rând"
+   ],
+   "Titlul este primul, sus."
+  ],
+  [
+   "Ce urmează după titlu și autor?",
+   "primul alineat",
+   [
+    "ultimul alineat",
+    "un alt titlu",
+    "cuprinsul"
+   ],
+   "După titlu și autor începe textul."
+  ],
+  [
+   "Cum se citește titlul cu voce tare?",
+   "separat, cu o pauză după el",
+   [
+    "împreună cu primul rând",
+    "în șoaptă, fără nicio pauză",
+    "la sfârșitul textului"
+   ],
+   "Titlul e separat de text."
+  ],
+  [
+   "În „Ghiocelul grăbit”, câți ghiocei sunt la sfârșit?",
+   "patru",
+   [
+    "trei",
+    "unul",
+    "doi"
+   ],
+   "Ghiocelul și încă trei: patru.",
+   "🌱"
+  ],
+  [
+   "De ce începe un rând mai la dreapta?",
+   "începe un alineat nou",
+   [
+    "autorul a greșit",
+    "acolo e titlul",
+    "textul s-a terminat"
+   ],
+   "Rândul mai la dreapta arată un alineat nou."
+  ],
+  [
+   "Cine este autorul textului „Morcovul fugar”?",
+   "Bipo",
+   [
+    "Ionuț",
+    "Grivei",
+    "morcovul"
+   ],
+   "Bipo a scris textul; Ionuț și Grivei sunt personaje.",
+   "🥕"
+  ],
+  [
+   "„Morcovul fugar”, de Bipo. Cine este Grivei?",
+   "un personaj",
+   [
+    "autorul",
+    "titlul",
+    "un alineat"
+   ],
+   "Grivei face ceva în poveste.",
+   "🐶"
+  ]
+ ],
+ "greu": [
+  [
+   "„Prima zăpadă”, de Ana Pop: 1) Dimineața, Dan a privit pe fereastră. Totul era alb. 2) S-a îmbrăcat repede și a ieșit cu sania. 3) Seara, obosit, a adormit zâmbind. Cine este autorul?",
+   "Ana Pop",
+   [
+    "Dan",
+    "Prima zăpadă",
+    "sania"
+   ],
+   "Autorul este scris după „de”.",
+   "❄️"
+  ],
+  [
+   "„Prima zăpadă”, de Ana Pop: 1) Dimineața, Dan a privit pe fereastră. Totul era alb. 2) S-a îmbrăcat repede și a ieșit cu sania. 3) Seara, obosit, a adormit zâmbind. Cine este personajul?",
+   "Dan",
+   [
+    "Ana Pop",
+    "Prima zăpadă",
+    "autorul"
+   ],
+   "Dan face ceva în text."
+  ],
+  [
+   "„Prima zăpadă”, de Ana Pop: 1) Dimineața, Dan a privit pe fereastră. Totul era alb. 2) S-a îmbrăcat repede și a ieșit cu sania. 3) Seara, obosit, a adormit zâmbind. În ce alineat iese Dan cu sania?",
+   "în al doilea",
+   [
+    "în primul",
+    "în al treilea",
+    "în titlu"
+   ],
+   "Al doilea alineat: a ieșit cu sania.",
+   "🛷"
+  ],
+  [
+   "„Prima zăpadă”, de Ana Pop: 1) Dimineața, Dan a privit pe fereastră. Totul era alb. 2) S-a îmbrăcat repede și a ieșit cu sania. 3) Seara, obosit, a adormit zâmbind. Ce aflăm din al treilea alineat?",
+   "Dan a adormit seara",
+   [
+    "Dan a privit afară",
+    "Dan a ieșit cu sania",
+    "a început să ningă"
+   ],
+   "Al treilea alineat spune ce a fost seara."
+  ],
+  [
+   "„Prima zăpadă”, de Ana Pop: 1) Dimineața, Dan a privit pe fereastră. Totul era alb. 2) S-a îmbrăcat repede și a ieșit cu sania. 3) Seara, obosit, a adormit zâmbind. Ce aflăm din primul alineat?",
+   "afară era totul alb",
+   [
+    "Dan a adormit",
+    "Dan a ieșit cu sania",
+    "Ana Pop a scris"
+   ],
+   "Primul alineat: Totul era alb."
+  ],
+  [
+   "„Prima zăpadă”, de Ana Pop: 1) Dimineața, Dan a privit pe fereastră. Totul era alb. 2) S-a îmbrăcat repede și a ieșit cu sania. 3) Seara, obosit, a adormit zâmbind. Ce alt titlu s-ar potrivi?",
+   "Ziua cu sania",
+   [
+    "Vara la mare",
+    "Ana Pop",
+    "Fereastra spartă"
+   ],
+   "Textul e despre o zi de iarnă cu sania."
+  ],
+  [
+   "„Cireșele”, de Radu Ene: 1) Bunicul are un cireș în curte. 2) Vara, cireșele se coc. 3) Eu și sora mea le culegem. 4) Bunica face dulceață. Câte alineate are textul?",
+   "patru",
+   [
+    "trei",
+    "cinci",
+    "două"
+   ],
+   "Sunt patru alineate, fiecare cu ceva nou.",
+   "🍒"
+  ],
+  [
+   "„Cireșele”, de Radu Ene: 1) Bunicul are un cireș în curte. 2) Vara, cireșele se coc. 3) Eu și sora mea le culegem. 4) Bunica face dulceață. În ce alineat aflăm când se coc cireșele?",
+   "în al doilea",
+   [
+    "în primul",
+    "în al treilea",
+    "în al patrulea"
+   ],
+   "Vara, cireșele se coc – al doilea alineat."
+  ],
+  [
+   "„Cireșele”, de Radu Ene: 1) Bunicul are un cireș în curte. 2) Vara, cireșele se coc. 3) Eu și sora mea le culegem. 4) Bunica face dulceață. Ce face bunica, în ultimul alineat?",
+   "face dulceață",
+   [
+    "culege cireșe",
+    "plantează un cireș",
+    "vinde cireșele"
+   ],
+   "Ultimul alineat: Bunica face dulceață."
+  ],
+  [
+   "„Cireșele”, de Radu Ene: 1) Bunicul are un cireș în curte. 2) Vara, cireșele se coc. 3) Eu și sora mea le culegem. 4) Bunica face dulceață. Cine a scris textul?",
+   "Radu Ene",
+   [
+    "bunicul",
+    "sora mea",
+    "bunica"
+   ],
+   "Autorul este scris după „de”."
+  ],
+  [
+   "Care titlu se potrivește cel mai bine? „Bunicul are o vacă. Vaca se numește Joiana. Ea dă lapte mult.”",
+   "Vaca Joiana",
+   [
+    "Bunicul meu",
+    "Laptele",
+    "La oraș"
+   ],
+   "Titlul bun spune despre ce e tot textul.",
+   "🐄"
+  ],
+  [
+   "Care titlu se potrivește cel mai bine? „Mama a cumpărat un acvariu. În el înoată doi peștișori aurii.”",
+   "Peștișorii aurii",
+   [
+    "Mama la piață",
+    "Apa rece",
+    "Pisica flămândă"
+   ],
+   "Titlul bun spune despre ce e tot textul.",
+   "🐠"
+  ],
+  [
+   "Care titlu se potrivește cel mai bine? „Clasa noastră a plantat brazi în curtea școlii. Fiecare copil a udat un brad.”",
+   "Brazii clasei noastre",
+   [
+    "Pădurea de fagi",
+    "Curtea bunicii",
+    "Bradul de Crăciun"
+   ],
+   "Titlul bun spune despre ce e tot textul.",
+   "🌲"
+  ],
+  [
+   "Care titlu se potrivește cel mai bine? „Ariciul a găsit un măr. L-a dus în culcușul lui, pentru iarnă.”",
+   "Mărul ariciului",
+   [
+    "Iarna grea",
+    "Pădurea de brazi",
+    "Merele bunicii"
+   ],
+   "Titlul bun spune despre ce e tot textul.",
+   "🦔"
+  ],
+  [
+   "Care titlu se potrivește cel mai bine? „Era o zi de vară. Ionuț și tata au mers la pescuit. Au prins trei pești.”",
+   "La pescuit",
+   [
+    "Ziua de iarnă",
+    "Ionuț la școală",
+    "Peștele de aur"
+   ],
+   "Titlul bun spune despre ce e tot textul.",
+   "🎣"
+  ],
+  [
+   "Care titlu se potrivește cel mai bine? „Elena a primit o păpușă de ziua ei. A numit-o Lili și o plimbă în cărucior.”",
+   "Păpușa Lili",
+   [
+    "Ziua mamei",
+    "Căruciorul stricat",
+    "Elena la școală"
+   ],
+   "Titlul bun spune despre ce e tot textul.",
+   "🎎"
+  ],
+  [
+   "Un text are un singur alineat. Ce știm despre el?",
+   "un singur rând începe mai la dreapta",
+   [
+    "nu are niciun titlu",
+    "are doi autori",
+    "are trei rânduri mai la dreapta"
+   ],
+   "Un alineat începe cu un rând mai la dreapta."
+  ],
+  [
+   "Mihai scrie un text cu trei idei noi. Câte rânduri vor începe mai la dreapta?",
+   "trei",
+   [
+    "unul",
+    "două",
+    "patru"
+   ],
+   "Fiecare idee nouă începe un alineat."
+  ],
+  [
+   "Ce lipsește? „Toamna”: 1) Frunzele cad. 2) Păsările pleacă. (fără nume sub titlu)",
+   "autorul",
+   [
+    "titlul",
+    "alineatele",
+    "textul"
+   ],
+   "Nu știm cine a scris textul."
+  ],
+  [
+   "Ce lipsește? „de Maria Stan: 1) Câinele latră. 2) Pisica fuge.”",
+   "titlul",
+   [
+    "autorul",
+    "alineatele",
+    "textul"
+   ],
+   "Nu știm cum se numește textul."
+  ],
+  [
+   "Elena a scris un text și l-a semnat sub titlu. Ce este Elena pentru acest text?",
+   "autoarea",
+   [
+    "titlul",
+    "personajul",
+    "alineatul"
+   ],
+   "Cine scrie textul este autor (autoare)."
+  ],
+  [
+   "Care dintre acestea NU este titlu de text?",
+   "Ion Creangă",
+   [
+    "Capra cu trei iezi",
+    "Ursul păcălit de vulpe",
+    "Fata babei"
+   ],
+   "Ion Creangă este un autor."
+  ],
+  [
+   "Care dintre acestea NU este un autor?",
+   "Căprioara",
+   [
+    "Emil Gârleanu",
+    "Elena Farago",
+    "Tudor Arghezi"
+   ],
+   "„Căprioara” este un titlu."
+  ],
+  [
+   "Elena Farago a scris „Gândăcelul” și „Cățelușul șchiop”. Ce au la fel aceste texte?",
+   "autorul",
+   [
+    "titlul",
+    "personajul",
+    "numărul de alineate"
+   ],
+   "Ambele sunt scrise de Elena Farago."
+  ],
+  [
+   "„Ursul păcălit de vulpe” și „Capra cu trei iezi” au același autor. Cine este?",
+   "Ion Creangă",
+   [
+    "Elena Farago",
+    "Tudor Arghezi",
+    "George Coșbuc"
+   ],
+   "Ambele povești sunt scrise de Ion Creangă."
+  ],
+  [
+   "Titlul „Ursul păcălit de vulpe” ne spune că în text sunt…",
+   "un urs și o vulpe",
+   [
+    "un iepure și o capră",
+    "un lup și trei iezi",
+    "un urs și un cățel"
+   ],
+   "Titlul numește personajele.",
+   "🦊"
+  ],
+  [
+   "Un text despre o furnică harnică are titlul „Vacanța la mare”. E potrivit?",
+   "nu, nu spune despre ce e textul",
+   [
+    "da, e un titlu frumos",
+    "da, orice titlu e bun",
+    "nu, titlul e prea scurt"
+   ],
+   "Titlul trebuie să spună despre ce e textul.",
+   "🐜"
+  ],
+  [
+   "Unde pune Bipo un nou alineat când scrie?",
+   "când începe să spună ceva nou",
+   [
+    "după fiecare cuvânt",
+    "la fiecare rând",
+    "numai la sfârșit"
+   ],
+   "Alineat nou = idee nouă."
+  ],
+  [
+   "Un text cu patru alineate are patru rânduri care încep mai la dreapta.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Fiecare alineat începe cu un rând mai la dreapta."
+  ],
+  [
+   "Numele autorului poate fi același la două texte diferite.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Un autor scrie multe texte."
+  ],
+  [
+   "Personajul și autorul sunt mereu aceeași persoană.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Autorul scrie textul, personajele sunt în text."
+  ],
+  [
+   "Dacă titlul e „Pisica Miți”, textul e probabil despre o pisică.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Titlul spune despre cine e textul.",
+   "🐈"
+  ],
+  [
+   "Pe caiet scrie: „Vulpea”, apoi „de Radu”, apoi două alineate. Ce este „Radu”?",
+   "autorul",
+   [
+    "titlul",
+    "primul alineat",
+    "personajul"
+   ],
+   "După „de” scrie numele celui care a scris."
+  ],
+  [
+   "Pe caiet scrie: „Pomul”, apoi „de Matei”, apoi două alineate. Ce este „Matei”?",
+   "autorul",
+   [
+    "titlul",
+    "primul alineat",
+    "personajul"
+   ],
+   "După „de” scrie numele celui care a scris."
+  ],
+  [
+   "Pe caiet scrie: „Ploaia”, apoi „de Andrei”, apoi două alineate. Ce este „Andrei”?",
+   "autorul",
+   [
+    "titlul",
+    "primul alineat",
+    "personajul"
+   ],
+   "După „de” scrie numele celui care a scris."
+  ],
+  [
+   "Pe caiet scrie: „Bunica”, apoi „de Tudor”, apoi două alineate. Ce este „Tudor”?",
+   "autorul",
+   [
+    "titlul",
+    "primul alineat",
+    "personajul"
+   ],
+   "După „de” scrie numele celui care a scris."
+  ],
+  [
+   "„Vizită la zoo”, de Irina Matei: 1) Sâmbătă am mers la grădina zoologică. 2) Am văzut un elefant uriaș. 3) Maimuțele săreau. 4) Ne-am întors acasă seara. Ce aflăm din al doilea alineat?",
+   "am văzut un elefant",
+   [
+    "maimuțele săreau",
+    "ne-am întors seara",
+    "am mers sâmbătă"
+   ],
+   "Al doilea alineat este despre elefant.",
+   "🐘"
+  ],
+  [
+   "„Vizită la zoo”, de Irina Matei: 1) Sâmbătă am mers la grădina zoologică. 2) Am văzut un elefant uriaș. 3) Maimuțele săreau. 4) Ne-am întors acasă seara. În ce alineat sunt maimuțele?",
+   "în al treilea",
+   [
+    "în al doilea",
+    "în primul",
+    "în al patrulea"
+   ],
+   "Maimuțele săreau – al treilea alineat.",
+   "🐒"
+  ],
+  [
+   "„Vizită la zoo”, de Irina Matei: 1) Sâmbătă am mers la grădina zoologică. 2) Am văzut un elefant uriaș. 3) Maimuțele săreau. 4) Ne-am întors acasă seara. Ce alineat spune cum s-a terminat vizita?",
+   "al patrulea",
+   [
+    "primul",
+    "al doilea",
+    "al treilea"
+   ],
+   "Ultimul alineat: ne-am întors acasă seara."
+  ],
+  [
+   "„Vizită la zoo”, de Irina Matei: 1) Sâmbătă am mers la grădina zoologică. 2) Am văzut un elefant uriaș. 3) Maimuțele săreau. 4) Ne-am întors acasă seara. Ce alineat spune când a fost vizita?",
+   "primul",
+   [
+    "al doilea",
+    "al treilea",
+    "al patrulea"
+   ],
+   "Primul alineat: Sâmbătă am mers…"
+  ],
+  [
+   "„Vizită la zoo”, de Irina Matei: 1) Sâmbătă am mers la grădina zoologică. 2) Am văzut un elefant uriaș. 3) Maimuțele săreau. 4) Ne-am întors acasă seara. Cine a scris textul?",
+   "Irina Matei",
+   [
+    "elefantul",
+    "maimuțele",
+    "Vizită la zoo"
+   ],
+   "După „de” stă autorul."
+  ],
+  [
+   "„Toamna la bunici”: 1) Toamna am fost la bunici, la țară. 2) Bunicul culegea struguri. 3) Bunica făcea plăcintă cu mere. Ce lipsește de sub titlu?",
+   "numele autorului",
+   [
+    "primul alineat",
+    "titlul textului",
+    "un alineat"
+   ],
+   "Nu scrie cine a scris textul.",
+   "🍇"
+  ],
+  [
+   "„Toamna la bunici”: 1) Toamna am fost la bunici, la țară. 2) Bunicul culegea struguri. 3) Bunica făcea plăcintă cu mere. Ce face bunicul?",
+   "culege struguri",
+   [
+    "face plăcintă",
+    "culege mere",
+    "pleacă la oraș"
+   ],
+   "Al doilea alineat: Bunicul culegea struguri."
+  ],
+  [
+   "„Toamna la bunici”: 1) Toamna am fost la bunici, la țară. 2) Bunicul culegea struguri. 3) Bunica făcea plăcintă cu mere. În ce alineat e bunica?",
+   "în al treilea",
+   [
+    "în primul",
+    "în al doilea",
+    "în titlu"
+   ],
+   "Al treilea alineat: Bunica făcea plăcintă."
+  ],
+  [
+   "„Toamna la bunici”: 1) Toamna am fost la bunici, la țară. 2) Bunicul culegea struguri. 3) Bunica făcea plăcintă cu mere. Ce alt titlu s-ar potrivi?",
+   "Vizita la țară",
+   [
+    "Iarna în oraș",
+    "Bunica la mare",
+    "Ziua de școală"
+   ],
+   "Textul e despre o vizită la țară."
+  ],
+  [
+   "Un text are trei alineate. Primul e despre un cățel, al doilea despre o pisică, al treilea despre cum se împrietenesc. Ce titlu e potrivit?",
+   "Prietenii neașteptați",
+   [
+    "Cățelul singur",
+    "Pisica pierdută",
+    "Cearta animalelor"
+   ],
+   "Titlul spune despre tot textul, nu doar o parte.",
+   "🐶"
+  ],
+  [
+   "Un text are trei alineate: dimineața, la prânz, seara. Ce aduce al doilea alineat?",
+   "ce s-a întâmplat la prânz",
+   [
+    "ce s-a întâmplat seara",
+    "ce s-a întâmplat dimineața",
+    "titlul textului"
+   ],
+   "Al doilea alineat aduce partea din mijloc."
+  ],
+  [
+   "Ce greșeală a făcut Radu? A scris titlul jos, la sfârșitul paginii.",
+   "titlul se scrie sus",
+   [
+    "titlul se scrie cu cifre",
+    "nu trebuia să scrie titlu",
+    "titlul se scrie pe margine"
+   ],
+   "Titlul îl scriem sus, la mijloc."
+  ],
+  [
+   "Ce greșeală a făcut Ana? A început toate rândurile mai la dreapta.",
+   "doar alineatele încep mai la dreapta",
+   [
+    "niciun rând nu începe la dreapta",
+    "nu a scris titlul",
+    "nu a făcut nicio greșeală"
+   ],
+   "Doar primul rând al fiecărui alineat începe mai la dreapta."
+  ],
+  [
+   "Care este ordinea corectă de sus în jos?",
+   "titlul, autorul, alineatele",
+   [
+    "autorul, alineatele, titlul",
+    "alineatele, titlul, autorul",
+    "titlul, alineatele, cuprinsul"
+   ],
+   "Sus e titlul, sub el autorul, apoi textul."
+  ],
+  [
+   "Ce titlu NU se potrivește unui text despre o vacanță la munte?",
+   "Plaja cu nisip",
+   [
+    "La munte",
+    "Vacanța pe munte",
+    "Excursia în munți"
+   ],
+   "Plaja cu nisip e la mare, nu la munte.",
+   "⛰️"
+  ],
+  [
+   "Textul „Cireșele” are patru alineate. Câte rânduri încep mai la dreapta?",
+   "patru",
+   [
+    "unul",
+    "trei",
+    "cinci"
+   ],
+   "Fiecare alineat începe cu un rând mai la dreapta.",
+   "🍒"
+  ],
+  [
+   "Un text are două alineate. Ana mai scrie încă unul, cu ceva nou. Câte alineate are acum?",
+   "trei",
+   [
+    "două",
+    "patru",
+    "unul"
+   ],
+   "2 alineate + 1 alineat nou = 3."
+  ],
+  [
+   "În „Capra cu trei iezi”, de Ion Creangă, care este un personaj?",
+   "iedul cel mic",
+   [
+    "Ion Creangă",
+    "titlul poveștii",
+    "primul alineat"
+   ],
+   "Iedul face ceva în poveste.",
+   "🐐"
+  ],
+  [
+   "În „Puiul”, de Ioan Alexandru Brătescu-Voinești, care este un personaj?",
+   "prepelița",
+   [
+    "autorul",
+    "titlul",
+    "cititorul"
+   ],
+   "Prepelița, mama puiului, este în poveste.",
+   "🐦"
+  ]
+ ]
+}

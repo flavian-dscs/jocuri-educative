@@ -1,0 +1,1792 @@
+{
+ "id": "3-romana-invitatia",
+ "titlu": "Invitația",
+ "clasa": 3,
+ "materie": "romana",
+ "usor": [
+  [
+   "Prin ce chemăm pe cineva la un eveniment?",
+   "prin invitație",
+   [
+    "prin afișul lipit pe ușa blocului",
+    "prin rețetă",
+    "prin orar"
+   ],
+   "Invitația cheamă la un eveniment.",
+   "💌"
+  ],
+  [
+   "Cu ce începe invitația Ilincăi pentru Radu?",
+   "Dragă Radu,",
+   [
+    "Te aștept cu drag la petrecere!",
+    "Ilinca",
+    "Adu-ți pantofi de sport!"
+   ],
+   "Începe cu formula de adresare.",
+   "✉️"
+  ],
+  [
+   "La ce îl invită Ilinca pe Radu?",
+   "la petrecerea de ziua ei",
+   [
+    "la serbarea de Crăciun de la școală",
+    "la cros",
+    "la bibliotecă"
+   ],
+   "Așa spune invitația.",
+   "🎂"
+  ],
+  [
+   "În ce zi a săptămânii e petrecerea Ilincăi?",
+   "sâmbătă",
+   [
+    "luni, după ore, la școală",
+    "miercuri",
+    "duminică"
+   ],
+   "Sâmbătă, 12 aprilie.",
+   "📅"
+  ],
+  [
+   "Ce dată are petrecerea Ilincăi?",
+   "12 aprilie",
+   [
+    "16 aprilie, la ora 12",
+    "12 mai",
+    "1 iunie"
+   ],
+   "„Sâmbătă, 12 aprilie.”",
+   "📅"
+  ],
+  [
+   "La ce oră începe petrecerea Ilincăi?",
+   "la ora 16",
+   [
+    "la ora 12, în pauza de prânz",
+    "la ora 8",
+    "la ora 20"
+   ],
+   "„La ora 16.”",
+   "🕓"
+  ],
+  [
+   "Unde are loc petrecerea Ilincăi?",
+   "la locul de joacă din parc",
+   [
+    "în sala de clasă, după ore",
+    "la cinema",
+    "la mare"
+   ],
+   "Așa scrie în invitație.",
+   "🛝"
+  ],
+  [
+   "Ce vor face copiii la petrecere?",
+   "jocuri, tort și o vânătoare de comori",
+   [
+    "teme la matematică și dictări lungi",
+    "curățenie",
+    "un test"
+   ],
+   "Ilinca spune ce va fi acolo.",
+   "🎉"
+  ],
+  [
+   "Ce trebuie să aducă Radu?",
+   "pantofi de sport",
+   [
+    "o umbrelă mare și o haină groasă de iarnă",
+    "manualele",
+    "un cadou scump"
+   ],
+   "Vor face jocuri în parc.",
+   "👟"
+  ],
+  [
+   "Până când trebuie să răspundă Radu?",
+   "până joi",
+   [
+    "până sâmbătă, chiar la petrecere",
+    "până duminică",
+    "niciodată"
+   ],
+   "„Spune-mi până joi dacă poți veni.”",
+   "⏳"
+  ],
+  [
+   "Ce rând îl ajută pe Radu să vină pregătit pentru joacă?",
+   "Adu-ți pantofi de sport!",
+   [
+    "Dragă Radu,",
+    "Te aștept cu drag!",
+    "Ilinca"
+   ],
+   "Așa știe ce să aducă.",
+   "👟"
+  ],
+  [
+   "Ce rând cere un răspuns de la invitat?",
+   "Spune-mi dacă vii.",
+   [
+    "Dragă Radu,",
+    "Vom avea tort.",
+    "Te aștept cu drag!"
+   ],
+   "E rugămintea de confirmare.",
+   "🙋"
+  ],
+  [
+   "Cum se numește rândul „Te rog să-mi spui până joi dacă poți veni”?",
+   "rugămintea de confirmare",
+   [
+    "formula de adresare de la începutul invitației",
+    "semnătura",
+    "titlul"
+   ],
+   "Cerem un răspuns.",
+   "✔️"
+  ],
+  [
+   "De ce îi cere Ilinca lui Radu un răspuns până joi?",
+   "ca să știe câți vin",
+   [
+    "ca să-l certe dacă nu vine la petrecere",
+    "fără niciun motiv",
+    "ca să-l testeze"
+   ],
+   "Gazda se pregătește.",
+   "🧮"
+  ],
+  [
+   "Ce formulă de încheiere se potrivește într-o invitație către un prieten?",
+   "Te aștept cu drag!",
+   [
+    "Dragă Radu,",
+    "Vom avea jocuri.",
+    "Sâmbătă, 12 aprilie"
+   ],
+   "Încheierea vine la sfârșit.",
+   "💛"
+  ],
+  [
+   "Ce scrie Ilinca la sfârșit, după încheiere?",
+   "semnătura",
+   [
+    "adresarea „Dragă Radu,”",
+    "data petrecerii",
+    "locul"
+   ],
+   "Semnătura arată cine invită.",
+   "✍️"
+  ],
+  [
+   "Cui îi scriem „Vă invităm cu drag”?",
+   "unui adult",
+   [
+    "unui frate mic, de la grădiniță",
+    "unui coleg de bancă",
+    "unei pisici"
+   ],
+   "E forma de politețe.",
+   "🧑‍💼"
+  ],
+  [
+   "Cum se numește invitația către doamna directoare?",
+   "invitație oficială",
+   [
+    "bilet de mulțumire pentru un cadou",
+    "afiș",
+    "fluturaș"
+   ],
+   "Oficială, cu forma de politețe.",
+   "🎩"
+  ],
+  [
+   "Cum începe invitația către doamna bibliotecară?",
+   "Stimată doamnă bibliotecară,",
+   [
+    "Salut, bibliotecara!",
+    "Hei, doamnă,",
+    "Dragă bibliotecaro,"
+   ],
+   "Folosim forma de politețe.",
+   "📚"
+  ],
+  [
+   "Ce formă folosim într-o invitație oficială?",
+   "forma de politețe",
+   [
+    "forma de joacă, cu glume și prescurtări",
+    "forma de poezie",
+    "nicio formă"
+   ],
+   "„Vă invităm, Vă așteptăm.”",
+   "🎩"
+  ],
+  [
+   "Cine semnează invitația oficială a clasei?",
+   "toți elevii clasei",
+   [
+    "doar copilul care a scris cel mai frumos",
+    "nimeni",
+    "doar învățătoarea"
+   ],
+   "Toți o invită.",
+   "✍️"
+  ],
+  [
+   "Cum e scrisă o invitație oficială?",
+   "îngrijit, fără glume și prescurtări",
+   [
+    "repede, cu glume și multe prescurtări",
+    "cu creionul",
+    "în versuri"
+   ],
+   "E pentru un adult respectat.",
+   "📝"
+  ],
+  [
+   "„Dragă Ana, te invit la ziua mea, în parc. Mara.” Ce lipsește?",
+   "data și ora",
+   [
+    "locul petrecerii, în parc",
+    "semnătura",
+    "adresarea"
+   ],
+   "Ana nu știe când să vină.",
+   "❓"
+  ],
+  [
+   "Primești o invitație și poți veni. Ce faci?",
+   "mulțumești și confirmi",
+   [
+    "nu spui nimic și aștepți să te sune",
+    "nu mergi",
+    "o arunci"
+   ],
+   "Răspunsul e un semn de respect.",
+   "👍"
+  ],
+  [
+   "Cum refuzi politicos o invitație?",
+   "Mulțumesc, dar nu pot.",
+   [
+    "Nu vin, gata!",
+    "Nu răspund deloc.",
+    "Ce invitație urâtă!"
+   ],
+   "Refuzăm politicos.",
+   "🙏"
+  ],
+  [
+   "Ce spui când accepți o invitație?",
+   "Mulțumesc pentru invitație, vin cu drag!",
+   [
+    "Bine, poate vin, poate nu, vedem.",
+    "Nu știu.",
+    "Lasă-mă!"
+   ],
+   "Mulțumim și confirmăm.",
+   "😊"
+  ],
+  [
+   "De ce spunem de ce nu putem veni, când refuzăm?",
+   "ca gazda să înțeleagă și să nu se supere",
+   [
+    "ca să ne lăudăm cu ce facem noi",
+    "ca să o supărăm",
+    "fără motiv"
+   ],
+   "E politicos să explicăm.",
+   "💬"
+  ],
+  [
+   "Ce se întâmplă dacă nu răspunzi deloc la invitație?",
+   "gazda nu știe dacă să te aștepte",
+   [
+    "gazda se bucură foarte mult și face un tort mai mare",
+    "nu se întâmplă nimic",
+    "vine poliția"
+   ],
+   "Răspunsul ajută gazda.",
+   "🤷"
+  ],
+  [
+   "Ce arată răspunsul la o invitație?",
+   "respect față de cel care te-a invitat",
+   [
+    "supărare față de cel care te-a invitat",
+    "plictiseală",
+    "frică"
+   ],
+   "E un semn de respect.",
+   "🤝"
+  ],
+  [
+   "Cum se numește cel care primește invitația?",
+   "invitatul",
+   [
+    "gazda care organizează petrecerea",
+    "poștașul",
+    "vânzătorul"
+   ],
+   "Radu e invitatul.",
+   "🙋"
+  ],
+  [
+   "Cum se numește cel care organizează petrecerea și invită?",
+   "gazda",
+   [
+    "invitatul care vine la petrecere",
+    "poștașul",
+    "vecinul"
+   ],
+   "Ilinca e gazda.",
+   "🏠"
+  ],
+  [
+   "După formula de adresare punem...",
+   "virgulă",
+   [
+    "punct și semnul exclamării, apoi trei puncte",
+    "semnul întrebării",
+    "nimic"
+   ],
+   "„Dragă Radu,”",
+   "✏️"
+  ],
+  [
+   "Ce împodobește o invitație?",
+   "un desen",
+   [
+    "o pată mare de cerneală, din greșeală",
+    "o adresă",
+    "un timbru"
+   ],
+   "Desenul o face frumoasă.",
+   "🎨"
+  ],
+  [
+   "Ce scrie Ilinca după „Dragă Radu,”?",
+   "la ce îl invită",
+   [
+    "semnătura ei, cu litere mari",
+    "încheierea",
+    "data de azi"
+   ],
+   "Spune evenimentul.",
+   "🎂"
+  ],
+  [
+   "Ce înseamnă „a confirma”?",
+   "a spune sigur dacă vii",
+   [
+    "a uita de invitație și a nu răspunde",
+    "a refuza urât",
+    "a te supăra"
+   ],
+   "Confirmăm prezența.",
+   "✔️"
+  ],
+  [
+   "Adevărat sau fals? O invitație completă spune data, ora și locul.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Altfel invitatul nu știe când și unde.",
+   "✅"
+  ],
+  [
+   "Adevărat sau fals? Invitația oficială se scrie cu glume și prescurtări.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "E scrisă îngrijit.",
+   "❌"
+  ],
+  [
+   "Adevărat sau fals? E politicos să răspunzi la o invitație.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Răspunsul e un semn de respect.",
+   "✅"
+  ],
+  [
+   "Adevărat sau fals? Dacă nu poți veni, e bine să nu spui nimic.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Refuzăm politicos.",
+   "❌"
+  ],
+  [
+   "Ce scrie Bipo că va pregăti copilul la final?",
+   "o invitație pentru serbarea de Ziua Mamei",
+   [
+    "o carte poștală de la mare pentru bunica",
+    "un afiș",
+    "o rețetă"
+   ],
+   "Serbarea de Ziua Mamei.",
+   "💐"
+  ],
+  [
+   "Ce eveniment poate fi pe o invitație?",
+   "o zi de naștere",
+   [
+    "o temă de casă la matematică",
+    "un test",
+    "o rețetă"
+   ],
+   "Chemăm prieteni la eveniment.",
+   "🎈"
+  ],
+  [
+   "Ce formulă de adresare e potrivită pentru o colegă?",
+   "Dragă Maria,",
+   [
+    "Stimată doamnă Maria,",
+    "Hei, tu!",
+    "Domnule,"
+   ],
+   "Pentru prieteni folosim „Dragă”.",
+   "💌"
+  ],
+  [
+   "Ce formulă de adresare e potrivită pentru doamna învățătoare?",
+   "Stimată doamnă învățătoare,",
+   [
+    "Dragă învățătoareo,",
+    "Salut!",
+    "Hei, doamnă,"
+   ],
+   "Folosim forma de politețe.",
+   "👩‍🏫"
+  ],
+  [
+   "Care e formula de politețe în invitația oficială?",
+   "Vă invităm",
+   [
+    "Te invit la mine",
+    "Hai la noi!",
+    "Vino, gata!"
+   ],
+   "„Vă” arată respectul.",
+   "🎩"
+  ],
+  [
+   "Unde scriem semnătura pe o invitație?",
+   "la sfârșit",
+   [
+    "la început, înaintea adresării",
+    "în mijloc",
+    "nicăieri"
+   ],
+   "Semnătura încheie invitația.",
+   "✍️"
+  ],
+  [
+   "De ce scriem ce va fi la petrecere?",
+   "ca invitatul să știe ce îl așteaptă",
+   [
+    "ca să facem invitația mai lungă și mai grea",
+    "ca să ne lăudăm",
+    "fără motiv"
+   ],
+   "Așa se pregătește.",
+   "🎉"
+  ],
+  [
+   "Ce afli din „la locul de joacă din parc”?",
+   "locul petrecerii",
+   [
+    "ora petrecerii, la patru",
+    "ce trebuie să aduci",
+    "cine invită"
+   ],
+   "Arată unde.",
+   "📍"
+  ],
+  [
+   "Ce afli din „la ora 16”?",
+   "ora petrecerii",
+   [
+    "locul petrecerii, din parc",
+    "data",
+    "ce vom face"
+   ],
+   "Arată când începe.",
+   "🕓"
+  ],
+  [
+   "Ce afli din „Sâmbătă, 12 aprilie”?",
+   "ziua și data",
+   [
+    "ora și locul petrecerii, în parc",
+    "cine invită",
+    "ce aducem"
+   ],
+   "Arată ziua.",
+   "📅"
+  ],
+  [
+   "Ce nu are voie să lipsească dintr-o invitație?",
+   "data, ora și locul",
+   [
+    "desenul colorat cu creioanele cerate",
+    "numele bunicilor",
+    "o poezie"
+   ],
+   "Ele spun când și unde.",
+   "✔️"
+  ],
+  [
+   "Ce face o invitație completă?",
+   "invitatul nu mai are nicio întrebare",
+   [
+    "invitatul trebuie să sune ca să afle tot",
+    "invitatul se încurcă",
+    "nimic"
+   ],
+   "Spune tot ce trebuie.",
+   "💯"
+  ]
+ ],
+ "normal": [
+  [
+   "„Dragă Radu, te invit sâmbătă, 12 aprilie, la ora 16, la petrecerea mea. Ilinca.” Ce lipsește?",
+   "locul",
+   [
+    "data petrecerii",
+    "ora petrecerii",
+    "semnătura"
+   ],
+   "Nu știm unde.",
+   "📍"
+  ],
+  [
+   "„Te invit sâmbătă, la ora 16, în parc, la ziua mea. Ilinca.” Ce lipsește?",
+   "formula de adresare",
+   [
+    "data și ora petrecerii",
+    "locul",
+    "semnătura"
+   ],
+   "Lipsește „Dragă Radu,”.",
+   "✉️"
+  ],
+  [
+   "„Dragă Radu, te invit la ziua mea, sâmbătă, 12 aprilie, la ora 16, în parc.” Ce lipsește?",
+   "semnătura",
+   [
+    "formula de adresare de la început",
+    "data",
+    "locul"
+   ],
+   "Nu știm cine invită.",
+   "✍️"
+  ],
+  [
+   "„Dragă Radu, te invit la ziua mea, sâmbătă, în parc. Ilinca.” Ce lipsește?",
+   "ora",
+   [
+    "locul petrecerii, în parc",
+    "ziua",
+    "semnătura"
+   ],
+   "Nu știm la ce oră.",
+   "🕓"
+  ],
+  [
+   "Ce informație din invitația Ilincăi îl ajută pe Radu să știe cum să se îmbrace?",
+   "Adu-ți pantofi de sport!",
+   [
+    "Dragă Radu,",
+    "Te aștept cu drag!",
+    "Ilinca"
+   ],
+   "Vor fi jocuri în parc.",
+   "👟"
+  ],
+  [
+   "Ce informație din invitație o ajută pe gazdă să știe câte felii de tort să pregătească?",
+   "răspunsurile la rugămintea de confirmare",
+   [
+    "culoarea hârtiei pe care e scrisă invitația și desenul de pe ea",
+    "desenul de pe ea",
+    "semnătura"
+   ],
+   "Așa știe câți vin.",
+   "🍰"
+  ],
+  [
+   "De ce scriem în invitație ce să aducă invitatul?",
+   "ca să vină pregătit",
+   [
+    "ca să-i dăm o temă grea de casă",
+    "ca să-l pedepsim",
+    "fără motiv"
+   ],
+   "Așa nu are surprize.",
+   "🎒"
+  ],
+  [
+   "Ce invitație e scrisă politicos pentru doamna directoare?",
+   "Stimată doamnă directoare, Vă invităm la serbarea noastră.",
+   [
+    "Salut, directoare! Hai și dumneata la serbarea noastră, că e tare!",
+    "Dragă directoareo, vino!",
+    "Hei, doamnă, vii?"
+   ],
+   "Forma de politețe.",
+   "🎩"
+  ],
+  [
+   "Care propoziție e potrivită într-o invitație oficială?",
+   "Vă așteptăm cu drag!",
+   [
+    "Te aștept, hai repede, nu întârzia!",
+    "Vino, gata!",
+    "Hai, că-i fain!"
+   ],
+   "„Vă” arată respectul.",
+   "🎩"
+  ],
+  [
+   "Care propoziție NU e potrivită într-o invitație oficială?",
+   "Hai, vino și tu, că o să fie super!",
+   [
+    "Vă invităm cu drag.",
+    "Vă așteptăm.",
+    "Cu respect, elevii clasei a III-a"
+   ],
+   "Fără glume și vorbe de joacă.",
+   "❌"
+  ],
+  [
+   "De ce semnează toți elevii invitația oficială a clasei?",
+   "pentru că toți o invită",
+   [
+    "pentru că așa e mai colorată invitația",
+    "ca să ocupe loc",
+    "ca să se joace"
+   ],
+   "Toată clasa e gazda.",
+   "✍️"
+  ],
+  [
+   "Cum refuzi politicos invitația la ziua unei colege?",
+   "Îți mulțumesc, dar în acea zi plec la bunici. Îți doresc o petrecere minunată!",
+   [
+    "Nu vin, nu-mi place petrecerea ta și nici jocurile pe care le faci acolo.",
+    "Nu răspund.",
+    "Poate, nu știu."
+   ],
+   "Mulțumim, spunem motivul și urăm.",
+   "🙏"
+  ],
+  [
+   "Ce trei lucruri cuprinde un refuz politicos?",
+   "mulțumirea, motivul și o urare",
+   [
+    "o ceartă, o glumă și un desen",
+    "o adresă",
+    "o rugăminte"
+   ],
+   "Ca în exemplul lui Bipo.",
+   "💬"
+  ],
+  [
+   "Ce răspuns e politicos?",
+   "Mulțumesc pentru invitație, vin cu drag!",
+   [
+    "Da, poate vin, dar numai dacă e tort mare și sunt multe jocuri.",
+    "Poate.",
+    "Vin dacă e tort mare."
+   ],
+   "Mulțumim și confirmăm.",
+   "😊"
+  ],
+  [
+   "Ce răspuns NU e politicos?",
+   "Nu vin și gata!",
+   [
+    "Mulțumesc, vin cu drag!",
+    "Îți mulțumesc, dar nu pot.",
+    "Mulțumesc, voi veni la ora 16."
+   ],
+   "Refuzul se face politicos.",
+   "❌"
+  ],
+  [
+   "Primești invitația luni și trebuie să răspunzi până joi. Câte zile ai?",
+   "3",
+   [
+    "7, o săptămână întreagă",
+    "1",
+    "5"
+   ],
+   "Luni → joi: marți, miercuri, joi.",
+   "🔢"
+  ],
+  [
+   "Petrecerea începe la ora 16 și durează 2 ore. La ce oră se termină?",
+   "la ora 18",
+   [
+    "la ora 14, înainte să înceapă",
+    "la ora 17",
+    "la ora 20"
+   ],
+   "16 + 2 = 18.",
+   "🕕"
+  ],
+  [
+   "Ce înseamnă „vânătoare de comori” la o petrecere?",
+   "un joc în care cauți lucruri ascunse",
+   [
+    "o plimbare prin pădure, cu arc și săgeți",
+    "o lecție de istorie",
+    "un film"
+   ],
+   "E un joc de echipă.",
+   "🗺️"
+  ],
+  [
+   "Ce informație e mai importantă într-o invitație: ora sau culoarea hârtiei?",
+   "ora",
+   [
+    "culoarea hârtiei, care trebuie să fie roz",
+    "amândouă la fel",
+    "niciuna"
+   ],
+   "Fără oră, invitatul nu știe când să vină.",
+   "🕓"
+  ],
+  [
+   "Ce scrii la „ce să aducă invitatul” pentru o petrecere la piscină?",
+   "Adu-ți costumul de baie!",
+   [
+    "Adu-ți ghetele de iarnă și fularul gros!",
+    "Adu-ți manualul!",
+    "Nimic"
+   ],
+   "Se potrivește cu locul.",
+   "🩱"
+  ],
+  [
+   "Ce scrii la „ce să aducă invitatul” pentru o excursie în pădure?",
+   "Adu-ți o sticlă cu apă și o șapcă!",
+   [
+    "Adu-ți costumul de baie și colacul!",
+    "Adu-ți perna!",
+    "Adu-ți tableta"
+   ],
+   "Se potrivește cu locul.",
+   "🌲"
+  ],
+  [
+   "Ce informații trebuie să conțină o invitație la serbarea de Ziua Mamei?",
+   "data, ora, locul și ce va fi acolo",
+   [
+    "doar desenul cu flori pentru mama, fără text",
+    "doar semnătura",
+    "doar adresarea"
+   ],
+   "Invitație completă.",
+   "💐"
+  ],
+  [
+   "Ce încheiere se potrivește pentru invitația către bunici?",
+   "Vă așteptăm cu drag!",
+   [
+    "Pa, gata, am terminat de scris!",
+    "Dragă bunico,",
+    "Sâmbătă, ora 16"
+   ],
+   "Încheierea vine la sfârșit.",
+   "👵"
+  ],
+  [
+   "Unde scrii „Te rog să-mi spui până joi dacă poți veni”?",
+   "spre sfârșit, înainte de încheiere",
+   [
+    "la început, înaintea adresării",
+    "în titlu",
+    "pe plic"
+   ],
+   "Rugămintea vine la sfârșit.",
+   "⬇️"
+  ],
+  [
+   "Care e ordinea părților în invitația Ilincăi?",
+   "adresare, eveniment, data și locul, ce va fi, confirmare, încheiere, semnătură",
+   [
+    "semnătură, încheiere, adresare, eveniment, data și locul, confirmare, ce va fi",
+    "data, semnătură, adresare",
+    "încheiere, adresare"
+   ],
+   "Ordinea din lecție.",
+   "🔢"
+  ],
+  [
+   "Care e diferența dintre o invitație către un prieten și una oficială?",
+   "cea oficială folosește forma de politețe",
+   [
+    "cea pentru prieten folosește „Vă invităm” și „Stimate”",
+    "sunt la fel",
+    "cea oficială are glume"
+   ],
+   "Adulților respectați le scriem politicos.",
+   "⚖️"
+  ],
+  [
+   "Cui i-ai trimite o invitație oficială?",
+   "domnului primar",
+   [
+    "fratelui tău mai mic, de la grădiniță",
+    "colegului de bancă",
+    "prietenei din vecini"
+   ],
+   "Unui adult respectat.",
+   "🎩"
+  ],
+  [
+   "De ce e bine să răspunzi la timp la o invitație?",
+   "ca gazda să se poată pregăti",
+   [
+    "ca gazda să fie surprinsă în ultima clipă",
+    "ca să întârzii",
+    "nu e nevoie"
+   ],
+   "Gazda are nevoie să știe din timp.",
+   "⏰"
+  ],
+  [
+   "Mara a primit o invitație, dar nu a răspuns. Ce a greșit?",
+   "gazda nu știe dacă s-o aștepte",
+   [
+    "nimic, nu trebuie să răspundem niciodată",
+    "a răspuns prea repede",
+    "a mulțumit"
+   ],
+   "Răspunsul e un semn de respect.",
+   "🤷"
+  ],
+  [
+   "Adevărat sau fals? În invitația oficială scriem „Vă invităm”.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "E forma de politețe.",
+   "✅"
+  ],
+  [
+   "Adevărat sau fals? Rugămintea de confirmare se scrie la începutul invitației.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Se scrie spre sfârșit.",
+   "❌"
+  ],
+  [
+   "Adevărat sau fals? O invitație fără loc e completă.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Invitatul nu știe unde să meargă.",
+   "❌"
+  ],
+  [
+   "Adevărat sau fals? Când refuzăm o invitație, e frumos să mulțumim.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Mulțumim chiar și când refuzăm.",
+   "✅"
+  ],
+  [
+   "Ce formulă de adresare alegi pentru o invitație către doamna bibliotecară?",
+   "Stimată doamnă bibliotecară,",
+   [
+    "Dragă bibliotecaro, vino la noi!",
+    "Hei, bibliotecara!",
+    "Salutare!"
+   ],
+   "Forma de politețe.",
+   "📚"
+  ],
+  [
+   "Ce scrie Ilinca după „Te rog să-mi spui până joi dacă poți veni”?",
+   "încheierea și semnătura",
+   [
+    "adresarea „Dragă Radu,”",
+    "ora",
+    "locul"
+   ],
+   "La sfârșit vin încheierea și semnătura.",
+   "✍️"
+  ],
+  [
+   "Ce nu ar trebui să scrii într-o invitație către doamna directoare?",
+   "Salut! Hai la serbare, că o să fie tare!",
+   [
+    "Stimată doamnă directoare,",
+    "Vă invităm la serbarea clasei.",
+    "Vă așteptăm cu drag!"
+   ],
+   "Fără vorbe de joacă.",
+   "❌"
+  ],
+  [
+   "Ce invitație e completă?",
+   "Dragă Dan, te invit duminică, 5 mai, la ora 10, în parc, la un picnic. Spune-mi până vineri dacă vii! Ana",
+   [
+    "Dragă Dan, te invit la un picnic, o să fie foarte frumos, cu multe jocuri și cu prăjituri. Ana",
+    "Te invit duminică. Ana",
+    "Dragă Dan, vino în parc!"
+   ],
+   "Are tot ce trebuie.",
+   "🧺"
+  ],
+  [
+   "Ce rând din invitație te ajută să știi dacă vei avea timp de joacă?",
+   "Vom face jocuri și o vânătoare de comori.",
+   [
+    "Te rog să-mi spui până joi dacă poți veni la petrecere.",
+    "Ilinca",
+    "Dragă Radu,"
+   ],
+   "Arată ce vom face.",
+   "🎲"
+  ],
+  [
+   "Ce înseamnă „eveniment” în invitație?",
+   "ceva ce se întâmplă, la care ești chemat",
+   [
+    "o scrisoare lungă despre vacanța de vară",
+    "un desen",
+    "o adresă"
+   ],
+   "O petrecere, o serbare...",
+   "🎉"
+  ],
+  [
+   "Ce eveniment ar avea nevoie de o invitație oficială?",
+   "o serbare la care chemăm directorul școlii",
+   [
+    "o joacă în fața blocului cu vecinul de la etajul al doilea, după teme",
+    "un joc pe telefon",
+    "o pauză"
+   ],
+   "Chemăm un adult respectat.",
+   "🎩"
+  ],
+  [
+   "Ce desen ai pune pe o invitație la petrecerea de ziua ta?",
+   "un tort cu lumânări",
+   [
+    "un brad de Crăciun și un om de zăpadă",
+    "un ghiozdan",
+    "o carte"
+   ],
+   "Se potrivește cu evenimentul.",
+   "🎂"
+  ],
+  [
+   "Cine este gazda în invitația din lecție?",
+   "Ilinca",
+   [
+    "Radu, colegul care primește invitația de la ea",
+    "Bipo",
+    "doamna directoare"
+   ],
+   "Ilinca invită.",
+   "🏠"
+  ],
+  [
+   "Cine este invitatul în invitația din lecție?",
+   "Radu",
+   [
+    "Ilinca, fetița care organizează petrecerea de ziua ei",
+    "Mara",
+    "Ana"
+   ],
+   "Radu e invitat.",
+   "🙋"
+  ],
+  [
+   "Ce cuvânt arată că invitația e pentru un prieten: „Dragă” sau „Stimată”?",
+   "Dragă",
+   [
+    "Stimată, ca pentru doamna directoare",
+    "amândouă",
+    "niciunul"
+   ],
+   "„Dragă” e pentru prieteni și familie.",
+   "💌"
+  ],
+  [
+   "Ce rând arată ce vor face copiii la petrecere?",
+   "Vom face jocuri și o vânătoare de comori.",
+   [
+    "Te rog să-mi spui până joi dacă poți veni la petrecerea mea.",
+    "Dragă Radu,",
+    "Ilinca"
+   ],
+   "Ce va fi acolo.",
+   "🎲"
+  ],
+  [
+   "Petrecerea e la ora 16. Radu ajunge la 15. Ce s-a întâmplat?",
+   "a venit cu o oră mai devreme",
+   [
+    "a venit fix la ora scrisă în invitația primită de la Ilinca",
+    "a întârziat o oră",
+    "a venit la 17"
+   ],
+   "15 e înainte de 16.",
+   "⏰"
+  ],
+  [
+   "Ce urare poți adăuga când refuzi invitația la o zi de naștere?",
+   "La mulți ani!",
+   [
+    "Să nu-ți meargă bine la petrecere, sâmbătă!",
+    "Pa!",
+    "Gata."
+   ],
+   "Urarea e politicoasă.",
+   "🎈"
+  ],
+  [
+   "Ce formulă de adresare e potrivită pentru bunica?",
+   "Dragă bunico,",
+   [
+    "Stimată doamnă bunică, cu respect și politețe",
+    "Hei!",
+    "Domnule,"
+   ],
+   "„Dragă” pentru cei apropiați.",
+   "👵"
+  ],
+  [
+   "Ce invitație poți trimite doamnei bibliotecare?",
+   "o invitație oficială la ora de lectură",
+   [
+    "o invitație cu glume și prescurtări, ca pentru un coleg de bancă",
+    "un bilet de ceartă",
+    "nimic"
+   ],
+   "Unui adult respectat, oficial.",
+   "📚"
+  ],
+  [
+   "Ce scrii ca să afle invitatul când se termină petrecerea?",
+   "Petrecerea se termină la ora 19.",
+   [
+    "Vom avea un tort mare, cu cremă de ciocolată și căpșuni.",
+    "Dragă Radu,",
+    "Ilinca"
+   ],
+   "Ora de final ajută părinții.",
+   "🕖"
+  ],
+  [
+   "Ce cuvânt lipsește: „___ doamnă directoare, Vă invităm la serbare.”?",
+   "Stimată",
+   [
+    "Dragă colegă de bancă, prietena mea",
+    "Hei",
+    "Salut"
+   ],
+   "Forma de politețe.",
+   "🎩"
+  ],
+  [
+   "Ce cuvânt lipsește: „Dragă Radu, te ___ la ziua mea.”?",
+   "invit",
+   [
+    "invităm cu respect și politețe, domnule",
+    "aștept",
+    "rog"
+   ],
+   "Te invit.",
+   "✉️"
+  ],
+  [
+   "De ce Ilinca scrie „Adu-ți pantofi de sport!”?",
+   "pentru că vor fi jocuri în parc",
+   [
+    "pentru că petrecerea e la piscină și trebuie să înoate toți",
+    "pentru că e frig",
+    "din greșeală"
+   ],
+   "Jocurile cer pantofi de sport.",
+   "👟"
+  ],
+  [
+   "Ce face invitatul care primește o invitație oficială de la clasă?",
+   "răspunde politicos, folosind forma de politețe",
+   [
+    "nu răspunde, pentru că invitațiile oficiale nu au nevoie de răspuns",
+    "râde",
+    "o aruncă"
+   ],
+   "Răspundem la timp.",
+   "🎩"
+  ],
+  [
+   "Ce lipsește din „Dragă Ana, te invit la ziua mea, sâmbătă, la ora 15, în parc.”?",
+   "semnătura",
+   [
+    "data, ziua și ora petrecerii, sâmbătă",
+    "locul",
+    "adresarea"
+   ],
+   "Ana nu știe cine o invită.",
+   "✍️"
+  ],
+  [
+   "Ce ar scrie Ilinca pentru a cere răspuns într-un mod politicos?",
+   "Te rog să-mi spui dacă poți veni.",
+   [
+    "Zi repede dacă vii, că n-am timp de așteptat răspunsul tău!",
+    "Vino!",
+    "Gata!"
+   ],
+   "Rugămintea de confirmare.",
+   "🙏"
+  ],
+  [
+   "Ce semn de punctuație folosim după „Te aștept cu drag”?",
+   "semnul exclamării",
+   [
+    "semnul întrebării, ca la o întrebare",
+    "virgulă",
+    "două puncte"
+   ],
+   "Exprimă bucurie.",
+   "❗"
+  ]
+ ],
+ "greu": [
+  [
+   "Invitația Marei: „Dragă Ana, te invit la ziua mea, sâmbătă, la ora 15. Te aștept! Mara.” Ce trebuie să adauge Mara?",
+   "locul petrecerii și rugămintea de confirmare",
+   [
+    "doar un desen mare cu tort și lumânări, ca invitația să fie mai veselă",
+    "o poezie",
+    "adresa Anei"
+   ],
+   "Ana trebuie să știe unde și să răspundă.",
+   "❓"
+  ],
+  [
+   "Ce ar trebui să facă Radu dacă vine la petrecere?",
+   "să-i spună Ilincăi până joi că vine",
+   [
+    "să apară sâmbătă fără să anunțe nimic",
+    "să aștepte să-l sune ea",
+    "să nu vină"
+   ],
+   "Răspunde la rugămintea de confirmare.",
+   "✔️"
+  ],
+  [
+   "Radu nu poate veni, pentru că pleacă la bunici. Ce răspuns e cel mai potrivit?",
+   "Îți mulțumesc, dar sâmbătă plec la bunici. La mulți ani!",
+   [
+    "Nu vin, gata, am alte treburi mai importante decât petrecerea ta.",
+    "Nu pot, nu mai insista.",
+    "Nu răspund nimic."
+   ],
+   "Mulțumire, motiv, urare.",
+   "🙏"
+  ],
+  [
+   "Transformă „Te invit la serbare” în formă de politețe.",
+   "Vă invităm la serbare.",
+   [
+    "Te chemăm și pe tine la serbare.",
+    "Hai la serbare!",
+    "Vino la serbare."
+   ],
+   "„Vă” e forma de politețe.",
+   "🎩"
+  ],
+  [
+   "Transformă „Te aștept cu drag” pentru doamna directoare.",
+   "Vă așteptăm cu drag.",
+   [
+    "Te așteptăm cu drag, directoareo.",
+    "Hai, te aștept!",
+    "Vino repede!"
+   ],
+   "Formă de politețe.",
+   "🎩"
+  ],
+  [
+   "Ce greșeală e în invitația oficială: „Stimată doamnă directoare, te invit la serbare. Pa!”?",
+   "lipsește forma de politețe și încheierea e nepotrivită",
+   [
+    "e scrisă perfect pentru un adult, nu trebuie schimbat nimic în ea, niciun cuvânt",
+    "adresarea e greșită",
+    "lipsește desenul"
+   ],
+   "„Vă invităm” și „Cu respect”.",
+   "❌"
+  ],
+  [
+   "Ce încheiere potrivești unei invitații oficiale?",
+   "Cu respect, elevii clasei a III-a B",
+   [
+    "Pa, pa, ne vedem, te pupăm!",
+    "Gata!",
+    "Hai!"
+   ],
+   "Încheierea respectuoasă.",
+   "🎩"
+  ],
+  [
+   "Ce rând ai adăuga ca invitația la picnic să-l ajute pe invitat să se pregătească?",
+   "Adu-ți o pătură și un fruct!",
+   [
+    "Picnicul va fi foarte frumos, sper eu.",
+    "Dragă Dan,",
+    "Ana"
+   ],
+   "Ce să aducă.",
+   "🧺"
+  ],
+  [
+   "Petrecerea e sâmbătă. Ilinca cere răspuns până joi. De ce nu cere până sâmbătă?",
+   "ca să aibă timp să se pregătească",
+   [
+    "ca să-l încurce pe Radu cu zilele",
+    "fără motiv",
+    "pentru că joia e mai frumoasă"
+   ],
+   "Gazda are nevoie de timp.",
+   "⏳"
+  ],
+  [
+   "Ana a confirmat că vine la ora 16, dar a venit la 17. Ce n-a respectat?",
+   "ora din invitație",
+   [
+    "locul din invitație, din parc",
+    "adresarea",
+    "semnătura"
+   ],
+   "Trebuie respectată ora.",
+   "⏰"
+  ],
+  [
+   "Ce ar face o invitație „completă, după care invitatul nu mai are nicio întrebare”?",
+   "ar spune tot: ce, când, unde, ce va fi, ce aduci, până când răspunzi",
+   [
+    "ar avea doar un desen frumos, o semnătură colorată și o poezie lungă despre prietenie",
+    "ar fi foarte scurtă",
+    "ar fi o poezie"
+   ],
+   "Așa spune Bipo.",
+   "💯"
+  ],
+  [
+   "Ce invitație e potrivită pentru bunici, la serbarea de Crăciun?",
+   "Dragi bunici, vă invit la serbarea de Crăciun, vineri, 20 decembrie, la ora 17, la școală. Vă aștept cu drag! Luca",
+   [
+    "Bunici, veniți la școală, la serbare, că o să fie frumos și o să cântăm și noi.",
+    "Hei, bunicilor, vineri e serbare, pa!",
+    "Luca"
+   ],
+   "Completă și respectuoasă.",
+   "🎄"
+  ],
+  [
+   "Ce informație ai adăuga într-o invitație la ziua ta, dacă se ține acasă la tine?",
+   "adresa: strada și numărul",
+   [
+    "culoarea casei și numele vecinilor",
+    "numele pisicii",
+    "ziua bunicii"
+   ],
+   "Invitatul trebuie să știe unde.",
+   "🏠"
+  ],
+  [
+   "Ce formulă e potrivită ca rugăminte de confirmare într-o invitație oficială?",
+   "Vă rugăm să ne anunțați dacă puteți veni.",
+   [
+    "Spune-mi repede dacă vii sau nu, că trebuie să știu și eu, hai!",
+    "Zi da!",
+    "Vii, nu?"
+   ],
+   "Formă de politețe.",
+   "🎩"
+  ],
+  [
+   "Ce deosebire e între afiș și invitație?",
+   "invitația e trimisă unei persoane anume",
+   [
+    "afișul e trimis unei persoane anume, cu adresare",
+    "sunt la fel",
+    "invitația se lipește pe perete"
+   ],
+   "Invitația are adresare.",
+   "⚖️"
+  ],
+  [
+   "Ce au în comun afișul și invitația?",
+   "amândouă spun data, ora și locul unui eveniment",
+   [
+    "amândouă au rugăminte de confirmare și semnătură",
+    "amândouă sunt oficiale",
+    "nimic"
+   ],
+   "Anunță un eveniment.",
+   "⭕"
+  ],
+  [
+   "De ce nu ar fi potrivit să scrii „Salut, doamnă directoare!” într-o invitație?",
+   "e prea familiar pentru un adult respectat",
+   [
+    "e prea politicos și lung pentru un adult",
+    "e o greșeală de ortografie",
+    "e corect"
+   ],
+   "Folosim „Stimată doamnă directoare,”.",
+   "🎩"
+  ],
+  [
+   "Invitația spune „la ora 16” și „Adu-ți pantofi de sport”. Ce poți deduce?",
+   "vor fi jocuri cu mișcare",
+   [
+    "petrecerea va fi la piscină",
+    "e o serbare oficială",
+    "nu vor fi jocuri"
+   ],
+   "Pantofii de sport sunt pentru mișcare.",
+   "🏃"
+  ],
+  [
+   "Ce ar trebui să răspundă Ana dacă a primit invitația și vine?",
+   "Mulțumesc pentru invitație! Vin cu drag sâmbătă.",
+   [
+    "Bine, vin și eu, dar să știi că nu-mi plac petrecerile lungi.",
+    "Nu știu încă, poate.",
+    "Vin dacă primesc tort."
+   ],
+   "Mulțumim și confirmăm.",
+   "😊"
+  ],
+  [
+   "Ce ar trebui să facă un invitat care a confirmat, dar s-a îmbolnăvit?",
+   "să anunțe gazda cât mai repede",
+   [
+    "să nu spună nimic și să nu vină",
+    "să vină bolnav",
+    "să-i ceară gazdei un cadou"
+   ],
+   "Respectăm gazda.",
+   "🤒"
+  ],
+  [
+   "Clasa invită părinții la o expoziție. Ce formulă de adresare e potrivită?",
+   "Dragi părinți,",
+   [
+    "Hei, voi de acasă!",
+    "Salut, tataie!",
+    "Copii,"
+   ],
+   "Adresare potrivită.",
+   "👪"
+  ],
+  [
+   "Clasa invită primarul la o serbare. Ce formulă de adresare e potrivită?",
+   "Stimate domnule primar,",
+   [
+    "Dragă primarule, vino!",
+    "Hei, primarule!",
+    "Salutare!"
+   ],
+   "Formă de politețe.",
+   "🎩"
+  ],
+  [
+   "Ce s-ar întâmpla dacă invitația nu ar avea semnătură?",
+   "invitatul n-ar ști cine îl invită",
+   [
+    "invitația ar fi mai frumoasă și mai clară",
+    "s-ar trimite mai repede",
+    "nimic"
+   ],
+   "Semnătura arată gazda.",
+   "✍️"
+  ],
+  [
+   "Ce s-ar întâmpla dacă invitația nu ar avea rugăminte de confirmare?",
+   "gazda n-ar ști sigur câți vin",
+   [
+    "invitații n-ar mai veni deloc",
+    "ar ploua",
+    "petrecerea s-ar anula"
+   ],
+   "Confirmarea ajută gazda.",
+   "🤷"
+  ],
+  [
+   "Ce ai scrie la „ce va fi acolo” pentru serbarea de Ziua Mamei?",
+   "poezii, cântece și un mic dar pentru fiecare mamă",
+   [
+    "teme de casă și exerciții la matematică, pentru toate mamele din sală",
+    "nimic",
+    "adresa școlii"
+   ],
+   "Spune ce îi așteaptă.",
+   "💐"
+  ],
+  [
+   "Ce invitație e prea lungă și nu e potrivită?",
+   "una care povestește pe două pagini ce ai făcut ieri",
+   [
+    "una cu adresare, dată, oră, loc, ce va fi acolo și semnătură",
+    "una cu desen",
+    "una cu confirmare"
+   ],
+   "Invitația e clară și la obiect.",
+   "📜"
+  ],
+  [
+   "Adevărat sau fals? Răspunsul la invitație e un semn de respect pentru gazdă.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Așa spune Bipo.",
+   "✅"
+  ],
+  [
+   "Adevărat sau fals? „Vă invităm” este o formă potrivită pentru un coleg de bancă.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Colegului îi scriem „Te invit”.",
+   "❌"
+  ],
+  [
+   "Adevărat sau fals? O invitație oficială se semnează de toți cei care invită.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Toată clasa semnează.",
+   "✅"
+  ],
+  [
+   "Adevărat sau fals? Dacă refuzi o invitație, nu e nevoie să spui de ce.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "E politicos să explicăm.",
+   "❌"
+  ],
+  [
+   "Ilinca invită 8 colegi. 6 confirmă că vin. Câți nu au confirmat încă?",
+   "2",
+   [
+    "14, adică opt plus șase",
+    "8",
+    "6"
+   ],
+   "8 − 6 = 2.",
+   "🔢"
+  ],
+  [
+   "Ilinca invită 8 colegi și toți vin. Câte persoane vor fi, cu tot cu Ilinca?",
+   "9",
+   [
+    "8, doar invitații, fără gazdă",
+    "7",
+    "16"
+   ],
+   "8 + 1 = 9.",
+   "🔢"
+  ],
+  [
+   "Ce parte a invitației răspunde la întrebarea „Când?”?",
+   "data și ora",
+   [
+    "adresarea de la început, cu virgulă",
+    "locul",
+    "semnătura"
+   ],
+   "Când are loc.",
+   "📅"
+  ],
+  [
+   "Ce parte a invitației răspunde la întrebarea „Unde?”?",
+   "locul",
+   [
+    "data și ora petrecerii, sâmbătă",
+    "încheierea",
+    "semnătura"
+   ],
+   "Unde are loc.",
+   "📍"
+  ],
+  [
+   "Ce parte a invitației răspunde la întrebarea „Cine invită?”?",
+   "semnătura",
+   [
+    "adresarea „Dragă Radu,” de la început",
+    "locul",
+    "ora"
+   ],
+   "Semnătura arată gazda.",
+   "✍️"
+  ],
+  [
+   "Ce parte a invitației răspunde la întrebarea „Pe cine invităm?”?",
+   "adresarea",
+   [
+    "semnătura de la sfârșit, a gazdei",
+    "locul",
+    "ora"
+   ],
+   "„Dragă Radu,”.",
+   "✉️"
+  ],
+  [
+   "Ce ai schimba la „Dragă doamnă directoare, vino la noi!” ca să fie oficial?",
+   "Stimată doamnă directoare, Vă invităm la noi!",
+   [
+    "Dragă directoareo, hai și dumneata la noi, repede, că începem!",
+    "Salut! Vino!",
+    "Nimic"
+   ],
+   "Forma de politețe.",
+   "🎩"
+  ],
+  [
+   "Ce i-ai spune unui coleg care uită mereu să răspundă la invitații?",
+   "că răspunsul arată respect și ajută gazda",
+   [
+    "că e bine să nu răspundă niciodată la nimic",
+    "că nu contează",
+    "că invitațiile sunt urâte"
+   ],
+   "Răspundem la timp.",
+   "💬"
+  ],
+  [
+   "Cum faci ca invitația ta să fie și frumoasă, nu doar completă?",
+   "o împodobești cu un desen potrivit",
+   [
+    "o scrii cu litere foarte mici și înghesuite",
+    "scoți data",
+    "o rupi"
+   ],
+   "Bipo spune să o împodobim.",
+   "🎨"
+  ],
+  [
+   "Ce ai scrie la „ce va fi acolo” într-o invitație la ziua ta, cu teme de joacă?",
+   "jocuri cu mingea și un tort",
+   [
+    "o lecție lungă de gramatică și un test la matematică pentru fiecare",
+    "nimic",
+    "numele vecinilor"
+   ],
+   "Spune ce îi așteaptă.",
+   "🎂"
+  ],
+  [
+   "Ce ai schimba în „Te invit la serbare. Ilinca.” pentru doamna învățătoare?",
+   "aș pune adresare politicoasă și „Vă invit”",
+   [
+    "aș scrie mai scurt, doar „Vino!”, fără nicio adresare",
+    "aș scoate semnătura",
+    "nimic"
+   ],
+   "Forma de politețe.",
+   "🎩"
+  ],
+  [
+   "Ce urmează după ce primești răspunsurile la invitație?",
+   "gazda știe câți vin și se pregătește",
+   [
+    "gazda anulează petrecerea și trimite alte invitații tuturor",
+    "nimic",
+    "invitații pleacă"
+   ],
+   "Confirmarea ajută la pregătire.",
+   "🧮"
+  ],
+  [
+   "Ce informație e de prisos într-o invitație la ziua ta?",
+   "ce ai mâncat ieri la prânz",
+   [
+    "data, ora și locul petrecerii, scrise clar",
+    "ce să aducă invitatul",
+    "rugămintea de confirmare"
+   ],
+   "Nu are legătură cu evenimentul.",
+   "❌"
+  ],
+  [
+   "Clasa invită doamna directoare la serbare. Cine semnează?",
+   "elevii clasei",
+   [
+    "doar copilul care are scrisul cel mai frumos din clasă",
+    "directoarea",
+    "nimeni"
+   ],
+   "Toți elevii invită.",
+   "✍️"
+  ],
+  [
+   "Ce ai adăuga în invitația oficială către directoare, ca să știe unde să vină?",
+   "Serbarea va avea loc în sala de festivități.",
+   [
+    "Serbarea va fi foarte frumoasă și vom cânta multe cântece vesele.",
+    "Vă invităm.",
+    "Cu respect"
+   ],
+   "Locul e obligatoriu.",
+   "📍"
+  ],
+  [
+   "Primești invitația vineri, iar confirmarea e „până marți”. Câte zile ai?",
+   "4",
+   [
+    "3, de vineri până luni dimineață, fără marți",
+    "7",
+    "2"
+   ],
+   "Sâmbătă, duminică, luni, marți.",
+   "🔢"
+  ],
+  [
+   "Ce diferență e între „Te aștept cu drag!” și „Vă așteptăm cu drag!”?",
+   "a doua e forma de politețe",
+   [
+    "prima e forma de politețe, pentru adulți respectați",
+    "sunt la fel",
+    "a doua e pentru frați mici"
+   ],
+   "„Vă” arată respectul.",
+   "⚖️"
+  ],
+  [
+   "Ce răspuns dai unei invitații oficiale ca să o accepți?",
+   "Vă mulțumesc pentru invitație, voi veni cu drag.",
+   [
+    "Bine, vin, dar numai dacă e ceva bun de mâncare.",
+    "Ok.",
+    "Da."
+   ],
+   "Formă de politețe.",
+   "🎩"
+  ],
+  [
+   "Ce i-ai spune Marei, care a uitat locul în invitație?",
+   "să adauge locul, ca Ana să știe unde să vină",
+   [
+    "să adauge un desen mai mare, ca să nu se mai observe ce lipsește",
+    "nimic",
+    "să scoată ora"
+   ],
+   "Locul e obligatoriu.",
+   "📍"
+  ],
+  [
+   "Care e scopul unei invitații?",
+   "să cheme pe cineva la un eveniment",
+   [
+    "să povestească o întâmplare din vacanță, pe larg",
+    "să descrie un animal",
+    "să informeze"
+   ],
+   "Invitația cheamă.",
+   "💌"
+  ],
+  [
+   "Ce invitație e potrivită pentru o vecină în vârstă?",
+   "Stimată doamnă Ionescu, vă invităm la serbarea școlii.",
+   [
+    "Hei, vecino, hai la serbare, că-i mișto!",
+    "Salut!",
+    "Vino!"
+   ],
+   "Forma de politețe.",
+   "🎩"
+  ],
+  [
+   "Ce s-ar întâmpla dacă Ilinca ar scrie greșit ora: 6 în loc de 16?",
+   "invitații ar veni dimineața, la ora 6",
+   [
+    "invitații ar veni exact la ora potrivită, la 16",
+    "nimic",
+    "petrecerea s-ar muta"
+   ],
+   "Ora greșită încurcă.",
+   "⏰"
+  ],
+  [
+   "Ce s-ar întâmpla dacă Ilinca ar uita să scrie ziua și data?",
+   "Radu n-ar ști în ce zi să vină",
+   [
+    "Radu ar ști oricum, fără să-l anunțe nimeni, ziua",
+    "nimic",
+    "Radu ar veni la timp"
+   ],
+   "Data e obligatorie.",
+   "📅"
+  ],
+  [
+   "Ce urare e potrivită la finalul invitației pentru serbarea de Ziua Mamei?",
+   "Vă așteptăm cu drag!",
+   [
+    "Hai, că o să fie plictisitor oricum, dar vino!",
+    "Pa!",
+    "Gata, atât!"
+   ],
+   "O încheiere frumoasă.",
+   "💐"
+  ],
+  [
+   "Ce informație ar trebui să conțină o invitație la un concert al clasei?",
+   "data, ora, locul și ce cântece vor fi",
+   [
+    "lista cu numele și adresele tuturor copiilor din clasă și telefoanele lor",
+    "nimic",
+    "doar semnătura"
+   ],
+   "Ca orice invitație completă.",
+   "🎵"
+  ],
+  [
+   "Care e diferența dintre a refuza politicos și a refuza nepoliticos?",
+   "politicos mulțumești și explici",
+   [
+    "nepoliticos mulțumești, explici și faci o urare frumoasă",
+    "sunt la fel",
+    "politicos nu răspunzi"
+   ],
+   "Mulțumirea face diferența.",
+   "⚖️"
+  ]
+ ]
+}

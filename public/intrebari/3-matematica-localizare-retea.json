@@ -1,0 +1,1850 @@
+{
+ "id": "3-matematica-localizare-retea",
+ "titlu": "Rând, coloană și coordonate într-o rețea",
+ "clasa": 3,
+ "materie": "matematica",
+ "usor": [
+  [
+   "Litera și numărul unei căsuțe se numesc…",
+   "coordonate",
+   [
+    "segmente",
+    "fracții",
+    "unghiuri"
+   ],
+   "Coordonatele arată locul exact.",
+   "📍"
+  ],
+  [
+   "Ce spunem întâi la coordonate?",
+   "litera coloanei",
+   [
+    "numărul rândului",
+    "culoarea",
+    "direcția"
+   ],
+   "Întâi litera, apoi numărul.",
+   "🗺️"
+  ],
+  [
+   "La coordonatele A4, care este rândul?",
+   "4",
+   [
+    "5",
+    "3",
+    "A"
+   ],
+   "Numărul arată rândul.",
+   "🔢"
+  ],
+  [
+   "La coordonatele A2, care este coloana?",
+   "A",
+   [
+    "B",
+    "C",
+    "2"
+   ],
+   "Litera arată coloana.",
+   "🔠"
+  ],
+  [
+   "Ce înseamnă săgeata ↓ ?",
+   "o căsuță în jos",
+   [
+    "o căsuță în sus",
+    "o căsuță la dreapta",
+    "o căsuță la stânga"
+   ],
+   "Săgeata arată direcția.",
+   "⬇️"
+  ],
+  [
+   "Pe harta comorii, ce se află în căsuța B3?",
+   "lacul",
+   [
+    "floarea",
+    "cortul",
+    "comoara"
+   ],
+   "Coloana B, rândul 3: acolo este lacul.",
+   "🗺️"
+  ],
+  [
+   "O coloană merge…",
+   "de sus în jos",
+   [
+    "de la stânga la dreapta",
+    "în cerc",
+    "pe diagonală"
+   ],
+   "Coloana stă în picioare.",
+   "↕️"
+  ],
+  [
+   "La coordonatele C2, care este coloana?",
+   "C",
+   [
+    "A",
+    "B",
+    "2"
+   ],
+   "Litera arată coloana.",
+   "🔠"
+  ],
+  [
+   "Pe harta comorii, care sunt coordonatele pentru lacul?",
+   "B3",
+   [
+    "B4",
+    "C3",
+    "A2"
+   ],
+   "Lacul este în coloana B, pe rândul 3.",
+   "🦆"
+  ],
+  [
+   "La coordonatele D2, care este rândul?",
+   "2",
+   [
+    "3",
+    "1",
+    "D"
+   ],
+   "Numărul arată rândul.",
+   "🔢"
+  ],
+  [
+   "La coordonatele E3, care este rândul?",
+   "3",
+   [
+    "4",
+    "2",
+    "E"
+   ],
+   "Numărul arată rândul.",
+   "🔢"
+  ],
+  [
+   "La coordonatele E2, care este coloana?",
+   "E",
+   [
+    "A",
+    "B",
+    "2"
+   ],
+   "Litera arată coloana.",
+   "🔠"
+  ],
+  [
+   "La coordonatele D1, care este coloana?",
+   "D",
+   [
+    "A",
+    "B",
+    "1"
+   ],
+   "Litera arată coloana.",
+   "🔠"
+  ],
+  [
+   "Pe harta noastră, coloanele sunt notate cu…",
+   "litere",
+   [
+    "numere",
+    "culori",
+    "săgeți"
+   ],
+   "Coloanele: A, B, C, D, E.",
+   "🔠"
+  ],
+  [
+   "La coordonatele C1, care este rândul?",
+   "1",
+   [
+    "2",
+    "0",
+    "C"
+   ],
+   "Numărul arată rândul.",
+   "🔢"
+  ],
+  [
+   "Ești în B2 și cobori 2 căsuțe. În ce căsuță ajungi?",
+   "B4",
+   [
+    "B2",
+    "C2",
+    "D2"
+   ],
+   "Rândul se schimbă: 2 → 4; coloana rămâne B.",
+   "⬇️"
+  ],
+  [
+   "Cum se scrie căsuța din coloana C, de pe rândul 2?",
+   "C2",
+   [
+    "2C",
+    "B2",
+    "C3"
+   ],
+   "Întâi litera, apoi numărul.",
+   "📍"
+  ],
+  [
+   "Pe harta comorii, care sunt coordonatele pentru floarea?",
+   "D3",
+   [
+    "D4",
+    "E3",
+    "C2"
+   ],
+   "Floarea este în coloana D, pe rândul 3.",
+   "🌻"
+  ],
+  [
+   "La coordonatele B3, care este coloana?",
+   "B",
+   [
+    "A",
+    "C",
+    "3"
+   ],
+   "Litera arată coloana.",
+   "🔠"
+  ],
+  [
+   "Ești în A1 și cobori 2 căsuțe. În ce căsuță ajungi?",
+   "A3",
+   [
+    "A4",
+    "B1",
+    "C1"
+   ],
+   "Rândul se schimbă: 1 → 3; coloana rămâne A.",
+   "⬇️"
+  ],
+  [
+   "Adevărat sau fals? La coordonata B3, B este coloana.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Litera arată coloana.",
+   "🔠"
+  ],
+  [
+   "Un drum scris cu săgeți se numește…",
+   "traseu",
+   [
+    "rând",
+    "coloană",
+    "tabel"
+   ],
+   "Traseul arată drumul pas cu pas.",
+   "🧭"
+  ],
+  [
+   "La coordonatele B1, care este rândul?",
+   "1",
+   [
+    "2",
+    "0",
+    "B"
+   ],
+   "Numărul arată rândul.",
+   "🔢"
+  ],
+  [
+   "Adevărat sau fals? Coordonata 4D este scrisă corect.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Scriem întâi litera: D4.",
+   "📍"
+  ],
+  [
+   "Ești în C1 și mergi 2 căsuțe la dreapta. În ce căsuță ajungi?",
+   "E1",
+   [
+    "C2",
+    "B1",
+    "E3"
+   ],
+   "Coloana se schimbă: C → E; rândul rămâne 1.",
+   "➡️"
+  ],
+  [
+   "Ești în B4 și mergi 2 căsuțe la dreapta. În ce căsuță ajungi?",
+   "D4",
+   [
+    "B3",
+    "A4",
+    "D2"
+   ],
+   "Coloana se schimbă: B → D; rândul rămâne 4.",
+   "➡️"
+  ],
+  [
+   "Ești în A4 și mergi 2 căsuțe la dreapta. În ce căsuță ajungi?",
+   "C4",
+   [
+    "A3",
+    "D4",
+    "C2"
+   ],
+   "Coloana se schimbă: A → C; rândul rămâne 4.",
+   "➡️"
+  ],
+  [
+   "Pe harta comorii, ce se află în căsuța E4?",
+   "comoara",
+   [
+    "copacul",
+    "lacul",
+    "piatra"
+   ],
+   "Coloana E, rândul 4: acolo este comoara.",
+   "🗺️"
+  ],
+  [
+   "La coordonatele E2, care este rândul?",
+   "2",
+   [
+    "3",
+    "1",
+    "E"
+   ],
+   "Numărul arată rândul.",
+   "🔢"
+  ],
+  [
+   "Pe harta comorii, ce se află în căsuța A2?",
+   "copacul",
+   [
+    "cortul",
+    "comoara",
+    "piatra"
+   ],
+   "Coloana A, rândul 2: acolo este copacul.",
+   "🗺️"
+  ],
+  [
+   "La coordonatele B3, care este rândul?",
+   "3",
+   [
+    "4",
+    "2",
+    "B"
+   ],
+   "Numărul arată rândul.",
+   "🔢"
+  ],
+  [
+   "Pe harta comorii, ce se află în căsuța D3?",
+   "floarea",
+   [
+    "cortul",
+    "copacul",
+    "comoara"
+   ],
+   "Coloana D, rândul 3: acolo este floarea.",
+   "🗺️"
+  ],
+  [
+   "Ești în C3 și mergi o căsuță la dreapta. În ce căsuță ajungi?",
+   "D3",
+   [
+    "C4",
+    "B3",
+    "D4"
+   ],
+   "Coloana se schimbă: C → D; rândul rămâne 3.",
+   "➡️"
+  ],
+  [
+   "Ești în C1 și mergi o căsuță la dreapta. În ce căsuță ajungi?",
+   "D1",
+   [
+    "C2",
+    "B1",
+    "D2"
+   ],
+   "Coloana se schimbă: C → D; rândul rămâne 1.",
+   "➡️"
+  ],
+  [
+   "Pe harta comorii, care sunt coordonatele pentru casa?",
+   "D1",
+   [
+    "E1",
+    "D2",
+    "C3"
+   ],
+   "Casa este în coloana D, pe rândul 1.",
+   "🏠"
+  ],
+  [
+   "Ești în A3 și mergi o căsuță la dreapta. În ce căsuță ajungi?",
+   "B3",
+   [
+    "A4",
+    "C3",
+    "B4"
+   ],
+   "Coloana se schimbă: A → B; rândul rămâne 3.",
+   "➡️"
+  ],
+  [
+   "La coordonatele A1, care este coloana?",
+   "A",
+   [
+    "B",
+    "C",
+    "1"
+   ],
+   "Litera arată coloana.",
+   "🔠"
+  ],
+  [
+   "Ești în B1 și mergi o căsuță la dreapta. În ce căsuță ajungi?",
+   "C1",
+   [
+    "B2",
+    "A1",
+    "C2"
+   ],
+   "Coloana se schimbă: B → C; rândul rămâne 1.",
+   "➡️"
+  ],
+  [
+   "La coordonatele B2, care este coloana?",
+   "B",
+   [
+    "A",
+    "C",
+    "2"
+   ],
+   "Litera arată coloana.",
+   "🔠"
+  ],
+  [
+   "Un rând merge…",
+   "de la stânga la dreapta",
+   [
+    "de sus în jos",
+    "în cerc",
+    "pe diagonală"
+   ],
+   "Rândul este culcat, coloana stă în picioare.",
+   "↔️"
+  ],
+  [
+   "Pe harta comorii, care sunt coordonatele pentru piatra?",
+   "A4",
+   [
+    "B4",
+    "A3",
+    "C3"
+   ],
+   "Piatra este în coloana A, pe rândul 4.",
+   "🪨"
+  ],
+  [
+   "Ești în A3 și mergi 2 căsuțe la dreapta. În ce căsuță ajungi?",
+   "C3",
+   [
+    "A4",
+    "D3",
+    "C1"
+   ],
+   "Coloana se schimbă: A → C; rândul rămâne 3.",
+   "➡️"
+  ],
+  [
+   "Ești în C4 și mergi 2 căsuțe la dreapta. În ce căsuță ajungi?",
+   "E4",
+   [
+    "C3",
+    "B4",
+    "E2"
+   ],
+   "Coloana se schimbă: C → E; rândul rămâne 4.",
+   "➡️"
+  ],
+  [
+   "La coordonatele C3, care este rândul?",
+   "3",
+   [
+    "4",
+    "2",
+    "C"
+   ],
+   "Numărul arată rândul.",
+   "🔢"
+  ],
+  [
+   "Pe harta noastră, rândurile sunt notate cu…",
+   "numere",
+   [
+    "litere",
+    "culori",
+    "săgeți"
+   ],
+   "Rândurile: 1, 2, 3, 4.",
+   "🔢"
+  ],
+  [
+   "La coordonatele A3, care este rândul?",
+   "3",
+   [
+    "4",
+    "2",
+    "A"
+   ],
+   "Numărul arată rândul.",
+   "🔢"
+  ],
+  [
+   "Pe harta comorii, care sunt coordonatele pentru cortul?",
+   "B1",
+   [
+    "B2",
+    "A3",
+    "C1"
+   ],
+   "Cortul este în coloana B, pe rândul 1.",
+   "⛺"
+  ],
+  [
+   "La coordonatele E3, care este coloana?",
+   "E",
+   [
+    "A",
+    "B",
+    "3"
+   ],
+   "Litera arată coloana.",
+   "🔠"
+  ],
+  [
+   "Pe harta comorii, ce se află în căsuța B1?",
+   "cortul",
+   [
+    "piatra",
+    "copacul",
+    "casa"
+   ],
+   "Coloana B, rândul 1: acolo este cortul.",
+   "🗺️"
+  ],
+  [
+   "Pe harta comorii, ce se află în căsuța D1?",
+   "casa",
+   [
+    "floarea",
+    "copacul",
+    "piatra"
+   ],
+   "Coloana D, rândul 1: acolo este casa.",
+   "🗺️"
+  ],
+  [
+   "Ești în A4 și mergi o căsuță la dreapta. În ce căsuță ajungi?",
+   "B4",
+   [
+    "A3",
+    "C4",
+    "B3"
+   ],
+   "Coloana se schimbă: A → B; rândul rămâne 4.",
+   "➡️"
+  ],
+  [
+   "La coordonatele D4, care este rândul?",
+   "4",
+   [
+    "5",
+    "3",
+    "D"
+   ],
+   "Numărul arată rândul.",
+   "🔢"
+  ],
+  [
+   "Ești în C3 și mergi 2 căsuțe la dreapta. În ce căsuță ajungi?",
+   "E3",
+   [
+    "C4",
+    "B3",
+    "E1"
+   ],
+   "Coloana se schimbă: C → E; rândul rămâne 3.",
+   "➡️"
+  ],
+  [
+   "Pe harta comorii, ce se află în căsuța A4?",
+   "piatra",
+   [
+    "cortul",
+    "comoara",
+    "floarea"
+   ],
+   "Coloana A, rândul 4: acolo este piatra.",
+   "🗺️"
+  ],
+  [
+   "Ce înseamnă săgeata → ?",
+   "o căsuță la dreapta",
+   [
+    "o căsuță la stânga",
+    "o căsuță în sus",
+    "o căsuță în jos"
+   ],
+   "Săgeata arată direcția.",
+   "➡️"
+  ],
+  [
+   "Ești în A1 și mergi 2 căsuțe la dreapta. În ce căsuță ajungi?",
+   "C1",
+   [
+    "A2",
+    "D1",
+    "C3"
+   ],
+   "Coloana se schimbă: A → C; rândul rămâne 1.",
+   "➡️"
+  ]
+ ],
+ "normal": [
+  [
+   "Pornești din D2: ← ←. Unde ajungi?",
+   "B2",
+   [
+    "C2",
+    "A1",
+    "B3"
+   ],
+   "Urmărim săgețile pas cu pas și ajungem în B2.",
+   "🧭"
+  ],
+  [
+   "Un tabel are 5 coloane și 5 rânduri. Câte căsuțe are?",
+   "25",
+   [
+    "10",
+    "30",
+    "20"
+   ],
+   "5 rânduri a câte 5 căsuțe: 5 × 5 = 25.",
+   "🔲"
+  ],
+  [
+   "Un tabel are 6 coloane și 5 rânduri. Câte căsuțe are?",
+   "30",
+   [
+    "11",
+    "36",
+    "25"
+   ],
+   "5 rânduri a câte 6 căsuțe: 5 × 6 = 30.",
+   "🔲"
+  ],
+  [
+   "Câte căsuțe mergi la stânga de la E2 la A2?",
+   "4",
+   [
+    "5",
+    "3",
+    "2"
+   ],
+   "Numărăm coloanele de la E la A: 4.",
+   "👣"
+  ],
+  [
+   "Tabel: rândul 1: 🍐 🍇 🍌; rândul 2: 🍓 🍒 🥕. Ce este pe rândul 1, coloana 2?",
+   "strugurii",
+   [
+    "căpșuna",
+    "banana",
+    "cireșele"
+   ],
+   "Mergem pe rândul 1 până la coloana 2.",
+   "🍇"
+  ],
+  [
+   "Un tabel are 6 coloane și 4 rânduri. Câte căsuțe are?",
+   "24",
+   [
+    "10",
+    "30",
+    "20"
+   ],
+   "4 rânduri a câte 6 căsuțe: 4 × 6 = 24.",
+   "🔲"
+  ],
+  [
+   "Tabel: rândul 1: 🍎 🍌 🌽; rândul 2: 🍇 🍋 🍒. Ce este pe rândul 2, coloana 1?",
+   "strugurii",
+   [
+    "mărul",
+    "cireșele",
+    "porumbul"
+   ],
+   "Mergem pe rândul 2 până la coloana 1.",
+   "🍇"
+  ],
+  [
+   "Căsuțele C1, C2, C3, C4 sunt toate în aceeași…",
+   "coloană",
+   [
+    "rând",
+    "linie frântă",
+    "diagonală"
+   ],
+   "Au aceeași literă: coloana C.",
+   "↕️"
+  ],
+  [
+   "Pornești din E3: ↓ ↑. Unde ajungi?",
+   "E3",
+   [
+    "E4",
+    "D2",
+    "D3"
+   ],
+   "Urmărim săgețile pas cu pas și ajungem în E3.",
+   "🧭"
+  ],
+  [
+   "Tabel: rândul 1: 🍒 🌽 🍐; rândul 2: 🍌 🍓 🍎. Ce este pe rândul 1, coloana 1?",
+   "cireșele",
+   [
+    "porumbul",
+    "căpșuna",
+    "mărul"
+   ],
+   "Mergem pe rândul 1 până la coloana 1.",
+   "🍒"
+  ],
+  [
+   "Câte căsuțe mergi la stânga de la C2 la A2?",
+   "2",
+   [
+    "3",
+    "1",
+    "5"
+   ],
+   "Numărăm coloanele de la C la A: 2.",
+   "👣"
+  ],
+  [
+   "Tabel: rândul 1: 🍇 🥕 🌽; rândul 2: 🍌 🍋 🍐. Ce este pe rândul 2, coloana 1?",
+   "banana",
+   [
+    "strugurii",
+    "porumbul",
+    "para"
+   ],
+   "Mergem pe rândul 2 până la coloana 1.",
+   "🍌"
+  ],
+  [
+   "Pornești din A1: ↓ →. Unde ajungi?",
+   "B2",
+   [
+    "A1",
+    "C2",
+    "B3"
+   ],
+   "Urmărim săgețile pas cu pas și ajungem în B2.",
+   "🧭"
+  ],
+  [
+   "Un tabel are 5 coloane și 3 rânduri. Câte căsuțe are?",
+   "15",
+   [
+    "8",
+    "20",
+    "12"
+   ],
+   "3 rânduri a câte 5 căsuțe: 3 × 5 = 15.",
+   "🔲"
+  ],
+  [
+   "Ce traseu duce de la casă (D1) la floare (D3)?",
+   "↓ ↓",
+   [
+    "→ →",
+    "↑ ↑",
+    "↓ →"
+   ],
+   "Același D, rândul crește de la 1 la 3.",
+   "🌻"
+  ],
+  [
+   "Un tabel are 3 coloane și 2 rânduri. Câte căsuțe are?",
+   "6",
+   [
+    "5",
+    "9",
+    "4"
+   ],
+   "2 rânduri a câte 3 căsuțe: 2 × 3 = 6.",
+   "🔲"
+  ],
+  [
+   "Pornești din C2: → → ↑. Unde ajungi?",
+   "E1",
+   [
+    "D1",
+    "D3",
+    "E2"
+   ],
+   "Urmărim săgețile pas cu pas și ajungem în E1.",
+   "🧭"
+  ],
+  [
+   "Pornești din D4: ↑ ↑ ←. Unde ajungi?",
+   "C2",
+   [
+    "C3",
+    "B1",
+    "D2"
+   ],
+   "Urmărim săgețile pas cu pas și ajungem în C2.",
+   "🧭"
+  ],
+  [
+   "Tabel: rândul 1: 🍇 🌽 🍓; rândul 2: 🍐 🍋 🥕. Ce este pe rândul 2, coloana 2?",
+   "lămâia",
+   [
+    "căpșuna",
+    "strugurii",
+    "morcovul"
+   ],
+   "Mergem pe rândul 2 până la coloana 2.",
+   "🍋"
+  ],
+  [
+   "Un tabel are 4 coloane și 2 rânduri. Câte căsuțe are?",
+   "8",
+   [
+    "6",
+    "12",
+    "9"
+   ],
+   "2 rânduri a câte 4 căsuțe: 2 × 4 = 8.",
+   "🔲"
+  ],
+  [
+   "Câte căsuțe mergi la stânga de la D3 la A3?",
+   "3",
+   [
+    "4",
+    "2",
+    "5"
+   ],
+   "Numărăm coloanele de la D la A: 3.",
+   "👣"
+  ],
+  [
+   "Pornești din C4: ↑ → ←. Unde ajungi?",
+   "C3",
+   [
+    "C4",
+    "B2",
+    "D3"
+   ],
+   "Urmărim săgețile pas cu pas și ajungem în C3.",
+   "🧭"
+  ],
+  [
+   "Pe harta comorii pornim de la copacul: → ↓. La ce ajungem?",
+   "lacul",
+   [
+    "cortul",
+    "floarea",
+    "comoara"
+   ],
+   "Din A2 ajungem în B3: lacul.",
+   "🗺️"
+  ],
+  [
+   "Căsuțele A1, B1, C1, D1 sunt toate pe același…",
+   "rând",
+   [
+    "coloană",
+    "unghi",
+    "segment"
+   ],
+   "Au același număr: rândul 1.",
+   "↔️"
+  ],
+  [
+   "Tabel: rândul 1: 🍓 🍌 🥕; rândul 2: 🍋 🍇 🍎. Ce este pe rândul 2, coloana 2?",
+   "strugurii",
+   [
+    "banana",
+    "lămâia",
+    "căpșuna"
+   ],
+   "Mergem pe rândul 2 până la coloana 2.",
+   "🍇"
+  ],
+  [
+   "Pe harta comorii pornim de la piatra: → ↑. La ce ajungem?",
+   "lacul",
+   [
+    "comoara",
+    "casa",
+    "floarea"
+   ],
+   "Din A4 ajungem în B3: lacul.",
+   "🗺️"
+  ],
+  [
+   "Tabel: rândul 1: 🍓 🍐 🍇; rândul 2: 🍌 🍒 🌽. Ce este pe rândul 2, coloana 3?",
+   "porumbul",
+   [
+    "căpșuna",
+    "banana",
+    "cireșele"
+   ],
+   "Mergem pe rândul 2 până la coloana 3.",
+   "🌽"
+  ],
+  [
+   "Un tabel are 4 coloane și 3 rânduri. Câte căsuțe are?",
+   "12",
+   [
+    "7",
+    "16",
+    "9"
+   ],
+   "3 rânduri a câte 4 căsuțe: 3 × 4 = 12.",
+   "🔲"
+  ],
+  [
+   "Pe harta comorii pornim de la comoara: ← ↑. La ce ajungem?",
+   "floarea",
+   [
+    "piatra",
+    "casa",
+    "copacul"
+   ],
+   "Din E4 ajungem în D3: floarea.",
+   "🗺️"
+  ],
+  [
+   "Câte căsuțe mergi la dreapta de la B2 la E2?",
+   "3",
+   [
+    "4",
+    "2",
+    "5"
+   ],
+   "Numărăm coloanele de la B la E: 3.",
+   "👣"
+  ],
+  [
+   "Tabel: rândul 1: 🍇 🍓 🍒; rândul 2: 🥕 🌽 🍐. Ce este pe rândul 2, coloana 2?",
+   "porumbul",
+   [
+    "morcovul",
+    "para",
+    "strugurii"
+   ],
+   "Mergem pe rândul 2 până la coloana 2.",
+   "🌽"
+  ],
+  [
+   "Ce traseu duce de la cort (B1) la casă (D1)?",
+   "→ →",
+   [
+    "↓ ↓",
+    "← ←",
+    "→ ↓"
+   ],
+   "Din B în D: două căsuțe la dreapta.",
+   "🏠"
+  ],
+  [
+   "Câte căsuțe mergi la stânga de la C4 la A4?",
+   "2",
+   [
+    "3",
+    "1",
+    "4"
+   ],
+   "Numărăm coloanele de la C la A: 2.",
+   "👣"
+  ],
+  [
+   "Tabel: rândul 1: 🌽 🍒 🍓; rândul 2: 🍇 🥕 🍋. Ce este pe rândul 2, coloana 2?",
+   "morcovul",
+   [
+    "porumbul",
+    "căpșuna",
+    "cireșele"
+   ],
+   "Mergem pe rândul 2 până la coloana 2.",
+   "🥕"
+  ],
+  [
+   "De la cort (B1): ↓ ↓ ↓ → → →. Unde ajungem pe harta comorii?",
+   "la comoară",
+   [
+    "la piatră",
+    "la floare",
+    "la lac"
+   ],
+   "Din B1 coborâm în B4, apoi la dreapta până în E4.",
+   "💎"
+  ],
+  [
+   "Ce săgeată este opusă săgeții ↑ ?",
+   "↓",
+   [
+    "←",
+    "→",
+    "↑"
+   ],
+   "Sus și jos sunt opuse.",
+   "↕️"
+  ],
+  [
+   "Tabel: rândul 1: 🍋 🍌 🍐; rândul 2: 🥕 🍒 🌽. Ce este pe rândul 2, coloana 1?",
+   "morcovul",
+   [
+    "para",
+    "banana",
+    "porumbul"
+   ],
+   "Mergem pe rândul 2 până la coloana 1.",
+   "🥕"
+  ],
+  [
+   "Câte căsuțe mergi la stânga de la E3 la B3?",
+   "3",
+   [
+    "4",
+    "2",
+    "5"
+   ],
+   "Numărăm coloanele de la E la B: 3.",
+   "👣"
+  ],
+  [
+   "Adevărat sau fals? Din A4, dacă urci o căsuță, ajungi în A3.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Urcăm: rândul scade de la 4 la 3.",
+   "⬆️"
+  ],
+  [
+   "Un tabel are 5 coloane și 4 rânduri. Câte căsuțe are?",
+   "20",
+   [
+    "9",
+    "25",
+    "16"
+   ],
+   "4 rânduri a câte 5 căsuțe: 4 × 5 = 20.",
+   "🔲"
+  ],
+  [
+   "Un tabel are 4 coloane și 5 rânduri. Câte căsuțe are?",
+   "20",
+   [
+    "9",
+    "24",
+    "15"
+   ],
+   "5 rânduri a câte 4 căsuțe: 5 × 4 = 20.",
+   "🔲"
+  ],
+  [
+   "Câte căsuțe are harta comorii cu coloanele A–E și rândurile 1–4?",
+   "20",
+   [
+    "9",
+    "16",
+    "25"
+   ],
+   "4 rânduri × 5 coloane = 20.",
+   "🗺️"
+  ],
+  [
+   "Pornești din C3: ← ↓. Unde ajungi?",
+   "B4",
+   [
+    "A3",
+    "C4",
+    "B3"
+   ],
+   "Urmărim săgețile pas cu pas și ajungem în B4.",
+   "🧭"
+  ],
+  [
+   "Ce săgeată este opusă săgeții → ?",
+   "←",
+   [
+    "↑",
+    "↓",
+    "→"
+   ],
+   "Dreapta și stânga sunt opuse.",
+   "↔️"
+  ],
+  [
+   "Câte căsuțe mergi la stânga de la D1 la B1?",
+   "2",
+   [
+    "3",
+    "1",
+    "5"
+   ],
+   "Numărăm coloanele de la D la B: 2.",
+   "👣"
+  ],
+  [
+   "Un tabel are 6 coloane și 2 rânduri. Câte căsuțe are?",
+   "12",
+   [
+    "8",
+    "18",
+    "10"
+   ],
+   "2 rânduri a câte 6 căsuțe: 2 × 6 = 12.",
+   "🔲"
+  ],
+  [
+   "Tabel: rândul 1: 🍌 🍎 🍐; rândul 2: 🍋 🍇 🍒. Ce este pe rândul 1, coloana 1?",
+   "banana",
+   [
+    "lămâia",
+    "mărul",
+    "strugurii"
+   ],
+   "Mergem pe rândul 1 până la coloana 1.",
+   "🍌"
+  ],
+  [
+   "Câte căsuțe mergi la stânga de la E2 la D2?",
+   "1",
+   [
+    "2",
+    "0",
+    "5"
+   ],
+   "Numărăm coloanele de la E la D: 1.",
+   "👣"
+  ],
+  [
+   "Un tabel are 6 coloane și 3 rânduri. Câte căsuțe are?",
+   "18",
+   [
+    "9",
+    "24",
+    "15"
+   ],
+   "3 rânduri a câte 6 căsuțe: 3 × 6 = 18.",
+   "🔲"
+  ],
+  [
+   "Câte căsuțe mergi la dreapta de la A2 la C2?",
+   "2",
+   [
+    "3",
+    "1",
+    "5"
+   ],
+   "Numărăm coloanele de la A la C: 2.",
+   "👣"
+  ],
+  [
+   "Pornești din A3: ↓ ↑ ↓. Unde ajungi?",
+   "A4",
+   [
+    "A3",
+    "C3",
+    "B4"
+   ],
+   "Urmărim săgețile pas cu pas și ajungem în A4.",
+   "🧭"
+  ],
+  [
+   "Pornim de la copac (A2). → ↓. Unde ajungem?",
+   "la lac",
+   [
+    "la cort",
+    "la piatră",
+    "la casă"
+   ],
+   "A2 → B2, apoi ↓ B3: lacul.",
+   "🦆"
+  ],
+  [
+   "Tabel: rândul 1: 🥕 🍇 🍎; rândul 2: 🌽 🍐 🍌. Ce este pe rândul 1, coloana 1?",
+   "morcovul",
+   [
+    "strugurii",
+    "porumbul",
+    "para"
+   ],
+   "Mergem pe rândul 1 până la coloana 1.",
+   "🥕"
+  ],
+  [
+   "Câte căsuțe mergi la stânga de la C3 la A3?",
+   "2",
+   [
+    "3",
+    "1",
+    "5"
+   ],
+   "Numărăm coloanele de la C la A: 2.",
+   "👣"
+  ],
+  [
+   "Pornești din D2: → ↑ ←. Unde ajungi?",
+   "D1",
+   [
+    "C3",
+    "E1",
+    "D2"
+   ],
+   "Urmărim săgețile pas cu pas și ajungem în D1.",
+   "🧭"
+  ],
+  [
+   "Tabel: rândul 1: 🍋 🌽 🍒; rândul 2: 🍐 🥕 🍇. Ce este pe rândul 1, coloana 1?",
+   "lămâia",
+   [
+    "cireșele",
+    "morcovul",
+    "porumbul"
+   ],
+   "Mergem pe rândul 1 până la coloana 1.",
+   "🍋"
+  ]
+ ],
+ "greu": [
+  [
+   "Care două obiecte de pe harta comorii sunt în coloana A?",
+   "copacul și piatra",
+   [
+    "cortul și lacul",
+    "casa și floarea",
+    "lacul și piatra"
+   ],
+   "Copacul A2 și piatra A4.",
+   "🌳"
+  ],
+  [
+   "Lacul este în B3. Ce căsuță se află imediat deasupra?",
+   "B2",
+   [
+    "C2",
+    "A1",
+    "B3"
+   ],
+   "Din B3, o căsuță deasupra: B2.",
+   "🦆"
+  ],
+  [
+   "Adevărat sau fals? Traseul ↓ → și traseul → ↓ pornesc din același loc și ajung în aceeași căsuță.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Ordinea pașilor se schimbă, dar locul final e același.",
+   "🧭"
+  ],
+  [
+   "Adevărat sau fals? B4 și D2 sunt pe același rând.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "B4 e pe rândul 4, D2 pe rândul 2.",
+   "↔️"
+  ],
+  [
+   "Câți pași (săgeți) are cel mai scurt traseu de la B1 la C2, fără diagonale?",
+   "2",
+   [
+    "3",
+    "1",
+    "4"
+   ],
+   "Pe orizontală: 1; pe verticală: 1; în total 2 pași.",
+   "👣"
+  ],
+  [
+   "Ce traseu duce de la D3 la E4?",
+   "→ ↓",
+   [
+    "← ↓",
+    "→ ↑",
+    "→ → ↓"
+   ],
+   "Coloanele: D → E; rândurile: 3 → 4.",
+   "🧭"
+  ],
+  [
+   "Câți pași (săgeți) are cel mai scurt traseu de la B2 la C1, fără diagonale?",
+   "2",
+   [
+    "3",
+    "1",
+    "4"
+   ],
+   "Pe orizontală: 1; pe verticală: 1; în total 2 pași.",
+   "👣"
+  ],
+  [
+   "Câți pași (săgeți) are cel mai scurt traseu de la C4 la E3, fără diagonale?",
+   "3",
+   [
+    "4",
+    "2",
+    "5"
+   ],
+   "Pe orizontală: 2; pe verticală: 1; în total 3 pași.",
+   "👣"
+  ],
+  [
+   "Ce traseu duce de la A3 la E2?",
+   "→ → → → ↑",
+   [
+    "← ← ← ← ↑",
+    "→ → → → ↓",
+    "→ ↑ ↑ ↑ ↑"
+   ],
+   "Coloanele: A → E; rândurile: 3 → 2.",
+   "🧭"
+  ],
+  [
+   "Câți pași (săgeți) are cel mai scurt traseu de la B4 la B2, fără diagonale?",
+   "2",
+   [
+    "3",
+    "1",
+    "4"
+   ],
+   "Pe orizontală: 0; pe verticală: 2; în total 2 pași.",
+   "👣"
+  ],
+  [
+   "Câți pași (săgeți) are cel mai scurt traseu de la A2 la A1, fără diagonale?",
+   "1",
+   [
+    "2",
+    "0",
+    "3"
+   ],
+   "Pe orizontală: 0; pe verticală: 1; în total un pas.",
+   "👣"
+  ],
+  [
+   "De la piatră (A4) la comoară (E4): câte săgeți → trebuie?",
+   "4",
+   [
+    "3",
+    "5",
+    "2"
+   ],
+   "De la A la E: B, C, D, E = 4 pași.",
+   "💎"
+  ],
+  [
+   "Câți pași (săgeți) are cel mai scurt traseu de la E3 la A1, fără diagonale?",
+   "6",
+   [
+    "7",
+    "5",
+    "4"
+   ],
+   "Pe orizontală: 4; pe verticală: 2; în total 6 pași.",
+   "👣"
+  ],
+  [
+   "Câți pași (săgeți) are cel mai scurt traseu de la E2 la E4, fără diagonale?",
+   "2",
+   [
+    "3",
+    "1",
+    "4"
+   ],
+   "Pe orizontală: 0; pe verticală: 2; în total 2 pași.",
+   "👣"
+  ],
+  [
+   "Ce traseu duce de la D2 la E3?",
+   "→ ↓",
+   [
+    "← ↓",
+    "→ ↑",
+    "→ → ↓"
+   ],
+   "Coloanele: D → E; rândurile: 2 → 3.",
+   "🧭"
+  ],
+  [
+   "Câți pași (săgeți) are cel mai scurt traseu de la E2 la D3, fără diagonale?",
+   "2",
+   [
+    "3",
+    "1",
+    "4"
+   ],
+   "Pe orizontală: 1; pe verticală: 1; în total 2 pași.",
+   "👣"
+  ],
+  [
+   "Traseu din D4: ↑ ↑ → ↓. Unde ajungi?",
+   "E3",
+   [
+    "E4",
+    "D3",
+    "D2"
+   ],
+   "Pas cu pas, ajungem în E3.",
+   "🧭"
+  ],
+  [
+   "Casa este în D1. Ce căsuță se află imediat dedesubt?",
+   "D2",
+   [
+    "D3",
+    "E2",
+    "C1"
+   ],
+   "Din D1, o căsuță dedesubt: D2.",
+   "🏠"
+  ],
+  [
+   "Cortul este în B1. Ce căsuță se află imediat la dreapta?",
+   "C1",
+   [
+    "C2",
+    "B3",
+    "D1"
+   ],
+   "Din B1, o căsuță la dreapta: C1.",
+   "⛺"
+  ],
+  [
+   "Ce traseu duce de la D3 la B1?",
+   "← ← ↑ ↑",
+   [
+    "→ → ↑ ↑",
+    "← ← ↓ ↓",
+    "← ← ← ↑ ↑"
+   ],
+   "Coloanele: D → B; rândurile: 3 → 1.",
+   "🧭"
+  ],
+  [
+   "Ce traseu duce de la E1 la D4?",
+   "← ↓ ↓ ↓",
+   [
+    "→ ↓ ↓ ↓",
+    "← ↑ ↑ ↑",
+    "← ← ← ↓"
+   ],
+   "Coloanele: E → D; rândurile: 1 → 4.",
+   "🧭"
+  ],
+  [
+   "Ce obiect de pe harta comorii este în aceeași coloană cu lacul?",
+   "cortul",
+   [
+    "casa",
+    "floarea",
+    "comoara"
+   ],
+   "Lacul B3 și cortul B1 sunt în coloana B.",
+   "🦆"
+  ],
+  [
+   "Câți pași (săgeți) are cel mai scurt traseu de la A3 la D3, fără diagonale?",
+   "3",
+   [
+    "4",
+    "2",
+    "5"
+   ],
+   "Pe orizontală: 3; pe verticală: 0; în total 3 pași.",
+   "👣"
+  ],
+  [
+   "Câți pași (săgeți) are cel mai scurt traseu de la C1 la E1, fără diagonale?",
+   "2",
+   [
+    "3",
+    "1",
+    "4"
+   ],
+   "Pe orizontală: 2; pe verticală: 0; în total 2 pași.",
+   "👣"
+  ],
+  [
+   "Ce traseu duce de la B3 la C2?",
+   "→ ↑",
+   [
+    "← ↑",
+    "→ ↓",
+    "→ → ↑"
+   ],
+   "Coloanele: B → C; rândurile: 3 → 2.",
+   "🧭"
+  ],
+  [
+   "Floarea este în D3. Ce căsuță se află imediat deasupra?",
+   "D2",
+   [
+    "C1",
+    "E2",
+    "D3"
+   ],
+   "Din D3, o căsuță deasupra: D2.",
+   "🌻"
+  ],
+  [
+   "Ce coordonate are căsuța din colțul dreapta-jos al hărții comorii (A–E, 1–4)?",
+   "E4",
+   [
+    "A4",
+    "E1",
+    "A1"
+   ],
+   "Ultima coloană E și ultimul rând 4.",
+   "📍"
+  ],
+  [
+   "Pe harta comorii, pe ce rând sunt două obiecte: lacul și floarea?",
+   "3",
+   [
+    "1",
+    "2",
+    "4"
+   ],
+   "Lacul B3 și floarea D3.",
+   "🌻"
+  ],
+  [
+   "Ce traseu duce de la B2 la D3?",
+   "→ → ↓",
+   [
+    "← ← ↓",
+    "→ → ↑",
+    "→ ↓ ↓"
+   ],
+   "Coloanele: B → D; rândurile: 2 → 3.",
+   "🧭"
+  ],
+  [
+   "Ce traseu duce de la A1 la E2?",
+   "→ → → → ↓",
+   [
+    "← ← ← ← ↓",
+    "→ → → → ↑",
+    "→ ↓ ↓ ↓ ↓"
+   ],
+   "Coloanele: A → E; rândurile: 1 → 2.",
+   "🧭"
+  ],
+  [
+   "Câți pași (săgeți) are cel mai scurt traseu de la B4 la D4, fără diagonale?",
+   "2",
+   [
+    "3",
+    "1",
+    "4"
+   ],
+   "Pe orizontală: 2; pe verticală: 0; în total 2 pași.",
+   "👣"
+  ],
+  [
+   "Câți pași (săgeți) are cel mai scurt traseu de la B2 la D1, fără diagonale?",
+   "3",
+   [
+    "4",
+    "2",
+    "5"
+   ],
+   "Pe orizontală: 2; pe verticală: 1; în total 3 pași.",
+   "👣"
+  ],
+  [
+   "Ești în C3. Mergi ↑ ↑ → ↓. Unde ajungi?",
+   "D2",
+   [
+    "D3",
+    "C2",
+    "B2"
+   ],
+   "C3 → C2 → C1 → D1 → D2.",
+   "🧭"
+  ],
+  [
+   "Traseu din C4: → ← → → ←. Unde ajungi?",
+   "D4",
+   [
+    "E4",
+    "C3",
+    "D3"
+   ],
+   "Pas cu pas, ajungem în D4.",
+   "🧭"
+  ],
+  [
+   "Câți pași (săgeți) are cel mai scurt traseu de la C1 la B3, fără diagonale?",
+   "3",
+   [
+    "4",
+    "2",
+    "5"
+   ],
+   "Pe orizontală: 1; pe verticală: 2; în total 3 pași.",
+   "👣"
+  ],
+  [
+   "Câți pași (săgeți) are cel mai scurt traseu de la C2 la A2, fără diagonale?",
+   "2",
+   [
+    "3",
+    "1",
+    "4"
+   ],
+   "Pe orizontală: 2; pe verticală: 0; în total 2 pași.",
+   "👣"
+  ],
+  [
+   "Traseu din C2: ↓ → ↓ → ↑. Unde ajungi?",
+   "E3",
+   [
+    "D3",
+    "D2",
+    "E4"
+   ],
+   "Pas cu pas, ajungem în E3.",
+   "🧭"
+  ],
+  [
+   "Lacul este în B3. Ce căsuță se află imediat la stânga?",
+   "A3",
+   [
+    "C2",
+    "A4",
+    "B3"
+   ],
+   "Din B3, o căsuță la stânga: A3.",
+   "🦆"
+  ],
+  [
+   "Cortul este în B1. Ce căsuță se află imediat la stânga?",
+   "A1",
+   [
+    "C3",
+    "A2",
+    "B1"
+   ],
+   "Din B1, o căsuță la stânga: A1.",
+   "⛺"
+  ],
+  [
+   "Ce obiect de pe harta comorii este pe același rând cu cortul?",
+   "casa",
+   [
+    "copacul",
+    "lacul",
+    "piatra"
+   ],
+   "Cortul B1 și casa D1 sunt pe rândul 1.",
+   "⛺"
+  ],
+  [
+   "Câți pași (săgeți) are cel mai scurt traseu de la A1 la D3, fără diagonale?",
+   "5",
+   [
+    "6",
+    "4",
+    "3"
+   ],
+   "Pe orizontală: 3; pe verticală: 2; în total 5 pași.",
+   "👣"
+  ],
+  [
+   "Câți pași (săgeți) are cel mai scurt traseu de la D3 la C1, fără diagonale?",
+   "3",
+   [
+    "4",
+    "2",
+    "5"
+   ],
+   "Pe orizontală: 1; pe verticală: 2; în total 3 pași.",
+   "👣"
+  ],
+  [
+   "Lacul este în B3. Ce căsuță se află imediat dedesubt?",
+   "B4",
+   [
+    "A3",
+    "C4",
+    "B3"
+   ],
+   "Din B3, o căsuță dedesubt: B4.",
+   "🦆"
+  ],
+  [
+   "Lacul este în B3. Ce căsuță se află imediat la dreapta?",
+   "C3",
+   [
+    "B2",
+    "D3",
+    "C4"
+   ],
+   "Din B3, o căsuță la dreapta: C3.",
+   "🦆"
+  ],
+  [
+   "Traseu din B2: ← ↓ ↓ → ↑. Unde ajungi?",
+   "B3",
+   [
+    "C3",
+    "B4",
+    "A2"
+   ],
+   "Pas cu pas, ajungem în B3.",
+   "🧭"
+  ],
+  [
+   "Câți pași (săgeți) are cel mai scurt traseu de la E2 la A3, fără diagonale?",
+   "5",
+   [
+    "6",
+    "4",
+    "7"
+   ],
+   "Pe orizontală: 4; pe verticală: 1; în total 5 pași.",
+   "👣"
+  ],
+  [
+   "Câți pași (săgeți) are cel mai scurt traseu de la E3 la C4, fără diagonale?",
+   "3",
+   [
+    "4",
+    "2",
+    "5"
+   ],
+   "Pe orizontală: 2; pe verticală: 1; în total 3 pași.",
+   "👣"
+  ],
+  [
+   "Comoara este în E4. Ce căsuță se află imediat la stânga?",
+   "D4",
+   [
+    "C3",
+    "D3",
+    "E4"
+   ],
+   "Din E4, o căsuță la stânga: D4.",
+   "💎"
+  ],
+  [
+   "Câți pași (săgeți) are cel mai scurt traseu de la B2 la D2, fără diagonale?",
+   "2",
+   [
+    "3",
+    "1",
+    "4"
+   ],
+   "Pe orizontală: 2; pe verticală: 0; în total 2 pași.",
+   "👣"
+  ],
+  [
+   "Ion e în B2, Ana în D4. Câte coloane îi despart?",
+   "2",
+   [
+    "3",
+    "4",
+    "1"
+   ],
+   "De la B la D: 2 coloane.",
+   "👫"
+  ],
+  [
+   "Copacul este în A2. Ce căsuță se află imediat deasupra?",
+   "A1",
+   [
+    "B1",
+    "C3",
+    "A2"
+   ],
+   "Din A2, o căsuță deasupra: A1.",
+   "🌳"
+  ],
+  [
+   "Câți pași (săgeți) are cel mai scurt traseu de la D3 la C4, fără diagonale?",
+   "2",
+   [
+    "3",
+    "1",
+    "4"
+   ],
+   "Pe orizontală: 1; pe verticală: 1; în total 2 pași.",
+   "👣"
+  ],
+  [
+   "Copacul este în A2. Ce căsuță se află imediat la dreapta?",
+   "B2",
+   [
+    "B3",
+    "A1",
+    "C2"
+   ],
+   "Din A2, o căsuță la dreapta: B2.",
+   "🌳"
+  ],
+  [
+   "Ce traseu duce de la A3 la B4?",
+   "→ ↓",
+   [
+    "← ↓",
+    "→ ↑",
+    "→ → ↓"
+   ],
+   "Coloanele: A → B; rândurile: 3 → 4.",
+   "🧭"
+  ],
+  [
+   "Traseu din D4: ↑ ↑ ↑ ← →. Unde ajungi?",
+   "D1",
+   [
+    "E1",
+    "C3",
+    "D2"
+   ],
+   "Pas cu pas, ajungem în D1.",
+   "🧭"
+  ],
+  [
+   "Ce traseu duce de la D2 la C4?",
+   "← ↓ ↓",
+   [
+    "→ ↓ ↓",
+    "← ↑ ↑",
+    "← ← ↓"
+   ],
+   "Coloanele: D → C; rândurile: 2 → 4.",
+   "🧭"
+  ]
+ ]
+}

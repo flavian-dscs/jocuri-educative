@@ -1,0 +1,1638 @@
+{
+ "id": "4-stiinte-ciclul-viata-animale",
+ "titlu": "Ciclul de viață al animalelor",
+ "clasa": 4,
+ "materie": "stiinte",
+ "usor": [
+  [
+   "Ce este ciclul de viață?",
+   "șirul etapelor de la naștere până la urmași",
+   [
+    "o plimbare lungă cu bicicleta prin parcul orașului",
+    "un joc cu mingea în cerc",
+    "numele unui animal din pădure"
+   ],
+   "Ciclul se reia cu urmașii.",
+   "🔄"
+  ],
+  [
+   "Care sunt cele patru etape mari ale ciclului la animale?",
+   "naștere, creștere, maturitate, reproducere",
+   [
+    "ou, floare, fruct, sămânță",
+    "iarnă, primăvară, vară și apoi toamnă",
+    "dimineață, prânz, seară, noapte"
+   ],
+   "Toate animalele trec prin ele."
+  ],
+  [
+   "Prin ce etape trece omul?",
+   "bebeluș, copil, adult, bătrân",
+   [
+    "ou, larvă, pupă, adult",
+    "sămânță, plantulă, floare",
+    "mormoloc, broscuță, broască"
+   ],
+   "Copiii lui o iau de la capăt."
+  ],
+  [
+   "Ce înseamnă că un animal e la maturitate?",
+   "e adult și poate avea pui",
+   [
+    "abia a ieșit din ou și are puf",
+    "e un pui mic",
+    "doarme toată iarna"
+   ],
+   "La maturitate animalul se reproduce."
+  ],
+  [
+   "Cum se numesc animalele care nasc pui vii?",
+   "vivipare",
+   [
+    "ovipare",
+    "insecte",
+    "amfibieni"
+   ],
+   "Pisica, vaca, delfinul sunt vivipare."
+  ],
+  [
+   "Cum se numesc animalele care depun ouă?",
+   "ovipare",
+   [
+    "vivipare",
+    "mamifere",
+    "erbivore"
+   ],
+   "Păsările, peștii, insectele sunt ovipare."
+  ],
+  [
+   "Care animal este vivipar?",
+   "pisica",
+   [
+    "găina",
+    "șopârla",
+    "fluturele"
+   ],
+   "Pisica naște pui vii.",
+   "🐱"
+  ],
+  [
+   "Care animal este ovipar?",
+   "găina",
+   [
+    "vaca",
+    "delfinul",
+    "pisica"
+   ],
+   "Găina depune ouă.",
+   "🐔"
+  ],
+  [
+   "Delfinul naște pui vii sau depune ouă?",
+   "naște pui vii",
+   [
+    "depune ouă în apă",
+    "depune ouă pe plajă",
+    "nu are pui"
+   ],
+   "Delfinul e mamifer.",
+   "🐬"
+  ],
+  [
+   "Cu ce își hrănesc mamiferele puii, după naștere?",
+   "cu lapte",
+   [
+    "cu semințe",
+    "cu insecte",
+    "cu frunze"
+   ],
+   "Mama își alăptează puii.",
+   "🍼"
+  ],
+  [
+   "Cum se numește ieșirea puiului din ou?",
+   "ecloziune",
+   [
+    "încolțire",
+    "polenizare",
+    "metamorfoză"
+   ],
+   "Puiul sparge coaja oului.",
+   "🐣"
+  ],
+  [
+   "De ce clocesc păsările ouăle?",
+   "ca să le țină la căldură",
+   [
+    "ca să le ascundă de ploaie",
+    "ca să le numere",
+    "ca să le răcească"
+   ],
+   "Ouăle au nevoie de căldură."
+  ],
+  [
+   "Cam cât timp clocește găina?",
+   "trei săptămâni",
+   [
+    "trei zile",
+    "trei luni",
+    "un an"
+   ],
+   "Găina clocește cam trei săptămâni."
+  ],
+  [
+   "Cam cât timp clocește rândunica?",
+   "două săptămâni",
+   [
+    "două zile",
+    "două luni",
+    "doi ani"
+   ],
+   "Rândunica clocește cam două săptămâni.",
+   "🐦"
+  ],
+  [
+   "Care pui seamănă cu părinții de cum se naște?",
+   "mânzul",
+   [
+    "omida",
+    "mormolocul",
+    "larva de albină"
+   ],
+   "Mânzul doar crește.",
+   "🐴"
+  ],
+  [
+   "Cum ies puii de găină din ou?",
+   "acoperiți cu puf",
+   [
+    "golași și orbi",
+    "cu aripi mari, gata de zbor",
+    "cu solzi"
+   ],
+   "Merg aproape imediat după mama lor.",
+   "🐥"
+  ],
+  [
+   "Cum ies puii de rândunică din ou?",
+   "golași și cu ochii închiși",
+   [
+    "acoperiți cu puf des și galben",
+    "gata să zboare",
+    "cu pene colorate"
+   ],
+   "Părinții îi hrănesc în cuib."
+  ],
+  [
+   "Cum se numește schimbarea totală a formei corpului în timpul creșterii?",
+   "metamorfoză",
+   [
+    "ecloziune",
+    "polenizare",
+    "germinație"
+   ],
+   "Omida devine fluture prin metamorfoză.",
+   "🦋"
+  ],
+  [
+   "Cum se mai numește larva fluturelui?",
+   "omidă",
+   [
+    "mormoloc",
+    "pupă",
+    "nimfă de apă"
+   ],
+   "Omida doar mănâncă și crește.",
+   "🐛"
+  ],
+  [
+   "Cum se mai numește pupa fluturelui?",
+   "crisalidă",
+   [
+    "omidă",
+    "icră",
+    "mormoloc"
+   ],
+   "În crisalidă corpul se reface."
+  ],
+  [
+   "Care sunt etapele fluturelui?",
+   "ou, larvă, pupă, adult",
+   [
+    "ou, mormoloc, broscuță, broască",
+    "sămânță, plantulă, floare, fruct",
+    "ou, pui, adult, bătrân"
+   ],
+   "Aceasta e metamorfoza completă."
+  ],
+  [
+   "Câte etape are metamorfoza completă?",
+   "patru",
+   [
+    "două",
+    "trei",
+    "cinci"
+   ],
+   "Ou, larvă, pupă, adult."
+  ],
+  [
+   "Câte etape are metamorfoza incompletă?",
+   "trei",
+   [
+    "două",
+    "patru",
+    "cinci"
+   ],
+   "Ou, larvă, adult."
+  ],
+  [
+   "Care insectă are metamorfoză incompletă?",
+   "lăcusta",
+   [
+    "fluturele",
+    "albina",
+    "musca"
+   ],
+   "Lăcusta nu are pupă.",
+   "🦗"
+  ],
+  [
+   "Care insectă are metamorfoză completă?",
+   "gărgărița",
+   [
+    "lăcusta",
+    "greierul",
+    "niciuna"
+   ],
+   "Gărgărița are ou, larvă, pupă, adult.",
+   "🐞"
+  ],
+  [
+   "Cum se numesc ouăle broaștei?",
+   "icre",
+   [
+    "semințe",
+    "bulbi",
+    "crisalide"
+   ],
+   "Icrele stau în apă.",
+   "🐸"
+  ],
+  [
+   "Cum se numește puiul broaștei care iese din icră?",
+   "mormoloc",
+   [
+    "omidă",
+    "pupă",
+    "crisalidă"
+   ],
+   "Mormolocul are coadă.",
+   "🐸"
+  ],
+  [
+   "Prin ce respiră mormolocul?",
+   "prin branhii",
+   [
+    "prin plămâni",
+    "prin aripi",
+    "prin frunze"
+   ],
+   "Respiră ca peștii."
+  ],
+  [
+   "Prin ce respiră broasca adultă?",
+   "prin plămâni și prin piele",
+   [
+    "prin branhii, la fel ca peștii",
+    "prin coadă",
+    "nu respiră deloc"
+   ],
+   "Broasca trăiește și pe uscat."
+  ],
+  [
+   "Ce picioare îi cresc întâi mormolocului?",
+   "cele din spate",
+   [
+    "cele din față",
+    "toate deodată",
+    "niciunele"
+   ],
+   "Apoi cresc cele din față."
+  ],
+  [
+   "Ce se întâmplă cu coada mormolocului?",
+   "se micșorează până dispare",
+   [
+    "crește tot mai lungă și mai groasă",
+    "se transformă în aripă",
+    "rămâne la fel"
+   ],
+   "Broasca adultă nu are coadă."
+  ],
+  [
+   "Unde trăiește mormolocul?",
+   "numai în apă",
+   [
+    "numai pe uscat",
+    "în copaci",
+    "în cuiburi"
+   ],
+   "Are branhii."
+  ],
+  [
+   "Omida este un vierme?",
+   "nu",
+   [
+    "da"
+   ],
+   "Omida e o etapă din viața fluturelui."
+  ],
+  [
+   "Mormolocul este un pește?",
+   "nu",
+   [
+    "da"
+   ],
+   "E o etapă din viața broaștei."
+  ],
+  [
+   "Doar păsările depun ouă?",
+   "nu",
+   [
+    "da"
+   ],
+   "Și țestoasa, peștii, broaștele, fluturii."
+  ],
+  [
+   "Care reptilă depune ouă?",
+   "țestoasa",
+   [
+    "vaca",
+    "pisica",
+    "delfinul"
+   ],
+   "Țestoasa își îngroapă ouăle.",
+   "🐢"
+  ],
+  [
+   "Unde își lasă țestoasa ouăle?",
+   "îngropate în pământ, la soare",
+   [
+    "în cuib, unde sunt clocite de ea",
+    "în apă, sub gheață",
+    "în copac"
+   ],
+   "Le încălzește soarele."
+  ],
+  [
+   "Cât trăiește musca?",
+   "câteva săptămâni",
+   [
+    "zeci de ani",
+    "sute de ani",
+    "o singură oră"
+   ],
+   "Ciclul nu durează la fel.",
+   "🪰"
+  ],
+  [
+   "Cât trăiește ursul?",
+   "zeci de ani",
+   [
+    "câteva zile",
+    "câteva săptămâni",
+    "o singură lună"
+   ],
+   "Ursul trăiește mult.",
+   "🐻"
+  ],
+  [
+   "Unde stau larvele albinei?",
+   "în căsuțele de ceară ale stupului",
+   [
+    "în cuiburile de rândunică de sub streașină",
+    "în apa lacului",
+    "sub frunzele de stejar"
+   ],
+   "Sunt hrănite de albinele lucrătoare.",
+   "🐝"
+  ],
+  [
+   "Cine hrănește larvele albinei?",
+   "albinele lucrătoare",
+   [
+    "fluturii",
+    "furnicile",
+    "omul"
+   ],
+   "Albinele lucrătoare au grijă de larve."
+  ],
+  [
+   "Unde pleacă rândunelele toamna?",
+   "spre Africa",
+   [
+    "spre Polul Nord",
+    "în pivniță",
+    "nu pleacă nicăieri"
+   ],
+   "Se întorc primăvara.",
+   "🐦"
+  ],
+  [
+   "Când se întorc rândunelele?",
+   "primăvara",
+   [
+    "iarna",
+    "toamna",
+    "niciodată"
+   ],
+   "Se întorc la cuib primăvara."
+  ],
+  [
+   "Atingem cuibul rândunelelor?",
+   "nu",
+   [
+    "da"
+   ],
+   "Le observăm de departe."
+  ],
+  [
+   "Ce facem dacă un pui cade din cuib?",
+   "chemăm un adult",
+   [
+    "îl luăm acasă singuri",
+    "îl lăsăm la pisică",
+    "îl aruncăm"
+   ],
+   "Cuiburile sunt ocrotite."
+  ],
+  [
+   "Cuiburile păsărilor sălbatice sunt...",
+   "ocrotite de lege",
+   [
+    "ale nimănui",
+    "de vânzare la piață",
+    "bune de jucat cu ele"
+   ],
+   "Nu le stricăm."
+  ],
+  [
+   "Pisica își îngrijește puii?",
+   "da",
+   [
+    "nu"
+   ],
+   "Îi alăptează și îi apără."
+  ],
+  [
+   "Broasca își îngrijește ouăle?",
+   "nu",
+   [
+    "da"
+   ],
+   "Le lasă în apă și pleacă."
+  ],
+  [
+   "Câte ouă depune broasca?",
+   "sute sau chiar mii",
+   [
+    "unul singur",
+    "doar două",
+    "exact zece"
+   ],
+   "Multe sunt mâncate."
+  ],
+  [
+   "Ce face omida toată ziua?",
+   "mănâncă și crește",
+   [
+    "zboară din floare în floare",
+    "depune ouă",
+    "doarme într-o crisalidă"
+   ],
+   "Omida e larva fluturelui."
+  ],
+  [
+   "Ce face fluturele adult?",
+   "zboară cu aripile lui",
+   [
+    "respiră prin branhii",
+    "stă doar în pupă",
+    "înoată ca un mormoloc"
+   ],
+   "Din pupă iese fluturele cu aripi."
+  ]
+ ],
+ "normal": [
+  [
+   "Ordonează etapele fluturelui: pupă, adult, ou, larvă. Ce vine după ou?",
+   "larva",
+   [
+    "pupa",
+    "adultul",
+    "oul nou"
+   ],
+   "Din ou iese larva, adică omida."
+  ],
+  [
+   "Ce vine după larvă la fluture?",
+   "pupa",
+   [
+    "oul",
+    "adultul",
+    "mormolocul"
+   ],
+   "Omida devine crisalidă."
+  ],
+  [
+   "Ce vine după pupă la fluture?",
+   "fluturele adult",
+   [
+    "omida",
+    "oul",
+    "larva"
+   ],
+   "Din crisalidă iese fluturele."
+  ],
+  [
+   "Ce lipsește: ou → larvă → ___ → adult (fluture)",
+   "pupă",
+   [
+    "mormoloc",
+    "icră",
+    "plantulă"
+   ],
+   "Metamorfoza completă are pupă."
+  ],
+  [
+   "Ce lipsește: ou → ___ → adult (lăcustă)",
+   "larvă",
+   [
+    "pupă",
+    "crisalidă",
+    "mormoloc"
+   ],
+   "Lăcusta nu are pupă."
+  ],
+  [
+   "Ce lipsește: icră → ___ → broscuță → broască",
+   "mormoloc",
+   [
+    "omidă",
+    "pupă",
+    "crisalidă"
+   ],
+   "Din icră iese mormolocul."
+  ],
+  [
+   "Ce lipsește: bebeluș → copil → ___ → bătrân",
+   "adult",
+   [
+    "pui",
+    "larvă",
+    "pupă"
+   ],
+   "Etapele omului."
+  ],
+  [
+   "Prin ce se deosebește metamorfoza completă de cea incompletă?",
+   "cea completă are pupă",
+   [
+    "cea completă nu are ou",
+    "cea incompletă are pupă",
+    "nu e nicio diferență"
+   ],
+   "Completă: ou, larvă, pupă, adult."
+  ],
+  [
+   "La metamorfoza incompletă, larva...",
+   "seamănă cu adultul, dar fără aripi",
+   [
+    "nu seamănă deloc cu adultul, e ca o omidă",
+    "stă într-o crisalidă",
+    "respiră prin branhii"
+   ],
+   "Larva lăcustei e o lăcustă mică."
+  ],
+  [
+   "La metamorfoza completă, larva...",
+   "nu seamănă cu adultul",
+   [
+    "seamănă perfect cu adultul",
+    "are aripi mari",
+    "nu mănâncă deloc"
+   ],
+   "Omida nu seamănă cu fluturele."
+  ],
+  [
+   "Ce face larva de lăcustă ca să crească?",
+   "își schimbă de câteva ori învelișul tare",
+   [
+    "se închide într-o crisalidă și doarme mult timp",
+    "își pierde coada",
+    "respiră prin branhii"
+   ],
+   "Aripile apar treptat."
+  ],
+  [
+   "Care animal e mamifer?",
+   "vaca",
+   [
+    "găina",
+    "broasca",
+    "șopârla"
+   ],
+   "Vaca își alăptează vițelul.",
+   "🐄"
+  ],
+  [
+   "Care animal e vivipar și trăiește în apă?",
+   "delfinul",
+   [
+    "peștele",
+    "broasca",
+    "mormolocul"
+   ],
+   "Delfinul e mamifer.",
+   "🐬"
+  ],
+  [
+   "Care animal e ovipar și trăiește în apă?",
+   "peștele",
+   [
+    "delfinul",
+    "balena",
+    "foca"
+   ],
+   "Peștii depun ouă.",
+   "🐟"
+  ],
+  [
+   "Care grupă depune ouă?",
+   "insectele",
+   [
+    "vacile",
+    "pisicile",
+    "delfinii"
+   ],
+   "Fluturii, albinele, muștele depun ouă."
+  ],
+  [
+   "Ce diferență e între puii de găină și cei de rândunică?",
+   "cei de găină au puf și merg repede; cei de rândunică sunt golași",
+   [
+    "cei de rândunică merg imediat după mama lor",
+    "cei de găină sunt golași și orbi",
+    "nu e nicio diferență"
+   ],
+   "Puii de rândunică stau în cuib câteva săptămâni."
+  ],
+  [
+   "Ce fac părinții rândunici pentru puii golași?",
+   "îi hrănesc în cuib câteva săptămâni",
+   [
+    "îi lasă singuri imediat, după ecloziune",
+    "îi duc la apă",
+    "îi îngroapă în pământ"
+   ],
+   "Puii nu se descurcă singuri."
+  ],
+  [
+   "De ce depune broasca mii de ouă?",
+   "multe sunt mâncate și doar câteva ajung broaște",
+   [
+    "ca să le numere",
+    "ca să le vândă",
+    "pentru că le îngrijește pe toate, una câte una, ca găina"
+   ],
+   "Broasca nu își îngrijește ouăle."
+  ],
+  [
+   "De ce pisica are puțini pui?",
+   "îi îngrijește și îi apără",
+   [
+    "nu poate avea mai mulți niciodată",
+    "puii nu au nevoie de grijă",
+    "depune ouă"
+   ],
+   "Grija părinților și numărul de pui se leagă."
+  ],
+  [
+   "Ce schimbare are loc în pupă?",
+   "corpul se reface de tot",
+   [
+    "pupa doar doarme și nu se schimbă",
+    "pupa mănâncă frunze",
+    "pupa înoată"
+   ],
+   "Pare că doarme, dar înăuntru se schimbă totul."
+  ],
+  [
+   "Care e etapa în care fluturele doar mănâncă și crește?",
+   "larva (omida)",
+   [
+    "pupa",
+    "oul",
+    "adultul"
+   ],
+   "Omida mănâncă mult."
+  ],
+  [
+   "Care etapă a fluturelui pare că doarme?",
+   "pupa",
+   [
+    "larva",
+    "oul",
+    "adultul"
+   ],
+   "Pupa se mai numește crisalidă."
+  ],
+  [
+   "O muscă mică este un pui de muscă?",
+   "nu, e o muscă adultă care nu mai crește",
+   [
+    "da, va crește cât un porumbel",
+    "da, e o larvă",
+    "da, e o pupă"
+   ],
+   "Insectele cu metamorfoză completă nu cresc după pupă."
+  ],
+  [
+   "Când cresc insectele cu metamorfoză completă?",
+   "doar cât sunt larve",
+   [
+    "toată viața",
+    "doar cât sunt adulte",
+    "doar în pupă"
+   ],
+   "Adultul nu mai crește."
+  ],
+  [
+   "Ce se întâmplă întâi cu mormolocul?",
+   "îi cresc picioarele din spate",
+   [
+    "îi cresc aripile",
+    "îi cade capul",
+    "devine pește"
+   ],
+   "Apoi cresc cele din față."
+  ],
+  [
+   "Ce urmează după ce mormolocului îi cresc toate picioarele?",
+   "devine broscuță cu coadă",
+   [
+    "devine pește",
+    "devine pupă",
+    "devine icră"
+   ],
+   "Apoi coada dispare."
+  ],
+  [
+   "De ce poate trăi broasca adultă și pe uscat?",
+   "respiră prin plămâni și prin piele",
+   [
+    "are branhii mari, ca un pește mare",
+    "are aripi",
+    "nu respiră"
+   ],
+   "Mormolocul are branhii, adultul plămâni."
+  ],
+  [
+   "Ce fel de animale sunt broaștele?",
+   "amfibieni",
+   [
+    "mamifere",
+    "păsări",
+    "insecte"
+   ],
+   "Trăiesc și în apă, și pe uscat."
+  ],
+  [
+   "Ce animale nasc pui pe care îi alăptează?",
+   "mamiferele",
+   [
+    "păsările",
+    "peștii",
+    "insectele"
+   ],
+   "Mama hrănește puii cu lapte."
+  ],
+  [
+   "Care animal nu clocește ouăle?",
+   "țestoasa",
+   [
+    "găina",
+    "rândunica",
+    "rața"
+   ],
+   "Țestoasa le îngroapă și le lasă la soare."
+  ],
+  [
+   "Ce animal își clocește ouăle?",
+   "rața",
+   [
+    "țestoasa",
+    "broasca",
+    "fluturele"
+   ],
+   "Păsările clocesc ouăle.",
+   "🦆"
+  ],
+  [
+   "Ce înseamnă „a alăpta”?",
+   "a hrăni puii cu lapte",
+   [
+    "a ține ouăle la căldură",
+    "a ascunde puii",
+    "a construi cuibul"
+   ],
+   "Mamiferele își alăptează puii."
+  ],
+  [
+   "De ce observăm cuibul rândunelelor de departe?",
+   "ca să nu le speriem",
+   [
+    "ca să le furăm ouăle",
+    "ca să nu vedem nimic",
+    "ca să le hrănim noi"
+   ],
+   "Suntem cercetători atenți."
+  ],
+  [
+   "Ce notăm în jurnalul cuibului?",
+   "ouă, ecloziune, creșterea puilor, primul zbor",
+   [
+    "ce am mâncat la micul dejun",
+    "numele vecinilor",
+    "vremea din altă țară"
+   ],
+   "Jurnalul arată o parte din ciclu."
+  ],
+  [
+   "Ce se întâmplă cu puii de rândunică peste un an?",
+   "vor fi adulți și își vor face cuib",
+   [
+    "vor rămâne pui mici pentru totdeauna, în cuib",
+    "vor deveni omizi",
+    "vor trăi în apă"
+   ],
+   "Ciclul merge mai departe."
+  ],
+  [
+   "Ce animal crește fără metamorfoză, doar se face mai mare?",
+   "cățelul",
+   [
+    "fluturele",
+    "broasca",
+    "albina"
+   ],
+   "Cățelul seamănă cu părinții de la naștere."
+  ],
+  [
+   "Ce animal are metamorfoză și nu e insectă?",
+   "broasca",
+   [
+    "fluturele",
+    "albina",
+    "musca"
+   ],
+   "Broasca trece prin metamorfoză."
+  ],
+  [
+   "Care e ordinea etapelor mari la animale?",
+   "naștere, creștere, maturitate, reproducere",
+   [
+    "creștere, naștere, reproducere, maturitate",
+    "reproducere, naștere, maturitate, creștere",
+    "maturitate, naștere, creștere, reproducere"
+   ],
+   "Urmașii duc ciclul mai departe."
+  ],
+  [
+   "Ce face animalul după maturitate?",
+   "se reproduce, apoi îmbătrânește",
+   [
+    "se întoarce în ou și o ia de la capăt",
+    "devine din nou pui",
+    "nu se mai schimbă niciodată"
+   ],
+   "Urmașii continuă ciclul."
+  ],
+  [
+   "Care animal e o insectă cu metamorfoză completă?",
+   "albina",
+   [
+    "lăcusta",
+    "broasca",
+    "rândunica"
+   ],
+   "Albina are ou, larvă, pupă, adult.",
+   "🐝"
+  ],
+  [
+   "Ce animal trece prin etapa de larvă, dar nu are pupă?",
+   "lăcusta",
+   [
+    "fluturele",
+    "musca",
+    "gărgărița"
+   ],
+   "Metamorfoza incompletă."
+  ],
+  [
+   "Care animal are o viață mai lungă?",
+   "ursul",
+   [
+    "musca",
+    "fluturele",
+    "lăcusta"
+   ],
+   "Ursul trăiește zeci de ani."
+  ],
+  [
+   "Ce este o icră?",
+   "un ou de broască sau de pește",
+   [
+    "un pui de pisică",
+    "o pupă de fluture",
+    "o larvă de albină"
+   ],
+   "Icrele stau în apă."
+  ],
+  [
+   "Care e primul pas în ciclul găinii?",
+   "oul",
+   [
+    "puiul cu puf",
+    "găina adultă",
+    "cuibul"
+   ],
+   "Din ou iese puiul."
+  ],
+  [
+   "Ce fac puii de rață după ecloziune?",
+   "merg aproape imediat după mama lor",
+   [
+    "stau golași în cuib săptămâni",
+    "zboară spre Africa",
+    "se închid în pupă"
+   ],
+   "Au puf și se descurcă repede.",
+   "🦆"
+  ],
+  [
+   "Care e etapa de creștere la vițel?",
+   "vițelul se face tot mai mare",
+   [
+    "vițelul stă într-o crisalidă",
+    "vițelul respiră prin branhii",
+    "vițelul iese din ou"
+   ],
+   "Seamănă cu vaca de la naștere."
+  ],
+  [
+   "Ce înseamnă „reproducere”?",
+   "a avea urmași",
+   [
+    "a mânca mult",
+    "a dormi iarna",
+    "a-și schimba blana"
+   ],
+   "Prin reproducere ciclul se reia."
+  ],
+  [
+   "Ce se întâmplă cu ciclul după reproducere?",
+   "urmașii îl duc mai departe",
+   [
+    "ciclul se termină pentru totdeauna",
+    "animalul redevine pui",
+    "nu se întâmplă nimic"
+   ],
+   "Ciclul se reia cu puii."
+  ],
+  [
+   "Care animal e vivipar?",
+   "oaia",
+   [
+    "rața",
+    "crapul",
+    "lăcusta"
+   ],
+   "Oaia naște miei.",
+   "🐑"
+  ],
+  [
+   "Care animal e ovipar?",
+   "șopârla",
+   [
+    "oaia",
+    "calul",
+    "iepurele"
+   ],
+   "Șopârla depune ouă.",
+   "🦎"
+  ],
+  [
+   "Ce animal iese din icrele de broască?",
+   "mormolocul",
+   [
+    "omida",
+    "pisoiul",
+    "puiul de rață"
+   ],
+   "Din icră iese mormolocul."
+  ],
+  [
+   "Ce vine după ecloziune la puiul de rândunică?",
+   "creșterea în cuib",
+   [
+    "depunerea oului",
+    "clocitul",
+    "pupa"
+   ],
+   "Puii cresc hrăniți de părinți."
+  ],
+  [
+   "Ce etapă a fluturelui are aripi?",
+   "adultul",
+   [
+    "larva",
+    "pupa",
+    "oul"
+   ],
+   "Fluturele adult zboară."
+  ],
+  [
+   "Ce animal din lecție își clocește ouăle cam trei săptămâni?",
+   "găina",
+   [
+    "rândunica",
+    "țestoasa",
+    "broasca"
+   ],
+   "Găina clocește cam trei săptămâni."
+  ],
+  [
+   "Care e etapa în care puiul de pisică devine pisică adultă?",
+   "creșterea",
+   [
+    "ecloziunea",
+    "pupa",
+    "metamorfoza"
+   ],
+   "Pisoiul doar crește."
+  ]
+ ],
+ "greu": [
+  [
+   "Un copil spune că omida e un vierme. Ce îi răspunzi?",
+   "omida e larva fluturelui, o etapă din viața lui",
+   [
+    "ai dreptate, e un vierme de pământ, ca râma",
+    "omida e un pui de șarpe",
+    "omida e o plantă"
+   ],
+   "Omida devine fluture."
+  ],
+  [
+   "Un copil spune că o muscă mică este „puiul” unei muște mari. Ce îi răspunzi?",
+   "e tot o muscă adultă; insectele adulte nu mai cresc",
+   [
+    "da, va crește cât o muscă mare, peste o săptămână",
+    "da, puii muștelor zboară",
+    "e o larvă cu aripi"
+   ],
+   "Insectele cresc doar cât sunt larve."
+  ],
+  [
+   "Un copil spune că mormolocul e un pește. Ce îi răspunzi?",
+   "e puiul broaștei, care va deveni broască",
+   [
+    "ai dreptate, e un pește mic de râu, ca puiul de crap",
+    "e o omidă de apă",
+    "e o pupă de albină"
+   ],
+   "Mormolocul e o etapă a broaștei."
+  ],
+  [
+   "De ce mormolocul respiră prin branhii, dar broasca prin plămâni?",
+   "mormolocul trăiește în apă, broasca și pe uscat",
+   [
+    "pentru că broasca e mai mică decât mormolocul",
+    "pentru că mormolocul zboară",
+    "pentru că broasca nu respiră"
+   ],
+   "Metamorfoza schimbă și respirația."
+  ],
+  [
+   "Care pereche animal–tip de metamorfoză e corectă?",
+   "lăcusta – incompletă",
+   [
+    "fluturele – incompletă",
+    "albina – incompletă",
+    "lăcusta – completă"
+   ],
+   "Lăcusta nu are pupă."
+  ],
+  [
+   "Care pereche animal–tip de metamorfoză e corectă?",
+   "gărgărița – completă",
+   [
+    "gărgărița – incompletă",
+    "lăcusta – completă",
+    "musca – incompletă"
+   ],
+   "Gărgărița are pupă."
+  ],
+  [
+   "Care afirmație e adevărată?",
+   "Țestoasa depune ouă, dar nu le clocește.",
+   [
+    "Țestoasa naște pui vii, ca pisica.",
+    "Țestoasa clocește ouăle, ca găina, în cuib.",
+    "Țestoasa nu are pui."
+   ],
+   "Le îngroapă și le încălzește soarele."
+  ],
+  [
+   "Care afirmație e falsă?",
+   "Doar păsările depun ouă.",
+   [
+    "Peștii depun ouă.",
+    "Fluturii depun ouă.",
+    "Șarpele de casă depune ouă."
+   ],
+   "Multe alte animale depun ouă."
+  ],
+  [
+   "Care animal NU este vivipar?",
+   "șarpele de casă",
+   [
+    "pisica",
+    "vaca",
+    "delfinul"
+   ],
+   "Șarpele de casă depune ouă."
+  ],
+  [
+   "Care animal NU este ovipar?",
+   "vaca",
+   [
+    "găina",
+    "broasca",
+    "fluturele"
+   ],
+   "Vaca naște viței."
+  ],
+  [
+   "Care animal NU are metamorfoză?",
+   "pisica",
+   [
+    "fluturele",
+    "broasca",
+    "lăcusta"
+   ],
+   "Pisoiul seamănă cu pisica."
+  ],
+  [
+   "De ce puii de rândunică stau mult în cuib, iar cei de găină pleacă repede?",
+   "puii de rândunică ies golași și orbi, cei de găină cu puf",
+   [
+    "puii de găină nu au nevoie de hrană deloc",
+    "rândunica e mai mare decât găina",
+    "puii de găină zboară imediat după ecloziune, ca vrabia"
+   ],
+   "Unii pui se descurcă repede, alții nu."
+  ],
+  [
+   "Ce legătură e între grija părinților și numărul de pui?",
+   "cine își îngrijește puii are mai puțini; cine nu, are foarte mulți",
+   [
+    "cine își îngrijește puii are mii de pui, ca să-i poată hrăni pe toți",
+    "nu e nicio legătură",
+    "cine nu îngrijește are un singur pui"
+   ],
+   "Broasca: mii de ouă; pisica: câțiva pui."
+  ],
+  [
+   "Ordonează etapele broaștei.",
+   "icră, mormoloc, broscuță cu coadă, broască",
+   [
+    "mormoloc, icră, broască, broscuță cu coadă",
+    "broască, icră, broscuță, mormoloc",
+    "icră, broscuță, mormoloc, broască"
+   ],
+   "Metamorfoza broaștei."
+  ],
+  [
+   "Ordonează etapele albinei.",
+   "ou, larvă, pupă, albină adultă",
+   [
+    "larvă, ou, albină adultă, pupă",
+    "ou, pupă, larvă, albină",
+    "pupă, ou, larvă, albină"
+   ],
+   "Metamorfoză completă."
+  ],
+  [
+   "Ce etapă din viața fluturelui lipsește: ou → omidă → fluture?",
+   "pupa (crisalida)",
+   [
+    "mormolocul",
+    "larva",
+    "icra"
+   ],
+   "Fluturele are metamorfoză completă."
+  ],
+  [
+   "Ce greșeală e în: „Lăcusta are ou, larvă, pupă și adult.”?",
+   "lăcusta nu are pupă",
+   [
+    "lăcusta nu are ou",
+    "lăcusta nu are larvă",
+    "nu e nicio greșeală"
+   ],
+   "Metamorfoză incompletă: ou, larvă, adult."
+  ],
+  [
+   "Ce greșeală e în: „Fluturele are trei etape: ou, larvă, adult.”?",
+   "lipsește pupa",
+   [
+    "lipsește mormolocul",
+    "are prea multe etape",
+    "nu e nicio greșeală"
+   ],
+   "Fluturele are patru etape."
+  ],
+  [
+   "Ce greșeală e în: „Broasca adultă respiră prin branhii.”?",
+   "broasca adultă respiră prin plămâni și piele",
+   [
+    "broasca adultă nu respiră deloc, doar doarme",
+    "broasca respiră prin coadă",
+    "nu e nicio greșeală"
+   ],
+   "Branhiile sunt ale mormolocului."
+  ],
+  [
+   "Ce greșeală e în: „Delfinul depune ouă, ca peștii.”?",
+   "delfinul e mamifer și naște pui vii",
+   [
+    "delfinul nu are pui",
+    "delfinul clocește ouăle pe o insulă",
+    "nu e nicio greșeală"
+   ],
+   "Delfinul își alăptează puii."
+  ],
+  [
+   "Ce s-ar întâmpla dacă cineva ia ouăle din cuibul rândunicii?",
+   "ciclul de viață al acelor pui nu ar mai continua",
+   [
+    "rândunica ar face imediat alte ouă de ciocolată",
+    "puii ar ieși oricum",
+    "nu s-ar întâmpla nimic"
+   ],
+   "De aceea cuiburile sunt ocrotite."
+  ],
+  [
+   "Ce animal își petrece o parte din viață în apă și una pe uscat?",
+   "broasca",
+   [
+    "fluturele",
+    "pisica",
+    "vaca"
+   ],
+   "Amfibienii trăiesc în ambele locuri."
+  ],
+  [
+   "De ce larva de albină nu seamănă cu albina adultă?",
+   "albina are metamorfoză completă",
+   [
+    "larva e din altă specie, nu e albină",
+    "larva a mâncat prea mult",
+    "larva e un vierme"
+   ],
+   "Larva devine pupă, apoi albină."
+  ],
+  [
+   "De ce larva lăcustei seamănă cu lăcusta adultă?",
+   "lăcusta are metamorfoză incompletă",
+   [
+    "larva e deja adultă, doar mai mică",
+    "lăcusta are pupă",
+    "larva e un greier"
+   ],
+   "Larva e o lăcustă mică fără aripi."
+  ],
+  [
+   "Ce au în comun omul, pisica și fluturele?",
+   "toate trec prin naștere, creștere, maturitate, reproducere",
+   [
+    "toate au pupă",
+    "toate depun ouă",
+    "toate au metamorfoză completă"
+   ],
+   "Etapele mari sunt aceleași."
+  ],
+  [
+   "Ce înseamnă că ciclul de viață nu durează la fel?",
+   "unele animale trăiesc săptămâni, altele zeci de ani",
+   [
+    "toate animalele trăiesc exact un an, nici mai mult, nici mai puțin",
+    "doar insectele au ciclu",
+    "omul nu are ciclu"
+   ],
+   "Musca și ursul au cicluri diferite."
+  ],
+  [
+   "De ce un fluture mare nu a fost cândva un fluture mic?",
+   "fluturele iese din pupă deja adult și nu mai crește",
+   [
+    "fluturii cresc toată viața, dar foarte încet, an de an",
+    "fluturii se nasc mari din ou",
+    "fluturii mici sunt alt animal"
+   ],
+   "Creșterea are loc în etapa de larvă."
+  ],
+  [
+   "Ce face pisica pentru pisoi, dar broasca nu face pentru mormoloci?",
+   "îi hrănește și îi apără",
+   [
+    "le face cuib sus, în copac",
+    "îi clocește",
+    "îi lasă singuri"
+   ],
+   "Broasca pleacă după ce depune ouăle."
+  ],
+  [
+   "Care e rolul etapei de pupă la fluture?",
+   "corpul larvei se reface în corp de fluture",
+   [
+    "pupa mănâncă frunze",
+    "pupa zboară din floare în floare",
+    "pupa depune ouă"
+   ],
+   "În pupă au loc schimbări mari."
+  ],
+  [
+   "Ce animal din lecție are ouă care stau în apă și din care ies pui cu coadă?",
+   "broasca",
+   [
+    "găina",
+    "fluturele",
+    "țestoasa"
+   ],
+   "Mormolocii au coadă."
+  ],
+  [
+   "Care pui are nevoie de cea mai multă grijă imediat după ecloziune?",
+   "puiul de rândunică",
+   [
+    "puiul de rață",
+    "puiul de găină",
+    "mormolocul"
+   ],
+   "Iese golaș și orb."
+  ],
+  [
+   "Care e etapa în care animalul poate avea pui?",
+   "maturitatea",
+   [
+    "nașterea",
+    "creșterea",
+    "ecloziunea"
+   ],
+   "Animalul adult se reproduce."
+  ],
+  [
+   "De ce spunem că urmașii „duc ciclul mai departe”?",
+   "ei cresc, ajung adulți și au la rândul lor pui",
+   [
+    "ei se întorc în ou și rămân acolo până la iarnă",
+    "ei rămân pui mereu",
+    "ei nu au pui"
+   ],
+   "Ciclul se reia."
+  ],
+  [
+   "Ce animal crește în stup, hrănit de alții, ca larvă?",
+   "albina",
+   [
+    "lăcusta",
+    "fluturele",
+    "broasca"
+   ],
+   "Larvele stau în căsuțe de ceară."
+  ],
+  [
+   "Câte zile, cam, trec între depunerea ouălor și ecloziune la rândunică?",
+   "cam 14 zile",
+   [
+    "cam 2 zile",
+    "cam 60 de zile",
+    "cam un an"
+   ],
+   "Rândunica clocește cam două săptămâni."
+  ],
+  [
+   "Ce animal cu metamorfoză își schimbă învelișul tare de câteva ori?",
+   "lăcusta",
+   [
+    "fluturele în pupă",
+    "broasca",
+    "rândunica"
+   ],
+   "Aripile apar treptat."
+  ],
+  [
+   "Ce se întâmplă cu rândunelele toamna și de ce?",
+   "pleacă spre Africa, unde e cald și găsesc hrană",
+   [
+    "se ascund în cuib toată iarna, sub streașina școlii",
+    "devin pupe",
+    "se transformă în omizi"
+   ],
+   "Se întorc primăvara."
+  ],
+  [
+   "Ce regulă a cercetătorului e corectă?",
+   "privim cuibul de departe și nu atingem nimic",
+   [
+    "luăm un ou acasă, ca să-l clocim noi la căldură",
+    "scuturăm cuibul ca să vedem puii",
+    "mutăm cuibul într-un loc mai bun"
+   ],
+   "Cuiburile sunt ocrotite de lege."
+  ],
+  [
+   "Ce înseamnă că un animal e ovipar și își clocește ouăle?",
+   "depune ouă și le ține la căldură până ies puii",
+   [
+    "naște pui vii și îi alăptează",
+    "depune ouă și pleacă imediat, fără să se întoarcă la ele",
+    "nu are pui"
+   ],
+   "Ca găina și rândunica."
+  ],
+  [
+   "Ce etapă vine în ciclul găinii după ecloziune?",
+   "creșterea puiului",
+   [
+    "depunerea primului ou",
+    "clocitul ouălor",
+    "pupa"
+   ],
+   "Puiul crește și devine găină."
+  ],
+  [
+   "Ce etapă a broaștei seamănă cel mai mult cu un pește?",
+   "mormolocul",
+   [
+    "icra",
+    "broscuța fără coadă",
+    "broasca adultă"
+   ],
+   "Are coadă și branhii."
+  ],
+  [
+   "De ce nu are rost să aștepți ca o gărgăriță adultă să crească mai mare?",
+   "insectele adulte cu metamorfoză completă nu mai cresc",
+   [
+    "gărgărițele cresc doar iarna",
+    "gărgărița e o larvă",
+    "gărgărițele cresc cât un măr dacă le hrănești cu frunze"
+   ],
+   "Creșterea e la larvă."
+  ],
+  [
+   "Care animal are etapele: ou, larvă, adult, iar larva nu are aripi?",
+   "lăcusta",
+   [
+    "fluturele",
+    "albina",
+    "gărgărița"
+   ],
+   "Metamorfoză incompletă."
+  ],
+  [
+   "Ce are în comun ciclul de viață al plantelor cu cel al animalelor?",
+   "amândouă se reiau prin urmași",
+   [
+    "amândouă au pupă și larvă, ca fluturele",
+    "amândouă încep cu o sămânță",
+    "amândouă au polenizare"
+   ],
+   "Ciclul e un cerc."
+  ],
+  [
+   "Care animal ovipar NU trăiește în apă și nu e pasăre?",
+   "șarpele de casă",
+   [
+    "peștele",
+    "broasca",
+    "rața"
+   ],
+   "Șarpele e reptilă."
+  ],
+  [
+   "Ce fac mamiferele, dar păsările nu fac?",
+   "își alăptează puii",
+   [
+    "își clocesc ouăle",
+    "construiesc cuiburi",
+    "au urmași"
+   ],
+   "Mamiferele hrănesc puii cu lapte."
+  ],
+  [
+   "De ce omul are un ciclu de viață, deși nu are metamorfoză?",
+   "trece și el prin naștere, creștere, maturitate și are copii",
+   [
+    "omul nu are ciclu de viață",
+    "omul are pupă",
+    "omul depune ouă"
+   ],
+   "Toate viețuitoarele au un ciclu."
+  ],
+  [
+   "Ce animal vivipar trăiește în mare?",
+   "delfinul",
+   [
+    "crapul",
+    "știuca",
+    "scrumbia"
+   ],
+   "Delfinul e mamifer."
+  ],
+  [
+   "Care animal are etapa de larvă care stă în apă?",
+   "broasca",
+   [
+    "găina",
+    "pisica",
+    "rândunica"
+   ],
+   "Mormolocul trăiește în apă."
+  ],
+  [
+   "Care etapă lipsește la lăcustă, față de fluture?",
+   "pupa",
+   [
+    "oul",
+    "larva",
+    "adultul"
+   ],
+   "Lăcusta nu are pupă."
+  ],
+  [
+   "Care pereche animal–mod de naștere e corectă?",
+   "vaca – pui vii",
+   [
+    "găina – pui vii",
+    "delfinul – ouă",
+    "vaca – ouă"
+   ],
+   "Vaca e vivipară."
+  ],
+  [
+   "Ce face mama vacă după ce naște vițelul?",
+   "îl alăptează",
+   [
+    "îl clocește",
+    "îl lasă în apă",
+    "îl îngroapă"
+   ],
+   "Vaca e mamifer."
+  ],
+  [
+   "Câte etape mari are ciclul de viață al oricărui animal?",
+   "patru",
+   [
+    "două",
+    "trei",
+    "șase"
+   ],
+   "Naștere, creștere, maturitate, reproducere."
+  ],
+  [
+   "Ce ar spune Labo despre un pui de găină care iese din ou?",
+   "e etapa de ecloziune, apoi urmează creșterea",
+   [
+    "e etapa de pupă, ca la fluture, iar apoi zboară",
+    "e un mormoloc",
+    "e o metamorfoză completă"
+   ],
+   "Puiul crește și devine găină."
+  ],
+  [
+   "Ce animal are pui care merg după mama lor la scurt timp după ecloziune?",
+   "rața",
+   [
+    "rândunica",
+    "vrabia",
+    "porumbelul"
+   ],
+   "Puii de rață au puf."
+  ]
+ ]
+}

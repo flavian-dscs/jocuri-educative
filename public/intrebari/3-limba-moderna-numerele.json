@@ -1,0 +1,1530 @@
+{
+ "id": "3-limba-moderna-numerele",
+ "titlu": "Numerele: le auzim, le recunoaștem, le spunem",
+ "clasa": 3,
+ "materie": "limba-moderna",
+ "usor": [
+  [
+   "Cum se spune 11 în engleză?",
+   "eleven",
+   [
+    "twelve",
+    "seventeen",
+    "one-one"
+   ],
+   "Unsprezece = eleven."
+  ],
+  [
+   "Cum se spune 12 în engleză?",
+   "twelve",
+   [
+    "twenty",
+    "eleven",
+    "twenty-two"
+   ],
+   "Doisprezece = twelve."
+  ],
+  [
+   "Cum se spune 13 în engleză?",
+   "thirteen",
+   [
+    "thirty",
+    "three",
+    "thirty-three"
+   ],
+   "Treisprezece = thirteen, cu finalul lung."
+  ],
+  [
+   "Cum se spune 14 în engleză?",
+   "fourteen",
+   [
+    "forty",
+    "four",
+    "forty-four"
+   ],
+   "Paisprezece = fourteen."
+  ],
+  [
+   "Cum se spune 15 în engleză?",
+   "fifteen",
+   [
+    "fifty",
+    "five",
+    "fifty-five"
+   ],
+   "Cincisprezece = fifteen."
+  ],
+  [
+   "Cum se spune 16 în engleză?",
+   "sixteen",
+   [
+    "sixty",
+    "six",
+    "sixty-six"
+   ],
+   "Șaisprezece = sixteen."
+  ],
+  [
+   "Cum se spune 17 în engleză?",
+   "seventeen",
+   [
+    "seventy",
+    "seven",
+    "seventy-seven"
+   ],
+   "Șaptesprezece = seventeen."
+  ],
+  [
+   "Cum se spune 18 în engleză?",
+   "eighteen",
+   [
+    "eighty",
+    "eight",
+    "eighty-eight"
+   ],
+   "Optsprezece = eighteen."
+  ],
+  [
+   "Cum se spune 19 în engleză?",
+   "nineteen",
+   [
+    "ninety",
+    "nine",
+    "ninety-nine"
+   ],
+   "Nouăsprezece = nineteen."
+  ],
+  [
+   "Cum se spune 20 în engleză?",
+   "twenty",
+   [
+    "twelve",
+    "two",
+    "twenty-two"
+   ],
+   "Douăzeci = twenty."
+  ],
+  [
+   "Cum se spune 30 în engleză?",
+   "thirty",
+   [
+    "thirteen",
+    "three",
+    "thirty-three"
+   ],
+   "Treizeci = thirty, cu finalul scurt."
+  ],
+  [
+   "Cum se spune 40 în engleză?",
+   "forty",
+   [
+    "fourteen",
+    "four",
+    "forty-four"
+   ],
+   "Patruzeci = forty."
+  ],
+  [
+   "Cum se spune 50 în engleză?",
+   "fifty",
+   [
+    "fifteen",
+    "five",
+    "fifty-five"
+   ],
+   "Cincizeci = fifty."
+  ],
+  [
+   "Cum se spune 60 în engleză?",
+   "sixty",
+   [
+    "sixteen",
+    "six",
+    "sixty-six"
+   ],
+   "Șaizeci = sixty."
+  ],
+  [
+   "Cum se spune 70 în engleză?",
+   "seventy",
+   [
+    "seventeen",
+    "seven",
+    "seventy-seven"
+   ],
+   "Șaptezeci = seventy."
+  ],
+  [
+   "Cum se spune 80 în engleză?",
+   "eighty",
+   [
+    "eighteen",
+    "eight",
+    "eighty-eight"
+   ],
+   "Optzeci = eighty."
+  ],
+  [
+   "Cum se spune 90 în engleză?",
+   "ninety",
+   [
+    "nineteen",
+    "nine",
+    "ninety-nine"
+   ],
+   "Nouăzeci = ninety."
+  ],
+  [
+   "Cum se spune 100 în engleză?",
+   "one hundred",
+   [
+    "ten",
+    "one thousand",
+    "ten-ten"
+   ],
+   "O sută = one hundred."
+  ],
+  [
+   "Ce număr este eleven?",
+   "11",
+   [
+    "12",
+    "7",
+    "111"
+   ],
+   "Eleven = 11."
+  ],
+  [
+   "Ce număr este twelve?",
+   "12",
+   [
+    "20",
+    "11",
+    "2"
+   ],
+   "Twelve = 12."
+  ],
+  [
+   "Ce număr este fifteen?",
+   "15",
+   [
+    "50",
+    "5",
+    "105"
+   ],
+   "Fifteen = 15."
+  ],
+  [
+   "Ce număr este fifty?",
+   "50",
+   [
+    "15",
+    "5",
+    "500"
+   ],
+   "Fifty = 50."
+  ],
+  [
+   "Ce număr este eighteen?",
+   "18",
+   [
+    "80",
+    "8",
+    "108"
+   ],
+   "Eighteen = 18."
+  ],
+  [
+   "Ce număr este eighty?",
+   "80",
+   [
+    "18",
+    "8",
+    "800"
+   ],
+   "Eighty = 80."
+  ],
+  [
+   "Ce număr este twenty?",
+   "20",
+   [
+    "12",
+    "2",
+    "200"
+   ],
+   "Twenty = 20."
+  ],
+  [
+   "Ce număr este ninety?",
+   "90",
+   [
+    "19",
+    "9",
+    "900"
+   ],
+   "Ninety = 90."
+  ],
+  [
+   "Ce număr este sixteen?",
+   "16",
+   [
+    "60",
+    "6",
+    "106"
+   ],
+   "Sixteen = 16."
+  ],
+  [
+   "Ce număr este forty?",
+   "40",
+   [
+    "14",
+    "4",
+    "400"
+   ],
+   "Forty = 40."
+  ],
+  [
+   "Ce număr este one hundred?",
+   "100",
+   [
+    "10",
+    "1000",
+    "11"
+   ],
+   "One hundred = 100."
+  ],
+  [
+   "Ce număr vine după ten?",
+   "eleven",
+   [
+    "twelve",
+    "one hundred",
+    "twenty-one"
+   ],
+   "10, 11: ten, eleven."
+  ],
+  [
+   "Ce număr vine după twelve?",
+   "thirteen",
+   [
+    "thirty",
+    "eleven",
+    "twenty-three"
+   ],
+   "12, 13: twelve, thirteen."
+  ],
+  [
+   "Ce număr vine după nineteen?",
+   "twenty",
+   [
+    "ninety",
+    "eighteen",
+    "twenty-nine"
+   ],
+   "19, 20: nineteen, twenty."
+  ],
+  [
+   "Ce număr vine înainte de twelve?",
+   "eleven",
+   [
+    "thirteen",
+    "twenty",
+    "one hundred"
+   ],
+   "11 vine înainte de 12."
+  ],
+  [
+   "Cum se spune „o sută” în engleză?",
+   "one hundred",
+   [
+    "one thousand",
+    "ten tens",
+    "a hundredth"
+   ],
+   "O sută = one hundred."
+  ],
+  [
+   "Ce înseamnă How many?",
+   "Câte?",
+   [
+    "Câți ani ai?",
+    "Cât este ceasul?",
+    "Cum te cheamă?"
+   ],
+   "How many apples? = Câte mere?"
+  ],
+  [
+   "Ce înseamnă How old are you?",
+   "Câți ani ai?",
+   [
+    "Câte mere ai?",
+    "Cum te cheamă?",
+    "Unde locuiești?"
+   ],
+   "Întrebăm vârsta."
+  ],
+  [
+   "Ai 9 ani. Ce răspunzi la How old are you?",
+   "I’m nine.",
+   [
+    "I’m ninety.",
+    "I’m nineteen.",
+    "I’m nine apples."
+   ],
+   "Nouă = nine."
+  ],
+  [
+   "Ai 10 ani. Ce răspunzi la How old are you?",
+   "I’m ten.",
+   [
+    "I’m twenty.",
+    "I’m two.",
+    "I’m one hundred."
+   ],
+   "Zece = ten."
+  ],
+  [
+   "Ai 8 ani. Ce răspunzi la How old are you?",
+   "I’m eight.",
+   [
+    "I’m eighty.",
+    "I’m eighteen.",
+    "I’m eight old."
+   ],
+   "Opt = eight."
+  ],
+  [
+   "🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎 How many apples?",
+   "twelve",
+   [
+    "twenty",
+    "eleven",
+    "twenty-two"
+   ],
+   "Sunt 12 mere: twelve."
+  ],
+  [
+   "Numără: 🎈🎈🎈🎈🎈🎈🎈🎈🎈🎈🎈 How many balloons?",
+   "eleven",
+   [
+    "seven",
+    "twelve",
+    "one-one"
+   ],
+   "Sunt 11 baloane: eleven."
+  ],
+  [
+   "Cum întrebi „Câte mere?” în engleză?",
+   "How many apples?",
+   [
+    "How old apples?",
+    "What time is it?",
+    "How are you, apples?"
+   ],
+   "How many = câte."
+  ],
+  [
+   "Cum întrebi pe cineva „Câți ani ai?”?",
+   "How old are you?",
+   [
+    "How many are you?",
+    "What is your age-name?",
+    "How are you?"
+   ],
+   "How old are you? = Câți ani ai?"
+  ],
+  [
+   "Cum se scrie 21 în engleză?",
+   "twenty-one",
+   [
+    "twelve-one",
+    "one-twenty",
+    "twenty"
+   ],
+   "21 = twenty-one."
+  ],
+  [
+   "Cum se scrie 35 în engleză?",
+   "thirty-five",
+   [
+    "fifty-three",
+    "thirteen-five",
+    "twenty-five"
+   ],
+   "35 = thirty-five."
+  ],
+  [
+   "Ce număr este forty-two?",
+   "42",
+   [
+    "24",
+    "14",
+    "402"
+   ],
+   "Forty-two = 42."
+  ],
+  [
+   "Ce număr este sixty-six?",
+   "66",
+   [
+    "16",
+    "606",
+    "6"
+   ],
+   "Sixty-six = 66."
+  ],
+  [
+   "Cine este profesorul din lecție?",
+   "Feni",
+   [
+    "Iepu",
+    "Cifo",
+    "Labo"
+   ],
+   "Feni ne învață engleza."
+  ],
+  [
+   "Thirteen și thirty sunt același număr.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Thirteen = 13, thirty = 30."
+  ],
+  [
+   "Numerele de la 13 la 19 se termină toate în -teen.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Thirteen, fourteen, ..., nineteen."
+  ],
+  [
+   "Zecile (20, 30, 40...) se termină toate în -ty.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Twenty, thirty, forty..."
+  ],
+  [
+   "Care număr are finalul scurt?",
+   "thirty",
+   [
+    "thirteen",
+    "fourteen",
+    "nineteen"
+   ],
+   "Zecile, ca thirty, au finalul scurt."
+  ]
+ ],
+ "normal": [
+  [
+   "Cum se spune 23 în engleză?",
+   "twenty-three",
+   [
+    "thirty-two",
+    "twelve-three",
+    "thirteen"
+   ],
+   "23 = twenty-three."
+  ],
+  [
+   "Cum se spune 47 în engleză?",
+   "forty-seven",
+   [
+    "seventy-four",
+    "fourteen-seven",
+    "forty"
+   ],
+   "47 = forty-seven."
+  ],
+  [
+   "Cum se spune 58 în engleză?",
+   "fifty-eight",
+   [
+    "eighty-five",
+    "fifteen-eight",
+    "fifty"
+   ],
+   "58 = fifty-eight."
+  ],
+  [
+   "Cum se spune 64 în engleză?",
+   "sixty-four",
+   [
+    "forty-six",
+    "sixteen-four",
+    "sixty"
+   ],
+   "64 = sixty-four."
+  ],
+  [
+   "Cum se spune 71 în engleză?",
+   "seventy-one",
+   [
+    "seventeen-one",
+    "one-seventy",
+    "seventeen"
+   ],
+   "71 = seventy-one."
+  ],
+  [
+   "Cum se spune 89 în engleză?",
+   "eighty-nine",
+   [
+    "ninety-eight",
+    "eighteen-nine",
+    "eighty"
+   ],
+   "89 = eighty-nine."
+  ],
+  [
+   "Cum se spune 92 în engleză?",
+   "ninety-two",
+   [
+    "twenty-nine",
+    "nineteen-two",
+    "ninety"
+   ],
+   "92 = ninety-two."
+  ],
+  [
+   "Cum se spune 36 în engleză?",
+   "thirty-six",
+   [
+    "sixty-three",
+    "thirteen-six",
+    "sixteen"
+   ],
+   "36 = thirty-six."
+  ],
+  [
+   "Ce număr este twenty-eight?",
+   "28",
+   [
+    "82",
+    "18",
+    "208"
+   ],
+   "Twenty-eight = 28."
+  ],
+  [
+   "Ce număr este fifty-one?",
+   "51",
+   [
+    "15",
+    "501",
+    "41"
+   ],
+   "Fifty-one = 51."
+  ],
+  [
+   "Ce număr este seventy-three?",
+   "73",
+   [
+    "37",
+    "17",
+    "703"
+   ],
+   "Seventy-three = 73."
+  ],
+  [
+   "Ce număr este ninety-five?",
+   "95",
+   [
+    "59",
+    "19",
+    "905"
+   ],
+   "Ninety-five = 95."
+  ],
+  [
+   "Ce număr este thirty-four?",
+   "34",
+   [
+    "43",
+    "14",
+    "304"
+   ],
+   "Thirty-four = 34."
+  ],
+  [
+   "Ce număr este eighty-two?",
+   "82",
+   [
+    "28",
+    "18",
+    "802"
+   ],
+   "Eighty-two = 82."
+  ],
+  [
+   "Ce număr este sixty-nine?",
+   "69",
+   [
+    "96",
+    "19",
+    "609"
+   ],
+   "Sixty-nine = 69."
+  ],
+  [
+   "Auzi: forty. Ce număr este?",
+   "40",
+   [
+    "14",
+    "4",
+    "44"
+   ],
+   "Forty are finalul scurt: 40."
+  ],
+  [
+   "Auzi: fourteen, cu finalul lung. Ce număr este?",
+   "14",
+   [
+    "40",
+    "4",
+    "44"
+   ],
+   "Finalul lung -teen: 14."
+  ],
+  [
+   "Auzi: sixty, cu finalul scurt. Ce număr este?",
+   "60",
+   [
+    "16",
+    "6",
+    "66"
+   ],
+   "Finalul scurt -ty: 60."
+  ],
+  [
+   "Auzi: nineteen, cu finalul lung. Ce număr este?",
+   "19",
+   [
+    "90",
+    "9",
+    "99"
+   ],
+   "-teen = 13–19."
+  ],
+  [
+   "Completează șirul: ten, twenty, thirty, ___",
+   "forty",
+   [
+    "fourteen",
+    "thirty-one",
+    "fifty"
+   ],
+   "Din zece în zece: forty."
+  ],
+  [
+   "Completează șirul: fifty, sixty, seventy, ___",
+   "eighty",
+   [
+    "eighteen",
+    "seventy-one",
+    "ninety"
+   ],
+   "După 70 vine 80."
+  ],
+  [
+   "Completează șirul: seventy, eighty, ninety, ___",
+   "one hundred",
+   [
+    "ninety-one",
+    "nineteen",
+    "one thousand"
+   ],
+   "După 90 vine 100."
+  ],
+  [
+   "Completează șirul: eleven, twelve, thirteen, ___",
+   "fourteen",
+   [
+    "forty",
+    "thirty",
+    "fifteen"
+   ],
+   "11, 12, 13, 14."
+  ],
+  [
+   "Completează șirul: sixteen, seventeen, ___, nineteen",
+   "eighteen",
+   [
+    "eighty",
+    "eight",
+    "eighty-one"
+   ],
+   "16, 17, 18, 19."
+  ],
+  [
+   "Completează șirul: twenty, twenty-one, twenty-two, ___",
+   "twenty-three",
+   [
+    "thirty-two",
+    "twelve-three",
+    "thirteen"
+   ],
+   "20, 21, 22, 23."
+  ],
+  [
+   "Ce număr lipsește: thirty-eight, thirty-nine, ___",
+   "forty",
+   [
+    "thirty-ten",
+    "fourteen",
+    "forty-one"
+   ],
+   "După 39 vine 40."
+  ],
+  [
+   "Ce număr vine după forty-nine?",
+   "fifty",
+   [
+    "forty-ten",
+    "fifteen",
+    "fifty-nine"
+   ],
+   "49, 50."
+  ],
+  [
+   "Ce număr vine înainte de seventy?",
+   "sixty-nine",
+   [
+    "seventy-one",
+    "sixteen",
+    "seventeen-nine"
+   ],
+   "69, 70."
+  ],
+  [
+   "Care număr e cel mai mare?",
+   "ninety",
+   [
+    "nineteen",
+    "nine",
+    "eighty-nine"
+   ],
+   "90 e cel mai mare."
+  ],
+  [
+   "Care număr e cel mai mic?",
+   "thirteen",
+   [
+    "thirty",
+    "thirty-one",
+    "twenty"
+   ],
+   "13 e cel mai mic."
+  ],
+  [
+   "🐱🐱🐱🐱🐱🐱🐱🐱🐱🐱🐱🐱🐱🐱🐱 How many cats?",
+   "fifteen",
+   [
+    "fifty",
+    "five",
+    "fifty-five"
+   ],
+   "Sunt 15 pisici."
+  ],
+  [
+   "⭐ Sunt 20 de stele. How many stars?",
+   "twenty",
+   [
+    "twelve",
+    "two",
+    "twenty-two"
+   ],
+   "20 = twenty."
+  ],
+  [
+   "Răspunde: How many fingers have you got? (pe ambele mâini)",
+   "ten",
+   [
+    "twenty",
+    "five",
+    "one hundred"
+   ],
+   "Avem 10 degete la mâini."
+  ],
+  [
+   "Răspunde: How many days are in a week?",
+   "seven",
+   [
+    "seventeen",
+    "seventy",
+    "eleven"
+   ],
+   "O săptămână are 7 zile."
+  ],
+  [
+   "Răspunde: How many months are in a year?",
+   "twelve",
+   [
+    "twenty",
+    "eleven",
+    "twenty-one"
+   ],
+   "Un an are 12 luni."
+  ],
+  [
+   "Fratele lui Tom are 12 ani. Ce spune Tom?",
+   "My brother is twelve.",
+   [
+    "My brother is twenty.",
+    "My brother is two.",
+    "I’m twelve brothers."
+   ],
+   "Twelve = 12."
+  ],
+  [
+   "Bunica are 70 de ani. Ce spune ea?",
+   "I’m seventy.",
+   [
+    "I’m seventeen.",
+    "I’m seven.",
+    "I’m seventy-seven."
+   ],
+   "Seventy = 70."
+  ],
+  [
+   "Ana are 9 ani, iar sora ei 11. Ce spune Ana?",
+   "I’m nine. My sister is eleven.",
+   [
+    "I’m eleven. My sister is nine.",
+    "I’m ninety. My sister is eleven.",
+    "I’m nine. My sister is seven."
+   ],
+   "Nine = 9, eleven = 11."
+  ],
+  [
+   "Ce înseamnă: I’m ten?",
+   "Am zece ani.",
+   [
+    "Sunt zece copii.",
+    "Am zece mere.",
+    "E ora zece."
+   ],
+   "I’m ten = am zece ani."
+  ],
+  [
+   "Ce înseamnă: Fifteen apples?",
+   "Cincisprezece mere.",
+   [
+    "Cincizeci de mere.",
+    "Cinci mere.",
+    "Mere de cincisprezece ani."
+   ],
+   "Fifteen = 15."
+  ],
+  [
+   "Ce înseamnă: How many pencils?",
+   "Câte creioane?",
+   [
+    "Cât costă creioanele?",
+    "Câți ani au creioanele?",
+    "Ce creioane?"
+   ],
+   "How many = câte."
+  ],
+  [
+   "Care întrebare e corectă pentru vârstă?",
+   "How old are you?",
+   [
+    "How many are you?",
+    "How old you are?",
+    "How many years you?"
+   ],
+   "Pentru vârstă: How old are you?"
+  ],
+  [
+   "Care întrebare e corectă pentru câte bomboane?",
+   "How many sweets?",
+   [
+    "How old sweets?",
+    "How much old sweets?",
+    "What time sweets?"
+   ],
+   "How many + lucruri."
+  ],
+  [
+   "Care e scris corect?",
+   "thirty-five",
+   [
+    "thirtyfive-teen",
+    "thirteen-five",
+    "five-thirty"
+   ],
+   "Zecile, apoi unitățile, cu liniuță."
+  ],
+  [
+   "Care e scris corect?",
+   "twenty-one",
+   [
+    "twentyone-teen",
+    "one-twenty",
+    "twelve-one"
+   ],
+   "21 = twenty-one."
+  ],
+  [
+   "Ce cuvânt are finalul lung?",
+   "sixteen",
+   [
+    "sixty",
+    "seventy",
+    "fifty"
+   ],
+   "-teen are finalul lung."
+  ],
+  [
+   "Ce cuvânt are finalul scurt?",
+   "eighty",
+   [
+    "eighteen",
+    "fifteen",
+    "thirteen"
+   ],
+   "-ty are finalul scurt."
+  ],
+  [
+   "Twenty-one se formează ca în română: douăzeci și unu.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Zecile, apoi unitățile."
+  ],
+  [
+   "Fourteen seamănă cu four.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Fourteen = four + teen."
+  ],
+  [
+   "Fifty-three este 35.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Fifty-three = 53."
+  ],
+  [
+   "Cum spui „am unsprezece ani”?",
+   "I’m eleven.",
+   [
+    "I’m seven.",
+    "I’m twelve.",
+    "I’m one-one."
+   ],
+   "Eleven = 11."
+  ]
+ ],
+ "greu": [
+  [
+   "twenty + ten = ?",
+   "thirty",
+   [
+    "thirteen",
+    "forty",
+    "twelve"
+   ],
+   "20 + 10 = 30."
+  ],
+  [
+   "fifteen + five = ?",
+   "twenty",
+   [
+    "fifty",
+    "twenty-five",
+    "ten"
+   ],
+   "15 + 5 = 20."
+  ],
+  [
+   "forty + forty = ?",
+   "eighty",
+   [
+    "eighteen",
+    "forty-four",
+    "ninety"
+   ],
+   "40 + 40 = 80."
+  ],
+  [
+   "fifty + fifty = ?",
+   "one hundred",
+   [
+    "fifty-fifty",
+    "ten",
+    "one thousand"
+   ],
+   "50 + 50 = 100."
+  ],
+  [
+   "thirty − ten = ?",
+   "twenty",
+   [
+    "twelve",
+    "forty",
+    "thirteen"
+   ],
+   "30 − 10 = 20."
+  ],
+  [
+   "nineteen + one = ?",
+   "twenty",
+   [
+    "ninety",
+    "eighteen",
+    "twenty-one"
+   ],
+   "19 + 1 = 20."
+  ],
+  [
+   "seventy + twenty = ?",
+   "ninety",
+   [
+    "nineteen",
+    "ninety-seven",
+    "eighty"
+   ],
+   "70 + 20 = 90."
+  ],
+  [
+   "twelve + eight = ?",
+   "twenty",
+   [
+    "eighteen",
+    "twenty-eight",
+    "fourteen"
+   ],
+   "12 + 8 = 20."
+  ],
+  [
+   "sixty − thirty = ?",
+   "thirty",
+   [
+    "thirteen",
+    "ninety",
+    "sixteen"
+   ],
+   "60 − 30 = 30."
+  ],
+  [
+   "eleven + eleven = ?",
+   "twenty-two",
+   [
+    "twelve",
+    "twenty-one",
+    "eleven-eleven"
+   ],
+   "11 + 11 = 22."
+  ],
+  [
+   "ten + ten + ten = ?",
+   "thirty",
+   [
+    "thirteen",
+    "ten-ten-ten",
+    "twenty"
+   ],
+   "10 + 10 + 10 = 30."
+  ],
+  [
+   "fourteen + six = ?",
+   "twenty",
+   [
+    "forty-six",
+    "sixteen",
+    "twenty-four"
+   ],
+   "14 + 6 = 20."
+  ],
+  [
+   "Ce număr e cu 10 mai mare decât forty-five?",
+   "fifty-five",
+   [
+    "forty-six",
+    "fifty-four",
+    "fifteen"
+   ],
+   "45 + 10 = 55."
+  ],
+  [
+   "Ce număr e cu 1 mai mic decât sixty?",
+   "fifty-nine",
+   [
+    "sixty-one",
+    "sixteen",
+    "fifty-one"
+   ],
+   "60 − 1 = 59."
+  ],
+  [
+   "Ce număr e dublul lui twenty?",
+   "forty",
+   [
+    "fourteen",
+    "twenty-two",
+    "twelve"
+   ],
+   "20 + 20 = 40."
+  ],
+  [
+   "Ce număr e jumătate din one hundred?",
+   "fifty",
+   [
+    "fifteen",
+    "five",
+    "fifty-one"
+   ],
+   "100 : 2 = 50."
+  ],
+  [
+   "Auzi o propoziție: „I’m thirteen”. Câți ani are copilul?",
+   "13",
+   [
+    "30",
+    "3",
+    "33"
+   ],
+   "Thirteen = 13."
+  ],
+  [
+   "Auzi: „My grandpa is sixty-eight”. Câți ani are bunicul?",
+   "68",
+   [
+    "86",
+    "16",
+    "608"
+   ],
+   "Sixty-eight = 68."
+  ],
+  [
+   "Tom spune: „I’m nine. My sister is twelve.” Cu câți ani e mai mare sora?",
+   "3",
+   [
+    "21",
+    "12",
+    "9"
+   ],
+   "12 − 9 = 3."
+  ],
+  [
+   "Maria spune: „I’m ten. My brother is fifteen.” Câți ani au împreună?",
+   "25",
+   [
+    "5",
+    "15",
+    "105"
+   ],
+   "10 + 15 = 25."
+  ],
+  [
+   "Ana are fourteen apples și mai primește six. How many apples now?",
+   "twenty",
+   [
+    "forty-six",
+    "eight",
+    "sixteen"
+   ],
+   "14 + 6 = 20."
+  ],
+  [
+   "Pe o farfurie sunt thirty cherries. Mănânci ten. How many are left?",
+   "twenty",
+   [
+    "thirteen",
+    "forty",
+    "three"
+   ],
+   "30 − 10 = 20."
+  ],
+  [
+   "Ce număr NU se termină în -teen?",
+   "forty",
+   [
+    "fourteen",
+    "sixteen",
+    "nineteen"
+   ],
+   "Forty se termină în -ty."
+  ],
+  [
+   "Ce număr NU se termină în -ty?",
+   "eighteen",
+   [
+    "eighty",
+    "twenty",
+    "seventy"
+   ],
+   "Eighteen se termină în -teen."
+  ],
+  [
+   "Care pereche e greșită?",
+   "13 – thirty",
+   [
+    "30 – thirty",
+    "13 – thirteen",
+    "40 – forty"
+   ],
+   "13 = thirteen, nu thirty."
+  ],
+  [
+   "Care pereche e greșită?",
+   "15 – fifty",
+   [
+    "50 – fifty",
+    "15 – fifteen",
+    "60 – sixty"
+   ],
+   "15 = fifteen."
+  ],
+  [
+   "Care pereche e corectă?",
+   "18 – eighteen",
+   [
+    "18 – eighty",
+    "80 – eighteen",
+    "8 – eighty"
+   ],
+   "Eighteen = 18."
+  ],
+  [
+   "Care pereche e corectă?",
+   "70 – seventy",
+   [
+    "70 – seventeen",
+    "17 – seventy",
+    "7 – seventy"
+   ],
+   "Seventy = 70."
+  ],
+  [
+   "Ordonează crescător: fifty, fifteen, five",
+   "five, fifteen, fifty",
+   [
+    "fifty, fifteen, five",
+    "fifteen, five, fifty",
+    "five, fifty, fifteen"
+   ],
+   "5, 15, 50."
+  ],
+  [
+   "Ordonează crescător: thirty, three, thirteen",
+   "three, thirteen, thirty",
+   [
+    "thirty, thirteen, three",
+    "thirteen, three, thirty",
+    "three, thirty, thirteen"
+   ],
+   "3, 13, 30."
+  ],
+  [
+   "Ordonează descrescător: twenty, twelve, two",
+   "twenty, twelve, two",
+   [
+    "two, twelve, twenty",
+    "twelve, twenty, two",
+    "twelve, two, twenty"
+   ],
+   "20, 12, 2."
+  ],
+  [
+   "Care e întrebarea pentru răspunsul „I’m eight.”?",
+   "How old are you?",
+   [
+    "How many apples?",
+    "What time is it?",
+    "How many are you?"
+   ],
+   "Răspundem la vârstă."
+  ],
+  [
+   "Care e întrebarea pentru răspunsul „Twelve pencils.”?",
+   "How many pencils?",
+   [
+    "How old are you?",
+    "What time is it?",
+    "How old are the pencils?"
+   ],
+   "How many cere un număr de lucruri."
+  ],
+  [
+   "Ce greșeală e în propoziția „How many are you? I’m nine.”?",
+   "trebuia How old are you?",
+   [
+    "trebuia What time is it?",
+    "trebuia I’m ninety.",
+    "nu e nicio greșeală"
+   ],
+   "Vârsta se întreabă cu How old."
+  ],
+  [
+   "Ce greșeală e în propoziția „How old apples? Ten.”?",
+   "trebuia How many apples?",
+   [
+    "trebuia How old are you?",
+    "trebuia Ten old.",
+    "nu e nicio greșeală"
+   ],
+   "Câte = How many."
+  ],
+  [
+   "Scrie în litere 99.",
+   "ninety-nine",
+   [
+    "nineteen-nine",
+    "nine-nine",
+    "ninety-ninety"
+   ],
+   "99 = ninety-nine."
+  ],
+  [
+   "Scrie în litere 44.",
+   "forty-four",
+   [
+    "fourteen-four",
+    "four-four",
+    "fourty-four"
+   ],
+   "44 = forty-four (fără u)."
+  ],
+  [
+   "Care e scrierea corectă pentru 40?",
+   "forty",
+   [
+    "fourty",
+    "fourteen",
+    "forteen"
+   ],
+   "Atenție: forty se scrie fără u."
+  ],
+  [
+   "Care e scrierea corectă pentru 14?",
+   "fourteen",
+   [
+    "forteen",
+    "forty",
+    "fourty"
+   ],
+   "Fourteen păstrează „four”."
+  ],
+  [
+   "Un an are twelve months. Câte luni au doi ani?",
+   "twenty-four",
+   [
+    "twelve-twelve",
+    "fourteen",
+    "twenty-two"
+   ],
+   "12 + 12 = 24."
+  ],
+  [
+   "O săptămână are seven days. Câte zile au două săptămâni?",
+   "fourteen",
+   [
+    "forty",
+    "seventeen",
+    "seventy"
+   ],
+   "7 + 7 = 14."
+  ],
+  [
+   "Clasa are thirteen girls și twelve boys. How many children?",
+   "twenty-five",
+   [
+    "twenty-one",
+    "thirty-five",
+    "fifteen"
+   ],
+   "13 + 12 = 25."
+  ],
+  [
+   "Ai sixty pages de citit. Citești thirty. How many pages are left?",
+   "thirty",
+   [
+    "thirteen",
+    "ninety",
+    "sixty-three"
+   ],
+   "60 − 30 = 30."
+  ],
+  [
+   "Ce număr lipsește: twenty, forty, sixty, ___",
+   "eighty",
+   [
+    "seventy",
+    "eighteen",
+    "one hundred"
+   ],
+   "Din 20 în 20: 80."
+  ],
+  [
+   "Ce număr lipsește: five, fifteen, twenty-five, ___",
+   "thirty-five",
+   [
+    "thirty",
+    "fifty-three",
+    "forty-five"
+   ],
+   "Din 10 în 10: 35."
+  ],
+  [
+   "Ce număr lipsește: one hundred, ninety, eighty, ___",
+   "seventy",
+   [
+    "seventeen",
+    "sixty",
+    "eighty-one"
+   ],
+   "Scădem câte 10: 70."
+  ],
+  [
+   "Dacă înlocuiești -teen cu -ty în „sixteen”, ce număr obții?",
+   "60",
+   [
+    "16",
+    "6",
+    "66"
+   ],
+   "Sixty = 60."
+  ],
+  [
+   "Câte numere din șirul eleven, twenty, thirty, fourteen se termină în -ty?",
+   "2",
+   [
+    "1",
+    "3",
+    "4"
+   ],
+   "Twenty și thirty."
+  ],
+  [
+   "Feni spune: twenty-one se formează ca în română. Cum se spune 85?",
+   "eighty-five",
+   [
+    "fifty-eight",
+    "eighteen-five",
+    "eighty-fifteen"
+   ],
+   "Zeci, apoi unități: eighty-five."
+  ],
+  [
+   "Ce număr e cu 20 mai mare decât thirty?",
+   "fifty",
+   [
+    "fifteen",
+    "forty",
+    "thirty-twenty"
+   ],
+   "30 + 20 = 50."
+  ]
+ ]
+}

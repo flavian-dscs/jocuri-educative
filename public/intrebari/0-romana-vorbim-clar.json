@@ -1,0 +1,1694 @@
+{
+ "id": "0-romana-vorbim-clar",
+ "titlu": "Vorbim clar: onomatopee, numărători și jocuri de dicție",
+ "clasa": 0,
+ "materie": "romana",
+ "usor": [
+  [
+   "Ce face pisica?",
+   "miau",
+   [
+    "ham-ham",
+    "muu"
+   ],
+   "Pisica face miau.",
+   "🐱"
+  ],
+  [
+   "Ce face cățelul?",
+   "ham-ham",
+   [
+    "miau",
+    "mac-mac"
+   ],
+   "Cățelul face ham-ham.",
+   "🐶"
+  ],
+  [
+   "Ce face rața?",
+   "mac-mac",
+   [
+    "muu",
+    "miau"
+   ],
+   "Rața face mac-mac.",
+   "🦆"
+  ],
+  [
+   "Ce face vaca?",
+   "muu",
+   [
+    "mac-mac",
+    "ham-ham"
+   ],
+   "Vaca face muu.",
+   "🐮"
+  ],
+  [
+   "Ce face ceasul?",
+   "tic-tac",
+   [
+    "cucu",
+    "ham"
+   ],
+   "Ceasul face tic-tac.",
+   "⏰"
+  ],
+  [
+   "Ce face cucul?",
+   "cucu",
+   [
+    "tic-tac",
+    "muu"
+   ],
+   "Cucul face cucu.",
+   "🐦"
+  ],
+  [
+   "Ce face cocoșul?",
+   "cucurigu",
+   [
+    "ham-ham-ham",
+    "miau"
+   ],
+   "Cocoșul cântă cucurigu.",
+   "🐓"
+  ],
+  [
+   "Ce face puiul de găină?",
+   "piu-piu",
+   [
+    "muu",
+    "ham-ham"
+   ],
+   "Puișorul face piu-piu.",
+   "🐥"
+  ],
+  [
+   "Ce face broasca?",
+   "oac-oac",
+   [
+    "piu-piu",
+    "miau"
+   ],
+   "Broasca face oac-oac.",
+   "🐸"
+  ],
+  [
+   "Ce face albina?",
+   "bzzz",
+   [
+    "muu",
+    "cucu"
+   ],
+   "Albina face bzzz.",
+   "🐝"
+  ],
+  [
+   "Ce face oaia?",
+   "bee",
+   [
+    "ham",
+    "cucurigu"
+   ],
+   "Oaia face bee.",
+   "🐑"
+  ],
+  [
+   "Ce face șoricelul?",
+   "chiț-chiț",
+   [
+    "muu",
+    "ham-ham-ham"
+   ],
+   "Șoricelul face chiț-chiț.",
+   "🐭"
+  ],
+  [
+   "Cine face miau?",
+   "pisica",
+   [
+    "vaca",
+    "rața"
+   ],
+   "Miau face pisica.",
+   "🐱"
+  ],
+  [
+   "Cine face ham-ham?",
+   "cățelul",
+   [
+    "pisica",
+    "broasca"
+   ],
+   "Ham-ham face cățelul.",
+   "🐶"
+  ],
+  [
+   "Cine face muu?",
+   "vaca",
+   [
+    "rața",
+    "puiul"
+   ],
+   "Muu face vaca.",
+   "🐮"
+  ],
+  [
+   "Cine face mac-mac?",
+   "rața",
+   [
+    "vaca",
+    "albina"
+   ],
+   "Mac-mac face rața.",
+   "🦆"
+  ],
+  [
+   "Cine face oac-oac?",
+   "broasca",
+   [
+    "cățelul",
+    "oaia"
+   ],
+   "Oac-oac face broasca.",
+   "🐸"
+  ],
+  [
+   "Cine face cucurigu?",
+   "cocoșul",
+   [
+    "rața",
+    "vaca"
+   ],
+   "Cucurigu cântă cocoșul.",
+   "🐓"
+  ],
+  [
+   "Cine face piu-piu?",
+   "puișorul",
+   [
+    "vaca",
+    "cățelușul"
+   ],
+   "Piu-piu face puișorul.",
+   "🐥"
+  ],
+  [
+   "Cine face bzzz?",
+   "albina",
+   [
+    "pisica",
+    "oaia"
+   ],
+   "Bzzz face albina.",
+   "🐝"
+  ],
+  [
+   "Cine face tic-tac?",
+   "ceasul",
+   [
+    "cucul",
+    "broasca"
+   ],
+   "Tic-tac face ceasul.",
+   "⏰"
+  ],
+  [
+   "Cine face chiț-chiț?",
+   "șoricelul",
+   [
+    "cocoșul",
+    "porumbelul"
+   ],
+   "Chiț-chiț face șoricelul.",
+   "🐭"
+  ],
+  [
+   "Cine face bee?",
+   "oaia",
+   [
+    "rața",
+    "albina"
+   ],
+   "Bee face oaia.",
+   "🐑"
+  ],
+  [
+   "Cine face cucu?",
+   "cucul",
+   [
+    "ceasul",
+    "puiul"
+   ],
+   "Cucu cântă cucul.",
+   "🌳"
+  ],
+  [
+   "Ce face ploaia pe geam?",
+   "pic-pic",
+   [
+    "muu",
+    "miau"
+   ],
+   "Picăturile fac pic-pic.",
+   "🌧️"
+  ],
+  [
+   "Ce face trenul?",
+   "ciu-ciu",
+   [
+    "miau",
+    "cucu"
+   ],
+   "Trenul face ciu-ciu.",
+   "🚂"
+  ],
+  [
+   "Ce face toba?",
+   "bum-bum",
+   [
+    "miau",
+    "piu-piu"
+   ],
+   "Toba face bum-bum.",
+   "🥁"
+  ],
+  [
+   "Ce spunem când strănutăm?",
+   "hapciu",
+   [
+    "miau",
+    "cucu"
+   ],
+   "Strănutul sună: hapciu!",
+   "🤧"
+  ],
+  [
+   "Ce spunem când batem la ușă?",
+   "cioc-cioc",
+   [
+    "muu",
+    "ham-ham-ham"
+   ],
+   "La ușă batem: cioc-cioc.",
+   "🚪"
+  ],
+  [
+   "Completează: Unu, doi, trei, prinde-mă dacă...",
+   "vrei",
+   [
+    "poți",
+    "mergi"
+   ],
+   "Trei rimează cu vrei.",
+   "🏃"
+  ],
+  [
+   "Completează: Patru, cinci, șase, fugi până...",
+   "acasă",
+   [
+    "afară",
+    "la școală"
+   ],
+   "Șase rimează cu acasă.",
+   "🏠"
+  ],
+  [
+   "Ce număr vine după unu, doi?",
+   "trei",
+   [
+    "patru",
+    "cinci"
+   ],
+   "Unu, doi, trei.",
+   "3️⃣"
+  ],
+  [
+   "Ce număr vine după patru, cinci?",
+   "șase",
+   [
+    "trei",
+    "opt"
+   ],
+   "Patru, cinci, șase.",
+   "6️⃣"
+  ],
+  [
+   "Cum spunem cuvintele, ca să ne înțeleagă toți?",
+   "clar",
+   [
+    "în șoaptă",
+    "cu gura închisă"
+   ],
+   "Vorbim clar, deschidem gura.",
+   "🗣️"
+  ],
+  [
+   "Cum ținem gura când vorbim clar?",
+   "deschisă",
+   [
+    "închisă bine",
+    "plină"
+   ],
+   "Deschidem bine gura.",
+   "👄"
+  ],
+  [
+   "Cum spunem o frământare de limbă la început?",
+   "încet",
+   [
+    "foarte repede",
+    "în șoaptă"
+   ],
+   "Întâi încet și clar, apoi mai repede.",
+   "🐢"
+  ],
+  [
+   "Ce sunete se repetă în: Șase sași în șase saci?",
+   "ș și s",
+   [
+    "m și n",
+    "b și p"
+   ],
+   "Șase, sași, saci: ș și s.",
+   "🗣️"
+  ],
+  [
+   "Ce animal apare în: Capra calcă piatra?",
+   "capra",
+   [
+    "vaca",
+    "oaia"
+   ],
+   "Capra calcă piatra.",
+   "🐐"
+  ],
+  [
+   "Ce cuvinte imită sunetele?",
+   "onomatopeele",
+   [
+    "numerele",
+    "culorile"
+   ],
+   "Miau, ham, tic-tac sunt onomatopee.",
+   "👂"
+  ],
+  [
+   "Pisica face miau.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Da, pisica face miau.",
+   "🐱"
+  ],
+  [
+   "Vaca face mac-mac.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Vaca face muu.",
+   "🐮"
+  ],
+  [
+   "Ceasul face tic-tac.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Da, tic-tac face ceasul.",
+   "⏰"
+  ],
+  [
+   "Rața face ham-ham.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Rața face mac-mac.",
+   "🦆"
+  ],
+  [
+   "Vorbim clar cu gura deschisă.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Deschidem gura ca să se audă fiecare sunet.",
+   "👄"
+  ],
+  [
+   "Albina face cucurigu.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Albina face bzzz.",
+   "🐝"
+  ],
+  [
+   "Câte animale fac zgomot?",
+   "două",
+   [
+    "unu",
+    "trei"
+   ],
+   "Cățelul și pisica: două.",
+   "🐶🐱"
+  ],
+  [
+   "Câte rațe fac mac-mac?",
+   "trei",
+   [
+    "două",
+    "patru"
+   ],
+   "Unu, doi, trei.",
+   "🦆🦆🦆"
+  ],
+  [
+   "Ce face vrabia?",
+   "cirip-cirip",
+   [
+    "muu",
+    "oac-oac"
+   ],
+   "Vrabia ciripește: cirip.",
+   "🐦"
+  ],
+  [
+   "Ce face greierele?",
+   "cri-cri",
+   [
+    "ham-ham",
+    "muu"
+   ],
+   "Greierele face cri-cri.",
+   "🦗"
+  ],
+  [
+   "Cine face cri-cri?",
+   "greierele",
+   [
+    "cățelul",
+    "rața"
+   ],
+   "Cri-cri face greierele.",
+   "🦗"
+  ],
+  [
+   "Cine face cirip-cirip?",
+   "vrabia",
+   [
+    "vaca",
+    "broasca"
+   ],
+   "Cirip face vrabia.",
+   "🐦"
+  ],
+  [
+   "Ce face șarpele?",
+   "sss",
+   [
+    "muu",
+    "piu"
+   ],
+   "Șarpele sâsâie: sss.",
+   "🐍"
+  ],
+  [
+   "Cine face sss?",
+   "șarpele",
+   [
+    "cocoșul",
+    "oaia"
+   ],
+   "Sss face șarpele.",
+   "🐍"
+  ],
+  [
+   "Ce face găina?",
+   "cot-cot",
+   [
+    "muu",
+    "miau"
+   ],
+   "Găina face cot-cot-codac.",
+   "🐔"
+  ],
+  [
+   "Cine face cot-cot-codac?",
+   "găina",
+   [
+    "vaca",
+    "albina"
+   ],
+   "Găina face cot-cot-codac.",
+   "🐔"
+  ]
+ ],
+ "normal": [
+  [
+   "Ce face curcanul?",
+   "glu-glu",
+   [
+    "ham-ham",
+    "bzzz"
+   ],
+   "Curcanul face glu-glu.",
+   "🦃"
+  ],
+  [
+   "Ce face porumbelul?",
+   "gru-gru",
+   [
+    "cucurigu",
+    "mac-mac"
+   ],
+   "Porumbelul face gru-gru.",
+   "🕊️"
+  ],
+  [
+   "Ce face cioara?",
+   "cra-cra",
+   [
+    "muu",
+    "piu-piu"
+   ],
+   "Cioara face cra-cra.",
+   "🐦‍⬛"
+  ],
+  [
+   "Ce face bufnița noaptea?",
+   "hu-hu",
+   [
+    "cucurigu",
+    "mac-mac"
+   ],
+   "Bufnița face hu-hu.",
+   "🦉"
+  ],
+  [
+   "Ce face măgarul?",
+   "i-a, i-a",
+   [
+    "ham-ham-ham",
+    "oac-oac"
+   ],
+   "Măgarul face i-a.",
+   "🫏"
+  ],
+  [
+   "Ce face purcelul?",
+   "guiț-guiț",
+   [
+    "miau",
+    "bzzz"
+   ],
+   "Purcelul face guiț.",
+   "🐷"
+  ],
+  [
+   "Cine face glu-glu?",
+   "curcanul",
+   [
+    "cățelușul",
+    "vaca"
+   ],
+   "Glu-glu face curcanul.",
+   "🦃"
+  ],
+  [
+   "Cine face cra-cra?",
+   "cioara",
+   [
+    "broasca",
+    "oaia"
+   ],
+   "Cra-cra face cioara.",
+   "🐦‍⬛"
+  ],
+  [
+   "Cine face hu-hu, noaptea?",
+   "bufnița",
+   [
+    "cocoșul",
+    "rața"
+   ],
+   "Bufnița cântă noaptea.",
+   "🦉"
+  ],
+  [
+   "Cine face guiț-guiț?",
+   "purcelul",
+   [
+    "pisica",
+    "albina"
+   ],
+   "Purcelul guiță.",
+   "🐷"
+  ],
+  [
+   "Cine face i-a, i-a?",
+   "măgarul",
+   [
+    "cocoșul",
+    "cucul"
+   ],
+   "Măgarul face i-a.",
+   "🫏"
+  ],
+  [
+   "Cine face gru-gru?",
+   "porumbelul",
+   [
+    "vaca",
+    "greierașul"
+   ],
+   "Porumbelul face gru-gru.",
+   "🕊️"
+  ],
+  [
+   "Ce animal de la fermă face muu și ne dă lapte?",
+   "vaca",
+   [
+    "oaia",
+    "găina"
+   ],
+   "Vaca face muu.",
+   "🐮"
+  ],
+  [
+   "Ce pasăre de la fermă face mac-mac și înoată?",
+   "rața",
+   [
+    "găina",
+    "cocoșul"
+   ],
+   "Rața înoată și face mac-mac.",
+   "🦆"
+  ],
+  [
+   "Ce animal de lângă lac face oac-oac?",
+   "broasca",
+   [
+    "rața",
+    "peștele"
+   ],
+   "Broasca orăcăie: oac-oac.",
+   "🐸"
+  ],
+  [
+   "Ce pasăre ne trezește dimineața cu cucurigu?",
+   "cocoșul",
+   [
+    "bufnița",
+    "cioara"
+   ],
+   "Cocoșul cântă dimineața.",
+   "🐓"
+  ],
+  [
+   "Ce face ușa când o închidem tare?",
+   "buf",
+   [
+    "miau",
+    "cucu"
+   ],
+   "Ușa trântită face buf.",
+   "🚪"
+  ],
+  [
+   "Ce face o piatră aruncată în apă?",
+   "pleosc",
+   [
+    "tic-tac",
+    "piu"
+   ],
+   "În apă se aude pleosc.",
+   "💦"
+  ],
+  [
+   "Ce face o creangă când se rupe?",
+   "trosc",
+   [
+    "muu",
+    "piu-piu"
+   ],
+   "Creanga ruptă face trosc.",
+   "🌿"
+  ],
+  [
+   "Ce face ciocănitoarea în copac?",
+   "cioc-cioc",
+   [
+    "muu",
+    "bee"
+   ],
+   "Ciocănitoarea bate: cioc-cioc.",
+   "🌳"
+  ],
+  [
+   "Ce face clopoțelul?",
+   "cling-cling",
+   [
+    "muu",
+    "oac-oac"
+   ],
+   "Clopoțelul face cling-cling.",
+   "🔔"
+  ],
+  [
+   "Ce sunet face vântul?",
+   "vâj-vâj",
+   [
+    "miau",
+    "muu"
+   ],
+   "Vântul face vâj.",
+   "🌬️"
+  ],
+  [
+   "Completează: Unu, doi, ___, prinde-mă dacă vrei!",
+   "trei",
+   [
+    "patru",
+    "cinci"
+   ],
+   "Numărăm: unu, doi, trei.",
+   "🏃"
+  ],
+  [
+   "Completează: Patru, cinci, ___, fugi până acasă!",
+   "șase",
+   [
+    "șapte",
+    "trei"
+   ],
+   "Numărăm: patru, cinci, șase.",
+   "🏠"
+  ],
+  [
+   "Ce rimează cu trei în numărătoare?",
+   "vrei",
+   [
+    "patru",
+    "casă"
+   ],
+   "Trei – vrei: sună la fel.",
+   "🎵"
+  ],
+  [
+   "Ce rimează cu șase în numărătoare?",
+   "acasă",
+   [
+    "cinci",
+    "școală"
+   ],
+   "Șase – acasă: sună la fel.",
+   "🎵"
+  ],
+  [
+   "Ce facem când spunem o numărătoare?",
+   "o spunem ritmat",
+   [
+    "tăcem",
+    "plângem"
+   ],
+   "Numărătoarea se spune ritmat.",
+   "🎵"
+  ],
+  [
+   "La ce folosim numărătoarea în joacă?",
+   "să alegem cine începe",
+   [
+    "să mâncăm",
+    "să dormim"
+   ],
+   "Numărătoarea alege cine e la rând.",
+   "🙋"
+  ],
+  [
+   "Ce sunet se repetă în: Capra calcă piatra?",
+   "c",
+   [
+    "m",
+    "s"
+   ],
+   "Capra, calcă: sunetul c.",
+   "🐐"
+  ],
+  [
+   "Completează: Capra calcă piatra, piatra crapă-n...",
+   "patru",
+   [
+    "două",
+    "trei"
+   ],
+   "Piatra crapă-n patru.",
+   "🪨"
+  ],
+  [
+   "Completează: Șase sași în șase...",
+   "saci",
+   [
+    "case",
+    "mese"
+   ],
+   "Șase sași în șase saci.",
+   "🗣️"
+  ],
+  [
+   "Ce obiect apare în: Un vultur stă pe pisc cu un pix în plisc?",
+   "un pix",
+   [
+    "o carte",
+    "un ou"
+   ],
+   "Vulturul are un pix în plisc.",
+   "🦅"
+  ],
+  [
+   "Ce pasăre stă pe pisc cu un pix în plisc?",
+   "vulturul",
+   [
+    "rața",
+    "cucul"
+   ],
+   "Un vultur stă pe pisc.",
+   "🦅"
+  ],
+  [
+   "Ce sunet se repetă în: pisc, pix, plisc?",
+   "p",
+   [
+    "m",
+    "t"
+   ],
+   "Pisc, pix, plisc: sunetul p.",
+   "🗣️"
+  ],
+  [
+   "Cum spunem frământarea după ce o știm bine?",
+   "tot mai repede",
+   [
+    "cu gura închisă",
+    "strigând"
+   ],
+   "Încet întâi, apoi tot mai repede.",
+   "🐇"
+  ],
+  [
+   "Ce facem ca să rostim clar fiecare sunet?",
+   "deschidem gura",
+   [
+    "mestecăm gumă",
+    "vorbim în palme"
+   ],
+   "Gura deschisă ne ajută să vorbim clar.",
+   "👄"
+  ],
+  [
+   "Ce NU facem când vorbim clar?",
+   "vorbim cu gura plină",
+   [
+    "deschidem gura",
+    "rostim fiecare sunet"
+   ],
+   "Nu vorbim cu gura plină.",
+   "🍽️"
+  ],
+  [
+   "Cum vorbim în clasă, ca să ne audă toți?",
+   "tare și clar",
+   [
+    "în șoaptă",
+    "foarte repede"
+   ],
+   "Tare și clar, ca să ne audă toți.",
+   "🏫"
+  ],
+  [
+   "Care NU este o onomatopee?",
+   "masă",
+   [
+    "miau",
+    "tic-tac"
+   ],
+   "Masa nu imită un sunet.",
+   "🪑"
+  ],
+  [
+   "Care NU este o onomatopee?",
+   "pisică",
+   [
+    "ham-ham",
+    "cucu"
+   ],
+   "Pisică e numele animalului.",
+   "🐱"
+  ],
+  [
+   "Care este o onomatopee?",
+   "pic-pic",
+   [
+    "ploaie",
+    "umbrelă"
+   ],
+   "Pic-pic imită ploaia.",
+   "🌧️"
+  ],
+  [
+   "Care este o onomatopee?",
+   "hapciu",
+   [
+    "nas",
+    "batistă"
+   ],
+   "Hapciu imită strănutul.",
+   "🤧"
+  ],
+  [
+   "Care sunet NU e făcut de un animal?",
+   "tic-tac",
+   [
+    "miau",
+    "muu"
+   ],
+   "Tic-tac face ceasul.",
+   "⏰"
+  ],
+  [
+   "Care sunet NU e făcut de un animal?",
+   "ciu-ciu",
+   [
+    "oac-oac",
+    "piu-piu"
+   ],
+   "Ciu-ciu face trenul.",
+   "🚂"
+  ],
+  [
+   "Care sunet e făcut de un animal?",
+   "cucurigu",
+   [
+    "bum-bum",
+    "tic-tac"
+   ],
+   "Cucurigu face cocoșul.",
+   "🐓"
+  ],
+  [
+   "Bufnița face hu-hu.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Bufnița cântă noaptea: hu-hu.",
+   "🦉"
+  ],
+  [
+   "Trenul face pic-pic.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Trenul face ciu-ciu.",
+   "🚂"
+  ],
+  [
+   "Frământările de limbă le spunem întâi încet.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Încet și clar, apoi mai repede.",
+   "🐢"
+  ],
+  [
+   "Ca să vorbim clar, vorbim cu gura plină.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Nu vorbim cu gura plină.",
+   "🍽️"
+  ],
+  [
+   "Curcanul face glu-glu.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Da, curcanul face glu-glu.",
+   "🦃"
+  ],
+  [
+   "Ploaia face cucurigu.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Ploaia face pic-pic.",
+   "🌧️"
+  ],
+  [
+   "Câți sași sunt în frământare?",
+   "șase",
+   [
+    "trei",
+    "patru"
+   ],
+   "Șase sași în șase saci.",
+   "🗣️"
+  ],
+  [
+   "În câte bucăți crapă piatra?",
+   "patru",
+   [
+    "două",
+    "șase"
+   ],
+   "Piatra crapă-n patru.",
+   "🪨"
+  ],
+  [
+   "Ce face vrabia: cirip sau cra-cra?",
+   "cirip",
+   [
+    "cra-cra",
+    "gru-gru"
+   ],
+   "Vrabia face cirip.",
+   "🐦"
+  ],
+  [
+   "Ce face șoarecele când fuge?",
+   "chiț-chiț",
+   [
+    "mac-mac",
+    "bee"
+   ],
+   "Șoricelul face chiț-chiț.",
+   "🐭"
+  ]
+ ],
+ "greu": [
+  [
+   "Ascultă: muu, bee, mac-mac. Unde suntem?",
+   "la fermă",
+   [
+    "la mare",
+    "la școală"
+   ],
+   "Vaca, oaia și rața sunt la fermă.",
+   "🏡"
+  ],
+  [
+   "Ascultă: oac-oac și mac-mac. Unde suntem?",
+   "la lac",
+   [
+    "în pădure",
+    "în bucătărie"
+   ],
+   "Broasca și rața stau la lac.",
+   "🏞️"
+  ],
+  [
+   "Ascultă: pic-pic pe geam. Cum e vremea?",
+   "plouă",
+   [
+    "e soare",
+    "ninge liniștit"
+   ],
+   "Pic-pic e ploaia.",
+   "🌧️"
+  ],
+  [
+   "Ascultă: hu-hu, hu-hu. Când se aude?",
+   "noaptea",
+   [
+    "la prânz",
+    "dimineața"
+   ],
+   "Bufnița cântă noaptea.",
+   "🌙"
+  ],
+  [
+   "Ascultă: cucurigu! Când se aude, de obicei?",
+   "dimineața",
+   [
+    "la miezul nopții",
+    "seara târziu"
+   ],
+   "Cocoșul cântă dimineața.",
+   "🌅"
+  ],
+  [
+   "Ascultă: cioc-cioc la ușă. Ce s-a întâmplat?",
+   "bate cineva",
+   [
+    "plouă",
+    "cântă cucul"
+   ],
+   "Cioc-cioc la ușă: vine cineva.",
+   "🚪"
+  ],
+  [
+   "Ascultă: hapciu! Ce a făcut copilul?",
+   "a strănutat",
+   [
+    "a râs",
+    "a cântat"
+   ],
+   "Hapciu e strănutul.",
+   "🤧"
+  ],
+  [
+   "Ascultă: pleosc! Unde a căzut mingea?",
+   "în apă",
+   [
+    "pe iarbă",
+    "în pat"
+   ],
+   "Pleosc se aude în apă.",
+   "💦"
+  ],
+  [
+   "Ascultă: ciu-ciu! Ce vine în gară?",
+   "trenul",
+   [
+    "avionul",
+    "vaporul"
+   ],
+   "Ciu-ciu face trenul.",
+   "🚂"
+  ],
+  [
+   "Ascultă: tic-tac. Ce e în cameră?",
+   "un ceas",
+   [
+    "o pisică",
+    "o rață"
+   ],
+   "Tic-tac face ceasul.",
+   "⏰"
+  ],
+  [
+   "Ce animal NU face parte dintre păsări?",
+   "vaca",
+   [
+    "rața",
+    "cocoșul"
+   ],
+   "Vaca face muu, nu are pene.",
+   "🐮"
+  ],
+  [
+   "Care sunet nu se potrivește? miau, ham-ham, tic-tac",
+   "tic-tac",
+   [
+    "miau",
+    "ham-ham"
+   ],
+   "Tic-tac e ceasul, nu un animal.",
+   "⏰"
+  ],
+  [
+   "Care sunet nu se potrivește? piu-piu, cirip, bum-bum",
+   "bum-bum",
+   [
+    "piu-piu",
+    "cirip"
+   ],
+   "Bum-bum e toba, nu o pasăre.",
+   "🥁"
+  ],
+  [
+   "Care sunet nu se potrivește? muu, bee, pic-pic",
+   "pic-pic",
+   [
+    "muu",
+    "bee"
+   ],
+   "Pic-pic e ploaia.",
+   "🌧️"
+  ],
+  [
+   "Care sunet nu se potrivește? ciu-ciu, tic-tac, mac-mac",
+   "mac-mac",
+   [
+    "ciu-ciu",
+    "tic-tac"
+   ],
+   "Mac-mac e rața, celelalte sunt obiecte.",
+   "🦆"
+  ],
+  [
+   "Care animal nu se potrivește? vaca, oaia, broasca",
+   "broasca",
+   [
+    "vaca",
+    "oaia"
+   ],
+   "Broasca trăiește la lac, nu la fermă.",
+   "🐸"
+  ],
+  [
+   "Ce sunt rața, găina și cocoșul?",
+   "păsări",
+   [
+    "pești",
+    "insecte"
+   ],
+   "Toate trei au pene: sunt păsări.",
+   "🐔"
+  ],
+  [
+   "Ce pereche e greșită?",
+   "vaca – mac-mac",
+   [
+    "pisica – miau",
+    "oaia – bee"
+   ],
+   "Vaca face muu.",
+   "🐮"
+  ],
+  [
+   "Ce pereche e greșită?",
+   "cocoșul – oac-oac",
+   [
+    "rața – mac-mac",
+    "cucul – cucu"
+   ],
+   "Cocoșul face cucurigu.",
+   "🐓"
+  ],
+  [
+   "Ce pereche e corectă?",
+   "broasca – oac-oac",
+   [
+    "albina – muu",
+    "vaca – piu"
+   ],
+   "Broasca face oac-oac.",
+   "🐸"
+  ],
+  [
+   "Ce pereche e corectă?",
+   "ceasul – tic-tac",
+   [
+    "trenul – miau",
+    "toba – piu"
+   ],
+   "Ceasul face tic-tac.",
+   "⏰"
+  ],
+  [
+   "Care cuvânt imită sunetul ploii?",
+   "pic-pic",
+   [
+    "cucu",
+    "buf"
+   ],
+   "Pic-pic sunt picăturile.",
+   "🌧️"
+  ],
+  [
+   "Care cuvânt imită sunetul unei căzături?",
+   "buf",
+   [
+    "cucu",
+    "miau"
+   ],
+   "Buf se aude când cade ceva.",
+   "💥"
+  ],
+  [
+   "Ce face balonul când se sparge?",
+   "poc",
+   [
+    "muu",
+    "cucu"
+   ],
+   "Balonul spart face poc!",
+   "🎈"
+  ],
+  [
+   "Câte animale auzi? miau, ham-ham, muu",
+   "trei",
+   [
+    "două",
+    "patru"
+   ],
+   "Pisica, câinele, vaca: trei.",
+   "👂"
+  ],
+  [
+   "Câte animale auzi? bee, oac-oac",
+   "două",
+   [
+    "trei",
+    "unu"
+   ],
+   "Oaia și broasca: două.",
+   "👂"
+  ],
+  [
+   "Câte animale auzi? cucurigu, cot-cot, piu-piu, mac-mac",
+   "patru",
+   [
+    "trei",
+    "cinci"
+   ],
+   "Cocoș, găină, pui, rață: patru.",
+   "👂"
+  ],
+  [
+   "Câte sunete de obiecte auzi? tic-tac, bum-bum",
+   "două",
+   [
+    "unu",
+    "trei"
+   ],
+   "Ceasul și toba: două.",
+   "👂"
+  ],
+  [
+   "Ce cuvânt lipsește? Unu, doi, trei, prinde-mă dacă ___!",
+   "vrei",
+   [
+    "trei",
+    "poți"
+   ],
+   "Trei rimează cu vrei.",
+   "🏃"
+  ],
+  [
+   "Ce cuvânt lipsește? Patru, cinci, șase, fugi până ___!",
+   "acasă",
+   [
+    "afară",
+    "la mare"
+   ],
+   "Șase rimează cu acasă.",
+   "🏠"
+  ],
+  [
+   "Ce cuvânt lipsește? Un vultur stă pe pisc cu un pix în ___.",
+   "plisc",
+   [
+    "cuib",
+    "gheare"
+   ],
+   "Pisc – plisc: rimează.",
+   "🦅"
+  ],
+  [
+   "Ce cuvânt lipsește? ___ sași în șase saci.",
+   "Șase",
+   [
+    "Trei",
+    "Cinci"
+   ],
+   "Șase sași în șase saci.",
+   "🗣️"
+  ],
+  [
+   "Ce cuvânt lipsește? Capra ___ piatra.",
+   "calcă",
+   [
+    "mănâncă",
+    "sare"
+   ],
+   "Capra calcă piatra.",
+   "🐐"
+  ],
+  [
+   "Ce sunet se aude de cele mai multe ori în: șase sași?",
+   "ș",
+   [
+    "p",
+    "t"
+   ],
+   "Șase, sași: auzim ș.",
+   "🗣️"
+  ],
+  [
+   "Ce sunet se aude la început în: capra, calcă, crapă?",
+   "c",
+   [
+    "p",
+    "r"
+   ],
+   "Capra, calcă, crapă încep cu c.",
+   "🐐"
+  ],
+  [
+   "Ce sunet se repetă în: Mama mătură mereu?",
+   "m",
+   [
+    "t",
+    "r"
+   ],
+   "Mama, mătură, mereu: sunetul m.",
+   "🧹"
+  ],
+  [
+   "Ce sunet se repetă în: Sara sare sus?",
+   "s",
+   [
+    "r",
+    "u"
+   ],
+   "Sara, sare, sus: sunetul s.",
+   "🤸"
+  ],
+  [
+   "Ce sunet se repetă în: Bunica bea brusc?",
+   "b",
+   [
+    "c",
+    "s"
+   ],
+   "Bunica, bea, brusc: sunetul b.",
+   "👵"
+  ],
+  [
+   "Ce sunet se repetă în: Pisica papă pâine?",
+   "p",
+   [
+    "s",
+    "c"
+   ],
+   "Pisica, papă, pâine: sunetul p.",
+   "🐱"
+  ],
+  [
+   "De ce spunem frământările de limbă?",
+   "ca să vorbim clar",
+   [
+    "ca să dormim",
+    "ca să ne certăm"
+   ],
+   "Ne antrenăm să vorbim clar.",
+   "🗣️"
+  ],
+  [
+   "Ce greșește Mihai? Spune frământarea foarte repede de la început.",
+   "n-a început încet",
+   [
+    "a vorbit clar",
+    "a deschis gura"
+   ],
+   "Întâi încet, apoi repede.",
+   "🐇"
+  ],
+  [
+   "Ce greșește Ana? Vorbește cu gura plină.",
+   "nu se înțelege ce spune",
+   [
+    "vorbește clar",
+    "e politicoasă"
+   ],
+   "Cu gura plină nu vorbim clar.",
+   "🍽️"
+  ],
+  [
+   "Ce greșește Dan? Vorbește în șoaptă la serbare.",
+   "nu-l aude nimeni",
+   [
+    "strigă prea tare",
+    "vorbește clar"
+   ],
+   "La serbare vorbim tare și clar.",
+   "🎤"
+  ],
+  [
+   "Cum spui o poezie la serbare?",
+   "tare, clar și rar",
+   [
+    "în șoaptă",
+    "foarte repede"
+   ],
+   "Tare, clar și rar, ca să înțeleagă toți.",
+   "🎤"
+  ],
+  [
+   "Ce mișcă greierele ca să facă cri-cri?",
+   "aripile",
+   [
+    "coada",
+    "urechile"
+   ],
+   "Greierele cântă frecându-și aripile.",
+   "🦗"
+  ],
+  [
+   "Care animal face un sunet ca un fluierat: sss?",
+   "șarpele",
+   [
+    "elefantul",
+    "ursul"
+   ],
+   "Șarpele sâsâie: sss.",
+   "🐍"
+  ],
+  [
+   "Ce sunet scoate ursul?",
+   "mormăie",
+   [
+    "miaună",
+    "ciripește"
+   ],
+   "Ursul mormăie: mmm.",
+   "🐻"
+  ],
+  [
+   "Ce face cățelul când latră?",
+   "ham-ham",
+   [
+    "miau",
+    "muu"
+   ],
+   "Lătratul sună ham-ham.",
+   "🐕"
+  ],
+  [
+   "Ce face pisica când miaună?",
+   "miau",
+   [
+    "ham",
+    "cucu"
+   ],
+   "Miorlăitul sună miau.",
+   "🐈"
+  ],
+  [
+   "Ce animal ciripește?",
+   "vrabia",
+   [
+    "vaca",
+    "porcul"
+   ],
+   "Păsărelele ciripesc.",
+   "🐦"
+  ],
+  [
+   "Ce animal orăcăie?",
+   "broasca",
+   [
+    "oaia",
+    "cocoșul"
+   ],
+   "Broasca orăcăie: oac-oac.",
+   "🐸"
+  ],
+  [
+   "Ce animal behăie?",
+   "oaia",
+   [
+    "rața",
+    "albina"
+   ],
+   "Oaia behăie: bee.",
+   "🐑"
+  ],
+  [
+   "Ce animal mugește?",
+   "vaca",
+   [
+    "pisica",
+    "vrabia"
+   ],
+   "Vaca mugește: muu.",
+   "🐮"
+  ],
+  [
+   "Ce animal bâzâie?",
+   "albina",
+   [
+    "broasca",
+    "găina"
+   ],
+   "Albina bâzâie: bzzz.",
+   "🐝"
+  ],
+  [
+   "Ciocănitoarea face cioc-cioc în copac.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Ea bate cu ciocul în scoarță.",
+   "🌳"
+  ],
+  [
+   "În „Șase sași în șase saci” se repetă sunetul m.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Se repetă ș și s.",
+   "🗣️"
+  ],
+  [
+   "La serbare vorbim în șoaptă.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Vorbim tare și clar.",
+   "🎤"
+  ],
+  [
+   "Pleosc se aude când ceva cade în apă.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Pleosc! E apa.",
+   "💦"
+  ],
+  [
+   "Oaia behăie, iar vaca mugește.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Bee face oaia, muu face vaca.",
+   "🐑"
+  ],
+  [
+   "Ceasul este un animal care face tic-tac.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Ceasul este un obiect.",
+   "⏰"
+  ]
+ ]
+}

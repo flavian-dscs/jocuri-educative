@@ -1,0 +1,1658 @@
+{
+ "id": "2-matematica-rotunjire-zeci-sute",
+ "titlu": "Rotunjim la zeci și la sute; estimăm rezultatul",
+ "clasa": 2,
+ "materie": "matematica",
+ "usor": [
+  [
+   "Rotunjește la zeci: 14",
+   "10",
+   [
+    "20",
+    "0",
+    "14"
+   ],
+   "La zeci ne uităm la unități: 0–4 în jos, 5–9 în sus."
+  ],
+  [
+   "Rotunjește la zeci: 34",
+   "30",
+   [
+    "40",
+    "0",
+    "34"
+   ],
+   "La zeci ne uităm la unități: 0–4 în jos, 5–9 în sus."
+  ],
+  [
+   "Rotunjește la zeci: 77",
+   "80",
+   [
+    "70",
+    "100",
+    "77"
+   ],
+   "La zeci ne uităm la unități: 0–4 în jos, 5–9 în sus."
+  ],
+  [
+   "Rotunjește la zeci: 17",
+   "20",
+   [
+    "10",
+    "0",
+    "17"
+   ],
+   "La zeci ne uităm la unități: 0–4 în jos, 5–9 în sus."
+  ],
+  [
+   "Rotunjește la zeci: 91",
+   "90",
+   [
+    "100",
+    "91",
+    "92"
+   ],
+   "La zeci ne uităm la unități: 0–4 în jos, 5–9 în sus."
+  ],
+  [
+   "Rotunjește la zeci: 82",
+   "80",
+   [
+    "90",
+    "100",
+    "82"
+   ],
+   "La zeci ne uităm la unități: 0–4 în jos, 5–9 în sus."
+  ],
+  [
+   "Rotunjește la zeci: 57",
+   "60",
+   [
+    "50",
+    "100",
+    "57"
+   ],
+   "La zeci ne uităm la unități: 0–4 în jos, 5–9 în sus."
+  ],
+  [
+   "Rotunjește la zeci: 63",
+   "60",
+   [
+    "70",
+    "100",
+    "63"
+   ],
+   "La zeci ne uităm la unități: 0–4 în jos, 5–9 în sus."
+  ],
+  [
+   "Rotunjește la zeci: 21",
+   "20",
+   [
+    "30",
+    "0",
+    "21"
+   ],
+   "La zeci ne uităm la unități: 0–4 în jos, 5–9 în sus."
+  ],
+  [
+   "Rotunjește la zeci: 27",
+   "30",
+   [
+    "20",
+    "0",
+    "27"
+   ],
+   "La zeci ne uităm la unități: 0–4 în jos, 5–9 în sus."
+  ],
+  [
+   "Rotunjește la zeci: 73",
+   "70",
+   [
+    "80",
+    "100",
+    "73"
+   ],
+   "La zeci ne uităm la unități: 0–4 în jos, 5–9 în sus."
+  ],
+  [
+   "Rotunjește la zeci: 51",
+   "50",
+   [
+    "60",
+    "100",
+    "51"
+   ],
+   "La zeci ne uităm la unități: 0–4 în jos, 5–9 în sus."
+  ],
+  [
+   "Rotunjește la zeci: 86",
+   "90",
+   [
+    "80",
+    "100",
+    "86"
+   ],
+   "La zeci ne uităm la unități: 0–4 în jos, 5–9 în sus."
+  ],
+  [
+   "Rotunjește la zeci: 84",
+   "80",
+   [
+    "90",
+    "100",
+    "84"
+   ],
+   "La zeci ne uităm la unități: 0–4 în jos, 5–9 în sus."
+  ],
+  [
+   "Rotunjește la zeci: 65",
+   "70",
+   [
+    "60",
+    "100",
+    "65"
+   ],
+   "La zeci ne uităm la unități: 0–4 în jos, 5–9 în sus."
+  ],
+  [
+   "Rotunjește la zeci: 89",
+   "90",
+   [
+    "80",
+    "100",
+    "89"
+   ],
+   "La zeci ne uităm la unități: 0–4 în jos, 5–9 în sus."
+  ],
+  [
+   "Rotunjește la zeci: 638",
+   "640",
+   [
+    "630",
+    "600",
+    "638"
+   ],
+   "La zeci ne uităm la unități: 0–4 în jos, 5–9 în sus."
+  ],
+  [
+   "Rotunjește la zeci: 976",
+   "980",
+   [
+    "970",
+    "1000",
+    "976"
+   ],
+   "La zeci ne uităm la unități: 0–4 în jos, 5–9 în sus."
+  ],
+  [
+   "Rotunjește la zeci: 927",
+   "930",
+   [
+    "920",
+    "900",
+    "927"
+   ],
+   "La zeci ne uităm la unități: 0–4 în jos, 5–9 în sus."
+  ],
+  [
+   "Rotunjește la zeci: 962",
+   "960",
+   [
+    "970",
+    "1000",
+    "962"
+   ],
+   "La zeci ne uităm la unități: 0–4 în jos, 5–9 în sus."
+  ],
+  [
+   "Rotunjește la zeci: 114",
+   "110",
+   [
+    "120",
+    "100",
+    "114"
+   ],
+   "La zeci ne uităm la unități: 0–4 în jos, 5–9 în sus."
+  ],
+  [
+   "Rotunjește la zeci: 856",
+   "860",
+   [
+    "850",
+    "900",
+    "856"
+   ],
+   "La zeci ne uităm la unități: 0–4 în jos, 5–9 în sus."
+  ],
+  [
+   "Rotunjește la zeci: 334",
+   "330",
+   [
+    "340",
+    "300",
+    "334"
+   ],
+   "La zeci ne uităm la unități: 0–4 în jos, 5–9 în sus."
+  ],
+  [
+   "Rotunjește la zeci: 913",
+   "910",
+   [
+    "920",
+    "900",
+    "913"
+   ],
+   "La zeci ne uităm la unități: 0–4 în jos, 5–9 în sus."
+  ],
+  [
+   "Rotunjește la zeci: 522",
+   "520",
+   [
+    "530",
+    "500",
+    "522"
+   ],
+   "La zeci ne uităm la unități: 0–4 în jos, 5–9 în sus."
+  ],
+  [
+   "Rotunjește la zeci: 619",
+   "620",
+   [
+    "610",
+    "600",
+    "619"
+   ],
+   "La zeci ne uităm la unități: 0–4 în jos, 5–9 în sus."
+  ],
+  [
+   "Rotunjește la zeci: 512",
+   "510",
+   [
+    "520",
+    "500",
+    "512"
+   ],
+   "La zeci ne uităm la unități: 0–4 în jos, 5–9 în sus."
+  ],
+  [
+   "Rotunjește la zeci: 311",
+   "310",
+   [
+    "320",
+    "300",
+    "311"
+   ],
+   "La zeci ne uităm la unități: 0–4 în jos, 5–9 în sus."
+  ],
+  [
+   "Rotunjește la sute: 934",
+   "900",
+   [
+    "1000",
+    "930",
+    "934"
+   ],
+   "La sute ne uităm la cifra zecilor: 0–4 în jos, 5–9 în sus."
+  ],
+  [
+   "Rotunjește la sute: 869",
+   "900",
+   [
+    "800",
+    "870",
+    "869"
+   ],
+   "La sute ne uităm la cifra zecilor: 0–4 în jos, 5–9 în sus."
+  ],
+  [
+   "Rotunjește la sute: 699",
+   "700",
+   [
+    "600",
+    "710",
+    "699"
+   ],
+   "La sute ne uităm la cifra zecilor: 0–4 în jos, 5–9 în sus."
+  ],
+  [
+   "Rotunjește la sute: 437",
+   "400",
+   [
+    "500",
+    "440",
+    "437"
+   ],
+   "La sute ne uităm la cifra zecilor: 0–4 în jos, 5–9 în sus."
+  ],
+  [
+   "Rotunjește la sute: 737",
+   "700",
+   [
+    "800",
+    "740",
+    "737"
+   ],
+   "La sute ne uităm la cifra zecilor: 0–4 în jos, 5–9 în sus."
+  ],
+  [
+   "Rotunjește la sute: 383",
+   "400",
+   [
+    "300",
+    "380",
+    "383"
+   ],
+   "La sute ne uităm la cifra zecilor: 0–4 în jos, 5–9 în sus."
+  ],
+  [
+   "Rotunjește la sute: 314",
+   "300",
+   [
+    "400",
+    "310",
+    "314"
+   ],
+   "La sute ne uităm la cifra zecilor: 0–4 în jos, 5–9 în sus."
+  ],
+  [
+   "Rotunjește la sute: 725",
+   "700",
+   [
+    "800",
+    "730",
+    "725"
+   ],
+   "La sute ne uităm la cifra zecilor: 0–4 în jos, 5–9 în sus."
+  ],
+  [
+   "Rotunjește la sute: 661",
+   "700",
+   [
+    "600",
+    "660",
+    "661"
+   ],
+   "La sute ne uităm la cifra zecilor: 0–4 în jos, 5–9 în sus."
+  ],
+  [
+   "Rotunjește la sute: 236",
+   "200",
+   [
+    "300",
+    "240",
+    "236"
+   ],
+   "La sute ne uităm la cifra zecilor: 0–4 în jos, 5–9 în sus."
+  ],
+  [
+   "Rotunjește la sute: 429",
+   "400",
+   [
+    "500",
+    "430",
+    "429"
+   ],
+   "La sute ne uităm la cifra zecilor: 0–4 în jos, 5–9 în sus."
+  ],
+  [
+   "Rotunjește la sute: 711",
+   "700",
+   [
+    "800",
+    "710",
+    "711"
+   ],
+   "La sute ne uităm la cifra zecilor: 0–4 în jos, 5–9 în sus."
+  ],
+  [
+   "Ca să rotunjim 243 la zeci, ne uităm la cifra…",
+   "unităților",
+   [
+    "sutelor",
+    "zecilor",
+    "cea mai mare"
+   ],
+   "La zeci ne uităm la unități: 0–4 în jos, 5–9 în sus."
+  ],
+  [
+   "Ca să rotunjim 268 la zeci, ne uităm la cifra…",
+   "unităților",
+   [
+    "sutelor",
+    "zecilor",
+    "cea mai mare"
+   ],
+   "La zeci ne uităm la unități: 0–4 în jos, 5–9 în sus."
+  ],
+  [
+   "Ca să rotunjim 587 la zeci, ne uităm la cifra…",
+   "unităților",
+   [
+    "sutelor",
+    "zecilor",
+    "cea mai mare"
+   ],
+   "La zeci ne uităm la unități: 0–4 în jos, 5–9 în sus."
+  ],
+  [
+   "Ca să rotunjim 132 la zeci, ne uităm la cifra…",
+   "unităților",
+   [
+    "sutelor",
+    "zecilor",
+    "cea mai mare"
+   ],
+   "La zeci ne uităm la unități: 0–4 în jos, 5–9 în sus."
+  ],
+  [
+   "Ca să rotunjim 438 la sute, ne uităm la cifra…",
+   "zecilor",
+   [
+    "sutelor",
+    "unităților",
+    "cea mai mică"
+   ],
+   "La sute ne uităm la cifra zecilor: 0–4 în jos, 5–9 în sus."
+  ],
+  [
+   "Ca să rotunjim 650 la sute, ne uităm la cifra…",
+   "zecilor",
+   [
+    "sutelor",
+    "unităților",
+    "cea mai mică"
+   ],
+   "La sute ne uităm la cifra zecilor: 0–4 în jos, 5–9 în sus."
+  ],
+  [
+   "Ca să rotunjim 281 la sute, ne uităm la cifra…",
+   "zecilor",
+   [
+    "sutelor",
+    "unităților",
+    "cea mai mică"
+   ],
+   "La sute ne uităm la cifra zecilor: 0–4 în jos, 5–9 în sus."
+  ],
+  [
+   "Când unitățile sunt 5, rotunjim la zeci în sus.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "De la 5 la 9 rotunjim în sus."
+  ],
+  [
+   "Când unitățile sunt 3, rotunjim la zeci în sus.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "De la 0 la 4 rotunjim în jos."
+  ],
+  [
+   "Numărul 240 rotunjit la zeci rămâne 240.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "240 are deja 0 unități."
+  ],
+  [
+   "Cam cât fac 198 + 101? Rotunjește la sute.",
+   "300",
+   [
+    "200",
+    "400",
+    "299"
+   ],
+   "198 ≈ 200, 101 ≈ 100, 200 + 100 = 300."
+  ],
+  [
+   "Cam cât fac 302 + 197? Rotunjește la sute.",
+   "500",
+   [
+    "400",
+    "600",
+    "499"
+   ],
+   "302 ≈ 300, 197 ≈ 200."
+  ],
+  [
+   "Între ce zeci întregi stă 243?",
+   "240 și 250",
+   [
+    "230 și 240",
+    "200 și 300",
+    "243 și 250"
+   ],
+   "240 < 243 < 250."
+  ],
+  [
+   "Între ce sute întregi stă 243?",
+   "200 și 300",
+   [
+    "240 și 250",
+    "100 și 200",
+    "300 și 400"
+   ],
+   "200 < 243 < 300."
+  ]
+ ],
+ "normal": [
+  [
+   "Rotunjește la zeci: 365",
+   "370",
+   [
+    "360",
+    "400",
+    "365"
+   ],
+   "La zeci ne uităm la unități: 0–4 în jos, 5–9 în sus."
+  ],
+  [
+   "Rotunjește la zeci: 965",
+   "970",
+   [
+    "960",
+    "1000",
+    "965"
+   ],
+   "La zeci ne uităm la unități: 0–4 în jos, 5–9 în sus."
+  ],
+  [
+   "Rotunjește la zeci: 865",
+   "870",
+   [
+    "860",
+    "900",
+    "865"
+   ],
+   "La zeci ne uităm la unități: 0–4 în jos, 5–9 în sus."
+  ],
+  [
+   "Rotunjește la zeci: 785",
+   "790",
+   [
+    "780",
+    "800",
+    "785"
+   ],
+   "La zeci ne uităm la unități: 0–4 în jos, 5–9 în sus."
+  ],
+  [
+   "Rotunjește la zeci: 745",
+   "750",
+   [
+    "740",
+    "700",
+    "745"
+   ],
+   "La zeci ne uităm la unități: 0–4 în jos, 5–9 în sus."
+  ],
+  [
+   "Rotunjește la zeci: 775",
+   "780",
+   [
+    "770",
+    "800",
+    "775"
+   ],
+   "La zeci ne uităm la unități: 0–4 în jos, 5–9 în sus."
+  ],
+  [
+   "Rotunjește la zeci: 875",
+   "880",
+   [
+    "870",
+    "900",
+    "875"
+   ],
+   "La zeci ne uităm la unități: 0–4 în jos, 5–9 în sus."
+  ],
+  [
+   "Rotunjește la zeci: 955",
+   "960",
+   [
+    "950",
+    "1000",
+    "955"
+   ],
+   "La zeci ne uităm la unități: 0–4 în jos, 5–9 în sus."
+  ],
+  [
+   "Rotunjește la zeci: 625",
+   "630",
+   [
+    "620",
+    "600",
+    "625"
+   ],
+   "La zeci ne uităm la unități: 0–4 în jos, 5–9 în sus."
+  ],
+  [
+   "Rotunjește la zeci: 425",
+   "430",
+   [
+    "420",
+    "400",
+    "425"
+   ],
+   "La zeci ne uităm la unități: 0–4 în jos, 5–9 în sus."
+  ],
+  [
+   "Rotunjește la sute: 451",
+   "500",
+   [
+    "400",
+    "450",
+    "451"
+   ],
+   "La sute ne uităm la cifra zecilor: 0–4 în jos, 5–9 în sus."
+  ],
+  [
+   "Rotunjește la sute: 653",
+   "700",
+   [
+    "600",
+    "650",
+    "653"
+   ],
+   "La sute ne uităm la cifra zecilor: 0–4 în jos, 5–9 în sus."
+  ],
+  [
+   "Rotunjește la sute: 559",
+   "600",
+   [
+    "500",
+    "560",
+    "559"
+   ],
+   "La sute ne uităm la cifra zecilor: 0–4 în jos, 5–9 în sus."
+  ],
+  [
+   "Rotunjește la sute: 652",
+   "700",
+   [
+    "600",
+    "650",
+    "652"
+   ],
+   "La sute ne uităm la cifra zecilor: 0–4 în jos, 5–9 în sus."
+  ],
+  [
+   "Rotunjește la sute: 155",
+   "200",
+   [
+    "100",
+    "160",
+    "155"
+   ],
+   "La sute ne uităm la cifra zecilor: 0–4 în jos, 5–9 în sus."
+  ],
+  [
+   "Rotunjește la sute: 355",
+   "400",
+   [
+    "300",
+    "360",
+    "355"
+   ],
+   "La sute ne uităm la cifra zecilor: 0–4 în jos, 5–9 în sus."
+  ],
+  [
+   "Rotunjește la sute: 349",
+   "300",
+   [
+    "400",
+    "350",
+    "349"
+   ],
+   "La sute ne uităm la cifra zecilor: 0–4 în jos, 5–9 în sus."
+  ],
+  [
+   "Rotunjește la sute: 348",
+   "300",
+   [
+    "400",
+    "350",
+    "348"
+   ],
+   "La sute ne uităm la cifra zecilor: 0–4 în jos, 5–9 în sus."
+  ],
+  [
+   "Rotunjește la sute: 548",
+   "500",
+   [
+    "600",
+    "550",
+    "548"
+   ],
+   "La sute ne uităm la cifra zecilor: 0–4 în jos, 5–9 în sus."
+  ],
+  [
+   "Rotunjește la sute: 848",
+   "800",
+   [
+    "900",
+    "850",
+    "848"
+   ],
+   "La sute ne uităm la cifra zecilor: 0–4 în jos, 5–9 în sus."
+  ],
+  [
+   "Rotunjește la sute: 546",
+   "500",
+   [
+    "600",
+    "550",
+    "546"
+   ],
+   "La sute ne uităm la cifra zecilor: 0–4 în jos, 5–9 în sus."
+  ],
+  [
+   "Rotunjește la sute: 949",
+   "900",
+   [
+    "1000",
+    "950",
+    "949"
+   ],
+   "La sute ne uităm la cifra zecilor: 0–4 în jos, 5–9 în sus."
+  ],
+  [
+   "Rotunjește la sute: 235",
+   "200",
+   [
+    "300",
+    "240",
+    "235"
+   ],
+   "La sute ne uităm la cifra zecilor: 0–4 în jos, 5–9 în sus."
+  ],
+  [
+   "Rotunjește la sute: 587",
+   "600",
+   [
+    "500",
+    "590",
+    "587"
+   ],
+   "La sute ne uităm la cifra zecilor: 0–4 în jos, 5–9 în sus."
+  ],
+  [
+   "Rotunjește la sute: 788",
+   "800",
+   [
+    "700",
+    "790",
+    "788"
+   ],
+   "La sute ne uităm la cifra zecilor: 0–4 în jos, 5–9 în sus."
+  ],
+  [
+   "Rotunjește la sute: 634",
+   "600",
+   [
+    "700",
+    "630",
+    "634"
+   ],
+   "La sute ne uităm la cifra zecilor: 0–4 în jos, 5–9 în sus."
+  ],
+  [
+   "Rotunjește la sute: 557",
+   "600",
+   [
+    "500",
+    "560",
+    "557"
+   ],
+   "La sute ne uităm la cifra zecilor: 0–4 în jos, 5–9 în sus."
+  ],
+  [
+   "Rotunjește la sute: 816",
+   "800",
+   [
+    "900",
+    "820",
+    "816"
+   ],
+   "La sute ne uităm la cifra zecilor: 0–4 în jos, 5–9 în sus."
+  ],
+  [
+   "Rotunjește la sute: 641",
+   "600",
+   [
+    "700",
+    "640",
+    "641"
+   ],
+   "La sute ne uităm la cifra zecilor: 0–4 în jos, 5–9 în sus."
+  ],
+  [
+   "Rotunjește la sute: 877",
+   "900",
+   [
+    "800",
+    "880",
+    "877"
+   ],
+   "La sute ne uităm la cifra zecilor: 0–4 în jos, 5–9 în sus."
+  ],
+  [
+   "Rotunjește la zeci: 858",
+   "860",
+   [
+    "850",
+    "900",
+    "858"
+   ],
+   "La zeci ne uităm la unități: 0–4 în jos, 5–9 în sus."
+  ],
+  [
+   "Rotunjește la zeci: 849",
+   "850",
+   [
+    "840",
+    "800",
+    "849"
+   ],
+   "La zeci ne uităm la unități: 0–4 în jos, 5–9 în sus."
+  ],
+  [
+   "Rotunjește la zeci: 689",
+   "690",
+   [
+    "680",
+    "700",
+    "689"
+   ],
+   "La zeci ne uităm la unități: 0–4 în jos, 5–9 în sus."
+  ],
+  [
+   "Rotunjește la zeci: 177",
+   "180",
+   [
+    "170",
+    "200",
+    "177"
+   ],
+   "La zeci ne uităm la unități: 0–4 în jos, 5–9 în sus."
+  ],
+  [
+   "Rotunjește la zeci: 459",
+   "460",
+   [
+    "450",
+    "500",
+    "459"
+   ],
+   "La zeci ne uităm la unități: 0–4 în jos, 5–9 în sus."
+  ],
+  [
+   "Rotunjește la zeci: 497",
+   "500",
+   [
+    "490",
+    "600",
+    "497"
+   ],
+   "La zeci ne uităm la unități: 0–4 în jos, 5–9 în sus."
+  ],
+  [
+   "Rotunjim la sute și estimăm: cam cât fac 594 + 167?",
+   "800",
+   [
+    "900",
+    "700",
+    "1000"
+   ],
+   "594 ≈ 600, 167 ≈ 200, deci cam 800."
+  ],
+  [
+   "Rotunjim la sute și estimăm: cam cât fac 384 + 194?",
+   "600",
+   [
+    "700",
+    "500",
+    "800"
+   ],
+   "384 ≈ 400, 194 ≈ 200, deci cam 600."
+  ],
+  [
+   "Rotunjim la sute și estimăm: cam cât fac 214 + 233?",
+   "400",
+   [
+    "500",
+    "300",
+    "600"
+   ],
+   "214 ≈ 200, 233 ≈ 200, deci cam 400."
+  ],
+  [
+   "Rotunjim la sute și estimăm: cam cât fac 661 + 291?",
+   "1000",
+   [
+    "1100",
+    "900",
+    "952"
+   ],
+   "661 ≈ 700, 291 ≈ 300, deci cam 1000."
+  ],
+  [
+   "Rotunjim la sute și estimăm: cam cât fac 305 + 589?",
+   "900",
+   [
+    "1000",
+    "800",
+    "1100"
+   ],
+   "305 ≈ 300, 589 ≈ 600, deci cam 900."
+  ],
+  [
+   "Rotunjim la sute și estimăm: cam cât fac 733 + 197?",
+   "900",
+   [
+    "1000",
+    "800",
+    "1100"
+   ],
+   "733 ≈ 700, 197 ≈ 200, deci cam 900."
+  ],
+  [
+   "Rotunjim la sute și estimăm: cam cât fac 672 + 132?",
+   "800",
+   [
+    "900",
+    "700",
+    "1000"
+   ],
+   "672 ≈ 700, 132 ≈ 100, deci cam 800."
+  ],
+  [
+   "Rotunjim la sute și estimăm: cam cât fac 639 + 272?",
+   "900",
+   [
+    "1000",
+    "800",
+    "1100"
+   ],
+   "639 ≈ 600, 272 ≈ 300, deci cam 900."
+  ],
+  [
+   "Rotunjim la zeci și estimăm: cam cât fac 250 + 13?",
+   "260",
+   [
+    "270",
+    "250",
+    "280"
+   ],
+   "250 ≈ 250, 13 ≈ 10, deci cam 260."
+  ],
+  [
+   "Rotunjim la zeci și estimăm: cam cât fac 289 + 47?",
+   "340",
+   [
+    "350",
+    "330",
+    "360"
+   ],
+   "289 ≈ 290, 47 ≈ 50, deci cam 340."
+  ],
+  [
+   "Rotunjim la zeci și estimăm: cam cât fac 428 + 77?",
+   "510",
+   [
+    "520",
+    "500",
+    "530"
+   ],
+   "428 ≈ 430, 77 ≈ 80, deci cam 510."
+  ],
+  [
+   "Rotunjim la zeci și estimăm: cam cât fac 589 + 89?",
+   "680",
+   [
+    "690",
+    "670",
+    "700"
+   ],
+   "589 ≈ 590, 89 ≈ 90, deci cam 680."
+  ],
+  [
+   "Rotunjim la zeci și estimăm: cam cât fac 28 + 64?",
+   "90",
+   [
+    "100",
+    "80",
+    "110"
+   ],
+   "28 ≈ 30, 64 ≈ 60, deci cam 90."
+  ],
+  [
+   "Rotunjim la zeci și estimăm: cam cât fac 664 + 88?",
+   "750",
+   [
+    "760",
+    "740",
+    "770"
+   ],
+   "664 ≈ 660, 88 ≈ 90, deci cam 750."
+  ],
+  [
+   "Rotunjește la sute: 438. Cele 8 unități trag numărul în sus?",
+   "nu",
+   [
+    "da"
+   ],
+   "La sute decide doar cifra zecilor: 3, deci în jos."
+  ],
+  [
+   "350 rotunjit la sute este 400.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Cifra zecilor este 5, deci rotunjim în sus."
+  ],
+  [
+   "749 rotunjit la sute este 800.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Cifra zecilor este 4, deci rotunjim în jos: 700."
+  ],
+  [
+   "995 rotunjit la zeci este 1000.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Unitățile sunt 5, deci în sus: 1000."
+  ],
+  [
+   "Rotunjește la zeci: 996",
+   "1000",
+   [
+    "990",
+    "900",
+    "999"
+   ],
+   "Unitățile sunt 6: rotunjim în sus, la 1000."
+  ],
+  [
+   "Rotunjește la sute: 960",
+   "1000",
+   [
+    "900",
+    "970",
+    "960"
+   ],
+   "Zecile sunt 6: rotunjim în sus, la 1000."
+  ]
+ ],
+ "greu": [
+  [
+   "Care număr, rotunjit la zeci, dă 800?",
+   "801",
+   [
+    "792",
+    "807",
+    "794"
+   ],
+   "La zeci ne uităm la unități: 0–4 în jos, 5–9 în sus."
+  ],
+  [
+   "Care număr, rotunjit la zeci, dă 700?",
+   "699",
+   [
+    "706",
+    "694",
+    "705"
+   ],
+   "La zeci ne uităm la unități: 0–4 în jos, 5–9 în sus."
+  ],
+  [
+   "Care număr, rotunjit la zeci, dă 530?",
+   "528",
+   [
+    "522",
+    "535",
+    "537"
+   ],
+   "La zeci ne uităm la unități: 0–4 în jos, 5–9 în sus."
+  ],
+  [
+   "Care număr, rotunjit la zeci, dă 970?",
+   "971",
+   [
+    "977",
+    "976",
+    "962"
+   ],
+   "La zeci ne uităm la unități: 0–4 în jos, 5–9 în sus."
+  ],
+  [
+   "Care număr, rotunjit la zeci, dă 680?",
+   "679",
+   [
+    "686",
+    "685",
+    "672"
+   ],
+   "La zeci ne uităm la unități: 0–4 în jos, 5–9 în sus."
+  ],
+  [
+   "Care număr, rotunjit la zeci, dă 320?",
+   "323",
+   [
+    "327",
+    "312",
+    "325"
+   ],
+   "La zeci ne uităm la unități: 0–4 în jos, 5–9 în sus."
+  ],
+  [
+   "Care număr, rotunjit la zeci, dă 350?",
+   "345",
+   [
+    "356",
+    "342",
+    "344"
+   ],
+   "La zeci ne uităm la unități: 0–4 în jos, 5–9 în sus."
+  ],
+  [
+   "Care număr, rotunjit la zeci, dă 180?",
+   "183",
+   [
+    "174",
+    "185",
+    "187"
+   ],
+   "La zeci ne uităm la unități: 0–4 în jos, 5–9 în sus."
+  ],
+  [
+   "Care număr, rotunjit la sute, dă 900?",
+   "873",
+   [
+    "849",
+    "950",
+    "963"
+   ],
+   "La sute ne uităm la cifra zecilor: 0–4 în jos, 5–9 în sus."
+  ],
+  [
+   "Care număr, rotunjit la sute, dă 800?",
+   "825",
+   [
+    "850",
+    "749",
+    "730"
+   ],
+   "La sute ne uităm la cifra zecilor: 0–4 în jos, 5–9 în sus."
+  ],
+  [
+   "Care număr, rotunjit la sute, dă 300?",
+   "270",
+   [
+    "363",
+    "355",
+    "350"
+   ],
+   "La sute ne uităm la cifra zecilor: 0–4 în jos, 5–9 în sus."
+  ],
+  [
+   "Care număr, rotunjit la sute, dă 900?",
+   "925",
+   [
+    "812",
+    "950",
+    "955"
+   ],
+   "La sute ne uităm la cifra zecilor: 0–4 în jos, 5–9 în sus."
+  ],
+  [
+   "Care număr, rotunjit la sute, dă 400?",
+   "438",
+   [
+    "450",
+    "312",
+    "330"
+   ],
+   "La sute ne uităm la cifra zecilor: 0–4 în jos, 5–9 în sus."
+  ],
+  [
+   "Care număr, rotunjit la sute, dă 500?",
+   "470",
+   [
+    "555",
+    "449",
+    "563"
+   ],
+   "La sute ne uităm la cifra zecilor: 0–4 în jos, 5–9 în sus."
+  ],
+  [
+   "Care număr NU se rotunjește la 300, la sute?",
+   "232",
+   [
+    "312",
+    "323",
+    "293"
+   ],
+   "La sute ne uităm la cifra zecilor: 0–4 în jos, 5–9 în sus."
+  ],
+  [
+   "Care număr NU se rotunjește la 900, la sute?",
+   "977",
+   [
+    "893",
+    "866",
+    "949"
+   ],
+   "La sute ne uităm la cifra zecilor: 0–4 în jos, 5–9 în sus."
+  ],
+  [
+   "Care număr NU se rotunjește la 200, la sute?",
+   "277",
+   [
+    "249",
+    "212",
+    "193"
+   ],
+   "La sute ne uităm la cifra zecilor: 0–4 în jos, 5–9 în sus."
+  ],
+  [
+   "Care număr NU se rotunjește la 600, la sute?",
+   "549",
+   [
+    "593",
+    "612",
+    "649"
+   ],
+   "La sute ne uităm la cifra zecilor: 0–4 în jos, 5–9 în sus."
+  ],
+  [
+   "Care număr NU se rotunjește la 300, la sute?",
+   "249",
+   [
+    "323",
+    "266",
+    "293"
+   ],
+   "La sute ne uităm la cifra zecilor: 0–4 în jos, 5–9 în sus."
+  ],
+  [
+   "Care număr NU se rotunjește la 900, la sute?",
+   "961",
+   [
+    "912",
+    "949",
+    "866"
+   ],
+   "La sute ne uităm la cifra zecilor: 0–4 în jos, 5–9 în sus."
+  ],
+  [
+   "Rotunjește numărul 393 o dată la zeci și o dată la sute. Ce numere obții?",
+   "390 și 400",
+   [
+    "390 și 300",
+    "400 și 400",
+    "393 și 400"
+   ],
+   "393 ≈ 390 (la zeci) și ≈ 400 (la sute)."
+  ],
+  [
+   "Rotunjește numărul 313 o dată la zeci și o dată la sute. Ce numere obții?",
+   "310 și 300",
+   [
+    "310 și 400",
+    "320 și 300",
+    "313 și 300"
+   ],
+   "313 ≈ 310 (la zeci) și ≈ 300 (la sute)."
+  ],
+  [
+   "Rotunjește numărul 169 o dată la zeci și o dată la sute. Ce numere obții?",
+   "170 și 200",
+   [
+    "170 și 100",
+    "160 și 200",
+    "169 și 200"
+   ],
+   "169 ≈ 170 (la zeci) și ≈ 200 (la sute)."
+  ],
+  [
+   "Rotunjește numărul 114 o dată la zeci și o dată la sute. Ce numere obții?",
+   "110 și 100",
+   [
+    "110 și 200",
+    "120 și 100",
+    "114 și 100"
+   ],
+   "114 ≈ 110 (la zeci) și ≈ 100 (la sute)."
+  ],
+  [
+   "Rotunjește numărul 261 o dată la zeci și o dată la sute. Ce numere obții?",
+   "260 și 300",
+   [
+    "260 și 200",
+    "270 și 300",
+    "261 și 300"
+   ],
+   "261 ≈ 260 (la zeci) și ≈ 300 (la sute)."
+  ],
+  [
+   "Rotunjește numărul 708 o dată la zeci și o dată la sute. Ce numere obții?",
+   "710 și 700",
+   [
+    "710 și 800",
+    "700 și 700",
+    "708 și 700"
+   ],
+   "708 ≈ 710 (la zeci) și ≈ 700 (la sute)."
+  ],
+  [
+   "O trotinetă costă 301 lei, iar o cască 99 de lei. Cam câți lei plătim pe amândouă?",
+   "cam 400 de lei",
+   [
+    "cam 500 de lei",
+    "cam 300 de lei",
+    "cam 600 de lei"
+   ],
+   "Rotunjim: 301 ≈ 300, 99 ≈ 100. 300 + 100 = 400.",
+   "🛴"
+  ],
+  [
+   "Un ghiozdan costă 302 lei, iar o pereche de pantofi 103 lei. Cam câți lei plătim pe amândouă?",
+   "cam 400 de lei",
+   [
+    "cam 500 de lei",
+    "cam 300 de lei",
+    "cam 600 de lei"
+   ],
+   "Rotunjim: 302 ≈ 300, 103 ≈ 100. 300 + 100 = 400.",
+   "🎒"
+  ],
+  [
+   "O tabletă costă 601 lei, iar o husă 303 lei. Cam câți lei plătim pe amândouă?",
+   "cam 900 de lei",
+   [
+    "cam 1000 de lei",
+    "cam 800 de lei",
+    "cam 1100 de lei"
+   ],
+   "Rotunjim: 601 ≈ 600, 303 ≈ 300. 600 + 300 = 900.",
+   "📱"
+  ],
+  [
+   "O chitară costă 199 de lei, iar un pupitru 203 lei. Cam câți lei plătim pe amândouă?",
+   "cam 400 de lei",
+   [
+    "cam 500 de lei",
+    "cam 300 de lei",
+    "cam 600 de lei"
+   ],
+   "Rotunjim: 199 ≈ 200, 203 ≈ 200. 200 + 200 = 400.",
+   "🎸"
+  ],
+  [
+   "Un ghiozdan costă 104 lei, iar o pereche de pantofi 205 lei. Cam câți lei plătim pe amândouă?",
+   "cam 300 de lei",
+   [
+    "cam 400 de lei",
+    "cam 200 de lei",
+    "cam 500 de lei"
+   ],
+   "Rotunjim: 104 ≈ 100, 205 ≈ 200. 100 + 200 = 300.",
+   "🎒"
+  ],
+  [
+   "O trotinetă costă 202 lei, iar o cască 299 de lei. Cam câți lei plătim pe amândouă?",
+   "cam 500 de lei",
+   [
+    "cam 600 de lei",
+    "cam 400 de lei",
+    "cam 700 de lei"
+   ],
+   "Rotunjim: 202 ≈ 200, 299 ≈ 300. 200 + 300 = 500.",
+   "🛴"
+  ],
+  [
+   "O trotinetă costă 402 lei, iar o cască 299 de lei. Cam câți lei plătim pe amândouă?",
+   "cam 700 de lei",
+   [
+    "cam 800 de lei",
+    "cam 600 de lei",
+    "cam 900 de lei"
+   ],
+   "Rotunjim: 402 ≈ 400, 299 ≈ 300. 400 + 300 = 700.",
+   "🛴"
+  ],
+  [
+   "O chitară costă 501 lei, iar un pupitru 99 de lei. Cam câți lei plătim pe amândouă?",
+   "cam 600 de lei",
+   [
+    "cam 700 de lei",
+    "cam 500 de lei",
+    "cam 800 de lei"
+   ],
+   "Rotunjim: 501 ≈ 500, 99 ≈ 100. 500 + 100 = 600.",
+   "🎸"
+  ],
+  [
+   "O trotinetă costă 501 lei, iar o cască 103 lei. Cam câți lei plătim pe amândouă?",
+   "cam 600 de lei",
+   [
+    "cam 700 de lei",
+    "cam 500 de lei",
+    "cam 800 de lei"
+   ],
+   "Rotunjim: 501 ≈ 500, 103 ≈ 100. 500 + 100 = 600.",
+   "🛴"
+  ],
+  [
+   "O chitară costă 403 lei, iar un pupitru 96 de lei. Cam câți lei plătim pe amândouă?",
+   "cam 500 de lei",
+   [
+    "cam 600 de lei",
+    "cam 400 de lei",
+    "cam 700 de lei"
+   ],
+   "Rotunjim: 403 ≈ 400, 96 ≈ 100. 400 + 100 = 500.",
+   "🎸"
+  ],
+  [
+   "Un ghiozdan costă 398 de lei, iar o pereche de pantofi 203 lei. Cam câți lei plătim pe amândouă?",
+   "cam 600 de lei",
+   [
+    "cam 700 de lei",
+    "cam 500 de lei",
+    "cam 800 de lei"
+   ],
+   "Rotunjim: 398 ≈ 400, 203 ≈ 200. 400 + 200 = 600.",
+   "🎒"
+  ],
+  [
+   "Un cort costă 203 lei, iar un sac de dormit 103 lei. Cam câți lei plătim pe amândouă?",
+   "cam 300 de lei",
+   [
+    "cam 400 de lei",
+    "cam 200 de lei",
+    "cam 500 de lei"
+   ],
+   "Rotunjim: 203 ≈ 200, 103 ≈ 100. 200 + 100 = 300.",
+   "⛺"
+  ],
+  [
+   "Rotunjim la sute și estimăm: cam cât fac 898 − 102?",
+   "800",
+   [
+    "900",
+    "700",
+    "1000"
+   ],
+   "898 ≈ 900, 102 ≈ 100: 900 − 100 = 800."
+  ],
+  [
+   "Rotunjim la sute și estimăm: cam cât fac 411 − 114?",
+   "300",
+   [
+    "400",
+    "200",
+    "500"
+   ],
+   "411 ≈ 400, 114 ≈ 100: 400 − 100 = 300."
+  ],
+  [
+   "Rotunjim la sute și estimăm: cam cât fac 411 − 197?",
+   "200",
+   [
+    "300",
+    "100",
+    "600"
+   ],
+   "411 ≈ 400, 197 ≈ 200: 400 − 200 = 200."
+  ],
+  [
+   "Rotunjim la sute și estimăm: cam cât fac 611 − 102?",
+   "500",
+   [
+    "600",
+    "400",
+    "700"
+   ],
+   "611 ≈ 600, 102 ≈ 100: 600 − 100 = 500."
+  ],
+  [
+   "Rotunjim la sute și estimăm: cam cât fac 694 − 314?",
+   "400",
+   [
+    "500",
+    "300",
+    "1000"
+   ],
+   "694 ≈ 700, 314 ≈ 300: 700 − 300 = 400."
+  ],
+  [
+   "Rotunjim la sute și estimăm: cam cât fac 898 − 302?",
+   "600",
+   [
+    "700",
+    "500",
+    "800"
+   ],
+   "898 ≈ 900, 302 ≈ 300: 900 − 300 = 600."
+  ],
+  [
+   "Care este cel mai mic număr care, rotunjit la zeci, dă 350?",
+   "345",
+   [
+    "340",
+    "346",
+    "349"
+   ],
+   "345 are 5 unități, deci se rotunjește în sus, la 350."
+  ],
+  [
+   "Care este cel mai mare număr care, rotunjit la zeci, dă 350?",
+   "354",
+   [
+    "355",
+    "359",
+    "350"
+   ],
+   "354 are 4 unități, deci se rotunjește în jos, la 350."
+  ],
+  [
+   "Care este cel mai mic număr care, rotunjit la sute, dă 600?",
+   "550",
+   [
+    "500",
+    "551",
+    "560"
+   ],
+   "Cifra zecilor 5 rotunjește în sus."
+  ],
+  [
+   "Care este cel mai mare număr care, rotunjit la sute, dă 600?",
+   "649",
+   [
+    "650",
+    "699",
+    "640"
+   ],
+   "La 650 am rotunji deja la 700."
+  ],
+  [
+   "Câte numere, rotunjite la zeci, dau 80?",
+   "10",
+   [
+    "9",
+    "5",
+    "11"
+   ],
+   "De la 75 la 84: zece numere."
+  ],
+  [
+   "Andrei a estimat 412 + 289 ≈ 700. A estimat bine?",
+   "da",
+   [
+    "nu"
+   ],
+   "412 ≈ 400, 289 ≈ 300, 400 + 300 = 700."
+  ],
+  [
+   "Ioana a estimat 351 + 248 ≈ 500. A estimat bine?",
+   "nu",
+   [
+    "da"
+   ],
+   "351 ≈ 400, 248 ≈ 200, deci cam 600."
+  ],
+  [
+   "Un număr rotunjit la sute dă 500 și are cifra zecilor 7. Care este cifra sutelor?",
+   "4",
+   [
+    "5",
+    "6",
+    "7"
+   ],
+   "Zecile 7 rotunjesc în sus, deci numărul este de forma 47_."
+  ],
+  [
+   "Un număr rotunjit la zeci dă 230 și are cifra unităților 6. Care este numărul?",
+   "226",
+   [
+    "236",
+    "234",
+    "230"
+   ],
+   "226 se rotunjește în sus, la 230."
+  ],
+  [
+   "La un concert au venit 487 de oameni. Cam câți oameni au venit, rotunjit la sute?",
+   "cam 500",
+   [
+    "cam 400",
+    "cam 490",
+    "cam 480"
+   ],
+   "Zecile 8 rotunjesc în sus: 500.",
+   "🎵"
+  ],
+  [
+   "O carte are 263 de pagini. Cam câte pagini are, rotunjit la zeci?",
+   "cam 260",
+   [
+    "cam 270",
+    "cam 300",
+    "cam 200"
+   ],
+   "Unitățile 3 rotunjesc în jos.",
+   "📖"
+  ]
+ ]
+}

@@ -1,0 +1,1957 @@
+{
+ "id": "4-matematica-siruri-regularitati",
+ "titlu": "Șiruri, reguli și corespondențe între numere",
+ "clasa": 4,
+ "materie": "matematica",
+ "usor": [
+  [
+   "Șirul scade. Ce număr urmează? 10 000, 9 000, 8 000, ___",
+   "7 000",
+   [
+    "9 000",
+    "6 000",
+    "7 100"
+   ],
+   "Scădem pasul 1 000: 8 000 − 1 000 = 7 000.",
+   "🔢"
+  ],
+  [
+   "Șirul scade. Ce număr urmează? 350 000, 300 000, 250 000, ___",
+   "200 000",
+   [
+    "300 000",
+    "150 000",
+    "210 000"
+   ],
+   "Scădem pasul 50 000: 250 000 − 50 000 = 200 000.",
+   "🔢"
+  ],
+  [
+   "Care este pasul șirului: 150 000, 175 000, 200 000, 225 000?",
+   "25 000",
+   [
+    "250 000",
+    "2 500",
+    "50 000"
+   ],
+   "Pasul este diferența dintre doi vecini: 175 000 − 150 000 = 25 000.",
+   "👣"
+  ],
+  [
+   "Tabel: 1 → 5, 2 → 10, 3 → 15. Ce corespunde lui 12?",
+   "60",
+   [
+    "17",
+    "65",
+    "64"
+   ],
+   "Regula este „înmulțim cu 5”: 12 × 5 = 60.",
+   "↔️"
+  ],
+  [
+   "Ce număr urmează? 2 000, 4 000, 6 000, ___",
+   "8 000",
+   [
+    "10 000",
+    "4 000",
+    "6 200"
+   ],
+   "Pasul este 2 000: 6 000 + 2 000 = 8 000.",
+   "🔢"
+  ],
+  [
+   "Ce număr lipsește? 34 000, 35 000, ___, 37 000, 38 000",
+   "36 000",
+   [
+    "36 500",
+    "38 000",
+    "35 100"
+   ],
+   "Pasul este 1 000: 35 000 + 1 000 = 36 000.",
+   "🧩"
+  ],
+  [
+   "Care este pasul șirului: 500, 1 000, 1 500, 2 000?",
+   "500",
+   [
+    "5 000",
+    "50",
+    "1 000"
+   ],
+   "Pasul este diferența dintre doi vecini: 1 000 − 500 = 500.",
+   "👣"
+  ],
+  [
+   "Un șir în care termenii scad este…",
+   "descrescător",
+   [
+    "crescător",
+    "egal",
+    "rotund"
+   ],
+   "Când termenii scad, șirul este descrescător.",
+   "📉"
+  ],
+  [
+   "Ce număr urmează? 4 000, 5 000, 6 000, ___",
+   "7 000",
+   [
+    "8 000",
+    "5 000",
+    "6 100"
+   ],
+   "Pasul este 1 000: 6 000 + 1 000 = 7 000.",
+   "🔢"
+  ],
+  [
+   "Numărăm din 250 000 în 250 000: 250 000, 500 000, 750 000, ___",
+   "1 000 000",
+   [
+    "800 000",
+    "950 000",
+    "100 000"
+   ],
+   "Următorul termen este 750 000 + 250 000 = 1 000 000.",
+   "🔢"
+  ],
+  [
+   "Ce număr urmează? 80 000, 90 000, 100 000, ___",
+   "110 000",
+   [
+    "120 000",
+    "90 000",
+    "101 000"
+   ],
+   "Pasul este 10 000: 100 000 + 10 000 = 110 000.",
+   "🔢"
+  ],
+  [
+   "Tabel: 1 → 2, 2 → 4, 3 → 6. Ce corespunde lui 7?",
+   "14",
+   [
+    "9",
+    "16",
+    "15"
+   ],
+   "Regula este „înmulțim cu 2”: 7 × 2 = 14.",
+   "↔️"
+  ],
+  [
+   "Șirul 33 000, 32 000, 31 000, 30 000 este…",
+   "descrescător",
+   [
+    "crescător",
+    "cu toți termenii egali",
+    "fără nicio regulă"
+   ],
+   "Termenii scad, deci șirul este descrescător.",
+   "📉"
+  ],
+  [
+   "Care este pasul șirului: 14 000, 16 000, 18 000, 20 000?",
+   "2 000",
+   [
+    "20 000",
+    "200",
+    "4 000"
+   ],
+   "Pasul este diferența dintre doi vecini: 16 000 − 14 000 = 2 000.",
+   "👣"
+  ],
+  [
+   "În șirul 130 000, 140 000, 150 000, 160 000, ce termen stă pe locul 2?",
+   "140 000",
+   [
+    "130 000",
+    "150 000",
+    "2"
+   ],
+   "Numărăm de la primul termen: pe locul 2 stă 140 000.",
+   "📍"
+  ],
+  [
+   "O zi are 24 de ore. Câte ore au 2 zile?",
+   "48",
+   [
+    "26",
+    "42",
+    "24"
+   ],
+   "Regula zile → ore este „înmulțim cu 24”: 2 × 24 = 48.",
+   "🕐"
+  ],
+  [
+   "Șirul scade. Ce număr urmează? 8 000, 7 000, 6 000, ___",
+   "5 000",
+   [
+    "7 000",
+    "4 000",
+    "5 100"
+   ],
+   "Scădem pasul 1 000: 6 000 − 1 000 = 5 000.",
+   "🔢"
+  ],
+  [
+   "În șirul 5 000, 10 000, 15 000, 20 000 pasul este 5 000.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Fiecare termen este cu 5 000 mai mare decât cel dinainte.",
+   "👣"
+  ],
+  [
+   "Ce număr urmează? 2 000, 3 000, 4 000, ___",
+   "5 000",
+   [
+    "6 000",
+    "3 000",
+    "4 100"
+   ],
+   "Pasul este 1 000: 4 000 + 1 000 = 5 000.",
+   "🔢"
+  ],
+  [
+   "Ce figură urmează? 🔺 🔵 🟩 🔺 🔵 🟩 🔺 🔵 ___",
+   "🟩",
+   [
+    "🔺",
+    "🔵",
+    "⭐"
+   ],
+   "Motivul este triunghi, cerc, pătrat; după cerc vine pătratul."
+  ],
+  [
+   "Ce număr urmează? 10 000, 20 000, 30 000, ___",
+   "40 000",
+   [
+    "50 000",
+    "20 000",
+    "31 000"
+   ],
+   "Pasul este 10 000: 30 000 + 10 000 = 40 000.",
+   "🔢"
+  ],
+  [
+   "Ce înseamnă o corespondență între numere?",
+   "perechi legate printr-o regulă",
+   [
+    "numere scrise în ordine",
+    "numere egale între ele",
+    "numere fără nicio legătură"
+   ],
+   "Fiecărui număr îi corespunde perechea lui, după o regulă.",
+   "↔️"
+  ],
+  [
+   "Ce număr urmează? 14 000, 16 000, 18 000, ___",
+   "20 000",
+   [
+    "22 000",
+    "16 000",
+    "18 200"
+   ],
+   "Pasul este 2 000: 18 000 + 2 000 = 20 000.",
+   "🔢"
+  ],
+  [
+   "Ce număr urmează? 60 000, 70 000, 80 000, ___",
+   "90 000",
+   [
+    "100 000",
+    "70 000",
+    "81 000"
+   ],
+   "Pasul este 10 000: 80 000 + 10 000 = 90 000.",
+   "🔢"
+  ],
+  [
+   "Ce număr lipsește? 6 500, 7 000, ___, 8 000, 8 500",
+   "7 500",
+   [
+    "7 750",
+    "8 500",
+    "7 050"
+   ],
+   "Pasul este 500: 7 000 + 500 = 7 500.",
+   "🧩"
+  ],
+  [
+   "Tabel: 1 → 2, 2 → 4, 3 → 6. Ce corespunde lui 8?",
+   "16",
+   [
+    "10",
+    "18",
+    "17"
+   ],
+   "Regula este „înmulțim cu 2”: 8 × 2 = 16.",
+   "↔️"
+  ],
+  [
+   "Ce număr lipsește? 28 000, 29 000, ___, 31 000, 32 000",
+   "30 000",
+   [
+    "30 500",
+    "32 000",
+    "29 100"
+   ],
+   "Pasul este 1 000: 29 000 + 1 000 = 30 000.",
+   "🧩"
+  ],
+  [
+   "Ce număr lipsește? 9 000, 10 000, ___, 12 000, 13 000",
+   "11 000",
+   [
+    "11 500",
+    "13 000",
+    "10 100"
+   ],
+   "Pasul este 1 000: 10 000 + 1 000 = 11 000.",
+   "🧩"
+  ],
+  [
+   "Grupul de figuri care se repetă într-o regularitate se numește…",
+   "motiv",
+   [
+    "pas",
+    "termen",
+    "rest"
+   ],
+   "Motivul este grupul care se repetă mereu la fel.",
+   "🔁"
+  ],
+  [
+   "Ce urmează? ⭐ ⭐ 🌙 ⭐ ⭐ 🌙 ⭐ ___",
+   "⭐",
+   [
+    "🌙",
+    "☀️",
+    "🌟"
+   ],
+   "Motivul este stea, stea, lună; după prima stea vine a doua stea."
+  ],
+  [
+   "O mașină de numere adună 20. Intră 120. Ce iese?",
+   "140",
+   [
+    "2 400",
+    "141",
+    "100"
+   ],
+   "Mașina adaugă 20: 120 + 20 = 140.",
+   "⚙️"
+  ],
+  [
+   "Rândul 1 are 1 pătrățel, rândul 2 are 3, rândul 3 are 5. Câte are rândul 4?",
+   "7",
+   [
+    "6",
+    "8",
+    "9"
+   ],
+   "La fiecare rând nou punem încă 2 pătrățele: 5 + 2 = 7.",
+   "🟦"
+  ],
+  [
+   "Șirul 80 000, 70 000, 60 000 este crescător.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Termenii scad, deci șirul este descrescător.",
+   "📉"
+  ],
+  [
+   "Șirul 150 000, 145 000, 140 000, 135 000 este…",
+   "descrescător",
+   [
+    "crescător",
+    "cu toți termenii egali",
+    "fără nicio regulă"
+   ],
+   "Termenii scad, deci șirul este descrescător.",
+   "📉"
+  ],
+  [
+   "Care este pasul șirului: 15 000, 20 000, 25 000, 30 000?",
+   "5 000",
+   [
+    "50 000",
+    "500",
+    "10 000"
+   ],
+   "Pasul este diferența dintre doi vecini: 20 000 − 15 000 = 5 000.",
+   "👣"
+  ],
+  [
+   "În șirul 95 000, 100 000, 105 000, 110 000, ce termen stă pe locul 3?",
+   "105 000",
+   [
+    "100 000",
+    "110 000",
+    "3"
+   ],
+   "Numărăm de la primul termen: pe locul 3 stă 105 000.",
+   "📍"
+  ],
+  [
+   "Ce număr lipsește? 29 000, 30 000, ___, 32 000, 33 000",
+   "31 000",
+   [
+    "31 500",
+    "33 000",
+    "30 100"
+   ],
+   "Pasul este 1 000: 30 000 + 1 000 = 31 000.",
+   "🧩"
+  ],
+  [
+   "În șirul 25 000, 30 000, 35 000, 40 000, ce termen stă pe locul 2?",
+   "30 000",
+   [
+    "25 000",
+    "35 000",
+    "2"
+   ],
+   "Numărăm de la primul termen: pe locul 2 stă 30 000.",
+   "📍"
+  ],
+  [
+   "Șirul scade. Ce număr urmează? 12 000, 10 000, 8 000, ___",
+   "6 000",
+   [
+    "10 000",
+    "4 000",
+    "6 100"
+   ],
+   "Scădem pasul 2 000: 8 000 − 2 000 = 6 000.",
+   "🔢"
+  ],
+  [
+   "Ce număr urmează? 160 000, 180 000, 200 000, ___",
+   "220 000",
+   [
+    "240 000",
+    "180 000",
+    "202 000"
+   ],
+   "Pasul este 20 000: 200 000 + 20 000 = 220 000.",
+   "🔢"
+  ],
+  [
+   "Șirul scade. Ce număr urmează? 400 000, 350 000, 300 000, ___",
+   "250 000",
+   [
+    "350 000",
+    "200 000",
+    "260 000"
+   ],
+   "Scădem pasul 50 000: 300 000 − 50 000 = 250 000.",
+   "🔢"
+  ],
+  [
+   "O mașină de numere adună 5. Intră 120. Ce iese?",
+   "125",
+   [
+    "600",
+    "126",
+    "115"
+   ],
+   "Mașina adaugă 5: 120 + 5 = 125.",
+   "⚙️"
+  ],
+  [
+   "Șirul 21 000, 22 000, 23 000, 24 000 este…",
+   "crescător",
+   [
+    "descrescător",
+    "cu toți termenii egali",
+    "fără nicio regulă"
+   ],
+   "Termenii cresc, deci șirul este crescător.",
+   "📈"
+  ],
+  [
+   "Care este pasul șirului: 410 000, 610 000, 810 000, 1 010 000?",
+   "200 000",
+   [
+    "20 000",
+    "400 000",
+    "201 000"
+   ],
+   "Pasul este diferența dintre doi vecini: 610 000 − 410 000 = 200 000.",
+   "👣"
+  ],
+  [
+   "Diferența dintre doi termeni vecini ai unui șir se numește…",
+   "pas",
+   [
+    "termen",
+    "sumă",
+    "loc"
+   ],
+   "Pasul ne arată cu cât crește sau scade șirul de la un termen la altul.",
+   "👣"
+  ],
+  [
+   "Tabel: 1 → 10, 2 → 20, 3 → 30. Ce corespunde lui 9?",
+   "90",
+   [
+    "19",
+    "100",
+    "99"
+   ],
+   "Regula este „înmulțim cu 10”: 9 × 10 = 90.",
+   "↔️"
+  ],
+  [
+   "Ce urmează? 🍎 🍐 🍐 🍎 🍐 🍐 🍎 ___",
+   "🍐",
+   [
+    "🍎",
+    "🍊",
+    "🍌"
+   ],
+   "Motivul este măr, pară, pară."
+  ],
+  [
+   "Șirul scade. Ce număr urmează? 125 000, 100 000, 75 000, ___",
+   "50 000",
+   [
+    "100 000",
+    "25 000",
+    "51 000"
+   ],
+   "Scădem pasul 25 000: 75 000 − 25 000 = 50 000.",
+   "🔢"
+  ],
+  [
+   "Ce număr urmează? 70 000, 80 000, 90 000, ___",
+   "100 000",
+   [
+    "110 000",
+    "80 000",
+    "91 000"
+   ],
+   "Pasul este 10 000: 90 000 + 10 000 = 100 000.",
+   "🔢"
+  ],
+  [
+   "Care este pasul șirului: 400 000, 600 000, 800 000, 1 000 000?",
+   "200 000",
+   [
+    "20 000",
+    "400 000",
+    "201 000"
+   ],
+   "Pasul este diferența dintre doi vecini: 600 000 − 400 000 = 200 000.",
+   "👣"
+  ],
+  [
+   "Care este pasul șirului: 104 000, 106 000, 108 000, 110 000?",
+   "2 000",
+   [
+    "20 000",
+    "200",
+    "4 000"
+   ],
+   "Pasul este diferența dintre doi vecini: 106 000 − 104 000 = 2 000.",
+   "👣"
+  ],
+  [
+   "O mașină de numere adună 50. Intră 30. Ce iese?",
+   "80",
+   [
+    "1 500",
+    "81",
+    "130"
+   ],
+   "Mașina adaugă 50: 30 + 50 = 80.",
+   "⚙️"
+  ],
+  [
+   "Ce număr urmează? 120 000, 140 000, 160 000, ___",
+   "180 000",
+   [
+    "200 000",
+    "140 000",
+    "162 000"
+   ],
+   "Pasul este 20 000: 160 000 + 20 000 = 180 000.",
+   "🔢"
+  ],
+  [
+   "În șirul 12 000, 13 000, 14 000, 15 000, ce termen stă pe locul 3?",
+   "14 000",
+   [
+    "13 000",
+    "15 000",
+    "3"
+   ],
+   "Numărăm de la primul termen: pe locul 3 stă 14 000.",
+   "📍"
+  ],
+  [
+   "Șirul scade. Ce număr urmează? 300 000, 275 000, 250 000, ___",
+   "225 000",
+   [
+    "275 000",
+    "200 000",
+    "235 000"
+   ],
+   "Scădem pasul 25 000: 250 000 − 25 000 = 225 000.",
+   "🔢"
+  ],
+  [
+   "Fiecare număr dintr-un șir se numește…",
+   "termen",
+   [
+    "pas",
+    "regulă",
+    "motiv"
+   ],
+   "Numerele dintr-un șir sunt termenii lui.",
+   "🔢"
+  ],
+  [
+   "Un caiet costă 4 lei. Cât costă 5 caiete?",
+   "20",
+   [
+    "9",
+    "24",
+    "16"
+   ],
+   "Regula este „înmulțim cu 4”: 5 × 4 = 20.",
+   "📒"
+  ],
+  [
+   "Șirul 2 300, 2 200, 2 100, 2 000 este…",
+   "descrescător",
+   [
+    "crescător",
+    "cu toți termenii egali",
+    "fără nicio regulă"
+   ],
+   "Termenii scad, deci șirul este descrescător.",
+   "📉"
+  ],
+  [
+   "În șirul 60 000, 70 000, 80 000, 90 000, ce termen stă pe locul 4?",
+   "90 000",
+   [
+    "80 000",
+    "60 000",
+    "4"
+   ],
+   "Numărăm de la primul termen: pe locul 4 stă 90 000.",
+   "📍"
+  ],
+  [
+   "Descrierea completă a unei reguli spune primul termen și…",
+   "operația dintre termeni",
+   [
+    "ultimul termen",
+    "câți termeni sunt",
+    "cel mai mare termen"
+   ],
+   "Regula are două părți: de unde pornește șirul și cum trecem la termenul următor.",
+   "📝"
+  ],
+  [
+   "Șirul scade. Ce număr urmează? 9 000, 8 000, 7 000, ___",
+   "6 000",
+   [
+    "8 000",
+    "5 000",
+    "6 100"
+   ],
+   "Scădem pasul 1 000: 7 000 − 1 000 = 6 000.",
+   "🔢"
+  ]
+ ],
+ "normal": [
+  [
+   "Regula: dublăm și scădem 1. Ce urmează? 6, 11, 21, 41, ___",
+   "81",
+   [
+    "82",
+    "80",
+    "83"
+   ],
+   "41 × 2 − 1 = 81.",
+   "🔁"
+  ],
+  [
+   "Câte bețe trebuie pentru 4 triunghiuri lipite în rând? (3, 5, 7, …)",
+   "9",
+   [
+    "12",
+    "8",
+    "10"
+   ],
+   "Primul triunghi are 3 bețe, fiecare triunghi nou adaugă 2: 3, 5, 7, 9.",
+   "🔺"
+  ],
+  [
+   "O mașină de numere: 2 → 8, 3 → 11, 5 → 17. Intră 12. Ce iese?",
+   "38",
+   [
+    "36",
+    "42",
+    "41"
+   ],
+   "Regula mașinii este × 3 + 2: 12 × 3 + 2 = 38.",
+   "⚙️"
+  ],
+  [
+   "Pasul crește cu 1 de fiecare dată. Ce urmează? 4, 5, 7, 10, 14, ___",
+   "19",
+   [
+    "18",
+    "20",
+    "15"
+   ],
+   "Am adunat 1, 2, 3, 4; acum adunăm 5: 14 + 5 = 19.",
+   "📈"
+  ],
+  [
+   "Model: triunghi, cerc, pătrat, triunghi, cerc, pătrat… Ce figură stă pe locul 24?",
+   "pătratul",
+   [
+    "triunghiul",
+    "cercul",
+    "steaua"
+   ],
+   "24 : 3 = 8 rest 0; restul 0 înseamnă ultima figură.",
+   "🔺"
+  ],
+  [
+   "Tabel: 1 → 3, 2 → 5, 3 → 7. Care este regula?",
+   "dublăm și adunăm 1",
+   [
+    "adunăm 2",
+    "înmulțim cu 3",
+    "adunăm 1 și dublăm"
+   ],
+   "Regula trebuie să meargă la toate perechile: 2 × 2 + 1 = 5, 3 × 2 + 1 = 7.",
+   "🔍"
+  ],
+  [
+   "Model: triunghi, cerc, pătrat, triunghi, cerc, pătrat… Ce figură stă pe locul 13?",
+   "triunghiul",
+   [
+    "cercul",
+    "pătratul",
+    "steaua"
+   ],
+   "13 : 3 = 4 rest 1; restul 1 înseamnă prima figură.",
+   "🔺"
+  ],
+  [
+   "Ce regulă are șirul 5, 16, 49, 148?",
+   "înmulțim cu 3 și adunăm 1",
+   [
+    "dublăm și adunăm 1",
+    "dublăm și adunăm 2",
+    "adunăm 11"
+   ],
+   "Verificăm la toți vecinii: 16 × 3 + 1 = 49.",
+   "🔍"
+  ],
+  [
+   "Ce număr urmează? 97 750, 98 500, 99 250, ___",
+   "100 000",
+   [
+    "99 325",
+    "10 000",
+    "99 350"
+   ],
+   "Trecem peste ordin: 99 250 + 750 = 100 000.",
+   "🔢"
+  ],
+  [
+   "Pasul crește cu 1 de fiecare dată. Ce urmează? 5, 8, 12, 17, 23, ___",
+   "30",
+   [
+    "29",
+    "31",
+    "26"
+   ],
+   "Am adunat 3, 4, 5, 6; acum adunăm 7: 23 + 7 = 30.",
+   "📈"
+  ],
+  [
+   "Regula: dublăm și adunăm 1. Ce urmează? 3, 7, 15, 31, ___",
+   "63",
+   [
+    "62",
+    "64",
+    "65"
+   ],
+   "31 × 2 + 1 = 63.",
+   "🔁"
+  ],
+  [
+   "Șirul 1, 2, 4, 7, 11, ___. Ce număr urmează?",
+   "16",
+   [
+    "15",
+    "14",
+    "22"
+   ],
+   "Am adunat 1, 2, 3, 4; acum adunăm 5: 11 + 5 = 16.",
+   "📈"
+  ],
+  [
+   "Ce număr urmează? 992 500, 995 000, 997 500, ___",
+   "1 000 000",
+   [
+    "997 750",
+    "100 000",
+    "997 600"
+   ],
+   "Trecem peste ordin: 997 500 + 2 500 = 1 000 000.",
+   "🔢"
+  ],
+  [
+   "Ce număr urmează? 80 000, 92 000, 104 000, 116 000, ___",
+   "128 000",
+   [
+    "140 000",
+    "123 000",
+    "138 000"
+   ],
+   "Pasul este 12 000: 116 000 + 12 000 = 128 000.",
+   "🔢"
+  ],
+  [
+   "Ce număr urmează? 60 000, 185 000, 310 000, 435 000, ___",
+   "560 000",
+   [
+    "685 000",
+    "555 000",
+    "570 000"
+   ],
+   "Pasul este 125 000: 435 000 + 125 000 = 560 000.",
+   "🔢"
+  ],
+  [
+   "Ce regulă are șirul 5, 11, 23, 47?",
+   "dublăm și adunăm 1",
+   [
+    "înmulțim cu 3 și adunăm 1",
+    "dublăm și adunăm 2",
+    "adunăm 6"
+   ],
+   "Verificăm la toți vecinii: 11 × 2 + 1 = 23.",
+   "🔍"
+  ],
+  [
+   "Corespondență zile → ore: 1 → 24, 2 → 48. Câte ore au 7 zile?",
+   "168",
+   [
+    "192",
+    "31",
+    "140"
+   ],
+   "Înmulțim cu 24: 7 × 24 = 168.",
+   "🕐"
+  ],
+  [
+   "Corespondență săptămâni → zile: 1 → 7, 2 → 14. Câte zile au 5 săptămâni?",
+   "35",
+   [
+    "42",
+    "12",
+    "34"
+   ],
+   "Înmulțim cu 7: 5 × 7 = 35.",
+   "📅"
+  ],
+  [
+   "Corespondență săptămâni → zile: 1 → 7, 2 → 14. Câte zile au 8 săptămâni?",
+   "56",
+   [
+    "63",
+    "15",
+    "55"
+   ],
+   "Înmulțim cu 7: 8 × 7 = 56.",
+   "📅"
+  ],
+  [
+   "Șirul 2, 8, 14, 20, … Ce termen stă pe locul 20?",
+   "116",
+   [
+    "122",
+    "120",
+    "115"
+   ],
+   "Până la locul 20 facem 19 pași: 2 + 19 × 6 = 116.",
+   "📍"
+  ],
+  [
+   "Pasul crește cu 1 de fiecare dată. Ce urmează? 2, 4, 7, 11, 16, ___",
+   "22",
+   [
+    "21",
+    "23",
+    "18"
+   ],
+   "Am adunat 2, 3, 4, 5; acum adunăm 6: 16 + 6 = 22.",
+   "📈"
+  ],
+  [
+   "Regula: dublăm și scădem 3. Ce urmează? 4, 5, 7, 11, ___",
+   "19",
+   [
+    "22",
+    "16",
+    "20"
+   ],
+   "11 × 2 − 3 = 19.",
+   "🔁"
+  ],
+  [
+   "O mașină de numere: 2 → 7, 3 → 10, 5 → 16. Intră 20. Ce iese?",
+   "61",
+   [
+    "60",
+    "63",
+    "64"
+   ],
+   "Regula mașinii este × 3 + 1: 20 × 3 + 1 = 61.",
+   "⚙️"
+  ],
+  [
+   "Ce număr urmează? 995 500, 997 000, 998 500, ___",
+   "1 000 000",
+   [
+    "998 650",
+    "100 000",
+    "998 600"
+   ],
+   "Trecem peste ordin: 998 500 + 1 500 = 1 000 000.",
+   "🔢"
+  ],
+  [
+   "Ce număr urmează? 30 000, 55 000, 80 000, 105 000, ___",
+   "130 000",
+   [
+    "155 000",
+    "125 000",
+    "140 000"
+   ],
+   "Pasul este 25 000: 105 000 + 25 000 = 130 000.",
+   "🔢"
+  ],
+  [
+   "Șirul 2, 7, 12, 17, … Ce termen stă pe locul 12?",
+   "57",
+   [
+    "62",
+    "60",
+    "56"
+   ],
+   "Până la locul 12 facem 11 pași: 2 + 11 × 5 = 57.",
+   "📍"
+  ],
+  [
+   "Șirul 8, 15, 22, 29, … Ce termen stă pe locul 15?",
+   "106",
+   [
+    "113",
+    "105",
+    "114"
+   ],
+   "Până la locul 15 facem 14 pași: 8 + 14 × 7 = 106.",
+   "📍"
+  ],
+  [
+   "Ce număr urmează? 192 500, 195 000, 197 500, ___",
+   "200 000",
+   [
+    "197 750",
+    "20 000",
+    "197 600"
+   ],
+   "Trecem peste ordin: 197 500 + 2 500 = 200 000.",
+   "🔢"
+  ],
+  [
+   "O mașină de numere: 2 → 5, 3 → 7, 5 → 11. Intră 25. Ce iese?",
+   "51",
+   [
+    "50",
+    "52",
+    "53"
+   ],
+   "Regula mașinii este × 2 + 1: 25 × 2 + 1 = 51.",
+   "⚙️"
+  ],
+  [
+   "Regula: dublăm și adunăm 1. Ce urmează? 7, 15, 31, 63, ___",
+   "127",
+   [
+    "126",
+    "128",
+    "129"
+   ],
+   "63 × 2 + 1 = 127.",
+   "🔁"
+  ],
+  [
+   "Ce număr urmează? 80 000, 125 000, 170 000, 215 000, ___",
+   "260 000",
+   [
+    "305 000",
+    "255 000",
+    "270 000"
+   ],
+   "Pasul este 45 000: 215 000 + 45 000 = 260 000.",
+   "🔢"
+  ],
+  [
+   "Șirul 6, 13, 20, 27, … Ce termen stă pe locul 20?",
+   "139",
+   [
+    "146",
+    "140",
+    "138"
+   ],
+   "Până la locul 20 facem 19 pași: 6 + 19 × 7 = 139.",
+   "📍"
+  ],
+  [
+   "Corespondență zile → ore: 1 → 24, 2 → 48. Câte ore au 10 zile?",
+   "240",
+   [
+    "264",
+    "34",
+    "200"
+   ],
+   "Înmulțim cu 24: 10 × 24 = 240.",
+   "🕐"
+  ],
+  [
+   "Ce urmează? 999 700, 999 800, 999 900, ___",
+   "1 000 000",
+   [
+    "100 000",
+    "999 990",
+    "999 910"
+   ],
+   "Pasul este 100; 999 900 + 100 = 1 000 000.",
+   "🔢"
+  ],
+  [
+   "Ce număr urmează? 95 500, 97 000, 98 500, ___",
+   "100 000",
+   [
+    "98 650",
+    "10 000",
+    "98 600"
+   ],
+   "Trecem peste ordin: 98 500 + 1 500 = 100 000.",
+   "🔢"
+  ],
+  [
+   "Pentru a afla termenul de pe locul 10, câți pași facem de la primul termen?",
+   "9 pași",
+   [
+    "10 pași",
+    "11 pași",
+    "1 pas"
+   ],
+   "Primul termen e deja scris; numărul de pași e cu unu mai mic decât locul.",
+   "👣"
+  ],
+  [
+   "Șirul 7, 12, 17, 22, … Ce termen stă pe locul 10?",
+   "52",
+   [
+    "57",
+    "50",
+    "51"
+   ],
+   "Până la locul 10 facem 9 pași: 7 + 9 × 5 = 52.",
+   "📍"
+  ],
+  [
+   "Ce regulă are șirul 6, 11, 21, 41?",
+   "dublăm și scădem 1",
+   [
+    "înmulțim cu 3 și adunăm 1",
+    "dublăm și adunăm 2",
+    "adunăm 5"
+   ],
+   "Verificăm la toți vecinii: 11 × 2 − 1 = 21.",
+   "🔍"
+  ],
+  [
+   "Ce număr urmează? 5 500, 7 000, 8 500, ___",
+   "10 000",
+   [
+    "8 650",
+    "1 000",
+    "8 600"
+   ],
+   "Trecem peste ordin: 8 500 + 1 500 = 10 000.",
+   "🔢"
+  ],
+  [
+   "Șirul 6, 11, 16, 21, … Ce termen stă pe locul 15?",
+   "76",
+   [
+    "81",
+    "75",
+    "82"
+   ],
+   "Până la locul 15 facem 14 pași: 6 + 14 × 5 = 76.",
+   "📍"
+  ],
+  [
+   "Ce urmează? 3, 5, 9, 17, ___",
+   "33",
+   [
+    "34",
+    "25",
+    "31"
+   ],
+   "Regula: dublăm și scădem 1: 17 × 2 − 1 = 33.",
+   "🔁"
+  ],
+  [
+   "Ce număr urmează? 60 000, 95 000, 130 000, 165 000, ___",
+   "200 000",
+   [
+    "235 000",
+    "195 000",
+    "210 000"
+   ],
+   "Pasul este 35 000: 165 000 + 35 000 = 200 000.",
+   "🔢"
+  ],
+  [
+   "Corespondență zile → ore: 1 → 24, 2 → 48. Câte ore au 9 zile?",
+   "216",
+   [
+    "240",
+    "33",
+    "180"
+   ],
+   "Înmulțim cu 24: 9 × 24 = 216.",
+   "🕐"
+  ],
+  [
+   "Ce număr urmează? 189 500, 193 000, 196 500, ___",
+   "200 000",
+   [
+    "196 850",
+    "20 000",
+    "196 600"
+   ],
+   "Trecem peste ordin: 196 500 + 3 500 = 200 000.",
+   "🔢"
+  ],
+  [
+   "O mașină de numere: 2 → 10, 3 → 14, 5 → 22. Intră 12. Ce iese?",
+   "50",
+   [
+    "48",
+    "56",
+    "54"
+   ],
+   "Regula mașinii este × 4 + 2: 12 × 4 + 2 = 50.",
+   "⚙️"
+  ],
+  [
+   "Regula: dublăm și scădem 3. Ce urmează? 7, 11, 19, 35, ___",
+   "67",
+   [
+    "70",
+    "64",
+    "68"
+   ],
+   "35 × 2 − 3 = 67.",
+   "🔁"
+  ],
+  [
+   "Model: triunghi, cerc, pătrat, triunghi, cerc, pătrat… Ce figură stă pe locul 25?",
+   "triunghiul",
+   [
+    "cercul",
+    "pătratul",
+    "steaua"
+   ],
+   "25 : 3 = 8 rest 1; restul 1 înseamnă prima figură.",
+   "🔺"
+  ],
+  [
+   "Model: triunghi, cerc, pătrat, triunghi, cerc, pătrat… Ce figură stă pe locul 37?",
+   "triunghiul",
+   [
+    "cercul",
+    "pătratul",
+    "steaua"
+   ],
+   "37 : 3 = 12 rest 1; restul 1 înseamnă prima figură.",
+   "🔺"
+  ],
+  [
+   "Ce regulă are șirul 5, 7, 11, 19?",
+   "dublăm și scădem 3",
+   [
+    "dublăm și scădem 1",
+    "dublăm și adunăm 2",
+    "adunăm 2"
+   ],
+   "Verificăm la toți vecinii: 7 × 2 − 3 = 11.",
+   "🔍"
+  ],
+  [
+   "Ce număr urmează? 90 000, 115 000, 140 000, 165 000, ___",
+   "190 000",
+   [
+    "215 000",
+    "185 000",
+    "200 000"
+   ],
+   "Pasul este 25 000: 165 000 + 25 000 = 190 000.",
+   "🔢"
+  ],
+  [
+   "Model: triunghi, cerc, pătrat, triunghi, cerc, pătrat… Ce figură stă pe locul 31?",
+   "triunghiul",
+   [
+    "cercul",
+    "pătratul",
+    "steaua"
+   ],
+   "31 : 3 = 10 rest 1; restul 1 înseamnă prima figură.",
+   "🔺"
+  ],
+  [
+   "O mașină de numere: 2 → 7, 3 → 10, 5 → 16. Intră 12. Ce iese?",
+   "37",
+   [
+    "36",
+    "39",
+    "40"
+   ],
+   "Regula mașinii este × 3 + 1: 12 × 3 + 1 = 37.",
+   "⚙️"
+  ],
+  [
+   "Șirul 3, 9, 15, 21, … Ce termen stă pe locul 15?",
+   "87",
+   [
+    "93",
+    "90",
+    "86"
+   ],
+   "Până la locul 15 facem 14 pași: 3 + 14 × 6 = 87.",
+   "📍"
+  ],
+  [
+   "Ce număr urmează? 90 000, 125 000, 160 000, 195 000, ___",
+   "230 000",
+   [
+    "265 000",
+    "225 000",
+    "240 000"
+   ],
+   "Pasul este 35 000: 195 000 + 35 000 = 230 000.",
+   "🔢"
+  ],
+  [
+   "Ce regulă are șirul 4, 9, 19, 39?",
+   "dublăm și adunăm 1",
+   [
+    "dublăm și scădem 1",
+    "dublăm și adunăm 2",
+    "adunăm 5"
+   ],
+   "Verificăm la toți vecinii: 9 × 2 + 1 = 19.",
+   "🔍"
+  ],
+  [
+   "Regula: înmulțim cu 3 și adunăm 1. Ce urmează? 4, 13, 40, 121, ___",
+   "364",
+   [
+    "363",
+    "366",
+    "365"
+   ],
+   "121 × 3 + 1 = 364.",
+   "🔁"
+  ],
+  [
+   "Pasul crește cu 1 de fiecare dată. Ce urmează? 4, 7, 11, 16, 22, ___",
+   "29",
+   [
+    "28",
+    "30",
+    "25"
+   ],
+   "Am adunat 3, 4, 5, 6; acum adunăm 7: 22 + 7 = 29.",
+   "📈"
+  ],
+  [
+   "Regula: înmulțim cu 3 și adunăm 1. Ce urmează? 5, 16, 49, 148, ___",
+   "445",
+   [
+    "444",
+    "447",
+    "446"
+   ],
+   "148 × 3 + 1 = 445.",
+   "🔁"
+  ],
+  [
+   "O mașină de numere: 2 → 3, 3 → 5, 5 → 9. Intră 12. Ce iese?",
+   "23",
+   [
+    "24",
+    "22",
+    "25"
+   ],
+   "Regula mașinii este × 2 − 1: 12 × 2 − 1 = 23.",
+   "⚙️"
+  ],
+  [
+   "O mașină de numere: 2 → 10, 3 → 14, 5 → 22. Intră 10. Ce iese?",
+   "42",
+   [
+    "40",
+    "48",
+    "46"
+   ],
+   "Regula mașinii este × 4 + 2: 10 × 4 + 2 = 42.",
+   "⚙️"
+  ]
+ ],
+ "greu": [
+  [
+   "Mașina de numere face × 2 − 1. Iese 45. Ce număr a intrat?",
+   "23",
+   [
+    "22",
+    "24",
+    "25"
+   ],
+   "Mergem înapoi cu operațiile inverse: (45 + 1) : 2 = 23.",
+   "🔙"
+  ],
+  [
+   "Pornim de la 1 000 000 și scădem mereu 40 000. După câți pași ajungem la 0?",
+   "25",
+   [
+    "26",
+    "24",
+    "50"
+   ],
+   "1 000 000 : 40 000 = 25, deci 25 de pași.",
+   "📉"
+  ],
+  [
+   "Șirul 8, 15, 22, 29, … Pe ce loc stă termenul 92?",
+   "13",
+   [
+    "12",
+    "14",
+    "15"
+   ],
+   "De la 8 la 92 sunt 12 pași de 7, deci locul 13.",
+   "📍"
+  ],
+  [
+   "Ana are 200 de lei în pușculiță și pune în fiecare săptămână 30 de lei. După câte săptămâni are 440 de lei?",
+   "8",
+   [
+    "9",
+    "7",
+    "14"
+   ],
+   "Îi lipsesc 240 de lei; 240 : 30 = 8.",
+   "🐷"
+  ],
+  [
+   "Câte numere are șirul 120 000, 135 000, 150 000, …, 300 000?",
+   "13",
+   [
+    "12",
+    "14",
+    "180"
+   ],
+   "De la 120 000 la 300 000 sunt 180 000 : 15 000 = 12 pași, deci 13 termeni.",
+   "🔢"
+  ],
+  [
+   "Șirul 5, 10, 15, 20, … Pe ce loc stă termenul 95?",
+   "19",
+   [
+    "18",
+    "20",
+    "21"
+   ],
+   "De la 5 la 95 sunt 18 pași de 5, deci locul 19.",
+   "📍"
+  ],
+  [
+   "Câți termeni are șirul 10 000, 12 000, 14 000, …, 38 000?",
+   "15",
+   [
+    "14",
+    "16",
+    "19"
+   ],
+   "Sunt 14 pași, iar termenii sunt cu unu mai mulți: 15.",
+   "🔢"
+  ],
+  [
+   "Mașina de numere face × 2 + 1. Iese 73. Ce număr a intrat?",
+   "36",
+   [
+    "37",
+    "35",
+    "38"
+   ],
+   "Mergem înapoi cu operațiile inverse: (73 − 1) : 2 = 36.",
+   "🔙"
+  ],
+  [
+   "Șirul 7, 12, 17, 22, … Care este termenul de pe locul 20?",
+   "102",
+   [
+    "107",
+    "100",
+    "97"
+   ],
+   "De la locul 1 la locul 20 sunt 19 pași: 7 + 19 × 5 = 102.",
+   "📍"
+  ],
+  [
+   "Șirul descrescător 1 000 000, 875 000, 750 000, … Care este termenul de pe locul 6?",
+   "375 000",
+   [
+    "250 000",
+    "500 000",
+    "425 000"
+   ],
+   "Facem 5 pași de 125 000: 1 000 000 − 625 000 = 375 000.",
+   "📉"
+  ],
+  [
+   "Din 26, regula „adunăm 3, apoi înmulțim cu 2” dă…",
+   "58",
+   [
+    "55",
+    "61",
+    "52"
+   ],
+   "Ordinea contează: întâi 26 + 3 = 29, apoi 29 × 2 = 58.",
+   "⚠️"
+  ],
+  [
+   "Câți termeni are șirul 10 000, 20 000, 30 000, …, 190 000?",
+   "19",
+   [
+    "18",
+    "20",
+    "21"
+   ],
+   "Sunt 18 pași, iar termenii sunt cu unu mai mulți: 19.",
+   "🔢"
+  ],
+  [
+   "Din 12, regula „adunăm 2, apoi înmulțim cu 2” dă…",
+   "28",
+   [
+    "26",
+    "30",
+    "24"
+   ],
+   "Ordinea contează: întâi 12 + 2 = 14, apoi 14 × 2 = 28.",
+   "⚠️"
+  ],
+  [
+   "Tabel: 1 → 3, 2 → 5, 3 → 7. Ce corespunde lui 19?",
+   "39",
+   [
+    "21",
+    "40",
+    "57"
+   ],
+   "Regula care merge la toate perechile este „dublăm și adunăm 1”: 19 × 2 + 1 = 39.",
+   "↔️"
+  ],
+  [
+   "Pornim de la 1 000 000 și scădem mereu 125 000. După câți pași ajungem la 0?",
+   "8",
+   [
+    "9",
+    "7",
+    "16"
+   ],
+   "1 000 000 : 125 000 = 8, deci 8 pași.",
+   "📉"
+  ],
+  [
+   "Ana are 100 de lei în pușculiță și pune în fiecare săptămână 25 de lei. După câte săptămâni are 250 de lei?",
+   "6",
+   [
+    "7",
+    "5",
+    "10"
+   ],
+   "Îi lipsesc 150 de lei; 150 : 25 = 6.",
+   "🐷"
+  ],
+  [
+   "Câți termeni are șirul 4 000, 6 000, 8 000, …, 42 000?",
+   "20",
+   [
+    "19",
+    "21",
+    "22"
+   ],
+   "Sunt 19 pași, iar termenii sunt cu unu mai mulți: 20.",
+   "🔢"
+  ],
+  [
+   "Pătrate lipite în rând: 1 pătrat = 4 bețe, 2 = 7 bețe, 3 = 10 bețe. Câte bețe trebuie pentru 6 pătrate?",
+   "19",
+   [
+    "24",
+    "18",
+    "22"
+   ],
+   "Primul are 4 bețe și fiecare nou adaugă 3: 4 + 5 × 3 = 19.",
+   "🟦"
+  ],
+  [
+   "Pornim de la 1 000 000 și scădem mereu 200 000. După câți pași ajungem la 0?",
+   "5",
+   [
+    "6",
+    "4",
+    "10"
+   ],
+   "1 000 000 : 200 000 = 5, deci 5 pași.",
+   "📉"
+  ],
+  [
+   "Tabel: 3 → 7, 4 → 9, 5 → 11. Ce corespunde lui 30?",
+   "61",
+   [
+    "32",
+    "62",
+    "90"
+   ],
+   "Regula care merge la toate perechile este „dublăm și adunăm 1”: 30 × 2 + 1 = 61.",
+   "↔️"
+  ],
+  [
+   "Motivul 🔴 🟡 🟢 🔵 se repetă mereu. Ce figură stă pe locul 44?",
+   "🔵",
+   [
+    "🔴",
+    "🟡",
+    "🟢"
+   ],
+   "44 : 4 = 11 rest 0; restul 0 înseamnă ultima figură din motiv."
+  ],
+  [
+   "Șirul 10, 15, 20, 25, … Pe ce loc stă termenul 60?",
+   "11",
+   [
+    "10",
+    "12",
+    "13"
+   ],
+   "De la 10 la 60 sunt 10 pași de 5, deci locul 11.",
+   "📍"
+  ],
+  [
+   "Tabel: 1 → 3, 2 → 5. Elena spune că regula este „adunăm 2”. Ce verificăm?",
+   "și perechea următoare",
+   [
+    "doar prima pereche",
+    "nimic, e sigur bine",
+    "doar ultimul număr"
+   ],
+   "O regulă bună trebuie să meargă la toate perechile din tabel.",
+   "🔍"
+  ],
+  [
+   "Motivul 🍎 🍎 🍐 se repetă mereu. Ce figură stă pe locul 39?",
+   "🍐",
+   [
+    "🍎",
+    "⭐",
+    "🌙"
+   ],
+   "39 : 3 = 13 rest 0; restul 0 înseamnă ultima figură din motiv."
+  ],
+  [
+   "Triunghiuri lipite în rând: 1 triunghi = 3 bețe, 2 = 5 bețe, 3 = 7 bețe. Câte bețe trebuie pentru 20 triunghiuri?",
+   "41",
+   [
+    "60",
+    "40",
+    "43"
+   ],
+   "Primul are 3 bețe și fiecare nou adaugă 2: 3 + 19 × 2 = 41.",
+   "🔺"
+  ],
+  [
+   "Pătrate lipite în rând: 1 pătrat = 4 bețe, 2 = 7 bețe, 3 = 10 bețe. Câte bețe trebuie pentru 21 pătrate?",
+   "64",
+   [
+    "84",
+    "63",
+    "67"
+   ],
+   "Primul are 4 bețe și fiecare nou adaugă 3: 4 + 20 × 3 = 64.",
+   "🟦"
+  ],
+  [
+   "Ana are 100 de lei în pușculiță și pune în fiecare săptămână 20 de lei. După câte săptămâni are 280 de lei?",
+   "9",
+   [
+    "10",
+    "8",
+    "14"
+   ],
+   "Îi lipsesc 180 de lei; 180 : 20 = 9.",
+   "🐷"
+  ],
+  [
+   "Șirul 7, 12, 17, 22, … Pe ce loc stă termenul 42?",
+   "8",
+   [
+    "7",
+    "9",
+    "10"
+   ],
+   "De la 7 la 42 sunt 7 pași de 5, deci locul 8.",
+   "📍"
+  ],
+  [
+   "Ce urmează? 4, 5, 7, 11, 19, ___",
+   "35",
+   [
+    "27",
+    "38",
+    "23"
+   ],
+   "Regula este „dublăm și scădem 3”: 19 × 2 − 3 = 35.",
+   "🔁"
+  ],
+  [
+   "Motivul ☀️ 🌧️ ❄️ se repetă mereu. Ce figură stă pe locul 49?",
+   "☀️",
+   [
+    "🌧️",
+    "❄️",
+    "⭐"
+   ],
+   "49 : 3 = 16 rest 1; restul 1 înseamnă figura 1 din motiv."
+  ],
+  [
+   "De la 5 000 la 50 000, din 5 000 în 5 000: câți pași și câți termeni?",
+   "9 pași, 10 termeni",
+   [
+    "10 pași, 10 termeni",
+    "9 pași, 9 termeni",
+    "10 pași, 11 termeni"
+   ],
+   "45 000 : 5 000 = 9 pași, iar termenii sunt cu unu mai mulți.",
+   "🔢"
+  ],
+  [
+   "Câți termeni are șirul 250 000, 300 000, 350 000, …, 1 050 000?",
+   "17",
+   [
+    "16",
+    "18",
+    "21"
+   ],
+   "Sunt 16 pași, iar termenii sunt cu unu mai mulți: 17.",
+   "🔢"
+  ],
+  [
+   "Pornim de la 1 000 000 și scădem mereu 100 000. După câți pași ajungem la 0?",
+   "10",
+   [
+    "11",
+    "9",
+    "20"
+   ],
+   "1 000 000 : 100 000 = 10, deci 10 pași.",
+   "📉"
+  ],
+  [
+   "Din 30, regula „adunăm 5, apoi înmulțim cu 4” dă…",
+   "140",
+   [
+    "125",
+    "145",
+    "120"
+   ],
+   "Ordinea contează: întâi 30 + 5 = 35, apoi 35 × 4 = 140.",
+   "⚠️"
+  ],
+  [
+   "Motivul 🐱 🐶 🐭 🐶 se repetă mereu. Ce figură stă pe locul 44?",
+   "🐶",
+   [
+    "🐱",
+    "🐭",
+    "⭐"
+   ],
+   "44 : 4 = 11 rest 0; restul 0 înseamnă ultima figură din motiv."
+  ],
+  [
+   "Câți termeni are șirul 3 000, 4 000, 5 000, …, 11 000?",
+   "9",
+   [
+    "8",
+    "10",
+    "11"
+   ],
+   "Sunt 8 pași, iar termenii sunt cu unu mai mulți: 9.",
+   "🔢"
+  ],
+  [
+   "Ana are 150 de lei în pușculiță și pune în fiecare săptămână 20 de lei. După câte săptămâni are 290 de lei?",
+   "7",
+   [
+    "8",
+    "6",
+    "14"
+   ],
+   "Îi lipsesc 140 de lei; 140 : 20 = 7.",
+   "🐷"
+  ],
+  [
+   "Motivul 🔴 🟡 🟢 🔵 se repetă mereu. Ce figură stă pe locul 32?",
+   "🔵",
+   [
+    "🔴",
+    "🟡",
+    "🟢"
+   ],
+   "32 : 4 = 8 rest 0; restul 0 înseamnă ultima figură din motiv."
+  ],
+  [
+   "Pătrate lipite în rând: 1 pătrat = 4 bețe, 2 = 7 bețe, 3 = 10 bețe. Câte bețe trebuie pentru 16 pătrate?",
+   "49",
+   [
+    "64",
+    "48",
+    "52"
+   ],
+   "Primul are 4 bețe și fiecare nou adaugă 3: 4 + 15 × 3 = 49.",
+   "🟦"
+  ],
+  [
+   "Pornim de la 1 000 000 și scădem mereu 250 000. După câți pași ajungem la 0?",
+   "4",
+   [
+    "5",
+    "3",
+    "8"
+   ],
+   "1 000 000 : 250 000 = 4, deci 4 pași.",
+   "📉"
+  ],
+  [
+   "Mașina de numere face × 5 + 5. Iese 145. Ce număr a intrat?",
+   "28",
+   [
+    "30",
+    "29",
+    "33"
+   ],
+   "Mergem înapoi cu operațiile inverse: (145 − 5) : 5 = 28.",
+   "🔙"
+  ],
+  [
+   "Pătrate lipite în rând: 1 pătrat = 4 bețe, 2 = 7 bețe, 3 = 10 bețe. Câte bețe trebuie pentru 9 pătrate?",
+   "28",
+   [
+    "36",
+    "27",
+    "31"
+   ],
+   "Primul are 4 bețe și fiecare nou adaugă 3: 4 + 8 × 3 = 28.",
+   "🟦"
+  ],
+  [
+   "Ana are 250 de lei în pușculiță și pune în fiecare săptămână 30 de lei. După câte săptămâni are 400 de lei?",
+   "5",
+   [
+    "6",
+    "4",
+    "13"
+   ],
+   "Îi lipsesc 150 de lei; 150 : 30 = 5.",
+   "🐷"
+  ],
+  [
+   "Tabel: 2 → 5, 3 → 7, 4 → 9. Ce corespunde lui 22?",
+   "45",
+   [
+    "24",
+    "46",
+    "66"
+   ],
+   "Regula care merge la toate perechile este „dublăm și adunăm 1”: 22 × 2 + 1 = 45.",
+   "↔️"
+  ],
+  [
+   "Mașina de numere face × 3 − 2. Iese 55. Ce număr a intrat?",
+   "19",
+   [
+    "18",
+    "20",
+    "17"
+   ],
+   "Mergem înapoi cu operațiile inverse: (55 + 2) : 3 = 19.",
+   "🔙"
+  ],
+  [
+   "Tabel: 2 → 5, 3 → 7, 4 → 9. Ce corespunde lui 31?",
+   "63",
+   [
+    "33",
+    "64",
+    "93"
+   ],
+   "Regula care merge la toate perechile este „dublăm și adunăm 1”: 31 × 2 + 1 = 63.",
+   "↔️"
+  ],
+  [
+   "Mașina de numere face × 2 + 1. Iese 39. Ce număr a intrat?",
+   "19",
+   [
+    "20",
+    "18",
+    "21"
+   ],
+   "Mergem înapoi cu operațiile inverse: (39 − 1) : 2 = 19.",
+   "🔙"
+  ],
+  [
+   "Ana are 150 de lei în pușculiță și pune în fiecare săptămână 30 de lei. După câte săptămâni are 300 de lei?",
+   "5",
+   [
+    "6",
+    "4",
+    "10"
+   ],
+   "Îi lipsesc 150 de lei; 150 : 30 = 5.",
+   "🐷"
+  ],
+  [
+   "Șirul 12, 16, 20, 24, … Pe ce loc stă termenul 56?",
+   "12",
+   [
+    "11",
+    "13",
+    "14"
+   ],
+   "De la 12 la 56 sunt 11 pași de 4, deci locul 12.",
+   "📍"
+  ],
+  [
+   "Motivul ☀️ 🌧️ ❄️ se repetă mereu. Ce figură stă pe locul 25?",
+   "☀️",
+   [
+    "🌧️",
+    "❄️",
+    "⭐"
+   ],
+   "25 : 3 = 8 rest 1; restul 1 înseamnă figura 1 din motiv."
+  ],
+  [
+   "Pătrate lipite în rând: 1 pătrat = 4 bețe, 2 = 7 bețe, 3 = 10 bețe. Câte bețe trebuie pentru 13 pătrate?",
+   "40",
+   [
+    "52",
+    "39",
+    "43"
+   ],
+   "Primul are 4 bețe și fiecare nou adaugă 3: 4 + 12 × 3 = 40.",
+   "🟦"
+  ],
+  [
+   "Șirul 5, 9, 13, 17, … Pe ce loc stă termenul 65?",
+   "16",
+   [
+    "15",
+    "17",
+    "18"
+   ],
+   "De la 5 la 65 sunt 15 pași de 4, deci locul 16.",
+   "📍"
+  ],
+  [
+   "Din 10, regula „adunăm 6, apoi înmulțim cu 2” dă…",
+   "32",
+   [
+    "26",
+    "38",
+    "20"
+   ],
+   "Ordinea contează: întâi 10 + 6 = 16, apoi 16 × 2 = 32.",
+   "⚠️"
+  ],
+  [
+   "Câți termeni are șirul 250 000, 300 000, 350 000, …, 800 000?",
+   "12",
+   [
+    "11",
+    "13",
+    "16"
+   ],
+   "Sunt 11 pași, iar termenii sunt cu unu mai mulți: 12.",
+   "🔢"
+  ],
+  [
+   "Mașina de numere face × 4 − 2. Iese 118. Ce număr a intrat?",
+   "30",
+   [
+    "29",
+    "31",
+    "28"
+   ],
+   "Mergem înapoi cu operațiile inverse: (118 + 2) : 4 = 30.",
+   "🔙"
+  ],
+  [
+   "Mașina de numere face × 5 + 5. Iese 155. Ce număr a intrat?",
+   "30",
+   [
+    "32",
+    "31",
+    "35"
+   ],
+   "Mergem înapoi cu operațiile inverse: (155 − 5) : 5 = 30.",
+   "🔙"
+  ],
+  [
+   "Șirul 5, 13, 21, 29, … Pe ce loc stă termenul 85?",
+   "11",
+   [
+    "10",
+    "12",
+    "13"
+   ],
+   "De la 5 la 85 sunt 10 pași de 8, deci locul 11.",
+   "📍"
+  ]
+ ]
+}

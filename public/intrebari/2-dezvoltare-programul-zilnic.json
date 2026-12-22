@@ -1,0 +1,1708 @@
+{
+ "id": "2-dezvoltare-programul-zilnic",
+ "titlu": "Cum folosim timpul? Programul meu zilnic",
+ "clasa": 2,
+ "materie": "dezvoltare",
+ "usor": [
+  [
+   "Ce ne arată un program zilnic?",
+   "ce facem și când",
+   [
+    "ce vreme va fi mâine",
+    "cine câștigă la joacă",
+    "ce mâncăm la cină"
+   ],
+   "Programul ne arată activitățile și ora lor.",
+   "🗓️"
+  ],
+  [
+   "De câte ore de somn are nevoie un copil de opt ani?",
+   "cam zece ore",
+   [
+    "cam cinci ore",
+    "cam trei ore",
+    "cam douăzeci de ore"
+   ],
+   "Un școlar mic doarme cam zece ore pe noapte.",
+   "😴"
+  ],
+  [
+   "Cu cât timp înainte de culcare oprim ecranele?",
+   "cu o oră",
+   [
+    "cu un minut",
+    "nu le oprim deloc",
+    "cu o secundă"
+   ],
+   "Ecranele oprite ne ajută să adormim ușor.",
+   "📱"
+  ],
+  [
+   "Ce ne face mai sănătoși?",
+   "joaca afară",
+   [
+    "tableta toată ziua",
+    "somnul foarte puțin",
+    "dulciurile multe"
+   ],
+   "Mișcarea la aer curat ne face bine.",
+   "🌳"
+  ],
+  [
+   "Seara, înainte de culcare, îmi pregătesc...",
+   "ghiozdanul",
+   [
+    "bicicleta",
+    "tortul",
+    "mingea de fotbal"
+   ],
+   "Ghiozdanul făcut seara ne scapă de grabă.",
+   "🎒"
+  ],
+  [
+   "Cât timp stăm la ecrane?",
+   "puțin, cât stabilim",
+   [
+    "cât vrem noi",
+    "toată ziua",
+    "toată noaptea"
+   ],
+   "Stabilim timpul la ecrane cu părinții.",
+   "⏳"
+  ],
+  [
+   "Ce faci după ce ai terminat tema și afară e soare?",
+   "ies la joacă",
+   [
+    "stau la tabletă",
+    "mă uit la televizor toată ziua",
+    "dorm la prânz trei ore"
+   ],
+   "Joaca afară ne face mai veseli.",
+   "☀️"
+  ],
+  [
+   "Cu ce începe dimineața?",
+   "cu igiena și micul dejun",
+   [
+    "cu tema la matematică",
+    "cu jocuri pe tabletă",
+    "cu cina"
+   ],
+   "Ne spălăm și mâncăm micul dejun.",
+   "🪥"
+  ],
+  [
+   "Ce face Victor la ora 8:00?",
+   "merge la școală",
+   [
+    "se culcă",
+    "face tema",
+    "ia cina"
+   ],
+   "La 8:00 începe școala.",
+   "🏫"
+  ],
+  [
+   "Când face Victor tema?",
+   "după masă și puțină odihnă",
+   [
+    "înainte de micul dejun",
+    "la miezul nopții",
+    "în timpul cinei"
+   ],
+   "După școală mănâncă, se odihnește, apoi face tema.",
+   "✏️"
+  ],
+  [
+   "Ce face Victor după temă?",
+   "iese la joacă afară",
+   [
+    "se culcă imediat",
+    "merge la școală",
+    "ia micul dejun"
+   ],
+   "Întâi tema, apoi joaca.",
+   "⚽"
+  ],
+  [
+   "Ce face Victor seara, după cină?",
+   "își face ghiozdanul",
+   [
+    "începe tema",
+    "iese la joacă",
+    "merge la școală"
+   ],
+   "Ghiozdanul îl pregătim seara.",
+   "🎒"
+  ],
+  [
+   "Ce face Victor înainte de somn?",
+   "ascultă o poveste",
+   [
+    "joacă pe tabletă",
+    "aleargă prin casă",
+    "mănâncă dulciuri"
+   ],
+   "O poveste ne ajută să adormim.",
+   "📖"
+  ],
+  [
+   "Ce te ajută să adormi ușor?",
+   "o carte sau o poveste",
+   [
+    "un film de groază",
+    "un joc pe telefon",
+    "o ceartă"
+   ],
+   "Cartea ne liniștește înainte de somn.",
+   "📚"
+  ],
+  [
+   "Ce nu trebuie să lipsească dintr-un program bun?",
+   "somnul suficient",
+   [
+    "televizorul toată ziua",
+    "tema la miezul nopții",
+    "jocul pe tabletă"
+   ],
+   "Fără somn, nici învățatul nu merge.",
+   "😴"
+  ],
+  [
+   "Ce face corpul nostru în somn?",
+   "crește și se odihnește",
+   [
+    "se îmbolnăvește",
+    "obosește și mai tare a doua zi",
+    "uită tot"
+   ],
+   "În somn corpul crește și se odihnește.",
+   "🛌"
+  ],
+  [
+   "Ce obosește prea mult timp la ecrane?",
+   "ochii",
+   [
+    "urechile",
+    "picioarele",
+    "genunchii"
+   ],
+   "Ecranele obosesc ochii.",
+   "👀"
+  ],
+  [
+   "Ce activitate e bună la aer curat?",
+   "mersul cu bicicleta",
+   [
+    "jocul pe telefon",
+    "privitul la televizor",
+    "statul în pat"
+   ],
+   "Mișcarea afară ne face sănătoși.",
+   "🚲"
+  ],
+  [
+   "Programul seamănă cu...",
+   "orarul școlii",
+   [
+    "un desen animat",
+    "o rețetă de prăjitură",
+    "o hartă a orașului"
+   ],
+   "Programul e ca un orar pentru toată ziua.",
+   "📋"
+  ],
+  [
+   "Ce mai punem în program pe lângă teme?",
+   "timp cu familia",
+   [
+    "doar ecrane",
+    "doar teme",
+    "doar somn"
+   ],
+   "Un program bun are loc de toate.",
+   "👨‍👩‍👧"
+  ],
+  [
+   "Ce faci dimineața înainte de școală?",
+   "mă spăl și mănânc",
+   [
+    "mă joc pe tabletă",
+    "mă culc din nou",
+    "fac tema de ieri"
+   ],
+   "Igiena și micul dejun ne pregătesc de școală.",
+   "🥣"
+  ],
+  [
+   "Când e bine să te culci?",
+   "la timp, seara",
+   [
+    "dimineața",
+    "la prânz, toată ziua",
+    "după miezul nopții"
+   ],
+   "Ne culcăm la timp ca să dormim destul.",
+   "🌙"
+  ],
+  [
+   "Un program bun are loc de învățat, joacă, familie și...",
+   "odihnă",
+   [
+    "ecrane fără limită",
+    "certuri",
+    "plictiseală"
+   ],
+   "Odihna e parte din program.",
+   "🛌"
+  ],
+  [
+   "Ce este timpul liber?",
+   "timp pentru joacă și odihnă",
+   [
+    "timp pentru teme",
+    "timp de școală",
+    "timp de somn"
+   ],
+   "În timpul liber ne jucăm și ne relaxăm.",
+   "🎈"
+  ],
+  [
+   "Ce este timpul de lucru?",
+   "timp pentru școală și teme",
+   [
+    "timp pentru desene animate",
+    "timp pentru joacă",
+    "timp pentru somn"
+   ],
+   "Când învățăm, e timp de lucru.",
+   "📚"
+  ],
+  [
+   "Ce urmează după efort?",
+   "puțină relaxare",
+   [
+    "încă mult efort",
+    "tema următoare imediat",
+    "nimic"
+   ],
+   "Alternăm efortul cu relaxarea.",
+   "🧘"
+  ],
+  [
+   "La ce oră face Victor tema?",
+   "14:30",
+   [
+    "7:00",
+    "20:30",
+    "8:00"
+   ],
+   "Victor face tema la 14:30.",
+   "🕝"
+  ],
+  [
+   "La ce oră iese Victor la joacă?",
+   "16:00",
+   [
+    "13:00",
+    "7:00",
+    "20:30"
+   ],
+   "La 16:00 Victor iese afară.",
+   "🕓"
+  ],
+  [
+   "La ce oră se trezește Victor?",
+   "7:00",
+   [
+    "8:00",
+    "13:00",
+    "19:00"
+   ],
+   "Ziua lui Victor începe la 7:00.",
+   "⏰"
+  ],
+  [
+   "La ce oră merge Victor la culcare?",
+   "20:30",
+   [
+    "14:30",
+    "16:00",
+    "8:00"
+   ],
+   "La 20:30 are povestea și somnul.",
+   "🌙"
+  ],
+  [
+   "La ce oră ia Victor cina?",
+   "19:00",
+   [
+    "7:00",
+    "13:00",
+    "8:00"
+   ],
+   "Cina e la 19:00.",
+   "🍽️"
+  ],
+  [
+   "Ce obiect ne arată ora?",
+   "ceasul",
+   [
+    "rigla",
+    "caietul",
+    "cana"
+   ],
+   "Ceasul ne ajută să respectăm programul.",
+   "⏰"
+  ],
+  [
+   "Ce putem face împreună cu familia?",
+   "o masă împreună",
+   [
+    "o ceartă",
+    "o oră la telefon fiecare",
+    "nimic"
+   ],
+   "Timpul cu familia ne face fericiți.",
+   "🍲"
+  ],
+  [
+   "Ce fel de joacă e mai sănătoasă?",
+   "joaca în aer liber",
+   [
+    "joaca pe tabletă",
+    "jocul pe telefon",
+    "jocul la televizor"
+   ],
+   "Aerul curat și mișcarea ne fac bine.",
+   "🌳"
+  ],
+  [
+   "Telefonul și tableta sunt bune puțin timp.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Folosim ecranele puțin, cât stabilim cu părinții.",
+   "📱"
+  ],
+  [
+   "Un copil de vârsta ta are nevoie de cinci ore de somn.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Are nevoie de cam zece ore.",
+   "❌"
+  ],
+  [
+   "Ghiozdanul îl facem dimineața, în grabă.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Îl pregătim de seara.",
+   "❌"
+  ],
+  [
+   "Joaca afară ne face mai veseli.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Mișcarea la aer curat ne înveselește.",
+   "✅"
+  ],
+  [
+   "Ce lipsește? „Dimineața, ___, școala, tema, joaca, somnul.”",
+   "micul dejun",
+   [
+    "cina",
+    "povestea",
+    "ghiozdanul pregătit"
+   ],
+   "Ziua începe cu micul dejun.",
+   "🥐"
+  ],
+  [
+   "Cum se numește lista cu ce ai de făcut azi?",
+   "Ce fac azi?",
+   [
+    "Ce am visat?",
+    "Ce vreau la cadou?",
+    "Cine e prietenul meu?"
+   ],
+   "Lista „Ce fac azi?” ne ajută să nu uităm nimic.",
+   "📝"
+  ],
+  [
+   "Ce facem la 13:00 după școală?",
+   "mâncăm și ne odihnim",
+   [
+    "facem tema",
+    "mergem la culcare",
+    "ne spălăm pe dinți și ne culcăm"
+   ],
+   "După școală, masa și puțină odihnă.",
+   "🍲"
+  ],
+  [
+   "Ce ne fură prea multe ecrane?",
+   "timp de joacă și somn",
+   [
+    "timp de plictiseală",
+    "timp de ceartă",
+    "timp de foame"
+   ],
+   "Ecranele multe ne fură din joacă și din somn.",
+   "⏳"
+  ],
+  [
+   "Ce faci când e timp de somn?",
+   "închid ecranele și mă culc",
+   [
+    "mai joc un joc",
+    "mă uit la un film",
+    "sun un prieten"
+   ],
+   "La ora de somn, ne culcăm.",
+   "🌙"
+  ],
+  [
+   "Ce faci întâi, tema sau joaca pe calculator?",
+   "tema",
+   [
+    "jocul pe calculator",
+    "nimic",
+    "televizorul"
+   ],
+   "Întâi treaba, apoi joaca.",
+   "✏️"
+  ],
+  [
+   "Când e mai bine să ieși la joacă?",
+   "ziua, cu lumină",
+   [
+    "noaptea târziu",
+    "în timpul orelor",
+    "când e furtună"
+   ],
+   "Ziua e bine să ne jucăm afară.",
+   "🌞"
+  ],
+  [
+   "Ce înseamnă alternanța efort-relaxare?",
+   "după lucru, o pauză",
+   [
+    "lucru fără nicio pauză",
+    "doar pauze, fără lucru",
+    "somn toată ziua"
+   ],
+   "Alternăm munca și odihna.",
+   "⚖️"
+  ],
+  [
+   "Ce face creierul în timpul somnului?",
+   "pune în ordine ce am învățat",
+   [
+    "uită tot ce am învățat",
+    "se oprește de tot",
+    "se joacă pe tabletă"
+   ],
+   "Somnul ne ajută să ținem minte.",
+   "🧠"
+  ],
+  [
+   "Cine te ajută să stabilești timpul la ecrane?",
+   "părinții",
+   [
+    "colegii mai mici",
+    "vecinul de bloc",
+    "nimeni"
+   ],
+   "Timpul la ecrane îl stabilim cu părinții.",
+   "👪"
+  ],
+  [
+   "Ce face un copil care are timp de toate?",
+   "își face un program",
+   [
+    "lasă totul la întâmplare",
+    "stă mereu pe telefon",
+    "doarme toată ziua"
+   ],
+   "Programul ne ajută să avem timp de toate.",
+   "🗓️"
+  ],
+  [
+   "Ce înseamnă „a respecta programul”?",
+   "să fac lucrurile la ora stabilită",
+   [
+    "să fac ce vreau oricând",
+    "să uit de ore",
+    "să mă culc când vreau"
+   ],
+   "Respectăm orele din program.",
+   "⏰"
+  ],
+  [
+   "Ce activitate ține de familie?",
+   "o poveste citită de bunica",
+   [
+    "o temă la română",
+    "o oră la școală",
+    "un test"
+   ],
+   "Timpul cu familia e prețios.",
+   "👵"
+  ],
+  [
+   "Ce aduce lumina soarelui și mișcarea afară?",
+   "voie bună",
+   [
+    "oboseală la ochi",
+    "plictiseală",
+    "somn în timpul zilei"
+   ],
+   "Afară ne simțim mai bine.",
+   "😊"
+  ]
+ ],
+ "normal": [
+  [
+   "Ana a stat trei ore la tabletă și n-a mai ieșit afară. Ce a pierdut?",
+   "timpul de joacă afară",
+   [
+    "timpul de somn de prânz",
+    "ora de școală",
+    "cina cu familia"
+   ],
+   "Ecranele ne fură din joacă.",
+   "📱"
+  ],
+  [
+   "Ce ordine e corectă pentru Victor?",
+   "școala, masa, tema, joaca",
+   [
+    "tema, școala, joaca, masa",
+    "joaca, tema, școala, masa",
+    "masa, joaca, școala, tema"
+   ],
+   "Așa arată programul lui Victor.",
+   "🗓️"
+  ],
+  [
+   "De ce își face Victor ghiozdanul de seara?",
+   "ca să nu se grăbească dimineața",
+   [
+    "ca să-l poarte în somn",
+    "ca să-l arate prietenilor de afară",
+    "ca să nu-și facă tema"
+   ],
+   "Ghiozdanul pregătit seara ne scapă de grabă.",
+   "🎒"
+  ],
+  [
+   "De ce oprim ecranele cu o oră înainte de culcare?",
+   "ca să adormim ușor",
+   [
+    "ca să se încarce bateria",
+    "ca să nu le vadă nimeni",
+    "ca să citim mesajele"
+   ],
+   "Lumina ecranelor ne ține treji.",
+   "🌙"
+  ],
+  [
+   "Ce activitate faci de obicei în fiecare zi?",
+   "mă spăl pe dinți",
+   [
+    "merg la mare",
+    "îmi serbez ziua",
+    "merg la bunici în alt oraș"
+   ],
+   "Unele activități le facem zilnic.",
+   "🪥"
+  ],
+  [
+   "Ce activitate faci o dată pe an?",
+   "îmi serbez ziua de naștere",
+   [
+    "mă spăl pe dinți",
+    "mănânc micul dejun cu familia",
+    "îmi fac ghiozdanul"
+   ],
+   "Ziua de naștere vine o dată pe an.",
+   "🎂"
+  ],
+  [
+   "Ce activitate durează cel mai mult într-o zi?",
+   "somnul de noapte",
+   [
+    "spălatul pe dinți",
+    "legatul șireturilor",
+    "micul dejun"
+   ],
+   "Somnul ține cam zece ore.",
+   "😴"
+  ],
+  [
+   "Ce activitate durează cel mai puțin?",
+   "spălatul pe mâini",
+   [
+    "ziua de școală",
+    "somnul de noapte",
+    "o excursie"
+   ],
+   "Spălatul pe mâini ține un minut-două.",
+   "🧼"
+  ],
+  [
+   "Care activitate e mai grea pentru un școlar?",
+   "tema la matematică",
+   [
+    "joaca cu mingea",
+    "povestea de seară",
+    "desenele animate"
+   ],
+   "Lucrurile grele le facem când suntem odihniți.",
+   "➗"
+  ],
+  [
+   "Când e bine să faci lucrurile grele?",
+   "când ești odihnit",
+   [
+    "când ești foarte obosit",
+    "noaptea târziu",
+    "când ți-e foame"
+   ],
+   "Mintea odihnită lucrează mai bine.",
+   "🧠"
+  ],
+  [
+   "Victor se culcă la 20:30 și se trezește la 7:00. Cam cât doarme?",
+   "cam zece ore",
+   [
+    "cam cinci ore",
+    "cam trei ore",
+    "cam douăzeci de ore"
+   ],
+   "De la 20:30 la 7:00 sunt zece ore și jumătate.",
+   "😴"
+  ],
+  [
+   "Ce faci întâi după ce te trezești?",
+   "mă spăl și mă îmbrac",
+   [
+    "pornesc tableta în pat",
+    "îmi fac tema",
+    "ies la joacă"
+   ],
+   "Igiena e prima activitate.",
+   "🚿"
+  ],
+  [
+   "Ce faci după 20 de minute de lucru la teme?",
+   "o pauză scurtă",
+   [
+    "o pauză de două ore",
+    "un film întreg",
+    "renunț la temă"
+   ],
+   "Pauza scurtă ne odihnește mintea.",
+   "☕"
+  ],
+  [
+   "Ce înseamnă „timp liber”?",
+   "timp în care alegi ce faci frumos",
+   [
+    "timp în care faci tema",
+    "timp în care stai la școală",
+    "timp în care dormi noaptea"
+   ],
+   "Timpul liber e pentru joacă și hobby-uri.",
+   "🎈"
+  ],
+  [
+   "Care e o activitate de relaxare?",
+   "să citești o carte",
+   [
+    "să faci un test",
+    "să alergi la concurs",
+    "să rezolvi tema grea"
+   ],
+   "Cititul ne relaxează.",
+   "📖"
+  ],
+  [
+   "Care e o activitate de efort?",
+   "să faci tema",
+   [
+    "să asculți muzică liniștită",
+    "să te odihnești",
+    "să privești norii"
+   ],
+   "Tema cere efort și atenție.",
+   "✏️"
+  ],
+  [
+   "Ce urmează după un efort mare?",
+   "relaxarea",
+   [
+    "încă un efort mare",
+    "o ceartă",
+    "somn de trei ore"
+   ],
+   "După efort ne relaxăm puțin.",
+   "🧘"
+  ],
+  [
+   "Care e greșeala în programul: „21:00 tema, 23:00 somn”?",
+   "tema și somnul sunt prea târziu",
+   [
+    "tema e prea devreme",
+    "somnul e prea devreme",
+    "nu e nicio greșeală acolo"
+   ],
+   "Seara târziu suntem obosiți.",
+   "⚠️"
+  ],
+  [
+   "Ce faci dacă ai uitat ce ai de făcut azi?",
+   "mă uit pe lista „Ce fac azi?”",
+   [
+    "nu mai fac nimic",
+    "mă joc toată ziua",
+    "îl întreb pe un străin de pe stradă"
+   ],
+   "Lista ne amintește activitățile.",
+   "📝"
+  ],
+  [
+   "Ce trecem pe lista „Ce fac azi?”?",
+   "activitățile zilei",
+   [
+    "visele de azi-noapte",
+    "jucăriile din cameră",
+    "numele colegilor"
+   ],
+   "Lista arată ce avem de făcut azi.",
+   "📝"
+  ],
+  [
+   "Ce înseamnă „succesiunea activităților”?",
+   "ordinea în care le facem",
+   [
+    "cât de grele sunt",
+    "cât de des le facem",
+    "cine le face"
+   ],
+   "Succesiune înseamnă ordine.",
+   "🔢"
+  ],
+  [
+   "Ce înseamnă „frecvența” unei activități?",
+   "cât de des o facem",
+   [
+    "cât de grea este",
+    "în ce ordine e",
+    "cât de frumoasă e"
+   ],
+   "Frecvența ne spune cât de des.",
+   "🔁"
+  ],
+  [
+   "Ce înseamnă „durata” unei activități?",
+   "cât timp ține",
+   [
+    "cât de des o facem",
+    "cât de grea e",
+    "cine o face"
+   ],
+   "Durata e timpul cât ține activitatea.",
+   "⏱️"
+  ],
+  [
+   "Ce activitate faci o dată pe săptămână?",
+   "merg la bazin sâmbăta",
+   [
+    "mă spăl pe dinți",
+    "mănânc micul dejun",
+    "dorm noaptea"
+   ],
+   "Unele activități le facem săptămânal.",
+   "🏊"
+  ],
+  [
+   "Ce e mai sănătos după școală?",
+   "puțină odihnă și apoi tema",
+   [
+    "trei ore de televizor fără pauză",
+    "tema până noaptea",
+    "nicio pauză"
+   ],
+   "Odihna ne pregătește pentru temă.",
+   "🛋️"
+  ],
+  [
+   "Ce faci dacă prietenii te cheamă la joacă, dar n-ai terminat tema?",
+   "termin tema, apoi ies",
+   [
+    "las tema și fug",
+    "nu mai fac tema",
+    "plâng că nu pot ieși"
+   ],
+   "Întâi treaba, apoi joaca.",
+   "✏️"
+  ],
+  [
+   "Ce poți face în locul televizorului înainte de somn?",
+   "să citești o carte",
+   [
+    "să joci pe telefon",
+    "să urmărești un film",
+    "să alergi prin casă"
+   ],
+   "Cartea ne liniștește.",
+   "📚"
+  ],
+  [
+   "Cum arată un program echilibrat?",
+   "are timp de lucru și de joacă",
+   [
+    "are doar teme, fără joacă",
+    "are doar joacă, fără teme",
+    "are doar ecrane"
+   ],
+   "Echilibrul înseamnă de toate, cu măsură.",
+   "⚖️"
+  ],
+  [
+   "De ce e important timpul în învățare?",
+   "ca să lucrăm fără grabă",
+   [
+    "ca să terminăm în fugă",
+    "ca să nu învățăm nimic",
+    "ca să ne plictisim"
+   ],
+   "Când avem timp, învățăm mai bine.",
+   "⏳"
+  ],
+  [
+   "Ce faci duminica, când nu e școală?",
+   "timp cu familia și joacă",
+   [
+    "doar teme toată ziua",
+    "doar televizor",
+    "nimic toată ziua"
+   ],
+   "În zilele libere ne bucurăm cu familia.",
+   "👨‍👩‍👧"
+  ],
+  [
+   "Ce faci întâi seara: ghiozdanul sau desenele animate?",
+   "ghiozdanul",
+   [
+    "desenele animate",
+    "nimic",
+    "televizorul"
+   ],
+   "Întâi pregătim ghiozdanul.",
+   "🎒"
+  ],
+  [
+   "De ce e bine să ne jucăm afară în fiecare zi?",
+   "ne mișcăm și respirăm aer curat",
+   [
+    "ne plictisim mai repede",
+    "obosim ochii",
+    "ne îmbolnăvim mai des de răceală"
+   ],
+   "Aerul curat și mișcarea ne fac bine.",
+   "🌳"
+  ],
+  [
+   "Care activitate se face înainte de școală?",
+   "micul dejun",
+   [
+    "cina",
+    "povestea de seară",
+    "tema"
+   ],
+   "Micul dejun ne dă energie.",
+   "🥣"
+  ],
+  [
+   "Care activitate se face după școală?",
+   "tema",
+   [
+    "micul dejun",
+    "trezirea",
+    "spălatul de dimineață"
+   ],
+   "Tema o facem după-amiaza.",
+   "✏️"
+  ],
+  [
+   "Ce se întâmplă dacă dormi prea puțin?",
+   "ești obosit a doua zi",
+   [
+    "ai mai multă putere",
+    "înveți mult mai ușor",
+    "crești mai repede"
+   ],
+   "Somnul puțin ne obosește.",
+   "🥱"
+  ],
+  [
+   "Ce poți face în pauza de la teme?",
+   "bei apă și te întinzi",
+   [
+    "joci un joc lung pe tabletă",
+    "te culci de tot",
+    "pleci la un prieten"
+   ],
+   "Pauza scurtă ne odihnește.",
+   "💧"
+  ],
+  [
+   "Ce înseamnă „orar personalizat”?",
+   "un program făcut pentru mine",
+   [
+    "orarul școlii întregi",
+    "un program pentru toată clasa",
+    "programul televizorului"
+   ],
+   "E făcut după activitățile mele.",
+   "🗓️"
+  ],
+  [
+   "Ce activitate începe la 8:00 și ține câteva ore?",
+   "școala",
+   [
+    "spălatul",
+    "ghiozdanul",
+    "micul dejun"
+   ],
+   "Școala începe la 8:00 și ține câteva ore.",
+   "🏫"
+  ],
+  [
+   "Cum poți ține minte ora de culcare?",
+   "o scriu în program",
+   [
+    "o ghicesc în fiecare seară",
+    "o aleg după joc",
+    "nu contează ora"
+   ],
+   "Programul scris ne ajută.",
+   "✍️"
+  ],
+  [
+   "Ce faci când ai mult de lucru?",
+   "îmi împart timpul pe bucăți",
+   [
+    "lucrez fără nicio pauză",
+    "amân totul pe săptămâna viitoare",
+    "renunț la somn"
+   ],
+   "Împărțim munca în bucăți mici.",
+   "🧩"
+  ],
+  [
+   "Mara iese la joacă la 16:00 și se întoarce la 18:00. Cât s-a jucat?",
+   "2 ore",
+   [
+    "1 oră",
+    "3 ore",
+    "4 ore"
+   ],
+   "De la 16:00 la 18:00 sunt 2 ore.",
+   "⏱️"
+  ],
+  [
+   "Victor începe tema la 14:30 și o termină la 15:30. Cât a lucrat?",
+   "1 oră",
+   [
+    "2 ore",
+    "30 de minute",
+    "3 ore"
+   ],
+   "De la 14:30 la 15:30 este o oră.",
+   "✏️"
+  ],
+  [
+   "Programul are loc și pentru familie.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Un program bun are loc de toate.",
+   "✅"
+  ],
+  [
+   "Ecranele ne ajută să adormim mai repede.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Ecranele ne țin treji.",
+   "❌"
+  ],
+  [
+   "În somn, creierul pune în ordine ce am învățat.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Somnul ne ajută memoria.",
+   "✅"
+  ],
+  [
+   "Ce faci dacă te-ai trezit târziu?",
+   "mă grăbesc, dar nu sar micul dejun",
+   [
+    "merg fără să mă spăl",
+    "nu mai merg la școală azi",
+    "mă culc la loc"
+   ],
+   "Micul dejun ne dă energie.",
+   "🥐"
+  ],
+  [
+   "Ce activitate faci de mai multe ori pe zi?",
+   "mă spăl pe mâini",
+   [
+    "merg la bunici",
+    "merg la teatru",
+    "îmi serbez ziua"
+   ],
+   "Ne spălăm pe mâini des.",
+   "🧼"
+  ],
+  [
+   "Care activitate e o sarcină de familie pentru un copil?",
+   "strâng masa după cină",
+   [
+    "conduc mașina",
+    "gătesc singur la aragaz",
+    "plătesc facturile"
+   ],
+   "Și copiii ajută acasă.",
+   "🍽️"
+  ],
+  [
+   "Ce faci dacă nu ai timp de toate?",
+   "aleg ce e mai important",
+   [
+    "nu fac nimic",
+    "fac doar ce e ușor",
+    "mă cert cu părinții mei"
+   ],
+   "Lucrurile importante au prioritate.",
+   "⭐"
+  ],
+  [
+   "Ce face Victor la 13:00?",
+   "mănâncă și se odihnește",
+   [
+    "merge la școală",
+    "face tema",
+    "își face ghiozdanul pentru mâine"
+   ],
+   "La 13:00 e masa și odihna.",
+   "🍲"
+  ],
+  [
+   "Care e cel mai bun moment pentru teme?",
+   "după masă și puțină odihnă",
+   [
+    "imediat înainte de somn",
+    "în timpul cinei",
+    "noaptea, la lumina lămpii"
+   ],
+   "Mintea odihnită învață bine.",
+   "📒"
+  ],
+  [
+   "Ce faci la sfârșitul zilei, înainte de somn?",
+   "mă spăl pe dinți",
+   [
+    "mănânc bomboane",
+    "joc pe tabletă în pat",
+    "beau suc"
+   ],
+   "Igiena de seară e importantă.",
+   "🪥"
+  ]
+ ],
+ "greu": [
+  [
+   "Victor se culcă la 20:30. Când oprește ecranele?",
+   "la 19:30",
+   [
+    "la 20:29",
+    "la 21:30",
+    "la 20:30"
+   ],
+   "Cu o oră înainte de somn: 19:30.",
+   "📱"
+  ],
+  [
+   "Ioana se culcă la 21:00. La ce oră închide tableta?",
+   "la 20:00",
+   [
+    "la 21:00",
+    "la 22:00",
+    "la 20:59"
+   ],
+   "O oră înainte de culcare.",
+   "📱"
+  ],
+  [
+   "Andrei trebuie să se trezească la 7:00. Când e bine să se culce, ca să doarmă cam zece ore?",
+   "pe la 21:00",
+   [
+    "pe la 23:30",
+    "pe la 1:00",
+    "pe la 4:00"
+   ],
+   "De la 21:00 la 7:00 sunt 10 ore.",
+   "😴"
+  ],
+  [
+   "Care program e mai sănătos?",
+   "temă, joacă afară, cină, somn la 21:00",
+   [
+    "tabletă, tabletă, cină, somn la 23:00",
+    "joacă, televizor, temă la 22:00",
+    "temă, apoi televizor până la miezul nopții"
+   ],
+   "Programul bun are temă, joacă, somn la timp.",
+   "🗓️"
+  ],
+  [
+   "Ce activitate lipsește din programul: „școală, temă, cină, somn”?",
+   "joaca afară",
+   [
+    "micul dejun la prânz",
+    "a doua temă",
+    "încă o oră de școală"
+   ],
+   "Un program bun are și mișcare afară.",
+   "⚽"
+  ],
+  [
+   "Ordonează după durată, de la cea mai scurtă:",
+   "spălat pe mâini, masă, somn",
+   [
+    "somn, masă, spălat pe mâini",
+    "masă, somn, spălat pe mâini",
+    "somn, spălat pe mâini, masă"
+   ],
+   "Spălatul e scurt, somnul e lung.",
+   "⏱️"
+  ],
+  [
+   "Ordonează după frecvență, de la cea mai deasă:",
+   "spălat pe dinți, bazin, aniversare",
+   [
+    "aniversare, bazin, spălat pe dinți",
+    "bazin, aniversare, spălat pe dinți",
+    "aniversare, spălat pe dinți, bazin"
+   ],
+   "Zilnic, săptămânal, anual.",
+   "🔁"
+  ],
+  [
+   "Ce greșeală are programul lui Dan: „7:00 joacă pe tabletă, 8:00 școala”?",
+   "lipsesc igiena și micul dejun",
+   [
+    "școala începe mult prea devreme",
+    "trezirea e prea târzie",
+    "nu e nicio greșeală"
+   ],
+   "Dimineața începe cu igiena și micul dejun.",
+   "🥣"
+  ],
+  [
+   "Elena face tema 20 de minute, apoi ia o pauză. Ce urmează?",
+   "se întoarce la temă",
+   [
+    "se culcă imediat",
+    "pleacă la joacă până seara",
+    "renunță la temă"
+   ],
+   "După pauză revenim la lucru.",
+   "🔄"
+  ],
+  [
+   "Ce înseamnă că tema e o activitate „de efort”?",
+   "cere atenție și muncă",
+   [
+    "e foarte relaxantă",
+    "se face fără să gândești",
+    "e doar joacă"
+   ],
+   "Tema cere efort.",
+   "💪"
+  ],
+  [
+   "Dacă Victor face tema la 14:30 și iese la joacă la 16:00, ce a făcut întâi?",
+   "tema",
+   [
+    "joaca afară",
+    "cina",
+    "ghiozdanul"
+   ],
+   "14:30 vine înaintea lui 16:00.",
+   "🕝"
+  ],
+  [
+   "Mihai are de făcut: o temă grea și una ușoară. Cum e mai bine?",
+   "începe cu cea grea, cât e odihnit",
+   [
+    "începe cu cea ușoară și lasă cea grea pe noapte",
+    "nu face niciuna",
+    "le face în timpul cinei"
+   ],
+   "Lucrurile grele le facem când suntem odihniți.",
+   "🧠"
+  ],
+  [
+   "Sofia stă la tabletă până la 22:00 și se trezește la 7:00 obosită. Ce să schimbe?",
+   "să închidă ecranul mai devreme",
+   [
+    "să se trezească mai devreme",
+    "să stea și mai mult la tabletă",
+    "să nu mai mănânce"
+   ],
+   "Ecranele seara târziu ne strică somnul.",
+   "🌙"
+  ],
+  [
+   "Care e motivul principal pentru care un copil are nevoie de zece ore de somn?",
+   "corpul crește și se odihnește",
+   [
+    "ca să nu meargă la școală a doua zi",
+    "ca să nu facă teme",
+    "ca să nu se joace"
+   ],
+   "În somn corpul crește și se reface.",
+   "🛌"
+  ],
+  [
+   "De ce nu facem tema imediat înainte de culcare?",
+   "suntem obosiți și învățăm greu",
+   [
+    "e prea devreme pentru teme",
+    "doamna nu ne lasă",
+    "nu e voie să scriem seara"
+   ],
+   "Mintea obosită lucrează greu.",
+   "🥱"
+  ],
+  [
+   "Care activitate NU e de relaxare?",
+   "rezolvarea unei probleme grele",
+   [
+    "ascultarea unei povești",
+    "o plimbare în parc",
+    "desenul liber"
+   ],
+   "Problema grea cere efort.",
+   "🤔"
+  ],
+  [
+   "Care activitate NU se face zilnic?",
+   "mersul la dentist",
+   [
+    "spălatul pe dinți",
+    "micul dejun",
+    "somnul de noapte"
+   ],
+   "La dentist mergem rar.",
+   "🦷"
+  ],
+  [
+   "Care cuvânt lipsește? „Alternăm ___ cu relaxarea.”",
+   "efortul",
+   [
+    "somnul",
+    "ecranele",
+    "plictiseala"
+   ],
+   "Efort, apoi relaxare.",
+   "⚖️"
+  ],
+  [
+   "De la 16:00 la 18:00 Ana se joacă afară, apoi 1 oră la teme. Când termină tema?",
+   "la 19:00",
+   [
+    "la 17:00",
+    "la 18:00",
+    "la 20:00"
+   ],
+   "18:00 plus o oră face 19:00.",
+   "🕖"
+  ],
+  [
+   "Victor are 1 oră pentru temă, 2 ore de joacă și 1 oră cu familia. Câte ore în total?",
+   "4 ore",
+   [
+    "3 ore",
+    "5 ore",
+    "2 ore"
+   ],
+   "1 + 2 + 1 = 4 ore.",
+   "➕"
+  ],
+  [
+   "Dacă ai 30 de minute la ecran pe zi, câte minute ai în 2 zile?",
+   "60 de minute",
+   [
+    "30 de minute",
+    "90 de minute",
+    "32 de minute"
+   ],
+   "30 + 30 = 60.",
+   "📺"
+  ],
+  [
+   "Ce schimbare face un program mai bun: „temă 3 ore fără pauză”?",
+   "pauze scurte între bucăți de temă",
+   [
+    "încă o oră de temă",
+    "tema noaptea",
+    "renunțarea la temă"
+   ],
+   "După cam 20 de minute facem o pauză.",
+   "☕"
+  ],
+  [
+   "Matei are antrenament marți și joi. Ce frecvență are?",
+   "de două ori pe săptămână",
+   [
+    "în fiecare zi",
+    "o dată pe an",
+    "o dată pe lună"
+   ],
+   "Marți și joi sunt două zile pe săptămână.",
+   "⚽"
+  ],
+  [
+   "Care listă „Ce fac azi?” e bine ordonată?",
+   "școală, temă, joacă, ghiozdan, somn",
+   [
+    "somn, școală, ghiozdan, temă, joacă",
+    "joacă, somn, temă, școală, ghiozdan",
+    "ghiozdan, somn, joacă, școală, temă"
+   ],
+   "Ordinea urmează ziua.",
+   "📝"
+  ],
+  [
+   "Ce înseamnă „timpul fuge pe nesimțite”?",
+   "trece fără să observăm",
+   [
+    "ceasul s-a stricat",
+    "ziua are mai puține ore",
+    "timpul se oprește"
+   ],
+   "Fără program, timpul trece repede.",
+   "⌛"
+  ],
+  [
+   "Care propoziție despre ecrane e corectă?",
+   "sunt utile puțin, cu limită",
+   [
+    "sunt bune oricât de mult",
+    "trebuie folosite toată noaptea",
+    "ne ajută să dormim"
+   ],
+   "Ecranele: puțin și cu măsură.",
+   "📱"
+  ],
+  [
+   "Care e legătura dintre somn și învățare?",
+   "somnul ajută memoria",
+   [
+    "somnul ne face să uităm",
+    "nu au legătură",
+    "somnul ne strică notele"
+   ],
+   "Creierul pune în ordine ce am învățat.",
+   "🧠"
+  ],
+  [
+   "Bogdan vrea să vadă un film la 22:00. Ce îi spui?",
+   "e prea târziu, mai bine mâine devreme",
+   [
+    "sigur, oricât de târziu",
+    "vezi două filme",
+    "nu mai dormi deloc"
+   ],
+   "Somnul e mai important.",
+   "🌙"
+  ],
+  [
+   "Care activitate e potrivită pentru timpul cu familia?",
+   "un joc de masă cu toții",
+   [
+    "fiecare pe telefonul lui",
+    "tema fiecăruia",
+    "somnul de după-amiază"
+   ],
+   "Jocurile împreună ne apropie.",
+   "🎲"
+  ],
+  [
+   "Ce face Victor între 13:00 și 14:30?",
+   "mănâncă și se odihnește",
+   [
+    "face tema",
+    "e la școală",
+    "doarme noaptea"
+   ],
+   "Masa și odihna sunt la 13:00.",
+   "🍲"
+  ],
+  [
+   "Cât timp trece de la 13:00 la 14:30?",
+   "o oră și jumătate",
+   [
+    "o oră",
+    "două ore",
+    "jumătate de oră"
+   ],
+   "De la 13:00 la 14:30 e o oră și jumătate.",
+   "⏱️"
+  ],
+  [
+   "Cât timp trece de la 19:00 la 20:30?",
+   "o oră și jumătate",
+   [
+    "o oră",
+    "două ore",
+    "trei ore"
+   ],
+   "19:00 → 20:30: o oră și jumătate.",
+   "⏱️"
+  ],
+  [
+   "Dacă tema durează 1 oră și începe la 14:30, când se termină?",
+   "15:30",
+   [
+    "14:31",
+    "16:30",
+    "15:00"
+   ],
+   "14:30 plus o oră = 15:30.",
+   "⏰"
+  ],
+  [
+   "Ce faci dacă vremea e urâtă și nu poți ieși la joacă?",
+   "fac mișcare în casă, într-un loc liber",
+   [
+    "stau toată ziua la ecran",
+    "nu mă mișc deloc",
+    "dorm toată după-amiaza"
+   ],
+   "Mișcarea e importantă și în casă.",
+   "🏠"
+  ],
+  [
+   "Care obicei NU ajută somnul?",
+   "telefonul în pat",
+   [
+    "o carte înainte de somn",
+    "camera aerisită",
+    "ora fixă de culcare"
+   ],
+   "Ecranul în pat ne ține treji.",
+   "📵"
+  ],
+  [
+   "Care e o activitate de frecvență zilnică pentru un școlar?",
+   "tema",
+   [
+    "concursul de matematică",
+    "excursia",
+    "serbarea"
+   ],
+   "Tema o facem în fiecare zi de școală.",
+   "📒"
+  ],
+  [
+   "Cu ce activitate începe și cu ce se termină ziua lui Victor?",
+   "cu trezirea și cu somnul",
+   [
+    "cu școala și cu tema",
+    "cu joaca și cu cina",
+    "cu tema și cu joaca"
+   ],
+   "Ziua: de la 7:00 la 20:30.",
+   "🌅"
+  ],
+  [
+   "Ce poți face ca să nu uiți să-ți faci ghiozdanul?",
+   "îl trec în program seara",
+   [
+    "îl las pe dimineață",
+    "aștept să-mi amintească alții",
+    "îl fac doar luni"
+   ],
+   "Programul ne amintește.",
+   "🎒"
+  ],
+  [
+   "Ce alegi după ce ai stat o oră la teme?",
+   "o plimbare scurtă afară",
+   [
+    "încă două ore de teme",
+    "o oră la telefon",
+    "să nu mai fac nimic toată ziua"
+   ],
+   "Alternăm efortul cu mișcarea.",
+   "🚶"
+  ],
+  [
+   "Ce greșeală face un copil care stă la ecran toată după-amiaza?",
+   "nu se mai mișcă și obosește ochii",
+   [
+    "se mișcă prea mult",
+    "doarme prea mult",
+    "citește prea mult"
+   ],
+   "Ecranele multe ne obosesc.",
+   "👀"
+  ],
+  [
+   "Ce înseamnă un program flexibil?",
+   "se poate schimba când e nevoie",
+   [
+    "nu se schimbă niciodată, orice ar fi",
+    "se face fără ore",
+    "se schimbă în fiecare minut"
+   ],
+   "Uneori schimbăm programul, cu grijă.",
+   "🔄"
+  ],
+  [
+   "Ion a avut o zi grea cu multe teste. Ce ar trebui să aibă seara?",
+   "relaxare și somn la timp",
+   [
+    "încă multe teme",
+    "film până târziu",
+    "joc pe telefon până la miezul nopții"
+   ],
+   "După efort, odihnă.",
+   "😌"
+  ],
+  [
+   "Dacă dormi de la 21:00 la 7:00, câte ore dormi?",
+   "10 ore",
+   [
+    "8 ore",
+    "12 ore",
+    "6 ore"
+   ],
+   "De la 21:00 la 7:00 sunt 10 ore.",
+   "😴"
+  ],
+  [
+   "Somnul, joaca și învățatul au nevoie fiecare de timpul lor.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Un program bun are loc pentru toate.",
+   "✅"
+  ],
+  [
+   "Pentru o zi bună e suficient să ai doar timp de joacă.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Avem nevoie și de lucru, odihnă și familie.",
+   "❌"
+  ],
+  [
+   "Activitățile grele e bine să le facem când suntem obosiți.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Le facem când suntem odihniți.",
+   "❌"
+  ],
+  [
+   "Ce înseamnă să ordonezi activitățile după dificultate?",
+   "de la cele grele la cele ușoare sau invers",
+   [
+    "după culoarea caietului",
+    "după numele zilei",
+    "după vremea de afară"
+   ],
+   "Dificultatea arată cât de greu e ceva.",
+   "📊"
+  ],
+  [
+   "Ce face un copil cu un program bun la sfârșitul zilei?",
+   "e mulțumit că a avut timp de toate",
+   [
+    "regretă că n-a făcut nimic",
+    "e foarte obosit și supărat",
+    "nu știe ce a făcut"
+   ],
+   "Programul ne ajută să facem tot.",
+   "😊"
+  ],
+  [
+   "Care pereche e corectă?",
+   "succesiune – ordine",
+   [
+    "durată – cât de des",
+    "frecvență – cât timp",
+    "dificultate – în ce ordine"
+   ],
+   "Succesiunea e ordinea activităților.",
+   "🔗"
+  ],
+  [
+   "Ce pereche de cuvinte se potrivește?",
+   "durată – cât timp ține",
+   [
+    "succesiune – cât de greu",
+    "frecvență – în ce ordine",
+    "dificultate – cât timp"
+   ],
+   "Durata e timpul unei activități.",
+   "🔗"
+  ],
+  [
+   "Alege perechea potrivită:",
+   "frecvență – cât de des",
+   [
+    "durată – cât de greu",
+    "succesiune – cât timp",
+    "dificultate – cât de des"
+   ],
+   "Frecvența arată cât de des.",
+   "🔗"
+  ],
+  [
+   "Ce faci înainte de cină, dacă ai timp liber?",
+   "ajut la pusul mesei",
+   [
+    "mă joc pe telefon până mă cheamă de trei ori",
+    "mă culc",
+    "mă ascund"
+   ],
+   "Ajutăm și noi familia.",
+   "🍽️"
+  ]
+ ]
+}

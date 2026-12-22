@@ -1,0 +1,1850 @@
+{
+ "id": "3-matematica-comparare-fractii-acelasi-numitor",
+ "titlu": "Compararea și ordonarea fracțiilor cu același numitor",
+ "clasa": 3,
+ "materie": "matematica",
+ "usor": [
+  [
+   "🍕 Vlad a mâncat 3/7 din pizza, Irina 1/7 din aceeași pizza. Cine a mâncat mai mult?",
+   "Vlad",
+   [
+    "Irina",
+    "au mâncat la fel",
+    "nu se poate ști"
+   ],
+   "3/7 > 1/7.",
+   "🍕"
+  ],
+  [
+   "4/9 ___ 2/9. Ce semn punem?",
+   ">",
+   [
+    "<",
+    "=",
+    "nu se pot compara"
+   ],
+   "Același numitor: comparăm numărătorii, 4 > 2.",
+   "⚖️"
+  ],
+  [
+   "1/6 ___ 3/6. Ce semn punem?",
+   "<",
+   [
+    ">",
+    "=",
+    "nu se pot compara"
+   ],
+   "Același numitor: comparăm numărătorii, 1 < 3.",
+   "⚖️"
+  ],
+  [
+   "Care fracție este cea mai mică?",
+   "1/6",
+   [
+    "5/6",
+    "3/6",
+    "4/6"
+   ],
+   "Același numitor: cel mai mic numărător, 1.",
+   "🐜"
+  ],
+  [
+   "Care fracție este cea mai mică?",
+   "1/9",
+   [
+    "2/9",
+    "6/9",
+    "3/9"
+   ],
+   "Același numitor: cel mai mic numărător, 1.",
+   "🐜"
+  ],
+  [
+   "1/5 ___ 4/5. Ce semn punem?",
+   "<",
+   [
+    ">",
+    "=",
+    "nu se pot compara"
+   ],
+   "Același numitor: comparăm numărătorii, 1 < 4.",
+   "⚖️"
+  ],
+  [
+   "Care fracție este cea mai mare?",
+   "5/6",
+   [
+    "4/6",
+    "2/6",
+    "1/6"
+   ],
+   "Toate au numitorul 6; câștigă numărătorul cel mai mare, 5.",
+   "🏆"
+  ],
+  [
+   "Care fracție este cea mai mare?",
+   "6/7",
+   [
+    "4/7",
+    "1/7",
+    "2/7"
+   ],
+   "Toate au numitorul 7; câștigă numărătorul cel mai mare, 6.",
+   "🏆"
+  ],
+  [
+   "🍕 Andrei a mâncat 5/7 din pizza, Mihai 4/7 din aceeași pizza. Cine a mâncat mai mult?",
+   "Andrei",
+   [
+    "Mihai",
+    "au mâncat la fel",
+    "nu se poate ști"
+   ],
+   "5/7 > 4/7.",
+   "🍕"
+  ],
+  [
+   "1/3 ___ 2/3. Ce semn punem?",
+   "<",
+   [
+    ">",
+    "=",
+    "nu se pot compara"
+   ],
+   "Același numitor: comparăm numărătorii, 1 < 2.",
+   "⚖️"
+  ],
+  [
+   "Care fracție este egală cu un întreg?",
+   "5/5",
+   [
+    "4/5",
+    "1/5",
+    "5/10"
+   ],
+   "Am luat toate cele 5 părți.",
+   "🟰"
+  ],
+  [
+   "🍕 Ana a mâncat 3/4 din pizza, Tudor 1/4 din aceeași pizza. Cine a mâncat mai mult?",
+   "Ana",
+   [
+    "Tudor",
+    "au mâncat la fel",
+    "nu se poate ști"
+   ],
+   "3/4 > 1/4.",
+   "🍕"
+  ],
+  [
+   "🍕 Vlad a mâncat 3/4 din pizza, Elena 2/4 din aceeași pizza. Cine a mâncat mai mult?",
+   "Vlad",
+   [
+    "Elena",
+    "au mâncat la fel",
+    "nu se poate ști"
+   ],
+   "3/4 > 2/4.",
+   "🍕"
+  ],
+  [
+   "🍕 Irina a mâncat 4/5 din pizza, Mihai 2/5 din aceeași pizza. Cine a mâncat mai mult?",
+   "Irina",
+   [
+    "Mihai",
+    "au mâncat la fel",
+    "nu se poate ști"
+   ],
+   "4/5 > 2/5.",
+   "🍕"
+  ],
+  [
+   "De ce la 3/8 și 5/8 putem compara doar numărătorii?",
+   "părțile sunt la fel de mari",
+   [
+    "numărătorii sunt mici",
+    "nu putem compara",
+    "numitorii sunt diferiți"
+   ],
+   "Același numitor = bucăți de aceeași mărime.",
+   "🍫"
+  ],
+  [
+   "🍕 Bianca a mâncat 3/6 din pizza, Maria 1/6 din aceeași pizza. Cine a mâncat mai mult?",
+   "Bianca",
+   [
+    "Maria",
+    "au mâncat la fel",
+    "nu se poate ști"
+   ],
+   "3/6 > 1/6.",
+   "🍕"
+  ],
+  [
+   "Care fracție este cea mai mare?",
+   "7/8",
+   [
+    "1/8",
+    "4/8",
+    "2/8"
+   ],
+   "Toate au numitorul 8; câștigă numărătorul cel mai mare, 7.",
+   "🏆"
+  ],
+  [
+   "3/7 ___ 6/7. Ce semn punem?",
+   "<",
+   [
+    ">",
+    "=",
+    "nu se pot compara"
+   ],
+   "Același numitor: comparăm numărătorii, 3 < 6.",
+   "⚖️"
+  ],
+  [
+   "🍕 Mihai a mâncat 3/4 din pizza, Ioana 1/4 din aceeași pizza. Cine a mâncat mai mult?",
+   "Mihai",
+   [
+    "Ioana",
+    "au mâncat la fel",
+    "nu se poate ști"
+   ],
+   "3/4 > 1/4.",
+   "🍕"
+  ],
+  [
+   "Mai mare: 2/5 sau 4/5?",
+   "4/5",
+   [
+    "2/5",
+    "sunt egale",
+    "nu se poate ști"
+   ],
+   "4 > 2.",
+   "⚖️"
+  ],
+  [
+   "Care fracție este cea mai mică?",
+   "1/7",
+   [
+    "5/7",
+    "2/7",
+    "4/7"
+   ],
+   "Același numitor: cel mai mic numărător, 1.",
+   "🐜"
+  ],
+  [
+   "Care fracție este cea mai mică?",
+   "1/8",
+   [
+    "4/8",
+    "7/8",
+    "6/8"
+   ],
+   "Același numitor: cel mai mic numărător, 1.",
+   "🐜"
+  ],
+  [
+   "3/5 ___ 4/5. Ce semn punem?",
+   "<",
+   [
+    ">",
+    "=",
+    "nu se pot compara"
+   ],
+   "Același numitor: comparăm numărătorii, 3 < 4.",
+   "⚖️"
+  ],
+  [
+   "2/9 ___ 1/9. Ce semn punem?",
+   ">",
+   [
+    "<",
+    "=",
+    "nu se pot compara"
+   ],
+   "Același numitor: comparăm numărătorii, 2 > 1.",
+   "⚖️"
+  ],
+  [
+   "🍕 Mihai a mâncat 5/9 din pizza, Radu 3/9 din aceeași pizza. Cine a mâncat mai mult?",
+   "Mihai",
+   [
+    "Radu",
+    "au mâncat la fel",
+    "nu se poate ști"
+   ],
+   "5/9 > 3/9.",
+   "🍕"
+  ],
+  [
+   "2/3 ___ 1/3. Ce semn punem?",
+   ">",
+   [
+    "<",
+    "=",
+    "nu se pot compara"
+   ],
+   "Același numitor: comparăm numărătorii, 2 > 1.",
+   "⚖️"
+  ],
+  [
+   "🍕 Irina a mâncat 3/6 din pizza, Andrei 1/6 din aceeași pizza. Cine a mâncat mai mult?",
+   "Irina",
+   [
+    "Andrei",
+    "au mâncat la fel",
+    "nu se poate ști"
+   ],
+   "3/6 > 1/6.",
+   "🍕"
+  ],
+  [
+   "Când numitorii sunt egali, este mai mare fracția cu…",
+   "numărătorul mai mare",
+   [
+    "numărătorul mai mic",
+    "numitorul mai mic",
+    "cifre mai multe"
+   ],
+   "Părțile sunt la fel de mari; contează câte luăm.",
+   "⚖️"
+  ],
+  [
+   "🍕 Maria a mâncat 1/4 din pizza, Tudor 2/4 din aceeași pizza. Cine a mâncat mai mult?",
+   "Tudor",
+   [
+    "Maria",
+    "au mâncat la fel",
+    "nu se poate ști"
+   ],
+   "2/4 > 1/4.",
+   "🍕"
+  ],
+  [
+   "Dana mănâncă 3/8 din ciocolată, Radu 5/8 din aceeași. Cine a mâncat mai mult?",
+   "Radu",
+   [
+    "Dana",
+    "au mâncat la fel",
+    "nu se poate ști"
+   ],
+   "5/8 > 3/8.",
+   "🍫"
+  ],
+  [
+   "4/10 ___ 6/10. Ce semn punem?",
+   "<",
+   [
+    ">",
+    "=",
+    "nu se pot compara"
+   ],
+   "Același numitor: comparăm numărătorii, 4 < 6.",
+   "⚖️"
+  ],
+  [
+   "Care fracție este cea mai mică?",
+   "2/7",
+   [
+    "3/7",
+    "5/7",
+    "4/7"
+   ],
+   "Același numitor: cel mai mic numărător, 2.",
+   "🐜"
+  ],
+  [
+   "Adevărat sau fals? 3/7 > 5/7",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "3 < 5, deci 3/7 < 5/7.",
+   "⚖️"
+  ],
+  [
+   "Care fracție este cea mai mare?",
+   "6/8",
+   [
+    "4/8",
+    "5/8",
+    "1/8"
+   ],
+   "Toate au numitorul 8; câștigă numărătorul cel mai mare, 6.",
+   "🏆"
+  ],
+  [
+   "Care fracție este mai mică decât un întreg?",
+   "3/4",
+   [
+    "4/4",
+    "5/5",
+    "8/8"
+   ],
+   "Numărătorul 3 e mai mic decât numitorul 4.",
+   "📉"
+  ],
+  [
+   "🍕 Radu a mâncat 4/9 din pizza, Tudor 6/9 din aceeași pizza. Cine a mâncat mai mult?",
+   "Tudor",
+   [
+    "Radu",
+    "au mâncat la fel",
+    "nu se poate ști"
+   ],
+   "6/9 > 4/9.",
+   "🍕"
+  ],
+  [
+   "🍕 Mihai a mâncat 3/6 din pizza, Luca 4/6 din aceeași pizza. Cine a mâncat mai mult?",
+   "Luca",
+   [
+    "Mihai",
+    "au mâncat la fel",
+    "nu se poate ști"
+   ],
+   "4/6 > 3/6.",
+   "🍕"
+  ],
+  [
+   "2/7 ___ 4/7. Ce semn punem?",
+   "<",
+   [
+    ">",
+    "=",
+    "nu se pot compara"
+   ],
+   "Același numitor: comparăm numărătorii, 2 < 4.",
+   "⚖️"
+  ],
+  [
+   "Care fracție este cea mai mare?",
+   "6/10",
+   [
+    "4/10",
+    "1/10",
+    "3/10"
+   ],
+   "Toate au numitorul 10; câștigă numărătorul cel mai mare, 6.",
+   "🏆"
+  ],
+  [
+   "🍕 Daria a mâncat 8/9 din pizza, Bianca 6/9 din aceeași pizza. Cine a mâncat mai mult?",
+   "Daria",
+   [
+    "Bianca",
+    "au mâncat la fel",
+    "nu se poate ști"
+   ],
+   "8/9 > 6/9.",
+   "🍕"
+  ],
+  [
+   "Care fracție este cea mai mare?",
+   "5/7",
+   [
+    "4/7",
+    "3/7",
+    "1/7"
+   ],
+   "Toate au numitorul 7; câștigă numărătorul cel mai mare, 5.",
+   "🏆"
+  ],
+  [
+   "8/10 ___ 1/10. Ce semn punem?",
+   ">",
+   [
+    "<",
+    "=",
+    "nu se pot compara"
+   ],
+   "Același numitor: comparăm numărătorii, 8 > 1.",
+   "⚖️"
+  ],
+  [
+   "🍕 Ion a mâncat 3/5 din pizza, Vlad 1/5 din aceeași pizza. Cine a mâncat mai mult?",
+   "Ion",
+   [
+    "Vlad",
+    "au mâncat la fel",
+    "nu se poate ști"
+   ],
+   "3/5 > 1/5.",
+   "🍕"
+  ],
+  [
+   "Care fracție este cea mai mare?",
+   "4/7",
+   [
+    "1/7",
+    "3/7",
+    "2/7"
+   ],
+   "Toate au numitorul 7; câștigă numărătorul cel mai mare, 4.",
+   "🏆"
+  ],
+  [
+   "Mai mare: 4/9 sau 7/9?",
+   "7/9",
+   [
+    "4/9",
+    "sunt egale",
+    "nu se poate ști"
+   ],
+   "7 > 4.",
+   "⚖️"
+  ],
+  [
+   "Care fracție este cea mai mare?",
+   "8/9",
+   [
+    "3/9",
+    "7/9",
+    "4/9"
+   ],
+   "Toate au numitorul 9; câștigă numărătorul cel mai mare, 8.",
+   "🏆"
+  ],
+  [
+   "Care fracție este cea mai mare?",
+   "9/10",
+   [
+    "8/10",
+    "7/10",
+    "1/10"
+   ],
+   "Toate au numitorul 10; câștigă numărătorul cel mai mare, 9.",
+   "🏆"
+  ],
+  [
+   "🍕 Ioana a mâncat 5/9 din pizza, Mihai 6/9 din aceeași pizza. Cine a mâncat mai mult?",
+   "Mihai",
+   [
+    "Ioana",
+    "au mâncat la fel",
+    "nu se poate ști"
+   ],
+   "6/9 > 5/9.",
+   "🍕"
+  ],
+  [
+   "Care fracție este cea mai mică?",
+   "1/10",
+   [
+    "8/10",
+    "4/10",
+    "5/10"
+   ],
+   "Același numitor: cel mai mic numărător, 1.",
+   "🐜"
+  ],
+  [
+   "Care fracție este cea mai mică?",
+   "1/5",
+   [
+    "4/5",
+    "2/5",
+    "3/5"
+   ],
+   "Același numitor: cel mai mic numărător, 1.",
+   "🐜"
+  ],
+  [
+   "1/6 ___ 5/6. Ce semn punem?",
+   "<",
+   [
+    ">",
+    "=",
+    "nu se pot compara"
+   ],
+   "Același numitor: comparăm numărătorii, 1 < 5.",
+   "⚖️"
+  ],
+  [
+   "Adevărat sau fals? 6/10 > 2/10",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "6 > 2, același numitor.",
+   "⚖️"
+  ],
+  [
+   "Care fracție este cea mai mică?",
+   "3/8",
+   [
+    "6/8",
+    "5/8",
+    "7/8"
+   ],
+   "Același numitor: cel mai mic numărător, 3.",
+   "🐜"
+  ],
+  [
+   "6/6 înseamnă…",
+   "un întreg",
+   [
+    "o jumătate",
+    "o șesime",
+    "zero"
+   ],
+   "Toate cele 6 părți.",
+   "🟰"
+  ],
+  [
+   "🍕 Tudor a mâncat 2/3 din pizza, Bianca 1/3 din aceeași pizza. Cine a mâncat mai mult?",
+   "Tudor",
+   [
+    "Bianca",
+    "au mâncat la fel",
+    "nu se poate ști"
+   ],
+   "2/3 > 1/3.",
+   "🍕"
+  ],
+  [
+   "Care fracție este cea mai mare?",
+   "8/10",
+   [
+    "6/10",
+    "2/10",
+    "3/10"
+   ],
+   "Toate au numitorul 10; câștigă numărătorul cel mai mare, 8.",
+   "🏆"
+  ]
+ ],
+ "normal": [
+  [
+   "Care fracție este mai mică decât 6/10?",
+   "5/10",
+   [
+    "7/10",
+    "9/10",
+    "6/10"
+   ],
+   "5 < 6.",
+   "⚖️"
+  ],
+  [
+   "4/7 < ___/7. Ce număr poate fi în locul liber?",
+   "5",
+   [
+    "3",
+    "1",
+    "2"
+   ],
+   "Numărătorul trebuie să fie mai mare decât 4.",
+   "❓"
+  ],
+  [
+   "Ordonează crescător: 5/7, 4/7, 6/7, 1/7",
+   "1/7, 4/7, 5/7, 6/7",
+   [
+    "6/7, 5/7, 4/7, 1/7",
+    "4/7, 1/7, 5/7, 6/7",
+    "1/7, 5/7, 4/7, 6/7"
+   ],
+   "Crescător: de la cel mai mic numărător la cel mai mare.",
+   "📶"
+  ],
+  [
+   "Ordonează crescător: 4/8, 3/8, 1/8, 5/8",
+   "1/8, 3/8, 4/8, 5/8",
+   [
+    "5/8, 4/8, 3/8, 1/8",
+    "3/8, 1/8, 4/8, 5/8",
+    "1/8, 4/8, 3/8, 5/8"
+   ],
+   "Crescător: de la cel mai mic numărător la cel mai mare.",
+   "📶"
+  ],
+  [
+   "Ordonează crescător: 5/9, 8/9, 1/9, 7/9",
+   "1/9, 5/9, 7/9, 8/9",
+   [
+    "8/9, 7/9, 5/9, 1/9",
+    "5/9, 1/9, 7/9, 8/9",
+    "1/9, 7/9, 5/9, 8/9"
+   ],
+   "Crescător: de la cel mai mic numărător la cel mai mare.",
+   "📶"
+  ],
+  [
+   "4/6 < ___/6. Ce număr poate fi în locul liber?",
+   "5",
+   [
+    "4",
+    "2",
+    "3"
+   ],
+   "Numărătorul trebuie să fie mai mare decât 4.",
+   "❓"
+  ],
+  [
+   "1/4 ___ 4/4. Ce semn punem?",
+   "<",
+   [
+    ">",
+    "=",
+    "nu se pot compara"
+   ],
+   "Comparăm numărătorii: 1 < 4.",
+   "⚖️"
+  ],
+  [
+   "Adevărat sau fals? 7/7 este mai mare decât 6/7.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "7/7 este un întreg, 6/7 e mai puțin.",
+   "⚖️"
+  ],
+  [
+   "___/8 < 5/8. Ce număr poate fi în locul liber?",
+   "1",
+   [
+    "6",
+    "7",
+    "5"
+   ],
+   "Numărătorul trebuie să fie mai mic decât 5.",
+   "❓"
+  ],
+  [
+   "4/6 ___ 1/6. Ce semn punem?",
+   ">",
+   [
+    "<",
+    "=",
+    "nu se pot compara"
+   ],
+   "Comparăm numărătorii: 4 > 1.",
+   "⚖️"
+  ],
+  [
+   "Câte pătrimi îi lipsesc lui 3/4 până la un întreg?",
+   "1",
+   [
+    "3",
+    "4",
+    "7"
+   ],
+   "Un întreg are 4/4; 4 − 3 = 1.",
+   "🧩"
+  ],
+  [
+   "Câte șeptimi îi lipsesc lui 1/7 până la un întreg?",
+   "6",
+   [
+    "1",
+    "7",
+    "8"
+   ],
+   "Un întreg are 7/7; 7 − 1 = 6.",
+   "🧩"
+  ],
+  [
+   "Câte optimi îi lipsesc lui 3/8 până la un întreg?",
+   "5",
+   [
+    "3",
+    "8",
+    "11"
+   ],
+   "Un întreg are 8/8; 8 − 3 = 5.",
+   "🧩"
+  ],
+  [
+   "1/5 ___ 2/5. Ce semn punem?",
+   "<",
+   [
+    ">",
+    "=",
+    "nu se pot compara"
+   ],
+   "Comparăm numărătorii: 1 < 2.",
+   "⚖️"
+  ],
+  [
+   "___/6 < 3/6. Ce număr poate fi în locul liber?",
+   "2",
+   [
+    "5",
+    "4",
+    "3"
+   ],
+   "Numărătorul trebuie să fie mai mic decât 3.",
+   "❓"
+  ],
+  [
+   "5/5 ___ 5/5. Ce semn punem?",
+   "=",
+   [
+    ">",
+    "<",
+    "nu se pot compara"
+   ],
+   "Comparăm numărătorii: 5 = 5.",
+   "⚖️"
+  ],
+  [
+   "Ordonează crescător: 6/9, 7/9, 5/9, 2/9",
+   "2/9, 5/9, 6/9, 7/9",
+   [
+    "7/9, 6/9, 5/9, 2/9",
+    "5/9, 2/9, 6/9, 7/9",
+    "2/9, 6/9, 5/9, 7/9"
+   ],
+   "Crescător: de la cel mai mic numărător la cel mai mare.",
+   "📶"
+  ],
+  [
+   "Câte zecimi îi lipsesc lui 5/10 până la un întreg?",
+   "5",
+   [
+    "10",
+    "15",
+    "6"
+   ],
+   "Un întreg are 10/10; 10 − 5 = 5.",
+   "🧩"
+  ],
+  [
+   "5/5 ___ 3/5. Ce semn punem?",
+   ">",
+   [
+    "<",
+    "=",
+    "nu se pot compara"
+   ],
+   "Comparăm numărătorii: 5 > 3.",
+   "⚖️"
+  ],
+  [
+   "Ordonează crescător: 5/6, 1/6, 4/6, 2/6",
+   "1/6, 2/6, 4/6, 5/6",
+   [
+    "5/6, 4/6, 2/6, 1/6",
+    "1/6, 4/6, 2/6, 5/6",
+    "2/6, 1/6, 4/6, 5/6"
+   ],
+   "Numărătorii în ordine: 1, 2, 4, 5.",
+   "📶"
+  ],
+  [
+   "___/8 < 6/8. Ce număr poate fi în locul liber?",
+   "1",
+   [
+    "6",
+    "7",
+    "8"
+   ],
+   "Numărătorul trebuie să fie mai mic decât 6.",
+   "❓"
+  ],
+  [
+   "1/9 ___ 5/9. Ce semn punem?",
+   "<",
+   [
+    ">",
+    "=",
+    "nu se pot compara"
+   ],
+   "Comparăm numărătorii: 1 < 5.",
+   "⚖️"
+  ],
+  [
+   "3/8 < ___/8. Ce număr poate fi în locul liber?",
+   "7",
+   [
+    "3",
+    "1",
+    "2"
+   ],
+   "Numărătorul trebuie să fie mai mare decât 3.",
+   "❓"
+  ],
+  [
+   "2/7 ___ 3/7. Ce semn punem?",
+   "<",
+   [
+    ">",
+    "=",
+    "nu se pot compara"
+   ],
+   "Comparăm numărătorii: 2 < 3.",
+   "⚖️"
+  ],
+  [
+   "Ordonează crescător: 5/7, 3/7, 4/7, 2/7",
+   "2/7, 3/7, 4/7, 5/7",
+   [
+    "5/7, 4/7, 3/7, 2/7",
+    "3/7, 2/7, 4/7, 5/7",
+    "2/7, 4/7, 3/7, 5/7"
+   ],
+   "Crescător: de la cel mai mic numărător la cel mai mare.",
+   "📶"
+  ],
+  [
+   "8/8 ___ 6/8. Ce semn punem?",
+   ">",
+   [
+    "<",
+    "=",
+    "nu se pot compara"
+   ],
+   "Comparăm numărătorii: 8 > 6.",
+   "⚖️"
+  ],
+  [
+   "Câte zecimi îi lipsesc lui 9/10 până la un întreg?",
+   "1",
+   [
+    "9",
+    "10",
+    "19"
+   ],
+   "Un întreg are 10/10; 10 − 9 = 1.",
+   "🧩"
+  ],
+  [
+   "Câte optimi îi lipsesc lui 6/8 până la un întreg?",
+   "2",
+   [
+    "6",
+    "8",
+    "14"
+   ],
+   "Un întreg are 8/8; 8 − 6 = 2.",
+   "🧩"
+  ],
+  [
+   "Ordonează crescător: 3/9, 2/9, 5/9, 6/9",
+   "2/9, 3/9, 5/9, 6/9",
+   [
+    "6/9, 5/9, 3/9, 2/9",
+    "3/9, 2/9, 5/9, 6/9",
+    "2/9, 5/9, 3/9, 6/9"
+   ],
+   "Crescător: de la cel mai mic numărător la cel mai mare.",
+   "📶"
+  ],
+  [
+   "3/6 ___ 6/6. Ce semn punem?",
+   "<",
+   [
+    ">",
+    "=",
+    "nu se pot compara"
+   ],
+   "Comparăm numărătorii: 3 < 6.",
+   "⚖️"
+  ],
+  [
+   "Care fracție este mai mare decât 4/8?",
+   "7/8",
+   [
+    "3/8",
+    "1/8",
+    "4/8"
+   ],
+   "7 > 4.",
+   "⚖️"
+  ],
+  [
+   "Ordonează crescător: 2/9, 4/9, 5/9, 3/9",
+   "2/9, 3/9, 4/9, 5/9",
+   [
+    "5/9, 4/9, 3/9, 2/9",
+    "3/9, 2/9, 4/9, 5/9",
+    "2/9, 4/9, 3/9, 5/9"
+   ],
+   "Crescător: de la cel mai mic numărător la cel mai mare.",
+   "📶"
+  ],
+  [
+   "Care e cea mai mică: 3/7, 6/7, 1/7 sau 5/7?",
+   "1/7",
+   [
+    "3/7",
+    "5/7",
+    "6/7"
+   ],
+   "Cel mai mic numărător: 1.",
+   "🐜"
+  ],
+  [
+   "Câte șesimi îi lipsesc lui 5/6 până la un întreg?",
+   "1",
+   [
+    "5",
+    "6",
+    "11"
+   ],
+   "Un întreg are 6/6; 6 − 5 = 1.",
+   "🧩"
+  ],
+  [
+   "___/8 < 3/8. Ce număr poate fi în locul liber?",
+   "2",
+   [
+    "8",
+    "4",
+    "7"
+   ],
+   "Numărătorul trebuie să fie mai mic decât 3.",
+   "❓"
+  ],
+  [
+   "Ordonează crescător: 2/8, 5/8, 7/8, 3/8",
+   "2/8, 3/8, 5/8, 7/8",
+   [
+    "7/8, 5/8, 3/8, 2/8",
+    "3/8, 2/8, 5/8, 7/8",
+    "2/8, 5/8, 3/8, 7/8"
+   ],
+   "Crescător: de la cel mai mic numărător la cel mai mare.",
+   "📶"
+  ],
+  [
+   "___/6 < 4/6. Ce număr poate fi în locul liber?",
+   "3",
+   [
+    "4",
+    "6",
+    "5"
+   ],
+   "Numărătorul trebuie să fie mai mic decât 4.",
+   "❓"
+  ],
+  [
+   "Câte cincimi îi lipsesc lui 1/5 până la un întreg?",
+   "4",
+   [
+    "1",
+    "5",
+    "6"
+   ],
+   "Un întreg are 5/5; 5 − 1 = 4.",
+   "🧩"
+  ],
+  [
+   "Ordonează crescător: 4/5, 1/5, 2/5, 3/5",
+   "1/5, 2/5, 3/5, 4/5",
+   [
+    "4/5, 3/5, 2/5, 1/5",
+    "2/5, 1/5, 3/5, 4/5",
+    "1/5, 3/5, 2/5, 4/5"
+   ],
+   "Crescător: de la cel mai mic numărător la cel mai mare.",
+   "📶"
+  ],
+  [
+   "Cea mai mare: 2/9, 8/9, 5/9 sau 4/9?",
+   "8/9",
+   [
+    "2/9",
+    "5/9",
+    "4/9"
+   ],
+   "Cel mai mare numărător: 8.",
+   "🏆"
+  ],
+  [
+   "Ordonează crescător: 2/10, 7/10, 8/10, 3/10",
+   "2/10, 3/10, 7/10, 8/10",
+   [
+    "8/10, 7/10, 3/10, 2/10",
+    "3/10, 2/10, 7/10, 8/10",
+    "2/10, 7/10, 3/10, 8/10"
+   ],
+   "Crescător: de la cel mai mic numărător la cel mai mare.",
+   "📶"
+  ],
+  [
+   "Câte șesimi îi lipsesc lui 4/6 până la un întreg?",
+   "2",
+   [
+    "4",
+    "6",
+    "10"
+   ],
+   "Un întreg are 6/6; 6 − 4 = 2.",
+   "🧩"
+  ],
+  [
+   "3/8 < ___/8. Ce număr poate fi în locul liber?",
+   "4",
+   [
+    "2",
+    "3",
+    "1"
+   ],
+   "Numărătorul trebuie să fie mai mare decât 3.",
+   "❓"
+  ],
+  [
+   "Câte cincimi îi lipsesc lui 4/5 până la un întreg?",
+   "1",
+   [
+    "4",
+    "5",
+    "9"
+   ],
+   "Un întreg are 5/5; 5 − 4 = 1.",
+   "🧩"
+  ],
+  [
+   "5/5 ___ 2/5. Ce semn punem?",
+   ">",
+   [
+    "<",
+    "=",
+    "nu se pot compara"
+   ],
+   "Comparăm numărătorii: 5 > 2.",
+   "⚖️"
+  ],
+  [
+   "Câte pătrimi îi lipsesc lui 1/4 până la un întreg?",
+   "3",
+   [
+    "1",
+    "4",
+    "5"
+   ],
+   "Un întreg are 4/4; 4 − 1 = 3.",
+   "🧩"
+  ],
+  [
+   "___/8 < 4/8. Ce număr poate fi în locul liber?",
+   "2",
+   [
+    "5",
+    "7",
+    "4"
+   ],
+   "Numărătorul trebuie să fie mai mic decât 4.",
+   "❓"
+  ],
+  [
+   "7/10 ___ 1/10. Ce semn punem?",
+   ">",
+   [
+    "<",
+    "=",
+    "nu se pot compara"
+   ],
+   "Comparăm numărătorii: 7 > 1.",
+   "⚖️"
+  ],
+  [
+   "Ordonează crescător: 1/8, 7/8, 3/8, 5/8",
+   "1/8, 3/8, 5/8, 7/8",
+   [
+    "7/8, 5/8, 3/8, 1/8",
+    "3/8, 1/8, 5/8, 7/8",
+    "1/8, 5/8, 3/8, 7/8"
+   ],
+   "Crescător: de la cel mai mic numărător la cel mai mare.",
+   "📶"
+  ],
+  [
+   "8/10 < ___/10. Ce număr poate fi în locul liber?",
+   "9",
+   [
+    "7",
+    "5",
+    "4"
+   ],
+   "Numărătorul trebuie să fie mai mare decât 8.",
+   "❓"
+  ],
+  [
+   "Mihai a mâncat 2/6 din pizza, Ioana 3/6. Cine a mâncat mai mult?",
+   "Ioana",
+   [
+    "Mihai",
+    "au mâncat la fel",
+    "nu se poate ști"
+   ],
+   "3/6 > 2/6.",
+   "🍕"
+  ],
+  [
+   "Ordonează descrescător: 3/5, 1/5, 4/5",
+   "4/5, 3/5, 1/5",
+   [
+    "1/5, 3/5, 4/5",
+    "3/5, 4/5, 1/5",
+    "4/5, 1/5, 3/5"
+   ],
+   "Descrescător: de la mare la mic.",
+   "📉"
+  ],
+  [
+   "4/6 ___ 2/6. Ce semn punem?",
+   ">",
+   [
+    "<",
+    "=",
+    "nu se pot compara"
+   ],
+   "Comparăm numărătorii: 4 > 2.",
+   "⚖️"
+  ],
+  [
+   "___/5 < 3/5. Ce număr poate fi în locul liber?",
+   "1",
+   [
+    "5",
+    "3",
+    "4"
+   ],
+   "Numărătorul trebuie să fie mai mic decât 3.",
+   "❓"
+  ],
+  [
+   "Ordonează crescător: 8/9, 3/9, 7/9, 1/9",
+   "1/9, 3/9, 7/9, 8/9",
+   [
+    "8/9, 7/9, 3/9, 1/9",
+    "3/9, 1/9, 7/9, 8/9",
+    "1/9, 7/9, 3/9, 8/9"
+   ],
+   "Crescător: de la cel mai mic numărător la cel mai mare.",
+   "📶"
+  ],
+  [
+   "Ordonează crescător: 3/10, 2/10, 1/10, 4/10",
+   "1/10, 2/10, 3/10, 4/10",
+   [
+    "4/10, 3/10, 2/10, 1/10",
+    "2/10, 1/10, 3/10, 4/10",
+    "1/10, 3/10, 2/10, 4/10"
+   ],
+   "Crescător: de la cel mai mic numărător la cel mai mare.",
+   "📶"
+  ]
+ ],
+ "greu": [
+  [
+   "Maria a citit 2/8 dintr-o carte, Ana 4/8 din aceeași carte. Cu câte optimi a citit Ana mai mult?",
+   "2",
+   [
+    "6",
+    "4",
+    "3"
+   ],
+   "4 − 2 = 2 optimi.",
+   "📖"
+  ],
+  [
+   "Patru copii au vopsit părți din garduri la fel de mari: 3/8, 4/8, 5/8, 2/8. Care parte e cea mai mare?",
+   "5/8",
+   [
+    "3/8",
+    "4/8",
+    "2/8"
+   ],
+   "Același numitor: numărătorul cel mai mare, 5.",
+   "🎨"
+  ],
+  [
+   "3/6 ≤ ___/6 și fracția este subunitară. Care este cel mai mare număr posibil?",
+   "5",
+   [
+    "6",
+    "3",
+    "7"
+   ],
+   "Subunitară: numărătorul mai mic decât 6; cel mai mare: 5.",
+   "🧩"
+  ],
+  [
+   "1/8 ≤ ___/8 și fracția este subunitară. Care este cel mai mare număr posibil?",
+   "7",
+   [
+    "8",
+    "1",
+    "9"
+   ],
+   "Subunitară: numărătorul mai mic decât 8; cel mai mare: 7.",
+   "🧩"
+  ],
+  [
+   "Patru copii au vopsit părți din garduri la fel de mari: 3/10, 9/10, 4/10, 7/10. Care parte e cea mai mare?",
+   "9/10",
+   [
+    "3/10",
+    "4/10",
+    "7/10"
+   ],
+   "Același numitor: numărătorul cel mai mare, 9.",
+   "🎨"
+  ],
+  [
+   "Câte numere pot fi în locul liber? 1/8 < ___/8 < 7/8",
+   "5",
+   [
+    "6",
+    "7",
+    "4"
+   ],
+   "Numărătorul e între 1 și 7: 5 numere.",
+   "🧩"
+  ],
+  [
+   "7/9 ≤ ___/9 și fracția este subunitară. Care este cel mai mare număr posibil?",
+   "8",
+   [
+    "9",
+    "7",
+    "10"
+   ],
+   "Subunitară: numărătorul mai mic decât 9; cel mai mare: 8.",
+   "🧩"
+  ],
+  [
+   "Ana a citit 8/10 dintr-o carte, Vlad 4/10 din aceeași carte. Cu câte zecimi a citit Ana mai mult?",
+   "4",
+   [
+    "12",
+    "8",
+    "5"
+   ],
+   "8 − 4 = 4 zecimi.",
+   "📖"
+  ],
+  [
+   "Adevărat sau fals? Orice fracție subunitară este mai mică decât un întreg.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Numărătorul ei e mai mic decât numitorul.",
+   "📉"
+  ],
+  [
+   "Adevărat sau fals? Dintre 2/8, 5/8, 7/8, cea mai mică este 7/8.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Cea mai mică este 2/8.",
+   "⚖️"
+  ],
+  [
+   "Andrei a citit 3/10 dintr-o carte, Tudor 9/10 din aceeași carte. Cu câte zecimi a citit Tudor mai mult?",
+   "6",
+   [
+    "12",
+    "9",
+    "7"
+   ],
+   "9 − 3 = 6 zecimi.",
+   "📖"
+  ],
+  [
+   "Care fracție este între 2/6 și 4/6?",
+   "3/6",
+   [
+    "1/6",
+    "4/6",
+    "5/6"
+   ],
+   "Numărătorul 3 e între 2 și 4.",
+   "🎯"
+  ],
+  [
+   "Elena a citit 4/10 dintr-o carte, Maria 5/10 din aceeași carte. Cu câte zecimi a citit Maria mai mult?",
+   "1",
+   [
+    "9",
+    "5",
+    "2"
+   ],
+   "5 − 4 = 1: o zecime.",
+   "📖"
+  ],
+  [
+   "Câte numere pot fi în locul liber? 5/10 < ___/10 < 8/10",
+   "2",
+   [
+    "3",
+    "4",
+    "1"
+   ],
+   "Numărătorul e între 5 și 8: 2 numere.",
+   "🧩"
+  ],
+  [
+   "Ioana a citit 1/5 dintr-o carte, Vlad 4/5 din aceeași carte. Cu câte cincimi a citit Vlad mai mult?",
+   "3",
+   [
+    "5",
+    "4",
+    "2"
+   ],
+   "4 − 1 = 3 cincimi.",
+   "📖"
+  ],
+  [
+   "Care fracție este între 1/5 și 3/5?",
+   "2/5",
+   [
+    "4/5",
+    "1/5",
+    "3/5"
+   ],
+   "Numărătorul 2 e între 1 și 3.",
+   "🎯"
+  ],
+  [
+   "3/5 ≤ ___/5 și fracția este subunitară. Care este cel mai mare număr posibil?",
+   "4",
+   [
+    "5",
+    "3",
+    "6"
+   ],
+   "Subunitară: numărătorul mai mic decât 5; cel mai mare: 4.",
+   "🧩"
+  ],
+  [
+   "Patru copii au vopsit părți din garduri la fel de mari: 1/6, 6/6, 5/6, 4/6. Care parte e cea mai mare?",
+   "6/6",
+   [
+    "1/6",
+    "5/6",
+    "4/6"
+   ],
+   "Același numitor: numărătorul cel mai mare, 6.",
+   "🎨"
+  ],
+  [
+   "Patru copii au vopsit părți din garduri la fel de mari: 6/9, 3/9, 8/9, 5/9. Care parte e cea mai mare?",
+   "8/9",
+   [
+    "6/9",
+    "3/9",
+    "5/9"
+   ],
+   "Același numitor: numărătorul cel mai mare, 8.",
+   "🎨"
+  ],
+  [
+   "Patru copii au vopsit părți din garduri la fel de mari: 2/6, 6/6, 4/6, 1/6. Care parte e cea mai mare?",
+   "6/6",
+   [
+    "2/6",
+    "4/6",
+    "1/6"
+   ],
+   "Același numitor: numărătorul cel mai mare, 6.",
+   "🎨"
+  ],
+  [
+   "Care fracție este între 4/7 și 6/7?",
+   "5/7",
+   [
+    "6/7",
+    "7/7",
+    "3/7"
+   ],
+   "Numărătorul 5 e între 4 și 6.",
+   "🎯"
+  ],
+  [
+   "Patru copii au vopsit părți din garduri la fel de mari: 5/10, 4/10, 3/10, 1/10. Care parte e cea mai mare?",
+   "5/10",
+   [
+    "4/10",
+    "3/10",
+    "1/10"
+   ],
+   "Același numitor: numărătorul cel mai mare, 5.",
+   "🎨"
+  ],
+  [
+   "Care fracție este între 2/7 și 5/7?",
+   "3/7",
+   [
+    "5/7",
+    "1/7",
+    "2/7"
+   ],
+   "Numărătorul 3 e între 2 și 5.",
+   "🎯"
+  ],
+  [
+   "Mihai a citit 3/9 dintr-o carte, Ioana 4/9 din aceeași carte. Cu câte noimi a citit Ioana mai mult?",
+   "1",
+   [
+    "7",
+    "4",
+    "2"
+   ],
+   "4 − 3 = 1: o noime.",
+   "📖"
+  ],
+  [
+   "Bianca a citit 5/7 dintr-o carte, Elena 4/7 din aceeași carte. Cu câte șeptimi a citit Bianca mai mult?",
+   "1",
+   [
+    "9",
+    "5",
+    "2"
+   ],
+   "5 − 4 = 1: o șeptime.",
+   "📖"
+  ],
+  [
+   "Care fracție este între 1/5 și 4/5?",
+   "3/5",
+   [
+    "5/5",
+    "4/5",
+    "1/5"
+   ],
+   "Numărătorul 3 e între 1 și 4.",
+   "🎯"
+  ],
+  [
+   "Andrei a citit 2/9 dintr-o carte, Luca 5/9 din aceeași carte. Cu câte noimi a citit Luca mai mult?",
+   "3",
+   [
+    "7",
+    "5",
+    "4"
+   ],
+   "5 − 2 = 3 noimi.",
+   "📖"
+  ],
+  [
+   "Patru copii au vopsit părți din garduri la fel de mari: 1/6, 2/6, 4/6, 6/6. Care parte e cea mai mare?",
+   "6/6",
+   [
+    "1/6",
+    "2/6",
+    "4/6"
+   ],
+   "Același numitor: numărătorul cel mai mare, 6.",
+   "🎨"
+  ],
+  [
+   "Câte numere pot fi în locul liber? 2/8 < ___/8 < 5/8",
+   "2",
+   [
+    "3",
+    "4",
+    "1"
+   ],
+   "Numărătorul e între 2 și 5: 2 numere.",
+   "🧩"
+  ],
+  [
+   "Câte numere pot fi în locul liber? 3/7 < ___/7 < 5/7",
+   "1",
+   [
+    "2",
+    "3",
+    "0"
+   ],
+   "Numărătorul e între 3 și 5: doar 4.",
+   "🧩"
+  ],
+  [
+   "Câte numere pot fi în locul liber? 3/10 < ___/10 < 8/10",
+   "4",
+   [
+    "5",
+    "6",
+    "3"
+   ],
+   "Numărătorul e între 3 și 8: 4 numere.",
+   "🧩"
+  ],
+  [
+   "Patru copii au vopsit părți din garduri la fel de mari: 4/8, 8/8, 2/8, 5/8. Care parte e cea mai mare?",
+   "8/8",
+   [
+    "4/8",
+    "2/8",
+    "5/8"
+   ],
+   "Același numitor: numărătorul cel mai mare, 8.",
+   "🎨"
+  ],
+  [
+   "Patru copii au vopsit părți din garduri la fel de mari: 5/9, 8/9, 7/9, 2/9. Care parte e cea mai mare?",
+   "8/9",
+   [
+    "5/9",
+    "7/9",
+    "2/9"
+   ],
+   "Același numitor: numărătorul cel mai mare, 8.",
+   "🎨"
+  ],
+  [
+   "Câte zecimi îi lipsesc lui 7/10 până la un întreg?",
+   "3",
+   [
+    "7",
+    "10",
+    "17"
+   ],
+   "10/10 − 7/10 = 3/10.",
+   "🔟"
+  ],
+  [
+   "Daria a citit 4/5 dintr-o carte, Irina 2/5 din aceeași carte. Cu câte cincimi a citit Daria mai mult?",
+   "2",
+   [
+    "6",
+    "4",
+    "3"
+   ],
+   "4 − 2 = 2 cincimi.",
+   "📖"
+  ],
+  [
+   "Patru copii au vopsit părți din garduri la fel de mari: 9/9, 8/9, 7/9, 3/9. Care parte e cea mai mare?",
+   "9/9",
+   [
+    "8/9",
+    "7/9",
+    "3/9"
+   ],
+   "Același numitor: numărătorul cel mai mare, 9.",
+   "🎨"
+  ],
+  [
+   "Care fracție este între 3/7 și 5/7?",
+   "4/7",
+   [
+    "5/7",
+    "2/7",
+    "3/7"
+   ],
+   "Numărătorul 4 e între 3 și 5.",
+   "🎯"
+  ],
+  [
+   "Câte fracții subunitare cu numitorul 6 sunt mai mari decât 2/6?",
+   "3",
+   [
+    "4",
+    "2",
+    "6"
+   ],
+   "3/6, 4/6, 5/6.",
+   "🧩"
+  ],
+  [
+   "Care fracție este între 2/6 și 5/6?",
+   "3/6",
+   [
+    "1/6",
+    "5/6",
+    "2/6"
+   ],
+   "Numărătorul 3 e între 2 și 5.",
+   "🎯"
+  ],
+  [
+   "2/5 ≤ ___/5 și fracția este subunitară. Care este cel mai mare număr posibil?",
+   "4",
+   [
+    "5",
+    "2",
+    "6"
+   ],
+   "Subunitară: numărătorul mai mic decât 5; cel mai mare: 4.",
+   "🧩"
+  ],
+  [
+   "Câte numere pot fi în locul liber? 1/6 < ___/6 < 3/6",
+   "1",
+   [
+    "2",
+    "3",
+    "0"
+   ],
+   "Numărătorul e între 1 și 3: doar 2.",
+   "🧩"
+  ],
+  [
+   "Care fracție este cea mai apropiată de un întreg?",
+   "7/8",
+   [
+    "5/8",
+    "1/8",
+    "3/8"
+   ],
+   "Îi lipsește o singură optime.",
+   "🎯"
+  ],
+  [
+   "Care fracție este între 4/8 și 7/8?",
+   "6/8",
+   [
+    "3/8",
+    "8/8",
+    "7/8"
+   ],
+   "Numărătorul 6 e între 4 și 7.",
+   "🎯"
+  ],
+  [
+   "Câte numere pot fi în locul liber? 2/9 < ___/9 < 6/9",
+   "3",
+   [
+    "4",
+    "5",
+    "2"
+   ],
+   "Numărătorul e între 2 și 6: 3 numere.",
+   "🧩"
+  ],
+  [
+   "Daria a citit 3/5 dintr-o carte, Ana 1/5 din aceeași carte. Cu câte cincimi a citit Daria mai mult?",
+   "2",
+   [
+    "4",
+    "3",
+    "1"
+   ],
+   "3 − 1 = 2 cincimi.",
+   "📖"
+  ],
+  [
+   "2/4 ≤ ___/4 și fracția este subunitară. Care este cel mai mare număr posibil?",
+   "3",
+   [
+    "4",
+    "2",
+    "5"
+   ],
+   "Subunitară: numărătorul mai mic decât 4; cel mai mare: 3.",
+   "🧩"
+  ],
+  [
+   "Ana are 3/5 dintr-o bandă colorată, Ion 3/5 din aceeași bandă. Ce putem spune?",
+   "au colorat la fel",
+   [
+    "Ana are mai mult",
+    "Ion are mai mult",
+    "nu se poate ști"
+   ],
+   "3/5 = 3/5.",
+   "🎀"
+  ],
+  [
+   "Ce semn punem? 9/10 ___ 10/10",
+   "<",
+   [
+    ">",
+    "=",
+    "nu se pot compara"
+   ],
+   "9/10 e mai mic decât un întreg.",
+   "⚖️"
+  ],
+  [
+   "Câte numere pot fi în locul liber? 4/8 < ___/8 < 7/8",
+   "2",
+   [
+    "3",
+    "4",
+    "1"
+   ],
+   "Numărătorul e între 4 și 7: 2 numere.",
+   "🧩"
+  ],
+  [
+   "___/9 < 4/9. Câte numere diferite de 0 pot fi în locul liber?",
+   "3",
+   [
+    "4",
+    "5",
+    "9"
+   ],
+   "Pot fi 1, 2 sau 3.",
+   "🧩"
+  ],
+  [
+   "Care fracție este între 1/9 și 7/9?",
+   "3/9",
+   [
+    "1/9",
+    "7/9",
+    "8/9"
+   ],
+   "Numărătorul 3 e între 1 și 7.",
+   "🎯"
+  ],
+  [
+   "3/7 ≤ ___/7. Care număr NU poate fi în locul liber?",
+   "2",
+   [
+    "3",
+    "5",
+    "7"
+   ],
+   "2/7 este mai mic decât 3/7.",
+   "❓"
+  ],
+  [
+   "Ce semn punem? 4/4 ___ 6/6",
+   "=",
+   [
+    "<",
+    ">",
+    "nu se pot compara"
+   ],
+   "Ambele sunt un întreg.",
+   "⚖️"
+  ],
+  [
+   "Care fracție este între 1/5 și 4/5?",
+   "2/5",
+   [
+    "5/5",
+    "4/5",
+    "1/5"
+   ],
+   "Numărătorul 2 e între 1 și 4.",
+   "🎯"
+  ],
+  [
+   "Câte numere pot fi în locul liber? 1/6 < ___/6 < 4/6",
+   "2",
+   [
+    "3",
+    "4",
+    "1"
+   ],
+   "Numărătorul e între 1 și 4: 2 numere.",
+   "🧩"
+  ],
+  [
+   "3/7 ≤ ___/7 și fracția este subunitară. Care este cel mai mare număr posibil?",
+   "6",
+   [
+    "7",
+    "3",
+    "8"
+   ],
+   "Subunitară: numărătorul mai mic decât 7; cel mai mare: 6.",
+   "🧩"
+  ]
+ ]
+}

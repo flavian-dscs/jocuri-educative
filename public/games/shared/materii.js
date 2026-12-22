@@ -740,7 +740,13 @@
     const avans = c.nivel === 'avansat';
     const prof = lista.filter((g) => g.prof && subjects.includes(g.subject) && g.grades.includes(grade));
     // la avansat intră și întrebările clasei următoare (pentru clasa a IV-a rămân cele de a IV-a, generate mai greu)
-    const proprii = lista.filter((g) => !g.prof && subjects.includes(g.subject) && (g.grades.includes(grade) || (recap && g.grades.includes(grade - 1)) || (avans && g.grades.includes(grade + 1))));
+    window.JOCURI_BANCA_LECTII?.pregatesteClasa(grade);
+    const proprii = lista.filter((g) => !g.prof && subjects.includes(g.subject) && (g.banca ? g.grades.includes(grade) : g.grades.includes(grade) || (recap && g.grades.includes(grade - 1)) || (avans && g.grades.includes(grade + 1))));
+    // banca mare a lecțiilor (când are lecții aduse pentru clasa asta): cam o treime din întrebările materiei
+    for (const b of proprii.filter((g) => g.banca)) {
+      const k = Math.round(proprii.filter((g) => g.subject === b.subject && !g.banca).length / 2);
+      for (let i = 1; i < k; i++) proprii.push(b);
+    }
     if (c.profesor === 'doar' && prof.length) return prof;
     if (c.profesor === 'fara') return proprii;
     // amestecate: întrebările profesorului apar cam la fel de des ca toate celelalte din materia lor
@@ -754,7 +760,7 @@
   /** Ușor: exercițiile se generează ca pentru clasa anterioară; avansat: ca pentru clasa următoare (unde există). */
   function clasaPentru(gen, grade) {
     const nivel = config().nivel;
-    if (gen.prof || gen.lectie || nivel === 'normal') return grade;
+    if (gen.prof || gen.lectie || gen.banca || nivel === 'normal') return grade;
     const alta = nivel === 'recapitulare' ? grade - 1 : grade + 1;
     return gen.grades.includes(alta) ? alta : grade;
   }

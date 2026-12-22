@@ -1,0 +1,1637 @@
+{
+ "id": "4-stiinte-sistemul-solar",
+ "titlu": "Planetele Sistemului Solar",
+ "clasa": 4,
+ "materie": "stiinte",
+ "usor": [
+  [
+   "Ce formă are Pământul?",
+   "de sferă",
+   [
+    "de cub",
+    "de farfurie plată",
+    "de con"
+   ],
+   "Ca globul din clasă.",
+   "🌍"
+  ],
+  [
+   "Ce ne dă Soarele?",
+   "lumină și căldură",
+   [
+    "ploaie și zăpadă",
+    "vânt și nori negri de furtună",
+    "apă și aer"
+   ],
+   "Soarele e steaua noastră.",
+   "☀️"
+  ],
+  [
+   "Ce corp ceresc are lumina lui?",
+   "steaua",
+   [
+    "planeta",
+    "satelitul",
+    "asteroidul"
+   ],
+   "Soarele e o stea.",
+   "⭐"
+  ],
+  [
+   "Ce corp ceresc se învârte în jurul unei stele?",
+   "planeta",
+   [
+    "satelitul",
+    "cometa de gheață",
+    "steaua"
+   ],
+   "Pământul e o planetă."
+  ],
+  [
+   "Ce corp ceresc se învârte în jurul unei planete?",
+   "satelitul",
+   [
+    "steaua",
+    "Soarele",
+    "cometa de gheață"
+   ],
+   "Luna e satelitul Pământului.",
+   "🌙"
+  ],
+  [
+   "Cum se numesc corpurile care produc lumină?",
+   "corpuri luminoase",
+   [
+    "corpuri luminate",
+    "corpuri întunecate",
+    "corpuri reci"
+   ],
+   "Soarele și stelele."
+  ],
+  [
+   "Luna este un corp luminos sau luminat?",
+   "luminat",
+   [
+    "luminos",
+    "fără lumină deloc",
+    "o stea"
+   ],
+   "O luminează Soarele."
+  ],
+  [
+   "Ce este Soarele?",
+   "o stea",
+   [
+    "o planetă",
+    "un satelit",
+    "o cometă"
+   ],
+   "Cea mai apropiată stea de noi.",
+   "☀️"
+  ],
+  [
+   "Din ce e făcut Soarele?",
+   "din gaze foarte fierbinți",
+   [
+    "din roci și pietre tari, ca Pământul",
+    "din gheață",
+    "din apă"
+   ],
+   "O sferă uriașă de gaze."
+  ],
+  [
+   "Câte grade are Soarele la suprafață, cam?",
+   "cinci mii cinci sute",
+   [
+    "o sută",
+    "cinci sute",
+    "cinci sute cincizeci de mii"
+   ],
+   "E foarte fierbinte."
+  ],
+  [
+   "Câte Pământuri ar acoperi Soarele de la o margine la alta, cam?",
+   "o sută",
+   [
+    "două",
+    "zece",
+    "un milion"
+   ],
+   "Soarele e uriaș."
+  ],
+  [
+   "Câte planete are Sistemul Solar?",
+   "opt",
+   [
+    "nouă",
+    "șapte",
+    "douăsprezece"
+   ],
+   "De la Mercur la Neptun.",
+   "🪐"
+  ],
+  [
+   "Cum se numește drumul unei planete în jurul Soarelui?",
+   "orbită",
+   [
+    "axă",
+    "centură",
+    "fază"
+   ],
+   "Fiecare are orbita ei."
+  ],
+  [
+   "Ce sunt asteroizii?",
+   "stânci din spațiu",
+   [
+    "stele mici care cad",
+    "planete mari de gaze",
+    "nori de pe Pământ"
+   ],
+   "Și ei se învârt în jurul Soarelui."
+  ],
+  [
+   "Ce sunt cometele?",
+   "bulgări de gheață și praf",
+   [
+    "stele foarte fierbinți",
+    "planete cu inele",
+    "sateliți artificiali"
+   ],
+   "Când se apropie de Soare le crește o coadă.",
+   "☄️"
+  ],
+  [
+   "Ce sunt „stelele căzătoare”?",
+   "pietricele care se aprind în aerul Pământului",
+   [
+    "stele adevărate care cad pe Pământ",
+    "planete mici",
+    "comete mari"
+   ],
+   "Nu sunt stele.",
+   "🌠"
+  ],
+  [
+   "Care e prima planetă de la Soare?",
+   "Mercur",
+   [
+    "Venus",
+    "Pământul",
+    "Neptun"
+   ],
+   "Mercur e cea mai apropiată."
+  ],
+  [
+   "Care e a treia planetă de la Soare?",
+   "Pământul",
+   [
+    "Marte",
+    "Venus",
+    "Jupiter"
+   ],
+   "Mercur, Venus, Pământ.",
+   "🌍"
+  ],
+  [
+   "Care e ultima planetă de la Soare?",
+   "Neptun",
+   [
+    "Uranus",
+    "Saturn",
+    "Pluto"
+   ],
+   "Neptun e cea mai îndepărtată."
+  ],
+  [
+   "Care e cea mai mică planetă?",
+   "Mercur",
+   [
+    "Jupiter",
+    "Saturn",
+    "Neptun"
+   ],
+   "Mercur nu are aer."
+  ],
+  [
+   "Care e cea mai mare planetă?",
+   "Jupiter",
+   [
+    "Mercur",
+    "Marte",
+    "Pământul"
+   ],
+   "Jupiter are o pată roșie.",
+   "🪐"
+  ],
+  [
+   "Care planetă e numită Luceafărul?",
+   "Venus",
+   [
+    "Marte",
+    "Jupiter",
+    "Saturn"
+   ],
+   "Strălucește seara sau dimineața."
+  ],
+  [
+   "Care planetă e numită planeta roșie?",
+   "Marte",
+   [
+    "Venus",
+    "Neptun",
+    "Uranus"
+   ],
+   "Solul ei are praf ruginiu.",
+   "🔴"
+  ],
+  [
+   "Care planetă e numită planeta albastră?",
+   "Pământul",
+   [
+    "Marte",
+    "Mercur",
+    "Jupiter"
+   ],
+   "E acoperită mai ales de apă.",
+   "🌊"
+  ],
+  [
+   "Care planetă are cele mai mari inele?",
+   "Saturn",
+   [
+    "Mercur",
+    "Marte",
+    "Venus"
+   ],
+   "Inele de gheață și rocă.",
+   "🪐"
+  ],
+  [
+   "Care planetă se rotește culcată pe o parte?",
+   "Uranus",
+   [
+    "Pământul",
+    "Marte",
+    "Mercur"
+   ],
+   "Ca o minge care se rostogolește."
+  ],
+  [
+   "Pe ce planetă știm că există viață?",
+   "pe Pământ",
+   [
+    "pe Marte",
+    "pe Venus",
+    "pe Jupiter"
+   ],
+   "Are apă, aer și temperatură potrivită."
+  ],
+  [
+   "Ce este Luna?",
+   "satelitul natural al Pământului",
+   [
+    "o stea mică, cea mai apropiată de noi",
+    "o planetă pitică",
+    "o cometă"
+   ],
+   "Luna se învârte în jurul Pământului.",
+   "🌕"
+  ],
+  [
+   "Luna are aer?",
+   "nu",
+   [
+    "da"
+   ],
+   "Nu are aer și nici viață."
+  ],
+  [
+   "Ce are Luna pe suprafață?",
+   "cratere",
+   [
+    "oceane albastre",
+    "păduri",
+    "orașe"
+   ],
+   "E plină de cratere."
+  ],
+  [
+   "Cât durează un ocol al Lunii în jurul Pământului?",
+   "cam patru săptămâni",
+   [
+    "o zi",
+    "un an",
+    "o oră"
+   ],
+   "Ne arată mereu aceeași față."
+  ],
+  [
+   "Cum se numește Luna rotundă, toată luminată?",
+   "luna plină",
+   [
+    "luna nouă",
+    "primul pătrar",
+    "ultimul pătrar"
+   ],
+   "O fază a Lunii.",
+   "🌕"
+  ],
+  [
+   "Cum se numește mișcarea Pământului în jurul axei sale?",
+   "rotație",
+   [
+    "revoluție",
+    "orbită",
+    "fază"
+   ],
+   "Rotația ne dă ziua și noaptea."
+  ],
+  [
+   "Cât durează o rotație a Pământului?",
+   "cam 24 de ore",
+   [
+    "o săptămână",
+    "un an",
+    "o oră"
+   ],
+   "O zi și o noapte."
+  ],
+  [
+   "Ce ne dă rotația Pământului?",
+   "ziua și noaptea",
+   [
+    "anotimpurile anului",
+    "fazele Lunii",
+    "cometele"
+   ],
+   "Pământul se învârte ca un titirez."
+  ],
+  [
+   "Cum se numește mișcarea Pământului în jurul Soarelui?",
+   "revoluție",
+   [
+    "rotație",
+    "axă",
+    "fază"
+   ],
+   "Un ocol durează un an."
+  ],
+  [
+   "Cât durează o revoluție a Pământului?",
+   "un an",
+   [
+    "o zi",
+    "o lună",
+    "o oră"
+   ],
+   "365 de zile și un sfert."
+  ],
+  [
+   "Soarele e o planetă?",
+   "nu",
+   [
+    "da"
+   ],
+   "E o stea."
+  ],
+  [
+   "Pluto e numit astăzi planetă?",
+   "nu",
+   [
+    "da"
+   ],
+   "Este planetă pitică."
+  ],
+  [
+   "Câte planete vedem cu ochiul liber?",
+   "cinci",
+   [
+    "opt",
+    "două",
+    "niciuna"
+   ],
+   "Mercur, Venus, Marte, Jupiter, Saturn."
+  ],
+  [
+   "Cu ce vedem Uranus și Neptun?",
+   "cu telescopul",
+   [
+    "cu ochiul liber",
+    "cu ochelarii",
+    "cu lupa"
+   ],
+   "Sunt prea departe.",
+   "🔭"
+  ],
+  [
+   "În ce an au pășit primii oameni pe Lună?",
+   "1969",
+   [
+    "1869",
+    "2006",
+    "2020"
+   ],
+   "Primii astronauți.",
+   "👨‍🚀"
+  ],
+  [
+   "Ce lucrează pe Marte?",
+   "roboți trimiși de pe Pământ",
+   [
+    "oameni care locuiesc acolo",
+    "animale",
+    "plante"
+   ],
+   "Niciun om nu a ajuns pe Marte.",
+   "🤖"
+  ],
+  [
+   "Ce sateliți au trimis oamenii în jurul Pământului?",
+   "sateliți artificiali",
+   [
+    "sateliți naturali, ca Luna",
+    "comete",
+    "stele"
+   ],
+   "Pentru televiziune și vreme.",
+   "🛰️"
+  ],
+  [
+   "Câți sateliți are Marte?",
+   "doi",
+   [
+    "niciunul",
+    "unul",
+    "o sută"
+   ],
+   "Doi sateliți mici."
+  ],
+  [
+   "Câți sateliți au Mercur și Venus?",
+   "niciunul",
+   [
+    "câte unul",
+    "câte doi",
+    "foarte mulți"
+   ],
+   "Nu au sateliți."
+  ],
+  [
+   "Ce are Jupiter pe suprafață, ca o furtună?",
+   "o pată roșie",
+   [
+    "un inel albastru",
+    "un ocean",
+    "o pădure"
+   ],
+   "Furtuna e mai mare decât Pământul."
+  ],
+  [
+   "Ce este o planetă pitică?",
+   "un corp mai mic decât o planetă, ca Pluto",
+   [
+    "o stea foarte mare",
+    "o cometă cu coadă",
+    "un satelit artificial"
+   ],
+   "Pluto e planetă pitică."
+  ],
+  [
+   "Ce corp ceresc vedem noaptea ca o seceră sau ca un cerc?",
+   "Luna",
+   [
+    "Soarele",
+    "Jupiter",
+    "cometa"
+   ],
+   "Luna are faze.",
+   "🌙"
+  ],
+  [
+   "Ce are o cometă când se apropie de Soare?",
+   "o coadă luminoasă",
+   [
+    "inele mari",
+    "o pată roșie",
+    "un satelit"
+   ],
+   "Gheața ei se încălzește.",
+   "☄️"
+  ],
+  [
+   "Câte faze principale ale Lunii învățăm?",
+   "patru",
+   [
+    "două",
+    "opt",
+    "zece"
+   ],
+   "Lună nouă, primul pătrar, lună plină, ultimul pătrar."
+  ],
+  [
+   "Ce planetă e acoperită mai ales de apă?",
+   "Pământul",
+   [
+    "Mercur",
+    "Marte",
+    "Venus"
+   ],
+   "Planeta albastră."
+  ]
+ ],
+ "normal": [
+  [
+   "Prin ce se deosebește o stea de o planetă?",
+   "steaua are lumina ei, planeta e luminată",
+   [
+    "planeta are lumina ei, steaua e întunecată și rece",
+    "sunt la fel",
+    "steaua se învârte în jurul planetei"
+   ],
+   "Corp luminos și corp luminat."
+  ],
+  [
+   "De ce strălucește Luna noaptea?",
+   "o luminează Soarele",
+   [
+    "are lumina ei, ca o stea",
+    "arde ca un foc",
+    "e plină de becuri"
+   ],
+   "Luna e corp luminat."
+  ],
+  [
+   "Ce cuprinde Sistemul Solar?",
+   "Soarele, planetele, sateliții, planetele pitice, asteroizii și cometele",
+   [
+    "doar Pământul și Luna, fără nimic altceva în jur",
+    "doar stelele de pe cerul nopții",
+    "doar Soarele și cele opt planete"
+   ],
+   "Familia Soarelui."
+  ],
+  [
+   "Ce se întâmplă cu o cometă care se apropie de Soare?",
+   "îi crește o coadă luminoasă",
+   [
+    "se transformă în planetă cu inele mari",
+    "îngheață",
+    "dispare"
+   ],
+   "Gheața ei se încălzește."
+  ],
+  [
+   "Ce propoziție te ajută să ții minte ordinea planetelor?",
+   "Maria Vede Pe Munte Jocul Stelelor, Uimită Noaptea",
+   [
+    "Mama Vine Pe Jos Mâine Seară Undeva Noaptea",
+    "Mihai Joacă Pe Saturn",
+    "Vulpea Merge Seara"
+   ],
+   "Inițialele planetelor."
+  ],
+  [
+   "Care e ordinea primelor patru planete?",
+   "Mercur, Venus, Pământ, Marte",
+   [
+    "Venus, Mercur, Marte, Pământ",
+    "Pământ, Marte, Venus, Mercur",
+    "Marte, Venus, Mercur, Pământ"
+   ],
+   "De la Soare spre exterior."
+  ],
+  [
+   "Care e ordinea ultimelor patru planete?",
+   "Jupiter, Saturn, Uranus, Neptun",
+   [
+    "Neptun, Uranus, Saturn, Jupiter",
+    "Saturn, Jupiter, Neptun, Uranus",
+    "Uranus, Saturn, Neptun, Jupiter"
+   ],
+   "Gazoasele."
+  ],
+  [
+   "Care sunt planetele stâncoase?",
+   "Mercur, Venus, Pământ, Marte",
+   [
+    "Jupiter, Saturn, Uranus, Neptun",
+    "Venus, Jupiter, Saturn, Marte",
+    "doar Pământul"
+   ],
+   "Primele patru."
+  ],
+  [
+   "Care sunt planetele gazoase?",
+   "Jupiter, Saturn, Uranus, Neptun",
+   [
+    "Mercur, Venus, Pământ, Marte",
+    "doar Saturn, cea cu inele mari",
+    "Pământ, Marte și Luna"
+   ],
+   "Ultimele patru."
+  ],
+  [
+   "Cum sunt planetele stâncoase?",
+   "mici, din roci, cu suprafață tare",
+   [
+    "uriașe, din gaze, fără suprafață tare",
+    "făcute din gheață",
+    "făcute din apă"
+   ],
+   "Puțini sateliți sau deloc."
+  ],
+  [
+   "Cum sunt planetele gazoase?",
+   "uriașe, fără suprafață tare",
+   [
+    "mici, din roci, cu suprafață tare și cratere",
+    "făcute din apă",
+    "fără sateliți"
+   ],
+   "Nu ai unde păși."
+  ],
+  [
+   "Ce desparte planetele stâncoase de cele gazoase?",
+   "centura de asteroizi",
+   [
+    "Luna",
+    "Soarele",
+    "inelele mari ale lui Saturn"
+   ],
+   "Un inel larg de stânci, după Marte."
+  ],
+  [
+   "De ce Pământul e planeta vieții?",
+   "are apă lichidă, aer cu oxigen și temperatură potrivită",
+   [
+    "e cea mai mare planetă din Sistemul Solar, mai mare ca Jupiter",
+    "e cea mai fierbinte",
+    "are inele"
+   ],
+   "Singura cu viață cunoscută."
+  ],
+  [
+   "De ce Marte e planeta roșie?",
+   "solul ei e acoperit de praf ruginiu",
+   [
+    "e cea mai fierbinte, ca un foc mereu aprins",
+    "e acoperită cu apă roșie",
+    "are inele roșii"
+   ],
+   "Praful ruginiu."
+  ],
+  [
+   "Cum e aerul pe Marte?",
+   "foarte subțire, iar acolo e frig",
+   [
+    "gros și cald, ca o pătură, ca pe Venus",
+    "plin de oxigen",
+    "nu are deloc"
+   ],
+   "Pe Marte e frig."
+  ],
+  [
+   "Cum e Mercur?",
+   "fără aer și plin de cratere",
+   [
+    "acoperit cu oceane și nori groși",
+    "cu inele mari",
+    "plin de viață"
+   ],
+   "Cea mai mică planetă."
+  ],
+  [
+   "Ce e pata roșie a lui Jupiter?",
+   "o furtună uriașă",
+   [
+    "un ocean de lavă",
+    "un munte",
+    "un lac roșu"
+   ],
+   "Mai mare decât Pământul."
+  ],
+  [
+   "Din ce sunt făcute inelele lui Saturn?",
+   "din bucăți de gheață și rocă",
+   [
+    "din aur și argint strălucitor",
+    "din apă lichidă",
+    "din nori de ploaie"
+   ],
+   "Nenumărate bucăți."
+  ],
+  [
+   "Cum e Neptun?",
+   "foarte rece, cu vânturi foarte puternice",
+   [
+    "foarte fierbinte, cu nori groși, ca Venus",
+    "plin de viață",
+    "cu oceane calde"
+   ],
+   "Cea mai îndepărtată planetă."
+  ],
+  [
+   "Ce față a Lunii vedem de pe Pământ?",
+   "mereu aceeași față",
+   [
+    "în fiecare noapte altă față",
+    "doar fața din spate",
+    "o față nouă în fiecare an"
+   ],
+   "Luna ne arată mereu aceeași față când ne înconjoară."
+  ],
+  [
+   "La ce distanță e Luna de Pământ, cam?",
+   "384 000 km",
+   [
+    "38 km",
+    "3 840 km",
+    "384 km"
+   ],
+   "Cam trei sute optzeci și patru de mii de kilometri."
+  ],
+  [
+   "De ce apar fazele Lunii?",
+   "vedem o parte mai mare sau mai mică din jumătatea luminată",
+   [
+    "Luna se micșorează și crește în fiecare noapte",
+    "norii o acoperă",
+    "Luna se stinge"
+   ],
+   "Soarele luminează mereu o jumătate."
+  ],
+  [
+   "Care e ordinea fazelor Lunii?",
+   "lună nouă, primul pătrar, lună plină, ultimul pătrar",
+   [
+    "lună plină, lună nouă, primul pătrar, ultimul pătrar",
+    "ultimul pătrar, lună plină, primul pătrar",
+    "doar luna plină"
+   ],
+   "Se repetă în cam patru săptămâni."
+  ],
+  [
+   "În cât timp se repetă fazele Lunii?",
+   "cam patru săptămâni",
+   [
+    "o zi",
+    "un an întreg, de la iarnă la iarnă",
+    "o oră"
+   ],
+   "Cât un ocol al Lunii."
+  ],
+  [
+   "Ce planete au foarte mulți sateliți?",
+   "Jupiter și Saturn",
+   [
+    "Mercur și Venus",
+    "Pământul și Marte",
+    "Mercur și Marte"
+   ],
+   "Planetele gazoase uriașe."
+  ],
+  [
+   "Ce este axa Pământului?",
+   "o linie închipuită prin cei doi poli",
+   [
+    "o bară de fier adevărată, înfiptă în pol",
+    "drumul în jurul Soarelui",
+    "o centură de stânci"
+   ],
+   "Pământul se rotește în jurul ei."
+  ],
+  [
+   "Câte zile durează un an, adică o revoluție?",
+   "365 de zile și un sfert",
+   [
+    "30 de zile",
+    "100 de zile",
+    "24 de zile și o noapte lungă"
+   ],
+   "Un ocol complet al Soarelui."
+  ],
+  [
+   "Ce face Pământul în același timp?",
+   "se rotește și se învârte în jurul Soarelui",
+   [
+    "stă pe loc, iar Soarele se învârte în jurul lui",
+    "doar se rotește",
+    "doar se învârte"
+   ],
+   "Rotația și revoluția."
+  ],
+  [
+   "De ce anul lui Neptun e foarte lung?",
+   "e departe de Soare și are drumul mai lung",
+   [
+    "merge mai repede decât toate celelalte planete",
+    "e cea mai mică planetă",
+    "nu se învârte"
+   ],
+   "Cam 165 de ani."
+  ],
+  [
+   "Cât durează anul lui Mercur?",
+   "mai puțin de trei luni",
+   [
+    "cam 165 de ani",
+    "exact un an, ca pe Pământ",
+    "zece ani"
+   ],
+   "Mercur e aproape de Soare."
+  ],
+  [
+   "De ce Venus e cea mai fierbinte planetă?",
+   "norii ei groși țin căldura ca o pătură",
+   [
+    "e cea mai apropiată de Soare, mai aproape ca Mercur",
+    "are cel mai subțire aer",
+    "e făcută din foc"
+   ],
+   "Prima capcană."
+  ],
+  [
+   "Ce planete au inele?",
+   "Jupiter, Saturn, Uranus și Neptun",
+   [
+    "doar Saturn, celelalte nu au deloc",
+    "Mercur și Venus",
+    "Pământul și Marte"
+   ],
+   "A doua capcană."
+  ],
+  [
+   "De ce inelele lui Jupiter, Uranus și Neptun se văd greu?",
+   "sunt subțiri și întunecate",
+   [
+    "sunt foarte strălucitoare și ne orbesc",
+    "nu există",
+    "sunt prea aproape"
+   ],
+   "Doar Saturn are inele mari, strălucitoare."
+  ],
+  [
+   "De ce Pluto nu mai e numit planetă?",
+   "e mai mic chiar decât Luna și e planetă pitică",
+   [
+    "a explodat în anul două mii șase, în bucăți mici",
+    "a căzut pe Pământ",
+    "e o stea"
+   ],
+   "Din 2006."
+  ],
+  [
+   "Ce planete vedem cu ochiul liber?",
+   "Mercur, Venus, Marte, Jupiter, Saturn",
+   [
+    "Uranus, Neptun, Pluto, Mercur, Venus",
+    "doar Pământul",
+    "toate opt"
+   ],
+   "Cinci planete."
+  ],
+  [
+   "De ce nu vedem Uranus și Neptun cu ochiul liber?",
+   "sunt prea departe",
+   [
+    "sunt prea aproape de Soare",
+    "sunt invizibile",
+    "nu există"
+   ],
+   "Le vedem cu telescopul."
+  ],
+  [
+   "Ce fac roboții de pe Marte?",
+   "fotografiază și studiază rocile",
+   [
+    "construiesc case pentru oamenii care vor veni",
+    "plantează copaci",
+    "caută apă de băut pentru ei"
+   ],
+   "Niciun om nu a ajuns acolo."
+  ],
+  [
+   "La ce folosesc sateliții artificiali?",
+   "pentru televiziune sau prognoza vremii",
+   [
+    "ca să lumineze noaptea în locul Lunii, ca un bec",
+    "ca să încălzească Pământul",
+    "la nimic"
+   ],
+   "Trimiși de oameni."
+  ],
+  [
+   "În modelul cu mazărea, ce ar fi Jupiter?",
+   "o portocală mare",
+   [
+    "o boabă de mazăre",
+    "o minge de peste un metru",
+    "un grăunte de nisip"
+   ],
+   "Pământul e boaba de mazăre."
+  ],
+  [
+   "În modelul cu mazărea, ce ar fi Soarele?",
+   "o minge de peste un metru",
+   [
+    "o boabă de mazăre",
+    "o portocală mare",
+    "o nucă din grădină"
+   ],
+   "Soarele e uriaș."
+  ],
+  [
+   "În modelul cu mazărea, la ce distanță ar fi Pământul de Soare?",
+   "cam 120 de metri",
+   [
+    "cam un metru",
+    "cam trei kilometri",
+    "cam un centimetru"
+   ],
+   "Neptun, la peste trei kilometri."
+  ],
+  [
+   "Ce corp ceresc e mai mare: Soarele sau Pământul?",
+   "Soarele",
+   [
+    "Pământul",
+    "sunt la fel",
+    "Luna"
+   ],
+   "Cam o sută de Pământuri în linie."
+  ],
+  [
+   "Ce corp ceresc e cea mai apropiată stea de noi?",
+   "Soarele",
+   [
+    "Luna",
+    "Venus",
+    "Steaua Polară"
+   ],
+   "Soarele e o stea."
+  ],
+  [
+   "Ce corp ceresc e Venus?",
+   "planetă",
+   [
+    "stea",
+    "satelit",
+    "cometă"
+   ],
+   "Strălucește, dar e luminată de Soare."
+  ],
+  [
+   "Ce e mai aproape de Soare: Marte sau Jupiter?",
+   "Marte",
+   [
+    "Jupiter",
+    "sunt la fel de departe",
+    "Neptun"
+   ],
+   "Marte e a patra planetă."
+  ],
+  [
+   "Ce e după Marte, în drum spre exterior?",
+   "centura de asteroizi",
+   [
+    "Pământul",
+    "Venus",
+    "Mercur, cea mai mică planetă"
+   ],
+   "Apoi vine Jupiter."
+  ],
+  [
+   "Ce e Luna față de Soare: corp luminos sau luminat?",
+   "corp luminat",
+   [
+    "corp luminos",
+    "stea",
+    "planetă"
+   ],
+   "Soarele e corp luminos."
+  ],
+  [
+   "Ce planetă are cel mai mult nori groși?",
+   "Venus",
+   [
+    "Mercur",
+    "Marte",
+    "Pământul"
+   ],
+   "Norii țin căldura ca o pătură."
+  ],
+  [
+   "Ce corp ceresc e mai mic decât Luna?",
+   "Pluto",
+   [
+    "Pământul",
+    "Jupiter",
+    "Soarele"
+   ],
+   "Pluto e planetă pitică."
+  ],
+  [
+   "Câte planete stâncoase are Sistemul Solar?",
+   "patru",
+   [
+    "opt",
+    "două",
+    "șase"
+   ],
+   "Mercur, Venus, Pământ, Marte."
+  ],
+  [
+   "Câte planete gazoase are Sistemul Solar?",
+   "patru",
+   [
+    "două",
+    "opt",
+    "una"
+   ],
+   "Jupiter, Saturn, Uranus, Neptun."
+  ],
+  [
+   "Ce planetă are doi sateliți mici?",
+   "Marte",
+   [
+    "Venus",
+    "Mercur",
+    "Pământul"
+   ],
+   "Marte e planeta roșie."
+  ],
+  [
+   "În modelul cu mazărea, ce ar fi Pământul?",
+   "o boabă de mazăre",
+   [
+    "o portocală mare",
+    "o minge de un metru",
+    "un pepene"
+   ],
+   "Pământul e mic față de Soare."
+  ],
+  [
+   "Cum se numesc stâncile care se învârt în jurul Soarelui?",
+   "asteroizi",
+   [
+    "comete",
+    "sateliți",
+    "stele"
+   ],
+   "Mulți sunt în centura de asteroizi."
+  ]
+ ],
+ "greu": [
+  [
+   "Mercur e cel mai aproape de Soare. De ce nu e și cea mai fierbinte planetă?",
+   "nu are aer, iar noaptea se răcește foarte tare",
+   [
+    "e acoperit de gheață groasă și de zăpadă",
+    "e cea mai mare planetă",
+    "nu e luminat de Soare"
+   ],
+   "Venus are nori care țin căldura."
+  ],
+  [
+   "Un coleg spune: „Doar Saturn are inele.” Ce îi răspunzi?",
+   "și Jupiter, Uranus și Neptun au inele, dar subțiri",
+   [
+    "are dreptate, nicio altă planetă nu are inele, nici măcar subțiri",
+    "și Mercur are inele",
+    "și Pământul are inele"
+   ],
+   "A doua capcană."
+  ],
+  [
+   "Un coleg spune: „Soarele e o planetă mare.” Ce îi răspunzi?",
+   "Soarele e o stea, are lumina lui",
+   [
+    "are dreptate, e cea mai mare planetă din Sistemul Solar",
+    "e un satelit",
+    "e o cometă"
+   ],
+   "Corp luminos."
+  ],
+  [
+   "Un coleg spune: „Stelele căzătoare sunt stele care cad.” Ce îi răspunzi?",
+   "sunt pietricele care se aprind în aerul Pământului",
+   [
+    "are dreptate, stelele cad des pe Pământ noaptea, mai ales vara",
+    "sunt planete",
+    "sunt comete mari"
+   ],
+   "Nu sunt stele."
+  ],
+  [
+   "Un coleg spune: „Pluto e a noua planetă.” Ce îi răspunzi?",
+   "din 2006 Pluto e planetă pitică",
+   [
+    "are dreptate, sunt nouă planete",
+    "Pluto e o stea",
+    "Pluto e satelitul Pământului"
+   ],
+   "A treia capcană."
+  ],
+  [
+   "Care planetă vine între Venus și Marte?",
+   "Pământul",
+   [
+    "Mercur",
+    "Jupiter, cea mai mare",
+    "Saturn"
+   ],
+   "Mercur, Venus, Pământ, Marte."
+  ],
+  [
+   "Care planetă vine între Saturn și Neptun?",
+   "Uranus",
+   [
+    "Jupiter",
+    "Marte",
+    "Pluto"
+   ],
+   "Saturn, Uranus, Neptun."
+  ],
+  [
+   "Care planetă vine după centura de asteroizi?",
+   "Jupiter",
+   [
+    "Marte",
+    "Saturn, cea cu inele",
+    "Venus"
+   ],
+   "Prima planetă gazoasă."
+  ],
+  [
+   "A câta planetă de la Soare e Saturn?",
+   "a șasea",
+   [
+    "a cincea",
+    "a șaptea",
+    "a opta"
+   ],
+   "Mercur, Venus, Pământ, Marte, Jupiter, Saturn."
+  ],
+  [
+   "A câta planetă de la Soare e Marte?",
+   "a patra",
+   [
+    "a treia",
+    "a cincea",
+    "a doua"
+   ],
+   "Planeta roșie."
+  ],
+  [
+   "Câte planete sunt între Pământ și Saturn?",
+   "două",
+   [
+    "una",
+    "trei",
+    "patru"
+   ],
+   "Marte și Jupiter."
+  ],
+  [
+   "Ce planetă stâncoasă are sateliți?",
+   "Pământul și Marte",
+   [
+    "Mercur și Venus",
+    "doar Venus, Luceafărul",
+    "niciuna"
+   ],
+   "Pământul are Luna, Marte are doi."
+  ],
+  [
+   "Ce au în comun Mercur și Luna?",
+   "nu au aer și sunt pline de cratere",
+   [
+    "amândouă sunt stele care strălucesc singure",
+    "amândouă au inele",
+    "amândouă au viață"
+   ],
+   "Fără aer, cu cratere."
+  ],
+  [
+   "Ce au în comun toate planetele?",
+   "se rotesc și se învârt în jurul Soarelui",
+   [
+    "toate au inele mari și strălucitoare, ca Saturn",
+    "toate au viață",
+    "toate sunt stâncoase"
+   ],
+   "Aceleași două mișcări."
+  ],
+  [
+   "Ce ar dura mai mult: anul pe Marte sau anul pe Pământ?",
+   "anul pe Marte",
+   [
+    "anul pe Pământ",
+    "sunt la fel",
+    "Marte nu are an"
+   ],
+   "Marte e mai departe de Soare."
+  ],
+  [
+   "Ce ar dura mai puțin: anul pe Venus sau anul pe Pământ?",
+   "anul pe Venus",
+   [
+    "anul pe Pământ",
+    "sunt la fel",
+    "Venus nu are an"
+   ],
+   "Venus e mai aproape de Soare."
+  ],
+  [
+   "Ce mișcare a Pământului ne dă ziua și noaptea?",
+   "rotația",
+   [
+    "revoluția",
+    "fazele Lunii",
+    "centura de asteroizi"
+   ],
+   "Cam 24 de ore."
+  ],
+  [
+   "Ce mișcare a Pământului durează un an?",
+   "revoluția",
+   [
+    "rotația",
+    "fazele Lunii",
+    "ocolul Lunii"
+   ],
+   "365 de zile și un sfert."
+  ],
+  [
+   "Dacă Luna ar avea lumina ei, ce ar fi?",
+   "un corp luminos, ca o stea",
+   [
+    "un corp luminat, exact ca acum",
+    "o planetă pitică",
+    "o cometă"
+   ],
+   "Corpurile luminoase au lumina lor."
+  ],
+  [
+   "De ce Venus strălucește tare pe cer, deși nu e stea?",
+   "o luminează Soarele, iar norii ei reflectă lumina",
+   [
+    "are foc în interior, ca o stea mică, și arde mereu",
+    "e un bec uriaș",
+    "e cea mai mare planetă"
+   ],
+   "Planetele sunt corpuri luminate."
+  ],
+  [
+   "Care afirmație e falsă?",
+   "Mercur e cea mai fierbinte planetă.",
+   [
+    "Venus e Luceafărul.",
+    "Jupiter e cea mai mare planetă din Sistemul Solar.",
+    "Neptun e cea mai îndepărtată."
+   ],
+   "Cea mai fierbinte e Venus."
+  ],
+  [
+   "Care afirmație e falsă?",
+   "Pe Marte trăiesc oameni.",
+   [
+    "Pe Marte lucrează roboți.",
+    "Marte are doi sateliți.",
+    "Marte are praf ruginiu."
+   ],
+   "Niciun om nu a ajuns pe Marte."
+  ],
+  [
+   "Care afirmație e falsă?",
+   "Luna are lumina ei.",
+   [
+    "Luna e satelitul Pământului.",
+    "Luna nu are aer.",
+    "Luna are cratere."
+   ],
+   "Luna e luminată de Soare."
+  ],
+  [
+   "Care afirmație e falsă?",
+   "Uranus și Neptun se văd ușor cu ochiul liber.",
+   [
+    "Venus se vede cu ochiul liber.",
+    "Jupiter se vede cu ochiul liber.",
+    "Saturn se vede cu ochiul liber."
+   ],
+   "Sunt prea departe."
+  ],
+  [
+   "Care afirmație e adevărată?",
+   "Pe planetele gazoase nu ai unde păși.",
+   [
+    "Pe Jupiter poți merge pe jos.",
+    "Saturn e o planetă stâncoasă, cu suprafață tare.",
+    "Neptun e mică și caldă."
+   ],
+   "Nu au suprafață tare."
+  ],
+  [
+   "De ce un astronaut nu ar putea respira pe Lună fără costum?",
+   "Luna nu are aer",
+   [
+    "pe Lună e prea mult oxigen",
+    "Luna e prea fierbinte de respirat",
+    "Luna e făcută din apă"
+   ],
+   "Fără aer, fără viață."
+  ],
+  [
+   "De ce pe Pământ există viață, iar pe Venus nu?",
+   "Pământul are apă lichidă și temperatură potrivită, Venus e prea fierbinte",
+   [
+    "Venus e prea departe de Soare și înghețată",
+    "Pământul e cea mai mare planetă",
+    "Venus nu are lumină"
+   ],
+   "Planeta vieții."
+  ],
+  [
+   "Ce ai vedea dacă ai privi seara spre vest și ar străluci un punct foarte tare?",
+   "probabil Venus, Luceafărul",
+   [
+    "probabil Neptun, cea mai strălucitoare",
+    "sigur o cometă",
+    "sigur Pluto"
+   ],
+   "Venus strălucește seara sau dimineața."
+  ],
+  [
+   "Ce ar fi luna nouă?",
+   "faza în care nu vedem aproape deloc partea luminată",
+   [
+    "faza în care Luna e toată luminată și rotundă, ca o farfurie",
+    "o nouă Lună care apare",
+    "un satelit artificial"
+   ],
+   "Începutul fazelor."
+  ],
+  [
+   "Între luna nouă și luna plină vine...",
+   "primul pătrar",
+   [
+    "ultimul pătrar",
+    "luna nouă din nou",
+    "o eclipsă"
+   ],
+   "Ordinea fazelor."
+  ],
+  [
+   "După luna plină vine...",
+   "ultimul pătrar",
+   [
+    "primul pătrar",
+    "luna nouă imediat",
+    "altă lună plină"
+   ],
+   "Apoi din nou luna nouă."
+  ],
+  [
+   "Ce rămâne mereu luminat de Soare pe Lună?",
+   "o jumătate a ei",
+   [
+    "toată Luna, mereu",
+    "doar o margine subțire",
+    "nimic"
+   ],
+   "Noi vedem o parte din jumătatea luminată."
+  ],
+  [
+   "Cât durează cam 365 de rotații ale Pământului?",
+   "un an",
+   [
+    "o zi",
+    "o lună",
+    "o săptămână"
+   ],
+   "O rotație e o zi."
+  ],
+  [
+   "Câte rotații face Pământul într-o săptămână?",
+   "șapte",
+   [
+    "una",
+    "douăzeci și patru",
+    "trei sute șaizeci și cinci"
+   ],
+   "O rotație pe zi."
+  ],
+  [
+   "Ce s-ar întâmpla dacă Pământul nu s-ar roti?",
+   "n-am mai avea zi și noapte cum le știm",
+   [
+    "ar dispărea anotimpurile, dar ziua ar rămâne la fel",
+    "Luna ar cădea",
+    "n-ar fi nicio schimbare"
+   ],
+   "Rotația ne dă ziua și noaptea."
+  ],
+  [
+   "Care pereche planetă–însușire e corectă?",
+   "Uranus – culcată pe o parte",
+   [
+    "Neptun – planeta roșie, cu praf ruginiu",
+    "Mercur – cea mai mare",
+    "Jupiter – cea mai mică"
+   ],
+   "Uranus se rostogolește."
+  ],
+  [
+   "Care pereche planetă–însușire e corectă?",
+   "Jupiter – pata roșie",
+   [
+    "Marte – inele mari",
+    "Venus – cea mai rece",
+    "Saturn – planeta vieții"
+   ],
+   "Pata roșie e o furtună."
+  ],
+  [
+   "Care pereche planetă–însușire e corectă?",
+   "Neptun – cea mai îndepărtată",
+   [
+    "Mercur – cea mai îndepărtată",
+    "Venus – planeta roșie",
+    "Uranus – cea mai mică"
+   ],
+   "Neptun, foarte rece."
+  ],
+  [
+   "Care pereche planetă–însușire e corectă?",
+   "Saturn – cele mai mari inele",
+   [
+    "Pământul – cele mai mari inele",
+    "Marte – pata roșie",
+    "Mercur – Luceafărul"
+   ],
+   "Inele de gheață și rocă."
+  ],
+  [
+   "Ce s-ar putea vedea mai bine cu un telescop decât cu ochiul liber?",
+   "Uranus și Neptun",
+   [
+    "Soarele, care se vede oricum",
+    "Luna plină, mereu",
+    "stelele căzătoare"
+   ],
+   "Sunt prea departe."
+  ],
+  [
+   "De ce oamenii au trimis roboți pe Marte, nu oameni?",
+   "drumul e foarte lung și greu, iar acolo e frig, cu aer subțire",
+   [
+    "pe Marte e prea cald și sunt oceane",
+    "Marte e prea aproape",
+    "roboții sunt mai mari decât oamenii"
+   ],
+   "Niciun om nu a ajuns încă."
+  ],
+  [
+   "Ce greșeală e în: „Luna face ocolul Pământului într-o zi.”?",
+   "ocolul durează cam patru săptămâni",
+   [
+    "ocolul durează un an întreg, ca revoluția Pământului",
+    "Luna nu se mișcă",
+    "nu e nicio greșeală"
+   ],
+   "Fazele se repetă la fel."
+  ],
+  [
+   "Ce greșeală e în: „Rotația Pământului durează un an.”?",
+   "rotația durează cam 24 de ore, revoluția un an",
+   [
+    "rotația durează o lună",
+    "rotația durează o oră",
+    "nu e nicio greșeală"
+   ],
+   "Nu le încurca."
+  ],
+  [
+   "Ce greșeală e în: „Jupiter e o planetă stâncoasă.”?",
+   "Jupiter e o planetă gazoasă",
+   [
+    "Jupiter e o stea, ca Soarele",
+    "Jupiter e un satelit",
+    "nu e nicio greșeală"
+   ],
+   "Ultimele patru sunt gazoase."
+  ],
+  [
+   "Ce greșeală e în: „Marte e cea mai mică planetă.”?",
+   "cea mai mică planetă e Mercur",
+   [
+    "cea mai mică e Jupiter, cu pata roșie",
+    "Marte nu e planetă",
+    "nu e nicio greșeală"
+   ],
+   "Mercur e cea mai mică."
+  ],
+  [
+   "Ce corp ceresc e satelit artificial?",
+   "un satelit de televiziune",
+   [
+    "Luna",
+    "Soarele",
+    "Venus, Luceafărul de seară"
+   ],
+   "Trimis de oameni."
+  ],
+  [
+   "Ce corp ceresc e satelit natural?",
+   "Luna",
+   [
+    "un satelit de televiziune",
+    "Soarele",
+    "Venus"
+   ],
+   "Nu e făcut de om."
+  ],
+  [
+   "Ce ordine, de la mic la mare, e corectă?",
+   "Luna, Pământul, Jupiter, Soarele",
+   [
+    "Soarele, Jupiter, Pământul, Luna",
+    "Pământul, Luna, Soarele, Jupiter",
+    "Jupiter, Luna, Soarele, Pământul"
+   ],
+   "Pluto e mai mic chiar decât Luna."
+  ],
+  [
+   "Un copil spune că Luna se stinge treptat în fiecare lună. Ce îi răspunzi?",
+   "Luna nu se stinge, vedem doar altă parte din jumătatea luminată",
+   [
+    "are dreptate, Luna se stinge și se aprinde ca un bec",
+    "Luna e acoperită de nori",
+    "Luna se micșorează"
+   ],
+   "Fazele Lunii."
+  ],
+  [
+   "Ce mișcare face Luna în jurul Pământului?",
+   "un ocol în cam patru săptămâni",
+   [
+    "un ocol în 24 de ore, ca rotația Pământului",
+    "un ocol în 165 de ani",
+    "nu face nicio mișcare"
+   ],
+   "Ne arată mereu aceeași față."
+  ],
+  [
+   "Câte ore are o zi și o noapte pe Pământ, cam?",
+   "24",
+   [
+    "12",
+    "48",
+    "365"
+   ],
+   "Cât o rotație."
+  ],
+  [
+   "Care planetă gazoasă e cea mai apropiată de Soare?",
+   "Jupiter",
+   [
+    "Neptun",
+    "Uranus",
+    "Saturn"
+   ],
+   "Vine imediat după asteroizi."
+  ],
+  [
+   "Ce planetă ar fi cea mai rece dintre cele opt?",
+   "Neptun",
+   [
+    "Venus",
+    "Mercur",
+    "Pământul"
+   ],
+   "E cea mai îndepărtată."
+  ],
+  [
+   "Ce corp ceresc e un bulgăre de gheață și praf?",
+   "cometa",
+   [
+    "asteroidul",
+    "Luna",
+    "Soarele"
+   ],
+   "Are coadă când se apropie de Soare."
+  ],
+  [
+   "Pe ce corp ceresc a pășit omul, în afară de Pământ?",
+   "pe Lună",
+   [
+    "pe Marte",
+    "pe Venus",
+    "pe Soare"
+   ],
+   "În 1969."
+  ]
+ ]
+}

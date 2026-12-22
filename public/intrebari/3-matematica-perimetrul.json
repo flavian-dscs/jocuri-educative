@@ -1,0 +1,1848 @@
+{
+ "id": "3-matematica-perimetrul",
+ "titlu": "Perimetrul",
+ "clasa": 3,
+ "materie": "matematica",
+ "usor": [
+  [
+   "Dreptunghi cu laturile de 10 cm și 3 cm. P = ?",
+   "26 cm",
+   [
+    "13 cm",
+    "30 cm",
+    "23 cm"
+   ],
+   "10 + 3 + 10 + 3 = 26 cm.",
+   "▭"
+  ],
+  [
+   "Ce nu trebuie să uităm la rezultatul perimetrului?",
+   "unitatea de măsură",
+   [
+    "culoarea",
+    "numele figurii",
+    "semnul plus"
+   ],
+   "Scriem cm, dm sau m.",
+   "📏"
+  ],
+  [
+   "Un dreptunghi are lungimea de 8 m și lățimea de 5 m. Care este perimetrul?",
+   "26 m",
+   [
+    "13 m",
+    "40 m",
+    "21 m"
+   ],
+   "P = 8 + 5 + 8 + 5 = 26 m.",
+   "▭"
+  ],
+  [
+   "Un dreptunghi are lungimea de 4 m și lățimea de 2 m. Care este perimetrul?",
+   "12 m",
+   [
+    "6 m",
+    "8 m",
+    "10 m"
+   ],
+   "P = 4 + 2 + 4 + 2 = 12 m.",
+   "▭"
+  ],
+  [
+   "Un triunghi are laturile de 8 dm, 4 dm și 9 dm. Care este perimetrul lui?",
+   "21 dm",
+   [
+    "12 dm",
+    "22 dm",
+    "20 dm"
+   ],
+   "P = 8 + 4 + 9 = 21 dm.",
+   "🔺"
+  ],
+  [
+   "Un pătrat are latura de 3 cm. Care este perimetrul lui?",
+   "12 cm",
+   [
+    "6 cm",
+    "9 cm",
+    "7 cm"
+   ],
+   "P = 4 × 3 = 12 cm.",
+   "🟥"
+  ],
+  [
+   "Un pătrat are latura de 4 dm. Care este perimetrul lui?",
+   "16 dm",
+   [
+    "8 dm",
+    "12 dm",
+    "17 dm"
+   ],
+   "P = 4 × 4 = 16 dm.",
+   "🟥"
+  ],
+  [
+   "Un triunghi are laturile de 5 m, 9 m și 4 m. Care este perimetrul lui?",
+   "18 m",
+   [
+    "14 m",
+    "19 m",
+    "17 m"
+   ],
+   "P = 5 + 9 + 4 = 18 m.",
+   "🔺"
+  ],
+  [
+   "Adevărat sau fals? Perimetrul unui pătrat cu latura de 3 cm este 12 cm.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "4 × 3 = 12.",
+   "🟥"
+  ],
+  [
+   "Un pătrat are latura de 8 m. Care este perimetrul lui?",
+   "32 m",
+   [
+    "16 m",
+    "64 m",
+    "12 m"
+   ],
+   "P = 4 × 8 = 32 m.",
+   "🟥"
+  ],
+  [
+   "Un pătrat are latura de 6 dm. Care este perimetrul lui?",
+   "24 dm",
+   [
+    "12 dm",
+    "36 dm",
+    "10 dm"
+   ],
+   "P = 4 × 6 = 24 dm.",
+   "🟥"
+  ],
+  [
+   "Perimetrul pătratului se află înmulțind latura cu…",
+   "4",
+   [
+    "2",
+    "3",
+    "10"
+   ],
+   "Pătratul are 4 laturi egale.",
+   "🟥"
+  ],
+  [
+   "Un dreptunghi are lungimea de 9 cm și lățimea de 1 cm. Care este perimetrul?",
+   "20 cm",
+   [
+    "10 cm",
+    "9 cm",
+    "19 cm"
+   ],
+   "P = 9 + 1 + 9 + 1 = 20 cm.",
+   "▭"
+  ],
+  [
+   "Un dreptunghi are lungimea de 3 dm și lățimea de 2 dm. Care este perimetrul?",
+   "10 dm",
+   [
+    "5 dm",
+    "6 dm",
+    "8 dm"
+   ],
+   "P = 3 + 2 + 3 + 2 = 10 dm.",
+   "▭"
+  ],
+  [
+   "Un triunghi are laturile de 2 m, 4 m și 6 m. Care este perimetrul lui?",
+   "12 m",
+   [
+    "6 m",
+    "13 m",
+    "11 m"
+   ],
+   "P = 2 + 4 + 6 = 12 m.",
+   "🔺"
+  ],
+  [
+   "Un triunghi are laturile de 2 cm, 3 cm și 5 cm. Care este perimetrul lui?",
+   "10 cm",
+   [
+    "5 cm",
+    "11 cm",
+    "9 cm"
+   ],
+   "P = 2 + 3 + 5 = 10 cm.",
+   "🔺"
+  ],
+  [
+   "Un dreptunghi are lungimea de 5 m și lățimea de 1 m. Care este perimetrul?",
+   "12 m",
+   [
+    "6 m",
+    "5 m",
+    "11 m"
+   ],
+   "P = 5 + 1 + 5 + 1 = 12 m.",
+   "▭"
+  ],
+  [
+   "Un dreptunghi are lungimea de 5 cm și lățimea de 1 cm. Care este perimetrul?",
+   "12 cm",
+   [
+    "6 cm",
+    "5 cm",
+    "11 cm"
+   ],
+   "P = 5 + 1 + 5 + 1 = 12 cm.",
+   "▭"
+  ],
+  [
+   "Ce măsurăm când aflăm perimetrul unei curți?",
+   "lungimea gardului din jur",
+   [
+    "câți copii încap",
+    "cât cântărește curtea",
+    "cât e de veche"
+   ],
+   "Perimetrul e drumul de jur-împrejur.",
+   "🏡"
+  ],
+  [
+   "Un triunghi are laturile de 3 cm, 4 cm și 5 cm. Perimetrul = ?",
+   "12 cm",
+   [
+    "7 cm",
+    "60 cm",
+    "9 cm"
+   ],
+   "3 + 4 + 5 = 12 cm.",
+   "🔺"
+  ],
+  [
+   "Un dreptunghi are lungimea de 3 cm și lățimea de 1 cm. Care este perimetrul?",
+   "8 cm",
+   [
+    "4 cm",
+    "3 cm",
+    "7 cm"
+   ],
+   "P = 3 + 1 + 3 + 1 = 8 cm.",
+   "▭"
+  ],
+  [
+   "Grădina dreptunghiulară are laturile de 8 m și 5 m. Câți metri de gard trebuie în jur?",
+   "26 m",
+   [
+    "13 m",
+    "40 m",
+    "21 m"
+   ],
+   "8 + 5 + 8 + 5 = 26 m.",
+   "🌻"
+  ],
+  [
+   "Un triunghi are laturile de 4 dm, 7 dm și 6 dm. Care este perimetrul lui?",
+   "17 dm",
+   [
+    "11 dm",
+    "18 dm",
+    "16 dm"
+   ],
+   "P = 4 + 7 + 6 = 17 dm.",
+   "🔺"
+  ],
+  [
+   "Un dreptunghi are lungimea de 3 cm și lățimea de 2 cm. Care este perimetrul?",
+   "10 cm",
+   [
+    "5 cm",
+    "6 cm",
+    "8 cm"
+   ],
+   "P = 3 + 2 + 3 + 2 = 10 cm.",
+   "▭"
+  ],
+  [
+   "Un triunghi are laturile de 2 dm, 6 dm și 9 dm. Care este perimetrul lui?",
+   "17 dm",
+   [
+    "8 dm",
+    "18 dm",
+    "16 dm"
+   ],
+   "P = 2 + 6 + 9 = 17 dm.",
+   "🔺"
+  ],
+  [
+   "Adevărat sau fals? Perimetrul înseamnă doar latura cea mai lungă.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Perimetrul este suma tuturor laturilor.",
+   "📏"
+  ],
+  [
+   "Drumul din jurul unei figuri se numește…",
+   "perimetru",
+   [
+    "diagonală",
+    "centru",
+    "unghi"
+   ],
+   "Ca atunci când alergi în jurul curții.",
+   "🏃"
+  ],
+  [
+   "Un triunghi are laturile de 3 cm, 5 cm și 6 cm. Care este perimetrul lui?",
+   "14 cm",
+   [
+    "8 cm",
+    "15 cm",
+    "13 cm"
+   ],
+   "P = 3 + 5 + 6 = 14 cm.",
+   "🔺"
+  ],
+  [
+   "Un triunghi are laturile de 4 dm, 9 dm și 3 dm. Care este perimetrul lui?",
+   "16 dm",
+   [
+    "13 dm",
+    "17 dm",
+    "15 dm"
+   ],
+   "P = 4 + 9 + 3 = 16 dm.",
+   "🔺"
+  ],
+  [
+   "Un triunghi are laturile de 2 m, 9 m și 2 m. Care este perimetrul lui?",
+   "13 m",
+   [
+    "11 m",
+    "14 m",
+    "12 m"
+   ],
+   "P = 2 + 9 + 2 = 13 m.",
+   "🔺"
+  ],
+  [
+   "Un pătrat are latura de 7 cm. Care este perimetrul lui?",
+   "28 cm",
+   [
+    "14 cm",
+    "49 cm",
+    "11 cm"
+   ],
+   "P = 4 × 7 = 28 cm.",
+   "🟥"
+  ],
+  [
+   "Un triunghi are laturile de 9 dm, 2 dm și 9 dm. Care este perimetrul lui?",
+   "20 dm",
+   [
+    "11 dm",
+    "21 dm",
+    "19 dm"
+   ],
+   "P = 9 + 2 + 9 = 20 dm.",
+   "🔺"
+  ],
+  [
+   "Un dreptunghi are lungimea de 8 cm și lățimea de 4 cm. Care este perimetrul?",
+   "24 cm",
+   [
+    "12 cm",
+    "32 cm",
+    "20 cm"
+   ],
+   "P = 8 + 4 + 8 + 4 = 24 cm.",
+   "▭"
+  ],
+  [
+   "Un triunghi are laturile de 5 m, 2 m și 9 m. Care este perimetrul lui?",
+   "16 m",
+   [
+    "7 m",
+    "17 m",
+    "15 m"
+   ],
+   "P = 5 + 2 + 9 = 16 m.",
+   "🔺"
+  ],
+  [
+   "Un triunghi are laturile de 7 dm, 9 dm și 6 dm. Care este perimetrul lui?",
+   "22 dm",
+   [
+    "16 dm",
+    "23 dm",
+    "21 dm"
+   ],
+   "P = 7 + 9 + 6 = 22 dm.",
+   "🔺"
+  ],
+  [
+   "Un dreptunghi are lungimea de 6 cm și lățimea de 5 cm. Care este perimetrul?",
+   "22 cm",
+   [
+    "11 cm",
+    "30 cm",
+    "17 cm"
+   ],
+   "P = 6 + 5 + 6 + 5 = 22 cm.",
+   "▭"
+  ],
+  [
+   "Un pătrat are latura de 3 dm. Care este perimetrul lui?",
+   "12 dm",
+   [
+    "6 dm",
+    "9 dm",
+    "7 dm"
+   ],
+   "P = 4 × 3 = 12 dm.",
+   "🟥"
+  ],
+  [
+   "Un pătrat are latura de 9 m. Care este perimetrul lui?",
+   "36 m",
+   [
+    "18 m",
+    "81 m",
+    "13 m"
+   ],
+   "P = 4 × 9 = 36 m.",
+   "🟥"
+  ],
+  [
+   "Un triunghi are laturile de 4 m, 8 m și 9 m. Care este perimetrul lui?",
+   "21 m",
+   [
+    "12 m",
+    "22 m",
+    "20 m"
+   ],
+   "P = 4 + 8 + 9 = 21 m.",
+   "🔺"
+  ],
+  [
+   "Un triunghi are laturile de 6 m, 5 m și 4 m. Care este perimetrul lui?",
+   "15 m",
+   [
+    "11 m",
+    "16 m",
+    "14 m"
+   ],
+   "P = 6 + 5 + 4 = 15 m.",
+   "🔺"
+  ],
+  [
+   "Un triunghi are laturile de 6 dm, 2 dm și 3 dm. Care este perimetrul lui?",
+   "11 dm",
+   [
+    "8 dm",
+    "12 dm",
+    "10 dm"
+   ],
+   "P = 6 + 2 + 3 = 11 dm.",
+   "🔺"
+  ],
+  [
+   "Un pătrat are latura de 7 dm. Care este perimetrul lui?",
+   "28 dm",
+   [
+    "14 dm",
+    "49 dm",
+    "11 dm"
+   ],
+   "P = 4 × 7 = 28 dm.",
+   "🟥"
+  ],
+  [
+   "Un dreptunghi are lungimea de 6 dm și lățimea de 5 dm. Care este perimetrul?",
+   "22 dm",
+   [
+    "11 dm",
+    "30 dm",
+    "17 dm"
+   ],
+   "P = 6 + 5 + 6 + 5 = 22 dm.",
+   "▭"
+  ],
+  [
+   "Un triunghi are laturile de 9 m, 4 m și 3 m. Care este perimetrul lui?",
+   "16 m",
+   [
+    "13 m",
+    "17 m",
+    "15 m"
+   ],
+   "P = 9 + 4 + 3 = 16 m.",
+   "🔺"
+  ],
+  [
+   "Un pătrat are latura de 4 cm. Care este perimetrul lui?",
+   "16 cm",
+   [
+    "8 cm",
+    "12 cm",
+    "17 cm"
+   ],
+   "P = 4 × 4 = 16 cm.",
+   "🟥"
+  ],
+  [
+   "Un dreptunghi are lungimea de 9 dm și lățimea de 6 dm. Care este perimetrul?",
+   "30 dm",
+   [
+    "15 dm",
+    "54 dm",
+    "24 dm"
+   ],
+   "P = 9 + 6 + 9 + 6 = 30 dm.",
+   "▭"
+  ],
+  [
+   "Un triunghi are laturile de 5 dm, 6 dm și 5 dm. Care este perimetrul lui?",
+   "16 dm",
+   [
+    "11 dm",
+    "17 dm",
+    "15 dm"
+   ],
+   "P = 5 + 6 + 5 = 16 dm.",
+   "🔺"
+  ],
+  [
+   "Un pătrat are latura de 2 dm. Care este perimetrul lui?",
+   "8 dm",
+   [
+    "4 dm",
+    "6 dm",
+    "9 dm"
+   ],
+   "P = 4 × 2 = 8 dm.",
+   "🟥"
+  ],
+  [
+   "Un pătrat are latura de 5 dm. Care este perimetrul lui?",
+   "20 dm",
+   [
+    "10 dm",
+    "25 dm",
+    "9 dm"
+   ],
+   "P = 4 × 5 = 20 dm.",
+   "🟥"
+  ],
+  [
+   "Perimetrul unei figuri este…",
+   "suma tuturor laturilor",
+   [
+    "o singură latură",
+    "suprafața din interior",
+    "cea mai lungă latură"
+   ],
+   "Adunăm toate laturile.",
+   "📏"
+  ],
+  [
+   "Un dreptunghi are lungimea de 6 m și lățimea de 3 m. Care este perimetrul?",
+   "18 m",
+   [
+    "9 m",
+    "19 m",
+    "15 m"
+   ],
+   "P = 6 + 3 + 6 + 3 = 18 m.",
+   "▭"
+  ],
+  [
+   "Un pătrat are latura de 4 m. Care este perimetrul lui?",
+   "16 m",
+   [
+    "8 m",
+    "12 m",
+    "17 m"
+   ],
+   "P = 4 × 4 = 16 m.",
+   "🟥"
+  ],
+  [
+   "Un dreptunghi are lungimea de 3 m și lățimea de 1 m. Care este perimetrul?",
+   "8 m",
+   [
+    "4 m",
+    "3 m",
+    "7 m"
+   ],
+   "P = 3 + 1 + 3 + 1 = 8 m.",
+   "▭"
+  ],
+  [
+   "Un triunghi are laturile de 9 dm, 8 dm și 8 dm. Care este perimetrul lui?",
+   "25 dm",
+   [
+    "17 dm",
+    "26 dm",
+    "24 dm"
+   ],
+   "P = 9 + 8 + 8 = 25 dm.",
+   "🔺"
+  ],
+  [
+   "Pătrat cu latura de 5 m. P = ?",
+   "20 m",
+   [
+    "10 m",
+    "25 m",
+    "15 m"
+   ],
+   "4 × 5 = 20 m.",
+   "🟥"
+  ],
+  [
+   "Un pătrat are latura de 9 dm. Care este perimetrul lui?",
+   "36 dm",
+   [
+    "18 dm",
+    "81 dm",
+    "13 dm"
+   ],
+   "P = 4 × 9 = 36 dm.",
+   "🟥"
+  ]
+ ],
+ "normal": [
+  [
+   "Un pătrat are latura de 10 dm. Care este perimetrul?",
+   "40 dm",
+   [
+    "20 dm",
+    "14 dm",
+    "30 dm"
+   ],
+   "P = 4 × 10 = 40 dm.",
+   "🟥"
+  ],
+  [
+   "Un triunghi are toate laturile egale, de câte 14 dm. Ce perimetru are?",
+   "42 dm",
+   [
+    "56 dm",
+    "17 dm",
+    "28 dm"
+   ],
+   "P = 3 × 14 = 42 dm.",
+   "🔺"
+  ],
+  [
+   "Formula perimetrului pătratului este…",
+   "P = 4 × latura",
+   [
+    "P = 2 × latura",
+    "P = latura + 4",
+    "P = latura × latura"
+   ],
+   "Patru laturi egale.",
+   "🟥"
+  ],
+  [
+   "Un pentagon are laturile: 13, 9, 14, 6, 4 dm. Care este perimetrul?",
+   "46 dm",
+   [
+    "42 dm",
+    "47 dm",
+    "45 dm"
+   ],
+   "13 + 9 + 14 + 6 + 4 = 46 dm.",
+   "⬠"
+  ],
+  [
+   "Un patrulater are laturile de 8 cm, 11 cm, 12 cm și 8 cm. Ce perimetru are?",
+   "39 cm",
+   [
+    "31 cm",
+    "41 cm",
+    "37 cm"
+   ],
+   "8 + 11 + 12 + 8 = 39 cm.",
+   "🔷"
+  ],
+  [
+   "Un pentagon are laturile: 8, 3, 14, 14, 7 cm. Care este perimetrul?",
+   "46 cm",
+   [
+    "39 cm",
+    "47 cm",
+    "45 cm"
+   ],
+   "8 + 3 + 14 + 14 + 7 = 46 cm.",
+   "⬠"
+  ],
+  [
+   "Un teren dreptunghiular are 35 m și 25 m. Ce perimetru are?",
+   "120 m",
+   [
+    "60 m",
+    "95 m",
+    "130 m"
+   ],
+   "35 + 25 + 35 + 25 = 120 m.",
+   "🏞️"
+  ],
+  [
+   "Un pătrat are latura de 6 cm. Care este perimetrul?",
+   "24 cm",
+   [
+    "12 cm",
+    "10 cm",
+    "18 cm"
+   ],
+   "P = 4 × 6 = 24 cm.",
+   "🟥"
+  ],
+  [
+   "Un patrulater are laturile de 12 m, 5 m, 9 m și 11 m. Ce perimetru are?",
+   "37 m",
+   [
+    "26 m",
+    "39 m",
+    "35 m"
+   ],
+   "12 + 5 + 9 + 11 = 37 m.",
+   "🔷"
+  ],
+  [
+   "Un pentagon are laturile: 12, 4, 11, 3, 11 cm. Care este perimetrul?",
+   "41 cm",
+   [
+    "30 cm",
+    "42 cm",
+    "40 cm"
+   ],
+   "12 + 4 + 11 + 3 + 11 = 41 cm.",
+   "⬠"
+  ],
+  [
+   "Un pentagon are laturile: 6, 7, 11, 14, 7 m. Care este perimetrul?",
+   "45 m",
+   [
+    "38 m",
+    "46 m",
+    "44 m"
+   ],
+   "6 + 7 + 11 + 14 + 7 = 45 m.",
+   "⬠"
+  ],
+  [
+   "Un triunghi are toate laturile egale, de câte 27 m. Ce perimetru are?",
+   "81 m",
+   [
+    "108 m",
+    "30 m",
+    "54 m"
+   ],
+   "P = 3 × 27 = 81 m.",
+   "🔺"
+  ],
+  [
+   "Un teren dreptunghiular are 25 m și 9 m. Ce perimetru are?",
+   "68 m",
+   [
+    "34 m",
+    "59 m",
+    "78 m"
+   ],
+   "25 + 9 + 25 + 9 = 68 m.",
+   "🏞️"
+  ],
+  [
+   "Ce unitate folosim pentru perimetrul unei curți?",
+   "metrul",
+   [
+    "litrul",
+    "kilogramul",
+    "ora"
+   ],
+   "Lungimile mari le măsurăm în metri.",
+   "📏"
+  ],
+  [
+   "Un triunghi are toate laturile egale, de câte 30 dm. Ce perimetru are?",
+   "90 dm",
+   [
+    "120 dm",
+    "33 dm",
+    "60 dm"
+   ],
+   "P = 3 × 30 = 90 dm.",
+   "🔺"
+  ],
+  [
+   "Un pătrat are latura de 9 m. Care este perimetrul?",
+   "36 m",
+   [
+    "18 m",
+    "13 m",
+    "27 m"
+   ],
+   "P = 4 × 9 = 36 m.",
+   "🟥"
+  ],
+  [
+   "Un teren dreptunghiular are 40 m și 35 m. Ce perimetru are?",
+   "150 m",
+   [
+    "75 m",
+    "115 m",
+    "160 m"
+   ],
+   "40 + 35 + 40 + 35 = 150 m.",
+   "🏞️"
+  ],
+  [
+   "Un patrulater are laturile de 9 cm, 9 cm, 4 cm și 9 cm. Ce perimetru are?",
+   "31 cm",
+   [
+    "22 cm",
+    "33 cm",
+    "29 cm"
+   ],
+   "9 + 9 + 4 + 9 = 31 cm.",
+   "🔷"
+  ],
+  [
+   "Perimetrul dreptunghiului: adunăm…",
+   "cele două lungimi și cele două lățimi",
+   [
+    "o lungime și o lățime",
+    "doar lungimile",
+    "doar lățimile"
+   ],
+   "Dreptunghiul are 4 laturi.",
+   "▭"
+  ],
+  [
+   "Un triunghi are toate laturile egale, de câte 30 cm. Ce perimetru are?",
+   "90 cm",
+   [
+    "120 cm",
+    "33 cm",
+    "60 cm"
+   ],
+   "P = 3 × 30 = 90 cm.",
+   "🔺"
+  ],
+  [
+   "Un pentagon are laturile: 3, 7, 11, 12, 5 cm. Care este perimetrul?",
+   "38 cm",
+   [
+    "33 cm",
+    "39 cm",
+    "37 cm"
+   ],
+   "3 + 7 + 11 + 12 + 5 = 38 cm.",
+   "⬠"
+  ],
+  [
+   "Un teren dreptunghiular are 11 cm și 6 cm. Ce perimetru are?",
+   "34 cm",
+   [
+    "17 cm",
+    "28 cm",
+    "44 cm"
+   ],
+   "11 + 6 + 11 + 6 = 34 cm.",
+   "🏞️"
+  ],
+  [
+   "Un patrulater are laturile de 10 m, 8 m, 4 m și 9 m. Ce perimetru are?",
+   "31 m",
+   [
+    "22 m",
+    "33 m",
+    "29 m"
+   ],
+   "10 + 8 + 4 + 9 = 31 m.",
+   "🔷"
+  ],
+  [
+   "Un patrulater are laturile de 9 m, 4 m, 11 m și 4 m. Ce perimetru are?",
+   "28 m",
+   [
+    "24 m",
+    "30 m",
+    "26 m"
+   ],
+   "9 + 4 + 11 + 4 = 28 m.",
+   "🔷"
+  ],
+  [
+   "Un teren dreptunghiular are 35 m și 14 m. Ce perimetru are?",
+   "98 m",
+   [
+    "49 m",
+    "84 m",
+    "108 m"
+   ],
+   "35 + 14 + 35 + 14 = 98 m.",
+   "🏞️"
+  ],
+  [
+   "Un patrulater are laturile de 4 cm, 9 cm, 11 cm și 8 cm. Ce perimetru are?",
+   "32 cm",
+   [
+    "24 cm",
+    "34 cm",
+    "30 cm"
+   ],
+   "4 + 9 + 11 + 8 = 32 cm.",
+   "🔷"
+  ],
+  [
+   "Un teren dreptunghiular are 20 m și 6 m. Ce perimetru are?",
+   "52 m",
+   [
+    "26 m",
+    "46 m",
+    "62 m"
+   ],
+   "20 + 6 + 20 + 6 = 52 m.",
+   "🏞️"
+  ],
+  [
+   "Un pentagon are laturile: 10, 13, 11, 7, 12 m. Care este perimetrul?",
+   "53 m",
+   [
+    "41 m",
+    "54 m",
+    "52 m"
+   ],
+   "10 + 13 + 11 + 7 + 12 = 53 m.",
+   "⬠"
+  ],
+  [
+   "Un pătrat are latura de 20 cm. Care este perimetrul?",
+   "80 cm",
+   [
+    "40 cm",
+    "24 cm",
+    "60 cm"
+   ],
+   "P = 4 × 20 = 80 cm.",
+   "🟥"
+  ],
+  [
+   "Un patrulater are laturile de 7 dm, 7 dm, 5 dm și 4 dm. Ce perimetru are?",
+   "23 dm",
+   [
+    "19 dm",
+    "25 dm",
+    "21 dm"
+   ],
+   "7 + 7 + 5 + 4 = 23 dm.",
+   "🔷"
+  ],
+  [
+   "Un pătrat are latura de 15 m. Care este perimetrul?",
+   "60 m",
+   [
+    "30 m",
+    "19 m",
+    "45 m"
+   ],
+   "P = 4 × 15 = 60 m.",
+   "🟥"
+  ],
+  [
+   "Adevărat sau fals? Dreptunghiul cu 6 cm și 4 cm are perimetrul 20 cm.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "6 + 4 + 6 + 4 = 20 cm.",
+   "▭"
+  ],
+  [
+   "Care figură are perimetrul mai mare: pătratul cu latura de 5 cm sau triunghiul cu laturile de 5 cm?",
+   "pătratul",
+   [
+    "triunghiul",
+    "au la fel",
+    "nu se poate ști"
+   ],
+   "Pătrat: 20 cm; triunghi: 15 cm.",
+   "⚖️"
+  ],
+  [
+   "Un triunghi are toate laturile egale, de câte 5 dm. Ce perimetru are?",
+   "15 dm",
+   [
+    "20 dm",
+    "8 dm",
+    "10 dm"
+   ],
+   "P = 3 × 5 = 15 dm.",
+   "🔺"
+  ],
+  [
+   "Un pătrat are latura de 10 cm. Care este perimetrul?",
+   "40 cm",
+   [
+    "20 cm",
+    "14 cm",
+    "30 cm"
+   ],
+   "P = 4 × 10 = 40 cm.",
+   "🟥"
+  ],
+  [
+   "Un patrulater are laturile de 11 cm, 10 cm, 9 cm și 5 cm. Ce perimetru are?",
+   "35 cm",
+   [
+    "30 cm",
+    "37 cm",
+    "33 cm"
+   ],
+   "11 + 10 + 9 + 5 = 35 cm.",
+   "🔷"
+  ],
+  [
+   "Un triunghi are toate laturile egale, de câte 3 m. Ce perimetru are?",
+   "9 m",
+   [
+    "12 m",
+    "6 m",
+    "10 m"
+   ],
+   "P = 3 × 3 = 9 m.",
+   "🔺"
+  ],
+  [
+   "Un triunghi are toate laturile egale, de câte 7 m. Ce perimetru are?",
+   "21 m",
+   [
+    "28 m",
+    "10 m",
+    "14 m"
+   ],
+   "P = 3 × 7 = 21 m.",
+   "🔺"
+  ],
+  [
+   "Un teren dreptunghiular are 19 m și 12 m. Ce perimetru are?",
+   "62 m",
+   [
+    "31 m",
+    "50 m",
+    "72 m"
+   ],
+   "19 + 12 + 19 + 12 = 62 m.",
+   "🏞️"
+  ],
+  [
+   "Un pătrat are latura de 15 dm. Care este perimetrul?",
+   "60 dm",
+   [
+    "30 dm",
+    "19 dm",
+    "45 dm"
+   ],
+   "P = 4 × 15 = 60 dm.",
+   "🟥"
+  ],
+  [
+   "Un pentagon are laturile: 4, 10, 4, 12, 4 dm. Care este perimetrul?",
+   "34 dm",
+   [
+    "30 dm",
+    "35 dm",
+    "33 dm"
+   ],
+   "4 + 10 + 4 + 12 + 4 = 34 dm.",
+   "⬠"
+  ],
+  [
+   "Un teren dreptunghiular are 33 cm și 6 cm. Ce perimetru are?",
+   "78 cm",
+   [
+    "39 cm",
+    "72 cm",
+    "88 cm"
+   ],
+   "33 + 6 + 33 + 6 = 78 cm.",
+   "🏞️"
+  ],
+  [
+   "Un tablou pătrat are latura de 30 cm. Câți centimetri de ramă trebuie?",
+   "120 cm",
+   [
+    "60 cm",
+    "90 cm",
+    "34 cm"
+   ],
+   "4 × 30 = 120 cm.",
+   "🖼️"
+  ],
+  [
+   "Un pătrat are latura de 13 m. Care este perimetrul?",
+   "52 m",
+   [
+    "26 m",
+    "17 m",
+    "39 m"
+   ],
+   "P = 4 × 13 = 52 m.",
+   "🟥"
+  ],
+  [
+   "Un patrulater are laturile de 6 cm, 6 cm, 11 cm și 4 cm. Ce perimetru are?",
+   "27 cm",
+   [
+    "23 cm",
+    "29 cm",
+    "25 cm"
+   ],
+   "6 + 6 + 11 + 4 = 27 cm.",
+   "🔷"
+  ],
+  [
+   "Un pătrat are latura de 10 m. Care este perimetrul?",
+   "40 m",
+   [
+    "20 m",
+    "14 m",
+    "30 m"
+   ],
+   "P = 4 × 10 = 40 m.",
+   "🟥"
+  ],
+  [
+   "Un pentagon are laturile: 4, 5, 9, 6, 14 m. Care este perimetrul?",
+   "38 m",
+   [
+    "24 m",
+    "39 m",
+    "37 m"
+   ],
+   "4 + 5 + 9 + 6 + 14 = 38 m.",
+   "⬠"
+  ],
+  [
+   "Un patrulater are laturile de 10 dm, 4 dm, 9 dm și 9 dm. Ce perimetru are?",
+   "32 dm",
+   [
+    "23 dm",
+    "34 dm",
+    "30 dm"
+   ],
+   "10 + 4 + 9 + 9 = 32 dm.",
+   "🔷"
+  ],
+  [
+   "Un pătrat are latura de 25 dm. Care este perimetrul?",
+   "100 dm",
+   [
+    "50 dm",
+    "29 dm",
+    "75 dm"
+   ],
+   "P = 4 × 25 = 100 dm.",
+   "🟥"
+  ],
+  [
+   "Un pentagon are laturile: 11, 11, 4, 4, 7 cm. Care este perimetrul?",
+   "37 cm",
+   [
+    "30 cm",
+    "38 cm",
+    "36 cm"
+   ],
+   "11 + 11 + 4 + 4 + 7 = 37 cm.",
+   "⬠"
+  ],
+  [
+   "Ion aleargă o dată în jurul unui teren pătrat cu latura de 20 m. Câți metri aleargă?",
+   "80 m",
+   [
+    "40 m",
+    "24 m",
+    "60 m"
+   ],
+   "4 × 20 = 80 m.",
+   "🏃"
+  ],
+  [
+   "Un teren dreptunghiular are 10 cm și 5 cm. Ce perimetru are?",
+   "30 cm",
+   [
+    "15 cm",
+    "25 cm",
+    "40 cm"
+   ],
+   "10 + 5 + 10 + 5 = 30 cm.",
+   "🏞️"
+  ],
+  [
+   "Un pentagon are laturile: 14, 13, 9, 3, 10 m. Care este perimetrul?",
+   "49 m",
+   [
+    "39 m",
+    "50 m",
+    "48 m"
+   ],
+   "14 + 13 + 9 + 3 + 10 = 49 m.",
+   "⬠"
+  ],
+  [
+   "Adevărat sau fals? Dreptunghiul cu 6 cm și 4 cm are perimetrul 10 cm.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "10 cm e doar o lungime plus o lățime; P = 20 cm.",
+   "▭"
+  ],
+  [
+   "Un teren dreptunghiular are 18 cm și 8 cm. Ce perimetru are?",
+   "52 cm",
+   [
+    "26 cm",
+    "44 cm",
+    "62 cm"
+   ],
+   "18 + 8 + 18 + 8 = 52 cm.",
+   "🏞️"
+  ],
+  [
+   "Un triunghi are toate laturile egale, de câte 14 m. Ce perimetru are?",
+   "42 m",
+   [
+    "56 m",
+    "17 m",
+    "28 m"
+   ],
+   "P = 3 × 14 = 42 m.",
+   "🔺"
+  ]
+ ],
+ "greu": [
+  [
+   "Un pătrat are perimetrul de 24 cm. Cât măsoară latura?",
+   "6 cm",
+   [
+    "12 cm",
+    "10 cm",
+    "20 cm"
+   ],
+   "l = 24 : 4 = 6 cm.",
+   "🟥"
+  ],
+  [
+   "O grădină dreptunghiulară are laturile de 26 m și 11 m. Gardul are o poartă de 2 m. Câți metri de gard trebuie?",
+   "72 m",
+   [
+    "74 m",
+    "76 m",
+    "35 m"
+   ],
+   "P = 74 m; fără poartă: 74 − 2 = 72 m.",
+   "🚪"
+  ],
+  [
+   "Un triunghi are perimetrul 30 cm. Două laturi au 9 cm și 7 cm. Cât are a treia?",
+   "14 cm",
+   [
+    "16 cm",
+    "21 cm",
+    "23 cm"
+   ],
+   "30 − 9 − 7 = 14 cm.",
+   "🔺"
+  ],
+  [
+   "O grădină dreptunghiulară are laturile de 20 m și 16 m. Gardul are o poartă de 2 m. Câți metri de gard trebuie?",
+   "70 m",
+   [
+    "72 m",
+    "74 m",
+    "34 m"
+   ],
+   "P = 72 m; fără poartă: 72 − 2 = 70 m.",
+   "🚪"
+  ],
+  [
+   "Un dreptunghi are lungimea de 3 ori mai mare decât lățimea de 4 cm. Ce perimetru are?",
+   "32 cm",
+   [
+    "16 cm",
+    "28 cm",
+    "48 cm"
+   ],
+   "Lungimea 12 cm; 12 + 4 + 12 + 4 = 32 cm.",
+   "▭"
+  ],
+  [
+   "Un pătrat are perimetrul de 60 dm. Cât măsoară latura?",
+   "15 dm",
+   [
+    "30 dm",
+    "19 dm",
+    "56 dm"
+   ],
+   "l = 60 : 4 = 15 dm.",
+   "🟥"
+  ],
+  [
+   "Un dreptunghi are perimetrul 60 m și lungimea 18 m. Cât măsoară lățimea?",
+   "12 m",
+   [
+    "42 m",
+    "24 m",
+    "6 m"
+   ],
+   "Două lungimi: 36; rămân 24 pentru două lățimi; 24 : 2 = 12 m.",
+   "▭"
+  ],
+  [
+   "Un dreptunghi are perimetrul 58 m și lungimea 16 m. Cât măsoară lățimea?",
+   "13 m",
+   [
+    "42 m",
+    "26 m",
+    "3 m"
+   ],
+   "Două lungimi: 32; rămân 26 pentru două lățimi; 26 : 2 = 13 m.",
+   "▭"
+  ],
+  [
+   "Două pătrate cu latura de 5 dm, lipite pe o latură, formează un dreptunghi. Ce perimetru are dreptunghiul?",
+   "30 dm",
+   [
+    "40 dm",
+    "20 dm",
+    "35 dm"
+   ],
+   "Dreptunghiul are 10 dm și 5 dm: 10 + 5 + 10 + 5 = 30 dm.",
+   "▭"
+  ],
+  [
+   "Două pătrate cu latura de 2 cm, lipite pe o latură, formează un dreptunghi. Ce perimetru are dreptunghiul?",
+   "12 cm",
+   [
+    "16 cm",
+    "8 cm",
+    "14 cm"
+   ],
+   "Dreptunghiul are 4 cm și 2 cm: 4 + 2 + 4 + 2 = 12 cm.",
+   "▭"
+  ],
+  [
+   "O grădină dreptunghiulară are laturile de 11 m și 5 m. Gardul are o poartă de 2 m. Câți metri de gard trebuie?",
+   "30 m",
+   [
+    "32 m",
+    "34 m",
+    "14 m"
+   ],
+   "P = 32 m; fără poartă: 32 − 2 = 30 m.",
+   "🚪"
+  ],
+  [
+   "Două pătrate cu latura de 2 dm, lipite pe o latură, formează un dreptunghi. Ce perimetru are dreptunghiul?",
+   "12 dm",
+   [
+    "16 dm",
+    "8 dm",
+    "14 dm"
+   ],
+   "Dreptunghiul are 4 dm și 2 dm: 4 + 2 + 4 + 2 = 12 dm.",
+   "▭"
+  ],
+  [
+   "O grădină dreptunghiulară are laturile de 11 m și 9 m. Gardul are o poartă de 1 m. Câți metri de gard trebuie?",
+   "39 m",
+   [
+    "40 m",
+    "41 m",
+    "19 m"
+   ],
+   "P = 40 m; fără poartă: 40 − 1 = 39 m.",
+   "🚪"
+  ],
+  [
+   "Adevărat sau fals? Două figuri diferite pot avea același perimetru.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Ex.: pătratul de 4 cm și dreptunghiul de 6 cm și 2 cm au 16 cm.",
+   "⚖️"
+  ],
+  [
+   "O grădină dreptunghiulară are laturile de 28 m și 6 m. Gardul are o poartă de 2 m. Câți metri de gard trebuie?",
+   "66 m",
+   [
+    "68 m",
+    "70 m",
+    "32 m"
+   ],
+   "P = 68 m; fără poartă: 68 − 2 = 66 m.",
+   "🚪"
+  ],
+  [
+   "Un pătrat are perimetrul de 100 cm. Cât măsoară latura?",
+   "25 cm",
+   [
+    "50 cm",
+    "29 cm",
+    "96 cm"
+   ],
+   "l = 100 : 4 = 25 cm.",
+   "🟥"
+  ],
+  [
+   "Un triunghi are perimetrul 32 dm. Două laturi au 11 dm și 7 dm. Cât are a treia?",
+   "14 dm",
+   [
+    "18 dm",
+    "21 dm",
+    "25 dm"
+   ],
+   "32 − 11 − 7 = 14 dm.",
+   "🔺"
+  ],
+  [
+   "Adevărat sau fals? Pătratul cu perimetrul 28 cm are latura de 8 cm.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "28 : 4 = 7 cm.",
+   "🟥"
+  ],
+  [
+   "Care dreptunghi are perimetrul cel mai mare?",
+   "9 cm și 1 cm",
+   [
+    "5 cm și 3 cm",
+    "4 cm și 4 cm",
+    "6 cm și 2 cm"
+   ],
+   "Perimetrele: 20 cm, 16 cm, 16 cm, 16 cm.",
+   "⚖️"
+  ],
+  [
+   "Un triunghi are perimetrul 20 m. Două laturi au 4 m și 6 m. Cât are a treia?",
+   "10 m",
+   [
+    "16 m",
+    "14 m",
+    "11 m"
+   ],
+   "20 − 4 − 6 = 10 m.",
+   "🔺"
+  ],
+  [
+   "Un pătrat are perimetrul de 16 dm. Cât măsoară latura?",
+   "4 dm",
+   [
+    "8 dm",
+    "12 dm",
+    "9 dm"
+   ],
+   "l = 16 : 4 = 4 dm.",
+   "🟥"
+  ],
+  [
+   "Un triunghi are perimetrul 19 dm. Două laturi au 5 dm și 4 dm. Cât are a treia?",
+   "10 dm",
+   [
+    "9 dm",
+    "14 dm",
+    "15 dm"
+   ],
+   "19 − 5 − 4 = 10 dm.",
+   "🔺"
+  ],
+  [
+   "Un triunghi are perimetrul 22 cm. Două laturi au 4 cm și 10 cm. Cât are a treia?",
+   "8 cm",
+   [
+    "14 cm",
+    "18 cm",
+    "12 cm"
+   ],
+   "22 − 4 − 10 = 8 cm.",
+   "🔺"
+  ],
+  [
+   "Două pătrate cu latura de 14 cm, lipite pe o latură, formează un dreptunghi. Ce perimetru are dreptunghiul?",
+   "84 cm",
+   [
+    "112 cm",
+    "56 cm",
+    "98 cm"
+   ],
+   "Dreptunghiul are 28 cm și 14 cm: 28 + 14 + 28 + 14 = 84 cm.",
+   "▭"
+  ],
+  [
+   "Un pătrat și un triunghi cu laturi egale au același perimetru, 24 cm. Cât are latura triunghiului?",
+   "8 cm",
+   [
+    "6 cm",
+    "12 cm",
+    "24 cm"
+   ],
+   "24 : 3 = 8 cm.",
+   "🔺"
+  ],
+  [
+   "Două pătrate cu latura de 9 cm, lipite pe o latură, formează un dreptunghi. Ce perimetru are dreptunghiul?",
+   "54 cm",
+   [
+    "72 cm",
+    "36 cm",
+    "63 cm"
+   ],
+   "Dreptunghiul are 18 cm și 9 cm: 18 + 9 + 18 + 9 = 54 cm.",
+   "▭"
+  ],
+  [
+   "Un pătrat are perimetrul de 20 dm. Cât măsoară latura?",
+   "5 dm",
+   [
+    "10 dm",
+    "9 dm",
+    "16 dm"
+   ],
+   "l = 20 : 4 = 5 dm.",
+   "🟥"
+  ],
+  [
+   "Două pătrate cu latura de 6 dm, lipite pe o latură, formează un dreptunghi. Ce perimetru are dreptunghiul?",
+   "36 dm",
+   [
+    "48 dm",
+    "24 dm",
+    "42 dm"
+   ],
+   "Dreptunghiul are 12 dm și 6 dm: 12 + 6 + 12 + 6 = 36 dm.",
+   "▭"
+  ],
+  [
+   "Un triunghi are perimetrul 27 cm. Două laturi au 15 cm și 8 cm. Cât are a treia?",
+   "4 cm",
+   [
+    "23 cm",
+    "12 cm",
+    "19 cm"
+   ],
+   "27 − 15 − 8 = 4 cm.",
+   "🔺"
+  ],
+  [
+   "Un dreptunghi are perimetrul 34 m și lungimea 11 m. Cât măsoară lățimea?",
+   "6 m",
+   [
+    "23 m",
+    "12 m",
+    "5 m"
+   ],
+   "Două lungimi: 22; rămân 12 pentru două lățimi; 12 : 2 = 6 m.",
+   "▭"
+  ],
+  [
+   "Un dreptunghi are perimetrul 30 dm și lungimea 8 dm. Cât măsoară lățimea?",
+   "7 dm",
+   [
+    "22 dm",
+    "14 dm",
+    "1 dm"
+   ],
+   "Două lungimi: 16; rămân 14 pentru două lățimi; 14 : 2 = 7 dm.",
+   "▭"
+  ],
+  [
+   "Un pătrat are perimetrul de 28 dm. Cât măsoară latura?",
+   "7 dm",
+   [
+    "14 dm",
+    "11 dm",
+    "24 dm"
+   ],
+   "l = 28 : 4 = 7 dm.",
+   "🟥"
+  ],
+  [
+   "Un dreptunghi are perimetrul 40 dm și lungimea 15 dm. Cât măsoară lățimea?",
+   "5 dm",
+   [
+    "25 dm",
+    "10 dm",
+    "20 dm"
+   ],
+   "Două lungimi: 30; rămân 10 pentru două lățimi; 10 : 2 = 5 dm.",
+   "▭"
+  ],
+  [
+   "Un dreptunghi are perimetrul 16 m și lungimea 6 m. Cât măsoară lățimea?",
+   "2 m",
+   [
+    "10 m",
+    "4 m",
+    "8 m"
+   ],
+   "Două lungimi: 12; rămân 4 pentru două lățimi; 4 : 2 = 2 m.",
+   "▭"
+  ],
+  [
+   "Două pătrate cu latura de 15 m, lipite pe o latură, formează un dreptunghi. Ce perimetru are dreptunghiul?",
+   "90 m",
+   [
+    "120 m",
+    "60 m",
+    "105 m"
+   ],
+   "Dreptunghiul are 30 m și 15 m: 30 + 15 + 30 + 15 = 90 m.",
+   "▭"
+  ],
+  [
+   "Un dreptunghi are perimetrul 20 dm și lungimea 6 dm. Cât măsoară lățimea?",
+   "4 dm",
+   [
+    "14 dm",
+    "8 dm",
+    "2 dm"
+   ],
+   "Două lungimi: 12; rămân 8 pentru două lățimi; 8 : 2 = 4 dm.",
+   "▭"
+  ],
+  [
+   "O sârmă de 20 cm se îndoaie într-un dreptunghi cu lungimea de 6 cm. Cât e lățimea?",
+   "4 cm",
+   [
+    "14 cm",
+    "8 cm",
+    "10 cm"
+   ],
+   "20 − 12 = 8; 8 : 2 = 4 cm.",
+   "➰"
+  ],
+  [
+   "Două pătrate cu latura de 13 m, lipite pe o latură, formează un dreptunghi. Ce perimetru are dreptunghiul?",
+   "78 m",
+   [
+    "104 m",
+    "52 m",
+    "91 m"
+   ],
+   "Dreptunghiul are 26 m și 13 m: 26 + 13 + 26 + 13 = 78 m.",
+   "▭"
+  ],
+  [
+   "O grădină dreptunghiulară are laturile de 11 m și 9 m. Gardul are o poartă de 3 m. Câți metri de gard trebuie?",
+   "37 m",
+   [
+    "40 m",
+    "43 m",
+    "17 m"
+   ],
+   "P = 40 m; fără poartă: 40 − 3 = 37 m.",
+   "🚪"
+  ],
+  [
+   "Un triunghi are perimetrul 28 cm. Două laturi au 5 cm și 15 cm. Cât are a treia?",
+   "8 cm",
+   [
+    "20 cm",
+    "23 cm",
+    "13 cm"
+   ],
+   "28 − 5 − 15 = 8 cm.",
+   "🔺"
+  ],
+  [
+   "O grădină dreptunghiulară are laturile de 26 m și 7 m. Gardul are o poartă de 2 m. Câți metri de gard trebuie?",
+   "64 m",
+   [
+    "66 m",
+    "68 m",
+    "31 m"
+   ],
+   "P = 66 m; fără poartă: 66 − 2 = 64 m.",
+   "🚪"
+  ],
+  [
+   "Două pătrate cu latura de 7 m, lipite pe o latură, formează un dreptunghi. Ce perimetru are dreptunghiul?",
+   "42 m",
+   [
+    "56 m",
+    "28 m",
+    "49 m"
+   ],
+   "Dreptunghiul are 14 m și 7 m: 14 + 7 + 14 + 7 = 42 m.",
+   "▭"
+  ],
+  [
+   "Un pătrat are perimetrul de 80 cm. Cât măsoară latura?",
+   "20 cm",
+   [
+    "40 cm",
+    "24 cm",
+    "76 cm"
+   ],
+   "l = 80 : 4 = 20 cm.",
+   "🟥"
+  ],
+  [
+   "O grădină dreptunghiulară are laturile de 18 m și 17 m. Gardul are o poartă de 3 m. Câți metri de gard trebuie?",
+   "67 m",
+   [
+    "70 m",
+    "73 m",
+    "32 m"
+   ],
+   "P = 70 m; fără poartă: 70 − 3 = 67 m.",
+   "🚪"
+  ],
+  [
+   "Un dreptunghi are perimetrul 26 dm și lungimea 7 dm. Cât măsoară lățimea?",
+   "6 dm",
+   [
+    "19 dm",
+    "12 dm",
+    "1 dm"
+   ],
+   "Două lungimi: 14; rămân 12 pentru două lățimi; 12 : 2 = 6 dm.",
+   "▭"
+  ],
+  [
+   "Un pătrat are perimetrul de 16 m. Cât măsoară latura?",
+   "4 m",
+   [
+    "8 m",
+    "12 m",
+    "9 m"
+   ],
+   "l = 16 : 4 = 4 m.",
+   "🟥"
+  ],
+  [
+   "O grădină dreptunghiulară are laturile de 24 m și 5 m. Gardul are o poartă de 1 m. Câți metri de gard trebuie?",
+   "57 m",
+   [
+    "58 m",
+    "59 m",
+    "28 m"
+   ],
+   "P = 58 m; fără poartă: 58 − 1 = 57 m.",
+   "🚪"
+  ],
+  [
+   "Cu 36 m de gard îngrădim un teren pătrat. Cât are o latură?",
+   "9 m",
+   [
+    "6 m",
+    "12 m",
+    "18 m"
+   ],
+   "36 : 4 = 9 m.",
+   "🏡"
+  ],
+  [
+   "Un triunghi are perimetrul 26 m. Două laturi au 7 m și 9 m. Cât are a treia?",
+   "10 m",
+   [
+    "16 m",
+    "19 m",
+    "17 m"
+   ],
+   "26 − 7 − 9 = 10 m.",
+   "🔺"
+  ],
+  [
+   "Un dreptunghi are perimetrul 30 dm și lungimea 12 dm. Cât măsoară lățimea?",
+   "3 dm",
+   [
+    "18 dm",
+    "6 dm",
+    "9 dm"
+   ],
+   "Două lungimi: 24; rămân 6 pentru două lățimi; 6 : 2 = 3 dm.",
+   "▭"
+  ],
+  [
+   "O grădină dreptunghiulară are laturile de 17 m și 13 m. Gardul are o poartă de 3 m. Câți metri de gard trebuie?",
+   "57 m",
+   [
+    "60 m",
+    "63 m",
+    "27 m"
+   ],
+   "P = 60 m; fără poartă: 60 − 3 = 57 m.",
+   "🚪"
+  ],
+  [
+   "Un triunghi are perimetrul 31 m. Două laturi au 15 m și 12 m. Cât are a treia?",
+   "4 m",
+   [
+    "27 m",
+    "16 m",
+    "19 m"
+   ],
+   "31 − 15 − 12 = 4 m.",
+   "🔺"
+  ],
+  [
+   "Două pătrate cu latura de 13 cm, lipite pe o latură, formează un dreptunghi. Ce perimetru are dreptunghiul?",
+   "78 cm",
+   [
+    "104 cm",
+    "52 cm",
+    "91 cm"
+   ],
+   "Dreptunghiul are 26 cm și 13 cm: 26 + 13 + 26 + 13 = 78 cm.",
+   "▭"
+  ],
+  [
+   "Un triunghi are perimetrul 29 dm. Două laturi au 14 dm și 11 dm. Cât are a treia?",
+   "4 dm",
+   [
+    "25 dm",
+    "15 dm",
+    "18 dm"
+   ],
+   "29 − 14 − 11 = 4 dm.",
+   "🔺"
+  ],
+  [
+   "Un dreptunghi are perimetrul 20 cm și lungimea 7 cm. Cât măsoară lățimea?",
+   "3 cm",
+   [
+    "13 cm",
+    "6 cm",
+    "4 cm"
+   ],
+   "Două lungimi: 14; rămân 6 pentru două lățimi; 6 : 2 = 3 cm.",
+   "▭"
+  ],
+  [
+   "Dublăm latura unui pătrat de 5 cm. Ce se întâmplă cu perimetrul?",
+   "se dublează: 40 cm",
+   [
+    "rămâne 20 cm",
+    "crește cu 5 cm",
+    "devine 25 cm"
+   ],
+   "4 × 10 = 40 cm.",
+   "🟥"
+  ]
+ ]
+}

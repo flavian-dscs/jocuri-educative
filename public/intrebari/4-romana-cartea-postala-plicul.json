@@ -1,0 +1,1618 @@
+{
+ "id": "4-romana-cartea-postala-plicul",
+ "titlu": "Cartea poștală și plicul: datele destinatarului",
+ "clasa": 4,
+ "materie": "romana",
+ "usor": [
+  [
+   "Cine este destinatarul?",
+   "cel care primește",
+   [
+    "cel care scrie și trimite scrisoarea",
+    "poștașul care duce scrisoarea",
+    "vânzătorul de timbre de la poștă"
+   ],
+   "Destinatarul primește scrisoarea."
+  ],
+  [
+   "Cine este expeditorul?",
+   "cel care trimite",
+   [
+    "cel care primește scrisoarea acasă",
+    "poștașul care o duce la ușă",
+    "cel care vinde plicuri"
+   ],
+   "Expeditorul trimite scrisoarea."
+  ],
+  [
+   "Mihai îi trimite o scrisoare verișoarei lui, Carla. Cine este destinatarul?",
+   "Carla",
+   [
+    "Mihai, cel care scrie scrisoarea",
+    "poștașul din satul Carlei",
+    "mama lui Mihai, care o duce la poștă"
+   ],
+   "Carla o primește."
+  ],
+  [
+   "Mihai îi trimite o scrisoare Carlei. Cine este expeditorul?",
+   "Mihai",
+   [
+    "Carla, verișoara care o primește",
+    "poștașul care o duce",
+    "bunica lor"
+   ],
+   "Mihai o trimite."
+  ],
+  [
+   "Unde lipim timbrul pe plic?",
+   "sus, în dreapta",
+   [
+    "jos, în stânga, lângă margine",
+    "în mijlocul plicului",
+    "pe spatele plicului, la lipitură"
+   ],
+   "Timbrul stă sus, în dreapta."
+  ],
+  [
+   "Unde scriem pe plic datele destinatarului?",
+   "jos, în dreapta",
+   [
+    "sus, în stânga, lângă margine",
+    "pe spatele plicului",
+    "în mijloc, peste timbru"
+   ],
+   "Destinatarul: jos, în dreapta."
+  ],
+  [
+   "Unde scriem pe plic datele expeditorului?",
+   "sus, în stânga",
+   [
+    "jos, în dreapta, mare",
+    "peste timbru, ca să se vadă",
+    "nicăieri, nu e nevoie"
+   ],
+   "Expeditorul: sus, în stânga sau pe spate."
+  ],
+  [
+   "De ce scriem pe plic și datele expeditorului?",
+   "ca scrisoarea să se poată întoarce",
+   [
+    "ca poștașul să ne viziteze",
+    "ca să arate mai frumos plicul",
+    "ca destinatarul să ne sune"
+   ],
+   "Dacă nu poate fi dată, se întoarce."
+  ],
+  [
+   "Ce arată timbrul lipit pe plic?",
+   "că transportul e plătit",
+   [
+    "numele celui care primește",
+    "ce scrie în scrisoare",
+    "ziua de naștere a expeditorului"
+   ],
+   "Timbrul plătește drumul scrisorii."
+  ],
+  [
+   "Ce pune poșta peste timbru?",
+   "o ștampilă",
+   [
+    "un autocolant cu flori",
+    "o semnătură a poștașului",
+    "un bilet de tren"
+   ],
+   "Ștampila arată că timbrul a fost folosit."
+  ],
+  [
+   "Ce scriem pe primul rând al adresei?",
+   "numele și prenumele",
+   [
+    "codul poștal din șase cifre",
+    "strada și numărul casei",
+    "localitatea și județul"
+   ],
+   "Primul rând: cine primește."
+  ],
+  [
+   "Ce scriem pe al doilea rând al adresei?",
+   "strada și numărul",
+   [
+    "numele și prenumele destinatarului",
+    "codul poștal al localității",
+    "țara în care locuiește"
+   ],
+   "După nume vine strada."
+  ],
+  [
+   "Câte cifre are un cod poștal din România?",
+   "șase",
+   [
+    "patru",
+    "cinci",
+    "zece"
+   ],
+   "Codul poștal are șase cifre."
+  ],
+  [
+   "Care cod poștal are numărul corect de cifre?",
+   "400123",
+   [
+    "40012",
+    "4001234",
+    "4001"
+   ],
+   "Șase cifre: 400123."
+  ],
+  [
+   "Ce înseamnă prescurtarea „sc.” din adresă?",
+   "scara",
+   [
+    "școala",
+    "sectorul",
+    "strada"
+   ],
+   "„sc.” vine de la scara blocului."
+  ],
+  [
+   "Ce înseamnă prescurtarea „et.” din adresă?",
+   "etajul",
+   [
+    "eticheta",
+    "etapa",
+    "Europa"
+   ],
+   "„et.” vine de la etaj."
+  ],
+  [
+   "Ce înseamnă prescurtarea „ap.” din adresă?",
+   "apartamentul",
+   [
+    "aprilie",
+    "apa",
+    "aparatul"
+   ],
+   "„ap.” vine de la apartament."
+  ],
+  [
+   "Ce înseamnă prescurtarea „bl.” din adresă?",
+   "blocul",
+   [
+    "blondul",
+    "bloguri",
+    "blana"
+   ],
+   "„bl.” vine de la bloc."
+  ],
+  [
+   "Ce înseamnă prescurtarea „nr.” din adresă?",
+   "numărul",
+   [
+    "noroc",
+    "nordul",
+    "noiembrie"
+   ],
+   "„nr.” vine de la număr."
+  ],
+  [
+   "Ce înseamnă prescurtarea „str.” din adresă?",
+   "strada",
+   [
+    "strofa",
+    "străinul",
+    "strămoșul"
+   ],
+   "„str.” vine de la stradă."
+  ],
+  [
+   "Ce înseamnă prescurtarea „jud.” din adresă?",
+   "județul",
+   [
+    "judecătorul",
+    "jucăria",
+    "jumătatea"
+   ],
+   "„jud.” vine de la județ."
+  ],
+  [
+   "Ce semn punem după o prescurtare, ca „bl”?",
+   "punct",
+   [
+    "virgulă",
+    "linie",
+    "semnul întrebării"
+   ],
+   "Prescurtarea se scrie cu punct: bl."
+  ],
+  [
+   "În ce parte a cărții poștale scriem mesajul?",
+   "în stânga",
+   [
+    "în dreapta, sub timbru",
+    "pe partea cu imaginea",
+    "pe margine, de jur împrejur"
+   ],
+   "Mesajul: în jumătatea din stânga."
+  ],
+  [
+   "În ce parte a cărții poștale scriem adresa?",
+   "în dreapta",
+   [
+    "în stânga, sub mesaj",
+    "peste imagine",
+    "nicăieri, nu e nevoie"
+   ],
+   "Adresa: în dreapta, sub timbru."
+  ],
+  [
+   "Ce e pe fața cărții poștale?",
+   "o imagine",
+   [
+    "adresa destinatarului",
+    "timbrul și ștampila",
+    "mesajul întreg"
+   ],
+   "Fața are o fotografie sau un desen."
+  ],
+  [
+   "Ce scriem primul, sus, în mesajul cărții poștale?",
+   "localitatea și data",
+   [
+    "semnătura de la final",
+    "formula de încheiere",
+    "numele poștașului"
+   ],
+   "Mesajul începe cu locul și data."
+  ],
+  [
+   "Ce scriem la sfârșitul mesajului?",
+   "semnătura",
+   [
+    "localitatea și data",
+    "codul poștal",
+    "adresa destinatarului"
+   ],
+   "Mesajul se încheie cu semnătura."
+  ],
+  [
+   "Ce are de obicei plicul și nu are cartea poștală?",
+   "o scrisoare înăuntru",
+   [
+    "un timbru lipit sus",
+    "adresa destinatarului",
+    "o imagine pe față"
+   ],
+   "Cartea poștală nu se pune în plic."
+  ],
+  [
+   "Poștașul îl cunoaște pe fiecare destinatar.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Poștașul se ghidează doar după ce ai scris."
+  ],
+  [
+   "Scrisoarea cu adresa greșită poate ajunge la altcineva.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "O singură greșeală o poate trimite greșit."
+  ],
+  [
+   "Pe ce rând scriem localitatea și județul?",
+   "pe al treilea",
+   [
+    "pe primul",
+    "pe al doilea",
+    "nicăieri"
+   ],
+   "După nume și stradă."
+  ],
+  [
+   "Ce arată codul poștal?",
+   "zona exactă, pentru poștă",
+   [
+    "numărul de telefon",
+    "vârsta destinatarului",
+    "prețul timbrului"
+   ],
+   "Codul ajută scrisoarea să ajungă repede."
+  ],
+  [
+   "Bunicul locuiește într-un sat. Ce trebuie să scriem în plus în adresă?",
+   "comuna",
+   [
+    "sectorul",
+    "țara",
+    "blocul"
+   ],
+   "La sat scriem satul și comuna."
+  ],
+  [
+   "Destinatarul locuiește în București. Ce scriem în loc de județ?",
+   "sectorul",
+   [
+    "comuna",
+    "satul",
+    "țara"
+   ],
+   "București are sectoare."
+  ],
+  [
+   "Trimiți o scrisoare în Italia. Ce scrii pe ultimul rând?",
+   "Italia",
+   [
+    "România",
+    "codul tău",
+    "numele tău"
+   ],
+   "Țara se scrie pe ultimul rând."
+  ],
+  [
+   "În căsuța „Prenume”, ce scrii pentru bunica Elena Pop?",
+   "Elena",
+   [
+    "Pop",
+    "Elena Pop",
+    "bunica"
+   ],
+   "Prenumele este Elena."
+  ],
+  [
+   "În căsuța „Nume”, ce scrii pentru bunica Elena Pop?",
+   "Pop",
+   [
+    "Elena",
+    "bunica",
+    "Pop Elena"
+   ],
+   "Numele de familie este Pop."
+  ],
+  [
+   "În căsuța „Prenume”, ce scrii pentru bunicul Petre Stoica?",
+   "Petre",
+   [
+    "Stoica",
+    "bunicul",
+    "Petre Stoica"
+   ],
+   "Prenumele este Petre."
+  ],
+  [
+   "Ce înseamnă o steluță lângă o căsuță din formular?",
+   "căsuța e obligatorie",
+   [
+    "căsuța e opțională",
+    "căsuța e frumoasă",
+    "căsuța e greșită"
+   ],
+   "Steluța arată câmpul obligatoriu."
+  ],
+  [
+   "Ce faci înainte să apeși „Trimite”?",
+   "recitesc fiecare căsuță",
+   [
+    "apăs de mai multe ori",
+    "închid calculatorul",
+    "șterg tot"
+   ],
+   "Verificăm fiecare informație."
+  ],
+  [
+   "Un joc de pe telefon îți cere adresa de acasă. Ce faci?",
+   "spun unui părinte",
+   [
+    "o scriu repede",
+    "scriu adresa unui vecin",
+    "scriu și telefonul"
+   ],
+   "Adresa e o dată personală."
+  ],
+  [
+   "Ce sunt adresa și numărul de telefon?",
+   "date personale",
+   [
+    "jocuri",
+    "cărți",
+    "glume"
+   ],
+   "Nu le dăm oricui."
+  ],
+  [
+   "Cu cine completăm un formular pe calculator?",
+   "cu părinții",
+   [
+    "singuri, fără să spunem",
+    "cu un străin de pe internet",
+    "cu un joc"
+   ],
+   "Formularele se completează împreună cu un adult."
+  ],
+  [
+   "Ce scrii în căsuța „Către” a unui email?",
+   "adresa celui care primește",
+   [
+    "adresa mea",
+    "titlul mesajului",
+    "semnătura"
+   ],
+   "„Către” e pentru destinatar."
+  ],
+  [
+   "Ce trebuie să conțină adresa unui om care stă la bloc?",
+   "blocul, scara, apartamentul",
+   [
+    "doar strada",
+    "doar numele",
+    "doar orașul"
+   ],
+   "Poștașul găsește ușa potrivită."
+  ],
+  [
+   "Ce e greșit în rândul: „Pentru bunica”?",
+   "lipsește numele ei",
+   [
+    "e prea lung",
+    "are virgulă",
+    "nu are greșeli"
+   ],
+   "Poștașul nu știe cine e bunica."
+  ],
+  [
+   "Cum scriem corect numele destinatarului?",
+   "Elena Pop",
+   [
+    "Pentru bunica mea dragă",
+    "bunica",
+    "Bunicuța"
+   ],
+   "Numele și prenumele, nu „bunica”."
+  ],
+  [
+   "Ce se întâmplă dacă scrii codul poștal cu o cifră greșită?",
+   "scrisoarea poate pleca în altă zonă",
+   [
+    "scrisoarea ajunge mai repede",
+    "nu se întâmplă nimic",
+    "timbrul se dezlipește"
+   ],
+   "Codul arată zona."
+  ],
+  [
+   "Ce înseamnă „localitate”?",
+   "orașul sau satul",
+   [
+    "strada",
+    "blocul",
+    "etajul"
+   ],
+   "Localitatea e orașul sau satul."
+  ],
+  [
+   "Unde ducem scrisoarea ca să plece?",
+   "la poștă sau în cutia poștală",
+   [
+    "la bibliotecă",
+    "la magazin",
+    "la școală"
+   ],
+   "Poșta o duce mai departe."
+  ],
+  [
+   "Cine duce scrisoarea până la ușa destinatarului?",
+   "poștașul",
+   [
+    "expeditorul",
+    "bibliotecarul",
+    "vânzătorul"
+   ],
+   "Poștașul aduce scrisorile."
+  ]
+ ],
+ "normal": [
+  [
+   "Care este ordinea rândurilor la adresa destinatarului?",
+   "nume; stradă și număr; localitate și județ; cod",
+   [
+    "cod; nume; stradă și număr; localitate și județ, la sfârșit",
+    "stradă; cod; nume; județ",
+    "localitate; nume; cod; stradă"
+   ],
+   "Ordinea e fixă, de la persoană la zonă."
+  ],
+  [
+   "Care rând e corect pe plic, la destinatar?",
+   "Elena Pop",
+   [
+    "Pentru bunica Elena, de la Ana",
+    "Bunica mea dragă",
+    "Elena, bunica, Pop"
+   ],
+   "Primul rând: numele și prenumele."
+  ],
+  [
+   "Care adresă e scrisă corect, pe al doilea rând?",
+   "Str. Florilor, nr. 12, bl. A2, sc. B, ap. 14",
+   [
+    "Florilor 12 A2 B 14, la blocul de lângă parcul mare",
+    "strada aceea de lângă parc",
+    "la blocul cu flori"
+   ],
+   "Cu prescurtări, cu punct."
+  ],
+  [
+   "Ce scrii sus, în stânga, pe plicul pentru bunic?",
+   "datele mele, ale expeditorului",
+   [
+    "datele bunicului, destinatarul",
+    "timbrul și ștampila",
+    "mesajul pentru bunic"
+   ],
+   "Expeditorul sus, în stânga."
+  ],
+  [
+   "Ce greșeală e: timbrul jos, în stânga, și destinatarul sus, în dreapta?",
+   "locurile inversate",
+   [
+    "codul incomplet",
+    "„Pentru bunica”",
+    "date personale oricui"
+   ],
+   "Timbrul sus-dreapta, destinatarul jos-dreapta."
+  ],
+  [
+   "Ce greșeală e: codul poștal „51003”?",
+   "codul incomplet",
+   [
+    "locurile inversate",
+    "prenumele greșit",
+    "nicio greșeală"
+   ],
+   "Codul are doar 5 cifre, trebuie 6."
+  ],
+  [
+   "Ce greșeală e: „Pentru bunica, în satul ei”?",
+   "lipsesc numele și adresa exactă",
+   [
+    "timbrul e inversat",
+    "codul e prea lung",
+    "nu e nicio greșeală"
+   ],
+   "Poștașul nu o poate găsi."
+  ],
+  [
+   "Ce rând lipsește din adresa: „Elena Pop / Str. Teilor, nr. 5 / 410200”?",
+   "localitatea și județul",
+   [
+    "numele",
+    "strada",
+    "codul"
+   ],
+   "Lipsește al treilea rând."
+  ],
+  [
+   "Ce rând lipsește din adresa: „Str. Teilor, nr. 5 / Oradea, jud. Bihor / 410200”?",
+   "numele și prenumele",
+   [
+    "strada",
+    "localitatea",
+    "codul"
+   ],
+   "Nu știm cui îi e trimisă."
+  ],
+  [
+   "La sat, cum arată al treilea rând?",
+   "Sat Valea Mare, com. Ion Creangă, jud. Neamț",
+   [
+    "Sectorul 3, București, com. Ion Creangă, jud. Neamț",
+    "Valea Mare, Italia",
+    "Bl. 4, sc. A"
+   ],
+   "Satul, comuna, județul."
+  ],
+  [
+   "În București, cum arată al treilea rând?",
+   "București, sector 2",
+   [
+    "București, jud. Ilfov, com. Bragadiru",
+    "Sat București",
+    "București, Italia"
+   ],
+   "Bucureștiul are sectoare."
+  ],
+  [
+   "Ce scrii în plus pe o scrisoare către Spania?",
+   "numele țării, pe ultimul rând",
+   [
+    "sectorul și comuna, ca pentru București",
+    "comuna",
+    "etajul"
+   ],
+   "Țara se scrie la final."
+  ],
+  [
+   "Unde e locul expeditorului, dacă nu e sus, în stânga?",
+   "pe spatele plicului",
+   [
+    "jos, în dreapta",
+    "peste timbru",
+    "în scrisoare doar"
+   ],
+   "Expeditorul poate fi și pe spate."
+  ],
+  [
+   "Ce face poștașul cu o scrisoare cu adresă greșită, dacă are expeditor?",
+   "o întoarce expeditorului",
+   [
+    "o aruncă",
+    "o deschide",
+    "o păstrează"
+   ],
+   "Așa nu se pierde."
+  ],
+  [
+   "De ce scriem destinatarul mai mare și mai clar?",
+   "e cel mai important pentru poștaș",
+   [
+    "ca să se vadă de departe numele meu",
+    "ca să fie plicul colorat",
+    "ca să încapă timbrul"
+   ],
+   "Poștașul citește întâi destinatarul."
+  ],
+  [
+   "De ce e importantă ștampila?",
+   "arată că timbrul a fost folosit",
+   [
+    "arată ce scrie înăuntru",
+    "arată numele destinatarului",
+    "arată cât e ceasul"
+   ],
+   "Un timbru ștampilat nu mai poate fi folosit."
+  ],
+  [
+   "Care e drumul unei scrisori?",
+   "expeditor, cutia poștală, poșta, poștașul, destinatar",
+   [
+    "poștaș, expeditor, destinatar, cutia poștală, poșta, la sfârșit",
+    "destinatar, poștă, expeditor",
+    "poșta, expeditorul, cutia"
+   ],
+   "Scrisoarea pleacă de la expeditor și ajunge la destinatar."
+  ],
+  [
+   "Ce scrii în mesajul cărții poștale, după localitate și dată?",
+   "formula de adresare",
+   [
+    "semnătura",
+    "codul poștal",
+    "timbrul"
+   ],
+   "Apoi „Dragă bunico,”."
+  ],
+  [
+   "Care sunt părțile mesajului de pe cartea poștală, în ordine?",
+   "localitate și dată, adresare, conținut, încheiere, semnătură",
+   [
+    "semnătură, conținut, adresare, localitate și dată, încheiere la final",
+    "adresare, semnătură, conținut, dată",
+    "conținut, dată, semnătură"
+   ],
+   "Ordinea obișnuită a mesajului."
+  ],
+  [
+   "Care rând e o formulă de adresare?",
+   "Dragă bunicule,",
+   [
+    "Te îmbrățișez, Ana",
+    "Constanța, 10 iulie 2026",
+    "Aici e foarte cald."
+   ],
+   "Adresarea se termină cu virgulă."
+  ],
+  [
+   "Care rând e o formulă de încheiere?",
+   "Te îmbrățișez cu drag!",
+   [
+    "Dragă bunicule,",
+    "Constanța, 10 iulie",
+    "Str. Mării, nr. 3"
+   ],
+   "Încheierea vine înainte de semnătură."
+  ],
+  [
+   "Care rând e localitatea și data?",
+   "Constanța, 10 iulie 2026",
+   [
+    "Dragă bunicule,",
+    "Te îmbrățișez!",
+    "Ana"
+   ],
+   "Mesajul începe cu locul și data."
+  ],
+  [
+   "Ce scrie Ana pe cartea poștală, în dreapta?",
+   "adresa bunicii",
+   [
+    "povestea vacanței",
+    "semnătura",
+    "data"
+   ],
+   "Dreapta e pentru adresă."
+  ],
+  [
+   "Ce scrie Ana pe cartea poștală, în stânga?",
+   "mesajul pentru bunica",
+   [
+    "adresa bunicii",
+    "timbrul",
+    "codul poștal"
+   ],
+   "Stânga e pentru mesaj."
+  ],
+  [
+   "De ce poștașul nu poate citi mesajul de pe cartea poștală cu atenție?",
+   "nu e treaba lui, el citește adresa",
+   [
+    "pentru că e scris mărunt",
+    "pentru că e în stânga",
+    "pentru că nu are timbru"
+   ],
+   "Poștașul caută doar adresa."
+  ],
+  [
+   "Ce faci dacă nu știi codul poștal al bunicii?",
+   "îl cauți cu un adult, pe site-ul poștei",
+   [
+    "inventezi unul care sună bine, din șase cifre",
+    "scrii 000000",
+    "nu scrii nimic"
+   ],
+   "Codul se poate afla corect."
+  ],
+  [
+   "Ce înseamnă „câmp obligatoriu” într-un formular?",
+   "trebuie completat",
+   [
+    "poate fi lăsat gol",
+    "e un câmp cu iarbă",
+    "e un joc"
+   ],
+   "Fără el, formularul nu pleacă."
+  ],
+  [
+   "Ce scrii în căsuța „Județul” pentru Oradea?",
+   "Bihor",
+   [
+    "Oradea",
+    "România",
+    "410200"
+   ],
+   "Oradea e în județul Bihor."
+  ],
+  [
+   "Ce scrii în căsuța „Localitatea” pentru adresa „Oradea, jud. Bihor”?",
+   "Oradea",
+   [
+    "Bihor",
+    "România",
+    "Str. Teilor"
+   ],
+   "Localitatea este orașul."
+  ],
+  [
+   "Ce scrii în căsuța „Cod poștal” pentru „410200”?",
+   "410200",
+   [
+    "41020",
+    "4102000",
+    "Oradea"
+   ],
+   "Cele șase cifre, exact."
+  ],
+  [
+   "Un mesaj spune: „Ai câștigat un premiu! Scrie-ne adresa ta.” Ce faci?",
+   "nu răspund și le spun părinților",
+   [
+    "scriu repede adresa",
+    "scriu adresa bunicii",
+    "trimit și o poză"
+   ],
+   "Poate fi o păcăleală."
+  ],
+  [
+   "Când e bine să-ți scrii adresa pe internet?",
+   "doar împreună cu părinții, unde spun ei",
+   [
+    "oriunde mi se cere, chiar și în jocuri online",
+    "în orice joc",
+    "pe orice site"
+   ],
+   "Datele personale se dau doar cu părinții."
+  ],
+  [
+   "Ce capcană e să-i dai adresa ta unui necunoscut dintr-un joc?",
+   "date personale date oricui",
+   [
+    "codul incomplet",
+    "locurile inversate",
+    "„Pentru bunica”"
+   ],
+   "Datele personale se păstrează."
+  ],
+  [
+   "Ce scrii pe un plic pentru doamna învățătoare Maria Ionescu?",
+   "Maria Ionescu",
+   [
+    "Pentru doamna",
+    "Doamna învățătoare",
+    "Dragă doamnă,"
+   ],
+   "Numele și prenumele."
+  ],
+  [
+   "Ce scrii pe plic pentru unchiul tău, Dan Mureșan?",
+   "Dan Mureșan",
+   [
+    "Unchiul meu",
+    "Pentru unchiul Dan",
+    "Dragă unchiule,"
+   ],
+   "Poștașul are nevoie de nume complet."
+  ],
+  [
+   "Ce verifici ultima dată, înainte să pui scrisoarea la cutie?",
+   "timbrul și adresa",
+   [
+    "culoarea plicului",
+    "lungimea mesajului",
+    "numărul de rânduri"
+   ],
+   "Fără timbru și adresă corectă, nu ajunge."
+  ],
+  [
+   "Care e o adresă completă pentru o casă, nu bloc?",
+   "Ion Popa, Str. Viilor, nr. 8, Iași, jud. Iași, 700100",
+   [
+    "Ion Popa, Iași, jud. Iași, lângă biserica cea mare",
+    "Str. Viilor, nr. 8",
+    "700100, Iași"
+   ],
+   "Are toate rândurile."
+  ],
+  [
+   "Ce lipsește la o casă, față de un bloc?",
+   "blocul, scara, apartamentul",
+   [
+    "numele",
+    "strada",
+    "codul"
+   ],
+   "La casă nu sunt bloc și scară."
+  ],
+  [
+   "Ce face Ana dacă vrea să-i trimită bunicii o carte poștală din vacanță?",
+   "scrie mesajul, adresa, lipește timbrul",
+   [
+    "scrie doar „Pentru bunica” pe față, fără timbru",
+    "o trimite fără timbru",
+    "o pune în plic fără adresă"
+   ],
+   "Toate părțile trebuie completate."
+  ],
+  [
+   "Ce face un formular digital dacă lipsește un câmp obligatoriu?",
+   "nu te lasă să trimiți",
+   [
+    "trimite oricum",
+    "ghicește singur",
+    "șterge tot"
+   ],
+   "Câmpurile obligatorii trebuie completate."
+  ],
+  [
+   "De ce recitim căsuțele înainte de „Trimite”?",
+   "calculatorul nu ghicește greșelile",
+   [
+    "ca să pierdem timp",
+    "ca să fie frumos",
+    "pentru că așa e regula jocului"
+   ],
+   "O cifră greșită trimite coletul greșit."
+  ],
+  [
+   "Ce înseamnă „a expedia”?",
+   "a trimite",
+   [
+    "a primi",
+    "a citi",
+    "a deschide"
+   ],
+   "Expeditorul expediază."
+  ],
+  [
+   "Ce înseamnă „a destina”?",
+   "a îndrepta spre cineva",
+   [
+    "a rupe",
+    "a scrie mărunt",
+    "a lipi"
+   ],
+   "Scrisoarea e destinată destinatarului."
+  ],
+  [
+   "Ce scrie Ana pe spatele plicului, dacă nu are loc în față?",
+   "datele ei, ca expeditor",
+   [
+    "datele bunicii",
+    "timbrul",
+    "ștampila"
+   ],
+   "Expeditorul poate fi pe spate."
+  ],
+  [
+   "Unde scrii prenumele, față de nume, pe plic?",
+   "înaintea numelui",
+   [
+    "după codul poștal, pe ultimul rând",
+    "pe al doilea rând, lângă stradă",
+    "nicăieri, prenumele nu e necesar"
+   ],
+   "De exemplu: Elena Pop."
+  ],
+  [
+   "Ce scrii pe rândul cu strada, pentru o casă?",
+   "strada și numărul",
+   [
+    "numele și prenumele bunicului",
+    "orașul, județul și codul",
+    "blocul, scara și etajul"
+   ],
+   "La casă nu sunt bloc și scară."
+  ],
+  [
+   "Ce prescurtare folosești pentru „comuna”?",
+   "com.",
+   [
+    "co, fără punct, ca la cod",
+    "cm. de la centimetru",
+    "comu. cu patru litere"
+   ],
+   "„com.” cu punct."
+  ],
+  [
+   "Ce prescurtare folosești pentru „apartamentul”?",
+   "ap.",
+   [
+    "apt fără punct, ca în engleză",
+    "apart. cu șase litere",
+    "a. doar cu o literă"
+   ],
+   "„ap.” cu punct."
+  ],
+  [
+   "Ce scrii pe plic înainte de a-l lipi?",
+   "verific adresa",
+   [
+    "nimic, îl lipesc repede și plec",
+    "numele poștașului, ca să-l știe",
+    "o poezie pentru poștaș"
+   ],
+   "Verificăm înainte să închidem."
+  ],
+  [
+   "Ce informație e pe ultimul rând, la o adresă din România?",
+   "codul poștal",
+   [
+    "numele și prenumele destinatarului",
+    "strada, numărul și blocul",
+    "un desen cu timbrul"
+   ],
+   "Codul poștal încheie adresa."
+  ],
+  [
+   "Ce înseamnă „timbru”?",
+   "un mic bilet lipit, care plătește drumul",
+   [
+    "un desen făcut de expeditor pe plic, în colț",
+    "o semnătură a poștașului",
+    "un cod secret de la ușa blocului"
+   ],
+   "Timbrul plătește transportul."
+  ],
+  [
+   "Ce greșeală face cine scrie adresa bunicii în stânga cărții poștale?",
+   "inversează locurile",
+   [
+    "scrie foarte frumos, cu grijă",
+    "pune corect adresa, sub timbru",
+    "nu face nicio greșeală, e bine"
+   ],
+   "Adresa merge în dreapta."
+  ],
+  [
+   "Ce scrie în căsuța „Strada”?",
+   "numele străzii",
+   [
+    "numele și prenumele destinatarului",
+    "orașul și județul unde locuiește",
+    "codul poștal din șase cifre"
+   ],
+   "Fiecare informație în căsuța ei."
+  ],
+  [
+   "Ce scrii în căsuța „Număr”?",
+   "numărul casei",
+   [
+    "numărul de telefon al bunicii",
+    "numărul de pe tricoul preferat",
+    "vârsta destinatarului"
+   ],
+   "Numărul de pe stradă."
+  ],
+  [
+   "Cine scrie expeditorul pe spatele plicului?",
+   "cel care trimite",
+   [
+    "cel care primește scrisoarea",
+    "poștașul, la sfârșit",
+    "vânzătorul de la poștă"
+   ],
+   "Expeditorul își scrie datele."
+  ]
+ ],
+ "greu": [
+  [
+   "Ana locuiește în Cluj și îi scrie bunicii Elena Pop din Sibiu. Ce scrie sus, în stânga, pe plic?",
+   "datele Anei",
+   [
+    "datele bunicii Elena Pop",
+    "timbrul de la poștă",
+    "„Pentru bunica, cu drag”"
+   ],
+   "Expeditorul este Ana."
+  ],
+  [
+   "În aceeași situație, ce scrie Ana jos, în dreapta?",
+   "datele bunicii",
+   [
+    "datele ei, ca expeditor",
+    "numele poștașului",
+    "data trimiterii"
+   ],
+   "Destinatarul e bunica."
+  ],
+  [
+   "Care plic e completat corect?",
+   "timbru sus-dreapta, destinatar jos-dreapta, expeditor sus-stânga",
+   [
+    "timbru jos-stânga, destinatar sus-dreapta, expeditor în mijloc, mare",
+    "timbru în mijloc, fără expeditor",
+    "destinatar sus-stânga, timbru jos"
+   ],
+   "Fiecare informație are locul ei."
+  ],
+  [
+   "Care adresă are greșeli de ordine?",
+   "400123 / Cluj-Napoca, jud. Cluj / Str. Lungă, nr. 4 / Mihai Pop",
+   [
+    "Mihai Pop / Str. Lungă, nr. 4 / Cluj-Napoca, jud. Cluj / 400123",
+    "Mihai Pop / Str. Lungă 4 / Cluj / 400123",
+    "Mihai Pop / Str. Lungă, nr. 4, ap. 3 / Cluj-Napoca / 400123"
+   ],
+   "Codul nu e primul rând."
+  ],
+  [
+   "Ce greșeli are: „Bunica / Str. Mare / 5100”?",
+   "lipsesc numele, numărul, localitatea; codul e incomplet",
+   [
+    "e perfectă, poștașul știe sigur unde stă bunica din sat",
+    "doar codul e greșit",
+    "doar strada e greșită"
+   ],
+   "Mai multe informații lipsesc."
+  ],
+  [
+   "Cum îndrepți „Bunicul Ion”?",
+   "Ion Petrescu",
+   [
+    "Bunicul meu Ion cel drag",
+    "Pentru bunicul Ion",
+    "Domnul bunic"
+   ],
+   "Numele și prenumele."
+  ],
+  [
+   "Cum îndrepți „Str Teilor nr 5 bl 2 ap 7”?",
+   "Str. Teilor, nr. 5, bl. 2, ap. 7",
+   [
+    "Str Teilor nr 5 bl 2 ap 7.",
+    "Strada Teilor numărul cinci",
+    "Teilor 5 2 7"
+   ],
+   "Prescurtările au punct; virgulă între părți."
+  ],
+  [
+   "Carla locuiește la etajul 3, apartamentul 12. Cum scrii?",
+   "et. 3, ap. 12",
+   [
+    "ap. 3, et. 12",
+    "et 3 ap 12",
+    "etaj trei, ap doisprezece"
+   ],
+   "Fiecare prescurtare cu punct."
+  ],
+  [
+   "Bunicul stă în satul Dumbrava, comuna Vânători, județul Mureș. Ce rând e corect?",
+   "Sat Dumbrava, com. Vânători, jud. Mureș",
+   [
+    "Dumbrava, Mureș, România, Vânători, com. Sat",
+    "Com. Mureș, jud. Dumbrava",
+    "Vânători, sat Mureș"
+   ],
+   "Satul, comuna, județul, în ordine."
+  ],
+  [
+   "Verișoara stă în București, sectorul 4. Ce rând e corect?",
+   "București, sector 4",
+   [
+    "București, jud. Sector 4",
+    "Sector București, nr. 4",
+    "București, com. 4"
+   ],
+   "În București scriem sectorul."
+  ],
+  [
+   "Unchiul locuiește în Franța, la Paris. Ce scrii pe ultimul rând?",
+   "Franța",
+   [
+    "România",
+    "Paris, jud. Paris",
+    "Europa"
+   ],
+   "Țara destinatarului pe ultimul rând."
+  ],
+  [
+   "Ce scrii pe ultimul rând dacă trimiți din Franța o scrisoare înapoi în România?",
+   "România",
+   [
+    "Franța",
+    "Paris",
+    "Europa"
+   ],
+   "Țara destinatarului."
+  ],
+  [
+   "O scrisoare s-a întors la Ana cu mențiunea „adresă incompletă”. Ce lipsea probabil?",
+   "blocul sau apartamentul",
+   [
+    "timbrul de pe spate",
+    "semnătura din mesaj",
+    "data din scrisoare"
+   ],
+   "Poștașul n-a găsit ușa."
+  ],
+  [
+   "De ce s-a întors scrisoarea la Ana, și nu s-a pierdut?",
+   "Ana scrisese datele expeditorului",
+   [
+    "Ana uitase timbrul",
+    "Ana scrisese „Pentru bunica”",
+    "Ana scrisese în dreapta"
+   ],
+   "Expeditorul permite întoarcerea."
+  ],
+  [
+   "Formularul are căsuțele: Nume*, Prenume*, Telefon. Care sunt obligatorii?",
+   "Nume și Prenume",
+   [
+    "doar Telefon",
+    "toate trei",
+    "niciuna"
+   ],
+   "Steluța arată câmpurile obligatorii."
+  ],
+  [
+   "Ce scrii în „Prenume” pentru Ana-Maria Popescu?",
+   "Ana-Maria",
+   [
+    "Popescu",
+    "Ana",
+    "Ana-Maria Popescu"
+   ],
+   "Prenumele compus se scrie întreg."
+  ],
+  [
+   "Ce scrii în „Nume” pentru Ana-Maria Popescu?",
+   "Popescu",
+   [
+    "Ana-Maria",
+    "Maria",
+    "Ana"
+   ],
+   "Numele de familie."
+  ],
+  [
+   "Ce cod poștal e scris greșit?",
+   "70O100",
+   [
+    "700100",
+    "410200",
+    "500123"
+   ],
+   "„O” e o literă, nu cifra zero."
+  ],
+  [
+   "Andrei scrie emailul și pune în „Către” adresa lui. Ce se întâmplă?",
+   "emailul ajunge la el însuși",
+   [
+    "ajunge la bunica, pentru că așa a vrut el",
+    "se trimite tuturor",
+    "se șterge"
+   ],
+   "„Către” e pentru destinatar."
+  ],
+  [
+   "Care e o informație pe care o pui pe plic, dar nu într-un joc online?",
+   "adresa ta, ca expeditor",
+   [
+    "numele tău de jucător",
+    "culoarea preferată",
+    "scorul tău"
+   ],
+   "Pe plic adresa e necesară; în jocuri, nu se dă."
+  ],
+  [
+   "Ce rând din mesajul cărții poștale e greșit plasat?",
+   "Elena Pop, Str. Teilor 5, în mijlocul mesajului",
+   [
+    "Sibiu, 3 august 2026, sus, la începutul mesajului",
+    "Dragă bunico, la început",
+    "Ana, la final"
+   ],
+   "Adresa merge în dreapta, nu în mesaj."
+  ],
+  [
+   "Ce informație nu e nevoie pe plic?",
+   "ce culoare are casa",
+   [
+    "numele destinatarului",
+    "codul poștal",
+    "localitatea"
+   ],
+   "Poștașul nu are nevoie de culoarea casei."
+  ],
+  [
+   "De ce e mai sigur să scrii destinatarul cu litere de tipar?",
+   "poștașul îl citește ușor",
+   [
+    "ca să pară mai serios",
+    "ca să ocupe mai puțin loc",
+    "ca să nu-l citească nimeni"
+   ],
+   "Scrisul clar ajută."
+  ],
+  [
+   "Ce faci dacă ai greșit o cifră din codul poștal pe plic?",
+   "scrii un plic nou, corect",
+   [
+    "lași așa, se descurcă poștașul",
+    "ștergi cu degetul",
+    "adaugi o cifră în plus"
+   ],
+   "Codul trebuie să fie corect."
+  ],
+  [
+   "Ce se poate întâmpla dacă uiți timbrul?",
+   "scrisoarea nu pleacă sau se întoarce",
+   [
+    "ajunge mai repede",
+    "ajunge la altcineva, mai repede decât trebuia",
+    "se transformă în carte poștală"
+   ],
+   "Timbrul plătește transportul."
+  ],
+  [
+   "Cum scrii pe plic doi destinatari, pe bunici?",
+   "Elena și Ion Pop",
+   [
+    "Bunicii mei dragi",
+    "Pentru bunici",
+    "Dragii mei"
+   ],
+   "Numele lor."
+  ],
+  [
+   "Ce greșeală e în: „Destinatar: Ana Pop (eu)”?",
+   "a confundat expeditorul cu destinatarul",
+   [
+    "a scris numele prea mare, cu litere de tipar",
+    "a pus paranteze",
+    "nu e greșeală"
+   ],
+   "Ana e expeditorul."
+  ],
+  [
+   "Ce rânduri ar avea o adresă de bloc completă?",
+   "nume; stradă, nr., bl., sc., et., ap.; localitate, județ; cod",
+   [
+    "nume; cod; stradă; localitate; județ; la urmă blocul și scara",
+    "stradă; nume",
+    "localitate; nume"
+   ],
+   "Toate informațiile, în ordine."
+  ],
+  [
+   "Ce face poștașul dacă la adresă sunt două blocuri cu numărul 5?",
+   "se uită la bl. și sc.",
+   [
+    "ghicește",
+    "aruncă scrisoarea",
+    "o duce la primul"
+   ],
+   "Blocul și scara deosebesc locuințele."
+  ],
+  [
+   "De ce cartea poștală are adresa în dreapta, sub timbru?",
+   "ca poștașul să le vadă împreună",
+   [
+    "ca să nu se vadă imaginea",
+    "pentru că în stânga e codul",
+    "pentru că așa e mai frumos"
+   ],
+   "Timbrul și adresa sunt pentru poștă."
+  ],
+  [
+   "Ce trebuie să conțină o carte poștală trimisă din vacanță?",
+   "mesaj, adresa destinatarului, timbru",
+   [
+    "doar imaginea frumoasă de pe față, fără nimic scris",
+    "doar semnătura",
+    "doar codul"
+   ],
+   "Fără adresă și timbru nu ajunge."
+  ],
+  [
+   "Ce poate scrie Ana în conținutul cărții poștale?",
+   "Aici e cald și am văzut delfini.",
+   [
+    "Str. Mării, nr. 3, bl. 2, Constanța",
+    "900100",
+    "Elena Pop"
+   ],
+   "Conținutul spune vești."
+  ],
+  [
+   "Un site îți cere „numele întreg, adresa și telefonul” ca să joci gratis. Ce faci?",
+   "închid și le spun părinților",
+   [
+    "completez repede",
+    "scriu datele unui prieten",
+    "trimit doar telefonul"
+   ],
+   "Datele personale nu se dau oricui."
+  ],
+  [
+   "Ce informații nu sunt date personale?",
+   "culoarea preferată",
+   [
+    "adresa de acasă",
+    "numărul de telefon",
+    "numele întreg cu adresa"
+   ],
+   "Culoarea preferată nu te poate localiza."
+  ],
+  [
+   "Care e diferența dintre plic și carte poștală?",
+   "plicul ascunde scrisoarea, cartea poștală are mesajul la vedere",
+   [
+    "cartea poștală nu are timbru, iar plicul nu are adresă deloc",
+    "plicul nu are adresă",
+    "nu e nicio diferență"
+   ],
+   "Mesajul de pe carte poștală se vede."
+  ],
+  [
+   "De ce nu scriem secrete pe o carte poștală?",
+   "mesajul se vede",
+   [
+    "se șterge pe drum",
+    "nu încape",
+    "poștașul îl rupe"
+   ],
+   "Cartea poștală nu are plic."
+  ],
+  [
+   "Ce greșeală are adresa: „Ion Popa / Str. Viilor, nr. 8 / Iași, jud. Iași / 700 100 00”?",
+   "codul are prea multe cifre",
+   [
+    "numele e greșit",
+    "lipsește strada",
+    "nu are greșeli"
+   ],
+   "Codul are 8 cifre, nu 6."
+  ],
+  [
+   "Ce greșeală are adresa: „Ion Popa, Str. Viilor, Iași, 700100”?",
+   "lipsește numărul",
+   [
+    "lipsește codul",
+    "lipsește numele",
+    "nu are greșeli"
+   ],
+   "Strada fără număr nu e destul."
+  ],
+  [
+   "Ce înseamnă mențiunea „Destinatar necunoscut” pe o scrisoare întoarsă?",
+   "la adresă nu locuiește persoana",
+   [
+    "timbrul e greșit",
+    "scrisoarea e prea grea pentru un singur timbru",
+    "ai uitat semnătura"
+   ],
+   "Numele nu se potrivește cu adresa."
+  ],
+  [
+   "Care e cel mai bun loc să afli codul poștal corect?",
+   "pe site-ul poștei, cu un adult",
+   [
+    "pe un joc online",
+    "ghicind",
+    "pe coperta unei cărți"
+   ],
+   "Codul se caută corect."
+  ],
+  [
+   "Matei completează un formular și la „Localitate” scrie „jud. Cluj”. Ce a greșit?",
+   "a pus județul în loc de oraș",
+   [
+    "a scris corect, județul e tot o localitate",
+    "a scris codul",
+    "a scris strada"
+   ],
+   "Localitatea e orașul."
+  ],
+  [
+   "De ce e bine să păstrezi adresele rudelor într-o agendă?",
+   "le găsești ușor când scrii",
+   [
+    "ca să le dai oricui",
+    "ca să le pui pe internet",
+    "ca să le uiți"
+   ],
+   "Le ai la îndemână, corecte."
+  ],
+  [
+   "Ce cuvânt potrivit lipsește: „Poștașul se ghidează doar după ___ de pe plic.”",
+   "adresa",
+   [
+    "culoarea",
+    "desenul",
+    "mirosul"
+   ],
+   "Adresa îl duce la destinatar."
+  ],
+  [
+   "Ce rând e corect pentru un destinatar din Germania?",
+   "Germania, pe ultimul rând",
+   [
+    "Germania, pe primul rând",
+    "Germania, înaintea numelui",
+    "fără țară"
+   ],
+   "Țara la final."
+  ],
+  [
+   "Ce trebuie să conțină adresa expeditorului?",
+   "aceleași rânduri ca a destinatarului",
+   [
+    "doar numele mic al expeditorului, fără adresă",
+    "doar orașul",
+    "doar codul"
+   ],
+   "Ca scrisoarea să poată fi întoarsă."
+  ],
+  [
+   "Bunica are două prenume: Maria Elena. Cum scrii pe plic?",
+   "Maria Elena Pop",
+   [
+    "Maria Pop Elena",
+    "Pop",
+    "Bunica Maria"
+   ],
+   "Prenumele, apoi numele."
+  ],
+  [
+   "Care formulare de mesaj, de pe carte poștală, e corectă și completă?",
+   "Sibiu, 2 august 2026 / Dragă bunico, / Aici e frumos. / Te pup, Ana",
+   [
+    "Dragă bunico, Ana, aici e frumos, te pup, Sibiu, 2 august 2026",
+    "Aici e frumos",
+    "Ana, Sibiu"
+   ],
+   "Are dată, adresare, conținut, încheiere, semnătură."
+  ],
+  [
+   "Ce informație NU scrii pe plic, din motive de siguranță?",
+   "codul de la ușa blocului",
+   [
+    "numele destinatarului",
+    "strada",
+    "codul poștal"
+   ],
+   "Codul de la ușă e secret."
+  ],
+  [
+   "Ce greșeală face cine scrie pe plic numele destinatarului în stânga sus?",
+   "inversează locurile",
+   [
+    "scrie corect",
+    "uită timbrul",
+    "scrie codul greșit"
+   ],
+   "Destinatarul merge jos, în dreapta."
+  ],
+  [
+   "Ce ar trebui să facă un copil care primește o scrisoare pentru vecinul de la etajul de sus?",
+   "o duce vecinului sau o dă părinților",
+   [
+    "o deschide",
+    "o aruncă",
+    "o păstrează, poate e ceva interesant pentru el"
+   ],
+   "Scrisoarea e a destinatarului."
+  ],
+  [
+   "De ce pe un formular digital există căsuța „Confirmă adresa”?",
+   "ca să verifici dacă ai scris bine",
+   [
+    "ca să o scrii de două ori degeaba",
+    "ca să o vadă toată lumea",
+    "ca să ghicească alt oraș"
+   ],
+   "Verificarea prinde greșelile."
+  ],
+  [
+   "Ce informație îi lipsește poștașului: „Elena Pop, Str. Teilor, nr. 5, 410200”?",
+   "localitatea",
+   [
+    "numele destinatarei de pe plic",
+    "numărul casei de pe Strada Teilor",
+    "codul poștal din șase cifre"
+   ],
+   "Lipsește orașul și județul."
+  ],
+  [
+   "Ce prescurtare e scrisă corect?",
+   "sc. B",
+   [
+    "sc B, fără niciun punct",
+    "s.c. B, cu două puncte",
+    "sca. B, cu trei litere"
+   ],
+   "Prescurtarea „sc.” cu punct."
+  ],
+  [
+   "Ce poate face Ana ca să nu greșească adresa bunicii?",
+   "o copiază dintr-o scrisoare veche, corectă",
+   [
+    "o scrie din memorie, cum își amintește el mai bine",
+    "o inventează, că oricum ajunge",
+    "o întreabă pe un străin din parc"
+   ],
+   "Folosim o sursă sigură."
+  ],
+  [
+   "Ce scrie pe plic expeditorul, ca să fie complet?",
+   "nume și adresă",
+   [
+    "doar un desen cu el și semnătura",
+    "doar prenumele și vârsta lui",
+    "numai numărul de telefon"
+   ],
+   "Datele expeditorului sunt tot o adresă."
+  ]
+ ]
+}

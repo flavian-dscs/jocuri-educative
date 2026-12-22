@@ -1,0 +1,1560 @@
+{
+ "id": "3-joc-miscare-viteza-forta-rezistenta",
+ "titlu": "Jocuri pentru viteză, forță, rezistență, inimă și respirație (Nu te lăsa frate, Uliul și porumbeii)",
+ "clasa": 3,
+ "materie": "joc-miscare",
+ "usor": [
+  [
+   "Ce înseamnă viteza?",
+   "să pornim și să alergăm repede",
+   [
+    "să stăm liniștiți pe bancă",
+    "să ridicăm lucruri grele",
+    "să dormim mult"
+   ],
+   "Viteza înseamnă să ne mișcăm repede."
+  ],
+  [
+   "Ce înseamnă forța?",
+   "să tragem, să împingem, să ridicăm",
+   [
+    "să alergăm foarte repede, fără oprire",
+    "să cântăm",
+    "să desenăm"
+   ],
+   "Forța ne ajută să mutăm greutăți."
+  ],
+  [
+   "Ce înseamnă rezistența?",
+   "să ne mișcăm mult timp",
+   [
+    "să ridicăm o ladă o singură dată",
+    "să pornim foarte repede",
+    "să sărim o dată"
+   ],
+   "Rezistența înseamnă efort de durată."
+  ],
+  [
+   "Ce organ pompează sângele prin corp?",
+   "inima",
+   [
+    "stomacul, după masă",
+    "plămânii",
+    "creierul"
+   ],
+   "Inima pompează sângele."
+  ],
+  [
+   "Unde punem palma ca să simțim inima?",
+   "pe piept, în stânga",
+   [
+    "pe genunchiul drept, jos",
+    "pe frunte",
+    "pe spate"
+   ],
+   "Bătăile inimii se simt pe piept, în stânga."
+  ],
+  [
+   "Ce se întâmplă cu inima când alergăm?",
+   "bate mai repede",
+   [
+    "se oprește de tot, ca să se odihnească",
+    "bate mai încet",
+    "nu se schimbă"
+   ],
+   "Mușchii au nevoie de mai mult aer."
+  ],
+  [
+   "Unde mai simțim bătăile inimii?",
+   "la încheietura mâinii",
+   [
+    "la vârful nasului",
+    "la unghii",
+    "la urechi"
+   ],
+   "Acolo simțim pulsul."
+  ],
+  [
+   "Cum se numesc bătăile simțite la încheietura mâinii?",
+   "puls",
+   [
+    "respirație",
+    "transpirație",
+    "tuse"
+   ],
+   "Pulsul arată bătăile inimii."
+  ],
+  [
+   "Cu câte degete căutăm pulsul?",
+   "cu două",
+   [
+    "cu toată palma, apăsând tare",
+    "cu cotul",
+    "cu un singur deget mare"
+   ],
+   "Punem două degete sub degetul mare."
+  ],
+  [
+   "După zece sărituri pe loc, pulsul este...",
+   "mai rapid",
+   [
+    "mai lent decât în repaus",
+    "la fel ca înainte",
+    "oprit"
+   ],
+   "Efortul face inima să bată mai repede."
+  ],
+  [
+   "Pe unde inspirăm?",
+   "pe nas",
+   [
+    "pe gură, cu putere",
+    "pe urechi",
+    "nu inspirăm"
+   ],
+   "Inspirăm pe nas."
+  ],
+  [
+   "Pe unde expirăm, liniștit?",
+   "pe gură",
+   [
+    "pe nas, foarte tare",
+    "pe urechi",
+    "pe ochi"
+   ],
+   "Expirăm pe gură."
+  ],
+  [
+   "Ce facem după efort?",
+   "mergem încet",
+   [
+    "alergăm și mai tare, imediat",
+    "ne culcăm brusc pe jos",
+    "sărim coarda"
+   ],
+   "Mersul încet liniștește pulsul."
+  ],
+  [
+   "Te doare pieptul în timpul jocului. Ce faci?",
+   "mă opresc și anunț",
+   [
+    "continui jocul, ca să nu pierdem",
+    "alerg mai tare",
+    "nu spun nimic nimănui"
+   ],
+   "Ne oprim imediat și îi spunem profesorului."
+  ],
+  [
+   "Amețești în timpul jocului. Ce faci?",
+   "mă opresc",
+   [
+    "alerg mai repede, să treacă",
+    "mă învârt pe loc",
+    "nu spun nimic"
+   ],
+   "Amețeala e un semn să ne oprim."
+  ],
+  [
+   "Cui îi spunem dacă nu ne ajunge aerul?",
+   "profesorului",
+   [
+    "colegului din echipa adversă",
+    "nimănui",
+    "mingii"
+   ],
+   "Profesorul trebuie să știe imediat."
+  ],
+  [
+   "La Uliul și porumbeii, câte case are terenul?",
+   "două",
+   [
+    "una singură, la mijloc",
+    "trei",
+    "niciuna"
+   ],
+   "Câte o casă la fiecare capăt."
+  ],
+  [
+   "Unde stă uliul?",
+   "la mijloc",
+   [
+    "într-una din case",
+    "pe bancă, afară",
+    "în vestiar"
+   ],
+   "Uliul stă în mijlocul terenului."
+  ],
+  [
+   "Ce fac porumbeii la strigătul uliului?",
+   "aleargă în cealaltă casă",
+   [
+    "stau pe loc, ca statuile",
+    "se ascund sub bancă",
+    "aleargă după uliu"
+   ],
+   "Porumbeii „zboară” dintr-o casă în alta."
+  ],
+  [
+   "Ce devine porumbelul atins de uliu?",
+   "uliu",
+   [
+    "porumbel de rezervă, pe bancă",
+    "arbitru",
+    "cioban"
+   ],
+   "Porumbelul atins îl ajută pe uliu."
+  ],
+  [
+   "Cine e uliul jocului următor?",
+   "ultimul porumbel prins",
+   [
+    "primul porumbel atins de uliu",
+    "profesorul",
+    "cel mai mic copil"
+   ],
+   "Ultimul prins devine noul uliu."
+  ],
+  [
+   "Cum atingem colegul la Uliul și porumbeii?",
+   "ușor, cu palma",
+   [
+    "tare, cu pumnul",
+    "trăgându-l de haine",
+    "împingându-l"
+   ],
+   "Atingem ușor, pe umăr sau pe spate."
+  ],
+  [
+   "Unde atingem porumbelul?",
+   "pe umăr sau pe spate",
+   [
+    "pe cap sau pe față",
+    "la picioare, cu piedică",
+    "de haine, trăgând"
+   ],
+   "Atingem ușor, cu palma."
+  ],
+  [
+   "Ce cere jocul Uliul și porumbeii?",
+   "viteză și rezistență",
+   [
+    "doar somn și liniște",
+    "doar aruncări la coș",
+    "doar cântec"
+   ],
+   "Alergăm repede și de multe ori."
+  ],
+  [
+   "Ce fel de joc e „Nu te lăsa, frate!”?",
+   "un joc de forță în perechi",
+   [
+    "un joc de alergare cu toată clasa",
+    "un joc de aruncare la țintă",
+    "un joc de cărți"
+   ],
+   "Doi colegi se împing palmă în palmă."
+  ],
+  [
+   "Cum stau cei doi la „Nu te lăsa, frate!”?",
+   "față în față, palmă în palmă",
+   [
+    "spate în spate, legați",
+    "unul pe umerii celuilalt",
+    "departe, fără să se atingă"
+   ],
+   "Stau față în față, de o parte și de alta a liniei."
+  ],
+  [
+   "Ce încearcă fiecare la „Nu te lăsa, frate!”?",
+   "să-l mute pe celălalt un pas înapoi",
+   [
+    "să-l doboare pe jos",
+    "să fugă de el",
+    "să-l tragă de păr"
+   ],
+   "Câștigă cine îl mută pe celălalt un pas."
+  ],
+  [
+   "Cum împingem la „Nu te lăsa, frate!”?",
+   "constant",
+   [
+    "cu smucituri, dintr-odată",
+    "cu capul",
+    "cu umărul, în fugă"
+   ],
+   "Împingem constant, fără smucituri."
+  ],
+  [
+   "Ce strigă colegii care privesc?",
+   "Nu te lăsa, frate!",
+   [
+    "Pleacă de aici!",
+    "Ai pierdut!",
+    "Stai jos!"
+   ],
+   "Așa se încurajează."
+  ],
+  [
+   "Cine oprește perechile după câteva secunde?",
+   "profesorul",
+   [
+    "câștigătorul",
+    "un coleg din altă clasă",
+    "nimeni"
+   ],
+   "Profesorul fluieră și ne oprim."
+  ],
+  [
+   "Cum sunt perechile la „Nu te lăsa, frate!”?",
+   "cam de aceeași putere",
+   [
+    "unul foarte mare și unul foarte mic",
+    "oricum, la întâmplare",
+    "doar băieți cu fete"
+   ],
+   "Perechile sunt potrivite ca înălțime și putere."
+  ],
+  [
+   "Ce bem în pauzele scurte?",
+   "apă",
+   [
+    "suc acidulat, mult",
+    "cafea",
+    "nimic, niciodată"
+   ],
+   "Bem câteva guri de apă."
+  ],
+  [
+   "Ce alternăm în aceste jocuri?",
+   "efortul cu pauza",
+   [
+    "somnul cu mâncarea",
+    "jocul cu tema",
+    "pauza cu pauza"
+   ],
+   "O tură de efort, apoi o pauză scurtă."
+  ],
+  [
+   "Când alergăm, mușchii au nevoie de mai mult...",
+   "aer",
+   [
+    "zahăr",
+    "somn",
+    "zgomot"
+   ],
+   "De aceea respirăm mai des."
+  ],
+  [
+   "Inima bate mai încet când alergăm.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "La efort inima bate mai repede."
+  ],
+  [
+   "Pulsul se poate simți la încheietura mâinii.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Punem două degete sub degetul mare."
+  ],
+  [
+   "Cine este profesorul din lecție?",
+   "Iepu",
+   [
+    "Cifo",
+    "Bipo",
+    "Ursi"
+   ],
+   "Iepu predă jocurile de mișcare."
+  ],
+  [
+   "Care joc e pentru viteză și rezistență?",
+   "Uliul și porumbeii",
+   [
+    "Nu te lăsa, frate!",
+    "Elasticul",
+    "Țintașii iscusiți"
+   ],
+   "Alergăm de multe ori, repede."
+  ],
+  [
+   "Care joc e pentru forță?",
+   "Nu te lăsa, frate!",
+   [
+    "Uliul și porumbeii",
+    "Șoarecele și pisica",
+    "Ocupă locul"
+   ],
+   "Ne împingem palmă în palmă."
+  ],
+  [
+   "De ce respirăm des după sărituri?",
+   "e firesc după efort",
+   [
+    "suntem bolnavi grav",
+    "e o greșeală mare",
+    "ne e frig"
+   ],
+   "După efort respirăm mai des."
+  ],
+  [
+   "Ce înseamnă repaus?",
+   "odihnă, fără mișcare",
+   [
+    "alergare rapidă",
+    "săritură înaltă",
+    "joc cu mingea"
+   ],
+   "În repaus pulsul e mai lent."
+  ],
+  [
+   "Unde sunt casele porumbeilor?",
+   "la capetele terenului",
+   [
+    "în mijlocul terenului",
+    "pe hol",
+    "în copaci"
+   ],
+   "Câte o casă la fiecare capăt."
+  ],
+  [
+   "Ce face uliul?",
+   "încearcă să-i atingă pe porumbei",
+   [
+    "stă într-o casă, liniștit",
+    "aruncă mingea",
+    "numără porumbeii"
+   ],
+   "Uliul îi prinde atingându-i."
+  ],
+  [
+   "Ce nu facem cu porumbelul?",
+   "nu-l împingem",
+   [
+    "nu-l atingem ușor",
+    "nu alergăm după el",
+    "nu-l lăsăm să fugă"
+   ],
+   "Nu împingem și nu tragem de haine."
+  ],
+  [
+   "Ce facem când profesorul fluieră la „Nu te lăsa, frate!”?",
+   "ne oprim",
+   [
+    "împingem și mai tare, până cade",
+    "fugim",
+    "strigăm"
+   ],
+   "Fluierul oprește împingerea."
+  ],
+  [
+   "După „Nu te lăsa, frate!” schimbăm...",
+   "perechile",
+   [
+    "sala de sport",
+    "încălțările",
+    "jocul cu altul de matematică"
+   ],
+   "Apoi schimbăm perechile."
+  ],
+  [
+   "Uliul îi poate trage pe porumbei de haine.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Atingem doar ușor, cu palma."
+  ],
+  [
+   "Ce simți după ce alergi mult?",
+   "inima bate tare",
+   [
+    "inima se oprește",
+    "nu simt nimic",
+    "mi se face somn imediat"
+   ],
+   "După efort inima bate mai tare."
+  ],
+  [
+   "Ce organe respiră aerul?",
+   "plămânii",
+   [
+    "inima, singură",
+    "stomacul",
+    "mușchii brațelor"
+   ],
+   "Plămânii aduc aerul în corp."
+  ],
+  [
+   "Câte sărituri pe loc facem ca să simțim diferența la puls?",
+   "zece",
+   [
+    "o sută",
+    "una",
+    "niciuna"
+   ],
+   "Numărăm pulsul după zece sărituri."
+  ],
+  [
+   "Ce te face mai rezistent?",
+   "să te miști des, mult timp",
+   [
+    "să stai mult la televizor",
+    "să mănânci dulciuri",
+    "să dormi toată ziua"
+   ],
+   "Mișcarea de durată crește rezistența."
+  ]
+ ],
+ "normal": [
+  [
+   "De ce bate inima mai repede când alergăm?",
+   "mușchii au nevoie de mai mult aer",
+   [
+    "inima vrea să se odihnească mai repede",
+    "ne e frig",
+    "e o boală"
+   ],
+   "Sângele duce aerul la mușchi."
+  ],
+  [
+   "Ce arată pulsul?",
+   "cât de repede bate inima",
+   [
+    "cât de înalt suntem în centimetri",
+    "câtă apă am băut",
+    "cât de tare strigăm"
+   ],
+   "Pulsul e bătaia inimii simțită pe piele."
+  ],
+  [
+   "Unde punem degetele ca să găsim pulsul?",
+   "sub degetul mare, la încheietură",
+   [
+    "pe cot, sus, la îndoitura brațului",
+    "pe genunchi",
+    "pe ceafă"
+   ],
+   "Două degete, sub degetul mare."
+  ],
+  [
+   "Ce compari în experimentul cu pulsul?",
+   "pulsul în repaus și după sărituri",
+   [
+    "înălțimea ta și înălțimea colegului de bancă",
+    "culoarea tricoului",
+    "numărul de prieteni"
+   ],
+   "Vei simți diferența."
+  ],
+  [
+   "Cum respirăm liniștit în timpul efortului?",
+   "inspirăm pe nas, expirăm pe gură",
+   [
+    "inspirăm și expirăm doar pe gură, des",
+    "ținem aerul în piept",
+    "nu respirăm deloc"
+   ],
+   "Nasul încălzește aerul."
+  ],
+  [
+   "De ce mergem încet după efort, nu ne oprim brusc?",
+   "ca pulsul să se liniștească treptat",
+   [
+    "ca să ne încălzim și mai tare înainte de oră",
+    "ca să obosim mai mult",
+    "ca să alergăm iar"
+   ],
+   "Inima își revine treptat."
+  ],
+  [
+   "Care e un semn că trebuie să te oprești imediat?",
+   "durere în piept",
+   [
+    "puțină transpirație pe frunte",
+    "pulsul mai rapid",
+    "respirația mai deasă"
+   ],
+   "Durerea în piept e un semnal de oprire."
+  ],
+  [
+   "Care e un semn firesc după efort, care nu e periculos?",
+   "respirația mai deasă",
+   [
+    "durerea în piept",
+    "amețeala puternică, cu greață",
+    "lipsa aerului"
+   ],
+   "Respirația deasă e firească după alergare."
+  ],
+  [
+   "Ce faci dacă un coleg spune că a amețit?",
+   "anunți profesorul",
+   [
+    "îi spui să alerge mai mult",
+    "râzi de el",
+    "îl învârți pe loc"
+   ],
+   "Profesorul trebuie anunțat."
+  ],
+  [
+   "De ce alternăm efortul cu pauze scurte?",
+   "inima se antrenează fără să obosească prea tare",
+   [
+    "ca să ne plictisim în ora de sport",
+    "ca să nu facem nimic",
+    "ca să bem suc"
+   ],
+   "Efortul și odihna alternează."
+  ],
+  [
+   "Ce facem în pauza scurtă dintre ture?",
+   "bem câteva guri de apă",
+   [
+    "mâncăm un sandviș mare",
+    "alergăm o tură în plus",
+    "ne jucăm pe telefon"
+   ],
+   "Apa ne ajută după efort."
+  ],
+  [
+   "Cine strigă „la zbor!” la Uliul și porumbeii?",
+   "uliul",
+   [
+    "porumbeii, toți deodată",
+    "profesorul de muzică",
+    "casele"
+   ],
+   "La strigătul uliului porumbeii aleargă."
+  ],
+  [
+   "Ce se întâmplă cu numărul de ulii pe parcursul jocului?",
+   "crește",
+   [
+    "scade, până rămâne niciunul",
+    "rămâne mereu unul",
+    "se dublează la început"
+   ],
+   "Fiecare porumbel atins devine uliu."
+  ],
+  [
+   "Ce se întâmplă cu numărul de porumbei?",
+   "scade",
+   [
+    "crește cu fiecare traversare",
+    "rămâne la fel",
+    "se dublează"
+   ],
+   "Porumbeii atinși devin ulii."
+  ],
+  [
+   "De ce e greu pentru ultimii porumbei?",
+   "sunt mulți ulii pe teren",
+   [
+    "terenul devine tot mai mic și mai îngust",
+    "nu mai au case",
+    "uliul pleacă"
+   ],
+   "Ulii sunt tot mai mulți."
+  ],
+  [
+   "De ce cere Uliul și porumbeii rezistență?",
+   "alergăm de multe ori",
+   [
+    "alergăm o singură dată, scurt",
+    "stăm mult pe loc",
+    "aruncăm mingea"
+   ],
+   "Traversările se repetă."
+  ],
+  [
+   "De ce cere Uliul și porumbeii viteză?",
+   "trebuie să traversăm repede",
+   [
+    "trebuie să stăm nemișcați cât mai mult",
+    "trebuie să ridicăm greutăți",
+    "trebuie să sărim coarda"
+   ],
+   "Fiecare traversare e un sprint."
+  ],
+  [
+   "Ce greșeală face Mihai: îl prinde pe porumbel de tricou?",
+   "trebuie doar să-l atingă ușor",
+   [
+    "trebuia să-l împingă mai tare, spre casă",
+    "trebuia să-l tragă de mână",
+    "nu greșește"
+   ],
+   "Nu tragem colegii de haine."
+  ],
+  [
+   "De ce atingem ușor colegul?",
+   "ca să nu-l rănim",
+   [
+    "ca să nu ne vadă profesorul",
+    "ca să pierdem",
+    "ca să meargă mai încet"
+   ],
+   "Jocul e prietenos."
+  ],
+  [
+   "Ce greșeală face Ana: se ferește brusc la „Nu te lăsa, frate!”?",
+   "colegul poate cădea",
+   [
+    "câștigă corect",
+    "jocul devine mai sigur",
+    "nu greșește"
+   ],
+   "Nu ne ferim brusc."
+  ],
+  [
+   "De ce nu împingem cu smucituri?",
+   "colegul se poate dezechilibra și cădea",
+   [
+    "smuciturile sunt mai slabe decât împingerea",
+    "ca să pierdem",
+    "ca să fie plictisitor"
+   ],
+   "Împingem constant."
+  ],
+  [
+   "De ce alegem perechi de aceeași înălțime și putere?",
+   "ca întrecerea să fie dreaptă și sigură",
+   [
+    "ca să câștige mereu cel mare",
+    "ca să fie amuzant",
+    "nu contează"
+   ],
+   "Perechile egale sunt corecte."
+  ],
+  [
+   "Cu ce împingem la „Nu te lăsa, frate!”?",
+   "din picioare și din brațe",
+   [
+    "doar cu degetele mici",
+    "cu capul în pieptul colegului",
+    "cu umărul, din fugă"
+   ],
+   "Tot corpul ajută la împingere."
+  ],
+  [
+   "Unde se termină împingerea, la „Nu te lăsa, frate!”?",
+   "la fluierul profesorului",
+   [
+    "când unul dintre ei cade jos",
+    "când plânge cineva",
+    "niciodată"
+   ],
+   "Profesorul fluieră după câteva secunde."
+  ],
+  [
+   "Ce calitate dezvoltă „Nu te lăsa, frate!”?",
+   "forța",
+   [
+    "viteza de reacție la fluier",
+    "rezistența la frig",
+    "precizia aruncării"
+   ],
+   "Împingem cu forță constantă."
+  ],
+  [
+   "Ce calitate dezvoltă mersul pe jos zilnic, mult timp?",
+   "rezistența",
+   [
+    "forța mâinilor",
+    "viteza maximă",
+    "precizia"
+   ],
+   "Efortul de durată crește rezistența."
+  ],
+  [
+   "Ce calitate folosești la un sprint de 20 de metri?",
+   "viteza",
+   [
+    "rezistența de o oră",
+    "forța brațelor",
+    "răbdarea"
+   ],
+   "Sprintul cere viteză."
+  ],
+  [
+   "Ce calitate folosești când cari un ghiozdan greu?",
+   "forța",
+   [
+    "viteza",
+    "ritmul",
+    "precizia la țintă"
+   ],
+   "Ridicăm și ducem greutăți cu forță."
+  ],
+  [
+   "Care e diferența dintre viteză și rezistență?",
+   "viteza e repede, rezistența e mult timp",
+   [
+    "sunt exact la fel",
+    "viteza e greutate, rezistența e săritură",
+    "nu există diferență"
+   ],
+   "Rezistența înseamnă durată."
+  ],
+  [
+   "Ce strigă colegii ca să-și încurajeze perechea?",
+   "„Nu te lăsa, frate!”",
+   [
+    "„Lasă-te, frate!”",
+    "„Ești slab!”",
+    "„Fugi acasă!”"
+   ],
+   "Încurajarea dă numele jocului."
+  ],
+  [
+   "Cum îți dai seama că te-ai liniștit după efort?",
+   "respirația și pulsul revin la normal",
+   [
+    "începe să te doară pieptul",
+    "amețești",
+    "nu mai simți pulsul deloc"
+   ],
+   "Corpul revine treptat."
+  ],
+  [
+   "Ce faci dacă simți că ai obosit foarte tare?",
+   "iau o pauză și spun profesorului",
+   [
+    "continui fără să spun, ca să nu pierd",
+    "alerg mai tare",
+    "plec singur acasă"
+   ],
+   "Profesorul ne ajută să ne dozăm efortul."
+  ],
+  [
+   "Ce faci dacă ți-e sete în timpul orei?",
+   "beau câteva guri de apă în pauză",
+   [
+    "beau o sticlă întreagă de apă, în fugă, pe teren",
+    "nu beau deloc",
+    "beau suc acidulat"
+   ],
+   "Puțină apă, în pauză."
+  ],
+  [
+   "Ce simte palma pe piept, în stânga?",
+   "bătăile inimii",
+   [
+    "aerul din plămâni",
+    "stomacul",
+    "mușchii brațului"
+   ],
+   "Inima e în stânga pieptului."
+  ],
+  [
+   "Care joc are o casă la fiecare capăt al terenului?",
+   "Uliul și porumbeii",
+   [
+    "Nu te lăsa, frate!",
+    "Elasticul",
+    "Țintașii iscusiți"
+   ],
+   "Porumbeii aleargă între case."
+  ],
+  [
+   "Care joc se joacă de o parte și de alta a unei linii, palmă în palmă?",
+   "Nu te lăsa, frate!",
+   [
+    "Uliul și porumbeii",
+    "Poșta merge",
+    "Ocupă locul"
+   ],
+   "Cei doi se împing peste linie."
+  ],
+  [
+   "Pulsul după sărituri e mai mic decât pulsul în repaus.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Efortul crește pulsul."
+  ],
+  [
+   "Dacă te doare pieptul, e bine să continui jocul ca să nu pierzi.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Ne oprim imediat și anunțăm."
+  ],
+  [
+   "Porumbelul atins de uliu iese din joc și stă pe bancă.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "El devine uliu și îl ajută."
+  ],
+  [
+   "Ce se întâmplă cu respirația la efort?",
+   "devine mai deasă",
+   [
+    "devine mai rară și mai lentă",
+    "se oprește",
+    "nu se schimbă"
+   ],
+   "Corpul are nevoie de mai mult aer."
+  ],
+  [
+   "Ce nu facem după alergare?",
+   "nu ne culcăm brusc",
+   [
+    "nu mergem încet",
+    "nu respirăm adânc",
+    "nu bem câteva guri de apă"
+   ],
+   "Mergem încet, nu ne oprim brusc."
+  ],
+  [
+   "De ce e bine să știm pulsul în repaus?",
+   "ca să vedem cât crește la efort",
+   [
+    "ca să știm câți ani avem",
+    "ca să alergăm mai încet",
+    "nu ajută"
+   ],
+   "Comparăm repausul cu efortul."
+  ],
+  [
+   "Ce ar trebui să facă un uliu care atinge prea tare?",
+   "să atingă mai ușor, cu palma",
+   [
+    "să atingă și mai tare",
+    "să împingă",
+    "să tragă de haine"
+   ],
+   "Atingerea e ușoară."
+  ],
+  [
+   "Ce faci dacă perechea ta e mult mai puternică?",
+   "cer altă pereche, potrivită",
+   [
+    "împing cu smucituri, ca să-l surprind",
+    "mă feresc brusc",
+    "renunț la sport"
+   ],
+   "Perechile trebuie să fie potrivite."
+  ],
+  [
+   "Ce înseamnă un joc „pentru inimă și respirație”?",
+   "un joc care antrenează inima și plămânii",
+   [
+    "un joc despre sentimente",
+    "un joc fără mișcare",
+    "un joc de cuvinte"
+   ],
+   "Efortul antrenează inima și plămânii."
+  ],
+  [
+   "De unde pornesc porumbeii la începutul jocului?",
+   "dintr-o casă",
+   [
+    "din mijlocul terenului, lângă uliu",
+    "de pe bancă",
+    "din vestiar"
+   ],
+   "Porumbeii stau într-una dintre case."
+  ],
+  [
+   "Ce faci dacă ești uliu și un porumbel cade?",
+   "mă opresc și îl ajut",
+   [
+    "îl ating repede, că e jos",
+    "râd",
+    "continui"
+   ],
+   "Siguranța e mai importantă."
+  ],
+  [
+   "Ce simțim pe piept când alergăm?",
+   "inima bătând tare",
+   [
+    "stomacul care cântă",
+    "mâinile reci",
+    "urechile care se încălzesc"
+   ],
+   "Inima bate mai tare la efort."
+  ],
+  [
+   "Ce rol are uliul în joc?",
+   "prinde porumbei",
+   [
+    "păzește casele porumbeilor",
+    "numără traversările",
+    "aruncă mingea la țintă"
+   ],
+   "Uliul îi atinge pe porumbei."
+  ],
+  [
+   "Ce face profesorul la final, la „Nu te lăsa, frate!”?",
+   "fluieră",
+   [
+    "împinge și el în pereche",
+    "strigă „lasă-te!”",
+    "pleacă din sală"
+   ],
+   "Fluierul oprește jocul."
+  ],
+  [
+   "Ce sunt casele din Uliul și porumbeii?",
+   "locuri sigure",
+   [
+    "locuri unde stă uliul",
+    "locuri de aruncat mingea",
+    "locuri unde ne culcăm"
+   ],
+   "În casă porumbelul nu poate fi prins."
+  ],
+  [
+   "Ce facem dacă amețim?",
+   "ne oprim",
+   [
+    "ne învârtim, ca să treacă",
+    "alergăm mai repede",
+    "nu spunem nimănui"
+   ],
+   "Amețeala ne cere să ne oprim."
+  ]
+ ],
+ "greu": [
+  [
+   "Ana are 20 de bătăi în repaus pe un sfert de minut, iar după sărituri 30. Cu câte a crescut pulsul?",
+   "10",
+   [
+    "50",
+    "20",
+    "30"
+   ],
+   "30 − 20 = 10."
+  ],
+  [
+   "Pulsul lui Dan: 22 de bătăi în repaus și cu 8 mai multe după efort. Cât are după efort?",
+   "30",
+   [
+    "14",
+    "28",
+    "32"
+   ],
+   "22 + 8 = 30."
+  ],
+  [
+   "La Uliul și porumbeii sunt 1 uliu și 15 porumbei. După prima traversare sunt atinși 3. Câți porumbei au rămas?",
+   "12",
+   [
+    "18",
+    "13",
+    "4"
+   ],
+   "15 − 3 = 12."
+  ],
+  [
+   "Sunt 1 uliu și 15 porumbei. După prima traversare sunt atinși 3. Câți ulii sunt acum?",
+   "4",
+   [
+    "3",
+    "1",
+    "12"
+   ],
+   "1 + 3 = 4 ulii."
+  ],
+  [
+   "Facem 4 ture de efort a câte 2 minute. Cât timp e efortul în total?",
+   "8 minute",
+   [
+    "6 minute",
+    "2 minute",
+    "10 minute"
+   ],
+   "4 × 2 = 8 minute."
+  ],
+  [
+   "Sunt 20 de copii la „Nu te lăsa, frate!”. Câte perechi se formează?",
+   "10",
+   [
+    "20",
+    "40",
+    "5"
+   ],
+   "20 : 2 = 10 perechi."
+  ],
+  [
+   "Ce ordine e corectă într-o tură de joc?",
+   "efort, pauză scurtă cu apă, efort",
+   [
+    "efort fără nicio oprire, o oră întreagă",
+    "pauză lungă, apoi nimic",
+    "apă multă, apoi sprint"
+   ],
+   "Alternăm efortul cu pauza."
+  ],
+  [
+   "Ce ordine e corectă după o alergare lungă?",
+   "merg încet, respir adânc, pulsul scade",
+   [
+    "mă culc brusc pe jos, apoi alerg iar",
+    "beau mult suc, apoi sar",
+    "mă opresc brusc și stau"
+   ],
+   "Coborâm efortul treptat."
+  ],
+  [
+   "Care dintre acestea NU e un semn să te oprești imediat?",
+   "transpirația ușoară",
+   [
+    "amețeala",
+    "durerea în piept",
+    "lipsa de aer, cu respirație grea"
+   ],
+   "Transpirația e firească la efort."
+  ],
+  [
+   "Care situație cere oprirea imediată?",
+   "nu-mi mai ajunge aerul",
+   [
+    "am obosit puțin, după o tură",
+    "transpir ușor pe frunte",
+    "inima bate puțin mai repede"
+   ],
+   "Lipsa de aer e un semnal de oprire."
+  ],
+  [
+   "De ce e ultimul porumbel prins uliul jocului următor?",
+   "a rezistat cel mai mult",
+   [
+    "a fost cel mai lent dintre porumbei",
+    "a greșit primul",
+    "așa a vrut el"
+   ],
+   "Ultimul prins e premiat cu rolul."
+  ],
+  [
+   "Ce s-ar întâmpla dacă uliul i-ar împinge pe porumbei?",
+   "ar putea cădea și s-ar putea lovi",
+   [
+    "jocul ar fi mai sigur și mai frumos",
+    "ar câștiga corect",
+    "nimic"
+   ],
+   "Atingem ușor, nu împingem."
+  ],
+  [
+   "La „Nu te lăsa, frate!”, Vlad face un pas înapoi după 3 secunde. Ce înseamnă?",
+   "colegul lui a reușit să-l mute",
+   [
+    "Vlad a câștigat jocul",
+    "e egalitate",
+    "Vlad trebuie să iasă din clasă"
+   ],
+   "Câștigă cel care mută colegul un pas înapoi."
+  ],
+  [
+   "Ce ar face un coleg bun la „Nu te lăsa, frate!”, dacă perechea lui începe să alunece?",
+   "reduce împingerea, ca să nu cadă",
+   [
+    "împinge mai tare, să câștige",
+    "se ferește brusc",
+    "râde"
+   ],
+   "Grija pentru coleg e pe primul loc."
+  ],
+  [
+   "De ce se ține jocul „Nu te lăsa, frate!” doar câteva secunde?",
+   "efortul de forță obosește repede",
+   [
+    "profesorul se plictisește repede de el",
+    "așa e mai amuzant",
+    "ca să nu câștige nimeni"
+   ],
+   "Forța maximă se folosește scurt."
+  ],
+  [
+   "Ce calitate lucrezi mai mult într-o drumeție lungă la munte?",
+   "rezistența",
+   [
+    "viteza de start",
+    "forța la frânghie",
+    "precizia la țintă"
+   ],
+   "Mergem mult timp."
+  ],
+  [
+   "Ce calitate lucrezi când tragi o sanie cu un prieten în ea?",
+   "forța",
+   [
+    "rezistența la frig",
+    "viteza de reacție",
+    "ritmul"
+   ],
+   "Tragem o greutate."
+  ],
+  [
+   "Ce calitate lucrezi când pornești primul la ștafetă?",
+   "viteza",
+   [
+    "forța",
+    "rezistența de o oră",
+    "precizia"
+   ],
+   "Pornirea rapidă e viteză."
+  ],
+  [
+   "De ce inspirăm pe nas?",
+   "aerul se încălzește și se curăță",
+   [
+    "ca să facem mai mult zgomot când respirăm",
+    "ca să nu respirăm",
+    "așa e mai rapid"
+   ],
+   "Nasul pregătește aerul."
+  ],
+  [
+   "Ce lipsește: viteza, forța și ___ sunt calitățile din lecție.",
+   "rezistența",
+   [
+    "ritmul tamburinei",
+    "precizia la țintă",
+    "echilibrul pe bancă"
+   ],
+   "Lecția vorbește despre viteză, forță, rezistență."
+  ],
+  [
+   "Ce lipsește: la efort inima bate mai ___.",
+   "repede",
+   [
+    "încet",
+    "rar, ca în somn",
+    "puțin"
+   ],
+   "Efortul accelerează inima."
+  ],
+  [
+   "Ce lipsește: atingem colegul ușor, cu ___, pe umăr sau pe spate.",
+   "palma",
+   [
+    "pumnul",
+    "piciorul",
+    "cotul"
+   ],
+   "Atingerea e ușoară, cu palma."
+  ],
+  [
+   "Care propoziție e greșită?",
+   "porumbelul atins pleacă din joc",
+   [
+    "uliul atinge ușor porumbeii",
+    "porumbeii aleargă între case",
+    "porumbelul atins devine uliu"
+   ],
+   "Porumbelul atins devine uliu."
+  ],
+  [
+   "Care propoziție e corectă?",
+   "după efort mergem încet și respirăm adânc",
+   [
+    "după efort ne culcăm brusc",
+    "după efort alergăm iar repede",
+    "după efort nu mai respirăm"
+   ],
+   "Coborâm efortul treptat."
+  ],
+  [
+   "Care propoziție e greșită?",
+   "la „Nu te lăsa, frate!” împingem cu smucituri",
+   [
+    "perechile sunt de aceeași putere",
+    "profesorul fluieră oprirea",
+    "colegii strigă „Nu te lăsa, frate!”"
+   ],
+   "Împingem constant, fără smucituri."
+  ],
+  [
+   "Mara a alergat 3 ture, cu pauză de 1 minut între ele. Câte pauze a avut?",
+   "2",
+   [
+    "3",
+    "1",
+    "4"
+   ],
+   "Între 3 ture sunt 2 pauze."
+  ],
+  [
+   "Un joc are 5 ture de efort. Câte pauze sunt între ele?",
+   "4",
+   [
+    "5",
+    "6",
+    "3"
+   ],
+   "Între 5 ture sunt 4 pauze."
+  ],
+  [
+   "Ce faci dacă un coleg nu-ți spune că îl doare pieptul, dar vezi că se ține de piept?",
+   "anunț profesorul",
+   [
+    "aștept să-mi spună el",
+    "continui jocul",
+    "îi spun să alerge"
+   ],
+   "Îl ajutăm anunțând profesorul."
+  ],
+  [
+   "De ce îi spunem profesorului, nu doar unui coleg, când ne e rău?",
+   "profesorul știe ce trebuie făcut",
+   [
+    "colegul se supără dacă îi spunem lui",
+    "profesorul ne dă note",
+    "nu contează cui"
+   ],
+   "Adultul poate ajuta corect."
+  ],
+  [
+   "Ce urmează după ce simți pulsul în repaus?",
+   "faci zece sărituri și îl simți din nou",
+   [
+    "dormi zece minute pe saltea",
+    "mănânci ceva",
+    "nu mai faci nimic"
+   ],
+   "Comparăm înainte și după efort."
+  ],
+  [
+   "Ce ar trebui să arate pulsul la 5 minute după efort și mers încet?",
+   "mai liniștit decât imediat după efort",
+   [
+    "mai rapid decât la efort",
+    "oprit",
+    "mult mai mare"
+   ],
+   "Mersul încet calmează pulsul."
+  ],
+  [
+   "Unde e inima: în partea stângă sau dreaptă a pieptului?",
+   "stânga",
+   [
+    "dreapta",
+    "în mijlocul burții",
+    "în spate"
+   ],
+   "Simțim bătăile mai bine în stânga."
+  ],
+  [
+   "De ce trebuie perechile egale la „Nu te lăsa, frate!”?",
+   "ca niciunul să nu fie rănit sau dezavantajat",
+   [
+    "ca să câștige mereu cel mai mic",
+    "ca să fie amuzant",
+    "ca să nu joace nimeni"
+   ],
+   "Jocul e drept și sigur."
+  ],
+  [
+   "De ce ne mișcăm alternând efortul cu odihna?",
+   "ca să antrenăm inima fără s-o obosim prea tare",
+   [
+    "ca să nu facem efort deloc",
+    "ca să bem multă apă",
+    "ca să terminăm repede"
+   ],
+   "Antrenamentul cere și odihnă."
+  ],
+  [
+   "Ce înseamnă că un copil este rezistent?",
+   "se poate mișca mult fără să obosească repede",
+   [
+    "ridică orice greutate",
+    "aleargă un pas foarte repede",
+    "nu se mișcă"
+   ],
+   "Rezistența e puterea de a continua."
+  ],
+  [
+   "Care joc din lecție folosește mai multe calități deodată: viteză și rezistență?",
+   "Uliul și porumbeii",
+   [
+    "Nu te lăsa, frate!",
+    "pulsul la încheietură",
+    "mersul încet după joc"
+   ],
+   "Traversările repetate cer ambele."
+  ],
+  [
+   "La Uliul și porumbeii, ce strategie e bună pentru porumbei?",
+   "să alerge spre locurile libere",
+   [
+    "să alerge drept spre ulii, ca să-i păcălească",
+    "să stea pe loc în mijloc",
+    "să se ascundă după profesor"
+   ],
+   "Ne ferim alergând unde nu sunt ulii."
+  ],
+  [
+   "La Uliul și porumbeii, ce strategie e bună pentru ulii?",
+   "să lucreze împreună, ca o echipă",
+   [
+    "să stea fiecare într-o casă",
+    "să tragă porumbeii de haine",
+    "să împingă"
+   ],
+   "Ulii se ajută între ei."
+  ],
+  [
+   "De ce după zece sărituri pulsul crește?",
+   "mușchii cer mai mult sânge și aer",
+   [
+    "săriturile opresc inima",
+    "ne e frig",
+    "așa ne încălzim mâinile"
+   ],
+   "Inima pompează mai repede la efort."
+  ],
+  [
+   "Ce faci dacă în timpul jocului simți o durere ușoară în lateral, la alergare?",
+   "încetinesc și respir adânc",
+   [
+    "alerg și mai repede",
+    "mă opresc brusc și mă culc",
+    "nu respir"
+   ],
+   "Încetinim și respirăm liniștit."
+  ],
+  [
+   "Pulsul tău e 25 de bătăi într-un sfert de minut. Al colegului e cu 3 mai mic. Cât e al colegului?",
+   "22",
+   [
+    "28",
+    "23",
+    "3"
+   ],
+   "25 − 3 = 22."
+  ],
+  [
+   "Sunt 6 perechi la „Nu te lăsa, frate!”. Câți copii joacă?",
+   "12",
+   [
+    "6",
+    "8",
+    "18"
+   ],
+   "6 × 2 = 12."
+  ],
+  [
+   "Ce greșeală e în propoziția: „Inspirăm pe gură și expirăm pe nas”?",
+   "e invers: inspirăm pe nas, expirăm pe gură",
+   [
+    "nu respirăm deloc",
+    "respirăm doar pe urechi",
+    "nu e nicio greșeală"
+   ],
+   "Inspirăm pe nas, expirăm pe gură."
+  ],
+  [
+   "Ce greșeală e în propoziția: „Uliul îl împinge pe porumbel”?",
+   "uliul doar îl atinge ușor",
+   [
+    "uliul îl trage de haine",
+    "uliul îl lovește",
+    "nu e nicio greșeală în propoziție"
+   ],
+   "Atingem ușor, cu palma."
+  ],
+  [
+   "Ce greșeală e în propoziția: „La efort inima bate mai încet”?",
+   "bate mai repede",
+   [
+    "bate la fel",
+    "se oprește",
+    "nu e nicio greșeală"
+   ],
+   "Efortul crește bătăile inimii."
+  ],
+  [
+   "Ce jocuri din lecții anterioare cer tot viteză?",
+   "ștafeta și Șoarecele și pisica",
+   [
+    "Elasticul pe loc",
+    "aruncarea la țintă",
+    "mersul în echilibru"
+   ],
+   "Toate au alergare rapidă."
+  ],
+  [
+   "De ce bem doar câteva guri de apă, nu o sticlă întreagă, în pauză?",
+   "prea multă apă ne îngreunează la alergare",
+   [
+    "apa e interzisă la ora de sport",
+    "apa e prea rece",
+    "nu contează"
+   ],
+   "Puțină apă, des."
+  ],
+  [
+   "Iepu încheie: jocurile dau viteză, forță, rezistență, iar la efort inima bate mai repede. Ce mai spune?",
+   "dacă ne doare ceva, ne oprim și anunțăm",
+   [
+    "dacă ne doare, alergăm mai tare",
+    "nu bem apă",
+    "nu ne oprim niciodată"
+   ],
+   "Siguranța e pe primul loc."
+  ],
+  [
+   "Câte calități motrice numește lecția?",
+   "3",
+   [
+    "2",
+    "4",
+    "5"
+   ],
+   "Viteza, forța și rezistența."
+  ],
+  [
+   "Ce simți la încheietură, după 10 sărituri?",
+   "pulsul mai rapid",
+   [
+    "pulsul oprit de tot",
+    "mâna amorțită",
+    "nimic, ca înainte"
+   ],
+   "Efortul crește pulsul."
+  ],
+  [
+   "Sunt 4 ulii și 10 porumbei. Câți copii joacă?",
+   "14",
+   [
+    "6",
+    "10",
+    "40"
+   ],
+   "4 + 10 = 14."
+  ],
+  [
+   "Ultimul porumbel e prins. Ce rol primește?",
+   "uliu",
+   [
+    "porumbel, din nou",
+    "arbitru pentru tot jocul",
+    "spectator pe bancă"
+   ],
+   "El devine uliul jocului următor."
+  ],
+  [
+   "Ce faci cu palmele la „Nu te lăsa, frate!”?",
+   "le lipesc de ale colegului",
+   [
+    "îl țin de tricou, de umăr",
+    "îl împing în piept, cu pumnii",
+    "le ascund la spate"
+   ],
+   "Stăm palmă în palmă."
+  ]
+ ]
+}

@@ -1,0 +1,1722 @@
+{
+ "id": "3-romana-nu-am-inteles",
+ "titlu": "„Mai spune o dată!”: ce facem când nu înțelegem un mesaj",
+ "clasa": 3,
+ "materie": "romana",
+ "usor": [
+  [
+   "Nu ai auzit ce a spus doamna învățătoare. Ce îi spui?",
+   "Puteți repeta, vă rog?",
+   [
+    "Ce? Ce ați zis acolo?",
+    "Nu contează, las-o așa.",
+    "Mai zi o dată, hai!"
+   ],
+   "Unui adult îi cerem politicos să repete: „Puteți repeta, vă rog?”",
+   "👂"
+  ],
+  [
+   "Colegul a vorbit prea încet și nu l-ai auzit. Ce îi spui?",
+   "Poți să vorbești mai tare, te rog?",
+   [
+    "Taci, nu se aude nimic din ce spui!",
+    "Lasă, nu mai zice.",
+    "Ce tot șoptești acolo?"
+   ],
+   "Spunem exact ce ne trebuie: să vorbească mai tare.",
+   "🔉"
+  ],
+  [
+   "Prietenul îți povestește ceva foarte repede. Ce îi spui?",
+   "Poți să vorbești mai rar?",
+   [
+    "Ce? Ce? Ce?",
+    "Taci puțin, că mă amețești!",
+    "Nu mai vreau să aud nimic."
+   ],
+   "Îi cerem politicos să vorbească mai rar.",
+   "🐇"
+  ],
+  [
+   "Nu știi ce înseamnă cuvântul „clepsidră”. Ce faci?",
+   "întreb ce înseamnă",
+   [
+    "mă prefac că știu ce e",
+    "îl sar și merg mai departe",
+    "râd ca și cum aș ști"
+   ],
+   "Întrebăm chiar despre cuvântul necunoscut.",
+   "⏳"
+  ],
+  [
+   "Ce înseamnă „clepsidră”, cuvântul explicat în lecție?",
+   "un ceas vechi cu nisip",
+   [
+    "o floare de munte",
+    "un fel de prăjitură",
+    "un instrument cu coarde"
+   ],
+   "Clepsidra măsoară timpul cu nisip care curge.",
+   "⏳"
+  ],
+  [
+   "Ce NU facem când nu am înțeles un mesaj?",
+   "ne prefacem că am înțeles",
+   [
+    "cerem să se repete mesajul",
+    "întrebăm ce înseamnă un cuvânt",
+    "cerem să se vorbească mai rar"
+   ],
+   "Dacă ne prefacem, rămânem fără informație.",
+   "🙈"
+  ],
+  [
+   "E bine să spui că nu ai înțeles un mesaj?",
+   "da",
+   [
+    "nu"
+   ],
+   "E nevoie de curaj și e foarte bine să spui.",
+   "💪"
+  ],
+  [
+   "E bine să te prefaci că ai înțeles, ca să nu te rușinezi?",
+   "nu",
+   [
+    "da"
+   ],
+   "Dacă ne prefacem, putem greși mai târziu.",
+   "🙈"
+  ],
+  [
+   "Care e un motiv pentru care nu înțelegem un mesaj?",
+   "e gălăgie în jur",
+   [
+    "mesajul e spus foarte clar",
+    "persoana vorbește rar și tare",
+    "suntem atenți la cel care vorbește"
+   ],
+   "Zgomotul ne împiedică să auzim.",
+   "🔊"
+  ],
+  [
+   "Colegul îți spune: „Ne întâlnim mâine la poarta școlii.” Ce informație lipsește?",
+   "ora",
+   [
+    "locul",
+    "ziua",
+    "numele colegului"
+   ],
+   "Știm ziua (mâine) și locul (poarta), dar nu și ora.",
+   "⏰"
+  ],
+  [
+   "Ai auzit: „Ne vedem mâine la ora cinci.” Ce informație lipsește?",
+   "locul",
+   [
+    "ora",
+    "ziua",
+    "nimic nu lipsește"
+   ],
+   "Știm când, dar nu știm unde.",
+   "📍"
+  ],
+  [
+   "Ai auzit: „Ne vedem în parc, la ora cinci.” Ce informație lipsește?",
+   "ziua",
+   [
+    "ora",
+    "locul",
+    "numele parcului"
+   ],
+   "Nu știm în ce zi ne vedem.",
+   "📅"
+  ],
+  [
+   "Cum verifici că ai înțeles bine un mesaj?",
+   "îl repet cu vorbele mele",
+   [
+    "dau din cap și zâmbesc",
+    "plec repede la joacă",
+    "îl uit și întreb altă dată"
+   ],
+   "Repetăm și întrebăm: „Am înțeles bine?”",
+   "🔁"
+  ],
+  [
+   "Ce întrebare pui după ce repeți mesajul cu vorbele tale?",
+   "Am înțeles bine?",
+   [
+    "Ce mai faci astăzi?",
+    "Unde ai fost ieri?",
+    "Pot să plec acum?"
+   ],
+   "Celălalt confirmă sau ne corectează.",
+   "✅"
+  ],
+  [
+   "Colegul nu înțelege ce îi spui. Ce faci?",
+   "explic altfel, calm",
+   [
+    "mă supăr și plec de lângă el",
+    "îi spun că nu e atent deloc",
+    "strig același lucru mai tare"
+   ],
+   "Repetăm calm sau spunem cu alte cuvinte.",
+   "🙂"
+  ],
+  [
+   "Cum asculți ca să înțelegi din prima?",
+   "privesc persoana care vorbește",
+   [
+    "mă uit pe fereastră afară",
+    "vorbesc cu colegul de bancă",
+    "mă joc cu creionul sub bancă"
+   ],
+   "Atenția ne ajută să înțelegem.",
+   "👀"
+  ],
+  [
+   "Când punem o întrebare celui care vorbește?",
+   "după ce termină",
+   [
+    "în mijlocul frazei lui",
+    "înainte să înceapă",
+    "niciodată, rămânem tăcuți"
+   ],
+   "Nu întrerupem: întrebăm după ce a terminat de vorbit.",
+   "✋"
+  ],
+  [
+   "Ce spui unui adult când nu ai înțeles?",
+   "Puteți repeta, vă rog?",
+   [
+    "Ce-ai zis, mă?",
+    "Repetă, hai!",
+    "Nu am înțeles, gata, lăsați."
+   ],
+   "Adulților le vorbim cu „dumneavoastră”.",
+   "👩"
+  ],
+  [
+   "Ce spui unui coleg când nu ai înțeles?",
+   "Poți să repeți, te rog?",
+   [
+    "Ce-i, mă?",
+    "Zi iar, repede, că nu am timp!",
+    "Ești greu de înțeles!"
+   ],
+   "Și colegilor le cerem politicos.",
+   "👦"
+  ],
+  [
+   "Care cuvânt face cererea politicoasă?",
+   "te rog",
+   [
+    "repede",
+    "acum",
+    "gata"
+   ],
+   "„Te rog” arată respect.",
+   "🙏"
+  ],
+  [
+   "Un copil mai mic nu înțelege cuvântul „anotimp”. Ce îi spui?",
+   "o parte a anului, ca vara sau iarna",
+   [
+    "o zi foarte călduroasă de vară",
+    "un fel de ceas care arată ora",
+    "o lună cu multe sărbători"
+   ],
+   "Explicăm cu un exemplu: vara, iarna.",
+   "🍂"
+  ],
+  [
+   "Ce faci când e prea multă gălăgie și nu auzi mesajul?",
+   "cer să se repete după ce se face liniște",
+   [
+    "strig mai tare decât toți ceilalți",
+    "mă prefac că am auzit tot",
+    "plec și nu mai ascult deloc"
+   ],
+   "Așteptăm liniștea și cerem repetarea.",
+   "🔇"
+  ],
+  [
+   "Doamna spune un cuvânt nou: „perpendicular”. Ce întrebare pui?",
+   "Ce înseamnă cuvântul „perpendicular”?",
+   [
+    "Când se termină ora de matematică?",
+    "Unde e ghiozdanul meu?",
+    "Pot să ies afară?"
+   ],
+   "Întrebăm exact despre cuvântul pe care nu-l știm.",
+   "📐"
+  ],
+  [
+   "Ai auzit: „Excursia e joi, la ora…” și a sunat clopoțelul. Ce întrebi?",
+   "La ce oră e excursia?",
+   [
+    "Ce?",
+    "Care excursie, ce zici?",
+    "Excursia e joi?"
+   ],
+   "Întrebăm exact partea care lipsește: ora.",
+   "🔔"
+  ],
+  [
+   "De ce nu e bine să întrebi doar „Ce?”",
+   "celălalt nu știe ce să repete",
+   [
+    "e un cuvânt prea lung pentru copii",
+    "e prea politicos",
+    "e prea greu de spus"
+   ],
+   "Întrebăm exact ce lipsește, ca să ni se repete acea parte.",
+   "❓"
+  ],
+  [
+   "E nevoie de curaj ca să spui „Nu am înțeles”?",
+   "da",
+   [
+    "nu"
+   ],
+   "Nu e ușor, dar e foarte bine să o spunem.",
+   "🦁"
+  ],
+  [
+   "Ce faci dacă celălalt nu te înțelege?",
+   "repet calm, mai rar",
+   [
+    "mă supăr pe el",
+    "nu mai vorbesc",
+    "îl cert că nu ascultă"
+   ],
+   "Nu ne supărăm: repetăm calm și mai rar.",
+   "😌"
+  ],
+  [
+   "Care propoziție arată că ai ascultat atent?",
+   "Deci ne vedem joi la 8, la poartă.",
+   [
+    "Nu știu, n-am fost atent la ce spui.",
+    "Zi tu mai departe, eu mă joc.",
+    "Am uitat deja ce mi-ai spus."
+   ],
+   "Repetăm mesajul ca să verificăm că am înțeles.",
+   "👂"
+  ],
+  [
+   "Ce faci dacă nu înțelegi o cerință la un exercițiu?",
+   "o rog pe doamna să o explice",
+   [
+    "scriu orice, la întâmplare",
+    "copiez de la colegul meu",
+    "las exercițiul gol și tac"
+   ],
+   "Cerem o explicație celui care știe.",
+   "📝"
+  ],
+  [
+   "Un turist îți vorbește repede și nu înțelegi. Ce spui?",
+   "Vorbiți mai rar, vă rog.",
+   [
+    "Nu vă înțeleg, plecați de aici.",
+    "Ce tot spuneți acolo?",
+    "Nu mă interesează."
+   ],
+   "Îi cerem politicos să vorbească mai rar.",
+   "🧳"
+  ],
+  [
+   "Care e cel mai potrivit moment să ceri repetarea?",
+   "imediat ce persoana a terminat de vorbit",
+   [
+    "a doua zi, după ce ai uitat tot",
+    "în timp ce persoana încă vorbește",
+    "niciodată, ca să nu deranjezi"
+   ],
+   "Întrebăm după ce termină, ca să nu întrerupem.",
+   "⏱️"
+  ],
+  [
+   "Ce poate face o persoană care vorbește prea încet?",
+   "să vorbească mai tare",
+   [
+    "să vorbească mai repede",
+    "să tacă de tot",
+    "să se întoarcă cu spatele"
+   ],
+   "Îi cerem să vorbească mai tare.",
+   "📢"
+  ],
+  [
+   "Ce înseamnă un mesaj incomplet?",
+   "îi lipsește o informație",
+   [
+    "e spus prea frumos",
+    "are prea multe cuvinte",
+    "e spus de un adult"
+   ],
+   "Un mesaj incomplet are o parte lipsă, de exemplu ora sau locul.",
+   "🧩"
+  ],
+  [
+   "Mama spune: „Vin să te iau de la școală.” Ce întrebi ca să afli ce lipsește?",
+   "La ce oră vii?",
+   [
+    "Vii să mă iei?",
+    "Unde e școala?",
+    "Cine e mama?"
+   ],
+   "Lipsește ora.",
+   "🏫"
+  ],
+  [
+   "Ce faci când un cuvânt dintr-o carte nu îl înțelegi?",
+   "întreb un adult sau caut în dicționar",
+   [
+    "sar peste el și nu mă mai gândesc",
+    "inventez singur un înțeles",
+    "închid cartea și nu mai citesc"
+   ],
+   "Aflăm ce înseamnă cuvântul.",
+   "📖"
+  ],
+  [
+   "Colegul tău vorbește cu spatele la tine. Ce poți să-i spui?",
+   "Te rog, întoarce-te, nu te aud.",
+   [
+    "Ești nepoliticos, nu vorbesc cu tine!",
+    "Lasă, nu mai contează ce spui.",
+    "Taci, că nu înțeleg nimic!"
+   ],
+   "Cerem politicos să ne privească.",
+   "🔄"
+  ],
+  [
+   "Care dintre aceste cereri e politicoasă?",
+   "Mai spune o dată, te rog!",
+   [
+    "Spune iar și gata, că mă grăbesc!",
+    "Zi odată ca lumea!",
+    "Hai, repetă repede!"
+   ],
+   "„Te rog” face cererea politicoasă.",
+   "🙏"
+  ],
+  [
+   "Ce faci dacă ai înțeles greșit și celălalt te corectează?",
+   "îi mulțumesc și rețin varianta corectă",
+   [
+    "mă cert cu el că am dreptate",
+    "mă supăr și plec de acolo",
+    "fac tot cum am înțeles eu"
+   ],
+   "Corectarea ne ajută să avem informația bună.",
+   "🙏"
+  ],
+  [
+   "Doamna dă tema prea repede și nu ai notat tot. Ce spui?",
+   "Puteți repeta tema, vă rog?",
+   [
+    "Nu mai fac tema azi.",
+    "Nu am auzit, nu contează.",
+    "Colegul îmi spune el."
+   ],
+   "Cerem politicos să ni se repete.",
+   "📝"
+  ],
+  [
+   "Care e semnul că cineva nu a înțeles ce i-ai spus?",
+   "se uită nedumerit și întreabă „Ce?”",
+   [
+    "îți răspunde exact la întrebare",
+    "repetă corect ce ai spus",
+    "îți mulțumește și pleacă"
+   ],
+   "Atunci explicăm din nou, calm.",
+   "🤨"
+  ],
+  [
+   "La telefon se aude prost. Ce spui?",
+   "Nu vă aud bine, puteți repeta?",
+   [
+    "Închid, nu se aude nimic de acolo!",
+    "Vorbiți ca lumea, vă rog!",
+    "Lăsați, vorbim altă dată."
+   ],
+   "Spunem ce se întâmplă și cerem politicos să se repete.",
+   "📞"
+  ],
+  [
+   "Când explici altceva cuiva care nu înțelege, ce te ajută?",
+   "un exemplu",
+   [
+    "un strigăt",
+    "o supărare",
+    "o glumă urâtă"
+   ],
+   "Exemplul face explicația mai clară.",
+   "💡"
+  ],
+  [
+   "Ce faci cu privirea când cineva îți vorbește?",
+   "mă uit la persoana care vorbește",
+   [
+    "mă uit în caietul meu",
+    "mă uit la ceas tot timpul",
+    "mă uit pe geam afară"
+   ],
+   "Privind persoana, înțelegem mai bine.",
+   "👀"
+  ],
+  [
+   "Un cuvânt pe care nu-l știi te împiedică să înțelegi mesajul. Ce faci?",
+   "întreb ce înseamnă cuvântul",
+   [
+    "ignor mesajul întreg",
+    "mă supăr pe cel care vorbește",
+    "spun că am înțeles tot"
+   ],
+   "Aflăm cuvântul, apoi înțelegem mesajul.",
+   "🔤"
+  ],
+  [
+   "Ce faci dacă nu ai înțeles regula unui joc nou?",
+   "cer să mi se explice încă o dată",
+   [
+    "încep să joc cum vreau eu",
+    "plec și nu mai joc",
+    "mă prefac că știu regula"
+   ],
+   "Cerem o explicație, ca să jucăm corect.",
+   "🎲"
+  ],
+  [
+   "Ana a înțeles că serbarea e vineri. Ce întreabă ca să verifice?",
+   "Deci serbarea e vineri, așa e?",
+   [
+    "Serbarea e frumoasă, nu-i așa?",
+    "Ce rochie să port la serbare?",
+    "Cine mai vine la serbarea noastră?"
+   ],
+   "Repetăm și cerem confirmarea.",
+   "🎉"
+  ],
+  [
+   "Ce spunem când cineva ne-a repetat cu răbdare mesajul?",
+   "Mulțumesc!",
+   [
+    "Era și timpul!",
+    "Gata, destul.",
+    "Ai vorbit mult."
+   ],
+   "Mulțumim pentru ajutor.",
+   "🙏"
+  ],
+  [
+   "Care e un motiv pentru care nu înțelegem un mesaj?",
+   "persoana vorbește prea repede",
+   [
+    "persoana vorbește clar și rar",
+    "e liniște în clasă",
+    "ne uităm la persoana care vorbește"
+   ],
+   "Când se vorbește prea repede, nu prindem toate cuvintele.",
+   "💨"
+  ],
+  [
+   "Care e un motiv pentru care nu înțelegem un mesaj?",
+   "folosește un cuvânt necunoscut",
+   [
+    "folosește doar cuvinte cunoscute",
+    "vorbește tare și rar",
+    "ne spune un exemplu clar"
+   ],
+   "Un cuvânt nou ne poate încurca.",
+   "🔤"
+  ],
+  [
+   "Ce cuvânt lipsește? „Poți să ___, te rog?”",
+   "repeți",
+   [
+    "taci",
+    "pleci",
+    "strigi"
+   ],
+   "Cerem să ni se repete mesajul.",
+   "🔁"
+  ],
+  [
+   "Ce cuvânt lipsește? „Ce ___ cuvântul «clepsidră»?”",
+   "înseamnă",
+   [
+    "costă",
+    "mănâncă",
+    "doarme"
+   ],
+   "Întrebăm ce înseamnă cuvântul.",
+   "⏳"
+  ],
+  [
+   "Ce cuvânt lipsește? „Poți să vorbești mai ___, te rog? Vorbești prea repede.”",
+   "rar",
+   [
+    "repede",
+    "încet",
+    "departe"
+   ],
+   "Dacă se vorbește repede, cerem să se vorbească mai rar.",
+   "🐢"
+  ],
+  [
+   "Ce cuvânt lipsește? „Poți să vorbești mai ___, te rog? Nu te aud.”",
+   "tare",
+   [
+    "rar",
+    "încet",
+    "mult"
+   ],
+   "Dacă nu auzim, cerem să se vorbească mai tare.",
+   "🔊"
+  ]
+ ],
+ "normal": [
+  [
+   "Ai auzit: „Ne întâlnim la ora 8, la poarta școlii.” Ce informație lipsește?",
+   "ziua",
+   [
+    "ora",
+    "locul",
+    "nimic nu lipsește"
+   ],
+   "Nu știm în ce zi ne întâlnim.",
+   "📅"
+  ],
+  [
+   "Ai auzit: „Joi mergem la muzeu.” Ce întrebare îți aduce o informație care lipsește?",
+   "La ce oră plecăm?",
+   [
+    "Joi mergem la muzeu?",
+    "Muzeul e frumos?",
+    "Îți place joia?"
+   ],
+   "Ziua și locul le știm; ne lipsește ora.",
+   "🏛️"
+  ],
+  [
+   "Ai auzit doar: „…în sala de sport, la ora 10.” Ce întrebi?",
+   "În ce zi e activitatea?",
+   [
+    "La ce oră e activitatea?",
+    "Unde e activitatea?",
+    "E în sala de sport?"
+   ],
+   "Locul și ora le-ai auzit; lipsește ziua.",
+   "🏀"
+  ],
+  [
+   "Care e cea mai bună întrebare când nu ai auzit locul întâlnirii?",
+   "Unde ne întâlnim?",
+   [
+    "Ce?",
+    "Când ne întâlnim?",
+    "Ne întâlnim?"
+   ],
+   "Întrebăm exact partea care lipsește: locul.",
+   "📍"
+  ],
+  [
+   "Care e cea mai bună întrebare când nu ai auzit cine vine cu voi?",
+   "Cine mai vine cu noi?",
+   [
+    "Ce?",
+    "Unde mergem cu toții mâine?",
+    "Când plecăm?"
+   ],
+   "Întrebăm exact partea care lipsește: persoana.",
+   "👥"
+  ],
+  [
+   "Andrei repetă mesajul: „Deci ne vedem sâmbătă la 10, în parc. Am înțeles bine?” Ce face Andrei?",
+   "verifică dacă a înțeles bine",
+   [
+    "se preface că a înțeles tot",
+    "cere să se vorbească mai tare",
+    "refuză să vină în parc"
+   ],
+   "Repetarea cu vorbele noastre ne ajută să verificăm.",
+   "✅"
+  ],
+  [
+   "Colegul spune: „Nu, ne vedem duminică!” după ce ai repetat mesajul. Ce s-a întâmplat?",
+   "te-a corectat, înțeleseseși greșit",
+   [
+    "s-a supărat fără motiv pe tine",
+    "a uitat ce a spus mai devreme",
+    "nu a vrut să te asculte"
+   ],
+   "De aceea e bine să repetăm: aflăm dacă am greșit.",
+   "🔄"
+  ],
+  [
+   "Care e cea mai potrivită cerere pentru doamna bibliotecară care a vorbit prea încet?",
+   "Puteți vorbi mai tare, vă rog?",
+   [
+    "Vorbește mai tare, nu se aude!",
+    "Nu înțeleg ce tot spuneți acolo.",
+    "Zi o dată, dar mai tare!"
+   ],
+   "Adulților le spunem „vă rog” și „puteți”.",
+   "📚"
+  ],
+  [
+   "Un copil de grădiniță nu înțelege ce e „o lună”. Cum îi explici?",
+   "Cam patru săptămâni la rând.",
+   [
+    "E o lună, ce nu înțelegi?",
+    "Lasă, o să afli singur când crești mare.",
+    "E un cuvânt greu, nu-l poți învăța."
+   ],
+   "Explicăm cu cuvinte simple și un exemplu.",
+   "🌙"
+  ],
+  [
+   "Ce faci când spui ceva, iar colegul nu te înțelege?",
+   "spun altfel, cu alte cuvinte",
+   [
+    "spun exact la fel, dar strigând",
+    "îl las baltă și plec",
+    "râd de el că nu pricepe"
+   ],
+   "Folosim alte cuvinte sau un exemplu.",
+   "💬"
+  ],
+  [
+   "Care e cel mai bun exemplu pentru a explica „mobilier”?",
+   "masa, scaunul, dulapul",
+   [
+    "mărul, para, cireașa",
+    "câinele, pisica, calul",
+    "rochia, fusta, bluza"
+   ],
+   "Mobilierul înseamnă mobilele dintr-o încăpere.",
+   "🪑"
+  ],
+  [
+   "Care e cel mai bun exemplu pentru a explica „legume”?",
+   "morcovul, roșia, ardeiul",
+   [
+    "mărul, para, prunele",
+    "lupul, ursul, vulpea",
+    "caietul, creionul, rigla"
+   ],
+   "Legumele cresc în grădină: morcov, roșie, ardei.",
+   "🥕"
+  ],
+  [
+   "Dan nu a înțeles explicația, dar a spus „Da, da!” Ce se poate întâmpla?",
+   "va greși la temă",
+   [
+    "va lua sigur nota zece",
+    "va înțelege singur mai târziu",
+    "nu se va întâmpla nimic"
+   ],
+   "Dacă ne prefacem, nu aflăm ce trebuie să facem.",
+   "❌"
+  ],
+  [
+   "Ce înseamnă să soliciți o explicație?",
+   "să ceri să ți se explice",
+   [
+    "să explici tu altcuiva ceva",
+    "să taci și să asculți tot",
+    "să scrii totul pe tablă"
+   ],
+   "A solicita înseamnă a cere.",
+   "🙋"
+  ],
+  [
+   "Ce înseamnă să soliciți repetarea unui mesaj?",
+   "să ceri să ți se mai spună",
+   [
+    "să spui tu mesajul altcuiva",
+    "să scrii mesajul în caiet",
+    "să uiți mesajul imediat"
+   ],
+   "Rugăm persoana să repete.",
+   "🔁"
+  ],
+  [
+   "Doamna spune: „Mâine aduceți pensule și acuarele.” Nu știi ce sunt acuarelele. Ce întrebi?",
+   "Ce sunt acuarelele?",
+   [
+    "Ce sunt pensulele pentru pictură?",
+    "Ce aducem mâine?",
+    "Când e mâine?"
+   ],
+   "Întrebăm despre cuvântul necunoscut.",
+   "🎨"
+  ],
+  [
+   "Ce faci dacă ai înțeles doar jumătate dintr-o explicație?",
+   "întreb partea pe care nu am înțeles-o",
+   [
+    "spun că am înțeles tot",
+    "întreb altceva, ca să nu se vadă",
+    "nu mai ascult restul"
+   ],
+   "Cerem explicații pentru partea neînțeleasă.",
+   "🧩"
+  ],
+  [
+   "Care întrebare e mai bună când nu ai auzit tema?",
+   "Ce temă avem la matematică?",
+   [
+    "Ce?",
+    "Avem cumva temă și pentru mâine?",
+    "Ce zi e azi?"
+   ],
+   "Arată exact ce nu ai auzit.",
+   "📘"
+  ],
+  [
+   "De ce e mai bine să spui „La ce oră ne vedem?” decât „Ce?”",
+   "celălalt știe exact ce să repete",
+   [
+    "e mai scurt, mai simplu și mai repede",
+    "nu mai trebuie să asculți",
+    "sună mai amuzant"
+   ],
+   "Întrebarea precisă arată ce informație lipsește.",
+   "🎯"
+  ],
+  [
+   "Ce faci după ce cineva ți-a explicat a doua oară și tot nu ai înțeles?",
+   "cer politicos un exemplu",
+   [
+    "mă supăr și renunț",
+    "spun că am înțeles",
+    "îi spun că explică urât"
+   ],
+   "Putem cere un exemplu, fără rușine.",
+   "💡"
+  ],
+  [
+   "Colegul spune: „Adu-mi chestia aia de acolo.” De ce nu înțelegi?",
+   "nu spune clar ce obiect vrea",
+   [
+    "vorbește prea politicos",
+    "vorbește prea rar",
+    "spune prea multe detalii"
+   ],
+   "„Chestia aia” nu numește obiectul.",
+   "🤔"
+  ],
+  [
+   "Ce întrebi când colegul spune: „Adu-mi chestia aia de acolo”?",
+   "Ce obiect vrei, mai exact?",
+   [
+    "De ce vrei ceva de la mine?",
+    "Unde ești acum?",
+    "Cine ești tu?"
+   ],
+   "Cerem să se spună clar ce obiect vrea.",
+   "📦"
+  ],
+  [
+   "Ascultarea atentă înseamnă:",
+   "privesc, nu întrerup, întreb la final",
+   [
+    "vorbesc peste cel care vorbește",
+    "mă joc în timp ce ascult",
+    "întreb în mijlocul frazei"
+   ],
+   "Așa înțelegem mai bine mesajul.",
+   "👂"
+  ],
+  [
+   "Ce faci dacă cineva te întrerupe când explici ceva?",
+   "îi cer politicos să aștepte să termin",
+   [
+    "îl cert tare în fața tuturor",
+    "mă opresc și nu mai vorbesc",
+    "vorbesc mai tare peste el"
+   ],
+   "Rugăm să ne lase să terminăm.",
+   "✋"
+  ],
+  [
+   "Într-un mesaj audiat ai înțeles: „mergem cu trenul”. Ce întrebare te ajută să afli unde mergeți?",
+   "Unde mergem cu trenul?",
+   [
+    "Mergem cu trenul sau cu autobuzul?",
+    "Ce e un tren?",
+    "Îți place trenul?"
+   ],
+   "Întrebăm exact ce ne lipsește: locul.",
+   "🚆"
+  ],
+  [
+   "Care propoziție repetă corect mesajul „Concursul e luni, la ora 9, în sala 3”?",
+   "Deci concursul e luni, la 9, în sala 3.",
+   [
+    "Deci concursul e luni, la 3, în sala 9.",
+    "Deci concursul e marți, la 9, în sala 3.",
+    "Deci concursul e luni, la 9, în sala 1."
+   ],
+   "Verificăm fiecare informație: ziua, ora, sala.",
+   "✅"
+  ],
+  [
+   "Care propoziție repetă GREȘIT mesajul „Ne vedem vineri, la ora 5, la bibliotecă”?",
+   "Deci ne vedem vineri, la ora 5, la școală.",
+   [
+    "Deci ne vedem vineri, la 5, la bibliotecă.",
+    "Bine, vineri la ora 5, la bibliotecă.",
+    "Am înțeles: vineri, ora 5, bibliotecă."
+   ],
+   "Locul a fost schimbat din bibliotecă în școală.",
+   "❌"
+  ],
+  [
+   "Ce spui când doamna explică un cuvânt și vrei să verifici că l-ai înțeles?",
+   "Deci „clepsidra” e un ceas cu nisip?",
+   [
+    "Am înțeles tot, nu mai spuneți.",
+    "Ce cuvânt urât e „clepsidra”!",
+    "Nu vreau să știu ce înseamnă."
+   ],
+   "Spunem cu vorbele noastre ce am înțeles.",
+   "⏳"
+  ],
+  [
+   "Ce faci dacă un coleg râde când întrebi ce înseamnă un cuvânt?",
+   "rămân calm, întrebarea mea e bună",
+   [
+    "nu mai întreb nimic niciodată",
+    "râd și eu de el",
+    "mă prefac că știam"
+   ],
+   "E corect să întrebi; nu ne rușinăm.",
+   "😊"
+  ],
+  [
+   "Care întrebare cere o explicație?",
+   "De ce trebuie să aducem halat?",
+   [
+    "Aducem halat?",
+    "Ai adus halatul de acasă azi?",
+    "Halatul e alb?"
+   ],
+   "„De ce?” cere o explicație.",
+   "🥼"
+  ],
+  [
+   "Care întrebare cere doar repetarea?",
+   "Poți să mai spui o dată ora?",
+   [
+    "Ce înseamnă „interval”?",
+    "De ce plecăm mai devreme?",
+    "Cum se face exercițiul?"
+   ],
+   "Ceri să ți se spună din nou ce s-a spus.",
+   "🔁"
+  ],
+  [
+   "Ce poate face cel care vorbește ca să fie înțeles mai ușor?",
+   "să vorbească rar și clar",
+   [
+    "să vorbească foarte repede",
+    "să se uite în altă parte",
+    "să folosească cuvinte grele"
+   ],
+   "Vorbirea rară și clară se înțelege mai ușor.",
+   "🗣️"
+  ],
+  [
+   "Un vecin bătrân nu aude bine. Cum îi vorbești?",
+   "mai tare, rar și privindu-l",
+   [
+    "în șoaptă, foarte repede",
+    "de departe, din altă cameră",
+    "cu spatele la el"
+   ],
+   "Îl ajutăm să ne înțeleagă.",
+   "👴"
+  ],
+  [
+   "Doamna spune: „Lucrați în perechi.” Nu știi cu cine. Ce întrebi?",
+   "Cu cine lucrez în pereche?",
+   [
+    "Ce înseamnă cuvântul „lucrați”?",
+    "Când lucrăm?",
+    "De ce lucrăm?"
+   ],
+   "Lipsește perechea ta, deci întrebi „Cu cine?”.",
+   "👫"
+  ],
+  [
+   "Cine a procedat corect? Maria a spus „Nu am înțeles, puteți repeta?”, iar Ioana a tăcut.",
+   "Maria",
+   [
+    "Ioana",
+    "amândouă",
+    "niciuna"
+   ],
+   "Maria a cerut repetarea, cu curaj și politicos.",
+   "👧"
+  ],
+  [
+   "Ce simți, de obicei, când îți faci curaj și întrebi ce nu ai înțeles?",
+   "ușurare, pentru că acum știu",
+   [
+    "rușine că nu am tăcut",
+    "supărare pe cel care explică",
+    "frică de pedeapsă"
+   ],
+   "După ce întrebi, înțelegi și te simți bine.",
+   "😌"
+  ],
+  [
+   "Prietenul îți explică un joc, dar folosește cuvântul „obstacol”. Ce întrebi?",
+   "Ce e un obstacol?",
+   [
+    "Ce e un joc?",
+    "Cine câștigă jocul de azi?",
+    "Unde ne jucăm?"
+   ],
+   "Întrebăm despre cuvântul necunoscut.",
+   "🚧"
+  ],
+  [
+   "Ce răspuns îi dai unui copil care întreabă ce e un obstacol?",
+   "ceva care îți stă în drum, ca o bancă",
+   [
+    "un fel de minge mare și roșie",
+    "un joc cu cărți de joc",
+    "o echipă de fotbal"
+   ],
+   "Explicăm cu cuvinte simple și un exemplu.",
+   "🚧"
+  ],
+  [
+   "Ce spui unui coleg care te întreabă de trei ori același lucru?",
+   "îi explic din nou, cu răbdare",
+   [
+    "îi spun că e prost",
+    "îl ignor și plec",
+    "mă supăr și strig la el foarte tare"
+   ],
+   "Ajutăm cu răbdare.",
+   "😌"
+  ],
+  [
+   "Ce cuvânt lipsește? „Deci ne vedem joi la 8. Am înțeles ___?”",
+   "bine",
+   [
+    "rău",
+    "tot",
+    "nimic"
+   ],
+   "„Am înțeles bine?” verifică mesajul.",
+   "✅"
+  ],
+  [
+   "Ce cuvânt lipsește? „Nu am ___ ce ați spus. Puteți repeta?”",
+   "înțeles",
+   [
+    "văzut",
+    "mâncat",
+    "scris"
+   ],
+   "Spunem sincer că nu am înțeles.",
+   "👂"
+  ],
+  [
+   "Ce faci dacă la radio sau televizor se spune un cuvânt nou?",
+   "întreb pe cineva din familie",
+   [
+    "schimb canalul și uit",
+    "mă supăr pe radio",
+    "îl folosesc oricum, fără să știu"
+   ],
+   "Întrebăm un adult ce înseamnă.",
+   "📻"
+  ],
+  [
+   "Unde e mai ușor să înțelegi un mesaj?",
+   "într-o cameră liniștită",
+   [
+    "într-o pauză gălăgioasă",
+    "lângă o mașină care merge",
+    "la un meci cu mult public"
+   ],
+   "Liniștea ne ajută să auzim tot.",
+   "🤫"
+  ],
+  [
+   "Ce mesaj e complet?",
+   "Ne vedem sâmbătă, la ora 10, la parc.",
+   [
+    "Ne vedem sâmbătă, la poarta parcului.",
+    "Ne vedem la ora 10, la poarta parcului.",
+    "Ne vedem sâmbătă, la ora 10."
+   ],
+   "Are ziua, ora și locul.",
+   "🧩"
+  ],
+  [
+   "Care mesaj NU e complet?",
+   "Ne vedem la ora 3, la bibliotecă.",
+   [
+    "Mâine, la ora 3, la bibliotecă.",
+    "Luni, la ora 3, la bibliotecă.",
+    "Vineri, la 3, la bibliotecă."
+   ],
+   "Lipsește ziua.",
+   "🧩"
+  ],
+  [
+   "Ai înțeles „joi” dar colegul a spus „joia viitoare”. Ce te ajută să nu greșești?",
+   "să repet mesajul și să întreb",
+   [
+    "să nu mai vorbesc cu el",
+    "să ghicesc care joi e",
+    "să vin în toate joile"
+   ],
+   "Repetând, el te poate corecta.",
+   "📆"
+  ],
+  [
+   "Ce faci dacă după ce ai repetat, celălalt spune „Da, exact!”?",
+   "știu că am înțeles corect",
+   [
+    "întreb din nou același lucru",
+    "îl rog să schimbe ora",
+    "mă supăr că a fost greu"
+   ],
+   "Confirmarea ne arată că am înțeles.",
+   "👍"
+  ],
+  [
+   "Ce înseamnă „a confirma” un mesaj?",
+   "a spune „da, așa e”",
+   [
+    "a spune „nu, e greșit”",
+    "a uita mesajul",
+    "a scrie mesajul pe tablă"
+   ],
+   "Confirmăm când ceva e corect.",
+   "👍"
+  ],
+  [
+   "Doamna dictează repede și nu ai scris un cuvânt. Ce spui?",
+   "Puteți repeta ultimul cuvânt?",
+   [
+    "Mai încet, că nu pot scrie așa!",
+    "Gata, eu nu mai scriu deloc.",
+    "Colegul meu îmi dă caietul lui."
+   ],
+   "Cerem politicos repetarea cuvântului.",
+   "✍️"
+  ],
+  [
+   "Ce faci dacă nu ai înțeles numele noului coleg?",
+   "îl rog să-l mai spună o dată",
+   [
+    "îi dau eu un nume, ca să-l pot striga",
+    "îl strig „hei, tu” toată ziua",
+    "îl întreb pe altcineva peste o lună"
+   ],
+   "Cerem politicos să repete numele.",
+   "👋"
+  ],
+  [
+   "Doamna spune: „Puneți virgulă înainte de «dar».” Nu ai auzit cuvântul. Ce întrebi?",
+   "Înainte de ce cuvânt?",
+   [
+    "Ce e o virgulă, doamna învățătoare?",
+    "Când punem punct la final?",
+    "De ce scriem cu pixul?"
+   ],
+   "Întrebăm exact partea pe care nu am auzit-o.",
+   "✏️"
+  ],
+  [
+   "Ce greșeală face Sara când spune doar „Nu am înțeles nimic!” după o explicație lungă?",
+   "nu spune ce parte nu a înțeles",
+   [
+    "a fost prea politicoasă cu doamna",
+    "a întrebat exact ce îi lipsea",
+    "a repetat mesajul cu vorbele ei"
+   ],
+   "E bine să spunem ce parte anume nu am înțeles.",
+   "🧩"
+  ],
+  [
+   "Cum ceri unui coleg să-ți explice un cuvânt?",
+   "Ce înseamnă „uriaș”, te rog?",
+   [
+    "Puteți să-mi explicați cuvântul, vă rog?",
+    "Spune „uriaș” mai tare, că nu aud!",
+    "Uriaș e un cuvânt urât, nu-i așa?"
+   ],
+   "Colegului îi spunem „te rog”.",
+   "🦕"
+  ]
+ ],
+ "greu": [
+  [
+   "Ai auzit: „Excursia e pe 12 mai. Plecăm de la școală.” Ce informație lipsește?",
+   "ora plecării",
+   [
+    "ziua excursiei",
+    "locul plecării",
+    "luna excursiei"
+   ],
+   "Avem data și locul; lipsește ora.",
+   "🚌"
+  ],
+  [
+   "Ai auzit: „La ora 7 plecăm din fața blocului, cu mașina bunicului.” Ce lipsește?",
+   "ziua plecării",
+   [
+    "ora plecării",
+    "locul plecării",
+    "cu ce plecăm"
+   ],
+   "Nu știm în ce zi plecăm.",
+   "🚗"
+  ],
+  [
+   "Mihai a auzit: „Serbarea e în aula mare, la ora 17.” Care e cea mai bună întrebare?",
+   "În ce zi e serbarea?",
+   [
+    "Serbarea e în aula mare?",
+    "Ce?",
+    "La ce oră e serbarea?"
+   ],
+   "Locul și ora le are; lipsește ziua.",
+   "🎉"
+  ],
+  [
+   "Ce e greșit în cererea: „Ce? Ce ai zis? Ce?”",
+   "nu arată ce parte nu s-a înțeles",
+   [
+    "e prea politicoasă și blândă",
+    "are prea multe informații utile",
+    "arată exact ce lipsește"
+   ],
+   "Celălalt nu știe ce să repete.",
+   "❓"
+  ],
+  [
+   "Care cerere arată exact ce nu s-a auzit?",
+   "Am auzit ziua. Ne spui și ora, te rog?",
+   [
+    "Ce? Mai zi o dată tot, că nu am auzit.",
+    "Nu am înțeles nimic, repetă tot.",
+    "Ce zici acolo?"
+   ],
+   "Spunem ce am înțeles și ce ne lipsește.",
+   "🎯"
+  ],
+  [
+   "Ioana a înțeles: „Ne vedem la 5.” Colegul voia să spună „la sala 5”. Ce ar fi evitat greșeala?",
+   "să repete și să întrebe dacă e corect",
+   [
+    "să plece mai devreme de acasă",
+    "să nu mai vorbească cu colegul",
+    "să vină la ora 6, ca să fie sigur"
+   ],
+   "Repetarea scoate la iveală neînțelegerea.",
+   "🔢"
+  ],
+  [
+   "Cineva îți explică drumul: „la dreapta, apoi a doua la stânga, apoi drept”. Ce faci ca să nu greșești?",
+   "repet drumul cu voce tare",
+   [
+    "plec imediat și ghicesc pe drum",
+    "cer să mi se spună doar primul pas",
+    "mă prefac că am reținut tot"
+   ],
+   "Repetăm, ca să verificăm.",
+   "🗺️"
+  ],
+  [
+   "Un coleg nou din altă țară nu înțelege cuvântul „recreație”. Cum îl ajuți?",
+   "Spun „pauză” și arăt copiii afară.",
+   [
+    "Repet „recreație” mai tare.",
+    "Îi spun că o să afle singur.",
+    "Râd și îi spun că e simplu."
+   ],
+   "Folosim un cuvânt mai simplu și arătăm.",
+   "🌍"
+  ],
+  [
+   "Ce e mai bine când un copil mai mic nu te înțelege?",
+   "cuvinte mai simple și un exemplu",
+   [
+    "să vorbești mai repede, să termini",
+    "să repeți exact la fel de trei ori",
+    "să îi spui că e prea mic"
+   ],
+   "Ne adaptăm explicația.",
+   "🧒"
+  ],
+  [
+   "Ce întrebare cere o explicație, nu doar repetarea?",
+   "Ce înseamnă „a se înscrie”?",
+   [
+    "Poți repeta, te rog?",
+    "Mai spune o dată.",
+    "Nu am auzit, poți repeta?"
+   ],
+   "Ceri înțelesul cuvântului, nu să fie spus din nou.",
+   "📖"
+  ],
+  [
+   "Ce cerere e potrivită dacă un vânzător vorbește prea repede?",
+   "Iertați-mă, puteți vorbi mai rar?",
+   [
+    "Vorbește rar, nu înțeleg!",
+    "Ce tot spui acolo, nene?",
+    "Hai, mai încet cu vorba!"
+   ],
+   "Adulților le vorbim politicos, cu „dumneavoastră”.",
+   "🛒"
+  ],
+  [
+   "Ce faci înainte de a pune o întrebare, ca să nu întrerupi?",
+   "aștept să termine de vorbit",
+   [
+    "ridic vocea peste a lui",
+    "pun întrebarea imediat",
+    "plec să întreb pe altul"
+   ],
+   "Nu întrerupem pe cel care vorbește.",
+   "⌛"
+  ],
+  [
+   "Care e ordinea bună când nu ai înțeles un mesaj?",
+   "ascult, spun ce nu am înțeles, verific",
+   [
+    "mă prefac că am înțeles, ghicesc, plec",
+    "întrerup, mă supăr, plec",
+    "tac, uit, ghicesc"
+   ],
+   "Ascultăm, întrebăm, apoi verificăm.",
+   "🔢"
+  ],
+  [
+   "Ce se poate întâmpla dacă te prefaci că ai înțeles ora excursiei?",
+   "pierzi autobuzul",
+   [
+    "ajungi sigur la timp",
+    "afli singur ora",
+    "nu se întâmplă nimic"
+   ],
+   "Fără informația corectă, putem întârzia.",
+   "🚌"
+  ],
+  [
+   "Ce greșeală face Radu? Colegul îi explică un joc, iar Radu îl întrerupe la fiecare cuvânt.",
+   "nu îl lasă să termine de vorbit",
+   [
+    "ascultă prea atent ce spune",
+    "pune întrebarea la final",
+    "repetă mesajul ca să verifice"
+   ],
+   "Ar trebui să întrebe după ce colegul termină.",
+   "✋"
+  ],
+  [
+   "Ce greșeală face Alina? Nu aude ce spune doamna, dar nu întreabă nimic.",
+   "rămâne fără informație",
+   [
+    "ascultă prea atent",
+    "deranjează clasa cu întrebări",
+    "întrerupe doamna"
+   ],
+   "Trebuia să ceară politicos să se repete.",
+   "🙊"
+  ],
+  [
+   "Ce faci dacă ți se explică un cuvânt, dar explicația are tot un cuvânt nou pentru tine?",
+   "întreb și despre cuvântul nou",
+   [
+    "mă opresc și nu mai întreb",
+    "mă prefac că am înțeles tot",
+    "spun că explicația e urâtă"
+   ],
+   "Întrebăm până înțelegem.",
+   "🔍"
+  ],
+  [
+   "Doamna spune: „Tema e la pagina 42, exercițiile 3 și 5.” Tu ai auzit „pagina 24”. Ce te ajută?",
+   "să repet: „Pagina 42?”",
+   [
+    "să fac tema la pagina 24",
+    "să fac toate exercițiile",
+    "să copiez tema de la alt coleg"
+   ],
+   "Repetând, doamna te poate corecta.",
+   "📄"
+  ],
+  [
+   "Ce informație din mesaj e cel mai ușor de încurcat, dacă nu verifici?",
+   "numerele, ca ora și sala",
+   [
+    "numele tău",
+    "salutul de la început al mesajului",
+    "mulțumirea de la final"
+   ],
+   "Cifrele se încurcă ușor: 24 sau 42, 5 sau 15.",
+   "🔢"
+  ],
+  [
+   "Un coleg spune: „Nu te înțeleg când vorbești așa repede.” Cum reacționezi bine?",
+   "repet mai rar și mai clar",
+   [
+    "vorbesc și mai repede",
+    "mă supăr pe el",
+    "îi spun că e vina lui"
+   ],
+   "Ne adaptăm ca să fim înțeleși.",
+   "🐢"
+  ],
+  [
+   "Care propoziție e o solicitare de explicație adresată unui adult?",
+   "Ne explicați ce înseamnă „orizont”?",
+   [
+    "Explică-ne repede ce e „orizont”!",
+    "Ce e „orizont”, zi!",
+    "Nu ne interesează deloc „orizontul”."
+   ],
+   "E politicoasă și cere înțelesul cuvântului.",
+   "🌅"
+  ],
+  [
+   "Care propoziție e o solicitare de repetare adresată unui coleg?",
+   "Poți să repeți ultima parte, te rog?",
+   [
+    "Puteți repeta, vă rog frumos?",
+    "Ce înseamnă „ultima parte”?",
+    "De ce ai spus asta acum?"
+   ],
+   "Colegului îi spunem „poți” și „te rog”.",
+   "👦"
+  ],
+  [
+   "Ce faci dacă celălalt se supără că îi ceri a treia oară să repete?",
+   "îmi cer scuze și spun ce nu înțeleg",
+   [
+    "mă supăr și eu pe el, că nu are răbdare",
+    "plec și nu mai întreb",
+    "mă prefac că am înțeles"
+   ],
+   "Arătăm exact ce ne lipsește, ca să-i fie ușor.",
+   "🙏"
+  ],
+  [
+   "Cine își arată atitudinea deschisă față de comunicare?",
+   "Matei, care întreabă",
+   [
+    "Tudor, care tace mereu",
+    "Lia, care se preface că știe",
+    "Vlad, care se supără pe toți"
+   ],
+   "Atitudinea deschisă înseamnă să cerem ajutor și să ascultăm.",
+   "🤝"
+  ],
+  [
+   "Ce spui ca să verifici un mesaj lung primit la telefon?",
+   "Deci: mâine, la 9, la bunica. E bine?",
+   [
+    "Bine, gata, pa.",
+    "Am înțeles tot, mulțumesc, acum închid.",
+    "Da, da, da."
+   ],
+   "Repetăm pe scurt toate informațiile.",
+   "📞"
+  ],
+  [
+   "Un copil mai mic întreabă: „Ce e un anotimp?” Care explicație e cea mai bună?",
+   "O parte a anului, ca vara sau iarna.",
+   [
+    "Anotimpul e anotimpul.",
+    "E un cuvânt pe care îl înveți mai târziu.",
+    "E un fel de lună, cred."
+   ],
+   "Explicăm simplu, cu exemple.",
+   "🍁"
+  ],
+  [
+   "Ce faci dacă doamna explică, dar colegul de bancă vorbește cu tine?",
+   "îi spun încet că vorbim în pauză",
+   [
+    "vorbesc cu el până la sfârșit",
+    "strig la el să tacă",
+    "mă mut în altă bancă fără să întreb"
+   ],
+   "Ne păstrăm atenția la explicație.",
+   "🤫"
+  ],
+  [
+   "Care e diferența dintre a cere repetarea și a cere o explicație?",
+   "la repetare auzi din nou, la explicație afli înțelesul",
+   [
+    "sunt exact același lucru",
+    "la repetare afli înțelesul, la explicație auzi din nou",
+    "la amândouă taci și asculți"
+   ],
+   "Le folosim în situații diferite.",
+   "⚖️"
+  ],
+  [
+   "Ai auzit tot mesajul, dar nu înțelegi un cuvânt. Ce ceri?",
+   "o explicație",
+   [
+    "o repetare a tot mesajului",
+    "să se vorbească mai tare",
+    "să se vorbească mai repede"
+   ],
+   "Ai auzit bine, deci îți trebuie înțelesul cuvântului.",
+   "📖"
+  ],
+  [
+   "Nu ai auzit mesajul din cauza gălăgiei. Ce ceri?",
+   "o repetare",
+   [
+    "o explicație a fiecărui cuvânt",
+    "un dicționar",
+    "să se vorbească mai repede"
+   ],
+   "Nu ai auzit, deci ceri să se repete.",
+   "🔁"
+  ],
+  [
+   "Ce poți face ca ceilalți să te înțeleagă mai bine la o prezentare?",
+   "vorbesc rar, tare și clar",
+   [
+    "vorbesc repede, ca să termin",
+    "mă uit doar în foaie",
+    "vorbesc în șoaptă"
+   ],
+   "Așa mesajul ajunge clar la toți.",
+   "🎤"
+  ],
+  [
+   "Care e cel mai bun răspuns când un coleg îți spune „Nu am înțeles ce ai zis”?",
+   "Spun altfel sau dau un exemplu.",
+   [
+    "Îi spun că trebuia să fie atent.",
+    "Îi spun același lucru mai repede.",
+    "Îi spun că nu mai repet."
+   ],
+   "Îl ajutăm, nu îl certăm.",
+   "💬"
+  ],
+  [
+   "Ce întrebare arată că ai ascultat, dar vrei să înțelegi mai bine?",
+   "Ce înseamnă „hibernează”?",
+   [
+    "Despre ce animal a fost toată lecția?",
+    "Ce animal ați spus?",
+    "Când începe lecția?"
+   ],
+   "Repetă ce s-a spus și cere explicația.",
+   "🐻"
+  ],
+  [
+   "Ce faci când nu ești sigur că ai auzit corect numărul autobuzului?",
+   "întreb: „15 sau 50?”",
+   [
+    "iau primul autobuz care vine",
+    "aleg singur un număr",
+    "plec pe jos, fără să întreb"
+   ],
+   "Întrebăm exact numărul de care nu suntem siguri.",
+   "🚌"
+  ],
+  [
+   "Care cerere e cea mai potrivită la ghișeu, unde e gălăgie?",
+   "Iertați-mă, e zgomot. Puteți repeta, vă rog?",
+   [
+    "Repetă, că nu se aude!",
+    "Nu aud nimic, ce tot spuneți acolo la ghișeu?",
+    "Lăsați, întreb pe altcineva."
+   ],
+   "Explicăm motivul și cerem politicos.",
+   "🎫"
+  ],
+  [
+   "De ce este nevoie de curaj ca să spui „Nu am înțeles”?",
+   "uneori ne e teamă că alții vor râde",
+   [
+    "pentru că e un lucru interzis",
+    "pentru că doamna se supără mereu",
+    "pentru că e o propoziție grea"
+   ],
+   "Curajul ne ajută să aflăm ce ne trebuie.",
+   "🦁"
+  ],
+  [
+   "Un coleg îți spune ceva, dar folosește un cuvânt pe care l-ai înțeles greșit. Ce te ajută să descoperi asta?",
+   "să repeți ce ai înțeles",
+   [
+    "să zâmbești și să dai din cap",
+    "să schimbi subiectul repede",
+    "să pleci și să-l întrebi mâine"
+   ],
+   "Repetând, celălalt observă neînțelegerea.",
+   "🔄"
+  ],
+  [
+   "Când explici ceva cuiva care nu te înțelege, ce NU e potrivit?",
+   "să strigi exact aceleași cuvinte",
+   [
+    "să folosești alte cuvinte",
+    "să dai un exemplu",
+    "să vorbești mai rar"
+   ],
+   "Strigătul nu ajută; ajută explicația.",
+   "📣"
+  ],
+  [
+   "Doamna spune: „Lucrarea e mâine, nu poimâine.” Tu ai înțeles „poimâine”. Ce faci?",
+   "repet: „Deci mâine?”",
+   [
+    "învăț pentru poimâine, cum am auzit",
+    "nu mai întreb nimic",
+    "mă supăr pe doamna"
+   ],
+   "Verificăm ziua prin repetare.",
+   "📅"
+  ],
+  [
+   "Mesajul: „Vino la mine după ce mănânci.” Ce informație ar trebui să ceri?",
+   "ora exactă a întâlnirii",
+   [
+    "unde locuiește colegul tău",
+    "ce mănânci tu la prânz",
+    "cine mai vine la el"
+   ],
+   "„După ce mănânci” nu e o oră clară.",
+   "🍽️"
+  ],
+  [
+   "Care întrebare e cea mai precisă când nu ai auzit numele cărții?",
+   "Cum se numește cartea?",
+   [
+    "Ce?",
+    "Avem de citit ceva până săptămâna viitoare?",
+    "Citim ceva?"
+   ],
+   "Întrebăm exact ce ne lipsește: titlul.",
+   "📚"
+  ],
+  [
+   "De ce e bine să întrebi imediat ce persoana a terminat, nu a doua zi?",
+   "ca să nu uiți și să nu greșești",
+   [
+    "ca să o superi pe persoană",
+    "ca să nu mai asculți altă dată",
+    "nu contează, poți și peste o lună"
+   ],
+   "Întrebăm cât mesajul e proaspăt.",
+   "⏰"
+  ],
+  [
+   "Colegul spune: „Ce înseamnă «a se adăposti»?” Ce explicație e potrivită?",
+   "a se ascunde într-un loc sigur",
+   [
+    "a se duce la magazin să cumpere",
+    "a se juca cu mingea în parc",
+    "a se trezi devreme dimineața"
+   ],
+   "Explicăm cu un exemplu simplu.",
+   "☔"
+  ],
+  [
+   "Ce e o atitudine închisă față de comunicare?",
+   "să nu întrebi și să nu asculți",
+   [
+    "să ceri să se repete",
+    "să ceri o explicație",
+    "să asculți atent"
+   ],
+   "Atitudinea deschisă e opusul: întrebi și asculți.",
+   "🚪"
+  ],
+  [
+   "Ce faci dacă tot nu înțelegi după ce ai întrebat de două ori?",
+   "cer un exemplu sau o demonstrație",
+   [
+    "renunț și nu mai încerc",
+    "mă prefac că am înțeles",
+    "mă supăr și ies din clasă"
+   ],
+   "Un exemplu sau o demonstrație pot ajuta.",
+   "💡"
+  ],
+  [
+   "Într-o discuție, Paul repetă: „Deci, ne aduci tu mingea mâine?” Ce verifică el?",
+   "cine aduce mingea",
+   [
+    "dacă mingea e nouă sau veche",
+    "dacă colegul are minge acasă",
+    "dacă mâine e duminică"
+   ],
+   "Repetarea verifică informația importantă.",
+   "⚽"
+  ],
+  [
+   "Bunica spune un cuvânt vechi: „ogradă”. Ce faci?",
+   "o întreb ce înseamnă",
+   [
+    "râd de cuvântul ei vechi",
+    "îi spun că nu se mai spune așa",
+    "mă prefac că l-am înțeles"
+   ],
+   "Întrebăm politicos ce înseamnă.",
+   "🐓"
+  ],
+  [
+   "Ce înseamnă „ogradă”?",
+   "curtea din jurul casei",
+   [
+    "o cameră mică din casă",
+    "un fel de mâncare",
+    "o haină groasă de iarnă"
+   ],
+   "Ograda e curtea casei, la țară.",
+   "🏡"
+  ],
+  [
+   "Care e cea mai bună reacție când nu înțelegi gluma unui coleg?",
+   "îl întreb ce a vrut să spună",
+   [
+    "râd oricum, ca să nu se vadă",
+    "mă supăr că a glumit",
+    "îi spun că e o glumă proastă"
+   ],
+   "Cerem o explicație, fără rușine.",
+   "😄"
+  ],
+  [
+   "Ce spui după ce ți s-a explicat și ai înțeles?",
+   "Acum am înțeles, mulțumesc!",
+   [
+    "Era greu de spus asta?",
+    "Puteai să spui de la început.",
+    "Bine, gata."
+   ],
+   "Mulțumim celui care ne-a explicat.",
+   "🙏"
+  ]
+ ]
+}

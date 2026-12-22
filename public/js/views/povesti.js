@@ -192,12 +192,19 @@ export async function povestiPagina({ params }) {
     }
   }
 
+  // ⚡ Kooli Fulger: benzile desenate, pe tablă; implicit volumul clasei, dar învățătorul le poate alege pe toate
+  async function benzi() {
+    oprireVoce();
+    const { raftBenzi } = await import('../benzi-cititor.js');
+    raftBenzi(scena, { clasa: c.grade ?? 0, cine: `clasa-${c.id}`, toateVolumele: true, inapoi: lista });
+  }
+
   lista();
   const pagina = h('div', { class: 'pov-pagina-mare' },
     pageHead('📚 Cărți de citit', {
       crumbs: [{ label: c.name, href: `/clasa/${c.id}` }, { label: 'Cărți' }],
       sub: 'Alege o carte după clasă și dificultate: 🟢 ușor, 🔵 normal, 🔴 greu. Citiți împreună pe tablă, apoi răspundeți la întrebări. Răspunsurile corecte hrănesc mascota clasei.',
-      actions: [h('button', { class: 'btn', onclick: () => (document.fullscreenElement ? document.exitFullscreen() : pagina.requestFullscreen?.().catch(() => {})) }, '⛶ Ecran întreg')],
+      actions: [h('button', { class: 'btn btn-primary', title: 'Benzi desenate animate cu Kooli super-erou: un episod nou în fiecare luni', onclick: benzi }, '⚡ Kooli Fulger'), h('button', { class: 'btn', onclick: () => (document.fullscreenElement ? document.exitFullscreen() : pagina.requestFullscreen?.().catch(() => {})) }, '⛶ Ecran întreg')],
     }),
     scena);
   // vocea se oprește când pleci din pagină

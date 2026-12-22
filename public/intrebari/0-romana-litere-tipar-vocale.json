@@ -1,0 +1,1654 @@
+{
+ "id": "0-romana-litere-tipar-vocale",
+ "titlu": "Litere mari și mici de tipar: A a, E e, I i, O o, U u, Ă ă, Î î, Â â",
+ "clasa": 0,
+ "materie": "romana",
+ "usor": [
+  [
+   "Ce literă mică se potrivește cu A mare?",
+   "a",
+   [
+    "o",
+    "e"
+   ],
+   "A mare are sora mică a.",
+   "🔤"
+  ],
+  [
+   "Ce literă mare se potrivește cu a mic?",
+   "A",
+   [
+    "O",
+    "E"
+   ],
+   "a mic are sora mare A.",
+   "🔠"
+  ],
+  [
+   "Ce literă mică se potrivește cu E mare?",
+   "e",
+   [
+    "a",
+    "i"
+   ],
+   "E mare are sora mică e.",
+   "🔤"
+  ],
+  [
+   "Ce literă mare se potrivește cu e mic?",
+   "E",
+   [
+    "A",
+    "I"
+   ],
+   "e mic are sora mare E.",
+   "🔠"
+  ],
+  [
+   "Ce literă mică se potrivește cu I mare?",
+   "i",
+   [
+    "î",
+    "e"
+   ],
+   "I mare are sora mică i.",
+   "🔤"
+  ],
+  [
+   "Ce literă mare se potrivește cu i mic?",
+   "I",
+   [
+    "Î",
+    "E"
+   ],
+   "i mic are sora mare I.",
+   "🔠"
+  ],
+  [
+   "Ce literă mică se potrivește cu O mare?",
+   "o",
+   [
+    "u",
+    "a"
+   ],
+   "O mare are sora mică o.",
+   "🔤"
+  ],
+  [
+   "Ce literă mare se potrivește cu o mic?",
+   "O",
+   [
+    "U",
+    "A"
+   ],
+   "o mic are sora mare O.",
+   "🔠"
+  ],
+  [
+   "Ce literă mică se potrivește cu U mare?",
+   "u",
+   [
+    "o",
+    "i"
+   ],
+   "U mare are sora mică u.",
+   "🔤"
+  ],
+  [
+   "Ce literă mare se potrivește cu u mic?",
+   "U",
+   [
+    "O",
+    "I"
+   ],
+   "u mic are sora mare U.",
+   "🔠"
+  ],
+  [
+   "Ce literă mică se potrivește cu Ă mare?",
+   "ă",
+   [
+    "â",
+    "a"
+   ],
+   "Ă mare are sora mică ă.",
+   "🔤"
+  ],
+  [
+   "Ce literă mare se potrivește cu ă mic?",
+   "Ă",
+   [
+    "Â",
+    "A"
+   ],
+   "ă mic are sora mare Ă.",
+   "🔠"
+  ],
+  [
+   "Ce literă mică se potrivește cu Î mare?",
+   "î",
+   [
+    "i",
+    "â"
+   ],
+   "Î mare are sora mică î.",
+   "🔤"
+  ],
+  [
+   "Ce literă mare se potrivește cu î mic?",
+   "Î",
+   [
+    "I",
+    "Â"
+   ],
+   "î mic are sora mare Î.",
+   "🔠"
+  ],
+  [
+   "Ce literă mică se potrivește cu Â mare?",
+   "â",
+   [
+    "ă",
+    "a"
+   ],
+   "Â mare are sora mică â.",
+   "🔤"
+  ],
+  [
+   "Ce literă mare se potrivește cu â mic?",
+   "Â",
+   [
+    "Ă",
+    "A"
+   ],
+   "â mic are sora mare Â.",
+   "🔠"
+  ],
+  [
+   "🐝 Cu ce literă începe cuvântul „albină”?",
+   "A",
+   [
+    "E",
+    "O"
+   ],
+   "Spune rar: primul sunet din albină se scrie cu A.",
+   "🐝"
+  ],
+  [
+   "✈️ Cu ce literă începe cuvântul „avion”?",
+   "A",
+   [
+    "O",
+    "U"
+   ],
+   "Spune rar: primul sunet din avion se scrie cu A.",
+   "✈️"
+  ],
+  [
+   "🦔 Cu ce literă începe cuvântul „arici”?",
+   "A",
+   [
+    "E",
+    "I"
+   ],
+   "Spune rar: primul sunet din arici se scrie cu A.",
+   "🦔"
+  ],
+  [
+   "🪡 Cu ce literă începe cuvântul „ac”?",
+   "A",
+   [
+    "O",
+    "E"
+   ],
+   "Spune rar: primul sunet din ac se scrie cu A.",
+   "🪡"
+  ],
+  [
+   "🐘 Cu ce literă începe cuvântul „elefant”?",
+   "E",
+   [
+    "A",
+    "I"
+   ],
+   "Spune rar: primul sunet din elefant se scrie cu E.",
+   "🐘"
+  ],
+  [
+   "🚁 Cu ce literă începe cuvântul „elicopter”?",
+   "E",
+   [
+    "I",
+    "A"
+   ],
+   "Spune rar: primul sunet din elicopter se scrie cu E.",
+   "🚁"
+  ],
+  [
+   "🧒 Cu ce literă începe cuvântul „elev”?",
+   "E",
+   [
+    "A",
+    "I"
+   ],
+   "Spune rar: primul sunet din elev se scrie cu E.",
+   "🧒"
+  ],
+  [
+   "🐰 Cu ce literă începe cuvântul „iepure”?",
+   "I",
+   [
+    "E",
+    "Î"
+   ],
+   "Spune rar: primul sunet din iepure se scrie cu I.",
+   "🐰"
+  ],
+  [
+   "💍 Cu ce literă începe cuvântul „inel”?",
+   "I",
+   [
+    "E",
+    "Î"
+   ],
+   "Spune rar: primul sunet din inel se scrie cu I.",
+   "💍"
+  ],
+  [
+   "🧊 Cu ce literă începe cuvântul „iglu”?",
+   "I",
+   [
+    "E",
+    "U"
+   ],
+   "Spune rar: primul sunet din iglu se scrie cu I.",
+   "🧊"
+  ],
+  [
+   "🏝️ Cu ce literă începe cuvântul „insulă”?",
+   "I",
+   [
+    "Î",
+    "U"
+   ],
+   "Spune rar: primul sunet din insulă se scrie cu I.",
+   "🏝️"
+  ],
+  [
+   "🐑 Cu ce literă începe cuvântul „oaie”?",
+   "O",
+   [
+    "A",
+    "U"
+   ],
+   "Spune rar: primul sunet din oaie se scrie cu O.",
+   "🐑"
+  ],
+  [
+   "🥚 Cu ce literă începe cuvântul „ou”?",
+   "O",
+   [
+    "U",
+    "A"
+   ],
+   "Spune rar: primul sunet din ou se scrie cu O.",
+   "🥚"
+  ],
+  [
+   "👁️ Cu ce literă începe cuvântul „ochi”?",
+   "O",
+   [
+    "U",
+    "A"
+   ],
+   "Spune rar: primul sunet din ochi se scrie cu O.",
+   "👁️"
+  ],
+  [
+   "🦴 Cu ce literă începe cuvântul „os”?",
+   "O",
+   [
+    "U",
+    "A"
+   ],
+   "Spune rar: primul sunet din os se scrie cu O.",
+   "🦴"
+  ],
+  [
+   "👓 Cu ce literă începe cuvântul „ochelari”?",
+   "O",
+   [
+    "A",
+    "U"
+   ],
+   "Spune rar: primul sunet din ochelari se scrie cu O.",
+   "👓"
+  ],
+  [
+   "🐻 Cu ce literă începe cuvântul „urs”?",
+   "U",
+   [
+    "O",
+    "I"
+   ],
+   "Spune rar: primul sunet din urs se scrie cu U.",
+   "🐻"
+  ],
+  [
+   "☂️ Cu ce literă începe cuvântul „umbrelă”?",
+   "U",
+   [
+    "O",
+    "Î"
+   ],
+   "Spune rar: primul sunet din umbrelă se scrie cu U.",
+   "☂️"
+  ],
+  [
+   "👂 Cu ce literă începe cuvântul „ureche”?",
+   "U",
+   [
+    "O",
+    "E"
+   ],
+   "Spune rar: primul sunet din ureche se scrie cu U.",
+   "👂"
+  ],
+  [
+   "💅 Cu ce literă începe cuvântul „unghie”?",
+   "U",
+   [
+    "Î",
+    "O"
+   ],
+   "Spune rar: primul sunet din unghie se scrie cu U.",
+   "💅"
+  ],
+  [
+   "🚪 Cu ce literă începe cuvântul „ușă”?",
+   "U",
+   [
+    "O",
+    "A"
+   ],
+   "Spune rar: primul sunet din ușă se scrie cu U.",
+   "🚪"
+  ],
+  [
+   "🍦 Cu ce literă începe cuvântul „înghețată”?",
+   "Î",
+   [
+    "I",
+    "Â"
+   ],
+   "Spune rar: primul sunet din înghețată se scrie cu Î.",
+   "🍦"
+  ],
+  [
+   "👼 Cu ce literă începe cuvântul „înger”?",
+   "Î",
+   [
+    "I",
+    "E"
+   ],
+   "Spune rar: primul sunet din înger se scrie cu Î.",
+   "👼"
+  ],
+  [
+   "🏊 Cu ce literă începe cuvântul „înot”?",
+   "Î",
+   [
+    "I",
+    "U"
+   ],
+   "Spune rar: primul sunet din înot se scrie cu Î.",
+   "🏊"
+  ],
+  [
+   "🫑 Cu ce literă începe cuvântul „ardei”?",
+   "A",
+   [
+    "E",
+    "O"
+   ],
+   "Spune rar: primul sunet din ardei se scrie cu A.",
+   "🫑"
+  ],
+  [
+   "🚌 Cu ce literă începe cuvântul „autobuz”?",
+   "A",
+   [
+    "O",
+    "U"
+   ],
+   "Spune rar: primul sunet din autobuz se scrie cu A.",
+   "🚌"
+  ],
+  [
+   "🧵 Cu ce literă începe cuvântul „ață”?",
+   "A",
+   [
+    "Ă",
+    "E"
+   ],
+   "Spune rar: primul sunet din ață se scrie cu A.",
+   "🧵"
+  ],
+  [
+   "🪞 Cu ce literă începe cuvântul „oglindă”?",
+   "O",
+   [
+    "U",
+    "A"
+   ],
+   "Spune rar: primul sunet din oglindă se scrie cu O.",
+   "🪞"
+  ],
+  [
+   "🧍 Cu ce literă începe cuvântul „om”?",
+   "O",
+   [
+    "U",
+    "A"
+   ],
+   "Spune rar: primul sunet din om se scrie cu O.",
+   "🧍"
+  ],
+  [
+   "1️⃣ Cu ce literă începe cuvântul „unu”?",
+   "U",
+   [
+    "O",
+    "I"
+   ],
+   "Spune rar: primul sunet din unu se scrie cu U.",
+   "1️⃣"
+  ],
+  [
+   "💪 Cu ce literă începe cuvântul „umăr”?",
+   "U",
+   [
+    "O",
+    "A"
+   ],
+   "Spune rar: primul sunet din umăr se scrie cu U.",
+   "💪"
+  ],
+  [
+   "❤️ Cu ce literă începe cuvântul „inimă”?",
+   "I",
+   [
+    "Î",
+    "E"
+   ],
+   "Spune rar: primul sunet din inimă se scrie cu I.",
+   "❤️"
+  ],
+  [
+   "Ce literă e rotundă, ca un cerc?",
+   "O",
+   [
+    "A",
+    "E"
+   ],
+   "Litera O e rotundă ca un cerc.",
+   "⭕"
+  ],
+  [
+   "Litera Ă are căciulă?",
+   "da",
+   [
+    "nu"
+   ],
+   "Ă are o căciuliță rotundă.",
+   "🎩"
+  ],
+  [
+   "Litera A are căciulă?",
+   "nu",
+   [
+    "da"
+   ],
+   "A nu are căciulă; Ă are.",
+   "🅰️"
+  ],
+  [
+   "Fiecare literă are o formă mare și una mică?",
+   "da",
+   [
+    "nu"
+   ],
+   "A mare și a mic, O mare și o mic.",
+   "🔤"
+  ],
+  [
+   "Unde vedem litere de tipar?",
+   "în cărți",
+   [
+    "în nori",
+    "în apă"
+   ],
+   "Literele din cărți sunt de tipar.",
+   "📖"
+  ],
+  [
+   "Litera Î are căciulă ascuțită?",
+   "da",
+   [
+    "nu"
+   ],
+   "Î are căciula ascuțită, ca un acoperiș.",
+   "🍦"
+  ],
+  [
+   "Ce literă are căciulă rotundă?",
+   "Ă",
+   [
+    "A",
+    "U"
+   ],
+   "Ă are căciuliță rotundă.",
+   "🦆"
+  ]
+ ],
+ "normal": [
+  [
+   "🦆 Ce sunet auzi la sfârșit în „rață”?",
+   "ă",
+   [
+    "a",
+    "e"
+   ],
+   "Spune rar rață: ultimul sunet este ă.",
+   "🦆"
+  ],
+  [
+   "🏠 Ce sunet auzi la sfârșit în „casă”?",
+   "ă",
+   [
+    "a",
+    "o"
+   ],
+   "Spune rar casă: ultimul sunet este ă.",
+   "🏠"
+  ],
+  [
+   "👩 Ce sunet auzi la sfârșit în „mamă”?",
+   "ă",
+   [
+    "a",
+    "e"
+   ],
+   "Spune rar mamă: ultimul sunet este ă.",
+   "👩"
+  ],
+  [
+   "💧 Ce sunet auzi la sfârșit în „apă”?",
+   "ă",
+   [
+    "a",
+    "u"
+   ],
+   "Spune rar apă: ultimul sunet este ă.",
+   "💧"
+  ],
+  [
+   "🐟 Ce sunet auzi la sfârșit în „pește”?",
+   "e",
+   [
+    "ă",
+    "i"
+   ],
+   "Spune rar pește: ultimul sunet este e.",
+   "🐟"
+  ],
+  [
+   "🐑 Ce sunet auzi la sfârșit în „oaie”?",
+   "e",
+   [
+    "a",
+    "i"
+   ],
+   "Spune rar oaie: ultimul sunet este e.",
+   "🐑"
+  ],
+  [
+   "🥚 Ce sunet auzi la sfârșit în „ou”?",
+   "u",
+   [
+    "o",
+    "a"
+   ],
+   "Spune rar ou: ultimul sunet este u.",
+   "🥚"
+  ],
+  [
+   "🚇 Ce sunet auzi la sfârșit în „metrou”?",
+   "u",
+   [
+    "o",
+    "e"
+   ],
+   "Spune rar metrou: ultimul sunet este u.",
+   "🚇"
+  ],
+  [
+   "📻 Ce sunet auzi la sfârșit în „radio”?",
+   "o",
+   [
+    "u",
+    "a"
+   ],
+   "Spune rar radio: ultimul sunet este o.",
+   "📻"
+  ],
+  [
+   "🚕 Ce sunet auzi la sfârșit în „taxi”?",
+   "i",
+   [
+    "e",
+    "a"
+   ],
+   "Spune rar taxi: ultimul sunet este i.",
+   "🚕"
+  ],
+  [
+   "🍌 Ce sunet auzi la sfârșit în „banana”?",
+   "a",
+   [
+    "ă",
+    "o"
+   ],
+   "Spune rar banana: ultimul sunet este a.",
+   "🍌"
+  ],
+  [
+   "🧊 Ce sunet auzi la sfârșit în „iglu”?",
+   "u",
+   [
+    "o",
+    "i"
+   ],
+   "Spune rar iglu: ultimul sunet este u.",
+   "🧊"
+  ],
+  [
+   "🌙 Ce sunet auzi la sfârșit în „lună”?",
+   "ă",
+   [
+    "a",
+    "u"
+   ],
+   "Spune rar lună: ultimul sunet este ă.",
+   "🌙"
+  ],
+  [
+   "🐱 Ce sunet auzi la sfârșit în „pisică”?",
+   "ă",
+   [
+    "a",
+    "i"
+   ],
+   "Spune rar pisică: ultimul sunet este ă.",
+   "🐱"
+  ],
+  [
+   "🦋 Ce sunet auzi la sfârșit în „fluture”?",
+   "e",
+   [
+    "ă",
+    "u"
+   ],
+   "Spune rar fluture: ultimul sunet este e.",
+   "🦋"
+  ],
+  [
+   "⚽ Ce sunet auzi la sfârșit în „minge”?",
+   "e",
+   [
+    "i",
+    "ă"
+   ],
+   "Spune rar minge: ultimul sunet este e.",
+   "⚽"
+  ],
+  [
+   "🍞 Ce sunet auzi la sfârșit în „pâine”?",
+   "e",
+   [
+    "i",
+    "â"
+   ],
+   "Spune rar pâine: ultimul sunet este e.",
+   "🍞"
+  ],
+  [
+   "🍒 Ce sunet auzi la sfârșit în „cireașă”?",
+   "ă",
+   [
+    "a",
+    "e"
+   ],
+   "Spune rar cireașă: ultimul sunet este ă.",
+   "🍒"
+  ],
+  [
+   "Ce cuvânt începe cu sunetul a?",
+   "avion",
+   [
+    "urs",
+    "elefant"
+   ],
+   "avion începe cu a.",
+   "✈️"
+  ],
+  [
+   "Ce cuvânt începe cu sunetul a?",
+   "arici",
+   [
+    "oaie",
+    "iepure"
+   ],
+   "arici începe cu a.",
+   "🦔"
+  ],
+  [
+   "Ce cuvânt începe cu sunetul e?",
+   "elefant",
+   [
+    "avion",
+    "urs"
+   ],
+   "elefant începe cu e.",
+   "🐘"
+  ],
+  [
+   "Ce cuvânt începe cu sunetul e?",
+   "elev",
+   [
+    "inel",
+    "os"
+   ],
+   "elev începe cu e.",
+   "🧒"
+  ],
+  [
+   "Ce cuvânt începe cu sunetul i?",
+   "inel",
+   [
+    "elev",
+    "urs"
+   ],
+   "inel începe cu i.",
+   "💍"
+  ],
+  [
+   "Ce cuvânt începe cu sunetul i?",
+   "iepure",
+   [
+    "oaie",
+    "albină"
+   ],
+   "iepure începe cu i.",
+   "🐰"
+  ],
+  [
+   "Ce cuvânt începe cu sunetul o?",
+   "ochi",
+   [
+    "urs",
+    "ac"
+   ],
+   "ochi începe cu o.",
+   "👁️"
+  ],
+  [
+   "Ce cuvânt începe cu sunetul o?",
+   "oaie",
+   [
+    "urs",
+    "albină"
+   ],
+   "oaie începe cu o.",
+   "🐑"
+  ],
+  [
+   "Ce cuvânt începe cu sunetul u?",
+   "umbrelă",
+   [
+    "ochi",
+    "albină"
+   ],
+   "umbrelă începe cu u.",
+   "☂️"
+  ],
+  [
+   "Ce cuvânt începe cu sunetul u?",
+   "urs",
+   [
+    "os",
+    "inel"
+   ],
+   "urs începe cu u.",
+   "🐻"
+  ],
+  [
+   "Ce cuvânt începe cu sunetul î?",
+   "înghețată",
+   [
+    "inel",
+    "elefant"
+   ],
+   "înghețată începe cu î.",
+   "🍦"
+  ],
+  [
+   "Ce cuvânt începe cu sunetul î?",
+   "înot",
+   [
+    "ou",
+    "iglu"
+   ],
+   "înot începe cu î.",
+   "🏊"
+  ],
+  [
+   "🍞 Ce literă cu căciulă are cuvântul „pâine”?",
+   "â",
+   [
+    "î",
+    "ă"
+   ],
+   "În mijlocul cuvântului scriem â.",
+   "🍞"
+  ],
+  [
+   "🍦 Ce literă cu căciulă are cuvântul „înghețată”?",
+   "î",
+   [
+    "â",
+    "ă"
+   ],
+   "La început scriem î.",
+   "🍦"
+  ],
+  [
+   "🦆 Ce literă cu căciulă are cuvântul „rață”?",
+   "ă",
+   [
+    "â",
+    "î"
+   ],
+   "Se aude ă, cu căciuliță rotundă.",
+   "🦆"
+  ],
+  [
+   "🐕 Ce literă cu căciulă are cuvântul „câine”?",
+   "â",
+   [
+    "î",
+    "ă"
+   ],
+   "În mijloc scriem â.",
+   "🐕"
+  ],
+  [
+   "✋ Ce literă cu căciulă are cuvântul „mână”?",
+   "â",
+   [
+    "î",
+    "ă"
+   ],
+   "În mijloc scriem â.",
+   "✋"
+  ],
+  [
+   "👼 Ce literă cu căciulă are cuvântul „înger”?",
+   "î",
+   [
+    "â",
+    "ă"
+   ],
+   "La început scriem î.",
+   "👼"
+  ],
+  [
+   "🍎 Ce literă cu căciulă are cuvântul „măr”?",
+   "ă",
+   [
+    "â",
+    "î"
+   ],
+   "În măr se aude ă.",
+   "🍎"
+  ],
+  [
+   "🏠 Ce literă cu căciulă are cuvântul „casă”?",
+   "ă",
+   [
+    "î",
+    "â"
+   ],
+   "La sfârșit se aude ă.",
+   "🏠"
+  ],
+  [
+   "Ce litere se citesc la fel?",
+   "Î și Â",
+   [
+    "Ă și A",
+    "O și U"
+   ],
+   "Î și Â au același sunet.",
+   "🎩"
+  ],
+  [
+   "Unde stă Â în cuvânt?",
+   "în mijloc",
+   [
+    "la început",
+    "nicăieri"
+   ],
+   "Â stă în mijlocul cuvântului, ca în pâine.",
+   "🍞"
+  ],
+  [
+   "Unde stă Î în „înghețată”?",
+   "la început",
+   [
+    "în mijloc",
+    "la sfârșit"
+   ],
+   "Înghețată începe cu Î.",
+   "🍦"
+  ],
+  [
+   "Cu ce literă scriem începutul numelui Ana?",
+   "A mare",
+   [
+    "a mic",
+    "Ă mare"
+   ],
+   "Numele încep cu literă mare.",
+   "👧"
+  ],
+  [
+   "Cu ce literă scriem începutul numelui Ion?",
+   "I mare",
+   [
+    "i mic",
+    "Î mare"
+   ],
+   "Numele încep cu literă mare.",
+   "👦"
+  ],
+  [
+   "Cu ce literă scriem începutul numelui Elena?",
+   "E mare",
+   [
+    "e mic",
+    "A mare"
+   ],
+   "Numele încep cu literă mare.",
+   "👧"
+  ],
+  [
+   "Cu ce literă scriem începutul numelui Oana?",
+   "O mare",
+   [
+    "o mic",
+    "U mare"
+   ],
+   "Numele încep cu literă mare.",
+   "👧"
+  ],
+  [
+   "Cu ce literă scriem începutul numelui Uța?",
+   "U mare",
+   [
+    "u mic",
+    "O mare"
+   ],
+   "Numele încep cu literă mare.",
+   "👵"
+  ],
+  [
+   "Numele de oameni încep cu literă…",
+   "mare",
+   [
+    "mică",
+    "cu căciulă"
+   ],
+   "Ana, Ion, Oana: literă mare la început.",
+   "🧒"
+  ],
+  [
+   "Ce literă e sora mică a lui Â?",
+   "â",
+   [
+    "î",
+    "a"
+   ],
+   "Â mare și â mic au aceeași căciulă.",
+   "🍞"
+  ],
+  [
+   "Ce literă e sora mică a lui Ă?",
+   "ă",
+   [
+    "â",
+    "a"
+   ],
+   "Ă mare și ă mic au căciuliță rotundă.",
+   "🦆"
+  ],
+  [
+   "Literele I și Î se citesc la fel?",
+   "nu",
+   [
+    "da"
+   ],
+   "I din inel e altfel decât Î din înger.",
+   "💍"
+  ],
+  [
+   "Ce literă cu căciulă ascuțită stă în mijlocul cuvântului?",
+   "Â",
+   [
+    "Î",
+    "Ă"
+   ],
+   "Â stă în mijloc, ca în pâine.",
+   "🍞"
+  ],
+  [
+   "Ce literă cu căciulă ascuțită stă la începutul cuvântului?",
+   "Î",
+   [
+    "Â",
+    "Ă"
+   ],
+   "Î stă la început, ca în înghețată.",
+   "🍦"
+  ],
+  [
+   "Literele Î și Â se citesc la fel?",
+   "da",
+   [
+    "nu"
+   ],
+   "Î și Â au același sunet.",
+   "🍦"
+  ],
+  [
+   "Ce sunet auzi la început în „Ana”?",
+   "a",
+   [
+    "o",
+    "ă"
+   ],
+   "A-na: primul sunet e a.",
+   "👧"
+  ],
+  [
+   "Ce sunet auzi la început în „ușă”?",
+   "u",
+   [
+    "o",
+    "ă"
+   ],
+   "U-șă: primul sunet e u.",
+   "🚪"
+  ]
+ ],
+ "greu": [
+  [
+   "🐕 În „câine”, sunetul î se scrie cu î sau cu â?",
+   "â",
+   [
+    "î",
+    "ă"
+   ],
+   "În mijlocul cuvântului scriem â.",
+   "🐕"
+  ],
+  [
+   "✋ În „mână”, sunetul î se scrie cu î sau cu â?",
+   "â",
+   [
+    "î",
+    "ă"
+   ],
+   "În mijlocul cuvântului scriem â.",
+   "✋"
+  ],
+  [
+   "🍞 În „pâine”, sunetul î se scrie cu î sau cu â?",
+   "â",
+   [
+    "î",
+    "ă"
+   ],
+   "În mijlocul cuvântului scriem â.",
+   "🍞"
+  ],
+  [
+   "🎵 În „cântec”, sunetul î se scrie cu î sau cu â?",
+   "â",
+   [
+    "î",
+    "ă"
+   ],
+   "În mijlocul cuvântului scriem â.",
+   "🎵"
+  ],
+  [
+   "⛲ În „fântână”, sunetul î se scrie cu î sau cu â?",
+   "â",
+   [
+    "î",
+    "ă"
+   ],
+   "În mijlocul cuvântului scriem â.",
+   "⛲"
+  ],
+  [
+   "🏞️ În „râu”, sunetul î se scrie cu î sau cu â?",
+   "â",
+   [
+    "î",
+    "ă"
+   ],
+   "În mijlocul cuvântului scriem â.",
+   "🏞️"
+  ],
+  [
+   "🪿 În „gâscă”, sunetul î se scrie cu î sau cu â?",
+   "â",
+   [
+    "î",
+    "ă"
+   ],
+   "În mijlocul cuvântului scriem â.",
+   "🪿"
+  ],
+  [
+   "🧶 În „lână”, sunetul î se scrie cu î sau cu â?",
+   "â",
+   [
+    "î",
+    "ă"
+   ],
+   "În mijlocul cuvântului scriem â.",
+   "🧶"
+  ],
+  [
+   "🏊 În „înot”, sunetul î se scrie cu î sau cu â?",
+   "î",
+   [
+    "â",
+    "ă"
+   ],
+   "La începutul cuvântului scriem î.",
+   "🏊"
+  ],
+  [
+   "👑 În „împărat”, sunetul î se scrie cu î sau cu â?",
+   "î",
+   [
+    "â",
+    "ă"
+   ],
+   "La începutul cuvântului scriem î.",
+   "👑"
+  ],
+  [
+   "👟 În „încălțăminte”, sunetul î se scrie cu î sau cu â?",
+   "î",
+   [
+    "â",
+    "ă"
+   ],
+   "La începutul cuvântului scriem î.",
+   "👟"
+  ],
+  [
+   "🍦 În „înghețată”, sunetul î se scrie cu î sau cu â?",
+   "î",
+   [
+    "â",
+    "ă"
+   ],
+   "La începutul cuvântului scriem î.",
+   "🍦"
+  ],
+  [
+   "👼 În „înger”, sunetul î se scrie cu î sau cu â?",
+   "î",
+   [
+    "â",
+    "ă"
+   ],
+   "La începutul cuvântului scriem î.",
+   "👼"
+  ],
+  [
+   "🌑 În „întuneric”, sunetul î se scrie cu î sau cu â?",
+   "î",
+   [
+    "â",
+    "ă"
+   ],
+   "La începutul cuvântului scriem î.",
+   "🌑"
+  ],
+  [
+   "Ce sunet auzi în mijlocul cuvântului „mac”?",
+   "a",
+   [
+    "o",
+    "u"
+   ],
+   "m-a-c: în mijloc e a.",
+   "🌺"
+  ],
+  [
+   "Ce sunet auzi în mijlocul cuvântului „nor”?",
+   "o",
+   [
+    "u",
+    "a"
+   ],
+   "n-o-r: în mijloc e o.",
+   "☁️"
+  ],
+  [
+   "Ce sunet auzi în mijlocul cuvântului „lup”?",
+   "u",
+   [
+    "o",
+    "a"
+   ],
+   "l-u-p: în mijloc e u.",
+   "🐺"
+  ],
+  [
+   "Ce sunet auzi în mijlocul cuvântului „pix”?",
+   "i",
+   [
+    "e",
+    "u"
+   ],
+   "p-i-x: în mijloc e i.",
+   "🖊️"
+  ],
+  [
+   "Ce sunet auzi în mijlocul cuvântului „pat”?",
+   "a",
+   [
+    "ă",
+    "o"
+   ],
+   "p-a-t: în mijloc e a.",
+   "🛏️"
+  ],
+  [
+   "Ce sunet auzi în mijlocul cuvântului „dop”?",
+   "o",
+   [
+    "u",
+    "a"
+   ],
+   "d-o-p: în mijloc e o.",
+   "🍾"
+  ],
+  [
+   "Ce sunet auzi în mijlocul cuvântului „cuc”?",
+   "u",
+   [
+    "o",
+    "i"
+   ],
+   "c-u-c: în mijloc e u.",
+   "🐦"
+  ],
+  [
+   "Ce sunet auzi în mijlocul cuvântului „fes”?",
+   "e",
+   [
+    "i",
+    "a"
+   ],
+   "f-e-s: în mijloc e e.",
+   "🧢"
+  ],
+  [
+   "Ce cuvânt NU începe cu sunetul o?",
+   "urs",
+   [
+    "oaie",
+    "ochi"
+   ],
+   "Urs începe cu u.",
+   "🐻"
+  ],
+  [
+   "Ce cuvânt NU începe cu sunetul a?",
+   "elev",
+   [
+    "avion",
+    "arici"
+   ],
+   "Elev începe cu e.",
+   "✈️"
+  ],
+  [
+   "Ce cuvânt NU începe cu sunetul u?",
+   "ou",
+   [
+    "urs",
+    "umbrelă"
+   ],
+   "Ou începe cu o.",
+   "🥚"
+  ],
+  [
+   "Ce cuvânt NU începe cu sunetul i?",
+   "înger",
+   [
+    "inel",
+    "iglu"
+   ],
+   "Înger începe cu î, nu cu i.",
+   "👼"
+  ],
+  [
+   "Ce cuvânt NU începe cu sunetul e?",
+   "arici",
+   [
+    "elefant",
+    "elev"
+   ],
+   "Arici începe cu a.",
+   "🦔"
+  ],
+  [
+   "Ce cuvânt începe ca „urs”?",
+   "ureche",
+   [
+    "oaie",
+    "arici"
+   ],
+   "Urs și ureche încep cu u.",
+   "👂"
+  ],
+  [
+   "Ce cuvânt începe ca „avion”?",
+   "albină",
+   [
+    "elefant",
+    "iepure"
+   ],
+   "Avion și albină încep cu a.",
+   "🐝"
+  ],
+  [
+   "Ce cuvânt începe ca „ochi”?",
+   "oaie",
+   [
+    "urs",
+    "înot"
+   ],
+   "Ochi și oaie încep cu o.",
+   "🐑"
+  ],
+  [
+   "Ce cuvânt începe ca „inel”?",
+   "insulă",
+   [
+    "înot",
+    "elev"
+   ],
+   "Inel și insulă încep cu i.",
+   "🏝️"
+  ],
+  [
+   "Ce cuvânt începe ca „înger”?",
+   "înot",
+   [
+    "inel",
+    "elev"
+   ],
+   "Înger și înot încep cu î.",
+   "🏊"
+  ],
+  [
+   "Câte sunete a auzi în „mama”?",
+   "2",
+   [
+    "1",
+    "3"
+   ],
+   "Ma-ma: un a în fiecare silabă.",
+   "👩"
+  ],
+  [
+   "Câte sunete a auzi în „banana”?",
+   "3",
+   [
+    "2",
+    "1"
+   ],
+   "Ba-na-na: trei sunete a.",
+   "🍌"
+  ],
+  [
+   "Câte sunete o auzi în „ou”?",
+   "1",
+   [
+    "2",
+    "0"
+   ],
+   "O-u: un singur o.",
+   "🥚"
+  ],
+  [
+   "Câte sunete u auzi în „cucul”?",
+   "2",
+   [
+    "1",
+    "3"
+   ],
+   "Cu-cul: două sunete u.",
+   "🐦"
+  ],
+  [
+   "În ce cuvânt auzi sunetul ă?",
+   "rață",
+   [
+    "pâine",
+    "urs"
+   ],
+   "Ra-ță: la sfârșit se aude ă.",
+   "🦆"
+  ],
+  [
+   "În ce cuvânt auzi sunetul î?",
+   "câine",
+   [
+    "casă",
+    "oaie"
+   ],
+   "Câine se scrie cu â, dar se aude î.",
+   "🐕"
+  ],
+  [
+   "În ce cuvânt NU auzi sunetul ă?",
+   "urs",
+   [
+    "casă",
+    "mamă"
+   ],
+   "Urs nu are sunetul ă.",
+   "🐻"
+  ],
+  [
+   "Î stă în mijlocul cuvântului?",
+   "nu",
+   [
+    "da"
+   ],
+   "În mijloc stă Â, nu Î.",
+   "🍦"
+  ],
+  [
+   "Â stă la începutul cuvântului?",
+   "nu",
+   [
+    "da"
+   ],
+   "Â stă în mijloc, ca în pâine.",
+   "🍞"
+  ],
+  [
+   "Scrii numele „Ilinca”. Cu ce începi?",
+   "I mare",
+   [
+    "i mic",
+    "Î mare"
+   ],
+   "Numele încep cu literă mare.",
+   "👧"
+  ],
+  [
+   "Scrii numele „Andrei”. Cu ce începi?",
+   "A mare",
+   [
+    "a mic",
+    "Ă mare"
+   ],
+   "Numele încep cu literă mare.",
+   "👦"
+  ],
+  [
+   "Ce pereche NU e potrivită?",
+   "Ă și â",
+   [
+    "A și a",
+    "O și o"
+   ],
+   "Sora mică a lui Ă este ă.",
+   "🔤"
+  ],
+  [
+   "Ce pereche NU e potrivită?",
+   "I și î",
+   [
+    "E și e",
+    "U și u"
+   ],
+   "Sora mică a lui I este i.",
+   "🔤"
+  ],
+  [
+   "Ce pereche e potrivită?",
+   "Î și î",
+   [
+    "Î și i",
+    "Ă și a"
+   ],
+   "Î mare și î mic au amândouă căciulă.",
+   "🔤"
+  ],
+  [
+   "„Ou” are două sunete. Care e al doilea?",
+   "u",
+   [
+    "o",
+    "a"
+   ],
+   "O-u: al doilea sunet e u.",
+   "🥚"
+  ],
+  [
+   "Care cuvânt se scrie cu â: „pâine” sau „înot”?",
+   "pâine",
+   [
+    "înot",
+    "niciunul"
+   ],
+   "În pâine, â stă în mijloc.",
+   "🍞"
+  ],
+  [
+   "Care cuvânt se scrie cu î: „înger” sau „mână”?",
+   "înger",
+   [
+    "mână",
+    "amândouă"
+   ],
+   "Înger începe cu î.",
+   "👼"
+  ],
+  [
+   "Ce cuvânt are sunetul î la mijloc?",
+   "mână",
+   [
+    "înot",
+    "avion"
+   ],
+   "Mâ-nă: î se aude la mijloc și se scrie â.",
+   "✋"
+  ],
+  [
+   "Ce cuvânt are sunetul ă la sfârșit?",
+   "masă",
+   [
+    "urs",
+    "ochi"
+   ],
+   "Ma-să: la sfârșit se aude ă.",
+   "🍽️"
+  ],
+  [
+   "Ce cuvânt începe ca „elefant”?",
+   "elicopter",
+   [
+    "avion",
+    "inel"
+   ],
+   "Elefant și elicopter încep cu e.",
+   "🚁"
+  ],
+  [
+   "Câte sunete a auzi în „Ana”?",
+   "2",
+   [
+    "1",
+    "3"
+   ],
+   "A-na: două sunete a.",
+   "👧"
+  ],
+  [
+   "Ce cuvânt are sunetul u la sfârșit?",
+   "iglu",
+   [
+    "urs",
+    "ureche"
+   ],
+   "Ig-lu: la sfârșit se aude u.",
+   "🧊"
+  ],
+  [
+   "Ce cuvânt începe cu o literă cu căciulă?",
+   "înghețată",
+   [
+    "inel",
+    "avion"
+   ],
+   "Înghețată începe cu Î.",
+   "🍦"
+  ]
+ ]
+}

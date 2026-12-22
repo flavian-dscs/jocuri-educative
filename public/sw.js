@@ -1,6 +1,10 @@
 // Funcționare fără internet: paginile, scripturile și jocurile deschise o dată (sau descărcate dinainte) rămân în cache.
 // Mereu întâi rețeaua (ca să vină ultima versiune), cache-ul doar când nu e conexiune. API-ul nu se pune în cache.
-const CACHE = 'jocuri-v121';
+const CACHE = 'jocuri-v122';
+// Imaginile și vocile (fișiere mari, care se schimbă rar) stau într-un cache separat, care NU se șterge la fiecare
+// versiune nouă: se arată imediat din cache și se verifică în fundal (dacă s-au schimbat, data viitoare vine cea nouă).
+const MEDIA = 'jocuri-media-v1';
+const eMedia = (p) => p.startsWith('/audio/') || p.startsWith('/img/') || /\.(webp|png|jpe?g|gif|svg|mp3|woff2?)$/.test(p);
 const ESENTIALE = ['/', '/index.html', '/tema.html', '/css/app.css', '/css/accesibil.css', '/js/app.js', '/js/api.js', '/js/ui.js', '/js/offline.js', '/js/outbox.js', '/games/shared/joc.css', '/games/shared/joc.js', '/games/shared/raport.js', '/games/shared/vizual.js', '/js/emoji-rezerva.js', '/js/fara-zoom.js', '/familie.html', '/js/familie.js', '/js/atelier-familie.js', '/js/kooli.js', '/js/tastatura-numere.js', '/js/kooli-replici.mjs', '/img/mascote/kooli-512.webp', '/img/mascote/koolif-512.webp', '/js/harta.js', '/js/stiai-familie.js', '/js/sclipi.js', '/js/muzeu.js', '/js/timp-offline.mjs', '/js/dinozauri/specii.json', '/js/avatar.js', '/js/mascote.js', '/js/emotii.js', '/img/mascote/emotii/emotii.json', '/familie.webmanifest', '/img/icon-192.png'];
 
 self.addEventListener('install', (e) => {
@@ -9,7 +13,7 @@ self.addEventListener('install', (e) => {
 });
 
 self.addEventListener('activate', (e) => {
-  e.waitUntil(caches.keys().then((k) => Promise.all(k.filter((x) => x !== CACHE).map((x) => caches.delete(x)))).then(() => self.clients.claim()));
+  e.waitUntil(caches.keys().then((k) => Promise.all(k.filter((x) => x !== CACHE && x !== MEDIA).map((x) => caches.delete(x)))).then(() => self.clients.claim()));
 });
 
 self.addEventListener('fetch', (e) => {
@@ -18,6 +22,40 @@ self.addEventListener('fetch', (e) => {
   if (req.method !== 'GET' || url.origin !== location.origin || url.pathname.startsWith('/api/')) return;
   // paginile portalului au toate același index.html; tema și părinții au paginile lor
   const pagina = req.mode === 'navigate';
+  // vocile (mp3): tot întâi rețeaua (Safari vrea răspunsuri pe bucăți la sunete), dar copia rămâne peste versiuni
+  if (!pagina && url.pathname.endsWith('.mp3')) {
+    e.respondWith(
+      fetch(req)
+        .then((res) => {
+          if (res.ok && res.type === 'basic' && res.status === 200) {
+            const copie = res.clone();
+            caches.open(MEDIA).then((c) => c.put(url.pathname, copie));
+          }
+          return res;
+        })
+        .catch(async () => (await caches.match(url.pathname, { cacheName: MEDIA })) || new Response('', { status: 503 })),
+    );
+    return;
+  }
+  if (!pagina && eMedia(url.pathname)) {
+    e.respondWith(
+      caches.open(MEDIA).then(async (c) => {
+        const vechi = await c.match(req, { ignoreSearch: true });
+        const proaspat = fetch(req, { cache: 'no-cache' })
+          .then((res) => {
+            if (res.ok && res.type === 'basic' && res.status === 200) c.put(url.pathname, res.clone());
+            return res;
+          })
+          .catch(() => null);
+        if (vechi) {
+          e.waitUntil(proaspat);
+          return vechi;
+        }
+        return (await proaspat) || new Response('', { status: 503 });
+      }),
+    );
+    return;
+  }
   // paginile separate (termeni, verificarea adeverințelor…) își păstrează cheia lor, ca să nu înlocuiască portalul
   const separata = ['/termeni', '/confidentialitate', '/siguranta', '/diploma', '/verifica', '/lectie-animata'].find((p) => url.pathname === p || url.pathname.startsWith(p + '/') || url.pathname === p + '.html');
   const cheie = pagina && !url.pathname.startsWith('/games/') ? (separata ? `${separata}.html` : url.pathname.startsWith('/tema') ? '/tema.html' : url.pathname.startsWith('/familie') ? '/familie.html' : url.pathname.startsWith('/parinte/') ? '/parinte.html' : '/index.html') : req;
@@ -35,7 +73,7 @@ self.addEventListener('fetch', (e) => {
   );
 });
 
-// „Pregătește pentru fără internet”: descarcă dinainte toate jocurile și paginile portalului.
+// „Pregătește pentru fără internet”: descarcă dinainte jocurile, lecțiile și paginile portalului (fără voci: sunt prea multe).
 self.addEventListener('message', (e) => {
   if (e.data?.type !== 'pregateste') return;
   const raspunde = (m) => e.source?.postMessage({ type: 'pregatire', ...m });
@@ -44,16 +82,20 @@ self.addEventListener('message', (e) => {
       try {
         const { fisiere } = await (await fetch('/api/offline/fisiere', { cache: 'no-store' })).json();
         const c = await caches.open(CACHE);
+        const m = await caches.open(MEDIA);
         let gata = 0;
         for (let i = 0; i < fisiere.length; i += 8) {
           await Promise.all(fisiere.slice(i, i + 8).map(async (u) => {
             try {
+              // imaginile deja descărcate nu se mai cer (se verifică singure, când sunt folosite)
+              if (eMedia(u) && (await m.match(u))) return;
               const r = await fetch(u, { cache: 'no-cache' });
-              if (r.ok) await c.put(u, r);
+              if (r.ok) await (eMedia(u) ? m : c).put(u, r);
             } catch {
               /* un fișier lipsă nu oprește pregătirea */
+            } finally {
+              gata++;
             }
-            gata++;
           }));
           raspunde({ gata, total: fisiere.length });
         }

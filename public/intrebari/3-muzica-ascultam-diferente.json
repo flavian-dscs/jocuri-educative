@@ -1,0 +1,1819 @@
+{
+ "id": "3-muzica-ascultam-diferente",
+ "titlu": "Ascultăm muzică: lent sau rapid, tare sau încet, ce instrument cântă",
+ "clasa": 3,
+ "materie": "muzica",
+ "usor": [
+  [
+   "Viteza muzicii se numește…",
+   "tempo",
+   [
+    "nuanță",
+    "refren",
+    "timbru"
+   ],
+   "Tempoul: lent, moderat sau rapid.",
+   "⏱️"
+  ],
+  [
+   "Un tempo ca pașii unui melc este…",
+   "lent",
+   [
+    "rapid",
+    "moderat",
+    "forte"
+   ],
+   "Melcul merge încet: tempo lent.",
+   "🐌"
+  ],
+  [
+   "Un tempo ca mersul nostru obișnuit este…",
+   "moderat",
+   [
+    "lent",
+    "rapid",
+    "piano"
+   ],
+   "Moderat: nici încet, nici repede.",
+   "🚶"
+  ],
+  [
+   "Un tempo ca fuga la joacă este…",
+   "rapid",
+   [
+    "lent",
+    "moderat",
+    "piano"
+   ],
+   "Fuga e repede: tempo rapid.",
+   "🏃"
+  ],
+  [
+   "Muzica se grăbește treptat. Spunem că…",
+   "accelerează",
+   [
+    "rărește",
+    "tace",
+    "crescendo"
+   ],
+   "Accelerează = se grăbește treptat.",
+   "🚀"
+  ],
+  [
+   "Muzica încetinește treptat. Spunem că…",
+   "rărește",
+   [
+    "accelerează",
+    "crește",
+    "forte"
+   ],
+   "Rărește = încetinește treptat.",
+   "🐢"
+  ],
+  [
+   "Muzica devine tot mai tare. Cum se numește asta?",
+   "crescendo",
+   [
+    "decrescendo",
+    "tempo",
+    "ostinato"
+   ],
+   "Crescendo: tot mai tare.",
+   "📈"
+  ],
+  [
+   "Muzica devine tot mai încetă. Cum se numește asta?",
+   "decrescendo",
+   [
+    "crescendo",
+    "accelerando",
+    "refren"
+   ],
+   "Decrescendo: tot mai încet.",
+   "📉"
+  ],
+  [
+   "Nuanța piano înseamnă…",
+   "încet",
+   [
+    "tare",
+    "repede",
+    "rar"
+   ],
+   "Piano = încet.",
+   "🔈"
+  ],
+  [
+   "Nuanța forte înseamnă…",
+   "tare",
+   [
+    "încet",
+    "lent",
+    "scurt"
+   ],
+   "Forte = tare.",
+   "🔊"
+  ],
+  [
+   "Nuanța mezzoforte înseamnă…",
+   "potrivit de tare",
+   [
+    "foarte încet",
+    "foarte tare",
+    "foarte repede"
+   ],
+   "Mezzoforte: între piano și forte.",
+   "🔉"
+  ],
+  [
+   "Câte întrebări pune detectivul muzicii, pe fișa de ascultare din lecție?",
+   "trei",
+   [
+    "două",
+    "cinci",
+    "zece"
+   ],
+   "Tempo, nuanță, instrument.",
+   "🕵️"
+  ],
+  [
+   "Unde notăm ce am observat când ascultăm o piesă?",
+   "în fișa de ascultare",
+   [
+    "pe portativ",
+    "pe tablă, fără ordine",
+    "nicăieri"
+   ],
+   "Fișa are rânduri pentru tempo, nuanță, instrument.",
+   "📝"
+  ],
+  [
+   "Cât de tare sau de încet sună muzica se numește…",
+   "nuanță",
+   [
+    "tempo",
+    "timbru",
+    "strofă"
+   ],
+   "Nuanțele: piano, mezzoforte, forte.",
+   "🔊"
+  ],
+  [
+   "Toba lovește…",
+   "scurt",
+   [
+    "lin și lung",
+    "ca un vânt",
+    "fără sunet"
+   ],
+   "Sunetul tobei e scurt.",
+   "🥁"
+  ],
+  [
+   "Vioara cântă…",
+   "lin și poate ține sunetul mult",
+   [
+    "doar scurt, ca toba",
+    "ca un vânt cu fâșâit",
+    "doar foarte tare"
+   ],
+   "Arcușul face sunetul lin.",
+   "🎻"
+  ],
+  [
+   "Naiul sună ca…",
+   "un vânt care cântă",
+   [
+    "o tobă mare",
+    "un clopot de biserică",
+    "o mașină"
+   ],
+   "Naiul are un fâșâit ușor.",
+   "🌬️"
+  ],
+  [
+   "Cu ce sunt lovite coardele țambalului?",
+   "cu două ciocănele",
+   [
+    "cu arcușul",
+    "cu buzele",
+    "cu palmele"
+   ],
+   "Țambalul are coarde lovite cu ciocănele.",
+   "🔨"
+  ],
+  [
+   "Ce instrument popular românesc este de suflat?",
+   "naiul",
+   [
+    "cobza",
+    "țambalul",
+    "vioara"
+   ],
+   "Naiul e făcut din tuburi în care sufli.",
+   "🪈"
+  ],
+  [
+   "Ce instrument popular românesc are coarde?",
+   "cobza",
+   [
+    "naiul",
+    "fluierul",
+    "buhaiul"
+   ],
+   "Cobza are coarde ciupite.",
+   "🪕"
+  ],
+  [
+   "Adevărat sau fals? Tempoul este viteza muzicii.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Tempo = viteză.",
+   "⏱️"
+  ],
+  [
+   "Adevărat sau fals? Crescendo înseamnă că muzica devine tot mai încetă.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Crescendo = tot mai tare.",
+   "📈"
+  ],
+  [
+   "Ce întreabă detectivul muzicii despre tempo?",
+   "cât de repede merge muzica",
+   [
+    "cât de tare sună muzica",
+    "ce instrument cântă",
+    "cine a scris muzica"
+   ],
+   "Tempo = viteză.",
+   "🕵️"
+  ],
+  [
+   "Ce întreabă detectivul muzicii despre nuanță?",
+   "cât de tare sună muzica",
+   [
+    "cât de repede merge",
+    "ce instrument cântă",
+    "câte strofe are"
+   ],
+   "Nuanța = tăria.",
+   "🕵️"
+  ],
+  [
+   "Ce întreabă detectivul muzicii despre instrument?",
+   "ce instrument cântă",
+   [
+    "cât de tare sună",
+    "cât de repede merge",
+    "cât durează piesa"
+   ],
+   "Fiecare instrument are glasul lui.",
+   "🕵️"
+  ],
+  [
+   "În câte familii împărțim instrumentele, în lecție?",
+   "patru",
+   [
+    "două",
+    "trei",
+    "șase"
+   ],
+   "Coarde, suflat, percuție și clape.",
+   "🎼"
+  ],
+  [
+   "În ce familie sunt instrumentele în care sufli?",
+   "de suflat",
+   [
+    "cu coarde",
+    "de percuție",
+    "cu clape"
+   ],
+   "Flautul, trompeta, naiul sunt de suflat.",
+   "🌬️"
+  ],
+  [
+   "În ce familie sunt instrumentele pe care le lovești?",
+   "de percuție",
+   [
+    "de suflat",
+    "cu coarde",
+    "cu clape"
+   ],
+   "Toba și xilofonul sunt de percuție.",
+   "🥁"
+  ],
+  [
+   "Ce instrument cu clape cunoaștem din lecție?",
+   "pianul",
+   [
+    "vioara",
+    "toba",
+    "naiul"
+   ],
+   "Pianul are clape albe și negre.",
+   "🎹"
+  ],
+  [
+   "Cu ce se cântă la vioară și la violoncel?",
+   "cu arcușul",
+   [
+    "cu ciocănelele",
+    "cu buzele",
+    "cu clapele"
+   ],
+   "Arcușul freacă coardele.",
+   "🎻"
+  ],
+  [
+   "Ce piesă imită zborul unei insecte grăbite?",
+   "Zborul cărăbușului",
+   [
+    "Lebăda",
+    "Ciocârlia",
+    "În grota regelui munților"
+   ],
+   "Rimski-Korsakov a scris-o.",
+   "🪲"
+  ],
+  [
+   "Ce piesă ne arată o lebădă care plutește liniștit?",
+   "Lebăda",
+   [
+    "Zborul cărăbușului",
+    "În grota regelui munților",
+    "un marș"
+   ],
+   "De Camille Saint-Saëns, la violoncel.",
+   "🦢"
+  ],
+  [
+   "Ce piesă populară imită o pasăre?",
+   "Ciocârlia",
+   [
+    "Lebăda",
+    "Zborul cărăbușului",
+    "Plugușorul"
+   ],
+   "Ciocârlia se cântă la nai sau vioară.",
+   "🐦"
+  ],
+  [
+   "Vioara este un instrument…",
+   "cu coarde",
+   [
+    "de suflat",
+    "de percuție",
+    "cu clape"
+   ],
+   "Vioara face parte din familia instrumentelor cu coarde.",
+   "🎻"
+  ],
+  [
+   "Chitara este un instrument…",
+   "cu coarde",
+   [
+    "de suflat",
+    "de percuție",
+    "cu clape"
+   ],
+   "Chitara face parte din familia instrumentelor cu coarde.",
+   "🎸"
+  ],
+  [
+   "Violoncelul este un instrument…",
+   "cu coarde",
+   [
+    "de suflat",
+    "de percuție",
+    "cu clape"
+   ],
+   "Violoncelul face parte din familia instrumentelor cu coarde.",
+   "🎻"
+  ],
+  [
+   "Flautul este un instrument…",
+   "de suflat",
+   [
+    "cu coarde",
+    "de percuție",
+    "cu clape"
+   ],
+   "Flautul face parte din familia instrumentelor de suflat.",
+   "🪈"
+  ],
+  [
+   "Trompeta este un instrument…",
+   "de suflat",
+   [
+    "cu coarde",
+    "de percuție",
+    "cu clape"
+   ],
+   "Trompeta face parte din familia instrumentelor de suflat.",
+   "🎺"
+  ],
+  [
+   "Naiul este un instrument…",
+   "de suflat",
+   [
+    "cu coarde",
+    "de percuție",
+    "cu clape"
+   ],
+   "Naiul face parte din familia instrumentelor de suflat.",
+   "🪈"
+  ],
+  [
+   "Toba este un instrument…",
+   "de percuție",
+   [
+    "cu coarde",
+    "de suflat",
+    "cu clape"
+   ],
+   "Toba face parte din familia instrumentelor de percuție.",
+   "🥁"
+  ],
+  [
+   "Xilofonul este un instrument…",
+   "de percuție",
+   [
+    "cu coarde",
+    "de suflat",
+    "cu clape"
+   ],
+   "Xilofonul face parte din familia instrumentelor de percuție.",
+   "🎶"
+  ],
+  [
+   "Triangulul este un instrument…",
+   "de percuție",
+   [
+    "cu coarde",
+    "de suflat",
+    "cu clape"
+   ],
+   "Triangulul face parte din familia instrumentelor de percuție.",
+   "🔺"
+  ],
+  [
+   "Pianul este un instrument…",
+   "cu clape",
+   [
+    "cu coarde",
+    "de suflat",
+    "de percuție"
+   ],
+   "Pianul face parte din familia instrumentelor cu clape.",
+   "🎹"
+  ],
+  [
+   "Ce tempo se potrivește pentru o muzică despre un cântec de leagăn?",
+   "lent",
+   [
+    "moderat spre rapid",
+    "moderat",
+    "rapid"
+   ],
+   "Un cântec de leagăn: tempo lent.",
+   "👶"
+  ],
+  [
+   "Ce tempo se potrivește pentru o muzică despre pașii unui melc?",
+   "lent",
+   [
+    "rapid",
+    "moderat",
+    "moderat spre rapid"
+   ],
+   "Pașii unui melc: tempo lent.",
+   "🐌"
+  ],
+  [
+   "Ce tempo se potrivește pentru o muzică despre o broască țestoasă care merge?",
+   "lent",
+   [
+    "moderat",
+    "rapid",
+    "moderat spre rapid"
+   ],
+   "O broască țestoasă care merge: tempo lent.",
+   "🐢"
+  ],
+  [
+   "Ce tempo se potrivește pentru o muzică despre o plimbare liniștită prin parc?",
+   "moderat",
+   [
+    "lent",
+    "foarte rapid",
+    "rapid"
+   ],
+   "O plimbare liniștită prin parc: tempo moderat.",
+   "🚶"
+  ],
+  [
+   "Ce tempo se potrivește pentru o muzică despre un marș al soldaților?",
+   "moderat",
+   [
+    "lent",
+    "foarte rapid",
+    "rapid"
+   ],
+   "Un marș al soldaților: tempo moderat.",
+   "💂"
+  ],
+  [
+   "Ce tempo se potrivește pentru o muzică despre mersul obișnuit spre școală?",
+   "moderat",
+   [
+    "foarte rapid",
+    "lent",
+    "rapid"
+   ],
+   "Mersul obișnuit spre școală: tempo moderat.",
+   "🎒"
+  ],
+  [
+   "Ce tempo se potrivește pentru o muzică despre o goană de iepuri?",
+   "rapid",
+   [
+    "moderat",
+    "moderat spre rapid",
+    "lent"
+   ],
+   "O goană de iepuri: tempo rapid.",
+   "🐇"
+  ],
+  [
+   "Ce tempo se potrivește pentru o muzică despre o cursă de mașini?",
+   "rapid",
+   [
+    "moderat",
+    "lent",
+    "moderat spre rapid"
+   ],
+   "O cursă de mașini: tempo rapid.",
+   "🏎️"
+  ],
+  [
+   "Ce tempo se potrivește pentru o muzică despre un cal în galop?",
+   "rapid",
+   [
+    "lent",
+    "moderat spre rapid",
+    "moderat"
+   ],
+   "Un cal în galop: tempo rapid.",
+   "🐎"
+  ],
+  [
+   "Ce tempo se potrivește pentru o muzică despre un fluture care zboară grăbit?",
+   "rapid",
+   [
+    "lent",
+    "moderat",
+    "moderat spre rapid"
+   ],
+   "Un fluture care zboară grăbit: tempo rapid.",
+   "🦋"
+  ],
+  [
+   "Ce tempo se potrivește pentru o muzică despre un elefant care pășește rar?",
+   "lent",
+   [
+    "moderat spre rapid",
+    "moderat",
+    "rapid"
+   ],
+   "Un elefant care pășește rar: tempo lent.",
+   "🐘"
+  ],
+  [
+   "Ce tempo se potrivește pentru o muzică despre copiii care aleargă în pauză?",
+   "rapid",
+   [
+    "lent",
+    "moderat spre rapid",
+    "moderat"
+   ],
+   "Copiii care aleargă în pauză: tempo rapid.",
+   "🏃"
+  ]
+ ],
+ "normal": [
+  [
+   "Piesa „Zborul cărăbușului” imită zborul unei insecte grăbite. Ce tempo are?",
+   "rapid",
+   [
+    "lent",
+    "moderat",
+    "rar și solemn"
+   ],
+   "Sunetele zboară repede, unul după altul.",
+   "🪲"
+  ],
+  [
+   "Cine a compus „Zborul cărăbușului”?",
+   "Rimski-Korsakov",
+   [
+    "Edvard Grieg",
+    "Camille Saint-Saëns",
+    "Antonio Vivaldi"
+   ],
+   "Compozitor rus.",
+   "🪲"
+  ],
+  [
+   "Cine a compus „În grota regelui munților”?",
+   "Edvard Grieg",
+   [
+    "Rimski-Korsakov",
+    "Camille Saint-Saëns",
+    "Mozart"
+   ],
+   "Compozitor norvegian.",
+   "⛰️"
+  ],
+  [
+   "Cine a compus „Lebăda”?",
+   "Camille Saint-Saëns",
+   [
+    "Edvard Grieg",
+    "Rimski-Korsakov",
+    "Antonio Vivaldi"
+   ],
+   "Compozitor francez.",
+   "🦢"
+  ],
+  [
+   "Ce instrument cântă melodia în „Lebăda”?",
+   "violoncelul",
+   [
+    "trompeta",
+    "toba",
+    "naiul"
+   ],
+   "Un instrument mare, cu coarde și arcuș.",
+   "🦢"
+  ],
+  [
+   "Violoncelul este un instrument…",
+   "mare, cu coarde și arcuș, ținut între genunchi",
+   [
+    "mic, de suflat, ținut la buze",
+    "de percuție, lovit cu bețe",
+    "cu clape, ca pianul"
+   ],
+   "Violoncelul stă între genunchi.",
+   "🎻"
+  ],
+  [
+   "Cum începe „În grota regelui munților”?",
+   "încet și rar",
+   [
+    "tare și repede",
+    "foarte tare și rar",
+    "fără sunet"
+   ],
+   "Pornește încet, apoi crește.",
+   "⛰️"
+  ],
+  [
+   "Cum se termină „În grota regelui munților”?",
+   "tare și repede",
+   [
+    "încet și rar",
+    "în liniște totală",
+    "cu un cântec de leagăn"
+   ],
+   "Crește și se grăbește până la final.",
+   "⛰️"
+  ],
+  [
+   "Ce două lucruri se întâmplă în „În grota regelui munților”?",
+   "crescendo și accelerează",
+   [
+    "decrescendo și rărește",
+    "rămâne la fel",
+    "doar tace"
+   ],
+   "Devine tot mai tare și mai repede.",
+   "⛰️"
+  ],
+  [
+   "Ce scriem în fișă pentru „Lebăda”, la tempo?",
+   "lent",
+   [
+    "rapid",
+    "moderat",
+    "accelerează"
+   ],
+   "Lebăda plutește liniștit.",
+   "🦢"
+  ],
+  [
+   "Ce scriem în fișă pentru „Lebăda”, la nuanță?",
+   "piano",
+   [
+    "forte",
+    "crescendo",
+    "fortissimo"
+   ],
+   "Muzica e încetă și liniștită.",
+   "🦢"
+  ],
+  [
+   "Cine îl însoțește pe violoncel în „Lebăda”?",
+   "pianul",
+   [
+    "toba mare",
+    "trompeta",
+    "naiul"
+   ],
+   "Pianul îl însoțește.",
+   "🎹"
+  ],
+  [
+   "Pe ce instrumente se cântă adesea piesa populară „Ciocârlia”?",
+   "la nai sau la vioară",
+   [
+    "la tobă sau la triangul",
+    "la pian sau la orgă",
+    "la trompetă sau la tobă"
+   ],
+   "Solistul imită cântecul păsării.",
+   "🐦"
+  ],
+  [
+   "Ce imită solistul în „Ciocârlia”?",
+   "cântecul unei păsări",
+   [
+    "zgomotul unui tren",
+    "vuietul unei furtuni",
+    "pașii unui urs"
+   ],
+   "Ciocârlia e o pasăre.",
+   "🐦"
+  ],
+  [
+   "Cum ne ajută să recunoaștem un instrument?",
+   "ascultăm cum începe și cât ține sunetul",
+   [
+    "ne uităm la culoarea lui",
+    "ghicim după titlul piesei",
+    "numărăm câți oameni sunt în sală"
+   ],
+   "Fiecare instrument are glasul lui.",
+   "👂"
+  ],
+  [
+   "Furtuna se apropie, tot mai tare. Ce avem?",
+   "un crescendo",
+   [
+    "un decrescendo",
+    "un tempo lent",
+    "o pauză"
+   ],
+   "Tot mai tare = crescendo.",
+   "⛈️"
+  ],
+  [
+   "Furtuna pleacă, tot mai încet. Ce avem?",
+   "un decrescendo",
+   [
+    "un crescendo",
+    "un tempo rapid",
+    "un refren"
+   ],
+   "Tot mai încet = decrescendo.",
+   "🌤️"
+  ],
+  [
+   "Un tren pornește din gară și se grăbește tot mai mult. Muzica care îl imită…",
+   "accelerează",
+   [
+    "rărește",
+    "tace",
+    "rămâne la fel"
+   ],
+   "Se grăbește treptat.",
+   "🚂"
+  ],
+  [
+   "Un tren intră în gară și încetinește. Muzica care îl imită…",
+   "rărește",
+   [
+    "accelerează",
+    "crește",
+    "sare"
+   ],
+   "Încetinește treptat.",
+   "🚉"
+  ],
+  [
+   "Adevărat sau fals? Naiul și fluierul sunt instrumente de suflat.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "În ele suflăm aer.",
+   "🪈"
+  ],
+  [
+   "Ce scriem în fișă pentru „Zborul cărăbușului”, la tempo?",
+   "rapid",
+   [
+    "lent",
+    "moderat",
+    "rărește"
+   ],
+   "Insecta zboară grăbită.",
+   "🪲"
+  ],
+  [
+   "De ce piesa „Zborul cărăbușului” are un tempo rapid?",
+   "pentru că imită o insectă grăbită",
+   [
+    "pentru că e un cântec de leagăn",
+    "pentru că o cântă o lebădă",
+    "pentru că e o horă lentă"
+   ],
+   "Muzica imită zborul rapid.",
+   "🪲"
+  ],
+  [
+   "Cum este glasul violoncelului, față de al viorii?",
+   "mai jos și mai adânc",
+   [
+    "mai sus și mai subțire",
+    "la fel de sus",
+    "fără sunet"
+   ],
+   "Violoncelul e mare și cântă jos.",
+   "🎻"
+  ],
+  [
+   "Ce instrument popular are coarde lovite cu ciocănele?",
+   "țambalul",
+   [
+    "naiul",
+    "fluierul",
+    "cobza"
+   ],
+   "Țambalul: coarde + ciocănele.",
+   "🔨"
+  ],
+  [
+   "Ce fac coardele cobzei, ca să sune?",
+   "sunt ciupite",
+   [
+    "sunt lovite cu ciocane",
+    "sunt suflate",
+    "sunt apăsate ca o clapă"
+   ],
+   "Cobza are coarde ciupite.",
+   "🪕"
+  ],
+  [
+   "De câte ori ascultă un detectiv bun o piesă?",
+   "de mai multe ori",
+   [
+    "o singură dată, repede",
+    "niciodată până la capăt",
+    "doar începutul"
+   ],
+   "Prima dată toată, apoi câte un indiciu.",
+   "🔁"
+  ],
+  [
+   "Ce face detectivul muzicii la prima ascultare?",
+   "ascultă toată piesa",
+   [
+    "scrie numai titlul",
+    "se uită pe geam",
+    "ascultă doar finalul"
+   ],
+   "Apoi urmărește indiciile pe rând.",
+   "🎧"
+  ],
+  [
+   "Cobza este un instrument…",
+   "cu coarde",
+   [
+    "de suflat",
+    "de percuție",
+    "cu clape"
+   ],
+   "Cobza face parte din familia instrumentelor cu coarde.",
+   "🪕"
+  ],
+  [
+   "Țambalul este un instrument…",
+   "cu coarde",
+   [
+    "de suflat",
+    "de percuție",
+    "cu clape"
+   ],
+   "Țambalul face parte din familia instrumentelor cu coarde.",
+   "🎶"
+  ],
+  [
+   "Contrabasul este un instrument…",
+   "cu coarde",
+   [
+    "de suflat",
+    "de percuție",
+    "cu clape"
+   ],
+   "Contrabasul face parte din familia instrumentelor cu coarde.",
+   "🎻"
+  ],
+  [
+   "Fluierul este un instrument…",
+   "de suflat",
+   [
+    "cu coarde",
+    "de percuție",
+    "cu clape"
+   ],
+   "Fluierul face parte din familia instrumentelor de suflat.",
+   "🪈"
+  ],
+  [
+   "Clarinetul este un instrument…",
+   "de suflat",
+   [
+    "cu coarde",
+    "de percuție",
+    "cu clape"
+   ],
+   "Clarinetul face parte din familia instrumentelor de suflat.",
+   "🎷"
+  ],
+  [
+   "Tobița este un instrument…",
+   "de percuție",
+   [
+    "cu coarde",
+    "de suflat",
+    "cu clape"
+   ],
+   "Tobița face parte din familia instrumentelor de percuție.",
+   "🥁"
+  ],
+  [
+   "Orga este un instrument…",
+   "cu clape",
+   [
+    "cu coarde",
+    "de suflat",
+    "de percuție"
+   ],
+   "Orga face parte din familia instrumentelor cu clape.",
+   "🎹"
+  ],
+  [
+   "Care instrument este cu coarde?",
+   "chitara",
+   [
+    "flautul",
+    "pianul",
+    "xilofonul"
+   ],
+   "Chitara este cu coarde.",
+   "🎸"
+  ],
+  [
+   "Care instrument este cu coarde?",
+   "violoncelul",
+   [
+    "pianul",
+    "flautul",
+    "triangulul"
+   ],
+   "Violoncelul este cu coarde.",
+   "🎻"
+  ],
+  [
+   "Care instrument este de suflat?",
+   "trompeta",
+   [
+    "cobza",
+    "tobița",
+    "orga"
+   ],
+   "Trompeta este de suflat.",
+   "🎺"
+  ],
+  [
+   "Care instrument este de suflat?",
+   "naiul",
+   [
+    "vioara",
+    "toba",
+    "orga"
+   ],
+   "Naiul este de suflat.",
+   "🪈"
+  ],
+  [
+   "Care instrument este de percuție?",
+   "xilofonul",
+   [
+    "naiul",
+    "pianul",
+    "cobza"
+   ],
+   "Xilofonul este de percuție.",
+   "🎶"
+  ],
+  [
+   "Care instrument este de percuție?",
+   "triangulul",
+   [
+    "contrabasul",
+    "fluierul",
+    "orga"
+   ],
+   "Triangulul este de percuție.",
+   "🔺"
+  ],
+  [
+   "Care instrument este cu clape?",
+   "orga",
+   [
+    "xilofonul",
+    "fluierul",
+    "violoncelul"
+   ],
+   "Orga este cu clape.",
+   "🎹"
+  ],
+  [
+   "Care instrument este cu clape?",
+   "pianul",
+   [
+    "xilofonul",
+    "trompeta",
+    "violoncelul"
+   ],
+   "Pianul este cu clape.",
+   "🎹"
+  ],
+  [
+   "Ce nuanță se potrivește pentru o șoaptă?",
+   "piano",
+   [
+    "forte",
+    "decrescendo",
+    "mezzoforte"
+   ],
+   "Piano = încet.",
+   "🤫"
+  ],
+  [
+   "Ce nuanță se potrivește pentru un tunet puternic?",
+   "forte",
+   [
+    "mezzoforte",
+    "decrescendo",
+    "piano"
+   ],
+   "Forte = tare.",
+   "⛈️"
+  ],
+  [
+   "Ce nuanță se potrivește pentru o discuție obișnuită?",
+   "mezzoforte",
+   [
+    "forte",
+    "crescendo",
+    "piano"
+   ],
+   "Mezzoforte = potrivit de tare.",
+   "🗣️"
+  ],
+  [
+   "Ce nuanță se potrivește pentru un bebeluș care doarme?",
+   "piano",
+   [
+    "mezzoforte",
+    "decrescendo",
+    "forte"
+   ],
+   "Piano = încet.",
+   "😴"
+  ],
+  [
+   "Ce nuanță se potrivește pentru un stadion care strigă „gol!”?",
+   "forte",
+   [
+    "decrescendo",
+    "mezzoforte",
+    "piano"
+   ],
+   "Forte = tare.",
+   "🏟️"
+  ],
+  [
+   "Ce nuanță se potrivește pentru un cântec cântat cu voce normală, în clasă?",
+   "mezzoforte",
+   [
+    "crescendo",
+    "piano",
+    "forte"
+   ],
+   "Mezzoforte = potrivit de tare.",
+   "🏫"
+  ],
+  [
+   "Ce nuanță se potrivește pentru pașii unei pisici pe covor?",
+   "piano",
+   [
+    "forte",
+    "mezzoforte",
+    "decrescendo"
+   ],
+   "Piano = încet.",
+   "🐈"
+  ],
+  [
+   "Ce nuanță se potrivește pentru o fanfară la paradă?",
+   "forte",
+   [
+    "decrescendo",
+    "piano",
+    "mezzoforte"
+   ],
+   "Forte = tare.",
+   "🎺"
+  ],
+  [
+   "Ghicește instrumentul: instrument mare, cu clape albe și negre.",
+   "pianul",
+   [
+    "orga",
+    "toba",
+    "cobza"
+   ],
+   "Pianul este cu clape.",
+   "🎹"
+  ],
+  [
+   "Ghicește instrumentul: instrument cu coarde lovite cu două ciocănele.",
+   "țambalul",
+   [
+    "triangulul",
+    "toba",
+    "contrabasul"
+   ],
+   "Țambalul este cu coarde.",
+   "🎶"
+  ],
+  [
+   "Ghicește instrumentul: instrument cu plăci lovite cu bețe, care sună ca niște clopoței.",
+   "xilofonul",
+   [
+    "orga",
+    "pianul",
+    "triangulul"
+   ],
+   "Xilofonul este de percuție.",
+   "🎶"
+  ],
+  [
+   "Ghicește instrumentul: instrument mic, cu coarde, ținut sub bărbie și cântat cu arcușul.",
+   "vioara",
+   [
+    "fluierul",
+    "chitara",
+    "flautul"
+   ],
+   "Vioara este cu coarde.",
+   "🎻"
+  ],
+  [
+   "Ghicește instrumentul: instrument mare, cu coarde, ținut între genunchi și cântat cu arcușul.",
+   "violoncelul",
+   [
+    "țambalul",
+    "naiul",
+    "toba"
+   ],
+   "Violoncelul este cu coarde.",
+   "🎻"
+  ]
+ ],
+ "greu": [
+  [
+   "Muzica e foarte rapidă, dar se aude încet. Ce trecem în fișă?",
+   "tempo rapid, nuanță piano",
+   [
+    "tempo lent, nuanță piano",
+    "tempo rapid, nuanță forte",
+    "tempo lent, nuanță forte"
+   ],
+   "Rapid nu înseamnă tare: sunt două indicii separate.",
+   "🕵️"
+  ],
+  [
+   "Muzica e lentă, dar foarte tare. Ce trecem în fișă?",
+   "tempo lent, nuanță forte",
+   [
+    "tempo rapid, nuanță forte",
+    "tempo lent, nuanță piano",
+    "tempo rapid, nuanță piano"
+   ],
+   "Tempoul și nuanța se notează separat.",
+   "🕵️"
+  ],
+  [
+   "În fișă, la rândul „Nuanța”, cineva a scris „rapid”. Ce a greșit?",
+   "rapid ține de tempo",
+   [
+    "rapid este un instrument",
+    "rapid înseamnă încet",
+    "nimic, e corect"
+   ],
+   "Nuanța e piano, mezzoforte sau forte.",
+   "🔍"
+  ],
+  [
+   "În fișă, la rândul „Tempo”, cineva a scris „forte”. Ce a greșit?",
+   "forte ține de nuanță",
+   [
+    "forte este un tempo lent",
+    "forte este un instrument",
+    "nimic, e corect"
+   ],
+   "Tempoul e lent, moderat sau rapid.",
+   "🔍"
+  ],
+  [
+   "Cuvântul „piano” are două înțelesuri. Care sunt?",
+   "un instrument și nuanța „încet”",
+   [
+    "un tempo și un instrument",
+    "o notă și un dans",
+    "un refren și o strofă"
+   ],
+   "Pianul e instrument; piano, ca nuanță, înseamnă încet.",
+   "🎹"
+  ],
+  [
+   "Crescendo și accelerează înseamnă același lucru?",
+   "nu: unul e tăria, celălalt viteza",
+   [
+    "da, amândouă înseamnă mai tare",
+    "da, amândouă înseamnă mai repede",
+    "nu: ambele țin de instrument"
+   ],
+   "Crescendo = tărie; accelerează = viteză.",
+   "🤔"
+  ],
+  [
+   "Vioara și violoncelul au coarde și arcuș. Cum le deosebim?",
+   "vioara e mică și cântă sus, violoncelul e mare și cântă jos",
+   [
+    "vioara are clape, violoncelul nu",
+    "violoncelul se suflă",
+    "vioara se lovește cu bețe"
+   ],
+   "Vioara sub bărbie, violoncelul între genunchi.",
+   "🎻"
+  ],
+  [
+   "Fișa pentru o piesă: lent, piano, violoncel și pian. Ce piesă poate fi?",
+   "Lebăda",
+   [
+    "Zborul cărăbușului",
+    "În grota regelui munților",
+    "un marș"
+   ],
+   "Lebăda plutește liniștit, la violoncel.",
+   "🦢"
+  ],
+  [
+   "Fișa: începe rar și încet, se termină repede și tare. Ce piesă poate fi?",
+   "În grota regelui munților",
+   [
+    "Lebăda",
+    "un cântec de leagăn",
+    "Zborul cărăbușului"
+   ],
+   "Grieg: crescendo și accelerează.",
+   "⛰️"
+  ],
+  [
+   "Fișa: foarte rapid, sunete care zboară unul după altul. Ce piesă poate fi?",
+   "Zborul cărăbușului",
+   [
+    "Lebăda",
+    "un cântec de leagăn",
+    "o horă lentă"
+   ],
+   "Imită o insectă grăbită.",
+   "🪲"
+  ],
+  [
+   "Ce indiciu ne arată că solistul imită o pasăre în „Ciocârlia”?",
+   "sunetele înalte și iuți",
+   [
+    "sunetele joase și lungi",
+    "tobele puternice",
+    "tăcerea lungă"
+   ],
+   "Păsările cântă sus și repede.",
+   "🐦"
+  ],
+  [
+   "Lebăda „plutește” liniștit tot timpul. Ce scriem la „ce se schimbă”?",
+   "aproape nimic",
+   [
+    "accelerează mult",
+    "crescendo puternic",
+    "se oprește de mai multe ori"
+   ],
+   "Unele piese își păstrează caracterul.",
+   "🦢"
+  ],
+  [
+   "O piesă începe forte și se termină piano. Ce s-a întâmplat?",
+   "un decrescendo",
+   [
+    "un crescendo",
+    "o accelerare",
+    "nimic"
+   ],
+   "De la tare la încet: decrescendo.",
+   "📉"
+  ],
+  [
+   "O piesă începe moderat și se termină foarte rar. Ce s-a întâmplat?",
+   "a rărit",
+   [
+    "a accelerat",
+    "a crescut",
+    "nimic"
+   ],
+   "Încetinire treptată = rărește.",
+   "🐢"
+  ],
+  [
+   "Ordonează nuanțele de la cea mai încetă la cea mai tare.",
+   "piano, mezzoforte, forte",
+   [
+    "forte, mezzoforte, piano",
+    "mezzoforte, piano, forte",
+    "piano, forte, mezzoforte"
+   ],
+   "Mezzoforte e la mijloc.",
+   "📶"
+  ],
+  [
+   "Ordonează tempourile de la cel mai lent la cel mai rapid.",
+   "lent, moderat, rapid",
+   [
+    "rapid, moderat, lent",
+    "moderat, lent, rapid",
+    "lent, rapid, moderat"
+   ],
+   "Moderat e la mijloc.",
+   "📶"
+  ],
+  [
+   "Ce familie de instrumente lipsește din lista: vioara, flautul, toba?",
+   "cu clape",
+   [
+    "cu coarde",
+    "de suflat",
+    "de percuție"
+   ],
+   "Vioara (coarde), flautul (suflat), toba (percuție).",
+   "🔍"
+  ],
+  [
+   "Ce familie lipsește din lista: pianul, trompeta, chitara?",
+   "de percuție",
+   [
+    "cu clape",
+    "de suflat",
+    "cu coarde"
+   ],
+   "Pian (clape), trompetă (suflat), chitară (coarde).",
+   "🔍"
+  ],
+  [
+   "Țambalul are coarde, dar e lovit cu ciocănele. În ce familie l-am pus în lecție?",
+   "cu coarde",
+   [
+    "de suflat",
+    "cu clape",
+    "în nicio familie"
+   ],
+   "Țambalul are coarde.",
+   "🔨"
+  ],
+  [
+   "Ce indicii notăm în fișa pentru o piesă cu tobe tari, rapide, la paradă?",
+   "rapid, forte, toba",
+   [
+    "lent, piano, toba",
+    "rapid, piano, vioara",
+    "lent, forte, naiul"
+   ],
+   "Tempo rapid, nuanță forte, instrument: toba.",
+   "🥁"
+  ],
+  [
+   "Ce indicii notăm pentru un cântec de leagăn cântat încet la vioară?",
+   "lent, piano, vioara",
+   [
+    "rapid, forte, vioara",
+    "lent, forte, toba",
+    "rapid, piano, trompeta"
+   ],
+   "Leagănul e lent și încet.",
+   "👶"
+  ],
+  [
+   "O piesă e cântată de un solist la nai, însoțit de un taraf. Cine cântă melodia?",
+   "solistul, la nai",
+   [
+    "taraful, fără nai",
+    "toba mare",
+    "publicul"
+   ],
+   "Solistul cântă melodia, taraful însoțește.",
+   "🪈"
+  ],
+  [
+   "Ana scrie: „Lebăda – rapid, forte, trompetă”. Câte greșeli are?",
+   "trei",
+   [
+    "una",
+    "două",
+    "niciuna"
+   ],
+   "Corect: lent, piano, violoncel.",
+   "🔍"
+  ],
+  [
+   "Radu scrie: „Zborul cărăbușului – rapid”. Ce indiciu a notat corect?",
+   "tempoul",
+   [
+    "nuanța",
+    "instrumentul",
+    "nimic"
+   ],
+   "Tempoul e rapid.",
+   "✅"
+  ],
+  [
+   "Vioara și violoncelul fac parte din aceeași familie. De ce?",
+   "amândouă au coarde",
+   [
+    "amândouă se suflă",
+    "amândouă se lovesc",
+    "amândouă au clape"
+   ],
+   "Familia instrumentelor cu coarde.",
+   "🎻"
+  ],
+  [
+   "Naiul și trompeta sunt diferite, dar sunt în aceeași familie. Care?",
+   "de suflat",
+   [
+    "cu coarde",
+    "de percuție",
+    "cu clape"
+   ],
+   "În amândouă sufli aer.",
+   "🌬️"
+  ],
+  [
+   "Ce piesă are, în același timp, crescendo și accelerează?",
+   "În grota regelui munților",
+   [
+    "Lebăda",
+    "un cântec de leagăn",
+    "Ciocârlia cântată lent"
+   ],
+   "Pornește încet și rar, se termină tare și repede.",
+   "⛰️"
+  ],
+  [
+   "Adevărat sau fals? O piesă poate crește în tărie fără să se grăbească.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Crescendo și accelerează sunt indicii separate.",
+   "🤔"
+  ],
+  [
+   "O piesă începe la flaut, apoi intră toată orchestra și muzica crește până la forte. Ce notăm la nuanță?",
+   "crescendo, până la forte",
+   [
+    "decrescendo, până la piano",
+    "doar piano, tot timpul",
+    "rapid, tot mai rapid"
+   ],
+   "Tăria crește treptat.",
+   "📈"
+  ],
+  [
+   "Muzica se aude tot mai încet, ca un vânt care se depărtează. Ce indiciu s-a schimbat?",
+   "nuanța",
+   [
+    "tempoul",
+    "instrumentul",
+    "titlul"
+   ],
+   "Tăria scade: decrescendo.",
+   "🌬️"
+  ],
+  [
+   "Muzica devine treptat tot mai rapidă. Ce indiciu s-a schimbat?",
+   "tempoul",
+   [
+    "nuanța",
+    "instrumentul",
+    "nimic"
+   ],
+   "Viteza crește: accelerează.",
+   "🚀"
+  ],
+  [
+   "O piesă e cântată de vioară, apoi melodia trece la flaut. Ce indiciu s-a schimbat?",
+   "instrumentul",
+   [
+    "tempoul",
+    "nuanța",
+    "nimic"
+   ],
+   "Glasul s-a schimbat: alt instrument.",
+   "🔄"
+  ],
+  [
+   "Muzica rămâne la fel de tare, dar trece de la lent la rapid. Ce scriem?",
+   "accelerează",
+   [
+    "crescendo",
+    "decrescendo",
+    "rărește"
+   ],
+   "Doar viteza s-a schimbat.",
+   "⏩"
+  ],
+  [
+   "Care instrument nu face parte din aceeași familie cu celelalte: contrabasul, flautul, vioara, țambalul?",
+   "flautul",
+   [
+    "țambalul",
+    "vioara",
+    "contrabasul"
+   ],
+   "Flautul este de suflat; celelalte sunt cu coarde.",
+   "🔍"
+  ],
+  [
+   "Care instrument nu face parte din aceeași familie cu celelalte: chitara, țambalul, violoncelul, orga?",
+   "orga",
+   [
+    "țambalul",
+    "violoncelul",
+    "chitara"
+   ],
+   "Orga este cu clape; celelalte sunt cu coarde.",
+   "🔍"
+  ],
+  [
+   "Care instrument nu face parte din aceeași familie cu celelalte: violoncelul, chitara, țambalul, clarinetul?",
+   "clarinetul",
+   [
+    "violoncelul",
+    "chitara",
+    "țambalul"
+   ],
+   "Clarinetul este de suflat; celelalte sunt cu coarde.",
+   "🔍"
+  ],
+  [
+   "Care instrument nu face parte din aceeași familie cu celelalte: flautul, țambalul, naiul, trompeta?",
+   "țambalul",
+   [
+    "flautul",
+    "naiul",
+    "trompeta"
+   ],
+   "Țambalul este cu coarde; celelalte sunt de suflat.",
+   "🔍"
+  ],
+  [
+   "Care instrument nu face parte din aceeași familie cu celelalte: flautul, clarinetul, fluierul, orga?",
+   "orga",
+   [
+    "fluierul",
+    "flautul",
+    "clarinetul"
+   ],
+   "Orga este cu clape; celelalte sunt de suflat.",
+   "🔍"
+  ],
+  [
+   "Care instrument nu face parte din aceeași familie cu celelalte: xilofonul, fluierul, naiul, clarinetul?",
+   "xilofonul",
+   [
+    "naiul",
+    "clarinetul",
+    "fluierul"
+   ],
+   "Xilofonul este de percuție; celelalte sunt de suflat.",
+   "🔍"
+  ],
+  [
+   "Care instrument nu face parte din aceeași familie cu celelalte: xilofonul, toba, triangulul, orga?",
+   "orga",
+   [
+    "triangulul",
+    "toba",
+    "xilofonul"
+   ],
+   "Orga este cu clape; celelalte sunt de percuție.",
+   "🔍"
+  ],
+  [
+   "Care instrument nu face parte din aceeași familie cu celelalte: tobița, triangulul, chitara, xilofonul?",
+   "chitara",
+   [
+    "tobița",
+    "xilofonul",
+    "triangulul"
+   ],
+   "Chitara este cu coarde; celelalte sunt de percuție.",
+   "🔍"
+  ],
+  [
+   "Care instrument nu face parte din aceeași familie cu celelalte: tobița, toba, xilofonul, flautul?",
+   "flautul",
+   [
+    "toba",
+    "xilofonul",
+    "tobița"
+   ],
+   "Flautul este de suflat; celelalte sunt de percuție.",
+   "🔍"
+  ],
+  [
+   "Muzica se grăbește treptat și devine tot mai tare. Ce scriem în fișă?",
+   "accelerează și crescendo",
+   [
+    "accelerează și decrescendo",
+    "rărește și crescendo",
+    "rărește și decrescendo"
+   ],
+   "Viteza: accelerează sau rărește; tăria: crescendo sau decrescendo.",
+   "📝"
+  ],
+  [
+   "Muzica se grăbește treptat și devine tot mai încetă. Ce scriem în fișă?",
+   "accelerează și decrescendo",
+   [
+    "accelerează și crescendo",
+    "rărește și crescendo",
+    "rărește și decrescendo"
+   ],
+   "Viteza: accelerează sau rărește; tăria: crescendo sau decrescendo.",
+   "📝"
+  ],
+  [
+   "Muzica încetinește treptat și devine tot mai tare. Ce scriem în fișă?",
+   "rărește și crescendo",
+   [
+    "accelerează și crescendo",
+    "accelerează și decrescendo",
+    "rărește și decrescendo"
+   ],
+   "Viteza: accelerează sau rărește; tăria: crescendo sau decrescendo.",
+   "📝"
+  ],
+  [
+   "Muzica încetinește treptat și devine tot mai încetă. Ce scriem în fișă?",
+   "rărește și decrescendo",
+   [
+    "accelerează și crescendo",
+    "accelerează și decrescendo",
+    "rărește și crescendo"
+   ],
+   "Viteza: accelerează sau rărește; tăria: crescendo sau decrescendo.",
+   "📝"
+  ],
+  [
+   "Muzica devine tot mai tare, dar viteza rămâne la fel. Ce s-a schimbat?",
+   "doar crescendo",
+   [
+    "doar rărește",
+    "accelerează și crescendo",
+    "doar accelerează"
+   ],
+   "Un singur indiciu s-a schimbat.",
+   "📝"
+  ],
+  [
+   "Muzica se grăbește, dar tăria rămâne la fel. Ce s-a schimbat?",
+   "doar accelerează",
+   [
+    "doar decrescendo",
+    "accelerează și crescendo",
+    "doar crescendo"
+   ],
+   "Un singur indiciu s-a schimbat.",
+   "📝"
+  ],
+  [
+   "Muzica devine tot mai încetă, dar viteza rămâne la fel. Ce s-a schimbat?",
+   "doar decrescendo",
+   [
+    "accelerează și crescendo",
+    "doar accelerează",
+    "doar rărește"
+   ],
+   "Un singur indiciu s-a schimbat.",
+   "📝"
+  ],
+  [
+   "Muzica încetinește, dar tăria rămâne la fel. Ce s-a schimbat?",
+   "doar rărește",
+   [
+    "accelerează și crescendo",
+    "doar decrescendo",
+    "doar accelerează"
+   ],
+   "Un singur indiciu s-a schimbat.",
+   "📝"
+  ],
+  [
+   "Ghicește instrumentul: instrument popular, din mai multe tuburi lipite, în care sufli.",
+   "naiul",
+   [
+    "țambalul",
+    "contrabasul",
+    "fluierul"
+   ],
+   "Naiul este de suflat.",
+   "🪈"
+  ],
+  [
+   "Ghicește instrumentul: instrument de metal, în formă de triunghi, lovit cu un bețișor.",
+   "triangulul",
+   [
+    "vioara",
+    "toba",
+    "violoncelul"
+   ],
+   "Triangulul este de percuție.",
+   "🔺"
+  ],
+  [
+   "Ghicește instrumentul: instrument de suflat, strălucitor, cu sunet puternic, la fanfară.",
+   "trompeta",
+   [
+    "naiul",
+    "violoncelul",
+    "pianul"
+   ],
+   "Trompeta este de suflat.",
+   "🎺"
+  ],
+  [
+   "Ghicește instrumentul: instrument cu coarde ciupite cu degetele, cu o gaură rotundă în mijloc.",
+   "chitara",
+   [
+    "violoncelul",
+    "clarinetul",
+    "naiul"
+   ],
+   "Chitara este cu coarde.",
+   "🎸"
+  ],
+  [
+   "Ghicește instrumentul: instrument popular, lung, de suflat, cântat de ciobani.",
+   "fluierul",
+   [
+    "pianul",
+    "naiul",
+    "toba"
+   ],
+   "Fluierul este de suflat.",
+   "🪈"
+  ]
+ ]
+}

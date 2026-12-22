@@ -1,0 +1,1492 @@
+{
+ "id": "0-educatie-fizica-protejam-colegii",
+ "titlu": "Ne protejăm pe noi și pe colegi",
+ "clasa": 0,
+ "materie": "educatie-fizica",
+ "usor": [
+  [
+   "Sportul e frumos dacă e și...",
+   "sigur",
+   [
+    "periculos",
+    "trist"
+   ],
+   "Siguranța vine întâi."
+  ],
+  [
+   "Avem voie să împingem colegii?",
+   "nu",
+   [
+    "da"
+   ],
+   "Nu împingem niciodată."
+  ],
+  [
+   "Avem voie să punem piedică?",
+   "nu",
+   [
+    "da"
+   ],
+   "Piedica e periculoasă."
+  ],
+  [
+   "Când alergăm, păstrăm față de colegi...",
+   "distanța",
+   [
+    "mingea",
+    "pantofii"
+   ],
+   "Distanța ne ferește de ciocniri."
+  ],
+  [
+   "Aparatele de sport le folosim...",
+   "cum arată profesorul",
+   [
+    "cum vrem",
+    "pe întuneric"
+   ],
+   "Profesorul ne arată cum."
+  ],
+  [
+   "Mingile de pe jos le...",
+   "strângem",
+   [
+    "călcăm",
+    "aruncăm în colegi"
+   ],
+   "Strângem mingile ca să nu cadă nimeni.",
+   "⚽"
+  ],
+  [
+   "Dacă un coleg s-a lovit, noi...",
+   "anunțăm profesorul",
+   [
+    "îl ridicăm singuri",
+    "plecăm"
+   ],
+   "Anunțăm imediat profesorul."
+  ],
+  [
+   "Dacă mă doare ceva la sport, eu...",
+   "spun imediat",
+   [
+    "ascund",
+    "alerg mai tare"
+   ],
+   "Spunem imediat unui adult."
+  ],
+  [
+   "Un coleg a căzut și plânge. Ce faci?",
+   "anunț profesorul",
+   [
+    "continui jocul repede",
+    "râd de el"
+   ],
+   "Profesorul știe cum să ajute."
+  ],
+  [
+   "Pot să stau lângă colegul lovit?",
+   "da",
+   [
+    "nu"
+   ],
+   "Îi spun că vine ajutorul."
+  ],
+  [
+   "Ce facem cu jocul când cineva se lovește?",
+   "ne oprim",
+   [
+    "continuăm",
+    "strigăm"
+   ],
+   "Ne oprim din joc."
+  ],
+  [
+   "Unde ne cățărăm?",
+   "unde arată profesorul",
+   [
+    "pe porți",
+    "pe dulapuri"
+   ],
+   "Ne cățărăm doar unde ne arată profesorul."
+  ],
+  [
+   "Cine ne ajută când ne lovim?",
+   "profesorul",
+   [
+    "mingea",
+    "nimeni"
+   ],
+   "Profesorul ne ajută."
+  ],
+  [
+   "Ce e periculos în sală?",
+   "o minge pe jos",
+   [
+    "o sală curată",
+    "un coleg atent"
+   ],
+   "Pe minge putem călca și cădea."
+  ],
+  [
+   "Ce înseamnă să fim atenți?",
+   "să privim în jur",
+   [
+    "să închidem ochii",
+    "să alergăm orbește"
+   ],
+   "Atenția ne ferește de accidente."
+  ],
+  [
+   "Ce facem când alergăm?",
+   "suntem atenți",
+   [
+    "ne împingem",
+    "închidem ochii"
+   ],
+   "Atenția ne ferește."
+  ],
+  [
+   "Unde lăsăm ghiozdanele în sală?",
+   "deoparte",
+   [
+    "pe teren",
+    "pe saltele"
+   ],
+   "Lucrurile stau deoparte, să nu ne împiedicăm."
+  ],
+  [
+   "Ce e salteaua?",
+   "loc moale de căzut",
+   [
+    "o masă de mâncat",
+    "un perete de cărămidă"
+   ],
+   "Salteaua ne apără.",
+   "🟦"
+  ],
+  [
+   "Ce facem pe saltea?",
+   "exerciții",
+   [
+    "mâncăm",
+    "dormim"
+   ],
+   "Pe saltea facem exerciții sigure."
+  ],
+  [
+   "Avem voie să alergăm pe scări?",
+   "nu",
+   [
+    "da"
+   ],
+   "Pe scări mergem încet."
+  ],
+  [
+   "Ce ne protejează piciorul?",
+   "adidașii buni",
+   [
+    "papucii",
+    "picioarele goale"
+   ],
+   "Adidașii ne țin piciorul."
+  ],
+  [
+   "Șiretul dezlegat e...",
+   "periculos",
+   [
+    "frumos",
+    "bun"
+   ],
+   "Ne putem împiedica."
+  ],
+  [
+   "Ce facem cu șiretul dezlegat?",
+   "îl legăm",
+   [
+    "îl lăsăm",
+    "îl călcăm"
+   ],
+   "Legăm șiretul imediat.",
+   "👟"
+  ],
+  [
+   "Ce semn înseamnă „nu”? 🚫",
+   "interzis",
+   [
+    "permis",
+    "grăbește-te"
+   ],
+   "Semnul 🚫 arată că nu avem voie."
+  ],
+  [
+   "Ce facem când profesorul fluieră?",
+   "ne oprim",
+   [
+    "alergăm mai tare",
+    "strigăm"
+   ],
+   "Fluierul înseamnă oprire."
+  ],
+  [
+   "Ascultăm de profesor la sport?",
+   "da",
+   [
+    "nu"
+   ],
+   "Profesorul ne ține în siguranță."
+  ],
+  [
+   "Ne jucăm cu grijă?",
+   "da",
+   [
+    "nu"
+   ],
+   "Grija ne ferește de lovituri."
+  ],
+  [
+   "Piedica îl face pe coleg să...",
+   "cadă",
+   [
+    "zboare",
+    "cânte"
+   ],
+   "Piedica face pe cineva să cadă."
+  ],
+  [
+   "De ce nu tragem colegii de haine?",
+   "pot cădea",
+   [
+    "e frumos",
+    "e voie"
+   ],
+   "Putem cădea amândoi."
+  ],
+  [
+   "Cine e un coleg bun?",
+   "cel care are grijă",
+   [
+    "cel care împinge",
+    "cel care râde de alții"
+   ],
+   "Un coleg bun are grijă."
+  ],
+  [
+   "Ce spunem dacă am lovit pe cineva?",
+   "„Scuze!”",
+   [
+    "nimic",
+    "„Bine îți face!”"
+   ],
+   "Ne cerem scuze."
+  ],
+  [
+   "Ce facem dacă vedem un pericol?",
+   "spunem profesorului",
+   [
+    "nimic, nu ne pasă",
+    "fugim și ne ascundem repede"
+   ],
+   "Anunțăm imediat."
+  ],
+  [
+   "Ce e un pericol la sport?",
+   "apa vărsată pe jos",
+   [
+    "sala curată",
+    "un coleg atent"
+   ],
+   "Pe apă alunecăm.",
+   "💧"
+  ],
+  [
+   "Purtăm ceas sau brățări la sport?",
+   "nu",
+   [
+    "da"
+   ],
+   "Le scoatem, ca să nu ne lovim."
+  ],
+  [
+   "Mestecăm gumă la sport?",
+   "nu",
+   [
+    "da"
+   ],
+   "Guma se poate înghiți."
+  ],
+  [
+   "Ce nu facem când alergăm?",
+   "mâncăm bomboane",
+   [
+    "respirăm",
+    "privim înainte"
+   ],
+   "Ne putem îneca."
+  ],
+  [
+   "Ce scoatem înainte de sport?",
+   "brățările",
+   [
+    "adidașii",
+    "tricoul"
+   ],
+   "Bijuteriile pot răni."
+  ],
+  [
+   "Copilul lovit trebuie ridicat de noi?",
+   "nu",
+   [
+    "da"
+   ],
+   "Doar adultul știe cum să-l ridice."
+  ],
+  [
+   "Ce strigăm ca să chemăm ajutor?",
+   "„Domnule profesor!”",
+   [
+    "„Fugiți!”",
+    "nimic"
+   ],
+   "Chemăm profesorul."
+  ],
+  [
+   "Ce facem dacă ne e rău?",
+   "spunem",
+   [
+    "ascundem",
+    "alergăm"
+   ],
+   "Spunem imediat."
+  ],
+  [
+   "Ce facem când trecem pe lângă cineva care sare?",
+   "ne ferim",
+   [
+    "îl împingem",
+    "trecem pe sub el"
+   ],
+   "Ne ferim din calea lui."
+  ],
+  [
+   "Jocul e mai frumos când...",
+   "nimeni nu se lovește",
+   [
+    "cineva plânge tare",
+    "ne certăm și ne împingem"
+   ],
+   "Jocul sigur e frumos."
+  ],
+  [
+   "Ce facem la sport?",
+   "ne protejăm",
+   [
+    "ne împingem",
+    "ne certăm"
+   ],
+   "Ne protejăm pe noi și pe colegi."
+  ],
+  [
+   "Ce nu facem în joacă?",
+   "ne aruncăm pe colegi",
+   [
+    "ne ferim",
+    "ne încurajăm"
+   ],
+   "Ne putem lovi rău."
+  ],
+  [
+   "Pe ce nu ne cățărăm niciodată?",
+   "pe poarta de fotbal",
+   [
+    "pe banca joasă, cu voie",
+    "pe saltea"
+   ],
+   "Pe porți nu avem voie."
+  ],
+  [
+   "Ce avem pe noi la sport?",
+   "echipament",
+   [
+    "haine de petrecere",
+    "pijama"
+   ],
+   "Echipamentul e comod și sigur."
+  ],
+  [
+   "Ce cuvânt e despre grijă?",
+   "protejăm",
+   [
+    "împingem",
+    "trântim"
+   ],
+   "A proteja înseamnă a avea grijă."
+  ],
+  [
+   "Ce simte colegul lovit?",
+   "durere",
+   [
+    "bucurie",
+    "foame"
+   ],
+   "Îl ajutăm repede."
+  ],
+  [
+   "Ce îi spunem colegului lovit?",
+   "„Vine ajutorul!”",
+   [
+    "„Ridică-te singur!”",
+    "„Nu-i nimic, joacă!”"
+   ],
+   "Îl liniștim."
+  ],
+  [
+   "Ce facem dacă podeaua e udă?",
+   "spunem profesorului",
+   [
+    "alergăm",
+    "alunecăm"
+   ],
+   "Profesorul o șterge."
+  ],
+  [
+   "Ce face profesorul când ne lovim?",
+   "ne ajută",
+   [
+    "se supără",
+    "pleacă"
+   ],
+   "Profesorul ne ajută."
+  ],
+  [
+   "Unde ne uităm când alergăm?",
+   "înainte",
+   [
+    "în spate",
+    "în tavan"
+   ],
+   "Privim înainte."
+  ],
+  [
+   "Când alergăm în echipă, ne ținem...",
+   "la distanță",
+   [
+    "de mână strâns",
+    "de haine"
+   ],
+   "Distanța ne ferește."
+  ],
+  [
+   "Ce facem când cineva e pe aparat?",
+   "așteptăm",
+   [
+    "urcăm și noi",
+    "îl tragem"
+   ],
+   "Așteptăm rândul."
+  ],
+  [
+   "Cine are grijă de noi la sport?",
+   "profesorul",
+   [
+    "mingea",
+    "jaloanele"
+   ],
+   "Profesorul ne supraveghează."
+  ],
+  [
+   "Ce fel de joc vrem?",
+   "sigur",
+   [
+    "periculos",
+    "brutal"
+   ],
+   "Jocul sigur e cel mai frumos."
+  ],
+  [
+   "Ce facem când cineva cade lângă noi?",
+   "ne oprim",
+   [
+    "sărim peste el",
+    "râdem"
+   ],
+   "Ne oprim imediat."
+  ]
+ ],
+ "normal": [
+  [
+   "De ce strângem mingile de pe jos?",
+   "ca să nu calce cineva",
+   [
+    "ca să le ascundem bine",
+    "ca să nu ne jucăm"
+   ],
+   "O minge pe jos poate face pe cineva să cadă."
+  ],
+  [
+   "Ce nu facem niciodată în joacă?",
+   "nu punem piedică",
+   [
+    "nu ne încurajăm",
+    "nu ascultăm profesorul"
+   ],
+   "Piedica e periculoasă."
+  ],
+  [
+   "De ce nu-l ridicăm singuri pe colegul lovit?",
+   "îi putem face rău",
+   [
+    "e prea greu pentru noi",
+    "nu ne place"
+   ],
+   "Doar adultul știe cum."
+  ],
+  [
+   "De ce spunem imediat când ne doare?",
+   "să fim ajutați",
+   [
+    "să lipsim de la oră",
+    "să ne plângem"
+   ],
+   "Adultul ne poate ajuta repede."
+  ],
+  [
+   "Ce faci dacă te-ai lovit ușor?",
+   "spun profesorului",
+   [
+    "ascund ce s-a întâmplat",
+    "joc mai tare"
+   ],
+   "Spunem orice lovitură."
+  ],
+  [
+   "Ce greșește Mihai? Aleargă privind în spate.",
+   "nu privește înainte",
+   [
+    "aleargă prea încet",
+    "e foarte atent la joc"
+   ],
+   "Privim înainte."
+  ],
+  [
+   "Ce greșește Ana? Lasă mingea pe jos.",
+   "cineva poate cădea",
+   [
+    "nu greșește nimic",
+    "e ordonată și atentă"
+   ],
+   "Strângem mingea."
+  ],
+  [
+   "Ce greșește Dan? Se urcă pe poarta de fotbal.",
+   "e periculos",
+   [
+    "se joacă frumos",
+    "nu greșește nimic"
+   ],
+   "Nu ne cățărăm pe porți."
+  ],
+  [
+   "Ce greșește Ioana? Aleargă cu șiretul dezlegat.",
+   "se poate împiedica",
+   [
+    "aleargă foarte frumos",
+    "nu greșește nimic"
+   ],
+   "Legăm șiretul."
+  ],
+  [
+   "Ce greșește Radu? Îl trage pe coleg de tricou.",
+   "îl poate trânti",
+   [
+    "îl ajută să alerge",
+    "nu greșește nimic"
+   ],
+   "Nu tragem de haine."
+  ],
+  [
+   "Ordinea: colegul se lovește, ne oprim, ...",
+   "anunțăm profesorul",
+   [
+    "continuăm jocul repede",
+    "plecăm acasă"
+   ],
+   "Anunțăm imediat."
+  ],
+  [
+   "Ce faci după ce ai anunțat profesorul?",
+   "stau lângă coleg",
+   [
+    "mă joc mai departe",
+    "plec acasă"
+   ],
+   "Îl liniștim până vine ajutorul."
+  ],
+  [
+   "Ce faci înainte să sari pe saltea?",
+   "verific că e liber",
+   [
+    "împing colegul deoparte",
+    "închid ochii"
+   ],
+   "Ne uităm că nu e nimeni."
+  ],
+  [
+   "Ce înseamnă să păstrăm distanța?",
+   "să nu fim prea aproape",
+   [
+    "să ne ținem de mână",
+    "să ne îmbrățișăm"
+   ],
+   "Avem loc să ne mișcăm."
+  ],
+  [
+   "De ce păstrăm distanța când alergăm?",
+   "să nu ne ciocnim",
+   [
+    "ca să pierdem jocul",
+    "nu contează"
+   ],
+   "Ciocnirile doare."
+  ],
+  [
+   "Ce ne arată profesorul la aparate?",
+   "cum le folosim",
+   [
+    "cum le stricăm",
+    "nimic"
+   ],
+   "Folosim aparatele corect."
+  ],
+  [
+   "Ce faci dacă nu știi cum se folosește un aparat?",
+   "întreb profesorul",
+   [
+    "încerc singur, repede",
+    "sar de pe el"
+   ],
+   "Întrebăm întâi."
+  ],
+  [
+   "Ce e un aparat de sport?",
+   "scara de gimnastică",
+   [
+    "patul din camera mea",
+    "dulapul"
+   ],
+   "Scara, banca, saltelele sunt aparate."
+  ],
+  [
+   "Ce faci pe scara de gimnastică?",
+   "urc doar cu voie",
+   [
+    "urc în fugă, repede",
+    "sar de sus"
+   ],
+   "Doar cu profesorul."
+  ],
+  [
+   "Ce poți face ca să fii în siguranță?",
+   "să ascult regulile",
+   [
+    "să alerg orbește",
+    "să împing colegii tare"
+   ],
+   "Regulile ne țin în siguranță."
+  ],
+  [
+   "Câte mingi sunt pe jos? ⚽⚽⚽",
+   "3",
+   [
+    "2",
+    "4"
+   ],
+   "Sunt 3 mingi de strâns."
+  ],
+  [
+   "Am strâns 2 mingi din 5. Câte mai sunt pe jos?",
+   "3",
+   [
+    "2",
+    "4"
+   ],
+   "5 fără 2 fac 3."
+  ],
+  [
+   "Sunt 4 mingi pe jos. Ana strânge 2, Dan 2. Câte rămân?",
+   "0",
+   [
+    "1",
+    "2"
+   ],
+   "Le-au strâns pe toate."
+  ],
+  [
+   "Ai 3 brățări. Le scoți la sport. Câte porți?",
+   "0",
+   [
+    "3",
+    "1"
+   ],
+   "Le-ai scos pe toate."
+  ],
+  [
+   "Sunt 6 copii. 2 s-au oprit. Câți mai aleargă?",
+   "4",
+   [
+    "3",
+    "5"
+   ],
+   "6 fără 2 fac 4."
+  ],
+  [
+   "Ce faci când te simți foarte obosit?",
+   "mă opresc și spun",
+   [
+    "alerg și mai tare",
+    "ascund oboseala"
+   ],
+   "Spunem dacă nu mai putem."
+  ],
+  [
+   "Ce faci dacă îți curge sânge din nas?",
+   "spun profesorului",
+   [
+    "continui să alerg",
+    "ascund nasul"
+   ],
+   "Spunem imediat."
+  ],
+  [
+   "Ce faci dacă te doare glezna?",
+   "mă opresc și spun",
+   [
+    "alerg mai departe",
+    "sar pe ea"
+   ],
+   "Nu continuăm cu durere."
+  ],
+  [
+   "Ce faci dacă vezi un coleg pe un loc periculos?",
+   "spun profesorului",
+   [
+    "îl împing jos de acolo",
+    "râd de el"
+   ],
+   "Anunțăm adultul."
+  ],
+  [
+   "Ce faci dacă ai o bomboană în gură la sport?",
+   "o arunc la coș",
+   [
+    "o țin",
+    "o înghit repede"
+   ],
+   "Nu mâncăm când alergăm."
+  ],
+  [
+   "Ce faci cu ochelarii la sport?",
+   "întreb profesorul",
+   [
+    "îi arunc pe jos",
+    "îi dau unui coleg"
+   ],
+   "Profesorul ne spune ce e sigur."
+  ],
+  [
+   "Ce faci dacă sala e aglomerată?",
+   "mă mișc atent",
+   [
+    "alerg foarte tare",
+    "împing colegii"
+   ],
+   "În spațiu mic suntem mai atenți."
+  ],
+  [
+   "Ce faci când profesorul spune „Stop!”?",
+   "mă opresc",
+   [
+    "continui",
+    "fug"
+   ],
+   "Ne oprim imediat."
+  ],
+  [
+   "De ce ne oprim la fluier?",
+   "să ascultăm",
+   [
+    "să ne odihnim mereu",
+    "să plecăm"
+   ],
+   "Fluierul aduce un anunț."
+  ],
+  [
+   "De ce nu ne aruncăm peste colegi?",
+   "ne lovim",
+   [
+    "e amuzant",
+    "e voie"
+   ],
+   "Ne putem lovi rău."
+  ],
+  [
+   "Ce e un accident?",
+   "o lovire neașteptată",
+   [
+    "un joc cu mingea",
+    "o pauză lungă de odihnă"
+   ],
+   "Accidentele le prevenim."
+  ],
+  [
+   "Cum prevenim accidentele?",
+   "cu atenție",
+   [
+    "cu grabă",
+    "cu împingeri"
+   ],
+   "Atenția previne accidentele."
+  ],
+  [
+   "Ce faci dacă nu poți face un exercițiu?",
+   "spun profesorului",
+   [
+    "îl fac oricum",
+    "plâng"
+   ],
+   "Profesorul îl schimbă pentru noi."
+  ],
+  [
+   "Ce faci când un coleg vrea să sară de sus?",
+   "îi spun că e periculos",
+   [
+    "îl încurajez",
+    "îl împing"
+   ],
+   "Îl oprim și anunțăm."
+  ],
+  [
+   "Ce faci dacă te lovește mingea?",
+   "spun dacă doare",
+   [
+    "lovesc înapoi",
+    "mă cert"
+   ],
+   "Spunem, nu ne răzbunăm."
+  ],
+  [
+   "Ce faci dacă ai lovit un coleg din greșeală?",
+   "îmi cer scuze",
+   [
+    "fug",
+    "tac"
+   ],
+   "Ne cerem scuze și întrebăm cum e."
+  ],
+  [
+   "Cine poate ajuta mai bine un copil lovit?",
+   "un adult",
+   [
+    "un copil mic",
+    "nimeni"
+   ],
+   "Adultul știe cum."
+  ],
+  [
+   "Pe cine anunțăm dacă profesorul nu e în sală?",
+   "alt adult",
+   [
+    "nimeni",
+    "un coleg mic"
+   ],
+   "Chemăm orice adult."
+  ],
+  [
+   "Ce faci la cădere pe saltea?",
+   "mă rostogolesc ușor",
+   [
+    "mă întind țeapăn",
+    "mă lovesc"
+   ],
+   "Salteaua ne protejează."
+  ],
+  [
+   "Ce e bine pe teren?",
+   "să fie liber",
+   [
+    "să fie plin de lucruri",
+    "să fie ud"
+   ],
+   "Terenul liber e sigur."
+  ],
+  [
+   "Ce strângem după joc?",
+   "mingile și conurile",
+   [
+    "nimic",
+    "doar ghiozdanul"
+   ],
+   "Lăsăm sala ordonată."
+  ],
+  [
+   "De ce lăsăm sala ordonată?",
+   "să nu se lovească cineva",
+   [
+    "ca să plecăm",
+    "nu contează"
+   ],
+   "Ordinea e siguranță."
+  ],
+  [
+   "Ce e un coleg grijuliu?",
+   "ajută la nevoie",
+   [
+    "râde de cei căzuți",
+    "împinge"
+   ],
+   "Grija e prietenie."
+  ],
+  [
+   "Ce faci cu colegul nou care nu știe regulile?",
+   "îi explic",
+   [
+    "râd",
+    "îl împing"
+   ],
+   "Îl ajutăm să învețe."
+  ],
+  [
+   "Ce porți în picioare la sport?",
+   "adidași legați",
+   [
+    "șosete pe gheață",
+    "sandale"
+   ],
+   "Adidașii legați sunt siguri."
+  ],
+  [
+   "Ce faci dacă vezi un coleg urcat pe fereastră?",
+   "anunț un adult",
+   [
+    "urc și eu",
+    "îl împing"
+   ],
+   "Fereastra e periculoasă."
+  ],
+  [
+   "De ce scoatem cerceii la sport?",
+   "să nu ne agățăm",
+   [
+    "că sunt urâți",
+    "să-i pierdem"
+   ],
+   "Cerceii se pot agăța."
+  ],
+  [
+   "Unde stai când așteptezi rândul?",
+   "deoparte, liniștit",
+   [
+    "pe teren",
+    "pe aparat"
+   ],
+   "Așteptăm deoparte."
+  ],
+  [
+   "Ce faci dacă ți-e greu să respiri?",
+   "mă opresc și spun",
+   [
+    "alerg mai tare",
+    "țin aerul"
+   ],
+   "Spunem imediat."
+  ],
+  [
+   "Ce faci dacă jocul devine prea brutal?",
+   "spun profesorului",
+   [
+    "împing și eu",
+    "strig"
+   ],
+   "Profesorul oprește jocul."
+  ]
+ ],
+ "greu": [
+  [
+   "Ce lipsește? Nu împing, nu pun piedică, ...",
+   "păstrez distanța",
+   [
+    "trag colegii de haine",
+    "strig la colegi"
+   ],
+   "Distanța e a treia regulă."
+  ],
+  [
+   "Care nu se potrivește la siguranță?",
+   "să pun piedică",
+   [
+    "să păstrez distanța",
+    "să strâng mingile"
+   ],
+   "Piedica nu e sigură."
+  ],
+  [
+   "Care nu e regulă bună?",
+   "să ascund durerea",
+   [
+    "să spun profesorului",
+    "să mă opresc"
+   ],
+   "Spunem mereu când ne doare."
+  ],
+  [
+   "Care e corect?",
+   "anunț profesorul",
+   [
+    "ridic colegul singur",
+    "continui jocul"
+   ],
+   "Anunțăm întâi."
+  ],
+  [
+   "Care e ordinea corectă?",
+   "mă opresc, anunț, stau lângă coleg",
+   [
+    "anunț, continui, plec",
+    "râd, plec, anunț"
+   ],
+   "Ne oprim, anunțăm, rămânem lângă el."
+  ],
+  [
+   "Mara a căzut. Ce faci întâi?",
+   "mă opresc",
+   [
+    "mă joc",
+    "o ridic tare"
+   ],
+   "Întâi ne oprim."
+  ],
+  [
+   "Vlad se urcă pe saltelele stivuite. Ce faci?",
+   "spun profesorului",
+   [
+    "urc și eu",
+    "îl trag de picior"
+   ],
+   "Anunțăm adultul."
+  ],
+  [
+   "Pe jos e apă. Colegii aleargă. Ce faci?",
+   "anunț profesorul",
+   [
+    "alerg și eu prin apă",
+    "arunc mingea"
+   ],
+   "Podeaua udă e periculoasă."
+  ],
+  [
+   "Ce poate face o minge uitată pe jos?",
+   "cineva cade",
+   [
+    "nimic",
+    "se mută singură la loc"
+   ],
+   "Strângem mingile."
+  ],
+  [
+   "Ce poate face un șiret dezlegat?",
+   "ne împiedicăm",
+   [
+    "ne ajută",
+    "ne încălzește"
+   ],
+   "Legăm șiretul."
+  ],
+  [
+   "Ce poate face o brățară la sport?",
+   "lovește un coleg",
+   [
+    "ne ajută să alergăm",
+    "ne apără"
+   ],
+   "Scoatem bijuteriile."
+  ],
+  [
+   "Ce poate face alergatul cu spatele?",
+   "ne ciocnim",
+   [
+    "alergăm mai bine",
+    "nimic"
+   ],
+   "Privim unde alergăm."
+  ],
+  [
+   "Ce schimbi dacă alergi prea aproape de coleg?",
+   "iau distanță",
+   [
+    "mă apropii",
+    "îl țin de tricou"
+   ],
+   "Distanța ne ferește."
+  ],
+  [
+   "Andrei se doare la genunchi și nu spune. Ce trebuia?",
+   "să spună",
+   [
+    "să alerge",
+    "să ascundă"
+   ],
+   "Spunem imediat."
+  ],
+  [
+   "Ana vrea să ajute colegul căzut ridicându-l. Ce e mai bine?",
+   "să cheme profesorul",
+   [
+    "să-l tragă de mână",
+    "să-l lase acolo singur"
+   ],
+   "Adultul îl ridică."
+  ],
+  [
+   "Ce e mai sigur?",
+   "să aștept rândul",
+   [
+    "să sar odată cu alții",
+    "să împing"
+   ],
+   "Pe rând e sigur."
+  ],
+  [
+   "De ce e bine să știm regulile înainte de joc?",
+   "să nu ne lovim",
+   [
+    "ca să le încălcăm",
+    "nu e bine"
+   ],
+   "Regulile ne protejează."
+  ],
+  [
+   "Ce faci dacă un coleg nu respectă regulile de siguranță?",
+   "îi spun frumos și anunț",
+   [
+    "fac și eu la fel",
+    "îl lovesc ca să se oprească"
+   ],
+   "Anunțăm adultul."
+  ],
+  [
+   "4 copii au șireturi dezlegate. 3 le-au legat. Câți mai au?",
+   "1",
+   [
+    "2",
+    "0"
+   ],
+   "4 fără 3 fac 1."
+  ],
+  [
+   "Sunt 2 mingi la Ana și 3 la Dan pe jos. Câte de strâns?",
+   "5",
+   [
+    "4",
+    "6"
+   ],
+   "2 și 3 fac 5."
+  ],
+  [
+   "5 mingi pe jos. Strângem toate. Câte rămân?",
+   "0",
+   [
+    "5",
+    "1"
+   ],
+   "Le-am strâns pe toate."
+  ],
+  [
+   "Ce e mai moale: salteaua sau podeaua?",
+   "salteaua",
+   [
+    "podeaua",
+    "la fel"
+   ],
+   "Salteaua e moale și ne apără."
+  ],
+  [
+   "Care e cel mai bun loc să cazi?",
+   "pe saltea",
+   [
+    "pe podeaua tare",
+    "pe scări"
+   ],
+   "Salteaua e moale."
+  ],
+  [
+   "De ce avem saltele sub aparate?",
+   "să cădem moale",
+   [
+    "ca decor frumos",
+    "ca să dormim"
+   ],
+   "Saltelele ne protejează."
+  ],
+  [
+   "Unde e periculos să alergi?",
+   "lângă perete",
+   [
+    "în mijlocul terenului",
+    "pe culoar"
+   ],
+   "Lângă perete ne putem lovi."
+  ],
+  [
+   "Ce faci dacă te simți amețit?",
+   "mă opresc și spun",
+   [
+    "alerg și mai tare",
+    "sar pe loc"
+   ],
+   "Spunem imediat."
+  ],
+  [
+   "Care lucru te ferește de răni?",
+   "atenția",
+   [
+    "grabă",
+    "piedica"
+   ],
+   "Atenția ne ferește."
+  ],
+  [
+   "Ce faci dacă un coleg vrea să-ți pună piedică în glumă?",
+   "îi spun că e periculos",
+   [
+    "râd împreună cu el",
+    "îi pun și eu piedică, tare"
+   ],
+   "Piedica nu e glumă."
+  ],
+  [
+   "Ce spui unui coleg care împinge?",
+   "„Te rog, nu împinge!”",
+   [
+    "„Mai tare!”",
+    "nimic"
+   ],
+   "Îi spunem frumos."
+  ],
+  [
+   "De ce nu ne răzbunăm dacă am fost loviți?",
+   "se pot lovi și alții",
+   [
+    "e corect să ne răzbunăm",
+    "ca să câștigăm"
+   ],
+   "Anunțăm, nu lovim înapoi."
+  ],
+  [
+   "Cine e responsabil de siguranță?",
+   "toți",
+   [
+    "doar profesorul",
+    "nimeni"
+   ],
+   "Fiecare are grijă de el și de alții."
+  ],
+  [
+   "Ce înseamnă „ne protejăm”?",
+   "avem grijă",
+   [
+    "ne lovim tare",
+    "ne certăm"
+   ],
+   "Protejăm înseamnă grijă."
+  ],
+  [
+   "Pe cine protejăm la sport?",
+   "pe noi și pe colegi",
+   [
+    "doar pe noi",
+    "pe nimeni"
+   ],
+   "Pe noi și pe colegi."
+  ],
+  [
+   "Ce faci dacă e prea întuneric în sală?",
+   "spun profesorului",
+   [
+    "alerg oricum prin sală",
+    "închid ochii"
+   ],
+   "Nu ne jucăm pe întuneric."
+  ],
+  [
+   "Ce faci dacă un aparat e stricat?",
+   "spun profesorului",
+   [
+    "îl folosesc",
+    "îl stric mai tare"
+   ],
+   "Aparatul stricat e periculos."
+  ],
+  [
+   "Ce faci dacă saltelele s-au mutat?",
+   "spun profesorului",
+   [
+    "sar oricum pe ele",
+    "le arunc"
+   ],
+   "Profesorul le pune la loc."
+  ],
+  [
+   "Ce faci dacă cineva stă pe locul de aterizare?",
+   "aștept",
+   [
+    "sar peste el",
+    "strig"
+   ],
+   "Așteptăm să fie liber."
+  ],
+  [
+   "Ce faci înainte să arunci mingea?",
+   "mă uit să nu fie cineva",
+   [
+    "arunc orbește",
+    "închid ochii"
+   ],
+   "Verificăm să nu lovim pe cineva."
+  ],
+  [
+   "Ce faci când te uiți după minge și alergi?",
+   "privesc și în jur",
+   [
+    "alerg orbește",
+    "închid ochii"
+   ],
+   "Fii atent și la colegi."
+  ],
+  [
+   "Ce faci cu ghiozdanul din mijlocul sălii?",
+   "îl mut deoparte",
+   [
+    "îl calc",
+    "sar peste el"
+   ],
+   "Lucrurile stau deoparte."
+  ],
+  [
+   "Ce urmează după „mă opresc” și „anunț”?",
+   "stau lângă coleg",
+   [
+    "continui jocul",
+    "plec"
+   ],
+   "Îl liniștim până vine ajutorul."
+  ],
+  [
+   "Ce urmează după ce profesorul vine?",
+   "ascult ce spune",
+   [
+    "mă joc",
+    "plec"
+   ],
+   "Ascultăm indicațiile."
+  ],
+  [
+   "Ce e mai important: să câștigi sau să fii în siguranță?",
+   "siguranța",
+   [
+    "să câștigi",
+    "niciunul"
+   ],
+   "Siguranța e pe primul loc."
+  ],
+  [
+   "De ce nu ne jucăm cu aparatele fără profesor?",
+   "e periculos",
+   [
+    "e plictisitor",
+    "e interzis doar azi"
+   ],
+   "Fără supraveghere ne putem lovi."
+  ],
+  [
+   "Ce înseamnă să fii supravegheat?",
+   "un adult te vede",
+   [
+    "ești singur",
+    "ești pedepsit"
+   ],
+   "Adultul are grijă."
+  ],
+  [
+   "Ce pui la loc după ce ai folosit coarda?",
+   "coarda în coș",
+   [
+    "nimic",
+    "coarda pe jos"
+   ],
+   "Coarda pe jos poate împiedica."
+  ],
+  [
+   "Ce faci dacă mingea rămâne sub bancă?",
+   "o scot cu grijă",
+   [
+    "o las",
+    "o lovesc tare"
+   ],
+   "O scoatem ca să nu se împiedice nimeni."
+  ],
+  [
+   "Ce e o „zonă liberă”?",
+   "loc fără obstacole",
+   [
+    "loc cu ghiozdane",
+    "loc ud"
+   ],
+   "În zona liberă ne mișcăm sigur."
+  ],
+  [
+   "Ce faci când auzi „Atenție!”?",
+   "mă opresc și privesc",
+   [
+    "alerg",
+    "mă ascund"
+   ],
+   "„Atenție” înseamnă că e un pericol."
+  ],
+  [
+   "Câte reguli de siguranță vezi: nu împing, nu pun piedică, strâng mingile?",
+   "3",
+   [
+    "2",
+    "4"
+   ],
+   "Trei reguli."
+  ],
+  [
+   "Ce faci dacă un coleg plânge după joc?",
+   "îl întreb ce are",
+   [
+    "râd",
+    "plec"
+   ],
+   "Îl ajutăm."
+  ],
+  [
+   "Ce faci dacă vezi un ciob pe jos?",
+   "spun unui adult",
+   [
+    "îl iau cu mâna",
+    "îl calc"
+   ],
+   "Doar adultul strânge cioburile."
+  ],
+  [
+   "Ce e mai bine: să spun sau să tac când văd un pericol?",
+   "să spun",
+   [
+    "să tac",
+    "nu contează"
+   ],
+   "Spunem mereu."
+  ]
+ ]
+}

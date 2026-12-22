@@ -1,0 +1,1477 @@
+{
+ "id": "0-limba-moderna-corpul",
+ "titlu": "Corpul meu: câteva părți ale corpului",
+ "clasa": 0,
+ "materie": "limba-moderna",
+ "usor": [
+  [
+   "Cum se spune nas în engleză? 👃",
+   "nose",
+   [
+    "eyes",
+    "mouth"
+   ],
+   "Nasul: nose."
+  ],
+  [
+   "Cum se spune gură în engleză? 👄",
+   "mouth",
+   [
+    "nose",
+    "head"
+   ],
+   "Gura: mouth."
+  ],
+  [
+   "Cum se spun ochii în engleză? 👀",
+   "eyes",
+   [
+    "ears",
+    "hands"
+   ],
+   "Ochii: eyes."
+  ],
+  [
+   "Cum se spun urechile în engleză? 👂",
+   "ears",
+   [
+    "eyes",
+    "nose"
+   ],
+   "Urechile: ears."
+  ],
+  [
+   "Cum se spun mâinile în engleză? 🙌",
+   "hands",
+   [
+    "head",
+    "ears"
+   ],
+   "Mâinile: hands."
+  ],
+  [
+   "Cum se spune cap în engleză? 🙂",
+   "head",
+   [
+    "hands",
+    "mouth"
+   ],
+   "Capul: head."
+  ],
+  [
+   "Ce înseamnă nose?",
+   "nasul",
+   [
+    "gura",
+    "ochii"
+   ],
+   "Nose: nasul."
+  ],
+  [
+   "Ce înseamnă mouth?",
+   "gura",
+   [
+    "nasul",
+    "urechile"
+   ],
+   "Mouth: gura."
+  ],
+  [
+   "Ce înseamnă eyes?",
+   "ochii",
+   [
+    "urechile",
+    "mâinile"
+   ],
+   "Eyes: ochii."
+  ],
+  [
+   "Ce înseamnă ears?",
+   "urechile",
+   [
+    "ochii",
+    "capul"
+   ],
+   "Ears: urechile."
+  ],
+  [
+   "Ce înseamnă hands?",
+   "mâinile",
+   [
+    "picioarele",
+    "ochii"
+   ],
+   "Hands: mâinile."
+  ],
+  [
+   "Ce înseamnă head?",
+   "capul",
+   [
+    "nasul",
+    "gura"
+   ],
+   "Head: capul."
+  ],
+  [
+   "👃 Ce e?",
+   "nose",
+   [
+    "mouth",
+    "ears"
+   ],
+   "Nose."
+  ],
+  [
+   "👄 Ce e?",
+   "mouth",
+   [
+    "eyes",
+    "hands"
+   ],
+   "Mouth."
+  ],
+  [
+   "👀 Ce sunt?",
+   "eyes",
+   [
+    "ears",
+    "nose"
+   ],
+   "Eyes."
+  ],
+  [
+   "👂 Ce e?",
+   "ear",
+   [
+    "eye",
+    "hand"
+   ],
+   "O ureche: ear."
+  ],
+  [
+   "🙌 Ce sunt?",
+   "hands",
+   [
+    "head",
+    "mouth"
+   ],
+   "Hands."
+  ],
+  [
+   "Cu ce vedem?",
+   "eyes",
+   [
+    "ears",
+    "hands"
+   ],
+   "Vedem cu ochii: eyes."
+  ],
+  [
+   "Cu ce auzim?",
+   "ears",
+   [
+    "eyes",
+    "mouth"
+   ],
+   "Auzim cu urechile: ears."
+  ],
+  [
+   "Cu ce mirosim?",
+   "nose",
+   [
+    "mouth",
+    "hands"
+   ],
+   "Mirosim cu nasul: nose."
+  ],
+  [
+   "Cu ce mâncăm?",
+   "mouth",
+   [
+    "ears",
+    "eyes"
+   ],
+   "Mâncăm cu gura: mouth."
+  ],
+  [
+   "Cu ce batem din palme?",
+   "hands",
+   [
+    "nose",
+    "head"
+   ],
+   "Batem cu mâinile: hands."
+  ],
+  [
+   "Cu ce gândim?",
+   "head",
+   [
+    "hands",
+    "ears"
+   ],
+   "Capul: head."
+  ],
+  [
+   "Ce e pe mijlocul feței?",
+   "nose",
+   [
+    "ears",
+    "hands"
+   ],
+   "Nasul e la mijloc."
+  ],
+  [
+   "Câți ochi avem? 👀",
+   "2",
+   [
+    "1",
+    "3"
+   ],
+   "Avem doi ochi."
+  ],
+  [
+   "Câte nasuri avem? 👃",
+   "1",
+   [
+    "2",
+    "3"
+   ],
+   "Un singur nas."
+  ],
+  [
+   "Câte urechi avem?",
+   "2",
+   [
+    "1",
+    "4"
+   ],
+   "Două urechi."
+  ],
+  [
+   "Câte guri avem?",
+   "1",
+   [
+    "2",
+    "3"
+   ],
+   "O gură."
+  ],
+  [
+   "Câte mâini avem?",
+   "2",
+   [
+    "1",
+    "3"
+   ],
+   "Două mâini."
+  ],
+  [
+   "Câte capete avem?",
+   "1",
+   [
+    "2",
+    "3"
+   ],
+   "Un cap."
+  ],
+  [
+   "Ce atingi la Touch your nose?",
+   "nasul",
+   [
+    "gura",
+    "urechea"
+   ],
+   "Nose: nasul."
+  ],
+  [
+   "Ce înseamnă „My body”?",
+   "corpul meu",
+   [
+    "casa mea",
+    "jucăria mea"
+   ],
+   "My body: corpul meu."
+  ],
+  [
+   "Ce parte a corpului e head?",
+   "capul",
+   [
+    "piciorul",
+    "burta"
+   ],
+   "Head: capul."
+  ],
+  [
+   "Despre ce e cântecul „Head, shoulders, knees and toes”?",
+   "despre corp",
+   [
+    "despre ploaie",
+    "despre jucării"
+   ],
+   "Cântecul numește părțile corpului."
+  ],
+  [
+   "În cântec, head înseamnă...",
+   "cap",
+   [
+    "umeri",
+    "genunchi"
+   ],
+   "Head: cap."
+  ],
+  [
+   "În cântec, shoulders înseamnă...",
+   "umeri",
+   [
+    "cap",
+    "degete"
+   ],
+   "Shoulders: umeri."
+  ],
+  [
+   "În cântec, knees înseamnă...",
+   "genunchi",
+   [
+    "umeri",
+    "ochi"
+   ],
+   "Knees: genunchi."
+  ],
+  [
+   "În cântec, toes înseamnă...",
+   "degetele de la picioare",
+   [
+    "urechi",
+    "gură"
+   ],
+   "Toes: degetele de la picioare."
+  ],
+  [
+   "Ce atingem întâi în cântec?",
+   "head",
+   [
+    "toes",
+    "knees"
+   ],
+   "Head, shoulders, knees and toes."
+  ],
+  [
+   "Ce atingem la final în cântec?",
+   "toes",
+   [
+    "head",
+    "shoulders"
+   ],
+   "Ultimul: toes."
+  ],
+  [
+   "Ce facem când cântăm despre corp?",
+   "atingem fiecare parte",
+   [
+    "dormim",
+    "sărim mereu"
+   ],
+   "Atingem fiecare parte."
+  ],
+  [
+   "Cine ne învață părțile corpului?",
+   "Feni",
+   [
+    "Cifo",
+    "Iepu"
+   ],
+   "Vulpița Feni.",
+   "🦊"
+  ],
+  [
+   "Ce parte a corpului e mouth?",
+   "gura",
+   [
+    "nasul",
+    "capul"
+   ],
+   "Mouth: gura."
+  ],
+  [
+   "Ce parte e eyes?",
+   "ochii",
+   [
+    "urechile",
+    "mâinile"
+   ],
+   "Eyes: ochii."
+  ],
+  [
+   "Unde purtăm căciula? Pe...",
+   "head",
+   [
+    "hands",
+    "nose"
+   ],
+   "Căciula stă pe cap."
+  ],
+  [
+   "Unde purtăm mănușile? Pe...",
+   "hands",
+   [
+    "head",
+    "ears"
+   ],
+   "Mănușile sunt pentru mâini.",
+   "🧤"
+  ],
+  [
+   "Unde purtăm ochelarii? În fața...",
+   "eyes",
+   [
+    "mouth",
+    "hands"
+   ],
+   "Ochelarii sunt pentru ochi.",
+   "👓"
+  ],
+  [
+   "Ce deschidem la dentist?",
+   "mouth",
+   [
+    "ears",
+    "eyes"
+   ],
+   "Deschidem gura.",
+   "🦷"
+  ],
+  [
+   "Ce închidem când dormim?",
+   "eyes",
+   [
+    "ears",
+    "hands"
+   ],
+   "Închidem ochii.",
+   "😴"
+  ],
+  [
+   "Ce astupăm când e gălăgie?",
+   "ears",
+   [
+    "eyes",
+    "mouth"
+   ],
+   "Ne astupăm urechile."
+  ],
+  [
+   "Ce suflăm când avem guturai?",
+   "nose",
+   [
+    "mouth",
+    "eyes"
+   ],
+   "Suflăm nasul.",
+   "🤧"
+  ],
+  [
+   "Ce spălăm înainte de masă?",
+   "hands",
+   [
+    "ears",
+    "head"
+   ],
+   "Ne spălăm pe mâini."
+  ],
+  [
+   "Ce cuvânt e despre corp?",
+   "nose",
+   [
+    "ball",
+    "car"
+   ],
+   "Nose e parte a corpului."
+  ],
+  [
+   "Ce cuvânt NU e despre corp?",
+   "car",
+   [
+    "hands",
+    "eyes"
+   ],
+   "Car e mașină."
+  ],
+  [
+   "Ce cuvânt NU e despre corp?",
+   "book",
+   [
+    "ears",
+    "mouth"
+   ],
+   "Book e carte."
+  ]
+ ],
+ "normal": [
+  [
+   "Ce lipsește? Head, shoulders, knees and ___",
+   "toes",
+   [
+    "eyes",
+    "hands"
+   ],
+   "Head, shoulders, knees and toes."
+  ],
+  [
+   "Ce lipsește? Head, ___, knees and toes",
+   "shoulders",
+   [
+    "nose",
+    "mouth"
+   ],
+   "Head, shoulders, knees and toes."
+  ],
+  [
+   "Ce lipsește? ___, shoulders, knees and toes",
+   "Head",
+   [
+    "Hands",
+    "Eyes"
+   ],
+   "Head, shoulders…"
+  ],
+  [
+   "Ce lipsește? Head, shoulders, ___ and toes",
+   "knees",
+   [
+    "ears",
+    "eyes"
+   ],
+   "Head, shoulders, knees and toes."
+  ],
+  [
+   "Ce lipsește? Touch your ___! (nasul)",
+   "nose",
+   [
+    "hands",
+    "head"
+   ],
+   "Touch your nose."
+  ],
+  [
+   "Ce lipsește? Clap your ___!",
+   "hands",
+   [
+    "nose",
+    "eyes"
+   ],
+   "Clap your hands."
+  ],
+  [
+   "Care nu se potrivește? nose, eyes, mouth, ball",
+   "ball",
+   [
+    "nose",
+    "eyes"
+   ],
+   "Ball e minge."
+  ],
+  [
+   "Care nu se potrivește? head, ears, hands, doll",
+   "doll",
+   [
+    "head",
+    "ears"
+   ],
+   "Doll e păpușă."
+  ],
+  [
+   "Care nu se potrivește? eyes, ears, nose, book",
+   "book",
+   [
+    "eyes",
+    "nose"
+   ],
+   "Book e carte."
+  ],
+  [
+   "Care parte e sus, pe corp?",
+   "head",
+   [
+    "toes",
+    "knees"
+   ],
+   "Capul e sus."
+  ],
+  [
+   "Care parte e jos, pe corp?",
+   "toes",
+   [
+    "head",
+    "ears"
+   ],
+   "Degetele picioarelor sunt jos."
+  ],
+  [
+   "Ce e între cap și genunchi?",
+   "shoulders",
+   [
+    "toes",
+    "ears"
+   ],
+   "Umerii sunt sub cap."
+  ],
+  [
+   "Ce e mai jos: knees sau shoulders?",
+   "knees",
+   [
+    "shoulders",
+    "la fel"
+   ],
+   "Genunchii sunt mai jos."
+  ],
+  [
+   "Ce e mai sus: head sau knees?",
+   "head",
+   [
+    "knees",
+    "la fel"
+   ],
+   "Capul e cel mai sus."
+  ],
+  [
+   "Ce parte vede?",
+   "eyes",
+   [
+    "ears",
+    "nose"
+   ],
+   "Ochii văd."
+  ],
+  [
+   "Ce parte aude?",
+   "ears",
+   [
+    "eyes",
+    "mouth"
+   ],
+   "Urechile aud."
+  ],
+  [
+   "Ce parte miroase o floare? 🌸",
+   "nose",
+   [
+    "ears",
+    "hands"
+   ],
+   "Nasul miroase."
+  ],
+  [
+   "Ce parte mănâncă un măr? 🍎",
+   "mouth",
+   [
+    "nose",
+    "ears"
+   ],
+   "Gura mănâncă."
+  ],
+  [
+   "Ce parte ascultă muzica? 🎵",
+   "ears",
+   [
+    "eyes",
+    "hands"
+   ],
+   "Urechile ascultă."
+  ],
+  [
+   "Ce parte privește un desen? 🖼️",
+   "eyes",
+   [
+    "ears",
+    "mouth"
+   ],
+   "Ochii privesc."
+  ],
+  [
+   "Ce parte prinde mingea? ⚽",
+   "hands",
+   [
+    "ears",
+    "nose"
+   ],
+   "Mâinile prind."
+  ],
+  [
+   "Ce parte cântă? 🎤",
+   "mouth",
+   [
+    "eyes",
+    "hands"
+   ],
+   "Gura cântă."
+  ],
+  [
+   "Ce parte poartă pălăria? 🎩",
+   "head",
+   [
+    "hands",
+    "toes"
+   ],
+   "Pălăria pe cap."
+  ],
+  [
+   "Ce parte îndoim când ne așezăm?",
+   "knees",
+   [
+    "ears",
+    "nose"
+   ],
+   "Genunchii se îndoaie."
+  ],
+  [
+   "Câte eyes are Feni?",
+   "2",
+   [
+    "1",
+    "3"
+   ],
+   "Doi ochi."
+  ],
+  [
+   "Câte ears are un iepure? 🐇",
+   "2",
+   [
+    "1",
+    "4"
+   ],
+   "Două urechi lungi."
+  ],
+  [
+   "Câte hands au 2 copii?",
+   "4",
+   [
+    "2",
+    "3"
+   ],
+   "2 și 2 fac 4."
+  ],
+  [
+   "Câte toes are un picior?",
+   "5",
+   [
+    "4",
+    "10"
+   ],
+   "Cinci degete la un picior."
+  ],
+  [
+   "Câte toes au două picioare?",
+   "10",
+   [
+    "5",
+    "8"
+   ],
+   "5 și 5 fac 10."
+  ],
+  [
+   "Câți knees avem?",
+   "2",
+   [
+    "1",
+    "4"
+   ],
+   "Doi genunchi."
+  ],
+  [
+   "Câți shoulders avem?",
+   "2",
+   [
+    "1",
+    "3"
+   ],
+   "Doi umeri."
+  ],
+  [
+   "Arată eyes și ears. Câte părți ai arătat?",
+   "4",
+   [
+    "2",
+    "3"
+   ],
+   "2 ochi și 2 urechi."
+  ],
+  [
+   "Arată nose și mouth. Câte părți?",
+   "2",
+   [
+    "1",
+    "3"
+   ],
+   "Un nas și o gură."
+  ],
+  [
+   "Ce e la plural, eye sau eyes?",
+   "eyes",
+   [
+    "eye",
+    "la fel"
+   ],
+   "Eyes: mai mulți ochi."
+  ],
+  [
+   "Ce e un singur ochi?",
+   "eye",
+   [
+    "eyes",
+    "ears"
+   ],
+   "Eye: un ochi."
+  ],
+  [
+   "O singură mână se spune...",
+   "hand",
+   [
+    "hands",
+    "head"
+   ],
+   "Hand: o mână."
+  ],
+  [
+   "Feni spune: Touch your eyes! Ce atingi?",
+   "ochii",
+   [
+    "urechile",
+    "gura"
+   ],
+   "Eyes: ochii."
+  ],
+  [
+   "Feni spune: Touch your ears! Ce atingi?",
+   "urechile",
+   [
+    "ochii",
+    "nasul"
+   ],
+   "Ears: urechile."
+  ],
+  [
+   "Feni spune: Touch your head! Ce atingi?",
+   "capul",
+   [
+    "mâinile",
+    "gura"
+   ],
+   "Head: capul."
+  ],
+  [
+   "Feni spune: Touch your mouth! Ce atingi?",
+   "gura",
+   [
+    "nasul",
+    "ochii"
+   ],
+   "Mouth: gura."
+  ],
+  [
+   "Feni spune: Touch your knees! Ce atingi?",
+   "genunchii",
+   [
+    "umerii",
+    "capul"
+   ],
+   "Knees: genunchii."
+  ],
+  [
+   "Feni spune: Touch your toes! Ce atingi?",
+   "degetele de la picioare",
+   [
+    "urechile",
+    "capul"
+   ],
+   "Toes: degetele picioarelor."
+  ],
+  [
+   "Feni spune: Touch your shoulders! Ce atingi?",
+   "umerii",
+   [
+    "genunchii",
+    "nasul"
+   ],
+   "Shoulders: umerii."
+  ],
+  [
+   "Cum spui „Atinge-ți ochii!”?",
+   "Touch your eyes!",
+   [
+    "Touch your ears!",
+    "Clap your hands!"
+   ],
+   "Ochii: eyes."
+  ],
+  [
+   "Cum spui „Atinge-ți capul!”?",
+   "Touch your head!",
+   [
+    "Touch your nose!",
+    "Touch your hands!"
+   ],
+   "Capul: head."
+  ],
+  [
+   "Ce parte a corpului e și în Clap your hands?",
+   "hands",
+   [
+    "nose",
+    "eyes"
+   ],
+   "Hands."
+  ],
+  [
+   "Ce îți acoperi la frig, pe urechi?",
+   "ears",
+   [
+    "eyes",
+    "mouth"
+   ],
+   "Căciula acoperă urechile.",
+   "🥶"
+  ],
+  [
+   "Ce îți speli după joacă?",
+   "hands",
+   [
+    "ears",
+    "eyes"
+   ],
+   "Mâinile se spală."
+  ],
+  [
+   "Feni are urechi mari. Ce are mari?",
+   "ears",
+   [
+    "eyes",
+    "hands"
+   ],
+   "Ears: urechi.",
+   "🦊"
+  ],
+  [
+   "Bufnița are ochi mari. Ce are mari?",
+   "eyes",
+   [
+    "ears",
+    "mouth"
+   ],
+   "Eyes: ochi.",
+   "🦉"
+  ],
+  [
+   "Elefantul are urechi mari. Ce are mari?",
+   "ears",
+   [
+    "eyes",
+    "nose"
+   ],
+   "Urechi mari.",
+   "🐘"
+  ],
+  [
+   "Ce are clovnul roșu și rotund? 🤡",
+   "nose",
+   [
+    "ears",
+    "hands"
+   ],
+   "Nasul de clovn."
+  ]
+ ],
+ "greu": [
+  [
+   "Ce urmează în cântec? Head, shoulders, ...",
+   "knees",
+   [
+    "toes",
+    "eyes"
+   ],
+   "Head, shoulders, knees and toes."
+  ],
+  [
+   "Ce urmează în cântec? Head, shoulders, knees and...",
+   "toes",
+   [
+    "head",
+    "ears"
+   ],
+   "Toes."
+  ],
+  [
+   "Ce e înainte de knees în cântec?",
+   "shoulders",
+   [
+    "toes",
+    "head"
+   ],
+   "Head, shoulders, knees."
+  ],
+  [
+   "Ce e primul în cântec?",
+   "head",
+   [
+    "toes",
+    "knees"
+   ],
+   "Head."
+  ],
+  [
+   "Ordinea de sus în jos:",
+   "head, shoulders, knees",
+   [
+    "knees, head, toes",
+    "toes, knees, head"
+   ],
+   "De sus în jos."
+  ],
+  [
+   "Ordinea de jos în sus:",
+   "toes, knees, shoulders",
+   [
+    "head, toes, knees",
+    "shoulders, toes, head"
+   ],
+   "De jos în sus."
+  ],
+  [
+   "Ce parte a feței nu e în cântec, dar am învățat-o?",
+   "nose",
+   [
+    "head",
+    "toes"
+   ],
+   "Nose e în lecție, nu în acel vers."
+  ],
+  [
+   "Care e parte a feței?",
+   "mouth",
+   [
+    "knees",
+    "toes"
+   ],
+   "Gura e pe față."
+  ],
+  [
+   "Care NU e parte a feței?",
+   "toes",
+   [
+    "eyes",
+    "nose"
+   ],
+   "Toes sunt la picioare."
+  ],
+  [
+   "Care NU e pe cap?",
+   "knees",
+   [
+    "ears",
+    "eyes"
+   ],
+   "Genunchii sunt la picioare."
+  ],
+  [
+   "Care nu se potrivește? eyes, ears, nose, knees",
+   "knees",
+   [
+    "eyes",
+    "nose"
+   ],
+   "Celelalte sunt pe cap."
+  ],
+  [
+   "Care nu se potrivește? head, shoulders, knees, rain",
+   "rain",
+   [
+    "head",
+    "knees"
+   ],
+   "Rain e ploaie."
+  ],
+  [
+   "Ce perechi avem?",
+   "eyes, ears, hands",
+   [
+    "nose, mouth, head",
+    "nose, head"
+   ],
+   "Avem câte doi ochi, urechi, mâini."
+  ],
+  [
+   "Ce avem doar unul?",
+   "nose",
+   [
+    "eyes",
+    "ears"
+   ],
+   "Un singur nas."
+  ],
+  [
+   "Ce avem doar una?",
+   "mouth",
+   [
+    "hands",
+    "ears"
+   ],
+   "O singură gură."
+  ],
+  [
+   "Ochii și urechile împreună. Câte?",
+   "4",
+   [
+    "2",
+    "3"
+   ],
+   "2 și 2 fac 4."
+  ],
+  [
+   "Nasul, gura și capul. Câte?",
+   "3",
+   [
+    "2",
+    "4"
+   ],
+   "Unul, unul, unul: 3."
+  ],
+  [
+   "Ochi, nas, gură. Câte părți în total?",
+   "4",
+   [
+    "3",
+    "5"
+   ],
+   "2 ochi, 1 nas, 1 gură: 4."
+  ],
+  [
+   "Mâinile a 3 copii. Câte hands?",
+   "6",
+   [
+    "3",
+    "5"
+   ],
+   "2, 4, 6."
+  ],
+  [
+   "Ce parte folosim la Touch, Clap și la prins mingea?",
+   "hands",
+   [
+    "eyes",
+    "ears"
+   ],
+   "Mâinile."
+  ],
+  [
+   "Ce parte folosim când citim o carte?",
+   "eyes",
+   [
+    "ears",
+    "knees"
+   ],
+   "Citim cu ochii.",
+   "📖"
+  ],
+  [
+   "Ce parte folosim când vorbim?",
+   "mouth",
+   [
+    "ears",
+    "eyes"
+   ],
+   "Vorbim cu gura."
+  ],
+  [
+   "Ce parte folosim când auzim „Hello”?",
+   "ears",
+   [
+    "eyes",
+    "hands"
+   ],
+   "Auzim cu urechile."
+  ],
+  [
+   "Ce parte folosim la miros de plăcintă?",
+   "nose",
+   [
+    "ears",
+    "knees"
+   ],
+   "Mirosim cu nasul.",
+   "🥧"
+  ],
+  [
+   "Ce schimbi ca să atingi ochii? Touch your nose → Touch your...",
+   "eyes",
+   [
+    "ears",
+    "hands"
+   ],
+   "Eyes: ochii."
+  ],
+  [
+   "Ce schimbi ca să atingi urechile? Touch your nose → Touch your...",
+   "ears",
+   [
+    "eyes",
+    "mouth"
+   ],
+   "Ears: urechile."
+  ],
+  [
+   "Ce greșește Tom? La „Touch your ears” atinge ochii.",
+   "trebuia urechile",
+   [
+    "nimic",
+    "trebuia nasul"
+   ],
+   "Ears: urechile."
+  ],
+  [
+   "Ce greșește Ana? La „Touch your head” atinge genunchii.",
+   "trebuia capul",
+   [
+    "nimic",
+    "trebuia mâinile"
+   ],
+   "Head: capul."
+  ],
+  [
+   "Ce greșește Dan? La „Touch your toes” atinge umerii.",
+   "trebuia degetele",
+   [
+    "nimic",
+    "trebuia nasul"
+   ],
+   "Toes: degetele picioarelor."
+  ],
+  [
+   "Ce cuvânt se potrivește? 👀 + 👂",
+   "eyes and ears",
+   [
+    "nose and mouth",
+    "head and hands"
+   ],
+   "Ochi și urechi."
+  ],
+  [
+   "Ce cuvânt se potrivește? 👃 + 👄",
+   "nose and mouth",
+   [
+    "eyes and ears",
+    "hands and head"
+   ],
+   "Nas și gură."
+  ],
+  [
+   "Ce cuvânt se potrivește? 🙂 + 🙌",
+   "head and hands",
+   [
+    "eyes and nose",
+    "ears and mouth"
+   ],
+   "Cap și mâini."
+  ],
+  [
+   "Ce înseamnă „My eyes”?",
+   "ochii mei",
+   [
+    "urechile mele",
+    "mâinile mele"
+   ],
+   "My: al meu, eyes: ochii."
+  ],
+  [
+   "Ce înseamnă „My hands”?",
+   "mâinile mele",
+   [
+    "capul meu",
+    "nasul meu"
+   ],
+   "Hands: mâinile."
+  ],
+  [
+   "Ce înseamnă „Your nose”?",
+   "nasul tău",
+   [
+    "nasul meu",
+    "gura ta"
+   ],
+   "Your: al tău."
+  ],
+  [
+   "Ce sunet e la începutul lui head?",
+   "h",
+   [
+    "m",
+    "n"
+   ],
+   "Head începe cu h."
+  ],
+  [
+   "Ce sunet e la începutul lui mouth?",
+   "m",
+   [
+    "n",
+    "h"
+   ],
+   "Mouth începe cu m."
+  ],
+  [
+   "Ce sunet e la începutul lui nose?",
+   "n",
+   [
+    "m",
+    "e"
+   ],
+   "Nose începe cu n."
+  ],
+  [
+   "Ce cuvânt începe ca „hands”?",
+   "head",
+   [
+    "nose",
+    "ears"
+   ],
+   "Hands și head încep cu h."
+  ],
+  [
+   "Ce cuvinte încep la fel?",
+   "eyes, ears",
+   [
+    "nose, head",
+    "mouth, hands"
+   ],
+   "Eyes și ears încep cu e."
+  ],
+  [
+   "Ce cuvânt e mai lung: nose sau shoulders?",
+   "shoulders",
+   [
+    "nose",
+    "la fel"
+   ],
+   "Shoulders are mai multe sunete."
+  ],
+  [
+   "Ce parte ți se îndoaie la Sit down?",
+   "knees",
+   [
+    "ears",
+    "nose"
+   ],
+   "Genunchii."
+  ],
+  [
+   "Ce parte e pe jos la Stand up?",
+   "toes",
+   [
+    "head",
+    "ears"
+   ],
+   "Picioarele, cu degetele, pe podea."
+  ],
+  [
+   "Ce parte ajută la Jump?",
+   "knees",
+   [
+    "ears",
+    "eyes"
+   ],
+   "Genunchii se îndoaie la săritură."
+  ],
+  [
+   "Ce parte a corpului e mai mare?",
+   "head",
+   [
+    "nose",
+    "ears"
+   ],
+   "Capul e mai mare."
+  ],
+  [
+   "Ce parte e mai mică?",
+   "nose",
+   [
+    "head",
+    "shoulders"
+   ],
+   "Nasul e mic."
+  ],
+  [
+   "Ce animal are nose foarte lung?",
+   "elefantul",
+   [
+    "pisica",
+    "iepurele"
+   ],
+   "Trompa e nasul elefantului.",
+   "🐘"
+  ],
+  [
+   "Ce animal are ears foarte lungi?",
+   "iepurele",
+   [
+    "peștele",
+    "melcul"
+   ],
+   "Iepurele are urechi lungi.",
+   "🐇"
+  ],
+  [
+   "Ce animal are eyes foarte mari?",
+   "bufnița",
+   [
+    "furnica",
+    "viermele"
+   ],
+   "Bufnița are ochi mari.",
+   "🦉"
+  ],
+  [
+   "Câte părți atingi în „Head, shoulders, knees and toes”?",
+   "4",
+   [
+    "3",
+    "5"
+   ],
+   "Patru părți."
+  ],
+  [
+   "Mâini, ochi, urechi: câte de fiecare?",
+   "2",
+   [
+    "1",
+    "3"
+   ],
+   "Câte două."
+  ],
+  [
+   "Cântecul vine din...",
+   "toată lumea",
+   [
+    "o singură casă",
+    "un film nou"
+   ],
+   "Îl cântă copiii din toată lumea."
+  ],
+  [
+   "Ce faci când spui „head” în cântec?",
+   "ating capul",
+   [
+    "ating genunchii",
+    "sar"
+   ],
+   "Atingem partea numită."
+  ],
+  [
+   "Ce acoperi cu palmele la „cucu-bau”?",
+   "eyes",
+   [
+    "ears",
+    "knees"
+   ],
+   "La cucu-bau acoperim ochii.",
+   "🙈"
+  ]
+ ]
+}

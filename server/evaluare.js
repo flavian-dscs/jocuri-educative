@@ -47,9 +47,9 @@ const json = (v, d) => {
 /** Unitățile clasei (din catalog), pe materii, cu cât de bine merg exercițiile și testele date. */
 function unitati(cls) {
   const C = catalog();
-  const teste = all("SELECT * FROM homework WHERE class_id = ? AND kind = 'test' ORDER BY id DESC", cls.id);
+  const teste = all("SELECT * FROM homework WHERE class_id = ? AND kind = 'test' AND json_extract(options, '$.ir') IS NULL ORDER BY id DESC", cls.id);
   const rez = new Map();
-  for (const r of all(`SELECT r.homework_id, r.correct, r.total, r.student_id FROM homework_results r JOIN homework h ON h.id = r.homework_id JOIN students s ON s.id = r.student_id AND s.active = 1 WHERE h.class_id = ? AND h.kind = 'test'`, cls.id)) {
+  for (const r of all(`SELECT r.homework_id, r.correct, r.total, r.student_id FROM homework_results r JOIN homework h ON h.id = r.homework_id JOIN students s ON s.id = r.student_id AND s.active = 1 WHERE h.class_id = ? AND h.kind = 'test' AND json_extract(h.options, '$.ir') IS NULL`, cls.id)) {
     if (!rez.has(r.homework_id)) rez.set(r.homework_id, []);
     rez.get(r.homework_id).push(r);
   }
@@ -136,7 +136,7 @@ function calificativePerioada(cls, perioadaId) {
   const per = P.lista.find((p) => p.id === perioadaId) || P.lista.find((p) => p.id === P.curenta);
   const C = catalog();
   const elevi = elevii(cls.id);
-  const teste = all("SELECT * FROM homework WHERE class_id = ? AND kind = 'test' AND date(created_at) BETWEEN ? AND ? ORDER BY id", cls.id, per.de, per.pana);
+  const teste = all("SELECT * FROM homework WHERE class_id = ? AND kind = 'test' AND json_extract(options, '$.ir') IS NULL AND date(created_at) BETWEEN ? AND ? ORDER BY id", cls.id, per.de, per.pana);
   const rezTeste = new Map();
   for (const h of teste) rezTeste.set(h.id, new Map(all('SELECT student_id, correct, total FROM homework_results WHERE homework_id = ?', h.id).map((r) => [r.student_id, r])));
   const puseTeste = new Map(all(`SELECT homework_id || ':' || student_id AS k, calificativ FROM calificative WHERE class_id = ? AND homework_id IS NOT NULL`, cls.id).map((r) => [r.k, r.calificativ]));

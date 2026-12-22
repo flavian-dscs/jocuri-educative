@@ -1,0 +1,1918 @@
+{
+ "id": "4-matematica-fractii-sub-echi-supraunitare",
+ "titlu": "Fracții subunitare, echiunitare și supraunitare",
+ "clasa": 4,
+ "materie": "matematica",
+ "usor": [
+  [
+   "Fracția 2/7 este…",
+   "subunitară",
+   [
+    "echiunitară",
+    "supraunitară",
+    "imposibilă"
+   ],
+   "2 < 7: numărătorul e mai mic, deci e mai mică decât un întreg.",
+   "🍕"
+  ],
+  [
+   "Care fracție este echiunitară?",
+   "2/2",
+   [
+    "1/2",
+    "3/2",
+    "2/3"
+   ],
+   "Numărătorul egal cu numitorul înseamnă un întreg.",
+   "⚪"
+  ],
+  [
+   "Care fracție este subunitară?",
+   "7/10",
+   [
+    "10/7",
+    "10/10",
+    "11/10"
+   ],
+   "7 < 10, deci 7/10 e mai mică decât un întreg.",
+   "🔽"
+  ],
+  [
+   "Cum citim fracția 1/6?",
+   "o șesime",
+   [
+    "șase doimi",
+    "una șesimi",
+    "două șesimi"
+   ],
+   "Numitorul 6 dă numele părților: șesimi.",
+   "📖"
+  ],
+  [
+   "Fracția 8/3 este…",
+   "supraunitară",
+   [
+    "subunitară",
+    "echiunitară",
+    "imposibilă"
+   ],
+   "8 > 3: numărătorul e mai mare, deci e mai mare decât un întreg.",
+   "🍕"
+  ],
+  [
+   "Fracția 3/3 este…",
+   "echiunitară",
+   [
+    "subunitară",
+    "supraunitară",
+    "imposibilă"
+   ],
+   "3 = 3: fracția este egală cu un întreg.",
+   "🍕"
+  ],
+  [
+   "Care este numărătorul fracției 8/4?",
+   "8",
+   [
+    "4",
+    "12",
+    "9"
+   ],
+   "Numărătorul e deasupra liniei: câte părți am luat.",
+   "🔢"
+  ],
+  [
+   "Fracția 6/9 este…",
+   "subunitară",
+   [
+    "echiunitară",
+    "supraunitară",
+    "imposibilă"
+   ],
+   "6 < 9: numărătorul e mai mic, deci e mai mică decât un întreg.",
+   "🍕"
+  ],
+  [
+   "Care fracție este supraunitară?",
+   "18/9",
+   [
+    "9/18",
+    "9/9",
+    "1/9"
+   ],
+   "18 > 9, deci 18/9 e mai mare decât un întreg.",
+   "🔼"
+  ],
+  [
+   "Cum citim fracția 10/5?",
+   "zece cincimi",
+   [
+    "cinci zecimi",
+    "zece șesimi",
+    "unsprezece cincimi"
+   ],
+   "Numitorul 5 dă numele părților: cincimi.",
+   "📖"
+  ],
+  [
+   "Care este numitorul fracției 3/3?",
+   "3",
+   [
+    "6",
+    "4",
+    "11"
+   ],
+   "Numitorul e sub linia de fracție: în câte părți egale am împărțit întregul.",
+   "🔢"
+  ],
+  [
+   "Fracția 3/2 este…",
+   "supraunitară",
+   [
+    "subunitară",
+    "echiunitară",
+    "imposibilă"
+   ],
+   "3 > 2: numărătorul e mai mare, deci e mai mare decât un întreg.",
+   "🍕"
+  ],
+  [
+   "Care este numărătorul fracției 5/5?",
+   "5",
+   [
+    "10",
+    "6",
+    "11"
+   ],
+   "Numărătorul e deasupra liniei: câte părți am luat.",
+   "🔢"
+  ],
+  [
+   "Care este numitorul fracției 6/2?",
+   "2",
+   [
+    "6",
+    "8",
+    "3"
+   ],
+   "Numitorul e sub linia de fracție: în câte părți egale am împărțit întregul.",
+   "🔢"
+  ],
+  [
+   "Cum citim fracția 1/9?",
+   "o noime",
+   [
+    "nouă doimi",
+    "una noimi",
+    "două noimi"
+   ],
+   "Numitorul 9 dă numele părților: noimi.",
+   "📖"
+  ],
+  [
+   "Care este numărătorul fracției 9/9?",
+   "9",
+   [
+    "18",
+    "10",
+    "11"
+   ],
+   "Numărătorul e deasupra liniei: câte părți am luat.",
+   "🔢"
+  ],
+  [
+   "Care fracție este supraunitară?",
+   "8/5",
+   [
+    "5/8",
+    "5/5",
+    "1/5"
+   ],
+   "8 > 5, deci 8/5 e mai mare decât un întreg.",
+   "🔼"
+  ],
+  [
+   "Care fracție este echiunitară?",
+   "7/7",
+   [
+    "1/7",
+    "8/7",
+    "7/8"
+   ],
+   "Numărătorul egal cu numitorul înseamnă un întreg.",
+   "⚪"
+  ],
+  [
+   "Fracția 5/5 este…",
+   "echiunitară",
+   [
+    "subunitară",
+    "supraunitară",
+    "imposibilă"
+   ],
+   "5 = 5: fracția este egală cu un întreg.",
+   "🍕"
+  ],
+  [
+   "Fracția 6/10 este…",
+   "subunitară",
+   [
+    "echiunitară",
+    "supraunitară",
+    "imposibilă"
+   ],
+   "6 < 10: numărătorul e mai mic, deci e mai mică decât un întreg.",
+   "🍕"
+  ],
+  [
+   "Care este numitorul fracției 5/8?",
+   "8",
+   [
+    "5",
+    "13",
+    "9"
+   ],
+   "Numitorul e sub linia de fracție: în câte părți egale am împărțit întregul.",
+   "🔢"
+  ],
+  [
+   "O fracție echiunitară este egală cu…",
+   "un întreg",
+   [
+    "zero",
+    "o jumătate",
+    "doi întregi"
+   ],
+   "Am luat toate părțile.",
+   "⚪"
+  ],
+  [
+   "Cum citim fracția 4/7?",
+   "patru șeptimi",
+   [
+    "șapte pătrimi",
+    "patru optimi",
+    "cinci șeptimi"
+   ],
+   "Numitorul 7 dă numele părților: șeptimi.",
+   "📖"
+  ],
+  [
+   "Care este numărătorul fracției 2/4?",
+   "2",
+   [
+    "4",
+    "6",
+    "3"
+   ],
+   "Numărătorul e deasupra liniei: câte părți am luat.",
+   "🔢"
+  ],
+  [
+   "Cum citim fracția 12/6?",
+   "douăsprezece șesimi",
+   [
+    "șase doimi",
+    "douăsprezece șeptimi",
+    "treisprezece șesimi"
+   ],
+   "Numitorul 6 dă numele părților: șesimi.",
+   "📖"
+  ],
+  [
+   "Fracția 6/6 este…",
+   "echiunitară",
+   [
+    "subunitară",
+    "supraunitară",
+    "imposibilă"
+   ],
+   "6 = 6: fracția este egală cu un întreg.",
+   "🍕"
+  ],
+  [
+   "Fracția 1/2 este…",
+   "subunitară",
+   [
+    "echiunitară",
+    "supraunitară",
+    "imposibilă"
+   ],
+   "1 < 2: numărătorul e mai mic, deci e mai mică decât un întreg.",
+   "🍕"
+  ],
+  [
+   "Cum citim fracția 2/3?",
+   "două treimi",
+   [
+    "trei doimi",
+    "două pătrimi",
+    "trei treimi"
+   ],
+   "Numitorul 3 dă numele părților: treimi.",
+   "📖"
+  ],
+  [
+   "Linia dintre numărător și numitor se numește…",
+   "linie de fracție",
+   [
+    "linie de scădere",
+    "linie dreaptă",
+    "paranteză"
+   ],
+   "Ea arată împărțirea întregului.",
+   "➖"
+  ],
+  [
+   "Care fracție este echiunitară?",
+   "6/6",
+   [
+    "1/6",
+    "7/6",
+    "6/7"
+   ],
+   "Numărătorul egal cu numitorul înseamnă un întreg.",
+   "⚪"
+  ],
+  [
+   "Care fracție este echiunitară?",
+   "5/5",
+   [
+    "1/5",
+    "6/5",
+    "5/6"
+   ],
+   "Numărătorul egal cu numitorul înseamnă un întreg.",
+   "⚪"
+  ],
+  [
+   "Numitorul unei fracții nu poate fi…",
+   "0",
+   [
+    "1",
+    "10",
+    "2"
+   ],
+   "Nu putem împărți întregul în zero părți.",
+   "🚫"
+  ],
+  [
+   "Părțile în care împărțim întregul trebuie să fie…",
+   "egale",
+   [
+    "diferite",
+    "mari",
+    "colorate"
+   ],
+   "Doar părțile egale formează fracții.",
+   "⚖️"
+  ],
+  [
+   "Care fracție este supraunitară?",
+   "5/4",
+   [
+    "4/5",
+    "4/4",
+    "1/4"
+   ],
+   "5 > 4, deci 5/4 e mai mare decât un întreg.",
+   "🔼"
+  ],
+  [
+   "Cum citim fracția 4/2?",
+   "patru doimi",
+   [
+    "două pătrimi",
+    "patru treimi",
+    "cinci doimi"
+   ],
+   "Numitorul 2 dă numele părților: doimi.",
+   "📖"
+  ],
+  [
+   "Fracția 7/7 este…",
+   "echiunitară",
+   [
+    "subunitară",
+    "supraunitară",
+    "imposibilă"
+   ],
+   "7 = 7: fracția este egală cu un întreg.",
+   "🍕"
+  ],
+  [
+   "Care fracție este supraunitară?",
+   "14/10",
+   [
+    "10/14",
+    "10/10",
+    "1/10"
+   ],
+   "14 > 10, deci 14/10 e mai mare decât un întreg.",
+   "🔼"
+  ],
+  [
+   "Care fracție este subunitară?",
+   "3/5",
+   [
+    "5/3",
+    "5/5",
+    "6/5"
+   ],
+   "3 < 5, deci 3/5 e mai mică decât un întreg.",
+   "🔽"
+  ],
+  [
+   "Care fracție este echiunitară?",
+   "8/8",
+   [
+    "1/8",
+    "9/8",
+    "8/9"
+   ],
+   "Numărătorul egal cu numitorul înseamnă un întreg.",
+   "⚪"
+  ],
+  [
+   "Fracția 19/9 este…",
+   "supraunitară",
+   [
+    "subunitară",
+    "echiunitară",
+    "imposibilă"
+   ],
+   "19 > 9: numărătorul e mai mare, deci e mai mare decât un întreg.",
+   "🍕"
+  ],
+  [
+   "Cum citim fracția 6/8?",
+   "șase optimi",
+   [
+    "opt șesimi",
+    "șase noimi",
+    "șapte optimi"
+   ],
+   "Numitorul 8 dă numele părților: optimi.",
+   "📖"
+  ],
+  [
+   "Pătrimile se mai numesc și…",
+   "sferturi",
+   [
+    "jumătăți",
+    "treimi",
+    "cincimi"
+   ],
+   "O pătrime este un sfert.",
+   "🍰"
+  ],
+  [
+   "Fracția 13/7 este…",
+   "supraunitară",
+   [
+    "subunitară",
+    "echiunitară",
+    "imposibilă"
+   ],
+   "13 > 7: numărătorul e mai mare, deci e mai mare decât un întreg.",
+   "🍕"
+  ],
+  [
+   "Fracția 7/5 este…",
+   "supraunitară",
+   [
+    "subunitară",
+    "echiunitară",
+    "imposibilă"
+   ],
+   "7 > 5: numărătorul e mai mare, deci e mai mare decât un întreg.",
+   "🍕"
+  ],
+  [
+   "Fracția 11/5 este…",
+   "supraunitară",
+   [
+    "subunitară",
+    "echiunitară",
+    "imposibilă"
+   ],
+   "11 > 5: numărătorul e mai mare, deci e mai mare decât un întreg.",
+   "🍕"
+  ],
+  [
+   "Care fracție este supraunitară?",
+   "12/8",
+   [
+    "8/12",
+    "8/8",
+    "1/8"
+   ],
+   "12 > 8, deci 12/8 e mai mare decât un întreg.",
+   "🔼"
+  ],
+  [
+   "Fracția 10/10 este…",
+   "echiunitară",
+   [
+    "subunitară",
+    "supraunitară",
+    "imposibilă"
+   ],
+   "10 = 10: fracția este egală cu un întreg.",
+   "🍕"
+  ],
+  [
+   "Cum citim fracția 9/10?",
+   "nouă zecimi",
+   [
+    "zece noimi",
+    "nouă noimi",
+    "zece zecimi"
+   ],
+   "Numitorul 10 dă numele părților: zecimi.",
+   "📖"
+  ],
+  [
+   "Care fracție este subunitară?",
+   "4/7",
+   [
+    "7/4",
+    "7/7",
+    "8/7"
+   ],
+   "4 < 7, deci 4/7 e mai mică decât un întreg.",
+   "🔽"
+  ],
+  [
+   "Cum citim fracția 5/4?",
+   "cinci pătrimi",
+   [
+    "patru cincimi",
+    "cinci cincimi",
+    "șase pătrimi"
+   ],
+   "Numitorul 4 dă numele părților: pătrimi.",
+   "📖"
+  ],
+  [
+   "Fracția 8/8 este…",
+   "echiunitară",
+   [
+    "subunitară",
+    "supraunitară",
+    "imposibilă"
+   ],
+   "8 = 8: fracția este egală cu un întreg.",
+   "🍕"
+  ],
+  [
+   "Care fracție este subunitară?",
+   "2/3",
+   [
+    "3/2",
+    "3/3",
+    "4/3"
+   ],
+   "2 < 3, deci 2/3 e mai mică decât un întreg.",
+   "🔽"
+  ],
+  [
+   "Care fracție este subunitară?",
+   "4/9",
+   [
+    "9/4",
+    "9/9",
+    "10/9"
+   ],
+   "4 < 9, deci 4/9 e mai mică decât un întreg.",
+   "🔽"
+  ],
+  [
+   "Fracția 1/4 este…",
+   "subunitară",
+   [
+    "echiunitară",
+    "supraunitară",
+    "imposibilă"
+   ],
+   "1 < 4: numărătorul e mai mic, deci e mai mică decât un întreg.",
+   "🍕"
+  ],
+  [
+   "Cum citim fracția 8/6?",
+   "opt șesimi",
+   [
+    "șase optimi",
+    "opt șeptimi",
+    "nouă șesimi"
+   ],
+   "Numitorul 6 dă numele părților: șesimi.",
+   "📖"
+  ],
+  [
+   "Care este numitorul fracției 1/2?",
+   "2",
+   [
+    "1",
+    "3",
+    "4"
+   ],
+   "Numitorul e sub linia de fracție: în câte părți egale am împărțit întregul.",
+   "🔢"
+  ],
+  [
+   "Fracția 2/2 este…",
+   "echiunitară",
+   [
+    "subunitară",
+    "supraunitară",
+    "imposibilă"
+   ],
+   "2 = 2: fracția este egală cu un întreg.",
+   "🍕"
+  ],
+  [
+   "Cum citim fracția 7/6?",
+   "șapte șesimi",
+   [
+    "șase șeptimi",
+    "șapte șeptimi",
+    "opt șesimi"
+   ],
+   "Numitorul 6 dă numele părților: șesimi.",
+   "📖"
+  ]
+ ],
+ "normal": [
+  [
+   "Compară 3/4 cu 1.",
+   "3/4 < 1",
+   [
+    "3/4 = 1",
+    "3/4 > 1",
+    "nu se poate compara"
+   ],
+   "Fracția este subunitară.",
+   "⚖️"
+  ],
+  [
+   "Compară 12/7 cu 1.",
+   "12/7 > 1",
+   [
+    "12/7 < 1",
+    "12/7 = 1",
+    "nu se poate compara"
+   ],
+   "Fracția este supraunitară.",
+   "⚖️"
+  ],
+  [
+   "Compară 5/6 cu 1.",
+   "5/6 < 1",
+   [
+    "5/6 = 1",
+    "5/6 > 1",
+    "nu se poate compara"
+   ],
+   "Fracția este subunitară.",
+   "⚖️"
+  ],
+  [
+   "Câte fracții echiunitare sunt în șirul: 6/5, 2/5, 12/5, 5/5?",
+   "1",
+   [
+    "2",
+    "3",
+    "0"
+   ],
+   "Comparăm fiecare numărător cu numitorul.",
+   "🔍"
+  ],
+  [
+   "Fiecare pizza e tăiată în 5 felii egale. S-au mâncat 8 felii. Ce fracție s-a mâncat?",
+   "8/5",
+   [
+    "8/10",
+    "5/8",
+    "3/5"
+   ],
+   "Numitorul vine de la un singur întreg (5 felii), deci 8/5.",
+   "🍰"
+  ],
+  [
+   "Câte fracții subunitare sunt în șirul: 9/5, 5/5, 1/5, 11/5?",
+   "1",
+   [
+    "2",
+    "3",
+    "0"
+   ],
+   "Comparăm fiecare numărător cu numitorul.",
+   "🔍"
+  ],
+  [
+   "Este 1/4 mai mare decât un întreg?",
+   "nu",
+   [
+    "da"
+   ],
+   "1 < 4, deci fracția este subunitară.",
+   "❔"
+  ],
+  [
+   "Fiecare pizza e tăiată în 9 felii egale. S-au mâncat 10 felii. Ce fracție s-a mâncat?",
+   "10/9",
+   [
+    "10/18",
+    "9/10",
+    "1/9"
+   ],
+   "Numitorul vine de la un singur întreg (9 felii), deci 10/9.",
+   "🍰"
+  ],
+  [
+   "Câți întregi înseamnă fracția 20/10?",
+   "2",
+   [
+    "20",
+    "10",
+    "3"
+   ],
+   "20 : 10 = 2 întregi.",
+   "🍫"
+  ],
+  [
+   "Fiecare tort e tăiat în 8 felii egale. S-au mâncat 9 felii. Ce fracție s-a mâncat?",
+   "9/8",
+   [
+    "9/16",
+    "8/9",
+    "1/8"
+   ],
+   "Numitorul vine de la un singur întreg (8 felii), deci 9/8.",
+   "🍰"
+  ],
+  [
+   "Câți întregi înseamnă fracția 28/7?",
+   "4",
+   [
+    "28",
+    "7",
+    "5"
+   ],
+   "28 : 7 = 4 întregi.",
+   "🍫"
+  ],
+  [
+   "Câte foi întregi îți trebuie ca să decupezi 3/2, dacă fiecare foaie o împarți în 2 părți egale?",
+   "2",
+   [
+    "1",
+    "3",
+    "4"
+   ],
+   "3 părți: o foaie dă 2; o foaie nu ajunge, deci trebuie 2.",
+   "📄"
+  ],
+  [
+   "Compară 5/3 cu 1.",
+   "5/3 > 1",
+   [
+    "5/3 < 1",
+    "5/3 = 1",
+    "nu se poate compara"
+   ],
+   "Fracția este supraunitară.",
+   "⚖️"
+  ],
+  [
+   "Câți întregi înseamnă fracția 12/4?",
+   "3",
+   [
+    "12",
+    "4",
+    "2"
+   ],
+   "12 : 4 = 3 întregi.",
+   "🍫"
+  ],
+  [
+   "Am colorat 2/8 dintr-o figură. Câte părți mai trebuie colorate ca să fie un întreg?",
+   "6",
+   [
+    "2",
+    "8",
+    "7"
+   ],
+   "Întregul are 8 părți: 8 − 2 = 6.",
+   "🎨"
+  ],
+  [
+   "Compară 5/7 cu 1.",
+   "5/7 < 1",
+   [
+    "5/7 = 1",
+    "5/7 > 1",
+    "nu se poate compara"
+   ],
+   "Fracția este subunitară.",
+   "⚖️"
+  ],
+  [
+   "Ce numărător face fracția ?/4 echiunitară?",
+   "4",
+   [
+    "3",
+    "5",
+    "1"
+   ],
+   "Echiunitară: numărătorul egal cu numitorul.",
+   "⚪"
+  ],
+  [
+   "Câte foi întregi îți trebuie ca să decupezi 16/7, dacă fiecare foaie o împarți în 7 părți egale?",
+   "3",
+   [
+    "2",
+    "16",
+    "4"
+   ],
+   "16 părți: o foaie dă 7; 2 foi nu ajung, deci trebuie 3.",
+   "📄"
+  ],
+  [
+   "Fiecare tort e tăiat în 4 felii egale. S-au mâncat 7 felii. Ce fracție s-a mâncat?",
+   "7/4",
+   [
+    "7/8",
+    "4/7",
+    "3/4"
+   ],
+   "Numitorul vine de la un singur întreg (4 felii), deci 7/4.",
+   "🍰"
+  ],
+  [
+   "Compară 13/10 cu 1.",
+   "13/10 > 1",
+   [
+    "13/10 < 1",
+    "13/10 = 1",
+    "nu se poate compara"
+   ],
+   "Fracția este supraunitară.",
+   "⚖️"
+  ],
+  [
+   "Compară 15/10 cu 1.",
+   "15/10 > 1",
+   [
+    "15/10 < 1",
+    "15/10 = 1",
+    "nu se poate compara"
+   ],
+   "Fracția este supraunitară.",
+   "⚖️"
+  ],
+  [
+   "Câți întregi înseamnă fracția 15/3?",
+   "5",
+   [
+    "15",
+    "3",
+    "6"
+   ],
+   "15 : 3 = 5 întregi.",
+   "🍫"
+  ],
+  [
+   "Compară 3/8 cu 1.",
+   "3/8 < 1",
+   [
+    "3/8 = 1",
+    "3/8 > 1",
+    "nu se poate compara"
+   ],
+   "Fracția este subunitară.",
+   "⚖️"
+  ],
+  [
+   "Câți întregi înseamnă fracția 40/10?",
+   "4",
+   [
+    "40",
+    "10",
+    "5"
+   ],
+   "40 : 10 = 4 întregi.",
+   "🍫"
+  ],
+  [
+   "Am colorat 1/3 dintr-o figură. Câte părți mai trebuie colorate ca să fie un întreg?",
+   "2",
+   [
+    "1",
+    "3",
+    "4"
+   ],
+   "Întregul are 3 părți: 3 − 1 = 2.",
+   "🎨"
+  ],
+  [
+   "Câte foi întregi îți trebuie ca să decupezi 16/6, dacă fiecare foaie o împarți în 6 părți egale?",
+   "3",
+   [
+    "2",
+    "16",
+    "4"
+   ],
+   "16 părți: o foaie dă 6; 2 foi nu ajung, deci trebuie 3.",
+   "📄"
+  ],
+  [
+   "Fiecare plăcintă e tăiată în 10 felii egale. S-au mâncat 15 felii. Ce fracție s-a mâncat?",
+   "15/10",
+   [
+    "15/20",
+    "10/15",
+    "5/10"
+   ],
+   "Numitorul vine de la un singur întreg (10 felii), deci 15/10.",
+   "🍰"
+  ],
+  [
+   "Ce numărător face fracția ?/6 echiunitară?",
+   "6",
+   [
+    "5",
+    "7",
+    "1"
+   ],
+   "Echiunitară: numărătorul egal cu numitorul.",
+   "⚪"
+  ],
+  [
+   "Am colorat 1/4 dintr-o figură. Câte părți mai trebuie colorate ca să fie un întreg?",
+   "3",
+   [
+    "1",
+    "4",
+    "2"
+   ],
+   "Întregul are 4 părți: 4 − 1 = 3.",
+   "🎨"
+  ],
+  [
+   "Câte fracții supraunitare sunt în șirul: 1/5, 5/5, 12/5, 8/5?",
+   "2",
+   [
+    "3",
+    "4",
+    "0"
+   ],
+   "Comparăm fiecare numărător cu numitorul.",
+   "🔍"
+  ],
+  [
+   "Am colorat 4/6 dintr-o figură. Câte părți mai trebuie colorate ca să fie un întreg?",
+   "2",
+   [
+    "4",
+    "6",
+    "3"
+   ],
+   "Întregul are 6 părți: 6 − 4 = 2.",
+   "🎨"
+  ],
+  [
+   "Ce numărător face fracția ?/10 echiunitară?",
+   "10",
+   [
+    "9",
+    "11",
+    "1"
+   ],
+   "Echiunitară: numărătorul egal cu numitorul.",
+   "⚪"
+  ],
+  [
+   "Fiecare plăcintă e tăiată în 10 felii egale. S-au mâncat 12 felii. Ce fracție s-a mâncat?",
+   "12/10",
+   [
+    "12/20",
+    "10/12",
+    "2/10"
+   ],
+   "Numitorul vine de la un singur întreg (10 felii), deci 12/10.",
+   "🍰"
+  ],
+  [
+   "Câți întregi înseamnă fracția 40/8?",
+   "5",
+   [
+    "40",
+    "8",
+    "6"
+   ],
+   "40 : 8 = 5 întregi.",
+   "🍫"
+  ],
+  [
+   "Câți întregi înseamnă fracția 30/10?",
+   "3",
+   [
+    "30",
+    "10",
+    "4"
+   ],
+   "30 : 10 = 3 întregi.",
+   "🍫"
+  ],
+  [
+   "Ce numărător face fracția ?/5 echiunitară?",
+   "5",
+   [
+    "4",
+    "6",
+    "1"
+   ],
+   "Echiunitară: numărătorul egal cu numitorul.",
+   "⚪"
+  ],
+  [
+   "Câte foi întregi îți trebuie ca să decupezi 11/4, dacă fiecare foaie o împarți în 4 părți egale?",
+   "3",
+   [
+    "2",
+    "11",
+    "4"
+   ],
+   "11 părți: o foaie dă 4; 2 foi nu ajung, deci trebuie 3.",
+   "📄"
+  ],
+  [
+   "Câte fracții supraunitare sunt în șirul: 5/5, 9/5, 3/5, 14/5?",
+   "2",
+   [
+    "3",
+    "4",
+    "0"
+   ],
+   "Comparăm fiecare numărător cu numitorul.",
+   "🔍"
+  ],
+  [
+   "Ce numărător face fracția ?/2 echiunitară?",
+   "2",
+   [
+    "1",
+    "3",
+    "4"
+   ],
+   "Echiunitară: numărătorul egal cu numitorul.",
+   "⚪"
+  ],
+  [
+   "Câte foi întregi îți trebuie ca să decupezi 11/7, dacă fiecare foaie o împarți în 7 părți egale?",
+   "2",
+   [
+    "1",
+    "11",
+    "3"
+   ],
+   "11 părți: o foaie dă 7; o foaie nu ajunge, deci trebuie 2.",
+   "📄"
+  ],
+  [
+   "Am colorat 2/9 dintr-o figură. Câte părți mai trebuie colorate ca să fie un întreg?",
+   "7",
+   [
+    "2",
+    "9",
+    "8"
+   ],
+   "Întregul are 9 părți: 9 − 2 = 7.",
+   "🎨"
+  ],
+  [
+   "Câte foi întregi îți trebuie ca să decupezi 7/3, dacă fiecare foaie o împarți în 3 părți egale?",
+   "3",
+   [
+    "2",
+    "7",
+    "4"
+   ],
+   "7 părți: o foaie dă 3; 2 foi nu ajung, deci trebuie 3.",
+   "📄"
+  ],
+  [
+   "Câte fracții subunitare sunt în șirul: 11/5, 3/5, 6/5, 5/5?",
+   "1",
+   [
+    "2",
+    "3",
+    "0"
+   ],
+   "Comparăm fiecare numărător cu numitorul.",
+   "🔍"
+  ],
+  [
+   "Câte fracții subunitare sunt în șirul: 5/5, 4/5, 11/5, 7/5?",
+   "1",
+   [
+    "2",
+    "3",
+    "0"
+   ],
+   "Comparăm fiecare numărător cu numitorul.",
+   "🔍"
+  ],
+  [
+   "Compară 6/4 cu 1.",
+   "6/4 > 1",
+   [
+    "6/4 < 1",
+    "6/4 = 1",
+    "nu se poate compara"
+   ],
+   "Fracția este supraunitară.",
+   "⚖️"
+  ],
+  [
+   "Câte foi întregi îți trebuie ca să decupezi 13/7, dacă fiecare foaie o împarți în 7 părți egale?",
+   "2",
+   [
+    "1",
+    "13",
+    "3"
+   ],
+   "13 părți: o foaie dă 7; o foaie nu ajunge, deci trebuie 2.",
+   "📄"
+  ],
+  [
+   "Fiecare plăcintă e tăiată în 5 felii egale. S-au mâncat 11 felii. Ce fracție s-a mâncat?",
+   "11/5",
+   [
+    "11/10",
+    "5/11",
+    "6/5"
+   ],
+   "Numitorul vine de la un singur întreg (5 felii), deci 11/5.",
+   "🍰"
+  ],
+  [
+   "Câți întregi înseamnă fracția 24/8?",
+   "3",
+   [
+    "24",
+    "8",
+    "4"
+   ],
+   "24 : 8 = 3 întregi.",
+   "🍫"
+  ],
+  [
+   "Câte fracții supraunitare sunt în șirul: 5/5, 7/5, 13/5, 2/5?",
+   "2",
+   [
+    "3",
+    "4",
+    "0"
+   ],
+   "Comparăm fiecare numărător cu numitorul.",
+   "🔍"
+  ],
+  [
+   "Este 8/6 mai mare decât un întreg?",
+   "da",
+   [
+    "nu"
+   ],
+   "8 > 6, deci fracția este supraunitară.",
+   "❔"
+  ],
+  [
+   "Compară 20/10 cu 1.",
+   "20/10 > 1",
+   [
+    "20/10 < 1",
+    "20/10 = 1",
+    "nu se poate compara"
+   ],
+   "Fracția este supraunitară.",
+   "⚖️"
+  ],
+  [
+   "Câte fracții supraunitare sunt în șirul: 2/5, 14/5, 5/5, 7/5?",
+   "2",
+   [
+    "3",
+    "4",
+    "0"
+   ],
+   "Comparăm fiecare numărător cu numitorul.",
+   "🔍"
+  ],
+  [
+   "Este 7/9 mai mare decât un întreg?",
+   "nu",
+   [
+    "da"
+   ],
+   "7 < 9, deci fracția este subunitară.",
+   "❔"
+  ],
+  [
+   "Compară 6/5 cu 1.",
+   "6/5 > 1",
+   [
+    "6/5 < 1",
+    "6/5 = 1",
+    "nu se poate compara"
+   ],
+   "Fracția este supraunitară.",
+   "⚖️"
+  ],
+  [
+   "Este 5/9 mai mare decât un întreg?",
+   "nu",
+   [
+    "da"
+   ],
+   "5 < 9, deci fracția este subunitară.",
+   "❔"
+  ],
+  [
+   "Am colorat 5/7 dintr-o figură. Câte părți mai trebuie colorate ca să fie un întreg?",
+   "2",
+   [
+    "5",
+    "7",
+    "3"
+   ],
+   "Întregul are 7 părți: 7 − 5 = 2.",
+   "🎨"
+  ],
+  [
+   "Câți întregi înseamnă fracția 20/4?",
+   "5",
+   [
+    "20",
+    "4",
+    "6"
+   ],
+   "20 : 4 = 5 întregi.",
+   "🍫"
+  ],
+  [
+   "Am colorat 3/6 dintr-o figură. Câte părți mai trebuie colorate ca să fie un întreg?",
+   "3",
+   [
+    "6",
+    "4",
+    "2"
+   ],
+   "Întregul are 6 părți: 6 − 3 = 3.",
+   "🎨"
+  ]
+ ],
+ "greu": [
+  [
+   "Care afirmație este adevărată?",
+   "3/6 < 6/6 < 12/6",
+   [
+    "12/6 < 6/6",
+    "3/6 > 6/6",
+    "6/6 > 12/6"
+   ],
+   "3/6 e subunitară, 12/6 e supraunitară.",
+   "⚖️"
+  ],
+  [
+   "Care afirmație este adevărată?",
+   "2/3 < 3/3 < 4/3",
+   [
+    "4/3 < 3/3",
+    "2/3 > 3/3",
+    "3/3 > 4/3"
+   ],
+   "2/3 e subunitară, 4/3 e supraunitară.",
+   "⚖️"
+  ],
+  [
+   "Matei spune că 20/10 nu e o fracție corectă, fiindcă „e mai mult decât un întreg”. Are dreptate?",
+   "nu, e o fracție supraunitară",
+   [
+    "da, nu există așa fracții",
+    "da, numitorul e prea mic",
+    "nu, e o fracție subunitară"
+   ],
+   "20/10 = 2 întregi; fracțiile supraunitare există.",
+   "🧐"
+  ],
+  [
+   "Matei spune că 12/4 nu e o fracție corectă, fiindcă „e mai mult decât un întreg”. Are dreptate?",
+   "nu, e o fracție supraunitară",
+   [
+    "da, nu există așa fracții",
+    "da, numitorul e prea mic",
+    "nu, e o fracție subunitară"
+   ],
+   "12/4 = 3 întregi; fracțiile supraunitare există.",
+   "🧐"
+  ],
+  [
+   "Care afirmație este adevărată?",
+   "3/5 < 5/5 < 9/5",
+   [
+    "9/5 < 5/5",
+    "3/5 > 5/5",
+    "5/5 > 9/5"
+   ],
+   "3/5 e subunitară, 9/5 e supraunitară.",
+   "⚖️"
+  ],
+  [
+   "Care este cel mai mic numărător pentru care ?/6 este supraunitară?",
+   "7",
+   [
+    "6",
+    "8",
+    "1"
+   ],
+   "Trebuie numărător mai mare decât 6: cel mai mic e 7.",
+   "🔢"
+  ],
+  [
+   "O sticlă are 2/3 plină. Câte treimi mai încap până se umple?",
+   "1",
+   [
+    "2",
+    "3",
+    "0"
+   ],
+   "Plină = 3/3; 3 − 2 = 1.",
+   "🍼"
+  ],
+  [
+   "Două pizza identice sunt tăiate fiecare în 5 felii. S-au mâncat 9 felii. Ce fracție dintr-o pizza s-a mâncat?",
+   "9/5",
+   [
+    "9/10",
+    "1/5",
+    "5/9"
+   ],
+   "Numitorul arată feliile unui singur întreg: 5.",
+   "🍕"
+  ],
+  [
+   "Câte minute înseamnă 17/10 dintr-o oră?",
+   "102",
+   [
+    "42",
+    "170",
+    "77"
+   ],
+   "O zecime de oră = 6 minute; 17 × 6 = 102.",
+   "⏰"
+  ],
+  [
+   "Fracția 9/5 înseamnă…",
+   "1 întreg și 4/5",
+   [
+    "2 întregi și 4/5",
+    "1 întreg și 3/5",
+    "9 întregi"
+   ],
+   "9 : 5 = 1 rest 4: 1 întreg și încă 4 cincimi.",
+   "🍫"
+  ],
+  [
+   "Fracția 8/5 înseamnă…",
+   "1 întreg și 3/5",
+   [
+    "2 întregi și 3/5",
+    "1 întreg și 4/5",
+    "8 întregi"
+   ],
+   "8 : 5 = 1 rest 3: 1 întreg și încă 3 cincimi.",
+   "🍫"
+  ],
+  [
+   "Fracția 9/6 înseamnă…",
+   "1 întreg și 3/6",
+   [
+    "2 întregi și 3/6",
+    "1 întreg și 4/6",
+    "9 întregi"
+   ],
+   "9 : 6 = 1 rest 3: 1 întreg și încă 3 șesimi.",
+   "🍫"
+  ],
+  [
+   "Matei spune că 16/8 nu e o fracție corectă, fiindcă „e mai mult decât un întreg”. Are dreptate?",
+   "nu, e o fracție supraunitară",
+   [
+    "da, nu există așa fracții",
+    "da, numitorul e prea mic",
+    "nu, e o fracție subunitară"
+   ],
+   "16/8 = 2 întregi; fracțiile supraunitare există.",
+   "🧐"
+  ],
+  [
+   "Care este cel mai mic numărător pentru care ?/10 este supraunitară?",
+   "11",
+   [
+    "10",
+    "12",
+    "1"
+   ],
+   "Trebuie numărător mai mare decât 10: cel mai mic e 11.",
+   "🔢"
+  ],
+  [
+   "Două pizza identice sunt tăiate fiecare în 7 felii. S-au mâncat 10 felii. Ce fracție dintr-o pizza s-a mâncat?",
+   "10/7",
+   [
+    "10/14",
+    "4/7",
+    "7/10"
+   ],
+   "Numitorul arată feliile unui singur întreg: 7.",
+   "🍕"
+  ],
+  [
+   "Avem mere tăiate în jumătăți. Ca să avem 3/2, câte fructe întregi trebuie să tăiem cel puțin?",
+   "2",
+   [
+    "1",
+    "3",
+    "4"
+   ],
+   "Un fruct dă 2 bucăți; pentru 3 bucăți trebuie 2 fructe.",
+   "🍊"
+  ],
+  [
+   "Câte minute înseamnă 7/4 dintr-o oră?",
+   "105",
+   [
+    "45",
+    "70",
+    "67"
+   ],
+   "O pătrime de oră = 15 minute; 7 × 15 = 105.",
+   "⏰"
+  ],
+  [
+   "Fracția 15/6 înseamnă…",
+   "2 întregi și 3/6",
+   [
+    "3 întregi și 3/6",
+    "2 întregi și 4/6",
+    "15 întregi"
+   ],
+   "15 : 6 = 2 rest 3: 2 întregi și încă 3 șesimi.",
+   "🍫"
+  ],
+  [
+   "Câte fracții supraunitare sunt printre: 7/7, 7/1, 8/7, 1/7?",
+   "2",
+   [
+    "3",
+    "1",
+    "4"
+   ],
+   "Supraunitară: numărătorul mai mare decât numitorul.",
+   "🔍"
+  ],
+  [
+   "Care este cel mai mare numărător pentru care ?/4 este subunitară?",
+   "3",
+   [
+    "4",
+    "2",
+    "1"
+   ],
+   "Trebuie numărător mai mic decât 4: cel mai mare e 3.",
+   "🔢"
+  ],
+  [
+   "Care este cel mai mare numărător pentru care ?/7 este subunitară?",
+   "6",
+   [
+    "7",
+    "5",
+    "1"
+   ],
+   "Trebuie numărător mai mic decât 7: cel mai mare e 6.",
+   "🔢"
+  ],
+  [
+   "Câte minute înseamnă 10/6 dintr-o oră?",
+   "100",
+   [
+    "40",
+    "70",
+    "110"
+   ],
+   "O șesime de oră = 10 minute; 10 × 10 = 100.",
+   "⏰"
+  ],
+  [
+   "Avem mere tăiate în jumătăți. Ca să avem 5/2, câte fructe întregi trebuie să tăiem cel puțin?",
+   "3",
+   [
+    "2",
+    "5",
+    "4"
+   ],
+   "Un fruct dă 2 bucăți; pentru 5 bucăți trebuie 3 fructe.",
+   "🍊"
+  ],
+  [
+   "Fracția 14/5 înseamnă…",
+   "2 întregi și 4/5",
+   [
+    "3 întregi și 4/5",
+    "2 întregi și 3/5",
+    "14 întregi"
+   ],
+   "14 : 5 = 2 rest 4: 2 întregi și încă 4 cincimi.",
+   "🍫"
+  ],
+  [
+   "Fracția 14/4 înseamnă…",
+   "3 întregi și 2/4",
+   [
+    "4 întregi și 2/4",
+    "3 întregi și 3/4",
+    "14 întregi"
+   ],
+   "14 : 4 = 3 rest 2: 3 întregi și încă 2 pătrimi.",
+   "🍫"
+  ],
+  [
+   "Câte minute înseamnă 7/6 dintr-o oră?",
+   "70",
+   [
+    "10",
+    "67",
+    "71"
+   ],
+   "O șesime de oră = 10 minute; 7 × 10 = 70.",
+   "⏰"
+  ],
+  [
+   "Care este cel mai mic numărător pentru care ?/4 este supraunitară?",
+   "5",
+   [
+    "4",
+    "6",
+    "1"
+   ],
+   "Trebuie numărător mai mare decât 4: cel mai mic e 5.",
+   "🔢"
+  ],
+  [
+   "Câte fracții supraunitare sunt printre: 5/3, 3/1, 3/3, 1/3?",
+   "2",
+   [
+    "3",
+    "1",
+    "4"
+   ],
+   "Supraunitară: numărătorul mai mare decât numitorul.",
+   "🔍"
+  ],
+  [
+   "Câte fracții supraunitare sunt printre: 8/8, 14/8, 8/5, 5/8?",
+   "2",
+   [
+    "3",
+    "1",
+    "4"
+   ],
+   "Supraunitară: numărătorul mai mare decât numitorul.",
+   "🔍"
+  ],
+  [
+   "O sticlă are 3/9 plină. Câte noimi mai încap până se umple?",
+   "6",
+   [
+    "3",
+    "9",
+    "7"
+   ],
+   "Plină = 9/9; 9 − 3 = 6.",
+   "🍼"
+  ],
+  [
+   "Două pizza identice sunt tăiate fiecare în 4 felii. S-au mâncat 7 felii. Ce fracție dintr-o pizza s-a mâncat?",
+   "7/4",
+   [
+    "7/8",
+    "1/4",
+    "4/7"
+   ],
+   "Numitorul arată feliile unui singur întreg: 4.",
+   "🍕"
+  ],
+  [
+   "Câte minute înseamnă 4/3 dintr-o oră?",
+   "80",
+   [
+    "20",
+    "40",
+    "64"
+   ],
+   "O treime de oră = 20 minute; 4 × 20 = 80.",
+   "⏰"
+  ],
+  [
+   "Fracția 16/6 înseamnă…",
+   "2 întregi și 4/6",
+   [
+    "3 întregi și 4/6",
+    "2 întregi și 5/6",
+    "16 întregi"
+   ],
+   "16 : 6 = 2 rest 4: 2 întregi și încă 4 șesimi.",
+   "🍫"
+  ],
+  [
+   "Matei spune că 27/9 nu e o fracție corectă, fiindcă „e mai mult decât un întreg”. Are dreptate?",
+   "nu, e o fracție supraunitară",
+   [
+    "da, nu există așa fracții",
+    "da, numitorul e prea mic",
+    "nu, e o fracție subunitară"
+   ],
+   "27/9 = 3 întregi; fracțiile supraunitare există.",
+   "🧐"
+  ],
+  [
+   "Fracția 11/3 înseamnă…",
+   "3 întregi și 2/3",
+   [
+    "4 întregi și 2/3",
+    "3 întregi și 1/3",
+    "11 întregi"
+   ],
+   "11 : 3 = 3 rest 2: 3 întregi și încă 2 treimi.",
+   "🍫"
+  ],
+  [
+   "Câte fracții supraunitare sunt printre: 2/3, 3/3, 3/2, 6/3?",
+   "2",
+   [
+    "3",
+    "1",
+    "4"
+   ],
+   "Supraunitară: numărătorul mai mare decât numitorul.",
+   "🔍"
+  ],
+  [
+   "Câte minute înseamnă 7/5 dintr-o oră?",
+   "84",
+   [
+    "24",
+    "70",
+    "67"
+   ],
+   "O cincime de oră = 12 minute; 7 × 12 = 84.",
+   "⏰"
+  ],
+  [
+   "Care afirmație este adevărată?",
+   "8/6 > 1 > 4/6",
+   [
+    "4/6 > 1 > 8/6",
+    "8/6 < 1",
+    "4/6 = 1"
+   ],
+   "4/6 e subunitară, 8/6 e supraunitară.",
+   "⚖️"
+  ],
+  [
+   "Care afirmație este adevărată?",
+   "2/7 < 7/7 < 10/7",
+   [
+    "10/7 < 7/7",
+    "2/7 > 7/7",
+    "7/7 > 10/7"
+   ],
+   "2/7 e subunitară, 10/7 e supraunitară.",
+   "⚖️"
+  ],
+  [
+   "Care afirmație este adevărată?",
+   "12/7 > 1 > 6/7",
+   [
+    "6/7 > 1 > 12/7",
+    "12/7 < 1",
+    "6/7 = 1"
+   ],
+   "6/7 e subunitară, 12/7 e supraunitară.",
+   "⚖️"
+  ],
+  [
+   "Câte fracții supraunitare sunt printre: 1/4, 6/4, 4/4, 4/1?",
+   "2",
+   [
+    "3",
+    "1",
+    "4"
+   ],
+   "Supraunitară: numărătorul mai mare decât numitorul.",
+   "🔍"
+  ],
+  [
+   "O sticlă are 4/8 plină. Câte optimi mai încap până se umple?",
+   "4",
+   [
+    "8",
+    "5",
+    "3"
+   ],
+   "Plină = 8/8; 8 − 4 = 4.",
+   "🍼"
+  ],
+  [
+   "Fracția 5/4 înseamnă…",
+   "1 întreg și 1/4",
+   [
+    "2 întregi și 1/4",
+    "1 întreg și 2/4",
+    "5 întregi"
+   ],
+   "5 : 4 = 1 rest 1: 1 întreg și încă 1 pătrime.",
+   "🍫"
+  ],
+  [
+   "Câte minute înseamnă 8/4 dintr-o oră?",
+   "120",
+   [
+    "60",
+    "80",
+    "68"
+   ],
+   "O pătrime de oră = 15 minute; 8 × 15 = 120.",
+   "⏰"
+  ],
+  [
+   "Avem portocale tăiate în sferturi. Ca să avem 9/4, câte fructe întregi trebuie să tăiem cel puțin?",
+   "3",
+   [
+    "2",
+    "9",
+    "4"
+   ],
+   "Un fruct dă 4 bucăți; pentru 9 bucăți trebuie 3 fructe.",
+   "🍊"
+  ],
+  [
+   "Care este cel mai mic numărător pentru care ?/3 este supraunitară?",
+   "4",
+   [
+    "3",
+    "5",
+    "1"
+   ],
+   "Trebuie numărător mai mare decât 3: cel mai mic e 4.",
+   "🔢"
+  ],
+  [
+   "Care afirmație este adevărată?",
+   "8/5 > 1 > 2/5",
+   [
+    "2/5 > 1 > 8/5",
+    "8/5 < 1",
+    "2/5 = 1"
+   ],
+   "2/5 e subunitară, 8/5 e supraunitară.",
+   "⚖️"
+  ],
+  [
+   "Fracția 7/3 înseamnă…",
+   "2 întregi și 1/3",
+   [
+    "3 întregi și 1/3",
+    "2 întregi și 2/3",
+    "7 întregi"
+   ],
+   "7 : 3 = 2 rest 1: 2 întregi și încă 1 treime.",
+   "🍫"
+  ],
+  [
+   "Care afirmație este adevărată?",
+   "10/7 > 1 > 5/7",
+   [
+    "5/7 > 1 > 10/7",
+    "10/7 < 1",
+    "5/7 = 1"
+   ],
+   "5/7 e subunitară, 10/7 e supraunitară.",
+   "⚖️"
+  ],
+  [
+   "Care este cel mai mic numărător pentru care ?/7 este supraunitară?",
+   "8",
+   [
+    "7",
+    "9",
+    "1"
+   ],
+   "Trebuie numărător mai mare decât 7: cel mai mic e 8.",
+   "🔢"
+  ],
+  [
+   "O sticlă are 5/6 plină. Câte șesimi mai încap până se umple?",
+   "1",
+   [
+    "5",
+    "6",
+    "2"
+   ],
+   "Plină = 6/6; 6 − 5 = 1.",
+   "🍼"
+  ],
+  [
+   "Două pizza identice sunt tăiate fiecare în 4 felii. S-au mâncat 5 felii. Ce fracție dintr-o pizza s-a mâncat?",
+   "5/4",
+   [
+    "5/8",
+    "3/4",
+    "4/5"
+   ],
+   "Numitorul arată feliile unui singur întreg: 4.",
+   "🍕"
+  ],
+  [
+   "Două pizza identice sunt tăiate fiecare în 8 felii. S-au mâncat 15 felii. Ce fracție dintr-o pizza s-a mâncat?",
+   "15/8",
+   [
+    "15/16",
+    "1/8",
+    "8/15"
+   ],
+   "Numitorul arată feliile unui singur întreg: 8.",
+   "🍕"
+  ],
+  [
+   "Care afirmație este adevărată?",
+   "9/6 > 1 > 1/6",
+   [
+    "1/6 > 1 > 9/6",
+    "9/6 < 1",
+    "1/6 = 1"
+   ],
+   "1/6 e subunitară, 9/6 e supraunitară.",
+   "⚖️"
+  ],
+  [
+   "Fracția 17/5 înseamnă…",
+   "3 întregi și 2/5",
+   [
+    "4 întregi și 2/5",
+    "3 întregi și 3/5",
+    "17 întregi"
+   ],
+   "17 : 5 = 3 rest 2: 3 întregi și încă 2 cincimi.",
+   "🍫"
+  ],
+  [
+   "Avem portocale tăiate în sferturi. Ca să avem 6/4, câte fructe întregi trebuie să tăiem cel puțin?",
+   "2",
+   [
+    "1",
+    "6",
+    "3"
+   ],
+   "Un fruct dă 4 bucăți; pentru 6 bucăți trebuie 2 fructe.",
+   "🍊"
+  ],
+  [
+   "Câte fracții supraunitare sunt printre: 2/3, 3/2, 5/3, 3/3?",
+   "2",
+   [
+    "3",
+    "1",
+    "4"
+   ],
+   "Supraunitară: numărătorul mai mare decât numitorul.",
+   "🔍"
+  ],
+  [
+   "Avem portocale tăiate în sferturi. Ca să avem 11/4, câte fructe întregi trebuie să tăiem cel puțin?",
+   "3",
+   [
+    "2",
+    "11",
+    "4"
+   ],
+   "Un fruct dă 4 bucăți; pentru 11 bucăți trebuie 3 fructe.",
+   "🍊"
+  ]
+ ]
+}

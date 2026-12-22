@@ -1,0 +1,1672 @@
+{
+ "id": "4-romana-harta-si-planul",
+ "titlu": "Harta și planul simplu de oraș; traseul turistic",
+ "clasa": 4,
+ "materie": "romana",
+ "usor": [
+  [
+   "Ce arată harta?",
+   "un loc mare",
+   [
+    "o singură casă, desenată în amănunt",
+    "doar o stradă scurtă din cartier",
+    "o clasă de la școală"
+   ],
+   "Harta arată o țară, un județ, munți, râuri."
+  ],
+  [
+   "Ce arată planul unui oraș?",
+   "un loc mic, în amănunt",
+   [
+    "o țară întreagă, cu toți munții",
+    "tot pământul, cu oceanele lui",
+    "cerul cu stelele de noapte"
+   ],
+   "Planul arată în amănunt un loc mic."
+  ],
+  [
+   "Ce folosești ca să găsești muzeul într-un oraș necunoscut?",
+   "planul orașului",
+   [
+    "harta țării, cu munți și râuri",
+    "un afiș de la cinematograf",
+    "o rețetă de prăjitură"
+   ],
+   "Planul arată străzile și clădirile."
+  ],
+  [
+   "Vrei să afli prin ce județe trece un râu mare. Ce folosești?",
+   "harta",
+   [
+    "planul școlii, cu sălile de clasă",
+    "planul unui cartier mic",
+    "orarul clasei tale"
+   ],
+   "Harta arată locuri mari, ca județele."
+  ],
+  [
+   "Cum arată planul un oraș?",
+   "văzut de sus",
+   [
+    "văzut din lateral, de pe stradă",
+    "văzut de sub pământ",
+    "văzut din interiorul caselor"
+   ],
+   "Ca de o pasăre, de sus."
+  ],
+  [
+   "Ce fel de text este un plan de oraș?",
+   "text funcțional",
+   [
+    "poveste",
+    "poezie",
+    "basm"
+   ],
+   "Îl folosim ca să găsim drumul."
+  ],
+  [
+   "Ce înseamnă căsuța care explică semnele de pe plan?",
+   "legenda",
+   [
+    "titlul",
+    "scara",
+    "indexul"
+   ],
+   "Legenda explică semnele."
+  ],
+  [
+   "Ce arată săgeata cu litera N?",
+   "nordul",
+   [
+    "numele orașului",
+    "numărul străzii",
+    "noaptea"
+   ],
+   "N înseamnă nord."
+  ],
+  [
+   "Unde este de obicei nordul pe un plan?",
+   "sus",
+   [
+    "jos",
+    "la stânga",
+    "la dreapta"
+   ],
+   "Nordul e de obicei sus."
+  ],
+  [
+   "Unde este sudul pe un plan?",
+   "jos",
+   [
+    "sus",
+    "la dreapta",
+    "la stânga"
+   ],
+   "Sudul e opus nordului: jos."
+  ],
+  [
+   "Unde este estul pe un plan?",
+   "la dreapta",
+   [
+    "la stânga",
+    "jos",
+    "sus"
+   ],
+   "Estul e la dreapta."
+  ],
+  [
+   "Unde este vestul pe un plan?",
+   "la stânga",
+   [
+    "la dreapta",
+    "sus",
+    "jos"
+   ],
+   "Vestul e la stânga."
+  ],
+  [
+   "Ce punct cardinal este opus nordului?",
+   "sudul",
+   [
+    "estul",
+    "vestul",
+    "nordul"
+   ],
+   "Nordul și sudul sunt opuse."
+  ],
+  [
+   "Ce punct cardinal este opus estului?",
+   "vestul",
+   [
+    "nordul",
+    "sudul",
+    "estul"
+   ],
+   "Estul și vestul sunt opuse."
+  ],
+  [
+   "Unde răsare soarele, cam?",
+   "în est",
+   [
+    "în vest",
+    "în nord",
+    "în sud"
+   ],
+   "Soarele răsare cam în est."
+  ],
+  [
+   "Unde apune soarele, cam?",
+   "în vest",
+   [
+    "în est",
+    "în nord",
+    "în sud"
+   ],
+   "Soarele apune cam în vest."
+  ],
+  [
+   "Râul Limpede curge prin partea de jos a planului. În ce parte a orașului este?",
+   "în sud",
+   [
+    "în nord",
+    "în est",
+    "în vest"
+   ],
+   "Jos pe plan înseamnă sud."
+  ],
+  [
+   "Școala este jos pe plan. În ce parte a orașului este?",
+   "în sud",
+   [
+    "în nord",
+    "în vest",
+    "în est"
+   ],
+   "Jos este sudul."
+  ],
+  [
+   "Cum se numesc semnele mici de pe plan?",
+   "semne convenționale",
+   [
+    "semne de punctuație",
+    "semne de circulație",
+    "semne de mirare"
+   ],
+   "Semnele convenționale sunt explicate în legendă."
+  ],
+  [
+   "Ce înseamnă cuvântul „convențional”?",
+   "stabilit de comun acord",
+   [
+    "desenat foarte frumos",
+    "scris cu litere mari",
+    "inventat de fiecare"
+   ],
+   "Toți îi dau același înțeles."
+  ],
+  [
+   "Ce arată semnul cu trenul pe plan?",
+   "gara",
+   [
+    "muzeul",
+    "biblioteca",
+    "parcul"
+   ],
+   "Trenul arată gara."
+  ],
+  [
+   "Ce arată semnul cu cărți pe plan?",
+   "biblioteca",
+   [
+    "gara",
+    "spitalul",
+    "piața"
+   ],
+   "Cărțile arată biblioteca."
+  ],
+  [
+   "Ce arată semnul cu coloane pe plan?",
+   "muzeul",
+   [
+    "gara",
+    "parcul",
+    "podul"
+   ],
+   "Coloanele arată muzeul."
+  ],
+  [
+   "Ce arată culoarea albastră pe plan?",
+   "apa",
+   [
+    "parcul",
+    "străzile",
+    "clădirile"
+   ],
+   "Albastrul e râul sau lacul."
+  ],
+  [
+   "Ce arată culoarea verde pe plan?",
+   "parcul",
+   [
+    "râul",
+    "strada",
+    "gara"
+   ],
+   "Verdele arată parcul."
+  ],
+  [
+   "Ce arată benzile gri pe plan?",
+   "străzile",
+   [
+    "râurile",
+    "parcurile",
+    "munții"
+   ],
+   "Străzile sunt benzi gri, cu numele scrise pe ele."
+  ],
+  [
+   "Ce este un traseu turistic?",
+   "un drum ales prin locuri de văzut",
+   [
+    "o stradă oarecare, fără nimic",
+    "un tren care pleacă din gară",
+    "o hartă a întregii țări"
+   ],
+   "Trece pe la locurile de văzut."
+  ],
+  [
+   "Cum se desenează traseul turistic pe plan?",
+   "cu linie punctată și opriri numerotate",
+   [
+    "cu un cerc mare roșu",
+    "cu stele aurii",
+    "doar cu cuvinte, fără desen"
+   ],
+   "Linia punctată arată drumul."
+  ],
+  [
+   "De unde pornește traseul din Orășelul cu Tei?",
+   "de la gară",
+   [
+    "de la pod",
+    "de la muzeu",
+    "de la parc"
+   ],
+   "Prima oprire e gara."
+  ],
+  [
+   "Unde se termină traseul din Orășelul cu Tei?",
+   "la podul de piatră",
+   [
+    "la gară",
+    "la muzeu",
+    "la biserică"
+   ],
+   "A cincea oprire: podul de piatră."
+  ],
+  [
+   "Care este oprirea a doua a traseului?",
+   "muzeul",
+   [
+    "gara",
+    "podul",
+    "fântâna"
+   ],
+   "Gara, apoi muzeul."
+  ],
+  [
+   "Care este oprirea dinaintea parcului?",
+   "biserica",
+   [
+    "gara",
+    "podul",
+    "muzeul"
+   ],
+   "Muzeul, biserica, apoi parcul."
+  ],
+  [
+   "Ce este în parc, la oprirea a patra?",
+   "fântâna",
+   [
+    "gara",
+    "muzeul",
+    "podul"
+   ],
+   "Oprirea a patra: fântâna din parc."
+  ],
+  [
+   "Ce cuvinte arată ultima oprire a traseului?",
+   "la final",
+   [
+    "mai întâi",
+    "apoi",
+    "după aceea"
+   ],
+   "„La final” arată sfârșitul."
+  ],
+  [
+   "Ce cuvinte arată prima oprire?",
+   "mai întâi",
+   [
+    "la final",
+    "în sfârșit",
+    "la urmă"
+   ],
+   "„Mai întâi” arată începutul."
+  ],
+  [
+   "Ce este un reper?",
+   "un loc ușor de recunoscut",
+   [
+    "un semn de punctuație de pe plan",
+    "numele unei străzi lungi",
+    "orice casă de pe stradă"
+   ],
+   "Turnul cu ceas e un reper."
+  ],
+  [
+   "Care este un reper bun pe drum?",
+   "turnul cu ceas",
+   [
+    "o pietricică de pe trotuar",
+    "o frunză căzută",
+    "o mașină parcată"
+   ],
+   "Turnul e ușor de recunoscut și nu se mută."
+  ],
+  [
+   "Ce arată scara unui plan?",
+   "cât înseamnă în realitate ce vedem",
+   [
+    "cât de înaltă e clădirea",
+    "cât costă planul",
+    "câte străzi are orașul"
+   ],
+   "Scara leagă desenul de realitate."
+  ],
+  [
+   "Ce este indexul unui plan?",
+   "lista locurilor cu pătratul lor",
+   [
+    "lista semnelor cu înțelesul lor",
+    "lista străzilor cu prețuri",
+    "numele celui care a desenat planul"
+   ],
+   "Cauți numele și afli pătratul."
+  ],
+  [
+   "Cum sunt ordonate locurile în index?",
+   "alfabetic",
+   [
+    "după mărime",
+    "după culoare",
+    "la întâmplare"
+   ],
+   "Indexul e în ordine alfabetică."
+  ],
+  [
+   "În ce pătrat e muzeul, dacă e în coloana B și pe rândul 1?",
+   "B1",
+   [
+    "1B și C",
+    "A1",
+    "B2"
+   ],
+   "Litera coloanei și cifra rândului."
+  ],
+  [
+   "Ce au coloanele rețelei de pătrate?",
+   "litere",
+   [
+    "cifre",
+    "culori",
+    "desene"
+   ],
+   "Coloanele: A, B, C."
+  ],
+  [
+   "Ce au rândurile rețelei de pătrate?",
+   "cifre",
+   [
+    "litere",
+    "culori",
+    "nume"
+   ],
+   "Rândurile: 1, 2, 3."
+  ],
+  [
+   "Ce faci pe un traseu adevărat, pentru siguranță?",
+   "merg cu un adult",
+   [
+    "merg singur, noaptea",
+    "traversez oriunde",
+    "las planul acasă"
+   ],
+   "Mergi cu un adult și ții planul la îndemână."
+  ],
+  [
+   "Unde traversăm strada?",
+   "pe trecerea de pietoni",
+   [
+    "oriunde e liber",
+    "pe la colțul străzii",
+    "printre mașini"
+   ],
+   "Doar pe trecerea de pietoni."
+  ],
+  [
+   "Ce este un marcaj turistic?",
+   "un semn pictat pe traseul de munte",
+   [
+    "un semn de pe plan, din legendă",
+    "o săgeată pe asfalt",
+    "un afiș de la muzeu"
+   ],
+   "Bandă roșie, cruce albastră, punct galben."
+  ],
+  [
+   "Unde găsim marcajele turistice?",
+   "pe copaci și pe pietre",
+   [
+    "pe tavanul casei",
+    "în caiet",
+    "pe ecranul televizorului"
+   ],
+   "Sunt pictate pe un fond alb, pe traseu."
+  ],
+  [
+   "Ai pornit pe traseul cu cruce albastră. Ce faci la o răscruce?",
+   "urmez tot crucea albastră",
+   [
+    "urmez banda roșie, e mai frumoasă",
+    "aleg drumul la întâmplare",
+    "mă întorc acasă"
+   ],
+   "Urmezi mereu același semn."
+  ],
+  [
+   "Ce clădire se află pe Strada Gării, între Strada Mare și Strada Teilor?",
+   "biblioteca",
+   [
+    "gara",
+    "muzeul",
+    "școala"
+   ],
+   "Biblioteca, după legenda planului."
+  ],
+  [
+   "Pe ce stradă coboară turistul spre pod?",
+   "Strada Gării",
+   [
+    "Strada Mare",
+    "Strada Școlii",
+    "Strada Teilor"
+   ],
+   "Pe Strada Gării se ajunge la râu."
+  ],
+  [
+   "Ce se citește întâi pe un plan?",
+   "titlul",
+   [
+    "legenda",
+    "indexul",
+    "scara"
+   ],
+   "Titlul spune ce loc arată planul."
+  ],
+  [
+   "Cum se mișcă privirea când citim un plan?",
+   "peste tot",
+   [
+    "doar de la stânga la dreapta",
+    "doar de sus în jos",
+    "doar pe primul rând"
+   ],
+   "Căutăm peste tot, nu ca într-o poveste."
+  ],
+  [
+   "Ce înseamnă litera S pe o busolă?",
+   "sud",
+   [
+    "stânga, partea de lângă mâna stângă",
+    "strada principală a orașului",
+    "soare, locul unde răsare"
+   ],
+   "S vine de la sud."
+  ],
+  [
+   "Ce înseamnă litera E pe o busolă?",
+   "est",
+   [
+    "ezitare, când nu știi drumul",
+    "etajul unei clădiri",
+    "eroare, o greșeală pe plan"
+   ],
+   "E vine de la est."
+  ],
+  [
+   "Ce înseamnă litera V pe o busolă?",
+   "vest",
+   [
+    "vale, o formă de relief",
+    "verde, culoarea parcului",
+    "vânt puternic de iarnă"
+   ],
+   "V vine de la vest."
+  ]
+ ],
+ "normal": [
+  [
+   "Cum spui unde este școala din Orășelul cu Tei?",
+   "pe Strada Școlii, între Strada Mare și Strada Teilor",
+   [
+    "lângă un copac mare, dar nu știu unde",
+    "undeva în oraș, aproape de ceva",
+    "departe de tot, în alt oraș"
+   ],
+   "Folosim strada și vecinii."
+  ],
+  [
+   "Ce aflăm din „școala este la vest de parc”?",
+   "școala e în stânga parcului, pe plan",
+   [
+    "școala e în dreapta parcului",
+    "școala e sub parc",
+    "școala e chiar în parc"
+   ],
+   "Vestul e la stânga."
+  ],
+  [
+   "Latura unui pătrat de pe plan înseamnă 200 de metri. Teatrul e la două pătrate deasupra autogării. Câți metri sunt între ele?",
+   "400 de metri",
+   [
+    "200 de metri",
+    "600 de metri",
+    "2 metri"
+   ],
+   "2 × 200 = 400 de metri."
+  ],
+  [
+   "Latura unui pătrat înseamnă 200 de metri. Câți metri înseamnă trei pătrate?",
+   "600 de metri",
+   [
+    "300 de metri",
+    "200 de metri",
+    "900 de metri"
+   ],
+   "3 × 200 = 600."
+  ],
+  [
+   "Latura unui pătrat înseamnă 200 de metri. Câte pătrate înseamnă 1 kilometru?",
+   "5",
+   [
+    "10",
+    "2",
+    "50"
+   ],
+   "1 000 : 200 = 5."
+  ],
+  [
+   "Pe un plan, 1 cm înseamnă 100 m. Câți metri înseamnă 4 cm?",
+   "400 m",
+   [
+    "40 m",
+    "104 m",
+    "4 000 m"
+   ],
+   "4 × 100 = 400."
+  ],
+  [
+   "Pe un plan, 1 cm înseamnă 50 m. Câți metri înseamnă 6 cm?",
+   "300 m",
+   [
+    "56 m",
+    "600 m",
+    "250 m"
+   ],
+   "6 × 50 = 300."
+  ],
+  [
+   "Ce pătrat e în colțul din stânga sus al rețelei?",
+   "A1",
+   [
+    "C1",
+    "A3",
+    "C3"
+   ],
+   "Prima coloană și primul rând."
+  ],
+  [
+   "Ce pătrat e în colțul din dreapta jos, la o rețea cu A, B, C și 1, 2, 3?",
+   "C3",
+   [
+    "A3",
+    "C1",
+    "A1"
+   ],
+   "Ultima coloană și ultimul rând."
+  ],
+  [
+   "Autogara e în C3. În ce parte a orașului e?",
+   "în sud-est",
+   [
+    "în nord-vest",
+    "în nord-est",
+    "în sud-vest"
+   ],
+   "C e la dreapta (est), 3 jos (sud)."
+  ],
+  [
+   "Muzeul e în B1. În ce parte a orașului e?",
+   "în nord, la mijloc",
+   [
+    "în sud, la mijloc",
+    "în vest, jos",
+    "în est, jos"
+   ],
+   "B e la mijloc, 1 e sus (nord)."
+  ],
+  [
+   "Ce pătrat e chiar la nord de B2?",
+   "B1",
+   [
+    "B3",
+    "A2",
+    "C2"
+   ],
+   "Nordul e sus: un rând mai sus."
+  ],
+  [
+   "Ce pătrat e chiar la est de A2?",
+   "B2",
+   [
+    "A1",
+    "A3",
+    "C3"
+   ],
+   "Estul e la dreapta: o coloană mai la dreapta."
+  ],
+  [
+   "Ce pătrat e chiar la sud de C1?",
+   "C2",
+   [
+    "C3",
+    "B1",
+    "B2"
+   ],
+   "Sudul e jos: un rând mai jos."
+  ],
+  [
+   "Ce pătrat e chiar la vest de C3?",
+   "B3",
+   [
+    "C2",
+    "A3",
+    "B2"
+   ],
+   "Vestul e la stânga: o coloană mai la stânga."
+  ],
+  [
+   "De ce e util indexul unui plan mare?",
+   "găsești repede un loc",
+   [
+    "arată culoarea fiecărei străzi",
+    "spune cât costă biletul",
+    "arată vremea de mâine"
+   ],
+   "Cauți numele și afli pătratul."
+  ],
+  [
+   "Ce urmează în traseul Orășelului cu Tei după biserica veche?",
+   "parcul, la fântână",
+   [
+    "gara",
+    "muzeul",
+    "podul de piatră"
+   ],
+   "Coborâm pe Strada Școlii, apoi intrăm în parc."
+  ],
+  [
+   "Care este ordinea opririlor din traseul Orășelului cu Tei?",
+   "gară, muzeu, biserică, fântână, pod",
+   [
+    "pod, fântână, biserică, muzeu, gară",
+    "muzeu, gară, pod, fântână, biserică",
+    "gară, pod, muzeu, biserică, fântână"
+   ],
+   "Opririle sunt numerotate de la 1 la 5."
+  ],
+  [
+   "Pe ce stradă merge turistul de la gară la muzeu?",
+   "Strada Mare",
+   [
+    "Strada Teilor",
+    "Strada Școlii",
+    "Strada Gării"
+   ],
+   "„Mergem pe Strada Mare până la muzeu.”"
+  ],
+  [
+   "Pe ce străzi trece turistul de la biserică spre parc?",
+   "Strada Școlii, apoi Strada Teilor",
+   [
+    "Strada Mare, apoi Strada Gării",
+    "Strada Gării, apoi Strada Mare",
+    "doar Strada Mare"
+   ],
+   "Coborâm pe Strada Școlii și o luăm pe Strada Teilor."
+  ],
+  [
+   "Ce cuvinte de ordine se potrivesc pentru a treia oprire?",
+   "după aceea",
+   [
+    "mai întâi",
+    "la final",
+    "în primul rând"
+   ],
+   "„Mai întâi, apoi, după aceea, la final.”"
+  ],
+  [
+   "De ce traseul are și un text, nu doar o linie pe plan?",
+   "ca să explice drumul în cuvinte",
+   [
+    "ca să fie mai frumos colorat",
+    "ca să nu mai fie nevoie de plan",
+    "ca să ascundă opririle"
+   ],
+   "Textul și planul spun același lucru."
+  ],
+  [
+   "Ce scrie într-o fișă a traseului?",
+   "lungimea și durata",
+   [
+    "numele vânzătorului",
+    "prețul planului",
+    "culoarea străzilor"
+   ],
+   "Fișa spune cât de lung e și cât durează."
+  ],
+  [
+   "Ce înseamnă „obiectiv turistic”?",
+   "un loc care merită văzut",
+   [
+    "orice casă de pe stradă",
+    "o mașină de turiști",
+    "un aparat de fotografiat"
+   ],
+   "Muzeul, biserica veche, podul sunt obiective."
+  ],
+  [
+   "Ce înseamnă „plecarea” și „sosirea” pe traseu?",
+   "primul și ultimul loc",
+   [
+    "două opriri la mijloc",
+    "două străzi paralele",
+    "două semne din legendă"
+   ],
+   "Traseul are un început și un sfârșit."
+  ],
+  [
+   "Ce capcană face cine ghicește ce înseamnă un semn, fără legendă?",
+   "ghicește semnele",
+   [
+    "sare opririle",
+    "încurcă stânga cu dreapta",
+    "nu face nicio capcană"
+   ],
+   "Semnele se verifică în legendă."
+  ],
+  [
+   "Pe un plan nou vezi un semn pe care nu-l cunoști. Ce faci?",
+   "citesc legenda",
+   [
+    "ghicesc după formă",
+    "îl ignor complet",
+    "întreb un turist străin"
+   ],
+   "Legenda explică toate semnele."
+  ],
+  [
+   "Ce capcană face turistul care trece pe lângă oprirea 3 fără s-o vadă?",
+   "sare opririle",
+   [
+    "ghicește semnele",
+    "citește legenda",
+    "urmează traseul"
+   ],
+   "Opririle trebuie urmate în ordine."
+  ],
+  [
+   "Mergi spre nord, în sus pe plan. Muzeul este la est de stradă. De care parte a ta îl vezi?",
+   "în dreapta",
+   [
+    "în stânga",
+    "în spate",
+    "în față"
+   ],
+   "Spre nord, estul e în dreapta ta."
+  ],
+  [
+   "Mergi spre sud. Autogara este la est de stradă. De care parte a ta o vezi?",
+   "în stânga",
+   [
+    "în dreapta",
+    "în față",
+    "în spate"
+   ],
+   "Spre sud, totul se inversează: estul e în stânga."
+  ],
+  [
+   "Prietenul merge spre est. Teatrul este la nord de stradă. De care parte îl vede?",
+   "în stânga",
+   [
+    "în dreapta",
+    "în spate",
+    "în față"
+   ],
+   "Spre est, nordul e în stânga."
+  ],
+  [
+   "Prietenul merge spre vest. Parcul e la nord de stradă. De care parte îl vede?",
+   "în dreapta",
+   [
+    "în stânga",
+    "în față",
+    "în spate"
+   ],
+   "Spre vest, nordul e în dreapta."
+  ],
+  [
+   "Ce truc te ajută cu stânga și dreapta pe plan?",
+   "întorci planul în direcția de mers",
+   [
+    "închizi ochii și ghicești",
+    "ții planul cu susul în jos mereu",
+    "nu te uiți deloc la plan"
+   ],
+   "Așa stânga planului e stânga ta."
+  ],
+  [
+   "Ce este o bandă roșie pictată pe un copac, pe munte?",
+   "un marcaj turistic",
+   [
+    "un semn de pericol de incendiu",
+    "un desen făcut de copii",
+    "un semn că pomul e bolnav"
+   ],
+   "E marcajul unui traseu."
+  ],
+  [
+   "Ce înseamnă „durata” traseului?",
+   "cât timp durează",
+   [
+    "câți metri are",
+    "câte opriri are",
+    "cât costă"
+   ],
+   "Durata e timpul."
+  ],
+  [
+   "Ce înseamnă „lungimea” traseului?",
+   "cât e de lung drumul",
+   [
+    "cât timp durează",
+    "câte clădiri are",
+    "cine l-a făcut"
+   ],
+   "Lungimea se măsoară în metri sau kilometri."
+  ],
+  [
+   "Un traseu are 3 km, iar o familie merge cam 3 km pe oră. Cât durează?",
+   "o oră",
+   [
+    "trei ore",
+    "jumătate de oră",
+    "două ore"
+   ],
+   "3 km cu 3 km pe oră = o oră."
+  ],
+  [
+   "Care explicație de drum e cea mai clară?",
+   "Mai întâi mergi pe Strada Mare, apoi, la muzeu, o iei la dreapta.",
+   [
+    "Mergi pe acolo și apoi încolo.",
+    "E aproape, o să vezi.",
+    "Du-te după nas."
+   ],
+   "Are ordine, stradă, direcție și reper."
+  ],
+  [
+   "Ce lipsește din explicația: „Mergi drept, apoi la dreapta, apoi la stânga”?",
+   "numele străzilor și reperele",
+   [
+    "cuvintele de ordine",
+    "direcțiile",
+    "verbele"
+   ],
+   "Fără străzi și repere, te încurci."
+  ],
+  [
+   "Care este reperul din explicația: „După turnul cu ceas, teatrul e în stânga”?",
+   "turnul cu ceas",
+   [
+    "teatrul",
+    "stânga",
+    "după"
+   ],
+   "Turnul e locul ușor de recunoscut."
+  ],
+  [
+   "Ce parte fixă are orice plan?",
+   "titlul, legenda, nordul, scara",
+   [
+    "personaje și dialog",
+    "rimă și strofe",
+    "ingrediente și pași"
+   ],
+   "Acestea ne ajută să-l citim."
+  ],
+  [
+   "Cum găsești în index pătratul bibliotecii?",
+   "caut „Biblioteca” la litera B",
+   [
+    "caut la sfârșitul listei, oricum",
+    "caut după culoarea ei",
+    "caut la litera Z"
+   ],
+   "Indexul e alfabetic."
+  ],
+  [
+   "Ce clădire găsești în pătratul B1 al Orășelului de pe Lac?",
+   "muzeul",
+   [
+    "autogara",
+    "teatrul",
+    "lacul"
+   ],
+   "Muzeul este în B1."
+  ],
+  [
+   "Din ce pătrat pornești dacă pleci de la autogară?",
+   "C3",
+   [
+    "A1",
+    "B1",
+    "B2"
+   ],
+   "Autogara este în C3."
+  ],
+  [
+   "Pe munte, ce faci dacă nu mai vezi marcajul?",
+   "mă întorc la ultimul marcaj văzut",
+   [
+    "merg înainte, oricum",
+    "o iau pe scurtătură",
+    "mă despart de grup"
+   ],
+   "Nu pleci fără marcaj."
+  ],
+  [
+   "De ce mergem pe traseu împreună cu un adult?",
+   "pentru siguranță",
+   [
+    "ca să ducă el planul",
+    "ca să plătească",
+    "ca să ne grăbească"
+   ],
+   "Siguranța e pe primul loc."
+  ],
+  [
+   "Ce cuvânt de direcție se potrivește: „La colțul străzii, o iei la ___.”",
+   "dreapta",
+   [
+    "final",
+    "apoi",
+    "muzeu"
+   ],
+   "Dreapta/stânga sunt cuvinte de direcție."
+  ],
+  [
+   "Care cuvânt e un cuvânt de loc?",
+   "lângă",
+   [
+    "apoi",
+    "mai întâi",
+    "la final"
+   ],
+   "„Lângă” arată locul."
+  ],
+  [
+   "Care cuvânt e un cuvânt de ordine?",
+   "apoi",
+   [
+    "lângă",
+    "între",
+    "deasupra"
+   ],
+   "„Apoi” arată ordinea."
+  ],
+  [
+   "Ce arată linia punctată pe planul traseului?",
+   "drumul turistului",
+   [
+    "granița orașului",
+    "râul Limpede",
+    "strada principală"
+   ],
+   "Linia punctată e traseul."
+  ],
+  [
+   "Ce pătrat este la vest de B1?",
+   "A1",
+   [
+    "C1, în colțul din dreapta",
+    "B2, chiar sub muzeu",
+    "A3, în colțul de jos"
+   ],
+   "Vestul e la stânga."
+  ],
+  [
+   "Ce pătrat este la nord de A3?",
+   "A2",
+   [
+    "B3, în dreapta lui A3",
+    "A1, în colțul de sus",
+    "B2, în mijlocul rețelei"
+   ],
+   "Nordul e un rând mai sus."
+  ],
+  [
+   "Câte pătrate are o rețea cu coloanele A, B, C și rândurile 1, 2, 3?",
+   "9",
+   [
+    "6, câte două pe rând",
+    "3, câte unul pe coloană",
+    "12, cu marginile"
+   ],
+   "3 × 3 = 9 pătrate."
+  ],
+  [
+   "Ce cauți ca să știi la ce distanță reală sunt două locuri?",
+   "scara",
+   [
+    "legenda cu semnele convenționale",
+    "indexul alfabetic al străzilor",
+    "titlul scris sus pe plan"
+   ],
+   "Scara transformă distanța de pe plan în metri."
+  ],
+  [
+   "Ce folosești ca să afli ce înseamnă un semn de pe plan?",
+   "legenda",
+   [
+    "scara, cu metrii de pe teren",
+    "săgeata nordului, cu litera N",
+    "rețeaua de pătrate cu litere"
+   ],
+   "Legenda explică semnele."
+  ]
+ ],
+ "greu": [
+  [
+   "Pe un plan cu nordul sus, ești la gară și vrei să mergi spre muzeul aflat la est. Spre ce parte a planului mergi?",
+   "spre dreapta",
+   [
+    "spre stânga",
+    "în jos",
+    "în sus"
+   ],
+   "Estul e la dreapta."
+  ],
+  [
+   "Pătratul A3 e la ce punct cardinal față de C1?",
+   "sud-vest",
+   [
+    "nord-est",
+    "nord-vest",
+    "sud-est"
+   ],
+   "A e mai la stânga (vest), 3 mai jos (sud)."
+  ],
+  [
+   "Pătratul C1 e la ce punct cardinal față de A3?",
+   "nord-est",
+   [
+    "sud-vest",
+    "sud-est",
+    "nord-vest"
+   ],
+   "C e la dreapta (est), 1 e sus (nord)."
+  ],
+  [
+   "Între B1 și B3 sunt două pătrate în jos. Cu latura de 200 m, câți metri sunt?",
+   "400 m",
+   [
+    "200 m",
+    "600 m",
+    "300 m"
+   ],
+   "2 × 200 = 400."
+  ],
+  [
+   "De la A1 la C1 sunt două pătrate spre dreapta. Cu latura de 200 m, câți metri sunt?",
+   "400 m",
+   [
+    "600 m",
+    "200 m",
+    "2 km"
+   ],
+   "2 × 200 = 400."
+  ],
+  [
+   "Un drum trece prin A1, B1, B2, C2. Câte pătrate parcurge, după A1?",
+   "3",
+   [
+    "4",
+    "2",
+    "5"
+   ],
+   "B1, B2, C2: trei pătrate."
+  ],
+  [
+   "Cu latura pătratului de 200 m, cât e drumul A1 → B1 → B2 → C2?",
+   "600 m",
+   [
+    "400 m",
+    "800 m",
+    "200 m"
+   ],
+   "3 × 200 = 600."
+  ],
+  [
+   "Pe planul tău, 2 cm înseamnă 100 m. Câți metri înseamnă 8 cm?",
+   "400 m",
+   [
+    "200 m",
+    "800 m",
+    "1 000 m"
+   ],
+   "8 cm = 4 × 2 cm, deci 4 × 100 = 400 m."
+  ],
+  [
+   "Mergi spre sud pe Strada Lungă. La stânga ta e un parc. În ce parte a străzii e parcul?",
+   "la est",
+   [
+    "la vest",
+    "la nord",
+    "la sud"
+   ],
+   "Spre sud, stânga ta este estul."
+  ],
+  [
+   "Mergi spre nord. La stânga ta e biserica. În ce parte a străzii este?",
+   "la vest",
+   [
+    "la est",
+    "la sud",
+    "la nord"
+   ],
+   "Spre nord, stânga e vestul."
+  ],
+  [
+   "Mergi spre vest. La dreapta ta e lacul. În ce parte a străzii este lacul?",
+   "la nord",
+   [
+    "la sud",
+    "la est",
+    "la vest"
+   ],
+   "Spre vest, dreapta e nordul."
+  ],
+  [
+   "Mergi spre est. La dreapta ta e gara. În ce parte a străzii e gara?",
+   "la sud",
+   [
+    "la nord",
+    "la vest",
+    "la est"
+   ],
+   "Spre est, dreapta e sudul."
+  ],
+  [
+   "Ce capcană face Dan, care spune „teatrul e mereu în dreapta, pentru că pe plan e în dreapta”?",
+   "încurcă stânga și dreapta",
+   [
+    "ghicește semnele",
+    "sare opririle",
+    "citește legenda"
+   ],
+   "Stânga și dreapta depind de direcția de mers."
+  ],
+  [
+   "Un turist pleacă de la lac spre est, pe Strada Lacului. Ce cuvinte de ordine îi folosești, ca să-i explici drumul?",
+   "mai întâi, apoi, la final",
+   [
+    "dar, sau, iar",
+    "pentru că, deoarece",
+    "cine, ce, unde"
+   ],
+   "Cuvintele de ordine arată pașii drumului."
+  ],
+  [
+   "Care explicație de drum folosește ordine, stradă și reper?",
+   "Mai întâi pornește pe Strada Lacului spre est. Apoi treci pe lângă muzeu. La final, teatrul e în stânga ta.",
+   [
+    "Mergi pe acolo, pe lângă lac, apoi o iei pe undeva, pe o stradă, și o să ajungi la teatru până la urmă.",
+    "Teatrul e frumos și mare.",
+    "La teatru sunt piese bune."
+   ],
+   "Are tot ce trebuie."
+  ],
+  [
+   "Care e reperul în explicația: „Mai întâi pornește pe Strada Lacului. Apoi treci pe lângă muzeu. La final, teatrul e în stânga”?",
+   "muzeul",
+   [
+    "Strada Lacului",
+    "teatrul",
+    "stânga"
+   ],
+   "Muzeul e locul ușor de recunoscut, pe drum."
+  ],
+  [
+   "Ce traseu e mai bine scris, pentru un turist?",
+   "1. Gara 2. Muzeul 3. Biserica 4. Fântâna 5. Podul",
+   [
+    "Gara, podul, muzeul, oricum",
+    "Toate locurile din oraș, la întâmplare",
+    "Doar „vezi tot ce poți”"
+   ],
+   "Opririle numerotate, în ordine."
+  ],
+  [
+   "Un turist are doar o oră, iar traseul durează două ore. Ce poate face?",
+   "alege doar câteva opriri",
+   [
+    "aleargă tot traseul",
+    "nu mai vine deloc",
+    "sare peste toate opririle"
+   ],
+   "Poate scurta traseul."
+  ],
+  [
+   "Fișa traseului spune: 2 km, 1 oră. Familia pornește la ora 10:00. Când ajunge, fără opriri lungi?",
+   "la 11:00",
+   [
+    "la 12:00",
+    "la 10:30",
+    "la 10:02"
+   ],
+   "10:00 + 1 oră = 11:00."
+  ],
+  [
+   "Traseul Plimbare la lac are 4 opriri, câte 15 minute fiecare, plus 30 de minute de mers. Cât durează?",
+   "90 de minute",
+   [
+    "60 de minute",
+    "45 de minute",
+    "120 de minute"
+   ],
+   "4 × 15 = 60, plus 30 = 90 de minute."
+  ],
+  [
+   "Pe munte vezi pe un copac un punct galben, dar tu mergi pe traseul cu bandă roșie. Ce faci?",
+   "caut banda roșie",
+   [
+    "urmez punctul galben",
+    "aleg o potecă nouă",
+    "mă opresc acolo"
+   ],
+   "Urmezi mereu același marcaj."
+  ],
+  [
+   "Ce asemănare este între marcajul turistic și legendă?",
+   "amândouă folosesc semne cu înțeles stabilit",
+   [
+    "amândouă au rime",
+    "amândouă sunt pe copaci",
+    "amândouă sunt în index"
+   ],
+   "Semnele au un înțeles stabilit de comun acord."
+  ],
+  [
+   "De ce nordul e de obicei sus pe hărți și planuri?",
+   "ca toată lumea să le citească la fel",
+   [
+    "pentru că nordul e mai frumos",
+    "pentru că soarele e sus",
+    "pentru că așa se scrie mai ușor"
+   ],
+   "E o regulă stabilită de comun acord."
+  ],
+  [
+   "Planul și textul traseului spun același lucru. Cum?",
+   "unul în desen, celălalt în cuvinte",
+   [
+    "unul în rimă, celălalt în proză",
+    "amândouă doar în cifre",
+    "unul e despre alt oraș"
+   ],
+   "Planul desenează, textul explică."
+  ],
+  [
+   "Care propoziție descrie locul folosind vecinii?",
+   "Biblioteca e între muzeu și parc.",
+   [
+    "Biblioteca e frumoasă și are multe cărți noi.",
+    "Biblioteca are cărți.",
+    "Biblioteca e deschisă luni."
+   ],
+   "„Între muzeu și parc” arată vecinii."
+  ],
+  [
+   "Care propoziție descrie locul folosind punctele cardinale?",
+   "Gara e la nord de râu.",
+   [
+    "Gara e mare și veche.",
+    "Gara are trenuri.",
+    "Gara e aproape."
+   ],
+   "„La nord de râu” folosește punctele cardinale."
+  ],
+  [
+   "Vrei să afli unde e „Piața Florilor” pe un plan mare. Ce faci primul?",
+   "caut în index",
+   [
+    "mă uit la scară",
+    "citesc titlul de trei ori",
+    "măsor cu rigla"
+   ],
+   "Indexul îți dă pătratul."
+  ],
+  [
+   "Indexul spune: „Piața Florilor – B2”. Ce faci apoi?",
+   "caut coloana B și rândul 2",
+   [
+    "caut rândul B și coloana 2",
+    "caut la litera P pe plan",
+    "caut semnul cu flori în legendă"
+   ],
+   "Coloana are litera, rândul are cifra."
+  ],
+  [
+   "Ce greșește cine scrie adresa pătratului „2B”?",
+   "litera coloanei se scrie prima",
+   [
+    "nu greșește nimic",
+    "trebuia „B2B”",
+    "trebuia o culoare"
+   ],
+   "Scriem B2: întâi litera."
+  ],
+  [
+   "Turnul cu ceas e în B2, iar muzeul în B1. Unde e muzeul față de turn?",
+   "la nord",
+   [
+    "la sud",
+    "la est",
+    "la vest"
+   ],
+   "Rândul 1 e mai sus: nord."
+  ],
+  [
+   "Lacul e în A2, turnul în B2. Unde e lacul față de turn?",
+   "la vest",
+   [
+    "la est",
+    "la nord",
+    "la sud"
+   ],
+   "Coloana A e mai la stânga: vest."
+  ],
+  [
+   "Mergi de la lac (A2) spre turn (B2). Spre ce punct cardinal mergi?",
+   "spre est",
+   [
+    "spre vest",
+    "spre nord",
+    "spre sud"
+   ],
+   "De la A la B: spre dreapta, est."
+  ],
+  [
+   "Teatrul e în C2 și tu mergi de la turn (B2) spre teatru. Spre ce punct cardinal mergi?",
+   "est",
+   [
+    "vest",
+    "nord",
+    "sud"
+   ],
+   "De la B la C: spre dreapta."
+  ],
+  [
+   "Ce informație nu găsești pe un plan de oraș?",
+   "prețul biletelor la teatru",
+   [
+    "numele străzilor",
+    "locul gării",
+    "unde e parcul"
+   ],
+   "Planul arată locuri, nu prețuri."
+  ],
+  [
+   "De ce e un plan „desen micșorat”?",
+   "locul real e mult mai mare",
+   [
+    "locul real e mai mic",
+    "e desenat greșit",
+    "ca să încapă culorile"
+   ],
+   "Scara arată de câte ori e micșorat."
+  ],
+  [
+   "Ce greșeală face cine numește un loc folosind doar „casa cu mașina roșie în față”?",
+   "mașina se poate muta",
+   [
+    "e un reper foarte bun",
+    "e un nume de stradă",
+    "e un punct cardinal"
+   ],
+   "Un reper bun nu se mută."
+  ],
+  [
+   "Care e cel mai bun reper pentru un prieten care nu cunoaște orașul?",
+   "statuia din piață",
+   [
+    "un câine care doarme",
+    "un nor pe cer",
+    "o frunză pe trotuar"
+   ],
+   "Statuia e mereu acolo și se vede ușor."
+  ],
+  [
+   "Care loc NU e un obiectiv turistic potrivit?",
+   "parcarea unui magazin",
+   [
+    "muzeul de istorie",
+    "podul de piatră vechi",
+    "biserica veche"
+   ],
+   "Obiectivele turistice merită văzute."
+  ],
+  [
+   "Cum ar trebui să arate o fișă de traseu?",
+   "Traseul Podurilor: 3 km, 1 oră și jumătate, 4 opriri",
+   [
+    "Traseul e bun și frumos, merită să-l faceți cu toții",
+    "Mergem pe acolo și ne întoarcem",
+    "Ne vedem acolo"
+   ],
+   "Fișa dă date precise."
+  ],
+  [
+   "Ce întrebare pui ca să citești corect un plan nou?",
+   "Unde e nordul și ce scară are?",
+   [
+    "Cine l-a desenat?",
+    "Cât a costat?",
+    "Ce culoare are hârtia?"
+   ],
+   "Nordul și scara te orientează."
+  ],
+  [
+   "Cum spui unde e parcul din Orășelul cu Tei, cu vecinii și punctele cardinale?",
+   "e în mijlocul orașului, la est de școală",
+   [
+    "e undeva verde, pe acolo, unde sunt mulți copaci",
+    "e lângă ceva",
+    "e departe"
+   ],
+   "Școala e la vest de parc, deci parcul e la est de școală."
+  ],
+  [
+   "Dacă școala e la vest de parc, parcul e... față de școală?",
+   "la est",
+   [
+    "la vest",
+    "la nord",
+    "la sud"
+   ],
+   "Opusul vestului e estul."
+  ],
+  [
+   "Dacă gara e la nord de râu, râul e... față de gară?",
+   "la sud",
+   [
+    "la nord",
+    "la est",
+    "la vest"
+   ],
+   "Opusul nordului e sudul."
+  ],
+  [
+   "Un turist ține planul cu susul în jos. Ce greșeală poate face?",
+   "încurcă nordul cu sudul",
+   [
+    "nu poate citi legenda",
+    "nu mai vede culorile",
+    "nu face nicio greșeală"
+   ],
+   "Nordul nu mai e sus."
+  ],
+  [
+   "Pe ce text funcțional seamănă cel mai mult un traseu turistic descris în cuvinte?",
+   "instrucțiunile de folosire",
+   [
+    "o poezie despre toamnă",
+    "un basm cu zâne",
+    "o ghicitoare"
+   ],
+   "Ambele au pași în ordine."
+  ],
+  [
+   "Ce pas lipsește? „Mai întâi pleci de la gară. ___. La final ajungi la pod.”",
+   "Apoi treci pe la muzeu și prin parc.",
+   [
+    "Gara are trenuri care pleacă dimineața devreme.",
+    "Podul e de piatră.",
+    "E o zi frumoasă."
+   ],
+   "Între început și final vin opririle din mijloc."
+  ],
+  [
+   "Ana spune: „Am urmat traseul, dar am sărit biserica, pentru că nu am văzut-o.” Ce capcană a făcut?",
+   "a sărit o oprire",
+   [
+    "a ghicit semnele",
+    "a încurcat stânga",
+    "a citit scara"
+   ],
+   "Opririle se urmează pe rând."
+  ],
+  [
+   "De ce e bine să ai planul la îndemână pe traseu?",
+   "să verifici dacă ești pe drumul bun",
+   [
+    "ca să-l arăți turiștilor",
+    "ca să-l colorezi",
+    "ca să-l arunci la sfârșit"
+   ],
+   "Planul te orientează mereu."
+  ],
+  [
+   "Care e diferența dintre o hartă a României și planul Bucureștiului?",
+   "harta arată țara, planul arată orașul în amănunt",
+   [
+    "harta e mai mică decât planul și arată doar o stradă",
+    "planul arată munții, harta arată străzile",
+    "nu e nicio diferență"
+   ],
+   "Harta: loc mare; planul: loc mic, în amănunt."
+  ],
+  [
+   "O hartă turistică a unui munte arată poteci și cabane. Ce cauți ca să înțelegi semnul cabanei?",
+   "legenda",
+   [
+    "scara",
+    "indexul",
+    "titlul"
+   ],
+   "Legenda explică semnele."
+  ],
+  [
+   "Pe munte, traseul cu cruce albastră are 6 km. Mergi 2 km pe oră. Cât durează?",
+   "3 ore",
+   [
+    "2 ore",
+    "6 ore",
+    "4 ore"
+   ],
+   "6 : 2 = 3 ore."
+  ],
+  [
+   "Ce înseamnă „sud-est”?",
+   "între sud și est",
+   [
+    "între nord și vest",
+    "chiar la sud",
+    "chiar la est"
+   ],
+   "Sud-est e la mijloc între sud și est."
+  ],
+  [
+   "Pe plan, sud-estul este...",
+   "jos, la dreapta",
+   [
+    "sus, la stânga",
+    "sus, la dreapta",
+    "jos, la stânga"
+   ],
+   "Sud = jos, est = dreapta."
+  ],
+  [
+   "Pe plan, nord-vestul este...",
+   "sus, la stânga",
+   [
+    "jos, la dreapta",
+    "sus, la dreapta",
+    "jos, la stânga"
+   ],
+   "Nord = sus, vest = stânga."
+  ],
+  [
+   "Ce cuvânt de loc completează: „Fântâna e ___ parcului.”",
+   "în mijlocul",
+   [
+    "după aceea, la final",
+    "mai întâi, de dimineață",
+    "apoi, pe Strada Mare"
+   ],
+   "„În mijlocul” arată locul."
+  ],
+  [
+   "Mergi spre nord și vrei să ajungi la vest. Încotro o iei?",
+   "la stânga",
+   [
+    "la dreapta, spre răsărit",
+    "înapoi, spre sud",
+    "drept înainte, spre nord"
+   ],
+   "Spre nord, vestul e la stânga."
+  ]
+ ]
+}

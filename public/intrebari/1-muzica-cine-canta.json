@@ -1,0 +1,1650 @@
+{
+ "id": "1-muzica-cine-canta",
+ "titlu": "Cine cântă? Voce de bărbat, de femeie, de copil sau un instrument",
+ "clasa": 1,
+ "materie": "muzica",
+ "usor": [
+  [
+   "Ce voce este de obicei cea mai groasă?",
+   "vocea de bărbat",
+   [
+    "vocea de copil",
+    "vocea de femeie",
+    "vocea de bebeluș"
+   ],
+   "Vocea de bărbat e groasă și joasă.",
+   "👨"
+  ],
+  [
+   "Cum este vocea de bărbat?",
+   "groasă și joasă",
+   [
+    "subțire și înaltă",
+    "ca un clopoțel",
+    "ca de copil"
+   ],
+   "Ca vocea unui tată sau a unui bunic."
+  ],
+  [
+   "Cum este vocea de femeie?",
+   "mai subțire și mai înaltă decât a bărbatului",
+   [
+    "mai groasă decât a bărbatului",
+    "ca o tobă mare",
+    "fără sunet"
+   ],
+   "Ca vocea unei mame sau a unei bunici.",
+   "👩"
+  ],
+  [
+   "Cum este vocea de copil?",
+   "subțire, ușoară și luminoasă",
+   [
+    "groasă și joasă",
+    "ca a bunicului",
+    "ca o tobă"
+   ],
+   "Vocea ta și a colegilor tăi.",
+   "🧒"
+  ],
+  [
+   "Vocea bunicului este, de obicei...",
+   "groasă",
+   [
+    "subțire",
+    "de clopoțel",
+    "de copil"
+   ],
+   "Vocea de bărbat e groasă."
+  ],
+  [
+   "Vocea colegilor de clasă este o voce de...",
+   "copil",
+   [
+    "bărbat",
+    "instrument",
+    "bunic"
+   ],
+   "Colegii sunt copii."
+  ],
+  [
+   "Instrumentul cântă melodia...",
+   "fără cuvinte",
+   [
+    "cu versuri",
+    "doar noaptea",
+    "doar strigând"
+   ],
+   "Instrumentul nu are cuvinte."
+  ],
+  [
+   "Ce instrument cântă cu arcușul?",
+   "vioara",
+   [
+    "pianul",
+    "toba",
+    "fluierul"
+   ],
+   "Vioara cântă cu arcușul.",
+   "🎻"
+  ],
+  [
+   "Față de vocea tatălui, vocea mamei e de obicei mai...",
+   "subțire",
+   [
+    "groasă",
+    "joasă",
+    "mormăită"
+   ],
+   "Vocea de femeie e mai subțire."
+  ],
+  [
+   "Cum aflăm cine cântă?",
+   "ascultând cu atenție",
+   [
+    "după haine",
+    "privind pe geam",
+    "mirosind"
+   ],
+   "Ascultăm vocea sau instrumentul."
+  ],
+  [
+   "Auzi o melodie fără cuvinte. Cine cântă, probabil?",
+   "un instrument",
+   [
+    "un cor cu versuri",
+    "un copil care spune o poezie",
+    "o femeie care vorbește"
+   ],
+   "Instrumentul cântă fără cuvinte."
+  ],
+  [
+   "Care e un instrument?",
+   "pianul",
+   [
+    "bunicul",
+    "mama",
+    "colegul"
+   ],
+   "Pianul e un instrument.",
+   "🎹"
+  ],
+  [
+   "Care dintre acestea e un instrument cu corzi?",
+   "chitara",
+   [
+    "tata",
+    "bunica",
+    "fratele"
+   ],
+   "Chitara e un instrument.",
+   "🎸"
+  ],
+  [
+   "Care dintre acestea e un instrument în care suflăm?",
+   "fluierul",
+   [
+    "sora",
+    "vecinul",
+    "învățătoarea"
+   ],
+   "Fluierul e un instrument.",
+   "🪈"
+  ],
+  [
+   "Fiecare om are vocea lui.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "La fel cum are chipul lui."
+  ],
+  [
+   "Toți oamenii au aceeași voce.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Fiecare om are vocea lui."
+  ],
+  [
+   "Vocea de bărbat e mai joasă decât vocea de copil.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Vocea de bărbat e groasă și joasă."
+  ],
+  [
+   "Vocea de copil e groasă ca a bunicului.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Vocea de copil e subțire și ușoară."
+  ],
+  [
+   "Câte feluri de voci am învățat?",
+   "3",
+   [
+    "1",
+    "2",
+    "5"
+   ],
+   "Bărbat, femeie, copil."
+  ],
+  [
+   "Cine are voce de copil?",
+   "colegul de bancă",
+   [
+    "bunicul",
+    "tata",
+    "unchiul"
+   ],
+   "Copiii au voce de copil."
+  ],
+  [
+   "Cine are de obicei voce de bărbat?",
+   "tata",
+   [
+    "sora mai mică",
+    "mama",
+    "colega"
+   ],
+   "Tatăl are voce de bărbat.",
+   "👨"
+  ],
+  [
+   "Cine are voce de femeie?",
+   "mama",
+   [
+    "tata",
+    "bunicul",
+    "fratele mic"
+   ],
+   "Mama are voce de femeie.",
+   "👩"
+  ],
+  [
+   "O voce groasă și joasă cântă un cântec de leagăn. Cine cântă?",
+   "un bărbat",
+   [
+    "un copil",
+    "un clopoțel",
+    "o vioară"
+   ],
+   "Vocea groasă e de bărbat."
+  ],
+  [
+   "O voce subțire și veselă cântă la serbarea clasei întâi. Cine cântă?",
+   "un copil",
+   [
+    "un bunic",
+    "o tobă",
+    "un pian"
+   ],
+   "Vocea subțire și veselă e de copil."
+  ],
+  [
+   "Se aude o melodie lină, fără cuvinte, cântată cu arcușul. Cine cântă?",
+   "vioara",
+   [
+    "o femeie",
+    "toba",
+    "un copil"
+   ],
+   "Vioara cântă cu arcușul."
+  ],
+  [
+   "Ce lipsește la cântecul unui instrument?",
+   "cuvintele",
+   [
+    "melodia",
+    "sunetele",
+    "ritmul"
+   ],
+   "Instrumentul cântă melodia fără cuvinte."
+  ],
+  [
+   "Dacă auzim cuvinte, cine cântă?",
+   "un om",
+   [
+    "un pian",
+    "o vioară",
+    "o chitară"
+   ],
+   "Doar oamenii cântă cu versuri."
+  ],
+  [
+   "Cine ne învață jocul „Recunoaște interpretul”?",
+   "Noti",
+   [
+    "Labo",
+    "Inimi",
+    "poștașul"
+   ],
+   "Profesoara de muzică Noti."
+  ],
+  [
+   "Ce înseamnă „interpret”?",
+   "cel care cântă",
+   [
+    "cel care doarme",
+    "cel care aplaudă",
+    "cel care tace"
+   ],
+   "Interpretul poate fi un om sau un instrument."
+  ],
+  [
+   "Cum ascultăm ca să ghicim cine cântă?",
+   "cu atenție, în liniște",
+   [
+    "vorbind tare",
+    "cu urechile acoperite",
+    "alergând"
+   ],
+   "Liniștea ne ajută să auzim."
+  ],
+  [
+   "La ce instrument apăsăm clape?",
+   "pianul",
+   [
+    "vioara",
+    "fluierul",
+    "toba"
+   ],
+   "Pianul are clape albe și negre.",
+   "🎹"
+  ],
+  [
+   "În ce instrument suflăm?",
+   "fluierul",
+   [
+    "pianul",
+    "vioara",
+    "chitara"
+   ],
+   "Suflăm în fluier.",
+   "🪈"
+  ],
+  [
+   "Ce instrument are corzi pe care le ciupim?",
+   "chitara",
+   [
+    "fluierul",
+    "toba",
+    "triangulul"
+   ],
+   "Ciupim corzile chitarei.",
+   "🎸"
+  ],
+  [
+   "Vocea mamei e mai subțire decât vocea tatălui.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Vocea de femeie e mai subțire."
+  ],
+  [
+   "Care voce e luminoasă și ușoară?",
+   "vocea de copil",
+   [
+    "vocea de bărbat",
+    "vocea bunicului",
+    "vocea unchiului"
+   ],
+   "Vocea de copil e luminoasă."
+  ],
+  [
+   "Care voce e groasă?",
+   "vocea bunicului",
+   [
+    "vocea surioarei",
+    "vocea colegei",
+    "vocea copilului mic"
+   ],
+   "Bunicul are voce de bărbat."
+  ],
+  [
+   "Cine cântă cu voce de copil la serbare?",
+   "elevii",
+   [
+    "părinții",
+    "bunicii",
+    "tații"
+   ],
+   "Elevii sunt copii."
+  ],
+  [
+   "O vioară poate cânta cuvinte.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Instrumentul cântă fără cuvinte."
+  ],
+  [
+   "Ce putem recunoaște ascultând?",
+   "dacă cântă un om sau un instrument",
+   [
+    "culoarea hainelor",
+    "cât de înalt e cineva",
+    "ce a mâncat"
+   ],
+   "Urechea ne spune cine cântă."
+  ],
+  [
+   "Ce instrument e cel mai mare dintre acestea?",
+   "pianul",
+   [
+    "fluierul",
+    "vioara",
+    "chitara"
+   ],
+   "Pianul e mare și greu."
+  ],
+  [
+   "Bunica are, de obicei, o voce de...",
+   "femeie",
+   [
+    "bărbat",
+    "copil",
+    "instrument"
+   ],
+   "Bunica e femeie.",
+   "👵"
+  ],
+  [
+   "Bunicul are, de obicei, o voce de...",
+   "bărbat",
+   [
+    "femeie",
+    "copil",
+    "instrument"
+   ],
+   "Bunicul e bărbat.",
+   "👴"
+  ],
+  [
+   "Fratele tău mic are o voce de...",
+   "copil",
+   [
+    "bărbat",
+    "femeie",
+    "instrument"
+   ],
+   "Fratele mic e copil."
+  ],
+  [
+   "Ce cântă un instrument?",
+   "o melodie",
+   [
+    "o poezie spusă",
+    "o poveste citită",
+    "o ghicitoare"
+   ],
+   "Instrumentul cântă melodia."
+  ],
+  [
+   "Ce cântă un om, de obicei?",
+   "melodia cu cuvinte",
+   [
+    "doar zgomote",
+    "doar tăcere",
+    "doar clape"
+   ],
+   "Oamenii cântă versuri."
+  ],
+  [
+   "Vocea de bărbat seamănă cu un sunet...",
+   "jos",
+   [
+    "înalt și subțire",
+    "de clopoțel",
+    "de păsărică"
+   ],
+   "Vocea de bărbat e joasă."
+  ],
+  [
+   "Vocea de copil seamănă cu un sunet...",
+   "înalt și subțire",
+   [
+    "gros și jos",
+    "ca un tunet",
+    "ca toba mare"
+   ],
+   "Vocea de copil e subțire."
+  ],
+  [
+   "Câte instrumente am numit în lecție?",
+   "4",
+   [
+    "2",
+    "3",
+    "6"
+   ],
+   "Pian, vioară, chitară, fluier."
+  ],
+  [
+   "Cine cântă, când auzim „la-la-la” cu o voce groasă?",
+   "un bărbat",
+   [
+    "un copil",
+    "o vioară",
+    "un pian"
+   ],
+   "Vocea groasă e de bărbat."
+  ],
+  [
+   "Cine cântă, când auzim „la-la-la” cu o voce subțire de copil?",
+   "un copil",
+   [
+    "un bunic",
+    "un tată",
+    "o chitară"
+   ],
+   "Vocea subțire, ușoară e de copil."
+  ],
+  [
+   "Ce instrument are arcuș?",
+   "vioara",
+   [
+    "chitara",
+    "pianul",
+    "fluierul"
+   ],
+   "Arcușul se trage peste corzile viorii."
+  ],
+  [
+   "Fluierul e un instrument în care suflăm.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Suflăm în fluier."
+  ],
+  [
+   "Pianul se cântă cu arcușul.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Pianul are clape, vioara are arcuș."
+  ],
+  [
+   "Ce cântă la serbare, lângă copii, fără cuvinte?",
+   "pianul",
+   [
+    "bunicul",
+    "un tată",
+    "un copil"
+   ],
+   "Pianul cântă melodia."
+  ],
+  [
+   "Cine cântă la vioară, la pian și la fluier?",
+   "oamenii, cu instrumentele",
+   [
+    "instrumentele singure, fără oameni",
+    "animalele",
+    "vântul"
+   ],
+   "Oamenii cântă la instrumente."
+  ]
+ ],
+ "normal": [
+  [
+   "Ce lipsește: Bărbat: voce groasă și ___ .",
+   "joasă",
+   [
+    "subțire",
+    "luminoasă",
+    "înaltă"
+   ],
+   "Vocea de bărbat e groasă și joasă."
+  ],
+  [
+   "Ce lipsește: Instrumentul: melodie fără ___ .",
+   "cuvinte",
+   [
+    "sunete",
+    "ritm",
+    "note"
+   ],
+   "Instrumentul cântă melodia fără cuvinte."
+  ],
+  [
+   "Ce lipsește: Femeie și copil: voci mai ___ .",
+   "subțiri",
+   [
+    "groase",
+    "joase",
+    "mormăite"
+   ],
+   "Vocile de femeie și copil sunt mai subțiri."
+  ],
+  [
+   "Auzi „Nani, nani” cântat de o voce groasă. Cine cântă, probabil?",
+   "tata",
+   [
+    "sora mică",
+    "colega",
+    "vioara"
+   ],
+   "Vocea groasă e de bărbat."
+  ],
+  [
+   "Auzi „Nani, nani” cântat de o voce subțire de femeie. Cine cântă, probabil?",
+   "mama",
+   [
+    "bunicul",
+    "tata",
+    "fluierul"
+   ],
+   "Vocea de femeie e mai subțire."
+  ],
+  [
+   "Auzi o melodie de colind fără cuvinte, la clape. Cine cântă?",
+   "pianul",
+   [
+    "o femeie",
+    "un copil",
+    "un bărbat"
+   ],
+   "Clapele sunt ale pianului."
+  ],
+  [
+   "Auzi o melodie fără cuvinte, cu sunet subțire, suflat. Cine cântă?",
+   "fluierul",
+   [
+    "pianul",
+    "toba",
+    "un bărbat"
+   ],
+   "Suflăm în fluier."
+  ],
+  [
+   "Auzi o melodie fără cuvinte, cu corzi ciupite. Cine cântă?",
+   "chitara",
+   [
+    "fluierul",
+    "pianul",
+    "un copil"
+   ],
+   "Ciupim corzile chitarei."
+  ],
+  [
+   "Ce întrebare ne punem întâi, ca să ghicim cine cântă?",
+   "Aud cuvinte sau nu?",
+   [
+    "Ce culoare are?",
+    "Cât e ceasul?",
+    "E soare afară?"
+   ],
+   "Fără cuvinte, probabil e un instrument."
+  ],
+  [
+   "Ce întrebare ne punem dacă auzim cuvinte?",
+   "Vocea e groasă, subțire sau de copil?",
+   [
+    "E pian sau vioară? Are clape?",
+    "Ce culoare are haina celui care cântă?",
+    "Cât de mare e sala de concert?"
+   ],
+   "Ascultăm vocea."
+  ],
+  [
+   "Care voce e cea mai potrivită pentru un bunic?",
+   "groasă și joasă",
+   [
+    "subțire și luminoasă",
+    "ca a unei fetițe",
+    "ca a unui clopoțel"
+   ],
+   "Bunicul are voce de bărbat."
+  ],
+  [
+   "Care voce e cea mai potrivită pentru o fetiță de clasa întâi?",
+   "subțire și luminoasă",
+   [
+    "groasă și joasă",
+    "ca a bunicului",
+    "ca toba mare"
+   ],
+   "Vocea de copil e subțire."
+  ],
+  [
+   "Care NU e un instrument?",
+   "vocea mamei",
+   [
+    "pianul",
+    "vioara",
+    "fluierul"
+   ],
+   "Vocea e a unui om."
+  ],
+  [
+   "Care NU e o voce de om?",
+   "vioara",
+   [
+    "vocea de bărbat",
+    "vocea de femeie",
+    "vocea de copil"
+   ],
+   "Vioara e un instrument."
+  ],
+  [
+   "Ana aude o voce care cântă „Melc, melc” subțire și ușor. Cine e?",
+   "un copil",
+   [
+    "un bărbat",
+    "un pian",
+    "o vioară"
+   ],
+   "Vocea ușoară e de copil."
+  ],
+  [
+   "Matei aude o voce care cântă un colind gros și jos. Cine e?",
+   "un bărbat",
+   [
+    "un copil",
+    "o fetiță",
+    "un fluier"
+   ],
+   "Vocea groasă e de bărbat."
+  ],
+  [
+   "De ce recunoaștem un instrument?",
+   "cântă melodia fără cuvinte",
+   [
+    "cântă versuri",
+    "vorbește",
+    "spune poezii"
+   ],
+   "Instrumentul nu are cuvinte."
+  ],
+  [
+   "Ce au în comun pianul, vioara, chitara și fluierul?",
+   "sunt instrumente",
+   [
+    "sunt voci",
+    "sunt oameni",
+    "sunt animale"
+   ],
+   "Toate sunt instrumente muzicale."
+  ],
+  [
+   "Ce au în comun bărbatul, femeia și copilul, în lecție?",
+   "cântă cu vocea",
+   [
+    "sunt instrumente",
+    "cântă cu arcușul",
+    "au clape"
+   ],
+   "Oamenii cântă cu vocea."
+  ],
+  [
+   "Care pereche e corectă?",
+   "vioară, arcuș",
+   [
+    "pian, arcuș",
+    "fluier, clape",
+    "chitară, suflat"
+   ],
+   "Vioara cântă cu arcușul."
+  ],
+  [
+   "Care pereche instrument–mod de cântat e corectă, pentru pian?",
+   "pian, clape",
+   [
+    "vioară, clape",
+    "fluier, arcuș",
+    "chitară, clape"
+   ],
+   "Pianul are clape."
+  ],
+  [
+   "Care pereche e corectă, pentru fluier?",
+   "fluier, suflăm",
+   [
+    "pian, suflăm",
+    "vioară, suflăm",
+    "chitară, suflăm"
+   ],
+   "În fluier suflăm."
+  ],
+  [
+   "Fiecare om are vocea lui, ca și chipul lui. Ce înseamnă?",
+   "vocile oamenilor sunt diferite",
+   [
+    "toți oamenii au aceeași voce",
+    "doar copiii au voce, adulții nu",
+    "vocile nu se aud"
+   ],
+   "Fiecare voce e unică."
+  ],
+  [
+   "Cum poți ghici că la telefon e bunicul, nu bunica?",
+   "vocea e mai groasă și mai joasă",
+   [
+    "vocea e mai subțire și mai înaltă",
+    "vorbește mai repede",
+    "are ochelari"
+   ],
+   "Vocea de bărbat e mai groasă."
+  ],
+  [
+   "Cum poți ghici că la telefon e verișoara ta mică?",
+   "vocea e subțire și luminoasă",
+   [
+    "vocea e groasă și joasă",
+    "vocea e joasă",
+    "vocea e ca a unchiului ei, groasă"
+   ],
+   "Vocea de copil e subțire."
+  ],
+  [
+   "Care voce e mai înaltă: a mamei sau a tatălui?",
+   "a mamei",
+   [
+    "a tatălui",
+    "la fel",
+    "niciuna"
+   ],
+   "Vocea de femeie e mai înaltă."
+  ],
+  [
+   "Care voce e mai joasă: a bunicului sau a nepoțelului?",
+   "a bunicului",
+   [
+    "a nepoțelului",
+    "la fel",
+    "niciuna"
+   ],
+   "Vocea de bărbat e joasă."
+  ],
+  [
+   "Ce instrument are corzi și arcuș?",
+   "vioara",
+   [
+    "pianul cu clape",
+    "fluierul",
+    "toba"
+   ],
+   "Arcușul trece peste corzile viorii."
+  ],
+  [
+   "Ce instrument nu are corzi?",
+   "fluierul",
+   [
+    "vioara",
+    "chitara",
+    "pianul"
+   ],
+   "Fluierul e un tub în care suflăm."
+  ],
+  [
+   "Toate instrumentele cântă cu cuvinte.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Instrumentele cântă fără cuvinte."
+  ],
+  [
+   "Un bărbat poate cânta un cântec de leagăn.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Oricine poate cânta, cu vocea lui."
+  ],
+  [
+   "Vocea de femeie e mai groasă decât vocea de bărbat.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Vocea de femeie e mai subțire."
+  ],
+  [
+   "Ce greșește cine spune „Aud cuvinte, deci e o vioară”?",
+   "vioara cântă fără cuvinte",
+   [
+    "vioara are cuvinte",
+    "nu greșește",
+    "vioara e un om"
+   ],
+   "Cuvintele vin de la oameni."
+  ],
+  [
+   "Cine cântă la serbare: un cor de copii. Ce fel de voci auzim?",
+   "voci de copii",
+   [
+    "voci de bărbați",
+    "voci de bunici",
+    "voci groase"
+   ],
+   "Copiii au voci subțiri și luminoase."
+  ],
+  [
+   "Ce faci în jocul „Recunoaște interpretul”?",
+   "asculți și spui cine cântă",
+   [
+    "cânți tu mereu",
+    "desenezi pe foaie ce auzi la radio",
+    "dansezi"
+   ],
+   "Ghicim după voce sau instrument."
+  ],
+  [
+   "Ce simț folosești în jocul „Recunoaște interpretul”?",
+   "auzul",
+   [
+    "văzul",
+    "mirosul",
+    "gustul"
+   ],
+   "Ghicim ascultând."
+  ],
+  [
+   "Auzi „bum-bum” la tobă și o voce de copil cântând. Câți interpreți sunt?",
+   "2",
+   [
+    "1",
+    "3",
+    "4"
+   ],
+   "Toba și copilul."
+  ],
+  [
+   "Auzi o femeie și un bărbat cântând împreună. Câte voci sunt?",
+   "2",
+   [
+    "1",
+    "3",
+    "4"
+   ],
+   "O voce de femeie și una de bărbat."
+  ],
+  [
+   "Care voce seamănă cu un sunet înalt?",
+   "vocea unei fetițe",
+   [
+    "vocea bunicului",
+    "vocea unchiului",
+    "vocea tatălui"
+   ],
+   "Vocea de copil e înaltă."
+  ],
+  [
+   "Care voce seamănă cu un sunet jos?",
+   "vocea bunicului",
+   [
+    "vocea fetiței",
+    "vocea colegei",
+    "vocea surioarei"
+   ],
+   "Vocea de bărbat e joasă."
+  ],
+  [
+   "Ce instrument ar cânta potrivit o melodie lină la serbare?",
+   "vioara",
+   [
+    "ciocanul",
+    "claxonul",
+    "aspiratorul"
+   ],
+   "Vioara cântă lin cu arcușul."
+  ],
+  [
+   "Un copil cântă singur la serbare. Ce voce auzim?",
+   "subțire și luminoasă",
+   [
+    "groasă și joasă",
+    "fără sunet",
+    "de bunic"
+   ],
+   "Vocea de copil e luminoasă."
+  ],
+  [
+   "Bunica cântă un colind. Ce voce auzim?",
+   "voce de femeie",
+   [
+    "voce de copil",
+    "voce de bărbat",
+    "un instrument"
+   ],
+   "Bunica e femeie."
+  ],
+  [
+   "Unchiul cântă la chitară și cântă și cu vocea. Ce auzim?",
+   "o voce de bărbat și o chitară",
+   [
+    "doar o chitară",
+    "doar o voce de copil și o tobă",
+    "o vioară și o femeie"
+   ],
+   "Doi interpreți: om și instrument."
+  ],
+  [
+   "De ce ne ajută melodia fără cuvinte să ghicim un instrument?",
+   "instrumentele nu rostesc cuvinte",
+   [
+    "instrumentele cântă versuri lungi",
+    "oamenii nu cântă fără cuvinte",
+    "nu ne ajută"
+   ],
+   "Fără cuvinte, probabil e instrument."
+  ],
+  [
+   "Mama fredonează fără cuvinte, cu gura închisă. Ce poate fi?",
+   "tot o voce de femeie",
+   [
+    "un pian",
+    "o vioară",
+    "o chitară"
+   ],
+   "Atenție: și oamenii pot cânta fără cuvinte, dar vocea se recunoaște."
+  ],
+  [
+   "Ce cântă vioara?",
+   "melodii",
+   [
+    "poezii spuse",
+    "povești",
+    "ghicitori"
+   ],
+   "Vioara cântă melodia."
+  ],
+  [
+   "Pe care îl auzi cântând cu arcușul la concert?",
+   "violonistul",
+   [
+    "pianistul",
+    "fluierașul",
+    "toboșarul"
+   ],
+   "Violonistul cântă la vioară."
+  ],
+  [
+   "Cine cântă la pian?",
+   "pianistul",
+   [
+    "violonistul",
+    "chitaristul",
+    "fluierașul"
+   ],
+   "Pianistul apasă clapele."
+  ],
+  [
+   "Care voce ai tu, acum?",
+   "voce de copil",
+   [
+    "voce de bărbat",
+    "voce de bunic",
+    "voce de instrument"
+   ],
+   "Tu ești copil."
+  ],
+  [
+   "Cum sună vocea de copil, față de a tatălui?",
+   "mai subțire și mai înaltă",
+   [
+    "mai groasă și mai joasă",
+    "la fel",
+    "mai mormăită"
+   ],
+   "Vocea de copil e subțire."
+  ],
+  [
+   "Ce poate face o voce, dar nu poate face un pian?",
+   "să cânte cuvinte",
+   [
+    "să cânte melodii",
+    "să cânte sunete",
+    "să cânte tare"
+   ],
+   "Doar vocea rostește cuvinte."
+  ],
+  [
+   "Ce poate face și o voce, și un instrument?",
+   "să cânte o melodie",
+   [
+    "să rostească versuri",
+    "să spună o poezie",
+    "să vorbească"
+   ],
+   "Amândouă cântă melodii."
+  ],
+  [
+   "O voce cântă „Steaua sus răsare” gros și jos. Cine cântă, probabil?",
+   "un bărbat",
+   [
+    "o fetiță",
+    "un pian",
+    "o vioară"
+   ],
+   "Vocea groasă și joasă e de bărbat."
+  ],
+  [
+   "Auzi doar „tra-la-la” pe clape, fără voce. Cine cântă?",
+   "pianul",
+   [
+    "mama",
+    "tata",
+    "un copil"
+   ],
+   "Clapele sunt ale pianului."
+  ]
+ ],
+ "greu": [
+  [
+   "Auzi un cântec cu cuvinte, cu o voce groasă și joasă. Ce întrebare ți-a fost de ajuns ca să ghicești?",
+   "cum e vocea",
+   [
+    "ce culoare are",
+    "cât de mare e sala",
+    "ce oră e"
+   ],
+   "Vocea groasă și joasă e de bărbat."
+  ],
+  [
+   "Auzi o melodie fără cuvinte, cântată cu arcușul. Ce două lucruri te-au ajutat să ghicești vioara?",
+   "lipsa cuvintelor și arcușul",
+   [
+    "culoarea și mărimea",
+    "vocea groasă",
+    "cuvintele și clapele"
+   ],
+   "Fără cuvinte = instrument; arcuș = vioară."
+  ],
+  [
+   "Care e ordinea bună de ghicit?",
+   "întâi ascult dacă are cuvinte, apoi vocea",
+   [
+    "ghicesc înainte să ascult melodia până la capăt",
+    "mă uit pe geam, apoi ghicesc repede",
+    "ascult doar începutul și plec din sală"
+   ],
+   "Ascultăm pas cu pas."
+  ],
+  [
+   "Ce nu se potrivește cu celelalte?",
+   "vioara",
+   [
+    "vocea de bărbat",
+    "vocea de femeie",
+    "vocea de copil"
+   ],
+   "Vioara e instrument, restul sunt voci."
+  ],
+  [
+   "Care NU e un instrument, ca celelalte?",
+   "vocea bunicii",
+   [
+    "pianul",
+    "vioara",
+    "fluierul"
+   ],
+   "Vocea bunicii e de om, restul sunt instrumente."
+  ],
+  [
+   "Care NU e o voce de copil, ca celelalte?",
+   "vocea bunicului",
+   [
+    "vocea fetiței",
+    "vocea băiețelului",
+    "vocea colegei"
+   ],
+   "Bunicul are voce de bărbat, ceilalți de copil."
+  ],
+  [
+   "Ordonează vocile de la cea mai groasă la cea mai subțire.",
+   "bărbat, femeie, copil",
+   [
+    "copil, femeie, bărbat",
+    "femeie, bărbat, copil",
+    "copil, bărbat, femeie"
+   ],
+   "Bărbatul are vocea cea mai groasă."
+  ],
+  [
+   "Ordonează vocile de la cea mai subțire la cea mai groasă.",
+   "copil, femeie, bărbat",
+   [
+    "bărbat, femeie, copil",
+    "femeie, copil, bărbat",
+    "bărbat, copil, femeie"
+   ],
+   "Vocea de copil e cea mai subțire."
+  ],
+  [
+   "O voce cântă un cântec de leagăn, mai subțire decât a tatălui, dar nu de copil. Cine cântă?",
+   "mama",
+   [
+    "bunicul",
+    "fratele mic",
+    "vioara"
+   ],
+   "Vocea de femeie e între cele două."
+  ],
+  [
+   "Cântă un copil și un bărbat împreună. Ce voce e mai joasă?",
+   "a bărbatului",
+   [
+    "a copilului",
+    "la fel de joase",
+    "niciuna nu e joasă"
+   ],
+   "Vocea de bărbat e joasă."
+  ],
+  [
+   "Cântă o femeie și un copil. Ce voce e mai subțire, de obicei?",
+   "a copilului",
+   [
+    "a femeii",
+    "la fel",
+    "niciuna"
+   ],
+   "Vocea de copil e cea mai subțire."
+  ],
+  [
+   "La radio se aude o melodie fără cuvinte, cu sunete suflate. Ce e mai probabil?",
+   "un fluier",
+   [
+    "o vioară",
+    "un cor de copii",
+    "un bărbat care vorbește"
+   ],
+   "În fluier suflăm."
+  ],
+  [
+   "La radio se aude o melodie cu clape, apoi o voce de copil cântă versuri. Câți interpreți sunt?",
+   "2",
+   [
+    "1",
+    "3",
+    "4"
+   ],
+   "Pianul și copilul."
+  ],
+  [
+   "Un cor de copii cântă, iar un pian îi însoțește. Ce feluri de interpreți auzim?",
+   "voci de copii și un instrument",
+   [
+    "doar voci de bărbați",
+    "doar instrumente",
+    "doar voce de femeie"
+   ],
+   "Copiii cântă, pianul însoțește."
+  ],
+  [
+   "De ce nu putem spune că toți oamenii au aceeași voce?",
+   "fiecare om are vocea lui",
+   [
+    "toți oamenii vorbesc exact la fel",
+    "vocile oamenilor nu se aud",
+    "doar copiii au voce, adulții nu"
+   ],
+   "Ca și chipul, vocea e a fiecăruia."
+  ],
+  [
+   "Un copil spune: „Melodia nu are cuvinte, deci cântă sigur un bărbat.” Ce greșește?",
+   "fără cuvinte e mai probabil un instrument",
+   [
+    "nimic, are dreptate, cântă sigur un bărbat",
+    "trebuia să spună femeie",
+    "trebuia să spună copil"
+   ],
+   "Instrumentele cântă fără cuvinte."
+  ],
+  [
+   "Un copil spune: „Vocea e subțire, deci cântă bunicul.” Ce greșește?",
+   "bunicul are de obicei voce groasă",
+   [
+    "nimic, e corect ce spune el",
+    "bunicul e de fapt un instrument mare",
+    "vocea subțire e mereu de bărbat"
+   ],
+   "Vocea subțire e de copil sau de femeie."
+  ],
+  [
+   "Care descriere se potrivește cu vocea de copil?",
+   "subțire, ușoară, luminoasă",
+   [
+    "groasă, joasă și adâncă",
+    "fără cuvinte, cântată cu arcuș",
+    "cântată pe clape albe și negre"
+   ],
+   "Vocea copiilor e ușoară."
+  ],
+  [
+   "Care descriere se potrivește cu vioara?",
+   "melodie lină, fără cuvinte, cu arcuș",
+   [
+    "voce groasă de bărbat, cu versuri",
+    "clape albe și negre, apăsate",
+    "suflat într-un tub de lemn, cu găuri"
+   ],
+   "Vioara cântă cu arcușul."
+  ],
+  [
+   "Care descriere se potrivește cu pianul?",
+   "melodie fără cuvinte, cântată pe clape",
+   [
+    "voce subțire de copil, cu versuri",
+    "corzi ciupite cu degetele, ca la chitară",
+    "arcuș tras lin pe corzile viorii"
+   ],
+   "Pianul are clape."
+  ],
+  [
+   "Care descriere se potrivește cu vocea de bărbat?",
+   "groasă și joasă, cu cuvinte",
+   [
+    "subțire, cu arcuș",
+    "fără cuvinte, suflată",
+    "luminoasă, de copil"
+   ],
+   "Vocea de bărbat e groasă."
+  ],
+  [
+   "Ghicitoare: Am clape albe și negre, cânt fără cuvinte. Ce sunt?",
+   "pianul",
+   [
+    "vioara",
+    "fluierul",
+    "chitara"
+   ],
+   "Pianul are clape."
+  ],
+  [
+   "Ghicitoare: Am corzi și un arcuș, cânt lin. Ce sunt?",
+   "vioara",
+   [
+    "pianul",
+    "fluierul",
+    "toba"
+   ],
+   "Vioara cântă cu arcușul."
+  ],
+  [
+   "Ghicitoare: Sunt un tub în care sufli. Ce sunt?",
+   "fluierul",
+   [
+    "pianul",
+    "chitara",
+    "vioara"
+   ],
+   "Suflăm în fluier."
+  ],
+  [
+   "Ghicitoare: Am corzi pe care le ciupești cu degetele. Ce sunt?",
+   "chitara",
+   [
+    "fluierul",
+    "pianul",
+    "toba"
+   ],
+   "Ciupim corzile chitarei."
+  ],
+  [
+   "Ghicitoare: Cânt cu vocea groasă și sunt tatăl mamei tale. Cine sunt?",
+   "bunicul",
+   [
+    "bunica",
+    "fratele",
+    "vioara"
+   ],
+   "Bunicul are voce de bărbat."
+  ],
+  [
+   "Ghicitoare: Sunt în clasa întâi și cânt cu voce subțire. Cine sunt?",
+   "un copil",
+   [
+    "un bunic",
+    "un pian",
+    "un tată"
+   ],
+   "Elevii au voce de copil."
+  ],
+  [
+   "Ce greșeală e aici: „Vioara cântă cu clapele.”",
+   "vioara cântă cu arcușul",
+   [
+    "vioara cântă doar cu vocea",
+    "nu e nicio greșeală în propoziție",
+    "vioara se cântă suflând în ea"
+   ],
+   "Clapele sunt ale pianului."
+  ],
+  [
+   "Ce greșeală e aici: „Fluierul are arcuș.”",
+   "în fluier suflăm",
+   [
+    "fluierul are clape",
+    "nu e nicio greșeală",
+    "fluierul are corzi"
+   ],
+   "Arcușul e al viorii."
+  ],
+  [
+   "Ce greșeală e aici: „Vocea copilului e cea mai groasă.”",
+   "vocea copilului e subțire",
+   [
+    "vocea copilului e ca o vioară",
+    "nu e nicio greșeală",
+    "copiii nu au voce"
+   ],
+   "Vocea de bărbat e cea mai groasă."
+  ],
+  [
+   "Ana, Bunicul și Pianul cântă pe rând. Cine cântă fără cuvinte?",
+   "pianul",
+   [
+    "Ana",
+    "bunicul",
+    "toți trei"
+   ],
+   "Pianul e instrument."
+  ],
+  [
+   "Mama, Tata și Fratele mic cântă pe rând. Cine are vocea cea mai groasă?",
+   "tata",
+   [
+    "mama",
+    "fratele mic",
+    "toți la fel"
+   ],
+   "Vocea de bărbat e cea mai groasă."
+  ],
+  [
+   "Mama, Tata și Fratele mic cântă pe rând. Cine are vocea cea mai subțire?",
+   "fratele mic",
+   [
+    "tata",
+    "mama",
+    "toți la fel"
+   ],
+   "Vocea de copil e cea mai subțire."
+  ],
+  [
+   "Ai auzit 3 voci de copii și 2 instrumente. Câți interpreți ai auzit?",
+   "5",
+   [
+    "3",
+    "2",
+    "6"
+   ],
+   "3 + 2 = 5."
+  ],
+  [
+   "La serbare cântă 6 copii și o vioară. Câte voci de om se aud?",
+   "6",
+   [
+    "7",
+    "1",
+    "5"
+   ],
+   "Vioara nu e voce de om."
+  ],
+  [
+   "Un cor are 4 bărbați și 5 femei. Câte voci groase de bărbat sunt?",
+   "4",
+   [
+    "5",
+    "9",
+    "1"
+   ],
+   "Doar bărbații au voce groasă."
+  ],
+  [
+   "Și o femeie poate cânta un cântec de leagăn.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Oricine poate cânta, cu vocea lui."
+  ],
+  [
+   "Un instrument poate rosti cuvintele cântecului.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Instrumentul cântă melodia fără cuvinte."
+  ],
+  [
+   "Ce te ajută să recunoști vocea mamei la telefon, fără s-o vezi?",
+   "felul vocii ei, pe care îl cunoști",
+   [
+    "culoarea rochiei pe care o poartă",
+    "numele scris pe telefonul ei",
+    "ora la care te sună de obicei"
+   ],
+   "Fiecare om are vocea lui."
+  ],
+  [
+   "De ce nu te ajută ochii în jocul „Recunoaște interpretul”?",
+   "interpretul e ascuns, doar îl auzim",
+   [
+    "ochii văd prin pereți",
+    "e întuneric mereu",
+    "ochii aud"
+   ],
+   "Ghicim doar ascultând."
+  ],
+  [
+   "Care e cel mai bun indiciu că e o voce de om, nu un instrument?",
+   "auzim cuvinte",
+   [
+    "auzim o melodie",
+    "auzim sunete",
+    "auzim ritm"
+   ],
+   "Doar oamenii cântă cuvinte."
+  ],
+  [
+   "Care e cel mai bun indiciu că e o voce de copil, nu de bărbat?",
+   "vocea e subțire și luminoasă",
+   [
+    "vocea e groasă",
+    "vocea e joasă",
+    "nu sunt cuvinte"
+   ],
+   "Vocea de copil e subțire."
+  ],
+  [
+   "Cine are vocea mai asemănătoare cu a ta: colegul de bancă sau bunicul?",
+   "colegul de bancă",
+   [
+    "bunicul",
+    "amândoi la fel",
+    "niciunul dintre ei"
+   ],
+   "Amândoi aveți voce de copil."
+  ],
+  [
+   "Fratele mare, de 20 de ani, cântă cu o voce groasă. Ce voce are acum?",
+   "de bărbat",
+   [
+    "de copil",
+    "de femeie",
+    "de instrument"
+   ],
+   "Adulții bărbați au voce groasă."
+  ],
+  [
+   "O fetiță cântă un colind și un pian o însoțește. Ce faci ca să le deosebești?",
+   "ascult cine rostește cuvinte",
+   [
+    "mă uit la culoarea pianului",
+    "îmi astup urechile cu mâinile",
+    "ghicesc la întâmplare"
+   ],
+   "Fetița cântă cuvinte, pianul melodia."
+  ],
+  [
+   "În care situație cântă un instrument?",
+   "auzi o melodie cântată la clape",
+   [
+    "auzi un copil care spune versuri",
+    "auzi o bunică ce cântă",
+    "auzi un tată ce cântă"
+   ],
+   "Clapele sunt ale pianului."
+  ],
+  [
+   "În care situație cântă o voce de femeie?",
+   "o mamă cântă un cântec de leagăn",
+   [
+    "un pian cântă un colind",
+    "un tată cântă",
+    "un bunic fluieră"
+   ],
+   "Mama are voce de femeie."
+  ],
+  [
+   "În care situație cântă o voce de bărbat?",
+   "bunicul cântă un colind",
+   [
+    "o fetiță cântă",
+    "o vioară cântă",
+    "mama cântă"
+   ],
+   "Bunicul are voce de bărbat."
+  ],
+  [
+   "Care întrebare NU te ajută să ghicești cine cântă?",
+   "Ce haine poartă?",
+   [
+    "Aud cuvinte?",
+    "Vocea e groasă sau subțire?",
+    "Aud clape sau arcuș?"
+   ],
+   "Hainele nu se aud."
+  ],
+  [
+   "Care e regula lecției?",
+   "recunoaștem cine cântă după voce sau instrument",
+   [
+    "ghicim cine cântă după hainele pe care le poartă",
+    "nu ascultăm deloc, doar ne uităm la poze",
+    "toate vocile sunt la fel, nu le putem deosebi"
+   ],
+   "Ascultarea atentă ne spune cine cântă."
+  ],
+  [
+   "Cum sunt vocile, de la bărbat la copil?",
+   "tot mai subțiri",
+   [
+    "tot mai groase",
+    "la fel",
+    "tot mai joase"
+   ],
+   "Bărbat gros, femeie mai subțire, copil cel mai subțire."
+  ],
+  [
+   "Un instrument și un copil cântă aceeași melodie. Ce îi deosebește?",
+   "copilul rostește cuvinte",
+   [
+    "instrumentul rostește cuvinte",
+    "nu se deosebesc",
+    "copilul cântă cu arcușul"
+   ],
+   "Doar vocea are cuvinte."
+  ],
+  [
+   "De ce vioara poate cânta „lin”?",
+   "arcușul alunecă ușor pe corzi",
+   [
+    "o lovim tare cu bețele",
+    "are clape albe și negre",
+    "suflăm cu putere în ea"
+   ],
+   "Arcușul face sunete line."
+  ],
+  [
+   "Ce interpret ai alege pentru o melodie fără cuvinte la serbare?",
+   "pianul",
+   [
+    "o poezie spusă",
+    "un copil care recită",
+    "un bunic care povestește"
+   ],
+   "Instrumentul cântă melodia fără cuvinte."
+  ],
+  [
+   "Ce interpret ai alege pentru un cântec cu versuri despre clasa întâi?",
+   "corul de copii",
+   [
+    "un fluier singur",
+    "un pian fără voce",
+    "o vioară singură"
+   ],
+   "Versurile le cântă vocile."
+  ]
+ ]
+}

@@ -1,0 +1,1510 @@
+{
+ "id": "3-educatie-fizica-escaladare-catarare-tarare",
+ "titlu": "Escaladarea, cățărarea și târârea în siguranță",
+ "clasa": 3,
+ "materie": "educatie-fizica",
+ "usor": [
+  [
+   "Ce înseamnă târârea?",
+   "să înaintăm aproape de sol",
+   [
+    "să urcăm pe scara fixă până sus",
+    "să sărim peste ladă",
+    "să alergăm pe loc"
+   ],
+   "Târâm pe sub obstacole, aproape de sol."
+  ],
+  [
+   "Ce înseamnă escaladarea?",
+   "să trecem peste un obstacol",
+   [
+    "să ne târâm pe burtă",
+    "să alergăm în cerc",
+    "să dormim"
+   ],
+   "Trecem peste bancă, ladă sau capră."
+  ],
+  [
+   "Ce înseamnă cățărarea?",
+   "să urcăm, ținându-ne cu mâinile și picioarele",
+   [
+    "să ne târâm pe sub obstacole",
+    "să alergăm repede",
+    "să sărim coarda"
+   ],
+   "Urcăm pe bancă înclinată sau pe scara fixă."
+  ],
+  [
+   "Câte verificări facem înainte de orice traseu?",
+   "4",
+   [
+    "1",
+    "2",
+    "10"
+   ],
+   "Aparat stabil, saltele, profesorul, palme uscate și șireturi legate."
+  ],
+  [
+   "Ce verificăm la aparat înainte să urcăm?",
+   "că e stabil",
+   [
+    "că e colorat frumos, în culori vii",
+    "că e nou",
+    "că e mare"
+   ],
+   "Aparatul nu trebuie să se clatine."
+  ],
+  [
+   "Ce trebuie să fie sub aparat?",
+   "saltele",
+   [
+    "scaune și mese",
+    "jucării",
+    "nimic, podeaua goală"
+   ],
+   "Saltelele ne protejează."
+  ],
+  [
+   "Unde trebuie să fie profesorul când urcăm?",
+   "lângă noi",
+   [
+    "în cancelarie, la cafea",
+    "afară, în curte",
+    "acasă"
+   ],
+   "Profesorul ne supraveghează."
+  ],
+  [
+   "Cum trebuie să fie palmele?",
+   "uscate",
+   [
+    "ude și cu săpun",
+    "murdare de cremă",
+    "în mănuși groase"
+   ],
+   "Palmele uscate nu alunecă."
+  ],
+  [
+   "Ce verificăm la pantofi?",
+   "șireturile legate",
+   [
+    "culoarea șireturilor, să se potrivească",
+    "mărimea pantofilor colegilor",
+    "dacă sunt noi"
+   ],
+   "Șireturile dezlegate ne pot împiedica."
+  ],
+  [
+   "Târârea ca un pisoi se face...",
+   "pe genunchi și pe palme",
+   [
+    "pe vârfuri",
+    "pe spate, cu tălpile",
+    "culcat, cu antebrațele"
+   ],
+   "Ca un pisoi, cu spatele jos.",
+   "🐱"
+  ],
+  [
+   "Cum ținem spatele la târârea ca un pisoi?",
+   "jos",
+   [
+    "sus, cocoșat ca o cocoașă",
+    "drept în sus",
+    "întors lateral"
+   ],
+   "Spatele jos ca să nu atingem obstacolul."
+  ],
+  [
+   "Cum înaintăm la târârea ca o șopârlă?",
+   "cu antebrațele",
+   [
+    "cu bărbia, împingând",
+    "pe vârfuri, sus",
+    "pe genunchi și palme"
+   ],
+   "Ne tragem cu antebrațele, picioarele împing.",
+   "🦎"
+  ],
+  [
+   "La târârea ca o șopârlă stăm...",
+   "pe burtă",
+   [
+    "pe spate, cu fața în sus",
+    "în genunchi",
+    "în picioare"
+   ],
+   "Culcat pe burtă."
+  ],
+  [
+   "La târârea pe spate, cu ce împingem?",
+   "cu tălpile",
+   [
+    "cu bărbia și nasul",
+    "cu urechile",
+    "cu coatele în sus"
+   ],
+   "Împingem cu tălpile și alunecăm."
+  ],
+  [
+   "Pe sub bancă, bărbia o ținem...",
+   "în piept",
+   [
+    "sus, spre tavan",
+    "pe bancă",
+    "afară, în față"
+   ],
+   "Bărbia în piept ne apără capul."
+  ],
+  [
+   "Cum înaintăm pe sub bancă?",
+   "încet",
+   [
+    "cât mai repede, ca la întrecere",
+    "sărind",
+    "cu ochii închiși"
+   ],
+   "Târârea nu e o întrecere de viteză."
+  ],
+  [
+   "Ce facem înainte să intrăm pe sub bancă?",
+   "ne uităm cât e de joasă",
+   [
+    "închidem ochii și intrăm repede",
+    "strigăm tare",
+    "sărim peste ea"
+   ],
+   "Așa ne potrivim poziția."
+  ],
+  [
+   "Trecerea peste o ladă de gimnastică se numește...",
+   "escaladare",
+   [
+    "târâre pe sub bancă",
+    "alergare",
+    "săritură la coardă"
+   ],
+   "Escaladăm obstacolele înalte."
+  ],
+  [
+   "Care obstacol îl escaladăm?",
+   "lada de gimnastică",
+   [
+    "o linie trasă pe podea",
+    "un jalon mic",
+    "o coardă pe jos"
+   ],
+   "Lada e un obstacol înalt."
+  ],
+  [
+   "Ce punem întâi pe obstacol la escaladare?",
+   "palmele",
+   [
+    "capul și umerii",
+    "un picior, sărind",
+    "spatele"
+   ],
+   "Palmele pe obstacol, apoi un genunchi sau un picior."
+  ],
+  [
+   "Cum aterizăm pe saltea după ladă?",
+   "cu genunchii îndoiți",
+   [
+    "cu capul înainte",
+    "pe spate, întinși",
+    "pe un picior"
+   ],
+   "Genunchii îndoiți, ca un arc."
+  ],
+  [
+   "Cum coborâm pe partea cealaltă a obstacolului?",
+   "cu fața spre obstacol sau sărind mic",
+   [
+    "cu capul înainte, rostogolindu-ne",
+    "sărind sus, cu spatele",
+    "alunecând pe burtă"
+   ],
+   "Coborâm controlat."
+  ],
+  [
+   "Pe ce urcăm la cățărarea pe banca înclinată?",
+   "pe mâini și pe picioare",
+   [
+    "doar pe genunchi",
+    "doar pe mâini",
+    "pe spate"
+   ],
+   "Ne ținem de margini."
+  ],
+  [
+   "De ce e prins un capăt al băncii înclinate?",
+   "de scara fixă",
+   [
+    "de ușa sălii",
+    "de un copil",
+    "de nimic"
+   ],
+   "Capătul de sus e prins de scara fixă."
+  ],
+  [
+   "Cum coborâm de pe scara fixă?",
+   "cu fața spre scară",
+   [
+    "cu spatele spre scară, privind sala",
+    "sărind de sus",
+    "alunecând pe bare"
+   ],
+   "Cu fața spre scară, treaptă cu treaptă."
+  ],
+  [
+   "Ce e cel mai greu la cățărare?",
+   "coborârea",
+   [
+    "urcarea primei trepte",
+    "privitul în sus",
+    "statul jos"
+   ],
+   "Coborârea cere cea mai mare atenție."
+  ],
+  [
+   "Câte puncte de sprijin păstrăm pe scară?",
+   "3",
+   [
+    "1",
+    "2",
+    "4"
+   ],
+   "Două mâini și un picior sau două picioare și o mână."
+  ],
+  [
+   "Sărim de sus de pe scara fixă?",
+   "nu, niciodată",
+   [
+    "da, dacă e saltea",
+    "da, mereu",
+    "da, dacă sărim frumos"
+   ],
+   "Nu sărim niciodată de sus."
+  ],
+  [
+   "Câți copii urcă deodată pe scara fixă?",
+   "unul",
+   [
+    "doi, unul lângă altul",
+    "trei",
+    "toată clasa"
+   ],
+   "Pe scară urcă un singur copil odată."
+  ],
+  [
+   "Colegul n-a coborât încă de pe scară. Ce faci?",
+   "aștept semnalul",
+   [
+    "urc lângă el, ca să-l ajut",
+    "îl trag de picior",
+    "sar pe bancă"
+   ],
+   "Pornim doar după ce primul coboară."
+  ],
+  [
+   "Cine dă semnalul pentru următorul copil?",
+   "profesorul",
+   [
+    "colegul care e sus pe scară",
+    "un copil din spate",
+    "nimeni"
+   ],
+   "Profesorul dă semnalul."
+  ],
+  [
+   "Unde ne putem cățăra în afara orei de sport?",
+   "la locul de joacă",
+   [
+    "pe gardul școlii, după ore",
+    "pe raftul cu cărți",
+    "pe stâlpi"
+   ],
+   "La locurile de joacă amenajate."
+  ],
+  [
+   "Pe ce nu ne cățărăm acasă?",
+   "pe dulapuri și rafturi",
+   [
+    "pe scara pusă de părinți, cu ei",
+    "pe nimic, nici pe saltea",
+    "pe covor"
+   ],
+   "Rafturile și dulapurile pot cădea."
+  ],
+  [
+   "Te poți cățăra pe dulap ca să iei o jucărie?",
+   "nu, cer ajutor",
+   [
+    "da, încet și atent",
+    "da, dacă sar apoi",
+    "da, cu un scaun"
+   ],
+   "Cerem ajutorul unui adult.",
+   "🗄️"
+  ],
+  [
+   "Pe ce nu ne cățărăm afară?",
+   "pe garduri și stâlpi",
+   [
+    "pe aparatele de la locul de joacă",
+    "pe tobogan, cu grijă",
+    "pe nimic"
+   ],
+   "Gardurile și stâlpii sunt periculoși."
+  ],
+  [
+   "Cine trebuie să fie aproape când ne cățărăm la locul de joacă?",
+   "un adult",
+   [
+    "un copil mai mic",
+    "un câine",
+    "nimeni"
+   ],
+   "Un adult în apropiere."
+  ],
+  [
+   "Târârea este o întrecere de viteză?",
+   "nu",
+   [
+    "da"
+   ],
+   "Târâm încet, ca să nu ne lovim."
+  ],
+  [
+   "Ce facem dacă ne e teamă pe sub bancă?",
+   "înaintăm încet, cu bărbia în piept",
+   [
+    "ne grăbim cât putem, cu capul sus",
+    "închidem ochii",
+    "renunțăm să mai respirăm"
+   ],
+   "Încet și atent."
+  ],
+  [
+   "Ce poate fi un obstacol de escaladat?",
+   "o capră de gimnastică",
+   [
+    "o linie de cretă pe podea",
+    "un con mic",
+    "o minge mică"
+   ],
+   "Bancă, ladă, capră."
+  ],
+  [
+   "Adevărat sau fals: pe scara fixă urcă doi copii deodată, ca să termine repede.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Urcă un singur copil odată."
+  ],
+  [
+   "Adevărat sau fals: coborâm de pe scara fixă treaptă cu treaptă.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Treaptă cu treaptă, cu fața spre scară."
+  ],
+  [
+   "Adevărat sau fals: verificăm aparatul înainte de traseu.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Verificările ne țin în siguranță."
+  ],
+  [
+   "Ce faci dacă ai palmele ude înainte de scară?",
+   "le șterg",
+   [
+    "urc oricum, repede",
+    "le ung cu cremă",
+    "le spăl cu apă"
+   ],
+   "Palmele uscate nu alunecă."
+  ],
+  [
+   "Ce faci dacă ai șiretul dezlegat?",
+   "îl leg înainte să urc",
+   [
+    "urc și îl leg sus, pe scară",
+    "îl las așa",
+    "îl scot de tot"
+   ],
+   "Șireturile legate, înainte de traseu."
+  ],
+  [
+   "Ce înseamnă „obstacole puse unul după altul”?",
+   "un traseu",
+   [
+    "o singură bancă, singură",
+    "o pauză",
+    "un joc de masă"
+   ],
+   "Obstacolele în șir formează un traseu."
+  ],
+  [
+   "La escaladare, cu ce urcăm după palme?",
+   "cu un genunchi sau un picior",
+   [
+    "cu capul, sprijinit de ladă",
+    "cu spatele",
+    "cu bărbia"
+   ],
+   "Palmele, apoi genunchiul sau piciorul."
+  ],
+  [
+   "Ce faci sus, la capătul băncii înclinate?",
+   "trec pe scara fixă",
+   [
+    "sar direct pe saltea",
+    "mă întind și dorm",
+    "mă întorc cu spatele"
+   ],
+   "Sus trecem pe scara fixă."
+  ],
+  [
+   "Cum ne ținem pe banca înclinată?",
+   "de margini",
+   [
+    "de colegul din față",
+    "de nimic, cu mâinile sus",
+    "de saltea"
+   ],
+   "Mâinile pe marginile băncii."
+  ],
+  [
+   "Ce animal imităm la târârea pe genunchi și palme?",
+   "pisoiul",
+   [
+    "șarpele, pe burtă",
+    "pasărea",
+    "peștele"
+   ],
+   "Ca un pisoi."
+  ],
+  [
+   "Ce animal imităm la târârea pe burtă, cu antebrațele?",
+   "șopârla",
+   [
+    "pisoiul, pe genunchi",
+    "iepurele",
+    "calul"
+   ],
+   "Ca o șopârlă."
+  ],
+  [
+   "Ce dacă urci pe o scară care se clatină?",
+   "e periculos, nu urc",
+   [
+    "e mai distractiv, urc repede",
+    "e bine, mă țin cu o mână",
+    "nu contează"
+   ],
+   "Aparatul trebuie stabil."
+  ]
+ ],
+ "normal": [
+  [
+   "Care sunt cele patru verificări înainte de traseu?",
+   "aparat stabil, saltele, profesor, palme și șireturi",
+   [
+    "culoarea aparatului, muzica, apa și gustarea de la pauză",
+    "doar saltelele",
+    "doar pantofii noi"
+   ],
+   "Toate patru, de fiecare dată."
+  ],
+  [
+   "Care verificare lipsește: aparat stabil, saltele, palme uscate și șireturi legate?",
+   "profesorul lângă noi",
+   [
+    "culoarea saltelelor de sub aparat",
+    "colegul de bancă",
+    "ora exactă"
+   ],
+   "Profesorul trebuie să fie aproape."
+  ],
+  [
+   "Care verificare lipsește: saltele, profesorul aproape, palme și șireturi?",
+   "aparatul stabil",
+   [
+    "aparatul vopsit de curând",
+    "muzica de fond",
+    "geamul deschis"
+   ],
+   "Aparatul nu trebuie să se clatine."
+  ],
+  [
+   "Ce variantă de târâre folosești pe sub o bancă foarte joasă?",
+   "pe spate, cu tălpile",
+   [
+    "pe genunchi, cu spatele sus, ca pisoiul",
+    "în picioare, aplecat",
+    "sărind"
+   ],
+   "Pe spate alunecăm pe sub bancă."
+  ],
+  [
+   "Ce variantă de târâre folosești pe sub o sfoară ceva mai înaltă?",
+   "ca un pisoi",
+   [
+    "pe spate, împingând cu tălpile",
+    "în picioare",
+    "sărind peste ea"
+   ],
+   "Pisoiul are loc pe sub o sfoară mai înaltă."
+  ],
+  [
+   "Ce variantă de târâre e cea mai joasă?",
+   "ca o șopârlă, pe burtă",
+   [
+    "ca un pisoi, cu spatele sus",
+    "în genunchi, drept",
+    "în picioare, aplecat"
+   ],
+   "Pe burtă suntem cel mai aproape de sol."
+  ],
+  [
+   "De ce ținem spatele jos la târârea ca un pisoi?",
+   "ca să nu atingem obstacolul",
+   [
+    "ca să mergem mai repede decât ceilalți",
+    "ca să ne odihnim",
+    "ca să vedem tavanul"
+   ],
+   "Spatele jos trece pe sub obstacol."
+  ],
+  [
+   "Andrei se grăbește pe sub bancă și se lovește. Ce a greșit?",
+   "târârea nu e o întrecere",
+   [
+    "trebuia să meargă și mai repede, sigur",
+    "trebuia cu capul sus",
+    "nu a greșit"
+   ],
+   "Încet și atent."
+  ],
+  [
+   "Ioana coboară de pe scara fixă cu spatele la scară. Ce îi spui?",
+   "coboară cu fața spre scară",
+   [
+    "coboară sărind, e mai repede",
+    "coboară alunecând pe bare",
+    "coboară cu ochii închiși"
+   ],
+   "Cu fața spre scară, treaptă cu treaptă."
+  ],
+  [
+   "Mihai vrea să sară de pe a treia treaptă a scării. Ce îi spui?",
+   "coborâm treaptă cu treaptă",
+   [
+    "sari, că e saltea jos și nu te lovești",
+    "sari cu genunchii întinși",
+    "sari cu spatele"
+   ],
+   "Nu sărim niciodată de sus."
+  ],
+  [
+   "Cel din fața ta urcă prea încet. Ce faci?",
+   "aștept",
+   [
+    "îl împing de la spate",
+    "urc lângă el",
+    "îl trag jos"
+   ],
+   "Pe scară urcă unul singur."
+  ],
+  [
+   "Ce înseamnă regula celor trei puncte de sprijin?",
+   "trei sprijine pe scară mereu",
+   [
+    "doar trei trepte urcate pe zi, nu mai mult",
+    "trei copii pe scară",
+    "trei sărituri de sus"
+   ],
+   "Mutăm doar o mână sau un picior odată."
+  ],
+  [
+   "Ai două mâini și un picior pe scară. Ce poți muta?",
+   "celălalt picior",
+   [
+    "ambele mâini deodată",
+    "o mână și un picior deodată",
+    "tot corpul, sărind"
+   ],
+   "Mutăm o singură parte, ceilalți trei rămân."
+  ],
+  [
+   "Câte mâini sau picioare muți odată pe scara fixă?",
+   "una singură",
+   [
+    "două deodată",
+    "trei",
+    "toate patru"
+   ],
+   "Ceilalți trei rămân pe scară."
+  ],
+  [
+   "Ce faci după ce primul coleg a coborât de pe scară?",
+   "aștept semnalul profesorului",
+   [
+    "urc imediat, fără semnal",
+    "plec din sală",
+    "urc cu încă un coleg"
+   ],
+   "Semnalul profesorului."
+  ],
+  [
+   "De ce urcă un singur copil odată pe scară?",
+   "ca să nu se împingă sau să cadă",
+   [
+    "ca să fie mai frumos de privit de pe bancă",
+    "ca să terminăm mai târziu",
+    "ca să ne plictisim"
+   ],
+   "Siguranța fiecăruia."
+  ],
+  [
+   "Ce faci dacă saltelele nu sunt sub aparat?",
+   "nu urc și spun profesorului",
+   [
+    "urc oricum, cu grijă mare, încet",
+    "sar peste aparat",
+    "aduc o pernă de acasă"
+   ],
+   "Fără saltele nu începem."
+  ],
+  [
+   "Ce faci dacă profesorul a ieșit din sală?",
+   "aștept, nu urc pe aparat",
+   [
+    "urc repede, înainte să vină",
+    "organizez eu traseul",
+    "sar pe saltele"
+   ],
+   "Urcăm doar cu profesorul lângă noi."
+  ],
+  [
+   "La escaladarea lăzii, ordinea corectă este...",
+   "palmele, genunchiul, trecerea, coborârea",
+   [
+    "coborârea, palmele, trecerea, genunchiul",
+    "săritura, apoi palmele",
+    "trecerea, apoi palmele"
+   ],
+   "Întâi palmele, apoi genunchiul, apoi trecem."
+  ],
+  [
+   "De ce coborâm sărind mic, cu genunchii îndoiți, nu de foarte sus?",
+   "ca să nu ne lovim genunchii",
+   [
+    "ca să zburăm mai mult prin aer",
+    "ca să facem zgomot",
+    "ca să cădem frumos"
+   ],
+   "Aterizarea moale."
+  ],
+  [
+   "Ce deprindere folosești când treci pe sub o masă, la joacă?",
+   "târârea",
+   [
+    "escaladarea, pe deasupra",
+    "cățărarea",
+    "alergarea"
+   ],
+   "Pe sub obstacole ne târâm."
+  ],
+  [
+   "Ce deprindere folosești când treci peste un trunchi de copac căzut?",
+   "escaladarea",
+   [
+    "târârea, pe sub el",
+    "cățărarea pe un stâlp",
+    "înotul"
+   ],
+   "Trecem peste obstacol."
+  ],
+  [
+   "Ce deprindere folosești când urci pe plasa de la locul de joacă?",
+   "cățărarea",
+   [
+    "târârea pe burtă",
+    "escaladarea unei lăzi",
+    "săritura"
+   ],
+   "Urcăm ținându-ne."
+  ],
+  [
+   "Unde e potrivit să exersezi cățărarea în weekend?",
+   "la locul de joacă, cu un adult",
+   [
+    "pe gardul vecinului, singur",
+    "pe copacul înalt din parc",
+    "pe balconul blocului"
+   ],
+   "Locurile amenajate, cu un adult."
+  ],
+  [
+   "De ce nu ne cățărăm pe rafturi acasă?",
+   "raftul poate cădea peste noi",
+   [
+    "raftul e prea jos ca să conteze",
+    "cărțile se supără",
+    "e voie, dacă e liber"
+   ],
+   "Rafturile nu sunt făcute pentru cățărare."
+  ],
+  [
+   "Ce faci dacă vrei o jucărie de pe dulap?",
+   "cer ajutorul unui adult",
+   [
+    "urc pe scaun pus pe masă",
+    "mă cațăr pe rafturi",
+    "sar după ea"
+   ],
+   "Cerem ajutor."
+  ],
+  [
+   "Care exercițiu e de târâre?",
+   "trecerea pe sub bancă, pe spate",
+   [
+    "trecerea peste ladă, cu palmele",
+    "urcarea pe scară",
+    "săritura coardei"
+   ],
+   "Pe sub obstacol, aproape de sol."
+  ],
+  [
+   "Care exercițiu e de escaladare?",
+   "trecerea peste capră",
+   [
+    "trecerea pe sub sfoară",
+    "urcarea pe scara fixă",
+    "alergarea în zigzag"
+   ],
+   "Peste obstacol înalt."
+  ],
+  [
+   "Care exercițiu e de cățărare?",
+   "urcarea pe banca înclinată",
+   [
+    "trecerea pe sub bancă",
+    "trecerea peste ladă",
+    "săritura în lungime"
+   ],
+   "Urcăm pe o pantă."
+  ],
+  [
+   "Care pereche e corectă?",
+   "șopârla – târâre pe burtă",
+   [
+    "pisoiul – târâre pe spate",
+    "șopârla – pe genunchi",
+    "pisoiul – escaladare"
+   ],
+   "Șopârla se târăște pe burtă."
+  ],
+  [
+   "Care pereche se potrivește?",
+   "lada – escaladare",
+   [
+    "lada – târâre pe sub ea",
+    "scara fixă – târâre",
+    "banca joasă – cățărare"
+   ],
+   "Lada se escaladează."
+  ],
+  [
+   "Care pereche nu se potrivește?",
+   "scara fixă – târâre",
+   [
+    "scara fixă – cățărare",
+    "lada – escaladare",
+    "sfoara joasă – târâre"
+   ],
+   "Pe scara fixă ne cățărăm."
+  ],
+  [
+   "Adevărat sau fals: la escaladare putem coborî cu fața spre obstacol.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Sau sărind mic pe saltea."
+  ],
+  [
+   "Adevărat sau fals: ne putem cățăra pe stâlpi dacă suntem atenți.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Nu ne cățărăm pe stâlpi, garduri sau copaci înalți."
+  ],
+  [
+   "Ce faci cu capul când treci pe sub un obstacol jos?",
+   "bărbia în piept, capul jos",
+   [
+    "capul sus, privind tavanul",
+    "capul întors în spate",
+    "capul afară, înainte"
+   ],
+   "Bărbia în piept ne apără."
+  ],
+  [
+   "Ce faci dacă te-ai blocat sub bancă?",
+   "ies încet, înapoi",
+   [
+    "mă ridic brusc, ca să ies mai repede",
+    "mă zbat repede",
+    "strig și împing banca"
+   ],
+   "Calm și încet."
+  ],
+  [
+   "Ce faci dacă un coleg te grăbește pe scară?",
+   "îmi păstrez ritmul și cele 3 puncte",
+   [
+    "sar de pe scară ca să termin mai repede",
+    "las o mână liberă",
+    "cobor cu spatele"
+   ],
+   "Siguranța înaintea vitezei."
+  ],
+  [
+   "Ce faci când ajungi sus pe scara fixă?",
+   "mă țin bine",
+   [
+    "dau drumul cu ambele mâini și salut",
+    "sar pe saltea",
+    "mă las pe spate"
+   ],
+   "Ne ținem mereu."
+  ],
+  [
+   "Ce exercițiu de pe banca de gimnastică antrenează brațele?",
+   "mă trag cu brațele, culcat pe burtă",
+   [
+    "stau așezat pe bancă, liniștit",
+    "sar peste bancă",
+    "alerg lângă bancă"
+   ],
+   "Tracțiune cu brațele pe bancă."
+  ],
+  [
+   "La târârea joasă, cum se mișcă brațul și piciorul?",
+   "brațul și piciorul opus, împreună",
+   [
+    "brațul și piciorul din aceeași parte",
+    "doar picioarele",
+    "doar brațele"
+   ],
+   "Ca la mers: opus."
+  ],
+  [
+   "Ce pantofi sunt potriviți pentru cățărare?",
+   "cei de sport, legați bine",
+   [
+    "papucii de casă, desfăcuți",
+    "cizmele de cauciuc",
+    "sandalele"
+   ],
+   "Pantofii de sport nu alunecă."
+  ],
+  [
+   "De ce nu urcăm pe aparate cu o gustare în mână?",
+   "ne trebuie mâinile libere",
+   [
+    "gustarea se poate răci sau murdări",
+    "colegii vor și ei",
+    "e voie, dacă e mică"
+   ],
+   "Mâinile se țin de aparat."
+  ],
+  [
+   "Ce e primul lucru pe care îl faci la sala de sport, înainte de traseu?",
+   "ascult explicațiile și verific",
+   [
+    "urc direct pe scara fixă, până sus",
+    "sar pe saltele",
+    "mă ascund sub bancă"
+   ],
+   "Ascultăm și verificăm."
+  ],
+  [
+   "Unde stă colegul care așteaptă la scară?",
+   "la distanță, lângă profesor",
+   [
+    "chiar sub copilul care urcă",
+    "pe a doua treaptă",
+    "pe bancă, sărind"
+   ],
+   "Nu stăm sub cel care urcă."
+  ],
+  [
+   "Ce faci dacă saltelele s-au mișcat în timpul traseului?",
+   "spun profesorului să le îndrepte",
+   [
+    "sar oricum, unde sunt",
+    "le împing cu piciorul, în timp ce urc",
+    "continui"
+   ],
+   "Saltelele trebuie la locul lor."
+  ],
+  [
+   "Care e cea mai sigură variantă de a coborî de pe ladă?",
+   "sar mic, genunchii îndoiți",
+   [
+    "sar cu capul înainte, peste saltea",
+    "mă rostogolesc pe ladă",
+    "sar cu spatele, sus"
+   ],
+   "Aterizare moale."
+  ],
+  [
+   "Ce animal se cațără bine și seamănă cu noi pe scara fixă?",
+   "maimuța",
+   [
+    "peștele",
+    "melcul",
+    "șarpele"
+   ],
+   "Maimuța se ține cu mâinile și picioarele.",
+   "🐒"
+  ],
+  [
+   "Ce înseamnă „culcat facial”?",
+   "culcat pe burtă, cu fața în jos",
+   [
+    "culcat pe spate, cu fața în sus",
+    "stând în picioare",
+    "așezat"
+   ],
+   "Facial: cu fața spre sol."
+  ],
+  [
+   "Ce exercițiu faci culcat facial pe bancă?",
+   "mă trag înainte cu brațele",
+   [
+    "sar peste bancă cu elan",
+    "urc pe scara fixă",
+    "alerg pe bancă"
+   ],
+   "Tracțiune cu brațele."
+  ],
+  [
+   "De ce ne uităm cât e de joasă banca înainte să trecem pe sub ea?",
+   "ca să aleg varianta potrivită de târâre",
+   [
+    "ca s-o mut din drum",
+    "ca să sar peste ea",
+    "ca să o număr"
+   ],
+   "Potrivim poziția după înălțime."
+  ]
+ ],
+ "greu": [
+  [
+   "Care exercițiu nu se potrivește cu celelalte?",
+   "urcarea pe scara fixă",
+   [
+    "târârea ca pisoiul, pe genunchi",
+    "târârea ca șopârla",
+    "târârea pe spate"
+   ],
+   "Celelalte trei sunt variante de târâre."
+  ],
+  [
+   "Care exercițiu nu face parte din grupul lor?",
+   "trecerea pe sub bancă",
+   [
+    "trecerea peste ladă",
+    "trecerea peste capră",
+    "trecerea peste banca de gimnastică"
+   ],
+   "Celelalte sunt escaladări."
+  ],
+  [
+   "Care cuvânt nu se potrivește?",
+   "sărim de sus",
+   [
+    "trei puncte de sprijin",
+    "fața spre scară",
+    "treaptă cu treaptă"
+   ],
+   "Pe scara fixă nu sărim de sus."
+  ],
+  [
+   "Ordonează pașii escaladării unei lăzi.",
+   "palmele pe ladă, genunchiul sus, trec, cobor",
+   [
+    "cobor, trec, pun genunchiul, pun palmele",
+    "trec, palmele, cobor, genunchiul",
+    "genunchiul, cobor, palmele, trec"
+   ],
+   "Palme, genunchi, trecere, coborâre."
+  ],
+  [
+   "Ordonează traseul: verificări, târâre pe sub bancă, escaladare, cățărare. Ce faci primul?",
+   "verificările",
+   [
+    "cățărarea pe scară",
+    "escaladarea lăzii",
+    "târârea"
+   ],
+   "Întâi verificăm."
+  ],
+  [
+   "Pe scară ai mâna dreaptă, mâna stângă și piciorul drept. Ce muți acum?",
+   "piciorul stâng",
+   [
+    "ambele mâini deodată",
+    "mâna dreaptă și piciorul drept",
+    "nimic, sar"
+   ],
+   "Mutăm doar partea liberă."
+  ],
+  [
+   "Pe scară ai ambele picioare și mâna stângă. Ce muți acum?",
+   "mâna dreaptă",
+   [
+    "ambele picioare, sărind",
+    "mâna stângă și un picior",
+    "toate, deodată"
+   ],
+   "Trei puncte rămân pe scară."
+  ],
+  [
+   "Urci din două în două trepte. Pornești de pe treapta 0. Pe ce treaptă ajungi după 4 pași?",
+   "a 8-a",
+   [
+    "a 4-a",
+    "a 6-a",
+    "a 10-a"
+   ],
+   "4 × 2 = 8."
+  ],
+  [
+   "Scara are 12 trepte. Urci din două în două. Câți pași faci până sus?",
+   "6",
+   [
+    "12",
+    "4",
+    "24"
+   ],
+   "12 : 2 = 6."
+  ],
+  [
+   "Traseul are 3 obstacole și fiecare copil îl face de 2 ori. Câte obstacole trece un copil?",
+   "6",
+   [
+    "5",
+    "3",
+    "9"
+   ],
+   "3 × 2 = 6."
+  ],
+  [
+   "Sunt 24 de copii și o singură scară. Fiecare urcă o dată, cam 1 minut. Cât durează?",
+   "cam 24 de minute",
+   [
+    "cam 1 minut",
+    "cam 12 minute",
+    "cam 2 minute"
+   ],
+   "Unul câte unul: 24 × 1 = 24."
+  ],
+  [
+   "Clasa are 2 scări fixe și 20 de copii. Câți copii urcă pe fiecare scară, ca să fie egal?",
+   "10",
+   [
+    "20",
+    "5",
+    "2"
+   ],
+   "20 : 2 = 10."
+  ],
+  [
+   "Un copil urcă, iar altul pornește imediat după el, fără semnal. Ce regulă încalcă?",
+   "un singur copil și semnalul profesorului",
+   [
+    "regula aterizării moi, pe genunchi",
+    "regula palmelor ude",
+    "nicio regulă"
+   ],
+   "Următorul pornește după coborâre și semnal."
+  ],
+  [
+   "Lia vrea să coboare repede de pe scară, alunecând cu mâinile pe bare. Ce îi spui?",
+   "coboară treaptă cu treaptă",
+   [
+    "alunecă și mai repede, e distractiv",
+    "sari de la jumătate",
+    "coboară cu spatele"
+   ],
+   "Fără alunecare pe bare."
+  ],
+  [
+   "Dan intră pe sub bancă cu capul sus, privind înainte. Ce riscă?",
+   "să se lovească la cap",
+   [
+    "să meargă prea încet pe sub bancă",
+    "să rămână fără aer",
+    "nimic, e bine"
+   ],
+   "Bărbia în piept."
+  ],
+  [
+   "Ce variantă de târâre alegi dacă obstacolul e la înălțimea genunchilor tăi?",
+   "ca șopârla, pe burtă",
+   [
+    "ca pisoiul, cu spatele ridicat",
+    "în picioare",
+    "sărind"
+   ],
+   "Cu cât e mai jos, cu atât ne lăsăm mai jos."
+  ],
+  [
+   "De ce coborârea e mai grea decât urcarea?",
+   "nu vedem unde pășim",
+   [
+    "e mai înaltă jos decât sus, pe scară",
+    "coborârea e mai rapidă",
+    "nu e mai grea"
+   ],
+   "Coborâm atent, treaptă cu treaptă."
+  ],
+  [
+   "Ce înseamnă „rulare pe șezut” la escaladare?",
+   "trecem așezați, rotindu-ne",
+   [
+    "ne rostogolim cu capul înainte, peste obstacol",
+    "sărim peste obstacol",
+    "ne târâm pe sub el"
+   ],
+   "Trecem așezați, rotindu-ne pe șezut."
+  ],
+  [
+   "Care e diferența dintre târâre și escaladare?",
+   "târâre: pe sub; escaladare: peste",
+   [
+    "sunt la fel, doar se numesc diferit",
+    "târâre: peste",
+    "escaladare: pe sub"
+   ],
+   "Una pe sub obstacol, cealaltă peste."
+  ],
+  [
+   "Care e diferența dintre cățărare și escaladare?",
+   "cățărare: sus; escaladare: peste",
+   [
+    "sunt exact la fel, două nume pentru un lucru",
+    "cățărarea e pe sub",
+    "escaladarea e pe scară"
+   ],
+   "Urcăm sus vs. trecem dincolo."
+  ],
+  [
+   "Care afirmație e greșită?",
+   "pe scară pot urca doi copii, dacă sunt prieteni",
+   [
+    "coborâm cu fața spre scară",
+    "păstrăm 3 puncte de sprijin",
+    "nu sărim de sus"
+   ],
+   "Un singur copil odată."
+  ],
+  [
+   "Care afirmație e corectă?",
+   "escaladăm punând întâi palmele pe obstacol",
+   [
+    "escaladăm sărind cu capul înainte",
+    "târâm cât mai repede",
+    "coborâm cu spatele"
+   ],
+   "Palmele întâi."
+  ],
+  [
+   "Care situație e periculoasă?",
+   "copilul urcă pe raftul din cameră",
+   [
+    "copilul se cațără la locul de joacă, cu mama",
+    "copilul coboară treaptă cu treaptă",
+    "copilul verifică aparatul"
+   ],
+   "Rafturile pot cădea."
+  ],
+  [
+   "Care situație e sigură?",
+   "plasa de la locul de joacă, cu tata",
+   [
+    "copilul se cațără pe gardul școlii, după ore",
+    "copilul urcă pe stâlpul de iluminat",
+    "copilul urcă pe dulap"
+   ],
+   "Loc amenajat, adult aproape."
+  ],
+  [
+   "De ce verificăm aparatul chiar dacă l-am folosit și ieri?",
+   "se poate să se fi mișcat sau slăbit",
+   [
+    "ieri a fost mai frumos și mai curat",
+    "e o regulă fără motiv",
+    "nu e nevoie"
+   ],
+   "Verificăm de fiecare dată."
+  ],
+  [
+   "Profesorul pune o bancă, o ladă și scara. Ce deprinderi folosești?",
+   "târâre, escaladare, cățărare",
+   [
+    "alergare, aruncare, prindere",
+    "doar sărituri",
+    "doar mers"
+   ],
+   "Pe sub, peste și în sus."
+  ],
+  [
+   "Ce faci dacă îți e frică sus pe scară?",
+   "mă țin și cer ajutor",
+   [
+    "dau drumul și sar pe saltea, ca să scap",
+    "urc și mai sus",
+    "închid ochii și las mâinile"
+   ],
+   "Calm, cele trei puncte, ajutor."
+  ],
+  [
+   "Ce faci dacă vezi un coleg care vrea să sară de sus de pe scară?",
+   "îi spun regula și anunț profesorul",
+   [
+    "îl împing ca să sară mai repede",
+    "îl încurajez să sară",
+    "râd și mă uit"
+   ],
+   "Ne ajutăm să fim în siguranță."
+  ],
+  [
+   "De ce târârea pe spate e bună pe sub o bancă?",
+   "vezi banca deasupra ta",
+   [
+    "e mai rapidă decât celelalte variante",
+    "nu ai nevoie de picioare",
+    "te poți ridica brusc"
+   ],
+   "Vezi banca deasupra ta."
+  ],
+  [
+   "Completează: Pe scara fixă păstrăm ___ puncte de sprijin.",
+   "trei",
+   [
+    "două",
+    "patru",
+    "cinci"
+   ],
+   "Trei din patru."
+  ],
+  [
+   "Completează: Coborâm de pe scară cu fața spre ___.",
+   "scară",
+   [
+    "sală",
+    "ușă",
+    "colegi"
+   ],
+   "Cu fața spre scară."
+  ],
+  [
+   "Completează: La târârea ca o șopârlă ne tragem cu ___.",
+   "antebrațele",
+   [
+    "tălpile",
+    "bărbia",
+    "genunchii îndoiți"
+   ],
+   "Antebrațele trag, picioarele împing."
+  ],
+  [
+   "Adevărat sau fals: dacă e saltea dedesubt, putem sări de sus de pe scara fixă.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Nu sărim niciodată de sus."
+  ],
+  [
+   "Adevărat sau fals: escaladarea înseamnă să trecem peste un obstacol mai înalt.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Bancă, ladă, capră."
+  ],
+  [
+   "Ce exercițiu antrenează tracțiunea și împingerea cu brațele?",
+   "târârea pe bancă, culcat pe burtă",
+   [
+    "săritura peste coardă",
+    "alergarea în zigzag",
+    "mersul pe vârfuri"
+   ],
+   "Brațele trag corpul pe bancă."
+  ],
+  [
+   "Ce greșește un copil care urcă pe banca înclinată fără să se țină de margini?",
+   "poate aluneca de pe bancă",
+   [
+    "urcă prea încet",
+    "nu greșește",
+    "trebuie să alerge"
+   ],
+   "Ne ținem de margini."
+  ],
+  [
+   "Care e ordinea corectă la scară?",
+   "aștept, urc, cobor, ies, următorul urcă",
+   [
+    "urc cu colegul, coborâm împreună",
+    "sar de sus, apoi urcă altul",
+    "urcă trei deodată"
+   ],
+   "Unul câte unul."
+  ],
+  [
+   "De ce e mai sigur să cobori cu fața spre scară?",
+   "te ții de trepte cu mâinile",
+   [
+    "vezi mai bine colegii din sală",
+    "e mai rapid",
+    "e mai frumos"
+   ],
+   "Fața spre scară ne lasă să ne ținem."
+  ],
+  [
+   "Ce faci dacă ți-au transpirat palmele în mijlocul traseului?",
+   "mă opresc jos și le șterg",
+   [
+    "urc mai repede, să nu alunec",
+    "le șterg sus, cu o mână",
+    "continui"
+   ],
+   "Siguranța palmelor."
+  ],
+  [
+   "Ce exercițiu ar alege profesorul pentru brațe puternice?",
+   "tracțiunea pe bancă, culcat pe burtă",
+   [
+    "stat pe saltea, culcat pe spate",
+    "alergare ușoară",
+    "aplecarea capului"
+   ],
+   "Brațele trag tot corpul."
+  ],
+  [
+   "Ce exercițiu e cel mai potrivit pentru un copil căruia îi e frică de înălțime?",
+   "escaladarea unei bănci joase",
+   [
+    "urcarea până în vârful scării",
+    "săritura de pe ladă înaltă",
+    "cățărarea pe frânghie"
+   ],
+   "Începem de jos, treptat."
+  ],
+  [
+   "Un copil trece pe sub sfoară, dar o atinge cu spatele. Ce schimbă?",
+   "își coboară spatele",
+   [
+    "ridică spatele și mai mult",
+    "aleargă",
+    "sare peste sfoară"
+   ],
+   "Spatele jos."
+  ],
+  [
+   "Ai trecut prin 5 obstacole în 50 de secunde. Cam câte secunde la fiecare obstacol?",
+   "10",
+   [
+    "5",
+    "45",
+    "55"
+   ],
+   "50 : 5 = 10."
+  ],
+  [
+   "Traseu: 2 bănci, 1 ladă, 1 scară. Câte obstacole are?",
+   "4",
+   [
+    "3",
+    "2",
+    "5"
+   ],
+   "2 + 1 + 1 = 4."
+  ],
+  [
+   "De ce nu ne cățărăm în copaci înalți fără adult?",
+   "crengile se pot rupe și putem cădea",
+   [
+    "copacii se supără și se strică",
+    "e interzis doar iarna, când e frig",
+    "nu e periculos"
+   ],
+   "Pericolul de cădere."
+  ],
+  [
+   "Ce verificare ai uitat dacă alunecă piciorul pe treaptă din cauza șiretului?",
+   "șireturile legate",
+   [
+    "saltelele de sub aparat",
+    "profesorul",
+    "stabilitatea aparatului"
+   ],
+   "Șiretul dezlegat ne încurcă."
+  ],
+  [
+   "Ce verificare ai uitat dacă scara se clatină când urci?",
+   "aparatul stabil",
+   [
+    "palmele uscate",
+    "șireturile",
+    "saltelele"
+   ],
+   "Aparatul trebuie fixat."
+  ],
+  [
+   "Care e semnul că poți porni pe scară?",
+   "coborârea lui și semnalul",
+   [
+    "colegul a ajuns la jumătatea scării",
+    "ai obosit de așteptat",
+    "ai auzit un zgomot"
+   ],
+   "Coborât + semnal."
+  ],
+  [
+   "De ce nu stăm sub colegul care urcă pe scară?",
+   "ne poate cădea ceva sau el peste noi",
+   [
+    "ca să nu ne vadă profesorul cum așteptăm",
+    "nu e niciun motiv",
+    "ca să ne plictisim"
+   ],
+   "Păstrăm distanța."
+  ],
+  [
+   "Ce faci cu ce ai în buzunare înainte de cățărare?",
+   "le scot",
+   [
+    "le las, nu contează",
+    "pun mai multe",
+    "le țin în gură"
+   ],
+   "Obiectele pot cădea și ne pot răni."
+  ]
+ ]
+}

@@ -1,0 +1,1658 @@
+{
+ "id": "4-romana-ortografia",
+ "titlu": "Găsim și corectăm greșelile de ortografie",
+ "clasa": 4,
+ "materie": "romana",
+ "usor": [
+  [
+   "Ce este ortografia?",
+   "scrierea corectă, după reguli",
+   [
+    "citirea cu voce tare, fără greșeli",
+    "desenul frumos al literelor de tipar",
+    "învățarea poeziilor pe de rost"
+   ],
+   "Ortografia ne arată cum scriem corect."
+  ],
+  [
+   "Ce este o ortogramă?",
+   "se aude la fel, se scrie diferit",
+   [
+    "un semn de punctuație de la final",
+    "un cuvânt fără niciun înțeles",
+    "o literă mare, de la început"
+   ],
+   "De exemplu: sau și s-au."
+  ],
+  [
+   "Ce este cratima?",
+   "liniuța care leagă cuvinte rostite împreună",
+   [
+    "punctul de la sfârșitul propoziției",
+    "virgula dintre două cuvinte",
+    "semnul care arată o întrebare"
+   ],
+   "N-a, s-au, i-ar."
+  ],
+  [
+   "Care pereche este o ortogramă?",
+   "ia și i-a",
+   [
+    "pom și pomi",
+    "mare și mic",
+    "casă și căsuță"
+   ],
+   "Se aud la fel, dar se scriu diferit."
+  ],
+  [
+   "Care este prima probă pentru cratimă?",
+   "desfacem cratima",
+   [
+    "citim mai repede propoziția",
+    "scriem cuvântul cu litere mari",
+    "ștergem cuvântul și îl rescriem"
+   ],
+   "N-a devine nu a."
+  ],
+  [
+   "Care este a doua probă pentru cratimă?",
+   "trecem la plural",
+   [
+    "trecem la singular, mereu",
+    "punem un semn de întrebare",
+    "citim propoziția de la sfârșit"
+   ],
+   "L-a chemat devine l-au chemat."
+  ],
+  [
+   "Cum desfacem „n-a”?",
+   "nu a",
+   [
+    "na a",
+    "ne a",
+    "nu au"
+   ],
+   "„N-a venit” = „nu a venit”."
+  ],
+  [
+   "Cum desfacem „ce-l”?",
+   "ce îl",
+   [
+    "ce el",
+    "cel îl",
+    "ce la"
+   ],
+   "„Ce-l face să râdă?” = „Ce îl face…?”"
+  ],
+  [
+   "Cum desfacem „i-ar”?",
+   "îi ar",
+   [
+    "iar ar",
+    "îi au",
+    "ia ar"
+   ],
+   "„I-ar plăcea” = „îi ar plăcea”."
+  ],
+  [
+   "Cum desfacem „ce-a”?",
+   "ce a",
+   [
+    "cea a",
+    "ce al",
+    "ca a"
+   ],
+   "„Ce-a spus?” = „Ce a spus?”"
+  ],
+  [
+   "Cum desfacem „ce-i”?",
+   "ce îi",
+   [
+    "cei îi",
+    "ce ei",
+    "ce ai"
+   ],
+   "„Ce-i spui bunicii?” = „Ce îi spui…?”"
+  ],
+  [
+   "Ce înseamnă „sau”, fără cratimă?",
+   "ori",
+   [
+    "se au",
+    "îl a",
+    "îi a"
+   ],
+   "„Mare sau munte?” = „Mare ori munte?”"
+  ],
+  [
+   "Ce arată „la”, fără cratimă?",
+   "locul",
+   [
+    "o acțiune trecută",
+    "o întrebare",
+    "o negație"
+   ],
+   "„Mergem la mare.”"
+  ],
+  [
+   "Ce înseamnă „ia”, fără cratimă?",
+   "vine de la „a lua”",
+   [
+    "îi a",
+    "se au",
+    "nu a"
+   ],
+   "„Ia o carte!”"
+  ],
+  [
+   "Ce înseamnă „iar”, fără cratimă?",
+   "din nou",
+   [
+    "îi ar",
+    "se va",
+    "ce îl"
+   ],
+   "„Iar plouă!”"
+  ],
+  [
+   "De la ce verb vine „sar”, fără cratimă?",
+   "a sări",
+   [
+    "a sta",
+    "a se",
+    "a ara"
+   ],
+   "„Eu sar coarda.”"
+  ],
+  [
+   "Ce probă folosim pentru „s-ar”?",
+   "dacă putem spune „se va”",
+   [
+    "dacă putem spune „din nou”",
+    "dacă putem spune „ori”",
+    "dacă putem spune „doar”"
+   ],
+   "„Mama s-ar bucura” – „Mama se va bucura”."
+  ],
+  [
+   "Ce înseamnă „odată”, scris legat?",
+   "cândva",
+   [
+    "o singură dată",
+    "de două ori",
+    "niciodată"
+   ],
+   "„A fost odată un împărat.”"
+  ],
+  [
+   "Ce înseamnă „o dată”, scris despărțit?",
+   "o singură dată",
+   [
+    "cândva, demult",
+    "niciodată, deloc",
+    "mereu, oricând"
+   ],
+   "„Merg la înot o dată pe săptămână.”"
+  ],
+  [
+   "Ce probă folosim pentru „o dată”?",
+   "dacă putem spune „de două ori”",
+   [
+    "dacă putem spune „cândva”",
+    "dacă putem spune „doar”",
+    "dacă putem spune „se va”"
+   ],
+   "„O dată pe zi” – „de două ori pe zi”."
+  ],
+  [
+   "Ce înseamnă „numai”, scris legat?",
+   "doar",
+   [
+    "nu și mai",
+    "din nou",
+    "ori"
+   ],
+   "„Am numai un creion.”"
+  ],
+  [
+   "Cum scriem: „___ plouă.” (= ploaia s-a oprit)",
+   "Nu mai",
+   [
+    "Numai",
+    "Nu-mai",
+    "Numa"
+   ],
+   "„Nu” urmat de „mai”."
+  ],
+  [
+   "Completează: „Copiii ___ jucat în zăpadă.”",
+   "s-au",
+   [
+    "sau",
+    "s-a",
+    "sa"
+   ],
+   "Copilul s-a jucat, copiii s-au jucat."
+  ],
+  [
+   "Completează: „Mergem la mare ___ la munte?”",
+   "sau",
+   [
+    "s-au",
+    "s-a",
+    "sa"
+   ],
+   "„Sau” înseamnă „ori”."
+  ],
+  [
+   "Completează: „Bunica ___ dat Anei o carte.”",
+   "i-a",
+   [
+    "ia",
+    "ii a",
+    "i-au"
+   ],
+   "Bunicii i-au dat – deci i-a."
+  ],
+  [
+   "Completează: „___ o carte de pe raft!”",
+   "Ia",
+   [
+    "I-a",
+    "Iau",
+    "I-au"
+   ],
+   "Vine de la „a lua”."
+  ],
+  [
+   "Completează: „Dan ___ venit la antrenament.”",
+   "n-a",
+   [
+    "na",
+    "n-au",
+    "nu-a"
+   ],
+   "Dan nu a venit."
+  ],
+  [
+   "Completează: „Mama ___ chemat la masă.”",
+   "l-a",
+   [
+    "la",
+    "l-au",
+    "lla"
+   ],
+   "Mama îl a chemat – l-a."
+  ],
+  [
+   "Completează: „Fata ___ harnică a terminat prima.”",
+   "cea",
+   [
+    "ce-a",
+    "ce a",
+    "cia"
+   ],
+   "Arată spre cineva."
+  ],
+  [
+   "Completează: „___ mai înalt brad e în parc.”",
+   "Cel",
+   [
+    "Ce-l",
+    "Ce l",
+    "Cell"
+   ],
+   "Ce îl mai înalt nu are sens."
+  ],
+  [
+   "Completează: „___ doi frați se joacă.”",
+   "Cei",
+   [
+    "Ce-i",
+    "Ce i",
+    "Cie"
+   ],
+   "Arată spre cineva."
+  ],
+  [
+   "Completează: „___ plăcea o bicicletă.”",
+   "I-ar",
+   [
+    "Iar",
+    "I ar",
+    "Iar-i"
+   ],
+   "Îi ar plăcea."
+  ],
+  [
+   "Completează: „Eu ___ coarda în curte.”",
+   "sar",
+   [
+    "s-ar",
+    "s-au",
+    "sa-r"
+   ],
+   "De la „a sări”."
+  ],
+  [
+   "Completează: „A fost ___ un împărat.”",
+   "odată",
+   [
+    "o dată",
+    "o-dată",
+    "odata"
+   ],
+   "Cândva."
+  ],
+  [
+   "Completează: „Am ___ un creion.”",
+   "numai",
+   [
+    "nu mai",
+    "nu-mai",
+    "numa"
+   ],
+   "Am doar un creion."
+  ],
+  [
+   "Completează: „În curte se joacă trei ___.”",
+   "copii",
+   [
+    "copiii",
+    "copiii lor",
+    "copi"
+   ],
+   "După număr, fără articol."
+  ],
+  [
+   "Completează: „___ clasei au plantat brazi.”",
+   "Copiii",
+   [
+    "Copii",
+    "Copiiii",
+    "Copi"
+   ],
+   "Elevii clasei – cu articol."
+  ],
+  [
+   "Unde scriem „î”?",
+   "la începutul și la sfârșitul cuvântului",
+   [
+    "doar în mijlocul cuvântului",
+    "doar după consoane",
+    "niciodată"
+   ],
+   "Înalt, a coborî."
+  ],
+  [
+   "Unde scriem „â”?",
+   "în interiorul cuvântului",
+   [
+    "la începutul cuvântului",
+    "la sfârșitul cuvântului",
+    "doar în nume de persoane"
+   ],
+   "Câine, pâine."
+  ],
+  [
+   "Care cuvânt e scris corect?",
+   "câine",
+   [
+    "cîine",
+    "căine",
+    "caine"
+   ],
+   "â în interior."
+  ],
+  [
+   "Care cuvânt e scris corect?",
+   "înalt",
+   [
+    "ânalt",
+    "inalt",
+    "înnalt"
+   ],
+   "î la început."
+  ],
+  [
+   "Care cuvânt e scris corect?",
+   "a coborî",
+   [
+    "a coborâ",
+    "a coborăi",
+    "a cobori"
+   ],
+   "î la sfârșit."
+  ],
+  [
+   "Care cuvânt e scris corect?",
+   "România",
+   [
+    "Romînia",
+    "Romania",
+    "Romănia"
+   ],
+   "â în interior."
+  ],
+  [
+   "Care cuvânt e scris corect?",
+   "neînțeles",
+   [
+    "neânțeles",
+    "neințeles",
+    "nînțeles"
+   ],
+   "Păstrăm î din „înțeles”."
+  ],
+  [
+   "Cu ce literă scriem lunile anului, în mijlocul propoziției?",
+   "mică",
+   [
+    "mare",
+    "de tipar",
+    "roșie"
+   ],
+   "Ianuarie, mai – cu literă mică."
+  ],
+  [
+   "Cu ce literă scriem zilele săptămânii, în mijlocul propoziției?",
+   "mică",
+   [
+    "mare",
+    "îngroșată",
+    "de mână"
+   ],
+   "Luni, marți – cu literă mică."
+  ],
+  [
+   "Cu ce literă scriem numele unui oraș?",
+   "mare",
+   [
+    "mică",
+    "oricare",
+    "fără literă"
+   ],
+   "Iași, Brașov."
+  ],
+  [
+   "Cu ce literă scriem numele unui râu?",
+   "mare",
+   [
+    "mică",
+    "oricare",
+    "de tipar"
+   ],
+   "Olt, Mureș."
+  ],
+  [
+   "Ce este DOOM?",
+   "dicționarul ortografic al limbii române",
+   [
+    "o carte de povești cu dragoni",
+    "un joc de cuvinte din pauză",
+    "un caiet de teme pentru acasă"
+   ],
+   "Arată cum se scrie corect fiecare cuvânt."
+  ],
+  [
+   "Ce este autoevaluarea?",
+   "îmi verific singur textul",
+   [
+    "verific textul unui coleg",
+    "citesc o carte nouă",
+    "scriu o compunere"
+   ],
+   "Îmi corectez singur greșelile."
+  ],
+  [
+   "Ce este interevaluarea?",
+   "verific textul unui coleg",
+   [
+    "îmi verific singur textul",
+    "învăț o poezie",
+    "fac un desen"
+   ],
+   "Îl ajut să-și corecteze textul."
+  ],
+  [
+   "Numele animalelor de companie se scriu cu literă mare.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Grivei, Pufi."
+  ],
+  [
+   "După un număr nu punem articolul: trei copii.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Trei copii, trei membri."
+  ],
+  [
+   "Cum recitim textul ca să găsim greșelile?",
+   "încet, cu creionul sub rând",
+   [
+    "foarte repede, dintr-o suflare",
+    "de la sfârșit, cu ochii închiși",
+    "doar titlul și ultimul rând"
+   ],
+   "Vedem ce am scris de fapt."
+  ]
+ ],
+ "normal": [
+  [
+   "Care propoziție e scrisă corect?",
+   "Mergem la mare sau la munte?",
+   [
+    "Mergem l-a mare s-au la munte?",
+    "Mergem la mare s-au la munte?",
+    "Mergem l-a mare sau la munte?"
+   ],
+   "„La” = locul, „sau” = ori."
+  ],
+  [
+   "Completează: „Nu înțeleg ___ face pe Andrei să plângă.”",
+   "ce-l",
+   [
+    "cel",
+    "ce l",
+    "ce-i"
+   ],
+   "Ce îl face… – are sens."
+  ],
+  [
+   "Completează: „___ spui bunicii?”",
+   "Ce-i",
+   [
+    "Cei",
+    "Ce i",
+    "Ce-l"
+   ],
+   "Ce îi spui bunicii?"
+  ],
+  [
+   "Completează: „___ spus Ioana?”",
+   "Ce-a",
+   [
+    "Cea",
+    "Ce a-",
+    "Cia"
+   ],
+   "Ce a spus Ioana?"
+  ],
+  [
+   "Completează: „Ia umbrela: ___ putea să plouă.”",
+   "s-ar",
+   [
+    "sar",
+    "s-au",
+    "s-a"
+   ],
+   "Se va putea să plouă."
+  ],
+  [
+   "Completează: „___ a început să ningă!”",
+   "Iar",
+   [
+    "I-ar",
+    "I ar",
+    "I-a"
+   ],
+   "„Iar” = din nou."
+  ],
+  [
+   "Completează: „Eu desenez, ___ Ana citește.”",
+   "iar",
+   [
+    "i-ar",
+    "i-a",
+    "ia"
+   ],
+   "„Iar” leagă două idei."
+  ],
+  [
+   "Completează: „Udăm florile ___ pe zi.”",
+   "o dată",
+   [
+    "odată",
+    "o-dată",
+    "odata"
+   ],
+   "De două ori pe zi – merge."
+  ],
+  [
+   "Completează: „Am obosit și ___ pot să alerg.”",
+   "nu mai",
+   [
+    "numai",
+    "nu-mai",
+    "numa"
+   ],
+   "„Doar pot” nu are sens."
+  ],
+  [
+   "Completează: „___ echipei au primit medalii.”",
+   "Membrii",
+   [
+    "Membri",
+    "Membrii-i",
+    "Mebrii"
+   ],
+   "Elevii echipei – cu articol."
+  ],
+  [
+   "Completează: „Trei ___ ai echipei au venit.”",
+   "membri",
+   [
+    "membrii",
+    "membrii lor",
+    "membrri"
+   ],
+   "După număr, fără articol."
+  ],
+  [
+   "Completează: „___ împăratului au plecat la drum.”",
+   "Fiii",
+   [
+    "Fii",
+    "Fiiii",
+    "Fi"
+   ],
+   "Cu articol: fiii."
+  ],
+  [
+   "Completează: „Împăratul are doi ___.”",
+   "fii",
+   [
+    "fiii",
+    "fiiii",
+    "fi"
+   ],
+   "După număr, fără articol."
+  ],
+  [
+   "Completează: „Mama ___ bucura dacă ai veni.”",
+   "s-ar",
+   [
+    "sar",
+    "s-au",
+    "s-a"
+   ],
+   "Mama se va bucura."
+  ],
+  [
+   "Completează: „Iezii ___ pe pajiște.”",
+   "sar",
+   [
+    "s-ar",
+    "s-au",
+    "sau"
+   ],
+   "De la „a sări”."
+  ],
+  [
+   "Completează: „Mâine ___ ploua.”",
+   "va",
+   [
+    "v-a",
+    "v-au",
+    "vă"
+   ],
+   "„Va” arată viitorul."
+  ],
+  [
+   "Completează: „Cine ___ ajutat la teme?”",
+   "v-a",
+   [
+    "va",
+    "v-au",
+    "vă"
+   ],
+   "Cine vă a ajutat."
+  ],
+  [
+   "Completează: „Bunicul ___ chemat la masă.”",
+   "ne-a",
+   [
+    "nea",
+    "ne-au",
+    "nu-a"
+   ],
+   "Bunicul ne a chemat."
+  ],
+  [
+   "Completează: „Ana și-a luat ghiozdanul și cartea ___.”",
+   "sa",
+   [
+    "s-a",
+    "s-au",
+    "se-a"
+   ],
+   "Cartea sa = cartea ei."
+  ],
+  [
+   "Completează: „Ana ___ trezit devreme.”",
+   "s-a",
+   [
+    "sa",
+    "s-au",
+    "se-a"
+   ],
+   "Se a trezit – cu cratimă."
+  ],
+  [
+   "Ce trebuie corectat în: „Marți, în Mai, vom vizita brașovul.”?",
+   "„mai” cu literă mică, „Brașovul” cu mare",
+   [
+    "„Marți” cu literă mică, „mai” cu literă mare",
+    "doar „brașovul”, scris cu literă mare",
+    "nimic, propoziția e scrisă corect"
+   ],
+   "Luna – mică, orașul – mare."
+  ],
+  [
+   "Ce trebuie corectat în: „Ne vedem Luni, în Ianuarie.”?",
+   "„luni” și „ianuarie”, cu literă mică",
+   [
+    "doar „Luni”, scris cu literă mică",
+    "doar „Ianuarie”, scris cu literă mică",
+    "nimic, propoziția e scrisă corect"
+   ],
+   "Zilele și lunile – cu literă mică."
+  ],
+  [
+   "Care cuvânt e scris corect?",
+   "neîntrerupt",
+   [
+    "neântrerupt",
+    "neintrerupt",
+    "nîntrerupt"
+   ],
+   "Vine de la „întrerupt”."
+  ],
+  [
+   "Care cuvânt e scris corect?",
+   "reîncălzit",
+   [
+    "reâncălzit",
+    "reincălzit",
+    "rîncălzit"
+   ],
+   "Păstrăm î."
+  ],
+  [
+   "Care cuvânt e scris corect?",
+   "pâine",
+   [
+    "pîine",
+    "păine",
+    "paine"
+   ],
+   "â în interior."
+  ],
+  [
+   "Care cuvânt e scris corect?",
+   "cântec",
+   [
+    "cîntec",
+    "căntec",
+    "cantec"
+   ],
+   "â în interior."
+  ],
+  [
+   "Care cuvânt e scris corect?",
+   "a hotărî",
+   [
+    "a hotărâ",
+    "a hotări",
+    "a hotara"
+   ],
+   "î la sfârșit."
+  ],
+  [
+   "Ce probă arată că scriem „s-au” în „Copiii s-au jucat”?",
+   "singularul: copilul s-a jucat",
+   [
+    "„ori”: copiii ori jucat",
+    "„doar”: copiii doar jucat",
+    "„din nou”: copiii din nou jucat"
+   ],
+   "S-a / s-au – o acțiune."
+  ],
+  [
+   "De ce scriem „i-a” în „Bunica i-a dat o carte”?",
+   "la plural: bunicii i-au dat",
+   [
+    "pentru că înseamnă „a lua”",
+    "pentru că înseamnă „ori”",
+    "pentru că urmează o carte"
+   ],
+   "Proba cu pluralul merge."
+  ],
+  [
+   "De ce scriem „cel”, nu „ce-l”, în „cel mai mare frate”?",
+   "„ce îl mai mare” nu are sens",
+   [
+    "pentru că urmează „mai”",
+    "pentru că e la început",
+    "pentru că e băiat"
+   ],
+   "Doar proba decide."
+  ],
+  [
+   "De ce scriem „n-a” în „Dan n-a venit”?",
+   "Dan nu a venit – are sens",
+   [
+    "pentru că Dan e un nume",
+    "pentru că urmează „venit”",
+    "pentru că e la trecut"
+   ],
+   "Desfacerea merge."
+  ],
+  [
+   "De ce scriem „copii” în „trei copii”?",
+   "după un număr nu punem articolul",
+   [
+    "pentru că sunt puțini",
+    "pentru că sunt mici",
+    "pentru că e la început"
+   ],
+   "Trei elevi – nu „trei elevii”."
+  ],
+  [
+   "De ce scriem „copiii” în „copiii clasei”?",
+   "arătăm anume care: elevii clasei",
+   [
+    "pentru că sunt mulți",
+    "pentru că e la sfârșit",
+    "pentru că sunt trei"
+   ],
+   "Cu articol."
+  ],
+  [
+   "Ce greșeală e în: „Ne vedem Joi, la Iași.”?",
+   "„Joi” trebuie scris cu literă mică",
+   [
+    "„Iași” trebuie scris cu literă mică",
+    "„vedem” trebuie scris cu cratimă",
+    "nu e nicio greșeală, totul e bine"
+   ],
+   "Zilele – cu literă mică."
+  ],
+  [
+   "Ce greșeală e în: „Am fost la râul mureș.”?",
+   "„Mureș” se scrie cu literă mare",
+   [
+    "„râul” se scrie cu literă mare",
+    "„am” se scrie cu cratimă",
+    "nu e nicio greșeală, totul e bine"
+   ],
+   "Numele apelor – cu literă mare."
+  ],
+  [
+   "Ce greșeală e în: „Grivei sa ascuns sub pat.”?",
+   "„s-a ascuns” se scrie cu cratimă",
+   [
+    "„Grivei” se scrie cu literă mică",
+    "„pat” se scrie cu literă mare",
+    "nu e nicio greșeală, totul e bine"
+   ],
+   "Grivei se a ascuns."
+  ],
+  [
+   "Ce greșeală e în: „Am fost numai o dată la mare.”?",
+   "nu e nicio greșeală",
+   [
+    "„numai” trebuie scris „nu mai”",
+    "„o dată” trebuie scris „odată”",
+    "„mare” trebuie scris cu literă mare"
+   ],
+   "Doar o singură dată – corect."
+  ],
+  [
+   "Ce greșeală e în: „Odată pe săptămână merg la înot.”?",
+   "trebuie „O dată”, despărțit",
+   [
+    "trebuie „Odată”, ca acolo",
+    "trebuie „merg” cu cratimă",
+    "trebuie „înot” cu â"
+   ],
+   "De două ori pe săptămână – merge."
+  ],
+  [
+   "De ce recitim încet, cu creionul sub rând?",
+   "ca să vedem ce am scris de fapt",
+   [
+    "ca să terminăm cât mai repede",
+    "ca să copiem textul altui coleg",
+    "ca să facem desene pe margine"
+   ],
+   "Ochii nu mai sar peste cratime."
+  ],
+  [
+   "Ce facem cu un cuvânt de care nu suntem siguri?",
+   "îl subliniem și facem proba",
+   [
+    "îl lăsăm așa și mergem mai departe",
+    "îl ștergem cu totul din text",
+    "îl scriem cu litere foarte mari"
+   ],
+   "Apoi scriem forma corectă deasupra."
+  ],
+  [
+   "Ce caut pe rând, la autoevaluare?",
+   "litere mari, cratime, î și â",
+   [
+    "doar desenele de pe margine",
+    "doar numărul de rânduri",
+    "doar titlul textului"
+   ],
+   "Câte un fel de greșeală."
+  ],
+  [
+   "Ce facem dacă nicio probă nu ne ajută?",
+   "căutăm în dicționarul ortografic",
+   [
+    "ghicim forma care ne place",
+    "întrebăm pe cineva din altă țară",
+    "lăsăm cuvântul greșit"
+   ],
+   "DOOM arată forma corectă."
+  ],
+  [
+   "Ce îi spui întâi unui coleg când îi verifici textul?",
+   "ce e frumos în text",
+   [
+    "câte greșeli are",
+    "că e greșit tot",
+    "că scrie urât"
+   ],
+   "Apoi arăți greșeala și proba."
+  ],
+  [
+   "Colegul a scris „sar” în loc de „s-ar”. Ce îi spui?",
+   "Fă proba cu „se va”.",
+   [
+    "Ai scris urât!",
+    "Nu-i spun nimic.",
+    "Șterge tot și scrie din nou!"
+   ],
+   "Îl lași să găsească singur forma bună."
+  ],
+  [
+   "De ce nu corectăm noi direct textul colegului?",
+   "el nu învață regula",
+   [
+    "ca să terminăm mai repede",
+    "ca să râdem de el",
+    "pentru că nu ne place"
+   ],
+   "Îi arătăm proba."
+  ],
+  [
+   "Ce nu facem când un coleg greșește?",
+   "râdem de greșeala lui",
+   [
+    "îi arătăm proba cu blândețe",
+    "îi spunem ce e bine",
+    "îl lăsăm să corecteze singur"
+   ],
+   "Toți greșim."
+  ],
+  [
+   "Completează: „___ mai spus bunica?”",
+   "Ce-a",
+   [
+    "Cea",
+    "Ce a-",
+    "Cia"
+   ],
+   "Ce a mai spus – are sens."
+  ],
+  [
+   "Un coleg a corectat așa: „Mâine v-a ploua.” A făcut bine?",
+   "nu, era bine „va”",
+   [
+    "da, e mai corect așa",
+    "da, mereu punem cratimă",
+    "nu, trebuie „vă”"
+   ],
+   "„Vă a ploua” nu are sens."
+  ],
+  [
+   "Completează: „Na, ___ mingea!”",
+   "ia",
+   [
+    "i-a",
+    "iau",
+    "i-au"
+   ],
+   "„Ia” vine de la „a lua”."
+  ],
+  [
+   "Completează: „Pisica ___ cățărat în copac.”",
+   "s-a",
+   [
+    "sa",
+    "s-au",
+    "se-a"
+   ],
+   "Pisica se a cățărat."
+  ],
+  [
+   "Completează: „Bunicii ___ adus mere.”",
+   "ne-au",
+   [
+    "neau",
+    "ne-a",
+    "nea-u"
+   ],
+   "Bunicii ne au adus."
+  ],
+  [
+   "Completează: „Nu știu ___ întâmplat.”",
+   "ce s-a",
+   [
+    "cea",
+    "ce sa",
+    "ce-sa"
+   ],
+   "Ce se a întâmplat."
+  ],
+  [
+   "Ce cuvânt e scris corect?",
+   "fiii împăratului",
+   [
+    "fii împăratului",
+    "fiiii împăratului",
+    "fi împăratului"
+   ],
+   "Cu articol: fiii."
+  ],
+  [
+   "Completează: „Băiatul ___ mic a câștigat.”",
+   "cel",
+   [
+    "ce-l",
+    "ce-i",
+    "cei"
+   ],
+   "„Ce îl mic” nu are sens."
+  ],
+  [
+   "Completează: „___ lăsat mama să meargă la film?”",
+   "L-a",
+   [
+    "La",
+    "L-au",
+    "Lla"
+   ],
+   "Mama îl a lăsat."
+  ],
+  [
+   "Completează: „Profesorul ___ lăudat pe toți.”",
+   "i-a",
+   [
+    "ia",
+    "i-au",
+    "ii-a"
+   ],
+   "Profesorul îi a lăudat."
+  ]
+ ],
+ "greu": [
+  [
+   "Câte greșeli are: „Ieri, copii clasei au plantat brazi în parc.”?",
+   "una: „copiii”",
+   [
+    "niciuna, e corectă",
+    "două: „copiii” și „Parc”",
+    "trei"
+   ],
+   "Elevii clasei – copiii."
+  ],
+  [
+   "Ce greșeală are: „A fost ce-a mai frumoasă zi din octombrie.”?",
+   "„ce-a” trebuie scris „cea”",
+   [
+    "„octombrie” trebuie scris cu literă mare",
+    "„zi” trebuie scris „zii”",
+    "nu are nicio greșeală"
+   ],
+   "„Ce a mai frumoasă” nu are sens."
+  ],
+  [
+   "Ce trebuie corectat în: „Matei na venit, dar i-ar fi plăcut mult.”?",
+   "„na” devine „n-a”",
+   [
+    "„i-ar” devine „iar”",
+    "amândouă",
+    "nimic"
+   ],
+   "Matei nu a venit; îi ar fi plăcut – corect."
+  ],
+  [
+   "Ce greșeală are: „Sâmbătă mergem la râul olt, să facem poze.”?",
+   "„Olt” se scrie cu literă mare",
+   [
+    "„sâmbătă” se scrie cu literă mică",
+    "„râul” se scrie cu î",
+    "„poze” se scrie cu literă mare"
+   ],
+   "„Sâmbătă” începe propoziția – e corect."
+  ],
+  [
+   "Ce greșeală are: „Te rog, vino și tu încă odată cu noi!”?",
+   "„o dată”, despărțit",
+   [
+    "„vino” cu cratimă",
+    "„Noi” cu literă mare",
+    "nu are nicio greșeală"
+   ],
+   "De două ori – merge."
+  ],
+  [
+   "De ce „Sâmbătă” are literă mare în „Sâmbătă mergem la râul Olt”?",
+   "începe propoziția",
+   [
+    "e o zi de sărbătoare",
+    "e numele unui oraș",
+    "e un nume de persoană"
+   ],
+   "Altfel, zilele se scriu cu literă mică."
+  ],
+  [
+   "De ce „octombrie” rămâne cu literă mică în scrisoarea Ilincăi?",
+   "lunile se scriu cu literă mică",
+   [
+    "e la sfârșitul propoziției",
+    "e prea lung",
+    "e o greșeală"
+   ],
+   "Regula lunilor."
+  ],
+  [
+   "Care propoziție e scrisă corect în întregime?",
+   "Copiii s-au jucat, iar Ana i-a dat o minge.",
+   [
+    "Copii sau jucat, iar Ana ia dat o minge.",
+    "Copiii s-au jucat, i-ar Ana i-a dat o minge.",
+    "Copiii sau jucat, iar Ana i-a dat o minge."
+   ],
+   "Verifici fiecare ortogramă."
+  ],
+  [
+   "Care propoziție e scrisă corect în întregime?",
+   "Cel mai mic dintre cei trei frați n-a plecat.",
+   [
+    "Ce-l mai mic dintre cei trei frați na plecat.",
+    "Cel mai mic dintre ce-i trei frați n-a plecat.",
+    "Cel mai mic dintre cei trei frați na plecat."
+   ],
+   "Cel, cei, n-a."
+  ],
+  [
+   "Care propoziție e scrisă corect în întregime?",
+   "Nu mai plouă, așa că ieșim o dată în parc.",
+   [
+    "Numai plouă, așa că ieșim odată în parc.",
+    "Nu mai plouă, așa că ieșim odată în Parc.",
+    "Numai plouă, așa că ieșim o dată în parc."
+   ],
+   "Nu mai = nu + mai; o dată = o singură dată."
+  ],
+  [
+   "Care propoziție e scrisă corect în întregime?",
+   "Membrii echipei au primit trei medalii.",
+   [
+    "Membri echipei au primit trei medalii.",
+    "Membrii echipei au primit trei medaliii.",
+    "Membri echipei au primit trei medalii!"
+   ],
+   "Cu articol: membrii."
+  ],
+  [
+   "Câte litere trebuie schimbate în: „Joi, în Martie, mergem la sibiu.”?",
+   "două: „martie” și „Sibiu”",
+   [
+    "una singură: „martie”",
+    "trei: „joi”, „martie”, „Sibiu”",
+    "niciuna, e scrisă corect"
+   ],
+   "Luna – mică, orașul – mare."
+  ],
+  [
+   "Ce cuvinte schimbi în: „Ne vedem Joi, în Martie, la Iași.”?",
+   "„joi” și „martie”, cu literă mică",
+   [
+    "doar „Iași”, cu literă mică",
+    "toate trei, cu literă mică",
+    "niciunul, e scrisă corect"
+   ],
+   "Zilele și lunile – mici; orașul – mare."
+  ],
+  [
+   "Corectează: „Trei membrii ai echipei au venit.”",
+   "Trei membri ai echipei au venit.",
+   [
+    "Trei membrii ai echipii au venit.",
+    "Trei membriii ai echipei au venit.",
+    "Trei membrii ai echipei au venit, toți."
+   ],
+   "După număr, fără articol."
+  ],
+  [
+   "Ce probă te ajută la „Dacă ar ploua, ___ uda florile.” (sar / s-ar)?",
+   "se va uda – deci s-ar",
+   [
+    "a sări – deci sar",
+    "ori – deci sar",
+    "doar – deci s-ar"
+   ],
+   "Proba cu „se va”."
+  ],
+  [
+   "Câte cratime lipsesc în: „Mama na văzut că Ion sa ascuns.”?",
+   "două: n-a, s-a",
+   [
+    "una: n-a",
+    "una: s-a",
+    "una singură, la sfârșit: s-a"
+   ],
+   "Mama nu a văzut; Ion se a ascuns."
+  ],
+  [
+   "Câte cratime sunt greșite în: „Copiii s-au dus l-a școală.”?",
+   "una: „l-a” trebuie „la”",
+   [
+    "una: „s-au” trebuie „sau”",
+    "două: „s-au” și „l-a”",
+    "niciuna, totul e corect"
+   ],
+   "„La” arată locul."
+  ],
+  [
+   "Câte greșeli are: „Cei doi fii ai împăratului au plecat.”?",
+   "niciuna",
+   [
+    "una: „fiii”",
+    "una: „ce-i”",
+    "două"
+   ],
+   "Cei doi – arată; doi fii – după număr."
+  ],
+  [
+   "Ce cuvânt e greșit în: „Ion ia spus Mariei ce-a aflat.”?",
+   "„ia”, care trebuie „i-a”",
+   [
+    "„ce-a”, care trebuie „cea”",
+    "„Mariei”, cu literă mică",
+    "niciunul, e corect"
+   ],
+   "Ion îi a spus – i-a."
+  ],
+  [
+   "Ce greșeală e în: „Mihai iar a uitat caietul, i-ar mama s-a supărat.”?",
+   "al doilea „i-ar” trebuie „iar”",
+   [
+    "primul „iar” trebuie „i-ar”",
+    "„s-a” trebuie „sa”",
+    "nu are greșeli"
+   ],
+   "„Îi ar mama” nu are sens."
+  ],
+  [
+   "De ce nu ne luăm după cuvântul de alături, de exemplu „mai”?",
+   "și „ce-a” poate fi urmat de „mai”",
+   [
+    "„mai” cere mereu cratimă",
+    "„mai” cere mereu literă mare",
+    "„mai” nu se scrie"
+   ],
+   "Doar proba decide."
+  ],
+  [
+   "Ce greșeală face cine scrie „Mâine v-a ploua” din grijă?",
+   "strică un cuvânt corect, fără probă",
+   [
+    "pune o literă mare greșit",
+    "uită un punct",
+    "scrie corect"
+   ],
+   "Nu schimbăm fără probă."
+  ],
+  [
+   "Ce greșeală face cine scrie „neânțeles”?",
+   "pune â în loc de î într-un cuvânt lipit",
+   [
+    "scrie corect, după regula cuvintelor lipite",
+    "pune cratimă",
+    "scrie cu literă mare"
+   ],
+   "Păstrăm î: neînțeles."
+  ],
+  [
+   "De ce se scrie „Brașovul” cu literă mare, deși are „-ul” la sfârșit?",
+   "e numele unui oraș",
+   [
+    "începe propoziția",
+    "e o zi",
+    "e o lună"
+   ],
+   "Numele proprii păstrează litera mare."
+  ],
+  [
+   "Care e ordinea pașilor la autoevaluare?",
+   "recitesc încet; caut pe rând; subliniez și fac proba; scriu forma corectă",
+   [
+    "scriu forma corectă; recitesc repede; subliniez tot; șterg ce nu-mi place",
+    "subliniez tot; șterg tot",
+    "citesc repede o dată și gata"
+   ],
+   "Pașii, în ordine."
+  ],
+  [
+   "Care e ordinea pașilor la interevaluare?",
+   "ce e bine; greșeala; proba; colegul corectează",
+   [
+    "greșeala; râd puțin; corectez eu tot, repede",
+    "corectez eu tot, repede",
+    "nu spun nimic"
+   ],
+   "Întâi ce e bine."
+  ],
+  [
+   "Ce cuvânt potrivit completează: „Nu știu ___ face să zâmbească.” (cel / ce-l)",
+   "ce-l",
+   [
+    "cel",
+    "ce l",
+    "ce-i"
+   ],
+   "Ce îl face – are sens."
+  ],
+  [
+   "Ce cuvânt potrivit completează: „E ___ mai bun prieten al meu.” (cel / ce-l)",
+   "cel",
+   [
+    "ce-l",
+    "ce-i",
+    "cei"
+   ],
+   "Ce îl mai bun nu are sens."
+  ],
+  [
+   "Ce cuvânt potrivit completează: „Nu știu ___ dau de ziua lui.” (cei / ce-i)",
+   "ce-i",
+   [
+    "cei",
+    "ce-l",
+    "ce l"
+   ],
+   "Ce îi dau – are sens."
+  ],
+  [
+   "Care propoziție e scrisă corect?",
+   "Vineri ne-a vizitat nea Vasile.",
+   [
+    "Vineri nea vizitat ne-a Vasile.",
+    "Vineri ne-a vizitat ne-a Vasile.",
+    "Vineri nea vizitat nea Vasile."
+   ],
+   "Ne a vizitat – ne-a; „nea Vasile” – un nume."
+  ],
+  [
+   "Care propoziție e scrisă corect?",
+   "Cine v-a spus că mâine va ninge?",
+   [
+    "Cine va spus că mâine v-a ninge?",
+    "Cine v-a spus că mâine v-a ninge?",
+    "Cine va spus că mâine va ninge?"
+   ],
+   "V-a = vă a; va = viitor."
+  ],
+  [
+   "Care propoziție e scrisă corect?",
+   "Andrei s-a uitat la cartea sa.",
+   [
+    "Andrei sa uitat la cartea s-a.",
+    "Andrei s-a uitat la cartea s-a.",
+    "Andrei sa uitat la cartea sa."
+   ],
+   "S-a = se a; sa = a lui."
+  ],
+  [
+   "Care propoziție e scrisă corect?",
+   "L-am văzut pe Ion la bibliotecă.",
+   [
+    "Lam văzut pe Ion l-a bibliotecă.",
+    "L-am văzut pe Ion l-a bibliotecă.",
+    "Lam văzut pe Ion la bibliotecă."
+   ],
+   "L-am = îl am; la = loc; Ion – literă mare."
+  ],
+  [
+   "Care propoziție e scrisă corect?",
+   "Iar a venit iarna, iar copiii se bucură.",
+   [
+    "I-ar a venit iarna, iar copii se bucură.",
+    "Iar a venit iarna, i-ar copiii se bucură.",
+    "Iar a venit iarna, iar copii se bucură."
+   ],
+   "Din nou – iar; copiii – cu articol."
+  ],
+  [
+   "Ce greșeală are: „Ana și Maria sau întâlnit în parc.”?",
+   "„s-au întâlnit” se scrie cu cratimă",
+   [
+    "„Maria” se scrie cu literă mică",
+    "„parc” se scrie cu literă mare",
+    "nu are nicio greșeală"
+   ],
+   "Ele se au întâlnit."
+  ],
+  [
+   "Ce greșeală are: „Ioana i-a o minge din cutie.”?",
+   "„ia” se scrie fără cratimă",
+   [
+    "„Ioana” se scrie cu literă mică",
+    "„minge” se scrie cu cratimă",
+    "nu are nicio greșeală"
+   ],
+   "De la „a lua”."
+  ],
+  [
+   "Ce greșeală are: „Ce-i doi pisoi dorm la soare.”?",
+   "„Cei” se scrie fără cratimă",
+   [
+    "„pisoi” se scrie „pisoii”",
+    "„soare” se scrie cu literă mare",
+    "nu are nicio greșeală"
+   ],
+   "„Ce îi doi pisoi” nu are sens."
+  ],
+  [
+   "Ce greșeală are: „Ce-l mai mare dintre frați e Mihai.”?",
+   "„Cel” se scrie fără cratimă",
+   [
+    "„Mihai” se scrie cu literă mică",
+    "„frați” se scrie „frații”",
+    "nu are nicio greșeală"
+   ],
+   "„Ce îl mai mare” nu are sens."
+  ],
+  [
+   "Ce greșeală are: „Sar putea să plouă mâine.”?",
+   "„S-ar” se scrie cu cratimă",
+   [
+    "„mâine” se scrie cu literă mare",
+    "„plouă” se scrie cu cratimă",
+    "nu are nicio greșeală"
+   ],
+   "Se va putea să plouă."
+  ],
+  [
+   "Ce greșeală are: „Copiii s-ar pe trambulină.”?",
+   "„sar” se scrie fără cratimă",
+   [
+    "„Copiii” se scrie cu doi i",
+    "„trambulină” se scrie cu î",
+    "nu are nicio greșeală"
+   ],
+   "De la „a sări”."
+  ],
+  [
+   "Ce greșeală are: „Am fost la bunici numai de două ori.”?",
+   "nu are nicio greșeală",
+   [
+    "„numai” trebuie „nu mai”",
+    "„bunici” trebuie „bunicii”",
+    "„ori” trebuie „ori-”"
+   ],
+   "Doar de două ori – corect."
+  ],
+  [
+   "Ce greșeală are: „Nu-mai citesc benzi desenate.”?",
+   "„Nu mai” fără cratimă",
+   [
+    "„benzi” trebuie „benzii”",
+    "„citesc” trebuie „citesc-”",
+    "nu are nicio greșeală"
+   ],
+   "Nu + mai, despărțit."
+  ],
+  [
+   "Câte greșeli are: „În Aprilie, copii au plantat flori.”?",
+   "două: „aprilie” și „copiii”",
+   [
+    "una singură: „aprilie”, cu literă mică",
+    "una: „copiii”",
+    "niciuna"
+   ],
+   "Luna – mică; elevii – copiii."
+  ],
+  [
+   "Câte greșeli are: „Grivei ia adus lui ion un băț.”?",
+   "două: „i-a” și „Ion”",
+   [
+    "una singură: „i-a”, cu cratimă",
+    "una: „Ion”",
+    "niciuna"
+   ],
+   "Grivei îi a adus; Ion – nume."
+  ],
+  [
+   "Câte greșeli are: „Ce-a mai bună prietenă a mea e Ana.”?",
+   "una: „Cea”",
+   [
+    "două: „Cea” și „ana”",
+    "niciuna",
+    "trei"
+   ],
+   "„Ce a mai bună” nu are sens."
+  ],
+  [
+   "Câte greșeli are: „Odată, un pescar a prins un pește de aur.”?",
+   "niciuna",
+   [
+    "una: „O dată”",
+    "una: „Pescar”",
+    "două"
+   ],
+   "„Odată” = cândva – corect."
+  ],
+  [
+   "Ce probă folosești la „Fata ___ mică a râs.” (cea / ce-a)?",
+   "desfacerea: „ce a mică” nu are sens – cea",
+   [
+    "pluralul: „ce au mică” – ce-a",
+    "„se va” – ce-a",
+    "„doar” – cea"
+   ],
+   "Proba desfacerii."
+  ],
+  [
+   "Ce probă folosești la „Bunica ___ chemat pe Ion.” (la / l-a)?",
+   "pluralul: „bunicii l-au chemat” – l-a",
+   [
+    "„ori” – deci la, fără cratimă",
+    "„doar” – la",
+    "„din nou” – l-a"
+   ],
+   "Proba pluralului."
+  ],
+  [
+   "Ce faci cu forma „romînia” găsită într-un text?",
+   "o corectez: „România”",
+   [
+    "o las așa, e corectă",
+    "o scriu „Romănia”",
+    "o scriu „romania”"
+   ],
+   "Literă mare și â în interior."
+  ],
+  [
+   "Ce faci cu „cîine” găsit într-o carte veche?",
+   "știu că azi scriem „câine”",
+   [
+    "îl copiez așa în caiet",
+    "scriu „căine”",
+    "scriu „caine”"
+   ],
+   "Azi scriem â în interior."
+  ],
+  [
+   "Ce cuvinte lipite păstrează î?",
+   "neînțeles, reîncălzit",
+   [
+    "neânțeles, reâncălzit",
+    "neințeles, reincălzit",
+    "nînțeles, rîncălzit"
+   ],
+   "Păstrăm î de la începutul cuvântului de bază."
+  ],
+  [
+   "Unde găsești DOOM?",
+   "la bibliotecă sau pe internet, cu un adult",
+   [
+    "la magazinul de jucării din centrul orașului",
+    "în ghiozdanul colegului",
+    "nicăieri"
+   ],
+   "Îl folosim când probele nu ajută."
+  ],
+  [
+   "Ce ar trebui să facă Ilinca după ce primește scrisoarea cu greșelile arătate?",
+   "să le corecteze singură, cu probele",
+   [
+    "să o arunce și să nu mai scrie",
+    "să se supere pe coleg",
+    "să o trimită așa"
+   ],
+   "Corectând singură, învață regula."
+  ],
+  [
+   "Ce îi spui întâi Ilincăi despre scrisoarea ei?",
+   "Mi-a plăcut ideea cu brazii!",
+   [
+    "Ai cinci greșeli, mai ai de lucru!",
+    "E greșit tot!",
+    "Nu știi să scrii!"
+   ],
+   "Întâi ce e frumos."
+  ],
+  [
+   "Ce cuvânt e corect: „Doi ___ ai clubului au venit.”",
+   "membri",
+   [
+    "membrii",
+    "membrri",
+    "membriii"
+   ],
+   "După număr – fără articol."
+  ]
+ ]
+}

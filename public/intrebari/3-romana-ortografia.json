@@ -1,0 +1,1689 @@
+{
+ "id": "3-romana-ortografia",
+ "titlu": "Scriem corect: verificăm ortografia textului",
+ "clasa": 3,
+ "materie": "romana",
+ "usor": [
+  [
+   "Cum scriem? „Cățelul ___ așteptat pe Radu la poartă.”",
+   "l-a",
+   [
+    "la",
+    "l-au",
+    "i-a"
+   ],
+   "Putem spune „Cățeii l-au așteptat”, deci scriem cu cratimă.",
+   "🐶"
+  ],
+  [
+   "Cum scriem? „Duminică mergem ___ bibliotecă.”",
+   "la",
+   [
+    "l-a",
+    "l-au",
+    "i-a"
+   ],
+   "„La” arată locul unde mergem.",
+   "📚"
+  ],
+  [
+   "Cum scriem? „Bunicul ___ făcut nepotului o sanie.”",
+   "i-a",
+   [
+    "ia",
+    "i-au",
+    "l-a"
+   ],
+   "Înseamnă „lui i-a făcut”; putem spune „bunicii i-au făcut”.",
+   "🛷"
+  ],
+  [
+   "Cum scriem? „Plouă, așa că Matei ___ umbrela.”",
+   "ia",
+   [
+    "i-a",
+    "i-au",
+    "iau"
+   ],
+   "„Ia” vine de la „a lua”.",
+   "☂️"
+  ],
+  [
+   "Cum scriem? „Mama ___ certat pe cățel.”",
+   "l-a",
+   [
+    "la",
+    "l-au",
+    "i-a"
+   ],
+   "„L-a certat” = pe el; putem spune „l-au certat”.",
+   "🐕"
+  ],
+  [
+   "Cum scriem? „Ne vedem ___ teatru.”",
+   "la",
+   [
+    "l-a",
+    "l-au",
+    "ia"
+   ],
+   "„La teatru” arată locul.",
+   "🎭"
+  ],
+  [
+   "Cum scriem? „Fratele meu ___ o felie de pâine.”",
+   "ia",
+   [
+    "i-a",
+    "i-au",
+    "iau"
+   ],
+   "Vine de la „a lua”: el ia.",
+   "🍞"
+  ],
+  [
+   "Cum scriem? „Doamna ___ dat Mariei o diplomă.”",
+   "i-a",
+   [
+    "ia",
+    "i-au",
+    "l-a"
+   ],
+   "„I-a dat” = ei i-a dat.",
+   "🏅"
+  ],
+  [
+   "Cum scriem numele animalului care înoată în apă?",
+   "pește",
+   [
+    "peste",
+    "pesțe",
+    "peșțe"
+   ],
+   "Peștele are virgulă sub ș.",
+   "🐟"
+  ],
+  [
+   "Ce verificăm la un nume de persoană?",
+   "litera mare",
+   [
+    "cratima de la mijloc",
+    "virgula de după nume",
+    "semnul întrebării"
+   ],
+   "Numele de persoane se scriu cu literă mare.",
+   "🔠"
+  ],
+  [
+   "Ce arată cuvântul „la” scris fără cratimă?",
+   "locul unde mergem",
+   [
+    "pe cine a ajutat cineva",
+    "cui i s-a dat ceva",
+    "ce a luat cineva"
+   ],
+   "La școală, la bunici, la mare.",
+   "📍"
+  ],
+  [
+   "Ce înseamnă „l-a” din „Mama l-a sunat pe Dan”?",
+   "pe el",
+   [
+    "lui",
+    "la el acasă",
+    "spre școală"
+   ],
+   "L-a = pe el.",
+   "📞"
+  ],
+  [
+   "Ce înseamnă „i-a” din „Bunica i-a dat un măr”?",
+   "lui sau ei",
+   [
+    "pe el",
+    "la ea acasă",
+    "de la a lua"
+   ],
+   "I-a = lui sau ei.",
+   "🍎"
+  ],
+  [
+   "De la ce verb vine „ia” din „Ioana ia o carte”?",
+   "a lua",
+   [
+    "a fi",
+    "a avea",
+    "a da"
+   ],
+   "Ioana ia = Ioana apucă, primește.",
+   "📖"
+  ],
+  [
+   "Ce truc folosim ca să știm dacă scriem „l-a”?",
+   "încercăm „l-au”",
+   [
+    "încercăm „la mare”",
+    "încercăm „i-a dat”",
+    "încercăm „lui”"
+   ],
+   "Dacă putem spune „l-au”, scriem cu cratimă.",
+   "💡"
+  ],
+  [
+   "Ce truc folosim ca să știm dacă scriem „i-a”?",
+   "încercăm „i-au”",
+   [
+    "încercăm „la școală”",
+    "încercăm „a lua”",
+    "încercăm „l-au”"
+   ],
+   "Bunica i-a dat → bunicii i-au dat.",
+   "💡"
+  ],
+  [
+   "Ce sunt diacriticele?",
+   "semnele mici de sub sau de deasupra literelor",
+   [
+    "literele mari de la începutul propoziției",
+    "semnele de la sfârșitul propoziției",
+    "liniuțele dintre cuvinte"
+   ],
+   "ă, â, î, ș, ț au diacritice.",
+   "✒️"
+  ],
+  [
+   "Ce cuvânt devine „pește” fără virgula de sub ș?",
+   "peste",
+   [
+    "pestă",
+    "peșe",
+    "pesti"
+   ],
+   "Fără diacritice se schimbă cuvântul.",
+   "🐟"
+  ],
+  [
+   "Ce cuvânt devine „țări” fără virgula de sub ț?",
+   "tari",
+   [
+    "tare",
+    "țari",
+    "turi"
+   ],
+   "Țări (state) și tari (puternici) sunt cuvinte diferite.",
+   "🗺️"
+  ],
+  [
+   "Cu ce literă începe o propoziție?",
+   "literă mare",
+   [
+    "literă mică",
+    "cratimă",
+    "cifră"
+   ],
+   "Prima literă din propoziție e mare.",
+   "🔠"
+  ],
+  [
+   "Ce punem la sfârșitul unei propoziții care spune ceva?",
+   "punct",
+   [
+    "cratimă",
+    "virgulă",
+    "nimic"
+   ],
+   "Propoziția enunțiativă se termină cu punct.",
+   "⚫"
+  ],
+  [
+   "Ce faci după ce termini de scris un text?",
+   "îl recitesc cu atenție",
+   [
+    "îl predau fără să-l citesc",
+    "îl rup și scriu altul",
+    "îl ascund în ghiozdan"
+   ],
+   "Recitim ca un detectiv.",
+   "🔍"
+  ],
+  [
+   "Care e scris corect?",
+   "Ana merge la școală.",
+   [
+    "Ana merge l-a școală.",
+    "Ana merge la scoala.",
+    "Ana merge la școala"
+   ],
+   "Literă mare la nume, „la” fără cratimă, diacritice.",
+   "✅"
+  ],
+  [
+   "Care e scris corect?",
+   "Bunica i-a dat un măr.",
+   [
+    "Bunica ia dat un măr.",
+    "Bunica l-a dat un măr.",
+    "Bunica i-a dat un mar."
+   ],
+   "„I-a dat” = lui i-a dat; literă mare; ă.",
+   "🍎"
+  ],
+  [
+   "Care e scris corect?",
+   "Matei ia mingea.",
+   [
+    "Matei i-a mingea.",
+    "Matei iau mingea.",
+    "Matei ia mingea"
+   ],
+   "„Ia” de la a lua, literă mare, punct.",
+   "⚽"
+  ],
+  [
+   "Care cuvânt are nevoie de diacritice?",
+   "pesti (animale care înoată)",
+   [
+    "iazul",
+    "apă",
+    "arătat"
+   ],
+   "Corect: pești, cu virgulă sub ș.",
+   "🐟"
+  ],
+  [
+   "Care cuvânt e scris corect?",
+   "școală",
+   [
+    "scoala",
+    "școala școala",
+    "scoală"
+   ],
+   "„Școală” are ș și ă.",
+   "🏫"
+  ],
+  [
+   "Care cuvânt e scris corect?",
+   "pâine",
+   [
+    "paine",
+    "pîine",
+    "pâne"
+   ],
+   "Pâine se scrie cu â.",
+   "🍞"
+  ],
+  [
+   "În „Am mers cu ioana la parc.”, ce cuvânt trebuie scris cu literă mare?",
+   "ioana",
+   [
+    "mers",
+    "parc",
+    "cu"
+   ],
+   "Numele de persoane se scriu cu literă mare: Ioana.",
+   "👧"
+  ],
+  [
+   "Care oraș e scris corect, cu diacritice?",
+   "Brașov",
+   [
+    "Brasov",
+    "Brașșov",
+    "Brăsov"
+   ],
+   "Literă mare și ș.",
+   "🏙️"
+  ],
+  [
+   "Cum scriem? „Ieri am fost ___ bunici.”",
+   "la",
+   [
+    "l-a",
+    "l-au",
+    "i-a"
+   ],
+   "„La bunici” arată locul.",
+   "👵"
+  ],
+  [
+   "Cum scriem? „Tata ___ dus pe Mihai la antrenament.”",
+   "l-a",
+   [
+    "la",
+    "l-au",
+    "i-a"
+   ],
+   "Tata l-a dus = pe el; tații l-au dus.",
+   "🚗"
+  ],
+  [
+   "Cum scriem? „Sora mea ___ cartea de pe raft.”",
+   "ia",
+   [
+    "i-a",
+    "i-au",
+    "iau"
+   ],
+   "De la „a lua”.",
+   "📕"
+  ],
+  [
+   "Cum scriem? „Prietenul ___ trimis o felicitare.”",
+   "i-a",
+   [
+    "ia",
+    "i-au",
+    "l-a"
+   ],
+   "„I-a trimis” = lui i-a trimis.",
+   "💌"
+  ],
+  [
+   "„la” sau „l-a”? „Bunicul ___ învățat pe Ion să înoate.”",
+   "l-a",
+   [
+    "la",
+    "l-au",
+    "i-a"
+   ],
+   "Bunicii l-au învățat → l-a.",
+   "🏊"
+  ],
+  [
+   "„la” sau „l-a”? „Am mers ___ piscină.”",
+   "la",
+   [
+    "l-a",
+    "l-au",
+    "ia"
+   ],
+   "Arată locul.",
+   "🏊"
+  ],
+  [
+   "„ia” sau „i-a”? „Vlad ___ creionul din penar.”",
+   "ia",
+   [
+    "i-a",
+    "i-au",
+    "iau"
+   ],
+   "Vine de la a lua.",
+   "✏️"
+  ],
+  [
+   "„ia” sau „i-a”? „Ana ___ spus colegei un secret.”",
+   "i-a",
+   [
+    "ia",
+    "i-au",
+    "l-a"
+   ],
+   "I-a spus = ei i-a spus.",
+   "🤫"
+  ],
+  [
+   "Ce trebuie să conțină lista de verificare a unui text?",
+   "literă mare, diacritice, cuvinte-capcană, semn final",
+   [
+    "culoarea pixului și mărimea foii",
+    "numărul de pagini",
+    "numele colegului de bancă"
+   ],
+   "Așa ne verificăm textul.",
+   "📝"
+  ],
+  [
+   "Ce cuvânt e scris greșit în „Am văzut un peste în lac.”?",
+   "peste",
+   [
+    "văzut",
+    "lac",
+    "Am"
+   ],
+   "Corect: pește, cu ș.",
+   "🐟"
+  ],
+  [
+   "Ce cuvânt e scris greșit în „Mergem l-a mare.”?",
+   "l-a",
+   [
+    "Mergem",
+    "mare",
+    "nimic"
+   ],
+   "Corect: la mare (locul).",
+   "🌊"
+  ],
+  [
+   "Ce cuvânt e scris greșit în „Mama ia dat o jucărie.”?",
+   "ia",
+   [
+    "Mama",
+    "dat",
+    "jucărie"
+   ],
+   "Corect: i-a dat (lui i-a dat).",
+   "🧸"
+  ],
+  [
+   "Ce cuvânt e scris greșit în „Am fost la cluj.”?",
+   "cluj",
+   [
+    "Am",
+    "fost",
+    "la"
+   ],
+   "Numele de orașe se scriu cu literă mare: Cluj.",
+   "🏙️"
+  ],
+  [
+   "Ce lipsește din „Copiii se joacă în parc”?",
+   "punctul de la sfârșit",
+   [
+    "litera mare de la început",
+    "cratima din „joacă”",
+    "virgula după „se”"
+   ],
+   "Propoziția se încheie cu punct.",
+   "⚫"
+  ],
+  [
+   "E corect: „Ioana i-a o carte.”?",
+   "nu",
+   [
+    "da"
+   ],
+   "Corect: „Ioana ia o carte.” (de la a lua).",
+   "🚫"
+  ],
+  [
+   "E corect: „Cățelul l-a urmat pe băiat.”?",
+   "da",
+   [
+    "nu"
+   ],
+   "Putem spune „l-au urmat”, deci l-a e corect.",
+   "✅"
+  ],
+  [
+   "E corect să scriem „pesti” în loc de „pești”?",
+   "nu",
+   [
+    "da"
+   ],
+   "Fără virgulă, cuvântul e greșit.",
+   "🚫"
+  ],
+  [
+   "Ce cuvânt lipsește? „Recitim textul ca un ___.”",
+   "detectiv",
+   [
+    "pirat",
+    "bucătar",
+    "șofer"
+   ],
+   "Căutăm greșelile cu atenție.",
+   "🕵️"
+  ],
+  [
+   "Ce cuvânt lipsește? „Diacriticele sunt semnele de sub și de ___ literelor.”",
+   "deasupra",
+   [
+    "dinaintea",
+    "dedesubtul",
+    "dintre"
+   ],
+   "De exemplu â, î au semn deasupra.",
+   "✒️"
+  ],
+  [
+   "Cum scriem corect?",
+   "țară",
+   [
+    "tara",
+    "tară",
+    "țâră"
+   ],
+   "Țară are ț și ă.",
+   "🗺️"
+  ],
+  [
+   "Cum scriem corect?",
+   "fluturaș",
+   [
+    "fluturas",
+    "flutureș",
+    "fluturăș"
+   ],
+   "Fluturaș are ș la final.",
+   "🦋"
+  ]
+ ],
+ "normal": [
+  [
+   "Cum scriem? „Pisica ___ zgâriat pe Dan, așa că Dan ___ dus-o afară.”",
+   "l-a … a",
+   [
+    "la … a",
+    "l-a … la",
+    "la … l-a"
+   ],
+   "Pisicile l-au zgâriat → l-a; „a dus-o” e simplu.",
+   "🐱"
+  ],
+  [
+   "Cum scriem? „Ana ___ cărțile și le duce ___ bibliotecă.”",
+   "ia … la",
+   [
+    "i-a … la",
+    "ia … l-a",
+    "i-a … l-a"
+   ],
+   "Ana ia (a lua); la bibliotecă (loc).",
+   "📚"
+  ],
+  [
+   "Cum scriem? „Doamna ___ lăudat pe Mihai și ___ dat o stea.”",
+   "l-a … i-a",
+   [
+    "la … ia",
+    "l-a … ia",
+    "la … i-a"
+   ],
+   "L-a lăudat (pe el); i-a dat (lui).",
+   "⭐"
+  ],
+  [
+   "Cum scriem? „Bunicul ___ spus: «___ trenul de la ora 8!»”",
+   "i-a … Ia",
+   [
+    "ia … I-a",
+    "i-a … I-a",
+    "ia … Ia"
+   ],
+   "I-a spus (lui); Ia trenul (a lua).",
+   "🚆"
+  ],
+  [
+   "Cum scriem? „Vântul ___ luat pălăria și ___ dus-o departe.”",
+   "i-a … a",
+   [
+    "ia … a",
+    "i-a … la",
+    "ia … l-a"
+   ],
+   "I-a luat (lui); a dus-o.",
+   "🎩"
+  ],
+  [
+   "Ce truc folosim la „ia”?",
+   "dacă e de la „a lua”, fără cratimă",
+   [
+    "dacă e „lui”, fără cratimă",
+    "dacă putem spune „i-au”, fără cratimă",
+    "scriem mereu cu cratimă"
+   ],
+   "Ioana ia = Ioana apucă.",
+   "💡"
+  ],
+  [
+   "De ce scriem „la” fără cratimă în „Mergem la munte”?",
+   "arată locul unde mergem",
+   [
+    "putem spune „l-au munte”",
+    "înseamnă „pe el”",
+    "înseamnă „lui sau ei”"
+   ],
+   "„La” arată locul.",
+   "⛰️"
+  ],
+  [
+   "De ce scriem „l-a” cu cratimă în „Mama l-a îmbrățișat”?",
+   "putem spune „l-au îmbrățișat”",
+   [
+    "arată locul îmbrățișării",
+    "vine de la „a lua”",
+    "înseamnă „lui sau ei”"
+   ],
+   "L-a = pe el.",
+   "🤗"
+  ],
+  [
+   "De ce scriem „i-a” cu cratimă în „Tata i-a cumpărat o minge”?",
+   "înseamnă „lui i-a cumpărat”",
+   [
+    "arată locul cumpărării",
+    "vine de la „a lua”",
+    "înseamnă „pe el”"
+   ],
+   "Putem spune „părinții i-au cumpărat”.",
+   "⚽"
+  ],
+  [
+   "De ce scriem „ia” fără cratimă în „Ia o bomboană!”?",
+   "vine de la „a lua”",
+   [
+    "înseamnă „lui sau ei”",
+    "putem spune „i-au o bomboană”",
+    "arată locul"
+   ],
+   "Ia = apucă, primește.",
+   "🍬"
+  ],
+  [
+   "Cum scriem? „Copiii ___ jucat în zăpadă.”",
+   "s-au",
+   [
+    "sau",
+    "s-a",
+    "sa"
+   ],
+   "Copiii s-au jucat (se + au).",
+   "⛄"
+  ],
+  [
+   "Cum scriem? „Vrei mere ___ pere?”",
+   "sau",
+   [
+    "s-au",
+    "s-a",
+    "sa"
+   ],
+   "„Sau” = ori.",
+   "🍐"
+  ],
+  [
+   "Cum scriem? „Maria ___ trezit devreme.”",
+   "s-a",
+   [
+    "sa",
+    "s-au",
+    "sau"
+   ],
+   "Maria s-a trezit (se + a).",
+   "⏰"
+  ],
+  [
+   "Cum scriem? „Bunicul își iubește grădina ___.”",
+   "sa",
+   [
+    "s-a",
+    "sau",
+    "s-au"
+   ],
+   "Grădina sa = grădina lui.",
+   "🌻"
+  ],
+  [
+   "Câte greșeli sunt în: „ana ia dat lui ion o carte.”?",
+   "3",
+   [
+    "1",
+    "2",
+    "4"
+   ],
+   "Ana (literă mare), i-a (lui), Ion (literă mare).",
+   "🔍"
+  ],
+  [
+   "Câte greșeli sunt în: „Mihai a mers l-a piscina”?",
+   "3",
+   [
+    "1",
+    "2",
+    "4"
+   ],
+   "la (loc), piscină (ă), punctul de la sfârșit.",
+   "🔍"
+  ],
+  [
+   "Care propoziție este scrisă fără greșeli?",
+   "Ioana i-a arătat Mariei un fluture.",
+   [
+    "Ioana ia arătat Mariei un fluture.",
+    "Ioana l-a arătat Mariei un fluture.",
+    "Ioana i-a aratat Mariei un fluture."
+   ],
+   "I-a arătat (ei), literă mare, diacritice.",
+   "🦋"
+  ],
+  [
+   "Care propoziție este scrisă fără greșeli?",
+   "Fratele meu ia un pește din acvariu.",
+   [
+    "Fratele meu i-a un pește din acvariu.",
+    "Fratele meu ia un peste din acvariu.",
+    "Fratele meu iau un pește din acvariu."
+   ],
+   "Ia (a lua), pește cu ș, literă mare.",
+   "🐠"
+  ],
+  [
+   "Care propoziție este scrisă fără greșeli?",
+   "Cățelul l-a urmat pe Andrei la școală.",
+   [
+    "Cățelul la urmat pe Andrei la școală.",
+    "Cățelul l-a urmat pe Andrei la scoala.",
+    "Cățelul l-a urmat pe Andrei l-a școală."
+   ],
+   "L-a urmat (pe el); la școală (loc); Andrei cu literă mare.",
+   "🐕"
+  ],
+  [
+   "Care rând are o greșeală?",
+   "Ei i-au plecat la mare.",
+   [
+    "Bunicii i-au trimis o scrisoare.",
+    "Ei l-au văzut pe Dan.",
+    "Ana ia o lingură."
+   ],
+   "Corect: „Ei au plecat la mare.”",
+   "🔍"
+  ],
+  [
+   "Ce greșeală e în: „Mihai si Ana se joaca.”?",
+   "lipsesc diacriticele",
+   [
+    "lipsește litera mare la Ana",
+    "lipsește cratima",
+    "nu are nicio greșeală"
+   ],
+   "Corect: și, joacă.",
+   "✒️"
+  ],
+  [
+   "Ce greșeală e în: „Am vizitat orasul Iasi.”?",
+   "lipsesc diacriticele",
+   [
+    "lipsește litera mare la Iași",
+    "lipsește punctul final",
+    "nu are nicio greșeală"
+   ],
+   "Corect: orașul Iași.",
+   "🏙️"
+  ],
+  [
+   "Ce greșeală e în: „Mergem la munți carpați.”?",
+   "Carpați trebuie cu literă mare",
+   [
+    "„la” trebuie cu cratimă",
+    "„munți” e greșit",
+    "nu are nicio greșeală"
+   ],
+   "Numele munților se scriu cu literă mare.",
+   "⛰️"
+  ],
+  [
+   "Ce greșeală e în: „Dunarea curge spre mare.”?",
+   "lipsește ă din „Dunărea”",
+   [
+    "lipsește litera mare",
+    "„spre” e greșit",
+    "nu are nicio greșeală"
+   ],
+   "Corect: Dunărea.",
+   "🌊"
+  ],
+  [
+   "Ce greșeală e în: „Tata l-a dus l-a doctor.”?",
+   "al doilea „l-a” trebuie „la”",
+   [
+    "primul „l-a” trebuie „la”",
+    "„Tata” trebuie scris cu literă mică",
+    "nu are nicio greșeală"
+   ],
+   "Tata l-a dus (pe el) la doctor (loc).",
+   "🩺"
+  ],
+  [
+   "Ce greșeală e în: „Bunica ia făcut lui Dan o plăcintă.”?",
+   "„ia” trebuie „i-a”",
+   [
+    "„lui” trebuie „l-a”",
+    "„Dan” trebuie cu literă mică",
+    "nu are nicio greșeală"
+   ],
+   "I-a făcut = lui i-a făcut.",
+   "🥧"
+  ],
+  [
+   "Cum devine „Mama l-a sunat pe Dan” dacă sunt două mame?",
+   "Mamele l-au sunat pe Dan.",
+   [
+    "Mamele la sunat pe Dan.",
+    "Mamele l-a sunat pe Dan.",
+    "Mamele lau sunat pe Dan."
+   ],
+   "Așa verificăm că l-a e scris corect.",
+   "📞"
+  ],
+  [
+   "Cum devine „Bunica i-a dat un măr” dacă sunt doi bunici?",
+   "Bunicii i-au dat un măr.",
+   [
+    "Bunicii ia dat un măr.",
+    "Bunicii i-a dat un măr.",
+    "Bunicii iau dat un măr."
+   ],
+   "I-a devine i-au.",
+   "🍎"
+  ],
+  [
+   "Care cuvânt își schimbă înțelesul fără diacritice?",
+   "pește",
+   [
+    "casă",
+    "minge",
+    "floare"
+   ],
+   "Pește devine peste.",
+   "🐟"
+  ],
+  [
+   "Care cuvânt își schimbă înțelesul fără diacritice?",
+   "țări",
+   [
+    "munte",
+    "copil",
+    "nor"
+   ],
+   "Țări devine tari.",
+   "🗺️"
+  ],
+  [
+   "Ce poți face când colegul te roagă să-i verifici textul?",
+   "îi arăt politicos greșelile găsite",
+   [
+    "râd de greșelile lui",
+    "îi corectez tot fără să-i spun",
+    "îi spun că scrie urât"
+   ],
+   "Interevaluarea se face cu respect.",
+   "🤝"
+  ],
+  [
+   "Ce spui politicos colegului care a scris „pesti”?",
+   "Uite, aici lipsește virgula sub ș.",
+   [
+    "Ce greșeală urâtă ai făcut aici!",
+    "Nu știi să scrii deloc.",
+    "Scrii ca un copil mic."
+   ],
+   "Arătăm greșeala cu blândețe.",
+   "💬"
+  ],
+  [
+   "În adresa „strada florilor nr. 5”, ce cuvânt trebuie scris cu literă mare?",
+   "florilor",
+   [
+    "strada",
+    "nr.",
+    "strada și nr."
+   ],
+   "Numele străzii se scrie cu literă mare: strada Florilor.",
+   "🛣️"
+  ],
+  [
+   "Care cuvânt e scris corect?",
+   "țânțar",
+   [
+    "tantar",
+    "țântar",
+    "tânțar"
+   ],
+   "Țânțar are ț, â, ț.",
+   "🦟"
+  ],
+  [
+   "Care cuvânt e scris corect?",
+   "învățătoare",
+   [
+    "invatatoare",
+    "învatatoare",
+    "învățatoare"
+   ],
+   "Toate diacriticele la locul lor.",
+   "👩‍🏫"
+  ],
+  [
+   "Care cuvânt e scris corect?",
+   "grădiniță",
+   [
+    "gradinita",
+    "grădinita",
+    "gradiniță"
+   ],
+   "Grădiniță are ă, i, ț, ă.",
+   "🏡"
+  ],
+  [
+   "În „eu și radu am fost la sibiu.”, ce cuvinte trebuie scrise cu literă mare?",
+   "eu, radu, sibiu",
+   [
+    "doar eu",
+    "doar radu și sibiu",
+    "eu, radu, fost"
+   ],
+   "Început de propoziție, nume de persoană, nume de oraș.",
+   "🔠"
+  ],
+  [
+   "Ce semn pui la final: „Ce ai făcut în vacanță” ?",
+   "semnul întrebării",
+   [
+    "punctul",
+    "cratima",
+    "virgula"
+   ],
+   "E o întrebare.",
+   "❓"
+  ],
+  [
+   "Ce semn pui la final: „Ce frumos e afară” ?",
+   "semnul exclamării",
+   [
+    "cratima",
+    "virgula",
+    "semnul întrebării"
+   ],
+   "Exprimă o emoție, o mirare.",
+   "❗"
+  ],
+  [
+   "Ce înseamnă „interevaluare”?",
+   "colegii își verifică textele unul altuia",
+   [
+    "doamna dă note la toată clasa",
+    "fiecare își rupe textul",
+    "textul se citește la radio"
+   ],
+   "Ne ajutăm reciproc să găsim greșeli.",
+   "🔄"
+  ],
+  [
+   "Ce înseamnă „a revizui” un text?",
+   "a-l reciti și a-l îndrepta",
+   [
+    "a-l arunca și a scrie altul",
+    "a-l copia de la alt coleg",
+    "a-l citi doar titlul"
+   ],
+   "Revizuim ca să fie corect.",
+   "✏️"
+  ],
+  [
+   "Cum scriem? „Ploaia ___ udat-o pe Ioana.”",
+   "a",
+   [
+    "la",
+    "i-a",
+    "ia"
+   ],
+   "„A udat-o” – aici scriem simplu „a”.",
+   "🌧️"
+  ],
+  [
+   "Cum scriem? „Ploaia ___ udat pe Radu.”",
+   "l-a",
+   [
+    "la",
+    "i-a",
+    "ia"
+   ],
+   "Ploile l-au udat → l-a.",
+   "🌧️"
+  ],
+  [
+   "Cum scriem? „Când e frig, Ana își ___ mănușile.”",
+   "ia",
+   [
+    "i-a",
+    "i-au",
+    "iau"
+   ],
+   "Își ia = își pune, de la a lua.",
+   "🧤"
+  ],
+  [
+   "Care propoziție folosește corect „ia”?",
+   "Mihai ia autobuzul spre casă.",
+   [
+    "Mihai ia dat colegului cartea.",
+    "Mama ia cumpărat lui Dan ceva.",
+    "Doamna ia spus Mariei că e bine."
+   ],
+   "„Ia” = a lua. În celelalte trebuia „i-a”.",
+   "🚌"
+  ],
+  [
+   "Care propoziție folosește corect „i-a”?",
+   "Andrei i-a scris bunicului o scrisoare.",
+   [
+    "Andrei i-a o pâine de la magazin.",
+    "Fata i-a mingea din curte.",
+    "Ana i-a creionul din penar."
+   ],
+   "„I-a scris” = lui i-a scris.",
+   "✉️"
+  ],
+  [
+   "Care propoziție folosește corect „l-a”?",
+   "Profesorul l-a ascultat pe Matei.",
+   [
+    "Copiii merg l-a mare vara.",
+    "Ne întâlnim l-a ora 5.",
+    "Am fost l-a bunici."
+   ],
+   "„L-a ascultat” = pe el.",
+   "👂"
+  ],
+  [
+   "Care propoziție folosește corect „la”?",
+   "Ne întâlnim la poarta școlii.",
+   [
+    "Mama la certat pe cățel.",
+    "Fratele la ajutat pe tata.",
+    "Cățelul la mușcat pe hoț."
+   ],
+   "„La poarta școlii” arată locul.",
+   "🏫"
+  ],
+  [
+   "Cum scriem? „Gheorghe ___ adus mamei flori.”",
+   "i-a",
+   [
+    "ia",
+    "i-au",
+    "l-a"
+   ],
+   "I-a adus = ei i-a adus.",
+   "💐"
+  ],
+  [
+   "Cum scriem? „Vecinul ___ salutat pe bunicul.”",
+   "l-a",
+   [
+    "la",
+    "i-a",
+    "ia"
+   ],
+   "L-a salutat = pe el.",
+   "👋"
+  ],
+  [
+   "Care propoziție are o greșeală de diacritice?",
+   "Mihai a vazut o vulpe.",
+   [
+    "Mihai a văzut o vulpe.",
+    "Mihai a văzut un iepure.",
+    "Mihai a văzut o rață."
+   ],
+   "Corect: văzut, cu ă.",
+   "🦊"
+  ]
+ ],
+ "greu": [
+  [
+   "Câte cuvinte trebuie corectate în: „ieri ana a fost l-a bunica ei din brasov.”?",
+   "4",
+   [
+    "3",
+    "5",
+    "2"
+   ],
+   "Ieri, Ana, la, Brașov.",
+   "🔍"
+  ],
+  [
+   "Care e varianta corectată pentru: „mama ia spus lui dan sa vina acasa.”?",
+   "Mama i-a spus lui Dan să vină acasă.",
+   [
+    "Mama ia spus lui Dan să vină acasă.",
+    "Mama i-a spus lui Dan să vina acasă.",
+    "Mama i-a spus lui Dan sa vina acasa."
+   ],
+   "Literă mare, i-a, Dan, diacritice.",
+   "✅"
+  ],
+  [
+   "Care e varianta corectată pentru: „cățelul la urmat pe matei pana l-a scoala.”?",
+   "Cățelul l-a urmat pe Matei până la școală.",
+   [
+    "Cățelul la urmat pe Matei până la școală.",
+    "Cățelul l-a urmat pe Matei până l-a școală.",
+    "Cățelul l-a urmat pe Matei pana l-a scoala."
+   ],
+   "L-a urmat, Matei, până, la școală.",
+   "🐕"
+  ],
+  [
+   "În care propoziție „ia” și „i-a” sunt ambele corecte?",
+   "Ana ia un măr și i-a dat unul și lui Dan.",
+   [
+    "Ana i-a un măr și ia dat unul și lui Dan.",
+    "Ana ia un măr și ia dat unul și lui Dan.",
+    "Ana i-a un măr și i-a dat unul și lui Dan."
+   ],
+   "Ia (a lua) un măr; i-a dat (lui) unul.",
+   "🍏"
+  ],
+  [
+   "În care propoziție toate cuvintele-capcană sunt corecte?",
+   "Tata l-a dus pe Dan la stadion și i-a luat un fular.",
+   [
+    "Tata la dus pe Dan l-a stadion și ia luat un fular.",
+    "Tata l-a dus pe Dan l-a stadion și i-a luat un fular.",
+    "Tata l-a dus pe Dan la stadion și ia luat un fular."
+   ],
+   "L-a (pe el), la (loc), i-a (lui).",
+   "⚽"
+  ],
+  [
+   "Ce schimbare de sens aduce lipsa diacriticelor în „Am mâncat pește.” scris „Am mancat peste.”?",
+   "nu mai e vorba de animal",
+   [
+    "nu se schimbă nimic",
+    "devine o întrebare",
+    "devine un nume de oraș"
+   ],
+   "„Peste” înseamnă deasupra, nu animal.",
+   "🐟"
+  ],
+  [
+   "Care cuvânt-capcană e scris greșit în: „S-au dus la mare sau la munte? Mama sa i-a spus.”?",
+   "niciunul",
+   [
+    "S-au",
+    "sau",
+    "sa"
+   ],
+   "S-au dus (se+au), sau (ori), sa (lui), i-a spus (lui).",
+   "🔍"
+  ],
+  [
+   "Care e corect? „Elevii ___ așezat în bănci, iar doamna ___ salutat.”",
+   "s-au … i-a",
+   [
+    "sau … ia",
+    "s-a … ia",
+    "sau … i-au"
+   ],
+   "Elevii s-au așezat; doamna i-a salutat (pe ei).",
+   "🪑"
+  ],
+  [
+   "Care e corect? „Radu ___ minge și ___ dă colegului.”",
+   "ia … o",
+   [
+    "i-a … o",
+    "ia … i-a",
+    "i-a … ia"
+   ],
+   "Radu ia mingea (a lua) și o dă.",
+   "⚽"
+  ],
+  [
+   "Care e corect? „Bunica ___ cumpărat o carte, iar el ___ citit-o repede.”",
+   "i-a … a",
+   [
+    "ia … a",
+    "i-a … la",
+    "ia … l-a"
+   ],
+   "I-a cumpărat (lui); el a citit-o.",
+   "📕"
+  ],
+  [
+   "Andrei a scris: „Doamna la lăudat pe Ion.” Cum îi explici greșeala?",
+   "Putem spune „l-au lăudat”.",
+   [
+    "„La” arată mereu locul, deci e bine.",
+    "Trebuia „ia lăudat”, de la a lua.",
+    "Trebuia „i-a lăudat”, cu cratimă."
+   ],
+   "Trucul cu „l-au” ne ajută.",
+   "💡"
+  ],
+  [
+   "Maria a scris: „Bunicul ia dat o carte.” Cum îi explici greșeala?",
+   "Înseamnă „lui i-a dat”, deci „i-a”.",
+   [
+    "„Ia” e de la a lua, deci e bine.",
+    "Trebuia „l-a dat” cu cratimă.",
+    "Trebuia „la dat” fără cratimă."
+   ],
+   "I-a = lui sau ei.",
+   "💡"
+  ],
+  [
+   "Câte cuvinte au nevoie de diacritice în: „Copiii se joaca in curtea scolii.”?",
+   "3",
+   [
+    "1",
+    "2",
+    "4"
+   ],
+   "joacă, în, școlii.",
+   "✒️"
+  ],
+  [
+   "Câte cuvinte au nevoie de diacritice în: „Tata a prins un peste mare in balta.”?",
+   "3",
+   [
+    "1",
+    "2",
+    "4"
+   ],
+   "pește, în, baltă.",
+   "✒️"
+  ],
+  [
+   "Ce greșeli sunt în: „Duminică am fost cu Ana la Iași.”?",
+   "nu are greșeli",
+   [
+    "„Duminică” trebuie cu literă mică",
+    "„la” trebuie „l-a”",
+    "„Iași” trebuie fără diacritice"
+   ],
+   "Totul e scris corect.",
+   "✅"
+  ],
+  [
+   "Care e ordinea bună a verificării unui text?",
+   "rând cu rând, cu lista",
+   [
+    "citesc doar titlul",
+    "citesc de la coadă la cap, repede",
+    "nu citesc, doar număr cuvintele"
+   ],
+   "Verificăm atent, rând cu rând.",
+   "📋"
+  ],
+  [
+   "Ce face un bun „detectiv al scrisului” când găsește o greșeală?",
+   "o corectează și verifică restul textului",
+   [
+    "se oprește la prima greșeală găsită",
+    "rupe foaia",
+    "ascunde greșeala"
+   ],
+   "Căutăm toate greșelile.",
+   "🕵️"
+  ],
+  [
+   "Ce poate scrie Ioana pe marginea textului colegului, la interevaluare?",
+   "„Verifică «i-a» din rândul 2.”",
+   [
+    "„Ai scris urât tot textul, de la cap la coadă!”",
+    "„Nu știi nimic!”",
+    "„Fă-l din nou, e prost.”"
+   ],
+   "Spunem politicos și ce e bine, și ce de îndreptat.",
+   "📝"
+  ],
+  [
+   "Care propoziție are o singură greșeală?",
+   "Ana i-a luat lui Dan o minge noua.",
+   [
+    "ana ia luat lui dan o minge noua.",
+    "Ana ia luat lui dan o minge nouă.",
+    "ana i-a luat lui Dan o minge noua"
+   ],
+   "Doar „noua” trebuie „nouă”.",
+   "🔍"
+  ],
+  [
+   "Care propoziție nu are nicio greșeală?",
+   "Ne-am dus la Constanța, la mare.",
+   [
+    "Ne-am dus l-a Constanța, la mare.",
+    "Ne-am dus la Constanța, l-a mare.",
+    "Ne-am dus la Constanta, la mare."
+   ],
+   "La (loc), Constanța cu literă mare și ț.",
+   "🌊"
+  ],
+  [
+   "Cum transformi „Profesorul l-a felicitat pe elev.” la plural, ca să verifici cratima?",
+   "Profesorii l-au felicitat pe elev.",
+   [
+    "Profesorii la felicitat pe elev.",
+    "Profesorii l-a felicitat pe elev.",
+    "Profesorii lau felicitat pe elev."
+   ],
+   "L-a devine l-au.",
+   "🎓"
+  ],
+  [
+   "Care dintre propoziții are „la” cu sens de loc?",
+   "Pisica doarme la soare.",
+   [
+    "Pisica l-a zgâriat pe Dan.",
+    "Pisica i-a adus un șoricel.",
+    "Pisica ia jucăria."
+   ],
+   "La soare = locul.",
+   "🐈"
+  ],
+  [
+   "Care dintre propoziții are „l-a” cu sens de „pe el”?",
+   "Mama l-a trezit pe Vlad.",
+   [
+    "Vlad merge la școală.",
+    "Vlad ia ghiozdanul.",
+    "Mama i-a dat micul dejun."
+   ],
+   "L-a trezit pe el.",
+   "⏰"
+  ],
+  [
+   "Care dintre propoziții are „i-a” cu sens de „lui/ei”?",
+   "Tata i-a citit Anei o poveste.",
+   [
+    "Tata ia cartea de pe raft.",
+    "Tata l-a sunat pe bunicul.",
+    "Tata merge la serviciu."
+   ],
+   "I-a citit Anei (ei).",
+   "📖"
+  ],
+  [
+   "Care dintre propoziții are „ia” de la „a lua”?",
+   "Ana ia o pensulă și pictează.",
+   [
+    "Doamna i-a dat Anei o pensulă.",
+    "Ana l-a ajutat pe Mihai.",
+    "Ana merge la cercul de pictură."
+   ],
+   "Ia = apucă.",
+   "🖌️"
+  ],
+  [
+   "Ce schimbi în „Ion ia spus Mariei o glumă și ia mingea.”?",
+   "primul „ia” devine „i-a”",
+   [
+    "al doilea „ia” devine „i-a”",
+    "ambele devin „i-a”",
+    "nu schimbi nimic"
+   ],
+   "I-a spus (ei); ia mingea (a lua).",
+   "⚽"
+  ],
+  [
+   "Ce schimbi în „Am fost l-a bunici și bunica la sărutat pe Dan.”?",
+   "„l-a” devine „la”, iar „la” devine „l-a”",
+   [
+    "doar primul devine „la”, al doilea rămâne",
+    "doar al doilea devine „l-a”",
+    "nu schimbi nimic"
+   ],
+   "La bunici (loc); l-a sărutat (pe el).",
+   "💋"
+  ],
+  [
+   "De ce e important să ne verificăm textul?",
+   "ca cititorul să înțeleagă corect",
+   [
+    "ca textul să fie mai lung",
+    "ca să ne lăudăm",
+    "nu e important deloc"
+   ],
+   "Greșelile pot schimba înțelesul.",
+   "📖"
+  ],
+  [
+   "Ce cuvânt are nevoie de cratimă în: „Fratele ma ajutat la teme.”?",
+   "ma, corect „m-a”",
+   [
+    "la, corect „l-a”",
+    "teme, corect „te-me”",
+    "Fratele, corect „Frate-le”"
+   ],
+   "M-a ajutat = pe mine.",
+   "🧑‍🤝‍🧑"
+  ],
+  [
+   "Ce cuvânt are nevoie de cratimă în: „Prietena mea ne a invitat la ziua ei.”?",
+   "ne a, corect „ne-a”",
+   [
+    "la, corect „l-a”",
+    "ei, corect „e-i”",
+    "mea, corect „m-ea”"
+   ],
+   "Ne-a invitat = pe noi.",
+   "🎂"
+  ],
+  [
+   "Care e scrierea corectă a numelui râului?",
+   "Mureș",
+   [
+    "Mures",
+    "Muresh",
+    "Murăș"
+   ],
+   "Nume de râu: literă mare și ș.",
+   "🏞️"
+  ],
+  [
+   "Care e scrierea corectă, cu toate diacriticele?",
+   "Marea Neagră",
+   [
+    "Marea Neagra",
+    "Marea Neâgră",
+    "Mărea Neagră"
+   ],
+   "Ambele cuvinte din nume au literă mare.",
+   "🌊"
+  ],
+  [
+   "Care e scrierea corectă?",
+   "Munții Carpați",
+   [
+    "Muntii Carpati",
+    "Munții Carpati",
+    "Muntii Carpați"
+   ],
+   "Numele munților: literă mare.",
+   "⛰️"
+  ],
+  [
+   "Ce greșeală NU e o greșeală de ortografie?",
+   "o idee neclară în text",
+   [
+    "lipsa diacriticelor",
+    "„la” în loc de „l-a”",
+    "nume scris cu literă mică"
+   ],
+   "Ortografia privește scrierea corectă a cuvintelor.",
+   "🤔"
+  ],
+  [
+   "Câte greșeli sunt în: „Sara ia cerut Ioanei creionul și ia dus la clasă.”?",
+   "2",
+   [
+    "1",
+    "3",
+    "0"
+   ],
+   "i-a cerut (ei); l-a dus (pe el).",
+   "🔍"
+  ],
+  [
+   "Care propoziție trebuie corectată?",
+   "Pisica sa urcat în copac.",
+   [
+    "Pisica s-a urcat în copac.",
+    "Pisica sa doarme în coș.",
+    "Pisicile s-au urcat în copac."
+   ],
+   "Corect: s-a urcat (se + a).",
+   "🐈"
+  ],
+  [
+   "Cum scriem? „Copilul ___ pierdut mănușile ___ le-a uitat acasă?”",
+   "și-a … sau",
+   [
+    "și a … s-au",
+    "și-a … s-au",
+    "și a … sau"
+   ],
+   "Și-a pierdut; sau = ori.",
+   "🧤"
+  ],
+  [
+   "Cum îi spui unui coleg că a scris „tari” în loc de „țări”?",
+   "Vrei să spui „țări”: pune virgula sub t.",
+   [
+    "Ai scris totul greșit, ia-o de la capăt, te rog.",
+    "Nu e nicio problemă, e la fel.",
+    "„Tari” e mai frumos, lasă-l așa."
+   ],
+   "Explicăm politicos diferența.",
+   "🗺️"
+  ],
+  [
+   "Ce cuvânt e corect în contextul „Bunica ne-a adus ___ de la piață.”?",
+   "pește",
+   [
+    "peste",
+    "peștele de",
+    "pesti"
+   ],
+   "E vorba de animal, deci pește.",
+   "🐟"
+  ],
+  [
+   "Ce cuvânt e corect în contextul „Pasărea a zburat ___ casă.”?",
+   "peste",
+   [
+    "pește",
+    "peștele",
+    "pesti"
+   ],
+   "Peste = deasupra.",
+   "🐦"
+  ],
+  [
+   "Care dintre texte a fost revizuit corect?",
+   "Ieri, Mara l-a vizitat pe bunicul din Arad.",
+   [
+    "Ieri, Mara la vizitat pe bunicul din Arad.",
+    "Ieri, Mara l-a vizitat pe bunicul din Arad",
+    "Ieri, Mara l-a vizitat pe bunicul din Arăd."
+   ],
+   "Literă mare, l-a, Arad, punct.",
+   "✅"
+  ],
+  [
+   "Elevul a scris: „Matei ia luat Anei mingea și la aruncat.” Câte cuvinte-capcană sunt greșite?",
+   "2",
+   [
+    "1",
+    "3",
+    "0"
+   ],
+   "i-a luat (ei); l-a aruncat (pe el).",
+   "🔍"
+  ],
+  [
+   "Ce greșeli face Dan când scrie „în parcul din oras era o fantana”?",
+   "lipsesc literă mare, diacritice și punct",
+   [
+    "lipsește doar punctul de la sfârșit",
+    "lipsește doar litera mare",
+    "nu are nicio greșeală"
+   ],
+   "În, oraș, fântână, punct.",
+   "🔍"
+  ],
+  [
+   "Care propoziție folosește corect atât „sau”, cât și „s-au”?",
+   "Copiii s-au dus în parc sau la piscină?",
+   [
+    "Copiii sau dus în parc s-au la piscină?",
+    "Copiii s-au dus în parc s-au la piscină?",
+    "Copiii sau dus în parc sau la piscină?"
+   ],
+   "S-au dus (se+au); sau = ori.",
+   "🏊"
+  ],
+  [
+   "Cum scriem? „Dacă ___ trenul de 7, ajungi ___ timp.”",
+   "iei … la",
+   [
+    "i-ei … l-a",
+    "iei … l-a",
+    "i-ei … la"
+   ],
+   "Iei (a lua); la timp.",
+   "🚆"
+  ],
+  [
+   "Ce cuvânt-capcană e greșit în: „Ioana s-a dus la piață și ia cumpărat bunicii mere.”?",
+   "ia",
+   [
+    "s-a",
+    "la",
+    "niciunul"
+   ],
+   "Trebuie „i-a cumpărat” (ei).",
+   "🍎"
+  ],
+  [
+   "Ce cuvânt-capcană e greșit în: „Cristi l-a ajutat pe Dan și i-a dat caietul la școală.”?",
+   "niciunul",
+   [
+    "l-a",
+    "i-a",
+    "la"
+   ],
+   "L-a ajutat (pe el), i-a dat (lui), la școală (loc).",
+   "✅"
+  ],
+  [
+   "Câte diacritice lipsesc în „Ma duc la padure”?",
+   "2",
+   [
+    "1",
+    "3",
+    "0"
+   ],
+   "Mă, pădure.",
+   "✒️"
+  ],
+  [
+   "Care e corect? „Copilul ___ desenat o casă și ___ arătat-o mamei.”",
+   "a … i-a",
+   [
+    "a … ia",
+    "la … i-a",
+    "l-a … ia"
+   ],
+   "A desenat; i-a arătat-o (ei).",
+   "🏠"
+  ],
+  [
+   "Care rând trebuie îndreptat?",
+   "Bunicul ia spus o poveste.",
+   [
+    "Bunicul i-a spus o poveste.",
+    "Bunicul ia cartea.",
+    "Bunicul l-a ajutat pe Dan."
+   ],
+   "Corect: i-a spus (lui).",
+   "📖"
+  ],
+  [
+   "Ce cuvânt e scris greșit în: „Fata ia luat cățelului o jucărie.”?",
+   "ia",
+   [
+    "Fata",
+    "cățelului",
+    "jucărie"
+   ],
+   "Trebuie „i-a luat” (lui).",
+   "🧸"
+  ]
+ ]
+}

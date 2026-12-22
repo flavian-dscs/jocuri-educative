@@ -1,0 +1,1850 @@
+{
+ "id": "3-matematica-metoda-figurativa",
+ "titlu": "Metoda reprezentării grafice (figurativă)",
+ "clasa": 3,
+ "materie": "matematica",
+ "usor": [
+  [
+   "Desenul are 7 segmente egale care fac împreună 28. Cât valorează un segment?",
+   "4",
+   [
+    "21",
+    "5",
+    "7"
+   ],
+   "28 : 7 = 4.",
+   "📏"
+  ],
+  [
+   "Tudor și Vlad au împreună 27 de jucării. Vlad are de 2 ori mai multe decât Tudor. Câte jucării are Tudor?",
+   "9",
+   [
+    "18",
+    "11",
+    "25"
+   ],
+   "Sunt 3 segmente egale: 27 : 3 = 9 (Tudor).",
+   "🧸"
+  ],
+  [
+   "Daria și Mihai au împreună 38 de cărți. Mihai are cu 8 mai multe decât Daria. Câte cărți are Daria?",
+   "15",
+   [
+    "23",
+    "30",
+    "19"
+   ],
+   "Scoatem bucata în plus: 38 − 8 = 30; 30 : 2 = 15 (Daria).",
+   "📚"
+  ],
+  [
+   "Suma 20. Un număr e de 4 ori mai mare decât celălalt. Cel mic = ?",
+   "4",
+   [
+    "5",
+    "16",
+    "8"
+   ],
+   "5 segmente: 20 : 5 = 4.",
+   "🔢"
+  ],
+  [
+   "„Maria are de 3 ori mai multe nuci decât Andrei.” Câte segmente egale desenăm în total?",
+   "4",
+   [
+    "3",
+    "5",
+    "2"
+   ],
+   "Andrei: 1 segment; Maria: 3 segmente; total 4.",
+   "📏"
+  ],
+  [
+   "Tudor și Luca au împreună 30 de mere. Luca are cu 4 mai multe decât Tudor. Câte mere are Tudor?",
+   "13",
+   [
+    "17",
+    "26",
+    "15"
+   ],
+   "Scoatem bucata în plus: 30 − 4 = 26; 26 : 2 = 13 (Tudor).",
+   "🍎"
+  ],
+  [
+   "Elena și Vlad au împreună 18 creioane. Vlad are de 2 ori mai multe decât Elena. Câte creioane are Elena?",
+   "6",
+   [
+    "12",
+    "9",
+    "16"
+   ],
+   "Sunt 3 segmente egale: 18 : 3 = 6 (Elena).",
+   "✏️"
+  ],
+  [
+   "Ana are 20 de nuci, iar Matei cu 10 mai multe. Câte are Matei?",
+   "30",
+   [
+    "20",
+    "10",
+    "40"
+   ],
+   "20 + 10 = 30.",
+   "🌰"
+  ],
+  [
+   "Desenul are 6 segmente egale care fac împreună 54. Cât valorează un segment?",
+   "9",
+   [
+    "48",
+    "10",
+    "6"
+   ],
+   "54 : 6 = 9.",
+   "📏"
+  ],
+  [
+   "Ion și Luca au împreună 32 de flori. Luca are de 3 ori mai multe decât Ion. Câte flori are Ion?",
+   "8",
+   [
+    "24",
+    "10",
+    "29"
+   ],
+   "Sunt 4 segmente egale: 32 : 4 = 8 (Ion).",
+   "🌷"
+  ],
+  [
+   "Radu și Matei au împreună 33 de abțibilduri. Matei are cu 5 mai multe decât Radu. Câte abțibilduri are Radu?",
+   "14",
+   [
+    "19",
+    "28",
+    "15"
+   ],
+   "Scoatem bucata în plus: 33 − 5 = 28; 28 : 2 = 14 (Radu).",
+   "⭐"
+  ],
+  [
+   "Desenul are 4 segmente egale care fac împreună 32. Cât valorează un segment?",
+   "8",
+   [
+    "28",
+    "9",
+    "4"
+   ],
+   "32 : 4 = 8.",
+   "📏"
+  ],
+  [
+   "Daria și Tudor au împreună 26 de mere. Tudor are cu 10 mai multe decât Daria. Câte mere are Daria?",
+   "8",
+   [
+    "18",
+    "16",
+    "13"
+   ],
+   "Scoatem bucata în plus: 26 − 10 = 16; 16 : 2 = 8 (Daria).",
+   "🍎"
+  ],
+  [
+   "Adevărat sau fals? Când părțile sunt egale, împărțim totalul la numărul de segmente.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Așa aflăm cât valorează un segment.",
+   "📏"
+  ],
+  [
+   "Ce arată acolada în desen?",
+   "cât fac împreună",
+   [
+    "cine are mai mult",
+    "cât e diferența",
+    "unde începe desenul"
+   ],
+   "Acolada cuprinde totul: suma.",
+   "〰️"
+  ],
+  [
+   "„Daria are de 4 ori mai multe nuci decât Elena.” Câte segmente egale desenăm în total?",
+   "5",
+   [
+    "4",
+    "6",
+    "2"
+   ],
+   "Elena: 1 segment; Daria: 4 segmente; total 5.",
+   "📏"
+  ],
+  [
+   "Vlad și Ion au împreună 36 de cărți. Ion are de 3 ori mai multe decât Vlad. Câte cărți are Vlad?",
+   "9",
+   [
+    "27",
+    "12",
+    "33"
+   ],
+   "Sunt 4 segmente egale: 36 : 4 = 9 (Vlad).",
+   "📚"
+  ],
+  [
+   "„Maria are de 4 ori mai multe nuci decât Tudor.” Câte segmente egale desenăm în total?",
+   "5",
+   [
+    "4",
+    "6",
+    "2"
+   ],
+   "Tudor: 1 segment; Maria: 4 segmente; total 5.",
+   "📏"
+  ],
+  [
+   "Mihai și Daria au împreună 24 de castane. Daria are de 2 ori mai multe decât Mihai. Câte castane are Mihai?",
+   "8",
+   [
+    "16",
+    "12",
+    "22"
+   ],
+   "Sunt 3 segmente egale: 24 : 3 = 8 (Mihai).",
+   "🌰"
+  ],
+  [
+   "Suma 20. Un număr e cu 4 mai mare decât celălalt. Cel mic = ?",
+   "8",
+   [
+    "12",
+    "16",
+    "10"
+   ],
+   "20 − 4 = 16; 16 : 2 = 8.",
+   "🔢"
+  ],
+  [
+   "Elena și Vlad au împreună 15 cărți. Vlad are de 2 ori mai multe decât Elena. Câte cărți are Elena?",
+   "5",
+   [
+    "10",
+    "7",
+    "13"
+   ],
+   "Sunt 3 segmente egale: 15 : 3 = 5 (Elena).",
+   "📚"
+  ],
+  [
+   "Desenul are 8 segmente egale care fac împreună 48. Cât valorează un segment?",
+   "6",
+   [
+    "40",
+    "7",
+    "8"
+   ],
+   "48 : 8 = 6.",
+   "📏"
+  ],
+  [
+   "Un număr mai mare se desenează cu un segment…",
+   "mai lung",
+   [
+    "mai scurt",
+    "la fel de lung",
+    "punctat"
+   ],
+   "Lungimea segmentului arată mărimea numărului.",
+   "📏"
+  ],
+  [
+   "Daria și Matei au împreună 27 de cărți. Matei are de 2 ori mai multe decât Daria. Câte cărți are Daria?",
+   "9",
+   [
+    "18",
+    "11",
+    "25"
+   ],
+   "Sunt 3 segmente egale: 27 : 3 = 9 (Daria).",
+   "📚"
+  ],
+  [
+   "Andrei și Irina au împreună 43 de cărți. Irina are cu 5 mai multe decât Andrei. Câte cărți are Andrei?",
+   "19",
+   [
+    "24",
+    "38",
+    "20"
+   ],
+   "Scoatem bucata în plus: 43 − 5 = 38; 38 : 2 = 19 (Andrei).",
+   "📚"
+  ],
+  [
+   "„Sofia are de 5 ori mai multe nuci decât Bianca.” Câte segmente egale desenăm în total?",
+   "6",
+   [
+    "5",
+    "7",
+    "2"
+   ],
+   "Bianca: 1 segment; Sofia: 5 segmente; total 6.",
+   "📏"
+  ],
+  [
+   "Luca și Mihai au împreună 27 de castane. Mihai are de 2 ori mai multe decât Luca. Câte castane are Luca?",
+   "9",
+   [
+    "18",
+    "11",
+    "25"
+   ],
+   "Sunt 3 segmente egale: 27 : 3 = 9 (Luca).",
+   "🌰"
+  ],
+  [
+   "Bianca și Andrei au împreună 28 de jucării. Andrei are de 3 ori mai multe decât Bianca. Câte jucării are Bianca?",
+   "7",
+   [
+    "21",
+    "9",
+    "25"
+   ],
+   "Sunt 4 segmente egale: 28 : 4 = 7 (Bianca).",
+   "🧸"
+  ],
+  [
+   "Ion și Andrei au împreună 20 de castane. Andrei are cu 2 mai multe decât Ion. Câte castane are Ion?",
+   "9",
+   [
+    "11",
+    "18",
+    "10"
+   ],
+   "Scoatem bucata în plus: 20 − 2 = 18; 18 : 2 = 9 (Ion).",
+   "🌰"
+  ],
+  [
+   "Tudor și Maria au împreună 32 de nuci. Maria are cu 10 mai multe decât Tudor. Câte nuci are Tudor?",
+   "11",
+   [
+    "21",
+    "22",
+    "16"
+   ],
+   "Scoatem bucata în plus: 32 − 10 = 22; 22 : 2 = 11 (Tudor).",
+   "🌰"
+  ],
+  [
+   "La final, după ce aflăm numerele, ce facem?",
+   "verificăm",
+   [
+    "ștergem desenul",
+    "mai desenăm",
+    "ghicim"
+   ],
+   "Verificăm că suma se potrivește.",
+   "✔️"
+  ],
+  [
+   "Metoda figurativă înseamnă că…",
+   "desenăm segmente",
+   [
+    "ghicim numerele",
+    "numărăm pe degete",
+    "scriem doar răspunsul"
+   ],
+   "Numerele devin segmente.",
+   "📏"
+  ],
+  [
+   "Ion și Elena au împreună 9 timbre. Elena are de 2 ori mai multe decât Ion. Câte timbre are Ion?",
+   "3",
+   [
+    "6",
+    "5",
+    "7"
+   ],
+   "Sunt 3 segmente egale: 9 : 3 = 3 (Ion).",
+   "📮"
+  ],
+  [
+   "Maria și Mihai au împreună 37 de bile. Mihai are cu 5 mai multe decât Maria. Câte bile are Maria?",
+   "16",
+   [
+    "21",
+    "32",
+    "17"
+   ],
+   "Scoatem bucata în plus: 37 − 5 = 32; 32 : 2 = 16 (Maria).",
+   "🔵"
+  ],
+  [
+   "32 de pești, peștii roșii de 3 ori mai mulți decât cei aurii. Câți pești aurii sunt?",
+   "8",
+   [
+    "24",
+    "11",
+    "4"
+   ],
+   "4 segmente: 32 : 4 = 8.",
+   "🐟"
+  ],
+  [
+   "Sofia și Andrei au împreună 28 de abțibilduri. Andrei are cu 8 mai multe decât Sofia. Câte abțibilduri are Sofia?",
+   "10",
+   [
+    "18",
+    "20",
+    "14"
+   ],
+   "Scoatem bucata în plus: 28 − 8 = 20; 20 : 2 = 10 (Sofia).",
+   "⭐"
+  ],
+  [
+   "Un număr de 2 ori mai mare se desenează cu…",
+   "două segmente egale",
+   [
+    "un segment mai scurt",
+    "trei segmente egale",
+    "un singur punct"
+   ],
+   "De 2 ori mai mare: 2 segmente cât cel mic.",
+   "📏"
+  ],
+  [
+   "Luca și Ion au împreună 36 de abțibilduri. Ion are de 3 ori mai multe decât Luca. Câte abțibilduri are Luca?",
+   "9",
+   [
+    "27",
+    "12",
+    "33"
+   ],
+   "Sunt 4 segmente egale: 36 : 4 = 9 (Luca).",
+   "⭐"
+  ],
+  [
+   "Desenul are 4 segmente egale care fac împreună 16. Cât valorează un segment?",
+   "4",
+   [
+    "12",
+    "5",
+    "3"
+   ],
+   "16 : 4 = 4.",
+   "📏"
+  ],
+  [
+   "„Ana are de 4 ori mai multe nuci decât Daria.” Câte segmente egale desenăm în total?",
+   "5",
+   [
+    "4",
+    "6",
+    "2"
+   ],
+   "Daria: 1 segment; Ana: 4 segmente; total 5.",
+   "📏"
+  ],
+  [
+   "Ioana și Elena au împreună 46 de cărți. Elena are cu 6 mai multe decât Ioana. Câte cărți are Ioana?",
+   "20",
+   [
+    "26",
+    "40",
+    "23"
+   ],
+   "Scoatem bucata în plus: 46 − 6 = 40; 40 : 2 = 20 (Ioana).",
+   "📚"
+  ],
+  [
+   "Mihai și Ion au împreună 16 mere. Ion are de 3 ori mai multe decât Mihai. Câte mere are Mihai?",
+   "4",
+   [
+    "12",
+    "6",
+    "13"
+   ],
+   "Sunt 4 segmente egale: 16 : 4 = 4 (Mihai).",
+   "🍎"
+  ],
+  [
+   "Peștii roșii sunt de 3 ori mai mulți decât cei aurii. Câte segmente egale sunt în total?",
+   "4",
+   [
+    "3",
+    "2",
+    "5"
+   ],
+   "1 segment + 3 segmente = 4.",
+   "🐟"
+  ],
+  [
+   "Desenul are 3 segmente egale care fac împreună 15. Cât valorează un segment?",
+   "5",
+   [
+    "12",
+    "6",
+    "3"
+   ],
+   "15 : 3 = 5.",
+   "📏"
+  ],
+  [
+   "Ana și Matei au 50 de nuci. Matei are cu 10 mai multe. Câte nuci are Ana?",
+   "20",
+   [
+    "30",
+    "25",
+    "40"
+   ],
+   "50 − 10 = 40; 40 : 2 = 20.",
+   "🌰"
+  ],
+  [
+   "Irina și Ioana au împreună 17 castane. Ioana are cu 9 mai multe decât Irina. Câte castane are Irina?",
+   "4",
+   [
+    "13",
+    "8",
+    "5"
+   ],
+   "Scoatem bucata în plus: 17 − 9 = 8; 8 : 2 = 4 (Irina).",
+   "🌰"
+  ],
+  [
+   "Sofia și Irina au împreună 48 de flori. Irina are cu 8 mai multe decât Sofia. Câte flori are Sofia?",
+   "20",
+   [
+    "28",
+    "40",
+    "24"
+   ],
+   "Scoatem bucata în plus: 48 − 8 = 40; 40 : 2 = 20 (Sofia).",
+   "🌷"
+  ],
+  [
+   "Sofia și Mihai au împreună 28 de creioane. Mihai are cu 4 mai multe decât Sofia. Câte creioane are Sofia?",
+   "12",
+   [
+    "16",
+    "24",
+    "14"
+   ],
+   "Scoatem bucata în plus: 28 − 4 = 24; 24 : 2 = 12 (Sofia).",
+   "✏️"
+  ],
+  [
+   "Ioana și Elena au împreună 18 nuci. Elena are de 2 ori mai multe decât Ioana. Câte nuci are Ioana?",
+   "6",
+   [
+    "12",
+    "9",
+    "16"
+   ],
+   "Sunt 3 segmente egale: 18 : 3 = 6 (Ioana).",
+   "🌰"
+  ],
+  [
+   "„Cu 10 mai multe” se desenează ca un segment egal plus…",
+   "o bucată de 10",
+   [
+    "încă un segment egal",
+    "zece segmente",
+    "nimic"
+   ],
+   "Bucata în plus arată diferența.",
+   "📏"
+  ],
+  [
+   "Ana și Tudor au împreună 12 abțibilduri. Tudor are de 3 ori mai multe decât Ana. Câte abțibilduri are Ana?",
+   "3",
+   [
+    "9",
+    "4",
+    "6"
+   ],
+   "Sunt 4 segmente egale: 12 : 4 = 3 (Ana).",
+   "⭐"
+  ],
+  [
+   "„Luca are de 6 ori mai multe nuci decât Irina.” Câte segmente egale desenăm în total?",
+   "7",
+   [
+    "6",
+    "8",
+    "2"
+   ],
+   "Irina: 1 segment; Luca: 6 segmente; total 7.",
+   "📏"
+  ],
+  [
+   "Desenul are 6 segmente egale care fac împreună 48. Cât valorează un segment?",
+   "8",
+   [
+    "42",
+    "9",
+    "6"
+   ],
+   "48 : 6 = 8.",
+   "📏"
+  ],
+  [
+   "Desenul are 8 segmente egale care fac împreună 24. Cât valorează un segment?",
+   "3",
+   [
+    "16",
+    "4",
+    "8"
+   ],
+   "24 : 8 = 3.",
+   "📏"
+  ],
+  [
+   "Vlad și Andrei au împreună 47 de abțibilduri. Andrei are cu 7 mai multe decât Vlad. Câte abțibilduri are Vlad?",
+   "20",
+   [
+    "27",
+    "40",
+    "21"
+   ],
+   "Scoatem bucata în plus: 47 − 7 = 40; 40 : 2 = 20 (Vlad).",
+   "⭐"
+  ],
+  [
+   "Bianca și Ioana au împreună 12 timbre. Ioana are de 3 ori mai multe decât Bianca. Câte timbre are Bianca?",
+   "3",
+   [
+    "9",
+    "4",
+    "6"
+   ],
+   "Sunt 4 segmente egale: 12 : 4 = 3 (Bianca).",
+   "📮"
+  ]
+ ],
+ "normal": [
+  [
+   "Mihai și Ana au împreună 60 de nuci. Ana are cu 20 mai multe decât Mihai. Câte nuci are Mihai?",
+   "20",
+   [
+    "40",
+    "30",
+    "19"
+   ],
+   "Scoatem bucata în plus: 60 − 20 = 40; 40 : 2 = 20 (Mihai).",
+   "🌰"
+  ],
+  [
+   "Mihai și Ana au împreună 68 de timbre. Ana are cu 12 mai multe decât Mihai. Câte timbre are Mihai?",
+   "28",
+   [
+    "40",
+    "56",
+    "34"
+   ],
+   "Scoatem bucata în plus: 68 − 12 = 56; 56 : 2 = 28 (Mihai).",
+   "📮"
+  ],
+  [
+   "Mihai și Bianca au împreună 12 bile. Bianca are de 2 ori mai multe decât Mihai. Câte bile are Bianca?",
+   "8",
+   [
+    "4",
+    "6",
+    "10"
+   ],
+   "Sunt 3 segmente egale: 12 : 3 = 4 (Mihai); 2 × 4 = 8 (Bianca).",
+   "🔵"
+  ],
+  [
+   "Suma a două numere este 47. Unul este cu 15 mai mare decât celălalt. Care este numărul mai mic?",
+   "16",
+   [
+    "31",
+    "32",
+    "15"
+   ],
+   "47 − 15 = 32; 32 : 2 = 16.",
+   "🔢"
+  ],
+  [
+   "Suma a două numere este 23. Unul este cu 7 mai mare decât celălalt. Care este numărul mai mic?",
+   "8",
+   [
+    "15",
+    "16",
+    "7"
+   ],
+   "23 − 7 = 16; 16 : 2 = 8.",
+   "🔢"
+  ],
+  [
+   "Suma a două numere este 18. Un număr este de 5 ori mai mare decât celălalt. Care este numărul mai mare?",
+   "15",
+   [
+    "3",
+    "13",
+    "16"
+   ],
+   "6 segmente: 18 : 6 = 3; 5 × 3 = 15.",
+   "🔢"
+  ],
+  [
+   "Radu și Ion au împreună 30 de bile. Ion are cu 14 mai multe decât Radu. Câte bile are Radu?",
+   "8",
+   [
+    "22",
+    "16",
+    "15"
+   ],
+   "Scoatem bucata în plus: 30 − 14 = 16; 16 : 2 = 8 (Radu).",
+   "🔵"
+  ],
+  [
+   "Doi frați au 36 de lei. Cel mare are de 2 ori mai mulți decât cel mic. Câți lei are cel mic?",
+   "12",
+   [
+    "18",
+    "24",
+    "16"
+   ],
+   "3 segmente: 36 : 3 = 12.",
+   "💰"
+  ],
+  [
+   "Suma a două numere este 18. Un număr este de 2 ori mai mare decât celălalt. Care este numărul mai mare?",
+   "12",
+   [
+    "6",
+    "16",
+    "9"
+   ],
+   "3 segmente: 18 : 3 = 6; 2 × 6 = 12.",
+   "🔢"
+  ],
+  [
+   "Suma a două numere este 47. Unul este cu 13 mai mare decât celălalt. Care este numărul mai mic?",
+   "17",
+   [
+    "30",
+    "34",
+    "31"
+   ],
+   "47 − 13 = 34; 34 : 2 = 17.",
+   "🔢"
+  ],
+  [
+   "Luca și Elena au împreună 21 de creioane. Elena are de 2 ori mai multe decât Luca. Câte creioane are Elena?",
+   "14",
+   [
+    "7",
+    "16",
+    "19"
+   ],
+   "Sunt 3 segmente egale: 21 : 3 = 7 (Luca); 2 × 7 = 14 (Elena).",
+   "✏️"
+  ],
+  [
+   "Matei și Radu au împreună 12 nuci. Radu are de 2 ori mai multe decât Matei. Câte nuci are Matei?",
+   "4",
+   [
+    "8",
+    "6",
+    "10"
+   ],
+   "Sunt 3 segmente egale: 12 : 3 = 4 (Matei).",
+   "🌰"
+  ],
+  [
+   "Desenul are 8 segmente egale care fac împreună 72. Cât valorează un segment?",
+   "9",
+   [
+    "64",
+    "10",
+    "8"
+   ],
+   "72 : 8 = 9.",
+   "📏"
+  ],
+  [
+   "Maria și Ioana au împreună 24 de cărți. Ioana are de 3 ori mai multe decât Maria. Câte cărți are Ioana?",
+   "18",
+   [
+    "6",
+    "8",
+    "21"
+   ],
+   "Sunt 4 segmente egale: 24 : 4 = 6 (Maria); 3 × 6 = 18 (Ioana).",
+   "📚"
+  ],
+  [
+   "Ion și Bianca au împreună 15 timbre. Bianca are de 2 ori mai multe decât Ion. Câte timbre are Bianca?",
+   "10",
+   [
+    "5",
+    "12",
+    "13"
+   ],
+   "Sunt 3 segmente egale: 15 : 3 = 5 (Ion); 2 × 5 = 10 (Bianca).",
+   "📮"
+  ],
+  [
+   "🍎 45 de mere și pere. Merele sunt de 2 ori mai multe. Câte pere?",
+   "15",
+   [
+    "30",
+    "22",
+    "43"
+   ],
+   "3 segmente: 45 : 3 = 15.",
+   "🍐"
+  ],
+  [
+   "Suma a două numere este 64. Unul este cu 16 mai mare decât celălalt. Care este numărul mai mic?",
+   "24",
+   [
+    "40",
+    "48",
+    "41"
+   ],
+   "64 − 16 = 48; 48 : 2 = 24.",
+   "🔢"
+  ],
+  [
+   "Maria și Bianca au împreună 45 de castane. Bianca are cu 11 mai multe decât Maria. Câte castane are Bianca?",
+   "28",
+   [
+    "17",
+    "34",
+    "29"
+   ],
+   "Scoatem bucata în plus: 45 − 11 = 34; 34 : 2 = 17 (Maria); 17 + 11 = 28 (Bianca).",
+   "🌰"
+  ],
+  [
+   "Adevărat sau fals? La „de 3 ori mai mult” desenăm 3 segmente pentru numărul mare.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Numărul mare are 3 segmente cât cel mic.",
+   "📏"
+  ],
+  [
+   "Suma a două numere este 30. Unul este cu 14 mai mare decât celălalt. Care este numărul mai mic?",
+   "8",
+   [
+    "22",
+    "16",
+    "23"
+   ],
+   "30 − 14 = 16; 16 : 2 = 8.",
+   "🔢"
+  ],
+  [
+   "Adevărat sau fals? Suma 24, un număr de 2 ori mai mare: cel mic este 12.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "3 segmente: 24 : 3 = 8.",
+   "📏"
+  ],
+  [
+   "Suma a două numere este 59. Unul este cu 17 mai mare decât celălalt. Care este numărul mai mic?",
+   "21",
+   [
+    "38",
+    "42",
+    "39"
+   ],
+   "59 − 17 = 42; 42 : 2 = 21.",
+   "🔢"
+  ],
+  [
+   "Desenul are 7 segmente egale care fac împreună 49. Cât valorează un segment?",
+   "7",
+   [
+    "42",
+    "8",
+    "6"
+   ],
+   "49 : 7 = 7.",
+   "📏"
+  ],
+  [
+   "Suma a două numere este 34. Unul este cu 10 mai mare decât celălalt. Care este numărul mai mic?",
+   "12",
+   [
+    "22",
+    "24",
+    "23"
+   ],
+   "34 − 10 = 24; 24 : 2 = 12.",
+   "🔢"
+  ],
+  [
+   "Suma a două numere este 52. Unul este cu 10 mai mare decât celălalt. Care este numărul mai mic?",
+   "21",
+   [
+    "31",
+    "42",
+    "32"
+   ],
+   "52 − 10 = 42; 42 : 2 = 21.",
+   "🔢"
+  ],
+  [
+   "Sofia și Ana au împreună 15 creioane. Ana are de 2 ori mai multe decât Sofia. Câte creioane are Ana?",
+   "10",
+   [
+    "5",
+    "12",
+    "13"
+   ],
+   "Sunt 3 segmente egale: 15 : 3 = 5 (Sofia); 2 × 5 = 10 (Ana).",
+   "✏️"
+  ],
+  [
+   "Suma a două numere este 52. Unul este cu 20 mai mare decât celălalt. Care este numărul mai mic?",
+   "16",
+   [
+    "36",
+    "32",
+    "37"
+   ],
+   "52 − 20 = 32; 32 : 2 = 16.",
+   "🔢"
+  ],
+  [
+   "Maria și Ioana au împreună 18 mere. Ioana are de 2 ori mai multe decât Maria. Câte mere are Ioana?",
+   "12",
+   [
+    "6",
+    "9",
+    "16"
+   ],
+   "Sunt 3 segmente egale: 18 : 3 = 6 (Maria); 2 × 6 = 12 (Ioana).",
+   "🍎"
+  ],
+  [
+   "Primul pas la „suma 40, unul e de 3 ori mai mare”:",
+   "numărăm 4 segmente egale",
+   [
+    "scădem 3 din 40",
+    "adunăm 3 la 40",
+    "împărțim 40 la 3"
+   ],
+   "Avem 1 + 3 = 4 segmente egale.",
+   "📏"
+  ],
+  [
+   "Ana și Ion au 30 de timbre. Ion are cu 4 mai multe. Ce verificare e corectă dacă Ana are 13 și Ion 17?",
+   "13 + 17 = 30 și 17 − 13 = 4",
+   [
+    "13 + 17 = 30 și 17 − 13 = 3",
+    "13 + 4 = 17 și 17 + 4 = 21",
+    "30 − 13 = 13"
+   ],
+   "Verificăm și suma, și diferența.",
+   "✔️"
+  ],
+  [
+   "Desenul are 5 segmente egale care fac împreună 40. Cât valorează un segment?",
+   "8",
+   [
+    "35",
+    "9",
+    "5"
+   ],
+   "40 : 5 = 8.",
+   "📏"
+  ],
+  [
+   "Suma a două numere este 15. Un număr este de 4 ori mai mare decât celălalt. Care este numărul mai mare?",
+   "12",
+   [
+    "3",
+    "11",
+    "13"
+   ],
+   "5 segmente: 15 : 5 = 3; 4 × 3 = 12.",
+   "🔢"
+  ],
+  [
+   "🏫 2 clase au 50 de elevi. Una are cu 2 mai mulți. Câți are clasa mare?",
+   "26",
+   [
+    "24",
+    "25",
+    "48"
+   ],
+   "50 − 2 = 48; 48 : 2 = 24; 24 + 2 = 26.",
+   "🏫"
+  ],
+  [
+   "Desenul are 8 segmente egale care fac împreună 80. Cât valorează un segment?",
+   "10",
+   [
+    "72",
+    "11",
+    "8"
+   ],
+   "80 : 8 = 10.",
+   "📏"
+  ],
+  [
+   "Bianca și Radu au împreună 66 de castane. Radu are cu 4 mai multe decât Bianca. Câte castane are Radu?",
+   "35",
+   [
+    "31",
+    "62",
+    "33"
+   ],
+   "Scoatem bucata în plus: 66 − 4 = 62; 62 : 2 = 31 (Bianca); 31 + 4 = 35 (Radu).",
+   "🌰"
+  ],
+  [
+   "Desenul are 9 segmente egale care fac împreună 81. Cât valorează un segment?",
+   "9",
+   [
+    "72",
+    "10",
+    "8"
+   ],
+   "81 : 9 = 9.",
+   "📏"
+  ],
+  [
+   "Irina și Luca au împreună 40 de flori. Luca are cu 18 mai multe decât Irina. Câte flori are Luca?",
+   "29",
+   [
+    "11",
+    "22",
+    "20"
+   ],
+   "Scoatem bucata în plus: 40 − 18 = 22; 22 : 2 = 11 (Irina); 11 + 18 = 29 (Luca).",
+   "🌷"
+  ],
+  [
+   "Daria și Bianca au împreună 45 de flori. Bianca are de 4 ori mai multe decât Daria. Câte flori are Bianca?",
+   "36",
+   [
+    "9",
+    "38",
+    "41"
+   ],
+   "Sunt 5 segmente egale: 45 : 5 = 9 (Daria); 4 × 9 = 36 (Bianca).",
+   "🌷"
+  ],
+  [
+   "Suma a două numere este 50. Un număr este de 4 ori mai mare decât celălalt. Care este numărul mai mare?",
+   "40",
+   [
+    "10",
+    "46",
+    "41"
+   ],
+   "5 segmente: 50 : 5 = 10; 4 × 10 = 40.",
+   "🔢"
+  ],
+  [
+   "Sofia și Vlad au împreună 80 de creioane. Vlad are cu 16 mai multe decât Sofia. Câte creioane are Sofia?",
+   "32",
+   [
+    "48",
+    "64",
+    "40"
+   ],
+   "Scoatem bucata în plus: 80 − 16 = 64; 64 : 2 = 32 (Sofia).",
+   "✏️"
+  ],
+  [
+   "Desenul are 4 segmente egale care fac împreună 40. Cât valorează un segment?",
+   "10",
+   [
+    "36",
+    "11",
+    "4"
+   ],
+   "40 : 4 = 10.",
+   "📏"
+  ],
+  [
+   "Ana și Maria au împreună 96 de mere. Maria are cu 16 mai multe decât Ana. Câte mere are Ana?",
+   "40",
+   [
+    "56",
+    "80",
+    "48"
+   ],
+   "Scoatem bucata în plus: 96 − 16 = 80; 80 : 2 = 40 (Ana).",
+   "🍎"
+  ],
+  [
+   "Suma a două numere este 52. Unul este cu 4 mai mare decât celălalt. Care este numărul mai mic?",
+   "24",
+   [
+    "28",
+    "48",
+    "29"
+   ],
+   "52 − 4 = 48; 48 : 2 = 24.",
+   "🔢"
+  ],
+  [
+   "Primul pas la „suma 50, unul are cu 10 mai mult”:",
+   "scoatem bucata de 10",
+   [
+    "împărțim 50 la 10",
+    "adunăm 50 cu 10",
+    "înmulțim 50 cu 2"
+   ],
+   "Rămân două segmente egale: 50 − 10 = 40.",
+   "✂️"
+  ],
+  [
+   "Suma a două numere este 24. Un număr este de 2 ori mai mare decât celălalt. Care este numărul mai mare?",
+   "16",
+   [
+    "8",
+    "22",
+    "12"
+   ],
+   "3 segmente: 24 : 3 = 8; 2 × 8 = 16.",
+   "🔢"
+  ],
+  [
+   "Desenul are 3 segmente egale care fac împreună 18. Cât valorează un segment?",
+   "6",
+   [
+    "15",
+    "7",
+    "3"
+   ],
+   "18 : 3 = 6.",
+   "📏"
+  ],
+  [
+   "Suma a două numere este 30. Unul e cu 6 mai mare. Cel mic = ?",
+   "12",
+   [
+    "18",
+    "15",
+    "24"
+   ],
+   "30 − 6 = 24; 24 : 2 = 12.",
+   "🔢"
+  ],
+  [
+   "Ana și Andrei au împreună 63 de abțibilduri. Andrei are cu 9 mai multe decât Ana. Câte abțibilduri are Ana?",
+   "27",
+   [
+    "36",
+    "54",
+    "28"
+   ],
+   "Scoatem bucata în plus: 63 − 9 = 54; 54 : 2 = 27 (Ana).",
+   "⭐"
+  ],
+  [
+   "Elena și Mihai au împreună 36 de cărți. Mihai are cu 8 mai multe decât Elena. Câte cărți are Mihai?",
+   "22",
+   [
+    "14",
+    "28",
+    "18"
+   ],
+   "Scoatem bucata în plus: 36 − 8 = 28; 28 : 2 = 14 (Elena); 14 + 8 = 22 (Mihai).",
+   "📚"
+  ],
+  [
+   "Desenul are 7 segmente egale care fac împreună 63. Cât valorează un segment?",
+   "9",
+   [
+    "56",
+    "10",
+    "7"
+   ],
+   "63 : 7 = 9.",
+   "📏"
+  ],
+  [
+   "Suma a două numere este 40. Un număr este de 4 ori mai mare decât celălalt. Care este numărul mai mare?",
+   "32",
+   [
+    "8",
+    "36",
+    "10"
+   ],
+   "5 segmente: 40 : 5 = 8; 4 × 8 = 32.",
+   "🔢"
+  ],
+  [
+   "Suma a două numere este 12. Un număr este de 3 ori mai mare decât celălalt. Care este numărul mai mare?",
+   "9",
+   [
+    "3",
+    "4",
+    "12"
+   ],
+   "4 segmente: 12 : 4 = 3; 3 × 3 = 9.",
+   "🔢"
+  ],
+  [
+   "Elena și Andrei au împreună 25 de nuci. Andrei are de 4 ori mai multe decât Elena. Câte nuci are Andrei?",
+   "20",
+   [
+    "5",
+    "22",
+    "21"
+   ],
+   "Sunt 5 segmente egale: 25 : 5 = 5 (Elena); 4 × 5 = 20 (Andrei).",
+   "🌰"
+  ],
+  [
+   "Suma a două numere este 25. Un număr este de 4 ori mai mare decât celălalt. Care este numărul mai mare?",
+   "20",
+   [
+    "5",
+    "21",
+    "25"
+   ],
+   "5 segmente: 25 : 5 = 5; 4 × 5 = 20.",
+   "🔢"
+  ],
+  [
+   "Matei și Maria au împreună 15 timbre. Maria are de 2 ori mai multe decât Matei. Câte timbre are Maria?",
+   "10",
+   [
+    "5",
+    "12",
+    "13"
+   ],
+   "Sunt 3 segmente egale: 15 : 3 = 5 (Matei); 2 × 5 = 10 (Maria).",
+   "📮"
+  ],
+  [
+   "Desenul are 5 segmente egale care fac împreună 30. Cât valorează un segment?",
+   "6",
+   [
+    "25",
+    "7",
+    "5"
+   ],
+   "30 : 5 = 6.",
+   "📏"
+  ]
+ ],
+ "greu": [
+  [
+   "Radu și Ion au împreună 36 de jucării. Ion are de 5 ori mai multe decât Radu. Câte jucării are Ion?",
+   "30",
+   [
+    "6",
+    "32",
+    "31"
+   ],
+   "Sunt 6 segmente egale: 36 : 6 = 6 (Radu); 5 × 6 = 30 (Ion).",
+   "🧸"
+  ],
+  [
+   "Trei frați au împreună 24 de lei. Al doilea are cu 3 lei mai mult decât primul, iar al treilea cu 6 lei mai mult decât al doilea. Câți lei are primul?",
+   "4",
+   [
+    "7",
+    "8",
+    "15"
+   ],
+   "Scoatem bucățile în plus: 3 + 9 = 12; 24 − 12 = 12; 12 : 3 = 4.",
+   "💰"
+  ],
+  [
+   "Daria și Mihai au împreună 62 de timbre. Mihai are cu 6 mai multe decât Daria. Câte timbre are Mihai?",
+   "34",
+   [
+    "28",
+    "56",
+    "31"
+   ],
+   "Scoatem bucata în plus: 62 − 6 = 56; 56 : 2 = 28 (Daria); 28 + 6 = 34 (Mihai).",
+   "📮"
+  ],
+  [
+   "Tudor și Daria au împreună 94 de creioane. Daria are cu 8 mai multe decât Tudor. Câte creioane are Daria?",
+   "51",
+   [
+    "43",
+    "86",
+    "47"
+   ],
+   "Scoatem bucata în plus: 94 − 8 = 86; 86 : 2 = 43 (Tudor); 43 + 8 = 51 (Daria).",
+   "✏️"
+  ],
+  [
+   "Ioana are de 5 ori mai multe bile decât Daria, adică cu 24 mai multe. Câte bile are Daria?",
+   "6",
+   [
+    "24",
+    "8",
+    "30"
+   ],
+   "Diferența ține 4 segmente: 24 : 4 = 6.",
+   "🔵"
+  ],
+  [
+   "Bianca are de 5 ori mai multe nuci decât Luca, adică cu 40 mai multe. Câte nuci are Luca?",
+   "10",
+   [
+    "40",
+    "8",
+    "50"
+   ],
+   "Diferența ține 4 segmente: 40 : 4 = 10.",
+   "🌰"
+  ],
+  [
+   "Tudor și Maria au împreună 12 timbre. Maria are de 2 ori mai multe decât Tudor. Câte timbre are Maria?",
+   "8",
+   [
+    "4",
+    "6",
+    "10"
+   ],
+   "Sunt 3 segmente egale: 12 : 3 = 4 (Tudor); 2 × 4 = 8 (Maria).",
+   "📮"
+  ],
+  [
+   "Andrei are de 4 ori mai multe mere decât Bianca, adică cu 9 mai multe. Câte mere are Bianca?",
+   "3",
+   [
+    "9",
+    "5",
+    "12"
+   ],
+   "Diferența ține 3 segmente: 9 : 3 = 3.",
+   "🍎"
+  ],
+  [
+   "Radu și Mihai au împreună 24 de mere. Mihai are de 3 ori mai multe decât Radu. Câte mere are Mihai?",
+   "18",
+   [
+    "6",
+    "8",
+    "21"
+   ],
+   "Sunt 4 segmente egale: 24 : 4 = 6 (Radu); 3 × 6 = 18 (Mihai).",
+   "🍎"
+  ],
+  [
+   "Sofia are de 3 ori mai multe abțibilduri decât Luca, adică cu 18 mai multe. Câte abțibilduri are Luca?",
+   "9",
+   [
+    "18",
+    "6",
+    "27"
+   ],
+   "Diferența ține 2 segmente: 18 : 2 = 9.",
+   "⭐"
+  ],
+  [
+   "Un număr este de 4 ori mai mare decât altul, iar diferența lor este 27. Care este numărul mic?",
+   "9",
+   [
+    "7",
+    "27",
+    "36"
+   ],
+   "Diferența ține 3 segmente: 27 : 3 = 9.",
+   "🔢"
+  ],
+  [
+   "Irina are de 5 ori mai multe cărți decât Matei, adică cu 12 mai multe. Câte cărți are Matei?",
+   "3",
+   [
+    "12",
+    "5",
+    "15"
+   ],
+   "Diferența ține 4 segmente: 12 : 4 = 3.",
+   "📚"
+  ],
+  [
+   "Ion și Daria au împreună 40 de nuci. Daria are de 3 ori mai multe decât Ion. Câte nuci are Daria?",
+   "30",
+   [
+    "10",
+    "32",
+    "37"
+   ],
+   "Sunt 4 segmente egale: 40 : 4 = 10 (Ion); 3 × 10 = 30 (Daria).",
+   "🌰"
+  ],
+  [
+   "Matei și Ioana au împreună 81 de jucării. Ioana are cu 13 mai multe decât Matei. Câte jucării are Ioana?",
+   "47",
+   [
+    "34",
+    "68",
+    "48"
+   ],
+   "Scoatem bucata în plus: 81 − 13 = 68; 68 : 2 = 34 (Matei); 34 + 13 = 47 (Ioana).",
+   "🧸"
+  ],
+  [
+   "Trei frați au împreună 52 de lei. Al doilea are cu 9 lei mai mult decât primul, iar al treilea cu 4 lei mai mult decât al doilea. Câți lei are primul?",
+   "10",
+   [
+    "19",
+    "12",
+    "39"
+   ],
+   "Scoatem bucățile în plus: 9 + 13 = 22; 52 − 22 = 30; 30 : 3 = 10.",
+   "💰"
+  ],
+  [
+   "„De 5 ori mai mare” și suma 60. Cât valorează un segment?",
+   "10",
+   [
+    "12",
+    "15",
+    "55"
+   ],
+   "6 segmente: 60 : 6 = 10.",
+   "📏"
+  ],
+  [
+   "Bianca și Ana au împreună 73 de flori. Ana are cu 5 mai multe decât Bianca. Câte flori are Ana?",
+   "39",
+   [
+    "34",
+    "68",
+    "40"
+   ],
+   "Scoatem bucata în plus: 73 − 5 = 68; 68 : 2 = 34 (Bianca); 34 + 5 = 39 (Ana).",
+   "🌷"
+  ],
+  [
+   "Trei frați au împreună 34 de lei. Al doilea are cu 7 lei mai mult decât primul, iar al treilea cu 5 lei mai mult decât al doilea. Câți lei are primul?",
+   "5",
+   [
+    "12",
+    "7",
+    "22"
+   ],
+   "Scoatem bucățile în plus: 7 + 12 = 19; 34 − 19 = 15; 15 : 3 = 5.",
+   "💰"
+  ],
+  [
+   "Maria are de 5 ori mai multe mere decât Radu, adică cu 32 mai multe. Câte mere are Radu?",
+   "8",
+   [
+    "32",
+    "10",
+    "40"
+   ],
+   "Diferența ține 4 segmente: 32 : 4 = 8.",
+   "🍎"
+  ],
+  [
+   "Un număr este de 3 ori mai mare decât altul, iar diferența lor este 20. Care este numărul mic?",
+   "10",
+   [
+    "5",
+    "20",
+    "30"
+   ],
+   "Diferența ține 2 segmente: 20 : 2 = 10.",
+   "🔢"
+  ],
+  [
+   "Matei și Radu au împreună 104 timbre. Radu are cu 18 mai multe decât Matei. Câte timbre are Radu?",
+   "61",
+   [
+    "43",
+    "86",
+    "52"
+   ],
+   "Scoatem bucata în plus: 104 − 18 = 86; 86 : 2 = 43 (Matei); 43 + 18 = 61 (Radu).",
+   "📮"
+  ],
+  [
+   "Trei frați au împreună 26 de lei. Al doilea are cu 2 lei mai mult decât primul, iar al treilea cu 4 lei mai mult decât al doilea. Câți lei are primul?",
+   "6",
+   [
+    "8",
+    "20",
+    "5"
+   ],
+   "Scoatem bucățile în plus: 2 + 6 = 8; 26 − 8 = 18; 18 : 3 = 6.",
+   "💰"
+  ],
+  [
+   "Bianca are de 4 ori mai multe bile decât Tudor, adică cu 15 mai multe. Câte bile are Tudor?",
+   "5",
+   [
+    "15",
+    "7",
+    "20"
+   ],
+   "Diferența ține 3 segmente: 15 : 3 = 5.",
+   "🔵"
+  ],
+  [
+   "Matei are de 4 ori mai multe cărți decât Maria, adică cu 18 mai multe. Câte cărți are Maria?",
+   "6",
+   [
+    "18",
+    "8",
+    "24"
+   ],
+   "Diferența ține 3 segmente: 18 : 3 = 6.",
+   "📚"
+  ],
+  [
+   "Ana și Elena au împreună 96 de flori. Elena are cu 20 mai multe decât Ana. Câte flori are Elena?",
+   "58",
+   [
+    "38",
+    "76",
+    "48"
+   ],
+   "Scoatem bucata în plus: 96 − 20 = 76; 76 : 2 = 38 (Ana); 38 + 20 = 58 (Elena).",
+   "🌷"
+  ],
+  [
+   "Andrei și Daria au împreună 45 de jucării. Daria are de 4 ori mai multe decât Andrei. Câte jucării are Daria?",
+   "36",
+   [
+    "9",
+    "38",
+    "41"
+   ],
+   "Sunt 5 segmente egale: 45 : 5 = 9 (Andrei); 4 × 9 = 36 (Daria).",
+   "🧸"
+  ],
+  [
+   "Trei frați au împreună 43 de lei. Al doilea are cu 5 lei mai mult decât primul, iar al treilea cu 9 lei mai mult decât al doilea. Câți lei are primul?",
+   "8",
+   [
+    "13",
+    "10",
+    "29"
+   ],
+   "Scoatem bucățile în plus: 5 + 14 = 19; 43 − 19 = 24; 24 : 3 = 8.",
+   "💰"
+  ],
+  [
+   "Trei frați au împreună 31 de lei. Al doilea are cu 6 lei mai mult decât primul, iar al treilea cu 7 lei mai mult decât al doilea. Câți lei are primul?",
+   "4",
+   [
+    "10",
+    "6",
+    "18"
+   ],
+   "Scoatem bucățile în plus: 6 + 13 = 19; 31 − 19 = 12; 12 : 3 = 4.",
+   "💰"
+  ],
+  [
+   "Trei frați au împreună 24 de lei. Al doilea are cu 3 lei mai mult decât primul, iar al treilea cu 3 lei mai mult decât al doilea. Câți lei are primul?",
+   "5",
+   [
+    "8",
+    "18",
+    "4"
+   ],
+   "Scoatem bucățile în plus: 3 + 6 = 9; 24 − 9 = 15; 15 : 3 = 5.",
+   "💰"
+  ],
+  [
+   "Adevărat sau fals? Dacă suma e 44 și un număr e cu 8 mai mare, numerele sunt 18 și 26.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "18 + 26 = 44 și 26 − 18 = 8.",
+   "✔️"
+  ],
+  [
+   "Maria și Mihai au împreună 56 de flori. Mihai are cu 14 mai multe decât Maria. Câte flori are Mihai?",
+   "35",
+   [
+    "21",
+    "42",
+    "28"
+   ],
+   "Scoatem bucata în plus: 56 − 14 = 42; 42 : 2 = 21 (Maria); 21 + 14 = 35 (Mihai).",
+   "🌷"
+  ],
+  [
+   "Radu și Ana au împreună 40 de timbre. Ana are de 4 ori mai multe decât Radu. Câte timbre are Ana?",
+   "32",
+   [
+    "8",
+    "10",
+    "36"
+   ],
+   "Sunt 5 segmente egale: 40 : 5 = 8 (Radu); 4 × 8 = 32 (Ana).",
+   "📮"
+  ],
+  [
+   "Suma a două numere este 24. Un număr este de 3 ori mai mare decât celălalt. Care este numărul mai mare?",
+   "18",
+   [
+    "6",
+    "21",
+    "8"
+   ],
+   "4 segmente: 24 : 4 = 6; 3 × 6 = 18.",
+   "🔢"
+  ],
+  [
+   "Matei și Ana au împreună 92 de abțibilduri. Ana are cu 10 mai multe decât Matei. Câte abțibilduri are Ana?",
+   "51",
+   [
+    "41",
+    "82",
+    "46"
+   ],
+   "Scoatem bucata în plus: 92 − 10 = 82; 82 : 2 = 41 (Matei); 41 + 10 = 51 (Ana).",
+   "⭐"
+  ],
+  [
+   "Suma a două numere este 48. Un număr este de 5 ori mai mare decât celălalt. Care este numărul mai mare?",
+   "40",
+   [
+    "8",
+    "43",
+    "41"
+   ],
+   "6 segmente: 48 : 6 = 8; 5 × 8 = 40.",
+   "🔢"
+  ],
+  [
+   "Ana și Matei au împreună 80 de abțibilduri. Matei are cu 22 mai multe decât Ana. Câte abțibilduri are Matei?",
+   "51",
+   [
+    "29",
+    "58",
+    "40"
+   ],
+   "Scoatem bucata în plus: 80 − 22 = 58; 58 : 2 = 29 (Ana); 29 + 22 = 51 (Matei).",
+   "⭐"
+  ],
+  [
+   "Vlad și Ioana au împreună 20 de timbre. Ioana are de 3 ori mai multe decât Vlad. Câte timbre are Ioana?",
+   "15",
+   [
+    "5",
+    "17",
+    "20"
+   ],
+   "Sunt 4 segmente egale: 20 : 4 = 5 (Vlad); 3 × 5 = 15 (Ioana).",
+   "📮"
+  ],
+  [
+   "Într-un coș sunt mere și pere, 48 în total. Perele sunt de 3 ori mai puține decât merele. Câte mere sunt?",
+   "36",
+   [
+    "12",
+    "16",
+    "45"
+   ],
+   "4 segmente: 48 : 4 = 12 pere; 3 × 12 = 36 mere.",
+   "🍎"
+  ],
+  [
+   "Irina are de 5 ori mai multe bile decât Tudor, adică cu 20 mai multe. Câte bile are Tudor?",
+   "5",
+   [
+    "20",
+    "4",
+    "25"
+   ],
+   "Diferența ține 4 segmente: 20 : 4 = 5.",
+   "🔵"
+  ],
+  [
+   "Mihai și Vlad au împreună 58 de abțibilduri. Vlad are cu 22 mai multe decât Mihai. Câte abțibilduri are Vlad?",
+   "40",
+   [
+    "18",
+    "36",
+    "29"
+   ],
+   "Scoatem bucata în plus: 58 − 22 = 36; 36 : 2 = 18 (Mihai); 18 + 22 = 40 (Vlad).",
+   "⭐"
+  ],
+  [
+   "Mihai are cu 12 nuci mai multe decât Ana. Împreună au 40. Câte are Mihai?",
+   "26",
+   [
+    "14",
+    "28",
+    "20"
+   ],
+   "40 − 12 = 28; 28 : 2 = 14; 14 + 12 = 26.",
+   "🌰"
+  ],
+  [
+   "Într-o clasă sunt 28 de elevi. Fetele sunt cu 4 mai multe decât băieții. Câte fete sunt?",
+   "16",
+   [
+    "12",
+    "14",
+    "24"
+   ],
+   "28 − 4 = 24; 24 : 2 = 12 băieți; 12 + 4 = 16 fete.",
+   "👧"
+  ],
+  [
+   "Trei frați au împreună 51 de lei. Al doilea are cu 9 lei mai mult decât primul, iar al treilea cu 9 lei mai mult decât al doilea. Câți lei are primul?",
+   "8",
+   [
+    "17",
+    "33",
+    "7"
+   ],
+   "Scoatem bucățile în plus: 9 + 18 = 27; 51 − 27 = 24; 24 : 3 = 8.",
+   "💰"
+  ],
+  [
+   "Suma a două numere este 45. Un număr este de 4 ori mai mare decât celălalt. Care este numărul mai mare?",
+   "36",
+   [
+    "9",
+    "41",
+    "37"
+   ],
+   "5 segmente: 45 : 5 = 9; 4 × 9 = 36.",
+   "🔢"
+  ],
+  [
+   "Suma a două numere este 40. Un număr este de 3 ori mai mare decât celălalt. Care este numărul mai mare?",
+   "30",
+   [
+    "10",
+    "37",
+    "31"
+   ],
+   "4 segmente: 40 : 4 = 10; 3 × 10 = 30.",
+   "🔢"
+  ],
+  [
+   "Elena și Vlad au împreună 24 de jucării. Vlad are de 5 ori mai multe decât Elena. Câte jucării are Vlad?",
+   "20",
+   [
+    "4",
+    "22",
+    "19"
+   ],
+   "Sunt 6 segmente egale: 24 : 6 = 4 (Elena); 5 × 4 = 20 (Vlad).",
+   "🧸"
+  ],
+  [
+   "Adevărat sau fals? Dacă suma e 40 și un număr e de 3 ori mai mare, numerele sunt 10 și 20.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "10 + 30 = 40: numerele sunt 10 și 30.",
+   "✔️"
+  ],
+  [
+   "Trei frați au împreună 44 de lei. Al doilea are cu 6 lei mai mult decât primul, iar al treilea cu 5 lei mai mult decât al doilea. Câți lei are primul?",
+   "9",
+   [
+    "15",
+    "11",
+    "33"
+   ],
+   "Scoatem bucățile în plus: 6 + 11 = 17; 44 − 17 = 27; 27 : 3 = 9.",
+   "💰"
+  ],
+  [
+   "Irina are de 3 ori mai multe flori decât Luca, adică cu 20 mai multe. Câte flori are Luca?",
+   "10",
+   [
+    "20",
+    "12",
+    "30"
+   ],
+   "Diferența ține 2 segmente: 20 : 2 = 10.",
+   "🌷"
+  ],
+  [
+   "Radu și Mihai au împreună 18 timbre. Mihai are de 5 ori mai multe decât Radu. Câte timbre are Mihai?",
+   "15",
+   [
+    "3",
+    "17",
+    "13"
+   ],
+   "Sunt 6 segmente egale: 18 : 6 = 3 (Radu); 5 × 3 = 15 (Mihai).",
+   "📮"
+  ],
+  [
+   "Suma a trei numere este 36. Al doilea e dublul primului, al treilea e triplul primului. Primul = ?",
+   "6",
+   [
+    "12",
+    "18",
+    "9"
+   ],
+   "1 + 2 + 3 = 6 segmente; 36 : 6 = 6.",
+   "🔢"
+  ],
+  [
+   "Suma a două numere este 32. Un număr este de 3 ori mai mare decât celălalt. Care este numărul mai mare?",
+   "24",
+   [
+    "8",
+    "29",
+    "25"
+   ],
+   "4 segmente: 32 : 4 = 8; 3 × 8 = 24.",
+   "🔢"
+  ],
+  [
+   "Un pix și un caiet costă 15 lei. Caietul costă de 2 ori mai mult decât pixul. Cât costă caietul?",
+   "10 lei",
+   [
+    "5 lei",
+    "13 lei",
+    "7 lei"
+   ],
+   "3 segmente: 15 : 3 = 5 (pixul); caietul 10.",
+   "📒"
+  ],
+  [
+   "Trei surori au 60 de lei, în mod egal. Câte segmente egale desenăm?",
+   "3",
+   [
+    "60",
+    "20",
+    "2"
+   ],
+   "Fiecare soră are un segment.",
+   "📏"
+  ],
+  [
+   "Suma a două numere este 30. Un număr este de 4 ori mai mare decât celălalt. Care este numărul mai mare?",
+   "24",
+   [
+    "6",
+    "26",
+    "25"
+   ],
+   "5 segmente: 30 : 5 = 6; 4 × 6 = 24.",
+   "🔢"
+  ],
+  [
+   "Elena și Daria au împreună 20 de abțibilduri. Daria are de 3 ori mai multe decât Elena. Câte abțibilduri are Daria?",
+   "15",
+   [
+    "5",
+    "17",
+    "20"
+   ],
+   "Sunt 4 segmente egale: 20 : 4 = 5 (Elena); 3 × 5 = 15 (Daria).",
+   "⭐"
+  ]
+ ]
+}

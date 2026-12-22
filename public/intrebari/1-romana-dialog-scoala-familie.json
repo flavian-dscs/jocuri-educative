@@ -1,0 +1,1814 @@
+{
+ "id": "1-romana-dialog-scoala-familie",
+ "titlu": "Dialog: eu, școala, familia și colegii",
+ "clasa": 1,
+ "materie": "romana",
+ "usor": [
+  [
+   "Ce este un dialog?",
+   "o discuție pe rând între două sau mai multe persoane",
+   [
+    "o poveste citită de unul singur, în gând, fără nimeni",
+    "un cântec",
+    "un desen"
+   ],
+   "În dialog vorbim pe rând.",
+   "💬"
+  ],
+  [
+   "Câte persoane vorbesc cel puțin într-un dialog?",
+   "două",
+   [
+    "una",
+    "niciuna",
+    "zece"
+   ],
+   "Dialogul are cel puțin două persoane.",
+   "🧒👧"
+  ],
+  [
+   "Cum vorbim într-un dialog?",
+   "pe rând",
+   [
+    "toți deodată",
+    "doar unul",
+    "strigând"
+   ],
+   "Fiecare spune pe rând o replică.",
+   "🔁"
+  ],
+  [
+   "Ce întrebare continuă dialogul?",
+   "Dar tu?",
+   [
+    "Gata!",
+    "Nu.",
+    "Pa!"
+   ],
+   "Întrebând „Dar tu?”, dialogul merge mai departe.",
+   "❓"
+  ],
+  [
+   "Cum începi un dialog cu un coleg nou?",
+   "Bună! Cum te cheamă?",
+   [
+    "Pleacă, nu te cunosc deloc!",
+    "Dă-mi mingea!",
+    "Nu te cunosc!"
+   ],
+   "Începem cu un salut și o întrebare.",
+   "👋"
+  ],
+  [
+   "Cum încheiem un dialog?",
+   "cu un salut",
+   [
+    "cu o ceartă",
+    "fără nimic",
+    "plecând în fugă"
+   ],
+   "La final ne salutăm.",
+   "👋"
+  ],
+  [
+   "Colegul întreabă: „Ai un frate?” Ce răspuns e întreg?",
+   "Da, am un frate.",
+   [
+    "Da, poate, nu știu sigur.",
+    "Poate.",
+    "Hm."
+   ],
+   "Răspundem cu o propoziție întreagă.",
+   "👦"
+  ],
+  [
+   "Ce răspuns bun dai la „Ce oră îți place?”",
+   "Îmi place ora de desen.",
+   [
+    "Am un ghiozdan nou și verde.",
+    "Da.",
+    "Nu."
+   ],
+   "Răspundem chiar la întrebare.",
+   "🎨"
+  ],
+  [
+   "Mama întreabă: „Cum a fost la școală?” Ce răspuns e cel mai bun?",
+   "Bine! Am pictat flori.",
+   [
+    "Nu știu, lasă-mă în pace acum!",
+    "Lasă-mă!",
+    "Hm."
+   ],
+   "Spunem și ce am făcut.",
+   "🌸"
+  ],
+  [
+   "Tata întreabă: „Ce ai învățat azi?” Ce răspunzi?",
+   "Am învățat litera M.",
+   [
+    "Nimic, nu vreau să vorbesc.",
+    "Nu vreau.",
+    "Lasă-mă."
+   ],
+   "Spunem ce am învățat.",
+   "📖"
+  ],
+  [
+   "Un coleg pare trist. Ce îl întrebi?",
+   "Ce s-a întâmplat?",
+   [
+    "De ce plângi iar?",
+    "Pleacă de aici!",
+    "Ce-i cu tine, bebelușule?"
+   ],
+   "Arătăm că ne pasă.",
+   "😢"
+  ],
+  [
+   "Cum închei frumos un dialog cu un coleg?",
+   "Pa! Ne vedem mâine!",
+   [
+    "Gata, plec!",
+    "Nu mai vorbesc!",
+    "Lasă-mă!"
+   ],
+   "Ne luăm rămas-bun frumos.",
+   "👋"
+  ],
+  [
+   "Ce îl poți întreba pe tata când vine acasă?",
+   "Tata, cum a fost la serviciu?",
+   [
+    "Unde e telecomanda de la televizor?",
+    "Ce mi-ai adus?",
+    "Dă-mi tableta!"
+   ],
+   "Așa arăți că îți pasă de el.",
+   "👨"
+  ],
+  [
+   "Ce o poți întreba pe bunica?",
+   "Bunico, ce ai gătit azi?",
+   [
+    "Bunico, de ce ești bătrână?",
+    "Dă-mi bani!",
+    "Nimic"
+   ],
+   "Întrebăm cu drag despre ziua ei.",
+   "👵"
+  ],
+  [
+   "Cum inviți un coleg la joacă?",
+   "Vrei să ne jucăm împreună?",
+   [
+    "Joacă-te cu mine și gata!",
+    "Pleacă!",
+    "Nu te joci!"
+   ],
+   "Invităm printr-o întrebare.",
+   "🤸"
+  ],
+  [
+   "Care e o oră de la școală?",
+   "ora de matematică",
+   [
+    "ora de somn",
+    "ora de prânz acasă",
+    "ora de baie"
+   ],
+   "Matematica este o materie de la școală.",
+   "🔢"
+  ],
+  [
+   "Ce faci la ora de citire?",
+   "citim povești",
+   [
+    "jucăm fotbal",
+    "pictăm tablouri mari",
+    "înotăm"
+   ],
+   "La citire citim.",
+   "📖"
+  ],
+  [
+   "Ce faci la ora de sport?",
+   "alergăm și ne jucăm cu mingea",
+   [
+    "citim povești și scriem litere mici",
+    "scriem litere",
+    "facem adunări"
+   ],
+   "La sport facem mișcare.",
+   "⚽"
+  ],
+  [
+   "Ce faci la ora de desen?",
+   "pictăm și amestecăm culori",
+   [
+    "facem adunări și scăderi pe tablă",
+    "cântăm la pian",
+    "alergăm"
+   ],
+   "La desen pictăm.",
+   "🎨"
+  ],
+  [
+   "Ce faci la ora de matematică?",
+   "numărăm și socotim",
+   [
+    "pictăm",
+    "alergăm",
+    "dormim"
+   ],
+   "La matematică socotim.",
+   "🔢"
+  ],
+  [
+   "Răspunsul „Da.” spune puțin. Cum îl faci mai bogat?",
+   "Da, am o soră mai mică.",
+   [
+    "Nu, nu am, lasă-mă în pace!",
+    "Poate.",
+    "Hm."
+   ],
+   "Adăugăm informații.",
+   "👧"
+  ],
+  [
+   "Colegul întreabă: „Unde locuiești?” Ce răspunzi?",
+   "Locuiesc într-un bloc lângă școală.",
+   [
+    "Am 7 ani și îmi place desenul mult.",
+    "Îmi place desenul.",
+    "Mă cheamă Ana."
+   ],
+   "Răspundem chiar la întrebare.",
+   "🏢"
+  ],
+  [
+   "Colegul întreabă: „Ai animale?” Ce răspunzi?",
+   "Da, am o pisică.",
+   [
+    "Da, am un creion.",
+    "Sunt în clasa I.",
+    "Mă numesc Dan."
+   ],
+   "Răspunsul e despre animale.",
+   "🐱"
+  ],
+  [
+   "Doamna întreabă: „Câți frați ai?” Ce răspunzi?",
+   "Am un frate și o soră.",
+   [
+    "Am 7 ani.",
+    "Am un câine.",
+    "Locuiesc la țară."
+   ],
+   "Răspunsul spune numărul fraților.",
+   "👫"
+  ],
+  [
+   "În dialog unul întreabă, iar celălalt...",
+   "răspunde",
+   [
+    "pleacă",
+    "doarme",
+    "tace mereu"
+   ],
+   "Întrebarea primește un răspuns.",
+   "💬"
+  ],
+  [
+   "În dialog fiecare vorbește pe rând.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Așa ne înțelegem.",
+   "✅"
+  ],
+  [
+   "Un răspuns bun la „Cum a fost la școală?” este doar „Bine.”",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Un răspuns bun spune și ce s-a întâmplat.",
+   "❌"
+  ],
+  [
+   "Putem să-i întrebăm și noi pe părinți cum le-a fost ziua.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Așa arătăm că ne pasă de ei.",
+   "❤️"
+  ],
+  [
+   "Cum se numește colegul cu care stai în bancă?",
+   "coleg de bancă",
+   [
+    "coleg de cameră",
+    "coleg de mașină",
+    "vecin de stradă"
+   ],
+   "Cel cu care stăm în bancă e colegul de bancă.",
+   "🪑"
+  ],
+  [
+   "Cu cine vorbești despre lecții la școală?",
+   "cu doamna învățătoare și colegii",
+   [
+    "cu vânzătorul de la magazinul din colț",
+    "cu poștașul",
+    "cu șoferul"
+   ],
+   "La școală vorbim cu învățătoarea și colegii.",
+   "🏫"
+  ],
+  [
+   "Cine face parte din familie?",
+   "mama, tata, frații",
+   [
+    "colegii de clasă",
+    "vânzătoarea",
+    "doamna doctor"
+   ],
+   "Familia: părinții, frații, bunicii.",
+   "👨‍👩‍👧‍👦"
+  ],
+  [
+   "Cine face parte din viața de școlar?",
+   "doamna învățătoare",
+   [
+    "bunicul de la țară",
+    "mătușa din alt oraș",
+    "vărul mic"
+   ],
+   "Învățătoarea este la școală.",
+   "👩‍🏫"
+  ],
+  [
+   "Ce întrebi un coleg nou ca să afli cum îl cheamă?",
+   "Cum te cheamă?",
+   [
+    "Câți ani ai?",
+    "Ce îți place?",
+    "Unde stai?"
+   ],
+   "Numele îl aflăm cu „Cum te cheamă?”.",
+   "🧒"
+  ],
+  [
+   "Colegul spune: „Îmi place fotbalul. Dar ție?” Ce răspunzi?",
+   "Mie îmi place baschetul.",
+   [
+    "Da, și ce dacă îți place fotbalul?",
+    "Pa!",
+    "Lasă-mă!"
+   ],
+   "Răspundem la întrebarea lui.",
+   "🏀"
+  ],
+  [
+   "Ce înseamnă o „replică” în dialog?",
+   "ce spune fiecare când îi vine rândul",
+   [
+    "o carte groasă cu povești și desene colorate",
+    "un desen",
+    "un cântec"
+   ],
+   "Replica este ce spune fiecare.",
+   "🗨️"
+  ],
+  [
+   "Ce spui când un coleg te ajută?",
+   "Mulțumesc!",
+   [
+    "Gata!",
+    "Lasă!",
+    "Pleacă!"
+   ],
+   "Mulțumim pentru ajutor.",
+   "🙏"
+  ],
+  [
+   "Ce întrebi un coleg care a lipsit ieri?",
+   "Ce s-a întâmplat, ai fost bolnav?",
+   [
+    "De ce n-ai venit ieri, leneșule, ai chiulit?",
+    "Unde-mi e creionul?",
+    "Nimic"
+   ],
+   "Întrebăm cu grijă.",
+   "🤒"
+  ],
+  [
+   "Care e un salut de început de dialog?",
+   "Bună!",
+   [
+    "Pa!",
+    "La revedere!",
+    "Noapte bună!"
+   ],
+   "„Bună!” începe dialogul.",
+   "👋"
+  ],
+  [
+   "Care e un salut de final de dialog?",
+   "Pa! Ne vedem!",
+   [
+    "Bună!",
+    "Salut, ce faci?",
+    "Bună dimineața!"
+   ],
+   "„Pa!” încheie dialogul.",
+   "👋"
+  ],
+  [
+   "Colegul întreabă: „Câți ani ai?” Ce răspunzi?",
+   "Am 7 ani.",
+   [
+    "Am o soră.",
+    "Îmi place mingea.",
+    "Stau la bloc."
+   ],
+   "Răspundem cu vârsta.",
+   "🎂"
+  ],
+  [
+   "Mama întreabă: „Ai teme?” Ce răspuns e întreg?",
+   "Da, am de scris o pagină.",
+   [
+    "Da, am, dar nu vreau să le fac.",
+    "Poate.",
+    "Hm."
+   ],
+   "Răspunsul întreg spune și ce temă.",
+   "📝"
+  ],
+  [
+   "Ce întrebi un coleg ca să afli ce îi place?",
+   "Ce îți place să faci?",
+   [
+    "Cum te cheamă?",
+    "Câți ani ai?",
+    "Unde stai?"
+   ],
+   "Întrebăm despre preferințe.",
+   "❓"
+  ],
+  [
+   "Ce materie îți place? Răspunsul trebuie să fie...",
+   "o propoziție despre o materie",
+   [
+    "un nume de animal din pădurea mare",
+    "o culoare",
+    "un număr"
+   ],
+   "Răspundem chiar la întrebare.",
+   "📚"
+  ],
+  [
+   "Cine pune întrebarea „Cum a fost azi la școală?”",
+   "mama sau tata",
+   [
+    "colegul de bancă la oră",
+    "doamna învățătoare la oră",
+    "vânzătoarea"
+   ],
+   "Părinții ne întreabă acasă.",
+   "🏠"
+  ],
+  [
+   "Cu cine porți un dialog acasă?",
+   "cu familia",
+   [
+    "cu colegii de clasă",
+    "cu doamna învățătoare",
+    "cu directorul"
+   ],
+   "Acasă vorbim cu familia.",
+   "🏡"
+  ],
+  [
+   "Care e o întrebare despre familie?",
+   "Ai frați?",
+   [
+    "Ce oră îți place?",
+    "Ce ai la matematică?",
+    "Unde e banca ta?"
+   ],
+   "Frații fac parte din familie.",
+   "👫"
+  ],
+  [
+   "Care e o întrebare despre școală?",
+   "Ce ai învățat azi?",
+   [
+    "Ce face bunica?",
+    "Ai pisică?",
+    "Unde locuiești?"
+   ],
+   "Învățatul ține de școală.",
+   "🏫"
+  ],
+  [
+   "Ce faci după ce răspunzi la o întrebare a colegului?",
+   "pot să-l întreb și eu ceva",
+   [
+    "plec fără un cuvânt",
+    "tac și mă supăr",
+    "strig"
+   ],
+   "Întrebăm și noi, ca dialogul să continue.",
+   "🔁"
+  ],
+  [
+   "Ce spune Bipo despre dialog?",
+   "Întreb, răspund, apoi întreb și eu.",
+   [
+    "Vorbesc doar eu, iar ceilalți ascultă tot.",
+    "Tac tot timpul.",
+    "Strig tare."
+   ],
+   "Dialogul merge pe rând.",
+   "🤖"
+  ],
+  [
+   "Ce întrebi un coleg ca să afli unde stă?",
+   "Unde locuiești?",
+   [
+    "Cum te cheamă?",
+    "Ce îți place?",
+    "Câți ani ai?"
+   ],
+   "Locul îl aflăm cu „Unde locuiești?”.",
+   "🏠"
+  ],
+  [
+   "Colegul întreabă: „Ce culoare îți place?” Ce răspunzi?",
+   "Îmi place verdele.",
+   [
+    "Am 7 ani.",
+    "Stau la bloc.",
+    "Am o soră."
+   ],
+   "Răspundem chiar la întrebare.",
+   "🟢"
+  ],
+  [
+   "Ce spui când vrei să intri în vorbă cu colegii care se joacă?",
+   "Pot să mă joc și eu?",
+   [
+    "Plecați!",
+    "Al meu e jocul!",
+    "Gata, jucăm cum zic eu!"
+   ],
+   "Cerem frumos să ne alăturăm.",
+   "🙋"
+  ],
+  [
+   "Un dialog are și întrebări, și răspunsuri.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Unul întreabă, altul răspunde.",
+   "✅"
+  ],
+  [
+   "Ce oră e la școală, nu acasă?",
+   "ora de citire",
+   [
+    "ora de culcare",
+    "ora de baie",
+    "ora de desene animate"
+   ],
+   "Citirea e o oră de școală.",
+   "📖"
+  ],
+  [
+   "Ce îi spui mamei dimineața, la plecarea spre școală?",
+   "Pa, mamă! Ne vedem după-amiază!",
+   [
+    "Bună seara!",
+    "Noapte bună!",
+    "Mă bucur de cunoștință!"
+   ],
+   "Ne luăm rămas-bun frumos.",
+   "🎒"
+  ]
+ ],
+ "normal": [
+  [
+   "Care răspuns este cel mai bogat la „Cum a fost azi la școală?”",
+   "A fost bine! Am citit o poveste și am construit un turn.",
+   [
+    "Bine, nu știu, nu mai țin minte ce am făcut azi la școală.",
+    "Nu știu.",
+    "Lasă-mă."
+   ],
+   "Spunem ce s-a întâmplat.",
+   "🧱"
+  ],
+  [
+   "Care răspuns NU răspunde la întrebarea „Ce oră îți place?”",
+   "Am un ghiozdan albastru.",
+   [
+    "Îmi place ora de sport, cu mingea.",
+    "Îmi place matematica.",
+    "Prefer ora de muzică."
+   ],
+   "Ghiozdanul nu e o oră de școală.",
+   "🎒"
+  ],
+  [
+   "Care răspuns NU răspunde la întrebarea „Ai frați?”",
+   "Îmi place ciocolata.",
+   [
+    "Da, am un frate.",
+    "Nu, sunt singur la părinți.",
+    "Da, am două surori."
+   ],
+   "Ciocolata nu ține de frați.",
+   "🍫"
+  ],
+  [
+   "Care este cea mai bună continuare? „Îmi place ora de desen. ___”",
+   "Dar ție ce îți place?",
+   [
+    "Gata, nu mai vorbesc cu tine!",
+    "Pleacă!",
+    "Nu mai vorbesc."
+   ],
+   "Întrebând și noi, dialogul continuă.",
+   "🎨"
+  ],
+  [
+   "Ce întrebare îi poți pune mamei când vine de la serviciu?",
+   "Mamă, cum ți-a fost ziua?",
+   [
+    "Ce mi-ai cumpărat azi de la magazin?",
+    "De ce ai venit târziu?",
+    "Unde e tableta?"
+   ],
+   "Arătăm că ne pasă de ea.",
+   "👩"
+  ],
+  [
+   "Bunica spune: „Am făcut plăcintă.” Ce o întrebi ca să continui dialogul?",
+   "Ce fel de plăcintă ai făcut?",
+   [
+    "Unde e mingea mea cea roșie?",
+    "Ce am la sport?",
+    "Pot să mă joc?"
+   ],
+   "Întrebăm despre ce a spus ea.",
+   "🥧"
+  ],
+  [
+   "Colegul spune: „Am fost la bunici.” Ce întrebare continuă dialogul?",
+   "Ce ai făcut la bunici?",
+   [
+    "Ce am eu pe bancă acum?",
+    "Ai creion?",
+    "Cât e ceasul?"
+   ],
+   "Întrebăm despre ce a povestit.",
+   "👴"
+  ],
+  [
+   "Un coleg nou stă singur în pauză. Ce îi spui?",
+   "Bună! Vrei să te joci cu noi?",
+   [
+    "Tu nu te joci cu noi, ești nou!",
+    "De ce stai singur?",
+    "Pleacă!"
+   ],
+   "Îl invităm prietenos.",
+   "🤝"
+  ],
+  [
+   "Colegul spune: „Am căzut și m-am lovit la genunchi.” Ce răspunzi?",
+   "Îmi pare rău! Te doare? Să chemăm doamna?",
+   [
+    "Ha-ha, ai căzut ca un sac de cartofi, ce neatent ești!",
+    "Ești neatent!",
+    "Nu mă interesează."
+   ],
+   "Arătăm grijă și ajutăm.",
+   "🩹"
+  ],
+  [
+   "Ordonează dialogul: 1. „Mă cheamă Ana. Pe tine?” 2. „Bună! Cum te cheamă?” 3. „Eu sunt Dan.”",
+   "2, 1, 3",
+   [
+    "1, 2, 3",
+    "3, 2, 1",
+    "2, 3, 1"
+   ],
+   "Întâi întrebarea, apoi răspunsul și întrebarea înapoi, apoi răspunsul.",
+   "🔢"
+  ],
+  [
+   "Ordonează: 1. „Bine! Am învățat litera A.” 2. „Cum a fost azi?” 3. „Ce bine! Arată-mi cum o scrii.”",
+   "2, 1, 3",
+   [
+    "1, 2, 3",
+    "3, 1, 2",
+    "1, 3, 2"
+   ],
+   "Întâi întrebarea mamei, apoi răspunsul, apoi continuarea.",
+   "🔢"
+  ],
+  [
+   "Ce îi spui doamnei învățătoare dacă ai uitat tema acasă?",
+   "Îmi pare rău, am uitat tema. O aduc mâine.",
+   [
+    "Nu am temă și gata, nu am avut timp!",
+    "Câinele a mâncat-o!",
+    "Nu știu."
+   ],
+   "Spunem adevărul politicos.",
+   "📝"
+  ],
+  [
+   "Ce întrebare îi pui doamnei învățătoare dacă nu ai înțeles?",
+   "Vă rog, puteți să repetați?",
+   [
+    "Ce zici acolo, că nu aud?",
+    "Nu înțeleg nimic, gata!",
+    "De ce?"
+   ],
+   "Întrebăm politicos.",
+   "👩‍🏫"
+  ],
+  [
+   "Care e o informație despre identitatea ta?",
+   "Mă numesc Ilinca și am 7 ani.",
+   [
+    "Afară plouă și bate un vânt rece.",
+    "Mâine e luni.",
+    "Pisica doarme."
+   ],
+   "Numele și vârsta spun cine ești.",
+   "🙋"
+  ],
+  [
+   "Care e o informație despre viața de școlar?",
+   "Merg la școală dimineața, cu ghiozdanul în spate.",
+   [
+    "Bunica are o vacă, un cal și trei găini în curtea ei.",
+    "Am fost la mare.",
+    "Îmi place pizza."
+   ],
+   "Aceasta e despre școală.",
+   "🎒"
+  ],
+  [
+   "Care e o informație despre familie?",
+   "Tata lucrează la spital.",
+   [
+    "Colegul meu are un penar nou.",
+    "Doamna ne-a citit o poveste.",
+    "Avem tablă verde."
+   ],
+   "Tata face parte din familie.",
+   "👨"
+  ],
+  [
+   "Care e o informație despre prieteni?",
+   "Prietenul meu, Luca, stă în același bloc.",
+   [
+    "Mama gătește supă de legume în fiecare zi.",
+    "Clasa are 25 de bănci.",
+    "Am un cățel."
+   ],
+   "Luca este prieten.",
+   "🧒"
+  ],
+  [
+   "Care întrebare se pune unui coleg de clasă, NU unui părinte?",
+   "Cu cine stai în bancă?",
+   [
+    "Cum a fost la serviciu?",
+    "Ce ai gătit azi?",
+    "Ai fost la piață?"
+   ],
+   "Banca ține de colegi.",
+   "🪑"
+  ],
+  [
+   "Care răspuns este politicos și complet?",
+   "Nu, nu am animale, dar mi-aș dori un cățel.",
+   [
+    "Nu am, și nu-ți spun nimic, ce-ți pasă ție?",
+    "Ce-ți pasă?",
+    "Nu am, lasă-mă!"
+   ],
+   "E politicos și spune mai mult.",
+   "🐶"
+  ],
+  [
+   "Ce faci dacă nu știi răspunsul la întrebarea colegului?",
+   "spun sincer: „Nu știu, hai să aflăm.”",
+   [
+    "inventez ceva repede, ca să nu par că nu știu",
+    "mă supăr",
+    "plec"
+   ],
+   "Spunem sincer că nu știm.",
+   "🤔"
+  ],
+  [
+   "Tata întreabă: „Cu cine te-ai jucat în pauză?” Care e răspunsul potrivit?",
+   "M-am jucat cu Ana și cu Mihai.",
+   [
+    "Am mâncat un măr și un covrig în pauză.",
+    "Am avut matematică.",
+    "Afară e frig."
+   ],
+   "Răspundem chiar la întrebare.",
+   "🤸"
+  ],
+  [
+   "Mama întreabă: „Ce ai mâncat la școală?” Ce răspuns se potrivește?",
+   "Am mâncat un sandviș și un măr.",
+   [
+    "M-am jucat cu mingea în curtea școlii.",
+    "Am învățat litera A.",
+    "Stau în bancă cu Ana."
+   ],
+   "Răspunsul spune mâncarea.",
+   "🥪"
+  ],
+  [
+   "Colegul întreabă: „Ce vrei să te faci când vei fi mare?” Ce răspunzi?",
+   "Vreau să fiu medic.",
+   [
+    "Am 7 ani.",
+    "Îmi place pizza.",
+    "Stau la bloc."
+   ],
+   "Răspundem chiar la întrebare.",
+   "🩺"
+  ],
+  [
+   "Ce cuvânt lipsește? „Îmi place sportul. ___ tu?”",
+   "Dar",
+   [
+    "Pa",
+    "Gata",
+    "Nu"
+   ],
+   "„Dar tu?” continuă dialogul.",
+   "💬"
+  ],
+  [
+   "Completează: „Bună! Cum te ___?”",
+   "cheamă",
+   [
+    "duci",
+    "joci",
+    "spui"
+   ],
+   "„Cum te cheamă?” întreabă numele.",
+   "🧒"
+  ],
+  [
+   "Completează răspunsul: „Azi la școală ___ citit o poveste.”",
+   "am",
+   [
+    "ai",
+    "are",
+    "au"
+   ],
+   "„Am citit” – eu am citit.",
+   "📖"
+  ],
+  [
+   "Completează: „Vrei să ne ___ împreună?”",
+   "jucăm",
+   [
+    "pleci",
+    "dormi",
+    "certăm"
+   ],
+   "O invitație la joacă.",
+   "🤸"
+  ],
+  [
+   "Ce face dialogul mai frumos?",
+   "să ne privim și să ne ascultăm",
+   [
+    "să ne întrerupem des, ca să terminăm repede",
+    "să ne strâmbăm",
+    "să ne întoarcem spatele"
+   ],
+   "Privim și ascultăm.",
+   "👀"
+  ],
+  [
+   "În dialog ascultăm ce spune celălalt înainte să răspundem.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Ascultăm, apoi răspundem.",
+   "👂"
+  ],
+  [
+   "Un dialog se încheie bine dacă pleci fără să spui nimic.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Încheiem cu un salut.",
+   "❌"
+  ],
+  [
+   "Răspunsul „Da, am o soră mai mică.” e mai bogat decât „Da.”.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Spune și mai multe informații.",
+   "✅"
+  ],
+  [
+   "Putem vorbi în dialog despre colegii de clasă.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Colegii sunt o temă bună.",
+   "✅"
+  ],
+  [
+   "Cum o întrebi pe sora ta despre ziua ei la grădiniță?",
+   "Ce ai făcut azi la grădiniță?",
+   [
+    "Unde e jucăria mea?",
+    "De ce ești mică?",
+    "Pleacă din camera mea!"
+   ],
+   "Întrebăm cu interes despre ziua ei.",
+   "👧"
+  ],
+  [
+   "Ce răspuns dai când colegul te întreabă dacă vrei să te joci, dar tu nu poți acum?",
+   "Mulțumesc, acum nu pot, poate în pauza următoare.",
+   [
+    "Nu, nu vreau, nu mă joc cu tine niciodată, pleacă!",
+    "Lasă-mă!",
+    "Nu mă joc cu tine!"
+   ],
+   "Refuzăm politicos.",
+   "🙂"
+  ],
+  [
+   "Colegul spune: „Am un cățel nou!” Care e cea mai bună reacție?",
+   "Ce bine! Cum îl cheamă?",
+   [
+    "Și ce?",
+    "Eu am doi!",
+    "Nu-mi plac câinii, gata."
+   ],
+   "Ne bucurăm și întrebăm mai mult.",
+   "🐶"
+  ],
+  [
+   "Ce poți povesti familiei despre ora de muzică?",
+   "Am învățat un cântec despre toamnă.",
+   [
+    "Am alergat pe teren și am sărit în lungime.",
+    "Am pictat un soare.",
+    "Am adunat numere."
+   ],
+   "La muzică învățăm cântece.",
+   "🎵"
+  ],
+  [
+   "Ce îl întrebi pe bunicul care lucrează în grădină?",
+   "Bunicule, te pot ajuta?",
+   [
+    "De ce lucrezi?",
+    "Când termini?",
+    "Unde e tableta?"
+   ],
+   "Oferim ajutorul.",
+   "🧑‍🌾"
+  ],
+  [
+   "Care e o întrebare potrivită pentru un coleg, ca să-l cunoști mai bine?",
+   "Ce joc îți place cel mai mult?",
+   [
+    "De ce porți ochelari?",
+    "De ce ești așa mic?",
+    "De ce nu știi?"
+   ],
+   "Întrebăm despre ce îi place.",
+   "🎲"
+  ],
+  [
+   "Ce poți spune despre colega ta de bancă?",
+   "Ana stă cu mine în bancă și mă ajută la desen.",
+   [
+    "Ana e urâtă și nu știu nimic despre ea, sincer.",
+    "Nu știu nimic despre ea.",
+    "Ana e rea mereu."
+   ],
+   "Spunem lucruri frumoase și adevărate.",
+   "👧"
+  ],
+  [
+   "Doamna învățătoare întreabă: „Cine te aduce la școală?” Ce răspunzi?",
+   "Mă aduce bunica, pe jos.",
+   [
+    "Îmi place la școală, e frumos.",
+    "Am 7 ani.",
+    "Sunt în clasa I."
+   ],
+   "Răspundem chiar la întrebare.",
+   "👵"
+  ],
+  [
+   "Ce faci când un coleg îți spune ceva trist despre familia lui?",
+   "îl ascult și îi spun o vorbă bună",
+   [
+    "râd și le spun tuturor colegilor ce mi-a zis",
+    "spun tuturor",
+    "plec"
+   ],
+   "Ascultăm cu grijă.",
+   "💛"
+  ],
+  [
+   "Colegul te întreabă: „Cum se numește doamna învățătoare?” Ce răspuns se potrivește?",
+   "Doamna învățătoare se numește Elena Pop.",
+   [
+    "Am 7 ani și stau în bancă cu Dan, la geam.",
+    "Stau în bancă cu Dan.",
+    "Îmi place sportul."
+   ],
+   "Răspundem chiar la întrebare.",
+   "👩‍🏫"
+  ],
+  [
+   "Ce întrebi pe cineva care are o soră nouă, abia născută?",
+   "Cum o cheamă pe surioara ta?",
+   [
+    "Ce mâncăm?",
+    "Ai temă?",
+    "Cât e ceasul?"
+   ],
+   "Întrebăm despre surioara lui.",
+   "👶"
+  ],
+  [
+   "Ce spui când pleci de la un coleg care te-a invitat acasă?",
+   "Mulțumesc pentru invitație! La revedere!",
+   [
+    "Gata, plec, nu mai vin la tine niciodată!",
+    "Pa, nimic.",
+    "Nu mai vin."
+   ],
+   "Mulțumim și ne luăm rămas-bun.",
+   "🏠"
+  ],
+  [
+   "Dialogul despre școală poate începe cu:",
+   "Ce ți-a plăcut azi la școală?",
+   [
+    "Ce ai gătit, bunico?",
+    "Câte vaci ai?",
+    "Unde e mașina?"
+   ],
+   "Întrebarea e despre școală.",
+   "🏫"
+  ],
+  [
+   "Ce înseamnă să răspunzi „la subiect”?",
+   "să răspunzi chiar la ce ai fost întrebat",
+   [
+    "să vorbești despre altceva, ce îți place ție mai mult",
+    "să taci",
+    "să râzi"
+   ],
+   "Răspunsul trebuie să fie la întrebare.",
+   "🎯"
+  ],
+  [
+   "Ce faci când colegul vorbește despre familia lui?",
+   "ascult și pun întrebări",
+   [
+    "povestesc despre altceva",
+    "mă plictisesc",
+    "vorbesc peste el"
+   ],
+   "Ascultăm și întrebăm.",
+   "👂"
+  ],
+  [
+   "Colegul întreabă: „Ce faci după școală?” Ce răspuns se potrivește?",
+   "Merg acasă, mănânc și îmi fac temele.",
+   [
+    "Am 7 ani și stau în bancă cu Ana, lângă geam.",
+    "Stau în bancă cu Ana.",
+    "Îmi place matematica."
+   ],
+   "Spunem ce facem după școală.",
+   "🏠"
+  ],
+  [
+   "Ana spune: „Am o pisică.” Mihai răspunde: „Eu am un câine.” Ce poate spune Ana mai departe?",
+   "Ce rasă e câinele tău?",
+   [
+    "Pa!",
+    "Nu-mi pasă.",
+    "Gata."
+   ],
+   "Ana continuă dialogul cu o întrebare.",
+   "🐕"
+  ],
+  [
+   "Colegul te întreabă: „Ce ai în ghiozdan?” Ce răspuns se potrivește?",
+   "Am caiete, cărți și penarul.",
+   [
+    "Am 7 ani.",
+    "Îmi place fotbalul.",
+    "Am o soră."
+   ],
+   "Răspunsul spune ce e în ghiozdan.",
+   "🎒"
+  ],
+  [
+   "Ce întrebare pui ca să afli cine e în familia colegului?",
+   "Cine e în familia ta?",
+   [
+    "Ce oră îți place la școală?",
+    "Ce ai mâncat?",
+    "Unde e banca ta?"
+   ],
+   "Întrebăm direct despre familie.",
+   "👨‍👩‍👧"
+  ],
+  [
+   "Care replică începe un dialog cu bunicul la telefon?",
+   "Bună ziua, bunicule! Ce faci?",
+   [
+    "Pa, bunicule!",
+    "Noapte bună, bunicule!",
+    "Gata, bunicule!"
+   ],
+   "Începem cu salut și o întrebare.",
+   "📞"
+  ],
+  [
+   "Ana întreabă: „Ce ai făcut în weekend?” Ce răspuns e bun?",
+   "Am fost cu părinții la grădina zoologică.",
+   [
+    "Am 7 ani și stau în bancă cu Dan, la fereastră.",
+    "Stau în bancă cu Dan.",
+    "Îmi place verdele."
+   ],
+   "Răspunsul spune ce a făcut.",
+   "🦁"
+  ],
+  [
+   "Care întrebare e despre un prieten?",
+   "Cu cine te joci cel mai des?",
+   [
+    "Ce face tata?",
+    "Ce ai gătit, mamă?",
+    "Câți ani are bunica?"
+   ],
+   "Întrebarea e despre prieteni.",
+   "🧒"
+  ],
+  [
+   "Ce faci când tata îți povestește ceva despre serviciul lui?",
+   "îl ascult și îl întreb ce a făcut",
+   [
+    "mă uit la televizor și nu îl ascult deloc",
+    "îl întrerup",
+    "plec din cameră"
+   ],
+   "Ascultăm și întrebăm.",
+   "👨"
+  ]
+ ],
+ "greu": [
+  [
+   "Ce lipsește din dialogul: „– Ce oră îți place? – ___ – Și mie!”",
+   "Îmi place ora de desen.",
+   [
+    "Bună!",
+    "Pa!",
+    "Cum te cheamă?"
+   ],
+   "Lipsește răspunsul la întrebare.",
+   "🎨"
+  ],
+  [
+   "Ce lipsește din dialogul: „– Bună! – Bună! – ___ – Mă cheamă Dan.”",
+   "Cum te cheamă?",
+   [
+    "Câți ani ai împliniți?",
+    "Unde stai?",
+    "Ce îți place?"
+   ],
+   "Răspunsul „Mă cheamă Dan” cere întrebarea „Cum te cheamă?”.",
+   "🧒"
+  ],
+  [
+   "Ce lipsește: „– Câți frați ai? – ___ – Și eu am unul!”",
+   "Am un singur frate.",
+   [
+    "Am trei surori și un frate.",
+    "Am o pisică.",
+    "Am 7 ani."
+   ],
+   "„Și eu am unul” arată că era vorba de un frate.",
+   "👦"
+  ],
+  [
+   "Care replică NU se potrivește în dialogul: „– Ce ai făcut la sport? – ___”",
+   "Am pictat un fluture.",
+   [
+    "Am alergat și am sărit coarda.",
+    "Am jucat fotbal.",
+    "Am făcut exerciții."
+   ],
+   "Pictatul nu se face la sport.",
+   "🦋"
+  ],
+  [
+   "Dialog: „– Ce a gătit bunica? – A gătit supă.” Ce întrebare continuă cel mai bine?",
+   "Ți-a plăcut supa?",
+   [
+    "Ce ai la matematică?",
+    "Ai bicicletă?",
+    "Unde stai?"
+   ],
+   "Continuăm subiectul: supa.",
+   "🍲"
+  ],
+  [
+   "Care e cel mai potrivit răspuns la „Cum e noua ta colegă?”",
+   "E prietenoasă și mă ajută la citit.",
+   [
+    "E colega mea și nu știu și nici nu-mi pasă.",
+    "E colega.",
+    "Are păr."
+   ],
+   "Spunem lucruri clare și frumoase.",
+   "👧"
+  ],
+  [
+   "Mama întreabă: „Ce ți-a plăcut cel mai mult azi?” Ce răspuns e complet?",
+   "Mi-a plăcut ora de citire, pentru că am citit despre un urs.",
+   [
+    "Ora, nu știu care, nu mai țin minte nimic de azi, sincer, nimic.",
+    "Nimic.",
+    "Da."
+   ],
+   "Spunem ce și de ce.",
+   "📖"
+  ],
+  [
+   "Care întrebare deschide un dialog cu un coleg nou, mai bine decât „Tu cine ești?”",
+   "Bună! Eu sunt Ana. Cum te cheamă?",
+   [
+    "Ce cauți aici?",
+    "De unde ai apărut?",
+    "Tu cine ești și ce vrei?"
+   ],
+   "Ne prezentăm întâi, apoi întrebăm.",
+   "👋"
+  ],
+  [
+   "Ce face dialogul să continue?",
+   "o întrebare după răspuns",
+   [
+    "un „Da.” scurt, fără nicio altă întrebare",
+    "tăcerea",
+    "plecarea"
+   ],
+   "Întrebarea ține dialogul viu.",
+   "🔁"
+  ],
+  [
+   "Care dintre aceste replici închide dialogul?",
+   "Trebuie să plec. Pa, ne vedem mâine!",
+   [
+    "Și tu ce faci azi după ore, unde mergi?",
+    "Cum te cheamă?",
+    "Ce îți place?"
+   ],
+   "Salutul de plecare închide dialogul.",
+   "👋"
+  ],
+  [
+   "Care replică arată că îți pasă de familie?",
+   "Mamă, ești obosită? Te ajut cu vasele?",
+   [
+    "Mamă, ce mi-ai cumpărat?",
+    "Mamă, lasă-mă!",
+    "Mamă, fă-mi tema!"
+   ],
+   "Oferim ajutor.",
+   "🍽️"
+  ],
+  [
+   "Colegul spune: „Nu am înțeles tema.” Ce răspuns ajută?",
+   "Hai să citim împreună cerința.",
+   [
+    "Nici eu, gata, nu mai facem tema deloc.",
+    "Ești prost!",
+    "Nu e treaba mea."
+   ],
+   "Ajutăm colegul cu blândețe.",
+   "📝"
+  ],
+  [
+   "Ce întrebare NU e potrivită pentru un coleg nou?",
+   "De ce vorbești așa ciudat?",
+   [
+    "De unde vii, din ce oraș?",
+    "Ce îți place să faci?",
+    "Ai frați?"
+   ],
+   "Întrebările care jignesc nu sunt potrivite.",
+   "🙁"
+  ],
+  [
+   "Care replică e despre viața de școlar și are o părere?",
+   "Cred că pauza mare e cea mai frumoasă, pentru că ne jucăm.",
+   [
+    "Am un frate mai mare care joacă fotbal la clubul din oraș.",
+    "Bunica face plăcinte.",
+    "Stau la bloc."
+   ],
+   "Despre școală, cu părere și motiv.",
+   "🔔"
+  ],
+  [
+   "Ordonează: 1. „Da! Unde mergem?” 2. „Vrei să ne jucăm după ore?” 3. „În parcul de lângă școală.”",
+   "2, 1, 3",
+   [
+    "1, 2, 3",
+    "3, 1, 2",
+    "2, 3, 1"
+   ],
+   "Invitație, răspuns cu întrebare, apoi răspuns.",
+   "🔢"
+  ],
+  [
+   "Ordonează: 1. „Pa, ne vedem mâine!” 2. „Bună! Ce faci?” 3. „Bine, mulțumesc! Tu?” 4. „Și eu bine!”",
+   "2, 3, 4, 1",
+   [
+    "1, 2, 3, 4",
+    "2, 4, 3, 1",
+    "3, 2, 4, 1"
+   ],
+   "Salut, răspuns, răspuns, rămas-bun.",
+   "🔢"
+  ],
+  [
+   "Ordonează: 1. „Ce s-a întâmplat?” 2. „Mi-am pierdut guma.” 3. „Ia-o pe a mea!”",
+   "1, 2, 3",
+   [
+    "2, 1, 3",
+    "3, 2, 1",
+    "1, 3, 2"
+   ],
+   "Întrebare, răspuns, ajutor.",
+   "🔢"
+  ],
+  [
+   "Ce greșeală e în dialog? „– Ai un animal? – Îmi place pizza.”",
+   "răspunsul nu e la întrebare",
+   [
+    "întrebarea e nepoliticoasă, nu e bună",
+    "nu există greșeală",
+    "răspunsul e prea lung"
+   ],
+   "Trebuia să spună dacă are un animal.",
+   "🍕"
+  ],
+  [
+   "Ce greșeală e în dialog? „– Cum a fost la școală? – Bine.”",
+   "răspunsul e prea scurt, nu spune ce s-a întâmplat",
+   [
+    "întrebarea e greșită, pentru că nu se întreabă așa ceva",
+    "nu e niciun salut",
+    "răspunsul e prea lung"
+   ],
+   "Un răspuns bun spune și ce s-a întâmplat.",
+   "🏫"
+  ],
+  [
+   "Ce greșeală e în dialog? „– Bună, sunt Ana! – ...” (Dan tace și pleacă)",
+   "Dan nu a răspuns la salut",
+   [
+    "Ana nu trebuia să salute deloc",
+    "nu există greșeală",
+    "Ana a vorbit prea mult"
+   ],
+   "În dialog răspundem.",
+   "🚶"
+  ],
+  [
+   "Ce răspunde politicos Mara la întrebarea „Ce face mama ta?”",
+   "Lucrează ca învățătoare la altă școală.",
+   [
+    "Ce te interesează pe tine ce face mama mea?",
+    "Nimic.",
+    "Nu-ți spun."
+   ],
+   "Răspundem politicos.",
+   "👩‍🏫"
+  ],
+  [
+   "Doamna întreabă: „Ce faceți voi în familie duminica?” Care e cel mai bun răspuns?",
+   "Duminica mergem toți la bunici și ne plimbăm.",
+   [
+    "Nimic special, gata, stăm și ne uităm la televizor.",
+    "Duminica.",
+    "Am un frate."
+   ],
+   "Răspuns complet, despre familie.",
+   "👨‍👩‍👧"
+  ],
+  [
+   "Care e o întrebare bună pentru un coleg ca să-l cunoști, NU ca să-l superi?",
+   "Care e jocul tău preferat?",
+   [
+    "De ce ai pantofi vechi și murdari?",
+    "De ce nu ai frați?",
+    "De ce ai luat notă mică?"
+   ],
+   "Întrebăm despre lucruri plăcute.",
+   "🎲"
+  ],
+  [
+   "Care replică respectă rândul în dialog?",
+   "Am terminat. Acum spune tu!",
+   [
+    "Taci, vorbesc eu!",
+    "Nu te las să vorbești!",
+    "Eu, eu, eu!"
+   ],
+   "Dăm cuvântul celuilalt.",
+   "🔁"
+  ],
+  [
+   "Dan îi povestește tatălui: „Azi am luat un premiu la desen!” Ce poate întreba tatăl?",
+   "Ce ai desenat?",
+   [
+    "Ce mâncăm?",
+    "Ai făcut patul?",
+    "Unde e mașina?"
+   ],
+   "Întrebarea e despre premiu.",
+   "🏅"
+  ],
+  [
+   "Ce informație NU e potrivită să o spui oricui pe stradă?",
+   "adresa exactă a casei",
+   [
+    "numele școlii unde vrei să mergi la balet",
+    "culoarea preferată",
+    "animalul preferat"
+   ],
+   "Adresa o spunem doar oamenilor de încredere.",
+   "🏠"
+  ],
+  [
+   "Mama întreabă: „Te-a supărat cineva azi?” Ce e bine să faci?",
+   "să-i spun sincer ce s-a întâmplat",
+   [
+    "să ascund tot și să nu-i spun nimic mamei",
+    "să inventez",
+    "să mă supăr pe mama"
+   ],
+   "Familiei îi spunem adevărul.",
+   "💛"
+  ],
+  [
+   "Ce întrebi un coleg ca să afli despre familia lui?",
+   "Cu cine locuiești?",
+   [
+    "Ce ai la sport?",
+    "Ce culoare are penarul?",
+    "Cât e 2 + 3?"
+   ],
+   "Întrebarea e despre familie.",
+   "👨‍👩‍👧"
+  ],
+  [
+   "Care replică arată că ai ascultat ce a spus colegul despre vacanța la munte?",
+   "Ai văzut și urși acolo?",
+   [
+    "Eu am un tren electric.",
+    "Ce culoare are banca mea?",
+    "Mâine avem sport."
+   ],
+   "Întrebarea ține de munte.",
+   "🏔️"
+  ],
+  [
+   "Colegul spune: „Mi-e dor de bunicul meu, stă departe.” Ce răspuns e potrivit?",
+   "Poate îl suni diseară și îi povestești ce ai făcut.",
+   [
+    "Și ce dacă îți e dor, eu îl văd pe al meu în fiecare zi!",
+    "Nu mai fi trist!",
+    "Și ce?"
+   ],
+   "Răspundem cu blândețe.",
+   "📞"
+  ],
+  [
+   "Care pereche întrebare–răspuns se potrivește?",
+   "Ai frați? – Da, am o soră.",
+   [
+    "Ce oră îți place? – Am 7 ani.",
+    "Cum te cheamă? – Îmi place sportul.",
+    "Unde stai? – Am un câine."
+   ],
+   "Răspunsul e chiar la întrebare.",
+   "✅"
+  ],
+  [
+   "Care pereche întrebare–răspuns NU se potrivește?",
+   "Câți ani ai? – Stau la bloc.",
+   [
+    "Câți ani ai? – Am 7 ani.",
+    "Ce oră îți place? – Desenul.",
+    "Ai animale? – Am un pește."
+   ],
+   "Răspunsul despre bloc nu spune vârsta.",
+   "❌"
+  ],
+  [
+   "Care e cea mai potrivită întrebare înapoi după „Mie îmi place ora de sport.”?",
+   "Dar ție care oră îți place?",
+   [
+    "De ce îți place ție ora de sport?",
+    "Și?",
+    "Atât?"
+   ],
+   "Întoarcem întrebarea politicos.",
+   "💬"
+  ],
+  [
+   "Ce spui la începutul unui dialog cu doamna de la secretariat?",
+   "Bună ziua! Vă rog, unde este cabinetul medical?",
+   [
+    "Hei, unde e medicul, că am treabă cu el, zi-mi repede?",
+    "Zi-mi unde e!",
+    "Salut, frate!"
+   ],
+   "Salutăm și întrebăm politicos.",
+   "🏫"
+  ],
+  [
+   "Ce face un copil care poartă un dialog frumos cu familia la cină?",
+   "povestește despre ziua lui și îi întreabă și pe ceilalți",
+   [
+    "stă pe tabletă tot timpul mesei și nu vorbește cu nimeni",
+    "vorbește doar el",
+    "nu spune nimic"
+   ],
+   "Povestim și ascultăm.",
+   "🍽️"
+  ],
+  [
+   "Colegul spune: „Mâine e ziua mea!” Ce răspuns e cel mai potrivit?",
+   "Super! La mulți ani de mâine! Câți ani împlinești?",
+   [
+    "Și ce dacă e ziua ta, eu am avut-o luna trecută, gata.",
+    "Nu-mi pasă.",
+    "Și ce?"
+   ],
+   "Ne bucurăm și întrebăm.",
+   "🎂"
+  ],
+  [
+   "Ce informație despre tine poți spune la o prezentare în clasă?",
+   "Îmi place să citesc povești cu animale.",
+   [
+    "Știu parola telefonului mamei mele, pe de rost.",
+    "Unde ține tata cheile.",
+    "Cât câștigă părinții."
+   ],
+   "Spunem lucruri despre noi, nu secrete de familie.",
+   "📚"
+  ],
+  [
+   "În dialog e bine să întrebi și tu, nu doar să răspunzi.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Așa dialogul continuă.",
+   "✅"
+  ],
+  [
+   "Dialogul cu un coleg nou începe cu o ceartă.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Începe cu un salut și o întrebare.",
+   "❌"
+  ],
+  [
+   "„Dar tu?” este o întrebare care întoarce discuția spre celălalt.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Așa îi dăm și lui cuvântul.",
+   "🔁"
+  ],
+  [
+   "Un răspuns complet spune doar „Da” sau „Nu”.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Un răspuns complet adaugă informații.",
+   "❌"
+  ],
+  [
+   "Ce poți spune despre ziua ta la școală, folosind trei informații?",
+   "Am citit, am pictat și m-am jucat cu Ana.",
+   [
+    "Bine, nu știu, am fost și eu acolo, la școală.",
+    "Nu știu.",
+    "Am fost."
+   ],
+   "Trei lucruri făcute.",
+   "3️⃣"
+  ],
+  [
+   "Ce întrebare pui ca să afli despre activitatea preferată a unui coleg?",
+   "Ce faci cel mai des în timpul liber?",
+   [
+    "Unde stai și cum se numește strada ta?",
+    "Cum te cheamă?",
+    "Câți ani ai?"
+   ],
+   "Întrebăm despre timpul liber.",
+   "🎯"
+  ],
+  [
+   "Mama spune: „Azi am fost la medic.” Ce întrebare arată grijă?",
+   "Ești bine? Ce ți-a spus doamna doctor?",
+   [
+    "Mi-ai cumpărat ceva?",
+    "Ce mâncăm?",
+    "Pot să mă joc?"
+   ],
+   "Întrebăm cum se simte.",
+   "🩺"
+  ],
+  [
+   "Care e un răspuns sincer și politicos la „Îți place desenul meu?”",
+   "Îmi plac culorile, dar soarele aș fi vrut să fie mai mare.",
+   [
+    "E urât, nu știi să desenezi deloc, mai bine nu mai desena nimic!",
+    "Nu știu să desenezi.",
+    "Bleah!"
+   ],
+   "Spunem politicos părerea.",
+   "🎨"
+  ],
+  [
+   "Care replică e cea mai potrivită când vrei să afli de ce colegul a venit supărat?",
+   "Te văd supărat. Vrei să-mi spui ce s-a întâmplat?",
+   [
+    "Iar ești supărat? Ce ai, iar, de data asta? Nu mai fi așa!",
+    "Ce ai, iar?",
+    "Nu mai fi supărat!"
+   ],
+   "Întrebăm cu blândețe.",
+   "😟"
+  ],
+  [
+   "Ce întrebare continuă dialogul cu bunica despre copilăria ei?",
+   "Bunico, la ce școală ai învățat tu?",
+   [
+    "Bunico, unde e tableta?",
+    "Bunico, ce mâncăm?",
+    "Bunico, pot să plec?"
+   ],
+   "Întrebăm despre subiect.",
+   "👵"
+  ],
+  [
+   "Bipo spune: „Mie îmi place ora de citire.” Ce poți răspunde ca să continui dialogul?",
+   "Ce carte îți place cel mai mult?",
+   [
+    "Gata, mie nu-mi place să citesc.",
+    "Bine.",
+    "Ok."
+   ],
+   "Întrebarea continuă subiectul.",
+   "🤖"
+  ],
+  [
+   "Ce faci dacă în dialog colegul spune ceva ce nu ai înțeles?",
+   "îl rog să-mi explice din nou",
+   [
+    "dau din cap ca și cum aș fi înțeles",
+    "râd",
+    "schimb subiectul"
+   ],
+   "Cerem lămuriri.",
+   "❓"
+  ],
+  [
+   "Ce dialog e potrivit în pauză cu un coleg?",
+   "– Vrei să sărim coarda? – Da, hai!",
+   [
+    "– Dă-mi sandvișul! – Nu!",
+    "– Pleacă! – Pleacă tu!",
+    "– Ești rău! – Tu ești!"
+   ],
+   "Invitație și răspuns prietenos.",
+   "🪢"
+  ],
+  [
+   "Ce lipsește: „– Unde ai fost ieri? – ___ – Și ce ai văzut acolo?”",
+   "Am fost la muzeu cu clasa.",
+   [
+    "Am 7 ani.",
+    "Pa, mâine!",
+    "Îmi place verdele."
+   ],
+   "Răspunsul spune un loc, apoi urmează întrebarea despre el.",
+   "🏛️"
+  ],
+  [
+   "Care întrebare cere un răspuns mai lung decât „da” sau „nu”?",
+   "Ce ai făcut în pauză?",
+   [
+    "Ai fost și tu afară în pauză?",
+    "Ți-a plăcut?",
+    "Ai mâncat?"
+   ],
+   "Întrebarea „Ce?” cere detalii.",
+   "❓"
+  ],
+  [
+   "Care replică arată că îi respecți părerea colegului, chiar dacă nu ești de acord?",
+   "Înțeleg. Eu prefer altceva, dar e bine că îți place.",
+   [
+    "Greșești total, doar eu am dreptate în toate și oricând!",
+    "Ce prostie!",
+    "Doar eu am dreptate!"
+   ],
+   "Respectăm părerea celuilalt.",
+   "🤝"
+  ],
+  [
+   "Ce întrebare îi pui doamnei învățătoare ca să afli despre excursie?",
+   "Vă rog, unde mergem în excursie?",
+   [
+    "Unde mergem, mă?",
+    "Zi unde mergem!",
+    "Excursia?"
+   ],
+   "Întrebăm politicos.",
+   "🚌"
+  ],
+  [
+   "Mama spune: „Mâine vine mătușa ta.” Ce întrebare continuă dialogul?",
+   "Vine și verișoara mea cu ea?",
+   [
+    "Ce am la sport?",
+    "Unde e mingea?",
+    "Pot să dorm?"
+   ],
+   "Întrebarea ține de vizita mătușii.",
+   "👩"
+  ],
+  [
+   "Ordonează: 1. „Mulțumesc, și eu sunt bine!” 2. „Bună ziua, doamnă! Cum vă simțiți?” 3. „Bine, mulțumesc! Dar tu?”",
+   "2, 3, 1",
+   [
+    "1, 2, 3",
+    "3, 2, 1",
+    "2, 1, 3"
+   ],
+   "Salut cu întrebare, răspuns cu întrebare, răspuns.",
+   "🔢"
+  ]
+ ]
+}

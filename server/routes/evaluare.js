@@ -15,7 +15,7 @@ function clasa(req, id = req.params.id) {
   return cls;
 }
 function testul(req) {
-  const h = one("SELECT * FROM homework WHERE id = ? AND kind = 'test'", Number(req.params.id));
+  const h = one("SELECT * FROM homework WHERE id = ? AND kind = 'test' AND json_extract(options, '$.ir') IS NULL", Number(req.params.id));
   if (!h) throw new HttpError(404, 'Testul nu există.');
   clasa(req, h.class_id);
   return h;

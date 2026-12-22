@@ -1,0 +1,1862 @@
+{
+ "id": "1-romana-literele-l-s",
+ "titlu": "Literele L l și S s",
+ "clasa": 1,
+ "materie": "romana",
+ "usor": [
+  [
+   "Ce literă mică se potrivește cu L mare?",
+   "l",
+   [
+    "i",
+    "t",
+    "s"
+   ],
+   "L mic e un bețișor drept, fără punct."
+  ],
+  [
+   "Ce literă mică se potrivește cu S mare?",
+   "s",
+   [
+    "z",
+    "c",
+    "ș"
+   ],
+   "S mare și s mic au aceeași formă, cu două curbe."
+  ],
+  [
+   "Ce literă mare se potrivește cu l mic?",
+   "L",
+   [
+    "I",
+    "T",
+    "J"
+   ],
+   "l mic are perechea L mare."
+  ],
+  [
+   "Ce literă mare se potrivește cu s mic?",
+   "S",
+   [
+    "Z",
+    "C",
+    "Ș"
+   ],
+   "s mic are perechea S mare."
+  ],
+  [
+   "Care literă mică este doar un bețișor drept?",
+   "l",
+   [
+    "i",
+    "t",
+    "s"
+   ],
+   "l mic e un bețișor drept, fără punct."
+  ],
+  [
+   "Care literă este unduită, ca un drum cu două curbe?",
+   "S",
+   [
+    "L",
+    "Z",
+    "C"
+   ],
+   "S are două curbe."
+  ],
+  [
+   "Prin ce se deosebește l mic de i mic?",
+   "i are punct, l nu are",
+   [
+    "l are punct, i nu are",
+    "l e rotund",
+    "nu se deosebesc"
+   ],
+   "l mic e un bețișor fără punct, i mic are punct."
+  ],
+  [
+   "Cu ce literă începe cuvântul „leu”?",
+   "L",
+   [
+    "I",
+    "T",
+    "N"
+   ],
+   "leu începe cu sunetul l.",
+   "🦁"
+  ],
+  [
+   "Ce silabă formăm din sunetele s și o?",
+   "so",
+   [
+    "os",
+    "su",
+    "lo"
+   ],
+   "Citim întâi s, apoi o: so."
+  ],
+  [
+   "Ce silabă formăm din sunetele l și u?",
+   "lu",
+   [
+    "ul",
+    "la",
+    "su"
+   ],
+   "Citim întâi l, apoi u: lu."
+  ],
+  [
+   "Ce cuvânt scrie pe cartonaș: sa-re?",
+   "sare",
+   [
+    "masă",
+    "lună",
+    "are"
+   ],
+   "sa-re: sare."
+  ],
+  [
+   "Care cuvânt începe cu litera L: lună, nas sau masă?",
+   "lună",
+   [
+    "nas",
+    "masă",
+    "casă"
+   ],
+   "lu-nă începe cu l.",
+   "🌙"
+  ],
+  [
+   "L mic de tipar este un bețișor drept.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Da, l mic e un bețișor drept."
+  ],
+  [
+   "S mare și s mic au forme diferite.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "S mare și s mic au aceeași formă; s e doar mai mic."
+  ],
+  [
+   "Cu ce literă începe cuvântul „sac”?",
+   "S",
+   [
+    "Z",
+    "Ș",
+    "R"
+   ],
+   "Spune rar „sac”: primul sunet este s, scris cu litera S."
+  ],
+  [
+   "Cu ce literă începe cuvântul „lună”?",
+   "L",
+   [
+    "R",
+    "N",
+    "T"
+   ],
+   "Spune rar „lună”: primul sunet este l, scris cu litera L.",
+   "🌙"
+  ],
+  [
+   "Cu ce literă începe cuvântul „lingură”?",
+   "L",
+   [
+    "N",
+    "T",
+    "I"
+   ],
+   "Spune rar „lingură”: primul sunet este l, scris cu litera L.",
+   "🥄"
+  ],
+  [
+   "Cu ce literă începe cuvântul „lac”?",
+   "L",
+   [
+    "I",
+    "T",
+    "R"
+   ],
+   "Spune rar „lac”: primul sunet este l, scris cu litera L."
+  ],
+  [
+   "Cu ce literă începe cuvântul „lalele”?",
+   "L",
+   [
+    "T",
+    "R",
+    "I"
+   ],
+   "Spune rar „lalele”: primul sunet este l, scris cu litera L.",
+   "🌷"
+  ],
+  [
+   "Cu ce literă începe cuvântul „lapte”?",
+   "L",
+   [
+    "N",
+    "R",
+    "I"
+   ],
+   "Spune rar „lapte”: primul sunet este l, scris cu litera L.",
+   "🥛"
+  ],
+  [
+   "Cu ce literă începe cuvântul „lemn”?",
+   "L",
+   [
+    "T",
+    "I",
+    "R"
+   ],
+   "Spune rar „lemn”: primul sunet este l, scris cu litera L."
+  ],
+  [
+   "Cu ce literă începe cuvântul „Sorin”?",
+   "S",
+   [
+    "Ș",
+    "R",
+    "Z"
+   ],
+   "Spune rar „Sorin”: primul sunet este s, scris cu litera S."
+  ],
+  [
+   "Cu ce literă începe cuvântul „lup”?",
+   "L",
+   [
+    "N",
+    "I",
+    "T"
+   ],
+   "Spune rar „lup”: primul sunet este l, scris cu litera L.",
+   "🐺"
+  ],
+  [
+   "Cu ce literă începe cuvântul „sare”?",
+   "S",
+   [
+    "Z",
+    "Ș",
+    "C"
+   ],
+   "Spune rar „sare”: primul sunet este s, scris cu litera S."
+  ],
+  [
+   "Cu ce literă începe cuvântul „sanie”?",
+   "S",
+   [
+    "Ș",
+    "Z",
+    "R"
+   ],
+   "Spune rar „sanie”: primul sunet este s, scris cu litera S.",
+   "🛷"
+  ],
+  [
+   "Cu ce literă începe cuvântul „soare”?",
+   "S",
+   [
+    "R",
+    "Ș",
+    "C"
+   ],
+   "Spune rar „soare”: primul sunet este s, scris cu litera S.",
+   "☀️"
+  ],
+  [
+   "Cu ce literă începe cuvântul „lămâie”?",
+   "L",
+   [
+    "R",
+    "I",
+    "T"
+   ],
+   "Spune rar „lămâie”: primul sunet este l, scris cu litera L.",
+   "🍋"
+  ],
+  [
+   "Cu ce literă începe cuvântul „salam”?",
+   "S",
+   [
+    "Z",
+    "Ș",
+    "C"
+   ],
+   "Spune rar „salam”: primul sunet este s, scris cu litera S."
+  ],
+  [
+   "Ce sunete auzi în silaba „si”?",
+   "s și i",
+   [
+    "i și s",
+    "s și a",
+    "z și i"
+   ],
+   "În silaba „si” auzim întâi s, apoi i."
+  ],
+  [
+   "Ce sunete auzi în silaba „să”?",
+   "s și ă",
+   [
+    "ă și s",
+    "s și i",
+    "z și ă"
+   ],
+   "În silaba „să” auzim întâi s, apoi ă."
+  ],
+  [
+   "Ce silabă formăm din sunetele l și e?",
+   "le",
+   [
+    "el",
+    "lo",
+    "ne"
+   ],
+   "Citim întâi l, apoi e: le."
+  ],
+  [
+   "Ce silabă formăm din sunetele s și e?",
+   "se",
+   [
+    "es",
+    "su",
+    "re"
+   ],
+   "Citim întâi s, apoi e: se."
+  ],
+  [
+   "Ce silabă formăm din sunetele s și a?",
+   "sa",
+   [
+    "as",
+    "su",
+    "ra"
+   ],
+   "Citim întâi s, apoi a: sa."
+  ],
+  [
+   "Ce sunete auzi în silaba „lu”?",
+   "l și u",
+   [
+    "u și l",
+    "l și i",
+    "t și u"
+   ],
+   "În silaba „lu” auzim întâi l, apoi u."
+  ],
+  [
+   "Ce sunete auzi în silaba „sa”?",
+   "s și a",
+   [
+    "a și s",
+    "s și u",
+    "r și a"
+   ],
+   "În silaba „sa” auzim întâi s, apoi a."
+  ],
+  [
+   "Ce silabă formăm din sunetele l și o?",
+   "lo",
+   [
+    "ol",
+    "li",
+    "no"
+   ],
+   "Citim întâi l, apoi o: lo."
+  ],
+  [
+   "Care cuvânt începe cu litera L?",
+   "lapte",
+   [
+    "nor",
+    "nas",
+    "salam"
+   ],
+   "„lapte” începe cu l."
+  ],
+  [
+   "Care cuvânt începe cu sunetul s?",
+   "sat",
+   [
+    "urs",
+    "pasăre",
+    "nisip"
+   ],
+   "„sat” începe cu s."
+  ],
+  [
+   "Care cuvânt începe cu litera L?",
+   "lemn",
+   [
+    "salam",
+    "elefant",
+    "mine"
+   ],
+   "„lemn” începe cu l."
+  ],
+  [
+   "Care cuvânt începe cu litera S?",
+   "salam",
+   [
+    "lac",
+    "rață",
+    "urs"
+   ],
+   "„salam” începe cu s."
+  ],
+  [
+   "Care dintre aceste cuvinte începe cu litera S?",
+   "sare",
+   [
+    "nas",
+    "ac",
+    "rac"
+   ],
+   "„sare” începe cu s."
+  ],
+  [
+   "Care cuvânt începe cu sunetul l?",
+   "lalele",
+   [
+    "sat",
+    "Ana",
+    "colac"
+   ],
+   "„lalele” începe cu l."
+  ],
+  [
+   "Care cuvânt începe cu litera S?",
+   "soare",
+   [
+    "rac",
+    "nas",
+    "arc"
+   ],
+   "„soare” începe cu s."
+  ],
+  [
+   "Care dintre aceste cuvinte începe cu litera L?",
+   "lingură",
+   [
+    "balon",
+    "cană",
+    "casă"
+   ],
+   "„lingură” începe cu l."
+  ],
+  [
+   "🎈 Ce literă lipsește: ba_on?",
+   "l",
+   [
+    "i",
+    "n",
+    "t"
+   ],
+   "Cuvântul este „balon”: lipsește litera l.",
+   "🎈"
+  ],
+  [
+   "🐌 Ce literă lipsește: me_c?",
+   "l",
+   [
+    "i",
+    "r",
+    "n"
+   ],
+   "Cuvântul este „melc”: lipsește litera l.",
+   "🐌"
+  ],
+  [
+   "🥄 Ce literă lipsește: _ingură?",
+   "l",
+   [
+    "t",
+    "i",
+    "n"
+   ],
+   "Cuvântul este „lingură”: lipsește litera l.",
+   "🥄"
+  ],
+  [
+   "🥛 Ce literă lipsește: _apte?",
+   "l",
+   [
+    "n",
+    "t",
+    "i"
+   ],
+   "Cuvântul este „lapte”: lipsește litera l.",
+   "🥛"
+  ],
+  [
+   "🦴 Ce literă lipsește: o_?",
+   "s",
+   [
+    "ș",
+    "c",
+    "z"
+   ],
+   "Cuvântul este „os”: lipsește litera s.",
+   "🦴"
+  ],
+  [
+   "🍋 Ce literă lipsește: _ămâie?",
+   "l",
+   [
+    "t",
+    "i",
+    "r"
+   ],
+   "Cuvântul este „lămâie”: lipsește litera l.",
+   "🍋"
+  ],
+  [
+   "🛷 Ce literă lipsește: _anie?",
+   "s",
+   [
+    "c",
+    "z",
+    "ș"
+   ],
+   "Cuvântul este „sanie”: lipsește litera s.",
+   "🛷"
+  ],
+  [
+   "🐘 Ce literă lipsește: e_efant?",
+   "l",
+   [
+    "n",
+    "r",
+    "t"
+   ],
+   "Cuvântul este „elefant”: lipsește litera l.",
+   "🐘"
+  ],
+  [
+   "Citește silabele: lu-nă. Ce cuvânt obții?",
+   "lună",
+   [
+    "nălu",
+    "sare",
+    "masă"
+   ],
+   "Lipim silabele: lu-nă, adică „lună”."
+  ],
+  [
+   "Citește silabele: sa-re. Ce cuvânt obții?",
+   "sare",
+   [
+    "resa",
+    "lalele",
+    "sanie"
+   ],
+   "Lipim silabele: sa-re, adică „sare”."
+  ],
+  [
+   "Citește silabele: la-le-le. Ce cuvânt obții?",
+   "lalele",
+   [
+    "lelela",
+    "soare",
+    "sare"
+   ],
+   "Lipim silabele: la-le-le, adică „lalele”."
+  ],
+  [
+   "Citește silabele: So-rin. Ce cuvânt obții?",
+   "Sorin",
+   [
+    "masă",
+    "sare",
+    "lună"
+   ],
+   "Lipim silabele: So-rin, adică „Sorin”."
+  ],
+  [
+   "Citește silabele: sa-ni-e. Ce cuvânt obții?",
+   "sanie",
+   [
+    "enisa",
+    "casă",
+    "salam"
+   ],
+   "Lipim silabele: sa-ni-e, adică „sanie”."
+  ],
+  [
+   "Citește silabele: co-lac. Ce cuvânt obții?",
+   "colac",
+   [
+    "lacco",
+    "lună",
+    "masă"
+   ],
+   "Lipim silabele: co-lac, adică „colac”."
+  ],
+  [
+   "Adevărat sau fals? Cuvântul „sac” începe cu sunetul l.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "„sac” începe cu s, nu cu l."
+  ],
+  [
+   "Adevărat sau fals? Cuvântul „lămâie” începe cu sunetul s.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "„lămâie” începe cu l, nu cu s.",
+   "🍋"
+  ]
+ ],
+ "normal": [
+  [
+   "Citește: „Sorin are un cal mic.” Ce are Sorin?",
+   "un cal",
+   [
+    "un lac",
+    "o casă",
+    "un nas"
+   ],
+   "Sorin are un cal mic.",
+   "🐴"
+  ],
+  [
+   "Citește: „Sorin are un cal mic.” Cum este calul?",
+   "mic",
+   [
+    "mare",
+    "alb",
+    "rapid"
+   ],
+   "Sorin are un cal mic."
+  ],
+  [
+   "Citește: „Ela are o casă mare.” Ce are Ela?",
+   "o casă",
+   [
+    "un cal",
+    "o masă",
+    "un lac"
+   ],
+   "Ela are o casă mare.",
+   "🏠"
+  ],
+  [
+   "Citește: „Ela are o casă mare.” Cum este casa?",
+   "mare",
+   [
+    "mică",
+    "nouă",
+    "albă"
+   ],
+   "Ela are o casă mare."
+  ],
+  [
+   "Câte cuvinte are propoziția „Sorin are un cal mic.”?",
+   "cinci",
+   [
+    "patru",
+    "șase",
+    "trei"
+   ],
+   "Sorin, are, un, cal, mic: cinci cuvinte."
+  ],
+  [
+   "Cine are o casă mare?",
+   "Ela",
+   [
+    "Sorin",
+    "Ana",
+    "mama"
+   ],
+   "Ela are o casă mare."
+  ],
+  [
+   "Cu ce literă începe numele „Sorin”?",
+   "S mare",
+   [
+    "s mic",
+    "Z mare",
+    "C mare"
+   ],
+   "Numele încep cu literă mare."
+  ],
+  [
+   "Unde auzi sunetul s în cuvântul „masă”?",
+   "în mijloc",
+   [
+    "la început",
+    "la sfârșit",
+    "nu se aude"
+   ],
+   "ma-să: s se aude în mijloc.",
+   "🍽️"
+  ],
+  [
+   "Unde auzi sunetul l în cuvântul „balon”?",
+   "în mijloc",
+   [
+    "la început",
+    "la sfârșit",
+    "nu se aude"
+   ],
+   "ba-lon: l se aude în mijloc.",
+   "🎈"
+  ],
+  [
+   "Cu ce sunet se termină cuvântul „ananas”?",
+   "s",
+   [
+    "n",
+    "a",
+    "z"
+   ],
+   "a-na-nas se termină cu s.",
+   "🍍"
+  ],
+  [
+   "Ce cuvânt obții dacă schimbi s din „sac” cu l?",
+   "lac",
+   [
+    "rac",
+    "mac",
+    "cal"
+   ],
+   "sac devine lac."
+  ],
+  [
+   "Ce cuvânt obții dacă schimbi l din „lac” cu s?",
+   "sac",
+   [
+    "rac",
+    "mac",
+    "arc"
+   ],
+   "lac devine sac."
+  ],
+  [
+   "Ce silabă lipsește: lu-__ (o vezi noaptea pe cer)?",
+   "nă",
+   [
+    "na",
+    "ne",
+    "mă"
+   ],
+   "Cuvântul este lu-nă.",
+   "🌙"
+  ],
+  [
+   "Ce silabă lipsește: in-su-__?",
+   "lă",
+   [
+    "la",
+    "le",
+    "să"
+   ],
+   "Cuvântul este in-su-lă.",
+   "🏝️"
+  ],
+  [
+   "Unde auzi sunetul l în cuvântul „insulă”?",
+   "în mijloc",
+   [
+    "la început",
+    "la sfârșit",
+    "nu se aude"
+   ],
+   "Spune rar „insulă”: sunetul l se aude în mijloc.",
+   "🏝️"
+  ],
+  [
+   "Unde auzi sunetul s în cuvântul „sac”?",
+   "la început",
+   [
+    "în mijloc",
+    "la sfârșit",
+    "nu se aude"
+   ],
+   "Spune rar „sac”: sunetul s se aude la început."
+  ],
+  [
+   "Unde auzi sunetul s în cuvântul „sanie”?",
+   "la început",
+   [
+    "în mijloc",
+    "la sfârșit",
+    "nu se aude"
+   ],
+   "Spune rar „sanie”: sunetul s se aude la început.",
+   "🛷"
+  ],
+  [
+   "Unde auzi sunetul l în cuvântul „lămâie”?",
+   "la început",
+   [
+    "în mijloc",
+    "la sfârșit",
+    "nu se aude"
+   ],
+   "Spune rar „lămâie”: sunetul l se aude la început.",
+   "🍋"
+  ],
+  [
+   "Unde auzi sunetul l în cuvântul „lingură”?",
+   "la început",
+   [
+    "în mijloc",
+    "la sfârșit",
+    "nu se aude"
+   ],
+   "Spune rar „lingură”: sunetul l se aude la început.",
+   "🥄"
+  ],
+  [
+   "Unde auzi sunetul s în cuvântul „casă”?",
+   "în mijloc",
+   [
+    "la început",
+    "la sfârșit",
+    "nu se aude"
+   ],
+   "Spune rar „casă”: sunetul s se aude în mijloc.",
+   "🏠"
+  ],
+  [
+   "Unde auzi sunetul s în cuvântul „urs”?",
+   "la sfârșit",
+   [
+    "la început",
+    "în mijloc",
+    "nu se aude"
+   ],
+   "Spune rar „urs”: sunetul s se aude la sfârșit.",
+   "🐻"
+  ],
+  [
+   "Unde auzi sunetul s în cuvântul „soare”?",
+   "la început",
+   [
+    "în mijloc",
+    "la sfârșit",
+    "nu se aude"
+   ],
+   "Spune rar „soare”: sunetul s se aude la început.",
+   "☀️"
+  ],
+  [
+   "Unde auzi sunetul l în cuvântul „elefant”?",
+   "în mijloc",
+   [
+    "la început",
+    "la sfârșit",
+    "nu se aude"
+   ],
+   "Spune rar „elefant”: sunetul l se aude în mijloc.",
+   "🐘"
+  ],
+  [
+   "Unde auzi sunetul s în cuvântul „Sorin”?",
+   "la început",
+   [
+    "în mijloc",
+    "la sfârșit",
+    "nu se aude"
+   ],
+   "Spune rar „Sorin”: sunetul s se aude la început."
+  ],
+  [
+   "Unde auzi sunetul s în cuvântul „nisip”?",
+   "în mijloc",
+   [
+    "la început",
+    "la sfârșit",
+    "nu se aude"
+   ],
+   "Spune rar „nisip”: sunetul s se aude în mijloc."
+  ],
+  [
+   "Unde auzi sunetul l în cuvântul „lună”?",
+   "la început",
+   [
+    "în mijloc",
+    "la sfârșit",
+    "nu se aude"
+   ],
+   "Spune rar „lună”: sunetul l se aude la început.",
+   "🌙"
+  ],
+  [
+   "Unde auzi sunetul l în cuvântul „fotbal”?",
+   "la sfârșit",
+   [
+    "la început",
+    "în mijloc",
+    "nu se aude"
+   ],
+   "Spune rar „fotbal”: sunetul l se aude la sfârșit.",
+   "⚽"
+  ],
+  [
+   "Unde auzi sunetul s în cuvântul „sat”?",
+   "la început",
+   [
+    "în mijloc",
+    "la sfârșit",
+    "nu se aude"
+   ],
+   "Spune rar „sat”: sunetul s se aude la început."
+  ],
+  [
+   "Cu ce sunet se termină cuvântul „os”?",
+   "s",
+   [
+    "ș",
+    "r",
+    "z"
+   ],
+   "Spune rar „os” și ascultă ultimul sunet: s.",
+   "🦴"
+  ],
+  [
+   "Cu ce sunet se termină cuvântul „nas”?",
+   "s",
+   [
+    "z",
+    "r",
+    "c"
+   ],
+   "Spune rar „nas” și ascultă ultimul sunet: s.",
+   "👃"
+  ],
+  [
+   "Cu ce sunet se termină cuvântul „vas”?",
+   "s",
+   [
+    "z",
+    "ș",
+    "c"
+   ],
+   "Spune rar „vas” și ascultă ultimul sunet: s.",
+   "🏺"
+  ],
+  [
+   "Cu ce sunet se termină cuvântul „urs”?",
+   "s",
+   [
+    "z",
+    "r",
+    "ș"
+   ],
+   "Spune rar „urs” și ascultă ultimul sunet: s.",
+   "🐻"
+  ],
+  [
+   "Cu ce sunet se termină cuvântul „fotbal”?",
+   "l",
+   [
+    "i",
+    "r",
+    "n"
+   ],
+   "Spune rar „fotbal” și ascultă ultimul sunet: l.",
+   "⚽"
+  ],
+  [
+   "Cu ce sunet se termină cuvântul „bol”?",
+   "l",
+   [
+    "n",
+    "i",
+    "r"
+   ],
+   "Spune rar „bol” și ascultă ultimul sunet: l.",
+   "🥣"
+  ],
+  [
+   "Care cuvânt are litera l?",
+   "leu",
+   [
+    "Ana",
+    "cană",
+    "nas"
+   ],
+   "Litera l se află în „leu”."
+  ],
+  [
+   "În care cuvânt se află litera s?",
+   "soare",
+   [
+    "cal",
+    "bol",
+    "rață"
+   ],
+   "Litera s se află în „soare”."
+  ],
+  [
+   "Care cuvânt are litera l?",
+   "insulă",
+   [
+    "rață",
+    "oră",
+    "mama"
+   ],
+   "Litera l se află în „insulă”."
+  ],
+  [
+   "În care cuvânt găsești litera l?",
+   "colac",
+   [
+    "rață",
+    "sac",
+    "urs"
+   ],
+   "Litera l se află în „colac”."
+  ],
+  [
+   "În care cuvânt se află litera l?",
+   "lună",
+   [
+    "oră",
+    "nume",
+    "sanie"
+   ],
+   "Litera l se află în „lună”."
+  ],
+  [
+   "În care cuvânt găsești litera l?",
+   "lac",
+   [
+    "rac",
+    "oră",
+    "nisip"
+   ],
+   "Litera l se află în „lac”."
+  ],
+  [
+   "Câte silabe are cuvântul „supă”?",
+   "două",
+   [
+    "una",
+    "trei",
+    "patru"
+   ],
+   "Bate din palme: su-pă. Are două silabe.",
+   "🍲"
+  ],
+  [
+   "Câte silabe are cuvântul „colac”?",
+   "două",
+   [
+    "una",
+    "trei",
+    "patru"
+   ],
+   "Bate din palme: co-lac. Are două silabe."
+  ],
+  [
+   "Câte silabe are cuvântul „bol”?",
+   "una",
+   [
+    "două",
+    "trei",
+    "patru"
+   ],
+   "Bate din palme: bol. Are o singură silabă.",
+   "🥣"
+  ],
+  [
+   "Câte silabe are cuvântul „sare”?",
+   "două",
+   [
+    "una",
+    "trei",
+    "patru"
+   ],
+   "Bate din palme: sa-re. Are două silabe."
+  ],
+  [
+   "Câte silabe are cuvântul „cal”?",
+   "una",
+   [
+    "două",
+    "trei",
+    "patru"
+   ],
+   "Bate din palme: cal. Are o singură silabă.",
+   "🐴"
+  ],
+  [
+   "Câte silabe are cuvântul „masă”?",
+   "două",
+   [
+    "una",
+    "trei",
+    "patru"
+   ],
+   "Bate din palme: ma-să. Are două silabe.",
+   "🍽️"
+  ],
+  [
+   "Câte silabe are cuvântul „soare”?",
+   "două",
+   [
+    "una",
+    "trei",
+    "patru"
+   ],
+   "Bate din palme: soa-re. Are două silabe.",
+   "☀️"
+  ],
+  [
+   "Câte silabe are cuvântul „elefant”?",
+   "trei",
+   [
+    "două",
+    "patru",
+    "una"
+   ],
+   "Bate din palme: e-le-fant. Are trei silabe.",
+   "🐘"
+  ],
+  [
+   "Care este prima silabă a cuvântului „lămâie”?",
+   "lă",
+   [
+    "l",
+    "ăl",
+    "lămâ"
+   ],
+   "Despărțim: lă-mâ-ie. Prima silabă este „lă”.",
+   "🍋"
+  ],
+  [
+   "Care este prima silabă a cuvântului „nisip”?",
+   "ni",
+   [
+    "n",
+    "in",
+    "nis"
+   ],
+   "Despărțim: ni-sip. Prima silabă este „ni”."
+  ],
+  [
+   "Care este prima silabă a cuvântului „lingură”?",
+   "lin",
+   [
+    "ră",
+    "ling",
+    "gu"
+   ],
+   "Despărțim: lin-gu-ră. Prima silabă este „lin”.",
+   "🥄"
+  ],
+  [
+   "Care este prima silabă a cuvântului „fotbal”?",
+   "fot",
+   [
+    "tof",
+    "bal",
+    "fo"
+   ],
+   "Despărțim: fot-bal. Prima silabă este „fot”.",
+   "⚽"
+  ],
+  [
+   "Care este prima silabă a cuvântului „Sorin”?",
+   "So",
+   [
+    "S",
+    "rin",
+    "Sor"
+   ],
+   "Despărțim: So-rin. Prima silabă este „So”."
+  ],
+  [
+   "Care este prima silabă a cuvântului „colac”?",
+   "co",
+   [
+    "lac",
+    "oc",
+    "col"
+   ],
+   "Despărțim: co-lac. Prima silabă este „co”."
+  ],
+  [
+   "🏺 Ce literă lipsește: va_?",
+   "s",
+   [
+    "z",
+    "ș",
+    "r"
+   ],
+   "Cuvântul este „vas”: lipsește litera s.",
+   "🏺"
+  ],
+  [
+   "🐦 Ce literă lipsește: pa_ăre?",
+   "s",
+   [
+    "c",
+    "z",
+    "ș"
+   ],
+   "Cuvântul este „pasăre”: lipsește litera s.",
+   "🐦"
+  ],
+  [
+   "🏝️ Ce literă lipsește: insu_ă?",
+   "l",
+   [
+    "i",
+    "n",
+    "r"
+   ],
+   "Cuvântul este „insulă”: lipsește litera l.",
+   "🏝️"
+  ],
+  [
+   "🥣 Ce literă lipsește: bo_?",
+   "l",
+   [
+    "i",
+    "r",
+    "t"
+   ],
+   "Cuvântul este „bol”: lipsește litera l.",
+   "🥣"
+  ],
+  [
+   "Citește silabele: in-su-lă. Ce cuvânt obții?",
+   "insulă",
+   [
+    "lăsuin",
+    "salam",
+    "Ela"
+   ],
+   "Lipim silabele: in-su-lă, adică „insulă”."
+  ],
+  [
+   "Citește silabele: E-la. Ce cuvânt obții?",
+   "Ela",
+   [
+    "insulă",
+    "lună",
+    "sanie"
+   ],
+   "Lipim silabele: E-la, adică „Ela”."
+  ],
+  [
+   "Citește silabele: ca-să. Ce cuvânt obții?",
+   "casă",
+   [
+    "săca",
+    "masă",
+    "lună"
+   ],
+   "Lipim silabele: ca-să, adică „casă”."
+  ],
+  [
+   "Citește silabele: ma-să. Ce cuvânt obții?",
+   "masă",
+   [
+    "săma",
+    "colac",
+    "lună"
+   ],
+   "Lipim silabele: ma-să, adică „masă”."
+  ]
+ ],
+ "greu": [
+  [
+   "Ce cuvânt obții dacă scoți sunetul s din „sare”?",
+   "are",
+   [
+    "ar",
+    "sar",
+    "re"
+   ],
+   "Fără s, sare devine are."
+  ],
+  [
+   "Ce cuvânt obții dacă adaugi s în fața lui „are”?",
+   "sare",
+   [
+    "mare",
+    "rare",
+    "ares"
+   ],
+   "s + are = sare."
+  ],
+  [
+   "Ce cuvânt obții dacă citești „cal” de la coadă la cap?",
+   "lac",
+   [
+    "cal",
+    "sac",
+    "alc"
+   ],
+   "c-a-l citit invers: l-a-c."
+  ],
+  [
+   "Câte litere s are cuvântul „ananas”?",
+   "una",
+   [
+    "două",
+    "trei",
+    "niciuna"
+   ],
+   "a-n-a-n-a-s: un singur s."
+  ],
+  [
+   "Câte litere l are cuvântul „lalele”?",
+   "trei",
+   [
+    "două",
+    "patru",
+    "una"
+   ],
+   "l-a-l-e-l-e: trei de l.",
+   "🌷"
+  ],
+  [
+   "Câte cuvinte din „Sorin are un cal mic.” au sunetul s?",
+   "unul",
+   [
+    "două",
+    "trei",
+    "niciunul"
+   ],
+   "Doar Sorin are sunetul s."
+  ],
+  [
+   "Câte cuvinte din „Ela are o casă mare.” au sunetul l?",
+   "unul",
+   [
+    "două",
+    "trei",
+    "niciunul"
+   ],
+   "Doar Ela are sunetul l."
+  ],
+  [
+   "Ce cuvânt lipsește: „Sorin are un ___ mic.” (un animal care necheză)",
+   "cal",
+   [
+    "lac",
+    "sac",
+    "nas"
+   ],
+   "Sorin are un cal mic.",
+   "🐴"
+  ],
+  [
+   "Ce cuvânt lipsește: „Ela are o ___ mare.” (aici locuim)",
+   "casă",
+   [
+    "masă",
+    "lună",
+    "sare"
+   ],
+   "Ela are o casă mare.",
+   "🏠"
+  ],
+  [
+   "Care cuvinte se deosebesc doar prin primul sunet?",
+   "casă și masă",
+   [
+    "lună și lac",
+    "cal și sac",
+    "sare și soare"
+   ],
+   "ca-să și ma-să diferă doar la început."
+  ],
+  [
+   "Care cuvânt are și sunetul l, și sunetul s?",
+   "insulă",
+   [
+    "lună",
+    "nas",
+    "casă"
+   ],
+   "in-su-lă are și s, și l.",
+   "🏝️"
+  ],
+  [
+   "Care cuvânt are și sunetul l, și sunetul s?",
+   "salam",
+   [
+    "sare",
+    "lac",
+    "masă"
+   ],
+   "sa-lam are și s, și l."
+  ],
+  [
+   "Care cuvânt NU începe cu sunetul l?",
+   "bol",
+   [
+    "lalele",
+    "leu",
+    "lapte"
+   ],
+   "„bol” nu începe cu l; celelalte da."
+  ],
+  [
+   "Care cuvânt NU începe cu sunetul s?",
+   "casă",
+   [
+    "Sorin",
+    "sare",
+    "sac"
+   ],
+   "„casă” nu începe cu s; celelalte da."
+  ],
+  [
+   "Care cuvânt NU începe cu sunetul s?",
+   "mama",
+   [
+    "sat",
+    "sanie",
+    "soare"
+   ],
+   "„mama” nu începe cu s; celelalte da."
+  ],
+  [
+   "Care cuvânt NU începe cu sunetul s?",
+   "bol",
+   [
+    "sac",
+    "sat",
+    "Sorin"
+   ],
+   "„bol” nu începe cu s; celelalte da."
+  ],
+  [
+   "Care cuvânt NU începe cu sunetul s?",
+   "cană",
+   [
+    "salam",
+    "supă",
+    "sare"
+   ],
+   "„cană” nu începe cu s; celelalte da."
+  ],
+  [
+   "Care cuvânt NU începe cu sunetul l?",
+   "Ana",
+   [
+    "lemn",
+    "leu",
+    "lingură"
+   ],
+   "„Ana” nu începe cu l; celelalte da."
+  ],
+  [
+   "Care cuvânt NU începe cu sunetul l?",
+   "sare",
+   [
+    "lac",
+    "lingură",
+    "leu"
+   ],
+   "„sare” nu începe cu l; celelalte da."
+  ],
+  [
+   "Care cuvânt NU începe cu sunetul l?",
+   "elefant",
+   [
+    "lingură",
+    "lămâie",
+    "lalele"
+   ],
+   "„elefant” nu începe cu l; celelalte da."
+  ],
+  [
+   "Care cuvânt NU începe cu sunetul l?",
+   "nucă",
+   [
+    "lac",
+    "lingură",
+    "lemn"
+   ],
+   "„nucă” nu începe cu l; celelalte da."
+  ],
+  [
+   "Așază silabele în ordine: e – sa – ni. Ce cuvânt obții?",
+   "sanie",
+   [
+    "niesa",
+    "enisa",
+    "esani"
+   ],
+   "Ordinea bună este sa-ni-e: „sanie”.",
+   "🛷"
+  ],
+  [
+   "Așază silabele în ordine: lac – co. Ce cuvânt obții?",
+   "colac",
+   [
+    "lacco",
+    "Ela",
+    "casă"
+   ],
+   "Ordinea bună este co-lac: „colac”."
+  ],
+  [
+   "Așază silabele în ordine: nă – lu. Ce cuvânt obții?",
+   "lună",
+   [
+    "nălu",
+    "sare",
+    "sanie"
+   ],
+   "Ordinea bună este lu-nă: „lună”.",
+   "🌙"
+  ],
+  [
+   "Așază silabele în ordine: să – ca. Ce cuvânt obții?",
+   "casă",
+   [
+    "săca",
+    "sanie",
+    "insulă"
+   ],
+   "Ordinea bună este ca-să: „casă”.",
+   "🏠"
+  ],
+  [
+   "Așază silabele în ordine: lam – sa. Ce cuvânt obții?",
+   "salam",
+   [
+    "lamsa",
+    "Ela",
+    "colac"
+   ],
+   "Ordinea bună este sa-lam: „salam”."
+  ],
+  [
+   "Așază silabele în ordine: re – sa. Ce cuvânt obții?",
+   "sare",
+   [
+    "resa",
+    "soare",
+    "masă"
+   ],
+   "Ordinea bună este sa-re: „sare”."
+  ],
+  [
+   "Așază silabele în ordine: le – le – la. Ce cuvânt obții?",
+   "lalele",
+   [
+    "lelale",
+    "lelela",
+    "masă"
+   ],
+   "Ordinea bună este la-le-le: „lalele”.",
+   "🌷"
+  ],
+  [
+   "Așază silabele în ordine: să – ma. Ce cuvânt obții?",
+   "masă",
+   [
+    "săma",
+    "casă",
+    "lună"
+   ],
+   "Ordinea bună este ma-să: „masă”.",
+   "🍽️"
+  ],
+  [
+   "Așază silabele în ordine: lă – su – in. Ce cuvânt obții?",
+   "insulă",
+   [
+    "suinlă",
+    "sulăin",
+    "lăinsu"
+   ],
+   "Ordinea bună este in-su-lă: „insulă”.",
+   "🏝️"
+  ],
+  [
+   "Așază silabele în ordine: re – soa. Ce cuvânt obții?",
+   "soare",
+   [
+    "resoa",
+    "insulă",
+    "salam"
+   ],
+   "Ordinea bună este soa-re: „soare”.",
+   "☀️"
+  ],
+  [
+   "Câte litere are cuvântul „nas”?",
+   "trei",
+   [
+    "două",
+    "patru",
+    "una"
+   ],
+   "Numărăm: n-a-s. Sunt trei litere.",
+   "👃"
+  ],
+  [
+   "Câte litere are cuvântul „cal”?",
+   "trei",
+   [
+    "două",
+    "patru",
+    "una"
+   ],
+   "Numărăm: c-a-l. Sunt trei litere.",
+   "🐴"
+  ],
+  [
+   "Câte litere are cuvântul „insulă”?",
+   "șase",
+   [
+    "cinci",
+    "șapte",
+    "patru"
+   ],
+   "Numărăm: i-n-s-u-l-ă. Sunt șase litere.",
+   "🏝️"
+  ],
+  [
+   "Câte litere are cuvântul „lemn”?",
+   "patru",
+   [
+    "trei",
+    "cinci",
+    "două"
+   ],
+   "Numărăm: l-e-m-n. Sunt patru litere."
+  ],
+  [
+   "Câte litere are cuvântul „lac”?",
+   "trei",
+   [
+    "două",
+    "patru",
+    "una"
+   ],
+   "Numărăm: l-a-c. Sunt trei litere."
+  ],
+  [
+   "Câte litere are cuvântul „bol”?",
+   "trei",
+   [
+    "două",
+    "patru",
+    "una"
+   ],
+   "Numărăm: b-o-l. Sunt trei litere.",
+   "🥣"
+  ],
+  [
+   "Câte litere are cuvântul „urs”?",
+   "trei",
+   [
+    "două",
+    "patru",
+    "una"
+   ],
+   "Numărăm: u-r-s. Sunt trei litere.",
+   "🐻"
+  ],
+  [
+   "Câte litere are cuvântul „lup”?",
+   "trei",
+   [
+    "două",
+    "patru",
+    "una"
+   ],
+   "Numărăm: l-u-p. Sunt trei litere.",
+   "🐺"
+  ],
+  [
+   "Unde auzi sunetul s în cuvântul „sare”?",
+   "la început",
+   [
+    "în mijloc",
+    "la sfârșit",
+    "nu se aude"
+   ],
+   "Spune rar „sare”: sunetul s se aude la început."
+  ],
+  [
+   "Unde auzi sunetul l în cuvântul „lapte”?",
+   "la început",
+   [
+    "în mijloc",
+    "la sfârșit",
+    "nu se aude"
+   ],
+   "Spune rar „lapte”: sunetul l se aude la început.",
+   "🥛"
+  ],
+  [
+   "Unde auzi sunetul l în cuvântul „melc”?",
+   "în mijloc",
+   [
+    "la început",
+    "la sfârșit",
+    "nu se aude"
+   ],
+   "Spune rar „melc”: sunetul l se aude în mijloc.",
+   "🐌"
+  ],
+  [
+   "Unde auzi sunetul l în cuvântul „leu”?",
+   "la început",
+   [
+    "în mijloc",
+    "la sfârșit",
+    "nu se aude"
+   ],
+   "Spune rar „leu”: sunetul l se aude la început.",
+   "🦁"
+  ],
+  [
+   "Unde auzi sunetul l în cuvântul „colac”?",
+   "în mijloc",
+   [
+    "la început",
+    "la sfârșit",
+    "nu se aude"
+   ],
+   "Spune rar „colac”: sunetul l se aude în mijloc."
+  ],
+  [
+   "Unde auzi sunetul l în cuvântul „bol”?",
+   "la sfârșit",
+   [
+    "la început",
+    "în mijloc",
+    "nu se aude"
+   ],
+   "Spune rar „bol”: sunetul l se aude la sfârșit.",
+   "🥣"
+  ],
+  [
+   "Adevărat sau fals? Cuvântul „melc” începe cu sunetul s.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "„melc” începe cu m, nu cu s.",
+   "🐌"
+  ],
+  [
+   "Adevărat sau fals? Cuvântul „casă” începe cu sunetul l.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "„casă” începe cu c, nu cu l.",
+   "🏠"
+  ],
+  [
+   "Care este prima silabă a cuvântului „balon”?",
+   "ba",
+   [
+    "ab",
+    "lon",
+    "bal"
+   ],
+   "Despărțim: ba-lon. Prima silabă este „ba”.",
+   "🎈"
+  ],
+  [
+   "Care este prima silabă a cuvântului „salam”?",
+   "sa",
+   [
+    "lam",
+    "s",
+    "as"
+   ],
+   "Despărțim: sa-lam. Prima silabă este „sa”."
+  ],
+  [
+   "Care este prima silabă a cuvântului „elefant”?",
+   "e",
+   [
+    "el",
+    "ele",
+    "ea"
+   ],
+   "Despărțim: e-le-fant. Prima silabă este „e”.",
+   "🐘"
+  ],
+  [
+   "Care cuvânt NU începe cu sunetul l?",
+   "fotbal",
+   [
+    "lună",
+    "lemn",
+    "lup"
+   ],
+   "„fotbal” nu începe cu l; celelalte da."
+  ],
+  [
+   "Câte litere are cuvântul „fotbal”?",
+   "șase",
+   [
+    "cinci",
+    "șapte",
+    "patru"
+   ],
+   "Numărăm: f-o-t-b-a-l. Sunt șase litere.",
+   "⚽"
+  ],
+  [
+   "Unde auzi sunetul s în cuvântul „vas”?",
+   "la sfârșit",
+   [
+    "la început",
+    "în mijloc",
+    "nu se aude"
+   ],
+   "Spune rar „vas”: sunetul s se aude la sfârșit.",
+   "🏺"
+  ],
+  [
+   "Adevărat sau fals? Cuvântul „vas” începe cu sunetul l.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "„vas” începe cu v, nu cu l.",
+   "🏺"
+  ],
+  [
+   "Care este prima silabă a cuvântului „lalele”?",
+   "la",
+   [
+    "al",
+    "l",
+    "le"
+   ],
+   "Despărțim: la-le-le. Prima silabă este „la”.",
+   "🌷"
+  ],
+  [
+   "Care cuvânt NU începe cu sunetul s?",
+   "colac",
+   [
+    "sare",
+    "sac",
+    "salam"
+   ],
+   "„colac” nu începe cu s; celelalte da."
+  ]
+ ]
+}

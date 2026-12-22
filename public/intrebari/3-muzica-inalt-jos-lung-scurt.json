@@ -1,0 +1,1826 @@
+{
+ "id": "3-muzica-inalt-jos-lung-scurt",
+ "titlu": "Sunete înalte și joase, lungi și scurte în cântece",
+ "clasa": 3,
+ "materie": "muzica",
+ "usor": [
+  [
+   "Ciripitul vrăbiei, „cip, cip!”, este un sunet…",
+   "înalt",
+   [
+    "jos",
+    "gros",
+    "lung"
+   ],
+   "Ciripitul e subțire, deci înalt.",
+   "🐦"
+  ],
+  [
+   "Mugetul vacii este un sunet…",
+   "jos",
+   [
+    "înalt",
+    "subțire",
+    "foarte scurt"
+   ],
+   "Mugetul e gros, deci jos.",
+   "🐄"
+  ],
+  [
+   "Dangătul clopotului mare din turn este un sunet…",
+   "jos",
+   [
+    "înalt",
+    "subțire",
+    "scurt"
+   ],
+   "Clopotul mare sună gros: daaang.",
+   "🔔"
+  ],
+  [
+   "Un sunet subțire se mai numește…",
+   "înalt",
+   [
+    "jos",
+    "lung",
+    "încet"
+   ],
+   "Subțire înseamnă înalt.",
+   "🎵"
+  ],
+  [
+   "Un sunet gros se mai numește…",
+   "jos",
+   [
+    "înalt",
+    "scurt",
+    "repede"
+   ],
+   "Gros înseamnă jos.",
+   "🎵"
+  ],
+  [
+   "Un sunet care ține mult este…",
+   "lung",
+   [
+    "scurt",
+    "înalt",
+    "jos"
+   ],
+   "Durata mare înseamnă sunet lung.",
+   "⏳"
+  ],
+  [
+   "Un sunet care ține puțin este…",
+   "scurt",
+   [
+    "lung",
+    "gros",
+    "jos"
+   ],
+   "Durata mică înseamnă sunet scurt.",
+   "⏱️"
+  ],
+  [
+   "Bătaia în ușă, „cioc!”, este un sunet…",
+   "scurt",
+   [
+    "lung",
+    "foarte lung",
+    "cât un cântec"
+   ],
+   "Ciocănitul se termină repede.",
+   "🚪"
+  ],
+  [
+   "Sirena ambulanței ține mult. Sunetul ei este…",
+   "lung",
+   [
+    "scurt",
+    "foarte scurt",
+    "fără durată"
+   ],
+   "Sirena ține mult, deci sunetul e lung.",
+   "🚑"
+  ],
+  [
+   "Cât de sus sau de jos este un sunet se numește…",
+   "înălțime",
+   [
+    "durată",
+    "tempo",
+    "refren"
+   ],
+   "Înălțimea: înalt sau jos.",
+   "📶"
+  ],
+  [
+   "Cât ține un sunet se numește…",
+   "durată",
+   [
+    "înălțime",
+    "nuanță",
+    "strofă"
+   ],
+   "Durata: lung sau scurt.",
+   "⏳"
+  ],
+  [
+   "Ciripitul vrăbiei este…",
+   "înalt și scurt",
+   [
+    "jos și lung",
+    "jos și scurt",
+    "înalt și lung"
+   ],
+   "E subțire și se termină repede.",
+   "🐦"
+  ],
+  [
+   "Dangătul clopotului mare este…",
+   "jos și lung",
+   [
+    "înalt și scurt",
+    "înalt și lung",
+    "jos și scurt"
+   ],
+   "Clopotul mare sună gros și ține mult.",
+   "🔔"
+  ],
+  [
+   "Doimea se citește…",
+   "ta-a",
+   [
+    "ti-ti",
+    "ta",
+    "tu-tu"
+   ],
+   "Doimea, ta-a, ține două bătăi.",
+   "🎶"
+  ],
+  [
+   "Pătrimea se citește…",
+   "ta",
+   [
+    "ta-a",
+    "ti-ti",
+    "ti"
+   ],
+   "Pătrimea, ta, ține o bătaie.",
+   "🎵"
+  ],
+  [
+   "Optimile se citesc…",
+   "ti-ti",
+   [
+    "ta",
+    "ta-a",
+    "tu"
+   ],
+   "Două optimi: ti-ti, pe o bătaie.",
+   "🎶"
+  ],
+  [
+   "Câte bătăi ține ta?",
+   "una",
+   [
+    "două",
+    "trei",
+    "patru"
+   ],
+   "Pătrimea ține o bătaie.",
+   "🥁"
+  ],
+  [
+   "Câte bătăi ține ta-a?",
+   "două",
+   [
+    "una",
+    "trei",
+    "patru"
+   ],
+   "Doimea ține două bătăi.",
+   "🥁"
+  ],
+  [
+   "Pe tablă, sunetele sunt desenate ca bare. O bară așezată sus arată un sunet…",
+   "înalt",
+   [
+    "jos",
+    "scurt",
+    "încet"
+   ],
+   "Cu cât bara stă mai sus, cu atât sunetul e mai înalt.",
+   "📊"
+  ],
+  [
+   "O bară foarte lungă arată un sunet…",
+   "lung",
+   [
+    "scurt",
+    "înalt",
+    "jos"
+   ],
+   "Cu cât bara e mai lungă, cu atât sunetul ține mai mult.",
+   "📊"
+  ],
+  [
+   "O bară așezată jos arată un sunet…",
+   "jos",
+   [
+    "înalt",
+    "lung",
+    "tare"
+   ],
+   "Bara de jos înseamnă sunet jos.",
+   "📊"
+  ],
+  [
+   "O bară foarte scurtă arată un sunet…",
+   "scurt",
+   [
+    "lung",
+    "jos",
+    "înalt"
+   ],
+   "Bara scurtă înseamnă sunet scurt.",
+   "📊"
+  ],
+  [
+   "Cucul cântă „cu-cu”. Primul sunet este mai sus. Al doilea este…",
+   "mai jos",
+   [
+    "mai sus",
+    "la fel de sus",
+    "mai lung de trei ori"
+   ],
+   "Cucul coboară: cu (sus), cu (jos).",
+   "🐦"
+  ],
+  [
+   "Fiecare sunet are o înălțime și o…",
+   "durată",
+   [
+    "culoare",
+    "formă",
+    "greutate"
+   ],
+   "Înălțimea și durata le auzim în același sunet.",
+   "🎵"
+  ],
+  [
+   "Ti-ti înseamnă…",
+   "două sunete pe o bătaie",
+   [
+    "un sunet lung",
+    "o pauză scurtă",
+    "un sunet de două bătăi"
+   ],
+   "Ti-ti: două sunete repezi pe o singură bătaie.",
+   "🎶"
+  ],
+  [
+   "Adevărat sau fals? Ta-a ține două bătăi.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Doimea ține cât două pătrimi.",
+   "🎶"
+  ],
+  [
+   "Adevărat sau fals? Mugetul vacii este un sunet înalt.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Mugetul e gros, deci jos.",
+   "🐄"
+  ],
+  [
+   "Picătura de ploaie face „pic!”, subțire și repede. Sunetul este…",
+   "înalt și scurt",
+   [
+    "jos și lung",
+    "jos și scurt",
+    "înalt și lung"
+   ],
+   "Subțire și se termină repede.",
+   "💧"
+  ],
+  [
+   "Tunetul se rostogolește gros și lung. Sunetul este…",
+   "jos și lung",
+   [
+    "înalt și scurt",
+    "jos și scurt",
+    "înalt și lung"
+   ],
+   "Gros = jos; ține mult = lung.",
+   "⛈️"
+  ],
+  [
+   "Care sunet este mai înalt?",
+   "ciripitul păsării",
+   [
+    "mugetul vacii",
+    "mormăitul ursului",
+    "bubuitul tobei mari"
+   ],
+   "Ciripitul e cel mai subțire.",
+   "🐦"
+  ],
+  [
+   "Care sunet este mai jos?",
+   "mormăitul ursului",
+   [
+    "ciripitul vrăbiei",
+    "piuitul puiului",
+    "fluierul subțire"
+   ],
+   "Mormăitul e gros, deci jos.",
+   "🐻"
+  ],
+  [
+   "Care sunet este mai lung?",
+   "sirena ambulanței",
+   [
+    "bătaia în ușă",
+    "picătura de ploaie",
+    "un „ham!” scurt"
+   ],
+   "Sirena ține mult.",
+   "🚑"
+  ],
+  [
+   "Care sunet este mai scurt?",
+   "o bătaie din palme",
+   [
+    "sirena vaporului",
+    "dangătul clopotului",
+    "fluierul lung"
+   ],
+   "Bătaia din palme se termină repede.",
+   "👏"
+  ],
+  [
+   "Ce ne spune înălțimea unui sunet?",
+   "dacă e subțire sau gros",
+   [
+    "dacă ține mult sau puțin",
+    "dacă e tare sau încet",
+    "cine îl cântă"
+   ],
+   "Înălțimea: înalt (subțire) sau jos (gros).",
+   "📶"
+  ],
+  [
+   "Ce ne spune durata unui sunet?",
+   "cât ține",
+   [
+    "cât e de subțire",
+    "cât e de tare",
+    "ce culoare are"
+   ],
+   "Durata: lung sau scurt.",
+   "⏳"
+  ],
+  [
+   "Câte sunete auzim pe ta-a?",
+   "unul",
+   [
+    "două",
+    "trei",
+    "patru"
+   ],
+   "Ta-a este un singur sunet, ținut două bătăi.",
+   "🎶"
+  ],
+  [
+   "Câte sunete auzim pe ti-ti?",
+   "două",
+   [
+    "unul",
+    "trei",
+    "patru"
+   ],
+   "Ti-ti: două sunete repezi.",
+   "🎶"
+  ],
+  [
+   "Pe jetonul doimii, linia este…",
+   "cea mai lungă",
+   [
+    "cea mai scurtă",
+    "ruptă în două",
+    "punctată"
+   ],
+   "Doimea ține cel mai mult.",
+   "🎶"
+  ],
+  [
+   "Fluieratul lung al trenului este un sunet…",
+   "lung",
+   [
+    "scurt",
+    "foarte scurt",
+    "tăcut"
+   ],
+   "Fluieratul ține mult.",
+   "🚂"
+  ],
+  [
+   "Un ciocănit scurt în masă este un sunet…",
+   "scurt",
+   [
+    "lung",
+    "foarte lung",
+    "continuu"
+   ],
+   "Se termină repede.",
+   "🔨"
+  ],
+  [
+   "Glasul unui pui de pisică este, de obicei…",
+   "înalt",
+   [
+    "jos",
+    "gros",
+    "ca al unui urs"
+   ],
+   "Puii au glas subțire.",
+   "🐱"
+  ],
+  [
+   "Ce două întrebări îi punem fiecărui sunet azi?",
+   "cât de sus e și cât ține",
+   [
+    "ce culoare are și cât cântărește",
+    "cine îl face și unde",
+    "cât de tare e și ce formă are"
+   ],
+   "Înălțimea și durata.",
+   "❓"
+  ],
+  [
+   "Câte bătăi țin împreună: ta, ta-a?",
+   "3 bătăi",
+   [
+    "4 bătăi",
+    "două bătăi",
+    "5 bătăi"
+   ],
+   "Ta: o bătaie, ti-ti: o bătaie, ta-a: două bătăi. Total: 3.",
+   "🥁"
+  ],
+  [
+   "Câte bătăi țin împreună: ti-ti, ta-a?",
+   "3 bătăi",
+   [
+    "5 bătăi",
+    "două bătăi",
+    "4 bătăi"
+   ],
+   "Ta: o bătaie, ti-ti: o bătaie, ta-a: două bătăi. Total: 3.",
+   "🥁"
+  ],
+  [
+   "Câte bătăi țin împreună: ta, ta?",
+   "două bătăi",
+   [
+    "o bătaie",
+    "4 bătăi",
+    "3 bătăi"
+   ],
+   "Ta: o bătaie, ti-ti: o bătaie, ta-a: două bătăi. Total: 2.",
+   "🥁"
+  ],
+  [
+   "Câte bătăi țin împreună: ta, ti-ti?",
+   "două bătăi",
+   [
+    "4 bătăi",
+    "3 bătăi",
+    "o bătaie"
+   ],
+   "Ta: o bătaie, ti-ti: o bătaie, ta-a: două bătăi. Total: 2.",
+   "🥁"
+  ],
+  [
+   "Câte bătăi țin împreună: ta-a, ta?",
+   "3 bătăi",
+   [
+    "4 bătăi",
+    "5 bătăi",
+    "două bătăi"
+   ],
+   "Ta: o bătaie, ti-ti: o bătaie, ta-a: două bătăi. Total: 3.",
+   "🥁"
+  ],
+  [
+   "Câte bătăi țin împreună: ta-a, ta-a?",
+   "4 bătăi",
+   [
+    "două bătăi",
+    "5 bătăi",
+    "3 bătăi"
+   ],
+   "Ta: o bătaie, ti-ti: o bătaie, ta-a: două bătăi. Total: 4.",
+   "🥁"
+  ],
+  [
+   "Câte bătăi țin împreună: ta-a, ti-ti?",
+   "3 bătăi",
+   [
+    "4 bătăi",
+    "două bătăi",
+    "5 bătăi"
+   ],
+   "Ta: o bătaie, ti-ti: o bătaie, ta-a: două bătăi. Total: 3.",
+   "🥁"
+  ],
+  [
+   "Câte bătăi țin împreună: ti-ti, ti-ti?",
+   "două bătăi",
+   [
+    "o bătaie",
+    "3 bătăi",
+    "4 bătăi"
+   ],
+   "Ta: o bătaie, ti-ti: o bătaie, ta-a: două bătăi. Total: 2.",
+   "🥁"
+  ],
+  [
+   "Câte bătăi țin împreună: ti-ti, ta?",
+   "două bătăi",
+   [
+    "3 bătăi",
+    "o bătaie",
+    "4 bătăi"
+   ],
+   "Ta: o bătaie, ti-ti: o bătaie, ta-a: două bătăi. Total: 2.",
+   "🥁"
+  ],
+  [
+   "Câte sunete auzim în: ti-ti, ta-a?",
+   "3",
+   [
+    "5",
+    "2",
+    "4"
+   ],
+   "Ti-ti are două sunete; ta și ta-a au câte unul. Total: 3.",
+   "👂"
+  ],
+  [
+   "Câte sunete auzim în: ti-ti, ti-ti?",
+   "4",
+   [
+    "5",
+    "2",
+    "3"
+   ],
+   "Ti-ti are două sunete; ta și ta-a au câte unul. Total: 4.",
+   "👂"
+  ],
+  [
+   "Câte sunete auzim în: ta, ti-ti?",
+   "3",
+   [
+    "2",
+    "4",
+    "5"
+   ],
+   "Ti-ti are două sunete; ta și ta-a au câte unul. Total: 3.",
+   "👂"
+  ],
+  [
+   "Câte sunete auzim în: ti-ti, ta?",
+   "3",
+   [
+    "4",
+    "2",
+    "5"
+   ],
+   "Ti-ti are două sunete; ta și ta-a au câte unul. Total: 3.",
+   "👂"
+  ],
+  [
+   "Câte sunete auzim în: ta-a, ti-ti?",
+   "3",
+   [
+    "2",
+    "5",
+    "4"
+   ],
+   "Ti-ti are două sunete; ta și ta-a au câte unul. Total: 3.",
+   "👂"
+  ]
+ ],
+ "normal": [
+  [
+   "Fluierul arbitrului, la finalul meciului, sună subțire și ține mult. Sunetul este…",
+   "înalt și lung",
+   [
+    "jos și scurt",
+    "jos și lung",
+    "înalt și scurt"
+   ],
+   "Subțire = înalt; ține mult = lung.",
+   "⚽"
+  ],
+  [
+   "Toba mare face „bum!” o singură dată. Sunetul este…",
+   "jos și scurt",
+   [
+    "înalt și lung",
+    "înalt și scurt",
+    "jos și lung"
+   ],
+   "Toba mare e groasă și lovitura se termină repede.",
+   "🥁"
+  ],
+  [
+   "Mugetul lung al vacii este…",
+   "jos și lung",
+   [
+    "înalt și scurt",
+    "înalt și lung",
+    "jos și scurt"
+   ],
+   "Gros și ține mult.",
+   "🐄"
+  ],
+  [
+   "Un clopoțel mic sună „cling!” scurt. Sunetul este…",
+   "înalt și scurt",
+   [
+    "jos și lung",
+    "jos și scurt",
+    "înalt și lung"
+   ],
+   "Clopoțelul mic e subțire și sună puțin.",
+   "🔔"
+  ],
+  [
+   "Sirena vaporului sună gros și ține mult. Sunetul este…",
+   "jos și lung",
+   [
+    "înalt și scurt",
+    "înalt și lung",
+    "jos și scurt"
+   ],
+   "Gros = jos; ține mult = lung.",
+   "🚢"
+  ],
+  [
+   "Piuitul scurt al puișorului este…",
+   "înalt și scurt",
+   [
+    "jos și scurt",
+    "jos și lung",
+    "înalt și lung"
+   ],
+   "Puișorul piuie subțire și scurt.",
+   "🐥"
+  ],
+  [
+   "Ceainicul fluieră subțire, mult timp. Sunetul este…",
+   "înalt și lung",
+   [
+    "jos și lung",
+    "înalt și scurt",
+    "jos și scurt"
+   ],
+   "Subțire și ține mult.",
+   "🫖"
+  ],
+  [
+   "Ursul mormăie gros și lung: „mmmm”. Sunetul este…",
+   "jos și lung",
+   [
+    "înalt și lung",
+    "jos și scurt",
+    "înalt și scurt"
+   ],
+   "Mormăitul e gros și ține mult.",
+   "🐻"
+  ],
+  [
+   "Câinele mare latră o dată, gros: „ham!”. Sunetul este…",
+   "jos și scurt",
+   [
+    "înalt și scurt",
+    "jos și lung",
+    "înalt și lung"
+   ],
+   "Lătratul mare e gros și scurt.",
+   "🐕"
+  ],
+  [
+   "Care bară arată un sunet înalt și lung?",
+   "bara de sus, lungă",
+   [
+    "bara de jos, scurtă",
+    "bara de jos, lungă",
+    "bara de sus, scurtă"
+   ],
+   "Sus = înalt; lungă = lung.",
+   "📊"
+  ],
+  [
+   "Care bară arată un sunet jos și scurt?",
+   "bara de jos, scurtă",
+   [
+    "bara de sus, lungă",
+    "bara de sus, scurtă",
+    "bara de jos, lungă"
+   ],
+   "Jos = sunet jos; scurtă = sunet scurt.",
+   "📊"
+  ],
+  [
+   "Pe ta-a, cum ne mișcăm mâna pe bancă?",
+   "batem o dată și alunecăm",
+   [
+    "batem de două ori repede",
+    "nu mișcăm mâna",
+    "batem de patru ori"
+   ],
+   "Mâna alunecă lin și nu bate a doua oară.",
+   "✋"
+  ],
+  [
+   "Pe ta-a, cum ținem vocea?",
+   "o ținem două bătăi",
+   [
+    "o oprim imediat",
+    "o ținem jumătate de bătaie",
+    "cântăm două sunete"
+   ],
+   "Ta-a ține două bătăi: unu, doi.",
+   "🎤"
+  ],
+  [
+   "Un ta-a ține cât…",
+   "doi de ta",
+   [
+    "un ta",
+    "trei de ta",
+    "un ti"
+   ],
+   "Ta-a = ta + ta: două bătăi.",
+   "🎶"
+  ],
+  [
+   "Ti-ti ține cât…",
+   "un ta",
+   [
+    "un ta-a",
+    "doi de ta",
+    "trei de ta"
+   ],
+   "Ti-ti sunt două sunete pe o singură bătaie.",
+   "🎶"
+  ],
+  [
+   "Muzicienii numesc ta-a…",
+   "doime",
+   [
+    "pătrime",
+    "optimi",
+    "refren"
+   ],
+   "Ta-a este doimea.",
+   "🎶"
+  ],
+  [
+   "Muzicienii numesc ta…",
+   "pătrime",
+   [
+    "doime",
+    "optimi",
+    "strofă"
+   ],
+   "Ta este pătrimea.",
+   "🎵"
+  ],
+  [
+   "Muzicienii numesc ti-ti…",
+   "optimi",
+   [
+    "pătrimi",
+    "doime",
+    "note lungi"
+   ],
+   "Ti-ti sunt două optimi.",
+   "🎶"
+  ],
+  [
+   "În „Cucul din pădure”, câte bătăi ține fiecare „cu” obișnuit?",
+   "una",
+   [
+    "două",
+    "trei",
+    "jumătate"
+   ],
+   "Fiecare cu ține o bătaie.",
+   "🐦"
+  ],
+  [
+   "În „Cucul din pădure”, ultimul „cuuu” coboară și ține două bătăi. Sunetul lui este…",
+   "jos și lung",
+   [
+    "înalt și scurt",
+    "înalt și lung",
+    "jos și scurt"
+   ],
+   "Coboară = jos; două bătăi = lung.",
+   "🐦"
+  ],
+  [
+   "Cum se termină multe cântece?",
+   "cu un sunet mai jos și mai lung",
+   [
+    "cu un sunet foarte înalt și scurt",
+    "cu o pauză lungă de un minut",
+    "cu un strigăt foarte tare"
+   ],
+   "Melodia „se așază să se odihnească”.",
+   "🎵"
+  ],
+  [
+   "În jocul statuilor, auzi un sunet înalt și scurt. Ce faci?",
+   "sar ușor pe vârfuri",
+   [
+    "mă las pe genunchi",
+    "mă culc pe jos",
+    "mă învârt de trei ori"
+   ],
+   "La înalt și scurt sărim ușor.",
+   "🗿"
+  ],
+  [
+   "În jocul statuilor, auzi un sunet jos și lung. Ce faci?",
+   "mă las încet pe genunchi",
+   [
+    "sar pe vârfuri",
+    "bat repede din palme",
+    "fug prin clasă"
+   ],
+   "Sunetul jos și lung ne trage încet în jos.",
+   "🗿"
+  ],
+  [
+   "În jocul statuilor, muzica tace. Ce faci?",
+   "înghețăm pe loc",
+   [
+    "sărim mai sus",
+    "fugim la bancă",
+    "cântăm mai tare"
+   ],
+   "Când muzica tace, devenim statui.",
+   "🗿"
+  ],
+  [
+   "Adevărat sau fals? Un sunet înalt poate fi și lung.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Înălțimea și durata sunt două însușiri diferite.",
+   "🎵"
+  ],
+  [
+   "Adevărat sau fals? Ti-ti ține două bătăi.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Ti-ti sunt două sunete pe o singură bătaie.",
+   "🎶"
+  ],
+  [
+   "Clopoțelul de la gâtul oii sună subțire. Cum este, față de clopotul din turn?",
+   "mai înalt",
+   [
+    "mai jos",
+    "la fel de gros",
+    "mai lung de fiecare dată"
+   ],
+   "Clopoțelul mic e subțire, cel mare e gros.",
+   "🔔"
+  ],
+  [
+   "Pe tablă: o bară sus și lungă, apoi una jos și scurtă. Ce auzim?",
+   "un sunet înalt și lung, apoi unul jos și scurt",
+   [
+    "un sunet jos și lung, apoi unul înalt și scurt",
+    "două sunete înalte și scurte",
+    "două sunete jos și lungi"
+   ],
+   "Citim fiecare bară: poziția și lungimea.",
+   "📊"
+  ],
+  [
+   "Pe tablă sunt două bare la aceeași înălțime: una lungă, una scurtă. Ce au la fel sunetele?",
+   "înălțimea",
+   [
+    "durata",
+    "tot, sunt identice",
+    "nimic"
+   ],
+   "Stau la fel de sus, dar țin diferit.",
+   "📊"
+  ],
+  [
+   "Pe tablă sunt două bare la fel de lungi, una sus și una jos. Ce au la fel sunetele?",
+   "durata",
+   [
+    "înălțimea",
+    "tot, sunt identice",
+    "nimic"
+   ],
+   "Au aceeași lungime, deci țin la fel.",
+   "📊"
+  ],
+  [
+   "Cum desenăm „cu-cu, cu-cu, cu-cuuu”?",
+   "bare scurte care urcă și coboară, iar ultima jos și lungă",
+   [
+    "toate barele sus și lungi",
+    "toate barele jos și scurte",
+    "o singură bară foarte lungă"
+   ],
+   "Ultimul cu coboară și ține două bătăi.",
+   "🐦"
+  ],
+  [
+   "Ce sunet se potrivește cu ta-a pe o notă joasă?",
+   "dangătul clopotului mare",
+   [
+    "piuitul puiului",
+    "ciripitul vrăbiei",
+    "o picătură de ploaie"
+   ],
+   "Ta-a e lung; nota joasă e groasă.",
+   "🔔"
+  ],
+  [
+   "Ce sunete se potrivesc cu ti-ti pe note înalte?",
+   "„cip-cip” al vrăbiei",
+   [
+    "mugetul lung al vacii",
+    "sirena vaporului",
+    "dangătul clopotului"
+   ],
+   "Ti-ti: două sunete scurte; vrabia e înaltă.",
+   "🐦"
+  ],
+  [
+   "Câte bătăi țin împreună: ta, ti-ti, ti-ti?",
+   "3 bătăi",
+   [
+    "două bătăi",
+    "4 bătăi",
+    "5 bătăi"
+   ],
+   "Ta: o bătaie, ti-ti: o bătaie, ta-a: două bătăi. Total: 3.",
+   "🥁"
+  ],
+  [
+   "Câte bătăi țin împreună: ti-ti, ta-a, ta-a?",
+   "5 bătăi",
+   [
+    "6 bătăi",
+    "4 bătăi",
+    "3 bătăi"
+   ],
+   "Ta: o bătaie, ti-ti: o bătaie, ta-a: două bătăi. Total: 5.",
+   "🥁"
+  ],
+  [
+   "Câte bătăi țin împreună: ta-a, ta, ta?",
+   "4 bătăi",
+   [
+    "3 bătăi",
+    "6 bătăi",
+    "5 bătăi"
+   ],
+   "Ta: o bătaie, ti-ti: o bătaie, ta-a: două bătăi. Total: 4.",
+   "🥁"
+  ],
+  [
+   "Câte bătăi țin împreună: ta, ta-a, ta-a?",
+   "5 bătăi",
+   [
+    "3 bătăi",
+    "6 bătăi",
+    "4 bătăi"
+   ],
+   "Ta: o bătaie, ti-ti: o bătaie, ta-a: două bătăi. Total: 5.",
+   "🥁"
+  ],
+  [
+   "Câte bătăi țin împreună: ti-ti, ti-ti, ti-ti?",
+   "3 bătăi",
+   [
+    "două bătăi",
+    "4 bătăi",
+    "6 bătăi"
+   ],
+   "Ta: o bătaie, ti-ti: o bătaie, ta-a: două bătăi. Total: 3.",
+   "🥁"
+  ],
+  [
+   "Câte bătăi țin împreună: ta, ta, ti-ti?",
+   "3 bătăi",
+   [
+    "4 bătăi",
+    "5 bătăi",
+    "două bătăi"
+   ],
+   "Ta: o bătaie, ti-ti: o bătaie, ta-a: două bătăi. Total: 3.",
+   "🥁"
+  ],
+  [
+   "Câte bătăi țin împreună: ti-ti, ta, ti-ti?",
+   "3 bătăi",
+   [
+    "4 bătăi",
+    "două bătăi",
+    "5 bătăi"
+   ],
+   "Ta: o bătaie, ti-ti: o bătaie, ta-a: două bătăi. Total: 3.",
+   "🥁"
+  ],
+  [
+   "Câte bătăi țin împreună: ta, ti-ti, ta-a?",
+   "4 bătăi",
+   [
+    "3 bătăi",
+    "5 bătăi",
+    "6 bătăi"
+   ],
+   "Ta: o bătaie, ti-ti: o bătaie, ta-a: două bătăi. Total: 4.",
+   "🥁"
+  ],
+  [
+   "Câte bătăi țin împreună: ta-a, ti-ti, ta?",
+   "4 bătăi",
+   [
+    "6 bătăi",
+    "5 bătăi",
+    "3 bătăi"
+   ],
+   "Ta: o bătaie, ti-ti: o bătaie, ta-a: două bătăi. Total: 4.",
+   "🥁"
+  ],
+  [
+   "Câte bătăi țin împreună: ta-a, ti-ti, ti-ti?",
+   "4 bătăi",
+   [
+    "3 bătăi",
+    "6 bătăi",
+    "5 bătăi"
+   ],
+   "Ta: o bătaie, ti-ti: o bătaie, ta-a: două bătăi. Total: 4.",
+   "🥁"
+  ],
+  [
+   "Câte bătăi țin împreună: ta-a, ta, ti-ti?",
+   "4 bătăi",
+   [
+    "3 bătăi",
+    "6 bătăi",
+    "5 bătăi"
+   ],
+   "Ta: o bătaie, ti-ti: o bătaie, ta-a: două bătăi. Total: 4.",
+   "🥁"
+  ],
+  [
+   "Câte bătăi țin împreună: ti-ti, ta, ta-a?",
+   "4 bătăi",
+   [
+    "6 bătăi",
+    "3 bătăi",
+    "5 bătăi"
+   ],
+   "Ta: o bătaie, ti-ti: o bătaie, ta-a: două bătăi. Total: 4.",
+   "🥁"
+  ],
+  [
+   "Câte bătăi țin împreună: ta-a, ta, ta-a?",
+   "5 bătăi",
+   [
+    "3 bătăi",
+    "4 bătăi",
+    "6 bătăi"
+   ],
+   "Ta: o bătaie, ti-ti: o bătaie, ta-a: două bătăi. Total: 5.",
+   "🥁"
+  ],
+  [
+   "Câte bătăi țin împreună: ta, ta, ta-a?",
+   "4 bătăi",
+   [
+    "6 bătăi",
+    "5 bătăi",
+    "3 bătăi"
+   ],
+   "Ta: o bătaie, ti-ti: o bătaie, ta-a: două bătăi. Total: 4.",
+   "🥁"
+  ],
+  [
+   "Câte sunete auzim în: ti-ti, ti-ti, ta-a?",
+   "5",
+   [
+    "3",
+    "4",
+    "6"
+   ],
+   "Ti-ti are două sunete; ta și ta-a au câte unul. Total: 5.",
+   "👂"
+  ],
+  [
+   "Câte sunete auzim în: ta, ti-ti, ti-ti?",
+   "5",
+   [
+    "6",
+    "4",
+    "3"
+   ],
+   "Ti-ti are două sunete; ta și ta-a au câte unul. Total: 5.",
+   "👂"
+  ],
+  [
+   "Câte sunete auzim în: ta-a, ti-ti, ti-ti?",
+   "5",
+   [
+    "4",
+    "3",
+    "6"
+   ],
+   "Ti-ti are două sunete; ta și ta-a au câte unul. Total: 5.",
+   "👂"
+  ],
+  [
+   "Câte sunete auzim în: ti-ti, ti-ti, ta?",
+   "5",
+   [
+    "6",
+    "3",
+    "4"
+   ],
+   "Ti-ti are două sunete; ta și ta-a au câte unul. Total: 5.",
+   "👂"
+  ],
+  [
+   "Câte sunete auzim în: ti-ti, ta-a, ti-ti?",
+   "5",
+   [
+    "4",
+    "3",
+    "6"
+   ],
+   "Ti-ti are două sunete; ta și ta-a au câte unul. Total: 5.",
+   "👂"
+  ],
+  [
+   "Câte sunete auzim în: ti-ti, ti-ti, ti-ti?",
+   "6",
+   [
+    "3",
+    "7",
+    "5"
+   ],
+   "Ti-ti are două sunete; ta și ta-a au câte unul. Total: 6.",
+   "👂"
+  ],
+  [
+   "Câte sunete auzim în: ta, ta, ti-ti?",
+   "4",
+   [
+    "3",
+    "5",
+    "6"
+   ],
+   "Ti-ti are două sunete; ta și ta-a au câte unul. Total: 4.",
+   "👂"
+  ],
+  [
+   "Câte sunete auzim în: ta-a, ta-a, ti-ti?",
+   "4",
+   [
+    "6",
+    "5",
+    "3"
+   ],
+   "Ti-ti are două sunete; ta și ta-a au câte unul. Total: 4.",
+   "👂"
+  ]
+ ],
+ "greu": [
+  [
+   "Înalt înseamnă același lucru cu tare?",
+   "nu, înalt înseamnă subțire",
+   [
+    "da, sunt cuvinte la fel",
+    "da, înalt e mereu tare",
+    "nu, înalt înseamnă lung"
+   ],
+   "Un sunet înalt poate fi cântat și foarte încet.",
+   "🤔"
+  ],
+  [
+   "Toba mare bubuie puternic: „bum!”. Sunetul ei este…",
+   "jos și tare",
+   [
+    "înalt și încet",
+    "înalt și tare",
+    "jos și încet"
+   ],
+   "Sunetul tobei e gros, dar puternic.",
+   "🥁"
+  ],
+  [
+   "Lung înseamnă același lucru cu lent?",
+   "nu: lung e un sunet, lent e tot cântecul",
+   [
+    "da, înseamnă la fel",
+    "nu: lung e un sunet tare",
+    "da, lent e mereu lung"
+   ],
+   "Lung/scurt e fiecare sunet; lent/rapid e viteza cântecului.",
+   "🤔"
+  ],
+  [
+   "Bați din palme de două ori, câte o bătaie, pe același sunet. Ce ai cântat, de fapt?",
+   "două pătrimi",
+   [
+    "o doime",
+    "două optimi",
+    "o pătrime"
+   ],
+   "Pe doime batem o singură dată și alunecăm.",
+   "👏"
+  ],
+  [
+   "Câte ti-ti încap în timpul unui ta-a?",
+   "două",
+   [
+    "unu",
+    "trei",
+    "patru"
+   ],
+   "Ta-a = 2 bătăi; fiecare ti-ti ține o bătaie.",
+   "🎶"
+  ],
+  [
+   "Câte sunete ti încap în timpul unui ta-a?",
+   "patru",
+   [
+    "două",
+    "trei",
+    "unu"
+   ],
+   "Ta-a = 2 bătăi = 2 × ti-ti = 4 sunete ti.",
+   "🎶"
+  ],
+  [
+   "Care șir ține cel mai mult?",
+   "ta-a, ta-a",
+   [
+    "ta, ta",
+    "ti-ti, ta",
+    "ta, ti-ti"
+   ],
+   "Ta-a, ta-a = 4 bătăi; celelalte țin câte 2.",
+   "⏳"
+  ],
+  [
+   "Care șir ține cel mai puțin?",
+   "ta, ti-ti",
+   [
+    "ta-a, ta",
+    "ta-a, ta-a",
+    "ta, ta-a"
+   ],
+   "Ta, ti-ti = 2 bătăi; celelalte țin mai mult.",
+   "⏱️"
+  ],
+  [
+   "Care șir ține exact 3 bătăi?",
+   "ta-a, ta",
+   [
+    "ta-a, ta-a",
+    "ta, ta",
+    "ti-ti, ta"
+   ],
+   "Ta-a (2) + ta (1) = 3 bătăi.",
+   "🥁"
+  ],
+  [
+   "Care șir ține exact 4 bătăi?",
+   "ta, ti-ti, ta-a",
+   [
+    "ta, ta, ta",
+    "ta-a, ta-a, ta",
+    "ti-ti, ta"
+   ],
+   "1 + 1 + 2 = 4 bătăi.",
+   "🥁"
+  ],
+  [
+   "Un sunet sună ca ciripitul, dar ține mult, ca o sirenă. Cum îl descriem?",
+   "înalt și lung",
+   [
+    "jos și scurt",
+    "jos și lung",
+    "înalt și scurt"
+   ],
+   "Ciripitul = înalt; ține mult = lung.",
+   "🎵"
+  ],
+  [
+   "Ce sunet ar fi desenat cu bara cea mai de jos și cea mai lungă?",
+   "dangătul clopotului mare",
+   [
+    "ciripitul vrăbiei",
+    "bătaia în ușă",
+    "piuitul puiului"
+   ],
+   "Clopotul mare e jos și ține mult.",
+   "🔔"
+  ],
+  [
+   "Ce sunet ar fi desenat cu o bară sus și foarte scurtă?",
+   "piuitul puiului",
+   [
+    "mugetul vacii",
+    "sirena vaporului",
+    "dangătul clopotului"
+   ],
+   "Piuitul e subțire și scurt.",
+   "🐥"
+  ],
+  [
+   "Cucul cântă „cu-cu”: primul sunet sus, al doilea jos, amândouă scurte. Cum arată barele?",
+   "scurte, la înălțimi diferite",
+   [
+    "lungi, la aceeași înălțime",
+    "scurte, la aceeași înălțime",
+    "lungi, la înălțimi diferite"
+   ],
+   "Sunt scurte, dar unul e mai sus decât celălalt.",
+   "🐦"
+  ],
+  [
+   "De ce simțim că un cântec s-a încheiat când ultimul sunet e jos și lung?",
+   "melodia pare că se odihnește",
+   [
+    "pentru că e cel mai tare sunet",
+    "pentru că e cel mai înalt",
+    "pentru că se repetă de trei ori"
+   ],
+   "Finalul jos și lung sună ca un punct.",
+   "🎵"
+  ],
+  [
+   "În jocul statuilor, auzi pe rând: înalt și scurt, apoi jos și lung. Ce faci?",
+   "sar pe vârfuri, apoi mă las pe genunchi",
+   [
+    "mă las pe genunchi, apoi sar pe vârfuri",
+    "înghețăm de două ori",
+    "sar de două ori pe vârfuri"
+   ],
+   "Reacționăm la fiecare sunet, în ordine.",
+   "🗿"
+  ],
+  [
+   "Ce trebuie să asculți ca să spui că un sunet e „jos și lung”?",
+   "cât e de gros și cât ține",
+   [
+    "doar cât e de tare",
+    "doar ce instrument cântă",
+    "doar cine cântă"
+   ],
+   "Înălțimea (gros/subțire) și durata (cât ține).",
+   "👂"
+  ],
+  [
+   "Adevărat sau fals? Un sunet jos poate fi cântat foarte tare.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Jos nu înseamnă încet: toba mare bubuie tare.",
+   "🥁"
+  ],
+  [
+   "Adevărat sau fals? Într-un cântec repede nu pot exista note lungi.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Un cântec repede poate avea și sunete lungi.",
+   "🎵"
+  ],
+  [
+   "Un sunet e mai înalt decât altul. Cum îl desenăm, față de celălalt?",
+   "cu bara mai sus",
+   [
+    "cu bara mai lungă",
+    "cu bara mai jos",
+    "cu bara mai groasă"
+   ],
+   "Înălțimea se vede din cât de sus stă bara.",
+   "📊"
+  ],
+  [
+   "Un sunet ține de două ori mai mult decât altul. Cum îl desenăm?",
+   "cu bara de două ori mai lungă",
+   [
+    "cu bara de două ori mai sus",
+    "cu bara mai jos",
+    "cu două bare foarte scurte"
+   ],
+   "Durata se vede din lungimea barei.",
+   "📊"
+  ],
+  [
+   "Trei sunete: ta, ta, ta-a. Care ține cel mai mult?",
+   "al treilea",
+   [
+    "primul",
+    "al doilea",
+    "toate țin la fel"
+   ],
+   "Ta-a ține două bătăi, ta doar una.",
+   "🥁"
+  ],
+  [
+   "Pe ce jeton linia este cea mai scurtă pentru fiecare sunet?",
+   "ti-ti",
+   [
+    "ta-a",
+    "ta",
+    "toate sunt la fel"
+   ],
+   "Ti-ti sunt cele mai scurte sunete.",
+   "🎶"
+  ],
+  [
+   "Cântăm „cu-cu” de trei ori. Câte sunete „cu” cântăm?",
+   "șase",
+   [
+    "trei",
+    "patru",
+    "opt"
+   ],
+   "Fiecare „cu-cu” are două sunete: 3 × 2 = 6.",
+   "🐦"
+  ],
+  [
+   "În „Cântă cucul în pădure, cu-cu, cu-cu, cu-cuuu”, ce se schimbă la ultimul sunet?",
+   "coboară și ține mai mult",
+   [
+    "urcă și se scurtează",
+    "rămâne la fel",
+    "dispare de tot"
+   ],
+   "Ultimul cu e jos și lung.",
+   "🐦"
+  ],
+  [
+   "Vrei să imiți un elefant care pășește rar și greu. Ce sunete alegi?",
+   "jos și lungi",
+   [
+    "înalte și scurte",
+    "înalte și lungi",
+    "jos și foarte scurte"
+   ],
+   "Elefantul e mare și greu: sunete groase, lente.",
+   "🐘"
+  ],
+  [
+   "Vrei să imiți o veveriță care sare repede. Ce sunete alegi?",
+   "înalte și scurte",
+   [
+    "jos și lungi",
+    "jos și scurte",
+    "înalte și lungi"
+   ],
+   "Veverița e mică și iute.",
+   "🐿️"
+  ],
+  [
+   "Care pereche are aceeași durată, dar înălțimi diferite?",
+   "două ta pe note diferite",
+   [
+    "un ta și un ta-a pe aceeași notă",
+    "două ta-a pe aceeași notă",
+    "un ti și un ta-a"
+   ],
+   "Duratele sunt egale (o bătaie), notele diferite.",
+   "🎵"
+  ],
+  [
+   "Care pereche are aceeași înălțime, dar durate diferite?",
+   "un ta și un ta-a pe aceeași notă",
+   [
+    "două ta pe note diferite",
+    "două ta pe aceeași notă",
+    "două ta-a pe note diferite"
+   ],
+   "Aceeași notă, dar una ține o bătaie, alta două.",
+   "🎵"
+  ],
+  [
+   "Ce se schimbă când un copil cântă „cuuuuu” în loc de „cu”?",
+   "durata sunetului",
+   [
+    "înălțimea sunetului",
+    "numele notei",
+    "titlul cântecului"
+   ],
+   "Sunetul ține mai mult: durata crește.",
+   "⏳"
+  ],
+  [
+   "Fluierul arbitrului sună de trei ori scurt, apoi o dată lung. Câte sunete lungi auzim?",
+   "unul",
+   [
+    "trei",
+    "patru",
+    "două"
+   ],
+   "Trei sunete scurte și unul lung.",
+   "⚽"
+  ],
+  [
+   "Pe tablă sunt patru bare egale ca lungime, care urcă treptat. Ce auzim?",
+   "sunete egale ca durată, tot mai înalte",
+   [
+    "sunete tot mai lungi, la fel de înalte",
+    "sunete tot mai joase",
+    "un singur sunet lung"
+   ],
+   "Lungimea e la fel; poziția urcă.",
+   "📈"
+  ],
+  [
+   "Pe tablă sunt patru bare la aceeași înălțime, tot mai lungi. Ce auzim?",
+   "același sunet, ținut tot mai mult",
+   [
+    "sunete tot mai înalte",
+    "sunete tot mai joase",
+    "sunete tot mai scurte"
+   ],
+   "Înălțimea rămâne, durata crește.",
+   "📊"
+  ],
+  [
+   "Câte bătăi țin împreună: ta-a, ta-a, ta-a, ta-a?",
+   "8 bătăi",
+   [
+    "7 bătăi",
+    "9 bătăi",
+    "4 bătăi"
+   ],
+   "Ta: o bătaie, ti-ti: o bătaie, ta-a: două bătăi. Total: 8.",
+   "🥁"
+  ],
+  [
+   "Câte bătăi țin împreună: ta, ti-ti, ti-ti, ta?",
+   "4 bătăi",
+   [
+    "6 bătăi",
+    "5 bătăi",
+    "3 bătăi"
+   ],
+   "Ta: o bătaie, ti-ti: o bătaie, ta-a: două bătăi. Total: 4.",
+   "🥁"
+  ],
+  [
+   "Câte bătăi țin împreună: ta, ti-ti, ta, ta?",
+   "4 bătăi",
+   [
+    "3 bătăi",
+    "6 bătăi",
+    "5 bătăi"
+   ],
+   "Ta: o bătaie, ti-ti: o bătaie, ta-a: două bătăi. Total: 4.",
+   "🥁"
+  ],
+  [
+   "Câte bătăi țin împreună: ti-ti, ta, ti-ti, ta?",
+   "4 bătăi",
+   [
+    "3 bătăi",
+    "5 bătăi",
+    "6 bătăi"
+   ],
+   "Ta: o bătaie, ti-ti: o bătaie, ta-a: două bătăi. Total: 4.",
+   "🥁"
+  ],
+  [
+   "Câte bătăi țin împreună: ta-a, ti-ti, ta-a, ta-a?",
+   "7 bătăi",
+   [
+    "8 bătăi",
+    "5 bătăi",
+    "6 bătăi"
+   ],
+   "Ta: o bătaie, ti-ti: o bătaie, ta-a: două bătăi. Total: 7.",
+   "🥁"
+  ],
+  [
+   "Câte bătăi țin împreună: ti-ti, ti-ti, ti-ti, ti-ti?",
+   "4 bătăi",
+   [
+    "5 bătăi",
+    "3 bătăi",
+    "8 bătăi"
+   ],
+   "Ta: o bătaie, ti-ti: o bătaie, ta-a: două bătăi. Total: 4.",
+   "🥁"
+  ],
+  [
+   "Câte bătăi țin împreună: ta-a, ta, ti-ti, ta?",
+   "5 bătăi",
+   [
+    "4 bătăi",
+    "6 bătăi",
+    "7 bătăi"
+   ],
+   "Ta: o bătaie, ti-ti: o bătaie, ta-a: două bătăi. Total: 5.",
+   "🥁"
+  ],
+  [
+   "Câte bătăi țin împreună: ti-ti, ti-ti, ti-ti, ta?",
+   "4 bătăi",
+   [
+    "7 bătăi",
+    "5 bătăi",
+    "3 bătăi"
+   ],
+   "Ta: o bătaie, ti-ti: o bătaie, ta-a: două bătăi. Total: 4.",
+   "🥁"
+  ],
+  [
+   "Câte bătăi țin împreună: ta-a, ta-a, ta-a, ti-ti?",
+   "7 bătăi",
+   [
+    "5 bătăi",
+    "6 bătăi",
+    "8 bătăi"
+   ],
+   "Ta: o bătaie, ti-ti: o bătaie, ta-a: două bătăi. Total: 7.",
+   "🥁"
+  ],
+  [
+   "Câte bătăi țin împreună: ti-ti, ti-ti, ti-ti, ta, ta-a?",
+   "6 bătăi",
+   [
+    "5 bătăi",
+    "7 bătăi",
+    "8 bătăi"
+   ],
+   "Ta: o bătaie, ti-ti: o bătaie, ta-a: două bătăi. Total: 6.",
+   "🥁"
+  ],
+  [
+   "Câte bătăi țin împreună: ta-a, ta-a, ti-ti, ta-a, ta?",
+   "8 bătăi",
+   [
+    "6 bătăi",
+    "9 bătăi",
+    "7 bătăi"
+   ],
+   "Ta: o bătaie, ti-ti: o bătaie, ta-a: două bătăi. Total: 8.",
+   "🥁"
+  ],
+  [
+   "Câte bătăi țin împreună: ta-a, ti-ti, ta-a, ta, ta?",
+   "7 bătăi",
+   [
+    "8 bătăi",
+    "5 bătăi",
+    "6 bătăi"
+   ],
+   "Ta: o bătaie, ti-ti: o bătaie, ta-a: două bătăi. Total: 7.",
+   "🥁"
+  ],
+  [
+   "Câte bătăi țin împreună: ta, ta-a, ta-a, ta, ta?",
+   "7 bătăi",
+   [
+    "6 bătăi",
+    "8 bătăi",
+    "5 bătăi"
+   ],
+   "Ta: o bătaie, ti-ti: o bătaie, ta-a: două bătăi. Total: 7.",
+   "🥁"
+  ],
+  [
+   "Câte bătăi țin împreună: ti-ti, ta, ta-a, ti-ti, ti-ti?",
+   "6 bătăi",
+   [
+    "5 bătăi",
+    "8 bătăi",
+    "7 bătăi"
+   ],
+   "Ta: o bătaie, ti-ti: o bătaie, ta-a: două bătăi. Total: 6.",
+   "🥁"
+  ],
+  [
+   "Câte bătăi țin împreună: ti-ti, ta-a, ta-a, ta, ti-ti?",
+   "7 bătăi",
+   [
+    "9 bătăi",
+    "6 bătăi",
+    "8 bătăi"
+   ],
+   "Ta: o bătaie, ti-ti: o bătaie, ta-a: două bătăi. Total: 7.",
+   "🥁"
+  ],
+  [
+   "Câte sunete auzim în: ti-ti, ta, ta, ti-ti?",
+   "6",
+   [
+    "5",
+    "4",
+    "7"
+   ],
+   "Ti-ti are două sunete; ta și ta-a au câte unul. Total: 6.",
+   "👂"
+  ],
+  [
+   "Câte sunete auzim în: ta-a, ta-a, ti-ti, ta?",
+   "5",
+   [
+    "6",
+    "7",
+    "4"
+   ],
+   "Ti-ti are două sunete; ta și ta-a au câte unul. Total: 5.",
+   "👂"
+  ],
+  [
+   "Câte sunete auzim în: ti-ti, ti-ti, ti-ti, ti-ti?",
+   "8",
+   [
+    "4",
+    "7",
+    "9"
+   ],
+   "Ti-ti are două sunete; ta și ta-a au câte unul. Total: 8.",
+   "👂"
+  ],
+  [
+   "Câte sunete auzim în: ti-ti, ta-a, ta, ti-ti?",
+   "6",
+   [
+    "4",
+    "7",
+    "5"
+   ],
+   "Ti-ti are două sunete; ta și ta-a au câte unul. Total: 6.",
+   "👂"
+  ],
+  [
+   "Câte sunete auzim în: ta-a, ta, ti-ti, ta?",
+   "5",
+   [
+    "4",
+    "7",
+    "6"
+   ],
+   "Ti-ti are două sunete; ta și ta-a au câte unul. Total: 5.",
+   "👂"
+  ],
+  [
+   "Câte sunete auzim în: ti-ti, ta, ta-a, ti-ti?",
+   "6",
+   [
+    "5",
+    "7",
+    "4"
+   ],
+   "Ti-ti are două sunete; ta și ta-a au câte unul. Total: 6.",
+   "👂"
+  ],
+  [
+   "Câte sunete auzim în: ta, ta-a, ti-ti, ta-a?",
+   "5",
+   [
+    "6",
+    "7",
+    "4"
+   ],
+   "Ti-ti are două sunete; ta și ta-a au câte unul. Total: 5.",
+   "👂"
+  ]
+ ]
+}

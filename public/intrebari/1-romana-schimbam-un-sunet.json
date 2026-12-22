@@ -1,0 +1,1814 @@
+{
+ "id": "1-romana-schimbam-un-sunet",
+ "titlu": "Schimbăm un sunet, se schimbă cuvântul",
+ "clasa": 1,
+ "materie": "romana",
+ "usor": [
+  [
+   "Pune sunetul „l” în locul sunetului „r” din „rac”. Ce obții?",
+   "lac",
+   [
+    "rac",
+    "mac",
+    "cal"
+   ],
+   "r → l: lac.",
+   "🏞️"
+  ],
+  [
+   "Pune sunetul „m” în locul sunetului „l” din „lac”. Ce obții?",
+   "mac",
+   [
+    "lac",
+    "rac",
+    "cam"
+   ],
+   "l → m: mac.",
+   "🌺"
+  ],
+  [
+   "Pune sunetul „m” în locul sunetului „c” din „casă”. Ce obții?",
+   "masă",
+   [
+    "mamă",
+    "lasă",
+    "casă"
+   ],
+   "c → m: masă.",
+   "🪑"
+  ],
+  [
+   "Pune sunetul „v” în locul sunetului „n” din „nas”. Ce obții?",
+   "vas",
+   [
+    "vis",
+    "nas",
+    "sac"
+   ],
+   "n → v: vas.",
+   "🏺"
+  ],
+  [
+   "Pune sunetul „d” în locul sunetului „m” din „pom”. Ce obții?",
+   "pod",
+   [
+    "pot",
+    "dop",
+    "pom"
+   ],
+   "m → d: pod.",
+   "🌉"
+  ],
+  [
+   "Pune sunetul „u” în locul sunetului „a” din „sac”. Ce obții?",
+   "suc",
+   [
+    "sec",
+    "sac",
+    "cus"
+   ],
+   "a → u: suc.",
+   "🧃"
+  ],
+  [
+   "Pune sunetul „p” în locul sunetului „m” din „mere”. Ce obții?",
+   "pere",
+   [
+    "pare",
+    "mare",
+    "mere"
+   ],
+   "m → p: pere.",
+   "🍐"
+  ],
+  [
+   "Pune sunetul „s” în locul sunetului „l” din „lac”. Ce obții?",
+   "sac",
+   [
+    "suc",
+    "lac",
+    "cas"
+   ],
+   "l → s: sac.",
+   "🎒"
+  ],
+  [
+   "Pune sunetul „r” în locul sunetului „m” din „mac”. Ce obții?",
+   "rac",
+   [
+    "ras",
+    "car",
+    "mac"
+   ],
+   "m → r: rac.",
+   "🦞"
+  ],
+  [
+   "Pune sunetul „d” în locul sunetului „n” din „nor”. Ce obții?",
+   "dor",
+   [
+    "nod",
+    "dar",
+    "nor"
+   ],
+   "n → d: dor.",
+   "💭"
+  ],
+  [
+   "Pune sunetul „â” în locul sunetului „u” din „lună”. Ce obții?",
+   "lână",
+   [
+    "lună",
+    "lumină",
+    "lină"
+   ],
+   "u → â: lână.",
+   "🧶"
+  ],
+  [
+   "Pune sunetul „p” în locul sunetului „l” din „cal”. Ce obții?",
+   "cap",
+   [
+    "car",
+    "lac",
+    "cal"
+   ],
+   "l → p: cap.",
+   "🧠"
+  ],
+  [
+   "Pune sunetul „r” în locul sunetului „p” din „cap”. Ce obții?",
+   "car",
+   [
+    "cal",
+    "rac",
+    "cap"
+   ],
+   "p → r: car.",
+   "🛒"
+  ],
+  [
+   "Pune sunetul „s” în locul sunetului „m” din „mare”. Ce obții?",
+   "sare",
+   [
+    "mare",
+    "pare",
+    "rame"
+   ],
+   "m → s: sare.",
+   "🧂"
+  ],
+  [
+   "Pune sunetul „v” în locul sunetului „c” din „cal”. Ce obții?",
+   "val",
+   [
+    "cal",
+    "vas",
+    "lac"
+   ],
+   "c → v: val.",
+   "🌊"
+  ],
+  [
+   "Pune sunetul „m” în locul sunetului „c” din „cal”. Ce obții?",
+   "mal",
+   [
+    "mac",
+    "cal",
+    "lac"
+   ],
+   "c → m: mal.",
+   "🏖️"
+  ],
+  [
+   "Pune sunetul „t” în locul sunetului „c” din „sac”. Ce obții?",
+   "sat",
+   [
+    "sac",
+    "tac",
+    "sar"
+   ],
+   "c → t: sat.",
+   "🏘️"
+  ],
+  [
+   "Pune sunetul „i” în locul sunetului „a” din „vas”. Ce obții?",
+   "vis",
+   [
+    "vas",
+    "vus",
+    "sic"
+   ],
+   "a → i: vis.",
+   "💭"
+  ],
+  [
+   "Din „rac” am făcut „lac”. Ce sunet s-a schimbat?",
+   "primul",
+   [
+    "ultimul",
+    "al doilea",
+    "niciunul"
+   ],
+   "r → l, la început.",
+   "1️⃣"
+  ],
+  [
+   "Din „cal” am făcut „cap”. Ce sunet s-a schimbat?",
+   "ultimul",
+   [
+    "primul",
+    "al doilea",
+    "niciunul"
+   ],
+   "l → p, la sfârșit.",
+   "🔚"
+  ],
+  [
+   "Din „sac” am făcut „suc”. Ce sunet s-a schimbat?",
+   "cel din mijloc",
+   [
+    "primul",
+    "ultimul",
+    "niciunul"
+   ],
+   "a → u, la mijloc.",
+   "🔄"
+  ],
+  [
+   "Din „mere” am făcut „pere”. Ce sunet s-a schimbat?",
+   "primul",
+   [
+    "ultimul",
+    "al doilea",
+    "al treilea"
+   ],
+   "m → p.",
+   "🍐"
+  ],
+  [
+   "Din „lună” am făcut „lână”. Ce sunet s-a schimbat?",
+   "al doilea",
+   [
+    "primul",
+    "ultimul",
+    "al treilea"
+   ],
+   "u → â.",
+   "🧶"
+  ],
+  [
+   "Care pereche diferă doar prin primul sunet?",
+   "mere, pere",
+   [
+    "cal, cap",
+    "lună, lână",
+    "sac, suc"
+   ],
+   "m/p la început.",
+   "🍎"
+  ],
+  [
+   "Care pereche diferă doar prin ultimul sunet?",
+   "cal, cap",
+   [
+    "rac, lac",
+    "sac, suc",
+    "mere, pere"
+   ],
+   "l/p la sfârșit.",
+   "🐴"
+  ],
+  [
+   "Care pereche diferă doar prin sunetul din mijloc?",
+   "sac, suc",
+   [
+    "rac, lac",
+    "cal, cap",
+    "nas, vas"
+   ],
+   "a/u la mijloc.",
+   "🧃"
+  ],
+  [
+   "Ce se întâmplă dacă schimbăm un singur sunet dintr-un cuvânt?",
+   "se poate schimba tot cuvântul",
+   [
+    "cuvântul rămâne exact la fel",
+    "cuvântul devine mai lung",
+    "cuvântul dispare din propoziție"
+   ],
+   "Un sunet schimbă înțelesul.",
+   "✨"
+  ],
+  [
+   "Ce cuvinte au același sfârșit, dar alt început?",
+   "rac, lac, mac",
+   [
+    "cal, cap, car",
+    "sac, suc, sec",
+    "lună, lână, lumină"
+   ],
+   "-ac la sfârșit.",
+   "🔁"
+  ],
+  [
+   "Ce cuvinte au același început, dar alt sfârșit?",
+   "cal, cap, car",
+   [
+    "rac, lac, mac",
+    "mere, pere, sare",
+    "nas, vas, sac"
+   ],
+   "ca- la început.",
+   "🔁"
+  ],
+  [
+   "Dacă schimbăm un sunet, se poate schimba înțelesul cuvântului.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "rac → lac.",
+   "✅"
+  ],
+  [
+   "„Mere” și „pere” înseamnă același lucru.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Sunt fructe diferite.",
+   "❌"
+  ],
+  [
+   "„Sac” și „suc” diferă prin sunetul din mijloc.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "a și u.",
+   "✅"
+  ],
+  [
+   "„Cal” și „cap” diferă prin primul sunet.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Diferă prin ultimul.",
+   "❌"
+  ],
+  [
+   "Ce sunet se repetă în cuvântul „mama”?",
+   "m și a",
+   [
+    "doar m",
+    "doar a",
+    "niciunul"
+   ],
+   "m-a-m-a.",
+   "👩"
+  ],
+  [
+   "Ce sunet se repetă în cuvântul „tata”?",
+   "t și a",
+   [
+    "doar t",
+    "doar a",
+    "niciunul"
+   ],
+   "t-a-t-a.",
+   "👨"
+  ],
+  [
+   "Ce sunet se repetă de 3 ori în „banana”?",
+   "a",
+   [
+    "b",
+    "n",
+    "m"
+   ],
+   "b-a-n-a-n-a.",
+   "🍌"
+  ],
+  [
+   "Ce sunet se repetă în „cocoș”?",
+   "c și o",
+   [
+    "doar ș",
+    "doar c",
+    "niciunul"
+   ],
+   "c-o-c-o-ș.",
+   "🐓"
+  ],
+  [
+   "Ce sunet se repetă la începutul cuvintelor „mere, minge, mamă”?",
+   "m",
+   [
+    "a",
+    "e",
+    "n"
+   ],
+   "Toate încep cu m.",
+   "🔍"
+  ],
+  [
+   "Ce sunet se repetă la începutul cuvintelor „sare, soare, sac”?",
+   "s",
+   [
+    "a",
+    "o",
+    "e"
+   ],
+   "Toate încep cu s.",
+   "🔍"
+  ],
+  [
+   "Ce sunet se repetă la sfârșitul cuvintelor „rac, lac, mac”?",
+   "c",
+   [
+    "a",
+    "r",
+    "l"
+   ],
+   "Toate se termină cu c.",
+   "🔍"
+  ],
+  [
+   "Completează silaba ca să obții un cuvânt: „ca-…” (o locuință)",
+   "să",
+   [
+    "pă",
+    "lă",
+    "nă"
+   ],
+   "ca-să.",
+   "🏠"
+  ],
+  [
+   "Completează silaba: „ma-…” (pe ea mâncăm)",
+   "să",
+   [
+    "mă",
+    "nă",
+    "ră"
+   ],
+   "ma-să.",
+   "🪑"
+  ],
+  [
+   "Completează silaba: „lu-…” (pe cer, noaptea)",
+   "nă",
+   [
+    "pă",
+    "să",
+    "mă"
+   ],
+   "lu-nă.",
+   "🌙"
+  ],
+  [
+   "Completează silaba: „…-re” (fructe roșii)",
+   "me",
+   [
+    "pe",
+    "ma",
+    "sa"
+   ],
+   "me-re.",
+   "🍎"
+  ],
+  [
+   "Completează silaba: „ra-…” (pasăre care înoată)",
+   "ță",
+   [
+    "să",
+    "mă",
+    "nă"
+   ],
+   "ra-ță.",
+   "🦆"
+  ],
+  [
+   "Fazan! Ce cuvânt începe cu ultima silabă din „pisică”?",
+   "cățel",
+   [
+    "minge",
+    "soare",
+    "lup"
+   ],
+   "pi-si-că → că-țel.",
+   "🐶"
+  ],
+  [
+   "Fazan! Ce cuvânt începe cu ultima silabă din „casă”?",
+   "săpun",
+   [
+    "lună",
+    "pom",
+    "urs"
+   ],
+   "ca-să → să-pun.",
+   "🧼"
+  ],
+  [
+   "Fazan! Ce cuvânt începe cu ultima silabă din „mamă”?",
+   "măr",
+   [
+    "pom",
+    "nor",
+    "cal"
+   ],
+   "ma-mă → măr.",
+   "🍎"
+  ],
+  [
+   "Pune sunetul „p” în locul sunetului „m” din „mare”. Ce obții?",
+   "pare",
+   [
+    "mare",
+    "pere",
+    "sare"
+   ],
+   "m → p: pare.",
+   "🔄"
+  ],
+  [
+   "Pune sunetul „f” în locul sunetului „c” din „car”. Ce obții?",
+   "far",
+   [
+    "car",
+    "fir",
+    "rac"
+   ],
+   "c → f: far.",
+   "🗼"
+  ],
+  [
+   "Pune sunetul „o” în locul sunetului „a” din „lac”. Ce obții?",
+   "loc",
+   [
+    "lac",
+    "luc",
+    "col"
+   ],
+   "a → o: loc.",
+   "📍"
+  ],
+  [
+   "Pune sunetul „i” în locul sunetului „a” din „mac”. Ce obții?",
+   "mic",
+   [
+    "mac",
+    "muc",
+    "cim"
+   ],
+   "a → i: mic.",
+   "🤏"
+  ],
+  [
+   "Pune sunetul „a” în locul sunetului „u” din „bun”. Ce obții?",
+   "ban",
+   [
+    "bun",
+    "bon",
+    "nab"
+   ],
+   "u → a: ban.",
+   "🪙"
+  ],
+  [
+   "Pune sunetul „e” în locul sunetului „a” din „sac”. Ce obții?",
+   "sec",
+   [
+    "sac",
+    "suc",
+    "ces"
+   ],
+   "a → e: sec.",
+   "🏜️"
+  ],
+  [
+   "Pune sunetul „r” în locul sunetului „l” din „val”. Ce obții?",
+   "var",
+   [
+    "val",
+    "vas",
+    "rav"
+   ],
+   "l → r: var.",
+   "🪣"
+  ],
+  [
+   "Pune sunetul „n” în locul sunetului „p” din „pod”. Ce obții?",
+   "nod",
+   [
+    "pod",
+    "dop",
+    "nor"
+   ],
+   "p → n: nod.",
+   "🪢"
+  ]
+ ],
+ "normal": [
+  [
+   "Ce sunet trebuie pus în locul lui „c” din „casă” ca să obții „masă”?",
+   "m",
+   [
+    "n",
+    "p",
+    "s"
+   ],
+   "c → m.",
+   "🪑"
+  ],
+  [
+   "Ce sunet trebuie pus în locul lui „n” din „nas” ca să obții „vas”?",
+   "v",
+   [
+    "f",
+    "m",
+    "s"
+   ],
+   "n → v.",
+   "🏺"
+  ],
+  [
+   "Ce sunet trebuie pus în locul lui „m” din „pom” ca să obții „pod”?",
+   "d",
+   [
+    "t",
+    "n",
+    "b"
+   ],
+   "m → d.",
+   "🌉"
+  ],
+  [
+   "Ce sunet trebuie pus în locul lui „a” din „sac” ca să obții „suc”?",
+   "u",
+   [
+    "o",
+    "e",
+    "i"
+   ],
+   "a → u.",
+   "🧃"
+  ],
+  [
+   "Ce sunet trebuie pus în locul lui „l” din „cal” ca să obții „car”?",
+   "r",
+   [
+    "p",
+    "n",
+    "s"
+   ],
+   "l → r.",
+   "🛒"
+  ],
+  [
+   "Ce sunet trebuie pus în locul lui „r” din „rac” ca să obții „mac”?",
+   "m",
+   [
+    "l",
+    "n",
+    "s"
+   ],
+   "r → m.",
+   "🌺"
+  ],
+  [
+   "Ce sunet trebuie pus în locul primului „e” din „mere” ca să obții „mare”?",
+   "a",
+   [
+    "u",
+    "i",
+    "o"
+   ],
+   "e → a.",
+   "🌊"
+  ],
+  [
+   "Ce sunet trebuie pus în locul lui „u” din „mure” ca să obții „mare”?",
+   "a",
+   [
+    "e",
+    "o",
+    "i"
+   ],
+   "u → a.",
+   "🌊"
+  ],
+  [
+   "Ce sunet s-a schimbat din „pom” în „pod”?",
+   "m a devenit d",
+   [
+    "p a devenit d",
+    "o a devenit d",
+    "nimic nu s-a schimbat"
+   ],
+   "Ultimul sunet.",
+   "🌉"
+  ],
+  [
+   "Ce sunet s-a schimbat din „nor” în „dor”?",
+   "n a devenit d",
+   [
+    "o a devenit d",
+    "r a devenit d",
+    "nimic nu s-a schimbat"
+   ],
+   "Primul sunet.",
+   "💭"
+  ],
+  [
+   "Ce sunet s-a schimbat din „vas” în „vis”?",
+   "a a devenit i",
+   [
+    "v a devenit i",
+    "s a devenit i",
+    "nimic nu s-a schimbat"
+   ],
+   "Sunetul din mijloc.",
+   "💭"
+  ],
+  [
+   "Ce sunet s-a schimbat din „sat” în „sac”?",
+   "t a devenit c",
+   [
+    "s a devenit c",
+    "a a devenit c",
+    "nimic nu s-a schimbat"
+   ],
+   "Ultimul sunet.",
+   "🎒"
+  ],
+  [
+   "Care cuvânt se obține din „lac” schimbând un singur sunet?",
+   "sac",
+   [
+    "lapte",
+    "lalea",
+    "casă"
+   ],
+   "lac → sac.",
+   "🎒"
+  ],
+  [
+   "Care cuvânt se obține din „pom” schimbând un singur sunet?",
+   "pod",
+   [
+    "pisică",
+    "lup",
+    "mama"
+   ],
+   "pom → pod.",
+   "🌉"
+  ],
+  [
+   "Care cuvânt se obține din „mere” schimbând un singur sunet?",
+   "pere",
+   [
+    "măr",
+    "mereu",
+    "merele"
+   ],
+   "mere → pere.",
+   "🍐"
+  ],
+  [
+   "Care cuvânt NU se obține din „cal” schimbând un singur sunet?",
+   "lup",
+   [
+    "cap",
+    "car",
+    "val"
+   ],
+   "lup diferă prin toate sunetele.",
+   "❌"
+  ],
+  [
+   "Care cuvânt NU se obține din „sac” schimbând un singur sunet?",
+   "nor",
+   [
+    "suc",
+    "sat",
+    "lac"
+   ],
+   "nor e cu totul altfel.",
+   "❌"
+  ],
+  [
+   "Care cuvânt NU se obține din „mare” schimbând un singur sunet?",
+   "lună",
+   [
+    "sare",
+    "mere",
+    "pare"
+   ],
+   "lună e alt cuvânt.",
+   "❌"
+  ],
+  [
+   "Ce cuvânt din șirul „rac, lac, mac, cal” nu are același sfârșit?",
+   "cal",
+   [
+    "rac",
+    "lac",
+    "mac"
+   ],
+   "Celelalte se termină în -ac.",
+   "🔍"
+  ],
+  [
+   "Ce cuvânt din șirul „cal, cap, car, sac” nu are același început?",
+   "sac",
+   [
+    "cal",
+    "cap",
+    "car"
+   ],
+   "Celelalte încep cu ca-.",
+   "🔍"
+  ],
+  [
+   "Ce poți face ca „mac” să devină „rac”?",
+   "schimb primul sunet cu „r”",
+   [
+    "schimb ultimul sunet cu „r”",
+    "schimb sunetul din mijloc cu „r”",
+    "adaug „r” la sfârșit"
+   ],
+   "m → r.",
+   "🦞"
+  ],
+  [
+   "Ce poți face ca „cap” să devină „cal”?",
+   "schimb ultimul sunet cu „l”",
+   [
+    "schimb primul sunet cu „l”",
+    "schimb sunetul din mijloc cu „l”",
+    "adaug „l” la început"
+   ],
+   "p → l.",
+   "🐴"
+  ],
+  [
+   "Ce poți face ca „lună” să devină „lână”?",
+   "schimb sunetul „u” cu „â”",
+   [
+    "schimb sunetul „l” cu „â”",
+    "schimb sunetul „n” cu „â”",
+    "adaug „â” la sfârșit"
+   ],
+   "u → â.",
+   "🧶"
+  ],
+  [
+   "De ce trebuie să fim atenți la fiecare sunet când citim?",
+   "un sunet greșit schimbă tot înțelesul",
+   [
+    "ca să citim cât mai repede, fără pauze",
+    "ca să sărim peste sunetele grele",
+    "ca să vorbim cât mai tare în clasă"
+   ],
+   "Mere sau pere?",
+   "👂"
+  ],
+  [
+   "Ce cuvânt nou apare: „masă” → schimbă „m” cu „c”",
+   "casă",
+   [
+    "masă",
+    "cană",
+    "mască"
+   ],
+   "m → c: casă.",
+   "🏠"
+  ],
+  [
+   "Ce cuvânt nou apare: „sare” → schimbă „s” cu „m”",
+   "mare",
+   [
+    "sare",
+    "mere",
+    "pare"
+   ],
+   "s → m: mare.",
+   "🌊"
+  ],
+  [
+   "Ce cuvânt nou apare: „lac” → schimbă „a” cu „o”",
+   "loc",
+   [
+    "lac",
+    "luc",
+    "col"
+   ],
+   "a → o: loc.",
+   "📍"
+  ],
+  [
+   "Ce cuvânt nou apare: „far” → schimbă „a” cu „i”",
+   "fir",
+   [
+    "far",
+    "fur",
+    "for"
+   ],
+   "a → i: fir.",
+   "🧵"
+  ],
+  [
+   "Ce cuvânt nou apare: „pod” → schimbă „d” cu „m”",
+   "pom",
+   [
+    "pod",
+    "pot",
+    "mop"
+   ],
+   "d → m: pom.",
+   "🌳"
+  ],
+  [
+   "Fazan! Ce cuvânt începe cu ultima silabă din „iepure”?",
+   "rechin",
+   [
+    "urs",
+    "minge",
+    "lup"
+   ],
+   "ie-pu-re → re-chin.",
+   "🦈"
+  ],
+  [
+   "Fazan! Ce cuvânt începe cu ultima silabă din „carte”?",
+   "telefon",
+   [
+    "caiet",
+    "ușă",
+    "penar"
+   ],
+   "car-te → te-le-fon.",
+   "📞"
+  ],
+  [
+   "Fazan! Ce cuvânt începe cu ultima silabă din „vulpe”?",
+   "pește",
+   [
+    "lup",
+    "vulpe",
+    "urs"
+   ],
+   "vul-pe → peș-te.",
+   "🐟"
+  ],
+  [
+   "Fazan! Ce cuvânt începe cu ultima silabă din „cămilă”?",
+   "lămâie",
+   [
+    "cămilă",
+    "pisică",
+    "banană"
+   ],
+   "că-mi-lă → lă-mâ-ie.",
+   "🍋"
+  ],
+  [
+   "Completează silaba ca să obții un animal: „pi-si-…”",
+   "că",
+   [
+    "ca",
+    "să",
+    "nă"
+   ],
+   "pi-si-că.",
+   "🐱"
+  ],
+  [
+   "Completează silaba ca să obții un fruct: „ba-na-…”",
+   "nă",
+   [
+    "mă",
+    "să",
+    "ră"
+   ],
+   "ba-na-nă.",
+   "🍌"
+  ],
+  [
+   "Completează silaba ca să obții un obiect: „…-lon”",
+   "ba",
+   [
+    "pa",
+    "ma",
+    "ca"
+   ],
+   "ba-lon.",
+   "🎈"
+  ],
+  [
+   "Completează silaba ca să obții o pasăre: „co-…”",
+   "coș",
+   [
+    "cal",
+    "pac",
+    "pil"
+   ],
+   "co-coș.",
+   "🐓"
+  ],
+  [
+   "Completează silaba ca să obții o legumă: „mor-…”",
+   "cov",
+   [
+    "can",
+    "ban",
+    "tar"
+   ],
+   "mor-cov.",
+   "🥕"
+  ],
+  [
+   "Completează silaba ca să obții un animal: „…-pră”",
+   "ca",
+   [
+    "ma",
+    "pa",
+    "ta"
+   ],
+   "ca-pră.",
+   "🐐"
+  ],
+  [
+   "Ce sunet se repetă în „pepene”?",
+   "p și e",
+   [
+    "doar n",
+    "doar p",
+    "niciunul"
+   ],
+   "p-e-p-e-n-e.",
+   "🍉"
+  ],
+  [
+   "Ce sunet se repetă în „lalea”?",
+   "l și a",
+   [
+    "doar e",
+    "doar l",
+    "niciunul"
+   ],
+   "l-a-l-e-a.",
+   "🌷"
+  ],
+  [
+   "Ce sunet se repetă în „papagal”?",
+   "p și a",
+   [
+    "doar g",
+    "doar l",
+    "niciunul"
+   ],
+   "p-a-p-a-g-a-l.",
+   "🦜"
+  ],
+  [
+   "Ce sunet se repetă în toate cuvintele „rață, rac, ramă”?",
+   "r, la început",
+   [
+    "a, la sfârșit",
+    "ț, la mijloc",
+    "c, la sfârșit"
+   ],
+   "Toate încep cu r.",
+   "🔍"
+  ],
+  [
+   "Ce sunet se repetă la sfârșitul cuvintelor „casă, masă, lună”?",
+   "ă",
+   [
+    "a",
+    "s",
+    "n"
+   ],
+   "Toate se termină cu ă.",
+   "🔍"
+  ],
+  [
+   "„Pod” și „pom” diferă prin ultimul sunet.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "d și m.",
+   "✅"
+  ],
+  [
+   "„Vas” se obține din „nas” schimbând ultimul sunet.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Se schimbă primul sunet.",
+   "❌"
+  ],
+  [
+   "„Loc” și „lac” diferă prin sunetul din mijloc.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "o și a.",
+   "✅"
+  ],
+  [
+   "Din „sare” obții „mare” schimbând ultimul sunet.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Se schimbă primul sunet.",
+   "❌"
+  ],
+  [
+   "Care pereche diferă doar prin primul sunet? (alt exemplu)",
+   "nas, vas",
+   [
+    "nas, nor",
+    "vas, vis",
+    "nas, nasul"
+   ],
+   "n/v la început.",
+   "🏺"
+  ],
+  [
+   "Care pereche diferă doar prin ultimul sunet? (alt exemplu)",
+   "sac, sat",
+   [
+    "sac, suc",
+    "sac, lac",
+    "sat, sare"
+   ],
+   "c/t la sfârșit.",
+   "🏘️"
+  ],
+  [
+   "Care pereche diferă doar prin sunetul din mijloc? (alt exemplu)",
+   "fir, far",
+   [
+    "far, car",
+    "fir, vis",
+    "far, fard"
+   ],
+   "i/a la mijloc.",
+   "🧵"
+  ],
+  [
+   "Ce cuvânt obții din „val” schimbând primul sunet cu „m”?",
+   "mal",
+   [
+    "val",
+    "mac",
+    "lav"
+   ],
+   "v → m: mal.",
+   "🏖️"
+  ],
+  [
+   "Ce cuvânt obții din „ban” schimbând sunetul din mijloc cu „u”?",
+   "bun",
+   [
+    "ban",
+    "bon",
+    "nub"
+   ],
+   "a → u: bun.",
+   "👍"
+  ],
+  [
+   "Ce cuvânt obții din „dor” schimbând sunetul din mijloc cu „a”?",
+   "dar",
+   [
+    "dor",
+    "dur",
+    "rad"
+   ],
+   "o → a: dar.",
+   "🎁"
+  ],
+  [
+   "Ce cuvânt obții din „pat” schimbând primul sunet cu „s”?",
+   "sat",
+   [
+    "pat",
+    "sac",
+    "tas"
+   ],
+   "p → s: sat.",
+   "🏘️"
+  ]
+ ],
+ "greu": [
+  [
+   "Din „rac” fă „lac”, apoi din „lac” fă „loc”. Ce sunete ai schimbat?",
+   "primul, apoi cel din mijloc",
+   [
+    "ultimul, apoi primul",
+    "cel din mijloc, apoi ultimul",
+    "primul, apoi ultimul"
+   ],
+   "r→l, a→o.",
+   "🔄"
+  ],
+  [
+   "Din „cal” fă „cap”, apoi din „cap” fă „car”. Ce sunet ai schimbat de ambele ori?",
+   "ultimul",
+   [
+    "primul",
+    "cel din mijloc",
+    "niciunul"
+   ],
+   "l→p→r.",
+   "🔄"
+  ],
+  [
+   "Pornind de la „mac”, ce cuvânt obții dacă schimbi primul sunet cu „s”, apoi pe cel din mijloc cu „u”?",
+   "suc",
+   [
+    "sac",
+    "mic",
+    "sec"
+   ],
+   "mac → sac → suc.",
+   "🧃"
+  ],
+  [
+   "Pornind de la „pom”, schimbi ultimul sunet cu „d”, apoi primul cu „n”. Ce obții?",
+   "nod",
+   [
+    "pod",
+    "nor",
+    "dop"
+   ],
+   "pom → pod → nod.",
+   "🪢"
+  ],
+  [
+   "Pornind de la „nas”, schimbi primul sunet cu „v”, apoi pe cel din mijloc cu „i”. Ce obții?",
+   "vis",
+   [
+    "vas",
+    "nis",
+    "sic"
+   ],
+   "nas → vas → vis.",
+   "💭"
+  ],
+  [
+   "Câte sunete trebuie schimbate ca din „rac” să obții „mac”?",
+   "1",
+   [
+    "2",
+    "3",
+    "0"
+   ],
+   "Doar primul.",
+   "1️⃣"
+  ],
+  [
+   "Câte sunete trebuie schimbate ca din „sac” să obții „lup”?",
+   "3",
+   [
+    "1",
+    "2",
+    "0"
+   ],
+   "Toate trei.",
+   "3️⃣"
+  ],
+  [
+   "Câte sunete trebuie schimbate ca din „cal” să obții „mac”?",
+   "2",
+   [
+    "1",
+    "3",
+    "0"
+   ],
+   "c→m și l→c.",
+   "2️⃣"
+  ],
+  [
+   "Câte sunete trebuie schimbate ca din „pom” să obții „nod”?",
+   "2",
+   [
+    "1",
+    "3",
+    "0"
+   ],
+   "p→n și m→d.",
+   "2️⃣"
+  ],
+  [
+   "Câte cuvinte noi poți face din „lac” schimbând doar primul sunet: „rac, mac, sac, lup”?",
+   "3",
+   [
+    "2",
+    "4",
+    "1"
+   ],
+   "rac, mac, sac.",
+   "🔢"
+  ],
+  [
+   "Câte cuvinte din șirul „cap, car, val, lup” se obțin din „cal” cu un singur sunet schimbat?",
+   "3",
+   [
+    "2",
+    "4",
+    "1"
+   ],
+   "cap, car, val.",
+   "🔢"
+  ],
+  [
+   "Ce cuvânt lipsește din lanț? „rac → lac → … → sac” (schimbi doar primul sunet)",
+   "mac",
+   [
+    "loc",
+    "lup",
+    "sat"
+   ],
+   "rac, lac, mac, sac.",
+   "🔗"
+  ],
+  [
+   "Ce cuvânt lipsește din lanț? „cal → cap → …” (schimbi doar ultimul sunet)",
+   "car",
+   [
+    "lac",
+    "val",
+    "rac"
+   ],
+   "cal, cap, car.",
+   "🔗"
+  ],
+  [
+   "Ce cuvânt lipsește din lanț? „sac → suc → …” (schimbi doar sunetul din mijloc)",
+   "sec",
+   [
+    "sat",
+    "lac",
+    "cus"
+   ],
+   "sac, suc, sec.",
+   "🔗"
+  ],
+  [
+   "Ce cuvânt trebuie reparat? „Pisica bea vapte.”",
+   "vapte → lapte",
+   [
+    "pisica → pisici",
+    "bea → beau",
+    "nimic, e corect"
+   ],
+   "v → l: lapte.",
+   "🥛"
+  ],
+  [
+   "Ce cuvânt trebuie reparat schimbând un sunet? „Dan bea un sac de portocale.”",
+   "sac → suc",
+   [
+    "Dan → Dor",
+    "bea → bec",
+    "de → da"
+   ],
+   "a → u: suc.",
+   "🧃"
+  ],
+  [
+   "Ce cuvânt trebuie reparat? „Am pus florile în nas.”",
+   "nas → vas",
+   [
+    "am → om",
+    "pus → pas",
+    "florile → floarea"
+   ],
+   "n → v: vas.",
+   "🏺"
+  ],
+  [
+   "Ce cuvânt trebuie reparat? „Racul roșu crește pe câmp.”",
+   "racul → macul",
+   [
+    "roșu → rasu",
+    "crește → creste",
+    "câmp → camp"
+   ],
+   "r → m: macul.",
+   "🌺"
+  ],
+  [
+   "Ce cuvânt trebuie reparat? „Peștele înoată în rac.”",
+   "rac → lac",
+   [
+    "peștele → peștera",
+    "înoată → înoate",
+    "în → un"
+   ],
+   "r → l: lac.",
+   "🏞️"
+  ],
+  [
+   "Ce cuvânt trebuie reparat? „Am pus pare în ciorbă.”",
+   "pare → sare",
+   [
+    "am → om",
+    "pus → pas",
+    "ciorbă → corbă"
+   ],
+   "p → s: sare.",
+   "🧂"
+  ],
+  [
+   "Ce cuvânt trebuie reparat? „Noaptea, pe cer, strălucește lâna.”",
+   "lâna → luna",
+   [
+    "noaptea → noapte",
+    "cer → car",
+    "strălucește → strălucea"
+   ],
+   "â → u: luna.",
+   "🌙"
+  ],
+  [
+   "Ce cuvânt trebuie reparat? „Am trecut râul pe nod.”",
+   "nod → pod",
+   [
+    "am → om",
+    "râul → raiul",
+    "pe → pa"
+   ],
+   "n → p: pod.",
+   "🌉"
+  ],
+  [
+   "Ce cuvânt trebuie reparat? „Am băut un pahar de sec de mere.”",
+   "sec → suc",
+   [
+    "am → om",
+    "pahar → pahat",
+    "mere → mare"
+   ],
+   "e → u: suc.",
+   "🧃"
+  ],
+  [
+   "Ce cuvânt trebuie reparat? „Ana pune mâncarea pe casă.”",
+   "casă → masă",
+   [
+    "Ana → Ina",
+    "pune → pane",
+    "mâncarea → mâncare"
+   ],
+   "c → m: masă.",
+   "🪑"
+  ],
+  [
+   "Ce cuvânt trebuie reparat? „Pe țărm, un var luminează marea noaptea.”",
+   "var → far",
+   [
+    "țărm → țarm",
+    "marea → mare",
+    "noaptea → noapte"
+   ],
+   "v → f: farul luminează.",
+   "🗼"
+  ],
+  [
+   "Fazan cu 3 cuvinte! Care șir e corect?",
+   "pisică – cămilă – lămâie",
+   [
+    "pisică – lămâie – cămilă",
+    "cămilă – pisică – lămâie",
+    "lămâie – cămilă – pisică"
+   ],
+   "că, apoi lă.",
+   "🔗"
+  ],
+  [
+   "Fazan cu 3 cuvinte! Care șir e corect? (alt șir)",
+   "vulpe – pește – telefon",
+   [
+    "vulpe – telefon – pește",
+    "pește – vulpe – telefon",
+    "telefon – vulpe – pește"
+   ],
+   "pe, apoi te.",
+   "🔗"
+  ],
+  [
+   "Ce cuvânt continuă fazanul „casă – săpun – …”?",
+   "punte",
+   [
+    "pisică",
+    "masă",
+    "urs"
+   ],
+   "să-pun → pun-te.",
+   "🌉"
+  ],
+  [
+   "Ce cuvânt continuă fazanul „capră – prăjitură – …”?",
+   "rățușcă",
+   [
+    "urs",
+    "leu",
+    "pisică"
+   ],
+   "pră-ji-tu-ră → ră-țuș-că.",
+   "🦆"
+  ],
+  [
+   "Ce silabă completează ambele cuvinte? „…-să” (locuință) și „…-pră” (animal)",
+   "ca",
+   [
+    "ma",
+    "pa",
+    "ra"
+   ],
+   "ca-să, ca-pră.",
+   "🧩"
+  ],
+  [
+   "Ce silabă completează ambele cuvinte? „ma-…” și „ca-…”",
+   "să",
+   [
+    "nă",
+    "ră",
+    "mă"
+   ],
+   "ma-să, ca-să.",
+   "🧩"
+  ],
+  [
+   "Ce silabă completează ambele? „lu-…” și „ba-na-…”",
+   "nă",
+   [
+    "lă",
+    "mă",
+    "să"
+   ],
+   "lu-nă, ba-na-nă.",
+   "🧩"
+  ],
+  [
+   "Care cuvânt are un sunet care se repetă de 3 ori?",
+   "banana",
+   [
+    "mama",
+    "tata",
+    "cocoș"
+   ],
+   "b-a-n-a-n-a: a de 3 ori.",
+   "🍌"
+  ],
+  [
+   "Care cuvânt NU are niciun sunet care se repetă?",
+   "lup",
+   [
+    "mama",
+    "cocoș",
+    "pepene"
+   ],
+   "l-u-p: toate diferite.",
+   "🐺"
+  ],
+  [
+   "Câte sunete diferite are cuvântul „mama”?",
+   "2",
+   [
+    "4",
+    "3",
+    "1"
+   ],
+   "Doar m și a.",
+   "👩"
+  ],
+  [
+   "Câte sunete diferite are cuvântul „banana”?",
+   "3",
+   [
+    "6",
+    "4",
+    "2"
+   ],
+   "b, a, n.",
+   "🍌"
+  ],
+  [
+   "Din „sare” poți obține „mare” și „pare” schimbând un singur sunet.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "s → m, s → p.",
+   "✅"
+  ],
+  [
+   "Din „pom” poți obține „lup” schimbând un singur sunet.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Diferă toate sunetele.",
+   "❌"
+  ],
+  [
+   "Schimbând sunetul din mijloc, „fir” devine „far”.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "i → a.",
+   "✅"
+  ],
+  [
+   "„Nod” și „pod” diferă prin ultimul sunet.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Diferă prin primul.",
+   "❌"
+  ],
+  [
+   "Ce cuvânt obții din „sat” dacă schimbi ultimul sunet cu „c”, apoi pe cel din mijloc cu „u”?",
+   "suc",
+   [
+    "sac",
+    "sut",
+    "sec"
+   ],
+   "sat → sac → suc.",
+   "🧃"
+  ],
+  [
+   "Ce animal obții din „mac” schimbând un sunet?",
+   "rac",
+   [
+    "sac",
+    "mic",
+    "lac"
+   ],
+   "m → r: racul.",
+   "🦞"
+  ],
+  [
+   "Ce obiect de băut obții din „sac” schimbând un sunet?",
+   "suc",
+   [
+    "sat",
+    "lac",
+    "sec"
+   ],
+   "a → u: sucul.",
+   "🧃"
+  ],
+  [
+   "Ce loc cu apă obții din „rac” schimbând un sunet?",
+   "lac",
+   [
+    "mac",
+    "sac",
+    "car"
+   ],
+   "r → l: lacul.",
+   "🏞️"
+  ],
+  [
+   "Ce parte a corpului obții din „car” schimbând un sunet?",
+   "cap",
+   [
+    "cal",
+    "far",
+    "rac"
+   ],
+   "r → p: capul.",
+   "🧠"
+  ],
+  [
+   "Ce fruct obții din „mere” schimbând primul sunet?",
+   "pere",
+   [
+    "mare",
+    "sere",
+    "mure"
+   ],
+   "m → p: perele.",
+   "🍐"
+  ],
+  [
+   "Ce legătură obții din „pod” schimbând primul sunet?",
+   "nod",
+   [
+    "dop",
+    "pom",
+    "poc"
+   ],
+   "p → n: nodul.",
+   "🪢"
+  ],
+  [
+   "Ce mobilă obții din „casă” schimbând primul sunet?",
+   "masă",
+   [
+    "cană",
+    "rasă",
+    "lasă"
+   ],
+   "c → m: masa.",
+   "🪑"
+  ],
+  [
+   "Ce luminează pe cer noaptea, obținut din „lână” schimbând un sunet?",
+   "luna",
+   [
+    "lâna",
+    "lina",
+    "lama"
+   ],
+   "â → u: luna.",
+   "🌙"
+  ],
+  [
+   "Câte sunete diferă între „mere” și „mure”?",
+   "1",
+   [
+    "2",
+    "3",
+    "0"
+   ],
+   "Doar e/u.",
+   "1️⃣"
+  ],
+  [
+   "Câte sunete diferă între „nas” și „vis”?",
+   "2",
+   [
+    "1",
+    "3",
+    "0"
+   ],
+   "n/v și a/i.",
+   "2️⃣"
+  ],
+  [
+   "Ce cuvânt e la distanță de un singur sunet și de „lac”, și de „sat”?",
+   "sac",
+   [
+    "suc",
+    "loc",
+    "mac"
+   ],
+   "lac → sac, sat → sac.",
+   "🎒"
+  ],
+  [
+   "Ce cuvânt e la un sunet distanță și de „pom”, și de „nod”?",
+   "pod",
+   [
+    "dop",
+    "nor",
+    "pot"
+   ],
+   "pom → pod, nod → pod.",
+   "🌉"
+  ],
+  [
+   "Câte sunete diferă între „cal” și „car”?",
+   "1",
+   [
+    "2",
+    "3",
+    "0"
+   ],
+   "Doar ultimul.",
+   "1️⃣"
+  ],
+  [
+   "Ce cuvânt e la un sunet distanță și de „mac”, și de „sat”?",
+   "sac",
+   [
+    "mic",
+    "sec",
+    "lac"
+   ],
+   "mac → sac, sat → sac.",
+   "🎒"
+  ]
+ ]
+}

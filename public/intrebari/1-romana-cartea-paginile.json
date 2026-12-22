@@ -1,0 +1,1670 @@
+{
+ "id": "1-romana-cartea-paginile",
+ "titlu": "Cartea: numerotarea paginilor, orientarea în pagină",
+ "clasa": 1,
+ "materie": "romana",
+ "usor": [
+  [
+   "Ce pagină urmează după pagina 3?",
+   "4",
+   [
+    "2",
+    "5",
+    "3"
+   ],
+   "După 3 vine 4.",
+   "📖"
+  ],
+  [
+   "Ce pagină urmează după pagina 6?",
+   "7",
+   [
+    "5",
+    "8",
+    "6"
+   ],
+   "După 6 vine 7."
+  ],
+  [
+   "Ce pagină urmează după pagina 9?",
+   "10",
+   [
+    "8",
+    "11",
+    "9"
+   ],
+   "După 9 vine 10."
+  ],
+  [
+   "Ce pagină urmează după pagina 13?",
+   "14",
+   [
+    "12",
+    "15",
+    "13"
+   ],
+   "După 13 vine 14.",
+   "📖"
+  ],
+  [
+   "Ce pagină urmează după pagina 15?",
+   "16",
+   [
+    "14",
+    "17",
+    "15"
+   ],
+   "După 15 vine 16."
+  ],
+  [
+   "Ce pagină urmează după pagina 18?",
+   "19",
+   [
+    "17",
+    "20",
+    "18"
+   ],
+   "După 18 vine 19."
+  ],
+  [
+   "Ce pagină urmează după pagina 21?",
+   "22",
+   [
+    "20",
+    "23",
+    "21"
+   ],
+   "După 21 vine 22.",
+   "📖"
+  ],
+  [
+   "Ce pagină urmează după pagina 27?",
+   "28",
+   [
+    "26",
+    "29",
+    "27"
+   ],
+   "După 27 vine 28."
+  ],
+  [
+   "Ce pagină urmează după pagina 29?",
+   "30",
+   [
+    "28",
+    "31",
+    "29"
+   ],
+   "După 29 vine 30."
+  ],
+  [
+   "Ce pagină vine înainte de pagina 4?",
+   "3",
+   [
+    "5",
+    "2",
+    "4"
+   ],
+   "Înainte de 4 vine 3."
+  ],
+  [
+   "Ce pagină vine înainte de pagina 7?",
+   "6",
+   [
+    "8",
+    "5",
+    "7"
+   ],
+   "Înainte de 7 vine 6."
+  ],
+  [
+   "Ce pagină vine înainte de pagina 10?",
+   "9",
+   [
+    "11",
+    "8",
+    "10"
+   ],
+   "Înainte de 10 vine 9."
+  ],
+  [
+   "Ce pagină vine înainte de pagina 12?",
+   "11",
+   [
+    "13",
+    "10",
+    "12"
+   ],
+   "Înainte de 12 vine 11."
+  ],
+  [
+   "Ce pagină vine înainte de pagina 16?",
+   "15",
+   [
+    "17",
+    "14",
+    "16"
+   ],
+   "Înainte de 16 vine 15."
+  ],
+  [
+   "Ce pagină vine înainte de pagina 20?",
+   "19",
+   [
+    "21",
+    "18",
+    "20"
+   ],
+   "Înainte de 20 vine 19."
+  ],
+  [
+   "Ce pagină vine înainte de pagina 25?",
+   "24",
+   [
+    "26",
+    "23",
+    "25"
+   ],
+   "Înainte de 25 vine 24."
+  ],
+  [
+   "Ce pagină vine înainte de pagina 30?",
+   "29",
+   [
+    "31",
+    "28",
+    "30"
+   ],
+   "Înainte de 30 vine 29."
+  ],
+  [
+   "Ce pagină este între pagina 2 și pagina 4?",
+   "3",
+   [
+    "1",
+    "5",
+    "4"
+   ],
+   "Numerele merg în ordine: 2, 3, 4."
+  ],
+  [
+   "Ce pagină este între pagina 5 și pagina 7?",
+   "6",
+   [
+    "4",
+    "8",
+    "7"
+   ],
+   "Numerele merg în ordine: 5, 6, 7."
+  ],
+  [
+   "Ce pagină este între pagina 8 și pagina 10?",
+   "9",
+   [
+    "7",
+    "11",
+    "10"
+   ],
+   "Numerele merg în ordine: 8, 9, 10."
+  ],
+  [
+   "Ce pagină este între pagina 11 și pagina 13?",
+   "12",
+   [
+    "10",
+    "14",
+    "13"
+   ],
+   "Numerele merg în ordine: 11, 12, 13."
+  ],
+  [
+   "Ce pagină este între pagina 16 și pagina 18?",
+   "17",
+   [
+    "15",
+    "19",
+    "18"
+   ],
+   "Numerele merg în ordine: 16, 17, 18."
+  ],
+  [
+   "Ce pagină este între pagina 19 și pagina 21?",
+   "20",
+   [
+    "18",
+    "22",
+    "21"
+   ],
+   "Numerele merg în ordine: 19, 20, 21."
+  ],
+  [
+   "Unde scrie de obicei numărul paginii?",
+   "jos, pe pagină",
+   [
+    "pe copertă",
+    "în titlu",
+    "în ilustrație"
+   ],
+   "Numărul paginii este de obicei jos."
+  ],
+  [
+   "Cum merg numerele paginilor?",
+   "în ordine",
+   [
+    "pe sărite",
+    "cum vrem noi",
+    "de la mare la mic"
+   ],
+   "Paginile sunt numerotate în ordine: 1, 2, 3…"
+  ],
+  [
+   "Cartea e deschisă. Ce pagină are numărul mai mic?",
+   "cea din stânga",
+   [
+    "cea din dreapta",
+    "amândouă la fel",
+    "niciuna"
+   ],
+   "Pagina din stânga are numărul mai mic.",
+   "📖"
+  ],
+  [
+   "Unde găsim lista cu titlurile și paginile lor?",
+   "în cuprins",
+   [
+    "pe copertă",
+    "în ilustrație",
+    "pe ultimul rând"
+   ],
+   "Cuprinsul ne spune la ce pagină e fiecare text."
+  ],
+  [
+   "De unde începem să citim un rând?",
+   "din stânga",
+   [
+    "din dreapta",
+    "din mijloc",
+    "de la sfârșit"
+   ],
+   "Citim rândul de la stânga la dreapta."
+  ],
+  [
+   "Cu ce rând începem să citim o pagină?",
+   "cu primul, de sus",
+   [
+    "cu ultimul, de jos",
+    "cu cel din mijloc",
+    "cu oricare"
+   ],
+   "Citim de sus în jos."
+  ],
+  [
+   "Cu ce rând terminăm de citit o pagină?",
+   "cu ultimul, de jos",
+   [
+    "cu primul, de sus",
+    "cu cel din mijloc",
+    "cu al doilea"
+   ],
+   "Ultimul rând este jos."
+  ],
+  [
+   "Cum citim pe o pagină?",
+   "de sus în jos",
+   [
+    "de jos în sus",
+    "de la mijloc",
+    "pe sărite"
+   ],
+   "Citim rând cu rând, de sus în jos."
+  ],
+  [
+   "În ce direcție citim cuvintele dintr-un rând?",
+   "de la stânga la dreapta",
+   [
+    "de la dreapta la stânga",
+    "de jos în sus",
+    "de la mijloc"
+   ],
+   "Mereu de la stânga la dreapta ➜."
+  ],
+  [
+   "Pe ce sunt scrise cuvintele unui text?",
+   "pe rânduri",
+   [
+    "pe copertă",
+    "pe cotor",
+    "în ilustrații"
+   ],
+   "Textul e scris pe rânduri."
+  ],
+  [
+   "În cuprins scrie: „Ursulețul Mog ..... 5”. La ce pagină e povestea?",
+   "5",
+   [
+    "4",
+    "6",
+    "50"
+   ],
+   "Numărul de lângă titlu arată pagina.",
+   "🐻"
+  ],
+  [
+   "În cuprins scrie: „Iarna în pădure ..... 20”. La ce pagină e textul?",
+   "20",
+   [
+    "2",
+    "21",
+    "12"
+   ],
+   "Numărul de lângă titlu arată pagina.",
+   "❄️"
+  ],
+  [
+   "Numerele paginilor merg în ordine.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "După 1 vine 2, apoi 3 și tot așa."
+  ],
+  [
+   "Citim un rând de la dreapta la stânga.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Citim de la stânga la dreapta."
+  ],
+  [
+   "Cuprinsul ne spune la ce pagină găsim un text.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "În cuprins sunt titlurile și paginile lor."
+  ],
+  [
+   "Primul rând al paginii este jos.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Primul rând este sus."
+  ],
+  [
+   "Când deschidem cartea, vedem două pagini.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "O pagină în stânga și una în dreapta."
+  ],
+  [
+   "Ce pagină urmează după pagina 1?",
+   "2",
+   [
+    "3",
+    "4",
+    "1"
+   ],
+   "După 1 vine 2."
+  ],
+  [
+   "Ce pagină urmează după pagina 5?",
+   "6",
+   [
+    "7",
+    "4",
+    "8"
+   ],
+   "După 5 vine 6."
+  ],
+  [
+   "Ce pagină urmează după pagina 11?",
+   "12",
+   [
+    "13",
+    "10",
+    "14"
+   ],
+   "După 11 vine 12."
+  ],
+  [
+   "Ce pagină urmează după pagina 24?",
+   "25",
+   [
+    "26",
+    "23",
+    "27"
+   ],
+   "După 24 vine 25."
+  ],
+  [
+   "Ce pagină urmează după pagina 32?",
+   "33",
+   [
+    "34",
+    "31",
+    "35"
+   ],
+   "După 32 vine 33."
+  ],
+  [
+   "Ce pagină vine înainte de pagina 2?",
+   "1",
+   [
+    "3",
+    "4",
+    "2"
+   ],
+   "Înainte de 2 vine 1."
+  ],
+  [
+   "Ce pagină vine înainte de pagina 8?",
+   "7",
+   [
+    "9",
+    "6",
+    "10"
+   ],
+   "Înainte de 8 vine 7."
+  ],
+  [
+   "Ce pagină vine înainte de pagina 14?",
+   "13",
+   [
+    "15",
+    "12",
+    "16"
+   ],
+   "Înainte de 14 vine 13."
+  ],
+  [
+   "Ce pagină vine înainte de pagina 19?",
+   "18",
+   [
+    "20",
+    "17",
+    "21"
+   ],
+   "Înainte de 19 vine 18."
+  ],
+  [
+   "Care pagină este mai spre sfârșitul cărții?",
+   "21",
+   [
+    "12",
+    "9",
+    "17"
+   ],
+   "Pagina cu numărul cel mai mare este mai spre sfârșit."
+  ],
+  [
+   "Care pagină este mai spre sfârșitul cărții?",
+   "8",
+   [
+    "3",
+    "6",
+    "5"
+   ],
+   "Pagina cu numărul cel mai mare este mai spre sfârșit."
+  ],
+  [
+   "Care pagină este mai spre sfârșitul cărții?",
+   "19",
+   [
+    "15",
+    "11",
+    "14"
+   ],
+   "Pagina cu numărul cel mai mare este mai spre sfârșit."
+  ],
+  [
+   "Cu ce număr începe numerotarea paginilor?",
+   "1",
+   [
+    "0",
+    "10",
+    "2"
+   ],
+   "Prima pagină are numărul 1."
+  ],
+  [
+   "Câte pagini vedem când cartea e deschisă?",
+   "două",
+   [
+    "una",
+    "trei",
+    "patru"
+   ],
+   "Vedem o pagină în stânga și una în dreapta.",
+   "📖"
+  ],
+  [
+   "Ce ne ajută să găsim repede o pagină?",
+   "numărul paginii",
+   [
+    "culoarea copertei",
+    "mărimea cărții",
+    "ilustrația"
+   ],
+   "Fiecare pagină are un număr."
+  ]
+ ],
+ "normal": [
+  [
+   "Cartea e deschisă. În stânga e pagina 12. Ce pagină e în dreapta?",
+   "13",
+   [
+    "11",
+    "14",
+    "22"
+   ],
+   "Pagina din dreapta are numărul următor.",
+   "📖"
+  ],
+  [
+   "Cartea e deschisă. În stânga e pagina 24. Ce pagină e în dreapta?",
+   "25",
+   [
+    "23",
+    "26",
+    "34"
+   ],
+   "Pagina din dreapta are numărul următor.",
+   "📖"
+  ],
+  [
+   "Cartea e deschisă. În stânga e pagina 36. Ce pagină e în dreapta?",
+   "37",
+   [
+    "35",
+    "38",
+    "46"
+   ],
+   "Pagina din dreapta are numărul următor.",
+   "📖"
+  ],
+  [
+   "Cartea e deschisă. În stânga e pagina 40. Ce pagină e în dreapta?",
+   "41",
+   [
+    "39",
+    "42",
+    "50"
+   ],
+   "Pagina din dreapta are numărul următor.",
+   "📖"
+  ],
+  [
+   "Cartea e deschisă. În stânga e pagina 58. Ce pagină e în dreapta?",
+   "59",
+   [
+    "57",
+    "60",
+    "68"
+   ],
+   "Pagina din dreapta are numărul următor.",
+   "📖"
+  ],
+  [
+   "Cartea e deschisă. În stânga e pagina 66. Ce pagină e în dreapta?",
+   "67",
+   [
+    "65",
+    "68",
+    "76"
+   ],
+   "Pagina din dreapta are numărul următor.",
+   "📖"
+  ],
+  [
+   "Cartea e deschisă. În stânga e pagina 72. Ce pagină e în dreapta?",
+   "73",
+   [
+    "71",
+    "74",
+    "82"
+   ],
+   "Pagina din dreapta are numărul următor.",
+   "📖"
+  ],
+  [
+   "Cartea e deschisă. În dreapta e pagina 15. Ce pagină e în stânga?",
+   "14",
+   [
+    "16",
+    "13",
+    "5"
+   ],
+   "Pagina din stânga are numărul dinainte.",
+   "📖"
+  ],
+  [
+   "Cartea e deschisă. În dreapta e pagina 27. Ce pagină e în stânga?",
+   "26",
+   [
+    "28",
+    "25",
+    "17"
+   ],
+   "Pagina din stânga are numărul dinainte.",
+   "📖"
+  ],
+  [
+   "Cartea e deschisă. În dreapta e pagina 33. Ce pagină e în stânga?",
+   "32",
+   [
+    "34",
+    "31",
+    "23"
+   ],
+   "Pagina din stânga are numărul dinainte.",
+   "📖"
+  ],
+  [
+   "Cartea e deschisă. În dreapta e pagina 49. Ce pagină e în stânga?",
+   "48",
+   [
+    "50",
+    "47",
+    "39"
+   ],
+   "Pagina din stânga are numărul dinainte.",
+   "📖"
+  ],
+  [
+   "Cartea e deschisă. În dreapta e pagina 61. Ce pagină e în stânga?",
+   "60",
+   [
+    "62",
+    "59",
+    "51"
+   ],
+   "Pagina din stânga are numărul dinainte.",
+   "📖"
+  ],
+  [
+   "Cartea e deschisă. În dreapta e pagina 85. Ce pagină e în stânga?",
+   "84",
+   [
+    "86",
+    "83",
+    "75"
+   ],
+   "Pagina din stânga are numărul dinainte.",
+   "📖"
+  ],
+  [
+   "Ce pagină urmează după pagina 39?",
+   "40",
+   [
+    "49",
+    "38",
+    "41"
+   ],
+   "După 39 vine 40."
+  ],
+  [
+   "Ce pagină urmează după pagina 49?",
+   "50",
+   [
+    "59",
+    "48",
+    "51"
+   ],
+   "După 49 vine 50."
+  ],
+  [
+   "Ce pagină urmează după pagina 59?",
+   "60",
+   [
+    "69",
+    "58",
+    "61"
+   ],
+   "După 59 vine 60."
+  ],
+  [
+   "Ce pagină urmează după pagina 69?",
+   "70",
+   [
+    "79",
+    "68",
+    "71"
+   ],
+   "După 69 vine 70."
+  ],
+  [
+   "Ce pagină urmează după pagina 79?",
+   "80",
+   [
+    "89",
+    "78",
+    "81"
+   ],
+   "După 79 vine 80."
+  ],
+  [
+   "Ce pagină vine înainte de pagina 40?",
+   "39",
+   [
+    "41",
+    "30",
+    "38"
+   ],
+   "Înainte de 40 vine 39."
+  ],
+  [
+   "Ce pagină vine înainte de pagina 50?",
+   "49",
+   [
+    "51",
+    "40",
+    "48"
+   ],
+   "Înainte de 50 vine 49."
+  ],
+  [
+   "Ce pagină vine înainte de pagina 70?",
+   "69",
+   [
+    "71",
+    "60",
+    "68"
+   ],
+   "Înainte de 70 vine 69."
+  ],
+  [
+   "Ce pagină vine înainte de pagina 90?",
+   "89",
+   [
+    "91",
+    "80",
+    "88"
+   ],
+   "Înainte de 90 vine 89."
+  ],
+  [
+   "Ești la pagina 10 și cauți pagina 20. Ce faci?",
+   "dau foile înainte",
+   [
+    "dau foile înapoi",
+    "închid cartea",
+    "rămân la aceeași"
+   ],
+   "20 e mai mare decât 10, deci mergi înainte."
+  ],
+  [
+   "Ești la pagina 5 și cauți pagina 15. Ce faci?",
+   "dau foile înainte",
+   [
+    "dau foile înapoi",
+    "închid cartea",
+    "rămân la aceeași"
+   ],
+   "15 e mai mare decât 5, deci mergi înainte."
+  ],
+  [
+   "Ești la pagina 30 și cauți pagina 42. Ce faci?",
+   "dau foile înainte",
+   [
+    "dau foile înapoi",
+    "închid cartea",
+    "rămân la aceeași"
+   ],
+   "42 e mai mare decât 30, deci mergi înainte."
+  ],
+  [
+   "Ești la pagina 18 și cauți pagina 27. Ce faci?",
+   "dau foile înainte",
+   [
+    "dau foile înapoi",
+    "închid cartea",
+    "rămân la aceeași"
+   ],
+   "27 e mai mare decât 18, deci mergi înainte."
+  ],
+  [
+   "Ești la pagina 45 și cauți pagina 60. Ce faci?",
+   "dau foile înainte",
+   [
+    "dau foile înapoi",
+    "închid cartea",
+    "rămân la aceeași"
+   ],
+   "60 e mai mare decât 45, deci mergi înainte."
+  ],
+  [
+   "Ești la pagina 30 și cauți pagina 8. Ce faci?",
+   "dau foile înapoi",
+   [
+    "dau foile înainte",
+    "închid cartea",
+    "rămân la aceeași"
+   ],
+   "8 e mai mic decât 30, deci te întorci."
+  ],
+  [
+   "Ești la pagina 25 și cauți pagina 14. Ce faci?",
+   "dau foile înapoi",
+   [
+    "dau foile înainte",
+    "închid cartea",
+    "rămân la aceeași"
+   ],
+   "14 e mai mic decât 25, deci te întorci."
+  ],
+  [
+   "Ești la pagina 40 și cauți pagina 31. Ce faci?",
+   "dau foile înapoi",
+   [
+    "dau foile înainte",
+    "închid cartea",
+    "rămân la aceeași"
+   ],
+   "31 e mai mic decât 40, deci te întorci."
+  ],
+  [
+   "Ești la pagina 52 și cauți pagina 17. Ce faci?",
+   "dau foile înapoi",
+   [
+    "dau foile înainte",
+    "închid cartea",
+    "rămân la aceeași"
+   ],
+   "17 e mai mic decât 52, deci te întorci."
+  ],
+  [
+   "Ești la pagina 60 și cauți pagina 9. Ce faci?",
+   "dau foile înapoi",
+   [
+    "dau foile înainte",
+    "închid cartea",
+    "rămân la aceeași"
+   ],
+   "9 e mai mic decât 60, deci te întorci."
+  ],
+  [
+   "Cuprins: „Ursulețul Mog” – 5, „Steaua căzătoare” – 12, „Iarna în pădure” – 20. La ce pagină e „Steaua căzătoare”?",
+   "12",
+   [
+    "5",
+    "20",
+    "21"
+   ],
+   "Lângă titlu scrie 12.",
+   "⭐"
+  ],
+  [
+   "Cuprins: „Ursulețul Mog” – 5, „Steaua căzătoare” – 12, „Iarna în pădure” – 20. Ce text începe la pagina 5?",
+   "Ursulețul Mog",
+   [
+    "Steaua căzătoare",
+    "Iarna în pădure",
+    "Cuprins"
+   ],
+   "Lângă 5 este Ursulețul Mog.",
+   "🐻"
+  ],
+  [
+   "Cuprins: „Ursulețul Mog” – 5, „Steaua căzătoare” – 12, „Iarna în pădure” – 20. Ce text începe la pagina 20?",
+   "Iarna în pădure",
+   [
+    "Ursulețul Mog",
+    "Steaua căzătoare",
+    "Pădurea iarna"
+   ],
+   "Lângă 20 este Iarna în pădure."
+  ],
+  [
+   "Cuprins: „Ursulețul Mog” – 5, „Steaua căzătoare” – 12, „Iarna în pădure” – 20. Care text este primul în carte?",
+   "Ursulețul Mog",
+   [
+    "Iarna în pădure",
+    "Steaua căzătoare",
+    "Cuprinsul cărții"
+   ],
+   "Are pagina cea mai mică: 5."
+  ],
+  [
+   "Cuprins: „Ursulețul Mog” – 5, „Steaua căzătoare” – 12, „Iarna în pădure” – 20. Care text este ultimul în carte?",
+   "Iarna în pădure",
+   [
+    "Ursulețul Mog",
+    "Steaua căzătoare",
+    "Steaua din pădure"
+   ],
+   "Are pagina cea mai mare: 20."
+  ],
+  [
+   "Unde se află de obicei cuprinsul?",
+   "la începutul sau la sfârșitul cărții",
+   [
+    "în mijlocul unei povești",
+    "pe fiecare pagină, jos",
+    "pe cotorul cărții, sus"
+   ],
+   "Cuprinsul e o listă la începutul sau la sfârșitul cărții."
+  ],
+  [
+   "Ce găsim în cuprins?",
+   "titlurile și paginile lor",
+   [
+    "ilustrațiile cărții",
+    "numele cititorilor",
+    "toate cuvintele grele"
+   ],
+   "Cuprinsul are titluri și numere de pagină."
+  ],
+  [
+   "Pe pagină, sus e un desen cu o vulpe, iar jos e textul. Unde e ilustrația?",
+   "sus",
+   [
+    "jos",
+    "în dreapta",
+    "în stânga"
+   ],
+   "Desenul este în partea de sus.",
+   "🦊"
+  ],
+  [
+   "Pe pagină, sus e textul, iar jos e un desen cu o broască țestoasă. Unde e ilustrația?",
+   "jos",
+   [
+    "sus",
+    "în stânga",
+    "în dreapta"
+   ],
+   "Desenul este în partea de jos.",
+   "🐢"
+  ],
+  [
+   "Ce rând citim după primul rând?",
+   "al doilea, de sub el",
+   [
+    "ultimul rând",
+    "rândul de deasupra",
+    "primul, din nou"
+   ],
+   "Coborâm rând cu rând."
+  ],
+  [
+   "Am terminat un rând. Unde mergem mai departe?",
+   "la începutul rândului de dedesubt",
+   [
+    "la sfârșitul rândului de sus",
+    "la mijlocul paginii",
+    "la ultimul rând"
+   ],
+   "Trecem la stânga rândului următor."
+  ],
+  [
+   "De unde începem să citim o pagină?",
+   "sus, în stânga",
+   [
+    "jos, în dreapta",
+    "de la mijloc",
+    "sus, în dreapta"
+   ],
+   "Primul cuvânt e sus, în stânga."
+  ],
+  [
+   "Pagina din dreapta are numărul mai mic decât cea din stânga.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Pagina din dreapta are numărul următor, mai mare."
+  ],
+  [
+   "Dacă sunt la pagina 10 și caut pagina 20, dau foile înainte.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "20 este mai mare decât 10."
+  ],
+  [
+   "Dacă sunt la pagina 40 și caut pagina 4, dau foile înainte.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "4 este mai mic decât 40, deci mă întorc."
+  ],
+  [
+   "Ultimul rând al paginii este jos.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Citim de sus în jos și terminăm jos."
+  ],
+  [
+   "Ce pagină lipsește: 33, 34, ___, 36?",
+   "35",
+   [
+    "37",
+    "32",
+    "53"
+   ],
+   "După 34 vine 35."
+  ],
+  [
+   "Ce pagină lipsește: 67, ___, 69, 70?",
+   "68",
+   [
+    "66",
+    "86",
+    "71"
+   ],
+   "Între 67 și 69 este 68."
+  ],
+  [
+   "Ce pagină lipsește: ___, 90, 91, 92?",
+   "89",
+   [
+    "93",
+    "80",
+    "98"
+   ],
+   "Înainte de 90 vine 89."
+  ],
+  [
+   "Care pagină este mai aproape de începutul cărții?",
+   "19",
+   [
+    "91",
+    "29",
+    "39"
+   ],
+   "Numărul cel mai mic e mai aproape de început."
+  ],
+  [
+   "Care pagină este mai aproape de sfârșitul cărții?",
+   "74",
+   [
+    "47",
+    "70",
+    "57"
+   ],
+   "Numărul cel mai mare e mai aproape de sfârșit."
+  ],
+  [
+   "Dan deschide cartea la pagina 15. Caută pagina 51. În ce parte dă foile?",
+   "înainte",
+   [
+    "înapoi",
+    "nicăieri",
+    "la copertă"
+   ],
+   "51 este mai mare decât 15."
+  ],
+  [
+   "În cuprins, lângă „Puiul” scrie 33. Ce facem ca să citim povestea?",
+   "deschidem la pagina 33",
+   [
+    "citim cuprinsul de 33 de ori",
+    "deschidem la pagina 3",
+    "citim primele 33 de rânduri"
+   ],
+   "Numărul din cuprins arată pagina.",
+   "🐥"
+  ],
+  [
+   "Pe o pagină sunt 4 rânduri. Al câtelea rând citim ultimul?",
+   "al patrulea",
+   [
+    "primul",
+    "al doilea",
+    "al treilea"
+   ],
+   "Ultimul rând e cel de jos, al patrulea."
+  ]
+ ],
+ "greu": [
+  [
+   "O poveste începe la pagina 12. Povestea următoare începe la pagina 20. La ce pagină se termină prima poveste?",
+   "19",
+   [
+    "20",
+    "12",
+    "21"
+   ],
+   "Se termină chiar înainte de 20, adică la 19."
+  ],
+  [
+   "O poveste începe la pagina 5. Povestea următoare începe la pagina 12. La ce pagină se termină prima poveste?",
+   "11",
+   [
+    "12",
+    "5",
+    "13"
+   ],
+   "Se termină chiar înainte de 12, adică la 11."
+  ],
+  [
+   "O poveste începe la pagina 20. Povestea următoare începe la pagina 31. La ce pagină se termină prima poveste?",
+   "30",
+   [
+    "31",
+    "20",
+    "32"
+   ],
+   "Se termină chiar înainte de 31, adică la 30."
+  ],
+  [
+   "O poveste începe la pagina 34. Povestea următoare începe la pagina 41. La ce pagină se termină prima poveste?",
+   "40",
+   [
+    "41",
+    "34",
+    "42"
+   ],
+   "Se termină chiar înainte de 41, adică la 40."
+  ],
+  [
+   "O poveste începe la pagina 46. Povestea următoare începe la pagina 58. La ce pagină se termină prima poveste?",
+   "57",
+   [
+    "58",
+    "46",
+    "59"
+   ],
+   "Se termină chiar înainte de 58, adică la 57."
+  ],
+  [
+   "Cartea e deschisă: în dreapta e pagina 13. Întorc o foaie înainte. Ce pagină e acum în stânga?",
+   "14",
+   [
+    "13",
+    "16",
+    "12"
+   ],
+   "Pe spatele paginii 13 este pagina 14."
+  ],
+  [
+   "Cartea e deschisă: în dreapta e pagina 27. Întorc o foaie înainte. Ce pagină e acum în stânga?",
+   "28",
+   [
+    "27",
+    "30",
+    "26"
+   ],
+   "Pe spatele paginii 27 este pagina 28."
+  ],
+  [
+   "Cartea e deschisă: în dreapta e pagina 45. Întorc o foaie înainte. Ce pagină e acum în stânga?",
+   "46",
+   [
+    "45",
+    "48",
+    "44"
+   ],
+   "Pe spatele paginii 45 este pagina 46."
+  ],
+  [
+   "Cartea e deschisă: în dreapta e pagina 69. Întorc o foaie înainte. Ce pagină e acum în stânga?",
+   "70",
+   [
+    "69",
+    "72",
+    "68"
+   ],
+   "Pe spatele paginii 69 este pagina 70."
+  ],
+  [
+   "Cartea e deschisă la paginile 8 și 9. Întorc o foaie înainte. Ce pagini văd acum?",
+   "10 și 11",
+   [
+    "9 și 10",
+    "11 și 12",
+    "6 și 7"
+   ],
+   "După 9 vin 10 (stânga) și 11 (dreapta)."
+  ],
+  [
+   "Cartea e deschisă la paginile 24 și 25. Întorc o foaie înainte. Ce pagini văd acum?",
+   "26 și 27",
+   [
+    "25 și 26",
+    "27 și 28",
+    "22 și 23"
+   ],
+   "După 25 vin 26 (stânga) și 27 (dreapta)."
+  ],
+  [
+   "Cartea e deschisă la paginile 50 și 51. Întorc o foaie înainte. Ce pagini văd acum?",
+   "52 și 53",
+   [
+    "51 și 52",
+    "53 și 54",
+    "48 și 49"
+   ],
+   "După 51 vin 52 (stânga) și 53 (dreapta)."
+  ],
+  [
+   "Ana caută pagina 25. A deschis cartea la 17, apoi la 30. Unde e pagina căutată?",
+   "între 17 și 30",
+   [
+    "înainte de 17",
+    "după 30",
+    "chiar la 30"
+   ],
+   "25 este mai mare decât 17 și mai mic decât 30."
+  ],
+  [
+   "Ana caută pagina 46. A deschis cartea la 44, apoi la 52. Unde e pagina căutată?",
+   "între 44 și 52",
+   [
+    "înainte de 44",
+    "după 52",
+    "chiar la 52"
+   ],
+   "46 este mai mare decât 44 și mai mic decât 52."
+  ],
+  [
+   "Ana caută pagina 66. A deschis cartea la 63, apoi la 70. Unde e pagina căutată?",
+   "între 63 și 70",
+   [
+    "înainte de 63",
+    "după 70",
+    "chiar la 70"
+   ],
+   "66 este mai mare decât 63 și mai mic decât 70."
+  ],
+  [
+   "Ana caută pagina 15. A deschis cartea la 8, apoi la 21. Unde e pagina căutată?",
+   "între 8 și 21",
+   [
+    "înainte de 8",
+    "după 21",
+    "chiar la 21"
+   ],
+   "15 este mai mare decât 8 și mai mic decât 21."
+  ],
+  [
+   "Cuprins: „Capra cu trei iezi” – 4, „Fata babei” – 17, „Ursul păcălit” – 29, „Ridichea uriașă” – 41. Ești la pagina 25. Ce poveste e înaintea ta?",
+   "Fata babei",
+   [
+    "Ursul păcălit",
+    "Ridichea uriașă",
+    "Capra cu iezi"
+   ],
+   "Pagina 25 e între 17 și 29, deci în „Fata babei”.",
+   "📚"
+  ],
+  [
+   "Cuprins: „Capra cu trei iezi” – 4, „Fata babei” – 17, „Ursul păcălit” – 29, „Ridichea uriașă” – 41. La ce pagină se termină „Ursul păcălit”?",
+   "40",
+   [
+    "41",
+    "29",
+    "30"
+   ],
+   "Următoarea poveste începe la 41, deci se termină la 40.",
+   "🐻"
+  ],
+  [
+   "Cuprins: „Capra cu trei iezi” – 4, „Fata babei” – 17, „Ursul păcălit” – 29, „Ridichea uriașă” – 41. Ești la pagina 30. Vrei „Capra cu trei iezi”. Ce faci?",
+   "dau foile înapoi",
+   [
+    "dau foile înainte",
+    "deschid la mijloc",
+    "închid cartea"
+   ],
+   "4 e mai mic decât 30, deci mă întorc.",
+   "🐐"
+  ],
+  [
+   "Cuprins: „Capra cu trei iezi” – 4, „Fata babei” – 17, „Ursul păcălit” – 29, „Ridichea uriașă” – 41. Ești la pagina 30. Vrei „Ridichea uriașă”. Ce faci?",
+   "dau foile înainte",
+   [
+    "dau foile înapoi",
+    "deschid la început",
+    "rămân la pagina 30"
+   ],
+   "41 e mai mare decât 30, deci merg înainte."
+  ],
+  [
+   "Cuprins: „Capra cu trei iezi” – 4, „Fata babei” – 17, „Ursul păcălit” – 29, „Ridichea uriașă” – 41. Care poveste este a treia în carte?",
+   "Ursul păcălit",
+   [
+    "Fata babei",
+    "Ridichea uriașă",
+    "Capra cu trei iezi"
+   ],
+   "Ordinea paginilor: 4, 17, 29, 41. A treia e la 29."
+  ],
+  [
+   "Cuprins: „Capra cu trei iezi” – 4, „Fata babei” – 17, „Ursul păcălit” – 29, „Ridichea uriașă” – 41. În ce poveste e pagina 20?",
+   "Fata babei",
+   [
+    "Ursul păcălit",
+    "Capra cu trei iezi",
+    "Ridichea uriașă"
+   ],
+   "20 este între 17 și 29."
+  ],
+  [
+   "Cuprins: „Capra cu trei iezi” – 4, „Fata babei” – 17, „Ursul păcălit” – 29, „Ridichea uriașă” – 41. În ce poveste e pagina 10?",
+   "Capra cu trei iezi",
+   [
+    "Fata babei",
+    "Ursul păcălit",
+    "Ridichea uriașă"
+   ],
+   "10 este între 4 și 17."
+  ],
+  [
+   "Cuprins: „Capra cu trei iezi” – 4, „Fata babei” – 17, „Ursul păcălit” – 29, „Ridichea uriașă” – 41. Ce poveste începe imediat după „Fata babei”?",
+   "Ursul păcălit",
+   [
+    "Capra cu trei iezi",
+    "Ridichea uriașă",
+    "Fata moșului"
+   ],
+   "După 17 urmează 29: „Ursul păcălit”."
+  ],
+  [
+   "Ce pagini nu pot fi una lângă alta într-o carte deschisă?",
+   "14 și 16",
+   [
+    "14 și 15",
+    "20 și 21",
+    "8 și 9"
+   ],
+   "Paginile alăturate au numere unul după altul."
+  ],
+  [
+   "Care șir de pagini este în ordine?",
+   "18, 19, 20, 21",
+   [
+    "18, 20, 19, 21",
+    "21, 19, 20, 18",
+    "18, 19, 21, 20"
+   ],
+   "Paginile cresc mereu cu câte unu."
+  ],
+  [
+   "Care șir de pagini este în ordine?",
+   "37, 38, 39, 40",
+   [
+    "37, 39, 38, 40",
+    "40, 38, 39, 37",
+    "38, 37, 39, 40"
+   ],
+   "Paginile cresc mereu cu câte unu."
+  ],
+  [
+   "Lipsește un număr: 46, 47, ___, 49. Ce pagină lipsește?",
+   "48",
+   [
+    "45",
+    "50",
+    "84"
+   ],
+   "După 47 vine 48."
+  ],
+  [
+   "Lipsește un număr: 58, 59, ___, 61. Ce pagină lipsește?",
+   "60",
+   [
+    "50",
+    "62",
+    "69"
+   ],
+   "După 59 vine 60."
+  ],
+  [
+   "O pagină are trei rânduri. Ce cuvânt citim al doilea?",
+   "cuvântul de lângă primul, în dreapta",
+   [
+    "primul cuvânt de pe rândul de jos",
+    "ultimul cuvânt de pe rând",
+    "cuvântul de sus, din dreapta"
+   ],
+   "În rând mergem spre dreapta."
+  ],
+  [
+   "Ce citim imediat după ultimul cuvânt din primul rând?",
+   "primul cuvânt din al doilea rând",
+   [
+    "ultimul cuvânt din al doilea rând",
+    "primul cuvânt din primul rând",
+    "ultimul cuvânt de pe pagină"
+   ],
+   "Coborâm și începem rândul următor din stânga."
+  ],
+  [
+   "Numărul paginii e jos. Titlul e sus, la mijloc. Desenul e în dreapta. Ce e în partea de jos?",
+   "numărul paginii",
+   [
+    "titlul",
+    "desenul",
+    "primul rând"
+   ],
+   "Jos stă numărul paginii."
+  ],
+  [
+   "Pe pagină: titlul e sus, desenul e în stânga, textul e în dreapta. Unde e desenul?",
+   "în stânga",
+   [
+    "în dreapta",
+    "sus",
+    "jos"
+   ],
+   "Desenul e în partea stângă."
+  ],
+  [
+   "Mihai are o carte cu 30 de pagini. A citit până la pagina 29. Câte pagini mai are de citit?",
+   "1",
+   [
+    "2",
+    "0",
+    "29"
+   ],
+   "A mai rămas doar pagina 30."
+  ],
+  [
+   "Ioana citește în fiecare zi două pagini. Azi a citit paginile 10 și 11. Ce pagini citește mâine?",
+   "12 și 13",
+   [
+    "11 și 12",
+    "10 și 11",
+    "13 și 14"
+   ],
+   "Continuă cu paginile care urmează: 12 și 13."
+  ],
+  [
+   "Ioana citește în fiecare zi trei pagini. Azi a citit paginile 21, 22 și 23. Ce pagini citește mâine?",
+   "24, 25 și 26",
+   [
+    "23, 24 și 25",
+    "22, 23 și 24",
+    "25, 26 și 27"
+   ],
+   "Continuă de la 24."
+  ],
+  [
+   "Într-o carte deschisă, în stânga e pagina 31 și în dreapta pagina 30.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "În dreapta e numărul mai mare: 30 în stânga, 31 în dreapta."
+  ],
+  [
+   "Dacă o poveste începe la pagina 10 și următoarea la pagina 15, prima se termină la pagina 14.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Pagina dinainte de 15 este 14."
+  ],
+  [
+   "După ultimul cuvânt din rând, trecem la rândul de dedesubt, în stânga.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Citim de la stânga la dreapta, de sus în jos."
+  ],
+  [
+   "Paginile 26 și 28 pot fi una lângă alta în cartea deschisă.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Lângă 26 este 27."
+  ],
+  [
+   "Cartea e deschisă la paginile 18 și 19. Mă întorc o foaie înapoi. Ce pagini văd?",
+   "16 și 17",
+   [
+    "17 și 18",
+    "20 și 21",
+    "19 și 20"
+   ],
+   "Înainte de 18 sunt 16 și 17."
+  ],
+  [
+   "Cartea e deschisă la paginile 40 și 41. Mă întorc o foaie înapoi. Ce pagini văd?",
+   "38 și 39",
+   [
+    "39 și 40",
+    "42 și 43",
+    "41 și 42"
+   ],
+   "Înainte de 40 sunt 38 și 39."
+  ],
+  [
+   "Cartea e deschisă la paginile 62 și 63. Dau două foi înainte. Ce pagini văd?",
+   "66 și 67",
+   [
+    "64 și 65",
+    "63 și 64",
+    "68 și 69"
+   ],
+   "O foaie: 64 și 65; încă una: 66 și 67."
+  ],
+  [
+   "O poveste are paginile 22, 23, 24 și 25. Câte pagini are povestea?",
+   "4",
+   [
+    "3",
+    "5",
+    "25"
+   ],
+   "Numărăm paginile: 22, 23, 24, 25."
+  ],
+  [
+   "O poveste începe la pagina 30 și se termină la pagina 33. Câte pagini are?",
+   "4",
+   [
+    "3",
+    "33",
+    "5"
+   ],
+   "30, 31, 32, 33 – patru pagini."
+  ],
+  [
+   "Radu a citit de la pagina 10 până la pagina 15, fără să sară. Care pagină NU a citit-o?",
+   "16",
+   [
+    "12",
+    "14",
+    "11"
+   ],
+   "A citit 10, 11, 12, 13, 14, 15."
+  ],
+  [
+   "Pe pagina 7 desenul e jos. Textul e deasupra. Ce citim primul pe pagină?",
+   "primul rând de sus",
+   [
+    "desenul de jos",
+    "numărul paginii",
+    "ultimul rând"
+   ],
+   "Începem cu primul rând, sus, în stânga."
+  ],
+  [
+   "Sorina spune: „Ultimul rând e cel de sus.” Ce greșeală a făcut?",
+   "ultimul rând este jos",
+   [
+    "ultimul rând este la mijloc",
+    "nu există ultimul rând",
+    "primul rând este jos"
+   ],
+   "Citim de sus în jos, deci ultimul rând e jos."
+  ],
+  [
+   "Andrei citește un rând începând din dreapta. Ce greșeală face?",
+   "trebuie să înceapă din stânga",
+   [
+    "trebuie să înceapă de jos",
+    "trebuie să înceapă de la mijloc",
+    "nu face nicio greșeală"
+   ],
+   "Citim de la stânga la dreapta."
+  ],
+  [
+   "În cuprins: „Toamna” – 8, „Iarna” – 14, „Primăvara” – 22. Ana e la pagina 16. Ce citește?",
+   "Iarna",
+   [
+    "Toamna",
+    "Primăvara",
+    "Vara"
+   ],
+   "16 este între 14 și 22.",
+   "❄️"
+  ],
+  [
+   "În cuprins: „Toamna” – 8, „Iarna” – 14, „Primăvara” – 22. Câte pagini are „Iarna”?",
+   "8",
+   [
+    "7",
+    "14",
+    "22"
+   ],
+   "Paginile 14–21: opt pagini."
+  ],
+  [
+   "În cuprins: „Toamna” – 8, „Iarna” – 14, „Primăvara” – 22. Pe ce pagină se termină „Toamna”?",
+   "13",
+   [
+    "14",
+    "8",
+    "12"
+   ],
+   "„Iarna” începe la 14, deci „Toamna” se termină la 13.",
+   "🍂"
+  ],
+  [
+   "Pe spatele paginii 9 este pagina 10.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Foaia are pe o parte 9, pe cealaltă 10."
+  ],
+  [
+   "Dacă deschid cartea la paginile 20 și 21 și dau o foaie înainte, văd paginile 21 și 22.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Văd 22 și 23."
+  ],
+  [
+   "Cuprinsul poate fi la sfârșitul cărții.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Cuprinsul e la început sau la sfârșit."
+  ]
+ ]
+}

@@ -1,0 +1,1728 @@
+{
+ "id": "2-dezvoltare-respectul-cooperarea",
+ "titlu": "Respect, cooperare și compromis în prietenie",
+ "clasa": 2,
+ "materie": "dezvoltare",
+ "usor": [
+  [
+   "Ai nevoie de creionul colegei de bancă. Ce faci?",
+   "îi cer voie",
+   [
+    "îl iau direct",
+    "îl ascund",
+    "îl rup în două"
+   ],
+   "Lucrurile altora le luăm doar după ce cerem voie.",
+   "✏️"
+  ],
+  [
+   "Ce înseamnă să cooperezi?",
+   "să lucrezi împreună",
+   [
+    "să lucrezi împotrivă",
+    "să copiezi tema",
+    "să stai deoparte"
+   ],
+   "Cooperarea înseamnă să lucrăm împreună pentru același scop.",
+   "🤝"
+  ],
+  [
+   "Ce înseamnă compromisul?",
+   "fiecare cedează puțin",
+   [
+    "câștigă cel care strigă mai tare",
+    "nimeni nu cedează deloc",
+    "unul ia totul"
+   ],
+   "Compromisul înseamnă că fiecare renunță la puțin.",
+   "🤝"
+  ],
+  [
+   "Colegul are altă părere decât tine. Ce faci?",
+   "îl ascult",
+   [
+    "râd de el",
+    "strig la el",
+    "plec supărat"
+   ],
+   "Respectăm și părerile diferite.",
+   "👂"
+  ],
+  [
+   "Un coleg nu vrea să fie îmbrățișat. Ce faci?",
+   "respect asta",
+   [
+    "insist mult",
+    "mă supăr pe el",
+    "îl îmbrățișez"
+   ],
+   "Respectăm un „nu”.",
+   "✋"
+  ],
+  [
+   "Ce face un coechipier bun?",
+   "își face partea",
+   [
+    "lasă totul altora",
+    "strică lucrarea",
+    "doar privește"
+   ],
+   "Când fiecare își face partea, echipa reușește.",
+   "👍"
+  ],
+  [
+   "Un prieten îți cere să faci ceva periculos. Ce faci?",
+   "spun nu",
+   [
+    "accept repede",
+    "fac în secret",
+    "tac și fac"
+   ],
+   "La ceva periculos spunem nu, chiar și unui prieten.",
+   "🛑"
+  ],
+  [
+   "Cum le vorbim colegilor?",
+   "frumos",
+   [
+    "urât",
+    "răstit",
+    "batjocoritor"
+   ],
+   "Respectul începe cu vorbele frumoase.",
+   "💬"
+  ],
+  [
+   "Care cuvânt arată respect?",
+   "te rog",
+   [
+    "dă-mi",
+    "taci",
+    "pleacă"
+   ],
+   "„Te rog” este un cuvânt politicos.",
+   "🙏"
+  ],
+  [
+   "Ce spui când un coleg te ajută?",
+   "mulțumesc",
+   [
+    "gata",
+    "și ce?",
+    "nimic"
+   ],
+   "Un mesaj de mulțumire arată că prețuim ajutorul.",
+   "💐"
+  ],
+  [
+   "Ce înseamnă să respecți lucrurile altora?",
+   "să ai grijă de ele",
+   [
+    "să le strici",
+    "să le ascunzi",
+    "să le arunci"
+   ],
+   "Avem grijă de lucrurile altora ca de ale noastre.",
+   "🎒"
+  ],
+  [
+   "Lucrăm în echipă la un afiș. Fiecare...",
+   "are un rol",
+   [
+    "stă deoparte",
+    "face ce vrea",
+    "strică ceva"
+   ],
+   "La cooperare, fiecare are un rol.",
+   "🖼️"
+  ],
+  [
+   "Care sunt cele trei cuvinte ale lecției?",
+   "respect, cooperare, compromis",
+   [
+    "ceartă, joacă, somn",
+    "teme, note, pauze",
+    "minge, coardă, joc"
+   ],
+   "Respectul, cooperarea și compromisul țin prieteniile vii.",
+   "⭐"
+  ],
+  [
+   "Prietenii buni se ajută unii pe alții.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Prietenii se sprijină.",
+   "🤗"
+  ],
+  [
+   "Ca să respectăm pe cineva, îi luăm lucrurile fără să întrebăm.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Întâi cerem voie.",
+   "❌"
+  ],
+  [
+   "Cum îi asculți pe colegi?",
+   "până termină de vorbit",
+   [
+    "îi întrerup mereu, cu glume",
+    "mă uit în altă parte",
+    "vorbesc peste ei"
+   ],
+   "Respectul înseamnă să-l lași pe celălalt să termine.",
+   "👂"
+  ],
+  [
+   "Radu vrea fotbal, Bianca vrea v-ați ascunselea. Ce e un compromis?",
+   "întâi unul, apoi altul",
+   [
+    "doar fotbal",
+    "nu se mai joacă",
+    "doar cine strigă"
+   ],
+   "Fiecare cedează puțin și amândoi se joacă ce le place.",
+   "⚽"
+  ],
+  [
+   "Ce ne ajută să ne facem prieteni?",
+   "un hobby comun",
+   [
+    "o ceartă mare, din pauză",
+    "o glumă urâtă",
+    "o poreclă"
+   ],
+   "Interesele comune ne apropie.",
+   "🎨"
+  ],
+  [
+   "Ce spui când greșești față de un coleg?",
+   "îmi pare rău",
+   [
+    "n-am făcut nimic",
+    "e vina ta",
+    "nu-mi pasă"
+   ],
+   "Cerem iertare când greșim.",
+   "😔"
+  ],
+  [
+   "Care faptă arată cooperare?",
+   "ne împărțim treaba",
+   [
+    "fac totul singur, fără ei",
+    "nu ajut deloc",
+    "ascund lipiciul"
+   ],
+   "Împărțim treaba ca să lucrăm toți.",
+   "🧩"
+  ],
+  [
+   "Cum ceri o jucărie unui prieten?",
+   "Mi-o împrumuți, te rog?",
+   [
+    "Dă-mi-o acum!",
+    "E a mea!",
+    "O iau eu!"
+   ],
+   "Cerem politicos, cu „te rog”.",
+   "🧸"
+  ],
+  [
+   "Cine poate fi prietenul tău?",
+   "orice coleg cumsecade",
+   [
+    "doar cel mai înalt",
+    "doar cel cu jucării scumpe",
+    "doar cel mai mare"
+   ],
+   "Prietenia nu ține de înălțime sau de jucării.",
+   "👫"
+  ],
+  [
+   "Un coleg e nou în clasă. Ce faci?",
+   "îl invit la joacă",
+   [
+    "îl ocolesc",
+    "râd de el",
+    "îl ignor"
+   ],
+   "Un gest prietenos începe o prietenie.",
+   "👋"
+  ],
+  [
+   "Ce arată un zâmbet către un coleg?",
+   "prietenie",
+   [
+    "supărare",
+    "plictiseală",
+    "frică"
+   ],
+   "Zâmbetul spune: îmi pare bine că ești aici.",
+   "😊"
+  ],
+  [
+   "Care comportament strică o prietenie?",
+   "să râzi de prieten",
+   [
+    "să-l ajuți",
+    "să-l asculți",
+    "să-i mulțumești"
+   ],
+   "Batjocura rănește și strică prietenia.",
+   "💔"
+  ],
+  [
+   "Care comportament păstrează o prietenie?",
+   "să te ții de cuvânt",
+   [
+    "să minți des",
+    "să bârfești",
+    "să promiți și să uiți"
+   ],
+   "Prietenul de încredere se ține de cuvânt.",
+   "🤝"
+  ],
+  [
+   "Doi prieteni vor același leagăn. Ce fac?",
+   "se dau pe rând",
+   [
+    "se împing",
+    "se ceartă",
+    "pleacă amândoi"
+   ],
+   "Pe rând, fiecare se bucură de leagăn.",
+   "🎠"
+  ],
+  [
+   "Echipa face un afiș. Ce spui când cineva vrea să facă tot?",
+   "Hai să împărțim treaba!",
+   [
+    "Fă tu tot!",
+    "Eu plec!",
+    "Nu mă interesează!"
+   ],
+   "Îi propunem prietenos să lucrăm toți.",
+   "🖌️"
+  ],
+  [
+   "Ce înseamnă „a respecta un nu”?",
+   "nu insist",
+   [
+    "insist mai tare",
+    "mă supăr",
+    "râd de el"
+   ],
+   "Dacă cineva spune nu, nu insistăm.",
+   "✋"
+  ],
+  [
+   "Când lucrăm împreună, terminăm...",
+   "mai repede",
+   [
+    "mai târziu",
+    "niciodată",
+    "mai greu"
+   ],
+   "Împreună lucrăm mai repede și mai frumos.",
+   "⏱️"
+  ],
+  [
+   "Ce faci cu ideile colegilor din echipă?",
+   "le ascult",
+   [
+    "le ignor",
+    "râd de ele",
+    "le opresc"
+   ],
+   "Toate ideile sunt ascultate.",
+   "💡"
+  ],
+  [
+   "Cine are dreptate când doi prieteni vor jocuri diferite?",
+   "pot avea amândoi",
+   [
+    "doar cel mai mare",
+    "doar cel mai tare",
+    "doar cel care strigă"
+   ],
+   "E firesc ca fiecare să vrea ce îi place.",
+   "🤔"
+  ],
+  [
+   "Ce faci dacă ai stricat din greșeală jocul colegului?",
+   "îmi cer scuze și ajut",
+   [
+    "fug repede din clasă",
+    "ascund jocul stricat",
+    "spun că n-am fost eu deloc"
+   ],
+   "Ne cerem scuze și reparăm cât putem.",
+   "🧱"
+  ],
+  [
+   "Un bilețel „Mulțumesc că m-ai ajutat!” este un mesaj de...",
+   "mulțumire",
+   [
+    "ceartă",
+    "supărare mare",
+    "scuză"
+   ],
+   "Așa arătăm recunoștință.",
+   "💌"
+  ],
+  [
+   "Care cuvânt NU arată respect?",
+   "prostule",
+   [
+    "te rog",
+    "mulțumesc",
+    "scuze"
+   ],
+   "Poreclele urâte rănesc.",
+   "🚫"
+  ],
+  [
+   "Ce faci când un coleg vorbește?",
+   "îl privesc și ascult",
+   [
+    "mă joc cu creionul",
+    "vorbesc cu altul",
+    "mă întorc cu spatele"
+   ],
+   "Privirea arată că ascultăm.",
+   "👀"
+  ],
+  [
+   "Ce faci înainte să intri în joaca altor copii?",
+   "întreb dacă pot intra",
+   [
+    "intru direct",
+    "le iau mingea",
+    "îi împing"
+   ],
+   "Cerem voie și apoi intrăm în joc.",
+   "⚽"
+  ],
+  [
+   "La un joc în echipă, fiecare are nevoie de...",
+   "un rol",
+   [
+    "o pedeapsă",
+    "o ceartă",
+    "o scuză"
+   ],
+   "Rolurile ne ajută să lucrăm împreună.",
+   "🎭"
+  ],
+  [
+   "Prietenia are nevoie de grijă, ca o floare.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Prietenia crește când o îngrijim cu fapte bune.",
+   "🌷"
+  ],
+  [
+   "Compromisul înseamnă să faci tot ce vrea celălalt.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "La compromis, fiecare cedează puțin.",
+   "❌"
+  ],
+  [
+   "Cum îți arăți respectul față de bunici?",
+   "le vorbesc frumos",
+   [
+    "le întorc spatele",
+    "strig la ei",
+    "nu le răspund"
+   ],
+   "Respectăm adulții vorbindu-le frumos.",
+   "👵"
+  ],
+  [
+   "Ce facem cu jucăria împrumutată?",
+   "o dăm înapoi întreagă",
+   [
+    "o păstrăm",
+    "o stricăm",
+    "o pierdem"
+   ],
+   "Avem grijă și o returnăm.",
+   "🪀"
+  ],
+  [
+   "Cum spunem că nu suntem de acord?",
+   "calm și politicos",
+   [
+    "țipând",
+    "jignind",
+    "trântind ușa"
+   ],
+   "Ne spunem părerea fără să jignim.",
+   "🗣️"
+  ],
+  [
+   "Ce simte un coleg când e lăsat pe dinafară?",
+   "tristețe",
+   [
+    "bucurie",
+    "mândrie",
+    "veselie mare"
+   ],
+   "Când îl primim în joc, îl facem fericit.",
+   "😢"
+  ],
+  [
+   "Ce faci când colegul tău câștigă la un joc?",
+   "îl felicit",
+   [
+    "mă supăr",
+    "îl acuz că a trișat",
+    "plec"
+   ],
+   "Felicitarea arată respect.",
+   "🏆"
+  ],
+  [
+   "Ce ne apropie de un prieten nou?",
+   "aceleași pasiuni",
+   [
+    "aceleași certuri",
+    "aceleași glume urâte",
+    "aceeași bancă stricată"
+   ],
+   "Hobby-urile comune ne ajută să cooperăm.",
+   "🎸"
+  ],
+  [
+   "Andrei și Mara iubesc desenul. Ce pot face împreună?",
+   "un desen comun",
+   [
+    "o ceartă",
+    "o întrecere urâtă",
+    "nimic"
+   ],
+   "Interesul comun îi ajută să coopereze.",
+   "🖍️"
+  ],
+  [
+   "În clasă e o singură minge. Ce e corect?",
+   "ne jucăm cu toții",
+   [
+    "o ia cel mai rapid",
+    "o ascundem",
+    "nu o dăm nimănui"
+   ],
+   "Împărțim și ne jucăm împreună.",
+   "⚽"
+  ],
+  [
+   "Un coleg plânge. Ce faci?",
+   "îl întreb ce s-a întâmplat",
+   [
+    "râd de el",
+    "îl ignor",
+    "îl imit"
+   ],
+   "Îi arătăm că ne pasă de el.",
+   "🤗"
+  ],
+  [
+   "Când ceri ceva, spui...",
+   "te rog",
+   [
+    "imediat",
+    "dă-mi",
+    "acum"
+   ],
+   "„Te rog” face orice cerere politicoasă.",
+   "🙏"
+  ],
+  [
+   "Cine face un afiș mai frumos?",
+   "o echipă unită",
+   [
+    "o echipă certată",
+    "un copil supărat",
+    "o echipă care nu vorbește"
+   ],
+   "Cooperarea aduce rezultate frumoase.",
+   "🌟"
+  ],
+  [
+   "Ce face Sofia în echipa afișului despre toamnă?",
+   "lipește frunzele",
+   [
+    "scrie titlul",
+    "desenează",
+    "verifică"
+   ],
+   "Fiecare copil din echipă avea un rol.",
+   "🍂"
+  ]
+ ],
+ "normal": [
+  [
+   "Ce faci dacă un coleg nu e de acord cu ideea ta?",
+   "îl ascult și discutăm",
+   [
+    "îl ignor complet",
+    "mă supăr și plec imediat",
+    "îi spun că e prost"
+   ],
+   "Respectăm părerile diferite și discutăm calm.",
+   "💬"
+  ],
+  [
+   "În echipa afișului, Andrei verifică dacă n-au uitat nimic. Ce face el?",
+   "își face partea",
+   [
+    "stă degeaba",
+    "strică afișul",
+    "face tot singur"
+   ],
+   "Verificarea este și ea un rol important.",
+   "✅"
+  ],
+  [
+   "Darius scrie titlul afișului. Ce fel de comportament este?",
+   "cooperare",
+   [
+    "competiție",
+    "ceartă",
+    "compromis"
+   ],
+   "Fiecare face o parte pentru același scop.",
+   "✏️"
+  ],
+  [
+   "Tu vrei să desenați, prietenul vrea cuburi. Ce compromis găsiți?",
+   "întâi una, apoi alta",
+   [
+    "doar ce vreau eu",
+    "ne certăm",
+    "nu mai facem nimic deloc"
+   ],
+   "Așa fiecare face și ce îi place lui.",
+   "🧱"
+  ],
+  [
+   "Ce înseamnă „cooperare”?",
+   "lucrăm împreună pentru un scop",
+   [
+    "fiecare lucrează doar pentru el",
+    "unul comandă, ceilalți tac",
+    "ne întrecem cine strică"
+   ],
+   "Cooperarea are un scop comun.",
+   "🤝"
+  ],
+  [
+   "Ce înseamnă „competiție”?",
+   "o întrecere între noi",
+   [
+    "o lucrare făcută împreună",
+    "o împăcare",
+    "o cedare reciprocă"
+   ],
+   "La competiție ne întrecem, la cooperare lucrăm împreună.",
+   "🏁"
+  ],
+  [
+   "Care situație este o competiție?",
+   "o cursă cine ajunge primul",
+   [
+    "un afiș făcut de toată clasa",
+    "un joc pe rând",
+    "o temă în echipă"
+   ],
+   "La o cursă ne întrecem.",
+   "🏃"
+  ],
+  [
+   "Care situație este o cooperare?",
+   "construim împreună un castel",
+   [
+    "ne întrecem la alergare",
+    "ne certăm pe minge",
+    "fiecare lucrează singur"
+   ],
+   "Construim împreună, cu un scop comun.",
+   "🏰"
+  ],
+  [
+   "Cum trebuie să fie o competiție între prieteni?",
+   "corectă și prietenoasă",
+   [
+    "cu trișat",
+    "cu jigniri",
+    "cu împinsături și strigăte"
+   ],
+   "Și în întrecere ne respectăm.",
+   "🤝"
+  ],
+  [
+   "Prietenul tău a pierdut un joc. Ce îi spui?",
+   "Ai jucat bine!",
+   [
+    "Ești cel mai slab!",
+    "Ha, ai pierdut!",
+    "Nu mai juca!"
+   ],
+   "O vorbă bună păstrează prietenia.",
+   "🙂"
+  ],
+  [
+   "Ce înseamnă să spui „nu” unui lucru periculos?",
+   "să te protejezi",
+   [
+    "să fii rău",
+    "să strici prietenia",
+    "să fii fricos"
+   ],
+   "Prietenii adevărați ne înțeleg când spunem nu.",
+   "🛑"
+  ],
+  [
+   "Prietenul tău vrea să săriți gardul școlii. Ce compromis faceți?",
+   "niciunul, spun nu",
+   [
+    "sar doar puțin",
+    "sar eu primul",
+    "sar dacă nu vede nimeni"
+   ],
+   "Compromisul nu e pentru lucruri periculoase.",
+   "🚫"
+  ],
+  [
+   "Ce mesaj de mulțumire potrivit scrii doamnei învățătoare?",
+   "Vă mulțumesc că ne învățați!",
+   [
+    "Ne dați mai puține teme?",
+    "Ce oră e?",
+    "Mâine nu vin!"
+   ],
+   "Mesajul de mulțumire arată recunoștință.",
+   "💌"
+  ],
+  [
+   "Cum îi mulțumești bunicii pentru o prăjitură?",
+   "Mulțumesc, e foarte bună!",
+   [
+    "Doar atât?",
+    "Vreau alta, mai mare, acum!",
+    "Nu-mi place!"
+   ],
+   "Mulțumim cu drag pentru ce primim.",
+   "🍰"
+  ],
+  [
+   "Ce faci când vrei să intri într-o discuție?",
+   "aștept să termine celălalt",
+   [
+    "vorbesc peste el",
+    "strig numele meu",
+    "îl trag de mânecă până tace"
+   ],
+   "Așteptăm rândul, ca semn de respect.",
+   "⏳"
+  ],
+  [
+   "Cum respecți un coleg care se joacă altfel decât tine?",
+   "îl las să se joace cum îi place",
+   [
+    "îi spun că e ciudat și plictisitor",
+    "îi strici jocul",
+    "râd de el"
+   ],
+   "Fiecare are dreptul la gusturile lui.",
+   "🎲"
+  ],
+  [
+   "Ce le aduce cooperarea copiilor?",
+   "o lucrare mai frumoasă",
+   [
+    "mai multe certuri",
+    "mai multă oboseală",
+    "o lucrare stricată"
+   ],
+   "Împreună reușim lucruri mai frumoase.",
+   "🌈"
+  ],
+  [
+   "Un coechipier nu are idei. Ce faci?",
+   "îi propun un rol potrivit",
+   [
+    "îl dau afară din echipă, supărat",
+    "râd de el",
+    "îl las să stea"
+   ],
+   "Fiecare poate ajuta cu ceva.",
+   "🧩"
+  ],
+  [
+   "Ce spui ca să faci un compromis?",
+   "Azi alegi tu, mâine aleg eu.",
+   [
+    "Doar eu aleg mereu!",
+    "Tu nu alegi niciodată!",
+    "Nu mai vorbesc cu tine!"
+   ],
+   "Așa fiecare cedează puțin.",
+   "🔄"
+  ],
+  [
+   "Elena și Ioana vor amândouă culoarea roșie. Care e un compromis?",
+   "o folosesc pe rând",
+   [
+    "o rupe una dintre ele",
+    "o ascunde Elena",
+    "nu mai desenează"
+   ],
+   "Pe rând, fiecare o folosește.",
+   "🖍️"
+  ],
+  [
+   "Ce arată că ești un prieten bun?",
+   "îți ajuți prietenul la nevoie",
+   [
+    "îl lași singur la greu",
+    "îl bârfești",
+    "îi iei lucrurile"
+   ],
+   "Prietenul la nevoie se cunoaște.",
+   "🤗"
+  ],
+  [
+   "Ce faci când ai împrumutat o carte de la un coleg?",
+   "o păstrez curată și o returnez",
+   [
+    "o mâzgălesc",
+    "o dau altcuiva",
+    "o uit acasă luni întregi la rând"
+   ],
+   "Grija față de lucrurile altora arată respect.",
+   "📕"
+  ],
+  [
+   "Ce înseamnă să fii politicos?",
+   "să vorbești și să te porți frumos",
+   [
+    "să strigi ca să fii auzit",
+    "să te bagi în față",
+    "să râzi de alții"
+   ],
+   "Politețea arată respect.",
+   "🎩"
+  ],
+  [
+   "Ce comportament ajută la începutul unei prietenii?",
+   "să te prezinți și să zâmbești",
+   [
+    "să te lauzi tot timpul",
+    "să-l tachinezi",
+    "să-l eviți"
+   ],
+   "Un salut și un zâmbet deschid prietenia.",
+   "👋"
+  ],
+  [
+   "Ce comportament NU ajută o prietenie?",
+   "să spui secretele prietenului",
+   [
+    "să-l asculți",
+    "să-l ajuți",
+    "să te ții de cuvânt mereu față de el"
+   ],
+   "Secretele prietenului le păstrăm.",
+   "🤐"
+  ],
+  [
+   "Care e regula unei echipe bune?",
+   "toate ideile sunt ascultate",
+   [
+    "ascultăm doar pe cel mai mare",
+    "nu vorbim deloc",
+    "votează doar căpitanul"
+   ],
+   "Fiecare idee merită ascultată.",
+   "💡"
+  ],
+  [
+   "Ce faci dacă echipa a ales altă idee decât a ta?",
+   "lucrez cu drag la ea",
+   [
+    "nu mai ajut",
+    "mă supăr pe toți colegii",
+    "stric lucrarea"
+   ],
+   "Acceptăm alegerea echipei.",
+   "👍"
+  ],
+  [
+   "Mihai și Vlad vor să joace pe tabletă în același timp. Ce compromis găsesc?",
+   "câte zece minute fiecare",
+   [
+    "o ia cel mai puternic",
+    "se ceartă toată ziua",
+    "o ascunde unul de celălalt"
+   ],
+   "Timpul împărțit e corect pentru amândoi.",
+   "⏲️"
+  ],
+  [
+   "Ce simte un prieten când îi spui „mulțumesc”?",
+   "că e prețuit",
+   [
+    "că e certat",
+    "că e uitat",
+    "că e păcălit"
+   ],
+   "Mulțumirea îl face să se simtă prețuit.",
+   "💖"
+  ],
+  [
+   "Ce arată respectul față de doamna învățătoare?",
+   "o ascult și ridic mâna",
+   [
+    "vorbesc când vreau eu",
+    "mă plimb prin clasă, pe la bănci",
+    "strig răspunsul"
+   ],
+   "La oră ridicăm mâna și ascultăm.",
+   "🙋"
+  ],
+  [
+   "Ce faci cu un coleg care are alt hobby decât tine?",
+   "aflu ce îi place",
+   [
+    "îi spun că e plictisitor",
+    "nu vorbesc cu el",
+    "râd de hobby-ul lui"
+   ],
+   "Putem învăța lucruri noi unii de la alții.",
+   "🎻"
+  ],
+  [
+   "Ce face un copil care respectă regulile jocului?",
+   "joacă cinstit",
+   [
+    "trișează pe ascuns",
+    "schimbă regulile singur",
+    "pleacă când pierde"
+   ],
+   "Respectăm regulile stabilite împreună.",
+   "🎲"
+  ],
+  [
+   "De ce e bine să avem reguli când ne jucăm?",
+   "ca să fie corect pentru toți",
+   [
+    "ca să câștige mereu același copil",
+    "ca să ne certăm",
+    "ca să nu se joace nimeni"
+   ],
+   "Regulile fac jocul corect.",
+   "📜"
+  ],
+  [
+   "Ce faci când vezi un coleg care e tachinat?",
+   "îl apăr și chem un adult",
+   [
+    "râd și eu",
+    "mă uit și tac",
+    "îl tachinez și eu, ca ceilalți"
+   ],
+   "Îl ajutăm pe cel tratat urât.",
+   "🛡️"
+  ],
+  [
+   "Cum arăți respect față de părerea colegului?",
+   "spun: „Înțeleg ce spui.”",
+   [
+    "spun: „Taci, nu știi nimic!”",
+    "îi întorc spatele",
+    "dau din mână plictisit"
+   ],
+   "Arătăm că am înțeles, chiar dacă gândim altfel.",
+   "🗨️"
+  ],
+  [
+   "Ce înseamnă să cedezi puțin?",
+   "să renunți la o parte din ce vrei",
+   [
+    "să renunți la tot mereu",
+    "să nu renunți la nimic",
+    "să ceri mai mult"
+   ],
+   "Compromisul: fiecare renunță la o parte.",
+   "⚖️"
+  ],
+  [
+   "Într-o echipă, fiecare are o sarcină. Asta înseamnă...",
+   "cooperare",
+   [
+    "competiție",
+    "ceartă",
+    "plictiseală"
+   ],
+   "Împărțim sarcinile ca să lucrăm împreună.",
+   "🧩"
+  ],
+  [
+   "Care e un compromis bun la alegerea unui joc?",
+   "un joc care ne place amândurora",
+   [
+    "jocul preferat doar al meu",
+    "niciun joc",
+    "jocul celui mai mare"
+   ],
+   "Leapșa poate plăcea amândurora.",
+   "🏃"
+  ],
+  [
+   "Ce poți face ca să-ți păstrezi un prieten?",
+   "să petreci timp cu el",
+   [
+    "să-l uiți după o singură zi",
+    "să-l minți",
+    "să-l cerți mereu"
+   ],
+   "Prietenia are nevoie de timp și grijă.",
+   "⏳"
+  ],
+  [
+   "Respectăm doar copiii care ne plac.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Respectăm pe toată lumea.",
+   "❌"
+  ],
+  [
+   "Și când ne întrecem, putem rămâne prieteni.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "O întrecere corectă nu strică prietenia.",
+   "✅"
+  ],
+  [
+   "Compromisul e bun și atunci când ne pune în pericol.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Unde e pericol, spunem nu.",
+   "❌"
+  ],
+  [
+   "Mulțumirea poate fi spusă sau scrisă.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Putem spune „mulțumesc” sau putem scrie un bilețel.",
+   "✅"
+  ],
+  [
+   "Ce poți scrie pe o felicitare de mulțumire?",
+   "Mulțumesc că ești prietenul meu!",
+   [
+    "Să-mi dai și mie jucăria ta!",
+    "De ce nu m-ai invitat?",
+    "Ai întârziat iar!"
+   ],
+   "Mesajul de mulțumire e cald și sincer.",
+   "💌"
+  ],
+  [
+   "Ana a uitat acasă acuarelele. Ce faci?",
+   "îi împrumut ale mele",
+   [
+    "râd că le-a uitat",
+    "îi spun doamnei",
+    "o las fără"
+   ],
+   "Ajutorul la nevoie întărește prietenia.",
+   "🎨"
+  ],
+  [
+   "Ce faci când un coleg îți cere un lucru și nu vrei să-l dai?",
+   "spun politicos că nu pot",
+   [
+    "îl împing",
+    "țip la el",
+    "îl jignesc în fața tuturor"
+   ],
+   "Și un „nu” se spune frumos.",
+   "🙅"
+  ],
+  [
+   "Care e cel mai bun mod de a rezolva o ceartă?",
+   "vorbim calm și găsim o soluție",
+   [
+    "ne strigăm până obosim",
+    "nu ne mai vorbim niciodată",
+    "ne batem"
+   ],
+   "Discuția calmă aduce împăcarea.",
+   "🕊️"
+  ],
+  [
+   "Ce ne face să cooperăm ușor cu cineva?",
+   "un interes comun",
+   [
+    "o ceartă veche, din grădiniță",
+    "o poreclă urâtă",
+    "o minciună"
+   ],
+   "Pasiunile comune ne apropie.",
+   "🧲"
+  ],
+  [
+   "Cine lucrează bine în echipă?",
+   "cel care ascultă și ajută",
+   [
+    "cel care vrea să conducă singur",
+    "cel care stă deoparte",
+    "cel care critică tot"
+   ],
+   "Ascultarea și ajutorul fac echipa bună.",
+   "👂"
+  ],
+  [
+   "Cum procedezi când vrei să te joci cu mingea colegului?",
+   "îl întreb dacă îmi dă voie",
+   [
+    "i-o iau din mână",
+    "aștept să plece și o iau pe ascuns",
+    "o lovesc din mâna lui"
+   ],
+   "Cerem voie înainte să luăm.",
+   "⚽"
+  ],
+  [
+   "De ce e important să le mulțumim celor care ne ajută?",
+   "ca să știe că îi prețuim",
+   [
+    "ca să ne ajute iar gratis",
+    "ca să pară politicoși ei",
+    "nu e important"
+   ],
+   "Mulțumirea arată recunoștință.",
+   "💐"
+  ],
+  [
+   "Ce faci dacă prietenul tău vrea să se joace doar el cu jocul nou?",
+   "îi propun să ne jucăm pe rând",
+   [
+    "i-l smulg din mâini",
+    "mă plâng la toți",
+    "nu mai vorbesc deloc cu el"
+   ],
+   "Propunem un compromis.",
+   "🔁"
+  ],
+  [
+   "Respectul înseamnă și să ai grijă de...",
+   "lucrurile clasei",
+   [
+    "doar lucrurile tale",
+    "nimic",
+    "doar jucăriile noi"
+   ],
+   "Respectăm și ce folosim împreună.",
+   "🏫"
+  ]
+ ],
+ "greu": [
+  [
+   "Miruna desenează, Darius scrie, Sofia lipește, Andrei verifică. Ce lipsește dacă Darius pleacă?",
+   "titlul afișului",
+   [
+    "desenul afișului",
+    "frunzele lipite",
+    "verificarea"
+   ],
+   "Fiecare rol e important: fără Darius nu e titlu.",
+   "🖼️"
+  ],
+  [
+   "Radu și Bianca se joacă întâi fotbal, apoi v-ați ascunselea. Ce au făcut?",
+   "un compromis",
+   [
+    "o competiție",
+    "o ceartă",
+    "o greșeală"
+   ],
+   "Fiecare a cedat puțin.",
+   "⚽"
+  ],
+  [
+   "Sara și Dan se întrec la desen, apoi fac împreună o expoziție. Care parte e cooperarea?",
+   "expoziția făcută împreună",
+   [
+    "întrecerea la desen",
+    "alegerea câștigătorului clasei",
+    "desenul fiecăruia"
+   ],
+   "Expoziția au făcut-o împreună.",
+   "🖼️"
+  ],
+  [
+   "Care propoziție descrie o competiție, NU o cooperare?",
+   "Vrem fiecare să ajungem primii.",
+   [
+    "Lucrăm împreună la machetă.",
+    "Ne împărțim sarcinile.",
+    "Ne ajutăm să terminăm."
+   ],
+   "În competiție fiecare vrea să câștige.",
+   "🏁"
+  ],
+  [
+   "Un coleg spune: „Fac eu tot afișul, voi doar priviți!” Ce greșește?",
+   "nu lasă echipa să coopereze",
+   [
+    "lucrează prea încet",
+    "desenează prea frumos",
+    "ascultă toate ideile"
+   ],
+   "Cooperarea înseamnă că lucrăm toți.",
+   "🖌️"
+  ],
+  [
+   "Care NU este un compromis?",
+   "Jucăm doar ce vreau eu.",
+   [
+    "Azi alegi tu, mâine eu.",
+    "Jucăm câte puțin din ambele.",
+    "Alegem un joc nou, comun."
+   ],
+   "La compromis cedează amândoi.",
+   "🤔"
+  ],
+  [
+   "Prietenul te roagă să minți pentru el la doamna învățătoare. Ce faci?",
+   "refuz politicos",
+   [
+    "mint ca să-l ajut",
+    "mint doar puțin",
+    "spun că nu știu nimic"
+   ],
+   "Minciuna nu e un compromis bun.",
+   "🛑"
+  ],
+  [
+   "Andrei vrea să construiască un turn înalt, Ilinca unul lat. Care compromis e cel mai potrivit?",
+   "un turn lat la bază și înalt",
+   [
+    "doar turnul înalt",
+    "doar turnul lat",
+    "nu mai construiesc nimic deloc"
+   ],
+   "Așa fiecare pune ceva din ideea lui.",
+   "🏗️"
+  ],
+  [
+   "Vlad îi ia mereu creioanele lui Matei fără să întrebe. Ce regulă de respect încalcă?",
+   "cerem voie înainte să luăm",
+   [
+    "vorbim frumos cu toți",
+    "ascultăm părerile tuturor celorlalți",
+    "respectăm un nu"
+   ],
+   "Lucrurile altora le luăm doar cu voie.",
+   "✏️"
+  ],
+  [
+   "Ioana spune „nu” când Paul vrea să-i împrumute caietul. Paul insistă. Ce ar trebui să facă Paul?",
+   "să respecte refuzul",
+   [
+    "să ia caietul pe ascuns",
+    "să insiste mai tare",
+    "să se plângă la toți"
+   ],
+   "Respectăm un nu.",
+   "✋"
+  ],
+  [
+   "Care pereche de cuvinte se potrivește?",
+   "compromis – fiecare cedează",
+   [
+    "cooperare – fiecare singur",
+    "respect – iau fără voie",
+    "competiție – lucrăm împreună"
+   ],
+   "Compromisul înseamnă că fiecare cedează puțin.",
+   "🔗"
+  ],
+  [
+   "Ce pereche de cuvinte e corectă?",
+   "cooperare – un scop comun",
+   [
+    "compromis – câștigă unul singur",
+    "respect – vorbe urâte",
+    "prietenie – minciună"
+   ],
+   "Cooperăm pentru același scop.",
+   "🔗"
+  ],
+  [
+   "Cum continui propoziția „Respectul înseamnă...”?",
+   "să vorbesc frumos și să cer voie",
+   [
+    "să fac doar ce vreau eu",
+    "să câștig mereu",
+    "să nu ascult pe nimeni din clasă"
+   ],
+   "Așa spune regula lecției.",
+   "⭐"
+  ],
+  [
+   "Ce înseamnă „toate ideile sunt ascultate”?",
+   "fiecare își poate spune părerea",
+   [
+    "doar căpitanul are idei",
+    "ideile bune sunt doar ale mele, mereu",
+    "nimeni nu vorbește"
+   ],
+   "Respectăm ideile fiecăruia.",
+   "💡"
+  ],
+  [
+   "Tudor câștigă o cursă și râde de cei care au pierdut. Ce lipsește?",
+   "respectul față de colegi",
+   [
+    "viteza la alergare",
+    "puterea de a câștiga mereu",
+    "dorința de a juca"
+   ],
+   "Câștigătorul respectă și el pe ceilalți.",
+   "🏆"
+  ],
+  [
+   "De ce un hobby comun ajută cooperarea?",
+   "avem același scop și ne place",
+   [
+    "ne certăm mai puțin pe teme",
+    "nu mai avem nevoie de nicio regulă",
+    "câștigă mereu unul"
+   ],
+   "Interesele comune ne apropie.",
+   "🎨"
+  ],
+  [
+   "Ce faci întâi când ai o neînțelegere cu un prieten?",
+   "ascult ce vrea el",
+   [
+    "strig ce vreau eu",
+    "plec fără o vorbă",
+    "îl acuz pe el"
+   ],
+   "Ascultarea deschide drumul spre compromis.",
+   "👂"
+  ],
+  [
+   "Care mesaj de mulțumire este cel mai potrivit pentru un coleg care te-a ajutat la teme?",
+   "Mulțumesc, m-ai ajutat să înțeleg!",
+   [
+    "Mersi, acum fă-mi și restul!",
+    "Bine că ai terminat.",
+    "Puteai să explici mai bine."
+   ],
+   "Mulțumim sincer pentru ajutor.",
+   "💌"
+  ],
+  [
+   "Pe care dintre aceste comportamente îl alegi ca să păstrezi o prietenie?",
+   "îmi cer iertare când greșesc",
+   [
+    "ascund greșeala mereu",
+    "dau vina pe prieten",
+    "mă prefac că nu s-a întâmplat"
+   ],
+   "Iertarea ne împacă.",
+   "🙏"
+  ],
+  [
+   "Ce se întâmplă dacă într-o echipă nimeni nu face compromisuri?",
+   "echipa se ceartă și nu termină",
+   [
+    "echipa termină mai repede",
+    "toți sunt mulțumiți",
+    "lucrarea iese perfectă din prima"
+   ],
+   "Fără compromis apar certurile.",
+   "⚠️"
+  ],
+  [
+   "Care cuvânt lipsește? „Când fiecare cedează puțin, facem un ___.”",
+   "compromis",
+   [
+    "concurs",
+    "conflict mare",
+    "capriciu"
+   ],
+   "Compromisul înseamnă cedare reciprocă.",
+   "🤝"
+  ],
+  [
+   "Care cuvânt lipsește? „Când lucrăm împreună pentru același scop, facem ___.”",
+   "cooperare",
+   [
+    "competiție",
+    "comparație",
+    "cerere"
+   ],
+   "Cooperarea are un scop comun.",
+   "🤝"
+  ],
+  [
+   "Care cuvânt lipsește? „Când vorbim frumos și cerem voie, arătăm ___.”",
+   "respect",
+   [
+    "rușine",
+    "răbdare",
+    "reproș"
+   ],
+   "Respectul se vede în vorbe și fapte.",
+   "🙏"
+  ],
+  [
+   "Care faptă NU arată respect?",
+   "să răspunzi în locul colegului întrebat",
+   [
+    "să-l lași să termine",
+    "să-l asculți",
+    "să-i spui „te rog”"
+   ],
+   "Fiecare are dreptul să răspundă singur.",
+   "🙊"
+  ],
+  [
+   "Ana vrea să citească, Ioana vrea să coloreze. Au o singură oră. Ce compromis e corect?",
+   "jumătate de oră fiecare",
+   [
+    "o oră de citit",
+    "o oră de colorat",
+    "nimic toată ora aceea"
+   ],
+   "Timpul împărțit în mod egal e corect.",
+   "⏰"
+  ],
+  [
+   "Doi copii vor rolul de prinț în piesa clasei. Ce soluție e corectă?",
+   "joacă pe rând, la repetiții diferite",
+   [
+    "rolul îl ia cel mai gălăgios",
+    "renunță amândoi și pleacă",
+    "se ceartă până obosesc"
+   ],
+   "Pe rând, fiecare are o șansă.",
+   "👑"
+  ],
+  [
+   "Care întrebare începe frumos o prietenie?",
+   "Vrei să ne jucăm împreună?",
+   [
+    "De ce ești așa ciudat?",
+    "Ce faci aici?",
+    "Cine te-a chemat?"
+   ],
+   "O invitație prietenoasă deschide drumul.",
+   "👋"
+  ],
+  [
+   "Un coleg nou nu știe regulile jocului. Ce e cooperare?",
+   "i le explicăm cu răbdare",
+   [
+    "îl lăsăm să piardă",
+    "râdem de el",
+    "nu-l primim"
+   ],
+   "Îl ajutăm să intre în joc.",
+   "📖"
+  ],
+  [
+   "În echipă, doi copii vor să deseneze. Cine scrie titlul?",
+   "se înțeleg care schimbă rolul",
+   [
+    "nimeni nu scrie titlul",
+    "cel mai mic, obligat de ceilalți",
+    "doamna învățătoare"
+   ],
+   "Echipa se înțelege asupra rolurilor.",
+   "✏️"
+  ],
+  [
+   "Care e diferența dintre competiție și cooperare?",
+   "la competiție ne întrecem, la cooperare ne ajutăm",
+   [
+    "sunt același lucru, cu alt nume",
+    "la cooperare ne întrecem, la competiție ne ajutăm",
+    "nu au nicio diferență"
+   ],
+   "Competiția e întrecere, cooperarea e ajutor.",
+   "⚖️"
+  ],
+  [
+   "Ce simte de obicei un copil respectat de colegi?",
+   "încredere și bucurie",
+   [
+    "frică și rușine",
+    "supărare și furie mare",
+    "plictiseală"
+   ],
+   "Respectul ne face să ne simțim bine.",
+   "😊"
+  ],
+  [
+   "Care e legătura dintre respect și prietenie?",
+   "respectul ține prietenia vie",
+   [
+    "respectul strică prietenia",
+    "nu au legătură",
+    "prietenii nu se respectă"
+   ],
+   "Fără respect, prietenia se strică.",
+   "🌱"
+  ],
+  [
+   "Prietenul tău spune: „Dacă nu faci ce zic, nu mai sunt prietenul tău!” E corect?",
+   "nu, prietenia nu se condiționează",
+   [
+    "da, așa e prietenia",
+    "da, dacă e mai mare",
+    "da, dacă el e foarte supărat pe tine"
+   ],
+   "Un prieten adevărat te respectă.",
+   "🤔"
+  ],
+  [
+   "Elevii fac o machetă: Ion aduce cutii, Maria taie, Alex lipește. Ce fac ei?",
+   "cooperează",
+   [
+    "se întrec",
+    "se ceartă",
+    "fac compromis"
+   ],
+   "Fiecare are o parte din aceeași lucrare.",
+   "📦"
+  ],
+  [
+   "Ce faci dacă un prieten îți cere iertare?",
+   "îl iert și mergem mai departe",
+   [
+    "îl cert din nou",
+    "îi spun tuturor",
+    "nu-i mai vorbesc niciodată"
+   ],
+   "Iertarea păstrează prietenia.",
+   "🕊️"
+  ],
+  [
+   "Care dintre acestea este un mesaj de mulțumire?",
+   "Îți mulțumesc pentru ajutor!",
+   [
+    "Te rog să mă ajuți!",
+    "Scuze că am întârziat!",
+    "Hai la joacă!"
+   ],
+   "Mulțumirea arată recunoștință.",
+   "💌"
+  ],
+  [
+   "Când e bine să faci un compromis?",
+   "când amândoi vrem lucruri diferite, dar bune",
+   [
+    "când cineva vrea ceva periculos",
+    "când cineva vrea să mintă",
+    "când cineva vrea să strice ceva al altuia"
+   ],
+   "Compromisul e pentru lucruri sigure.",
+   "⚖️"
+  ],
+  [
+   "Ce cuvânt NU se potrivește cu cooperarea?",
+   "singur",
+   [
+    "împreună",
+    "echipă",
+    "ajutor"
+   ],
+   "Cooperarea înseamnă să nu lucrăm singuri.",
+   "🧩"
+  ],
+  [
+   "Care regulă de echipă ajută cel mai mult?",
+   "vorbim pe rând",
+   [
+    "vorbim toți deodată",
+    "vorbește doar unul",
+    "nu vorbim deloc"
+   ],
+   "Pe rând, toți se aud.",
+   "🗣️"
+  ],
+  [
+   "Ce gest arată respect față de un coleg care a greșit la tablă?",
+   "nu râd și îl încurajez",
+   [
+    "râd tare",
+    "arăt cu degetul spre el",
+    "îl imit"
+   ],
+   "Toți greșim când învățăm.",
+   "💪"
+  ],
+  [
+   "Cum continui? „Respect: vorbesc frumos și cer voie. Cooperare: ...”",
+   "fiecare își face partea",
+   [
+    "fiecare face ce vrea",
+    "unul face tot",
+    "ne certăm"
+   ],
+   "Așa spune regula lecției.",
+   "⭐"
+  ],
+  [
+   "Ce faci dacă prietenul tău a obosit să se joace jocul tău?",
+   "schimbăm jocul",
+   [
+    "îl oblig să continue",
+    "mă supăr pe el",
+    "mă joc singur supărat"
+   ],
+   "Ținem cont și de dorința lui.",
+   "🔄"
+  ],
+  [
+   "Bianca a terminat partea ei din afiș mai repede. Ce face o colegă bună?",
+   "îi ajută pe ceilalți",
+   [
+    "stă și se plictisește",
+    "îi grăbește pe ceilalți",
+    "pleacă la joacă"
+   ],
+   "La cooperare ne ajutăm până la final.",
+   "🙌"
+  ],
+  [
+   "Care e cel mai potrivit răspuns la „Pot să mă joc și eu?”",
+   "Sigur, vino!",
+   [
+    "Nu, e doar al nostru!",
+    "Poate mâine.",
+    "Du-te altundeva!"
+   ],
+   "Primim cu drag pe cine vrea să se joace.",
+   "😊"
+  ],
+  [
+   "Respectul îl arătăm doar prin vorbe, nu și prin fapte.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Respectul se vede și în fapte.",
+   "❌"
+  ],
+  [
+   "Cooperarea înseamnă că un singur copil face toată treaba.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "La cooperare, fiecare își face partea.",
+   "❌"
+  ],
+  [
+   "Prietenii adevărați ne înțeleg când spunem nu la ceva periculos.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Așa ne-a spus Inimi.",
+   "✅"
+  ],
+  [
+   "Ce poate strica o competiție între prieteni?",
+   "trișatul",
+   [
+    "jocul corect",
+    "felicitarea câștigătorului",
+    "respectarea regulilor"
+   ],
+   "Trișatul strică încrederea.",
+   "🎲"
+  ],
+  [
+   "Ce faci dacă tu și prietenul vreți ultima felie de pizza?",
+   "o împărțim în două",
+   [
+    "o mănânc repede eu",
+    "o arunc",
+    "o ia cel mai mare"
+   ],
+   "Împărțirea e un compromis corect.",
+   "🍕"
+  ],
+  [
+   "De ce e important să cerem voie înainte să luăm un lucru?",
+   "pentru că nu e al nostru",
+   [
+    "ca să-l putem strica mai târziu",
+    "ca să nu ne vadă nimeni",
+    "nu e important"
+   ],
+   "Lucrurile altora se iau doar cu voie.",
+   "🙋"
+  ],
+  [
+   "Care e un exemplu de respect față de școală?",
+   "păstrez banca curată",
+   [
+    "scriu pe pereți",
+    "rup cărțile",
+    "arunc hârtii pe jos, sub bancă"
+   ],
+   "Avem grijă de lucrurile comune.",
+   "🏫"
+  ],
+  [
+   "Ce înseamnă să fii un coechipier de încredere?",
+   "să faci ce ai promis echipei",
+   [
+    "să promiți și să uiți",
+    "să lucrezi doar când vrei",
+    "să dai vina pe alții"
+   ],
+   "Echipa se bazează pe tine.",
+   "🤝"
+  ],
+  [
+   "Care e greșeala în: „Compromis înseamnă că unul câștigă și celălalt pierde”?",
+   "amândoi cedează și amândoi câștigă",
+   [
+    "e corect așa",
+    "câștigă cel mai mic",
+    "câștigă cel mai mare și cel mai puternic"
+   ],
+   "La compromis, amândoi se bucură.",
+   "🤔"
+  ]
+ ]
+}

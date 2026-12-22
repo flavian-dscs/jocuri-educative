@@ -1,0 +1,1636 @@
+{
+ "id": "4-stiinte-amestecuri",
+ "titlu": "Amestecuri și separarea amestecurilor",
+ "clasa": 4,
+ "materie": "stiinte",
+ "usor": [
+  [
+   "Ce obținem când punem împreună două sau mai multe materiale?",
+   "un amestec",
+   [
+    "un singur material nou",
+    "o soluție de culoare",
+    "un component pur"
+   ],
+   "Materialele puse împreună formează un amestec."
+  ],
+  [
+   "Cum se numește fiecare material dintr-un amestec?",
+   "component",
+   [
+    "filtrat",
+    "sediment",
+    "sită"
+   ],
+   "Amestecul este format din componente."
+  ],
+  [
+   "Ce face fasolea într-un amestec cu orez?",
+   "rămâne mare",
+   [
+    "devine mică ca orezul",
+    "se topește",
+    "se dizolvă"
+   ],
+   "Componentele își păstrează însușirile.",
+   "🫘"
+  ],
+  [
+   "Cu ce cernem făina?",
+   "cu sita",
+   [
+    "cu magnetul",
+    "cu hârtia de filtru",
+    "cu capacul rece"
+   ],
+   "Sita oprește cocoloașele."
+  ],
+  [
+   "Ce trece prin sită?",
+   "bucățile mai mici decât găurile",
+   [
+    "bucățile mai mari decât găurile",
+    "doar pietrele mari",
+    "nimic, niciodată"
+   ],
+   "Sita oprește bucățile mari."
+  ],
+  [
+   "Ce atrage magnetul?",
+   "pilitura de fier",
+   [
+    "nisipul",
+    "sarea",
+    "fasolea"
+   ],
+   "Magnetul atrage fierul.",
+   "🧲"
+  ],
+  [
+   "Magnetul atrage doza de aluminiu.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Aluminiul nu e atras de magnet."
+  ],
+  [
+   "Magnetul atrage un șurub de oțel.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Oțelul este atras de magnet.",
+   "🔩"
+  ],
+  [
+   "Ce face uleiul pus în apă, după un minut?",
+   "urcă deasupra",
+   [
+    "se dizolvă complet",
+    "coboară la fund",
+    "se face apă"
+   ],
+   "Uleiul și apa nu se amestecă."
+  ],
+  [
+   "Cum se numește alegerea componentelor cu mâna sau cu penseta?",
+   "triere",
+   [
+    "cernere",
+    "filtrare",
+    "distilare"
+   ],
+   "Așa curățăm fasolea de pietricele."
+  ],
+  [
+   "Cum se numește separarea cu sita?",
+   "cernere",
+   [
+    "triere",
+    "decantare",
+    "evaporare"
+   ],
+   "Sita desparte după mărime."
+  ],
+  [
+   "Cum se numește trecerea unui amestec printr-un filtru?",
+   "filtrare",
+   [
+    "cernere",
+    "triere",
+    "decantare"
+   ],
+   "Bucățelele solide rămân pe filtru."
+  ],
+  [
+   "Cum se numește lichidul care trece prin filtru?",
+   "filtrat",
+   [
+    "sediment",
+    "component",
+    "sită"
+   ],
+   "Ce trece prin filtru este filtratul."
+  ],
+  [
+   "Ce rămâne pe farfurie după ce apa sărată se evaporă la soare?",
+   "sarea",
+   [
+    "nisipul",
+    "zahărul",
+    "nimic"
+   ],
+   "Apa pleacă, sarea rămâne.",
+   "🧂"
+  ],
+  [
+   "Unde se obține sarea din apa mării?",
+   "în saline",
+   [
+    "în mine de cărbune",
+    "în fabrici de pâine",
+    "în grădini"
+   ],
+   "Apa mării se evaporă, iar sarea rămâne."
+  ],
+  [
+   "Aerul este un amestec de gaze.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Aerul are mai multe gaze amestecate."
+  ],
+  [
+   "În ce amestec vedem fiecare component?",
+   "salata de fructe",
+   [
+    "apa sărată",
+    "aerul",
+    "apa cu zahăr"
+   ],
+   "În salata de fructe recunoaștem fiecare fruct.",
+   "🥗"
+  ],
+  [
+   "În ce amestec NU vedem componentele?",
+   "apa sărată",
+   [
+    "salata de fructe",
+    "nisipul cu pietricele",
+    "fasolea cu orez"
+   ],
+   "Sarea dizolvată nu se vede."
+  ],
+  [
+   "Ce se așază la fundul apei tulburi lăsate liniștite?",
+   "nisipul",
+   [
+    "uleiul",
+    "sarea dizolvată",
+    "aerul"
+   ],
+   "Nisipul e mai greu și se așază la fund."
+  ],
+  [
+   "Gustăm materialele în laborator.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "În laborator nu gustăm nimic."
+  ],
+  [
+   "Cu cine lucrăm la experimente?",
+   "cu un adult",
+   [
+    "singuri",
+    "cu un frate mic",
+    "cu un coleg, fără adult"
+   ],
+   "Un adult ne ajută să lucrăm în siguranță."
+  ],
+  [
+   "Ce facem la sfârșitul experimentelor?",
+   "ne spălăm pe mâini",
+   [
+    "ne frecăm la ochi",
+    "gustăm resturile",
+    "aruncăm totul pe jos"
+   ],
+   "Așa rămânem curați și în siguranță."
+  ],
+  [
+   "Ce folosim ca să separăm pastele de apă?",
+   "strecurătoarea",
+   [
+    "magnetul",
+    "salina",
+    "capacul rece"
+   ],
+   "Strecurătoarea lasă apa să curgă.",
+   "🍝"
+  ],
+  [
+   "Ce poate fi filtru?",
+   "hârtia de filtru",
+   [
+    "magnetul",
+    "lingurița de metal",
+    "farfuria"
+   ],
+   "Hârtia de filtru oprește bucățelele solide."
+  ],
+  [
+   "Nisipul se dizolvă în apă.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Nisipul se așază la fund."
+  ],
+  [
+   "Sarea se dizolvă în apă.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Sarea nu se mai vede în apă, dar e acolo."
+  ],
+  [
+   "Ce amestec este solid cu solid?",
+   "nisipul cu pietrișul",
+   [
+    "nisipul cu apa",
+    "sucul cu apa",
+    "aerul"
+   ],
+   "Ambele componente sunt solide."
+  ],
+  [
+   "Ce amestec este solid cu lichid?",
+   "nisipul cu apa",
+   [
+    "nisipul cu pietrișul",
+    "sucul cu apa",
+    "fasolea cu orezul"
+   ],
+   "Nisipul e solid, apa e lichidă."
+  ],
+  [
+   "Ce amestec este lichid cu lichid?",
+   "sucul cu apa",
+   [
+    "nisipul cu apa",
+    "fasolea cu orezul",
+    "sarea cu nisipul"
+   ],
+   "Ambele componente sunt lichide."
+  ],
+  [
+   "Ce material se dizolvă în apă?",
+   "zahărul",
+   [
+    "nisipul",
+    "pietrișul",
+    "fasolea"
+   ],
+   "Zahărul se dizolvă în apă."
+  ],
+  [
+   "Ce rămâne în sită când cernem făina?",
+   "cocoloașele",
+   [
+    "făina fină",
+    "apa",
+    "sarea"
+   ],
+   "Cocoloașele sunt mai mari decât găurile."
+  ],
+  [
+   "Ce face cernerea?",
+   "desparte după mărime",
+   [
+    "desparte după culoare",
+    "dizolvă sarea",
+    "evaporă apa"
+   ],
+   "Sita oprește bucățile mari."
+  ],
+  [
+   "Ce metal NU e atras de magnet?",
+   "cuprul",
+   [
+    "fierul",
+    "oțelul",
+    "nichelul"
+   ],
+   "Firul de cupru nu e atras."
+  ],
+  [
+   "Unde punem magnetul ca pilitura să cadă ușor apoi?",
+   "într-o pungă",
+   [
+    "în apă",
+    "în nisip, direct",
+    "în sare"
+   ],
+   "Când scoatem magnetul, pilitura cade."
+  ],
+  [
+   "Ce facem când decantăm, după ce nisipul s-a așezat?",
+   "turnăm încet apa în alt vas",
+   [
+    "agităm vasul tare",
+    "mai punem nisip",
+    "gustăm apa"
+   ],
+   "Turnăm încet, ca să nu se tulbure apa."
+  ],
+  [
+   "Ce facem înainte de experiment?",
+   "o predicție",
+   [
+    "concluzia",
+    "spălatul pe mâini la final",
+    "gustul materialelor"
+   ],
+   "Spunem ce credem că se va întâmpla și de ce."
+  ],
+  [
+   "Salata, pământul din grădină și apa mării sunt ___.",
+   "amestecuri",
+   [
+    "materiale pure",
+    "filtre",
+    "magneți"
+   ],
+   "Toate au mai multe componente."
+  ],
+  [
+   "Ce folosește bunica să curețe făina de cocoloașe?",
+   "sita",
+   [
+    "magnetul",
+    "filtrul de hârtie",
+    "capacul rece"
+   ],
+   "Bunica cerne făina."
+  ],
+  [
+   "Ce oprește sita constructorului, din nisip?",
+   "pietricelele",
+   [
+    "nisipul fin",
+    "apa",
+    "sarea"
+   ],
+   "Pietricelele sunt mai mari."
+  ],
+  [
+   "Ce poate scoate pilitura de fier din nisip?",
+   "magnetul",
+   [
+    "sita",
+    "apa",
+    "filtrul"
+   ],
+   "Pilitura e atrasă de magnet."
+  ],
+  [
+   "Cum separăm uleiul de deasupra apei?",
+   "îl luăm cu o linguriță",
+   [
+    "îl cernem cu sita",
+    "îl atragem cu magnetul",
+    "îl lăsăm să se dizolve"
+   ],
+   "Uleiul stă într-un strat separat."
+  ],
+  [
+   "Ce se ridică la reciclare cu magneți mari?",
+   "obiectele de oțel",
+   [
+    "sticlele de plastic",
+    "ziarele",
+    "borcanele"
+   ],
+   "Oțelul e atras de magnet.",
+   "♻️"
+  ],
+  [
+   "Ce rămâne pe hârtia de filtru când filtrăm apă cu nisip?",
+   "nisipul",
+   [
+    "apa curată",
+    "sarea dizolvată",
+    "aerul"
+   ],
+   "Bucățelele solide rămân pe filtru."
+  ],
+  [
+   "Cum se numește separarea cu capacul rece deasupra apei sărate care fierbe?",
+   "distilare",
+   [
+    "cernere",
+    "triere",
+    "decantare"
+   ],
+   "Vaporii devin apă curată pe capac."
+  ],
+  [
+   "Pentru ce e bună trierea?",
+   "bucăți mari și puține",
+   [
+    "bucăți foarte mici",
+    "sare dizolvată",
+    "gaze din aer"
+   ],
+   "Le alegem cu mâna sau cu penseta."
+  ],
+  [
+   "Uleiul și apa se amestecă dacă agităm mult.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "După un minut, uleiul urcă iar deasupra."
+  ],
+  [
+   "Ce este pământul din grădină?",
+   "un amestec",
+   [
+    "un singur material",
+    "un magnet",
+    "un lichid"
+   ],
+   "Pământul are nisip, pietricele, resturi de plante."
+  ],
+  [
+   "Ce metal e atras de magnet, pe lângă fier?",
+   "nichelul",
+   [
+    "aluminiul",
+    "cuprul",
+    "aurul"
+   ],
+   "Magnetul atrage fierul, oțelul, nichelul și cobaltul."
+  ],
+  [
+   "Ce component al apei mării nu îl vedem?",
+   "sarea",
+   [
+    "apa",
+    "valurile",
+    "nisipul de pe mal"
+   ],
+   "Sarea e dizolvată în apă.",
+   "🌊"
+  ],
+  [
+   "Ce dispare la evaporare?",
+   "apa",
+   [
+    "sarea",
+    "nisipul",
+    "zahărul"
+   ],
+   "Apa trece în vapori."
+  ],
+  [
+   "Ce găsim în cutia de la începutul lecției?",
+   "nisip, sare, pilitură și pietricele",
+   [
+    "doar nisip curat",
+    "apă și ulei",
+    "fasole și orez"
+   ],
+   "Le vom despărți pe toate."
+  ],
+  [
+   "Cum se numește așezarea nisipului la fundul apei?",
+   "sedimentare",
+   [
+    "filtrare",
+    "cernere",
+    "distilare"
+   ],
+   "Este primul pas al decantării."
+  ],
+  [
+   "Câți pași are decantarea?",
+   "doi",
+   [
+    "unul",
+    "trei",
+    "cinci"
+   ],
+   "Sedimentarea și turnarea apei."
+  ],
+  [
+   "Ce strat face uleiul deasupra apei?",
+   "un strat separat",
+   [
+    "un strat amestecat cu apa",
+    "nimic, se dizolvă",
+    "un strat de nisip"
+   ],
+   "Uleiul și apa nu se amestecă."
+  ]
+ ],
+ "normal": [
+  [
+   "De ce putem separa componentele unui amestec?",
+   "își păstrează însușirile",
+   [
+    "se transformă în materiale noi",
+    "dispar când le amestecăm",
+    "devin toate la fel de mari"
+   ],
+   "Însușirile ne ajută să le despărțim."
+  ],
+  [
+   "Ce însușire folosim când cernem?",
+   "mărimea",
+   [
+    "culoarea",
+    "mirosul",
+    "atracția magnetului"
+   ],
+   "Sita desparte bucățile mici de cele mari."
+  ],
+  [
+   "Ce însușire folosim când separăm cu magnetul?",
+   "atracția magnetului",
+   [
+    "mărimea bucăților din amestec",
+    "culoarea lor",
+    "gustul lor"
+   ],
+   "Doar unele metale sunt atrase."
+  ],
+  [
+   "Ce însușire folosim la decantare?",
+   "greutatea",
+   [
+    "culoarea",
+    "mirosul",
+    "atracția magnetului"
+   ],
+   "Nisipul, mai greu, se așază la fund."
+  ],
+  [
+   "Ce însușire a sării folosim când o scoatem prin evaporare?",
+   "se dizolvă și nu pleacă cu apa",
+   [
+    "e atrasă de magnet, ca fierul",
+    "e mai mare decât găurile sitei",
+    "plutește pe apă"
+   ],
+   "Apa se evaporă, sarea rămâne."
+  ],
+  [
+   "Care sunt cei doi pași ai decantării?",
+   "sedimentarea, apoi turnarea apei",
+   [
+    "filtrarea, apoi cernerea",
+    "cernerea, apoi trierea cu penseta",
+    "evaporarea, apoi distilarea"
+   ],
+   "Întâi se așază nisipul, apoi turnăm apa."
+  ],
+  [
+   "Ce se întâmplă dacă turnăm repede la decantare?",
+   "nisipul se ridică și apa se tulbură",
+   [
+    "apa devine sărată",
+    "nisipul se dizolvă complet în apă și dispare",
+    "apa îngheață"
+   ],
+   "Decantarea cere răbdare."
+  ],
+  [
+   "Ce trece prin filtru când filtrăm apa sărată?",
+   "apa împreună cu sarea",
+   [
+    "doar apa, iar sarea rămâne pe hârtie",
+    "doar sarea",
+    "nimic"
+   ],
+   "Sarea dizolvată trece prin filtru."
+  ],
+  [
+   "Cum scoatem sarea din apa sărată?",
+   "prin evaporare",
+   [
+    "prin filtrare cu hârtie",
+    "prin cernere",
+    "cu magnetul"
+   ],
+   "Lăsăm apa să se evaporeze."
+  ],
+  [
+   "Ce metodă folosim ca să păstrăm și apa, și sarea?",
+   "distilarea",
+   [
+    "cernerea",
+    "trierea cu penseta",
+    "filtrarea"
+   ],
+   "Apa curată picură de pe capacul rece."
+  ],
+  [
+   "De ce capacul de la distilare trebuie să fie rece?",
+   "vaporii redevin apă pe el",
+   [
+    "capacul rece topește sarea",
+    "capacul rece atrage nisipul",
+    "capacul rece face apa sărată"
+   ],
+   "Vaporii se condensează pe capacul rece."
+  ],
+  [
+   "Ce metale sunt atrase de magnet?",
+   "fier, oțel, nichel, cobalt",
+   [
+    "aluminiu, cupru, aur, argint",
+    "fier, aluminiu, cupru, aur",
+    "doar aluminiul și cuprul"
+   ],
+   "Nu orice metal e atras de magnet."
+  ],
+  [
+   "Care obiect NU e atras de magnet?",
+   "firul de cupru",
+   [
+    "cuiul de fier",
+    "șurubul de oțel",
+    "agrafa de oțel"
+   ],
+   "Cuprul nu e atras de magnet."
+  ],
+  [
+   "De ce piperul măcinat rămâne pe hârtia de filtru?",
+   "găurile hârtiei sunt și mai mici",
+   [
+    "piperul se dizolvă în apă și se lipește",
+    "piperul e atras de hârtie",
+    "apa nu trece prin hârtie"
+   ],
+   "Bucățelele de piper sunt mai mari decât găurile."
+  ],
+  [
+   "Care metodă desparte după mărime?",
+   "cernerea",
+   [
+    "evaporarea",
+    "distilarea",
+    "separarea cu magnetul"
+   ],
+   "Sita lasă bucățile mici să treacă."
+  ],
+  [
+   "Ce oprește o sită deasă, cu găuri mici?",
+   "bucăți mai mici",
+   [
+    "doar bucăți foarte mari",
+    "nimic, lasă totul",
+    "doar apă"
+   ],
+   "Cu cât găurile sunt mai mici, cu atât oprește mai mult."
+  ],
+  [
+   "Ce poate fi folosit ca filtru?",
+   "tifon, vată sau nisip",
+   [
+    "un magnet sau o pungă",
+    "o farfurie sau un capac",
+    "o linguriță de metal"
+   ],
+   "Toate opresc bucățelele solide."
+  ],
+  [
+   "De ce apa filtrată acasă nu e bună de băut?",
+   "microbii trec prin filtru",
+   [
+    "filtrul o face sărată",
+    "apa filtrată e tulbure mereu",
+    "filtrul adaugă nisip"
+   ],
+   "Microbii sunt foarte mici."
+  ],
+  [
+   "Unde e curățată apa potabilă?",
+   "în stații speciale de tratare",
+   [
+    "în strecurătoarea din bucătărie",
+    "în salinele de la mare",
+    "în sita bunicii"
+   ],
+   "Apoi este verificată."
+  ],
+  [
+   "Cum ajută stația de tratare la curățarea apei?",
+   "cu bazine de decantare și filtre de nisip",
+   [
+    "cu magneți mari și site de făină",
+    "cu saline și capace reci puse peste bazine",
+    "cu triere cu penseta"
+   ],
+   "Folosește metodele din lecție."
+  ],
+  [
+   "Ce metodă e strecurătoarea pentru paste?",
+   "un fel de filtrare",
+   [
+    "o distilare",
+    "o evaporare",
+    "o separare cu magnet"
+   ],
+   "Apa trece, pastele rămân."
+  ],
+  [
+   "Ce amestec separi cu trierea?",
+   "fasole cu pietricele",
+   [
+    "apă cu sare",
+    "făină cu cocoloașe mici",
+    "aer"
+   ],
+   "Bucățile mari le alegem cu mâna."
+  ],
+  [
+   "Ce amestec separi cu cernerea?",
+   "făina cu cocoloașe",
+   [
+    "apa cu sare de bucătărie",
+    "apa cu ulei",
+    "aerul"
+   ],
+   "Sita oprește cocoloașele."
+  ],
+  [
+   "Ce amestec separi cu magnetul?",
+   "nisip cu pilitură de fier",
+   [
+    "apă cu sare",
+    "făină cu cocoloașe și tărâțe",
+    "apă cu ulei"
+   ],
+   "Pilitura e atrasă de magnet."
+  ],
+  [
+   "Ce amestec separi prin evaporare?",
+   "apă cu sare",
+   [
+    "nisip cu pietriș",
+    "fasole cu orez",
+    "nisip cu pilitură"
+   ],
+   "Sarea rămâne după ce apa pleacă."
+  ],
+  [
+   "Ce amestec separi prin decantare?",
+   "apă cu nisip",
+   [
+    "apă cu sare",
+    "aer",
+    "fasole cu orez"
+   ],
+   "Nisipul se așază la fund."
+  ],
+  [
+   "Cum separăm fasolea de orez, ca în povestea din lecție?",
+   "alegând-o cu mâna",
+   [
+    "cu magnetul în pungă",
+    "prin evaporare la soare",
+    "prin distilare"
+   ],
+   "Fasolea e mare, orezul e mic."
+  ],
+  [
+   "Care amestec are doar componente gazoase?",
+   "aerul",
+   [
+    "apa sărată",
+    "salata de fructe",
+    "nisipul ud"
+   ],
+   "Aerul este un amestec de gaze."
+  ],
+  [
+   "Care amestec are componente pe care nu le vedem?",
+   "apa cu zahăr",
+   [
+    "nisipul cu pietricele",
+    "fasolea cu orez",
+    "apa cu ulei"
+   ],
+   "Zahărul dizolvat nu se vede."
+  ],
+  [
+   "Cum aflăm că în apă e sare, fără să o gustăm?",
+   "lăsăm apa să se evaporeze",
+   [
+    "o cernem cu o sită foarte deasă",
+    "o atragem cu magnetul",
+    "o gustăm cu grijă"
+   ],
+   "Dacă rămâne sare pe farfurie, era sare în apă."
+  ],
+  [
+   "Ce faci cu magnetul pus în pungă după ce a prins pilitura?",
+   "îl scot din pungă și pilitura cade",
+   [
+    "îl las acolo pentru totdeauna, în pungă",
+    "îl spăl cu apă sărată",
+    "îl pun în nisip"
+   ],
+   "Fără magnet, pilitura nu mai e ținută."
+  ],
+  [
+   "Ce înseamnă o predicție bună, cu motiv?",
+   "spun ce cred și de ce",
+   [
+    "ghicesc fără să mă gândesc",
+    "spun doar rezultatul la final",
+    "copiez de la coleg"
+   ],
+   "Apoi comparăm cu rezultatul, în tabel."
+  ],
+  [
+   "Ce rămâne în sită când cernem nisipul constructorului?",
+   "pietricelele",
+   [
+    "nisipul fin",
+    "apa din nisip",
+    "pilitura de fier"
+   ],
+   "Pietricelele sunt mai mari decât găurile."
+  ],
+  [
+   "Ce strat se formează în paharul cu apă și ulei lăsat liniștit?",
+   "ulei sus, apă jos",
+   [
+    "apă sus, ulei jos",
+    "un singur strat",
+    "ulei la mijloc"
+   ],
+   "Uleiul urcă deasupra."
+  ],
+  [
+   "Ce metodă folosim ca să scoatem pietricele dintr-un sac de fasole?",
+   "trierea",
+   [
+    "evaporarea",
+    "distilarea",
+    "filtrarea"
+   ],
+   "Pietricelele sunt puține și se văd."
+  ],
+  [
+   "Ce face un magnet trecut peste un amestec de nisip și doze de aluminiu?",
+   "nu atrage nimic",
+   [
+    "atrage dozele",
+    "atrage nisipul",
+    "atrage tot amestecul"
+   ],
+   "Nici nisipul, nici aluminiul nu sunt atrase."
+  ],
+  [
+   "De ce salinele sunt la malul mării?",
+   "scot sarea din apa mării prin evaporare",
+   [
+    "acolo e mult cupru în pământ",
+    "acolo se cerne nisipul de pe plajă",
+    "acolo se face distilarea cu capac"
+   ],
+   "Apa mării are multă sare."
+  ],
+  [
+   "Ce metodă scoate cel mai bine apa curată din apa sărată?",
+   "distilarea",
+   [
+    "filtrarea",
+    "cernerea cu sita",
+    "trierea"
+   ],
+   "Picăturile de pe capac sunt apă curată."
+  ],
+  [
+   "Ce se întâmplă cu filtratul apei de mare?",
+   "este tot sărat",
+   [
+    "devine apă dulce",
+    "rămâne pe filtru",
+    "devine nisip"
+   ],
+   "Sarea dizolvată trece prin filtru."
+  ],
+  [
+   "Ce se găsește în paharul cu apă tulbure după sedimentare?",
+   "nisip la fund, apă mai limpede deasupra",
+   [
+    "nisip deasupra, apă jos",
+    "totul tulbure",
+    "doar nisip"
+   ],
+   "Nisipul e mai greu."
+  ],
+  [
+   "Ce reguli respectăm în laborator?",
+   "nu gustăm și nu ducem mâinile la ochi",
+   [
+    "gustăm tot ce e alb, ca sarea",
+    "lucrăm singuri",
+    "ne frecăm la ochi"
+   ],
+   "Siguranța e pe primul loc."
+  ],
+  [
+   "Ce amestec ai dacă pui sare în apă și amesteci?",
+   "un amestec în care nu vezi sarea",
+   [
+    "un material nou, fără sare",
+    "un amestec în care sarea plutește",
+    "sare și apă separate"
+   ],
+   "Sarea dizolvată e tot acolo."
+  ],
+  [
+   "De ce nu orice metal e atras de magnet?",
+   "doar unele metale au această însușire",
+   [
+    "toate metalele sunt atrase, de fapt",
+    "magnetul atrage doar plastic",
+    "metalele mari nu sunt atrase niciodată"
+   ],
+   "Fierul, oțelul, nichelul și cobaltul sunt atrase."
+  ],
+  [
+   "Ce metodă folosește un filtru de nisip la stația de tratare?",
+   "filtrarea",
+   [
+    "evaporarea",
+    "distilarea",
+    "separarea cu magnet"
+   ],
+   "Apa trece prin nisip, impuritățile rămân."
+  ],
+  [
+   "Ce înseamnă amestecul „solid cu lichid”?",
+   "un component solid și unul lichid",
+   [
+    "două componente solide",
+    "două componente lichide, ca sucul cu apa",
+    "doar gaze"
+   ],
+   "De exemplu, nisipul cu apa."
+  ],
+  [
+   "Care amestec NU se separă prin cernere?",
+   "apa cu sare",
+   [
+    "făina cu cocoloașe",
+    "nisipul cu pietricele",
+    "orezul cu fasole"
+   ],
+   "Sarea dizolvată trece prin orice sită."
+  ],
+  [
+   "Care metodă cere cel mai mult timp de așteptare?",
+   "evaporarea la soare",
+   [
+    "trierea cu penseta",
+    "cernerea cu sita",
+    "separarea cu magnetul"
+   ],
+   "Apa se evaporă încet."
+  ],
+  [
+   "Ce face penseta la triere?",
+   "alege bucățile una câte una",
+   [
+    "dizolvă bucățile mici în apă",
+    "evaporă apa",
+    "atrage fierul"
+   ],
+   "Penseta ne ajută la bucățile mici, dar vizibile."
+  ],
+  [
+   "Care pereche metodă – instrument e corectă?",
+   "cernerea – sita",
+   [
+    "filtrarea – magnetul",
+    "trierea – capacul rece",
+    "distilarea – sita"
+   ],
+   "Cu sita cernem."
+  ],
+  [
+   "Care pereche metodă – instrument e corectă?",
+   "filtrarea – hârtia de filtru",
+   [
+    "cernerea – magnetul",
+    "evaporarea – penseta",
+    "trierea – capacul"
+   ],
+   "Filtrul oprește bucățelele solide."
+  ],
+  [
+   "Ce face magnetul în amestecul cu nisip, fasole și pilitură?",
+   "ia doar pilitura",
+   [
+    "ia fasolea și nisipul",
+    "ia tot amestecul",
+    "ia doar nisipul"
+   ],
+   "Doar pilitura e de fier."
+  ],
+  [
+   "Ce metodă folosești ca să separi nisipul de apa tulbure, cu răbdare?",
+   "decantarea",
+   [
+    "cernerea cu sita deasă",
+    "separarea cu magnetul",
+    "trierea cu penseta"
+   ],
+   "Nisipul se așază la fund, apoi turnăm apa."
+  ],
+  [
+   "De ce trec prin sită bucățile mici?",
+   "sunt mai mici decât găurile",
+   [
+    "sunt atrase de sită",
+    "se dizolvă în sită",
+    "sunt mai grele decât restul"
+   ],
+   "Sita oprește doar ce e mai mare decât găurile."
+  ],
+  [
+   "Ce este pilitura de fier?",
+   "bucățele mici de fier",
+   [
+    "un fel de nisip galben",
+    "o sare care se dizolvă",
+    "un lichid gros"
+   ],
+   "Pilitura e atrasă de magnet."
+  ],
+  [
+   "Ce component poate trece prin filtru?",
+   "sarea dizolvată",
+   [
+    "nisipul",
+    "pietricelele",
+    "fasolea"
+   ],
+   "Sarea dizolvată trece cu apa."
+  ]
+ ],
+ "greu": [
+  [
+   "Ai nisip, fasole și pilitură de fier. Care ordine de metode e bună?",
+   "sita pentru fasole, apoi magnetul",
+   [
+    "evaporare, apoi distilare",
+    "filtrare, apoi decantare",
+    "magnetul pentru nisip, apoi sita pentru fier"
+   ],
+   "Rămâne la final nisipul."
+  ],
+  [
+   "Cutia are nisip, sare, pilitură și pietricele. Ce scoate sita?",
+   "pietricelele",
+   [
+    "sarea",
+    "pilitura de fier",
+    "nisipul fin"
+   ],
+   "Pietricelele sunt cele mai mari."
+  ],
+  [
+   "După sită, ce scoate magnetul din cutie?",
+   "pilitura de fier",
+   [
+    "sarea",
+    "nisipul",
+    "pietricelele mari"
+   ],
+   "Pilitura e atrasă de magnet."
+  ],
+  [
+   "După sită și magnet, rămân nisip și sare. Ce faci?",
+   "pun în apă, filtrez, apoi evaporez",
+   [
+    "cern iar cu o sită mai deasă",
+    "trec iar magnetul, de mai multe ori",
+    "le aleg cu penseta"
+   ],
+   "Sarea se dizolvă, nisipul rămâne pe filtru."
+  ],
+  [
+   "De ce punem nisipul cu sare în apă înainte să filtrăm?",
+   "ca sarea să se dizolve",
+   [
+    "ca nisipul să se dizolve",
+    "ca sarea să rămână pe filtru",
+    "ca apa să devină bună de băut"
+   ],
+   "Apoi separăm sarea prin evaporare."
+  ],
+  [
+   "Ce rămâne pe filtru și ce trece, la nisip cu apă sărată?",
+   "nisipul rămâne, apa sărată trece",
+   [
+    "sarea rămâne, nisipul trece prin hârtie",
+    "totul rămâne",
+    "totul trece"
+   ],
+   "Sarea dizolvată trece cu apa."
+  ],
+  [
+   "Care este ultimul pas ca să obții sare din apa sărată filtrată?",
+   "evaporarea",
+   [
+    "cernerea",
+    "trierea cu penseta",
+    "magnetul"
+   ],
+   "Apa pleacă, sarea rămâne."
+  ],
+  [
+   "Andrei filtrează apă de mare și spune: „Acum e apă dulce.” Ce greșește?",
+   "sarea dizolvată trece prin filtru",
+   [
+    "filtrul transformă sarea în nisip",
+    "apa de mare nu are sare",
+    "nu greșește nimic"
+   ],
+   "Filtratul e tot sărat."
+  ],
+  [
+   "Maria filtrează apa dintr-un pârâu și vrea s-o bea. Ce îi spui?",
+   "nu e potabilă: microbii trec prin filtru",
+   [
+    "apa filtrată e mereu bună de băut",
+    "doar să o răcească întâi",
+    "să adauge sare"
+   ],
+   "Apa potabilă e curățată în stații speciale."
+  ],
+  [
+   "Ce două metode separă apa tulbure cu nisip?",
+   "decantarea sau filtrarea",
+   [
+    "cernerea sau magnetul",
+    "trierea sau distilarea cu sare",
+    "evaporarea sau trierea"
+   ],
+   "Nisipul se așază la fund sau rămâne pe filtru."
+  ],
+  [
+   "De ce decantarea nu separă apa de sare?",
+   "sarea dizolvată nu se așază la fund",
+   [
+    "sarea e prea grea și stă mereu la fund",
+    "sarea e atrasă de vas",
+    "sarea plutește deasupra"
+   ],
+   "Sarea dizolvată rămâne în apă."
+  ],
+  [
+   "De ce cernerea nu separă sarea din apă?",
+   "sarea dizolvată trece prin orice sită",
+   [
+    "sarea e mai mare decât găurile sitei",
+    "sarea se lipește de sită",
+    "sarea e atrasă de sită"
+   ],
+   "Sarea dizolvată nu mai e în bucăți."
+  ],
+  [
+   "Ce ar face magnetul într-un amestec de agrafe de oțel și monede de cupru?",
+   "ar lua doar agrafele",
+   [
+    "ar lua doar monedele",
+    "le-ar lua pe toate",
+    "nu ar lua nimic"
+   ],
+   "Oțelul e atras, cuprul nu."
+  ],
+  [
+   "Un amestec are doze de aluminiu și conserve de oțel. Ce le separă la reciclare?",
+   "un magnet mare",
+   [
+    "o sită mare",
+    "un filtru de nisip",
+    "o salină"
+   ],
+   "Conservele de oțel sunt atrase."
+  ],
+  [
+   "Predicție: „Piperul trece prin hârtia de filtru.” Rezultat: rămâne pe hârtie. Ce concluzie tragi?",
+   "găurile filtrului sunt mai mici",
+   [
+    "piperul s-a dizolvat",
+    "hârtia a atras piperul ca un magnet",
+    "predicția a fost corectă"
+   ],
+   "Comparăm predicția cu rezultatul."
+  ],
+  [
+   "Ce metodă e cea mai potrivită pentru 3 pietricele într-un kilogram de linte?",
+   "trierea",
+   [
+    "evaporarea",
+    "distilarea",
+    "magnetul"
+   ],
+   "Bucăți puține și vizibile se aleg cu mâna."
+  ],
+  [
+   "Ce metodă e cea mai potrivită pentru mult nisip fin cu multe pietricele?",
+   "cernerea",
+   [
+    "trierea cu penseta",
+    "distilarea",
+    "evaporarea"
+   ],
+   "Prea multe pietricele ca să le alegi cu mâna."
+  ],
+  [
+   "De ce nu alegem cu mâna pietricelele dintr-o găleată de nisip?",
+   "sunt prea multe; e mai bine cu sita",
+   [
+    "pietricelele sunt atrase de magnet",
+    "nisipul se dizolvă",
+    "e interzis să atingi nisipul"
+   ],
+   "Trierea e bună pentru bucăți mari și puține."
+  ],
+  [
+   "Ce s-ar întâmpla dacă ai agita vasul după sedimentare?",
+   "apa s-ar tulbura din nou",
+   [
+    "nisipul s-ar dizolva",
+    "apa ar deveni sărată",
+    "nisipul ar dispărea"
+   ],
+   "Decantarea cere răbdare."
+  ],
+  [
+   "Ce au în comun evaporarea și distilarea?",
+   "apa pleacă sub formă de vapori",
+   [
+    "amândouă folosesc sita",
+    "amândouă folosesc magnetul",
+    "amândouă se fac cu penseta, bob cu bob"
+   ],
+   "La evaporare se pierde apa, la distilare se păstrează."
+  ],
+  [
+   "Care este diferența dintre evaporare și distilare?",
+   "la distilare păstrăm și apa",
+   [
+    "la evaporare păstrăm apa, nu sarea",
+    "la distilare pierdem sarea",
+    "nu e nicio diferență"
+   ],
+   "Picăturile de pe capac sunt apa păstrată."
+  ],
+  [
+   "Ce metodă folosește salina?",
+   "evaporarea",
+   [
+    "distilarea cu capac",
+    "cernerea",
+    "magnetul"
+   ],
+   "Soarele evaporă apa mării."
+  ],
+  [
+   "Care afirmație este FALSĂ?",
+   "filtrarea scoate sarea din apă",
+   [
+    "magnetul atrage oțelul",
+    "uleiul stă deasupra apei",
+    "sita desparte bucățile după mărime"
+   ],
+   "Sarea dizolvată trece prin filtru."
+  ],
+  [
+   "Care afirmație este FALSĂ?",
+   "toate metalele sunt atrase de magnet",
+   [
+    "aerul e un amestec de gaze",
+    "nisipul nu se dizolvă",
+    "decantarea cere răbdare și timp"
+   ],
+   "Aluminiul și cuprul nu sunt atrase."
+  ],
+  [
+   "Care afirmație este ADEVĂRATĂ?",
+   "componentele își păstrează însușirile",
+   [
+    "sarea dispare de tot în apă, pentru totdeauna",
+    "uleiul se amestecă cu apa",
+    "apa filtrată e potabilă"
+   ],
+   "Sarea e tot acolo, chiar dacă nu o vedem."
+  ],
+  [
+   "Ce metodă e greșit aleasă?",
+   "magnetul pentru făina cu cocoloașe",
+   [
+    "sita pentru făina cu cocoloașe",
+    "evaporarea pentru apa sărată",
+    "decantarea pentru apa cu nisip"
+   ],
+   "Făina nu e atrasă de magnet."
+  ],
+  [
+   "Ce metodă e greșit aleasă?",
+   "filtrarea pentru apa sărată",
+   [
+    "evaporarea pentru apa sărată",
+    "magnetul pentru pilitură",
+    "trierea pentru fasole cu pietre"
+   ],
+   "Filtrarea nu scoate sarea."
+  ],
+  [
+   "De ce e un truc bun să pui magnetul într-o pungă?",
+   "pilitura cade când scoți magnetul",
+   [
+    "punga face magnetul mai puternic",
+    "punga atrage nisipul",
+    "punga dizolvă fierul"
+   ],
+   "Altfel pilitura rămâne lipită de magnet."
+  ],
+  [
+   "În ce ordine curăță stația de tratare apa din râu?",
+   "decantare, apoi filtrare prin nisip",
+   [
+    "filtrare, apoi magnet",
+    "evaporare, apoi cernere cu site mari",
+    "distilare, apoi triere"
+   ],
+   "Întâi se așază nisipul, apoi apa trece prin filtre."
+  ],
+  [
+   "Ai apă, ulei și nisip într-un borcan. Ce vezi după ce stă liniștit?",
+   "ulei sus, apă la mijloc, nisip jos",
+   [
+    "nisip sus, ulei jos, apă la mijloc",
+    "totul amestecat",
+    "apă sus, nisip la mijloc"
+   ],
+   "Fiecare component își păstrează însușirile."
+  ],
+  [
+   "Cum ai separa uleiul de apă?",
+   "îl iau de deasupra cu o linguriță",
+   [
+    "îl cern cu sita",
+    "îl filtrez cu magnetul",
+    "îl las la soare să se evaporeze"
+   ],
+   "Uleiul urcă într-un strat separat."
+  ],
+  [
+   "Ce separare face strecurătoarea din bucătărie?",
+   "desparte pastele de apă",
+   [
+    "desparte sarea de apă",
+    "desparte fierul de nisip",
+    "desparte uleiul de apă"
+   ],
+   "Găurile lasă apa să treacă."
+  ],
+  [
+   "Ce metodă e folosită când speli orezul și scurgi apa prin sită?",
+   "cernere sau filtrare",
+   [
+    "evaporare",
+    "distilare",
+    "separarea cu magnetul"
+   ],
+   "Sita oprește boabele, apa trece."
+  ],
+  [
+   "O cutie are 200 de grame de nisip și 50 de grame de sare. Câte grame are amestecul?",
+   "250",
+   [
+    "150",
+    "200",
+    "50"
+   ],
+   "200 + 50 = 250 de grame."
+  ],
+  [
+   "Din 300 de grame de amestec, magnetul scoate 40 de grame de pilitură. Câte grame rămân?",
+   "260",
+   [
+    "340",
+    "300",
+    "240"
+   ],
+   "300 − 40 = 260."
+  ],
+  [
+   "Ai 500 ml de apă sărată. După evaporare rămân 20 de grame de sare. Ce s-a evaporat?",
+   "apa",
+   [
+    "sarea",
+    "nisipul",
+    "nimic"
+   ],
+   "Sarea nu se evaporă."
+  ],
+  [
+   "O sită are găuri de 2 mm. Ce trece prin ea?",
+   "boabele de 1 mm",
+   [
+    "pietricelele de 5 mm",
+    "fasolea de 10 mm",
+    "nucile de 30 mm"
+   ],
+   "Trec bucățile mai mici decât găurile."
+  ],
+  [
+   "O sită oprește bucățile de 3 mm. Ce sită ai folosi ca să oprești și bucățile de 1 mm?",
+   "una mai deasă, cu găuri mai mici",
+   [
+    "una cu găuri mai mari, de 5 mm",
+    "un magnet",
+    "nicio sită"
+   ],
+   "Găurile mici opresc bucăți mai mici."
+  ],
+  [
+   "De ce aerul este un amestec, deși nu vedem nimic în el?",
+   "are mai multe gaze amestecate",
+   [
+    "aerul e un singur gaz, foarte curat",
+    "aerul e lichid",
+    "aerul nu are componente"
+   ],
+   "Componentele unor amestecuri nu se văd."
+  ],
+  [
+   "Ce metodă te ajută să afli dacă o apă limpede are sare dizolvată?",
+   "evaporarea unei picături",
+   [
+    "cernerea cu o sită deasă",
+    "trecerea unui magnet",
+    "gustarea ei"
+   ],
+   "Dacă rămâne sare, apa era sărată."
+  ],
+  [
+   "Ce componentă din cutia lui Labo se separă ultima?",
+   "sarea",
+   [
+    "pietricelele",
+    "pilitura",
+    "nisipul uscat"
+   ],
+   "Sarea se obține la final, prin evaporare."
+  ],
+  [
+   "Cum separăm zahărul dizolvat în apă?",
+   "prin evaporare",
+   [
+    "prin cernere cu sita",
+    "prin magnet",
+    "prin triere"
+   ],
+   "La fel ca sarea, zahărul rămâne când pleacă apa."
+  ],
+  [
+   "De ce trierea nu e bună pentru nisip amestecat cu sare?",
+   "bucățile sunt prea mici și prea multe",
+   [
+    "sarea e atrasă de magnet",
+    "nisipul se dizolvă în apă",
+    "penseta e prea mare pentru boabe"
+   ],
+   "Trierea e pentru bucăți mari și puține."
+  ],
+  [
+   "Ce s-ar întâmpla dacă ai pune magnetul direct, fără pungă, în pilitură?",
+   "pilitura s-ar lipi de magnet",
+   [
+    "pilitura ar cădea singură",
+    "magnetul ar dizolva pilitura",
+    "nu s-ar întâmpla nimic"
+   ],
+   "Punga ne ajută să desprindem pilitura."
+  ],
+  [
+   "Ce însușire a nisipului folosim la filtrare?",
+   "nu se dizolvă și rămâne pe filtru",
+   [
+    "e atras de magnet, ca pilitura",
+    "se evaporă la soare",
+    "se dizolvă în apă"
+   ],
+   "Bucățelele solide rămân pe filtru."
+  ],
+  [
+   "Ce se întâmplă dacă pui sare peste nisip și le amesteci, fără apă?",
+   "obții un amestec solid cu solid",
+   [
+    "sarea se dizolvă în nisip",
+    "nisipul devine sare",
+    "se formează apă sărată"
+   ],
+   "Ambele sunt solide."
+  ],
+  [
+   "Care metodă NU s-ar putea folosi pentru pilitură în nisip?",
+   "evaporarea",
+   [
+    "magnetul",
+    "magnetul în pungă",
+    "un magnet mare"
+   ],
+   "Nici pilitura, nici nisipul nu se evaporă."
+  ],
+  [
+   "Care este rolul tabelului cu predicții și rezultate?",
+   "compar ce am crezut cu ce s-a întâmplat",
+   [
+    "scriu doar ce îmi place",
+    "copiez rezultatele colegilor de bancă",
+    "nu are niciun rol"
+   ],
+   "Așa învățăm din experiment."
+  ],
+  [
+   "Ce face o stație de reciclare cu un magnet mare peste deșeurile metalice?",
+   "separă oțelul de aluminiu",
+   [
+    "separă hârtia de plastic",
+    "dizolvă sticla în apă",
+    "evaporă apa"
+   ],
+   "Oțelul e atras, aluminiul nu."
+  ],
+  [
+   "Ai 2 kg de nisip cu pietriș. După cernere, în sită rămân 500 g. Cât nisip a trecut?",
+   "1500 g",
+   [
+    "2500 g",
+    "500 g",
+    "1000 g"
+   ],
+   "2000 − 500 = 1500 de grame."
+  ],
+  [
+   "Care metodă e potrivită pentru agrafe căzute în făină?",
+   "magnetul",
+   [
+    "evaporarea",
+    "distilarea",
+    "decantarea"
+   ],
+   "Agrafele de oțel sunt atrase de magnet."
+  ],
+  [
+   "Ce component rămâne pe sită când cerni orez amestecat cu sare fină?",
+   "orezul",
+   [
+    "sarea",
+    "nimic",
+    "amândouă"
+   ],
+   "Boabele de orez sunt mai mari decât găurile."
+  ],
+  [
+   "Ce ai obține la distilarea apei mării?",
+   "apă curată și sare",
+   [
+    "doar nisip",
+    "ulei și pilitură",
+    "apă sărată, la fel"
+   ],
+   "Apa picură de pe capac, sarea rămâne în vas."
+  ],
+  [
+   "Ce metodă folosește bunica la cernut făina?",
+   "cernerea",
+   [
+    "decantarea",
+    "evaporarea",
+    "distilarea"
+   ],
+   "Sita oprește cocoloașele."
+  ]
+ ]
+}

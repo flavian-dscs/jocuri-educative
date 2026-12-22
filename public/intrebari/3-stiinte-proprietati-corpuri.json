@@ -1,0 +1,1752 @@
+{
+ "id": "3-stiinte-proprietati-corpuri",
+ "titlu": "Proprietăți ale corpurilor: formă, culoare, lungime, întindere, masă, volum (măsurăm)",
+ "clasa": 3,
+ "materie": "stiinte",
+ "usor": [
+  [
+   "Cum se numește, în știință, orice lucru din jurul nostru?",
+   "corp",
+   [
+    "obiect magic",
+    "materie vie",
+    "lucrare de artă"
+   ],
+   "În știință, orice lucru se numește corp.",
+   "📦"
+  ],
+  [
+   "Este mărul din ghiozdan un corp?",
+   "da",
+   [
+    "nu"
+   ],
+   "Orice lucru, chiar și un măr, este un corp.",
+   "🍎"
+  ],
+  [
+   "Cum se numesc însușirile unui corp?",
+   "proprietăți",
+   [
+    "instrumente",
+    "unități de măsură",
+    "simțuri"
+   ],
+   "Însușirile corpurilor se numesc proprietăți.",
+   "📋"
+  ],
+  [
+   "Ce proprietate aflăm doar privind un corp?",
+   "culoarea",
+   [
+    "masa",
+    "volumul",
+    "greutatea exactă"
+   ],
+   "Culoarea o vedem cu ochii.",
+   "🎨"
+  ],
+  [
+   "Ce proprietate vedem cu ochii?",
+   "forma",
+   [
+    "masa",
+    "volumul",
+    "temperatura exactă"
+   ],
+   "Forma o vedem privind corpul.",
+   "🔷"
+  ],
+  [
+   "Cum aflăm dacă un corp e neted sau aspru?",
+   "îl pipăim",
+   [
+    "îl cântărim pe balanță",
+    "îl măsurăm cu rigla",
+    "îl turnăm în vas"
+   ],
+   "Pipăind, simțim dacă e neted sau aspru.",
+   "✋"
+  ],
+  [
+   "Cum aflăm dacă un corp e tare sau moale?",
+   "îl pipăim",
+   [
+    "îl privim de departe",
+    "îl măsurăm cu rigla",
+    "îl ascultăm"
+   ],
+   "Apăsându-l, simțim dacă e tare sau moale.",
+   "✋"
+  ],
+  [
+   "Cu ce măsurăm lungimea băncii?",
+   "cu metrul",
+   [
+    "cu balanța",
+    "cu vasul gradat",
+    "cu ceasul"
+   ],
+   "Lungimea se măsoară cu metrul sau rigla.",
+   "📏"
+  ],
+  [
+   "Cu ce măsurăm lungimea unui creion?",
+   "cu rigla",
+   [
+    "cu cântarul",
+    "cu vasul gradat",
+    "cu termometrul"
+   ],
+   "Rigla e bună pentru lucruri mici.",
+   "📏"
+  ],
+  [
+   "Care este unitatea principală pentru lungime?",
+   "metrul",
+   [
+    "kilogramul",
+    "litrul",
+    "gramul"
+   ],
+   "Lungimea se măsoară în metri.",
+   "📏"
+  ],
+  [
+   "Câți centimetri are un metru?",
+   "100",
+   [
+    "10",
+    "1000",
+    "50"
+   ],
+   "Un metru are o sută de centimetri.",
+   "📏"
+  ],
+  [
+   "Cu ce măsurăm masa unui corp?",
+   "cu balanța",
+   [
+    "cu rigla",
+    "cu ceasul",
+    "cu ruleta"
+   ],
+   "Masa se măsoară cu balanța sau cântarul.",
+   "⚖️"
+  ],
+  [
+   "Masa unui pepene se măsoară în:",
+   "kilograme",
+   [
+    "litri",
+    "centimetri",
+    "metri"
+   ],
+   "Masa se măsoară în kilograme și grame.",
+   "🍉"
+  ],
+  [
+   "Câte grame are un kilogram?",
+   "1000",
+   [
+    "100",
+    "10",
+    "500"
+   ],
+   "Un kilogram are o mie de grame.",
+   "⚖️"
+  ],
+  [
+   "Ce ne arată masa unui corp?",
+   "cât de greu este",
+   [
+    "cât de lung este",
+    "ce culoare are",
+    "cât loc ocupă"
+   ],
+   "Masa arată cât de greu e un corp.",
+   "⚖️"
+  ],
+  [
+   "Ce ne arată volumul unui corp?",
+   "cât loc ocupă",
+   [
+    "cât de greu este",
+    "ce culoare are",
+    "cât de neted este"
+   ],
+   "Volumul arată cât loc ocupă corpul.",
+   "🧊"
+  ],
+  [
+   "Volumul sucului dintr-o sticlă se măsoară în:",
+   "litri",
+   [
+    "kilograme",
+    "metri",
+    "grame"
+   ],
+   "Volumul lichidelor se măsoară în litri și mililitri.",
+   "🧃"
+  ],
+  [
+   "Cu ce măsurăm volumul unui lichid?",
+   "cu vasul gradat",
+   [
+    "cu rigla",
+    "cu balanța",
+    "cu ruleta"
+   ],
+   "Vasul gradat are liniuțe și numere.",
+   "🧪"
+  ],
+  [
+   "Ce este un vas gradat?",
+   "un vas cu liniuțe și numere",
+   [
+    "un vas fără fund",
+    "un vas de lemn",
+    "un vas care cântărește"
+   ],
+   "Pe vasul gradat citim volumul.",
+   "🧪"
+  ],
+  [
+   "Pe balanță, talerul cu corpul mai greu:",
+   "coboară",
+   [
+    "urcă",
+    "stă pe loc",
+    "se învârte"
+   ],
+   "Corpul mai greu trage talerul în jos.",
+   "⚖️"
+  ],
+  [
+   "Ce ne arată întinderea?",
+   "cât loc ocupă o suprafață",
+   [
+    "cât de greu e un corp",
+    "cât de cald e afară",
+    "ce culoare are masa"
+   ],
+   "Întinderea e mărimea unei suprafețe.",
+   "🟩"
+  ],
+  [
+   "Cum comparăm întinderea a două suprafețe?",
+   "cu pătrățele la fel de mari",
+   [
+    "cu balanța",
+    "cu vasul gradat",
+    "cu termometrul"
+   ],
+   "Numărăm câte pătrățele încap pe fiecare.",
+   "🟩"
+  ],
+  [
+   "Care corp e făcut de natură?",
+   "piatra",
+   [
+    "banca",
+    "caietul",
+    "rigla"
+   ],
+   "Piatra e făcută de natură.",
+   "🪨"
+  ],
+  [
+   "Care corp e făcut de om?",
+   "banca",
+   [
+    "piatra",
+    "mărul",
+    "frunza"
+   ],
+   "Banca este făcută de om.",
+   "🪑"
+  ],
+  [
+   "Apa din pahar este un corp.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Și apa din pahar este un corp.",
+   "🥛"
+  ],
+  [
+   "Culoarea se măsoară cu balanța.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Culoarea o vedem cu ochii.",
+   "🎨"
+  ],
+  [
+   "Un metru are 100 de centimetri.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "1 m = 100 cm.",
+   "📏"
+  ],
+  [
+   "Masa se măsoară cu rigla.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Masa se măsoară cu balanța.",
+   "⚖️"
+  ],
+  [
+   "Cu ce măsoară croitorul talia unei rochii?",
+   "cu metrul de croitorie",
+   [
+    "cu balanța de bucătărie",
+    "cu vasul gradat",
+    "cu cântarul mare"
+   ],
+   "Metrul de croitorie e moale și se îndoaie.",
+   "🧵"
+  ],
+  [
+   "Cu ce măsori lungimea curții?",
+   "cu ruleta",
+   [
+    "cu rigla mică de 20 cm",
+    "cu balanța",
+    "cu vasul gradat"
+   ],
+   "Ruleta e bună pentru distanțe mari.",
+   "📐"
+  ],
+  [
+   "Pentru lucruri mici, ce unitate folosim?",
+   "centimetrul",
+   [
+    "kilometrul",
+    "kilogramul",
+    "litrul"
+   ],
+   "Lucrurile mici se măsoară în centimetri.",
+   "📏"
+  ],
+  [
+   "Cu ce cântărim făina?",
+   "cu cântarul",
+   [
+    "cu rigla",
+    "cu metrul",
+    "cu ruleta"
+   ],
+   "Masa se măsoară cu cântarul.",
+   "⚖️"
+  ],
+  [
+   "Volumul apei din cană se măsoară în:",
+   "mililitri",
+   [
+    "grame",
+    "centimetri",
+    "kilograme"
+   ],
+   "Cantități mici de lichid: mililitri.",
+   "🥛"
+  ],
+  [
+   "Ce simț folosim ca să aflăm culoarea?",
+   "văzul",
+   [
+    "auzul",
+    "mirosul",
+    "gustul"
+   ],
+   "Culoarea o vedem cu ochii.",
+   "👀"
+  ],
+  [
+   "Ce simț folosim ca să aflăm dacă un corp e aspru?",
+   "pipăitul",
+   [
+    "văzul de departe",
+    "auzul",
+    "mirosul"
+   ],
+   "Pipăind, simțim asprimea.",
+   "✋"
+  ],
+  [
+   "Cum este suprafața unei oglinzi?",
+   "netedă",
+   [
+    "aspră",
+    "moale",
+    "zgrunțuroasă"
+   ],
+   "Oglinda este netedă.",
+   "🪞"
+  ],
+  [
+   "Cum este suprafața unei bucăți de șmirghel?",
+   "aspră",
+   [
+    "netedă",
+    "lucioasă",
+    "moale"
+   ],
+   "Șmirghelul e aspru.",
+   "🟫"
+  ],
+  [
+   "Cum este o pernă?",
+   "moale",
+   [
+    "tare ca piatra",
+    "ascuțită",
+    "aspră ca șmirghelul"
+   ],
+   "Perna este moale.",
+   "🛏️"
+  ],
+  [
+   "Cum este o piatră?",
+   "tare",
+   [
+    "moale",
+    "lichidă",
+    "pufoasă"
+   ],
+   "Piatra este tare.",
+   "🪨"
+  ],
+  [
+   "Ce formă are o minge?",
+   "rotundă",
+   [
+    "pătrată",
+    "triunghiulară",
+    "dreptunghiulară"
+   ],
+   "Mingea e rotundă.",
+   "⚽"
+  ],
+  [
+   "Ce proprietate trebuie măsurată cu un instrument?",
+   "masa",
+   [
+    "culoarea",
+    "forma",
+    "netezimea"
+   ],
+   "Masa se măsoară cu balanța.",
+   "⚖️"
+  ],
+  [
+   "Ce măsurăm cu balanța?",
+   "masa",
+   [
+    "lungimea",
+    "volumul",
+    "culoarea"
+   ],
+   "Balanța măsoară masa.",
+   "⚖️"
+  ],
+  [
+   "Ce măsurăm cu rigla?",
+   "lungimea",
+   [
+    "masa",
+    "volumul",
+    "temperatura"
+   ],
+   "Rigla măsoară lungimea.",
+   "📏"
+  ],
+  [
+   "Ce măsurăm cu vasul gradat?",
+   "volumul",
+   [
+    "masa",
+    "lungimea",
+    "culoarea"
+   ],
+   "Vasul gradat arată volumul.",
+   "🧪"
+  ],
+  [
+   "Un corp mare este mereu mai greu decât unul mic.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Mingea mare de plajă e mai ușoară decât o piatră mică.",
+   "⚽"
+  ],
+  [
+   "Care unitate e pentru masă?",
+   "gramul",
+   [
+    "metrul",
+    "litrul",
+    "centimetrul"
+   ],
+   "Masa se măsoară în grame și kilograme.",
+   "⚖️"
+  ],
+  [
+   "Care unitate e pentru lungime?",
+   "centimetrul",
+   [
+    "gramul",
+    "litrul",
+    "kilogramul"
+   ],
+   "Lungimea se măsoară în metri și centimetri.",
+   "📏"
+  ],
+  [
+   "Care unitate e pentru volum?",
+   "litrul",
+   [
+    "metrul",
+    "gramul",
+    "kilogramul"
+   ],
+   "Volumul se măsoară în litri și mililitri.",
+   "🧃"
+  ],
+  [
+   "Ce are mai mare întindere: o foaie de caiet sau un covor?",
+   "covorul",
+   [
+    "foaia de caiet",
+    "sunt la fel",
+    "niciunul"
+   ],
+   "Covorul acoperă o suprafață mai mare.",
+   "🟩"
+  ],
+  [
+   "Ce corp e mai greu: o minge de plajă sau o piatră mică?",
+   "piatra mică",
+   [
+    "mingea de plajă",
+    "sunt la fel",
+    "niciunul"
+   ],
+   "Masa depinde și de material.",
+   "🪨"
+  ],
+  [
+   "Cum se numesc liniuțele cu numere de pe un vas de măsurat?",
+   "gradații",
+   [
+    "proprietăți",
+    "unități",
+    "simțuri"
+   ],
+   "Vasul cu gradații se numește vas gradat.",
+   "🧪"
+  ],
+  [
+   "Ce instrument are două talere?",
+   "balanța",
+   [
+    "rigla",
+    "ruleta",
+    "vasul gradat"
+   ],
+   "Balanța are două talere.",
+   "⚖️"
+  ],
+  [
+   "Ce instrument se derulează și măsoară distanțe mari?",
+   "ruleta",
+   [
+    "balanța",
+    "vasul gradat",
+    "cântarul"
+   ],
+   "Ruleta se trage și măsoară lungimi mari.",
+   "📐"
+  ],
+  [
+   "Care proprietate se vede la un măr?",
+   "culoarea roșie",
+   [
+    "masa în grame",
+    "volumul în mililitri",
+    "lungimea în centimetri"
+   ],
+   "Culoarea o vedem cu ochii.",
+   "🍎"
+  ],
+  [
+   "Ce unitate de măsură e potrivită pentru masa unui măr?",
+   "grame",
+   [
+    "litri",
+    "metri",
+    "kilometri"
+   ],
+   "Un măr cântărește câteva sute de grame.",
+   "🍏"
+  ]
+ ],
+ "normal": [
+  [
+   "Torni apă într-un vas gradat până la 100 ml. Pui o piatră și apa urcă la 130 ml. Ce volum are piatra?",
+   "30 ml",
+   [
+    "130 ml",
+    "100 ml",
+    "230 ml"
+   ],
+   "130 - 100 = 30 ml.",
+   "🪨"
+  ],
+  [
+   "Apa e la 200 ml. Pui o jucărie și urcă la 250 ml. Ce volum are jucăria?",
+   "50 ml",
+   [
+    "250 ml",
+    "200 ml",
+    "450 ml"
+   ],
+   "250 - 200 = 50 ml.",
+   "🧸"
+  ],
+  [
+   "Apa e la 150 ml. Pui o bilă și urcă la 170 ml. Ce volum are bila?",
+   "20 ml",
+   [
+    "170 ml",
+    "150 ml",
+    "320 ml"
+   ],
+   "170 - 150 = 20 ml.",
+   "🔵"
+  ],
+  [
+   "Apa e la 300 ml. Pui un cartof și urcă la 380 ml. Ce volum are cartoful?",
+   "80 ml",
+   [
+    "380 ml",
+    "300 ml",
+    "70 ml"
+   ],
+   "380 - 300 = 80 ml.",
+   "🥔"
+  ],
+  [
+   "De ce urcă apa în vasul gradat când pui piatra?",
+   "piatra ocupă loc",
+   [
+    "piatra face apă nouă",
+    "piatra se topește",
+    "apa se încălzește"
+   ],
+   "Piatra ia locul apei, care urcă.",
+   "🪨"
+  ],
+  [
+   "Câți centimetri au 2 metri?",
+   "200",
+   [
+    "20",
+    "2000",
+    "100"
+   ],
+   "2 × 100 = 200 cm.",
+   "📏"
+  ],
+  [
+   "Câți centimetri au 3 metri?",
+   "300",
+   [
+    "30",
+    "3000",
+    "103"
+   ],
+   "3 × 100 = 300 cm.",
+   "📏"
+  ],
+  [
+   "Câte grame au 2 kilograme?",
+   "2000",
+   [
+    "200",
+    "20",
+    "1200"
+   ],
+   "2 × 1000 = 2000 g.",
+   "⚖️"
+  ],
+  [
+   "Câte grame are jumătate de kilogram?",
+   "500",
+   [
+    "50",
+    "100",
+    "250"
+   ],
+   "1000 : 2 = 500 g.",
+   "⚖️"
+  ],
+  [
+   "O masă are 1 metru și 20 de centimetri. Câți centimetri are?",
+   "120",
+   [
+    "12",
+    "102",
+    "210"
+   ],
+   "100 + 20 = 120 cm.",
+   "📏"
+  ],
+  [
+   "O bancă are 150 cm. Cât înseamnă asta?",
+   "1 m și 50 cm",
+   [
+    "15 m",
+    "1 m și 5 cm",
+    "150 m"
+   ],
+   "150 cm = 100 cm + 50 cm.",
+   "🪑"
+  ],
+  [
+   "Suprafața A are 6 pătrățele, B are 8. Care are întinderea mai mare?",
+   "B",
+   [
+    "A",
+    "sunt la fel",
+    "nu se poate afla"
+   ],
+   "B are mai multe pătrățele.",
+   "🟩"
+  ],
+  [
+   "Suprafața A are 12 pătrățele, B are 9. Care are întinderea mai mare?",
+   "A",
+   [
+    "B",
+    "sunt la fel",
+    "nu se poate afla"
+   ],
+   "12 > 9, deci A.",
+   "🟩"
+  ],
+  [
+   "Două covoare au câte 10 pătrățele. Ce poți spune despre întinderea lor?",
+   "e la fel",
+   [
+    "primul e mai mare",
+    "al doilea e mai mare",
+    "nu se compară"
+   ],
+   "Același număr de pătrățele: aceeași întindere.",
+   "🟩"
+  ],
+  [
+   "De ce folosim pătrățele la fel de mari când comparăm suprafețe?",
+   "ca să fie comparația corectă",
+   [
+    "ca să arate mai frumos",
+    "ca să fie colorate",
+    "ca să fie mai grele"
+   ],
+   "Altfel numărătoarea n-ar fi corectă.",
+   "🟩"
+  ],
+  [
+   "De ce nu e mereu mai greu un corp mai mare?",
+   "masa depinde și de material",
+   [
+    "toate corpurile mari sunt goale",
+    "cântarul se strică",
+    "mărimea nu se vede"
+   ],
+   "Mingea mare e ușoară, piatra mică e grea.",
+   "⚖️"
+  ],
+  [
+   "Pe balanță, talerul cu mărul coboară, cel cu pruna urcă. Care e mai greu?",
+   "mărul",
+   [
+    "pruna",
+    "sunt la fel",
+    "nu putem afla"
+   ],
+   "Talerul mai greu coboară.",
+   "⚖️"
+  ],
+  [
+   "Talerele balanței stau la același nivel. Ce înseamnă?",
+   "corpurile au aceeași masă",
+   [
+    "balanța e stricată",
+    "un corp e mai greu",
+    "corpurile au aceeași culoare"
+   ],
+   "Echilibrul arată mase egale.",
+   "⚖️"
+  ],
+  [
+   "Care proprietăți le aflăm cu simțurile?",
+   "forma și culoarea",
+   [
+    "masa și volumul",
+    "lungimea exactă",
+    "masa exactă în grame"
+   ],
+   "Forma și culoarea le vedem.",
+   "👀"
+  ],
+  [
+   "Care proprietăți trebuie măsurate?",
+   "masa și volumul",
+   [
+    "forma și culoarea",
+    "netezimea",
+    "mirosul"
+   ],
+   "Masa și volumul cer instrumente.",
+   "📏"
+  ],
+  [
+   "Care instrument NU măsoară lungimea?",
+   "balanța",
+   [
+    "rigla",
+    "ruleta",
+    "metrul de croitorie"
+   ],
+   "Balanța măsoară masa.",
+   "❌"
+  ],
+  [
+   "Care instrument NU măsoară masa?",
+   "ruleta",
+   [
+    "balanța",
+    "cântarul",
+    "cântarul de bucătărie"
+   ],
+   "Ruleta măsoară lungimea.",
+   "❌"
+  ],
+  [
+   "Care unitate NU este de lungime?",
+   "litrul",
+   [
+    "metrul",
+    "centimetrul",
+    "kilometrul"
+   ],
+   "Litrul măsoară volumul.",
+   "❌"
+  ],
+  [
+   "Care unitate NU este de masă?",
+   "metrul",
+   [
+    "kilogramul",
+    "gramul",
+    "tona"
+   ],
+   "Metrul măsoară lungimea.",
+   "❌"
+  ],
+  [
+   "Ce instrument folosești ca să afli cât lapte e în cană?",
+   "vasul gradat",
+   [
+    "rigla",
+    "balanța",
+    "ruleta"
+   ],
+   "Volumul lichidelor se măsoară cu vasul gradat.",
+   "🥛"
+  ],
+  [
+   "Ce instrument folosești ca să afli lungimea clasei?",
+   "ruleta",
+   [
+    "vasul gradat",
+    "balanța",
+    "rigla de 20 de centimetri"
+   ],
+   "Ruleta e bună pentru lungimi mari.",
+   "📐"
+  ],
+  [
+   "Ce instrument folosești ca să cântărești cartofii?",
+   "cântarul",
+   [
+    "rigla",
+    "vasul gradat",
+    "metrul de croitorie"
+   ],
+   "Masa se măsoară cu cântarul.",
+   "🥔"
+  ],
+  [
+   "Completează: Masa se măsoară în kilograme și ___.",
+   "grame",
+   [
+    "litri",
+    "metri",
+    "centimetri"
+   ],
+   "Kilogramul și gramul.",
+   "⚖️"
+  ],
+  [
+   "Completează: Lungimea se măsoară în metri și ___.",
+   "centimetri",
+   [
+    "grame",
+    "litri",
+    "kilograme"
+   ],
+   "Metrul și centimetrul.",
+   "📏"
+  ],
+  [
+   "Completează: Volumul lichidelor se măsoară în litri și ___.",
+   "mililitri",
+   [
+    "grame",
+    "metri",
+    "kilograme"
+   ],
+   "Litrul și mililitrul.",
+   "🧃"
+  ],
+  [
+   "Completează: Talerul cu corpul mai greu ___.",
+   "coboară",
+   [
+    "urcă",
+    "dispare",
+    "se rotește"
+   ],
+   "Corpul greu trage în jos.",
+   "⚖️"
+  ],
+  [
+   "Completează: Un kilogram are ___ de grame.",
+   "1000",
+   [
+    "100",
+    "10",
+    "500"
+   ],
+   "1 kg = 1000 g.",
+   "⚖️"
+  ],
+  [
+   "Volumul ne arată cât loc ocupă un corp.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Volumul e locul ocupat în spațiu.",
+   "🧊"
+  ],
+  [
+   "Întinderea se măsoară cu balanța.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Întinderea se compară cu pătrățele.",
+   "🟩"
+  ],
+  [
+   "Mingea mare de plajă e mai ușoară decât o piatră mică.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Masa depinde de material.",
+   "⚽"
+  ],
+  [
+   "Toate corpurile sunt făcute de om.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Unele sunt făcute de natură.",
+   "🌳"
+  ],
+  [
+   "Ce proprietate a creionului măsori cu rigla?",
+   "lungimea",
+   [
+    "culoarea",
+    "masa",
+    "mirosul"
+   ],
+   "Rigla măsoară lungimea.",
+   "✏️"
+  ],
+  [
+   "Ce proprietate a ghiozdanului afli pe cântar?",
+   "masa",
+   [
+    "lungimea",
+    "culoarea",
+    "forma"
+   ],
+   "Cântarul arată masa.",
+   "🎒"
+  ],
+  [
+   "Ce proprietate a apei din sticlă afli cu vasul gradat?",
+   "volumul",
+   [
+    "masa",
+    "lungimea",
+    "culoarea"
+   ],
+   "Vasul gradat arată volumul.",
+   "🍶"
+  ],
+  [
+   "Care pereche corp – proprietate se vede cu ochii?",
+   "frunza – verde",
+   [
+    "piatra – 300 de grame",
+    "sticla – 1 litru",
+    "banca – 120 de centimetri"
+   ],
+   "Culoarea se vede.",
+   "🍃"
+  ],
+  [
+   "Ce corp are suprafața aspră?",
+   "scoarța copacului",
+   [
+    "oglinda din baie",
+    "geamul ferestrei",
+    "foaia de caiet"
+   ],
+   "Scoarța e aspră la pipăit.",
+   "🌳"
+  ],
+  [
+   "Ce corp e moale?",
+   "buretele",
+   [
+    "piatra",
+    "cuiul",
+    "rigla de metal"
+   ],
+   "Buretele se apasă ușor.",
+   "🧽"
+  ],
+  [
+   "Ce corp e tare?",
+   "cuiul",
+   [
+    "buretele",
+    "perna",
+    "vata"
+   ],
+   "Cuiul e tare.",
+   "🔩"
+  ],
+  [
+   "Câți mililitri de apă ai după ce torni 100 ml și încă 50 ml într-un vas gradat?",
+   "150",
+   [
+    "50",
+    "100",
+    "200"
+   ],
+   "100 + 50 = 150 ml.",
+   "🧪"
+  ],
+  [
+   "O minge cântărește 400 g, alta 600 g. Câte grame au împreună?",
+   "1000",
+   [
+    "200",
+    "800",
+    "1200"
+   ],
+   "400 + 600 = 1000 g, adică 1 kg.",
+   "⚽"
+  ],
+  [
+   "O sfoară are 80 cm. Tai 30 cm. Câți centimetri rămân?",
+   "50",
+   [
+    "110",
+    "30",
+    "40"
+   ],
+   "80 - 30 = 50 cm.",
+   "🧶"
+  ],
+  [
+   "Care dintre corpuri are cea mai mare lungime: un creion, o bancă, un caiet?",
+   "banca",
+   [
+    "creionul",
+    "caietul",
+    "sunt la fel"
+   ],
+   "Banca e cea mai lungă.",
+   "🪑"
+  ],
+  [
+   "Care corp are volumul mai mare: o minge de fotbal sau o bilă?",
+   "mingea de fotbal",
+   [
+    "bila",
+    "sunt la fel",
+    "nu se poate afla"
+   ],
+   "Mingea ocupă mai mult loc.",
+   "⚽"
+  ],
+  [
+   "Ce faci întâi, înainte să pui piatra în vasul gradat?",
+   "citești nivelul apei",
+   [
+    "arunci apa",
+    "pui sare în apă",
+    "încălzești apa"
+   ],
+   "Ai nevoie de nivelul de la început.",
+   "🧪"
+  ],
+  [
+   "De ce folosim metrul de croitorie la măsurat talia, nu rigla?",
+   "metrul de croitorie se îndoaie",
+   [
+    "rigla e prea grea",
+    "rigla nu are numere",
+    "metrul e mai colorat"
+   ],
+   "Metrul de croitorie e moale și înconjoară talia.",
+   "🧵"
+  ]
+ ],
+ "greu": [
+  [
+   "Apa e la 250 ml. Pui 2 bile la fel și urcă la 290 ml. Ce volum are o bilă?",
+   "20 ml",
+   [
+    "40 ml",
+    "290 ml",
+    "10 ml"
+   ],
+   "290 - 250 = 40 ml pentru 2 bile, 20 ml una.",
+   "🔵"
+  ],
+  [
+   "Apa e la 100 ml. Pui 3 cuburi la fel și urcă la 160 ml. Ce volum are un cub?",
+   "20 ml",
+   [
+    "60 ml",
+    "30 ml",
+    "160 ml"
+   ],
+   "160 - 100 = 60; 60 : 3 = 20 ml.",
+   "🧊"
+  ],
+  [
+   "O piatră are 40 ml. Apa e la 120 ml. Până unde urcă apa după ce pui piatra?",
+   "160 ml",
+   [
+    "80 ml",
+    "120 ml",
+    "140 ml"
+   ],
+   "120 + 40 = 160 ml.",
+   "🪨"
+  ],
+  [
+   "O jucărie are 35 ml. Apa urcă la 235 ml după ce o pui. Unde era apa la început?",
+   "200 ml",
+   [
+    "235 ml",
+    "270 ml",
+    "170 ml"
+   ],
+   "235 - 35 = 200 ml.",
+   "🧸"
+  ],
+  [
+   "De ce n-am putea afla volumul unei pietre doar cu rigla?",
+   "are o formă neregulată",
+   [
+    "rigla e prea scurtă",
+    "piatra e prea grea",
+    "piatra are culoare"
+   ],
+   "Forma neregulată se măsoară cu apa din vasul gradat.",
+   "🪨"
+  ],
+  [
+   "Pe un taler e un măr, pe celălalt două prune, iar talerele stau egal. Ce afli?",
+   "mărul cântărește cât două prune",
+   [
+    "prunele sunt mai mari",
+    "mărul e mai mare",
+    "balanța e stricată"
+   ],
+   "Echilibru = mase egale.",
+   "⚖️"
+  ],
+  [
+   "Pe un taler sunt 2 cuburi, pe celălalt 1 bilă. Talerul cu bila coboară. Ce afli?",
+   "bila e mai grea decât 2 cuburi",
+   [
+    "cuburile sunt mai grele",
+    "sunt la fel de grele",
+    "bila e mai mică"
+   ],
+   "Talerul mai greu coboară.",
+   "⚖️"
+  ],
+  [
+   "Un pachet cântărește 1 kg și 250 g. Câte grame are?",
+   "1250",
+   [
+    "125",
+    "1025",
+    "2500"
+   ],
+   "1000 + 250 = 1250 g.",
+   "📦"
+  ],
+  [
+   "O sfoară are 2 m. Ana taie 3 bucăți de câte 50 cm. Câți centimetri rămân?",
+   "50",
+   [
+    "150",
+    "100",
+    "0"
+   ],
+   "200 - 150 = 50 cm.",
+   "🧶"
+  ],
+  [
+   "O bancă are 120 cm, alta 1 m și 30 cm. Care e mai lungă?",
+   "a doua",
+   [
+    "prima",
+    "sunt la fel",
+    "nu se poate compara"
+   ],
+   "1 m și 30 cm = 130 cm > 120 cm.",
+   "🪑"
+  ],
+  [
+   "Care este mai greu: 1 kg de pene sau 1 kg de pietre?",
+   "cântăresc la fel",
+   [
+    "penele",
+    "pietrele",
+    "nu se poate afla"
+   ],
+   "Amândouă au masa de 1 kg.",
+   "⚖️"
+  ],
+  [
+   "Care ocupă mai mult loc: 1 kg de pene sau 1 kg de pietre?",
+   "penele",
+   [
+    "pietrele",
+    "la fel",
+    "niciunul"
+   ],
+   "Aceeași masă, dar penele au volum mult mai mare.",
+   "🪶"
+  ],
+  [
+   "Pe un covor încap 20 de pătrățele, pe altul 4 rânduri a câte 6. Care are întinderea mai mare?",
+   "al doilea",
+   [
+    "primul",
+    "sunt la fel",
+    "nu se poate afla"
+   ],
+   "4 × 6 = 24 > 20.",
+   "🟩"
+  ],
+  [
+   "O suprafață are 3 rânduri a câte 5 pătrățele. Câte pătrățele are?",
+   "15",
+   [
+    "8",
+    "12",
+    "20"
+   ],
+   "3 × 5 = 15.",
+   "🟩"
+  ],
+  [
+   "Care afirmație este adevărată?",
+   "volumul pietrei se află cu apa din vas",
+   [
+    "masa se află privind corpul",
+    "culoarea se măsoară cu rigla",
+    "lungimea se află pe balanță"
+   ],
+   "Piatra ridică apa cât volumul ei.",
+   "✅"
+  ],
+  [
+   "Care afirmație este greșită?",
+   "corpul mai mare e mereu mai greu",
+   [
+    "balanța măsoară masa",
+    "1 m are 100 cm",
+    "vasul gradat măsoară volumul"
+   ],
+   "Masa depinde și de material.",
+   "❌"
+  ],
+  [
+   "Care afirmație este greșită?",
+   "culoarea se măsoară cu un instrument",
+   [
+    "culoarea se vede cu ochii",
+    "masa se măsoară cu balanța",
+    "lungimea se măsoară cu rigla"
+   ],
+   "Culoarea o aflăm privind.",
+   "❌"
+  ],
+  [
+   "Care pereche este corectă?",
+   "volum – vas gradat",
+   [
+    "masă – riglă",
+    "lungime – balanță",
+    "volum – ruletă"
+   ],
+   "Vasul gradat măsoară volumul.",
+   "✅"
+  ],
+  [
+   "Care pereche este greșită?",
+   "masă – litru",
+   [
+    "masă – kilogram",
+    "lungime – metru",
+    "volum – litru"
+   ],
+   "Masa se măsoară în kilograme și grame.",
+   "❌"
+  ],
+  [
+   "Care pereche este greșită?",
+   "ruletă – masă",
+   [
+    "ruletă – lungime",
+    "balanță – masă",
+    "vas gradat – volum"
+   ],
+   "Ruleta măsoară lungimea.",
+   "❌"
+  ],
+  [
+   "Mihai vrea să afle dacă penarul sau cartea e mai grea, fără cântar cu numere. Ce folosește?",
+   "balanța cu talere",
+   [
+    "rigla de 30 de centimetri",
+    "vasul gradat",
+    "ruleta"
+   ],
+   "Balanța compară masele.",
+   "⚖️"
+  ],
+  [
+   "Ioana vrea să știe câtă apă încape într-o sticlă. Ce face?",
+   "o golește într-un vas gradat",
+   [
+    "o pune pe balanță goală",
+    "o măsoară cu rigla",
+    "o privește cu lupa"
+   ],
+   "Volumul se citește pe vasul gradat.",
+   "🍶"
+  ],
+  [
+   "De ce apa din vasul gradat trebuie citită la nivelul ochilor?",
+   "ca să citim corect gradația",
+   [
+    "ca apa să nu se evapore",
+    "ca să vedem culoarea",
+    "ca să fie mai rece"
+   ],
+   "Privind strâmb, citim greșit.",
+   "👀"
+  ],
+  [
+   "Care corp are aceeași lungime ca 100 de centimetri?",
+   "un corp de 1 metru",
+   [
+    "un corp de 10 metri",
+    "un corp de 1 kilogram",
+    "un corp de 1 litru"
+   ],
+   "1 m = 100 cm.",
+   "📏"
+  ],
+  [
+   "Ce două proprietăți se schimbă dacă tai un măr în jumătate?",
+   "masa și volumul",
+   [
+    "culoarea și gustul",
+    "forma cojii",
+    "culoarea miezului"
+   ],
+   "Fiecare jumătate e mai ușoară și ocupă mai puțin loc.",
+   "🍎"
+  ],
+  [
+   "Ce proprietate rămâne aceeași dacă tai o bucată de lemn roșu în două?",
+   "culoarea",
+   [
+    "masa",
+    "lungimea",
+    "volumul"
+   ],
+   "Bucățile rămân roșii.",
+   "🪵"
+  ],
+  [
+   "O cutie cântărește 300 g goală și 800 g plină cu nisip. Câte grame de nisip are?",
+   "500",
+   [
+    "300",
+    "800",
+    "1100"
+   ],
+   "800 - 300 = 500 g.",
+   "📦"
+  ],
+  [
+   "Un vas gradat are 400 ml de apă. Torni jumătate într-o cană. Câți mililitri rămân?",
+   "200",
+   [
+    "400",
+    "100",
+    "300"
+   ],
+   "400 : 2 = 200 ml.",
+   "🧪"
+  ],
+  [
+   "Câți centimetri au împreună 4 bucăți de sfoară de câte 25 cm?",
+   "100",
+   [
+    "29",
+    "75",
+    "125"
+   ],
+   "4 × 25 = 100 cm, adică un metru.",
+   "🧶"
+  ],
+  [
+   "Câte pungi de 250 g fac împreună un kilogram?",
+   "4",
+   [
+    "2",
+    "3",
+    "10"
+   ],
+   "4 × 250 = 1000 g.",
+   "🛍️"
+  ],
+  [
+   "Care este proprietatea pe care o afli cu ochii închiși, pipăind?",
+   "netezimea",
+   [
+    "culoarea",
+    "volumul exact",
+    "masa în grame"
+   ],
+   "Pipăitul ne spune dacă e neted sau aspru.",
+   "✋"
+  ],
+  [
+   "Un copil spune: „Mingea de baschet e mai grea decât o bilă de fier, că e mai mare.” Ce spui?",
+   "nu neapărat, contează materialul",
+   [
+    "are dreptate mereu",
+    "mingile sunt mereu mai grele",
+    "mărimea e masa"
+   ],
+   "Masa depinde și de material.",
+   "⚖️"
+  ],
+  [
+   "Cum afli volumul unei chei de metal?",
+   "o scufunzi în vasul gradat",
+   [
+    "o pui pe rigla mare",
+    "o cântărești pe balanță",
+    "o privești de aproape"
+   ],
+   "Apa urcă cât volumul cheii.",
+   "🔑"
+  ],
+  [
+   "Ce s-ar întâmpla cu nivelul apei dacă ai scoate piatra din vasul gradat?",
+   "ar coborî",
+   [
+    "ar urca",
+    "ar rămâne la fel",
+    "s-ar evapora"
+   ],
+   "Locul pietrei rămâne gol și apa coboară.",
+   "🪨"
+  ],
+  [
+   "Două pietre au volum 20 ml și 30 ml. Apa e la 100 ml. Unde urcă dacă le pui pe amândouă?",
+   "150 ml",
+   [
+    "120 ml",
+    "130 ml",
+    "50 ml"
+   ],
+   "100 + 20 + 30 = 150 ml.",
+   "🪨"
+  ],
+  [
+   "De ce întinderea unui caiet se poate compara cu a unei cărți folosind aceleași pătrățele?",
+   "pătrățelele sunt unitatea comună",
+   [
+    "pătrățelele sunt colorate",
+    "caietul e mai greu",
+    "cartea e mai veche"
+   ],
+   "Aceeași unitate permite comparația.",
+   "🟩"
+  ],
+  [
+   "Care sunt trei proprietăți măsurate cu instrumente diferite?",
+   "lungime, masă, volum",
+   [
+    "culoare, formă, miros",
+    "formă, culoare, gust",
+    "culoare, lungime, formă"
+   ],
+   "Riglă, balanță, vas gradat.",
+   "📏"
+  ],
+  [
+   "Care corp NU este făcut de om?",
+   "frunza de stejar",
+   [
+    "rigla de plastic",
+    "caietul de matematică",
+    "banca din clasă"
+   ],
+   "Frunza e făcută de natură.",
+   "🍃"
+  ],
+  [
+   "Care corp e făcut de om din lemn?",
+   "creionul",
+   [
+    "piatra de râu",
+    "frunza de tei",
+    "scoica"
+   ],
+   "Creionul e făcut de om.",
+   "✏️"
+  ],
+  [
+   "Ce greșeală a făcut Paul: „Am măsurat volumul laptelui cu rigla”?",
+   "volumul se măsoară cu vasul gradat",
+   [
+    "trebuia balanța",
+    "trebuia ruleta",
+    "nu a greșit"
+   ],
+   "Rigla măsoară lungimea.",
+   "🥛"
+  ],
+  [
+   "Ce greșeală a făcut Ana: „Masa mea e 30 de centimetri”?",
+   "masa se spune în kilograme",
+   [
+    "trebuia litri",
+    "trebuia metri",
+    "nu a greșit"
+   ],
+   "Centimetrul e pentru lungime.",
+   "⚖️"
+  ],
+  [
+   "O sticlă are 1 litru. Câte pahare de câte 250 ml umple?",
+   "4",
+   [
+    "2",
+    "3",
+    "5"
+   ],
+   "4 × 250 = 1000 ml, adică 1 litru.",
+   "🥛"
+  ],
+  [
+   "Un copil cântărește 30 kg, ghiozdanul lui 3 kg. Câte kilograme arată cântarul cu amândoi?",
+   "33",
+   [
+    "27",
+    "30",
+    "60"
+   ],
+   "30 + 3 = 33 kg.",
+   "🎒"
+  ],
+  [
+   "Pe un cântar pui 3 mere de câte 200 g. Ce arată cântarul?",
+   "600 g",
+   [
+    "200 g",
+    "400 g",
+    "800 g"
+   ],
+   "3 × 200 = 600 g.",
+   "🍎"
+  ],
+  [
+   "O panglică are 1 m și 40 cm. Câți centimetri îi lipsesc până la 2 m?",
+   "60",
+   [
+    "40",
+    "140",
+    "160"
+   ],
+   "200 - 140 = 60 cm.",
+   "🎀"
+  ],
+  [
+   "Ce proprietate diferă la o minge de plajă și o bilă de fier la fel de mari?",
+   "masa",
+   [
+    "volumul",
+    "forma rotundă",
+    "mărimea"
+   ],
+   "Aceeași mărime, dar mase diferite.",
+   "⚽"
+  ],
+  [
+   "Care proprietate a unei bucăți de plastilină se schimbă când o modelezi altfel?",
+   "forma",
+   [
+    "masa",
+    "volumul",
+    "culoarea"
+   ],
+   "Masa și volumul rămân, forma se schimbă.",
+   "🟠"
+  ],
+  [
+   "Modelezi plastilina dintr-o bilă într-un cârnăcior. Ce rămâne la fel?",
+   "masa",
+   [
+    "forma",
+    "lungimea",
+    "aspectul"
+   ],
+   "Nu ai adăugat și nu ai luat plastilină.",
+   "🟠"
+  ],
+  [
+   "Apa e la 180 ml. Pui o piatră de 45 ml. Până unde urcă apa?",
+   "225 ml",
+   [
+    "135 ml",
+    "180 ml",
+    "245 ml"
+   ],
+   "180 + 45 = 225 ml.",
+   "🪨"
+  ],
+  [
+   "Pe balanță: 1 kg de făină într-o parte, iar în cealaltă 2 pachete de câte 500 g. Ce face balanța?",
+   "stă în echilibru",
+   [
+    "coboară partea cu făina",
+    "coboară partea cu pachetele",
+    "se rupe"
+   ],
+   "500 + 500 = 1000 g = 1 kg.",
+   "⚖️"
+  ],
+  [
+   "Un caiet are 20 cm lungime. Câte caiete puse cap la cap fac 1 metru?",
+   "5",
+   [
+    "2",
+    "10",
+    "20"
+   ],
+   "5 × 20 = 100 cm.",
+   "📓"
+  ],
+  [
+   "O ladă cu mere cântărește 12 kg. Lada goală are 2 kg. Câte kilograme au merele?",
+   "10",
+   [
+    "14",
+    "12",
+    "6"
+   ],
+   "12 - 2 = 10 kg.",
+   "🍎"
+  ],
+  [
+   "Ce instrumente îți trebuie ca să afli și lungimea, și masa unui pește prins?",
+   "rigla și cântarul",
+   [
+    "vasul gradat și rigla",
+    "doar ruleta",
+    "balanța și vasul gradat"
+   ],
+   "Lungimea cu rigla, masa cu cântarul.",
+   "🐟"
+  ],
+  [
+   "Care obiect are întinderea cea mai mică: tabla clasei, ușa, o carte poștală?",
+   "cartea poștală",
+   [
+    "tabla clasei",
+    "ușa clasei",
+    "sunt la fel de mari"
+   ],
+   "Cartea poștală acoperă cea mai mică suprafață.",
+   "💌"
+  ],
+  [
+   "Rigla lui Dan are 30 cm. De câte ori trebuie s-o pună cap la cap ca să măsoare 90 cm?",
+   "de 3 ori",
+   [
+    "de 2 ori",
+    "de 9 ori",
+    "de 30 de ori"
+   ],
+   "3 × 30 = 90 cm.",
+   "📏"
+  ]
+ ]
+}

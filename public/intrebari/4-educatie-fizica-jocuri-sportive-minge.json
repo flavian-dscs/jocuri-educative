@@ -1,0 +1,1572 @@
+{
+ "id": "4-educatie-fizica-jocuri-sportive-minge",
+ "titlu": "Minibaschet, minifotbal, minihandbal: regulile și abaterile de la regulament",
+ "clasa": 4,
+ "materie": "educatie-fizica",
+ "usor": [
+  [
+   "O abatere înseamnă...",
+   "încălcarea unei reguli",
+   [
+    "un gol frumos",
+    "o pasă reușită",
+    "sfârșitul meciului"
+   ],
+   "Abaterea: încălcarea unei reguli."
+  ],
+  [
+   "Un contact interzis cu adversarul se numește...",
+   "fault",
+   [
+    "pasă",
+    "aut",
+    "coș"
+   ],
+   "Faultul: împing, țin, lovesc, pun piedică."
+  ],
+  [
+   "Ținerea adversarului de tricou este...",
+   "fault",
+   [
+    "pasă corectă",
+    "henț",
+    "aut"
+   ],
+   "Ținerea e fault."
+  ],
+  [
+   "Piedica este...",
+   "fault",
+   [
+    "dribling",
+    "coș",
+    "corner"
+   ],
+   "Piedica e un contact interzis."
+  ],
+  [
+   "La baschet, coșul din joc valorează...",
+   "2 puncte",
+   [
+    "1 punct",
+    "3 puncte",
+    "5 puncte"
+   ],
+   "Coșul din joc: două puncte."
+  ],
+  [
+   "Aruncarea liberă la baschet valorează...",
+   "1 punct",
+   [
+    "2 puncte",
+    "3 puncte",
+    "nimic"
+   ],
+   "Aruncarea liberă: un punct."
+  ],
+  [
+   "Câți jucători are pe teren o echipă de minibaschet?",
+   "5",
+   [
+    "7",
+    "11",
+    "3"
+   ],
+   "Câte cinci jucători."
+  ],
+  [
+   "La baschet, după câte faulturi iese jucătorul?",
+   "5",
+   [
+    "2",
+    "10",
+    "3"
+   ],
+   "După cinci faulturi."
+  ],
+  [
+   "La baschet, fără dribling facem cel mult...",
+   "2 pași",
+   [
+    "3 pași",
+    "5 pași",
+    "10 pași"
+   ],
+   "Cel mult doi pași."
+  ],
+  [
+   "La handbal, cu mingea în mână facem cel mult...",
+   "3 pași",
+   [
+    "2 pași",
+    "5 pași",
+    "1 pas"
+   ],
+   "Cel mult trei pași."
+  ],
+  [
+   "La handbal, ținem mingea cel mult...",
+   "3 secunde",
+   [
+    "10 secunde",
+    "un minut",
+    "30 de secunde"
+   ],
+   "Cel mult trei secunde."
+  ],
+  [
+   "La fotbal, cine atinge mingea cu mâna?",
+   "portarul",
+   [
+    "toți jucătorii",
+    "căpitanul",
+    "atacantul"
+   ],
+   "Doar portarul, în suprafața lui."
+  ],
+  [
+   "Cartonașul galben înseamnă...",
+   "avertisment",
+   [
+    "eliminare",
+    "gol",
+    "pauză"
+   ],
+   "Galben = avertisment."
+  ],
+  [
+   "Cartonașul roșu înseamnă...",
+   "eliminare",
+   [
+    "avertisment",
+    "gol valabil",
+    "penalti"
+   ],
+   "Roșu = eliminare."
+  ],
+  [
+   "Două cartonașe galbene fac...",
+   "unul roșu",
+   [
+    "unul verde",
+    "nimic",
+    "un gol"
+   ],
+   "Două galbene = roșu."
+  ],
+  [
+   "Mingea iese peste linia laterală la fotbal. Se dă...",
+   "aut",
+   [
+    "corner",
+    "penalti",
+    "lovitură de la poartă"
+   ],
+   "Peste linia laterală: aut."
+  ],
+  [
+   "Mingea atinsă ultima dată de un apărător iese pe lângă propria poartă. Se dă...",
+   "corner",
+   [
+    "aut",
+    "lovitură de la poartă",
+    "penalti"
+   ],
+   "Ultimul a fost apărătorul: corner."
+  ],
+  [
+   "La handbal, zona din fața porții e a...",
+   "portarului",
+   [
+    "atacanților",
+    "arbitrului",
+    "publicului"
+   ],
+   "Zona e a portarului."
+  ],
+  [
+   "La handbal, un jucător de câmp atinge mingea cu piciorul. E voie?",
+   "nu",
+   [
+    "da"
+   ],
+   "E greșeală la handbal."
+  ],
+  [
+   "Hențul la fotbal înseamnă atingerea mingii cu...",
+   "mâna",
+   [
+    "piciorul",
+    "capul",
+    "genunchiul"
+   ],
+   "Hențul: mingea atinsă cu mâna."
+  ],
+  [
+   "Eliminarea la handbal durează...",
+   "2 minute",
+   [
+    "10 minute",
+    "tot meciul mereu",
+    "30 de secunde"
+   ],
+   "Eliminare pentru două minute."
+  ],
+  [
+   "La fotbal, faultul în propria suprafață de pedeapsă aduce...",
+   "penalti",
+   [
+    "aut",
+    "corner",
+    "nimic"
+   ],
+   "Penalti: un jucător șutează, doar portarul apără."
+  ],
+  [
+   "Cine decide abaterile în meci?",
+   "arbitrul",
+   [
+    "căpitanul",
+    "publicul",
+    "antrenorul advers"
+   ],
+   "Arbitrul fluieră abaterile."
+  ],
+  [
+   "Decizia arbitrului se...",
+   "acceptă",
+   [
+    "contestă cu strigăte",
+    "ignoră",
+    "schimbă de jucători"
+   ],
+   "Decizia arbitrului se acceptă."
+  ],
+  [
+   "Pe teren jucăm cu mingea, nu cu...",
+   "adversarul",
+   [
+    "coechipierii",
+    "arbitrul",
+    "fluierul"
+   ],
+   "Nu atingem adversarul."
+  ],
+  [
+   "Înainte de meci scoatem...",
+   "brățările și ceasul",
+   [
+    "tricoul",
+    "pantofii",
+    "șosetele"
+   ],
+   "Brățările și ceasurile se scot."
+  ],
+  [
+   "Mingea de minibaschet e, față de cea a adulților,...",
+   "mai mică și ușoară",
+   [
+    "mai mare și grea",
+    "la fel",
+    "pătrată"
+   ],
+   "Jocurile mini sunt potrivite copiilor."
+  ],
+  [
+   "Echipa care are mingea...",
+   "atacă",
+   [
+    "apără",
+    "stă",
+    "iese"
+   ],
+   "Cine are mingea atacă."
+  ],
+  [
+   "Colegii fără minge se...",
+   "demarcă",
+   [
+    "ascund",
+    "așază",
+    "opresc"
+   ],
+   "Se demarcă, ca să primească pasa."
+  ],
+  [
+   "Echipa fără minge...",
+   "apără",
+   [
+    "atacă",
+    "pleacă",
+    "se odihnește"
+   ],
+   "Apără și marchează adversarii."
+  ],
+  [
+   "Protestele la baschet pot aduce...",
+   "fault tehnic",
+   [
+    "un coș",
+    "o pauză",
+    "un premiu"
+   ],
+   "Comportamentul nesportiv: fault tehnic."
+  ],
+  [
+   "Fault fără intenție rămâne fault?",
+   "da",
+   [
+    "nu"
+   ],
+   "Arbitrul judecă ce s-a întâmplat."
+  ],
+  [
+   "După meci strângem mâna...",
+   "adversarilor",
+   [
+    "doar coechipierilor",
+    "nimănui",
+    "doar arbitrului, supărați"
+   ],
+   "Fair-play."
+  ],
+  [
+   "Rolul de arbitru, în turneul clasei, trece...",
+   "pe rând la fiecare",
+   [
+    "doar la căpitan",
+    "la profesor mereu",
+    "la cel mai mare"
+   ],
+   "Fiecare încearcă rolul."
+  ],
+  [
+   "Penaltiul se dă la...",
+   "fotbal",
+   [
+    "baschet",
+    "handbal",
+    "volei"
+   ],
+   "Penalti la fotbal."
+  ],
+  [
+   "Aruncarea de la 7 metri se dă la...",
+   "handbal",
+   [
+    "fotbal",
+    "baschet",
+    "oină"
+   ],
+   "Aruncarea de la șapte metri e la handbal."
+  ],
+  [
+   "Aruncarea liberă de un punct e la...",
+   "baschet",
+   [
+    "handbal",
+    "fotbal",
+    "tenis"
+   ],
+   "La baschet, aruncarea liberă valorează un punct."
+  ],
+  [
+   "Abaterile sunt de câte feluri?",
+   "2",
+   [
+    "1",
+    "3",
+    "5"
+   ],
+   "Greșeli cu mingea și faulturi."
+  ],
+  [
+   "Pașii la baschet sunt o greșeală...",
+   "cu mingea",
+   [
+    "de fault",
+    "de public",
+    "de arbitru"
+   ],
+   "Greșelile cu mingea dau mingea adversarilor."
+  ],
+  [
+   "Dublul dribling este o greșeală...",
+   "cu mingea",
+   [
+    "de contact",
+    "de arbitru",
+    "de start"
+   ],
+   "Mingea trece la adversari."
+  ],
+  [
+   "Ce primește echipa după o greșeală cu mingea a adversarilor?",
+   "mingea",
+   [
+    "un gol",
+    "2 puncte",
+    "un penalti"
+   ],
+   "Mingea trece la adversari."
+  ],
+  [
+   "Ne încălzim înainte de meci.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Încălzirea vine întâi."
+  ],
+  [
+   "Minifotbalul are aceleași reguli de bază ca fotbalul mare.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Regulile de bază sunt aceleași."
+  ],
+  [
+   "Arbitrul arată avantajul cu brațele...",
+   "înainte",
+   [
+    "sus, încrucișate",
+    "la spate",
+    "în jos"
+   ],
+   "Arată cu brațele înainte."
+  ],
+  [
+   "Cine apără la penalti?",
+   "doar portarul",
+   [
+    "toți apărătorii",
+    "nimeni",
+    "arbitrul"
+   ],
+   "Doar portarul."
+  ],
+  [
+   "La aruncarea de la margine, la handbal, un picior e...",
+   "pe linie",
+   [
+    "în teren",
+    "în aer",
+    "pe minge"
+   ],
+   "Cu un picior pe linie."
+  ],
+  [
+   "Ce minge folosim la minifotbal?",
+   "mică, ușoară",
+   [
+    "grea, medicinală",
+    "de oină",
+    "de tenis"
+   ],
+   "Mingea e mai mică și mai ușoară."
+  ],
+  [
+   "Cu ce lovim mingea la fotbal?",
+   "piciorul",
+   [
+    "mâna",
+    "racheta",
+    "crosa"
+   ],
+   "La fotbal piciorul e unealta jocului."
+  ],
+  [
+   "Ce sport are coș?",
+   "baschetul",
+   [
+    "fotbalul",
+    "handbalul",
+    "oina"
+   ],
+   "La baschet aruncăm la coș."
+  ],
+  [
+   "Ce sport are poartă și portar care apără cu mâna?",
+   "handbalul",
+   [
+    "baschetul",
+    "voleiul",
+    "tenisul"
+   ],
+   "La handbal și fotbal."
+  ],
+  [
+   "Cine fluieră?",
+   "arbitrul",
+   [
+    "portarul",
+    "căpitanul",
+    "publicul"
+   ],
+   "Arbitrul fluieră."
+  ],
+  [
+   "Împingerea este fault.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Contact interzis."
+  ]
+ ],
+ "normal": [
+  [
+   "Palma ajunge sub minge și o ține în timpul driblingului. Este...",
+   "purtarea mingii",
+   [
+    "coș valabil de două puncte",
+    "un fault",
+    "aut"
+   ],
+   "Purtarea mingii e greșeală cu mingea."
+  ],
+  [
+   "Un jucător driblează, se oprește, ține mingea, apoi driblează iar. Ce fluieri?",
+   "dublu dribling",
+   [
+    "fault de împingere",
+    "coș",
+    "aut pentru adversari"
+   ],
+   "Al doilea dribling după oprire."
+  ],
+  [
+   "Mingea iese din teren la baschet. Cine o repune?",
+   "echipa care n-a atins-o ultima",
+   [
+    "echipa care a atins-o ultima",
+    "arbitrul, de la centru",
+    "căpitanul echipei care atacă"
+   ],
+   "O repune echipa care nu a atins-o ultima."
+  ],
+  [
+   "Ești faultat la aruncare, iar mingea nu intră. Ce primești?",
+   "2 aruncări libere",
+   [
+    "1 aruncare liberă",
+    "3 puncte",
+    "nimic"
+   ],
+   "Două aruncări libere."
+  ],
+  [
+   "Ești faultat la aruncare, dar mingea intră în coș. Ce urmează?",
+   "coșul + o aruncare liberă",
+   [
+    "doar coșul, fără nimic în plus",
+    "2 aruncări libere",
+    "se anulează coșul"
+   ],
+   "Coșul se punctează și mai primești una."
+  ],
+  [
+   "Unde stau ceilalți jucători la aruncarea liberă?",
+   "pe marginile culoarului",
+   [
+    "lângă cel care aruncă, ca să-l încurce",
+    "sub coș, în față",
+    "pe linie cu el"
+   ],
+   "Așteaptă până pleacă mingea."
+  ],
+  [
+   "Ce primesc adversarii pentru un fault tehnic?",
+   "o aruncare liberă",
+   [
+    "un penalti de la 11 metri",
+    "un corner",
+    "un aut"
+   ],
+   "Fault tehnic: o aruncare liberă."
+  ],
+  [
+   "La fotbal, faultul la mijlocul terenului aduce...",
+   "lovitură liberă",
+   [
+    "penalti",
+    "corner din colțul terenului",
+    "aut"
+   ],
+   "Lovitură liberă din locul abaterii."
+  ],
+  [
+   "Un apărător pune piedică în propria suprafață de pedeapsă. Ce urmează?",
+   "penalti",
+   [
+    "lovitură liberă la mijloc",
+    "aut",
+    "corner"
+   ],
+   "Faultul în suprafața proprie aduce penalti."
+  ],
+  [
+   "Ce fac jucătorii celeilalte echipe la lovitura liberă?",
+   "se depărtează de minge",
+   [
+    "stau lângă minge",
+    "o iau ei",
+    "pleacă de pe teren până la final"
+   ],
+   "Se depărtează de minge."
+  ],
+  [
+   "Ai fost faultat, dar colegul pleacă spre poartă. Ce face arbitrul?",
+   "aplică avantajul",
+   [
+    "oprește jocul imediat",
+    "dă aut",
+    "dă corner"
+   ],
+   "Lasă jocul să continue."
+  ],
+  [
+   "Faultul lăsat în avantaj e uitat?",
+   "nu, cartonașul poate veni",
+   [
+    "da, complet, pentru tot meciul",
+    "da, dacă e gol",
+    "da, mereu"
+   ],
+   "Cartonașul poate veni la prima oprire."
+  ],
+  [
+   "Un atacant trimite mingea pe lângă poarta adversă. Ce urmează?",
+   "lovitură de la poartă",
+   [
+    "corner pentru echipa care atacă",
+    "aut",
+    "penalti"
+   ],
+   "Ultimul a atins-o un atacant."
+  ],
+  [
+   "La handbal, un jucător de câmp oprește mingea cu piciorul. Ce urmează?",
+   "aruncare liberă adversă",
+   [
+    "aruncarea de la 7 metri",
+    "nimic, se joacă mai departe",
+    "corner"
+   ],
+   "Atingerea cu piciorul e greșeală."
+  ],
+  [
+   "La handbal, mingea iese peste linia laterală. Cum se repune?",
+   "aruncare de la margine",
+   [
+    "lovitură cu piciorul de pe linie",
+    "corner",
+    "penalti"
+   ],
+   "Cu un picior pe linie."
+  ],
+  [
+   "Un atacant e singur spre poartă, un apărător îl ține de braț. Ce se dă la handbal?",
+   "aruncarea de la 7 metri",
+   [
+    "aruncare liberă de la margine",
+    "aut",
+    "corner"
+   ],
+   "Ocazie clară stricată."
+  ],
+  [
+   "Cum joacă echipa unui jucător eliminat 2 minute?",
+   "cu un jucător mai puțin",
+   [
+    "cu un jucător în plus, ca ajutor",
+    "la fel ca înainte",
+    "nu mai joacă"
+   ],
+   "În inferioritate."
+  ],
+  [
+   "Care sunt treptele pedepselor la handbal?",
+   "avertisment, 2 minute, descalificare",
+   [
+    "descalificare, apoi avertisment",
+    "doar avertisment, de fiecare dată",
+    "doar 2 minute"
+   ],
+   "Avertisment, eliminare 2 minute, descalificare."
+  ],
+  [
+   "Care sunt treptele consecințelor?",
+   "minge, lovitură liberă, aruncare fără apărători",
+   [
+    "gol, coș, aut",
+    "doar cartonaș",
+    "nicio consecință"
+   ],
+   "Consecințele cresc după gravitate."
+  ],
+  [
+   "Ce e mai grav: pașii sau un fault periculos?",
+   "faultul periculos",
+   [
+    "pașii făcuți fără minge",
+    "sunt la fel de grave",
+    "niciunul"
+   ],
+   "Faultul periculos poate răni."
+  ],
+  [
+   "Mihai: „Am împins fără să vreau, deci nu e fault.” Are dreptate?",
+   "nu",
+   [
+    "da"
+   ],
+   "Faultul fără intenție tot fault rămâne."
+  ],
+  [
+   "La handbal, ce face aruncarea liberă?",
+   "repune mingea în joc",
+   [
+    "aduce un punct echipei",
+    "e un penalti de la 11 metri",
+    "e un corner"
+   ],
+   "Doar repune mingea."
+  ],
+  [
+   "La baschet, ce face aruncarea liberă?",
+   "e aruncare la coș, 1 punct",
+   [
+    "repune mingea de pe margine",
+    "e un aut",
+    "e un corner"
+   ],
+   "Valorează un punct."
+  ],
+  [
+   "Arbitrul a fluierat pași, dar crezi că n-ai greșit. Ce faci?",
+   "accept decizia",
+   [
+    "protestez tare",
+    "arunc mingea",
+    "ies de pe teren"
+   ],
+   "Protestul poate aduce pedeapsă."
+  ],
+  [
+   "Ce joc pregătește minibaschetul?",
+   "Mingea la căpitan",
+   [
+    "Ratele și vânătorii",
+    "Elasticul",
+    "Șotronul"
+   ],
+   "Echipa primește punct când căpitanul prinde pasa."
+  ],
+  [
+   "Ce joc pregătește minifotbalul?",
+   "Mingea la mijloc",
+   [
+    "Mingea la căpitan",
+    "zece pase",
+    "Elasticul"
+   ],
+   "Pasăm în cerc; cel din mijloc încearcă să prindă."
+  ],
+  [
+   "Ce exercițiu pregătește minihandbalul?",
+   "zece pase la rând",
+   [
+    "dribling cu piciorul",
+    "penalti",
+    "aut"
+   ],
+   "Zece pase la rând, apoi aruncare la poartă."
+  ],
+  [
+   "Doar portarul de handbal poate apăra cu...",
+   "piciorul, în zona lui",
+   [
+    "capul, în teren",
+    "ambele mâini, oriunde",
+    "nimic"
+   ],
+   "Doar portarul, în zona lui."
+  ],
+  [
+   "Intrarea în zonă la handbal, de către jucătorul de câmp, este...",
+   "greșeală",
+   [
+    "coș",
+    "gol automat",
+    "voie"
+   ],
+   "Zona e a portarului."
+  ],
+  [
+   "De ce minijocurile sunt potrivite copiilor?",
+   "totul e pe măsura noastră",
+   [
+    "sunt fără reguli",
+    "sunt fără arbitru",
+    "se joacă fără minge, doar cu alergare"
+   ],
+   "Echipe mai mici, teren și minge mai mici."
+  ],
+  [
+   "Ce înseamnă „marcăm adversarul”?",
+   "îl urmărim în apărare",
+   [
+    "îl ținem de tricou",
+    "îl împingem din spate",
+    "îl lovim"
+   ],
+   "Apărăm și marcăm adversarii."
+  ],
+  [
+   "Câte puncte are o echipă cu 3 coșuri din joc și 2 aruncări libere?",
+   "8",
+   [
+    "5",
+    "7",
+    "6"
+   ],
+   "3 × 2 + 2 = 8."
+  ],
+  [
+   "Ana a marcat 2 coșuri din joc și o aruncare liberă. Câte puncte?",
+   "5",
+   [
+    "3",
+    "4",
+    "6"
+   ],
+   "2 × 2 + 1 = 5."
+  ],
+  [
+   "La handbal, ce se întâmplă după 4 pași cu mingea în mână?",
+   "aruncare liberă adversă",
+   [
+    "aruncarea de la 7 metri",
+    "nimic, e voie",
+    "gol"
+   ],
+   "Mai mult de trei pași e greșeală."
+  ],
+  [
+   "Un portar de fotbal prinde mingea cu mâna în suprafața lui. E corect?",
+   "da",
+   [
+    "nu"
+   ],
+   "În suprafața lui de pedeapsă, da."
+  ],
+  [
+   "Un jucător de fotbal atinge mingea cu mâna la mijloc. Ce se dă?",
+   "lovitură liberă",
+   [
+    "penalti pentru adversari",
+    "aut",
+    "corner"
+   ],
+   "Hențul la mijloc: lovitură liberă."
+  ],
+  [
+   "Ce primește jucătorul de fotbal care protestează des?",
+   "cartonaș galben",
+   [
+    "un gol",
+    "o pauză",
+    "nimic, protestul e voie"
+   ],
+   "Pentru proteste: avertisment."
+  ],
+  [
+   "Ce faci ca arbitru dacă un jucător a avut 5 faulturi la baschet?",
+   "îl scot din joc",
+   [
+    "îi dau un premiu",
+    "îi dau 2 puncte",
+    "nimic"
+   ],
+   "După 5 faulturi iese."
+  ],
+  [
+   "Ce lovitură se dă din colțul terenului la fotbal?",
+   "cornerul",
+   [
+    "autul",
+    "penaltiul",
+    "lovitura de la poartă"
+   ],
+   "Cornerul se bate din colț."
+  ],
+  [
+   "Pe lângă poartă, de la un atacant, se dă lovitură de la poartă.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Repune echipa care apără."
+  ],
+  [
+   "Aruncarea liberă de la handbal valorează un punct.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Doar repune mingea în joc."
+  ],
+  [
+   "Ce face un bun arbitru de clasă?",
+   "citește regulile înainte",
+   [
+    "fluieră la întâmplare",
+    "ține cu o echipă",
+    "nu fluieră nimic, lasă jocul"
+   ],
+   "Citim regulile înainte de meci."
+  ],
+  [
+   "Cine intră în locul jucătorului cu 5 faulturi?",
+   "un coleg de pe bancă",
+   [
+    "nimeni",
+    "un adversar",
+    "arbitrul, ca să joace"
+   ],
+   "În locul lui intră un coleg."
+  ],
+  [
+   "Ce greșeală e să ții mingea 5 secunde la handbal?",
+   "da, prea mult",
+   [
+    "nu, e voie",
+    "e fault",
+    "e penalti"
+   ],
+   "Cel mult trei secunde."
+  ],
+  [
+   "Ce e corect la fotbal după un henț la mijloc?",
+   "lovitură liberă",
+   [
+    "penalti",
+    "aut",
+    "corner"
+   ],
+   "Hențul la mijloc: lovitură liberă."
+  ],
+  [
+   "Ce faci ca arbitru la un fault periculos?",
+   "opresc și dau cartonaș",
+   [
+    "las jocul",
+    "dau aut",
+    "nimic"
+   ],
+   "Faultul periculos se pedepsește tare."
+  ],
+  [
+   "Mingea iese în aut după ce a atins-o ultimul echipa ta. Cine o repune?",
+   "adversarii",
+   [
+    "echipa ta",
+    "arbitrul",
+    "portarul tău"
+   ],
+   "Repune echipa care nu a atins-o ultima."
+  ],
+  [
+   "La handbal, unde se execută aruncarea liberă?",
+   "din locul greșelii",
+   [
+    "de la centru",
+    "de la 7 metri",
+    "din colț"
+   ],
+   "Din locul greșelii."
+  ],
+  [
+   "La fotbal, de unde se bate lovitura liberă?",
+   "din locul abaterii",
+   [
+    "de la centru",
+    "din colț",
+    "de la 11 metri"
+   ],
+   "Din locul abaterii."
+  ],
+  [
+   "Ce face jucătorul cu cartonaș roșu?",
+   "părăsește terenul",
+   [
+    "joacă mai departe",
+    "devine arbitru",
+    "bate penaltiul"
+   ],
+   "Roșu = eliminare."
+  ],
+  [
+   "Ce pas e greșeală la baschet fără dribling?",
+   "al treilea pas",
+   [
+    "primul pas",
+    "al doilea pas",
+    "nicio oprire"
+   ],
+   "Cel mult doi pași."
+  ],
+  [
+   "Coșurile și porțile la minijocuri sunt...",
+   "pe măsura noastră",
+   [
+    "mai mari ca la adulți",
+    "lipsă",
+    "din fier"
+   ],
+   "Totul e pe măsura copiilor."
+  ],
+  [
+   "Cine marchează la penalti?",
+   "un singur jucător",
+   [
+    "toată echipa",
+    "doi jucători",
+    "portarul advers"
+   ],
+   "Un singur jucător șutează."
+  ]
+ ],
+ "greu": [
+  [
+   "Faultat la aruncare: dacă mingea n-a intrat, câte aruncări libere primești?",
+   "2",
+   [
+    "1",
+    "3",
+    "0"
+   ],
+   "Două aruncări libere."
+  ],
+  [
+   "Faultat la aruncare, coș reușit + aruncarea liberă reușită. Câte puncte în total?",
+   "3",
+   [
+    "2",
+    "4",
+    "1"
+   ],
+   "2 + 1 = 3."
+  ],
+  [
+   "Faultat la aruncare, mingea n-a intrat, ai marcat ambele aruncări libere. Câte puncte?",
+   "2",
+   [
+    "1",
+    "3",
+    "4"
+   ],
+   "1 + 1 = 2."
+  ],
+  [
+   "Ce se dă: apărătorul trimite mingea pe lângă propria poartă (fotbal)?",
+   "corner",
+   [
+    "lovitură de la poartă",
+    "aut",
+    "penalti"
+   ],
+   "Ultimul a atins-o apărătorul."
+  ],
+  [
+   "Ce se dă: atacantul trimite mingea peste linia laterală (fotbal)?",
+   "aut pentru adversari",
+   [
+    "corner",
+    "lovitură de la poartă",
+    "penalti"
+   ],
+   "Peste linia laterală: aut."
+  ],
+  [
+   "Același fault – piedică – la mijloc și în suprafața proprie. Ce diferă?",
+   "lovitură liberă / penalti",
+   [
+    "aut / corner",
+    "nimic, pedeapsa e exact la fel",
+    "penalti / aut"
+   ],
+   "Locul faultului schimbă pedeapsa."
+  ],
+  [
+   "Care e capcana dintre baschet și handbal la pași?",
+   "baschet 2, handbal 3",
+   [
+    "baschet 3, handbal 2",
+    "ambele 2",
+    "ambele 5"
+   ],
+   "Cel mult doi la baschet, trei la handbal."
+  ],
+  [
+   "Care e capcana cu „aruncarea liberă”?",
+   "baschet: punct; handbal: repunere",
+   [
+    "e la fel peste tot",
+    "handbal: 2 puncte",
+    "baschet: repunere de pe margine, fără punct"
+   ],
+   "La handbal doar repune mingea."
+  ],
+  [
+   "Piciorul pe minge: fotbal – voie; handbal – ?",
+   "greșeală",
+   [
+    "voie",
+    "penalti mereu",
+    "2 puncte"
+   ],
+   "La handbal atingerea cu piciorul e greșeală."
+  ],
+  [
+   "Un jucător de fotbal are deja un galben și mai primește unul. Ce urmează?",
+   "e eliminat",
+   [
+    "nimic",
+    "primește verde",
+    "joacă mai departe"
+   ],
+   "Două galbene fac un roșu."
+  ],
+  [
+   "Ce fel de abatere e dublul dribling și ce urmează?",
+   "greșeală cu mingea; minge adversă",
+   [
+    "fault; două aruncări libere la coș",
+    "fault tehnic; 2 puncte",
+    "penalti"
+   ],
+   "Greșeala cu mingea dă mingea adversarilor."
+  ],
+  [
+   "Ce fel de abatere e împingerea și ce urmează la baschet?",
+   "fault; mingea sau aruncări libere",
+   [
+    "greșeală cu mingea; corner",
+    "henț; penalti",
+    "nimic"
+   ],
+   "Faultul se pedepsește mai tare."
+  ],
+  [
+   "La minifotbal, un apărător îl împinge pe atacant la mijloc. Ce decizie iei?",
+   "lovitură liberă, poate galben",
+   [
+    "penalti, fiindcă e un fault dur",
+    "aut",
+    "nimic"
+   ],
+   "Faultul la mijloc: lovitură liberă."
+  ],
+  [
+   "De ce arbitrul aplică uneori avantajul?",
+   "ca să nu piardă ocazia echipa faultată",
+   [
+    "ca să ajute echipa care a făcut faultul",
+    "ca să termine meciul",
+    "din greșeală"
+   ],
+   "Oprirea ar strica ocazia."
+  ],
+  [
+   "O echipă de handbal are un jucător eliminat. Cu câți joacă, dacă erau 7?",
+   "6",
+   [
+    "7",
+    "5",
+    "8"
+   ],
+   "7 − 1 = 6 jucători."
+  ],
+  [
+   "Ce rol are aruncarea de la 7 metri?",
+   "repară o ocazie clară stricată",
+   [
+    "repune mingea de pe linia laterală",
+    "e un corner",
+    "e la baschet"
+   ],
+   "Un singur jucător aruncă, doar portarul apără."
+  ],
+  [
+   "Echipa A: 4 coșuri din joc și 3 aruncări libere. Echipa B: 5 coșuri din joc. Cine câștigă?",
+   "A, 11 la 10",
+   [
+    "B, 10 la 11",
+    "egalitate",
+    "A, 7 la 5"
+   ],
+   "A: 8 + 3 = 11; B: 10."
+  ],
+  [
+   "Ioana a marcat 3 aruncări libere din 5. Câte a ratat?",
+   "2",
+   [
+    "3",
+    "5",
+    "8"
+   ],
+   "5 − 3 = 2."
+  ],
+  [
+   "Un jucător de baschet are 3 faulturi. Câte mai poate face până iese?",
+   "1",
+   [
+    "2",
+    "3",
+    "0"
+   ],
+   "La al cincilea iese: 3 + 1 = 4, mai poate unul."
+  ],
+  [
+   "Ce primește echipa adversă pentru protestul la baschet?",
+   "o aruncare liberă",
+   [
+    "un coș de 3",
+    "un corner",
+    "nimic"
+   ],
+   "Fault tehnic."
+  ],
+  [
+   "Care cuvânt nu se potrivește la fotbal?",
+   "aruncarea de la 7 metri",
+   [
+    "penaltiul",
+    "cornerul",
+    "lovitura de la poartă"
+   ],
+   "7 metri e la handbal."
+  ],
+  [
+   "Care cuvânt nu se potrivește la baschet?",
+   "penaltiul",
+   [
+    "aruncarea liberă",
+    "dublul dribling",
+    "coșul din joc"
+   ],
+   "Penaltiul e la fotbal."
+  ],
+  [
+   "Care cuvânt nu e un fault?",
+   "dublul dribling",
+   [
+    "ținerea",
+    "piedica",
+    "împingerea"
+   ],
+   "Dublul dribling e greșeală cu mingea."
+  ],
+  [
+   "Care cuvânt nu e o greșeală cu mingea?",
+   "piedica",
+   [
+    "pașii",
+    "hențul",
+    "purtarea mingii"
+   ],
+   "Piedica e fault."
+  ],
+  [
+   "Ce faci ca arbitru dacă un copil e lovit și cade?",
+   "opresc jocul",
+   [
+    "aplic avantajul",
+    "dau aut",
+    "continui"
+   ],
+   "Siguranța e întâi."
+  ],
+  [
+   "Ce faci ca jucător după ce ai făcut fault?",
+   "accept și cer scuze",
+   [
+    "contest decizia arbitrului",
+    "mai fac unul",
+    "arunc mingea"
+   ],
+   "Fair-play."
+  ],
+  [
+   "Arbitrul aplică avantajul, iar atacul se termină fără gol. Ce poate face?",
+   "cartonaș la prima oprire",
+   [
+    "nimic, s-a uitat",
+    "penalti",
+    "corner"
+   ],
+   "Faultul nu e uitat."
+  ],
+  [
+   "Ce e comun hențului și pașilor?",
+   "sunt greșeli cu mingea",
+   [
+    "sunt faulturi",
+    "aduc penalti mereu",
+    "sunt la handbal"
+   ],
+   "Mingea trece la adversari."
+  ],
+  [
+   "De ce nu stăm lângă cel care execută aruncarea liberă la baschet?",
+   "nimeni nu-l apără",
+   [
+    "ca să-l încurcăm",
+    "e mai frumos",
+    "ca să prindem mingea"
+   ],
+   "Ceilalți așteaptă pe margini."
+  ],
+  [
+   "La handbal, cine apără la aruncarea de la 7 metri?",
+   "doar portarul",
+   [
+    "toată echipa",
+    "nimeni",
+    "arbitrul"
+   ],
+   "Ceilalți așteaptă până pleacă mingea."
+  ],
+  [
+   "Ce e mai grav la fotbal: galben sau roșu?",
+   "roșu",
+   [
+    "galben",
+    "la fel",
+    "niciunul"
+   ],
+   "Roșu = eliminare."
+  ],
+  [
+   "Ce urmează după avertisment la handbal, dacă faulturile continuă?",
+   "eliminare 2 minute",
+   [
+    "un gol",
+    "o pauză",
+    "nimic"
+   ],
+   "Treptele cresc."
+  ],
+  [
+   "Un meci de fotbal: echipa A are 2 galbene la același jucător. Câți jucători are acum?",
+   "unul mai puțin",
+   [
+    "la fel",
+    "unul în plus",
+    "niciunul"
+   ],
+   "Două galbene = roșu, eliminare."
+  ],
+  [
+   "Când e corect să atingi mingea cu mâna la fotbal, ca jucător de câmp?",
+   "la aut",
+   [
+    "la corner",
+    "la penalti",
+    "niciodată"
+   ],
+   "Autul se execută cu mâinile."
+  ],
+  [
+   "Andrei e faultat și cade, dar se ridică repede și colegul dă gol. Ce s-a aplicat?",
+   "avantajul",
+   [
+    "penaltiul",
+    "autul",
+    "eliminarea"
+   ],
+   "Jocul a continuat în favoarea echipei faultate."
+  ],
+  [
+   "Ce faci acasă când urmărești un meci?",
+   "explic ce a fluierat arbitrul",
+   [
+    "strig la arbitru prin televizor",
+    "nu mă uit",
+    "joc în casă"
+   ],
+   "Putem explica deciziile arbitrului."
+  ],
+  [
+   "Ce înseamnă „consecințele cresc pe trepte”?",
+   "pedeapsa crește cu gravitatea",
+   [
+    "toate abaterile sunt la fel",
+    "nu există pedepse",
+    "doar prima e pedepsită"
+   ],
+   "Abateri grave: pedepse mai mari."
+  ],
+  [
+   "Câte puncte valorează 4 aruncări libere reușite la baschet?",
+   "4",
+   [
+    "8",
+    "2",
+    "1"
+   ],
+   "4 × 1 = 4."
+  ],
+  [
+   "Câte puncte valorează 6 coșuri din joc?",
+   "12",
+   [
+    "6",
+    "18",
+    "8"
+   ],
+   "6 × 2 = 12."
+  ],
+  [
+   "La fotbal, mingea e în suprafața de pedeapsă și un atacant e faultat. Cine apără la penalti?",
+   "portarul",
+   [
+    "doi apărători",
+    "toată echipa",
+    "nimeni"
+   ],
+   "Doar portarul."
+  ],
+  [
+   "Hențul unui apărător în propria suprafață de pedeapsă aduce...",
+   "penalti",
+   [
+    "aut",
+    "lovitură de la poartă",
+    "nimic"
+   ],
+   "Abaterea în suprafața proprie: penalti."
+  ],
+  [
+   "La handbal, se poate juca cu piciorul în zona proprie de către portar?",
+   "da",
+   [
+    "nu"
+   ],
+   "Doar portarul, în zona lui."
+  ],
+  [
+   "Pentru abateri grave la handbal, pedeapsa e...",
+   "descalificarea",
+   [
+    "un gol",
+    "un corner",
+    "aut"
+   ],
+   "Treapta cea mai mare."
+  ],
+  [
+   "Echipa ta conduce 10–9 la baschet. Adversarul face coș și o aruncare liberă. Care e scorul?",
+   "10–12",
+   [
+    "10–11",
+    "11–12",
+    "12–10"
+   ],
+   "9 + 2 + 1 = 12."
+  ],
+  [
+   "Ion are 2 faulturi, Dan 4. Câte faulturi mai poate face Dan până iese?",
+   "0",
+   [
+    "1",
+    "2",
+    "3"
+   ],
+   "La al cincilea iese."
+  ],
+  [
+   "Un atacant de handbal intră în zonă cu mingea. Ce urmează?",
+   "aruncare liberă adversă",
+   [
+    "7 metri pentru el",
+    "gol valabil",
+    "nimic"
+   ],
+   "Intrarea în zonă e greșeală."
+  ],
+  [
+   "Fotbal: apărătorul face henț în propria suprafață. Ce urmează?",
+   "penalti",
+   [
+    "lovitură liberă",
+    "aut",
+    "corner"
+   ],
+   "În suprafața proprie: penalti."
+  ],
+  [
+   "Care regulă e la fel la toate trei jocurile?",
+   "jucăm cu mingea, nu cu adversarul",
+   [
+    "doi pași",
+    "portarul joacă și cu piciorul",
+    "penaltiul de la 11 metri"
+   ],
+   "Faultul e interzis peste tot."
+  ],
+  [
+   "Care e diferența dintre penalti și lovitura liberă?",
+   "penalti: doar portarul apără",
+   [
+    "penalti: la mijloc",
+    "lovitura liberă: fără minge",
+    "sunt la fel"
+   ],
+   "La penalti doar portarul apără."
+  ],
+  [
+   "Ce greșeală face Radu: „Am ținut mingea cu ambele mâini, apoi am driblat iar.”?",
+   "dublu dribling",
+   [
+    "fault",
+    "pași",
+    "nimic, e voie"
+   ],
+   "Al doilea dribling după oprire."
+  ],
+  [
+   "Ce face arbitrul după avantaj, la prima oprire, pentru fault dur?",
+   "poate da cartonaș",
+   [
+    "dă penalti",
+    "nimic",
+    "dă aut"
+   ],
+   "Faultul nu e uitat."
+  ],
+  [
+   "La baschet, ce se întâmplă dacă un jucător protestează?",
+   "fault tehnic",
+   [
+    "penalti",
+    "corner",
+    "eliminare 2 minute"
+   ],
+   "Comportament nesportiv: fault tehnic."
+  ],
+  [
+   "La handbal, ce se întâmplă cu un jucător care protestează mult?",
+   "avertisment, apoi 2 minute",
+   [
+    "fault tehnic",
+    "penalti",
+    "corner pentru adversari, din colț"
+   ],
+   "Pedepsele cresc pe trepte."
+  ]
+ ]
+}

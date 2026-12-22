@@ -1,0 +1,1680 @@
+{
+ "id": "3-romana-pronumele-personal",
+ "titlu": "Pronumele personal: eu, tu, el, ea, noi, voi, ei, ele",
+ "clasa": 3,
+ "materie": "romana",
+ "usor": [
+  [
+   "Ce pronume ține locul cuvântului „bunicul”?",
+   "el",
+   [
+    "ea",
+    "ele",
+    "noi"
+   ],
+   "Bunicul – el.",
+   "👴"
+  ],
+  [
+   "Ce pronume ține locul cuvântului „mama”?",
+   "ea",
+   [
+    "el",
+    "ei",
+    "voi"
+   ],
+   "Mama – ea.",
+   "👩"
+  ],
+  [
+   "Ce pronume ține locul cuvântului „păsările”?",
+   "ele",
+   [
+    "ei",
+    "el",
+    "ea"
+   ],
+   "Păsările – ele.",
+   "🐦"
+  ],
+  [
+   "Ce pronume ține locul grupului „Mihai și Ana”?",
+   "ei",
+   [
+    "ele",
+    "el",
+    "noi"
+   ],
+   "Pentru un grup amestecat spunem „ei”.",
+   "👫"
+  ],
+  [
+   "Ce pronume ține locul grupului „Radu și Elena”?",
+   "ei",
+   [
+    "ele",
+    "ea",
+    "voi"
+   ],
+   "Grup amestecat: ei.",
+   "👫"
+  ],
+  [
+   "Ce pronume ține locul cuvântului „Ioana”?",
+   "ea",
+   [
+    "el",
+    "ele",
+    "ei"
+   ],
+   "Ioana – ea.",
+   "👧"
+  ],
+  [
+   "Ce pronume ține locul cuvântului „Andrei”?",
+   "el",
+   [
+    "ea",
+    "ei",
+    "ele"
+   ],
+   "Andrei – el.",
+   "👦"
+  ],
+  [
+   "Ce pronume ține locul cuvântului „colegii”?",
+   "ei",
+   [
+    "ele",
+    "el",
+    "ea"
+   ],
+   "Colegii – ei.",
+   "🧑‍🤝‍🧑"
+  ],
+  [
+   "Ce pronume ține locul cuvântului „florile”?",
+   "ele",
+   [
+    "ei",
+    "ea",
+    "el"
+   ],
+   "Florile – ele.",
+   "🌸"
+  ],
+  [
+   "Ce pronume ține locul cuvântului „fetele”?",
+   "ele",
+   [
+    "ei",
+    "ea",
+    "voi"
+   ],
+   "Fetele – ele.",
+   "👭"
+  ],
+  [
+   "Ce pronume ține locul cuvântului „băieții”?",
+   "ei",
+   [
+    "ele",
+    "el",
+    "noi"
+   ],
+   "Băieții – ei.",
+   "👬"
+  ],
+  [
+   "Ce pronume ține locul cuvântului „cățelul”?",
+   "el",
+   [
+    "ea",
+    "ele",
+    "ei"
+   ],
+   "Cățelul – el.",
+   "🐕"
+  ],
+  [
+   "Ce pronume ține locul cuvântului „pisica”?",
+   "ea",
+   [
+    "el",
+    "ei",
+    "ele"
+   ],
+   "Pisica – ea.",
+   "🐈"
+  ],
+  [
+   "Ce pronume folosește cel care vorbește despre sine?",
+   "eu",
+   [
+    "tu",
+    "el",
+    "voi"
+   ],
+   "Eu sunt cel care vorbește.",
+   "🙋"
+  ],
+  [
+   "Ce pronume folosim când vorbim cu un singur prieten?",
+   "tu",
+   [
+    "eu",
+    "el",
+    "noi"
+   ],
+   "Tu – cu cine vorbim.",
+   "🫵"
+  ],
+  [
+   "Ce pronume folosim pentru mine și colegii mei?",
+   "noi",
+   [
+    "voi",
+    "ei",
+    "tu"
+   ],
+   "Noi – eu și alții.",
+   "👥"
+  ],
+  [
+   "Vorbești cu Dan și cu sora lui. Ce pronume folosești?",
+   "voi",
+   [
+    "noi",
+    "ei",
+    "tu"
+   ],
+   "Voi – cu cei cu care vorbim.",
+   "🗣️"
+  ],
+  [
+   "Ce cuvânt se potrivește? „Noi ___ la școală.”",
+   "mergem",
+   [
+    "merge",
+    "mergeți",
+    "merg"
+   ],
+   "Noi mergem.",
+   "🏫"
+  ],
+  [
+   "Ce cuvânt se potrivește? „Voi ___ o poezie la serbare.”",
+   "recitați",
+   [
+    "recităm",
+    "recită",
+    "recit"
+   ],
+   "Voi recitați.",
+   "🎤"
+  ],
+  [
+   "Pronumele „tu” este de persoana…",
+   "a doua",
+   [
+    "întâi",
+    "a treia",
+    "a patra"
+   ],
+   "Tu – cu cine vorbim.",
+   "2️⃣"
+  ],
+  [
+   "Pronumele „noi” este de persoana…",
+   "întâi",
+   [
+    "a doua",
+    "a treia",
+    "a patra"
+   ],
+   "Noi – cine vorbește.",
+   "1️⃣"
+  ],
+  [
+   "Pronumele „el” este de persoana…",
+   "a treia",
+   [
+    "întâi",
+    "a doua",
+    "a patra"
+   ],
+   "El – despre cine vorbim.",
+   "3️⃣"
+  ],
+  [
+   "Pronumele „eu” este de persoana…",
+   "întâi",
+   [
+    "a doua",
+    "a treia",
+    "a patra"
+   ],
+   "Eu – cine vorbește.",
+   "1️⃣"
+  ],
+  [
+   "Pronumele „voi” este de persoana…",
+   "a doua",
+   [
+    "întâi",
+    "a treia",
+    "a patra"
+   ],
+   "Voi – cu cine vorbim.",
+   "2️⃣"
+  ],
+  [
+   "Pronumele „ele” este de persoana…",
+   "a treia",
+   [
+    "întâi",
+    "a doua",
+    "a patra"
+   ],
+   "Ele – despre cine vorbim.",
+   "3️⃣"
+  ],
+  [
+   "Ce face pronumele?",
+   "ține locul unui substantiv",
+   [
+    "arată o însușire",
+    "arată o acțiune",
+    "arată un număr"
+   ],
+   "Ioana – ea.",
+   "🔁"
+  ],
+  [
+   "De ce folosim pronume?",
+   "ca să nu repetăm același cuvânt",
+   [
+    "ca textul să fie mai lung",
+    "ca să nu mai folosim verbe",
+    "ca să încurcăm cititorul"
+   ],
+   "Ioana are un cățel. Ea îl plimbă.",
+   "🔁"
+  ],
+  [
+   "Câte persoane au pronumele personale?",
+   "trei",
+   [
+    "două",
+    "patru",
+    "una"
+   ],
+   "Întâi, a doua, a treia.",
+   "3️⃣"
+  ],
+  [
+   "Ce pronume de persoana întâi cunoști?",
+   "eu, noi",
+   [
+    "tu, voi",
+    "el, ea",
+    "ei, ele"
+   ],
+   "Cine vorbește.",
+   "🙋"
+  ],
+  [
+   "Ce pronume de persoana a doua cunoști?",
+   "tu, voi",
+   [
+    "eu, noi",
+    "el, ea",
+    "ei, ele"
+   ],
+   "Cu cine vorbim.",
+   "🫵"
+  ],
+  [
+   "Ce pronume de persoana a treia cunoști?",
+   "el, ea, ei, ele",
+   [
+    "eu, noi",
+    "tu, voi",
+    "eu, tu"
+   ],
+   "Despre cine vorbim.",
+   "👉"
+  ],
+  [
+   "Care cuvânt este pronume personal?",
+   "ea",
+   [
+    "Ana",
+    "frumoasă",
+    "cântă"
+   ],
+   "„Ea” ține locul unui nume.",
+   "👧"
+  ],
+  [
+   "Care cuvânt este pronume personal?",
+   "noi",
+   [
+    "școală",
+    "mergem",
+    "veseli"
+   ],
+   "„Noi” e pronume.",
+   "👥"
+  ],
+  [
+   "Care cuvânt NU este pronume personal?",
+   "copil",
+   [
+    "eu",
+    "tu",
+    "el"
+   ],
+   "„Copil” e substantiv.",
+   "🧒"
+  ],
+  [
+   "Care cuvânt NU este pronume personal?",
+   "citește",
+   [
+    "voi",
+    "ele",
+    "ea"
+   ],
+   "„Citește” e o acțiune.",
+   "📖"
+  ],
+  [
+   "Ce pronume completează? „Ioana are un cățel. ___ îl plimbă.”",
+   "Ea",
+   [
+    "El",
+    "Ei",
+    "Ele"
+   ],
+   "Ioana – ea.",
+   "🐕"
+  ],
+  [
+   "Ce pronume completează? „Andrei a scris o poezie. ___ a citit-o clasei.”",
+   "El",
+   [
+    "Ea",
+    "Ei",
+    "Ele"
+   ],
+   "Andrei – el.",
+   "📝"
+  ],
+  [
+   "Ce pronume completează? „Florile au înflorit. ___ miros frumos.”",
+   "Ele",
+   [
+    "Ei",
+    "Ea",
+    "El"
+   ],
+   "Florile – ele.",
+   "🌸"
+  ],
+  [
+   "Ce pronume completează? „Colegii mei sunt harnici. ___ învață mult.”",
+   "Ei",
+   [
+    "Ele",
+    "El",
+    "Ea"
+   ],
+   "Colegii – ei.",
+   "📚"
+  ],
+  [
+   "Ce cuvânt se potrivește? „Eu ___ o carte.”",
+   "citesc",
+   [
+    "citește",
+    "citim",
+    "citiți"
+   ],
+   "Eu citesc.",
+   "📖"
+  ],
+  [
+   "Ce cuvânt se potrivește? „Tu ___ o carte.”",
+   "citești",
+   [
+    "citesc",
+    "citește",
+    "citim"
+   ],
+   "Tu citești.",
+   "📖"
+  ],
+  [
+   "Ce cuvânt se potrivește? „El ___ o carte.”",
+   "citește",
+   [
+    "citesc",
+    "citești",
+    "citiți"
+   ],
+   "El citește.",
+   "📖"
+  ],
+  [
+   "Ce cuvânt se potrivește? „Ei ___ o carte.”",
+   "citesc",
+   [
+    "citește",
+    "citim",
+    "citiți"
+   ],
+   "Ei citesc.",
+   "📖"
+  ],
+  [
+   "„Ele” se folosește pentru un grup doar de fete?",
+   "da",
+   [
+    "nu"
+   ],
+   "Ele – fete sau lucruri ca florile.",
+   "👭"
+  ],
+  [
+   "„Ei” se folosește pentru un grup amestecat de băieți și fete?",
+   "da",
+   [
+    "nu"
+   ],
+   "Grup amestecat: ei.",
+   "👫"
+  ],
+  [
+   "Ce pronume spui despre tine și prietenul tău?",
+   "noi",
+   [
+    "voi",
+    "ei",
+    "tu"
+   ],
+   "Eu + prietenul = noi.",
+   "🤝"
+  ],
+  [
+   "Ce pronume spui despre doi băieți de care povestești?",
+   "ei",
+   [
+    "voi",
+    "noi",
+    "ele"
+   ],
+   "Despre cine vorbim: ei.",
+   "👬"
+  ],
+  [
+   "Ce pronume spui despre două fete de care povestești?",
+   "ele",
+   [
+    "ei",
+    "voi",
+    "noi"
+   ],
+   "Despre cine vorbim: ele.",
+   "👭"
+  ],
+  [
+   "Ce pronume folosește doamna învățătoare când vorbește cu toată clasa?",
+   "voi",
+   [
+    "noi",
+    "ei",
+    "tu"
+   ],
+   "Vorbește cu toți: voi.",
+   "👩‍🏫"
+  ],
+  [
+   "Ce pronume ține locul cuvântului „soarele”?",
+   "el",
+   [
+    "ea",
+    "ei",
+    "ele"
+   ],
+   "Soarele – el.",
+   "☀️"
+  ]
+ ],
+ "normal": [
+  [
+   "Ce pronume ține locul cuvântului „frunzele”?",
+   "ele",
+   [
+    "ei",
+    "el",
+    "ea"
+   ],
+   "Frunzele – ele.",
+   "🍂"
+  ],
+  [
+   "Ce pronume ține locul cuvântului „pomii”?",
+   "ei",
+   [
+    "ele",
+    "el",
+    "ea"
+   ],
+   "Pomii – ei.",
+   "🌳"
+  ],
+  [
+   "Ce pronume ține locul cuvântului „luna”?",
+   "ea",
+   [
+    "el",
+    "ele",
+    "ei"
+   ],
+   "Luna – ea.",
+   "🌙"
+  ],
+  [
+   "Ce pronume ține locul cuvântului „mingea”?",
+   "ea",
+   [
+    "el",
+    "ele",
+    "ei"
+   ],
+   "Mingea – ea.",
+   "⚽"
+  ],
+  [
+   "Ce pronume ține locul cuvântului „câinii”?",
+   "ei",
+   [
+    "ele",
+    "el",
+    "ea"
+   ],
+   "Câinii – ei.",
+   "🐕"
+  ],
+  [
+   "Ce pronume ține locul cuvântului „vacile”?",
+   "ele",
+   [
+    "ei",
+    "ea",
+    "el"
+   ],
+   "Vacile – ele.",
+   "🐄"
+  ],
+  [
+   "Ce pronume ține locul grupului „mama și tata”?",
+   "ei",
+   [
+    "ele",
+    "ea",
+    "el"
+   ],
+   "Grup amestecat: ei.",
+   "👨‍👩"
+  ],
+  [
+   "Ce pronume ține locul grupului „Maria și Elena”?",
+   "ele",
+   [
+    "ei",
+    "ea",
+    "voi"
+   ],
+   "Doar fete: ele.",
+   "👭"
+  ],
+  [
+   "Ce pronume ține locul grupului „Dan și Mihai”?",
+   "ei",
+   [
+    "ele",
+    "el",
+    "voi"
+   ],
+   "Doar băieți: ei.",
+   "👬"
+  ],
+  [
+   "Ce pronume ține locul grupului „eu și Ana”?",
+   "noi",
+   [
+    "voi",
+    "ei",
+    "ele"
+   ],
+   "Eu + Ana = noi.",
+   "👭"
+  ],
+  [
+   "Ce pronume ține locul grupului „tu și Dan” (când vorbești cu voi doi)?",
+   "voi",
+   [
+    "noi",
+    "ei",
+    "tu"
+   ],
+   "Tu + Dan = voi.",
+   "👬"
+  ],
+  [
+   "Ce cuvânt se potrivește? „Noi ___ o poveste.”",
+   "citim",
+   [
+    "citiți",
+    "citesc",
+    "citește"
+   ],
+   "Noi citim.",
+   "📖"
+  ],
+  [
+   "Ce cuvânt se potrivește? „Voi ___ frumos.”",
+   "desenați",
+   [
+    "desenăm",
+    "desenează",
+    "desenez"
+   ],
+   "Voi desenați.",
+   "🎨"
+  ],
+  [
+   "Ce cuvânt se potrivește? „Ele ___ în parc.”",
+   "se joacă",
+   [
+    "ne jucăm",
+    "vă jucați",
+    "mă joc"
+   ],
+   "Ele se joacă.",
+   "🛝"
+  ],
+  [
+   "Ce cuvânt se potrivește? „Tu ___ bine.”",
+   "cânți",
+   [
+    "cânt",
+    "cântă",
+    "cântăm"
+   ],
+   "Tu cânți.",
+   "🎵"
+  ],
+  [
+   "Ce cuvânt se potrivește? „Eu ___ la mare.”",
+   "merg",
+   [
+    "merge",
+    "mergi",
+    "mergem"
+   ],
+   "Eu merg.",
+   "🏖️"
+  ],
+  [
+   "Ce pronume se potrivește? „___ învățăm pentru test.”",
+   "Noi",
+   [
+    "Voi",
+    "Ei",
+    "Tu"
+   ],
+   "-ăm merge cu „noi”.",
+   "📚"
+  ],
+  [
+   "Ce pronume se potrivește? „___ alergați prea repede!”",
+   "Voi",
+   [
+    "Noi",
+    "Ei",
+    "Eu"
+   ],
+   "-ați merge cu „voi”.",
+   "🏃"
+  ],
+  [
+   "Ce pronume se potrivește? „___ scriu o scrisoare.” (despre mine)",
+   "Eu",
+   [
+    "Tu",
+    "El",
+    "Voi"
+   ],
+   "Eu scriu.",
+   "✉️"
+  ],
+  [
+   "Ce pronume se potrivește? „___ ai desenat frumos!”",
+   "Tu",
+   [
+    "Eu",
+    "El",
+    "Voi"
+   ],
+   "Tu ai desenat.",
+   "🎨"
+  ],
+  [
+   "Ce pronume se potrivește? „___ am câștigat concursul!” (toată clasa)",
+   "Noi",
+   [
+    "Voi",
+    "Ei",
+    "Tu"
+   ],
+   "Noi am câștigat.",
+   "🏆"
+  ],
+  [
+   "Ce pronume înlocuiește cuvântul repetat? „Bunica face plăcinte. Bunica e harnică.”",
+   "Ea",
+   [
+    "El",
+    "Ele",
+    "Noi"
+   ],
+   "Bunica – ea.",
+   "🥧"
+  ],
+  [
+   "Ce pronume înlocuiește cuvântul repetat? „Mihai are o bicicletă. Mihai o plimbă prin parc.”",
+   "El",
+   [
+    "Ea",
+    "Ei",
+    "Voi"
+   ],
+   "Mihai – el.",
+   "🚲"
+  ],
+  [
+   "Ce pronume înlocuiește cuvântul repetat? „Copiii au mers la zoo. Copiii au văzut un leu.”",
+   "Ei",
+   [
+    "Ele",
+    "El",
+    "Noi"
+   ],
+   "Copiii – ei.",
+   "🦁"
+  ],
+  [
+   "Ce pronume înlocuiește cuvântul repetat? „Rațele înoată pe lac. Rațele sunt albe.”",
+   "Ele",
+   [
+    "Ei",
+    "Ea",
+    "El"
+   ],
+   "Rațele – ele.",
+   "🦆"
+  ],
+  [
+   "Care propoziție are un pronume de persoana a doua?",
+   "Tu ești prietenul meu.",
+   [
+    "Eu sunt aici.",
+    "El e prietenul meu.",
+    "Noi suntem aici."
+   ],
+   "Tu – persoana a doua.",
+   "🤝"
+  ],
+  [
+   "Care propoziție are un pronume de persoana întâi?",
+   "Eu iubesc toamna.",
+   [
+    "Tu iubești toamna.",
+    "Ea iubește toamna.",
+    "Voi iubiți toamna."
+   ],
+   "Eu – persoana întâi.",
+   "🍂"
+  ],
+  [
+   "Care propoziție are un pronume de persoana a treia?",
+   "Ele cântă în cor.",
+   [
+    "Noi cântăm în cor.",
+    "Voi cântați în cor.",
+    "Tu cânți în cor."
+   ],
+   "Ele – persoana a treia.",
+   "🎶"
+  ],
+  [
+   "Câte pronume personale sunt în „Eu și tu mergem la ea.”?",
+   "3",
+   [
+    "2",
+    "1",
+    "4"
+   ],
+   "Eu, tu, ea.",
+   "🔢"
+  ],
+  [
+   "Câte pronume personale sunt în „Noi am plecat, iar voi ați rămas.”?",
+   "2",
+   [
+    "1",
+    "3",
+    "4"
+   ],
+   "Noi, voi.",
+   "🔢"
+  ],
+  [
+   "Câte pronume personale sunt în „Ana și Dan citesc.”?",
+   "0",
+   [
+    "1",
+    "2",
+    "3"
+   ],
+   "Ana și Dan sunt substantive.",
+   "🔢"
+  ],
+  [
+   "Care e pronumele din „Mâine ei vor merge la munte.”?",
+   "ei",
+   [
+    "mâine",
+    "munte",
+    "vor merge"
+   ],
+   "„Ei” ține locul unor persoane.",
+   "⛰️"
+  ],
+  [
+   "Care e pronumele din „Ce frumos desenezi tu!”?",
+   "tu",
+   [
+    "ce",
+    "frumos",
+    "desenezi"
+   ],
+   "„Tu” – persoana a doua.",
+   "🎨"
+  ],
+  [
+   "Ce persoană are pronumele din „Voi sunteți echipa noastră.”?",
+   "a doua",
+   [
+    "întâi",
+    "a treia",
+    "nu are persoană"
+   ],
+   "Voi – cu cine vorbim.",
+   "2️⃣"
+  ],
+  [
+   "Ce persoană are pronumele din „Ele au cules flori.”?",
+   "a treia",
+   [
+    "întâi",
+    "a doua",
+    "nu are persoană"
+   ],
+   "Ele – despre cine vorbim.",
+   "3️⃣"
+  ],
+  [
+   "Ce persoană are pronumele din „Eu am un frate.”?",
+   "întâi",
+   [
+    "a doua",
+    "a treia",
+    "nu are persoană"
+   ],
+   "Eu – cine vorbește.",
+   "1️⃣"
+  ],
+  [
+   "Ce pronume e la plural pentru „eu”?",
+   "noi",
+   [
+    "voi",
+    "ei",
+    "tu"
+   ],
+   "Eu – noi.",
+   "👥"
+  ],
+  [
+   "Ce pronume e la plural pentru „tu”?",
+   "voi",
+   [
+    "noi",
+    "ei",
+    "ele"
+   ],
+   "Tu – voi.",
+   "👥"
+  ],
+  [
+   "Ce pronume e la plural pentru „el”?",
+   "ei",
+   [
+    "ele",
+    "voi",
+    "noi"
+   ],
+   "El – ei.",
+   "👬"
+  ],
+  [
+   "Ce pronume e la plural pentru „ea”?",
+   "ele",
+   [
+    "ei",
+    "voi",
+    "noi"
+   ],
+   "Ea – ele.",
+   "👭"
+  ],
+  [
+   "Ce pronume e la singular pentru „noi”?",
+   "eu",
+   [
+    "tu",
+    "el",
+    "ea"
+   ],
+   "Noi – eu.",
+   "🙋"
+  ],
+  [
+   "Ce pronume e la singular pentru „voi”?",
+   "tu",
+   [
+    "eu",
+    "el",
+    "ea"
+   ],
+   "Voi – tu.",
+   "🫵"
+  ],
+  [
+   "Ce pronume ține locul unui lucru, în „Ghiozdanul e greu. ___ are multe cărți.”?",
+   "El",
+   [
+    "Ea",
+    "Ele",
+    "Ei"
+   ],
+   "Ghiozdanul – el.",
+   "🎒"
+  ],
+  [
+   "Ce pronume ține locul unui lucru, în „Masa e nouă. ___ e din lemn.”?",
+   "Ea",
+   [
+    "El",
+    "Ele",
+    "Ei"
+   ],
+   "Masa – ea.",
+   "🪑"
+  ],
+  [
+   "Ce pronume ține locul unui lucru, în „Caietele sunt pe bancă. ___ sunt curate.”?",
+   "Ele",
+   [
+    "Ei",
+    "Ea",
+    "El"
+   ],
+   "Caietele – ele.",
+   "📒"
+  ],
+  [
+   "Ce pronume ține locul cuvântului „bunicile”?",
+   "ele",
+   [
+    "ei",
+    "ea",
+    "voi"
+   ],
+   "Bunicile – ele.",
+   "👵"
+  ],
+  [
+   "Ce pronume ține locul cuvântului „fratele meu”?",
+   "el",
+   [
+    "ea",
+    "ei",
+    "noi"
+   ],
+   "Fratele – el.",
+   "👦"
+  ],
+  [
+   "Ce cuvânt se potrivește? „Ei ___ fotbal.”",
+   "joacă",
+   [
+    "jucăm",
+    "jucați",
+    "joc"
+   ],
+   "Ei joacă.",
+   "⚽"
+  ],
+  [
+   "Ce cuvânt se potrivește? „Tu ___ apă.”",
+   "bei",
+   [
+    "beau",
+    "bea",
+    "bem"
+   ],
+   "Tu bei.",
+   "🥤"
+  ],
+  [
+   "Ce pronume se potrivește? „___ dormi devreme?”",
+   "Tu",
+   [
+    "Eu",
+    "Noi",
+    "Ei"
+   ],
+   "„Dormi” merge cu „tu”.",
+   "😴"
+  ],
+  [
+   "Ce pronume se potrivește? „___ desenează un cal.” (despre o fată)",
+   "Ea",
+   [
+    "El",
+    "Eu",
+    "Voi"
+   ],
+   "Despre o fată: ea.",
+   "🐴"
+  ]
+ ],
+ "greu": [
+  [
+   "De ce nu e clară propoziția „Ana și Maria s-au întâlnit. Ea i-a dat o carte.”?",
+   "nu știm care dintre ele a dat cartea",
+   [
+    "lipsește un verb din propoziție",
+    "lipsește un substantiv",
+    "e scrisă corect și clar"
+   ],
+   "Pronumele trebuie să fie clar.",
+   "🤔"
+  ],
+  [
+   "Cum scrii mai clar: „Ana și Maria s-au întâlnit. Ea i-a dat o carte.”?",
+   "Ana i-a dat Mariei o carte.",
+   [
+    "Ea i-a dat ei o carte.",
+    "Ele i-au dat o carte.",
+    "Cineva i-a dat cuiva o carte."
+   ],
+   "Folosim numele când nu e clar.",
+   "✅"
+  ],
+  [
+   "Care text folosește bine pronumele?",
+   "Mara are o pisică. Ea o hrănește zilnic.",
+   [
+    "Mara are o pisică. Mara o hrănește. Mara o iubește.",
+    "Ea are o pisică. Ea o hrănește.",
+    "Mara are o pisică. El o hrănește."
+   ],
+   "Folosim pronumele când e clar despre cine e vorba.",
+   "🐈"
+  ],
+  [
+   "Care text are o greșeală de pronume?",
+   "Tata a reparat bicicleta. Ea a lucrat toată ziua.",
+   [
+    "Tata a reparat bicicleta. El a lucrat toată ziua.",
+    "Mama a gătit. Ea a făcut supă.",
+    "Copiii s-au jucat. Ei au alergat."
+   ],
+   "Tata – el, nu ea.",
+   "⚠️"
+  ],
+  [
+   "Care text are o greșeală de pronume?",
+   "Fetele au cântat. Ei au primit flori.",
+   [
+    "Fetele au cântat. Ele au primit flori.",
+    "Băieții au jucat fotbal. Ei au câștigat.",
+    "Bunica a cusut. Ea a terminat o față de masă."
+   ],
+   "Fetele – ele.",
+   "⚠️"
+  ],
+  [
+   "Ce pronume și ce verb se potrivesc? „___ ___ la teatru.” (despre mine și familia mea)",
+   "Noi mergem",
+   [
+    "Noi merge",
+    "Voi mergem",
+    "Ei mergem"
+   ],
+   "Noi mergem.",
+   "🎭"
+  ],
+  [
+   "Ce pronume și ce verb se potrivesc? (vorbești cu colegii) „___ ___ frumos!”",
+   "Voi cântați",
+   [
+    "Voi cântăm",
+    "Noi cântați",
+    "Ei cântați"
+   ],
+   "Voi cântați.",
+   "🎤"
+  ],
+  [
+   "Care propoziție are pronumele și verbul potrivite?",
+   "Ele aleargă prin parc.",
+   [
+    "Ele alergăm prin parc.",
+    "Ele alergați prin parc.",
+    "Ele alerg prin parc."
+   ],
+   "Ele aleargă.",
+   "🏃‍♀️"
+  ],
+  [
+   "Care propoziție are pronumele și verbul potrivite?",
+   "Tu înveți bine.",
+   [
+    "Tu învăț bine.",
+    "Tu învață bine.",
+    "Tu învățăm bine."
+   ],
+   "Tu înveți.",
+   "📚"
+  ],
+  [
+   "Care propoziție are pronumele și verbul potrivite?",
+   "Voi scrieți corect.",
+   [
+    "Voi scriem corect.",
+    "Voi scrie corect.",
+    "Voi scriu corect."
+   ],
+   "Voi scrieți.",
+   "✍️"
+  ],
+  [
+   "Ce corectezi în „Noi merge la bunici.”?",
+   "„merge” devine „mergem”",
+   [
+    "„noi” devine „voi”",
+    "„bunici” devine „bunic”",
+    "nimic"
+   ],
+   "Noi mergem.",
+   "🏡"
+  ],
+  [
+   "Ce corectezi în „Eu citește o poveste.”?",
+   "„citește” devine „citesc”",
+   [
+    "„eu” devine „noi”",
+    "„poveste” devine „povești”",
+    "nimic"
+   ],
+   "Eu citesc.",
+   "📖"
+  ],
+  [
+   "Ce corectezi în „Voi am câștigat meciul.”?",
+   "„am” devine „ați”",
+   [
+    "„voi” devine „ei”",
+    "„meciul” devine „meci”",
+    "nimic"
+   ],
+   "Voi ați câștigat.",
+   "⚽"
+  ],
+  [
+   "Ce corectezi în „Ana și Elena s-au jucat. Ei au construit un castel.”?",
+   "„Ei” devine „Ele”",
+   [
+    "„Ana” devine „Ion”",
+    "„castel” devine „castele”",
+    "nimic"
+   ],
+   "Două fete – ele.",
+   "🏰"
+  ],
+  [
+   "Ce corectezi în „Radu și Ioana au pictat. Ele au folosit acuarele.”?",
+   "„Ele” devine „Ei”",
+   [
+    "„Radu” devine „Raluca”",
+    "„acuarele” devine „acuarelă”",
+    "nimic"
+   ],
+   "Grup amestecat – ei.",
+   "🎨"
+  ],
+  [
+   "Câte pronume de persoana a treia sunt în „Eu, tu, el, ea, noi, voi, ei, ele”?",
+   "4",
+   [
+    "3",
+    "2",
+    "5"
+   ],
+   "El, ea, ei, ele.",
+   "🔢"
+  ],
+  [
+   "Câte pronume de persoana întâi sunt în „Eu, tu, el, ea, noi, voi, ei, ele”?",
+   "2",
+   [
+    "1",
+    "3",
+    "4"
+   ],
+   "Eu, noi.",
+   "🔢"
+  ],
+  [
+   "Câte pronume personale sunt în „Eu i-am spus lui Dan că noi și ei vom merge împreună.”?",
+   "3",
+   [
+    "2",
+    "4",
+    "1"
+   ],
+   "Eu, noi, ei.",
+   "🔢"
+  ],
+  [
+   "Ce pronume ține locul grupului „Ana, Maria și Dan”?",
+   "ei",
+   [
+    "ele",
+    "voi",
+    "noi"
+   ],
+   "Dacă e un băiat în grup: ei.",
+   "👫"
+  ],
+  [
+   "Ce pronume ține locul grupului „eu, Ana și Maria”?",
+   "noi",
+   [
+    "ele",
+    "voi",
+    "ei"
+   ],
+   "Dacă sunt și eu în grup: noi.",
+   "👭"
+  ],
+  [
+   "Ce pronume ține locul grupului „tu și Elena” când vorbești cu ele?",
+   "voi",
+   [
+    "noi",
+    "ele",
+    "ei"
+   ],
+   "Cu cine vorbim: voi.",
+   "👭"
+  ],
+  [
+   "Ce pronume ține locul grupului „florile și copacii”?",
+   "ei",
+   [
+    "ele",
+    "el",
+    "ea"
+   ],
+   "Grup amestecat de lucruri: ei.",
+   "🌳"
+  ],
+  [
+   "Ce pronume ține locul grupului „florile și frunzele”?",
+   "ele",
+   [
+    "ei",
+    "ea",
+    "el"
+   ],
+   "Ambele cuvinte se înlocuiesc cu „ele”.",
+   "🍂"
+  ],
+  [
+   "Scrie mai scurt, fără repetare: „Ionuț a găsit o minge. Ionuț a dus mingea acasă.”",
+   "Ionuț a găsit o minge. El a dus-o acasă.",
+   [
+    "Ionuț a găsit o minge. Ionuț a dus-o acasă.",
+    "Ionuț a găsit o minge. Ea a dus-o acasă.",
+    "El a găsit-o. El a dus-o acasă."
+   ],
+   "Pronumele „el” evită repetarea.",
+   "⚽"
+  ],
+  [
+   "Ce persoană și ce număr are „ele”?",
+   "persoana a treia, plural",
+   [
+    "persoana întâi, singular",
+    "persoana a doua, plural",
+    "persoana a treia, singular"
+   ],
+   "Ele – despre cine vorbim, mai multe.",
+   "👭"
+  ],
+  [
+   "Ce persoană și ce număr are „tu”?",
+   "persoana a doua, singular",
+   [
+    "persoana întâi, singular",
+    "persoana a doua, plural",
+    "persoana a treia, singular"
+   ],
+   "Tu – cu cine vorbim, unul.",
+   "🫵"
+  ],
+  [
+   "Ce persoană și ce număr are „noi”?",
+   "persoana întâi, plural",
+   [
+    "persoana întâi, singular",
+    "persoana a doua, plural",
+    "persoana a treia, plural"
+   ],
+   "Noi – cine vorbește, mai mulți.",
+   "👥"
+  ],
+  [
+   "Ce persoană și ce număr are „el”?",
+   "persoana a treia, singular",
+   [
+    "persoana întâi, singular",
+    "persoana a doua, singular",
+    "persoana a treia, plural"
+   ],
+   "El – despre cine vorbim, unul.",
+   "👦"
+  ],
+  [
+   "Ce pronume folosește Dan când îi povestește mamei despre doi colegi?",
+   "ei",
+   [
+    "voi",
+    "noi",
+    "tu"
+   ],
+   "Despre cine vorbim: ei.",
+   "🗣️"
+  ],
+  [
+   "Ce pronume folosește Dan când le vorbește direct celor doi colegi?",
+   "voi",
+   [
+    "ei",
+    "noi",
+    "ele"
+   ],
+   "Cu cine vorbim: voi.",
+   "🗣️"
+  ],
+  [
+   "Ce pronume folosește Dan când spune ce a făcut el cu cei doi colegi?",
+   "noi",
+   [
+    "voi",
+    "ei",
+    "ele"
+   ],
+   "Și el e în grup: noi.",
+   "🗣️"
+  ],
+  [
+   "În dialogul „– Tu ai venit? – Da, eu am venit.”, cine e „eu”?",
+   "cel care răspunde",
+   [
+    "cel care întreabă",
+    "o persoană absentă",
+    "un grup de copii"
+   ],
+   "Eu – cine vorbește acum.",
+   "💬"
+  ],
+  [
+   "Ce pronume completează? „– Ce faceți ___? – ___ desenăm.”",
+   "voi … Noi",
+   [
+    "noi … Voi",
+    "ei … Noi",
+    "voi … Ei"
+   ],
+   "Întrebăm „voi”, răspundem „noi”.",
+   "💬"
+  ],
+  [
+   "Ce pronume completează? „– Unde mergi ___? – ___ merg la bibliotecă.”",
+   "tu … Eu",
+   [
+    "eu … Tu",
+    "el … Eu",
+    "tu … El"
+   ],
+   "Întrebăm „tu”, răspundem „eu”.",
+   "💬"
+  ],
+  [
+   "Ce cuvânt se potrivește? „Ei ___ temele împreună.”",
+   "fac",
+   [
+    "face",
+    "facem",
+    "faceți"
+   ],
+   "Ei fac.",
+   "📚"
+  ],
+  [
+   "Ce cuvânt se potrivește? „Ea ___ la pian.”",
+   "cântă",
+   [
+    "cânt",
+    "cânți",
+    "cântăm"
+   ],
+   "Ea cântă.",
+   "🎹"
+  ],
+  [
+   "Ce cuvânt se potrivește? „Noi ___ în excursie.”",
+   "plecăm",
+   [
+    "pleacă",
+    "plecați",
+    "plec"
+   ],
+   "Noi plecăm.",
+   "🚌"
+  ],
+  [
+   "Care cuvinte din text sunt pronume? „Eu am o soră. Ea are 5 ani. Noi ne jucăm mult.”",
+   "eu, ea, noi",
+   [
+    "soră, ani, jucăm",
+    "am, are, jucăm",
+    "eu, soră, noi"
+   ],
+   "Țin locul persoanelor.",
+   "👭"
+  ],
+  [
+   "Ce cuvânt face textul neclar? „Dan și Radu au alergat. El a câștigat.”",
+   "„el” – nu știm care băiat",
+   [
+    "„Dan” – e scris greșit",
+    "„au alergat” – e la plural",
+    "nu e nicio problemă"
+   ],
+   "Scriem numele: Dan a câștigat.",
+   "🏁"
+  ],
+  [
+   "Care pronume poate ține locul cuvântului „trenurile”?",
+   "ele",
+   [
+    "ei",
+    "ea",
+    "el"
+   ],
+   "Trenurile – ele.",
+   "🚆"
+  ],
+  [
+   "Care pronume poate ține locul cuvântului „nori”?",
+   "ei",
+   [
+    "ele",
+    "ea",
+    "el"
+   ],
+   "Norii – ei.",
+   "☁️"
+  ],
+  [
+   "Ce pronume poate înlocui „bunicii mei” (bunicul și bunica)?",
+   "ei",
+   [
+    "ele",
+    "voi",
+    "noi"
+   ],
+   "Grup amestecat: ei.",
+   "👴"
+  ],
+  [
+   "Ce greșeală face Ana: „Eu și mama ați gătit.”?",
+   "trebuie „am gătit”",
+   [
+    "trebuie „au gătit”",
+    "trebuie „ai gătit”",
+    "nu e nicio greșeală"
+   ],
+   "Eu și mama = noi: am gătit.",
+   "🍳"
+  ],
+  [
+   "Ce pronume se potrivește? „___ ne pregătim de serbare.”",
+   "Noi",
+   [
+    "Voi",
+    "Ei",
+    "Ele"
+   ],
+   "„Ne pregătim” merge cu „noi”.",
+   "🎉"
+  ],
+  [
+   "Ce pronume se potrivește? „___ vă spălați pe mâini.”",
+   "Voi",
+   [
+    "Noi",
+    "Ei",
+    "Tu"
+   ],
+   "„Vă spălați” merge cu „voi”.",
+   "🧼"
+  ],
+  [
+   "Ce corectezi în „Tu am un câine.”?",
+   "„am” devine „ai”",
+   [
+    "„tu” devine „el”",
+    "„câine” devine „câini”",
+    "nimic"
+   ],
+   "Tu ai.",
+   "🐕"
+  ],
+  [
+   "Ce corectezi în „Ele au plecat. Ele au ajuns. Ele s-au bucurat.” ca să sune mai bine?",
+   "păstrezi „Ele” doar o dată",
+   [
+    "schimbi toate „Ele” în „Ei”",
+    "schimbi „au plecat” în „pleacă”",
+    "nu schimbi nimic, e foarte bine"
+   ],
+   "Nu e nevoie să repetăm pronumele.",
+   "✂️"
+  ],
+  [
+   "Ce pronume folosești când vorbești cu bunicul tău?",
+   "tu",
+   [
+    "eu",
+    "el",
+    "ei"
+   ],
+   "Cu cine vorbim: tu.",
+   "👴"
+  ],
+  [
+   "Ce pronume folosești când îi povestești mamei despre bunicul?",
+   "el",
+   [
+    "tu",
+    "eu",
+    "voi"
+   ],
+   "Despre cine vorbim: el.",
+   "👴"
+  ],
+  [
+   "Care propoziție are un pronume de persoana a doua, plural?",
+   "Voi ați ajuns primii.",
+   [
+    "Noi am ajuns primii.",
+    "Tu ai ajuns primul.",
+    "Ei au ajuns primii."
+   ],
+   "Voi – persoana a doua, plural.",
+   "🥇"
+  ],
+  [
+   "Care propoziție are un pronume de persoana a treia, singular?",
+   "Ea a câștigat cursa.",
+   [
+    "Ele au câștigat cursa.",
+    "Noi am câștigat cursa.",
+    "Tu ai câștigat cursa."
+   ],
+   "Ea – a treia, singular.",
+   "🏅"
+  ]
+ ]
+}

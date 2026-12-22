@@ -1,0 +1,1713 @@
+{
+ "id": "4-romana-text-si-tabel",
+ "titlu": "Din text în tabel și din tabel în text",
+ "clasa": 4,
+ "materie": "romana",
+ "usor": [
+  [
+   "Ce face un tabel cu informațiile?",
+   "le ordonează pe rânduri și coloane",
+   [
+    "le leagă în versuri cu rime frumoase",
+    "le spune pe rând, ca pe o poveste",
+    "le ascunde de cititor, ca pe un secret"
+   ],
+   "Ne ajută să comparăm.",
+   "📊"
+  ],
+  [
+   "Ce face un text cu ideile?",
+   "le leagă în propoziții",
+   [
+    "le așază pe rânduri și coloane",
+    "le pune doar în căsuțe",
+    "le scrie doar cu cifre"
+   ],
+   "Textul leagă ideile.",
+   "📄"
+  ],
+  [
+   "Care dintre acestea este un tabel?",
+   "orarul clasei",
+   [
+    "o poezie",
+    "o scrisoare",
+    "o ghicitoare grea"
+   ],
+   "Orarul are rânduri și coloane.",
+   "🗓️"
+  ],
+  [
+   "Care dintre acestea este tot un tabel?",
+   "mersul trenurilor",
+   [
+    "o poveste cu zâne",
+    "un basm popular",
+    "o fabulă cu vulpea"
+   ],
+   "Are rânduri și coloane.",
+   "🚆"
+  ],
+  [
+   "Ce ne ajută tabelul să facem?",
+   "să comparăm repede informațiile",
+   [
+    "să scriem poezii cu rime frumoase",
+    "să spunem o poveste lungă, cu dialog",
+    "să desenăm frumos, cu multe culori"
+   ],
+   "Dintr-o privire."
+  ],
+  [
+   "Ce spune titlul unui tabel?",
+   "despre ce este tabelul",
+   [
+    "câte celule are în total",
+    "cine a desenat tabelul",
+    "ce culoare au liniile"
+   ],
+   "Titlul stă deasupra."
+  ],
+  [
+   "Ce este capul de tabel?",
+   "primul rând, cu numele coloanelor",
+   [
+    "ultimul rând de jos al tabelului",
+    "titlul scris deasupra tabelului, mare",
+    "prima celulă din colțul de jos"
+   ],
+   "Numele coloanelor."
+  ],
+  [
+   "Cum merge un rând?",
+   "de la stânga la dreapta",
+   [
+    "de sus în jos, vertical",
+    "în diagonală, de la colț la colț",
+    "în cerc, ca acele ceasului"
+   ],
+   "Rândul e orizontal.",
+   "➡️"
+  ],
+  [
+   "Cum merge o coloană?",
+   "de sus în jos",
+   [
+    "de la stânga la dreapta",
+    "în cerc",
+    "de jos în sus, oblic"
+   ],
+   "Coloana e verticală.",
+   "⬇️"
+  ],
+  [
+   "Ce este o celulă?",
+   "căsuța unde se întâlnesc rândul și coloana",
+   [
+    "tot primul rând al tabelului, cu nume",
+    "titlul scris deasupra întregului tabel",
+    "o coloană întreagă, de sus până jos"
+   ],
+   "O singură căsuță.",
+   "⬜"
+  ],
+  [
+   "Unde găsim o informație în tabel?",
+   "unde se întâlnesc rândul și coloana",
+   [
+    "doar în titlul scris deasupra tabelului",
+    "sub tabel, într-o notă scrisă mic",
+    "în afara tabelului, pe marginea foii"
+   ],
+   "În celulă."
+  ],
+  [
+   "Ce scriem în celulele tabelului?",
+   "cuvinte-cheie și cifre",
+   [
+    "propoziții lungi și frumoase",
+    "poezii întregi, cu rimă",
+    "desene colorate"
+   ],
+   "Scurt, clar."
+  ],
+  [
+   "Ce scriem într-o celulă când textul nu are informația?",
+   "o liniuță",
+   [
+    "o informație inventată",
+    "un semn de întrebare mare",
+    "cuvântul „poate”"
+   ],
+   "Nu inventăm."
+  ],
+  [
+   "Câți pași are drumul „din text în tabel”?",
+   "5",
+   [
+    "3",
+    "2",
+    "7"
+   ],
+   "Citesc, cine, ce aflu, celule, titlu."
+  ],
+  [
+   "Primul pas din text în tabel este...",
+   "citesc tot textul, cu atenție",
+   [
+    "desenez tabelul fără să citesc",
+    "scriu titlul la întâmplare",
+    "inventez rândurile"
+   ],
+   "Întâi citim."
+  ],
+  [
+   "Despre cine este vorba în text ne dă...",
+   "rândurile",
+   [
+    "coloanele",
+    "titlul",
+    "liniuța"
+   ],
+   "Fiecare „cine” primește un rând."
+  ],
+  [
+   "Ce aflăm despre fiecare ne dă...",
+   "coloanele",
+   [
+    "rândurile",
+    "titlul",
+    "liniuța"
+   ],
+   "Coloanele: ce aflăm."
+  ],
+  [
+   "Ultimul pas din text în tabel este...",
+   "dăm un titlu tabelului",
+   [
+    "ștergem tabelul",
+    "citim textul prima dată",
+    "scriem o poezie"
+   ],
+   "Titlul la final."
+  ],
+  [
+   "Bunicul are vaci, oi și găini. Despre cine e vorba în text?",
+   "vaci, oi și găini",
+   [
+    "lapte, lână și ouă",
+    "grajd, țarc și coteț",
+    "4, 25 și 30"
+   ],
+   "Acestea sunt rândurile.",
+   "🐄"
+  ],
+  [
+   "Câte vaci are bunicul?",
+   "4",
+   [
+    "25",
+    "30",
+    "2"
+   ],
+   "Cele 4 vaci stau în grajd."
+  ],
+  [
+   "Câte oi are bunicul?",
+   "25",
+   [
+    "4",
+    "30",
+    "52"
+   ],
+   "Oile sunt 25.",
+   "🐑"
+  ],
+  [
+   "Câte găini are bunicul?",
+   "30",
+   [
+    "4",
+    "25",
+    "13"
+   ],
+   "Cele 30 de găini.",
+   "🐔"
+  ],
+  [
+   "Unde stau vacile?",
+   "în grajd",
+   [
+    "în țarc",
+    "în coteț",
+    "pe câmp"
+   ],
+   "Cele 4 vaci stau în grajd."
+  ],
+  [
+   "Unde stau oile?",
+   "în țarc",
+   [
+    "în grajd",
+    "în coteț",
+    "în casă"
+   ],
+   "Oile stau în țarc."
+  ],
+  [
+   "Unde stau găinile?",
+   "în coteț",
+   [
+    "în grajd",
+    "în țarc",
+    "în pod"
+   ],
+   "În coteț stau găinile."
+  ],
+  [
+   "Ce folos aduc găinile?",
+   "ouă",
+   [
+    "lână",
+    "lapte",
+    "miere"
+   ],
+   "Găinile ne dau ouă.",
+   "🥚"
+  ],
+  [
+   "Ce folos aduc oile?",
+   "lână și lapte",
+   [
+    "doar ouă",
+    "doar carne",
+    "miere și ceară"
+   ],
+   "Oile ne dau lână și lapte."
+  ],
+  [
+   "Ce folos aduc vacile?",
+   "lapte",
+   [
+    "lână",
+    "ouă",
+    "miere"
+   ],
+   "Vacile ne dau lapte.",
+   "🥛"
+  ],
+  [
+   "Ce coloane are tabelul fermei?",
+   "animalul, câte sunt, folosul, unde stau",
+   [
+    "culoarea, vârsta, numele, glasul, coada",
+    "lapte, lână, ouă, miere, carne",
+    "grajd, țarc, coteț, căruță, ogradă"
+   ],
+   "Ce aflăm despre fiecare."
+  ],
+  [
+   "Textul nu spune unde stau caii. Ce scriem în celulă?",
+   "o liniuță",
+   [
+    "în grajd",
+    "în coteț",
+    "în țarc"
+   ],
+   "Nu inventăm.",
+   "🐴"
+  ],
+  [
+   "Din tabel în text, fiecare rând devine...",
+   "o propoziție întreagă",
+   [
+    "un singur cuvânt-cheie",
+    "un titlu nou pentru tabel",
+    "o coloană nouă în tabel"
+   ],
+   "Propoziție cu sens."
+  ],
+  [
+   "Ce cuvânt leagă două informații alăturate: „Tudor a citit 64 de pagini, ... Ioana a citit 90.”?",
+   "iar",
+   [
+    "deci",
+    "pentru că",
+    "dacă"
+   ],
+   "Punem două informații alături."
+  ],
+  [
+   "Ce cuvinte folosim pentru o ordine în timp?",
+   "mai întâi, apoi, la final",
+   [
+    "deci, așadar, prin urmare",
+    "și, sau, ori",
+    "dar, însă, totuși"
+   ],
+   "Arată ordinea."
+  ],
+  [
+   "Ce carte a citit Maria?",
+   "o carte de basme",
+   [
+    "un atlas cu animale",
+    "o carte despre planete",
+    "o enciclopedie"
+   ],
+   "Rândul Mariei.",
+   "📚"
+  ],
+  [
+   "Ce carte a citit Tudor?",
+   "un atlas cu animale",
+   [
+    "o carte de basme",
+    "o carte despre planete",
+    "o culegere"
+   ],
+   "Rândul lui Tudor."
+  ],
+  [
+   "Ce carte a citit Ioana?",
+   "o carte despre planete",
+   [
+    "o carte de basme",
+    "un atlas cu animale",
+    "un dicționar școlar"
+   ],
+   "Rândul Ioanei.",
+   "🪐"
+  ],
+  [
+   "Câte pagini avea cartea Mariei?",
+   "120",
+   [
+    "64",
+    "90",
+    "210"
+   ],
+   "Cea mai lungă."
+  ],
+  [
+   "Câte pagini avea atlasul lui Tudor?",
+   "64",
+   [
+    "120",
+    "90",
+    "46"
+   ],
+   "Cea mai scurtă."
+  ],
+  [
+   "Câte pagini avea cartea Ioanei?",
+   "90",
+   [
+    "64",
+    "120",
+    "19"
+   ],
+   "Între celelalte două."
+  ],
+  [
+   "Cine a citit cea mai lungă carte?",
+   "Maria",
+   [
+    "Tudor",
+    "Ioana",
+    "niciunul"
+   ],
+   "120 e cel mai mare număr."
+  ],
+  [
+   "Cine a citit cea mai scurtă carte?",
+   "Tudor",
+   [
+    "Maria",
+    "Ioana",
+    "toți la fel"
+   ],
+   "64 e cel mai mic număr."
+  ],
+  [
+   "Cel mai înalt vârf dintre cele trei este...",
+   "Moldoveanu",
+   [
+    "Omu",
+    "Pietrosul Rodnei",
+    "toate la fel"
+   ],
+   "2 544 m.",
+   "🏔️"
+  ],
+  [
+   "În ce munți se află vârful Omu?",
+   "Bucegi",
+   [
+    "Făgăraș",
+    "Rodnei",
+    "Retezat"
+   ],
+   "Vârful Omu se află în Munții Bucegi."
+  ],
+  [
+   "În ce munți se află vârful Moldoveanu?",
+   "Făgăraș",
+   [
+    "Bucegi",
+    "Rodnei",
+    "Ceahlău"
+   ],
+   "Din Munții Făgăraș."
+  ],
+  [
+   "Ce înălțime are Pietrosul Rodnei?",
+   "2 303 m",
+   [
+    "2 544 m",
+    "2 505 m",
+    "2 033 m"
+   ],
+   "Cel mai mic dintre cele trei."
+  ],
+  [
+   "Ce înălțime are vârful Omu?",
+   "2 505 m",
+   [
+    "2 544 m",
+    "2 303 m",
+    "2 550 m"
+   ],
+   "Între celelalte două."
+  ],
+  [
+   "Ce este un text telegrafic?",
+   "cuvinte puse unul lângă altul, fără propoziții",
+   [
+    "un text trimis prin poștă, cu timbru și plic",
+    "o poezie lungă, cu multe strofe și rime",
+    "o poveste cu dialog și multe personaje"
+   ],
+   "Ca „Tudor, atlas, 64”."
+  ],
+  [
+   "Care rând NU este telegrafic?",
+   "Maria a citit o carte de basme.",
+   [
+    "Maria, basme, 120 de pagini.",
+    "Maria basme carte noiembrie.",
+    "basme, 120, pagini, Maria."
+   ],
+   "Propoziție întreagă."
+  ],
+  [
+   "În celule copiem propoziții întregi din text.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Doar cuvinte-cheie."
+  ],
+  [
+   "Tabelul ne ajută să comparăm dintr-o privire.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Pe coloane și rânduri."
+  ],
+  [
+   "Când transformăm tabelul în text, putem adăuga ce ne place.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Nimic inventat."
+  ],
+  [
+   "Cum se numește căsuța unde se întâlnesc rândul și coloana?",
+   "celulă",
+   [
+    "coloană",
+    "rând",
+    "titlu"
+   ],
+   "O singură căsuță."
+  ],
+  [
+   "Unde mai întâlnim tabele?",
+   "în meniul cantinei",
+   [
+    "într-o poezie",
+    "într-un basm",
+    "într-o ghicitoare"
+   ],
+   "Meniul are rânduri și coloane.",
+   "🍽️"
+  ],
+  [
+   "Unde mai întâlnim tabele?",
+   "în clasamentul unui campionat",
+   [
+    "într-o scrisoare",
+    "într-un cântec",
+    "într-o fabulă"
+   ],
+   "Echipe și puncte.",
+   "🏆"
+  ]
+ ],
+ "normal": [
+  [
+   "În orar: rândul 2, coloana „marți” scrie „științe”. Ce oră avem marți, a doua?",
+   "științe",
+   [
+    "matematică",
+    "engleză",
+    "muzică"
+   ],
+   "Unde se întâlnesc rândul și coloana."
+  ],
+  [
+   "În orar, cum afli ce oră e luni, a treia?",
+   "caut rândul 3 și coloana „luni”",
+   [
+    "citesc doar titlul orarului",
+    "caut ultimul rând",
+    "număr toate celulele"
+   ],
+   "Rând + coloană = celulă."
+  ],
+  [
+   "Ce scriem pe rândul oilor, în coloana „folosul”?",
+   "lână și lapte",
+   [
+    "în țarc",
+    "25",
+    "ouă și pene"
+   ],
+   "Oile ne dau lână și lapte."
+  ],
+  [
+   "Ce scriem pe rândul găinilor, în coloana „câte sunt”?",
+   "30",
+   [
+    "în coteț",
+    "ouă",
+    "treizeci de găini stau în coteț"
+   ],
+   "Doar numărul, cu cifre."
+  ],
+  [
+   "Ce scriem pe rândul vacilor, în coloana „unde stau”?",
+   "în grajd",
+   [
+    "lapte",
+    "4",
+    "cele 4 vaci stau în grajd"
+   ],
+   "Doar cuvântul-cheie."
+  ],
+  [
+   "De ce e bun tabelul fermei?",
+   "vezi dintr-o privire care animale dau lapte",
+   [
+    "e mult mai lung decât textul",
+    "are rime și se cântă",
+    "spune o poveste cu personaje"
+   ],
+   "Comparăm repede."
+  ],
+  [
+   "La vaci, textul spune întâi câte sunt; la găini, întâi unde stau. Ce face tabelul?",
+   "așază fiecare informație la locul ei",
+   [
+    "păstrează ordinea din text, oricum ar fi",
+    "amestecă informațiile, la întâmplare",
+    "lasă toate celulele goale, nescrise"
+   ],
+   "Coloanele pun ordine."
+  ],
+  [
+   "Ce greșeală e să scrii în celula „câte sunt”: „Cele 4 vaci stau în grajd”?",
+   "ai copiat toată propoziția",
+   [
+    "ai scris mult prea puțin în celulă",
+    "ai scris o liniuță în loc de număr",
+    "ai uitat să dai un titlu tabelului"
+   ],
+   "Scriem doar „4”."
+  ],
+  [
+   "Care e propoziția corectă din rândul lui Tudor (atlas cu animale, 64)?",
+   "Tudor a citit un atlas cu animale, de 64 de pagini.",
+   [
+    "Tudor, atlas cu animale, 64 de pagini.",
+    "Tudor a citit o carte de basme, de 120 de pagini.",
+    "Atlas cu animale 64 pagini Tudor noiembrie."
+   ],
+   "Propoziție întreagă, informații corecte."
+  ],
+  [
+   "Care propoziție e făcută corect din rândul Ioanei?",
+   "Ioana a citit o carte despre planete, de 90 de pagini.",
+   [
+    "Ioana, carte despre planete, 90 de pagini.",
+    "Ioana a citit o carte despre animale, de 64 de pagini.",
+    "Ioana a citit o carte de basme, de 120 de pagini."
+   ],
+   "Informațiile Ioanei."
+  ],
+  [
+   "Care poate fi propoziția de început a textului despre lecturi?",
+   "În noiembrie, trei colegi au citit câte o carte.",
+   [
+    "Cartea Mariei are coperta roșie și lucioasă.",
+    "Pisica doarme liniștită pe cartea Ioanei.",
+    "Mie îmi plac foarte mult cărțile de aventuri."
+   ],
+   "Începutul anunță tema."
+  ],
+  [
+   "Ce rol are propoziția de început?",
+   "anunță despre ce e vorba",
+   [
+    "adaugă informații noi, inventate",
+    "schimbă cifrele din tabel",
+    "înlocuiește tot tabelul"
+   ],
+   "Ea nu schimbă informațiile."
+  ],
+  [
+   "Ce concluzie tragi din coloana „pagini” (120, 64, 90)?",
+   "Maria a citit cea mai lungă carte.",
+   [
+    "Tudor a citit cea mai lungă carte.",
+    "Toate cărțile au la fel.",
+    "Ioana a citit cel mai puțin."
+   ],
+   "120 e cel mai mare."
+  ],
+  [
+   "Ce concluzie tragi din coloana „înălțimea” (2 544, 2 505, 2 303)?",
+   "Moldoveanu e cel mai înalt dintre cele trei.",
+   [
+    "Toate cele trei vârfuri au aceeași înălțime.",
+    "Vârful Omu e cel mai înalt dintre cele trei.",
+    "Pietrosul Rodnei e cel mai înalt dintre ele."
+   ],
+   "Compară numerele."
+  ],
+  [
+   "Care vârf e cel mai scund dintre cele trei?",
+   "Pietrosul Rodnei",
+   [
+    "Moldoveanu",
+    "Omu",
+    "toate la fel, egale"
+   ],
+   "2 303 m e cel mai mic."
+  ],
+  [
+   "Ce scrii pe rândul vârfului Omu, în coloana „munții”?",
+   "Bucegi",
+   [
+    "Făgăraș",
+    "Rodnei",
+    "2 505 m"
+   ],
+   "Vârful Omu e în Bucegi."
+  ],
+  [
+   "Care e prima capcană când facem un tabel?",
+   "copiem în celulă toată propoziția",
+   [
+    "scriem cifre în loc de litere în celule",
+    "punem o liniuță unde lipsește informația",
+    "dăm un titlu potrivit tabelului, la final"
+   ],
+   "Doar cuvinte-cheie."
+  ],
+  [
+   "Care e a doua capcană, la drumul invers?",
+   "textul telegrafic",
+   [
+    "liniuța din celulă",
+    "titlul tabelului",
+    "cifrele din celule"
+   ],
+   "Facem propoziții întregi."
+  ],
+  [
+   "Care e a treia capcană?",
+   "uităm ceva sau adăugăm ce nu e în tabel",
+   [
+    "folosim cuvinte de legătură între propoziții",
+    "scriem propoziții întregi pentru fiecare rând",
+    "punem un titlu potrivit, la început"
+   ],
+   "Nimic uitat, nimic inventat."
+  ],
+  [
+   "Cum facem proba textului scris din tabel?",
+   "refacem tabelul din textul nostru",
+   [
+    "numărăm toate cuvintele din text",
+    "citim doar titlul tabelului",
+    "ștergem tabelul și scriem altul"
+   ],
+   "Dacă iese la fel, e bun."
+  ],
+  [
+   "Colegul scrie: „Ioana a citit o carte despre planete, de 90 de pagini, și i-a plăcut mult.” Ce greșeală are?",
+   "a adăugat ceva ce nu e în tabel",
+   [
+    "a uitat numărul de pagini al cărții",
+    "a greșit numele colegei din tabel",
+    "a scris telegrafic, fără propoziții"
+   ],
+   "Tabelul nu spune dacă i-a plăcut."
+  ],
+  [
+   "Colegul scrie: „Maria a citit o carte de basme.” Ce lipsește?",
+   "numărul de pagini",
+   [
+    "numele copilului",
+    "felul cărții",
+    "nimic, e completă"
+   ],
+   "Tabelul are și 120 de pagini."
+  ],
+  [
+   "„Andrei are 9 ani și iubește înotul. Ilinca are 10 ani și iubește dansul.” Ce cap de tabel facem?",
+   "copilul, vârsta, sportul",
+   [
+    "Andrei, Ilinca, 9, 10",
+    "înot, dans, ani, iubește",
+    "ani, iubește, și, are"
+   ],
+   "Ce aflăm despre fiecare."
+  ],
+  [
+   "Din textul cu Andrei și Ilinca, ce rânduri are tabelul?",
+   "Andrei și Ilinca",
+   [
+    "vârsta și sportul",
+    "9 și 10",
+    "înot și dans"
+   ],
+   "Despre cine e vorba."
+  ],
+  [
+   "Ce scrii pe rândul Ilincăi, în coloana „sportul”?",
+   "dans",
+   [
+    "înot",
+    "10",
+    "Ilinca"
+   ],
+   "Ilinca iubește dansul.",
+   "💃"
+  ],
+  [
+   "Scrie o propoziție din rândul „luni – piscină – ora 16”.",
+   "Luni, la ora 16, merg la piscină.",
+   [
+    "luni piscină 16",
+    "Piscina e mare.",
+    "Marți merg la piscină."
+   ],
+   "Propoziție întreagă.",
+   "🏊"
+  ],
+  [
+   "Scrie o propoziție din rândul „Dan – mere – 5 kg”.",
+   "Dan a cules 5 kg de mere.",
+   [
+    "Dan mere 5 kg.",
+    "Dan a cules pere.",
+    "Merele sunt roșii."
+   ],
+   "Propoziție cu toate informațiile.",
+   "🍎"
+  ],
+  [
+   "Care cuvinte de legătură folosim ca textul să curgă?",
+   "și, iar, dar, în schimb",
+   [
+    "ce, cine, unde, când, cât",
+    "a, b, c, d, e, f",
+    "1, 2, 3, 4, 5, 6"
+   ],
+   "Legăm propozițiile."
+  ],
+  [
+   "Rândurile tabelului arată: luni – plantăm, marți – udăm, miercuri – culegem. Ce cuvinte de legătură folosim?",
+   "mai întâi, apoi, la final",
+   [
+    "deci, așadar, prin urmare",
+    "iar, dar, în schimb",
+    "sau, ori, nici"
+   ],
+   "Ordine în timp."
+  ],
+  [
+   "„Tudor a citit un atlas, ... Maria a citit o carte de basme.” Ce cuvânt potrivim ca să arătăm o deosebire?",
+   "în schimb",
+   [
+    "deci",
+    "pentru că",
+    "mai întâi"
+   ],
+   "Arată contrastul."
+  ],
+  [
+   "Unde stă titlul tabelului?",
+   "deasupra tabelului",
+   [
+    "în ultima celulă",
+    "în mijlocul tabelului",
+    "sub tabel, mic"
+   ],
+   "Spune despre ce e tabelul."
+  ],
+  [
+   "Un tabel are 3 rânduri și 4 coloane, fără capul de tabel. Câte celule are?",
+   "12",
+   [
+    "7",
+    "3",
+    "14"
+   ],
+   "3 × 4 = 12."
+  ],
+  [
+   "Tabelul fermei are 4 animale și 3 informații despre fiecare. Câte celule completăm?",
+   "12",
+   [
+    "7",
+    "4",
+    "16"
+   ],
+   "4 × 3 = 12."
+  ],
+  [
+   "Ce titlu se potrivește tabelului despre ce au citit colegii?",
+   "Ce am citit în noiembrie",
+   [
+    "Animalele de la fermă",
+    "Vârfuri din Carpați",
+    "Orarul clasei a IV-a"
+   ],
+   "Despre ce e tabelul."
+  ],
+  [
+   "Ce titlu se potrivește tabelului cu vaci, oi și găini?",
+   "Animalele de la ferma bunicului",
+   [
+    "Ce am citit în luna noiembrie",
+    "Trei vârfuri înalte din Carpați",
+    "Mersul trenurilor de pe linia 3"
+   ],
+   "Despre ce e tabelul."
+  ],
+  [
+   "Ce titlu se potrivește tabelului cu Moldoveanu, Omu și Pietrosul Rodnei?",
+   "Trei vârfuri din Carpați",
+   [
+    "Animalele de la fermă",
+    "Ce am citit în noiembrie",
+    "Orarul de luni"
+   ],
+   "Despre ce e tabelul."
+  ],
+  [
+   "De ce scriem numerele cu cifre în tabel?",
+   "se citesc și se compară mai ușor",
+   [
+    "sunt mai frumoase decât literele",
+    "așa cere titlul",
+    "ca să ocupe mai mult loc"
+   ],
+   "Comparăm repede."
+  ],
+  [
+   "Textul spune: „Bunicul are și 2 cai, care trag căruța.” Ce scriem la cai, în coloana „folosul”?",
+   "trag căruța",
+   [
+    "lapte",
+    "lână",
+    "ouă și pene"
+   ],
+   "Asta spune textul."
+  ],
+  [
+   "Ce scriem la cai, în coloana „câte sunt”?",
+   "2",
+   [
+    "4",
+    "25",
+    "—"
+   ],
+   "Bunicul are 2 cai."
+  ],
+  [
+   "O celulă cu liniuță înseamnă că...",
+   "textul nu are informația",
+   [
+    "informația e zero, adică nimic",
+    "celula e greșită și trebuie ștearsă",
+    "trebuie ștearsă toată coloana"
+   ],
+   "Nu inventăm."
+  ],
+  [
+   "Care e diferența dintre rând și coloană?",
+   "rândul merge orizontal, coloana vertical",
+   [
+    "rândul merge vertical, coloana orizontal",
+    "sunt exact același lucru",
+    "coloana are mereu titlu"
+   ],
+   "Stânga-dreapta, sus-jos."
+  ],
+  [
+   "Tabelul ordonează informațiile, iar textul le leagă.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Fiecare cu rolul lui."
+  ],
+  [
+   "Într-un text făcut din tabel, putem avea o propoziție de încheiere.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "De exemplu, concluzia."
+  ],
+  [
+   "Ce poate fi propoziția de încheiere a textului despre lecturi?",
+   "Cea mai lungă carte a citit-o Maria.",
+   [
+    "Tudor, atlas cu animale, 64 de pagini.",
+    "Cartea Mariei are coperta roșie, lucioasă.",
+    "Pisica Mariei doarme pe cartea de basme."
+   ],
+   "Concluzia din tabel."
+  ],
+  [
+   "Proba refacerii tabelului ne arată că textul e bun dacă...",
+   "iese același tabel",
+   [
+    "iese un tabel mai mare",
+    "textul e foarte lung",
+    "tabelul dispare"
+   ],
+   "Nimic uitat, nimic inventat."
+  ],
+  [
+   "În clasament, echipa A are 9 puncte, B are 6, C are 3. Cine e prima?",
+   "echipa A",
+   [
+    "echipa B",
+    "echipa C",
+    "toate la egalitate"
+   ],
+   "Cel mai mare număr.",
+   "⚽"
+  ],
+  [
+   "Text: „Ionel are 3 mere, iar Sara are 5 mere.” Câte rânduri are tabelul, fără capul de tabel?",
+   "2",
+   [
+    "3",
+    "5",
+    "8"
+   ],
+   "Ionel și Sara."
+  ],
+  [
+   "Din textul cu Ionel și Sara, ce scrii pe rândul Sarei?",
+   "Sara – 5",
+   [
+    "Sara – 3",
+    "Ionel – 5",
+    "mere – Sara"
+   ],
+   "Sara are 5 mere."
+  ],
+  [
+   "Text: „Pisica e albă, câinele e negru.” Ce coloană facem?",
+   "culoarea",
+   [
+    "numele copilului",
+    "vârsta",
+    "câte sunt"
+   ],
+   "Ce aflăm despre fiecare.",
+   "🐾"
+  ],
+  [
+   "Text: „Mihai locuiește în Cluj, iar Andreea în Iași.” Ce coloană facem?",
+   "orașul",
+   [
+    "vârsta",
+    "sportul",
+    "culoarea"
+   ],
+   "Ce aflăm: unde locuiesc."
+  ],
+  [
+   "Rândul „Sara – 11 ani – baschet” devine propoziția:",
+   "Sara are 11 ani și joacă baschet.",
+   [
+    "Sara, 11, baschet.",
+    "Sara joacă fotbal.",
+    "Sara are 10 ani."
+   ],
+   "Toate informațiile, corect.",
+   "🏀"
+  ],
+  [
+   "Ce înseamnă „a compara” informațiile dintr-un tabel?",
+   "a vedea prin ce se aseamănă și se deosebesc",
+   [
+    "a le copia de mai multe ori pe caiet",
+    "a le șterge pe cele care nu ne plac",
+    "a le citi doar pe cele din titlu"
+   ],
+   "Tabelul ajută la comparat."
+  ],
+  [
+   "În meniul cantinei, rândul „luni”, coloana „desert” scrie „plăcintă”. Ce desert e luni?",
+   "plăcintă",
+   [
+    "clătite",
+    "înghețată",
+    "fructe"
+   ],
+   "Rând + coloană.",
+   "🥧"
+  ],
+  [
+   "Ce cuvânt de legătură arată o ordine în timp?",
+   "apoi",
+   [
+    "iar",
+    "dar",
+    "în schimb"
+   ],
+   "Mai întâi, apoi, la final."
+  ],
+  [
+   "Ce cuvânt de legătură arată o deosebire?",
+   "dar",
+   [
+    "apoi",
+    "mai întâi",
+    "la final"
+   ],
+   "Opoziție."
+  ],
+  [
+   "Într-un tabel, ce citim de sus în jos pentru a compara numerele?",
+   "o coloană",
+   [
+    "un rând",
+    "titlul",
+    "capul de tabel"
+   ],
+   "Coloana pagini: 120, 64, 90."
+  ],
+  [
+   "Într-un tabel, ce citim de la stânga la dreapta pentru a afla tot despre un copil?",
+   "rândul lui",
+   [
+    "o coloană",
+    "titlul",
+    "capul de tabel"
+   ],
+   "Rândul Mariei."
+  ]
+ ],
+ "greu": [
+  [
+   "Care e ordinea corectă a pașilor „din text în tabel”?",
+   "citesc, găsesc rândurile, găsesc coloanele, completez, dau titlu",
+   [
+    "dau titlu, citesc, completez, găsesc rândurile, găsesc coloanele",
+    "completez celulele, apoi citesc textul, apoi dau titlu",
+    "găsesc coloanele fără să citesc, apoi completez, apoi citesc"
+   ],
+   "Cinci pași în ordine."
+  ],
+  [
+   "De ce coloanele tabelului fermei nu sunt „lapte, lână, ouă”?",
+   "acestea sunt răspunsuri, nu ce aflăm",
+   [
+    "sunt cuvinte mult prea scurte",
+    "nu apar deloc în textul despre fermă",
+    "sunt numele unor animale de la fermă"
+   ],
+   "Coloana e întrebarea: „folosul”."
+  ],
+  [
+   "De ce nu scriem „în grajd” la cai?",
+   "textul nu spune unde stau caii",
+   [
+    "caii nu stau niciodată în grajd",
+    "grajdul e doar pentru vaci",
+    "caii stau în coteț"
+   ],
+   "Nu inventăm, punem liniuță."
+  ],
+  [
+   "Care propoziție are o informație inventată, față de tabel (Maria – basme – 120)?",
+   "Maria a citit, într-o săptămână, o carte de basme de 120 de pagini.",
+   [
+    "Maria a citit o carte de basme, de 120 de pagini.",
+    "Cartea de basme a Mariei are 120 de pagini.",
+    "Maria a citit 120 de pagini dintr-o carte de basme."
+   ],
+   "Tabelul nu spune „într-o săptămână”."
+  ],
+  [
+   "Care propoziție a uitat o informație (Tudor – atlas cu animale – 64)?",
+   "Tudor a citit un atlas.",
+   [
+    "Tudor a citit un atlas cu animale, de 64 de pagini.",
+    "Atlasul cu animale citit de Tudor are 64 de pagini.",
+    "Tudor a citit 64 de pagini dintr-un atlas cu animale."
+   ],
+   "Lipsesc „cu animale” și 64."
+  ],
+  [
+   "„Mihai are 3 frați. Ana are 1 frate. Ion nu are frați.” Ce scrii la Ion, coloana „frați”?",
+   "0",
+   [
+    "—",
+    "1",
+    "3"
+   ],
+   "Textul spune clar: nu are frați."
+  ],
+  [
+   "„Mihai are 3 frați. Ana are 1 frate. Ion are o pisică.” Ce scrii la Ion, coloana „frați”?",
+   "—",
+   [
+    "0",
+    "1",
+    "3"
+   ],
+   "Textul nu spune nimic despre frații lui Ion."
+  ],
+  [
+   "Care e diferența dintre „0” și „—” într-un tabel?",
+   "0: textul spune „niciunul”; —: textul nu spune nimic",
+   [
+    "0 și — înseamnă exact același lucru, nimic",
+    "— înseamnă „foarte mulți”, iar 0 „puțini”",
+    "0 înseamnă „nu se știe”, iar — „niciunul”"
+   ],
+   "Atenție la ce spune textul."
+  ],
+  [
+   "Text: „Luni am 4 ore, marți 5, iar miercuri tot 5.” Ce concluzie tragi?",
+   "marți și miercuri am la fel de multe ore",
+   [
+    "luni am cele mai multe ore din săptămână",
+    "miercuri am cele mai puține ore dintre toate",
+    "în fiecare zi am exact 4 ore la școală"
+   ],
+   "Compară coloana."
+  ],
+  [
+   "Tabel: Ana – 8 ani – vioară; Dan – 10 ani – pian. Care text e corect?",
+   "Ana are 8 ani și cântă la vioară, iar Dan are 10 ani și cântă la pian.",
+   [
+    "Ana are 10 ani și cântă la pian, iar Dan are 8 ani și cântă la vioară.",
+    "Ana, 8 ani, vioară, Dan, 10 ani, pian, amândoi cântă.",
+    "Ana și Dan cântă amândoi la pian, în fiecare zi, frumos."
+   ],
+   "Fiecare rând, o propoziție corectă."
+  ],
+  [
+   "Ce cuvânt de legătură e potrivit: „Ana cântă la vioară, ... Dan cântă la pian.”?",
+   "iar",
+   [
+    "deci",
+    "pentru că",
+    "mai întâi"
+   ],
+   "Două informații alături."
+  ],
+  [
+   "Ce cuvânt de legătură e potrivit: „Oile dau lapte, ... găinile nu dau lapte.”?",
+   "dar",
+   [
+    "deci",
+    "mai întâi",
+    "pentru că"
+   ],
+   "Arată o opoziție."
+  ],
+  [
+   "Tabel: 1. Spălăm fructele. 2. Le tăiem. 3. Le punem în bol. Ce text e corect?",
+   "Mai întâi spălăm fructele, apoi le tăiem, la final le punem în bol.",
+   [
+    "Le punem în bol, apoi le spălăm bine, la final le tăiem mărunt.",
+    "Spălăm, tăiem, bol, fructe, apoi, la final, gata, mâncăm.",
+    "Fructele sunt gustoase și sănătoase, mai ales vara, la bunici."
+   ],
+   "Ordinea în timp.",
+   "🍓"
+  ],
+  [
+   "Ce tabel nu are nevoie de coloana „unde stau”?",
+   "tabelul cu cărțile citite",
+   [
+    "tabelul cu animalele fermei",
+    "tabelul cu animalele grădinii zoo",
+    "tabelul cu păsările din curte"
+   ],
+   "Cărțile nu „stau” nicăieri în text."
+  ],
+  [
+   "Un elev scrie în celula „pagini” a Mariei: „multe”. Ce greșește?",
+   "nu scrie numărul exact, 120",
+   [
+    "scrie mult prea mult în celulă",
+    "scrie o liniuță în loc de număr",
+    "scrie o propoziție întreagă"
+   ],
+   "Cifra exactă e în text."
+  ],
+  [
+   "Care rând de tabel corespunde propoziției „Pisica Mița are 3 ani și doarme în coș”?",
+   "Mița – 3 – coș",
+   [
+    "Mița – coș – 3 ani au trecut",
+    "pisică – Mița – doarme",
+    "3 – coș – Mița are"
+   ],
+   "Cuvinte-cheie, la locul lor.",
+   "🐱"
+  ],
+  [
+   "Ce informație NU putem afla din tabelul „Ce am citit în noiembrie”?",
+   "dacă le-au plăcut cărțile",
+   [
+    "cine a citit basme",
+    "câte pagini avea atlasul",
+    "cine a citit cea mai lungă carte"
+   ],
+   "Tabelul nu spune."
+  ],
+  [
+   "Ce informație putem afla din tabelul vârfurilor?",
+   "care vârf e mai înalt decât altul",
+   [
+    "cine a urcat primul pe fiecare vârf",
+    "ce vreme este pe vârfuri chiar azi",
+    "câți turiști urcă zilnic pe vârfuri"
+   ],
+   "Compară înălțimile."
+  ],
+  [
+   "Cu câți metri e mai înalt Moldoveanu (2 544 m) decât Omu (2 505 m)?",
+   "39 m",
+   [
+    "49 m",
+    "139 m",
+    "29 m"
+   ],
+   "2 544 − 2 505 = 39."
+  ],
+  [
+   "Cu câte pagini e mai lungă cartea Mariei (120) decât a lui Tudor (64)?",
+   "56",
+   [
+    "66",
+    "46",
+    "184"
+   ],
+   "120 − 64 = 56."
+  ],
+  [
+   "Câte pagini au citit cei trei colegi împreună (120, 64, 90)?",
+   "274",
+   [
+    "264",
+    "284",
+    "184"
+   ],
+   "120 + 64 + 90 = 274."
+  ],
+  [
+   "Câte animale are bunicul, fără cai (4 vaci, 25 oi, 30 găini)?",
+   "59",
+   [
+    "49",
+    "69",
+    "29"
+   ],
+   "4 + 25 + 30 = 59."
+  ],
+  [
+   "Ce cuvânt-cheie scrii în celulă din „Oile ne dau lână și lapte și stau în țarc” pentru coloana „unde stau”?",
+   "țarc",
+   [
+    "lână",
+    "lapte",
+    "oile"
+   ],
+   "Unde stau."
+  ],
+  [
+   "Când e mai potrivit un tabel decât un text?",
+   "când vrem să comparăm multe informații",
+   [
+    "când scriem o scrisoare lungă bunicii",
+    "când spunem o poveste cu dialog și personaje",
+    "când recităm o poezie la serbarea școlii"
+   ],
+   "Tabelul ordonează."
+  ],
+  [
+   "Când e mai potrivit un text decât un tabel?",
+   "când vrem să povestim, legând ideile",
+   [
+    "când comparăm înălțimile unor vârfuri",
+    "când facem orarul clasei pentru săptămână",
+    "când arătăm clasamentul unui campionat"
+   ],
+   "Textul leagă."
+  ],
+  [
+   "Care afirmație despre capul de tabel e adevărată?",
+   "conține numele coloanelor",
+   [
+    "e ultimul rând al tabelului",
+    "e mereu gol, fără nimic",
+    "conține titlul tabelului"
+   ],
+   "Primul rând."
+  ],
+  [
+   "Care afirmație despre celule e falsă?",
+   "o celulă conține o coloană întreagă",
+   [
+    "celula e o căsuță",
+    "e locul unde se întâlnesc rândul și coloana",
+    "în ea scriem cuvinte-cheie"
+   ],
+   "O celulă e o singură căsuță."
+  ],
+  [
+   "Textul: „Ana are 2 pisici, iar Dan are 1 câine.” Care cap de tabel e potrivit?",
+   "copilul, animalul, câte",
+   [
+    "Ana, Dan, pisici, câine",
+    "pisici, câine, 2, 1",
+    "2, 1, Ana, Dan"
+   ],
+   "Ce aflăm."
+  ],
+  [
+   "Text: „Trenul spre Cluj pleacă la ora 7, iar cel spre Iași, la ora 9.” Ce scrii pe rândul „Iași”?",
+   "Iași – 9",
+   [
+    "Iași – 7",
+    "Cluj – 9",
+    "trenul pleacă"
+   ],
+   "Fiecare informație la locul ei.",
+   "🚉"
+  ],
+  [
+   "Din același tabel, ce concluzie tragi?",
+   "trenul spre Cluj pleacă primul",
+   [
+    "trenul spre Iași pleacă primul",
+    "pleacă împreună",
+    "nu pleacă niciunul"
+   ],
+   "7 e înainte de 9."
+  ],
+  [
+   "Un coleg transformă rândul „Omu – Bucegi – 2 505 m” în „Omu e frumos.” Ce capcană?",
+   "a uitat informațiile și a adăugat o părere",
+   [
+    "a scris telegrafic",
+    "a pus liniuță",
+    "a scris corect"
+   ],
+   "Nimic uitat, nimic inventat."
+  ],
+  [
+   "Un coleg scrie: „Moldoveanu, Făgăraș, 2 544 m.” Ce capcană?",
+   "text telegrafic",
+   [
+    "informație inventată",
+    "propoziție prea lungă",
+    "nicio greșeală"
+   ],
+   "Facem propoziție întreagă."
+  ],
+  [
+   "Care e propoziția corectă din rândul „Moldoveanu – Făgăraș – 2 544 m”?",
+   "Vârful Moldoveanu, din Munții Făgăraș, are 2 544 m.",
+   [
+    "Moldoveanu Făgăraș 2 544.",
+    "Vârful Omu are 2 544 m.",
+    "Moldoveanu e în Bucegi."
+   ],
+   "Toate informațiile, corect."
+  ],
+  [
+   "Câte rânduri are tabelul vârfurilor, fără capul de tabel?",
+   "3",
+   [
+    "2",
+    "4",
+    "5"
+   ],
+   "Trei vârfuri."
+  ],
+  [
+   "Câte coloane are tabelul vârfurilor (vârful, munții, înălțimea)?",
+   "3",
+   [
+    "2",
+    "4",
+    "1"
+   ],
+   "Trei coloane."
+  ],
+  [
+   "De ce informațiile din text nu vin mereu în aceeași ordine?",
+   "autorul le spune cum vrea, tabelul le pune în ordine",
+   [
+    "textul e scris greșit de autor, din neatenție",
+    "tabelul e greșit și trebuie refăcut de la capăt",
+    "informațiile lipsesc din text, deci nu se pot pune"
+   ],
+   "Tabelul le așază la locul lor."
+  ],
+  [
+   "Ce face propoziția de încheiere într-un text făcut din tabel?",
+   "spune o concluzie trasă din tabel",
+   [
+    "adaugă o informație nouă, inventată",
+    "repetă titlul tabelului de trei ori",
+    "schimbă numerele din tabel cu altele"
+   ],
+   "Ex.: Maria a citit cel mai mult."
+  ],
+  [
+   "Clasament: A – 12 puncte, B – 15 puncte, C – 9 puncte. Ce text e corect?",
+   "Echipa B e prima, cu 15 puncte, iar C e ultima, cu 9.",
+   [
+    "Echipa A e prima, cu 15 puncte, iar B e ultima, cu 9.",
+    "B, 15 puncte, C, 9 puncte, A, 12 puncte, gata.",
+    "Echipa C e prima, cu 9 puncte, iar B e ultima, cu 15."
+   ],
+   "Compară punctele."
+  ],
+  [
+   "Text: „Ana are 9 ani. Ea iubește desenul. Victor iubește șahul și are 10 ani.” Ce observi la informațiile despre Victor?",
+   "informațiile vin în altă ordine",
+   [
+    "lipsește numele lui",
+    "lipsește vârsta lui",
+    "lipsește pasiunea lui"
+   ],
+   "Tabelul le pune la locul lor."
+  ],
+  [
+   "Pe rândul lui Victor, în coloana „vârsta”, scrii:",
+   "10",
+   [
+    "9",
+    "șahul",
+    "Victor are 10 ani și iubește șahul"
+   ],
+   "Doar numărul."
+  ],
+  [
+   "Text: „Luni am înot, marți am șah. Joi am înot din nou.” Ce scrii la miercuri?",
+   "—",
+   [
+    "înot",
+    "șah",
+    "0"
+   ],
+   "Textul nu spune nimic despre miercuri."
+  ],
+  [
+   "Text: „La concurs, Ana a luat 9 puncte, Dan 7, iar Ioana 10.” Cine a câștigat?",
+   "Ioana",
+   [
+    "Ana",
+    "Dan",
+    "Ana și Dan"
+   ],
+   "10 e cel mai mare.",
+   "🥇"
+  ],
+  [
+   "Din același tabel (Ana 9, Dan 7, Ioana 10), cine e pe locul al doilea?",
+   "Ana",
+   [
+    "Dan",
+    "Ioana",
+    "nimeni"
+   ],
+   "9 e între 7 și 10."
+  ],
+  [
+   "Câte puncte au strâns împreună Ana, Dan și Ioana (9, 7, 10)?",
+   "26",
+   [
+    "25",
+    "27",
+    "16"
+   ],
+   "9 + 7 + 10 = 26."
+  ],
+  [
+   "Care propoziție de încheiere se potrivește tabelului cu Ana, Dan și Ioana?",
+   "Ioana a câștigat concursul, cu 10 puncte.",
+   [
+    "Dan a câștigat concursul, cu 10 puncte.",
+    "Ana, 9, Dan, 7, Ioana, 10.",
+    "Concursul a fost greu și lung."
+   ],
+   "Concluzia corectă."
+  ],
+  [
+   "Care propoziție de început se potrivește tabelului cu Ana, Dan și Ioana?",
+   "La concursul de matematică au participat trei copii.",
+   [
+    "Ioana are cele mai multe puncte.",
+    "Ana – 9 – Dan – 7.",
+    "Pisica Ioanei e albă."
+   ],
+   "Anunță tema."
+  ],
+  [
+   "Tabel: vineri – teatru; sâmbătă – muzeu; duminică – parc. Ce text folosește bine cuvintele de legătură?",
+   "Vineri mergem la teatru, apoi sâmbătă la muzeu, iar la final, duminică, în parc.",
+   [
+    "Vineri, teatru, sâmbătă, muzeu, duminică, parc.",
+    "Mergem la teatru, deci la muzeu, pentru că la parc.",
+    "Duminică mergem la teatru, apoi vineri la parc."
+   ],
+   "Ordinea în timp."
+  ],
+  [
+   "Ce informație e inventată în: „Vineri mergem la teatru cu bunica, apoi sâmbătă la muzeu.”?",
+   "cu bunica",
+   [
+    "vineri",
+    "la teatru",
+    "sâmbătă la muzeu"
+   ],
+   "Tabelul nu spune cu cine."
+  ],
+  [
+   "Text: „Ursul cântărește 300 kg, lupul 40 kg, vulpea 8 kg.” Ce titlu se potrivește tabelului?",
+   "Greutatea unor animale sălbatice",
+   [
+    "Animalele de la ferma bunicului",
+    "Ce am citit în noiembrie",
+    "Orarul clasei"
+   ],
+   "Despre ce e tabelul.",
+   "🐻"
+  ],
+  [
+   "Din tabelul cu ursul (300 kg), lupul (40 kg), vulpea (8 kg), ce concluzie e corectă?",
+   "Ursul e cel mai greu dintre cele trei.",
+   [
+    "Vulpea e cea mai grea dintre cele trei.",
+    "Lupul e mai greu decât ursul.",
+    "Toate cântăresc la fel de mult."
+   ],
+   "Compară coloana."
+  ],
+  [
+   "Cu câte kg e mai greu lupul (40 kg) decât vulpea (8 kg)?",
+   "32",
+   [
+    "48",
+    "22",
+    "12"
+   ],
+   "40 − 8 = 32."
+  ],
+  [
+   "Un coleg face tabelul fermei cu coloanele „vaci, oi, găini”. Ce a greșit?",
+   "a pus pe coloane ce trebuia pe rânduri",
+   [
+    "a uitat titlul tabelului",
+    "a pus prea puține coloane",
+    "nimic, e corect"
+   ],
+   "Despre cine e vorba = rânduri."
+  ],
+  [
+   "Ce faci dacă în text o informație apare de două ori, la fel?",
+   "o scrii o singură dată în celulă",
+   [
+    "o scrii de două ori în aceeași celulă",
+    "faci o coloană nouă",
+    "pui o liniuță"
+   ],
+   "Nu repetăm."
+  ],
+  [
+   "Text: „Copiii au plantat 12 lalele, 8 trandafiri și 5 crini.” Câte flori au plantat în total?",
+   "25",
+   [
+    "20",
+    "24",
+    "30"
+   ],
+   "12 + 8 + 5 = 25.",
+   "🌷"
+  ],
+  [
+   "Care e cel mai bun cap de tabel pentru textul cu lalelele?",
+   "floarea – câte",
+   [
+    "lalele – 12",
+    "copiii – flori",
+    "12 – 8 – 5"
+   ],
+   "Ce aflăm despre fiecare floare."
+  ],
+  [
+   "Tabel: Radu – 1,40 m; Ana – 1,35 m; Matei – 1,45 m. Cine e cel mai scund?",
+   "Ana",
+   [
+    "Radu",
+    "Matei",
+    "toți la fel"
+   ],
+   "1,35 e cel mai mic."
+  ],
+  [
+   "Ce informație NU poate apărea într-un text scris corect din tabelul „Radu – 1,40 m”?",
+   "Radu e cel mai bun la fotbal.",
+   [
+    "Radu are 1,40 m.",
+    "Radu măsoară 1,40 m.",
+    "Înălțimea lui Radu e 1,40 m."
+   ],
+   "Nu e în tabel."
+  ]
+ ]
+}

@@ -1,0 +1,1848 @@
+{
+ "id": "3-matematica-compunere-probleme",
+ "titlu": "Compunem și transformăm probleme",
+ "clasa": 3,
+ "materie": "matematica",
+ "usor": [
+  [
+   "Ana a primit 8 timbre și acum are 67 de timbre. Câte timbre avea la început?",
+   "59",
+   [
+    "75",
+    "8",
+    "69"
+   ],
+   "Problema inversă: 67 − 8 = 59.",
+   "📮"
+  ],
+  [
+   "Daria are 40 de mere, Elena are 23 de mere. Câte mere au împreună?",
+   "63",
+   [
+    "17",
+    "73",
+    "62"
+   ],
+   "Împreună: 40 + 23 = 63.",
+   "🍎"
+  ],
+  [
+   "Vlad are 8 bile, iar Tudor cu 3 mai multe. Câte bile are Tudor?",
+   "11",
+   [
+    "24",
+    "8",
+    "12"
+   ],
+   "Cu 3 mai multe: 8 + 3 = 11.",
+   "🔵"
+  ],
+  [
+   "„Luca are 22 de lei, primește 22 de lei și cheltuie 18 lei.” Ce exercițiu se potrivește?",
+   "22 + 22 − 18",
+   [
+    "22 − 22 + 18",
+    "22 + 22 + 18",
+    "22 × 22 − 18"
+   ],
+   "Primește: adunăm; cheltuie: scădem.",
+   "💰"
+  ],
+  [
+   "Matei a primit 16 timbre și acum are 41 de timbre. Câte timbre avea la început?",
+   "25",
+   [
+    "57",
+    "16",
+    "35"
+   ],
+   "Problema inversă: 41 − 16 = 25.",
+   "📮"
+  ],
+  [
+   "„Radu are 45 de lei, primește 29 de lei și cheltuie 41 de lei.” Ce exercițiu se potrivește?",
+   "45 + 29 − 41",
+   [
+    "45 − 29 + 41",
+    "45 + 29 + 41",
+    "45 × 29 − 41"
+   ],
+   "Primește: adunăm; cheltuie: scădem.",
+   "💰"
+  ],
+  [
+   "Maria are 39 de mere, Vlad are 29 de mere. Cu câte mere are Maria mai multe?",
+   "10",
+   [
+    "68",
+    "20",
+    "11"
+   ],
+   "Cu câte mai multe: 39 − 29 = 10.",
+   "🍎"
+  ],
+  [
+   "Ana are 12 nuci, Dan 7. Ce întrebare se rezolvă prin adunare?",
+   "Câte au împreună?",
+   [
+    "Cu câte are Ana mai multe?",
+    "Cu câte are Dan mai puține?",
+    "Cine are mai puține?"
+   ],
+   "Împreună: 12 + 7.",
+   "🌰"
+  ],
+  [
+   "Problema inversă pentru 5 × 2 = 10 se rezolvă prin…",
+   "împărțire",
+   [
+    "adunare",
+    "scădere",
+    "înmulțire"
+   ],
+   "Operația inversă desface ce a făcut prima.",
+   "🔄"
+  ],
+  [
+   "Adevărat sau fals? O problemă poate să nu aibă nicio întrebare.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Fără întrebare avem doar o poveste.",
+   "❓"
+  ],
+  [
+   "Elena are 32 de mere, Irina are 16 mere. Câte mere au împreună?",
+   "48",
+   [
+    "16",
+    "58",
+    "47"
+   ],
+   "Împreună: 32 + 16 = 48.",
+   "🍎"
+  ],
+  [
+   "Sofia are 4 bile, iar Andrei de 2 ori mai multe. Câte bile are Andrei?",
+   "8",
+   [
+    "6",
+    "4",
+    "10"
+   ],
+   "De 2 ori mai multe: 4 × 2 = 8.",
+   "🔵"
+  ],
+  [
+   "Datele unei probleme sunt…",
+   "numerele cunoscute",
+   [
+    "răspunsul",
+    "întrebarea",
+    "titlul"
+   ],
+   "Datele sunt ce știm.",
+   "🔢"
+  ],
+  [
+   "Un text cu date, dar fără întrebare, este…",
+   "o poveste",
+   [
+    "o problemă",
+    "un exercițiu",
+    "o rezolvare"
+   ],
+   "Problema are nevoie de întrebare.",
+   "📖"
+  ],
+  [
+   "Problema inversă pentru 12 − 4 = 8 se rezolvă prin…",
+   "adunare",
+   [
+    "scădere",
+    "înmulțire",
+    "împărțire"
+   ],
+   "Operația inversă desface ce a făcut prima.",
+   "🔄"
+  ],
+  [
+   "„Sofia are 41 de lei, primește 25 de lei și cheltuie 20 de lei.” Ce exercițiu se potrivește?",
+   "41 + 25 − 20",
+   [
+    "41 − 25 + 20",
+    "41 + 25 + 20",
+    "41 × 25 − 20"
+   ],
+   "Primește: adunăm; cheltuie: scădem.",
+   "💰"
+  ],
+  [
+   "Tudor a primit 12 timbre și acum are 44 de timbre. Câte timbre avea la început?",
+   "32",
+   [
+    "56",
+    "12",
+    "42"
+   ],
+   "Problema inversă: 44 − 12 = 32.",
+   "📮"
+  ],
+  [
+   "Problema inversă pentru 5 + 3 = 8 se rezolvă prin…",
+   "scădere",
+   [
+    "adunare",
+    "înmulțire",
+    "împărțire"
+   ],
+   "Operația inversă desface ce a făcut prima.",
+   "🔄"
+  ],
+  [
+   "Irina are 8 bile, iar Maria cu 5 mai multe. Câte bile are Maria?",
+   "13",
+   [
+    "40",
+    "8",
+    "14"
+   ],
+   "Cu 5 mai multe: 8 + 5 = 13.",
+   "🔵"
+  ],
+  [
+   "Ce lipsește? „Tata a cumpărat 5 kg de mere și 3 kg de pere.”",
+   "întrebarea",
+   [
+    "datele",
+    "numerele",
+    "fructele"
+   ],
+   "Avem datele, dar nu știm ce aflăm.",
+   "❓"
+  ],
+  [
+   "Problema inversă pentru 7 × 2 = 14 se rezolvă prin…",
+   "împărțire",
+   [
+    "adunare",
+    "scădere",
+    "înmulțire"
+   ],
+   "Operația inversă desface ce a făcut prima.",
+   "🔄"
+  ],
+  [
+   "Matei are 7 bile, iar Vlad de 4 ori mai multe. Câte bile are Vlad?",
+   "28",
+   [
+    "11",
+    "7",
+    "32"
+   ],
+   "De 4 ori mai multe: 7 × 4 = 28.",
+   "🔵"
+  ],
+  [
+   "Problema inversă pentru 10 + 5 = 15 se rezolvă prin…",
+   "scădere",
+   [
+    "adunare",
+    "înmulțire",
+    "împărțire"
+   ],
+   "15 − 5 = 10.",
+   "🔄"
+  ],
+  [
+   "„Maria are 37 de lei, primește 19 lei și cheltuie 26 de lei.” Ce exercițiu se potrivește?",
+   "37 + 19 − 26",
+   [
+    "37 − 19 + 26",
+    "37 + 19 + 26",
+    "37 × 19 − 26"
+   ],
+   "Primește: adunăm; cheltuie: scădem.",
+   "💰"
+  ],
+  [
+   "Problema inversă pentru 4 + 3 = 7 se rezolvă prin…",
+   "scădere",
+   [
+    "adunare",
+    "înmulțire",
+    "împărțire"
+   ],
+   "Operația inversă desface ce a făcut prima.",
+   "🔄"
+  ],
+  [
+   "Maria are 18 mere, Bianca are 11 mere. Cu câte mere are Maria mai multe?",
+   "7",
+   [
+    "29",
+    "17",
+    "8"
+   ],
+   "Cu câte mai multe: 18 − 11 = 7.",
+   "🍎"
+  ],
+  [
+   "Daria are 8 bile, iar Ana de 2 ori mai multe. Câte bile are Ana?",
+   "16",
+   [
+    "10",
+    "8",
+    "18"
+   ],
+   "De 2 ori mai multe: 8 × 2 = 16.",
+   "🔵"
+  ],
+  [
+   "Vlad a primit 35 de timbre și acum are 93 de timbre. Câte timbre avea la început?",
+   "58",
+   [
+    "128",
+    "35",
+    "68"
+   ],
+   "Problema inversă: 93 − 35 = 58.",
+   "📮"
+  ],
+  [
+   "Maria a primit 36 de timbre și acum are 75 de timbre. Câte timbre avea la început?",
+   "39",
+   [
+    "111",
+    "36",
+    "49"
+   ],
+   "Problema inversă: 75 − 36 = 39.",
+   "📮"
+  ],
+  [
+   "Problema inversă pentru 35 : 5 = 7 se rezolvă prin…",
+   "înmulțire",
+   [
+    "adunare",
+    "scădere",
+    "împărțire"
+   ],
+   "Operația inversă desface ce a făcut prima.",
+   "🔄"
+  ],
+  [
+   "Sofia are 10 bile, iar Ioana cu 3 mai multe. Câte bile are Ioana?",
+   "13",
+   [
+    "30",
+    "10",
+    "14"
+   ],
+   "Cu 3 mai multe: 10 + 3 = 13.",
+   "🔵"
+  ],
+  [
+   "Mihai are 6 bile, iar Elena de 4 ori mai multe. Câte bile are Elena?",
+   "24",
+   [
+    "10",
+    "6",
+    "28"
+   ],
+   "De 4 ori mai multe: 6 × 4 = 24.",
+   "🔵"
+  ],
+  [
+   "Ana are 39 de mere, Tudor are 6 mere. Cu câte mere are Ana mai multe?",
+   "33",
+   [
+    "45",
+    "43",
+    "34"
+   ],
+   "Cu câte mai multe: 39 − 6 = 33.",
+   "🍎"
+  ],
+  [
+   "Dan are 4 bile, Ion cu 3 mai multe. Câte are Ion?",
+   "7",
+   [
+    "12",
+    "1",
+    "43"
+   ],
+   "4 + 3 = 7.",
+   "🔵"
+  ],
+  [
+   "Vlad are 8 bile, iar Elena cu 3 mai multe. Câte bile are Elena?",
+   "11",
+   [
+    "24",
+    "8",
+    "12"
+   ],
+   "Cu 3 mai multe: 8 + 3 = 11.",
+   "🔵"
+  ],
+  [
+   "„Matei are 34 de lei, primește 12 lei și cheltuie 31 de lei.” Ce exercițiu se potrivește?",
+   "34 + 12 − 31",
+   [
+    "34 − 12 + 31",
+    "34 + 12 + 31",
+    "34 × 12 − 31"
+   ],
+   "Primește: adunăm; cheltuie: scădem.",
+   "💰"
+  ],
+  [
+   "Elena are 17 mere, Ioana are 15 mere. Cu câte mere are Elena mai multe?",
+   "2",
+   [
+    "32",
+    "12",
+    "3"
+   ],
+   "Cu câte mai multe: 17 − 15 = 2.",
+   "🍎"
+  ],
+  [
+   "📦 3 cutii cu câte 8 creioane. Se pierd 5. Ce exercițiu?",
+   "3 × 8 − 5",
+   [
+    "3 + 8 − 5",
+    "3 × 8 + 5",
+    "3 × 5 − 8"
+   ],
+   "3 × 8 = 24; 24 − 5 = 19.",
+   "📦"
+  ],
+  [
+   "Adevărat sau fals? Putem compune o problemă pornind de la un exercițiu.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "De exemplu, 4 × 12 − 10 devine o poveste cu prăjituri.",
+   "✍️"
+  ],
+  [
+   "Sofia a primit 5 timbre și acum are 48 de timbre. Câte timbre avea la început?",
+   "43",
+   [
+    "53",
+    "5",
+    "42"
+   ],
+   "Problema inversă: 48 − 5 = 43.",
+   "📮"
+  ],
+  [
+   "„Bianca are 44 de lei, primește 29 de lei și cheltuie 41 de lei.” Ce exercițiu se potrivește?",
+   "44 + 29 − 41",
+   [
+    "44 − 29 + 41",
+    "44 + 29 + 41",
+    "44 × 29 − 41"
+   ],
+   "Primește: adunăm; cheltuie: scădem.",
+   "💰"
+  ],
+  [
+   "Radu are 9 bile, iar Vlad de 4 ori mai multe. Câte bile are Vlad?",
+   "36",
+   [
+    "13",
+    "9",
+    "40"
+   ],
+   "De 4 ori mai multe: 9 × 4 = 36.",
+   "🔵"
+  ],
+  [
+   "Maria a primit 38 de timbre și acum are 57 de timbre. Câte timbre avea la început?",
+   "19",
+   [
+    "95",
+    "38",
+    "29"
+   ],
+   "Problema inversă: 57 − 38 = 19.",
+   "📮"
+  ],
+  [
+   "Sofia a primit 6 timbre și acum are 32 de timbre. Câte timbre avea la început?",
+   "26",
+   [
+    "38",
+    "6",
+    "36"
+   ],
+   "Problema inversă: 32 − 6 = 26.",
+   "📮"
+  ],
+  [
+   "La aceleași date putem pune…",
+   "întrebări diferite",
+   [
+    "o singură întrebare",
+    "niciun număr",
+    "doar adunări"
+   ],
+   "Fiecare întrebare face altă problemă.",
+   "❓"
+  ],
+  [
+   "Mihai are 10 mere, Radu are 4 mere. Câte mere au împreună?",
+   "14",
+   [
+    "6",
+    "24",
+    "13"
+   ],
+   "Împreună: 10 + 4 = 14.",
+   "🍎"
+  ],
+  [
+   "„Sofia are 41 de lei, primește 7 lei și cheltuie 46 de lei.” Ce exercițiu se potrivește?",
+   "41 + 7 − 46",
+   [
+    "41 − 7 + 46",
+    "41 + 7 + 46",
+    "41 × 7 − 46"
+   ],
+   "Primește: adunăm; cheltuie: scădem.",
+   "💰"
+  ],
+  [
+   "Bianca are 25 de mere, Ion are 17 mere. Cu câte mere are Bianca mai multe?",
+   "8",
+   [
+    "42",
+    "18",
+    "9"
+   ],
+   "Cu câte mai multe: 25 − 17 = 8.",
+   "🍎"
+  ],
+  [
+   "„Ioana are 33 de lei, primește 24 de lei și cheltuie 42 de lei.” Ce exercițiu se potrivește?",
+   "33 + 24 − 42",
+   [
+    "33 − 24 + 42",
+    "33 + 24 + 42",
+    "33 × 24 − 42"
+   ],
+   "Primește: adunăm; cheltuie: scădem.",
+   "💰"
+  ],
+  [
+   "Ana are 33 de mere, Ion are 12 mere. Cu câte mere are Ana mai multe?",
+   "21",
+   [
+    "45",
+    "31",
+    "22"
+   ],
+   "Cu câte mai multe: 33 − 12 = 21.",
+   "🍎"
+  ],
+  [
+   "„Ana are 46 de lei, primește 16 lei și cheltuie 53 de lei.” Ce exercițiu se potrivește?",
+   "46 + 16 − 53",
+   [
+    "46 − 16 + 53",
+    "46 + 16 + 53",
+    "46 × 16 − 53"
+   ],
+   "Primește: adunăm; cheltuie: scădem.",
+   "💰"
+  ],
+  [
+   "Dan are 4 bile, Ion de 3 ori mai multe. Câte are Ion?",
+   "12",
+   [
+    "7",
+    "1",
+    "43"
+   ],
+   "4 × 3 = 12.",
+   "🔵"
+  ],
+  [
+   "Matei are 36 de mere, Daria are 34 de mere. Câte mere au împreună?",
+   "70",
+   [
+    "2",
+    "80",
+    "69"
+   ],
+   "Împreună: 36 + 34 = 70.",
+   "🍎"
+  ],
+  [
+   "O problemă are date, o legătură între ele și…",
+   "o întrebare",
+   [
+    "un desen",
+    "un titlu",
+    "o poezie"
+   ],
+   "Fără întrebare nu avem problemă.",
+   "❓"
+  ],
+  [
+   "Mihai a primit 26 de timbre și acum are 76 de timbre. Câte timbre avea la început?",
+   "50",
+   [
+    "102",
+    "26",
+    "60"
+   ],
+   "Problema inversă: 76 − 26 = 50.",
+   "📮"
+  ],
+  [
+   "Ana are 12 nuci, Dan 7. Ce întrebare se rezolvă prin scădere?",
+   "Cu câte mai multe?",
+   [
+    "Câte au împreună?",
+    "Câte nuci au în total?",
+    "Câte au cei doi?"
+   ],
+   "Cu câte mai multe: 12 − 7.",
+   "🌰"
+  ]
+ ],
+ "normal": [
+  [
+   "Mihai a primit 29 de timbre și acum are 73 de timbre. Câte timbre avea la început?",
+   "44",
+   [
+    "102",
+    "29",
+    "54"
+   ],
+   "Problema inversă: 73 − 29 = 44.",
+   "📮"
+  ],
+  [
+   "Vlad are 4 bile, iar Ioana de 4 ori mai multe. Câte bile are Ioana?",
+   "16",
+   [
+    "8",
+    "4",
+    "20"
+   ],
+   "De 4 ori mai multe: 4 × 4 = 16.",
+   "🔵"
+  ],
+  [
+   "Ion are 35 de timbre după ce a primit 15. Ce exercițiu află câte avea la început?",
+   "35 − 15",
+   [
+    "35 + 15",
+    "35 × 15",
+    "15 − 35"
+   ],
+   "Problema inversă: scădem ce a primit.",
+   "📮"
+  ],
+  [
+   "Matei are 7 bile, iar Radu de 5 ori mai multe. Câte bile are Radu?",
+   "35",
+   [
+    "12",
+    "7",
+    "40"
+   ],
+   "De 5 ori mai multe: 7 × 5 = 35.",
+   "🔵"
+  ],
+  [
+   "Bianca a primit 12 timbre și acum are 46 de timbre. Câte timbre avea la început?",
+   "34",
+   [
+    "58",
+    "12",
+    "44"
+   ],
+   "Problema inversă: 46 − 12 = 34.",
+   "📮"
+  ],
+  [
+   "„8 cutii cu câte 10 nuci. Se pierd 15.” Ce exercițiu se potrivește?",
+   "8 × 10 − 15",
+   [
+    "8 + 10 − 15",
+    "8 × 10 + 15",
+    "10 × 15 − 8"
+   ],
+   "Întâi 8 × 10, apoi scădem 15.",
+   "🌰"
+  ],
+  [
+   "„9 cutii cu câte 6 nuci. Se pierd 20.” Ce exercițiu se potrivește?",
+   "9 × 6 − 20",
+   [
+    "9 + 6 − 20",
+    "9 × 6 + 20",
+    "6 × 20 − 9"
+   ],
+   "Întâi 9 × 6, apoi scădem 20.",
+   "🌰"
+  ],
+  [
+   "Problema: „4 pungi cu câte 5 timbre”. Schimbăm 5 cu 8. Câte timbre sunt acum în total?",
+   "32",
+   [
+    "20",
+    "12",
+    "36"
+   ],
+   "Noul exercițiu: 4 × 8 = 32.",
+   "📮"
+  ],
+  [
+   "Bianca a dat 19 nuci și i-au rămas 62 de nuci. Câte nuci avea la început?",
+   "81",
+   [
+    "43",
+    "19",
+    "71"
+   ],
+   "Problema inversă: 62 + 19 = 81.",
+   "🌰"
+  ],
+  [
+   "„5 cutii cu câte 3 mere. Se pierd 3.” Ce exercițiu se potrivește?",
+   "5 × 3 − 3",
+   [
+    "5 + 3 − 3",
+    "5 × 3 + 3",
+    "3 × 3 − 5"
+   ],
+   "Întâi 5 × 3, apoi scădem 3.",
+   "🍎"
+  ],
+  [
+   "7 cutii egale au împreună 28 de creioane. Câte creioane sunt într-o cutie?",
+   "4",
+   [
+    "21",
+    "35",
+    "5"
+   ],
+   "Problema inversă a înmulțirii: 28 : 7 = 4.",
+   "📦"
+  ],
+  [
+   "„6 cutii cu câte 9 castane. Se pierd 18.” Ce exercițiu se potrivește?",
+   "6 × 9 − 18",
+   [
+    "6 + 9 − 18",
+    "6 × 9 + 18",
+    "9 × 18 − 6"
+   ],
+   "Întâi 6 × 9, apoi scădem 18.",
+   "🌰"
+  ],
+  [
+   "Maria are 6 cărți, Ioana de 3 ori mai multe. Ce schimbăm ca răspunsul să fie 8?",
+   "cu două mai multe",
+   [
+    "de două ori mai multe",
+    "cu trei mai multe",
+    "de trei ori mai puține"
+   ],
+   "6 + 2 = 8.",
+   "📚"
+  ],
+  [
+   "Ce exercițiu se potrivește? „Într-un autobuz sunt 30 de oameni. Urcă 8, coboară 5.”",
+   "30 + 8 − 5",
+   [
+    "30 − 8 + 5",
+    "30 + 8 + 5",
+    "30 − 8 − 5"
+   ],
+   "Urcă: adunăm; coboară: scădem.",
+   "🚌"
+  ],
+  [
+   "Elena a primit 6 timbre și acum are 23 de timbre. Câte timbre avea la început?",
+   "17",
+   [
+    "29",
+    "6",
+    "27"
+   ],
+   "Problema inversă: 23 − 6 = 17.",
+   "📮"
+  ],
+  [
+   "Tudor a dat 21 de nuci și i-au rămas 38 de nuci. Câte nuci avea la început?",
+   "59",
+   [
+    "17",
+    "21",
+    "49"
+   ],
+   "Problema inversă: 38 + 21 = 59.",
+   "🌰"
+  ],
+  [
+   "Problema: „3 pungi cu câte 5 castane”. Schimbăm 5 cu 6. Câte castane sunt acum în total?",
+   "18",
+   [
+    "15",
+    "9",
+    "21"
+   ],
+   "Noul exercițiu: 3 × 6 = 18.",
+   "🌰"
+  ],
+  [
+   "Sofia a dat 21 de nuci și i-au rămas 44 de nuci. Câte nuci avea la început?",
+   "65",
+   [
+    "23",
+    "21",
+    "55"
+   ],
+   "Problema inversă: 44 + 21 = 65.",
+   "🌰"
+  ],
+  [
+   "Ana a primit 40 de timbre și acum are 80 de timbre. Câte timbre avea la început?",
+   "40",
+   [
+    "120",
+    "50",
+    "39"
+   ],
+   "Problema inversă: 80 − 40 = 40.",
+   "📮"
+  ],
+  [
+   "8 cutii egale au împreună 24 de creioane. Câte creioane sunt într-o cutie?",
+   "3",
+   [
+    "16",
+    "32",
+    "4"
+   ],
+   "Problema inversă a înmulțirii: 24 : 8 = 3.",
+   "📦"
+  ],
+  [
+   "Ion are 8 bile, iar Mihai de 2 ori mai multe. Câte bile are Mihai?",
+   "16",
+   [
+    "10",
+    "8",
+    "18"
+   ],
+   "De 2 ori mai multe: 8 × 2 = 16.",
+   "🔵"
+  ],
+  [
+   "Vlad are 9 bile, iar Tudor cu 3 mai multe. Câte bile are Tudor?",
+   "12",
+   [
+    "27",
+    "9",
+    "13"
+   ],
+   "Cu 3 mai multe: 9 + 3 = 12.",
+   "🔵"
+  ],
+  [
+   "Maria are 5 bile, iar Ion cu 4 mai multe. Câte bile are Ion?",
+   "9",
+   [
+    "20",
+    "5",
+    "10"
+   ],
+   "Cu 4 mai multe: 5 + 4 = 9.",
+   "🔵"
+  ],
+  [
+   "Daria a dat 22 de nuci și i-au rămas 49 de nuci. Câte nuci avea la început?",
+   "71",
+   [
+    "27",
+    "22",
+    "61"
+   ],
+   "Problema inversă: 49 + 22 = 71.",
+   "🌰"
+  ],
+  [
+   "„4 cutii cu câte 3 cărți. Se pierd 7.” Ce exercițiu se potrivește?",
+   "4 × 3 − 7",
+   [
+    "4 + 3 − 7",
+    "4 × 3 + 7",
+    "3 × 7 − 4"
+   ],
+   "Întâi 4 × 3, apoi scădem 7.",
+   "📚"
+  ],
+  [
+   "O problemă de înmulțire „5 pungi cu câte 6 mere” devine problemă de împărțire dacă întrebăm…",
+   "câte mere sunt într-o pungă",
+   [
+    "câte mere sunt în total",
+    "câte pungi sunt",
+    "cât costă un măr"
+   ],
+   "Știm totalul 30 și 5 pungi: 30 : 5 = 6.",
+   "🔄"
+  ],
+  [
+   "Maria are 6 cărți, Ioana cu 3 mai multe. Ce schimbăm ca răspunsul să fie 18?",
+   "de trei ori mai multe",
+   [
+    "cu trei mai puține",
+    "cu șase mai multe",
+    "de două ori mai multe"
+   ],
+   "6 × 3 = 18.",
+   "📚"
+  ],
+  [
+   "Ion are 6 bile, iar Vlad cu 2 mai multe. Câte bile are Vlad?",
+   "8",
+   [
+    "12",
+    "6",
+    "9"
+   ],
+   "Cu 2 mai multe: 6 + 2 = 8.",
+   "🔵"
+  ],
+  [
+   "Vlad are 3 bile, iar Matei de 2 ori mai multe. Câte bile are Matei?",
+   "6",
+   [
+    "5",
+    "3",
+    "8"
+   ],
+   "De 2 ori mai multe: 3 × 2 = 6.",
+   "🔵"
+  ],
+  [
+   "Problema: „3 pungi cu câte 6 flori”. Schimbăm 6 cu 9. Câte flori sunt acum în total?",
+   "27",
+   [
+    "18",
+    "12",
+    "30"
+   ],
+   "Noul exercițiu: 3 × 9 = 27.",
+   "🌷"
+  ],
+  [
+   "Problema: „6 pungi cu câte 7 cărți”. Schimbăm 7 cu 10. Câte cărți sunt acum în total?",
+   "60",
+   [
+    "42",
+    "16",
+    "66"
+   ],
+   "Noul exercițiu: 6 × 10 = 60.",
+   "📚"
+  ],
+  [
+   "Se potrivește povestea „4 rânduri cu câte 12 prăjituri, s-au mâncat 10” cu 4 × 12 − 10?",
+   "da",
+   [
+    "nu"
+   ],
+   "4 × 12 = 48; 48 − 10 = 38 de prăjituri.",
+   "🧁"
+  ],
+  [
+   "Ana are un segment de 20 de lei, Ion are 3 segmente la fel. Ion are față de Ana…",
+   "de trei ori mai mult",
+   [
+    "cu trei mai mult",
+    "cu 20 mai mult",
+    "de două ori mai mult"
+   ],
+   "3 segmente egale cu al Anei.",
+   "📏"
+  ],
+  [
+   "Tudor a primit 33 de timbre și acum are 53 de timbre. Câte timbre avea la început?",
+   "20",
+   [
+    "86",
+    "33",
+    "30"
+   ],
+   "Problema inversă: 53 − 33 = 20.",
+   "📮"
+  ],
+  [
+   "„2 cutii cu câte 8 flori. Se pierd 15.” Ce exercițiu se potrivește?",
+   "2 × 8 − 15",
+   [
+    "2 + 8 − 15",
+    "2 × 8 + 15",
+    "8 × 15 − 2"
+   ],
+   "Întâi 2 × 8, apoi scădem 15.",
+   "🌷"
+  ],
+  [
+   "Bianca a dat 9 nuci și i-au rămas 44 de nuci. Câte nuci avea la început?",
+   "53",
+   [
+    "35",
+    "9",
+    "43"
+   ],
+   "Problema inversă: 44 + 9 = 53.",
+   "🌰"
+  ],
+  [
+   "Ion a primit 20 de timbre și acum are 67 de timbre. Câte timbre avea la început?",
+   "47",
+   [
+    "87",
+    "20",
+    "57"
+   ],
+   "Problema inversă: 67 − 20 = 47.",
+   "📮"
+  ],
+  [
+   "8 cutii egale au împreună 64 de creioane. Câte creioane sunt într-o cutie?",
+   "8",
+   [
+    "56",
+    "72",
+    "9"
+   ],
+   "Problema inversă a înmulțirii: 64 : 8 = 8.",
+   "📦"
+  ],
+  [
+   "„6 cutii cu câte 4 flori. Se pierd 13.” Ce exercițiu se potrivește?",
+   "6 × 4 − 13",
+   [
+    "6 + 4 − 13",
+    "6 × 4 + 13",
+    "4 × 13 − 6"
+   ],
+   "Întâi 6 × 4, apoi scădem 13.",
+   "🌷"
+  ],
+  [
+   "Radu a primit 33 de timbre și acum are 66 de timbre. Câte timbre avea la început?",
+   "33",
+   [
+    "99",
+    "43",
+    "32"
+   ],
+   "Problema inversă: 66 − 33 = 33.",
+   "📮"
+  ],
+  [
+   "Elena a dat 17 nuci și i-au rămas 73 de nuci. Câte nuci avea la început?",
+   "90",
+   [
+    "56",
+    "17",
+    "80"
+   ],
+   "Problema inversă: 73 + 17 = 90.",
+   "🌰"
+  ],
+  [
+   "2 cutii egale au împreună 20 de creioane. Câte creioane sunt într-o cutie?",
+   "10",
+   [
+    "18",
+    "22",
+    "11"
+   ],
+   "Problema inversă a înmulțirii: 20 : 2 = 10.",
+   "📦"
+  ],
+  [
+   "Problema: „3 pungi cu câte 5 jucării”. Schimbăm 5 cu 6. Câte jucării sunt acum în total?",
+   "18",
+   [
+    "15",
+    "9",
+    "21"
+   ],
+   "Noul exercițiu: 3 × 6 = 18.",
+   "🧸"
+  ],
+  [
+   "Adevărat sau fals? Dacă schimbăm întrebarea unei probleme, se poate schimba și operația.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "„Câte împreună?” cere adunare; „cu câte mai mult?” cere scădere.",
+   "🔄"
+  ],
+  [
+   "2 cutii egale au împreună 6 creioane. Câte creioane sunt într-o cutie?",
+   "3",
+   [
+    "4",
+    "8",
+    "2"
+   ],
+   "Problema inversă a înmulțirii: 6 : 2 = 3.",
+   "📦"
+  ],
+  [
+   "Ce exercițiu se potrivește? „6 copii primesc câte 4 mere, apoi fiecare mai primește 1.”",
+   "6 × (4 + 1)",
+   [
+    "6 × 4 + 1",
+    "6 + 4 + 1",
+    "(6 + 4) × 1"
+   ],
+   "Fiecare are 5 mere: 6 × 5 = 30.",
+   "🍎"
+  ],
+  [
+   "Problema: „6 pungi cu câte 3 castane”. Schimbăm 3 cu 4. Câte castane sunt acum în total?",
+   "24",
+   [
+    "18",
+    "10",
+    "30"
+   ],
+   "Noul exercițiu: 6 × 4 = 24.",
+   "🌰"
+  ],
+  [
+   "Problema: „2 pungi cu câte 4 cărți”. Schimbăm 4 cu 5. Câte cărți sunt acum în total?",
+   "10",
+   [
+    "8",
+    "7",
+    "12"
+   ],
+   "Noul exercițiu: 2 × 5 = 10.",
+   "📚"
+  ],
+  [
+   "Adevărat sau fals? Problema inversă a unei înmulțiri se rezolvă tot prin înmulțire.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Se rezolvă prin împărțire.",
+   "🔄"
+  ],
+  [
+   "Andrei a dat 9 nuci și i-au rămas 65 de nuci. Câte nuci avea la început?",
+   "74",
+   [
+    "56",
+    "9",
+    "64"
+   ],
+   "Problema inversă: 65 + 9 = 74.",
+   "🌰"
+  ],
+  [
+   "3 cutii egale au împreună 15 creioane. Câte creioane sunt într-o cutie?",
+   "5",
+   [
+    "12",
+    "18",
+    "6"
+   ],
+   "Problema inversă a înmulțirii: 15 : 3 = 5.",
+   "📦"
+  ],
+  [
+   "Maria a dat 5 nuci și i-au rămas 75 de nuci. Câte nuci avea la început?",
+   "80",
+   [
+    "70",
+    "5",
+    "81"
+   ],
+   "Problema inversă: 75 + 5 = 80.",
+   "🌰"
+  ],
+  [
+   "4 cutii egale au împreună 20 de creioane. Câte creioane sunt într-o cutie?",
+   "5",
+   [
+    "16",
+    "24",
+    "6"
+   ],
+   "Problema inversă a înmulțirii: 20 : 4 = 5.",
+   "📦"
+  ],
+  [
+   "Transformăm o problemă de adunare în una de scădere dacă…",
+   "căutăm unul dintre termeni",
+   [
+    "căutăm suma",
+    "adunăm încă o dată",
+    "schimbăm numele"
+   ],
+   "Știm suma și un termen; aflăm celălalt.",
+   "🔄"
+  ],
+  [
+   "9 cutii egale au împreună 45 de creioane. Câte creioane sunt într-o cutie?",
+   "5",
+   [
+    "36",
+    "54",
+    "6"
+   ],
+   "Problema inversă a înmulțirii: 45 : 9 = 5.",
+   "📦"
+  ],
+  [
+   "„9 cutii cu câte 4 cărți. Se pierd 17.” Ce exercițiu se potrivește?",
+   "9 × 4 − 17",
+   [
+    "9 + 4 − 17",
+    "9 × 4 + 17",
+    "4 × 17 − 9"
+   ],
+   "Întâi 9 × 4, apoi scădem 17.",
+   "📚"
+  ]
+ ],
+ "greu": [
+  [
+   "Maria a primit 13 lei, apoi a cheltuit 17 lei. Acum are 32 de lei. Câți lei avea la început?",
+   "36",
+   [
+    "62",
+    "49",
+    "28"
+   ],
+   "Mergem înapoi: 32 + 17 = 49; 49 − 13 = 36.",
+   "⏪"
+  ],
+  [
+   "Ce exercițiu se potrivește? „27 de bile se împart egal la 9 copii, apoi fiecare mai primește 4.”",
+   "27 : 9 + 4",
+   [
+    "27 : (9 + 4)",
+    "27 − 9 + 4",
+    "27 × 9 + 4"
+   ],
+   "27 : 9 = 3; 3 + 4 = 7.",
+   "🔵"
+  ],
+  [
+   "O problemă cere: „Câți lei rămân?” Ce operație facem la final?",
+   "scădere",
+   [
+    "adunare",
+    "înmulțire",
+    "împărțire"
+   ],
+   "Ce rămâne aflăm prin scădere.",
+   "➖"
+  ],
+  [
+   "Ce exercițiu se potrivește? „30 de bile se împart egal la 6 copii, apoi fiecare mai primește 2.”",
+   "30 : 6 + 2",
+   [
+    "30 : (6 + 2)",
+    "30 − 6 + 2",
+    "30 × 6 + 2"
+   ],
+   "30 : 6 = 5; 5 + 2 = 7.",
+   "🔵"
+  ],
+  [
+   "Maria a primit 19 lei, apoi a cheltuit 32 de lei. Acum are 9 lei. Câți lei avea la început?",
+   "22",
+   [
+    "60",
+    "41",
+    "12"
+   ],
+   "Mergem înapoi: 9 + 32 = 41; 41 − 19 = 22.",
+   "⏪"
+  ],
+  [
+   "Ce exercițiu se potrivește? „21 de bile se împart egal la 7 copii, apoi fiecare mai primește 7.”",
+   "21 : 7 + 7",
+   [
+    "21 : (7 + 7)",
+    "21 − 7 + 7",
+    "21 × 7 + 7"
+   ],
+   "21 : 7 = 3; 3 + 7 = 10.",
+   "🔵"
+  ],
+  [
+   "Datele: „5 rafturi cu câte 7 cărți”. Schimbăm întrebarea: câte cărți sunt pe 2 rafturi?",
+   "14",
+   [
+    "35",
+    "9",
+    "21"
+   ],
+   "2 × 7 = 14.",
+   "📚"
+  ],
+  [
+   "Ce schimbăm în „Dan are 9 nuci, Ion cu 3 mai multe” ca Ion să aibă 6 nuci?",
+   "cu 3 mai puține",
+   [
+    "de 3 ori mai puține",
+    "de 3 ori mai multe",
+    "cu 3 mai multe"
+   ],
+   "9 − 3 = 6.",
+   "🔄"
+  ],
+  [
+   "Vlad a primit 8 lei, apoi a cheltuit 7 lei. Acum are 22 de lei. Câți lei avea la început?",
+   "21",
+   [
+    "37",
+    "29",
+    "23"
+   ],
+   "Mergem înapoi: 22 + 7 = 29; 29 − 8 = 21.",
+   "⏪"
+  ],
+  [
+   "Problema: „5 pungi cu câte 4 bile”. Schimbăm 4 cu 6. Câte bile sunt acum în total?",
+   "30",
+   [
+    "20",
+    "11",
+    "35"
+   ],
+   "Noul exercițiu: 5 × 6 = 30.",
+   "🔵"
+  ],
+  [
+   "Problema: „6 pungi cu câte 5 timbre”. Schimbăm 5 cu 7. Câte timbre sunt acum în total?",
+   "42",
+   [
+    "30",
+    "13",
+    "48"
+   ],
+   "Noul exercițiu: 6 × 7 = 42.",
+   "📮"
+  ],
+  [
+   "Ana a dat 21 de nuci și i-au rămas 62 de nuci. Câte nuci avea la început?",
+   "83",
+   [
+    "41",
+    "21",
+    "73"
+   ],
+   "Problema inversă: 62 + 21 = 83.",
+   "🌰"
+  ],
+  [
+   "„3 cutii cu câte 9 bile. Se pierd 15.” Ce exercițiu se potrivește?",
+   "3 × 9 − 15",
+   [
+    "3 + 9 − 15",
+    "3 × 9 + 15",
+    "9 × 15 − 3"
+   ],
+   "Întâi 3 × 9, apoi scădem 15.",
+   "🔵"
+  ],
+  [
+   "Ce întrebare NU se potrivește cu datele „3 rafturi cu câte 9 cărți”?",
+   "Câte pagini are o carte?",
+   [
+    "Câte cărți sunt pe rafturi?",
+    "Câte cărți sunt pe 2 rafturi?",
+    "Cu câte sunt mai multe pe 3 rafturi decât pe unul?"
+   ],
+   "Datele nu spun nimic despre pagini.",
+   "📚"
+  ],
+  [
+   "Bianca a dat 13 nuci și i-au rămas 59 de nuci. Câte nuci avea la început?",
+   "72",
+   [
+    "46",
+    "13",
+    "62"
+   ],
+   "Problema inversă: 59 + 13 = 72.",
+   "🌰"
+  ],
+  [
+   "Ce exercițiu se potrivește? „15 bile se împart egal la 5 copii, apoi fiecare mai primește 7.”",
+   "15 : 5 + 7",
+   [
+    "15 : (5 + 7)",
+    "15 − 5 + 7",
+    "15 × 5 + 7"
+   ],
+   "15 : 5 = 3; 3 + 7 = 10.",
+   "🔵"
+  ],
+  [
+   "Datele: „3 rafturi cu câte 10 cărți”. Schimbăm întrebarea: câte cărți sunt pe 2 rafturi?",
+   "20",
+   [
+    "30",
+    "12",
+    "10"
+   ],
+   "2 × 10 = 20.",
+   "📚"
+  ],
+  [
+   "„8 cutii cu câte 8 bile. Se pierd 9.” Ce exercițiu se potrivește?",
+   "8 × 8 − 9",
+   [
+    "8 + 8 − 9",
+    "8 × 8 + 9",
+    "8 × 9 − 8"
+   ],
+   "Întâi 8 × 8, apoi scădem 9.",
+   "🔵"
+  ],
+  [
+   "Problema: „6 pungi cu câte 9 flori”. Schimbăm 9 cu 12. Câte flori sunt acum în total?",
+   "72",
+   [
+    "54",
+    "18",
+    "78"
+   ],
+   "Noul exercițiu: 6 × 12 = 72.",
+   "🌷"
+  ],
+  [
+   "O problemă se rezolvă prin 7 × 6 = 42. Problema inversă poate întreba…",
+   "câte sunt într-un grup din 42",
+   [
+    "câte sunt în 7 grupe de 6",
+    "cât fac 7 + 6",
+    "cu cât e mai mare 42"
+   ],
+   "Știm 42 și 7 grupe: 42 : 7 = 6.",
+   "🔄"
+  ],
+  [
+   "Ce schimbăm în „Dan are 9 nuci, Ion cu 3 mai multe” ca Ion să aibă 3 nuci?",
+   "de 3 ori mai puține",
+   [
+    "cu 3 mai puține",
+    "de 3 ori mai multe",
+    "cu 6 mai multe"
+   ],
+   "9 : 3 = 3.",
+   "🔄"
+  ],
+  [
+   "Ana a dat 5 nuci și i-au rămas 37 de nuci. Câte nuci avea la început?",
+   "42",
+   [
+    "32",
+    "5",
+    "43"
+   ],
+   "Problema inversă: 37 + 5 = 42.",
+   "🌰"
+  ],
+  [
+   "Ce poveste se potrivește cu 5 × 8 − 12?",
+   "5 cutii cu câte 8 mere; se mănâncă 12",
+   [
+    "5 mere și 8 pere; se mănâncă 12",
+    "5 cutii cu câte 12 mere; se mai pun 8",
+    "8 cutii cu câte 5 mere; se pun 12"
+   ],
+   "5 × 8 = 40; 40 − 12 = 28.",
+   "🍎"
+  ],
+  [
+   "Datele: „3 rafturi cu câte 9 cărți”. Schimbăm întrebarea: câte cărți sunt pe 2 rafturi?",
+   "18",
+   [
+    "27",
+    "11",
+    "9"
+   ],
+   "2 × 9 = 18.",
+   "📚"
+  ],
+  [
+   "7 cutii egale au împreună 14 creioane. Câte creioane sunt într-o cutie?",
+   "2",
+   [
+    "7",
+    "21",
+    "3"
+   ],
+   "Problema inversă a înmulțirii: 14 : 7 = 2.",
+   "📦"
+  ],
+  [
+   "Andrei a dat 15 nuci și i-au rămas 69 de nuci. Câte nuci avea la început?",
+   "84",
+   [
+    "54",
+    "15",
+    "74"
+   ],
+   "Problema inversă: 69 + 15 = 84.",
+   "🌰"
+  ],
+  [
+   "Problema: „6 pungi cu câte 4 castane”. Schimbăm 4 cu 5. Câte castane sunt acum în total?",
+   "30",
+   [
+    "24",
+    "11",
+    "36"
+   ],
+   "Noul exercițiu: 6 × 5 = 30.",
+   "🌰"
+  ],
+  [
+   "Ce exercițiu se potrivește? „18 bile se împart egal la 3 copii, apoi fiecare mai primește 9.”",
+   "18 : 3 + 9",
+   [
+    "18 : (3 + 9)",
+    "18 − 3 + 9",
+    "18 × 3 + 9"
+   ],
+   "18 : 3 = 6; 6 + 9 = 15.",
+   "🔵"
+  ],
+  [
+   "3 cutii egale au împreună 21 de creioane. Câte creioane sunt într-o cutie?",
+   "7",
+   [
+    "18",
+    "24",
+    "8"
+   ],
+   "Problema inversă a înmulțirii: 21 : 3 = 7.",
+   "📦"
+  ],
+  [
+   "„3 cutii cu câte 9 nuci. Se pierd 19.” Ce exercițiu se potrivește?",
+   "3 × 9 − 19",
+   [
+    "3 + 9 − 19",
+    "3 × 9 + 19",
+    "9 × 19 − 3"
+   ],
+   "Întâi 3 × 9, apoi scădem 19.",
+   "🌰"
+  ],
+  [
+   "6 cutii egale au împreună 48 de creioane. Câte creioane sunt într-o cutie?",
+   "8",
+   [
+    "42",
+    "54",
+    "9"
+   ],
+   "Problema inversă a înmulțirii: 48 : 6 = 8.",
+   "📦"
+  ],
+  [
+   "Tudor a primit 14 lei, apoi a cheltuit 10 lei. Acum are 58 de lei. Câți lei avea la început?",
+   "54",
+   [
+    "82",
+    "68",
+    "62"
+   ],
+   "Mergem înapoi: 58 + 10 = 68; 68 − 14 = 54.",
+   "⏪"
+  ],
+  [
+   "„Ion a primit 15 timbre și are acum 35.” Ce problemă directă corespunde?",
+   "Avea 20 și a primit 15. Câte are?",
+   [
+    "Avea 35 și a dat 15. Câte are?",
+    "Avea 15 și a primit 35. Câte are?",
+    "Avea 20 și a dat 15. Câte are?"
+   ],
+   "Problema directă: 20 + 15 = 35.",
+   "🔄"
+  ],
+  [
+   "Problema: „2 pungi cu câte 4 nuci”. Schimbăm 4 cu 6. Câte nuci sunt acum în total?",
+   "12",
+   [
+    "8",
+    "14",
+    "18"
+   ],
+   "Noul exercițiu: 2 × 6 = 12.",
+   "🌰"
+  ],
+  [
+   "Datele: „4 rafturi cu câte 5 cărți”. Schimbăm întrebarea: câte cărți sunt pe 2 rafturi?",
+   "10",
+   [
+    "20",
+    "7",
+    "15"
+   ],
+   "2 × 5 = 10.",
+   "📚"
+  ],
+  [
+   "Maria a dat 15 nuci și i-au rămas 32 de nuci. Câte nuci avea la început?",
+   "47",
+   [
+    "17",
+    "15",
+    "37"
+   ],
+   "Problema inversă: 32 + 15 = 47.",
+   "🌰"
+  ],
+  [
+   "Ce poveste se potrivește cu 40 : 5 + 3?",
+   "40 de bile la 5 copii; fiecare mai primește 3",
+   [
+    "40 de bile și 5 copii pleacă 3",
+    "5 cutii cu câte 40 de bile; se pierd 3",
+    "40 de bile; se dau 5, se primesc 3"
+   ],
+   "40 : 5 = 8; 8 + 3 = 11.",
+   "🔵"
+  ],
+  [
+   "Datele: „3 rafturi cu câte 8 cărți”. Schimbăm întrebarea: câte cărți sunt pe 2 rafturi?",
+   "16",
+   [
+    "24",
+    "10",
+    "8"
+   ],
+   "2 × 8 = 16.",
+   "📚"
+  ],
+  [
+   "Problema: „3 pungi cu câte 9 timbre”. Schimbăm 9 cu 11. Câte timbre sunt acum în total?",
+   "33",
+   [
+    "27",
+    "14",
+    "36"
+   ],
+   "Noul exercițiu: 3 × 11 = 33.",
+   "📮"
+  ],
+  [
+   "Ion a primit 13 lei, apoi a cheltuit 35 de lei. Acum are 11 lei. Câți lei avea la început?",
+   "33",
+   [
+    "59",
+    "46",
+    "23"
+   ],
+   "Mergem înapoi: 11 + 35 = 46; 46 − 13 = 33.",
+   "⏪"
+  ],
+  [
+   "Datele: „6 rafturi cu câte 9 cărți”. Schimbăm întrebarea: câte cărți sunt pe 3 rafturi?",
+   "27",
+   [
+    "54",
+    "12",
+    "36"
+   ],
+   "3 × 9 = 27.",
+   "📚"
+  ],
+  [
+   "Problema: „2 pungi cu câte 3 creioane”. Schimbăm 3 cu 5. Câte creioane sunt acum în total?",
+   "10",
+   [
+    "6",
+    "7",
+    "12"
+   ],
+   "Noul exercițiu: 2 × 5 = 10.",
+   "✏️"
+  ],
+  [
+   "4 cutii egale au împreună 32 de creioane. Câte creioane sunt într-o cutie?",
+   "8",
+   [
+    "28",
+    "36",
+    "9"
+   ],
+   "Problema inversă a înmulțirii: 32 : 4 = 8.",
+   "📦"
+  ],
+  [
+   "7 cutii egale au împreună 35 de creioane. Câte creioane sunt într-o cutie?",
+   "5",
+   [
+    "28",
+    "42",
+    "6"
+   ],
+   "Problema inversă a înmulțirii: 35 : 7 = 5.",
+   "📦"
+  ],
+  [
+   "Problema: „Ana are 24 de lei, cumpără 3 caiete a câte 5 lei.” Ce întrebare face din ea o problemă cu 2 operații?",
+   "Câți lei îi rămân?",
+   [
+    "Câte caiete cumpără?",
+    "Cât costă un caiet?",
+    "Câți lei are Ana?"
+   ],
+   "24 − 3 × 5 = 9: două operații.",
+   "❓"
+  ],
+  [
+   "Ion a dat 11 nuci și i-au rămas 56 de nuci. Câte nuci avea la început?",
+   "67",
+   [
+    "45",
+    "11",
+    "57"
+   ],
+   "Problema inversă: 56 + 11 = 67.",
+   "🌰"
+  ],
+  [
+   "Bianca a primit 10 lei, apoi a cheltuit 14 lei. Acum are 51 de lei. Câți lei avea la început?",
+   "55",
+   [
+    "75",
+    "65",
+    "47"
+   ],
+   "Mergem înapoi: 51 + 14 = 65; 65 − 10 = 55.",
+   "⏪"
+  ],
+  [
+   "Adevărat sau fals? „Am 30 de lei, cumpăr 4 cărți a 5 lei” se rezolvă cu 30 − 4 × 5.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "4 × 5 = 20; 30 − 20 = 10 lei.",
+   "📚"
+  ],
+  [
+   "„3 cutii cu câte 5 flori. Se pierd 11.” Ce exercițiu se potrivește?",
+   "3 × 5 − 11",
+   [
+    "3 + 5 − 11",
+    "3 × 5 + 11",
+    "5 × 11 − 3"
+   ],
+   "Întâi 3 × 5, apoi scădem 11.",
+   "🌷"
+  ],
+  [
+   "Ce exercițiu se potrivește? „81 de bile se împart egal la 9 copii, apoi fiecare mai primește 3.”",
+   "81 : 9 + 3",
+   [
+    "81 : (9 + 3)",
+    "81 − 9 + 3",
+    "81 × 9 + 3"
+   ],
+   "81 : 9 = 9; 9 + 3 = 12.",
+   "🔵"
+  ],
+  [
+   "Ce exercițiu se potrivește? „24 de bile se împart egal la 8 copii, apoi fiecare mai primește 8.”",
+   "24 : 8 + 8",
+   [
+    "24 : (8 + 8)",
+    "24 − 8 + 8",
+    "24 × 8 + 8"
+   ],
+   "24 : 8 = 3; 3 + 8 = 11.",
+   "🔵"
+  ],
+  [
+   "Matei a primit 26 de lei, apoi a cheltuit 36 de lei. Acum are 48 de lei. Câți lei avea la început?",
+   "58",
+   [
+    "110",
+    "84",
+    "38"
+   ],
+   "Mergem înapoi: 48 + 36 = 84; 84 − 26 = 58.",
+   "⏪"
+  ],
+  [
+   "Luca a primit 28 de lei, apoi a cheltuit 46 de lei. Acum are 7 lei. Câți lei avea la început?",
+   "25",
+   [
+    "81",
+    "53",
+    "15"
+   ],
+   "Mergem înapoi: 7 + 46 = 53; 53 − 28 = 25.",
+   "⏪"
+  ],
+  [
+   "„4 cutii cu câte 10 bile. Se pierd 11.” Ce exercițiu se potrivește?",
+   "4 × 10 − 11",
+   [
+    "4 + 10 − 11",
+    "4 × 10 + 11",
+    "10 × 11 − 4"
+   ],
+   "Întâi 4 × 10, apoi scădem 11.",
+   "🔵"
+  ],
+  [
+   "Ce poveste se potrivește cu (12 + 8) : 4?",
+   "12 mere și 8 pere, puse egal în 4 coșuri",
+   [
+    "12 mere în 4 coșuri, plus 8 pere",
+    "12 coșuri cu câte 8 mere, la 4 copii",
+    "12 mere; se mănâncă 8 și 4"
+   ],
+   "Toate fructele, 20, împărțite la 4 coșuri: 5.",
+   "🧺"
+  ],
+  [
+   "„8 cutii cu câte 8 cărți. Se pierd 19.” Ce exercițiu se potrivește?",
+   "8 × 8 − 19",
+   [
+    "8 + 8 − 19",
+    "8 × 8 + 19",
+    "8 × 19 − 8"
+   ],
+   "Întâi 8 × 8, apoi scădem 19.",
+   "📚"
+  ]
+ ]
+}

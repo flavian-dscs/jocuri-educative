@@ -1,0 +1,1532 @@
+{
+ "id": "3-limba-moderna-felicitarea",
+ "titlu": "Scriem o felicitare",
+ "clasa": 3,
+ "materie": "limba-moderna",
+ "usor": [
+  [
+   "Ce înseamnă felicitare în engleză?",
+   "card",
+   [
+    "cake",
+    "candle",
+    "carol"
+   ],
+   "Card = felicitare."
+  ],
+  [
+   "Cu ce cuvânt începem o felicitare?",
+   "Dear",
+   [
+    "Love",
+    "Best",
+    "Get"
+   ],
+   "Dear Ana = Dragă Ana."
+  ],
+  [
+   "Ce înseamnă Dear Ana?",
+   "Dragă Ana",
+   [
+    "La mulți ani, Ana",
+    "Cu drag, Ana",
+    "Pa, Ana"
+   ],
+   "Dear = dragă."
+  ],
+  [
+   "Ce scriem sus, pe felicitare?",
+   "Dear și numele",
+   [
+    "semnătura noastră",
+    "urarea",
+    "adresa școlii"
+   ],
+   "Sus: cui ne adresăm."
+  ],
+  [
+   "Ce scriem la mijloc?",
+   "urarea",
+   [
+    "semnătura",
+    "Dear",
+    "numele nostru"
+   ],
+   "La mijloc: urarea."
+  ],
+  [
+   "Ce scriem jos, la final?",
+   "semnătura",
+   [
+    "urarea",
+    "Dear și numele",
+    "data nașterii"
+   ],
+   "Jos: semnătura."
+  ],
+  [
+   "Ce înseamnă Love, Tom?",
+   "Cu drag, Tom",
+   [
+    "Dragă Tom",
+    "Îl iubesc pe Tom",
+    "La mulți ani, Tom"
+   ],
+   "Love la final = cu drag."
+  ],
+  [
+   "Ce înseamnă With love?",
+   "cu drag",
+   [
+    "dragă",
+    "la mulți ani",
+    "mulțumesc"
+   ],
+   "With love = cu drag."
+  ],
+  [
+   "Ce înseamnă Best wishes?",
+   "cele mai bune urări",
+   [
+    "cel mai bun prieten",
+    "o zi bună",
+    "mulțumesc frumos"
+   ],
+   "Best wishes = cele mai bune urări."
+  ],
+  [
+   "Unde scriem Best wishes, Tom?",
+   "la final",
+   [
+    "la început",
+    "la mijloc",
+    "pe plic"
+   ],
+   "E semnătura."
+  ],
+  [
+   "Unde scriem With love, Ana?",
+   "la final",
+   [
+    "la început",
+    "la mijloc",
+    "nicăieri"
+   ],
+   "With love + numele, jos."
+  ],
+  [
+   "Unde scriem Dear Mia?",
+   "la început",
+   [
+    "la final",
+    "la mijloc",
+    "pe spate"
+   ],
+   "Sus, cui ne adresăm."
+  ],
+  [
+   "Ce înseamnă Happy Birthday!?",
+   "La mulți ani!",
+   [
+    "Crăciun fericit!",
+    "Să te faci bine!",
+    "Mulțumesc!"
+   ],
+   "Urarea de ziua de naștere."
+  ],
+  [
+   "Ce înseamnă Have a lovely day!?",
+   "Să ai o zi minunată!",
+   [
+    "Ai un cadou frumos!",
+    "Bună dimineața!",
+    "Ce zi frumoasă!"
+   ],
+   "Lovely = minunat."
+  ],
+  [
+   "Ce înseamnă You are nine today!?",
+   "Azi împlinești nouă ani!",
+   [
+    "Azi e ora nouă!",
+    "Ai nouă cadouri!",
+    "Sunt nouă copii!"
+   ],
+   "You are nine = ai nouă ani."
+  ],
+  [
+   "Ce înseamnă Get well soon!?",
+   "Să te faci bine repede!",
+   [
+    "La mulți ani!",
+    "Mulțumesc mult!",
+    "Pe curând!"
+   ],
+   "Pentru cineva bolnav."
+  ],
+  [
+   "Ce înseamnă Thank you for the lovely present!?",
+   "Mulțumesc pentru cadoul minunat!",
+   [
+    "Să te faci bine repede!",
+    "Ce cadou vrei?",
+    "La mulți ani!"
+   ],
+   "Mulțumim în scris."
+  ],
+  [
+   "Ce înseamnă Happy Mother’s Day!?",
+   "La mulți ani de Ziua Mamei!",
+   [
+    "Crăciun fericit, mamă!",
+    "Mulțumesc, mamă!",
+    "Bună dimineața!"
+   ],
+   "Ziua Mamei."
+  ],
+  [
+   "Ce înseamnă You are the best mum!?",
+   "Ești cea mai bună mamă!",
+   [
+    "Ești cea mai mare soră!",
+    "Mama e acasă!",
+    "Ești bunica mea!"
+   ],
+   "Best = cel mai bun."
+  ],
+  [
+   "🤒 Colegul tău e răcit. Ce îi scrii?",
+   "Get well soon!",
+   [
+    "Happy Birthday!",
+    "Good morning!",
+    "Merry Christmas!"
+   ],
+   "Să te faci bine!"
+  ],
+  [
+   "📖 Bunica ți-a dăruit o carte. Ce îi scrii?",
+   "Thank you for the lovely book!",
+   [
+    "Get well soon!",
+    "Merry Christmas!",
+    "Happy Birthday to you!"
+   ],
+   "Mulțumim pentru carte."
+  ],
+  [
+   "🎁 Ai primit un cadou. Ce scrii?",
+   "Thank you for the present!",
+   [
+    "Get well soon!",
+    "Happy Easter!",
+    "You are nine!"
+   ],
+   "Mulțumim pentru cadou."
+  ],
+  [
+   "🎂 E ziua prietenului tău. Ce scrii?",
+   "Happy Birthday!",
+   [
+    "Get well soon!",
+    "Thank you!",
+    "Good night!"
+   ],
+   "La mulți ani!"
+  ],
+  [
+   "💐 E Ziua Mamei. Ce scrii?",
+   "Happy Mother’s Day!",
+   [
+    "Happy Birthday, Dad!",
+    "Get well soon!",
+    "Merry Christmas!"
+   ],
+   "Ziua Mamei."
+  ],
+  [
+   "Happy Mother’s Day! scriem...",
+   "pentru mama",
+   [
+    "pentru bunicul",
+    "pentru frate",
+    "pentru învățător"
+   ],
+   "Ziua Mamei."
+  ],
+  [
+   "Get well soon! scriem...",
+   "cuiva bolnav",
+   [
+    "cuiva care are ziua",
+    "mamei de ziua ei",
+    "cuiva care ne-a dat un cadou"
+   ],
+   "Să te faci bine."
+  ],
+  [
+   "Thank you for the present! scriem...",
+   "când am primit un cadou",
+   [
+    "când cineva e bolnav",
+    "de Crăciun, la brad",
+    "când plecăm"
+   ],
+   "Mulțumim."
+  ],
+  [
+   "Ce înseamnă lovely?",
+   "minunat, drăguț",
+   [
+    "urât",
+    "mare",
+    "trist"
+   ],
+   "Lovely = minunat."
+  ],
+  [
+   "Ce înseamnă soon?",
+   "curând, repede",
+   [
+    "niciodată",
+    "ieri",
+    "târziu"
+   ],
+   "Soon = curând."
+  ],
+  [
+   "Ce înseamnă today?",
+   "azi",
+   [
+    "mâine",
+    "ieri",
+    "mereu"
+   ],
+   "Today = azi."
+  ],
+  [
+   "Ce înseamnă present?",
+   "cadou",
+   [
+    "tort",
+    "carte",
+    "felicitare"
+   ],
+   "Present = cadou."
+  ],
+  [
+   "Ce înseamnă best?",
+   "cel mai bun",
+   [
+    "cel mai mic",
+    "foarte rău",
+    "puțin"
+   ],
+   "Best = cel mai bun."
+  ],
+  [
+   "Cine este profesorul din lecție?",
+   "Feni",
+   [
+    "Iepu",
+    "Bipo",
+    "Cifo"
+   ],
+   "Feni ne învață engleza."
+  ],
+  [
+   "Cui scriem felicitarea împreună, în lecție?",
+   "Miei",
+   [
+    "Anei",
+    "lui Tom",
+    "bunicii"
+   ],
+   "Dear Mia."
+  ],
+  [
+   "Câți ani împlinește Mia?",
+   "zece",
+   [
+    "nouă",
+    "opt",
+    "unsprezece"
+   ],
+   "You are ten today!"
+  ],
+  [
+   "Ce urăm Miei pe lângă o zi minunată?",
+   "un tort mare",
+   [
+    "un cadou mic",
+    "o carte nouă",
+    "vreme bună"
+   ],
+   "Have a lovely day and a big cake!"
+  ],
+  [
+   "Ce semn punem după Dear Mia?",
+   "virgulă",
+   [
+    "punct",
+    "semnul întrebării",
+    "nimic"
+   ],
+   "Dear Mia,"
+  ],
+  [
+   "Ce semn punem după With love?",
+   "virgulă",
+   [
+    "punct",
+    "două puncte",
+    "semnul exclamării"
+   ],
+   "With love,"
+  ],
+  [
+   "Ce scriem imediat după Dear Mia?",
+   "urarea",
+   [
+    "semnătura",
+    "adresa",
+    "data"
+   ],
+   "Apoi urarea."
+  ],
+  [
+   "Ce scrie Tom pe felicitarea pentru Ana?",
+   "Dear Ana, Happy Birthday! Love, Tom.",
+   [
+    "Dear Tom, Get well soon! Love, Ana.",
+    "Happy Mother’s Day, Tom!",
+    "Thank you, Ana! Love, Mia."
+   ],
+   "Exemplul din lecție."
+  ],
+  [
+   "Get well soon înseamnă La mulți ani.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Get well soon = să te faci bine repede."
+  ],
+  [
+   "With love și Best wishes se scriu la final.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Sunt semnături."
+  ],
+  [
+   "Ce înseamnă card?",
+   "felicitare",
+   [
+    "carte",
+    "tort",
+    "cadou"
+   ],
+   "Card = felicitare."
+  ],
+  [
+   "Pentru cine e Happy Birthday!?",
+   "pentru cine își serbează ziua",
+   [
+    "pentru cine e bolnav",
+    "pentru mama de Ziua Mamei",
+    "pentru cine ne-a dat un cadou"
+   ],
+   "La mulți ani!"
+  ],
+  [
+   "Care cuvânt începe o felicitare?",
+   "Dear",
+   [
+    "Love",
+    "Wishes",
+    "Soon"
+   ],
+   "Dear + nume."
+  ],
+  [
+   "Care cuvinte încheie o felicitare?",
+   "With love",
+   [
+    "Dear Ana",
+    "Happy Birthday",
+    "Get well"
+   ],
+   "With love = cu drag."
+  ],
+  [
+   "Ce cuvânt înseamnă mulțumesc?",
+   "thank you",
+   [
+    "dear",
+    "love",
+    "soon"
+   ],
+   "Thank you = mulțumesc."
+  ],
+  [
+   "Ce înseamnă Dear Grandma?",
+   "Dragă bunico",
+   [
+    "Dragă mamă",
+    "Cu drag, bunica",
+    "La mulți ani, bunico"
+   ],
+   "Grandma = bunica."
+  ],
+  [
+   "Ce înseamnă Dear Mum?",
+   "Dragă mamă",
+   [
+    "Dragă bunico",
+    "Cu drag, mama",
+    "Dragă tată"
+   ],
+   "Mum = mama."
+  ],
+  [
+   "Ce înseamnă Dear Dad?",
+   "Dragă tată",
+   [
+    "Dragă mamă",
+    "Dragă frate",
+    "Cu drag, tata"
+   ],
+   "Dad = tata."
+  ]
+ ],
+ "normal": [
+  [
+   "Care e ordinea corectă într-o felicitare?",
+   "Dear Ana, – urarea – Love, Tom",
+   [
+    "Love, Tom – urarea – Dear Ana,",
+    "urarea – Dear Ana, – Love, Tom",
+    "Love, Tom – Dear Ana, – urarea"
+   ],
+   "Sus, mijloc, jos."
+  ],
+  [
+   "Ce lipsește? Dear Ana, ___ Love, Tom.",
+   "Happy Birthday!",
+   [
+    "Dear Tom, Dear Mia,",
+    "With love, Mia,",
+    "Best wishes, Tom,"
+   ],
+   "La mijloc: urarea."
+  ],
+  [
+   "Ce lipsește? ___ Mia, Happy Birthday! Love, Ana.",
+   "Dear",
+   [
+    "Love",
+    "Best",
+    "Happy"
+   ],
+   "Începem cu Dear."
+  ],
+  [
+   "Ce lipsește? Dear Dan, Get well soon! ___ Mara.",
+   "With love,",
+   [
+    "Dear Dan,",
+    "Happy Birthday,",
+    "Get well soon,"
+   ],
+   "Semnătura: With love."
+  ],
+  [
+   "Completează: Get well ___!",
+   "soon",
+   [
+    "son",
+    "sun",
+    "slow"
+   ],
+   "Get well soon!"
+  ],
+  [
+   "Completează: Have a ___ day!",
+   "lovely",
+   [
+    "love",
+    "lovely’s",
+    "loving"
+   ],
+   "Have a lovely day!"
+  ],
+  [
+   "Completează: Thank you ___ the lovely present!",
+   "for",
+   [
+    "to",
+    "at",
+    "from"
+   ],
+   "Thank you for..."
+  ],
+  [
+   "Completează: Happy Mother’s ___!",
+   "Day",
+   [
+    "Mum",
+    "Dear",
+    "Love"
+   ],
+   "Happy Mother’s Day!"
+  ],
+  [
+   "Completează: You are the ___ mum!",
+   "best",
+   [
+    "good",
+    "better",
+    "well"
+   ],
+   "Cea mai bună: best."
+  ],
+  [
+   "Completează: Best ___, Tom.",
+   "wishes",
+   [
+    "loves",
+    "dears",
+    "days"
+   ],
+   "Best wishes."
+  ],
+  [
+   "Completează: You ___ nine today!",
+   "are",
+   [
+    "is",
+    "am",
+    "were"
+   ],
+   "You are nine."
+  ],
+  [
+   "Colegul tău, Dan, e bolnav. Ce felicitare e potrivită?",
+   "Dear Dan, Get well soon! Love, Ana.",
+   [
+    "Dear Dan, Happy Birthday! Love, Ana.",
+    "Dear Dan, Happy Mother’s Day!",
+    "Dear Dan, Thank you for the present!"
+   ],
+   "Cuiva bolnav: Get well soon."
+  ],
+  [
+   "Bunicul ți-a dat o minge. Ce îi scrii?",
+   "Thank you for the lovely ball!",
+   [
+    "Get well soon, Grandpa!",
+    "Happy Birthday to the ball!",
+    "You are the best mum ever!"
+   ],
+   "Mulțumim pentru cadou."
+  ],
+  [
+   "Mia împlinește zece ani. Ce scrii?",
+   "Happy Birthday! You are ten today!",
+   [
+    "Get well soon! You are ten today!",
+    "Happy Mother’s Day! You are ten!",
+    "Thank you! You are nine today!"
+   ],
+   "Ten = zece."
+  ],
+  [
+   "Tom împlinește nouă ani. Ce scrii?",
+   "Happy Birthday! You are nine today!",
+   [
+    "Happy Birthday! You are ten today!",
+    "Get well soon! You are nine today!",
+    "Merry Christmas! You are nine!"
+   ],
+   "Nine = nouă."
+  ],
+  [
+   "E Ziua Mamei. Ce propoziție mai adaugi?",
+   "You are the best mum!",
+   [
+    "You are nine today!",
+    "Get well soon!",
+    "Thank you for the ball!"
+   ],
+   "Ești cea mai bună mamă."
+  ],
+  [
+   "Ce semnătură e potrivită pentru o felicitare?",
+   "Best wishes, Ana",
+   [
+    "Dear Ana and Mia",
+    "Happy Birthday Ana",
+    "Get well soon Ana"
+   ],
+   "Semnătura de la final."
+  ],
+  [
+   "Care NU e o semnătură?",
+   "Get well soon!",
+   [
+    "With love, Tom",
+    "Best wishes, Mia",
+    "Love, Ana"
+   ],
+   "Get well soon e o urare."
+  ],
+  [
+   "Care NU e o urare?",
+   "With love, Tom",
+   [
+    "Happy Birthday!",
+    "Get well soon!",
+    "Have a lovely day!"
+   ],
+   "With love e semnătura."
+  ],
+  [
+   "Care NU e un început de felicitare?",
+   "Love, Tom",
+   [
+    "Dear Tom,",
+    "Dear Grandma,",
+    "Dear Mum,"
+   ],
+   "Love, Tom se scrie la final."
+  ],
+  [
+   "Ce înseamnă Have a lovely day and a big cake!?",
+   "Să ai o zi minunată și un tort mare!",
+   [
+    "Să ai un cadou mare și o zi bună!",
+    "Ai un tort mic azi, la masă!",
+    "Mulțumesc pentru tortul mare!"
+   ],
+   "Lovely day, big cake."
+  ],
+  [
+   "Ce înseamnă Thank you for the lovely book!?",
+   "Mulțumesc pentru cartea minunată!",
+   [
+    "Îți dau o carte minunată, azi!",
+    "Citește o carte frumoasă!",
+    "Ce carte frumoasă ai acolo!"
+   ],
+   "Thank you for..."
+  ],
+  [
+   "Ce înseamnă Dear Mia, Get well soon! With love, Ana.?",
+   "Dragă Mia, să te faci bine repede! Cu drag, Ana.",
+   [
+    "Dragă Ana, la mulți ani! Cu drag, Mia.",
+    "Dragă Mia, mulțumesc mult! Cu drag, Ana.",
+    "Mia, vino repede la școală! Ana."
+   ],
+   "Get well soon."
+  ],
+  [
+   "Ce înseamnă Best wishes, Tom.?",
+   "Cele mai bune urări, Tom.",
+   [
+    "Dragă Tom, la mulți ani.",
+    "Tom e cel mai bun prieten.",
+    "La mulți ani, Tom."
+   ],
+   "Semnătură."
+  ],
+  [
+   "Pe felicitare, după Dear Mia, punem...",
+   "virgulă",
+   [
+    "punct",
+    "semnul întrebării",
+    "două puncte"
+   ],
+   "Dear Mia,"
+  ],
+  [
+   "Ce adăugăm azi, nou, la mijlocul felicitării?",
+   "încă o propoziție frumoasă",
+   [
+    "încă o semnătură jos",
+    "încă un Dear, sus",
+    "o adresă poștală"
+   ],
+   "O propoziție în plus."
+  ],
+  [
+   "Care propoziție frumoasă merge la o zi de naștere?",
+   "Have a lovely day!",
+   [
+    "Get well soon!",
+    "You are the best mum!",
+    "Thank you for the book!"
+   ],
+   "O zi minunată."
+  ],
+  [
+   "Care propoziție frumoasă merge cuiva bolnav?",
+   "Get well soon!",
+   [
+    "Have a big cake!",
+    "You are nine today!",
+    "Happy Mother’s Day!"
+   ],
+   "Să te faci bine."
+  ],
+  [
+   "Feni: Happy Mother’s Day! scriem pentru tata.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "E pentru mama."
+  ],
+  [
+   "Love, Tom se scrie la început.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "E semnătura de la final."
+  ],
+  [
+   "Lovely înseamnă minunat.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Have a lovely day!"
+  ],
+  [
+   "Care e semnătura cea mai scurtă din lecție?",
+   "Love, Tom",
+   [
+    "With love, Tom",
+    "Best wishes, Tom",
+    "Dear Tom"
+   ],
+   "Love, + nume."
+  ],
+  [
+   "Ce lucru NU face parte dintr-o felicitare?",
+   "un exercițiu de matematică",
+   [
+    "începutul cu Dear și numele",
+    "urarea de la mijloc",
+    "semnătura de la final"
+   ],
+   "Felicitarea are 3 părți."
+  ],
+  [
+   "Ce urare e pentru o mamă?",
+   "You are the best mum!",
+   [
+    "You are ten today!",
+    "Get well soon, Tom!",
+    "Thank you for the ball!"
+   ],
+   "Pentru mama."
+  ],
+  [
+   "Ce scrie Ana după ce primește o păpușă de la mătușă?",
+   "Thank you for the lovely doll!",
+   [
+    "Get well soon, my doll!",
+    "Happy Birthday, doll!",
+    "You are the best doll!"
+   ],
+   "Mulțumim pentru cadou."
+  ],
+  [
+   "Ce înseamnă Dear Mum, Happy Mother’s Day!?",
+   "Dragă mamă, la mulți ani de Ziua Mamei!",
+   [
+    "Dragă mamă, să te faci bine repede!",
+    "Cu drag, mama ta, Ana!",
+    "Dragă tată, la mulți ani de ziua ta!"
+   ],
+   "Mother’s Day."
+  ],
+  [
+   "Câte părți are o felicitare?",
+   "trei",
+   [
+    "două",
+    "patru",
+    "una"
+   ],
+   "Sus, mijloc, jos."
+  ],
+  [
+   "Ce parte a felicitării conține numele nostru?",
+   "semnătura, jos",
+   [
+    "începutul, sus",
+    "urarea, la mijloc",
+    "nicio parte"
+   ],
+   "La final."
+  ],
+  [
+   "Ce parte a felicitării conține numele celui care primește?",
+   "începutul, cu Dear",
+   [
+    "semnătura de la final",
+    "urarea de la mijloc",
+    "nicio parte"
+   ],
+   "Dear + numele lui."
+  ],
+  [
+   "Ce scrii cuiva care împlinește opt ani?",
+   "You are eight today!",
+   [
+    "You are nine today!",
+    "You are ten today!",
+    "You are eighteen today!"
+   ],
+   "Eight = opt."
+  ],
+  [
+   "Ce scrii cuiva care împlinește unsprezece ani?",
+   "You are eleven today!",
+   [
+    "You are seven today!",
+    "You are twelve today!",
+    "You are one today!"
+   ],
+   "Eleven = 11."
+  ],
+  [
+   "Ce înseamnă Dear Grandpa, Get well soon!?",
+   "Dragă bunicule, să te faci bine!",
+   [
+    "Dragă bunico, la mulți ani!",
+    "Cu drag, bunicul!",
+    "Dragă bunicule, mulțumesc!"
+   ],
+   "Grandpa = bunicul."
+  ],
+  [
+   "Ce înseamnă Love, Mia?",
+   "Cu drag, Mia",
+   [
+    "Dragă Mia",
+    "O iubesc pe Mia",
+    "Mulțumesc, Mia"
+   ],
+   "Semnătura."
+  ],
+  [
+   "Ce înseamnă Thank you!?",
+   "Mulțumesc!",
+   [
+    "Te rog!",
+    "Cu drag!",
+    "Pe curând!"
+   ],
+   "Thank you = mulțumesc."
+  ],
+  [
+   "Ce înseamnă day?",
+   "zi",
+   [
+    "an",
+    "noapte",
+    "lună"
+   ],
+   "Day = zi."
+  ],
+  [
+   "Ce înseamnă Mother’s Day?",
+   "Ziua Mamei",
+   [
+    "ziua mea",
+    "ziua bunicii",
+    "Crăciunul"
+   ],
+   "Mother = mamă."
+  ],
+  [
+   "Cui îi scrii Dear Mum?",
+   "mamei",
+   [
+    "tatei",
+    "bunicii",
+    "surorii"
+   ],
+   "Mum = mama."
+  ],
+  [
+   "Ce cuvânt lipsește? ___ wishes, Ana.",
+   "Best",
+   [
+    "Dear",
+    "Love",
+    "Good"
+   ],
+   "Best wishes."
+  ],
+  [
+   "Ce cuvânt lipsește? With ___, Tom.",
+   "love",
+   [
+    "dear",
+    "best",
+    "wishes"
+   ],
+   "With love."
+  ],
+  [
+   "Ce cuvânt lipsește? Happy ___! (ziua de naștere)",
+   "Birthday",
+   [
+    "Mother",
+    "Dear",
+    "Soon"
+   ],
+   "Happy Birthday!"
+  ],
+  [
+   "Ce cuvânt lipsește? Get ___ soon!",
+   "well",
+   [
+    "good",
+    "best",
+    "love"
+   ],
+   "Get well soon!"
+  ],
+  [
+   "Care cuvânt e de prisos: Dear, Love, Best wishes, cake?",
+   "cake",
+   [
+    "Dear",
+    "Love",
+    "Best wishes"
+   ],
+   "Cake nu e parte din structură."
+  ]
+ ],
+ "greu": [
+  [
+   "Ordonează felicitarea: Love, Tom / Happy Birthday! / Dear Ana,",
+   "Dear Ana, Happy Birthday! Love, Tom",
+   [
+    "Love, Tom Happy Birthday! Dear Ana,",
+    "Happy Birthday! Dear Ana, Love, Tom",
+    "Dear Ana, Love, Tom Happy Birthday!"
+   ],
+   "Început, urare, semnătură."
+  ],
+  [
+   "Ordonează: soon / well / Get",
+   "Get well soon!",
+   [
+    "Soon get well!",
+    "Well get soon!",
+    "Get soon well!"
+   ],
+   "Get well soon!"
+  ],
+  [
+   "Ordonează: a / day / lovely / Have",
+   "Have a lovely day!",
+   [
+    "Have lovely a day!",
+    "A lovely day have!",
+    "Lovely have a day!"
+   ],
+   "Have a lovely day!"
+  ],
+  [
+   "Ordonează: are / You / best / the / mum",
+   "You are the best mum!",
+   [
+    "You the best are mum!",
+    "The best mum you are!",
+    "Are you the mum best!"
+   ],
+   "You are the best mum!"
+  ],
+  [
+   "Ordonează: for / you / Thank / present / the",
+   "Thank you for the present!",
+   [
+    "Thank for you the present!",
+    "The present thank you for!",
+    "For the present thank you!"
+   ],
+   "Thank you for..."
+  ],
+  [
+   "Ce greșeală e în felicitare: „Love, Tom. Happy Birthday! Dear Ana,”?",
+   "ordinea e inversată",
+   [
+    "lipsește urarea",
+    "lipsește semnătura",
+    "nu e nicio greșeală"
+   ],
+   "Dear sus, Love jos."
+  ],
+  [
+   "Ce greșeală e în „Dear Dan, Happy Birthday!” când Dan e bolnav?",
+   "trebuia Get well soon!",
+   [
+    "trebuia Love, Dan la început",
+    "trebuia Dear Love",
+    "nu e nicio greșeală"
+   ],
+   "Cuiva bolnav: Get well soon."
+  ],
+  [
+   "Ce greșeală e în „Get well son!”?",
+   "trebuia soon",
+   [
+    "trebuia sun",
+    "trebuia Got",
+    "nu e nicio greșeală"
+   ],
+   "Soon = curând."
+  ],
+  [
+   "Ce greșeală e în „Thank you to the present!”?",
+   "trebuia for",
+   [
+    "trebuia at",
+    "trebuia Thanks you",
+    "nu e nicio greșeală"
+   ],
+   "Thank you for."
+  ],
+  [
+   "Ce greșeală e în „Dear Mia Happy Birthday!” (fără semn)?",
+   "lipsește virgula după Dear Mia",
+   [
+    "lipsește punctul după Happy",
+    "lipsește Love, la început",
+    "nu e nicio greșeală"
+   ],
+   "Dear Mia,"
+  ],
+  [
+   "Tradu: Dragă bunico, mulțumesc pentru cartea minunată!",
+   "Dear Grandma, thank you for the lovely book!",
+   [
+    "Dear Grandpa, thank you for the lovely ball!",
+    "Dear Grandma, get well soon!",
+    "Love Grandma, thank you for the book!"
+   ],
+   "Grandma, book."
+  ],
+  [
+   "Tradu: Dragă Dan, să te faci bine repede! Cu drag, Ana.",
+   "Dear Dan, get well soon! With love, Ana.",
+   [
+    "Dear Ana, get well soon! With love, Dan.",
+    "Dear Dan, happy birthday! With love, Ana.",
+    "With love Dan, get well! Dear Ana."
+   ],
+   "Get well soon."
+  ],
+  [
+   "Tradu: Azi împlinești zece ani!",
+   "You are ten today!",
+   [
+    "You are nine today!",
+    "I am ten today!",
+    "You have ten today!"
+   ],
+   "You are + vârsta."
+  ],
+  [
+   "Tradu: Ești cea mai bună mamă!",
+   "You are the best mum!",
+   [
+    "You are a good mum!",
+    "You are the best dad!",
+    "I am the best mum!"
+   ],
+   "Best = cel mai bun."
+  ],
+  [
+   "Felicitare: „Dear Mia, Happy Birthday! You are ten today! Have a lovely day! With love, Ana.” Cine o scrie?",
+   "Ana",
+   [
+    "Mia",
+    "Tom",
+    "Feni"
+   ],
+   "Semnătura e Ana."
+  ],
+  [
+   "Aceeași felicitare: cine o primește?",
+   "Mia",
+   [
+    "Ana",
+    "Tom",
+    "bunica"
+   ],
+   "Dear Mia."
+  ],
+  [
+   "Aceeași felicitare: câți ani are Mia?",
+   "zece",
+   [
+    "nouă",
+    "unsprezece",
+    "opt"
+   ],
+   "You are ten today."
+  ],
+  [
+   "Aceeași felicitare: ce ocazie este?",
+   "ziua de naștere a Miei",
+   [
+    "Ziua Mamei, pentru mama",
+    "Mia e bolnavă",
+    "Crăciunul, cu brad"
+   ],
+   "Happy Birthday!"
+  ],
+  [
+   "Felicitare: „Dear Tom, Get well soon! Best wishes, Dan.” De ce scrie Dan?",
+   "Tom e bolnav",
+   [
+    "Tom are ziua",
+    "Tom i-a dat un cadou",
+    "e Ziua Mamei"
+   ],
+   "Get well soon."
+  ],
+  [
+   "Felicitare: „Dear Grandma, Thank you for the lovely present! Love, Lily.” De ce scrie Lily?",
+   "a primit un cadou de la bunica",
+   [
+    "bunica e bolnavă",
+    "e ziua bunicii",
+    "e Ziua Mamei"
+   ],
+   "Thank you for the present."
+  ],
+  [
+   "Ce propoziție adaugi după Happy Birthday! ca să fie mai bogată?",
+   "Have a lovely day!",
+   [
+    "Get well soon, Tom!",
+    "Dear Ana and Tom,",
+    "Love, Tom and Mia"
+   ],
+   "O propoziție frumoasă la mijloc."
+  ],
+  [
+   "Ce propoziție adaugi după Happy Mother’s Day!?",
+   "You are the best mum!",
+   [
+    "You are nine today!",
+    "Get well soon, Mum!",
+    "Best wishes, Tom and Dan"
+   ],
+   "Pentru mama."
+  ],
+  [
+   "Ce felicitare e completă (cu toate cele trei părți)?",
+   "Dear Mum, Happy Mother’s Day! Love, Ana.",
+   [
+    "Happy Mother’s Day! Love, Ana and Dan.",
+    "Dear Mum, Happy Mother’s Day, Mum!",
+    "Dear Mum and Dad, Love, Ana."
+   ],
+   "Început, urare, semnătură."
+  ],
+  [
+   "Ce felicitare NU are semnătură?",
+   "Dear Tom, Get well soon!",
+   [
+    "Dear Tom, Get well soon! Love, Ana.",
+    "Dear Tom, Happy Birthday! Best wishes, Dan.",
+    "Dear Tom, Thank you! With love, Mia."
+   ],
+   "Lipsește numele de la final."
+  ],
+  [
+   "Ce felicitare NU are început?",
+   "Happy Birthday! With love, Mia.",
+   [
+    "Dear Ana, Happy Birthday! With love, Mia.",
+    "Dear Ana, Get well soon! Love, Mia.",
+    "Dear Ana, Thank you! Love, Mia."
+   ],
+   "Lipsește Dear."
+  ],
+  [
+   "Care e diferența dintre Dear și Love pe o felicitare?",
+   "Dear e la început, Love la final",
+   [
+    "Dear e la final, Love la început",
+    "sunt la fel",
+    "amândouă sunt urări"
+   ],
+   "Dear sus, Love jos."
+  ],
+  [
+   "Ce înseamnă felicitarea: Dear Mia, Have a lovely day and a big cake! Love, Feni.?",
+   "Dragă Mia, să ai o zi minunată și un tort mare! Cu drag, Feni.",
+   [
+    "Dragă Feni, să ai un tort mare! Cu drag, Mia.",
+    "Mia, mulțumesc pentru tortul mare! Feni.",
+    "Dragă Mia, să te faci bine repede! Cu drag, Feni."
+   ],
+   "Lovely day, big cake."
+  ],
+  [
+   "Prietenul tău are ziua și e și răcit. Ce urări potrivite îi scrii?",
+   "Happy Birthday! Get well soon!",
+   [
+    "Happy Mother’s Day! Get well!",
+    "Thank you for the lovely present!",
+    "Merry Christmas! Thank you!"
+   ],
+   "Două urări potrivite."
+  ],
+  [
+   "Ce îi scrii mamei de Ziua Mamei, complet?",
+   "Dear Mum, Happy Mother’s Day! You are the best mum! Love, Ana.",
+   [
+    "Dear Ana, Happy Mother’s Day! You are the best girl! Love, Mum.",
+    "Dear Mum, Get well soon! You are the best mum! Love, Ana.",
+    "Happy Birthday, Mum! You are ten today! Dear, Ana."
+   ],
+   "Toate părțile, corect."
+  ],
+  [
+   "Ana scrie: Dear Tom, You are nine today! Tom are de fapt zece ani. Ce trebuie corectat?",
+   "nine în ten",
+   [
+    "Dear în Love",
+    "Tom în Ana",
+    "nimic"
+   ],
+   "Ten = zece."
+  ],
+  [
+   "Ce cuvânt NU poate fi la final, înainte de nume?",
+   "Dear",
+   [
+    "Love",
+    "With love",
+    "Best wishes"
+   ],
+   "Dear e la început."
+  ],
+  [
+   "Ce cuvânt e în ambele: Have a lovely day și Thank you for the lovely present?",
+   "lovely",
+   [
+    "day",
+    "present",
+    "thank"
+   ],
+   "Lovely = minunat."
+  ],
+  [
+   "Feni încheie: sus Dear și numele, la mijloc urarea, jos With love. Unde punem virgule?",
+   "după Dear Mia și după With love",
+   [
+    "doar după urarea de la mijloc",
+    "după fiecare cuvânt",
+    "nicăieri pe felicitare"
+   ],
+   "Dear Mia, ... With love,"
+  ],
+  [
+   "Câte felicitări sunt pentru ziua de naștere? 1) Happy Birthday! 2) Get well soon! 3) You are ten today!",
+   "două: 1 și 3",
+   [
+    "doar 1",
+    "toate trei",
+    "doar 2"
+   ],
+   "Get well soon e pentru bolnavi."
+  ],
+  [
+   "Ana a scris 3 felicitări: pentru Mia (ziua ei), pentru Dan (bolnav), pentru mama (Ziua Mamei). Ce urare primește Dan?",
+   "Get well soon!",
+   [
+    "Happy Birthday!",
+    "Happy Mother’s Day!",
+    "You are ten today!"
+   ],
+   "Dan e bolnav."
+  ],
+  [
+   "Ce urare primește mama, de la Ana?",
+   "Happy Mother’s Day!",
+   [
+    "Get well soon!",
+    "You are ten today!",
+    "Thank you for the ball!"
+   ],
+   "Ziua Mamei."
+  ],
+  [
+   "Ce urare primește Mia, de la Ana?",
+   "Happy Birthday!",
+   [
+    "Get well soon!",
+    "Happy Mother’s Day!",
+    "Best wishes, Mia!"
+   ],
+   "E ziua Miei."
+  ],
+  [
+   "Ce propoziție e corectă?",
+   "Thank you for the lovely present!",
+   [
+    "Thank you to the lovely present!",
+    "Thanks you for the present!",
+    "Thank for you the present!"
+   ],
+   "Thank you for..."
+  ],
+  [
+   "Ce propoziție e corectă?",
+   "Have a lovely day!",
+   [
+    "Have a love day!",
+    "Have lovely a day!",
+    "Has a lovely day!"
+   ],
+   "Have a lovely day!"
+  ],
+  [
+   "Ce semnătură e greșită?",
+   "Dear, Tom",
+   [
+    "Love, Tom",
+    "With love, Tom",
+    "Best wishes, Tom"
+   ],
+   "Dear e pentru început."
+  ],
+  [
+   "Ce început e corect?",
+   "Dear Grandma,",
+   [
+    "Love Grandma,",
+    "Best Grandma,",
+    "Wishes Grandma,"
+   ],
+   "Dear + nume."
+  ],
+  [
+   "Ce lipsește? Dear Ana, ___ You are nine today! Love, Tom.",
+   "Happy Birthday!",
+   [
+    "Get well soon!",
+    "Happy Mother’s Day!",
+    "Best wishes,"
+   ],
+   "Ziua ei, împlinește nouă ani."
+  ],
+  [
+   "Ce lipsește? Dear Mum, Happy Mother’s Day! ___ Love, Ana.",
+   "You are the best mum!",
+   [
+    "You are nine today!",
+    "Get well soon!",
+    "Dear Mum,"
+   ],
+   "Propoziția frumoasă pentru mama."
+  ],
+  [
+   "Ce lipsește? Dear Grandpa, ___ for the lovely book! Love, Dan.",
+   "Thank you",
+   [
+    "Get well",
+    "Happy",
+    "Dear"
+   ],
+   "Thank you for..."
+  ],
+  [
+   "Ce lipsește? Dear Lily, Get well ___! Best wishes, Tom.",
+   "soon",
+   [
+    "day",
+    "love",
+    "best"
+   ],
+   "Get well soon!"
+  ],
+  [
+   "Tradu: Cu cele mai bune urări, Mia.",
+   "Best wishes, Mia.",
+   [
+    "Dear Mia.",
+    "Love, Mia, best.",
+    "Mia is the best."
+   ],
+   "Best wishes."
+  ],
+  [
+   "Tradu: Să ai o zi minunată, Tom!",
+   "Have a lovely day, Tom!",
+   [
+    "Get well soon, Tom!",
+    "Thank you, Tom!",
+    "You are lovely, Tom!"
+   ],
+   "Have a lovely day!"
+  ],
+  [
+   "Care urare se potrivește pentru o mătușă care ți-a trimis un cadou?",
+   "Thank you for the lovely present!",
+   [
+    "Get well soon, aunt!",
+    "Happy Mother’s Day!",
+    "You are ten today!"
+   ],
+   "Mulțumim pentru cadou."
+  ],
+  [
+   "Care felicitare e scrisă pentru Ziua Mamei?",
+   "Dear Mum, You are the best mum! Love, Ana.",
+   [
+    "Dear Mum, Get well soon! Love, Ana.",
+    "Dear Dan, You are nine today! Love, Ana.",
+    "Dear Grandpa, Thank you! Love, Ana."
+   ],
+   "You are the best mum."
+  ],
+  [
+   "Care e numele celui care scrie: Dear Dad, Happy Birthday! With love, Lily?",
+   "Lily",
+   [
+    "Dad",
+    "Dear",
+    "Tom"
+   ],
+   "Semnătura: Lily."
+  ],
+  [
+   "Care e numele celui care primește: Dear Dad, Happy Birthday! With love, Lily?",
+   "Dad (tata)",
+   [
+    "Lily",
+    "Mum (mama)",
+    "Tom"
+   ],
+   "Dear Dad."
+  ]
+ ]
+}

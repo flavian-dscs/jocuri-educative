@@ -1,0 +1,1538 @@
+{
+ "id": "2-romana-biletul",
+ "titlu": "Biletul de mulțumire, de informare, de solicitare",
+ "clasa": 2,
+ "materie": "romana",
+ "usor": [
+  [
+   "Pleci la vecina de alături. Ce bilet scrii?",
+   "de informare",
+   [
+    "de solicitare",
+    "de mulțumire",
+    "de felicitare"
+   ],
+   "Anunțăm pe cineva ce facem sau ce s-a întâmplat: bilet de informare."
+  ],
+  [
+   "Vrei să împrumuți o carte de la un vecin. Ce bilet scrii?",
+   "de solicitare",
+   [
+    "de informare",
+    "de mulțumire",
+    "de felicitare"
+   ],
+   "Cerem ceva: bilet de solicitare."
+  ],
+  [
+   "Bunicul ți-a reparat bicicleta. Ce bilet scrii?",
+   "de mulțumire",
+   [
+    "de informare",
+    "de solicitare",
+    "de felicitare"
+   ],
+   "Cineva ne-a ajutat sau ne-a dat ceva: bilet de mulțumire."
+  ],
+  [
+   "Ai plecat cu tata la bazin, iar mama nu e acasă. Ce bilet scrii?",
+   "de informare",
+   [
+    "de solicitare",
+    "de mulțumire",
+    "de felicitare"
+   ],
+   "Anunțăm pe cineva ce facem sau ce s-a întâmplat: bilet de informare."
+  ],
+  [
+   "Vrei ca doamna bibliotecară să-ți păstreze o carte. Ce bilet scrii?",
+   "de solicitare",
+   [
+    "de informare",
+    "de mulțumire",
+    "de felicitare"
+   ],
+   "Cerem ceva: bilet de solicitare."
+  ],
+  [
+   "O colegă ți-a dat o radieră. Ce bilet scrii?",
+   "de mulțumire",
+   [
+    "de informare",
+    "de solicitare",
+    "de felicitare"
+   ],
+   "Cineva ne-a ajutat sau ne-a dat ceva: bilet de mulțumire."
+  ],
+  [
+   "Anunți că ai plecat la antrenament. Ce bilet scrii?",
+   "de informare",
+   [
+    "de solicitare",
+    "de mulțumire",
+    "de felicitare"
+   ],
+   "Anunțăm pe cineva ce facem sau ce s-a întâmplat: bilet de informare."
+  ],
+  [
+   "Vrei ca tata să-ți cumpere un caiet. Ce bilet scrii?",
+   "de solicitare",
+   [
+    "de informare",
+    "de mulțumire",
+    "de felicitare"
+   ],
+   "Cerem ceva: bilet de solicitare."
+  ],
+  [
+   "Sonia ți-a dăruit creioane colorate. Ce bilet scrii?",
+   "de mulțumire",
+   [
+    "de informare",
+    "de solicitare",
+    "de felicitare"
+   ],
+   "Cineva ne-a ajutat sau ne-a dat ceva: bilet de mulțumire."
+  ],
+  [
+   "Mergi cu bunica la piață și mama nu e acasă. Ce bilet scrii?",
+   "de informare",
+   [
+    "de solicitare",
+    "de mulțumire",
+    "de felicitare"
+   ],
+   "Anunțăm pe cineva ce facem sau ce s-a întâmplat: bilet de informare."
+  ],
+  [
+   "Vrei ca fratele tău să-ți ude florile. Ce bilet scrii?",
+   "de solicitare",
+   [
+    "de informare",
+    "de mulțumire",
+    "de felicitare"
+   ],
+   "Cerem ceva: bilet de solicitare."
+  ],
+  [
+   "Vecina ți-a adus mere din grădină. Ce bilet scrii?",
+   "de mulțumire",
+   [
+    "de informare",
+    "de solicitare",
+    "de felicitare"
+   ],
+   "Cineva ne-a ajutat sau ne-a dat ceva: bilet de mulțumire."
+  ],
+  [
+   "Vrei să-i spui mamei că ai hrănit pisica. Ce bilet scrii?",
+   "de informare",
+   [
+    "de solicitare",
+    "de mulțumire",
+    "de felicitare"
+   ],
+   "Anunțăm pe cineva ce facem sau ce s-a întâmplat: bilet de informare."
+  ],
+  [
+   "Vrei să împrumuți creioanele colorate ale unei colege. Ce bilet scrii?",
+   "de solicitare",
+   [
+    "de informare",
+    "de mulțumire",
+    "de felicitare"
+   ],
+   "Cerem ceva: bilet de solicitare."
+  ],
+  [
+   "Doamna învățătoare te-a ajutat să înțelegi o problemă. Ce bilet scrii?",
+   "de mulțumire",
+   [
+    "de informare",
+    "de solicitare",
+    "de felicitare"
+   ],
+   "Cineva ne-a ajutat sau ne-a dat ceva: bilet de mulțumire."
+  ],
+  [
+   "Ce parte a biletului este: Mamă,",
+   "adresarea",
+   [
+    "mesajul",
+    "încheierea",
+    "semnătura"
+   ],
+   "La început scriem cui îi scriem: adresarea."
+  ],
+  [
+   "Ce parte a biletului este: Am plecat cu tata la bazin.",
+   "mesajul",
+   [
+    "adresarea",
+    "încheierea",
+    "semnătura"
+   ],
+   "Ce vrem să spunem este mesajul."
+  ],
+  [
+   "Ce parte a biletului este: Te pupăm!",
+   "încheierea",
+   [
+    "adresarea",
+    "mesajul",
+    "semnătura"
+   ],
+   "Înainte de semnătură scriem o formulă de încheiere."
+  ],
+  [
+   "Ce parte a biletului este: Ilinca",
+   "semnătura",
+   [
+    "adresarea",
+    "mesajul",
+    "încheierea"
+   ],
+   "La sfârșit semnăm: numele celui care scrie."
+  ],
+  [
+   "Ce parte a biletului este: Doamna bibliotecară,",
+   "adresarea",
+   [
+    "mesajul",
+    "încheierea",
+    "semnătura"
+   ],
+   "La început scriem cui îi scriem: adresarea."
+  ],
+  [
+   "Ce parte a biletului este: Vă rog să-mi păstrați cartea până mâine.",
+   "mesajul",
+   [
+    "adresarea",
+    "încheierea",
+    "semnătura"
+   ],
+   "Ce vrem să spunem este mesajul."
+  ],
+  [
+   "Ce parte a biletului este: Matei",
+   "semnătura",
+   [
+    "adresarea",
+    "mesajul",
+    "încheierea"
+   ],
+   "La sfârșit semnăm: numele celui care scrie."
+  ],
+  [
+   "Ce parte a biletului este: Dragă Sonia,",
+   "adresarea",
+   [
+    "mesajul",
+    "încheierea",
+    "semnătura"
+   ],
+   "La început scriem cui îi scriem: adresarea."
+  ],
+  [
+   "Ce parte a biletului este: Îți mulțumesc pentru creioane!",
+   "mesajul",
+   [
+    "adresarea",
+    "încheierea",
+    "semnătura"
+   ],
+   "Ce vrem să spunem este mesajul."
+  ],
+  [
+   "Ce parte a biletului este: Cu drag,",
+   "încheierea",
+   [
+    "adresarea",
+    "mesajul",
+    "semnătura"
+   ],
+   "Înainte de semnătură scriem o formulă de încheiere."
+  ],
+  [
+   "Ce parte a biletului este: Victor",
+   "semnătura",
+   [
+    "adresarea",
+    "mesajul",
+    "încheierea"
+   ],
+   "La sfârșit semnăm: numele celui care scrie."
+  ],
+  [
+   "Pleci la bunici și vrei ca sora ta să știe. Ce bilet scrii?",
+   "de informare",
+   [
+    "de solicitare",
+    "de mulțumire",
+    "de felicitare"
+   ],
+   "Anunțăm pe cineva ce facem sau ce s-a întâmplat: bilet de informare."
+  ],
+  [
+   "Vrei ca mama să-ți facă clătite. Ce bilet scrii?",
+   "de solicitare",
+   [
+    "de informare",
+    "de mulțumire",
+    "de felicitare"
+   ],
+   "Cerem ceva: bilet de solicitare."
+  ],
+  [
+   "Bunica ți-a tricotat un fular. Ce bilet scrii?",
+   "de mulțumire",
+   [
+    "de informare",
+    "de solicitare",
+    "de felicitare"
+   ],
+   "Cineva ne-a ajutat sau ne-a dat ceva: bilet de mulțumire."
+  ],
+  [
+   "Ai scos cățelul la plimbare. Ce bilet scrii?",
+   "de informare",
+   [
+    "de solicitare",
+    "de mulțumire",
+    "de felicitare"
+   ],
+   "Anunțăm pe cineva ce facem sau ce s-a întâmplat: bilet de informare."
+  ],
+  [
+   "Vrei ca un coleg să-ți aducă înapoi cartea. Ce bilet scrii?",
+   "de solicitare",
+   [
+    "de informare",
+    "de mulțumire",
+    "de felicitare"
+   ],
+   "Cerem ceva: bilet de solicitare."
+  ],
+  [
+   "Vărul tău ți-a împrumutat bicicleta. Ce bilet scrii?",
+   "de mulțumire",
+   [
+    "de informare",
+    "de solicitare",
+    "de felicitare"
+   ],
+   "Cineva ne-a ajutat sau ne-a dat ceva: bilet de mulțumire."
+  ],
+  [
+   "Ai mers cu Ana la locul de joacă. Ce bilet scrii?",
+   "de informare",
+   [
+    "de solicitare",
+    "de mulțumire",
+    "de felicitare"
+   ],
+   "Anunțăm pe cineva ce facem sau ce s-a întâmplat: bilet de informare."
+  ],
+  [
+   "Vrei ca tata să te ia de la școală. Ce bilet scrii?",
+   "de solicitare",
+   [
+    "de informare",
+    "de mulțumire",
+    "de felicitare"
+   ],
+   "Cerem ceva: bilet de solicitare."
+  ],
+  [
+   "Ce parte a biletului este: Dragă Ioana,",
+   "adresarea",
+   [
+    "mesajul",
+    "încheierea",
+    "semnătura"
+   ],
+   "La început scriem cui îi scriem: adresarea."
+  ],
+  [
+   "Ce parte a biletului este: Te rog să-mi aduci mâine cartea.",
+   "mesajul",
+   [
+    "adresarea",
+    "încheierea",
+    "semnătura"
+   ],
+   "Ce vrem să spunem este mesajul."
+  ],
+  [
+   "Ce parte a biletului este: Te pup!",
+   "încheierea",
+   [
+    "adresarea",
+    "mesajul",
+    "semnătura"
+   ],
+   "Înainte de semnătură scriem o formulă de încheiere."
+  ],
+  [
+   "Ce parte a biletului este: Radu",
+   "semnătura",
+   [
+    "adresarea",
+    "mesajul",
+    "încheierea"
+   ],
+   "La sfârșit semnăm: numele celui care scrie."
+  ],
+  [
+   "Ce parte a biletului este: Doamnă vecină,",
+   "adresarea",
+   [
+    "mesajul",
+    "încheierea",
+    "semnătura"
+   ],
+   "La început scriem cui îi scriem: adresarea."
+  ],
+  [
+   "Ce parte a biletului este: Vă mulțumim pentru prăjitură!",
+   "mesajul",
+   [
+    "adresarea",
+    "încheierea",
+    "semnătura"
+   ],
+   "Ce vrem să spunem este mesajul."
+  ],
+  [
+   "Câte feluri de bilete am învățat?",
+   "trei",
+   [
+    "două",
+    "patru",
+    "cinci"
+   ],
+   "De informare, de solicitare și de mulțumire."
+  ],
+  [
+   "Ce părți are biletul?",
+   "adresarea, mesajul, încheierea, semnătura",
+   [
+    "titlul, autorul, textul",
+    "doar mesajul",
+    "desenul și data"
+   ],
+   "Toate biletele au aceleași părți."
+  ],
+  [
+   "Cum este un bilet?",
+   "scurt și clar",
+   [
+    "foarte lung",
+    "fără înțeles",
+    "doar cu desene"
+   ],
+   "Biletul este un mesaj scurt."
+  ],
+  [
+   "Ce scriem la începutul biletului?",
+   "cui îi scriem",
+   [
+    "numele nostru",
+    "o poveste",
+    "data nașterii"
+   ],
+   "Întâi adresarea: cui îi scriem."
+  ],
+  [
+   "Ce scriem la sfârșitul biletului?",
+   "semnătura",
+   [
+    "adresarea",
+    "titlul",
+    "o ghicitoare"
+   ],
+   "La sfârșit semnăm."
+  ],
+  [
+   "Ce parte arată cine a scris biletul?",
+   "semnătura",
+   [
+    "adresarea",
+    "mesajul",
+    "încheierea"
+   ],
+   "Semnătura este numele celui care scrie."
+  ],
+  [
+   "Cum îi cerem politicos ceva doamnei învățătoare?",
+   "Vă rog să…",
+   [
+    "Dă-mi repede…",
+    "Vreau acum…",
+    "Hei, adu-mi…"
+   ],
+   "Unui adult îi cerem politicos, cu vă rog."
+  ],
+  [
+   "Cum ne adresăm politicos unui adult?",
+   "Vă rog",
+   [
+    "Hei, tu",
+    "Dă-mi",
+    "Vreau"
+   ],
+   "Adulților le scriem cu vă rog, vă mulțumesc."
+  ],
+  [
+   "Biletul de mulțumire arată recunoștință.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Mulțumim cuiva care ne-a ajutat."
+  ],
+  [
+   "Ce parte a biletului e mai lungă?",
+   "mesajul",
+   [
+    "semnătura",
+    "adresarea",
+    "încheierea"
+   ],
+   "Mesajul spune ce vrem."
+  ],
+  [
+   "Câte părți are un bilet?",
+   "patru",
+   [
+    "trei",
+    "două",
+    "cinci"
+   ],
+   "Adresarea, mesajul, încheierea, semnătura."
+  ],
+  [
+   "Biletul de solicitare anunță unde suntem.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Biletul de solicitare cere ceva. Cel de informare anunță."
+  ]
+ ],
+ "normal": [
+  [
+   "Vrei să-i spui fratelui că te-ai dus la bibliotecă. Ce bilet scrii?",
+   "de informare",
+   [
+    "de solicitare",
+    "de mulțumire",
+    "de felicitare"
+   ],
+   "Anunțăm pe cineva ce facem sau ce s-a întâmplat: bilet de informare."
+  ],
+  [
+   "Vrei ca mama să te trezească devreme. Ce bilet scrii?",
+   "de solicitare",
+   [
+    "de informare",
+    "de mulțumire",
+    "de felicitare"
+   ],
+   "Cerem ceva: bilet de solicitare."
+  ],
+  [
+   "Mătușa ți-a trimis o carte de povești. Ce bilet scrii?",
+   "de mulțumire",
+   [
+    "de informare",
+    "de solicitare",
+    "de felicitare"
+   ],
+   "Cineva ne-a ajutat sau ne-a dat ceva: bilet de mulțumire."
+  ],
+  [
+   "Ai terminat temele și ai ieșit în curte. Ce bilet scrii?",
+   "de informare",
+   [
+    "de solicitare",
+    "de mulțumire",
+    "de felicitare"
+   ],
+   "Anunțăm pe cineva ce facem sau ce s-a întâmplat: bilet de informare."
+  ],
+  [
+   "Vrei ca vecinul să-ți arunce mingea înapoi peste gard. Ce bilet scrii?",
+   "de solicitare",
+   [
+    "de informare",
+    "de mulțumire",
+    "de felicitare"
+   ],
+   "Cerem ceva: bilet de solicitare."
+  ],
+  [
+   "Un coleg te-a ajutat să-ți găsești mănușa. Ce bilet scrii?",
+   "de mulțumire",
+   [
+    "de informare",
+    "de solicitare",
+    "de felicitare"
+   ],
+   "Cineva ne-a ajutat sau ne-a dat ceva: bilet de mulțumire."
+  ],
+  [
+   "A sunat bunicul, iar tata nu e acasă. Ce bilet scrii?",
+   "de informare",
+   [
+    "de solicitare",
+    "de mulțumire",
+    "de felicitare"
+   ],
+   "Anunțăm pe cineva ce facem sau ce s-a întâmplat: bilet de informare."
+  ],
+  [
+   "Vrei o fișă în plus de la doamna învățătoare. Ce bilet scrii?",
+   "de solicitare",
+   [
+    "de informare",
+    "de mulțumire",
+    "de felicitare"
+   ],
+   "Cerem ceva: bilet de solicitare."
+  ],
+  [
+   "Fratele mai mare ți-a făcut un desen frumos. Ce bilet scrii?",
+   "de mulțumire",
+   [
+    "de informare",
+    "de solicitare",
+    "de felicitare"
+   ],
+   "Cineva ne-a ajutat sau ne-a dat ceva: bilet de mulțumire."
+  ],
+  [
+   "Ce parte a biletului este: Tată,",
+   "adresarea",
+   [
+    "mesajul",
+    "încheierea",
+    "semnătura"
+   ],
+   "La început scriem cui îi scriem: adresarea."
+  ],
+  [
+   "Ce parte a biletului este: Ne întoarcem la ora 6.",
+   "mesajul",
+   [
+    "adresarea",
+    "încheierea",
+    "semnătura"
+   ],
+   "Ce vrem să spunem este mesajul."
+  ],
+  [
+   "Ce parte a biletului este: Cu respect,",
+   "încheierea",
+   [
+    "adresarea",
+    "mesajul",
+    "semnătura"
+   ],
+   "Înainte de semnătură scriem o formulă de încheiere."
+  ],
+  [
+   "Ce parte a biletului este: Dragă bunicule,",
+   "adresarea",
+   [
+    "mesajul",
+    "încheierea",
+    "semnătura"
+   ],
+   "La început scriem cui îi scriem: adresarea."
+  ],
+  [
+   "Ce parte a biletului este: Am hrănit pisica și am udat florile.",
+   "mesajul",
+   [
+    "adresarea",
+    "încheierea",
+    "semnătura"
+   ],
+   "Ce vrem să spunem este mesajul."
+  ],
+  [
+   "Ce parte a biletului este: Pe curând!",
+   "încheierea",
+   [
+    "adresarea",
+    "mesajul",
+    "semnătura"
+   ],
+   "Înainte de semnătură scriem o formulă de încheiere."
+  ],
+  [
+   "Ce parte a biletului este: Ana",
+   "semnătura",
+   [
+    "adresarea",
+    "mesajul",
+    "încheierea"
+   ],
+   "La sfârșit semnăm: numele celui care scrie."
+  ],
+  [
+   "Ai udat florile, iar mama nu știe. Ce bilet scrii?",
+   "de informare",
+   [
+    "de solicitare",
+    "de mulțumire",
+    "de felicitare"
+   ],
+   "Anunțăm pe cineva ce facem sau ce s-a întâmplat: bilet de informare."
+  ],
+  [
+   "Vrei ca fratele să nu-ți mute jucăriile. Ce bilet scrii?",
+   "de solicitare",
+   [
+    "de informare",
+    "de mulțumire",
+    "de felicitare"
+   ],
+   "Cerem ceva: bilet de solicitare."
+  ],
+  [
+   "Un vecin ți-a găsit cheile pierdute. Ce bilet scrii?",
+   "de mulțumire",
+   [
+    "de informare",
+    "de solicitare",
+    "de felicitare"
+   ],
+   "Cineva ne-a ajutat sau ne-a dat ceva: bilet de mulțumire."
+  ],
+  [
+   "Ai plecat la ora de pian. Ce bilet scrii?",
+   "de informare",
+   [
+    "de solicitare",
+    "de mulțumire",
+    "de felicitare"
+   ],
+   "Anunțăm pe cineva ce facem sau ce s-a întâmplat: bilet de informare."
+  ],
+  [
+   "Vrei să împrumuți o umbrelă de la vecina. Ce bilet scrii?",
+   "de solicitare",
+   [
+    "de informare",
+    "de mulțumire",
+    "de felicitare"
+   ],
+   "Cerem ceva: bilet de solicitare."
+  ],
+  [
+   "Prietena ta te-a ajutat să faci un afiș. Ce bilet scrii?",
+   "de mulțumire",
+   [
+    "de informare",
+    "de solicitare",
+    "de felicitare"
+   ],
+   "Cineva ne-a ajutat sau ne-a dat ceva: bilet de mulțumire."
+  ],
+  [
+   "Ai terminat laptele și vrei ca mama să știe. Ce bilet scrii?",
+   "de informare",
+   [
+    "de solicitare",
+    "de mulțumire",
+    "de felicitare"
+   ],
+   "Anunțăm pe cineva ce facem sau ce s-a întâmplat: bilet de informare."
+  ],
+  [
+   "Doamna de la cantină ți-a dat o felie de cozonac. Ce bilet scrii?",
+   "de mulțumire",
+   [
+    "de informare",
+    "de solicitare",
+    "de felicitare"
+   ],
+   "Cineva ne-a ajutat sau ne-a dat ceva: bilet de mulțumire."
+  ],
+  [
+   "Ce parte a biletului este: Cu prețuire,",
+   "încheierea",
+   [
+    "adresarea",
+    "mesajul",
+    "semnătura"
+   ],
+   "Înainte de semnătură scriem o formulă de încheiere."
+  ],
+  [
+   "Ce parte a biletului este: Sofia",
+   "semnătura",
+   [
+    "adresarea",
+    "mesajul",
+    "încheierea"
+   ],
+   "La sfârșit semnăm: numele celui care scrie."
+  ],
+  [
+   "Ce parte a biletului este: Bunico,",
+   "adresarea",
+   [
+    "mesajul",
+    "încheierea",
+    "semnătura"
+   ],
+   "La început scriem cui îi scriem: adresarea."
+  ],
+  [
+   "Ce parte a biletului este: Am plecat la școală.",
+   "mesajul",
+   [
+    "adresarea",
+    "încheierea",
+    "semnătura"
+   ],
+   "Ce vrem să spunem este mesajul."
+  ],
+  [
+   "Ce parte a biletului este: Te iubesc!",
+   "încheierea",
+   [
+    "adresarea",
+    "mesajul",
+    "semnătura"
+   ],
+   "Înainte de semnătură scriem o formulă de încheiere."
+  ],
+  [
+   "Ce parte a biletului este: Familia Popa",
+   "semnătura",
+   [
+    "adresarea",
+    "mesajul",
+    "încheierea"
+   ],
+   "La sfârșit semnăm: numele celui care scrie."
+  ],
+  [
+   "Ce află mama din biletul: Am plecat cu tata la bazin. Ne întoarcem la ora 6.?",
+   "unde suntem și când venim",
+   [
+    "ce e la televizor",
+    "ce culoare ne place",
+    "ce am mâncat"
+   ],
+   "Un bilet de informare spune clar unde și când."
+  ],
+  [
+   "Cum încheiem biletul de solicitare către doamna bibliotecară?",
+   "Vă mulțumesc!",
+   [
+    "Te pup!",
+    "Pa, pa!",
+    "Gata!"
+   ],
+   "Unui adult îi mulțumim politicos."
+  ],
+  [
+   "Cum încheiem un bilet către o prietenă?",
+   "Cu drag,",
+   [
+    "Cu respect,",
+    "Stimată doamnă,",
+    "Vă rog,"
+   ],
+   "Pentru o prietenă: Cu drag."
+  ],
+  [
+   "Cum începem un bilet către doamna bibliotecară?",
+   "Doamna bibliotecară,",
+   [
+    "Hei, tu,",
+    "Bibliotecaro!",
+    "Salut,"
+   ],
+   "O adresare politicoasă, urmată de virgulă."
+  ],
+  [
+   "Ce semn punem după adresare, ca în: Mamă?",
+   "virgula",
+   [
+    "punctul",
+    "semnul întrebării",
+    "două puncte"
+   ],
+   "Adresarea e urmată de virgulă: Mamă,"
+  ],
+  [
+   "Ce scriem într-un bilet de mulțumire?",
+   "pentru ce mulțumim și cum ne-a ajutat",
+   [
+    "doar numele nostru",
+    "ce vrem să primim",
+    "unde plecăm"
+   ],
+   "Spunem pentru ce mulțumim."
+  ],
+  [
+   "Ce scriem într-un bilet de solicitare?",
+   "ce cerem, politicos",
+   [
+    "ce am mâncat",
+    "o poveste lungă",
+    "doar mulțumesc"
+   ],
+   "Cerem ceva, cu te rog sau vă rog."
+  ],
+  [
+   "Ce scriem într-un bilet de informare?",
+   "ce s-a întâmplat, unde și când",
+   [
+    "ce cadou vrem",
+    "o ghicitoare",
+    "doar semnătura"
+   ],
+   "Informăm pe cineva."
+  ],
+  [
+   "Care este ordinea părților biletului?",
+   "adresarea, mesajul, încheierea, semnătura",
+   [
+    "semnătura, mesajul, adresarea, încheierea",
+    "mesajul, adresarea, semnătura, încheierea",
+    "încheierea, adresarea, mesajul, semnătura"
+   ],
+   "Cui, ce, cum încheiem, cine."
+  ],
+  [
+   "Unde lași biletul pentru mama?",
+   "unde îl vede, pe masă",
+   [
+    "în coșul de gunoi",
+    "sub covor",
+    "în ghiozdanul tău"
+   ],
+   "Biletul trebuie văzut."
+  ],
+  [
+   "Când mulțumim în biletul de solicitare?",
+   "la sfârșit, înainte să primim ce am cerut",
+   [
+    "niciodată",
+    "doar după ce primim",
+    "la început, înainte de adresare"
+   ],
+   "Încheiem cu o mulțumire."
+  ],
+  [
+   "Ce bilet a scris Matei? Doamna bibliotecară, Vă rog să-mi păstrați cartea până mâine. Vă mulțumesc! Matei",
+   "de solicitare",
+   [
+    "de informare",
+    "de mulțumire",
+    "de felicitare"
+   ],
+   "Matei cere ceva: bilet de solicitare."
+  ],
+  [
+   "Ce bilet a scris Ilinca? Mamă, Am plecat cu tata la bazin. Ne întoarcem la ora 6. Te pupăm! Ilinca",
+   "de informare",
+   [
+    "de solicitare",
+    "de mulțumire",
+    "de felicitare"
+   ],
+   "Ilinca anunță unde e: bilet de informare."
+  ],
+  [
+   "Ce bilet a scris Victor? Dragă Sonia, Îți mulțumesc pentru creioane! Am colorat cu ele un fluture. Cu drag, Victor",
+   "de mulțumire",
+   [
+    "de solicitare",
+    "de informare",
+    "de felicitare"
+   ],
+   "Victor mulțumește: bilet de mulțumire."
+  ],
+  [
+   "Ce urmează după adresare?",
+   "mesajul",
+   [
+    "semnătura",
+    "data",
+    "titlul"
+   ],
+   "Cui îi scriem, apoi ce vrem să spunem."
+  ],
+  [
+   "Ce urmează după încheiere?",
+   "semnătura",
+   [
+    "adresarea",
+    "mesajul",
+    "titlul"
+   ],
+   "La sfârșit semnăm."
+  ],
+  [
+   "Pe ce scriem biletul?",
+   "pe o foaie",
+   [
+    "pe perete",
+    "pe masă",
+    "pe mână"
+   ],
+   "Biletul se scrie pe hârtie."
+  ],
+  [
+   "Ce încheiere folosește Ilinca pentru mama?",
+   "Te pupăm!",
+   [
+    "Cu respect,",
+    "Stimată doamnă,",
+    "Vă rog frumos,"
+   ],
+   "Pentru mama: o încheiere caldă."
+  ],
+  [
+   "Cine semnează biletul?",
+   "cel care îl scrie",
+   [
+    "cel care îl primește",
+    "doamna învățătoare",
+    "nimeni"
+   ],
+   "Semnătura e numele celui care scrie."
+  ],
+  [
+   "Cum scriem numele din semnătură?",
+   "cu literă mare",
+   [
+    "cu literă mică",
+    "cu cifre",
+    "doar cu un desen"
+   ],
+   "Numele se scriu cu literă mare."
+  ],
+  [
+   "Când lăsăm un bilet de informare?",
+   "când cel căruia îi scriem nu e acasă",
+   [
+    "când suntem lângă el și vorbim",
+    "când e ziua lui de naștere",
+    "când vrem să-i cerem ceva"
+   ],
+   "Biletul îi spune ce s-a întâmplat cât am lipsit."
+  ],
+  [
+   "Cui i-a scris Victor biletul: Dragă Sonia, Îți mulțumesc pentru creioane!?",
+   "Soniei",
+   [
+    "lui Victor",
+    "mamei",
+    "doamnei învățătoare"
+   ],
+   "Adresarea arată cui îi scriem: Dragă Sonia."
+  ]
+ ],
+ "greu": [
+  [
+   "Ce lipsește? Tată, Te rog să-mi cumperi un caiet. Mulțumesc!",
+   "semnătura",
+   [
+    "mesajul",
+    "adresarea",
+    "încheierea"
+   ],
+   "Tata nu știe cine i-a scris. Lipsește semnătura."
+  ],
+  [
+   "Ce lipsește? Am plecat la bunica. Ne vedem diseară. Te pup! Ana",
+   "adresarea",
+   [
+    "mesajul",
+    "semnătura",
+    "încheierea"
+   ],
+   "Nu știm cui îi scrie Ana. Lipsește adresarea."
+  ],
+  [
+   "Ce lipsește? Dragă Ioana, Cu drag, Mihai",
+   "mesajul",
+   [
+    "adresarea",
+    "semnătura",
+    "încheierea"
+   ],
+   "Nu scrie nimic între adresare și încheiere."
+  ],
+  [
+   "Ce lipsește? Mamă, Am plecat la antrenament. Dan",
+   "încheierea",
+   [
+    "adresarea",
+    "mesajul",
+    "semnătura"
+   ],
+   "Înainte de semnătură lipsește o formulă de încheiere."
+  ],
+  [
+   "Ce nu e clar în biletul: Mamă, Am plecat. Te pup! Ana?",
+   "unde a plecat și când vine",
+   [
+    "cine a scris acest bilet",
+    "cui i-a scris Ana biletul",
+    "nu lipsește nimic din el"
+   ],
+   "Biletul de informare spune unde și când."
+  ],
+  [
+   "Ce mesaj e cel mai bun pentru un bilet de informare?",
+   "Sunt la Ioana, în bloc. Vin la ora 5.",
+   [
+    "Am plecat undeva, ne vedem mai târziu.",
+    "Nu știu încă unde merg și când vin.",
+    "Am ieșit și eu, nu mă căuta, te rog."
+   ],
+   "Spunem clar unde suntem și când venim."
+  ],
+  [
+   "Ce mesaj e cel mai potrivit pentru doamna bibliotecară?",
+   "Vă rog să-mi păstrați cartea până mâine.",
+   [
+    "Păstrează-mi și mie cartea aia până mâine!",
+    "Dă-mi cartea acum, că am nevoie de ea.",
+    "Vreau cartea, te rog, păstreaz-o tu."
+   ],
+   "Unui adult îi scriem politicos: vă rog."
+  ],
+  [
+   "Ce mesaj e cel mai potrivit pentru o colegă?",
+   "Te rog să-mi împrumuți rigla.",
+   [
+    "Vă rog să-mi împrumutați rigla.",
+    "Dă-mi rigla!",
+    "Rigla!"
+   ],
+   "Unei colege îi scriem: te rog."
+  ],
+  [
+   "Care încheiere se potrivește unui bilet către bunica?",
+   "Te iubesc!",
+   [
+    "Cu respect,",
+    "Stimată doamnă,",
+    "Vă rog!"
+   ],
+   "Bunicii îi scriem cu drag: Te iubesc!"
+  ],
+  [
+   "Care încheiere se potrivește unui bilet către doamna directoare?",
+   "Cu respect,",
+   [
+    "Te pup!",
+    "Pa, pa!",
+    "Te iubesc!"
+   ],
+   "Unui adult îi scriem politicos."
+  ],
+  [
+   "Care adresare se potrivește unui bilet către vecinul nostru, domnul Popescu?",
+   "Domnule Popescu,",
+   [
+    "Hei, Popescu!",
+    "Salutare, vecine Popescu!",
+    "Popescule,"
+   ],
+   "Unui adult îi scriem politicos."
+  ],
+  [
+   "Care bilet de informare e complet?",
+   "Tată, Sunt la bunica. Vin la ora 7. Te pup! Mara",
+   [
+    "Tată, Sunt la bunica, lângă parc. Te pup mult! Mara",
+    "Sunt la bunica, lângă parc. Vin la ora 7. Te pup! Mara",
+    "Tată, Sunt la bunica, lângă parc. Vin la ora 7. Te pup!"
+   ],
+   "Are adresare, mesaj clar, încheiere și semnătură."
+  ],
+  [
+   "Care bilet de mulțumire e complet?",
+   "Dragă Dan, Mulțumesc pentru carte! Mi-a plăcut mult. Cu drag, Ana",
+   [
+    "Dragă Dan, Mulțumesc mult pentru carte! Mi-a plăcut foarte mult. Cu drag,",
+    "Mulțumesc mult pentru carte! Mi-a plăcut foarte mult. Cu drag, Ana",
+    "Dragă Dan, Am citit cartea ta toată, într-o singură zi. Cu drag, Ana"
+   ],
+   "Are toate părțile și spune pentru ce mulțumește."
+  ],
+  [
+   "Ce greșeală are biletul către doamna învățătoare: Dă-mi o fișă. Andrei?",
+   "nu e politicos și nu are adresare",
+   [
+    "este mult prea lung pentru un bilet",
+    "nu are semnătura lui Andrei",
+    "nu are nicio greșeală, e foarte bun"
+   ],
+   "Adulților le scriem: Doamna învățătoare, Vă rog să-mi dați…"
+  ],
+  [
+   "Ce greșeală are biletul: Dragă Mihai, Îți mulțumesc pentru minge! Cu drag,?",
+   "lipsește semnătura",
+   [
+    "lipsește adresarea",
+    "lipsește mesajul",
+    "nu are nicio greșeală"
+   ],
+   "Mihai nu știe cine i-a scris."
+  ],
+  [
+   "Cine primește biletul: Doamna bibliotecară, Vă rog să-mi păstrați cartea. Vă mulțumesc! Matei",
+   "doamna bibliotecară",
+   [
+    "Matei",
+    "mama lui Matei",
+    "colegul de bancă al lui Matei"
+   ],
+   "Adresarea arată cui îi scriem."
+  ],
+  [
+   "Cine a scris biletul: Doamna bibliotecară, Vă rog să-mi păstrați cartea. Vă mulțumesc! Matei",
+   "Matei",
+   [
+    "doamna bibliotecară",
+    "mama lui Matei",
+    "un coleg"
+   ],
+   "Semnătura arată cine a scris."
+  ],
+  [
+   "De ce scrie Matei vă rog, nu te rog?",
+   "pentru că scrie unui adult",
+   [
+    "pentru că așa e mai scurt de scris",
+    "pentru că bibliotecara e prietena lui",
+    "pentru că a greșit din grabă"
+   ],
+   "Unui adult îi scriem politicos."
+  ],
+  [
+   "Ce scrie Victor în mesaj, pe lângă mulțumire?",
+   "cum a folosit darul",
+   [
+    "unde pleacă",
+    "ce vrea să primească",
+    "ce oră e"
+   ],
+   "Am colorat cu ele un fluture: arată cum l-a ajutat darul."
+  ],
+  [
+   "Ai uitat să scrii ora în biletul de informare. Ce nu va ști mama?",
+   "când te întorci",
+   [
+    "unde ești",
+    "cine a scris biletul",
+    "cui i-ai scris"
+   ],
+   "Ora spune când ne întoarcem."
+  ],
+  [
+   "Vrei să-i mulțumești vecinei pentru mere. Cu ce începi?",
+   "Doamnă vecină,",
+   [
+    "Cu drag,",
+    "Mulțumesc!",
+    "Ana"
+   ],
+   "Biletul începe cu adresarea."
+  ],
+  [
+   "Vrei să-i ceri mamei voie să mergi la Ioana. Ce bilet scrii?",
+   "de solicitare",
+   [
+    "de informare",
+    "de mulțumire",
+    "de felicitare"
+   ],
+   "Ceri voie: bilet de solicitare."
+  ],
+  [
+   "Ai mers la Ioana cu voia mamei și vrei să știe că ai ajuns. Ce bilet scrii?",
+   "de informare",
+   [
+    "de solicitare",
+    "de mulțumire",
+    "de felicitare"
+   ],
+   "Anunți ceva: bilet de informare."
+  ],
+  [
+   "Ioana te-a ajutat să-ți repari zmeul. Ce bilet îi scrii?",
+   "de mulțumire",
+   [
+    "de solicitare",
+    "de informare",
+    "de felicitare"
+   ],
+   "Te-a ajutat: îi mulțumești."
+  ],
+  [
+   "Ce bilet este acesta? Doamnă vecină, Vă mulțumim pentru prăjitură! A fost foarte bună. Familia Popa",
+   "de mulțumire",
+   [
+    "de solicitare",
+    "de informare",
+    "de felicitare"
+   ],
+   "Vecinii mulțumesc pentru prăjitură."
+  ],
+  [
+   "Ce bilet este acesta? Dragă Radu, Te rog să-mi aduci mâine mingea mea. Mulțumesc! Alex",
+   "de solicitare",
+   [
+    "de mulțumire",
+    "de informare",
+    "de felicitare"
+   ],
+   "Alex cere ceva: mingea."
+  ],
+  [
+   "Ce bilet este acesta? Bunico, Am mâncat și am plecat la școală. Te pup! Ionuț",
+   "de informare",
+   [
+    "de solicitare",
+    "de mulțumire",
+    "de felicitare"
+   ],
+   "Ionuț anunță ce a făcut."
+  ],
+  [
+   "Biletul de solicitare se încheie cu o mulțumire.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Mulțumim chiar înainte să primim ce am cerut."
+  ],
+  [
+   "Unui adult pe care nu-l cunoaștem bine îi scriem te rog.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Îi scriem politicos: vă rog."
+  ],
+  [
+   "Biletul fără semnătură e complet.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Fără semnătură nu știm cine a scris."
+  ],
+  [
+   "Ce bilet este acesta? Tată, Te rog să mă iei de la școală la ora 12. Mulțumesc! Ana",
+   "de solicitare",
+   [
+    "de informare",
+    "de mulțumire",
+    "de felicitare"
+   ],
+   "Ana cere ceva."
+  ],
+  [
+   "Ce bilet este acesta? Dragă bunico, Îți mulțumesc pentru fular! Îl port în fiecare zi. Te iubesc! Mara",
+   "de mulțumire",
+   [
+    "de solicitare",
+    "de informare",
+    "de felicitare"
+   ],
+   "Mara mulțumește pentru fular."
+  ],
+  [
+   "Ce bilet este acesta? Mamă, Am scos cățelul la plimbare. Venim imediat. Te pup! Dan",
+   "de informare",
+   [
+    "de solicitare",
+    "de mulțumire",
+    "de felicitare"
+   ],
+   "Dan anunță unde e."
+  ],
+  [
+   "Ce bilet este acesta? Doamnă vecină, Vă rog să ne împrumutați o umbrelă. Vă mulțumim! Familia Ionescu",
+   "de solicitare",
+   [
+    "de informare",
+    "de mulțumire",
+    "de felicitare"
+   ],
+   "Familia cere ceva, politicos."
+  ],
+  [
+   "Ce bilet este acesta? Dragă Sofia, Mulțumesc că m-ai ajutat la afiș! A ieșit minunat. Cu drag, Ilinca",
+   "de mulțumire",
+   [
+    "de solicitare",
+    "de informare",
+    "de felicitare"
+   ],
+   "Ilinca mulțumește pentru ajutor."
+  ],
+  [
+   "Ce bilet este acesta? Bunicule, Am plecat cu mama la doctor. Ne întoarcem la prânz. Te pupăm! Radu",
+   "de informare",
+   [
+    "de solicitare",
+    "de mulțumire",
+    "de felicitare"
+   ],
+   "Radu anunță unde e și când vine."
+  ],
+  [
+   "Câte părți are biletul? Mamă, Am plecat la bunica. Ana",
+   "trei",
+   [
+    "patru",
+    "două",
+    "cinci"
+   ],
+   "Adresare, mesaj, semnătură. Lipsește încheierea."
+  ],
+  [
+   "Câte părți are biletul? Dragă Dan, Mulțumesc pentru minge! Cu drag, Ana",
+   "patru",
+   [
+    "trei",
+    "două",
+    "cinci"
+   ],
+   "Are toate cele patru părți."
+  ],
+  [
+   "Câte părți are biletul? Te rog să-mi aduci caietul. Mihai",
+   "două",
+   [
+    "trei",
+    "patru",
+    "una"
+   ],
+   "Doar mesaj și semnătură."
+  ],
+  [
+   "Câte părți are biletul? Bunico, Te pup! Ionuț",
+   "trei",
+   [
+    "patru",
+    "două",
+    "una"
+   ],
+   "Adresare, încheiere, semnătură. Lipsește mesajul."
+  ],
+  [
+   "Ce lipsește? Doamna învățătoare, Vă rog să-mi dați o fișă. Andrei",
+   "încheierea",
+   [
+    "adresarea",
+    "mesajul",
+    "semnătura"
+   ],
+   "Lipsește Vă mulțumesc!, înainte de semnătură."
+  ],
+  [
+   "Ce lipsește? Dragă Ana, Îți mulțumesc pentru carte! Cu drag,",
+   "semnătura",
+   [
+    "adresarea",
+    "mesajul",
+    "încheierea"
+   ],
+   "Ana nu știe cine i-a scris."
+  ],
+  [
+   "Ce lipsește? Am plecat la bazin. Vin la ora 6. Te pup! Mihai",
+   "adresarea",
+   [
+    "mesajul",
+    "semnătura",
+    "încheierea"
+   ],
+   "Nu știm cui îi scrie."
+  ],
+  [
+   "Ce lipsește? Mamă, Te pupăm! Ilinca",
+   "mesajul",
+   [
+    "adresarea",
+    "semnătura",
+    "încheierea"
+   ],
+   "Mama nu află nimic: lipsește mesajul."
+  ],
+  [
+   "Ce cuvinte arată politețea în: Doamna bibliotecară, Vă rog să-mi păstrați cartea.?",
+   "Vă rog",
+   [
+    "cartea",
+    "mâine",
+    "să-mi"
+   ],
+   "Vă rog e forma politicoasă."
+  ],
+  [
+   "Ce scrii în mesajul unui bilet de mulțumire către bunica?",
+   "Îți mulțumesc pentru fular!",
+   [
+    "Te rog să-mi faci un fular.",
+    "Am plecat la școală.",
+    "Vreau încă un fular."
+   ],
+   "Spunem pentru ce mulțumim."
+  ],
+  [
+   "Ce semn punem după încheierea Cu drag?",
+   "virgula",
+   [
+    "punctul",
+    "semnul întrebării",
+    "două puncte"
+   ],
+   "Cu drag, apoi semnătura pe rândul următor."
+  ],
+  [
+   "Ce bilet este acesta? Dragă Matei, Te rog să-mi împrumuți creionul verde. Mulțumesc! Ana",
+   "de solicitare",
+   [
+    "de informare",
+    "de mulțumire",
+    "de felicitare"
+   ],
+   "Ana cere ceva."
+  ],
+  [
+   "Și copiii mici pot scrie bilete.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Orice copil care știe să scrie poate lăsa un bilet."
+  ],
+  [
+   "Un bilet de informare trebuie să spună unde și când.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Așa știe cine îl citește unde suntem și când venim."
+  ]
+ ]
+}

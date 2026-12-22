@@ -1,0 +1,1809 @@
+{
+ "id": "3-arte-texturi",
+ "titlu": "Texturi de suprafață: cum se simt și cum arată lucrurile",
+ "clasa": 3,
+ "materie": "arte",
+ "usor": [
+  [
+   "Ce este textura?",
+   "felul în care arată și se simte o suprafață",
+   [
+    "culoarea unui obiect",
+    "mărimea unui obiect",
+    "greutatea unui obiect"
+   ],
+   "Textura o simțim cu degetele și o vedem cu ochii.",
+   "✋"
+  ],
+  [
+   "Cu ce simțim textura?",
+   "cu degetele",
+   [
+    "cu urechile închise",
+    "cu nasul",
+    "cu limba"
+   ],
+   "Pipăim suprafața.",
+   "✋"
+  ],
+  [
+   "Cum este scoarța copacului?",
+   "aspră și crăpată",
+   [
+    "netedă și lucioasă ca sticla",
+    "moale și pufoasă",
+    "lichidă"
+   ],
+   "Scoarța e aspră.",
+   "🪵"
+  ],
+  [
+   "Cum este piatra de râu?",
+   "netedă",
+   [
+    "aspră și crăpată ca scoarța",
+    "pufoasă",
+    "lipicioasă"
+   ],
+   "Apa a șlefuit-o.",
+   "🪨"
+  ],
+  [
+   "Cum este blana pisicii?",
+   "moale și pufoasă",
+   [
+    "aspră ca șmirghelul",
+    "tare ca piatra",
+    "lucioasă ca sticla"
+   ],
+   "Blana e moale.",
+   "🐈"
+  ],
+  [
+   "Care e opusul lui „neted”?",
+   "aspru",
+   [
+    "lucios și foarte alunecos",
+    "fin",
+    "moale"
+   ],
+   "Neted – aspru.",
+   "↔️"
+  ],
+  [
+   "Care e opusul lui „moale”?",
+   "tare",
+   [
+    "pufos și catifelat",
+    "fin",
+    "neted"
+   ],
+   "Moale – tare.",
+   "↔️"
+  ],
+  [
+   "Care e opusul lui „lucios”?",
+   "mat",
+   [
+    "strălucitor ca oglinda",
+    "neted",
+    "fin"
+   ],
+   "Lucios – mat.",
+   "↔️"
+  ],
+  [
+   "Care e opusul lui „fin”?",
+   "zgrunțuros",
+   [
+    "neted și alunecos",
+    "lucios",
+    "moale"
+   ],
+   "Fin – zgrunțuros.",
+   "↔️"
+  ],
+  [
+   "Cum este nisipul de pe plajă?",
+   "zgrunțuros",
+   [
+    "fin și lucios ca sticla",
+    "lichid",
+    "lipicios"
+   ],
+   "Simți fiecare bob.",
+   "🏖️"
+  ],
+  [
+   "Cum este hârtia glasată?",
+   "fină și lucioasă",
+   [
+    "aspră ca scoarța",
+    "pufoasă",
+    "zgrunțuroasă"
+   ],
+   "Degetul alunecă pe ea.",
+   "📄"
+  ],
+  [
+   "Cum este textura cojii de nucă?",
+   "aspră și zbârcită",
+   [
+    "netedă și lucioasă",
+    "moale și pufoasă",
+    "lichidă"
+   ],
+   "Coaja de nucă e zbârcită.",
+   "🌰"
+  ],
+  [
+   "Ce simți la o oglindă?",
+   "netedă",
+   [
+    "aspră și zgrunțuroasă",
+    "pufoasă",
+    "țepoasă"
+   ],
+   "Oglinda e netedă și lucioasă.",
+   "🪞"
+  ],
+  [
+   "Ce simți la un arici?",
+   "țepi",
+   [
+    "blană moale de pisică",
+    "o suprafață lucioasă",
+    "nimic"
+   ],
+   "Ariciul are țepi.",
+   "🦔"
+  ],
+  [
+   "Ce simți la o pernă de puf?",
+   "moale",
+   [
+    "tare ca piatra",
+    "aspră ca șmirghelul",
+    "țepoasă"
+   ],
+   "Puful e moale.",
+   "🛏️"
+  ],
+  [
+   "Ce simți la șmirghel?",
+   "aspru",
+   [
+    "moale ca puful",
+    "lucios ca sticla",
+    "lipicios"
+   ],
+   "Șmirghelul e foarte aspru.",
+   "🟫"
+  ],
+  [
+   "Ce simți la o minge de sticlă?",
+   "netedă și tare",
+   [
+    "moale și pufoasă",
+    "aspră",
+    "zbârcită"
+   ],
+   "Sticla e netedă.",
+   "🔮"
+  ],
+  [
+   "Cu ce vedem textura?",
+   "cu ochii",
+   [
+    "cu urechile",
+    "cu nasul",
+    "cu gura"
+   ],
+   "Luminile și umbrele ne arată textura.",
+   "👀"
+  ],
+  [
+   "Ce ne arată textura într-o fotografie?",
+   "luminile și umbrele mici",
+   [
+    "mirosul obiectului",
+    "sunetul lui",
+    "gustul"
+   ],
+   "Nu putem atinge, dar vedem.",
+   "📷"
+  ],
+  [
+   "Cum desenăm blana?",
+   "linii scurte și dese",
+   [
+    "un cerc mare, gol",
+    "o pată netedă",
+    "o singură linie dreaptă"
+   ],
+   "Pe direcția firelor.",
+   "🐻"
+  ],
+  [
+   "Cum desenăm lemnul?",
+   "linii lungi și ondulate",
+   [
+    "puncte mici și dese",
+    "un singur pătrat",
+    "nimic"
+   ],
+   "Cu câteva noduri.",
+   "🪵"
+  ],
+  [
+   "Cum desenăm o piatră?",
+   "puncte mici și dese",
+   [
+    "linii lungi și ondulate",
+    "linii scurte, pe direcția firelor",
+    "un cerc gol"
+   ],
+   "Punctele arată textura pietrei.",
+   "🪨"
+  ],
+  [
+   "Cu ce redăm în desen scoarța unui copac?",
+   "linii verticale, frânte",
+   [
+    "un cerc mare",
+    "o pată netedă",
+    "puncte rare"
+   ],
+   "Scoarța e crăpată.",
+   "🌳"
+  ],
+  [
+   "Cum desenăm țepii ariciului?",
+   "linii scurte și ascuțite",
+   [
+    "linii lungi și moi, ondulate",
+    "cercuri",
+    "o pată"
+   ],
+   "Parcă înțeapă!",
+   "🦔"
+  ],
+  [
+   "Ce tehnică folosim ca să copiem textura unei monede?",
+   "frotajul",
+   [
+    "amprentarea în lut",
+    "origami",
+    "acuarela"
+   ],
+   "Frecăm creionul peste foaie.",
+   "🪙"
+  ],
+  [
+   "Cu ce parte a creionului frecăm la frotaj?",
+   "cu latul lui",
+   [
+    "cu vârful ascuțit",
+    "cu guma",
+    "cu capătul de lemn"
+   ],
+   "Latul acoperă suprafața.",
+   "🖍️"
+  ],
+  [
+   "Ce punem peste frunză, la frotaj?",
+   "o foaie subțire",
+   [
+    "un carton gros",
+    "o carte",
+    "o placă de lemn"
+   ],
+   "Foaia subțire lasă să se simtă relieful.",
+   "🍁"
+  ],
+  [
+   "Ce apare pe foaie la frotajul unei frunze?",
+   "nervurile frunzei",
+   [
+    "culoarea frunzei, exact",
+    "mirosul frunzei",
+    "nimic"
+   ],
+   "Relieful se copiază.",
+   "🍃"
+  ],
+  [
+   "Ce facem cu cealaltă mână la frotaj?",
+   "ținem foaia nemișcată",
+   [
+    "ținem un pahar",
+    "aplaudăm",
+    "ne scărpinăm"
+   ],
+   "Ca să nu alunece.",
+   "✋"
+  ],
+  [
+   "Ce e amprentarea?",
+   "apăsăm obiectul în plastilină",
+   [
+    "frecăm creionul pe foaie",
+    "pictăm cu acuarelă",
+    "decupăm"
+   ],
+   "Obiectul lasă urma lui.",
+   "🔘"
+  ],
+  [
+   "În ce apăsăm obiectele la amprentare?",
+   "în plastilină sau lut",
+   [
+    "în apă",
+    "în aer",
+    "în nisip uscat de plajă, mereu"
+   ],
+   "Materialul moale păstrează urma.",
+   "🟫"
+  ],
+  [
+   "Ce obiect lasă o urmă frumoasă în plastilină?",
+   "o scoică",
+   [
+    "o bucată de apă",
+    "o rază de soare",
+    "un sunet"
+   ],
+   "Scoica are textură.",
+   "🐚"
+  ],
+  [
+   "Cum se numește un tablou făcut din texturi lipite?",
+   "tablou tactil",
+   [
+    "tablou de acuarelă",
+    "fotografie",
+    "afiș"
+   ],
+   "Îl citim cu degetele.",
+   "🖼️"
+  ],
+  [
+   "Cine poate „citi” un tablou tactil cu degetele?",
+   "și cei care nu văd",
+   [
+    "doar pisicile",
+    "nimeni",
+    "doar adulții"
+   ],
+   "Texturile se simt.",
+   "🤲"
+  ],
+  [
+   "Ce lipim pe un tablou tactil?",
+   "șmirghel, pânză, nasturi",
+   [
+    "apă și aer",
+    "doar culori de acuarelă",
+    "nimic"
+   ],
+   "Materiale cu texturi diferite.",
+   "🧵"
+  ],
+  [
+   "Ce pungă folosim la jocul cu texturi?",
+   "o pungă de pânză",
+   [
+    "o pungă transparentă",
+    "un ghiozdan deschis",
+    "o cutie de sticlă"
+   ],
+   "Nu trebuie să vedem obiectele.",
+   "👝"
+  ],
+  [
+   "Cum pipăim obiectele din pungă?",
+   "fără să privim",
+   [
+    "cu ochii deschiși",
+    "cu piciorul",
+    "doar cu mănuși groase"
+   ],
+   "Ghicim după textură.",
+   "🙈"
+  ],
+  [
+   "Blana ursului într-o fotografie pare…",
+   "moale",
+   [
+    "tare ca fierul",
+    "lucioasă ca sticla",
+    "netedă ca oglinda"
+   ],
+   "Ochii ne spun textura.",
+   "🐻"
+  ],
+  [
+   "Coaja de ananas pare…",
+   "solzoasă",
+   [
+    "netedă ca sticla",
+    "pufoasă",
+    "lichidă"
+   ],
+   "Are solzi.",
+   "🍍"
+  ],
+  [
+   "Textura o putem doar pipăi, nu și vedea.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "O și vedem.",
+   "👀"
+  ],
+  [
+   "Frotajul copiază textura pe hârtie.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Frecăm peste un obiect.",
+   "🖍️"
+  ],
+  [
+   "Nisipul e fin și lucios ca hârtia glasată.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Nisipul e zgrunțuros.",
+   "🏖️"
+  ],
+  [
+   "Ce material e lucios?",
+   "hârtia glasată",
+   [
+    "scoarța copacului",
+    "lâna",
+    "șmirghelul"
+   ],
+   "Strălucește și e fină.",
+   "✨"
+  ],
+  [
+   "Ce material e mat?",
+   "hârtia de desen",
+   [
+    "oglinda",
+    "sticla",
+    "hârtia glasată"
+   ],
+   "Nu strălucește.",
+   "📄"
+  ],
+  [
+   "Ce simți la o bucată de catifea?",
+   "moale",
+   [
+    "aspră ca scoarța",
+    "țepoasă",
+    "rece ca gheața"
+   ],
+   "Catifeaua e moale.",
+   "🧸"
+  ],
+  [
+   "Ce simți la o cheie?",
+   "tare",
+   [
+    "pufos",
+    "moale ca vata",
+    "lichid"
+   ],
+   "Metalul e tare.",
+   "🔑"
+  ],
+  [
+   "Ce obiect e zgrunțuros?",
+   "zahărul tos",
+   [
+    "sticla",
+    "oglinda",
+    "mătasea"
+   ],
+   "Simți fiecare cristal.",
+   "🧂"
+  ],
+  [
+   "Ce obiect e pufos?",
+   "un nor de vată",
+   [
+    "o piatră",
+    "o cheie",
+    "o cărămidă"
+   ],
+   "Vata e pufoasă.",
+   "☁️"
+  ],
+  [
+   "Ce obiect e țepos?",
+   "un cactus",
+   [
+    "o pernă",
+    "o eșarfă de mătase",
+    "o minge de plajă"
+   ],
+   "Cactusul are țepi.",
+   "🌵"
+  ],
+  [
+   "Ce obiect e alunecos?",
+   "un săpun ud",
+   [
+    "șmirghelul",
+    "scoarța",
+    "nisipul"
+   ],
+   "Săpunul ud alunecă.",
+   "🧼"
+  ],
+  [
+   "În clasa pregătitoare am spus care e moale și care e tare. Azi aflăm că orice suprafață are…",
+   "o textură",
+   [
+    "un sunet",
+    "un miros",
+    "un nume"
+   ],
+   "Textura e peste tot.",
+   "✋"
+  ],
+  [
+   "Ce instrument folosim la frotaj?",
+   "creionul cerat",
+   [
+    "pensula udă",
+    "foarfeca",
+    "acul"
+   ],
+   "Sau latul creionului.",
+   "🖍️"
+  ],
+  [
+   "Ce lasă un nasture apăsat în plastilină?",
+   "urma lui",
+   [
+    "o culoare nouă",
+    "un sunet",
+    "o gaură prin masă"
+   ],
+   "Amprentarea copiază forma și textura.",
+   "🔘"
+  ],
+  [
+   "Ce simți pe o frunză uscată?",
+   "aspră și fragilă",
+   [
+    "moale și umedă ca buretele",
+    "lucioasă ca sticla",
+    "lipicioasă"
+   ],
+   "Frunza uscată se fărâmițează.",
+   "🍂"
+  ],
+  [
+   "Ce simți pe un geam?",
+   "neted",
+   [
+    "aspru și zbârcit",
+    "pufos",
+    "țepos"
+   ],
+   "Sticla e netedă.",
+   "🪟"
+  ]
+ ],
+ "normal": [
+  [
+   "Cum se simte nisipul sub degete și de ce?",
+   "zgrunțuros",
+   [
+    "fin și lucios, degetul alunecă",
+    "moale ca blana",
+    "lichid ca apa"
+   ],
+   "Boabele fac textura zgrunțuroasă.",
+   "🏖️"
+  ],
+  [
+   "Ce pereche de cuvinte opuse descrie textura?",
+   "netedă – aspră",
+   [
+    "mare – mic",
+    "roșu – verde",
+    "sus – jos"
+   ],
+   "Perechi pentru textură.",
+   "↔️"
+  ],
+  [
+   "Ce pereche de cuvinte opuse descrie textura?",
+   "lucioasă – mată",
+   [
+    "cald – rece, la culori",
+    "rapid – încet",
+    "aproape – departe"
+   ],
+   "Lucios înseamnă strălucitor.",
+   "↔️"
+  ],
+  [
+   "Care obiect e și neted, și lucios?",
+   "o oglindă",
+   [
+    "o bucată de șmirghel",
+    "o perie de sârmă",
+    "o scoarță de stejar"
+   ],
+   "Oglinda e netedă și lucioasă.",
+   "🪞"
+  ],
+  [
+   "Care obiect e și aspru, și mat?",
+   "o cărămidă",
+   [
+    "o oglindă nouă",
+    "o hârtie glasată",
+    "un geam curat"
+   ],
+   "Cărămida nu strălucește.",
+   "🧱"
+  ],
+  [
+   "Care obiect e moale și pufos?",
+   "un pui de găină",
+   [
+    "o nucă cu coajă",
+    "o piatră de râu",
+    "o cheie de metal"
+   ],
+   "Puful e moale.",
+   "🐥"
+  ],
+  [
+   "Cum desenezi o bucată de lemn ca să pară lemn?",
+   "linii lungi, ondulate, cu noduri",
+   [
+    "puncte dese, mărunte, ca nisipul de pe plajă",
+    "linii scurte ca blana",
+    "un cerc gol"
+   ],
+   "Așa arată fibrele lemnului.",
+   "🪵"
+  ],
+  [
+   "Cum desenezi blana unui câine?",
+   "linii scurte, pe direcția firelor",
+   [
+    "linii lungi, cu noduri ca lemnul",
+    "puncte mari, rare",
+    "un contur gol"
+   ],
+   "Firele de păr au o direcție.",
+   "🐕"
+  ],
+  [
+   "Cum desenezi un drum pietruit?",
+   "cercuri mici, dese",
+   [
+    "linii lungi, ondulate",
+    "o pată netedă, lucioasă",
+    "nimic"
+   ],
+   "Pietrele sunt rotunjite și multe.",
+   "🛤️"
+  ],
+  [
+   "Cum desenezi solzii unui pește?",
+   "arcuri mici, suprapuse",
+   [
+    "linii lungi, ondulate",
+    "puncte foarte rare, așezate la întâmplare",
+    "o singură linie"
+   ],
+   "Solzii se suprapun ca țiglele.",
+   "🐟"
+  ],
+  [
+   "Ce efect au țepii desenați din linii scurte și ascuțite?",
+   "parcă înțeapă",
+   [
+    "par moi ca puful",
+    "par uzi",
+    "par lucioși"
+   ],
+   "Ochiul ne spune textura.",
+   "🦔"
+  ],
+  [
+   "Pe hârtie totul e neted. Cum pare atunci că țepii înțeapă?",
+   "ochiul e păcălit",
+   [
+    "hârtia devine țepoasă",
+    "creionul e ascuțit",
+    "foaia se îndoaie"
+   ],
+   "Asta e textura văzută.",
+   "👀"
+  ],
+  [
+   "Ce e diferit între textura simțită și cea văzută?",
+   "una o pipăim, alta o vedem",
+   [
+    "sunt mereu identice",
+    "nu există textură văzută, doar pipăită cu mâna",
+    "textura văzută se aude"
+   ],
+   "Simțim cu degetele, vedem cu ochii.",
+   "⚖️"
+  ],
+  [
+   "Ordonează pașii la frotaj:",
+   "pun foaia, țin, frec",
+   [
+    "frec, apoi pun foaia",
+    "rup foaia, apoi frec",
+    "pictez, apoi pun foaia"
+   ],
+   "Foaia stă peste obiect, nemișcată.",
+   "📋"
+  ],
+  [
+   "De ce folosim o foaie subțire la frotaj?",
+   "lasă relieful să treacă",
+   [
+    "e mai frumoasă",
+    "e mai colorată",
+    "se rupe mai greu decât un carton gros"
+   ],
+   "Prin foaia subțire se copiază relieful.",
+   "📄"
+  ],
+  [
+   "De ce frecăm cu latul creionului, nu cu vârful?",
+   "acoperă suprafața uniform",
+   [
+    "vârful e mai colorat",
+    "așa se rupe creionul",
+    "vârful e moale"
+   ],
+   "Latul trece peste ridicături.",
+   "🖍️"
+  ],
+  [
+   "Ce obiect NU e bun pentru frotaj?",
+   "un pahar cu apă",
+   [
+    "o monedă",
+    "o frunză",
+    "o bucată de scoarță"
+   ],
+   "Frotajul cere un obiect cu relief.",
+   "🥛"
+  ],
+  [
+   "Ce obiect e bun pentru amprentare?",
+   "o scoică",
+   [
+    "un balon de săpun",
+    "o rază de lumină",
+    "o picătură de apă"
+   ],
+   "Scoica lasă urme clare.",
+   "🐚"
+  ],
+  [
+   "Prin ce se deosebește frotajul de amprentare?",
+   "hârtie, respectiv lut",
+   [
+    "sunt aceeași tehnică",
+    "amprentarea e pe hârtie cu creion",
+    "frotajul se face în plastilină"
+   ],
+   "Penso spune: amprentarea face invers.",
+   "⚖️"
+  ],
+  [
+   "Ce tehnică copiază nervurile frunzei pe hârtie?",
+   "frotajul",
+   [
+    "amprentarea în lut",
+    "origami",
+    "batikul"
+   ],
+   "Frecăm peste frunză.",
+   "🍁"
+  ],
+  [
+   "Ce tehnică lasă urma unei chei în plastilină?",
+   "amprentarea",
+   [
+    "frotajul pe hârtie",
+    "acuarela",
+    "colajul"
+   ],
+   "Apăsăm cheia.",
+   "🔑"
+  ],
+  [
+   "De ce un tablou tactil îl pot citi și cei care nu văd?",
+   "texturile se simt cu degetele",
+   [
+    "are litere mari, scrise cu negru",
+    "e foarte colorat",
+    "face zgomot"
+   ],
+   "Fiecare material se simte altfel.",
+   "🤲"
+  ],
+  [
+   "Ce material ai lipi pe un tablou tactil pentru „aspru”?",
+   "șmirghel",
+   [
+    "mătase",
+    "folie lucioasă",
+    "vată"
+   ],
+   "Șmirghelul e aspru.",
+   "🟫"
+  ],
+  [
+   "Ce material ai lipi pentru „moale”?",
+   "vată",
+   [
+    "șmirghel",
+    "nasturi tari",
+    "sârmă"
+   ],
+   "Vata e moale.",
+   "☁️"
+  ],
+  [
+   "Ce material ai lipi pentru „lucios”?",
+   "folie",
+   [
+    "sfoară aspră",
+    "șmirghel",
+    "pânză de sac"
+   ],
+   "Folia strălucește.",
+   "✨"
+  ],
+  [
+   "Ce material ai lipi pentru o linie în relief?",
+   "sfoară",
+   [
+    "apă",
+    "vată pufoasă, întinsă",
+    "praf"
+   ],
+   "Sfoara face o linie care se simte.",
+   "🧶"
+  ],
+  [
+   "La jocul cu punga, ce spune colegul întâi?",
+   "textura pe care o simte",
+   [
+    "numele obiectului, direct",
+    "culoarea obiectului",
+    "mirosul obiectului"
+   ],
+   "Abia apoi ghicește obiectul.",
+   "👝"
+  ],
+  [
+   "Simți ceva neted, rece și tare în pungă. Ce poate fi?",
+   "o bilă de sticlă",
+   [
+    "un ghem de lână",
+    "o bucată de burete",
+    "o pană"
+   ],
+   "Sticla e netedă și rece.",
+   "🔮"
+  ],
+  [
+   "Simți ceva moale, pufos și ușor. Ce poate fi?",
+   "o pană",
+   [
+    "o piatră",
+    "o cheie",
+    "o nucă"
+   ],
+   "Pana e pufoasă.",
+   "🪶"
+  ],
+  [
+   "Simți ceva aspru, zbârcit și tare. Ce poate fi?",
+   "o nucă",
+   [
+    "o bilă de sticlă",
+    "o pană",
+    "un ghem de lână"
+   ],
+   "Coaja de nucă e zbârcită.",
+   "🌰"
+  ],
+  [
+   "Simți ceva cu muchii și crestături, de metal. Ce poate fi?",
+   "o cheie",
+   [
+    "o pană",
+    "un ghem moale",
+    "o frunză verde"
+   ],
+   "Cheia are crestături.",
+   "🔑"
+  ],
+  [
+   "Ce textură are o bucată de pâine coaptă, la coajă?",
+   "crocantă, aspră",
+   [
+    "lucioasă ca sticla",
+    "lichidă",
+    "netedă ca oglinda"
+   ],
+   "Coaja e crocantă.",
+   "🍞"
+  ],
+  [
+   "Ce textură are miezul de pâine?",
+   "moale, poros",
+   [
+    "tare ca piatra",
+    "lucios",
+    "țepos"
+   ],
+   "Miezul are găurele.",
+   "🍞"
+  ],
+  [
+   "Ce cuvânt descrie apa liniștită dintr-o fotografie?",
+   "lucioasă",
+   [
+    "aspră",
+    "zgrunțuroasă",
+    "pufoasă"
+   ],
+   "Apa reflectă lumina.",
+   "🌊"
+  ],
+  [
+   "Ce cuvânt descrie o pătură de lână?",
+   "pufoasă",
+   [
+    "lucioasă",
+    "netedă ca sticla",
+    "rece ca metalul"
+   ],
+   "Lâna e moale.",
+   "🧶"
+  ],
+  [
+   "Ce cuvânt descrie un trunchi de stejar bătrân?",
+   "crăpat",
+   [
+    "lucios",
+    "pufos",
+    "transparent"
+   ],
+   "Scoarța veche e crăpată.",
+   "🌳"
+  ],
+  [
+   "Pentru o perie de dinți, ce textură simți la peri?",
+   "aspră, ca niște fire tari",
+   [
+    "moale ca puful",
+    "netedă ca sticla",
+    "lichidă"
+   ],
+   "Perii sunt mai tari.",
+   "🪥"
+  ],
+  [
+   "Ce faci ca frotajul să nu iasă mișcat?",
+   "ții foaia nemișcată",
+   [
+    "miști foaia în timp ce freci",
+    "freci cu vârful",
+    "freci foarte repede, în toate părțile"
+   ],
+   "Foaia trebuie să stea pe loc.",
+   "✋"
+  ],
+  [
+   "Cum faci un frotaj colorat?",
+   "cu creioane cerate colorate",
+   [
+    "cu apă curată",
+    "cu guma",
+    "cu creion H, ascuțit"
+   ],
+   "Fiecare culoare dă alt efect.",
+   "🖍️"
+  ],
+  [
+   "Ce textură are o frunză proaspătă?",
+   "netedă, cu nervuri",
+   [
+    "pufoasă ca vata",
+    "zgrunțuroasă ca nisipul",
+    "țepoasă"
+   ],
+   "Nervurile se simt ușor.",
+   "🍃"
+  ],
+  [
+   "Ce textură are o scoică?",
+   "tare, cu dungi",
+   [
+    "moale ca vata",
+    "lichidă",
+    "pufoasă"
+   ],
+   "Scoica are striații.",
+   "🐚"
+  ],
+  [
+   "Ce textură are un covor?",
+   "moale, cu fire",
+   [
+    "netedă ca sticla",
+    "rece ca metalul",
+    "tăioasă"
+   ],
+   "Covorul are fire.",
+   "🧶"
+  ],
+  [
+   "Ce face o lumină venită dintr-o parte peste o suprafață aspră?",
+   "scoate în evidență textura",
+   [
+    "o face netedă și lucioasă, ca oglinda",
+    "o face invizibilă",
+    "o face lichidă"
+   ],
+   "Umbrele mici arată ridicăturile.",
+   "💡"
+  ],
+  [
+   "Textura se vede mai bine cu lumină laterală.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Umbrele mici arată relieful.",
+   "💡"
+  ],
+  [
+   "Frotajul se face cu vârful ascuțit al creionului.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Cu latul creionului.",
+   "🖍️"
+  ],
+  [
+   "Amprentarea copiază textura în plastilină.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Apăsăm obiectul.",
+   "🟫"
+  ],
+  [
+   "Care obiect, apăsat în lut, lasă cele mai multe urme mici?",
+   "un burete aspru",
+   [
+    "o bilă de sticlă netedă",
+    "o lingură lucioasă",
+    "un pahar"
+   ],
+   "Buretele are multe găurele.",
+   "🧽"
+  ],
+  [
+   "Ce tehnici am învățat ca să copiem textura de pe lucruri?",
+   "frotajul și amprentarea",
+   [
+    "acuarela și guașa",
+    "origami și quilling",
+    "fotografia și filmul"
+   ],
+   "Copiem textura de pe obiecte.",
+   "📋"
+  ],
+  [
+   "Ce efect are textura într-un desen?",
+   "îl face mai viu",
+   [
+    "îl face mai gol",
+    "îl șterge",
+    "îl face transparent"
+   ],
+   "Simțim materialele cu ochii.",
+   "✨"
+  ],
+  [
+   "Cum desenezi apa unui râu repede?",
+   "linii ondulate, curgătoare",
+   [
+    "puncte dese, pietroase",
+    "linii scurte de blană",
+    "un pătrat"
+   ],
+   "Liniile ondulate arată curgerea.",
+   "🌊"
+  ],
+  [
+   "Cum desenezi un cuib de pasăre?",
+   "linii încâlcite, ca niște crenguțe",
+   [
+    "puncte rare, ordonate",
+    "un cerc neted, gol",
+    "o pată lucioasă, colorată uniform"
+   ],
+   "Cuibul e împletit din crenguțe.",
+   "🪺"
+  ],
+  [
+   "Cum desenezi un nor pufos?",
+   "linii curbe, ușoare, moi",
+   [
+    "linii frânte, apăsate",
+    "puncte mari, negre",
+    "linii drepte, tari"
+   ],
+   "Textura moale se arată cu linii moi.",
+   "☁️"
+  ],
+  [
+   "Ce textură are coaja unei portocale?",
+   "cu porișori, ușor aspră",
+   [
+    "netedă ca sticla",
+    "pufoasă ca vata",
+    "țepoasă ca ariciul"
+   ],
+   "Coaja are mici gropițe.",
+   "🍊"
+  ],
+  [
+   "Ce textură are o eșarfă de mătase?",
+   "fină și lucioasă",
+   [
+    "aspră ca șmirghelul",
+    "zgrunțuroasă",
+    "țepoasă"
+   ],
+   "Mătasea alunecă.",
+   "🧣"
+  ],
+  [
+   "Ce textură are o bucată de gheață?",
+   "netedă și rece",
+   [
+    "aspră și caldă, ca o pătură de lână",
+    "pufoasă",
+    "zgrunțuroasă ca nisipul"
+   ],
+   "Gheața e netedă și alunecoasă.",
+   "🧊"
+  ]
+ ],
+ "greu": [
+  [
+   "Ce pereche de cuvinte se potrivește cu hârtia glasată și cu șmirghelul?",
+   "fină – aspră",
+   [
+    "moale – pufoasă",
+    "caldă – rece",
+    "mare – mică"
+   ],
+   "Hârtia glasată e fină; șmirghelul e aspru.",
+   "↔️"
+  ],
+  [
+   "Ce pereche se potrivește cu o oglindă și cu o cărămidă?",
+   "lucioasă – mată",
+   [
+    "moale – pufoasă",
+    "țepoasă – înțepătoare",
+    "lichidă – udă"
+   ],
+   "Oglinda strălucește, cărămida nu.",
+   "↔️"
+  ],
+  [
+   "Ce pereche se potrivește cu o pernă și cu o piatră?",
+   "moale – tare",
+   [
+    "lucioasă – lucioasă",
+    "fină – fină",
+    "aspră – zgrunțuroasă"
+   ],
+   "Perna e moale, piatra e tare.",
+   "↔️"
+  ],
+  [
+   "Ai nevoie de o textură de ziduri vechi într-un desen. Ce faci?",
+   "puncte și crăpături",
+   [
+    "linii scurte de blană",
+    "o pată lucioasă, netedă",
+    "nimic, lași albul"
+   ],
+   "Zidurile vechi sunt aspre și crăpate.",
+   "🧱"
+  ],
+  [
+   "Ai desenat o pisică și pare de plastic. Ce lipsește?",
+   "liniile scurte de blană",
+   [
+    "un contur gros, negru, apăsat peste tot",
+    "o culoare mai lucioasă",
+    "o umbră sub masă"
+   ],
+   "Textura de blană o face moale.",
+   "🐈"
+  ],
+  [
+   "Ai desenat un copac și trunchiul pare neted ca o țeavă. Ce adaugi?",
+   "linii frânte, verticale",
+   [
+    "puncte rotunde, ca nisipul de pe plajă",
+    "linii scurte de blană",
+    "nimic"
+   ],
+   "Scoarța e crăpată.",
+   "🌳"
+  ],
+  [
+   "Cum faci să pară că un pod e din lemn, nu din metal?",
+   "linii lungi, ondulate, cu noduri",
+   [
+    "linii drepte, lucioase",
+    "puncte de nisip",
+    "linii de blană"
+   ],
+   "Fibrele lemnului.",
+   "🌉"
+  ],
+  [
+   "Ce texturi ai folosi pentru un arici pe o pernă?",
+   "țepi ascuțiți și linii moi",
+   [
+    "doar linii moi și lungi peste tot",
+    "doar puncte de piatră",
+    "doar linii de lemn"
+   ],
+   "Contrastul de texturi.",
+   "🦔"
+  ],
+  [
+   "De ce frotajul pe o monedă arată desenul ei?",
+   "atinge doar ridicăturile",
+   [
+    "moneda e colorată",
+    "foaia e transparentă",
+    "moneda e moale"
+   ],
+   "Ridicăturile se colorează, adânciturile rămân albe.",
+   "🪙"
+  ],
+  [
+   "De ce adânciturile rămân albe la frotaj?",
+   "creionul nu ajunge acolo",
+   [
+    "sunt pictate cu alb",
+    "foaia se rupe acolo",
+    "creionul le șterge"
+   ],
+   "Creionul trece doar peste părțile ridicate.",
+   "📄"
+  ],
+  [
+   "Ce iese mai clar la frotaj: o monedă nouă sau una foarte tocită?",
+   "moneda nouă",
+   [
+    "moneda tocită",
+    "la fel",
+    "niciuna"
+   ],
+   "Relieful e mai pronunțat.",
+   "🪙"
+  ],
+  [
+   "De ce amprentarea „face invers” față de frotaj?",
+   "ridicat devine adâncit",
+   [
+    "amprentarea e pe hârtie",
+    "frotajul se face în lut",
+    "nu e nicio diferență"
+   ],
+   "Urma din lut e oglinda reliefului.",
+   "🔄"
+  ],
+  [
+   "Apeși o monedă în plastilină. Ce era ridicat pe monedă apare…",
+   "adâncit",
+   [
+    "tot ridicat",
+    "colorat",
+    "lucios"
+   ],
+   "Amprenta inversează relieful.",
+   "🪙"
+  ],
+  [
+   "Ce tablou tactil e cel mai ușor de „citit” cu degetele?",
+   "cu materiale diferite",
+   [
+    "cu materiale toate netede",
+    "cu o singură hârtie",
+    "doar pictat cu acuarelă"
+   ],
+   "Diferențele se simt ușor.",
+   "🤲"
+  ],
+  [
+   "Ce material ai alege pentru iarbă pe un tablou tactil?",
+   "fire de lână",
+   [
+    "folie de aluminiu",
+    "o monedă",
+    "o piatră netedă"
+   ],
+   "Firele imită iarba.",
+   "🌿"
+  ],
+  [
+   "Ce material ai alege pentru apa unui lac pe un tablou tactil?",
+   "folie lucioasă",
+   [
+    "șmirghel aspru",
+    "nasturi mari",
+    "vată pufoasă"
+   ],
+   "Apa pare netedă și lucioasă.",
+   "🏞️"
+  ],
+  [
+   "Ce material ai alege pentru un drum de pământ pe un tablou tactil?",
+   "șmirghel",
+   [
+    "mătase",
+    "folie lucioasă",
+    "vată"
+   ],
+   "Drumul e aspru.",
+   "🛤️"
+  ],
+  [
+   "Ce material ai alege pentru un nor pe un tablou tactil?",
+   "vată",
+   [
+    "șmirghel",
+    "nasturi",
+    "sârmă"
+   ],
+   "Norul pare pufos.",
+   "☁️"
+  ],
+  [
+   "Ce obiecte din pungă ar fi greu de deosebit doar prin pipăit?",
+   "două bile de sticlă colorate diferit",
+   [
+    "o pană și o nucă",
+    "o cheie și un ghem",
+    "o piatră și o pernă"
+   ],
+   "Culoarea nu se simte, doar textura.",
+   "🔮"
+  ],
+  [
+   "Ce nu poți afla despre un obiect doar pipăindu-l?",
+   "culoarea lui",
+   [
+    "dacă e neted",
+    "dacă e moale",
+    "dacă e aspru"
+   ],
+   "Culoarea se vede, nu se simte.",
+   "🎨"
+  ],
+  [
+   "Ce poți afla despre textură dintr-o fotografie?",
+   "cum pare la atingere",
+   [
+    "cât de rece e exact, în grade",
+    "cât cântărește",
+    "ce miros are"
+   ],
+   "Ochiul vede luminile și umbrele mici.",
+   "📷"
+  ],
+  [
+   "De ce un obiect pare aspru într-o fotografie?",
+   "are multe umbre mici",
+   [
+    "e foarte colorat",
+    "e foarte mare",
+    "e departe"
+   ],
+   "Ridicăturile fac umbre.",
+   "📷"
+  ],
+  [
+   "De ce un obiect pare lucios într-o fotografie?",
+   "are reflexe de lumină",
+   [
+    "are multe umbre mici",
+    "e mat",
+    "e pufos"
+   ],
+   "Lucesc pete de lumină.",
+   "✨"
+  ],
+  [
+   "Cum desenezi o minge de tenis, ca să pară pufoasă?",
+   "puncte și linii fine, scurte",
+   [
+    "contur gros, lucios, apăsat",
+    "linii lungi de lemn",
+    "nimic"
+   ],
+   "Plușul mingii e pufos.",
+   "🎾"
+  ],
+  [
+   "Cum desenezi o minge de sticlă, ca să pară lucioasă?",
+   "lași o pată albă de lumină",
+   [
+    "umpli cu puncte dese",
+    "faci linii de blană",
+    "o hașurezi peste tot la fel"
+   ],
+   "Reflexul arată luciul.",
+   "🔮"
+  ],
+  [
+   "Ce tehnică ai folosi ca să faci un „catalog” cu texturile din curtea școlii?",
+   "frotajul pe foi subțiri",
+   [
+    "acuarela pe hârtie groasă",
+    "monotipia",
+    "origami"
+   ],
+   "Frecăm peste scoarță, pietre, grilaje.",
+   "📒"
+  ],
+  [
+   "Ce tehnică ai folosi ca să păstrezi urmele unor scoici într-o placă?",
+   "amprentarea în lut",
+   [
+    "frotajul",
+    "batikul",
+    "acuarela"
+   ],
+   "Lutul păstrează urma.",
+   "🐚"
+  ],
+  [
+   "Ce obiect lasă la frotaj linii paralele?",
+   "o bucată de carton ondulat",
+   [
+    "o bilă de sticlă",
+    "o foaie de hârtie, netedă și subțire",
+    "o pernă"
+   ],
+   "Cartonul ondulat are dungi.",
+   "📦"
+  ],
+  [
+   "Ce obiect lasă la frotaj o rețea de pătrățele?",
+   "o plasă de sârmă",
+   [
+    "o frunză",
+    "o monedă rotundă",
+    "o pană"
+   ],
+   "Plasa are ochiuri.",
+   "🔲"
+  ],
+  [
+   "Ce obiect lasă la frotaj nervuri ramificate?",
+   "o frunză",
+   [
+    "o plasă de sârmă",
+    "o cărămidă",
+    "o monedă"
+   ],
+   "Nervurile se ramifică.",
+   "🍁"
+  ],
+  [
+   "Ce frotaj ar ieși aproape gol?",
+   "o foaie de sticlă netedă",
+   [
+    "o monedă",
+    "o scoarță",
+    "o frunză"
+   ],
+   "Fără relief, nu apare nimic.",
+   "🪟"
+  ],
+  [
+   "Care e intrusul: șmirghel, scoarță, nisip, …",
+   "mătase",
+   [
+    "cărămidă",
+    "coajă de nucă",
+    "piatră brută"
+   ],
+   "Mătasea e fină, celelalte sunt aspre.",
+   "🧣"
+  ],
+  [
+   "Care e intrusul: vată, puf, blană, …",
+   "cheie",
+   [
+    "pană",
+    "lână",
+    "catifea"
+   ],
+   "Cheia e tare.",
+   "🔑"
+  ],
+  [
+   "Care e intrusul: oglindă, sticlă, hârtie glasată, …",
+   "cărămidă",
+   [
+    "apă liniștită",
+    "metal lustruit",
+    "folie"
+   ],
+   "Cărămida e mată.",
+   "🧱"
+  ],
+  [
+   "De ce în jocul cu punga spunem întâi textura, nu obiectul?",
+   "ca să exersăm cuvintele",
+   [
+    "ca să ghicim mai greu și să pierdem",
+    "ca să nu atingem",
+    "ca să pierdem"
+   ],
+   "Învățăm să descriem.",
+   "👝"
+  ],
+  [
+   "Desenezi un cuib cu ouă. Ce texturi alegi?",
+   "crenguțe încâlcite și ouă netede",
+   [
+    "totul neted",
+    "totul cu puncte",
+    "totul cu blană"
+   ],
+   "Contrastul de texturi face desenul viu.",
+   "🪺"
+  ],
+  [
+   "Desenezi o oaie pe o pajiște. Ce textură are lâna?",
+   "bucle mici, ondulate",
+   [
+    "linii drepte, tari",
+    "pete lucioase",
+    "pătrățele"
+   ],
+   "Lâna e creață.",
+   "🐑"
+  ],
+  [
+   "Desenezi un castel de piatră. Cum arăți textura zidului?",
+   "pietre conturate, cu puncte",
+   [
+    "linii de blană",
+    "pete lucioase",
+    "linii ondulate de apă"
+   ],
+   "Fiecare piatră se vede.",
+   "🏰"
+  ],
+  [
+   "Ce face un artist ca un tablou să pară „aspru” fără să fie?",
+   "o imită cu linii și puncte",
+   [
+    "lipește doar hârtie glasată",
+    "folosește doar alb",
+    "nu desenează nimic"
+   ],
+   "Textura văzută.",
+   "🎨"
+  ],
+  [
+   "Ce lipsește dintr-un desen în care totul e colorat plat, fără linii?",
+   "textura",
+   [
+    "culoarea",
+    "conturul hârtiei",
+    "foaia"
+   ],
+   "Fără texturi, materialele par la fel.",
+   "🖍️"
+  ],
+  [
+   "Ce diferență e între o piatră de râu și o piatră de munte?",
+   "de râu – netedă, de munte – aspră",
+   [
+    "sunt identice",
+    "cea de râu e pufoasă",
+    "cea de munte e lucioasă ca sticla"
+   ],
+   "Apa șlefuiește pietrele.",
+   "🪨"
+  ],
+  [
+   "De ce pietrele de râu sunt netede?",
+   "apa le-a șlefuit",
+   [
+    "au fost vopsite cu lac lucios",
+    "sunt de plastic",
+    "sunt moi"
+   ],
+   "Apa le rotunjește.",
+   "🌊"
+  ],
+  [
+   "Ce simți la un fruct de kiwi, pe coajă?",
+   "pufos-aspru, cu perișori",
+   [
+    "neted ca sticla",
+    "lucios și rece, ca o oglindă",
+    "lichid"
+   ],
+   "Coaja are perișori.",
+   "🥝"
+  ],
+  [
+   "Ce simți la o castană scoasă din coajă?",
+   "netedă și lucioasă",
+   [
+    "țepoasă ca ariciul",
+    "pufoasă",
+    "zgrunțuroasă ca nisipul"
+   ],
+   "Castana e lucioasă; coaja ei e țepoasă.",
+   "🌰"
+  ],
+  [
+   "Ce simți la coaja verde a castanei?",
+   "țepoasă",
+   [
+    "netedă și lucioasă",
+    "pufoasă ca vata",
+    "lichidă"
+   ],
+   "Coaja are țepi.",
+   "🌰"
+  ],
+  [
+   "Ce face o lumină de lanternă ținută lateral pe un zid?",
+   "arată fiecare denivelare",
+   [
+    "face zidul neted",
+    "face zidul transparent ca un geam",
+    "nu schimbă nimic"
+   ],
+   "Umbrele scot în evidență textura.",
+   "🔦"
+  ],
+  [
+   "Frotajul și amprentarea copiază amândouă textura obiectelor.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Una pe hârtie, cealaltă în plastilină sau lut.",
+   "📋"
+  ],
+  [
+   "Culoarea unui obiect se poate simți cu degetele.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Culoarea se vede.",
+   "🎨"
+  ],
+  [
+   "Un tablou tactil e făcut doar cu acuarelă.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "E făcut din materiale lipite.",
+   "🖼️"
+  ],
+  [
+   "Care desen arată cel mai bine o pisică pufoasă?",
+   "contur din linii scurte, ca firele",
+   [
+    "contur dintr-o singură linie netedă",
+    "puncte rare, mari",
+    "pătrate"
+   ],
+   "Firele dau impresia de puf.",
+   "🐈"
+  ],
+  [
+   "Ce obiect ai pune în punga cu surprize ca să fie „neted și rece”?",
+   "o lingură de metal",
+   [
+    "o bucată de lână",
+    "o pană",
+    "un burete"
+   ],
+   "Metalul e neted și rece.",
+   "🥄"
+  ],
+  [
+   "Ce obiect ai pune ca să fie „aspru și ușor”?",
+   "un burete de vase",
+   [
+    "o bilă de sticlă",
+    "o lingură",
+    "o piatră de râu"
+   ],
+   "Buretele de vase e aspru.",
+   "🧽"
+  ],
+  [
+   "Ce obiect ai pune ca să fie „moale și cald”?",
+   "un fular de lână",
+   [
+    "o cheie",
+    "o monedă",
+    "o bilă de sticlă"
+   ],
+   "Lâna e moale.",
+   "🧣"
+  ],
+  [
+   "Ce cuvânt descrie textura unui burete de mare?",
+   "poros",
+   [
+    "lucios",
+    "neted ca sticla",
+    "tare ca fierul"
+   ],
+   "Are multe găurele.",
+   "🧽"
+  ],
+  [
+   "Ce cuvânt descrie textura unei coji de copac de mesteacăn?",
+   "netedă cu dungi",
+   [
+    "pufoasă ca o pernă",
+    "lichidă",
+    "țepoasă ca un cactus"
+   ],
+   "Mesteacănul are coaja netedă, cu dungi.",
+   "🌳"
+  ]
+ ]
+}

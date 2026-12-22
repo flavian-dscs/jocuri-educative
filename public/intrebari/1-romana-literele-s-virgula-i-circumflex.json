@@ -1,0 +1,1776 @@
+{
+ "id": "1-romana-literele-s-virgula-i-circumflex",
+ "titlu": "Literele Ș ș, Î î și Â â",
+ "clasa": 1,
+ "materie": "romana",
+ "usor": [
+  [
+   "Ce literă mică se potrivește cu Ș mare?",
+   "ș",
+   [
+    "s",
+    "ț",
+    "ă"
+   ],
+   "Ș mic are și el codiță dedesubt."
+  ],
+  [
+   "Ce literă mare se potrivește cu ș mic?",
+   "Ș",
+   [
+    "S",
+    "Ț",
+    "Z"
+   ],
+   "ș mic are perechea Ș mare, tot cu codiță."
+  ],
+  [
+   "Ce are litera Ș în plus față de S?",
+   "o codiță dedesubt",
+   [
+    "o căciulă",
+    "un punct",
+    "o liniuță sus"
+   ],
+   "Ș este S cu o codiță, ca o virgulă."
+  ],
+  [
+   "Ce au în plus literele Î și Â?",
+   "o căciulă ascuțită",
+   [
+    "o codiță",
+    "un punct",
+    "o burtică"
+   ],
+   "Î și Â au căciulă ascuțită."
+  ],
+  [
+   "Cu ce sunet se citesc literele Î și Â?",
+   "cu sunetul î",
+   [
+    "cu sunetul a",
+    "cu sunetul i",
+    "cu sunetul ă"
+   ],
+   "Î și Â se citesc la fel: î."
+  ],
+  [
+   "Cu ce literă începe cuvântul „șosete”?",
+   "Ș",
+   [
+    "S",
+    "T",
+    "Ț"
+   ],
+   "șo-se-te începe cu ș.",
+   "🧦"
+  ],
+  [
+   "🍦 Ce literă lipsește: _nghețată?",
+   "î",
+   [
+    "â",
+    "a",
+    "i"
+   ],
+   "La începutul cuvântului scriem î."
+  ],
+  [
+   "🐕 Ce literă lipsește: c_ine?",
+   "â",
+   [
+    "î",
+    "ă",
+    "i"
+   ],
+   "În mijlocul cuvântului scriem â."
+  ],
+  [
+   "Ce silabă formăm din sunetele î și n?",
+   "în",
+   [
+    "nî",
+    "ân",
+    "in"
+   ],
+   "La început scriem î: în."
+  ],
+  [
+   "Ce cuvânt scrie pe cartonaș: ma-și-nă?",
+   "mașină",
+   [
+    "mână",
+    "ușă",
+    "șase"
+   ],
+   "ma-și-nă: mașină.",
+   "🚗"
+  ],
+  [
+   "Codița lui Ș seamănă cu o virgulă.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Ș are dedesubt o codiță ca o virgulă."
+  ],
+  [
+   "Î și Â se citesc diferit.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Î și Â se citesc la fel, cu sunetul î."
+  ],
+  [
+   "Cu ce literă începe cuvântul „împărat”?",
+   "Î",
+   [
+    "Ă",
+    "A",
+    "I"
+   ],
+   "Spune rar „împărat”: primul sunet este î, scris cu litera Î.",
+   "🤴"
+  ],
+  [
+   "Cu ce literă începe cuvântul „șoarece”?",
+   "Ș",
+   [
+    "Z",
+    "C",
+    "Ț"
+   ],
+   "Spune rar „șoarece”: primul sunet este ș, scris cu litera Ș.",
+   "🐭"
+  ],
+  [
+   "Cu ce literă începe cuvântul „șase”?",
+   "Ș",
+   [
+    "C",
+    "Z",
+    "S"
+   ],
+   "Spune rar „șase”: primul sunet este ș, scris cu litera Ș.",
+   "6️⃣"
+  ],
+  [
+   "Cu ce literă începe cuvântul „înot”?",
+   "Î",
+   [
+    "Â",
+    "I",
+    "A"
+   ],
+   "Spune rar „înot”: primul sunet este î, scris cu litera Î.",
+   "🏊"
+  ],
+  [
+   "Cu ce literă începe cuvântul „șarpe”?",
+   "Ș",
+   [
+    "C",
+    "Z",
+    "Ț"
+   ],
+   "Spune rar „șarpe”: primul sunet este ș, scris cu litera Ș.",
+   "🐍"
+  ],
+  [
+   "Cu ce literă începe cuvântul „înghețată”?",
+   "Î",
+   [
+    "A",
+    "Ă",
+    "Â"
+   ],
+   "Spune rar „înghețată”: primul sunet este î, scris cu litera Î.",
+   "🍦"
+  ],
+  [
+   "Cu ce literă începe cuvântul „înger”?",
+   "Î",
+   [
+    "Ă",
+    "Â",
+    "I"
+   ],
+   "Spune rar „înger”: primul sunet este î, scris cu litera Î.",
+   "👼"
+  ],
+  [
+   "Cu ce literă începe cuvântul „șal”?",
+   "Ș",
+   [
+    "Ț",
+    "S",
+    "Z"
+   ],
+   "Spune rar „șal”: primul sunet este ș, scris cu litera Ș."
+  ],
+  [
+   "Cu ce literă începe cuvântul „șa”?",
+   "Ș",
+   [
+    "Ț",
+    "S",
+    "C"
+   ],
+   "Spune rar „șa”: primul sunet este ș, scris cu litera Ș."
+  ],
+  [
+   "Cu ce literă începe cuvântul „înalt”?",
+   "Î",
+   [
+    "I",
+    "Â",
+    "A"
+   ],
+   "Spune rar „înalt”: primul sunet este î, scris cu litera Î."
+  ],
+  [
+   "Ce silabă formăm din sunetele ș și u?",
+   "șu",
+   [
+    "uș",
+    "șă",
+    "su"
+   ],
+   "Citim întâi ș, apoi u: șu."
+  ],
+  [
+   "Ce silabă formăm din sunetele ș și i?",
+   "și",
+   [
+    "iș",
+    "șu",
+    "ți"
+   ],
+   "Citim întâi ș, apoi i: și."
+  ],
+  [
+   "Ce silabă formăm din sunetele ș și ă?",
+   "șă",
+   [
+    "ăș",
+    "și",
+    "ță"
+   ],
+   "Citim întâi ș, apoi ă: șă."
+  ],
+  [
+   "Ce sunete auzi în silaba „și”?",
+   "ș și i",
+   [
+    "i și ș",
+    "ș și u",
+    "ț și i"
+   ],
+   "În silaba „și” auzim întâi ș, apoi i."
+  ],
+  [
+   "Ce sunete auzi în silaba „șa”?",
+   "ș și a",
+   [
+    "a și ș",
+    "ș și i",
+    "z și a"
+   ],
+   "În silaba „șa” auzim întâi ș, apoi a."
+  ],
+  [
+   "Ce sunete auzi în silaba „șo”?",
+   "ș și o",
+   [
+    "o și ș",
+    "ș și ă",
+    "z și o"
+   ],
+   "În silaba „șo” auzim întâi ș, apoi o."
+  ],
+  [
+   "Ce silabă formăm din sunetele ș și e?",
+   "șe",
+   [
+    "eș",
+    "șă",
+    "țe"
+   ],
+   "Citim întâi ș, apoi e: șe."
+  ],
+  [
+   "Ce silabă formăm din sunetele ș și o?",
+   "șo",
+   [
+    "oș",
+    "șă",
+    "zo"
+   ],
+   "Citim întâi ș, apoi o: șo."
+  ],
+  [
+   "Care cuvânt începe cu sunetul ș?",
+   "șa",
+   [
+    "înghețată",
+    "hotărî",
+    "gâscă"
+   ],
+   "„șa” începe cu ș."
+  ],
+  [
+   "Care dintre aceste cuvinte începe cu litera Ș?",
+   "șosete",
+   [
+    "cub",
+    "ușor",
+    "cană"
+   ],
+   "„șosete” începe cu ș."
+  ],
+  [
+   "Care cuvânt începe cu litera Ș?",
+   "șarpe",
+   [
+    "coș",
+    "câmp",
+    "cântec"
+   ],
+   "„șarpe” începe cu ș."
+  ],
+  [
+   "Care cuvânt începe cu litera Ș?",
+   "șoarece",
+   [
+    "gâscă",
+    "câine",
+    "oră"
+   ],
+   "„șoarece” începe cu ș."
+  ],
+  [
+   "Care cuvânt începe cu litera Î?",
+   "împărat",
+   [
+    "om",
+    "zâmbet",
+    "ușor"
+   ],
+   "„împărat” începe cu î."
+  ],
+  [
+   "Care dintre aceste cuvinte începe cu litera Ș?",
+   "șal",
+   [
+    "câine",
+    "pâine",
+    "înghețată"
+   ],
+   "„șal” începe cu ș."
+  ],
+  [
+   "😊 Ce literă lipsește: z_mbet?",
+   "â",
+   [
+    "a",
+    "ă",
+    "i"
+   ],
+   "În mijlocul cuvântului, sunetul î se scrie cu â: zâmbet.",
+   "😊"
+  ],
+  [
+   "🧺 Ce literă lipsește: co_?",
+   "ș",
+   [
+    "ț",
+    "z",
+    "c"
+   ],
+   "Cuvântul este „coș”: lipsește litera ș, cu codiță.",
+   "🧺"
+  ],
+  [
+   "🧶 Ce literă lipsește: l_nă?",
+   "â",
+   [
+    "î",
+    "i",
+    "a"
+   ],
+   "În mijlocul cuvântului, sunetul î se scrie cu â: lână.",
+   "🧶"
+  ],
+  [
+   "🚗 Ce literă lipsește: ma_ină?",
+   "ș",
+   [
+    "ț",
+    "c",
+    "z"
+   ],
+   "Cuvântul este „mașină”: lipsește litera ș, cu codiță.",
+   "🚗"
+  ],
+  [
+   "👼 Ce literă lipsește: _nger?",
+   "î",
+   [
+    "i",
+    "ă",
+    "â"
+   ],
+   "La începutul cuvântului, sunetul î se scrie cu î: înger.",
+   "👼"
+  ],
+  [
+   "🪆 Ce literă lipsește: păpu_ă?",
+   "ș",
+   [
+    "z",
+    "s",
+    "c"
+   ],
+   "Cuvântul este „păpușă”: lipsește litera ș, cu codiță.",
+   "🪆"
+  ],
+  [
+   "🐍 Ce literă lipsește: _arpe?",
+   "ș",
+   [
+    "c",
+    "ț",
+    "s"
+   ],
+   "Cuvântul este „șarpe”: lipsește litera ș, cu codiță.",
+   "🐍"
+  ],
+  [
+   "🧀 Ce literă lipsește: br_nză?",
+   "â",
+   [
+    "î",
+    "a",
+    "ă"
+   ],
+   "În mijlocul cuvântului, sunetul î se scrie cu â: brânză.",
+   "🧀"
+  ],
+  [
+   "🤴 Ce literă lipsește: _mpărat?",
+   "î",
+   [
+    "i",
+    "a",
+    "ă"
+   ],
+   "La începutul cuvântului, sunetul î se scrie cu î: împărat.",
+   "🤴"
+  ],
+  [
+   "🎵 Ce literă lipsește: c_ntec?",
+   "â",
+   [
+    "a",
+    "i",
+    "ă"
+   ],
+   "În mijlocul cuvântului, sunetul î se scrie cu â: cântec.",
+   "🎵"
+  ],
+  [
+   "Citește silabele: șa-se. Ce cuvânt obții?",
+   "șase",
+   [
+    "seșa",
+    "păpușă",
+    "lână"
+   ],
+   "Lipim silabele: șa-se, adică „șase”."
+  ],
+  [
+   "Citește silabele: peș-te. Ce cuvânt obții?",
+   "pește",
+   [
+    "tepeș",
+    "mașină",
+    "șoarece"
+   ],
+   "Lipim silabele: peș-te, adică „pește”."
+  ],
+  [
+   "Citește silabele: î-not. Ce cuvânt obții?",
+   "înot",
+   [
+    "notî",
+    "păpușă",
+    "ușor"
+   ],
+   "Lipim silabele: î-not, adică „înot”."
+  ],
+  [
+   "Citește silabele: mâ-nă. Ce cuvânt obții?",
+   "mână",
+   [
+    "nămâ",
+    "șase",
+    "pește"
+   ],
+   "Lipim silabele: mâ-nă, adică „mână”."
+  ],
+  [
+   "Citește silabele: co-coș. Ce cuvânt obții?",
+   "cocoș",
+   [
+    "coșco",
+    "ușor",
+    "șarpe"
+   ],
+   "Lipim silabele: co-coș, adică „cocoș”."
+  ],
+  [
+   "Adevărat sau fals? Cuvântul „câmp” începe cu sunetul ș.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "„câmp” începe cu c, nu cu ș."
+  ],
+  [
+   "Adevărat sau fals? Cuvântul „mașină” începe cu sunetul î.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "„mașină” începe cu m, nu cu î.",
+   "🚗"
+  ],
+  [
+   "Ce sunete auzi în silaba „șu”?",
+   "ș și u",
+   [
+    "u și ș",
+    "ș și ă",
+    "s și u"
+   ],
+   "În silaba „șu” auzim întâi ș, apoi u."
+  ],
+  [
+   "Care dintre aceste cuvinte începe cu litera Î?",
+   "înghețată",
+   [
+    "cub",
+    "zâmbet",
+    "nor"
+   ],
+   "„înghețată” începe cu î."
+  ],
+  [
+   "🧦 Ce literă lipsește: _osete?",
+   "ș",
+   [
+    "ț",
+    "c",
+    "z"
+   ],
+   "Cuvântul este „șosete”: lipsește litera ș, cu codiță.",
+   "🧦"
+  ]
+ ],
+ "normal": [
+  [
+   "Unde scriem litera Â?",
+   "în mijlocul cuvântului",
+   [
+    "la începutul cuvântului",
+    "la sfârșitul cuvântului",
+    "oriunde"
+   ],
+   "Â stă în mijlocul cuvântului: pâine, câine."
+  ],
+  [
+   "Unde scriem litera Î?",
+   "la începutul și la sfârșitul cuvântului",
+   [
+    "doar în mijlocul cuvântului",
+    "nicăieri",
+    "doar în nume"
+   ],
+   "Î stă la început (înot) și la sfârșit (a coborî)."
+  ],
+  [
+   "Ce literă scriem pentru sunetul î în mijlocul cuvântului?",
+   "â",
+   [
+    "î",
+    "ă",
+    "i"
+   ],
+   "În mijloc scriem â: mână."
+  ],
+  [
+   "Ce literă scriem pentru sunetul î la începutul cuvântului?",
+   "î",
+   [
+    "â",
+    "ă",
+    "i"
+   ],
+   "La început scriem î: înot."
+  ],
+  [
+   "Citește: „Câinele stă la ușă.” Unde stă câinele?",
+   "la ușă",
+   [
+    "pe masă",
+    "în coș",
+    "la poartă"
+   ],
+   "Câinele stă la ușă.",
+   "🐕"
+  ],
+  [
+   "Citește: „Mama are pâine.” Ce are mama?",
+   "pâine",
+   [
+    "lână",
+    "mere",
+    "o mașină"
+   ],
+   "Mama are pâine.",
+   "🍞"
+  ],
+  [
+   "Câte cuvinte are propoziția „Câinele stă la ușă.”?",
+   "patru",
+   [
+    "trei",
+    "cinci",
+    "două"
+   ],
+   "Câinele, stă, la, ușă: patru cuvinte."
+  ],
+  [
+   "Cu ce literă începe propoziția „Câinele stă la ușă.”?",
+   "C mare",
+   [
+    "c mic",
+    "Â mare",
+    "S mare"
+   ],
+   "Propoziția începe cu literă mare."
+  ],
+  [
+   "Ce silabă lipsește: u-__ (pe aici intrăm în casă)?",
+   "șă",
+   [
+    "să",
+    "șa",
+    "ță"
+   ],
+   "Cuvântul este u-șă.",
+   "🚪"
+  ],
+  [
+   "Ce silabă lipsește: șa-__ (numărul de după cinci)?",
+   "se",
+   [
+    "șe",
+    "sa",
+    "ce"
+   ],
+   "Cuvântul este șa-se.",
+   "6️⃣"
+  ],
+  [
+   "Ce cuvânt obții dacă pui codiță lui s din „sa”?",
+   "șa",
+   [
+    "sa",
+    "ța",
+    "za"
+   ],
+   "s cu codiță devine ș: șa."
+  ],
+  [
+   "Ce cuvânt obții dacă schimbi c din „câine” cu p?",
+   "pâine",
+   [
+    "mâine",
+    "câine",
+    "lâine"
+   ],
+   "câine devine pâine.",
+   "🍞"
+  ],
+  [
+   "În cuvântul „zâmbet”, sunetul î este în mijloc. Cu ce literă îl scriem?",
+   "â",
+   [
+    "î",
+    "ă",
+    "i"
+   ],
+   "În mijlocul cuvântului scriem â.",
+   "😊"
+  ],
+  [
+   "În cuvântul „câmp”, sunetul î este în mijloc. Cu ce literă îl scriem?",
+   "â",
+   [
+    "î",
+    "ă",
+    "i"
+   ],
+   "În mijlocul cuvântului scriem â."
+  ],
+  [
+   "În cuvântul „sâmbătă”, sunetul î este în mijloc. Cu ce literă îl scriem?",
+   "â",
+   [
+    "î",
+    "ă",
+    "i"
+   ],
+   "În mijlocul cuvântului scriem â."
+  ],
+  [
+   "În cuvântul „câine”, sunetul î este în mijloc. Cu ce literă îl scriem?",
+   "â",
+   [
+    "î",
+    "ă",
+    "i"
+   ],
+   "În mijlocul cuvântului scriem â.",
+   "🐕"
+  ],
+  [
+   "În cuvântul „înger”, sunetul î este la început. Cu ce literă îl scriem?",
+   "î",
+   [
+    "â",
+    "ă",
+    "i"
+   ],
+   "La început și la sfârșit scriem î.",
+   "👼"
+  ],
+  [
+   "În cuvântul „hotărî”, sunetul î este la sfârșit. Cu ce literă îl scriem?",
+   "î",
+   [
+    "â",
+    "ă",
+    "i"
+   ],
+   "La început și la sfârșit scriem î."
+  ],
+  [
+   "În cuvântul „înot”, sunetul î este la început. Cu ce literă îl scriem?",
+   "î",
+   [
+    "â",
+    "ă",
+    "i"
+   ],
+   "La început și la sfârșit scriem î.",
+   "🏊"
+  ],
+  [
+   "Care cuvânt este scris corect?",
+   "mâine",
+   [
+    "mîine",
+    "măine",
+    "maine"
+   ],
+   "În mijlocul cuvântului scriem â."
+  ],
+  [
+   "Care cuvânt este scris corect?",
+   "hotărî",
+   [
+    "hotărâ",
+    "hotăra",
+    "hotări"
+   ],
+   "La începutul și la sfârșitul cuvântului scriem î."
+  ],
+  [
+   "În cuvântul „înghețată”, sunetul î este la început. Cu ce literă îl scriem?",
+   "î",
+   [
+    "â",
+    "ă",
+    "i"
+   ],
+   "La început și la sfârșit scriem î.",
+   "🍦"
+  ],
+  [
+   "Care cuvânt este scris corect?",
+   "câmp",
+   [
+    "cîmp",
+    "cimp",
+    "cămp"
+   ],
+   "În mijlocul cuvântului scriem â."
+  ],
+  [
+   "Cum se scrie corect cuvântul 😊?",
+   "zâmbet",
+   [
+    "zîmbet",
+    "zămbet",
+    "zimbet"
+   ],
+   "În mijlocul cuvântului scriem â.",
+   "😊"
+  ],
+  [
+   "Unde auzi sunetul î în cuvântul „înalt”?",
+   "la început",
+   [
+    "în mijloc",
+    "la sfârșit",
+    "nu se aude"
+   ],
+   "Spune rar „înalt”: sunetul î se aude la început."
+  ],
+  [
+   "Unde auzi sunetul î în cuvântul „coborî”?",
+   "la sfârșit",
+   [
+    "la început",
+    "în mijloc",
+    "nu se aude"
+   ],
+   "Spune rar „coborî”: sunetul î se aude la sfârșit."
+  ],
+  [
+   "Unde auzi sunetul ș în cuvântul „cocoș”?",
+   "la sfârșit",
+   [
+    "la început",
+    "în mijloc",
+    "nu se aude"
+   ],
+   "Spune rar „cocoș”: sunetul ș se aude la sfârșit.",
+   "🐓"
+  ],
+  [
+   "Unde auzi sunetul ș în cuvântul „pește”?",
+   "în mijloc",
+   [
+    "la început",
+    "la sfârșit",
+    "nu se aude"
+   ],
+   "Spune rar „pește”: sunetul ș se aude în mijloc.",
+   "🐟"
+  ],
+  [
+   "Unde auzi sunetul î în cuvântul „înghețată”?",
+   "la început",
+   [
+    "în mijloc",
+    "la sfârșit",
+    "nu se aude"
+   ],
+   "Spune rar „înghețată”: sunetul î se aude la început.",
+   "🍦"
+  ],
+  [
+   "Unde auzi sunetul î în cuvântul „înger”?",
+   "la început",
+   [
+    "în mijloc",
+    "la sfârșit",
+    "nu se aude"
+   ],
+   "Spune rar „înger”: sunetul î se aude la început.",
+   "👼"
+  ],
+  [
+   "Unde auzi sunetul î în cuvântul „împărat”?",
+   "la început",
+   [
+    "în mijloc",
+    "la sfârșit",
+    "nu se aude"
+   ],
+   "Spune rar „împărat”: sunetul î se aude la început.",
+   "🤴"
+  ],
+  [
+   "Unde auzi sunetul ș în cuvântul „ușor”?",
+   "în mijloc",
+   [
+    "la început",
+    "la sfârșit",
+    "nu se aude"
+   ],
+   "Spune rar „ușor”: sunetul ș se aude în mijloc."
+  ],
+  [
+   "Unde auzi sunetul ș în cuvântul „șase”?",
+   "la început",
+   [
+    "în mijloc",
+    "la sfârșit",
+    "nu se aude"
+   ],
+   "Spune rar „șase”: sunetul ș se aude la început.",
+   "6️⃣"
+  ],
+  [
+   "Unde auzi sunetul î în cuvântul „hotărî”?",
+   "la sfârșit",
+   [
+    "la început",
+    "în mijloc",
+    "nu se aude"
+   ],
+   "Spune rar „hotărî”: sunetul î se aude la sfârșit."
+  ],
+  [
+   "Cu ce sunet se termină cuvântul „coș”?",
+   "ș",
+   [
+    "ț",
+    "z",
+    "c"
+   ],
+   "Spune rar „coș” și ascultă ultimul sunet: ș.",
+   "🧺"
+  ],
+  [
+   "Cu ce sunet se termină cuvântul „oraș”?",
+   "ș",
+   [
+    "z",
+    "s",
+    "c"
+   ],
+   "Spune rar „oraș” și ascultă ultimul sunet: ș.",
+   "🏙️"
+  ],
+  [
+   "Cu ce sunet se termină cuvântul „hotărî”?",
+   "î",
+   [
+    "ă",
+    "â",
+    "i"
+   ],
+   "Spune rar „hotărî” și ascultă ultimul sunet: î."
+  ],
+  [
+   "Cu ce sunet se termină cuvântul „cocoș”?",
+   "ș",
+   [
+    "z",
+    "ț",
+    "c"
+   ],
+   "Spune rar „cocoș” și ascultă ultimul sunet: ș.",
+   "🐓"
+  ],
+  [
+   "În care cuvânt se află litera ș?",
+   "șosete",
+   [
+    "pom",
+    "om",
+    "mama"
+   ],
+   "Litera ș se află în „șosete”."
+  ],
+  [
+   "În care cuvânt găsești litera î?",
+   "înger",
+   [
+    "pâine",
+    "lapte",
+    "cub"
+   ],
+   "Litera î se află în „înger”."
+  ],
+  [
+   "În care cuvânt găsești litera â?",
+   "mână",
+   [
+    "nume",
+    "ușor",
+    "cal"
+   ],
+   "Litera â se află în „mână”."
+  ],
+  [
+   "În care cuvânt se află litera ș?",
+   "coș",
+   [
+    "lună",
+    "cană",
+    "mâine"
+   ],
+   "Litera ș se află în „coș”."
+  ],
+  [
+   "În care cuvânt găsești litera ș?",
+   "cocoș",
+   [
+    "rac",
+    "coborî",
+    "ac"
+   ],
+   "Litera ș se află în „cocoș”."
+  ],
+  [
+   "Câte silabe are cuvântul „șosete”?",
+   "trei",
+   [
+    "două",
+    "patru",
+    "una"
+   ],
+   "Bate din palme: șo-se-te. Are trei silabe.",
+   "🧦"
+  ],
+  [
+   "Câte silabe are cuvântul „oraș”?",
+   "două",
+   [
+    "una",
+    "trei",
+    "patru"
+   ],
+   "Bate din palme: o-raș. Are două silabe.",
+   "🏙️"
+  ],
+  [
+   "Câte silabe are cuvântul „brânză”?",
+   "două",
+   [
+    "una",
+    "trei",
+    "patru"
+   ],
+   "Bate din palme: brân-ză. Are două silabe.",
+   "🧀"
+  ],
+  [
+   "Câte silabe are cuvântul „înot”?",
+   "două",
+   [
+    "una",
+    "trei",
+    "patru"
+   ],
+   "Bate din palme: î-not. Are două silabe.",
+   "🏊"
+  ],
+  [
+   "Câte silabe are cuvântul „înghețată”?",
+   "patru",
+   [
+    "trei",
+    "cinci",
+    "două"
+   ],
+   "Bate din palme: în-ghe-ța-tă. Are patru silabe.",
+   "🍦"
+  ],
+  [
+   "Câte silabe are cuvântul „gâscă”?",
+   "două",
+   [
+    "una",
+    "trei",
+    "patru"
+   ],
+   "Bate din palme: gâs-că. Are două silabe.",
+   "🪿"
+  ],
+  [
+   "Care este prima silabă a cuvântului „hotărî”?",
+   "ho",
+   [
+    "h",
+    "oh",
+    "rî"
+   ],
+   "Despărțim: ho-tă-rî. Prima silabă este „ho”."
+  ],
+  [
+   "Care este prima silabă a cuvântului „cocoș”?",
+   "co",
+   [
+    "coș",
+    "c",
+    "coc"
+   ],
+   "Despărțim: co-coș. Prima silabă este „co”.",
+   "🐓"
+  ],
+  [
+   "Care este prima silabă a cuvântului „înger”?",
+   "în",
+   [
+    "îng",
+    "î",
+    "nî"
+   ],
+   "Despărțim: în-ger. Prima silabă este „în”.",
+   "👼"
+  ],
+  [
+   "Care este prima silabă a cuvântului „șase”?",
+   "șa",
+   [
+    "ș",
+    "aș",
+    "șas"
+   ],
+   "Despărțim: șa-se. Prima silabă este „șa”.",
+   "6️⃣"
+  ],
+  [
+   "6️⃣ Ce literă lipsește: _ase?",
+   "ș",
+   [
+    "s",
+    "z",
+    "ț"
+   ],
+   "Cuvântul este „șase”: lipsește litera ș, cu codiță.",
+   "6️⃣"
+  ],
+  [
+   "🏊 Ce literă lipsește: _not?",
+   "î",
+   [
+    "i",
+    "â",
+    "a"
+   ],
+   "La începutul cuvântului, sunetul î se scrie cu î: înot.",
+   "🏊"
+  ],
+  [
+   "🐓 Ce literă lipsește: coco_?",
+   "ș",
+   [
+    "z",
+    "ț",
+    "c"
+   ],
+   "Cuvântul este „cocoș”: lipsește litera ș, cu codiță.",
+   "🐓"
+  ],
+  [
+   "🐭 Ce literă lipsește: _oarece?",
+   "ș",
+   [
+    "c",
+    "z",
+    "s"
+   ],
+   "Cuvântul este „șoarece”: lipsește litera ș, cu codiță.",
+   "🐭"
+  ]
+ ],
+ "greu": [
+  [
+   "Ce cuvânt obții dacă schimbi p din „pâine” cu m?",
+   "mâine",
+   [
+    "câine",
+    "pâine",
+    "mână"
+   ],
+   "pâine devine mâine."
+  ],
+  [
+   "Ce cuvânt obții dacă schimbi m din „mână” cu l?",
+   "lână",
+   [
+    "câine",
+    "mână",
+    "până"
+   ],
+   "mână devine lână.",
+   "🧶"
+  ],
+  [
+   "De ce scriem „înot” cu î, dar „mână” cu â?",
+   "î stă la început, â stă în mijloc",
+   [
+    "î e mai frumos",
+    "â e la început",
+    "amândouă sunt greșite"
+   ],
+   "Î la început, Â în mijloc."
+  ],
+  [
+   "În care cuvânt sunetul î se scrie cu î?",
+   "înger",
+   [
+    "câine",
+    "mână",
+    "vânt"
+   ],
+   "În înger, î este la început."
+  ],
+  [
+   "În care cuvânt sunetul î se scrie cu â?",
+   "câmp",
+   [
+    "înot",
+    "înger",
+    "coborî"
+   ],
+   "În câmp, sunetul î este în mijloc."
+  ],
+  [
+   "În care cuvânt sunetul î este la sfârșit?",
+   "coborî",
+   [
+    "înot",
+    "câine",
+    "pâine"
+   ],
+   "co-bo-rî se termină cu î."
+  ],
+  [
+   "Câte litere ș are cuvântul „cocoș”?",
+   "una",
+   [
+    "două",
+    "trei",
+    "niciuna"
+   ],
+   "c-o-c-o-ș: un singur ș.",
+   "🐓"
+  ],
+  [
+   "Câte cuvinte din „Câinele stă la ușă.” au sunetul ș?",
+   "unul",
+   [
+    "două",
+    "trei",
+    "niciunul"
+   ],
+   "Doar ușă are ș."
+  ],
+  [
+   "Câte cuvinte din „Câinele stă la ușă.” au sunetul î?",
+   "unul",
+   [
+    "două",
+    "trei",
+    "niciunul"
+   ],
+   "Doar Câinele are sunetul î, scris cu â."
+  ],
+  [
+   "Ce cuvânt lipsește: „___ stă la ușă.” (un animal care latră)",
+   "Câinele",
+   [
+    "Pâinea",
+    "Mâna",
+    "Lâna"
+   ],
+   "Câinele stă la ușă.",
+   "🐕"
+  ],
+  [
+   "Ce cuvânt lipsește: „Mama are ___.” (o mâncăm la masă)",
+   "pâine",
+   [
+    "lână",
+    "câine",
+    "ușă"
+   ],
+   "Mama are pâine.",
+   "🍞"
+  ],
+  [
+   "Care pereche se deosebește doar prin codița literei?",
+   "sal și șal",
+   [
+    "sac și lac",
+    "pâine și câine",
+    "ușă și uși"
+   ],
+   "sal și șal: s și ș."
+  ],
+  [
+   "Ce literă trebuie corectată în „sarpe”?",
+   "s trebuie să fie ș",
+   [
+    "a trebuie să fie ă",
+    "p trebuie să fie b",
+    "e trebuie să fie i"
+   ],
+   "Cuvântul corect este șarpe.",
+   "🐍"
+  ],
+  [
+   "Ce literă trebuie corectată în „pîine”?",
+   "î trebuie să fie â",
+   [
+    "p trebuie să fie b",
+    "e trebuie să fie ă",
+    "nu e nimic greșit"
+   ],
+   "În mijloc scriem â: pâine.",
+   "🍞"
+  ],
+  [
+   "În cuvântul „coborî”, sunetul î este la sfârșit. Cu ce literă îl scriem?",
+   "î",
+   [
+    "â",
+    "ă",
+    "i"
+   ],
+   "La început și la sfârșit scriem î."
+  ],
+  [
+   "Cum se scrie corect cuvântul 🐕?",
+   "câine",
+   [
+    "cîine",
+    "ciine",
+    "căine"
+   ],
+   "În mijlocul cuvântului scriem â.",
+   "🐕"
+  ],
+  [
+   "Care cuvânt este scris corect?",
+   "înalt",
+   [
+    "ânalt",
+    "analt",
+    "inalt"
+   ],
+   "La începutul și la sfârșitul cuvântului scriem î."
+  ],
+  [
+   "Care cuvânt este scris corect?",
+   "coborî",
+   [
+    "coborâ",
+    "cobori",
+    "cobora"
+   ],
+   "La începutul și la sfârșitul cuvântului scriem î."
+  ],
+  [
+   "În cuvântul „lână”, sunetul î este în mijloc. Cu ce literă îl scriem?",
+   "â",
+   [
+    "î",
+    "ă",
+    "i"
+   ],
+   "În mijlocul cuvântului scriem â.",
+   "🧶"
+  ],
+  [
+   "Cum se scrie corect cuvântul 👼?",
+   "înger",
+   [
+    "ânger",
+    "ănger",
+    "anger"
+   ],
+   "La începutul și la sfârșitul cuvântului scriem î.",
+   "👼"
+  ],
+  [
+   "Care cuvânt este scris corect?",
+   "sâmbătă",
+   [
+    "sîmbătă",
+    "simbătă",
+    "sămbătă"
+   ],
+   "În mijlocul cuvântului scriem â."
+  ],
+  [
+   "Cum se scrie corect cuvântul 🍦?",
+   "înghețată",
+   [
+    "ânghețată",
+    "inghețată",
+    "ănghețată"
+   ],
+   "La începutul și la sfârșitul cuvântului scriem î.",
+   "🍦"
+  ],
+  [
+   "În cuvântul „pâine”, sunetul î este în mijloc. Cu ce literă îl scriem?",
+   "â",
+   [
+    "î",
+    "ă",
+    "i"
+   ],
+   "În mijlocul cuvântului scriem â.",
+   "🍞"
+  ],
+  [
+   "Care cuvânt este scris corect?",
+   "râu",
+   [
+    "rîu",
+    "rău",
+    "riu"
+   ],
+   "În mijlocul cuvântului scriem â."
+  ],
+  [
+   "Care cuvânt NU începe cu sunetul î?",
+   "mașină",
+   [
+    "înot",
+    "înalt",
+    "înger"
+   ],
+   "„mașină” nu începe cu î; celelalte da."
+  ],
+  [
+   "Care cuvânt NU începe cu sunetul ș?",
+   "mașină",
+   [
+    "șal",
+    "șa",
+    "șase"
+   ],
+   "„mașină” nu începe cu ș; celelalte da."
+  ],
+  [
+   "Care cuvânt NU începe cu sunetul ș?",
+   "înalt",
+   [
+    "șa",
+    "șal",
+    "șosete"
+   ],
+   "„înalt” nu începe cu ș; celelalte da."
+  ],
+  [
+   "Care cuvânt NU începe cu sunetul ș?",
+   "coborî",
+   [
+    "șosete",
+    "șarpe",
+    "șase"
+   ],
+   "„coborî” nu începe cu ș; celelalte da."
+  ],
+  [
+   "Care cuvânt NU începe cu sunetul î?",
+   "zâmbet",
+   [
+    "împărat",
+    "înger",
+    "înot"
+   ],
+   "„zâmbet” nu începe cu î; celelalte da."
+  ],
+  [
+   "Care cuvânt NU începe cu sunetul ș?",
+   "împărat",
+   [
+    "șosete",
+    "șal",
+    "șoarece"
+   ],
+   "„împărat” nu începe cu ș; celelalte da."
+  ],
+  [
+   "Care cuvânt NU începe cu sunetul î?",
+   "sare",
+   [
+    "înger",
+    "înghețată",
+    "înalt"
+   ],
+   "„sare” nu începe cu î; celelalte da."
+  ],
+  [
+   "Care cuvânt NU începe cu sunetul î?",
+   "lână",
+   [
+    "înger",
+    "înghețată",
+    "înot"
+   ],
+   "„lână” nu începe cu î; celelalte da."
+  ],
+  [
+   "Așază silabele în ordine: pă – șă – pu. Ce cuvânt obții?",
+   "păpușă",
+   [
+    "șăpupă",
+    "șăpăpu",
+    "pușăpă"
+   ],
+   "Ordinea bună este pă-pu-șă: „păpușă”.",
+   "🪆"
+  ],
+  [
+   "Așază silabele în ordine: șo – te – se. Ce cuvânt obții?",
+   "șosete",
+   [
+    "seteșo",
+    "șotese",
+    "teșose"
+   ],
+   "Ordinea bună este șo-se-te: „șosete”.",
+   "🧦"
+  ],
+  [
+   "Așază silabele în ordine: ce – re – șoa. Ce cuvânt obții?",
+   "șoarece",
+   [
+    "cereșoa",
+    "ceșoare",
+    "reșoace"
+   ],
+   "Ordinea bună este șoa-re-ce: „șoarece”.",
+   "🐭"
+  ],
+  [
+   "Așază silabele în ordine: și – ma – nă. Ce cuvânt obții?",
+   "mașină",
+   [
+    "șimană",
+    "nămași",
+    "nășima"
+   ],
+   "Ordinea bună este ma-și-nă: „mașină”.",
+   "🚗"
+  ],
+  [
+   "Așază silabele în ordine: te – peș. Ce cuvânt obții?",
+   "pește",
+   [
+    "tepeș",
+    "câine",
+    "ușă"
+   ],
+   "Ordinea bună este peș-te: „pește”.",
+   "🐟"
+  ],
+  [
+   "Așază silabele în ordine: ne – câi. Ce cuvânt obții?",
+   "câine",
+   [
+    "necâi",
+    "lână",
+    "șarpe"
+   ],
+   "Ordinea bună este câi-ne: „câine”.",
+   "🐕"
+  ],
+  [
+   "Așază silabele în ordine: nă – lâ. Ce cuvânt obții?",
+   "lână",
+   [
+    "nălâ",
+    "ușă",
+    "șosete"
+   ],
+   "Ordinea bună este lâ-nă: „lână”.",
+   "🧶"
+  ],
+  [
+   "Așază silabele în ordine: ne – pâi. Ce cuvânt obții?",
+   "pâine",
+   [
+    "nepâi",
+    "mână",
+    "cocoș"
+   ],
+   "Ordinea bună este pâi-ne: „pâine”.",
+   "🍞"
+  ],
+  [
+   "Așază silabele în ordine: rat – pă – îm. Ce cuvânt obții?",
+   "împărat",
+   [
+    "păratîm",
+    "ratpăîm",
+    "îmratpă"
+   ],
+   "Ordinea bună este îm-pă-rat: „împărat”.",
+   "🤴"
+  ],
+  [
+   "Câte litere are cuvântul „mâine”?",
+   "cinci",
+   [
+    "patru",
+    "șase",
+    "trei"
+   ],
+   "Numărăm: m-â-i-n-e. Sunt cinci litere."
+  ],
+  [
+   "Câte litere are cuvântul „șa”?",
+   "două",
+   [
+    "una",
+    "trei",
+    "patru"
+   ],
+   "Numărăm: ș-a. Sunt două litere."
+  ],
+  [
+   "Câte litere are cuvântul „șosete”?",
+   "șase",
+   [
+    "cinci",
+    "șapte",
+    "patru"
+   ],
+   "Numărăm: ș-o-s-e-t-e. Sunt șase litere.",
+   "🧦"
+  ],
+  [
+   "Câte litere are cuvântul „înger”?",
+   "cinci",
+   [
+    "patru",
+    "șase",
+    "trei"
+   ],
+   "Numărăm: î-n-g-e-r. Sunt cinci litere.",
+   "👼"
+  ],
+  [
+   "Câte litere are cuvântul „cântec”?",
+   "șase",
+   [
+    "cinci",
+    "șapte",
+    "patru"
+   ],
+   "Numărăm: c-â-n-t-e-c. Sunt șase litere.",
+   "🎵"
+  ],
+  [
+   "Câte litere are cuvântul „șoarece”?",
+   "șapte",
+   [
+    "șase",
+    "opt",
+    "cinci"
+   ],
+   "Numărăm: ș-o-a-r-e-c-e. Sunt șapte litere.",
+   "🐭"
+  ],
+  [
+   "Unde auzi sunetul ș în cuvântul „oraș”?",
+   "la sfârșit",
+   [
+    "la început",
+    "în mijloc",
+    "nu se aude"
+   ],
+   "Spune rar „oraș”: sunetul ș se aude la sfârșit.",
+   "🏙️"
+  ],
+  [
+   "Unde auzi sunetul ș în cuvântul „ușă”?",
+   "în mijloc",
+   [
+    "la început",
+    "la sfârșit",
+    "nu se aude"
+   ],
+   "Spune rar „ușă”: sunetul ș se aude în mijloc.",
+   "🚪"
+  ],
+  [
+   "Unde auzi sunetul ș în cuvântul „șal”?",
+   "la început",
+   [
+    "în mijloc",
+    "la sfârșit",
+    "nu se aude"
+   ],
+   "Spune rar „șal”: sunetul ș se aude la început."
+  ],
+  [
+   "Unde auzi sunetul î în cuvântul „înot”?",
+   "la început",
+   [
+    "în mijloc",
+    "la sfârșit",
+    "nu se aude"
+   ],
+   "Spune rar „înot”: sunetul î se aude la început.",
+   "🏊"
+  ],
+  [
+   "Adevărat sau fals? Cuvântul „pâine” începe cu sunetul î.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "„pâine” începe cu p, nu cu î.",
+   "🍞"
+  ],
+  [
+   "În cuvântul „râu”, sunetul î este în mijloc. Cu ce literă îl scriem?",
+   "â",
+   [
+    "î",
+    "ă",
+    "i"
+   ],
+   "În mijlocul cuvântului scriem â."
+  ],
+  [
+   "Care cuvânt NU începe cu sunetul ș?",
+   "nor",
+   [
+    "șase",
+    "șal",
+    "șarpe"
+   ],
+   "„nor” nu începe cu ș; celelalte da."
+  ],
+  [
+   "Așază silabele în ordine: tec – cân. Ce cuvânt obții?",
+   "cântec",
+   [
+    "teccân",
+    "înalt",
+    "mână"
+   ],
+   "Ordinea bună este cân-tec: „cântec”.",
+   "🎵"
+  ],
+  [
+   "Câte litere are cuvântul „mână”?",
+   "patru",
+   [
+    "trei",
+    "cinci",
+    "două"
+   ],
+   "Numărăm: m-â-n-ă. Sunt patru litere.",
+   "✋"
+  ]
+ ]
+}

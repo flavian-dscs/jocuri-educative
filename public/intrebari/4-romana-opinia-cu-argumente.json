@@ -1,0 +1,1624 @@
+{
+ "id": "4-romana-opinia-cu-argumente",
+ "titlu": "Îmi susțin părerea cu exemple din text",
+ "clasa": 4,
+ "materie": "romana",
+ "usor": [
+  [
+   "Ce este o opinie?",
+   "ce crede cineva",
+   [
+    "ce scrie exact în textul pe care l-am citit",
+    "o dovadă copiată din carte",
+    "numele autorului unei cărți"
+   ],
+   "Opinia este părerea cuiva."
+  ],
+  [
+   "Ce este un fapt din text?",
+   "ce se verifică în text",
+   [
+    "ce crede fiecare cititor despre personaj",
+    "o părere spusă cu „cred că”",
+    "o dorință a cititorului"
+   ],
+   "Faptul se poate verifica citind textul."
+  ],
+  [
+   "Care cuvinte arată o opinie?",
+   "Cred că…",
+   [
+    "A fost odată ca niciodată…",
+    "Pârâul crescuse după ploi…",
+    "Până seara, podul era gata…"
+   ],
+   "„Cred că” pornește o părere."
+  ],
+  [
+   "Care cuvinte arată tot o opinie?",
+   "Consider că…",
+   [
+    "Castorul a adunat bușteni…",
+    "Ursul a cărat bolovani…",
+    "Ariciul a adus crengi…"
+   ],
+   "„Consider că” arată o părere."
+  ],
+  [
+   "Ce este mesajul unui text?",
+   "învățătura lui",
+   [
+    "titlul scris pe prima pagină a cărții",
+    "numele personajului principal",
+    "locul unde se petrece întâmplarea"
+   ],
+   "Mesajul e ce vrea autorul să ne învețe."
+  ],
+  [
+   "Care pare să fie mesajul textului „Castorul și podul”?",
+   "împreună reușim mai mult",
+   [
+    "castorii au dinții foarte mari și ascuțiți",
+    "vulpea e cel mai deștept animal",
+    "pârâurile cresc mereu după ploi"
+   ],
+   "Toți au ajutat, iar podul s-a terminat."
+  ],
+  [
+   "Cine a început singur să construiască podul?",
+   "castorul",
+   [
+    "ursul",
+    "ariciul",
+    "vulpea"
+   ],
+   "Castorul a început singur să adune bușteni."
+  ],
+  [
+   "Ce a adus ariciul?",
+   "crengi",
+   [
+    "bolovani",
+    "bușteni",
+    "frunze"
+   ],
+   "„Atunci ariciul a adus crengi.”"
+  ],
+  [
+   "Ce a cărat ursul?",
+   "bolovani",
+   [
+    "crengi",
+    "bușteni mici",
+    "apă"
+   ],
+   "„…iar ursul a cărat bolovani.”"
+  ],
+  [
+   "Cine a râs de castor?",
+   "vulpea",
+   [
+    "ursul",
+    "ariciul",
+    "iepurele"
+   ],
+   "Vulpea a râs: „Singur n-o să termini…”"
+  ],
+  [
+   "De ce nu mai puteau trece animalele pârâul?",
+   "crescuse după ploi",
+   [
+    "înghețase peste noapte",
+    "secase de tot vara",
+    "era plin de pești mari"
+   ],
+   "Pârâul crescuse după ploi."
+  ],
+  [
+   "Când a fost gata podul?",
+   "până seara",
+   [
+    "după o săptămână",
+    "peste o lună",
+    "a doua zi la prânz"
+   ],
+   "„Până seara, podul era gata.”"
+  ],
+  [
+   "Ce a spus vulpea la final?",
+   "Mulțumesc!",
+   [
+    "Am avut dreptate!",
+    "Podul e urât!",
+    "Nu trec pe aici!"
+   ],
+   "Vulpea, rușinată, a spus „Mulțumesc!”."
+  ],
+  [
+   "Cum se simțea vulpea la final?",
+   "rușinată",
+   [
+    "mândră",
+    "furioasă",
+    "veselă"
+   ],
+   "A trecut „puțin rușinată”."
+  ],
+  [
+   "Ce înseamnă să-ți susții părerea?",
+   "să arăți că are temei",
+   [
+    "să o spui cât mai tare, să te audă toți",
+    "să o repeți de mai multe ori",
+    "să o schimbi când ți se cere"
+   ],
+   "O susții cu dovezi."
+  ],
+  [
+   "Cu cine seamănă cel care își susține părerea cu dovezi?",
+   "cu un avocat",
+   [
+    "cu un cântăreț pe scenă",
+    "cu un bucătar la restaurant",
+    "cu un șofer de autobuz"
+   ],
+   "Avocatul aduce dovezi în fața judecătorului."
+  ],
+  [
+   "De unde luăm dovezile pentru opinia despre un text?",
+   "din text",
+   [
+    "din ce am visat azi-noapte",
+    "din ce spune un prieten",
+    "din altă carte, la întâmplare"
+   ],
+   "Dovezile sunt fapte și cuvinte din text."
+  ],
+  [
+   "Ce este un citat?",
+   "cuvintele exacte din text",
+   [
+    "părerea mea despre text",
+    "rezumatul textului citit",
+    "o întrebare despre personaje"
+   ],
+   "Citatul copiază exact cuvintele din text."
+  ],
+  [
+   "Între ce semne punem un citat?",
+   "între ghilimele",
+   [
+    "între paranteze",
+    "între două liniuțe",
+    "între două virgule"
+   ],
+   "Citatul stă între ghilimele: „…”."
+  ],
+  [
+   "Care motiv este o dovadă din text?",
+   "ursul a cărat bolovani",
+   [
+    "așa se întâmplă mereu în viață",
+    "mi-a spus bunica mea",
+    "așa cred eu și gata"
+   ],
+   "Dovada e un fapt din text."
+  ],
+  [
+   "Care rând sprijină opinia „împreună reușim mai mult”?",
+   "Podul era gata până seara.",
+   [
+    "Pârâul crescuse după ploi.",
+    "Vulpea are coada roșcată.",
+    "Castorul trăiește la râu."
+   ],
+   "Podul s-a terminat repede, cu ajutorul tuturor."
+  ],
+  [
+   "Ce face o opinie puternică?",
+   "are dovezi din text",
+   [
+    "e spusă cu voce foarte tare",
+    "e spusă prima în clasă",
+    "e foarte scurtă"
+   ],
+   "Dovezile din text fac opinia puternică."
+  ],
+  [
+   "Ce cuvânt leagă opinia de motiv?",
+   "pentru că",
+   [
+    "dar",
+    "sau",
+    "iar"
+   ],
+   "„Cred că…, pentru că…”"
+  ],
+  [
+   "Colegii pot avea opinii diferite despre același text.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Fiecare opinie e bună dacă are dovezi din text."
+  ],
+  [
+   "Un text poate avea mai multe mesaje.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Același text poate avea mai multe învățături."
+  ],
+  [
+   "„Așa e mereu” este o dovadă din text.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Nu vine din text, deci nu e dovadă."
+  ],
+  [
+   "Care propoziție exprimă o opinie?",
+   "Cred că vulpea a greșit.",
+   [
+    "Vulpea a râs de castor.",
+    "Ursul a cărat bolovani.",
+    "Pârâul crescuse."
+   ],
+   "„Cred că” arată părerea."
+  ],
+  [
+   "Care propoziție este un fapt din text?",
+   "Ariciul a adus crengi.",
+   [
+    "Cred că ariciul e bun.",
+    "Mi se pare că ursul e cel mai tare.",
+    "Consider că vulpea e rea."
+   ],
+   "Faptul se verifică în text."
+  ],
+  [
+   "Opinia Ilincăi: textul ne învață să nu râdem de munca altora. Ce dovadă o sprijină?",
+   "vulpea s-a rușinat la final",
+   [
+    "ursul a cărat bolovani mari și grei",
+    "pârâul crescuse după ploi",
+    "ariciul a adus crengi"
+   ],
+   "Vulpea a râs, apoi s-a rușinat."
+  ],
+  [
+   "Care cuvinte arată că ești de acord cu cineva?",
+   "Sunt de acord cu…",
+   [
+    "Nu sunt de acord deloc cu…",
+    "Mă îndoiesc puțin de…",
+    "Nu cred că e adevărat…"
+   ],
+   "„Sunt de acord” arată acordul."
+  ],
+  [
+   "Care cuvinte arată că NU ești de acord?",
+   "Nu sunt de acord…",
+   [
+    "Sunt de acord…",
+    "Și eu cred la fel…",
+    "Ai dreptate…"
+   ],
+   "„Nu sunt de acord” arată dezacordul."
+  ],
+  [
+   "Ce trebuie să facem cu opiniile colegilor?",
+   "le ascultăm",
+   [
+    "le ignorăm, contează doar a noastră",
+    "râdem de ele dacă sunt diferite",
+    "le oprim cât mai repede"
+   ],
+   "Ascultăm și comparăm dovezile."
+  ],
+  [
+   "Ce înseamnă „element semnificativ” dintr-un text?",
+   "un rând important",
+   [
+    "orice cuvânt din primul rând al textului",
+    "numărul paginii pe care e textul",
+    "o literă scrisă cu majusculă"
+   ],
+   "Elementul semnificativ chiar sprijină opinia."
+  ],
+  [
+   "Ce face Mara, în „Grădina Marei”?",
+   "face o grădină",
+   [
+    "construiește un pod",
+    "merge cu bicicleta",
+    "scrie o scrisoare"
+   ],
+   "Mara îngrijește un colț de pământ."
+  ],
+  [
+   "Ce a cărat Mara în fiecare seară?",
+   "apă",
+   [
+    "pietre",
+    "crengi",
+    "nisip"
+   ],
+   "Mara a cărat apă în fiecare seară."
+  ],
+  [
+   "Ce cuvânt folosim în a doua parte a unui argument, ca să explicăm?",
+   "asta arată că",
+   [
+    "a fost odată",
+    "la revedere",
+    "și apoi"
+   ],
+   "„Asta arată că…” explică dovada."
+  ],
+  [
+   "Cum se numește motivul pentru care cred ceva?",
+   "argument",
+   [
+    "titlu",
+    "rimă",
+    "strofă"
+   ],
+   "Argumentul este motivul."
+  ],
+  [
+   "Mesajul este scris de obicei direct în text.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "De obicei îl descoperim din fapte și din final."
+  ],
+  [
+   "De unde descoperim mesajul?",
+   "din fapte și din final",
+   [
+    "doar din numele autorului",
+    "din numărul de pagini",
+    "din culoarea copertei"
+   ],
+   "Ce se întâmplă și cum se termină ne arată mesajul."
+  ],
+  [
+   "Care NU poate fi o dovadă din text?",
+   "Așa mi-a spus mama.",
+   [
+    "Ariciul a adus crengi.",
+    "Ursul a cărat bolovani.",
+    "Podul era gata seara."
+   ],
+   "Ce spune mama nu e în text."
+  ],
+  [
+   "Ce rol are „pentru că” în: „Cred că castorul e harnic, pentru că a lucrat singur”?",
+   "introduce motivul",
+   [
+    "începe povestea",
+    "încheie textul",
+    "arată o întrebare"
+   ],
+   "După „pentru că” vine motivul."
+  ],
+  [
+   "Care cuvinte încep o opinie?",
+   "Părerea mea este că…",
+   [
+    "Pârâul a crescut…",
+    "Toți au trecut…",
+    "Ursul a venit…"
+   ],
+   "„Părerea mea este că…” arată opinia."
+  ],
+  [
+   "Care e cel mai bun răspuns la „Care e opinia ta despre castor?”",
+   "Cred că e harnic, pentru că a început singur.",
+   [
+    "E harnic.",
+    "Nu știu.",
+    "Castorul e un animal."
+   ],
+   "Opinia are și motivul din text."
+  ],
+  [
+   "Ce simte vulpea când trece podul?",
+   "rușine",
+   [
+    "mândrie",
+    "frică",
+    "bucurie mare"
+   ],
+   "Textul spune „puțin rușinată”."
+  ],
+  [
+   "Ce trăsătură are castorul care începe singur lucrul?",
+   "hărnicie",
+   [
+    "lene",
+    "răutate",
+    "frică"
+   ],
+   "Începe munca singur: e harnic."
+  ],
+  [
+   "Ce fac animalele până seara?",
+   "termină podul împreună",
+   [
+    "se ceartă pe malul pârâului",
+    "pleacă acasă supărate",
+    "râd de castor cu vulpea"
+   ],
+   "Toți ajută și podul e gata."
+  ],
+  [
+   "Pe cine a ajutat ursul?",
+   "pe castor",
+   [
+    "pe vulpe",
+    "pe arici",
+    "pe nimeni"
+   ],
+   "Ursul l-a ajutat pe castor la pod."
+  ],
+  [
+   "Ce face un ascultător politicos când colegul are altă opinie?",
+   "ascultă și compară dovezile",
+   [
+    "strigă că el are dreptate",
+    "pleacă din discuție supărat",
+    "spune că colegul nu știe nimic"
+   ],
+   "Discuția politicoasă compară dovezile."
+  ],
+  [
+   "Ce înseamnă „a extrage” dintr-un text?",
+   "a lua din text",
+   [
+    "a adăuga la text",
+    "a șterge textul",
+    "a desena textul"
+   ],
+   "Extragem din text elementele potrivite."
+  ],
+  [
+   "Ce face mai credibilă o opinie?",
+   "un citat",
+   [
+    "o voce tare",
+    "multe semne de exclamare",
+    "o față supărată"
+   ],
+   "Citatul arată exact ce scrie în text."
+  ],
+  [
+   "Ce cuvânt arată că dai un exemplu?",
+   "de exemplu",
+   [
+    "așadar",
+    "în concluzie",
+    "la sfârșit"
+   ],
+   "„De exemplu” introduce un exemplu."
+  ],
+  [
+   "Ce cuvânt arată o concluzie?",
+   "așadar",
+   [
+    "de exemplu",
+    "în primul rând",
+    "pentru că"
+   ],
+   "„Așadar” încheie raționamentul."
+  ]
+ ],
+ "normal": [
+  [
+   "Care sunt părțile răspunsului argumentat, în ordine?",
+   "opinia, argumentele, concluzia",
+   [
+    "concluzia, opinia, argumentele",
+    "argumentele, concluzia, opinia",
+    "opinia, concluzia, argumentele"
+   ],
+   "Spunem întâi opinia, apoi motivele, apoi concluzia."
+  ],
+  [
+   "Ce parte a răspunsului începe cu „așadar”?",
+   "concluzia",
+   [
+    "opinia",
+    "primul argument",
+    "dovada"
+   ],
+   "„Așadar” arată încheierea."
+  ],
+  [
+   "Ce parte a răspunsului începe cu „în primul rând”?",
+   "primul argument",
+   [
+    "concluzia",
+    "opinia",
+    "titlul"
+   ],
+   "„În primul rând” pornește primul motiv."
+  ],
+  [
+   "Ce urmează după dovada din text, ca argumentul să fie complet?",
+   "explicația",
+   [
+    "titlul textului citit",
+    "numele autorului cărții",
+    "o întrebare pentru colegi"
+   ],
+   "„Asta arată că…” explică dovada."
+  ],
+  [
+   "Care sunt cele trei părți ale unui argument?",
+   "motivul, dovada, explicația",
+   [
+    "titlul, autorul, editura",
+    "începutul, cuprinsul, sfârșitul",
+    "rima, strofa, versul"
+   ],
+   "Motiv, dovadă din text, explicație."
+  ],
+  [
+   "Care rând NU sprijină opinia „împreună reușim mai mult”?",
+   "Pârâul crescuse după ploi.",
+   [
+    "Ariciul a adus crengi.",
+    "Ursul a cărat bolovani.",
+    "Până seara, podul era gata."
+   ],
+   "Pârâul crescut nu spune nimic despre ajutor."
+  ],
+  [
+   "Opinia: „castorul e perseverent”. Ce dovadă o sprijină?",
+   "a început singur, deși vulpea a râs",
+   [
+    "ursul a cărat bolovani mari, grei",
+    "pârâul crescuse foarte mult după ploi",
+    "vulpea a trecut podul la sfârșit"
+   ],
+   "Continuă deși cineva râde de el."
+  ],
+  [
+   "Opinia: „vulpea a învățat ceva”. Ce dovadă o sprijină?",
+   "a mulțumit, rușinată",
+   [
+    "ariciul a adus multe crengi uscate",
+    "castorul adună bușteni",
+    "pârâul era mare și adânc"
+   ],
+   "Rușinea și mulțumirea arată schimbarea."
+  ],
+  [
+   "Ce capcană e: opinia „castorul e harnic”, dovada „pârâul crescuse după ploi”?",
+   "dovada nu e legată de opinie",
+   [
+    "citatul e schimbat",
+    "dovada vine din viața mea",
+    "e o opinie fără nicio greșeală"
+   ],
+   "Pârâul nu spune nimic despre hărnicia castorului."
+  ],
+  [
+   "Textul spune: „Mara a cărat apă în fiecare seară.” Care citat redă exact textul?",
+   "„Mara a cărat apă în fiecare seară.”",
+   [
+    "„Mara căra apă în fiecare seară.”",
+    "„Mara a cărat apă seara.”",
+    "„Mara a adus apă în fiecare seară.”"
+   ],
+   "Citatul copiază exact cuvintele."
+  ],
+  [
+   "Ce capcană face cine scrie „Mara a adus apă seara” între ghilimele?",
+   "schimbă citatul",
+   [
+    "aduce dovezi din viața lui",
+    "alege dovezi nelegate",
+    "nu are nicio greșeală"
+   ],
+   "Între ghilimele punem doar cuvintele exacte."
+  ],
+  [
+   "Cum putem spune o dovadă fără ghilimele?",
+   "cu vorbele mele, fără să schimb sensul",
+   [
+    "inventând un rând nou, care sună bine",
+    "schimbând ce s-a întâmplat în text",
+    "adăugând ce cred eu că s-a întâmplat"
+   ],
+   "Repovestim corect, cu cuvintele noastre."
+  ],
+  [
+   "Opinia: „Mara e perseverentă”. Ce rând o sprijină?",
+   "a cărat apă în fiecare seară",
+   [
+    "grădina avea flori de toate culorile",
+    "vecinii aveau case lângă grădină",
+    "pământul era lângă blocul lor"
+   ],
+   "Repetarea zilnică arată perseverența."
+  ],
+  [
+   "De ce s-a schimbat colțul de pământ din „Grădina Marei”?",
+   "Mara l-a îngrijit cu răbdare",
+   [
+    "a plouat mult în toată primăvara",
+    "primăria a trimis grădinari",
+    "vecinii au adus pământ nou din pădure"
+   ],
+   "Grija Marei a schimbat locul."
+  ],
+  [
+   "Ce mesaj are, probabil, textul „Grădina Marei”?",
+   "un exemplu bun îi molipsește pe alții",
+   [
+    "grădinile sunt mereu foarte frumoase",
+    "apa e grea de cărat seara",
+    "florile cresc singure, fără grijă"
+   ],
+   "Vecinii au urmat exemplul Marei."
+  ],
+  [
+   "Ce dovadă arată că grădina a devenit a tuturor?",
+   "vecinii au început să o îngrijească",
+   [
+    "Mara a cărat apă singură seara",
+    "pământul era uscat la început",
+    "Mara avea o stropitoare verde"
+   ],
+   "Când toți o îngrijesc, e a tuturor."
+  ],
+  [
+   "Opinia lui Dan: vecinii nu au ajutat-o deloc pe Mara. Ce face textul?",
+   "îl contrazice",
+   [
+    "îl susține în întregime",
+    "nu spune nimic despre vecini",
+    "spune că Dan are dreptate"
+   ],
+   "Vecinii au ajutat-o, deci Dan greșește."
+  ],
+  [
+   "Cum găsim mesajul unui text?",
+   "comparăm începutul cu finalul",
+   [
+    "citim doar titlul cărții",
+    "numărăm personajele din text",
+    "ne uităm doar la desene"
+   ],
+   "Ce se schimbă și de ce ne arată mesajul."
+  ],
+  [
+   "Ce se schimbă de la început la final în „Castorul și podul”?",
+   "vulpea râde, apoi mulțumește",
+   [
+    "ursul vine, apoi pleacă supărat",
+    "castorul râde, apoi plânge",
+    "pârâul seacă, apoi crește"
+   ],
+   "Schimbarea vulpii ne arată un mesaj."
+  ],
+  [
+   "Ce capcană e: „Cred că mesajul e prietenia, pentru că eu am mulți prieteni”?",
+   "dovada vine din viața mea",
+   [
+    "dovada e din text, dar schimbată",
+    "citatul e foarte lung",
+    "opinia e corectă și dovedită"
+   ],
+   "Dovada trebuie să vină din text."
+  ],
+  [
+   "Ce capcană e să alegi doar rândurile care îți convin, ignorându-le pe celelalte?",
+   "alegem doar ce ne convine",
+   [
+    "dovada vine din viața mea",
+    "citatul e schimbat",
+    "nu e nicio capcană"
+   ],
+   "Trebuie să ținem cont de tot textul."
+  ],
+  [
+   "Ce capcană e să spui „Opinia ta e greșită, pentru că e diferită de a mea”?",
+   "respingem opinia doar pentru că e diferită",
+   [
+    "dovada nu e legată de opinie",
+    "citatul e schimbat",
+    "alegem dovezi din viața mea"
+   ],
+   "O opinie diferită poate fi bună, dacă are dovezi."
+  ],
+  [
+   "Ce spui unui coleg cu altă opinie, susținută cu dovezi din text?",
+   "Ai un argument bun, dar eu cred altceva, pentru că…",
+   [
+    "Nu ai dreptate, punct.",
+    "Opinia ta nu contează deloc aici.",
+    "Nu vreau să te ascult."
+   ],
+   "Discutăm politicos, cu dovezi."
+  ],
+  [
+   "„Lupul a ajutat un iepure, dar apoi a furat mâncarea tuturor.” Radu spune că lupul e bun. Ce a greșit?",
+   "a ales doar ce îi convenea",
+   [
+    "a citat exact și corect textul",
+    "a adus dovada din viața lui",
+    "nu a spus nicio opinie"
+   ],
+   "A ignorat a doua faptă a lupului."
+  ],
+  [
+   "Care cuvinte de legătură introduc al doilea argument?",
+   "în al doilea rând",
+   [
+    "în concluzie",
+    "așadar",
+    "de aceea, la final"
+   ],
+   "„În al doilea rând” pornește al doilea motiv."
+  ],
+  [
+   "Ce cuvânt de legătură înseamnă „pentru că”?",
+   "deoarece",
+   [
+    "așadar",
+    "de exemplu",
+    "apoi"
+   ],
+   "„Deoarece” introduce motivul."
+  ],
+  [
+   "Care răspuns este complet argumentat?",
+   "Cred că vulpea a învățat ceva, pentru că la final a mulțumit. Asta arată că și-a schimbat purtarea.",
+   [
+    "Vulpea a mulțumit.",
+    "Cred că vulpea e bună.",
+    "Vulpea are coada roșie și stufoasă."
+   ],
+   "Are opinie, dovadă și explicație."
+  ],
+  [
+   "Care propoziție este o explicație a dovezii?",
+   "Asta arată că toți au contribuit.",
+   [
+    "Ursul a cărat bolovani.",
+    "Cred că e bine.",
+    "Pârâul crescuse."
+   ],
+   "Explicația leagă dovada de opinie."
+  ],
+  [
+   "Care dintre acestea este o părere despre mesaj?",
+   "Cred că textul ne învață să ne ajutăm.",
+   [
+    "Ursul a cărat bolovani mari și grei.",
+    "Podul a fost gata până seara.",
+    "Vulpea a trecut puțin rușinată."
+   ],
+   "„Cred că textul ne învață…” arată opinia despre mesaj."
+  ],
+  [
+   "De ce e utilă o dovadă luată exact din text?",
+   "arată că opinia are temei",
+   [
+    "face textul mai lung și mai frumos",
+    "ne scutește de a citi tot textul",
+    "îi încurcă pe colegi la discuție"
+   ],
+   "Dovada sprijină opinia."
+  ],
+  [
+   "Câte argumente are, de obicei, un răspuns argumentat bun?",
+   "cel puțin două",
+   [
+    "niciunul",
+    "doar unul, scurt",
+    "zece sau mai multe"
+   ],
+   "De obicei: primul și al doilea argument."
+  ],
+  [
+   "Ce cuvânt NU introduce o opinie?",
+   "Ariciul…",
+   [
+    "Cred că…",
+    "Consider că…",
+    "Părerea mea este că…"
+   ],
+   "„Ariciul…” pornește un fapt."
+  ],
+  [
+   "Care e diferența dintre fapt și opinie?",
+   "faptul se verifică în text, opinia e o părere",
+   [
+    "faptul e mereu mai scurt decât opinia",
+    "opinia e scrisă în text, faptul nu",
+    "nu e nicio diferență între ele"
+   ],
+   "Faptul se poate verifica; opinia e a cuiva."
+  ],
+  [
+   "Ilinca și Matei au opinii diferite despre mesaj, amândoi cu dovezi. Cine are dreptate?",
+   "amândoi pot avea",
+   [
+    "doar cel care vorbește mai tare",
+    "doar cel care a vorbit primul",
+    "niciunul dintre ei"
+   ],
+   "Opiniile cu dovezi sunt valabile."
+  ],
+  [
+   "Ce trebuie să conțină o opinie bine susținută?",
+   "dovezi din text",
+   [
+    "multe cuvinte frumoase și lungi",
+    "o poveste din viața mea",
+    "o întrebare pentru învățătoare"
+   ],
+   "Dovezile din text o susțin."
+  ],
+  [
+   "Care rând din „Castorul și podul” arată că vulpea nu credea în castor?",
+   "Singur n-o să termini…",
+   [
+    "Ursul a cărat bolovani.",
+    "Podul era gata.",
+    "Ariciul a adus crengi."
+   ],
+   "Vulpea spune că nu va reuși."
+  ],
+  [
+   "Care e cel mai bun citat pentru opinia „vulpea s-a schimbat”?",
+   "„A trecut și vulpea, puțin rușinată, și a spus: Mulțumesc!”",
+   [
+    "„Pârâul crescuse după ploi.”",
+    "„Ariciul a adus crengi.”",
+    "„Ursul a cărat bolovani.”"
+   ],
+   "Citatul arată schimbarea vulpii."
+  ],
+  [
+   "Ce înseamnă „sunt de acord cu Ilinca”?",
+   "am aceeași opinie ca ea",
+   [
+    "Ilinca are altă opinie decât mine",
+    "nu am nicio opinie despre text",
+    "vreau să schimb subiectul"
+   ],
+   "De acord înseamnă aceeași părere."
+  ],
+  [
+   "Opinia: „ursul e puternic”. Ce dovadă potrivită are?",
+   "a cărat bolovani",
+   [
+    "a trecut podul ultimul, cu vulpea",
+    "a râs de castor de pe mal",
+    "a adus crengi mici și uscate"
+   ],
+   "Bolovanii sunt grei: arată putere."
+  ],
+  [
+   "Ce ajută ascultătorul să urmărească argumentele?",
+   "cuvintele de legătură",
+   [
+    "vocea foarte tare a vorbitorului",
+    "multe pauze lungi",
+    "repetarea opiniei de zece ori"
+   ],
+   "„În primul rând…”, „în al doilea rând…”."
+  ],
+  [
+   "Care propoziție amestecă faptul cu opinia?",
+   "Ursul a cărat bolovani, deci cred că e harnic.",
+   [
+    "Ursul a cărat bolovani.",
+    "Cred că ursul e harnic.",
+    "Consider că ursul e bun."
+   ],
+   "Faptul din text susține opinia."
+  ],
+  [
+   "Ce rol are concluzia?",
+   "reia pe scurt opinia",
+   [
+    "aduce o dovadă nouă din text",
+    "începe o poveste nouă",
+    "pune o întrebare colegilor"
+   ],
+   "Concluzia reia opinia, după argumente."
+  ],
+  [
+   "Ce trebuie să facă vorbitorul care primește o întrebare la opinia lui?",
+   "răspunde cu dovezi din text",
+   [
+    "se supără pe cel care întreabă",
+    "schimbă imediat opinia",
+    "refuză să mai vorbească"
+   ],
+   "Discuția politicoasă se sprijină pe dovezi."
+  ],
+  [
+   "Care e cea mai potrivită concluzie?",
+   "Așadar, cred că textul ne învață să ne ajutăm.",
+   [
+    "În primul rând, ursul a cărat bolovani.",
+    "De exemplu, ariciul a adus crengi.",
+    "Pârâul crescuse după ploi."
+   ],
+   "Concluzia începe cu „așadar” și reia opinia."
+  ],
+  [
+   "Care e cel mai potrivit început de răspuns argumentat?",
+   "Cred că textul ne învață să nu râdem de alții.",
+   [
+    "Așadar, asta e tot.",
+    "În al doilea rând, ursul.",
+    "De exemplu, pârâul."
+   ],
+   "Răspunsul începe cu opinia."
+  ],
+  [
+   "Ce greșește cine răspunde: „Cred că mesajul e ajutorul. Așadar, asta e.”?",
+   "nu are argumente",
+   [
+    "nu are opinie",
+    "nu are concluzie",
+    "are prea multe dovezi"
+   ],
+   "Lipsesc argumentele cu dovezi."
+  ],
+  [
+   "Ce cuvânt de legătură introduce un exemplu?",
+   "de exemplu",
+   [
+    "în concluzie, la sfârșitul răspunsului",
+    "așadar, ca încheiere",
+    "în primul rând, ca opinie"
+   ],
+   "„De exemplu” arată un exemplu din text."
+  ],
+  [
+   "Care e un fapt din „Grădina Marei”?",
+   "Mara a cărat apă.",
+   [
+    "Cred că Mara e cea mai harnică fată.",
+    "Mi se pare că grădina e prea mică.",
+    "Consider că vecinii au fost leneși."
+   ],
+   "Faptul se verifică în text."
+  ],
+  [
+   "Opinia: „Ariciul e săritor.” Ce dovadă are?",
+   "a adus crengi",
+   [
+    "a râs de castor de pe malul pârâului",
+    "a stat deoparte până seara",
+    "a plecat acasă când a început ploaia"
+   ],
+   "Ariciul a venit să ajute."
+  ],
+  [
+   "Ce cuvânt arată că ești sigur pe opinia ta, dar politicos?",
+   "consider",
+   [
+    "știu sigur și nu mai discut",
+    "toți greșesc în afară de mine",
+    "nu contează ce spuneți voi"
+   ],
+   "„Consider că…” e o formulă politicoasă."
+  ],
+  [
+   "Ce faci înainte să-ți spui opinia despre mesaj?",
+   "citești atent",
+   [
+    "o spui repede, fără să citești textul",
+    "întrebi ce crede colegul și o copiezi",
+    "alegi opinia cea mai scurtă"
+   ],
+   "Citim, apoi căutăm dovezi."
+  ],
+  [
+   "Ce dovadă arată că vulpea nu credea în reușita castorului?",
+   "a râs",
+   [
+    "a adus crengi și bolovani pentru pod",
+    "a trecut prima pe pod, fericită",
+    "a ajutat la construirea podului"
+   ],
+   "Râsul vulpii arată neîncrederea."
+  ],
+  [
+   "Ce înseamnă că o dovadă e „legată” de opinie?",
+   "o sprijină",
+   [
+    "e scrisă imediat după opinie, pe același rând",
+    "e cea mai lungă propoziție din text",
+    "are mereu ghilimele și majusculă"
+   ],
+   "Dovada legată arată ce crezi."
+  ],
+  [
+   "Ce cuvânt potrivit lipsește: „Cred că ___ textul ne învață să ne ajutăm.”",
+   "că",
+   [
+    "deoarece, pentru că",
+    "așadar, în final",
+    "de exemplu, ca"
+   ],
+   "„Cred că…” pornește opinia."
+  ],
+  [
+   "Ce face cel care își schimbă opinia după o dovadă bună?",
+   "ascultă",
+   [
+    "pierde discuția și trebuie să se rușineze",
+    "greșește, opinia nu se schimbă niciodată",
+    "se lasă păcălit de colegi"
+   ],
+   "E semn de gândire, nu de slăbiciune."
+  ]
+ ],
+ "greu": [
+  [
+   "Opinia: „Mesajul textului e că răbdarea aduce roade.” Ce text o susține cel mai bine?",
+   "Mara a udat grădina zi de zi, iar în vară a înflorit.",
+   [
+    "Mara a cumpărat de la piață flori gata înflorite, în ghivece.",
+    "Grădina era aproape de bloc.",
+    "Vecinii aveau câini."
+   ],
+   "Efortul repetat a dus la flori."
+  ],
+  [
+   "Care rând ar fi o dovadă pentru „exemplul Marei i-a molipsit pe vecini”?",
+   "Apoi și vecinii au venit cu stropitori.",
+   [
+    "Mara avea o grădină mică, lângă blocul cu patru etaje.",
+    "Pământul era uscat.",
+    "Era primăvară."
+   ],
+   "Vecinii fac ce făcea Mara."
+  ],
+  [
+   "Cineva spune că „Grădina Marei” ne învață că florile sunt frumoase. Ce îi lipsește?",
+   "o legătură cu ce se schimbă în text",
+   [
+    "o propoziție cu „cred că” la început",
+    "un titlu potrivit pentru răspuns",
+    "numele autorului textului"
+   ],
+   "Mesajul vine din ce se schimbă și de ce."
+  ],
+  [
+   "Ce explicație se potrivește dovezii „ariciul și ursul l-au ajutat pe castor”?",
+   "Asta arată că munca făcută împreună merge mai repede.",
+   [
+    "Asta arată că ursul e mare.",
+    "Asta arată că pârâul era foarte adânc și rece după ploi.",
+    "Asta arată că vulpea e roșcată."
+   ],
+   "Explicația leagă dovada de opinia despre ajutor."
+  ],
+  [
+   "Opinia: „Vulpea e doar rea.” Ce rând din text o contrazice?",
+   "La final a mulțumit, rușinată.",
+   [
+    "Vulpea a râs de castor.",
+    "Singur n-o să termini.",
+    "Vulpea stătea pe mal și privea cum lucrează castorul."
+   ],
+   "Mulțumirea arată că s-a schimbat."
+  ],
+  [
+   "Care pereche opinie–dovadă e greșit legată?",
+   "„Ariciul e generos”, pentru că pârâul crescuse.",
+   [
+    "„Ursul e puternic”, pentru că a cărat bolovani.",
+    "„Castorul e harnic”, pentru că a început singur.",
+    "„Vulpea s-a schimbat”, pentru că a mulțumit."
+   ],
+   "Pârâul nu spune nimic despre arici."
+  ],
+  [
+   "Care e ordinea corectă? (1) Așadar… (2) Cred că… (3) În primul rând… (4) În al doilea rând…",
+   "2, 3, 4, 1",
+   [
+    "1, 2, 3, 4",
+    "3, 4, 2, 1",
+    "2, 1, 3, 4"
+   ],
+   "Opinia, argumentele, concluzia."
+  ],
+  [
+   "Elevul scrie: „Cred că textul ne învață să nu râdem de alții. De exemplu, vulpea a râs. Așadar, așa e.” Ce lipsește?",
+   "explicația dovezii",
+   [
+    "opinia de la început",
+    "dovada din text",
+    "cuvântul „așadar”"
+   ],
+   "Trebuia „asta arată că…”."
+  ],
+  [
+   "Care e cel mai bun al doilea argument pentru opinia „împreună reușim mai mult”?",
+   "În al doilea rând, chiar și vulpea a trecut pe podul făcut de toți.",
+   [
+    "În al doilea rând, castorul are dinți.",
+    "În al doilea rând, plouase mult, iar pârâul crescuse peste maluri.",
+    "În al doilea rând, ursul era mare."
+   ],
+   "Argumentul arată folosul lucrului comun."
+  ],
+  [
+   "Ce opinie diferită poți avea despre „Castorul și podul”, cu dovezi?",
+   "Textul ne învață să nu renunțăm, deoarece castorul a continuat deși vulpea a râs.",
+   [
+    "Textul e despre un pârâu, pentru că am văzut unul.",
+    "Textul e plictisitor, pentru că așa zic eu.",
+    "Textul ne învață să înotăm, deoarece animalele trebuiau să treacă apa repede."
+   ],
+   "Opinia nouă are dovadă din text."
+  ],
+  [
+   "Care dintre aceste dovezi e spusă corect cu vorbele mele?",
+   "Castorul a lucrat singur la început.",
+   [
+    "„Castorul a lucrat repede și bine.”",
+    "Castorul a terminat singur podul.",
+    "Castorul nu a vrut ajutor."
+   ],
+   "Repovestim fără să schimbăm ce scrie în text."
+  ],
+  [
+   "De ce e greșit: „Castorul a terminat singur podul”?",
+   "schimbă ce s-a întâmplat în text",
+   [
+    "nu are ghilimele în jurul lui",
+    "e o opinie bine susținută cu dovezi",
+    "folosește cuvântul „castorul”"
+   ],
+   "În text, l-au ajutat ariciul și ursul."
+  ],
+  [
+   "Care citat e corect scris?",
+   "Textul spune: „Până seara, podul era gata.”",
+   [
+    "Textul spune: Până seara, podul era gata",
+    "Textul spune „podul era gata până seara”",
+    "Textul spune: (Până seara, podul era gata.)"
+   ],
+   "Citatul exact, între ghilimele."
+  ],
+  [
+   "Un text: „Ana nu a dat tema la timp, dar a ajutat-o pe colega bolnavă.” Mihai spune că Ana e neglijentă. Ce capcană face?",
+   "alege doar ce îi convine",
+   [
+    "dovada vine din viața lui",
+    "citatul e schimbat",
+    "nu face nicio capcană"
+   ],
+   "Ignoră fapta bună a Anei."
+  ],
+  [
+   "Care opinie despre Ana, din textul de mai sus, folosește tot textul?",
+   "Ana a întârziat cu tema, dar e o colegă grijulie.",
+   [
+    "Ana e doar neglijentă, pentru că nu a dat tema la timp.",
+    "Ana e doar bună.",
+    "Ana nu e personaj."
+   ],
+   "Opinia ține cont de ambele fapte."
+  ],
+  [
+   "Ce înseamnă „în concluzie”?",
+   "la final, pe scurt",
+   [
+    "de exemplu, astfel",
+    "în primul rând",
+    "pentru că"
+   ],
+   "Introduce încheierea."
+  ],
+  [
+   "„Cred că povestea e frumoasă.” Ce trebuie adăugat ca opinia să fie susținută?",
+   "pentru că… și o dovadă din text",
+   [
+    "un semn de exclamare la final",
+    "numele meu și data de azi",
+    "încă o opinie fără motiv"
+   ],
+   "Opinia are nevoie de motiv și dovadă."
+  ],
+  [
+   "Care întrebare te ajută să verifici dacă dovada e bună?",
+   "Arată dovada chiar ce cred eu?",
+   [
+    "E dovada cea mai lungă din text?",
+    "E dovada din primul rând?",
+    "E dovada scrisă cu litere mari?"
+   ],
+   "Dovada trebuie să fie legată de opinie."
+  ],
+  [
+   "Opinia: „Mara e harnică.” Care dovadă e cea mai puternică?",
+   "a cărat apă în fiecare seară",
+   [
+    "avea o grădină lângă bloc",
+    "îi plăceau florile albastre",
+    "locuia cu bunica ei"
+   ],
+   "Fapta repetată arată hărnicia."
+  ],
+  [
+   "Care explicație e potrivită pentru dovada „a cărat apă în fiecare seară”?",
+   "Asta arată că nu a renunțat zi de zi.",
+   [
+    "Asta arată că apa era rece.",
+    "Asta arată că seara e întuneric și răcoare.",
+    "Asta arată că avea găleată."
+   ],
+   "Explicația leagă dovada de perseverență."
+  ],
+  [
+   "Ce face un ascultător bun într-o minidezbatere despre text?",
+   "ascultă și răspunde cu dovezi",
+   [
+    "întrerupe când nu e de acord",
+    "râde de opinia celuilalt",
+    "repetă opinia lui fără motive"
+   ],
+   "Discuția respectuoasă are dovezi."
+  ],
+  [
+   "Ce spui dacă argumentul colegului te-a convins?",
+   "Ai dreptate, dovada ta m-a convins.",
+   [
+    "Nu, oricum am dreptate eu, orice ai spune tu.",
+    "Nu contează ce spui tu.",
+    "Hai să nu mai vorbim."
+   ],
+   "E bine să-ți schimbi opinia când dovezile te conving."
+  ],
+  [
+   "Două mesaje pentru „Castorul și podul”: „împreună reușim” și „nu râdem de alții”. Ce e adevărat?",
+   "pot fi bune amândouă",
+   [
+    "doar primul e corect",
+    "doar al doilea e corect",
+    "niciunul nu e potrivit"
+   ],
+   "Un text poate avea mai multe învățături."
+  ],
+  [
+   "Opinia: „Castorul a avut încredere în el.” Ce dovadă se potrivește?",
+   "a început singur, deși vulpea râdea",
+   [
+    "ursul a cărat bolovani grei",
+    "ariciul a adus crengi",
+    "toți au trecut podul"
+   ],
+   "Nu a renunțat, deși cineva râdea."
+  ],
+  [
+   "Ce cuvânt potrivit completează: „Cred că vulpea a învățat ceva, ___ la final a mulțumit.”",
+   "deoarece",
+   [
+    "așadar",
+    "în concluzie",
+    "de exemplu"
+   ],
+   "„Deoarece” introduce motivul."
+  ],
+  [
+   "Ce cuvânt completează: „___, cred că textul ne învață să muncim împreună.”",
+   "Așadar",
+   [
+    "Deoarece",
+    "Pentru că",
+    "În primul rând, de pildă"
+   ],
+   "„Așadar” introduce concluzia."
+  ],
+  [
+   "Ce cuvânt completează: „Vulpea a râs. ___, a spus: Singur n-o să termini.”",
+   "De exemplu",
+   [
+    "Așadar",
+    "În concluzie",
+    "Deoarece"
+   ],
+   "„De exemplu” dă un exemplu."
+  ],
+  [
+   "Care e o opinie, nu un fapt, despre „Grădina Marei”?",
+   "Mara e cea mai curajoasă fată din bloc.",
+   [
+    "Mara a cărat apă seara.",
+    "Vecinii au venit cu stropitori și cu sape la grădină.",
+    "Grădina a înflorit vara."
+   ],
+   "„Cea mai curajoasă” e o părere."
+  ],
+  [
+   "Ce greșește cine spune: „Textul ne învață să fim harnici, pentru că bunica mea e harnică”?",
+   "dovada nu vine din text",
+   [
+    "nu are nicio opinie",
+    "nu are cuvântul „pentru că”",
+    "citatul e prea scurt"
+   ],
+   "Dovada trebuie să fie din text."
+  ],
+  [
+   "Opinia: „Vecinii au învățat de la Mara.” Ce rând o sprijină?",
+   "După o vreme, au venit și ei să sape.",
+   [
+    "Grădina avea trandafiri.",
+    "Mara era în clasa a IV-a, la școala din cartier.",
+    "Blocul avea patru etaje."
+   ],
+   "Fapta vecinilor arată că au învățat."
+  ],
+  [
+   "Ce rol are „asta arată că” într-un argument?",
+   "leagă dovada de opinie",
+   [
+    "introduce titlul",
+    "încheie povestea",
+    "dă un exemplu nou"
+   ],
+   "E explicația."
+  ],
+  [
+   "Ce greșeală are acest citat: „Ursul a adus bolovani”?",
+   "cuvântul „a cărat” a fost schimbat",
+   [
+    "lipsesc ghilimelele",
+    "e prea lung",
+    "nu are nicio greșeală"
+   ],
+   "În text scrie „a cărat”."
+  ],
+  [
+   "Ce opinie NU poate fi susținută cu textul „Castorul și podul”?",
+   "Castorul e leneș.",
+   [
+    "Ursul e puternic.",
+    "Vulpea s-a rușinat.",
+    "Ariciul a ajutat."
+   ],
+   "Textul arată opusul: castorul e harnic."
+  ],
+  [
+   "Elevul aduce trei dovezi, dar una nu are legătură cu opinia. Ce face?",
+   "o scoate",
+   [
+    "o păstrează, sunt mai multe",
+    "adaugă încă una la fel",
+    "schimbă opinia"
+   ],
+   "Alegem doar elementele legate de opinie."
+  ],
+  [
+   "Ce răspuns argumentat are toate părțile?",
+   "Cred că X. În primul rând… În al doilea rând… Așadar…",
+   [
+    "În primul rând… Așadar…",
+    "Cred că X. Așadar…",
+    "Așadar… Cred că X. În primul rând… În al doilea rând…"
+   ],
+   "Opinie, două argumente, concluzie."
+  ],
+  [
+   "Ce poți face când nu ești sigur de opinia ta?",
+   "recitești textul și cauți dovezi",
+   [
+    "spui prima idee venită",
+    "copiezi opinia colegului de bancă, fără să citești",
+    "nu spui nimic niciodată"
+   ],
+   "Dovezile te ajută să-ți formezi opinia."
+  ],
+  [
+   "Cum arăți respect pentru o opinie diferită?",
+   "spui „Înțeleg, dar eu cred altceva, deoarece…”",
+   [
+    "spui „Greșești, gata!”",
+    "taci și te întorci cu spatele la el, supărat",
+    "râzi de colegul tău"
+   ],
+   "Respectul se vede în cuvinte."
+  ],
+  [
+   "Ce element e semnificativ pentru mesajul „nu râdem de munca altora”?",
+   "vulpea a râs, apoi s-a rușinat",
+   [
+    "castorul are dinți puternici, buni de ros",
+    "pârâul era mare",
+    "ariciul are țepi"
+   ],
+   "Arată urmarea râsului."
+  ],
+  [
+   "Ce element NU e semnificativ pentru mesajul „împreună reușim mai mult”?",
+   "vulpea are blana roșcată",
+   [
+    "ariciul a adus crengi",
+    "ursul a cărat bolovani",
+    "podul era gata seara"
+   ],
+   "Culoarea blănii nu spune nimic despre ajutor."
+  ],
+  [
+   "De ce nu e suficient să spui doar „Cred că textul e bun”?",
+   "nu are motiv și dovadă",
+   [
+    "e prea lung și greu",
+    "e un citat exact",
+    "e un fapt din text"
+   ],
+   "Opinia trebuie susținută."
+  ],
+  [
+   "Care cuvinte de legătură sunt în ordinea potrivită?",
+   "în primul rând, în al doilea rând, așadar",
+   [
+    "așadar, în primul rând, în al doilea rând",
+    "în al doilea rând, așadar, în primul rând",
+    "așadar, așadar, așadar"
+   ],
+   "Primul argument, al doilea, apoi concluzia."
+  ],
+  [
+   "Într-o discuție, Dan spune: „Vulpea e rea, pentru că a râs.” Ilinca: „Dar la final a mulțumit.” Ce face Ilinca?",
+   "aduce o dovadă care completează",
+   [
+    "se ceartă fără motiv",
+    "schimbă subiectul",
+    "spune o opinie fără dovadă"
+   ],
+   "Ea arată și altă parte a textului."
+  ],
+  [
+   "Ce poate răspunde Dan politicos?",
+   "Ai dreptate, vulpea s-a schimbat la final.",
+   [
+    "Nu mă interesează ce zici.",
+    "Tu nu știi să citești, eu am înțeles mai bine.",
+    "Eu am mereu dreptate."
+   ],
+   "Acceptă dovada bună."
+  ],
+  [
+   "„Consider că ariciul e săritor.” Ce dovadă și explicație se potrivesc?",
+   "a adus crengi; asta arată că a venit să ajute",
+   [
+    "are țepi; asta arată că e mic",
+    "stă în pădure; asta arată că e un animal sălbatic",
+    "a trecut podul; asta arată că e grăbit"
+   ],
+   "Fapta lui arată că sare în ajutor."
+  ],
+  [
+   "Opinia: „Textul ne învață că exemplul bun contează.” Care text se potrivește?",
+   "Grădina Marei",
+   [
+    "un text despre cum se face pâinea",
+    "un afiș pentru serbare",
+    "o rețetă de plăcintă"
+   ],
+   "Vecinii au urmat exemplul Marei."
+  ],
+  [
+   "Care e diferența dintre citat și dovada cu vorbele mele?",
+   "citatul e exact, cu ghilimele",
+   [
+    "citatul e inventat de mine",
+    "dovada cu vorbele mele are ghilimele",
+    "nu e nicio diferență"
+   ],
+   "Citatul păstrează cuvintele exacte."
+  ],
+  [
+   "Ce face „de exemplu” într-un argument?",
+   "introduce dovada",
+   [
+    "încheie răspunsul",
+    "începe opinia",
+    "pune o întrebare"
+   ],
+   "După „de exemplu” vine un exemplu din text."
+  ],
+  [
+   "Ce e greșit în: „În primul rând, cred că castorul e harnic.”?",
+   "opinia nu e un argument",
+   [
+    "lipsesc ghilimelele",
+    "e un fapt",
+    "nu e nimic greșit"
+   ],
+   "„În primul rând” trebuie urmat de un motiv."
+  ],
+  [
+   "Cine poate convinge mai ușor clasa?",
+   "cel cu dovezi clare din text",
+   [
+    "cel care vorbește primul",
+    "cel care vorbește cel mai tare",
+    "cel care repetă de multe ori"
+   ],
+   "Dovezile conving."
+  ],
+  [
+   "Care e cel mai bun motiv pentru opinia „vulpea a învățat”?",
+   "a mulțumit",
+   [
+    "are o coadă foarte frumoasă și roșcată",
+    "a stat pe mal când lucrau ceilalți",
+    "a fost primul animal care a râs"
+   ],
+   "Mulțumirea arată schimbarea."
+  ],
+  [
+   "Ce parte lipsește: „Cred că textul ne învață să ajutăm. În primul rând, ursul a cărat bolovani. Așadar, să ajutăm.”?",
+   "al doilea argument",
+   [
+    "opinia de la începutul răspunsului",
+    "concluzia cu „așadar” de la final",
+    "primul argument cu „în primul rând”"
+   ],
+   "Mai trebuie „În al doilea rând…”."
+  ],
+  [
+   "Care e opinia, în: „Ursul a cărat bolovani, așa că eu cred că e cel mai harnic.”?",
+   "eu cred că e cel mai harnic",
+   [
+    "ursul a cărat bolovani grei pentru pod",
+    "așa că ursul a venit la pod",
+    "ursul a cărat ceva la pod"
+   ],
+   "Opinia vine după „cred că”."
+  ],
+  [
+   "Ce e adevărat despre mesajul unui text?",
+   "îl deducem",
+   [
+    "e scris mereu în primul rând, cu litere mari",
+    "e mereu același pentru toate textele",
+    "îl găsim doar în titlul textului"
+   ],
+   "Îl deducem din fapte și final."
+  ],
+  [
+   "Opinia: „Castorul ar fi reușit și singur.” Ce rând o contrazice?",
+   "Ceilalți au venit să ajute.",
+   [
+    "Castorul a început singur să adune bușteni.",
+    "Vulpea a râs de el și de munca lui.",
+    "Pârâul crescuse după ploile de toamnă."
+   ],
+   "Podul s-a terminat repede tocmai cu ajutorul tuturor."
+  ],
+  [
+   "Ce opinie are cele mai multe dovezi în „Castorul și podul”?",
+   "împreună reușim",
+   [
+    "vulpea este cel mai deștept animal din pădure",
+    "pârâurile sunt periculoase după ploi",
+    "ursul e mai puternic decât castorul"
+   ],
+   "Ariciul, ursul și podul terminat o susțin."
+  ]
+ ]
+}

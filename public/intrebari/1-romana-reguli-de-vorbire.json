@@ -1,0 +1,1781 @@
+{
+ "id": "1-romana-reguli-de-vorbire",
+ "titlu": "Vorbim pe rând, ascultăm, rămânem la subiect",
+ "clasa": 1,
+ "materie": "romana",
+ "usor": [
+  [
+   "Ce faci la oră când vrei să spui ceva?",
+   "ridic mâna",
+   [
+    "strig tare",
+    "vorbesc peste colegi",
+    "bat în bancă"
+   ],
+   "La oră ridicăm mâna și așteptăm.",
+   "✋"
+  ],
+  [
+   "Cum vorbim într-o discuție?",
+   "pe rând",
+   [
+    "toți deodată",
+    "cine strigă mai tare",
+    "doar eu"
+   ],
+   "Vorbim pe rând, ca să ne înțelegem.",
+   "🗣️"
+  ],
+  [
+   "Cum arăți că asculți?",
+   "mă uit la cel care vorbește",
+   [
+    "mă întorc cu spatele la cel care vorbește",
+    "vorbesc peste el",
+    "mă joc cu creionul"
+   ],
+   "Privim spre cel care vorbește.",
+   "👀"
+  ],
+  [
+   "Ce este subiectul unei discuții?",
+   "lucrul despre care vorbim",
+   [
+    "un joc pe care îl jucăm în pauză",
+    "o pedeapsă",
+    "o bancă"
+   ],
+   "Subiectul este lucrul despre care vorbim.",
+   "💬"
+  ],
+  [
+   "Cum vorbim în clasă?",
+   "nici prea tare, nici prea încet",
+   [
+    "foarte tare, ca să ne audă tot holul",
+    "în șoaptă",
+    "strigând"
+   ],
+   "Vorbim ca să ne audă toți, fără să strigăm.",
+   "🔉"
+  ],
+  [
+   "L-ai întrerupt pe un coleg. Ce spui?",
+   "Scuze, continuă!",
+   [
+    "Ascultă-mă pe mine!",
+    "Nu mai vorbi!",
+    "Gata!"
+   ],
+   "Ne cerem scuze și îl lăsăm să termine.",
+   "🙊"
+  ],
+  [
+   "Cum ceri cuvântul între prieteni?",
+   "Pot să spun și eu ceva?",
+   [
+    "Tăceți toți, acum vorbesc eu!",
+    "Ascultați-mă acum!",
+    "Gata, vorbesc eu!"
+   ],
+   "Cerem cuvântul politicos.",
+   "🙋"
+  ],
+  [
+   "Ce faci cât timp vorbește colegul?",
+   "ascult",
+   [
+    "vorbesc și eu",
+    "cânt",
+    "fluier"
+   ],
+   "Ascultăm până termină.",
+   "👂"
+  ],
+  [
+   "Subiectul: iarna. Ce se potrivește?",
+   "Afară ninge.",
+   [
+    "Am un pește.",
+    "Pisica doarme.",
+    "Cireșele sunt coapte."
+   ],
+   "Zăpada are legătură cu iarna.",
+   "❄️"
+  ],
+  [
+   "Subiectul: fructele. Ce NU se potrivește?",
+   "Mașina e albastră.",
+   [
+    "Mărul e dulce.",
+    "Pera e zemoasă.",
+    "Prunele sunt mov."
+   ],
+   "Mașina nu este un fruct.",
+   "🚗"
+  ],
+  [
+   "Subiectul: toamna. Ce NU se potrivește?",
+   "Eu am o bicicletă nouă.",
+   [
+    "Toamna cad frunzele.",
+    "Toamna culegem struguri.",
+    "Toamna plouă des."
+   ],
+   "Bicicleta nu are legătură cu toamna.",
+   "🍂"
+  ],
+  [
+   "Subiectul: ferma. Ce se potrivește?",
+   "Vaca ne dă lapte.",
+   [
+    "Am o minge roșie.",
+    "Mâine plouă.",
+    "Îmi place să desenez."
+   ],
+   "Vaca este un animal de la fermă.",
+   "🐄"
+  ],
+  [
+   "Subiectul: școala. Ce NU se potrivește?",
+   "Mi-e poftă de pizza.",
+   [
+    "Învățăm să citim.",
+    "Clasa noastră e mare.",
+    "Avem o învățătoare bună."
+   ],
+   "Pizza nu are legătură cu școala.",
+   "🏫"
+  ],
+  [
+   "Ce faci când colegul vorbește și tu vrei să spui ceva?",
+   "aștept să termine",
+   [
+    "îl întrerup",
+    "strig peste el",
+    "îl împing"
+   ],
+   "Așteptăm să termine celălalt.",
+   "⏳"
+  ],
+  [
+   "Ce faci cu capul ca să arăți că asculți?",
+   "dau din cap",
+   [
+    "mă uit în altă parte",
+    "mă ascund",
+    "îl întorc"
+   ],
+   "Dăm din cap ca să arătăm că ascultăm.",
+   "🙂"
+  ],
+  [
+   "Când vorbesc toți deodată...",
+   "nu se înțelege nimic",
+   [
+    "se înțelege totul",
+    "e liniște",
+    "e frumos"
+   ],
+   "De aceea vorbim pe rând.",
+   "😵"
+  ],
+  [
+   "Vorbim pe rând.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Așa ne înțelegem unii pe alții.",
+   "✅"
+  ],
+  [
+   "E bine să-l întrerupi pe cel care vorbește.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Așteptăm să termine.",
+   "❌"
+  ],
+  [
+   "Când asculți, te uiți la cel care vorbește.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Privirea arată că ascultăm.",
+   "👀"
+  ],
+  [
+   "La oră strigăm răspunsul fără să ridicăm mâna.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "La oră ridicăm mâna.",
+   "✋"
+  ],
+  [
+   "Subiectul: animalele de companie. Ce se potrivește?",
+   "Cățelul meu se numește Azor.",
+   [
+    "Mâine merg la mare cu părinții mei.",
+    "Mama gătește supă.",
+    "Am un creion verde."
+   ],
+   "Cățelul este animal de companie.",
+   "🐶"
+  ],
+  [
+   "Subiectul: vara. Ce se potrivește?",
+   "Vara mergem la mare.",
+   [
+    "Iarna ninge.",
+    "Toamna cad frunzele.",
+    "Am o geacă groasă."
+   ],
+   "Marea are legătură cu vara.",
+   "🏖️"
+  ],
+  [
+   "Subiectul: jucăriile. Ce se potrivește?",
+   "Am o păpușă nouă.",
+   [
+    "Supa e fierbinte.",
+    "Plouă afară.",
+    "Bunicul citește ziarul."
+   ],
+   "Păpușa este o jucărie.",
+   "🧸"
+  ],
+  [
+   "Subiectul: familia. Ce se potrivește?",
+   "Am un frate mai mare.",
+   [
+    "Copacul din curte e foarte înalt.",
+    "Mingea e rotundă.",
+    "Astăzi e soare."
+   ],
+   "Fratele face parte din familie.",
+   "👨‍👩‍👦"
+  ],
+  [
+   "Subiectul: legumele. Ce NU se potrivește?",
+   "Banana e galbenă.",
+   [
+    "Morcovul e portocaliu.",
+    "Roșia e roșie.",
+    "Varza e mare."
+   ],
+   "Banana este fruct, nu legumă.",
+   "🍌"
+  ],
+  [
+   "Subiectul: animalele sălbatice. Ce NU se potrivește?",
+   "Găina face ouă.",
+   [
+    "Ursul doarme iarna.",
+    "Vulpea e vicleană.",
+    "Lupul trăiește în pădure."
+   ],
+   "Găina este animal domestic.",
+   "🐔"
+  ],
+  [
+   "Colegul îți povestește despre cățelul lui. Ce întrebare arată că l-ai ascultat?",
+   "Cum îl cheamă?",
+   [
+    "Ce mâncăm azi?",
+    "Unde e mingea?",
+    "Cât e ceasul?"
+   ],
+   "Întrebăm ceva despre ce ne-a povestit.",
+   "🐶"
+  ],
+  [
+   "Ana povestește despre bunica ei. Ce întrebare arată că ai ascultat?",
+   "Unde locuiește bunica ta?",
+   [
+    "Ce culoare are banca ta din clasă?",
+    "Ai o minge?",
+    "Ce e azi la cantină?"
+   ],
+   "Întrebarea e despre bunica ei.",
+   "👵"
+  ],
+  [
+   "Pe cine privești când vorbește doamna învățătoare?",
+   "pe doamna învățătoare",
+   [
+    "pe geam",
+    "pe colegul din spate",
+    "caietul de desen"
+   ],
+   "Privim spre cel care vorbește.",
+   "👩‍🏫"
+  ],
+  [
+   "Ce spui când vrei să intri în discuție?",
+   "Pot să spun și eu ceva?",
+   [
+    "Gata, tăceți!",
+    "Eu vorbesc acum!",
+    "Nu mă interesează!"
+   ],
+   "Cerem cuvântul politicos.",
+   "💬"
+  ],
+  [
+   "Câte reguli ale unei discuții bune ai învățat?",
+   "trei",
+   [
+    "una",
+    "două",
+    "cinci"
+   ],
+   "Vorbim pe rând, ascultăm, rămânem la subiect.",
+   "3️⃣"
+  ],
+  [
+   "Care este o regulă a discuției?",
+   "vorbim pe rând",
+   [
+    "strigăm",
+    "vorbim toți deodată",
+    "întrerupem"
+   ],
+   "Vorbim pe rând.",
+   "✅"
+  ],
+  [
+   "Ce regulă a discuției știi?",
+   "ascultăm",
+   [
+    "ne întoarcem cu spatele",
+    "râdem de alții",
+    "vorbim peste alții"
+   ],
+   "Ascultăm pe cel care vorbește.",
+   "👂"
+  ],
+  [
+   "Alege o regulă a discuției.",
+   "rămânem la subiect",
+   [
+    "schimbăm mereu subiectul",
+    "vorbim tare",
+    "nu răspundem"
+   ],
+   "Vorbim despre același lucru.",
+   "🎯"
+  ],
+  [
+   "Ce NU faci într-o discuție bună?",
+   "vorbesc peste ceilalți",
+   [
+    "ascult",
+    "aștept rândul",
+    "mă uit la cel care vorbește"
+   ],
+   "Nu vorbim peste ceilalți.",
+   "🚫"
+  ],
+  [
+   "Ce faci dacă nu ai auzit ce a spus colegul?",
+   "îl rog să repete",
+   [
+    "strig „Ce? Ce ai zis?”",
+    "râd",
+    "plec"
+   ],
+   "Rugăm politicos: „Poți să repeți, te rog?”.",
+   "🔁"
+  ],
+  [
+   "Subiectul: vremea. Ce se potrivește?",
+   "Astăzi bate vântul.",
+   [
+    "Am o carte nouă.",
+    "Ursul are blană.",
+    "Mama e la serviciu."
+   ],
+   "Vântul are legătură cu vremea.",
+   "🌬️"
+  ],
+  [
+   "Subiectul: micul dejun. Ce se potrivește?",
+   "Am mâncat ouă și pâine.",
+   [
+    "Am alergat în parc.",
+    "Am desenat un soare.",
+    "Am dormit mult."
+   ],
+   "Ouăle și pâinea sunt mâncare de dimineață.",
+   "🍳"
+  ],
+  [
+   "Subiectul: parcul. Ce NU se potrivește?",
+   "Am o teacă de ochelari.",
+   [
+    "În parc sunt leagăne.",
+    "În parc cresc copaci.",
+    "În parc ne jucăm."
+   ],
+   "Teaca de ochelari nu are legătură cu parcul.",
+   "🌳"
+  ],
+  [
+   "Când vorbim prea încet...",
+   "ceilalți nu ne aud",
+   [
+    "toți ne aud bine",
+    "strigăm",
+    "e gălăgie"
+   ],
+   "Vorbim destul de tare ca să ne audă toți.",
+   "🔈"
+  ],
+  [
+   "Când vorbim prea tare...",
+   "îi deranjăm pe ceilalți",
+   [
+    "ne aude doar un singur coleg",
+    "e liniște",
+    "vorbim frumos"
+   ],
+   "Nu strigăm.",
+   "📢"
+  ],
+  [
+   "Ce faci după ce colegul termină de povestit?",
+   "pot pune o întrebare despre ce a spus",
+   [
+    "încep altă poveste fără legătură",
+    "plec",
+    "râd de el"
+   ],
+   "La sfârșit putem pune o întrebare.",
+   "❓"
+  ],
+  [
+   "Ce înseamnă „a întrerupe”?",
+   "a vorbi înainte să termine celălalt",
+   [
+    "a asculta până la capăt ce spune celălalt",
+    "a ridica mâna",
+    "a da din cap"
+   ],
+   "Întrerupem când vorbim peste altcineva.",
+   "✋"
+  ],
+  [
+   "Ce faci cu gura cât timp ascult?",
+   "tac",
+   [
+    "vorbesc",
+    "cânt",
+    "fluier"
+   ],
+   "Ca să ascultăm, tăcem.",
+   "🤐"
+  ],
+  [
+   "Subiectul: anotimpul primăvara. Ce se potrivește?",
+   "Înfloresc ghioceii.",
+   [
+    "Ne dăm cu sania.",
+    "Cad frunzele.",
+    "E foarte cald la mare."
+   ],
+   "Ghioceii înfloresc primăvara.",
+   "🌷"
+  ],
+  [
+   "Subiectul: sportul. Ce se potrivește?",
+   "Joc fotbal cu prietenii.",
+   [
+    "Bunica face plăcinte cu mere duminica.",
+    "Pisica doarme.",
+    "Florile sunt roșii."
+   ],
+   "Fotbalul este un sport.",
+   "⚽"
+  ],
+  [
+   "Subiectul: hainele. Ce NU se potrivește?",
+   "Merele sunt dulci.",
+   [
+    "Am o geacă albastră.",
+    "Fusta e lungă.",
+    "Pantalonii sunt noi."
+   ],
+   "Merele nu sunt haine.",
+   "🍎"
+  ],
+  [
+   "Ce face un bun ascultător?",
+   "ascultă până la capăt",
+   [
+    "vorbește tot timpul",
+    "se uită pe geam",
+    "întrerupe"
+   ],
+   "Ascultă până termină celălalt.",
+   "👂"
+  ],
+  [
+   "Cum arăți că vrei să vorbești la oră?",
+   "ridic mâna și aștept",
+   [
+    "sar de pe scaun",
+    "strig numele doamnei",
+    "bat din palme"
+   ],
+   "Ridicăm mâna și așteptăm să fim numiți.",
+   "🙋"
+  ],
+  [
+   "Ce spui după ce te-ai cerut scuze că ai întrerupt?",
+   "Continuă, te rog!",
+   [
+    "Acum e rândul meu!",
+    "Gata!",
+    "Taci!"
+   ],
+   "Îl lăsăm pe celălalt să continue.",
+   "🙏"
+  ],
+  [
+   "Subiectul: dulciurile. Ce se potrivește?",
+   "Îmi place ciocolata.",
+   [
+    "Îmi place să înot.",
+    "Câinele latră.",
+    "Plouă mult."
+   ],
+   "Ciocolata este un dulce.",
+   "🍫"
+  ],
+  [
+   "Subiectul: marea. Ce se potrivește?",
+   "Valurile sunt mari.",
+   [
+    "Bradul e verde iarna.",
+    "Vaca paște.",
+    "Ninge des."
+   ],
+   "Valurile sunt pe mare.",
+   "🌊"
+  ],
+  [
+   "Subiectul: pădurea. Ce NU se potrivește?",
+   "Televizorul e mare.",
+   [
+    "În pădure sunt copaci.",
+    "Veverița sare din ram în ram.",
+    "Ciupercile cresc în pădure."
+   ],
+   "Televizorul nu are legătură cu pădurea.",
+   "🌲"
+  ]
+ ],
+ "normal": [
+  [
+   "Ascultă: „Iarna ninge. Ne dăm cu sania. Mi-am luat un pește.” Care propoziție nu se potrivește?",
+   "Mi-am luat un pește.",
+   [
+    "Iarna ninge.",
+    "Ne dăm cu sania.",
+    "toate se potrivesc"
+   ],
+   "Peștele nu are legătură cu iarna.",
+   "⛄"
+  ],
+  [
+   "Ascultă: „Vaca paște iarbă. Calul aleargă. Mâine merg la teatru.” Care nu se potrivește?",
+   "Mâine merg la teatru.",
+   [
+    "Vaca paște iarbă.",
+    "Calul aleargă.",
+    "toate se potrivesc"
+   ],
+   "Subiectul sunt animalele.",
+   "🐴"
+  ],
+  [
+   "Ascultă: „Am un cățel. Îl plimb seara. Avionul zboară sus.” Care nu se potrivește?",
+   "Avionul zboară sus.",
+   [
+    "Am un cățel.",
+    "Îl plimb seara.",
+    "toate se potrivesc"
+   ],
+   "Subiectul este cățelul.",
+   "✈️"
+  ],
+  [
+   "Ascultă: „Mergem la mare. Facem castele de nisip. Ne dăm cu săniuța.” Care nu se potrivește?",
+   "Ne dăm cu săniuța.",
+   [
+    "Mergem la mare.",
+    "Facem castele de nisip.",
+    "toate se potrivesc"
+   ],
+   "Sania nu se potrivește la mare, vara.",
+   "🏖️"
+  ],
+  [
+   "Ascultă: „Bunica face plăcinte. Plăcintele miros frumos. Eu am un elicopter.” Care nu se potrivește?",
+   "Eu am un elicopter.",
+   [
+    "Bunica face plăcinte.",
+    "Plăcintele miros frumos.",
+    "toate se potrivesc"
+   ],
+   "Subiectul sunt plăcintele bunicii.",
+   "🥧"
+  ],
+  [
+   "Discutăm despre cărți. Mihai spune: „Ieri am mâncat înghețată.” Ce a greșit Mihai?",
+   "nu a rămas la subiect",
+   [
+    "a vorbit prea încet",
+    "a ridicat mâna",
+    "nimic"
+   ],
+   "Mihai a schimbat subiectul.",
+   "📚"
+  ],
+  [
+   "Ana povestește, iar Dan spune peste ea: „Și eu, și eu!” Ce a greșit Dan?",
+   "a întrerupt-o",
+   [
+    "a ascultat-o",
+    "a rămas la subiect",
+    "nimic"
+   ],
+   "Dan trebuia să aștepte să termine Ana.",
+   "🙊"
+  ],
+  [
+   "Ioana vorbește în clasă atât de încet că nu o aude nimeni. Ce ar trebui să facă?",
+   "să vorbească puțin mai tare",
+   [
+    "să strige foarte tare la colegi",
+    "să tacă",
+    "să vorbească în șoaptă"
+   ],
+   "Vorbim ca să ne audă toți.",
+   "🔉"
+  ],
+  [
+   "Toma strigă răspunsul în clasă. Ce ar trebui să facă?",
+   "să ridice mâna și să vorbească normal",
+   [
+    "să strige și mai tare, ca să fie primul",
+    "să tacă mereu",
+    "să bată în bancă"
+   ],
+   "Ridicăm mâna și nu strigăm.",
+   "✋"
+  ],
+  [
+   "Ce întrebare pui colegului care a povestit despre excursia la munte?",
+   "Ce ai văzut acolo?",
+   [
+    "Ce culoare are ghiozdanul meu?",
+    "Ce mâncăm la prânz?",
+    "Cât face 2 + 2?"
+   ],
+   "Întrebăm despre excursie, rămânând la subiect.",
+   "⛰️"
+  ],
+  [
+   "Ce întrebare NU se potrivește după povestea colegului despre ziua lui?",
+   "Ai văzut desenul meu cu mașini?",
+   [
+    "Câți prieteni au venit la ziua ta?",
+    "Ce tort ai avut?",
+    "Ce cadouri ai primit?"
+   ],
+   "Desenul cu mașini nu ține de ziua lui.",
+   "🎂"
+  ],
+  [
+   "Discutăm despre animalele din pădure. Ce poți spune?",
+   "Ursul mănâncă miere.",
+   [
+    "Mama mea e doctor.",
+    "Am o tabletă.",
+    "Mâine e duminică."
+   ],
+   "Ursul trăiește în pădure.",
+   "🐻"
+  ],
+  [
+   "Discutăm despre igiena dinților. Ce poți spune?",
+   "Ne spălăm pe dinți de două ori pe zi.",
+   [
+    "Îmi plac pisicile și câinii din curte.",
+    "Am fost la mare.",
+    "Mingea mea e mare."
+   ],
+   "Spălatul dinților ține de subiect.",
+   "🪥"
+  ],
+  [
+   "Discutăm despre reguli în clasă. Ce NU se potrivește?",
+   "Îmi place înghețata de vanilie.",
+   [
+    "Ridicăm mâna când vrem să vorbim la oră.",
+    "Păstrăm ordinea.",
+    "Ne ascultăm."
+   ],
+   "Înghețata nu e o regulă din clasă.",
+   "🍦"
+  ],
+  [
+   "Ce faci dacă tu și un coleg începeți să vorbiți în același timp?",
+   "îl las pe el întâi și aștept",
+   [
+    "vorbesc mai tare, ca să mă audă doar pe mine",
+    "mă supăr",
+    "plec"
+   ],
+   "Unul vorbește, celălalt așteaptă.",
+   "🤝"
+  ],
+  [
+   "Doamna învățătoare explică lecția. Ce faci?",
+   "ascult și o privesc",
+   [
+    "vorbesc cu colegul",
+    "desenez altceva",
+    "mă uit pe geam"
+   ],
+   "Ascultăm când explică.",
+   "👩‍🏫"
+  ],
+  [
+   "Ce gest arată că ești atent?",
+   "te uiți la cel care vorbește și dai din cap",
+   [
+    "te uiți pe geam și te gândești la pauza mare",
+    "te întorci în bancă",
+    "cotrobăi în ghiozdan"
+   ],
+   "Privirea și datul din cap arată atenția.",
+   "👀"
+  ],
+  [
+   "Ce spui dacă ai întrerupt-o pe mama când vorbea la telefon?",
+   "Scuze, mamă, aștept să termini.",
+   [
+    "Lasă telefonul, că vreau să vorbesc eu acum!",
+    "Ascultă-mă acum!",
+    "Hai odată!"
+   ],
+   "Ne cerem scuze și așteptăm.",
+   "📞"
+  ],
+  [
+   "Când e rândul tău să vorbești?",
+   "după ce celălalt a terminat",
+   [
+    "oricând vreau, chiar dacă vorbește altcineva",
+    "când vorbește altul",
+    "niciodată"
+   ],
+   "Vorbim după ce termină celălalt.",
+   "⏳"
+  ],
+  [
+   "Ce înseamnă „a rămâne la subiect”?",
+   "a vorbi despre același lucru",
+   [
+    "a schimba subiectul mereu",
+    "a tăcea",
+    "a vorbi tare"
+   ],
+   "Rămânem la lucrul despre care se discută.",
+   "🎯"
+  ],
+  [
+   "Care este subiectul? „Merele sunt roșii. Perele sunt galbene. Prunele sunt mov.”",
+   "fructele",
+   [
+    "animalele",
+    "jucăriile",
+    "hainele"
+   ],
+   "Toate vorbesc despre fructe.",
+   "🍎"
+  ],
+  [
+   "Care este subiectul? „Ursul doarme iarna. Vulpea are coada lungă. Lupul urlă.”",
+   "animalele sălbatice",
+   [
+    "legumele din grădină",
+    "școala",
+    "vremea"
+   ],
+   "Toate sunt animale din pădure.",
+   "🦊"
+  ],
+  [
+   "Care este subiectul? „Avem bănci. Avem tablă. Avem o învățătoare bună.”",
+   "clasa noastră",
+   [
+    "ferma bunicilor de la țară",
+    "marea",
+    "pădurea"
+   ],
+   "Toate sunt despre clasă.",
+   "🏫"
+  ],
+  [
+   "Care este subiectul? „Plouă. Bate vântul. E frig.”",
+   "vremea",
+   [
+    "jucăriile",
+    "familia",
+    "mâncarea"
+   ],
+   "Toate spun cum e vremea.",
+   "🌧️"
+  ],
+  [
+   "Care este subiectul? „Am o mamă. Am un tată. Am o soră.”",
+   "familia",
+   [
+    "școala",
+    "ferma",
+    "parcul"
+   ],
+   "Toate vorbesc despre familie.",
+   "👨‍👩‍👧"
+  ],
+  [
+   "Ce faci când colegul tău spune o părere diferită de a ta?",
+   "îl ascult până la capăt",
+   [
+    "îl întrerup",
+    "râd",
+    "îmi astup urechile"
+   ],
+   "Ascultăm până la capăt.",
+   "👂"
+  ],
+  [
+   "Dacă vorbește cineva, iar tu îți amintești ceva important, ce faci?",
+   "aștept să termine, apoi spun",
+   [
+    "spun imediat peste el",
+    "uit",
+    "strig"
+   ],
+   "Așteptăm rândul.",
+   "💡"
+  ],
+  [
+   "De ce vorbim pe rând?",
+   "ca să ne putem auzi și înțelege",
+   [
+    "ca să facem gălăgie și să ne distrăm mult",
+    "ca să terminăm repede",
+    "ca să nu vorbim"
+   ],
+   "Pe rând ne înțelegem.",
+   "💬"
+  ],
+  [
+   "De ce ne uităm la cel care vorbește?",
+   "ca să știe că îl ascultăm",
+   [
+    "ca să-l speriem și să se încurce",
+    "ca să nu ne vadă",
+    "ca să râdem"
+   ],
+   "Privirea arată atenția.",
+   "👀"
+  ],
+  [
+   "Ce spui ca să ceri cuvântul fără să întrerupi?",
+   "După ce termini, pot să spun și eu ceva?",
+   [
+    "Gata, taci, că acum vreau să vorbesc doar eu!",
+    "Ajunge!",
+    "Eu știu mai bine!"
+   ],
+   "Cerem cuvântul politicos.",
+   "🙋"
+  ],
+  [
+   "Ce faci când vorbește un coleg care se bâlbâie?",
+   "îl ascult cu răbdare",
+   [
+    "râd de el",
+    "termin eu propoziția",
+    "plec"
+   ],
+   "Ascultăm cu răbdare pe toți.",
+   "🤗"
+  ],
+  [
+   "Care întrebare se potrivește după povestea Elenei despre pisica ei?",
+   "Ce culoare are pisica ta?",
+   [
+    "Ce ai la matematică?",
+    "Unde e guma mea?",
+    "Când vine Crăciunul?"
+   ],
+   "Întrebarea e despre pisică.",
+   "🐱"
+  ],
+  [
+   "Discutăm despre mijloace de transport. Ce NU se potrivește?",
+   "Câinele are patru picioare.",
+   [
+    "Trenul merge pe șine.",
+    "Avionul zboară.",
+    "Autobuzul are multe locuri."
+   ],
+   "Câinele nu e mijloc de transport.",
+   "🚌"
+  ],
+  [
+   "Discutăm despre meserii. Ce se potrivește?",
+   "Doctorul îngrijește bolnavii.",
+   [
+    "Merele din grădina bunicii sunt coapte.",
+    "Am un frate.",
+    "Ninge afară."
+   ],
+   "Doctorul este o meserie.",
+   "🩺"
+  ],
+  [
+   "Discutăm despre pâine. Ce se potrivește?",
+   "Brutarul face pâine.",
+   [
+    "Pescarul prinde pești.",
+    "Pisica bea lapte.",
+    "Merg la școală."
+   ],
+   "Brutarul face pâinea.",
+   "🥖"
+  ],
+  [
+   "Când lucrăm în echipă, fiecare are dreptul să vorbească.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "În echipă, toți vorbesc pe rând.",
+   "🧑‍🤝‍🧑"
+  ],
+  [
+   "Dacă știu răspunsul, pot să strig peste colegi.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Chiar dacă știm, ridicăm mâna și așteptăm.",
+   "❌"
+  ],
+  [
+   "O întrebare despre ce a povestit colegul arată că l-ai ascultat.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Întrebarea arată atenția.",
+   "✅"
+  ],
+  [
+   "Ca să fim auziți, trebuie să strigăm.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Vorbim nici prea tare, nici prea încet.",
+   "📢"
+  ],
+  [
+   "Ce faci dacă un coleg schimbă subiectul în mijlocul discuției?",
+   "îi amintesc politicos despre ce vorbim",
+   [
+    "schimb și eu subiectul, ca să nu mă plictisesc",
+    "plec",
+    "râd de el"
+   ],
+   "Revenim politicos la subiect.",
+   "🎯"
+  ],
+  [
+   "Care copil respectă regulile?",
+   "Eva ascultă, apoi ridică mâna.",
+   [
+    "Radu vorbește peste toți.",
+    "Ilie se uită pe geam.",
+    "Dan strigă răspunsul."
+   ],
+   "Eva ascultă și ridică mâna.",
+   "🌟"
+  ],
+  [
+   "Care copil NU respectă regulile?",
+   "Luca vorbește când vorbește doamna.",
+   [
+    "Ana ridică mâna și așteaptă să fie numită.",
+    "Mara ascultă.",
+    "Paul așteaptă rândul."
+   ],
+   "Luca a vorbit peste doamna.",
+   "🚫"
+  ],
+  [
+   "Cum vorbim la bibliotecă?",
+   "încet",
+   [
+    "foarte tare",
+    "strigând",
+    "cântând"
+   ],
+   "La bibliotecă vorbim încet.",
+   "📚"
+  ],
+  [
+   "Cum vorbești cu un coleg de lângă tine în timpul unui joc liniștit?",
+   "normal, nu strig",
+   [
+    "strig cât pot de tare",
+    "doar prin semne",
+    "țip"
+   ],
+   "Vorbim normal, fără să strigăm.",
+   "🧩"
+  ],
+  [
+   "Ce poți face dacă nu ai înțeles ce a spus colegul?",
+   "îl întreb: „Poți să repeți, te rog?”",
+   [
+    "mă fac că am înțeles și nu mai spun nimic",
+    "râd",
+    "schimb subiectul"
+   ],
+   "Cerem politicos să repete.",
+   "🔁"
+  ],
+  [
+   "Completează regula: „Vorbim pe ___.”",
+   "rând",
+   [
+    "sărite",
+    "dos",
+    "fugă"
+   ],
+   "Vorbim pe rând.",
+   "🔢"
+  ],
+  [
+   "Completează regula: „Rămânem la ___.”",
+   "subiect",
+   [
+    "masă",
+    "joacă",
+    "geam"
+   ],
+   "Rămânem la subiect.",
+   "🎯"
+  ],
+  [
+   "Completează: „Scuze, te-am ___. Continuă, te rog!”",
+   "întrerupt",
+   [
+    "ajutat",
+    "salutat",
+    "chemat"
+   ],
+   "Ne cerem scuze când întrerupem.",
+   "🙊"
+  ],
+  [
+   "Ce faci când colegul îți răspunde la o întrebare?",
+   "îl ascult",
+   [
+    "mă uit în altă parte",
+    "plec",
+    "vorbesc cu altcineva"
+   ],
+   "Ascultăm răspunsul.",
+   "👂"
+  ],
+  [
+   "Ce faci când colegul de echipă propune o idee?",
+   "o ascult până la capăt",
+   [
+    "o resping imediat",
+    "vorbesc peste el",
+    "mă uit în altă parte"
+   ],
+   "Ascultăm ideile tuturor.",
+   "🧩"
+  ],
+  [
+   "Discutăm despre grădina școlii. Ce propoziție se potrivește?",
+   "Am plantat lalele lângă gard.",
+   [
+    "Am un hamster care doarme toată ziua.",
+    "Mâine e vineri.",
+    "Îmi place să înot."
+   ],
+   "Lalelele țin de grădină.",
+   "🌷"
+  ],
+  [
+   "Ascultă: „Fluturele are aripi colorate. Zboară din floare în floare. Eu am un ceas nou.” Care nu se potrivește?",
+   "Eu am un ceas nou.",
+   [
+    "Fluturele are aripi colorate.",
+    "Zboară din floare în floare.",
+    "toate se potrivesc"
+   ],
+   "Subiectul este fluturele.",
+   "🦋"
+  ],
+  [
+   "Ce faci cu mâinile cât timp asculți povestea doamnei?",
+   "le țin liniștite",
+   [
+    "bat în bancă",
+    "mă joc cu penarul",
+    "arunc cu gume"
+   ],
+   "Ascultăm liniștiți.",
+   "🤲"
+  ],
+  [
+   "Ce spui ca să ceri cuvântul la o discuție în cerc?",
+   "Aș vrea să spun și eu ceva, când terminați.",
+   [
+    "Opriți-vă toți, că acum vreau să vorbesc eu!",
+    "Ajunge!",
+    "Ascultați-mă!"
+   ],
+   "Cerem cuvântul politicos.",
+   "⭕"
+  ],
+  [
+   "Discutăm despre animalele de la zoo. Ce NU se potrivește?",
+   "Pâinea e proaspătă.",
+   [
+    "Leul are coamă.",
+    "Girafa are gâtul lung.",
+    "Maimuța se cațără."
+   ],
+   "Pâinea nu ține de zoo.",
+   "🦒"
+  ]
+ ],
+ "greu": [
+  [
+   "Vorbim despre iarnă. Care propoziție respectă subiectul și dă un motiv?",
+   "Îmi place iarna, pentru că mă dau cu sania.",
+   [
+    "Îmi place vara.",
+    "Am o sanie roșie și o bicicletă albastră.",
+    "Iarna e iarnă."
+   ],
+   "Vorbește despre iarnă și spune de ce.",
+   "🛷"
+  ],
+  [
+   "Mara povestește despre cățelul ei. Care întrebare e cea mai potrivită?",
+   "Ce rasă e cățelul tău?",
+   [
+    "Ce ai mâncat azi la prânz?",
+    "Ai și tu creion?",
+    "Câți ani are doamna?"
+   ],
+   "Întrebarea e chiar despre cățel.",
+   "🐕"
+  ],
+  [
+   "Care întrebare arată că NU ai ascultat povestea despre excursia la Sinaia?",
+   "Unde ai fost în excursie?",
+   [
+    "Cu cine ai fost la Sinaia?",
+    "Ce ți-a plăcut la Sinaia?",
+    "Ai urcat pe munte?"
+   ],
+   "Locul fusese deja spus în poveste.",
+   "⛰️"
+  ],
+  [
+   "Ascultă: „Duminică am fost la bunici. Bunica avea găini. Eu am o tabletă. Am dat grăunțe găinilor.” Care nu se potrivește?",
+   "Eu am o tabletă.",
+   [
+    "Bunica avea găini.",
+    "Am dat grăunțe găinilor.",
+    "Duminică am fost la bunici."
+   ],
+   "Tableta nu ține de vizita la bunici.",
+   "🐔"
+  ],
+  [
+   "Ascultă: „Am plantat o floare. Am udat-o. Fratele meu are 10 ani. A înflorit.” Care nu se potrivește?",
+   "Fratele meu are 10 ani.",
+   [
+    "Am plantat o floare roșie.",
+    "Am udat-o.",
+    "A înflorit."
+   ],
+   "Subiectul este floarea.",
+   "🌼"
+  ],
+  [
+   "Ascultă: „Am fost la medic. M-a ascultat cu stetoscopul. Îmi plac desenele animate. Mi-a dat un sirop.” Care nu se potrivește?",
+   "Îmi plac desenele animate.",
+   [
+    "Am fost la medic.",
+    "M-a ascultat cu stetoscopul.",
+    "Mi-a dat un sirop."
+   ],
+   "Subiectul este vizita la medic.",
+   "🩺"
+  ],
+  [
+   "Ascultă: „Ne-am jucat cu mingea. Am dat goluri. Mingea a sărit peste gard. Mama face ciorbă.” Care nu se potrivește?",
+   "Mama face ciorbă.",
+   [
+    "Am dat goluri.",
+    "Mingea a sărit peste gard.",
+    "Ne-am jucat cu mingea."
+   ],
+   "Subiectul este jocul cu mingea.",
+   "⚽"
+  ],
+  [
+   "Radu vorbește, Vlad îl întrerupe, apoi spune: „Scuze, continuă!” Ce a făcut bine Vlad?",
+   "și-a cerut scuze și l-a lăsat să continue",
+   [
+    "l-a întrerupt și a continuat să vorbească el",
+    "a strigat",
+    "nimic bun"
+   ],
+   "Când greșim, ne cerem scuze și ascultăm.",
+   "🙏"
+  ],
+  [
+   "Dan a vorbit prea încet și colegii nu l-au auzit. Ce poate spune doamna?",
+   "Dan, te rog, mai tare, să te audă toți.",
+   [
+    "Dan, taci, nu mai spune nimic azi la oră!",
+    "Dan, strigă!",
+    "Dan, ieși afară!"
+   ],
+   "Vorbim ca să ne audă toți.",
+   "🔉"
+  ],
+  [
+   "Care e ordinea bună într-o discuție?",
+   "ascult, aștept să termine, cer cuvântul, vorbesc",
+   [
+    "vorbesc primul, apoi ascult, apoi cer cuvântul, gata",
+    "cer cuvântul în timp ce vorbește",
+    "strig, apoi ascult"
+   ],
+   "Ascultăm, apoi vorbim pe rând.",
+   "🔢"
+  ],
+  [
+   "Ce faci dacă trei colegi vor să vorbească deodată în echipă?",
+   "stabilim ordinea și vorbim pe rând",
+   [
+    "vorbește primul cine strigă mai tare",
+    "nu vorbește nimeni",
+    "ne certăm"
+   ],
+   "Stabilim ordinea și respectăm rândul.",
+   "🧑‍🤝‍🧑"
+  ],
+  [
+   "Discutăm despre cum ajutăm acasă. Ce propoziție se potrivește cel mai bine?",
+   "Eu duc gunoiul și îmi strâng jucăriile.",
+   [
+    "Eu am o minge mare și o bicicletă în curte.",
+    "Mâine e luni.",
+    "Fratele meu e mare."
+   ],
+   "Spune cum ajută acasă.",
+   "🧹"
+  ],
+  [
+   "Discutăm despre ce ne place la școală. Ce propoziție NU se potrivește?",
+   "Bunicul meu are o vacă.",
+   [
+    "Îmi plac orele de desen.",
+    "Îmi place să citesc povești.",
+    "Îmi plac pauzele cu colegii."
+   ],
+   "Vaca bunicului nu e despre școală.",
+   "🐄"
+  ],
+  [
+   "Care întrebare te ajută să rămâi la subiect când vorbim despre toamnă?",
+   "Ce fructe culegem toamna?",
+   [
+    "Ce faci vara la mare?",
+    "Ce cadouri vrei de Crăciun?",
+    "Unde mergi în vacanța de vară?"
+   ],
+   "Întrebarea e despre toamnă.",
+   "🍇"
+  ],
+  [
+   "Colegul spune: „Ieri am făcut un om de zăpadă.” Ce comentariu păstrează subiectul?",
+   "Și eu am făcut unul cu nas de morcov!",
+   [
+    "Eu am un acvariu cu doi pești colorați!",
+    "Mâine e test.",
+    "Mie îmi place vara."
+   ],
+   "Comentariul vorbește tot despre omul de zăpadă.",
+   "⛄"
+  ],
+  [
+   "Când NU e bine să ridici mâna?",
+   "când vorbește deja un coleg și el n-a terminat",
+   [
+    "când vrei să răspunzi la o întrebare a doamnei",
+    "când vrei să întrebi ceva",
+    "când ai nevoie de ajutor"
+   ],
+   "Așteptăm să termine colegul, apoi ridicăm mâna.",
+   "✋"
+  ],
+  [
+   "Toma tot spune „Și eu!” în timp ce povestește Ana. Ce ar fi mai bine?",
+   "să aștepte, apoi să-și spună povestea",
+   [
+    "să spună și mai tare „Și eu! Și eu!”",
+    "să plece",
+    "să o oprească pe Ana"
+   ],
+   "Așteptăm rândul.",
+   "⏳"
+  ],
+  [
+   "Ce înseamnă să fii un ascultător activ?",
+   "asculți, te uiți la cel care vorbește și pui întrebări potrivite",
+   [
+    "stai cu ochii închiși și te gândești la altceva, fără să întrebi nimic",
+    "vorbești mult",
+    "te joci în timp ce asculți"
+   ],
+   "Ascultătorul activ arată că e atent.",
+   "🌟"
+  ],
+  [
+   "Ce faci dacă îți vine o idee care nu are legătură cu discuția?",
+   "o păstrez pentru mai târziu",
+   [
+    "o spun imediat, chiar dacă vorbește altcineva",
+    "strig",
+    "întrerup"
+   ],
+   "Spunem ideea la momentul potrivit.",
+   "💡"
+  ],
+  [
+   "La telefon, bunica îți povestește despre grădina ei. Ce întrebare pui?",
+   "Ce legume ai plantat anul acesta?",
+   [
+    "Ai văzut și tu filmul meu preferat?",
+    "Unde e telecomanda?",
+    "Cât costă o minge?"
+   ],
+   "Întrebarea e despre grădină.",
+   "🥕"
+  ],
+  [
+   "Care propoziție arată că ai respectat vorbitorul?",
+   "Am așteptat să termine Ana, apoi am întrebat.",
+   [
+    "Am vorbit peste Ana și am râs când ea povestea.",
+    "Am râs de Ana.",
+    "Am plecat când vorbea Ana."
+   ],
+   "Am așteptat și am pus o întrebare.",
+   "✅"
+  ],
+  [
+   "Care propoziție arată că NU ai rămas la subiect?",
+   "Vorbeam despre pești și eu am spus despre trenul meu.",
+   [
+    "Vorbeam despre pești și am spus că ei trăiesc în apă.",
+    "Vorbeam despre pești și am întrebat ce mănâncă.",
+    "Vorbeam despre pești și am spus că au solzi."
+   ],
+   "Trenul nu are legătură cu peștii.",
+   "🐟"
+  ],
+  [
+   "Discutăm despre siguranța pe stradă. Ce idee se potrivește?",
+   "Traversăm pe trecerea de pietoni.",
+   [
+    "Îmi place pizza cu ciuperci și cașcaval.",
+    "Am un iepure.",
+    "Ninge frumos."
+   ],
+   "Trecerea de pietoni ține de siguranța pe stradă.",
+   "🚸"
+  ],
+  [
+   "Discutăm despre vacanța de vară. Ce idee NU se potrivește?",
+   "Am făcut un om de zăpadă.",
+   [
+    "Am mers la mare.",
+    "Am fost la bunici, la țară.",
+    "Am mâncat pepene."
+   ],
+   "Omul de zăpadă se face iarna.",
+   "☀️"
+  ],
+  [
+   "Care este cel mai potrivit ton de vorbire în clasă?",
+   "clar și liniștit",
+   [
+    "foarte tare, strigat",
+    "în șoaptă",
+    "mormăit"
+   ],
+   "Vorbim clar, ca să ne audă toți.",
+   "🗣️"
+  ],
+  [
+   "Care propoziție amestecă două subiecte?",
+   "Ursul doarme iarna, iar eu am căști noi.",
+   [
+    "Ursul doarme iarna, în bârlogul lui cald.",
+    "Ursul mănâncă miere și fructe.",
+    "Ursul are blana groasă."
+   ],
+   "Căștile nu au legătură cu ursul.",
+   "🐻"
+  ],
+  [
+   "Pe cine întrerupi dacă vorbești când explică doamna învățătoare?",
+   "pe doamna învățătoare",
+   [
+    "pe tine",
+    "pe nimeni",
+    "pe directorul școlii"
+   ],
+   "Vorbind peste ea, o întrerupem.",
+   "👩‍🏫"
+  ],
+  [
+   "Ce spune un copil care respectă rândul la vorbit?",
+   "Tu ai fost primul, spune tu!",
+   [
+    "Eu primul, gata, voi așteptați!",
+    "Taci, vorbesc eu!",
+    "Nu vă las să vorbiți!"
+   ],
+   "Respectăm rândul celuilalt.",
+   "🤝"
+  ],
+  [
+   "De ce e bine să punem întrebări după ce ascultăm?",
+   "ca să aflăm mai mult și să arătăm că am fost atenți",
+   [
+    "ca să-l oprim pe vorbitor și să vorbim noi mai mult decât el",
+    "ca să schimbăm subiectul",
+    "ca să râdem"
+   ],
+   "Întrebările arată atenția.",
+   "❓"
+  ],
+  [
+   "Discutăm despre cărți. Care propoziție e despre subiect și are un motiv?",
+   "Îmi place „Capra cu trei iezi”, pentru că iezii sunt curajoși.",
+   [
+    "Îmi place să joc fotbal cu prietenii mei, pentru că alerg mult.",
+    "Am o carte.",
+    "Cartea e cartea."
+   ],
+   "Vorbește despre o carte și spune de ce.",
+   "📖"
+  ],
+  [
+   "Vorbim despre fructe. Andrei spune: „Îmi plac merele și... aaa, am văzut un film!” Ce a greșit?",
+   "a schimbat subiectul",
+   [
+    "a vorbit frumos, pe rând",
+    "a fost politicos",
+    "a rămas la subiect"
+   ],
+   "Filmul nu are legătură cu fructele.",
+   "🍎"
+  ],
+  [
+   "Discutăm despre cum ne pregătim de școală dimineața. Care propoziție e în afara subiectului?",
+   "Pisica vecinului e neagră.",
+   [
+    "Mă spăl pe față.",
+    "Îmi pregătesc ghiozdanul.",
+    "Mănânc micul dejun."
+   ],
+   "Pisica vecinului nu ține de pregătire.",
+   "🎒"
+  ],
+  [
+   "Ce faci dacă un coleg vorbește prea mult și nu mai lasă pe nimeni?",
+   "îi spun politicos: „Te rog, lasă și pe altcineva să vorbească.”",
+   [
+    "strig la el: „Taci odată, că nu mai pot să te ascult deloc, gata!”",
+    "îl împing",
+    "plec supărat"
+   ],
+   "Rugăm politicos să vorbim toți pe rând.",
+   "🙏"
+  ],
+  [
+   "Care pereche e corectă?",
+   "ridic mâna – la oră",
+   [
+    "strig – în bibliotecă",
+    "întrerup – când vorbește doamna",
+    "mă întorc cu spatele – când ascult"
+   ],
+   "La oră ridicăm mâna.",
+   "✋"
+  ],
+  [
+   "Ce înseamnă „a cere cuvântul”?",
+   "a cere voie să vorbești",
+   [
+    "a cere un cuvânt scris pe tablă",
+    "a lua cuvântul altuia",
+    "a tăcea"
+   ],
+   "Cerem voie să vorbim.",
+   "🙋"
+  ],
+  [
+   "Cine a rămas la subiect, dacă vorbim despre iarnă?",
+   "Ana: „Iarna merg la patinaj.”",
+   [
+    "Dan: „Vara înot.”",
+    "Ioana: „Toamna culeg mere.”",
+    "Paul: „Primăvara plantez flori.”"
+   ],
+   "Doar Ana vorbește despre iarnă.",
+   "⛸️"
+  ],
+  [
+   "Cine a rămas la subiect, dacă vorbim despre animale domestice?",
+   "Vlad: „Calul trage căruța.”",
+   [
+    "Eva: „Lupul urlă în pădure.”",
+    "Sara: „Mașina e rapidă.”",
+    "Ilie: „Ursul doarme.”"
+   ],
+   "Calul este animal domestic.",
+   "🐴"
+  ],
+  [
+   "Ce faci când vrei să intervii într-o discuție a celor mari?",
+   "aștept o pauză și spun „Scuzați-mă”",
+   [
+    "vorbesc peste ei, ca să mă audă repede",
+    "trag de mânecă",
+    "strig"
+   ],
+   "Așteptăm și cerem politicos cuvântul.",
+   "👨‍👩‍👧"
+  ],
+  [
+   "Dacă ai întrerupt pe cineva din greșeală, îți ceri scuze.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Spunem „Scuze, continuă!”.",
+   "🙊"
+  ],
+  [
+   "O discuție bună are o singură persoană care vorbește tot timpul.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Toți vorbesc pe rând.",
+   "❌"
+  ],
+  [
+   "Dacă vorbim despre fructe, „Morcovul e portocaliu” se potrivește.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Morcovul este legumă, nu fruct.",
+   "🥕"
+  ],
+  [
+   "Putem pune întrebări după ce colegul termină de vorbit.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Întrebările vin după ce termină.",
+   "✅"
+  ],
+  [
+   "Colegul povestește: „Am fost la circ și am văzut un elefant.” Ce întrebare se potrivește cel mai bine?",
+   "Ce făcea elefantul?",
+   [
+    "Ce ai luat la test?",
+    "Ai bicicletă?",
+    "Îți place supa?"
+   ],
+   "Întrebarea ține de povestea de la circ.",
+   "🐘"
+  ],
+  [
+   "Ce faci dacă nu ești de acord cu ce spune colegul?",
+   "aștept să termine și spun politicos părerea mea",
+   [
+    "îl întrerup și îi spun că greșește, iar eu am dreptate",
+    "râd de el",
+    "îmi astup urechile"
+   ],
+   "Ascultăm până la capăt, apoi vorbim politicos.",
+   "💬"
+  ],
+  [
+   "Câte propoziții nu se potrivesc? „Câinele latră. Câinele roade un os. Câinele dă din coadă.”",
+   "niciuna",
+   [
+    "una",
+    "două",
+    "trei"
+   ],
+   "Toate vorbesc despre câine.",
+   "🐕"
+  ],
+  [
+   "Câte propoziții nu se potrivesc la subiectul „marea”? „Marea e albastră. Avem un brad. Valurile fac spumă. Am o sanie.”",
+   "două",
+   [
+    "una",
+    "trei",
+    "niciuna"
+   ],
+   "Bradul și sania nu sunt despre mare.",
+   "🌊"
+  ],
+  [
+   "Ce regulă nu a respectat Ilie, care vorbea despre jocuri când toți discutau despre plante?",
+   "rămânem la subiect",
+   [
+    "vorbim pe rând",
+    "ridicăm mâna la oră",
+    "ne cerem scuze"
+   ],
+   "Ilie a ieșit din subiect.",
+   "🌱"
+  ],
+  [
+   "Ce regulă nu a respectat Mara, care a vorbit peste colegă?",
+   "vorbim pe rând",
+   [
+    "rămânem la subiect",
+    "ne cerem scuze",
+    "vorbim nici tare, nici încet"
+   ],
+   "Mara nu și-a așteptat rândul.",
+   "🗣️"
+  ],
+  [
+   "Ce întrebare ar pune un bun ascultător după povestea „Am găsit un pui de pisică în ploaie”?",
+   "Ce ai făcut cu puiul?",
+   [
+    "Îți plac merele?",
+    "Unde e mingea ta?",
+    "Când e ziua ta?"
+   ],
+   "Întrebarea continuă povestea.",
+   "🐈"
+  ],
+  [
+   "Ascultă: „Am făcut o prăjitură cu mama. Am pus ouă și făină. Câinele vecinului e mare. Am copt-o în cuptor.” Care nu se potrivește?",
+   "Câinele vecinului e mare.",
+   [
+    "Am pus ouă și făină.",
+    "Am copt-o în cuptor.",
+    "Am făcut o prăjitură cu mama."
+   ],
+   "Subiectul este prăjitura.",
+   "🍰"
+  ],
+  [
+   "Ce întrebare NU se potrivește după povestea colegului despre bicicleta nouă?",
+   "Ce ai la prânz?",
+   [
+    "Ce culoare are bicicleta?",
+    "Unde mergi cu ea?",
+    "Cine ți-a dat-o?"
+   ],
+   "Prânzul nu ține de bicicletă.",
+   "🚲"
+  ],
+  [
+   "De ce rămânem la subiect?",
+   "ca discuția să fie clară și să ne înțelegem",
+   [
+    "ca să vorbim mai mult decât ceilalți colegi din clasă",
+    "ca să nu ascultăm",
+    "ca să ne certăm"
+   ],
+   "Discuția e clară când vorbim despre același lucru.",
+   "🎯"
+  ],
+  [
+   "Ana vrea să spună ceva, dar doamna vorbește cu altă colegă. Ce face Ana?",
+   "așteaptă să termine, apoi spune „Vă rog...”",
+   [
+    "o trage de mână pe doamnă și spune imediat ce vrea",
+    "strigă",
+    "vorbește peste ele"
+   ],
+   "Așteptăm să termine discuția.",
+   "⏳"
+  ],
+  [
+   "Care copil vorbește potrivit în clasă?",
+   "Sara răspunde clar, nici tare, nici încet.",
+   [
+    "Mia șoptește atât de încet, încât nu o aude nimeni.",
+    "Radu strigă răspunsul.",
+    "Dan mormăie cu capul în bancă."
+   ],
+   "Vorbim clar, ca să ne audă toți.",
+   "🗣️"
+  ],
+  [
+   "Discutăm despre anotimpuri. Ce propoziție NU se potrivește?",
+   "Am un frate care joacă șah.",
+   [
+    "Vara e cald.",
+    "Iarna ninge.",
+    "Toamna cad frunzele."
+   ],
+   "Fratele care joacă șah nu e despre anotimpuri.",
+   "🍁"
+  ]
+ ]
+}

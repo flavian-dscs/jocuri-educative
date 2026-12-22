@@ -1,0 +1,1496 @@
+{
+ "id": "0-limba-moderna-ma-prezint",
+ "titlu": "Mă prezint: numele, vârsta, fată sau băiat",
+ "clasa": 0,
+ "materie": "limba-moderna",
+ "usor": [
+  [
+   "What's your name? Ce întreabă?",
+   "cum te cheamă",
+   [
+    "câți ani ai",
+    "ce mai faci"
+   ],
+   "What's your name: cum te cheamă?"
+  ],
+  [
+   "How old are you? Ce întreabă?",
+   "câți ani ai",
+   [
+    "cum te cheamă",
+    "unde stai"
+   ],
+   "How old are you: câți ani ai?"
+  ],
+  [
+   "Ce înseamnă boy?",
+   "băiat",
+   [
+    "fată",
+    "mamă"
+   ],
+   "Boy înseamnă băiat.",
+   "👦"
+  ],
+  [
+   "Ce înseamnă girl?",
+   "fată",
+   [
+    "băiat",
+    "bunică"
+   ],
+   "Girl înseamnă fată.",
+   "👧"
+  ],
+  [
+   "Ce înseamnă six?",
+   "șase",
+   [
+    "șapte",
+    "zece"
+   ],
+   "Six înseamnă șase."
+  ],
+  [
+   "Ce înseamnă seven?",
+   "șapte",
+   [
+    "șase",
+    "doi"
+   ],
+   "Seven înseamnă șapte."
+  ],
+  [
+   "Cum spui „băiat” în engleză?",
+   "boy",
+   [
+    "girl",
+    "six"
+   ],
+   "Băiat se spune boy."
+  ],
+  [
+   "Cum spui „fată” în engleză?",
+   "girl",
+   [
+    "boy",
+    "seven"
+   ],
+   "Fată se spune girl."
+  ],
+  [
+   "Cum spui „șase” în engleză?",
+   "six",
+   [
+    "seven",
+    "girl"
+   ],
+   "Șase se spune six."
+  ],
+  [
+   "Cum spui „șapte” în engleză?",
+   "seven",
+   [
+    "six",
+    "boy"
+   ],
+   "Șapte se spune seven."
+  ],
+  [
+   "👦 Tom spune: I'm a...",
+   "boy",
+   [
+    "girl",
+    "six"
+   ],
+   "Tom e băiat: I'm a boy."
+  ],
+  [
+   "👧 Ana spune: I'm a...",
+   "girl",
+   [
+    "boy",
+    "seven"
+   ],
+   "Ana e fată: I'm a girl."
+  ],
+  [
+   "Cum spui „Numele meu e Feni”?",
+   "My name is Feni.",
+   [
+    "I'm six.",
+    "Hello, Feni!"
+   ],
+   "Numele îl spunem cu My name is."
+  ],
+  [
+   "What's your name? Cum răspunde Tom?",
+   "My name is Tom.",
+   [
+    "I'm six.",
+    "Hello!"
+   ],
+   "Tom spune My name is Tom."
+  ],
+  [
+   "What's your name? Cum răspunde Ana?",
+   "My name is Ana.",
+   [
+    "I'm a boy.",
+    "Goodbye!"
+   ],
+   "Ana spune My name is Ana."
+  ],
+  [
+   "How old are you? Ai șase ani. Ce spui?",
+   "I'm six.",
+   [
+    "I'm seven.",
+    "My name is Ana."
+   ],
+   "Șase: six."
+  ],
+  [
+   "How old are you? Ai șapte ani. Ce spui?",
+   "I'm seven.",
+   [
+    "I'm six.",
+    "I'm a girl."
+   ],
+   "Șapte: seven."
+  ],
+  [
+   "Ce spune băiatul?",
+   "I'm a boy.",
+   [
+    "I'm a girl.",
+    "Goodbye!"
+   ],
+   "Băiatul spune I'm a boy."
+  ],
+  [
+   "Ce spune fata?",
+   "I'm a girl.",
+   [
+    "I'm a boy.",
+    "Hello, boy!"
+   ],
+   "Fata spune I'm a girl."
+  ],
+  [
+   "Ce cifră e six?",
+   "6",
+   [
+    "7",
+    "5"
+   ],
+   "Six e 6."
+  ],
+  [
+   "Ce cifră e seven?",
+   "7",
+   [
+    "6",
+    "1"
+   ],
+   "Seven e 7."
+  ],
+  [
+   "Ce spunem ca să zicem numele?",
+   "My name is...",
+   [
+    "I'm six.",
+    "Goodbye!"
+   ],
+   "Numele: My name is…"
+  ],
+  [
+   "Ce spunem ca să zicem vârsta?",
+   "I'm six.",
+   [
+    "My name is Tom.",
+    "Hello!"
+   ],
+   "Vârsta: I'm six."
+  ],
+  [
+   "Câte cifre are six? 6️⃣",
+   "o cifră",
+   [
+    "două cifre",
+    "trei cifre"
+   ],
+   "6 are o singură cifră."
+  ],
+  [
+   "Cine e Tom? 👦",
+   "un băiat",
+   [
+    "o fată",
+    "o vulpe"
+   ],
+   "Tom e băiat."
+  ],
+  [
+   "Cine e Ana? 👧",
+   "o fată",
+   [
+    "un băiat",
+    "un câine"
+   ],
+   "Ana e fată."
+  ],
+  [
+   "Cine e Feni? 🦊",
+   "o vulpiță",
+   [
+    "un băiat",
+    "o fată"
+   ],
+   "Feni e vulpița."
+  ],
+  [
+   "Ce întrebare e despre nume?",
+   "What's your name?",
+   [
+    "How old are you?",
+    "How are you?"
+   ],
+   "What's your name: cum te cheamă?"
+  ],
+  [
+   "Ce întrebare e despre vârstă?",
+   "How old are you?",
+   [
+    "What's your name?",
+    "Goodbye?"
+   ],
+   "How old are you: câți ani ai?"
+  ],
+  [
+   "Ana are 6 ani. Ce spune?",
+   "I'm six.",
+   [
+    "I'm seven.",
+    "I'm a boy."
+   ],
+   "Șase: six."
+  ],
+  [
+   "Tom are 7 ani. Ce spune?",
+   "I'm seven.",
+   [
+    "I'm six.",
+    "I'm a girl."
+   ],
+   "Șapte: seven."
+  ],
+  [
+   "Ce înseamnă My name is?",
+   "Numele meu e",
+   [
+    "Am ani",
+    "Sunt bine"
+   ],
+   "My name is: numele meu e."
+  ],
+  [
+   "Ce înseamnă I'm six?",
+   "Am șase ani.",
+   [
+    "Am șapte ani.",
+    "Sunt băiat."
+   ],
+   "I'm six: am șase ani."
+  ],
+  [
+   "Ce înseamnă I'm seven?",
+   "Am șapte ani.",
+   [
+    "Am șase ani.",
+    "Sunt fată."
+   ],
+   "I'm seven: am șapte ani."
+  ],
+  [
+   "Ce înseamnă I'm a boy?",
+   "Sunt băiat.",
+   [
+    "Sunt fată.",
+    "Am șase ani."
+   ],
+   "I'm a boy: sunt băiat."
+  ],
+  [
+   "Ce înseamnă I'm a girl?",
+   "Sunt fată.",
+   [
+    "Sunt băiat.",
+    "Am șapte ani."
+   ],
+   "I'm a girl: sunt fată."
+  ],
+  [
+   "Câți ani au copiii de clasa pregătitoare?",
+   "6 sau 7",
+   [
+    "1 sau 2",
+    "20"
+   ],
+   "De obicei au șase sau șapte ani."
+  ],
+  [
+   "Cine se prezintă: „My name is Feni”?",
+   "vulpița Feni",
+   [
+    "Tom",
+    "Ana"
+   ],
+   "Feni își spune numele.",
+   "🦊"
+  ],
+  [
+   "Băiatul e boy. Fata e...",
+   "girl",
+   [
+    "boy",
+    "six"
+   ],
+   "Fata e girl."
+  ],
+  [
+   "Fata e girl. Băiatul e...",
+   "boy",
+   [
+    "girl",
+    "seven"
+   ],
+   "Băiatul e boy."
+  ],
+  [
+   "Ce arată degetele? 🖐️☝️",
+   "6",
+   [
+    "7",
+    "5"
+   ],
+   "Cinci și unu fac șase: six."
+  ],
+  [
+   "Ce arată degetele? 🖐️✌️",
+   "7",
+   [
+    "6",
+    "8"
+   ],
+   "Cinci și doi fac șapte: seven."
+  ],
+  [
+   "Cum îți spui numele în engleză?",
+   "My name is...",
+   [
+    "How old are you?",
+    "I'm a..."
+   ],
+   "Începem cu My name is."
+  ],
+  [
+   "Feni întreabă: What's your name? Ce spui?",
+   "My name is...",
+   [
+    "I'm fine.",
+    "Goodbye!"
+   ],
+   "Răspundem cu numele nostru."
+  ],
+  [
+   "Ce cuvânt e despre vârstă: six sau boy?",
+   "six",
+   [
+    "boy",
+    "girl"
+   ],
+   "Six e un număr de ani."
+  ],
+  [
+   "Ce cuvânt e despre băiat sau fată: girl sau seven?",
+   "girl",
+   [
+    "seven",
+    "six"
+   ],
+   "Girl e fată."
+  ],
+  [
+   "Ce cuvânt e un număr?",
+   "seven",
+   [
+    "girl",
+    "boy"
+   ],
+   "Seven e șapte."
+  ],
+  [
+   "Ce cuvânt NU e număr?",
+   "boy",
+   [
+    "six",
+    "seven"
+   ],
+   "Boy înseamnă băiat."
+  ],
+  [
+   "Ce salut spune Feni la început?",
+   "Hello!",
+   [
+    "Goodbye!",
+    "Seven!"
+   ],
+   "Feni ne salută cu Hello."
+  ],
+  [
+   "Câți ani are cine spune I'm six?",
+   "6",
+   [
+    "7",
+    "5"
+   ],
+   "I'm six: 6 ani."
+  ],
+  [
+   "Câți ani are cine spune I'm seven?",
+   "7",
+   [
+    "6",
+    "10"
+   ],
+   "I'm seven: 7 ani."
+  ],
+  [
+   "Ce spune un băiat de 6 ani?",
+   "I'm six. I'm a boy.",
+   [
+    "I'm seven. I'm a girl.",
+    "I'm six. I'm a girl."
+   ],
+   "Șase ani și băiat."
+  ],
+  [
+   "Ce spune o fată de 7 ani?",
+   "I'm seven. I'm a girl.",
+   [
+    "I'm six. I'm a boy.",
+    "I'm seven. I'm a boy."
+   ],
+   "Șapte ani și fată."
+  ],
+  [
+   "Ce întreabă „What's your name?”: numele sau vârsta?",
+   "numele",
+   [
+    "vârsta",
+    "culoarea"
+   ],
+   "What's your name: numele."
+  ],
+  [
+   "Ce întreabă „How old are you?”: numele sau vârsta?",
+   "vârsta",
+   [
+    "numele",
+    "jucăria"
+   ],
+   "How old: vârsta."
+  ]
+ ],
+ "normal": [
+  [
+   "Ce lipsește? My ___ is Tom.",
+   "name",
+   [
+    "old",
+    "boy"
+   ],
+   "My name is Tom."
+  ],
+  [
+   "Ce lipsește? I'm a ___. (Ana)",
+   "girl",
+   [
+    "boy",
+    "six"
+   ],
+   "Ana e fată: girl."
+  ],
+  [
+   "Ce lipsește? I'm a ___. (Tom)",
+   "boy",
+   [
+    "girl",
+    "seven"
+   ],
+   "Tom e băiat: boy."
+  ],
+  [
+   "Ce lipsește? How ___ are you?",
+   "old",
+   [
+    "name",
+    "boy"
+   ],
+   "How old are you?"
+  ],
+  [
+   "Ce lipsește? What's your ___?",
+   "name",
+   [
+    "old",
+    "six"
+   ],
+   "What's your name?"
+  ],
+  [
+   "Ce lipsește? I'm ___. (6 ani)",
+   "six",
+   [
+    "seven",
+    "girl"
+   ],
+   "Șase: six."
+  ],
+  [
+   "Ce lipsește? I'm ___. (7 ani)",
+   "seven",
+   [
+    "six",
+    "boy"
+   ],
+   "Șapte: seven."
+  ],
+  [
+   "Ce răspunzi la What's your name?",
+   "My name is...",
+   [
+    "I'm six.",
+    "I'm fine."
+   ],
+   "La nume răspundem My name is…"
+  ],
+  [
+   "Ce răspunzi la How old are you?",
+   "I'm six.",
+   [
+    "My name is Ana.",
+    "I'm a girl."
+   ],
+   "La vârstă răspundem cu numărul."
+  ],
+  [
+   "Ce întrebare are răspunsul „My name is Ana”?",
+   "What's your name?",
+   [
+    "How old are you?",
+    "How are you?"
+   ],
+   "Ana își spune numele."
+  ],
+  [
+   "Ce întrebare are răspunsul „I'm seven”?",
+   "How old are you?",
+   [
+    "What's your name?",
+    "Goodbye?"
+   ],
+   "Vârsta: How old are you?"
+  ],
+  [
+   "Tom spune „I'm a girl”. E corect?",
+   "nu",
+   [
+    "da"
+   ],
+   "Tom e băiat: I'm a boy."
+  ],
+  [
+   "Ana spune „I'm a girl”. E corect?",
+   "da",
+   [
+    "nu"
+   ],
+   "Ana e fată."
+  ],
+  [
+   "Ana are 6 ani și spune „I'm seven”. E corect?",
+   "nu",
+   [
+    "da"
+   ],
+   "Șase se spune six."
+  ],
+  [
+   "Care cuvânt e pentru fată?",
+   "girl",
+   [
+    "boy",
+    "name"
+   ],
+   "Girl e fată."
+  ],
+  [
+   "Care cuvânt e pentru băiat?",
+   "boy",
+   [
+    "girl",
+    "old"
+   ],
+   "Boy e băiat."
+  ],
+  [
+   "Care nu se potrivește? six, seven, boy",
+   "boy",
+   [
+    "six",
+    "seven"
+   ],
+   "Six și seven sunt numere."
+  ],
+  [
+   "Care nu se potrivește? boy, girl, six",
+   "six",
+   [
+    "boy",
+    "girl"
+   ],
+   "Boy și girl sunt copii; six e număr."
+  ],
+  [
+   "Prezintă-te ca Tom: My name is Tom. I'm...",
+   "a boy",
+   [
+    "a girl",
+    "Ana"
+   ],
+   "Tom e băiat."
+  ],
+  [
+   "Prezintă-te ca Ana: My name is Ana. I'm...",
+   "a girl",
+   [
+    "a boy",
+    "Tom"
+   ],
+   "Ana e fată."
+  ],
+  [
+   "Ce urmează? My name is Ana. I'm six. I'm a...",
+   "girl",
+   [
+    "boy",
+    "seven"
+   ],
+   "Ana e fată."
+  ],
+  [
+   "Ce urmează? My name is Tom. I'm seven. I'm a...",
+   "boy",
+   [
+    "girl",
+    "six"
+   ],
+   "Tom e băiat."
+  ],
+  [
+   "Ce spune Ana despre vârstă dacă are 6 ani?",
+   "I'm six.",
+   [
+    "I'm seven.",
+    "I'm a girl."
+   ],
+   "Șase: six."
+  ],
+  [
+   "Ce spune Tom despre vârstă dacă are 7 ani?",
+   "I'm seven.",
+   [
+    "I'm six.",
+    "I'm a boy."
+   ],
+   "Șapte: seven."
+  ],
+  [
+   "Cum spui „Numele meu e Maria”?",
+   "My name is Maria.",
+   [
+    "I'm Maria six.",
+    "Hello Maria."
+   ],
+   "My name is Maria."
+  ],
+  [
+   "Cum spui „Am șapte ani”?",
+   "I'm seven.",
+   [
+    "I'm six.",
+    "My name is seven."
+   ],
+   "Am șapte ani: I'm seven."
+  ],
+  [
+   "Cum spui „Sunt fată”?",
+   "I'm a girl.",
+   [
+    "I'm a boy.",
+    "My name is girl."
+   ],
+   "Sunt fată: I'm a girl."
+  ],
+  [
+   "Cum spui „Sunt băiat”?",
+   "I'm a boy.",
+   [
+    "I'm a girl.",
+    "I'm six."
+   ],
+   "Sunt băiat: I'm a boy."
+  ],
+  [
+   "Cum întrebi „Cum te cheamă?”",
+   "What's your name?",
+   [
+    "How old are you?",
+    "How are you?"
+   ],
+   "Cum te cheamă: What's your name?"
+  ],
+  [
+   "Cum întrebi „Câți ani ai?”",
+   "How old are you?",
+   [
+    "What's your name?",
+    "Hello?"
+   ],
+   "Câți ani ai: How old are you?"
+  ],
+  [
+   "Ce număr vine după six?",
+   "seven",
+   [
+    "five",
+    "ten"
+   ],
+   "Șase, șapte: six, seven."
+  ],
+  [
+   "Ce număr vine înainte de seven?",
+   "six",
+   [
+    "eight",
+    "one"
+   ],
+   "Șase e înainte de șapte."
+  ],
+  [
+   "Câți ani are Tom? 7️⃣ În engleză:",
+   "seven",
+   [
+    "six",
+    "eight"
+   ],
+   "7 se spune seven."
+  ],
+  [
+   "Câți ani are Ana? 6️⃣ În engleză:",
+   "six",
+   [
+    "seven",
+    "five"
+   ],
+   "6 se spune six."
+  ],
+  [
+   "Ce zice Feni: „My name is Feni”. Ce ne spune?",
+   "numele ei",
+   [
+    "vârsta ei",
+    "că pleacă"
+   ],
+   "My name is: numele."
+  ],
+  [
+   "Ce cuvânt e în ambele: I'm six, I'm a boy?",
+   "I'm",
+   [
+    "six",
+    "boy"
+   ],
+   "Amândouă încep cu I'm."
+  ],
+  [
+   "I'm înseamnă...",
+   "eu sunt",
+   [
+    "tu ești",
+    "el e"
+   ],
+   "I'm: eu sunt."
+  ],
+  [
+   "My înseamnă...",
+   "al meu",
+   [
+    "al tău",
+    "nu"
+   ],
+   "My name: numele meu."
+  ],
+  [
+   "Name înseamnă...",
+   "nume",
+   [
+    "ani",
+    "băiat"
+   ],
+   "Name înseamnă nume."
+  ],
+  [
+   "Ce înseamnă „Hello, my name is Tom”?",
+   "Bună, numele meu e Tom.",
+   [
+    "Pa, Tom.",
+    "Am șase ani, Tom."
+   ],
+   "Hello: bună; my name is: numele meu e."
+  ],
+  [
+   "Ce spui întâi când te prezinți?",
+   "Hello!",
+   [
+    "Goodbye!",
+    "Seven!"
+   ],
+   "Întâi salutăm."
+  ],
+  [
+   "Ce spui după Hello, când te prezinți?",
+   "My name is...",
+   [
+    "Goodbye!",
+    "Bye-bye!"
+   ],
+   "Apoi spunem numele."
+  ],
+  [
+   "Jocul în lanț: Ana spune numele, apoi...",
+   "următorul copil",
+   [
+    "Ana iar",
+    "nimeni"
+   ],
+   "Fiecare copil se prezintă pe rând."
+  ],
+  [
+   "3 copii se prezintă. Câte nume auzim?",
+   "3",
+   [
+    "2",
+    "4"
+   ],
+   "Fiecare spune un nume."
+  ],
+  [
+   "2 băieți și 2 fete se prezintă. Câți copii?",
+   "4",
+   [
+    "3",
+    "5"
+   ],
+   "2 și 2 fac 4."
+  ],
+  [
+   "Câte fete? 👧👧👦",
+   "2",
+   [
+    "1",
+    "3"
+   ],
+   "Două fete."
+  ],
+  [
+   "Câți băieți? 👦👦👦👧",
+   "3",
+   [
+    "1",
+    "4"
+   ],
+   "Trei băieți."
+  ],
+  [
+   "Ce spun 👧?",
+   "I'm a girl.",
+   [
+    "I'm a boy.",
+    "My name is Tom."
+   ],
+   "Fata: I'm a girl."
+  ],
+  [
+   "Ce spun 👦?",
+   "I'm a boy.",
+   [
+    "I'm a girl.",
+    "My name is Ana."
+   ],
+   "Băiatul: I'm a boy."
+  ],
+  [
+   "Câte degete arăți pentru six?",
+   "6",
+   [
+    "7",
+    "5"
+   ],
+   "Six: 6 degete."
+  ],
+  [
+   "Câte degete arăți pentru seven?",
+   "7",
+   [
+    "6",
+    "8"
+   ],
+   "Seven: 7 degete."
+  ],
+  [
+   "Feni zice: Very good! Cum te-ai prezentat?",
+   "bine",
+   [
+    "greșit",
+    "deloc"
+   ],
+   "Very good: foarte bine."
+  ],
+  [
+   "Cine are 6 ani: cine spune six sau seven?",
+   "six",
+   [
+    "seven",
+    "girl"
+   ],
+   "Six înseamnă 6."
+  ],
+  [
+   "Ce spune Feni la final?",
+   "Goodbye!",
+   [
+    "Hello!",
+    "My name is!"
+   ],
+   "La final ne luăm la revedere."
+  ],
+  [
+   "Ce spui dacă te cheamă Ioana?",
+   "My name is Ioana.",
+   [
+    "I'm Ioana six.",
+    "I'm a Ioana."
+   ],
+   "My name is + numele."
+  ],
+  [
+   "Ce spui dacă te cheamă Matei?",
+   "My name is Matei.",
+   [
+    "I'm a Matei.",
+    "Matei is six."
+   ],
+   "My name is + numele."
+  ]
+ ],
+ "greu": [
+  [
+   "Ordinea: Hello! My name is Ana. I'm six. ...",
+   "I'm a girl.",
+   [
+    "I'm a boy.",
+    "Goodbye, Ana!"
+   ],
+   "La final spune că e fată."
+  ],
+  [
+   "Ce lipsește? Hello! ___ Tom. I'm seven.",
+   "My name is",
+   [
+    "I'm a",
+    "How old"
+   ],
+   "Numele: My name is Tom."
+  ],
+  [
+   "Ce lipsește? My name is Ana. ___ six.",
+   "I'm",
+   [
+    "My",
+    "What's"
+   ],
+   "I'm six."
+  ],
+  [
+   "Ce lipsește? I'm ___ boy.",
+   "a",
+   [
+    "six",
+    "name"
+   ],
+   "I'm a boy."
+  ],
+  [
+   "Ce e greșit? „My name is six.”",
+   "trebuie un nume",
+   [
+    "e corect",
+    "trebuie girl"
+   ],
+   "La nume spunem un nume, nu un număr."
+  ],
+  [
+   "Ce e greșit? „I'm a Tom.”",
+   "trebuie My name is Tom",
+   [
+    "e corect",
+    "trebuie I'm six"
+   ],
+   "Numele cu My name is."
+  ],
+  [
+   "Ce e greșit? Ana: „I'm a boy.”",
+   "trebuie girl",
+   [
+    "e corect",
+    "trebuie seven"
+   ],
+   "Ana e fată."
+  ],
+  [
+   "Ce e greșit? Tom (7 ani): „I'm six.”",
+   "trebuie seven",
+   [
+    "e corect",
+    "trebuie girl"
+   ],
+   "Tom are 7 ani: seven."
+  ],
+  [
+   "Care propoziție e despre nume?",
+   "My name is Ana.",
+   [
+    "I'm six.",
+    "I'm a girl."
+   ],
+   "My name is: numele."
+  ],
+  [
+   "Care propoziție e despre vârstă?",
+   "I'm seven.",
+   [
+    "I'm a boy.",
+    "My name is Tom."
+   ],
+   "I'm seven: vârsta."
+  ],
+  [
+   "Care propoziție spune că ești băiat?",
+   "I'm a boy.",
+   [
+    "I'm six.",
+    "My name is Ana."
+   ],
+   "I'm a boy: sunt băiat."
+  ],
+  [
+   "Care propoziție spune că ești fată?",
+   "I'm a girl.",
+   [
+    "I'm seven.",
+    "My name is Tom."
+   ],
+   "I'm a girl: sunt fată."
+  ],
+  [
+   "Cine poate spune „I'm a girl. I'm six.”?",
+   "o fată de 6 ani",
+   [
+    "un băiat de 6 ani",
+    "o fată de 7 ani"
+   ],
+   "Fată și șase ani."
+  ],
+  [
+   "Cine poate spune „I'm a boy. I'm seven.”?",
+   "un băiat de 7 ani",
+   [
+    "o fată de 7 ani",
+    "un băiat de 6 ani"
+   ],
+   "Băiat și șapte ani."
+  ],
+  [
+   "Maria are 7 ani. Ce spune?",
+   "I'm seven. I'm a girl.",
+   [
+    "I'm six. I'm a girl.",
+    "I'm seven. I'm a boy."
+   ],
+   "Șapte și fată."
+  ],
+  [
+   "Andrei are 6 ani. Ce spune?",
+   "I'm six. I'm a boy.",
+   [
+    "I'm seven. I'm a boy.",
+    "I'm six. I'm a girl."
+   ],
+   "Șase și băiat."
+  ],
+  [
+   "Ce întrebare pui ca să afli vârsta lui Tom?",
+   "How old are you?",
+   [
+    "What's your name?",
+    "How are you?"
+   ],
+   "Vârsta: How old are you?"
+  ],
+  [
+   "Ce întrebare pui ca să afli numele unui copil nou?",
+   "What's your name?",
+   [
+    "How old are you?",
+    "Goodbye?"
+   ],
+   "Numele: What's your name?"
+  ],
+  [
+   "Răspunsul e „I'm six.” Care a fost întrebarea?",
+   "How old are you?",
+   [
+    "What's your name?",
+    "Are you a boy?"
+   ],
+   "Am șase ani răspunde la vârstă."
+  ],
+  [
+   "Răspunsul e „My name is Feni.” Care a fost întrebarea?",
+   "What's your name?",
+   [
+    "How old are you?",
+    "How are you?"
+   ],
+   "Numele răspunde la What's your name."
+  ],
+  [
+   "Tom are 6 ani. Peste un an va avea...",
+   "seven",
+   [
+    "six",
+    "five"
+   ],
+   "6 și 1 fac 7: seven."
+  ],
+  [
+   "Ana are 7 ani. Anul trecut avea...",
+   "six",
+   [
+    "seven",
+    "eight"
+   ],
+   "7 fără 1 fac 6: six."
+  ],
+  [
+   "Ce e six și încă unu?",
+   "seven",
+   [
+    "six",
+    "eight"
+   ],
+   "6 și 1 fac 7."
+  ],
+  [
+   "Câte cuvinte are „My name is Tom”?",
+   "4",
+   [
+    "3",
+    "5"
+   ],
+   "My, name, is, Tom: 4."
+  ],
+  [
+   "Câte cuvinte are „I'm six”?",
+   "2",
+   [
+    "1",
+    "3"
+   ],
+   "I'm și six: 2."
+  ],
+  [
+   "Ce cuvânt se repetă? I'm six. I'm a boy.",
+   "I'm",
+   [
+    "six",
+    "boy"
+   ],
+   "I'm apare de două ori."
+  ],
+  [
+   "Ce cuvânt e diferit? boy, girl, seven",
+   "seven",
+   [
+    "boy",
+    "girl"
+   ],
+   "Seven e număr."
+  ],
+  [
+   "Ce cuvânt e diferit? six, seven, name",
+   "name",
+   [
+    "six",
+    "seven"
+   ],
+   "Name nu e număr."
+  ],
+  [
+   "Ce înseamnă „My name is Ana”?",
+   "Mă cheamă Ana.",
+   [
+    "Am șase ani.",
+    "Sunt fată."
+   ],
+   "My name is: mă cheamă."
+  ],
+  [
+   "Feni are în mână 7 flori: 🌷🌷🌷🌷🌷🌷🌷 Câte?",
+   "seven",
+   [
+    "six",
+    "five"
+   ],
+   "Șapte se spune seven."
+  ],
+  [
+   "Feni: „How old are you?” Tom: „My name is Tom.” Ce e greșit?",
+   "răspunsul",
+   [
+    "întrebarea",
+    "nimic"
+   ],
+   "Trebuia să spună vârsta."
+  ],
+  [
+   "Feni: „What's your name?” Ana: „I'm six.” Ce e greșit?",
+   "răspunsul",
+   [
+    "întrebarea",
+    "nimic"
+   ],
+   "Trebuia să spună numele."
+  ],
+  [
+   "Ce ordine e corectă?",
+   "Hello, nume, vârstă",
+   [
+    "Goodbye, nume, Hello",
+    "vârstă, Hello, Goodbye"
+   ],
+   "Salut, nume, vârstă."
+  ],
+  [
+   "Care e un joc în lanț?",
+   "fiecare se prezintă pe rând",
+   [
+    "toți tac",
+    "toți strigă deodată"
+   ],
+   "Pe rând, unul după altul."
+  ],
+  [
+   "Ce spune al doilea copil din lanț?",
+   "se prezintă și el",
+   [
+    "tace",
+    "spune Goodbye"
+   ],
+   "Fiecare spune: My name is…"
+  ],
+  [
+   "4 copii în lanț, a vorbit primul. Câți mai sunt?",
+   "3",
+   [
+    "4",
+    "2"
+   ],
+   "4 fără 1 fac 3."
+  ],
+  [
+   "2 fete și 3 băieți spun „I'm a...”. Câte „girl”?",
+   "2",
+   [
+    "3",
+    "5"
+   ],
+   "Doar fetele spun girl."
+  ],
+  [
+   "2 fete și 3 băieți spun „I'm a...”. Câte „boy”?",
+   "3",
+   [
+    "2",
+    "5"
+   ],
+   "Băieții spun boy."
+  ],
+  [
+   "Câte fete și câți băieți: 👧👦👦",
+   "1 fată, 2 băieți",
+   [
+    "2 fete, 1 băiat",
+    "3 fete"
+   ],
+   "O fată și doi băieți."
+  ],
+  [
+   "Ce spune fiecare? 👧👧",
+   "I'm a girl.",
+   [
+    "I'm a boy.",
+    "I'm six boy."
+   ],
+   "Fetele: I'm a girl."
+  ],
+  [
+   "Feni e vulpiță. Poate spune „I'm a boy”?",
+   "nu",
+   [
+    "da"
+   ],
+   "Feni e vulpiță, nu băiat."
+  ],
+  [
+   "Ce cuvinte folosim la prezentare?",
+   "name, six, girl",
+   [
+    "rain, door, shoe",
+    "ball, car, doll"
+   ],
+   "Nume, vârstă, băiat/fată."
+  ],
+  [
+   "Ce întrebare începe cu „What”?",
+   "What's your name?",
+   [
+    "How old are you?",
+    "How are you?"
+   ],
+   "What's: cum."
+  ],
+  [
+   "Ce întrebare începe cu „How old”?",
+   "How old are you?",
+   [
+    "What's your name?",
+    "Hello?"
+   ],
+   "How old: câți ani."
+  ],
+  [
+   "Ce număr e mai mare: six sau seven?",
+   "seven",
+   [
+    "six",
+    "la fel"
+   ],
+   "7 e mai mare decât 6."
+  ],
+  [
+   "Ce număr e mai mic: six sau seven?",
+   "six",
+   [
+    "seven",
+    "la fel"
+   ],
+   "6 e mai mic decât 7."
+  ],
+  [
+   "Ana spune: My name is Ana. Ce a spus?",
+   "numele",
+   [
+    "vârsta",
+    "că e băiat"
+   ],
+   "My name is: numele."
+  ],
+  [
+   "Tom spune: I'm seven. Ce a spus?",
+   "vârsta",
+   [
+    "numele",
+    "că e fată"
+   ],
+   "I'm seven: vârsta."
+  ],
+  [
+   "Ana spune: I'm a girl. Ce a spus?",
+   "că e fată",
+   [
+    "numele",
+    "vârsta"
+   ],
+   "I'm a girl: sunt fată."
+  ],
+  [
+   "Tom e băiat. Ana e fată. Cine spune „girl”?",
+   "Ana",
+   [
+    "Tom",
+    "amândoi"
+   ],
+   "Ana e fată."
+  ],
+  [
+   "Tom e băiat. Ana e fată. Cine spune „boy”?",
+   "Tom",
+   [
+    "Ana",
+    "niciunul"
+   ],
+   "Tom e băiat."
+  ],
+  [
+   "Ce cuvânt lipsește? Hello! ___ name is Feni.",
+   "My",
+   [
+    "I'm",
+    "How"
+   ],
+   "My name is Feni."
+  ],
+  [
+   "Ce cuvânt lipsește? Hello! What's ___ name?",
+   "your",
+   [
+    "my",
+    "old"
+   ],
+   "What's your name?"
+  ],
+  [
+   "Ce spune Ana după „My name is Ana”?",
+   "I'm six.",
+   [
+    "What's your name?",
+    "My name is Tom."
+   ],
+   "Apoi își spune vârsta."
+  ]
+ ]
+}

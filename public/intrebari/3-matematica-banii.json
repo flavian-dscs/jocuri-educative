@@ -1,0 +1,1861 @@
+{
+ "id": "3-matematica-banii",
+ "titlu": "Banii: leul și banul, euro și eurocentul",
+ "clasa": 3,
+ "materie": "matematica",
+ "usor": [
+  [
+   "Câți bani are un leu?",
+   "100",
+   [
+    "10",
+    "50",
+    "1000"
+   ],
+   "Un leu are 100 de bani.",
+   "🪙"
+  ],
+  [
+   "Câți eurocenți are un euro?",
+   "100",
+   [
+    "10",
+    "50",
+    "1000"
+   ],
+   "Un euro are 100 de eurocenți.",
+   "💶"
+  ],
+  [
+   "Câte monede de 50 de bani fac un leu?",
+   "2",
+   [
+    "5",
+    "50",
+    "10"
+   ],
+   "50 + 50 = 100 de bani = 1 leu.",
+   "🪙"
+  ],
+  [
+   "Câte monede de 10 bani fac un leu?",
+   "10",
+   [
+    "100",
+    "5",
+    "20"
+   ],
+   "10 × 10 = 100 de bani.",
+   "🪙"
+  ],
+  [
+   "Câte monede de 5 bani fac 50 de bani?",
+   "10",
+   [
+    "5",
+    "45",
+    "25"
+   ],
+   "10 × 5 = 50.",
+   "🪙"
+  ],
+  [
+   "Care este moneda românească cu cea mai mare valoare?",
+   "50 de bani",
+   [
+    "10 bani",
+    "5 bani",
+    "1 ban"
+   ],
+   "Monedele românești: 1, 5, 10 și 50 de bani.",
+   "🪙"
+  ],
+  [
+   "Care este moneda românească cu cea mai mică valoare?",
+   "1 ban",
+   [
+    "5 bani",
+    "10 bani",
+    "50 de bani"
+   ],
+   "Cea mai mică monedă este de 1 ban.",
+   "🪙"
+  ],
+  [
+   "Cum se numește banul României?",
+   "leul",
+   [
+    "euro",
+    "dolarul",
+    "forintul"
+   ],
+   "În România plătim cu lei și bani.",
+   "🇷🇴"
+  ],
+  [
+   "În multe țări din Europa se plătește cu…",
+   "euro",
+   [
+    "lei",
+    "ruble",
+    "yeni"
+   ],
+   "Euro este moneda multor țări europene.",
+   "💶"
+  ],
+  [
+   "Cum se numesc părțile mici ale unui euro?",
+   "eurocenți",
+   [
+    "bani",
+    "lei",
+    "centimetri"
+   ],
+   "Un euro are 100 de eurocenți.",
+   "💶"
+  ],
+  [
+   "Ce valoare are mai mult: o bancnotă de 10 lei sau una de 5 lei?",
+   "10 lei",
+   [
+    "5 lei",
+    "au aceeași valoare",
+    "nu se pot compara"
+   ],
+   "10 este mai mare decât 5.",
+   "💵"
+  ],
+  [
+   "Ce are valoare mai mare: 1 leu sau 50 de bani?",
+   "1 leu",
+   [
+    "50 de bani",
+    "au aceeași valoare",
+    "nu se pot compara"
+   ],
+   "1 leu = 100 de bani, mai mult decât 50.",
+   "🪙"
+  ],
+  [
+   "Ce are valoare mai mare: 1 euro sau 50 de eurocenți?",
+   "1 euro",
+   [
+    "50 de eurocenți",
+    "la fel",
+    "nu se pot compara"
+   ],
+   "1 euro = 100 de eurocenți.",
+   "💶"
+  ],
+  [
+   "Un covrig costă 2 lei și 50 de bani. Câți lei întregi sunt în preț?",
+   "2",
+   [
+    "50",
+    "3",
+    "52"
+   ],
+   "Prețul are 2 lei și încă 50 de bani.",
+   "🥨"
+  ],
+  [
+   "Ai 2 monede de 50 de bani. Câți lei ai?",
+   "1 leu",
+   [
+    "2 lei",
+    "100 de lei",
+    "50 de lei"
+   ],
+   "50 + 50 = 100 de bani = 1 leu.",
+   "🪙"
+  ],
+  [
+   "Care dintre acestea este o monedă românească?",
+   "10 bani",
+   [
+    "3 bani",
+    "20 de bani",
+    "25 de bani"
+   ],
+   "Monedele românești sunt de 1, 5, 10 și 50 de bani.",
+   "🪙"
+  ],
+  [
+   "Care dintre acestea este o monedă euro?",
+   "20 de eurocenți",
+   [
+    "30 de eurocenți",
+    "25 de eurocenți",
+    "3 eurocenți"
+   ],
+   "Monedele euro: 1, 2, 5, 10, 20, 50 de eurocenți, 1 și 2 euro.",
+   "💶"
+  ],
+  [
+   "Restul este…",
+   "banii primiți înapoi",
+   [
+    "prețul unui produs",
+    "banii din pușculiță",
+    "o monedă de 1 ban"
+   ],
+   "Restul = banii dați − prețul.",
+   "🧾"
+  ],
+  [
+   "Adevărat sau fals? Un leu are 100 de bani.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "1 leu = 100 de bani.",
+   "🪙"
+  ],
+  [
+   "Adevărat sau fals? Un euro are 10 eurocenți.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Un euro are 100 de eurocenți.",
+   "💶"
+  ],
+  [
+   "Ai 3 monede de 10 bani. Câți bani ai în total?",
+   "30 de bani",
+   [
+    "13 bani",
+    "20 de bani",
+    "40 de bani"
+   ],
+   "3 × 10 = 30 de bani.",
+   "🪙"
+  ],
+  [
+   "Ai 5 monede de 10 bani. Câți bani ai în total?",
+   "50 de bani",
+   [
+    "60 de bani",
+    "15 bani",
+    "40 de bani"
+   ],
+   "5 × 10 = 50 de bani.",
+   "🪙"
+  ],
+  [
+   "Ai 7 monede de 10 bani. Câți bani ai în total?",
+   "70 de bani",
+   [
+    "80 de bani",
+    "17 bani",
+    "60 de bani"
+   ],
+   "7 × 10 = 70 de bani.",
+   "🪙"
+  ],
+  [
+   "Ai 4 monede de 5 bani. Câți bani ai în total?",
+   "20 de bani",
+   [
+    "15 bani",
+    "9 bani",
+    "25 de bani"
+   ],
+   "4 × 5 = 20 de bani.",
+   "🪙"
+  ],
+  [
+   "Ai 6 monede de 5 bani. Câți bani ai în total?",
+   "30 de bani",
+   [
+    "11 bani",
+    "35 de bani",
+    "25 de bani"
+   ],
+   "6 × 5 = 30 de bani.",
+   "🪙"
+  ],
+  [
+   "Ai 2 monede de 50 de bani. Câți bani ai în total?",
+   "100 de bani",
+   [
+    "52 de bani",
+    "150 de bani",
+    "50 de bani"
+   ],
+   "2 × 50 = 100 de bani.",
+   "🪙"
+  ],
+  [
+   "Ai 8 monede de 1 ban. Câți bani ai în total?",
+   "8 bani",
+   [
+    "7 bani",
+    "9 bani",
+    "10 bani"
+   ],
+   "8 × 1 = 8 bani.",
+   "🪙"
+  ],
+  [
+   "Ai 3 monede de 5 bani. Câți bani ai în total?",
+   "15 bani",
+   [
+    "8 bani",
+    "20 de bani",
+    "10 bani"
+   ],
+   "3 × 5 = 15 bani.",
+   "🪙"
+  ],
+  [
+   "Ai 9 monede de 10 bani. Câți bani ai în total?",
+   "90 de bani",
+   [
+    "80 de bani",
+    "100 de bani",
+    "19 bani"
+   ],
+   "9 × 10 = 90 de bani.",
+   "🪙"
+  ],
+  [
+   "Ai 6 monede de 1 ban. Câți bani ai în total?",
+   "6 bani",
+   [
+    "7 bani",
+    "8 bani",
+    "5 bani"
+   ],
+   "6 × 1 = 6 bani.",
+   "🪙"
+  ],
+  [
+   "Ai o bancnotă de 5 lei și una de 1 leu. Câți lei ai?",
+   "6 lei",
+   [
+    "5 lei",
+    "11 lei",
+    "7 lei"
+   ],
+   "5 + 1 = 6 lei.",
+   "💵"
+  ],
+  [
+   "Ai o bancnotă de 10 lei și una de 5 lei. Câți lei ai?",
+   "15 lei",
+   [
+    "14 lei",
+    "16 lei",
+    "20 de lei"
+   ],
+   "10 + 5 = 15 lei.",
+   "💵"
+  ],
+  [
+   "Ai o bancnotă de 10 lei și una de 1 leu. Câți lei ai?",
+   "11 lei",
+   [
+    "10 lei",
+    "12 lei",
+    "16 lei"
+   ],
+   "10 + 1 = 11 lei.",
+   "💵"
+  ],
+  [
+   "Ai o bancnotă de 50 de lei și una de 10 lei. Câți lei ai?",
+   "60 de lei",
+   [
+    "59 de lei",
+    "61 de lei",
+    "65 de lei"
+   ],
+   "50 + 10 = 60 de lei.",
+   "💵"
+  ],
+  [
+   "Ai o bancnotă de 5 lei și una de 5 lei. Câți lei ai?",
+   "10 lei",
+   [
+    "15 lei",
+    "9 lei",
+    "11 lei"
+   ],
+   "5 + 5 = 10 lei.",
+   "💵"
+  ],
+  [
+   "Ai o bancnotă de 10 lei și una de 10 lei. Câți lei ai?",
+   "20 de lei",
+   [
+    "19 lei",
+    "25 de lei",
+    "21 de lei"
+   ],
+   "10 + 10 = 20 de lei.",
+   "💵"
+  ],
+  [
+   "Ai o bancnotă de 50 de lei și una de 5 lei. Câți lei ai?",
+   "55 de lei",
+   [
+    "60 de lei",
+    "54 de lei",
+    "56 de lei"
+   ],
+   "50 + 5 = 55 de lei.",
+   "💵"
+  ],
+  [
+   "Ai o bancnotă de 100 de lei și una de 10 lei. Câți lei ai?",
+   "110 lei",
+   [
+    "115 lei",
+    "111 lei",
+    "109 lei"
+   ],
+   "100 + 10 = 110 lei.",
+   "💵"
+  ],
+  [
+   "Ai o bancnotă de 50 de lei și una de 50 de lei. Câți lei ai?",
+   "100 de lei",
+   [
+    "99 de lei",
+    "105 lei",
+    "101 lei"
+   ],
+   "50 + 50 = 100 de lei.",
+   "💵"
+  ],
+  [
+   "Ai o bancnotă de 100 de lei și una de 50 de lei. Câți lei ai?",
+   "150 de lei",
+   [
+    "149 de lei",
+    "151 de lei",
+    "155 de lei"
+   ],
+   "100 + 50 = 150 de lei.",
+   "💵"
+  ],
+  [
+   "Un obiect costă 4 lei. Plătești cu 10 lei. Câți lei primești rest?",
+   "6 lei",
+   [
+    "14 lei",
+    "7 lei",
+    "4 lei"
+   ],
+   "Restul: 10 − 4 = 6 lei.",
+   "🧾"
+  ],
+  [
+   "Un obiect costă 3 lei. Plătești cu 5 lei. Câți lei primești rest?",
+   "2 lei",
+   [
+    "1 leu",
+    "8 lei",
+    "3 lei"
+   ],
+   "Restul: 5 − 3 = 2 lei.",
+   "🧾"
+  ],
+  [
+   "Un obiect costă 7 lei. Plătești cu 10 lei. Câți lei primești rest?",
+   "3 lei",
+   [
+    "4 lei",
+    "7 lei",
+    "17 lei"
+   ],
+   "Restul: 10 − 7 = 3 lei.",
+   "🧾"
+  ],
+  [
+   "Un obiect costă 2 lei. Plătești cu 5 lei. Câți lei primești rest?",
+   "3 lei",
+   [
+    "7 lei",
+    "2 lei",
+    "4 lei"
+   ],
+   "Restul: 5 − 2 = 3 lei.",
+   "🧾"
+  ],
+  [
+   "Un obiect costă 6 lei. Plătești cu 10 lei. Câți lei primești rest?",
+   "4 lei",
+   [
+    "6 lei",
+    "16 lei",
+    "5 lei"
+   ],
+   "Restul: 10 − 6 = 4 lei.",
+   "🧾"
+  ],
+  [
+   "Un obiect costă 12 lei. Plătești cu 20 de lei. Câți lei primești rest?",
+   "8 lei",
+   [
+    "32 de lei",
+    "9 lei",
+    "12 lei"
+   ],
+   "Restul: 20 − 12 = 8 lei.",
+   "🧾"
+  ],
+  [
+   "Un obiect costă 15 lei. Plătești cu 20 de lei. Câți lei primești rest?",
+   "5 lei",
+   [
+    "6 lei",
+    "15 lei",
+    "35 de lei"
+   ],
+   "Restul: 20 − 15 = 5 lei.",
+   "🧾"
+  ],
+  [
+   "Un obiect costă 35 de lei. Plătești cu 50 de lei. Câți lei primești rest?",
+   "15 lei",
+   [
+    "35 de lei",
+    "85 de lei",
+    "16 lei"
+   ],
+   "Restul: 50 − 35 = 15 lei.",
+   "🧾"
+  ],
+  [
+   "Ai trei bancnote: 5 lei, 5 lei și 5 lei. Câți lei ai?",
+   "15 lei",
+   [
+    "16 lei",
+    "10 lei",
+    "14 lei"
+   ],
+   "5 + 5 + 5 = 15 lei.",
+   "💵"
+  ],
+  [
+   "Ai trei bancnote: 10 lei, 10 lei și 10 lei. Câți lei ai?",
+   "30 de lei",
+   [
+    "31 de lei",
+    "29 de lei",
+    "20 de lei"
+   ],
+   "10 + 10 + 10 = 30 de lei.",
+   "💵"
+  ],
+  [
+   "Ai trei bancnote: 1 leu, 1 leu și 1 leu. Câți lei ai?",
+   "3 lei",
+   [
+    "2 lei",
+    "4 lei",
+    "5 lei"
+   ],
+   "1 + 1 + 1 = 3 lei.",
+   "💵"
+  ],
+  [
+   "Ai trei bancnote: 20 de lei, 20 de lei și 10 lei. Câți lei ai?",
+   "50 de lei",
+   [
+    "49 de lei",
+    "30 de lei",
+    "51 de lei"
+   ],
+   "20 + 20 + 10 = 50 de lei.",
+   "💵"
+  ],
+  [
+   "Ai trei bancnote: 200 de lei, 200 de lei și 100 de lei. Câți lei ai?",
+   "500 de lei",
+   [
+    "300 de lei",
+    "501 lei",
+    "499 de lei"
+   ],
+   "200 + 200 + 100 = 500 de lei.",
+   "💵"
+  ],
+  [
+   "Ai trei bancnote: 10 lei, 10 lei și 50 de lei. Câți lei ai?",
+   "70 de lei",
+   [
+    "60 de lei",
+    "150 de lei",
+    "71 de lei"
+   ],
+   "10 + 10 + 50 = 70 de lei.",
+   "💵"
+  ],
+  [
+   "Ai trei bancnote: 5 lei, 5 lei și 50 de lei. Câți lei ai?",
+   "60 de lei",
+   [
+    "61 de lei",
+    "55 de lei",
+    "150 de lei"
+   ],
+   "5 + 5 + 50 = 60 de lei.",
+   "💵"
+  ]
+ ],
+ "normal": [
+  [
+   "Cum calculăm restul?",
+   "banii dați minus prețul",
+   [
+    "prețul plus banii dați",
+    "prețul înmulțit cu 2",
+    "banii dați plus 1 leu"
+   ],
+   "Restul = banii dați − prețul.",
+   "🧾"
+  ],
+  [
+   "Câte monede de 20 de eurocenți fac un euro?",
+   "5",
+   [
+    "20",
+    "10",
+    "4"
+   ],
+   "5 × 20 = 100 de eurocenți.",
+   "💶"
+  ],
+  [
+   "Câte monede de 50 de eurocenți fac 2 euro?",
+   "4",
+   [
+    "2",
+    "50",
+    "100"
+   ],
+   "2 euro = 200 de eurocenți = 4 × 50.",
+   "💶"
+  ],
+  [
+   "Câte monede de 10 eurocenți fac 1 euro?",
+   "10",
+   [
+    "100",
+    "5",
+    "20"
+   ],
+   "10 × 10 = 100 de eurocenți.",
+   "💶"
+  ],
+  [
+   "Câte monede de 1 ban fac 10 bani?",
+   "10",
+   [
+    "1",
+    "100",
+    "5"
+   ],
+   "10 × 1 = 10 bani.",
+   "🪙"
+  ],
+  [
+   "Câte monede de 5 bani fac 1 leu?",
+   "20",
+   [
+    "10",
+    "50",
+    "5"
+   ],
+   "20 × 5 = 100 de bani.",
+   "🪙"
+  ],
+  [
+   "Care schimb este corect?",
+   "1 leu = 2 monede de 50 de bani",
+   [
+    "1 leu = 5 monede de 10 bani",
+    "1 leu = 2 monede de 10 bani",
+    "1 leu = 10 monede de 5 bani"
+   ],
+   "50 + 50 = 100 de bani.",
+   "🔁"
+  ],
+  [
+   "Care schimb este corect?",
+   "50 de bani = 5 monede de 10 bani",
+   [
+    "50 de bani = 10 monede de 10 bani",
+    "50 de bani = 5 monede de 5 bani",
+    "50 de bani = 2 monede de 10 bani"
+   ],
+   "5 × 10 = 50 de bani.",
+   "🔁"
+  ],
+  [
+   "Care schimb este corect?",
+   "10 lei = 2 bancnote de 5 lei",
+   [
+    "10 lei = 5 bancnote de 5 lei",
+    "10 lei = 2 bancnote de 10 lei",
+    "10 lei = 3 bancnote de 5 lei"
+   ],
+   "5 + 5 = 10 lei.",
+   "🔁"
+  ],
+  [
+   "Care schimb este corect?",
+   "1 euro = 2 monede de 50 de eurocenți",
+   [
+    "1 euro = 2 monede de 20 de eurocenți",
+    "1 euro = 10 monede de 1 eurocent",
+    "1 euro = 5 monede de 10 eurocenți"
+   ],
+   "50 + 50 = 100 de eurocenți.",
+   "🔁"
+  ],
+  [
+   "O bancnotă de 100 de lei se poate schimba în…",
+   "2 bancnote de 50 de lei",
+   [
+    "5 bancnote de 10 lei",
+    "2 bancnote de 10 lei",
+    "10 bancnote de 5 lei"
+   ],
+   "50 + 50 = 100 de lei.",
+   "💵"
+  ],
+  [
+   "O bancnotă de 50 de lei se poate schimba în…",
+   "5 bancnote de 10 lei",
+   [
+    "2 bancnote de 10 lei",
+    "5 bancnote de 5 lei",
+    "10 bancnote de 10 lei"
+   ],
+   "5 × 10 = 50 de lei.",
+   "💵"
+  ],
+  [
+   "Ce sumă este mai mare?",
+   "2 lei și 10 bani",
+   [
+    "1 leu și 90 de bani",
+    "2 lei",
+    "1 leu și 99 de bani"
+   ],
+   "Comparăm întâi leii: 2 lei și 10 bani are cei mai mulți.",
+   "⚖️"
+  ],
+  [
+   "Ce sumă este mai mică?",
+   "3 lei și 5 bani",
+   [
+    "3 lei și 50 de bani",
+    "3 lei și 15 bani",
+    "4 lei"
+   ],
+   "Leii sunt egali; comparăm banii: 5 e cel mai mic.",
+   "⚖️"
+  ],
+  [
+   "Ordonează crescător: 10 bani, 1 leu, 50 de bani.",
+   "10 bani, 50 de bani, 1 leu",
+   [
+    "1 leu, 50 de bani, 10 bani",
+    "50 de bani, 10 bani, 1 leu",
+    "10 bani, 1 leu, 50 de bani"
+   ],
+   "1 leu = 100 de bani, cea mai mare sumă.",
+   "📊"
+  ],
+  [
+   "Ai 1 euro și 2 monede de 50 de eurocenți. Îți ajung pentru o înghețată de 2 euro?",
+   "da, exact",
+   [
+    "nu, îmi lipsește 1 euro",
+    "da, și îmi rămân 50 de eurocenți",
+    "nu, îmi lipsesc 50 de eurocenți"
+   ],
+   "50 + 50 = 1 euro; 1 + 1 = 2 euro.",
+   "🍦"
+  ],
+  [
+   "Un măr costă 1 leu și 50 de bani. Cât costă 2 mere?",
+   "3 lei",
+   [
+    "2 lei",
+    "2 lei și 50 de bani",
+    "4 lei"
+   ],
+   "1 leu și 50 de bani + 1 leu și 50 de bani = 3 lei.",
+   "🍎"
+  ],
+  [
+   "Un caiet costă 4 lei. Plătești cu 10 lei. Ce rest primești?",
+   "6 lei",
+   [
+    "14 lei",
+    "4 lei",
+    "5 lei"
+   ],
+   "10 − 4 = 6 lei.",
+   "📒"
+  ],
+  [
+   "O pâine costă 5 lei. Plătești cu o bancnotă de 10 lei. Ce rest primești?",
+   "5 lei",
+   [
+    "15 lei",
+    "10 lei",
+    "4 lei"
+   ],
+   "10 − 5 = 5 lei.",
+   "🍞"
+  ],
+  [
+   "Adevărat sau fals? Două monede de 50 de bani fac un leu.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "50 + 50 = 100 de bani = 1 leu.",
+   "🪙"
+  ],
+  [
+   "Adevărat sau fals? Leul și euro au același număr de părți mici: câte 100.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "1 leu = 100 de bani; 1 euro = 100 de eurocenți.",
+   "💶"
+  ],
+  [
+   "Ai o monedă de 2 euro și una de 1 euro. Câți euro ai?",
+   "3 euro",
+   [
+    "2 euro",
+    "4 euro",
+    "21 de euro"
+   ],
+   "2 + 1 = 3 euro.",
+   "💶"
+  ],
+  [
+   "Ai 3 monede de 20 de eurocenți. Câți eurocenți ai?",
+   "60",
+   [
+    "23",
+    "50",
+    "80"
+   ],
+   "3 × 20 = 60 de eurocenți.",
+   "💶"
+  ],
+  [
+   "Ai 2 monede de 2 euro. Câți euro ai?",
+   "4 euro",
+   [
+    "2 euro",
+    "22 de euro",
+    "3 euro"
+   ],
+   "2 + 2 = 4 euro.",
+   "💶"
+  ],
+  [
+   "Ai 5 monede de 10 eurocenți. Câți eurocenți ai?",
+   "50",
+   [
+    "15",
+    "60",
+    "40"
+   ],
+   "5 × 10 = 50 de eurocenți.",
+   "💶"
+  ],
+  [
+   "Ai o monedă de 50 de eurocenți și una de 20. Câți eurocenți ai?",
+   "70",
+   [
+    "52",
+    "30",
+    "60"
+   ],
+   "50 + 20 = 70 de eurocenți.",
+   "💶"
+  ],
+  [
+   "Ai 4 monede de 5 eurocenți. Câți eurocenți ai?",
+   "20",
+   [
+    "9",
+    "25",
+    "45"
+   ],
+   "4 × 5 = 20 de eurocenți.",
+   "💶"
+  ],
+  [
+   "Un suc costă 4 lei și 50 de bani. Plătești cu 5 lei. Ce rest primești?",
+   "50 de bani",
+   [
+    "1 leu și 50 de bani",
+    "1 leu",
+    "5 bani"
+   ],
+   "De la 4 lei și 50 de bani până la 5 lei mai sunt 50 de bani.",
+   "🧃"
+  ],
+  [
+   "Un desen costă 50 de eurocenți. Plătești cu 1 euro. Ce rest primești?",
+   "50 de eurocenți",
+   [
+    "1 euro",
+    "5 eurocenți",
+    "1 euro și 50 de eurocenți"
+   ],
+   "100 − 50 = 50 de eurocenți.",
+   "🎨"
+  ],
+  [
+   "Ai 2 monede de 1 euro. Câți eurocenți ai?",
+   "200",
+   [
+    "2",
+    "20",
+    "100"
+   ],
+   "1 euro = 100 de eurocenți; 2 euro = 200.",
+   "💶"
+  ],
+  [
+   "Ai o monedă de 50 de bani, 4 de 10 bani și 3 de 5 bani. Câți bani ai?",
+   "105 bani",
+   [
+    "115 bani",
+    "100 de bani",
+    "8 bani"
+   ],
+   "Adunăm: 50 + 40 + 15 = 105 bani.",
+   "🪙"
+  ],
+  [
+   "Ai o monedă de 50 de bani, 3 de 10 bani și 3 de 5 bani. Câți bani ai?",
+   "95 de bani",
+   [
+    "7 bani",
+    "105 bani",
+    "90 de bani"
+   ],
+   "Adunăm: 50 + 30 + 15 = 95 de bani.",
+   "🪙"
+  ],
+  [
+   "Ai o monedă de 50 de bani, una de 10 bani și 2 de 5 bani. Câți bani ai?",
+   "70 de bani",
+   [
+    "65 de bani",
+    "80 de bani",
+    "4 bani"
+   ],
+   "Adunăm: 50 + 10 + 10 = 70 de bani.",
+   "🪙"
+  ],
+  [
+   "Ai o monedă de 50 de bani, 2 de 10 bani și 3 de 5 bani. Câți bani ai?",
+   "85 de bani",
+   [
+    "80 de bani",
+    "6 bani",
+    "95 de bani"
+   ],
+   "Adunăm: 50 + 20 + 15 = 85 de bani.",
+   "🪙"
+  ],
+  [
+   "Ai 2 monede de 50 de bani, una de 10 bani și una de 5 bani. Câți bani ai?",
+   "115 bani",
+   [
+    "125 de bani",
+    "4 bani",
+    "110 bani"
+   ],
+   "Adunăm: 100 + 10 + 5 = 115 bani.",
+   "🪙"
+  ],
+  [
+   "Ai 2 monede de 50 de bani, 4 de 10 bani și 3 de 5 bani. Câți bani ai?",
+   "155 de bani",
+   [
+    "165 de bani",
+    "9 bani",
+    "150 de bani"
+   ],
+   "Adunăm: 100 + 40 + 15 = 155 de bani.",
+   "🪙"
+  ],
+  [
+   "Ai o monedă de 50 de bani, una de 10 bani și 3 de 5 bani. Câți bani ai?",
+   "75 de bani",
+   [
+    "70 de bani",
+    "85 de bani",
+    "5 bani"
+   ],
+   "Adunăm: 50 + 10 + 15 = 75 de bani.",
+   "🪙"
+  ],
+  [
+   "Ai o monedă de 50 de bani și 4 de 10 bani. Câți bani ai?",
+   "90 de bani",
+   [
+    "100 de bani",
+    "5 bani",
+    "85 de bani"
+   ],
+   "Adunăm: 50 + 40 = 90 de bani.",
+   "🪙"
+  ],
+  [
+   "O acadea costă 6 lei și 80 de bani. Plătești cu 7 lei. Câți bani primești rest?",
+   "20 de bani",
+   [
+    "30 de bani",
+    "10 bani",
+    "80 de bani"
+   ],
+   "De la 6 lei și 80 de bani până la 7 lei mai sunt 20 de bani.",
+   "🍭"
+  ],
+  [
+   "Un covrig costă 2 lei și 30 de bani. Plătești cu 3 lei. Câți bani primești rest?",
+   "70 de bani",
+   [
+    "80 de bani",
+    "30 de bani",
+    "60 de bani"
+   ],
+   "De la 2 lei și 30 de bani până la 3 lei mai sunt 70 de bani.",
+   "🥨"
+  ],
+  [
+   "Un pix costă 1 leu și 30 de bani. Plătești cu 2 lei. Câți bani primești rest?",
+   "70 de bani",
+   [
+    "80 de bani",
+    "60 de bani",
+    "30 de bani"
+   ],
+   "De la 1 leu și 30 de bani până la 2 lei mai sunt 70 de bani.",
+   "🖊️"
+  ],
+  [
+   "O gumă de șters costă 1 leu și 30 de bani. Plătești cu 2 lei. Câți bani primești rest?",
+   "70 de bani",
+   [
+    "80 de bani",
+    "30 de bani",
+    "60 de bani"
+   ],
+   "De la 1 leu și 30 de bani până la 2 lei mai sunt 70 de bani.",
+   "🧽"
+  ],
+  [
+   "Un suc costă 5 lei și 80 de bani. Plătești cu 6 lei. Câți bani primești rest?",
+   "20 de bani",
+   [
+    "80 de bani",
+    "30 de bani",
+    "10 bani"
+   ],
+   "De la 5 lei și 80 de bani până la 6 lei mai sunt 20 de bani.",
+   "🧃"
+  ],
+  [
+   "Un creion costă 5 lei și 60 de bani. Plătești cu 6 lei. Câți bani primești rest?",
+   "40 de bani",
+   [
+    "50 de bani",
+    "30 de bani",
+    "60 de bani"
+   ],
+   "De la 5 lei și 60 de bani până la 6 lei mai sunt 40 de bani.",
+   "✏️"
+  ],
+  [
+   "Un caiet costă 1 leu și 60 de bani. Plătești cu 2 lei. Câți bani primești rest?",
+   "40 de bani",
+   [
+    "30 de bani",
+    "50 de bani",
+    "60 de bani"
+   ],
+   "De la 1 leu și 60 de bani până la 2 lei mai sunt 40 de bani.",
+   "📒"
+  ],
+  [
+   "O banană costă 1 leu și 90 de bani. Plătești cu 2 lei. Câți bani primești rest?",
+   "10 bani",
+   [
+    "90 de bani",
+    "20 de bani",
+    "190 de bani"
+   ],
+   "De la 1 leu și 90 de bani până la 2 lei mai sunt 10 bani.",
+   "🍌"
+  ],
+  [
+   "Un corn costă 3 lei și 30 de bani. Plătești cu 4 lei. Câți bani primești rest?",
+   "70 de bani",
+   [
+    "80 de bani",
+    "30 de bani",
+    "60 de bani"
+   ],
+   "De la 3 lei și 30 de bani până la 4 lei mai sunt 70 de bani.",
+   "🥐"
+  ],
+  [
+   "O apă plată costă 3 lei și 20 de bani. Plătești cu 4 lei. Câți bani primești rest?",
+   "80 de bani",
+   [
+    "90 de bani",
+    "20 de bani",
+    "70 de bani"
+   ],
+   "De la 3 lei și 20 de bani până la 4 lei mai sunt 80 de bani.",
+   "💧"
+  ],
+  [
+   "Ai o monedă de 1 euro, una de 50 de eurocenți și una de 50 de eurocenți. Câți bani ai?",
+   "2 euro",
+   [
+    "1 euro și 90 de eurocenți",
+    "2 euro și 10 eurocenți",
+    "1 euro și 50 de eurocenți"
+   ],
+   "1 euro + 50 + 50 eurocenți.",
+   "💶"
+  ],
+  [
+   "Ai o monedă de 2 euro, una de 20 de eurocenți și una de 10 eurocenți. Câți bani ai?",
+   "2 euro și 30 de eurocenți",
+   [
+    "2 euro și 20 de eurocenți",
+    "2 euro și 40 de eurocenți",
+    "3 euro și 30 de eurocenți"
+   ],
+   "2 euro + 20 + 10 eurocenți.",
+   "💶"
+  ],
+  [
+   "Ai o monedă de 1 euro, una de 20 de eurocenți și una de 20 de eurocenți. Câți bani ai?",
+   "1 euro și 40 de eurocenți",
+   [
+    "1 euro și 20 de eurocenți",
+    "1 euro și 30 de eurocenți",
+    "1 euro și 50 de eurocenți"
+   ],
+   "1 euro + 20 + 20 eurocenți.",
+   "💶"
+  ],
+  [
+   "Ai o monedă de 2 euro, una de 50 de eurocenți și una de 20 de eurocenți. Câți bani ai?",
+   "2 euro și 70 de eurocenți",
+   [
+    "2 euro și 60 de eurocenți",
+    "2 euro și 80 de eurocenți",
+    "2 euro și 50 de eurocenți"
+   ],
+   "2 euro + 50 + 20 eurocenți.",
+   "💶"
+  ],
+  [
+   "Ai o monedă de 1 euro, una de 10 eurocenți și una de 5 eurocenți. Câți bani ai?",
+   "1 euro și 15 eurocenți",
+   [
+    "1 euro și 10 eurocenți",
+    "1 euro și 25 de eurocenți",
+    "1 euro și 5 eurocenți"
+   ],
+   "1 euro + 10 + 5 eurocenți.",
+   "💶"
+  ],
+  [
+   "Ai o monedă de 2 euro, una de 50 de eurocenți și una de 50 de eurocenți. Câți bani ai?",
+   "3 euro",
+   [
+    "3 euro și 10 eurocenți",
+    "2 euro și 50 de eurocenți",
+    "2 euro și 90 de eurocenți"
+   ],
+   "2 euro + 50 + 50 eurocenți.",
+   "💶"
+  ],
+  [
+   "Ai o monedă de 1 euro, una de 50 de eurocenți și una de 20 de eurocenți. Câți bani ai?",
+   "1 euro și 70 de eurocenți",
+   [
+    "1 euro și 50 de eurocenți",
+    "1 euro și 80 de eurocenți",
+    "1 euro și 60 de eurocenți"
+   ],
+   "1 euro + 50 + 20 eurocenți.",
+   "💶"
+  ],
+  [
+   "Ai o monedă de 2 euro, una de 10 eurocenți și una de 10 eurocenți. Câți bani ai?",
+   "2 euro și 20 de eurocenți",
+   [
+    "2 euro și 10 eurocenți",
+    "2 euro și 30 de eurocenți",
+    "3 euro și 20 de eurocenți"
+   ],
+   "2 euro + 10 + 10 eurocenți.",
+   "💶"
+  ]
+ ],
+ "greu": [
+  [
+   "Ai 10 lei. Cumperi un caiet de 3 lei și un pix de 4 lei. Câți lei îți rămân?",
+   "3 lei",
+   [
+    "7 lei",
+    "6 lei",
+    "4 lei"
+   ],
+   "3 + 4 = 7 lei; 10 − 7 = 3 lei.",
+   "🛍️"
+  ],
+  [
+   "Ai 20 de lei. Cumperi o carte de 12 lei și un creion de 3 lei. Câți lei îți rămân?",
+   "5 lei",
+   [
+    "15 lei",
+    "8 lei",
+    "9 lei"
+   ],
+   "12 + 3 = 15; 20 − 15 = 5 lei.",
+   "📚"
+  ],
+  [
+   "Ai 50 de lei. Cumperi un ghiozdan mic de 35 de lei și un penar de 9 lei. Câți lei îți rămân?",
+   "6 lei",
+   [
+    "15 lei",
+    "44 de lei",
+    "16 lei"
+   ],
+   "35 + 9 = 44; 50 − 44 = 6 lei.",
+   "🎒"
+  ],
+  [
+   "Ce monede dai pentru 65 de bani, folosind cât mai puține?",
+   "50, 10 și 5 bani",
+   [
+    "50, 5, 5 și 5 bani",
+    "10 bani de 6 ori și 5 bani",
+    "50 și 15 bani"
+   ],
+   "50 + 10 + 5 = 65, doar 3 monede.",
+   "🪙"
+  ],
+  [
+   "Ce monede dai pentru 1 euro și 20 de eurocenți, folosind cât mai puține?",
+   "1 euro și 20 de eurocenți",
+   [
+    "1 euro, 10 și 10 eurocenți",
+    "50, 50, 10 și 10 eurocenți",
+    "2 euro"
+   ],
+   "O monedă de 1 euro și una de 20 de eurocenți: doar 2.",
+   "💶"
+  ],
+  [
+   "Ce sumă se poate plăti exact cu o monedă de 50 de bani și două de 10 bani?",
+   "70 de bani",
+   [
+    "60 de bani",
+    "52 de bani",
+    "80 de bani"
+   ],
+   "50 + 10 + 10 = 70 de bani.",
+   "🪙"
+  ],
+  [
+   "Ioana are 3 monede de 50 de bani. Cât are în lei și bani?",
+   "1 leu și 50 de bani",
+   [
+    "1 leu și 5 bani",
+    "3 lei și 50 de bani",
+    "150 de lei"
+   ],
+   "3 × 50 = 150 de bani = 1 leu și 50 de bani.",
+   "🪙"
+  ],
+  [
+   "Andrei are 250 de bani. Cum se mai scrie suma?",
+   "2 lei și 50 de bani",
+   [
+    "25 de lei",
+    "2 lei și 5 bani",
+    "250 de lei"
+   ],
+   "200 de bani = 2 lei; mai rămân 50 de bani.",
+   "🪙"
+  ],
+  [
+   "Care sumă este egală cu 3 euro?",
+   "300 de eurocenți",
+   [
+    "30 de eurocenți",
+    "3 eurocenți",
+    "3000 de eurocenți"
+   ],
+   "3 × 100 = 300 de eurocenți.",
+   "💶"
+  ],
+  [
+   "O înghețată costă 2 euro și 50 de eurocenți. Plătești cu 5 euro. Ce rest primești?",
+   "2 euro și 50 de eurocenți",
+   [
+    "3 euro și 50 de eurocenți",
+    "2 euro",
+    "3 euro"
+   ],
+   "2 euro și 50 + 50 de eurocenți = 3 euro; încă 2 euro: 5.",
+   "🍦"
+  ],
+  [
+   "Un bilet la muzeu costă 8 lei. Câți lei costă biletele pentru 4 copii?",
+   "32 de lei",
+   [
+    "12 lei",
+    "24 de lei",
+    "36 de lei"
+   ],
+   "4 × 8 = 32 de lei.",
+   "🏛️"
+  ],
+  [
+   "5 caiete costă 20 de lei. Cât costă un caiet?",
+   "4 lei",
+   [
+    "15 lei",
+    "25 de lei",
+    "5 lei"
+   ],
+   "20 : 5 = 4 lei.",
+   "📒"
+  ],
+  [
+   "Mama împarte 30 de lei în mod egal la 3 copii. Câți lei primește fiecare?",
+   "10 lei",
+   [
+    "27 de lei",
+    "33 de lei",
+    "15 lei"
+   ],
+   "30 : 3 = 10 lei.",
+   "👨‍👩‍👧‍👦"
+  ],
+  [
+   "Matei pune în pușculiță câte 5 lei pe săptămână. Câți lei are după 6 săptămâni?",
+   "30 de lei",
+   [
+    "11 lei",
+    "35 de lei",
+    "25 de lei"
+   ],
+   "6 × 5 = 30 de lei.",
+   "🐷"
+  ],
+  [
+   "Ce rest primești dacă dai 1 leu pentru o gumă de 35 de bani?",
+   "65 de bani",
+   [
+    "75 de bani",
+    "35 de bani",
+    "55 de bani"
+   ],
+   "100 − 35 = 65 de bani.",
+   "🧽"
+  ],
+  [
+   "Ce rest primești dacă dai 1 euro pentru o cartolină de 45 de eurocenți?",
+   "55 de eurocenți",
+   [
+    "65 de eurocenți",
+    "45 de eurocenți",
+    "50 de eurocenți"
+   ],
+   "100 − 45 = 55 de eurocenți.",
+   "💌"
+  ],
+  [
+   "Adevărat sau fals? 4 monede de 20 de eurocenți fac un euro.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "4 × 20 = 80 de eurocenți; trebuie 5 monede.",
+   "💶"
+  ],
+  [
+   "Un caiet costă 2 lei. Cumperi 2 caiete și plătești cu 10 lei. Ce rest primești?",
+   "6 lei",
+   [
+    "8 lei",
+    "4 lei",
+    "5 lei"
+   ],
+   "2 × 2 = 4 lei; 10 − 4 = 6 lei.",
+   "📒"
+  ],
+  [
+   "Un pix costă 6 lei. Cumperi 2 pixuri și plătești cu 20 de lei. Ce rest primești?",
+   "8 lei",
+   [
+    "14 lei",
+    "7 lei",
+    "12 lei"
+   ],
+   "2 × 6 = 12 lei; 20 − 12 = 8 lei.",
+   "🖊️"
+  ],
+  [
+   "Un creion costă 9 lei. Cumperi 3 creioane și plătești cu 50 de lei. Ce rest primești?",
+   "23 de lei",
+   [
+    "32 de lei",
+    "27 de lei",
+    "41 de lei"
+   ],
+   "3 × 9 = 27 de lei; 50 − 27 = 23 de lei.",
+   "✏️"
+  ],
+  [
+   "Un suc costă 3 lei. Cumperi 2 sucuri și plătești cu 10 lei. Ce rest primești?",
+   "4 lei",
+   [
+    "3 lei",
+    "6 lei",
+    "7 lei"
+   ],
+   "2 × 3 = 6 lei; 10 − 6 = 4 lei.",
+   "🧃"
+  ],
+  [
+   "Un covrig costă 4 lei. Cumperi 3 covrigi și plătești cu 20 de lei. Ce rest primești?",
+   "8 lei",
+   [
+    "7 lei",
+    "12 lei",
+    "16 lei"
+   ],
+   "3 × 4 = 12 lei; 20 − 12 = 8 lei.",
+   "🥨"
+  ],
+  [
+   "Un măr costă 7 lei. Cumperi 4 mere și plătești cu 50 de lei. Ce rest primești?",
+   "22 de lei",
+   [
+    "29 de lei",
+    "43 de lei",
+    "28 de lei"
+   ],
+   "4 × 7 = 28 de lei; 50 − 28 = 22 de lei.",
+   "🍎"
+  ],
+  [
+   "O carte de colorat costă 2 lei. Cumperi 2 cărți de colorat și plătești cu 10 lei. Ce rest primești?",
+   "6 lei",
+   [
+    "5 lei",
+    "8 lei",
+    "4 lei"
+   ],
+   "2 × 2 = 4 lei; 10 − 4 = 6 lei.",
+   "📕"
+  ],
+  [
+   "O acadea costă 8 lei. Cumperi 3 acadele și plătești cu 50 de lei. Ce rest primești?",
+   "26 de lei",
+   [
+    "24 de lei",
+    "34 de lei",
+    "42 de lei"
+   ],
+   "3 × 8 = 24 de lei; 50 − 24 = 26 de lei.",
+   "🍭"
+  ],
+  [
+   "O acadea costă 4 lei și 50 de bani. Cât costă 2 bucăți?",
+   "9 lei",
+   [
+    "8 lei",
+    "10 lei",
+    "8 lei și 50 de bani"
+   ],
+   "4 lei și 50 de bani + 4 lei și 50 de bani = 9 lei.",
+   "🍭"
+  ],
+  [
+   "Un covrig costă 4 lei și 50 de bani. Cât costă 2 bucăți?",
+   "9 lei",
+   [
+    "8 lei și 50 de bani",
+    "10 lei",
+    "8 lei"
+   ],
+   "4 lei și 50 de bani + 4 lei și 50 de bani = 9 lei.",
+   "🥨"
+  ],
+  [
+   "Un pix costă 2 lei și 50 de bani. Cât costă 2 bucăți?",
+   "5 lei",
+   [
+    "6 lei",
+    "4 lei",
+    "4 lei și 50 de bani"
+   ],
+   "2 lei și 50 de bani + 2 lei și 50 de bani = 5 lei.",
+   "🖊️"
+  ],
+  [
+   "O gumă de șters costă 1 leu și 50 de bani. Cât costă 2 bucăți?",
+   "3 lei",
+   [
+    "2 lei și 50 de bani",
+    "2 lei",
+    "4 lei"
+   ],
+   "1 leu și 50 de bani + 1 leu și 50 de bani = 3 lei.",
+   "🧽"
+  ],
+  [
+   "Un suc costă 2 lei și 50 de bani. Cât costă 2 bucăți?",
+   "5 lei",
+   [
+    "4 lei și 50 de bani",
+    "4 lei",
+    "6 lei"
+   ],
+   "2 lei și 50 de bani + 2 lei și 50 de bani = 5 lei.",
+   "🧃"
+  ],
+  [
+   "Un creion costă 4 lei și 50 de bani. Cât costă 2 bucăți?",
+   "9 lei",
+   [
+    "8 lei",
+    "10 lei",
+    "8 lei și 50 de bani"
+   ],
+   "4 lei și 50 de bani + 4 lei și 50 de bani = 9 lei.",
+   "✏️"
+  ],
+  [
+   "Un caiet costă 2 lei și 50 de bani. Cât costă 2 bucăți?",
+   "5 lei",
+   [
+    "4 lei",
+    "4 lei și 50 de bani",
+    "6 lei"
+   ],
+   "2 lei și 50 de bani + 2 lei și 50 de bani = 5 lei.",
+   "📒"
+  ],
+  [
+   "O banană costă 2 lei și 50 de bani. Cât costă 2 bucăți?",
+   "5 lei",
+   [
+    "4 lei și 50 de bani",
+    "4 lei",
+    "6 lei"
+   ],
+   "2 lei și 50 de bani + 2 lei și 50 de bani = 5 lei.",
+   "🍌"
+  ],
+  [
+   "Tudor are 3 lei și 70 de bani. O carte costă 5 lei. Câți bani îi mai trebuie?",
+   "1 leu și 30 de bani",
+   [
+    "30 de bani",
+    "1 leu și 20 de bani",
+    "1 leu și 40 de bani"
+   ],
+   "De la 3 lei și 70 de bani până la 5 lei mai trebuie 1 leu și 30 de bani.",
+   "📚"
+  ],
+  [
+   "Radu are 3 lei și 70 de bani. O carte costă 4 lei. Câți bani îi mai trebuie?",
+   "30 de bani",
+   [
+    "20 de bani",
+    "40 de bani",
+    "1 leu și 30 de bani"
+   ],
+   "De la 3 lei și 70 de bani până la 4 lei mai trebuie 30 de bani.",
+   "📚"
+  ],
+  [
+   "Elena are 4 lei și 70 de bani. O carte costă 5 lei. Câți bani îi mai trebuie?",
+   "30 de bani",
+   [
+    "1 leu și 30 de bani",
+    "20 de bani",
+    "40 de bani"
+   ],
+   "De la 4 lei și 70 de bani până la 5 lei mai trebuie 30 de bani.",
+   "📚"
+  ],
+  [
+   "Tudor are 2 lei și 20 de bani. O carte costă 4 lei. Câți bani îi mai trebuie?",
+   "1 leu și 80 de bani",
+   [
+    "1 leu și 70 de bani",
+    "1 leu și 90 de bani",
+    "80 de bani"
+   ],
+   "De la 2 lei și 20 de bani până la 4 lei mai trebuie 1 leu și 80 de bani.",
+   "📚"
+  ],
+  [
+   "Mihai are 4 lei și 30 de bani. O carte costă 5 lei. Câți bani îi mai trebuie?",
+   "70 de bani",
+   [
+    "1 leu și 70 de bani",
+    "80 de bani",
+    "60 de bani"
+   ],
+   "De la 4 lei și 30 de bani până la 5 lei mai trebuie 70 de bani.",
+   "📚"
+  ],
+  [
+   "Radu are 3 lei și 70 de bani. O carte costă 5 lei. Câți bani îi mai trebuie?",
+   "1 leu și 30 de bani",
+   [
+    "1 leu și 40 de bani",
+    "1 leu și 20 de bani",
+    "30 de bani"
+   ],
+   "De la 3 lei și 70 de bani până la 5 lei mai trebuie 1 leu și 30 de bani.",
+   "📚"
+  ],
+  [
+   "Tudor are 4 lei și 20 de bani. O carte costă 5 lei. Câți bani îi mai trebuie?",
+   "80 de bani",
+   [
+    "1 leu și 80 de bani",
+    "90 de bani",
+    "70 de bani"
+   ],
+   "De la 4 lei și 20 de bani până la 5 lei mai trebuie 80 de bani.",
+   "📚"
+  ],
+  [
+   "Radu are 2 lei și 20 de bani. O carte costă 3 lei. Câți bani îi mai trebuie?",
+   "80 de bani",
+   [
+    "1 leu și 80 de bani",
+    "70 de bani",
+    "90 de bani"
+   ],
+   "De la 2 lei și 20 de bani până la 3 lei mai trebuie 80 de bani.",
+   "📚"
+  ],
+  [
+   "Radu are 1 leu și 20 de bani. O carte costă 2 lei. Câți bani îi mai trebuie?",
+   "80 de bani",
+   [
+    "70 de bani",
+    "1 leu și 80 de bani",
+    "90 de bani"
+   ],
+   "De la 1 leu și 20 de bani până la 2 lei mai trebuie 80 de bani.",
+   "📚"
+  ],
+  [
+   "Tudor are 4 lei și 60 de bani. O carte costă 6 lei. Câți bani îi mai trebuie?",
+   "1 leu și 40 de bani",
+   [
+    "1 leu și 50 de bani",
+    "1 leu și 30 de bani",
+    "40 de bani"
+   ],
+   "De la 4 lei și 60 de bani până la 6 lei mai trebuie 1 leu și 40 de bani.",
+   "📚"
+  ],
+  [
+   "Tudor are 4 lei și 30 de bani. O carte costă 6 lei. Câți bani îi mai trebuie?",
+   "1 leu și 70 de bani",
+   [
+    "70 de bani",
+    "1 leu și 60 de bani",
+    "1 leu și 80 de bani"
+   ],
+   "De la 4 lei și 30 de bani până la 6 lei mai trebuie 1 leu și 70 de bani.",
+   "📚"
+  ],
+  [
+   "Ai 120 de bani. Cum scriem suma în lei și bani?",
+   "1 leu și 20 de bani",
+   [
+    "1 leu și 2 bani",
+    "12 lei",
+    "2 lei și 20 de bani"
+   ],
+   "Fiecare 100 de bani fac un leu: 1 leu și 20 de bani.",
+   "🪙"
+  ],
+  [
+   "Ai 175 de bani. Cum scriem suma în lei și bani?",
+   "1 leu și 75 de bani",
+   [
+    "1 leu și 7 bani",
+    "2 lei și 75 de bani",
+    "17 lei"
+   ],
+   "Fiecare 100 de bani fac un leu: 1 leu și 75 de bani.",
+   "🪙"
+  ],
+  [
+   "Ai 210 bani. Cum scriem suma în lei și bani?",
+   "2 lei și 10 bani",
+   [
+    "2 lei și 1 ban",
+    "21 de lei",
+    "3 lei și 10 bani"
+   ],
+   "Fiecare 100 de bani fac un leu: 2 lei și 10 bani.",
+   "🪙"
+  ],
+  [
+   "Ai 340 de bani. Cum scriem suma în lei și bani?",
+   "3 lei și 40 de bani",
+   [
+    "4 lei și 40 de bani",
+    "3 lei și 4 bani",
+    "34 de lei"
+   ],
+   "Fiecare 100 de bani fac un leu: 3 lei și 40 de bani.",
+   "🪙"
+  ],
+  [
+   "Ai 405 bani. Cum scriem suma în lei și bani?",
+   "4 lei și 5 bani",
+   [
+    "40 de lei",
+    "5 lei și 5 bani",
+    "4 lei și 1 ban"
+   ],
+   "Fiecare 100 de bani fac un leu: 4 lei și 5 bani.",
+   "🪙"
+  ],
+  [
+   "Ai 560 de bani. Cum scriem suma în lei și bani?",
+   "5 lei și 60 de bani",
+   [
+    "6 lei și 60 de bani",
+    "56 de lei",
+    "5 lei și 6 bani"
+   ],
+   "Fiecare 100 de bani fac un leu: 5 lei și 60 de bani.",
+   "🪙"
+  ],
+  [
+   "Ai 690 de bani. Cum scriem suma în lei și bani?",
+   "6 lei și 90 de bani",
+   [
+    "69 de lei",
+    "7 lei și 90 de bani",
+    "6 lei și 9 bani"
+   ],
+   "Fiecare 100 de bani fac un leu: 6 lei și 90 de bani.",
+   "🪙"
+  ],
+  [
+   "Ai 730 de bani. Cum scriem suma în lei și bani?",
+   "7 lei și 30 de bani",
+   [
+    "8 lei și 30 de bani",
+    "7 lei și 3 bani",
+    "73 de lei"
+   ],
+   "Fiecare 100 de bani fac un leu: 7 lei și 30 de bani.",
+   "🪙"
+  ],
+  [
+   "Câte monede de 50 de bani fac 3 lei?",
+   "6",
+   [
+    "9",
+    "5",
+    "300"
+   ],
+   "3 lei = 300 de bani; 300 : 50 = 6.",
+   "🪙"
+  ],
+  [
+   "Câte monede de 10 bani fac 2 lei?",
+   "20",
+   [
+    "200",
+    "22",
+    "19"
+   ],
+   "2 lei = 200 de bani; 200 : 10 = 20.",
+   "🪙"
+  ],
+  [
+   "Câte monede de 50 de bani fac 5 lei?",
+   "10",
+   [
+    "500",
+    "15",
+    "9"
+   ],
+   "5 lei = 500 de bani; 500 : 50 = 10.",
+   "🪙"
+  ],
+  [
+   "Câte monede de 10 bani fac 3 lei?",
+   "30",
+   [
+    "300",
+    "33",
+    "29"
+   ],
+   "3 lei = 300 de bani; 300 : 10 = 30.",
+   "🪙"
+  ],
+  [
+   "Câte monede de 5 bani fac 2 lei?",
+   "40",
+   [
+    "200",
+    "42",
+    "39"
+   ],
+   "2 lei = 200 de bani; 200 : 5 = 40.",
+   "🪙"
+  ],
+  [
+   "Câte monede de 50 de bani fac 4 lei?",
+   "8",
+   [
+    "7",
+    "400",
+    "12"
+   ],
+   "4 lei = 400 de bani; 400 : 50 = 8.",
+   "🪙"
+  ]
+ ]
+}

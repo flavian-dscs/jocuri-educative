@@ -1,0 +1,1658 @@
+{
+ "id": "0-romana-litere-tipar-consoane-2",
+ "titlu": "Litere de tipar (II): D, V, Z, B, F, G, H, J, X, K, Q, W, Y",
+ "clasa": 0,
+ "materie": "romana",
+ "usor": [
+  [
+   "Ce literă mică se potrivește cu D mare?",
+   "d",
+   [
+    "b",
+    "p"
+   ],
+   "D mare are sora mică d.",
+   "🔤"
+  ],
+  [
+   "Ce literă mare se potrivește cu d mic?",
+   "D",
+   [
+    "B",
+    "P"
+   ],
+   "d mic are sora mare D.",
+   "🔠"
+  ],
+  [
+   "Ce literă mică se potrivește cu V mare?",
+   "v",
+   [
+    "f",
+    "b"
+   ],
+   "V mare are sora mică v.",
+   "🔤"
+  ],
+  [
+   "Ce literă mare se potrivește cu v mic?",
+   "V",
+   [
+    "F",
+    "B"
+   ],
+   "v mic are sora mare V.",
+   "🔠"
+  ],
+  [
+   "Ce literă mică se potrivește cu Z mare?",
+   "z",
+   [
+    "s",
+    "j"
+   ],
+   "Z mare are sora mică z.",
+   "🔤"
+  ],
+  [
+   "Ce literă mare se potrivește cu z mic?",
+   "Z",
+   [
+    "S",
+    "J"
+   ],
+   "z mic are sora mare Z.",
+   "🔠"
+  ],
+  [
+   "Ce literă mică se potrivește cu B mare?",
+   "b",
+   [
+    "d",
+    "p"
+   ],
+   "B mare are sora mică b.",
+   "🔤"
+  ],
+  [
+   "Ce literă mare se potrivește cu b mic?",
+   "B",
+   [
+    "D",
+    "P"
+   ],
+   "b mic are sora mare B.",
+   "🔠"
+  ],
+  [
+   "Ce literă mică se potrivește cu F mare?",
+   "f",
+   [
+    "v",
+    "h"
+   ],
+   "F mare are sora mică f.",
+   "🔤"
+  ],
+  [
+   "Ce literă mare se potrivește cu f mic?",
+   "F",
+   [
+    "V",
+    "H"
+   ],
+   "f mic are sora mare F.",
+   "🔠"
+  ],
+  [
+   "Ce literă mică se potrivește cu G mare?",
+   "g",
+   [
+    "c",
+    "j"
+   ],
+   "G mare are sora mică g.",
+   "🔤"
+  ],
+  [
+   "Ce literă mare se potrivește cu g mic?",
+   "G",
+   [
+    "C",
+    "J"
+   ],
+   "g mic are sora mare G.",
+   "🔠"
+  ],
+  [
+   "Ce literă mică se potrivește cu H mare?",
+   "h",
+   [
+    "f",
+    "j"
+   ],
+   "H mare are sora mică h.",
+   "🔤"
+  ],
+  [
+   "Ce literă mare se potrivește cu h mic?",
+   "H",
+   [
+    "F",
+    "J"
+   ],
+   "h mic are sora mare H.",
+   "🔠"
+  ],
+  [
+   "Ce literă mică se potrivește cu J mare?",
+   "j",
+   [
+    "g",
+    "z"
+   ],
+   "J mare are sora mică j.",
+   "🔤"
+  ],
+  [
+   "Ce literă mare se potrivește cu j mic?",
+   "J",
+   [
+    "G",
+    "Z"
+   ],
+   "j mic are sora mare J.",
+   "🔠"
+  ],
+  [
+   "🐬 Cu ce literă începe cuvântul „delfin”?",
+   "D",
+   [
+    "B",
+    "P"
+   ],
+   "Spune rar: delfin începe cu D.",
+   "🐬"
+  ],
+  [
+   "🎃 Cu ce literă începe cuvântul „dovleac”?",
+   "D",
+   [
+    "B",
+    "P"
+   ],
+   "Spune rar: dovleac începe cu D.",
+   "🎃"
+  ],
+  [
+   "🦕 Cu ce literă începe cuvântul „dinozaur”?",
+   "D",
+   [
+    "B",
+    "P"
+   ],
+   "Spune rar: dinozaur începe cu D.",
+   "🦕"
+  ],
+  [
+   "☝️ Cu ce literă începe cuvântul „deget”?",
+   "D",
+   [
+    "B",
+    "P"
+   ],
+   "Spune rar: deget începe cu D.",
+   "☝️"
+  ],
+  [
+   "🦊 Cu ce literă începe cuvântul „vulpe”?",
+   "V",
+   [
+    "F",
+    "B"
+   ],
+   "Spune rar: vulpe începe cu V.",
+   "🦊"
+  ],
+  [
+   "🐄 Cu ce literă începe cuvântul „vacă”?",
+   "V",
+   [
+    "F",
+    "B"
+   ],
+   "Spune rar: vacă începe cu V.",
+   "🐄"
+  ],
+  [
+   "🎻 Cu ce literă începe cuvântul „vioară”?",
+   "V",
+   [
+    "F",
+    "B"
+   ],
+   "Spune rar: vioară începe cu V.",
+   "🎻"
+  ],
+  [
+   "🦅 Cu ce literă începe cuvântul „vultur”?",
+   "V",
+   [
+    "F",
+    "B"
+   ],
+   "Spune rar: vultur începe cu V.",
+   "🦅"
+  ],
+  [
+   "🦓 Cu ce literă începe cuvântul „zebră”?",
+   "Z",
+   [
+    "S",
+    "J"
+   ],
+   "Spune rar: zebră începe cu Z.",
+   "🦓"
+  ],
+  [
+   "🪁 Cu ce literă începe cuvântul „zmeu”?",
+   "Z",
+   [
+    "S",
+    "J"
+   ],
+   "Spune rar: zmeu începe cu Z.",
+   "🪁"
+  ],
+  [
+   "🎲 Cu ce literă începe cuvântul „zar”?",
+   "Z",
+   [
+    "S",
+    "J"
+   ],
+   "Spune rar: zar începe cu Z.",
+   "🎲"
+  ],
+  [
+   "🧚 Cu ce literă începe cuvântul „zână”?",
+   "Z",
+   [
+    "S",
+    "J"
+   ],
+   "Spune rar: zână începe cu Z.",
+   "🧚"
+  ],
+  [
+   "🎈 Cu ce literă începe cuvântul „balon”?",
+   "B",
+   [
+    "D",
+    "P"
+   ],
+   "Spune rar: balon începe cu B.",
+   "🎈"
+  ],
+  [
+   "🍌 Cu ce literă începe cuvântul „banană”?",
+   "B",
+   [
+    "D",
+    "P"
+   ],
+   "Spune rar: banană începe cu B.",
+   "🍌"
+  ],
+  [
+   "🚲 Cu ce literă începe cuvântul „bicicletă”?",
+   "B",
+   [
+    "D",
+    "P"
+   ],
+   "Spune rar: bicicletă începe cu B.",
+   "🚲"
+  ],
+  [
+   "🐸 Cu ce literă începe cuvântul „broască”?",
+   "B",
+   [
+    "D",
+    "P"
+   ],
+   "Spune rar: broască începe cu B.",
+   "🐸"
+  ],
+  [
+   "🦋 Cu ce literă începe cuvântul „fluture”?",
+   "F",
+   [
+    "V",
+    "H"
+   ],
+   "Spune rar: fluture începe cu F.",
+   "🦋"
+  ],
+  [
+   "🌸 Cu ce literă începe cuvântul „floare”?",
+   "F",
+   [
+    "V",
+    "H"
+   ],
+   "Spune rar: floare începe cu F.",
+   "🌸"
+  ],
+  [
+   "🔥 Cu ce literă începe cuvântul „foc”?",
+   "F",
+   [
+    "V",
+    "H"
+   ],
+   "Spune rar: foc începe cu F.",
+   "🔥"
+  ],
+  [
+   "🍴 Cu ce literă începe cuvântul „furculiță”?",
+   "F",
+   [
+    "V",
+    "H"
+   ],
+   "Spune rar: furculiță începe cu F.",
+   "🍴"
+  ],
+  [
+   "🍩 Cu ce literă începe cuvântul „gogoașă”?",
+   "G",
+   [
+    "C",
+    "J"
+   ],
+   "Spune rar: gogoașă începe cu G.",
+   "🍩"
+  ],
+  [
+   "🪿 Cu ce literă începe cuvântul „gâscă”?",
+   "G",
+   [
+    "C",
+    "J"
+   ],
+   "Spune rar: gâscă începe cu G.",
+   "🪿"
+  ],
+  [
+   "👄 Cu ce literă începe cuvântul „gură”?",
+   "G",
+   [
+    "C",
+    "J"
+   ],
+   "Spune rar: gură începe cu G.",
+   "👄"
+  ],
+  [
+   "🚧 Cu ce literă începe cuvântul „gard”?",
+   "G",
+   [
+    "C",
+    "J"
+   ],
+   "Spune rar: gard începe cu G.",
+   "🚧"
+  ],
+  [
+   "🗺️ Cu ce literă începe cuvântul „hartă”?",
+   "H",
+   [
+    "F",
+    "J"
+   ],
+   "Spune rar: hartă începe cu H.",
+   "🗺️"
+  ],
+  [
+   "🦛 Cu ce literă începe cuvântul „hipopotam”?",
+   "H",
+   [
+    "F",
+    "J"
+   ],
+   "Spune rar: hipopotam începe cu H.",
+   "🦛"
+  ],
+  [
+   "🧥 Cu ce literă începe cuvântul „haină”?",
+   "H",
+   [
+    "F",
+    "J"
+   ],
+   "Spune rar: haină începe cu H.",
+   "🧥"
+  ],
+  [
+   "🐹 Cu ce literă începe cuvântul „hamster”?",
+   "H",
+   [
+    "F",
+    "J"
+   ],
+   "Spune rar: hamster începe cu H.",
+   "🐹"
+  ],
+  [
+   "🧸 Cu ce literă începe cuvântul „jucărie”?",
+   "J",
+   [
+    "G",
+    "Z"
+   ],
+   "Spune rar: jucărie începe cu J.",
+   "🧸"
+  ],
+  [
+   "🎲 Cu ce literă începe cuvântul „joc”?",
+   "J",
+   [
+    "G",
+    "Z"
+   ],
+   "Spune rar: joc începe cu J.",
+   "🎲"
+  ],
+  [
+   "🧥 Cu ce literă începe cuvântul „jachetă”?",
+   "J",
+   [
+    "G",
+    "Z"
+   ],
+   "Spune rar: jachetă începe cu J.",
+   "🧥"
+  ],
+  [
+   "🍬 Cu ce literă începe cuvântul „jeleu”?",
+   "J",
+   [
+    "G",
+    "Z"
+   ],
+   "Spune rar: jeleu începe cu J.",
+   "🍬"
+  ],
+  [
+   "🐨 Cu ce literă începe cuvântul „koala”?",
+   "K",
+   [
+    "C",
+    "Q"
+   ],
+   "Koala se scrie cu K.",
+   "🐨"
+  ],
+  [
+   "🪀 Cu ce literă începe cuvântul „yo-yo”?",
+   "Y",
+   [
+    "I",
+    "J"
+   ],
+   "Yo-yo se scrie cu Y.",
+   "🪀"
+  ],
+  [
+   "Ce literă e rară în cuvintele noastre?",
+   "W",
+   [
+    "M",
+    "A"
+   ],
+   "W apare rar, în cuvinte din alte limbi.",
+   "🔤"
+  ],
+  [
+   "Ce literă e rară în cuvintele noastre?",
+   "Q",
+   [
+    "P",
+    "D"
+   ],
+   "Q apare rar, în cuvinte din alte limbi.",
+   "🔤"
+  ],
+  [
+   "Literele b, d și p mic seamănă?",
+   "da",
+   [
+    "nu"
+   ],
+   "Seamănă, dar burtica stă în altă parte.",
+   "👀"
+  ],
+  [
+   "Ce literă mică are codița în jos?",
+   "p",
+   [
+    "b",
+    "d"
+   ],
+   "p are codița în jos, sub rând.",
+   "🔡"
+  ],
+  [
+   "Am învățat toate literele de tipar?",
+   "da",
+   [
+    "nu"
+   ],
+   "Acum le cunoaștem pe toate!",
+   "⭐"
+  ]
+ ],
+ "normal": [
+  [
+   "🚪 Cu ce sunet începe „dulap”?",
+   "d",
+   [
+    "b",
+    "p"
+   ],
+   "dulap începe cu sunetul d.",
+   "🚪"
+  ],
+  [
+   "🦷 Cu ce sunet începe „dinte”?",
+   "d",
+   [
+    "b",
+    "p"
+   ],
+   "dinte începe cu sunetul d.",
+   "🦷"
+  ],
+  [
+   "🚢 Cu ce sunet începe „vapor”?",
+   "v",
+   [
+    "f",
+    "b"
+   ],
+   "vapor începe cu sunetul v.",
+   "🚢"
+  ],
+  [
+   "🚃 Cu ce sunet începe „vagon”?",
+   "v",
+   [
+    "f",
+    "b"
+   ],
+   "vagon începe cu sunetul v.",
+   "🚃"
+  ],
+  [
+   "❄️ Cu ce sunet începe „zăpadă”?",
+   "z",
+   [
+    "s",
+    "j"
+   ],
+   "zăpadă începe cu sunetul z.",
+   "❄️"
+  ],
+  [
+   "🧱 Cu ce sunet începe „zid”?",
+   "z",
+   [
+    "s",
+    "j"
+   ],
+   "zid începe cu sunetul z.",
+   "🧱"
+  ],
+  [
+   "👵 Cu ce sunet începe „bunică”?",
+   "b",
+   [
+    "d",
+    "p"
+   ],
+   "bunică începe cu sunetul b.",
+   "👵"
+  ],
+  [
+   "🎄 Cu ce sunet începe „brad”?",
+   "b",
+   [
+    "d",
+    "p"
+   ],
+   "brad începe cu sunetul b.",
+   "🎄"
+  ],
+  [
+   "🧣 Cu ce sunet începe „fular”?",
+   "f",
+   [
+    "v",
+    "h"
+   ],
+   "fular începe cu sunetul f.",
+   "🧣"
+  ],
+  [
+   "👧 Cu ce sunet începe „fată”?",
+   "f",
+   [
+    "v",
+    "h"
+   ],
+   "fată începe cu sunetul f.",
+   "👧"
+  ],
+  [
+   "🧽 Cu ce sunet începe „gumă”?",
+   "g",
+   [
+    "c",
+    "j"
+   ],
+   "gumă începe cu sunetul g.",
+   "🧽"
+  ],
+  [
+   "⚽ Cu ce sunet începe „gol”?",
+   "g",
+   [
+    "c",
+    "j"
+   ],
+   "gol începe cu sunetul g.",
+   "⚽"
+  ],
+  [
+   "🏝️ Cu ce sunet începe „hamac”?",
+   "h",
+   [
+    "f",
+    "j"
+   ],
+   "hamac începe cu sunetul h.",
+   "🏝️"
+  ],
+  [
+   "📄 Cu ce sunet începe „hârtie”?",
+   "h",
+   [
+    "f",
+    "j"
+   ],
+   "hârtie începe cu sunetul h.",
+   "📄"
+  ],
+  [
+   "🤹 Cu ce sunet începe „jongler”?",
+   "j",
+   [
+    "g",
+    "z"
+   ],
+   "jongler începe cu sunetul j.",
+   "🤹"
+  ],
+  [
+   "🔥 Cu ce sunet începe „jar”?",
+   "j",
+   [
+    "g",
+    "z"
+   ],
+   "jar începe cu sunetul j.",
+   "🔥"
+  ],
+  [
+   "Ce cuvânt începe cu sunetul d?",
+   "delfin",
+   [
+    "balon",
+    "pește"
+   ],
+   "delfin începe cu d.",
+   "🐬"
+  ],
+  [
+   "Ce cuvânt începe cu sunetul v?",
+   "vacă",
+   [
+    "foc",
+    "balon"
+   ],
+   "vacă începe cu v.",
+   "🐄"
+  ],
+  [
+   "Ce cuvânt începe cu sunetul z?",
+   "zebră",
+   [
+    "soare",
+    "jucărie"
+   ],
+   "zebră începe cu z.",
+   "🦓"
+  ],
+  [
+   "Ce cuvânt începe cu sunetul b?",
+   "banană",
+   [
+    "dovleac",
+    "pară"
+   ],
+   "banană începe cu b.",
+   "🍌"
+  ],
+  [
+   "Ce cuvânt începe cu sunetul f?",
+   "floare",
+   [
+    "vulpe",
+    "hartă"
+   ],
+   "floare începe cu f.",
+   "🌸"
+  ],
+  [
+   "Ce cuvânt începe cu sunetul g?",
+   "gâscă",
+   [
+    "cal",
+    "joc"
+   ],
+   "gâscă începe cu g.",
+   "🪿"
+  ],
+  [
+   "Ce cuvânt începe cu sunetul h?",
+   "hipopotam",
+   [
+    "fluture",
+    "jeleu"
+   ],
+   "hipopotam începe cu h.",
+   "🦛"
+  ],
+  [
+   "Ce cuvânt începe cu sunetul j?",
+   "jucărie",
+   [
+    "gogoașă",
+    "zar"
+   ],
+   "jucărie începe cu j.",
+   "🧸"
+  ],
+  [
+   "Cu ce literă scriem începutul numelui Dan?",
+   "D mare",
+   [
+    "d mic",
+    "B mare"
+   ],
+   "Numele încep cu literă mare.",
+   "🧒"
+  ],
+  [
+   "Cu ce literă scriem începutul numelui Victor?",
+   "V mare",
+   [
+    "v mic",
+    "F mare"
+   ],
+   "Numele încep cu literă mare.",
+   "🧒"
+  ],
+  [
+   "Cu ce literă scriem începutul numelui Zoe?",
+   "Z mare",
+   [
+    "z mic",
+    "S mare"
+   ],
+   "Numele încep cu literă mare.",
+   "🧒"
+  ],
+  [
+   "Cu ce literă scriem începutul numelui Bianca?",
+   "B mare",
+   [
+    "b mic",
+    "D mare"
+   ],
+   "Numele încep cu literă mare.",
+   "🧒"
+  ],
+  [
+   "Cu ce literă scriem începutul numelui Florin?",
+   "F mare",
+   [
+    "f mic",
+    "V mare"
+   ],
+   "Numele încep cu literă mare.",
+   "🧒"
+  ],
+  [
+   "Cu ce literă scriem începutul numelui Gabi?",
+   "G mare",
+   [
+    "g mic",
+    "C mare"
+   ],
+   "Numele încep cu literă mare.",
+   "🧒"
+  ],
+  [
+   "Cu ce literă scriem începutul numelui Horia?",
+   "H mare",
+   [
+    "h mic",
+    "F mare"
+   ],
+   "Numele încep cu literă mare.",
+   "🧒"
+  ],
+  [
+   "Cu ce literă scriem începutul numelui Jana?",
+   "J mare",
+   [
+    "j mic",
+    "G mare"
+   ],
+   "Numele încep cu literă mare.",
+   "🧒"
+  ],
+  [
+   "🦉 Cu ce sunet începe „bufniță”?",
+   "b",
+   [
+    "d",
+    "p"
+   ],
+   "Bufniță începe cu b.",
+   "🦉"
+  ],
+  [
+   "🍬 Cu ce sunet începe „bomboană”?",
+   "b",
+   [
+    "p",
+    "d"
+   ],
+   "Bomboană începe cu b.",
+   "🍬"
+  ],
+  [
+   "🍓 Cu ce sunet începe „fragă”?",
+   "f",
+   [
+    "v",
+    "h"
+   ],
+   "Fragă începe cu f.",
+   "🍓"
+  ],
+  [
+   "🐔 Cu ce sunet începe „găină”?",
+   "g",
+   [
+    "c",
+    "j"
+   ],
+   "Găină începe cu g.",
+   "🐔"
+  ],
+  [
+   "🐉 Cu ce sunet începe „dragon”?",
+   "d",
+   [
+    "b",
+    "t"
+   ],
+   "Dragon începe cu d.",
+   "🐉"
+  ],
+  [
+   "🪱 Cu ce sunet începe „vierme”?",
+   "v",
+   [
+    "f",
+    "b"
+   ],
+   "Vierme începe cu v.",
+   "🪱"
+  ],
+  [
+   "😊 Cu ce sunet începe „zâmbet”?",
+   "z",
+   [
+    "s",
+    "j"
+   ],
+   "Zâmbet începe cu z.",
+   "😊"
+  ],
+  [
+   "⬇️ Cu ce sunet începe „jos”?",
+   "j",
+   [
+    "g",
+    "z"
+   ],
+   "Jos începe cu j.",
+   "⬇️"
+  ],
+  [
+   "🏨 Cu ce sunet începe „hotel”?",
+   "h",
+   [
+    "f",
+    "g"
+   ],
+   "Hotel începe cu h.",
+   "🏨"
+  ],
+  [
+   "⛲ Cu ce sunet începe „fântână”?",
+   "f",
+   [
+    "v",
+    "h"
+   ],
+   "Fântână începe cu f.",
+   "⛲"
+  ],
+  [
+   "Ce literă mică are burtica jos, în dreapta?",
+   "b",
+   [
+    "d",
+    "p"
+   ],
+   "b: bastonul sus, burtica jos în dreapta.",
+   "🔡"
+  ],
+  [
+   "Ce literă mică are burtica jos, în stânga?",
+   "d",
+   [
+    "b",
+    "p"
+   ],
+   "d: burtica jos în stânga, bastonul sus.",
+   "🔡"
+  ],
+  [
+   "Ce sunet se aude la început în „balon”: b sau p?",
+   "b",
+   [
+    "p",
+    "d"
+   ],
+   "Balon începe cu b.",
+   "🎈"
+  ],
+  [
+   "Ce sunet se aude la început în „delfin”: d sau b?",
+   "d",
+   [
+    "b",
+    "p"
+   ],
+   "Delfin începe cu d.",
+   "🐬"
+  ],
+  [
+   "Ce sunet se aude la început în „vulpe”: v sau f?",
+   "v",
+   [
+    "f",
+    "b"
+   ],
+   "Vulpe începe cu v.",
+   "🦊"
+  ],
+  [
+   "Ce sunet se aude la început în „foc”: f sau v?",
+   "f",
+   [
+    "v",
+    "h"
+   ],
+   "Foc începe cu f.",
+   "🔥"
+  ],
+  [
+   "Ce sunet se aude la început în „zar”: z sau s?",
+   "z",
+   [
+    "s",
+    "j"
+   ],
+   "Zar începe cu z.",
+   "🎲"
+  ],
+  [
+   "🥝 Cu ce literă începe „kiwi”?",
+   "K",
+   [
+    "C",
+    "Q"
+   ],
+   "Kiwi se scrie cu K.",
+   "🥝"
+  ],
+  [
+   "🎼 Cu ce literă începe „xilofon”?",
+   "X",
+   [
+    "C",
+    "S"
+   ],
+   "Xilofon se scrie cu X.",
+   "🎼"
+  ],
+  [
+   "De unde vin cuvintele cu K, Q, W, Y?",
+   "din alte limbi",
+   [
+    "din povești",
+    "de la animale"
+   ],
+   "Literele rare apar în cuvinte venite din alte limbi.",
+   "🌍"
+  ],
+  [
+   "Ce literă se aude ca c în „koala”?",
+   "K",
+   [
+    "G",
+    "H"
+   ],
+   "În koala, K se aude ca c.",
+   "🐨"
+  ],
+  [
+   "Ce literă rară găsim în „taxi”?",
+   "X",
+   [
+    "K",
+    "Y"
+   ],
+   "Taxi se scrie cu X.",
+   "🚕"
+  ],
+  [
+   "Ce literă rară găsim în „yo-yo”?",
+   "Y",
+   [
+    "W",
+    "Q"
+   ],
+   "Yo-yo se scrie cu Y.",
+   "🪀"
+  ]
+ ],
+ "greu": [
+  [
+   "🎄 Ce sunet auzi la sfârșit în „brad”?",
+   "d",
+   [
+    "b",
+    "t"
+   ],
+   "Spune rar brad: ultimul sunet e d.",
+   "🎄"
+  ],
+  [
+   "🧱 Ce sunet auzi la sfârșit în „zid”?",
+   "d",
+   [
+    "b",
+    "z"
+   ],
+   "Spune rar zid: ultimul sunet e d.",
+   "🧱"
+  ],
+  [
+   "🚧 Ce sunet auzi la sfârșit în „gard”?",
+   "d",
+   [
+    "g",
+    "b"
+   ],
+   "Spune rar gard: ultimul sunet e d.",
+   "🚧"
+  ],
+  [
+   "🚃 Ce sunet auzi la sfârșit în „vagon”?",
+   "n",
+   [
+    "v",
+    "g"
+   ],
+   "Spune rar vagon: ultimul sunet e n.",
+   "🚃"
+  ],
+  [
+   "🎲 Ce sunet auzi la sfârșit în „zar”?",
+   "r",
+   [
+    "z",
+    "l"
+   ],
+   "Spune rar zar: ultimul sunet e r.",
+   "🎲"
+  ],
+  [
+   "🔥 Ce sunet auzi la sfârșit în „foc”?",
+   "c",
+   [
+    "f",
+    "g"
+   ],
+   "Spune rar foc: ultimul sunet e c.",
+   "🔥"
+  ],
+  [
+   "🎲 Ce sunet auzi la sfârșit în „joc”?",
+   "c",
+   [
+    "j",
+    "g"
+   ],
+   "Spune rar joc: ultimul sunet e c.",
+   "🎲"
+  ],
+  [
+   "🏝️ Ce sunet auzi la sfârșit în „hamac”?",
+   "c",
+   [
+    "h",
+    "m"
+   ],
+   "Spune rar hamac: ultimul sunet e c.",
+   "🏝️"
+  ],
+  [
+   "🐬 Ce sunet auzi la sfârșit în „delfin”?",
+   "n",
+   [
+    "d",
+    "m"
+   ],
+   "Spune rar delfin: ultimul sunet e n.",
+   "🐬"
+  ],
+  [
+   "🔥 Ce sunet auzi la sfârșit în „jar”?",
+   "r",
+   [
+    "j",
+    "z"
+   ],
+   "Spune rar jar: ultimul sunet e r.",
+   "🔥"
+  ],
+  [
+   "Ce cuvânt NU începe cu sunetul b?",
+   "pom",
+   [
+    "balon",
+    "brad"
+   ],
+   "Pom începe cu p.",
+   "🌳"
+  ],
+  [
+   "Ce cuvânt NU începe cu sunetul d?",
+   "banană",
+   [
+    "deget",
+    "dinte"
+   ],
+   "Banană începe cu b.",
+   "🍌"
+  ],
+  [
+   "Ce cuvânt NU începe cu sunetul v?",
+   "fular",
+   [
+    "vacă",
+    "vapor"
+   ],
+   "Fular începe cu f.",
+   "🧣"
+  ],
+  [
+   "Ce cuvânt NU începe cu sunetul f?",
+   "vulpe",
+   [
+    "floare",
+    "foc"
+   ],
+   "Vulpe începe cu v.",
+   "🦊"
+  ],
+  [
+   "Ce cuvânt NU începe cu sunetul z?",
+   "soare",
+   [
+    "zebră",
+    "zmeu"
+   ],
+   "Soare începe cu s.",
+   "☀️"
+  ],
+  [
+   "Ce cuvânt NU începe cu sunetul j?",
+   "gogoașă",
+   [
+    "joc",
+    "jeleu"
+   ],
+   "Gogoașă începe cu g.",
+   "🍩"
+  ],
+  [
+   "Ce cuvânt NU începe cu sunetul h?",
+   "fată",
+   [
+    "hartă",
+    "haină"
+   ],
+   "Fată începe cu f.",
+   "👧"
+  ],
+  [
+   "Ce cuvânt NU începe cu sunetul g?",
+   "cal",
+   [
+    "gâscă",
+    "gură"
+   ],
+   "Cal începe cu c.",
+   "🐴"
+  ],
+  [
+   "Ce cuvânt începe ca „dovleac”?",
+   "dinozaur",
+   [
+    "balon",
+    "pom"
+   ],
+   "Dovleac și dinozaur încep cu d.",
+   "🦕"
+  ],
+  [
+   "Ce cuvânt începe ca „broască”?",
+   "bunică",
+   [
+    "deget",
+    "pară"
+   ],
+   "Broască și bunică încep cu b.",
+   "👵"
+  ],
+  [
+   "Ce cuvânt începe ca „vioară”?",
+   "vultur",
+   [
+    "fular",
+    "balon"
+   ],
+   "Vioară și vultur încep cu v.",
+   "🦅"
+  ],
+  [
+   "Ce cuvânt începe ca „zână”?",
+   "zăpadă",
+   [
+    "soare",
+    "jucărie"
+   ],
+   "Zână și zăpadă încep cu z.",
+   "❄️"
+  ],
+  [
+   "Ce cuvânt începe ca „fluture”?",
+   "furculiță",
+   [
+    "vulpe",
+    "hartă"
+   ],
+   "Fluture și furculiță încep cu f.",
+   "🍴"
+  ],
+  [
+   "Ce cuvânt începe ca „haină”?",
+   "hamster",
+   [
+    "fular",
+    "jachetă"
+   ],
+   "Haină și hamster încep cu h.",
+   "🐹"
+  ],
+  [
+   "Ce cuvânt începe ca „jeleu”?",
+   "jongler",
+   [
+    "gumă",
+    "zar"
+   ],
+   "Jeleu și jongler încep cu j.",
+   "🤹"
+  ],
+  [
+   "Ce cuvânt începe ca „gură”?",
+   "gumă",
+   [
+    "jar",
+    "cal"
+   ],
+   "Gură și gumă încep cu g.",
+   "🧽"
+  ],
+  [
+   "Ce două cuvinte încep cu același sunet?",
+   "balon și brad",
+   [
+    "balon și pom",
+    "deget și brad"
+   ],
+   "Balon și brad încep cu b.",
+   "🎈🎄"
+  ],
+  [
+   "Ce două cuvinte încep cu același sunet?",
+   "vacă și vapor",
+   [
+    "vacă și foc",
+    "fular și vapor"
+   ],
+   "Vacă și vapor încep cu v.",
+   "🐄🚢"
+  ],
+  [
+   "Ce două cuvinte încep cu același sunet?",
+   "deget și dinte",
+   [
+    "deget și balon",
+    "pom și dinte"
+   ],
+   "Deget și dinte încep cu d.",
+   "☝️🦷"
+  ],
+  [
+   "Întorci b ca în oglindă. Ce literă vezi?",
+   "d",
+   [
+    "p",
+    "b"
+   ],
+   "b în oglindă arată ca d.",
+   "🪞"
+  ],
+  [
+   "Litera d are burtica în stânga. Ce literă o are în dreapta?",
+   "b",
+   [
+    "p",
+    "d"
+   ],
+   "b are burtica în dreapta.",
+   "🔡"
+  ],
+  [
+   "Ce literă are bastonul sub rând și burtica sus?",
+   "p",
+   [
+    "b",
+    "d"
+   ],
+   "p are codița în jos.",
+   "🔡"
+  ],
+  [
+   "„Balon” se scrie cu b sau cu d?",
+   "b",
+   [
+    "d",
+    "p"
+   ],
+   "Se aude b: balon.",
+   "🎈"
+  ],
+  [
+   "„Deget” se scrie cu d sau cu b?",
+   "d",
+   [
+    "b",
+    "p"
+   ],
+   "Se aude d: deget.",
+   "☝️"
+  ],
+  [
+   "„Koala” se aude cu c. Cu ce literă se scrie?",
+   "K",
+   [
+    "C",
+    "G"
+   ],
+   "Koala vine din altă limbă și se scrie cu K.",
+   "🐨"
+  ],
+  [
+   "Care cuvânt are o literă rară?",
+   "kiwi",
+   [
+    "vacă",
+    "balon"
+   ],
+   "Kiwi se scrie cu K, literă rară.",
+   "🥝"
+  ],
+  [
+   "Care cuvânt are o literă rară?",
+   "taxi",
+   [
+    "zid",
+    "foc"
+   ],
+   "Taxi se scrie cu X, literă rară.",
+   "🚕"
+  ],
+  [
+   "Care literă NU e rară?",
+   "B",
+   [
+    "Q",
+    "W"
+   ],
+   "B apare în multe cuvinte: balon, brad.",
+   "🔤"
+  ],
+  [
+   "Care literă NU e rară?",
+   "F",
+   [
+    "X",
+    "Y"
+   ],
+   "F apare des: floare, foc.",
+   "🔤"
+  ],
+  [
+   "„Vulpe” și „fular” încep cu același sunet?",
+   "nu",
+   [
+    "da"
+   ],
+   "Vulpe începe cu v, fular cu f.",
+   "🦊"
+  ],
+  [
+   "„Gogoașă” și „gâscă” încep cu același sunet?",
+   "da",
+   [
+    "nu"
+   ],
+   "Amândouă încep cu g.",
+   "🍩🪿"
+  ],
+  [
+   "Cu ce sunet începe și se termină „bob”?",
+   "b",
+   [
+    "o",
+    "d"
+   ],
+   "B-o-b: b la început și la sfârșit.",
+   "🫘"
+  ],
+  [
+   "În „vacă”, ce sunet vine după v?",
+   "a",
+   [
+    "c",
+    "ă"
+   ],
+   "V-a-că: după v vine a.",
+   "🐄"
+  ],
+  [
+   "În „gură”, ce sunet vine după g?",
+   "u",
+   [
+    "r",
+    "ă"
+   ],
+   "G-u-ră: după g vine u.",
+   "👄"
+  ],
+  [
+   "🎃 Ce sunet auzi la sfârșit în „dovleac”?",
+   "c",
+   [
+    "d",
+    "v"
+   ],
+   "Dov-lea-c: ultimul sunet e c.",
+   "🎃"
+  ],
+  [
+   "🐹 Ce sunet auzi la sfârșit în „hamster”?",
+   "r",
+   [
+    "h",
+    "t"
+   ],
+   "Ham-ster: ultimul sunet e r.",
+   "🐹"
+  ],
+  [
+   "Ce animal începe cu sunetul h?",
+   "hipopotam",
+   [
+    "fluture",
+    "vulpe"
+   ],
+   "Hipopotam începe cu h.",
+   "🦛"
+  ],
+  [
+   "Ce animal începe cu sunetul z?",
+   "zebră",
+   [
+    "vulpe",
+    "delfin"
+   ],
+   "Zebră începe cu z.",
+   "🦓"
+  ],
+  [
+   "Ce animal începe cu sunetul d?",
+   "delfin",
+   [
+    "broască",
+    "vulpe"
+   ],
+   "Delfin începe cu d.",
+   "🐬"
+  ],
+  [
+   "Ce fruct începe cu sunetul b?",
+   "banană",
+   [
+    "pară",
+    "măr"
+   ],
+   "Banană începe cu b.",
+   "🍌"
+  ],
+  [
+   "Ce fruct începe cu sunetul f?",
+   "fragă",
+   [
+    "vișină",
+    "banană"
+   ],
+   "Fragă începe cu f.",
+   "🍓"
+  ],
+  [
+   "Ce instrument începe cu sunetul v?",
+   "vioară",
+   [
+    "fluier",
+    "tobă"
+   ],
+   "Vioară începe cu v.",
+   "🎻"
+  ],
+  [
+   "Cu ce sunet începe și se termină „dud”?",
+   "d",
+   [
+    "u",
+    "b"
+   ],
+   "D-u-d: d la început și la sfârșit.",
+   "🌳"
+  ],
+  [
+   "În „zebră”, ce sunet vine după z?",
+   "e",
+   [
+    "b",
+    "r"
+   ],
+   "Z-e-bră: după z vine e.",
+   "🦓"
+  ],
+  [
+   "În „foc”, ce sunet e la mijloc?",
+   "o",
+   [
+    "f",
+    "c"
+   ],
+   "F-o-c: la mijloc e o.",
+   "🔥"
+  ]
+ ]
+}

@@ -1,0 +1,1674 @@
+{
+ "id": "3-romana-substantivul",
+ "titlu": "Substantivul: cuvintele care numesc ființe, lucruri, fenomene",
+ "clasa": 3,
+ "materie": "romana",
+ "usor": [
+  [
+   "Care cuvânt este substantiv?",
+   "masă",
+   [
+    "aleargă",
+    "frumos",
+    "repede"
+   ],
+   "„Masă” denumește un lucru.",
+   "🪑"
+  ],
+  [
+   "Care cuvânt este substantiv?",
+   "floare",
+   [
+    "verde",
+    "cântă",
+    "încet"
+   ],
+   "„Floare” denumește o plantă.",
+   "🌸"
+  ],
+  [
+   "Care cuvânt este substantiv?",
+   "școală",
+   [
+    "învață",
+    "harnic",
+    "departe"
+   ],
+   "„Școală” denumește un lucru, o clădire.",
+   "🏫"
+  ],
+  [
+   "Care cuvânt este substantiv?",
+   "elev",
+   [
+    "scrie",
+    "harnic",
+    "devreme"
+   ],
+   "„Elev” denumește o ființă.",
+   "🧒"
+  ],
+  [
+   "Care cuvânt este substantiv?",
+   "pisică",
+   [
+    "toarce",
+    "pufoasă",
+    "liniștit"
+   ],
+   "„Pisică” denumește o ființă.",
+   "🐈"
+  ],
+  [
+   "Care cuvânt este substantiv?",
+   "minge",
+   [
+    "sare",
+    "rotundă",
+    "sus"
+   ],
+   "„Minge” denumește un lucru.",
+   "⚽"
+  ],
+  [
+   "Care cuvânt este substantiv?",
+   "ploaie",
+   [
+    "plouă",
+    "udă",
+    "rece"
+   ],
+   "„Ploaie” denumește un fenomen al naturii.",
+   "🌧️"
+  ],
+  [
+   "Care cuvânt este substantiv?",
+   "fluture",
+   [
+    "zboară",
+    "colorat",
+    "ușor"
+   ],
+   "„Fluture” denumește o ființă.",
+   "🦋"
+  ],
+  [
+   "Care este substantivul din „Vântul suflă tare.”?",
+   "vântul",
+   [
+    "suflă",
+    "tare",
+    "nu are substantiv"
+   ],
+   "„Vântul” e un fenomen al naturii.",
+   "🌬️"
+  ],
+  [
+   "Care este substantivul din „Ploaia udă câmpul.”?",
+   "ploaia",
+   [
+    "udă",
+    "nu are substantiv",
+    "udă câmpul"
+   ],
+   "„Ploaia” e substantiv (și „câmpul” este).",
+   "🌧️"
+  ],
+  [
+   "Ce denumește substantivul „vânt”?",
+   "un fenomen al naturii",
+   [
+    "o ființă",
+    "o acțiune",
+    "o însușire"
+   ],
+   "Vântul e un fenomen al naturii.",
+   "🌬️"
+  ],
+  [
+   "Ce denumește substantivul „copil”?",
+   "o ființă",
+   [
+    "un lucru",
+    "un fenomen",
+    "o acțiune"
+   ],
+   "Copilul e o ființă.",
+   "🧒"
+  ],
+  [
+   "Ce denumește substantivul „carte”?",
+   "un lucru",
+   [
+    "o ființă",
+    "un fenomen",
+    "o acțiune"
+   ],
+   "Cartea e un lucru.",
+   "📖"
+  ],
+  [
+   "Ce denumește substantivul „zăpadă”?",
+   "un fenomen al naturii",
+   [
+    "o ființă",
+    "un lucru din casă",
+    "o acțiune"
+   ],
+   "Zăpada vine din natură.",
+   "❄️"
+  ],
+  [
+   "Ce denumește substantivul „curcubeu”?",
+   "un fenomen al naturii",
+   [
+    "o ființă",
+    "un lucru din clasă",
+    "o însușire"
+   ],
+   "Curcubeul apare după ploaie.",
+   "🌈"
+  ],
+  [
+   "Ce denumește substantivul „bancă” (din clasă)?",
+   "un lucru",
+   [
+    "o ființă",
+    "un fenomen",
+    "o acțiune"
+   ],
+   "Banca e un lucru.",
+   "🪑"
+  ],
+  [
+   "Ce denumesc substantivele?",
+   "ființe, lucruri, fenomene",
+   [
+    "acțiuni și mișcări",
+    "însușiri și culori",
+    "doar oameni"
+   ],
+   "Substantivele sunt numele a tot ce ne înconjoară.",
+   "🌍"
+  ],
+  [
+   "Ce întrebare folosim ca să găsim un substantiv?",
+   "cine? sau ce?",
+   [
+    "ce face?",
+    "cum este?",
+    "unde merge?"
+   ],
+   "Cine citește? Ana. Ce citește? O carte.",
+   "❓"
+  ],
+  [
+   "Câte substantive sunt în „Copiii au mingi.”?",
+   "2",
+   [
+    "1",
+    "3",
+    "4"
+   ],
+   "Copiii, mingi.",
+   "🔢"
+  ],
+  [
+   "Câte substantive sunt în „Ana citește o carte în parc.”?",
+   "3",
+   [
+    "2",
+    "4",
+    "1"
+   ],
+   "Ana, carte, parc.",
+   "🔢"
+  ],
+  [
+   "Câte substantive sunt în „Pisica bea lapte.”?",
+   "2",
+   [
+    "1",
+    "3",
+    "0"
+   ],
+   "Pisica, lapte.",
+   "🐈"
+  ],
+  [
+   "Care cuvânt NU este substantiv?",
+   "cântă",
+   [
+    "cântec",
+    "cântăreț",
+    "pian"
+   ],
+   "„Cântă” arată o acțiune.",
+   "🎵"
+  ],
+  [
+   "Care cuvânt NU este substantiv?",
+   "verde",
+   [
+    "iarbă",
+    "frunză",
+    "pădure"
+   ],
+   "„Verde” arată cum este ceva.",
+   "🌿"
+  ],
+  [
+   "Care cuvânt NU este substantiv?",
+   "doarme",
+   [
+    "pat",
+    "pernă",
+    "somn"
+   ],
+   "„Doarme” arată o acțiune.",
+   "😴"
+  ],
+  [
+   "„Flori” este substantiv?",
+   "da",
+   [
+    "nu"
+   ],
+   "Substantivul poate numi și mai multe lucruri.",
+   "🌸"
+  ],
+  [
+   "„Aleargă” este substantiv?",
+   "nu",
+   [
+    "da"
+   ],
+   "„Aleargă” arată o acțiune.",
+   "🏃"
+  ],
+  [
+   "„Ninsoare” este substantiv?",
+   "da",
+   [
+    "nu"
+   ],
+   "Denumește un fenomen al naturii.",
+   "🌨️"
+  ],
+  [
+   "Care este o ființă?",
+   "câine",
+   [
+    "fulger",
+    "scaun",
+    "nor"
+   ],
+   "Câinele e o ființă.",
+   "🐕"
+  ],
+  [
+   "Care este un lucru?",
+   "creion",
+   [
+    "iepure",
+    "tunet",
+    "copil"
+   ],
+   "Creionul e un lucru.",
+   "✏️"
+  ],
+  [
+   "Care este un fenomen al naturii?",
+   "fulger",
+   [
+    "fluture",
+    "fular",
+    "fotoliu"
+   ],
+   "Fulgerul apare în furtună.",
+   "⚡"
+  ],
+  [
+   "Care este un fenomen al naturii?",
+   "ceață",
+   [
+    "ceas",
+    "cerb",
+    "cană"
+   ],
+   "Ceața e un fenomen al naturii.",
+   "🌫️"
+  ],
+  [
+   "Care este o ființă?",
+   "albină",
+   [
+    "ploaie",
+    "fereastră",
+    "grindină"
+   ],
+   "Albina e o ființă.",
+   "🐝"
+  ],
+  [
+   "Care este un lucru?",
+   "ghiozdan",
+   [
+    "grindină",
+    "găină",
+    "girafă"
+   ],
+   "Ghiozdanul e un lucru.",
+   "🎒"
+  ],
+  [
+   "Ce cuvânt lipsește? „Substantivele denumesc ființe, ___ și fenomene ale naturii.”",
+   "lucruri",
+   [
+    "acțiuni",
+    "însușiri",
+    "culori"
+   ],
+   "Ființe, lucruri, fenomene.",
+   "🧩"
+  ],
+  [
+   "Care substantiv denumește mai multe ființe?",
+   "copii",
+   [
+    "copil",
+    "băiat",
+    "fată"
+   ],
+   "„Copii” – mai mulți.",
+   "👫"
+  ],
+  [
+   "Care substantiv denumește un singur lucru?",
+   "floare",
+   [
+    "flori",
+    "mere",
+    "cărți"
+   ],
+   "„Floare” – una singură.",
+   "🌼"
+  ],
+  [
+   "Cine citește în „Ana citește.”?",
+   "Ana",
+   [
+    "citește",
+    "nimeni",
+    "cartea"
+   ],
+   "„Ana” răspunde la „cine?” și e substantiv.",
+   "👧"
+  ],
+  [
+   "Ce bea pisica în „Pisica bea lapte.”?",
+   "lapte",
+   [
+    "bea",
+    "pisica",
+    "nimic"
+   ],
+   "„Lapte” răspunde la „ce?”.",
+   "🥛"
+  ],
+  [
+   "Ce cuvinte sunt substantive în „Pisica bea lapte.”?",
+   "pisica și laptele",
+   [
+    "doar pisica",
+    "bea și laptele",
+    "pisica și bea"
+   ],
+   "Ambele denumesc ceva.",
+   "🐈"
+  ],
+  [
+   "Care grup are doar substantive?",
+   "casă, pom, soare",
+   [
+    "casă, merge, soare",
+    "pom, verde, soare",
+    "mare, alb, cald"
+   ],
+   "Toate denumesc ceva.",
+   "🏠"
+  ],
+  [
+   "Care grup are doar substantive?",
+   "mamă, tată, frate",
+   [
+    "mamă, cântă, frate",
+    "tată, vesel, soră",
+    "frate, doarme, mic"
+   ],
+   "Toate denumesc ființe.",
+   "👨‍👩‍👦"
+  ],
+  [
+   "Care cuvânt e substantiv din grupul „cântec, cântă, cântând”?",
+   "cântec",
+   [
+    "cântă",
+    "cântând",
+    "niciunul"
+   ],
+   "„Cântec” denumește un lucru.",
+   "🎶"
+  ],
+  [
+   "Care cuvânt e substantiv din grupul „scrie, scris, scrisoare”?",
+   "scrisoare",
+   [
+    "scrie",
+    "scris de mână",
+    "niciunul"
+   ],
+   "„Scrisoare” denumește un lucru.",
+   "✉️"
+  ],
+  [
+   "Care cuvânt e substantiv?",
+   "tunet",
+   [
+    "tună",
+    "tunând",
+    "tare"
+   ],
+   "„Tunet” denumește un fenomen.",
+   "🌩️"
+  ],
+  [
+   "Care cuvânt e substantiv?",
+   "lumină",
+   [
+    "luminează",
+    "luminos",
+    "lucește"
+   ],
+   "„Lumină” denumește ceva.",
+   "💡"
+  ],
+  [
+   "Care cuvânt e substantiv?",
+   "bucurie",
+   [
+    "bucuros",
+    "se bucură",
+    "vesel"
+   ],
+   "„Bucurie” denumește un sentiment.",
+   "😊"
+  ],
+  [
+   "Care cuvânt e substantiv?",
+   "grădină",
+   [
+    "grădinărește",
+    "înverzit",
+    "sapă"
+   ],
+   "„Grădină” denumește un loc.",
+   "🌻"
+  ],
+  [
+   "Care cuvânt e substantiv?",
+   "Ioana",
+   [
+    "învață",
+    "bună",
+    "azi"
+   ],
+   "Numele de persoane sunt substantive.",
+   "👧"
+  ],
+  [
+   "Care cuvânt e substantiv?",
+   "Cluj",
+   [
+    "frumos",
+    "merg",
+    "acolo"
+   ],
+   "Numele de orașe sunt substantive.",
+   "🏙️"
+  ],
+  [
+   "Ce cuvânt e substantiv în „Soarele strălucește.”?",
+   "soarele",
+   [
+    "strălucește",
+    "niciunul",
+    "amândouă"
+   ],
+   "Soarele denumește ceva.",
+   "☀️"
+  ]
+ ],
+ "normal": [
+  [
+   "Câte substantive sunt în „Mama și tata au cumpărat mere.”?",
+   "3",
+   [
+    "2",
+    "4",
+    "1"
+   ],
+   "Mama, tata, mere.",
+   "🍎"
+  ],
+  [
+   "Câte substantive sunt în „Bunica tricotează un fular.”?",
+   "2",
+   [
+    "1",
+    "3",
+    "0"
+   ],
+   "Bunica, fular.",
+   "🧶"
+  ],
+  [
+   "Câte substantive sunt în „Fulgii de zăpadă cad pe acoperiș.”?",
+   "3",
+   [
+    "2",
+    "4",
+    "1"
+   ],
+   "Fulgii, zăpadă, acoperiș.",
+   "❄️"
+  ],
+  [
+   "Câte substantive sunt în „Copiii se joacă în curte cu mingea.”?",
+   "3",
+   [
+    "2",
+    "4",
+    "1"
+   ],
+   "Copiii, curte, mingea.",
+   "⚽"
+  ],
+  [
+   "Câte substantive sunt în „Dan aleargă repede.”?",
+   "1",
+   [
+    "2",
+    "0",
+    "3"
+   ],
+   "Doar Dan.",
+   "🏃"
+  ],
+  [
+   "Care e substantivul din „Ursul doarme iarna.”?",
+   "ursul",
+   [
+    "doarme",
+    "nu are substantiv",
+    "doarme iarna"
+   ],
+   "„Ursul” e o ființă. (Și „iarna” e substantiv.)",
+   "🐻"
+  ],
+  [
+   "Care cuvinte sunt substantive în „Fluturele zboară peste flori.”?",
+   "fluturele, flori",
+   [
+    "zboară, flori",
+    "fluturele, zboară",
+    "peste, flori"
+   ],
+   "Denumesc o ființă și niște plante.",
+   "🦋"
+  ],
+  [
+   "Care cuvinte sunt substantive în „Tunetul sperie cățelul.”?",
+   "tunetul, cățelul",
+   [
+    "sperie, cățelul",
+    "tunetul, sperie",
+    "doar cățelul"
+   ],
+   "Un fenomen și o ființă.",
+   "🌩️"
+  ],
+  [
+   "Ce fel de substantiv este „grindină”?",
+   "fenomen al naturii",
+   [
+    "ființă",
+    "lucru din casă",
+    "acțiune"
+   ],
+   "Grindina cade din nori.",
+   "🌨️"
+  ],
+  [
+   "Ce fel de substantiv este „vulpe”?",
+   "ființă",
+   [
+    "fenomen al naturii",
+    "lucru",
+    "acțiune"
+   ],
+   "Vulpea e un animal.",
+   "🦊"
+  ],
+  [
+   "Ce fel de substantiv este „lingură”?",
+   "lucru",
+   [
+    "ființă",
+    "fenomen al naturii",
+    "însușire"
+   ],
+   "Lingura e un obiect.",
+   "🥄"
+  ],
+  [
+   "Ce fel de substantiv este „viscol”?",
+   "fenomen al naturii",
+   [
+    "ființă",
+    "lucru din clasă",
+    "acțiune"
+   ],
+   "Viscolul e vânt cu zăpadă.",
+   "🌬️"
+  ],
+  [
+   "Ce fel de substantiv este „furnică”?",
+   "ființă",
+   [
+    "lucru",
+    "fenomen al naturii",
+    "însușire"
+   ],
+   "Furnica e o vietate.",
+   "🐜"
+  ],
+  [
+   "Ce fel de substantiv este „rouă”?",
+   "fenomen al naturii",
+   [
+    "ființă",
+    "lucru din bucătărie",
+    "acțiune"
+   ],
+   "Roua apare dimineața pe iarbă.",
+   "💧"
+  ],
+  [
+   "Care grup are o ființă, un lucru și un fenomen?",
+   "pisică, scaun, ploaie",
+   [
+    "pisică, câine, cal",
+    "scaun, masă, pat",
+    "ploaie, vânt, ceață"
+   ],
+   "Câte unul din fiecare.",
+   "🧩"
+  ],
+  [
+   "Care grup are doar fenomene ale naturii?",
+   "ploaie, vânt, ninsoare",
+   [
+    "ploaie, pat, pisică",
+    "vânt, scaun, cal",
+    "ninsoare, minge, pom"
+   ],
+   "Toate vin din natură.",
+   "🌦️"
+  ],
+  [
+   "Care grup are doar ființe?",
+   "elev, câine, vrabie",
+   [
+    "elev, bancă, vrabie",
+    "câine, vânt, cal",
+    "vrabie, nor, pom"
+   ],
+   "Toate sunt vietăți.",
+   "🐦"
+  ],
+  [
+   "Care grup are doar lucruri?",
+   "creion, caiet, riglă",
+   [
+    "creion, copil, riglă",
+    "caiet, curcubeu, carte",
+    "riglă, rață, radieră"
+   ],
+   "Toate sunt obiecte.",
+   "📏"
+  ],
+  [
+   "Care cuvânt e intrusul în „masă, scaun, cântă, dulap”?",
+   "cântă",
+   [
+    "masă",
+    "scaun",
+    "dulap"
+   ],
+   "„Cântă” nu e substantiv.",
+   "🎵"
+  ],
+  [
+   "Care cuvânt e intrusul în „vânt, ploaie, tare, ceață”?",
+   "tare",
+   [
+    "vânt",
+    "ploaie",
+    "ceață"
+   ],
+   "„Tare” arată cum este, nu e substantiv.",
+   "🌫️"
+  ],
+  [
+   "Care cuvânt e intrusul în „copil, alergare, fericit, carte”?",
+   "fericit",
+   [
+    "copil",
+    "alergare",
+    "carte"
+   ],
+   "„Fericit” arată cum este cineva.",
+   "😊"
+  ],
+  [
+   "Care cuvânt e intrusul în „lup, urs, vulpe, latră”?",
+   "latră",
+   [
+    "lup",
+    "urs",
+    "vulpe"
+   ],
+   "„Latră” arată o acțiune, nu denumește o ființă.",
+   "🐺"
+  ],
+  [
+   "Ce întrebare pui ca să găsești substantivul din „Mihai pictează.”?",
+   "Cine pictează?",
+   [
+    "Ce face Mihai?",
+    "Cum pictează?",
+    "Unde pictează?"
+   ],
+   "Răspunsul „Mihai” e substantivul.",
+   "🎨"
+  ],
+  [
+   "Ce întrebare pui ca să găsești substantivul „tabloul” din „Mihai pictează un tablou.”?",
+   "Ce pictează?",
+   [
+    "Cine pictează?",
+    "Cum pictează?",
+    "Când pictează?"
+   ],
+   "Răspunsul „un tablou” – substantiv.",
+   "🖼️"
+  ],
+  [
+   "Care propoziție nu are niciun substantiv?",
+   "Aleargă repede!",
+   [
+    "Câinele aleargă repede.",
+    "Ana aleargă.",
+    "Copiii aleargă în parc."
+   ],
+   "Nu denumește nicio ființă sau lucru.",
+   "🏃"
+  ],
+  [
+   "Care propoziție are cele mai multe substantive?",
+   "Ana, Dan și Mara au flori.",
+   [
+    "Ana are flori.",
+    "Dan aleargă.",
+    "Mara cântă frumos."
+   ],
+   "Ana, Dan, Mara, flori – 4.",
+   "🌷"
+  ],
+  [
+   "Care substantiv numește mai multe ființe?",
+   "păsări",
+   [
+    "pasăre",
+    "cuib",
+    "cer"
+   ],
+   "„Păsări” – mai multe.",
+   "🐦"
+  ],
+  [
+   "Care substantiv numește mai multe lucruri?",
+   "caiete",
+   [
+    "caiet",
+    "elev",
+    "elevă"
+   ],
+   "„Caiete” – mai multe.",
+   "📒"
+  ],
+  [
+   "Ce substantiv numește un singur fenomen?",
+   "fulger",
+   [
+    "fulgere",
+    "tunete",
+    "nori"
+   ],
+   "„Fulger” – unul singur.",
+   "⚡"
+  ],
+  [
+   "Care cuvânt e substantiv în perechea „alb – albeață”?",
+   "albeață",
+   [
+    "alb",
+    "amândouă",
+    "niciunul"
+   ],
+   "„Albeață” denumește ceva; „alb” arată cum este.",
+   "⚪"
+  ],
+  [
+   "Care cuvânt e substantiv în perechea „înoată – înotător”?",
+   "înotător",
+   [
+    "înoată",
+    "amândouă",
+    "niciunul"
+   ],
+   "„Înotător” denumește o persoană.",
+   "🏊"
+  ],
+  [
+   "Care cuvânt e substantiv în perechea „curajos – curaj”?",
+   "curaj",
+   [
+    "curajos",
+    "amândouă",
+    "niciunul"
+   ],
+   "„Curaj” denumește un sentiment.",
+   "🦁"
+  ],
+  [
+   "Ce substantiv lipsește? „___ latră la poștaș.”",
+   "Câinele",
+   [
+    "Frumos",
+    "Repede",
+    "Aleargă"
+   ],
+   "Cine latră? Câinele.",
+   "🐕"
+  ],
+  [
+   "Ce substantiv lipsește? „Am scris o ___ bunicii.”",
+   "scrisoare",
+   [
+    "frumoasă",
+    "repede",
+    "scrie"
+   ],
+   "Ce am scris? O scrisoare.",
+   "✉️"
+  ],
+  [
+   "Ce substantiv lipsește? „Pe cer a apărut un ___.”",
+   "curcubeu",
+   [
+    "colorat",
+    "strălucește",
+    "sus"
+   ],
+   "Ce a apărut? Un curcubeu.",
+   "🌈"
+  ],
+  [
+   "„Iarna” din „Iarna ninge des.” este substantiv?",
+   "da",
+   [
+    "nu"
+   ],
+   "„Iarna” denumește un anotimp.",
+   "❄️"
+  ],
+  [
+   "„Repede” este substantiv?",
+   "nu",
+   [
+    "da"
+   ],
+   "„Repede” arată cum se face ceva.",
+   "🚫"
+  ],
+  [
+   "Care este substantivul din „Albinele adună nectar.”?",
+   "albinele și nectar",
+   [
+    "adună",
+    "albinele și adună",
+    "doar adună"
+   ],
+   "Ambele denumesc ceva.",
+   "🐝"
+  ],
+  [
+   "Care e substantivul din „Luna luminează noaptea.”?",
+   "luna și noaptea",
+   [
+    "luminează",
+    "luna și luminează",
+    "doar luminează"
+   ],
+   "Luna, noaptea.",
+   "🌙"
+  ],
+  [
+   "Ce cuvânt e substantiv în „Ce frumos cântă privighetoarea!”?",
+   "privighetoarea",
+   [
+    "cântă",
+    "frumos",
+    "ce"
+   ],
+   "Denumește o pasăre.",
+   "🐦"
+  ],
+  [
+   "Ce cuvânt e substantiv în „Bunicul taie lemne.”?",
+   "bunicul și lemne",
+   [
+    "taie",
+    "bunicul și taie",
+    "taie și lemne"
+   ],
+   "Bunicul (ființă), lemne (lucru).",
+   "🪵"
+  ],
+  [
+   "Câte fenomene ale naturii sunt în „ploaie, pisică, vânt, masă, ceață”?",
+   "3",
+   [
+    "2",
+    "4",
+    "1"
+   ],
+   "Ploaie, vânt, ceață.",
+   "🌦️"
+  ],
+  [
+   "Câte ființe sunt în „ploaie, pisică, vânt, iepure, ceață”?",
+   "2",
+   [
+    "1",
+    "3",
+    "4"
+   ],
+   "Pisică, iepure.",
+   "🐇"
+  ],
+  [
+   "Câte lucruri sunt în „pat, pisică, pernă, vânt, pătură”?",
+   "3",
+   [
+    "2",
+    "4",
+    "1"
+   ],
+   "Pat, pernă, pătură.",
+   "🛏️"
+  ],
+  [
+   "Care substantiv denumește un loc?",
+   "parc",
+   [
+    "parchează",
+    "verde",
+    "mergem"
+   ],
+   "Parcul e un loc.",
+   "🌳"
+  ],
+  [
+   "Care substantiv denumește un sentiment?",
+   "dor",
+   [
+    "a dori",
+    "doritor",
+    "dorește"
+   ],
+   "„Dor” denumește un sentiment.",
+   "💗"
+  ],
+  [
+   "Care substantiv denumește un fenomen care apare noaptea, pe frunze, iarna?",
+   "bruma",
+   [
+    "soarele",
+    "frunza",
+    "ziua"
+   ],
+   "Bruma e un fenomen al naturii.",
+   "🍃"
+  ],
+  [
+   "Care substantiv denumește o meserie?",
+   "medic",
+   [
+    "vindecă",
+    "sănătos",
+    "repede"
+   ],
+   "„Medic” denumește o persoană.",
+   "🩺"
+  ],
+  [
+   "Ce cuvinte sunt substantive în „O vulpe isteață a intrat în cotețul găinilor.”?",
+   "vulpe, coteț, găini",
+   [
+    "isteață, a intrat, găini",
+    "vulpe, isteață, coteț",
+    "a intrat, coteț, vulpe"
+   ],
+   "Denumesc ființe și un lucru.",
+   "🦊"
+  ],
+  [
+   "Ce substantiv lipsește? „Am mers cu ___ la școală.”",
+   "bicicleta",
+   [
+    "repede",
+    "mers",
+    "dimineața devreme"
+   ],
+   "Cu ce am mers? Cu bicicleta.",
+   "🚲"
+  ],
+  [
+   "Câte substantive sunt în „Melcul urcă pe frunză.”?",
+   "2",
+   [
+    "1",
+    "3",
+    "0"
+   ],
+   "Melcul, frunză.",
+   "🐌"
+  ]
+ ],
+ "greu": [
+  [
+   "Câte substantive sunt în „Vântul de toamnă scutură frunzele din copaci.”?",
+   "4",
+   [
+    "3",
+    "5",
+    "2"
+   ],
+   "Vântul, toamnă, frunzele, copaci.",
+   "🍂"
+  ],
+  [
+   "Câte substantive sunt în „Mara și fratele ei au construit un om de zăpadă în curte.”?",
+   "5",
+   [
+    "4",
+    "6",
+    "3"
+   ],
+   "Mara, fratele, om, zăpadă, curte.",
+   "⛄"
+  ],
+  [
+   "Câte substantive sunt în „Ieri, bunica a făcut plăcinte cu mere pentru nepoți.”?",
+   "4",
+   [
+    "3",
+    "5",
+    "2"
+   ],
+   "Bunica, plăcinte, mere, nepoți.",
+   "🥧"
+  ],
+  [
+   "Câte substantive sunt în „Tunetul și fulgerul au speriat pisica.”?",
+   "3",
+   [
+    "2",
+    "4",
+    "1"
+   ],
+   "Tunetul, fulgerul, pisica.",
+   "⛈️"
+  ],
+  [
+   "Care propoziție are un substantiv care denumește un fenomen al naturii?",
+   "Ceața acoperă dealul.",
+   [
+    "Copilul acoperă cartea.",
+    "Mama acoperă oala.",
+    "Pisica acoperă puii."
+   ],
+   "„Ceața” e un fenomen al naturii.",
+   "🌫️"
+  ],
+  [
+   "Care propoziție are numai substantive care denumesc ființe?",
+   "Câinele păzește oile.",
+   [
+    "Câinele păzește casa.",
+    "Ploaia udă florile.",
+    "Copilul citește o carte."
+   ],
+   "Câinele și oile sunt ființe.",
+   "🐑"
+  ],
+  [
+   "Care propoziție are numai substantive care denumesc lucruri?",
+   "Cartea e pe masă.",
+   [
+    "Pisica e pe masă.",
+    "Ploaia cade pe masă.",
+    "Mama pune masa."
+   ],
+   "Cartea și masa sunt lucruri.",
+   "📖"
+  ],
+  [
+   "În care propoziție „sare” este substantiv?",
+   "Bunica pune sare în ciorbă.",
+   [
+    "Iepurele sare peste gard.",
+    "Mingea sare sus.",
+    "Copilul sare coarda."
+   ],
+   "Aici „sare” denumește un lucru.",
+   "🧂"
+  ],
+  [
+   "În care propoziție „sare” arată o acțiune?",
+   "Iepurele sare peste gard.",
+   [
+    "Bunica pune sare în ciorbă.",
+    "Sarea e pe masă.",
+    "Am cumpărat sare."
+   ],
+   "Aici „sare” vine de la a sări.",
+   "🐇"
+  ],
+  [
+   "În care propoziție „lac” denumește un loc cu apă?",
+   "Rațele înoată pe lac.",
+   [
+    "Mama a dat cu lac pe unghii.",
+    "Tata a pus lac pe masa de lemn.",
+    "Bunicul a lăcuit gardul."
+   ],
+   "Un lac e o apă mare, liniștită. Lacul de unghii e altceva.",
+   "🦆"
+  ],
+  [
+   "Care cuvânt e substantiv în toate propozițiile? „Pomul înflorește.”, „Pomul e verde.”, „Pomul are mere.”",
+   "pomul",
+   [
+    "înflorește",
+    "verde",
+    "are"
+   ],
+   "„Pomul” denumește un lucru, o plantă.",
+   "🌳"
+  ],
+  [
+   "Care este substantivul care răspunde la „ce?” în „Elevul rezolvă problema.”?",
+   "problema",
+   [
+    "elevul",
+    "rezolvă",
+    "nimic"
+   ],
+   "Ce rezolvă? Problema.",
+   "🧮"
+  ],
+  [
+   "Care este substantivul care răspunde la „cine?” în „Elevul rezolvă problema.”?",
+   "elevul",
+   [
+    "problema",
+    "rezolvă",
+    "nimic"
+   ],
+   "Cine rezolvă? Elevul.",
+   "🧒"
+  ],
+  [
+   "Ce substantiv potrivit lipsește? „În timpul ___, cerul s-a luminat de fulgere.”",
+   "furtunii",
+   [
+    "frumoase",
+    "alergării",
+    "repede"
+   ],
+   "Furtuna e un fenomen al naturii.",
+   "⛈️"
+  ],
+  [
+   "Care șir conține două substantive și un intrus?",
+   "carte, citește, bibliotecă",
+   [
+    "carte, caiet, bibliotecă",
+    "citește, scrie, desenează",
+    "mare, mic, înalt"
+   ],
+   "„Citește” nu e substantiv.",
+   "🔍"
+  ],
+  [
+   "Care cuvânt din „Frumusețea florilor ne bucură.” denumește o însușire, dar e substantiv?",
+   "frumusețea",
+   [
+    "florilor",
+    "bucură",
+    "ne"
+   ],
+   "„Frumusețea” e numele unei însușiri.",
+   "🌸"
+  ],
+  [
+   "Care e substantivul din „Ne bucurăm de căldură.”?",
+   "căldură",
+   [
+    "bucurăm",
+    "ne",
+    "de"
+   ],
+   "„Căldură” denumește ceva.",
+   "☀️"
+  ],
+  [
+   "Care cuvânt e substantiv: „cald”, „căldură”, „încălzește”?",
+   "căldură",
+   [
+    "cald",
+    "încălzește",
+    "toate trei"
+   ],
+   "„Căldură” denumește un lucru, o stare.",
+   "🌡️"
+  ],
+  [
+   "Care cuvânt e substantiv: „frig”, „friguros”, „înfrigurat”?",
+   "frig",
+   [
+    "friguros",
+    "înfrigurat",
+    "niciunul"
+   ],
+   "„Frig” denumește o stare a vremii.",
+   "🥶"
+  ],
+  [
+   "Care cuvânt e substantiv: „luminos”, „luminează”, „lumină”?",
+   "lumină",
+   [
+    "luminos",
+    "luminează",
+    "niciunul"
+   ],
+   "„Lumină” denumește ceva.",
+   "💡"
+  ],
+  [
+   "Ce cuvinte sunt substantive în „Dimineața, roua strălucește pe iarbă.”?",
+   "dimineața, roua, iarbă",
+   [
+    "roua, strălucește, iarbă",
+    "dimineața, strălucește, pe",
+    "doar roua"
+   ],
+   "Toate trei denumesc ceva.",
+   "🌱"
+  ],
+  [
+   "Ce greșeală face Dan, care spune că în „Fata cântă frumos.” sunt două substantive?",
+   "doar „fata” e substantiv",
+   [
+    "„frumos” e singurul substantiv",
+    "nu e niciun substantiv",
+    "sunt trei substantive"
+   ],
+   "„Cântă” e acțiune, „frumos” arată cum.",
+   "🎤"
+  ],
+  [
+   "Ce greșeală face Ana, care spune că „alergare” nu e substantiv?",
+   "„alergare” e substantiv",
+   [
+    "„alergare” e o însușire",
+    "„alergare” e o acțiune",
+    "nu greșește"
+   ],
+   "O alergare = numele unei activități.",
+   "🏃"
+  ],
+  [
+   "Ce substantiv poți forma din „a dansa”?",
+   "dans",
+   [
+    "dansează",
+    "dansând",
+    "dansator de seară"
+   ],
+   "„Dans” denumește o activitate.",
+   "💃"
+  ],
+  [
+   "Ce substantiv poți forma din „curajos”?",
+   "curaj",
+   [
+    "curajoasă",
+    "curajoși",
+    "încurajează"
+   ],
+   "„Curaj” e numele însușirii.",
+   "🦁"
+  ],
+  [
+   "Ce substantiv poți forma din „a picta”?",
+   "pictor",
+   [
+    "pictează",
+    "pictat",
+    "pictând"
+   ],
+   "„Pictor” denumește o persoană.",
+   "🎨"
+  ],
+  [
+   "Ce substantiv denumește o ființă, dintre „înot”, „înotător”, „înoată”?",
+   "înotător",
+   [
+    "înot",
+    "înoată",
+    "niciunul"
+   ],
+   "Înotătorul e o persoană.",
+   "🏊"
+  ],
+  [
+   "Ce substantiv denumește o activitate, dintre „înot”, „înotător”, „înoată”?",
+   "înot",
+   [
+    "înotător",
+    "înoată",
+    "niciunul"
+   ],
+   "Înotul e o activitate.",
+   "🏊"
+  ],
+  [
+   "Câte substantive au plural în „Copiii și bunica au cules ciuperci.”?",
+   "2",
+   [
+    "1",
+    "3",
+    "0"
+   ],
+   "Copiii, ciuperci (bunica e singular).",
+   "🍄"
+  ],
+  [
+   "Ce substantive sunt în „Afară bate un vânt rece.”?",
+   "vânt",
+   [
+    "afară, vânt",
+    "rece, vânt",
+    "bate, vânt"
+   ],
+   "Doar „vânt” denumește ceva.",
+   "🌬️"
+  ],
+  [
+   "Care propoziție conține un substantiv care e nume de persoană?",
+   "Ilinca udă florile.",
+   [
+    "Fetița udă florile.",
+    "Florile sunt ude.",
+    "Ploaia udă florile."
+   ],
+   "„Ilinca” e nume de persoană.",
+   "👧"
+  ],
+  [
+   "Care propoziție conține un substantiv care e nume de oraș?",
+   "Am fost la Brașov.",
+   [
+    "Am fost la munte.",
+    "Am fost la bunici.",
+    "Am fost la școală."
+   ],
+   "„Brașov” e nume de oraș.",
+   "🏙️"
+  ],
+  [
+   "Ce face un substantiv într-o propoziție?",
+   "numește pe cine sau ce",
+   [
+    "arată ce face cineva",
+    "arată cum este cineva",
+    "leagă două cuvinte"
+   ],
+   "Răspunde la cine? ce?",
+   "🏷️"
+  ],
+  [
+   "Care substantiv poate fi și ființă, și jucărie, după context?",
+   "ursuleț",
+   [
+    "fulger",
+    "ceață",
+    "rouă"
+   ],
+   "Un ursuleț viu sau unul de pluș.",
+   "🧸"
+  ],
+  [
+   "Care propoziție are un substantiv care denumește un sentiment?",
+   "Am simțit o mare bucurie.",
+   [
+    "Am primit o minge.",
+    "Am văzut un fluture.",
+    "Am auzit un tunet."
+   ],
+   "„Bucurie” e un sentiment.",
+   "😊"
+  ],
+  [
+   "Ce substantiv lipsește, ca propoziția să aibă sens? „Ana bea un pahar cu ___.”",
+   "apă",
+   [
+    "bea",
+    "rece",
+    "repede"
+   ],
+   "Ce bea? Apă.",
+   "🥛"
+  ],
+  [
+   "Câte substantive sunt în „Afară plouă.”?",
+   "0",
+   [
+    "1",
+    "2",
+    "3"
+   ],
+   "„Afară” arată locul, „plouă” e acțiune.",
+   "☔"
+  ],
+  [
+   "Câte substantive sunt în „Ploaia a început afară.”?",
+   "1",
+   [
+    "0",
+    "2",
+    "3"
+   ],
+   "Doar „ploaia”.",
+   "🌧️"
+  ],
+  [
+   "Ce schimbi ca propoziția „Plouă.” să aibă un substantiv?",
+   "Ploaia cade.",
+   [
+    "Plouă tare.",
+    "Plouă mereu.",
+    "Plouă iar."
+   ],
+   "„Ploaia” e substantiv.",
+   "🌧️"
+  ],
+  [
+   "Care șir e ordonat: ființă, lucru, fenomen?",
+   "vrabie, cuib, vânt",
+   [
+    "vânt, vrabie, cuib",
+    "cuib, vânt, vrabie",
+    "vrabie, vânt, cuib"
+   ],
+   "Vrabia (ființă), cuibul (lucru), vântul (fenomen).",
+   "🐦"
+  ],
+  [
+   "Care șir e ordonat: fenomen, ființă, lucru?",
+   "ceață, cerb, ceas",
+   [
+    "cerb, ceață, ceas",
+    "ceas, cerb, ceață",
+    "ceață, ceas, cerb"
+   ],
+   "Ceața, cerbul, ceasul.",
+   "🦌"
+  ],
+  [
+   "Ce substantive denumesc același lucru: „copil” și „___”?",
+   "prunc",
+   [
+    "pruncesc",
+    "copilăros",
+    "mic"
+   ],
+   "Ambele denumesc un copil mic.",
+   "👶"
+  ],
+  [
+   "Câte substantive sunt în „Ana, Dan și Ioana au plecat în excursie la munte.”?",
+   "5",
+   [
+    "4",
+    "6",
+    "3"
+   ],
+   "Ana, Dan, Ioana, excursie, munte.",
+   "⛰️"
+  ],
+  [
+   "Care cuvânt e intrusul în „cireș, cireașă, înflorit, livadă”?",
+   "înflorit",
+   [
+    "cireș",
+    "cireașă",
+    "livadă"
+   ],
+   "„Înflorit” arată cum este.",
+   "🍒"
+  ],
+  [
+   "Care cuvânt e intrusul în „fulg, nea, ninge, zăpadă”?",
+   "ninge",
+   [
+    "fulg",
+    "nea",
+    "zăpadă"
+   ],
+   "„Ninge” e o acțiune.",
+   "🌨️"
+  ],
+  [
+   "Ce substantiv poți forma din „a ploua”?",
+   "ploaie",
+   [
+    "plouă",
+    "ploios",
+    "plouând"
+   ],
+   "„Ploaie” denumește fenomenul.",
+   "🌧️"
+  ],
+  [
+   "Ce substantiv poți forma din „a ninge”?",
+   "ninsoare",
+   [
+    "ninge",
+    "nins",
+    "ninsese"
+   ],
+   "„Ninsoare” denumește fenomenul.",
+   "🌨️"
+  ],
+  [
+   "Ce substantiv poți forma din „a tuna”?",
+   "tunet",
+   [
+    "tună",
+    "tunând",
+    "tunase"
+   ],
+   "„Tunet” denumește fenomenul.",
+   "🌩️"
+  ],
+  [
+   "Ce substantiv poți forma din „a cânta”?",
+   "cântec",
+   [
+    "cântă",
+    "cântând",
+    "cântat"
+   ],
+   "„Cântec” denumește un lucru.",
+   "🎶"
+  ],
+  [
+   "Care propoziție are două substantive care denumesc fenomene ale naturii?",
+   "După ploaie a apărut curcubeul.",
+   [
+    "După masă a venit bunica.",
+    "Pisica doarme pe pernă.",
+    "Copiii aleargă după minge."
+   ],
+   "Ploaia și curcubeul.",
+   "🌈"
+  ],
+  [
+   "Care substantiv lipsește, ca să numească o ființă? „Pe gard cântă un ___.”",
+   "cocoș",
+   [
+    "vânt",
+    "clopoțel",
+    "radio"
+   ],
+   "Cocoșul e o ființă.",
+   "🐓"
+  ]
+ ]
+}

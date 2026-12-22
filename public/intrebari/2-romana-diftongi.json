@@ -1,0 +1,1788 @@
+{
+ "id": "2-romana-diftongi",
+ "titlu": "Scriem corect cuvinte cu oa, ea, ia, ie, ua, uă",
+ "clasa": 2,
+ "materie": "romana",
+ "usor": [
+  [
+   "🌷 Ce grup lipsește? fl__re",
+   "oa",
+   [
+    "ea",
+    "ua",
+    "ia"
+   ],
+   "Se scrie floare, cu oa.",
+   "🌷"
+  ],
+  [
+   "🏫 Ce grup lipsește? șc__lă",
+   "oa",
+   [
+    "ea",
+    "ua",
+    "ia"
+   ],
+   "Se scrie școală, cu oa.",
+   "🏫"
+  ],
+  [
+   "☀️ Ce grup lipsește? s__re",
+   "oa",
+   [
+    "ea",
+    "ia",
+    "ua"
+   ],
+   "Se scrie soare, cu oa.",
+   "☀️"
+  ],
+  [
+   "🚪 Ce grup lipsește? p__rtă",
+   "oa",
+   [
+    "ea",
+    "ia",
+    "ua"
+   ],
+   "Se scrie poartă, cu oa.",
+   "🚪"
+  ],
+  [
+   "🛞 Ce grup lipsește? r__tă",
+   "oa",
+   [
+    "ea",
+    "ia",
+    "ua"
+   ],
+   "Se scrie roată, cu oa.",
+   "🛞"
+  ],
+  [
+   "🌙 Ce grup lipsește? n__pte",
+   "oa",
+   [
+    "ea",
+    "ia",
+    "ua"
+   ],
+   "Se scrie noapte, cu oa.",
+   "🌙"
+  ],
+  [
+   "🍂 Ce grup lipsește? t__mnă",
+   "oa",
+   [
+    "ea",
+    "ia",
+    "ua"
+   ],
+   "Se scrie toamnă, cu oa.",
+   "🍂"
+  ],
+  [
+   "🐸 Ce grup lipsește? br__scă",
+   "oa",
+   [
+    "ea",
+    "ia",
+    "ua"
+   ],
+   "Se scrie broască, cu oa.",
+   "🐸"
+  ],
+  [
+   "🎻 Ce grup lipsește? vi__ră",
+   "oa",
+   [
+    "ea",
+    "ia",
+    "ua"
+   ],
+   "Se scrie vioară, cu oa.",
+   "🎻"
+  ],
+  [
+   "🌆 Ce grup lipsește? s__ră",
+   "ea",
+   [
+    "oa",
+    "ia",
+    "ua"
+   ],
+   "Se scrie seară, cu ea.",
+   "🌆"
+  ],
+  [
+   "🪟 Ce grup lipsește? fer__stră",
+   "ea",
+   [
+    "oa",
+    "ia",
+    "ua"
+   ],
+   "Se scrie fereastră, cu ea.",
+   "🪟"
+  ],
+  [
+   "🎠 Ce grup lipsește? l__găn",
+   "ea",
+   [
+    "oa",
+    "ia",
+    "ua"
+   ],
+   "Se scrie leagăn, cu ea.",
+   "🎠"
+  ],
+  [
+   "☕ Ce grup lipsește? caf__",
+   "ea",
+   [
+    "oa",
+    "ia",
+    "ua"
+   ],
+   "Se scrie cafea, cu ea.",
+   "☕"
+  ],
+  [
+   "🌷 Ce grup lipsește? lal__",
+   "ea",
+   [
+    "oa",
+    "ia",
+    "ua"
+   ],
+   "Se scrie lalea, cu ea.",
+   "🌷"
+  ],
+  [
+   "🍒 Ce grup lipsește? cir__șă",
+   "ea",
+   [
+    "oa",
+    "ia",
+    "ua"
+   ],
+   "Se scrie cireașă, cu ea.",
+   "🍒"
+  ],
+  [
+   "❄️ Ce grup lipsește? __rnă",
+   "ia",
+   [
+    "ea",
+    "oa",
+    "ie"
+   ],
+   "Se scrie iarnă, cu ia.",
+   "❄️"
+  ],
+  [
+   "🌿 Ce grup lipsește? __rbă",
+   "ia",
+   [
+    "ea",
+    "ie",
+    "ua"
+   ],
+   "Se scrie iarbă, cu ia.",
+   "🌿"
+  ],
+  [
+   "🪨 Ce grup lipsește? p__tră",
+   "ia",
+   [
+    "ea",
+    "oa",
+    "ie"
+   ],
+   "Se scrie piatră, cu ia.",
+   "🪨"
+  ],
+  [
+   "🥛 Ce grup lipsește? __urt",
+   "ia",
+   [
+    "ea",
+    "oa",
+    "ie"
+   ],
+   "Se scrie iaurt, cu ia.",
+   "🥛"
+  ],
+  [
+   "🐴 Ce grup lipsește? __pă",
+   "ia",
+   [
+    "ea",
+    "oa",
+    "ie"
+   ],
+   "Se scrie iapă, cu ia.",
+   "🐴"
+  ],
+  [
+   "🐇 Ce grup lipsește? __pure",
+   "ie",
+   [
+    "ia",
+    "ea",
+    "e"
+   ],
+   "Se scrie iepure, cu ie.",
+   "🐇"
+  ],
+  [
+   "🐐 Ce grup lipsește? __d",
+   "ie",
+   [
+    "ea",
+    "oa",
+    "ua"
+   ],
+   "Se scrie ied, cu ie.",
+   "🐐"
+  ],
+  [
+   "🪱 Ce grup lipsește? v__rme",
+   "ie",
+   [
+    "ia",
+    "ea",
+    "e"
+   ],
+   "Se scrie vierme, cu ie.",
+   "🪱"
+  ],
+  [
+   "🪮 Ce grup lipsește? p__ptene",
+   "ie",
+   [
+    "ia",
+    "ea",
+    "e"
+   ],
+   "Se scrie pieptene, cu ie.",
+   "🪮"
+  ],
+  [
+   "✌️ Ce grup lipsește? Am do__ mâini.",
+   "uă",
+   [
+    "ua",
+    "oa",
+    "ea"
+   ],
+   "Se scrie două, cu uă.",
+   "✌️"
+  ],
+  [
+   "9️⃣ Ce grup lipsește? Am no__ ani.",
+   "uă",
+   [
+    "ua",
+    "oa",
+    "ea"
+   ],
+   "Se scrie nouă, cu uă.",
+   "9️⃣"
+  ],
+  [
+   "🥚 Ce grup lipsește? În coș sunt zece o__.",
+   "uă",
+   [
+    "ua",
+    "oa",
+    "ea"
+   ],
+   "Se scrie ouă, cu uă.",
+   "🥚"
+  ],
+  [
+   "🌧️ Ce grup lipsește? Azi plo__ tare.",
+   "uă",
+   [
+    "ua",
+    "oa",
+    "ea"
+   ],
+   "Se scrie plouă, cu uă.",
+   "🌧️"
+  ],
+  [
+   "☀️ Ce grup lipsește? zi__",
+   "ua",
+   [
+    "uă",
+    "oa",
+    "ea"
+   ],
+   "Se scrie ziua, cu ua.",
+   "☀️"
+  ],
+  [
+   "🐑 Ce grup lipsește? __ie",
+   "oa",
+   [
+    "ea",
+    "ia",
+    "ua"
+   ],
+   "Se scrie oaie, cu oa.",
+   "🐑"
+  ],
+  [
+   "🦊 Ce grup lipsește? c__dă",
+   "oa",
+   [
+    "ea",
+    "ia",
+    "ua"
+   ],
+   "Se scrie coadă, cu oa.",
+   "🦊"
+  ],
+  [
+   "🍲 Ce grup lipsește? __lă",
+   "oa",
+   [
+    "ea",
+    "ia",
+    "ua"
+   ],
+   "Se scrie oală, cu oa.",
+   "🍲"
+  ],
+  [
+   "⛰️ Ce grup lipsește? d__l",
+   "ea",
+   [
+    "oa",
+    "ia",
+    "ie"
+   ],
+   "Se scrie deal, cu ea.",
+   "⛰️"
+  ],
+  [
+   "🧅 Ce grup lipsește? c__pă",
+   "ea",
+   [
+    "oa",
+    "ia",
+    "ua"
+   ],
+   "Se scrie ceapă, cu ea.",
+   "🧅"
+  ],
+  [
+   "🌅 Ce grup lipsește? dimin__ță",
+   "ea",
+   [
+    "oa",
+    "ia",
+    "ua"
+   ],
+   "Se scrie dimineață, cu ea.",
+   "🌅"
+  ],
+  [
+   "📅 Ce grup lipsește? __ri",
+   "ie",
+   [
+    "ia",
+    "ea",
+    "e"
+   ],
+   "Se scrie ieri, cu ie.",
+   "📅"
+  ],
+  [
+   "✂️ Ce grup lipsește? f__rfecă",
+   "oa",
+   [
+    "ea",
+    "ia",
+    "ua"
+   ],
+   "Se scrie foarfecă, cu oa.",
+   "✂️"
+  ],
+  [
+   "⭐ Ce grup lipsește? ste__",
+   "ua",
+   [
+    "uă",
+    "oa",
+    "ia"
+   ],
+   "Se scrie steaua, cu ua.",
+   "⭐"
+  ],
+  [
+   "Cum scriem corect cuvântul pe care îl rostim „ieu”?",
+   "eu",
+   [
+    "ieu",
+    "ie",
+    "eo"
+   ],
+   "Eu se scrie doar cu e."
+  ],
+  [
+   "Cum scriem corect?",
+   "el",
+   [
+    "iel",
+    "iăl",
+    "eli"
+   ],
+   "El se scrie doar cu e."
+  ],
+  [
+   "Cum scriem corect?",
+   "este",
+   [
+    "ieste",
+    "iesti",
+    "esti"
+   ],
+   "Este se scrie doar cu e."
+  ],
+  [
+   "Cum scriem corect?",
+   "era",
+   [
+    "iera",
+    "ira",
+    "eara"
+   ],
+   "Era se scrie doar cu e."
+  ],
+  [
+   "Cum scriem corect?",
+   "ele",
+   [
+    "iele",
+    "ielle",
+    "eli"
+   ],
+   "Ele se scrie doar cu e."
+  ],
+  [
+   "Cum scriem corect?",
+   "iepure",
+   [
+    "epure",
+    "iapure",
+    "eapure"
+   ],
+   "Iepure se scrie cu ie.",
+   "🐇"
+  ],
+  [
+   "Cum scriem corect?",
+   "iarnă",
+   [
+    "earnă",
+    "arnă",
+    "iernă"
+   ],
+   "Iarnă se scrie cu ia.",
+   "❄️"
+  ],
+  [
+   "Cum scriem corect?",
+   "ied",
+   [
+    "ed",
+    "ead",
+    "iad"
+   ],
+   "Ied se scrie cu ie.",
+   "🐐"
+  ],
+  [
+   "Cuvântul eu se scrie doar cu e.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Eu, el, ea, este, era: doar cu e."
+  ],
+  [
+   "Cuvântul iepure se scrie cu ie.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Iepure începe cu i."
+  ],
+  [
+   "Cuvântul două se termină cu ua, fără căciulă.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Două se termină cu uă, cu căciulă."
+  ],
+  [
+   "Care cuvânt are grupul oa?",
+   "floare",
+   [
+    "seară",
+    "iarnă",
+    "ziua"
+   ],
+   "Floare: fl-oa-re.",
+   "🌷"
+  ],
+  [
+   "Care cuvânt are grupul ea?",
+   "seară",
+   [
+    "floare",
+    "iarbă",
+    "ouă"
+   ],
+   "Seară: s-ea-ră.",
+   "🌆"
+  ],
+  [
+   "Care cuvânt are grupul uă?",
+   "plouă",
+   [
+    "ziua",
+    "steaua",
+    "școală"
+   ],
+   "Plouă se termină cu uă.",
+   "🌧️"
+  ],
+  [
+   "Care cuvânt are grupul ia?",
+   "iarbă",
+   [
+    "iepure",
+    "seară",
+    "soare"
+   ],
+   "Iarbă începe cu ia.",
+   "🌿"
+  ],
+  [
+   "Care cuvânt are grupul ie?",
+   "iepure",
+   [
+    "iarnă",
+    "floare",
+    "ziua"
+   ],
+   "Iepure începe cu ie.",
+   "🐇"
+  ],
+  [
+   "Care cuvânt are grupul ua?",
+   "ziua",
+   [
+    "două",
+    "nouă",
+    "ouă"
+   ],
+   "Ziua se termină cu ua, fără căciulă.",
+   "☀️"
+  ]
+ ],
+ "normal": [
+  [
+   "O floare, multe …",
+   "flori",
+   [
+    "floari",
+    "flore",
+    "floare"
+   ],
+   "Floare – flori: în flori se aude doar o.",
+   "🌷"
+  ],
+  [
+   "O seară, multe …",
+   "seri",
+   [
+    "seari",
+    "seară",
+    "sieri"
+   ],
+   "Seară – seri: în seri se aude doar e.",
+   "🌆"
+  ],
+  [
+   "O școală, multe …",
+   "școli",
+   [
+    "școali",
+    "școale",
+    "școală"
+   ],
+   "Școală – școli.",
+   "🏫"
+  ],
+  [
+   "O fereastră, multe …",
+   "ferestre",
+   [
+    "fereastre",
+    "ferestră",
+    "fereastri"
+   ],
+   "Fereastră – ferestre.",
+   "🪟"
+  ],
+  [
+   "O poartă, multe …",
+   "porți",
+   [
+    "poarți",
+    "poarte",
+    "poartă"
+   ],
+   "Poartă – porți.",
+   "🚪"
+  ],
+  [
+   "O roată, multe …",
+   "roți",
+   [
+    "roați",
+    "roate",
+    "roată"
+   ],
+   "Roată – roți.",
+   "🛞"
+  ],
+  [
+   "O piatră, multe …",
+   "pietre",
+   [
+    "piatre",
+    "pitre",
+    "piatră"
+   ],
+   "Piatră – pietre.",
+   "🪨"
+  ],
+  [
+   "O noapte, multe …",
+   "nopți",
+   [
+    "noapți",
+    "nopte",
+    "noapte"
+   ],
+   "Noapte – nopți.",
+   "🌙"
+  ],
+  [
+   "O stea, multe …",
+   "stele",
+   [
+    "steale",
+    "stea",
+    "steli"
+   ],
+   "Stea – stele.",
+   "⭐"
+  ],
+  [
+   "Multe flori, o …",
+   "floare",
+   [
+    "flore",
+    "floară",
+    "fluare"
+   ],
+   "Flori – floare, cu oa.",
+   "🌷"
+  ],
+  [
+   "Multe porți, o …",
+   "poartă",
+   [
+    "portă",
+    "puartă",
+    "poarte"
+   ],
+   "Porți – poartă, cu oa.",
+   "🚪"
+  ],
+  [
+   "Multe seri, o …",
+   "seară",
+   [
+    "siară",
+    "seare",
+    "seari"
+   ],
+   "Seri – seară, cu ea.",
+   "🌆"
+  ],
+  [
+   "Ce cuvânt te ajută să scrii fereastră?",
+   "ferestre",
+   [
+    "fereastra",
+    "fier",
+    "frate"
+   ],
+   "Ferestre e din aceeași familie: e, apoi ea."
+  ],
+  [
+   "Ce cuvânt te ajută să scrii școală?",
+   "școli",
+   [
+    "școala",
+    "coală",
+    "cale"
+   ],
+   "Școli e din aceeași familie: o, apoi oa."
+  ],
+  [
+   "Completează: Am cumpărat zece ___.",
+   "ouă",
+   [
+    "oua",
+    "oue",
+    "oă"
+   ],
+   "Ouă se termină cu uă.",
+   "🥚"
+  ],
+  [
+   "Completează: Afară ___ de dimineață.",
+   "plouă",
+   [
+    "ploue",
+    "ploă",
+    "ploaă"
+   ],
+   "Plouă se termină cu uă.",
+   "🌧️"
+  ],
+  [
+   "Completează: Am ___ pisici.",
+   "două",
+   [
+    "doue",
+    "doă",
+    "doaă"
+   ],
+   "Două se termină cu uă.",
+   "🐱"
+  ],
+  [
+   "Completează: Fratele meu are ___ ani.",
+   "nouă",
+   [
+    "noue",
+    "noă",
+    "noaă"
+   ],
+   "Nouă se termină cu uă.",
+   "9️⃣"
+  ],
+  [
+   "Completează: ___ de azi e frumoasă.",
+   "Ziua",
+   [
+    "Ziuă",
+    "Zioa",
+    "Ziue"
+   ],
+   "O zi, ziua: scriem ua, fără căciulă.",
+   "☀️"
+  ],
+  [
+   "Completează: ___ strălucește pe cer.",
+   "Steaua",
+   [
+    "Steauă",
+    "Stelua",
+    "Steoa"
+   ],
+   "O stea, steaua: scriem ua.",
+   "⭐"
+  ],
+  [
+   "Completează: ___ este colegul meu.",
+   "El",
+   [
+    "Iel",
+    "Eli",
+    "Ieli"
+   ],
+   "El se scrie doar cu e.",
+   "👦"
+  ],
+  [
+   "Completează: ___ are o pisică.",
+   "Ea",
+   [
+    "Ia",
+    "Iea",
+    "Eaa"
+   ],
+   "Ea, cuvântul mic, se scrie doar cu e.",
+   "👧"
+  ],
+  [
+   "Completează: Afară ___ frig.",
+   "este",
+   [
+    "ieste",
+    "iesti",
+    "estă"
+   ],
+   "Este se scrie doar cu e."
+  ],
+  [
+   "Completează: Ieri ___ soare.",
+   "era",
+   [
+    "iera",
+    "eara",
+    "iara"
+   ],
+   "Era se scrie doar cu e.",
+   "☀️"
+  ],
+  [
+   "Completează: ___ merg la școală.",
+   "Eu",
+   [
+    "Ieu",
+    "Eo",
+    "Iou"
+   ],
+   "Eu se scrie doar cu e.",
+   "🎒"
+  ],
+  [
+   "Completează: Copiii se joacă. ___ sunt veseli.",
+   "Ei",
+   [
+    "Iei",
+    "Iii",
+    "Eii"
+   ],
+   "Ei se scrie doar cu e."
+  ],
+  [
+   "Completează: Fetele cântă. ___ cântă frumos.",
+   "Ele",
+   [
+    "Iele",
+    "Ielle",
+    "Elle"
+   ],
+   "Ele se scrie doar cu e."
+  ],
+  [
+   "Care cuvânt este scris corect?",
+   "soare",
+   [
+    "sore",
+    "suare",
+    "seare"
+   ],
+   "Soare, cu oa.",
+   "☀️"
+  ],
+  [
+   "Care cuvânt este scris corect?",
+   "toamnă",
+   [
+    "tomnă",
+    "tuamnă",
+    "teamnă"
+   ],
+   "Toamnă, cu oa.",
+   "🍂"
+  ],
+  [
+   "Care cuvânt este scris corect?",
+   "leagăn",
+   [
+    "legăn",
+    "liagăn",
+    "loagăn"
+   ],
+   "Leagăn, cu ea.",
+   "🎠"
+  ],
+  [
+   "Care cuvânt este scris corect?",
+   "dimineață",
+   [
+    "diminiață",
+    "dimineță",
+    "diminoață"
+   ],
+   "Dimineață, cu ea.",
+   "🌅"
+  ],
+  [
+   "Care cuvânt este scris corect?",
+   "iarbă",
+   [
+    "earbă",
+    "arbă",
+    "ierbă"
+   ],
+   "Iarbă, cu ia.",
+   "🌿"
+  ],
+  [
+   "Care cuvânt este scris corect?",
+   "vierme",
+   [
+    "virme",
+    "viarme",
+    "veerme"
+   ],
+   "Vierme, cu ie.",
+   "🪱"
+  ],
+  [
+   "Care cuvânt este scris corect?",
+   "broască",
+   [
+    "broscă",
+    "bruască",
+    "brească"
+   ],
+   "Broască, cu oa.",
+   "🐸"
+  ],
+  [
+   "Care cuvânt este scris corect?",
+   "vioară",
+   [
+    "viară",
+    "viuară",
+    "vioră"
+   ],
+   "Vioară, cu oa.",
+   "🎻"
+  ],
+  [
+   "Care cuvânt este scris corect?",
+   "cireașă",
+   [
+    "cirașă",
+    "cireșă",
+    "ciriașă"
+   ],
+   "Cireașă, cu ea.",
+   "🍒"
+  ],
+  [
+   "Care cuvânt este scris corect?",
+   "piatră",
+   [
+    "peatră",
+    "pietră",
+    "pitră"
+   ],
+   "Piatră, cu ia.",
+   "🪨"
+  ],
+  [
+   "Care cuvânt nu se potrivește? două, nouă, ouă, ziua",
+   "ziua",
+   [
+    "două",
+    "nouă",
+    "ouă"
+   ],
+   "Ziua are ua. Celelalte au uă."
+  ],
+  [
+   "Care cuvânt nu se potrivește? floare, școală, soare, seară",
+   "seară",
+   [
+    "floare",
+    "școală",
+    "soare"
+   ],
+   "Seară are ea. Celelalte au oa."
+  ],
+  [
+   "Care cuvânt nu se potrivește? iarnă, iarbă, iapă, iepure",
+   "iepure",
+   [
+    "iarnă",
+    "iarbă",
+    "iapă"
+   ],
+   "Iepure are ie. Celelalte au ia."
+  ],
+  [
+   "Care cuvânt nu se potrivește? eu, el, ea, ied",
+   "ied",
+   [
+    "eu",
+    "el",
+    "ea"
+   ],
+   "Ied se scrie cu ie. Eu, el, ea doar cu e."
+  ],
+  [
+   "Ce grup are cuvântul cafea la sfârșit?",
+   "ea",
+   [
+    "ia",
+    "oa",
+    "ua"
+   ],
+   "Ca-fea: ea.",
+   "☕"
+  ],
+  [
+   "Ce grup are cuvântul ziua la sfârșit?",
+   "ua",
+   [
+    "uă",
+    "ia",
+    "oa"
+   ],
+   "Ziua: ua, fără căciulă.",
+   "☀️"
+  ],
+  [
+   "Care cuvânt este scris corect?",
+   "noapte",
+   [
+    "nopte",
+    "nuapte",
+    "neapte"
+   ],
+   "Noapte, cu oa.",
+   "🌙"
+  ],
+  [
+   "Care cuvânt este scris corect?",
+   "oaie",
+   [
+    "oae",
+    "uaie",
+    "eaie"
+   ],
+   "Oaie, cu oa.",
+   "🐑"
+  ],
+  [
+   "Care cuvânt este scris corect?",
+   "lalea",
+   [
+    "lalia",
+    "lale",
+    "laloa"
+   ],
+   "Lalea, cu ea.",
+   "🌷"
+  ],
+  [
+   "Care cuvânt este scris corect?",
+   "ieri",
+   [
+    "eri",
+    "iari",
+    "ire"
+   ],
+   "Ieri, cu ie.",
+   "📅"
+  ],
+  [
+   "Completează: Am citit ___ povești.",
+   "nouă",
+   [
+    "noue",
+    "noă",
+    "noaă"
+   ],
+   "Nouă se termină cu uă.",
+   "📚"
+  ],
+  [
+   "Completează: Bunica a adus ___ de la găini.",
+   "ouă",
+   [
+    "oue",
+    "oă",
+    "oaă"
+   ],
+   "Ouă se termină cu uă.",
+   "🥚"
+  ],
+  [
+   "Completează: Mihai ___ cel mai înalt din clasă.",
+   "este",
+   [
+    "ieste",
+    "iesti",
+    "estă"
+   ],
+   "Este se scrie doar cu e."
+  ],
+  [
+   "Completează: Bunicul ___ pădurar.",
+   "era",
+   [
+    "iera",
+    "eara",
+    "iara"
+   ],
+   "Era se scrie doar cu e.",
+   "🌲"
+  ],
+  [
+   "Completează: ___ școlii e verde.",
+   "Poarta",
+   [
+    "Porta",
+    "Puarta",
+    "Pearta"
+   ],
+   "Porți – poarta: cu oa.",
+   "🚪"
+  ],
+  [
+   "Completează: În curte este un ___ mic.",
+   "ied",
+   [
+    "ed",
+    "ead",
+    "eid"
+   ],
+   "Ied se scrie cu ie.",
+   "🐐"
+  ],
+  [
+   "Ce grup are cuvântul toamnă?",
+   "oa",
+   [
+    "ea",
+    "ia",
+    "ua"
+   ],
+   "Toam-nă: oa.",
+   "🍂"
+  ],
+  [
+   "Ce grup are cuvântul iaurt la început?",
+   "ia",
+   [
+    "ie",
+    "ea",
+    "oa"
+   ],
+   "Ia-urt: ia.",
+   "🥛"
+  ],
+  [
+   "Ce grup are cuvântul ouă la sfârșit?",
+   "uă",
+   [
+    "ua",
+    "oa",
+    "ea"
+   ],
+   "O-uă: uă, cu căciulă.",
+   "🥚"
+  ]
+ ],
+ "greu": [
+  [
+   "Care propoziție este scrisă corect?",
+   "Ea are un ied.",
+   [
+    "Ia are un ied.",
+    "Ea are un ed.",
+    "Iea are un ied."
+   ],
+   "Ea doar cu e, ied cu ie.",
+   "👧"
+  ],
+  [
+   "Care propoziție este scrisă corect?",
+   "El este acasă.",
+   [
+    "Iel este acasă.",
+    "El ieste acasă.",
+    "Iel ieste acasă."
+   ],
+   "El și este se scriu doar cu e.",
+   "🏠"
+  ],
+  [
+   "Care propoziție este scrisă corect?",
+   "Eu am două ouă.",
+   [
+    "Ieu am două ouă.",
+    "Eu am doua oua.",
+    "Eu am două oua."
+   ],
+   "Eu cu e. Două și ouă cu uă.",
+   "🥚"
+  ],
+  [
+   "Care propoziție este scrisă corect?",
+   "Ziua plouă des.",
+   [
+    "Ziuă plouă des.",
+    "Ziua ploua des.",
+    "Ziuă ploua des."
+   ],
+   "Ziua cu ua, plouă cu uă.",
+   "🌧️"
+  ],
+  [
+   "Care propoziție este scrisă corect?",
+   "Iarna era foarte grea.",
+   [
+    "Earna era foarte grea.",
+    "Iarna iera foarte grea.",
+    "Iarna era forte grea."
+   ],
+   "Iarna cu ia, era doar cu e, foarte cu oa.",
+   "❄️"
+  ],
+  [
+   "Care propoziție este scrisă corect?",
+   "Steaua strălucește în noapte.",
+   [
+    "Steauă strălucește în noapte.",
+    "Steaua strălucește în nopte.",
+    "Stela strălucește în noapte."
+   ],
+   "Steaua cu ua, noapte cu oa.",
+   "⭐"
+  ],
+  [
+   "Care propoziție este scrisă corect?",
+   "Iepurele mănâncă iarbă.",
+   [
+    "Epurele mănâncă iarbă.",
+    "Iepurele mănâncă earbă.",
+    "Iepurele mănâncă ierbă."
+   ],
+   "Iepure cu ie, iarbă cu ia.",
+   "🐇"
+  ],
+  [
+   "Care propoziție este scrisă corect?",
+   "Ele au nouă flori.",
+   [
+    "Iele au nouă flori.",
+    "Ele au noua flori.",
+    "Ele au nouă floari."
+   ],
+   "Ele cu e, nouă cu uă, flori doar cu o.",
+   "💐"
+  ],
+  [
+   "Care propoziție este scrisă corect?",
+   "Seara, florile se închid.",
+   [
+    "Siara, florile se închid.",
+    "Seara, floarile se închid.",
+    "Sera, florile se închid."
+   ],
+   "Seara cu ea; florile doar cu o.",
+   "🌆"
+  ],
+  [
+   "Care propoziție este scrisă corect?",
+   "La școală sunt două ferestre.",
+   [
+    "La școlă sunt două ferestre.",
+    "La școală sunt doua ferestre.",
+    "La școală sunt două fereastre."
+   ],
+   "Școală, două, ferestre.",
+   "🏫"
+  ],
+  [
+   "Câte cuvinte sunt scrise greșit? Ieu am o flore.",
+   "două",
+   [
+    "unul",
+    "trei",
+    "niciunul"
+   ],
+   "Ieu și flore. Corect: eu, floare."
+  ],
+  [
+   "Câte cuvinte sunt scrise greșit? Iel are doua ouă.",
+   "două",
+   [
+    "unul",
+    "trei",
+    "niciunul"
+   ],
+   "Iel și doua. Corect: el, două."
+  ],
+  [
+   "Câte cuvinte sunt scrise greșit? Ea ieste în școală.",
+   "unul",
+   [
+    "două",
+    "trei",
+    "niciunul"
+   ],
+   "Doar ieste. Corect: este."
+  ],
+  [
+   "Câte cuvinte sunt scrise greșit? Ziua de ieri a fost frumoasă.",
+   "niciunul",
+   [
+    "unul",
+    "două",
+    "trei"
+   ],
+   "Toate sunt scrise corect."
+  ],
+  [
+   "Câte cuvinte au grupul oa? Toamna, broasca doarme sub o piatră.",
+   "trei",
+   [
+    "două",
+    "patru",
+    "unul"
+   ],
+   "Toamna, broasca, doarme. Piatră are ia."
+  ],
+  [
+   "Câte cuvinte au grupul uă? Plouă de două zile și am nouă ani.",
+   "trei",
+   [
+    "două",
+    "patru",
+    "unul"
+   ],
+   "Plouă, două, nouă."
+  ],
+  [
+   "Câte cuvinte se scriu doar cu e la început? Eu și ea suntem colegi.",
+   "două",
+   [
+    "unul",
+    "trei",
+    "niciunul"
+   ],
+   "Eu și ea."
+  ],
+  [
+   "Câte cuvinte au grupul ea? Seara, lângă fereastră, beau o cafea.",
+   "trei",
+   [
+    "două",
+    "patru",
+    "unul"
+   ],
+   "Seara, fereastră, cafea."
+  ],
+  [
+   "De ce scriem flori fără a?",
+   "pentru că se aude doar o",
+   [
+    "pentru că e la plural",
+    "pentru că e scurt",
+    "pentru că e o regulă cu r"
+   ],
+   "În flori se aude doar o, nu oa."
+  ],
+  [
+   "Ce cuvânt are uă la sfârșit?",
+   "rouă",
+   [
+    "ziua",
+    "steaua",
+    "cafea"
+   ],
+   "Rouă, ca ouă și plouă, se termină cu uă."
+  ],
+  [
+   "Ce cuvânt are ua la sfârșit?",
+   "steaua",
+   [
+    "două",
+    "nouă",
+    "plouă"
+   ],
+   "O stea, steaua: ua, fără căciulă."
+  ],
+  [
+   "Ce cuvânt se scrie cu ie la început?",
+   "ieri",
+   [
+    "eu",
+    "ele",
+    "este"
+   ],
+   "Ieri se scrie cu ie. Eu, ele, este doar cu e."
+  ],
+  [
+   "Ce cuvânt se scrie doar cu e la început?",
+   "era",
+   [
+    "iepure",
+    "ied",
+    "ieri"
+   ],
+   "Era se scrie doar cu e."
+  ],
+  [
+   "Ce cuvânt se scrie cu ia la început?",
+   "iaurt",
+   [
+    "eu",
+    "ea",
+    "era"
+   ],
+   "Iaurt se scrie cu ia.",
+   "🥛"
+  ],
+  [
+   "Câte cuvinte au grupul ia? Iarna, iapa stă lângă o piatră.",
+   "trei",
+   [
+    "două",
+    "patru",
+    "unul"
+   ],
+   "Iarna, iapa, piatră."
+  ],
+  [
+   "Câte cuvinte au grupul ie? Ieri am văzut un iepure și un ied.",
+   "trei",
+   [
+    "două",
+    "patru",
+    "unul"
+   ],
+   "Ieri, iepure, ied."
+  ],
+  [
+   "Câte cuvinte sunt scrise greșit? Iepurele mănâncă earbă.",
+   "unul",
+   [
+    "două",
+    "trei",
+    "niciunul"
+   ],
+   "Earbă. Corect: iarbă."
+  ],
+  [
+   "Câte cuvinte sunt scrise greșit? Iele au noua mere.",
+   "două",
+   [
+    "unul",
+    "trei",
+    "niciunul"
+   ],
+   "Iele și noua. Corect: ele, nouă."
+  ],
+  [
+   "Care pereche te ajută să scrii corect?",
+   "floare – flori",
+   [
+    "floare – fluture",
+    "seară – sare",
+    "poartă – parte"
+   ],
+   "Floare și flori sunt din aceeași familie."
+  ],
+  [
+   "Gândește-te la porți. Cum scrii cuvântul?",
+   "poartă",
+   [
+    "peartă",
+    "piartă",
+    "puartă"
+   ],
+   "Porți – poartă: o devine oa.",
+   "🚪"
+  ],
+  [
+   "Gândește-te la roți. Cum scrii cuvântul?",
+   "roată",
+   [
+    "reată",
+    "riată",
+    "ruată"
+   ],
+   "Roți – roată.",
+   "🛞"
+  ],
+  [
+   "Gândește-te la seri. Cum scrii cuvântul?",
+   "seară",
+   [
+    "siară",
+    "soară",
+    "suară"
+   ],
+   "Seri – seară: e devine ea.",
+   "🌆"
+  ],
+  [
+   "Gândește-te la ferestre. Cum scrii cuvântul?",
+   "fereastră",
+   [
+    "feriastră",
+    "feroastră",
+    "ferastră"
+   ],
+   "Ferestre – fereastră.",
+   "🪟"
+  ],
+  [
+   "Gândește-te la pietre. Cum scrii cuvântul?",
+   "piatră",
+   [
+    "peatră",
+    "poatră",
+    "pitră"
+   ],
+   "Pietre – piatră.",
+   "🪨"
+  ],
+  [
+   "Gândește-te la nopți. Cum scrii cuvântul?",
+   "noapte",
+   [
+    "neapte",
+    "niapte",
+    "nopte"
+   ],
+   "Nopți – noapte.",
+   "🌙"
+  ],
+  [
+   "Gândește-te la mori. Cum scrii cuvântul?",
+   "moară",
+   [
+    "meară",
+    "miară",
+    "muară"
+   ],
+   "Mori – moară."
+  ],
+  [
+   "Gândește-te la cozi. Cum scrii cuvântul?",
+   "coadă",
+   [
+    "ceadă",
+    "cuadă",
+    "codă"
+   ],
+   "Cozi – coadă.",
+   "🦊"
+  ],
+  [
+   "Care cuvinte au amândouă uă?",
+   "două și nouă",
+   [
+    "ziua și ouă",
+    "steaua și plouă",
+    "ziua și steaua"
+   ],
+   "Două și nouă se termină cu uă."
+  ],
+  [
+   "Care cuvinte au amândouă ua?",
+   "ziua și steaua",
+   [
+    "două și ziua",
+    "nouă și steaua",
+    "ouă și plouă"
+   ],
+   "Ziua și steaua: ua, fără căciulă."
+  ],
+  [
+   "Care cuvânt nu se potrivește? noapte, poartă, piatră, roată",
+   "piatră",
+   [
+    "noapte",
+    "poartă",
+    "roată"
+   ],
+   "Piatră are ia. Celelalte au oa."
+  ],
+  [
+   "Care cuvânt nu se potrivește? ieri, ied, iepure, iarnă",
+   "iarnă",
+   [
+    "ieri",
+    "ied",
+    "iepure"
+   ],
+   "Iarnă are ia. Celelalte au ie."
+  ],
+  [
+   "Care cuvânt nu se potrivește? ea, eu, el, iepure",
+   "iepure",
+   [
+    "ea",
+    "eu",
+    "el"
+   ],
+   "Iepure se scrie cu ie. Ceilalți doar cu e."
+  ],
+  [
+   "În cuvântul flori se scrie oa.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "În flori se aude doar o."
+  ],
+  [
+   "Steaua se scrie cu ua, fără căciulă.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "O stea, steaua: ua."
+  ],
+  [
+   "Cuvântul este se scrie ieste.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Este se scrie doar cu e."
+  ],
+  [
+   "Ce cuvânt obții dacă pui ea în s__ră?",
+   "seară",
+   [
+    "soară",
+    "siară",
+    "sară"
+   ],
+   "S + ea + ră = seară.",
+   "🌆"
+  ],
+  [
+   "Care propoziție este scrisă corect?",
+   "Vioara cântă seara.",
+   [
+    "Viora cântă seara.",
+    "Vioara cântă sera.",
+    "Vioara cântă siara."
+   ],
+   "Vioara cu oa, seara cu ea.",
+   "🎻"
+  ],
+  [
+   "Care propoziție este scrisă corect?",
+   "Pe poartă stă o broască.",
+   [
+    "Pe portă stă o broască.",
+    "Pe poartă stă o broscă.",
+    "Pe puartă stă o broască."
+   ],
+   "Poartă și broască, cu oa.",
+   "🐸"
+  ],
+  [
+   "Care propoziție este scrisă corect?",
+   "Iapa și iedul sunt în curte.",
+   [
+    "Eapa și iedul sunt în curte.",
+    "Iapa și edul sunt în curte.",
+    "Iapa și iadul sunt în curte."
+   ],
+   "Iapa cu ia, iedul cu ie.",
+   "🐴"
+  ],
+  [
+   "Care propoziție este scrisă corect?",
+   "Ieri a nins toată ziua.",
+   [
+    "Eri a nins toată ziua.",
+    "Ieri a nins totă ziua.",
+    "Ieri a nins toată ziuă."
+   ],
+   "Ieri cu ie, toată cu oa, ziua cu ua.",
+   "❄️"
+  ],
+  [
+   "Care propoziție este scrisă corect?",
+   "Eu și ea mâncăm iaurt.",
+   [
+    "Ieu și ea mâncăm iaurt.",
+    "Eu și ia mâncăm iaurt.",
+    "Eu și ea mâncăm eaurt."
+   ],
+   "Eu, ea doar cu e; iaurt cu ia.",
+   "🥛"
+  ],
+  [
+   "Câte cuvinte au grupul ea? Seara, ea citește lângă fereastră.",
+   "trei",
+   [
+    "două",
+    "patru",
+    "unul"
+   ],
+   "Seara, ea, fereastră."
+  ],
+  [
+   "Care cuvânt este scris greșit?",
+   "școali",
+   [
+    "flori",
+    "seri",
+    "porți"
+   ],
+   "Corect: școli, doar cu o."
+  ],
+  [
+   "Care cuvânt este scris greșit?",
+   "ieste",
+   [
+    "eu",
+    "ele",
+    "ied"
+   ],
+   "Corect: este, doar cu e."
+  ],
+  [
+   "Care cuvânt este scris greșit?",
+   "ziuă",
+   [
+    "două",
+    "nouă",
+    "steaua"
+   ],
+   "Corect: ziua, fără căciulă."
+  ],
+  [
+   "Care propoziție este scrisă corect?",
+   "Toamna cad frunzele.",
+   [
+    "Tomna cad frunzele.",
+    "Tuamna cad frunzele.",
+    "Toamna cad frunzeale."
+   ],
+   "Toamna, cu oa.",
+   "🍂"
+  ]
+ ]
+}

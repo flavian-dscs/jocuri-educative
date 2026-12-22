@@ -1,0 +1,1792 @@
+{
+ "id": "2-limba-moderna-acasa-si-la-scoala",
+ "titlu": "Instrucțiuni pentru grup; activitățile mele la școală și acasă",
+ "clasa": 2,
+ "materie": "limba-moderna",
+ "usor": [
+  [
+   "Ce înseamnă „Stand up!”?",
+   "Ridicați-vă!",
+   [
+    "Așezați-vă!",
+    "Ascultați!",
+    "Deschideți cărțile!"
+   ],
+   "Stand up = ridică-te.",
+   "🧍"
+  ],
+  [
+   "Ce înseamnă „Sit down!”?",
+   "Așezați-vă!",
+   [
+    "Ridicați-vă!",
+    "Scrieți!",
+    "Închideți cărțile!"
+   ],
+   "Sit down = așază-te.",
+   "🪑"
+  ],
+  [
+   "Ce înseamnă „Listen!”?",
+   "Ascultați!",
+   [
+    "Scrieți!",
+    "Citiți!",
+    "Desenați!"
+   ],
+   "Listen = ascultă.",
+   "👂"
+  ],
+  [
+   "Ce înseamnă „Open your books!”?",
+   "Deschideți cărțile!",
+   [
+    "Închideți cărțile!",
+    "Citiți cărțile!",
+    "Luați cărțile!"
+   ],
+   "Open = deschide.",
+   "📖"
+  ],
+  [
+   "Ce înseamnă „Close your books!”?",
+   "Închideți cărțile!",
+   [
+    "Deschideți cărțile!",
+    "Desenați în cărți!",
+    "Citiți cărțile!"
+   ],
+   "Close = închide.",
+   "📕"
+  ],
+  [
+   "Cum spui „Ridicați-vă!”?",
+   "Stand up!",
+   [
+    "Sit down!",
+    "Listen!",
+    "Close!"
+   ],
+   "Ridicați-vă = Stand up.",
+   "🧍"
+  ],
+  [
+   "Cum spui „Așezați-vă!”?",
+   "Sit down!",
+   [
+    "Stand up!",
+    "Open!",
+    "Listen!"
+   ],
+   "Așezați-vă = Sit down.",
+   "🪑"
+  ],
+  [
+   "Cum spui „Ascultați!”?",
+   "Listen!",
+   [
+    "Look!",
+    "Sit down!",
+    "Write!"
+   ],
+   "Ascultați = Listen.",
+   "👂"
+  ],
+  [
+   "Profesorul spune „Open your books!” Ce faceți?",
+   "deschidem cărțile",
+   [
+    "închidem cărțile",
+    "ne ridicăm",
+    "ne așezăm"
+   ],
+   "Open = deschide.",
+   "📖"
+  ],
+  [
+   "Profesorul spune „Stand up!” Ce faceți?",
+   "ne ridicăm",
+   [
+    "ne așezăm",
+    "ascultăm",
+    "scriem"
+   ],
+   "Stand up = ridicați-vă.",
+   "🧍"
+  ],
+  [
+   "Profesorul spune „Sit down!” Ce faceți?",
+   "ne așezăm",
+   [
+    "ne ridicăm",
+    "citim",
+    "cântăm"
+   ],
+   "Sit down = așezați-vă.",
+   "🪑"
+  ],
+  [
+   "Profesorul spune „Close your books!” Ce faceți?",
+   "închidem cărțile",
+   [
+    "deschidem cărțile",
+    "desenăm",
+    "ne ridicăm"
+   ],
+   "Close = închide.",
+   "📕"
+  ],
+  [
+   "Ce înseamnă „I read”?",
+   "citesc",
+   [
+    "scriu",
+    "desenez",
+    "cânt"
+   ],
+   "Read = a citi.",
+   "📖"
+  ],
+  [
+   "Ce înseamnă „I write”?",
+   "scriu",
+   [
+    "citesc",
+    "desenez",
+    "mă joc"
+   ],
+   "Write = a scrie.",
+   "✏️"
+  ],
+  [
+   "Ce înseamnă „I draw”?",
+   "desenez",
+   [
+    "scriu",
+    "citesc",
+    "cânt"
+   ],
+   "Draw = a desena.",
+   "🖍️"
+  ],
+  [
+   "Ce înseamnă „I play”?",
+   "mă joc",
+   [
+    "dorm",
+    "scriu",
+    "citesc"
+   ],
+   "Play = a se juca.",
+   "⚽"
+  ],
+  [
+   "Ce înseamnă „I sing”?",
+   "cânt",
+   [
+    "dansez",
+    "citesc",
+    "scriu"
+   ],
+   "Sing = a cânta.",
+   "🎵"
+  ],
+  [
+   "Cum spui „citesc”?",
+   "I read",
+   [
+    "I write",
+    "I play",
+    "I sing"
+   ],
+   "Citesc = I read.",
+   "📖"
+  ],
+  [
+   "Cum spui „scriu”?",
+   "I write",
+   [
+    "I read",
+    "I draw",
+    "I sing"
+   ],
+   "Scriu = I write.",
+   "✏️"
+  ],
+  [
+   "Cum spui „desenez”?",
+   "I draw",
+   [
+    "I write",
+    "I play",
+    "I read"
+   ],
+   "Desenez = I draw.",
+   "🖍️"
+  ],
+  [
+   "Cum spui „mă joc”?",
+   "I play",
+   [
+    "I sing",
+    "I read",
+    "I write"
+   ],
+   "Mă joc = I play.",
+   "⚽"
+  ],
+  [
+   "Cum spui „cânt”?",
+   "I sing",
+   [
+    "I sit",
+    "I draw",
+    "I play"
+   ],
+   "Cânt = I sing.",
+   "🎵"
+  ],
+  [
+   "Ce înseamnă „I brush my teeth”?",
+   "mă spăl pe dinți",
+   [
+    "mă spăl pe față",
+    "mă culc",
+    "mă pieptăn"
+   ],
+   "Teeth = dinți.",
+   "🪥"
+  ],
+  [
+   "Ce înseamnă „I wash my face”?",
+   "mă spăl pe față",
+   [
+    "mă spăl pe dinți",
+    "mă culc",
+    "mă îmbrac"
+   ],
+   "Face = față.",
+   "🧼"
+  ],
+  [
+   "Ce înseamnă „I go to bed”?",
+   "mă culc",
+   [
+    "mă trezesc",
+    "merg la școală",
+    "mă joc"
+   ],
+   "Go to bed = a merge la culcare.",
+   "🛏️"
+  ],
+  [
+   "Ce înseamnă „at school”?",
+   "la școală",
+   [
+    "acasă",
+    "în parc",
+    "la bunici"
+   ],
+   "School = școală.",
+   "🏫"
+  ],
+  [
+   "Ce înseamnă „at home”?",
+   "acasă",
+   [
+    "la școală",
+    "afară",
+    "în parc"
+   ],
+   "Home = casă, acasă.",
+   "🏠"
+  ],
+  [
+   "Seara te culci. Ce spui?",
+   "I go to bed.",
+   [
+    "I write.",
+    "Stand up!",
+    "I go to school."
+   ],
+   "Mă culc = I go to bed.",
+   "🛏️"
+  ],
+  [
+   "Dimineața te speli pe dinți. Ce spui?",
+   "I brush my teeth.",
+   [
+    "I wash my face.",
+    "I go to bed.",
+    "I read a book."
+   ],
+   "Mă spăl pe dinți = I brush my teeth.",
+   "🪥"
+  ],
+  [
+   "La ora de muzică…",
+   "I sing.",
+   [
+    "I write.",
+    "I go to bed.",
+    "I brush my teeth."
+   ],
+   "La muzică cântăm.",
+   "🎵"
+  ],
+  [
+   "În pauză…",
+   "I play.",
+   [
+    "I go to bed.",
+    "I wash my face.",
+    "I write."
+   ],
+   "În pauză ne jucăm.",
+   "⚽"
+  ],
+  [
+   "La ora de desen…",
+   "I draw.",
+   [
+    "I sing.",
+    "I go to bed.",
+    "I brush my teeth."
+   ],
+   "La desen desenăm.",
+   "🖍️"
+  ],
+  [
+   "„Stand up!” înseamnă „Așezați-vă!”.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Stand up = ridicați-vă.",
+   "🧍"
+  ],
+  [
+   "„Listen!” înseamnă „Ascultați!”.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Listen = ascultă.",
+   "👂"
+  ],
+  [
+   "„I read” înseamnă „citesc”.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Read = a citi.",
+   "📖"
+  ],
+  [
+   "„I sing” înseamnă „scriu”.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "I sing = cânt.",
+   "🎵"
+  ],
+  [
+   "Contrariul lui „Stand up!” este…",
+   "Sit down!",
+   [
+    "Listen!",
+    "Open!",
+    "Read!"
+   ],
+   "Ridică-te ↔ așază-te.",
+   "↕️"
+  ],
+  [
+   "Contrariul lui „Open your books!” este…",
+   "Close your books!",
+   [
+    "Read your books!",
+    "Listen!",
+    "Stand up!"
+   ],
+   "Deschide ↔ închide.",
+   "📖"
+  ],
+  [
+   "Contrariul lui „Sit down!” este…",
+   "Stand up!",
+   [
+    "Close!",
+    "Write!",
+    "Listen!"
+   ],
+   "Așază-te ↔ ridică-te.",
+   "↕️"
+  ],
+  [
+   "Ce cuvânt lipsește? „___ your books!” (deschideți)",
+   "Open",
+   [
+    "Close",
+    "Read",
+    "Sit"
+   ],
+   "Deschideți = open.",
+   "📖"
+  ],
+  [
+   "Ce cuvânt lipsește? „Sit ___!”",
+   "down",
+   [
+    "up",
+    "on",
+    "in"
+   ],
+   "Sit down!",
+   "🪑"
+  ],
+  [
+   "Ce cuvânt lipsește? „Stand ___!”",
+   "up",
+   [
+    "down",
+    "on",
+    "in"
+   ],
+   "Stand up!",
+   "🧍"
+  ],
+  [
+   "Ce cuvânt lipsește? „I brush my ___.” (dinți)",
+   "teeth",
+   [
+    "face",
+    "hands",
+    "hair"
+   ],
+   "Dinți = teeth.",
+   "🪥"
+  ],
+  [
+   "Ce cuvânt lipsește? „I wash my ___.” (față)",
+   "face",
+   [
+    "teeth",
+    "bed",
+    "book"
+   ],
+   "Față = face.",
+   "🧼"
+  ],
+  [
+   "Ce înseamnă „teeth”?",
+   "dinți",
+   [
+    "față",
+    "mâini",
+    "ochi"
+   ],
+   "Teeth = dinți.",
+   "🦷"
+  ],
+  [
+   "Ce înseamnă „face”?",
+   "față",
+   [
+    "dinți",
+    "păr",
+    "mână"
+   ],
+   "Face = față.",
+   "🙂"
+  ],
+  [
+   "Ce înseamnă „bed”?",
+   "pat",
+   [
+    "carte",
+    "casă",
+    "baie"
+   ],
+   "Bed = pat.",
+   "🛏️"
+  ],
+  [
+   "Ce înseamnă „school”?",
+   "școală",
+   [
+    "casă",
+    "parc",
+    "magazin"
+   ],
+   "School = școală.",
+   "🏫"
+  ],
+  [
+   "Ce înseamnă „home”?",
+   "acasă",
+   [
+    "școală",
+    "parc",
+    "grădină"
+   ],
+   "Home = acasă.",
+   "🏠"
+  ],
+  [
+   "Unde scrii de obicei pe caiet, la ore?",
+   "at school",
+   [
+    "at the zoo",
+    "in the bath",
+    "in bed"
+   ],
+   "Scriem la școală.",
+   "🏫"
+  ],
+  [
+   "Unde te speli pe dinți?",
+   "at home",
+   [
+    "at school",
+    "in the park",
+    "at the zoo"
+   ],
+   "Ne spălăm pe dinți acasă.",
+   "🏠"
+  ],
+  [
+   "Ce înseamnă „Look!”?",
+   "Priviți!",
+   [
+    "Ascultați!",
+    "Scrieți!",
+    "Citiți!"
+   ],
+   "Look = privește, uită-te.",
+   "👀"
+  ],
+  [
+   "Ce înseamnă „Write!”?",
+   "Scrieți!",
+   [
+    "Citiți!",
+    "Desenați!",
+    "Cântați!"
+   ],
+   "Write = scrie.",
+   "✏️"
+  ],
+  [
+   "Ce înseamnă „Read!”?",
+   "Citiți!",
+   [
+    "Scrieți!",
+    "Cântați!",
+    "Desenați!"
+   ],
+   "Read = citește.",
+   "📖"
+  ],
+  [
+   "Profesorul spune „Listen!” Ce faceți?",
+   "ascultăm",
+   [
+    "scriem",
+    "desenăm",
+    "ne ridicăm"
+   ],
+   "Listen = ascultați.",
+   "👂"
+  ],
+  [
+   "Profesorul spune „Look!” Ce faceți?",
+   "ne uităm",
+   [
+    "ascultăm",
+    "cântăm",
+    "ne așezăm"
+   ],
+   "Look = priviți.",
+   "👀"
+  ],
+  [
+   "Ce înseamnă „Hands up!”?",
+   "Sus mâinile!",
+   [
+    "Jos mâinile!",
+    "Spălați-vă pe mâini!",
+    "Ascultați!"
+   ],
+   "Hands up = ridicați mâinile.",
+   "🙋"
+  ]
+ ],
+ "normal": [
+  [
+   "Ce înseamnă „All boys, stand up!”?",
+   "Toți băieții se ridică!",
+   [
+    "Toate fetele se ridică!",
+    "Toți băieții se așază!",
+    "Toți copiii se ridică!"
+   ],
+   "All boys = toți băieții.",
+   "👦"
+  ],
+  [
+   "Ce înseamnă „All girls, hands up!”?",
+   "Toate fetele ridică mâinile!",
+   [
+    "Toți băieții ridică mâinile!",
+    "Toate fetele se așază!",
+    "Toate fetele închid cărțile!"
+   ],
+   "All girls = toate fetele.",
+   "👧"
+  ],
+  [
+   "Ce înseamnă „All children, take a notebook!”?",
+   "Toți copiii iau un caiet!",
+   [
+    "Toți copiii iau o carte!",
+    "Toate fetele iau un caiet!",
+    "Toți copiii închid caietul!"
+   ],
+   "Notebook = caiet; take = ia.",
+   "📓"
+  ],
+  [
+   "Cum spui „Toți băieții se ridică!”?",
+   "All boys, stand up!",
+   [
+    "All girls, stand up!",
+    "All boys, sit down!",
+    "All children, stand up!"
+   ],
+   "Toți băieții = all boys.",
+   "👦"
+  ],
+  [
+   "Cum spui „Toate fetele ridică mâinile!”?",
+   "All girls, hands up!",
+   [
+    "All boys, hands up!",
+    "All girls, sit down!",
+    "All girls, hands down!"
+   ],
+   "Toate fetele = all girls.",
+   "👧"
+  ],
+  [
+   "Cum spui „Toți copiii se așază!”?",
+   "All children, sit down!",
+   [
+    "All children, stand up!",
+    "All boys, sit down!",
+    "All girls, sit down!"
+   ],
+   "Toți copiii = all children.",
+   "🧒"
+  ],
+  [
+   "Profesorul spune „All girls, stand up!” Ești băiat. Ce faci?",
+   "rămân așezat",
+   [
+    "mă ridic",
+    "ridic mâna",
+    "deschid cartea"
+   ],
+   "Instrucțiunea e doar pentru fete.",
+   "👦"
+  ],
+  [
+   "Profesorul spune „All boys, hands up!” Ești băiat. Ce faci?",
+   "ridic mâna",
+   [
+    "mă ridic",
+    "mă așez",
+    "închid cartea"
+   ],
+   "Hands up = sus mâinile.",
+   "🙋"
+  ],
+  [
+   "Profesorul spune „All children, close your books!” Ce faci?",
+   "închid cartea",
+   [
+    "deschid cartea",
+    "mă ridic",
+    "ascult"
+   ],
+   "Toți copiii închid cartea.",
+   "📕"
+  ],
+  [
+   "Ce înseamnă „take”?",
+   "ia",
+   [
+    "dă",
+    "deschide",
+    "închide"
+   ],
+   "Take a notebook = ia un caiet.",
+   "✋"
+  ],
+  [
+   "Ce înseamnă „notebook”?",
+   "caiet",
+   [
+    "carte",
+    "penar",
+    "tablă"
+   ],
+   "Notebook = caiet.",
+   "📓"
+  ],
+  [
+   "Ce înseamnă „children”?",
+   "copii",
+   [
+    "băieți",
+    "fete",
+    "părinți"
+   ],
+   "Children = copii.",
+   "🧒"
+  ],
+  [
+   "Ce înseamnă „boys”?",
+   "băieți",
+   [
+    "fete",
+    "copii",
+    "profesori"
+   ],
+   "Boys = băieți.",
+   "👦"
+  ],
+  [
+   "Ce înseamnă „girls”?",
+   "fete",
+   [
+    "băieți",
+    "copii",
+    "mame"
+   ],
+   "Girls = fete.",
+   "👧"
+  ],
+  [
+   "Ce înseamnă „all”?",
+   "toți, toate",
+   [
+    "niciunul",
+    "unul",
+    "doi"
+   ],
+   "All = toți.",
+   "👥"
+  ],
+  [
+   "Ce înseamnă „I read a book”?",
+   "citesc o carte",
+   [
+    "scriu o carte",
+    "desenez o carte",
+    "am o carte"
+   ],
+   "Read a book = citesc o carte.",
+   "📖"
+  ],
+  [
+   "Ce înseamnă „I play on the computer”?",
+   "mă joc pe calculator",
+   [
+    "scriu pe calculator",
+    "mă joc în parc",
+    "repar calculatorul"
+   ],
+   "Computer = calculator.",
+   "💻"
+  ],
+  [
+   "Ce înseamnă „I draw a big elephant”?",
+   "desenez un elefant mare",
+   [
+    "desenez un elefant mic",
+    "văd un elefant mare",
+    "citesc despre un elefant"
+   ],
+   "Draw = desenez; big = mare.",
+   "🐘"
+  ],
+  [
+   "Ce înseamnă „I eat a pizza”?",
+   "mănânc o pizza",
+   [
+    "fac o pizza",
+    "beau un suc",
+    "desenez o pizza"
+   ],
+   "Eat = a mânca.",
+   "🍕"
+  ],
+  [
+   "Ce înseamnă „I drink a juice”?",
+   "beau un suc",
+   [
+    "mănânc un suc",
+    "fac un suc",
+    "beau apă"
+   ],
+   "Drink = a bea; juice = suc.",
+   "🧃"
+  ],
+  [
+   "Pantomimă: Ana duce un pahar la gură. Ce face?",
+   "She drinks a juice.",
+   [
+    "She eats a pizza.",
+    "She draws an elephant.",
+    "She sings a song."
+   ],
+   "Drink = a bea.",
+   "🧃"
+  ],
+  [
+   "Pantomimă: Tom mișcă degetele pe o tastatură. Ce face?",
+   "He plays on the computer.",
+   [
+    "He drinks a juice.",
+    "He reads a book.",
+    "He brushes his teeth."
+   ],
+   "Computer = calculator.",
+   "💻"
+  ],
+  [
+   "Pantomimă: Dan mușcă dintr-o felie. Ce face?",
+   "He eats a pizza.",
+   [
+    "He drinks a juice.",
+    "He sings a song.",
+    "He goes to bed."
+   ],
+   "Eat = a mânca.",
+   "🍕"
+  ],
+  [
+   "Pantomimă: Ioana desenează în aer o trompă lungă și urechi mari. Ce face?",
+   "She draws a big elephant.",
+   [
+    "She eats a big elephant.",
+    "She reads a book.",
+    "She plays football."
+   ],
+   "Draw = desenează.",
+   "🐘"
+  ],
+  [
+   "Cum spui „Mănânc o pizza”?",
+   "I eat a pizza.",
+   [
+    "I drink a pizza.",
+    "I draw a pizza.",
+    "I eat a juice."
+   ],
+   "Eat = a mânca.",
+   "🍕"
+  ],
+  [
+   "Cum spui „Beau un suc”?",
+   "I drink a juice.",
+   [
+    "I eat a juice.",
+    "I draw a juice.",
+    "I drink a pizza."
+   ],
+   "Drink = a bea.",
+   "🧃"
+  ],
+  [
+   "Cum spui „Mă joc pe calculator”?",
+   "I play on the computer.",
+   [
+    "I read on the computer.",
+    "I play in the park.",
+    "I draw the computer."
+   ],
+   "Play = mă joc.",
+   "💻"
+  ],
+  [
+   "Cum spui „Citesc o carte”?",
+   "I read a book.",
+   [
+    "I write a book.",
+    "I draw a book.",
+    "I open a bag."
+   ],
+   "Read = citesc.",
+   "📖"
+  ],
+  [
+   "Ce faci „at school”?",
+   "I read and I write.",
+   [
+    "I go to bed.",
+    "I brush my teeth.",
+    "I wash my face."
+   ],
+   "La școală citim și scriem.",
+   "🏫"
+  ],
+  [
+   "Ce faci „at home”, seara?",
+   "I go to bed.",
+   [
+    "I write on the board.",
+    "I stand up in class.",
+    "I open my school book."
+   ],
+   "Seara acasă ne culcăm.",
+   "🏠"
+  ],
+  [
+   "Ce faci dimineața, acasă?",
+   "I wash my face.",
+   [
+    "I go to bed.",
+    "I sing at school.",
+    "I sit down in class."
+   ],
+   "Dimineața ne spălăm pe față.",
+   "🧼"
+  ],
+  [
+   "„At school, I read and I write.” Unde citește copilul?",
+   "la școală",
+   [
+    "acasă",
+    "în parc",
+    "la bunici"
+   ],
+   "At school = la școală.",
+   "🏫"
+  ],
+  [
+   "„At home, I play and I draw.” Unde se joacă copilul?",
+   "acasă",
+   [
+    "la școală",
+    "în parc",
+    "la magazin"
+   ],
+   "At home = acasă.",
+   "🏠"
+  ],
+  [
+   "Ce activitate faci și la școală, și acasă?",
+   "I read.",
+   [
+    "I go to bed.",
+    "I brush my teeth.",
+    "Stand up!"
+   ],
+   "Citim și la școală, și acasă.",
+   "📖"
+  ],
+  [
+   "Ce activitate faci de obicei doar acasă?",
+   "I go to bed.",
+   [
+    "I read.",
+    "I draw.",
+    "I write."
+   ],
+   "Ne culcăm acasă.",
+   "🛏️"
+  ],
+  [
+   "Ordinea serii:",
+   "I brush my teeth. I go to bed.",
+   [
+    "I go to bed. I brush my teeth.",
+    "I go to bed. I wash my face.",
+    "I go to school. I go to bed."
+   ],
+   "Întâi dinții, apoi culcarea.",
+   "🌙"
+  ],
+  [
+   "Ordinea în clasă:",
+   "Open your books! Read! Close your books!",
+   [
+    "Close your books! Read! Open your books!",
+    "Read! Open your books! Close your books!",
+    "Close your books! Open your books! Read!"
+   ],
+   "Deschidem, citim, închidem.",
+   "📖"
+  ],
+  [
+   "Ce cuvânt nu se potrivește: read, write, draw, school?",
+   "school",
+   [
+    "read",
+    "write",
+    "draw"
+   ],
+   "School e un loc, celelalte sunt activități.",
+   "🏫"
+  ],
+  [
+   "Ce cuvânt nu se potrivește: Stand up, Sit down, Listen, teeth?",
+   "teeth",
+   [
+    "Stand up",
+    "Sit down",
+    "Listen"
+   ],
+   "Teeth înseamnă dinți.",
+   "🦷"
+  ],
+  [
+   "Ce cuvânt nu se potrivește: eat, drink, play, pizza?",
+   "pizza",
+   [
+    "eat",
+    "drink",
+    "play"
+   ],
+   "Pizza e un aliment.",
+   "🍕"
+  ],
+  [
+   "„I go to bed” se spune seara.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Seara ne culcăm.",
+   "🌙"
+  ],
+  [
+   "„I brush my teeth” înseamnă că mă pieptăn.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Înseamnă că mă spăl pe dinți.",
+   "🪥"
+  ],
+  [
+   "„All girls, stand up!” e o instrucțiune pentru băieți.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Girls = fete.",
+   "👧"
+  ],
+  [
+   "„All children” înseamnă toți copiii.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Children = copii.",
+   "🧒"
+  ],
+  [
+   "Ce cuvânt lipsește? „I ___ a juice.” (beau)",
+   "drink",
+   [
+    "eat",
+    "draw",
+    "read"
+   ],
+   "Drink = a bea.",
+   "🧃"
+  ],
+  [
+   "Ce cuvânt lipsește? „I ___ a pizza.” (mănânc)",
+   "eat",
+   [
+    "drink",
+    "sing",
+    "write"
+   ],
+   "Eat = a mânca.",
+   "🍕"
+  ],
+  [
+   "Ce cuvânt lipsește? „All ___, stand up!” (băieți)",
+   "boys",
+   [
+    "girls",
+    "children",
+    "books"
+   ],
+   "Boys = băieți.",
+   "👦"
+  ],
+  [
+   "Ce cuvânt lipsește? „All girls, ___ up!” (mâinile)",
+   "hands",
+   [
+    "heads",
+    "books",
+    "teeth"
+   ],
+   "Hands up!",
+   "🙋"
+  ],
+  [
+   "Ce cuvânt lipsește? „At ___, I read and write.” (școală)",
+   "school",
+   [
+    "home",
+    "bed",
+    "park"
+   ],
+   "At school.",
+   "🏫"
+  ],
+  [
+   "Ce înseamnă „I listen to music”?",
+   "ascult muzică",
+   [
+    "cânt la pian",
+    "citesc o carte",
+    "dansez"
+   ],
+   "Listen = a asculta.",
+   "🎶"
+  ],
+  [
+   "Ce înseamnă „I watch TV”?",
+   "mă uit la televizor",
+   [
+    "ascult radio",
+    "citesc ziarul",
+    "mă joc afară"
+   ],
+   "Watch = a privi.",
+   "📺"
+  ],
+  [
+   "Ce înseamnă „I help my mum”?",
+   "o ajut pe mama",
+   [
+    "o sun pe mama",
+    "o aștept pe mama",
+    "mă joc cu mama"
+   ],
+   "Help = a ajuta.",
+   "🤝"
+  ],
+  [
+   "Ce înseamnă „I go to school”?",
+   "merg la școală",
+   [
+    "mă întorc acasă",
+    "merg la culcare",
+    "merg în parc"
+   ],
+   "Go to school = a merge la școală.",
+   "🎒"
+  ],
+  [
+   "Cum spui „Merg la școală”?",
+   "I go to school.",
+   [
+    "I go to bed.",
+    "I go home.",
+    "I am at home."
+   ],
+   "Go to school.",
+   "🎒"
+  ]
+ ],
+ "greu": [
+  [
+   "Profesorul spune „All boys, stand up! All girls, sit down!” Ești fată. Ce faci?",
+   "stau jos",
+   [
+    "mă ridic",
+    "ridic mâna",
+    "ies din clasă"
+   ],
+   "Fetele se așază (sit down).",
+   "👧"
+  ],
+  [
+   "Profesorul spune „All girls, hands up! All boys, close your books!” Ești băiat. Ce faci?",
+   "închid cartea",
+   [
+    "ridic mâna",
+    "mă ridic",
+    "deschid cartea"
+   ],
+   "Băieții închid cartea.",
+   "👦"
+  ],
+  [
+   "Profesorul spune „All children, stand up! Hands up!” Ce faci?",
+   "mă ridic și ridic mâinile",
+   [
+    "mă așez și ridic mâinile",
+    "mă ridic și închid cartea",
+    "ascult și scriu"
+   ],
+   "Stand up + hands up.",
+   "🙋"
+  ],
+  [
+   "Profesorul spune „Everybody, take a notebook and write!” Ce faci?",
+   "iau un caiet și scriu",
+   [
+    "iau o carte și citesc",
+    "închid caietul și cânt",
+    "iau un creion și desenez"
+   ],
+   "Everybody = toată lumea.",
+   "📓"
+  ],
+  [
+   "Ce înseamnă „Everybody”?",
+   "toată lumea",
+   [
+    "nimeni",
+    "fiecare băiat",
+    "doar fetele"
+   ],
+   "Everybody = toți.",
+   "👥"
+  ],
+  [
+   "Cum spui „Toți copiii iau un creion”?",
+   "All children, take a pencil!",
+   [
+    "All children, take a notebook!",
+    "All boys, take a pencil!",
+    "All children, close a pencil!"
+   ],
+   "Take = ia; pencil = creion.",
+   "✏️"
+  ],
+  [
+   "Cum spui „Toate fetele deschid cărțile”?",
+   "All girls, open your books!",
+   [
+    "All boys, open your books!",
+    "All girls, close your books!",
+    "All girls, read your books!"
+   ],
+   "Open = deschide.",
+   "📖"
+  ],
+  [
+   "Cum spui „Toți băieții ascultă”?",
+   "All boys, listen!",
+   [
+    "All girls, listen!",
+    "All boys, look!",
+    "All boys, sit down!"
+   ],
+   "Listen = ascultați.",
+   "👂"
+  ],
+  [
+   "Tom își povestește ziua: „At school, I read and I write. At home, I play and I draw.” Ce face Tom acasă?",
+   "se joacă și desenează",
+   [
+    "citește și scrie",
+    "cântă și dansează",
+    "doarme și mănâncă"
+   ],
+   "At home: I play and I draw.",
+   "🏠"
+  ],
+  [
+   "Tom: „At school, I read and I write.” Ce face Tom la școală?",
+   "citește și scrie",
+   [
+    "se joacă și desenează",
+    "cântă și dansează",
+    "se spală pe dinți"
+   ],
+   "At school: read, write.",
+   "🏫"
+  ],
+  [
+   "Tom: „Then I brush my teeth and I go to bed.” Ce face Tom la sfârșitul zilei?",
+   "se spală pe dinți și se culcă",
+   [
+    "se spală pe față și merge la școală",
+    "citește și scrie",
+    "se joacă pe calculator"
+   ],
+   "Brush teeth, go to bed.",
+   "🌙"
+  ],
+  [
+   "Ce înseamnă „Then”?",
+   "apoi",
+   [
+    "înainte",
+    "niciodată",
+    "acum"
+   ],
+   "Then = apoi.",
+   "➡️"
+  ],
+  [
+   "Ordonează ziua: 1) I go to school. 2) I wash my face. 3) I go to bed.",
+   "2, 1, 3",
+   [
+    "1, 2, 3",
+    "3, 1, 2",
+    "2, 3, 1"
+   ],
+   "Mă spăl, merg la școală, mă culc.",
+   "🗓️"
+  ],
+  [
+   "Ordonează ziua: 1) I go to bed. 2) I brush my teeth. 3) I read a book.",
+   "3, 2, 1",
+   [
+    "1, 2, 3",
+    "2, 1, 3",
+    "1, 3, 2"
+   ],
+   "Citesc, mă spăl pe dinți, mă culc.",
+   "🗓️"
+  ],
+  [
+   "Ce greșeală are „I eat a juice”?",
+   "Sucul se bea: I drink a juice.",
+   [
+    "Trebuia „I draw a juice”.",
+    "Trebuia „I eat a juices”.",
+    "Nu are nicio greșeală."
+   ],
+   "Drink = a bea.",
+   "🧃"
+  ],
+  [
+   "Ce greșeală are „I drink a pizza”?",
+   "Pizza se mănâncă: I eat a pizza.",
+   [
+    "Trebuia „I read a pizza”.",
+    "Trebuia „I drink pizzas”.",
+    "Nu are nicio greșeală."
+   ],
+   "Eat = a mânca.",
+   "🍕"
+  ],
+  [
+   "Ce greșeală are „Stand down!”?",
+   "Spunem „Stand up!” sau „Sit down!”",
+   [
+    "Spunem „Sit up!”",
+    "Spunem „Stand in!”",
+    "Nu are nicio greșeală."
+   ],
+   "Stand up / Sit down.",
+   "🧍"
+  ],
+  [
+   "Ce greșeală are „I brush my face”?",
+   "Pe față ne spălăm: I wash my face.",
+   [
+    "Trebuia „I brush my bed”.",
+    "Trebuia „I wash my teeth bed”.",
+    "Nu are nicio greșeală."
+   ],
+   "Brush teeth, wash face.",
+   "🧼"
+  ],
+  [
+   "Ce înseamnă „I go to bed at nine”?",
+   "Mă culc la nouă.",
+   [
+    "Mă trezesc la nouă.",
+    "Merg la școală la nouă.",
+    "Am nouă paturi."
+   ],
+   "At nine = la ora nouă.",
+   "🕘"
+  ],
+  [
+   "Ce înseamnă „I go to school at eight”?",
+   "Merg la școală la opt.",
+   [
+    "Mă culc la opt.",
+    "Am opt ani.",
+    "Ies de la școală la opt."
+   ],
+   "At eight = la ora opt.",
+   "🕗"
+  ],
+  [
+   "Ce activitate nu e potrivită la ora de matematică?",
+   "I go to bed.",
+   [
+    "I write.",
+    "I read.",
+    "I listen."
+   ],
+   "La școală nu ne culcăm!",
+   "➗"
+  ],
+  [
+   "Ce activitate e potrivită în pauză?",
+   "I play with my friends.",
+   [
+    "I go to bed.",
+    "I brush my teeth.",
+    "I wash my face."
+   ],
+   "În pauză ne jucăm.",
+   "🤸"
+  ],
+  [
+   "Ce instrucțiune dă profesorul înainte de citire?",
+   "Open your books!",
+   [
+    "Close your books!",
+    "Go to bed!",
+    "Brush your teeth!"
+   ],
+   "Întâi deschidem cărțile.",
+   "📖"
+  ],
+  [
+   "Ce instrucțiune dă profesorul la sfârșitul orei?",
+   "Close your books!",
+   [
+    "Open your books!",
+    "Go to school!",
+    "Eat a pizza!"
+   ],
+   "La final închidem cărțile.",
+   "🔔"
+  ],
+  [
+   "Ce instrucțiune dă profesorul când vrea liniște să explice?",
+   "Listen!",
+   [
+    "Sing!",
+    "Play!",
+    "Draw!"
+   ],
+   "Listen = ascultați.",
+   "🤫"
+  ],
+  [
+   "Cum povestești: „Acasă mă joc pe calculator și beau un suc.”",
+   "At home, I play on the computer and I drink a juice.",
+   [
+    "At school, I play on the computer and I drink a juice.",
+    "At home, I play on the computer and I eat a juice.",
+    "At home, I draw the computer and I drink a pizza."
+   ],
+   "At home = acasă.",
+   "🏠"
+  ],
+  [
+   "Cum povestești: „La școală cânt și desenez.”",
+   "At school, I sing and I draw.",
+   [
+    "At home, I sing and I draw.",
+    "At school, I sit and I draw.",
+    "At school, I sing and I write."
+   ],
+   "Sing = cânt; draw = desenez.",
+   "🏫"
+  ],
+  [
+   "Câte activități spune Tom? „I read, I write, I play and I sing.”",
+   "4",
+   [
+    "3",
+    "5",
+    "2"
+   ],
+   "Read, write, play, sing.",
+   "🔢"
+  ],
+  [
+   "Câte instrucțiuni dă profesorul? „Stand up! Listen! Sit down!”",
+   "3",
+   [
+    "2",
+    "4",
+    "1"
+   ],
+   "Stand up, listen, sit down.",
+   "🔢"
+  ],
+  [
+   "Ana: „I sing at school and I sing at home.” Unde cântă Ana?",
+   "și la școală, și acasă",
+   [
+    "doar la școală",
+    "doar acasă",
+    "nicăieri"
+   ],
+   "Și… și…",
+   "🎵"
+  ],
+  [
+   "Dan: „I draw at home, but I write at school.” Unde scrie Dan?",
+   "la școală",
+   [
+    "acasă",
+    "și acasă, și la școală",
+    "nicăieri"
+   ],
+   "But = dar: scrie la școală.",
+   "✏️"
+  ],
+  [
+   "„He reads a book.” Cine citește?",
+   "el",
+   [
+    "ea",
+    "eu",
+    "noi"
+   ],
+   "He = el; reads = citește.",
+   "📖"
+  ],
+  [
+   "„She sings a song.” Ce face ea?",
+   "cântă un cântec",
+   [
+    "citește o carte",
+    "scrie o scrisoare",
+    "desenează un cântec"
+   ],
+   "Sing = a cânta; song = cântec.",
+   "🎵"
+  ],
+  [
+   "Cum spui „El se joacă”?",
+   "He plays.",
+   [
+    "He play.",
+    "I play.",
+    "She plays."
+   ],
+   "Despre el: He plays (cu -s).",
+   "⚽"
+  ],
+  [
+   "Cum spui „Ea desenează”?",
+   "She draws.",
+   [
+    "She draw.",
+    "He draws.",
+    "I draw."
+   ],
+   "Despre ea: She draws (cu -s).",
+   "🖍️"
+  ],
+  [
+   "Care propoziție e corectă?",
+   "She reads a book.",
+   [
+    "She read a book.",
+    "She reads a juice.",
+    "She drinks a book."
+   ],
+   "She reads (cu -s).",
+   "📖"
+  ],
+  [
+   "Care propoziție e corectă?",
+   "He drinks a juice.",
+   [
+    "He drink a juice.",
+    "He eats a juice.",
+    "He drinks a pizza."
+   ],
+   "He drinks (cu -s).",
+   "🧃"
+  ],
+  [
+   "„I write” și „I read” sunt activități de la școală.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Scriem și citim la școală.",
+   "🏫"
+  ],
+  [
+   "„Close your books!” se spune înainte să citim.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Înainte să citim spunem Open your books!",
+   "📖"
+  ],
+  [
+   "„All girls, hands up!” înseamnă că și băieții ridică mâna.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Doar fetele: girls.",
+   "👧"
+  ],
+  [
+   "„Then” arată ce urmează.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Then = apoi.",
+   "➡️"
+  ],
+  [
+   "Joc „Simon says”: „Simon says: stand up!” Ce faci?",
+   "mă ridic",
+   [
+    "mă așez",
+    "nu fac nimic",
+    "închid cartea"
+   ],
+   "Simon says = Simon spune: facem!",
+   "🎲"
+  ],
+  [
+   "Joc „Simon says”: „Simon says: hands up!” Ce faci?",
+   "ridic mâinile",
+   [
+    "cobor mâinile",
+    "mă așez",
+    "ascult"
+   ],
+   "Hands up = sus mâinile.",
+   "🎲"
+  ],
+  [
+   "Joc „Simon says”: „Simon says: sit down!” Ce faci?",
+   "mă așez",
+   [
+    "mă ridic",
+    "ridic mâna",
+    "cânt"
+   ],
+   "Sit down = stai jos.",
+   "🎲"
+  ],
+  [
+   "Ce înseamnă „Hands down!”?",
+   "Jos mâinile!",
+   [
+    "Sus mâinile!",
+    "Dați mâna!",
+    "Spălați mâinile!"
+   ],
+   "Down = jos.",
+   "👇"
+  ],
+  [
+   "Ce cuvânt e scris corect?",
+   "listen",
+   [
+    "lisen",
+    "lissen",
+    "listin"
+   ],
+   "Ascultați = listen.",
+   "✏️"
+  ],
+  [
+   "Ce cuvânt e scris corect?",
+   "write",
+   [
+    "rite",
+    "wright",
+    "writ"
+   ],
+   "Scrie = write.",
+   "✏️"
+  ],
+  [
+   "Ce cuvânt e scris corect?",
+   "school",
+   [
+    "scool",
+    "skool",
+    "shool"
+   ],
+   "Școală = school.",
+   "✏️"
+  ],
+  [
+   "Ce cuvânt e scris corect?",
+   "teeth",
+   [
+    "tith",
+    "teath",
+    "tiith"
+   ],
+   "Dinți = teeth.",
+   "✏️"
+  ],
+  [
+   "Dimineața: „I wash my face. I brush my teeth. I go to ___.”",
+   "school",
+   [
+    "bed",
+    "the moon",
+    "a pizza"
+   ],
+   "Dimineața, după igienă, mergem la școală.",
+   "🎒"
+  ],
+  [
+   "Ce urmează? „I read a book. I brush my teeth. I go to ___.”",
+   "bed",
+   [
+    "school",
+    "the park",
+    "a juice"
+   ],
+   "Seara: citim, ne spălăm pe dinți și ne culcăm.",
+   "🛏️"
+  ],
+  [
+   "Ce înseamnă „I go home”?",
+   "merg acasă",
+   [
+    "merg la școală",
+    "merg la culcare",
+    "sunt acasă"
+   ],
+   "Go home = a merge acasă.",
+   "🏠"
+  ],
+  [
+   "Ce înseamnă „My friends and I play at school”?",
+   "Eu și prietenii mei ne jucăm la școală.",
+   [
+    "Prietenii mei se joacă acasă.",
+    "Eu mă joc singur la școală.",
+    "Prietenii mei citesc la școală."
+   ],
+   "Friends = prieteni.",
+   "🤸"
+  ]
+ ]
+}

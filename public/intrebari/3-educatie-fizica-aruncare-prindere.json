@@ -1,0 +1,1521 @@
+{
+ "id": "3-educatie-fizica-aruncare-prindere",
+ "titlu": "Aruncarea, lovirea și prinderea obiectelor",
+ "clasa": 3,
+ "materie": "educatie-fizica",
+ "usor": [
+  [
+   "Ce minge folosim acasă?",
+   "o minge moale",
+   [
+    "o minge de baschet grea, de piele",
+    "o minge medicinală",
+    "o piatră rotundă"
+   ],
+   "Acasă doar mingi moi sau ghem de șosete."
+  ],
+  [
+   "Cu cine ne jucăm cu mingea acasă?",
+   "cu un adult sau un frate mare",
+   [
+    "cu un copil foarte mic",
+    "singuri, lângă geam",
+    "cu nimeni"
+   ],
+   "Un partener potrivit, în siguranță."
+  ],
+  [
+   "Unde facem aruncările tari și loviturile cu piciorul?",
+   "afară sau la sală",
+   [
+    "în sufragerie",
+    "în bucătărie",
+    "în dormitor"
+   ],
+   "Acolo avem loc și nu stricăm nimic."
+  ],
+  [
+   "Care e o țintă fixă?",
+   "un coș",
+   [
+    "o minge rostogolită de un coleg",
+    "un câine care fuge",
+    "o bicicletă în mers"
+   ],
+   "Ținta fixă stă pe loc.",
+   "🧺"
+  ],
+  [
+   "Care e o țintă mobilă?",
+   "o minge rostogolită",
+   [
+    "un coș pus pe podea, nemișcat",
+    "un cerc desenat pe perete",
+    "un popic"
+   ],
+   "Ținta mobilă se mișcă."
+  ],
+  [
+   "La aruncare, ce privim?",
+   "ținta",
+   [
+    "picioarele noastre, în jos",
+    "colegii din spate",
+    "tavanul"
+   ],
+   "Privim ținta."
+  ],
+  [
+   "Ce picior stă în față când arunci cu mâna dreaptă?",
+   "stângul",
+   [
+    "dreptul, din aceeași parte",
+    "niciunul",
+    "amândouă la fel"
+   ],
+   "Piciorul opus mâinii care aruncă."
+  ],
+  [
+   "Ținta se mișcă. Unde aruncăm?",
+   "puțin în fața ei",
+   [
+    "direct în ea, unde o vedem acum",
+    "în spatele ei",
+    "cu ochii închiși"
+   ],
+   "Acolo unde va ajunge."
+  ],
+  [
+   "Ce înseamnă anticiparea?",
+   "ghicim unde va fi ținta",
+   [
+    "aruncăm mingea cu ochii închiși",
+    "stăm pe loc și așteptăm",
+    "ne oprim din joc"
+   ],
+   "Ghicim unde va fi ținta peste o clipă."
+  ],
+  [
+   "Unde pasăm unui coleg care aleargă?",
+   "în fața lui",
+   [
+    "în spatele lui, unde a fost",
+    "la picioarele noastre",
+    "în sus, foarte sus"
+   ],
+   "Mingea trebuie să ajungă unde va fi el."
+  ],
+  [
+   "La pasa de la piept, cu câte mâini ținem mingea?",
+   "cu două",
+   [
+    "cu una singură, oricare",
+    "cu niciuna",
+    "cu piciorul"
+   ],
+   "Pasa de la piept se face cu ambele mâini."
+  ],
+  [
+   "La pasa de la piept, unde sunt degetele mari?",
+   "în spatele mingii",
+   [
+    "în fața mingii",
+    "deasupra capului",
+    "în buzunar"
+   ],
+   "Degetele mari împing din spate."
+  ],
+  [
+   "La pasa de la piept, ce facem cu picioarele?",
+   "un pas spre coleg",
+   [
+    "un pas înapoi, de la coleg",
+    "o săritură în sus",
+    "nimic, stăm țepeni"
+   ],
+   "Pasul dă putere pasei."
+  ],
+  [
+   "La pasa de la piept, la final palmele privesc...",
+   "în afară",
+   [
+    "spre mine, spre piept",
+    "în jos, spre podea",
+    "în sus"
+   ],
+   "Palmele în afară, brațele întinse."
+  ],
+  [
+   "La pasa cu pământ, de câte ori sare mingea în podea?",
+   "o dată",
+   [
+    "de trei ori",
+    "de zece ori",
+    "deloc"
+   ],
+   "Sare o dată înainte să ajungă la coleg."
+  ],
+  [
+   "La pasa cu pământ, unde atinge mingea podeaua?",
+   "mai aproape de coleg",
+   [
+    "chiar lângă picioarele mele",
+    "nu atinge podeaua",
+    "în spatele meu"
+   ],
+   "Așa urcă exact la mâinile lui."
+  ],
+  [
+   "La pasa de deasupra capului, unde ducem mingea întâi?",
+   "în spatele capului",
+   [
+    "la piept",
+    "la genunchi",
+    "la spate, jos"
+   ],
+   "Apoi o trimitem înainte."
+  ],
+  [
+   "Cum repunem mingea din aut la fotbal?",
+   "cu pasa de deasupra capului",
+   [
+    "cu pasa cu pământ, sărind",
+    "cu piciorul",
+    "cu capul"
+   ],
+   "Cu ambele mâini, de deasupra capului."
+  ],
+  [
+   "Ce pasă e cea mai rapidă când drumul e liber?",
+   "pasa de la piept",
+   [
+    "pasa de deasupra capului, cu elan",
+    "pasa cu pământ",
+    "nicio pasă"
+   ],
+   "Pasa de la piept e cea mai rapidă."
+  ],
+  [
+   "Adversarul ține brațele sus. Ce pasă alegem?",
+   "pasa cu pământ",
+   [
+    "pasa de deasupra capului, pe sus",
+    "nicio pasă",
+    "pasa pe lângă teren"
+   ],
+   "Pe sub brațele lui."
+  ],
+  [
+   "Adversarul ține brațele jos. Ce pasă alegem?",
+   "pasa de deasupra capului",
+   [
+    "pasa cu pământ, pe jos",
+    "pasa cu piciorul",
+    "nicio pasă"
+   ],
+   "Pe deasupra brațelor lui."
+  ],
+  [
+   "La prinderea din deplasare, cum ținem palmele?",
+   "ca o pâlnie",
+   [
+    "strânse în pumn, tare",
+    "lipite de corp",
+    "la spate"
+   ],
+   "Palmele ca o pâlnie primesc mingea."
+  ],
+  [
+   "După ce prindem mingea, unde o tragem?",
+   "spre piept",
+   [
+    "departe de corp, în sus",
+    "spre podea",
+    "în spate"
+   ],
+   "Mingea la piept e protejată."
+  ],
+  [
+   "Câți pași mici facem după prindere, ca să ne oprim?",
+   "doi",
+   [
+    "zece",
+    "niciunul",
+    "douăzeci"
+   ],
+   "Doi pași mici ne opresc în echilibru."
+  ],
+  [
+   "Mingea vine pe jos. Cu ce o oprim?",
+   "cu talpa",
+   [
+    "cu genunchiul",
+    "cu capul",
+    "cu mâna, aplecat"
+   ],
+   "Talpa ușor deasupra mingii.",
+   "⚽"
+  ],
+  [
+   "Cum oprim mingea cu talpa?",
+   "talpa ușor deasupra ei",
+   [
+    "sărim pe ea cu ambele picioare",
+    "o lovim tare",
+    "o călcăm apăsat"
+   ],
+   "Fără s-o călcăm cu toată greutatea."
+  ],
+  [
+   "La oprirea cu talpa, ce facem cu vârful piciorului?",
+   "îl ridicăm puțin",
+   [
+    "îl lipim de pământ, apăsat",
+    "îl îndoim în jos",
+    "nimic"
+   ],
+   "Vârful sus, talpa deasupra mingii."
+  ],
+  [
+   "Cu ce altă parte a piciorului oprim mingea?",
+   "cu partea dinăuntru",
+   [
+    "cu călcâiul, din spate",
+    "cu genunchiul",
+    "cu degetele mici"
+   ],
+   "Partea dinăuntru a labei piciorului."
+  ],
+  [
+   "Când mingea atinge piciorul, ce facem cu el?",
+   "îl tragem puțin înapoi",
+   [
+    "îl împingem tare înainte",
+    "îl ridicăm sus",
+    "îl ținem țeapăn"
+   ],
+   "Așa amortizăm mingea."
+  ],
+  [
+   "Ce înseamnă să amortizezi mingea?",
+   "s-o primești moale, cedând",
+   [
+    "s-o lovești cât mai tare",
+    "s-o arunci departe",
+    "s-o calci"
+   ],
+   "Mâna sau piciorul se trag înapoi."
+  ],
+  [
+   "Cu ce picioare exersăm oprirea mingii?",
+   "cu ambele, pe rând",
+   [
+    "doar cu dreptul, mereu",
+    "doar cu stângul",
+    "cu niciunul"
+   ],
+   "Ambele picioare exersează."
+  ],
+  [
+   "Ce seamănă cu oprirea mingii cu piciorul?",
+   "prinderea cu o mână, trăgând mâna",
+   [
+    "aruncarea cât mai tare",
+    "săritura în lungime",
+    "alergarea"
+   ],
+   "Și acolo trăgeam mâna înapoi."
+  ],
+  [
+   "Cu ce exersăm în casă, pe lângă mingea moale?",
+   "un ghem de șosete",
+   [
+    "o minge medicinală grea",
+    "o minge de bowling",
+    "o piatră"
+   ],
+   "Ghemul de șosete nu strică nimic.",
+   "🧦"
+  ],
+  [
+   "Ce e un popic la aruncări?",
+   "o țintă fixă",
+   [
+    "o țintă mobilă care fuge",
+    "o minge",
+    "un coechipier"
+   ],
+   "Popicul stă pe loc."
+  ],
+  [
+   "Ce ducem înapoi înainte să aruncăm?",
+   "brațul",
+   [
+    "capul și gâtul",
+    "piciorul de sprijin",
+    "nimic"
+   ],
+   "Ducem brațul înapoi, apoi aruncăm."
+  ],
+  [
+   "Adevărat sau fals: aruncăm direct în ținta mobilă, unde o vedem acum.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Aruncăm în fața ei."
+  ],
+  [
+   "Adevărat sau fals: la pasa cu pământ, mingea sare o dată în podea.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "O dată, mai aproape de coleg."
+  ],
+  [
+   "Adevărat sau fals: oprim mingea călcând-o cu toată greutatea.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Talpa se pune ușor deasupra."
+  ],
+  [
+   "Câte feluri de pase cu două mâini învățăm?",
+   "3",
+   [
+    "1",
+    "2",
+    "6"
+   ],
+   "De la piept, cu pământ, de deasupra capului."
+  ],
+  [
+   "Ce pasă trece pe sub brațele adversarului?",
+   "pasa cu pământ",
+   [
+    "pasa de deasupra capului",
+    "pasa de la piept, pe sus",
+    "pasa înapoi"
+   ],
+   "Mingea sare pe jos, sub brațe."
+  ],
+  [
+   "Ce pasă trece pe deasupra adversarului?",
+   "pasa de deasupra capului",
+   [
+    "pasa cu pământ, pe sub brațe",
+    "pasa de la umăr, jos",
+    "nicio pasă"
+   ],
+   "Pe deasupra brațelor coborâte."
+  ],
+  [
+   "Ce facem cu brațele la final, la pasa de la piept?",
+   "le întindem",
+   [
+    "le îndoim la piept, strâns",
+    "le ducem la spate",
+    "le punem pe șolduri"
+   ],
+   "Brațele întinse spre coleg."
+  ],
+  [
+   "Ce simțim când prindem corect mingea?",
+   "o primim moale",
+   [
+    "ne lovește tare în piept",
+    "ne scapă mereu",
+    "ne doare"
+   ],
+   "Palmele ca o pâlnie, mingea trasă spre piept."
+  ],
+  [
+   "Ce faci dacă mingea se rostogolește spre stradă?",
+   "chem un adult",
+   [
+    "fug după ea fără să mă uit",
+    "o las și plec",
+    "arunc alta după ea"
+   ],
+   "Nu alergăm niciodată în stradă după minge."
+  ],
+  [
+   "Ce înseamnă „să pasezi”?",
+   "să dai mingea unui coleg",
+   [
+    "să ții mingea doar pentru tine",
+    "să arunci mingea la coș",
+    "să ascunzi mingea"
+   ],
+   "Pasa trimite mingea la coechipier."
+  ],
+  [
+   "Ce faci înainte să pasezi?",
+   "mă uit la coleg",
+   [
+    "închid ochii și arunc",
+    "mă întorc cu spatele",
+    "strig tare"
+   ],
+   "Privim unde trimitem."
+  ],
+  [
+   "Cum lovim o minge mare cu mâna, ca la volei?",
+   "cu palma întinsă, ușor",
+   [
+    "cu pumnul strâns, foarte tare",
+    "cu cotul",
+    "cu capul"
+   ],
+   "Lovim controlat."
+  ],
+  [
+   "Ce obiect putem transporta în ștafete?",
+   "o minge sau un con",
+   [
+    "o bancă grea, singuri",
+    "un dulap",
+    "o ladă mare"
+   ],
+   "Obiecte ușoare."
+  ],
+  [
+   "Cu ce mână exersăm aruncarea la țintă?",
+   "cu ambele, pe rând",
+   [
+    "doar cu mâna cu care scriem",
+    "cu niciuna",
+    "doar cu piciorul"
+   ],
+   "Exersăm ambele mâini."
+  ],
+  [
+   "Ce te ajută să prinzi mingea?",
+   "să o urmăresc cu ochii",
+   [
+    "să închid ochii la ultimul moment",
+    "să mă întorc",
+    "să țin mâinile la spate"
+   ],
+   "Ochii urmăresc mingea până în palme."
+  ],
+  [
+   "Ce înseamnă „aut” la fotbal?",
+   "mingea a ieșit de pe teren",
+   [
+    "mingea a intrat în poartă",
+    "jocul s-a terminat",
+    "un jucător a căzut"
+   ],
+   "Mingea iese peste linia laterală."
+  ]
+ ],
+ "normal": [
+  [
+   "Ținta se mișcă spre dreapta. Unde aruncăm?",
+   "puțin la dreapta ei",
+   [
+    "puțin la stânga ei, în spate",
+    "exact în ea, acum",
+    "departe, în sus"
+   ],
+   "Aruncăm acolo unde va ajunge, în fața ei."
+  ],
+  [
+   "Ținta se mișcă spre stânga. Unde aruncăm?",
+   "puțin la stânga ei",
+   [
+    "puțin la dreapta ei, în urmă",
+    "exact în ea, acum",
+    "în spatele nostru"
+   ],
+   "În fața ei, adică spre stânga."
+  ],
+  [
+   "De ce nu aruncăm direct în ținta mobilă?",
+   "ajungem prea târziu",
+   [
+    "ținta e prea mare și o nimerim oricum",
+    "mingea e prea ușoară",
+    "e interzis"
+   ],
+   "Ținta a plecat deja."
+  ],
+  [
+   "Colegul tău aleargă spre poartă. Unde îi dai mingea?",
+   "în fața lui",
+   [
+    "în spatele lui, unde a fost",
+    "la picioarele mele",
+    "departe, în aut"
+   ],
+   "Mingea ajunge unde va fi el."
+  ],
+  [
+   "Ce pasă alegi dacă nu e niciun adversar între tine și coleg?",
+   "pasa de la piept",
+   [
+    "pasa cu pământ, pe sub brațe",
+    "pasa de deasupra capului",
+    "nicio pasă"
+   ],
+   "Drum liber: pasa cea mai rapidă."
+  ],
+  [
+   "Un adversar mic, cu brațele jos, e între voi. Ce pasă alegi?",
+   "pasa de deasupra capului",
+   [
+    "pasa cu pământ, pe jos, la el",
+    "pasa de la piept, direct",
+    "o pasă înapoi"
+   ],
+   "Mingea trece pe deasupra lui."
+  ],
+  [
+   "Un adversar înalt, cu brațele sus, e între voi. Ce pasă alegi?",
+   "pasa cu pământ",
+   [
+    "pasa de deasupra capului, sus",
+    "pasa de la piept, pe sus",
+    "o pasă la el"
+   ],
+   "Mingea trece pe sub brațele lui."
+  ],
+  [
+   "Andrei face pasa cu pământ, dar mingea sare chiar lângă el. Ce se întâmplă?",
+   "mingea ajunge prea jos",
+   [
+    "mingea ajunge perfect, la piept",
+    "mingea zboară foarte sus",
+    "nu se întâmplă nimic"
+   ],
+   "Locul săriturii trebuie mai aproape de coleg."
+  ],
+  [
+   "Ioana pasează de la piept fără să facă pasul spre coleg. Ce pierde?",
+   "puterea pasei",
+   [
+    "direcția corectă a privirii",
+    "mingea din mâini",
+    "echilibrul"
+   ],
+   "Pasul spre coleg dă putere."
+  ],
+  [
+   "Mihai calcă mingea cu toată greutatea. Ce riscă?",
+   "să alunece și să cadă",
+   [
+    "să o oprească perfect",
+    "să o lovească tare",
+    "nimic"
+   ],
+   "Talpa se pune ușor deasupra."
+  ],
+  [
+   "Elena prinde mingea cu brațele țepene și îi scapă. Ce schimbă?",
+   "trage mâinile spre piept",
+   [
+    "ține brațele și mai țepene",
+    "închide ochii",
+    "strânge pumnii"
+   ],
+   "Mâinile cedează, mingea vine la piept."
+  ],
+  [
+   "De ce tragem piciorul înapoi când oprim mingea cu partea dinăuntru?",
+   "ca s-o amortizăm",
+   [
+    "ca s-o lovim mai tare înapoi",
+    "ca să o calcăm",
+    "ca să sărim peste ea"
+   ],
+   "Mingea pierde viteza."
+  ],
+  [
+   "De ce facem doi pași mici după prinderea din deplasare?",
+   "ca să ne oprim în echilibru",
+   [
+    "ca să mai alergăm încă puțin, repede",
+    "ca să aruncăm mingea",
+    "ca să cădem"
+   ],
+   "Ne oprim stabil."
+  ],
+  [
+   "Care e ordinea la prinderea din deplasare?",
+   "alerg, întind brațele, prind, trag la piept",
+   [
+    "prind, alerg, întind brațele, apoi trag la piept",
+    "trag la piept, apoi alerg spre minge",
+    "întind brațele, apoi fug înapoi"
+   ],
+   "Ne apropiem, primim, protejăm."
+  ],
+  [
+   "Care e ordinea la pasa de la piept?",
+   "țin mingea, fac pasul, întind brațele",
+   [
+    "întind brațele, apoi țin mingea, apoi fac pasul",
+    "fac pasul înapoi, apoi arunc",
+    "arunc cu o mână"
+   ],
+   "Prindere, pas, brațe întinse."
+  ],
+  [
+   "Ce face piciorul opus mâinii care aruncă?",
+   "stă în față",
+   [
+    "stă în spate, lângă celălalt",
+    "se ridică în aer",
+    "stă lipit"
+   ],
+   "Așa avem echilibru la aruncare."
+  ],
+  [
+   "De ce privim ținta când aruncăm?",
+   "ca să o nimerim",
+   [
+    "ca să nu ne vadă colegii",
+    "ca să ne odihnim ochii",
+    "nu e nevoie"
+   ],
+   "Ochii ghidează aruncarea."
+  ],
+  [
+   "Ce pasă folosim la handbal ca să trecem de un adversar cu brațele sus?",
+   "pasa cu pământ",
+   [
+    "pasa peste el, de deasupra capului",
+    "pasa direct în el",
+    "nicio pasă"
+   ],
+   "Sub brațele ridicate."
+  ],
+  [
+   "Care e cea mai sigură țintă pentru exersat acasă?",
+   "un coș cu rufe",
+   [
+    "o vază de pe masă",
+    "geamul de la bucătărie",
+    "televizorul"
+   ],
+   "Ținta moale nu se strică."
+  ],
+  [
+   "Care pereche e corectă?",
+   "pasa cu pământ – sare o dată",
+   [
+    "pasa de la piept – sare de două ori",
+    "pasa de deasupra capului – sare o dată",
+    "pasa cu pământ – nu atinge podeaua"
+   ],
+   "Pasa cu pământ sare o dată."
+  ],
+  [
+   "Care pereche se potrivește?",
+   "repunerea din aut – deasupra capului",
+   [
+    "repunerea din aut – pasa cu pământ",
+    "pasa rapidă – deasupra capului",
+    "oprirea mingii – cu capul"
+   ],
+   "La aut aruncăm de deasupra capului."
+  ],
+  [
+   "Care pereche nu se potrivește?",
+   "brațele adversarului sus – pasa de deasupra capului",
+   [
+    "drum liber – pasa de la piept",
+    "brațele sus – pasa cu pământ",
+    "brațele jos – deasupra capului"
+   ],
+   "La brațe sus, pasa cu pământ."
+  ],
+  [
+   "Ce înseamnă aruncarea „azvârlită”?",
+   "brațul trece peste umăr",
+   [
+    "cu ambele mâini, împinsă de la piept",
+    "rostogolită pe jos",
+    "cu piciorul"
+   ],
+   "Ca la aruncarea mingii de oină."
+  ],
+  [
+   "Ce înseamnă aruncarea „prin împingere”?",
+   "mingea e împinsă",
+   [
+    "mingea e rostogolită ușor pe podea",
+    "mingea e lovită cu piciorul",
+    "mingea e prinsă"
+   ],
+   "Ca la pasa de la piept."
+  ],
+  [
+   "Ce înseamnă aruncarea „lansată”?",
+   "mingea pleacă din balans",
+   [
+    "mingea e prinsă cu ambele mâini, la piept",
+    "mingea e oprită cu talpa",
+    "mingea e ținută"
+   ],
+   "Brațul se balansează și lansează mingea."
+  ],
+  [
+   "Ce înseamnă prinderea din „autoaruncare”?",
+   "îmi arunc singur mingea și o prind",
+   [
+    "prind mingea primită de la un coleg de echipă",
+    "nu prind deloc",
+    "o prind cu piciorul"
+   ],
+   "Exersăm și singuri."
+  ],
+  [
+   "Cum exersezi prinderea singur?",
+   "arunc mingea în sus și o prind",
+   [
+    "arunc mingea departe și plec după alta",
+    "stau și mă uit la minge",
+    "lovesc mingea în geam"
+   ],
+   "Autoaruncări și prinderi."
+  ],
+  [
+   "Ce faci ca să prinzi mai bine o minge mică?",
+   "o urmăresc cu ochii până în palmă",
+   [
+    "mă uit la colegi, nu la ea",
+    "închid ochii",
+    "țin palma strânsă"
+   ],
+   "Privirea pe minge."
+  ],
+  [
+   "De ce exersăm oprirea mingii cu ambele picioare?",
+   "mingea poate veni din orice parte",
+   [
+    "e mai frumos și colegii ne laudă",
+    "ca să obosim",
+    "nu e nevoie"
+   ],
+   "Ambele părți trebuie să fie îndemânatice."
+  ],
+  [
+   "Ce faci dacă mingea vine foarte repede pe jos?",
+   "o amortizez cu piciorul",
+   [
+    "o lovesc tare cu vârful, înapoi la el",
+    "sar peste ea",
+    "mă dau la o parte"
+   ],
+   "Amortizăm, trăgând piciorul."
+  ],
+  [
+   "Ce pasă e mai greu de interceptat de un adversar înalt?",
+   "pasa cu pământ",
+   [
+    "pasa de deasupra capului, sus",
+    "pasa înaltă, de la umăr",
+    "pasa ușoară, pe sus"
+   ],
+   "Adversarul înalt prinde greu mingile de jos."
+  ],
+  [
+   "Ce faci cu ochii la pasa de la piept?",
+   "privesc colegul",
+   [
+    "privesc mingea din mâinile mele",
+    "privesc podeaua",
+    "închid ochii"
+   ],
+   "Ochii la cel care primește."
+  ],
+  [
+   "De ce nu facem aruncări tari în casă?",
+   "putem strica sau lovi",
+   [
+    "casa e prea mare pentru aruncări",
+    "mingea se strică",
+    "e prea frig"
+   ],
+   "Aruncările tari, afară."
+  ],
+  [
+   "Ce faci cu mingea după ce ai prins-o, ca să nu ți-o ia adversarul?",
+   "o țin la piept, cu ambele mâini",
+   [
+    "o țin departe de corp, cu o mână",
+    "o arunc oricum",
+    "o las jos"
+   ],
+   "La piept e protejată."
+  ],
+  [
+   "Ce joc se bazează pe ținta mobilă?",
+   "Ratele și vânătorii",
+   [
+    "Șah",
+    "Fazan",
+    "Telefonul fără fir"
+   ],
+   "Vânătorii țintesc rațele care fug."
+  ],
+  [
+   "La Ratele și vânătorii, unde arunci mingea?",
+   "în fața raței",
+   [
+    "exact în rață, acolo unde o vezi acum",
+    "în spatele ei",
+    "în sus"
+   ],
+   "Anticipăm."
+  ],
+  [
+   "Adevărat sau fals: pasa de la piept e cea mai rapidă dacă drumul e liber.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Drum liber, pasa de la piept."
+  ],
+  [
+   "Adevărat sau fals: prindem mingea cu brațele țepene, ca să nu ne scape.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Tragem mingea spre piept, cedând."
+  ],
+  [
+   "Ce greșește Dan: aruncă cu dreapta, cu piciorul drept în față?",
+   "piciorul stâng trebuie în față",
+   [
+    "nu greșește nimic, e perfect",
+    "trebuie ambele picioare în față",
+    "trebuie să sară"
+   ],
+   "Piciorul opus mâinii care aruncă."
+  ],
+  [
+   "Ce exercițiu antrenează lovirea mingii cu piciorul?",
+   "pase cu partea dinăuntru, în doi",
+   [
+    "aruncarea mingii la coș, cu mâna",
+    "pasa de la piept",
+    "prinderea mingii"
+   ],
+   "Lovim controlat, cu piciorul."
+  ],
+  [
+   "Ce exercițiu antrenează lovirea mingii cu mâna?",
+   "lovirea mingii de volei",
+   [
+    "oprirea mingii cu talpa, pe jos",
+    "pasa cu pământ",
+    "aruncarea la coș"
+   ],
+   "Lovim cu palma."
+  ],
+  [
+   "Ce înseamnă „transport de obiecte” într-o ștafetă?",
+   "ducem un obiect ușor",
+   [
+    "aruncăm obiectul cât mai departe de noi",
+    "lovim obiectul",
+    "ascundem obiectul"
+   ],
+   "Ducem conul sau mingea."
+  ],
+  [
+   "Ce obiect NU e potrivit pentru transport într-o ștafetă la clasa a III-a?",
+   "o ladă grea de gimnastică",
+   [
+    "un con mic de plastic",
+    "o minge",
+    "un săculeț cu nisip"
+   ],
+   "Obiecte ușoare."
+  ],
+  [
+   "Ce faci dacă partenerul de pase e mai mic decât tine?",
+   "pasez mai ușor",
+   [
+    "pasez cât pot de tare",
+    "nu mai pasez",
+    "arunc mingea în sus"
+   ],
+   "Ne potrivim forța."
+  ],
+  [
+   "De ce palmele privesc în afară la finalul pasei de la piept?",
+   "brațele s-au întins complet",
+   [
+    "ca să salutăm colegul care primește mingea",
+    "ca să prindem altă minge",
+    "nu contează"
+   ],
+   "E semnul unei pase complete."
+  ],
+  [
+   "La ce distanță de coleg pui locul în care sare mingea la pasa cu pământ?",
+   "mai aproape de el",
+   [
+    "mai aproape de mine, chiar la picioare",
+    "la jumătate, mereu",
+    "departe de amândoi"
+   ],
+   "Cam la două treimi din drum."
+  ],
+  [
+   "Ce faci când prinzi o minge aruncată sus, deasupra capului?",
+   "întind brațele în sus",
+   [
+    "țin mâinile jos și aștept să cadă singură",
+    "mă feresc",
+    "închid ochii"
+   ],
+   "Mergem cu mâinile spre minge."
+  ],
+  [
+   "Ce faci dacă pasa colegului vine mai în dreapta?",
+   "fac un pas lateral spre minge",
+   [
+    "stau pe loc și aștept să vină la mine",
+    "întorc spatele",
+    "fug înapoi"
+   ],
+   "Ne mișcăm spre minge."
+  ],
+  [
+   "Ce antrenezi când pasezi unui coleg care aleargă?",
+   "anticiparea",
+   [
+    "echilibrul static",
+    "mobilitatea",
+    "rezistența"
+   ],
+   "Ghicim unde va fi colegul."
+  ],
+  [
+   "Ce faci dacă mingea scapă și se rostogolește sub o bancă?",
+   "o iau cu grijă, aplecat",
+   [
+    "împing banca cu piciorul",
+    "sar peste bancă",
+    "o las acolo"
+   ],
+   "Cu grijă, fără grabă."
+  ]
+ ],
+ "greu": [
+  [
+   "Care pasă nu se face cu ambele mâini?",
+   "aruncarea azvârlită de oină",
+   [
+    "pasa de la piept",
+    "pasa cu pământ",
+    "pasa de deasupra capului, din aut"
+   ],
+   "Oina se aruncă cu o mână."
+  ],
+  [
+   "Care exercițiu nu se potrivește cu celelalte?",
+   "oprirea mingii cu talpa",
+   [
+    "pasa de la piept",
+    "pasa cu pământ",
+    "pasa de deasupra capului"
+   ],
+   "Celelalte sunt pase cu două mâini."
+  ],
+  [
+   "Care exercițiu nu face parte din grupul lor?",
+   "pasa de la piept",
+   [
+    "prinderea din deplasare",
+    "prinderea cu o mână",
+    "oprirea mingii cu talpa"
+   ],
+   "Celelalte primesc mingea; pasa o trimite."
+  ],
+  [
+   "Care cuvânt nu se potrivește?",
+   "aruncare",
+   [
+    "amortizare",
+    "prindere",
+    "oprire"
+   ],
+   "Celelalte primesc mingea."
+  ],
+  [
+   "Ținta se rostogolește de la stânga la dreapta. Ce faci?",
+   "arunc puțin în dreapta ei",
+   [
+    "arunc puțin în stânga ei",
+    "arunc exact în ea",
+    "arunc după ce s-a oprit"
+   ],
+   "Unde va ajunge."
+  ],
+  [
+   "Doi adversari: unul cu brațele sus, altul cu brațele jos. Ce pasă trece de amândoi?",
+   "caut alt coleg liber",
+   [
+    "pasa cu pământ, sigur trece de amândoi",
+    "pasa de deasupra capului, sigur",
+    "pasa de la piept"
+   ],
+   "Când niciun drum nu e sigur, alegem alt coechipier."
+  ],
+  [
+   "Colegul aleargă spre dreapta ta, iar adversarul are brațele sus. Ce pasă și unde?",
+   "cu pământ, în fața colegului",
+   [
+    "de deasupra capului, în spatele lui",
+    "de la piept, în adversar",
+    "cu pământ, în spatele lui"
+   ],
+   "Pe sub brațe, în fața colegului."
+  ],
+  [
+   "Colegul aleargă înainte, drumul e liber. Ce pasă și unde?",
+   "de la piept, în fața lui",
+   [
+    "cu pământ, în spatele lui",
+    "de deasupra capului, în spatele lui",
+    "de la piept, unde e acum"
+   ],
+   "Drum liber, anticipare."
+  ],
+  [
+   "Ana aruncă în ținta mobilă, dar nimerește mereu în spatele ei. Ce schimbă?",
+   "aruncă mai în fața țintei",
+   [
+    "aruncă și mai în spate",
+    "aruncă mai tare, tot acolo",
+    "nu mai aruncă"
+   ],
+   "Anticipează mai mult."
+  ],
+  [
+   "Paul face pasa cu pământ, dar mingea ajunge la coleg la glezne. Ce schimbă?",
+   "săritura mai aproape de coleg",
+   [
+    "săritura mai aproape de el, la picioare",
+    "pasa fără să sară",
+    "pasa mai încet, tot acolo"
+   ],
+   "Mingea urcă la mâini dacă sare aproape de coleg."
+  ],
+  [
+   "De ce la pasa cu pământ locul săriturii e mai aproape de coleg?",
+   "mingea urcă exact la mâinile lui",
+   [
+    "mingea sare mai sus la picioarele mele",
+    "adversarul o prinde mai ușor",
+    "nu are importanță"
+   ],
+   "Așa ajunge la nivelul mâinilor."
+  ],
+  [
+   "De ce trecerea mingii de deasupra capului e bună contra unui adversar mic?",
+   "brațele lui nu ajung atât de sus",
+   [
+    "pasa e mai lentă și îl păcălește",
+    "adversarul mic are brațele sus",
+    "nu e bună"
+   ],
+   "Mingea trece peste el."
+  ],
+  [
+   "Care e asemănarea dintre prinderea mingii și oprirea ei cu piciorul?",
+   "cedăm, ca să amortizăm",
+   [
+    "în ambele lovim mingea cât mai tare",
+    "în ambele închidem ochii",
+    "nu e nicio asemănare"
+   ],
+   "Trăgând mâna sau piciorul înapoi."
+  ],
+  [
+   "Care afirmație e corectă?",
+   "la ținta mobilă aruncăm unde va fi ea",
+   [
+    "la ținta mobilă aruncăm exact unde e acum",
+    "pasa cu pământ nu atinge podeaua",
+    "oprim mingea călcând-o"
+   ],
+   "Anticipare."
+  ],
+  [
+   "Care afirmație e greșită?",
+   "la pasa de la piept facem un pas înapoi",
+   [
+    "la pasa de la piept facem un pas înainte",
+    "palmele privesc în afară",
+    "ținem mingea cu ambele mâini"
+   ],
+   "Pasul e spre coleg."
+  ],
+  [
+   "Ce alegi dacă vrei să oprești o minge care vine încet, pe jos?",
+   "talpa ușor deasupra ei",
+   [
+    "o săritură peste minge, cu picioarele sus",
+    "o lovitură tare înapoi",
+    "mâna, cu un plonjon"
+   ],
+   "Talpa o oprește lângă noi."
+  ],
+  [
+   "Ce alegi dacă mingea vine repede, pe jos, din lateral?",
+   "partea dinăuntru, trăgând piciorul",
+   [
+    "vârful piciorului, lovind tare înapoi",
+    "călcâiul, apăsat",
+    "capul"
+   ],
+   "Amortizăm cu partea dinăuntru."
+  ],
+  [
+   "Arunci la țintă de 10 ori și nimerești de 6 ori. De câte ori ai ratat?",
+   "4",
+   [
+    "16",
+    "6",
+    "3"
+   ],
+   "10 − 6 = 4."
+  ],
+  [
+   "Faci 8 pase cu colegul și el îți face tot 8. Câte pase sunt în total?",
+   "16",
+   [
+    "8",
+    "14",
+    "64"
+   ],
+   "8 + 8 = 16."
+  ],
+  [
+   "Exersezi 3 feluri de pase, câte 5 din fiecare. Câte pase faci?",
+   "15",
+   [
+    "8",
+    "35",
+    "10"
+   ],
+   "3 × 5 = 15."
+  ],
+  [
+   "Ai prins 12 mingi din 15 aruncate. Câte ți-au scăpat?",
+   "3",
+   [
+    "27",
+    "12",
+    "5"
+   ],
+   "15 − 12 = 3."
+  ],
+  [
+   "Echipa face 4 pase la rând, fiecare de câte 5 metri. Ce distanță a parcurs mingea?",
+   "20 m",
+   [
+    "9 m",
+    "25 m",
+    "45 m"
+   ],
+   "4 × 5 = 20."
+  ],
+  [
+   "Ce greșește un jucător care pasează mereu de deasupra capului, deși drumul e liber?",
+   "pierde timp",
+   [
+    "nu greșește, e cea mai rapidă pasă din joc",
+    "trebuia cu pământ",
+    "trebuia să nu paseze"
+   ],
+   "Drum liber, pasa cea mai rapidă."
+  ],
+  [
+   "Ce greșește un jucător care pasează cu pământ chiar lângă picioarele lui?",
+   "mingea ajunge prea jos la coleg",
+   [
+    "mingea ajunge perfect, la pieptul colegului",
+    "mingea zboară peste coleg",
+    "nu greșește"
+   ],
+   "Locul săriturii, mai aproape de coleg."
+  ],
+  [
+   "De ce acasă folosim ghem de șosete, nu minge de baschet?",
+   "nu strică nimic și nu doare",
+   [
+    "sare mai sus decât mingea adevărată",
+    "e mai grea",
+    "e mai rapidă"
+   ],
+   "Siguranța în casă."
+  ],
+  [
+   "Care exercițiu antrenează anticiparea cel mai bine?",
+   "arunc la o minge rostogolită",
+   [
+    "arunc la un coș fix, de aproape",
+    "stau pe loc",
+    "arunc la perete"
+   ],
+   "Ținta mobilă cere anticipare."
+  ],
+  [
+   "Care situație cere prindere din deplasare?",
+   "fug spre mingea din fața mea",
+   [
+    "stau pe loc și mi se aruncă mingea în palme",
+    "mingea e pe jos, oprită",
+    "nu am minge"
+   ],
+   "Alergăm spre minge."
+  ],
+  [
+   "Ce s-ar întâmpla la prinderea din deplasare fără cei doi pași mici?",
+   "ne-am putea dezechilibra",
+   [
+    "am prinde mult mai bine mingea",
+    "am alerga mai repede",
+    "nimic"
+   ],
+   "Pașii ne opresc stabil."
+  ],
+  [
+   "Ce antrenează exercițiul „arunc mingea în sus și o prind cu mâna stângă”?",
+   "prinderea și ambidextria",
+   [
+    "doar alergarea",
+    "doar forța picioarelor",
+    "doar rezistența"
+   ],
+   "Autoaruncare cu mâna mai slabă."
+  ],
+  [
+   "Completează: La ținta mobilă aruncăm puțin în ___ ei.",
+   "fața",
+   [
+    "spatele",
+    "dreptul",
+    "locul"
+   ],
+   "Acolo unde va ajunge."
+  ],
+  [
+   "Completează: Ghicim unde va fi ținta. Asta se numește ___.",
+   "anticipare",
+   [
+    "amortizare",
+    "ricoșeu",
+    "aterizare"
+   ],
+   "Anticiparea."
+  ],
+  [
+   "Completează: Primim mingea moale, cedând. Asta se numește ___.",
+   "amortizare",
+   [
+    "anticipare",
+    "aruncare",
+    "lovire"
+   ],
+   "Amortizarea."
+  ],
+  [
+   "Adevărat sau fals: pasa de deasupra capului e bună când adversarul ține brațele jos.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Trece pe deasupra lui."
+  ],
+  [
+   "Adevărat sau fals: la oprirea cu talpa ridicăm puțin vârful piciorului.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Talpa ușor deasupra mingii."
+  ],
+  [
+   "Care e greșeala: „La pasa de la piept, degetele mari sunt în fața mingii.”",
+   "stau în spatele mingii",
+   [
+    "degetele mari stau sub minge, ca o tavă",
+    "nu e nicio greșeală",
+    "degetele nu contează"
+   ],
+   "Ele împing mingea din spate."
+  ],
+  [
+   "Care e greșeala: „Prind mingea și o țin departe de corp.”",
+   "o tragem spre piept",
+   [
+    "o aruncăm imediat, fără să ne uităm",
+    "o lăsăm jos",
+    "nu e greșeală"
+   ],
+   "La piept o protejăm."
+  ],
+  [
+   "De ce pasa de deasupra capului e folosită la aut?",
+   "așa cere regula",
+   [
+    "e cea mai lentă și sigură pasă",
+    "e o pasă cu piciorul",
+    "nu se folosește"
+   ],
+   "Regula autului la fotbal."
+  ],
+  [
+   "Ce deprindere folosești când lovești mingea de volei?",
+   "lovirea cu mâna",
+   [
+    "oprirea cu talpa",
+    "transportul obiectelor",
+    "târârea"
+   ],
+   "Lovim cu palma."
+  ],
+  [
+   "Ce deprindere folosești când duci un săculeț până la colegul tău?",
+   "transportul de obiecte",
+   [
+    "aruncarea azvârlită",
+    "lovirea cu piciorul",
+    "prinderea"
+   ],
+   "Ducem obiectul."
+  ],
+  [
+   "Ce deprindere folosești când arunci mingea de oină departe?",
+   "aruncarea azvârlită",
+   [
+    "pasa cu pământ",
+    "oprirea cu talpa",
+    "prinderea din deplasare"
+   ],
+   "Brațul trece peste umăr."
+  ],
+  [
+   "Ce faci dacă partenerul nu e pregătit să primească?",
+   "aștept să mă privească",
+   [
+    "arunc tare, să-l surprind",
+    "arunc în spatele lui",
+    "plec"
+   ],
+   "Pasăm când colegul e gata."
+  ],
+  [
+   "Ce faci dacă vrei să pasezi unui coleg, dar între voi e un adversar cu brațele întinse lateral?",
+   "pasez pe sus sau mă mut",
+   [
+    "arunc direct în adversar, poate trece",
+    "pasez cu pământ, oricum",
+    "renunț la joc"
+   ],
+   "Căutăm drumul liber."
+  ],
+  [
+   "Un coleg aleargă de la stânga la dreapta prin fața ta. Unde arunci?",
+   "puțin în dreapta lui",
+   [
+    "puțin în stânga lui",
+    "exact în el",
+    "în spatele tău"
+   ],
+   "În direcția în care merge."
+  ],
+  [
+   "Ce greșește cine aruncă mingea cu ochii la picioare?",
+   "nu vede ținta",
+   [
+    "aruncă prea încet",
+    "aruncă prea departe",
+    "nu greșește"
+   ],
+   "Privim ținta."
+  ],
+  [
+   "Ce alegi pentru o pasă lungă, peste câțiva colegi, în sală?",
+   "pasa de deasupra capului",
+   [
+    "pasa cu pământ, pe jos",
+    "oprirea cu talpa",
+    "pasa de la piept, scurtă"
+   ],
+   "Trece pe sus, departe."
+  ],
+  [
+   "De ce exersăm pasele și cu mâna mai slabă?",
+   "ca să putem pasa din orice parte",
+   [
+    "ca să obosim mâna bună și s-o odihnim",
+    "ca să pierdem mingea",
+    "nu e nevoie"
+   ],
+   "Ambidextria ne ajută în joc."
+  ],
+  [
+   "Un copil prinde bine stând pe loc, dar scapă mingea din alergare. Ce exersează?",
+   "prinderea din deplasare",
+   [
+    "doar prinderea pe loc",
+    "doar aruncări",
+    "doar sărituri"
+   ],
+   "Lucrăm partea mai slabă."
+  ],
+  [
+   "Ce exercițiu combină aruncarea, prinderea și deplasarea?",
+   "pase în doi, alergând pe teren",
+   [
+    "stat pe loc cu mingea în mână",
+    "aruncare într-un coș fix",
+    "oprirea mingii cu talpa"
+   ],
+   "Pasăm și prindem din mișcare."
+  ],
+  [
+   "Ce greșește un copil care lovește tare mingea de perete în clasă?",
+   "poate lovi sau strica",
+   [
+    "nu greșește nimic, doar exersează",
+    "trebuia mai tare",
+    "trebuia cu piciorul"
+   ],
+   "Aruncările tari, doar la sală sau afară."
+  ],
+  [
+   "Ai aruncat mingea de oină la 18 m, apoi la 23 m. Cu câți metri mai departe a doua oară?",
+   "5",
+   [
+    "41",
+    "15",
+    "4"
+   ],
+   "23 − 18 = 5."
+  ],
+  [
+   "Ce pasă alegi ca să ajungă mingea cel mai repede la un coleg aflat aproape, fără adversari?",
+   "pasa de la piept",
+   [
+    "pasa de deasupra capului, cu balans",
+    "pasa cu pământ, sărită de două ori",
+    "o aruncare azvârlită, peste umăr"
+   ],
+   "Pasa de la piept e directă și rapidă."
+  ]
+ ]
+}

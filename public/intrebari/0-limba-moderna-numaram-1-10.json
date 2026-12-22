@@ -1,0 +1,1506 @@
+{
+ "id": "0-limba-moderna-numaram-1-10",
+ "titlu": "Numărăm de la 1 la 10",
+ "clasa": 0,
+ "materie": "limba-moderna",
+ "usor": [
+  [
+   "Cum se spune unu în engleză?",
+   "one",
+   [
+    "three",
+    "two"
+   ],
+   "Unu se spune one."
+  ],
+  [
+   "Cum se spune doi în engleză?",
+   "two",
+   [
+    "one",
+    "three"
+   ],
+   "Doi se spune two."
+  ],
+  [
+   "Cum se spune trei în engleză?",
+   "three",
+   [
+    "four",
+    "two"
+   ],
+   "Trei se spune three."
+  ],
+  [
+   "Cum se spune patru în engleză?",
+   "four",
+   [
+    "five",
+    "three"
+   ],
+   "Patru se spune four."
+  ],
+  [
+   "Cum se spune cinci în engleză?",
+   "five",
+   [
+    "six",
+    "four"
+   ],
+   "Cinci se spune five."
+  ],
+  [
+   "Cum se spune șase în engleză?",
+   "six",
+   [
+    "seven",
+    "five"
+   ],
+   "Șase se spune six."
+  ],
+  [
+   "Cum se spune șapte în engleză?",
+   "seven",
+   [
+    "eight",
+    "six"
+   ],
+   "Șapte se spune seven."
+  ],
+  [
+   "Cum se spune opt în engleză?",
+   "eight",
+   [
+    "nine",
+    "seven"
+   ],
+   "Opt se spune eight."
+  ],
+  [
+   "Cum se spune nouă în engleză?",
+   "nine",
+   [
+    "eight",
+    "ten"
+   ],
+   "Nouă se spune nine."
+  ],
+  [
+   "Cum se spune zece în engleză?",
+   "ten",
+   [
+    "eight",
+    "nine"
+   ],
+   "Zece se spune ten."
+  ],
+  [
+   "Ce înseamnă one?",
+   "unu",
+   [
+    "doi",
+    "trei"
+   ],
+   "One înseamnă unu."
+  ],
+  [
+   "Ce înseamnă two?",
+   "doi",
+   [
+    "unu",
+    "trei"
+   ],
+   "Two înseamnă doi."
+  ],
+  [
+   "Ce înseamnă three?",
+   "trei",
+   [
+    "patru",
+    "doi"
+   ],
+   "Three înseamnă trei."
+  ],
+  [
+   "Ce înseamnă four?",
+   "patru",
+   [
+    "trei",
+    "cinci"
+   ],
+   "Four înseamnă patru."
+  ],
+  [
+   "Ce înseamnă five?",
+   "cinci",
+   [
+    "patru",
+    "șase"
+   ],
+   "Five înseamnă cinci."
+  ],
+  [
+   "Ce înseamnă six?",
+   "șase",
+   [
+    "cinci",
+    "șapte"
+   ],
+   "Six înseamnă șase."
+  ],
+  [
+   "Ce înseamnă seven?",
+   "șapte",
+   [
+    "șase",
+    "opt"
+   ],
+   "Seven înseamnă șapte."
+  ],
+  [
+   "Ce înseamnă eight?",
+   "opt",
+   [
+    "nouă",
+    "șapte"
+   ],
+   "Eight înseamnă opt."
+  ],
+  [
+   "Ce înseamnă nine?",
+   "nouă",
+   [
+    "zece",
+    "opt"
+   ],
+   "Nine înseamnă nouă."
+  ],
+  [
+   "Ce înseamnă ten?",
+   "zece",
+   [
+    "opt",
+    "nouă"
+   ],
+   "Ten înseamnă zece."
+  ],
+  [
+   "Ce cifră e one?",
+   "1",
+   [
+    "3",
+    "2"
+   ],
+   "one = 1."
+  ],
+  [
+   "Ce cifră e two?",
+   "2",
+   [
+    "1",
+    "3"
+   ],
+   "two = 2."
+  ],
+  [
+   "Ce cifră e three?",
+   "3",
+   [
+    "4",
+    "2"
+   ],
+   "three = 3."
+  ],
+  [
+   "Ce cifră e four?",
+   "4",
+   [
+    "3",
+    "5"
+   ],
+   "four = 4."
+  ],
+  [
+   "Ce cifră e five?",
+   "5",
+   [
+    "4",
+    "6"
+   ],
+   "five = 5."
+  ],
+  [
+   "Ce cifră e six?",
+   "6",
+   [
+    "7",
+    "5"
+   ],
+   "six = 6."
+  ],
+  [
+   "Ce cifră e seven?",
+   "7",
+   [
+    "6",
+    "8"
+   ],
+   "seven = 7."
+  ],
+  [
+   "Ce cifră e eight?",
+   "8",
+   [
+    "9",
+    "7"
+   ],
+   "eight = 8."
+  ],
+  [
+   "Ce cifră e nine?",
+   "9",
+   [
+    "8",
+    "10"
+   ],
+   "nine = 9."
+  ],
+  [
+   "Ce cifră e ten?",
+   "10",
+   [
+    "9",
+    "8"
+   ],
+   "ten = 10."
+  ],
+  [
+   "Câte mere? 🍎 Spune în engleză.",
+   "one",
+   [
+    "three",
+    "two"
+   ],
+   "Numărăm: one."
+  ],
+  [
+   "Câte stele? ⭐⭐ Spune în engleză.",
+   "two",
+   [
+    "three",
+    "one"
+   ],
+   "Numărăm: one, two."
+  ],
+  [
+   "Câte baloane? 🎈🎈🎈 Spune în engleză.",
+   "three",
+   [
+    "four",
+    "two"
+   ],
+   "Numărăm: one, two, three."
+  ],
+  [
+   "Câte pești? 🐟🐟🐟🐟 Spune în engleză.",
+   "four",
+   [
+    "five",
+    "three"
+   ],
+   "Numărăm: one, two, three, four."
+  ],
+  [
+   "Câte flori? 🌸🌸🌸🌸🌸 Spune în engleză.",
+   "five",
+   [
+    "six",
+    "four"
+   ],
+   "Numărăm: one, two, three, four, five."
+  ],
+  [
+   "Câte buburuze? 🐞🐞🐞🐞🐞🐞 Spune în engleză.",
+   "six",
+   [
+    "seven",
+    "five"
+   ],
+   "Numărăm: one, two, three, four, five, six."
+  ],
+  [
+   "one, ... Ce urmează?",
+   "two",
+   [
+    "three",
+    "four"
+   ],
+   "După one vine two."
+  ],
+  [
+   "two, ... Ce urmează?",
+   "three",
+   [
+    "one",
+    "four"
+   ],
+   "După two vine three."
+  ],
+  [
+   "three, ... Ce urmează?",
+   "four",
+   [
+    "two",
+    "five"
+   ],
+   "După three vine four."
+  ],
+  [
+   "four, ... Ce urmează?",
+   "five",
+   [
+    "three",
+    "six"
+   ],
+   "După four vine five."
+  ],
+  [
+   "five, ... Ce urmează?",
+   "six",
+   [
+    "four",
+    "seven"
+   ],
+   "După five vine six."
+  ],
+  [
+   "six, ... Ce urmează?",
+   "seven",
+   [
+    "five",
+    "eight"
+   ],
+   "După six vine seven."
+  ],
+  [
+   "seven, ... Ce urmează?",
+   "eight",
+   [
+    "six",
+    "nine"
+   ],
+   "După seven vine eight."
+  ],
+  [
+   "eight, ... Ce urmează?",
+   "nine",
+   [
+    "seven",
+    "ten"
+   ],
+   "După eight vine nine."
+  ],
+  [
+   "nine, ... Ce urmează?",
+   "ten",
+   [
+    "eight",
+    "seven"
+   ],
+   "După nine vine ten."
+  ],
+  [
+   "Câte degete are o mână? Spune în engleză. ✋",
+   "five",
+   [
+    "four",
+    "ten"
+   ],
+   "O mână are cinci degete: five."
+  ],
+  [
+   "Câte degete avem la două mâini? 🖐️🤚",
+   "ten",
+   [
+    "five",
+    "eight"
+   ],
+   "Două mâini: ten."
+  ],
+  [
+   "Câte nasuri ai? În engleză.",
+   "one",
+   [
+    "two",
+    "three"
+   ],
+   "Un nas: one."
+  ],
+  [
+   "Câți ochi ai? În engleză.",
+   "two",
+   [
+    "one",
+    "three"
+   ],
+   "Doi ochi: two."
+  ],
+  [
+   "Primul număr din numărătoare e...",
+   "one",
+   [
+    "ten",
+    "two"
+   ],
+   "Începem cu one."
+  ],
+  [
+   "Ultimul număr până la zece e...",
+   "ten",
+   [
+    "nine",
+    "one"
+   ],
+   "Ajungem la ten."
+  ],
+  [
+   "În ce limbă numărăm azi?",
+   "engleză",
+   [
+    "română",
+    "germană"
+   ],
+   "Numărăm în engleză."
+  ],
+  [
+   "Feni ridică 3 degete. Ce spune?",
+   "three",
+   [
+    "two",
+    "four"
+   ],
+   "Trei: three."
+  ],
+  [
+   "Feni ridică 5 degete. Ce spune?",
+   "five",
+   [
+    "four",
+    "six"
+   ],
+   "Cinci: five."
+  ],
+  [
+   "Feni ridică 1 deget. Ce spune?",
+   "one",
+   [
+    "two",
+    "ten"
+   ],
+   "Unu: one."
+  ]
+ ],
+ "normal": [
+  [
+   "Ce număr e înainte de two?",
+   "one",
+   [
+    "three",
+    "four"
+   ],
+   "Înainte de two vine one."
+  ],
+  [
+   "Ce număr e înainte de three?",
+   "two",
+   [
+    "four",
+    "one"
+   ],
+   "Înainte de three vine two."
+  ],
+  [
+   "Ce număr e înainte de four?",
+   "three",
+   [
+    "five",
+    "two"
+   ],
+   "Înainte de four vine three."
+  ],
+  [
+   "Ce număr e înainte de five?",
+   "four",
+   [
+    "six",
+    "three"
+   ],
+   "Înainte de five vine four."
+  ],
+  [
+   "Ce număr e înainte de six?",
+   "five",
+   [
+    "seven",
+    "four"
+   ],
+   "Înainte de six vine five."
+  ],
+  [
+   "Ce număr e înainte de seven?",
+   "six",
+   [
+    "eight",
+    "five"
+   ],
+   "Înainte de seven vine six."
+  ],
+  [
+   "Ce număr e înainte de eight?",
+   "seven",
+   [
+    "nine",
+    "six"
+   ],
+   "Înainte de eight vine seven."
+  ],
+  [
+   "Ce număr e înainte de nine?",
+   "eight",
+   [
+    "ten",
+    "seven"
+   ],
+   "Înainte de nine vine eight."
+  ],
+  [
+   "Ce lipsește? one, ___, three",
+   "two",
+   [
+    "four",
+    "five"
+   ],
+   "one, two, three."
+  ],
+  [
+   "Ce lipsește? two, ___, four",
+   "three",
+   [
+    "five",
+    "one"
+   ],
+   "two, three, four."
+  ],
+  [
+   "Ce lipsește? three, ___, five",
+   "four",
+   [
+    "six",
+    "two"
+   ],
+   "three, four, five."
+  ],
+  [
+   "Ce lipsește? four, ___, six",
+   "five",
+   [
+    "seven",
+    "three"
+   ],
+   "four, five, six."
+  ],
+  [
+   "Ce lipsește? five, ___, seven",
+   "six",
+   [
+    "eight",
+    "four"
+   ],
+   "five, six, seven."
+  ],
+  [
+   "Ce lipsește? six, ___, eight",
+   "seven",
+   [
+    "nine",
+    "five"
+   ],
+   "six, seven, eight."
+  ],
+  [
+   "Ce lipsește? seven, ___, nine",
+   "eight",
+   [
+    "ten",
+    "six"
+   ],
+   "seven, eight, nine."
+  ],
+  [
+   "Ce lipsește? eight, ___, ten",
+   "nine",
+   [
+    "seven",
+    "six"
+   ],
+   "eight, nine, ten."
+  ],
+  [
+   "Feni numără pisici: 🐱🐱🐱 Ultimul număr e...",
+   "three",
+   [
+    "two",
+    "four"
+   ],
+   "Ultimul număr spus arată câte sunt: three."
+  ],
+  [
+   "Feni numără câini: 🐶🐶🐶🐶 Ultimul număr e...",
+   "four",
+   [
+    "three",
+    "five"
+   ],
+   "Ultimul număr spus arată câte sunt: four."
+  ],
+  [
+   "Feni numără mașinuțe: 🚗🚗 Ultimul număr e...",
+   "two",
+   [
+    "one",
+    "three"
+   ],
+   "Ultimul număr spus arată câte sunt: two."
+  ],
+  [
+   "Feni numără stele: ⭐⭐⭐⭐⭐⭐ Ultimul număr e...",
+   "six",
+   [
+    "five",
+    "seven"
+   ],
+   "Ultimul număr spus arată câte sunt: six."
+  ],
+  [
+   "Feni numără baloane: 🎈🎈🎈🎈🎈🎈🎈🎈 Ultimul număr e...",
+   "eight",
+   [
+    "seven",
+    "nine"
+   ],
+   "Ultimul număr spus arată câte sunt: eight."
+  ],
+  [
+   "Feni numără mere: 🍎🍎🍎🍎🍎🍎🍎🍎🍎 Ultimul număr e...",
+   "nine",
+   [
+    "eight",
+    "ten"
+   ],
+   "Ultimul număr spus arată câte sunt: nine."
+  ],
+  [
+   "Feni numără flori: 🌸🌸🌸🌸🌸🌸🌸 Ultimul număr e...",
+   "seven",
+   [
+    "six",
+    "eight"
+   ],
+   "Ultimul număr spus arată câte sunt: seven."
+  ],
+  [
+   "Feni numără pești: 🐟🐟🐟🐟🐟🐟🐟🐟🐟🐟 Ultimul număr e...",
+   "ten",
+   [
+    "nine",
+    "eight"
+   ],
+   "Ultimul număr spus arată câte sunt: ten."
+  ],
+  [
+   "Câte flori? 🌸🌸🌸🌸🌸 În engleză.",
+   "five",
+   [
+    "four",
+    "six"
+   ],
+   "Numărăm până la five."
+  ],
+  [
+   "Câte buburuze? 🐞🐞🐞🐞🐞🐞 În engleză.",
+   "six",
+   [
+    "five",
+    "seven"
+   ],
+   "Numărăm până la six."
+  ],
+  [
+   "Câte banane? 🍌🍌🍌🍌🍌🍌🍌 În engleză.",
+   "seven",
+   [
+    "six",
+    "eight"
+   ],
+   "Numărăm până la seven."
+  ],
+  [
+   "Câte mașinuțe? 🚗🚗🚗🚗🚗🚗🚗🚗 În engleză.",
+   "eight",
+   [
+    "nine",
+    "seven"
+   ],
+   "Numărăm până la eight."
+  ],
+  [
+   "Câte mingi? ⚽⚽⚽⚽⚽⚽⚽⚽⚽ În engleză.",
+   "nine",
+   [
+    "eight",
+    "ten"
+   ],
+   "Numărăm până la nine."
+  ],
+  [
+   "Câte puișori? 🐥🐥🐥🐥🐥🐥🐥🐥🐥🐥 În engleză.",
+   "ten",
+   [
+    "nine",
+    "eight"
+   ],
+   "Numărăm până la ten."
+  ],
+  [
+   "Numărăm înapoi: ten, nine, ... ?",
+   "eight",
+   [
+    "seven",
+    "six"
+   ],
+   "După nine, înapoi, vine eight."
+  ],
+  [
+   "Numărăm înapoi: nine, eight, ... ?",
+   "seven",
+   [
+    "six",
+    "ten"
+   ],
+   "După eight, înapoi, vine seven."
+  ],
+  [
+   "Numărăm înapoi: eight, seven, ... ?",
+   "six",
+   [
+    "five",
+    "nine"
+   ],
+   "După seven, înapoi, vine six."
+  ],
+  [
+   "Numărăm înapoi: seven, six, ... ?",
+   "five",
+   [
+    "four",
+    "eight"
+   ],
+   "După six, înapoi, vine five."
+  ],
+  [
+   "Numărăm înapoi: six, five, ... ?",
+   "four",
+   [
+    "three",
+    "seven"
+   ],
+   "După five, înapoi, vine four."
+  ],
+  [
+   "Numărăm înapoi: five, four, ... ?",
+   "three",
+   [
+    "two",
+    "six"
+   ],
+   "După four, înapoi, vine three."
+  ],
+  [
+   "Numărăm înapoi: four, three, ... ?",
+   "two",
+   [
+    "one",
+    "five"
+   ],
+   "După three, înapoi, vine two."
+  ],
+  [
+   "Ce se aude ca „tu”?",
+   "two",
+   [
+    "ten",
+    "three"
+   ],
+   "Two se citește „tu”: doi."
+  ],
+  [
+   "Ce se aude ca „ten”, ca în tenis?",
+   "ten",
+   [
+    "two",
+    "nine"
+   ],
+   "Ten: zece."
+  ],
+  [
+   "Care nu e număr? one, two, cat",
+   "cat",
+   [
+    "one",
+    "two"
+   ],
+   "Cat e pisică."
+  ],
+  [
+   "Care nu e număr? five, ball, six",
+   "ball",
+   [
+    "five",
+    "six"
+   ],
+   "Ball e minge."
+  ],
+  [
+   "Care nu se potrivește? three, four, nose",
+   "nose",
+   [
+    "three",
+    "four"
+   ],
+   "Nose e nas."
+  ],
+  [
+   "Câte degete arăți pentru seven? 🖐️✌️",
+   "7",
+   [
+    "6",
+    "8"
+   ],
+   "Seven: 7."
+  ],
+  [
+   "Câte degete arăți pentru four?",
+   "4",
+   [
+    "3",
+    "5"
+   ],
+   "Four: 4."
+  ],
+  [
+   "Câte degete arăți pentru nine?",
+   "9",
+   [
+    "8",
+    "10"
+   ],
+   "Nine: 9."
+  ],
+  [
+   "Feni urcă 3 trepte: one, two, ... ?",
+   "three",
+   [
+    "four",
+    "one"
+   ],
+   "A treia treaptă: three."
+  ],
+  [
+   "Ce număr spui la a cincea treaptă?",
+   "five",
+   [
+    "four",
+    "six"
+   ],
+   "A cincea: five."
+  ],
+  [
+   "Ce urmează? One, two, three, four, ...",
+   "five",
+   [
+    "six",
+    "three"
+   ],
+   "One, two, three, four, five."
+  ],
+  [
+   "Ce urmează? six, seven, eight, nine, ...",
+   "ten",
+   [
+    "eight",
+    "one"
+   ],
+   "Apoi ten."
+  ],
+  [
+   "Ce număr e mai mare cu unu decât five?",
+   "six",
+   [
+    "four",
+    "seven"
+   ],
+   "După five vine six."
+  ],
+  [
+   "Ce număr e mai mic cu unu decât five?",
+   "four",
+   [
+    "six",
+    "three"
+   ],
+   "Înainte de five vine four."
+  ],
+  [
+   "Ce număr urmează după one, în engleză?",
+   "two",
+   [
+    "three",
+    "ten"
+   ],
+   "One, two."
+  ],
+  [
+   "Câte roți are o bicicletă? 🚲 În engleză.",
+   "two",
+   [
+    "three",
+    "four"
+   ],
+   "Bicicleta are 2 roți: two."
+  ],
+  [
+   "Câte picioare are o pisică? 🐱 În engleză.",
+   "four",
+   [
+    "two",
+    "six"
+   ],
+   "Pisica are 4 picioare: four."
+  ],
+  [
+   "Câte zile are un weekend? Sâmbătă, duminică. În engleză.",
+   "two",
+   [
+    "one",
+    "seven"
+   ],
+   "Două zile: two."
+  ],
+  [
+   "Câte culori are semaforul? 🚦 În engleză.",
+   "three",
+   [
+    "two",
+    "four"
+   ],
+   "Roșu, galben, verde: three."
+  ]
+ ],
+ "greu": [
+  [
+   "one și încă one fac... ? (1 și 1)",
+   "two",
+   [
+    "three",
+    "one"
+   ],
+   "1 și 1 fac 2: two."
+  ],
+  [
+   "two și încă one fac... ? (2 și 1)",
+   "three",
+   [
+    "two",
+    "four"
+   ],
+   "2 și 1 fac 3: three."
+  ],
+  [
+   "two și încă two fac... ? (2 și 2)",
+   "four",
+   [
+    "five",
+    "three"
+   ],
+   "2 și 2 fac 4: four."
+  ],
+  [
+   "three și încă one fac... ? (3 și 1)",
+   "four",
+   [
+    "five",
+    "three"
+   ],
+   "3 și 1 fac 4: four."
+  ],
+  [
+   "three și încă two fac... ? (3 și 2)",
+   "five",
+   [
+    "four",
+    "six"
+   ],
+   "3 și 2 fac 5: five."
+  ],
+  [
+   "four și încă one fac... ? (4 și 1)",
+   "five",
+   [
+    "four",
+    "six"
+   ],
+   "4 și 1 fac 5: five."
+  ],
+  [
+   "two și încă three fac... ? (2 și 3)",
+   "five",
+   [
+    "six",
+    "four"
+   ],
+   "2 și 3 fac 5: five."
+  ],
+  [
+   "five și încă one fac... ? (5 și 1)",
+   "six",
+   [
+    "five",
+    "seven"
+   ],
+   "5 și 1 fac 6: six."
+  ],
+  [
+   "four și încă two fac... ? (4 și 2)",
+   "six",
+   [
+    "five",
+    "seven"
+   ],
+   "4 și 2 fac 6: six."
+  ],
+  [
+   "five și încă two fac... ? (5 și 2)",
+   "seven",
+   [
+    "eight",
+    "six"
+   ],
+   "5 și 2 fac 7: seven."
+  ],
+  [
+   "three și încă three fac... ? (3 și 3)",
+   "six",
+   [
+    "seven",
+    "five"
+   ],
+   "3 și 3 fac 6: six."
+  ],
+  [
+   "five și încă five fac... ? (5 și 5)",
+   "ten",
+   [
+    "nine",
+    "eight"
+   ],
+   "5 și 5 fac 10: ten."
+  ],
+  [
+   "four și încă four fac... ? (4 și 4)",
+   "eight",
+   [
+    "nine",
+    "seven"
+   ],
+   "4 și 4 fac 8: eight."
+  ],
+  [
+   "six și încă two fac... ? (6 și 2)",
+   "eight",
+   [
+    "nine",
+    "seven"
+   ],
+   "6 și 2 fac 8: eight."
+  ],
+  [
+   "Ai three mere. Mănânci one. Câte rămân? (3 fără 1)",
+   "two",
+   [
+    "one",
+    "three"
+   ],
+   "3 fără 1 fac 2: two."
+  ],
+  [
+   "Ai five mere. Mănânci one. Câte rămân? (5 fără 1)",
+   "four",
+   [
+    "five",
+    "three"
+   ],
+   "5 fără 1 fac 4: four."
+  ],
+  [
+   "Ai four mere. Mănânci two. Câte rămân? (4 fără 2)",
+   "two",
+   [
+    "one",
+    "three"
+   ],
+   "4 fără 2 fac 2: two."
+  ],
+  [
+   "Ai six mere. Mănânci one. Câte rămân? (6 fără 1)",
+   "five",
+   [
+    "four",
+    "six"
+   ],
+   "6 fără 1 fac 5: five."
+  ],
+  [
+   "Ai five mere. Mănânci two. Câte rămân? (5 fără 2)",
+   "three",
+   [
+    "four",
+    "two"
+   ],
+   "5 fără 2 fac 3: three."
+  ],
+  [
+   "Ai ten mere. Mănânci one. Câte rămân? (10 fără 1)",
+   "nine",
+   [
+    "ten",
+    "eight"
+   ],
+   "10 fără 1 fac 9: nine."
+  ],
+  [
+   "Ai seven mere. Mănânci two. Câte rămân? (7 fără 2)",
+   "five",
+   [
+    "four",
+    "six"
+   ],
+   "7 fără 2 fac 5: five."
+  ],
+  [
+   "Ai eight mere. Mănânci three. Câte rămân? (8 fără 3)",
+   "five",
+   [
+    "four",
+    "six"
+   ],
+   "8 fără 3 fac 5: five."
+  ],
+  [
+   "Care e mai mare: three sau seven?",
+   "seven",
+   [
+    "three",
+    "la fel"
+   ],
+   "7 e mai mare decât 3."
+  ],
+  [
+   "Care e mai mare: nine sau four?",
+   "nine",
+   [
+    "four",
+    "la fel"
+   ],
+   "9 e mai mare decât 4."
+  ],
+  [
+   "Care e mai mare: two sau six?",
+   "six",
+   [
+    "two",
+    "la fel"
+   ],
+   "6 e mai mare decât 2."
+  ],
+  [
+   "Care e mai mare: eight sau five?",
+   "eight",
+   [
+    "five",
+    "la fel"
+   ],
+   "8 e mai mare decât 5."
+  ],
+  [
+   "Care e mai mare: one sau ten?",
+   "ten",
+   [
+    "one",
+    "la fel"
+   ],
+   "10 e mai mare decât 1."
+  ],
+  [
+   "Care e mai mare: six sau seven?",
+   "seven",
+   [
+    "six",
+    "la fel"
+   ],
+   "7 e mai mare decât 6."
+  ],
+  [
+   "Care e mai mic: five sau eight?",
+   "five",
+   [
+    "eight",
+    "la fel"
+   ],
+   "5 e mai mic decât 8."
+  ],
+  [
+   "Care e mai mic: ten sau three?",
+   "three",
+   [
+    "ten",
+    "la fel"
+   ],
+   "3 e mai mic decât 10."
+  ],
+  [
+   "Care e mai mic: four sau two?",
+   "two",
+   [
+    "four",
+    "la fel"
+   ],
+   "2 e mai mic decât 4."
+  ],
+  [
+   "Care e mai mic: seven sau nine?",
+   "seven",
+   [
+    "nine",
+    "la fel"
+   ],
+   "7 e mai mic decât 9."
+  ],
+  [
+   "Pe sărite: two, four, six, ... ?",
+   "eight",
+   [
+    "seven",
+    "ten"
+   ],
+   "Din 2 în 2: two, four, six, eight."
+  ],
+  [
+   "Pe sărite: one, three, five, ... ?",
+   "seven",
+   [
+    "six",
+    "eight"
+   ],
+   "Din 2 în 2: one, three, five, seven."
+  ],
+  [
+   "Pe sărite: two, four, ... , eight",
+   "six",
+   [
+    "five",
+    "seven"
+   ],
+   "Two, four, six, eight."
+  ],
+  [
+   "Pe sărite: four, six, eight, ... ?",
+   "ten",
+   [
+    "nine",
+    "seven"
+   ],
+   "Four, six, eight, ten."
+  ],
+  [
+   "Pe sărite: five, seven, ... ?",
+   "nine",
+   [
+    "eight",
+    "six"
+   ],
+   "Five, seven, nine."
+  ],
+  [
+   "Numărăm descrescător: ten, nine, eight, ... ?",
+   "seven",
+   [
+    "six",
+    "nine"
+   ],
+   "Ten, nine, eight, seven."
+  ],
+  [
+   "Ce lipsește? five, four, ___, two",
+   "three",
+   [
+    "six",
+    "one"
+   ],
+   "Five, four, three, two."
+  ],
+  [
+   "Ce lipsește? ___, nine, ten",
+   "eight",
+   [
+    "seven",
+    "one"
+   ],
+   "Eight, nine, ten."
+  ],
+  [
+   "Ce lipsește? one, ___, three, four",
+   "two",
+   [
+    "five",
+    "ten"
+   ],
+   "One, two, three, four."
+  ],
+  [
+   "Ce număr are aceeași cifră ca seven? 7️⃣",
+   "7",
+   [
+    "1",
+    "6"
+   ],
+   "Seven: 7."
+  ],
+  [
+   "Ten se scrie cu cifrele...",
+   "1 și 0",
+   [
+    "1 și 1",
+    "0 și 0"
+   ],
+   "Zece: 1 și 0."
+  ],
+  [
+   "Câte numere de la one la five?",
+   "5",
+   [
+    "4",
+    "6"
+   ],
+   "One, two, three, four, five: 5."
+  ],
+  [
+   "Ce număr e între six și eight?",
+   "seven",
+   [
+    "five",
+    "nine"
+   ],
+   "Six, seven, eight."
+  ],
+  [
+   "Ce număr e între two și four?",
+   "three",
+   [
+    "one",
+    "five"
+   ],
+   "Two, three, four."
+  ],
+  [
+   "Ce număr e între eight și ten?",
+   "nine",
+   [
+    "seven",
+    "six"
+   ],
+   "Eight, nine, ten."
+  ],
+  [
+   "Ce număr e între four și six?",
+   "five",
+   [
+    "three",
+    "seven"
+   ],
+   "Four, five, six."
+  ],
+  [
+   "Ochii și urechile tale: câte? (2 și 2)",
+   "four",
+   [
+    "two",
+    "three"
+   ],
+   "2 și 2 fac 4: four."
+  ],
+  [
+   "Câte degete la o mână și încă unul? (5 și 1)",
+   "six",
+   [
+    "five",
+    "seven"
+   ],
+   "5 și 1 fac 6: six."
+  ],
+  [
+   "Tom are two mingi, Ana three. Câte au împreună?",
+   "five",
+   [
+    "four",
+    "six"
+   ],
+   "2 și 3 fac 5: five."
+  ],
+  [
+   "Pe bancă sunt four creioane. Iei two. Câte rămân?",
+   "two",
+   [
+    "three",
+    "six"
+   ],
+   "4 fără 2 fac 2: two."
+  ],
+  [
+   "Care număr e cel mai mare: two, nine, five?",
+   "nine",
+   [
+    "five",
+    "two"
+   ],
+   "9 e cel mai mare."
+  ],
+  [
+   "Care număr e cel mai mic: eight, three, six?",
+   "three",
+   [
+    "six",
+    "eight"
+   ],
+   "3 e cel mai mic."
+  ],
+  [
+   "Câte numere spui de la six la ten?",
+   "five",
+   [
+    "four",
+    "six"
+   ],
+   "Six, seven, eight, nine, ten: 5."
+  ]
+ ]
+}

@@ -1,0 +1,1649 @@
+{
+ "id": "0-romana-linii-puncte-bastonase",
+ "titlu": "Elemente grafice: linii, puncte, bastonașe",
+ "clasa": 0,
+ "materie": "romana",
+ "usor": [
+  [
+   "Linia care stă culcată, ca orizontul mării, este…",
+   "orizontală",
+   [
+    "verticală",
+    "frântă"
+   ],
+   "Linia culcată e orizontală.",
+   "➖"
+  ],
+  [
+   "Linia care stă în picioare, ca un copac, este…",
+   "verticală",
+   [
+    "orizontală",
+    "curbă"
+   ],
+   "Linia în picioare e verticală.",
+   "🌲"
+  ],
+  [
+   "Linia aplecată, ca un tobogan, este…",
+   "oblică",
+   [
+    "orizontală",
+    "curbă"
+   ],
+   "Linia aplecată e oblică.",
+   "🛝"
+  ],
+  [
+   "Linia care urcă și coboară, ca munții, este…",
+   "frântă",
+   [
+    "curbă",
+    "verticală"
+   ],
+   "Linia ca vârfurile munților e frântă.",
+   "⛰️"
+  ],
+  [
+   "Linia rotunjită, ca valurile, este…",
+   "curbă",
+   [
+    "frântă",
+    "oblică"
+   ],
+   "Linia ca valurile e curbă.",
+   "🌊"
+  ],
+  [
+   "Care e cel mai mic semn pe care îl facem cu creionul?",
+   "punctul",
+   [
+    "bastonașul",
+    "linia"
+   ],
+   "Punctul e cel mai mic semn.",
+   "⚫"
+  ],
+  [
+   "Cum scriem bastonașul?",
+   "de sus în jos",
+   [
+    "de jos în sus",
+    "de la dreapta"
+   ],
+   "Bastonașul se scrie de sus în jos.",
+   "✏️"
+  ],
+  [
+   "Cum tragem linia orizontală?",
+   "din stânga spre dreapta",
+   [
+    "de sus în jos",
+    "din dreapta"
+   ],
+   "Linia orizontală merge spre dreapta.",
+   "➡️"
+  ],
+  [
+   "Cum tragem linia verticală?",
+   "de sus în jos",
+   [
+    "de jos în sus",
+    "spre stânga"
+   ],
+   "Linia verticală se trage de sus în jos.",
+   "⬇️"
+  ],
+  [
+   "Cum facem un punct?",
+   "atingem ușor foaia",
+   [
+    "apăsăm tare",
+    "tragem o linie"
+   ],
+   "Atingem ușor cu vârful creionului.",
+   "✏️"
+  ],
+  [
+   "Din ce sunt făcute literele de mână?",
+   "din bucățele mici",
+   [
+    "din culori",
+    "din numere"
+   ],
+   "Literele sunt făcute din linii, puncte, bastonașe.",
+   "✍️"
+  ],
+  [
+   "Bastonașul e o linie lungă sau scurtă?",
+   "scurtă",
+   [
+    "foarte lungă",
+    "rotundă"
+   ],
+   "Bastonașul e o linie scurtă.",
+   "✏️"
+  ],
+  [
+   "Bastonașul e puțin aplecat spre…",
+   "dreapta",
+   [
+    "stânga",
+    "jos de tot"
+   ],
+   "Bastonașul e puțin aplecat spre dreapta.",
+   "↗️"
+  ],
+  [
+   "Bastonașul cu codiță jos se numește…",
+   "cu întoarcere jos",
+   [
+    "cu întoarcere sus",
+    "punct"
+   ],
+   "Codița jos: bastonaș cu întoarcere jos.",
+   "🦯"
+  ],
+  [
+   "Bastonașul care începe cu o codiță sus se numește…",
+   "cu întoarcere sus",
+   [
+    "cu întoarcere jos",
+    "linie curbă"
+   ],
+   "Codița sus: bastonaș cu întoarcere sus.",
+   "✏️"
+  ],
+  [
+   "Cu ce seamănă bastonașul cu întoarcere jos?",
+   "cu un baston",
+   [
+    "cu un ou",
+    "cu un nor"
+   ],
+   "Seamănă cu bastonul bunicului.",
+   "🦯"
+  ],
+  [
+   "Ce linie e marginea de sus a mesei?",
+   "orizontală",
+   [
+    "verticală",
+    "frântă"
+   ],
+   "Marginea mesei stă culcată.",
+   "🪑"
+  ],
+  [
+   "Ce linie e un stâlp?",
+   "verticală",
+   [
+    "orizontală",
+    "curbă"
+   ],
+   "Stâlpul stă în picioare.",
+   "🏮"
+  ],
+  [
+   "Ce linie e un tobogan?",
+   "oblică",
+   [
+    "orizontală",
+    "frântă"
+   ],
+   "Toboganul e aplecat.",
+   "🛝"
+  ],
+  [
+   "Ce linie fac valurile mării?",
+   "curbă",
+   [
+    "dreaptă",
+    "frântă"
+   ],
+   "Valurile sunt rotunjite.",
+   "🌊"
+  ],
+  [
+   "Ce linie fac vârfurile munților?",
+   "frântă",
+   [
+    "curbă",
+    "orizontală"
+   ],
+   "Munții urcă și coboară.",
+   "🏔️"
+  ],
+  [
+   "Câte puncte vezi? ⚫⚫⚫",
+   "3",
+   [
+    "2",
+    "4"
+   ],
+   "Numărăm: 1, 2, 3.",
+   "⚫"
+  ],
+  [
+   "Câte puncte vezi? ⚫⚫",
+   "2",
+   [
+    "1",
+    "3"
+   ],
+   "Numărăm: 1, 2.",
+   "⚫"
+  ],
+  [
+   "Câte puncte vezi? ⚫⚫⚫⚫⚫",
+   "5",
+   [
+    "4",
+    "6"
+   ],
+   "Numărăm: 1, 2, 3, 4, 5.",
+   "⚫"
+  ],
+  [
+   "Punctul e un semn mare?",
+   "nu",
+   [
+    "da"
+   ],
+   "Punctul e cel mai mic semn.",
+   "⚫"
+  ],
+  [
+   "Linia verticală stă în picioare?",
+   "da",
+   [
+    "nu"
+   ],
+   "Ca un copac.",
+   "🌲"
+  ],
+  [
+   "Linia orizontală stă în picioare?",
+   "nu",
+   [
+    "da"
+   ],
+   "Linia orizontală stă culcată.",
+   "➖"
+  ],
+  [
+   "Linia curbă e rotunjită?",
+   "da",
+   [
+    "nu"
+   ],
+   "Linia curbă e ca valurile.",
+   "🌊"
+  ],
+  [
+   "Linia frântă e rotunjită?",
+   "nu",
+   [
+    "da"
+   ],
+   "Linia frântă are vârfuri, ca munții.",
+   "⛰️"
+  ],
+  [
+   "Ce linie stă culcată?",
+   "orizontală",
+   [
+    "verticală",
+    "oblică"
+   ],
+   "Linia orizontală stă culcată.",
+   "➖"
+  ],
+  [
+   "Ce linie stă în picioare?",
+   "verticală",
+   [
+    "orizontală",
+    "curbă"
+   ],
+   "Linia verticală stă în picioare.",
+   "🧍"
+  ],
+  [
+   "Ce linie e aplecată?",
+   "oblică",
+   [
+    "verticală",
+    "orizontală"
+   ],
+   "Linia oblică e aplecată.",
+   "↘️"
+  ],
+  [
+   "Ce linie are vârfuri ascuțite?",
+   "frântă",
+   [
+    "curbă",
+    "orizontală"
+   ],
+   "Linia frântă are vârfuri.",
+   "⚡"
+  ],
+  [
+   "Ce linie e moale și rotundă?",
+   "curbă",
+   [
+    "frântă",
+    "verticală"
+   ],
+   "Linia curbă e rotunjită.",
+   "〰️"
+  ],
+  [
+   "Punctele le facem la aceeași…",
+   "distanță",
+   [
+    "culoare",
+    "mărime de minge"
+   ],
+   "Punctele stau la aceeași distanță.",
+   "⚫"
+  ],
+  [
+   "Unde scriem bastonașele în caiet?",
+   "între linii",
+   [
+    "pe copertă",
+    "pe bancă"
+   ],
+   "Bastonașele stau între liniile caietului.",
+   "📒"
+  ],
+  [
+   "Ce desenăm azi pentru literele de mână?",
+   "linii și puncte",
+   [
+    "animale",
+    "mașini"
+   ],
+   "Exersăm linii, puncte și bastonașe.",
+   "✏️"
+  ],
+  [
+   "Cu ce desenăm liniile?",
+   "cu creionul",
+   [
+    "cu lingura",
+    "cu pieptenele"
+   ],
+   "Desenăm cu creionul.",
+   "✏️"
+  ],
+  [
+   "Ce linie e orizontul mării?",
+   "orizontală",
+   [
+    "verticală",
+    "frântă"
+   ],
+   "Orizontul stă culcat.",
+   "🌅"
+  ],
+  [
+   "Ce linie e un copac drept?",
+   "verticală",
+   [
+    "orizontală",
+    "curbă"
+   ],
+   "Copacul drept stă în picioare.",
+   "🌲"
+  ],
+  [
+   "În ce literă de mână găsim bastonașul cu întoarcere jos?",
+   "i",
+   [
+    "o",
+    "c"
+   ],
+   "Litera i de mână are bastonaș cu întoarcere jos.",
+   "✍️"
+  ],
+  [
+   "Pe tablă: ⚫ ⚫ ⚫. Ce sunt?",
+   "puncte",
+   [
+    "bastonașe",
+    "linii frânte"
+   ],
+   "Semne mici, rotunde: puncte.",
+   "⚫"
+  ],
+  [
+   "Pe tablă: 🌊🌊🌊. Ce linie seamănă?",
+   "curbă",
+   [
+    "frântă",
+    "verticală"
+   ],
+   "Valurile fac linii curbe.",
+   "🌊"
+  ],
+  [
+   "Pe tablă: ⛰️⛰️⛰️. Ce linie seamănă?",
+   "frântă",
+   [
+    "curbă",
+    "orizontală"
+   ],
+   "Munții fac linii frânte.",
+   "⛰️"
+  ],
+  [
+   "Desenezi un punct. Apeși tare sau ușor?",
+   "ușor",
+   [
+    "foarte tare",
+    "până rupi foaia"
+   ],
+   "Atingem ușor foaia.",
+   "✏️"
+  ],
+  [
+   "Câte feluri de bastonașe am învățat?",
+   "3",
+   [
+    "1",
+    "5"
+   ],
+   "Simplu, cu întoarcere jos și cu întoarcere sus.",
+   "✏️"
+  ],
+  [
+   "Ce linie e o rază de soare care cade aplecat?",
+   "oblică",
+   [
+    "curbă",
+    "orizontală"
+   ],
+   "Raza aplecată e oblică.",
+   "☀️"
+  ],
+  [
+   "Ce linie face un melc când lasă urmă unduită?",
+   "curbă",
+   [
+    "frântă",
+    "verticală"
+   ],
+   "Urma unduită e curbă.",
+   "🐌"
+  ],
+  [
+   "Ce linie e un creion pus culcat pe masă?",
+   "orizontală",
+   [
+    "verticală",
+    "oblică"
+   ],
+   "Creionul culcat e ca linia orizontală.",
+   "✏️"
+  ],
+  [
+   "Ce linie e un creion ținut drept în sus?",
+   "verticală",
+   [
+    "orizontală",
+    "curbă"
+   ],
+   "Creionul în picioare e ca linia verticală.",
+   "✏️"
+  ],
+  [
+   "Linia oblică o tragem de sus în jos?",
+   "da",
+   [
+    "nu"
+   ],
+   "Și linia oblică se trage de sus în jos.",
+   "↘️"
+  ],
+  [
+   "Cum desenăm bine liniile?",
+   "încet și frumos",
+   [
+    "foarte repede",
+    "cu ochii închiși"
+   ],
+   "Încet și frumos!",
+   "🐢"
+  ],
+  [
+   "Ce lasă pe foaie vârful creionului, când atinge ușor?",
+   "un punct",
+   [
+    "o linie lungă",
+    "o pată mare"
+   ],
+   "Atingerea ușoară lasă un punct.",
+   "⚫"
+  ],
+  [
+   "Unde găsim bastonașele?",
+   "în literele de mână",
+   [
+    "în nori",
+    "în supă"
+   ],
+   "Bastonașele sunt bucăți din litere.",
+   "✍️"
+  ],
+  [
+   "Linia frântă seamănă cu…",
+   "munții",
+   [
+    "valurile",
+    "un ou"
+   ],
+   "Linia frântă urcă și coboară, ca munții.",
+   "⛰️"
+  ]
+ ],
+ "normal": [
+  [
+   "Ce linie vezi la acoperișul casei? 🏠",
+   "oblică",
+   [
+    "verticală",
+    "curbă"
+   ],
+   "Acoperișul are linii aplecate.",
+   "🏠"
+  ],
+  [
+   "Ce linie e un fulger? ⚡",
+   "frântă",
+   [
+    "curbă",
+    "orizontală"
+   ],
+   "Fulgerul se frânge în colțuri.",
+   "⚡"
+  ],
+  [
+   "Ce linie e un zâmbet? 🙂",
+   "curbă",
+   [
+    "frântă",
+    "verticală"
+   ],
+   "Zâmbetul e rotunjit.",
+   "🙂"
+  ],
+  [
+   "Ce linie e curcubeul? 🌈",
+   "curbă",
+   [
+    "frântă",
+    "oblică"
+   ],
+   "Curcubeul e rotunjit.",
+   "🌈"
+  ],
+  [
+   "Ce linie e un stâlp de felinar?",
+   "verticală",
+   [
+    "orizontală",
+    "curbă"
+   ],
+   "Stâlpul stă drept în sus.",
+   "🏮"
+  ],
+  [
+   "Ce linie e o scară sprijinită de perete?",
+   "oblică",
+   [
+    "orizontală",
+    "curbă"
+   ],
+   "Scara sprijinită e aplecată.",
+   "🪜"
+  ],
+  [
+   "Ce linie e un pod drept peste râu?",
+   "orizontală",
+   [
+    "verticală",
+    "frântă"
+   ],
+   "Podul drept stă culcat.",
+   "🌉"
+  ],
+  [
+   "Ce linie fac dinții unui fierăstrău?",
+   "frântă",
+   [
+    "curbă",
+    "orizontală"
+   ],
+   "Dinții fac vârfuri: linie frântă.",
+   "🪚"
+  ],
+  [
+   "Ce linie face un șarpe care se târăște?",
+   "curbă",
+   [
+    "frântă",
+    "verticală"
+   ],
+   "Șarpele se unduiește.",
+   "🐍"
+  ],
+  [
+   "Ce linie e o lumânare?",
+   "verticală",
+   [
+    "orizontală",
+    "oblică"
+   ],
+   "Lumânarea stă în picioare.",
+   "🕯️"
+  ],
+  [
+   "Ce linie e linia de start la alergare?",
+   "orizontală",
+   [
+    "verticală",
+    "curbă"
+   ],
+   "Linia de start stă culcată pe jos.",
+   "🏁"
+  ],
+  [
+   "Ce linie e o ploaie bătută de vânt?",
+   "oblică",
+   [
+    "orizontală",
+    "curbă"
+   ],
+   "Picăturile cad aplecat.",
+   "🌧️"
+  ],
+  [
+   "Bastonașul cu întoarcere jos are codița spre…",
+   "dreapta",
+   [
+    "stânga",
+    "sus"
+   ],
+   "Codița se întoarce spre dreapta.",
+   "↪️"
+  ],
+  [
+   "Unde e codița la bastonașul cu întoarcere jos?",
+   "jos",
+   [
+    "sus",
+    "la mijloc"
+   ],
+   "Codița e la capătul de jos.",
+   "⬇️"
+  ],
+  [
+   "Unde e codița la bastonașul cu întoarcere sus?",
+   "sus",
+   [
+    "jos",
+    "la mijloc"
+   ],
+   "Începe cu o codiță rotunjită, sus.",
+   "⬆️"
+  ],
+  [
+   "Bastonașul cu întoarcere sus: ce facem după codiță?",
+   "coborâm",
+   [
+    "urcăm",
+    "ne oprim"
+   ],
+   "Începem cu codița, apoi coborâm.",
+   "⬇️"
+  ],
+  [
+   "Ce linie NU e dreaptă?",
+   "curbă",
+   [
+    "orizontală",
+    "verticală"
+   ],
+   "Linia curbă e rotunjită.",
+   "〰️"
+  ],
+  [
+   "Ce linie NU e aplecată?",
+   "verticală",
+   [
+    "oblică",
+    "tobogan"
+   ],
+   "Verticala stă drept în picioare.",
+   "🧍"
+  ],
+  [
+   "Ce NU e o linie?",
+   "punctul",
+   [
+    "orizontala",
+    "verticala"
+   ],
+   "Punctul e un semn mic, nu o linie.",
+   "⚫"
+  ],
+  [
+   "Ce NU e un bastonaș?",
+   "punctul",
+   [
+    "bastonașul simplu",
+    "cu întoarcere jos"
+   ],
+   "Punctul e altceva.",
+   "⚫"
+  ],
+  [
+   "Ce linie are mai multe colțuri?",
+   "frântă",
+   [
+    "curbă",
+    "orizontală"
+   ],
+   "Linia frântă are colțuri.",
+   "⚡"
+  ],
+  [
+   "Ce semn facem cel mai repede?",
+   "punctul",
+   [
+    "linia frântă",
+    "bastonașul cu întoarcere"
+   ],
+   "Punctul e doar o atingere.",
+   "⚫"
+  ],
+  [
+   "Pe care literă de mână o ajută bastonașul cu întoarcere jos?",
+   "i",
+   [
+    "o",
+    "a"
+   ],
+   "Litera i de mână are această formă.",
+   "✍️"
+  ],
+  [
+   "Ce semn mic pui deasupra literei i?",
+   "un punct",
+   [
+    "o linie lungă",
+    "un bastonaș"
+   ],
+   "Litera i are un punct deasupra.",
+   "✍️"
+  ],
+  [
+   "Câte puncte vezi? ⚫⚫⚫⚫⚫⚫⚫",
+   "7",
+   [
+    "6",
+    "8"
+   ],
+   "Numărăm până la 7.",
+   "⚫"
+  ],
+  [
+   "Câte puncte vezi? ⚫⚫⚫⚫⚫⚫",
+   "6",
+   [
+    "5",
+    "7"
+   ],
+   "Numărăm până la 6.",
+   "⚫"
+  ],
+  [
+   "Câte puncte vezi? ⚫⚫⚫⚫⚫⚫⚫⚫⚫",
+   "9",
+   [
+    "8",
+    "10"
+   ],
+   "Numărăm până la 9.",
+   "⚫"
+  ],
+  [
+   "Câte puncte vezi? ⚫⚫⚫⚫",
+   "4",
+   [
+    "3",
+    "5"
+   ],
+   "Numărăm până la 4.",
+   "⚫"
+  ],
+  [
+   "Ce linie tragem de la stânga la dreapta?",
+   "orizontală",
+   [
+    "verticală",
+    "oblică"
+   ],
+   "Orizontala merge spre dreapta.",
+   "➡️"
+  ],
+  [
+   "Ce linie tragem de sus în jos, dreaptă în picioare?",
+   "verticală",
+   [
+    "orizontală",
+    "curbă"
+   ],
+   "Verticala coboară dreaptă.",
+   "⬇️"
+  ],
+  [
+   "Ce linie tragem de sus în jos, aplecată?",
+   "oblică",
+   [
+    "verticală",
+    "orizontală"
+   ],
+   "Oblica coboară aplecată.",
+   "↘️"
+  ],
+  [
+   "Linia frântă e făcută din linii…",
+   "oblice",
+   [
+    "curbe",
+    "puncte"
+   ],
+   "Linii aplecate care urcă și coboară.",
+   "⛰️"
+  ],
+  [
+   "Un rând de puncte, unul lângă altul, arată ca…",
+   "o linie punctată",
+   [
+    "un cerc",
+    "un bastonaș"
+   ],
+   "Multe puncte la rând fac o linie punctată.",
+   "⚫"
+  ],
+  [
+   "Cum stau punctele pe rând?",
+   "la aceeași distanță",
+   [
+    "îngrămădite",
+    "unele pe altele"
+   ],
+   "Punctele stau la distanțe egale.",
+   "⚫"
+  ],
+  [
+   "Cum sunt bastonașele pe rând?",
+   "la fel de aplecate",
+   [
+    "fiecare altfel",
+    "culcate"
+   ],
+   "Toate bastonașele sunt aplecate la fel.",
+   "✏️"
+  ],
+  [
+   "Ce linie seamănă cu litera V de tipar?",
+   "frântă",
+   [
+    "curbă",
+    "orizontală"
+   ],
+   "V e ca o linie care coboară și urcă.",
+   "✌️"
+  ],
+  [
+   "Ce linie seamănă cu litera I de tipar?",
+   "verticală",
+   [
+    "orizontală",
+    "curbă"
+   ],
+   "I mare e o linie în picioare.",
+   "🧍"
+  ],
+  [
+   "Ce linie seamănă cu litera C de tipar?",
+   "curbă",
+   [
+    "frântă",
+    "verticală"
+   ],
+   "C e rotunjit.",
+   "🌙"
+  ],
+  [
+   "Ce linie e un sul de hârtie pus culcat?",
+   "orizontală",
+   [
+    "verticală",
+    "frântă"
+   ],
+   "Culcat: orizontal.",
+   "📜"
+  ],
+  [
+   "Ce linie face pe cer un zmeu care se unduiește?",
+   "curbă",
+   [
+    "verticală",
+    "orizontală"
+   ],
+   "Coada zmeului se unduiește.",
+   "🪁"
+  ],
+  [
+   "Ce linie face un fir de iarbă drept?",
+   "verticală",
+   [
+    "orizontală",
+    "frântă"
+   ],
+   "Firul drept stă în picioare.",
+   "🌱"
+  ],
+  [
+   "Ce linie e marginea de jos a foii?",
+   "orizontală",
+   [
+    "verticală",
+    "curbă"
+   ],
+   "Marginea de jos stă culcată.",
+   "📄"
+  ],
+  [
+   "Ce linie e marginea din stânga a foii?",
+   "verticală",
+   [
+    "orizontală",
+    "curbă"
+   ],
+   "Marginea din stânga stă în picioare.",
+   "📄"
+  ],
+  [
+   "Ana desenează valuri. Ce linie face?",
+   "curbă",
+   [
+    "frântă",
+    "verticală"
+   ],
+   "Valurile sunt linii curbe.",
+   "🌊"
+  ],
+  [
+   "Radu desenează munți. Ce linie face?",
+   "frântă",
+   [
+    "curbă",
+    "orizontală"
+   ],
+   "Munții sunt linii frânte.",
+   "⛰️"
+  ],
+  [
+   "Mara desenează un gard cu scânduri drepte. Ce linii face?",
+   "verticale",
+   [
+    "curbe",
+    "frânte"
+   ],
+   "Scândurile stau în picioare.",
+   "🧱"
+  ],
+  [
+   "Dan desenează o șosea dreaptă. Ce linie face?",
+   "orizontală",
+   [
+    "verticală",
+    "frântă"
+   ],
+   "Șoseaua dreaptă e orizontală.",
+   "🛣️"
+  ],
+  [
+   "Ioana desenează ploaie aplecată. Ce linii face?",
+   "oblice",
+   [
+    "orizontale",
+    "curbe"
+   ],
+   "Ploaia aplecată: linii oblice.",
+   "🌧️"
+  ],
+  [
+   "Luca desenează boabe de mazăre. Ce face?",
+   "puncte",
+   [
+    "linii lungi",
+    "bastonașe"
+   ],
+   "Boabele mici sunt puncte.",
+   "🫛"
+  ],
+  [
+   "Elena scrie bastonașe de jos în sus. Ce îi spui?",
+   "de sus în jos",
+   [
+    "e bine",
+    "de la stânga"
+   ],
+   "Bastonașul se scrie de sus în jos.",
+   "✏️"
+  ],
+  [
+   "Unde stau bastonașele: deasupra caietului sau între linii?",
+   "între linii",
+   [
+    "deasupra caietului",
+    "pe margine"
+   ],
+   "Între liniile caietului.",
+   "📒"
+  ],
+  [
+   "Bastonașul simplu are codiță?",
+   "nu",
+   [
+    "da"
+   ],
+   "Bastonașul simplu e doar o linie scurtă.",
+   "✏️"
+  ],
+  [
+   "Bastonașul cu întoarcere jos are codiță?",
+   "da",
+   [
+    "nu"
+   ],
+   "Are o codiță jos, spre dreapta.",
+   "🦯"
+  ],
+  [
+   "Desenăm întâi un rând de puncte, apoi un rând de…",
+   "linii",
+   [
+    "nori",
+    "mere"
+   ],
+   "Puncte, linii, apoi bastonașe.",
+   "✏️"
+  ],
+  [
+   "Ce linie face marginea unei frunze dințate?",
+   "frântă",
+   [
+    "curbă",
+    "orizontală"
+   ],
+   "Marginea dințată are vârfuri.",
+   "🍁"
+  ]
+ ],
+ "greu": [
+  [
+   "Pui două linii oblice care se întâlnesc sus. Ce obții?",
+   "un acoperiș",
+   [
+    "un cerc",
+    "un punct"
+   ],
+   "Două oblice fac un vârf, ca acoperișul.",
+   "🏠"
+  ],
+  [
+   "Pui o linie verticală și una orizontală jos. Ce literă iese?",
+   "L",
+   [
+    "O",
+    "C"
+   ],
+   "L: verticală și orizontală jos.",
+   "🔤"
+  ],
+  [
+   "Pui o linie orizontală sus și una verticală la mijloc. Ce literă iese?",
+   "T",
+   [
+    "L",
+    "O"
+   ],
+   "T: orizontală sus, verticală la mijloc.",
+   "🔤"
+  ],
+  [
+   "Pui multe linii oblice care urcă și coboară. Ce linie iese?",
+   "frântă",
+   [
+    "curbă",
+    "verticală"
+   ],
+   "Oblicele legate fac linia frântă.",
+   "⛰️"
+  ],
+  [
+   "Pui multe puncte foarte aproape, pe un rând. Ce pare?",
+   "o linie",
+   [
+    "un cerc",
+    "un bastonaș cu codiță"
+   ],
+   "Multe puncte la rând fac o linie punctată.",
+   "⚫"
+  ],
+  [
+   "Ce semn lipsește: linie, punct, linie, punct, …?",
+   "linie",
+   [
+    "punct",
+    "bastonaș"
+   ],
+   "Se repetă: linie, punct.",
+   "🔁"
+  ],
+  [
+   "Ce urmează: punct, punct, bastonaș, punct, punct, …?",
+   "bastonaș",
+   [
+    "punct",
+    "linie curbă"
+   ],
+   "Se repetă: punct, punct, bastonaș.",
+   "🔁"
+  ],
+  [
+   "Ce urmează: verticală, orizontală, verticală, …?",
+   "orizontală",
+   [
+    "verticală",
+    "curbă"
+   ],
+   "Se repetă: verticală, orizontală.",
+   "🔁"
+  ],
+  [
+   "Ce urmează: curbă, frântă, curbă, frântă, …?",
+   "curbă",
+   [
+    "frântă",
+    "punct"
+   ],
+   "Se repetă: curbă, frântă.",
+   "🔁"
+  ],
+  [
+   "Ce NU se potrivește: valuri, curcubeu, zâmbet, fulger?",
+   "fulger",
+   [
+    "valuri",
+    "zâmbet"
+   ],
+   "Fulgerul e frânt, celelalte sunt curbe.",
+   "⚡"
+  ],
+  [
+   "Ce NU se potrivește: stâlp, copac drept, lumânare, tobogan?",
+   "tobogan",
+   [
+    "stâlp",
+    "lumânare"
+   ],
+   "Toboganul e oblic, celelalte verticale.",
+   "🛝"
+  ],
+  [
+   "Ce NU se potrivește: munți, fierăstrău, fulger, valuri?",
+   "valuri",
+   [
+    "munți",
+    "fulger"
+   ],
+   "Valurile sunt curbe, celelalte frânte.",
+   "🌊"
+  ],
+  [
+   "Ce NU se potrivește: orizont, pod drept, șosea, stâlp?",
+   "stâlp",
+   [
+    "orizont",
+    "șosea"
+   ],
+   "Stâlpul e vertical, celelalte orizontale.",
+   "🏮"
+  ],
+  [
+   "Ce NU se potrivește: punct, orizontală, verticală, oblică?",
+   "punct",
+   [
+    "orizontală",
+    "oblică"
+   ],
+   "Punctul nu e o linie.",
+   "⚫"
+  ],
+  [
+   "O linie verticală se culcă. Ce linie devine?",
+   "orizontală",
+   [
+    "oblică",
+    "curbă"
+   ],
+   "Culcată, verticala devine orizontală.",
+   "🔄"
+  ],
+  [
+   "O linie orizontală se ridică în picioare. Ce devine?",
+   "verticală",
+   [
+    "frântă",
+    "curbă"
+   ],
+   "În picioare devine verticală.",
+   "🔄"
+  ],
+  [
+   "Un copac drept se apleacă în vânt. Ce linie devine?",
+   "oblică",
+   [
+    "orizontală",
+    "frântă"
+   ],
+   "Aplecat, e ca linia oblică.",
+   "🌬️"
+  ],
+  [
+   "Îndoi o linie dreaptă în mai multe colțuri. Ce obții?",
+   "linie frântă",
+   [
+    "linie curbă",
+    "punct"
+   ],
+   "Colțurile fac linia frântă.",
+   "📐"
+  ],
+  [
+   "Rotunjești colțurile unei linii frânte. Ce obții?",
+   "linie curbă",
+   [
+    "linie verticală",
+    "punct"
+   ],
+   "Fără colțuri, devine curbă.",
+   "〰️"
+  ],
+  [
+   "Câte linii are litera H de tipar?",
+   "3",
+   [
+    "2",
+    "4"
+   ],
+   "Două verticale și una orizontală.",
+   "🔤"
+  ],
+  [
+   "Câte linii verticale are litera H de tipar?",
+   "2",
+   [
+    "1",
+    "3"
+   ],
+   "H are două linii în picioare.",
+   "🔤"
+  ],
+  [
+   "Câte linii are litera T de tipar?",
+   "2",
+   [
+    "1",
+    "3"
+   ],
+   "O orizontală și o verticală.",
+   "🔤"
+  ],
+  [
+   "Câte linii oblice are litera V de tipar?",
+   "2",
+   [
+    "1",
+    "3"
+   ],
+   "V are două linii aplecate.",
+   "🔤"
+  ],
+  [
+   "Câte linii are litera E de tipar?",
+   "4",
+   [
+    "3",
+    "5"
+   ],
+   "O verticală și trei orizontale.",
+   "🔤"
+  ],
+  [
+   "Ce literă de tipar are doar o linie verticală?",
+   "I",
+   [
+    "T",
+    "L"
+   ],
+   "I e o singură linie în picioare.",
+   "🔤"
+  ],
+  [
+   "Ce literă de tipar e făcută doar din linie curbă?",
+   "O",
+   [
+    "L",
+    "T"
+   ],
+   "O e rotund.",
+   "🔤"
+  ],
+  [
+   "Ce literă de tipar are linii oblice?",
+   "A",
+   [
+    "O",
+    "L"
+   ],
+   "A are două oblice ca un acoperiș.",
+   "🔤"
+  ],
+  [
+   "Ai 3 rânduri: puncte, linii, bastonașe. Ce e pe rândul 2?",
+   "linii",
+   [
+    "puncte",
+    "bastonașe"
+   ],
+   "Al doilea rând: linii.",
+   "📒"
+  ],
+  [
+   "Ai desenat 4 puncte și încă 3. Câte puncte ai?",
+   "7",
+   [
+    "6",
+    "8"
+   ],
+   "4 + 3 = 7.",
+   "⚫"
+  ],
+  [
+   "Ai desenat 5 bastonașe și încă 5. Câte ai?",
+   "10",
+   [
+    "9",
+    "5"
+   ],
+   "5 + 5 = 10.",
+   "✏️"
+  ],
+  [
+   "Ai 8 puncte și ștergi 2. Câte rămân?",
+   "6",
+   [
+    "10",
+    "5"
+   ],
+   "8 − 2 = 6.",
+   "⚫"
+  ],
+  [
+   "Ai 6 bastonașe și ștergi 1. Câte rămân?",
+   "5",
+   [
+    "7",
+    "4"
+   ],
+   "6 − 1 = 5.",
+   "✏️"
+  ],
+  [
+   "Un munte desenat are 2 linii oblice. Câte linii au 3 munți?",
+   "6",
+   [
+    "5",
+    "3"
+   ],
+   "2 + 2 + 2 = 6.",
+   "⛰️"
+  ],
+  [
+   "O linie frântă are 3 vârfuri sus. Câți munți desenează?",
+   "3",
+   [
+    "2",
+    "6"
+   ],
+   "Fiecare vârf e un munte.",
+   "⛰️"
+  ],
+  [
+   "Ce bastonaș e în litera i de mână?",
+   "cu întoarcere jos",
+   [
+    "cu întoarcere sus",
+    "fără codiță"
+   ],
+   "Litera i are codița jos, spre dreapta.",
+   "✍️"
+  ],
+  [
+   "Ce are litera i de mână în plus față de bastonaș?",
+   "un punct sus",
+   [
+    "o buclă",
+    "un oval"
+   ],
+   "Punctul stă deasupra.",
+   "✍️"
+  ],
+  [
+   "Ce linie desenezi pentru o sfoară care atârnă drept în jos?",
+   "verticală",
+   [
+    "orizontală",
+    "curbă"
+   ],
+   "Drept în jos: linie verticală.",
+   "🧵"
+  ],
+  [
+   "Ce semn faci dacă nu tragi creionul deloc pe foaie?",
+   "un punct",
+   [
+    "o linie",
+    "un bastonaș"
+   ],
+   "Doar atingi: rămâne un punct.",
+   "⚫"
+  ],
+  [
+   "Ce semn faci dacă tragi puțin creionul în jos, aplecat?",
+   "un bastonaș",
+   [
+    "un punct",
+    "o linie curbă"
+   ],
+   "O linie scurtă aplecată e bastonaș.",
+   "✏️"
+  ],
+  [
+   "Bastonașul e o linie scurtă și…",
+   "puțin aplecată",
+   [
+    "rotundă",
+    "culcată"
+   ],
+   "Puțin aplecată spre dreapta.",
+   "✏️"
+  ],
+  [
+   "Bastonașul seamănă mai mult cu linia verticală sau cu cea orizontală?",
+   "cu verticala",
+   [
+    "cu orizontala",
+    "cu niciuna"
+   ],
+   "E aproape în picioare, puțin aplecat.",
+   "✏️"
+  ],
+  [
+   "Ce linie face un tren care urcă și coboară dealuri, cu colțuri?",
+   "frântă",
+   [
+    "orizontală",
+    "verticală"
+   ],
+   "Urcă și coboară cu colțuri: frântă.",
+   "🚂"
+  ],
+  [
+   "Ce linie face un tren pe un drum drept și culcat?",
+   "orizontală",
+   [
+    "frântă",
+    "oblică"
+   ],
+   "Drumul drept e orizontal.",
+   "🚂"
+  ],
+  [
+   "O minge sare: sus, jos, sus, rotund. Ce linie desenează?",
+   "curbă",
+   [
+    "frântă",
+    "verticală"
+   ],
+   "Săritura rotundă e o linie curbă.",
+   "⚽"
+  ],
+  [
+   "Ce linie e mai bună pentru a desena firul de la zmeu care atârnă?",
+   "curbă",
+   [
+    "frântă",
+    "punct"
+   ],
+   "Firul atârnă rotunjit.",
+   "🪁"
+  ],
+  [
+   "Ce linie e mai bună pentru gardul cu vârfuri ascuțite?",
+   "frântă",
+   [
+    "curbă",
+    "punct"
+   ],
+   "Vârfurile ascuțite: linie frântă.",
+   "🚧"
+  ],
+  [
+   "Tragi linia orizontală din dreapta spre stânga. E corect?",
+   "nu",
+   [
+    "da"
+   ],
+   "O tragem din stânga spre dreapta.",
+   "⬅️"
+  ],
+  [
+   "Tragi linia verticală de sus în jos. E corect?",
+   "da",
+   [
+    "nu"
+   ],
+   "Verticala se trage de sus în jos.",
+   "⬇️"
+  ],
+  [
+   "Tragi bastonașul de jos în sus. E corect?",
+   "nu",
+   [
+    "da"
+   ],
+   "Bastonașul se scrie de sus în jos.",
+   "⬆️"
+  ],
+  [
+   "Punctele pe rând trebuie să fie la aceeași distanță. Adevărat?",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Punctele stau la distanțe egale.",
+   "⚫"
+  ],
+  [
+   "Linia oblică stă culcată. Adevărat?",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Linia oblică e aplecată, nu culcată.",
+   "↘️"
+  ],
+  [
+   "Ce desen are linii orizontale și verticale: o fereastră sau o minge?",
+   "o fereastră",
+   [
+    "o minge",
+    "un ou"
+   ],
+   "Fereastra are linii drepte.",
+   "🪟"
+  ],
+  [
+   "Ce desen are doar linii curbe: o minge sau o casă?",
+   "o minge",
+   [
+    "o casă",
+    "o scară"
+   ],
+   "Mingea e rotundă.",
+   "⚽"
+  ],
+  [
+   "Ce desen are linii oblice: un brad sau un ou?",
+   "un brad",
+   [
+    "un ou",
+    "o minge"
+   ],
+   "Bradul are margini aplecate.",
+   "🎄"
+  ],
+  [
+   "Pe tablă e un rând: ⚫ ⚫ ⚫ ⚫. Câte puncte mai pui ca să fie 6?",
+   "2",
+   [
+    "1",
+    "3"
+   ],
+   "4 + 2 = 6.",
+   "⚫"
+  ]
+ ]
+}

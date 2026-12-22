@@ -1,0 +1,1642 @@
+{
+ "id": "4-romana-povestirea-scrisa",
+ "titlu": "Povestim pe scurt o secvență dintr-o poveste sau dintr-un film",
+ "clasa": 4,
+ "materie": "romana",
+ "usor": [
+  [
+   "Ce este o secvență?",
+   "o parte dintr-o poveste, cu o singură întâmplare",
+   [
+    "toată povestea, de la început până la sfârșit",
+    "titlul unei povești",
+    "numele autorului unei cărți"
+   ],
+   "Secvența este o parte în care se petrece o singură întâmplare.",
+   "🎬"
+  ],
+  [
+   "Ce înseamnă să povestim „pe scurt”?",
+   "câteva rânduri cu ce e important",
+   [
+    "doar două cuvinte, fără propoziții",
+    "tot textul, copiat cuvânt cu cuvânt",
+    "doar titlul și autorul"
+   ],
+   "Scriem câteva rânduri, cât să înțeleagă și cine n-a văzut."
+  ],
+  [
+   "Ce are orice poveste?",
+   "personaje, loc, timp și întâmplări",
+   [
+    "doar un titlu și o imagine",
+    "numai dialog",
+    "doar un sfârșit fericit"
+   ],
+   "Orice poveste are personaje, un loc, un timp și întâmplări.",
+   "📖"
+  ],
+  [
+   "Care sunt cele trei părți ale unei întâmplări?",
+   "început, desfășurare, sfârșit",
+   [
+    "titlu, autor, ilustrații",
+    "sursă, final, dialog",
+    "prezent, trecut, viitor"
+   ],
+   "Orice întâmplare are un început, o desfășurare și un sfârșit."
+  ],
+  [
+   "Din ce sursă poate veni o secvență?",
+   "dintr-un desen animat",
+   [
+    "doar dintr-o carte de povești",
+    "doar din manualul de matematică",
+    "doar din ziarul de dimineață"
+   ],
+   "Sursa poate fi o poveste, un film, un desen animat sau o întâmplare."
+  ],
+  [
+   "Cum se mai numește povestirea pe scurt a unui text?",
+   "rezumat",
+   [
+    "dialog",
+    "descriere",
+    "poezie"
+   ],
+   "Povestirea pe scurt a unui text se mai numește rezumat."
+  ],
+  [
+   "Ce întrebare ne ajută să aflăm personajul?",
+   "Cine?",
+   [
+    "Unde?",
+    "Când?",
+    "De ce?"
+   ],
+   "Întrebarea „Cine?” ne arată personajul."
+  ],
+  [
+   "Ce întrebare ne ajută să aflăm locul?",
+   "Unde?",
+   [
+    "Cine?",
+    "Cât?",
+    "Ce culoare?"
+   ],
+   "„Unde?” ne arată locul întâmplării."
+  ],
+  [
+   "Ce întrebare ne ajută să aflăm timpul?",
+   "Când?",
+   [
+    "Cine?",
+    "Unde?",
+    "Cum se numește?"
+   ],
+   "„Când?” ne arată timpul întâmplării."
+  ],
+  [
+   "Ce întrebare ne ajută să aflăm cauza?",
+   "De ce?",
+   [
+    "Unde?",
+    "Cine?",
+    "Când?"
+   ],
+   "„De ce?” ne arată motivul."
+  ],
+  [
+   "Cu ce începem povestirea pe scurt?",
+   "cu sursa",
+   [
+    "cu finalul",
+    "cu un detaliu",
+    "cu o replică"
+   ],
+   "Cititorul trebuie să știe de unde vine întâmplarea."
+  ],
+  [
+   "Ce este „sursa” în povestirea pe scurt?",
+   "de unde vine întâmplarea",
+   [
+    "ce culoare are coperta cărții",
+    "cine a desenat imaginile",
+    "câte pagini are cartea"
+   ],
+   "Exemplu: În desenul animat Cosmonauta Lia..."
+  ],
+  [
+   "Ce păstrăm în povestirea pe scurt?",
+   "ideile principale",
+   [
+    "toate detaliile, fără să lipsească niciunul",
+    "toate replicile cu linie de dialog",
+    "culorile și muzica"
+   ],
+   "Ideile principale rămân, detaliile le lăsăm."
+  ],
+  [
+   "Ce lăsăm deoparte în povestirea pe scurt?",
+   "detaliile",
+   [
+    "ideile principale",
+    "sursa",
+    "finalul"
+   ],
+   "Detaliile nu sunt importante pentru întâmplare."
+  ],
+  [
+   "Cum se numește trucul cu acoperirea unei propoziții?",
+   "proba ștergerii",
+   [
+    "proba lecturii",
+    "proba titlului",
+    "proba desenului"
+   ],
+   "Acoperim propoziția și vedem dacă întâmplarea se mai înțelege."
+  ],
+  [
+   "Dacă ștergem o propoziție și întâmplarea se înțelege, propoziția era...",
+   "un detaliu",
+   [
+    "o idee principală",
+    "sursa",
+    "finalul poveștii"
+   ],
+   "Ce putem lăsa deoparte este un detaliu."
+  ],
+  [
+   "Povestea altcuiva o spunem la persoana...",
+   "a treia",
+   [
+    "întâi",
+    "a doua",
+    "a patra"
+   ],
+   "Povestea altcuiva o spunem cu el, ea, ei."
+  ],
+  [
+   "O întâmplare trăită de noi o povestim la persoana...",
+   "întâi",
+   [
+    "a treia",
+    "a doua",
+    "a cincea"
+   ],
+   "Întâmplarea trăită o spunem cu eu, noi."
+  ],
+  [
+   "Care pronume se folosește la persoana a treia?",
+   "ea",
+   [
+    "eu",
+    "noi",
+    "tu"
+   ],
+   "El, ea, ei, ele sunt la persoana a treia."
+  ],
+  [
+   "Pe scurt, folosim vorbirea...",
+   "indirectă",
+   [
+    "directă, cu linie de dialog",
+    "în versuri",
+    "cu ghilimele"
+   ],
+   "Pe scurt, spunem noi ce a zis personajul."
+  ],
+  [
+   "Vorbele unui personaj scrise exact, cu linie de dialog, sunt vorbirea...",
+   "directă",
+   [
+    "indirectă",
+    "pe scurt",
+    "în rezumat"
+   ],
+   "Vorbirea directă redă exact replica."
+  ],
+  [
+   "Care expresie arată vorbirea indirectă?",
+   "a spus că",
+   [
+    "— Vino!",
+    "„Ajutor!”",
+    "ha, ha!"
+   ],
+   "Cu „a spus că” povestim noi vorbele personajului."
+  ],
+  [
+   "Ce cuvânt de legătură arată timpul?",
+   "într-o dimineață",
+   [
+    "de aceea",
+    "pentru că",
+    "deci"
+   ],
+   "„Într-o dimineață” arată când."
+  ],
+  [
+   "Ce cuvânt de legătură arată urmarea?",
+   "de aceea",
+   [
+    "într-o dimineață",
+    "ieri",
+    "mâine"
+   ],
+   "„De aceea” leagă cauza de urmare."
+  ],
+  [
+   "Ce evităm când legăm ideile?",
+   "și apoi, și apoi, și apoi",
+   [
+    "atunci",
+    "într-o dimineață",
+    "până la urmă"
+   ],
+   "Folosim cuvinte de legătură variate."
+  ],
+  [
+   "Scriem povestirea pe scurt cu cuvintele...",
+   "noastre",
+   [
+    "autorului, copiate",
+    "din dicționar",
+    "altui coleg"
+   ],
+   "Nu copiem, scriem cu cuvintele noastre."
+  ],
+  [
+   "Câte timpuri folosim într-o povestire pe scurt?",
+   "unul singur, până la sfârșit",
+   [
+    "câte unul pentru fiecare propoziție",
+    "trei, amestecate",
+    "niciunul"
+   ],
+   "Păstrăm același timp până la sfârșit."
+  ],
+  [
+   "Unde începe o secvență nouă, de obicei?",
+   "când se schimbă locul, timpul sau personajele",
+   [
+    "când se termină o pagină din carte",
+    "la fiecare propoziție",
+    "când apare o virgulă"
+   ],
+   "Așa găsim marginile secvenței."
+  ],
+  [
+   "Cum se numesc locurile unde începe și se termină o secvență?",
+   "marginile secvenței",
+   [
+    "titlurile secvenței",
+    "colțurile cărții",
+    "capetele rândului"
+   ],
+   "Întâi găsim marginile secvenței."
+  ],
+  [
+   "Cine a scris povestea „Ursul păcălit de vulpe”?",
+   "Ion Creangă",
+   [
+    "Mihai Eminescu",
+    "Petre Ispirescu",
+    "Ion Luca Caragiale"
+   ],
+   "Povestea este de Ion Creangă.",
+   "🐻"
+  ],
+  [
+   "Ce este o copcă?",
+   "o gaură în gheața unui lac",
+   [
+    "un fel de pește mic de râu",
+    "o căciulă de iarnă",
+    "un car cu pește"
+   ],
+   "Copca este o gaură făcută în gheața unui lac.",
+   "🧊"
+  ],
+  [
+   "În „Ursul păcălit de vulpe”, cu ce a pescuit ursul?",
+   "cu coada",
+   [
+    "cu o undiță",
+    "cu o plasă",
+    "cu labele"
+   ],
+   "Ursul și-a ținut coada într-o copcă.",
+   "🐻"
+  ],
+  [
+   "De ce are ursul coada scurtă, după poveste?",
+   "i s-a rupt în copcă",
+   [
+    "a mâncat-o vulpea din greșeală",
+    "s-a născut așa, fără coadă",
+    "a tăiat-o un om"
+   ],
+   "Coada i-a înghețat în copcă și s-a rupt."
+  ],
+  [
+   "Cine l-a păcălit pe urs?",
+   "vulpea",
+   [
+    "lupul",
+    "iepurele",
+    "omul cu carul"
+   ],
+   "Vulpea l-a mințit pe urs.",
+   "🦊"
+  ],
+  [
+   "Ce secvență nu povestim când rezumăm partea cu copca?",
+   "cum a luat vulpea peștii din car",
+   [
+    "cum a pus ursul coada în copcă",
+    "cum s-a rupt coada ursului",
+    "de ce are ursul coada scurtă"
+   ],
+   "Rămânem între marginile secvenței alese."
+  ],
+  [
+   "Când povestim o întâmplare trăită, spunem...",
+   "ce s-a întâmplat cu adevărat",
+   [
+    "ce am visat sau am inventat",
+    "doar titlul unei cărți",
+    "ce s-a întâmplat altcuiva, demult"
+   ],
+   "O relatăm la persoana întâi."
+  ],
+  [
+   "O întâmplare imaginată este una...",
+   "inventată de noi",
+   [
+    "petrecută ieri, la școală",
+    "citită în manual",
+    "văzută la știri"
+   ],
+   "Întâmplarea imaginată o inventăm."
+  ],
+  [
+   "Povestirea pe scurt are linie de dialog?",
+   "nu",
+   [
+    "da"
+   ],
+   "Pe scurt folosim vorbirea indirectă."
+  ],
+  [
+   "Povestirea pe scurt trebuie să aibă finalul întâmplării?",
+   "da",
+   [
+    "nu"
+   ],
+   "Fără final, cititorul nu știe cum s-a terminat."
+  ],
+  [
+   "Putem povesti pe scurt la prezent?",
+   "da",
+   [
+    "nu"
+   ],
+   "Putem povesti la trecut sau la prezent, dar păstrăm timpul."
+  ],
+  [
+   "La un film, pe scurt, descriem muzica și mișcările camerei?",
+   "nu",
+   [
+    "da"
+   ],
+   "Povestim întâmplarea, nu tot ce vedem și auzim."
+  ],
+  [
+   "Ce este ideea principală?",
+   "ce e important pentru întâmplare",
+   [
+    "un detaliu frumos, dar în plus",
+    "o culoare din desen",
+    "un cuvânt greu"
+   ],
+   "Ideea principală nu poate lipsi."
+  ],
+  [
+   "Ce cuvânt strânge „firele, becurile și butoanele”?",
+   "totul",
+   [
+    "nimic",
+    "câteva",
+    "fire"
+   ],
+   "Enumerările le strângem într-un singur cuvânt."
+  ],
+  [
+   "Unde scriem povestirea pe scurt a unei cărți citite?",
+   "în jurnalul de lectură",
+   [
+    "pe plicul unei scrisori",
+    "pe o felicitare",
+    "pe tablă, la matematică"
+   ],
+   "Povestirea pe scurt ne folosește în jurnalul de lectură."
+  ],
+  [
+   "În desenul animat al lui Bipo, cum se numește cosmonauta?",
+   "Lia",
+   [
+    "Irina",
+    "Stela",
+    "Mara"
+   ],
+   "Desenul animat se numește Cosmonauta Lia.",
+   "🚀"
+  ],
+  [
+   "Cum se numește robotul din „Cosmonauta Lia”?",
+   "Gogu",
+   [
+    "Bipo",
+    "Fulg",
+    "Rex"
+   ],
+   "Lia l-a găsit oprit pe Gogu.",
+   "🤖"
+  ],
+  [
+   "În secvența cu Lia, ce era în neregulă cu robotul?",
+   "era oprit",
+   [
+    "zbura prea repede",
+    "vorbea prea tare",
+    "se pierduse"
+   ],
+   "Secvența începe când Lia găsește robotul oprit.",
+   "🤖"
+  ],
+  [
+   "Pisica Stela din „Cosmonauta Lia” este...",
+   "un detaliu",
+   [
+    "ideea principală",
+    "sursa",
+    "finalul"
+   ],
+   "Întâmplarea se înțelege și fără pisică.",
+   "🐱"
+  ],
+  [
+   "Ce întrebare arată cum s-a rezolvat problema?",
+   "Cum s-a rezolvat?",
+   [
+    "Cine a desenat?",
+    "Ce culoare avea?",
+    "Câte pagini are?"
+   ],
+   "Ne ajută la ideile principale."
+  ],
+  [
+   "Ce înseamnă „a relata”?",
+   "a spune ce s-a întâmplat cu adevărat",
+   [
+    "a inventa o poveste cu zâne",
+    "a desena o bandă",
+    "a copia un text"
+   ],
+   "Relatăm o întâmplare trăită."
+  ],
+  [
+   "Pentru ce ne folosește povestirea pe scurt?",
+   "să spunem unui prieten despre un film",
+   [
+    "să învățăm tabla înmulțirii",
+    "să desenăm o hartă",
+    "să cântăm un cântec"
+   ],
+   "O folosim des, în viața de zi cu zi."
+  ],
+  [
+   "Ce pronume folosim când povestim ce am trăit noi?",
+   "eu, noi",
+   [
+    "el, ea",
+    "voi",
+    "ei, ele"
+   ],
+   "Întâmplarea trăită o spunem la persoana întâi."
+  ],
+  [
+   "Ce înseamnă „detaliu” în povestire?",
+   "ce putem lăsa deoparte",
+   [
+    "ce e cel mai important",
+    "numele autorului",
+    "sursa poveștii"
+   ],
+   "Detaliul nu schimbă întâmplarea."
+  ],
+  [
+   "Ce înseamnă „sfârșitul” unei întâmplări?",
+   "cum s-a terminat",
+   [
+    "cine a scris-o",
+    "unde e cartea",
+    "ce titlu are"
+   ],
+   "Sfârșitul arată cum s-a rezolvat totul."
+  ],
+  [
+   "Ce face cititorul fără sursă?",
+   "nu știe de unde e întâmplarea",
+   [
+    "înțelege mai bine totul",
+    "citește mai repede",
+    "știe finalul"
+   ],
+   "Sursa vine la început."
+  ]
+ ],
+ "normal": [
+  [
+   "Care este cel mai bun început pentru povestirea pe scurt a secvenței cu Lia?",
+   "În desenul animat Cosmonauta Lia, ...",
+   [
+    "Și apoi Lia a zis ceva, și apoi...",
+    "Pisica avea o fundă roșie și lungă...",
+    "A fost foarte frumos și..."
+   ],
+   "Începem cu sursa."
+  ],
+  [
+   "Care propoziție este vorbire indirectă?",
+   "Lia a spus că robotul s-a oprit.",
+   [
+    "— Robotul s-a oprit! a strigat Lia.",
+    "Lia: „S-a oprit!”",
+    "— Of! a zis Lia."
+   ],
+   "Vorbirea indirectă: a spus că..."
+  ],
+  [
+   "Care propoziție este vorbire directă?",
+   "— Pornește, Gogu! a spus Lia.",
+   [
+    "Lia i-a cerut lui Gogu să pornească.",
+    "Lia a spus că Gogu trebuie să pornească.",
+    "Lia l-a rugat pe Gogu să pornească."
+   ],
+   "Linia de dialog arată vorbirea directă."
+  ],
+  [
+   "Transformă în vorbire indirectă: — Unde e cheia? a întrebat Dan.",
+   "Dan a întrebat unde e cheia.",
+   [
+    "— Unde e cheia? zise Dan, supărat.",
+    "Dan: unde e cheia?",
+    "Dan a spus: „Cheia!”"
+   ],
+   "Folosim „a întrebat” și scoatem linia de dialog."
+  ],
+  [
+   "Transformă în vorbire indirectă: — Ajută-mă! i-a spus Ana lui Dan.",
+   "Ana l-a rugat pe Dan s-o ajute.",
+   [
+    "— Ajută-mă, Dan! a zis Ana.",
+    "Ana: ajută-mă!",
+    "Ana a strigat „ajutor”, cu linie."
+   ],
+   "Folosim „l-a rugat să”."
+  ],
+  [
+   "Ce trebuie să conțină o povestire pe scurt bună?",
+   "sursa, ideile principale în ordine și finalul",
+   [
+    "toate detaliile și toate replicile, cu linie de dialog",
+    "doar finalul, fără început",
+    "doar titlul și numele personajelor"
+   ],
+   "Așa înțelege și cine n-a văzut."
+  ],
+  [
+   "Ce greșeală are: „Lia a verificat firele și bateria se descarcă.”?",
+   "amestecă timpurile",
+   [
+    "nu are sursa la început",
+    "e prea scurtă",
+    "are vorbire directă"
+   ],
+   "„A verificat” e trecut, „se descarcă” e prezent."
+  ],
+  [
+   "Cum corectezi: „Lia a verificat firele și bateria se descarcă.”?",
+   "Lia a verificat firele și bateria se descărca.",
+   [
+    "Lia verifică firele și bateria s-a descărcat ieri.",
+    "Lia a verificat firele și bateria se va descărca.",
+    "Lia verificase firele și bateria se descarcă."
+   ],
+   "Păstrăm același timp, trecutul."
+  ],
+  [
+   "Ce cuvânt de legătură e potrivit: „Coada a înghețat. ___, s-a rupt.”?",
+   "Dimineața",
+   [
+    "Ieri seară",
+    "Odată, demult",
+    "Într-o vară"
+   ],
+   "Ideile se leagă cu cuvinte care arată timpul."
+  ],
+  [
+   "Care cuvânt de legătură arată cauza și urmarea?",
+   "de aceea",
+   [
+    "într-o dimineață",
+    "atunci",
+    "până la urmă"
+   ],
+   "„De aceea” leagă cauza de urmare."
+  ],
+  [
+   "Care propoziție este un detaliu în secvența cu Lia?",
+   "Pisica Stela plutea cu o fundă roșie.",
+   [
+    "Lia l-a găsit oprit pe robotul Gogu.",
+    "Lia a reparat robotul.",
+    "Robotul a pornit din nou."
+   ],
+   "Fără pisică, întâmplarea se înțelege."
+  ],
+  [
+   "Care propoziție este o idee principală în povestea cu ursul?",
+   "Ursul și-a ținut coada în copcă toată noaptea.",
+   [
+    "Afară era frig și ningea ușor peste pădure.",
+    "Vulpea avea blana roșcată și foarte deasă.",
+    "Lacul era înconjurat de copaci."
+   ],
+   "Fără ea, întâmplarea nu se mai înțelege."
+  ],
+  [
+   "Cum strângi în câteva cuvinte: „a luat mere, pere, prune și caise”?",
+   "a luat fructe",
+   [
+    "a luat mere și pere",
+    "a luat mere, pere și prune",
+    "n-a luat nimic"
+   ],
+   "Enumerarea se strânge într-un singur cuvânt."
+  ],
+  [
+   "Cum strângi: „a spălat farfuriile, paharele, lingurile și oalele”?",
+   "a spălat vasele",
+   [
+    "a spălat farfuriile și paharele",
+    "a spălat lingurile",
+    "a spălat tot ce era pe masă și oalele"
+   ],
+   "Un singur cuvânt cuprinde toată enumerarea."
+  ],
+  [
+   "Ce faci cu o propoziție care, ștearsă, nu schimbă întâmplarea?",
+   "o tai, e un detaliu",
+   [
+    "o păstrezi, e cea mai importantă",
+    "o pui la început, ca sursă",
+    "o scrii cu linie de dialog"
+   ],
+   "Așa funcționează proba ștergerii."
+  ],
+  [
+   "Andrei povestește o excursie la care a fost. La ce persoană scrie?",
+   "întâi",
+   [
+    "a treia",
+    "a doua",
+    "nu contează persoana"
+   ],
+   "Întâmplarea trăită se povestește cu eu, noi."
+  ],
+  [
+   "Maria povestește un film. La ce persoană scrie?",
+   "a treia",
+   [
+    "întâi",
+    "a doua",
+    "în versuri"
+   ],
+   "Povestea altcuiva o spunem cu el, ea, ei."
+  ],
+  [
+   "Care propoziție e la persoana întâi?",
+   "Am plecat cu bunicul la pescuit.",
+   [
+    "Bunicul a plecat la pescuit cu barca.",
+    "Ei au plecat la pescuit.",
+    "Vulpea a plecat la pescuit."
+   ],
+   "„Am plecat” arată că povestitorul a fost acolo."
+  ],
+  [
+   "Care propoziție e la persoana a treia?",
+   "Ursul a pus coada în copcă.",
+   [
+    "Am pus coada în copcă, la lac.",
+    "Am mers la lac cu tata.",
+    "Noi am prins un pește."
+   ],
+   "Ursul e cel despre care vorbim."
+  ],
+  [
+   "Care e prima capcană a povestirii pe scurt?",
+   "ieșim din secvență",
+   [
+    "scriem prea puțin despre sursă",
+    "folosim persoana a treia",
+    "punem finalul"
+   ],
+   "Rămânem între marginile secvenței alese."
+  ],
+  [
+   "De ce nu copiem replicile cu linie de dialog?",
+   "pe scurt folosim vorbirea indirectă",
+   [
+    "replicile sunt mereu greșite și prea lungi",
+    "linia de dialog nu există",
+    "e interzis să scriem vorbe"
+   ],
+   "Trecem la vorbirea indirectă."
+  ],
+  [
+   "Ce se întâmplă dacă păstrăm toate detaliile?",
+   "povestirea iese la fel de lungă ca secvența",
+   [
+    "povestirea devine mai clară și mai scurtă",
+    "se schimbă finalul",
+    "dispare sursa"
+   ],
+   "E una dintre capcane."
+  ],
+  [
+   "Ce lipsește: „Ursul și-a ținut coada în copcă. ___, coada i-a înghețat.”",
+   "Până dimineața",
+   [
+    "De aceea vulpea",
+    "Ieri, demult",
+    "Când va fi vară"
+   ],
+   "Cuvintele de legătură arată timpul."
+  ],
+  [
+   "Care este marginea de început a secvenței cu Lia?",
+   "Lia găsește robotul oprit.",
+   [
+    "Robotul pornește din nou.",
+    "Pisica se joacă.",
+    "Lia se duce la culcare."
+   ],
+   "Secvența începe când Lia găsește robotul oprit."
+  ],
+  [
+   "Care este marginea de sfârșit a secvenței cu Lia?",
+   "Robotul pornește din nou.",
+   [
+    "Lia găsește robotul oprit.",
+    "Pisica plutește prin cabină.",
+    "Lia verifică firele."
+   ],
+   "Secvența se termină când robotul pornește."
+  ],
+  [
+   "Ce schimbare arată, de obicei, că începe o secvență nouă?",
+   "personajele merg în alt loc",
+   [
+    "un personaj zâmbește din nou",
+    "apare o virgulă în text",
+    "se termină o propoziție"
+   ],
+   "Se schimbă locul, timpul sau personajele."
+  ],
+  [
+   "Ce face povestitorul unui film pe scurt?",
+   "spune cine, ce s-a întâmplat și cum s-a terminat",
+   [
+    "descrie toate culorile și sunetele din film",
+    "copiază toate replicile",
+    "spune doar cum se termină filmul"
+   ],
+   "Povestim întâmplarea, nu tot ce vedem."
+  ],
+  [
+   "Ce trebuie să alegi pentru o întâmplare imaginată?",
+   "personaje, loc, timp și o problemă",
+   [
+    "doar un titlu lung și frumos, cu rimă",
+    "doar un final fericit",
+    "doar numele autorului"
+   ],
+   "Apoi o povestești în ordine."
+  ],
+  [
+   "Care e ordinea corectă într-o povestire pe scurt?",
+   "sursa, ideile principale, finalul",
+   [
+    "finalul, sursa, detaliile",
+    "detaliile, finalul, sursa",
+    "ideile principale, sursa, finalul"
+   ],
+   "Începem cu sursa și terminăm cu finalul."
+  ],
+  [
+   "Ce a făcut vulpea în povestea lui Creangă?",
+   "l-a mințit pe urs că a prins pește cu coada",
+   [
+    "l-a ajutat pe urs să prindă pește",
+    "i-a dat ursului o undiță",
+    "a pescuit împreună cu ursul"
+   ],
+   "Vulpea l-a păcălit pe urs."
+  ],
+  [
+   "Ce s-a întâmplat dimineața cu ursul?",
+   "a tras de coadă și s-a rupt",
+   [
+    "a prins mulți pești mari",
+    "a fugit după vulpe prin pădure",
+    "s-a întors la bârlog"
+   ],
+   "Coada înghețată s-a rupt."
+  ],
+  [
+   "Ce explică finalul poveștii „Ursul păcălit de vulpe”?",
+   "de ce ursul are coada scurtă",
+   [
+    "de ce vulpea e roșcată",
+    "de ce iarna e frig",
+    "de ce lacurile îngheață"
+   ],
+   "Povestea explică de ce ursul are coada scurtă."
+  ],
+  [
+   "„Și apoi Lia a mers. Și apoi a văzut. Și apoi a reparat.” Ce greșeală are?",
+   "repetă „și apoi”",
+   [
+    "nu are niciun verb",
+    "e la persoana întâi",
+    "are vorbire directă"
+   ],
+   "Folosim cuvinte de legătură variate."
+  ],
+  [
+   "Cum îmbunătățești „Și apoi a reparat robotul.”?",
+   "Până la urmă, a reparat robotul.",
+   [
+    "Și apoi, și apoi a reparat robotul.",
+    "Apoi și apoi l-a reparat.",
+    "Robotul și apoi."
+   ],
+   "„Până la urmă” leagă frumos ideile."
+  ],
+  [
+   "Ce întrebare te ajută să găsești problema din secvență?",
+   "Ce s-a întâmplat?",
+   [
+    "Câte pagini are cartea?",
+    "Ce culoare are coperta?",
+    "Cine a desenat?"
+   ],
+   "„Ce s-a întâmplat?” arată problema."
+  ],
+  [
+   "Ce întrebare te ajută să explici de ce ursul a stat în copcă?",
+   "De ce?",
+   [
+    "Unde?",
+    "Cine?",
+    "Când?"
+   ],
+   "„De ce?” arată cauza: vulpea l-a mințit."
+  ],
+  [
+   "Ce este un rezumat?",
+   "povestirea pe scurt a unui text",
+   [
+    "o poezie despre un text",
+    "titlul unei cărți",
+    "o listă de cuvinte noi"
+   ],
+   "Rezumatul păstrează ideile principale."
+  ],
+  [
+   "Ce nu are un rezumat?",
+   "linie de dialog",
+   [
+    "sursă",
+    "idei principale",
+    "final"
+   ],
+   "Rezumatul nu are linie de dialog."
+  ],
+  [
+   "Mara a scris: „Am mers la grădina zoologică.” Este o întâmplare...",
+   "trăită",
+   [
+    "imaginată",
+    "dintr-un film",
+    "dintr-o poveste"
+   ],
+   "Am mers: Mara chiar a fost acolo."
+  ],
+  [
+   "Dan a scris despre un dragon care vorbește. Este o întâmplare...",
+   "imaginată",
+   [
+    "trăită",
+    "dintr-o știre",
+    "dintr-un jurnal"
+   ],
+   "Dragonii care vorbesc sunt inventați."
+  ],
+  [
+   "Care propoziție are sursa scrisă corect?",
+   "În povestea „Ursul păcălit de vulpe”, de Ion Creangă, ...",
+   [
+    "Era odată un urs, demult, într-o pădure...",
+    "Dimineața ursul a tras de coadă...",
+    "Vulpea avea blana roșcată..."
+   ],
+   "Sursa: titlul și autorul."
+  ],
+  [
+   "Ce face proba ștergerii?",
+   "ne arată dacă o propoziție e detaliu",
+   [
+    "ne arată greșelile de scriere",
+    "ne arată câte cuvinte sunt",
+    "șterge toată povestea"
+   ],
+   "Acoperim propoziția și vedem dacă se mai înțelege."
+  ],
+  [
+   "Cum povestim pe scurt cuvintele: „— Te rog, repară-l! a zis Lia.”?",
+   "Lia a rugat să fie reparat robotul.",
+   [
+    "— Te rog, repară-l! a zis Lia.",
+    "Lia: te rog!",
+    "„Te rog”, a zis ea."
+   ],
+   "Vorbirea indirectă: a rugat să..."
+  ],
+  [
+   "Ce cuvânt de legătură arată finalul?",
+   "până la urmă",
+   [
+    "într-o dimineață",
+    "la început",
+    "odată"
+   ],
+   "„Până la urmă” anunță cum s-a terminat."
+  ],
+  [
+   "Care e greșeala: „Ieri Ana merge la bunica și a mâncat plăcintă.”?",
+   "timpurile sunt amestecate",
+   [
+    "nu are sursa",
+    "e la persoana a treia",
+    "e prea lungă"
+   ],
+   "„Merge” e prezent, „a mâncat” e trecut."
+  ],
+  [
+   "Ce faci când povestești o întâmplare imaginată?",
+   "o spui în ordine, cu început, desfășurare și sfârșit",
+   [
+    "o spui de la final la început, amestecat",
+    "scrii doar personajele",
+    "copiezi o poveste citită"
+   ],
+   "Lucrezi la fel ca la orice povestire."
+  ],
+  [
+   "Povestirea pe scurt despre un film trebuie să spună cum s-a terminat?",
+   "da",
+   [
+    "nu"
+   ],
+   "Fără final, cititorul nu știe cum s-a terminat."
+  ],
+  [
+   "Ce înseamnă „desfășurarea” întâmplării?",
+   "ce se petrece între început și sfârșit",
+   [
+    "numele personajelor principale",
+    "sursa întâmplării",
+    "titlul cărții"
+   ],
+   "Desfășurarea e mijlocul întâmplării."
+  ],
+  [
+   "Care întrebare te ajută să găsești când s-a petrecut întâmplarea cu ursul?",
+   "Când?",
+   [
+    "Cine?",
+    "Unde?",
+    "De ce?"
+   ],
+   "Răspuns: iarna, într-o noapte."
+  ],
+  [
+   "Care e o întrebare pentru locul întâmplării cu ursul?",
+   "Unde a pescuit ursul?",
+   [
+    "De ce a ascultat ursul?",
+    "Cine l-a mințit?",
+    "Ce a pățit coada?"
+   ],
+   "Locul: la copca de pe lac."
+  ],
+  [
+   "Pe scurt, ce facem cu „a verificat firele, becurile și butoanele”?",
+   "a verificat totul",
+   [
+    "a verificat firele, becurile, butoanele",
+    "a verificat firele și becurile",
+    "a verificat butoanele"
+   ],
+   "Enumerarea se strânge."
+  ],
+  [
+   "Cine poate înțelege o povestire pe scurt bună?",
+   "și cine n-a văzut filmul",
+   [
+    "doar cine a văzut filmul",
+    "doar autorul cărții",
+    "nimeni altcineva"
+   ],
+   "O scriem clar, pentru oricine."
+  ],
+  [
+   "Care e cea de-a cincea capcană?",
+   "uităm sursa sau finalul",
+   [
+    "scriem cu cuvintele noastre",
+    "folosim persoana a treia",
+    "păstrăm un singur timp"
+   ],
+   "Fără ele, cititorul nu știe de unde e și cum s-a terminat."
+  ]
+ ],
+ "greu": [
+  [
+   "Care variantă e o povestire pe scurt corectă?",
+   "În povestea lui Creangă, vulpea l-a păcălit pe urs, care și-a pierdut coada.",
+   [
+    "— Prinde pește cu coada! a zis vulpea. Și apoi ursul a pus coada în apă.",
+    "Ursul era mare și brun, iar vulpea era roșcată și frumoasă, cu ochi verzi.",
+    "Și apoi, și apoi coada s-a rupt."
+   ],
+   "Are sursa, ideile principale și finalul."
+  ],
+  [
+   "Ce lipsește din: „Lia a reparat robotul și robotul a pornit.”?",
+   "sursa și problema de la început",
+   [
+    "finalul secvenței, cu ce s-a întâmplat",
+    "persoana a treia",
+    "cuvintele de legătură „și”"
+   ],
+   "Începem cu sursa și cu problema."
+  ],
+  [
+   "Care propoziție amestecă greșit timpurile?",
+   "Ursul a pus coada în copcă și așteaptă toată noaptea.",
+   [
+    "Ursul a pus coada în copcă și a așteptat toată noaptea.",
+    "Ursul pune coada în copcă și așteaptă toată noaptea.",
+    "Ursul a așteptat, iar coada a înghețat."
+   ],
+   "„A pus” e trecut, „așteaptă” e prezent."
+  ],
+  [
+   "Transformă în vorbire indirectă: — Mâine plec la mare, a spus Ioana.",
+   "Ioana a spus că a doua zi pleacă la mare.",
+   [
+    "— Mâine plec la mare! a zis Ioana.",
+    "Ioana: „Plec la mare.”",
+    "Ioana a spus: — Plec."
+   ],
+   "Vorbirea indirectă: a spus că..."
+  ],
+  [
+   "Transformă în vorbire indirectă: — Ai văzut pisica? l-a întrebat Ana pe Dan.",
+   "Ana l-a întrebat pe Dan dacă a văzut pisica.",
+   [
+    "Ana a spus că a văzut pisica.",
+    "— Ai văzut pisica, Dan? a întrebat Ana.",
+    "Dan a întrebat-o pe Ana unde e pisica."
+   ],
+   "La întrebare folosim „a întrebat dacă”."
+  ],
+  [
+   "Care propoziție nu trece proba ștergerii (nu poate fi ștearsă)?",
+   "Vulpea l-a mințit pe urs că a prins pește cu coada.",
+   [
+    "Era o noapte geroasă, cu stele multe și strălucitoare pe cer.",
+    "Vulpea avea o coadă stufoasă și frumoasă.",
+    "Pe malul lacului erau câțiva brazi."
+   ],
+   "Fără ea nu înțelegem de ce ursul a stat în copcă."
+  ],
+  [
+   "Un copil scrie tot ce s-a întâmplat în episoadele dinainte. Ce capcană e?",
+   "a ieșit din secvență",
+   [
+    "a uitat sursa",
+    "a amestecat timpurile",
+    "a folosit persoana a treia"
+   ],
+   "Rămânem între marginile secvenței alese."
+  ],
+  [
+   "Transformă la persoana a treia: „Am mers la lac și am prins un pește.”",
+   "Dan a mers la lac și a prins un pește.",
+   [
+    "Am mers la lac și am prins un pește mare.",
+    "Mergem la lac și prindem un pește.",
+    "Vom merge la lac și vom prinde pește."
+   ],
+   "Persoana a treia: el, ea, sau un nume."
+  ],
+  [
+   "Mihai povestește o întâmplare trăită: „Ei au pierdut cheia.” Dar el a pierdut-o. Ce trebuie schimbat?",
+   "persoana: „Am pierdut cheia.”",
+   [
+    "timpul: „Ei vor pierde cheia.”",
+    "sursa: „În filmul...”",
+    "nimic, e corect așa"
+   ],
+   "Întâmplarea trăită o spunem la persoana întâi."
+  ],
+  [
+   "Ce trebuie scos din: „Lia, care purta un costum argintiu, l-a găsit pe Gogu oprit.”?",
+   "care purta un costum argintiu",
+   [
+    "Lia",
+    "l-a găsit pe Gogu, robotul ei",
+    "pe Gogu oprit"
+   ],
+   "Costumul e un detaliu."
+  ],
+  [
+   "Ce cuvânt de legătură se potrivește: „Ursul a ascultat-o pe vulpe, ___ a rămas fără coadă.”?",
+   "de aceea",
+   [
+    "într-o dimineață",
+    "odată",
+    "la început"
+   ],
+   "„De aceea” arată urmarea."
+  ],
+  [
+   "Care e ordinea corectă a ideilor din povestea ursului?",
+   "minciuna vulpii, coada în copcă, coada ruptă",
+   [
+    "coada ruptă, minciuna vulpii, coada în copcă",
+    "coada în copcă, coada ruptă, minciuna vulpii",
+    "minciuna vulpii, coada ruptă, coada în copcă"
+   ],
+   "Ideile principale se scriu în ordinea întâmplării."
+  ],
+  [
+   "De ce începem cu sursa?",
+   "ca cititorul să știe de unde e întâmplarea",
+   [
+    "ca povestirea să fie mai lungă",
+    "ca să nu mai scriem finalul",
+    "ca să arătăm ce culoare are coperta cărții"
+   ],
+   "Sursa vine la început."
+  ],
+  [
+   "Ana povestește un desen animat și descrie muzica, culorile și fiecare mișcare. Ce sfat îi dai?",
+   "să povestească doar întâmplarea",
+   [
+    "să adauge și mai multe culori și sunete",
+    "să copieze replicile",
+    "să scrie la persoana întâi"
+   ],
+   "Pe scurt povestim cine, ce și cum s-a terminat."
+  ],
+  [
+   "Care povestire pe scurt are o greșeală de persoană?",
+   "În filmul „Pădurea”, am găsit un pui de cerb și el l-a dus acasă.",
+   [
+    "În filmul „Pădurea”, Matei a găsit un pui de cerb și l-a dus acasă.",
+    "Ieri am găsit un pui de vrabie și l-am dus la medic.",
+    "În povestea citită, fata a găsit un pui de cerb."
+   ],
+   "Persoana trebuie să rămână aceeași."
+  ],
+  [
+   "Ce greșeală e în: „Ana a zis: — Vino aici! Și apoi Dan a venit.”?",
+   "vorbire directă și „și apoi”",
+   [
+    "lipsește personajul principal",
+    "timpurile sunt amestecate",
+    "nu are niciun verb"
+   ],
+   "Pe scurt: vorbire indirectă și cuvinte de legătură potrivite."
+  ],
+  [
+   "Care e varianta pe scurt a textului: „Matei a strigat: — Hai, Bobi! Cățelul a alergat spre el.”?",
+   "Matei l-a chemat pe Bobi, care a alergat spre el.",
+   [
+    "— Hai, Bobi! a strigat Matei.",
+    "Matei: hai! Bobi: ham!",
+    "Și apoi cățelul și apoi Matei."
+   ],
+   "Vorbire indirectă și ideile principale."
+  ],
+  [
+   "Ce idee principală lipsește: „În povestea lui Creangă, ursul și-a pus coada în copcă. Dimineața coada s-a rupt.”?",
+   "vulpea l-a mințit pe urs",
+   [
+    "lacul era înghețat bine și lucios",
+    "era o noapte cu lună",
+    "vulpea avea blană roșie"
+   ],
+   "Fără minciuna vulpii nu știm de ce a făcut ursul asta."
+  ],
+  [
+   "Ce înseamnă să rămâi „între marginile secvenței”?",
+   "să povestești doar întâmplarea aleasă",
+   [
+    "să scrii pe margini, nu pe mijlocul foii",
+    "să povestești toată cartea",
+    "să scrii doar finalul"
+   ],
+   "Nu ieșim din secvență."
+  ],
+  [
+   "Care întâmplare este cea mai potrivită pentru o relatare?",
+   "o excursie la care ai fost cu clasa",
+   [
+    "o poveste cu un dragon inventat de tine",
+    "un vis despre zâne",
+    "un basm citit în manual"
+   ],
+   "Relatăm o întâmplare trăită cu adevărat."
+  ],
+  [
+   "Care pereche de întrebări te ajută la cauza și la rezolvare?",
+   "De ce? și Cum s-a rezolvat?",
+   [
+    "Unde? și Când?",
+    "Cine? și Unde?",
+    "Câte pagini? și Ce culoare?"
+   ],
+   "Ele arată motivul și finalul."
+  ],
+  [
+   "Ce cuvânt potrivit înlocuiește „și apoi” în: „Lia a verificat firele și apoi a găsit problema.”?",
+   "atunci",
+   [
+    "și apoi",
+    "apoi și",
+    "și"
+   ],
+   "„Atunci” leagă ideile mai frumos."
+  ],
+  [
+   "Ce povestire pe scurt are sursa, dar nu are final?",
+   "În filmul „Iarna”, doi copii construiesc o sanie.",
+   [
+    "În filmul „Iarna”, doi copii construiesc o sanie și câștigă cursa.",
+    "Doi copii au câștigat cursa cu sania.",
+    "Au câștigat, până la urmă."
+   ],
+   "Nu știm cum s-a terminat."
+  ],
+  [
+   "De ce e greșită povestirea: „Și apoi a câștigat cursa.”?",
+   "nu are sursa și nici începutul",
+   [
+    "e scrisă la persoana a treia, nu la întâi",
+    "e la trecut",
+    "e prea lungă"
+   ],
+   "Cititorul nu știe de unde e și cine a câștigat."
+  ],
+  [
+   "Ce face cuvântul „atunci” într-o povestire?",
+   "leagă ideile și arată timpul",
+   [
+    "arată că povestirea e la persoana întâi",
+    "arată vorbirea directă",
+    "înlocuiește sursa"
+   ],
+   "Atunci e un cuvânt de legătură."
+  ],
+  [
+   "Cum transformi o bandă cu multe replici într-o povestire pe scurt?",
+   "spui pe scurt ce au vorbit, fără linie de dialog",
+   [
+    "copiezi toate replicile cu linie de dialog, pe rând",
+    "scrii doar onomatopeele",
+    "desenezi din nou"
+   ],
+   "Folosim vorbirea indirectă."
+  ],
+  [
+   "Care propoziție este scrisă cu cuvintele noastre, nu copiată?",
+   "Vulpea l-a păcălit pe urs să pescuiască cu coada.",
+   [
+    "„Bagă-ți coada în apă și stai liniștit”, i-a zis vulpea.",
+    "— Bagă-ți coada, cumetre!",
+    "Cumetre, bagă coada."
+   ],
+   "Povestim cu cuvintele noastre."
+  ],
+  [
+   "Vlad a scris: „Azi mergem la munte. Ieri am urcat. Mâine coborâm.” Este o greșeală?",
+   "nu, fiecare propoziție spune alt moment",
+   [
+    "da, trebuie totul la trecut",
+    "da, trebuie totul la viitor",
+    "da, lipsește linia de dialog"
+   ],
+   "Timpul se schimbă doar dacă se schimbă momentul."
+  ],
+  [
+   "Care e cel mai bun final pentru povestirea cu robotul Gogu?",
+   "Până la urmă, Gogu a pornit din nou.",
+   [
+    "Pisica Stela purta o fundă roșie, mare.",
+    "Lia avea un costum argintiu.",
+    "Cabina era mare și albă."
+   ],
+   "Finalul spune cum s-a rezolvat problema."
+  ],
+  [
+   "Care e greșeala în: „În desenul animat Cosmonauta Lia, Lia l-a reparat pe Gogu. — Mulțumesc! a zis robotul.”?",
+   "vorbirea directă cu linie de dialog",
+   [
+    "lipsește sursa de la început",
+    "e la persoana întâi",
+    "nu are final"
+   ],
+   "Pe scurt folosim vorbirea indirectă."
+  ],
+  [
+   "Cum povestești pe scurt replica: — Mulțumesc! a zis robotul.",
+   "Robotul i-a mulțumit.",
+   [
+    "— Mulțumesc! a zis robotul.",
+    "Robotul: mulțumesc!",
+    "Robotul zice: — Mulțumesc."
+   ],
+   "Vorbire indirectă, scurtă."
+  ],
+  [
+   "Ce faci când alegi o secvență dintr-un film lung?",
+   "găsești unde începe și unde se termină întâmplarea",
+   [
+    "povestești tot filmul, de la început",
+    "scrii doar numele actorilor",
+    "copiezi toate dialogurile"
+   ],
+   "Întâi găsim marginile secvenței."
+  ],
+  [
+   "Care e diferența dintre ideea principală și detaliu?",
+   "fără idee principală nu se înțelege întâmplarea",
+   [
+    "detaliul e mereu mai important",
+    "nu e nicio diferență",
+    "ideea principală e o culoare"
+   ],
+   "Detaliul poate lipsi, ideea principală nu."
+  ],
+  [
+   "Care propoziție ar fi un detaliu într-o povestire despre o excursie?",
+   "Autocarul avea perdele albastre.",
+   [
+    "Am urcat până la cetatea de pe deal.",
+    "Ne-am rătăcit pe drum.",
+    "Un pădurar ne-a arătat drumul."
+   ],
+   "Perdelele nu schimbă întâmplarea."
+  ],
+  [
+   "Care propoziție e scrisă la prezent, ca toată povestirea pe scurt?",
+   "Robotul pornește din nou.",
+   [
+    "Robotul a pornit din nou.",
+    "Robotul va porni din nou.",
+    "Robotul pornise din nou."
+   ],
+   "Dacă începem la prezent, rămânem la prezent."
+  ],
+  [
+   "O povestire începe la trecut. Care propoziție poate urma?",
+   "Apoi Lia a reparat robotul.",
+   [
+    "Apoi Lia repară robotul.",
+    "Apoi Lia va repara robotul.",
+    "Apoi Lia o să repare robotul."
+   ],
+   "Păstrăm trecutul până la sfârșit."
+  ],
+  [
+   "Care întrebare nu ajută la ideile principale?",
+   "Ce culoare avea funda pisicii?",
+   [
+    "Ce s-a întâmplat?",
+    "Cine e personajul principal din secvență?",
+    "Cum s-a rezolvat?"
+   ],
+   "Culoarea fundei e un detaliu."
+  ],
+  [
+   "Ce arată sursa într-o relatare despre o întâmplare trăită?",
+   "când și unde ți s-a întâmplat",
+   [
+    "titlul unui film văzut la televizor",
+    "numele unui autor",
+    "un detaliu fără importanță"
+   ],
+   "Ex.: Vara trecută, la bunici, ..."
+  ],
+  [
+   "Care e o povestire pe scurt bună a unei întâmplări trăite?",
+   "Ieri, în parc, am găsit un cățel rătăcit și l-am dus la stăpân.",
+   [
+    "Ieri, în parc, cățelul a găsit un copil și l-a dus acasă la el.",
+    "În parc erau multe flori și un cățel alb cu pete negre.",
+    "— Ham! a zis cățelul. Și apoi, și apoi..."
+   ],
+   "Persoana întâi, loc, timp, problemă și final."
+  ],
+  [
+   "Cum strângi „au venit bunica, bunicul, mătușa și verii”?",
+   "a venit toată familia",
+   [
+    "au venit bunica și bunicul",
+    "au venit verii mei",
+    "a venit mătușa cu bunicul"
+   ],
+   "Enumerarea se strânge într-un cuvânt."
+  ],
+  [
+   "Ce greșeală e în: „În filmul Dragonul Verde, am zburat peste munți.”?",
+   "filmul se povestește la persoana a treia",
+   [
+    "lipsește sursa",
+    "timpul e greșit",
+    "e prea scurtă"
+   ],
+   "Nu noi am zburat, ci personajul."
+  ],
+  [
+   "Ce înseamnă o povestire pe scurt „cu cuvintele noastre”?",
+   "o spunem noi, fără să copiem textul",
+   [
+    "o copiem din carte, exact cum e scrisă",
+    "o scriem în versuri",
+    "o scriem doar cu titluri"
+   ],
+   "Rezumatul nu se copiază."
+  ],
+  [
+   "Care cuvânt de legătură e greșit folosit: „Ursul a pus coada în copcă. De aceea, vulpea l-a mințit.”?",
+   "de aceea, ordinea e inversată",
+   [
+    "a pus",
+    "în copcă",
+    "nu e nicio greșeală"
+   ],
+   "Întâi a mințit vulpea, apoi ursul a pus coada."
+  ],
+  [
+   "O secvență nouă începe când...",
+   "personajele ajung în alt loc",
+   [
+    "un personaj spune „bună ziua”",
+    "apare o virgulă",
+    "se schimbă un cuvânt"
+   ],
+   "Se schimbă locul, timpul sau personajele."
+  ],
+  [
+   "Ce trebuie să păstrezi din răspunsul la „Cum s-a rezolvat?”",
+   "finalul întâmplării",
+   [
+    "culoarea cerului",
+    "numele autorului cărții",
+    "titlul cărții"
+   ],
+   "Răspunsul e finalul și nu lipsește."
+  ],
+  [
+   "De ce nu scriem în povestirea pe scurt că „robotul făcea bip, bip, bip”?",
+   "e un detaliu de sunet",
+   [
+    "e o idee principală",
+    "e sursa secvenței",
+    "e finalul"
+   ],
+   "La film, sunetele nu le descriem pe scurt."
+  ],
+  [
+   "Care e cea mai scurtă povestire care păstrează tot ce e important?",
+   "În povestea lui Creangă, vulpea l-a mințit pe urs, iar ursul și-a pierdut coada în copcă.",
+   [
+    "Vulpea și ursul.",
+    "Ursul a pierdut coada.",
+    "În povestea lui Creangă era un urs."
+   ],
+   "Păstrează sursa, ideile principale și finalul."
+  ],
+  [
+   "Ce întrebare îți spune personajele unei întâmplări imaginate?",
+   "Cine?",
+   [
+    "Când?",
+    "Unde?",
+    "De ce?"
+   ],
+   "Întâi alegi personajele."
+  ],
+  [
+   "La o întâmplare imaginată, ce alegi după personaje, loc și timp?",
+   "o problemă și cum se rezolvă",
+   [
+    "culoarea copertei",
+    "o rimă",
+    "titlul unui film"
+   ],
+   "Problema dă întâmplarea."
+  ],
+  [
+   "Care propoziție e o relatare la persoana întâi a unei întâmplări trăite?",
+   "Sâmbătă am plantat cu tata un măr în grădină.",
+   [
+    "Sâmbătă, Ionuț a plantat un măr cu tatăl lui.",
+    "Într-o poveste, un pitic plantează un măr de aur.",
+    "În film, copiii plantează o pădure întreagă."
+   ],
+   "„Am plantat”: povestitorul a trăit întâmplarea."
+  ],
+  [
+   "Ce cuvânt de legătură se potrivește: „Robotul nu pornea. ___, Lia a găsit firul desprins.”?",
+   "Atunci",
+   [
+    "Și apoi și apoi",
+    "Odată ca niciodată",
+    "De aceea, ieri"
+   ],
+   "„Atunci” leagă ideile în timp."
+  ],
+  [
+   "Ana povestește pe scurt un film, dar începe cu „Și atunci...”. Ce a uitat?",
+   "sursa",
+   [
+    "finalul",
+    "persoana a treia",
+    "timpul trecut"
+   ],
+   "Începem cu sursa: În filmul..."
+  ],
+  [
+   "Care e o greșeală de povestire pe scurt?",
+   "copiem replicile, cu linie de dialog",
+   [
+    "folosim vorbirea indirectă",
+    "scriem sursa la început",
+    "păstrăm același timp"
+   ],
+   "Replicile copiate sunt o capcană."
+  ],
+  [
+   "Ce faci cu propoziția „Vulpea a fugit râzând în pădure”, dacă povestești doar secvența cu copca?",
+   "o poți lăsa deoparte, e un detaliu",
+   [
+    "o pui la început, ca sursă",
+    "o scrii cu linie de dialog",
+    "o muți la persoana întâi"
+   ],
+   "Proba ștergerii: întâmplarea se înțelege și fără ea."
+  ],
+  [
+   "Cum se termină secvența cu Lia, pe scurt?",
+   "Lia a reparat robotul, care a pornit din nou.",
+   [
+    "Lia a găsit robotul oprit în cabină.",
+    "Pisica plutea prin cabină.",
+    "Lia s-a culcat."
+   ],
+   "Finalul spune cum s-a rezolvat problema."
+  ]
+ ]
+}

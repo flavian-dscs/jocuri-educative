@@ -1,0 +1,1647 @@
+{
+ "id": "0-romana-felicitarea",
+ "titlu": "Felicitarea",
+ "clasa": 0,
+ "materie": "romana",
+ "usor": [
+  [
+   "Ce urare scrii de ziua cuiva?",
+   "La mulți ani!",
+   [
+    "Noapte bună!",
+    "Pa, pa!"
+   ],
+   "De ziua cuiva urăm „La mulți ani!”.",
+   "🎂"
+  ],
+  [
+   "Ce urare scrii de Crăciun?",
+   "Crăciun fericit!",
+   [
+    "Noapte bună!",
+    "Poftă bună!"
+   ],
+   "De Crăciun urăm „Crăciun fericit!”.",
+   "🎄"
+  ],
+  [
+   "Ce urare scrii de Paște?",
+   "Paște fericit!",
+   [
+    "Crăciun fericit!",
+    "Bună dimineața!"
+   ],
+   "De Paște urăm „Paște fericit!”.",
+   "🥚"
+  ],
+  [
+   "Ce desen se potrivește pe o felicitare de Crăciun?",
+   "🎄",
+   [
+    "🏖️",
+    "🎃"
+   ],
+   "Bradul e simbolul Crăciunului.",
+   "🎄"
+  ],
+  [
+   "Ce desen pui pe felicitarea de 1 Martie?",
+   "🌷",
+   [
+    "⛄",
+    "🎃"
+   ],
+   "Primăvara vin florile.",
+   "🌷"
+  ],
+  [
+   "Ce desen pui pe felicitarea de Paște?",
+   "🥚",
+   [
+    "🎄",
+    "⛄"
+   ],
+   "Ouăle încondeiate sunt de Paște.",
+   "🥚"
+  ],
+  [
+   "Ce desen pui pe felicitarea de ziua cuiva?",
+   "🎂",
+   [
+    "🎄",
+    "🥚"
+   ],
+   "Tortul arată ziua de naștere.",
+   "🎂"
+  ],
+  [
+   "Ce simbol arată dragostea pe o felicitare?",
+   "❤️",
+   [
+    "❌",
+    "❓"
+   ],
+   "Inima înseamnă dragoste.",
+   "❤️"
+  ],
+  [
+   "Câte părți are felicitarea?",
+   "4",
+   [
+    "1",
+    "10"
+   ],
+   "Pentru cine, urarea, de la cine și desenul.",
+   "💌"
+  ],
+  [
+   "Ce este felicitarea?",
+   "un mesaj frumos",
+   [
+    "o carte groasă",
+    "o jucărie"
+   ],
+   "Felicitarea e un mesaj frumos, dăruit.",
+   "💌"
+  ],
+  [
+   "Când dăruim o felicitare?",
+   "la o sărbătoare",
+   [
+    "când plouă",
+    "niciodată"
+   ],
+   "Felicitarea se dă la sărbători.",
+   "🎉"
+  ],
+  [
+   "Cu ce cuvinte începe felicitarea pentru mama?",
+   "Dragă mamă,",
+   [
+    "Cu drag, Ana",
+    "La mulți ani!"
+   ],
+   "Întâi spunem pentru cine e.",
+   "👩"
+  ],
+  [
+   "Cu ce cuvinte începe felicitarea pentru bunica?",
+   "Dragă bunico,",
+   [
+    "Cu drag, Radu",
+    "Poftă bună!"
+   ],
+   "Întâi spunem pentru cine e.",
+   "👵"
+  ],
+  [
+   "Cu ce cuvinte începe felicitarea pentru tata?",
+   "Dragă tată,",
+   [
+    "Noapte bună!",
+    "Cu drag, Ioana"
+   ],
+   "Întâi spunem pentru cine e.",
+   "👨"
+  ],
+  [
+   "Unde scriem numele nostru pe felicitare?",
+   "la sfârșit",
+   [
+    "la început",
+    "nu-l scriem"
+   ],
+   "La sfârșit: de la cine e.",
+   "✍️"
+  ],
+  [
+   "Ce simbol arată ziua de naștere?",
+   "tortul",
+   [
+    "bradul",
+    "umbrela"
+   ],
+   "Tortul cu lumânări arată ziua de naștere.",
+   "🎂"
+  ],
+  [
+   "Ce simbol arată Crăciunul?",
+   "bradul",
+   [
+    "tortul",
+    "ghiocelul"
+   ],
+   "Bradul împodobit e de Crăciun.",
+   "🎄"
+  ],
+  [
+   "De unde decupăm litere de tipar?",
+   "din reviste",
+   [
+    "din pâine",
+    "din frunze"
+   ],
+   "Revistele au litere de tipar.",
+   "📰"
+  ],
+  [
+   "Cu ce lipim literele decupate?",
+   "cu lipici",
+   [
+    "cu apă",
+    "cu miere"
+   ],
+   "Lipiciul ține literele pe hârtie.",
+   "🧴"
+  ],
+  [
+   "Cu ce decupăm literele?",
+   "cu foarfeca",
+   [
+    "cu lingura",
+    "cu creionul"
+   ],
+   "Foarfeca decupează, cu grijă.",
+   "✂️"
+  ],
+  [
+   "Pentru cine facem felicitarea?",
+   "pentru cineva drag",
+   [
+    "pentru nimeni",
+    "pentru noi, ascunsă"
+   ],
+   "Dăruim felicitarea cuiva drag.",
+   "💝"
+  ],
+  [
+   "Cum dăruim felicitarea?",
+   "cu un zâmbet",
+   [
+    "aruncând-o",
+    "supărați"
+   ],
+   "O dăruim cu drag și cu zâmbet.",
+   "😊"
+  ],
+  [
+   "Felicitarea are un desen frumos?",
+   "da",
+   [
+    "nu"
+   ],
+   "Desenul e una dintre părți.",
+   "🎨"
+  ],
+  [
+   "Felicitarea e o poveste lungă?",
+   "nu",
+   [
+    "da"
+   ],
+   "E un mesaj scurt și frumos.",
+   "💌"
+  ],
+  [
+   "Pe felicitare scriem pentru cine este?",
+   "da",
+   [
+    "nu"
+   ],
+   "Prima parte: pentru cine.",
+   "💌"
+  ],
+  [
+   "Pe felicitare punem o urare?",
+   "da",
+   [
+    "nu"
+   ],
+   "Urarea e partea cea mai importantă.",
+   "💌"
+  ],
+  [
+   "Ce lipim pe felicitare ca să fie frumoasă?",
+   "flori și steluțe",
+   [
+    "noroi",
+    "gumă de mestecat"
+   ],
+   "Decorăm cu flori și steluțe.",
+   "⭐"
+  ],
+  [
+   "Ce urare se potrivește de ziua bunicului?",
+   "La mulți ani!",
+   [
+    "Crăciun fericit!",
+    "Paște fericit!"
+   ],
+   "De zi de naștere: La mulți ani!",
+   "👴"
+  ],
+  [
+   "Ce mai putem ura cuiva drag?",
+   "Sănătate!",
+   [
+    "Pleacă!",
+    "Nu!"
+   ],
+   "Îi urăm sănătate.",
+   "💪"
+  ],
+  [
+   "Mâine e ziua bunicii. Ce îi faci?",
+   "o felicitare",
+   [
+    "o glumă urâtă",
+    "nimic"
+   ],
+   "O felicitare o bucură.",
+   "👵"
+  ],
+  [
+   "La ce sărbătoare primăvara dăruim mărțișoare?",
+   "1 Martie",
+   [
+    "Crăciun",
+    "Anul Nou"
+   ],
+   "De 1 Martie dăruim mărțișoare.",
+   "🌷"
+  ],
+  [
+   "Ce desen e potrivit pentru iarnă și Crăciun?",
+   "⛄",
+   [
+    "🌻",
+    "🏖️"
+   ],
+   "Omul de zăpadă e iarna.",
+   "⛄"
+  ],
+  [
+   "Ce desen e potrivit pentru primăvară?",
+   "🌷",
+   [
+    "⛄",
+    "🍂"
+   ],
+   "Florile vin primăvara.",
+   "🌷"
+  ],
+  [
+   "Ce desen pui pe felicitarea pentru mama, cu dragoste?",
+   "❤️",
+   [
+    "❌",
+    "🧦"
+   ],
+   "Inima arată dragostea.",
+   "❤️"
+  ],
+  [
+   "Cine ne aduce cadouri de Crăciun?",
+   "Moș Crăciun",
+   [
+    "Iepurașul",
+    "Zâna Măseluță"
+   ],
+   "Moș Crăciun vine de Crăciun.",
+   "🎅"
+  ],
+  [
+   "Cine aduce ouă de Paște, în povești?",
+   "Iepurașul",
+   [
+    "Moș Crăciun",
+    "Ursul"
+   ],
+   "Iepurașul vine de Paște.",
+   "🐰"
+  ],
+  [
+   "Cu ce colorăm felicitarea?",
+   "cu creioane colorate",
+   [
+    "cu apă",
+    "cu sare"
+   ],
+   "Colorăm cu creioane sau carioci.",
+   "🖍️"
+  ],
+  [
+   "Felicitarea o facem cu drag?",
+   "da",
+   [
+    "nu"
+   ],
+   "O facem cu drag, pentru cineva drag.",
+   "💝"
+  ],
+  [
+   "„La mulți ani!” e o urare?",
+   "da",
+   [
+    "nu"
+   ],
+   "E urarea de ziua cuiva.",
+   "🎂"
+  ],
+  [
+   "„Noapte bună!” e urare de ziua cuiva?",
+   "nu",
+   [
+    "da"
+   ],
+   "De ziua cuiva spunem „La mulți ani!”.",
+   "🌙"
+  ],
+  [
+   "Ce spunem când primim o felicitare?",
+   "Mulțumesc!",
+   [
+    "Pleacă!",
+    "Nu vreau!"
+   ],
+   "Mulțumim frumos.",
+   "🙏"
+  ],
+  [
+   "Ce formă are de obicei o felicitare?",
+   "o foaie îndoită",
+   [
+    "o minge",
+    "o cutie mare"
+   ],
+   "Felicitarea e o foaie îndoită în două.",
+   "💌"
+  ],
+  [
+   "Ce simbol pui pe felicitarea de Paște?",
+   "un ou colorat",
+   [
+    "un brad",
+    "un om de zăpadă"
+   ],
+   "Oul colorat e de Paște.",
+   "🥚"
+  ],
+  [
+   "Ce simbol pui pe felicitarea de 1 Martie?",
+   "un ghiocel",
+   [
+    "un brad",
+    "un dovleac"
+   ],
+   "Ghiocelul vestește primăvara.",
+   "🌼"
+  ],
+  [
+   "Ce simbol pui pe felicitarea de zi de naștere?",
+   "un tort",
+   [
+    "un ghiocel",
+    "un ou"
+   ],
+   "Tortul e de ziua de naștere.",
+   "🎂"
+  ],
+  [
+   "Felicitarea poate avea litere decupate?",
+   "da",
+   [
+    "nu"
+   ],
+   "Decupăm litere din reviste și le lipim.",
+   "✂️"
+  ],
+  [
+   "Cine scrie felicitarea pentru mama?",
+   "copilul",
+   [
+    "mama",
+    "pisica"
+   ],
+   "Copilul o face pentru mama.",
+   "🧒"
+  ],
+  [
+   "Ce cuvânt scrii înainte de numele tău?",
+   "Cu drag,",
+   [
+    "Dragă",
+    "La mulți ani"
+   ],
+   "Semnăm: Cu drag, și numele.",
+   "✍️"
+  ],
+  [
+   "Ce desenăm pentru 8 Martie, ziua mamei?",
+   "flori",
+   [
+    "un brad",
+    "un dovleac"
+   ],
+   "Mamei îi dăruim flori.",
+   "💐"
+  ],
+  [
+   "Ce pui pe felicitare ca să arate frumos?",
+   "un desen colorat",
+   [
+    "o pată",
+    "o mâzgăleală"
+   ],
+   "Un desen colorat o face frumoasă.",
+   "🎨"
+  ],
+  [
+   "Felicitarea o păstrăm sau o dăruim?",
+   "o dăruim",
+   [
+    "o păstrăm ascunsă",
+    "o rupem"
+   ],
+   "Felicitarea e un dar.",
+   "🎁"
+  ],
+  [
+   "Ce urare de Anul Nou se scrie?",
+   "La mulți ani!",
+   [
+    "Paște fericit!",
+    "Poftă bună!"
+   ],
+   "De Anul Nou urăm „La mulți ani!”.",
+   "🎆"
+  ],
+  [
+   "Ce bucură un bunic de ziua lui?",
+   "o felicitare",
+   [
+    "o ceartă",
+    "o ușă trântită"
+   ],
+   "Felicitarea îl bucură.",
+   "👴"
+  ],
+  [
+   "Pe felicitare punem desene potrivite cu…",
+   "sărbătoarea",
+   [
+    "vremea de ieri",
+    "ora mesei"
+   ],
+   "Desenul se potrivește cu sărbătoarea.",
+   "🎉"
+  ],
+  [
+   "Ce iei din revistă pentru felicitare?",
+   "litere și poze",
+   [
+    "foi rupte la întâmplare",
+    "nimic"
+   ],
+   "Decupăm litere și poze.",
+   "📰"
+  ]
+ ],
+ "normal": [
+  [
+   "Care e prima parte a felicitării?",
+   "pentru cine este",
+   [
+    "de la cine este",
+    "desenul"
+   ],
+   "Întâi: Dragă mamă,",
+   "1️⃣"
+  ],
+  [
+   "Care e a doua parte a felicitării?",
+   "urarea",
+   [
+    "numele nostru",
+    "pentru cine"
+   ],
+   "A doua: ce îi dorim.",
+   "2️⃣"
+  ],
+  [
+   "Care e a treia parte a felicitării?",
+   "de la cine este",
+   [
+    "urarea",
+    "pentru cine"
+   ],
+   "A treia: Cu drag, și numele.",
+   "3️⃣"
+  ],
+  [
+   "Care e a patra parte a felicitării?",
+   "un desen frumos",
+   [
+    "o întrebare",
+    "un număr de telefon"
+   ],
+   "A patra: desenul potrivit.",
+   "4️⃣"
+  ],
+  [
+   "„Dragă bunico,” e ce parte a felicitării?",
+   "pentru cine",
+   [
+    "urarea",
+    "de la cine"
+   ],
+   "Arată pentru cine e felicitarea.",
+   "👵"
+  ],
+  [
+   "„La mulți ani!” e ce parte a felicitării?",
+   "urarea",
+   [
+    "pentru cine",
+    "de la cine"
+   ],
+   "Este ce îi dorim.",
+   "🎂"
+  ],
+  [
+   "„Cu drag, Ana” e ce parte a felicitării?",
+   "de la cine",
+   [
+    "urarea",
+    "pentru cine"
+   ],
+   "Arată de la cine este.",
+   "✍️"
+  ],
+  [
+   "Bradul desenat e ce parte a felicitării?",
+   "desenul",
+   [
+    "urarea",
+    "pentru cine"
+   ],
+   "Desenul potrivit cu sărbătoarea.",
+   "🎄"
+  ],
+  [
+   "Ce urare NU se potrivește de ziua cuiva?",
+   "Crăciun fericit!",
+   [
+    "La mulți ani!",
+    "Sănătate!"
+   ],
+   "De ziua cuiva spunem „La mulți ani!”.",
+   "🎂"
+  ],
+  [
+   "Ce urare NU se potrivește de Crăciun?",
+   "Paște fericit!",
+   [
+    "Crăciun fericit!",
+    "Sărbători fericite!"
+   ],
+   "Paște fericit e de Paște.",
+   "🎄"
+  ],
+  [
+   "Ce urare NU se potrivește de Paște?",
+   "Crăciun fericit!",
+   [
+    "Paște fericit!",
+    "Hristos a înviat!"
+   ],
+   "Crăciun fericit e de Crăciun.",
+   "🥚"
+  ],
+  [
+   "Ce desen NU se potrivește de Crăciun?",
+   "🏖️",
+   [
+    "🎄",
+    "⛄"
+   ],
+   "Plaja e vara.",
+   "🎄"
+  ],
+  [
+   "Ce desen NU se potrivește de 1 Martie?",
+   "⛄",
+   [
+    "🌷",
+    "🌼"
+   ],
+   "Omul de zăpadă e iarna.",
+   "🌷"
+  ],
+  [
+   "Ce desen NU se potrivește de Paște?",
+   "🎄",
+   [
+    "🥚",
+    "🐰"
+   ],
+   "Bradul e de Crăciun.",
+   "🥚"
+  ],
+  [
+   "Ce desen NU se potrivește de ziua cuiva?",
+   "🎃",
+   [
+    "🎂",
+    "🎈"
+   ],
+   "Dovleacul nu e pentru zi de naștere.",
+   "🎂"
+  ],
+  [
+   "Ce desene se potrivesc de ziua cuiva?",
+   "tort și baloane",
+   [
+    "brad și zăpadă albă",
+    "ouă și iepuraș"
+   ],
+   "Tortul și baloanele sunt de petrecere.",
+   "🎈"
+  ],
+  [
+   "Ce desene se potrivesc de Crăciun?",
+   "brad și Moș",
+   [
+    "ou și iepuraș",
+    "tort și baloane"
+   ],
+   "Bradul și Moș Crăciun.",
+   "🎅"
+  ],
+  [
+   "Ce desene se potrivesc de Paște?",
+   "ouă și iepuraș",
+   [
+    "brad și Moș",
+    "dovleac"
+   ],
+   "Ouă colorate și iepurașul.",
+   "🐰"
+  ],
+  [
+   "Ce desene se potrivesc de 1 Martie?",
+   "ghiocei și mărțișor",
+   [
+    "brad și zăpadă",
+    "tort și baloane colorate"
+   ],
+   "Ghioceii și mărțișorul.",
+   "🌼"
+  ],
+  [
+   "Ce sărbătoare e iarna?",
+   "Crăciunul",
+   [
+    "Paștele",
+    "1 Martie"
+   ],
+   "Crăciunul e iarna.",
+   "❄️"
+  ],
+  [
+   "Ce sărbătoare e primăvara, la începutul ei?",
+   "1 Martie",
+   [
+    "Crăciunul",
+    "Anul Nou"
+   ],
+   "Pe 1 Martie începe primăvara.",
+   "🌷"
+  ],
+  [
+   "Ce sărbătoare are ouă colorate?",
+   "Paștele",
+   [
+    "Crăciunul",
+    "ziua de naștere"
+   ],
+   "De Paște înroșim ouă.",
+   "🥚"
+  ],
+  [
+   "Ce sărbătoare are tort cu lumânări?",
+   "ziua de naștere",
+   [
+    "Paștele",
+    "1 Martie"
+   ],
+   "Tortul cu lumânări e de zi de naștere.",
+   "🎂"
+  ],
+  [
+   "Ana face felicitare pentru tata. Cum începe?",
+   "Dragă tată,",
+   [
+    "Dragă mamă,",
+    "Cu drag, tata"
+   ],
+   "Întâi spunem pentru cine e.",
+   "👧"
+  ],
+  [
+   "Radu face felicitare pentru mama. Cum se termină?",
+   "Cu drag, Radu",
+   [
+    "Dragă mamă,",
+    "Cu drag, mama"
+   ],
+   "La sfârșit: de la cine e.",
+   "👦"
+  ],
+  [
+   "Elena face felicitare pentru doamna învățătoare. Cum începe?",
+   "Dragă doamnă,",
+   [
+    "Cu drag, Elena",
+    "Pa!"
+   ],
+   "Întâi pentru cine e.",
+   "👩‍🏫"
+  ],
+  [
+   "Mihai face felicitare pentru bunicul. Cum începe?",
+   "Dragă bunicule,",
+   [
+    "Dragă bunico,",
+    "Cu drag, Mihai"
+   ],
+   "Întâi pentru cine e.",
+   "👴"
+  ],
+  [
+   "Ioana nu știe să scrie „La mulți ani”. Ce face?",
+   "decupează litere",
+   [
+    "nu face felicitare",
+    "plânge"
+   ],
+   "Decupăm litere din reviste.",
+   "✂️"
+  ],
+  [
+   "Ce simbol poate ține locul cuvântului „dragoste”?",
+   "❤️",
+   [
+    "🎄",
+    "🎂"
+   ],
+   "Inima înseamnă dragoste.",
+   "❤️"
+  ],
+  [
+   "Ce simbol poate ține locul cuvintelor „zi de naștere”?",
+   "🎂",
+   [
+    "❤️",
+    "🎄"
+   ],
+   "Tortul arată ziua de naștere.",
+   "🎂"
+  ],
+  [
+   "Ce simbol poate ține locul cuvântului „Crăciun”?",
+   "🎄",
+   [
+    "🎂",
+    "🥚"
+   ],
+   "Bradul arată Crăciunul.",
+   "🎄"
+  ],
+  [
+   "Ce simbol poate ține locul cuvântului „Paște”?",
+   "🥚",
+   [
+    "🎄",
+    "🎂"
+   ],
+   "Oul colorat arată Paștele.",
+   "🥚"
+  ],
+  [
+   "Cum folosim foarfeca?",
+   "cu grijă",
+   [
+    "alergând",
+    "spre colegi"
+   ],
+   "Foarfeca se folosește cu grijă.",
+   "✂️"
+  ],
+  [
+   "Ce faci după ce termini felicitarea?",
+   "o dăruiești",
+   [
+    "o arunci la gunoi",
+    "o rupi"
+   ],
+   "O dăruim cu zâmbet.",
+   "🎁"
+  ],
+  [
+   "Ce faci întâi: desenezi sau dăruiești felicitarea?",
+   "desenez",
+   [
+    "dăruiesc",
+    "o rup"
+   ],
+   "Întâi o facem, apoi o dăruim.",
+   "🎨"
+  ],
+  [
+   "Ce faci întâi: decupezi litera sau o lipești?",
+   "o decupez",
+   [
+    "o lipesc",
+    "o arunc"
+   ],
+   "Întâi decupăm, apoi lipim.",
+   "✂️"
+  ],
+  [
+   "Ce urare e potrivită pentru cineva bolnav?",
+   "Însănătoșire grabnică!",
+   [
+    "La mulți ani!",
+    "Crăciun fericit!"
+   ],
+   "Îi dorim să se facă bine.",
+   "🤒"
+  ],
+  [
+   "Ce urare e potrivită la Anul Nou?",
+   "La mulți ani!",
+   [
+    "Paște fericit!",
+    "Poftă bună!"
+   ],
+   "De Anul Nou urăm „La mulți ani!”.",
+   "🎆"
+  ],
+  [
+   "Mama primește felicitare. Cum se simte?",
+   "bucuroasă",
+   [
+    "supărată",
+    "speriată"
+   ],
+   "Felicitarea aduce bucurie.",
+   "😊"
+  ],
+  [
+   "Felicitarea fără urare e completă?",
+   "nu",
+   [
+    "da"
+   ],
+   "Urarea e o parte importantă.",
+   "💌"
+  ],
+  [
+   "Felicitarea fără „de la cine” știe cine a trimis-o?",
+   "nu",
+   [
+    "da"
+   ],
+   "Scriem numele ca să se știe.",
+   "✍️"
+  ],
+  [
+   "Ce lipsește: „Dragă mamă, ___ Cu drag, Ana”?",
+   "urarea",
+   [
+    "numele",
+    "pentru cine"
+   ],
+   "Între ele vine urarea.",
+   "🧩"
+  ],
+  [
+   "Ce lipsește: „___ La mulți ani! Cu drag, Dan”?",
+   "Dragă …,",
+   [
+    "Pa!",
+    "Noapte bună!"
+   ],
+   "Lipsește pentru cine e.",
+   "🧩"
+  ],
+  [
+   "Ce lipsește: „Dragă tată, La mulți ani! ___”?",
+   "Cu drag, și numele",
+   [
+    "Dragă tată",
+    "Crăciun fericit"
+   ],
+   "Lipsește de la cine e.",
+   "🧩"
+  ],
+  [
+   "Ce decupezi din revistă pentru „ANA”?",
+   "literele A, N, A",
+   [
+    "literele B, C",
+    "o mașină"
+   ],
+   "Decupăm literele numelui.",
+   "✂️"
+  ],
+  [
+   "Câte litere decupezi pentru „ANA”?",
+   "3",
+   [
+    "2",
+    "4"
+   ],
+   "A-N-A: trei litere.",
+   "✂️"
+  ],
+  [
+   "Câte litere decupezi pentru „TATA”?",
+   "4",
+   [
+    "3",
+    "2"
+   ],
+   "T-A-T-A: patru litere.",
+   "✂️"
+  ],
+  [
+   "Câte litere decupezi pentru „MAMA”?",
+   "4",
+   [
+    "3",
+    "5"
+   ],
+   "M-A-M-A: patru litere.",
+   "✂️"
+  ],
+  [
+   "Câte litere A decupezi pentru „MAMA”?",
+   "2",
+   [
+    "1",
+    "4"
+   ],
+   "M-A-M-A: doi de A.",
+   "✂️"
+  ],
+  [
+   "Ce sunet auzi la începutul cuvântului „felicitare”?",
+   "f",
+   [
+    "v",
+    "p"
+   ],
+   "Fe-li-ci-ta-re începe cu f.",
+   "💌"
+  ],
+  [
+   "Ce sunet auzi la începutul cuvântului „urare”?",
+   "u",
+   [
+    "o",
+    "a"
+   ],
+   "U-ra-re începe cu u.",
+   "💬"
+  ],
+  [
+   "Pe felicitarea de 1 Martie, ce culori are mărțișorul?",
+   "alb și roșu",
+   [
+    "verde și galben",
+    "negru și mov"
+   ],
+   "Șnurul mărțișorului e alb-roșu.",
+   "🎀"
+  ],
+  [
+   "Felicitarea o putem trimite și prin poștă?",
+   "da",
+   [
+    "nu"
+   ],
+   "O punem în plic și o trimitem.",
+   "✉️"
+  ],
+  [
+   "În ce punem felicitarea ca s-o trimitem?",
+   "în plic",
+   [
+    "în oală",
+    "în ghiozdanul altcuiva"
+   ],
+   "Felicitarea călătorește în plic.",
+   "✉️"
+  ],
+  [
+   "Ce scrie pe felicitarea de ziua Mariei?",
+   "La mulți ani, Maria!",
+   [
+    "Crăciun fericit, Maria!",
+    "Pa, Maria!"
+   ],
+   "De ziua ei urăm „La mulți ani!”.",
+   "🎂"
+  ]
+ ],
+ "greu": [
+  [
+   "Ordonează: urare, pentru cine, de la cine. Ce vine primul?",
+   "pentru cine",
+   [
+    "urarea",
+    "de la cine"
+   ],
+   "Întâi pentru cine.",
+   "1️⃣"
+  ],
+  [
+   "Ordonează: urare, pentru cine, de la cine. Ce vine ultimul?",
+   "de la cine",
+   [
+    "urarea",
+    "pentru cine"
+   ],
+   "La sfârșit: de la cine.",
+   "🔚"
+  ],
+  [
+   "Ordonează: urare, pentru cine, de la cine. Ce e la mijloc?",
+   "urarea",
+   [
+    "pentru cine",
+    "de la cine"
+   ],
+   "Urarea e la mijloc.",
+   "🔀"
+  ],
+  [
+   "Ce felicitare e greșită?",
+   "„Crăciun fericit!” cu ouă",
+   [
+    "„Paște fericit!” cu ouă roșii",
+    "„La mulți ani!” cu tort"
+   ],
+   "Ouăle sunt de Paște, nu de Crăciun.",
+   "❌"
+  ],
+  [
+   "Ce felicitare e greșită?",
+   "„La mulți ani!” cu iepuraș",
+   [
+    "„La mulți ani!” cu tort",
+    "„Crăciun fericit!” cu brad"
+   ],
+   "Iepurașul e de Paște.",
+   "❌"
+  ],
+  [
+   "Ce felicitare e corectă?",
+   "„Paște fericit!” cu ouă",
+   [
+    "„Paște fericit!” cu brad",
+    "„Crăciun fericit!” cu ghiocel"
+   ],
+   "Ouăle sunt de Paște.",
+   "✅"
+  ],
+  [
+   "Ce felicitare e corectă?",
+   "„Crăciun fericit!” cu brad",
+   [
+    "„Crăciun fericit!” cu ghiocel",
+    "„La mulți ani!” cu ouă"
+   ],
+   "Bradul e de Crăciun.",
+   "✅"
+  ],
+  [
+   "Felicitarea: „Dragă Ana, La mulți ani! Cu drag, Ion”. Pentru cine e?",
+   "pentru Ana",
+   [
+    "pentru Ion",
+    "pentru mama"
+   ],
+   "„Dragă Ana” arată pentru cine.",
+   "👧"
+  ],
+  [
+   "Felicitarea: „Dragă Ana, La mulți ani! Cu drag, Ion”. Cine a scris-o?",
+   "Ion",
+   [
+    "Ana",
+    "mama"
+   ],
+   "„Cu drag, Ion” arată de la cine.",
+   "👦"
+  ],
+  [
+   "Felicitarea: „Dragă Ana, La mulți ani! Cu drag, Ion”. Ce sărbătoare e?",
+   "ziua Anei",
+   [
+    "Crăciunul",
+    "Paștele"
+   ],
+   "„La mulți ani!” e de zi de naștere.",
+   "🎂"
+  ],
+  [
+   "Felicitarea: „Dragă bunico, Paște fericit! Cu drag, Dan”. Ce desen pui?",
+   "ouă colorate",
+   [
+    "un brad",
+    "un dovleac"
+   ],
+   "De Paște: ouă colorate.",
+   "🥚"
+  ],
+  [
+   "Felicitarea: „Dragă mamă, Crăciun fericit!”. Ce lipsește?",
+   "de la cine",
+   [
+    "pentru cine",
+    "urarea"
+   ],
+   "Lipsește „Cu drag” și numele.",
+   "🧩"
+  ],
+  [
+   "Felicitarea: „La mulți ani! Cu drag, Sara”. Ce lipsește?",
+   "pentru cine",
+   [
+    "urarea",
+    "de la cine"
+   ],
+   "Lipsește „Dragă …”.",
+   "🧩"
+  ],
+  [
+   "Felicitarea: „Dragă tată, Cu drag, Luca”. Ce lipsește?",
+   "urarea",
+   [
+    "pentru cine",
+    "de la cine"
+   ],
+   "Lipsește ce îi dorim.",
+   "🧩"
+  ],
+  [
+   "Ce cuvânt se potrivește: „Dragă ___” pentru bunica?",
+   "bunico",
+   [
+    "bunicule",
+    "bunicul"
+   ],
+   "Spunem „Dragă bunico”.",
+   "👵"
+  ],
+  [
+   "Ce cuvânt se potrivește: „Dragă ___” pentru bunicul?",
+   "bunicule",
+   [
+    "bunico",
+    "bunicii"
+   ],
+   "Spunem „Dragă bunicule”.",
+   "👴"
+  ],
+  [
+   "Ce cuvânt se potrivește: „Dragă ___” pentru sora ta?",
+   "surioară",
+   [
+    "frățioare",
+    "bunicule"
+   ],
+   "Spunem „Dragă surioară”.",
+   "👧"
+  ],
+  [
+   "Ce cuvânt se potrivește: „Dragă ___” pentru fratele tău?",
+   "frățioare",
+   [
+    "surioară",
+    "mamă"
+   ],
+   "Spunem „Dragă frățioare”.",
+   "👦"
+  ],
+  [
+   "Ziua mamei e pe 8 Martie. Ce urare se potrivește?",
+   "La mulți ani, mamă!",
+   [
+    "Crăciun fericit, mamă!",
+    "Paște fericit!"
+   ],
+   "De 8 Martie îi urăm mamei „La mulți ani!”.",
+   "💐"
+  ],
+  [
+   "Pe tort sunt 6 lumânări. Câți ani împlinește copilul?",
+   "6",
+   [
+    "5",
+    "7"
+   ],
+   "O lumânare pentru fiecare an.",
+   "🎂"
+  ],
+  [
+   "Andrei împlinește 7 ani. Câte lumânări sunt pe tort?",
+   "7",
+   [
+    "6",
+    "8"
+   ],
+   "Câte una pentru fiecare an.",
+   "🎂"
+  ],
+  [
+   "Lipești 3 steluțe și 2 flori. Câte decorațiuni ai?",
+   "5",
+   [
+    "4",
+    "6"
+   ],
+   "3 + 2 = 5.",
+   "⭐"
+  ],
+  [
+   "Lipești 4 inimioare și încă 4. Câte ai?",
+   "8",
+   [
+    "7",
+    "9"
+   ],
+   "4 + 4 = 8.",
+   "❤️"
+  ],
+  [
+   "Ai decupat 6 litere și ai pierdut 1. Câte au rămas?",
+   "5",
+   [
+    "7",
+    "4"
+   ],
+   "6 − 1 = 5.",
+   "✂️"
+  ],
+  [
+   "Faci felicitări pentru mama, tata și bunica. Câte faci?",
+   "3",
+   [
+    "2",
+    "4"
+   ],
+   "Una pentru fiecare: 3.",
+   "💌"
+  ],
+  [
+   "Ai 10 steluțe. Pui 5 pe o felicitare. Câte rămân?",
+   "5",
+   [
+    "10",
+    "4"
+   ],
+   "10 − 5 = 5.",
+   "⭐"
+  ],
+  [
+   "Pentru „LA MULȚI ANI” decupezi literele din…",
+   "reviste",
+   [
+    "frunze",
+    "pâine"
+   ],
+   "Literele de tipar le găsim în reviste.",
+   "📰"
+  ],
+  [
+   "Ce literă decupezi prima pentru „LA MULȚI ANI”?",
+   "L",
+   [
+    "A",
+    "M"
+   ],
+   "Primul cuvânt, LA, începe cu L.",
+   "✂️"
+  ],
+  [
+   "Ce literă decupezi prima pentru „SĂNĂTATE”?",
+   "S",
+   [
+    "Ș",
+    "T"
+   ],
+   "SĂNĂTATE începe cu S.",
+   "✂️"
+  ],
+  [
+   "Ce literă decupezi prima pentru numele tău, dacă te cheamă Paul?",
+   "P",
+   [
+    "A",
+    "L"
+   ],
+   "PAUL începe cu P.",
+   "✂️"
+  ],
+  [
+   "Ce NU punem pe o felicitare?",
+   "o vorbă urâtă",
+   [
+    "o urare",
+    "un desen"
+   ],
+   "Felicitarea spune doar lucruri frumoase.",
+   "🚫"
+  ],
+  [
+   "Ce NU e o urare?",
+   "Pleacă de aici!",
+   [
+    "Sănătate!",
+    "La mulți ani!"
+   ],
+   "Urarea dorește ceva bun.",
+   "🚫"
+  ],
+  [
+   "Ce NU e o urare?",
+   "Nu-mi pasă.",
+   [
+    "Fericire!",
+    "Crăciun fericit!"
+   ],
+   "Urarea dorește ceva bun.",
+   "🚫"
+  ],
+  [
+   "Ce e o urare?",
+   "Să fii fericit!",
+   [
+    "Ce faci azi după școală?",
+    "Unde e mingea?"
+   ],
+   "Urarea dorește ceva bun.",
+   "✅"
+  ],
+  [
+   "Ce e o urare?",
+   "Multă sănătate!",
+   [
+    "Am o minge.",
+    "E ora 8."
+   ],
+   "Urarea dorește ceva bun.",
+   "✅"
+  ],
+  [
+   "Prietenul tău e bolnav. Ce desen pui pe felicitarea pentru el?",
+   "un soare zâmbitor",
+   [
+    "un brad",
+    "un tort"
+   ],
+   "Îi trimitem o vorbă bună.",
+   "🌞"
+  ],
+  [
+   "Felicitarea pentru doamna învățătoare de Crăciun: ce desen pui?",
+   "un brad",
+   [
+    "un ou",
+    "un ghiocel"
+   ],
+   "Bradul e de Crăciun.",
+   "🎄"
+  ],
+  [
+   "Felicitarea de 1 Martie pentru colega ta: ce lipești?",
+   "un mărțișor",
+   [
+    "un brad",
+    "un dovleac"
+   ],
+   "De 1 Martie dăruim mărțișor.",
+   "🎀"
+  ],
+  [
+   "Felicitarea pentru bunicul, care împlinește ani: ce urare?",
+   "La mulți ani!",
+   [
+    "Paște fericit!",
+    "Bună dimineața!"
+   ],
+   "De ziua lui: La mulți ani!",
+   "👴"
+  ],
+  [
+   "Pui pe felicitare ❤️ 🎂. Ce spune?",
+   "Te iubesc, la mulți ani!",
+   [
+    "Nu vreau tort.",
+    "Unde e tortul?"
+   ],
+   "Inima și tortul.",
+   "❤️"
+  ],
+  [
+   "Pui pe felicitare 🎄 ⭐ 🎁. Ce sărbătoare e?",
+   "Crăciunul",
+   [
+    "Paștele",
+    "ziua de naștere"
+   ],
+   "Brad, stea, cadou: Crăciun.",
+   "🎄"
+  ],
+  [
+   "Pui pe felicitare 🥚 🐰 🌷. Ce sărbătoare e?",
+   "Paștele",
+   [
+    "Crăciunul",
+    "Anul Nou"
+   ],
+   "Ou, iepuraș, flori: Paște.",
+   "🥚"
+  ],
+  [
+   "Pui pe felicitare 🎂 🎈 🎁. Ce sărbătoare e?",
+   "ziua de naștere",
+   [
+    "Paștele",
+    "1 Martie"
+   ],
+   "Tort, balon, cadou: zi de naștere.",
+   "🎂"
+  ],
+  [
+   "Pui pe felicitare 🌼 🎀. Ce sărbătoare e?",
+   "1 Martie",
+   [
+    "Crăciunul",
+    "Paștele"
+   ],
+   "Ghiocel și mărțișor: 1 Martie.",
+   "🌼"
+  ],
+  [
+   "De ce scriem numele nostru pe felicitare?",
+   "să știe de la cine",
+   [
+    "să umplem locul gol de jos",
+    "să fie urâtă"
+   ],
+   "Așa știe cine a făcut-o.",
+   "✍️"
+  ],
+  [
+   "De ce scriem „Dragă mamă” la început?",
+   "să știe pentru cine",
+   [
+    "să fie lungă și grea",
+    "din greșeală"
+   ],
+   "Arată pentru cine e felicitarea.",
+   "👩"
+  ],
+  [
+   "De ce punem un desen potrivit?",
+   "arată sărbătoarea",
+   [
+    "ascunde urarea",
+    "e obligatoriu urât"
+   ],
+   "Desenul arată ce sărbătorim.",
+   "🎨"
+  ],
+  [
+   "Felicitarea are 4 părți. Ai făcut 3. Câte mai ai?",
+   "1",
+   [
+    "2",
+    "0"
+   ],
+   "4 − 3 = 1.",
+   "💌"
+  ],
+  [
+   "Felicitarea are 4 părți. Ai făcut 2. Câte mai ai?",
+   "2",
+   [
+    "1",
+    "3"
+   ],
+   "4 − 2 = 2.",
+   "💌"
+  ],
+  [
+   "Felicitarea pentru bunica are urarea „Paște fericit!” dar e ziua ei. E bine?",
+   "nu",
+   [
+    "da"
+   ],
+   "De ziua ei îi urăm „La mulți ani!”.",
+   "❌"
+  ],
+  [
+   "Felicitarea de Crăciun are bradul desenat. E bine?",
+   "da",
+   [
+    "nu"
+   ],
+   "Bradul e simbolul Crăciunului.",
+   "✅"
+  ],
+  [
+   "Pe felicitare, numele nostru stă la început. Adevărat?",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Numele nostru stă la sfârșit.",
+   "❌"
+  ],
+  [
+   "Felicitarea are 4 părți. Adevărat?",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Pentru cine, urarea, de la cine, desenul.",
+   "✅"
+  ],
+  [
+   "Ce sărbătoare vine prima în an: 1 Martie sau Crăciunul?",
+   "1 Martie",
+   [
+    "Crăciunul",
+    "la fel"
+   ],
+   "Martie vine înainte de decembrie.",
+   "📅"
+  ],
+  [
+   "Ce sărbătoare e la sfârșitul anului?",
+   "Crăciunul",
+   [
+    "1 Martie",
+    "Paștele"
+   ],
+   "Crăciunul e în decembrie.",
+   "📅"
+  ]
+ ]
+}

@@ -1,0 +1,1803 @@
+{
+ "id": "1-romana-dialog-strada-igiena",
+ "titlu": "Dialog: pe stradă, în natură, igiena personală",
+ "clasa": 1,
+ "materie": "romana",
+ "usor": [
+  [
+   "Unde traversăm strada?",
+   "pe trecerea de pietoni",
+   [
+    "oriunde, unde e drumul mai scurt",
+    "printre mașini",
+    "pe la colț, în fugă"
+   ],
+   "Traversăm doar pe trecere.",
+   "🚸"
+  ],
+  [
+   "Semaforul pentru pietoni e roșu. Ce faci?",
+   "aștept",
+   [
+    "traversez în fugă",
+    "mă joc pe stradă",
+    "închid ochii"
+   ],
+   "La roșu așteptăm pe trotuar.",
+   "🚦"
+  ],
+  [
+   "La ce culoare a semaforului pentru pietoni traversăm?",
+   "verde",
+   [
+    "roșu",
+    "galben",
+    "albastru"
+   ],
+   "Traversăm la verde.",
+   "🟢"
+  ],
+  [
+   "Cu cine mergem pe stradă?",
+   "cu un adult",
+   [
+    "singuri",
+    "cu un străin",
+    "cu un cățel fără stăpân"
+   ],
+   "Copiii merg pe stradă cu un adult.",
+   "👨‍👧"
+  ],
+  [
+   "Te-ai pierdut de părinți în parc. Cui ceri ajutor?",
+   "unui polițist",
+   [
+    "unui câine",
+    "nimănui",
+    "unui străin dintr-o mașină"
+   ],
+   "Polițistul ne ajută.",
+   "👮"
+  ],
+  [
+   "Ce facem cu ambalajul în parc?",
+   "îl punem la coș",
+   [
+    "îl aruncăm în iarbă",
+    "îl îngropăm",
+    "îl lăsăm pe bancă"
+   ],
+   "Gunoiul merge la coș.",
+   "🗑️"
+  ],
+  [
+   "Colegul a strănutat. Ce îi spui?",
+   "Sănătate!",
+   [
+    "Poftă bună!",
+    "Noapte bună!",
+    "La mulți ani!"
+   ],
+   "Când cineva strănută, spunem „Sănătate!”.",
+   "🤧"
+  ],
+  [
+   "Cineva îți spune: „Sănătate!” Ce răspunzi?",
+   "Mulțumesc!",
+   [
+    "La mulți ani!",
+    "Pa!",
+    "Poftă bună!"
+   ],
+   "Mulțumim pentru urare.",
+   "🙏"
+  ],
+  [
+   "Cu ce ne acoperim gura când strănutăm?",
+   "cu cotul",
+   [
+    "cu nimic",
+    "cu mâna colegului",
+    "cu caietul"
+   ],
+   "Cu cotul sau cu un șervețel.",
+   "💪"
+  ],
+  [
+   "Când ne spălăm pe mâini?",
+   "după ce mângâiem animale",
+   [
+    "doar de ziua noastră, o dată pe an",
+    "niciodată",
+    "doar vara"
+   ],
+   "Ne spălăm după joacă și după animale.",
+   "🧼"
+  ],
+  [
+   "Unde merg hainele murdare?",
+   "la spălat",
+   [
+    "în dulap, cu cele curate",
+    "sub pat",
+    "pe jos"
+   ],
+   "Hainele murdare le spălăm.",
+   "👕"
+  ],
+  [
+   "Mamă, pot să rup o floare? Ce răspunde mama din lecție?",
+   "Mai bine o fotografiem.",
+   [
+    "Rupe-le pe toate!",
+    "Calc-o!",
+    "Arunc-o!"
+   ],
+   "Nu rupem florile.",
+   "🌷"
+  ],
+  [
+   "Unde așteptăm la semafor?",
+   "pe trotuar",
+   [
+    "în mijlocul străzii",
+    "pe carosabil",
+    "între mașini"
+   ],
+   "Așteptăm pe trotuar.",
+   "🚶"
+  ],
+  [
+   "Ce înseamnă semaforul roșu pentru pietoni?",
+   "stai",
+   [
+    "mergi",
+    "fugi",
+    "joacă-te"
+   ],
+   "Roșu înseamnă „stai”.",
+   "🔴"
+  ],
+  [
+   "Ce înseamnă semaforul verde pentru pietoni?",
+   "poți traversa, cu atenție",
+   [
+    "stai pe loc și aștepți roșul",
+    "fugi înapoi",
+    "oprește-te în mijloc"
+   ],
+   "Verde: traversăm cu atenție.",
+   "🟢"
+  ],
+  [
+   "Ce faci când tușești?",
+   "îmi acopăr gura cu cotul sau cu un șervețel",
+   [
+    "tușesc spre colegi, ca să audă toți",
+    "nu fac nimic",
+    "tușesc în palmă și dau mâna"
+   ],
+   "Nu împrăștiem microbii.",
+   "😷"
+  ],
+  [
+   "Cu ce ne spălăm pe mâini?",
+   "cu apă și săpun",
+   [
+    "doar cu apă rece, o secundă",
+    "cu suc",
+    "cu nisip"
+   ],
+   "Apa și săpunul curăță mâinile.",
+   "🧼"
+  ],
+  [
+   "Ce facem în natură cu florile?",
+   "le admirăm, nu le rupem",
+   [
+    "le rupem toate",
+    "le călcăm",
+    "le smulgem"
+   ],
+   "Lăsăm florile să crească.",
+   "🌼"
+  ],
+  [
+   "Unde punem gunoiul dacă nu e coș în apropiere?",
+   "în rucsac, până găsim un coș",
+   [
+    "în iarbă",
+    "în râu",
+    "după copac"
+   ],
+   "Îl păstrăm până găsim un coș.",
+   "🎒"
+  ],
+  [
+   "Colegul vrea să arunce sticla în iarbă. Ce îi spui?",
+   "Pune-o la coș!",
+   [
+    "Arunc-o mai departe!",
+    "Nu-mi pasă.",
+    "Arunc-o în lac!"
+   ],
+   "Păstrăm natura curată.",
+   "🍾"
+  ],
+  [
+   "Copilul întreabă: „De ce ne oprim?” Ce răspunde tata?",
+   "Pentru că semaforul e roșu.",
+   [
+    "Pentru că plouă și e frig afară.",
+    "Pentru că da.",
+    "Pentru că e seară."
+   ],
+   "La roșu ne oprim.",
+   "🚦"
+  ],
+  [
+   "Cine ne poate ajuta dacă ne-am rătăcit?",
+   "o vânzătoare dintr-un magazin",
+   [
+    "un străin care ne cheamă în mașină",
+    "un câine",
+    "nimeni"
+   ],
+   "Vânzătoarea sau polițistul ne ajută.",
+   "🏪"
+  ],
+  [
+   "Ce spui polițistului când te-ai rătăcit?",
+   "Vă rog, m-am pierdut de mama. Mă puteți ajuta?",
+   [
+    "Unde e mama?!",
+    "Dă-mi-o pe mama!",
+    "Nimic"
+   ],
+   "Cerem politicos ajutor.",
+   "👮"
+  ],
+  [
+   "Încotro ne uităm întâi înainte să traversăm?",
+   "în stânga",
+   [
+    "în sus",
+    "în jos",
+    "în spate"
+   ],
+   "Întâi în stânga, apoi în dreapta.",
+   "⬅️"
+  ],
+  [
+   "După ce ne uităm în stânga, ne uităm...",
+   "în dreapta",
+   [
+    "în sus",
+    "în jos",
+    "nicăieri"
+   ],
+   "Apoi în dreapta.",
+   "➡️"
+  ],
+  [
+   "Pe stradă mergem singuri, fără adult.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Copiii merg pe stradă cu un adult.",
+   "❌"
+  ],
+  [
+   "Ne spălăm pe mâini după ce ne-am jucat cu pământ.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Mâinile murdare au microbi.",
+   "✅"
+  ],
+  [
+   "În natură putem arunca gunoaie în iarbă.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Gunoiul merge la coș.",
+   "❌"
+  ],
+  [
+   "Când strănutăm, ne acoperim gura.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Cu cotul sau cu un șervețel.",
+   "✅"
+  ],
+  [
+   "Ce folosim la strănut?",
+   "un șervețel",
+   [
+    "o foaie de caiet",
+    "mâneca colegului",
+    "nimic"
+   ],
+   "Șervețelul oprește microbii.",
+   "🤧"
+  ],
+  [
+   "Ce faci după ce folosești toaleta?",
+   "mă spăl pe mâini",
+   [
+    "ies repede fără să mă spăl",
+    "mă șterg pe haine",
+    "nimic"
+   ],
+   "Mereu ne spălăm pe mâini.",
+   "🚻"
+  ],
+  [
+   "Ce faci înainte de masă?",
+   "mă spăl pe mâini",
+   [
+    "mă joc cu pământ",
+    "mângâi pisica",
+    "nimic"
+   ],
+   "Înainte de masă, mâini curate.",
+   "🍽️"
+  ],
+  [
+   "Ce facem cu dinții dimineața și seara?",
+   "îi spălăm",
+   [
+    "îi lăsăm așa",
+    "mâncăm dulciuri",
+    "nimic"
+   ],
+   "Spălăm dinții de două ori pe zi.",
+   "🪥"
+  ],
+  [
+   "Ce folosim ca să ne spălăm pe dinți?",
+   "periuța și pasta de dinți",
+   [
+    "săpun de vase",
+    "pieptene",
+    "prosop"
+   ],
+   "Periuța și pasta curăță dinții.",
+   "🪥"
+  ],
+  [
+   "Ce folosim ca să ne pieptănăm?",
+   "pieptenele",
+   [
+    "periuța de dinți",
+    "lingura",
+    "creionul"
+   ],
+   "Ne pieptănăm cu pieptenele.",
+   "💇"
+  ],
+  [
+   "Unde ne jucăm în siguranță?",
+   "în parc, pe locul de joacă",
+   [
+    "pe stradă, printre mașinile parcate",
+    "pe calea ferată",
+    "pe marginea drumului"
+   ],
+   "Locul de joacă e sigur.",
+   "🛝"
+  ],
+  [
+   "Pe unde mergem pe stradă?",
+   "pe trotuar",
+   [
+    "pe mijlocul drumului",
+    "pe carosabil",
+    "printre mașini"
+   ],
+   "Trotuarul e pentru pietoni.",
+   "🚶"
+  ],
+  [
+   "Ce facem cu apa de la robinet după ce ne spălăm?",
+   "închidem robinetul",
+   [
+    "îl lăsăm deschis toată ziua",
+    "îl stricăm",
+    "îl uităm"
+   ],
+   "Nu risipim apa.",
+   "🚰"
+  ],
+  [
+   "Ce vezi în natură când te plimbi în parc?",
+   "copaci, flori și păsări",
+   [
+    "mașini parcate în iarbă și pe flori",
+    "gunoaie peste tot",
+    "semafoare în copaci"
+   ],
+   "În parc vedem natură.",
+   "🌳"
+  ],
+  [
+   "Ce faci cu frunzele căzute toamna în parc?",
+   "le admir sau mă joc cu ele",
+   [
+    "le dau foc, ca să facă fum",
+    "le arunc pe stradă",
+    "le mănânc"
+   ],
+   "Frunzele sunt frumoase.",
+   "🍂"
+  ],
+  [
+   "Cum te porți cu animalele din parc?",
+   "le privesc cu grijă, fără să le supăr",
+   [
+    "le arunc cu pietre",
+    "le trag de coadă",
+    "le sperii"
+   ],
+   "Nu supărăm animalele.",
+   "🐿️"
+  ],
+  [
+   "Pe cine întrebăm dacă nu știm unde e trecerea?",
+   "pe adultul cu care suntem",
+   [
+    "pe un străin dintr-o mașină",
+    "pe nimeni",
+    "un câine"
+   ],
+   "Adultul nostru ne ajută.",
+   "🧑"
+  ],
+  [
+   "Ce facem dacă mingea fuge în stradă?",
+   "chemăm un adult",
+   [
+    "fugim după ea imediat",
+    "ne aruncăm în stradă",
+    "plângem acolo"
+   ],
+   "Nu fugim după minge în stradă.",
+   "⚽"
+  ],
+  [
+   "Ce faci cu hainele după ce te-ai jucat în noroi?",
+   "le dau la spălat",
+   [
+    "le pun în dulap",
+    "le port și mâine",
+    "le ascund"
+   ],
+   "Hainele murdare se spală.",
+   "👖"
+  ],
+  [
+   "Ce nu facem în parc?",
+   "nu rupem crengile copacilor",
+   [
+    "nu ne plimbăm",
+    "nu ne jucăm",
+    "nu privim păsările"
+   ],
+   "Copacii trebuie protejați.",
+   "🌳"
+  ],
+  [
+   "Cum se numește locul pe unde traversăm, cu dungi albe?",
+   "trecerea de pietoni",
+   [
+    "parcarea",
+    "trotuarul",
+    "curtea"
+   ],
+   "Trecerea are dungi albe.",
+   "🦓"
+  ],
+  [
+   "Ce semn ne arată că putem traversa?",
+   "omulețul verde",
+   [
+    "omulețul roșu",
+    "mașina albastră",
+    "steagul galben"
+   ],
+   "Omulețul verde ne lasă să trecem.",
+   "🚶"
+  ],
+  [
+   "Completează: „Sănătate!” – „___!”",
+   "Mulțumesc",
+   [
+    "Pa",
+    "Noapte bună",
+    "La mulți ani"
+   ],
+   "Răspundem: „Mulțumesc!”.",
+   "🙏"
+  ],
+  [
+   "Completează: „Gunoiul merge la ___.”",
+   "coș",
+   [
+    "iarbă",
+    "râu",
+    "stradă"
+   ],
+   "Gunoiul îl punem la coș.",
+   "🗑️"
+  ],
+  [
+   "Ce facem ca să păstrăm natura curată?",
+   "nu aruncăm gunoaie",
+   [
+    "aruncăm hârtii în iarbă",
+    "rupem florile",
+    "poluăm apa"
+   ],
+   "Natura curată e frumoasă.",
+   "🌍"
+  ],
+  [
+   "Ce culoare are omulețul care ne spune „stai”?",
+   "roșu",
+   [
+    "verde",
+    "albastru",
+    "alb"
+   ],
+   "Omulețul roșu: stai.",
+   "🔴"
+  ],
+  [
+   "Ce ținem de mână când traversăm cu mama?",
+   "mâna mamei",
+   [
+    "telefonul",
+    "mingea",
+    "ghiozdanul colegului"
+   ],
+   "Ținem adultul de mână.",
+   "🤝"
+  ],
+  [
+   "Unde aruncăm coaja de banană în parc?",
+   "la coș",
+   [
+    "în iarbă",
+    "pe alee",
+    "în fântână"
+   ],
+   "Resturile merg la coș.",
+   "🍌"
+  ],
+  [
+   "Ce facem cu nasul care curge?",
+   "ne suflăm nasul într-un șervețel",
+   [
+    "îl ștergem de mânecă",
+    "nu facem nimic",
+    "îl ștergem de bancă"
+   ],
+   "Folosim șervețelul.",
+   "🤧"
+  ],
+  [
+   "Ce poți vedea în pădure?",
+   "copaci, ciuperci și veverițe",
+   [
+    "semafoare și treceri de pietoni",
+    "autobuze",
+    "magazine"
+   ],
+   "Pădurea e natură.",
+   "🌲"
+  ]
+ ],
+ "normal": [
+  [
+   "Ce întrebare pune copilul ca să afle de ce se oprește la semafor?",
+   "De ce ne oprim?",
+   [
+    "Ce mâncăm?",
+    "Unde e mingea?",
+    "Cine e acolo?"
+   ],
+   "Întrebarea „De ce?” cere motivul.",
+   "❓"
+  ],
+  [
+   "Ordonează pașii la traversare: 1. traversez 2. mă uit în stânga și în dreapta 3. aștept verdele",
+   "3, 2, 1",
+   [
+    "1, 2, 3",
+    "2, 1, 3",
+    "1, 3, 2"
+   ],
+   "Aștept verdele, mă asigur, apoi traversez.",
+   "🔢"
+  ],
+  [
+   "Ce faci dacă semaforul se face verde, dar o mașină nu s-a oprit?",
+   "aștept să se oprească",
+   [
+    "traversez repede",
+    "alerg în fața ei",
+    "strig la șofer"
+   ],
+   "Traversăm doar când e sigur.",
+   "🚗"
+  ],
+  [
+   "Unde e cel mai sigur să traversezi?",
+   "pe trecere, la semaforul verde pentru pietoni",
+   [
+    "printre mașinile parcate, unde e drumul mai scurt",
+    "pe la colț, unde nu e trecere",
+    "pe unde e mai scurt"
+   ],
+   "Trecerea cu semafor e cea mai sigură.",
+   "🚸"
+  ],
+  [
+   "Ce greșeală face Dan? Traversează strada în fugă, pe la mijloc.",
+   "nu traversează pe trecere și aleargă",
+   [
+    "nu face nicio greșeală, pentru că se grăbește",
+    "se uită în stânga",
+    "e cu un adult"
+   ],
+   "Traversăm pe trecere, fără să alergăm.",
+   "🏃"
+  ],
+  [
+   "Ce greșeală face Ana? Se joacă cu mingea lângă stradă.",
+   "e periculos, mingea poate fugi în stradă",
+   [
+    "nu face nicio greșeală",
+    "trebuia să se joace pe trotuar",
+    "trebuia să alerge"
+   ],
+   "Ne jucăm doar pe locul de joacă.",
+   "⚽"
+  ],
+  [
+   "Ce greșeală face Mihai? Aruncă ambalajul în tufiș.",
+   "murdărește natura",
+   [
+    "nu face nicio greșeală",
+    "trebuia să-l arunce în lac",
+    "trebuia să-l îngroape"
+   ],
+   "Gunoiul merge la coș.",
+   "🌿"
+  ],
+  [
+   "Ce greșeală face Ioana? Strănută fără să-și acopere gura.",
+   "împrăștie microbii",
+   [
+    "nu face nicio greșeală",
+    "trebuia să strănute mai tare",
+    "trebuia să râdă"
+   ],
+   "Ne acoperim gura cu cotul.",
+   "🤧"
+  ],
+  [
+   "Ce greșeală face Toma? Mănâncă după ce a mângâiat câinele, fără să se spele.",
+   "nu s-a spălat pe mâini",
+   [
+    "nu face nicio greșeală",
+    "trebuia să mănânce mai repede",
+    "trebuia să mângâie și pisica"
+   ],
+   "După animale, ne spălăm pe mâini.",
+   "🐕"
+  ],
+  [
+   "Mama întreabă: „De ce să ne spălăm pe mâini?” Ce răspunzi?",
+   "Ca să îndepărtăm microbii și să nu ne îmbolnăvim.",
+   [
+    "Ca să fie ude și să miroasă frumos a apă rece de la robinet.",
+    "Pentru că da.",
+    "Ca să miroasă a apă."
+   ],
+   "Săpunul îndepărtează microbii.",
+   "🦠"
+  ],
+  [
+   "Copilul întreabă: „Pot să rup o floare?” Ce răspuns e cel mai potrivit?",
+   "Mai bine o fotografiem, ca s-o vadă și alții.",
+   [
+    "Da, rupe câte vrei și du-le acasă, să le pui în vază.",
+    "Rupe-o și arunc-o.",
+    "Calc-o în picioare."
+   ],
+   "Lăsăm florile în natură.",
+   "📷"
+  ],
+  [
+   "Ce dialog e potrivit în parc?",
+   "– Unde pun ambalajul? – Uite coșul, acolo!",
+   [
+    "– Unde pun ambalajul? – Aruncă-l în iarbă!",
+    "– Unde pun ambalajul? – Lasă-l pe bancă!",
+    "– Unde pun ambalajul? – În lac!"
+   ],
+   "Gunoiul merge la coș.",
+   "🗑️"
+  ],
+  [
+   "Ce dialog e potrivit la semafor?",
+   "– Putem trece? – Nu încă, e roșu.",
+   [
+    "– Putem trece? – Da, fugi pe roșu!",
+    "– Putem trece? – Trecem printre mașini!",
+    "– Putem trece? – Închide ochii și mergi!"
+   ],
+   "La roșu așteptăm.",
+   "🚦"
+  ],
+  [
+   "Te-ai pierdut în magazin. Ce faci?",
+   "rămân pe loc și cer ajutor unei vânzătoare",
+   [
+    "ies singur în stradă și caut mașina părinților",
+    "plec cu un străin",
+    "mă ascund"
+   ],
+   "Cerem ajutor celor care lucrează acolo.",
+   "🏬"
+  ],
+  [
+   "Un străin îți spune: „Vino cu mine, te duc la mama ta!” Ce faci?",
+   "nu plec cu el și cer ajutor unui polițist sau unei vânzătoare",
+   [
+    "plec cu el, pentru că pare foarte drăguț și spune că știe unde e mama",
+    "îi dau mâna",
+    "îi spun adresa"
+   ],
+   "Nu plecăm cu străinii.",
+   "🚫"
+  ],
+  [
+   "Ce informație e bine să știi pe de rost, în caz că te pierzi?",
+   "numele părinților și numărul de telefon al mamei",
+   [
+    "numele tuturor colegilor și ce culoare are mașina vecinului",
+    "parola tabletei",
+    "ce culoare are mașina"
+   ],
+   "Așa te pot ajuta să-ți găsești familia.",
+   "📞"
+  ],
+  [
+   "Ce întrebi un adult ca să afli de ce nu rupem florile?",
+   "De ce nu e bine să rupem florile?",
+   [
+    "Câte flori sunt?",
+    "Ce culoare au?",
+    "Unde e coșul?"
+   ],
+   "„De ce?” cere explicația.",
+   "🌸"
+  ],
+  [
+   "Ce faci când vezi un coleg cu mâinile murdare înainte de masă?",
+   "îi spun: „Hai să ne spălăm pe mâini!”",
+   [
+    "râd de el și le spun și celorlalți colegi",
+    "nu spun nimic",
+    "îi iau mâncarea"
+   ],
+   "Îl ajutăm să-și amintească.",
+   "🧼"
+  ],
+  [
+   "Cât timp ne spălăm pe mâini?",
+   "cât să ne frecăm bine, cu săpun, peste tot",
+   [
+    "o secundă, doar cu apă rece, fără săpun deloc",
+    "deloc",
+    "doar vârful degetelor"
+   ],
+   "Spălăm bine, cu săpun.",
+   "⏱️"
+  ],
+  [
+   "Ce ne spune mama când ieșim pe ploaie?",
+   "Ia-ți umbrela și geaca de ploaie!",
+   [
+    "Ieși în tricou!",
+    "Ia sania!",
+    "Pune-ți costumul de baie!"
+   ],
+   "Ne îmbrăcăm potrivit vremii.",
+   "☔"
+  ],
+  [
+   "Ce facem cu sticla de plastic goală?",
+   "o punem la coșul pentru plastic",
+   [
+    "o aruncăm în râu, să plutească departe",
+    "o lăsăm pe iarbă",
+    "o spargem"
+   ],
+   "Plasticul merge la coșul lui.",
+   "♻️"
+  ],
+  [
+   "Ce facem cu hârtia folosită?",
+   "o punem la coșul pentru hârtie",
+   [
+    "o aruncăm pe jos, în curtea școlii",
+    "o dăm foc",
+    "o lăsăm în parc"
+   ],
+   "Hârtia se reciclează.",
+   "📄"
+  ],
+  [
+   "Ce faci când vezi gunoaie în parc, cu un adult alături?",
+   "le strângem cu mănuși și le punem la coș",
+   [
+    "le lovim cu piciorul",
+    "le aruncăm mai departe",
+    "nu facem nimic niciodată"
+   ],
+   "Putem ajuta, cu grijă și cu un adult.",
+   "🧤"
+  ],
+  [
+   "Ce faci cu animalele din pădure?",
+   "le privesc de departe și nu le hrănesc cu orice",
+   [
+    "le prind și le duc acasă, ca să le am doar ale mele",
+    "le alerg",
+    "le arunc cu pietre"
+   ],
+   "Respectăm animalele sălbatice.",
+   "🦌"
+  ],
+  [
+   "Ce spui unui coleg care vrea să rupă crengile unui copăcel?",
+   "Te rog, nu-l rupe, copacul e viu!",
+   [
+    "Rupe și eu ajut, că sunt crengi destule în copac!",
+    "Nu-mi pasă.",
+    "Fă ce vrei."
+   ],
+   "Copacii trebuie protejați.",
+   "🌱"
+  ],
+  [
+   "Copilul întreabă: „Unde traversăm?” Ce răspunde mama?",
+   "Pe trecerea de pietoni, uite-o acolo.",
+   [
+    "Pe unde vrei, dacă nu vine nicio mașină mare.",
+    "Printre mașini.",
+    "Pe la mijloc."
+   ],
+   "Traversăm pe trecere.",
+   "🚸"
+  ],
+  [
+   "Ce trebuie să ai când mergi cu bicicleta?",
+   "cască",
+   [
+    "umbrelă",
+    "ochelari de înot",
+    "pălărie de paie"
+   ],
+   "Casca ne protejează capul.",
+   "🚲"
+  ],
+  [
+   "Cu ce ne ștergem nasul?",
+   "cu o batistă sau un șervețel",
+   [
+    "cu mâneca de la bluză sau cu mâna",
+    "cu mâna",
+    "cu perdeaua"
+   ],
+   "Folosim șervețelul.",
+   "🤧"
+  ],
+  [
+   "Ce faci după ce folosești un șervețel?",
+   "îl arunc la coș și mă spăl pe mâini",
+   [
+    "îl las pe bancă",
+    "îl pun în buzunarul colegului",
+    "îl arunc pe jos"
+   ],
+   "Șervețelul folosit merge la coș.",
+   "🗑️"
+  ],
+  [
+   "Când e bine să faci baie sau duș?",
+   "seara, după o zi de joacă",
+   [
+    "o dată pe lună",
+    "niciodată",
+    "doar de sărbători"
+   ],
+   "Corpul curat e sănătos.",
+   "🛁"
+  ],
+  [
+   "De ce ne tăiem unghiile?",
+   "ca să nu se adune murdăria sub ele",
+   [
+    "ca să crească mai repede",
+    "ca să zgâriem",
+    "nu le tăiem"
+   ],
+   "Unghiile scurte sunt curate.",
+   "💅"
+  ],
+  [
+   "Ce întrebare îi pui tatălui când vezi un semn de circulație nou?",
+   "Ce înseamnă semnul acesta?",
+   [
+    "Cât costă semnul?",
+    "Pot să-l iau?",
+    "De ce e acolo copacul?"
+   ],
+   "Întrebăm ce înseamnă.",
+   "🪧"
+  ],
+  [
+   "Ce faci dacă un câine necunoscut se apropie de tine în parc?",
+   "stau liniștit și chem un adult",
+   [
+    "îl trag de coadă ca să plece mai repede",
+    "fug și țip",
+    "îi iau osul"
+   ],
+   "Nu atingem câinii necunoscuți.",
+   "🐕"
+  ],
+  [
+   "Pe trecerea de pietoni putem să ne jucăm.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Pe trecere traversăm, nu ne jucăm.",
+   "❌"
+  ],
+  [
+   "Ne uităm în stânga și în dreapta înainte să traversăm.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Așa vedem dacă vin mașini.",
+   "✅"
+  ],
+  [
+   "E bine să bem apă din râu, fără să o fierbem.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Apa din râu poate avea microbi.",
+   "❌"
+  ],
+  [
+   "După ce ne jucăm în parc, ne spălăm pe mâini acasă.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Mâinile curate ne feresc de boli.",
+   "✅"
+  ],
+  [
+   "Ce urare spui cuiva care tușește mult?",
+   "Să te faci bine!",
+   [
+    "Poftă bună!",
+    "La mulți ani!",
+    "Noapte bună!"
+   ],
+   "Urăm sănătate.",
+   "💐"
+  ],
+  [
+   "Ce dialog e potrivit când vezi un coleg trist că s-a murdărit?",
+   "– Nu-i nimic, hainele se spală! – Mulțumesc!",
+   [
+    "– Ha-ha, ești murdar!",
+    "– Pleacă de lângă mine!",
+    "– Ești un porc!"
+   ],
+   "Îl încurajăm.",
+   "👕"
+  ],
+  [
+   "Ce întrebare pui ca să afli unde e coșul de gunoi în parc?",
+   "Vă rog, unde este un coș de gunoi?",
+   [
+    "Unde arunc gunoiul ăsta, că nu mai vreau să-l țin?",
+    "Coșul?",
+    "Dă-mi coșul!"
+   ],
+   "Întrebăm politicos.",
+   "🗑️"
+  ],
+  [
+   "Ce urmează după „Mă spăl pe mâini cu apă și...”?",
+   "săpun",
+   [
+    "nisip",
+    "suc",
+    "lapte"
+   ],
+   "Apă și săpun.",
+   "🧼"
+  ],
+  [
+   "Ce nu e bine să faci pe stradă?",
+   "să mergi cu ochii în telefon",
+   [
+    "să ții adultul de mână",
+    "să mergi pe trotuar",
+    "să te uiți la semafor"
+   ],
+   "Pe stradă suntem atenți.",
+   "📱"
+  ],
+  [
+   "Ce poartă bicicliștii și pietonii seara, ca să fie văzuți?",
+   "haine cu benzi care strălucesc",
+   [
+    "haine negre",
+    "nimic special",
+    "ochelari de soare"
+   ],
+   "Benzile reflectorizante ne fac vizibili.",
+   "🦺"
+  ],
+  [
+   "Ce faci cu prosopul tău?",
+   "îl folosesc doar eu",
+   [
+    "îl împrumut tuturor",
+    "îl las pe jos",
+    "nu-l folosesc"
+   ],
+   "Lucrurile de igienă sunt personale.",
+   "🧺"
+  ],
+  [
+   "Care obiect de igienă NU se împrumută?",
+   "periuța de dinți",
+   [
+    "mingea",
+    "cartea",
+    "creionul colorat"
+   ],
+   "Periuța e doar a ta.",
+   "🪥"
+  ],
+  [
+   "Ce întrebare pui ca să afli dacă poți traversa?",
+   "Mamă, putem trece acum?",
+   [
+    "Unde e mingea?",
+    "Ce e la televizor?",
+    "Cât e ceasul?"
+   ],
+   "Întrebăm adultul.",
+   "🚦"
+  ],
+  [
+   "Ce faci când mergi cu autobuzul?",
+   "stau așezat sau mă țin bine de bară",
+   [
+    "sar prin autobuz și mă aplec pe geam să văd strada",
+    "alerg pe culoar",
+    "mă aplec pe geam"
+   ],
+   "În autobuz stăm liniștiți.",
+   "🚌"
+  ],
+  [
+   "Ce spui șoferului de autobuz când urci?",
+   "Bună ziua!",
+   [
+    "Hei!",
+    "Grăbește-te!",
+    "Nimic, niciodată"
+   ],
+   "Salutăm politicos.",
+   "🚌"
+  ],
+  [
+   "Ce facem cu cutia de suc goală în excursie?",
+   "o păstrăm până la un coș",
+   [
+    "o aruncăm pe fereastra autobuzului",
+    "o lăsăm pe munte",
+    "o aruncăm în râu"
+   ],
+   "Gunoiul merge la coș.",
+   "🧃"
+  ],
+  [
+   "Mama întreabă: „De ce ne îmbrăcăm cu geacă?” Ce răspunzi?",
+   "Pentru că afară e frig.",
+   [
+    "Pentru că e vară.",
+    "Pentru că da.",
+    "Ca să transpirăm."
+   ],
+   "Ne îmbrăcăm după vreme.",
+   "🧥"
+  ],
+  [
+   "Ce faci înainte să mănânci un măr?",
+   "îl spăl",
+   [
+    "îl arunc pe jos",
+    "îl rostogolesc în nisip",
+    "nimic"
+   ],
+   "Fructele se spală înainte.",
+   "🍎"
+  ],
+  [
+   "Ce faci dacă vezi un copac rănit de cineva în parc?",
+   "îi spun unui adult",
+   [
+    "rup și eu o creangă",
+    "mă cațăr pe el",
+    "nu-mi pasă"
+   ],
+   "Adultul poate anunța pe cine trebuie.",
+   "🌳"
+  ],
+  [
+   "Ce înseamnă culoarea galbenă la semaforul pentru mașini?",
+   "atenție, se schimbă culoarea",
+   [
+    "mașinile pot accelera",
+    "pietonii fug",
+    "e voie la joacă"
+   ],
+   "Galben înseamnă atenție.",
+   "🟡"
+  ],
+  [
+   "Copilul întreabă: „De ce ne spălăm pe dinți?” Ce răspunde mama?",
+   "Ca să avem dinți sănătoși, fără carii.",
+   [
+    "Ca să fie albaștri și să strălucească în întuneric.",
+    "Pentru că da.",
+    "Ca să ne doară."
+   ],
+   "Periajul ne apără dinții.",
+   "🦷"
+  ],
+  [
+   "Ce faci când mergi la piscină?",
+   "fac duș înainte și după",
+   [
+    "intru murdar",
+    "nu mă spăl deloc",
+    "împrumut prosopul altora"
+   ],
+   "Dușul ține apa curată.",
+   "🏊"
+  ]
+ ],
+ "greu": [
+  [
+   "Care dialog arată o traversare corectă?",
+   "– E verde? – Da. – Ne uităm în stânga și în dreapta. – Acum trecem!",
+   [
+    "– E roșu? – Da. – Nu contează, hai, fugim repede pe partea cealaltă!",
+    "– Nu e trecere aici. – Nu contează, trecem!",
+    "– Vine o mașină! – Fugim în fața ei!"
+   ],
+   "Așteptăm verdele și ne asigurăm.",
+   "🚸"
+  ],
+  [
+   "Ce răspuns e corect la „De ce traversăm doar pe trecere?”",
+   "Pentru că acolo șoferii știu că trec pietoni și opresc.",
+   [
+    "Pentru că dungile albe sunt mai frumoase decât asfaltul.",
+    "Pentru că are dungi.",
+    "Pentru că acolo e soare."
+   ],
+   "Trecerea e locul sigur pentru pietoni.",
+   "🦓"
+  ],
+  [
+   "Ce răspuns e corect la „De ce ne acoperim gura când strănutăm?”",
+   "Ca să nu împrăștiem microbii la ceilalți.",
+   [
+    "Ca să nu ne vadă nimeni că am strănutat tare.",
+    "Ca să fie mai tare strănutul.",
+    "Pentru că e frig."
+   ],
+   "Microbii zboară prin strănut.",
+   "🦠"
+  ],
+  [
+   "Ce răspuns e corect la „De ce nu aruncăm gunoaie în natură?”",
+   "Pentru că murdăresc natura și fac rău animalelor.",
+   [
+    "Pentru că nu e voie doar duminica.",
+    "Pentru că se văd.",
+    "Pentru că sunt grele."
+   ],
+   "Gunoaiele fac rău naturii.",
+   "🐦"
+  ],
+  [
+   "De ce strănutăm în cot și nu în palmă?",
+   "ca să nu ducem microbii pe mâini, la tot ce atingem",
+   [
+    "pentru că palma e mai mică și nu acoperă bine nasul",
+    "pentru că cotul e mai cald",
+    "nu contează"
+   ],
+   "Cu mâinile atingem multe lucruri.",
+   "💪"
+  ],
+  [
+   "Ce faci dacă semaforul pentru pietoni începe să clipească verde când ești pe trotuar?",
+   "aștept următorul verde",
+   [
+    "fug să prind verdele",
+    "trec în fugă",
+    "mă opresc în mijloc"
+   ],
+   "Nu începem traversarea dacă se schimbă.",
+   "⏳"
+  ],
+  [
+   "Unde NU e bine să traversezi, chiar dacă e mai aproape?",
+   "prin spatele unui autobuz oprit",
+   [
+    "pe trecerea de pietoni",
+    "la semaforul verde",
+    "cu un adult, pe trecere"
+   ],
+   "Șoferii nu te văd din spatele autobuzului.",
+   "🚌"
+  ],
+  [
+   "Care e ordinea bună când te speli pe mâini?",
+   "apă, săpun, frec bine, clătesc, mă șterg",
+   [
+    "mă șterg, săpun, apă, apoi mă clătesc la sfârșit",
+    "săpun, mă șterg, apă",
+    "clătesc, săpun, plec"
+   ],
+   "Pașii spălatului pe mâini.",
+   "🔢"
+  ],
+  [
+   "Care e ordinea bună după o plimbare în pădure?",
+   "ajung acasă, mă spăl pe mâini, apoi mănânc",
+   [
+    "mănânc, apoi mă spăl pe mâini, apoi mă culc",
+    "mă culc murdar",
+    "mănânc fără să mă spăl"
+   ],
+   "Întâi mâinile curate.",
+   "🔢"
+  ],
+  [
+   "Ce faci dacă ți se dezleagă șiretul pe trecerea de pietoni?",
+   "termin traversarea și îl leg pe trotuar",
+   [
+    "mă opresc în mijloc să-l leg",
+    "mă întorc înapoi alergând",
+    "mă așez pe trecere"
+   ],
+   "Nu ne oprim pe trecere.",
+   "👟"
+  ],
+  [
+   "Ce informație e bine să-i spui polițistului dacă te-ai pierdut?",
+   "numele meu și al părinților și numărul mamei",
+   [
+    "doar culoarea hainelor mele și numele cățelului",
+    "nimic",
+    "numele cățelului"
+   ],
+   "Așa te poate ajuta.",
+   "👮"
+  ],
+  [
+   "Cui NU îi ceri ajutor când te-ai pierdut?",
+   "unui străin care te cheamă în mașina lui",
+   [
+    "unui polițist",
+    "unei vânzătoare dintr-un magazin",
+    "unei mame cu copii, într-un loc cu oameni"
+   ],
+   "Nu urcăm în mașini cu străini.",
+   "🚗"
+  ],
+  [
+   "Ce întrebare pui ca să afli dacă e voie să hrănești rățuștele din parc?",
+   "Avem voie să le dăm mâncare rățuștelor?",
+   [
+    "Câte rațe sunt pe lac și ce culoare au penele lor?",
+    "Ce culoare au?",
+    "Unde e banca?"
+   ],
+   "Întrebăm înainte să facem.",
+   "🦆"
+  ],
+  [
+   "De ce nu e bine să hrănim rățuștele cu pâine?",
+   "pâinea le poate face rău",
+   [
+    "le place prea mult",
+    "le face prea vesele",
+    "nu e niciun motiv"
+   ],
+   "Pâinea nu e hrana lor potrivită.",
+   "🍞"
+  ],
+  [
+   "Care e cel mai potrivit dialog când un coleg aruncă hârtii în curtea școlii?",
+   "– Te rog, pune hârtia la coș, curtea e a tuturor. – Ai dreptate!",
+   [
+    "– Aruncă și tu hârtia acolo, că oricum mătură cineva mâine dimineață! – Bine!",
+    "– Nu e treaba mea.",
+    "– Ha-ha!"
+   ],
+   "Îl rugăm frumos.",
+   "🏫"
+  ],
+  [
+   "Ce faci cu bateriile vechi?",
+   "le duc la un loc special de colectare",
+   [
+    "le arunc în iarbă sau le îngrop în grădina din spate",
+    "le pun în râu",
+    "le îngrop"
+   ],
+   "Bateriile se colectează separat.",
+   "🔋"
+  ],
+  [
+   "Ce ai pune în ghiozdan pentru o excursie în natură, ca să ai grijă de igienă?",
+   "șervețele și un sac pentru gunoi",
+   [
+    "jucării de plastic de aruncat",
+    "nimic",
+    "o tabletă"
+   ],
+   "Ne pregătim să lăsăm natura curată.",
+   "🎒"
+  ],
+  [
+   "Care e un dialog potrivit despre igiena dinților?",
+   "– Te-ai spălat pe dinți? – Da, dimineața și acum, seara.",
+   [
+    "– Te-ai spălat pe dinți? – Nu, niciodată, nu-mi place deloc pasta!",
+    "– Te-ai spălat? – Doar de ziua mea.",
+    "– Dinții? – Ce dinți?"
+   ],
+   "Ne spălăm dimineața și seara.",
+   "🪥"
+  ],
+  [
+   "Ce faci dacă vezi un pui de pasăre căzut din cuib?",
+   "chem un adult să mă ajute",
+   [
+    "îl iau acasă singur",
+    "îl alerg",
+    "îl ating și plec"
+   ],
+   "Adultul știe ce trebuie făcut.",
+   "🐣"
+  ],
+  [
+   "Ce lucru e periculos lângă un lac?",
+   "să mă apropii de apă fără un adult",
+   [
+    "să privesc rațele de pe mal cu un adult",
+    "să stau pe bancă",
+    "să ascult păsările"
+   ],
+   "Lângă apă stăm cu un adult.",
+   "🌊"
+  ],
+  [
+   "Ce înseamnă să fii pieton?",
+   "să mergi pe jos",
+   [
+    "să conduci o mașină",
+    "să zbori cu avionul",
+    "să mergi cu trenul"
+   ],
+   "Pietonul merge pe jos.",
+   "🚶"
+  ],
+  [
+   "Ce face un pieton atent?",
+   "merge pe trotuar și traversează pe trecere",
+   [
+    "se joacă pe carosabil și traversează pe roșu în fugă",
+    "traversează pe roșu",
+    "aleargă printre mașini"
+   ],
+   "Pietonul atent respectă regulile.",
+   "✅"
+  ],
+  [
+   "Care propoziție este o regulă de igienă?",
+   "Ne spălăm pe mâini înainte de masă.",
+   [
+    "Traversăm pe verde, după ce ne uităm bine.",
+    "Nu rupem florile.",
+    "Mergem cu un adult."
+   ],
+   "Spălatul ține de igienă.",
+   "🧼"
+  ],
+  [
+   "Care propoziție este o regulă de circulație?",
+   "Traversăm doar pe trecerea de pietoni.",
+   [
+    "Ne spălăm pe dinți dimineața și seara, cu pastă.",
+    "Nu aruncăm gunoaie.",
+    "Strănutăm în cot."
+   ],
+   "Trecerea de pietoni ține de circulație.",
+   "🚦"
+  ],
+  [
+   "Care propoziție este o regulă pentru natură?",
+   "Nu rupem crengile copacilor.",
+   [
+    "Traversăm pe verde.",
+    "Ne spălăm pe mâini.",
+    "Strănutăm în cot."
+   ],
+   "Copacii fac parte din natură.",
+   "🌳"
+  ],
+  [
+   "Ce faci dacă e ceață sau întuneric și mergi pe stradă cu mama?",
+   "port haine deschise la culoare sau cu benzi care strălucesc",
+   [
+    "port haine negre și merg singur în față, repede, pe marginea drumului",
+    "merg singur în față",
+    "alerg"
+   ],
+   "Așa șoferii ne văd.",
+   "🌫️"
+  ],
+  [
+   "Mama întreabă: „Ai pus ambalajul în rucsac?” Ce răspuns arată grijă pentru natură?",
+   "Da, până găsim un coș, ca să nu murdărim.",
+   [
+    "Nu, l-am aruncat după copac.",
+    "L-am dat vântului.",
+    "L-am lăsat pe bancă."
+   ],
+   "Păstrăm gunoiul până la coș.",
+   "🎒"
+  ],
+  [
+   "Ce faci dacă un coleg strănută peste masa ta?",
+   "îi spun „Sănătate!” și îi amintesc politicos să folosească cotul",
+   [
+    "țip la el și îi spun că e murdar și să nu mai stea niciodată lângă mine",
+    "îl împing",
+    "nu mai vorbesc cu el"
+   ],
+   "Răspundem cu blândețe.",
+   "🤧"
+  ],
+  [
+   "De ce nu bem din aceeași sticlă cu alți copii?",
+   "ca să nu ne dăm microbi unii altora",
+   [
+    "pentru că sticla e prea plină și se varsă apa pe jos",
+    "pentru că e grea",
+    "nu e niciun motiv"
+   ],
+   "Microbii trec de la unul la altul.",
+   "🧃"
+  ],
+  [
+   "Care este un lucru pe care îl faci singur, în fiecare dimineață?",
+   "mă spăl pe față și pe dinți",
+   [
+    "mă spăl pe dinți o dată pe lună",
+    "nu mă spăl deloc",
+    "mă spăl doar dacă vine cineva"
+   ],
+   "Igiena de dimineață.",
+   "🌅"
+  ],
+  [
+   "Ce urmează după ce ai mângâiat o pisică în curte?",
+   "mă spăl pe mâini",
+   [
+    "mă frec la ochi",
+    "mănânc o prăjitură",
+    "îmi pun degetele în gură"
+   ],
+   "După animale, ne spălăm.",
+   "🐈"
+  ],
+  [
+   "Ce întrebare are răspunsul „Pentru că semaforul e roșu”?",
+   "De ce ne oprim?",
+   [
+    "Unde traversăm?",
+    "Când mâncăm?",
+    "Cine vine?"
+   ],
+   "Răspunsul spune motivul opririi.",
+   "🚦"
+  ],
+  [
+   "Ce întrebare are răspunsul „Cu cotul sau cu un șervețel”?",
+   "Cu ce ne acoperim gura când strănutăm?",
+   [
+    "Cu ce ne spălăm pe mâini?",
+    "Pe unde traversăm?",
+    "Ce mâncăm?"
+   ],
+   "Răspunsul spune cu ce ne acoperim.",
+   "🤧"
+  ],
+  [
+   "Ce întrebare are răspunsul „Pe trecerea de pietoni”?",
+   "Unde traversăm strada?",
+   [
+    "Când traversăm?",
+    "De ce ne oprim?",
+    "Cu cine mergem?"
+   ],
+   "Răspunsul spune locul.",
+   "🚸"
+  ],
+  [
+   "Ce întrebare are răspunsul „Cu un adult”?",
+   "Cu cine mergem pe stradă?",
+   [
+    "Unde traversăm?",
+    "Când ne spălăm?",
+    "Ce facem cu gunoiul?"
+   ],
+   "Răspunsul spune persoana.",
+   "👨‍👧"
+  ],
+  [
+   "Pe drumul spre școală e o trecere fără semafor. Ce faci?",
+   "mă opresc, mă uit în stânga și în dreapta și trec doar când nu vine nicio mașină",
+   [
+    "trec în fugă, fără să mă uit deloc, ca să ajung mai repede la școală, că am întârziat",
+    "trec cu ochii închiși",
+    "trec cu căștile în urechi"
+   ],
+   "Ne asigurăm cu atenție.",
+   "👀"
+  ],
+  [
+   "Dacă semaforul e verde, nu mai e nevoie să ne uităm după mașini.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Ne uităm mereu, pentru siguranță.",
+   "❌"
+  ],
+  [
+   "Animalele din pădure nu trebuie hrănite cu dulciuri.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Dulciurile le fac rău.",
+   "✅"
+  ],
+  [
+   "Putem folosi periuța de dinți a fratelui.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Periuța e personală.",
+   "❌"
+  ],
+  [
+   "Polițistul ne poate ajuta dacă ne-am pierdut.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Polițistul ajută copiii.",
+   "✅"
+  ],
+  [
+   "Care dintre aceste lucruri ține de igiena personală?",
+   "să-mi tai unghiile",
+   [
+    "să traversez pe verde",
+    "să nu rup flori",
+    "să merg pe trotuar"
+   ],
+   "Unghiile curate țin de igienă.",
+   "💅"
+  ],
+  [
+   "Ce sfat îi dai unui prieten care vrea să culeagă ciuperci din pădure și să le mănânce?",
+   "Nu le culege singur, unele sunt otrăvitoare!",
+   [
+    "Mănâncă-le pe toate, sunt bune și gustoase oricare!",
+    "Ia-le pe cele mai colorate!",
+    "Gustă-le pe loc!"
+   ],
+   "Ciupercile pot fi periculoase.",
+   "🍄"
+  ],
+  [
+   "Ce faci la plecarea dintr-un loc de picnic?",
+   "strângem tot gunoiul și lăsăm locul curat",
+   [
+    "lăsăm resturile pentru animale",
+    "plecăm repede",
+    "ardem gunoaiele"
+   ],
+   "Lăsăm locul cum l-am găsit.",
+   "🧺"
+  ],
+  [
+   "Care dialog este potrivit cu un vânzător, când te-ai pierdut?",
+   "– Bună ziua! Vă rog, m-am pierdut de mama. – Stai aici, o chemăm!",
+   [
+    "– Hei, unde e mama? Dă-mi repede telefonul tău, că trebuie s-o sun acum!",
+    "– Dă-mi telefonul!",
+    "– Nu mă ajuți? Atunci plec!"
+   ],
+   "Salutăm și cerem politicos ajutor.",
+   "🏪"
+  ],
+  [
+   "Ce faci dacă ai făcut mâinile pline de vopsea la ora de desen?",
+   "mă spăl cu apă și săpun înainte de pauza de masă",
+   [
+    "mă șterg pe bancă și mănânc așa, cu mâinile pline de vopsea",
+    "mănânc așa",
+    "le șterg de colegi"
+   ],
+   "Înainte de masă, mâini curate.",
+   "🎨"
+  ],
+  [
+   "Care obicei e sănătos?",
+   "să ieșim zilnic la aer în parc",
+   [
+    "să stăm toată ziua în casă",
+    "să nu ne spălăm",
+    "să mâncăm doar dulciuri"
+   ],
+   "Aerul curat ne face bine.",
+   "🌳"
+  ],
+  [
+   "De ce nu traversăm strada vorbind la telefon?",
+   "pentru că nu suntem atenți la mașini",
+   [
+    "pentru că telefonul se strică",
+    "pentru că e interzis doar duminica",
+    "nu e niciun motiv"
+   ],
+   "Pe stradă suntem atenți.",
+   "📱"
+  ],
+  [
+   "Ce poți răspunde la „De ce mergem pe trotuar?”",
+   "Pentru că trotuarul e pentru pietoni, iar strada pentru mașini.",
+   [
+    "Pentru că trotuarul e mai frumos și mai lat decât strada noastră.",
+    "Pentru că e mai lat.",
+    "Pentru că acolo e soare."
+   ],
+   "Fiecare are locul lui.",
+   "🚶"
+  ],
+  [
+   "Ce lipsește din dialog? „– Pot să mângâi câinele? – ___ – Bine, întreb stăpânul.”",
+   "Întreabă întâi stăpânul dacă e voie.",
+   [
+    "Da, trage-l de coadă!",
+    "Fugi după el!",
+    "Nu, niciodată nimic."
+   ],
+   "Întrebăm stăpânul înainte.",
+   "🐕"
+  ],
+  [
+   "Ce lipsește din dialog? „– Mi-e foame. – ___ – Da, merg la chiuvetă.”",
+   "Te-ai spălat pe mâini?",
+   [
+    "Ce vrei să mănânci?",
+    "Ai teme?",
+    "Unde e mingea?"
+   ],
+   "Ne spălăm pe mâini înainte de masă.",
+   "🍽️"
+  ],
+  [
+   "Ce lipsește din dialog? „– ___ – Pentru că sunt pline de microbi după joacă.”",
+   "De ce să ne spălăm pe mâini?",
+   [
+    "Unde mergem azi după ce ne jucăm?",
+    "Cine vine?",
+    "Când mâncăm?"
+   ],
+   "Răspunsul explică de ce ne spălăm.",
+   "🦠"
+  ],
+  [
+   "Ce faci dacă te plimbi cu bunica și ea vrea să traverseze pe roșu, grăbită?",
+   "îi spun politicos: „Bunico, hai să așteptăm verdele!”",
+   [
+    "trec singur înainte și o las pe ea să vină când se face verde",
+    "fug pe roșu cu ea",
+    "tac"
+   ],
+   "Amintim regula, politicos.",
+   "🚦"
+  ],
+  [
+   "Ce faci cu un medicament găsit pe jos în parc?",
+   "nu îl ating și îi spun unui adult",
+   [
+    "îl iau și îl gust, să văd dacă e dulce",
+    "îl dau colegului",
+    "îl duc acasă"
+   ],
+   "Medicamentele găsite sunt periculoase.",
+   "💊"
+  ],
+  [
+   "Ce faci cu o seringă sau un ciob găsit pe locul de joacă?",
+   "nu le ating și chem un adult",
+   [
+    "le iau în mână și le arunc la coș",
+    "mă joc cu ele",
+    "le arunc în tobogan"
+   ],
+   "Lucrurile ascuțite sunt periculoase.",
+   "⚠️"
+  ],
+  [
+   "Care este un obicei care ajută și natura, și pe noi?",
+   "să mergem pe jos sau cu bicicleta pe distanțe scurte",
+   [
+    "să lăsăm apa să curgă și lumina aprinsă toată ziua în casă",
+    "să aruncăm hârtii pe drum",
+    "să rupem flori"
+   ],
+   "Mersul pe jos e sănătos și nu poluează.",
+   "🚲"
+  ]
+ ]
+}

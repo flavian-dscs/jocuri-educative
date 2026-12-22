@@ -1,0 +1,1837 @@
+{
+ "id": "3-muzica-notele",
+ "titlu": "Notele muzicale: cântecul notelor",
+ "clasa": 3,
+ "materie": "muzica",
+ "usor": [
+  [
+   "Câte nume diferite au notele muzicale?",
+   "șapte",
+   [
+    "opt",
+    "cinci",
+    "zece"
+   ],
+   "Do, re, mi, fa, sol, la, si: șapte nume.",
+   "🎼"
+  ],
+  [
+   "Care este prima notă, cea mai de jos, de pe scara notelor?",
+   "do",
+   [
+    "re",
+    "si",
+    "la"
+   ],
+   "Scara începe cu do.",
+   "🪜"
+  ],
+  [
+   "Care este ultima notă cu nume nou de pe scară, înainte de do de sus?",
+   "si",
+   [
+    "la",
+    "sol",
+    "re"
+   ],
+   "După si vine iar do, mai sus.",
+   "🪜"
+  ],
+  [
+   "Cum se numesc sunetele muzicale cu nume ca do, re, mi?",
+   "note muzicale",
+   [
+    "strofe muzicale",
+    "refrene",
+    "instrumente"
+   ],
+   "Do, re, mi… sunt note muzicale.",
+   "🎶"
+  ],
+  [
+   "Care dintre acestea este o notă muzicală?",
+   "sol",
+   [
+    "lu",
+    "ta",
+    "ra"
+   ],
+   "Notele: do, re, mi, fa, sol, la, si.",
+   "🎵"
+  ],
+  [
+   "Care dintre acestea NU este o notă muzicală?",
+   "ro",
+   [
+    "re",
+    "mi",
+    "la"
+   ],
+   "„Ro” nu este numele unei note.",
+   "🎵"
+  ],
+  [
+   "Care dintre acestea NU este o notă muzicală?",
+   "da",
+   [
+    "do",
+    "fa",
+    "si"
+   ],
+   "Nota se numește do, nu da.",
+   "🎵"
+  ],
+  [
+   "Notele stau în ordine, ca…",
+   "treptele unei scări",
+   [
+    "frunzele într-un copac",
+    "pietrele într-un râu",
+    "mașinile în parcare"
+   ],
+   "Fiecare notă urcă o treaptă.",
+   "🪜"
+  ],
+  [
+   "După si, când urcăm, vine…",
+   "do de sus",
+   [
+    "la",
+    "re",
+    "sol"
+   ],
+   "Scara continuă cu do, dar mai sus.",
+   "🪜"
+  ],
+  [
+   "Do de sus este, față de do de jos…",
+   "aceeași notă, mai înaltă",
+   [
+    "o notă nouă, cu alt nume",
+    "aceeași notă, mai joasă",
+    "o notă mai scurtă"
+   ],
+   "Are același nume, dar sună mai sus.",
+   "⬆️"
+  ],
+  [
+   "Scara de la do la do de sus se numește…",
+   "gama Do",
+   [
+    "gama Sol",
+    "portativul",
+    "refrenul"
+   ],
+   "Do, re, mi, fa, sol, la, si, do: gama Do.",
+   "🎼"
+  ],
+  [
+   "Câte trepte are gama Do, de la do la do de sus?",
+   "opt",
+   [
+    "șapte",
+    "cinci",
+    "zece"
+   ],
+   "Șapte nume, plus do de sus: opt trepte.",
+   "🪜"
+  ],
+  [
+   "Când urcăm pe scara notelor, vocea noastră…",
+   "urcă",
+   [
+    "coboară",
+    "tace",
+    "rămâne pe loc"
+   ],
+   "Notele urcă, iar vocea urcă odată cu ele.",
+   "🎤"
+  ],
+  [
+   "Când coborâm pe scara notelor, vocea noastră…",
+   "coboară",
+   [
+    "urcă",
+    "tace",
+    "se oprește"
+   ],
+   "La coborâre vocea coboară.",
+   "🎤"
+  ],
+  [
+   "Cântăm notele și cu mâna. Unde ținem mâna la do de jos?",
+   "jos, lângă genunchi",
+   [
+    "deasupra capului",
+    "pe umăr",
+    "la spate"
+   ],
+   "La do mâna stă jos.",
+   "✋"
+  ],
+  [
+   "Unde ajunge mâna la do de sus?",
+   "deasupra capului",
+   [
+    "lângă genunchi",
+    "pe bancă",
+    "la spate"
+   ],
+   "Mâna urcă odată cu notele.",
+   "🙋"
+  ],
+  [
+   "Cine a dat nume notelor, acum aproape o mie de ani?",
+   "un călugăr italian",
+   [
+    "un pianist român",
+    "un copil francez",
+    "un rege englez"
+   ],
+   "Guido din Arezzo, călugăr italian.",
+   "📜"
+  ],
+  [
+   "Cum se numea călugărul care a dat nume notelor?",
+   "Guido din Arezzo",
+   [
+    "Mozart din Salzburg",
+    "Vivaldi din Veneția",
+    "Grieg din Norvegia"
+   ],
+   "Guido din Arezzo a ales numele notelor.",
+   "📜"
+  ],
+  [
+   "Pe pian, clapele negre sunt în grupe de câte…",
+   "două și trei",
+   [
+    "una și patru",
+    "cinci și șase",
+    "patru și patru"
+   ],
+   "Grupe de 2 și de 3 clape negre.",
+   "🎹"
+  ],
+  [
+   "Pe pian, nota do este o clapă…",
+   "albă",
+   [
+    "neagră",
+    "roșie",
+    "galbenă"
+   ],
+   "Do este clapa albă din stânga celor două clape negre.",
+   "🎹"
+  ],
+  [
+   "Pe pian, spre dreapta, sunetele…",
+   "urcă",
+   [
+    "coboară",
+    "rămân la fel",
+    "tac"
+   ],
+   "Spre dreapta urcăm, spre stânga coborâm.",
+   "🎹"
+  ],
+  [
+   "Adevărat sau fals? După si vine iar do, dar mai sus.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Acesta este do de sus.",
+   "🪜"
+  ],
+  [
+   "Adevărat sau fals? Notele muzicale au zece nume diferite.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Au șapte nume.",
+   "🎼"
+  ],
+  [
+   "Care notă se cântă cu cel mai înalt sunet din gama Do?",
+   "do de sus",
+   [
+    "do de jos",
+    "sol",
+    "mi"
+   ],
+   "Do de sus este ultima treaptă, cea mai înaltă.",
+   "⬆️"
+  ],
+  [
+   "Care notă se cântă cu cel mai jos sunet din gama Do?",
+   "do de jos",
+   [
+    "do de sus",
+    "si",
+    "la"
+   ],
+   "Do de jos este prima treaptă.",
+   "⬇️"
+  ],
+  [
+   "Ce notă este la mijlocul scării, după fa?",
+   "sol",
+   [
+    "do",
+    "re",
+    "si"
+   ],
+   "Do, re, mi, fa, sol.",
+   "🎵"
+  ],
+  [
+   "Ce notă vine imediat după do?",
+   "re",
+   [
+    "mi",
+    "si",
+    "fa"
+   ],
+   "Do, re, mi…",
+   "🎵"
+  ],
+  [
+   "Ce notă vine imediat după la, când urcăm?",
+   "si",
+   [
+    "sol",
+    "do",
+    "fa"
+   ],
+   "Sol, la, si.",
+   "🎵"
+  ],
+  [
+   "Care este a doua notă a scării?",
+   "re",
+   [
+    "mi",
+    "do",
+    "fa"
+   ],
+   "Do (1), re (2).",
+   "🎵"
+  ],
+  [
+   "Ce notă auzi la începutul cuvântului „soldat”?",
+   "sol",
+   [
+    "si",
+    "la",
+    "do"
+   ],
+   "Sol-dat începe cu „sol”.",
+   "💂"
+  ],
+  [
+   "Ce notă auzi în cuvântul „lalea”?",
+   "la",
+   [
+    "re",
+    "mi",
+    "fa"
+   ],
+   "La-lea începe cu „la”.",
+   "🌷"
+  ],
+  [
+   "Ce notă auzi la începutul cuvântului „milă”?",
+   "mi",
+   [
+    "la",
+    "fa",
+    "do"
+   ],
+   "Mi-lă începe cu „mi”.",
+   "💗"
+  ],
+  [
+   "Ce notă auzi la începutul cuvântului „familie”?",
+   "fa",
+   [
+    "sol",
+    "si",
+    "re"
+   ],
+   "Fa-mi-li-e începe cu „fa”.",
+   "👨‍👩‍👧"
+  ],
+  [
+   "Ce notă auzi la începutul cuvântului „dovleac”?",
+   "do",
+   [
+    "re",
+    "mi",
+    "la"
+   ],
+   "Do-vleac începe cu „do”.",
+   "🎃"
+  ],
+  [
+   "Urcăm pe scara notelor. Ce notă vine după do?",
+   "re",
+   [
+    "fa",
+    "sol",
+    "mi"
+   ],
+   "Urcăm treaptă cu treaptă: do, apoi re.",
+   "🎼"
+  ],
+  [
+   "Urcăm pe scara notelor. Ce notă vine după re?",
+   "mi",
+   [
+    "do",
+    "fa",
+    "sol"
+   ],
+   "Urcăm treaptă cu treaptă: re, apoi mi.",
+   "🎼"
+  ],
+  [
+   "Urcăm pe scara notelor. Ce notă vine după mi?",
+   "fa",
+   [
+    "la",
+    "sol",
+    "re"
+   ],
+   "Urcăm treaptă cu treaptă: mi, apoi fa.",
+   "🎼"
+  ],
+  [
+   "Urcăm pe scara notelor. Ce notă vine după fa?",
+   "sol",
+   [
+    "la",
+    "si",
+    "mi"
+   ],
+   "Urcăm treaptă cu treaptă: fa, apoi sol.",
+   "🎼"
+  ],
+  [
+   "Urcăm pe scara notelor. Ce notă vine după sol?",
+   "la",
+   [
+    "si",
+    "do de sus",
+    "fa"
+   ],
+   "Urcăm treaptă cu treaptă: sol, apoi la.",
+   "🎼"
+  ],
+  [
+   "Urcăm pe scara notelor. Ce notă vine după la?",
+   "si",
+   [
+    "sol",
+    "do de sus",
+    "fa"
+   ],
+   "Urcăm treaptă cu treaptă: la, apoi si.",
+   "🎼"
+  ],
+  [
+   "Urcăm pe scara notelor. Ce notă vine după si?",
+   "do de sus",
+   [
+    "fa",
+    "la",
+    "sol"
+   ],
+   "Urcăm treaptă cu treaptă: si, apoi do de sus.",
+   "🎼"
+  ],
+  [
+   "Urcăm pe scara notelor. Ce notă vine înainte de re?",
+   "do",
+   [
+    "fa",
+    "sol",
+    "mi"
+   ],
+   "În ordine: do, re.",
+   "🎼"
+  ],
+  [
+   "Urcăm pe scara notelor. Ce notă vine înainte de mi?",
+   "re",
+   [
+    "do",
+    "sol",
+    "fa"
+   ],
+   "În ordine: re, mi.",
+   "🎼"
+  ],
+  [
+   "Urcăm pe scara notelor. Ce notă vine înainte de fa?",
+   "mi",
+   [
+    "sol",
+    "re",
+    "la"
+   ],
+   "În ordine: mi, fa.",
+   "🎼"
+  ],
+  [
+   "Urcăm pe scara notelor. Ce notă vine înainte de sol?",
+   "fa",
+   [
+    "si",
+    "mi",
+    "la"
+   ],
+   "În ordine: fa, sol.",
+   "🎼"
+  ],
+  [
+   "Urcăm pe scara notelor. Ce notă vine înainte de la?",
+   "sol",
+   [
+    "fa",
+    "si",
+    "do de sus"
+   ],
+   "În ordine: sol, la.",
+   "🎼"
+  ],
+  [
+   "Urcăm pe scara notelor. Ce notă vine înainte de si?",
+   "la",
+   [
+    "fa",
+    "sol",
+    "do de sus"
+   ],
+   "În ordine: la, si.",
+   "🎼"
+  ],
+  [
+   "Urcăm pe scara notelor. Ce notă vine înainte de do de sus?",
+   "si",
+   [
+    "fa",
+    "la",
+    "sol"
+   ],
+   "În ordine: si, do de sus.",
+   "🎼"
+  ],
+  [
+   "Care este nota prima din gama Do, numărând de la do de jos?",
+   "do",
+   [
+    "mi",
+    "fa",
+    "re"
+   ],
+   "Numărăm: do.",
+   "🔢"
+  ],
+  [
+   "Care este nota a doua din gama Do, numărând de la do de jos?",
+   "re",
+   [
+    "do",
+    "mi",
+    "fa"
+   ],
+   "Numărăm: do, re.",
+   "🔢"
+  ],
+  [
+   "Care este nota a treia din gama Do, numărând de la do de jos?",
+   "mi",
+   [
+    "re",
+    "sol",
+    "fa"
+   ],
+   "Numărăm: do, re, mi.",
+   "🔢"
+  ],
+  [
+   "Care este nota a patra din gama Do, numărând de la do de jos?",
+   "fa",
+   [
+    "la",
+    "mi",
+    "sol"
+   ],
+   "Numărăm: do, re, mi, fa.",
+   "🔢"
+  ],
+  [
+   "Care este nota a cincea din gama Do, numărând de la do de jos?",
+   "sol",
+   [
+    "si",
+    "la",
+    "fa"
+   ],
+   "Numărăm: do, re, mi, fa, sol.",
+   "🔢"
+  ],
+  [
+   "Care este nota a șasea din gama Do, numărând de la do de jos?",
+   "la",
+   [
+    "si",
+    "sol",
+    "do de sus"
+   ],
+   "Numărăm: do, re, mi, fa, sol, la.",
+   "🔢"
+  ],
+  [
+   "Care este nota a șaptea din gama Do, numărând de la do de jos?",
+   "si",
+   [
+    "la",
+    "sol",
+    "do de sus"
+   ],
+   "Numărăm: do, re, mi, fa, sol, la, si.",
+   "🔢"
+  ],
+  [
+   "Care este nota a opta din gama Do, numărând de la do de jos?",
+   "do de sus",
+   [
+    "la",
+    "sol",
+    "si"
+   ],
+   "Numărăm: do, re, mi, fa, sol, la, si, do de sus.",
+   "🔢"
+  ]
+ ],
+ "normal": [
+  [
+   "Prima strofă din „Cântecul notelor”: „Do, re, mi, fa, sol, la, si, do…”. Ce face melodia?",
+   "urcă pe scară",
+   [
+    "coboară pe scară",
+    "stă pe loc",
+    "sare înapoi"
+   ],
+   "Notele sunt citite de jos în sus.",
+   "🪜"
+  ],
+  [
+   "A doua strofă: „Do, si, la, sol, fa, mi, re, do…”. Ce face melodia?",
+   "coboară pe scară",
+   [
+    "urcă pe scară",
+    "stă pe loc",
+    "se repetă la fel"
+   ],
+   "Notele sunt citite de sus în jos.",
+   "🪜"
+  ],
+  [
+   "Cum se termină prima strofă din „Cântecul notelor”?",
+   "„scara sună, urcă sus!”",
+   [
+    "„am coborât și am ajuns!”",
+    "„hai, copii, la cules!”",
+    "„nani, nani, puiul mamei”"
+   ],
+   "Prima strofă urcă pe scară.",
+   "🎶"
+  ],
+  [
+   "Cum se termină a doua strofă din „Cântecul notelor”?",
+   "„am coborât și am ajuns!”",
+   [
+    "„scara sună, urcă sus!”",
+    "„raza soarelui, floarea soarelui”",
+    "„aho, aho, copii și frați”"
+   ],
+   "A doua strofă coboară.",
+   "🎶"
+  ],
+  [
+   "Care șir urcă pe scara notelor?",
+   "do, re, mi, fa",
+   [
+    "fa, mi, re, do",
+    "do, mi, re, fa",
+    "mi, re, do, fa"
+   ],
+   "Fiecare notă e cu o treaptă mai sus.",
+   "⬆️"
+  ],
+  [
+   "Care șir coboară pe scara notelor?",
+   "la, sol, fa, mi",
+   [
+    "mi, fa, sol, la",
+    "la, fa, sol, mi",
+    "sol, la, fa, mi"
+   ],
+   "Fiecare notă e cu o treaptă mai jos.",
+   "⬇️"
+  ],
+  [
+   "Care șir este scris corect, urcând?",
+   "sol, la, si, do",
+   [
+    "sol, si, la, do",
+    "la, sol, si, do",
+    "sol, la, do, si"
+   ],
+   "După sol: la, si, apoi do de sus.",
+   "⬆️"
+  ],
+  [
+   "Care șir este scris corect, coborând?",
+   "do, si, la, sol",
+   [
+    "do, la, si, sol",
+    "si, do, la, sol",
+    "do, si, sol, la"
+   ],
+   "Coborâm de la do de sus: si, la, sol.",
+   "⬇️"
+  ],
+  [
+   "Ce notă este mai înaltă: mi sau sol?",
+   "sol",
+   [
+    "mi",
+    "sunt la fel de înalte",
+    "nu se poate ști"
+   ],
+   "Sol este mai sus pe scară.",
+   "🪜"
+  ],
+  [
+   "Ce notă este mai joasă: la sau re?",
+   "re",
+   [
+    "la",
+    "sunt la fel de joase",
+    "nu se poate ști"
+   ],
+   "Re este mai jos pe scară.",
+   "🪜"
+  ],
+  [
+   "Ce notă este mai înaltă: fa sau si?",
+   "si",
+   [
+    "fa",
+    "sunt la fel de înalte",
+    "nu se poate ști"
+   ],
+   "Si este cu trei trepte deasupra lui fa.",
+   "🪜"
+  ],
+  [
+   "Câte trepte urcăm de la do la mi?",
+   "două",
+   [
+    "trei",
+    "una",
+    "patru"
+   ],
+   "Do → re → mi: două trepte.",
+   "🪜"
+  ],
+  [
+   "Câte trepte urcăm de la do la sol?",
+   "patru",
+   [
+    "cinci",
+    "trei",
+    "șapte"
+   ],
+   "Do → re → mi → fa → sol: patru trepte.",
+   "🪜"
+  ],
+  [
+   "Între ce note se află fa?",
+   "între mi și sol",
+   [
+    "între re și mi",
+    "între sol și la",
+    "între do și re"
+   ],
+   "Mi, fa, sol.",
+   "🎵"
+  ],
+  [
+   "Între ce note se află la?",
+   "între sol și si",
+   [
+    "între fa și sol",
+    "între si și do",
+    "între mi și fa"
+   ],
+   "Sol, la, si.",
+   "🎵"
+  ],
+  [
+   "De unde a luat Guido din Arezzo numele notelor?",
+   "din silabele unui cântec vechi",
+   [
+    "din numele copiilor lui",
+    "din numele zilelor",
+    "din numele unor orașe"
+   ],
+   "Le-a luat din primele silabe ale versurilor.",
+   "📜"
+  ],
+  [
+   "De ce a dat Guido nume notelor?",
+   "ca să le țină minte cântăreții",
+   [
+    "ca să fie mai multe note",
+    "ca să le vândă",
+    "ca să le scrie pe pian"
+   ],
+   "Numele îi ajutau pe cântăreți.",
+   "📜"
+  ],
+  [
+   "Ce notă s-a adăugat mai târziu numelor alese de Guido?",
+   "si",
+   [
+    "do",
+    "sol",
+    "mi"
+   ],
+   "Mai târziu s-a adăugat nota si.",
+   "📜"
+  ],
+  [
+   "De ce prima notă și-a schimbat numele în do?",
+   "pentru că se cântă mai ușor",
+   [
+    "pentru că era prea lungă",
+    "pentru că așa a vrut un copil",
+    "pentru că se scrie mai frumos"
+   ],
+   "„Do” se cântă mai ușor.",
+   "📜"
+  ],
+  [
+   "Pe pian, do este clapa albă aflată…",
+   "chiar în stânga celor două clape negre",
+   [
+    "chiar în dreapta celor trei clape negre",
+    "între două clape negre",
+    "pe ultima clapă din dreapta"
+   ],
+   "Căutăm grupa de două clape negre.",
+   "🎹"
+  ],
+  [
+   "Pe pian, spre dreapta lui do, ce notă urmează?",
+   "re",
+   [
+    "si",
+    "sol",
+    "la"
+   ],
+   "Spre dreapta notele urcă: do, re, mi.",
+   "🎹"
+  ],
+  [
+   "Pe pian, spre stânga lui do, ce notă este?",
+   "si",
+   [
+    "re",
+    "mi",
+    "fa"
+   ],
+   "Spre stânga coborâm: do, si.",
+   "🎹"
+  ],
+  [
+   "Cântăm cu mâna. Mâna e la mijlocul drumului, cam la piept. Ce notă cântăm, aproximativ?",
+   "fa sau sol",
+   [
+    "do de jos",
+    "do de sus",
+    "nicio notă"
+   ],
+   "Mâna urcă puțin la fiecare notă; la mijloc sunt fa și sol.",
+   "✋"
+  ],
+  [
+   "Adevărat sau fals? Do de sus are alt nume decât do de jos.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Au același nume, do; doar înălțimea diferă.",
+   "🎵"
+  ],
+  [
+   "Adevărat sau fals? Pe pian, clapele negre sunt în grupe de câte două și de câte trei.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Așa găsim ușor notele.",
+   "🎹"
+  ],
+  [
+   "Coborâm pe scara notelor. Ce notă vine după do de sus?",
+   "si",
+   [
+    "sol",
+    "la",
+    "fa"
+   ],
+   "Coborând: do de sus, apoi si.",
+   "🎼"
+  ],
+  [
+   "Coborâm pe scara notelor. Ce notă vine după si?",
+   "la",
+   [
+    "do de sus",
+    "sol",
+    "fa"
+   ],
+   "Coborând: si, apoi la.",
+   "🎼"
+  ],
+  [
+   "Coborâm pe scara notelor. Ce notă vine după la?",
+   "sol",
+   [
+    "si",
+    "fa",
+    "do de sus"
+   ],
+   "Coborând: la, apoi sol.",
+   "🎼"
+  ],
+  [
+   "Coborâm pe scara notelor. Ce notă vine după sol?",
+   "fa",
+   [
+    "mi",
+    "la",
+    "si"
+   ],
+   "Coborând: sol, apoi fa.",
+   "🎼"
+  ],
+  [
+   "Coborâm pe scara notelor. Ce notă vine după fa?",
+   "mi",
+   [
+    "sol",
+    "la",
+    "re"
+   ],
+   "Coborând: fa, apoi mi.",
+   "🎼"
+  ],
+  [
+   "Coborâm pe scara notelor. Ce notă vine după mi?",
+   "re",
+   [
+    "do",
+    "sol",
+    "fa"
+   ],
+   "Coborând: mi, apoi re.",
+   "🎼"
+  ],
+  [
+   "Coborâm pe scara notelor. Ce notă vine după re?",
+   "do",
+   [
+    "mi",
+    "sol",
+    "fa"
+   ],
+   "Coborând: re, apoi do.",
+   "🎼"
+  ],
+  [
+   "A câta notă din gama Do este do, numărând de la do de jos?",
+   "prima",
+   [
+    "a treia",
+    "a patra",
+    "a doua"
+   ],
+   "Numărăm: do.",
+   "🔢"
+  ],
+  [
+   "A câta notă din gama Do este re, numărând de la do de jos?",
+   "a doua",
+   [
+    "a treia",
+    "a patra",
+    "prima"
+   ],
+   "Numărăm: do, re.",
+   "🔢"
+  ],
+  [
+   "A câta notă din gama Do este mi, numărând de la do de jos?",
+   "a treia",
+   [
+    "a doua",
+    "a patra",
+    "prima"
+   ],
+   "Numărăm: do, re, mi.",
+   "🔢"
+  ],
+  [
+   "A câta notă din gama Do este fa, numărând de la do de jos?",
+   "a patra",
+   [
+    "a cincea",
+    "a treia",
+    "a doua"
+   ],
+   "Numărăm: do, re, mi, fa.",
+   "🔢"
+  ],
+  [
+   "A câta notă din gama Do este sol, numărând de la do de jos?",
+   "a cincea",
+   [
+    "a treia",
+    "a șasea",
+    "a patra"
+   ],
+   "Numărăm: do, re, mi, fa, sol.",
+   "🔢"
+  ],
+  [
+   "A câta notă din gama Do este la, numărând de la do de jos?",
+   "a șasea",
+   [
+    "a patra",
+    "a cincea",
+    "a șaptea"
+   ],
+   "Numărăm: do, re, mi, fa, sol, la.",
+   "🔢"
+  ],
+  [
+   "A câta notă din gama Do este si, numărând de la do de jos?",
+   "a șaptea",
+   [
+    "a cincea",
+    "a șasea",
+    "a opta"
+   ],
+   "Numărăm: do, re, mi, fa, sol, la, si.",
+   "🔢"
+  ],
+  [
+   "A câta notă din gama Do este do de sus, numărând de la do de jos?",
+   "a opta",
+   [
+    "a șaptea",
+    "a șasea",
+    "a cincea"
+   ],
+   "Numărăm: do, re, mi, fa, sol, la, si, do de sus.",
+   "🔢"
+  ],
+  [
+   "Ce notă lipsește din șirul care urcă: do, ___, mi?",
+   "re",
+   [
+    "sol",
+    "fa",
+    "la"
+   ],
+   "Urcând: do, re, mi.",
+   "❓"
+  ],
+  [
+   "Ce notă lipsește din șirul care urcă: re, mi, ___?",
+   "fa",
+   [
+    "si",
+    "do",
+    "la"
+   ],
+   "Urcând: re, mi, fa.",
+   "❓"
+  ],
+  [
+   "Ce notă lipsește din șirul care urcă: mi, fa, ___?",
+   "sol",
+   [
+    "re",
+    "si",
+    "do de sus"
+   ],
+   "Urcând: mi, fa, sol.",
+   "❓"
+  ],
+  [
+   "Ce notă lipsește din șirul care urcă: ___, sol, la?",
+   "fa",
+   [
+    "do",
+    "re",
+    "si"
+   ],
+   "Urcând: fa, sol, la.",
+   "❓"
+  ],
+  [
+   "Ce notă lipsește din șirul care urcă: sol, la, ___?",
+   "si",
+   [
+    "do de sus",
+    "fa",
+    "mi"
+   ],
+   "Urcând: sol, la, si.",
+   "❓"
+  ],
+  [
+   "Ce notă lipsește din șirul care urcă: ___, si, do de sus?",
+   "la",
+   [
+    "mi",
+    "sol",
+    "fa"
+   ],
+   "Urcând: la, si, do de sus.",
+   "❓"
+  ],
+  [
+   "Câte trepte urcăm de la do la re?",
+   "o treaptă",
+   [
+    "patru trepte",
+    "două trepte",
+    "trei trepte"
+   ],
+   "do → re.",
+   "🪜"
+  ],
+  [
+   "Câte trepte urcăm de la re la fa?",
+   "două trepte",
+   [
+    "o treaptă",
+    "patru trepte",
+    "trei trepte"
+   ],
+   "re → mi → fa.",
+   "🪜"
+  ],
+  [
+   "Câte trepte urcăm de la mi la sol?",
+   "două trepte",
+   [
+    "trei trepte",
+    "patru trepte",
+    "o treaptă"
+   ],
+   "mi → fa → sol.",
+   "🪜"
+  ],
+  [
+   "Câte trepte urcăm de la fa la si?",
+   "trei trepte",
+   [
+    "patru trepte",
+    "o treaptă",
+    "două trepte"
+   ],
+   "fa → sol → la → si.",
+   "🪜"
+  ],
+  [
+   "Câte trepte urcăm de la sol la la?",
+   "o treaptă",
+   [
+    "două trepte",
+    "trei trepte",
+    "patru trepte"
+   ],
+   "sol → la.",
+   "🪜"
+  ],
+  [
+   "Câte trepte urcăm de la la la do de sus?",
+   "două trepte",
+   [
+    "patru trepte",
+    "trei trepte",
+    "o treaptă"
+   ],
+   "la → si → do de sus.",
+   "🪜"
+  ],
+  [
+   "Câte trepte urcăm de la do la fa?",
+   "trei trepte",
+   [
+    "patru trepte",
+    "o treaptă",
+    "două trepte"
+   ],
+   "do → re → mi → fa.",
+   "🪜"
+  ],
+  [
+   "Câte trepte urcăm de la mi la la?",
+   "trei trepte",
+   [
+    "o treaptă",
+    "două trepte",
+    "patru trepte"
+   ],
+   "mi → fa → sol → la.",
+   "🪜"
+  ],
+  [
+   "Câte trepte urcăm de la sol la do de sus?",
+   "trei trepte",
+   [
+    "patru trepte",
+    "două trepte",
+    "o treaptă"
+   ],
+   "sol → la → si → do de sus.",
+   "🪜"
+  ],
+  [
+   "Câte trepte urcăm de la re la mi?",
+   "o treaptă",
+   [
+    "patru trepte",
+    "trei trepte",
+    "două trepte"
+   ],
+   "re → mi.",
+   "🪜"
+  ]
+ ],
+ "greu": [
+  [
+   "Ce notă este la trei trepte deasupra lui mi?",
+   "la",
+   [
+    "sol",
+    "si",
+    "fa"
+   ],
+   "Mi → fa → sol → la.",
+   "🪜"
+  ],
+  [
+   "Ce notă este la două trepte sub si?",
+   "sol",
+   [
+    "la",
+    "fa",
+    "mi"
+   ],
+   "Si → la → sol.",
+   "🪜"
+  ],
+  [
+   "Ce notă este la mijloc între do și mi?",
+   "re",
+   [
+    "fa",
+    "si",
+    "sol"
+   ],
+   "Do, re, mi: re e la mijloc.",
+   "🎵"
+  ],
+  [
+   "Ce notă este la mijloc între fa și la?",
+   "sol",
+   [
+    "mi",
+    "si",
+    "re"
+   ],
+   "Fa, sol, la.",
+   "🎵"
+  ],
+  [
+   "Care notă nu se potrivește în șirul care urcă: do, re, sol, mi?",
+   "sol",
+   [
+    "do",
+    "re",
+    "mi"
+   ],
+   "Corect: do, re, mi, fa; sol a sărit peste fa.",
+   "🔍"
+  ],
+  [
+   "Care notă nu se potrivește în șirul care coboară: si, la, re, sol?",
+   "re",
+   [
+    "si",
+    "la",
+    "sol"
+   ],
+   "Corect: si, la, sol, fa.",
+   "🔍"
+  ],
+  [
+   "Câte note are gama Do, dacă numărăm și do de sus?",
+   "opt",
+   [
+    "șapte",
+    "nouă",
+    "șase"
+   ],
+   "Șapte nume + do de sus = opt note.",
+   "🔢"
+  ],
+  [
+   "Câte note cântăm în „Cântecul notelor”, în ambele strofe, numărând fiecare notă cântată?",
+   "șaisprezece",
+   [
+    "opt",
+    "șapte",
+    "paisprezece"
+   ],
+   "Opt note la urcare și opt la coborâre.",
+   "🔢"
+  ],
+  [
+   "Ce notă cântăm la mijlocul urcării, a cincea, în „Cântecul notelor”?",
+   "sol",
+   [
+    "fa",
+    "la",
+    "mi"
+   ],
+   "Do, re, mi, fa, sol: a cincea este sol.",
+   "🎵"
+  ],
+  [
+   "Coborâm: do, si, la, sol. A câta notă este sol în acest șir?",
+   "a patra",
+   [
+    "a cincea",
+    "a treia",
+    "a doua"
+   ],
+   "Do (1), si (2), la (3), sol (4).",
+   "🔢"
+  ],
+  [
+   "Urcăm de la re la la. Câte trepte am urcat?",
+   "patru",
+   [
+    "trei",
+    "cinci",
+    "șase"
+   ],
+   "Re → mi → fa → sol → la.",
+   "🪜"
+  ],
+  [
+   "Coborâm de la si la mi. Câte trepte am coborât?",
+   "patru",
+   [
+    "trei",
+    "cinci",
+    "două"
+   ],
+   "Si → la → sol → fa → mi.",
+   "🪜"
+  ],
+  [
+   "Mâna urcă la fiecare notă. La care notă e mâna mai sus: la sau mi?",
+   "la",
+   [
+    "mi",
+    "la fel de sus",
+    "nu se poate ști"
+   ],
+   "La este mai sus pe scară decât mi.",
+   "✋"
+  ],
+  [
+   "Ana cântă cu mâna: întâi deasupra capului, apoi tot mai jos, până la genunchi. Ce strofă cântă?",
+   "strofa care coboară",
+   [
+    "strofa care urcă",
+    "refrenul",
+    "nicio strofă"
+   ],
+   "Mâna coboară odată cu notele.",
+   "✋"
+  ],
+  [
+   "Pe pian, Radu apasă do, apoi clapa albă imediat din dreapta, apoi încă una. Ce note a cântat?",
+   "do, re, mi",
+   [
+    "do, si, la",
+    "do, mi, sol",
+    "do, re, fa"
+   ],
+   "Spre dreapta, clapele albe urcă pe rând.",
+   "🎹"
+  ],
+  [
+   "Pe pian, Ioana pornește de la do și apasă clapele albe spre stânga: si, apoi…",
+   "la",
+   [
+    "re",
+    "mi",
+    "do"
+   ],
+   "Spre stânga coborâm: do, si, la.",
+   "🎹"
+  ],
+  [
+   "Un șir de note sună tot mai sus. Cum este scris?",
+   "de la do spre si",
+   [
+    "de la si spre do",
+    "de la sol spre re",
+    "doar pe do"
+   ],
+   "Urcarea pornește de jos în sus.",
+   "⬆️"
+  ],
+  [
+   "Care întrebare are răspunsul „șapte”?",
+   "Câte nume diferite au notele?",
+   [
+    "Câte trepte are gama Do?",
+    "Câte note cântăm într-o strofă?",
+    "Câte clape negre are o grupă mică?"
+   ],
+   "Gama Do are opt trepte, dar doar șapte nume.",
+   "🤔"
+  ],
+  [
+   "Câte silabe are cuvântul „sol”?",
+   "una",
+   [
+    "două",
+    "trei",
+    "patru"
+   ],
+   "Numele notelor au câte o singură silabă.",
+   "🗣️"
+  ],
+  [
+   "Care este a treia notă a gamei Do când o cântăm de sus în jos, pornind de la do de sus?",
+   "la",
+   [
+    "si",
+    "sol",
+    "mi"
+   ],
+   "Do de sus (1), si (2), la (3).",
+   "🔢"
+  ],
+  [
+   "Adevărat sau fals? Numele notelor au fost alese acum aproape o mie de ani.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "De Guido din Arezzo, călugăr italian.",
+   "📜"
+  ],
+  [
+   "Adevărat sau fals? Când coborâm, după re vine mi.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Coborând, după re vine do.",
+   "⬇️"
+  ],
+  [
+   "Pornim de la do și urcăm 2 trepte. La ce notă ajungem?",
+   "mi",
+   [
+    "re",
+    "fa",
+    "sol"
+   ],
+   "do, re, mi.",
+   "🪜"
+  ],
+  [
+   "Pornim de la re și urcăm 3 trepte. La ce notă ajungem?",
+   "sol",
+   [
+    "mi",
+    "fa",
+    "la"
+   ],
+   "re, mi, fa, sol.",
+   "🪜"
+  ],
+  [
+   "Pornim de la mi și urcăm 2 trepte. La ce notă ajungem?",
+   "sol",
+   [
+    "la",
+    "fa",
+    "si"
+   ],
+   "mi, fa, sol.",
+   "🪜"
+  ],
+  [
+   "Pornim de la fa și urcăm 2 trepte. La ce notă ajungem?",
+   "la",
+   [
+    "do de sus",
+    "si",
+    "sol"
+   ],
+   "fa, sol, la.",
+   "🪜"
+  ],
+  [
+   "Pornim de la sol și urcăm 2 trepte. La ce notă ajungem?",
+   "si",
+   [
+    "la",
+    "fa",
+    "do de sus"
+   ],
+   "sol, la, si.",
+   "🪜"
+  ],
+  [
+   "Pornim de la do de sus și coborâm 2 trepte. La ce notă ajungem?",
+   "la",
+   [
+    "fa",
+    "sol",
+    "si"
+   ],
+   "do de sus, si, la.",
+   "🪜"
+  ],
+  [
+   "Pornim de la si și coborâm 2 trepte. La ce notă ajungem?",
+   "sol",
+   [
+    "mi",
+    "fa",
+    "la"
+   ],
+   "si, la, sol.",
+   "🪜"
+  ],
+  [
+   "Pornim de la la și coborâm 2 trepte. La ce notă ajungem?",
+   "fa",
+   [
+    "sol",
+    "re",
+    "mi"
+   ],
+   "la, sol, fa.",
+   "🪜"
+  ],
+  [
+   "Pornim de la sol și coborâm 2 trepte. La ce notă ajungem?",
+   "mi",
+   [
+    "do",
+    "fa",
+    "re"
+   ],
+   "sol, fa, mi.",
+   "🪜"
+  ],
+  [
+   "Pornim de la fa și coborâm 2 trepte. La ce notă ajungem?",
+   "re",
+   [
+    "do",
+    "sol",
+    "mi"
+   ],
+   "fa, mi, re.",
+   "🪜"
+  ],
+  [
+   "Ce notă lipsește din șirul care coboară: mi, ___, do?",
+   "re",
+   [
+    "fa",
+    "sol",
+    "la"
+   ],
+   "Coborând: mi, re, do.",
+   "❓"
+  ],
+  [
+   "Ce notă lipsește din șirul care coboară: fa, ___, re?",
+   "mi",
+   [
+    "la",
+    "sol",
+    "do"
+   ],
+   "Coborând: fa, mi, re.",
+   "❓"
+  ],
+  [
+   "Ce notă lipsește din șirul care coboară: sol, ___, mi?",
+   "fa",
+   [
+    "la",
+    "si",
+    "re"
+   ],
+   "Coborând: sol, fa, mi.",
+   "❓"
+  ],
+  [
+   "Ce notă lipsește din șirul care coboară: la, ___, fa?",
+   "sol",
+   [
+    "si",
+    "do de sus",
+    "mi"
+   ],
+   "Coborând: la, sol, fa.",
+   "❓"
+  ],
+  [
+   "Ce notă lipsește din șirul care coboară: si, ___, sol?",
+   "la",
+   [
+    "fa",
+    "mi",
+    "do de sus"
+   ],
+   "Coborând: si, la, sol.",
+   "❓"
+  ],
+  [
+   "Ce notă lipsește din șirul care coboară: do de sus, ___, la?",
+   "si",
+   [
+    "mi",
+    "sol",
+    "fa"
+   ],
+   "Coborând: do de sus, si, la.",
+   "❓"
+  ],
+  [
+   "Câte trepte coborâm de la do de sus la mi?",
+   "cinci trepte",
+   [
+    "șase trepte",
+    "trei trepte",
+    "patru trepte"
+   ],
+   "do de sus → si → la → sol → fa → mi.",
+   "🪜"
+  ],
+  [
+   "Câte trepte coborâm de la si la re?",
+   "cinci trepte",
+   [
+    "patru trepte",
+    "șase trepte",
+    "trei trepte"
+   ],
+   "si → la → sol → fa → mi → re.",
+   "🪜"
+  ],
+  [
+   "Câte trepte coborâm de la la la do?",
+   "cinci trepte",
+   [
+    "trei trepte",
+    "șase trepte",
+    "patru trepte"
+   ],
+   "la → sol → fa → mi → re → do.",
+   "🪜"
+  ],
+  [
+   "Câte trepte coborâm de la do de sus la do?",
+   "șapte trepte",
+   [
+    "cinci trepte",
+    "șase trepte",
+    "patru trepte"
+   ],
+   "do de sus → si → la → sol → fa → mi → re → do.",
+   "🪜"
+  ],
+  [
+   "Câte trepte coborâm de la si la mi?",
+   "patru trepte",
+   [
+    "cinci trepte",
+    "trei trepte",
+    "două trepte"
+   ],
+   "si → la → sol → fa → mi.",
+   "🪜"
+  ],
+  [
+   "Câte trepte coborâm de la do de sus la fa?",
+   "patru trepte",
+   [
+    "două trepte",
+    "trei trepte",
+    "cinci trepte"
+   ],
+   "do de sus → si → la → sol → fa.",
+   "🪜"
+  ],
+  [
+   "Ce note lipsesc din șirul care urcă: do, ___, ___, fa?",
+   "re, mi",
+   [
+    "mi, sol",
+    "mi, re",
+    "re, sol"
+   ],
+   "Urcând: do, re, mi, fa.",
+   "❓"
+  ],
+  [
+   "Ce note lipsesc din șirul care urcă: re, ___, ___, sol?",
+   "mi, fa",
+   [
+    "fa, la",
+    "fa, mi",
+    "do, mi"
+   ],
+   "Urcând: re, mi, fa, sol.",
+   "❓"
+  ],
+  [
+   "Ce note lipsesc din șirul care urcă: mi, ___, ___, la?",
+   "fa, sol",
+   [
+    "re, fa",
+    "sol, fa",
+    "sol, si"
+   ],
+   "Urcând: mi, fa, sol, la.",
+   "❓"
+  ],
+  [
+   "Ce note lipsesc din șirul care urcă: fa, ___, ___, si?",
+   "sol, la",
+   [
+    "la, sol",
+    "la, do de sus",
+    "mi, sol"
+   ],
+   "Urcând: fa, sol, la, si.",
+   "❓"
+  ],
+  [
+   "Ce note lipsesc din șirul care urcă: sol, ___, ___, do de sus?",
+   "la, si",
+   [
+    "si, la",
+    "si, do de sus",
+    "fa, la"
+   ],
+   "Urcând: sol, la, si, do de sus.",
+   "❓"
+  ],
+  [
+   "Așază notele sol, mi, la de la cea mai joasă la cea mai înaltă.",
+   "mi, sol, la",
+   [
+    "la, sol, mi",
+    "sol, mi, la",
+    "sol, la, mi"
+   ],
+   "Pe scară: mi, sol, la.",
+   "📶"
+  ],
+  [
+   "Așază notele re, si, fa de la cea mai joasă la cea mai înaltă.",
+   "re, fa, si",
+   [
+    "si, re, fa",
+    "si, fa, re",
+    "re, si, fa"
+   ],
+   "Pe scară: re, fa, si.",
+   "📶"
+  ],
+  [
+   "Așază notele la, do, mi de la cea mai joasă la cea mai înaltă.",
+   "do, mi, la",
+   [
+    "mi, do, la",
+    "la, do, mi",
+    "la, mi, do"
+   ],
+   "Pe scară: do, mi, la.",
+   "📶"
+  ],
+  [
+   "Așază notele si, fa, sol de la cea mai joasă la cea mai înaltă.",
+   "fa, sol, si",
+   [
+    "fa, si, sol",
+    "si, sol, fa",
+    "sol, fa, si"
+   ],
+   "Pe scară: fa, sol, si.",
+   "📶"
+  ],
+  [
+   "Așază notele mi, do, do de sus de la cea mai joasă la cea mai înaltă.",
+   "do, mi, do de sus",
+   [
+    "mi, do de sus, do",
+    "mi, do, do de sus",
+    "do de sus, do, mi"
+   ],
+   "Pe scară: do, mi, do de sus.",
+   "📶"
+  ],
+  [
+   "Așază notele fa, la, re de la cea mai joasă la cea mai înaltă.",
+   "re, fa, la",
+   [
+    "fa, la, re",
+    "re, la, fa",
+    "la, fa, re"
+   ],
+   "Pe scară: re, fa, la.",
+   "📶"
+  ]
+ ]
+}

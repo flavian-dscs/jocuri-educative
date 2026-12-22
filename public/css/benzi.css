@@ -1,0 +1,150 @@
+/* ⚡ Kooli Fulger: benzile desenate animate (public/js/benzi-cititor.js). */
+.bz { --galben: #ffd23f; --albastru: #1d4ed8; display: flex; flex-direction: column; gap: 10px; max-width: 1100px; margin: 0 auto; }
+.bz-bara { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.bz-bara .titlu { flex: 1; font-weight: 800; font-size: 1.1rem; line-height: 1.15; }
+.bz-bara .titlu small { display: block; font-weight: 600; opacity: .7; font-size: .8rem; }
+.bz-btn { border: 0; border-radius: 14px; padding: 10px 14px; font: inherit; font-weight: 800; background: #fff; color: #1e293b; box-shadow: 0 3px 0 #0002; cursor: pointer; min-width: 48px; min-height: 48px; }
+.bz-btn.galben { background: var(--galben); }
+.bz-btn.albastru { background: var(--albastru); color: #fff; }
+.bz-btn[disabled] { opacity: .4; cursor: default; }
+.bz-btn.ales { outline: 3px solid var(--albastru); }
+
+/* ---------- pagina: un panou mare sau o grilă de panouri (benzile clasei a III-a și a IV-a) */
+.bz-pagina { display: grid; gap: 8px; background: #111827; padding: 8px; border-radius: 18px; box-shadow: 0 6px 0 #0003; }
+.bz-pagina.g2 { grid-template-columns: 1fr 1fr; }
+.bz-pagina.g3 { grid-template-columns: 1fr 1fr; }
+.bz-pagina.g3 > .bz-panou:first-child { grid-column: span 2; }
+.bz-pagina.g4 { grid-template-columns: 1fr 1fr; }
+.bz-panou { position: relative; border-radius: 12px; overflow: hidden; background: #fff; border: 3px solid #111827; display: flex; flex-direction: column; transition: opacity .3s, filter .3s; }
+.bz-pagina.grila .bz-panou:not(.acum) { filter: saturate(.75); }
+.bz-pagina.grila .bz-panou.urmeaza { opacity: .25; }
+.bz-pagina.grila .bz-panou.acum { box-shadow: 0 0 0 4px var(--galben); }
+.bz-scena { position: relative; aspect-ratio: 16 / 9; overflow: hidden; container-type: size; }
+.bz-pagina.grila .bz-scena { aspect-ratio: 16 / 10; }
+.bz-text { background: #fffbea; border-top: 3px solid #111827; padding: 10px 16px; font-size: clamp(1.15rem, 2.6vw, 1.7rem); font-weight: 700; line-height: 1.3; color: #111827; min-height: 2.2em; }
+.bz.cp .bz-text { font-size: clamp(1.4rem, 3.4vw, 2.3rem); text-align: center; letter-spacing: .01em; }
+.bz-pagina.grila .bz-text { font-size: clamp(.95rem, 1.7vw, 1.2rem); padding: 6px 10px; }
+.bz-text .prop.acum { background: #fde68a; border-radius: 6px; box-shadow: 0 0 0 3px #fde68a; }
+.bz.doar-imagini .bz-text, .bz.doar-imagini .bz-balon, .bz.doar-imagini .bz-caseta { visibility: hidden; }
+
+/* ---------- decorul */
+.bz-decor { position: absolute; transform: translate(-50%, -100%); line-height: 1; filter: drop-shadow(0 2px 0 #0002); }
+.bz-sol { position: absolute; left: 0; right: 0; bottom: 0; }
+
+/* ---------- personajele */
+.bz-actor { position: absolute; z-index: 2; transform: translate(-50%, -100%); display: flex; align-items: flex-end; justify-content: center; }
+.bz-actor > .corp { position: relative; height: 100%; display: flex; align-items: flex-end; justify-content: center; }
+.bz-actor img { height: 100%; width: auto; display: block; position: relative; z-index: 2; }
+.bz-actor .em { line-height: 1; display: block; position: relative; z-index: 2; }
+.bz-actor svg.pers { height: 100%; width: auto; display: block; position: relative; z-index: 2; overflow: visible; }
+.bz-actor.oglinda > .corp { transform: scaleX(-1); }
+.bz-actor .pelerina { position: absolute; z-index: 1; left: 50%; bottom: 6%; height: 62%; width: auto; transform: translateX(-50%); transform-origin: 50% 0; animation: bz-pelerina 1.6s ease-in-out infinite; }
+.bz-actor .emblema { position: absolute; z-index: 3; left: 50%; top: 52%; transform: translate(-50%, -50%); font-size: 1em; filter: drop-shadow(0 0 6px #ffd23f); }
+.bz-actor.erou img { filter: drop-shadow(0 0 10px #ffe066) drop-shadow(0 0 3px #fff7); }
+.bz-actor.erou::before { content: ''; position: absolute; z-index: 1; left: 50%; top: 2%; width: 50%; height: 30%; transform: translateX(-62%); border-radius: 50%; background: radial-gradient(circle, #fff59d 0%, #ffd23f55 45%, transparent 70%); animation: bz-palpaie .9s steps(2) infinite; }
+.bz-actor.slab img { filter: grayscale(.6) brightness(.85); }
+.bz-actor.slab::before { display: none; }
+
+/* ---------- baloanele de vorbă și casetele de povestitor */
+.bz-balon { position: absolute; z-index: 6; transform: translate(-50%, -100%); max-width: 46%; background: #fff; color: #111827; border: 3px solid #111827; border-radius: 22px; padding: .35em .7em; font-weight: 800; font-size: clamp(.85rem, 4.2cqh, 1.5rem); line-height: 1.2; text-align: center; box-shadow: 0 3px 0 #0003; }
+.bz-balon::after { content: ''; position: absolute; left: var(--coada, 50%); bottom: -16px; border: 9px solid transparent; border-top: 12px solid #111827; transform: translateX(-50%); }
+.bz-balon::before { content: ''; position: absolute; z-index: 1; left: var(--coada, 50%); bottom: -10px; border: 7px solid transparent; border-top: 9px solid #fff; transform: translateX(-50%); }
+.bz-balon.gand { border-radius: 50%; padding: .6em 1em; border-style: dashed; }
+.bz-balon.gand::after, .bz-balon.gand::before { border: 0; width: 10px; height: 10px; border-radius: 50%; background: #fff; box-shadow: 0 0 0 3px #111827; bottom: -14px; }
+.bz-balon.gand::before { width: 6px; height: 6px; bottom: -24px; left: calc(var(--coada, 50%) - 8px); z-index: 0; }
+.bz-balon.striga { border-radius: 6px; background: #fff7cc; clip-path: polygon(0 10%, 8% 0, 20% 8%, 35% 0, 50% 8%, 65% 0, 80% 8%, 92% 0, 100% 12%, 96% 50%, 100% 88%, 90% 100%, 75% 92%, 55% 100%, 40% 92%, 22% 100%, 8% 92%, 0 85%, 4% 50%); padding: .7em 1em; border: 0; }
+.bz-balon.striga::after, .bz-balon.striga::before { display: none; }
+.bz-balon.acum { box-shadow: 0 0 0 4px #fde68a, 0 3px 0 #0003; }
+.bz-caseta { position: absolute; z-index: 6; left: 2%; top: 3%; max-width: 60%; background: #fde68a; color: #111827; border: 3px solid #111827; padding: .25em .6em; font-weight: 800; font-size: clamp(.8rem, 3.8cqh, 1.3rem); line-height: 1.2; box-shadow: 3px 3px 0 #111827; }
+.bz-caseta.acum { background: #fef08a; outline: 3px solid #fff; }
+.bz-sunet { position: absolute; z-index: 7; transform: translate(-50%, -50%) rotate(-8deg); font-family: 'Arial Black', Impact, system-ui, sans-serif; font-weight: 900; font-size: clamp(1.4rem, 13cqh, 4.5rem); color: var(--galben); -webkit-text-stroke: 3px #111827; paint-order: stroke fill; text-shadow: 4px 4px 0 #111827; letter-spacing: .03em; animation: bz-pop .5s cubic-bezier(.2, 1.6, .4, 1) both; pointer-events: none; }
+
+/* ---------- efectele */
+.bz-efect { position: absolute; inset: 0; pointer-events: none; z-index: 5; }
+.bz-efect.fulger { animation: bz-blitz 4s ease-out .2s infinite; background: #fffde7; opacity: 0; }
+.bz-efect.fulger-cer { z-index: 1; }
+.bz-efect.fulger-cer svg { position: absolute; top: 0; height: 70%; width: auto; animation: bz-bolt 4s ease-out .2s infinite; opacity: 0; filter: drop-shadow(0 0 10px #fff59d); }
+.bz-efect.ploaie { background-image: linear-gradient(105deg, transparent 0 46%, #cfe8ff99 47% 48%, transparent 49%); background-size: 26px 46px; animation: bz-ploaie .5s linear infinite; opacity: .8; }
+.bz-efect.ninsoare { background-image: radial-gradient(circle, #fff 0 2px, transparent 3px), radial-gradient(circle, #fff 0 1.5px, transparent 2.5px); background-size: 60px 60px, 37px 37px; animation: bz-ninsoare 6s linear infinite; }
+.bz-efect.intuneric { background: radial-gradient(circle at var(--lx, 50%) var(--ly, 60%), transparent 0 var(--lr, 0%), #050816ee calc(var(--lr, 0%) + 12%)); transition: --lr 1s; }
+.bz-efect.lumina { background: radial-gradient(circle at var(--lx, 50%) var(--ly, 55%), #fff9c4cc 0%, #ffe06633 30%, transparent 60%); animation: bz-respira 2s ease-in-out infinite; }
+.bz-efect.viteza { background: repeating-linear-gradient(0deg, transparent 0 22px, #ffffffaa 22px 25px, transparent 25px 47px); mask-image: linear-gradient(90deg, transparent, #000 30%, #000 70%, transparent); animation: bz-viteza .35s linear infinite; opacity: .8; }
+.bz-efect.scantei span { position: absolute; font-size: clamp(.9rem, 7cqh, 2rem); animation: bz-scanteie 1.4s ease-out infinite; animation-delay: calc(var(--i) * .17s); }
+.bz-efect.stele span { position: absolute; color: #fff; animation: bz-clipire 2.2s ease-in-out infinite; animation-delay: calc(var(--i) * .3s); }
+.bz-efect.curcubeu { background: radial-gradient(circle at 50% 105%, transparent 0 42%, #ef4444aa 42% 45%, #f97316aa 45% 48%, #facc15aa 48% 51%, #22c55eaa 51% 54%, #3b82f6aa 54% 57%, #8b5cf6aa 57% 60%, transparent 60%); animation: bz-apare 2s ease-out both; }
+.bz-efect.gri { backdrop-filter: grayscale(1); -webkit-backdrop-filter: grayscale(1); z-index: 1; }
+.bz-efect.inimi span { position: absolute; animation: bz-urca 2.4s ease-out infinite; animation-delay: calc(var(--i) * .4s); font-size: clamp(.9rem, 7cqh, 2rem); }
+.bz-scena.zguduie { animation: bz-zguduie .5s ease-in-out 2; }
+.bz-scena.zoom > .bz-strat { transform-origin: var(--zx, 50%) var(--zy, 60%); animation: bz-zoom 3.5s ease-out both; }
+.bz-strat { position: absolute; inset: 0; }
+
+/* ---------- mișcările personajelor (pornesc când apare panoul) */
+.bz-a-intra-st { animation: bz-intra-st 1.1s cubic-bezier(.2, .9, .3, 1) both; }
+.bz-a-intra-dr { animation: bz-intra-dr 1.1s cubic-bezier(.2, .9, .3, 1) both; }
+.bz-a-zboara { animation: bz-zboara 1.4s cubic-bezier(.3, .8, .3, 1) both, bz-pluteste 2.4s ease-in-out 1.4s infinite; }
+.bz-a-zboara-dr { animation: bz-zboara-dr 1.4s cubic-bezier(.3, .8, .3, 1) both, bz-pluteste 2.4s ease-in-out 1.4s infinite; }
+.bz-a-fulger { animation: bz-fulger-intra .7s cubic-bezier(.1, .9, .2, 1) both; }
+.bz-a-sare { animation: bz-sare 1s ease-in-out infinite; }
+.bz-a-tremura { animation: bz-tremura .25s linear infinite; }
+.bz-a-pluteste { animation: bz-pluteste 2.6s ease-in-out infinite; }
+.bz-a-cade { animation: bz-cade 1.8s cubic-bezier(.4, 0, .6, 1) both; }
+.bz-a-apare { animation: bz-apare 1.2s ease-out both; }
+.bz-a-creste { animation: bz-creste 1.2s cubic-bezier(.2, 1.4, .4, 1) both; }
+.bz-a-rotire { animation: bz-rotire 3s linear infinite; }
+.bz-a-pleaca-dr { animation: bz-pleaca-dr 1.6s ease-in .8s both; }
+.bz-a-pleaca-st { animation: bz-pleaca-st 1.6s ease-in .8s both; }
+.bz-a-leagana { animation: bz-leagana 2s ease-in-out infinite; }
+.bz-a-alearga { animation: bz-intra-st .6s linear both, bz-sare .35s ease-in-out .6s infinite; }
+
+@keyframes bz-intra-st { from { translate: -70cqw 0; } to { translate: 0 0; } }
+@keyframes bz-intra-dr { from { translate: 70cqw 0; } to { translate: 0 0; } }
+@keyframes bz-zboara { from { translate: -60cqw 30cqh; rotate: -12deg; } to { translate: 0 0; rotate: 0deg; } }
+@keyframes bz-zboara-dr { from { translate: 60cqw 30cqh; rotate: 12deg; } to { translate: 0 0; rotate: 0deg; } }
+@keyframes bz-fulger-intra { 0% { translate: -80cqw 0; opacity: 0; filter: brightness(3); } 60% { opacity: 1; } 100% { translate: 0 0; filter: none; } }
+@keyframes bz-sare { 0%, 100% { translate: 0 0; } 50% { translate: 0 -6cqh; } }
+@keyframes bz-tremura { 0%, 100% { translate: 0 0; } 25% { translate: -.6cqw 0; } 75% { translate: .6cqw 0; } }
+@keyframes bz-pluteste { 0%, 100% { translate: 0 0; } 50% { translate: 0 -3cqh; } }
+@keyframes bz-cade { from { translate: 0 -80cqh; rotate: -40deg; } to { translate: 0 0; rotate: 0deg; } }
+@keyframes bz-apare { from { opacity: 0; } to { opacity: 1; } }
+@keyframes bz-creste { from { scale: .2; opacity: 0; } to { scale: 1; opacity: 1; } }
+@keyframes bz-rotire { to { rotate: 360deg; } }
+@keyframes bz-pleaca-dr { to { translate: 80cqw -10cqh; opacity: 0; } }
+@keyframes bz-pleaca-st { to { translate: -80cqw -10cqh; opacity: 0; } }
+@keyframes bz-leagana { 0%, 100% { rotate: -6deg; } 50% { rotate: 6deg; } }
+@keyframes bz-pelerina { 0%, 100% { transform: translateX(-50%) skewX(4deg) scaleX(1); } 50% { transform: translateX(-50%) skewX(-6deg) scaleX(1.08); } }
+@keyframes bz-palpaie { 0% { opacity: .55; } 100% { opacity: 1; } }
+@keyframes bz-blitz { 0% { opacity: 0; } 3% { opacity: .9; } 6% { opacity: .1; } 9% { opacity: .7; } 20% { opacity: 0; } 100% { opacity: 0; } }
+@keyframes bz-bolt { 0% { opacity: 0; } 3% { opacity: 1; } 6% { opacity: .2; } 9% { opacity: 1; } 35% { opacity: 0; } 100% { opacity: 0; } }
+@keyframes bz-ploaie { to { background-position: -10px 46px; } }
+@keyframes bz-ninsoare { to { background-position: 20px 60px, -12px 37px; } }
+@keyframes bz-respira { 0%, 100% { opacity: .75; } 50% { opacity: 1; } }
+@keyframes bz-viteza { to { background-position: -60px 0; } }
+@keyframes bz-scanteie { 0% { opacity: 0; scale: .3; } 30% { opacity: 1; scale: 1.2; } 100% { opacity: 0; scale: .5; translate: 0 -6cqh; } }
+@keyframes bz-clipire { 0%, 100% { opacity: .3; } 50% { opacity: 1; } }
+@keyframes bz-urca { 0% { opacity: 0; translate: 0 0; } 20% { opacity: 1; } 100% { opacity: 0; translate: 0 -25cqh; } }
+@keyframes bz-zguduie { 0%, 100% { translate: 0 0; } 20% { translate: -1.5% .5%; } 40% { translate: 1.5% -.5%; } 60% { translate: -1% 0; } 80% { translate: 1% .5%; } }
+@keyframes bz-zoom { from { scale: 1; } to { scale: 1.35; } }
+@keyframes bz-pop { from { scale: 0; opacity: 0; } to { scale: 1; opacity: 1; } }
+@media (prefers-reduced-motion: reduce) {
+  .bz [class*='bz-a-'], .bz-efect, .bz-scena, .bz-strat, .bz-sunet, .bz-actor .pelerina { animation-duration: .01s !important; animation-iteration-count: 1 !important; }
+}
+
+/* ---------- raftul cu episoade */
+.bz-raft { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 12px; }
+.bz-ep { position: relative; border: 0; border-radius: 16px; padding: 12px; min-height: 120px; display: flex; flex-direction: column; justify-content: flex-end; gap: 4px; text-align: left; font: inherit; color: #fff; cursor: pointer; background: linear-gradient(160deg, #1e3a8a, #2563eb 60%, #facc15 160%); box-shadow: 0 4px 0 #0003; overflow: hidden; }
+.bz-ep .nr { position: absolute; top: 8px; left: 10px; font-weight: 900; font-size: 1.6rem; color: #ffd23f; -webkit-text-stroke: 1px #111827; }
+.bz-ep .ic { position: absolute; top: 6px; right: 10px; font-size: 2.2rem; }
+.bz-ep b { font-size: 1rem; line-height: 1.15; }
+.bz-ep small { opacity: .85; }
+.bz-ep.citit::after { content: '✓'; position: absolute; right: 10px; bottom: 8px; background: #22c55e; color: #fff; width: 26px; height: 26px; border-radius: 50%; display: grid; place-items: center; font-weight: 900; }
+.bz-ep.blocat { background: linear-gradient(160deg, #475569, #64748b); cursor: default; }
+.bz-ep.nou { box-shadow: 0 0 0 4px #ffd23f, 0 4px 0 #0003; }
+.bz-volume { display: flex; gap: 8px; flex-wrap: wrap; }
+.bz-coperta { display: grid; grid-template-columns: auto 1fr; gap: 14px; align-items: center; background: linear-gradient(135deg, #0b1d51, #1d4ed8 55%, #fbbf24 140%); color: #fff; border-radius: 20px; padding: 14px 18px; }
+.bz-coperta .titlu-mare { font-family: 'Arial Black', Impact, system-ui, sans-serif; font-size: clamp(1.4rem, 4vw, 2.4rem); color: #ffd23f; -webkit-text-stroke: 1.5px #111827; paint-order: stroke fill; text-shadow: 3px 3px 0 #111827; line-height: 1; }
+.bz-coperta p { margin: .3em 0 0; }
+.bz-final { text-align: center; padding: 18px; }
+.bz-final .va-urma { font-family: 'Arial Black', Impact, system-ui, sans-serif; font-size: clamp(2rem, 7vw, 4rem); color: #ffd23f; -webkit-text-stroke: 2px #111827; paint-order: stroke fill; text-shadow: 4px 4px 0 #111827; animation: bz-pop .6s cubic-bezier(.2, 1.6, .4, 1) both; }
+.bz-energie { height: 14px; border-radius: 8px; background: #e2e8f0; overflow: hidden; flex: 1; min-width: 80px; max-width: 220px; border: 2px solid #111827; }
+.bz-energie i { display: block; height: 100%; background: linear-gradient(90deg, #facc15, #fde047); transition: width .5s; }
+.bz-sfat { font-size: .9rem; opacity: .85; text-align: center; }

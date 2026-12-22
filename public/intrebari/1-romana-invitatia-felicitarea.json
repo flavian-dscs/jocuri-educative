@@ -1,0 +1,1727 @@
+{
+ "id": "1-romana-invitatia-felicitarea",
+ "titlu": "Invitația și felicitarea",
+ "clasa": 1,
+ "materie": "romana",
+ "usor": [
+  [
+   "Pe un cartonaș colorat scrie: „Te invit la serbarea clasei!” Ce este?",
+   "invitație",
+   [
+    "felicitare",
+    "pagină de jurnal",
+    "rețetă"
+   ],
+   "Invitația cheamă pe cineva undeva.",
+   "🎭"
+  ],
+  [
+   "Pe un cartonaș colorat scrie: „Crăciun fericit!” Ce este?",
+   "felicitare",
+   [
+    "invitație",
+    "pagină de jurnal",
+    "rețetă"
+   ],
+   "Felicitarea transmite urări.",
+   "🎄"
+  ],
+  [
+   "Pe un cartonaș colorat scrie: „La mulți ani, mamă!” Ce este?",
+   "felicitare",
+   [
+    "invitație",
+    "pagină de jurnal",
+    "rețetă"
+   ],
+   "Felicitarea transmite urări.",
+   "🎂"
+  ],
+  [
+   "Pe un cartonaș colorat scrie: „Te aștept la ziua mea, duminică, la ora 12!” Ce este?",
+   "invitație",
+   [
+    "felicitare",
+    "pagină de jurnal",
+    "rețetă"
+   ],
+   "Invitația cheamă pe cineva undeva.",
+   "🎈"
+  ],
+  [
+   "Pe un cartonaș colorat scrie: „Paște fericit!” Ce este?",
+   "felicitare",
+   [
+    "invitație",
+    "pagină de jurnal",
+    "rețetă"
+   ],
+   "Felicitarea transmite urări.",
+   "🥚"
+  ],
+  [
+   "Pe un cartonaș colorat scrie: „Vino la spectacolul nostru de păpuși!” Ce este?",
+   "invitație",
+   [
+    "felicitare",
+    "pagină de jurnal",
+    "rețetă"
+   ],
+   "Invitația cheamă pe cineva undeva.",
+   "🎪"
+  ],
+  [
+   "Pe un cartonaș colorat scrie: „Te chem la mine la joacă, sâmbătă la 10.” Ce este?",
+   "invitație",
+   [
+    "felicitare",
+    "pagină de jurnal",
+    "rețetă"
+   ],
+   "Invitația cheamă pe cineva undeva.",
+   "🧸"
+  ],
+  [
+   "Pe un cartonaș colorat scrie: „Un An Nou fericit!” Ce este?",
+   "felicitare",
+   [
+    "invitație",
+    "pagină de jurnal",
+    "rețetă"
+   ],
+   "Felicitarea transmite urări.",
+   "🎆"
+  ],
+  [
+   "Ce facem printr-o invitație?",
+   "chemăm pe cineva undeva",
+   [
+    "îi urăm cuiva la mulți ani",
+    "povestim ziua noastră",
+    "cerem iertare"
+   ],
+   "Invitația cheamă."
+  ],
+  [
+   "Ce facem printr-o felicitare?",
+   "transmitem urări",
+   [
+    "chemăm pe cineva la joacă",
+    "scriem data și ora",
+    "cerem ceva"
+   ],
+   "Felicitarea urează."
+  ],
+  [
+   "Ce trebuie neapărat să scrie pe o invitație?",
+   "când și unde",
+   [
+    "ce culoare îmi place",
+    "o glumă",
+    "o rețetă de tort"
+   ],
+   "Fără când și unde, invitatul nu știe cum să ajungă.",
+   "🎈"
+  ],
+  [
+   "Ce urare scriem de Anul Nou?",
+   "La mulți ani!",
+   [
+    "Poftă bună!",
+    "Noapte bună și vise plăcute!",
+    "Drum bun!"
+   ],
+   "De Anul Nou urăm „La mulți ani!”.",
+   "🎆"
+  ],
+  [
+   "Ce urare scriem de ziua cuiva?",
+   "La mulți ani!",
+   [
+    "Poftă bună!",
+    "Somn ușor!",
+    "Spor la treabă!"
+   ],
+   "De ziua cuiva urăm „La mulți ani!”.",
+   "🎂"
+  ],
+  [
+   "Ce urare scriem de Crăciun?",
+   "Crăciun fericit!",
+   [
+    "Paște fericit!",
+    "Poftă bună!",
+    "Vacanță plăcută!"
+   ],
+   "De Crăciun urăm „Crăciun fericit!”.",
+   "🎄"
+  ],
+  [
+   "Ce urare scriem de Paște?",
+   "Paște fericit!",
+   [
+    "Crăciun fericit!",
+    "Noapte bună!",
+    "Bine ai venit!"
+   ],
+   "De Paște urăm „Paște fericit!”.",
+   "🥚"
+  ],
+  [
+   "Ce desen punem pe o felicitare de Crăciun?",
+   "un brad",
+   [
+    "un ou încondeiat",
+    "o umbrelă",
+    "o minge"
+   ],
+   "Bradul e semnul Crăciunului.",
+   "🎄"
+  ],
+  [
+   "Ce desen punem pe o felicitare de Paște?",
+   "un ou încondeiat",
+   [
+    "un brad împodobit",
+    "un om de zăpadă",
+    "un tort"
+   ],
+   "Ouăle încondeiate sunt de Paște.",
+   "🥚"
+  ],
+  [
+   "Ce desen punem pe o felicitare de ziua cuiva?",
+   "un tort",
+   [
+    "un ou încondeiat",
+    "un brad",
+    "o frunză"
+   ],
+   "Tortul e pentru ziua de naștere.",
+   "🎂"
+  ],
+  [
+   "Cu ce începe invitația Sarei?",
+   "Dragă Matei,",
+   [
+    "Sara",
+    "Te aștept cu drag!",
+    "Când: sâmbătă"
+   ],
+   "Începem cu cui îi scriem.",
+   "🎈"
+  ],
+  [
+   "Cu ce începe felicitarea lui Tudor?",
+   "Dragă bunicule,",
+   [
+    "Cu drag, Tudor",
+    "La mulți ani! Îți doresc",
+    "sănătate"
+   ],
+   "Începem cu cui îi scriem.",
+   "💌"
+  ],
+  [
+   "„Dragă Matei, te invit la ziua mea! Când: sâmbătă, la ora 11. Unde: în parcul din cartier. Te aștept cu drag! Sara” La ce îl invită Sara pe Matei?",
+   "la ziua ei",
+   [
+    "la școală",
+    "la film",
+    "la piață"
+   ],
+   "Invitația spune: la ziua mea.",
+   "🎈"
+  ],
+  [
+   "„Dragă Matei, te invit la ziua mea! Când: sâmbătă, la ora 11. Unde: în parcul din cartier. Te aștept cu drag! Sara” Când este petrecerea?",
+   "sâmbătă, la ora 11",
+   [
+    "duminică, la ora 5",
+    "luni, la ora 8",
+    "vineri seara"
+   ],
+   "Scrie: Când: sâmbătă, la ora 11.",
+   "⏰"
+  ],
+  [
+   "„Dragă Matei, te invit la ziua mea! Când: sâmbătă, la ora 11. Unde: în parcul din cartier. Te aștept cu drag! Sara” Unde este petrecerea?",
+   "în parcul din cartier",
+   [
+    "la școală",
+    "la cofetărie",
+    "la bunici"
+   ],
+   "Scrie: Unde: în parcul din cartier.",
+   "🌳"
+  ],
+  [
+   "„Dragă Matei, te invit la ziua mea! Când: sâmbătă, la ora 11. Unde: în parcul din cartier. Te aștept cu drag! Sara” Cine a scris invitația?",
+   "Sara",
+   [
+    "Matei",
+    "mama",
+    "Tudor"
+   ],
+   "Semnătura de la sfârșit: Sara.",
+   "🎈"
+  ],
+  [
+   "„Dragă bunicule, la mulți ani! Îți doresc sănătate și multă bucurie! Cu drag, Tudor” Ce urare îi scrie Tudor bunicului?",
+   "La mulți ani!",
+   [
+    "Poftă bună!",
+    "Drum bun!",
+    "Noapte bună!"
+   ],
+   "Felicitarea spune: La mulți ani!",
+   "💌"
+  ],
+  [
+   "„Dragă bunicule, la mulți ani! Îți doresc sănătate și multă bucurie! Cu drag, Tudor” Cui îi scrie Tudor?",
+   "bunicului",
+   [
+    "Sarei",
+    "mamei",
+    "lui Matei"
+   ],
+   "Începe cu: Dragă bunicule.",
+   "💌"
+  ],
+  [
+   "Ce cuvinte frumoase punem la sfârșitul felicitării, înainte de nume?",
+   "Cu drag,",
+   [
+    "Pa!",
+    "Gata, am terminat,",
+    "Hai,"
+   ],
+   "Încheiem cu „Cu drag,” și numele."
+  ],
+  [
+   "Ce încheiere frumoasă are invitația Sarei?",
+   "Te aștept cu drag!",
+   [
+    "La mulți ani!",
+    "Crăciun fericit tuturor!",
+    "Poftă bună!"
+   ],
+   "Invitația se încheie cu „Te aștept cu drag!”."
+  ],
+  [
+   "Cu ce scriem felicitarea?",
+   "cu litere de mână",
+   [
+    "doar cu cifre",
+    "nu scriem nimic",
+    "cu litere de pe calculator"
+   ],
+   "Scriem cu litere de mână și colorăm un desen."
+  ],
+  [
+   "Ce mai facem pe felicitare, pe lângă scris?",
+   "colorăm un desen",
+   [
+    "lipim o rețetă de prăjitură",
+    "scriem ora",
+    "scriem adresa"
+   ],
+   "Felicitarea are un desen potrivit."
+  ],
+  [
+   "Invitația și felicitarea sunt totuna.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Invitația cheamă, felicitarea urează."
+  ],
+  [
+   "Pe invitație scriem când și unde.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Așa știe invitatul când să vină și unde."
+  ],
+  [
+   "Pe felicitare scriem o urare.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "De exemplu: La mulți ani!"
+  ],
+  [
+   "„Paște fericit!” se scrie pe o invitație.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "E o urare, deci pe o felicitare."
+  ],
+  [
+   "Pe un cartonaș colorat scrie: „Vino sâmbătă, la ora 5, la mine acasă, să ne jucăm!” Ce este?",
+   "invitație",
+   [
+    "felicitare",
+    "pagină de jurnal",
+    "rețetă"
+   ],
+   "Invitația cheamă pe cineva undeva.",
+   "🏠"
+  ],
+  [
+   "Pe un cartonaș colorat scrie: „Multă sănătate și bucurie, de ziua ta!” Ce este?",
+   "felicitare",
+   [
+    "invitație",
+    "pagină de jurnal",
+    "rețetă"
+   ],
+   "Felicitarea transmite urări.",
+   "🎉"
+  ],
+  [
+   "Pe un cartonaș colorat scrie: „Te invit la teatrul de păpuși, joi, la 10!” Ce este?",
+   "invitație",
+   [
+    "felicitare",
+    "pagină de jurnal",
+    "rețetă"
+   ],
+   "Invitația cheamă pe cineva undeva.",
+   "🎭"
+  ],
+  [
+   "Pe un cartonaș colorat scrie: „Să ai un an plin de bucurii!” Ce este?",
+   "felicitare",
+   [
+    "invitație",
+    "pagină de jurnal",
+    "rețetă"
+   ],
+   "Felicitarea transmite urări.",
+   "🎆"
+  ],
+  [
+   "Cui îi trimite Sara invitația?",
+   "lui Matei",
+   [
+    "bunicului",
+    "lui Tudor",
+    "mamei"
+   ],
+   "Invitația începe cu „Dragă Matei,”.",
+   "🎈"
+  ],
+  [
+   "Cui îi face Tudor felicitarea?",
+   "bunicului",
+   [
+    "lui Matei",
+    "Sarei",
+    "surorii"
+   ],
+   "Felicitarea începe cu „Dragă bunicule,”.",
+   "💌"
+  ],
+  [
+   "Ce cuvânt scriem înaintea numelui, la început?",
+   "Dragă",
+   [
+    "Pa",
+    "Gata",
+    "Bună seara"
+   ],
+   "Dragă Matei, Dragă bunicule."
+  ],
+  [
+   "Ce semn punem după „Dragă Matei”?",
+   "virgulă",
+   [
+    "punct",
+    "semnul întrebării",
+    "nimic"
+   ],
+   "Dragă Matei, (virgulă)."
+  ],
+  [
+   "Ce semn punem după „La mulți ani”?",
+   "!",
+   [
+    "?",
+    ",",
+    "—"
+   ],
+   "Urarea se scrie cu semnul exclamării."
+  ],
+  [
+   "Ce cuvânt e o urare?",
+   "La mulți ani!",
+   [
+    "Unde?",
+    "Sâmbătă, la ora 11",
+    "Sara"
+   ],
+   "Urarea e ce dorim cuiva."
+  ],
+  [
+   "Ce cuvinte arată locul pe invitație?",
+   "în parc",
+   [
+    "sâmbătă",
+    "la ora 11",
+    "Sara"
+   ],
+   "Locul răspunde la „Unde?”."
+  ],
+  [
+   "Ce cuvinte arată timpul pe invitație?",
+   "la ora 11",
+   [
+    "în parc",
+    "Matei",
+    "cu drag"
+   ],
+   "Timpul răspunde la „Când?”."
+  ],
+  [
+   "Cine semnează invitația?",
+   "cel care invită",
+   [
+    "cel invitat",
+    "poștașul de la poștă",
+    "nimeni"
+   ],
+   "La sfârșit e numele celui care invită."
+  ],
+  [
+   "Cine semnează felicitarea?",
+   "cel care urează",
+   [
+    "cel care primește",
+    "poștașul",
+    "nimeni"
+   ],
+   "La sfârșit e numele celui care urează."
+  ],
+  [
+   "Ce desen se potrivește pe o felicitare de Anul Nou?",
+   "artificii",
+   [
+    "un ou încondeiat",
+    "o umbrelă",
+    "o frunză"
+   ],
+   "De Anul Nou sunt artificii.",
+   "🎆"
+  ],
+  [
+   "Ce desen se potrivește pe o felicitare de 8 Martie?",
+   "flori",
+   [
+    "un brad",
+    "un om de zăpadă",
+    "o sanie"
+   ],
+   "Mamei îi dăruim flori.",
+   "💐"
+  ],
+  [
+   "Când scriem „Crăciun fericit!”?",
+   "în decembrie",
+   [
+    "vara",
+    "în aprilie",
+    "în septembrie"
+   ],
+   "Crăciunul e în decembrie.",
+   "🎄"
+  ],
+  [
+   "Ce cuvânt arată că pe cineva îl chemăm?",
+   "invit",
+   [
+    "urez",
+    "doresc",
+    "felicit"
+   ],
+   "Te invit la…"
+  ],
+  [
+   "Ce cuvânt arată că dorim ceva frumos cuiva?",
+   "urăm",
+   [
+    "invităm",
+    "chemăm",
+    "ascundem"
+   ],
+   "Felicitarea urează."
+  ],
+  [
+   "Pe ce scriem felicitarea?",
+   "pe un cartonaș",
+   [
+    "pe tablă",
+    "pe nisip",
+    "pe perete"
+   ],
+   "Felicitarea e un cartonaș cu desen."
+  ],
+  [
+   "Cine este invitatul în invitația Sarei?",
+   "Matei",
+   [
+    "Sara",
+    "Tudor",
+    "bunicul"
+   ],
+   "Invitația e pentru Matei."
+  ]
+ ],
+ "normal": [
+  [
+   "Pe un cartonaș colorat scrie: „Te invit la expoziția de desene a clasei!” Ce este?",
+   "invitație",
+   [
+    "felicitare",
+    "pagină de jurnal",
+    "rețetă"
+   ],
+   "Invitația cheamă pe cineva undeva.",
+   "🖼️"
+  ],
+  [
+   "Pe un cartonaș colorat scrie: „Sărbători fericite!” Ce este?",
+   "felicitare",
+   [
+    "invitație",
+    "pagină de jurnal",
+    "rețetă"
+   ],
+   "Felicitarea transmite urări.",
+   "⭐"
+  ],
+  [
+   "Pe un cartonaș colorat scrie: „Te așteptăm la cros, în parc, la ora 9!” Ce este?",
+   "invitație",
+   [
+    "felicitare",
+    "pagină de jurnal",
+    "rețetă"
+   ],
+   "Invitația cheamă pe cineva undeva.",
+   "🏃"
+  ],
+  [
+   "Pe un cartonaș colorat scrie: „La mulți ani, bunico! Multă sănătate!” Ce este?",
+   "felicitare",
+   [
+    "invitație",
+    "pagină de jurnal",
+    "rețetă"
+   ],
+   "Felicitarea transmite urări.",
+   "💐"
+  ],
+  [
+   "Ce lipsește din invitație? „Dragă Ana, te invit la ziua mea, în parc! Mara”",
+   "când",
+   [
+    "unde",
+    "semnătura",
+    "cui îi scrie"
+   ],
+   "Invitația: cui, la ce, când, unde, de la cine.",
+   "🎈"
+  ],
+  [
+   "Ce lipsește din invitație? „Dragă Dan, te invit la ziua mea, sâmbătă, la ora 10! Ilinca”",
+   "unde",
+   [
+    "când",
+    "semnătura",
+    "cui îi scrie"
+   ],
+   "Invitația: cui, la ce, când, unde, de la cine.",
+   "🎈"
+  ],
+  [
+   "Ce lipsește din invitație? „Dragă Ioana, te invit la ziua mea, duminică, la ora 4, acasă la mine!”",
+   "semnătura",
+   [
+    "când",
+    "unde",
+    "cui îi scrie"
+   ],
+   "Invitația: cui, la ce, când, unde, de la cine.",
+   "🎈"
+  ],
+  [
+   "Ce lipsește din invitație? „Te invit la ziua mea, luni, la ora 5, la cofetărie! Radu”",
+   "cui îi scrie",
+   [
+    "când",
+    "unde",
+    "semnătura"
+   ],
+   "Invitația: cui, la ce, când, unde, de la cine.",
+   "🎈"
+  ],
+  [
+   "Ce lipsește din invitație? „Dragă Elena, sâmbătă, la ora 3, în curtea școlii. Te aștept! Mihai”",
+   "la ce o invită",
+   [
+    "când",
+    "unde",
+    "semnătura"
+   ],
+   "Invitația: cui, la ce, când, unde, de la cine.",
+   "🎈"
+  ],
+  [
+   "Ce lipsește din felicitarea de ziua cuiva? „Dragă mamă, îți doresc multă sănătate! Cu drag, Ana”",
+   "urarea „La mulți ani!”",
+   [
+    "semnătura",
+    "cui îi scrie",
+    "nimic, felicitarea e completă"
+   ],
+   "Felicitarea: cui, urarea, de la cine, un desen.",
+   "💌"
+  ],
+  [
+   "Ce lipsește din felicitarea de ziua cuiva? „La mulți ani! Îți doresc multă bucurie! Cu drag, Vlad”",
+   "cui îi scrie",
+   [
+    "semnătura",
+    "urarea",
+    "nimic"
+   ],
+   "Felicitarea: cui, urarea, de la cine, un desen.",
+   "💌"
+  ],
+  [
+   "Ce lipsește din felicitarea de ziua cuiva? „Dragă bunico, la mulți ani! Multă sănătate!”",
+   "semnătura",
+   [
+    "cui îi scrie",
+    "urarea",
+    "nimic"
+   ],
+   "Felicitarea: cui, urarea, de la cine, un desen.",
+   "💌"
+  ],
+  [
+   "Care sunt părțile invitației?",
+   "cui, la ce, când, unde, de la cine",
+   [
+    "cui, urarea, desenul",
+    "data, cuprinsul, încheierea, semnătura",
+    "titlul și autorul"
+   ],
+   "Așa e invitația Sarei."
+  ],
+  [
+   "Care sunt părțile felicitării?",
+   "cui, urarea, de la cine, un desen",
+   [
+    "când, unde, cui",
+    "data și ora",
+    "titlul, autorul, alineatul, ilustrația"
+   ],
+   "Așa e felicitarea lui Tudor."
+  ],
+  [
+   "Prin ce se deosebește invitația de felicitare?",
+   "invitația cheamă",
+   [
+    "invitația are desen",
+    "invitația e mai colorată",
+    "invitația nu are nume"
+   ],
+   "Invitația cheamă, felicitarea urează."
+  ],
+  [
+   "Ce informație nu e nevoie să fie pe invitație?",
+   "ce culoare îmi place",
+   [
+    "când",
+    "unde",
+    "de la cine e invitația"
+   ],
+   "Culoarea preferată nu ajută invitatul."
+  ],
+  [
+   "Ce informație nu e nevoie să fie pe felicitare?",
+   "ora și locul",
+   [
+    "urarea",
+    "cui îi scriem",
+    "de la cine"
+   ],
+   "Felicitarea urează; nu cheamă undeva."
+  ],
+  [
+   "Unde scriem numele nostru pe felicitare?",
+   "la sfârșit, după „Cu drag,”",
+   [
+    "la început",
+    "în mijlocul urării",
+    "pe spatele desenului, sus"
+   ],
+   "Semnăm la sfârșit."
+  ],
+  [
+   "Ilinca vrea să-și cheme colegii la serbarea de Crăciun a clasei. Ce scrie?",
+   "o invitație",
+   [
+    "o felicitare",
+    "un jurnal",
+    "o rețetă"
+   ],
+   "Îi cheamă undeva, deci invitație.",
+   "🎭"
+  ],
+  [
+   "Matei vrea să-i ureze mamei de 8 Martie. Ce scrie?",
+   "o felicitare",
+   [
+    "o invitație",
+    "un jurnal",
+    "o rețetă"
+   ],
+   "Îi transmite urări, deci felicitare.",
+   "💐"
+  ],
+  [
+   "Elena vrea să-și cheme prietenii la ea, la joacă. Ce scrie?",
+   "o invitație",
+   [
+    "o felicitare",
+    "o urare",
+    "o rețetă"
+   ],
+   "Îi cheamă undeva.",
+   "🧸"
+  ],
+  [
+   "Victor vrea să-i ureze bunicii de ziua ei. Ce scrie?",
+   "o felicitare",
+   [
+    "o invitație",
+    "un orar",
+    "o listă"
+   ],
+   "Urările se scriu pe felicitare.",
+   "🎂"
+  ],
+  [
+   "Ce desen NU se potrivește pe o felicitare de Crăciun?",
+   "un ou încondeiat",
+   [
+    "un brad",
+    "un fulg de nea",
+    "un Moș Crăciun cu sacul"
+   ],
+   "Oul încondeiat e de Paște.",
+   "🎄"
+  ],
+  [
+   "Ce desen NU se potrivește pe o felicitare de Paște?",
+   "un brad împodobit",
+   [
+    "un ou încondeiat",
+    "un iepuraș",
+    "flori de primăvară"
+   ],
+   "Bradul împodobit e de Crăciun.",
+   "🥚"
+  ],
+  [
+   "Ce desen NU se potrivește pe o felicitare de ziua mamei?",
+   "un om de zăpadă",
+   [
+    "un buchet de flori",
+    "o inimă",
+    "un tort"
+   ],
+   "Omul de zăpadă nu e pentru ziua mamei."
+  ],
+  [
+   "Ce cuvânt lipsește? „Te aștept cu ___!”",
+   "drag",
+   [
+    "frică",
+    "grabă",
+    "supărare"
+   ],
+   "Încheierea: Te aștept cu drag!"
+  ],
+  [
+   "Ce cuvânt lipsește? „La mulți ___!”",
+   "ani",
+   [
+    "zile",
+    "ore",
+    "prieteni"
+   ],
+   "Urarea: La mulți ani!"
+  ],
+  [
+   "Ce cuvânt lipsește? „Crăciun ___!”",
+   "fericit",
+   [
+    "frumos",
+    "rece",
+    "luminat"
+   ],
+   "Urarea: Crăciun fericit!"
+  ],
+  [
+   "Cum putem personaliza o felicitare gata desenată?",
+   "scriem numele și colorăm",
+   [
+    "o rupem în două",
+    "o dăm înapoi la magazin",
+    "nu scriem nimic"
+   ],
+   "O facem a noastră cu nume și culori."
+  ],
+  [
+   "Pe o invitație gata tipărită scrie „Când: ___”. Ce completăm?",
+   "ziua și ora",
+   [
+    "numele nostru",
+    "o urare",
+    "un desen"
+   ],
+   "La „Când” scriem ziua și ora."
+  ],
+  [
+   "Pe o invitație gata tipărită scrie „Unde: ___”. Ce completăm?",
+   "locul",
+   [
+    "ora",
+    "o urare",
+    "numele invitatului"
+   ],
+   "La „Unde” scriem locul."
+  ],
+  [
+   "„Dragă Matei, te invit la ziua mea! Când: sâmbătă, la ora 11. Unde: în parcul din cartier. Te aștept cu drag! Sara” Ce zi a săptămânii e petrecerea?",
+   "sâmbătă",
+   [
+    "duminică",
+    "vineri",
+    "luni"
+   ],
+   "Scrie: Când: sâmbătă."
+  ],
+  [
+   "„Dragă bunicule, la mulți ani! Îți doresc sănătate și multă bucurie! Cu drag, Tudor” Ce îi dorește Tudor bunicului?",
+   "sănătate și bucurie",
+   [
+    "o vacanță",
+    "un cadou mare și scump",
+    "să vină la el"
+   ],
+   "Scrie: sănătate și multă bucurie."
+  ],
+  [
+   "Felicitarea are de obicei un desen potrivit.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Tort, brad sau ou încondeiat."
+  ],
+  [
+   "Pe felicitarea de ziua cuiva scriem „Paște fericit!”.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "De ziua cuiva scriem „La mulți ani!”."
+  ],
+  [
+   "Pe un cartonaș colorat scrie: „Hai la mine la petrecere, duminică, la 3!” Ce este?",
+   "invitație",
+   [
+    "felicitare",
+    "pagină de jurnal",
+    "rețetă"
+   ],
+   "Invitația cheamă pe cineva undeva.",
+   "🥳"
+  ],
+  [
+   "Pe un cartonaș colorat scrie: „Sărbători de Paște fericite!” Ce este?",
+   "felicitare",
+   [
+    "invitație",
+    "pagină de jurnal",
+    "rețetă"
+   ],
+   "Felicitarea transmite urări.",
+   "🥚"
+  ],
+  [
+   "Pe un cartonaș colorat scrie: „La mulți ani, tată!” Ce este?",
+   "felicitare",
+   [
+    "invitație",
+    "pagină de jurnal",
+    "rețetă"
+   ],
+   "Felicitarea transmite urări.",
+   "🎂"
+  ],
+  [
+   "Pe un cartonaș colorat scrie: „Te așteptăm la serbarea de iarnă, vineri, la 12, la școală!” Ce este?",
+   "invitație",
+   [
+    "felicitare",
+    "pagină de jurnal",
+    "rețetă"
+   ],
+   "Invitația cheamă pe cineva undeva.",
+   "❄️"
+  ],
+  [
+   "Ce întrebare are răspunsul pe invitație „în curtea școlii”?",
+   "Unde?",
+   [
+    "Când?",
+    "Cine?",
+    "Cui?"
+   ],
+   "Locul răspunde la „Unde?”."
+  ],
+  [
+   "Ce întrebare are răspunsul pe invitație „duminică, la ora 4”?",
+   "Când?",
+   [
+    "Unde?",
+    "Cine?",
+    "Cui?"
+   ],
+   "Timpul răspunde la „Când?”."
+  ],
+  [
+   "Ce întrebare are răspunsul „Dragă Ioana,”?",
+   "Cui?",
+   [
+    "Când?",
+    "Unde?",
+    "Ce urăm?"
+   ],
+   "Arată cui îi scriem."
+  ],
+  [
+   "Ce întrebare are răspunsul „Mara”, la sfârșitul invitației?",
+   "De la cine?",
+   [
+    "Când?",
+    "Unde?",
+    "Cui?"
+   ],
+   "Semnătura arată de la cine e."
+  ],
+  [
+   "Ce cuvânt lipsește? „Paște ___!”",
+   "fericit",
+   [
+    "frumos",
+    "mare",
+    "rece"
+   ],
+   "Urarea: Paște fericit!"
+  ],
+  [
+   "Ce cuvânt lipsește? „Cu ___, Tudor”",
+   "drag",
+   [
+    "grabă",
+    "frică",
+    "zgomot"
+   ],
+   "Încheiem cu „Cu drag,”."
+  ],
+  [
+   "Ce cuvânt lipsește? „Te ___ la ziua mea!”",
+   "invit",
+   [
+    "felicit",
+    "cert",
+    "uit"
+   ],
+   "Invitația: Te invit…"
+  ],
+  [
+   "Pe 8 Martie, ce îi dăruiești mamei?",
+   "o felicitare",
+   [
+    "o invitație",
+    "un orar",
+    "o rețetă"
+   ],
+   "Îi transmitem urări.",
+   "💐"
+  ],
+  [
+   "Ce urare scrii pe felicitarea de 1 Iunie pentru un prieten?",
+   "La mulți ani de 1 Iunie!",
+   [
+    "Crăciun fericit!",
+    "Paște fericit!",
+    "Te aștept sâmbătă, la ora 5!"
+   ],
+   "1 Iunie e Ziua Copilului.",
+   "🎈"
+  ],
+  [
+   "De ce e bine să personalizăm o felicitare?",
+   "arătăm că ne pasă",
+   [
+    "e mai repede",
+    "nu mai trebuie desen",
+    "e obligatoriu"
+   ],
+   "Felicitarea făcută de noi arată grijă."
+  ],
+  [
+   "Ce urare NU e pentru Paște?",
+   "Crăciun fericit!",
+   [
+    "Paște fericit!",
+    "Sărbători fericite!",
+    "Paște cu bucurie!"
+   ],
+   "Crăciun fericit! e pentru Crăciun.",
+   "🥚"
+  ],
+  [
+   "Pe invitația Sarei, ce stă după „Când:”?",
+   "sâmbătă, la ora 11",
+   [
+    "în parcul din cartier",
+    "Te aștept cu drag!",
+    "Dragă Matei,"
+   ],
+   "După „Când:” vine ziua și ora."
+  ],
+  [
+   "Pe invitația Sarei, ce stă după „Unde:”?",
+   "în parc",
+   [
+    "sâmbătă, la ora 11",
+    "Te aștept cu drag!",
+    "Dragă Matei,"
+   ],
+   "După „Unde:” vine locul."
+  ],
+  [
+   "Cui îi faci o felicitare de ziua ei, dacă e bunica?",
+   "bunicii",
+   [
+    "lui Matei",
+    "doamnei vânzătoare",
+    "nimănui"
+   ],
+   "Felicitarea e pentru sărbătorit."
+  ],
+  [
+   "De ce o invitație are semnătură?",
+   "ca să știm cine invită",
+   [
+    "ca să fie frumoasă",
+    "ca să nu vină nimeni",
+    "ca să fie lungă"
+   ],
+   "Semnătura: de la cine."
+  ],
+  [
+   "Ce urare scrii în felicitare de ziua învățătoarei?",
+   "La mulți ani, doamna învățătoare!",
+   [
+    "Crăciun fericit, doamna!",
+    "Te aștept la 5!",
+    "Paște fericit, doamna!"
+   ],
+   "De ziua ei urăm „La mulți ani!”."
+  ],
+  [
+   "Pe invitație scriem și de la cine este.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "La sfârșit semnăm."
+  ]
+ ],
+ "greu": [
+  [
+   "Ce lipsește din invitație? „Dragă Sorin, te invit la carnavalul clasei, la școală! Bianca”",
+   "când",
+   [
+    "unde",
+    "semnătura",
+    "la ce"
+   ],
+   "Sorin știe unde, dar nu știe în ce zi și la ce oră.",
+   "🎭"
+  ],
+  [
+   "Andrei a primit: „Dragă Andrei, te invit la ziua mea! Te aștept cu drag! Mihai”. Ce nu știe Andrei?",
+   "când și unde",
+   [
+    "cine l-a invitat",
+    "la ce e invitat",
+    "cui i se scrie"
+   ],
+   "Lipsesc ziua, ora și locul.",
+   "🎈"
+  ],
+  [
+   "Ce întrebare îi pune Ana Marei, după invitația fără „când”?",
+   "În ce zi și la ce oră?",
+   [
+    "Unde e parcul?",
+    "Cine ești?",
+    "Ce culoare are tortul?"
+   ],
+   "Ana trebuie să afle când."
+  ],
+  [
+   "Care invitație e completă?",
+   "„Dragă Dan, te invit la ziua mea, sâmbătă, la 11, în parc! Sara”",
+   [
+    "„Dragă Dan, te invit la ziua mea! Sara”",
+    "„Te invit la ziua mea, sâmbătă, în parc!”",
+    "„Dragă Dan, sâmbătă, la 11, în parc, la ziua lui Matei și a mea! Sara”"
+   ],
+   "Are cui, la ce, când, unde, de la cine.",
+   "🎈"
+  ],
+  [
+   "Care felicitare e potrivită pentru ziua bunicii?",
+   "„Dragă bunico, la mulți ani! Cu drag, Ilie”",
+   [
+    "„Dragă bunico, Crăciun fericit! Cu drag, Ilie”",
+    "„Dragă bunico, te invit sâmbătă la 5! Ilie”",
+    "„Bunico, Paște fericit, cu ouă roșii! Ilie”"
+   ],
+   "De ziua cuiva urăm „La mulți ani!”.",
+   "🎂"
+  ],
+  [
+   "Care felicitare e potrivită de Crăciun?",
+   "„Dragă mătușă, Crăciun fericit! Cu drag, Ana”",
+   [
+    "„Dragă mătușă, Paște fericit și ouă roșii! Ana”",
+    "„Dragă mătușă, te aștept la mine la 3! Ana”",
+    "„Mătușă, la mulți ani de ziua ta! Ana”"
+   ],
+   "De Crăciun urăm „Crăciun fericit!”.",
+   "🎄"
+  ],
+  [
+   "Pe o felicitare de Crăciun, Radu a desenat un ou încondeiat. Ce îi spui?",
+   "Desenează un brad.",
+   [
+    "E foarte potrivit.",
+    "Desenează un tort de ziua lui.",
+    "Nu mai desena nimic acolo."
+   ],
+   "Bradul se potrivește la Crăciun.",
+   "🎄"
+  ],
+  [
+   "Pe o invitație, Mara a scris „Când: la ora 5”. Ce mai trebuie?",
+   "ziua",
+   [
+    "ora",
+    "o urare de Crăciun",
+    "un brad"
+   ],
+   "Când = ziua și ora."
+  ],
+  [
+   "Ce mesaj cheamă și urează în același timp?",
+   "„La mulți ani! Te aștept la petrecere, sâmbătă, la 4, la mine!”",
+   [
+    "„La mulți ani!”",
+    "„Te aștept sâmbătă!”",
+    "„Crăciun fericit!”"
+   ],
+   "Are și urare, și chemare cu când și unde."
+  ],
+  [
+   "De ce scriem „Unde:” pe invitație?",
+   "ca să știe invitatul unde vine",
+   [
+    "ca invitația să fie mai frumoasă",
+    "ca să fie mai lungă",
+    "ca să nu vină"
+   ],
+   "Fără loc, invitatul se rătăcește."
+  ],
+  [
+   "De ce desenăm un tort pe felicitarea de ziua cuiva?",
+   "se potrivește cu ziua de naștere",
+   [
+    "e mai ușor de desenat decât un brad",
+    "e Crăciunul",
+    "e Paștele"
+   ],
+   "Desenul se potrivește cu sărbătoarea.",
+   "🎂"
+  ],
+  [
+   "Ce urare se potrivește și de ziua cuiva, și de Anul Nou?",
+   "La mulți ani!",
+   [
+    "Crăciun fericit!",
+    "Paște fericit!",
+    "Poftă bună!"
+   ],
+   "La mulți ani! se urează în ambele.",
+   "🎆"
+  ],
+  [
+   "Ce parte a invitației este „Te aștept cu drag!”?",
+   "încheierea",
+   [
+    "urarea",
+    "cui îi scrie",
+    "semnătura"
+   ],
+   "E încheierea frumoasă dinaintea semnăturii."
+  ],
+  [
+   "Ce parte a felicitării este „La mulți ani!”?",
+   "urarea",
+   [
+    "încheierea",
+    "semnătura",
+    "cui îi scrie"
+   ],
+   "Prin urare îi dorim ceva frumos."
+  ],
+  [
+   "Ce parte a felicitării este „Cu drag, Tudor”?",
+   "semnătura",
+   [
+    "urarea",
+    "cui îi scrie",
+    "desenul"
+   ],
+   "De la cine este."
+  ],
+  [
+   "Ce parte a invitației este „Unde: în parcul din cartier”?",
+   "locul",
+   [
+    "ora",
+    "urarea",
+    "semnătura"
+   ],
+   "Unde = locul."
+  ],
+  [
+   "Ce parte a invitației este „Când: sâmbătă, la ora 11”?",
+   "ziua și ora",
+   [
+    "locul",
+    "urarea",
+    "semnătura celui care invită"
+   ],
+   "Când = ziua și ora."
+  ],
+  [
+   "Ordonează invitația: 1) Sara 2) Dragă Matei, 3) te invit la ziua mea, sâmbătă, în parc!",
+   "2, 3, 1",
+   [
+    "1, 2, 3",
+    "3, 2, 1",
+    "1, 3, 2"
+   ],
+   "Cui, la ce/când/unde, de la cine."
+  ],
+  [
+   "Ordonează felicitarea: 1) La mulți ani! 2) Cu drag, Tudor 3) Dragă bunicule,",
+   "3, 1, 2",
+   [
+    "1, 2, 3",
+    "2, 1, 3",
+    "3, 2, 1"
+   ],
+   "Cui, urarea, de la cine."
+  ],
+  [
+   "Ce schimbi pe o felicitare gata făcută ca să fie pentru mama?",
+   "scrii „Dragă mamă,”",
+   [
+    "schimbi urarea în „Poftă bună!”",
+    "ștergi desenul",
+    "scrii ora"
+   ],
+   "Personalizăm: cui și de la cine."
+  ],
+  [
+   "Primești o invitație: „Dragă Tudor, te invit la serbare, vineri, la ora 12, în sala de sport! Doamna învățătoare”. Unde mergi?",
+   "în sala de sport",
+   [
+    "în parc",
+    "la cofetăria din colț",
+    "acasă la doamna"
+   ],
+   "Scrie: în sala de sport.",
+   "🏫"
+  ],
+  [
+   "Primești o invitație: „Dragă Tudor, te invit la serbare, vineri, la ora 12, în sala de sport! Doamna învățătoare”. Cine te invită?",
+   "doamna învățătoare",
+   [
+    "Tudor",
+    "mama",
+    "colegii"
+   ],
+   "Semnătura arată de la cine e.",
+   "🏫"
+  ],
+  [
+   "Primești o invitație: „Dragă Tudor, te invit la serbare, vineri, la ora 12, în sala de sport! Doamna învățătoare”. La ce ești invitat?",
+   "la serbare",
+   [
+    "la ziua ei",
+    "la film",
+    "la ora de sport"
+   ],
+   "Scrie: la serbare.",
+   "🏫"
+  ],
+  [
+   "Care invitație are TOATE părțile?",
+   "„Dragă Ana, te invit la teatru, joi, la 5, la Teatrul de păpuși! Ion”",
+   [
+    "„Te invit la teatru, joi, la 5! Ion”",
+    "„Dragă Ana, te invit la teatru! Ion”",
+    "„Dragă Ana, joi, la 5, la teatru!”"
+   ],
+   "Are cui, la ce, când, unde, de la cine.",
+   "🎭"
+  ],
+  [
+   "Ce greșeală are felicitarea „Dragă tată, te aștept sâmbătă la ora 3! Cu drag, Ana”?",
+   "nu are urare",
+   [
+    "nu are semnătură",
+    "nu spune cui",
+    "nu are nicio greșeală"
+   ],
+   "Felicitarea trebuie să aibă o urare."
+  ],
+  [
+   "Ce greșeală are invitația „Dragă Dan, La mulți ani! Mara”?",
+   "nu cheamă nicăieri",
+   [
+    "nu are semnătură",
+    "nu spune cui",
+    "nu are nicio greșeală"
+   ],
+   "E o urare, nu o invitație."
+  ],
+  [
+   "O invitație fără „când” și „unde” e completă.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Invitatul nu știe când și unde să vină."
+  ],
+  [
+   "„Te aștept cu drag!” se potrivește la sfârșitul unei invitații.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "E o încheiere frumoasă."
+  ],
+  [
+   "Pe felicitarea de Paște se potrivește un ou încondeiat.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Ouăle încondeiate sunt de Paște."
+  ],
+  [
+   "Mama primește: „Dragă mamă, te invit la serbare, joi, la ora 10, la școală! Ioana”. La ce oră vine mama?",
+   "la ora 10",
+   [
+    "la ora 12",
+    "la ora 1",
+    "seara"
+   ],
+   "Scrie: la ora 10.",
+   "🎭"
+  ],
+  [
+   "Bunicul primește: „Dragă bunicule, la mulți ani! Îți doresc multă sănătate! Cu drag, Tudor”. De ce?",
+   "e ziua lui",
+   [
+    "e Paștele",
+    "e o serbare",
+    "vine Tudor la el"
+   ],
+   "La mulți ani! de ziua lui.",
+   "🎂"
+  ],
+  [
+   "Ana vrea să-l cheme pe Dan la ziua ei și să-i spună unde. Ce scrie?",
+   "Unde: la mine acasă",
+   [
+    "La mulți ani!",
+    "Cu drag,",
+    "Crăciun fericit și sănătate!"
+   ],
+   "Locul se scrie la „Unde:”."
+  ],
+  [
+   "Ce urare NU se potrivește de Crăciun?",
+   "Paște fericit!",
+   [
+    "Crăciun fericit!",
+    "Sărbători fericite!",
+    "Un An Nou fericit!"
+   ],
+   "Paște fericit! e de Paște.",
+   "🎄"
+  ],
+  [
+   "Ce urare NU se potrivește de ziua cuiva?",
+   "Crăciun fericit!",
+   [
+    "La mulți ani!",
+    "Multă sănătate!",
+    "Să fii mereu fericit!"
+   ],
+   "Crăciun fericit! e de Crăciun.",
+   "🎂"
+  ],
+  [
+   "Sara uită să scrie „Unde:”. Ce se poate întâmpla?",
+   "Matei nu știe unde să vină.",
+   [
+    "Matei vine la timp, fără grijă.",
+    "Matei nu știe cine îl invită.",
+    "Petrecerea se mută."
+   ],
+   "Fără loc, Matei nu găsește petrecerea."
+  ],
+  [
+   "Mihai uită să semneze invitația. Ce nu știe colegul lui?",
+   "cine îl invită",
+   [
+    "când e petrecerea",
+    "unde e petrecerea",
+    "la ce e invitat"
+   ],
+   "Semnătura arată de la cine e."
+  ],
+  [
+   "Care este o încheiere potrivită pentru invitație?",
+   "Te aștept cu drag!",
+   [
+    "La mulți ani!",
+    "Crăciun fericit!",
+    "Poftă bună!"
+   ],
+   "Încheierea invitației cheamă cu drag."
+  ],
+  [
+   "Care este o încheiere potrivită pentru felicitare?",
+   "Cu drag,",
+   [
+    "Te aștept la 5!",
+    "Unde: în parc",
+    "Când: luni"
+   ],
+   "Felicitarea se încheie cu „Cu drag,” și numele."
+  ],
+  [
+   "Pe o felicitare gata desenată scrie „Dragă ___, la mulți ani!”. Ce completezi?",
+   "numele celui sărbătorit",
+   [
+    "numele tău",
+    "ora",
+    "locul unde e petrecerea mare"
+   ],
+   "Completăm cui îi urăm."
+  ],
+  [
+   "Pe o felicitare gata desenată scrie „Cu drag, ___”. Ce completezi?",
+   "numele tău",
+   [
+    "numele celui sărbătorit",
+    "ora",
+    "urarea"
+   ],
+   "Semnăm cu numele nostru."
+  ],
+  [
+   "Ce urare e potrivită pentru o prietenă care împlinește 7 ani?",
+   "La mulți ani, Ioana!",
+   [
+    "Paște fericit, Ioana!",
+    "Te aștept la 5, Ioana!",
+    "Crăciun fericit, Ioana!"
+   ],
+   "De ziua ei urăm „La mulți ani!”.",
+   "🎂"
+  ],
+  [
+   "Ce trebuie să schimbi ca invitația „Dragă Ana, te invit la ziua mea, sâmbătă, la 5, în parc! Mara” să fie pentru Dan?",
+   "Dragă Dan,",
+   [
+    "sâmbătă",
+    "în parc",
+    "Mara"
+   ],
+   "Schimbăm cui îi scriem."
+  ],
+  [
+   "Mara vrea ca petrecerea să fie duminică, nu sâmbătă. Ce schimbă pe invitație?",
+   "ziua de la „Când:”",
+   [
+    "locul de la „Unde:”",
+    "semnătura",
+    "cui îi scrie"
+   ],
+   "Ziua se scrie la „Când:”."
+  ],
+  [
+   "Petrecerea se mută din parc la cofetărie. Ce schimbi pe invitație?",
+   "ce scrie la „Unde:”",
+   [
+    "ce scrie la „Când:”",
+    "semnătura",
+    "urarea"
+   ],
+   "Locul se scrie la „Unde:”."
+  ],
+  [
+   "Care întrebare NU primește răspuns într-o invitație?",
+   "Ce culoare are tortul?",
+   [
+    "Când?",
+    "Unde?",
+    "De la cine?"
+   ],
+   "Invitația spune cui, la ce, când, unde, de la cine."
+  ],
+  [
+   "Ce scrie un copil pe felicitarea pentru mama, de ziua ei, după urare?",
+   "Cu drag, Ana",
+   [
+    "Când: luni",
+    "Unde: acasă",
+    "Dragă mamă,"
+   ],
+   "După urare: „Cu drag,” și numele."
+  ],
+  [
+   "Ce lipsește? „Dragă Mihai, te invit la ziua mea, vineri, la ora 6, la mine acasă! Te aștept cu drag!”",
+   "semnătura",
+   [
+    "când",
+    "unde",
+    "cui îi scrie"
+   ],
+   "Nu știm de la cine e."
+  ],
+  [
+   "Ce lipsește? „Dragă bunico, Cu drag, Ilinca”",
+   "urarea",
+   [
+    "semnătura",
+    "cui îi scrie",
+    "nimic"
+   ],
+   "Felicitarea are nevoie de urare."
+  ],
+  [
+   "Ilinca vrea să-i ureze bunicii și s-o cheme la serbare. Ce face?",
+   "scrie și felicitare, și invitație",
+   [
+    "nu scrie nimic",
+    "scrie doar o rețetă",
+    "scrie doar data, sus, în dreapta paginii"
+   ],
+   "Urează și cheamă: două mesaje."
+  ],
+  [
+   "Ce mesaj NU e o felicitare?",
+   "Vino joi, la 4, la mine!",
+   [
+    "La mulți ani!",
+    "Crăciun fericit!",
+    "Paște fericit!"
+   ],
+   "Acesta cheamă, deci e invitație."
+  ],
+  [
+   "Ce mesaj NU e o invitație?",
+   "Sărbători fericite!",
+   [
+    "Vino joi, la 4, la mine!",
+    "Te aștept la teatru, luni, la 5!",
+    "Te invit sâmbătă, în parc!"
+   ],
+   "Acesta urează, deci e felicitare."
+  ],
+  [
+   "Pe invitația Sarei scrie „sâmbătă, la ora 11”. Ce oră e?",
+   "11",
+   [
+    "10",
+    "12",
+    "1"
+   ],
+   "Scrie: la ora 11."
+  ],
+  [
+   "Matei vine la petrecerea Sarei. Ce poate face după ce citește invitația?",
+   "vine sâmbătă, la 11, în parc",
+   [
+    "vine duminică, la 5, acasă",
+    "vine luni, la școală",
+    "nu poate afla unde să vină deloc"
+   ],
+   "Invitația spune când și unde."
+  ],
+  [
+   "Ce felicitare e potrivită pentru ziua tatălui tău?",
+   "„Dragă tată, la mulți ani! Cu drag, Ion”",
+   [
+    "„Dragă tată, Paște fericit cu ouă roșii! Ion”",
+    "„Dragă tată, vino sâmbătă la mine la 5! Ion”",
+    "„Tată, Crăciun fericit și un An Nou bun! Ion”"
+   ],
+   "De ziua tatălui urăm „La mulți ani!”."
+  ],
+  [
+   "Ce întrebare îți pui când scrii o invitație?",
+   "Când și unde are loc?",
+   [
+    "Ce culoare are cerul?",
+    "Câți ani are bunicul?",
+    "Ce mâncăm diseară?"
+   ],
+   "Invitatul trebuie să știe când și unde."
+  ]
+ ]
+}

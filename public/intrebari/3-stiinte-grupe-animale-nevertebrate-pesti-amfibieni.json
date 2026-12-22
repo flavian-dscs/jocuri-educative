@@ -1,0 +1,1829 @@
+{
+ "id": "3-stiinte-grupe-animale-nevertebrate-pesti-amfibieni",
+ "titlu": "Grupele de animale (I): insecte, pești, amfibieni",
+ "clasa": 3,
+ "materie": "stiinte",
+ "usor": [
+  [
+   "Câte picioare are o insectă?",
+   "șase",
+   [
+    "opt",
+    "patru",
+    "zece"
+   ],
+   "Toate insectele au șase picioare, prinse de torace.",
+   "🐜"
+  ],
+  [
+   "Câte antene are o insectă pe cap?",
+   "două",
+   [
+    "patru",
+    "șase",
+    "opt"
+   ],
+   "Insectele au pe cap două antene.",
+   "🐜"
+  ],
+  [
+   "Din câte părți este format corpul unei insecte?",
+   "trei",
+   [
+    "două",
+    "patru",
+    "cinci"
+   ],
+   "Corpul insectei are cap, torace și abdomen.",
+   "🐜"
+  ],
+  [
+   "Care animal este insectă?",
+   "albina",
+   [
+    "păianjenul",
+    "râma",
+    "melcul"
+   ],
+   "Albina are șase picioare și corpul din trei părți: e insectă.",
+   "🐝"
+  ],
+  [
+   "Care animal este insectă?",
+   "furnica",
+   [
+    "broasca",
+    "păianjenul",
+    "știuca"
+   ],
+   "Furnica are șase picioare și două antene: e insectă.",
+   "🐜"
+  ],
+  [
+   "Care animal este insectă?",
+   "fluturele",
+   [
+    "melcul",
+    "tritonul",
+    "păianjenul"
+   ],
+   "Fluturele are șase picioare și aripi: e insectă.",
+   "🦋"
+  ],
+  [
+   "Care animal este insectă?",
+   "lăcusta",
+   [
+    "râma",
+    "salamandra",
+    "crapul"
+   ],
+   "Lăcusta are corpul din trei părți și șase picioare.",
+   "🦗"
+  ],
+  [
+   "Care animal este insectă?",
+   "gărgărița",
+   [
+    "păianjenul",
+    "melcul",
+    "broasca"
+   ],
+   "Gărgărița are șase picioare și două antene: e insectă.",
+   "🐞"
+  ],
+  [
+   "Câte picioare are păianjenul?",
+   "opt",
+   [
+    "șase",
+    "patru",
+    "zece"
+   ],
+   "Păianjenul are opt picioare, de aceea nu e insectă.",
+   "🕷️"
+  ],
+  [
+   "Care animal NU este insectă?",
+   "păianjenul",
+   [
+    "albina",
+    "furnica",
+    "fluturele"
+   ],
+   "Păianjenul are opt picioare, deci nu e insectă.",
+   "🕷️"
+  ],
+  [
+   "Unde trăiesc peștii?",
+   "numai în apă",
+   [
+    "numai pe uscat",
+    "în apă și pe uscat",
+    "în copaci"
+   ],
+   "Peștii trăiesc numai în apă.",
+   "🐟"
+  ],
+  [
+   "Cu ce este acoperit corpul peștelui?",
+   "cu solzi",
+   [
+    "cu pene",
+    "cu blană",
+    "cu piele umedă"
+   ],
+   "Corpul peștilor este acoperit cu solzi.",
+   "🐟"
+  ],
+  [
+   "Prin ce respiră peștii?",
+   "prin branhii",
+   [
+    "prin plămâni",
+    "prin solzi",
+    "prin înotătoare"
+   ],
+   "Peștii respiră prin branhii aerul dizolvat în apă.",
+   "🐟"
+  ],
+  [
+   "Cu ce înoată peștii?",
+   "cu înotătoarele",
+   [
+    "cu solzii",
+    "cu branhiile",
+    "cu picioarele"
+   ],
+   "Peștii înoată cu ajutorul înotătoarelor.",
+   "🐟"
+  ],
+  [
+   "Cum se numesc ouăle peștilor?",
+   "icre",
+   [
+    "mormoloci",
+    "omizi",
+    "semințe"
+   ],
+   "Femelele peștilor depun ouă mici, numite icre.",
+   "🐟"
+  ],
+  [
+   "Care animal este pește?",
+   "crapul",
+   [
+    "delfinul",
+    "tritonul",
+    "broasca"
+   ],
+   "Crapul are solzi, înotătoare și branhii: e pește.",
+   "🐟"
+  ],
+  [
+   "Care animal este pește?",
+   "știuca",
+   [
+    "salamandra",
+    "delfinul",
+    "râma"
+   ],
+   "Știuca trăiește în apă, are solzi și branhii: e pește.",
+   "🐟"
+  ],
+  [
+   "Care animal este pește?",
+   "păstrăvul",
+   [
+    "tritonul",
+    "delfinul",
+    "melcul"
+   ],
+   "Păstrăvul trăiește în râurile de munte și e pește.",
+   "🐠"
+  ],
+  [
+   "Care animal este amfibian?",
+   "broasca",
+   [
+    "știuca",
+    "albina",
+    "păianjenul"
+   ],
+   "Broasca are pielea umedă și trăiește și în apă, și pe uscat.",
+   "🐸"
+  ],
+  [
+   "Care animal este amfibian?",
+   "salamandra",
+   [
+    "șopârla",
+    "crapul",
+    "furnica"
+   ],
+   "Salamandra are pielea umedă, fără solzi: e amfibian.",
+   "🦎"
+  ],
+  [
+   "Care animal este amfibian?",
+   "tritonul",
+   [
+    "somnul",
+    "lăcusta",
+    "melcul"
+   ],
+   "Tritonul este amfibian, ca broasca și salamandra.",
+   "🦎"
+  ],
+  [
+   "Cum este pielea amfibienilor?",
+   "umedă",
+   [
+    "cu solzi",
+    "cu pene",
+    "cu blană"
+   ],
+   "Amfibienii au pielea goală și mereu umedă.",
+   "🐸"
+  ],
+  [
+   "Cum se numește puiul broaștei?",
+   "mormoloc",
+   [
+    "omidă",
+    "icră",
+    "pui de pește"
+   ],
+   "Din oul broaștei iese un mormoloc.",
+   "🐸"
+  ],
+  [
+   "Unde își depune broasca ouăle?",
+   "în apă",
+   [
+    "pe uscat",
+    "în copac",
+    "în nisip"
+   ],
+   "Broasca depune ouăle în apă.",
+   "🐸"
+  ],
+  [
+   "Unde trăiesc amfibienii?",
+   "și în apă, și pe uscat",
+   [
+    "numai în apă",
+    "numai în aer",
+    "numai pe uscat"
+   ],
+   "Amfibienii își duc viața și în apă, și pe uscat.",
+   "🐸"
+  ],
+  [
+   "Prin ce respiră mormolocul?",
+   "prin branhii",
+   [
+    "prin plămâni",
+    "prin antene",
+    "prin piele uscată"
+   ],
+   "Mormolocul trăiește în apă și respiră prin branhii, ca peștii.",
+   "〰️"
+  ],
+  [
+   "Ce are mormolocul, ca un pește mic?",
+   "coadă",
+   [
+    "aripi",
+    "antene",
+    "șase picioare"
+   ],
+   "Mormolocul are coadă și branhii, ca un pește mic.",
+   "〰️"
+  ],
+  [
+   "Unde are insecta antenele?",
+   "pe cap",
+   [
+    "pe abdomen",
+    "pe torace",
+    "pe picioare"
+   ],
+   "Antenele insectei sunt pe cap.",
+   "🐜"
+  ],
+  [
+   "De ce parte a corpului sunt prinse picioarele insectei?",
+   "de torace",
+   [
+    "de cap",
+    "de abdomen",
+    "de antene"
+   ],
+   "Cele șase picioare ale insectei sunt prinse de torace.",
+   "🐜"
+  ],
+  [
+   "Cum se mai numește coloana vertebrală?",
+   "șira spinării",
+   [
+    "coaja tare",
+    "scheletul aripii",
+    "solzul mare"
+   ],
+   "Coloana vertebrală se mai numește șira spinării.",
+   "🦴"
+  ],
+  [
+   "Cum se numesc animalele fără coloană vertebrală?",
+   "nevertebrate",
+   [
+    "vertebrate",
+    "amfibieni",
+    "pești"
+   ],
+   "Animalele fără coloană vertebrală sunt nevertebrate.",
+   "🐌"
+  ],
+  [
+   "Cum se numesc animalele cu coloană vertebrală?",
+   "vertebrate",
+   [
+    "nevertebrate",
+    "insecte",
+    "antene"
+   ],
+   "Animalele cu coloană vertebrală sunt vertebrate.",
+   "🐟"
+  ],
+  [
+   "Care animal este nevertebrat?",
+   "melcul",
+   [
+    "peștele",
+    "broasca",
+    "pasărea"
+   ],
+   "Melcul nu are coloană vertebrală.",
+   "🐌"
+  ],
+  [
+   "Care animal este vertebrat?",
+   "peștele",
+   [
+    "râma",
+    "melcul",
+    "gărgărița"
+   ],
+   "Peștele are coloană vertebrală.",
+   "🐟"
+  ],
+  [
+   "Care animal NU are coloană vertebrală?",
+   "râma",
+   [
+    "broasca",
+    "crapul",
+    "salamandra"
+   ],
+   "Râma este nevertebrată: nu are coloană.",
+   "🪱"
+  ],
+  [
+   "Multe insecte au și aripi.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Fluturele, albina și gărgărița au aripi.",
+   "🦋"
+  ],
+  [
+   "Păianjenul este insectă.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Păianjenul are opt picioare, deci nu e insectă.",
+   "🕷️"
+  ],
+  [
+   "Peștii respiră prin plămâni.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Peștii respiră prin branhii.",
+   "🐟"
+  ],
+  [
+   "Broasca este amfibian.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Broasca are pielea umedă și trăiește în apă și pe uscat.",
+   "🐸"
+  ],
+  [
+   "Delfinul este pește.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Delfinul respiră cu plămâni, deci nu e pește.",
+   "🐬"
+  ],
+  [
+   "Care animal trăiește în apă, dar NU este pește?",
+   "delfinul",
+   [
+    "crapul",
+    "știuca",
+    "somnul"
+   ],
+   "Delfinul respiră cu plămâni și iese la suprafață după aer.",
+   "🐬"
+  ],
+  [
+   "Care pește trăiește în Marea Neagră?",
+   "hamsia",
+   [
+    "păstrăvul",
+    "tritonul",
+    "broasca"
+   ],
+   "Hamsia, scrumbia și calcanul trăiesc în Marea Neagră.",
+   "🐟"
+  ],
+  [
+   "Care este prima parte a corpului unei insecte?",
+   "capul",
+   [
+    "abdomenul",
+    "toracele",
+    "aripa"
+   ],
+   "Corpul insectei: capul, apoi toracele, apoi abdomenul.",
+   "🐜"
+  ],
+  [
+   "Care este ultima parte a corpului unei insecte?",
+   "abdomenul",
+   [
+    "capul",
+    "toracele",
+    "antena"
+   ],
+   "Abdomenul este partea din spate a insectei.",
+   "🐜"
+  ],
+  [
+   "Ce iese din oul broaștei?",
+   "un mormoloc",
+   [
+    "o omidă",
+    "o broscuță cu plămâni",
+    "o icră"
+   ],
+   "Din oul broaștei iese mormolocul, cu coadă și branhii.",
+   "🐸"
+  ],
+  [
+   "Ce grupă de animale are solzi, înotătoare și branhii?",
+   "peștii",
+   [
+    "insectele",
+    "amfibienii",
+    "păianjenii"
+   ],
+   "Solzii, înotătoarele și branhiile sunt semnele peștilor.",
+   "🐟"
+  ],
+  [
+   "Ce grupă de animale are șase picioare și antene?",
+   "insectele",
+   [
+    "peștii",
+    "amfibienii",
+    "păianjenii"
+   ],
+   "Insectele au șase picioare și două antene.",
+   "🐞"
+  ],
+  [
+   "Ce grupă de animale are pielea umedă și fără solzi?",
+   "amfibienii",
+   [
+    "peștii",
+    "insectele",
+    "melcii"
+   ],
+   "Amfibienii au pielea goală și umedă.",
+   "🐸"
+  ],
+  [
+   "Somnul care trăiește în râuri este...",
+   "un pește",
+   [
+    "un amfibian",
+    "o insectă",
+    "un melc"
+   ],
+   "Somnul este un pește din râurile și lacurile noastre.",
+   "🐟"
+  ],
+  [
+   "Calcanul din Marea Neagră este...",
+   "un pește",
+   [
+    "un amfibian",
+    "o insectă",
+    "un mamifer"
+   ],
+   "Calcanul trăiește în Marea Neagră și e pește.",
+   "🐡"
+  ],
+  [
+   "Prin ce respiră broasca adultă?",
+   "prin plămâni și piele",
+   [
+    "doar prin branhii",
+    "prin antene",
+    "prin solzi"
+   ],
+   "Broasca adultă respiră prin plămâni și prin piele.",
+   "🐸"
+  ],
+  [
+   "Ce ia branhia peștelui din apă?",
+   "aerul dizolvat",
+   [
+    "nisipul fin",
+    "sarea mării",
+    "icrele mici"
+   ],
+   "Branhiile iau aerul care este dizolvat în apă.",
+   "🐟"
+  ],
+  [
+   "Câte părți are corpul păianjenului?",
+   "două",
+   [
+    "trei",
+    "patru",
+    "una"
+   ],
+   "Corpul păianjenului are două părți, nu trei ca la insecte.",
+   "🕷️"
+  ],
+  [
+   "Care animal are opt picioare?",
+   "păianjenul",
+   [
+    "albina",
+    "furnica",
+    "lăcusta"
+   ],
+   "Păianjenul are opt picioare, insectele au șase.",
+   "🕷️"
+  ],
+  [
+   "Melcul are coloană vertebrală.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Melcul este nevertebrat: nu are coloană.",
+   "🐌"
+  ],
+  [
+   "Ce formă are, de obicei, corpul peștelui?",
+   "alungită",
+   [
+    "rotundă ca mingea",
+    "pătrată",
+    "plată ca foaia"
+   ],
+   "Peștii au corpul alungit, bun pentru înot.",
+   "🐟"
+  ]
+ ],
+ "normal": [
+  [
+   "Gărgărița, melcul și râma sunt...",
+   "nevertebrate",
+   [
+    "vertebrate",
+    "pești",
+    "amfibieni"
+   ],
+   "Ele nu au coloană vertebrală, deci sunt nevertebrate.",
+   "🐞"
+  ],
+  [
+   "Peștele, broasca și pasărea sunt...",
+   "vertebrate",
+   [
+    "nevertebrate",
+    "insecte",
+    "amfibieni"
+   ],
+   "Toate au coloană vertebrală: sunt vertebrate.",
+   "🐟"
+  ],
+  [
+   "Care sunt cele trei părți ale corpului unei insecte?",
+   "cap, torace, abdomen",
+   [
+    "cap, gât, coadă",
+    "cap, aripi, picioare",
+    "torace, coadă, antene"
+   ],
+   "Corpul insectei are cap, torace și abdomen.",
+   "🐜"
+  ],
+  [
+   "De ce nu este păianjenul insectă?",
+   "are opt picioare",
+   [
+    "nu are aripi",
+    "trăiește în casă",
+    "este prea mic"
+   ],
+   "Insectele au șase picioare; păianjenul are opt și corpul din două părți.",
+   "🕷️"
+  ],
+  [
+   "Un animal mic are șase picioare și două antene. Ce este?",
+   "o insectă",
+   [
+    "un păianjen",
+    "un amfibian",
+    "un melc"
+   ],
+   "Șase picioare și două antene: semnele insectei.",
+   "🐜"
+  ],
+  [
+   "Un animal are opt picioare și corpul din două părți. Ce este?",
+   "un păianjen",
+   [
+    "o insectă",
+    "un pește",
+    "un amfibian"
+   ],
+   "Opt picioare și corp din două părți: păianjenul.",
+   "🕷️"
+  ],
+  [
+   "Ce animal NU se potrivește: albina, furnica, păianjenul, lăcusta?",
+   "păianjenul",
+   [
+    "albina",
+    "furnica",
+    "lăcusta"
+   ],
+   "Albina, furnica și lăcusta sunt insecte; păianjenul nu.",
+   "🕷️"
+  ],
+  [
+   "Ce animal NU se potrivește: crapul, știuca, delfinul, somnul?",
+   "delfinul",
+   [
+    "crapul",
+    "știuca",
+    "somnul"
+   ],
+   "Crapul, știuca și somnul sunt pești; delfinul respiră cu plămâni.",
+   "🐬"
+  ],
+  [
+   "Ce animal NU se potrivește: broasca, salamandra, tritonul, știuca?",
+   "știuca",
+   [
+    "broasca",
+    "salamandra",
+    "tritonul"
+   ],
+   "Știuca e pește; celelalte sunt amfibieni.",
+   "🐟"
+  ],
+  [
+   "Ce animal NU se potrivește: gărgărița, fluturele, albina, râma?",
+   "râma",
+   [
+    "gărgărița",
+    "fluturele",
+    "albina"
+   ],
+   "Râma nu are picioare; celelalte sunt insecte.",
+   "🪱"
+  ],
+  [
+   "De ce iese delfinul la suprafața apei?",
+   "ca să ia aer",
+   [
+    "ca să mănânce alge",
+    "ca să depună icre",
+    "ca să se usuce"
+   ],
+   "Delfinul respiră cu plămâni, deci ia aer de deasupra apei.",
+   "🐬"
+  ],
+  [
+   "Ce le lipsește peștilor, pe care îl au broaștele adulte?",
+   "plămânii",
+   [
+    "branhiile",
+    "coloana",
+    "ouăle"
+   ],
+   "Peștii respiră prin branhii; broasca adultă are plămâni.",
+   "🐸"
+  ],
+  [
+   "Ce se întâmplă cu coada mormolocului când crește?",
+   "dispare",
+   [
+    "se face mai lungă",
+    "devine aripă",
+    "devine înotătoare"
+   ],
+   "Mormolocului îi cresc picioarele, iar coada dispare.",
+   "🐸"
+  ],
+  [
+   "Ce îi cresc mormolocului când se transformă în broască?",
+   "picioarele",
+   [
+    "antenele",
+    "aripile",
+    "solzii"
+   ],
+   "Mormolocului îi cresc picioare și apar plămânii.",
+   "🐸"
+  ],
+  [
+   "Ordinea corectă din viața broaștei este:",
+   "ou, mormoloc, broască",
+   [
+    "mormoloc, ou, broască",
+    "broască, mormoloc, ou",
+    "ou, broască, mormoloc"
+   ],
+   "Din ou iese mormolocul, care devine broască.",
+   "🐸"
+  ],
+  [
+   "De ce au amfibienii nevoie de apă curată?",
+   "ca să-și crească puii",
+   [
+    "ca să-și spele solzii",
+    "ca să bea mai mult",
+    "ca să zboare"
+   ],
+   "Ouăle și mormolocii trăiesc în apă, deci apa trebuie să fie curată.",
+   "💧"
+  ],
+  [
+   "Pielea amfibienilor este...",
+   "goală și umedă",
+   [
+    "uscată, cu solzi",
+    "cu pene moi",
+    "acoperită cu blană"
+   ],
+   "Amfibienii au pielea fără solzi și mereu umedă.",
+   "🐸"
+  ],
+  [
+   "Salamandra este amfibian pentru că...",
+   "are pielea umedă",
+   [
+    "are solzi uscați",
+    "are șase picioare",
+    "respiră prin branhii toată viața"
+   ],
+   "Pielea goală și umedă arată că e amfibian.",
+   "🦎"
+  ],
+  [
+   "Pe ce parte a corpului își are insecta cele șase picioare?",
+   "pe torace",
+   [
+    "pe cap",
+    "pe abdomen",
+    "pe antene"
+   ],
+   "Picioarele insectei sunt prinse de torace.",
+   "🐜"
+  ],
+  [
+   "Pe ce parte a corpului sunt, de obicei, aripile insectelor?",
+   "pe torace",
+   [
+    "pe cap",
+    "pe abdomen",
+    "pe antene"
+   ],
+   "Aripile, ca și picioarele, sunt prinse de torace.",
+   "🦋"
+  ],
+  [
+   "Care pește trăiește în râurile de munte?",
+   "păstrăvul",
+   [
+    "hamsia",
+    "scrumbia",
+    "calcanul"
+   ],
+   "Păstrăvul trăiește în râuri; hamsia, scrumbia și calcanul, în mare.",
+   "🐠"
+  ],
+  [
+   "Care pește trăiește în Marea Neagră?",
+   "scrumbia",
+   [
+    "păstrăvul",
+    "crapul",
+    "știuca"
+   ],
+   "Scrumbia, hamsia și calcanul trăiesc în Marea Neagră.",
+   "🐟"
+  ],
+  [
+   "Care pește trăiește în lacurile și râurile noastre?",
+   "crapul",
+   [
+    "hamsia",
+    "calcanul",
+    "scrumbia"
+   ],
+   "Crapul trăiește în râuri și lacuri cu apă dulce.",
+   "🐟"
+  ],
+  [
+   "Ce are peștele care îl ajută să înoate?",
+   "înotătoarele",
+   [
+    "solzii",
+    "branhiile",
+    "icrele"
+   ],
+   "Înotătoarele îl ajută pe pește să înoate.",
+   "🐟"
+  ],
+  [
+   "Ce rol au solzii peștelui?",
+   "acoperă corpul",
+   [
+    "îl ajută să respire",
+    "îl ajută să audă",
+    "fac icre"
+   ],
+   "Solzii acoperă și protejează corpul peștelui.",
+   "🐟"
+  ],
+  [
+   "Peștii depun ouă mici numite icre.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Femelele peștilor depun icre.",
+   "🐟"
+  ],
+  [
+   "Broasca adultă respiră doar prin branhii.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Broasca adultă respiră prin plămâni și prin piele.",
+   "🐸"
+  ],
+  [
+   "Toate insectele au corpul din trei părți.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Cap, torace și abdomen, la toate insectele.",
+   "🐜"
+  ],
+  [
+   "Mormolocul respiră prin plămâni.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Mormolocul trăiește în apă și respiră prin branhii.",
+   "〰️"
+  ],
+  [
+   "Pe ce parte a corpului are albina antenele?",
+   "pe cap",
+   [
+    "pe torace",
+    "pe abdomen",
+    "pe aripi"
+   ],
+   "Antenele sunt pe cap, la toate insectele.",
+   "🐝"
+  ],
+  [
+   "Mormolocul seamănă cu...",
+   "un pește mic",
+   [
+    "o omidă",
+    "un păianjen",
+    "o șopârlă"
+   ],
+   "Are coadă și branhii, ca un pește mic.",
+   "〰️"
+  ],
+  [
+   "Care este puiul fluturelui?",
+   "omida",
+   [
+    "mormolocul",
+    "icra",
+    "larva de pește"
+   ],
+   "Omida este puiul fluturelui; mormolocul e al broaștei.",
+   "🐛"
+  ],
+  [
+   "Ce grupă au în comun broasca și tritonul?",
+   "amfibienii",
+   [
+    "peștii",
+    "insectele",
+    "nevertebratele"
+   ],
+   "Broasca și tritonul sunt amfibieni.",
+   "🐸"
+  ],
+  [
+   "Ce grupă au în comun hamsia și calcanul?",
+   "peștii",
+   [
+    "amfibienii",
+    "insectele",
+    "nevertebratele"
+   ],
+   "Hamsia și calcanul sunt pești din Marea Neagră.",
+   "🐟"
+  ],
+  [
+   "Ce grupă au în comun furnica și lăcusta?",
+   "insectele",
+   [
+    "peștii",
+    "amfibienii",
+    "păianjenii"
+   ],
+   "Furnica și lăcusta au șase picioare: sunt insecte.",
+   "🐜"
+  ],
+  [
+   "Ce au în comun peștii și amfibienii?",
+   "coloana vertebrală",
+   [
+    "solzii",
+    "pielea umedă",
+    "șase picioare"
+   ],
+   "Și peștii, și amfibienii sunt vertebrate.",
+   "🦴"
+  ],
+  [
+   "Ce au în comun insectele și melcul?",
+   "nu au coloană",
+   [
+    "au șase picioare",
+    "au antene două",
+    "au aripi"
+   ],
+   "Insectele și melcul sunt nevertebrate.",
+   "🐌"
+  ],
+  [
+   "Completează: Peștii respiră prin ___.",
+   "branhii",
+   [
+    "plămâni",
+    "piele",
+    "solzi"
+   ],
+   "Branhiile iau aerul dizolvat în apă.",
+   "🐟"
+  ],
+  [
+   "Completează: Corpul insectei are cap, ___ și abdomen.",
+   "torace",
+   [
+    "coadă",
+    "gât",
+    "aripă"
+   ],
+   "Cele trei părți: cap, torace, abdomen.",
+   "🐜"
+  ],
+  [
+   "Completează: Puiul broaștei se numește ___.",
+   "mormoloc",
+   [
+    "omidă",
+    "icră",
+    "larvă"
+   ],
+   "Din oul broaștei iese mormolocul.",
+   "🐸"
+  ],
+  [
+   "Completează: Amfibienii au pielea goală și ___.",
+   "umedă",
+   [
+    "uscată",
+    "solzoasă",
+    "păroasă"
+   ],
+   "Pielea amfibienilor e mereu umedă.",
+   "🐸"
+  ],
+  [
+   "Completează: Ouăle mici ale peștilor se numesc ___.",
+   "icre",
+   [
+    "mormoloci",
+    "ouă tari",
+    "semințe"
+   ],
+   "Peștii depun icre.",
+   "🐟"
+  ],
+  [
+   "Ce semn arată că un animal acvatic e pește?",
+   "are branhii și solzi",
+   [
+    "trăiește în apă",
+    "are coadă lungă",
+    "înoată repede"
+   ],
+   "Și delfinul trăiește în apă; peștele are solzi și branhii.",
+   "🐟"
+  ],
+  [
+   "Câte picioare au, împreună, două furnici?",
+   "12",
+   [
+    "8",
+    "16",
+    "10"
+   ],
+   "O furnică are 6 picioare: 6 + 6 = 12.",
+   "🐜"
+  ],
+  [
+   "Câte picioare au, împreună, un păianjen și o albină?",
+   "14",
+   [
+    "12",
+    "16",
+    "10"
+   ],
+   "Păianjenul are 8, albina are 6: 8 + 6 = 14.",
+   "🕷️"
+  ],
+  [
+   "Câte antene au, împreună, trei gărgărițe?",
+   "6",
+   [
+    "3",
+    "9",
+    "12"
+   ],
+   "Fiecare insectă are 2 antene: 2 + 2 + 2 = 6.",
+   "🐞"
+  ],
+  [
+   "Unde se transformă mormolocul în broască?",
+   "în apă",
+   [
+    "în copac",
+    "în nisipul uscat",
+    "în cuib"
+   ],
+   "Mormolocul crește în apă până devine broască.",
+   "🐸"
+  ],
+  [
+   "Ce animal din grădină este nevertebrat?",
+   "râma",
+   [
+    "broasca",
+    "vrabia",
+    "șopârla"
+   ],
+   "Râma nu are coloană vertebrală.",
+   "🪱"
+  ],
+  [
+   "Ce își trage peștele din apă prin branhii?",
+   "aerul",
+   [
+    "nisipul",
+    "sarea",
+    "lumina"
+   ],
+   "Branhiile peștelui iau aerul dizolvat în apă.",
+   "🐟"
+  ],
+  [
+   "Ce animal își duce viața și în apă, și pe uscat?",
+   "broasca",
+   [
+    "crapul",
+    "știuca",
+    "hamsia"
+   ],
+   "Broasca e amfibian: trăiește și în apă, și pe uscat.",
+   "🐸"
+  ],
+  [
+   "Pe ce parte a corpului insectei se află abdomenul?",
+   "în spate",
+   [
+    "în față",
+    "pe cap",
+    "sub antene"
+   ],
+   "Abdomenul este ultima parte, în spatele toracelui.",
+   "🐜"
+  ],
+  [
+   "Care animal are corpul acoperit cu solzi și trăiește numai în apă?",
+   "știuca",
+   [
+    "broasca",
+    "tritonul",
+    "delfinul"
+   ],
+   "Știuca e pește: solzi și viață numai în apă.",
+   "🐟"
+  ],
+  [
+   "Un animal are pielea umedă și își începe viața în apă. Ce este?",
+   "un amfibian",
+   [
+    "un pește",
+    "o insectă",
+    "un păianjen"
+   ],
+   "Pielea umedă și ouăle în apă: amfibian.",
+   "🐸"
+  ],
+  [
+   "Care grupă de nevertebrate are cele mai multe animale?",
+   "insectele",
+   [
+    "melcii",
+    "râmele",
+    "păianjenii"
+   ],
+   "Cele mai multe nevertebrate sunt insecte.",
+   "🐞"
+  ],
+  [
+   "Cum este coloana vertebrală la gărgăriță?",
+   "nu are deloc",
+   [
+    "e foarte scurtă",
+    "e moale",
+    "e din solzi"
+   ],
+   "Gărgărița e insectă, deci nevertebrată: nu are coloană.",
+   "🐞"
+  ],
+  [
+   "Ce animal are corpul din trei părți și aripi colorate?",
+   "fluturele",
+   [
+    "păianjenul",
+    "melcul",
+    "tritonul"
+   ],
+   "Fluturele e o insectă cu aripi colorate.",
+   "🦋"
+  ]
+ ],
+ "greu": [
+  [
+   "Ionuț a găsit un animal cu opt picioare. El spune că e insectă. Are dreptate?",
+   "nu, e un păianjen",
+   [
+    "da, e o insectă",
+    "da, e un fluture",
+    "nu, e un amfibian"
+   ],
+   "Insectele au șase picioare; opt are păianjenul.",
+   "🕷️"
+  ],
+  [
+   "Maria vede în lac un animal care iese des la suprafață să ia aer. Ce NU poate fi?",
+   "un pește",
+   [
+    "un delfin",
+    "o broască",
+    "un triton"
+   ],
+   "Peștii nu ies după aer: respiră prin branhii în apă.",
+   "🐟"
+  ],
+  [
+   "Un animal are coadă, trăiește în apă și respiră prin branhii, dar va avea plămâni. Ce este?",
+   "un mormoloc",
+   [
+    "un pește mic",
+    "un delfin mic",
+    "o icră de crap"
+   ],
+   "Mormolocul are branhii, apoi apar plămânii când devine broască.",
+   "〰️"
+  ],
+  [
+   "Andrei spune: „Broasca e pește cât e mică.” Ce îi răspunzi?",
+   "e amfibian toată viața",
+   [
+    "are dreptate",
+    "e insectă la început",
+    "e pește toată viața"
+   ],
+   "Mormolocul doar seamănă cu un pește; broasca e amfibian toată viața.",
+   "🐸"
+  ],
+  [
+   "De ce dispar broaștele dintr-un lac poluat?",
+   "puii lor cresc în apă",
+   [
+    "nu mai au unde să zboare",
+    "le cad solzii de pe piele",
+    "nu mai găsesc ace de brad"
+   ],
+   "Ouăle și mormolocii au nevoie de apă curată.",
+   "🐸"
+  ],
+  [
+   "Ce semn te ajută cel mai bine să deosebești o insectă de un păianjen?",
+   "numărul picioarelor",
+   [
+    "culoarea corpului",
+    "mărimea corpului",
+    "locul unde trăiește"
+   ],
+   "Insecta are șase picioare, păianjenul opt.",
+   "🔎"
+  ],
+  [
+   "Ce semn te ajută să deosebești un pește de un amfibian?",
+   "solzii de pe corp",
+   [
+    "lungimea cozii lui",
+    "culoarea corpului",
+    "faptul că știe să înoate"
+   ],
+   "Peștele are solzi; amfibianul are pielea goală și umedă.",
+   "🔎"
+  ],
+  [
+   "Un copil găsește sub o piatră umedă un animal cu pielea umedă, fără solzi, cu coadă și patru picioare. Ce e?",
+   "o salamandră",
+   [
+    "o șopârlă verde",
+    "un păstrăv",
+    "un păianjen mare"
+   ],
+   "Pielea umedă, fără solzi: amfibian, de exemplu salamandra.",
+   "🦎"
+  ],
+  [
+   "Care afirmație este adevărată?",
+   "broasca respiră și prin piele",
+   [
+    "peștele respiră prin plămâni",
+    "păianjenul are șase picioare",
+    "insectele au patru antene"
+   ],
+   "Broasca adultă respiră prin plămâni și prin piele.",
+   "✅"
+  ],
+  [
+   "Care afirmație este greșită?",
+   "delfinul este pește",
+   [
+    "știuca este pește",
+    "tritonul este amfibian",
+    "albina este insectă"
+   ],
+   "Delfinul respiră cu plămâni, deci nu e pește.",
+   "❌"
+  ],
+  [
+   "Care afirmație este greșită?",
+   "păianjenul este insectă",
+   [
+    "furnica este insectă",
+    "crapul este pește",
+    "salamandra e amfibian"
+   ],
+   "Păianjenul are opt picioare: nu e insectă.",
+   "❌"
+  ],
+  [
+   "Care afirmație este adevărată?",
+   "peștii depun icre",
+   [
+    "broaștele depun icre pe uscat",
+    "mormolocul are plămâni",
+    "insectele au opt picioare"
+   ],
+   "Femelele peștilor depun ouă mici, numite icre.",
+   "✅"
+  ],
+  [
+   "Câte picioare au împreună 2 albine și 1 păianjen?",
+   "20",
+   [
+    "18",
+    "22",
+    "16"
+   ],
+   "6 + 6 + 8 = 20.",
+   "🐝"
+  ],
+  [
+   "Câte picioare au împreună 3 furnici?",
+   "18",
+   [
+    "24",
+    "12",
+    "9"
+   ],
+   "6 + 6 + 6 = 18.",
+   "🐜"
+  ],
+  [
+   "Într-un borcan sunt 4 gărgărițe. Câte antene au în total?",
+   "8",
+   [
+    "4",
+    "12",
+    "24"
+   ],
+   "Fiecare are 2 antene: 4 × 2 = 8.",
+   "🐞"
+  ],
+  [
+   "Pe o frunză sunt insecte cu 12 picioare în total. Câte insecte sunt?",
+   "2",
+   [
+    "3",
+    "4",
+    "6"
+   ],
+   "Fiecare insectă are 6 picioare: 6 + 6 = 12.",
+   "🍃"
+  ],
+  [
+   "Pe o pânză sunt păianjeni cu 16 picioare în total. Câți păianjeni sunt?",
+   "2",
+   [
+    "4",
+    "3",
+    "8"
+   ],
+   "Un păianjen are 8 picioare: 8 + 8 = 16.",
+   "🕸️"
+  ],
+  [
+   "Ce grupă NU are coloană vertebrală?",
+   "insectele",
+   [
+    "peștii",
+    "amfibienii",
+    "broaștele"
+   ],
+   "Insectele sunt nevertebrate.",
+   "🐞"
+  ],
+  [
+   "Care pereche conține doar vertebrate?",
+   "știuca și tritonul",
+   [
+    "râma și broasca",
+    "melcul și crapul",
+    "albina și somnul"
+   ],
+   "Știuca (pește) și tritonul (amfibian) au coloană.",
+   "🦴"
+  ],
+  [
+   "Care pereche conține doar nevertebrate?",
+   "melcul și furnica",
+   [
+    "râma și crapul",
+    "albina și broasca",
+    "fluturele și știuca"
+   ],
+   "Melcul și furnica nu au coloană.",
+   "🐌"
+  ],
+  [
+   "Care pereche conține un pește și un amfibian?",
+   "somnul și salamandra",
+   [
+    "crapul și știuca",
+    "broasca și tritonul",
+    "delfinul și hamsia"
+   ],
+   "Somnul e pește, salamandra e amfibian.",
+   "🐟"
+  ],
+  [
+   "Care pereche este greșită?",
+   "hamsia – amfibian",
+   [
+    "crapul – pește",
+    "tritonul – amfibian",
+    "lăcusta – insectă"
+   ],
+   "Hamsia este un pește din Marea Neagră.",
+   "❌"
+  ],
+  [
+   "Care pereche este greșită?",
+   "broasca – branhii la adult",
+   [
+    "peștele – solzi pe corp",
+    "mormolocul – coadă lungă",
+    "insecta – două antene"
+   ],
+   "Broasca adultă respiră prin plămâni și piele, nu prin branhii.",
+   "❌"
+  ],
+  [
+   "De ce poate trăi peștele sub apă tot timpul?",
+   "respiră prin branhii",
+   [
+    "are mulți solzi pe corp",
+    "are înotătoare mari",
+    "depune multe icre"
+   ],
+   "Branhiile iau aerul dizolvat în apă.",
+   "🐟"
+  ],
+  [
+   "Ce s-ar întâmpla cu un pește scos mult timp din apă?",
+   "nu ar mai putea respira",
+   [
+    "i-ar crește repede picioare",
+    "ar respira mult mai ușor",
+    "s-ar face o broască"
+   ],
+   "Branhiile lui iau aerul numai din apă.",
+   "🐟"
+  ],
+  [
+   "De ce trebuie să fie mereu umedă pielea broaștei?",
+   "respiră și prin piele",
+   [
+    "ca să alunece pe frunze",
+    "ca să aibă solzi",
+    "ca să nu îi crească păr"
+   ],
+   "Broasca respiră și prin piele, care trebuie să fie umedă.",
+   "💧"
+  ],
+  [
+   "Ce schimbare NU are loc când mormolocul devine broască?",
+   "îi cresc aripi",
+   [
+    "îi cresc picioarele",
+    "îi dispare coada",
+    "îi apar plămânii"
+   ],
+   "Broasca nu are aripi; celelalte schimbări au loc.",
+   "🐸"
+  ],
+  [
+   "Ce schimbare are loc când mormolocul devine broască?",
+   "apar plămânii",
+   [
+    "apar solzii",
+    "apar antenele",
+    "apar aripile"
+   ],
+   "Broasca adultă respiră prin plămâni și piele.",
+   "🐸"
+  ],
+  [
+   "Ce asemănare are mormolocul cu peștele?",
+   "respiră prin branhii",
+   [
+    "are solzi",
+    "depune icre",
+    "are șase picioare"
+   ],
+   "Mormolocul are branhii și coadă, ca un pește mic.",
+   "〰️"
+  ],
+  [
+   "Ce deosebire este între mormoloc și broasca adultă?",
+   "broasca nu are coadă",
+   [
+    "broasca are branhii",
+    "mormolocul are plămâni",
+    "mormolocul trăiește pe uscat"
+   ],
+   "Coada mormolocului dispare când devine broască.",
+   "🐸"
+  ],
+  [
+   "Ce deosebire este între insectă și păianjen?",
+   "insecta are 6 picioare",
+   [
+    "păianjenul are antene",
+    "insecta are 8 picioare",
+    "păianjenul are 3 părți"
+   ],
+   "Insecta are 6 picioare și 3 părți; păianjenul, 8 picioare și 2 părți.",
+   "🔎"
+  ],
+  [
+   "Ce animal are corpul din trei părți, dar nu are aripi?",
+   "furnica",
+   [
+    "fluturele",
+    "albina",
+    "gărgărița"
+   ],
+   "Furnica muncitoare este insectă fără aripi.",
+   "🐜"
+  ],
+  [
+   "Ce animal din apă are pielea goală și umedă?",
+   "tritonul",
+   [
+    "crapul",
+    "somnul",
+    "păstrăvul"
+   ],
+   "Tritonul e amfibian: piele goală și umedă.",
+   "🦎"
+  ],
+  [
+   "Delfinul și peștii trăiesc în apă. Prin ce se deosebesc?",
+   "delfinul are plămâni",
+   [
+    "delfinul are branhii",
+    "peștii au plămâni",
+    "delfinul are icre"
+   ],
+   "Delfinul respiră cu plămâni, peștii prin branhii.",
+   "🐬"
+  ],
+  [
+   "Ce grupă are animale care respiră prin branhii toată viața?",
+   "peștii",
+   [
+    "amfibienii",
+    "insectele",
+    "păianjenii"
+   ],
+   "Peștii respiră toată viața prin branhii; mormolocul doar la început.",
+   "🐟"
+  ],
+  [
+   "Ce grupă are animale care, la început, respiră prin branhii, iar apoi prin plămâni?",
+   "amfibienii",
+   [
+    "peștii",
+    "insectele",
+    "păianjenii"
+   ],
+   "Mormolocul are branhii; broasca adultă are plămâni.",
+   "🐸"
+  ],
+  [
+   "Elena găsește în baltă multe ouă mici, lipite, într-o masă ca de gelatină. Ce poate ieși din ele?",
+   "mormoloci",
+   [
+    "omizi",
+    "pui de păianjen",
+    "fluturi"
+   ],
+   "Broasca își depune ouăle în apă; din ele ies mormoloci.",
+   "🥚"
+  ],
+  [
+   "Care este ordinea părților insectei, din față spre spate?",
+   "cap, torace, abdomen",
+   [
+    "abdomen, torace, cap",
+    "torace, cap, abdomen",
+    "cap, abdomen, torace"
+   ],
+   "Cap în față, torace la mijloc, abdomen în spate.",
+   "🐜"
+  ],
+  [
+   "De ce stau broaștele lângă bălți și lacuri?",
+   "le trebuie umezeală și apă",
+   [
+    "acolo nu e niciun animal",
+    "le e frică de soare",
+    "acolo cresc solzi"
+   ],
+   "Pielea umedă și ouăle în apă le leagă de apă.",
+   "🐸"
+  ],
+  [
+   "Un animal are pielea goală, umedă, și trăiește și pe uscat. Prin ce respiră adultul?",
+   "prin plămâni și piele",
+   [
+    "doar prin branhii",
+    "prin solzi și coadă",
+    "prin antene"
+   ],
+   "E amfibian: adultul respiră prin plămâni și prin piele.",
+   "🐸"
+  ],
+  [
+   "Care dintre animale are coloană vertebrală?",
+   "tritonul",
+   [
+    "gărgărița",
+    "melcul",
+    "râma"
+   ],
+   "Tritonul e amfibian, deci vertebrat.",
+   "🦴"
+  ],
+  [
+   "Câte părți ale corpului au, împreună, 2 furnici?",
+   "6",
+   [
+    "4",
+    "8",
+    "12"
+   ],
+   "Fiecare insectă are 3 părți: 3 + 3 = 6.",
+   "🐜"
+  ],
+  [
+   "Bogdan a numărat 3 antene pe o insectă. Ce s-a întâmplat probabil?",
+   "a greșit, are 2",
+   [
+    "e o insectă nouă",
+    "e un păianjen",
+    "e un pește"
+   ],
+   "Insectele au două antene.",
+   "🔎"
+  ],
+  [
+   "Andreea spune: „Am văzut un pește fără solzi care respiră cu plămâni.” Ce ar fi putut vedea?",
+   "un delfin",
+   [
+    "un crap",
+    "o știucă",
+    "un păstrăv"
+   ],
+   "Delfinul trăiește în apă, dar respiră cu plămâni; nu e pește.",
+   "🐬"
+  ],
+  [
+   "Ce animal își depune ouăle în apă?",
+   "știuca",
+   [
+    "albina",
+    "fluturele",
+    "furnica"
+   ],
+   "Peștii, ca știuca, își depun icrele în apă.",
+   "🥚"
+  ],
+  [
+   "Ce este corect despre icre?",
+   "sunt ouăle peștilor",
+   [
+    "sunt puii broaștei",
+    "sunt solzi căzuți",
+    "sunt branhii mici"
+   ],
+   "Icrele sunt ouăle mici ale peștilor.",
+   "🐟"
+  ],
+  [
+   "Ce este corect despre mormoloc?",
+   "trăiește în apă",
+   [
+    "zboară deasupra apei",
+    "are opt picioare",
+    "trăiește în copaci"
+   ],
+   "Mormolocul trăiește în apă și respiră prin branhii.",
+   "〰️"
+  ],
+  [
+   "Ce este corect despre insecte?",
+   "au două antene",
+   [
+    "au opt picioare",
+    "au solzi",
+    "respiră prin branhii"
+   ],
+   "Insectele au pe cap două antene.",
+   "🐞"
+  ],
+  [
+   "În acvariu sunt 3 pești și 2 broaște. Câte animale au solzi?",
+   "3",
+   [
+    "5",
+    "2",
+    "0"
+   ],
+   "Doar peștii au solzi; broaștele au pielea goală.",
+   "🐟"
+  ],
+  [
+   "În grădină sunt 2 fluturi și 1 păianjen. Câte insecte sunt?",
+   "2",
+   [
+    "3",
+    "1",
+    "0"
+   ],
+   "Fluturii sunt insecte, păianjenul nu.",
+   "🦋"
+  ],
+  [
+   "Care animal NU respiră prin branhii în nicio parte a vieții?",
+   "albina",
+   [
+    "mormolocul",
+    "crapul",
+    "știuca"
+   ],
+   "Albina e insectă de uscat; peștii și mormolocul au branhii.",
+   "🐝"
+  ],
+  [
+   "Ce grupă de animale ar avea cel mai mult de suferit dacă bălțile ar seca?",
+   "amfibienii",
+   [
+    "insectele de câmp",
+    "păianjenii",
+    "fluturii"
+   ],
+   "Amfibienii își depun ouăle în apă și au pielea umedă.",
+   "🐸"
+  ],
+  [
+   "Care este „animalul intrus” după grupă: crap, păstrăv, salamandră, știucă?",
+   "salamandra",
+   [
+    "crapul",
+    "păstrăvul",
+    "știuca"
+   ],
+   "Salamandra e amfibian, ceilalți sunt pești.",
+   "🦎"
+  ],
+  [
+   "Care este „animalul intrus” după grupă: furnică, albină, gărgăriță, triton?",
+   "tritonul",
+   [
+    "furnica",
+    "albina",
+    "gărgărița"
+   ],
+   "Tritonul e amfibian, celelalte sunt insecte.",
+   "🦎"
+  ],
+  [
+   "Care animal are atât picioare, cât și coadă, după ce iese din apă ca adult?",
+   "salamandra",
+   [
+    "broasca",
+    "crapul",
+    "fluturele"
+   ],
+   "Salamandra adultă păstrează coada; broaștei îi dispare.",
+   "🦎"
+  ]
+ ]
+}

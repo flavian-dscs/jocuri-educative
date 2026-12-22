@@ -1,0 +1,1634 @@
+{
+ "id": "0-romana-personajele",
+ "titlu": "Personajele poveștilor: cum sunt, ce fac",
+ "clasa": 0,
+ "materie": "romana",
+ "usor": [
+  [
+   "Câți iezi are capra din poveste?",
+   "trei",
+   [
+    "doi",
+    "cinci"
+   ],
+   "Capra are trei iezi.",
+   "🐐"
+  ],
+  [
+   "Cine se preface că este capra?",
+   "lupul",
+   [
+    "ursul",
+    "vulpea"
+   ],
+   "Lupul se preface că e capra.",
+   "🐺"
+  ],
+  [
+   "Cum este capra cu iezii ei?",
+   "grijulie",
+   [
+    "rea",
+    "leneșă"
+   ],
+   "Capra are grijă de iezi.",
+   "🐐"
+  ],
+  [
+   "Cum este lupul din „Capra cu trei iezi”?",
+   "viclean",
+   [
+    "blând",
+    "harnic"
+   ],
+   "Lupul păcălește: e viclean.",
+   "🐺"
+  ],
+  [
+   "La cine merge Scufița Roșie?",
+   "la bunica ei",
+   [
+    "la școala din sat",
+    "la mare"
+   ],
+   "Scufița merge la bunica.",
+   "👵"
+  ],
+  [
+   "Ce duce Scufița Roșie bunicii?",
+   "un coș cu bunătăți",
+   [
+    "o minge mare și roșie",
+    "o carte"
+   ],
+   "Scufița duce un coș.",
+   "🧺"
+  ],
+  [
+   "Ce culoare are scufia fetiței?",
+   "roșie",
+   [
+    "verde",
+    "galbenă"
+   ],
+   "Se numește Scufița Roșie.",
+   "👧"
+  ],
+  [
+   "Pe cine întâlnește Scufița în pădure?",
+   "lupul",
+   [
+    "ursul",
+    "iepurele"
+   ],
+   "Scufița îl întâlnește pe lup.",
+   "🐺"
+  ],
+  [
+   "Cine l-a păcălit pe urs?",
+   "vulpea",
+   [
+    "lupul",
+    "capra"
+   ],
+   "Vulpea l-a păcălit pe urs.",
+   "🦊"
+  ],
+  [
+   "Cum este vulpea care l-a păcălit pe urs?",
+   "șireată",
+   [
+    "fricoasă",
+    "leneșă"
+   ],
+   "Vulpea e șireată.",
+   "🦊"
+  ],
+  [
+   "Unde și-a băgat ursul coada?",
+   "în lac",
+   [
+    "în scorbură",
+    "în foc"
+   ],
+   "Ursul și-a băgat coada în lac.",
+   "🐻"
+  ],
+  [
+   "Câți purceluși sunt în poveste?",
+   "trei",
+   [
+    "doi",
+    "patru"
+   ],
+   "Sunt trei purceluși.",
+   "🐷"
+  ],
+  [
+   "Din ce e casa care a rezistat la lup?",
+   "din cărămidă",
+   [
+    "din paie",
+    "din lemne de brad"
+   ],
+   "Casa de cărămidă a rezistat.",
+   "🧱"
+  ],
+  [
+   "Ce găsește cocoșul în „Punguța cu doi bani”?",
+   "o punguță",
+   [
+    "un măr",
+    "o minge"
+   ],
+   "Cocoșul găsește o punguță.",
+   "🐓"
+  ],
+  [
+   "Câți bani sunt în punguță?",
+   "doi",
+   [
+    "trei",
+    "unu"
+   ],
+   "Punguța cu doi bani.",
+   "🪙"
+  ],
+  [
+   "Câți pitici o ajută pe Albă ca Zăpada?",
+   "șapte",
+   [
+    "trei",
+    "cinci"
+   ],
+   "Albă ca Zăpada și cei șapte pitici.",
+   "👧"
+  ],
+  [
+   "Ce pierde Cenușăreasa la bal?",
+   "un pantof",
+   [
+    "o mănușă",
+    "o pălărie"
+   ],
+   "Cenușăreasa pierde un pantof.",
+   "👠"
+  ],
+  [
+   "Cine o ajută pe Cenușăreasa să meargă la bal?",
+   "zâna cea bună",
+   [
+    "lupul",
+    "cei șapte pitici"
+   ],
+   "Zâna o ajută.",
+   "🧚"
+  ],
+  [
+   "Cine câștigă cursa: iepurele sau broasca țestoasă?",
+   "broasca țestoasă",
+   [
+    "iepurele",
+    "vulpea"
+   ],
+   "Țestoasa merge mereu și câștigă.",
+   "🐢"
+  ],
+  [
+   "Cine strânge mâncare toată vara?",
+   "furnica",
+   [
+    "greierele",
+    "fluturele"
+   ],
+   "Furnica e harnică.",
+   "🐜"
+  ],
+  [
+   "Cine cântă toată vara, fără să muncească?",
+   "greierele",
+   [
+    "furnica",
+    "albina"
+   ],
+   "Greierele doar cântă.",
+   "🦗"
+  ],
+  [
+   "Cum este furnica?",
+   "harnică",
+   [
+    "leneșă",
+    "lacomă"
+   ],
+   "Furnica muncește mult.",
+   "🐜"
+  ],
+  [
+   "Cine sunt personajele unei povești?",
+   "cei despre care se povestește",
+   [
+    "copiii care citesc cartea acasă",
+    "cărțile"
+   ],
+   "Personajele sunt cei din poveste.",
+   "📖"
+  ],
+  [
+   "Cum este un personaj care îi ajută pe alții?",
+   "bun",
+   [
+    "rău",
+    "lacom"
+   ],
+   "Cine ajută e bun.",
+   "💛"
+  ],
+  [
+   "Cum este un personaj care nu se teme de nimic?",
+   "curajos",
+   [
+    "fricos",
+    "leneș"
+   ],
+   "Cine nu se teme e curajos.",
+   "🦁"
+  ],
+  [
+   "Cum este un personaj care se teme de tot?",
+   "fricos",
+   [
+    "curajos",
+    "viteaz"
+   ],
+   "Cine se teme e fricos.",
+   "🐭"
+  ],
+  [
+   "Cum este un personaj care muncește mult?",
+   "harnic",
+   [
+    "leneș",
+    "trist"
+   ],
+   "Cine muncește e harnic.",
+   "🐝"
+  ],
+  [
+   "Cum este un personaj care nu vrea să muncească?",
+   "leneș",
+   [
+    "harnic",
+    "curajos"
+   ],
+   "Cine nu muncește e leneș.",
+   "😴"
+  ],
+  [
+   "Cum este un personaj care vrea totul doar pentru el?",
+   "lacom",
+   [
+    "darnic",
+    "bun"
+   ],
+   "Cine vrea totul e lacom.",
+   "🍰"
+  ],
+  [
+   "Cum este un personaj care dă din ce are?",
+   "darnic",
+   [
+    "lacom",
+    "rău"
+   ],
+   "Cine dă e darnic.",
+   "🎁"
+  ],
+  [
+   "Cum este un personaj care spune mereu adevărul?",
+   "sincer",
+   [
+    "mincinos",
+    "viclean"
+   ],
+   "Cine spune adevărul e sincer.",
+   "💬"
+  ],
+  [
+   "Cum este un personaj care nu ascultă sfatul părinților?",
+   "neascultător",
+   [
+    "ascultător",
+    "harnic"
+   ],
+   "Cine nu ascultă e neascultător.",
+   "🙉"
+  ],
+  [
+   "Capra are trei iezi.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Capra cu trei iezi.",
+   "🐐"
+  ],
+  [
+   "Scufița Roșie merge la bunica ei.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Îi duce un coș cu bunătăți.",
+   "👵"
+  ],
+  [
+   "Ursul l-a păcălit pe vulpe.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Vulpea l-a păcălit pe urs.",
+   "🦊"
+  ],
+  [
+   "Casa de paie a rezistat la lup.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Casa de cărămidă a rezistat.",
+   "🧱"
+  ],
+  [
+   "Furnica e harnică.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Furnica strânge mâncare vara.",
+   "🐜"
+  ],
+  [
+   "Albă ca Zăpada are trei pitici.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Are șapte pitici.",
+   "👧"
+  ],
+  [
+   "Cine are un nas care crește când minte?",
+   "Pinocchio",
+   [
+    "Scufița",
+    "Cenușăreasa"
+   ],
+   "Nasul lui Pinocchio crește când minte.",
+   "🤥"
+  ],
+  [
+   "Din ce material era făcut Pinocchio?",
+   "din lemn",
+   [
+    "din piatră",
+    "din hârtie"
+   ],
+   "Pinocchio e o păpușă de lemn.",
+   "🪵"
+  ],
+  [
+   "Ce plantează bunicul în „Ridichea uriașă”?",
+   "o ridiche",
+   [
+    "un măr",
+    "un trandafir"
+   ],
+   "Bunicul plantează o ridiche.",
+   "🌱"
+  ],
+  [
+   "Cine îl ajută pe bunic să scoată ridichea?",
+   "toată familia",
+   [
+    "nimeni, el singur",
+    "lupul"
+   ],
+   "Toți trag împreună.",
+   "🥕"
+  ],
+  [
+   "Cine o păcălește pe Turtiță la sfârșit?",
+   "vulpea",
+   [
+    "ursul",
+    "iepurele"
+   ],
+   "Vulpea o păcălește.",
+   "🦊"
+  ],
+  [
+   "Cine fuge de bunici în „Turtița”?",
+   "turtița",
+   [
+    "pisica",
+    "cățelul"
+   ],
+   "Turtița fuge de bunici.",
+   "🫓"
+  ],
+  [
+   "În ce se transformă dovleacul în „Cenușăreasa”?",
+   "într-o caleașcă",
+   [
+    "într-o căsuță mică",
+    "într-un pom"
+   ],
+   "Zâna face din dovleac o caleașcă.",
+   "🎃"
+  ],
+  [
+   "Ce are regina din „Albă ca Zăpada”?",
+   "o oglindă fermecată",
+   [
+    "o baghetă de vrăjitoare",
+    "o mătură"
+   ],
+   "Regina vorbește cu oglinda.",
+   "🪞"
+  ],
+  [
+   "Ce animal e personajul principal în „Punguța cu doi bani”?",
+   "cocoșul",
+   [
+    "găina",
+    "vaca"
+   ],
+   "Cocoșul e personajul principal.",
+   "🐓"
+  ],
+  [
+   "Ce animal se laudă că e cel mai rapid?",
+   "iepurele",
+   [
+    "broasca țestoasă",
+    "melcul"
+   ],
+   "Iepurele se laudă.",
+   "🐇"
+  ],
+  [
+   "Cine e personajul? Iepurașul Țup găsește un morcov.",
+   "iepurașul Țup",
+   [
+    "morcovul cel portocaliu",
+    "pădurea"
+   ],
+   "Țup e personajul.",
+   "🐰"
+  ],
+  [
+   "Cine sunt personajele? Lăbuș o așteaptă pe Maria.",
+   "Lăbuș și Maria",
+   [
+    "poarta și mingea",
+    "mingea"
+   ],
+   "Lăbuș și Maria sunt personajele.",
+   "🐶"
+  ],
+  [
+   "Cine sunt personajele din „Capra cu trei iezi”?",
+   "capra, iezii, lupul",
+   [
+    "capra, ursul, vulpea",
+    "iezii, vulpea"
+   ],
+   "Capra, cei trei iezi și lupul.",
+   "🐐"
+  ],
+  [
+   "Cum este iedul care îi deschide ușa lupului?",
+   "neascultător",
+   [
+    "ascultător",
+    "isteț"
+   ],
+   "N-a ascultat sfatul mamei.",
+   "🚪"
+  ],
+  [
+   "Cine se ascunde de lup și scapă?",
+   "iedul cel mic",
+   [
+    "lupul",
+    "capra cea mare"
+   ],
+   "Iedul cel mic se ascunde.",
+   "🐐"
+  ],
+  [
+   "Ce face Cenușăreasa toată ziua în casă?",
+   "muncește",
+   [
+    "doarme",
+    "se joacă"
+   ],
+   "Cenușăreasa e harnică.",
+   "🧹"
+  ],
+  [
+   "Cine locuiește în casa în care intră Bucle Aurii?",
+   "trei urși",
+   [
+    "trei purceluși",
+    "șapte pitici"
+   ],
+   "Bucle Aurii intră în casa celor trei urși.",
+   "🐻"
+  ]
+ ],
+ "normal": [
+  [
+   "De ce a greșit Scufița Roșie?",
+   "a vorbit cu un străin",
+   [
+    "a dus mâncare bunicii",
+    "și-a iubit bunica"
+   ],
+   "Nu vorbim cu străinii.",
+   "🐺"
+  ],
+  [
+   "Ce i-a spus mama Scufiței?",
+   "să nu se oprească pe drum",
+   [
+    "să se joace în pădure",
+    "să vorbească cu lupul"
+   ],
+   "Mama i-a spus să nu se oprească.",
+   "👩"
+  ],
+  [
+   "Cum este Scufița Roșie?",
+   "bună, dar neascultătoare",
+   [
+    "rea și lacomă",
+    "leneșă și foarte mincinoasă"
+   ],
+   "E bună, dar n-a ascultat-o pe mama.",
+   "👧"
+  ],
+  [
+   "Cine o salvează pe Scufița Roșie?",
+   "vânătorul",
+   [
+    "ursul",
+    "vulpea cea șireată"
+   ],
+   "Vânătorul le salvează.",
+   "🏹"
+  ],
+  [
+   "Ce le spune capra iezilor înainte să plece?",
+   "să nu deschidă ușa",
+   [
+    "să plece la joacă",
+    "să-l cheme pe lup"
+   ],
+   "Capra îi învață să nu deschidă.",
+   "🚪"
+  ],
+  [
+   "Cum îi păcălește lupul pe iezi?",
+   "se preface că e capra",
+   [
+    "le aduce flori",
+    "le cântă la vioară un cântec"
+   ],
+   "Lupul se preface că e mama lor.",
+   "🐺"
+  ],
+  [
+   "Cum este iedul cel mic, care se ascunde?",
+   "ascultător și isteț",
+   [
+    "lacom",
+    "leneș și neascultător"
+   ],
+   "El a ascultat și s-a ascuns.",
+   "🐐"
+  ],
+  [
+   "Cum se face vulpea ca să ia peștele?",
+   "se face moartă",
+   [
+    "se face pasăre",
+    "se ascunde în lac"
+   ],
+   "Vulpea se face moartă pe drum.",
+   "🦊"
+  ],
+  [
+   "De ce a rămas ursul fără coadă?",
+   "i-a înghețat în lac",
+   [
+    "s-a certat cu lupul",
+    "a mâncat prea mult"
+   ],
+   "Coada i-a înghețat în lac.",
+   "🧊"
+  ],
+  [
+   "Cum este ursul care o crede pe vulpe?",
+   "lacom și naiv",
+   [
+    "șiret și foarte isteț",
+    "harnic"
+   ],
+   "Ursul voia pește și a crezut-o.",
+   "🐻"
+  ],
+  [
+   "Ce a vrut ursul de la vulpe?",
+   "pește",
+   [
+    "miere",
+    "mere"
+   ],
+   "Ursul voia pește.",
+   "🐟"
+  ],
+  [
+   "Cum este purcelul care face casa de cărămidă?",
+   "harnic",
+   [
+    "leneș",
+    "fricos"
+   ],
+   "A muncit mult: e harnic.",
+   "🐷"
+  ],
+  [
+   "De ce cad casele de paie și de lemne?",
+   "nu sunt rezistente",
+   [
+    "sunt prea mari și înalte",
+    "sunt colorate"
+   ],
+   "Paiele și lemnele sunt ușoare.",
+   "🌬️"
+  ],
+  [
+   "Ce face lupul ca să dărâme casele?",
+   "suflă",
+   [
+    "sapă",
+    "cântă"
+   ],
+   "Lupul suflă și dărâmă casele.",
+   "🐺"
+  ],
+  [
+   "Cum este cocoșul din „Punguța cu doi bani”?",
+   "curajos",
+   [
+    "fricos",
+    "leneș"
+   ],
+   "Cocoșul nu se lasă: e curajos.",
+   "🐓"
+  ],
+  [
+   "Cine îi ia punguța cocoșului?",
+   "boierul",
+   [
+    "moșul cel bătrân",
+    "baba"
+   ],
+   "Boierul îi ia punguța.",
+   "🪙"
+  ],
+  [
+   "Cum este boierul care ia punguța?",
+   "lacom",
+   [
+    "darnic",
+    "bun"
+   ],
+   "Vrea totul pentru el: e lacom.",
+   "💰"
+  ],
+  [
+   "Ce îi aduce cocoșul moșului la sfârșit?",
+   "bogății",
+   [
+    "o găină",
+    "un ou"
+   ],
+   "Cocoșul vine acasă cu bogății.",
+   "💰"
+  ],
+  [
+   "Cum este Cenușăreasa?",
+   "harnică și bună",
+   [
+    "leneșă",
+    "rea"
+   ],
+   "Cenușăreasa muncește și e bună.",
+   "👸"
+  ],
+  [
+   "Cum sunt surorile vitrege ale Cenușăresei?",
+   "rele",
+   [
+    "bune",
+    "harnice"
+   ],
+   "Surorile o necăjesc.",
+   "😠"
+  ],
+  [
+   "Până la ce oră poate sta Cenușăreasa la bal?",
+   "până la miezul nopții",
+   [
+    "până dimineața devreme",
+    "până la prânz"
+   ],
+   "La miezul nopții, vraja se termină.",
+   "🕛"
+  ],
+  [
+   "Cum este regina din „Albă ca Zăpada”?",
+   "invidioasă",
+   [
+    "bună",
+    "harnică și bună"
+   ],
+   "Regina vrea să fie cea mai frumoasă.",
+   "👑"
+  ],
+  [
+   "Cum sunt piticii cu Albă ca Zăpada?",
+   "prietenoși",
+   [
+    "răi",
+    "răi și certăreți"
+   ],
+   "Piticii o primesc la ei.",
+   "💛"
+  ],
+  [
+   "Cum este fata moșneagului?",
+   "harnică și bună",
+   [
+    "leneșă",
+    "rea"
+   ],
+   "Fata moșneagului ajută pe toți.",
+   "👧"
+  ],
+  [
+   "Cum este fata babei?",
+   "leneșă",
+   [
+    "harnică",
+    "darnică"
+   ],
+   "Fata babei nu vrea să muncească.",
+   "😴"
+  ],
+  [
+   "Ce primește fata moșneagului pentru că a fost harnică?",
+   "o ladă cu bogății",
+   [
+    "o pedeapsă și o ceartă",
+    "nimic"
+   ],
+   "Hărnicia ei e răsplătită.",
+   "💎"
+  ],
+  [
+   "Cum este greierele care cântă toată vara?",
+   "nepăsător",
+   [
+    "harnic",
+    "grijuliu"
+   ],
+   "Nu se gândește la iarnă.",
+   "🦗"
+  ],
+  [
+   "Ce se întâmplă cu greierele iarna?",
+   "îi e frig și foame",
+   [
+    "e foarte vesel",
+    "doarme în soare"
+   ],
+   "N-a strâns nimic pentru iarnă.",
+   "❄️"
+  ],
+  [
+   "De ce pierde iepurele cursa?",
+   "se oprește să doarmă",
+   [
+    "are picioarele prea scurte",
+    "n-are picioare"
+   ],
+   "Iepurele lăudăros adoarme.",
+   "😴"
+  ],
+  [
+   "Cum este iepurele din cursă?",
+   "lăudăros",
+   [
+    "modest",
+    "harnic"
+   ],
+   "Iepurele se laudă.",
+   "🐇"
+  ],
+  [
+   "Cum este broasca țestoasă din cursă?",
+   "răbdătoare",
+   [
+    "lăudăroasă",
+    "leneșă"
+   ],
+   "Merge încet, dar nu se oprește.",
+   "🐢"
+  ],
+  [
+   "Ce învățăm de la „Ridichea uriașă”?",
+   "împreună reușim",
+   [
+    "să fim lacomi",
+    "să mințim"
+   ],
+   "Toți au tras și au reușit.",
+   "🤝"
+  ],
+  [
+   "Cine vine ultimul să tragă la ridiche?",
+   "șoricelul",
+   [
+    "bunicul",
+    "bunica"
+   ],
+   "Șoricelul vine ultimul.",
+   "🐭"
+  ],
+  [
+   "Cum se comportă Turtița cu cei pe care îi întâlnește?",
+   "se laudă",
+   [
+    "îi ajută",
+    "plânge"
+   ],
+   "Turtița se laudă că a scăpat.",
+   "🫓"
+  ],
+  [
+   "Ce face Bucle Aurii în casa urșilor?",
+   "mănâncă din castron",
+   [
+    "face curat",
+    "gătește"
+   ],
+   "Bucle Aurii mănâncă terciul ursulețului.",
+   "🥣"
+  ],
+  [
+   "Cum este Bucle Aurii, care intră în casa urșilor?",
+   "curioasă și neascultătoare",
+   [
+    "fricoasă și foarte rușinoasă",
+    "harnică"
+   ],
+   "A intrat fără să întrebe.",
+   "👱‍♀️"
+  ],
+  [
+   "În ce se transformă rățușca cea urâtă?",
+   "într-o lebădă",
+   [
+    "într-o găină",
+    "într-un pește"
+   ],
+   "Rățușca devine o lebădă frumoasă.",
+   "🦢"
+  ],
+  [
+   "Cum se simțea rățușca cea urâtă la început?",
+   "tristă",
+   [
+    "mândră",
+    "lacomă"
+   ],
+   "Ceilalți râdeau de ea.",
+   "🦆"
+  ],
+  [
+   "Ce i se întâmplă lui Pinocchio când minte?",
+   "îi crește nasul",
+   [
+    "îi cresc urechile",
+    "zboară"
+   ],
+   "Nasul îi crește când minte.",
+   "🤥"
+  ],
+  [
+   "Scufița Roșie a ascultat sfatul mamei.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "S-a oprit să vorbească cu lupul.",
+   "👧"
+  ],
+  [
+   "Lupul s-a prefăcut că e capra.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Așa i-a păcălit pe iezi.",
+   "🐺"
+  ],
+  [
+   "Cocoșul din „Punguța cu doi bani” e fricos.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Cocoșul e curajos.",
+   "🐓"
+  ],
+  [
+   "Fata moșneagului e harnică.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Ea ajută pe toți.",
+   "👧"
+  ],
+  [
+   "Iepurele a câștigat cursa.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "A câștigat broasca țestoasă.",
+   "🐢"
+  ],
+  [
+   "Ridichea a fost scoasă de toți împreună.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Împreună au reușit.",
+   "🥕"
+  ],
+  [
+   "Care personaj e bun?",
+   "zâna din „Cenușăreasa”",
+   [
+    "lupul din „Scufița Roșie”",
+    "regina invidioasă"
+   ],
+   "Zâna o ajută pe Cenușăreasa.",
+   "🧚"
+  ],
+  [
+   "Care personaj e viclean?",
+   "lupul",
+   [
+    "iedul cel mic",
+    "Scufița"
+   ],
+   "Lupul păcălește.",
+   "🐺"
+  ],
+  [
+   "Care personaj e harnic?",
+   "furnica",
+   [
+    "greierele",
+    "fata babei"
+   ],
+   "Furnica muncește mereu.",
+   "🐜"
+  ],
+  [
+   "Care personaj e lacom?",
+   "boierul",
+   [
+    "cocoșul",
+    "moșul"
+   ],
+   "Boierul ia punguța.",
+   "💰"
+  ],
+  [
+   "Care personaj e curajos?",
+   "cocoșul",
+   [
+    "ursul păcălit",
+    "iepurele fricos"
+   ],
+   "Cocoșul își cere punguța.",
+   "🐓"
+  ],
+  [
+   "Care personaj e lăudăros?",
+   "iepurele din cursă",
+   [
+    "broasca țestoasă",
+    "furnica"
+   ],
+   "Iepurele se laudă.",
+   "🐇"
+  ],
+  [
+   "Ce face fata babei când e rugată să ajute?",
+   "refuză",
+   [
+    "ajută imediat",
+    "cântă"
+   ],
+   "Fata babei e leneșă și refuză.",
+   "😒"
+  ],
+  [
+   "Ce face cocoșul când boierul îi ia punguța?",
+   "strigă după ea",
+   [
+    "fuge acasă la baba lui",
+    "doarme"
+   ],
+   "Cocoșul cere punguța înapoi.",
+   "🐓"
+  ],
+  [
+   "Cum se simte capra când află ce a făcut lupul?",
+   "tristă și supărată",
+   [
+    "foarte veselă",
+    "mândră"
+   ],
+   "Capra își iubește iezii.",
+   "🐐"
+  ],
+  [
+   "Ce fel de personaj e vânătorul din „Scufița Roșie”?",
+   "curajos",
+   [
+    "lacom",
+    "mincinos"
+   ],
+   "Vânătorul le salvează: e curajos.",
+   "🏹"
+  ]
+ ],
+ "greu": [
+  [
+   "Lupul se preface că e capra. Ce trăsătură arată asta?",
+   "e viclean",
+   [
+    "e curajos",
+    "e harnic"
+   ],
+   "Cine păcălește e viclean.",
+   "🐺"
+  ],
+  [
+   "Cocoșul îl urmărește pe boier până își ia punguța. Ce trăsătură arată?",
+   "e curajos și hotărât",
+   [
+    "e fricos și se ascunde",
+    "e leneș"
+   ],
+   "Nu renunță: e curajos.",
+   "🐓"
+  ],
+  [
+   "Furnica strânge mâncare toată vara. Ce trăsătură arată?",
+   "e harnică",
+   [
+    "e lacomă",
+    "e lăudăroasă"
+   ],
+   "Muncește: e harnică.",
+   "🐜"
+  ],
+  [
+   "Țestoasa merge încet, dar nu se oprește. Ce trăsătură arată?",
+   "e răbdătoare",
+   [
+    "e leneșă",
+    "e lăudăroasă"
+   ],
+   "Merge mereu: e răbdătoare.",
+   "🐢"
+  ],
+  [
+   "Fata moșneagului ajută cățelușa bolnavă. Ce trăsătură arată?",
+   "e bună",
+   [
+    "e leneșă",
+    "e rea"
+   ],
+   "Ajută: e bună.",
+   "🐕"
+  ],
+  [
+   "Iedul cel mic se ascunde și nu deschide ușa. Ce trăsătură arată?",
+   "e ascultător",
+   [
+    "e neascultător",
+    "e lacom"
+   ],
+   "A ascultat sfatul mamei.",
+   "🐐"
+  ],
+  [
+   "Ursul crede tot ce îi spune vulpea. Ce trăsătură arată?",
+   "e naiv",
+   [
+    "e șiret",
+    "e curajos"
+   ],
+   "Crede orice: e naiv.",
+   "🐻"
+  ],
+  [
+   "Boierul ia punguța care nu e a lui. Ce trăsătură arată?",
+   "e lacom",
+   [
+    "e darnic",
+    "e cinstit"
+   ],
+   "Ia ce nu e al lui: e lacom.",
+   "💰"
+  ],
+  [
+   "Iepurele se laudă că e cel mai rapid. Ce trăsătură arată?",
+   "e lăudăros",
+   [
+    "e modest",
+    "e harnic"
+   ],
+   "Se laudă: e lăudăros.",
+   "🐇"
+  ],
+  [
+   "Cenușăreasa iartă surorile la sfârșit. Ce trăsătură arată?",
+   "e bună la suflet",
+   [
+    "e invidioasă și supărată",
+    "e lacomă"
+   ],
+   "Iertarea arată bunătate.",
+   "💛"
+  ],
+  [
+   "Pinocchio minte. Ce trăsătură arată?",
+   "e mincinos",
+   [
+    "e sincer",
+    "e harnic"
+   ],
+   "Cine minte e mincinos.",
+   "🤥"
+  ],
+  [
+   "Regina nu vrea ca altcineva să fie mai frumos. Ce trăsătură arată?",
+   "e invidioasă",
+   [
+    "e bună",
+    "e darnică"
+   ],
+   "Nu se bucură de alții: e invidioasă.",
+   "👑"
+  ],
+  [
+   "Ce ar fi trebuit să facă Scufița Roșie?",
+   "să nu vorbească cu lupul",
+   [
+    "să meargă mai încet prin pădure",
+    "să rămână în pădure"
+   ],
+   "Nu vorbim cu străinii.",
+   "👧"
+  ],
+  [
+   "Ce ar fi trebuit să facă iezii mari?",
+   "să nu deschidă ușa",
+   [
+    "să cânte mai tare",
+    "să iasă afară"
+   ],
+   "Capra le spusese să nu deschidă.",
+   "🚪"
+  ],
+  [
+   "Ce ar fi trebuit să facă greierele vara?",
+   "să strângă mâncare",
+   [
+    "să cânte mai mult și mai tare",
+    "să doarmă"
+   ],
+   "Furnica s-a pregătit de iarnă.",
+   "🦗"
+  ],
+  [
+   "Ce ar fi trebuit să facă iepurele în cursă?",
+   "să nu se oprească",
+   [
+    "să doarmă mai mult",
+    "să se laude"
+   ],
+   "Dacă nu se oprea, câștiga.",
+   "🐇"
+  ],
+  [
+   "Ce ar fi trebuit să facă primii doi purceluși?",
+   "case mai rezistente",
+   [
+    "case din paie",
+    "să nu aibă case"
+   ],
+   "Casa de cărămidă rezistă.",
+   "🧱"
+  ],
+  [
+   "Ce ar fi trebuit să facă Bucle Aurii?",
+   "să întrebe înainte să intre",
+   [
+    "să mănânce tot",
+    "să rupă scaunul și să doarmă"
+   ],
+   "Nu intrăm fără să întrebăm.",
+   "🚪"
+  ],
+  [
+   "A făcut bine sau rău lupul care i-a păcălit pe iezi?",
+   "rău",
+   [
+    "bine",
+    "nici bine, nici rău"
+   ],
+   "A păcălit și a mințit: rău.",
+   "🐺"
+  ],
+  [
+   "A făcut bine sau rău fata moșneagului care a ajutat?",
+   "bine",
+   [
+    "rău",
+    "nu știm"
+   ],
+   "Ajutorul e o faptă bună.",
+   "👧"
+  ],
+  [
+   "A făcut bine sau rău vulpea care l-a păcălit pe urs?",
+   "rău",
+   [
+    "bine",
+    "foarte bine"
+   ],
+   "Nu e frumos să păcălim.",
+   "🦊"
+  ],
+  [
+   "A făcut bine sau rău zâna care a ajutat-o pe Cenușăreasa?",
+   "bine",
+   [
+    "rău",
+    "nu știm"
+   ],
+   "Zâna a ajutat: bine.",
+   "🧚"
+  ],
+  [
+   "Ce personaj ți-ar plăcea ca prieten?",
+   "unul care ajută",
+   [
+    "unul care păcălește",
+    "unul care minte"
+   ],
+   "Prietenul bun ajută.",
+   "🤝"
+  ],
+  [
+   "Care personaj NU e viclean?",
+   "iedul cel mic",
+   [
+    "lupul",
+    "vulpea"
+   ],
+   "Iedul cel mic e ascultător.",
+   "🐐"
+  ],
+  [
+   "Care personaj NU e harnic?",
+   "greierele",
+   [
+    "furnica",
+    "fata moșneagului"
+   ],
+   "Greierele doar cântă.",
+   "🦗"
+  ],
+  [
+   "Care personaj NU e rău?",
+   "piticii",
+   [
+    "regina invidioasă",
+    "lupul"
+   ],
+   "Piticii o ajută pe Albă ca Zăpada.",
+   "👧"
+  ],
+  [
+   "Care personaj NU apare în „Capra cu trei iezi”?",
+   "vulpea",
+   [
+    "capra",
+    "lupul"
+   ],
+   "Vulpea e în alte povești.",
+   "🦊"
+  ],
+  [
+   "Care personaj NU apare în „Scufița Roșie”?",
+   "cocoșul",
+   [
+    "bunica",
+    "vânătorul"
+   ],
+   "Cocoșul e în „Punguța cu doi bani”.",
+   "🐓"
+  ],
+  [
+   "Care personaj NU apare în „Cenușăreasa”?",
+   "lupul",
+   [
+    "zâna",
+    "prințul"
+   ],
+   "Lupul nu apare acolo.",
+   "🐺"
+  ],
+  [
+   "Care personaj NU apare în „Ridichea uriașă”?",
+   "vulpea",
+   [
+    "bunicul",
+    "șoricelul"
+   ],
+   "Vulpea nu trage la ridiche.",
+   "🦊"
+  ],
+  [
+   "Ce au la fel lupul și vulpea din povești?",
+   "amândoi păcălesc",
+   [
+    "amândoi ajută",
+    "amândoi sunt fricoși"
+   ],
+   "Amândoi sunt vicleni.",
+   "🐺🦊"
+  ],
+  [
+   "Ce au la fel furnica și fata moșneagului?",
+   "sunt harnice",
+   [
+    "sunt leneșe",
+    "sunt lacome"
+   ],
+   "Amândouă muncesc.",
+   "🐜"
+  ],
+  [
+   "Ce au la fel Cenușăreasa și fata moșneagului?",
+   "sunt harnice și bune",
+   [
+    "sunt leneșe",
+    "sunt invidioase și leneșe"
+   ],
+   "Amândouă muncesc și ajută.",
+   "👸"
+  ],
+  [
+   "Ce au la fel greierele și fata babei?",
+   "nu muncesc",
+   [
+    "sunt harnici",
+    "ajută pe alții"
+   ],
+   "Amândoi sunt leneși.",
+   "🦗"
+  ],
+  [
+   "Ce au la fel lupul din „Scufița Roșie” și cel din „Capra cu trei iezi”?",
+   "se prefac",
+   [
+    "ajută",
+    "sunt fricoși"
+   ],
+   "Amândoi lupii se prefac și păcălesc.",
+   "🐺"
+  ],
+  [
+   "Ce învățăm din „Capra cu trei iezi”?",
+   "să ascultăm de părinți",
+   [
+    "să deschidem ușa oricui",
+    "să mințim"
+   ],
+   "Iedul ascultător a scăpat.",
+   "🐐"
+  ],
+  [
+   "Ce învățăm din „Greierele și furnica”?",
+   "să fim harnici",
+   [
+    "să cântăm mereu",
+    "să fim leneși"
+   ],
+   "Furnica harnică are mâncare iarna.",
+   "🐜"
+  ],
+  [
+   "Ce învățăm din „Iepurele și broasca țestoasă”?",
+   "să nu ne lăudăm",
+   [
+    "să dormim în cursă",
+    "să fim repezi doar"
+   ],
+   "Lăudărosul a pierdut.",
+   "🐢"
+  ],
+  [
+   "Ce învățăm din „Cei trei purceluși”?",
+   "munca bine făcută ne apără",
+   [
+    "să facem case din paie",
+    "să ne jucăm mereu"
+   ],
+   "Casa făcută cu grijă a rezistat.",
+   "🐷"
+  ],
+  [
+   "Ce învățăm din „Punguța cu doi bani”?",
+   "să fim curajoși",
+   [
+    "să furăm",
+    "să fim fricoși"
+   ],
+   "Cocoșul curajos își ia înapoi punguța.",
+   "🐓"
+  ],
+  [
+   "Ce învățăm din „Ursul păcălit de vulpe”?",
+   "să nu credem orice",
+   [
+    "să fim lacomi",
+    "să păcălim"
+   ],
+   "Ursul a crezut-o și a pățit-o.",
+   "🐻"
+  ],
+  [
+   "Iedul cel mic a fost ascultător.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "El nu i-a deschis lupului.",
+   "🐐"
+  ],
+  [
+   "Vulpea a făcut bine că l-a păcălit pe urs.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Nu e frumos să păcălim.",
+   "🦊"
+  ],
+  [
+   "Furnica și fata moșneagului sunt harnice.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Amândouă muncesc.",
+   "🐜"
+  ],
+  [
+   "Boierul din „Punguța cu doi bani” e darnic.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Boierul e lacom.",
+   "💰"
+  ],
+  [
+   "Iepurele a pierdut pentru că s-a lăudat și a dormit.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Țestoasa nu s-a oprit.",
+   "🐇"
+  ],
+  [
+   "Bucle Aurii a cerut voie să intre în casa urșilor.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "A intrat fără să întrebe.",
+   "👱‍♀️"
+  ],
+  [
+   "Ce s-ar fi întâmplat dacă Scufița nu vorbea cu lupul?",
+   "ajungea liniștită la bunica",
+   [
+    "se pierdea",
+    "se rătăcea singură în pădure"
+   ],
+   "Lupul n-ar fi aflat unde merge.",
+   "👵"
+  ],
+  [
+   "Ce s-ar fi întâmplat dacă ursul nu o credea pe vulpe?",
+   "își păstra coada",
+   [
+    "prindea un rechin",
+    "zbura"
+   ],
+   "Nu și-ar fi pus coada în lac.",
+   "🐻"
+  ],
+  [
+   "Ce s-ar fi întâmplat dacă greierele muncea vara?",
+   "avea mâncare iarna",
+   [
+    "îi era foame",
+    "cânta și mai mult"
+   ],
+   "S-ar fi pregătit de iarnă.",
+   "🦗"
+  ],
+  [
+   "Ce s-ar fi întâmplat dacă bunicul trăgea singur la ridiche?",
+   "nu reușea",
+   [
+    "reușea ușor",
+    "ridichea zbura"
+   ],
+   "Singur nu putea.",
+   "🥕"
+  ],
+  [
+   "Cine e personajul principal din „Turtița”?",
+   "turtița",
+   [
+    "vulpea",
+    "bunicul"
+   ],
+   "Povestea e despre turtiță.",
+   "🫓"
+  ],
+  [
+   "Cine e personajul principal din „Punguța cu doi bani”?",
+   "cocoșul",
+   [
+    "boierul",
+    "găina"
+   ],
+   "Cocoșul are aventurile.",
+   "🐓"
+  ],
+  [
+   "Cine e personajul principal din „Cenușăreasa”?",
+   "Cenușăreasa",
+   [
+    "zâna",
+    "sora vitregă"
+   ],
+   "Povestea e despre ea.",
+   "👸"
+  ]
+ ]
+}

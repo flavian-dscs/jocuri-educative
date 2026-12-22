@@ -1,0 +1,1752 @@
+{
+ "id": "3-stiinte-activitate-odihna",
+ "titlu": "Activitate și odihnă: somnul, odihna activă și programul zilei",
+ "clasa": 3,
+ "materie": "stiinte",
+ "usor": [
+  [
+   "Care este cea mai bună odihnă?",
+   "somnul",
+   [
+    "jocul pe telefon",
+    "temele lungi",
+    "privitul la televizor"
+   ],
+   "Somnul este cea mai bună odihnă pentru corp și minte.",
+   "😴"
+  ],
+  [
+   "Care este un semn de oboseală?",
+   "căscăm des",
+   [
+    "avem poftă de joacă",
+    "învățăm repede",
+    "râdem mult"
+   ],
+   "Când suntem obosiți, căscăm des și ne concentrăm greu.",
+   "🥱"
+  ],
+  [
+   "Care este un alt semn de oboseală?",
+   "ne concentrăm greu",
+   [
+    "alergăm mai repede",
+    "ne amintim totul",
+    "avem multă energie"
+   ],
+   "Oboseala ne face să ne concentrăm greu.",
+   "🥱"
+  ],
+  [
+   "Cam câte ore de somn are nevoie un copil de vârsta ta?",
+   "zece",
+   [
+    "cinci",
+    "șase",
+    "patru"
+   ],
+   "Un copil de nouă ani are nevoie de cam zece ore de somn.",
+   "🛏️"
+  ],
+  [
+   "Ce facem cu telefonul și tableta înainte de culcare?",
+   "le lăsăm deoparte",
+   [
+    "ne jucăm pe ele în pat",
+    "le punem sub pernă",
+    "ne uităm la filme"
+   ],
+   "Lăsăm ecranele cu o oră înainte de culcare.",
+   "📵"
+  ],
+  [
+   "Cum trebuie să fie cina de seară?",
+   "ușoară",
+   [
+    "foarte bogată",
+    "numai dulciuri",
+    "mâncată în pat"
+   ],
+   "O cină ușoară ne ajută să dormim bine.",
+   "🥣"
+  ],
+  [
+   "Ce facem cu camera înainte de somn?",
+   "o aerisim",
+   [
+    "închidem tot",
+    "o încălzim tare",
+    "aprindem toate luminile"
+   ],
+   "Aerul curat ne ajută să dormim bine.",
+   "🪟"
+  ],
+  [
+   "La ce oră e bine să ne culcăm?",
+   "mereu la aceeași oră",
+   [
+    "în fiecare seară altfel",
+    "cât mai târziu",
+    "doar când picăm de somn"
+   ],
+   "Culcarea la aceeași oră ne ajută să adormim ușor.",
+   "⏰"
+  ],
+  [
+   "Ce înseamnă odihna activă?",
+   "schimbăm activitatea",
+   [
+    "dormim la școală",
+    "stăm la televizor",
+    "nu facem nimic"
+   ],
+   "Ne odihnim trecând de la o activitate la alta.",
+   "🔄"
+  ],
+  [
+   "După ce ai stat mult în bancă și ai scris, ce te odihnește?",
+   "să alergi în curte",
+   [
+    "să mai scrii o pagină",
+    "să stai la tabletă",
+    "să faci încă un exercițiu"
+   ],
+   "Mișcarea odihnește mintea după scris.",
+   "🏃"
+  ],
+  [
+   "După mult sport, cum te odihnești?",
+   "citind liniștit",
+   [
+    "alergând încă o oră",
+    "sărind coarda",
+    "jucând fotbal"
+   ],
+   "După sport, ne odihnim cu ceva liniștit.",
+   "📖"
+  ],
+  [
+   "La cât timp facem o pauză când învățăm acasă?",
+   "la jumătate de oră",
+   [
+    "la trei ore",
+    "niciodată",
+    "o dată pe zi"
+   ],
+   "O pauză scurtă la fiecare jumătate de oră.",
+   "⏱️"
+  ],
+  [
+   "Ce poți face în pauza de la teme?",
+   "te ridici și te întinzi",
+   [
+    "mai faci o temă",
+    "pornești un joc pe tabletă",
+    "te culci pe caiet"
+   ],
+   "În pauză ne mișcăm puțin, bem apă, privim departe.",
+   "🙆"
+  ],
+  [
+   "Ce face corpul în timp ce dormim?",
+   "crește și își reface puterile",
+   [
+    "uită tot ce a învățat",
+    "obosește și mai tare",
+    "se oprește de tot"
+   ],
+   "În somn, corpul crește și își reface puterile.",
+   "😴"
+  ],
+  [
+   "Ce face creierul în timp ce dormim?",
+   "pune în ordine ce am învățat",
+   [
+    "uită toate lecțiile",
+    "se oprește complet",
+    "învață limbi străine"
+   ],
+   "Creierul ordonează în somn ce am învățat peste zi.",
+   "🧠"
+  ],
+  [
+   "Ce nu trebuie să lipsească zilnic din program?",
+   "joaca în aer liber",
+   [
+    "calculatorul",
+    "dulciurile",
+    "televizorul"
+   ],
+   "Un program bun are în fiecare zi joacă afară.",
+   "🌳"
+  ],
+  [
+   "Ce înseamnă un program al zilei?",
+   "ore pentru fiecare activitate",
+   [
+    "o listă de jucării",
+    "meniul de la cantină",
+    "o listă de cumpărături"
+   ],
+   "Programul arată când facem fiecare lucru.",
+   "🗓️"
+  ],
+  [
+   "Ce alternează un program bun?",
+   "munca și odihna",
+   [
+    "numai jocurile",
+    "numai temele",
+    "numai somnul"
+   ],
+   "Muncă, apoi odihnă, apoi iar muncă.",
+   "🔄"
+  ],
+  [
+   "Cum ar trebui să fie orele meselor?",
+   "cam aceleași în fiecare zi",
+   [
+    "în fiecare zi altele",
+    "doar seara târziu",
+    "când ne amintim"
+   ],
+   "Mesele la ore cam aceleași sunt sănătoase.",
+   "🍽️"
+  ],
+  [
+   "Ce semnal ne trimite corpul când e obosit?",
+   "că are nevoie de odihnă",
+   [
+    "că vrea mai multe teme",
+    "că vrea dulciuri",
+    "că vrea să alerge"
+   ],
+   "Oboseala e semnul că avem nevoie de odihnă.",
+   "🥱"
+  ],
+  [
+   "Somnul este cea mai bună odihnă.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Somnul reface corpul și mintea.",
+   "😴"
+  ],
+  [
+   "E bine să ne uităm la tabletă în pat, înainte de somn.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Ecranele ne țin treji; le lăsăm cu o oră înainte.",
+   "📵"
+  ],
+  [
+   "Când suntem obosiți, greșim mai des.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Oboseala ne face să greșim și să ne enervăm.",
+   "🥱"
+  ],
+  [
+   "O cină foarte bogată ne ajută să dormim.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Cina trebuie să fie ușoară.",
+   "🍽️"
+  ],
+  [
+   "Ce bei în pauza de la teme?",
+   "apă",
+   [
+    "suc acidulat",
+    "cafea",
+    "băutură energizantă"
+   ],
+   "Apa ne ajută să ne simțim bine în pauză.",
+   "💧"
+  ],
+  [
+   "Unde privești în pauză, ca să-ți odihnești ochii?",
+   "departe, pe fereastră",
+   [
+    "aproape, în caiet",
+    "la ecranul tabletei",
+    "la bec"
+   ],
+   "Privitul departe odihnește ochii.",
+   "🪟"
+  ],
+  [
+   "Ce faci după pauza scurtă?",
+   "te întorci la teme",
+   [
+    "te culci de tot",
+    "pleci la joacă două ore",
+    "pornești televizorul"
+   ],
+   "După pauză, revii la teme cu mintea limpede.",
+   "📚"
+  ],
+  [
+   "Cum ne simțim când suntem obosiți?",
+   "ne enervăm mai ușor",
+   [
+    "suntem mai veseli",
+    "suntem mai atenți",
+    "avem mai multă putere"
+   ],
+   "Oboseala ne face să ne enervăm mai ușor.",
+   "😤"
+  ],
+  [
+   "Câte ore de somn are nevoie un copil de 9 ani, cel puțin?",
+   "nouă",
+   [
+    "cinci",
+    "șase",
+    "trei"
+   ],
+   "Cel puțin nouă ore, cel mai bine zece.",
+   "🛏️"
+  ],
+  [
+   "Ce activitate odihnește mintea după o oră de citit?",
+   "o plimbare afară",
+   [
+    "încă o carte",
+    "un exercițiu de matematică",
+    "o oră la tabletă"
+   ],
+   "Schimbăm activitatea: după citit, mișcare.",
+   "🚶"
+  ],
+  [
+   "Ce este bine să facem seara, înainte de culcare?",
+   "să ne pregătim liniștit",
+   [
+    "să alergăm prin casă",
+    "să mâncăm mult",
+    "să jucăm jocuri pe ecran"
+   ],
+   "Seara ne liniștim, ca să adormim ușor.",
+   "🌙"
+  ],
+  [
+   "Ce activitate e odihnă activă după ce ai alergat mult?",
+   "desenatul",
+   [
+    "fotbalul",
+    "săritul coardei",
+    "alergatul"
+   ],
+   "După mișcare, ne odihnim cu ceva liniștit, ca desenul.",
+   "🎨"
+  ],
+  [
+   "Cine are nevoie de odihnă?",
+   "corpul și mintea",
+   [
+    "numai picioarele",
+    "numai mâinile",
+    "numai ochii"
+   ],
+   "Și corpul, și mintea obosesc și au nevoie de odihnă.",
+   "🧒"
+  ],
+  [
+   "Când e bine să ne trezim, dacă adormim la 21 și dormim 10 ore?",
+   "la 7",
+   [
+    "la 5",
+    "la 9",
+    "la 11"
+   ],
+   "21 + 10 ore înseamnă ora 7 dimineața.",
+   "⏰"
+  ],
+  [
+   "Dacă te trezești la 7 dimineața, la ce oră e bine să adormi?",
+   "pe la 9 seara",
+   [
+    "pe la 12 noaptea",
+    "pe la 11 seara",
+    "pe la 2 noaptea"
+   ],
+   "De la 9 seara la 7 dimineața sunt 10 ore.",
+   "🌙"
+  ],
+  [
+   "Ce facem cu lumina în cameră când dormim?",
+   "o stingem",
+   [
+    "o lăsăm aprinsă tare",
+    "aprindem și lanterna",
+    "aprindem televizorul"
+   ],
+   "Întunericul ne ajută să dormim bine.",
+   "💡"
+  ],
+  [
+   "Ce ne ține treji seara?",
+   "ecranele",
+   [
+    "cititul liniștit",
+    "o baie caldă",
+    "aerul curat"
+   ],
+   "Lumina ecranelor ne ține treji.",
+   "📱"
+  ],
+  [
+   "Joaca afară ne face bine.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Mișcarea în aer liber e bună în fiecare zi.",
+   "🌳"
+  ],
+  [
+   "Ce faci când simți că te concentrezi greu la teme?",
+   "faci o pauză scurtă",
+   [
+    "mai scrii o oră",
+    "stai la tabletă",
+    "te superi pe caiet"
+   ],
+   "O pauză scurtă ne limpezește mintea.",
+   "⏸️"
+  ],
+  [
+   "Ce este programul zilei?",
+   "împărțirea timpului din zi",
+   [
+    "lista de teme pentru o lună",
+    "ora la care vine autobuzul",
+    "lista de prieteni"
+   ],
+   "Programul împarte ziua în ore pentru fiecare activitate.",
+   "🗓️"
+  ],
+  [
+   "Ce ar trebui să facă Ana dacă a stat toată ziua în casă?",
+   "să iasă la joacă",
+   [
+    "să stea mai mult la televizor",
+    "să facă încă o temă",
+    "să se culce la prânz"
+   ],
+   "Joaca în aer liber nu trebuie să lipsească.",
+   "🌳"
+  ],
+  [
+   "Care obicei ne ajută să dormim bine?",
+   "camera aerisită",
+   [
+    "o cameră foarte caldă",
+    "filmul în pat",
+    "o cină târzie"
+   ],
+   "Aerul curat în cameră ne ajută la somn.",
+   "🪟"
+  ],
+  [
+   "Ce se întâmplă dacă nu dormim destul?",
+   "suntem obosiți ziua",
+   [
+    "creștem mai repede",
+    "învățăm mai ușor",
+    "avem mai multă putere"
+   ],
+   "Fără somn destul, ziua suntem obosiți.",
+   "🥱"
+  ],
+  [
+   "Ce înseamnă să alternăm activitatea cu odihna?",
+   "să le facem pe rând",
+   [
+    "să facem doar teme",
+    "să ne odihnim toată ziua",
+    "să le facem deodată"
+   ],
+   "Alternăm: muncă, odihnă, apoi iar muncă.",
+   "🔄"
+  ],
+  [
+   "Cât de lungă e o pauză bună între teme?",
+   "scurtă, câteva minute",
+   [
+    "o oră întreagă",
+    "toată după-amiaza",
+    "o zi"
+   ],
+   "Pauza e scurtă, apoi revenim la teme.",
+   "⏱️"
+  ],
+  [
+   "De ce e bine să întinzi brațele în pauză?",
+   "ca să-ți miști corpul",
+   [
+    "ca să obosești mai tare",
+    "ca să dormi la masă",
+    "ca să termini mai târziu"
+   ],
+   "Mișcarea ușoară odihnește corpul.",
+   "🙆"
+  ],
+  [
+   "Ce ne spune că un copil a dormit bine?",
+   "se trezește odihnit",
+   [
+    "cască toată ziua",
+    "e nervos la ore",
+    "adoarme în bancă"
+   ],
+   "Un somn bun ne face odihniți dimineața.",
+   "🌞"
+  ],
+  [
+   "Unde este bine să facem mișcare?",
+   "în aer liber",
+   [
+    "în pat",
+    "sub plapumă",
+    "în fața ecranului"
+   ],
+   "Aerul liber face mișcarea și mai sănătoasă.",
+   "🌳"
+  ],
+  [
+   "Ce activitate pui în program după școală și masă?",
+   "puțină joacă afară",
+   [
+    "teme până noaptea",
+    "somn până seara",
+    "televizor toată ziua"
+   ],
+   "După școală e bine să ne mișcăm puțin.",
+   "⚽"
+  ],
+  [
+   "Mesele la ore cam aceleași sunt bune pentru corp.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Corpul se obișnuiește cu un program regulat.",
+   "🍽️"
+  ],
+  [
+   "Ce faci cu o oră înainte de culcare?",
+   "citești o carte",
+   [
+    "joci pe tabletă",
+    "privești filme",
+    "joci pe calculator"
+   ],
+   "Cititul liniștit ne pregătește de somn.",
+   "📖"
+  ],
+  [
+   "Ce poate face Dan ca să nu mai cască la ore?",
+   "să doarmă mai mult",
+   [
+    "să bea suc acidulat",
+    "să stea mai mult la telefon",
+    "să se culce mai târziu"
+   ],
+   "Somnul destul ne ține treji și atenți ziua.",
+   "😴"
+  ],
+  [
+   "Ce face mintea în odihna activă?",
+   "se odihnește",
+   [
+    "obosește și mai tare",
+    "învață lecția",
+    "doarme de-a binelea"
+   ],
+   "Schimbarea activității odihnește mintea.",
+   "🧠"
+  ],
+  [
+   "Ce activitate ne odihnește ochii după citit?",
+   "privitul departe",
+   [
+    "privitul la tabletă",
+    "cititul mai departe",
+    "scrisul mărunt"
+   ],
+   "Ochii se odihnesc privind în depărtare.",
+   "👀"
+  ],
+  [
+   "Ce pui în ghiozdan seara, ca dimineața să fie liniștită?",
+   "cărțile pentru a doua zi",
+   [
+    "toate jucăriile",
+    "tableta pornită",
+    "o cină bogată"
+   ],
+   "Pregătirea de seară ne ajută la un program bun.",
+   "🎒"
+  ]
+ ],
+ "normal": [
+  [
+   "Ce lipsește din programul lui Dan: școală, teme, calculator, somn?",
+   "joaca în aer liber",
+   [
+    "mai mult calculator",
+    "mai multe teme",
+    "încă o oră de școală"
+   ],
+   "Lui Dan îi lipsește mișcarea afară.",
+   "🌳"
+  ],
+  [
+   "Ai scris o oră la teme. Ce odihnă activă alegi?",
+   "te miști puțin",
+   [
+    "mai scrii o oră",
+    "te uiți la ecran",
+    "mai citești o oră"
+   ],
+   "După scris, mișcarea e cea mai bună odihnă.",
+   "🏃"
+  ],
+  [
+   "Un copil adoarme la 21 și se trezește la 7. Câte ore doarme?",
+   "10",
+   [
+    "8",
+    "9",
+    "11"
+   ],
+   "De la 21 la 24 sunt 3 ore, plus 7: 10 ore.",
+   "🛏️"
+  ],
+  [
+   "Un copil adoarme la 22 și se trezește la 7. Câte ore doarme?",
+   "9",
+   [
+    "8",
+    "10",
+    "7"
+   ],
+   "De la 22 la 24 sunt 2 ore, plus 7: 9 ore.",
+   "🛏️"
+  ],
+  [
+   "Un copil adoarme la 20 și se trezește la 6. Câte ore doarme?",
+   "10",
+   [
+    "8",
+    "9",
+    "6"
+   ],
+   "De la 20 la 24 sunt 4 ore, plus 6: 10 ore.",
+   "🛏️"
+  ],
+  [
+   "Un copil adoarme la 23 și se trezește la 7. Doarme destul?",
+   "nu, doar 8 ore",
+   [
+    "da, sunt 10 ore",
+    "da, sunt 9 ore",
+    "da, sunt 11 ore"
+   ],
+   "De la 23 la 7 sunt 8 ore: prea puțin pentru un copil.",
+   "⚠️"
+  ],
+  [
+   "Vrei să dormi 10 ore și te trezești la 6. La ce oră adormi?",
+   "la 20",
+   [
+    "la 21",
+    "la 22",
+    "la 19"
+   ],
+   "6 dimineața minus 10 ore înseamnă 20 seara.",
+   "🌙"
+  ],
+  [
+   "Vrei să dormi 10 ore și te trezești la 8. La ce oră adormi?",
+   "la 22",
+   [
+    "la 21",
+    "la 20",
+    "la 23"
+   ],
+   "8 dimineața minus 10 ore: 22 seara.",
+   "🌙"
+  ],
+  [
+   "Înveți de la 16. La ce oră faci prima pauză, după o jumătate de oră?",
+   "la 16 și 30",
+   [
+    "la 17",
+    "la 16 și 10",
+    "la 18"
+   ],
+   "O jumătate de oră după 16 este 16 și 30.",
+   "⏱️"
+  ],
+  [
+   "Înveți o oră și jumătate. Câte pauze faci, din jumătate în jumătate de oră, până la final?",
+   "2",
+   [
+    "1",
+    "3",
+    "4"
+   ],
+   "Pauze după primele două jumătăți de oră: 2.",
+   "⏱️"
+  ],
+  [
+   "De ce nu e bine să stai pe tabletă înainte de somn?",
+   "ecranul ne ține treji",
+   [
+    "tableta se descarcă repede",
+    "ne dor picioarele",
+    "camera se răcește"
+   ],
+   "Lumina ecranului ne împiedică să adormim.",
+   "📵"
+  ],
+  [
+   "De ce e bine să ne culcăm la aceeași oră?",
+   "corpul se obișnuiește",
+   [
+    "dormim mai puțin așa",
+    "visăm mult mai frumos",
+    "nu mai avem teme"
+   ],
+   "Ora fixă ajută corpul să adoarmă ușor.",
+   "⏰"
+  ],
+  [
+   "De ce aerisim camera înainte de somn?",
+   "ca să avem aer curat",
+   [
+    "ca să fie mai cald",
+    "ca să intre zgomotul",
+    "ca să nu putem dormi"
+   ],
+   "Aerul curat ne ajută să dormim bine.",
+   "🪟"
+  ],
+  [
+   "De ce e bine ca cina să fie ușoară?",
+   "dormim mai bine",
+   [
+    "creștem mai repede",
+    "nu mai trebuie micul dejun",
+    "ne trezim noaptea"
+   ],
+   "O cină grea ne ține treji.",
+   "🥣"
+  ],
+  [
+   "Ce activitate e odihnă activă după o oră de matematică?",
+   "să desenezi sau să te miști",
+   [
+    "să rezolvi încă o fișă",
+    "să copiezi o lecție",
+    "să mai lucrezi o oră"
+   ],
+   "Schimbarea activității odihnește mintea.",
+   "🎨"
+  ],
+  [
+   "Ce activitate e odihnă activă după o oră de fotbal?",
+   "să citești o poveste",
+   [
+    "să alergi prin parc",
+    "să sari coarda mult",
+    "să joci baschet afară"
+   ],
+   "După efort, ne odihnim cu ceva liniștit.",
+   "📖"
+  ],
+  [
+   "Care nu este un semn de oboseală?",
+   "ai chef să înveți",
+   [
+    "căști des",
+    "te enervezi ușor",
+    "greșești des"
+   ],
+   "Chef de învățat ai când ești odihnit.",
+   "✅"
+  ],
+  [
+   "Care este un semn că ai nevoie de o pauză la teme?",
+   "greșești tot mai des",
+   [
+    "termini foarte repede",
+    "scrii tot mai frumos",
+    "înțelegi totul ușor"
+   ],
+   "Când greșim des, mintea are nevoie de pauză.",
+   "⏸️"
+  ],
+  [
+   "Ce înseamnă că programul „alternează”?",
+   "munca și odihna vin pe rând",
+   [
+    "toate temele sunt la final",
+    "somnul e la prânz",
+    "mâncăm doar seara"
+   ],
+   "Alternăm: muncă, odihnă, iar muncă.",
+   "🔄"
+  ],
+  [
+   "Care program este mai bun?",
+   "teme, joacă, teme, masă",
+   [
+    "teme trei ore fără pauză",
+    "joacă toată ziua",
+    "tabletă de dimineață până seara"
+   ],
+   "Un program bun alternează munca și odihna.",
+   "🗓️"
+  ],
+  [
+   "Care pereche este o odihnă activă bună?",
+   "scris, apoi alergat",
+   [
+    "scris, apoi iar scris",
+    "alergat, apoi alergat",
+    "tabletă, apoi tabletă"
+   ],
+   "Odihna activă înseamnă schimbarea activității.",
+   "🔄"
+  ],
+  [
+   "Ce se întâmplă cu ce am învățat, în timp ce dormim?",
+   "creierul îl pune în ordine",
+   [
+    "se șterge de tot",
+    "se mută în picioare",
+    "se uită foarte repede"
+   ],
+   "În somn, creierul ordonează ce am învățat.",
+   "🧠"
+  ],
+  [
+   "De ce crește un copil mai bine dacă doarme destul?",
+   "corpul crește în somn",
+   [
+    "doarme sub o pătură",
+    "nu mănâncă deloc noaptea",
+    "stă întins în pat"
+   ],
+   "În somn, corpul crește și își reface puterile.",
+   "📏"
+  ],
+  [
+   "Elena se uită la desene animate până la 23. Ce o sfătuiești?",
+   "să se culce mai devreme",
+   [
+    "să mai privească o oră",
+    "să mănânce ceva",
+    "să se joace pe tabletă"
+   ],
+   "Prea puțin somn o face obosită a doua zi.",
+   "🌙"
+  ],
+  [
+   "Matei învață două ore fără pauză și greșește tot mai des. Ce îi lipsește?",
+   "pauzele scurte",
+   [
+    "mai multe teme",
+    "un caiet nou",
+    "un pix mai bun"
+   ],
+   "Pauzele scurte la jumătate de oră limpezesc mintea.",
+   "⏸️"
+  ],
+  [
+   "Ana are în program doar teme și tabletă. Ce îi adaugi?",
+   "joaca afară",
+   [
+    "încă o oră de teme",
+    "încă o oră de tabletă",
+    "televizor"
+   ],
+   "Joaca în aer liber nu trebuie să lipsească.",
+   "🌳"
+  ],
+  [
+   "Ce faci în pauză ca să-ți odihnești ochii?",
+   "privești departe",
+   [
+    "citești o revistă",
+    "te uiți la telefon",
+    "privești caietul de aproape"
+   ],
+   "Privitul departe odihnește ochii.",
+   "👀"
+  ],
+  [
+   "Ce pauză NU este odihnă activă după teme?",
+   "joc pe tabletă",
+   [
+    "întinderi",
+    "o plimbare",
+    "un pahar cu apă la fereastră"
+   ],
+   "Tableta tot ochii și mintea obosește.",
+   "📵"
+  ],
+  [
+   "Somnul bun ne ajută să învățăm mai bine.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Creierul pune în ordine în somn ce am învățat.",
+   "🧠"
+  ],
+  [
+   "Odihna activă înseamnă să dormim ziua la școală.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Odihna activă înseamnă să schimbăm activitatea.",
+   "🔄"
+  ],
+  [
+   "E bine să facem o pauză la fiecare jumătate de oră de teme.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "O pauză scurtă ne limpezește mintea.",
+   "⏱️"
+  ],
+  [
+   "Copiii au nevoie de mai puțin somn decât adulții.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Copiii au nevoie de mai mult somn: cam zece ore.",
+   "🛏️"
+  ],
+  [
+   "Completează: Cea mai bună odihnă este ___.",
+   "somnul",
+   [
+    "joaca",
+    "mâncarea",
+    "cititul"
+   ],
+   "Somnul reface corpul și mintea.",
+   "😴"
+  ],
+  [
+   "Completează: Lăsăm ecranele cu o ___ înainte de culcare.",
+   "oră",
+   [
+    "zi",
+    "săptămână",
+    "secundă"
+   ],
+   "Cu o oră înainte de somn, fără ecrane.",
+   "📵"
+  ],
+  [
+   "Completează: Odihna activă înseamnă să ___ activitatea.",
+   "schimbăm",
+   [
+    "oprim",
+    "repetăm",
+    "lungim"
+   ],
+   "Trecem la o altă activitate.",
+   "🔄"
+  ],
+  [
+   "Completează: Un copil are nevoie de cam ___ ore de somn.",
+   "zece",
+   [
+    "cinci",
+    "șase",
+    "douăzeci"
+   ],
+   "Cam zece ore, cel puțin nouă.",
+   "🛏️"
+  ],
+  [
+   "Care obicei NU ne ajută să dormim?",
+   "o cină foarte bogată",
+   [
+    "camera aerisită",
+    "ora fixă de culcare",
+    "cititul liniștit"
+   ],
+   "Mesele grele seara ne țin treji.",
+   "🍔"
+  ],
+  [
+   "Care obicei NU ne ajută să dormim?",
+   "filmul pe telefon în pat",
+   [
+    "o cameră aerisită",
+    "culcarea la ora fixă",
+    "o cină ușoară"
+   ],
+   "Ecranul ne ține treji.",
+   "📱"
+  ],
+  [
+   "Ce faci prima dată când simți oboseala la teme?",
+   "faci o pauză",
+   [
+    "renunți la teme",
+    "bei suc dulce",
+    "te culci pe bancă"
+   ],
+   "O pauză scurtă ajută mintea.",
+   "⏸️"
+  ],
+  [
+   "Care copil are un program sănătos?",
+   "Ioana: teme, joacă, somn 10 ore",
+   [
+    "Ion: teme până la miezul nopții",
+    "Ilie: doar tabletă după școală",
+    "Irina: fără joacă afară"
+   ],
+   "Ioana alternează și doarme destul.",
+   "🗓️"
+  ],
+  [
+   "Care activitate odihnește mintea după cititul unei lecții lungi?",
+   "o tură de bicicletă",
+   [
+    "încă o lecție de citit",
+    "un test de matematică",
+    "o oră de copiat"
+   ],
+   "Mișcarea afară odihnește mintea.",
+   "🚲"
+  ],
+  [
+   "De ce ne enervăm mai ușor când suntem obosiți?",
+   "corpul cere odihnă",
+   [
+    "ne plac certurile",
+    "e prea multă lumină",
+    "am mâncat legume"
+   ],
+   "Oboseala e un semn că avem nevoie de odihnă.",
+   "😤"
+  ],
+  [
+   "Ce faci dacă vezi un coleg care cască des la ore?",
+   "îi spui să doarmă mai mult",
+   [
+    "râzi de el în pauză",
+    "îl lași fără pauză",
+    "îi dai un suc acidulat"
+   ],
+   "Căscatul des arată că are nevoie de somn.",
+   "🥱"
+  ],
+  [
+   "Cât durează, în total, două pauze de câte 5 minute?",
+   "10 minute",
+   [
+    "5 minute",
+    "15 minute",
+    "20 minute"
+   ],
+   "5 + 5 = 10 minute.",
+   "⏱️"
+  ],
+  [
+   "Ce oră e potrivită pentru culcare la un copil care pleacă la școală la 7 și 30?",
+   "21",
+   [
+    "23",
+    "24",
+    "1"
+   ],
+   "Adormind la 21, doarme destul până dimineață.",
+   "🌙"
+  ],
+  [
+   "Ce dăunează somnului?",
+   "zgomotul și lumina",
+   [
+    "liniștea din cameră",
+    "întunericul",
+    "aerul curat de afară"
+   ],
+   "Zgomotul și lumina ne trezesc.",
+   "🔊"
+  ],
+  [
+   "Unde e cel mai bine să ne jucăm după-amiaza?",
+   "afară, în aer liber",
+   [
+    "în pat",
+    "în fața ecranului",
+    "în baie"
+   ],
+   "Joaca în aer liber e cea mai sănătoasă.",
+   "🌳"
+  ],
+  [
+   "Ce oră din program e potrivită pentru teme?",
+   "după-amiaza, după masă",
+   [
+    "la miezul nopții",
+    "la 6 dimineața",
+    "în timpul somnului"
+   ],
+   "Temele se fac după-amiaza, nu noaptea.",
+   "📚"
+  ],
+  [
+   "Ce înseamnă „mintea limpede”?",
+   "gândim ușor și clar",
+   [
+    "avem ochii închiși",
+    "suntem foarte obosiți",
+    "nu ne gândim la nimic"
+   ],
+   "După pauză, mintea e odihnită și gândește clar.",
+   "💡"
+  ],
+  [
+   "Care este ordinea bună a serii?",
+   "cină ușoară, citit, somn",
+   [
+    "tabletă, cină bogată, somn",
+    "somn, cină, tabletă",
+    "film, joc, cină"
+   ],
+   "Cina ușoară și cititul ne pregătesc de somn.",
+   "🌙"
+  ],
+  [
+   "Care e motivul pentru care facem un program al zilei?",
+   "ca să avem timp pentru toate",
+   [
+    "ca să nu ne mai jucăm",
+    "ca să dormim mai puțin",
+    "ca să stăm mai mult la ecran"
+   ],
+   "Programul ne ajută să avem timp de toate.",
+   "🗓️"
+  ],
+  [
+   "Ce activitate e potrivită într-o pauză de 5 minute?",
+   "să bei apă și să te întinzi",
+   [
+    "să vezi un film întreg",
+    "să mergi la cumpărături",
+    "să dormi o oră"
+   ],
+   "Pauza e scurtă: ne mișcăm și bem apă.",
+   "💧"
+  ]
+ ],
+ "greu": [
+  [
+   "Mara doarme de la 22 la 6. Câte ore îi lipsesc ca să doarmă 10 ore?",
+   "2",
+   [
+    "1",
+    "3",
+    "4"
+   ],
+   "De la 22 la 6 sunt 8 ore; 10 - 8 = 2.",
+   "🛏️"
+  ],
+  [
+   "Victor doarme de la 23 la 7. Câte ore îi lipsesc până la 10 ore de somn?",
+   "2",
+   [
+    "1",
+    "3",
+    "0"
+   ],
+   "De la 23 la 7 sunt 8 ore; 10 - 8 = 2.",
+   "🛏️"
+  ],
+  [
+   "Radu doarme de la 21 la 7, în fiecare noapte. Câte ore doarme în 2 nopți?",
+   "20",
+   [
+    "10",
+    "18",
+    "22"
+   ],
+   "10 ore pe noapte: 10 + 10 = 20.",
+   "🛏️"
+  ],
+  [
+   "Sara doarme 9 ore pe noapte. Câte ore doarme în 3 nopți?",
+   "27",
+   [
+    "18",
+    "24",
+    "30"
+   ],
+   "9 + 9 + 9 = 27.",
+   "🛏️"
+  ],
+  [
+   "Un copil trebuie să fie la școală la 8. Se trezește la 7. Ca să doarmă 10 ore, la ce oră adoarme?",
+   "la 21",
+   [
+    "la 22",
+    "la 20",
+    "la 23"
+   ],
+   "7 dimineața minus 10 ore: 21.",
+   "⏰"
+  ],
+  [
+   "Lucrezi la teme de la 15 la 17, cu pauză la fiecare jumătate de oră. Câte pauze faci înainte de final?",
+   "3",
+   [
+    "2",
+    "4",
+    "1"
+   ],
+   "Pauze la 15:30, 16:00 și 16:30: 3 pauze.",
+   "⏱️"
+  ],
+  [
+   "Înveți 2 ore și faci câte o pauză de 5 minute la fiecare jumătate de oră, fără ultima. Câte minute de pauză ai?",
+   "15",
+   [
+    "10",
+    "20",
+    "25"
+   ],
+   "3 pauze × 5 minute = 15 minute.",
+   "⏱️"
+  ],
+  [
+   "Programul lui Dan: școală, teme, calculator, somn. Ce schimbare îl ajută cel mai mult?",
+   "înlocuiește calculatorul cu joacă afară",
+   [
+    "adaugă încă o oră de teme",
+    "mută somnul la prânz",
+    "mai adaugă calculator seara"
+   ],
+   "Lui Dan îi lipsește mișcarea în aer liber.",
+   "🌳"
+  ],
+  [
+   "De ce un meci de fotbal NU e odihnă activă după ora de sport?",
+   "e tot mișcare",
+   [
+    "e prea liniștit",
+    "e o temă",
+    "e somn"
+   ],
+   "Odihna activă înseamnă schimbarea activității; după sport, ceva liniștit.",
+   "⚽"
+  ],
+  [
+   "De ce desenatul poate fi odihnă activă după alergat, dar nu după scris mult?",
+   "după scris, mâna cere mișcare",
+   [
+    "desenul obosește picioarele",
+    "desenul se face doar dimineața",
+    "desenul e somn"
+   ],
+   "După scris, trebuie schimbată activitatea: mișcare.",
+   "🎨"
+  ],
+  [
+   "Care dintre copii folosește corect odihna activă?",
+   "Ana scrie, apoi aleargă",
+   [
+    "Ion aleargă, apoi joacă fotbal",
+    "Mia scrie, apoi copiază",
+    "Dan citește, apoi citește"
+   ],
+   "Ana schimbă activitatea: după scris, mișcare.",
+   "🔄"
+  ],
+  [
+   "Care dintre copii nu folosește odihna activă?",
+   "Mihai scrie, apoi scrie iar",
+   [
+    "Ana scrie, apoi se plimbă",
+    "Ioana aleargă, apoi citește",
+    "Paul desenează, apoi se joacă"
+   ],
+   "Mihai repetă aceeași activitate, fără odihnă.",
+   "❌"
+  ],
+  [
+   "Andrei cască, greșește la teme și se enervează. Ce se întâmplă cu el?",
+   "e obosit",
+   [
+    "e foarte odihnit",
+    "e flămând de dulciuri",
+    "e plictisit de joacă"
+   ],
+   "Căscatul, greșelile și nervii sunt semne de oboseală.",
+   "🥱"
+  ],
+  [
+   "Elena doarme cu telefonul aprins lângă pernă și se trezește obosită. Ce schimbă?",
+   "lasă telefonul în altă cameră",
+   [
+    "doarme cu două telefoane",
+    "se culcă mai târziu",
+    "mănâncă mai mult seara"
+   ],
+   "Ecranele strică somnul.",
+   "📵"
+  ],
+  [
+   "Care afirmație este adevărată?",
+   "în somn corpul crește",
+   [
+    "în somn uităm tot",
+    "somnul e pierdere de timp",
+    "copiii nu au nevoie de somn"
+   ],
+   "Corpul crește și își reface puterile în somn.",
+   "✅"
+  ],
+  [
+   "Care afirmație este greșită?",
+   "o cină bogată ajută somnul",
+   [
+    "ecranele ne țin treji",
+    "camera aerisită ajută somnul",
+    "ora fixă ajută somnul"
+   ],
+   "Cina trebuie să fie ușoară.",
+   "❌"
+  ],
+  [
+   "Care afirmație este greșită?",
+   "pauza e pierdere de timp",
+   [
+    "pauza limpezește mintea",
+    "pauza odihnește ochii",
+    "pauza ne mișcă puțin corpul"
+   ],
+   "Pauzele scurte ne ajută să învățăm mai bine.",
+   "❌"
+  ],
+  [
+   "Care afirmație este adevărată?",
+   "odihna activă schimbă activitatea",
+   [
+    "odihna activă e somnul de noapte",
+    "odihna activă e statul la ecran",
+    "odihna activă e să nu facem nimic"
+   ],
+   "Ne odihnim schimbând ce facem.",
+   "✅"
+  ],
+  [
+   "De ce e greșit să înveți toată noaptea înainte de test?",
+   "creierul ordonează în somn",
+   [
+    "testul e dimineața devreme",
+    "cartea obosește",
+    "lumina strică foile"
+   ],
+   "Somnul ajută creierul să pună în ordine ce am învățat.",
+   "🧠"
+  ],
+  [
+   "Ce pauză e potrivită după o oră la calculator?",
+   "o plimbare la aer",
+   [
+    "un joc pe telefon",
+    "un film la televizor",
+    "încă o oră la calculator"
+   ],
+   "După ecran, ochii și corpul au nevoie de mișcare și aer.",
+   "🚶"
+  ],
+  [
+   "Ce se poate întâmpla dacă un copil doarme doar 6 ore?",
+   "va fi obosit și neatent",
+   [
+    "va crește mai repede",
+    "va învăța mai ușor",
+    "va fi mai odihnit"
+   ],
+   "6 ore sunt mult prea puține pentru un copil.",
+   "🥱"
+  ],
+  [
+   "Care program e mai bun pentru un copil de 9 ani?",
+   "culcare 21, trezire 7",
+   [
+    "culcare 24, trezire 7",
+    "culcare 23, trezire 6",
+    "culcare 1, trezire 8"
+   ],
+   "De la 21 la 7 sunt 10 ore de somn.",
+   "🗓️"
+  ],
+  [
+   "Care e problema programului: culcare 23, trezire 6?",
+   "doar 7 ore de somn",
+   [
+    "prea mult somn",
+    "prea multă joacă",
+    "nu are teme"
+   ],
+   "De la 23 la 6 sunt 7 ore, prea puțin.",
+   "⚠️"
+  ],
+  [
+   "Care e problema programului: teme de la 14 la 19 fără nicio pauză?",
+   "lipsesc pauzele",
+   [
+    "prea multe pauze",
+    "prea mult somn",
+    "prea multă joacă"
+   ],
+   "Facem pauză la fiecare jumătate de oră.",
+   "⚠️"
+  ],
+  [
+   "Care e problema unei zile fără nicio ieșire afară?",
+   "lipsește joaca în aer liber",
+   [
+    "lipsesc temele",
+    "lipsește somnul",
+    "lipsește televizorul"
+   ],
+   "Joaca afară nu trebuie să lipsească în nicio zi.",
+   "🌳"
+  ],
+  [
+   "Ioana se culcă în fiecare seară la altă oră și adoarme greu. Ce o ajută?",
+   "culcarea la aceeași oră",
+   [
+    "o cină mai bogată",
+    "un film înainte de somn",
+    "mai multă tabletă"
+   ],
+   "Ora fixă ajută corpul să adoarmă ușor.",
+   "⏰"
+  ],
+  [
+   "Bogdan mănâncă mult și târziu seara, apoi se foiește în pat. Ce schimbă?",
+   "cina să fie ușoară",
+   [
+    "să mănânce și mai mult",
+    "să mănânce dulciuri",
+    "să mănânce în pat"
+   ],
+   "O cină ușoară ne ajută să dormim.",
+   "🥣"
+  ],
+  [
+   "Ce leagă căscatul des de lipsa somnului?",
+   "amândouă arată oboseală",
+   [
+    "căscatul ne odihnește",
+    "somnul ne face să căscăm",
+    "nu au legătură"
+   ],
+   "Căscatul e semn că nu ne-am odihnit destul.",
+   "🥱"
+  ],
+  [
+   "Ce două lucruri nu trebuie să lipsească dintr-o zi bună?",
+   "somnul destul și joaca afară",
+   [
+    "tableta și dulciurile",
+    "televizorul și calculatorul",
+    "temele lungi și filmele"
+   ],
+   "Somnul și mișcarea în aer liber sunt zilnice.",
+   "⭐"
+  ],
+  [
+   "Ce faci întâi, ca să te odihnești după o zi lungă de școală?",
+   "iei masa și ieși puțin afară",
+   [
+    "faci toate temele fără pauză",
+    "stai două ore la tabletă",
+    "te culci până la noapte"
+   ],
+   "Masa și mișcarea afară, apoi temele.",
+   "🍽️"
+  ],
+  [
+   "Laura vrea să termine temele mai repede și sare peste pauze. Ce se întâmplă de obicei?",
+   "greșește mai mult",
+   [
+    "termină perfect",
+    "nu obosește deloc",
+    "învață de două ori mai mult"
+   ],
+   "Fără pauze, oboseala aduce greșeli.",
+   "⚠️"
+  ],
+  [
+   "Care pauză limpezește mai bine mintea?",
+   "întinderi și apă la fereastră",
+   [
+    "un joc pe telefon",
+    "un desen animat",
+    "un mesaj pe tabletă"
+   ],
+   "Mișcarea și privitul departe odihnesc; ecranele nu.",
+   "🪟"
+  ],
+  [
+   "Ce înseamnă că somnul „reface puterile”?",
+   "ne dă energie pentru ziua următoare",
+   [
+    "ne face mai obosiți",
+    "ne face să uităm",
+    "ne face să creștem pe loc"
+   ],
+   "După somn, avem din nou putere.",
+   "🔋"
+  ],
+  [
+   "Dacă vrei să dormi 10 ore și adormi la 21 și 30, când te trezești?",
+   "la 7 și 30",
+   [
+    "la 7",
+    "la 8",
+    "la 6 și 30"
+   ],
+   "21 și 30 plus 10 ore înseamnă 7 și 30.",
+   "⏰"
+  ],
+  [
+   "Înveți de la 17 și faci pauză la fiecare jumătate de oră. La ce oră e a doua pauză?",
+   "la 18",
+   [
+    "la 17 și 30",
+    "la 18 și 30",
+    "la 19"
+   ],
+   "Prima la 17:30, a doua la 18.",
+   "⏱️"
+  ],
+  [
+   "O zi are 24 de ore. Dacă un copil doarme 10, câte ore rămân pentru restul activităților?",
+   "14",
+   [
+    "10",
+    "12",
+    "16"
+   ],
+   "24 - 10 = 14.",
+   "🕐"
+  ],
+  [
+   "Care activitate odihnește și ochii, și mintea după teme?",
+   "o plimbare în parc",
+   [
+    "un joc pe tabletă",
+    "o oră de televizor",
+    "încă o lecție"
+   ],
+   "Mișcarea afară și privitul departe odihnesc.",
+   "🌳"
+  ],
+  [
+   "De ce e mai bine să citești o carte decât să privești tableta înainte de somn?",
+   "cartea nu are ecran luminos",
+   [
+    "cartea e mai grea",
+    "tableta e mai mică",
+    "cartea are poze"
+   ],
+   "Lumina ecranului ne ține treji.",
+   "📖"
+  ],
+  [
+   "Ce înseamnă un program „echilibrat”?",
+   "are muncă, joacă, mese și somn",
+   [
+    "are numai teme",
+    "are numai joacă",
+    "are numai somn"
+   ],
+   "Un program bun are timp pentru toate.",
+   "⚖️"
+  ],
+  [
+   "Ce lipsește dintr-o zi cu: școală, teme, calculator, film, somn 7 ore?",
+   "joacă afară și somn destul",
+   [
+    "mai mult calculator",
+    "încă un film",
+    "mai multe teme"
+   ],
+   "Lipsesc mișcarea în aer liber și somnul destul.",
+   "⚠️"
+  ],
+  [
+   "Ce sfat dai unui coleg care doarme 7 ore și cască la ore?",
+   "să se culce mai devreme",
+   [
+    "să bea suc acidulat",
+    "să stea la tabletă",
+    "să sară peste micul dejun"
+   ],
+   "Copiii au nevoie de cam 10 ore de somn.",
+   "🌙"
+  ],
+  [
+   "Cristi se trezește la 6 și 30. La ce oră ar trebui să adoarmă ca să doarmă 10 ore?",
+   "la 20 și 30",
+   [
+    "la 21 și 30",
+    "la 22",
+    "la 19"
+   ],
+   "6 și 30 minus 10 ore: 20 și 30.",
+   "🌙"
+  ],
+  [
+   "Două surori dorm: una 9 ore, cealaltă 10 ore. Câte ore dorm împreună?",
+   "19",
+   [
+    "18",
+    "20",
+    "21"
+   ],
+   "9 + 10 = 19.",
+   "🛏️"
+  ],
+  [
+   "Ce faci dacă te-ai trezit obosit, după ce ai stat la tabletă seara?",
+   "lași tableta deoparte seara",
+   [
+    "te culci mai târziu",
+    "bei suc dulce",
+    "sari peste școală"
+   ],
+   "Ecranele seara strică somnul.",
+   "📵"
+  ],
+  [
+   "Care este legătura dintre pauze și greșeli la teme?",
+   "cu pauze greșim mai puțin",
+   [
+    "cu pauze greșim mai mult",
+    "nu au legătură",
+    "fără pauze nu greșim"
+   ],
+   "Pauzele odihnesc mintea și scad greșelile.",
+   "✅"
+  ],
+  [
+   "Care e cea mai bună alegere pentru o seară dinaintea unui concurs?",
+   "somn devreme",
+   [
+    "învățat până noaptea",
+    "filme târziu",
+    "joc pe tabletă"
+   ],
+   "Somnul destul ne ajută să fim atenți a doua zi.",
+   "🏆"
+  ],
+  [
+   "Ce nu poate înlocui somnul de noapte?",
+   "nicio altă activitate",
+   [
+    "o cafea",
+    "o oră de televizor",
+    "un suc dulce"
+   ],
+   "Somnul este cea mai bună odihnă și nu poate fi înlocuit.",
+   "😴"
+  ],
+  [
+   "Ce putem schimba într-o zi în care am stat mult în bancă?",
+   "adăugăm mișcare afară",
+   [
+    "adăugăm încă o oră în bancă",
+    "adăugăm tabletă",
+    "scoatem somnul"
+   ],
+   "După mult stat, corpul are nevoie de mișcare.",
+   "🏃"
+  ],
+  [
+   "Iulia face teme 30 de minute, apoi pauză 5 minute, de 3 ori. Cât timp a trecut?",
+   "1 oră și 45 de minute",
+   [
+    "1 oră și 30 de minute",
+    "2 ore",
+    "1 oră și 15 minute"
+   ],
+   "3 × 35 de minute = 105 minute = 1 oră și 45 de minute.",
+   "⏱️"
+  ],
+  [
+   "Ce înseamnă că „oboseala ne trimite semne”?",
+   "corpul ne arată că vrea odihnă",
+   [
+    "corpul trimite mesaje pe telefon",
+    "mintea scrie bilețele",
+    "ochii se închid de tot"
+   ],
+   "Căscatul și nervii sunt semnele oboselii.",
+   "🥱"
+  ],
+  [
+   "Care este cel mai bun moment pentru teme, dintre acestea?",
+   "după-amiaza, după o pauză",
+   [
+    "noaptea târziu",
+    "înainte de culcare, în pat",
+    "în pauza de masă"
+   ],
+   "Temele se fac odihnit, nu târziu.",
+   "📚"
+  ],
+  [
+   "Ce face un copil care are un program bun, chiar în vacanță?",
+   "doarme și se trezește la ore fixe",
+   [
+    "stă treaz toată noaptea",
+    "doarme toată ziua",
+    "mănâncă la orice oră"
+   ],
+   "Orele fixe ajută corpul și în vacanță.",
+   "🏖️"
+  ],
+  [
+   "Care este o greșeală în program: masă la 13, teme 14–16, joacă 16–17, somn la 24?",
+   "somnul prea târziu",
+   [
+    "masa la 13",
+    "temele la 14",
+    "joaca afară"
+   ],
+   "Culcarea la 24 nu lasă destul somn.",
+   "⚠️"
+  ]
+ ]
+}

@@ -1,0 +1,1850 @@
+{
+ "id": "3-matematica-volum-litrul",
+ "titlu": "Măsurarea volumului lichidelor: litrul, multiplii și submultiplii",
+ "clasa": 3,
+ "materie": "matematica",
+ "usor": [
+  [
+   "26 l + 23 l = ?",
+   "49 l",
+   [
+    "59 l",
+    "48 l",
+    "3 l"
+   ],
+   "26 + 23 = 49; unitatea rămâne l.",
+   "➕"
+  ],
+  [
+   "22 ml + 35 ml = ?",
+   "57 ml",
+   [
+    "67 ml",
+    "56 ml",
+    "13 ml"
+   ],
+   "22 + 35 = 57; unitatea rămâne ml.",
+   "➕"
+  ],
+  [
+   "O cană de 1 litru are 10 liniuțe. Apa ajunge la liniuța 6. Câtă apă este în cană?",
+   "6 dl",
+   [
+    "6 l",
+    "6 ml",
+    "4 dl"
+   ],
+   "Fiecare liniuță înseamnă un decilitru.",
+   "🥛"
+  ],
+  [
+   "35 dl + 12 dl = ?",
+   "47 dl",
+   [
+    "57 dl",
+    "46 dl",
+    "23 dl"
+   ],
+   "35 + 12 = 47; unitatea rămâne dl.",
+   "➕"
+  ],
+  [
+   "7 l + 23 l = ?",
+   "30 l",
+   [
+    "40 l",
+    "29 l",
+    "16 l"
+   ],
+   "7 + 23 = 30; unitatea rămâne l.",
+   "➕"
+  ],
+  [
+   "În ce unitate măsurăm apa dintr-o găleată?",
+   "litri",
+   [
+    "mililitri",
+    "hectolitri",
+    "kilometri"
+   ],
+   "Pentru cantități mici: ml; mari: l, hl.",
+   "🧴"
+  ],
+  [
+   "24 ml + 13 ml = ?",
+   "37 ml",
+   [
+    "47 ml",
+    "36 ml",
+    "11 ml"
+   ],
+   "24 + 13 = 37; unitatea rămâne ml.",
+   "➕"
+  ],
+  [
+   "19 l + 26 l = ?",
+   "45 l",
+   [
+    "55 l",
+    "44 l",
+    "7 l"
+   ],
+   "19 + 26 = 45; unitatea rămâne l.",
+   "➕"
+  ],
+  [
+   "12 hl + 27 hl = ?",
+   "39 hl",
+   [
+    "49 hl",
+    "38 hl",
+    "15 hl"
+   ],
+   "12 + 27 = 39; unitatea rămâne hl.",
+   "➕"
+  ],
+  [
+   "Câți decilitri are un litru?",
+   "10",
+   [
+    "100",
+    "1000",
+    "1"
+   ],
+   "1 l = 10 dl.",
+   "🥛"
+  ],
+  [
+   "25 l + 24 l = ?",
+   "49 l",
+   [
+    "59 l",
+    "48 l",
+    "1 l"
+   ],
+   "25 + 24 = 49; unitatea rămâne l.",
+   "➕"
+  ],
+  [
+   "Mama cumpără 3 cutii de suc, a câte 2 l. Câți litri de suc are?",
+   "6 l",
+   [
+    "5 l",
+    "32 l",
+    "1 l"
+   ],
+   "3 × 2 = 6 l.",
+   "🧃"
+  ],
+  [
+   "În ce unitate măsurăm siropul de tuse dintr-o linguriță?",
+   "mililitri",
+   [
+    "litri",
+    "hectolitri",
+    "kilometri"
+   ],
+   "Pentru cantități mici: ml; mari: l, hl.",
+   "🧴"
+  ],
+  [
+   "23 ml + 2 ml = ?",
+   "25 ml",
+   [
+    "35 ml",
+    "24 ml",
+    "21 ml"
+   ],
+   "23 + 2 = 25; unitatea rămâne ml.",
+   "➕"
+  ],
+  [
+   "23 l + 37 l = ?",
+   "60 l",
+   [
+    "70 l",
+    "59 l",
+    "14 l"
+   ],
+   "23 + 37 = 60; unitatea rămâne l.",
+   "➕"
+  ],
+  [
+   "27 l + 32 l = ?",
+   "59 l",
+   [
+    "69 l",
+    "58 l",
+    "5 l"
+   ],
+   "27 + 32 = 59; unitatea rămâne l.",
+   "➕"
+  ],
+  [
+   "O linguriță de sirop are cam…",
+   "5 ml",
+   [
+    "5 l",
+    "5 hl",
+    "5 dal"
+   ],
+   "O cantitate foarte mică.",
+   "🥄"
+  ],
+  [
+   "Cum se scrie prescurtat mililitrul?",
+   "ml",
+   [
+    "mm",
+    "mg",
+    "dl"
+   ],
+   "ml = mililitru.",
+   "✍️"
+  ],
+  [
+   "Adevărat sau fals? Mililitrul este mai mare decât litrul.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "1 l = 1000 ml.",
+   "🥛"
+  ],
+  [
+   "Câți centilitri are un decilitru?",
+   "10",
+   [
+    "100",
+    "1",
+    "1000"
+   ],
+   "1 dl = 10 cl.",
+   "🥛"
+  ],
+  [
+   "26 l + 7 l = ?",
+   "33 l",
+   [
+    "43 l",
+    "32 l",
+    "19 l"
+   ],
+   "26 + 7 = 33; unitatea rămâne l.",
+   "➕"
+  ],
+  [
+   "13 l + 22 l = ?",
+   "35 l",
+   [
+    "45 l",
+    "34 l",
+    "9 l"
+   ],
+   "13 + 22 = 35; unitatea rămâne l.",
+   "➕"
+  ],
+  [
+   "O cană de 1 litru are 10 liniuțe. Apa ajunge la liniuța 7. Câtă apă este în cană?",
+   "7 dl",
+   [
+    "7 l",
+    "7 ml",
+    "3 dl"
+   ],
+   "Fiecare liniuță înseamnă un decilitru.",
+   "🥛"
+  ],
+  [
+   "O cană de 1 litru are 10 liniuțe. Apa ajunge la liniuța 8. Câtă apă este în cană?",
+   "8 dl",
+   [
+    "8 l",
+    "8 ml",
+    "2 dl"
+   ],
+   "Fiecare liniuță înseamnă un decilitru.",
+   "🥛"
+  ],
+  [
+   "31 hl + 14 hl = ?",
+   "45 hl",
+   [
+    "55 hl",
+    "44 hl",
+    "17 hl"
+   ],
+   "31 + 14 = 45; unitatea rămâne hl.",
+   "➕"
+  ],
+  [
+   "Ce măsurăm în litri?",
+   "lichidele",
+   [
+    "lungimea",
+    "masa",
+    "timpul"
+   ],
+   "Litrul măsoară volumul lichidelor.",
+   "💧"
+  ],
+  [
+   "În ce unitate măsurăm picăturile de medicament?",
+   "mililitri",
+   [
+    "litri",
+    "hectolitri",
+    "kilometri"
+   ],
+   "Pentru cantități mici: ml; mari: l, hl.",
+   "🧴"
+  ],
+  [
+   "24 hl + 25 hl = ?",
+   "49 hl",
+   [
+    "59 hl",
+    "48 hl",
+    "1 hl"
+   ],
+   "24 + 25 = 49; unitatea rămâne hl.",
+   "➕"
+  ],
+  [
+   "Un pahar mic de suc are cam…",
+   "2 dl",
+   [
+    "2 hl",
+    "2 ml",
+    "20 l"
+   ],
+   "Doi decilitri.",
+   "🥤"
+  ],
+  [
+   "Care unitate este cea mai mică?",
+   "mililitrul",
+   [
+    "decilitrul",
+    "litrul",
+    "centilitrul"
+   ],
+   "Mililitrul e cel mai mic.",
+   "💧"
+  ],
+  [
+   "11 ml + 28 ml = ?",
+   "39 ml",
+   [
+    "49 ml",
+    "38 ml",
+    "17 ml"
+   ],
+   "11 + 28 = 39; unitatea rămâne ml.",
+   "➕"
+  ],
+  [
+   "O cană de 1 litru are 10 liniuțe. Apa ajunge la liniuța 2. Câtă apă este în cană?",
+   "2 dl",
+   [
+    "2 l",
+    "2 ml",
+    "8 dl"
+   ],
+   "Fiecare liniuță înseamnă un decilitru.",
+   "🥛"
+  ],
+  [
+   "Câți mililitri are un centilitru?",
+   "10",
+   [
+    "100",
+    "1",
+    "1000"
+   ],
+   "1 cl = 10 ml.",
+   "🥛"
+  ],
+  [
+   "O cană de 1 litru are 10 liniuțe. Apa ajunge la liniuța 5. Câtă apă este în cană?",
+   "5 dl",
+   [
+    "5 l",
+    "5 ml",
+    "6 dl"
+   ],
+   "Fiecare liniuță înseamnă un decilitru.",
+   "🥛"
+  ],
+  [
+   "Cum se scrie prescurtat litrul?",
+   "l",
+   [
+    "m",
+    "kg",
+    "lt"
+   ],
+   "l = litru.",
+   "✍️"
+  ],
+  [
+   "Câți mililitri are un litru?",
+   "1000",
+   [
+    "100",
+    "10",
+    "10 000"
+   ],
+   "1 l = 1000 ml.",
+   "🥛"
+  ],
+  [
+   "În ce unitate măsurăm parfumul dintr-o sticluță?",
+   "mililitri",
+   [
+    "litri",
+    "hectolitri",
+    "kilometri"
+   ],
+   "Pentru cantități mici: ml; mari: l, hl.",
+   "🧴"
+  ],
+  [
+   "38 l + 14 l = ?",
+   "52 l",
+   [
+    "62 l",
+    "51 l",
+    "24 l"
+   ],
+   "38 + 14 = 52; unitatea rămâne l.",
+   "➕"
+  ],
+  [
+   "O cană de 1 litru are 10 liniuțe. Apa ajunge la liniuța 9. Câtă apă este în cană?",
+   "9 dl",
+   [
+    "9 l",
+    "9 ml",
+    "1 dl"
+   ],
+   "Fiecare liniuță înseamnă un decilitru.",
+   "🥛"
+  ],
+  [
+   "În ce unitate măsurăm sucul dintr-o sticlă mare?",
+   "litri",
+   [
+    "mililitri",
+    "hectolitri",
+    "kilometri"
+   ],
+   "Pentru cantități mici: ml; mari: l, hl.",
+   "🧴"
+  ],
+  [
+   "Adevărat sau fals? Un litru are 10 decilitri.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "1 l = 10 dl.",
+   "🥛"
+  ],
+  [
+   "30 ml + 21 ml = ?",
+   "51 ml",
+   [
+    "61 ml",
+    "50 ml",
+    "9 ml"
+   ],
+   "30 + 21 = 51; unitatea rămâne ml.",
+   "➕"
+  ],
+  [
+   "29 dl + 26 dl = ?",
+   "55 dl",
+   [
+    "65 dl",
+    "54 dl",
+    "3 dl"
+   ],
+   "29 + 26 = 55; unitatea rămâne dl.",
+   "➕"
+  ],
+  [
+   "18 l + 11 l = ?",
+   "29 l",
+   [
+    "39 l",
+    "28 l",
+    "7 l"
+   ],
+   "18 + 11 = 29; unitatea rămâne l.",
+   "➕"
+  ],
+  [
+   "13 l + 21 l = ?",
+   "34 l",
+   [
+    "44 l",
+    "33 l",
+    "8 l"
+   ],
+   "13 + 21 = 34; unitatea rămâne l.",
+   "➕"
+  ],
+  [
+   "30 l + 27 l = ?",
+   "57 l",
+   [
+    "67 l",
+    "56 l",
+    "3 l"
+   ],
+   "30 + 27 = 57; unitatea rămâne l.",
+   "➕"
+  ],
+  [
+   "În ce unitate măsurăm laptele dintr-o cutie mare?",
+   "litri",
+   [
+    "mililitri",
+    "hectolitri",
+    "kilometri"
+   ],
+   "Pentru cantități mici: ml; mari: l, hl.",
+   "🧴"
+  ],
+  [
+   "28 hl + 29 hl = ?",
+   "57 hl",
+   [
+    "67 hl",
+    "56 hl",
+    "1 hl"
+   ],
+   "28 + 29 = 57; unitatea rămâne hl.",
+   "➕"
+  ],
+  [
+   "În ce unitate măsurăm apa dintr-o cisternă?",
+   "hectolitri",
+   [
+    "mililitri",
+    "litri",
+    "kilometri"
+   ],
+   "Pentru cantități mici: ml; mari: l, hl.",
+   "🧴"
+  ],
+  [
+   "O cană de 1 litru are 10 liniuțe. Apa ajunge la liniuța 3. Câtă apă este în cană?",
+   "3 dl",
+   [
+    "3 l",
+    "3 ml",
+    "7 dl"
+   ],
+   "Fiecare liniuță înseamnă un decilitru.",
+   "🥛"
+  ],
+  [
+   "O cană de 1 litru are 10 liniuțe. Apa ajunge la liniuța 1. Câtă apă este în cană?",
+   "1 dl",
+   [
+    "1 l",
+    "1 ml",
+    "9 dl"
+   ],
+   "Fiecare liniuță înseamnă un decilitru.",
+   "🥛"
+  ],
+  [
+   "Care este mai mare: decalitrul sau decilitrul?",
+   "decalitrul",
+   [
+    "decilitrul",
+    "sunt egale",
+    "nu se poate ști"
+   ],
+   "Decalitrul are 10 l; decilitrul e o parte din litru.",
+   "⚖️"
+  ],
+  [
+   "În ce unitate măsurăm apa dintr-o piscină mare?",
+   "hectolitri",
+   [
+    "mililitri",
+    "litri",
+    "kilometri"
+   ],
+   "Pentru cantități mici: ml; mari: l, hl.",
+   "🧴"
+  ],
+  [
+   "28 l + 22 l = ?",
+   "50 l",
+   [
+    "60 l",
+    "49 l",
+    "6 l"
+   ],
+   "28 + 22 = 50; unitatea rămâne l.",
+   "➕"
+  ],
+  [
+   "O cană de 1 litru are 10 liniuțe. Apa ajunge la liniuța 4. Câtă apă este în cană?",
+   "4 dl",
+   [
+    "4 l",
+    "4 ml",
+    "6 dl"
+   ],
+   "Fiecare liniuță înseamnă un decilitru.",
+   "🥛"
+  ],
+  [
+   "18 hl + 22 hl = ?",
+   "40 hl",
+   [
+    "50 hl",
+    "39 hl",
+    "4 hl"
+   ],
+   "18 + 22 = 40; unitatea rămâne hl.",
+   "➕"
+  ]
+ ],
+ "normal": [
+  [
+   "310 hl + 350 hl = ?",
+   "660 hl",
+   [
+    "760 hl",
+    "650 hl",
+    "670 hl"
+   ],
+   "310 + 350 = 660 hl.",
+   "➕"
+  ],
+  [
+   "Care unitate este mai mare: decalitrul sau litrul?",
+   "decalitrul",
+   [
+    "litrul",
+    "sunt egale",
+    "depinde de vas"
+   ],
+   "Ordinea: ml, cl, dl, l, dal, hl, kl.",
+   "⚖️"
+  ],
+  [
+   "La o petrecere sunt 19 l de suc. Copiii beau 16 l. Câți litri rămân?",
+   "3 l",
+   [
+    "35 l",
+    "16 l",
+    "4 l"
+   ],
+   "19 − 16 = 3 l.",
+   "🎉"
+  ],
+  [
+   "746 ml − 700 ml = ?",
+   "46 ml",
+   [
+    "1446 ml",
+    "56 ml",
+    "36 ml"
+   ],
+   "746 − 700 = 46 ml.",
+   "➖"
+  ],
+  [
+   "54 de litri de lapte se pun egal în 6 bidoane. Câți litri are un bidon?",
+   "9 l",
+   [
+    "48 l",
+    "10 l",
+    "6 l"
+   ],
+   "54 : 6 = 9 l.",
+   "🥛"
+  ],
+  [
+   "La o petrecere sunt 8 l de suc. Copiii beau 6 l. Câți litri rămân?",
+   "2 l",
+   [
+    "14 l",
+    "6 l",
+    "3 l"
+   ],
+   "8 − 6 = 2 l.",
+   "🎉"
+  ],
+  [
+   "La o petrecere sunt 14 l de suc. Copiii beau 12 l. Câți litri rămân?",
+   "2 l",
+   [
+    "26 l",
+    "12 l",
+    "3 l"
+   ],
+   "14 − 12 = 2 l.",
+   "🎉"
+  ],
+  [
+   "Cu ce măsurăm lichidele?",
+   "cu vase gradate",
+   [
+    "cu rigla",
+    "cu cântarul",
+    "cu ceasul"
+   ],
+   "Citim liniuța până la care ajunge lichidul.",
+   "🧪"
+  ],
+  [
+   "Câți litri are un decalitru?",
+   "10",
+   [
+    "100",
+    "1000",
+    "1"
+   ],
+   "1 dal = 10 l.",
+   "🪣"
+  ],
+  [
+   "7 sticle au câte 3 l de apă. Câți litri sunt în total?",
+   "21 l",
+   [
+    "10 l",
+    "24 l",
+    "14 l"
+   ],
+   "7 × 3 = 21 l.",
+   "🍶"
+  ],
+  [
+   "18 litri de lapte se pun egal în 9 bidoane. Câți litri are un bidon?",
+   "2 l",
+   [
+    "9 l",
+    "3 l",
+    "4 l"
+   ],
+   "18 : 9 = 2 l.",
+   "🥛"
+  ],
+  [
+   "La o petrecere sunt 13 l de suc. Copiii beau 3 l. Câți litri rămân?",
+   "10 l",
+   [
+    "16 l",
+    "3 l",
+    "11 l"
+   ],
+   "13 − 3 = 10 l.",
+   "🎉"
+  ],
+  [
+   "La o petrecere sunt 11 l de suc. Copiii beau 3 l. Câți litri rămân?",
+   "8 l",
+   [
+    "14 l",
+    "3 l",
+    "9 l"
+   ],
+   "11 − 3 = 8 l.",
+   "🎉"
+  ],
+  [
+   "La o petrecere sunt 13 l de suc. Copiii beau 11 l. Câți litri rămân?",
+   "2 l",
+   [
+    "24 l",
+    "11 l",
+    "3 l"
+   ],
+   "13 − 11 = 2 l.",
+   "🎉"
+  ],
+  [
+   "35 de litri de lapte se pun egal în 5 bidoane. Câți litri are un bidon?",
+   "7 l",
+   [
+    "30 l",
+    "8 l",
+    "5 l"
+   ],
+   "35 : 5 = 7 l.",
+   "🥛"
+  ],
+  [
+   "40 de litri de lapte se pun egal în 8 bidoane. Câți litri are un bidon?",
+   "5 l",
+   [
+    "32 l",
+    "6 l",
+    "8 l"
+   ],
+   "40 : 8 = 5 l.",
+   "🥛"
+  ],
+  [
+   "Un butoi mare poate avea…",
+   "un hectolitru",
+   [
+    "un mililitru",
+    "un decilitru",
+    "un centilitru"
+   ],
+   "Cam 100 de litri.",
+   "🛢️"
+  ],
+  [
+   "280 ml + 91 ml = ?",
+   "371 ml",
+   [
+    "471 ml",
+    "361 ml",
+    "381 ml"
+   ],
+   "280 + 91 = 371 ml.",
+   "➕"
+  ],
+  [
+   "Multiplii litrului sunt…",
+   "decalitrul, hectolitrul, kilolitrul",
+   [
+    "decilitrul, centilitrul, mililitrul",
+    "metrul, decimetrul, centimetrul",
+    "gramul, kilogramul, tona"
+   ],
+   "Sunt mai mari decât litrul.",
+   "⬆️"
+  ],
+  [
+   "Care unitate este mai mare: kilolitrul sau decalitrul?",
+   "kilolitrul",
+   [
+    "decalitrul",
+    "sunt egale",
+    "depinde de vas"
+   ],
+   "Ordinea: ml, cl, dl, l, dal, hl, kl.",
+   "⚖️"
+  ],
+  [
+   "732 dl − 196 dl = ?",
+   "536 dl",
+   [
+    "928 dl",
+    "546 dl",
+    "526 dl"
+   ],
+   "732 − 196 = 536 dl.",
+   "➖"
+  ],
+  [
+   "8 sticle au câte 5 l de apă. Câți litri sunt în total?",
+   "40 l",
+   [
+    "13 l",
+    "45 l",
+    "32 l"
+   ],
+   "8 × 5 = 40 l.",
+   "🍶"
+  ],
+  [
+   "25 de litri de lapte se pun egal în 5 bidoane. Câți litri are un bidon?",
+   "5 l",
+   [
+    "20 l",
+    "6 l",
+    "10 l"
+   ],
+   "25 : 5 = 5 l.",
+   "🥛"
+  ],
+  [
+   "477 l − 64 l = ?",
+   "413 l",
+   [
+    "541 l",
+    "423 l",
+    "403 l"
+   ],
+   "477 − 64 = 413 l.",
+   "➖"
+  ],
+  [
+   "2 sticle au câte 7 l de apă. Câți litri sunt în total?",
+   "14 l",
+   [
+    "9 l",
+    "21 l",
+    "12 l"
+   ],
+   "2 × 7 = 14 l.",
+   "🍶"
+  ],
+  [
+   "Câți litri are un kilolitru?",
+   "1000",
+   [
+    "100",
+    "10",
+    "10 000"
+   ],
+   "1 kl = 1000 l.",
+   "🚛"
+  ],
+  [
+   "158 l + 113 l = ?",
+   "271 l",
+   [
+    "371 l",
+    "261 l",
+    "281 l"
+   ],
+   "158 + 113 = 271 l.",
+   "➕"
+  ],
+  [
+   "4 sticle au câte 3 l de apă. Câți litri sunt în total?",
+   "12 l",
+   [
+    "7 l",
+    "15 l",
+    "8 l"
+   ],
+   "4 × 3 = 12 l.",
+   "🍶"
+  ],
+  [
+   "9 sticle au câte 5 l de apă. Câți litri sunt în total?",
+   "45 l",
+   [
+    "14 l",
+    "50 l",
+    "36 l"
+   ],
+   "9 × 5 = 45 l.",
+   "🍶"
+  ],
+  [
+   "563 ml + 359 ml = ?",
+   "922 ml",
+   [
+    "1022 ml",
+    "912 ml",
+    "932 ml"
+   ],
+   "563 + 359 = 922 ml.",
+   "➕"
+  ],
+  [
+   "605 l − 401 l = ?",
+   "204 l",
+   [
+    "1006 l",
+    "214 l",
+    "194 l"
+   ],
+   "605 − 401 = 204 l.",
+   "➖"
+  ],
+  [
+   "3 sticle au câte 4 l de apă. Câți litri sunt în total?",
+   "12 l",
+   [
+    "7 l",
+    "16 l",
+    "9 l"
+   ],
+   "3 × 4 = 12 l.",
+   "🍶"
+  ],
+  [
+   "515 ml + 204 ml = ?",
+   "719 ml",
+   [
+    "819 ml",
+    "709 ml",
+    "729 ml"
+   ],
+   "515 + 204 = 719 ml.",
+   "➕"
+  ],
+  [
+   "Câți litri are un hectolitru?",
+   "100",
+   [
+    "10",
+    "1000",
+    "1"
+   ],
+   "1 hl = 100 l.",
+   "🛢️"
+  ],
+  [
+   "La o petrecere sunt 18 l de suc. Copiii beau 7 l. Câți litri rămân?",
+   "11 l",
+   [
+    "25 l",
+    "7 l",
+    "12 l"
+   ],
+   "18 − 7 = 11 l.",
+   "🎉"
+  ],
+  [
+   "486 l + 187 l = ?",
+   "673 l",
+   [
+    "773 l",
+    "663 l",
+    "683 l"
+   ],
+   "486 + 187 = 673 l.",
+   "➕"
+  ],
+  [
+   "Care unitate este mai mare: hectolitrul sau mililitrul?",
+   "hectolitrul",
+   [
+    "mililitrul",
+    "sunt egale",
+    "depinde de vas"
+   ],
+   "Ordinea: ml, cl, dl, l, dal, hl, kl.",
+   "⚖️"
+  ],
+  [
+   "18 litri de lapte se pun egal în 6 bidoane. Câți litri are un bidon?",
+   "3 l",
+   [
+    "12 l",
+    "4 l",
+    "6 l"
+   ],
+   "18 : 6 = 3 l.",
+   "🥛"
+  ],
+  [
+   "628 dl − 363 dl = ?",
+   "265 dl",
+   [
+    "991 dl",
+    "275 dl",
+    "255 dl"
+   ],
+   "628 − 363 = 265 dl.",
+   "➖"
+  ],
+  [
+   "Submultiplii litrului sunt…",
+   "decilitrul, centilitrul, mililitrul",
+   [
+    "decalitrul, hectolitrul, kilolitrul",
+    "kilolitrul și litrul",
+    "metrul și milimetrul"
+   ],
+   "Sunt mai mici decât litrul.",
+   "⬇️"
+  ],
+  [
+   "649 ml − 226 ml = ?",
+   "423 ml",
+   [
+    "875 ml",
+    "433 ml",
+    "413 ml"
+   ],
+   "649 − 226 = 423 ml.",
+   "➖"
+  ],
+  [
+   "6 sticle au câte 5 l de apă. Câți litri sunt în total?",
+   "30 l",
+   [
+    "11 l",
+    "35 l",
+    "24 l"
+   ],
+   "6 × 5 = 30 l.",
+   "🍶"
+  ],
+  [
+   "Adevărat sau fals? Capacitatea unei căni de 1 l rămâne 1 l chiar dacă e goală.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Capacitatea arată cât încape în vas.",
+   "🫙"
+  ],
+  [
+   "571 hl + 242 hl = ?",
+   "813 hl",
+   [
+    "913 hl",
+    "803 hl",
+    "823 hl"
+   ],
+   "571 + 242 = 813 hl.",
+   "➕"
+  ],
+  [
+   "O găleată plină are cam…",
+   "un decalitru",
+   [
+    "un decilitru",
+    "un mililitru",
+    "un kilolitru"
+   ],
+   "Cam 10 litri.",
+   "🪣"
+  ],
+  [
+   "170 l − 24 l = ?",
+   "146 l",
+   [
+    "194 l",
+    "156 l",
+    "136 l"
+   ],
+   "170 − 24 = 146 l.",
+   "➖"
+  ],
+  [
+   "Care unitate este mai mare: centilitrul sau kilolitrul?",
+   "kilolitrul",
+   [
+    "centilitrul",
+    "sunt egale",
+    "depinde de vas"
+   ],
+   "Ordinea: ml, cl, dl, l, dal, hl, kl.",
+   "⚖️"
+  ],
+  [
+   "5 sticle au câte 6 l de apă. Câți litri sunt în total?",
+   "30 l",
+   [
+    "11 l",
+    "36 l",
+    "25 l"
+   ],
+   "5 × 6 = 30 l.",
+   "🍶"
+  ],
+  [
+   "20 de litri de lapte se pun egal în 5 bidoane. Câți litri are un bidon?",
+   "4 l",
+   [
+    "15 l",
+    "5 l",
+    "8 l"
+   ],
+   "20 : 5 = 4 l.",
+   "🥛"
+  ],
+  [
+   "283 l − 239 l = ?",
+   "44 l",
+   [
+    "522 l",
+    "54 l",
+    "34 l"
+   ],
+   "283 − 239 = 44 l.",
+   "➖"
+  ],
+  [
+   "La o petrecere sunt 9 l de suc. Copiii beau 4 l. Câți litri rămân?",
+   "5 l",
+   [
+    "13 l",
+    "4 l",
+    "6 l"
+   ],
+   "9 − 4 = 5 l.",
+   "🎉"
+  ],
+  [
+   "Cât lichid încape într-un vas se numește…",
+   "capacitatea vasului",
+   [
+    "lungimea vasului",
+    "greutatea vasului",
+    "culoarea vasului"
+   ],
+   "Capacitatea cănii noastre e de un litru.",
+   "🫙"
+  ],
+  [
+   "485 ml + 269 ml = ?",
+   "754 ml",
+   [
+    "854 ml",
+    "744 ml",
+    "764 ml"
+   ],
+   "485 + 269 = 754 ml.",
+   "➕"
+  ],
+  [
+   "30 de litri de lapte se pun egal în 3 bidoane. Câți litri are un bidon?",
+   "10 l",
+   [
+    "27 l",
+    "11 l",
+    "3 l"
+   ],
+   "30 : 3 = 10 l.",
+   "🥛"
+  ],
+  [
+   "Apa a trecut de liniuța lungă a lui 5 cu încă 2 liniuțe. Câtă apă e în cana de 1 l?",
+   "șapte decilitri",
+   [
+    "cinci decilitri",
+    "un litru",
+    "doi decilitri"
+   ],
+   "5 + 2 = 7 dl.",
+   "🥛"
+  ],
+  [
+   "Care unitate este mai mare: kilolitrul sau mililitrul?",
+   "kilolitrul",
+   [
+    "mililitrul",
+    "sunt egale",
+    "depinde de vas"
+   ],
+   "Ordinea: ml, cl, dl, l, dal, hl, kl.",
+   "⚖️"
+  ]
+ ],
+ "greu": [
+  [
+   "Ce este mai mult: 1 l sau 5 dl?",
+   "1 l",
+   [
+    "5 dl",
+    "sunt egale",
+    "nu se poate ști"
+   ],
+   "1 l = 10 dl; comparăm 10 cu 5.",
+   "⚖️"
+  ],
+  [
+   "În cana de 1 l (10 liniuțe) apa e la liniuța 2. Mai turnăm până la liniuța 8. Câți decilitri am turnat?",
+   "6 dl",
+   [
+    "8 dl",
+    "2 dl",
+    "7 dl"
+   ],
+   "Fiecare liniuță e un decilitru.",
+   "🥛"
+  ],
+  [
+   "Bunica umple 5 sticle de câte 4 l cu suc și încă 2 l într-o carafă. Câți litri de suc are?",
+   "22 l",
+   [
+    "11 l",
+    "30 l",
+    "20 l"
+   ],
+   "5 × 4 = 20; 20 + 2 = 22 l.",
+   "🧃"
+  ],
+  [
+   "În cana de 1 l (10 liniuțe) apa e la liniuța 5. Mai turnăm până la liniuța 6. Câți decilitri am turnat?",
+   "1 dl",
+   [
+    "6 dl",
+    "5 dl",
+    "2 dl"
+   ],
+   "Fiecare liniuță e un decilitru.",
+   "🥛"
+  ],
+  [
+   "Ce este mai mult: 1 l sau 999 ml?",
+   "1 l",
+   [
+    "999 ml",
+    "sunt egale",
+    "nu se poate ști"
+   ],
+   "1 l = 1000 ml; comparăm 1000 cu 999.",
+   "⚖️"
+  ],
+  [
+   "Ce unitate e de 100 de ori mai mare decât litrul?",
+   "hectolitrul",
+   [
+    "decalitrul",
+    "kilolitrul",
+    "decilitrul"
+   ],
+   "1 hl = 100 l.",
+   "🛢️"
+  ],
+  [
+   "În cana de 1 l (10 liniuțe) apa e la liniuța 3. Mai turnăm până la liniuța 6. Câți decilitri am turnat?",
+   "3 dl",
+   [
+    "6 dl",
+    "4 dl",
+    "7 dl"
+   ],
+   "Fiecare liniuță e un decilitru.",
+   "🥛"
+  ],
+  [
+   "De ce trebuie să fim atenți la „decalitru” și „decilitru”?",
+   "nume asemănătoare, mărimi foarte diferite",
+   [
+    "sunt același lucru",
+    "se scriu la fel",
+    "măsoară lungimi"
+   ],
+   "Deca = de 10 ori mai mare; deci = de 10 ori mai mic.",
+   "⚠️"
+  ],
+  [
+   "Ce este mai mult: 1 l sau 1002 ml?",
+   "1002 ml",
+   [
+    "1 l",
+    "sunt egale",
+    "nu se poate ști"
+   ],
+   "1 l = 1000 ml; comparăm 1000 cu 1002.",
+   "⚖️"
+  ],
+  [
+   "Ce este mai mult: 1 l sau 1001 ml?",
+   "1001 ml",
+   [
+    "1 l",
+    "sunt egale",
+    "nu se poate ști"
+   ],
+   "1 l = 1000 ml; comparăm 1000 cu 1001.",
+   "⚖️"
+  ],
+  [
+   "Ce este mai mult: 1 dl sau 9 cl?",
+   "1 dl",
+   [
+    "9 cl",
+    "sunt egale",
+    "nu se poate ști"
+   ],
+   "1 dl = 10 cl; comparăm 10 cu 9.",
+   "⚖️"
+  ],
+  [
+   "Bunica umple 4 sticle de câte 3 l cu suc și încă 3 l într-o carafă. Câți litri de suc are?",
+   "15 l",
+   [
+    "10 l",
+    "24 l",
+    "12 l"
+   ],
+   "4 × 3 = 12; 12 + 3 = 15 l.",
+   "🧃"
+  ],
+  [
+   "În cana de 1 l (10 liniuțe) apa e la liniuța 5. Mai turnăm până la liniuța 8. Câți decilitri am turnat?",
+   "3 dl",
+   [
+    "8 dl",
+    "5 dl",
+    "4 dl"
+   ],
+   "Fiecare liniuță e un decilitru.",
+   "🥛"
+  ],
+  [
+   "Ordonează de la mic la mare: 1 l, 1 ml, 1 hl, 1 dl",
+   "1 ml, 1 dl, 1 l, 1 hl",
+   [
+    "1 hl, 1 l, 1 dl, 1 ml",
+    "1 dl, 1 ml, 1 l, 1 hl",
+    "1 ml, 1 l, 1 dl, 1 hl"
+   ],
+   "ml < dl < l < hl.",
+   "📶"
+  ],
+  [
+   "Un vas are 13 litri de apă. În fiecare zi se folosesc 2 litri. Câți litri rămân după 3 zile?",
+   "7 l",
+   [
+    "11 l",
+    "8 l",
+    "6 l"
+   ],
+   "3 × 2 = 6 l; 13 − 6 = 7 l.",
+   "🪣"
+  ],
+  [
+   "Un vas are 18 litri de apă. În fiecare zi se folosesc 3 litri. Câți litri rămân după 2 zile?",
+   "12 l",
+   [
+    "15 l",
+    "13 l",
+    "6 l"
+   ],
+   "2 × 3 = 6 l; 18 − 6 = 12 l.",
+   "🪣"
+  ],
+  [
+   "Un vas are 19 litri de apă. În fiecare zi se folosesc 6 litri. Câți litri rămân după 2 zile?",
+   "7 l",
+   [
+    "13 l",
+    "11 l",
+    "12 l"
+   ],
+   "2 × 6 = 12 l; 19 − 12 = 7 l.",
+   "🪣"
+  ],
+  [
+   "Care cantitate este egală cu 1 l?",
+   "10 dl",
+   [
+    "10 ml",
+    "100 ml",
+    "10 cl"
+   ],
+   "1 l = 10 dl = 1000 ml.",
+   "🟰"
+  ],
+  [
+   "Ce este mai mult: 1 kl sau 999 l?",
+   "1 kl",
+   [
+    "999 l",
+    "sunt egale",
+    "nu se poate ști"
+   ],
+   "1 kl = 1000 l; comparăm 1000 cu 999.",
+   "⚖️"
+  ],
+  [
+   "Ce este mai mult: 1 cl sau 11 ml?",
+   "11 ml",
+   [
+    "1 cl",
+    "sunt egale",
+    "nu se poate ști"
+   ],
+   "1 cl = 10 ml; comparăm 10 cu 11.",
+   "⚖️"
+  ],
+  [
+   "Un vas are 30 de litri de apă. În fiecare zi se folosesc 5 litri. Câți litri rămân după 3 zile?",
+   "15 l",
+   [
+    "25 l",
+    "22 l",
+    "20 l"
+   ],
+   "3 × 5 = 15 l; 30 − 15 = 15 l.",
+   "🪣"
+  ],
+  [
+   "Un vas are 22 de litri de apă. În fiecare zi se folosesc 3 litri. Câți litri rămân după 4 zile?",
+   "10 l",
+   [
+    "19 l",
+    "15 l",
+    "12 l"
+   ],
+   "4 × 3 = 12 l; 22 − 12 = 10 l.",
+   "🪣"
+  ],
+  [
+   "Bunica umple 2 sticle de câte 3 l cu suc și încă 1 l într-o carafă. Câți litri de suc are?",
+   "7 l",
+   [
+    "6 l",
+    "8 l",
+    "10 l"
+   ],
+   "2 × 3 = 6; 6 + 1 = 7 l.",
+   "🧃"
+  ],
+  [
+   "Ce este mai mult: 1 dal sau 9 l?",
+   "1 dal",
+   [
+    "9 l",
+    "sunt egale",
+    "nu se poate ști"
+   ],
+   "1 dal = 10 l; comparăm 10 cu 9.",
+   "⚖️"
+  ],
+  [
+   "Ce este mai mult: 1 kl sau 1002 l?",
+   "1002 l",
+   [
+    "1 kl",
+    "sunt egale",
+    "nu se poate ști"
+   ],
+   "1 kl = 1000 l; comparăm 1000 cu 1002.",
+   "⚖️"
+  ],
+  [
+   "Bunica umple 6 sticle de câte 3 l cu suc și încă 2 l într-o carafă. Câți litri de suc are?",
+   "20 l",
+   [
+    "11 l",
+    "30 l",
+    "18 l"
+   ],
+   "6 × 3 = 18; 18 + 2 = 20 l.",
+   "🧃"
+  ],
+  [
+   "Câți mililitri are jumătate de litru?",
+   "500",
+   [
+    "50",
+    "5",
+    "5000"
+   ],
+   "1000 : 2 = 500 ml.",
+   "🥛"
+  ],
+  [
+   "Ce este mai mult: 1 l sau 8 dl?",
+   "1 l",
+   [
+    "8 dl",
+    "sunt egale",
+    "nu se poate ști"
+   ],
+   "1 l = 10 dl; comparăm 10 cu 8.",
+   "⚖️"
+  ],
+  [
+   "În cana de 1 l (10 liniuțe) apa e la liniuța 7. Mai turnăm până la liniuța 10. Câți decilitri am turnat?",
+   "3 dl",
+   [
+    "10 dl",
+    "7 dl",
+    "4 dl"
+   ],
+   "Fiecare liniuță e un decilitru.",
+   "🥛"
+  ],
+  [
+   "În cana de 1 l (10 liniuțe) apa e la liniuța 4. Mai turnăm până la liniuța 6. Câți decilitri am turnat?",
+   "2 dl",
+   [
+    "6 dl",
+    "4 dl",
+    "3 dl"
+   ],
+   "Fiecare liniuță e un decilitru.",
+   "🥛"
+  ],
+  [
+   "Ce este mai mult: 1 dal sau 12 l?",
+   "12 l",
+   [
+    "1 dal",
+    "sunt egale",
+    "nu se poate ști"
+   ],
+   "1 dal = 10 l; comparăm 10 cu 12.",
+   "⚖️"
+  ],
+  [
+   "Un vas are 25 de litri de apă. În fiecare zi se folosesc 2 litri. Câți litri rămân după 2 zile?",
+   "21 l",
+   [
+    "23 l",
+    "4 l",
+    "22 l"
+   ],
+   "2 × 2 = 4 l; 25 − 4 = 21 l.",
+   "🪣"
+  ],
+  [
+   "Ce este mai mult: 1 l sau 11 dl?",
+   "11 dl",
+   [
+    "1 l",
+    "sunt egale",
+    "nu se poate ști"
+   ],
+   "1 l = 10 dl; comparăm 10 cu 11.",
+   "⚖️"
+  ],
+  [
+   "Bunica umple 6 sticle de câte 3 l cu suc și încă 1 l într-o carafă. Câți litri de suc are?",
+   "19 l",
+   [
+    "10 l",
+    "24 l",
+    "18 l"
+   ],
+   "6 × 3 = 18; 18 + 1 = 19 l.",
+   "🧃"
+  ],
+  [
+   "Bunica umple 3 sticle de câte 5 l cu suc și încă 3 l într-o carafă. Câți litri de suc are?",
+   "18 l",
+   [
+    "11 l",
+    "24 l",
+    "15 l"
+   ],
+   "3 × 5 = 15; 15 + 3 = 18 l.",
+   "🧃"
+  ],
+  [
+   "În cana de 1 l (10 liniuțe) apa e la liniuța 5. Mai turnăm până la liniuța 10. Câți decilitri am turnat?",
+   "5 dl",
+   [
+    "10 dl",
+    "6 dl",
+    "1 dl"
+   ],
+   "Fiecare liniuță e un decilitru.",
+   "🥛"
+  ],
+  [
+   "Câte găleți de 10 l umplem cu un hectolitru de apă?",
+   "10",
+   [
+    "100",
+    "1",
+    "5"
+   ],
+   "1 hl = 100 l; 100 : 10 = 10.",
+   "🪣"
+  ],
+  [
+   "Câte pahare de 2 dl umplem cu o sticlă de 1 l?",
+   "5",
+   [
+    "2",
+    "10",
+    "4"
+   ],
+   "1 l = 10 dl; 10 : 2 = 5 pahare.",
+   "🥤"
+  ],
+  [
+   "Un vas are 24 de litri de apă. În fiecare zi se folosesc 3 litri. Câți litri rămân după 2 zile?",
+   "18 l",
+   [
+    "21 l",
+    "19 l",
+    "6 l"
+   ],
+   "2 × 3 = 6 l; 24 − 6 = 18 l.",
+   "🪣"
+  ],
+  [
+   "Bunica umple 2 sticle de câte 5 l cu suc și încă 1 l într-o carafă. Câți litri de suc are?",
+   "11 l",
+   [
+    "8 l",
+    "12 l",
+    "10 l"
+   ],
+   "2 × 5 = 10; 10 + 1 = 11 l.",
+   "🧃"
+  ],
+  [
+   "Bunica umple 5 sticle de câte 5 l cu suc și încă 3 l într-o carafă. Câți litri de suc are?",
+   "28 l",
+   [
+    "13 l",
+    "40 l",
+    "25 l"
+   ],
+   "5 × 5 = 25; 25 + 3 = 28 l.",
+   "🧃"
+  ],
+  [
+   "În cana de 1 l (10 liniuțe) apa e la liniuța 9. Mai turnăm până la liniuța 10. Câți decilitri am turnat?",
+   "1 dl",
+   [
+    "10 dl",
+    "9 dl",
+    "2 dl"
+   ],
+   "Fiecare liniuță e un decilitru.",
+   "🥛"
+  ],
+  [
+   "În cana de 1 l (10 liniuțe) apa e la liniuța 2. Mai turnăm până la liniuța 4. Câți decilitri am turnat?",
+   "2 dl",
+   [
+    "4 dl",
+    "3 dl",
+    "8 dl"
+   ],
+   "Fiecare liniuță e un decilitru.",
+   "🥛"
+  ],
+  [
+   "În cana de 1 l (10 liniuțe) apa e la liniuța 3. Mai turnăm până la liniuța 10. Câți decilitri am turnat?",
+   "7 dl",
+   [
+    "10 dl",
+    "3 dl",
+    "8 dl"
+   ],
+   "Fiecare liniuță e un decilitru.",
+   "🥛"
+  ],
+  [
+   "În cana de 1 l (10 liniuțe) apa e la liniuța 8. Mai turnăm până la liniuța 10. Câți decilitri am turnat?",
+   "2 dl",
+   [
+    "10 dl",
+    "8 dl",
+    "3 dl"
+   ],
+   "Fiecare liniuță e un decilitru.",
+   "🥛"
+  ],
+  [
+   "Un vas are 29 de litri de apă. În fiecare zi se folosesc 3 litri. Câți litri rămân după 2 zile?",
+   "23 l",
+   [
+    "26 l",
+    "24 l",
+    "6 l"
+   ],
+   "2 × 3 = 6 l; 29 − 6 = 23 l.",
+   "🪣"
+  ],
+  [
+   "Un vas are 29 de litri de apă. În fiecare zi se folosesc 6 litri. Câți litri rămân după 4 zile?",
+   "5 l",
+   [
+    "23 l",
+    "19 l",
+    "24 l"
+   ],
+   "4 × 6 = 24 l; 29 − 24 = 5 l.",
+   "🪣"
+  ],
+  [
+   "Adevărat sau fals? 1 dal este mai mult decât 9 l.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "1 dal = 10 l.",
+   "⚖️"
+  ],
+  [
+   "Bunica umple 3 sticle de câte 3 l cu suc și încă 3 l într-o carafă. Câți litri de suc are?",
+   "12 l",
+   [
+    "9 l",
+    "18 l",
+    "15 l"
+   ],
+   "3 × 3 = 9; 9 + 3 = 12 l.",
+   "🧃"
+  ],
+  [
+   "Un vas are 28 de litri de apă. În fiecare zi se folosesc 2 litri. Câți litri rămân după 3 zile?",
+   "22 l",
+   [
+    "26 l",
+    "23 l",
+    "6 l"
+   ],
+   "3 × 2 = 6 l; 28 − 6 = 22 l.",
+   "🪣"
+  ],
+  [
+   "Un vas are 16 litri de apă. În fiecare zi se folosesc 4 litri. Câți litri rămân după 3 zile?",
+   "4 l",
+   [
+    "12 l",
+    "9 l",
+    "8 l"
+   ],
+   "3 × 4 = 12 l; 16 − 12 = 4 l.",
+   "🪣"
+  ],
+  [
+   "Bunica umple 3 sticle de câte 4 l cu suc și încă 3 l într-o carafă. Câți litri de suc are?",
+   "15 l",
+   [
+    "10 l",
+    "21 l",
+    "12 l"
+   ],
+   "3 × 4 = 12; 12 + 3 = 15 l.",
+   "🧃"
+  ],
+  [
+   "Adevărat sau fals? 1 dl este mai mult decât 1 l.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "1 l = 10 dl.",
+   "⚖️"
+  ],
+  [
+   "Bunica umple 5 sticle de câte 2 l cu suc și încă 1 l într-o carafă. Câți litri de suc are?",
+   "11 l",
+   [
+    "8 l",
+    "15 l",
+    "10 l"
+   ],
+   "5 × 2 = 10; 10 + 1 = 11 l.",
+   "🧃"
+  ],
+  [
+   "Un vas are 24 de litri de apă. În fiecare zi se folosesc 5 litri. Câți litri rămân după 3 zile?",
+   "9 l",
+   [
+    "19 l",
+    "16 l",
+    "15 l"
+   ],
+   "3 × 5 = 15 l; 24 − 15 = 9 l.",
+   "🪣"
+  ],
+  [
+   "Ce este mai mult: 1 dal sau 15 l?",
+   "15 l",
+   [
+    "1 dal",
+    "sunt egale",
+    "nu se poate ști"
+   ],
+   "1 dal = 10 l; comparăm 10 cu 15.",
+   "⚖️"
+  ]
+ ]
+}

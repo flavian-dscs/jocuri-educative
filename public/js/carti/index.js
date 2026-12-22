@@ -39,3 +39,21 @@ export async function cartiClasa(clasa) {
   cache.set(clasa, toate);
   return toate;
 }
+
+// ---------- înțelegerea textului: nivelul întrebărilor (L = literal, I = inferențial, C = critic) ----------
+const RE_C = /^(ce crezi|ce părere|tu ce|ce ai face|cum ai proceda|ce ai fi făcut|ce ar trebui|ce ne învață|ce învățăm|ce învață|care (este|e) (învățătura|mesajul|ideea|lecția)|ce sfat|ți-ar plăcea|este corect|a procedat bine|a făcut bine|ce alt titlu|ce titlu|de ce (crezi|a scris|a ales)|ce vrea (să|autorul)|cu ce scop|care e scopul|care este scopul|la ce folosește|ce lecție|ce ai învățat|cum te-ai simți|tu cum)/i;
+const RE_I = /^(de ce|din ce cauză|cum (s-a simțit|se simte|se simțea|se simțeau|s-au simțit|crezi)|ce (simte|simțea|a simțit|au simțit|simțeau)|ce înseamnă|ce putem|ce (fel de|anotimp|moment al zilei)|ce s-ar fi|ce (dovedește|arată|ne arată)|cum (a|au) (reușit|rezolvat|înțeles)|ce (a învățat|a înțeles|au învățat|au înțeles)|care (e|este|a fost) motivul|ce (fel|tip)|ce calitate|ce (trăsătură|însușire)|ce s-a schimbat|ce (a|au) descoperit)/i;
+/** Nivelul unei întrebări de la cărți, după cum e formulată (cele mai multe sunt literale). */
+export const nivelIntrebare = (q) => (RE_C.test(String(q).trim()) ? 'C' : RE_I.test(String(q).trim()) ? 'I' : 'L');
+const FISIER_CARTE = { a: 'c0-ascultare', u: 'usor', n: 'normal', g: 'greu' };
+/** Întrebările în plus (inferențiale și critice) scrise pentru o carte: [[întrebare, corect, [greșite], nivel, pagina?], …]. */
+export async function intrebariInPlus(id) {
+  const m = /^c(\d)([augn])\d+$/.exec(id || '');
+  if (!m) return [];
+  const f = m[2] === 'a' ? 'c0-ascultare' : `c${m[1]}-${FISIER_CARTE[m[2]]}`;
+  try {
+    return (await import(`./intelegere/${f}.js`)).default[id] || [];
+  } catch {
+    return [];
+  }
+}

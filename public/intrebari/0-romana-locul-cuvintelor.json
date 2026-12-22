@@ -1,0 +1,1694 @@
+{
+ "id": "0-romana-locul-cuvintelor",
+ "titlu": "Locul cuvintelor în propoziție",
+ "clasa": 0,
+ "materie": "romana",
+ "usor": [
+  [
+   "Ursul mănâncă miere. Care este primul cuvânt?",
+   "Ursul",
+   [
+    "mănâncă",
+    "miere"
+   ],
+   "Spunem rar: Ursul, mănâncă, miere. Primul cuvânt este „Ursul”.",
+   "🐻"
+  ],
+  [
+   "Pisica bea lapte. Care este primul cuvânt?",
+   "Pisica",
+   [
+    "bea",
+    "lapte"
+   ],
+   "Spunem rar: Pisica, bea, lapte. Primul cuvânt este „Pisica”.",
+   "🐱"
+  ],
+  [
+   "Câinele roade osul. Care este primul cuvânt?",
+   "Câinele",
+   [
+    "roade",
+    "osul"
+   ],
+   "Spunem rar: Câinele, roade, osul. Primul cuvânt este „Câinele”.",
+   "🐶"
+  ],
+  [
+   "Ana citește povești. Care este primul cuvânt?",
+   "Ana",
+   [
+    "citește",
+    "povești"
+   ],
+   "Spunem rar: Ana, citește, povești. Primul cuvânt este „Ana”.",
+   "📖"
+  ],
+  [
+   "Mama gătește supă. Care este primul cuvânt?",
+   "Mama",
+   [
+    "gătește",
+    "supă"
+   ],
+   "Spunem rar: Mama, gătește, supă. Primul cuvânt este „Mama”.",
+   "🍲"
+  ],
+  [
+   "Tata spală mașina. Care este primul cuvânt?",
+   "Tata",
+   [
+    "spală",
+    "mașina"
+   ],
+   "Spunem rar: Tata, spală, mașina. Primul cuvânt este „Tata”.",
+   "🚗"
+  ],
+  [
+   "Vaca paște iarbă. Care este primul cuvânt?",
+   "Vaca",
+   [
+    "paște",
+    "iarbă"
+   ],
+   "Spunem rar: Vaca, paște, iarbă. Primul cuvânt este „Vaca”.",
+   "🐄"
+  ],
+  [
+   "Dan mănâncă mere. Care este primul cuvânt?",
+   "Dan",
+   [
+    "mănâncă",
+    "mere"
+   ],
+   "Spunem rar: Dan, mănâncă, mere. Primul cuvânt este „Dan”.",
+   "🍎"
+  ],
+  [
+   "Iepurele sare departe. Care este primul cuvânt?",
+   "Iepurele",
+   [
+    "sare",
+    "departe"
+   ],
+   "Spunem rar: Iepurele, sare, departe. Primul cuvânt este „Iepurele”.",
+   "🐇"
+  ],
+  [
+   "Copiii cântă frumos. Care este primul cuvânt?",
+   "Copiii",
+   [
+    "cântă",
+    "frumos"
+   ],
+   "Spunem rar: Copiii, cântă, frumos. Primul cuvânt este „Copiii”.",
+   "🎤"
+  ],
+  [
+   "Bunica face plăcinte. Care este primul cuvânt?",
+   "Bunica",
+   [
+    "face",
+    "plăcinte"
+   ],
+   "Spunem rar: Bunica, face, plăcinte. Primul cuvânt este „Bunica”.",
+   "🥧"
+  ],
+  [
+   "Soarele încălzește pământul. Care este primul cuvânt?",
+   "Soarele",
+   [
+    "încălzește",
+    "pământul"
+   ],
+   "Spunem rar: Soarele, încălzește, pământul. Primul cuvânt este „Soarele”.",
+   "☀️"
+  ],
+  [
+   "Peștele înoată repede. Care este primul cuvânt?",
+   "Peștele",
+   [
+    "înoată",
+    "repede"
+   ],
+   "Spunem rar: Peștele, înoată, repede. Primul cuvânt este „Peștele”.",
+   "🐟"
+  ],
+  [
+   "Mara udă florile. Care este primul cuvânt?",
+   "Mara",
+   [
+    "udă",
+    "florile"
+   ],
+   "Spunem rar: Mara, udă, florile. Primul cuvânt este „Mara”.",
+   "🌷"
+  ],
+  [
+   "Rața înoată liniștit. Care este primul cuvânt?",
+   "Rața",
+   [
+    "înoată",
+    "liniștit"
+   ],
+   "Spunem rar: Rața, înoată, liniștit. Primul cuvânt este „Rața”.",
+   "🦆"
+  ],
+  [
+   "Ursul mănâncă miere. Care este ultimul cuvânt?",
+   "miere",
+   [
+    "mănâncă",
+    "Ursul"
+   ],
+   "Spunem rar: Ursul, mănâncă, miere. Ultimul cuvânt este „miere”.",
+   "🐻"
+  ],
+  [
+   "Pisica bea lapte. Care este ultimul cuvânt?",
+   "lapte",
+   [
+    "bea",
+    "Pisica"
+   ],
+   "Spunem rar: Pisica, bea, lapte. Ultimul cuvânt este „lapte”.",
+   "🐱"
+  ],
+  [
+   "Câinele roade osul. Care este ultimul cuvânt?",
+   "osul",
+   [
+    "roade",
+    "Câinele"
+   ],
+   "Spunem rar: Câinele, roade, osul. Ultimul cuvânt este „osul”.",
+   "🐶"
+  ],
+  [
+   "Ana citește povești. Care este ultimul cuvânt?",
+   "povești",
+   [
+    "citește",
+    "Ana"
+   ],
+   "Spunem rar: Ana, citește, povești. Ultimul cuvânt este „povești”.",
+   "📖"
+  ],
+  [
+   "Mama gătește supă. Care este ultimul cuvânt?",
+   "supă",
+   [
+    "gătește",
+    "Mama"
+   ],
+   "Spunem rar: Mama, gătește, supă. Ultimul cuvânt este „supă”.",
+   "🍲"
+  ],
+  [
+   "Tata spală mașina. Care este ultimul cuvânt?",
+   "mașina",
+   [
+    "spală",
+    "Tata"
+   ],
+   "Spunem rar: Tata, spală, mașina. Ultimul cuvânt este „mașina”.",
+   "🚗"
+  ],
+  [
+   "Vaca paște iarbă. Care este ultimul cuvânt?",
+   "iarbă",
+   [
+    "paște",
+    "Vaca"
+   ],
+   "Spunem rar: Vaca, paște, iarbă. Ultimul cuvânt este „iarbă”.",
+   "🐄"
+  ],
+  [
+   "Dan mănâncă mere. Care este ultimul cuvânt?",
+   "mere",
+   [
+    "mănâncă",
+    "Dan"
+   ],
+   "Spunem rar: Dan, mănâncă, mere. Ultimul cuvânt este „mere”.",
+   "🍎"
+  ],
+  [
+   "Iepurele sare departe. Care este ultimul cuvânt?",
+   "departe",
+   [
+    "sare",
+    "Iepurele"
+   ],
+   "Spunem rar: Iepurele, sare, departe. Ultimul cuvânt este „departe”.",
+   "🐇"
+  ],
+  [
+   "Copiii cântă frumos. Care este ultimul cuvânt?",
+   "frumos",
+   [
+    "cântă",
+    "Copiii"
+   ],
+   "Spunem rar: Copiii, cântă, frumos. Ultimul cuvânt este „frumos”.",
+   "🎤"
+  ],
+  [
+   "Tata spală mașina. Care este al doilea cuvânt?",
+   "spală",
+   [
+    "mașina",
+    "Tata"
+   ],
+   "Spunem rar: Tata, spală, mașina. Al doilea cuvânt este „spală”.",
+   "🚗"
+  ],
+  [
+   "Vaca paște iarbă. Care este al doilea cuvânt?",
+   "paște",
+   [
+    "iarbă",
+    "Vaca"
+   ],
+   "Spunem rar: Vaca, paște, iarbă. Al doilea cuvânt este „paște”.",
+   "🐄"
+  ],
+  [
+   "Dan mănâncă mere. Care este al doilea cuvânt?",
+   "mănâncă",
+   [
+    "mere",
+    "Dan"
+   ],
+   "Spunem rar: Dan, mănâncă, mere. Al doilea cuvânt este „mănâncă”.",
+   "🍎"
+  ],
+  [
+   "Iepurele sare departe. Care este al doilea cuvânt?",
+   "sare",
+   [
+    "departe",
+    "Iepurele"
+   ],
+   "Spunem rar: Iepurele, sare, departe. Al doilea cuvânt este „sare”.",
+   "🐇"
+  ],
+  [
+   "Copiii cântă frumos. Care este al doilea cuvânt?",
+   "cântă",
+   [
+    "frumos",
+    "Copiii"
+   ],
+   "Spunem rar: Copiii, cântă, frumos. Al doilea cuvânt este „cântă”.",
+   "🎤"
+  ],
+  [
+   "Bunica face plăcinte. Care este al doilea cuvânt?",
+   "face",
+   [
+    "plăcinte",
+    "Bunica"
+   ],
+   "Spunem rar: Bunica, face, plăcinte. Al doilea cuvânt este „face”.",
+   "🥧"
+  ],
+  [
+   "Soarele încălzește pământul. Care este al doilea cuvânt?",
+   "încălzește",
+   [
+    "pământul",
+    "Soarele"
+   ],
+   "Spunem rar: Soarele, încălzește, pământul. Al doilea cuvânt este „încălzește”.",
+   "☀️"
+  ],
+  [
+   "Peștele înoată repede. Care este al doilea cuvânt?",
+   "înoată",
+   [
+    "repede",
+    "Peștele"
+   ],
+   "Spunem rar: Peștele, înoată, repede. Al doilea cuvânt este „înoată”.",
+   "🐟"
+  ],
+  [
+   "Mara udă florile. Care este al doilea cuvânt?",
+   "udă",
+   [
+    "florile",
+    "Mara"
+   ],
+   "Spunem rar: Mara, udă, florile. Al doilea cuvânt este „udă”.",
+   "🌷"
+  ],
+  [
+   "Rața înoată liniștit. Care este al doilea cuvânt?",
+   "înoată",
+   [
+    "liniștit",
+    "Rața"
+   ],
+   "Spunem rar: Rața, înoată, liniștit. Al doilea cuvânt este „înoată”.",
+   "🦆"
+  ],
+  [
+   "Avem cuvintele: bea, lapte, pisica. Ce cuvânt punem primul?",
+   "pisica",
+   [
+    "bea",
+    "lapte"
+   ],
+   "Spunem: Pisica bea lapte. Primul cuvânt este pisica.",
+   "🐱"
+  ],
+  [
+   "Avem cuvintele: latră, câinele, tare. Ce cuvânt punem primul?",
+   "câinele",
+   [
+    "latră",
+    "tare"
+   ],
+   "Spunem: Câinele latră tare. Primul cuvânt este câinele.",
+   "🐶"
+  ],
+  [
+   "Avem cuvintele: frumos, cântă, ana. Ce cuvânt punem primul?",
+   "ana",
+   [
+    "frumos",
+    "cântă"
+   ],
+   "Spunem: Ana cântă frumos. Primul cuvânt este ana.",
+   "👧"
+  ],
+  [
+   "Avem cuvintele: miere, ursul, mănâncă. Ce cuvânt punem primul?",
+   "ursul",
+   [
+    "miere",
+    "mănâncă"
+   ],
+   "Spunem: Ursul mănâncă miere. Primul cuvânt este ursul.",
+   "🐻"
+  ],
+  [
+   "Avem cuvintele: supă, face, mama. Ce cuvânt punem primul?",
+   "mama",
+   [
+    "supă",
+    "face"
+   ],
+   "Spunem: Mama face supă. Primul cuvânt este mama.",
+   "🍲"
+  ],
+  [
+   "Care propoziție se înțelege?",
+   "Pisica bea lapte.",
+   [
+    "Lapte pisica bea.",
+    "Bea lapte pisica."
+   ],
+   "Așa se înțelege: Pisica bea lapte.",
+   "🐱"
+  ],
+  [
+   "Care propoziție se înțelege?",
+   "Câinele roade osul.",
+   [
+    "Osul câinele roade.",
+    "Roade osul câinele."
+   ],
+   "Așa se înțelege: Câinele roade osul.",
+   "🐶"
+  ],
+  [
+   "Care propoziție se înțelege?",
+   "Ana citește o carte.",
+   [
+    "Carte o Ana citește.",
+    "O citește carte Ana."
+   ],
+   "Așa se înțelege: Ana citește o carte.",
+   "📖"
+  ],
+  [
+   "Care propoziție se înțelege?",
+   "Iepurele mănâncă morcovi.",
+   [
+    "Morcovi iepurele mănâncă.",
+    "Mănâncă morcovi iepurele."
+   ],
+   "Așa se înțelege: Iepurele mănâncă morcovi.",
+   "🐰"
+  ],
+  [
+   "Fiecare cuvânt din propoziție are locul lui.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Cuvintele stau într-o ordine.",
+   "💬"
+  ],
+  [
+   "Cuvintele amestecate se înțeleg la fel de bine.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Amestecate, nu se mai înțeleg.",
+   "🔀"
+  ],
+  [
+   "Cum spunem cuvintele, ca să ne înțelegem?",
+   "în ordine",
+   [
+    "amestecate",
+    "pe dos"
+   ],
+   "În ordine, propoziția se înțelege.",
+   "💬"
+  ],
+  [
+   "Ce cuvânt e la început: primul sau ultimul?",
+   "primul",
+   [
+    "ultimul",
+    "al doilea"
+   ],
+   "Primul cuvânt e la început.",
+   "1️⃣"
+  ],
+  [
+   "Ce cuvânt e la sfârșit?",
+   "ultimul",
+   [
+    "primul",
+    "al doilea"
+   ],
+   "Ultimul cuvânt e la sfârșit.",
+   "🏁"
+  ],
+  [
+   "Ursul mănâncă miere. Care este al doilea cuvânt?",
+   "mănâncă",
+   [
+    "miere",
+    "Ursul"
+   ],
+   "Spunem rar: Ursul, mănâncă, miere. Al doilea cuvânt este „mănâncă”.",
+   "🐻"
+  ],
+  [
+   "Pisica bea lapte. Care este al doilea cuvânt?",
+   "bea",
+   [
+    "lapte",
+    "Pisica"
+   ],
+   "Spunem rar: Pisica, bea, lapte. Al doilea cuvânt este „bea”.",
+   "🐱"
+  ],
+  [
+   "Câinele roade osul. Care este al doilea cuvânt?",
+   "roade",
+   [
+    "osul",
+    "Câinele"
+   ],
+   "Spunem rar: Câinele, roade, osul. Al doilea cuvânt este „roade”.",
+   "🐶"
+  ],
+  [
+   "Ana citește povești. Care este al doilea cuvânt?",
+   "citește",
+   [
+    "povești",
+    "Ana"
+   ],
+   "Spunem rar: Ana, citește, povești. Al doilea cuvânt este „citește”.",
+   "📖"
+  ],
+  [
+   "Avem cuvintele: mere, dan, mănâncă. Ce cuvânt punem ultimul?",
+   "mere",
+   [
+    "dan",
+    "mănâncă"
+   ],
+   "Spunem: Dan mănâncă mere. Ultimul cuvânt este mere.",
+   "🍎"
+  ],
+  [
+   "Avem cuvintele: paște, vaca, iarbă. Ce cuvânt punem primul?",
+   "vaca",
+   [
+    "paște",
+    "iarbă"
+   ],
+   "Spunem: Vaca paște iarbă. Primul cuvânt este vaca.",
+   "🐄"
+  ],
+  [
+   "Care propoziție se înțelege?",
+   "Mama gătește supă.",
+   [
+    "Supă mama gătește.",
+    "Gătește supă mama."
+   ],
+   "Așa se înțelege: Mama gătește supă.",
+   "🍲"
+  ]
+ ],
+ "normal": [
+  [
+   "Fetița citește o carte. Care este al doilea cuvânt?",
+   "citește",
+   [
+    "o",
+    "Fetița"
+   ],
+   "Spunem rar: Fetița, citește, o, carte. Al doilea cuvânt este „citește”.",
+   "📖"
+  ],
+  [
+   "Peștele înoată în apă. Care este al doilea cuvânt?",
+   "înoată",
+   [
+    "în",
+    "Peștele"
+   ],
+   "Spunem rar: Peștele, înoată, în, apă. Al doilea cuvânt este „înoată”.",
+   "🐟"
+  ],
+  [
+   "Pisica stă pe canapea. Care este al doilea cuvânt?",
+   "stă",
+   [
+    "pe",
+    "Pisica"
+   ],
+   "Spunem rar: Pisica, stă, pe, canapea. Al doilea cuvânt este „stă”.",
+   "🐱"
+  ],
+  [
+   "Copiii merg la școală. Care este al doilea cuvânt?",
+   "merg",
+   [
+    "la",
+    "Copiii"
+   ],
+   "Spunem rar: Copiii, merg, la, școală. Al doilea cuvânt este „merg”.",
+   "🏫"
+  ],
+  [
+   "Mingea este sub masă. Care este al doilea cuvânt?",
+   "este",
+   [
+    "sub",
+    "Mingea"
+   ],
+   "Spunem rar: Mingea, este, sub, masă. Al doilea cuvânt este „este”.",
+   "⚽"
+  ],
+  [
+   "Pasărea cântă în copac. Care este al doilea cuvânt?",
+   "cântă",
+   [
+    "în",
+    "Pasărea"
+   ],
+   "Spunem rar: Pasărea, cântă, în, copac. Al doilea cuvânt este „cântă”.",
+   "🐦"
+  ],
+  [
+   "Ana are o păpușă. Care este al doilea cuvânt?",
+   "are",
+   [
+    "o",
+    "Ana"
+   ],
+   "Spunem rar: Ana, are, o, păpușă. Al doilea cuvânt este „are”.",
+   "🪆"
+  ],
+  [
+   "Ursul doarme în bârlog. Care este al doilea cuvânt?",
+   "doarme",
+   [
+    "în",
+    "Ursul"
+   ],
+   "Spunem rar: Ursul, doarme, în, bârlog. Al doilea cuvânt este „doarme”.",
+   "🐻"
+  ],
+  [
+   "Bunicul taie un lemn. Care este al doilea cuvânt?",
+   "taie",
+   [
+    "un",
+    "Bunicul"
+   ],
+   "Spunem rar: Bunicul, taie, un, lemn. Al doilea cuvânt este „taie”.",
+   "🪵"
+  ],
+  [
+   "Mama face o prăjitură. Care este al doilea cuvânt?",
+   "face",
+   [
+    "o",
+    "Mama"
+   ],
+   "Spunem rar: Mama, face, o, prăjitură. Al doilea cuvânt este „face”.",
+   "🎂"
+  ],
+  [
+   "Radu aleargă prin parc. Care este al doilea cuvânt?",
+   "aleargă",
+   [
+    "prin",
+    "Radu"
+   ],
+   "Spunem rar: Radu, aleargă, prin, parc. Al doilea cuvânt este „aleargă”.",
+   "🏃"
+  ],
+  [
+   "Veverița urcă în copac. Care este al doilea cuvânt?",
+   "urcă",
+   [
+    "în",
+    "Veverița"
+   ],
+   "Spunem rar: Veverița, urcă, în, copac. Al doilea cuvânt este „urcă”.",
+   "🐿️"
+  ],
+  [
+   "Fluturele zboară peste flori. Care este al doilea cuvânt?",
+   "zboară",
+   [
+    "peste",
+    "Fluturele"
+   ],
+   "Spunem rar: Fluturele, zboară, peste, flori. Al doilea cuvânt este „zboară”.",
+   "🦋"
+  ],
+  [
+   "Tata citește un ziar. Care este al doilea cuvânt?",
+   "citește",
+   [
+    "un",
+    "Tata"
+   ],
+   "Spunem rar: Tata, citește, un, ziar. Al doilea cuvânt este „citește”.",
+   "📰"
+  ],
+  [
+   "Dan bea un pahar. Care este al doilea cuvânt?",
+   "bea",
+   [
+    "un",
+    "Dan"
+   ],
+   "Spunem rar: Dan, bea, un, pahar. Al doilea cuvânt este „bea”.",
+   "🥛"
+  ],
+  [
+   "Fetița citește o carte. Care este al treilea cuvânt?",
+   "o",
+   [
+    "carte",
+    "citește"
+   ],
+   "Spunem rar: Fetița, citește, o, carte. Al treilea cuvânt este „o”.",
+   "📖"
+  ],
+  [
+   "Peștele înoată în apă. Care este al treilea cuvânt?",
+   "în",
+   [
+    "apă",
+    "înoată"
+   ],
+   "Spunem rar: Peștele, înoată, în, apă. Al treilea cuvânt este „în”.",
+   "🐟"
+  ],
+  [
+   "Pisica stă pe canapea. Care este al treilea cuvânt?",
+   "pe",
+   [
+    "canapea",
+    "stă"
+   ],
+   "Spunem rar: Pisica, stă, pe, canapea. Al treilea cuvânt este „pe”.",
+   "🐱"
+  ],
+  [
+   "Copiii merg la școală. Care este al treilea cuvânt?",
+   "la",
+   [
+    "școală",
+    "merg"
+   ],
+   "Spunem rar: Copiii, merg, la, școală. Al treilea cuvânt este „la”.",
+   "🏫"
+  ],
+  [
+   "Mingea este sub masă. Care este al treilea cuvânt?",
+   "sub",
+   [
+    "masă",
+    "este"
+   ],
+   "Spunem rar: Mingea, este, sub, masă. Al treilea cuvânt este „sub”.",
+   "⚽"
+  ],
+  [
+   "Pasărea cântă în copac. Care este al treilea cuvânt?",
+   "în",
+   [
+    "copac",
+    "cântă"
+   ],
+   "Spunem rar: Pasărea, cântă, în, copac. Al treilea cuvânt este „în”.",
+   "🐦"
+  ],
+  [
+   "Ana are o păpușă. Care este al treilea cuvânt?",
+   "o",
+   [
+    "păpușă",
+    "are"
+   ],
+   "Spunem rar: Ana, are, o, păpușă. Al treilea cuvânt este „o”.",
+   "🪆"
+  ],
+  [
+   "Ursul doarme în bârlog. Care este al treilea cuvânt?",
+   "în",
+   [
+    "bârlog",
+    "doarme"
+   ],
+   "Spunem rar: Ursul, doarme, în, bârlog. Al treilea cuvânt este „în”.",
+   "🐻"
+  ],
+  [
+   "Bunicul taie un lemn. Care este al treilea cuvânt?",
+   "un",
+   [
+    "lemn",
+    "taie"
+   ],
+   "Spunem rar: Bunicul, taie, un, lemn. Al treilea cuvânt este „un”.",
+   "🪵"
+  ],
+  [
+   "Mama face o prăjitură. Care este al treilea cuvânt?",
+   "o",
+   [
+    "prăjitură",
+    "face"
+   ],
+   "Spunem rar: Mama, face, o, prăjitură. Al treilea cuvânt este „o”.",
+   "🎂"
+  ],
+  [
+   "Pasărea cântă în copac. Care este ultimul cuvânt?",
+   "copac",
+   [
+    "în",
+    "Pasărea"
+   ],
+   "Spunem rar: Pasărea, cântă, în, copac. Ultimul cuvânt este „copac”.",
+   "🐦"
+  ],
+  [
+   "Ana are o păpușă. Care este ultimul cuvânt?",
+   "păpușă",
+   [
+    "o",
+    "Ana"
+   ],
+   "Spunem rar: Ana, are, o, păpușă. Ultimul cuvânt este „păpușă”.",
+   "🪆"
+  ],
+  [
+   "Ursul doarme în bârlog. Care este ultimul cuvânt?",
+   "bârlog",
+   [
+    "în",
+    "Ursul"
+   ],
+   "Spunem rar: Ursul, doarme, în, bârlog. Ultimul cuvânt este „bârlog”.",
+   "🐻"
+  ],
+  [
+   "Bunicul taie un lemn. Care este ultimul cuvânt?",
+   "lemn",
+   [
+    "un",
+    "Bunicul"
+   ],
+   "Spunem rar: Bunicul, taie, un, lemn. Ultimul cuvânt este „lemn”.",
+   "🪵"
+  ],
+  [
+   "Mama face o prăjitură. Care este ultimul cuvânt?",
+   "prăjitură",
+   [
+    "o",
+    "Mama"
+   ],
+   "Spunem rar: Mama, face, o, prăjitură. Ultimul cuvânt este „prăjitură”.",
+   "🎂"
+  ],
+  [
+   "Radu aleargă prin parc. Care este ultimul cuvânt?",
+   "parc",
+   [
+    "prin",
+    "Radu"
+   ],
+   "Spunem rar: Radu, aleargă, prin, parc. Ultimul cuvânt este „parc”.",
+   "🏃"
+  ],
+  [
+   "Veverița urcă în copac. Care este ultimul cuvânt?",
+   "copac",
+   [
+    "în",
+    "Veverița"
+   ],
+   "Spunem rar: Veverița, urcă, în, copac. Ultimul cuvânt este „copac”.",
+   "🐿️"
+  ],
+  [
+   "Fluturele zboară peste flori. Care este ultimul cuvânt?",
+   "flori",
+   [
+    "peste",
+    "Fluturele"
+   ],
+   "Spunem rar: Fluturele, zboară, peste, flori. Ultimul cuvânt este „flori”.",
+   "🦋"
+  ],
+  [
+   "Tata citește un ziar. Care este ultimul cuvânt?",
+   "ziar",
+   [
+    "un",
+    "Tata"
+   ],
+   "Spunem rar: Tata, citește, un, ziar. Ultimul cuvânt este „ziar”.",
+   "📰"
+  ],
+  [
+   "Dan bea un pahar. Care este ultimul cuvânt?",
+   "pahar",
+   [
+    "un",
+    "Dan"
+   ],
+   "Spunem rar: Dan, bea, un, pahar. Ultimul cuvânt este „pahar”.",
+   "🥛"
+  ],
+  [
+   "Fetița citește o carte. Ce cuvânt vine după „Fetița”?",
+   "citește",
+   [
+    "o",
+    "carte"
+   ],
+   "După Fetița vine citește.",
+   "📖"
+  ],
+  [
+   "Peștele înoată în apă. Ce cuvânt vine după „înoată”?",
+   "în",
+   [
+    "Peștele",
+    "apă"
+   ],
+   "După înoată vine în.",
+   "🐟"
+  ],
+  [
+   "Ursul doarme în bârlog. Ce cuvânt vine după „în”?",
+   "bârlog",
+   [
+    "Ursul",
+    "doarme"
+   ],
+   "După în vine bârlog.",
+   "🐻"
+  ],
+  [
+   "Ana are o păpușă. Ce cuvânt vine după „Ana”?",
+   "are",
+   [
+    "o",
+    "păpușă"
+   ],
+   "După Ana vine are.",
+   "🪆"
+  ],
+  [
+   "Avem cuvintele: la, merg, copiii, școală. Ce cuvânt punem primul?",
+   "copiii",
+   [
+    "la",
+    "merg"
+   ],
+   "Spunem: Copiii merg la școală. Primul cuvânt este copiii.",
+   "🏫"
+  ],
+  [
+   "Avem cuvintele: pe, stă, canapea, pisica. Ce cuvânt punem primul?",
+   "pisica",
+   [
+    "pe",
+    "stă"
+   ],
+   "Spunem: Pisica stă pe canapea. Primul cuvânt este pisica.",
+   "🛋️"
+  ],
+  [
+   "Avem cuvintele: apă, în, peștele, înoată. Ce cuvânt punem ultimul?",
+   "apă",
+   [
+    "în",
+    "peștele"
+   ],
+   "Spunem: Peștele înoată în apă. Ultimul cuvânt este apă.",
+   "🐟"
+  ],
+  [
+   "Avem cuvintele: iarbă, vaca, paște. Ce cuvânt punem ultimul?",
+   "iarbă",
+   [
+    "vaca",
+    "paște"
+   ],
+   "Spunem: Vaca paște iarbă. Ultimul cuvânt este iarbă.",
+   "🐄"
+  ],
+  [
+   "Care propoziție se înțelege?",
+   "Pisica stă pe canapea.",
+   [
+    "Pe stă pisica canapea.",
+    "Canapea pe pisica stă."
+   ],
+   "Așa se înțelege: Pisica stă pe canapea.",
+   "🛋️"
+  ],
+  [
+   "Care propoziție se înțelege?",
+   "Copiii merg la școală.",
+   [
+    "La merg copiii școală.",
+    "Școală la copiii merg."
+   ],
+   "Așa se înțelege: Copiii merg la școală.",
+   "🏫"
+  ],
+  [
+   "Care propoziție se înțelege?",
+   "Mingea este sub masă.",
+   [
+    "Sub este mingea masă.",
+    "Masă sub mingea este."
+   ],
+   "Așa se înțelege: Mingea este sub masă.",
+   "⚽"
+  ],
+  [
+   "Care propoziție se înțelege?",
+   "Peștele înoată în apă.",
+   [
+    "În înoată apă peștele.",
+    "Apă peștele în înoată."
+   ],
+   "Așa se înțelege: Peștele înoată în apă.",
+   "🐟"
+  ],
+  [
+   "Care propoziție se înțelege?",
+   "Pasărea cântă în copac.",
+   [
+    "Copac în cântă pasărea.",
+    "În pasărea copac cântă."
+   ],
+   "Așa se înțelege: Pasărea cântă în copac.",
+   "🐦"
+  ],
+  [
+   "Ce se întâmplă dacă amestecăm cuvintele?",
+   "nu se mai înțelege",
+   [
+    "se înțelege mai bine",
+    "devine poezie"
+   ],
+   "Amestecate, cuvintele nu mai au înțeles.",
+   "🔀"
+  ],
+  [
+   "„În înoată apă peștele” se înțelege.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Corect: Peștele înoată în apă.",
+   "🐟"
+  ],
+  [
+   "„Mama face o prăjitură” are cuvintele în ordine.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Se înțelege bine.",
+   "🎂"
+  ],
+  [
+   "Radu aleargă prin parc. Ce cuvânt vine după „aleargă”?",
+   "prin",
+   [
+    "Radu",
+    "parc"
+   ],
+   "După aleargă vine prin.",
+   "🏃"
+  ],
+  [
+   "Veverița urcă în copac. Ce cuvânt vine după „Veverița”?",
+   "urcă",
+   [
+    "în",
+    "copac"
+   ],
+   "După Veverița vine urcă.",
+   "🐿️"
+  ],
+  [
+   "Avem cuvintele: păpușă, are, ana, o. Ce cuvânt punem primul?",
+   "ana",
+   [
+    "păpușă",
+    "are"
+   ],
+   "Spunem: Ana are o păpușă. Primul cuvânt este ana.",
+   "🪆"
+  ],
+  [
+   "Care propoziție se înțelege?",
+   "Ursul doarme în bârlog.",
+   [
+    "Bârlog în doarme ursul.",
+    "În ursul bârlog doarme."
+   ],
+   "Așa se înțelege: Ursul doarme în bârlog.",
+   "🐻"
+  ]
+ ],
+ "greu": [
+  [
+   "Fetița citește o carte. Care este al patrulea cuvânt?",
+   "carte",
+   [
+    "o",
+    "Fetița"
+   ],
+   "Spunem rar: Fetița, citește, o, carte. Al patrulea cuvânt este „carte”.",
+   "📖"
+  ],
+  [
+   "Peștele înoată în apă. Care este al patrulea cuvânt?",
+   "apă",
+   [
+    "în",
+    "Peștele"
+   ],
+   "Spunem rar: Peștele, înoată, în, apă. Al patrulea cuvânt este „apă”.",
+   "🐟"
+  ],
+  [
+   "Pisica stă pe canapea. Care este al patrulea cuvânt?",
+   "canapea",
+   [
+    "pe",
+    "Pisica"
+   ],
+   "Spunem rar: Pisica, stă, pe, canapea. Al patrulea cuvânt este „canapea”.",
+   "🐱"
+  ],
+  [
+   "Copiii merg la școală. Care este al patrulea cuvânt?",
+   "școală",
+   [
+    "la",
+    "Copiii"
+   ],
+   "Spunem rar: Copiii, merg, la, școală. Al patrulea cuvânt este „școală”.",
+   "🏫"
+  ],
+  [
+   "Mingea este sub masă. Care este al patrulea cuvânt?",
+   "masă",
+   [
+    "sub",
+    "Mingea"
+   ],
+   "Spunem rar: Mingea, este, sub, masă. Al patrulea cuvânt este „masă”.",
+   "⚽"
+  ],
+  [
+   "Pasărea cântă în copac. Care este al patrulea cuvânt?",
+   "copac",
+   [
+    "în",
+    "Pasărea"
+   ],
+   "Spunem rar: Pasărea, cântă, în, copac. Al patrulea cuvânt este „copac”.",
+   "🐦"
+  ],
+  [
+   "Ana are o păpușă. Care este al patrulea cuvânt?",
+   "păpușă",
+   [
+    "o",
+    "Ana"
+   ],
+   "Spunem rar: Ana, are, o, păpușă. Al patrulea cuvânt este „păpușă”.",
+   "🪆"
+  ],
+  [
+   "Ursul doarme în bârlog. Care este al patrulea cuvânt?",
+   "bârlog",
+   [
+    "în",
+    "Ursul"
+   ],
+   "Spunem rar: Ursul, doarme, în, bârlog. Al patrulea cuvânt este „bârlog”.",
+   "🐻"
+  ],
+  [
+   "Ana are o pisică albă. Care este ultimul cuvânt?",
+   "albă",
+   [
+    "pisică",
+    "Ana"
+   ],
+   "Spunem rar: Ana, are, o, pisică, albă. Ultimul cuvânt este „albă”.",
+   "🐱"
+  ],
+  [
+   "Copiii fac un om mare. Care este ultimul cuvânt?",
+   "mare",
+   [
+    "om",
+    "Copiii"
+   ],
+   "Spunem rar: Copiii, fac, un, om, mare. Ultimul cuvânt este „mare”.",
+   "⛄"
+  ],
+  [
+   "Bunica îmi citește o poveste. Care este ultimul cuvânt?",
+   "poveste",
+   [
+    "o",
+    "Bunica"
+   ],
+   "Spunem rar: Bunica, îmi, citește, o, poveste. Ultimul cuvânt este „poveste”.",
+   "📖"
+  ],
+  [
+   "Pe masă sunt trei mere. Care este ultimul cuvânt?",
+   "mere",
+   [
+    "trei",
+    "Pe"
+   ],
+   "Spunem rar: Pe, masă, sunt, trei, mere. Ultimul cuvânt este „mere”.",
+   "🍎"
+  ],
+  [
+   "Mara își pune geaca nouă. Care este ultimul cuvânt?",
+   "nouă",
+   [
+    "geaca",
+    "Mara"
+   ],
+   "Spunem rar: Mara, își, pune, geaca, nouă. Ultimul cuvânt este „nouă”.",
+   "🧥"
+  ],
+  [
+   "Tata repară o bicicletă veche. Care este ultimul cuvânt?",
+   "veche",
+   [
+    "bicicletă",
+    "Tata"
+   ],
+   "Spunem rar: Tata, repară, o, bicicletă, veche. Ultimul cuvânt este „veche”.",
+   "🚲"
+  ],
+  [
+   "Ana are o pisică albă. Care este al treilea cuvânt?",
+   "o",
+   [
+    "pisică",
+    "are"
+   ],
+   "Spunem rar: Ana, are, o, pisică, albă. Al treilea cuvânt este „o”.",
+   "🐱"
+  ],
+  [
+   "Copiii fac un om mare. Care este al treilea cuvânt?",
+   "un",
+   [
+    "om",
+    "fac"
+   ],
+   "Spunem rar: Copiii, fac, un, om, mare. Al treilea cuvânt este „un”.",
+   "⛄"
+  ],
+  [
+   "Bunica îmi citește o poveste. Care este al treilea cuvânt?",
+   "citește",
+   [
+    "o",
+    "îmi"
+   ],
+   "Spunem rar: Bunica, îmi, citește, o, poveste. Al treilea cuvânt este „citește”.",
+   "📖"
+  ],
+  [
+   "Pe masă sunt trei mere. Care este al treilea cuvânt?",
+   "sunt",
+   [
+    "trei",
+    "masă"
+   ],
+   "Spunem rar: Pe, masă, sunt, trei, mere. Al treilea cuvânt este „sunt”.",
+   "🍎"
+  ],
+  [
+   "Mara își pune geaca nouă. Care este al treilea cuvânt?",
+   "pune",
+   [
+    "geaca",
+    "își"
+   ],
+   "Spunem rar: Mara, își, pune, geaca, nouă. Al treilea cuvânt este „pune”.",
+   "🧥"
+  ],
+  [
+   "Tata repară o bicicletă veche. Care este al treilea cuvânt?",
+   "o",
+   [
+    "bicicletă",
+    "repară"
+   ],
+   "Spunem rar: Tata, repară, o, bicicletă, veche. Al treilea cuvânt este „o”.",
+   "🚲"
+  ],
+  [
+   "Avem cuvintele: albă, pisică, are, o, ana. Ce cuvânt punem primul?",
+   "ana",
+   [
+    "albă",
+    "pisică"
+   ],
+   "Spunem: Ana are o pisică albă. Primul cuvânt este ana.",
+   "🐱"
+  ],
+  [
+   "Avem cuvintele: veche, o, tata, bicicletă, repară. Ce cuvânt punem ultimul?",
+   "veche",
+   [
+    "o",
+    "tata"
+   ],
+   "Spunem: Tata repară o bicicletă veche. Ultimul cuvânt este veche.",
+   "🚲"
+  ],
+  [
+   "Fetița citește o carte. Ce cuvânt vine înainte de „carte”?",
+   "o",
+   [
+    "Fetița",
+    "citește"
+   ],
+   "Înainte de carte vine o.",
+   "📖"
+  ],
+  [
+   "Pisica stă pe canapea. Ce cuvânt vine înainte de „pe”?",
+   "stă",
+   [
+    "Pisica",
+    "canapea"
+   ],
+   "Înainte de pe vine stă.",
+   "🐱"
+  ],
+  [
+   "Mingea este sub masă. Ce cuvânt vine înainte de „masă”?",
+   "sub",
+   [
+    "Mingea",
+    "este"
+   ],
+   "Înainte de masă vine sub.",
+   "⚽"
+  ],
+  [
+   "Radu aleargă prin parc. Ce cuvânt vine înainte de „aleargă”?",
+   "Radu",
+   [
+    "prin",
+    "parc"
+   ],
+   "Înainte de aleargă vine Radu.",
+   "🏃"
+  ],
+  [
+   "Veverița urcă în copac. Ce cuvânt vine înainte de „în”?",
+   "urcă",
+   [
+    "Veverița",
+    "copac"
+   ],
+   "Înainte de în vine urcă.",
+   "🐿️"
+  ],
+  [
+   "Fluturele zboară peste flori. Ce cuvânt vine după „peste”?",
+   "flori",
+   [
+    "Fluturele",
+    "zboară"
+   ],
+   "După peste vine flori.",
+   "🦋"
+  ],
+  [
+   "Bunicul taie un lemn. Ce cuvânt vine după „taie”?",
+   "un",
+   [
+    "Bunicul",
+    "lemn"
+   ],
+   "După taie vine un.",
+   "🪵"
+  ],
+  [
+   "Tata citește un ziar. Ce cuvânt vine după „un”?",
+   "ziar",
+   [
+    "Tata",
+    "citește"
+   ],
+   "După un vine ziar.",
+   "📰"
+  ],
+  [
+   "Avem cuvintele: plăcintă, o, face, bunica. Ce cuvânt punem primul?",
+   "bunica",
+   [
+    "plăcintă",
+    "o"
+   ],
+   "Spunem: Bunica face o plăcintă. Primul cuvânt este bunica.",
+   "🥧"
+  ],
+  [
+   "Avem cuvintele: în, bârlog, doarme, ursul. Ce cuvânt punem primul?",
+   "ursul",
+   [
+    "în",
+    "bârlog"
+   ],
+   "Spunem: Ursul doarme în bârlog. Primul cuvânt este ursul.",
+   "🐻"
+  ],
+  [
+   "Avem cuvintele: parc, aleargă, prin, radu. Ce cuvânt punem primul?",
+   "radu",
+   [
+    "parc",
+    "aleargă"
+   ],
+   "Spunem: Radu aleargă prin parc. Primul cuvânt este radu.",
+   "🏃"
+  ],
+  [
+   "Avem cuvintele: o, păpușă, are, ana. Ce cuvânt punem ultimul?",
+   "păpușă",
+   [
+    "o",
+    "are"
+   ],
+   "Spunem: Ana are o păpușă. Ultimul cuvânt este păpușă.",
+   "🪆"
+  ],
+  [
+   "Avem cuvintele: flori, peste, zboară, fluturele. Ce cuvânt punem ultimul?",
+   "flori",
+   [
+    "peste",
+    "zboară"
+   ],
+   "Spunem: Fluturele zboară peste flori. Ultimul cuvânt este flori.",
+   "🦋"
+  ],
+  [
+   "Avem cuvintele: face, prăjitură, mama, o. Ce cuvânt punem ultimul?",
+   "prăjitură",
+   [
+    "face",
+    "mama"
+   ],
+   "Spunem: Mama face o prăjitură. Ultimul cuvânt este prăjitură.",
+   "🎂"
+  ],
+  [
+   "Care propoziție se înțelege?",
+   "Bunicul plantează un pom.",
+   [
+    "Un pom bunicul plantează.",
+    "Plantează un bunicul pom."
+   ],
+   "Așa se înțelege: Bunicul plantează un pom.",
+   "🌳"
+  ],
+  [
+   "Care propoziție se înțelege?",
+   "Lia își pune geaca.",
+   [
+    "Geaca își Lia pune.",
+    "Pune Lia geaca își."
+   ],
+   "Așa se înțelege: Lia își pune geaca.",
+   "🧥"
+  ],
+  [
+   "Care propoziție se înțelege?",
+   "Vulpea fuge prin pădure.",
+   [
+    "Prin fuge vulpea pădure.",
+    "Pădure vulpea prin fuge."
+   ],
+   "Așa se înțelege: Vulpea fuge prin pădure.",
+   "🦊"
+  ],
+  [
+   "Care propoziție se înțelege?",
+   "Melcul urcă pe zid.",
+   [
+    "Pe urcă melcul zid.",
+    "Zid melcul pe urcă."
+   ],
+   "Așa se înțelege: Melcul urcă pe zid.",
+   "🐌"
+  ],
+  [
+   "Pisica prinde șoarecele. Cine prinde?",
+   "pisica",
+   [
+    "șoarecele",
+    "amândoi"
+   ],
+   "Primul cuvânt, pisica, prinde.",
+   "🐱"
+  ],
+  [
+   "Șoarecele prinde pisica. Cine prinde aici?",
+   "șoarecele",
+   [
+    "pisica",
+    "nimeni"
+   ],
+   "Am schimbat locul: acum șoarecele prinde.",
+   "🐭"
+  ],
+  [
+   "Câinele aleargă după pisică. Cine fuge din față?",
+   "pisica",
+   [
+    "câinele",
+    "nimeni"
+   ],
+   "Câinele aleargă după ea.",
+   "🐕"
+  ],
+  [
+   "Pisica aleargă după câine. Cine aleargă din urmă?",
+   "pisica",
+   [
+    "câinele",
+    "nimeni"
+   ],
+   "Pisica aleargă după câine.",
+   "🐈"
+  ],
+  [
+   "Ce se schimbă dacă spunem „Șoarecele prinde pisica”?",
+   "înțelesul",
+   [
+    "nimic",
+    "numărul de cuvinte"
+   ],
+   "Locul cuvintelor schimbă înțelesul.",
+   "🔀"
+  ],
+  [
+   "Ce cuvânt e pus greșit? Fetița o citește carte.",
+   "o",
+   [
+    "Fetița",
+    "citește"
+   ],
+   "Corect: Fetița citește o carte.",
+   "📖"
+  ],
+  [
+   "Ce cuvânt e pus greșit? Pisica pe stă canapea.",
+   "pe",
+   [
+    "Pisica",
+    "canapea"
+   ],
+   "Corect: Pisica stă pe canapea.",
+   "🛋️"
+  ],
+  [
+   "Ce cuvânt e pus greșit? Copiii la merg școală.",
+   "la",
+   [
+    "Copiii",
+    "școală"
+   ],
+   "Corect: Copiii merg la școală.",
+   "🏫"
+  ],
+  [
+   "Ce cuvânt e pus greșit? Ursul în doarme bârlog.",
+   "în",
+   [
+    "Ursul",
+    "bârlog"
+   ],
+   "Corect: Ursul doarme în bârlog.",
+   "🐻"
+  ],
+  [
+   "Unde punem cuvântul „roșu” în: Mărul este?",
+   "la sfârșit",
+   [
+    "la început",
+    "între ele"
+   ],
+   "Mărul este roșu.",
+   "🍎"
+  ],
+  [
+   "Unde punem cuvântul „Ana”? ___ are o minge.",
+   "la început",
+   [
+    "la sfârșit",
+    "la mijloc"
+   ],
+   "Ana are o minge.",
+   "⚽"
+  ],
+  [
+   "Ce cuvânt lipsește la locul al doilea? Peștele ___ în apă.",
+   "înoată",
+   [
+    "zboară",
+    "latră"
+   ],
+   "Peștele înoată în apă.",
+   "🐟"
+  ],
+  [
+   "Ce cuvânt lipsește la locul al treilea? Ana citește ___ carte.",
+   "o",
+   [
+    "un",
+    "la"
+   ],
+   "Ana citește o carte.",
+   "📖"
+  ],
+  [
+   "Ce cuvânt lipsește la început? ___ zboară peste flori.",
+   "Fluturele",
+   [
+    "Peștele",
+    "Melcul"
+   ],
+   "Fluturele zboară peste flori.",
+   "🦋"
+  ],
+  [
+   "„Prinde pisica șoarecele” e la fel de clar ca „Pisica prinde șoarecele”.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Ordinea obișnuită e mai clară.",
+   "🐱"
+  ],
+  [
+   "Dacă schimbăm locul cuvintelor, se poate schimba înțelesul.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Pisica prinde șoarecele ≠ Șoarecele prinde pisica.",
+   "🔀"
+  ],
+  [
+   "În „Mingea este sub masă”, cuvântul „sub” e al treilea.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Mingea, este, sub: al treilea.",
+   "⚽"
+  ],
+  [
+   "În „Ana are o păpușă”, cuvântul „o” e al doilea.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Ana, are, o: „o” e al treilea.",
+   "🪆"
+  ]
+ ]
+}

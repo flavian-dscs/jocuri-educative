@@ -1,0 +1,1850 @@
+{
+ "id": "3-matematica-zi-saptamana-an",
+ "titlu": "Ziua, săptămâna, anul: ordonăm evenimente în timp",
+ "clasa": 3,
+ "materie": "matematica",
+ "usor": [
+  [
+   "Câte zile are o săptămână?",
+   "7",
+   [
+    "5",
+    "10",
+    "12"
+   ],
+   "O săptămână are 7 zile, de luni până duminică.",
+   "🗓️"
+  ],
+  [
+   "Câte luni are un an?",
+   "12",
+   [
+    "10",
+    "7",
+    "365"
+   ],
+   "Un an are 12 luni.",
+   "📅"
+  ],
+  [
+   "Câte zile are un an obișnuit?",
+   "365",
+   [
+    "366",
+    "300",
+    "12"
+   ],
+   "Un an are 365 de zile; anul bisect are 366.",
+   "📅"
+  ],
+  [
+   "Câte zile are un an bisect?",
+   "366",
+   [
+    "365",
+    "360",
+    "400"
+   ],
+   "Anul bisect are o zi în plus: 366.",
+   "📅"
+  ],
+  [
+   "O dată la câți ani vine un an bisect?",
+   "4",
+   [
+    "2",
+    "10",
+    "100"
+   ],
+   "Anul bisect vine o dată la 4 ani.",
+   "📅"
+  ],
+  [
+   "Câți ani are un deceniu?",
+   "10",
+   [
+    "100",
+    "12",
+    "1000"
+   ],
+   "Un deceniu are 10 ani.",
+   "⏳"
+  ],
+  [
+   "Câți ani are un secol?",
+   "100",
+   [
+    "10",
+    "1000",
+    "50"
+   ],
+   "Un secol are 100 de ani.",
+   "⏳"
+  ],
+  [
+   "Care este prima zi a săptămânii?",
+   "luni",
+   [
+    "duminică",
+    "marți",
+    "sâmbătă"
+   ],
+   "Săptămâna începe cu luni.",
+   "🗓️"
+  ],
+  [
+   "Care este ultima zi a săptămânii?",
+   "duminică",
+   [
+    "sâmbătă",
+    "vineri",
+    "luni"
+   ],
+   "Săptămâna se termină cu duminică.",
+   "🗓️"
+  ],
+  [
+   "Care este prima lună a anului?",
+   "ianuarie",
+   [
+    "decembrie",
+    "martie",
+    "septembrie"
+   ],
+   "Anul începe cu ianuarie.",
+   "📅"
+  ],
+  [
+   "Care este ultima lună a anului?",
+   "decembrie",
+   [
+    "noiembrie",
+    "ianuarie",
+    "octombrie"
+   ],
+   "Anul se termină cu decembrie.",
+   "🎄"
+  ],
+  [
+   "Pe linia timpului, întâmplările mai vechi sunt…",
+   "în stânga",
+   [
+    "în dreapta",
+    "sus",
+    "jos"
+   ],
+   "Cele vechi stau în stânga, cele noi în dreapta.",
+   "➡️"
+  ],
+  [
+   "Pe linia timpului, întâmplările mai noi sunt…",
+   "în dreapta",
+   [
+    "în stânga",
+    "sus",
+    "jos"
+   ],
+   "Spre vârful săgeții sunt întâmplările mai noi.",
+   "➡️"
+  ],
+  [
+   "Ce scriem când scriem o dată?",
+   "ziua, luna și anul",
+   [
+    "doar ziua",
+    "ora și minutul",
+    "doar anul"
+   ],
+   "O dată are ziua, luna și anul.",
+   "📅"
+  ],
+  [
+   "În data 25.12.2026, ce arată numărul 12?",
+   "luna",
+   [
+    "ziua",
+    "anul",
+    "ora"
+   ],
+   "Numărul din mijloc arată luna.",
+   "📅"
+  ],
+  [
+   "În data 25.12.2026, ce arată numărul 25?",
+   "ziua",
+   [
+    "luna",
+    "anul",
+    "săptămâna"
+   ],
+   "Primul număr arată ziua.",
+   "📅"
+  ],
+  [
+   "În data 25.12.2026, ce arată numărul 2026?",
+   "anul",
+   [
+    "ziua",
+    "luna",
+    "secolul"
+   ],
+   "Ultimul număr arată anul.",
+   "📅"
+  ],
+  [
+   "Câte zile de școală are de obicei o săptămână?",
+   "5",
+   [
+    "7",
+    "2",
+    "6"
+   ],
+   "De luni până vineri: 5 zile.",
+   "🏫"
+  ],
+  [
+   "Ce zile sunt în weekend?",
+   "sâmbăta și duminica",
+   [
+    "vinerea și sâmbăta",
+    "lunea și marțea",
+    "duminica și lunea"
+   ],
+   "Weekendul înseamnă sâmbătă și duminică.",
+   "🏡"
+  ],
+  [
+   "Ce facem mai întâi dimineața?",
+   "ne trezim",
+   [
+    "luăm cina",
+    "ne culcăm",
+    "facem temele"
+   ],
+   "Ziua începe când ne trezim.",
+   "🌅"
+  ],
+  [
+   "Ce facem la sfârșitul zilei?",
+   "ne culcăm",
+   [
+    "ne trezim",
+    "mergem la școală",
+    "luăm micul dejun"
+   ],
+   "Seara, la sfârșitul zilei, ne culcăm.",
+   "😴"
+  ],
+  [
+   "Ce vine după dimineață?",
+   "prânzul",
+   [
+    "seara",
+    "noaptea",
+    "zorii"
+   ],
+   "Dimineața, prânzul, după-amiaza, seara, noaptea.",
+   "🌞"
+  ],
+  [
+   "Adevărat sau fals? O săptămână are 7 zile.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "De luni până duminică sunt 7 zile.",
+   "🗓️"
+  ],
+  [
+   "Adevărat sau fals? Un an are 10 luni.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Un an are 12 luni.",
+   "📅"
+  ],
+  [
+   "Ce zi este între marți și joi?",
+   "miercuri",
+   [
+    "luni",
+    "vineri",
+    "duminică"
+   ],
+   "Marți, miercuri, joi.",
+   "🗓️"
+  ],
+  [
+   "Ce lună este între iunie și august?",
+   "iulie",
+   [
+    "mai",
+    "septembrie",
+    "martie"
+   ],
+   "Iunie, iulie, august.",
+   "☀️"
+  ],
+  [
+   "Care zi vine prima: ieri, azi sau mâine?",
+   "ieri",
+   [
+    "azi",
+    "mâine",
+    "poimâine"
+   ],
+   "Ieri a fost înainte de azi.",
+   "🗓️"
+  ],
+  [
+   "Ce zi urmează după azi?",
+   "mâine",
+   [
+    "ieri",
+    "alaltăieri",
+    "acum"
+   ],
+   "După azi vine mâine.",
+   "🗓️"
+  ],
+  [
+   "Ce anotimp vine după iarnă?",
+   "primăvara",
+   [
+    "vara",
+    "toamna",
+    "tot iarna"
+   ],
+   "După iarnă vine primăvara.",
+   "🌸"
+  ],
+  [
+   "Câte zile sunt de luni până duminică?",
+   "7",
+   [
+    "6",
+    "5",
+    "8"
+   ],
+   "O săptămână întreagă: 7 zile.",
+   "🗓️"
+  ],
+  [
+   "Care este luna întâi a anului?",
+   "ianuarie",
+   [
+    "martie",
+    "februarie",
+    "decembrie"
+   ],
+   "Numărăm lunile în ordine, de la ianuarie: luna întâi este ianuarie.",
+   "📅"
+  ],
+  [
+   "Care este luna a doua a anului?",
+   "februarie",
+   [
+    "ianuarie",
+    "martie",
+    "aprilie"
+   ],
+   "Numărăm lunile în ordine, de la ianuarie: luna a doua este februarie.",
+   "📅"
+  ],
+  [
+   "Care este luna a treia a anului?",
+   "martie",
+   [
+    "februarie",
+    "mai",
+    "aprilie"
+   ],
+   "Numărăm lunile în ordine, de la ianuarie: luna a treia este martie.",
+   "📅"
+  ],
+  [
+   "Care este luna a patra a anului?",
+   "aprilie",
+   [
+    "iunie",
+    "martie",
+    "mai"
+   ],
+   "Numărăm lunile în ordine, de la ianuarie: luna a patra este aprilie.",
+   "📅"
+  ],
+  [
+   "Care este luna a cincea a anului?",
+   "mai",
+   [
+    "iulie",
+    "iunie",
+    "aprilie"
+   ],
+   "Numărăm lunile în ordine, de la ianuarie: luna a cincea este mai.",
+   "📅"
+  ],
+  [
+   "Care este luna a șasea a anului?",
+   "iunie",
+   [
+    "mai",
+    "august",
+    "iulie"
+   ],
+   "Numărăm lunile în ordine, de la ianuarie: luna a șasea este iunie.",
+   "📅"
+  ],
+  [
+   "Care este luna a șaptea a anului?",
+   "iulie",
+   [
+    "august",
+    "septembrie",
+    "iunie"
+   ],
+   "Numărăm lunile în ordine, de la ianuarie: luna a șaptea este iulie.",
+   "📅"
+  ],
+  [
+   "Care este luna a opta a anului?",
+   "august",
+   [
+    "octombrie",
+    "iulie",
+    "septembrie"
+   ],
+   "Numărăm lunile în ordine, de la ianuarie: luna a opta este august.",
+   "📅"
+  ],
+  [
+   "Care este luna a noua a anului?",
+   "septembrie",
+   [
+    "august",
+    "noiembrie",
+    "octombrie"
+   ],
+   "Numărăm lunile în ordine, de la ianuarie: luna a noua este septembrie.",
+   "📅"
+  ],
+  [
+   "Care este luna a zecea a anului?",
+   "octombrie",
+   [
+    "noiembrie",
+    "septembrie",
+    "decembrie"
+   ],
+   "Numărăm lunile în ordine, de la ianuarie: luna a zecea este octombrie.",
+   "📅"
+  ],
+  [
+   "Care este luna a unsprezecea a anului?",
+   "noiembrie",
+   [
+    "ianuarie",
+    "octombrie",
+    "decembrie"
+   ],
+   "Numărăm lunile în ordine, de la ianuarie: luna a unsprezecea este noiembrie.",
+   "📅"
+  ],
+  [
+   "Care este luna a douăsprezecea a anului?",
+   "decembrie",
+   [
+    "februarie",
+    "ianuarie",
+    "noiembrie"
+   ],
+   "Numărăm lunile în ordine, de la ianuarie: luna a douăsprezecea este decembrie.",
+   "📅"
+  ],
+  [
+   "Ce zi a săptămânii vine după luni?",
+   "marți",
+   [
+    "joi",
+    "miercuri",
+    "duminică"
+   ],
+   "În ordine: luni, apoi marți.",
+   "🗓️"
+  ],
+  [
+   "Ce zi a săptămânii vine după marți?",
+   "miercuri",
+   [
+    "luni",
+    "vineri",
+    "joi"
+   ],
+   "În ordine: marți, apoi miercuri.",
+   "🗓️"
+  ],
+  [
+   "Ce zi a săptămânii vine după miercuri?",
+   "joi",
+   [
+    "marți",
+    "vineri",
+    "sâmbătă"
+   ],
+   "În ordine: miercuri, apoi joi.",
+   "🗓️"
+  ],
+  [
+   "Ce zi a săptămânii vine după joi?",
+   "vineri",
+   [
+    "sâmbătă",
+    "miercuri",
+    "duminică"
+   ],
+   "În ordine: joi, apoi vineri.",
+   "🗓️"
+  ],
+  [
+   "Ce zi a săptămânii vine după vineri?",
+   "sâmbătă",
+   [
+    "joi",
+    "luni",
+    "duminică"
+   ],
+   "În ordine: vineri, apoi sâmbătă.",
+   "🗓️"
+  ],
+  [
+   "Ce zi a săptămânii vine după sâmbătă?",
+   "duminică",
+   [
+    "luni",
+    "marți",
+    "vineri"
+   ],
+   "În ordine: sâmbătă, apoi duminică.",
+   "🗓️"
+  ],
+  [
+   "Ce zi a săptămânii vine după duminică?",
+   "luni",
+   [
+    "marți",
+    "sâmbătă",
+    "miercuri"
+   ],
+   "În ordine: duminică, apoi luni.",
+   "🗓️"
+  ],
+  [
+   "Ce zi a săptămânii este înainte de luni?",
+   "duminică",
+   [
+    "miercuri",
+    "marți",
+    "sâmbătă"
+   ],
+   "În ordine: duminică, apoi luni.",
+   "🗓️"
+  ],
+  [
+   "Ce zi a săptămânii este înainte de marți?",
+   "luni",
+   [
+    "joi",
+    "miercuri",
+    "duminică"
+   ],
+   "În ordine: luni, apoi marți.",
+   "🗓️"
+  ],
+  [
+   "Ce zi a săptămânii este înainte de miercuri?",
+   "marți",
+   [
+    "vineri",
+    "luni",
+    "joi"
+   ],
+   "În ordine: marți, apoi miercuri.",
+   "🗓️"
+  ],
+  [
+   "Ce zi a săptămânii este înainte de joi?",
+   "miercuri",
+   [
+    "vineri",
+    "marți",
+    "sâmbătă"
+   ],
+   "În ordine: miercuri, apoi joi.",
+   "🗓️"
+  ],
+  [
+   "Ce zi a săptămânii este înainte de vineri?",
+   "joi",
+   [
+    "duminică",
+    "miercuri",
+    "sâmbătă"
+   ],
+   "În ordine: joi, apoi vineri.",
+   "🗓️"
+  ],
+  [
+   "Ce zi a săptămânii este înainte de sâmbătă?",
+   "vineri",
+   [
+    "joi",
+    "luni",
+    "duminică"
+   ],
+   "În ordine: vineri, apoi sâmbătă.",
+   "🗓️"
+  ],
+  [
+   "Ce zi a săptămânii este înainte de duminică?",
+   "sâmbătă",
+   [
+    "vineri",
+    "luni",
+    "marți"
+   ],
+   "În ordine: sâmbătă, apoi duminică.",
+   "🗓️"
+  ]
+ ],
+ "normal": [
+  [
+   "Ce zi este între joi și sâmbătă?",
+   "vineri",
+   [
+    "miercuri",
+    "duminică",
+    "luni"
+   ],
+   "Joi, vineri, sâmbătă.",
+   "🗓️"
+  ],
+  [
+   "Azi este joi. Ce zi a fost alaltăieri?",
+   "marți",
+   [
+    "miercuri",
+    "sâmbătă",
+    "luni"
+   ],
+   "Alaltăieri înseamnă acum 2 zile: miercuri, apoi marți.",
+   "🗓️"
+  ],
+  [
+   "Azi este luni. Ce zi va fi poimâine?",
+   "miercuri",
+   [
+    "marți",
+    "joi",
+    "duminică"
+   ],
+   "Poimâine înseamnă peste 2 zile: marți, apoi miercuri.",
+   "🗓️"
+  ],
+  [
+   "Ziua de 15 septembrie, începutul școlii, se scrie cu cifre…",
+   "15.09",
+   [
+    "15.10",
+    "09.15",
+    "15.08"
+   ],
+   "Septembrie este luna a noua: 15.09.",
+   "🎒"
+  ],
+  [
+   "În ce lună este Ziua Copilului, 01.06?",
+   "iunie",
+   [
+    "ianuarie",
+    "iulie",
+    "mai"
+   ],
+   "Numărul din mijloc, 6, înseamnă iunie.",
+   "🎈"
+  ],
+  [
+   "Ordonează momentele zilei: seara, dimineața, prânzul.",
+   "dimineața, prânzul, seara",
+   [
+    "seara, prânzul, dimineața",
+    "prânzul, dimineața, seara",
+    "dimineața, seara, prânzul"
+   ],
+   "Ziua începe dimineața, apoi vine prânzul, apoi seara.",
+   "🌅"
+  ],
+  [
+   "Ordonează: iau micul dejun, mă trezesc, merg la școală.",
+   "mă trezesc, iau micul dejun, merg la școală",
+   [
+    "iau micul dejun, mă trezesc, merg la școală",
+    "merg la școală, mă trezesc, iau micul dejun",
+    "mă trezesc, merg la școală, iau micul dejun"
+   ],
+   "Întâi ne trezim, apoi mâncăm, apoi plecăm la școală.",
+   "⏰"
+  ],
+  [
+   "Ordonează: fac temele, vin de la școală, mă culc.",
+   "vin de la școală, fac temele, mă culc",
+   [
+    "fac temele, vin de la școală, mă culc",
+    "mă culc, fac temele, vin de la școală",
+    "vin de la școală, mă culc, fac temele"
+   ],
+   "După școală facem temele, iar la sfârșit ne culcăm.",
+   "📚"
+  ],
+  [
+   "Ordonează: am semănat, am cules roșiile, au crescut plantele.",
+   "am semănat, au crescut plantele, am cules roșiile",
+   [
+    "am cules roșiile, am semănat, au crescut plantele",
+    "au crescut plantele, am semănat, am cules roșiile",
+    "am semănat, am cules roșiile, au crescut plantele"
+   ],
+   "Întâi semănăm, plantele cresc, apoi culegem.",
+   "🍅"
+  ],
+  [
+   "Ordonează anotimpurile, începând cu primăvara.",
+   "primăvara, vara, toamna, iarna",
+   [
+    "primăvara, toamna, vara, iarna",
+    "primăvara, iarna, vara, toamna",
+    "primăvara, vara, iarna, toamna"
+   ],
+   "După primăvară vine vara, apoi toamna și iarna.",
+   "🌸"
+  ],
+  [
+   "Ana s-a născut în 2017 și a mers la școală în 2023. Câți ani avea?",
+   "6",
+   [
+    "7",
+    "5",
+    "16"
+   ],
+   "2023 − 2017 = 6 ani.",
+   "🎒"
+  ],
+  [
+   "Ce s-a întâmplat mai devreme pe linia timpului Anei: grădinița sau școala?",
+   "grădinița",
+   [
+    "școala",
+    "în același timp",
+    "nu se poate ști"
+   ],
+   "Grădinița e în stânga școlii, deci a fost mai devreme.",
+   "➡️"
+  ],
+  [
+   "Pe linia timpului Anei: naștere 2017, grădiniță 2020, școală 2023. Care e cea mai veche întâmplare?",
+   "nașterea",
+   [
+    "grădinița",
+    "școala",
+    "clasa a III-a"
+   ],
+   "Cea mai veche este cea mai din stânga: nașterea, în 2017.",
+   "👶"
+  ],
+  [
+   "Pe o linie a timpului sunt anii 2019, 2022 și 2025. Care an stă cel mai la dreapta?",
+   "2025",
+   [
+    "2019",
+    "2022",
+    "2020"
+   ],
+   "Anul cel mai nou stă cel mai la dreapta.",
+   "➡️"
+  ],
+  [
+   "Ordonează anii de la cel mai vechi: 2024, 2018, 2021.",
+   "2018, 2021, 2024",
+   [
+    "2024, 2021, 2018",
+    "2021, 2018, 2024",
+    "2018, 2024, 2021"
+   ],
+   "De la vechi la nou: anul cel mai mic e primul.",
+   "📊"
+  ],
+  [
+   "Bunicii au 70 de ani. Câte decenii au trăit?",
+   "7",
+   [
+    "70",
+    "10",
+    "17"
+   ],
+   "70 de ani = 7 × 10 ani = 7 decenii.",
+   "👵"
+  ],
+  [
+   "Câte decenii are un secol?",
+   "10",
+   [
+    "100",
+    "12",
+    "1000"
+   ],
+   "10 decenii × 10 ani = 100 de ani.",
+   "⏳"
+  ],
+  [
+   "Câte zile are un weekend?",
+   "2",
+   [
+    "5",
+    "7",
+    "1"
+   ],
+   "Sâmbăta și duminica: 2 zile.",
+   "🏡"
+  ],
+  [
+   "Azi este vineri. Ce zi a fost ieri?",
+   "joi",
+   [
+    "sâmbătă",
+    "miercuri",
+    "duminică"
+   ],
+   "Înainte de vineri vine joi.",
+   "🗓️"
+  ],
+  [
+   "Azi este duminică. Ce zi va fi mâine?",
+   "luni",
+   [
+    "sâmbătă",
+    "marți",
+    "vineri"
+   ],
+   "După duminică începe o săptămână nouă, cu luni.",
+   "🗓️"
+  ],
+  [
+   "Ce lună vine după decembrie?",
+   "ianuarie",
+   [
+    "noiembrie",
+    "februarie",
+    "octombrie"
+   ],
+   "După decembrie începe un an nou, cu ianuarie.",
+   "🎆"
+  ],
+  [
+   "Ce lună este înainte de martie?",
+   "februarie",
+   [
+    "aprilie",
+    "ianuarie",
+    "mai"
+   ],
+   "În ordine: ianuarie, februarie, martie.",
+   "📅"
+  ],
+  [
+   "Cum scriem cu cifre data de 1 iunie 2026?",
+   "01.06.2026",
+   [
+    "06.01.2026",
+    "01.07.2026",
+    "01.06.2062"
+   ],
+   "Iunie este luna a șasea: 01.06.2026.",
+   "🎈"
+  ],
+  [
+   "Cum scriem cu cifre data de 8 martie 2027?",
+   "08.03.2027",
+   [
+    "03.08.2027",
+    "08.04.2027",
+    "08.03.2072"
+   ],
+   "Martie este luna a treia: 08.03.2027.",
+   "🌷"
+  ],
+  [
+   "Ce dată este 01.12.2026?",
+   "1 decembrie 2026",
+   [
+    "12 ianuarie 2026",
+    "1 noiembrie 2026",
+    "1 octombrie 2026"
+   ],
+   "Ziua 1, luna 12 (decembrie), anul 2026.",
+   "🇷🇴"
+  ],
+  [
+   "Adevărat sau fals? Un an bisect are 366 de zile.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Anul bisect are o zi în plus.",
+   "📅"
+  ],
+  [
+   "Adevărat sau fals? Pe linia timpului, cele mai noi întâmplări stau în stânga.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Cele mai noi stau în dreapta.",
+   "➡️"
+  ],
+  [
+   "Data 22.10.2025. Ce lună este?",
+   "octombrie",
+   [
+    "septembrie",
+    "ianuarie",
+    "noiembrie"
+   ],
+   "Numărul din mijloc arată luna: 10 înseamnă octombrie.",
+   "📅"
+  ],
+  [
+   "Data 27.04.2027. Ce lună este?",
+   "aprilie",
+   [
+    "martie",
+    "iulie",
+    "mai"
+   ],
+   "Numărul din mijloc arată luna: 4 înseamnă aprilie.",
+   "📅"
+  ],
+  [
+   "Data 12.09.2025. Ce lună este?",
+   "septembrie",
+   [
+    "august",
+    "octombrie",
+    "decembrie"
+   ],
+   "Numărul din mijloc arată luna: 9 înseamnă septembrie.",
+   "📅"
+  ],
+  [
+   "Data 10.12.2027. Ce lună este?",
+   "decembrie",
+   [
+    "octombrie",
+    "ianuarie",
+    "noiembrie"
+   ],
+   "Numărul din mijloc arată luna: 12 înseamnă decembrie.",
+   "📅"
+  ],
+  [
+   "Data 13.08.2025. Ce lună este?",
+   "august",
+   [
+    "iulie",
+    "noiembrie",
+    "septembrie"
+   ],
+   "Numărul din mijloc arată luna: 8 înseamnă august.",
+   "📅"
+  ],
+  [
+   "Data 13.03.2027. Ce lună este?",
+   "martie",
+   [
+    "iunie",
+    "februarie",
+    "aprilie"
+   ],
+   "Numărul din mijloc arată luna: 3 înseamnă martie.",
+   "📅"
+  ],
+  [
+   "Data 11.05.2026. Ce lună este?",
+   "mai",
+   [
+    "iunie",
+    "aprilie",
+    "noiembrie"
+   ],
+   "Numărul din mijloc arată luna: 5 înseamnă mai.",
+   "📅"
+  ],
+  [
+   "Data 19.06.2025. Ce lună este?",
+   "iunie",
+   [
+    "mai",
+    "iulie",
+    "septembrie"
+   ],
+   "Numărul din mijloc arată luna: 6 înseamnă iunie.",
+   "📅"
+  ],
+  [
+   "Data 10.07.2025. Ce lună este?",
+   "iulie",
+   [
+    "octombrie",
+    "august",
+    "iunie"
+   ],
+   "Numărul din mijloc arată luna: 7 înseamnă iulie.",
+   "📅"
+  ],
+  [
+   "Data 05.02.2026. Ce lună este?",
+   "februarie",
+   [
+    "ianuarie",
+    "martie",
+    "mai"
+   ],
+   "Numărul din mijloc arată luna: 2 înseamnă februarie.",
+   "📅"
+  ],
+  [
+   "Data 16.11.2026. Ce lună este?",
+   "noiembrie",
+   [
+    "octombrie",
+    "decembrie",
+    "februarie"
+   ],
+   "Numărul din mijloc arată luna: 11 înseamnă noiembrie.",
+   "📅"
+  ],
+  [
+   "Data 14.01.2025. Ce lună este?",
+   "ianuarie",
+   [
+    "decembrie",
+    "aprilie",
+    "februarie"
+   ],
+   "Numărul din mijloc arată luna: 1 înseamnă ianuarie.",
+   "📅"
+  ],
+  [
+   "Câte zile au 2 săptămâni?",
+   "14",
+   [
+    "9",
+    "7",
+    "21"
+   ],
+   "2 × 7 = 14 de zile.",
+   "🗓️"
+  ],
+  [
+   "Câte zile au 3 săptămâni?",
+   "21",
+   [
+    "14",
+    "10",
+    "28"
+   ],
+   "3 × 7 = 21 de zile.",
+   "🗓️"
+  ],
+  [
+   "Câte zile au 4 săptămâni?",
+   "28",
+   [
+    "11",
+    "21",
+    "35"
+   ],
+   "4 × 7 = 28 de zile.",
+   "🗓️"
+  ],
+  [
+   "Câte zile au 5 săptămâni?",
+   "35",
+   [
+    "42",
+    "12",
+    "28"
+   ],
+   "5 × 7 = 35 de zile.",
+   "🗓️"
+  ],
+  [
+   "Câte zile au 6 săptămâni?",
+   "42",
+   [
+    "13",
+    "35",
+    "49"
+   ],
+   "6 × 7 = 42 de zile.",
+   "🗓️"
+  ],
+  [
+   "Câte zile au 8 săptămâni?",
+   "56",
+   [
+    "63",
+    "49",
+    "15"
+   ],
+   "8 × 7 = 56 de zile.",
+   "🗓️"
+  ],
+  [
+   "Câte zile au 9 săptămâni?",
+   "63",
+   [
+    "56",
+    "70",
+    "16"
+   ],
+   "9 × 7 = 63 de zile.",
+   "🗓️"
+  ],
+  [
+   "Mihai s-a născut în 2017. Câți ani împlinește în 2023?",
+   "6",
+   [
+    "5",
+    "16",
+    "7"
+   ],
+   "2023 − 2017 = 6.",
+   "🎂"
+  ],
+  [
+   "Ioana s-a născut în 2017. Câți ani împlinește în 2022?",
+   "5",
+   [
+    "6",
+    "15",
+    "4"
+   ],
+   "2022 − 2017 = 5.",
+   "🎂"
+  ],
+  [
+   "Andrei s-a născut în 2016. Câți ani împlinește în 2024?",
+   "8",
+   [
+    "9",
+    "7",
+    "18"
+   ],
+   "2024 − 2016 = 8.",
+   "🎂"
+  ],
+  [
+   "Maria s-a născut în 2016. Câți ani împlinește în 2021?",
+   "5",
+   [
+    "4",
+    "6",
+    "15"
+   ],
+   "2021 − 2016 = 5.",
+   "🎂"
+  ],
+  [
+   "Luca s-a născut în 2015. Câți ani împlinește în 2026?",
+   "11",
+   [
+    "21",
+    "12",
+    "10"
+   ],
+   "2026 − 2015 = 11.",
+   "🎂"
+  ],
+  [
+   "Elena s-a născut în 2019. Câți ani împlinește în 2025?",
+   "6",
+   [
+    "7",
+    "16",
+    "5"
+   ],
+   "2025 − 2019 = 6.",
+   "🎂"
+  ],
+  [
+   "Darius s-a născut în 2019. Câți ani împlinește în 2026?",
+   "7",
+   [
+    "17",
+    "8",
+    "6"
+   ],
+   "2026 − 2019 = 7.",
+   "🎂"
+  ],
+  [
+   "Sofia s-a născut în 2020. Câți ani împlinește în 2025?",
+   "5",
+   [
+    "6",
+    "4",
+    "15"
+   ],
+   "2025 − 2020 = 5.",
+   "🎂"
+  ],
+  [
+   "Matei s-a născut în 2019. Câți ani împlinește în 2025?",
+   "6",
+   [
+    "16",
+    "5",
+    "7"
+   ],
+   "2025 − 2019 = 6.",
+   "🎂"
+  ],
+  [
+   "Bianca s-a născut în 2016. Câți ani împlinește în 2022?",
+   "6",
+   [
+    "16",
+    "5",
+    "7"
+   ],
+   "2022 − 2016 = 6.",
+   "🎂"
+  ]
+ ],
+ "greu": [
+  [
+   "Mihai s-a născut în 2018. Câți ani împlinește în 2026?",
+   "8",
+   [
+    "9",
+    "7",
+    "18"
+   ],
+   "2026 − 2018 = 8.",
+   "🎂"
+  ],
+  [
+   "Ce dată este a doua zi după 31.12.2026?",
+   "01.01.2027",
+   [
+    "32.12.2026",
+    "01.01.2026",
+    "01.12.2027"
+   ],
+   "După 31 decembrie începe un an nou: 1 ianuarie 2027.",
+   "🎆"
+  ],
+  [
+   "Câte zile au 2 săptămâni și 3 zile?",
+   "17",
+   [
+    "23",
+    "14",
+    "10"
+   ],
+   "2 × 7 = 14; 14 + 3 = 17.",
+   "🗓️"
+  ],
+  [
+   "Tabăra durează 3 săptămâni. Câte zile are?",
+   "21",
+   [
+    "10",
+    "24",
+    "14"
+   ],
+   "3 × 7 = 21 de zile.",
+   "⛺"
+  ],
+  [
+   "Ce durează mai mult: 2 săptămâni sau 12 zile?",
+   "2 săptămâni",
+   [
+    "12 zile",
+    "la fel de mult",
+    "nu se poate ști"
+   ],
+   "2 săptămâni = 14 zile, mai mult decât 12.",
+   "🗓️"
+  ],
+  [
+   "Ce durează mai puțin: un an sau 13 luni?",
+   "un an",
+   [
+    "13 luni",
+    "la fel de mult",
+    "nu se poate compara"
+   ],
+   "Un an are 12 luni, deci mai puțin decât 13.",
+   "📅"
+  ],
+  [
+   "Câți ani are jumătate de secol?",
+   "50",
+   [
+    "5",
+    "500",
+    "25"
+   ],
+   "Un secol are 100 de ani; jumătate: 50.",
+   "⏳"
+  ],
+  [
+   "Câți ani au 2 secole?",
+   "200",
+   [
+    "20",
+    "120",
+    "2000"
+   ],
+   "2 × 100 = 200 de ani.",
+   "⏳"
+  ],
+  [
+   "Ana a mers la grădiniță în 2020 și la școală în 2023. Câți ani au trecut între ele?",
+   "3",
+   [
+    "4",
+    "2",
+    "43"
+   ],
+   "2023 − 2020 = 3 ani.",
+   "➡️"
+  ],
+  [
+   "Pe linia timpului: A în 2015, B în 2021, C în 2018. În ce ordine s-au petrecut?",
+   "A, C, B",
+   [
+    "A, B, C",
+    "B, C, A",
+    "C, A, B"
+   ],
+   "2015, apoi 2018, apoi 2021.",
+   "➡️"
+  ],
+  [
+   "Ce s-a întâmplat între 2017 și 2023: nașterea Anei (2017), grădinița (2020) sau școala (2023)?",
+   "grădinița",
+   [
+    "nașterea",
+    "școala",
+    "nimic"
+   ],
+   "2020 este între 2017 și 2023.",
+   "➡️"
+  ],
+  [
+   "Un copil are 9 ani. Câte luni a trăit cam?",
+   "108",
+   [
+    "99",
+    "21",
+    "90"
+   ],
+   "9 × 12 = 108 luni.",
+   "🎂"
+  ],
+  [
+   "Programul: luni – înot, miercuri – desen, vineri – șah. Ce face copilul după desen?",
+   "șah",
+   [
+    "înot",
+    "desen",
+    "nimic"
+   ],
+   "După miercuri vine vineri, cu șahul.",
+   "♟️"
+  ],
+  [
+   "Programul: marți – pian, joi – fotbal, sâmbătă – bunici. Ce face înainte de fotbal?",
+   "pian",
+   [
+    "bunici",
+    "fotbal",
+    "înot"
+   ],
+   "Marți este înainte de joi.",
+   "🎹"
+  ],
+  [
+   "Câte zile sunt de luni până vineri, numărând și lunea și vinerea?",
+   "5",
+   [
+    "4",
+    "6",
+    "7"
+   ],
+   "Luni, marți, miercuri, joi, vineri: 5 zile.",
+   "🗓️"
+  ],
+  [
+   "Ziua de 1 iunie este duminică. În ce zi este 8 iunie?",
+   "duminică",
+   [
+    "luni",
+    "sâmbătă",
+    "joi"
+   ],
+   "Peste 7 zile este aceeași zi a săptămânii.",
+   "🎈"
+  ],
+  [
+   "Ziua de 3 martie este marți. În ce zi este 10 martie?",
+   "marți",
+   [
+    "miercuri",
+    "luni",
+    "vineri"
+   ],
+   "După o săptămână (7 zile) revine aceeași zi.",
+   "🌷"
+  ],
+  [
+   "Adevărat sau fals? Peste 7 zile de la miercuri este tot miercuri.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "O săptămână are 7 zile, deci ziua se repetă.",
+   "🗓️"
+  ],
+  [
+   "Azi este vineri. Ce zi va fi peste 2 zile?",
+   "duminică",
+   [
+    "luni",
+    "miercuri",
+    "sâmbătă"
+   ],
+   "Numărăm 2 zile înainte de la vineri: duminică.",
+   "🗓️"
+  ],
+  [
+   "Azi este duminică. Ce zi va fi peste 3 zile?",
+   "miercuri",
+   [
+    "joi",
+    "vineri",
+    "marți"
+   ],
+   "Numărăm 3 zile înainte de la duminică: miercuri.",
+   "🗓️"
+  ],
+  [
+   "Azi este luni. Ce zi va fi peste 4 zile?",
+   "vineri",
+   [
+    "sâmbătă",
+    "duminică",
+    "joi"
+   ],
+   "Numărăm 4 zile înainte de la luni: vineri.",
+   "🗓️"
+  ],
+  [
+   "Azi este miercuri. Ce zi va fi peste 5 zile?",
+   "luni",
+   [
+    "duminică",
+    "marți",
+    "vineri"
+   ],
+   "Numărăm 5 zile înainte de la miercuri: luni.",
+   "🗓️"
+  ],
+  [
+   "Azi este vineri. Ce zi va fi peste 6 zile?",
+   "joi",
+   [
+    "vineri",
+    "miercuri",
+    "sâmbătă"
+   ],
+   "Numărăm 6 zile înainte de la vineri: joi.",
+   "🗓️"
+  ],
+  [
+   "Azi este marți. Ce zi va fi peste 2 zile?",
+   "joi",
+   [
+    "miercuri",
+    "vineri",
+    "duminică"
+   ],
+   "Numărăm 2 zile înainte de la marți: joi.",
+   "🗓️"
+  ],
+  [
+   "Azi este vineri. Ce zi va fi peste 3 zile?",
+   "luni",
+   [
+    "marți",
+    "duminică",
+    "miercuri"
+   ],
+   "Numărăm 3 zile înainte de la vineri: luni.",
+   "🗓️"
+  ],
+  [
+   "Azi este duminică. Ce zi a fost acum 4 zile?",
+   "miercuri",
+   [
+    "joi",
+    "vineri",
+    "marți"
+   ],
+   "Numărăm înapoi 4 zile de la duminică: miercuri.",
+   "🗓️"
+  ],
+  [
+   "Azi este sâmbătă. Ce zi a fost acum 5 zile?",
+   "luni",
+   [
+    "marți",
+    "joi",
+    "duminică"
+   ],
+   "Numărăm înapoi 5 zile de la sâmbătă: luni.",
+   "🗓️"
+  ],
+  [
+   "Azi este duminică. Ce zi a fost acum 6 zile?",
+   "luni",
+   [
+    "sâmbătă",
+    "marți",
+    "duminică"
+   ],
+   "Numărăm înapoi 6 zile de la duminică: luni.",
+   "🗓️"
+  ],
+  [
+   "Azi este marți. Ce zi a fost acum 2 zile?",
+   "duminică",
+   [
+    "luni",
+    "joi",
+    "sâmbătă"
+   ],
+   "Numărăm înapoi 2 zile de la marți: duminică.",
+   "🗓️"
+  ],
+  [
+   "Azi este sâmbătă. Ce zi a fost acum 3 zile?",
+   "miercuri",
+   [
+    "vineri",
+    "marți",
+    "joi"
+   ],
+   "Numărăm înapoi 3 zile de la sâmbătă: miercuri.",
+   "🗓️"
+  ],
+  [
+   "Azi este vineri. Ce zi a fost acum 4 zile?",
+   "luni",
+   [
+    "duminică",
+    "marți",
+    "miercuri"
+   ],
+   "Numărăm înapoi 4 zile de la vineri: luni.",
+   "🗓️"
+  ],
+  [
+   "Câte săptămâni sunt în 14 zile?",
+   "2",
+   [
+    "3",
+    "1",
+    "7"
+   ],
+   "14 : 7 = 2.",
+   "🗓️"
+  ],
+  [
+   "Câte săptămâni sunt în 21 de zile?",
+   "3",
+   [
+    "14",
+    "4",
+    "2"
+   ],
+   "21 : 7 = 3.",
+   "🗓️"
+  ],
+  [
+   "Câte săptămâni sunt în 28 de zile?",
+   "4",
+   [
+    "5",
+    "3",
+    "21"
+   ],
+   "28 : 7 = 4.",
+   "🗓️"
+  ],
+  [
+   "Câte săptămâni sunt în 35 de zile?",
+   "5",
+   [
+    "28",
+    "4",
+    "6"
+   ],
+   "35 : 7 = 5.",
+   "🗓️"
+  ],
+  [
+   "Câte săptămâni sunt în 42 de zile?",
+   "6",
+   [
+    "35",
+    "5",
+    "7"
+   ],
+   "42 : 7 = 6.",
+   "🗓️"
+  ],
+  [
+   "Câte săptămâni sunt în 49 de zile?",
+   "7",
+   [
+    "8",
+    "6",
+    "42"
+   ],
+   "49 : 7 = 7.",
+   "🗓️"
+  ],
+  [
+   "Câte săptămâni sunt în 56 de zile?",
+   "8",
+   [
+    "9",
+    "49",
+    "7"
+   ],
+   "56 : 7 = 8.",
+   "🗓️"
+  ],
+  [
+   "Câte săptămâni sunt în 63 de zile?",
+   "9",
+   [
+    "8",
+    "56",
+    "10"
+   ],
+   "63 : 7 = 9.",
+   "🗓️"
+  ],
+  [
+   "Suntem în luna februarie. Ce lună va fi peste 5 luni?",
+   "iulie",
+   [
+    "iunie",
+    "august",
+    "septembrie"
+   ],
+   "Numărăm 5 luni înainte de la februarie.",
+   "📅"
+  ],
+  [
+   "Suntem în luna februarie. Ce lună va fi peste 2 luni?",
+   "aprilie",
+   [
+    "martie",
+    "mai",
+    "decembrie"
+   ],
+   "Numărăm 2 luni înainte de la februarie.",
+   "📅"
+  ],
+  [
+   "Suntem în luna februarie. Ce lună va fi peste 4 luni?",
+   "iunie",
+   [
+    "octombrie",
+    "iulie",
+    "mai"
+   ],
+   "Numărăm 4 luni înainte de la februarie.",
+   "📅"
+  ],
+  [
+   "Suntem în luna decembrie. Ce lună va fi peste 2 luni?",
+   "februarie",
+   [
+    "martie",
+    "ianuarie",
+    "octombrie"
+   ],
+   "Numărăm 2 luni înainte de la decembrie.",
+   "📅"
+  ],
+  [
+   "Suntem în luna septembrie. Ce lună va fi peste 4 luni?",
+   "ianuarie",
+   [
+    "mai",
+    "februarie",
+    "decembrie"
+   ],
+   "Numărăm 4 luni înainte de la septembrie.",
+   "📅"
+  ],
+  [
+   "Mihai are 8 ani în 2026. În ce an s-a născut?",
+   "2018",
+   [
+    "2017",
+    "2034",
+    "2019"
+   ],
+   "2026 − 8 = 2018.",
+   "🎂"
+  ],
+  [
+   "Ioana are 10 ani în 2026. În ce an s-a născut?",
+   "2016",
+   [
+    "2015",
+    "2017",
+    "2036"
+   ],
+   "2026 − 10 = 2016.",
+   "🎂"
+  ],
+  [
+   "Andrei are 9 ani în 2026. În ce an s-a născut?",
+   "2017",
+   [
+    "2018",
+    "2035",
+    "2016"
+   ],
+   "2026 − 9 = 2017.",
+   "🎂"
+  ],
+  [
+   "Maria are 9 ani în 2026. În ce an s-a născut?",
+   "2017",
+   [
+    "2018",
+    "2016",
+    "2035"
+   ],
+   "2026 − 9 = 2017.",
+   "🎂"
+  ],
+  [
+   "Luca are 7 ani în 2026. În ce an s-a născut?",
+   "2019",
+   [
+    "2033",
+    "2020",
+    "2018"
+   ],
+   "2026 − 7 = 2019.",
+   "🎂"
+  ],
+  [
+   "Elena are 7 ani în 2026. În ce an s-a născut?",
+   "2019",
+   [
+    "2033",
+    "2020",
+    "2018"
+   ],
+   "2026 − 7 = 2019.",
+   "🎂"
+  ],
+  [
+   "Darius are 7 ani în 2026. În ce an s-a născut?",
+   "2019",
+   [
+    "2018",
+    "2033",
+    "2020"
+   ],
+   "2026 − 7 = 2019.",
+   "🎂"
+  ],
+  [
+   "Sofia are 10 ani în 2026. În ce an s-a născut?",
+   "2016",
+   [
+    "2017",
+    "2015",
+    "2036"
+   ],
+   "2026 − 10 = 2016.",
+   "🎂"
+  ],
+  [
+   "Câți ani au 2 decenii?",
+   "20",
+   [
+    "2",
+    "200",
+    "30"
+   ],
+   "Un deceniu are 10 ani: 2 × 10 = 20.",
+   "⏳"
+  ],
+  [
+   "Câți ani au 3 decenii?",
+   "30",
+   [
+    "40",
+    "300",
+    "3"
+   ],
+   "Un deceniu are 10 ani: 3 × 10 = 30.",
+   "⏳"
+  ],
+  [
+   "Câți ani au 5 decenii?",
+   "50",
+   [
+    "60",
+    "5",
+    "500"
+   ],
+   "Un deceniu are 10 ani: 5 × 10 = 50.",
+   "⏳"
+  ],
+  [
+   "Câți ani au 7 decenii?",
+   "70",
+   [
+    "700",
+    "80",
+    "7"
+   ],
+   "Un deceniu are 10 ani: 7 × 10 = 70.",
+   "⏳"
+  ]
+ ]
+}

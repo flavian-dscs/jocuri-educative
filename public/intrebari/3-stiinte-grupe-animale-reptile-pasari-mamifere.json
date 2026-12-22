@@ -1,0 +1,1811 @@
+{
+ "id": "3-stiinte-grupe-animale-reptile-pasari-mamifere",
+ "titlu": "Grupele de animale (II): reptile, păsări, mamifere",
+ "clasa": 3,
+ "materie": "stiinte",
+ "usor": [
+  [
+   "Ce au numai păsările?",
+   "pene",
+   [
+    "solzi",
+    "blană",
+    "piele umedă"
+   ],
+   "Numai păsările au corpul acoperit cu pene.",
+   "🐦"
+  ],
+  [
+   "Cu ce este acoperit corpul mamiferelor?",
+   "cu păr sau blană",
+   [
+    "cu pene",
+    "cu solzi uscați",
+    "cu piele umedă"
+   ],
+   "Mamiferele au corpul acoperit cu păr sau cu blană.",
+   "🐻"
+  ],
+  [
+   "Cum este pielea reptilelor?",
+   "uscată, cu solzi",
+   [
+    "umedă și goală",
+    "acoperită cu pene",
+    "acoperită cu blană"
+   ],
+   "Reptilele au pielea uscată, cu solzi sau plăci tari.",
+   "🦎"
+  ],
+  [
+   "Care animal este reptilă?",
+   "șopârla",
+   [
+    "broasca",
+    "vrabia",
+    "liliacul"
+   ],
+   "Șopârla are pielea uscată, cu solzi: e reptilă.",
+   "🦎"
+  ],
+  [
+   "Care animal este reptilă?",
+   "șarpele",
+   [
+    "râma",
+    "barza",
+    "delfinul"
+   ],
+   "Șarpele are solzi și se târăște: e reptilă.",
+   "🐍"
+  ],
+  [
+   "Care animal este reptilă?",
+   "țestoasa",
+   [
+    "broasca",
+    "pinguinul",
+    "ursul"
+   ],
+   "Țestoasa are plăci tari pe corp: e reptilă.",
+   "🐢"
+  ],
+  [
+   "Care animal este reptilă?",
+   "crocodilul",
+   [
+    "delfinul",
+    "tritonul",
+    "struțul"
+   ],
+   "Crocodilul are pielea tare, cu plăci: e reptilă.",
+   "🐊"
+  ],
+  [
+   "Care animal este pasăre?",
+   "vrabia",
+   [
+    "liliacul",
+    "șopârla",
+    "veverița"
+   ],
+   "Vrabia are pene și cioc: e pasăre.",
+   "🐦"
+  ],
+  [
+   "Care animal este pasăre?",
+   "barza",
+   [
+    "liliacul",
+    "delfinul",
+    "crocodilul"
+   ],
+   "Barza are pene, cioc și aripi: e pasăre.",
+   "🦢"
+  ],
+  [
+   "Care animal este pasăre?",
+   "pinguinul",
+   [
+    "delfinul",
+    "foca",
+    "broasca"
+   ],
+   "Pinguinul are pene și cioc, deci e pasăre.",
+   "🐧"
+  ],
+  [
+   "Care animal este pasăre?",
+   "struțul",
+   [
+    "calul",
+    "crocodilul",
+    "liliacul"
+   ],
+   "Struțul nu zboară, dar are pene și cioc: e pasăre.",
+   "🦤"
+  ],
+  [
+   "Care animal este mamifer?",
+   "câinele",
+   [
+    "vrabia",
+    "șopârla",
+    "țestoasa"
+   ],
+   "Câinele are blană și își hrănește puii cu lapte.",
+   "🐕"
+  ],
+  [
+   "Care animal este mamifer?",
+   "vaca",
+   [
+    "barza",
+    "șarpele",
+    "crocodilul"
+   ],
+   "Vaca are păr și dă lapte vițelului: e mamifer.",
+   "🐄"
+  ],
+  [
+   "Care animal este mamifer?",
+   "ursul",
+   [
+    "pinguinul",
+    "țestoasa",
+    "struțul"
+   ],
+   "Ursul are blană și își alăptează puii.",
+   "🐻"
+  ],
+  [
+   "Cu ce își hrănesc mamiferele puii mici?",
+   "cu lapte",
+   [
+    "cu semințe",
+    "cu insecte",
+    "cu viermi"
+   ],
+   "Mama își hrănește puii la început cu lapte.",
+   "🍼"
+  ],
+  [
+   "Câte picioare are o pasăre?",
+   "două",
+   [
+    "patru",
+    "șase",
+    "opt"
+   ],
+   "Păsările au două picioare și două aripi.",
+   "🐦"
+  ],
+  [
+   "Câte aripi are o pasăre?",
+   "două",
+   [
+    "patru",
+    "una",
+    "șase"
+   ],
+   "Păsările au două aripi.",
+   "🐦"
+  ],
+  [
+   "Ce are pasărea în loc de gură cu dinți?",
+   "cioc",
+   [
+    "trompă",
+    "antene",
+    "colți"
+   ],
+   "Păsările au cioc fără dinți.",
+   "🐤"
+  ],
+  [
+   "Unde depun reptilele ouăle?",
+   "pe uscat",
+   [
+    "în apă",
+    "în nori",
+    "în copaci"
+   ],
+   "Reptilele depun ouă cu coajă pe uscat.",
+   "🥚"
+  ],
+  [
+   "Ce înseamnă că pasărea clocește?",
+   "ține ouăle la căldură",
+   [
+    "aruncă ouăle din cuib",
+    "face un cuib nou",
+    "zboară după hrană"
+   ],
+   "A cloci înseamnă a ține ouăle la căldură cu corpul.",
+   "🐣"
+  ],
+  [
+   "Cum sunt oasele păsărilor?",
+   "ușoare",
+   [
+    "foarte grele",
+    "moi ca gelatina",
+    "din solzi"
+   ],
+   "Oasele păsărilor sunt ușoare, goale pe dinăuntru.",
+   "🦴"
+  ],
+  [
+   "De ce stă șopârla la soare dimineața?",
+   "ca să se încălzească",
+   [
+    "ca să-și ude pielea",
+    "ca să clocească",
+    "ca să bea apă"
+   ],
+   "Reptilele nu își fac singure căldura.",
+   "☀️"
+  ],
+  [
+   "În ce grupă este delfinul?",
+   "mamifere",
+   [
+    "pești",
+    "amfibieni",
+    "reptile"
+   ],
+   "Delfinul respiră cu plămâni și își alăptează puii.",
+   "🐬"
+  ],
+  [
+   "În ce grupă este liliacul?",
+   "mamifere",
+   [
+    "păsări",
+    "insecte",
+    "reptile"
+   ],
+   "Liliacul zboară, dar are blană: e mamifer.",
+   "🦇"
+  ],
+  [
+   "În ce grupă este omul?",
+   "mamifere",
+   [
+    "reptile",
+    "păsări",
+    "amfibieni"
+   ],
+   "Omul are păr și își hrănește bebelușii cu lapte.",
+   "🧒"
+  ],
+  [
+   "În ce grupă este balena?",
+   "mamifere",
+   [
+    "pești",
+    "reptile",
+    "amfibieni"
+   ],
+   "Balena respiră cu plămâni și își alăptează puiul.",
+   "🐋"
+  ],
+  [
+   "Care pasăre nu zboară, dar aleargă foarte repede?",
+   "struțul",
+   [
+    "vrabia",
+    "barza",
+    "rândunica"
+   ],
+   "Struțul aleargă repede, dar nu zboară.",
+   "🦤"
+  ],
+  [
+   "Care pasăre înoată folosindu-și aripile ca pe vâsle?",
+   "pinguinul",
+   [
+    "vrabia",
+    "barza",
+    "struțul"
+   ],
+   "Pinguinul înoată cu aripile, ca niște vâsle.",
+   "🐧"
+  ],
+  [
+   "Numele „mamifere” vine de la...",
+   "mama care alăptează",
+   [
+    "blana groasă a mamei",
+    "mersul pe patru picioare",
+    "puii foarte mulți"
+   ],
+   "„Mamifer” vine de la mama care alăptează puiul.",
+   "🍼"
+  ],
+  [
+   "Toate păsările zboară.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Struțul și pinguinul nu zboară, dar sunt păsări.",
+   "🐧"
+  ],
+  [
+   "Liliacul are pene.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Liliacul are blană: e mamifer.",
+   "🦇"
+  ],
+  [
+   "Reptilele au pielea uscată.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Pielea reptilelor e uscată, cu solzi sau plăci.",
+   "🦎"
+  ],
+  [
+   "Cele mai multe mamifere nasc pui vii.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Mamiferele nasc pui vii și îi hrănesc cu lapte.",
+   "🐄"
+  ],
+  [
+   "Ce face șopârla iarna?",
+   "se ascunde și amorțește",
+   [
+    "zboară spre sud",
+    "își face blană",
+    "stă la soare toată ziua"
+   ],
+   "Iarna reptilele se ascund și amorțesc.",
+   "❄️"
+  ],
+  [
+   "Cum este ciocul vrabiei?",
+   "scurt",
+   [
+    "foarte lung",
+    "lat ca o lingură",
+    "încovoiat"
+   ],
+   "Vrabia are cioc scurt, pentru semințe.",
+   "🐦"
+  ],
+  [
+   "Cum este ciocul berzei?",
+   "lung",
+   [
+    "scurt",
+    "rotund",
+    "moale"
+   ],
+   "Barza are cioc lung, pentru broaște și pești.",
+   "🦢"
+  ],
+  [
+   "Ce mănâncă vrabia cu ciocul ei scurt?",
+   "semințe",
+   [
+    "pești",
+    "broaște",
+    "frunze mari"
+   ],
+   "Ciocul scurt al vrabiei e bun pentru semințe.",
+   "🌾"
+  ],
+  [
+   "Ce prinde barza cu ciocul ei lung?",
+   "broaște și pești",
+   [
+    "semințe mici",
+    "nuci tari",
+    "frunze uscate"
+   ],
+   "Ciocul lung al berzei prinde broaște și pești.",
+   "🐸"
+  ],
+  [
+   "Ce are țestoasa pe spate?",
+   "o carapace tare",
+   [
+    "pene moi",
+    "blană deasă",
+    "piele umedă"
+   ],
+   "Țestoasa are plăci tari, o carapace, pe corp.",
+   "🐢"
+  ],
+  [
+   "Cu ce este acoperit corpul șarpelui?",
+   "cu solzi",
+   [
+    "cu pene",
+    "cu blană",
+    "cu piele umedă"
+   ],
+   "Șarpele e reptilă și are corpul acoperit cu solzi.",
+   "🐍"
+  ],
+  [
+   "Ce grupă are animale cu pene și cioc?",
+   "păsările",
+   [
+    "mamiferele",
+    "reptilele",
+    "peștii"
+   ],
+   "Pene și cioc au numai păsările.",
+   "🐦"
+  ],
+  [
+   "Ce grupă are animale cu blană care dau lapte puilor?",
+   "mamiferele",
+   [
+    "păsările",
+    "reptilele",
+    "amfibienii"
+   ],
+   "Mamiferele au blană și își alăptează puii.",
+   "🐄"
+  ],
+  [
+   "Ce grupă are animale cu pielea uscată și solzi?",
+   "reptilele",
+   [
+    "păsările",
+    "mamiferele",
+    "amfibienii"
+   ],
+   "Reptilele au pielea uscată, cu solzi.",
+   "🦎"
+  ],
+  [
+   "Cum se mișcă șarpele?",
+   "se târăște",
+   [
+    "zboară",
+    "sare pe două picioare",
+    "înoată cu aripi"
+   ],
+   "Șarpele nu are picioare: se târăște.",
+   "🐍"
+  ],
+  [
+   "Din ce ies puii de pasăre?",
+   "din ouă",
+   [
+    "din icre",
+    "din mormoloci",
+    "din semințe"
+   ],
+   "Păsările fac ouă cu coajă tare și le clocesc.",
+   "🐣"
+  ],
+  [
+   "Cum este coaja ouălor de pasăre?",
+   "tare",
+   [
+    "moale ca gelatina",
+    "lipicioasă",
+    "transparentă"
+   ],
+   "Ouăle păsărilor au coaja tare.",
+   "🥚"
+  ],
+  [
+   "Pisica își hrănește puii cu lapte.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Pisica e mamifer și își alăptează puii.",
+   "🐈"
+  ],
+  [
+   "Câte grupe de animale sunt în tabelul lui Labo?",
+   "șase",
+   [
+    "trei",
+    "patru",
+    "opt"
+   ],
+   "Insecte, pești, amfibieni, reptile, păsări și mamifere: șase grupe.",
+   "📋"
+  ],
+  [
+   "Ce animal este mamifer și zboară?",
+   "liliacul",
+   [
+    "vrabia",
+    "barza",
+    "pinguinul"
+   ],
+   "Liliacul zboară, dar are blană: e mamifer.",
+   "🦇"
+  ],
+  [
+   "Ce animal este mamifer și trăiește în mare?",
+   "delfinul",
+   [
+    "hamsia",
+    "calcanul",
+    "crapul"
+   ],
+   "Delfinul trăiește în mare, dar e mamifer.",
+   "🐬"
+  ],
+  [
+   "Prin ce respiră delfinul?",
+   "prin plămâni",
+   [
+    "prin branhii",
+    "prin piele",
+    "prin solzi"
+   ],
+   "Delfinul respiră cu plămâni și iese după aer.",
+   "🐬"
+  ],
+  [
+   "Cum sunt picioarele șopârlei?",
+   "sunt scurte, pe lateral",
+   [
+    "sunt lungi, sub corp",
+    "sunt aripi",
+    "lipsesc"
+   ],
+   "Reptilele au picioare scurte, așezate lateral.",
+   "🦎"
+  ],
+  [
+   "Care animal are pene, dar nu zboară?",
+   "struțul",
+   [
+    "liliacul",
+    "vrabia",
+    "rândunica"
+   ],
+   "Struțul are pene, dar nu zboară.",
+   "🦤"
+  ],
+  [
+   "Găina este...",
+   "o pasăre",
+   [
+    "un mamifer",
+    "o reptilă",
+    "un amfibian"
+   ],
+   "Găina are pene, cioc și face ouă: e pasăre.",
+   "🐔"
+  ],
+  [
+   "Calul este...",
+   "un mamifer",
+   [
+    "o pasăre",
+    "o reptilă",
+    "un pește"
+   ],
+   "Calul are păr și își alăptează mânzul.",
+   "🐴"
+  ]
+ ],
+ "normal": [
+  [
+   "Ce semn arată sigur că un animal este pasăre?",
+   "are pene",
+   [
+    "zboară",
+    "face ouă",
+    "are două picioare"
+   ],
+   "Numai păsările au pene; și liliacul zboară.",
+   "🪶"
+  ],
+  [
+   "Ce semn arată că un animal este mamifer?",
+   "își alăptează puii",
+   [
+    "trăiește pe uscat",
+    "are patru picioare",
+    "face cuib"
+   ],
+   "Mamiferele își hrănesc puii cu lapte.",
+   "🍼"
+  ],
+  [
+   "Un animal are pielea uscată, cu solzi, și depune ouă pe uscat. Ce este?",
+   "reptilă",
+   [
+    "amfibian",
+    "pasăre",
+    "mamifer"
+   ],
+   "Pielea uscată cu solzi e a reptilelor.",
+   "🦎"
+  ],
+  [
+   "Un animal zboară noaptea, are blană și își hrănește puii cu lapte. Ce este?",
+   "liliacul",
+   [
+    "bufnița",
+    "fluturele",
+    "vrabia"
+   ],
+   "Liliacul zboară, dar e mamifer.",
+   "🦇"
+  ],
+  [
+   "Un animal trăiește în mare, respiră cu plămâni și își alăptează puiul. Ce este?",
+   "un mamifer",
+   [
+    "un pește",
+    "o reptilă",
+    "un amfibian"
+   ],
+   "Delfinul și balena sunt mamifere.",
+   "🐋"
+  ],
+  [
+   "Un animal are cioc, pene și nu zboară, dar înoată. Ce este?",
+   "pinguinul",
+   [
+    "delfinul",
+    "foca",
+    "vidra"
+   ],
+   "Pinguinul e pasăre care înoată cu aripile.",
+   "🐧"
+  ],
+  [
+   "Ce animal NU se potrivește: șopârla, șarpele, țestoasa, broasca?",
+   "broasca",
+   [
+    "șopârla",
+    "șarpele",
+    "țestoasa"
+   ],
+   "Broasca e amfibian; celelalte sunt reptile.",
+   "🐸"
+  ],
+  [
+   "Ce animal NU se potrivește: vrabia, barza, liliacul, struțul?",
+   "liliacul",
+   [
+    "vrabia",
+    "barza",
+    "struțul"
+   ],
+   "Liliacul e mamifer; celelalte sunt păsări.",
+   "🦇"
+  ],
+  [
+   "Ce animal NU se potrivește: câinele, vaca, delfinul, crocodilul?",
+   "crocodilul",
+   [
+    "câinele",
+    "vaca",
+    "delfinul"
+   ],
+   "Crocodilul e reptilă; celelalte sunt mamifere.",
+   "🐊"
+  ],
+  [
+   "Ce animal NU se potrivește: pinguinul, struțul, barza, balena?",
+   "balena",
+   [
+    "pinguinul",
+    "struțul",
+    "barza"
+   ],
+   "Balena e mamifer; celelalte sunt păsări.",
+   "🐋"
+  ],
+  [
+   "De ce iarna reptilele se ascund și amorțesc?",
+   "corpul lor nu face căldură",
+   [
+    "le cad toți solzii",
+    "nu găsesc apă de băut",
+    "le e frică de păsări"
+   ],
+   "Reptilele nu își fac singure căldura, deci iarna amorțesc.",
+   "❄️"
+  ],
+  [
+   "De ce au păsările oasele goale pe dinăuntru?",
+   "ca să zboare mai ușor",
+   [
+    "ca să alerge repede",
+    "ca să înoate mai bine",
+    "ca să facă ouă tari"
+   ],
+   "Oasele ușoare ajută păsările să zboare.",
+   "🦴"
+  ],
+  [
+   "Prin ce se deosebesc ouăle reptilelor de ale amfibienilor?",
+   "au coajă, depuse pe uscat",
+   [
+    "sunt depuse în apă",
+    "sunt mai mici, fără coajă",
+    "sunt clocite de mamă"
+   ],
+   "Reptilele depun ouă cu coajă pe uscat, amfibienii în apă.",
+   "🥚"
+  ],
+  [
+   "Ce arată forma ciocului unei păsări?",
+   "ce mănâncă pasărea",
+   [
+    "cât de veche e pasărea",
+    "unde doarme pasărea",
+    "câte ouă face"
+   ],
+   "Ciocul arată hrana: scurt pentru semințe, lung pentru pești.",
+   "🐦"
+  ],
+  [
+   "De unde vine numele „mamifer”?",
+   "de la mama care alăptează",
+   [
+    "de la blana deasă",
+    "de la pui mulți",
+    "de la mersul pe patru picioare"
+   ],
+   "Mamiferele își hrănesc puii cu lapte de la mamă.",
+   "🍼"
+  ],
+  [
+   "De ce nu este delfinul pește?",
+   "respiră cu plămâni",
+   [
+    "nu are coadă",
+    "trăiește în râu",
+    "are pene"
+   ],
+   "Delfinul respiră cu plămâni și își alăptează puii.",
+   "🐬"
+  ],
+  [
+   "De ce nu este liliacul pasăre?",
+   "nu are pene",
+   [
+    "nu are aripi",
+    "nu zboară",
+    "nu are picioare"
+   ],
+   "Liliacul are blană, nu pene: e mamifer.",
+   "🦇"
+  ],
+  [
+   "De ce este pinguinul pasăre, deși nu zboară?",
+   "are pene și cioc",
+   [
+    "trăiește la frig",
+    "înoată foarte bine",
+    "mănâncă pești"
+   ],
+   "Penele și ciocul arată că e pasăre.",
+   "🐧"
+  ],
+  [
+   "De ce este struțul pasăre, deși nu zboară?",
+   "are pene și cioc",
+   [
+    "aleargă repede",
+    "are gât lung",
+    "e foarte mare"
+   ],
+   "Orice animal cu pene este pasăre.",
+   "🦤"
+  ],
+  [
+   "Ce face pasărea cu ouăle după ce le depune?",
+   "le clocește",
+   [
+    "le îngroapă în apă",
+    "le lasă la soare",
+    "le acoperă cu solzi"
+   ],
+   "Pasărea ține ouăle la căldură până ies puii.",
+   "🐣"
+  ],
+  [
+   "Completează: Păsările au cioc fără ___.",
+   "dinți",
+   [
+    "pene",
+    "aripi",
+    "oase"
+   ],
+   "Ciocul păsărilor nu are dinți.",
+   "🐤"
+  ],
+  [
+   "Completează: Reptilele depun ouă cu ___ pe uscat.",
+   "coajă",
+   [
+    "solzi",
+    "pene",
+    "branhii"
+   ],
+   "Ouăle reptilelor au coajă.",
+   "🥚"
+  ],
+  [
+   "Completează: Mamiferele au corpul acoperit cu păr sau ___.",
+   "blană",
+   [
+    "pene",
+    "solzi",
+    "plăci"
+   ],
+   "Păr sau blană: semnul mamiferelor.",
+   "🐻"
+  ],
+  [
+   "Completează: Puii mamiferelor sunt hrăniți la început cu ___.",
+   "lapte",
+   [
+    "semințe",
+    "viermi",
+    "miere"
+   ],
+   "Mama își alăptează puii.",
+   "🍼"
+  ],
+  [
+   "Completează: Pinguinul își folosește aripile ca pe niște ___.",
+   "vâsle",
+   [
+    "pânze",
+    "umbrele",
+    "lopeți de zăpadă"
+   ],
+   "Pinguinul înoată cu aripile, ca niște vâsle.",
+   "🐧"
+  ],
+  [
+   "Care pereche conține două reptile?",
+   "șarpele și țestoasa",
+   [
+    "șopârla și broasca",
+    "crocodilul și delfinul",
+    "țestoasa și tritonul"
+   ],
+   "Șarpele și țestoasa au pielea uscată, cu solzi sau plăci.",
+   "🐍"
+  ],
+  [
+   "Care pereche conține două mamifere?",
+   "liliacul și balena",
+   [
+    "vrabia și liliacul",
+    "balena și știuca",
+    "delfinul și crapul"
+   ],
+   "Liliacul și balena își alăptează puii.",
+   "🐋"
+  ],
+  [
+   "Care pereche conține două păsări?",
+   "struțul și pinguinul",
+   [
+    "liliacul și barza",
+    "struțul și calul",
+    "pinguinul și foca"
+   ],
+   "Struțul și pinguinul au pene.",
+   "🐧"
+  ],
+  [
+   "Care pereche este greșită?",
+   "liliacul – pasăre",
+   [
+    "delfinul – mamifer",
+    "barza – pasăre",
+    "șarpele – reptilă"
+   ],
+   "Liliacul e mamifer.",
+   "❌"
+  ],
+  [
+   "Care pereche este greșită?",
+   "crocodilul – amfibian",
+   [
+    "țestoasa – reptilă",
+    "vaca – mamifer",
+    "struțul – pasăre"
+   ],
+   "Crocodilul e reptilă.",
+   "❌"
+  ],
+  [
+   "Care afirmație este adevărată?",
+   "păsările au două picioare",
+   [
+    "păsările au patru picioare",
+    "reptilele au pene",
+    "mamiferele fac icre"
+   ],
+   "Păsările au două picioare și două aripi.",
+   "✅"
+  ],
+  [
+   "Care afirmație este greșită?",
+   "toate păsările zboară",
+   [
+    "toate păsările au pene",
+    "păsările au cioc",
+    "păsările fac ouă"
+   ],
+   "Struțul și pinguinul nu zboară.",
+   "❌"
+  ],
+  [
+   "Delfinul respiră prin branhii.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Delfinul respiră cu plămâni.",
+   "🐬"
+  ],
+  [
+   "Șopârla își face singură căldura corpului.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Reptilele se încălzesc la soare.",
+   "🦎"
+  ],
+  [
+   "Țestoasa este reptilă.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Țestoasa are plăci tari și depune ouă pe uscat.",
+   "🐢"
+  ],
+  [
+   "Ce asemănare au reptilele și păsările?",
+   "fac ouă cu coajă",
+   [
+    "au pene",
+    "au blană",
+    "dau lapte puilor"
+   ],
+   "Și reptilele, și păsările fac ouă cu coajă.",
+   "🥚"
+  ],
+  [
+   "Ce asemănare au liliacul și vaca?",
+   "sunt mamifere",
+   [
+    "au pene",
+    "fac ouă",
+    "au solzi"
+   ],
+   "Amândoi au blană și își alăptează puii.",
+   "🐄"
+  ],
+  [
+   "Ce asemănare au delfinul și omul?",
+   "respiră cu plămâni",
+   [
+    "trăiesc în apă",
+    "au solzi",
+    "fac ouă"
+   ],
+   "Amândoi sunt mamifere și respiră cu plămâni.",
+   "🧒"
+  ],
+  [
+   "Ce deosebire este între șopârlă și salamandră?",
+   "șopârla are pielea uscată",
+   [
+    "salamandra are solzi",
+    "șopârla are pielea umedă",
+    "salamandra are pene"
+   ],
+   "Șopârla e reptilă (piele uscată), salamandra e amfibian (piele umedă).",
+   "🦎"
+  ],
+  [
+   "Ce deosebire este între rândunică și liliac?",
+   "rândunica are pene",
+   [
+    "liliacul are pene",
+    "rândunica are blană",
+    "liliacul face ouă"
+   ],
+   "Rândunica e pasăre (pene), liliacul e mamifer (blană).",
+   "🐦"
+  ],
+  [
+   "Barza are ciocul lung. Ce prinde ea în baltă?",
+   "broaște și pești",
+   [
+    "semințe și grăunțe",
+    "nuci și alune",
+    "frunze și flori"
+   ],
+   "Ciocul lung ajută barza să prindă broaște și pești.",
+   "🦢"
+  ],
+  [
+   "Ce pasăre are cioc potrivit pentru semințe?",
+   "vrabia",
+   [
+    "barza",
+    "pinguinul",
+    "struțul"
+   ],
+   "Vrabia are cioc scurt, potrivit pentru semințe.",
+   "🌾"
+  ],
+  [
+   "În ce grupă sunt câinele, pisica și oaia?",
+   "mamifere",
+   [
+    "păsări",
+    "reptile",
+    "amfibieni"
+   ],
+   "Toate au blană și își alăptează puii.",
+   "🐑"
+  ],
+  [
+   "În ce grupă sunt găina, rața și gâsca?",
+   "păsări",
+   [
+    "mamifere",
+    "reptile",
+    "amfibieni"
+   ],
+   "Toate au pene, cioc și fac ouă.",
+   "🐔"
+  ],
+  [
+   "În ce grupă sunt șarpele, șopârla și crocodilul?",
+   "reptile",
+   [
+    "amfibieni",
+    "mamifere",
+    "pești"
+   ],
+   "Toate au pielea uscată, cu solzi.",
+   "🐊"
+  ],
+  [
+   "Ce animal din ogradă face ouă și le clocește?",
+   "găina",
+   [
+    "vaca",
+    "oaia",
+    "capra"
+   ],
+   "Găina e pasăre: face ouă și le clocește.",
+   "🐔"
+  ],
+  [
+   "Ce animal din ogradă își hrănește puii cu lapte?",
+   "capra",
+   [
+    "găina",
+    "rața",
+    "gâsca"
+   ],
+   "Capra e mamifer: își alăptează iezii.",
+   "🐐"
+  ],
+  [
+   "Unde își caută șopârla căldură dimineața?",
+   "la soare",
+   [
+    "în apă rece",
+    "la umbră",
+    "sub zăpadă"
+   ],
+   "Șopârla se încălzește la soare.",
+   "☀️"
+  ],
+  [
+   "Cum sunt așezate picioarele crocodilului?",
+   "lateral, scurte",
+   [
+    "sub corp, lungi",
+    "pe spate",
+    "ca aripile"
+   ],
+   "Reptilele au picioare scurte, așezate lateral.",
+   "🐊"
+  ],
+  [
+   "Câte picioare au împreună 3 găini?",
+   "6",
+   [
+    "3",
+    "9",
+    "12"
+   ],
+   "Fiecare pasăre are 2 picioare: 2 + 2 + 2 = 6.",
+   "🐔"
+  ],
+  [
+   "Câte aripi au împreună 4 vrăbii?",
+   "8",
+   [
+    "4",
+    "6",
+    "12"
+   ],
+   "Fiecare pasăre are 2 aripi: 4 × 2 = 8.",
+   "🐦"
+  ],
+  [
+   "Câte picioare au împreună o găină și o vacă?",
+   "6",
+   [
+    "4",
+    "8",
+    "5"
+   ],
+   "Găina are 2, vaca are 4: 2 + 4 = 6.",
+   "🐄"
+  ],
+  [
+   "Ce mamifer zboară?",
+   "liliacul",
+   [
+    "vrabia",
+    "barza",
+    "fluturele"
+   ],
+   "Liliacul e singurul mamifer din listă care zboară.",
+   "🦇"
+  ],
+  [
+   "Ce mamifer trăiește în ocean și e foarte mare?",
+   "balena",
+   [
+    "rechinul",
+    "crocodilul",
+    "pinguinul"
+   ],
+   "Balena e mamifer: respiră cu plămâni și alăptează.",
+   "🐋"
+  ],
+  [
+   "Ce animal NU face ouă?",
+   "vaca",
+   [
+    "găina",
+    "șopârla",
+    "țestoasa"
+   ],
+   "Vaca e mamifer și naște viței vii.",
+   "🐄"
+  ],
+  [
+   "Ce animal clocește ouăle?",
+   "rața",
+   [
+    "șopârla",
+    "crocodilul",
+    "șarpele"
+   ],
+   "Păsările, ca rața, își clocesc ouăle.",
+   "🦆"
+  ]
+ ],
+ "greu": [
+  [
+   "Mihai găsește un animal cu blană care zboară noaptea. El spune că e pasăre. Are dreptate?",
+   "nu, e un mamifer",
+   [
+    "da, zboară deci e pasăre",
+    "da, e o bufniță",
+    "nu, e o insectă"
+   ],
+   "Liliacul are blană și își alăptează puii: e mamifer.",
+   "🦇"
+  ],
+  [
+   "Ioana spune: „Delfinul e pește, că trăiește în mare.” Ce îi răspunzi?",
+   "e mamifer, are plămâni",
+   [
+    "are dreptate, e pește",
+    "e amfibian, ca broasca",
+    "e reptilă, ca țestoasa"
+   ],
+   "Delfinul respiră cu plămâni și își alăptează puii.",
+   "🐬"
+  ],
+  [
+   "De ce se încălzește șopârla la soare, iar pisica nu are nevoie de asta?",
+   "pisica își face singură căldura",
+   [
+    "pisica are pene calde",
+    "șopârla are blană",
+    "șopârla e mamifer"
+   ],
+   "Mamiferele își fac căldura; reptilele o iau de la soare.",
+   "☀️"
+  ],
+  [
+   "Un animal are ouă cu coajă, pielea uscată cu plăci și se mișcă încet. Ce este?",
+   "țestoasa",
+   [
+    "broasca",
+    "găina",
+    "ariciul"
+   ],
+   "Plăcile tari și ouăle cu coajă: țestoasa, o reptilă.",
+   "🐢"
+  ],
+  [
+   "Un animal are ouă cu coajă tare, două picioare și cioc. Ce este?",
+   "o pasăre",
+   [
+    "o reptilă",
+    "un mamifer",
+    "un amfibian"
+   ],
+   "Ciocul și două picioare: pasăre.",
+   "🐣"
+  ],
+  [
+   "Ce animal stă activ și iarna, fiindcă își face singur căldura?",
+   "vulpea",
+   [
+    "șopârla",
+    "vipera",
+    "țestoasa"
+   ],
+   "Vulpea e mamifer; reptilele amorțesc iarna.",
+   "🦊"
+  ],
+  [
+   "Care dintre semne NU ajută la recunoașterea unei păsări?",
+   "zborul",
+   [
+    "penele",
+    "ciocul fără dinți",
+    "ouăle clocite"
+   ],
+   "Și liliacul, și fluturele zboară; zborul nu e un semn sigur.",
+   "🪶"
+  ],
+  [
+   "Care semn NU ajută la recunoașterea unui mamifer?",
+   "traiul în apă",
+   [
+    "blana",
+    "alăptarea puilor",
+    "nașterea puilor vii"
+   ],
+   "Și peștii trăiesc în apă; nu e un semn al mamiferelor.",
+   "🔎"
+  ],
+  [
+   "De ce nu poate barza să mănânce semințe mărunte cu ușurință?",
+   "are ciocul lung",
+   [
+    "are oasele ușoare",
+    "are pene albe",
+    "are două picioare"
+   ],
+   "Ciocul lung e potrivit pentru broaște și pești.",
+   "🦢"
+  ],
+  [
+   "O pasăre are ciocul scurt și gros. Ce mănâncă probabil?",
+   "semințe",
+   [
+    "pești",
+    "broaște",
+    "șoareci mari"
+   ],
+   "Ciocul scurt e bun pentru semințe, ca la vrabie.",
+   "🌾"
+  ],
+  [
+   "O pasăre are ciocul lung și stă prin bălți. Ce mănâncă probabil?",
+   "broaște și pești",
+   [
+    "semințe de floarea-soarelui",
+    "nuci și alune",
+    "muguri de copac"
+   ],
+   "Ciocul lung e bun pentru prins în apă.",
+   "🐸"
+  ],
+  [
+   "Ce s-ar întâmpla dacă ouăle unei păsări nu ar fi clocite?",
+   "puii nu s-ar dezvolta",
+   [
+    "ar ieși pui mai repede",
+    "ar deveni ouă de șarpe",
+    "ar ieși mormoloci"
+   ],
+   "Ouăle au nevoie de căldură ca puii să crească.",
+   "🥚"
+  ],
+  [
+   "Câte picioare au împreună 2 găini și 2 câini?",
+   "12",
+   [
+    "8",
+    "10",
+    "16"
+   ],
+   "2 + 2 + 4 + 4 = 12.",
+   "🐔"
+  ],
+  [
+   "Câte picioare au împreună 5 berze?",
+   "10",
+   [
+    "5",
+    "15",
+    "20"
+   ],
+   "5 × 2 = 10.",
+   "🦢"
+  ],
+  [
+   "În curte sunt 3 găini și o pisică. Câte picioare sunt în total?",
+   "10",
+   [
+    "8",
+    "12",
+    "16"
+   ],
+   "3 × 2 + 4 = 10.",
+   "🐈"
+  ],
+  [
+   "În curte sunt păsări cu 8 picioare în total. Câte păsări sunt?",
+   "4",
+   [
+    "2",
+    "8",
+    "6"
+   ],
+   "Fiecare pasăre are 2 picioare: 8 : 2 = 4.",
+   "🐔"
+  ],
+  [
+   "Într-un tabel scrie: „pene – păsări; solzi uscați – ?”. Ce completezi?",
+   "reptile",
+   [
+    "amfibieni",
+    "mamifere",
+    "pești"
+   ],
+   "Pielea uscată cu solzi e semnul reptilelor.",
+   "📋"
+  ],
+  [
+   "Într-un tabel scrie: „blană și lapte – ?”. Ce completezi?",
+   "mamifere",
+   [
+    "păsări",
+    "reptile",
+    "amfibieni"
+   ],
+   "Blana și laptele pentru pui: mamifere.",
+   "📋"
+  ],
+  [
+   "Ce grupă are animale care își fac singure căldura și au pene?",
+   "păsările",
+   [
+    "reptilele",
+    "mamiferele",
+    "amfibienii"
+   ],
+   "Pene au numai păsările.",
+   "🐦"
+  ],
+  [
+   "Care afirmație este adevărată?",
+   "liliacul are blană",
+   [
+    "liliacul are pene",
+    "liliacul face ouă",
+    "liliacul e insectă"
+   ],
+   "Liliacul e mamifer, cu blană.",
+   "✅"
+  ],
+  [
+   "Care afirmație este adevărată?",
+   "balena își alăptează puiul",
+   [
+    "balena respiră prin branhii",
+    "balena e pește mare",
+    "balena depune icre"
+   ],
+   "Balena e mamifer.",
+   "✅"
+  ],
+  [
+   "Care afirmație este greșită?",
+   "crocodilul are pene",
+   [
+    "crocodilul e reptilă",
+    "crocodilul face ouă",
+    "crocodilul are solzi"
+   ],
+   "Pene au numai păsările.",
+   "❌"
+  ],
+  [
+   "Care afirmație este greșită?",
+   "reptilele depun ouăle în apă",
+   [
+    "reptilele au pielea uscată",
+    "șarpele e reptilă",
+    "țestoasa e reptilă"
+   ],
+   "Reptilele depun ouă cu coajă pe uscat.",
+   "❌"
+  ],
+  [
+   "Care pereche are un animal din fiecare grupă: reptilă și mamifer?",
+   "șarpele și ursul",
+   [
+    "barza și ursul",
+    "șopârla și vrabia",
+    "broasca și vaca"
+   ],
+   "Șarpele e reptilă, ursul e mamifer.",
+   "🐍"
+  ],
+  [
+   "Care pereche are o pasăre și un mamifer care zboară?",
+   "barza și liliacul",
+   [
+    "barza și vrabia",
+    "liliacul și fluturele",
+    "struțul și liliacul"
+   ],
+   "Barza e pasăre, liliacul e mamifer zburător.",
+   "🦇"
+  ],
+  [
+   "Ce animal e intrusul după grupă: pinguin, struț, liliac, rață?",
+   "liliacul",
+   [
+    "pinguinul",
+    "struțul",
+    "rața"
+   ],
+   "Liliacul e mamifer, ceilalți sunt păsări.",
+   "🦇"
+  ],
+  [
+   "Ce animal e intrusul după grupă: delfin, balenă, vacă, crocodil?",
+   "crocodilul",
+   [
+    "delfinul",
+    "balena",
+    "vaca"
+   ],
+   "Crocodilul e reptilă, ceilalți sunt mamifere.",
+   "🐊"
+  ],
+  [
+   "Ce animal e intrusul după grupă: șarpe, țestoasă, salamandră, șopârlă?",
+   "salamandra",
+   [
+    "șarpele",
+    "țestoasa",
+    "șopârla"
+   ],
+   "Salamandra e amfibian, celelalte sunt reptile.",
+   "🦎"
+  ],
+  [
+   "Cum deosebești o șopârlă de o salamandră care seamănă?",
+   "după piele",
+   [
+    "după culoare",
+    "după coadă",
+    "după mărime"
+   ],
+   "Șopârla are pielea uscată cu solzi, salamandra o are umedă.",
+   "🦎"
+  ],
+  [
+   "Un animal trăiește în apă, are pielea netedă, iese după aer și își alăptează puiul. Ce grupă?",
+   "mamifere",
+   [
+    "pești",
+    "amfibieni",
+    "reptile"
+   ],
+   "Plămânii și laptele arată că e mamifer.",
+   "🐬"
+  ],
+  [
+   "De ce sunt pinguinul și delfinul în grupe diferite, deși amândoi înoată?",
+   "unul are pene, altul blană",
+   [
+    "unul e mai mare",
+    "unul înoată mai repede",
+    "unul trăiește la frig"
+   ],
+   "Pinguinul e pasăre, delfinul e mamifer.",
+   "🐧"
+  ],
+  [
+   "Care grupă are cele mai multe animale domestice care dau lapte?",
+   "mamiferele",
+   [
+    "păsările",
+    "reptilele",
+    "amfibienii"
+   ],
+   "Vaca, capra și oaia sunt mamifere.",
+   "🐄"
+  ],
+  [
+   "De ce ouăle reptilelor pot sta pe uscat, iar cele de broască nu?",
+   "au coajă care le apără",
+   [
+    "sunt mai mari",
+    "sunt mai colorate",
+    "sunt clocite de mamă"
+   ],
+   "Coaja apără oul reptilei; ouăle broaștei au nevoie de apă.",
+   "🥚"
+  ],
+  [
+   "Ce i-ar fi greu unei păsări cu oase grele?",
+   "să zboare",
+   [
+    "să mănânce",
+    "să doarmă",
+    "să facă ouă"
+   ],
+   "Oasele ușoare ajută la zbor.",
+   "🦴"
+  ],
+  [
+   "Care animal NU depune ouă?",
+   "balena",
+   [
+    "struțul",
+    "crocodilul",
+    "șarpele"
+   ],
+   "Balena e mamifer și naște pui vii.",
+   "🐋"
+  ],
+  [
+   "Care animal depune ouă cu coajă tare și nu zboară?",
+   "struțul",
+   [
+    "liliacul",
+    "vaca",
+    "delfinul"
+   ],
+   "Struțul e pasăre care nu zboară, dar face ouă.",
+   "🦤"
+  ],
+  [
+   "Ce grupă e potrivită pentru un animal cu solzi uscați și picioare scurte, lateral?",
+   "reptile",
+   [
+    "pești",
+    "amfibieni",
+    "păsări"
+   ],
+   "Solzii uscați și picioarele laterale: reptile.",
+   "🦎"
+  ],
+  [
+   "Ce se întâmplă iarna cu reptilele din țara noastră?",
+   "se ascund și amorțesc",
+   [
+    "pleacă în țările calde",
+    "își schimbă solzii în blană",
+    "cântă pe crengi"
+   ],
+   "Reptilele nu își fac căldura, deci amorțesc iarna.",
+   "❄️"
+  ],
+  [
+   "Ce grupă de animale nu are nevoie să stea la soare ca să se încălzească?",
+   "mamiferele",
+   [
+    "reptilele",
+    "șopârlele",
+    "țestoasele"
+   ],
+   "Mamiferele își fac singure căldura corpului.",
+   "🐻"
+  ],
+  [
+   "Câte grupe din lecție au animale care fac ouă cu coajă?",
+   "două",
+   [
+    "una",
+    "trei",
+    "niciuna"
+   ],
+   "Reptilele și păsările fac ouă cu coajă.",
+   "🥚"
+  ],
+  [
+   "Câte grupe de vertebrate au corpul acoperit cu pene?",
+   "una",
+   [
+    "două",
+    "trei",
+    "niciuna"
+   ],
+   "Numai păsările au pene.",
+   "🪶"
+  ],
+  [
+   "Andrei vede un animal cu cioc și pene care nu zboară, dar aleargă foarte repede. Ce este?",
+   "struțul",
+   [
+    "pinguinul",
+    "liliacul",
+    "curcanul sălbatic"
+   ],
+   "Struțul aleargă foarte repede, dar nu zboară.",
+   "🦤"
+  ],
+  [
+   "Un animal are pielea uscată, nu are picioare și se târăște. În ce grupă este?",
+   "reptile",
+   [
+    "amfibieni",
+    "mamifere",
+    "insecte"
+   ],
+   "Șarpele se târăște și are solzi: reptilă.",
+   "🐍"
+  ],
+  [
+   "De ce putem spune că omul este mamifer?",
+   "are păr, alăptează bebelușii",
+   [
+    "merge pe două picioare",
+    "trăiește în case",
+    "vorbește cu alții"
+   ],
+   "Omul are păr și mama își alăptează bebelușul.",
+   "🧒"
+  ],
+  [
+   "Un animal stă iarna ascuns, amorțit, și vara stă la soare pe pietre. Ce e probabil?",
+   "o șopârlă",
+   [
+    "o vrabie",
+    "un câine",
+    "o vacă"
+   ],
+   "Reptilele stau la soare și amorțesc iarna.",
+   "🦎"
+  ],
+  [
+   "Rândunica și liliacul prind insecte în zbor. Ce le deosebește?",
+   "penele și blana",
+   [
+    "culoarea și mărimea",
+    "hrana lor",
+    "faptul că zboară"
+   ],
+   "Rândunica are pene (pasăre), liliacul blană (mamifer).",
+   "🐦"
+  ],
+  [
+   "De ce nu este țestoasa amfibian, deși merge și prin apă?",
+   "are piele uscată cu plăci",
+   [
+    "nu știe să înoate",
+    "are pene pe spate",
+    "își alăptează puii"
+   ],
+   "Pielea uscată și ouăle pe uscat arată că e reptilă.",
+   "🐢"
+  ],
+  [
+   "O pisică are 4 pui. Câte picioare au puii împreună?",
+   "16",
+   [
+    "8",
+    "12",
+    "20"
+   ],
+   "Fiecare pui are 4 picioare: 4 × 4 = 16.",
+   "🐈"
+  ],
+  [
+   "O rață are 5 boboci. Câte picioare au bobocii împreună?",
+   "10",
+   [
+    "5",
+    "15",
+    "20"
+   ],
+   "Fiecare boboc are 2 picioare: 5 × 2 = 10.",
+   "🦆"
+  ],
+  [
+   "Ce semn ar avea un animal din grupa „păsări” pe care nu l-ai mai văzut niciodată?",
+   "pene",
+   [
+    "blană",
+    "solzi uscați",
+    "piele umedă"
+   ],
+   "Toate păsările au pene.",
+   "🪶"
+  ],
+  [
+   "Ce semn ar avea un animal necunoscut din grupa „mamifere”?",
+   "păr sau blană",
+   [
+    "pene",
+    "solzi",
+    "cioc fără dinți"
+   ],
+   "Mamiferele au corpul acoperit cu păr sau blană.",
+   "🐻"
+  ],
+  [
+   "Care animal din pădurea noastră este reptilă?",
+   "vipera",
+   [
+    "veverița",
+    "mistrețul",
+    "ciocănitoarea"
+   ],
+   "Vipera e un șarpe: reptilă.",
+   "🐍"
+  ],
+  [
+   "Care animal din pădurea noastră este pasăre?",
+   "ciocănitoarea",
+   [
+    "veverița",
+    "liliacul",
+    "vulpea"
+   ],
+   "Ciocănitoarea are pene și cioc.",
+   "🌲"
+  ],
+  [
+   "Care animal din pădurea noastră este mamifer?",
+   "căprioara",
+   [
+    "vipera",
+    "bufnița",
+    "ciocănitoarea"
+   ],
+   "Căprioara are blană și își alăptează iedul.",
+   "🦌"
+  ]
+ ]
+}

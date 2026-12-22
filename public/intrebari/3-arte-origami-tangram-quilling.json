@@ -1,0 +1,1809 @@
+{
+ "id": "3-arte-origami-tangram-quilling",
+ "titlu": "Hârtia: origami, tangram, quilling, colaj",
+ "clasa": 3,
+ "materie": "arte",
+ "usor": [
+  [
+   "Ce arată o schemă de origami?",
+   "pașii, prin desene",
+   [
+    "prețul hârtiei colorate",
+    "numele autorului",
+    "o poveste lungă"
+   ],
+   "Schema arată pașii prin desene și semne.",
+   "📄"
+  ],
+  [
+   "Linia din liniuțe, pe schemă, înseamnă îndoitura…",
+   "vale",
+   [
+    "munte, cu dosul în sus",
+    "cerc",
+    "tăietură"
+   ],
+   "Liniuțele = vale.",
+   "〰️"
+  ],
+  [
+   "Linia din liniuțe și puncte înseamnă îndoitura…",
+   "munte",
+   [
+    "vale, cu fața în sus",
+    "tăietură",
+    "lipire"
+   ],
+   "Liniuță-punct = munte.",
+   "⛰️"
+  ],
+  [
+   "Ce arată săgeata pe o schemă de origami?",
+   "încotro îndoim",
+   [
+    "unde tăiem cu foarfeca",
+    "unde lipim",
+    "unde colorăm"
+   ],
+   "Săgeata arată direcția.",
+   "➜"
+  ],
+  [
+   "Ce floare facem azi din origami?",
+   "o lalea",
+   [
+    "un trandafir cu spini",
+    "o păpădie",
+    "un cactus"
+   ],
+   "Laleaua din pătrat.",
+   "🌷"
+  ],
+  [
+   "Din ce formă pornim laleaua?",
+   "dintr-un pătrat",
+   [
+    "dintr-un cerc decupat",
+    "dintr-un triunghi mic",
+    "dintr-o fâșie lungă"
+   ],
+   "Îndoim pătratul pe diagonală.",
+   "🟥"
+  ],
+  [
+   "Cum îndoim pătratul la început, pentru lalea?",
+   "pe diagonală",
+   [
+    "în patru, ca un plic mic",
+    "deloc",
+    "în spirală"
+   ],
+   "Iese un triunghi.",
+   "🔺"
+  ],
+  [
+   "Din ce facem tulpina lalelei?",
+   "dintr-o fâșie verde",
+   [
+    "dintr-un pătrat roșu, mare",
+    "din sârmă",
+    "din lut"
+   ],
+   "Fâșia se îndoaie pe lungime.",
+   "🌿"
+  ],
+  [
+   "Câte piese are tangramul?",
+   "7",
+   [
+    "5",
+    "9",
+    "12"
+   ],
+   "Șapte piese dintr-un pătrat.",
+   "7️⃣"
+  ],
+  [
+   "Din ce formă e tăiat tangramul?",
+   "dintr-un pătrat",
+   [
+    "dintr-un cerc",
+    "dintr-o stea",
+    "dintr-un oval"
+   ],
+   "Toate cele 7 piese.",
+   "🟩"
+  ],
+  [
+   "Folosim toate piesele tangramului?",
+   "da, toate",
+   [
+    "nu, doar cele mari",
+    "doar 3",
+    "doar cele mici"
+   ],
+   "Prima regulă.",
+   "✅"
+  ],
+  [
+   "Ai pus o piesă de tangram peste alta. Este voie?",
+   "nu, se pun alături",
+   [
+    "da, oricând",
+    "doar la cele mici",
+    "doar la final"
+   ],
+   "Piesele nu se suprapun.",
+   "🚫"
+  ],
+  [
+   "Cum se așază piesele de tangram?",
+   "una lângă alta",
+   [
+    "una peste alta, în teanc",
+    "la distanță mare",
+    "în ghiozdan"
+   ],
+   "Piesele se ating.",
+   "🧩"
+  ],
+  [
+   "Ce este o siluetă?",
+   "forma colorată plin",
+   [
+    "un desen cu toate liniile",
+    "o fotografie color",
+    "o schemă cu săgeți"
+   ],
+   "Fără liniile dintre piese.",
+   "🐈‍⬛"
+  ],
+  [
+   "Cu ce piese începem când rezolvăm o siluetă?",
+   "triunghiurile mari",
+   [
+    "triunghiurile mici",
+    "paralelogramul",
+    "pătratul mic"
+   ],
+   "Ocupă cel mai mult loc.",
+   "🔺"
+  ],
+  [
+   "Ce punem la sfârșit în siluetă?",
+   "triunghiurile mici",
+   [
+    "triunghiurile mari",
+    "pătratul mare",
+    "toate odată"
+   ],
+   "Cele mici completează.",
+   "🔺"
+  ],
+  [
+   "Câte triunghiuri mari are tangramul?",
+   "2",
+   [
+    "1",
+    "3",
+    "5"
+   ],
+   "Două triunghiuri mari.",
+   "🔺"
+  ],
+  [
+   "Câte triunghiuri mici are tangramul?",
+   "2",
+   [
+    "1",
+    "4",
+    "3"
+   ],
+   "Două triunghiuri mici.",
+   "🔺"
+  ],
+  [
+   "Câte triunghiuri are tangramul în total?",
+   "5",
+   [
+    "3",
+    "7",
+    "2"
+   ],
+   "2 mari, 1 mijlociu, 2 mici.",
+   "🔺"
+  ],
+  [
+   "Ce piesă de tangram are formă de pătrat?",
+   "una singură",
+   [
+    "toate cele 7",
+    "niciuna",
+    "trei"
+   ],
+   "Tangramul are un pătrat.",
+   "🟧"
+  ],
+  [
+   "Ce piesă are formă de paralelogram?",
+   "una",
+   [
+    "trei",
+    "niciuna",
+    "toate"
+   ],
+   "Paralelogramul e unul singur.",
+   "▱"
+  ],
+  [
+   "Ce înseamnă quilling?",
+   "rulăm fâșii de hârtie",
+   [
+    "tăiem tangramul",
+    "îndoim un pătrat",
+    "pictăm cu acuarelă"
+   ],
+   "Fâșii rulate în spirale.",
+   "🌀"
+  ],
+  [
+   "Ce forme de quilling știm de anul trecut?",
+   "spirala, picătura, ochiul",
+   [
+    "pătratul, steaua, inima",
+    "triunghiul și cercul",
+    "nicio formă"
+   ],
+   "Le-am învățat în clasa a II-a.",
+   "🌀"
+  ],
+  [
+   "Rola liberă, ciupită în patru locuri, devine…",
+   "pătrat",
+   [
+    "triunghi",
+    "spirală",
+    "cerc"
+   ],
+   "Patru colțuri.",
+   "🟧"
+  ],
+  [
+   "Rola liberă, ciupită în trei locuri, devine…",
+   "triunghi",
+   [
+    "pătrat",
+    "spirală strânsă",
+    "ochi"
+   ],
+   "Trei colțuri.",
+   "🔺"
+  ],
+  [
+   "Rola ciupită într-un loc devine…",
+   "picătură",
+   [
+    "pătrat cu patru colțuri",
+    "triunghi",
+    "stea"
+   ],
+   "Un singur vârf.",
+   "💧"
+  ],
+  [
+   "Rola ciupită în două locuri, opuse, devine…",
+   "ochi",
+   [
+    "triunghi cu trei colțuri",
+    "pătrat",
+    "picătură"
+   ],
+   "Două vârfuri.",
+   "👁️"
+  ],
+  [
+   "Ce unește colajul?",
+   "hârtii diferite",
+   [
+    "doar piese de tangram",
+    "doar sârmă",
+    "doar lut"
+   ],
+   "Hârtie colorată, creponată, ziar, carton.",
+   "🧩"
+  ],
+  [
+   "Cum e marginea ruptă cu degetele?",
+   "moale și pufoasă",
+   [
+    "dreaptă și precisă",
+    "ascuțită ca un cuțit",
+    "lucioasă"
+   ],
+   "Ruptura are fibre.",
+   "✋"
+  ],
+  [
+   "Cum e marginea tăiată cu foarfeca?",
+   "dreaptă și precisă",
+   [
+    "moale și pufoasă",
+    "zdrențuită",
+    "ondulată singură"
+   ],
+   "Foarfeca taie curat.",
+   "✂️"
+  ],
+  [
+   "Ce lipim mai întâi într-un colaj?",
+   "fundalul",
+   [
+    "detaliile mici",
+    "fluturele",
+    "laleaua"
+   ],
+   "Fundalul stă cel mai în spate.",
+   "🖼️"
+  ],
+  [
+   "Ce lipim la sfârșit într-un colaj?",
+   "detaliile mici",
+   [
+    "fundalul",
+    "cerul",
+    "iarba"
+   ],
+   "Detaliile stau în față.",
+   "🔍"
+  ],
+  [
+   "Cât lipici punem pe hârtie?",
+   "puțin",
+   [
+    "un borcan întreg",
+    "foarte mult",
+    "deloc, niciodată"
+   ],
+   "Ca hârtia să nu se încrețească.",
+   "🧴"
+  ],
+  [
+   "Cum se numește tabloul cu toate tehnicile?",
+   "Grădina de hârtie",
+   [
+    "Marea de lut",
+    "Castelul de sticlă",
+    "Pădurea de sârmă"
+   ],
+   "Cu origami, quilling și tangram.",
+   "🌷"
+  ],
+  [
+   "Ce animal facem din tangram în Grădina de hârtie?",
+   "un iepuraș",
+   [
+    "un elefant de lut",
+    "un pește din suluri",
+    "un cal din sârmă"
+   ],
+   "Iepurașul din piese.",
+   "🐇"
+  ],
+  [
+   "Ce flori facem din quilling?",
+   "flori mici",
+   [
+    "lalele mari din pătrat",
+    "copaci",
+    "nori"
+   ],
+   "Florile din rulouri.",
+   "🌼"
+  ],
+  [
+   "Ce facem din origami în Grădina de hârtie?",
+   "lalele",
+   [
+    "nori din vată",
+    "iarba din ziar",
+    "cerul din acuarelă"
+   ],
+   "Lalele împăturite.",
+   "🌷"
+  ],
+  [
+   "Cum lipim fluturele, ca aripile să pară că zboară?",
+   "doar de corp",
+   [
+    "de tot, cu multe straturi de lipici",
+    "deloc",
+    "cu capse"
+   ],
+   "Aripile rămân libere.",
+   "🦋"
+  ],
+  [
+   "Pe schemă vezi liniuțe. Ce îndoitură faci?",
+   "vale",
+   [
+    "munte",
+    "nicio îndoitură",
+    "tăietură"
+   ],
+   "Liniuțele = vale.",
+   "〰️"
+  ],
+  [
+   "Pe schemă vezi liniuțe și puncte. Ce îndoitură faci?",
+   "munte",
+   [
+    "vale",
+    "nicio îndoitură",
+    "lipire"
+   ],
+   "Liniuță-punct = munte.",
+   "⛰️"
+  ],
+  [
+   "Origami înseamnă să îndoim hârtia.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Fără foarfecă și lipici, de obicei.",
+   "📄"
+  ],
+  [
+   "La tangram putem lăsa piese nefolosite.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Folosim toate cele 7 piese.",
+   "🧩"
+  ],
+  [
+   "Hârtia creponată e bună pentru colaj.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Colajul unește hârtii diferite.",
+   "🧩"
+  ],
+  [
+   "Cu ce rupem marginea pufoasă?",
+   "cu degetele",
+   [
+    "cu foarfeca",
+    "cu rigla",
+    "cu cutterul"
+   ],
+   "Ruptura e moale.",
+   "✋"
+  ],
+  [
+   "Ce hârtie folosim pentru fâșiile de quilling?",
+   "fâșii subțiri, colorate",
+   [
+    "carton gros, ondulat",
+    "ziar mototolit",
+    "folie de aluminiu"
+   ],
+   "Fâșiile se rulează ușor.",
+   "🌀"
+  ],
+  [
+   "Cine poate inventa o siluetă pentru colegul de bancă?",
+   "orice elev",
+   [
+    "doar învățătoarea",
+    "doar un artist",
+    "nimeni"
+   ],
+   "Construiești figura și îi desenezi conturul.",
+   "✏️"
+  ],
+  [
+   "Ce faci ca să inventezi o siluetă?",
+   "construiești figura și o conturezi",
+   [
+    "desenezi liniile dintre piese",
+    "lipești piesele una peste alta",
+    "pictezi cu acuarelă"
+   ],
+   "Apoi colorezi plin interiorul.",
+   "✏️"
+  ],
+  [
+   "Ce se vede pe silueta primită de coleg?",
+   "doar forma plină",
+   [
+    "toate liniile dintre piese",
+    "numerele pieselor",
+    "nimic"
+   ],
+   "El caută soluția.",
+   "🐈‍⬛"
+  ],
+  [
+   "Cu ce seamănă triunghiul îndoit pe diagonală, la lalea?",
+   "cu un acoperiș",
+   [
+    "cu un cerc",
+    "cu o stea",
+    "cu o spirală"
+   ],
+   "Un triunghi.",
+   "🔺"
+  ],
+  [
+   "Unde punem latura lungă a triunghiului la lalea?",
+   "jos",
+   [
+    "sus",
+    "în stânga, vertical",
+    "nu contează deloc"
+   ],
+   "Apoi ridicăm colțurile.",
+   "⬇️"
+  ],
+  [
+   "Câte petale are sus laleaua?",
+   "3",
+   [
+    "5",
+    "1",
+    "8"
+   ],
+   "Vârful și cele două colțuri.",
+   "🌷"
+  ],
+  [
+   "Ce carton e bun pentru colaj?",
+   "cartonul ondulat",
+   [
+    "cartonul ud",
+    "cartonul de pizza, unsuros",
+    "niciunul"
+   ],
+   "Dă textură.",
+   "📦"
+  ],
+  [
+   "Ce material de colaj vine din citit?",
+   "ziarul",
+   [
+    "sârma",
+    "lutul",
+    "apa"
+   ],
+   "Ziarul are litere și texturi.",
+   "🗞️"
+  ],
+  [
+   "Ce faci ca hârtia să nu se încrețească la lipire?",
+   "pui puțin lipici",
+   [
+    "pui mult lipici ud",
+    "o uzi cu apă",
+    "o mototolești"
+   ],
+   "Lipiciul ud încrețește hârtia.",
+   "🧴"
+  ],
+  [
+   "Ce tehnici unește Grădina de hârtie?",
+   "origami, quilling, tangram, colaj",
+   [
+    "lut, sârmă și relief",
+    "acuarelă și guașă",
+    "batik și monotipie"
+   ],
+   "Toate tehnicile cu hârtie.",
+   "🌷"
+  ]
+ ],
+ "normal": [
+  [
+   "Ce îndoitură formează o vale, cu marginile spre tine?",
+   "vale",
+   [
+    "munte, cu vârful spre tine",
+    "spirală",
+    "tăietură"
+   ],
+   "Hârtia se îndoaie spre tine, ca o vale.",
+   "〰️"
+  ],
+  [
+   "Ce îndoitură formează un vârf, ca un acoperiș spre tine?",
+   "munte",
+   [
+    "vale, cu adâncitura spre tine",
+    "spirală",
+    "picătură"
+   ],
+   "Muntele iese spre tine.",
+   "⛰️"
+  ],
+  [
+   "Ce faci dacă schema arată o săgeată curbă de la un colț spre vârf?",
+   "îndoi colțul spre vârf",
+   [
+    "tai colțul cu foarfeca",
+    "lipești colțul",
+    "colorezi colțul"
+   ],
+   "Săgeata arată încotro îndoim.",
+   "➜"
+  ],
+  [
+   "De ce citim schema pas cu pas?",
+   "să iasă ca în desen",
+   [
+    "ca să terminăm cât mai repede",
+    "ca să rupem hârtia",
+    "nu e nevoie"
+   ],
+   "Ordinea pașilor contează.",
+   "📋"
+  ],
+  [
+   "Ce faci după ce ai îndoit pătratul pe diagonală?",
+   "pui latura lungă jos",
+   [
+    "tai triunghiul în două bucăți egale",
+    "lipești tulpina",
+    "colorezi petalele"
+   ],
+   "Apoi ridici colțurile.",
+   "🔺"
+  ],
+  [
+   "Ce faci cu colțurile de jos ale triunghiului?",
+   "le ridici spre vârf",
+   [
+    "le tai cu foarfeca",
+    "le lipești de masă",
+    "le rulezi în spirală, ca la quilling"
+   ],
+   "Așa apar petalele.",
+   "🌷"
+  ],
+  [
+   "Cum faci tulpina să fie mai tare?",
+   "îndoi fâșia de câteva ori",
+   [
+    "o uzi cu apă",
+    "o rupi în bucăți",
+    "o lași dreaptă, simplă, fără nicio îndoitură"
+   ],
+   "Îndoiturile o întăresc.",
+   "🌿"
+  ],
+  [
+   "Care sunt cele trei reguli ale tangramului?",
+   "toate piesele, alături, fără suprapuneri",
+   [
+    "doar piesele mari, puse una peste alta",
+    "orice piese, oricum",
+    "doar triunghiurile"
+   ],
+   "Regulile jocului.",
+   "📋"
+  ],
+  [
+   "De ce începem silueta cu triunghiurile mari?",
+   "ocupă cel mai mult loc",
+   [
+    "sunt cele mai colorate",
+    "sunt cele mai ușoare",
+    "așa e mai greu"
+   ],
+   "Apoi completăm cu cele mici.",
+   "🔺"
+  ],
+  [
+   "Ce e greu la o siluetă de tangram?",
+   "lipsesc liniile",
+   [
+    "piesele sunt prea multe",
+    "piesele sunt rotunde",
+    "nu are culoare"
+   ],
+   "Trebuie să descoperi singur.",
+   "🐈‍⬛"
+  ],
+  [
+   "Ce piese urmează după triunghiurile mari?",
+   "piesele mijlocii",
+   [
+    "triunghiurile mici",
+    "nicio piesă",
+    "tot triunghiurile mari"
+   ],
+   "Mari, mijlocii, mici.",
+   "🧩"
+  ],
+  [
+   "Câte piese din tangram NU sunt triunghiuri?",
+   "2",
+   [
+    "1",
+    "3",
+    "5"
+   ],
+   "Pătratul și paralelogramul.",
+   "🧩"
+  ],
+  [
+   "Ce figură e mai ușor de făcut întâi din tangram?",
+   "o casă simplă",
+   [
+    "un dragon cu multe detalii",
+    "o mașină cu 20 de piese",
+    "un oraș întreg"
+   ],
+   "Începem cu figuri simple.",
+   "🏠"
+  ],
+  [
+   "Ce face o formă de quilling pătrată dintr-o rolă liberă?",
+   "ciupitul în patru locuri",
+   [
+    "ciupitul într-un singur loc",
+    "rularea strânsă",
+    "lipirea pe carton"
+   ],
+   "Patru colțuri.",
+   "🟧"
+  ],
+  [
+   "Ce face o formă de quilling triunghiulară?",
+   "ciupitul în trei locuri",
+   [
+    "ciupitul în patru locuri",
+    "ciupitul în două locuri",
+    "rularea strânsă, fără ciupit"
+   ],
+   "Trei colțuri.",
+   "🔺"
+  ],
+  [
+   "Ce e o „rolă liberă” la quilling?",
+   "o spirală lăsată liberă",
+   [
+    "o fâșie dreaptă",
+    "o piesă de tangram, decupată",
+    "o tulpină de lalea"
+   ],
+   "Apoi o ciupim.",
+   "🌀"
+  ],
+  [
+   "Ce formă de quilling ai folosi pentru petalele unei flori?",
+   "picătura sau ochiul",
+   [
+    "pătratul",
+    "triunghiul",
+    "o fâșie dreaptă"
+   ],
+   "Au vârf, ca petalele.",
+   "🌼"
+  ],
+  [
+   "Ce formă de quilling ai folosi pentru o fereastră?",
+   "pătratul",
+   [
+    "picătura",
+    "ochiul",
+    "spirala strânsă"
+   ],
+   "Fereastra e pătrată.",
+   "🪟"
+  ],
+  [
+   "Ce formă de quilling ai folosi pentru acoperișul unei case?",
+   "triunghiul",
+   [
+    "pătratul",
+    "picătura",
+    "ochiul"
+   ],
+   "Acoperișul e triunghiular.",
+   "🏠"
+  ],
+  [
+   "Ce hârtii pot intra într-un colaj?",
+   "colorată, creponată, ziar, carton ondulat",
+   [
+    "doar hârtie albă, de copiator",
+    "doar folie",
+    "doar carton gros, alb"
+   ],
+   "Hârtii diferite.",
+   "🧩"
+  ],
+  [
+   "Când alegi marginea ruptă, în colaj?",
+   "pentru nori sau iarbă moale",
+   [
+    "pentru o casă cu colțuri drepte",
+    "pentru litere precise",
+    "pentru un pătrat perfect"
+   ],
+   "Ruptura e moale.",
+   "☁️"
+  ],
+  [
+   "Când alegi marginea tăiată cu foarfeca?",
+   "pentru o casă cu colțuri drepte",
+   [
+    "pentru un nor pufos",
+    "pentru o ceață",
+    "pentru o blană"
+   ],
+   "Tăietura e precisă.",
+   "🏠"
+  ],
+  [
+   "Ordonează pașii la colajul Grădina de hârtie:",
+   "fundal, elemente mari, detalii",
+   [
+    "detalii, fundal, elemente mari",
+    "elemente mari, detalii, fundal",
+    "doar detalii"
+   ],
+   "De la spate spre față.",
+   "📋"
+  ],
+  [
+   "De ce fundalul se lipește primul?",
+   "stă cel mai în spate",
+   [
+    "e cel mai mic",
+    "e cel mai colorat",
+    "se usucă cel mai greu"
+   ],
+   "Restul se lipește peste el.",
+   "🖼️"
+  ],
+  [
+   "Ce s-ar întâmpla dacă lipești cerul după lalele?",
+   "cerul le-ar acoperi",
+   [
+    "lalelele ar sta mai bine și mai drept",
+    "nu se schimbă nimic",
+    "cerul ar dispărea"
+   ],
+   "Fundalul se pune primul.",
+   "⚠️"
+  ],
+  [
+   "De ce fluturele lipit doar de corp pare că zboară?",
+   "aripile se ridică",
+   [
+    "e foarte colorat",
+    "e foarte mic",
+    "e din sârmă"
+   ],
+   "Lucrarea capătă volum.",
+   "🦋"
+  ],
+  [
+   "Ce faci ca lucrarea să aibă și volum, nu doar plan?",
+   "lipești doar o parte",
+   [
+    "lipești totul complet plat",
+    "folosești doar ziar",
+    "nu lipești nimic"
+   ],
+   "Părțile libere ies din foaie.",
+   "🦋"
+  ],
+  [
+   "Care tehnică folosește doar îndoirea?",
+   "origami",
+   [
+    "quillingul",
+    "colajul cu lipici",
+    "tangramul tăiat"
+   ],
+   "Origami = hârtie îndoită.",
+   "📄"
+  ],
+  [
+   "Care tehnică folosește rularea fâșiilor?",
+   "quillingul",
+   [
+    "origami",
+    "tangramul",
+    "colajul"
+   ],
+   "Fâșiile se rulează.",
+   "🌀"
+  ],
+  [
+   "Care tehnică folosește 7 piese dintr-un pătrat?",
+   "tangramul",
+   [
+    "quillingul",
+    "origami",
+    "colajul"
+   ],
+   "Șapte piese.",
+   "🧩"
+  ],
+  [
+   "Care tehnică unește hârtii diferite, lipite?",
+   "colajul",
+   [
+    "tangramul",
+    "origami",
+    "quillingul"
+   ],
+   "Colajul unește materiale.",
+   "🧩"
+  ],
+  [
+   "Care piesă de tangram poate fi întoarsă pe dos ca să se potrivească?",
+   "paralelogramul",
+   [
+    "pătratul",
+    "triunghiul mare",
+    "triunghiul mic"
+   ],
+   "Paralelogramul se oglindește.",
+   "▱"
+  ],
+  [
+   "Ce faci dacă silueta are un „cap” pătrat?",
+   "încerci pătratul acolo",
+   [
+    "pui un triunghi mare acolo",
+    "nu pui nicio piesă",
+    "tai o piesă nouă"
+   ],
+   "Formele ne ajută.",
+   "🟧"
+  ],
+  [
+   "Ce faci dacă o piesă de tangram rămâne pe dinafară?",
+   "muți celelalte piese",
+   [
+    "o arunci",
+    "o pui peste alta",
+    "o tai"
+   ],
+   "Toate piesele trebuie folosite.",
+   "🔄"
+  ],
+  [
+   "Ce faci ca o siluetă inventată să fie corectă?",
+   "o construiești întâi",
+   [
+    "desenezi forma din cap, fără piese",
+    "o faci cu 5 piese",
+    "suprapui piesele"
+   ],
+   "Altfel s-ar putea să nu aibă soluție.",
+   "✏️"
+  ],
+  [
+   "De ce colorăm plin interiorul siluetei?",
+   "să nu se vadă piesele",
+   [
+    "ca să fie mai grea și mai colorată",
+    "ca să fie mai ușor",
+    "nu colorăm"
+   ],
+   "Colegul caută soluția.",
+   "🖍️"
+  ],
+  [
+   "Ce faci după ce ai lipit tulpina?",
+   "lipești floarea deasupra",
+   [
+    "rupi tulpina",
+    "o colorezi negru",
+    "o pui în apă"
+   ],
+   "Laleaua e gata.",
+   "🌷"
+  ],
+  [
+   "Pe schemă sunt patru pași. Ce faci dacă te-ai încurcat la pasul 3?",
+   "verifici pașii 2 și 3",
+   [
+    "sari direct la pasul 4, la final",
+    "rupi hârtia",
+    "începi alt model"
+   ],
+   "Verifici pașii.",
+   "🔁"
+  ],
+  [
+   "Ce faci ca laleaua să stea pe o felicitare?",
+   "o lipești cu puțin lipici",
+   [
+    "o capsezi de zece ori pe margine",
+    "o coși cu ac",
+    "o uzi"
+   ],
+   "Puțin lipici e destul.",
+   "💌"
+  ],
+  [
+   "Ce culoare alegi pentru tulpina lalelei?",
+   "verde",
+   [
+    "roșu, ca petalele",
+    "negru",
+    "alb"
+   ],
+   "Tulpina e verde.",
+   "🌿"
+  ],
+  [
+   "Ce hârtie alegi pentru o lalea, ca să se îndoaie ușor?",
+   "hârtie subțire",
+   [
+    "carton gros, ondulat",
+    "carton de cutie",
+    "lemn subțire"
+   ],
+   "Se îndoaie ușor.",
+   "📄"
+  ],
+  [
+   "Pe schemă vale și munte sunt…",
+   "îndoituri opuse",
+   [
+    "același lucru",
+    "tăieturi",
+    "culori"
+   ],
+   "Una spre tine, alta în spate.",
+   "↔️"
+  ],
+  [
+   "Origami înseamnă tăiat cu foarfeca.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Înseamnă îndoit.",
+   "📄"
+  ],
+  [
+   "La tangram piesele trebuie să se atingă.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Se pun una lângă alta.",
+   "🧩"
+  ],
+  [
+   "La colaj, detaliile se lipesc primele.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Fundalul se lipește primul.",
+   "🖼️"
+  ],
+  [
+   "Ce faci ca o floare din quilling să stea pe fundal?",
+   "lipești o margine",
+   [
+    "o pui fără lipici, doar apăsând",
+    "o coși",
+    "o capsezi"
+   ],
+   "Puțin lipici pe muchie.",
+   "🌼"
+  ],
+  [
+   "Ce faci la final cu resturile de hârtie?",
+   "le pui la reciclat",
+   [
+    "le arunci pe jos",
+    "le mănânci",
+    "le lași pe bancă"
+   ],
+   "Hârtia se reciclează.",
+   "♻️"
+  ],
+  [
+   "Ce figură e mai ușoară: o pisică sau o barcă simplă din tangram?",
+   "barca simplă",
+   [
+    "pisica, cu coadă",
+    "la fel de grele",
+    "nicio figură"
+   ],
+   "Formele simple sunt mai ușoare.",
+   "⛵"
+  ],
+  [
+   "Ce faci ca iepurașul din tangram să aibă urechi?",
+   "folosești triunghiuri",
+   [
+    "folosești un cerc",
+    "desenezi doar cu creionul",
+    "nu are urechi"
+   ],
+   "Triunghiurile sunt bune pentru urechi.",
+   "🐇"
+  ],
+  [
+   "Ce ai folosi pentru un soare în colaj?",
+   "un cerc decupat galben",
+   [
+    "un pătrat de ziar gri",
+    "o fâșie verde",
+    "un triunghi negru"
+   ],
+   "Soarele e rotund și galben.",
+   "☀️"
+  ],
+  [
+   "Ce ai folosi pentru iarbă în colaj?",
+   "fâșii rupte, verzi",
+   [
+    "un cerc galben",
+    "un pătrat albastru",
+    "o stea roșie"
+   ],
+   "Marginea ruptă imită iarba.",
+   "🌿"
+  ],
+  [
+   "Ce ai folosi pentru cer în colaj?",
+   "hârtie albastră, mare",
+   [
+    "fâșii maro mici, rupte cu degetele",
+    "un cerc roșu",
+    "ziar negru"
+   ],
+   "Cerul e fundalul.",
+   "🟦"
+  ],
+  [
+   "Ce e o schemă de origami?",
+   "instrucțiuni desenate",
+   [
+    "o poveste scrisă",
+    "o fotografie a hârtiei",
+    "un cântec"
+   ],
+   "Desene și semne.",
+   "📋"
+  ],
+  [
+   "Câte îndoituri diferite ai învățat pe schemă?",
+   "2: vale și munte",
+   [
+    "5",
+    "10",
+    "niciuna"
+   ],
+   "Vale și munte.",
+   "2️⃣"
+  ],
+  [
+   "Ce faci dacă o fâșie de quilling se desface prea mult?",
+   "o rulezi din nou",
+   [
+    "o tai",
+    "o arunci",
+    "o uzi"
+   ],
+   "Controlăm rola.",
+   "🌀"
+  ]
+ ],
+ "greu": [
+  [
+   "Ai un pătrat. Îl îndoi pe diagonală și obții un triunghi. Câte straturi de hârtie are triunghiul?",
+   "2",
+   [
+    "1",
+    "4",
+    "3"
+   ],
+   "Pătratul s-a împăturit în două.",
+   "🔺"
+  ],
+  [
+   "Ce formă obții dacă îndoi un pătrat pe o linie de mijloc, nu pe diagonală?",
+   "un dreptunghi",
+   [
+    "un triunghi",
+    "un cerc",
+    "un pătrat mai mare"
+   ],
+   "Jumătatea unui pătrat pe mijloc e un dreptunghi.",
+   "▭"
+  ],
+  [
+   "De ce triunghiurile mari se pun primele în siluetă?",
+   "altfel nu mai au loc",
+   [
+    "sunt cele mai frumoase",
+    "sunt cele mai ușoare",
+    "așa spune săgeata"
+   ],
+   "Piesele mari limitează locul.",
+   "🔺"
+  ],
+  [
+   "Ce e o siluetă fără soluție?",
+   "o formă imposibil de umplut",
+   [
+    "o formă cu culori diferite pe fiecare piesă",
+    "o formă cu linii",
+    "o formă din origami"
+   ],
+   "De aceea conturăm după construcție.",
+   "❓"
+  ],
+  [
+   "Ai făcut o siluetă și ți-a rămas o piesă. Ce greșeală e?",
+   "lipsește o piesă",
+   [
+    "ai suprapus piesele",
+    "ai pus piesele alături",
+    "ai colorat-o"
+   ],
+   "Regula: toate cele 7 piese.",
+   "⚠️"
+  ],
+  [
+   "Ai făcut o siluetă suprapunând două piese. Ce regulă ai încălcat?",
+   "fără suprapuneri",
+   [
+    "folosim toate piesele",
+    "piesele se ating",
+    "nicio regulă"
+   ],
+   "Piesele stau alături.",
+   "🚫"
+  ],
+  [
+   "Două triunghiuri mici de tangram puse alături pot forma…",
+   "un pătrat",
+   [
+    "un cerc",
+    "o stea",
+    "un oval"
+   ],
+   "Două triunghiuri dreptunghice egale fac un pătrat.",
+   "🟧"
+  ],
+  [
+   "Două triunghiuri mici pot forma și…",
+   "un triunghi mai mare",
+   [
+    "un cerc",
+    "o spirală",
+    "o stea"
+   ],
+   "Puse alături pe latura scurtă.",
+   "🔺"
+  ],
+  [
+   "Câte locuri ciupești pentru o formă cu cinci colțuri, ca o stea simplă?",
+   "5",
+   [
+    "3",
+    "4",
+    "1"
+   ],
+   "Numărul colțurilor = numărul ciupiturilor.",
+   "⭐"
+  ],
+  [
+   "De ce marginea ruptă e „pufoasă”?",
+   "ies fibrele",
+   [
+    "e udă",
+    "e lipită",
+    "e colorată"
+   ],
+   "Ruptura scoate fibrele la iveală.",
+   "✋"
+  ],
+  [
+   "Ce efect are în colaj un nor cu margine ruptă față de unul tăiat?",
+   "pare mai moale, mai real",
+   [
+    "pare mai tare, ca o piatră",
+    "pare un pătrat",
+    "nu se vede diferența"
+   ],
+   "Marginea pufoasă imită norul.",
+   "☁️"
+  ],
+  [
+   "Ce tehnică ai alege pentru o casă cu ferestre pătrate în colaj?",
+   "hârtie tăiată cu foarfeca",
+   [
+    "hârtie ruptă cu degetele",
+    "acuarelă",
+    "lut"
+   ],
+   "Muchiile drepte cer foarfecă.",
+   "🏠"
+  ],
+  [
+   "Grădina de hârtie: ce pui după fundal, dar înainte de fluturele mic?",
+   "lalelele",
+   [
+    "cerul",
+    "iarba de fundal",
+    "nimic"
+   ],
+   "Elementele mari înaintea detaliilor.",
+   "📋"
+  ],
+  [
+   "Ce s-ar întâmpla cu un colaj cu prea mult lipici?",
+   "hârtia s-ar încreți",
+   [
+    "ar fi mai frumos",
+    "s-ar lipi mai puțin",
+    "ar străluci"
+   ],
+   "Lipiciul ud deformează hârtia.",
+   "⚠️"
+  ],
+  [
+   "Ce legătură e între origami și o schemă?",
+   "schema dă pașii",
+   [
+    "schema e un tangram",
+    "schema e un colaj",
+    "nicio legătură"
+   ],
+   "Ne spune pașii.",
+   "📋"
+  ],
+  [
+   "Pe schemă vezi liniuțe pe mijlocul unei foi și o săgeată spre tine. Ce faci?",
+   "îndoi vale, spre tine",
+   [
+    "îndoi munte, în spate",
+    "tai pe linie",
+    "lipești"
+   ],
+   "Liniuțele = vale.",
+   "〰️"
+  ],
+  [
+   "Pe schemă vezi liniuță-punct și săgeata spre spate. Ce faci?",
+   "îndoi munte, în spate",
+   [
+    "îndoi vale, spre tine",
+    "tai pe linie",
+    "rulezi"
+   ],
+   "Liniuță-punct = munte.",
+   "⛰️"
+  ],
+  [
+   "Cum faci o îndoitură munte dacă știi doar vale?",
+   "întorci foaia",
+   [
+    "tai foaia",
+    "o rulezi",
+    "nu se poate"
+   ],
+   "Muntele e vale pe partea cealaltă.",
+   "🔄"
+  ],
+  [
+   "Ce figură din tangram e mai greu de rezolvat: cu liniile dintre piese sau doar silueta?",
+   "doar silueta",
+   [
+    "cu liniile",
+    "la fel",
+    "niciuna"
+   ],
+   "Silueta nu arată unde stă fiecare piesă.",
+   "🐈‍⬛"
+  ],
+  [
+   "Ce pas lipsește la siluetă: construiesc figura, …, colorez plin.",
+   "o conturez",
+   [
+    "suprapun piesele",
+    "arunc o piesă",
+    "o lipesc"
+   ],
+   "Conturul arată forma.",
+   "✏️"
+  ],
+  [
+   "Ce tehnici din Grădina de hârtie dau volum?",
+   "origami și quillingul",
+   [
+    "doar fundalul plat",
+    "doar desenul cu creion",
+    "doar acuarela"
+   ],
+   "Florile împăturite și rulate ies din foaie.",
+   "🌷"
+  ],
+  [
+   "Care element din Grădina de hârtie e cel mai plat?",
+   "fundalul de colaj",
+   [
+    "laleaua din origami",
+    "floarea din quilling",
+    "fluturele lipit de corp"
+   ],
+   "Fundalul stă lipit de foaie.",
+   "🖼️"
+  ],
+  [
+   "Ce faci ca tabloul să aibă adâncime?",
+   "straturi suprapuse",
+   [
+    "totul la același nivel",
+    "flori în spate, cer în față",
+    "nimic"
+   ],
+   "Straturile creează adâncime.",
+   "🖼️"
+  ],
+  [
+   "Ce forme de quilling folosești pentru o albină?",
+   "ochiul și ovalul",
+   [
+    "pătratul pentru aripi, triunghiul pentru cap",
+    "triunghiul pentru corp",
+    "fâșii drepte"
+   ],
+   "Ochiul seamănă cu aripa.",
+   "🐝"
+  ],
+  [
+   "Ce forme de quilling folosești pentru o casă?",
+   "pătratul și triunghiul",
+   [
+    "picături și ochi pentru toată casa",
+    "ochi pentru tot",
+    "spirale strânse"
+   ],
+   "Formele cu colțuri.",
+   "🏠"
+  ],
+  [
+   "Ce piese de tangram ai folosi pentru acoperișul unei case?",
+   "un triunghi mare",
+   [
+    "pătratul",
+    "paralelogramul",
+    "nicio piesă"
+   ],
+   "Acoperișul e triunghiular.",
+   "🏠"
+  ],
+  [
+   "Câte piese de tangram rămân după ce pui cele 2 triunghiuri mari?",
+   "5",
+   [
+    "7",
+    "3",
+    "2"
+   ],
+   "7 − 2 = 5.",
+   "🧮"
+  ],
+  [
+   "Câte piese rămân după ce pui triunghiurile mari și triunghiul mijlociu?",
+   "4",
+   [
+    "5",
+    "3",
+    "2"
+   ],
+   "7 − 3 = 4.",
+   "🧮"
+  ],
+  [
+   "De ce paralelogramul e cel mai „încăpățânat”?",
+   "uneori trebuie întors",
+   [
+    "e cel mai mare",
+    "e rotund",
+    "nu are colțuri"
+   ],
+   "Fața și dosul lui diferă ca poziție.",
+   "▱"
+  ],
+  [
+   "Ce faci dacă laleaua iese strâmbă?",
+   "potrivești colțurile",
+   [
+    "tai colțurile",
+    "o lipești strâmbă",
+    "pui mai mult lipici"
+   ],
+   "Colțurile trebuie să se suprapună.",
+   "📐"
+  ],
+  [
+   "De ce o îndoitură apăsată cu unghia e mai bună?",
+   "ține forma clar",
+   [
+    "rupe hârtia",
+    "colorează hârtia",
+    "o face moale"
+   ],
+   "Îndoitura clară ajută pașii următori.",
+   "💅"
+  ],
+  [
+   "Ce material NU e potrivit pentru origami?",
+   "carton gros",
+   [
+    "hârtie subțire colorată",
+    "hârtie de origami",
+    "hârtie de copiator"
+   ],
+   "Cartonul gros nu se îndoaie ușor.",
+   "📦"
+  ],
+  [
+   "Ce material NU e potrivit pentru quilling?",
+   "fâșii de carton gros",
+   [
+    "fâșii de hârtie subțire",
+    "hârtie colorată tăiată fâșii",
+    "benzi de hârtie pentru quilling"
+   ],
+   "Cartonul gros nu se rulează.",
+   "📦"
+  ],
+  [
+   "Ce faci ca silueta să fie o provocare bună pentru coleg?",
+   "o faci cu soluție",
+   [
+    "o faci fără soluție",
+    "îi arăți liniile",
+    "o faci cu 3 piese"
+   ],
+   "Trebuie să aibă soluție.",
+   "🎯"
+  ],
+  [
+   "Ce tehnică ai folosi pentru literele titlului pe un tablou de hârtie?",
+   "hârtie tăiată cu foarfeca",
+   [
+    "hârtie ruptă cu degetele",
+    "quilling pufos",
+    "acuarelă"
+   ],
+   "Literele cer precizie.",
+   "🔤"
+  ],
+  [
+   "Ce tehnică ai folosi pentru o coamă de leu pufoasă în colaj?",
+   "fâșii rupte cu degetele",
+   [
+    "piese de tangram",
+    "un pătrat tăiat drept",
+    "o singură foaie netedă"
+   ],
+   "Marginile rupte par pufoase.",
+   "🦁"
+  ],
+  [
+   "Origami vine din Japonia.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Ori = a îndoi, kami = hârtie.",
+   "🇯🇵"
+  ],
+  [
+   "Tangramul are 5 triunghiuri.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "2 mari, 1 mijlociu, 2 mici.",
+   "🔺"
+  ],
+  [
+   "La quilling, pătratul are trei ciupituri.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Are patru.",
+   "🟧"
+  ],
+  [
+   "Ce faci înainte de a lipi elementele în Grădina de hârtie?",
+   "le așezi fără lipici",
+   [
+    "le lipești direct oriunde",
+    "le uzi",
+    "le arunci"
+   ],
+   "Așa vezi compoziția.",
+   "👀"
+  ],
+  [
+   "De ce încerci așezarea fără lipici?",
+   "ca să poți muta piesele",
+   [
+    "ca să se lipească singure",
+    "ca să le rupi",
+    "nu are rost"
+   ],
+   "Lipiciul fixează definitiv.",
+   "🔄"
+  ],
+  [
+   "Ce figură de tangram e potrivită pentru un tablou cu marea?",
+   "o barcă cu velă",
+   [
+    "o cămilă în deșert",
+    "un brad",
+    "o casă de munte"
+   ],
+   "Barca se potrivește cu marea.",
+   "⛵"
+  ],
+  [
+   "O siluetă de pisică are coada lungă și subțire. Ce piesă pui acolo?",
+   "paralelogramul",
+   [
+    "pătratul",
+    "un triunghi mare",
+    "nicio piesă"
+   ],
+   "Paralelogramul e lung.",
+   "🐈"
+  ],
+  [
+   "Ce combinație ar face un copac în colaj?",
+   "trunchi tăiat, coroană ruptă",
+   [
+    "coroană tăiată drept și trunchi rupt",
+    "doar un cerc roșu",
+    "doar un pătrat"
+   ],
+   "Fiecare margine pentru ce imită.",
+   "🌳"
+  ],
+  [
+   "Ce faci dacă două piese de tangram nu se potrivesc într-un colț?",
+   "rotești sau întorci piesa",
+   [
+    "tai piesa",
+    "o pui peste alta",
+    "o lipești strâmb"
+   ],
+   "Rotirea ajută.",
+   "🔄"
+  ],
+  [
+   "Câte fețe ale lalelei se văd dacă o lipești doar de tulpină?",
+   "fața și o parte din volum",
+   [
+    "doar dosul",
+    "niciuna",
+    "doar tulpina"
+   ],
+   "Floarea iese din foaie.",
+   "🌷"
+  ],
+  [
+   "Ce tehnică are reguli stricte de joc?",
+   "tangramul",
+   [
+    "colajul liber",
+    "ruptul hârtiei",
+    "pictura"
+   ],
+   "Toate piesele, alături, fără suprapunere.",
+   "📏"
+  ],
+  [
+   "Ce tehnică cere citirea unei scheme?",
+   "origami",
+   [
+    "tangramul liber",
+    "colajul",
+    "ruptul hârtiei"
+   ],
+   "Schema arată pașii.",
+   "📋"
+  ],
+  [
+   "Ce tehnică cere ciupirea unei role?",
+   "quillingul",
+   [
+    "origami",
+    "tangramul",
+    "colajul"
+   ],
+   "Ciupim rola liberă.",
+   "🌀"
+  ],
+  [
+   "Ce tehnică cere margini rupte sau tăiate?",
+   "colajul",
+   [
+    "origami",
+    "tangramul",
+    "quillingul"
+   ],
+   "Colajul îmbină marginile.",
+   "✂️"
+  ],
+  [
+   "Ce ai învăța dacă faci aceeași lalea de trei ori?",
+   "devii mai precis",
+   [
+    "hârtia se termină",
+    "nu înveți nimic",
+    "laleaua devine trandafir"
+   ],
+   "Exercițiul aduce precizie.",
+   "🌷"
+  ],
+  [
+   "Ce faci dacă colegul nu găsește soluția siluetei tale?",
+   "îi dai un indiciu",
+   [
+    "râzi de el",
+    "îi iei foaia",
+    "îi spui că e imposibil"
+   ],
+   "Ne ajutăm colegii.",
+   "🤝"
+  ],
+  [
+   "Ce faci cu o îndoitură greșită la origami?",
+   "o refaci atent",
+   [
+    "tai hârtia",
+    "o lipești",
+    "continui oricum"
+   ],
+   "Hârtia se poate redeschide.",
+   "🔁"
+  ],
+  [
+   "Ce piese de tangram pot forma împreună un pătrat de mărimea pătratului mic?",
+   "cele două triunghiuri mici",
+   [
+    "cele două triunghiuri mari, puse alături",
+    "paralelogramul și pătratul",
+    "triunghiul mijlociu și paralelogramul"
+   ],
+   "Două triunghiuri mici fac un pătrat ca pătratul piesei.",
+   "🟧"
+  ],
+  [
+   "Ce faci dacă schema de origami are un pas pe care nu-l înțelegi?",
+   "te uiți la pasul următor",
+   [
+    "rupi foaia și renunți la lalea",
+    "inventezi alt pas",
+    "lipești hârtia"
+   ],
+   "Desenul următor arată rezultatul.",
+   "📋"
+  ]
+ ]
+}

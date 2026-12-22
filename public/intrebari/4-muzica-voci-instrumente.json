@@ -1,0 +1,1655 @@
+{
+ "id": "4-muzica-voci-instrumente",
+ "titlu": "Vocile oamenilor și instrumentele muzicale",
+ "clasa": 4,
+ "materie": "muzica",
+ "usor": [
+  [
+   "Culoarea sunetului, după care recunoaștem cine cântă, este...",
+   "timbrul",
+   [
+    "tăria",
+    "durata",
+    "înălțimea"
+   ],
+   "Timbrul e culoarea sunetului.",
+   "🎨"
+  ],
+  [
+   "Cea mai înaltă voce este, de obicei, vocea de...",
+   "copil",
+   [
+    "bărbat",
+    "femeie",
+    "bunic"
+   ],
+   "Vocea de copil e cea mai înaltă și subțire.",
+   "🧒"
+  ],
+  [
+   "Cea mai joasă voce este, de obicei, vocea de...",
+   "bărbat",
+   [
+    "copil",
+    "femeie",
+    "fetiță"
+   ],
+   "Vocea de bărbat e cea mai joasă și groasă.",
+   "👨"
+  ],
+  [
+   "Sunetul înalt sau jos ține de...",
+   "înălțime",
+   [
+    "tărie",
+    "durată",
+    "timbru"
+   ],
+   "Înălțimea: înalt sau jos."
+  ],
+  [
+   "Sunetul lung sau scurt ține de...",
+   "durată",
+   [
+    "înălțime",
+    "tărie",
+    "timbru"
+   ],
+   "Durata: lung sau scurt."
+  ],
+  [
+   "Sunetul tare sau încet ține de...",
+   "tărie",
+   [
+    "durată",
+    "înălțime",
+    "timbru"
+   ],
+   "Tăria: tare sau încet.",
+   "🔊"
+  ],
+  [
+   "Cânți întâi încet, apoi tare. Ce schimbi?",
+   "tăria",
+   [
+    "durata",
+    "înălțimea",
+    "timbrul"
+   ],
+   "Încet și tare: tăria."
+  ],
+  [
+   "Cu ochii închiși, recunoști vocea mamei. După ce?",
+   "după timbru",
+   [
+    "după tempo",
+    "după măsură",
+    "după durată"
+   ],
+   "Fiecare voce are culoarea ei.",
+   "👩"
+  ],
+  [
+   "Vioara și flautul cântă aceeași notă. După ce le deosebim?",
+   "după timbru",
+   [
+    "după înălțime",
+    "după durată",
+    "după măsură"
+   ],
+   "Aceeași notă, timbru diferit.",
+   "🎻"
+  ],
+  [
+   "Cine cântă singur se numește...",
+   "solist",
+   [
+    "duet",
+    "cor",
+    "dirijor"
+   ],
+   "Solistul cântă singur.",
+   "🎤"
+  ],
+  [
+   "Doi cântăreți care cântă împreună formează...",
+   "un duet",
+   [
+    "un cor",
+    "un solist",
+    "o orchestră"
+   ],
+   "Duet = doi.",
+   "👫"
+  ],
+  [
+   "Mai mulți oameni care cântă împreună formează...",
+   "un cor",
+   [
+    "un duet",
+    "un solist",
+    "un taraf"
+   ],
+   "Corul are mulți cântăreți.",
+   "👨‍👩‍👧‍👦"
+  ],
+  [
+   "Cine conduce corul sau orchestra?",
+   "dirijorul",
+   [
+    "solistul",
+    "violonistul",
+    "toboșarul"
+   ],
+   "Dirijorul arată timpii, nuanțele, intrările.",
+   "🎼"
+  ],
+  [
+   "Ce instrument se cântă cu arcușul și se ține sub bărbie?",
+   "vioara",
+   [
+    "trompeta",
+    "toba",
+    "naiul"
+   ],
+   "Vioara are coarde frecate cu arcușul.",
+   "🎻"
+  ],
+  [
+   "Din ce familie face parte vioara?",
+   "coarde",
+   [
+    "percuție",
+    "suflători de alamă",
+    "suflători de lemn"
+   ],
+   "Vioara are coarde.",
+   "🎻"
+  ],
+  [
+   "Din ce familie face parte trompeta?",
+   "suflători de alamă",
+   [
+    "suflători de lemn",
+    "coarde",
+    "percuție"
+   ],
+   "Se suflă, iar corpul e din alamă.",
+   "🎺"
+  ],
+  [
+   "Din ce familie face parte toba?",
+   "percuție",
+   [
+    "coarde",
+    "suflători de lemn",
+    "suflători de alamă"
+   ],
+   "Toba se lovește.",
+   "🥁"
+  ],
+  [
+   "Din ce familie face parte flautul?",
+   "suflători de lemn",
+   [
+    "suflători de alamă",
+    "coarde",
+    "percuție"
+   ],
+   "Flautul e suflător de lemn, deși azi e din metal."
+  ],
+  [
+   "Câte familii de instrumente are orchestra?",
+   "4",
+   [
+    "3",
+    "5",
+    "2"
+   ],
+   "Coarde, suflători de lemn, de alamă, percuție."
+  ],
+  [
+   "La ce familie scoatem sunetul lovind instrumentul?",
+   "percuție",
+   [
+    "coarde",
+    "suflători de lemn",
+    "suflători de alamă"
+   ],
+   "Lovim tobele, timpanele, talgerele."
+  ],
+  [
+   "La coarde, sunetul se scoate...",
+   "frecând cu arcușul sau ciupind",
+   [
+    "suflând în muștiuc",
+    "lovind cu bețe",
+    "apăsând pedale"
+   ],
+   "Coardele se freacă sau se ciupesc."
+  ],
+  [
+   "La suflători, sunetul se scoate...",
+   "suflând",
+   [
+    "ciupind",
+    "lovind",
+    "frecând cu arcușul"
+   ],
+   "Suflătorii: suflăm aer."
+  ],
+  [
+   "Ce instrument popular are tuburi de lungimi diferite, lipite unul lângă altul?",
+   "naiul",
+   [
+    "cobza",
+    "țambalul",
+    "buciumul"
+   ],
+   "Naiul: tuburi lipite."
+  ],
+  [
+   "Ce instrument popular e un tub de lemn, cu găuri?",
+   "fluierul",
+   [
+    "naiul",
+    "cobza",
+    "țambalul"
+   ],
+   "Fluierul are găuri pe care le acoperim cu degetele."
+  ],
+  [
+   "Ce instrument foarte lung folosesc păstorii la munte?",
+   "buciumul",
+   [
+    "fluierul",
+    "naiul",
+    "cobza"
+   ],
+   "Buciumul e un tub foarte lung."
+  ],
+  [
+   "Cobza are coarde pe care le...",
+   "ciupim",
+   [
+    "lovim cu ciocănele",
+    "suflăm",
+    "frecăm cu arcușul"
+   ],
+   "Cobza: coarde ciupite."
+  ],
+  [
+   "Țambalul are coarde lovite cu...",
+   "ciocănele",
+   [
+    "arcușul",
+    "degetele",
+    "bețe de tobă mari"
+   ],
+   "Două ciocănele lovesc coardele."
+  ],
+  [
+   "Formația mică de muzică populară, cu vioară și țambal, se numește...",
+   "taraf",
+   [
+    "cor",
+    "fanfară",
+    "duet"
+   ],
+   "Taraful cântă la sate și la nunți."
+  ],
+  [
+   "Formația de alămuri și percuție, care cântă adesea afară, este...",
+   "fanfara",
+   [
+    "taraful",
+    "corul",
+    "duetul"
+   ],
+   "Fanfara cântă în aer liber.",
+   "🎺"
+  ],
+  [
+   "Primul instrument muzical al omului este...",
+   "vocea",
+   [
+    "toba",
+    "vioara",
+    "pianul"
+   ],
+   "Vocea omului e primul instrument.",
+   "🗣️"
+  ],
+  [
+   "O cutie închisă cu boabe de fasole sună ca un...",
+   "maracas",
+   [
+    "triangul",
+    "clopoțel",
+    "xilofon"
+   ],
+   "Boabele foșnesc ca la maracas."
+  ],
+  [
+   "Care e o jucărie muzicală?",
+   "clopoțeii",
+   [
+    "contrabasul",
+    "tuba",
+    "fagotul"
+   ],
+   "Clopoțeii, tobița, maracasul, triangulul.",
+   "🔔"
+  ],
+  [
+   "Instrumentul mai mare sună, de obicei, mai...",
+   "jos",
+   [
+    "sus",
+    "tare",
+    "repede"
+   ],
+   "Contrabasul sună mai jos decât vioara."
+  ],
+  [
+   "Care sună mai jos: trompeta sau tuba?",
+   "tuba",
+   [
+    "trompeta",
+    "sună la fel",
+    "nu se poate ști"
+   ],
+   "Tuba e mult mai mare."
+  ],
+  [
+   "Care sună mai sus: vioara sau contrabasul?",
+   "vioara",
+   [
+    "contrabasul",
+    "sună la fel",
+    "nu se poate ști"
+   ],
+   "Vioara e mult mai mică."
+  ],
+  [
+   "Pianul are în interior coarde lovite de ciocănele.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Clapa mișcă un ciocănel care lovește coarda.",
+   "🎹"
+  ],
+  [
+   "Timbrul este același lucru cu tăria.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Vioara rămâne vioară, încet sau tare."
+  ],
+  [
+   "Vocea trebuie îngrijită: nu țipăm.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Cântăm cu glas firesc."
+  ],
+  [
+   "Ploaia, clopotul și cățelul au timbru diferit.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Și sunetele din jur au timbru.",
+   "🌧️"
+  ],
+  [
+   "Care e a patra însușire a sunetului, învățată acum?",
+   "timbrul",
+   [
+    "tăria",
+    "durata",
+    "înălțimea"
+   ],
+   "Înălțimea, durata, tăria le știam deja."
+  ],
+  [
+   "Ce face dirijorul cu mâinile?",
+   "arată timpii, nuanțele și intrările",
+   [
+    "cântă la vioară",
+    "bate toba",
+    "cântă solo"
+   ],
+   "Uneori folosește și o baghetă."
+  ],
+  [
+   "Sopranele au vocile cele mai...",
+   "înalte",
+   [
+    "joase",
+    "groase",
+    "încete"
+   ],
+   "Sopranele cântă cel mai sus."
+  ],
+  [
+   "Bașii au vocile cele mai...",
+   "joase",
+   [
+    "înalte",
+    "subțiri",
+    "scurte"
+   ],
+   "Bașii cântă cel mai jos."
+  ],
+  [
+   "Din ce familie face parte contrabasul?",
+   "coarde",
+   [
+    "percuție",
+    "suflători de alamă",
+    "suflători de lemn"
+   ],
+   "Contrabasul e cel mai mare dintre coarde."
+  ],
+  [
+   "Din ce familie face parte tuba?",
+   "suflători de alamă",
+   [
+    "coarde",
+    "suflători de lemn",
+    "percuție"
+   ],
+   "Tuba e cea mai mare alamă."
+  ],
+  [
+   "Din ce familie face parte clarinetul?",
+   "suflători de lemn",
+   [
+    "coarde",
+    "suflători de alamă",
+    "percuție"
+   ],
+   "Clarinetul e un suflător de lemn."
+  ],
+  [
+   "Din ce familie fac parte talgerele?",
+   "percuție",
+   [
+    "coarde",
+    "suflători de lemn",
+    "suflători de alamă"
+   ],
+   "Talgerele se lovesc."
+  ],
+  [
+   "În orchestră, coardele stau...",
+   "în față, aproape de dirijor",
+   [
+    "în spate, lângă percuție",
+    "afară din sală",
+    "pe balcon"
+   ],
+   "Percuția stă de obicei în spate."
+  ],
+  [
+   "Când băieții cresc, vocea lor...",
+   "coboară și se îngroașă",
+   [
+    "urcă și se subțiază",
+    "rămâne la fel",
+    "devine voce de femeie"
+   ],
+   "E ceva firesc: devine voce de bărbat."
+  ],
+  [
+   "Care e un instrument popular românesc?",
+   "naiul",
+   [
+    "trompeta",
+    "fagotul",
+    "violoncelul"
+   ],
+   "Naiul, fluierul, buciumul, cobza, țambalul."
+  ],
+  [
+   "Recunoști bunica la telefon din primul cuvânt datorită...",
+   "timbrului vocii ei",
+   [
+    "tăriei vocii",
+    "duratei cuvintelor",
+    "tempoului"
+   ],
+   "Fiecare voce are timbrul ei.",
+   "☎️"
+  ],
+  [
+   "Clopotul răsună...",
+   "lung",
+   [
+    "scurt și sec",
+    "ca o vioară",
+    "fără timbru"
+   ],
+   "Clopotul are un sunet lung.",
+   "🔔"
+  ],
+  [
+   "Care instrument se cântă cu buzele care vibrează pe muștiuc?",
+   "trompeta",
+   [
+    "vioara",
+    "toba",
+    "cobza"
+   ],
+   "Alămurile: buzele vibrează pe muștiuc."
+  ],
+  [
+   "Care NU este instrument de percuție?",
+   "vioara",
+   [
+    "toba",
+    "xilofonul",
+    "timpanele"
+   ],
+   "Vioara are coarde."
+  ]
+ ],
+ "normal": [
+  [
+   "Un sunet ține mult, altul ține puțin. Prin ce se deosebesc?",
+   "prin durată",
+   [
+    "prin înălțime",
+    "prin tărie",
+    "prin timbru"
+   ],
+   "Lung sau scurt: durata."
+  ],
+  [
+   "Care sunt cele patru familii ale orchestrei?",
+   "coarde, suflători de lemn, de alamă, percuție",
+   [
+    "coarde, voci, nai, tobe",
+    "pian, vioară, chitară, tobă",
+    "soliști, dueturi, coruri, tarafuri"
+   ],
+   "Patru familii de instrumente."
+  ],
+  [
+   "Ce instrumente fac parte din coarde?",
+   "vioara, viola, violoncelul, contrabasul",
+   [
+    "trompeta, cornul, trombonul, tuba",
+    "flautul, clarinetul, oboiul, fagotul",
+    "timpanele, tobele, xilofonul, talgerele"
+   ],
+   "Toate au coarde."
+  ],
+  [
+   "Ce instrumente fac parte din suflătorii de alamă?",
+   "trompeta, cornul, trombonul, tuba",
+   [
+    "flautul, clarinetul, oboiul, fagotul",
+    "vioara, viola, violoncelul, contrabasul",
+    "tobele, xilofonul, timpanele, talgerele"
+   ],
+   "Alămurile."
+  ],
+  [
+   "Ce instrumente fac parte din suflătorii de lemn?",
+   "flautul, clarinetul, oboiul, fagotul",
+   [
+    "trompeta, cornul, trombonul, tuba",
+    "vioara, viola, violoncelul, contrabasul",
+    "tobele, talgerele, timpanele, xilofonul"
+   ],
+   "Suflătorii de lemn."
+  ],
+  [
+   "Ce instrumente fac parte din percuție?",
+   "timpanele, tobele, xilofonul, talgerele",
+   [
+    "vioara, viola, violoncelul, contrabasul",
+    "flautul, clarinetul, oboiul, fagotul",
+    "trompeta, cornul, trombonul, tuba"
+   ],
+   "Toate se lovesc."
+  ],
+  [
+   "Care instrument NU face parte din coarde?",
+   "oboiul",
+   [
+    "viola",
+    "violoncelul",
+    "contrabasul"
+   ],
+   "Oboiul e suflător de lemn."
+  ],
+  [
+   "Care instrument NU face parte din alămuri?",
+   "fagotul",
+   [
+    "cornul",
+    "trombonul",
+    "tuba"
+   ],
+   "Fagotul e suflător de lemn."
+  ],
+  [
+   "Care instrument NU face parte din suflătorii de lemn?",
+   "trombonul",
+   [
+    "flautul",
+    "oboiul",
+    "clarinetul"
+   ],
+   "Trombonul e din alamă."
+  ],
+  [
+   "Care instrument NU face parte din percuție?",
+   "violoncelul",
+   [
+    "timpanele",
+    "xilofonul",
+    "talgerele"
+   ],
+   "Violoncelul are coarde."
+  ],
+  [
+   "Ordonează coardele de la cel mai înalt sunet: contrabas, vioară, violoncel.",
+   "vioară, violoncel, contrabas",
+   [
+    "contrabas, violoncel, vioară",
+    "violoncel, vioară, contrabas",
+    "vioară, contrabas, violoncel"
+   ],
+   "Cu cât e mai mare, cu atât sună mai jos."
+  ],
+  [
+   "Care sună cel mai jos?",
+   "contrabasul",
+   [
+    "vioara",
+    "viola",
+    "violoncelul"
+   ],
+   "Contrabasul e cel mai mare dintre coarde."
+  ],
+  [
+   "Care sună cel mai sus dintre alămuri?",
+   "trompeta",
+   [
+    "tuba",
+    "trombonul",
+    "cornul"
+   ],
+   "Trompeta e cea mai mică."
+  ],
+  [
+   "Care grupă din cor are vocile cele mai joase?",
+   "bașii",
+   [
+    "tenorii",
+    "sopranele",
+    "altistele"
+   ],
+   "Bașii cântă cel mai jos."
+  ],
+  [
+   "Care grupă din cor are vocile cele mai înalte?",
+   "sopranele",
+   [
+    "altistele",
+    "tenorii",
+    "bașii"
+   ],
+   "Sopranele cântă cel mai sus."
+  ],
+  [
+   "Tenorii sunt...",
+   "bărbați cu voci mai înalte",
+   [
+    "femei cu voci înalte",
+    "copii cu voci joase",
+    "bărbați cu cele mai joase voci"
+   ],
+   "Tenorii cântă mai sus decât bașii."
+  ],
+  [
+   "Altistele cântă...",
+   "puțin mai jos decât sopranele",
+   [
+    "mai sus decât sopranele",
+    "mai jos decât bașii",
+    "la fel ca tenorii"
+   ],
+   "Alto: voci de femei, mai joase."
+  ],
+  [
+   "Ordonează vocile de la cea mai înaltă: bărbat, copil, femeie.",
+   "copil, femeie, bărbat",
+   [
+    "bărbat, femeie, copil",
+    "femeie, copil, bărbat",
+    "copil, bărbat, femeie"
+   ],
+   "Copilul: cel mai sus; bărbatul: cel mai jos."
+  ],
+  [
+   "Un copil strigă foarte tare. Vocea lui devine voce de bas?",
+   "nu, rămâne înaltă",
+   [
+    "da, devine bas",
+    "devine voce de femeie",
+    "devine voce de tenor"
+   ],
+   "Tăria nu schimbă înălțimea vocii."
+  ],
+  [
+   "Vioara cântă întâi încet, apoi tare. Se schimbă timbrul?",
+   "nu, tot vioară se aude",
+   [
+    "da, devine flaut",
+    "da, devine trompetă",
+    "da, devine voce"
+   ],
+   "Timbrul nu e tăria."
+  ],
+  [
+   "Doi copii cântă împreună un cântec. Cum se numește?",
+   "duet",
+   [
+    "cor",
+    "solo",
+    "taraf"
+   ],
+   "Doi cântăreți = duet."
+  ],
+  [
+   "Ana cântă singură la serbare. Ea este...",
+   "solistă",
+   [
+    "dirijoare",
+    "coristă",
+    "duet"
+   ],
+   "Cine cântă singur e solist.",
+   "🎤"
+  ],
+  [
+   "Toată clasa cântă împreună. Formează...",
+   "un cor",
+   [
+    "un duet",
+    "un solo",
+    "o fanfară"
+   ],
+   "Mulți cântăreți = cor."
+  ],
+  [
+   "Lung și lin, cu arcuș, ținut sub bărbie. Ce instrument este?",
+   "vioara",
+   [
+    "trompeta",
+    "toba",
+    "flautul"
+   ],
+   "Vioara se ține sub bărbie."
+  ],
+  [
+   "Strălucitor și puternic, de metal, suflat, cu buzele vibrând. Ce instrument este?",
+   "trompeta",
+   [
+    "vioara",
+    "flautul",
+    "cobza"
+   ],
+   "Trompeta, din alămuri."
+  ],
+  [
+   "Mare, cu coarde, cântat stând în picioare, cu sunet foarte gros. Ce instrument este?",
+   "contrabasul",
+   [
+    "vioara",
+    "flautul",
+    "triangulul"
+   ],
+   "Cel mai mare dintre coarde, cel mai jos."
+  ],
+  [
+   "Instrument cu clape, cu coarde lovite de ciocănele în interior. Ce instrument este?",
+   "pianul",
+   [
+    "țambalul",
+    "cobza",
+    "xilofonul"
+   ],
+   "Clapa pune în mișcare ciocănelul.",
+   "🎹"
+  ],
+  [
+   "Cum scoate sunetul țambalul?",
+   "coardele sunt lovite cu ciocănele",
+   [
+    "coardele sunt frecate cu arcușul",
+    "suflăm în el",
+    "apăsăm clape"
+   ],
+   "Țambalul are coarde lovite."
+  ],
+  [
+   "Cum scoate sunetul cobza?",
+   "ciupim coardele",
+   [
+    "lovim coardele cu ciocănele",
+    "suflăm în tuburi",
+    "frecăm cu arcușul"
+   ],
+   "Cobza: coarde ciupite."
+  ],
+  [
+   "Cum scoate sunetul naiul?",
+   "suflăm în tuburi",
+   [
+    "ciupim coardele",
+    "lovim cu bețe",
+    "frecăm cu arcușul"
+   ],
+   "Naiul e un instrument de suflat."
+  ],
+  [
+   "Ce instrumente sunt în taraf?",
+   "vioară, țambal, acordeon, contrabas",
+   [
+    "trompetă, tubă, tobă, talgere",
+    "flaut, oboi, fagot, clarinet",
+    "nai, bucium, fluier, tulnic"
+   ],
+   "Taraful cântă muzică populară."
+  ],
+  [
+   "Ce instrumente sunt în fanfară?",
+   "alămuri și percuție",
+   [
+    "coarde și pian",
+    "doar viori",
+    "doar voci"
+   ],
+   "Fanfara: trompete, tube, tobe."
+  ],
+  [
+   "În taraf, cine cântă de obicei melodia?",
+   "vioara",
+   [
+    "contrabasul",
+    "țambalul",
+    "acordeonul"
+   ],
+   "Celelalte instrumente o însoțesc."
+  ],
+  [
+   "De ce fanfara cântă bine în aer liber?",
+   "alămurile și tobele sună puternic",
+   [
+    "are instrumente foarte mici",
+    "cântă doar încet",
+    "nu are dirijor"
+   ],
+   "Sunetul lor se aude departe."
+  ],
+  [
+   "Flautul e azi de obicei din metal. Din ce familie face parte?",
+   "suflători de lemn",
+   [
+    "suflători de alamă",
+    "coarde",
+    "percuție"
+   ],
+   "Odinioară era din lemn, iar buzele nu vibrează pe muștiuc."
+  ],
+  [
+   "Unde stă de obicei percuția în orchestră?",
+   "în spate",
+   [
+    "în față, lângă dirijor",
+    "în mijloc, între coarde",
+    "nu stă în orchestră"
+   ],
+   "Coardele stau în față."
+  ],
+  [
+   "Cu ce se ajută adesea dirijorul?",
+   "cu o baghetă",
+   [
+    "cu un arcuș",
+    "cu un ciocănel",
+    "cu un fluier"
+   ],
+   "Bagheta arată timpii."
+  ],
+  [
+   "În orchestra clasei, tobițele bat...",
+   "timpul tare",
+   [
+    "tot timpul foarte încet",
+    "doar la final",
+    "niciodată"
+   ],
+   "Așa marcăm accentul.",
+   "🥁"
+  ],
+  [
+   "În orchestra clasei, clopoțeii sună...",
+   "la sfârșitul fiecărui vers",
+   [
+    "tot timpul",
+    "doar la început",
+    "niciodată"
+   ],
+   "Clopoțeii marchează sfârșitul versurilor.",
+   "🔔"
+  ],
+  [
+   "Care sunet NU este din natură?",
+   "sunetul viorii",
+   [
+    "ploaia care răpăie",
+    "vântul care șuieră",
+    "pasărea care ciripește"
+   ],
+   "Vioara e instrument muzical."
+  ],
+  [
+   "Cățelul latră, pisica miaună. Le deosebim după...",
+   "timbru",
+   [
+    "durată",
+    "măsură",
+    "înălțime doar"
+   ],
+   "Fiecare are culoarea lui de sunet.",
+   "🐶"
+  ],
+  [
+   "De ce fratele mai mare are vocea mai groasă decât anul trecut?",
+   "vocea băieților coboară când cresc",
+   [
+    "a cântat prea tare",
+    "a răcit",
+    "a învățat altă notă"
+   ],
+   "E un lucru firesc."
+  ],
+  [
+   "La copiii mici, fetele și băieții au voci...",
+   "asemănătoare",
+   [
+    "foarte diferite",
+    "de bas",
+    "de tenor"
+   ],
+   "Diferența apare când cresc."
+  ],
+  [
+   "Cum îngrijim vocea?",
+   "cântăm cu glas firesc, fără țipete",
+   [
+    "țipăm cât mai des",
+    "cântăm tare când suntem răgușiți",
+    "forțăm notele înalte"
+   ],
+   "Vocea se poate obosi."
+  ],
+  [
+   "Care instrument e din familia coardelor, dar se poate și ciupi?",
+   "vioara",
+   [
+    "trompeta",
+    "toba",
+    "flautul"
+   ],
+   "Coardele se freacă cu arcușul sau se ciupesc."
+  ],
+  [
+   "Buciumul e un instrument...",
+   "de suflat, foarte lung",
+   [
+    "cu coarde, foarte mic",
+    "de percuție, rotund",
+    "cu clape, mare"
+   ],
+   "Păstorii îl folosesc la munte."
+  ],
+  [
+   "Fluierul și naiul se cântă amândouă...",
+   "suflând",
+   [
+    "ciupind",
+    "lovind",
+    "cu arcușul"
+   ],
+   "Sunt instrumente populare de suflat."
+  ],
+  [
+   "Cobza și țambalul au amândouă...",
+   "coarde",
+   [
+    "tuburi",
+    "clape",
+    "muștiuc"
+   ],
+   "Cobza: ciupite; țambalul: lovite."
+  ],
+  [
+   "Xilofonul face parte din...",
+   "percuție",
+   [
+    "coarde",
+    "suflători de lemn",
+    "suflători de alamă"
+   ],
+   "Lovim plăcuțele cu bețișoare."
+  ],
+  [
+   "Triangulul face parte din...",
+   "percuție",
+   [
+    "coarde",
+    "suflători de alamă",
+    "suflători de lemn"
+   ],
+   "Se lovește cu o vergea."
+  ],
+  [
+   "Pianul pare doar un instrument cu clape, dar înăuntru are coarde.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Ciocănelele lovesc coardele."
+  ],
+  [
+   "Tuba sună mai sus decât trompeta.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Tuba e mai mare, sună mai jos."
+  ],
+  [
+   "Oboiul face parte din suflătorii de lemn.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Flaut, clarinet, oboi, fagot."
+  ],
+  [
+   "Ce leagă solistul, duetul și corul?",
+   "toți cântă cu vocea",
+   [
+    "toți sunt instrumente de coarde",
+    "toți bat toba",
+    "toți conduc orchestra"
+   ],
+   "Diferă doar numărul cântăreților."
+  ]
+ ],
+ "greu": [
+  [
+   "Două sunete au aceeași înălțime, durată și tărie, dar le deosebim. Prin ce?",
+   "prin timbru",
+   [
+    "prin tempo",
+    "prin măsură",
+    "prin pauză"
+   ],
+   "A patra însușire: timbrul."
+  ],
+  [
+   "Ce însușire schimbi când treci de la vioară la flaut, pe aceeași notă?",
+   "timbrul",
+   [
+    "înălțimea",
+    "durata",
+    "măsura"
+   ],
+   "Aceeași notă, alt instrument."
+  ],
+  [
+   "Ce însușire schimbi când treci de la do la sol, pe același instrument?",
+   "înălțimea",
+   [
+    "timbrul",
+    "tăria",
+    "durata"
+   ],
+   "Do și sol sunt note diferite."
+  ],
+  [
+   "Ce însușire schimbi când ții nota mai mult?",
+   "durata",
+   [
+    "tăria",
+    "timbrul",
+    "înălțimea"
+   ],
+   "Lung sau scurt."
+  ],
+  [
+   "Mihai spune: „Dacă vioara cântă tare, sună ca trompeta.” Are dreptate?",
+   "nu, timbrul rămâne de vioară",
+   [
+    "da, tăria schimbă timbrul",
+    "da, dar doar pe note înalte",
+    "nu, devine flaut"
+   ],
+   "Timbrul nu e tăria."
+  ],
+  [
+   "Un instrument se suflă, e făcut din metal, dar buzele nu vibrează pe muștiuc. Din ce familie e?",
+   "suflători de lemn",
+   [
+    "suflători de alamă",
+    "coarde",
+    "percuție"
+   ],
+   "Este flautul."
+  ],
+  [
+   "De ce flautul nu e în familia alămurilor, deși e din metal?",
+   "buzele nu vibrează pe muștiuc",
+   [
+    "are coarde",
+    "se lovește",
+    "e prea mic"
+   ],
+   "Odinioară era din lemn."
+  ],
+  [
+   "Ce au în comun pianul și țambalul?",
+   "coarde lovite de ciocănele",
+   [
+    "coarde ciupite",
+    "tuburi suflate",
+    "muștiuc"
+   ],
+   "La amândouă ciocănelele lovesc coardele."
+  ],
+  [
+   "Ce au în comun vioara și cobza?",
+   "coarde",
+   [
+    "tuburi",
+    "clape",
+    "muștiuc"
+   ],
+   "Vioara: coarde frecate; cobza: coarde ciupite."
+  ],
+  [
+   "Ce au în comun naiul și trompeta?",
+   "se cântă suflând",
+   [
+    "au coarde",
+    "se lovesc",
+    "au clape"
+   ],
+   "Amândouă sunt de suflat."
+  ],
+  [
+   "Ce deosebește naiul de fluier?",
+   "naiul are mai multe tuburi lipite",
+   [
+    "naiul are coarde",
+    "fluierul se lovește",
+    "fluierul are clape"
+   ],
+   "Fluierul e un singur tub, cu găuri."
+  ],
+  [
+   "Ce instrument nu se potrivește: vioară, cobză, țambal, nai?",
+   "nai",
+   [
+    "vioară",
+    "cobză",
+    "țambal"
+   ],
+   "Naiul nu are coarde."
+  ],
+  [
+   "Ce instrument nu se potrivește: trompetă, tubă, trombon, oboi?",
+   "oboi",
+   [
+    "trompetă",
+    "tubă",
+    "trombon"
+   ],
+   "Oboiul e suflător de lemn."
+  ],
+  [
+   "Ce instrument nu se potrivește: tobă, xilofon, talgere, viola?",
+   "viola",
+   [
+    "tobă",
+    "xilofon",
+    "talgere"
+   ],
+   "Viola are coarde."
+  ],
+  [
+   "Ce instrument nu se potrivește: flaut, clarinet, fagot, corn?",
+   "corn",
+   [
+    "flaut",
+    "clarinet",
+    "fagot"
+   ],
+   "Cornul e din alamă."
+  ],
+  [
+   "Care pereche e corectă: instrument – familie?",
+   "fagot – suflători de lemn",
+   [
+    "fagot – suflători de alamă",
+    "corn – suflători de lemn",
+    "viola – percuție"
+   ],
+   "Fagotul e suflător de lemn."
+  ],
+  [
+   "Care pereche e greșită?",
+   "tuba – coarde",
+   [
+    "tuba – suflători de alamă",
+    "xilofonul – percuție",
+    "contrabasul – coarde"
+   ],
+   "Tuba e din alamă."
+  ],
+  [
+   "Care pereche instrument popular – mod de a cânta e corectă?",
+   "țambal – coarde lovite",
+   [
+    "cobză – coarde lovite",
+    "nai – coarde ciupite",
+    "bucium – coarde frecate"
+   ],
+   "Țambalul: coarde lovite cu ciocănele."
+  ],
+  [
+   "Care pereche instrument popular – mod de a cânta e greșită?",
+   "cobză – suflat",
+   [
+    "nai – suflat",
+    "țambal – lovit cu ciocănele",
+    "fluier – suflat"
+   ],
+   "Cobza are coarde ciupite."
+  ],
+  [
+   "Ordonează după mărime și sunet: vioara (mică), viola, violoncelul, contrabasul (mare). Care sună cel mai sus?",
+   "vioara",
+   [
+    "viola",
+    "violoncelul",
+    "contrabasul"
+   ],
+   "Cel mai mic sună cel mai sus."
+  ],
+  [
+   "Ordonează vocile din cor de la cea mai înaltă: bas, soprană, tenor, alto.",
+   "soprană, alto, tenor, bas",
+   [
+    "bas, tenor, alto, soprană",
+    "alto, soprană, bas, tenor",
+    "soprană, tenor, alto, bas"
+   ],
+   "Femeile sus, bărbații jos; în fiecare grup, sus apoi jos."
+  ],
+  [
+   "Ce grupă de voci se potrivește cu o femeie care cântă puțin mai jos decât sopranele?",
+   "alto",
+   [
+    "tenor",
+    "bas",
+    "soprană"
+   ],
+   "Alto: femei, mai jos."
+  ],
+  [
+   "Ce grupă de voci se potrivește cu un bărbat cu voce înaltă?",
+   "tenor",
+   [
+    "bas",
+    "alto",
+    "soprană"
+   ],
+   "Tenorii: bărbați, mai sus."
+  ],
+  [
+   "Un cor are soprane, alto, tenori și bași. Câte grupe de voci sunt de bărbați?",
+   "2",
+   [
+    "1",
+    "3",
+    "4"
+   ],
+   "Tenorii și bașii."
+  ],
+  [
+   "Un cor are 12 soprane, 10 alto, 8 tenori și 6 bași. Câți coriști are?",
+   "36",
+   [
+    "34",
+    "38",
+    "30"
+   ],
+   "12 + 10 + 8 + 6 = 36."
+  ],
+  [
+   "Orchestra are 4 familii. Dacă fiecare are 3 instrumente diferite, câte instrumente diferite sunt?",
+   "12",
+   [
+    "7",
+    "4",
+    "16"
+   ],
+   "4 × 3 = 12."
+  ],
+  [
+   "Un taraf are vioară, țambal, acordeon și contrabas. Care instrument cântă melodia?",
+   "vioara",
+   [
+    "contrabasul",
+    "acordeonul",
+    "țambalul"
+   ],
+   "Vioara conduce melodia; celelalte însoțesc."
+  ],
+  [
+   "Ce formație ai alege pentru o paradă în aer liber?",
+   "fanfara",
+   [
+    "duetul",
+    "taraful mic de cameră",
+    "un solist cu vioară"
+   ],
+   "Alămurile și percuția se aud departe."
+  ],
+  [
+   "Ce formație ai alege pentru o nuntă la sat?",
+   "taraful",
+   [
+    "orchestra simfonică",
+    "fanfara militară",
+    "un cor de bași"
+   ],
+   "Taraful cântă la sate și la nunți."
+  ],
+  [
+   "Ce instrument ai alege ca să suni ca un păstor la munte?",
+   "buciumul",
+   [
+    "tuba",
+    "vioara",
+    "xilofonul"
+   ],
+   "Buciumul e folosit de păstori."
+  ],
+  [
+   "Vrei un sunet jos și gros. Ce instrument alegi?",
+   "contrabasul",
+   [
+    "vioara",
+    "flautul",
+    "trompeta"
+   ],
+   "Cel mai mare dintre coarde."
+  ],
+  [
+   "Vrei un sunet înalt, lin, cu arcuș. Ce instrument alegi?",
+   "vioara",
+   [
+    "violoncelul",
+    "contrabasul",
+    "tuba"
+   ],
+   "Vioara e cea mai înaltă dintre coarde."
+  ],
+  [
+   "Vrei un sunet puternic, de metal, la o fanfară. Ce alegi?",
+   "trompeta",
+   [
+    "flautul",
+    "cobza",
+    "vioara"
+   ],
+   "Trompeta e strălucitoare."
+  ],
+  [
+   "Ghicitoare: am plăcuțe pe care le lovești cu bețișoare și cânt note. Ce sunt?",
+   "xilofonul",
+   [
+    "toba",
+    "talgerele",
+    "țambalul"
+   ],
+   "Xilofonul are plăcuțe care cântă note."
+  ],
+  [
+   "Ghicitoare: sunt cel mai mare dintre alămuri și sun foarte jos. Ce sunt?",
+   "tuba",
+   [
+    "trompeta",
+    "cornul",
+    "trombonul"
+   ],
+   "Tuba e mare și sună jos."
+  ],
+  [
+   "Ghicitoare: sunt de metal, mă lovești de altul ca mine și răsun puternic. Ce sunt?",
+   "talgerele",
+   [
+    "triangulul",
+    "xilofonul",
+    "timpanele"
+   ],
+   "Două talgere se lovesc unul de altul."
+  ],
+  [
+   "Ghicitoare: am tuburi de lungimi diferite, lipite. Tubul mai lung sună...",
+   "mai jos",
+   [
+    "mai sus",
+    "mai tare",
+    "mai scurt"
+   ],
+   "Ca la instrumente: mai mare, mai jos."
+  ],
+  [
+   "La nai, tubul mai scurt sună...",
+   "mai sus",
+   [
+    "mai jos",
+    "la fel",
+    "mai încet"
+   ],
+   "Mai mic = mai sus."
+  ],
+  [
+   "Ce face pianul diferit de țambal?",
+   "la pian apăsăm clape, la țambal ținem ciocănelele",
+   [
+    "la pian ciupim coardele",
+    "la țambal suflăm",
+    "pianul nu are coarde"
+   ],
+   "Amândouă au coarde lovite."
+  ],
+  [
+   "De ce dirijorul arată intrările?",
+   "ca fiecare grup să înceapă la momentul potrivit",
+   [
+    "ca să cânte el singur",
+    "ca să schimbe instrumentele",
+    "ca să oprească publicul"
+   ],
+   "Dirijorul coordonează orchestra."
+  ],
+  [
+   "Ce ar recunoaște un copil legat la ochi, ascultând vioara și flautul pe aceeași notă?",
+   "că sunt instrumente diferite",
+   [
+    "că una sună mai tare mereu",
+    "că notele sunt diferite",
+    "că nu se aude nimic"
+   ],
+   "Timbrul le deosebește."
+  ],
+  [
+   "Care afirmație este adevărată?",
+   "vocea de femeie e înaltă, dar mai plină decât a copilului",
+   [
+    "vocea de bărbat e cea mai înaltă",
+    "vocea de copil e cea mai joasă",
+    "toate vocile au același timbru"
+   ],
+   "Copil, femeie, bărbat: de sus în jos."
+  ],
+  [
+   "Care afirmație este falsă?",
+   "toba face parte din coarde",
+   [
+    "vioara face parte din coarde",
+    "fagotul e suflător de lemn",
+    "tuba sună mai jos decât trompeta"
+   ],
+   "Toba e de percuție."
+  ],
+  [
+   "Câte instrumente populare românești din listă au coarde: nai, fluier, bucium, cobză, țambal?",
+   "2",
+   [
+    "3",
+    "1",
+    "4"
+   ],
+   "Cobza și țambalul."
+  ],
+  [
+   "Câte instrumente populare din listă se suflă: nai, fluier, bucium, cobză, țambal?",
+   "3",
+   [
+    "2",
+    "4",
+    "5"
+   ],
+   "Naiul, fluierul, buciumul."
+  ],
+  [
+   "Orchestra clasei: clopoței, tobițe, voci, dirijor. Cine cântă melodia?",
+   "vocile",
+   [
+    "tobițele",
+    "clopoțeii",
+    "dirijorul"
+   ],
+   "Tobițele bat timpul, clopoțeii marchează versurile."
+  ],
+  [
+   "Ce instrument din orchestra clasei marchează timpul tare?",
+   "tobițele",
+   [
+    "clopoțeii",
+    "vocile",
+    "dirijorul"
+   ],
+   "Tobițele bat accentul."
+  ],
+  [
+   "Ce jucărie muzicală poți face din o cutie și boabe?",
+   "un maracas",
+   [
+    "un xilofon",
+    "o vioară",
+    "un nai"
+   ],
+   "Cutia cu boabe foșnește."
+  ],
+  [
+   "Alege jucăria muzicală care se lovește cu o vergea de metal.",
+   "triangulul",
+   [
+    "maracasul",
+    "fluierul",
+    "cobza"
+   ],
+   "Triangulul e un triunghi de metal."
+  ],
+  [
+   "Violoncelul e mai mare decât vioara și mai mic decât contrabasul. Cum sună?",
+   "între vioară și contrabas",
+   [
+    "mai sus decât vioara",
+    "mai jos decât contrabasul",
+    "la fel ca vioara"
+   ],
+   "Mărimea arată, de obicei, înălțimea."
+  ],
+  [
+   "Trombonul e între trompetă și tubă ca mărime. Cum sună?",
+   "mai jos decât trompeta, mai sus decât tuba",
+   [
+    "mai sus decât trompeta",
+    "mai jos decât tuba",
+    "exact ca tuba"
+   ],
+   "Mai mare = mai jos."
+  ],
+  [
+   "Un sunet e „lung și răsunător”, după ce lovești un instrument de metal mare dintr-o turlă. Ce e?",
+   "clopotul",
+   [
+    "toba mică",
+    "maracasul",
+    "vioara"
+   ],
+   "Clopotul răsună lung.",
+   "🔔"
+  ],
+  [
+   "De ce un elev cu vocea răgușită nu trebuie să cânte tare?",
+   "își poate forța și obosi vocea",
+   [
+    "vocea devine mai frumoasă",
+    "cântă mai sus",
+    "își schimbă timbrul în vioară"
+   ],
+   "Vocea se îngrijește."
+  ],
+  [
+   "Un instrument se ciupește și se ține în brațe, la muzica populară. Ce e?",
+   "cobza",
+   [
+    "țambalul",
+    "naiul",
+    "buciumul"
+   ],
+   "Cobza: coarde ciupite."
+  ],
+  [
+   "Câte familii ale orchestrei folosesc suflatul?",
+   "2",
+   [
+    "1",
+    "3",
+    "4"
+   ],
+   "Suflătorii de lemn și de alamă."
+  ]
+ ]
+}

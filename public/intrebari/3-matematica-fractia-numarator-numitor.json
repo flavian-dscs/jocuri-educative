@@ -1,0 +1,1850 @@
+{
+ "id": "3-matematica-fractia-numarator-numitor",
+ "titlu": "Fracția: numărătorul și numitorul; fracții subunitare și echiunitare",
+ "clasa": 3,
+ "materie": "matematica",
+ "usor": [
+  [
+   "Numărătorul ne spune…",
+   "câte părți am luat",
+   [
+    "în câte părți am împărțit",
+    "câți copii sunt",
+    "cât e întregul"
+   ],
+   "Numărătorul: câte părți luăm.",
+   "✋"
+  ],
+  [
+   "Adevărat sau fals? La fracția 2/5, numărătorul este 2.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Numărătorul este sus: 2.",
+   "⬆️"
+  ],
+  [
+   "Ce fracție e colorată? 🟩🟩🟩⬜",
+   "3/4",
+   [
+    "1/4",
+    "4/3",
+    "3/1"
+   ],
+   "3 părți colorate din 4.",
+   "🎨"
+  ],
+  [
+   "Scrie cu cifre: cinci șeptimi",
+   "5/7",
+   [
+    "7/5",
+    "5/8",
+    "1/7"
+   ],
+   "cinci = numărătorul, șeptimi = numitorul 7.",
+   "✍️"
+  ],
+  [
+   "Care este numărătorul fracției 4/10?",
+   "4",
+   [
+    "10",
+    "14",
+    "5"
+   ],
+   "Numărătorul este numărul de sus.",
+   "⬆️"
+  ],
+  [
+   "Care este numărătorul fracției 6/7?",
+   "6",
+   [
+    "7",
+    "13",
+    "1"
+   ],
+   "Numărătorul este numărul de sus.",
+   "⬆️"
+  ],
+  [
+   "Care este numărătorul fracției 2/10?",
+   "2",
+   [
+    "10",
+    "12",
+    "3"
+   ],
+   "Numărătorul este numărul de sus.",
+   "⬆️"
+  ],
+  [
+   "Ce fracție e colorată? 🟩🟩🟩⬜⬜⬜",
+   "3/6",
+   [
+    "6/3",
+    "3/3",
+    "3/7"
+   ],
+   "3 părți colorate din 6.",
+   "🎨"
+  ],
+  [
+   "Numitorul ne spune…",
+   "în câte părți am împărțit",
+   [
+    "câte părți am luat",
+    "cât costă",
+    "câte rămân"
+   ],
+   "Numitorul: numărul de părți egale.",
+   "🔪"
+  ],
+  [
+   "Care este numărătorul fracției 2/3?",
+   "2",
+   [
+    "3",
+    "5",
+    "1"
+   ],
+   "Numărătorul este numărul de sus.",
+   "⬆️"
+  ],
+  [
+   "Scrie cu cifre: patru noimi",
+   "4/9",
+   [
+    "9/4",
+    "4/10",
+    "1/9"
+   ],
+   "patru = numărătorul, noimi = numitorul 9.",
+   "✍️"
+  ],
+  [
+   "Scrie cu cifre: două treimi",
+   "2/3",
+   [
+    "3/2",
+    "2/4",
+    "1/3"
+   ],
+   "două = numărătorul, treimi = numitorul 3.",
+   "✍️"
+  ],
+  [
+   "Numitorul lui 3/7 este…",
+   "7",
+   [
+    "3",
+    "10",
+    "4"
+   ],
+   "Numitorul e jos: 7.",
+   "⬇️"
+  ],
+  [
+   "Care este numitorul fracției 4/4?",
+   "4",
+   [
+    "8",
+    "5",
+    "3"
+   ],
+   "Numitorul este numărul de jos.",
+   "⬇️"
+  ],
+  [
+   "Care este numărătorul fracției 5/8?",
+   "5",
+   [
+    "8",
+    "13",
+    "6"
+   ],
+   "Numărătorul este numărul de sus.",
+   "⬆️"
+  ],
+  [
+   "Care fracție este echiunitară?",
+   "3/3",
+   [
+    "2/3",
+    "1/3",
+    "3/4"
+   ],
+   "Echiunitară: numărătorul egal cu numitorul.",
+   "🟰"
+  ],
+  [
+   "Care este numitorul fracției 5/8?",
+   "8",
+   [
+    "5",
+    "13",
+    "9"
+   ],
+   "Numitorul este numărul de jos.",
+   "⬇️"
+  ],
+  [
+   "Care fracție este echiunitară?",
+   "6/6",
+   [
+    "5/6",
+    "1/6",
+    "6/7"
+   ],
+   "Echiunitară: numărătorul egal cu numitorul.",
+   "🟰"
+  ],
+  [
+   "Adevărat sau fals? 5/5 este o fracție subunitară.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "5/5 este echiunitară: un întreg.",
+   "🟰"
+  ],
+  [
+   "Scrie cu cifre: trei optimi",
+   "3/8",
+   [
+    "8/3",
+    "3/9",
+    "1/8"
+   ],
+   "trei = numărătorul, optimi = numitorul 8.",
+   "✍️"
+  ],
+  [
+   "Care este numitorul fracției 2/7?",
+   "7",
+   [
+    "2",
+    "9",
+    "8"
+   ],
+   "Numitorul este numărul de jos.",
+   "⬇️"
+  ],
+  [
+   "Ce fracție e colorată? 🟩🟩🟩🟩⬜⬜",
+   "4/6",
+   [
+    "2/6",
+    "6/4",
+    "4/2"
+   ],
+   "4 părți colorate din 6.",
+   "🎨"
+  ],
+  [
+   "Scrie cu cifre: cinci șesimi",
+   "5/6",
+   [
+    "6/5",
+    "5/7",
+    "1/6"
+   ],
+   "cinci = numărătorul, șesimi = numitorul 6.",
+   "✍️"
+  ],
+  [
+   "Care fracție este echiunitară?",
+   "10/10",
+   [
+    "9/10",
+    "1/10",
+    "9/8"
+   ],
+   "Echiunitară: numărătorul egal cu numitorul.",
+   "🟰"
+  ],
+  [
+   "Care este numitorul fracției 1/5?",
+   "5",
+   [
+    "1",
+    "6",
+    "4"
+   ],
+   "Numitorul este numărul de jos.",
+   "⬇️"
+  ],
+  [
+   "Care este numitorul fracției 3/4?",
+   "4",
+   [
+    "3",
+    "7",
+    "5"
+   ],
+   "Numitorul este numărul de jos.",
+   "⬇️"
+  ],
+  [
+   "Numărul de sus al unei fracții se numește…",
+   "numărător",
+   [
+    "numitor",
+    "produs",
+    "factor"
+   ],
+   "Numărătorul spune câte părți am luat.",
+   "⬆️"
+  ],
+  [
+   "Linia dintre numărător și numitor se numește…",
+   "linie de fracție",
+   [
+    "linie frântă",
+    "segment",
+    "axă"
+   ],
+   "Ea desparte numărătorul de numitor.",
+   "➖"
+  ],
+  [
+   "Scrie cu cifre: două șesimi",
+   "2/6",
+   [
+    "6/2",
+    "2/7",
+    "1/6"
+   ],
+   "două = numărătorul, șesimi = numitorul 6.",
+   "✍️"
+  ],
+  [
+   "Care este numitorul fracției 1/3?",
+   "3",
+   [
+    "1",
+    "4",
+    "2"
+   ],
+   "Numitorul este numărul de jos.",
+   "⬇️"
+  ],
+  [
+   "Care este numitorul fracției 1/8?",
+   "8",
+   [
+    "1",
+    "9",
+    "7"
+   ],
+   "Numitorul este numărul de jos.",
+   "⬇️"
+  ],
+  [
+   "Ce fracție e colorată? 🟩⬜⬜⬜⬜⬜⬜",
+   "1/7",
+   [
+    "6/7",
+    "7/1",
+    "1/6"
+   ],
+   "O parte colorată din 7.",
+   "🎨"
+  ],
+  [
+   "O fracție cu numărătorul mai mic decât numitorul se numește…",
+   "subunitară",
+   [
+    "echiunitară",
+    "întreagă",
+    "dublă"
+   ],
+   "Ea este mai mică decât un întreg.",
+   "📉"
+  ],
+  [
+   "Ce fracție e colorată? 🟩⬜⬜⬜⬜⬜",
+   "1/6",
+   [
+    "5/6",
+    "6/1",
+    "1/5"
+   ],
+   "O parte colorată din 6.",
+   "🎨"
+  ],
+  [
+   "Scrie cu cifre: trei șesimi",
+   "3/6",
+   [
+    "6/3",
+    "3/7",
+    "1/6"
+   ],
+   "trei = numărătorul, șesimi = numitorul 6.",
+   "✍️"
+  ],
+  [
+   "Cum se citește 3/4?",
+   "trei pătrimi",
+   [
+    "patru treimi",
+    "trei sferturi și o pătrime",
+    "o pătrime"
+   ],
+   "3 părți din 4: trei pătrimi (sferturi).",
+   "🗣️"
+  ],
+  [
+   "Care este numitorul fracției 5/10?",
+   "10",
+   [
+    "5",
+    "15",
+    "11"
+   ],
+   "Numitorul este numărul de jos.",
+   "⬇️"
+  ],
+  [
+   "Care fracție este echiunitară?",
+   "4/4",
+   [
+    "3/4",
+    "1/4",
+    "4/5"
+   ],
+   "Echiunitară: numărătorul egal cu numitorul.",
+   "🟰"
+  ],
+  [
+   "Ce fracție e colorată? 🟩🟩⬜",
+   "2/3",
+   [
+    "1/3",
+    "3/2",
+    "2/1"
+   ],
+   "2 părți colorate din 3.",
+   "🎨"
+  ],
+  [
+   "Scrie cu cifre: șapte noimi",
+   "7/9",
+   [
+    "9/7",
+    "7/10",
+    "1/9"
+   ],
+   "șapte = numărătorul, noimi = numitorul 9.",
+   "✍️"
+  ],
+  [
+   "Scrie cu cifre: patru șesimi",
+   "4/6",
+   [
+    "6/4",
+    "4/7",
+    "1/6"
+   ],
+   "patru = numărătorul, șesimi = numitorul 6.",
+   "✍️"
+  ],
+  [
+   "O fracție cu numărătorul egal cu numitorul se numește…",
+   "echiunitară",
+   [
+    "subunitară",
+    "jumătate",
+    "zecime"
+   ],
+   "Ea este egală cu un întreg.",
+   "🟰"
+  ],
+  [
+   "Ce fracție e colorată? 🟩🟩⬜⬜",
+   "2/4",
+   [
+    "4/2",
+    "2/2",
+    "2/5"
+   ],
+   "2 părți colorate din 4.",
+   "🎨"
+  ],
+  [
+   "Care este numitorul fracției 8/9?",
+   "9",
+   [
+    "8",
+    "17",
+    "10"
+   ],
+   "Numitorul este numărul de jos.",
+   "⬇️"
+  ],
+  [
+   "Care este numărătorul fracției 1/3?",
+   "1",
+   [
+    "3",
+    "4",
+    "2"
+   ],
+   "Numărătorul este numărul de sus.",
+   "⬆️"
+  ],
+  [
+   "Ce fracție e colorată? 🟩🟩🟩🟩🟩⬜⬜⬜",
+   "5/8",
+   [
+    "3/8",
+    "8/5",
+    "5/3"
+   ],
+   "5 părți colorate din 8.",
+   "🎨"
+  ],
+  [
+   "Care este numărătorul fracției 2/7?",
+   "2",
+   [
+    "7",
+    "9",
+    "3"
+   ],
+   "Numărătorul este numărul de sus.",
+   "⬆️"
+  ],
+  [
+   "Care este numărătorul fracției 2/4?",
+   "2",
+   [
+    "4",
+    "6",
+    "3"
+   ],
+   "Numărătorul este numărul de sus.",
+   "⬆️"
+  ],
+  [
+   "Care este numitorul fracției 2/2?",
+   "2",
+   [
+    "4",
+    "3",
+    "1"
+   ],
+   "Numitorul este numărul de jos.",
+   "⬇️"
+  ],
+  [
+   "Care fracție este echiunitară?",
+   "9/9",
+   [
+    "8/9",
+    "1/9",
+    "9/10"
+   ],
+   "Echiunitară: numărătorul egal cu numitorul.",
+   "🟰"
+  ],
+  [
+   "Scrie cu cifre: două cincimi",
+   "2/5",
+   [
+    "5/2",
+    "2/6",
+    "1/5"
+   ],
+   "două = numărătorul, cincimi = numitorul 5.",
+   "✍️"
+  ],
+  [
+   "Care fracție este echiunitară?",
+   "7/7",
+   [
+    "6/7",
+    "1/7",
+    "7/8"
+   ],
+   "Echiunitară: numărătorul egal cu numitorul.",
+   "🟰"
+  ],
+  [
+   "Numărul de jos al unei fracții se numește…",
+   "numitor",
+   [
+    "numărător",
+    "cât",
+    "rest"
+   ],
+   "Numitorul spune în câte părți am împărțit.",
+   "⬇️"
+  ],
+  [
+   "Ce fracție e colorată? 🟩⬜⬜⬜⬜",
+   "1/5",
+   [
+    "4/5",
+    "5/1",
+    "1/4"
+   ],
+   "O parte colorată din 5.",
+   "🎨"
+  ],
+  [
+   "4/4 înseamnă…",
+   "un întreg",
+   [
+    "o pătrime",
+    "o jumătate",
+    "patru întregi"
+   ],
+   "Am luat toate cele 4 părți.",
+   "🟰"
+  ],
+  [
+   "Care este numitorul fracției 1/7?",
+   "7",
+   [
+    "1",
+    "8",
+    "6"
+   ],
+   "Numitorul este numărul de jos.",
+   "⬇️"
+  ]
+ ],
+ "normal": [
+  [
+   "Din 7 baloane, 3 sunt albastre. Ce fracție din baloane sunt albastre?",
+   "3/7",
+   [
+    "7/3",
+    "4/7",
+    "3/4"
+   ],
+   "3 din 7: 3/7.",
+   "🎈"
+  ],
+  [
+   "Cum se citește fracția 4/5?",
+   "patru cincimi",
+   [
+    "o cincime",
+    "cinci pătrimi",
+    "patru șesimi"
+   ],
+   "Numărătorul se citește primul, apoi numele părții.",
+   "🗣️"
+  ],
+  [
+   "Din 9 baloane, 4 sunt albastre. Ce fracție din baloane sunt albastre?",
+   "4/9",
+   [
+    "9/4",
+    "5/9",
+    "4/5"
+   ],
+   "4 din 9: 4/9.",
+   "🎈"
+  ],
+  [
+   "Din 7 bile, 5 sunt roșii. Ce fracție din bile sunt roșii?",
+   "5/7",
+   [
+    "7/5",
+    "2/7",
+    "5/2"
+   ],
+   "5 din 7: 5/7.",
+   "🔴"
+  ],
+  [
+   "Din 5 creioane, 3 sunt verzi. Ce fracție din creioane sunt verzi?",
+   "3/5",
+   [
+    "5/3",
+    "2/5",
+    "3/2"
+   ],
+   "3 din 5: 3/5.",
+   "✏️"
+  ],
+  [
+   "Cum se citește fracția 4/7?",
+   "patru șeptimi",
+   [
+    "trei șeptimi",
+    "șapte pătrimi",
+    "patru optimi"
+   ],
+   "Numărătorul se citește primul, apoi numele părții.",
+   "🗣️"
+  ],
+  [
+   "Din 10 baloane, 6 sunt albastre. Ce fracție din baloane sunt albastre?",
+   "6/10",
+   [
+    "10/6",
+    "4/10",
+    "6/4"
+   ],
+   "6 din 10: 6/10.",
+   "🎈"
+  ],
+  [
+   "Din 8 steluțe, 5 sunt colorate. Ce fracție din steluțe sunt colorate?",
+   "5/8",
+   [
+    "8/5",
+    "3/8",
+    "5/3"
+   ],
+   "5 din 8: 5/8.",
+   "⭐"
+  ],
+  [
+   "Numărătorul este 1, iar numitorul este cu 3 mai mare. Care este fracția?",
+   "1/4",
+   [
+    "4/1",
+    "1/3",
+    "1/5"
+   ],
+   "Numitorul: 1 + 3 = 4; fracția 1/4.",
+   "🧩"
+  ],
+  [
+   "Care fracție este subunitară?",
+   "3/9",
+   [
+    "10/9",
+    "9/9",
+    "11/9"
+   ],
+   "Subunitară: numărătorul mai mic decât numitorul.",
+   "📉"
+  ],
+  [
+   "Care fracție este subunitară?",
+   "6/8",
+   [
+    "9/8",
+    "10/8",
+    "8/8"
+   ],
+   "Subunitară: numărătorul mai mic decât numitorul.",
+   "📉"
+  ],
+  [
+   "Care fracție este subunitară?",
+   "1/9",
+   [
+    "9/9",
+    "11/9",
+    "10/9"
+   ],
+   "Subunitară: numărătorul mai mic decât numitorul.",
+   "📉"
+  ],
+  [
+   "Ce numitor are fracția care înseamnă un întreg tăiat în 6 părți egale?",
+   "6",
+   [
+    "1",
+    "3",
+    "12"
+   ],
+   "Șesimi: numitorul 6.",
+   "⬇️"
+  ],
+  [
+   "Din 8 bile, 3 sunt roșii. Ce fracție din bile sunt roșii?",
+   "3/8",
+   [
+    "8/3",
+    "5/8",
+    "3/5"
+   ],
+   "3 din 8: 3/8.",
+   "🔴"
+  ],
+  [
+   "Care fracție este subunitară?",
+   "2/5",
+   [
+    "6/5",
+    "7/5",
+    "5/5"
+   ],
+   "Subunitară: numărătorul mai mic decât numitorul.",
+   "📉"
+  ],
+  [
+   "Care fracție este subunitară?",
+   "4/7",
+   [
+    "7/7",
+    "8/7",
+    "9/7"
+   ],
+   "Subunitară: numărătorul mai mic decât numitorul.",
+   "📉"
+  ],
+  [
+   "Ce fracție e colorată? 🟩🟩⬜⬜⬜⬜",
+   "2/6",
+   [
+    "6/2",
+    "2/4",
+    "4/6"
+   ],
+   "Două șesimi: 2 din 6.",
+   "🎨"
+  ],
+  [
+   "Numărătorul este 4, iar numitorul este cu 3 mai mare. Care este fracția?",
+   "4/7",
+   [
+    "7/4",
+    "4/3",
+    "4/8"
+   ],
+   "Numitorul: 4 + 3 = 7; fracția 4/7.",
+   "🧩"
+  ],
+  [
+   "Numărătorul este 3, iar numitorul este cu 1 mai mare. Care este fracția?",
+   "3/4",
+   [
+    "4/3",
+    "3/1",
+    "3/5"
+   ],
+   "Numitorul: 3 + 1 = 4; fracția 3/4.",
+   "🧩"
+  ],
+  [
+   "Din 4 baloane, 2 sunt albastre. Ce fracție din baloane sunt albastre?",
+   "2/4",
+   [
+    "4/2",
+    "2/2",
+    "2/6"
+   ],
+   "2 din 4: 2/4.",
+   "🎈"
+  ],
+  [
+   "Care fracție este subunitară?",
+   "2/10",
+   [
+    "10/10",
+    "11/10",
+    "12/10"
+   ],
+   "Subunitară: numărătorul mai mic decât numitorul.",
+   "📉"
+  ],
+  [
+   "O fracție subunitară este…",
+   "mai mică decât un întreg",
+   [
+    "egală cu un întreg",
+    "mai mare decât un întreg",
+    "egală cu zero"
+   ],
+   "Am luat mai puține părți decât toate.",
+   "📉"
+  ],
+  [
+   "Cum se citește fracția 1/5?",
+   "o cincime",
+   [
+    "patru cincimi",
+    "cinci doimi",
+    "o șesime"
+   ],
+   "Numărătorul se citește primul, apoi numele părții.",
+   "🗣️"
+  ],
+  [
+   "Cum se citește fracția 5/8?",
+   "cinci optimi",
+   [
+    "trei optimi",
+    "opt cincimi",
+    "cinci noimi"
+   ],
+   "Numărătorul se citește primul, apoi numele părții.",
+   "🗣️"
+  ],
+  [
+   "Numărătorul este 1, iar numitorul este cu 4 mai mare. Care este fracția?",
+   "1/5",
+   [
+    "5/1",
+    "1/4",
+    "1/6"
+   ],
+   "Numitorul: 1 + 4 = 5; fracția 1/5.",
+   "🧩"
+  ],
+  [
+   "Numărătorul este 2, iar numitorul este cu 2 mai mare. Care este fracția?",
+   "2/4",
+   [
+    "4/2",
+    "2/2",
+    "2/5"
+   ],
+   "Numitorul: 2 + 2 = 4; fracția 2/4.",
+   "🧩"
+  ],
+  [
+   "Cum se citește fracția 3/8?",
+   "trei optimi",
+   [
+    "cinci optimi",
+    "opt treimi",
+    "trei noimi"
+   ],
+   "Numărătorul se citește primul, apoi numele părții.",
+   "🗣️"
+  ],
+  [
+   "Din 6 bile, 4 sunt roșii. Ce fracție din bile sunt roșii?",
+   "4/6",
+   [
+    "6/4",
+    "2/6",
+    "4/2"
+   ],
+   "4 din 6: 4/6.",
+   "🔴"
+  ],
+  [
+   "Numărătorul este 3, iar numitorul este cu 2 mai mare. Care este fracția?",
+   "3/5",
+   [
+    "5/3",
+    "3/2",
+    "3/6"
+   ],
+   "Numitorul: 3 + 2 = 5; fracția 3/5.",
+   "🧩"
+  ],
+  [
+   "Cum se citește fracția 3/4?",
+   "trei pătrimi",
+   [
+    "o pătrime",
+    "patru treimi",
+    "trei cincimi"
+   ],
+   "Numărătorul se citește primul, apoi numele părții.",
+   "🗣️"
+  ],
+  [
+   "Cum se citește fracția 5/10?",
+   "cinci zecimi",
+   [
+    "șase zecimi",
+    "zece cincimi",
+    "cinci noimi"
+   ],
+   "Numărătorul se citește primul, apoi numele părții.",
+   "🗣️"
+  ],
+  [
+   "Care fracție este subunitară?",
+   "4/8",
+   [
+    "9/8",
+    "8/8",
+    "10/8"
+   ],
+   "Subunitară: numărătorul mai mic decât numitorul.",
+   "📉"
+  ],
+  [
+   "Din 9 steluțe, 7 sunt colorate. Ce fracție din steluțe sunt colorate?",
+   "7/9",
+   [
+    "9/7",
+    "2/9",
+    "7/2"
+   ],
+   "7 din 9: 7/9.",
+   "⭐"
+  ],
+  [
+   "Care fracție este subunitară?",
+   "2/4",
+   [
+    "4/4",
+    "6/4",
+    "5/4"
+   ],
+   "Subunitară: numărătorul mai mic decât numitorul.",
+   "📉"
+  ],
+  [
+   "Care fracție este subunitară?",
+   "1/4",
+   [
+    "4/4",
+    "5/4",
+    "6/4"
+   ],
+   "Subunitară: numărătorul mai mic decât numitorul.",
+   "📉"
+  ],
+  [
+   "Din 7 baloane, 6 sunt albastre. Ce fracție din baloane sunt albastre?",
+   "6/7",
+   [
+    "7/6",
+    "1/7",
+    "6/1"
+   ],
+   "6 din 7: 6/7.",
+   "🎈"
+  ],
+  [
+   "Ce număr completează fracția echiunitară ___/8?",
+   "8",
+   [
+    "1",
+    "7",
+    "9"
+   ],
+   "Echiunitară: numărătorul = numitorul.",
+   "🟰"
+  ],
+  [
+   "Cum se citește fracția 6/10?",
+   "șase zecimi",
+   [
+    "patru zecimi",
+    "zece șesimi",
+    "șase noimi"
+   ],
+   "Numărătorul se citește primul, apoi numele părții.",
+   "🗣️"
+  ],
+  [
+   "Numărătorul este 8, iar numitorul este cu 2 mai mare. Care este fracția?",
+   "8/10",
+   [
+    "10/8",
+    "8/2",
+    "8/9"
+   ],
+   "Numitorul: 8 + 2 = 10; fracția 8/10.",
+   "🧩"
+  ],
+  [
+   "Cum se citește fracția 5/6?",
+   "cinci șesimi",
+   [
+    "o șesime",
+    "șase cincimi",
+    "cinci șeptimi"
+   ],
+   "Numărătorul se citește primul, apoi numele părții.",
+   "🗣️"
+  ],
+  [
+   "Care fracție este subunitară?",
+   "7/10",
+   [
+    "11/10",
+    "12/10",
+    "10/10"
+   ],
+   "Subunitară: numărătorul mai mic decât numitorul.",
+   "📉"
+  ],
+  [
+   "Care fracție este subunitară?",
+   "3/7",
+   [
+    "7/7",
+    "8/7",
+    "9/7"
+   ],
+   "Subunitară: numărătorul mai mic decât numitorul.",
+   "📉"
+  ],
+  [
+   "Ce fracție se citește „cinci optimi”?",
+   "5/8",
+   [
+    "8/5",
+    "5/80",
+    "1/5"
+   ],
+   "Cinci = numărător; optimi = numitor 8.",
+   "🗣️"
+  ],
+  [
+   "Cum se citește fracția 2/3?",
+   "două treimi",
+   [
+    "o treime",
+    "trei doimi",
+    "două pătrimi"
+   ],
+   "Numărătorul se citește primul, apoi numele părții.",
+   "🗣️"
+  ],
+  [
+   "Care fracție NU este subunitară?",
+   "9/9",
+   [
+    "8/9",
+    "1/9",
+    "5/9"
+   ],
+   "9/9 este echiunitară.",
+   "🔎"
+  ],
+  [
+   "Ce fracție se citește „șapte zecimi”?",
+   "7/10",
+   [
+    "10/7",
+    "7/100",
+    "1/7"
+   ],
+   "Șapte = numărător; zecimi = numitor 10.",
+   "🔟"
+  ],
+  [
+   "Numărătorul este 8, iar numitorul este cu 1 mai mare. Care este fracția?",
+   "8/9",
+   [
+    "9/8",
+    "8/1",
+    "8/10"
+   ],
+   "Numitorul: 8 + 1 = 9; fracția 8/9.",
+   "🧩"
+  ],
+  [
+   "Cum se citește fracția 1/7?",
+   "o șeptime",
+   [
+    "șase șeptimi",
+    "șapte doimi",
+    "o optime"
+   ],
+   "Numărătorul se citește primul, apoi numele părții.",
+   "🗣️"
+  ],
+  [
+   "Cum se citește fracția 3/5?",
+   "trei cincimi",
+   [
+    "două cincimi",
+    "cinci treimi",
+    "trei șesimi"
+   ],
+   "Numărătorul se citește primul, apoi numele părții.",
+   "🗣️"
+  ],
+  [
+   "Cum se citește fracția 1/4?",
+   "o pătrime",
+   [
+    "trei pătrimi",
+    "patru doimi",
+    "o cincime"
+   ],
+   "Numărătorul se citește primul, apoi numele părții.",
+   "🗣️"
+  ],
+  [
+   "Din 9 bile, 2 sunt roșii. Ce fracție din bile sunt roșii?",
+   "2/9",
+   [
+    "9/2",
+    "7/9",
+    "2/7"
+   ],
+   "2 din 9: 2/9.",
+   "🔴"
+  ],
+  [
+   "Numărătorul este 3, iar numitorul este cu 4 mai mare. Care este fracția?",
+   "3/7",
+   [
+    "7/3",
+    "3/4",
+    "3/8"
+   ],
+   "Numitorul: 3 + 4 = 7; fracția 3/7.",
+   "🧩"
+  ],
+  [
+   "Din 5 baloane, 2 s-au spart. Ce fracție din baloane s-au spart?",
+   "2/5",
+   [
+    "3/5",
+    "5/2",
+    "2/3"
+   ],
+   "2 din 5.",
+   "🎈"
+  ],
+  [
+   "Numărătorul este 1, iar numitorul este cu 2 mai mare. Care este fracția?",
+   "1/3",
+   [
+    "3/1",
+    "1/2",
+    "1/4"
+   ],
+   "Numitorul: 1 + 2 = 3; fracția 1/3.",
+   "🧩"
+  ],
+  [
+   "Adevărat sau fals? În fracția 4/9, numitorul arată că întregul are 9 părți egale.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Numitorul 9: 9 părți egale.",
+   "⬇️"
+  ],
+  [
+   "Din 10 bile, 9 sunt roșii. Ce fracție din bile sunt roșii?",
+   "9/10",
+   [
+    "10/9",
+    "1/10",
+    "9/1"
+   ],
+   "9 din 10: 9/10.",
+   "🔴"
+  ]
+ ],
+ "greu": [
+  [
+   "Numitorul fracției este 6, iar numărătorul este cu 1 mai mic. Care este fracția?",
+   "5/6",
+   [
+    "1/6",
+    "6/5",
+    "5/1"
+   ],
+   "Numărătorul: 6 − 1 = 5.",
+   "🧩"
+  ],
+  [
+   "Într-o echipă sunt 2 fete și 6 băieți. Ce fracție din echipă sunt fetele?",
+   "2/8",
+   [
+    "2/6",
+    "6/8",
+    "8/2"
+   ],
+   "În total 8 copii; fetele: 2 din 8.",
+   "👧"
+  ],
+  [
+   "Numitorul fracției este 8, iar numărătorul este cu 2 mai mic. Care este fracția?",
+   "6/8",
+   [
+    "2/8",
+    "8/6",
+    "6/2"
+   ],
+   "Numărătorul: 8 − 2 = 6.",
+   "🧩"
+  ],
+  [
+   "Câte fracții subunitare cu numitorul 7 au numărătorul mai mare decât 2?",
+   "4",
+   [
+    "5",
+    "6",
+    "2"
+   ],
+   "Numărătorii posibili: de la 3 la 6.",
+   "🧩"
+  ],
+  [
+   "Ce fracție este mai aproape de un întreg?",
+   "9/10",
+   [
+    "1/10",
+    "5/10",
+    "3/10"
+   ],
+   "Îi lipsește o singură zecime.",
+   "🎯"
+  ],
+  [
+   "Din 6 flori, 2 sunt galbene. Ce fracție din flori NU sunt galbene?",
+   "4/6",
+   [
+    "2/6",
+    "4/2",
+    "6/4"
+   ],
+   "6 − 2 = 4; fracția 4/6.",
+   "🌼"
+  ],
+  [
+   "Numitorul fracției este 8, iar numărătorul este cu 6 mai mic. Care este fracția?",
+   "2/8",
+   [
+    "6/8",
+    "8/2",
+    "2/6"
+   ],
+   "Numărătorul: 8 − 6 = 2.",
+   "🧩"
+  ],
+  [
+   "Câte fracții subunitare cu numitorul 7 au numărătorul mai mare decât 3?",
+   "3",
+   [
+    "4",
+    "6",
+    "5"
+   ],
+   "Numărătorii posibili: de la 4 la 6.",
+   "🧩"
+  ],
+  [
+   "Din 5 flori, 2 sunt galbene. Ce fracție din flori NU sunt galbene?",
+   "3/5",
+   [
+    "2/5",
+    "3/2",
+    "5/3"
+   ],
+   "5 − 2 = 3; fracția 3/5.",
+   "🌼"
+  ],
+  [
+   "Numitorul fracției este 3, iar numărătorul este cu 2 mai mic. Care este fracția?",
+   "1/3",
+   [
+    "2/3",
+    "3/1",
+    "1/2"
+   ],
+   "Numărătorul: 3 − 2 = 1.",
+   "🧩"
+  ],
+  [
+   "Într-o echipă sunt 4 fete și 2 băieți. Ce fracție din echipă sunt fetele?",
+   "4/6",
+   [
+    "4/2",
+    "2/6",
+    "6/4"
+   ],
+   "În total 6 copii; fetele: 4 din 6.",
+   "👧"
+  ],
+  [
+   "Din 10 bile, 8 sunt roșii. Ce fracție din bile NU sunt roșii?",
+   "2/10",
+   [
+    "8/10",
+    "2/8",
+    "10/2"
+   ],
+   "10 − 8 = 2; fracția 2/10.",
+   "🔴"
+  ],
+  [
+   "Din 9 bile, 3 sunt roșii. Ce fracție din bile NU sunt roșii?",
+   "6/9",
+   [
+    "3/9",
+    "6/3",
+    "9/6"
+   ],
+   "9 − 3 = 6; fracția 6/9.",
+   "🔴"
+  ],
+  [
+   "Într-o echipă sunt 4 fete și 5 băieți. Ce fracție din echipă sunt fetele?",
+   "4/9",
+   [
+    "4/5",
+    "5/9",
+    "9/4"
+   ],
+   "În total 9 copii; fetele: 4 din 9.",
+   "👧"
+  ],
+  [
+   "Câte fracții subunitare cu numitorul 8 au numărătorul mai mare decât 5?",
+   "2",
+   [
+    "3",
+    "7",
+    "5"
+   ],
+   "Numărătorii posibili: de la 6 la 7.",
+   "🧩"
+  ],
+  [
+   "Numitorul fracției este 5, iar numărătorul este cu 1 mai mic. Care este fracția?",
+   "4/5",
+   [
+    "1/5",
+    "5/4",
+    "4/1"
+   ],
+   "Numărătorul: 5 − 1 = 4.",
+   "🧩"
+  ],
+  [
+   "Din 5 steluțe, 3 sunt colorate. Ce fracție din steluțe NU sunt colorate?",
+   "2/5",
+   [
+    "3/5",
+    "2/3",
+    "5/2"
+   ],
+   "5 − 3 = 2; fracția 2/5.",
+   "⭐"
+  ],
+  [
+   "Câte fracții subunitare cu numitorul 5 au numărătorul mai mare decât 2?",
+   "2",
+   [
+    "3",
+    "4",
+    "1"
+   ],
+   "Numărătorii posibili: de la 3 la 4.",
+   "🧩"
+  ],
+  [
+   "Într-o echipă sunt 3 fete și 4 băieți. Ce fracție din echipă sunt fetele?",
+   "3/7",
+   [
+    "3/4",
+    "4/7",
+    "7/3"
+   ],
+   "În total 7 copii; fetele: 3 din 7.",
+   "👧"
+  ],
+  [
+   "Câte fracții subunitare cu numitorul 10 au numărătorul mai mare decât 7?",
+   "2",
+   [
+    "3",
+    "9",
+    "7"
+   ],
+   "Numărătorii posibili: de la 8 la 9.",
+   "🧩"
+  ],
+  [
+   "Numitorul fracției este 10, iar numărătorul este cu 7 mai mic. Care este fracția?",
+   "3/10",
+   [
+    "7/10",
+    "10/3",
+    "3/7"
+   ],
+   "Numărătorul: 10 − 7 = 3.",
+   "🧩"
+  ],
+  [
+   "Câte fracții subunitare cu numitorul 7 au numărătorul mai mare decât 1?",
+   "5",
+   [
+    "6",
+    "1",
+    "7"
+   ],
+   "Numărătorii posibili: de la 2 la 6.",
+   "🧩"
+  ],
+  [
+   "Din 8 flori, 5 sunt galbene. Ce fracție din flori NU sunt galbene?",
+   "3/8",
+   [
+    "5/8",
+    "3/5",
+    "8/3"
+   ],
+   "8 − 5 = 3; fracția 3/8.",
+   "🌼"
+  ],
+  [
+   "Câte fracții subunitare cu numitorul 9 au numărătorul mai mare decât 3?",
+   "5",
+   [
+    "6",
+    "8",
+    "3"
+   ],
+   "Numărătorii posibili: de la 4 la 8.",
+   "🧩"
+  ],
+  [
+   "Care șir conține doar fracții subunitare?",
+   "1/3, 2/5, 6/7",
+   [
+    "1/3, 5/5, 6/7",
+    "3/3, 2/5, 6/7",
+    "1/3, 2/5, 7/7"
+   ],
+   "Toți numărătorii sunt mai mici decât numitorii.",
+   "🔎"
+  ],
+  [
+   "Dintr-o clasă de 10 copii, 3 poartă ochelari. Ce fracție NU poartă ochelari?",
+   "7/10",
+   [
+    "3/10",
+    "10/7",
+    "7/3"
+   ],
+   "10 − 3 = 7 din 10.",
+   "👓"
+  ],
+  [
+   "Din 7 flori, 2 sunt galbene. Ce fracție din flori NU sunt galbene?",
+   "5/7",
+   [
+    "2/7",
+    "5/2",
+    "7/5"
+   ],
+   "7 − 2 = 5; fracția 5/7.",
+   "🌼"
+  ],
+  [
+   "Numitorul fracției este 9, iar numărătorul este cu 3 mai mic. Care este fracția?",
+   "6/9",
+   [
+    "3/9",
+    "9/6",
+    "6/3"
+   ],
+   "Numărătorul: 9 − 3 = 6.",
+   "🧩"
+  ],
+  [
+   "Cu câte părți mai trebuie colorat ca să avem un întreg? 🟩🟩🟩⬜⬜",
+   "2",
+   [
+    "3",
+    "5",
+    "1"
+   ],
+   "Mai lipsesc 2 din 5 părți.",
+   "🎨"
+  ],
+  [
+   "Adevărat sau fals? 3/8 și 8/3 înseamnă același lucru.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "3/8 e subunitară; 8/3 e cu totul altceva.",
+   "🔎"
+  ],
+  [
+   "Scrie o fracție subunitară cu numitorul 4 și numărătorul cel mai mare posibil.",
+   "3/4",
+   [
+    "4/4",
+    "1/4",
+    "5/4"
+   ],
+   "Numărătorul trebuie să fie mai mic decât 4.",
+   "🧩"
+  ],
+  [
+   "Câte fracții subunitare cu numitorul 8 au numărătorul mai mare decât 2?",
+   "5",
+   [
+    "6",
+    "7",
+    "2"
+   ],
+   "Numărătorii posibili: de la 3 la 7.",
+   "🧩"
+  ],
+  [
+   "Câte fracții subunitare cu numitorul 8 au numărătorul mai mare decât 4?",
+   "3",
+   [
+    "4",
+    "7",
+    "5"
+   ],
+   "Numărătorii posibili: de la 5 la 7.",
+   "🧩"
+  ],
+  [
+   "Din 7 mere, 6 sunt roșii. Ce fracție din mere NU sunt roșii?",
+   "1/7",
+   [
+    "6/7",
+    "1/6",
+    "7/1"
+   ],
+   "7 − 6 = 1; fracția 1/7.",
+   "🍎"
+  ],
+  [
+   "Ce fracție are numărătorul 6 și este echiunitară?",
+   "6/6",
+   [
+    "6/7",
+    "1/6",
+    "6/1"
+   ],
+   "Echiunitară: numitorul tot 6.",
+   "🟰"
+  ],
+  [
+   "Din 10 baloane, 3 sunt albastre. Ce fracție din baloane NU sunt albastre?",
+   "7/10",
+   [
+    "3/10",
+    "7/3",
+    "10/7"
+   ],
+   "10 − 3 = 7; fracția 7/10.",
+   "🎈"
+  ],
+  [
+   "Numitorul fracției este 10, iar numărătorul este cu 3 mai mic. Care este fracția?",
+   "7/10",
+   [
+    "3/10",
+    "10/7",
+    "7/3"
+   ],
+   "Numărătorul: 10 − 3 = 7.",
+   "🧩"
+  ],
+  [
+   "Într-o echipă sunt 3 fete și 5 băieți. Ce fracție din echipă sunt fetele?",
+   "3/8",
+   [
+    "3/5",
+    "5/8",
+    "8/3"
+   ],
+   "În total 8 copii; fetele: 3 din 8.",
+   "👧"
+  ],
+  [
+   "Câte fracții subunitare cu numitorul 10 au numărătorul mai mare decât 4?",
+   "5",
+   [
+    "6",
+    "9",
+    "4"
+   ],
+   "Numărătorii posibili: de la 5 la 9.",
+   "🧩"
+  ],
+  [
+   "Într-o echipă sunt 2 fete și 5 băieți. Ce fracție din echipă sunt fetele?",
+   "2/7",
+   [
+    "2/5",
+    "5/7",
+    "7/2"
+   ],
+   "În total 7 copii; fetele: 2 din 7.",
+   "👧"
+  ],
+  [
+   "Câte fracții subunitare cu numitorul 7 au numărătorul mai mare decât 4?",
+   "2",
+   [
+    "3",
+    "6",
+    "4"
+   ],
+   "Numărătorii posibili: de la 5 la 6.",
+   "🧩"
+  ],
+  [
+   "Din 7 bile, 4 sunt roșii. Ce fracție din bile NU sunt roșii?",
+   "3/7",
+   [
+    "4/7",
+    "3/4",
+    "7/3"
+   ],
+   "7 − 4 = 3; fracția 3/7.",
+   "🔴"
+  ],
+  [
+   "Într-o echipă sunt 5 fete și 4 băieți. Ce fracție din echipă sunt fetele?",
+   "5/9",
+   [
+    "5/4",
+    "4/9",
+    "9/5"
+   ],
+   "În total 9 copii; fetele: 5 din 9.",
+   "👧"
+  ],
+  [
+   "Numitorul fracției este 4, iar numărătorul este cu 1 mai mic. Care este fracția?",
+   "3/4",
+   [
+    "1/4",
+    "4/3",
+    "3/1"
+   ],
+   "Numărătorul: 4 − 1 = 3.",
+   "🧩"
+  ],
+  [
+   "Din 8 mere, 4 sunt roșii. Ce fracție din mere NU sunt roșii?",
+   "4/8",
+   [
+    "4/4",
+    "8/4",
+    "4/9"
+   ],
+   "8 − 4 = 4; fracția 4/8.",
+   "🍎"
+  ],
+  [
+   "Din 7 creioane, 5 sunt verzi. Ce fracție din creioane NU sunt verzi?",
+   "2/7",
+   [
+    "5/7",
+    "2/5",
+    "7/2"
+   ],
+   "7 − 5 = 2; fracția 2/7.",
+   "✏️"
+  ],
+  [
+   "Din 10 steluțe, 2 sunt colorate. Ce fracție din steluțe NU sunt colorate?",
+   "8/10",
+   [
+    "2/10",
+    "8/2",
+    "10/8"
+   ],
+   "10 − 2 = 8; fracția 8/10.",
+   "⭐"
+  ],
+  [
+   "Numitorul fracției este 6, iar numărătorul este cu 4 mai mic. Care este fracția?",
+   "2/6",
+   [
+    "4/6",
+    "6/2",
+    "2/4"
+   ],
+   "Numărătorul: 6 − 4 = 2.",
+   "🧩"
+  ],
+  [
+   "Numitorul fracției este 8, iar numărătorul este cu 7 mai mic. Care este fracția?",
+   "1/8",
+   [
+    "7/8",
+    "8/1",
+    "1/7"
+   ],
+   "Numărătorul: 8 − 7 = 1.",
+   "🧩"
+  ],
+  [
+   "Adevărat sau fals? O fracție echiunitară arată toate părțile întregului.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Ex.: 6/6 = toate cele 6 părți.",
+   "🟰"
+  ],
+  [
+   "Numitorul fracției este 9, iar numărătorul este cu 2 mai mic. Care este fracția?",
+   "7/9",
+   [
+    "2/9",
+    "9/7",
+    "7/2"
+   ],
+   "Numărătorul: 9 − 2 = 7.",
+   "🧩"
+  ],
+  [
+   "Din 10 baloane, 8 sunt albastre. Ce fracție din baloane NU sunt albastre?",
+   "2/10",
+   [
+    "8/10",
+    "2/8",
+    "10/2"
+   ],
+   "10 − 8 = 2; fracția 2/10.",
+   "🎈"
+  ],
+  [
+   "Numărătorul și numitorul sunt 5 și 8. Care e fracția subunitară scrisă cu ele?",
+   "5/8",
+   [
+    "8/5",
+    "5/5",
+    "8/8"
+   ],
+   "Numărătorul mai mic stă sus.",
+   "🧩"
+  ],
+  [
+   "Numitorul fracției este 4, iar numărătorul este cu 3 mai mic. Care este fracția?",
+   "1/4",
+   [
+    "3/4",
+    "4/1",
+    "1/3"
+   ],
+   "Numărătorul: 4 − 3 = 1.",
+   "🧩"
+  ],
+  [
+   "Care fracție arată „toată pizza”, dacă pizza are 8 felii?",
+   "8/8",
+   [
+    "1/8",
+    "7/8",
+    "8/1"
+   ],
+   "Toate cele 8 felii: 8/8.",
+   "🍕"
+  ],
+  [
+   "Într-o echipă sunt 4 fete și 6 băieți. Ce fracție din echipă sunt fetele?",
+   "4/10",
+   [
+    "4/6",
+    "6/10",
+    "10/4"
+   ],
+   "În total 10 copii; fetele: 4 din 10.",
+   "👧"
+  ]
+ ]
+}

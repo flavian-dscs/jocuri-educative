@@ -360,7 +360,8 @@ export function cardLicentaScoala(orgId, { laActivare } = {}) {
       }
     };
     const l = stare.license;
-    corp.replaceChildren(
+    // fără null-uri: replaceChildren le-ar scrie ca text („null”)
+    corp.replaceChildren(...[
       h('div', {}, licenseBadge(stare.status, stare.daysLeft), l ? h('span', { style: { marginLeft: '8px' } }, `${PLAN_LABEL[l.plan] || l.plan} · ${fmtDate(l.starts_on)} – ${fmtDate(l.ends_on)} · ${fmtNum(l.max_students)} elevi, ${fmtNum(l.max_teachers)} profesori`) : null),
       licente.length > 1 ? h('details', {}, h('summary', { class: 'small' }, `Toate licențele școlii (${licente.length})`), table([
         { label: 'Plan', render: (x) => PLAN_LABEL[x.plan] || x.plan },
@@ -370,7 +371,7 @@ export function cardLicentaScoala(orgId, { laActivare } = {}) {
       h('div', {}, h('b', {}, '🎟️ Ai un cod de licență?'), h('div', { class: 'muted small' }, 'Scrie-l aici. Dacă școala are deja o licență activă, cea nouă începe după ea, așa că nu pierzi nicio zi.')),
       form,
       h('div', { class: 'muted small' }, 'Pentru o licență nouă sau o ofertă: ', h('a', { href: 'mailto:contact@digitalitysmart.ro' }, 'contact@digitalitysmart.ro')),
-    );
+    ].filter(Boolean));
   };
   incarca().catch((e) => corp.replaceChildren(h('p', { class: 'form-error' }, e.message)));
   return card('🔑 Licența școlii', corp);

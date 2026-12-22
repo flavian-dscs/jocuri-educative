@@ -1,0 +1,1969 @@
+{
+ "id": "3-matematica-ceasul",
+ "titlu": "Ora și citirea ceasului",
+ "clasa": 3,
+ "materie": "matematica",
+ "usor": [
+  [
+   "Câte ore are o zi întreagă?",
+   "24",
+   [
+    "12",
+    "60",
+    "7"
+   ],
+   "O zi are 24 de ore.",
+   "🌞"
+  ],
+  [
+   "Câte minute are o oră?",
+   "60",
+   [
+    "100",
+    "30",
+    "24"
+   ],
+   "O oră are 60 de minute.",
+   "🕐"
+  ],
+  [
+   "Câte secunde are un minut?",
+   "60",
+   [
+    "100",
+    "10",
+    "12"
+   ],
+   "Un minut are 60 de secunde.",
+   "⏱️"
+  ],
+  [
+   "Ce arată limba mare a ceasului?",
+   "minutele",
+   [
+    "orele",
+    "zilele",
+    "lunile"
+   ],
+   "Limba mare arată minutele, limba mică arată orele.",
+   "🕰️"
+  ],
+  [
+   "Ce arată limba mică a ceasului?",
+   "ora",
+   [
+    "minutele",
+    "secundele",
+    "ziua"
+   ],
+   "Limba mică arată ora.",
+   "🕰️"
+  ],
+  [
+   "Câte cifre sunt scrise pe cadranul ceasului cu limbi?",
+   "12",
+   [
+    "24",
+    "60",
+    "10"
+   ],
+   "Pe cadran sunt cifrele de la 1 la 12.",
+   "🕰️"
+  ],
+  [
+   "Cu ce instrument măsurăm timpul?",
+   "ceasul",
+   [
+    "cântarul",
+    "rigla",
+    "termometrul"
+   ],
+   "Timpul îl măsurăm cu ceasul.",
+   "⏰"
+  ],
+  [
+   "Limba mare arată spre 12, limba mică spre 3. Cât este ceasul?",
+   "ora 3 fix",
+   [
+    "ora 12 și 3 minute",
+    "ora 3 și 12 minute",
+    "ora 12 fix"
+   ],
+   "Limba mare pe 12 înseamnă oră fixă; limba mică arată 3.",
+   "🕒"
+  ],
+  [
+   "Câte minute are o jumătate de oră?",
+   "30",
+   [
+    "50",
+    "15",
+    "20"
+   ],
+   "Jumătate din 60 de minute înseamnă 30.",
+   "🕧"
+  ],
+  [
+   "Câte minute are un sfert de oră?",
+   "15",
+   [
+    "25",
+    "30",
+    "10"
+   ],
+   "Un sfert de oră are 15 minute.",
+   "🕐"
+  ],
+  [
+   "Pe ceasul digital, ce arată numărul din fața celor două puncte?",
+   "ora",
+   [
+    "minutele",
+    "secundele",
+    "ziua"
+   ],
+   "Întâi ora, apoi, după cele două puncte, minutele.",
+   "⌚"
+  ],
+  [
+   "Ceasul digital arată 8:30. Ce înseamnă?",
+   "8 și 30 de minute",
+   [
+    "30 și 8 minute",
+    "8 fără 30 de minute",
+    "3 și 8 minute"
+   ],
+   "Ora 8, apoi 30 de minute.",
+   "⌚"
+  ],
+  [
+   "Ora 12 la amiază se mai numește…",
+   "prânz",
+   [
+    "miezul nopții",
+    "dimineață",
+    "seară"
+   ],
+   "La ora 12 ziua este prânzul.",
+   "🌞"
+  ],
+  [
+   "Ora 24 sau ora 0 se mai numește…",
+   "miezul nopții",
+   [
+    "prânzul",
+    "dimineața",
+    "amiaza"
+   ],
+   "La miezul nopții începe o zi nouă.",
+   "🌙"
+  ],
+  [
+   "Câte ture face limba mică într-o zi întreagă?",
+   "două",
+   [
+    "una",
+    "trei",
+    "douăzeci și patru"
+   ],
+   "O tură până la prânz, alta până la miezul nopții.",
+   "🕰️"
+  ],
+  [
+   "Ora 14 este ora două…",
+   "după-amiaza",
+   [
+    "dimineața",
+    "noaptea",
+    "la prânz"
+   ],
+   "După ora 12, scădem 12: 14 − 12 = 2, după-amiaza.",
+   "🕑"
+  ],
+  [
+   "Ora 20 este ora opt…",
+   "seara",
+   [
+    "dimineața",
+    "la prânz",
+    "după-amiaza devreme"
+   ],
+   "20 − 12 = 8, seara.",
+   "🌆"
+  ],
+  [
+   "Când la radio se spune ora 7, este…",
+   "dimineața",
+   [
+    "seara",
+    "noaptea târziu",
+    "după-amiaza"
+   ],
+   "Ora 7 este dimineața; seara ar fi ora 19.",
+   "🌅"
+  ],
+  [
+   "În ce unitate măsurăm cât durează o lecție?",
+   "minute",
+   [
+    "secunde",
+    "zile",
+    "ani"
+   ],
+   "O lecție durează câteva zeci de minute.",
+   "🏫"
+  ],
+  [
+   "În ce unitate măsurăm cât durează o clipire?",
+   "secunde",
+   [
+    "ore",
+    "zile",
+    "minute lungi"
+   ],
+   "O clipire durează mai puțin de o secundă.",
+   "👁️"
+  ],
+  [
+   "În ce unitate măsurăm cât doarme un copil noaptea?",
+   "ore",
+   [
+    "secunde",
+    "ani",
+    "luni"
+   ],
+   "Un copil doarme în jur de 10 ore.",
+   "😴"
+  ],
+  [
+   "Spune repede „unu, doi, trei”. Cât timp a trecut cam?",
+   "3 secunde",
+   [
+    "3 ore",
+    "3 minute",
+    "3 zile"
+   ],
+   "Numărăm repede: cam o secundă pentru fiecare număr.",
+   "⏱️"
+  ],
+  [
+   "Adevărat sau fals? O oră are 60 de minute.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "1 oră = 60 de minute.",
+   "🕐"
+  ],
+  [
+   "Adevărat sau fals? Limba mare a ceasului arată orele.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Limba mare arată minutele.",
+   "🕰️"
+  ],
+  [
+   "Ceasul digital arată 15:00. Ce oră este pe ceasul cu limbi?",
+   "ora 3",
+   [
+    "ora 5",
+    "ora 1",
+    "ora 15"
+   ],
+   "15 − 12 = 3.",
+   "⌚"
+  ],
+  [
+   "Câte minute trec de la 10:45 la 11:00?",
+   "15",
+   [
+    "45",
+    "55",
+    "5"
+   ],
+   "De la 45 la 60 de minute sunt 15 minute.",
+   "🕰️"
+  ],
+  [
+   "Limba mare a ceasului arată spre cifra 5. Câte minute au trecut de la ora fixă?",
+   "25 min",
+   [
+    "5 min",
+    "50 min",
+    "30 min"
+   ],
+   "Numărăm din 5 în 5: 5 × 5 = 25 minute.",
+   "🕰️"
+  ],
+  [
+   "Limba mare a ceasului arată spre cifra 6. Câte minute au trecut de la ora fixă?",
+   "30 min",
+   [
+    "6 min",
+    "35 min",
+    "60 min"
+   ],
+   "Numărăm din 5 în 5: 6 × 5 = 30 minute.",
+   "🕰️"
+  ],
+  [
+   "Limba mare a ceasului arată spre cifra 10. Câte minute au trecut de la ora fixă?",
+   "50 min",
+   [
+    "55 min",
+    "10 min",
+    "100 min"
+   ],
+   "Numărăm din 5 în 5: 10 × 5 = 50 minute.",
+   "🕰️"
+  ],
+  [
+   "Limba mare a ceasului arată spre cifra 2. Câte minute au trecut de la ora fixă?",
+   "10 min",
+   [
+    "2 min",
+    "15 min",
+    "20 min"
+   ],
+   "Numărăm din 5 în 5: 2 × 5 = 10 minute.",
+   "🕰️"
+  ],
+  [
+   "Limba mare a ceasului arată spre cifra 4. Câte minute au trecut de la ora fixă?",
+   "20 min",
+   [
+    "4 min",
+    "25 min",
+    "40 min"
+   ],
+   "Numărăm din 5 în 5: 4 × 5 = 20 minute.",
+   "🕰️"
+  ],
+  [
+   "Limba mare a ceasului arată spre cifra 7. Câte minute au trecut de la ora fixă?",
+   "35 min",
+   [
+    "70 min",
+    "40 min",
+    "7 min"
+   ],
+   "Numărăm din 5 în 5: 7 × 5 = 35 minute.",
+   "🕰️"
+  ],
+  [
+   "Limba mare a ceasului arată spre cifra 1. Câte minute au trecut de la ora fixă?",
+   "5 min",
+   [
+    "0 min",
+    "10 min",
+    "1 min"
+   ],
+   "Numărăm din 5 în 5: 1 × 5 = 5 minute.",
+   "🕰️"
+  ],
+  [
+   "Limba mare a ceasului arată spre cifra 11. Câte minute au trecut de la ora fixă?",
+   "55 min",
+   [
+    "60 min",
+    "110 min",
+    "11 min"
+   ],
+   "Numărăm din 5 în 5: 11 × 5 = 55 minute.",
+   "🕰️"
+  ],
+  [
+   "Limba mare a ceasului arată spre cifra 8. Câte minute au trecut de la ora fixă?",
+   "40 min",
+   [
+    "45 min",
+    "80 min",
+    "8 min"
+   ],
+   "Numărăm din 5 în 5: 8 × 5 = 40 minute.",
+   "🕰️"
+  ],
+  [
+   "Limba mare a ceasului arată spre cifra 9. Câte minute au trecut de la ora fixă?",
+   "45 min",
+   [
+    "50 min",
+    "9 min",
+    "90 min"
+   ],
+   "Numărăm din 5 în 5: 9 × 5 = 45 minute.",
+   "🕰️"
+  ],
+  [
+   "Limba mare a ceasului arată spre cifra 3. Câte minute au trecut de la ora fixă?",
+   "15 min",
+   [
+    "20 min",
+    "30 min",
+    "3 min"
+   ],
+   "Numărăm din 5 în 5: 3 × 5 = 15 minute.",
+   "🕰️"
+  ],
+  [
+   "Este ora 13. Ce oră arată ceasul cu limbi?",
+   "ora 1",
+   [
+    "ora 4",
+    "ora 3",
+    "ora 2"
+   ],
+   "Scădem 12: 13 − 12 = 1.",
+   "🕒"
+  ],
+  [
+   "Este ora 14. Ce oră arată ceasul cu limbi?",
+   "ora 2",
+   [
+    "ora 4",
+    "ora 1",
+    "ora 3"
+   ],
+   "Scădem 12: 14 − 12 = 2.",
+   "🕒"
+  ],
+  [
+   "Este ora 15. Ce oră arată ceasul cu limbi?",
+   "ora 3",
+   [
+    "ora 4",
+    "ora 5",
+    "ora 2"
+   ],
+   "Scădem 12: 15 − 12 = 3.",
+   "🕒"
+  ],
+  [
+   "Este ora 16. Ce oră arată ceasul cu limbi?",
+   "ora 4",
+   [
+    "ora 6",
+    "ora 3",
+    "ora 5"
+   ],
+   "Scădem 12: 16 − 12 = 4.",
+   "🕒"
+  ],
+  [
+   "Este ora 17. Ce oră arată ceasul cu limbi?",
+   "ora 5",
+   [
+    "ora 6",
+    "ora 4",
+    "ora 7"
+   ],
+   "Scădem 12: 17 − 12 = 5.",
+   "🕒"
+  ],
+  [
+   "Este ora 18. Ce oră arată ceasul cu limbi?",
+   "ora 6",
+   [
+    "ora 5",
+    "ora 8",
+    "ora 7"
+   ],
+   "Scădem 12: 18 − 12 = 6.",
+   "🕒"
+  ],
+  [
+   "Este ora 19. Ce oră arată ceasul cu limbi?",
+   "ora 7",
+   [
+    "ora 8",
+    "ora 6",
+    "ora 9"
+   ],
+   "Scădem 12: 19 − 12 = 7.",
+   "🕒"
+  ],
+  [
+   "Este ora 20. Ce oră arată ceasul cu limbi?",
+   "ora 8",
+   [
+    "ora 7",
+    "ora 9",
+    "ora 10"
+   ],
+   "Scădem 12: 20 − 12 = 8.",
+   "🕒"
+  ],
+  [
+   "Este ora 21. Ce oră arată ceasul cu limbi?",
+   "ora 9",
+   [
+    "ora 10",
+    "ora 11",
+    "ora 8"
+   ],
+   "Scădem 12: 21 − 12 = 9.",
+   "🕒"
+  ],
+  [
+   "Este ora 22. Ce oră arată ceasul cu limbi?",
+   "ora 10",
+   [
+    "ora 11",
+    "ora 9",
+    "ora 12"
+   ],
+   "Scădem 12: 22 − 12 = 10.",
+   "🕒"
+  ],
+  [
+   "Câte minute trec de la 9:00 la 9:40?",
+   "40 min",
+   [
+    "35 min",
+    "50 min",
+    "20 min"
+   ],
+   "Limba mare merge de la 0 la 40: 40 minute.",
+   "⏱️"
+  ],
+  [
+   "Câte minute trec de la 10:00 la 10:15?",
+   "15 min",
+   [
+    "10 min",
+    "25 min",
+    "45 min"
+   ],
+   "Limba mare merge de la 0 la 15: 15 minute.",
+   "⏱️"
+  ],
+  [
+   "Câte minute trec de la 9:00 la 9:15?",
+   "15 min",
+   [
+    "10 min",
+    "45 min",
+    "25 min"
+   ],
+   "Limba mare merge de la 0 la 15: 15 minute.",
+   "⏱️"
+  ],
+  [
+   "Câte minute trec de la 8:00 la 8:40?",
+   "40 min",
+   [
+    "35 min",
+    "20 min",
+    "50 min"
+   ],
+   "Limba mare merge de la 0 la 40: 40 minute.",
+   "⏱️"
+  ],
+  [
+   "Câte minute trec de la 10:00 la 10:20?",
+   "20 min",
+   [
+    "15 min",
+    "30 min",
+    "40 min"
+   ],
+   "Limba mare merge de la 0 la 20: 20 minute.",
+   "⏱️"
+  ],
+  [
+   "Câte minute trec de la 8:00 la 8:10?",
+   "10 min",
+   [
+    "50 min",
+    "5 min",
+    "20 min"
+   ],
+   "Limba mare merge de la 0 la 10: 10 minute.",
+   "⏱️"
+  ],
+  [
+   "Câte minute trec de la 9:00 la 9:35?",
+   "35 min",
+   [
+    "30 min",
+    "45 min",
+    "25 min"
+   ],
+   "Limba mare merge de la 0 la 35: 35 minute.",
+   "⏱️"
+  ],
+  [
+   "Câte minute trec de la 10:00 la 10:40?",
+   "40 min",
+   [
+    "20 min",
+    "50 min",
+    "35 min"
+   ],
+   "Limba mare merge de la 0 la 40: 40 minute.",
+   "⏱️"
+  ],
+  [
+   "Câte minute trec de la 10:00 la 10:30?",
+   "30 min",
+   [
+    "40 min",
+    "25 min",
+    "35 min"
+   ],
+   "Limba mare merge de la 0 la 30: 30 minute.",
+   "⏱️"
+  ],
+  [
+   "Câte minute trec de la 7:00 la 7:35?",
+   "35 min",
+   [
+    "30 min",
+    "45 min",
+    "25 min"
+   ],
+   "Limba mare merge de la 0 la 35: 35 minute.",
+   "⏱️"
+  ]
+ ],
+ "normal": [
+  [
+   "Ce oră este ora 13 pe ceasul cu limbi?",
+   "ora 1 după-amiaza",
+   [
+    "ora 3 după-amiaza",
+    "ora 1 noaptea",
+    "ora 11 dimineața"
+   ],
+   "13 − 12 = 1, după-amiaza.",
+   "🕐"
+  ],
+  [
+   "Ce oră este 7 seara, pe ceasul digital?",
+   "19:00",
+   [
+    "17:00",
+    "7:00",
+    "21:00"
+   ],
+   "7 + 12 = 19.",
+   "🌆"
+  ],
+  [
+   "Ce oră este 9 seara, pe ceasul digital?",
+   "21:00",
+   [
+    "19:00",
+    "9:00",
+    "23:00"
+   ],
+   "9 + 12 = 21.",
+   "🌙"
+  ],
+  [
+   "Ce oră este 4 după-amiaza, pe ceasul digital?",
+   "16:00",
+   [
+    "14:00",
+    "4:00",
+    "18:00"
+   ],
+   "4 + 12 = 16.",
+   "🕓"
+  ],
+  [
+   "Ce oră este 6 seara, pe ceasul digital?",
+   "18:00",
+   [
+    "16:00",
+    "6:00",
+    "20:00"
+   ],
+   "6 + 12 = 18.",
+   "🌆"
+  ],
+  [
+   "Ceasul digital arată 18:45. Cum mai spunem?",
+   "7 fără un sfert seara",
+   [
+    "6 fără un sfert seara",
+    "8 și un sfert seara",
+    "7 și un sfert seara"
+   ],
+   "18:45 înseamnă 6 și 45; mai sunt 15 minute până la 7.",
+   "⌚"
+  ],
+  [
+   "Ceasul arată 8:30. Cum mai spunem?",
+   "8 și jumătate",
+   [
+    "8 și un sfert",
+    "9 fără un sfert",
+    "9 și jumătate"
+   ],
+   "30 de minute înseamnă o jumătate de oră.",
+   "🕣"
+  ],
+  [
+   "Ceasul arată 10:15. Cum mai spunem?",
+   "10 și un sfert",
+   [
+    "10 fără un sfert",
+    "10 și jumătate",
+    "11 fără un sfert"
+   ],
+   "15 minute înseamnă un sfert de oră.",
+   "🕙"
+  ],
+  [
+   "Ceasul arată 4:45. Cum mai spunem?",
+   "5 fără un sfert",
+   [
+    "4 fără un sfert",
+    "4 și un sfert",
+    "5 și un sfert"
+   ],
+   "Mai sunt 15 minute până la 5.",
+   "🕓"
+  ],
+  [
+   "Lecția începe la 8:00 și se termină la 8:50. Cât a durat?",
+   "50 de minute",
+   [
+    "8 minute",
+    "40 de minute",
+    "o oră și 50 de minute"
+   ],
+   "Limba mare a mers de la 12 la 10: 50 de minute.",
+   "🏫"
+  ],
+  [
+   "Ce durează mai mult?",
+   "o oră",
+   [
+    "50 de minute",
+    "45 de minute",
+    "59 de minute"
+   ],
+   "O oră are 60 de minute, mai mult decât celelalte.",
+   "⏳"
+  ],
+  [
+   "Ce durează mai puțin?",
+   "un minut",
+   [
+    "o oră",
+    "o zi",
+    "o săptămână"
+   ],
+   "Minutul e cea mai mică unitate de aici.",
+   "⏳"
+  ],
+  [
+   "Care unitate este cea mai potrivită pentru durata unui film?",
+   "ore și minute",
+   [
+    "secunde",
+    "zile",
+    "ani"
+   ],
+   "Un film durează cam o oră și jumătate.",
+   "🎬"
+  ],
+  [
+   "Care unitate este cea mai potrivită pentru o cursă de 50 de metri?",
+   "secunde",
+   [
+    "ore",
+    "zile",
+    "luni"
+   ],
+   "O cursă scurtă durează câteva secunde.",
+   "🏃"
+  ],
+  [
+   "Care unitate este cea mai potrivită pentru cât durează spălatul pe dinți?",
+   "minute",
+   [
+    "ore",
+    "zile",
+    "ani"
+   ],
+   "Ne spălăm pe dinți cam 2 minute.",
+   "🪥"
+  ],
+  [
+   "Care activitate durează cam 2 ore?",
+   "un meci cu pauză",
+   [
+    "o clipire",
+    "un strănut",
+    "un an școlar"
+   ],
+   "Celelalte durează fie foarte puțin, fie foarte mult.",
+   "⚽"
+  ],
+  [
+   "Care activitate durează cam 10 secunde?",
+   "să ne legăm la un pantof",
+   [
+    "să dormim noaptea",
+    "o zi de școală",
+    "vacanța de vară"
+   ],
+   "Un șiret se leagă repede, în câteva secunde.",
+   "👟"
+  ],
+  [
+   "Câte minute au două ore?",
+   "120",
+   [
+    "100",
+    "60",
+    "200"
+   ],
+   "60 + 60 = 120 de minute.",
+   "🕑"
+  ],
+  [
+   "Câte secunde au două minute?",
+   "120",
+   [
+    "100",
+    "60",
+    "200"
+   ],
+   "60 + 60 = 120 de secunde.",
+   "⏱️"
+  ],
+  [
+   "Câte minute are o oră și jumătate?",
+   "90",
+   [
+    "130",
+    "150",
+    "60"
+   ],
+   "60 + 30 = 90 de minute.",
+   "🕜"
+  ],
+  [
+   "Ora 23 înseamnă ora 11…",
+   "noaptea",
+   [
+    "dimineața",
+    "la prânz",
+    "după-amiaza"
+   ],
+   "23 − 12 = 11, noaptea.",
+   "🌙"
+  ],
+  [
+   "Ce oră este cu o oră după ora 12?",
+   "13",
+   [
+    "1",
+    "11",
+    "24"
+   ],
+   "După 12, orele merg mai departe: 13, 14, 15…",
+   "🕐"
+  ],
+  [
+   "Ceasul arată 7:23. Ce arată limba mare?",
+   "a trecut de 4 cu 3 liniuțe",
+   [
+    "a trecut de 7 cu 3 liniuțe",
+    "e exact pe 2 și pe 3",
+    "a trecut de 3 cu 4 liniuțe"
+   ],
+   "4 × 5 = 20, plus 3 liniuțe fac 23.",
+   "🕰️"
+  ],
+  [
+   "Adevărat sau fals? Ora 14 este ora 4 după-amiaza.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "14 − 12 = 2, deci ora 2 după-amiaza.",
+   "🕑"
+  ],
+  [
+   "Adevărat sau fals? Un minut are 60 de secunde.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "1 minut = 60 de secunde.",
+   "⏱️"
+  ],
+  [
+   "Limba mare a trecut de cifra 1 cu încă 2 liniuțe. Câte minute arată?",
+   "7 min",
+   [
+    "12 min",
+    "3 min",
+    "8 min"
+   ],
+   "1 × 5 = 5, plus 2: 7 minute.",
+   "🕰️"
+  ],
+  [
+   "Limba mare a trecut de cifra 6 cu încă 2 liniuțe. Câte minute arată?",
+   "32 min",
+   [
+    "28 min",
+    "8 min",
+    "37 min"
+   ],
+   "6 × 5 = 30, plus 2: 32 minute.",
+   "🕰️"
+  ],
+  [
+   "Limba mare a trecut de cifra 10 cu încă 2 liniuțe. Câte minute arată?",
+   "52 min",
+   [
+    "57 min",
+    "48 min",
+    "12 min"
+   ],
+   "10 × 5 = 50, plus 2: 52 minute.",
+   "🕰️"
+  ],
+  [
+   "Limba mare a trecut de cifra 8 cu încă 3 liniuțe. Câte minute arată?",
+   "43 min",
+   [
+    "48 min",
+    "11 min",
+    "37 min"
+   ],
+   "8 × 5 = 40, plus 3: 43 minute.",
+   "🕰️"
+  ],
+  [
+   "Limba mare a trecut de cifra 9 cu încă o liniuță. Câte minute arată?",
+   "46 min",
+   [
+    "51 min",
+    "10 min",
+    "44 min"
+   ],
+   "9 × 5 = 45, plus 1: 46 minute.",
+   "🕰️"
+  ],
+  [
+   "Limba mare a trecut de cifra 7 cu încă 2 liniuțe. Câte minute arată?",
+   "37 min",
+   [
+    "42 min",
+    "33 min",
+    "9 min"
+   ],
+   "7 × 5 = 35, plus 2: 37 minute.",
+   "🕰️"
+  ],
+  [
+   "Limba mare a trecut de cifra 8 cu încă 2 liniuțe. Câte minute arată?",
+   "42 min",
+   [
+    "38 min",
+    "10 min",
+    "47 min"
+   ],
+   "8 × 5 = 40, plus 2: 42 minute.",
+   "🕰️"
+  ],
+  [
+   "Limba mare a trecut de cifra 4 cu încă 4 liniuțe. Câte minute arată?",
+   "24 min",
+   [
+    "8 min",
+    "16 min",
+    "29 min"
+   ],
+   "4 × 5 = 20, plus 4: 24 minute.",
+   "🕰️"
+  ],
+  [
+   "Limba mare a trecut de cifra 7 cu încă 3 liniuțe. Câte minute arată?",
+   "38 min",
+   [
+    "43 min",
+    "32 min",
+    "10 min"
+   ],
+   "7 × 5 = 35, plus 3: 38 minute.",
+   "🕰️"
+  ],
+  [
+   "Limba mare a trecut de cifra 5 cu încă o liniuță. Câte minute arată?",
+   "26 min",
+   [
+    "24 min",
+    "6 min",
+    "31 min"
+   ],
+   "5 × 5 = 25, plus 1: 26 minute.",
+   "🕰️"
+  ],
+  [
+   "Limba mare a trecut de cifra 5 cu încă 4 liniuțe. Câte minute arată?",
+   "29 min",
+   [
+    "21 min",
+    "9 min",
+    "34 min"
+   ],
+   "5 × 5 = 25, plus 4: 29 minute.",
+   "🕰️"
+  ],
+  [
+   "Ceasul digital arată 15:35. Ce oră și minut arată ceasul cu limbi?",
+   "3:35",
+   [
+    "3:25",
+    "5:35",
+    "4:35"
+   ],
+   "15 − 12 = 3; minutele rămân 35.",
+   "⌚"
+  ],
+  [
+   "Ceasul digital arată 18:55. Ce oră și minut arată ceasul cu limbi?",
+   "6:55",
+   [
+    "6:05",
+    "8:55",
+    "7:55"
+   ],
+   "18 − 12 = 6; minutele rămân 55.",
+   "⌚"
+  ],
+  [
+   "Ceasul digital arată 14:40. Ce oră și minut arată ceasul cu limbi?",
+   "2:40",
+   [
+    "4:40",
+    "3:40",
+    "2:20"
+   ],
+   "14 − 12 = 2; minutele rămân 40.",
+   "⌚"
+  ],
+  [
+   "Ceasul digital arată 13:35. Ce oră și minut arată ceasul cu limbi?",
+   "1:35",
+   [
+    "2:35",
+    "3:35",
+    "1:25"
+   ],
+   "13 − 12 = 1; minutele rămân 35.",
+   "⌚"
+  ],
+  [
+   "Ceasul digital arată 17:50. Ce oră și minut arată ceasul cu limbi?",
+   "5:50",
+   [
+    "7:50",
+    "6:50",
+    "5:10"
+   ],
+   "17 − 12 = 5; minutele rămân 50.",
+   "⌚"
+  ],
+  [
+   "Ceasul digital arată 15:20. Ce oră și minut arată ceasul cu limbi?",
+   "3:20",
+   [
+    "5:20",
+    "3:40",
+    "4:20"
+   ],
+   "15 − 12 = 3; minutele rămân 20.",
+   "⌚"
+  ],
+  [
+   "Ceasul digital arată 18:20. Ce oră și minut arată ceasul cu limbi?",
+   "6:20",
+   [
+    "8:20",
+    "7:20",
+    "6:40"
+   ],
+   "18 − 12 = 6; minutele rămân 20.",
+   "⌚"
+  ],
+  [
+   "Ceasul digital arată 14:05. Ce oră și minut arată ceasul cu limbi?",
+   "2:05",
+   [
+    "2:55",
+    "4:05",
+    "3:05"
+   ],
+   "14 − 12 = 2; minutele rămân 5.",
+   "⌚"
+  ],
+  [
+   "Ceasul digital arată 22:40. Ce oră și minut arată ceasul cu limbi?",
+   "10:40",
+   [
+    "12:40",
+    "11:40",
+    "10:20"
+   ],
+   "22 − 12 = 10; minutele rămân 40.",
+   "⌚"
+  ],
+  [
+   "Ceasul digital arată 22:35. Ce oră și minut arată ceasul cu limbi?",
+   "10:35",
+   [
+    "10:25",
+    "12:35",
+    "11:35"
+   ],
+   "22 − 12 = 10; minutele rămân 35.",
+   "⌚"
+  ],
+  [
+   "Câte minute trec de la 16:10 la 16:30?",
+   "20 min",
+   [
+    "30 min",
+    "21 min",
+    "40 min"
+   ],
+   "30 − 10 = 20 minute.",
+   "⏱️"
+  ],
+  [
+   "Câte minute trec de la 15:20 la 15:55?",
+   "35 min",
+   [
+    "55 min",
+    "75 min",
+    "45 min"
+   ],
+   "55 − 20 = 35 minute.",
+   "⏱️"
+  ],
+  [
+   "Câte minute trec de la 10:10 la 10:40?",
+   "30 min",
+   [
+    "40 min",
+    "31 min",
+    "50 min"
+   ],
+   "40 − 10 = 30 minute.",
+   "⏱️"
+  ],
+  [
+   "Câte minute trec de la 8:10 la 8:40?",
+   "30 min",
+   [
+    "40 min",
+    "50 min",
+    "31 min"
+   ],
+   "40 − 10 = 30 minute.",
+   "⏱️"
+  ],
+  [
+   "Câte minute trec de la 13:15 la 13:50?",
+   "35 min",
+   [
+    "65 min",
+    "45 min",
+    "50 min"
+   ],
+   "50 − 15 = 35 minute.",
+   "⏱️"
+  ],
+  [
+   "Câte minute trec de la 16:15 la 16:50?",
+   "35 min",
+   [
+    "45 min",
+    "50 min",
+    "65 min"
+   ],
+   "50 − 15 = 35 minute.",
+   "⏱️"
+  ],
+  [
+   "Câte minute trec de la 13:20 la 13:45?",
+   "25 min",
+   [
+    "65 min",
+    "35 min",
+    "45 min"
+   ],
+   "45 − 20 = 25 minute.",
+   "⏱️"
+  ],
+  [
+   "Câte minute trec de la 16:20 la 16:45?",
+   "25 min",
+   [
+    "35 min",
+    "45 min",
+    "65 min"
+   ],
+   "45 − 20 = 25 minute.",
+   "⏱️"
+  ],
+  [
+   "Câte minute trec de la 11:10 la 11:30?",
+   "20 min",
+   [
+    "40 min",
+    "21 min",
+    "30 min"
+   ],
+   "30 − 10 = 20 minute.",
+   "⏱️"
+  ],
+  [
+   "Câte minute trec de la 10:10 la 10:45?",
+   "35 min",
+   [
+    "25 min",
+    "45 min",
+    "55 min"
+   ],
+   "45 − 10 = 35 minute.",
+   "⏱️"
+  ],
+  [
+   "Este 16:10. Cât va arăta ceasul peste 25 de minute?",
+   "16:35",
+   [
+    "15:35",
+    "16:25",
+    "17:35"
+   ],
+   "10 + 25 = 35 minute, aceeași oră.",
+   "⏰"
+  ],
+  [
+   "Este 15:10. Cât va arăta ceasul peste 25 de minute?",
+   "15:35",
+   [
+    "15:25",
+    "14:35",
+    "16:35"
+   ],
+   "10 + 25 = 35 minute, aceeași oră.",
+   "⏰"
+  ],
+  [
+   "Este 14:15. Cât va arăta ceasul peste 30 de minute?",
+   "14:45",
+   [
+    "15:45",
+    "14:35",
+    "14:30"
+   ],
+   "15 + 30 = 45 minute, aceeași oră.",
+   "⏰"
+  ],
+  [
+   "Este 19:05. Cât va arăta ceasul peste 25 de minute?",
+   "19:30",
+   [
+    "19:25",
+    "19:20",
+    "20:30"
+   ],
+   "5 + 25 = 30 minute, aceeași oră.",
+   "⏰"
+  ],
+  [
+   "Este 13:05. Cât va arăta ceasul peste 35 de minute?",
+   "13:40",
+   [
+    "13:35",
+    "14:40",
+    "13:30"
+   ],
+   "5 + 35 = 40 minute, aceeași oră.",
+   "⏰"
+  ],
+  [
+   "Este 19:05. Cât va arăta ceasul peste 35 de minute?",
+   "19:40",
+   [
+    "19:35",
+    "20:40",
+    "19:30"
+   ],
+   "5 + 35 = 40 minute, aceeași oră.",
+   "⏰"
+  ],
+  [
+   "Este 8:05. Cât va arăta ceasul peste 15 minute?",
+   "8:20",
+   [
+    "9:20",
+    "8:10",
+    "8:15"
+   ],
+   "5 + 15 = 20 minute, aceeași oră.",
+   "⏰"
+  ],
+  [
+   "Este 13:15. Cât va arăta ceasul peste 20 de minute?",
+   "13:35",
+   [
+    "14:35",
+    "13:25",
+    "13:20"
+   ],
+   "15 + 20 = 35 minute, aceeași oră.",
+   "⏰"
+  ],
+  [
+   "Este 17:05. Cât va arăta ceasul peste 30 de minute?",
+   "17:35",
+   [
+    "17:25",
+    "18:35",
+    "17:30"
+   ],
+   "5 + 30 = 35 minute, aceeași oră.",
+   "⏰"
+  ]
+ ],
+ "greu": [
+  [
+   "Ana s-a culcat la 21:00 și s-a trezit la 7:00. Câte ore a dormit?",
+   "10 ore",
+   [
+    "14 ore",
+    "8 ore",
+    "12 ore"
+   ],
+   "Până la miezul nopții 3 ore, apoi încă 7: 10 ore.",
+   "😴"
+  ],
+  [
+   "Trenul pleacă la 22:00 și ajunge a doua zi la 5:00. Cât durează drumul?",
+   "7 ore",
+   [
+    "17 ore",
+    "5 ore",
+    "27 de ore"
+   ],
+   "Până la 24: 2 ore, apoi încă 5: 7 ore.",
+   "🚆"
+  ],
+  [
+   "Ce oră arată ceasul cu limbi la 15:45?",
+   "4 fără un sfert",
+   [
+    "3 fără un sfert",
+    "5 fără un sfert",
+    "3 și un sfert"
+   ],
+   "15:45 înseamnă 3 și 45, adică 4 fără un sfert.",
+   "🕞"
+  ],
+  [
+   "Ce oră arată ceasul digital la 5 și jumătate seara?",
+   "17:30",
+   [
+    "5:30",
+    "15:30",
+    "19:30"
+   ],
+   "5 + 12 = 17, plus 30 de minute.",
+   "⌚"
+  ],
+  [
+   "Ce oră arată ceasul digital la 8 fără un sfert seara?",
+   "19:45",
+   [
+    "20:45",
+    "8:45",
+    "20:15"
+   ],
+   "8 fără un sfert = 7 și 45; 7 + 12 = 19.",
+   "⌚"
+  ],
+  [
+   "Ce oră arată ceasul digital la 2 și un sfert după-amiaza?",
+   "14:15",
+   [
+    "2:15",
+    "14:45",
+    "12:15"
+   ],
+   "2 + 12 = 14, plus 15 minute.",
+   "⌚"
+  ],
+  [
+   "O tură de alergare durează 90 de secunde. Cât înseamnă?",
+   "un minut și jumătate",
+   [
+    "un minut și 90 de secunde",
+    "nouă minute",
+    "o oră și jumătate"
+   ],
+   "60 de secunde + 30 de secunde.",
+   "🏃"
+  ],
+  [
+   "Pauza mare durează un sfert de oră. Câte minute are?",
+   "15",
+   [
+    "25",
+    "45",
+    "4"
+   ],
+   "Un sfert de oră = 15 minute.",
+   "🔔"
+  ],
+  [
+   "Care durată este cea mai lungă?",
+   "2 ore",
+   [
+    "100 de minute",
+    "o oră și jumătate",
+    "110 minute"
+   ],
+   "2 ore = 120 de minute, mai mult decât 110.",
+   "⏳"
+  ],
+  [
+   "Care durată este cea mai scurtă?",
+   "50 de secunde",
+   [
+    "1 minut",
+    "2 minute",
+    "90 de secunde"
+   ],
+   "1 minut = 60 de secunde; 50 de secunde e mai puțin.",
+   "⏳"
+  ],
+  [
+   "Ordonează de la cea mai scurtă: o zi, un minut, o oră.",
+   "minut, oră, zi",
+   [
+    "zi, oră, minut",
+    "oră, minut, zi",
+    "minut, zi, oră"
+   ],
+   "Minutul e cel mai scurt, ziua cea mai lungă.",
+   "📊"
+  ],
+  [
+   "Ioana citește 20 de minute în fiecare seară. Câte minute citește în 3 seri?",
+   "60",
+   [
+    "23",
+    "50",
+    "80"
+   ],
+   "3 × 20 = 60 de minute, adică o oră.",
+   "📖"
+  ],
+  [
+   "Mihai a început tema la 16:40 și a lucrat 35 de minute. La ce oră a terminat?",
+   "17:15",
+   [
+    "16:75",
+    "17:35",
+    "16:15"
+   ],
+   "Până la 17:00: 20 de minute; mai rămân 15: 17:15.",
+   "✏️"
+  ],
+  [
+   "Trenul trebuia să ajungă la 10:50, dar a întârziat 25 de minute. Când a ajuns?",
+   "11:15",
+   [
+    "10:75",
+    "11:25",
+    "10:25"
+   ],
+   "Până la 11:00: 10 minute; mai rămân 15: 11:15.",
+   "🚆"
+  ],
+  [
+   "Autobuzul vine la fiecare 15 minute. Unul a plecat la 9:00. Când vin următoarele două?",
+   "9:15 și 9:30",
+   [
+    "9:10 și 9:20",
+    "9:15 și 9:45",
+    "9:30 și 10:00"
+   ],
+   "9:00 + 15 = 9:15; 9:15 + 15 = 9:30.",
+   "🚌"
+  ],
+  [
+   "Ziua de școală începe la 8:00 și se termină la 12:00. Câte ore durează?",
+   "4 ore",
+   [
+    "20 de ore",
+    "3 ore",
+    "5 ore"
+   ],
+   "12 − 8 = 4 ore.",
+   "🏫"
+  ],
+  [
+   "Ce oră a fost cu 30 de minute înainte de 9:10?",
+   "8:40",
+   [
+    "8:20",
+    "9:40",
+    "8:10"
+   ],
+   "Din 9:10 scădem 10 minute → 9:00, apoi încă 20 → 8:40.",
+   "⏰"
+  ],
+  [
+   "Ce oră va fi peste 45 de minute, dacă acum este 13:30?",
+   "14:15",
+   [
+    "13:75",
+    "14:45",
+    "13:15"
+   ],
+   "Până la 14:00: 30 de minute; mai rămân 15: 14:15.",
+   "⏰"
+  ],
+  [
+   "Adevărat sau fals? 100 de minute sunt mai mult decât o oră și jumătate.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "O oră și jumătate are 90 de minute.",
+   "⏳"
+  ],
+  [
+   "Adevărat sau fals? Ora 18:00 și ora 6 seara înseamnă același lucru.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "18 − 12 = 6, seara.",
+   "🌆"
+  ],
+  [
+   "Câte minute trec de la 13:45 la 14:30?",
+   "45 min",
+   [
+    "40 min",
+    "55 min",
+    "15 min"
+   ],
+   "Până la 14:00: 15 min; apoi încă 30 min; total 45 min.",
+   "⏱️"
+  ],
+  [
+   "Câte minute trec de la 12:50 la 13:15?",
+   "25 min",
+   [
+    "10 min",
+    "20 min",
+    "35 min"
+   ],
+   "Până la 13:00: 10 min; apoi încă 15 min; total 25 min.",
+   "⏱️"
+  ],
+  [
+   "Câte minute trec de la 8:40 la 9:05?",
+   "25 min",
+   [
+    "35 min",
+    "45 min",
+    "20 min"
+   ],
+   "Până la 9:00: 20 min; apoi încă 5 min; total 25 min.",
+   "⏱️"
+  ],
+  [
+   "Câte minute trec de la 12:45 la 13:05?",
+   "20 min",
+   [
+    "15 min",
+    "30 min",
+    "40 min"
+   ],
+   "Până la 13:00: 15 min; apoi încă 5 min; total 20 min.",
+   "⏱️"
+  ],
+  [
+   "Câte minute trec de la 11:40 la 12:20?",
+   "40 min",
+   [
+    "50 min",
+    "35 min",
+    "20 min"
+   ],
+   "Până la 12:00: 20 min; apoi încă 20 min; total 40 min.",
+   "⏱️"
+  ],
+  [
+   "Câte minute trec de la 7:35 la 8:30?",
+   "55 min",
+   [
+    "65 min",
+    "5 min",
+    "25 min"
+   ],
+   "Până la 8:00: 25 min; apoi încă 30 min; total 55 min.",
+   "⏱️"
+  ],
+  [
+   "Câte minute trec de la 18:50 la 19:30?",
+   "40 min",
+   [
+    "50 min",
+    "10 min",
+    "20 min"
+   ],
+   "Până la 19:00: 10 min; apoi încă 30 min; total 40 min.",
+   "⏱️"
+  ],
+  [
+   "Câte minute trec de la 16:55 la 17:10?",
+   "15 min",
+   [
+    "5 min",
+    "25 min",
+    "45 min"
+   ],
+   "Până la 17:00: 5 min; apoi încă 10 min; total 15 min.",
+   "⏱️"
+  ],
+  [
+   "Câte minute trec de la 17:40 la 18:15?",
+   "35 min",
+   [
+    "20 min",
+    "25 min",
+    "45 min"
+   ],
+   "Până la 18:00: 20 min; apoi încă 15 min; total 35 min.",
+   "⏱️"
+  ],
+  [
+   "Câte minute trec de la 15:50 la 16:25?",
+   "35 min",
+   [
+    "25 min",
+    "45 min",
+    "10 min"
+   ],
+   "Până la 16:00: 10 min; apoi încă 25 min; total 35 min.",
+   "⏱️"
+  ],
+  [
+   "Câte minute trec de la 9:50 la 10:25?",
+   "35 min",
+   [
+    "25 min",
+    "10 min",
+    "45 min"
+   ],
+   "Până la 10:00: 10 min; apoi încă 25 min; total 35 min.",
+   "⏱️"
+  ],
+  [
+   "Filmul începe la 16:20 și durează o oră și 40 de minute. La ce oră se termină?",
+   "18:00",
+   [
+    "17:40",
+    "19:00",
+    "17:20"
+   ],
+   "Adunăm întâi orele, apoi minutele: 18:00.",
+   "🎬"
+  ],
+  [
+   "Spectacolul începe la 11:20 și durează o oră și 40 de minute. La ce oră se termină?",
+   "13:00",
+   [
+    "14:00",
+    "12:40",
+    "12:20"
+   ],
+   "Adunăm întâi orele, apoi minutele: 13:00.",
+   "🎬"
+  ],
+  [
+   "Meciul începe la 15:15 și durează o oră și 15 minute. La ce oră se termină?",
+   "16:30",
+   [
+    "16:15",
+    "15:30",
+    "17:30"
+   ],
+   "Adunăm întâi orele, apoi minutele: 16:30.",
+   "🎬"
+  ],
+  [
+   "Concertul începe la 11:20 și durează 2 ore și 30 de minute. La ce oră se termină?",
+   "13:50",
+   [
+    "13:30",
+    "13:20",
+    "14:50"
+   ],
+   "Adunăm întâi orele, apoi minutele: 13:50.",
+   "🎬"
+  ],
+  [
+   "Excursia începe la 18:20 și durează o oră și 20 de minute. La ce oră se termină?",
+   "19:40",
+   [
+    "19:20",
+    "20:40",
+    "18:40"
+   ],
+   "Adunăm întâi orele, apoi minutele: 19:40.",
+   "🎬"
+  ],
+  [
+   "Petrecerea începe la 17:20 și durează 2 ore și 20 de minute. La ce oră se termină?",
+   "19:40",
+   [
+    "20:40",
+    "18:40",
+    "19:20"
+   ],
+   "Adunăm întâi orele, apoi minutele: 19:40.",
+   "🎬"
+  ],
+  [
+   "Antrenamentul începe la 12:20 și durează 2 ore și 20 de minute. La ce oră se termină?",
+   "14:40",
+   [
+    "13:40",
+    "14:20",
+    "15:40"
+   ],
+   "Adunăm întâi orele, apoi minutele: 14:40.",
+   "🎬"
+  ],
+  [
+   "Atelierul de pictură începe la 15:10 și durează 2 ore și 30 de minute. La ce oră se termină?",
+   "17:40",
+   [
+    "17:10",
+    "17:30",
+    "18:40"
+   ],
+   "Adunăm întâi orele, apoi minutele: 17:40.",
+   "🎬"
+  ],
+  [
+   "Drumul cu trenul începe la 13:20 și durează 2 ore și 30 de minute. La ce oră se termină?",
+   "15:50",
+   [
+    "16:50",
+    "15:30",
+    "15:20"
+   ],
+   "Adunăm întâi orele, apoi minutele: 15:50.",
+   "🎬"
+  ],
+  [
+   "Vizita la muzeu începe la 13:15 și durează 2 ore și 15 minute. La ce oră se termină?",
+   "15:30",
+   [
+    "14:30",
+    "16:30",
+    "15:15"
+   ],
+   "Adunăm întâi orele, apoi minutele: 15:30.",
+   "🎬"
+  ],
+  [
+   "Este după-amiază. Limba mică a trecut de 6, iar limba mare a trecut de cifra 2 cu încă o liniuță. Ce arată ceasul digital?",
+   "18:11",
+   [
+    "6:11",
+    "18:03",
+    "19:11"
+   ],
+   "Ora: 6 + 12 = 18; minute: 10 + 1 = 11.",
+   "⌚"
+  ],
+  [
+   "Este după-amiază. Limba mică a trecut de 10, iar limba mare a trecut de cifra 7 cu încă 3 liniuțe. Ce arată ceasul digital?",
+   "22:38",
+   [
+    "10:38",
+    "23:38",
+    "22:10"
+   ],
+   "Ora: 10 + 12 = 22; minute: 35 + 3 = 38.",
+   "⌚"
+  ],
+  [
+   "Este după-amiază. Limba mică a trecut de 4, iar limba mare a trecut de cifra 2 cu încă 3 liniuțe. Ce arată ceasul digital?",
+   "16:13",
+   [
+    "17:13",
+    "16:05",
+    "4:13"
+   ],
+   "Ora: 4 + 12 = 16; minute: 10 + 3 = 13.",
+   "⌚"
+  ],
+  [
+   "Este după-amiază. Limba mică a trecut de 2, iar limba mare a trecut de cifra 5 cu încă o liniuță. Ce arată ceasul digital?",
+   "14:26",
+   [
+    "15:26",
+    "2:26",
+    "14:06"
+   ],
+   "Ora: 2 + 12 = 14; minute: 25 + 1 = 26.",
+   "⌚"
+  ],
+  [
+   "Este după-amiază. Limba mică a trecut de 9, iar limba mare a trecut de cifra 7 cu încă 3 liniuțe. Ce arată ceasul digital?",
+   "21:38",
+   [
+    "21:10",
+    "9:38",
+    "22:38"
+   ],
+   "Ora: 9 + 12 = 21; minute: 35 + 3 = 38.",
+   "⌚"
+  ],
+  [
+   "Este după-amiază. Limba mică a trecut de 2, iar limba mare a trecut de cifra 8 cu încă 4 liniuțe. Ce arată ceasul digital?",
+   "14:44",
+   [
+    "2:44",
+    "14:12",
+    "15:44"
+   ],
+   "Ora: 2 + 12 = 14; minute: 40 + 4 = 44.",
+   "⌚"
+  ],
+  [
+   "Este după-amiază. Limba mică a trecut de 4, iar limba mare a trecut de cifra 7 cu încă 4 liniuțe. Ce arată ceasul digital?",
+   "16:39",
+   [
+    "17:39",
+    "4:39",
+    "16:11"
+   ],
+   "Ora: 4 + 12 = 16; minute: 35 + 4 = 39.",
+   "⌚"
+  ],
+  [
+   "Este după-amiază. Limba mică a trecut de 2, iar limba mare a trecut de cifra 10 cu încă o liniuță. Ce arată ceasul digital?",
+   "14:51",
+   [
+    "14:11",
+    "2:51",
+    "15:51"
+   ],
+   "Ora: 2 + 12 = 14; minute: 50 + 1 = 51.",
+   "⌚"
+  ],
+  [
+   "Este după-amiază. Limba mică a trecut de 9, iar limba mare a trecut de cifra 6 cu încă 2 liniuțe. Ce arată ceasul digital?",
+   "21:32",
+   [
+    "9:32",
+    "22:32",
+    "21:08"
+   ],
+   "Ora: 9 + 12 = 21; minute: 30 + 2 = 32.",
+   "⌚"
+  ],
+  [
+   "Este după-amiază. Limba mică a trecut de 2, iar limba mare a trecut de cifra 2 cu încă 4 liniuțe. Ce arată ceasul digital?",
+   "14:14",
+   [
+    "14:06",
+    "15:14",
+    "2:14"
+   ],
+   "Ora: 2 + 12 = 14; minute: 10 + 4 = 14.",
+   "⌚"
+  ],
+  [
+   "Bunicii au plecat la 9:30 și au ajuns la 15:30. Cât a durat drumul, în ore?",
+   "6 ore",
+   [
+    "5 ore",
+    "15 ore",
+    "7 ore"
+   ],
+   "De la 9 la 15: 6 ore; minutele sunt aceleași.",
+   "🚗"
+  ],
+  [
+   "Bunicii au plecat la 8:30 și au ajuns la 13:30. Cât a durat drumul, în ore?",
+   "5 ore",
+   [
+    "6 ore",
+    "13 ore",
+    "4 ore"
+   ],
+   "De la 8 la 13: 5 ore; minutele sunt aceleași.",
+   "🚗"
+  ],
+  [
+   "Bunicii au plecat la 8:30 și au ajuns la 10:30. Cât a durat drumul, în ore?",
+   "2 ore",
+   [
+    "1 oră",
+    "10 ore",
+    "3 ore"
+   ],
+   "De la 8 la 10: 2 ore; minutele sunt aceleași.",
+   "🚗"
+  ],
+  [
+   "Bunicii au plecat la 9:30 și au ajuns la 14:30. Cât a durat drumul, în ore?",
+   "5 ore",
+   [
+    "6 ore",
+    "4 ore",
+    "14 ore"
+   ],
+   "De la 9 la 14: 5 ore; minutele sunt aceleași.",
+   "🚗"
+  ],
+  [
+   "Bunicii au plecat la 12:30 și au ajuns la 18:30. Cât a durat drumul, în ore?",
+   "6 ore",
+   [
+    "18 ore",
+    "5 ore",
+    "7 ore"
+   ],
+   "De la 12 la 18: 6 ore; minutele sunt aceleași.",
+   "🚗"
+  ],
+  [
+   "Bunicii au plecat la 11:30 și au ajuns la 16:30. Cât a durat drumul, în ore?",
+   "5 ore",
+   [
+    "6 ore",
+    "4 ore",
+    "16 ore"
+   ],
+   "De la 11 la 16: 5 ore; minutele sunt aceleași.",
+   "🚗"
+  ]
+ ]
+}

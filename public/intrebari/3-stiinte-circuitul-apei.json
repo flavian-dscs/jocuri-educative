@@ -1,0 +1,1721 @@
+{
+ "id": "3-stiinte-circuitul-apei",
+ "titlu": "Stările apei și circuitul apei în natură",
+ "clasa": 3,
+ "materie": "stiinte",
+ "usor": [
+  [
+   "În câte stări poate exista apa?",
+   "trei",
+   [
+    "două",
+    "patru",
+    "una singură"
+   ],
+   "Apa poate fi solidă, lichidă sau gazoasă.",
+   "💧"
+  ],
+  [
+   "În ce stare este apa din țurțure?",
+   "solidă",
+   [
+    "lichidă",
+    "gazoasă",
+    "de vapori fierbinți"
+   ],
+   "Țurțurele e tare și își păstrează forma.",
+   "🧊"
+  ],
+  [
+   "În ce stare este apa din pahar?",
+   "lichidă",
+   [
+    "solidă",
+    "gazoasă",
+    "înghețată tare"
+   ],
+   "Apa din pahar curge și ia forma vasului.",
+   "🥛"
+  ],
+  [
+   "În ce stare sunt vaporii de apă?",
+   "gazoasă",
+   [
+    "solidă",
+    "lichidă",
+    "înghețată"
+   ],
+   "Vaporii sunt apă în stare gazoasă.",
+   "♨️"
+  ],
+  [
+   "În ce stare este zăpada?",
+   "solidă",
+   [
+    "lichidă",
+    "gazoasă",
+    "de abur"
+   ],
+   "Zăpada e apă înghețată, solidă.",
+   "❄️"
+  ],
+  [
+   "Ce stare a apei NU o vedem?",
+   "vaporii de apă",
+   [
+    "gheața de pe lac",
+    "zăpada de pe deal",
+    "apa din pahar"
+   ],
+   "Vaporii de apă sunt invizibili.",
+   "👀"
+  ],
+  [
+   "Cum se numește trecerea gheții în apă?",
+   "topire",
+   [
+    "condensare",
+    "evaporare",
+    "solidificare"
+   ],
+   "Gheața se topește la căldură.",
+   "🧊"
+  ],
+  [
+   "Cum se numește trecerea apei în gheață?",
+   "solidificare",
+   [
+    "topire",
+    "evaporare",
+    "condensare"
+   ],
+   "Apa îngheață la frig: solidificare.",
+   "❄️"
+  ],
+  [
+   "Cum se numește trecerea apei lichide în vapori?",
+   "evaporare",
+   [
+    "condensare",
+    "topire",
+    "solidificare"
+   ],
+   "Apa se face vapori: evaporare.",
+   "♨️"
+  ],
+  [
+   "Cum se numește trecerea vaporilor în picături?",
+   "condensare",
+   [
+    "topire",
+    "solidificare",
+    "evaporare"
+   ],
+   "Vaporii se răcesc și devin picături.",
+   "💧"
+  ],
+  [
+   "La câte grade îngheață apa curată?",
+   "0",
+   [
+    "100",
+    "10",
+    "50"
+   ],
+   "Apa curată îngheață la 0 grade.",
+   "🌡️"
+  ],
+  [
+   "La câte grade fierbe apa curată?",
+   "100",
+   [
+    "0",
+    "50",
+    "10"
+   ],
+   "Apa curată fierbe la 100 de grade.",
+   "🌡️"
+  ],
+  [
+   "Ce face gheața la căldură?",
+   "se topește",
+   [
+    "se evaporă direct",
+    "îngheață mai tare",
+    "se face nor"
+   ],
+   "Gheața se topește la căldură.",
+   "☀️"
+  ],
+  [
+   "Ce face apa la frig mare?",
+   "îngheață",
+   [
+    "fierbe",
+    "se evaporă",
+    "se topește"
+   ],
+   "La frig, apa îngheață.",
+   "❄️"
+  ],
+  [
+   "Ce se întâmplă cu apa din rufele întinse la soare?",
+   "se evaporă",
+   [
+    "îngheață",
+    "se condensează",
+    "se face zăpadă"
+   ],
+   "Rufele se usucă pentru că apa se evaporă.",
+   "👕"
+  ],
+  [
+   "De unde apar picăturile pe oglinda din baie după duș?",
+   "din vaporii care se condensează",
+   [
+    "din țeava de sub chiuveta băii",
+    "din oglinda care se topește",
+    "din săpunul care curge pe oglindă"
+   ],
+   "Vaporii calzi se răcesc pe oglinda rece.",
+   "🪞"
+  ],
+  [
+   "Cum se numesc picăturile de pe iarbă dimineața?",
+   "rouă",
+   [
+    "grindină",
+    "ceață",
+    "zăpadă"
+   ],
+   "Roua apare prin condensare.",
+   "🌿"
+  ],
+  [
+   "Ce încălzește apa mărilor și a lacurilor?",
+   "Soarele",
+   [
+    "Luna",
+    "vântul",
+    "norii"
+   ],
+   "Soarele încălzește apa, care se evaporă.",
+   "☀️"
+  ],
+  [
+   "Ce se formează din vaporii răciți sus, în aer?",
+   "norii",
+   [
+    "lacurile",
+    "munții",
+    "izvoarele"
+   ],
+   "Vaporii se condensează în picături mici: norii.",
+   "☁️"
+  ],
+  [
+   "Cum se numește apa care cade din nori?",
+   "precipitații",
+   [
+    "vapori",
+    "rouă",
+    "condensare"
+   ],
+   "Ploaia, zăpada și grindina sunt precipitații.",
+   "🌧️"
+  ],
+  [
+   "Care sunt precipitații?",
+   "ploaia și zăpada",
+   [
+    "norii și vântul",
+    "roua și ceața",
+    "soarele și luna"
+   ],
+   "Ele cad din nori.",
+   "🌨️"
+  ],
+  [
+   "Care este o precipitație?",
+   "grindina",
+   [
+    "roua",
+    "ceața",
+    "vântul"
+   ],
+   "Grindina cade din nori.",
+   "🌨️"
+  ],
+  [
+   "Unde duc râurile apa?",
+   "în mare",
+   [
+    "în nori",
+    "în munți",
+    "în fântâni"
+   ],
+   "Râurile duc apa înapoi în mare.",
+   "🌊"
+  ],
+  [
+   "Cum este aerul sus, unde se formează norii?",
+   "rece",
+   [
+    "fierbinte",
+    "sărat",
+    "ud ca apa"
+   ],
+   "Sus aerul e rece, iar vaporii se condensează.",
+   "🌬️"
+  ],
+  [
+   "Ce dau plantele prin frunze?",
+   "vapori de apă",
+   [
+    "nisip fin și uscat",
+    "sare de bucătărie",
+    "fum negru"
+   ],
+   "Și plantele dau vapori prin frunze.",
+   "🌿"
+  ],
+  [
+   "Ce face apa care cade pe pământ?",
+   "intră în sol sau curge în râuri",
+   [
+    "se întoarce imediat în norii de sus",
+    "dispare pentru totdeauna",
+    "se face piatră"
+   ],
+   "O parte intră în sol, alta se scurge în râuri.",
+   "💧"
+  ],
+  [
+   "Apa se poate evapora și fără să fiarbă.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Rufele se usucă fără să fiarbă apa.",
+   "👕"
+  ],
+  [
+   "Gheața este apă în stare lichidă.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Gheața este apă solidă.",
+   "🧊"
+  ],
+  [
+   "Norii sunt făcuți din picături mici de apă.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Norii sunt picături mici care plutesc.",
+   "☁️"
+  ],
+  [
+   "Apa se termină după ce plouă.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Apa face mereu același drum: nu se termină.",
+   "🔄"
+  ],
+  [
+   "Cum se numește drumul pe care îl face mereu apa în natură?",
+   "circuitul apei",
+   [
+    "drumul norilor",
+    "curgerea mării",
+    "roata vântului"
+   ],
+   "Apa face mereu același drum: circuitul apei.",
+   "🔄"
+  ],
+  [
+   "Ce formă are apa lichidă?",
+   "ia forma vasului",
+   [
+    "are formă de cub",
+    "are mereu formă rotundă",
+    "are formă de stea"
+   ],
+   "Lichidele iau forma vasului.",
+   "🫙"
+  ],
+  [
+   "Ce face gheața cu forma ei?",
+   "o păstrează",
+   [
+    "o schimbă singură",
+    "curge din vas",
+    "dispare în aer"
+   ],
+   "Solidele își păstrează forma.",
+   "🧊"
+  ],
+  [
+   "Ce stare a apei curge?",
+   "lichidă",
+   [
+    "solidă",
+    "gheața",
+    "zăpada"
+   ],
+   "Apa lichidă curge.",
+   "💧"
+  ],
+  [
+   "Ce cade iarna din nori, de obicei?",
+   "zăpadă",
+   [
+    "rouă",
+    "vapori",
+    "ceață"
+   ],
+   "Iarna cade zăpadă din nori.",
+   "❄️"
+  ],
+  [
+   "Ce cade vara din nori, uneori, ca bobițe de gheață?",
+   "grindină",
+   [
+    "rouă",
+    "zăpadă moale",
+    "vapori"
+   ],
+   "Grindina e gheață căzută din nori.",
+   "🧊"
+  ],
+  [
+   "Unde se adună o parte din apa căzută?",
+   "în apele subterane",
+   [
+    "în nori, imediat",
+    "pe Lună",
+    "în pietre uscate"
+   ],
+   "Apa intră în sol și ajunge sub pământ.",
+   "💧"
+  ],
+  [
+   "Ce pornește circuitul apei?",
+   "căldura Soarelui",
+   [
+    "frigul de iarnă",
+    "lumina Lunii",
+    "umbra copacilor"
+   ],
+   "Soarele încălzește apa care se evaporă.",
+   "☀️"
+  ],
+  [
+   "Ce se întâmplă cu un cub de gheață lăsat pe masă?",
+   "se topește",
+   [
+    "se face nor",
+    "crește",
+    "fierbe"
+   ],
+   "La căldură, gheața se topește.",
+   "🧊"
+  ],
+  [
+   "Ce se întâmplă cu apa din ceainic când fierbe?",
+   "se face vapori",
+   [
+    "îngheață",
+    "se face gheață",
+    "dispare în ceainic"
+   ],
+   "La fierbere, apa se transformă în vapori.",
+   "♨️"
+  ],
+  [
+   "De ce se aburește paharul cu apă rece vara?",
+   "vaporii se condensează pe el",
+   [
+    "apa trece prin pereții paharului",
+    "paharul se topește",
+    "paharul transpiră ca omul"
+   ],
+   "Vaporii din aer se răcesc pe pahar.",
+   "🥛"
+  ],
+  [
+   "Ce apare pe geam iarna, când în casă e cald?",
+   "picături de apă",
+   [
+    "nisip fin",
+    "fum negru de sobă",
+    "praf"
+   ],
+   "Vaporii calzi se condensează pe geamul rece.",
+   "🪟"
+  ],
+  [
+   "Cum se numesc picăturile foarte mici care plutesc sus împreună?",
+   "nori",
+   [
+    "izvoare",
+    "lacuri",
+    "valuri"
+   ],
+   "Norii sunt picături mici de apă.",
+   "☁️"
+  ],
+  [
+   "Ce face soarele cu o baltă după ploaie?",
+   "o usucă",
+   [
+    "o îngheață",
+    "o face mai mare",
+    "o face sărată"
+   ],
+   "Apa din baltă se evaporă.",
+   "☀️"
+  ],
+  [
+   "Când se topește zăpada?",
+   "când se încălzește vremea",
+   [
+    "când e ger mare afară",
+    "noaptea, la frig",
+    "când ninge tare"
+   ],
+   "Zăpada se topește la căldură.",
+   "🌤️"
+  ],
+  [
+   "Ce se întâmplă cu apa dintr-o baltă iarna, la ger?",
+   "îngheață",
+   [
+    "fierbe",
+    "se evaporă repede",
+    "se face nor"
+   ],
+   "La frig apa îngheață.",
+   "❄️"
+  ],
+  [
+   "În ce stare e apa din nori?",
+   "picături mici și cristale",
+   [
+    "doar vapori invizibili",
+    "doar bucăți mari de gheață",
+    "doar zăpadă pe jos"
+   ],
+   "Norii sunt picături mici.",
+   "☁️"
+  ],
+  [
+   "Ce face apa în circuit, după ce ajunge în mare?",
+   "se evaporă din nou",
+   [
+    "rămâne acolo mereu",
+    "se transformă în pește",
+    "se face sare"
+   ],
+   "Totul începe din nou.",
+   "🔄"
+  ],
+  [
+   "Apa îngheață la 100 de grade.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Apa îngheață la 0 grade și fierbe la 100.",
+   "🌡️"
+  ],
+  [
+   "Ce aduce ploaia în râuri?",
+   "apă",
+   [
+    "nisip din nori",
+    "vapori",
+    "gheață de munte"
+   ],
+   "Ploaia se scurge în pâraie și râuri.",
+   "🌧️"
+  ],
+  [
+   "Ce apare în punga cu apă lipită pe un geam însorit?",
+   "picături sus pe pungă",
+   [
+    "pești mici de acvariu",
+    "nisip",
+    "gheață"
+   ],
+   "Apa se evaporă și se condensează sus.",
+   "🛍️"
+  ],
+  [
+   "Ce înseamnă „evaporare”?",
+   "apa se face vapori",
+   [
+    "apa se face gheață",
+    "gheața se face apă",
+    "vaporii se fac nori"
+   ],
+   "Evaporarea: lichid în gaz.",
+   "♨️"
+  ],
+  [
+   "Ce înseamnă „topire”?",
+   "gheața se face apă",
+   [
+    "apa se face gheață",
+    "apa se face vapori",
+    "vaporii se fac picături"
+   ],
+   "Topirea: solid în lichid.",
+   "🧊"
+  ],
+  [
+   "Ce înseamnă „condensare”?",
+   "vaporii devin picături",
+   [
+    "gheața devine apă rece",
+    "apa devine vapori",
+    "apa devine gheață"
+   ],
+   "Condensarea: gaz în lichid.",
+   "💧"
+  ],
+  [
+   "Ce înseamnă „solidificare”?",
+   "apa devine gheață",
+   [
+    "gheața devine apă",
+    "apa devine vapori",
+    "vaporii devin picături"
+   ],
+   "Solidificarea: lichid în solid.",
+   "❄️"
+  ]
+ ],
+ "normal": [
+  [
+   "Ordinea corectă a circuitului apei este:",
+   "evaporare, nori, precipitații",
+   [
+    "precipitații, evaporare, topire",
+    "nori, topire, evaporare",
+    "topire, nori, evaporare"
+   ],
+   "Apa se evaporă, formează nori, apoi cade.",
+   "🔄"
+  ],
+  [
+   "Cum se formează norii?",
+   "vaporii se condensează",
+   [
+    "apa îngheață în mijlocul mării",
+    "vântul ridică nisip",
+    "fumul urcă în cer"
+   ],
+   "Vaporii se răcesc sus și devin picături.",
+   "☁️"
+  ],
+  [
+   "De ce cad picăturile din nori?",
+   "se unesc și devin grele",
+   [
+    "le trage vântul tot mai sus în cer",
+    "se evaporă repede",
+    "le împinge Soarele"
+   ],
+   "Picăturile se unesc și cad.",
+   "🌧️"
+  ],
+  [
+   "De ce se usucă rufele la soare mai repede decât la umbră?",
+   "soarele grăbește evaporarea",
+   [
+    "soarele îngheață apa din rufe",
+    "la umbră apa fierbe",
+    "la soare plouă"
+   ],
+   "Căldura grăbește evaporarea.",
+   "👕"
+  ],
+  [
+   "Ce face soarele în circuitul apei?",
+   "încălzește apa",
+   [
+    "face nisipul",
+    "oprește ploaia",
+    "îngheață lacurile"
+   ],
+   "Apa încălzită se evaporă.",
+   "☀️"
+  ],
+  [
+   "De ce apare roua dimineața pe iarbă?",
+   "vaporii se condensează pe iarba rece",
+   [
+    "plouă puțin în fiecare noapte, pe iarbă",
+    "iarba transpiră apă",
+    "picăturile urcă din sol"
+   ],
+   "Noaptea se răcește, vaporii devin picături.",
+   "🌿"
+  ],
+  [
+   "De ce se aburește oglinda după duș?",
+   "vaporii calzi ating oglinda rece",
+   [
+    "oglinda se topește încet de căldură",
+    "apa trece prin perete",
+    "săpunul face picături"
+   ],
+   "Vaporii se condensează pe oglindă.",
+   "🪞"
+  ],
+  [
+   "Ce schimbare de stare are loc când țurțurii se topesc primăvara?",
+   "topire",
+   [
+    "solidificare",
+    "condensare",
+    "evaporare"
+   ],
+   "Gheața devine apă: topire.",
+   "🧊"
+  ],
+  [
+   "Ce schimbare de stare are loc când lacul îngheață?",
+   "solidificare",
+   [
+    "topire",
+    "condensare",
+    "evaporare"
+   ],
+   "Apa devine gheață: solidificare.",
+   "❄️"
+  ],
+  [
+   "Ce schimbare de stare are loc când se usucă o baltă?",
+   "evaporare",
+   [
+    "condensare",
+    "topire",
+    "solidificare"
+   ],
+   "Apa din baltă devine vapori.",
+   "☀️"
+  ],
+  [
+   "Ce schimbare de stare are loc când se formează un nor?",
+   "condensare",
+   [
+    "topire",
+    "evaporare",
+    "solidificare"
+   ],
+   "Vaporii devin picături mici.",
+   "☁️"
+  ],
+  [
+   "Ce schimbare de stare are loc când aburește geamul?",
+   "condensare",
+   [
+    "evaporare",
+    "topire",
+    "solidificare"
+   ],
+   "Vaporii devin picături pe geamul rece.",
+   "🪟"
+  ],
+  [
+   "Ce schimbare de stare are loc când se usucă podeaua spălată?",
+   "evaporare",
+   [
+    "condensare",
+    "solidificare",
+    "topire"
+   ],
+   "Apa de pe podea devine vapori.",
+   "🧽"
+  ],
+  [
+   "Ce schimbare de stare are loc când pui apă în congelator?",
+   "solidificare",
+   [
+    "topire",
+    "evaporare",
+    "condensare"
+   ],
+   "Apa devine gheață.",
+   "🧊"
+  ],
+  [
+   "Ce schimbare de stare are loc când se topește înghețata?",
+   "topire",
+   [
+    "solidificare",
+    "condensare",
+    "evaporare"
+   ],
+   "Înghețata trece din solid în lichid.",
+   "🍦"
+  ],
+  [
+   "Care este opusul topirii?",
+   "solidificarea",
+   [
+    "evaporarea",
+    "condensarea",
+    "fierberea"
+   ],
+   "Topirea: solid în lichid; solidificarea: lichid în solid.",
+   "🔄"
+  ],
+  [
+   "Care este opusul evaporării?",
+   "condensarea",
+   [
+    "topirea",
+    "solidificarea",
+    "înghețarea"
+   ],
+   "Evaporare: lichid în gaz; condensare: gaz în lichid.",
+   "🔄"
+  ],
+  [
+   "Ce rol au râurile în circuitul apei?",
+   "duc apa înapoi în mare",
+   [
+    "fac norii de deasupra munților",
+    "încălzesc apa mării",
+    "fac zăpadă pe munți"
+   ],
+   "Râurile duc apa în mare.",
+   "🏞️"
+  ],
+  [
+   "Ce rol au plantele în circuitul apei?",
+   "dau vapori prin frunze",
+   [
+    "fac nori de fum negru deasupra",
+    "opresc ploaia de vară",
+    "usucă râurile"
+   ],
+   "Plantele dau vapori prin frunze.",
+   "🌿"
+  ],
+  [
+   "Ce rol are aerul rece de sus?",
+   "răcește vaporii",
+   [
+    "încălzește apa din mare",
+    "topește norii",
+    "face soare"
+   ],
+   "Vaporii se răcesc și se condensează.",
+   "🌬️"
+  ],
+  [
+   "Completează: Apa care cade din nori se numește ___.",
+   "precipitații",
+   [
+    "vapori",
+    "rouă",
+    "nori"
+   ],
+   "Ploaia, zăpada și grindina sunt precipitații.",
+   "🌧️"
+  ],
+  [
+   "Completează: Apa lichidă se transformă în vapori prin ___.",
+   "evaporare",
+   [
+    "condensare",
+    "topire",
+    "solidificare"
+   ],
+   "Evaporarea: lichid în gaz.",
+   "♨️"
+  ],
+  [
+   "Completează: Vaporii se transformă în picături prin ___.",
+   "condensare",
+   [
+    "evaporare",
+    "topire",
+    "fierbere"
+   ],
+   "Condensarea: gaz în lichid.",
+   "💧"
+  ],
+  [
+   "Completează: Apa curată îngheață la ___ grade.",
+   "0",
+   [
+    "100",
+    "10",
+    "50"
+   ],
+   "Apa curată îngheață la 0 grade.",
+   "🌡️"
+  ],
+  [
+   "Completează: Gheața se transformă în apă prin ___.",
+   "topire",
+   [
+    "solidificare",
+    "evaporare",
+    "condensare"
+   ],
+   "Topirea: solid în lichid.",
+   "🧊"
+  ],
+  [
+   "Care dintre acestea NU este o precipitație?",
+   "roua",
+   [
+    "ploaia",
+    "zăpada",
+    "grindina"
+   ],
+   "Roua se formează pe iarbă, nu cade din nori.",
+   "❌"
+  ],
+  [
+   "Care dintre acestea NU este o stare a apei?",
+   "nisipoasă",
+   [
+    "solidă",
+    "lichidă",
+    "gazoasă"
+   ],
+   "Apa are trei stări: solidă, lichidă, gazoasă.",
+   "❌"
+  ],
+  [
+   "Care dintre acestea NU este apă solidă?",
+   "aburul",
+   [
+    "gheața",
+    "zăpada",
+    "grindina"
+   ],
+   "Aburul e apă care trece din vapori în picături.",
+   "❌"
+  ],
+  [
+   "Care dintre acestea este apă în stare solidă?",
+   "grindina",
+   [
+    "ploaia",
+    "roua",
+    "vaporii"
+   ],
+   "Grindina e gheață.",
+   "🧊"
+  ],
+  [
+   "Ce se întâmplă cu apa dintr-o farfurie lăsată câteva zile pe pervaz?",
+   "se evaporă",
+   [
+    "îngheață",
+    "se înmulțește",
+    "se face nor în farfurie"
+   ],
+   "Apa se evaporă încet.",
+   "🍽️"
+  ],
+  [
+   "Ce s-ar întâmpla cu circuitul apei fără Soare?",
+   "nu ar mai porni evaporarea",
+   [
+    "ar ploua mult mai mult peste tot",
+    "apa ar fierbe mereu",
+    "ar fi mult mai mulți nori"
+   ],
+   "Soarele pornește evaporarea.",
+   "☀️"
+  ],
+  [
+   "Apa de ploaie a fost cândva apă de mare.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Apa mării se evaporă și cade ca ploaie.",
+   "🔄"
+  ],
+  [
+   "Norii sunt făcuți din fum.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Norii sunt picături mici de apă.",
+   "☁️"
+  ],
+  [
+   "Roua apare prin condensare.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Vaporii se condensează pe iarba rece.",
+   "🌿"
+  ],
+  [
+   "Zăpada este apă în stare gazoasă.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Zăpada e apă solidă.",
+   "❄️"
+  ],
+  [
+   "Ce se întâmplă cu vaporii când se răcesc?",
+   "devin picături",
+   [
+    "devin gheață tare",
+    "devin mai fierbinți",
+    "dispar de tot"
+   ],
+   "Vaporii răciți se condensează.",
+   "💧"
+  ],
+  [
+   "Ce se întâmplă cu apa când se încălzește mult?",
+   "se evaporă mai repede",
+   [
+    "îngheață mult mai repede",
+    "se face gheață",
+    "se condensează"
+   ],
+   "Căldura grăbește evaporarea.",
+   "♨️"
+  ],
+  [
+   "Unde se găsește apă în stare solidă vara?",
+   "pe vârfurile munților înalte",
+   [
+    "în râurile de la câmpie",
+    "în ploaia caldă de vară",
+    "în ceaiul fierbinte din cană"
+   ],
+   "Pe munții înalți zăpada stă și vara.",
+   "🏔️"
+  ],
+  [
+   "De ce spunem că apa „nu se termină”?",
+   "face mereu același drum",
+   [
+    "se face mereu apă nouă din aer",
+    "vine din spațiu",
+    "se fabrică"
+   ],
+   "Apa trece mereu prin circuit.",
+   "🔄"
+  ],
+  [
+   "Ce se întâmplă cu apa din sol, în circuit?",
+   "ajunge în apele subterane și râuri",
+   [
+    "urcă direct pe Lună",
+    "se face piatră tare",
+    "rămâne acolo mereu, nemișcată, sub iarbă"
+   ],
+   "Apa din sol ajunge în ape subterane.",
+   "💧"
+  ],
+  [
+   "Ce arată experimentul cu punga lipită pe geam?",
+   "circuitul apei în mic",
+   [
+    "că punga se topește la soare",
+    "că apa devine sare",
+    "că geamul plouă"
+   ],
+   "Apa se evaporă și se condensează în pungă.",
+   "🛍️"
+  ],
+  [
+   "Unde se evaporă apa în circuitul apei?",
+   "din mări, lacuri și râuri",
+   [
+    "doar din pahare și căni",
+    "doar din nori",
+    "doar din fântâni"
+   ],
+   "Soarele încălzește apa de suprafață.",
+   "🌊"
+  ],
+  [
+   "Ce urcă în aer după evaporare?",
+   "vaporii de apă",
+   [
+    "picăturile de ploaie",
+    "fulgii de zăpadă",
+    "bucățile de gheață"
+   ],
+   "Vaporii urcă în aer.",
+   "♨️"
+  ],
+  [
+   "Ce cade ca precipitație când e foarte frig?",
+   "zăpada",
+   [
+    "roua",
+    "vaporii",
+    "ceața"
+   ],
+   "La frig, din nori cade zăpadă.",
+   "❄️"
+  ],
+  [
+   "În ce stare trece înghețata scoasă din frigider la soare?",
+   "lichidă",
+   [
+    "solidă",
+    "gazoasă",
+    "de vapori"
+   ],
+   "Înghețata se topește.",
+   "🍦"
+  ],
+  [
+   "Ce apare pe capacul oalei în care fierbe supa?",
+   "picături de apă",
+   [
+    "gheață",
+    "nisip",
+    "fulgi de zăpadă"
+   ],
+   "Vaporii se condensează pe capac.",
+   "🍲"
+  ],
+  [
+   "Unde apare condensarea în bucătărie?",
+   "pe capacul oalei cu supă",
+   [
+    "în solnița cu sare",
+    "în punga cu făină de pe raft",
+    "pe cuțitul uscat"
+   ],
+   "Vaporii fierbinți devin picături pe capac.",
+   "🍲"
+  ],
+  [
+   "Ce face apa din rufe după ce a stat la soare?",
+   "a plecat în aer ca vapori",
+   [
+    "a intrat în pământ, sub casă",
+    "a înghețat",
+    "s-a făcut sare"
+   ],
+   "Apa s-a evaporat.",
+   "👕"
+  ],
+  [
+   "Care este forma apei din pahar, dacă o turnăm într-o sticlă?",
+   "forma sticlei",
+   [
+    "forma paharului",
+    "forma unui cub",
+    "forma unei mingi"
+   ],
+   "Lichidele iau forma vasului.",
+   "🍾"
+  ],
+  [
+   "De ce ninge iarna, iar vara plouă?",
+   "iarna aerul e mai rece",
+   [
+    "vara norii sunt mai mari",
+    "iarna nu există nori de ploaie",
+    "vara apa nu se condensează"
+   ],
+   "La frig, picăturile din nori îngheață.",
+   "❄️"
+  ],
+  [
+   "Ce stare are apa în ceața de dimineață?",
+   "lichidă, picături mici",
+   [
+    "solidă, bucăți mari de gheață",
+    "gazoasă, invizibilă",
+    "solidă, ca zăpada"
+   ],
+   "Ceața e făcută din picături mici.",
+   "🌫️"
+  ],
+  [
+   "Cum se numește apa care se adună sub pământ după ploaie?",
+   "apă subterană",
+   [
+    "apă de nor",
+    "apă de mare sărată",
+    "rouă de dimineață"
+   ],
+   "Apa trece prin sol și se adună jos.",
+   "💧"
+  ]
+ ],
+ "greu": [
+  [
+   "Apa dintr-o baltă dispare vara, fără să intre în pământ. Unde a ajuns?",
+   "în aer, ca vapori",
+   [
+    "în nori, ca gheață direct",
+    "în fântâna din sat",
+    "în râul de sub baltă"
+   ],
+   "Apa s-a evaporat.",
+   "☀️"
+  ],
+  [
+   "De ce se aburește paharul cu limonadă rece vara, deși sticla nu are găuri?",
+   "vaporii din aer se condensează",
+   [
+    "limonada trece prin sticla paharului",
+    "paharul se topește puțin",
+    "gheața iese prin pahar"
+   ],
+   "Vaporii din aer se răcesc pe pahar.",
+   "🥤"
+  ],
+  [
+   "Care schimbare are nevoie de răcire?",
+   "condensarea",
+   [
+    "evaporarea",
+    "topirea",
+    "fierberea"
+   ],
+   "Vaporii se răcesc și devin picături.",
+   "❄️"
+  ],
+  [
+   "Care schimbare are nevoie de încălzire?",
+   "topirea",
+   [
+    "solidificarea",
+    "condensarea",
+    "înghețarea"
+   ],
+   "Gheața se topește la căldură.",
+   "🔥"
+  ],
+  [
+   "Care dintre schimbări are loc la răcire?",
+   "solidificarea",
+   [
+    "topirea",
+    "evaporarea",
+    "fierberea"
+   ],
+   "Apa îngheață când se răcește.",
+   "❄️"
+  ],
+  [
+   "Care dintre schimbări are loc la încălzire?",
+   "evaporarea",
+   [
+    "condensarea",
+    "solidificarea",
+    "înghețarea"
+   ],
+   "Apa se evaporă când se încălzește.",
+   "🔥"
+  ],
+  [
+   "Ce drum face o picătură de apă din Marea Neagră până la ploaia din Brașov?",
+   "se evaporă, face nori, cade ca ploaie",
+   [
+    "curge pe Dunăre în sus până la munte",
+    "zboară ca gheață",
+    "merge prin conducte"
+   ],
+   "Picătura trece prin circuitul apei.",
+   "🔄"
+  ],
+  [
+   "Ce drum face apa de ploaie până înapoi în mare?",
+   "sol sau pâraie, râuri, mare",
+   [
+    "nori, Lună, apoi mare",
+    "munte, cer, apoi mare",
+    "fântână, nori, cer"
+   ],
+   "Apa căzută se scurge în râuri și ajunge în mare.",
+   "🌊"
+  ],
+  [
+   "Care afirmație este adevărată?",
+   "norii se formează prin condensare",
+   [
+    "norii se formează prin topire",
+    "norii sunt fum",
+    "norii sunt sare"
+   ],
+   "Vaporii se condensează în picături mici.",
+   "✅"
+  ],
+  [
+   "Care afirmație este greșită?",
+   "roua este o precipitație",
+   [
+    "ploaia e o precipitație",
+    "grindina e o precipitație",
+    "zăpada e o precipitație"
+   ],
+   "Roua nu cade din nori.",
+   "❌"
+  ],
+  [
+   "Care afirmație este greșită?",
+   "apa fierbe la 0 grade",
+   [
+    "apa îngheață la 0 grade",
+    "apa fierbe la 100 de grade",
+    "apa se evaporă și fără să fiarbă"
+   ],
+   "Apa fierbe la 100 de grade.",
+   "❌"
+  ],
+  [
+   "Care afirmație este adevărată?",
+   "gheața și vaporii sunt tot apă",
+   [
+    "gheața nu e apă, e piatră",
+    "vaporii nu sunt apă",
+    "apa are o singură stare"
+   ],
+   "Apa are trei stări.",
+   "✅"
+  ],
+  [
+   "Care pereche este corectă?",
+   "topire – gheața devine apă",
+   [
+    "topire – apa devine gheață",
+    "condensare – apa devine vapori",
+    "evaporare – vaporii devin picături"
+   ],
+   "Topire: solid în lichid.",
+   "✅"
+  ],
+  [
+   "Care pereche este greșită?",
+   "condensare – rufele se usucă",
+   [
+    "topire – țurțurii se scurg",
+    "solidificare – lacul îngheață",
+    "condensare – roua pe iarbă"
+   ],
+   "Rufele se usucă prin evaporare.",
+   "❌"
+  ],
+  [
+   "Care pereche este greșită?",
+   "evaporare – geamul se aburește",
+   [
+    "evaporare – balta se usucă",
+    "topire – zăpada se topește",
+    "solidificare – apa în congelator"
+   ],
+   "Geamul se aburește prin condensare.",
+   "❌"
+  ],
+  [
+   "Ce stare a apei se formează mai întâi când Soarele încălzește un lac?",
+   "vaporii",
+   [
+    "gheața",
+    "zăpada",
+    "grindina"
+   ],
+   "Apa se evaporă în vapori.",
+   "♨️"
+  ],
+  [
+   "Într-o oală pui 3 cuburi de gheață și le încălzești mult. Ce se întâmplă, pe rând?",
+   "se topesc, apoi apa fierbe",
+   [
+    "fierb, apoi se topesc",
+    "îngheață, apoi se topesc",
+    "se condensează, apoi îngheață"
+   ],
+   "Întâi topire, apoi evaporare la fierbere.",
+   "🍲"
+  ],
+  [
+   "Apa dintr-un termometru arată 0 grade. Ce se întâmplă cu apa dintr-o găleată afară?",
+   "începe să înghețe",
+   [
+    "începe să fiarbă",
+    "se evaporă repede",
+    "devine nor"
+   ],
+   "La 0 grade apa îngheață.",
+   "🌡️"
+  ],
+  [
+   "Diferența dintre temperatura de fierbere și cea de înghețare a apei este de:",
+   "100 de grade",
+   [
+    "0 grade",
+    "50 de grade",
+    "10 grade"
+   ],
+   "100 - 0 = 100 de grade.",
+   "🌡️"
+  ],
+  [
+   "Temperatura apei urcă de la 20 la 100 de grade. Cu câte grade a crescut?",
+   "80",
+   [
+    "100",
+    "20",
+    "120"
+   ],
+   "100 - 20 = 80.",
+   "🌡️"
+  ],
+  [
+   "Apa e la 30 de grade și se răcește cu câte 10 grade pe oră. După câte ore ajunge la 0?",
+   "3",
+   [
+    "2",
+    "4",
+    "30"
+   ],
+   "30 - 10 - 10 - 10 = 0, deci 3 ore.",
+   "⏱️"
+  ],
+  [
+   "De ce nu putem vedea vaporii din aerul camerei?",
+   "sunt apă în stare gazoasă",
+   [
+    "sunt prea fierbinți",
+    "sunt ascunși în pereți",
+    "nu există deloc"
+   ],
+   "Vaporii sunt invizibili.",
+   "👀"
+  ],
+  [
+   "Ce vedem, de fapt, deasupra ceainicului care fierbe?",
+   "picături mici de vapori condensați",
+   [
+    "gheață care se topește în aer",
+    "fum de la aragaz",
+    "praf încins"
+   ],
+   "Aburul vizibil e făcut din picături mici.",
+   "♨️"
+  ],
+  [
+   "Ce s-ar întâmpla dacă vaporii nu s-ar mai condensa niciodată?",
+   "nu s-ar mai forma nori și ploi",
+   [
+    "ar ploua mai des peste tot",
+    "ar fi mai multă gheață",
+    "s-ar face mai multă rouă"
+   ],
+   "Fără condensare nu există nori.",
+   "☁️"
+  ],
+  [
+   "De ce plouă mai des peste munți?",
+   "aerul urcă și se răcește",
+   [
+    "munții atrag Luna",
+    "munții fac apă",
+    "pe munți e mai cald"
+   ],
+   "Aerul răcit își condensează vaporii.",
+   "⛰️"
+  ],
+  [
+   "Cum explici că rufele se usucă și iarna, la frig?",
+   "apa se evaporă încet și la frig",
+   [
+    "rufele nu se usucă niciodată iarna",
+    "zăpada usucă rufele",
+    "gheața dispare în nori"
+   ],
+   "Evaporarea are loc și fără căldură mare.",
+   "👕"
+  ],
+  [
+   "De ce apar picături pe partea de sus a pungii lipite pe geam?",
+   "vaporii se condensează sus",
+   [
+    "apa a urcat prin pungă",
+    "punga a plouat singură",
+    "soarele a făcut picături de nisip"
+   ],
+   "Vaporii se ridică și se condensează.",
+   "🛍️"
+  ],
+  [
+   "Care este rolul Soarelui și al aerului rece în circuitul apei?",
+   "Soarele evaporă, aerul rece condensează",
+   [
+    "Soarele condensează, aerul rece evaporă",
+    "amândouă topesc gheața",
+    "amândouă opresc ploaia"
+   ],
+   "Căldura evaporă, frigul condensează.",
+   "🔄"
+  ],
+  [
+   "De ce iarna, pe geam, apar uneori flori de gheață, nu picături?",
+   "vaporii îngheață pe geamul foarte rece",
+   [
+    "geamul se topește încet de frig",
+    "apa din geam iese afară",
+    "florile cresc din geam"
+   ],
+   "Pe geam foarte rece, apa ajunge gheață.",
+   "🪟"
+  ],
+  [
+   "Ce schimbări de stare sunt în circuitul apei înainte de ploaie?",
+   "evaporare și condensare",
+   [
+    "topire și solidificare",
+    "solidificare și evaporare",
+    "numai topire"
+   ],
+   "Apa se evaporă și apoi se condensează în nori.",
+   "☁️"
+  ],
+  [
+   "Ce schimbare de stare are loc când zăpada de pe munte alimentează râurile primăvara?",
+   "topire",
+   [
+    "condensare",
+    "evaporare",
+    "solidificare"
+   ],
+   "Zăpada se topește și curge în râuri.",
+   "🏔️"
+  ],
+  [
+   "Ce se întâmplă cu o sticlă plină cu apă uitată în congelator?",
+   "apa îngheață și se poate crăpa sticla",
+   [
+    "apa fierbe în sticlă de la frig",
+    "apa se evaporă tot",
+    "sticla se topește"
+   ],
+   "Apa înghețată ocupă mai mult loc.",
+   "🧊"
+  ],
+  [
+   "Unde vei găsi prima dată picături dacă pui un pahar rece lângă un ceainic care fierbe?",
+   "pe peretele paharului",
+   [
+    "în interiorul ceainicului rece",
+    "pe masă, sub ceainic",
+    "nicăieri"
+   ],
+   "Vaporii se condensează pe paharul rece.",
+   "🥛"
+  ],
+  [
+   "Care e diferența dintre ploaie și rouă?",
+   "ploaia cade din nori, roua nu",
+   [
+    "roua cade din nori, ploaia nu",
+    "sunt același lucru",
+    "roua e gheață"
+   ],
+   "Roua se formează direct pe iarbă.",
+   "🌿"
+  ],
+  [
+   "Care e diferența dintre grindină și zăpadă?",
+   "grindina e bobițe de gheață",
+   [
+    "zăpada e lichidă",
+    "grindina e vapori",
+    "zăpada cade din pământ"
+   ],
+   "Amândouă sunt solide, dar diferite.",
+   "🧊"
+  ],
+  [
+   "De ce o baltă se usucă mai repede într-o zi cu vânt și soare?",
+   "vântul și soarele grăbesc evaporarea",
+   [
+    "vântul aduce mereu apă nouă în baltă",
+    "soarele îngheață balta",
+    "vântul condensează apa"
+   ],
+   "Căldura și vântul ajută evaporarea.",
+   "🌬️"
+  ],
+  [
+   "Mara pune o farfurie cu apă la soare și una la umbră. Unde dispare apa mai repede?",
+   "la soare",
+   [
+    "la umbră",
+    "la fel în ambele",
+    "nicăieri"
+   ],
+   "Căldura grăbește evaporarea.",
+   "☀️"
+  ],
+  [
+   "Andrei spune: „Norii sunt vapori.” Ce îl corectezi?",
+   "norii sunt picături mici condensate",
+   [
+    "norii sunt gheață pe sol",
+    "norii sunt fum de la fabrici",
+    "are perfectă dreptate"
+   ],
+   "Vaporii nu se văd; norii sunt picături.",
+   "☁️"
+  ],
+  [
+   "Care este ordinea corectă pentru o picătură care cade ca zăpadă și ajunge în râu?",
+   "zăpadă, topire, râu",
+   [
+    "râu, zăpadă, topire",
+    "topire, zăpadă, râu",
+    "zăpadă, evaporare, râu"
+   ],
+   "Zăpada se topește și curge în râu.",
+   "❄️"
+  ],
+  [
+   "Câte stări ale apei apar în circuitul apei?",
+   "toate trei",
+   [
+    "numai una",
+    "numai două",
+    "niciuna"
+   ],
+   "Apa e lichidă în mare, gaz în aer, solidă ca zăpadă.",
+   "🔄"
+  ],
+  [
+   "Care fenomen din casă seamănă cel mai bine cu formarea norilor?",
+   "aburul pe capacul oalei",
+   [
+    "gheața din congelator",
+    "apa care curge la robinet",
+    "sarea dizolvată în supă"
+   ],
+   "Vaporii se condensează pe capacul rece.",
+   "🍲"
+  ],
+  [
+   "Care fenomen din casă seamănă cel mai bine cu evaporarea mării?",
+   "uscarea rufelor",
+   [
+    "înghețarea apei",
+    "topirea untului",
+    "aburirea geamului"
+   ],
+   "Apa trece din lichid în vapori.",
+   "👕"
+  ],
+  [
+   "Ce se întâmplă cu apa unui lac acoperit de gheață iarna, sub gheață?",
+   "rămâne lichidă",
+   [
+    "se face nor",
+    "fierbe",
+    "se evaporă de tot"
+   ],
+   "Doar stratul de sus îngheață.",
+   "🧊"
+  ],
+  [
+   "Care sunt cele două schimbări opuse care apar la gheață?",
+   "topire și solidificare",
+   [
+    "evaporare și condensare",
+    "topire și evaporare",
+    "condensare și solidificare"
+   ],
+   "Gheața se topește, apa îngheață.",
+   "🔄"
+  ],
+  [
+   "Care sunt cele două schimbări opuse care apar la vapori?",
+   "evaporare și condensare",
+   [
+    "topire și solidificare",
+    "solidificare și evaporare",
+    "topire și condensare"
+   ],
+   "Apa devine vapori, vaporii devin apă.",
+   "🔄"
+  ],
+  [
+   "Ce ar trebui să faci ca să obții apă dintr-un bulgăre de zăpadă?",
+   "să-l încălzești",
+   [
+    "să-l pui în congelator",
+    "să-l ții la ger",
+    "să-l acoperi cu gheață"
+   ],
+   "Căldura topește zăpada.",
+   "❄️"
+  ],
+  [
+   "Ce ar trebui să faci ca să obții gheață din apă?",
+   "s-o răcești sub 0 grade",
+   [
+    "s-o încălzești la 100 de grade",
+    "s-o pui la soare",
+    "s-o amesteci cu nisip"
+   ],
+   "Apa îngheață la 0 grade.",
+   "🧊"
+  ],
+  [
+   "Unde se adună apa care nu se scurge în râuri după ploaie?",
+   "în sol și în apele subterane",
+   [
+    "în nori, imediat după ploaie",
+    "pe Lună",
+    "în aer, ca gheață"
+   ],
+   "O parte intră în sol.",
+   "💧"
+  ],
+  [
+   "Un copil vede ceață dimineața peste râu. Ce sunt, de fapt, picăturile din ceață?",
+   "vapori condensați lângă pământ",
+   [
+    "fum de la mașinile de pe pod",
+    "praf ridicat de vânt",
+    "nisip din râu"
+   ],
+   "Ceața e ca un nor jos.",
+   "🌫️"
+  ],
+  [
+   "De ce ploaia de azi poate fi apă care a fost cândva într-un ghețar?",
+   "apa circulă mereu în natură",
+   [
+    "ghețarii fac ploaia direct",
+    "apa nouă se fabrică în nori",
+    "ploaia vine din spațiu"
+   ],
+   "Apa trece mereu prin toate stările.",
+   "🔄"
+  ]
+ ]
+}

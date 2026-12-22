@@ -1,0 +1,1632 @@
+{
+ "id": "4-stiinte-plutirea-corpurilor",
+ "titlu": "Plutirea corpurilor în apă",
+ "clasa": 4,
+ "materie": "stiinte",
+ "usor": [
+  [
+   "Ce face un dop de plută pus în apă?",
+   "plutește",
+   [
+    "se scufundă",
+    "se topește",
+    "se dizolvă"
+   ],
+   "Pluta este mai ușoară decât apa din locul ei.",
+   "🍾"
+  ],
+  [
+   "Ce face o cheie de metal pusă în apă?",
+   "se scufundă",
+   [
+    "plutește la suprafață",
+    "se topește",
+    "zboară"
+   ],
+   "Metalul este mai greu decât apa din locul lui.",
+   "🔑"
+  ],
+  [
+   "Ce face o piatră pusă în apă?",
+   "se scufundă",
+   [
+    "plutește",
+    "se dizolvă",
+    "se umflă"
+   ],
+   "Piatra este mai grea decât apa din locul ei.",
+   "🪨"
+  ],
+  [
+   "Ce face un creion de lemn pus în apă?",
+   "plutește",
+   [
+    "se scufundă",
+    "se dizolvă",
+    "se topește"
+   ],
+   "Lemnul uscat plutește.",
+   "✏️"
+  ],
+  [
+   "Ce face o monedă pusă în apă?",
+   "se scufundă",
+   [
+    "plutește",
+    "se dizolvă",
+    "se umflă"
+   ],
+   "Moneda e din metal.",
+   "🪙"
+  ],
+  [
+   "Ce face un cub de gheață pus în apă?",
+   "plutește",
+   [
+    "se scufundă",
+    "rămâne pe fund",
+    "se face piatră"
+   ],
+   "Gheața este mai ușoară decât aceeași cantitate de apă.",
+   "🧊"
+  ],
+  [
+   "Ce face o minge de ping-pong în apă?",
+   "plutește",
+   [
+    "se scufundă",
+    "se sparge",
+    "se dizolvă"
+   ],
+   "Mingea e plină cu aer.",
+   "🏓"
+  ],
+  [
+   "Ce face un măr pus în apă?",
+   "plutește",
+   [
+    "se scufundă",
+    "se topește",
+    "se dizolvă"
+   ],
+   "Mărul e mai ușor decât apa din locul lui.",
+   "🍎"
+  ],
+  [
+   "Ce face de obicei un cartof pus în apă?",
+   "se scufundă",
+   [
+    "plutește",
+    "se topește",
+    "se umflă ca o minge"
+   ],
+   "Cartoful are foarte puțin aer și de obicei se scufundă.",
+   "🥔"
+  ],
+  [
+   "Ce face o lingură de metal pusă în apă?",
+   "se scufundă",
+   [
+    "plutește",
+    "se topește",
+    "se îndoaie singură"
+   ],
+   "Metalul se scufundă.",
+   "🥄"
+  ],
+  [
+   "Ce face uleiul turnat în apă?",
+   "se adună deasupra",
+   [
+    "se duce la fundul vasului",
+    "se face gheață",
+    "dispare"
+   ],
+   "Uleiul este mai ușor decât apa.",
+   "🫒"
+  ],
+  [
+   "Ce face o bilă de plastilină pusă în apă?",
+   "se scufundă",
+   [
+    "plutește",
+    "se topește",
+    "se dizolvă"
+   ],
+   "Bila e strânsă și dezlocuiește puțină apă."
+  ],
+  [
+   "Ce face o bărcuță de plastilină cu fundul lat?",
+   "plutește",
+   [
+    "se scufundă",
+    "se topește",
+    "se dizolvă"
+   ],
+   "Bărcuța cuprinde aer și dezlocuiește multă apă.",
+   "⛵"
+  ],
+  [
+   "Un buștean greu plutește pe râu.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Lemnul e mai ușor decât apa din locul lui.",
+   "🪵"
+  ],
+  [
+   "Toate lucrurile grele se scufundă.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Bușteanul greu plutește; contează materialul și forma."
+  ],
+  [
+   "Ce face apa cu orice corp pus în ea?",
+   "îl împinge în sus",
+   [
+    "îl trage în jos",
+    "îl topește",
+    "îl încălzește"
+   ],
+   "Apa împinge în sus orice corp."
+  ],
+  [
+   "Ce face nivelul apei într-un vas când punem o piatră în el?",
+   "urcă",
+   [
+    "coboară",
+    "rămâne la fel",
+    "dispare"
+   ],
+   "Piatra dă la o parte apă și nivelul urcă."
+  ],
+  [
+   "Cum se numește spunerea dinainte a ce credem că se va întâmpla?",
+   "predicție",
+   [
+    "concluzie",
+    "experiment",
+    "măsurare"
+   ],
+   "Întâi facem o predicție."
+  ],
+  [
+   "Ce facem la sfârșitul experimentului?",
+   "tragem concluzia",
+   [
+    "facem predicția",
+    "cumpărăm materiale",
+    "aruncăm apa pe jos"
+   ],
+   "Concluzia spune ce am aflat."
+  ],
+  [
+   "Ce învățat grec a scris despre plutirea corpurilor?",
+   "Arhimede",
+   [
+    "Pitagora",
+    "Newton",
+    "Edison"
+   ],
+   "Arhimede a trăit acum peste două mii de ani."
+  ],
+  [
+   "Ce face un ou proaspăt în apa de la robinet?",
+   "se scufundă",
+   [
+    "plutește",
+    "se sparge",
+    "se dizolvă"
+   ],
+   "Oul proaspăt e mai greu decât apa dulce din locul lui.",
+   "🥚"
+  ],
+  [
+   "Ce face un ou proaspăt în apa foarte sărată?",
+   "plutește",
+   [
+    "se scufundă",
+    "se topește",
+    "se fierbe"
+   ],
+   "Apa sărată împinge mai tare în sus.",
+   "🧂"
+  ],
+  [
+   "Unde plutesc oamenii mai ușor?",
+   "în apa mării",
+   [
+    "în apa unui râu",
+    "în apa de la robinet",
+    "în apa de ploaie"
+   ],
+   "Apa sărată împinge mai tare în sus.",
+   "🌊"
+  ],
+  [
+   "Ce te ține în siguranță în barcă?",
+   "vesta de salvare",
+   [
+    "colacul gonflabil",
+    "aripioarele",
+    "o minge mare"
+   ],
+   "Vesta de salvare e echipament de siguranță.",
+   "🦺"
+  ],
+  [
+   "Colacul gonflabil este echipament de salvare.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Colacul e jucărie: se poate dezumfla sau poate aluneca."
+  ],
+  [
+   "Cu cine mergem la apă?",
+   "cu un adult",
+   [
+    "singuri",
+    "doar cu un frate mic",
+    "cu un prieten de aceeași vârstă"
+   ],
+   "Un adult trebuie să ne privească tot timpul."
+  ],
+  [
+   "Ce număr suni în caz de urgență?",
+   "112",
+   [
+    "111",
+    "911",
+    "121"
+   ],
+   "112 este numărul unic de urgență.",
+   "📞"
+  ],
+  [
+   "Cum stă un pește în apă?",
+   "plutește în interiorul apei",
+   [
+    "stă mereu la suprafață, ca frunza",
+    "stă lipit de fund",
+    "iese din apă"
+   ],
+   "Peștele nu e nici sus, nici jos.",
+   "🐟"
+  ],
+  [
+   "Cum se numește punga cu aer din corpul peștilor?",
+   "vezica înotătoare",
+   [
+    "branhia",
+    "solzul",
+    "aripioara de pe spate"
+   ],
+   "Cu mai mult aer, peștele urcă."
+  ],
+  [
+   "Ce face submarinul când își umple rezervoarele cu apă?",
+   "coboară",
+   [
+    "urcă",
+    "zboară",
+    "se oprește la suprafață"
+   ],
+   "Devine mai greu și coboară."
+  ],
+  [
+   "Ce este un aisberg?",
+   "un munte de gheață care plutește",
+   [
+    "o insulă de nisip în mijlocul mării",
+    "un vapor de fier",
+    "un pește foarte mare"
+   ],
+   "Cea mai mare parte a lui stă sub apă."
+  ],
+  [
+   "Ce parte a aisbergului vedem deasupra apei?",
+   "doar vârful",
+   [
+    "tot aisbergul",
+    "jumătate fix",
+    "nimic deloc"
+   ],
+   "Cea mai mare parte stă sub apă."
+  ],
+  [
+   "Din ce sunt făcute vapoarele mari care plutesc?",
+   "din fier",
+   [
+    "din lemn de plută",
+    "din hârtie",
+    "din gheață"
+   ],
+   "Vapoarele de fier plutesc pentru că sunt goale, pline cu aer.",
+   "🚢"
+  ],
+  [
+   "Cum se numește locul până unde intră un vapor în apă?",
+   "linia de plutire",
+   [
+    "linia de sosire",
+    "puntea",
+    "catargul"
+   ],
+   "Cu cât îl încărcăm mai mult, cu atât intră mai adânc."
+  ],
+  [
+   "Unde se formează gheața iarna pe un lac?",
+   "la suprafață",
+   [
+    "la fund",
+    "în mijlocul apei",
+    "pe mal"
+   ],
+   "Gheața plutește, iar peștii trăiesc dedesubt."
+  ],
+  [
+   "Ce face o frunză pusă pe apă?",
+   "plutește",
+   [
+    "se scufundă",
+    "se topește",
+    "se face gheață"
+   ],
+   "Frunza e ușoară și plutește la suprafață.",
+   "🍃"
+  ],
+  [
+   "Ce face o radieră pusă în apă?",
+   "se scufundă",
+   [
+    "plutește",
+    "se topește",
+    "se umflă"
+   ],
+   "Radiera s-a scufundat în experiment."
+  ],
+  [
+   "Ce face o lumânare pusă în apă?",
+   "plutește",
+   [
+    "se scufundă",
+    "se topește",
+    "se dizolvă"
+   ],
+   "Ceara e puțin mai ușoară decât apa.",
+   "🕯️"
+  ],
+  [
+   "Ce face o bucată de sticlă pusă în apă?",
+   "se scufundă",
+   [
+    "plutește",
+    "se topește",
+    "se dizolvă"
+   ],
+   "Sticla e mai grea decât apa din locul ei."
+  ],
+  [
+   "Ce face o barcă dacă se umple cu apă?",
+   "se scufundă",
+   [
+    "plutește mai bine",
+    "zboară",
+    "se face mai ușoară"
+   ],
+   "Fără aer în ea, barca devine prea grea."
+  ],
+  [
+   "Unde e lacul Ursu, foarte sărat?",
+   "la Sovata",
+   [
+    "la București",
+    "la Constanța",
+    "la Cluj"
+   ],
+   "În lacul Ursu oamenii plutesc foarte ușor."
+  ],
+  [
+   "De ce plutește mingea în apă?",
+   "e plină cu aer",
+   [
+    "e foarte grea",
+    "e din metal",
+    "e udă"
+   ],
+   "Aerul o face ușoară."
+  ],
+  [
+   "Ce facem cu apa vărsată pe jos la experiment?",
+   "o ștergem",
+   [
+    "o lăsăm acolo",
+    "mai vărsăm",
+    "o călcăm"
+   ],
+   "Așa nu alunecă nimeni."
+  ],
+  [
+   "Mergem pe gheața lacurilor iarna.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Gheața se poate rupe; e periculos."
+  ],
+  [
+   "Ce dăm la o parte când punem un corp în apă?",
+   "apă",
+   [
+    "aer",
+    "nisip",
+    "sare"
+   ],
+   "Corpul dezlocuiește apă."
+  ],
+  [
+   "Ce plutește?",
+   "lemnul uscat",
+   [
+    "fierul",
+    "piatra",
+    "sticla"
+   ],
+   "Lemnul uscat e mai ușor decât apa din locul lui."
+  ],
+  [
+   "Ce se scufundă?",
+   "fierul",
+   [
+    "pluta",
+    "lemnul uscat",
+    "mingea de plastic"
+   ],
+   "Fierul e mult mai greu decât apa din locul lui."
+  ],
+  [
+   "Ce adăugăm în apă ca oul să plutească?",
+   "sare",
+   [
+    "zahăr puțin",
+    "ulei",
+    "gheață"
+   ],
+   "Apa foarte sărată împinge mai tare."
+  ],
+  [
+   "Cu ce e plină vesta de salvare?",
+   "spumă ușoară sau aer",
+   [
+    "nisip ud",
+    "apă de mare sărată",
+    "pietre mici"
+   ],
+   "Ea ocupă mult loc și cântărește puțin."
+  ],
+  [
+   "Ce faci înainte de experiment?",
+   "o predicție",
+   [
+    "concluzia",
+    "o măsurare la final",
+    "nimic"
+   ],
+   "Spunem ce credem că se va întâmpla."
+  ],
+  [
+   "Peștele urcă dacă are mai mult aer în vezica înotătoare.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Aerul îl face mai ușor."
+  ],
+  [
+   "Ce face o bucată de plută mare cât o carte?",
+   "plutește",
+   [
+    "se scufundă",
+    "se topește",
+    "se umflă"
+   ],
+   "Pluta plutește, oricât de mare ar fi."
+  ],
+  [
+   "Unde ne jucăm la piscină?",
+   "unde ne privește un adult",
+   [
+    "în apa adâncă, singuri",
+    "pe marginea alunecoasă",
+    "sub trambulină"
+   ],
+   "Siguranța la apă e cea mai importantă."
+  ],
+  [
+   "Sărim în apă necunoscută.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Nu știm cât e de adâncă sau ce e pe fund."
+  ],
+  [
+   "Ce face o cheie de lemn?",
+   "plutește",
+   [
+    "se scufundă",
+    "se topește",
+    "se dizolvă"
+   ],
+   "Lemnul plutește, oricare ar fi forma."
+  ]
+ ],
+ "normal": [
+  [
+   "Care sunt cele trei lucruri pe care le poate face un corp în apă?",
+   "plutește sus, plutește în apă sau se scufundă",
+   [
+    "se topește, se dizolvă sau se evaporă în aer",
+    "se încălzește, se răcește sau îngheață",
+    "doar plutește la suprafață"
+   ],
+   "Ca frunza, ca peștele sau ca piatra."
+  ],
+  [
+   "Care este ordinea corectă a lucrului unui cercetător?",
+   "predicție, experiment, concluzie",
+   [
+    "concluzie, predicție, experiment",
+    "experiment, concluzie, predicție",
+    "concluzie, experiment, predicție"
+   ],
+   "Întâi spunem ce credem, apoi încercăm, apoi tragem concluzia."
+  ],
+  [
+   "De ce plutește mărul, deși e greu?",
+   "e mai ușor decât apa din locul lui",
+   [
+    "e mai greu decât toată apa din vas",
+    "are coaja roșie",
+    "e o fructă tare"
+   ],
+   "Comparăm corpul cu apa care i-ar lua locul."
+  ],
+  [
+   "De ce se scufundă o pietricică ușoară?",
+   "e mai grea decât apa din locul ei",
+   [
+    "e prea mică pentru apa din vasul cel mare",
+    "e mai ușoară decât apa",
+    "apa nu o împinge deloc"
+   ],
+   "Nu greutatea singură decide."
+  ],
+  [
+   "Ce simți când împingi o minge în apă?",
+   "apa o împinge înapoi în sus",
+   [
+    "apa o trage la fund, tot mai tare",
+    "mingea devine mai ușoară",
+    "nu simți nimic"
+   ],
+   "Apa împinge în sus orice corp."
+  ],
+  [
+   "Cu cât un corp dezlocuiește mai multă apă, cu atât ___.",
+   "apa îl împinge mai tare în sus",
+   [
+    "se scufundă mai repede la fundul vasului",
+    "devine mai greu",
+    "apa îl trage mai tare"
+   ],
+   "Apa dezlocuită contează."
+  ],
+  [
+   "Ce spune ideea lui Arhimede?",
+   "corpul mai ușor decât apa din locul lui plutește",
+   [
+    "orice corp mare și greu plutește",
+    "orice corp mic se scufundă la fund, fără excepție",
+    "toate corpurile plutesc"
+   ],
+   "Comparăm corpul cu apa care i-ar lua locul."
+  ],
+  [
+   "De câte ori e mai greu fierul decât aceeași cantitate de apă?",
+   "aproape de 8 ori",
+   [
+    "de 2 ori",
+    "de 100 de ori",
+    "la fel de greu"
+   ],
+   "De aceea un cub de fier se scufundă."
+  ],
+  [
+   "Un cub de lemn și un cub de fier, la fel de mari. Ce se întâmplă?",
+   "lemnul plutește, fierul se scufundă",
+   [
+    "amândouă plutesc",
+    "amândouă se scufundă",
+    "fierul plutește, lemnul se scufundă"
+   ],
+   "Contează materialul."
+  ],
+  [
+   "De ce plutește lumânarea, dar stă adânc în apă?",
+   "ceara e doar puțin mai ușoară decât apa",
+   [
+    "ceara e mult mai grea decât apa",
+    "lumânarea e goală pe dinăuntru, ca un vapor",
+    "ceara se topește în apă"
+   ],
+   "Cu cât e mai aproape de greutatea apei, cu atât intră mai adânc."
+  ],
+  [
+   "De ce gheața plutește?",
+   "apa ocupă mai mult loc când îngheață",
+   [
+    "gheața e mult mai grea decât apa lichidă",
+    "gheața are multă sare în ea",
+    "gheața e tare ca piatra"
+   ],
+   "Gheața e mai ușoară decât aceeași cantitate de apă."
+  ],
+  [
+   "De ce peștii pot trăi iarna sub gheață?",
+   "gheața rămâne la suprafață",
+   [
+    "gheața se duce la fund",
+    "apa îngheață toată",
+    "peștii stau pe gheață"
+   ],
+   "Dedesubt apa rămâne lichidă."
+  ],
+  [
+   "De ce bila de plastilină se scufundă, iar bărcuța plutește?",
+   "bărcuța dezlocuiește mai multă apă",
+   [
+    "bărcuța e făcută din altă plastilină",
+    "bila e mai ușoară",
+    "bărcuța e mai grea"
+   ],
+   "Forma contează: bărcuța cuprinde și aer."
+  ],
+  [
+   "Ce s-a schimbat între bila și bărcuța de plastilină?",
+   "doar forma",
+   [
+    "materialul",
+    "greutatea",
+    "apa din vas"
+   ],
+   "Plastilina e aceeași."
+  ],
+  [
+   "De ce plutește un vapor de fier?",
+   "e gol pe dinăuntru, plin cu aer",
+   [
+    "fierul plutește mereu, oricum ar fi",
+    "e foarte mic",
+    "e vopsit pe dinafară"
+   ],
+   "Dezlocuiește foarte multă apă."
+  ],
+  [
+   "Ce se întâmplă cu linia de plutire când încărcăm vaporul?",
+   "vaporul intră mai adânc",
+   [
+    "vaporul iese din apă",
+    "linia dispare",
+    "vaporul plutește mai sus"
+   ],
+   "Încărcătura îl face mai greu."
+  ],
+  [
+   "Ana face o bărcuță îngustă, Radu una lată. Care ține mai multe monede?",
+   "a lui Radu",
+   [
+    "a Anei",
+    "la fel",
+    "niciuna"
+   ],
+   "Bărcuța lată dezlocuiește mai multă apă."
+  ],
+  [
+   "Câte monede a ținut bărcuța lată a lui Radu?",
+   "31",
+   [
+    "14",
+    "13",
+    "41"
+   ],
+   "Bărcuța Anei a ținut 14, a lui Radu 31."
+  ],
+  [
+   "De ce apa sărată împinge mai tare în sus?",
+   "apa sărată cântărește mai mult",
+   [
+    "apa sărată e mai caldă decât apa dulce",
+    "apa sărată e mai ușoară",
+    "sarea trage corpurile în sus"
+   ],
+   "De aceea oul plutește în apă sărată."
+  ],
+  [
+   "Ce se întâmplă cu oul dacă torni încet apă dulce peste apa sărată?",
+   "poate rămâne la mijloc",
+   [
+    "sare din pahar",
+    "se sparge",
+    "plutește deasupra apei dulci"
+   ],
+   "Oul plutește în interiorul apei."
+  ],
+  [
+   "De ce plutesc oamenii ușor în lacul Ursu?",
+   "apa lui e foarte sărată",
+   [
+    "apa lui e foarte rece",
+    "e un lac foarte mic",
+    "apa lui e dulce"
+   ],
+   "Apa sărată împinge mai tare în sus."
+  ],
+  [
+   "Dacă tai un măr în felii, ce fac feliile în apă?",
+   "plutesc",
+   [
+    "se scufundă",
+    "unele plutesc, altele nu",
+    "se dizolvă"
+   ],
+   "Materialul rămâne același."
+  ],
+  [
+   "Dacă tai un cartof în două, ce fac jumătățile?",
+   "se scufundă amândouă",
+   [
+    "plutesc amândouă",
+    "una plutește, una nu",
+    "se dizolvă"
+   ],
+   "Mărimea nu schimbă materialul."
+  ],
+  [
+   "De ce folosim ouă proaspete la experiment?",
+   "oul vechi poate pluti și în apă dulce",
+   [
+    "oul proaspăt plutește mereu, în orice apă",
+    "oul vechi se scufundă în apa sărată",
+    "sunt mai frumoase"
+   ],
+   "În oul vechi punga de aer se mărește."
+  ],
+  [
+   "De ce nu ne salvează colacul gonflabil?",
+   "se poate dezumfla sau aluneca",
+   [
+    "este prea greu pentru apa din piscină",
+    "se scufundă imediat",
+    "e făcut din fier"
+   ],
+   "Colacul și aripioarele sunt jucării."
+  ],
+  [
+   "Cum coboară submarinul?",
+   "își umple rezervoarele cu apă",
+   [
+    "își umple rezervoarele cu aer",
+    "oprește motorul",
+    "scoate apa afară"
+   ],
+   "Devine mai greu decât apa dezlocuită."
+  ],
+  [
+   "Cum urcă submarinul?",
+   "împinge apa afară cu aer",
+   [
+    "își umple rezervoarele cu apă",
+    "își face găuri",
+    "se încarcă cu pietre"
+   ],
+   "Devine mai ușor și urcă."
+  ],
+  [
+   "Ce face peștele când scoate aer din vezica înotătoare?",
+   "coboară",
+   [
+    "urcă",
+    "sare din apă",
+    "se oprește la suprafață"
+   ],
+   "Cu mai puțin aer, peștele coboară."
+  ],
+  [
+   "De ce ocolesc vapoarele aisbergul de departe?",
+   "cea mai mare parte e sub apă",
+   [
+    "e foarte mic și nu se vede deloc pe mare",
+    "se mișcă foarte repede",
+    "e fierbinte"
+   ],
+   "Vedem doar vârful lui."
+  ],
+  [
+   "Cum te ajută vesta de salvare?",
+   "ocupă mult loc și cântărește puțin",
+   [
+    "te face mult mai greu în apă",
+    "te trage la fund încet, ca o ancoră",
+    "ține apa departe de tine"
+   ],
+   "Apa te împinge mai tare în sus."
+  ],
+  [
+   "Ce schimbă un cercetător bun într-un experiment?",
+   "un singur lucru o dată",
+   [
+    "toate lucrurile deodată",
+    "nimic, niciodată",
+    "doar rezultatul"
+   ],
+   "Așa știe ce a produs schimbarea."
+  ],
+  [
+   "De ce repetăm un experiment de câteva ori?",
+   "ca să fim siguri de rezultat",
+   [
+    "ca să obosim",
+    "ca să vărsăm apă pe jos",
+    "pentru că e interzis să-l facem doar o dată"
+   ],
+   "Un rezultat repetat e mai sigur."
+  ],
+  [
+   "Care grup are doar corpuri care plutesc?",
+   "dop de plută, măr, creion de lemn",
+   [
+    "cheie, monedă, piatră de râu",
+    "măr, cheie de metal, dop",
+    "piatră, creion, monedă"
+   ],
+   "Toate sunt mai ușoare decât apa din locul lor."
+  ],
+  [
+   "Care grup are doar corpuri care se scufundă?",
+   "cheie, monedă, piatră",
+   [
+    "dop, măr, creion",
+    "minge, gheață, lemn",
+    "măr, piatră, dop"
+   ],
+   "Metalul și piatra se scufundă."
+  ],
+  [
+   "Care corp NU plutește?",
+   "lingura de metal",
+   [
+    "mingea de ping-pong",
+    "cubul de gheață",
+    "dopul de plută"
+   ],
+   "Metalul se scufundă."
+  ],
+  [
+   "Care corp NU se scufundă?",
+   "bucata de lemn uscat",
+   [
+    "cuiul de fier",
+    "bila de sticlă",
+    "piatra de râu"
+   ],
+   "Lemnul uscat plutește."
+  ],
+  [
+   "De ce nu ne jucăm pe maluri alunecoase?",
+   "putem cădea în apă",
+   [
+    "ne murdărim hainele",
+    "e prea cald",
+    "speriem peștii"
+   ],
+   "Siguranța la apă e cea mai importantă."
+  ],
+  [
+   "Ce greșeală face cine spune: „Lucrurile grele se scufundă”?",
+   "nu compară corpul cu apa din locul lui",
+   [
+    "uită să cântărească apa din vas",
+    "uită că apa e udă și rece",
+    "nu face nicio greșeală, așa e mereu"
+   ],
+   "Bușteanul greu plutește."
+  ],
+  [
+   "De ce plutește un buștean uriaș, de sute de kilograme?",
+   "lemnul e mai ușor decât apa din locul lui",
+   [
+    "bușteanul e foarte mic",
+    "râul îl trage în sus",
+    "e gol pe dinăuntru, ca un vapor, plin cu aer"
+   ],
+   "Contează materialul, nu greutatea totală."
+  ],
+  [
+   "Ce se întâmplă cu nivelul apei când punem în vas o piatră mai mare?",
+   "urcă mai mult",
+   [
+    "urcă mai puțin",
+    "coboară",
+    "nu se schimbă"
+   ],
+   "Piatra mare dă la o parte mai multă apă."
+  ],
+  [
+   "Ce face un pahar de apă sărată, comparat cu unul de apă dulce?",
+   "cântărește mai mult",
+   [
+    "cântărește mai puțin",
+    "cântărește la fel",
+    "nu cântărește nimic"
+   ],
+   "Sarea dizolvată adaugă greutate."
+  ],
+  [
+   "Unde vei pluti mai ușor: în mare sau în râu?",
+   "în mare",
+   [
+    "în râu",
+    "la fel în amândouă",
+    "în niciunul"
+   ],
+   "Apa mării e sărată."
+  ],
+  [
+   "Ce material plutește?",
+   "plastic ușor",
+   [
+    "fier",
+    "piatră",
+    "sticlă"
+   ],
+   "Multe materiale plastice ușoare plutesc."
+  ],
+  [
+   "Ce material se scufundă?",
+   "sticla",
+   [
+    "pluta",
+    "lemnul uscat",
+    "ceara"
+   ],
+   "Sticla e mai grea decât apa din locul ei."
+  ],
+  [
+   "În ce stare a apei ocupă ea mai mult loc?",
+   "gheață",
+   [
+    "apă lichidă",
+    "apă caldă",
+    "apă sărată"
+   ],
+   "De aceea gheața plutește."
+  ],
+  [
+   "Cât de mult intră în apă o lumânare?",
+   "adânc, cu o mică parte afară",
+   [
+    "deloc, stă toată deasupra apei",
+    "se scufundă la fund",
+    "stă pe jumătate"
+   ],
+   "Ceara e aproape la fel de grea ca apa."
+  ],
+  [
+   "De ce o bărcuță de hârtie plină cu apă se scufundă?",
+   "nu mai are aer în ea",
+   [
+    "hârtia e din fier",
+    "apa o împinge mai tare",
+    "e prea ușoară"
+   ],
+   "Fără aer, devine mai grea decât apa dezlocuită."
+  ],
+  [
+   "Ce faci dacă vezi pe cineva în pericol în apă?",
+   "chemi un adult și suni la 112",
+   [
+    "sar singur după el, cât pot de repede",
+    "pleci acasă",
+    "arunci cu pietre în apă"
+   ],
+   "Copiii nu sar în apă după cineva."
+  ],
+  [
+   "Ce porți mereu în barcă?",
+   "vesta de salvare",
+   [
+    "colacul",
+    "aripioarele",
+    "o pălărie"
+   ],
+   "Vesta e echipamentul de siguranță."
+  ],
+  [
+   "Ce înseamnă că un corp dezlocuiește apă?",
+   "o dă la o parte",
+   [
+    "o bea",
+    "o încălzește",
+    "o face sărată"
+   ],
+   "Corpul ia locul apei."
+  ],
+  [
+   "Ce corp plutește în interiorul apei, nici sus, nici jos?",
+   "peștele",
+   [
+    "frunza",
+    "piatra",
+    "dopul de plută"
+   ],
+   "Peștele își reglează plutirea cu vezica înotătoare."
+  ],
+  [
+   "Ce face o sticlă de plastic goală și închisă?",
+   "plutește",
+   [
+    "se scufundă",
+    "se dizolvă",
+    "se umple singură"
+   ],
+   "E plină cu aer."
+  ],
+  [
+   "Ce face aceeași sticlă umplută cu nisip?",
+   "se scufundă",
+   [
+    "plutește mai sus",
+    "zboară",
+    "se topește"
+   ],
+   "Nisipul o face mai grea decât apa din locul ei."
+  ],
+  [
+   "Arhimede a trăit acum ___.",
+   "peste două mii de ani",
+   [
+    "o sută de ani",
+    "zece ani",
+    "un an"
+   ],
+   "A scris o carte despre plutirea corpurilor."
+  ]
+ ],
+ "greu": [
+  [
+   "Mihai crede că o cheie mică plutește pentru că e ușoară. Ce îi spui?",
+   "se scufundă: e mai grea decât apa din locul ei",
+   [
+    "plutește, pentru că e mică și foarte ușoară",
+    "plutește doar dacă e nouă și curată, fără rugină",
+    "se topește în apă"
+   ],
+   "Comparăm corpul cu apa din locul lui."
+  ],
+  [
+   "Un buștean și o pietricică. Care pereche e corectă?",
+   "bușteanul plutește, pietricica se scufundă",
+   [
+    "bușteanul se scufundă, pietricica plutește",
+    "amândouă plutesc",
+    "amândouă se scufundă"
+   ],
+   "Materialul decide, nu greutatea."
+  ],
+  [
+   "Ce ai putea schimba ca o bilă de plastilină să plutească?",
+   "forma, făcând o bărcuță lată",
+   [
+    "culoarea plastilinei, din roșu în verde",
+    "apa, făcând-o mult mai rece",
+    "nimic, nu se poate"
+   ],
+   "Bărcuța dezlocuiește mai multă apă."
+  ],
+  [
+   "Vrei să afli dacă forma contează. Ce păstrezi la fel?",
+   "aceeași plastilină, aceeași apă, vase la fel",
+   [
+    "altă plastilină la fiecare încercare nouă",
+    "apă sărată la una, apă dulce la cealaltă",
+    "vase de mărimi diferite"
+   ],
+   "Schimbăm un singur lucru: forma."
+  ],
+  [
+   "Bărcuța Anei a ținut 14 monede, a lui Radu 31. Câte monede în plus a ținut bărcuța lui Radu?",
+   "17",
+   [
+    "45",
+    "14",
+    "27"
+   ],
+   "31 − 14 = 17."
+  ],
+  [
+   "Câte monede au ținut împreună cele două bărcuțe, 14 și 31?",
+   "45",
+   [
+    "17",
+    "44",
+    "55"
+   ],
+   "14 + 31 = 45."
+  ],
+  [
+   "Ce concluzie tragi din întrecerea bărcuțelor?",
+   "bărcuța lată ține mai mult",
+   [
+    "bărcuța îngustă ține mai mult",
+    "forma nu contează deloc",
+    "aluminiul se scufundă mereu"
+   ],
+   "Fundul lat dezlocuiește mai multă apă."
+  ],
+  [
+   "Un vapor se încarcă tot mai mult. Ce se întâmplă cu linia lui de plutire?",
+   "coboară sub apă tot mai mult",
+   [
+    "urcă tot mai sus deasupra apei",
+    "rămâne la fel",
+    "dispare de tot"
+   ],
+   "Vaporul intră mai adânc în apă."
+  ],
+  [
+   "Un cub de fier și un vapor de fier. De ce unul plutește?",
+   "vaporul e gol și dezlocuiește multă apă",
+   [
+    "vaporul e din alt fier, mult mai ușor decât cel obișnuit",
+    "cubul e mai mare decât vaporul",
+    "vaporul e vopsit"
+   ],
+   "Forma face diferența."
+  ],
+  [
+   "Un ou plutește în apa de la robinet. Ce poți bănui?",
+   "oul e vechi",
+   [
+    "oul e proaspăt",
+    "apa e sărată foarte tare",
+    "oul e fiert"
+   ],
+   "Punga de aer din oul vechi se mărește."
+  ],
+  [
+   "Ce trei lucruri contează pentru plutire, din lecție?",
+   "materialul, forma, lichidul",
+   [
+    "culoarea, mirosul, prețul",
+    "mărimea, numele, ora",
+    "temperatura aerului, vântul, lumina"
+   ],
+   "Toate trei schimbă cât de tare împinge apa."
+  ],
+  [
+   "Ce exemplu arată că lichidul contează?",
+   "oul plutește în apă sărată, nu în apă dulce",
+   [
+    "bila de plastilină se scufundă în apă",
+    "dopul plutește oricum, în orice vas cu apă",
+    "cheia se scufundă oricum, și în apă sărată"
+   ],
+   "Același ou, alt lichid."
+  ],
+  [
+   "Ce exemplu arată că forma contează?",
+   "bila se scufundă, bărcuța plutește",
+   [
+    "lemnul plutește, fierul se scufundă",
+    "oul plutește în apă sărată",
+    "uleiul stă deasupra apei"
+   ],
+   "Același material, altă formă."
+  ],
+  [
+   "Ce exemplu arată că materialul contează?",
+   "cubul de lemn plutește, cubul de fier la fel de mare nu",
+   [
+    "bărcuța lată ține mai multe monede",
+    "oul plutește în apă sărată",
+    "submarinul coboară când ia apă în rezervoare, la comandă"
+   ],
+   "Aceeași formă și mărime, alt material."
+  ],
+  [
+   "Torni ulei în apă, apoi pui o bucată de lemn. Ce vezi?",
+   "uleiul deasupra apei și lemnul plutind",
+   [
+    "uleiul la fund și lemnul tot la fund, lângă el",
+    "apa deasupra uleiului",
+    "lemnul la fund, sub apă"
+   ],
+   "Uleiul și lemnul sunt mai ușoare decât apa."
+  ],
+  [
+   "Un pescar vrea ca o plasă să se scufunde. Ce îi agață?",
+   "greutăți de plumb",
+   [
+    "dopuri de plută",
+    "mingi de plastic",
+    "bucăți de lemn"
+   ],
+   "Metalul greu o trage la fund."
+  ],
+  [
+   "Un pescar vrea ca firul să rămână la suprafață. Ce folosește?",
+   "un plutitor ușor",
+   [
+    "o greutate de plumb",
+    "o piatră",
+    "o cheie de fier"
+   ],
+   "Plutitorul ușor plutește."
+  ],
+  [
+   "De ce înoți mai ușor în mare decât în piscină?",
+   "apa mării e sărată și împinge mai tare",
+   [
+    "apa mării e mai caldă decât apa din piscină",
+    "în mare sunt valuri care te țin",
+    "apa piscinei e mai sărată"
+   ],
+   "Apa sărată împinge mai tare în sus."
+  ],
+  [
+   "Ce s-ar întâmpla cu un ou proaspăt în lacul Ursu?",
+   "ar pluti",
+   [
+    "s-ar scufunda la fund",
+    "s-ar topi",
+    "s-ar sparge"
+   ],
+   "Apa lacului Ursu e foarte sărată."
+  ],
+  [
+   "Un submarin vrea să iasă la suprafață. Ce face?",
+   "scoate apa din rezervoare cu aer",
+   [
+    "bagă mai multă apă în rezervoare",
+    "se încarcă cu pietre",
+    "oprește aerul"
+   ],
+   "Devine mai ușor decât apa dezlocuită."
+  ],
+  [
+   "Ce au în comun submarinul și peștele?",
+   "urcă sau coboară schimbând cât aer au în ei",
+   [
+    "amândoi au vezica înotătoare",
+    "amândoi sunt făcuți din fier și au motoare puternice",
+    "amândoi stau mereu la fund"
+   ],
+   "Mai mult aer = urcă, mai puțin aer = coboară."
+  ],
+  [
+   "De ce un aisberg e periculos pentru vapoare?",
+   "partea mare de sub apă nu se vede",
+   [
+    "e mai fierbinte decât apa din jurul lui",
+    "se mișcă foarte repede",
+    "se vede de foarte departe"
+   ],
+   "Vedem doar vârful."
+  ],
+  [
+   "Elena are colac, aripioare și vestă de salvare. Ce trebuie să poarte în barcă?",
+   "vesta de salvare",
+   [
+    "colacul",
+    "aripioarele",
+    "nimic, știe să înoate"
+   ],
+   "Colacul și aripioarele sunt jucării."
+  ],
+  [
+   "Andrei face predicția: „Gheața se scufundă, e tare ca piatra”. Ce arată experimentul?",
+   "gheața plutește, predicția a fost greșită",
+   [
+    "gheața se scufundă, predicția a fost bună",
+    "gheața se dizolvă",
+    "gheața urcă în aer"
+   ],
+   "O predicție greșită nu e o rușine."
+  ],
+  [
+   "Din 5 predicții, Maria a avut 3 corecte. Câte a greșit?",
+   "2",
+   [
+    "3",
+    "5",
+    "8"
+   ],
+   "5 − 3 = 2."
+  ],
+  [
+   "O clasă a testat 12 corpuri. 5 au plutit. Câte s-au scufundat?",
+   "7",
+   [
+    "5",
+    "12",
+    "17"
+   ],
+   "12 − 5 = 7."
+  ],
+  [
+   "Pui o piatră în vasul gradat. Apa urcă de la 200 la 250. Câtă apă a dat piatra la o parte?",
+   "50",
+   [
+    "450",
+    "200",
+    "250"
+   ],
+   "250 − 200 = 50."
+  ],
+  [
+   "Apa dintr-un vas gradat era la 100. Pui un măr și urcă la 180. Cât a urcat?",
+   "80",
+   [
+    "180",
+    "100",
+    "280"
+   ],
+   "180 − 100 = 80."
+  ],
+  [
+   "Un vapor duce 300 de lăzi. Se mai încarcă 150. Câte lăzi are acum?",
+   "450",
+   [
+    "150",
+    "350",
+    "400"
+   ],
+   "300 + 150 = 450."
+  ],
+  [
+   "De ce iarna gheața se formează doar la suprafața lacurilor?",
+   "gheața plutește și acoperă apa de dedesubt",
+   [
+    "gheața coboară la fund",
+    "apa de jos e mai caldă decât soarele de vară",
+    "lacul îngheață de jos în sus"
+   ],
+   "Gheața e mai ușoară decât apa."
+  ],
+  [
+   "Care afirmație este FALSĂ?",
+   "un corp mic plutește mereu",
+   [
+    "apa împinge în sus orice corp",
+    "gheața plutește",
+    "vaporul de fier plutește"
+   ],
+   "Pietricica mică se scufundă."
+  ],
+  [
+   "Care afirmație este FALSĂ?",
+   "forma nu contează la plutire",
+   [
+    "bărcuța plutește mai bine decât bila",
+    "vaporul e gol pe dinăuntru",
+    "apa sărată împinge mai tare"
+   ],
+   "Bila și bărcuța din aceeași plastilină arată că forma contează."
+  ],
+  [
+   "Care afirmație este ADEVĂRATĂ?",
+   "jumătățile unui cartof se scufundă și ele",
+   [
+    "feliile de măr se scufundă toate la fund",
+    "un ou vechi se scufundă mereu, în orice apă",
+    "colacul e vestă de salvare"
+   ],
+   "Mărimea nu schimbă materialul."
+  ],
+  [
+   "De ce vesta de salvare nu te face mai greu, deși e mare?",
+   "e plină cu spumă ușoară sau aer",
+   [
+    "e făcută din fier subțire și ușor",
+    "e plină cu apă",
+    "e foarte mică"
+   ],
+   "Mărește volumul, nu greutatea."
+  ],
+  [
+   "De ce oul rămâne la mijloc când torni apă dulce peste apă sărată?",
+   "se oprește între cele două straturi",
+   [
+    "pentru că apa dulce coboară la fund",
+    "pentru că oul se sparge",
+    "pentru că oul e fiert"
+   ],
+   "Apa sărată de jos îl ține, apa dulce de sus nu."
+  ],
+  [
+   "Ce corp ar intra cel mai adânc în apă, deși plutește?",
+   "o lumânare de ceară",
+   [
+    "un dop de plută",
+    "o minge de ping-pong",
+    "o frunză uscată"
+   ],
+   "Ceara e foarte aproape de greutatea apei."
+  ],
+  [
+   "Ce s-ar întâmpla cu un vapor cu o gaură prin care intră apă?",
+   "s-ar scufunda treptat",
+   [
+    "ar pluti mai sus",
+    "ar deveni mai ușor",
+    "nimic"
+   ],
+   "Apa ia locul aerului."
+  ],
+  [
+   "Cum ai face să plutească o bucată de folie de aluminiu?",
+   "o modelez ca bărcuță",
+   [
+    "o fac bilă strânsă",
+    "o umplu cu nisip",
+    "o înfășor pe o piatră"
+   ],
+   "Forma lată dezlocuiește mai multă apă."
+  ],
+  [
+   "Ce corp poate pluti în interiorul apei, ca peștele?",
+   "un ou între apa sărată și cea dulce",
+   [
+    "un dop de plută",
+    "o cheie de fier",
+    "o frunză uscată căzută din copacul de pe mal"
+   ],
+   "Oul poate rămâne la mijloc, între straturi."
+  ],
+  [
+   "Corina pune un măr și o monedă în apă. Ce predicție este corectă?",
+   "mărul plutește, moneda se scufundă",
+   [
+    "mărul se scufundă, moneda plutește",
+    "amândouă plutesc",
+    "amândouă se scufundă"
+   ],
+   "Mărul e mai ușor decât apa din locul lui."
+  ],
+  [
+   "De ce gheața plutește, dar stă în mare parte sub apă?",
+   "e doar puțin mai ușoară decât apa",
+   [
+    "e mult mai grea decât apa lichidă",
+    "e plină cu aer ca mingea",
+    "e tare ca piatra"
+   ],
+   "Ca la aisberg, vedem doar o mică parte."
+  ],
+  [
+   "Ce regulă de siguranță NU e corectă?",
+   "poți sări în orice apă dacă știi să înoți",
+   [
+    "mergi la apă doar cu un adult care te privește",
+    "porți vestă în barcă",
+    "nu mergi pe gheața lacurilor"
+   ],
+   "Nu sărim în apă necunoscută."
+  ],
+  [
+   "De ce nu se schimbă rezultatul dacă tai lemnul în bucăți mici?",
+   "materialul rămâne același",
+   [
+    "bucățile mici devin mai grele",
+    "apa nu vede bucățile mici",
+    "lemnul se transformă în piatră"
+   ],
+   "Fiecare bucată e mai ușoară decât apa din locul ei."
+  ],
+  [
+   "Ce ar arăta experimentul cu un ou vechi în locul unuia proaspăt?",
+   "un rezultat greșit: oul ar pluti în apă dulce",
+   [
+    "același rezultat ca un ou proaspăt, mereu",
+    "oul s-ar topi",
+    "oul s-ar face mai greu"
+   ],
+   "Oul vechi ne-ar păcăli."
+  ],
+  [
+   "Într-un lighean, apa e la 30. Pui o bărcuță și urcă la 34, apoi pui 10 monede în ea și urcă la 37. Cât a urcat din cauza monedelor?",
+   "3",
+   [
+    "4",
+    "7",
+    "37"
+   ],
+   "37 − 34 = 3."
+  ],
+  [
+   "Ce corp a fost „capcana” printre cartof, minge, radieră, gheață și lingură?",
+   "gheața, care plutește deși e tare",
+   [
+    "lingura, care plutește",
+    "mingea, care se scufundă",
+    "radiera, care plutește"
+   ],
+   "Gheața e mai ușoară decât aceeași cantitate de apă."
+  ],
+  [
+   "Care corp din experimentul lui Labo se scufundă, deși mulți copii cred că plutește?",
+   "cartoful",
+   [
+    "mingea de ping-pong",
+    "dopul de plută",
+    "mărul"
+   ],
+   "Cartoful are foarte puțin aer."
+  ],
+  [
+   "De ce o barcă cu mulți oameni stă mai adânc în apă?",
+   "e mai grea, deci intră mai adânc",
+   [
+    "apa devine mai ușoară",
+    "oamenii o trag la fund cu mâinile",
+    "barca se micșorează"
+   ],
+   "Linia de plutire coboară."
+  ],
+  [
+   "De ce gheața nu se scufundă, deși e solidă?",
+   "ocupă mai mult loc decât apa din care s-a făcut",
+   [
+    "e mai grea decât apa lichidă",
+    "are aer în ea, ca o minge de ping-pong",
+    "e lipită de mal"
+   ],
+   "Apa crește în volum când îngheață."
+  ],
+  [
+   "O bucată de plastilină cântărește la fel ca bărcuța făcută din ea?",
+   "da, la fel",
+   [
+    "nu, bărcuța e mult mai grea",
+    "nu, bila e mult mai ușoară",
+    "nu, bărcuța nu cântărește nimic"
+   ],
+   "S-a schimbat doar forma."
+  ],
+  [
+   "Ce faci dacă un prieten cade în apă adâncă?",
+   "strig după un adult și sun la 112",
+   [
+    "sar imediat după el în apă, fără să mă gândesc",
+    "fug acasă fără să spun nimănui",
+    "îi arunc o piatră"
+   ],
+   "Copiii cheamă ajutor, nu sar în apă."
+  ],
+  [
+   "Ce ai face ca o sticlă de plastic să plutească în interiorul apei?",
+   "o umplu cu puțină apă, cât trebuie",
+   [
+    "o las goală și închisă",
+    "o umplu cu pietre",
+    "o tai în bucăți"
+   ],
+   "Așa devine aproape la fel de grea ca apa din locul ei."
+  ]
+ ]
+}

@@ -1,0 +1,1803 @@
+{
+ "id": "1-romana-descrierea",
+ "titlu": "Descriem un obiect sau o persoană",
+ "clasa": 1,
+ "materie": "romana",
+ "usor": [
+  [
+   "Care cuvânt spune forma mingii?",
+   "rotundă",
+   [
+    "albă",
+    "ușoară",
+    "mare"
+   ],
+   "Rotundă este forma.",
+   "⚽"
+  ],
+  [
+   "Ce cuvânt spune culoarea?",
+   "verde",
+   [
+    "pătrat",
+    "mare",
+    "greu"
+   ],
+   "Verde este o culoare.",
+   "🟢"
+  ],
+  [
+   "Ce cuvânt spune forma?",
+   "pătrat",
+   [
+    "roșu",
+    "greu",
+    "dulce"
+   ],
+   "Pătrat este o formă.",
+   "🟥"
+  ],
+  [
+   "Ce cuvânt spune mărimea?",
+   "mic",
+   [
+    "rotund",
+    "galben",
+    "moale"
+   ],
+   "„Mic” spune cât de mare este.",
+   "🤏"
+  ],
+  [
+   "Ce cuvânt spune din ce e făcut un obiect?",
+   "din lemn",
+   [
+    "rotund",
+    "albastru",
+    "mare"
+   ],
+   "Lemnul este materialul.",
+   "🪵"
+  ],
+  [
+   "Este galbenă, lungă și curbată. O curățăm de coajă. Ce este?",
+   "banana",
+   [
+    "mărul",
+    "lămâia",
+    "para"
+   ],
+   "Banana e lungă și curbată.",
+   "🍌"
+  ],
+  [
+   "Are patru picioare și o tăblie de lemn. Pe ea scriem și mâncăm. Ce este?",
+   "masa",
+   [
+    "scaunul",
+    "patul",
+    "dulapul"
+   ],
+   "Pe masă scriem și mâncăm.",
+   "🪑"
+  ],
+  [
+   "Este subțire și lung, cu vârful ascuțit. Ce scriem cu el se șterge cu guma. Ce este?",
+   "creionul",
+   [
+    "pixul",
+    "caietul",
+    "rigla"
+   ],
+   "Creionul se șterge cu guma.",
+   "✏️"
+  ],
+  [
+   "E rotund, roșu și dulce. Crește în pom. Ce este?",
+   "mărul",
+   [
+    "morcovul",
+    "castravetele",
+    "ardeiul"
+   ],
+   "Mărul crește în pom.",
+   "🍎"
+  ],
+  [
+   "Are copertă și pagini. Din ea citim. Ce este?",
+   "cartea",
+   [
+    "pensula",
+    "mingea",
+    "penarul"
+   ],
+   "Din carte citim.",
+   "📕"
+  ],
+  [
+   "Ce cuvânt spune cum ESTE o persoană?",
+   "bună la suflet",
+   [
+    "înaltă",
+    "cu ochi verzi",
+    "cu păr scurt"
+   ],
+   "„Bună la suflet” spune cum este.",
+   "💛"
+  ],
+  [
+   "Ce cuvânt spune cum ARATĂ o persoană?",
+   "înaltă",
+   [
+    "harnică",
+    "veselă",
+    "bună"
+   ],
+   "„Înaltă” spune cum arată.",
+   "🧍"
+  ],
+  [
+   "Care cuvânt spune cum este bunica, nu cum arată?",
+   "harnică",
+   [
+    "scundă",
+    "cu părul alb",
+    "cu ochi albaștri"
+   ],
+   "Harnică spune cum este.",
+   "👵"
+  ],
+  [
+   "Cum îl descrii frumos pe un coleg?",
+   "Este vesel și prietenos.",
+   [
+    "Este ciudat și urât.",
+    "Nu-mi place deloc.",
+    "Are urechi mari."
+   ],
+   "Folosim cuvinte frumoase.",
+   "🙂"
+  ],
+  [
+   "Ce culoare are zăpada?",
+   "albă",
+   [
+    "neagră",
+    "verde",
+    "roșie"
+   ],
+   "Zăpada este albă.",
+   "❄️"
+  ],
+  [
+   "Ce formă are roata?",
+   "rotundă",
+   [
+    "pătrată",
+    "triunghiulară",
+    "lungă"
+   ],
+   "Roata este rotundă.",
+   "🛞"
+  ],
+  [
+   "Ce gust are mierea?",
+   "dulce",
+   [
+    "acru",
+    "sărat",
+    "amar"
+   ],
+   "Mierea e dulce.",
+   "🍯"
+  ],
+  [
+   "Ce gust are lămâia?",
+   "acru",
+   [
+    "dulce",
+    "sărat",
+    "picant"
+   ],
+   "Lămâia e acră.",
+   "🍋"
+  ],
+  [
+   "Cum este pana?",
+   "ușoară",
+   [
+    "grea",
+    "tare",
+    "rece"
+   ],
+   "Pana e ușoară.",
+   "🪶"
+  ],
+  [
+   "Cum este piatra?",
+   "tare",
+   [
+    "moale",
+    "pufoasă",
+    "lichidă"
+   ],
+   "Piatra e tare.",
+   "🪨"
+  ],
+  [
+   "Cum este perna?",
+   "moale",
+   [
+    "tare",
+    "ascuțită",
+    "țepoasă"
+   ],
+   "Perna e moale.",
+   "🛏️"
+  ],
+  [
+   "Cum este elefantul?",
+   "mare",
+   [
+    "mic",
+    "ușor",
+    "zburător"
+   ],
+   "Elefantul e mare.",
+   "🐘"
+  ],
+  [
+   "Cum este furnica?",
+   "mică",
+   [
+    "uriașă",
+    "grea",
+    "înaltă"
+   ],
+   "Furnica e mică.",
+   "🐜"
+  ],
+  [
+   "Din ce e făcută fereastra?",
+   "din sticlă",
+   [
+    "din lână",
+    "din hârtie",
+    "din pâine"
+   ],
+   "Fereastra are sticlă.",
+   "🪟"
+  ],
+  [
+   "Din ce e făcut fularul?",
+   "din lână",
+   [
+    "din sticlă",
+    "din piatră",
+    "din fier"
+   ],
+   "Fularul e din lână.",
+   "🧣"
+  ],
+  [
+   "La ce folosește umbrela?",
+   "ne apără de ploaie",
+   [
+    "ne ține de cald iarna",
+    "ne ajută să scriem",
+    "ne arată ora exactă"
+   ],
+   "Umbrela ne apără de ploaie.",
+   "☂️"
+  ],
+  [
+   "La ce folosește foarfeca?",
+   "la tăiat",
+   [
+    "la lipit",
+    "la citit",
+    "la băut"
+   ],
+   "Cu foarfeca tăiem.",
+   "✂️"
+  ],
+  [
+   "La ce folosește lingura?",
+   "la mâncat supă",
+   [
+    "la scris litere",
+    "la tăiat hârtie",
+    "la măturat curtea"
+   ],
+   "Cu lingura mâncăm supă.",
+   "🥄"
+  ],
+  [
+   "Ce întrebare ne ajută să descriem un obiect?",
+   "Ce culoare are?",
+   [
+    "Cum te cheamă?",
+    "Câți ani ai?",
+    "Unde ai fost ieri?"
+   ],
+   "Culoarea descrie obiectul.",
+   "🎨"
+  ],
+  [
+   "Ce înseamnă să descrii?",
+   "să spui cum arată ceva sau cineva",
+   [
+    "să spui o poveste cu zmei",
+    "să cânți un cântec vesel",
+    "să numeri până la zece"
+   ],
+   "Descrierea arată cum e ceva.",
+   "🔍"
+  ],
+  [
+   "Câte trăsături spui cel puțin când descrii?",
+   "trei",
+   [
+    "una",
+    "niciuna",
+    "două"
+   ],
+   "Spunem cel puțin trei trăsături.",
+   "3️⃣"
+  ],
+  [
+   "Ce cuvânt NU spune culoarea?",
+   "rotund",
+   [
+    "roșu",
+    "galben",
+    "albastru"
+   ],
+   "„Rotund” e o formă.",
+   "🔵"
+  ],
+  [
+   "Ce cuvânt NU spune forma?",
+   "verde",
+   [
+    "rotund",
+    "pătrat",
+    "triunghiular"
+   ],
+   "„Verde” e o culoare.",
+   "🟩"
+  ],
+  [
+   "Este verde, are coajă tare și miez roșu, dulce, cu semințe negre. Ce este?",
+   "pepenele",
+   [
+    "castravetele",
+    "dovleacul",
+    "mărul"
+   ],
+   "Pepenele roșu.",
+   "🍉"
+  ],
+  [
+   "Are blană, mustăți și toarce. Prinde șoareci. Cine este?",
+   "pisica",
+   [
+    "câinele",
+    "iepurele",
+    "vaca"
+   ],
+   "Pisica toarce.",
+   "🐈"
+  ],
+  [
+   "Are gât foarte lung și pete maro. Ce animal este?",
+   "girafa",
+   [
+    "zebra",
+    "elefantul",
+    "leul"
+   ],
+   "Girafa are gâtul lung.",
+   "🦒"
+  ],
+  [
+   "Are dungi albe și negre. Seamănă cu un cal. Ce este?",
+   "zebra",
+   [
+    "girafa",
+    "tigrul",
+    "măgarul"
+   ],
+   "Zebra are dungi.",
+   "🦓"
+  ],
+  [
+   "Este rece, albă și se topește la soare. Ce este?",
+   "zăpada",
+   [
+    "nisipul",
+    "laptele",
+    "norul"
+   ],
+   "Zăpada se topește.",
+   "❄️"
+  ],
+  [
+   "Bunica este scundă și are părul alb. Acestea spun...",
+   "cum arată",
+   [
+    "cum este",
+    "ce îi place",
+    "unde stă"
+   ],
+   "Scundă, păr alb: cum arată.",
+   "👵"
+  ],
+  [
+   "Bunica este veselă și harnică. Acestea spun...",
+   "cum este",
+   [
+    "cum arată",
+    "ce înălțime are",
+    "ce culoare are"
+   ],
+   "Veselă, harnică: cum este.",
+   "😊"
+  ],
+  [
+   "Mingea este albă cu pete negre. Ce am spus despre minge?",
+   "culoarea",
+   [
+    "forma",
+    "mărimea",
+    "folosirea"
+   ],
+   "Albă cu pete negre e culoarea.",
+   "⚽"
+  ],
+  [
+   "Mingea este ușoară. Ce am spus despre ea?",
+   "cât cântărește",
+   [
+    "ce culoare are",
+    "ce formă are",
+    "din ce e făcută"
+   ],
+   "Ușoară: cât cântărește.",
+   "🪶"
+  ],
+  [
+   "Când descriem o persoană, putem râde de felul în care arată.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Nu râdem niciodată de cineva.",
+   "❌"
+  ],
+  [
+   "„Rotund” spune forma unui obiect.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Rotund este o formă.",
+   "✅"
+  ],
+  [
+   "„Harnic” spune cum arată o persoană.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Harnic spune cum este.",
+   "❌"
+  ],
+  [
+   "Descrierea ne ajută să ne închipuim un lucru.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Așa ne-l putem imagina.",
+   "✅"
+  ],
+  [
+   "Ce culoare are frunza vara?",
+   "verde",
+   [
+    "albastră",
+    "mov",
+    "neagră"
+   ],
+   "Vara frunzele sunt verzi.",
+   "🍃"
+  ],
+  [
+   "Ce culoare are cerul senin?",
+   "albastru",
+   [
+    "verde",
+    "maro",
+    "roșu"
+   ],
+   "Cerul senin e albastru.",
+   "🌤️"
+  ],
+  [
+   "Ce formă are o felie de pizza?",
+   "triunghi",
+   [
+    "cerc",
+    "pătrat",
+    "linie"
+   ],
+   "Felia e triunghiulară.",
+   "🍕"
+  ],
+  [
+   "Cum este cățelul nou-născut?",
+   "mic",
+   [
+    "uriaș",
+    "bătrân",
+    "înalt"
+   ],
+   "Puii sunt mici.",
+   "🐶"
+  ],
+  [
+   "Cum este ariciul la atingere?",
+   "țepos",
+   [
+    "pufos",
+    "moale",
+    "lucios"
+   ],
+   "Ariciul are țepi.",
+   "🦔"
+  ],
+  [
+   "Cum este iepurașul la atingere?",
+   "pufos",
+   [
+    "țepos",
+    "tare",
+    "aspru"
+   ],
+   "Iepurașul are blană pufoasă.",
+   "🐇"
+  ],
+  [
+   "Ce cuvânt descrie soarele vara?",
+   "fierbinte",
+   [
+    "rece",
+    "înghețat",
+    "ud"
+   ],
+   "Soarele vara încălzește tare.",
+   "☀️"
+  ],
+  [
+   "Ce cuvânt descrie gheața?",
+   "rece",
+   [
+    "fierbinte",
+    "moale",
+    "caldă"
+   ],
+   "Gheața e rece.",
+   "🧊"
+  ],
+  [
+   "Ce culoare are laptele?",
+   "alb",
+   [
+    "negru",
+    "verde",
+    "albastru"
+   ],
+   "Laptele e alb.",
+   "🥛"
+  ]
+ ],
+ "normal": [
+  [
+   "Ce cuvânt spune materialul? „Cana este din porțelan.”",
+   "porțelan",
+   [
+    "cana",
+    "este",
+    "din"
+   ],
+   "Porțelanul e materialul.",
+   "☕"
+  ],
+  [
+   "Ce cuvânt spune folosirea? „Cu periuța ne spălăm pe dinți.”",
+   "ne spălăm pe dinți",
+   [
+    "periuța",
+    "cu",
+    "dinți albi"
+   ],
+   "Folosirea: ne spălăm pe dinți.",
+   "🪥"
+  ],
+  [
+   "Are două roți, pedale și ghidon. Mergem cu ea în parc. Ce este?",
+   "bicicleta",
+   [
+    "trotineta",
+    "mașina",
+    "trenul"
+   ],
+   "Bicicleta are pedale.",
+   "🚲"
+  ],
+  [
+   "Este mic, rotund, are limbi care se mișcă și ne arată ora. Ce este?",
+   "ceasul",
+   [
+    "busola",
+    "farfuria",
+    "roata"
+   ],
+   "Ceasul arată ora.",
+   "⏰"
+  ],
+  [
+   "Are clape albe și negre. Cântăm la el. Ce este?",
+   "pianul",
+   [
+    "chitara",
+    "toba",
+    "vioara"
+   ],
+   "Pianul are clape.",
+   "🎹"
+  ],
+  [
+   "Are coadă lungă, se cațără și strânge alune. Ce animal este?",
+   "veverița",
+   [
+    "iepurele",
+    "ariciul",
+    "vulpea"
+   ],
+   "Veverița strânge alune.",
+   "🐿️"
+  ],
+  [
+   "E portocaliu, lung și crește în pământ. Iepurilor le place. Ce este?",
+   "morcovul",
+   [
+    "dovleacul",
+    "portocala",
+    "cartoful"
+   ],
+   "Morcovul crește în pământ.",
+   "🥕"
+  ],
+  [
+   "Are bretele, buzunare și o duci în spate la școală. Ce este?",
+   "ghiozdanul",
+   [
+    "penarul cu fermoar",
+    "caietul",
+    "geaca"
+   ],
+   "Ghiozdanul se poartă în spate.",
+   "🎒"
+  ],
+  [
+   "E mare, verde sau neagră, stă pe peretele clasei și pe ea scrie doamna cu creta. Ce este?",
+   "tabla",
+   [
+    "banca",
+    "dulapul",
+    "ușa"
+   ],
+   "Pe tablă scrie doamna.",
+   "🟩"
+  ],
+  [
+   "Care trei cuvinte descriu un măr?",
+   "rotund, roșu, dulce",
+   [
+    "lung, galben, acru",
+    "pătrat, albastru, sărat",
+    "mic, negru, amar"
+   ],
+   "Mărul e rotund, roșu și dulce.",
+   "🍎"
+  ],
+  [
+   "Care trei cuvinte descriu zăpada?",
+   "albă, rece, moale",
+   [
+    "neagră, fierbinte, tare",
+    "verde, caldă, uscată",
+    "roșie, dulce, lucioasă"
+   ],
+   "Zăpada e albă, rece și moale.",
+   "❄️"
+  ],
+  [
+   "Care trei cuvinte descriu o lămâie?",
+   "galbenă, ovală, acră",
+   [
+    "roșie, rotundă, dulce",
+    "verde, lungă, sărată",
+    "mov, pătrată, amară"
+   ],
+   "Lămâia e galbenă, ovală, acră.",
+   "🍋"
+  ],
+  [
+   "Care trei cuvinte descriu un elefant?",
+   "mare, gri, greu",
+   [
+    "mic, roz, ușor",
+    "galben, pufos, mic",
+    "alb, zburător, mic"
+   ],
+   "Elefantul e mare, gri, greu.",
+   "🐘"
+  ],
+  [
+   "Care descriere a creionului e corectă?",
+   "lung, subțire, cu vârf ascuțit",
+   [
+    "rotund, moale, cu o blană pufoasă",
+    "scurt, gros, cu roți mari",
+    "pătrat, din sticlă, cu apă"
+   ],
+   "Creionul e lung și ascuțit.",
+   "✏️"
+  ],
+  [
+   "Care descriere se potrivește unei mingi de fotbal?",
+   "rotundă, ușoară, din piele",
+   [
+    "pătrată, grea, făcută din fier",
+    "lungă, subțire, din lemn",
+    "mică, ascuțită, din sticlă"
+   ],
+   "Mingea e rotundă și ușoară.",
+   "⚽"
+  ],
+  [
+   "Care descriere spune cum arată o persoană?",
+   "Are părul blond și ochii căprui.",
+   [
+    "Este darnică și foarte bună la suflet.",
+    "Este harnică și veselă.",
+    "Este curajoasă și cinstită."
+   ],
+   "Părul și ochii arată cum arată.",
+   "👱"
+  ],
+  [
+   "Care descriere spune cum este o persoană?",
+   "Este curajoasă și cinstită.",
+   [
+    "Are părul scurt și negru.",
+    "Este înaltă și slabă.",
+    "Are ochii verzi și pistrui."
+   ],
+   "Curajul și cinstea spun cum este.",
+   "🦸"
+  ],
+  [
+   "Care propoziție o descrie frumos pe învățătoare?",
+   "Este blândă și ne explică cu răbdare.",
+   [
+    "Este bătrână, ciudată și cam supărăcioasă.",
+    "Are nasul prea mare.",
+    "Vorbește prea mult mereu."
+   ],
+   "Folosim cuvinte frumoase.",
+   "👩‍🏫"
+  ],
+  [
+   "Ce întrebare lipsește? „Ce formă are? Ce culoare are? Cât de mare este? Din ce e făcut? ___”",
+   "La ce folosește?",
+   [
+    "Cum te cheamă pe tine?",
+    "Unde locuiești?",
+    "Câți ani ai?"
+   ],
+   "Ultima întrebare: folosirea.",
+   "❓"
+  ],
+  [
+   "Ce cuvânt NU descrie un obiect din sticlă?",
+   "moale ca o pernă",
+   [
+    "transparent ca apa",
+    "lucios",
+    "ușor de spart"
+   ],
+   "Sticla nu e moale.",
+   "🥛"
+  ],
+  [
+   "Ce cuvânt NU descrie o pisică?",
+   "solzoasă",
+   [
+    "pufoasă",
+    "jucăușă",
+    "mustăcioasă"
+   ],
+   "Peștii au solzi, nu pisicile.",
+   "🐈"
+  ],
+  [
+   "Ce cuvânt NU descrie o banană?",
+   "rotundă ca o minge",
+   [
+    "galbenă",
+    "lungă",
+    "curbată"
+   ],
+   "Banana nu e rotundă.",
+   "🍌"
+  ],
+  [
+   "Ce cuvânt NU descrie iarna?",
+   "fierbinte",
+   [
+    "rece",
+    "albă",
+    "geroasă"
+   ],
+   "Iarna nu e fierbinte.",
+   "⛄"
+  ],
+  [
+   "Ce cuvânt e potrivit pentru o prăjitură proaspătă?",
+   "pufoasă",
+   [
+    "înghețată",
+    "tare ca piatra",
+    "sărată ca marea"
+   ],
+   "Prăjitura proaspătă e pufoasă.",
+   "🍰"
+  ],
+  [
+   "Ce cuvânt e potrivit pentru un cuțit?",
+   "ascuțit",
+   [
+    "pufos",
+    "moale",
+    "rotund"
+   ],
+   "Cuțitul e ascuțit.",
+   "🔪"
+  ],
+  [
+   "Completează: „Mingea este ___ ca un cerc.”",
+   "rotundă",
+   [
+    "pătrată",
+    "lungă",
+    "ascuțită"
+   ],
+   "Mingea e rotundă.",
+   "⚽"
+  ],
+  [
+   "Completează: „Lămâia este ___ și acră.”",
+   "galbenă",
+   [
+    "albastră",
+    "mov",
+    "neagră"
+   ],
+   "Lămâia e galbenă.",
+   "🍋"
+  ],
+  [
+   "Completează: „Bunicul meu este ___ și are mustață.”",
+   "înalt",
+   [
+    "pătrat",
+    "lichid",
+    "transparent"
+   ],
+   "„Înalt” descrie o persoană.",
+   "👴"
+  ],
+  [
+   "Completează: „Sora mea este veselă și ___.”",
+   "prietenoasă",
+   [
+    "rotundă",
+    "de lemn",
+    "lichidă"
+   ],
+   "„Prietenoasă” spune cum este.",
+   "👧"
+  ],
+  [
+   "Ce poți spune despre o floare, ca s-o descrii?",
+   "Are petale roșii și miroase frumos.",
+   [
+    "Am văzut-o ieri în parc, lângă fântână.",
+    "Floarea se numește floare.",
+    "Floarea se cheamă floare."
+   ],
+   "Descriem culoarea și mirosul.",
+   "🌹"
+  ],
+  [
+   "Ce poți spune despre un copac, ca să-l descrii?",
+   "E înalt, are trunchi gros și frunze verzi.",
+   [
+    "Copacul e în parcul de lângă școala noastră.",
+    "L-am văzut ieri.",
+    "Bunicul are un copac."
+   ],
+   "Descriem cum arată.",
+   "🌳"
+  ],
+  [
+   "Ce poți spune despre prietenul tău, ca să-l descrii?",
+   "E vesel, glumeț și mă ajută mereu.",
+   [
+    "Stă la bloc, la etajul trei, cu părinții.",
+    "Are 7 ani.",
+    "Merge la școală."
+   ],
+   "Spunem cum este.",
+   "🧒"
+  ],
+  [
+   "Este mare, gri, are trompă și urechi uriașe. Ce animal este?",
+   "elefantul",
+   [
+    "rinocerul",
+    "hipopotamul",
+    "ursul"
+   ],
+   "Elefantul are trompă.",
+   "🐘"
+  ],
+  [
+   "Are carapace tare și merge foarte încet. Ce animal este?",
+   "broasca țestoasă",
+   [
+    "iepurele",
+    "ariciul",
+    "melcul fără casă"
+   ],
+   "Țestoasa are carapace.",
+   "🐢"
+  ],
+  [
+   "Are aripi colorate și zboară din floare în floare. Ce este?",
+   "fluturele",
+   [
+    "albina harnică",
+    "musca",
+    "vrabia"
+   ],
+   "Fluturele are aripi colorate.",
+   "🦋"
+  ],
+  [
+   "Are coamă, e puternic și se numește „regele animalelor”. Cine este?",
+   "leul",
+   [
+    "tigrul",
+    "ursul",
+    "lupul"
+   ],
+   "Leul are coamă.",
+   "🦁"
+  ],
+  [
+   "Cântă dimineața, are creastă roșie. Cine este?",
+   "cocoșul",
+   [
+    "rața",
+    "gâsca",
+    "curcanul"
+   ],
+   "Cocoșul are creastă.",
+   "🐓"
+  ],
+  [
+   "Este mic, galben și pufos. Iese din ou. Cine este?",
+   "puiul de găină",
+   [
+    "rățoiul cel mare",
+    "porumbelul",
+    "vrabia"
+   ],
+   "Puișorul e galben și pufos.",
+   "🐥"
+  ],
+  [
+   "Ce cuvânt potrivit descrie un ursuleț de pluș?",
+   "moale",
+   [
+    "ascuțit",
+    "înghețat",
+    "țepos"
+   ],
+   "Plușul e moale.",
+   "🧸"
+  ],
+  [
+   "Ce cuvânt potrivit descrie o stâncă?",
+   "tare",
+   [
+    "moale",
+    "pufoasă",
+    "lichidă"
+   ],
+   "Stânca e tare.",
+   "🪨"
+  ],
+  [
+   "Ce descriere se potrivește unui pantof?",
+   "se pune în picior și are șiret",
+   [
+    "se pune pe cap și ține de cald",
+    "se bea dimineața la masă",
+    "se citește înainte de culcare"
+   ],
+   "Pantoful se pune în picior.",
+   "👟"
+  ],
+  [
+   "Descriem o persoană spunând cum arată și cum este.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Așa descrierea e completă.",
+   "✅"
+  ],
+  [
+   "„Din lemn” spune culoarea unui obiect.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "„Din lemn” spune materialul.",
+   "❌"
+  ],
+  [
+   "Ghicitoarea este un fel de descriere.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Ghicim din descriere.",
+   "🧩"
+  ],
+  [
+   "„Darnic” spune cum arată o persoană.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "„Darnic” spune cum este.",
+   "❌"
+  ],
+  [
+   "Care trăsătură spune cum arată cățelul?",
+   "are blana creață și maro",
+   [
+    "e credincios stăpânului său",
+    "e jucăuș cu copiii",
+    "e cuminte în casă"
+   ],
+   "Blana spune cum arată.",
+   "🐩"
+  ],
+  [
+   "Care trăsătură spune cum este cățelul?",
+   "e jucăuș și credincios",
+   [
+    "are coada scurtă",
+    "are blana neagră",
+    "are urechile mari"
+   ],
+   "Jucăuș și credincios: cum este.",
+   "🐕"
+  ],
+  [
+   "Care descriere spune mărimea? „Ghiozdanul este ___.”",
+   "mare și încăpător",
+   [
+    "albastru cu dungi",
+    "din pânză tare",
+    "cu două bretele"
+   ],
+   "Mare și încăpător: mărimea.",
+   "🎒"
+  ],
+  [
+   "Care obiect are toate acestea: e rotund, plat și pe el punem mâncarea?",
+   "farfuria",
+   [
+    "paharul de apă",
+    "lingura",
+    "tigaia"
+   ],
+   "Farfuria e rotundă și plată.",
+   "🍽️"
+  ],
+  [
+   "Care obiect are toate acestea: e pătrat, din hârtie, are linii și scriem în el?",
+   "caietul",
+   [
+    "cartea",
+    "foarfeca",
+    "plicul"
+   ],
+   "În caiet scriem.",
+   "📒"
+  ],
+  [
+   "Ce trăsătură a bunicii arată că e harnică?",
+   "lucrează mereu în grădină și în casă",
+   [
+    "are părul alb și creț, strâns în coc",
+    "poartă ochelari mari",
+    "e scundă și slabă"
+   ],
+   "Munca arată hărnicia.",
+   "👵"
+  ],
+  [
+   "Ce trăsătură a colegului arată că e darnic?",
+   "își împarte gustarea cu ceilalți",
+   [
+    "are ghiozdan albastru",
+    "poartă adidași noi",
+    "are părul creț"
+   ],
+   "Împărțirea arată dărnicia.",
+   "🎁"
+  ],
+  [
+   "Ce trăsătură a vecinului arată că e săritor?",
+   "ne ajută când avem nevoie",
+   [
+    "are o mașină roșie, cu patru uși",
+    "are mustață",
+    "e foarte înalt"
+   ],
+   "Ajutorul arată că e săritor.",
+   "🤝"
+  ],
+  [
+   "Cum e un obiect de sticlă?",
+   "transparent",
+   [
+    "pufos",
+    "moale",
+    "țepos"
+   ],
+   "Prin sticlă vedem.",
+   "🔍"
+  ],
+  [
+   "Ce trăsătură spune mărimea casei? „Casa bunicilor e ___.”",
+   "mică",
+   [
+    "albă",
+    "din cărămidă",
+    "veche și primitoare"
+   ],
+   "„Mică” spune mărimea.",
+   "🏠"
+  ]
+ ],
+ "greu": [
+  [
+   "E rotund, portocaliu, are coajă groasă și se desface în felii. Nu e lămâie. Ce este?",
+   "portocala",
+   [
+    "mandarina verde",
+    "grapefruitul roz",
+    "mărul galben"
+   ],
+   "Portocala e portocalie și are felii.",
+   "🍊"
+  ],
+  [
+   "Ghicitoare: „Are pagini, dar nu e carte. Scriem în el temele.” Ce este?",
+   "caietul",
+   [
+    "cartea",
+    "penarul",
+    "ziarul"
+   ],
+   "În caiet scriem temele.",
+   "📒"
+  ],
+  [
+   "Ghicitoare: „Are dinți, dar nu mușcă. Ne aranjează părul.” Ce este?",
+   "pieptenele",
+   [
+    "fierăstrăul",
+    "furculița",
+    "periuța de dinți"
+   ],
+   "Pieptenele are dinți și ne piaptănă.",
+   "💇"
+  ],
+  [
+   "Ghicitoare: „Are ace, dar nu coase. Stă în pădure verde și iarna.” Ce este?",
+   "bradul",
+   [
+    "ariciul",
+    "cactusul",
+    "trandafirul"
+   ],
+   "Bradul are ace și rămâne verde.",
+   "🌲"
+  ],
+  [
+   "Ghicitoare: „Are ochi, dar nu vede. Crește în pământ și îl facem piure.” Ce este?",
+   "cartoful",
+   [
+    "ceapa",
+    "morcovul",
+    "ridichea"
+   ],
+   "Cartoful are „ochi” și crește în pământ.",
+   "👔"
+  ],
+  [
+   "Ghicitoare: „Are limbi, dar nu vorbește. Ne arată ora.” Ce este?",
+   "ceasul",
+   [
+    "clopotul",
+    "pantoful",
+    "telefonul"
+   ],
+   "Ceasul are limbi care arată ora.",
+   "🕰️"
+  ],
+  [
+   "Ce trăsătură NU se potrivește cu restul descrierii? „Pisica e pufoasă, jucăușă, are mustăți și latră.”",
+   "latră",
+   [
+    "pufoasă",
+    "jucăușă",
+    "are mustăți"
+   ],
+   "Pisicile nu latră.",
+   "🐈"
+  ],
+  [
+   "Ce trăsătură NU se potrivește? „Bradul este verde, înalt, are ace și pierde frunzele toamna.”",
+   "pierde frunzele toamna",
+   [
+    "verde",
+    "înalt",
+    "are ace"
+   ],
+   "Bradul rămâne verde.",
+   "🌲"
+  ],
+  [
+   "Ce trăsătură NU se potrivește? „Zăpada e albă, rece, moale și fierbinte.”",
+   "fierbinte",
+   [
+    "albă",
+    "rece",
+    "moale"
+   ],
+   "Zăpada nu e fierbinte.",
+   "❄️"
+  ],
+  [
+   "Ce trăsătură NU se potrivește? „Bunica e harnică, blândă, glumeață și răutăcioasă.”",
+   "răutăcioasă",
+   [
+    "harnică",
+    "blândă",
+    "glumeață"
+   ],
+   "„Răutăcioasă” e opusul celorlalte.",
+   "👵"
+  ],
+  [
+   "Care descriere are trei trăsături despre cum arată și NU despre cum este?",
+   "E înalt, slab și are ochelari.",
+   [
+    "E vesel, glumeț și foarte harnic.",
+    "E înalt, vesel și cinstit.",
+    "E darnic, blând și curajos."
+   ],
+   "Toate trei spun cum arată.",
+   "👓"
+  ],
+  [
+   "Care descriere are trei trăsături despre cum este o persoană?",
+   "E harnic, cinstit și răbdător.",
+   [
+    "E înalt, slab și blond.",
+    "Are ochi verzi, nas mic și pistrui.",
+    "E scund, are barbă și mustață."
+   ],
+   "Toate trei spun cum este.",
+   "💪"
+  ],
+  [
+   "Care descriere a unui obiect are formă, culoare și folosire?",
+   "Cana e rotundă, albastră și bem ceai din ea.",
+   [
+    "Cana e a mea și e în bucătărie.",
+    "Cana e cana mea preferată.",
+    "Cana am primit-o de ziua mea."
+   ],
+   "Formă, culoare, folosire.",
+   "☕"
+  ],
+  [
+   "Care descriere a unui obiect NU spune nimic despre cum arată?",
+   "Ghiozdanul meu e la școală, în bancă.",
+   [
+    "Ghiozdanul meu e mare și roșu, cu dungi.",
+    "Ghiozdanul meu are două bretele.",
+    "Ghiozdanul meu e din pânză."
+   ],
+   "Spune doar unde este.",
+   "🎒"
+  ],
+  [
+   "Mara își descrie cățelul: „E mic, are blana albă și e foarte jucăuș.” Câte trăsături spun cum arată?",
+   "două",
+   [
+    "una",
+    "trei",
+    "niciuna"
+   ],
+   "Mic și blana albă: cum arată.",
+   "🐶"
+  ],
+  [
+   "Mara își descrie cățelul: „E mic, are blana albă și e foarte jucăuș.” Care trăsătură spune cum este?",
+   "foarte jucăuș",
+   [
+    "mic și cu blana albă",
+    "blana albă",
+    "are un nume"
+   ],
+   "Jucăuș: cum este.",
+   "🐕"
+  ],
+  [
+   "Dan spune despre o colegă: „Are pistrui caraghioși.” Cum ar fi mai frumos?",
+   "Are pistrui care îi stau bine.",
+   [
+    "Are pistrui urâți și foarte mulți.",
+    "Are pistrui și e ciudată.",
+    "Nu spun nimic despre ea."
+   ],
+   "Descriem cu cuvinte frumoase.",
+   "😊"
+  ],
+  [
+   "De ce nu râdem de felul în care arată cineva?",
+   "pentru că îl putem răni și supăra",
+   [
+    "pentru că râsul e interzis la școală",
+    "pentru că nu e amuzant deloc",
+    "pentru că ne doare burta de râs"
+   ],
+   "Cuvintele pot răni.",
+   "💛"
+  ],
+  [
+   "Care e cea mai bogată descriere a unui personaj din desene?",
+   "E un arici mic, cu țepi, vesel și foarte săritor.",
+   [
+    "E un arici.",
+    "E un arici din desene.",
+    "E un arici și atât."
+   ],
+   "Are mai multe trăsături.",
+   "🦔"
+  ],
+  [
+   "Ghicitoare: „Am trompă, dar nu sunt elefant. Am aripi colorate și beau nectar din flori.” Cine sunt?",
+   "fluturele",
+   [
+    "elefantul",
+    "țânțarul",
+    "vrabia"
+   ],
+   "Fluturele are trompă pentru nectar.",
+   "🦋"
+  ],
+  [
+   "Ghicitoare: „Sunt galben, cald și lumină dau. Ziua pe cer stau.” Ce sunt?",
+   "soarele",
+   [
+    "luna",
+    "steaua",
+    "becul"
+   ],
+   "Soarele e pe cer ziua.",
+   "☀️"
+  ],
+  [
+   "Ghicitoare: „Am pălărie, dar n-am cap. Cresc în pădure după ploaie.” Ce sunt?",
+   "ciuperca",
+   [
+    "floarea",
+    "frunza",
+    "ghinda"
+   ],
+   "Ciuperca are „pălărie”.",
+   "🍄"
+  ],
+  [
+   "Ghicitoare: „Sunt albă, rece, din cer cad iarna în fulgi.” Ce sunt?",
+   "zăpada",
+   [
+    "ploaia",
+    "grindina vara",
+    "ceața"
+   ],
+   "Zăpada cade în fulgi.",
+   "🌨️"
+  ],
+  [
+   "Care obiect se potrivește? „E ușor, plutește în aer, e colorat și se sparge dacă îl înțepi.”",
+   "balonul",
+   [
+    "mingea",
+    "zmeul",
+    "fluturele"
+   ],
+   "Balonul se sparge.",
+   "🎈"
+  ],
+  [
+   "Care obiect se potrivește? „E rece, e din apă înghețată, are formă de cub și îl punem în suc.”",
+   "cubul de gheață",
+   [
+    "zahărul cubic dulce",
+    "bomboana",
+    "piatra"
+   ],
+   "Gheața e apă înghețată.",
+   "🧊"
+  ],
+  [
+   "Care animal se potrivește? „E mare, are blană maro, iubește mierea și doarme iarna.”",
+   "ursul",
+   [
+    "lupul",
+    "vulpea",
+    "mistrețul"
+   ],
+   "Ursul doarme iarna.",
+   "🐻"
+  ],
+  [
+   "Care animal se potrivește? „E mică, roșcată, cu coadă stufoasă și e foarte vicleană.”",
+   "vulpea",
+   [
+    "veverița",
+    "pisica",
+    "lupul"
+   ],
+   "Vulpea e roșcată și vicleană.",
+   "🦊"
+  ],
+  [
+   "Ce întrebare ar pune cineva care vrea să afle materialul unui obiect?",
+   "Din ce e făcut?",
+   [
+    "Ce culoare are?",
+    "Ce formă are?",
+    "La ce folosește?"
+   ],
+   "Materialul: din ce e făcut.",
+   "🧱"
+  ],
+  [
+   "Ce întrebare ar pune cineva care vrea să afle cum este o persoană?",
+   "Ce fel de om este?",
+   [
+    "Ce culoare au ochii ei?",
+    "Cât de înaltă este?",
+    "Ce păr are?"
+   ],
+   "„Ce fel de om?” – cum este.",
+   "🤔"
+  ],
+  [
+   "Ce trăsătură spune cum arată, NU cum este?",
+   "are ochii albaștri",
+   [
+    "e blândă",
+    "e cinstită",
+    "e glumeață"
+   ],
+   "Ochii albaștri: cum arată.",
+   "👁️"
+  ],
+  [
+   "Ce trăsătură spune cum este, NU cum arată?",
+   "e răbdătoare",
+   [
+    "are părul creț",
+    "are ochelari",
+    "e scundă"
+   ],
+   "Răbdătoare: cum este.",
+   "⏳"
+  ],
+  [
+   "Ilinca descrie o minge: „E rotundă, verde și mare.” Ce întrebare a uitat?",
+   "La ce folosește?",
+   [
+    "Ce formă are?",
+    "Ce culoare are?",
+    "Cât de mare este?"
+   ],
+   "Nu a spus folosirea.",
+   "⚽"
+  ],
+  [
+   "Toma descrie o cană: „Bem ceai din ea, e din porțelan.” Ce a uitat?",
+   "forma, culoarea și mărimea",
+   [
+    "materialul",
+    "folosirea",
+    "nimic"
+   ],
+   "A spus doar materialul și folosirea.",
+   "☕"
+  ],
+  [
+   "Care pereche e potrivită?",
+   "„pufos” – iepurașul",
+   [
+    "„țepos” – perna",
+    "„acru” – mierea",
+    "„fierbinte” – zăpada"
+   ],
+   "Iepurașul e pufos.",
+   "🐇"
+  ],
+  [
+   "Alege perechea bună.",
+   "„ascuțit” – acul",
+   [
+    "„moale” – piatra",
+    "„dulce” – lămâia",
+    "„ușor” – elefantul"
+   ],
+   "Acul e ascuțit.",
+   "🪡"
+  ],
+  [
+   "Care pereche NU e potrivită?",
+   "„rece” – soarele de vară",
+   [
+    "„dulce” – mierea",
+    "„alb” – laptele",
+    "„verde” – iarba"
+   ],
+   "Soarele vara e fierbinte.",
+   "☀️"
+  ],
+  [
+   "Care pereche e greșită?",
+   "„harnică” – ochii căprui",
+   [
+    "„veselă” – sora mea cea mică",
+    "„blândă” – bunica",
+    "„cinstit” – prietenul"
+   ],
+   "„Harnică” nu descrie ochii.",
+   "👁️"
+  ],
+  [
+   "O descriere bună are cel puțin trei trăsături.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Așa ne putem închipui lucrul descris.",
+   "✅"
+  ],
+  [
+   "Când descriem un obiect, spunem doar culoarea.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Spunem formă, culoare, mărime, material, folosire.",
+   "❌"
+  ],
+  [
+   "„Glumeț” spune cum este o persoană.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Glumeț e o trăsătură de caracter.",
+   "😄"
+  ],
+  [
+   "„Are pistrui” spune cum este o persoană.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Pistruii spun cum arată.",
+   "❌"
+  ],
+  [
+   "Ce cuvânt potrivit adaugi ca să descrii mai bine o mașină? „Mașina e roșie, are patru roți și e ___.”",
+   "rapidă",
+   [
+    "vorbăreață",
+    "harnică",
+    "fricoasă"
+   ],
+   "Mașina poate fi rapidă.",
+   "🏎️"
+  ],
+  [
+   "Ce cuvânt potrivit adaugi? „Sora mea e mică, are codițe și e ___.”",
+   "jucăușă",
+   [
+    "lichidă",
+    "pătrată",
+    "din lemn"
+   ],
+   "Jucăușă spune cum este ea.",
+   "👧"
+  ],
+  [
+   "Ce cuvânt potrivit adaugi? „Pâinea caldă e rumenă, pufoasă și ___.”",
+   "aromată",
+   [
+    "albastră",
+    "țepoasă",
+    "înghețată"
+   ],
+   "Pâinea caldă miroase frumos.",
+   "🥖"
+  ],
+  [
+   "Ghicitoare: „Am patru picioare, dar nu merg. Pe mine te așezi.” Ce sunt?",
+   "scaunul",
+   [
+    "masa",
+    "patul",
+    "câinele"
+   ],
+   "Pe scaun ne așezăm.",
+   "🪑"
+  ],
+  [
+   "Ghicitoare: „Am gât, dar n-am cap. Apă în mine se toarnă.” Ce sunt?",
+   "sticla",
+   [
+    "cana",
+    "găleata",
+    "farfuria"
+   ],
+   "Sticla are gât.",
+   "🍾"
+  ],
+  [
+   "Ghicitoare: „Sunt verde, sar și orăcăi lângă lac.” Cine sunt?",
+   "broasca",
+   [
+    "șopârla",
+    "peștele",
+    "rața"
+   ],
+   "Broasca orăcăie.",
+   "🐸"
+  ],
+  [
+   "Care descriere e cea mai potrivită pentru un prieten la ora de comunicare?",
+   "Luca e înalt, are părul negru, e glumeț și mă ajută mereu.",
+   [
+    "Luca e Luca.",
+    "Luca e un băiat.",
+    "Luca e în clasă."
+   ],
+   "Spune cum arată și cum este.",
+   "🧒"
+  ],
+  [
+   "Care descriere ar ajuta pe cineva să-ți recunoască ghiozdanul pierdut?",
+   "E roșu, mare, cu un fluture brodat pe buzunar.",
+   [
+    "E al meu și îmi place.",
+    "E ghiozdanul meu de școală.",
+    "L-am pierdut ieri în parc."
+   ],
+   "Detaliile ajută la recunoaștere.",
+   "🎒"
+  ],
+  [
+   "Ce obiect e descris? „E lung, galben, are vârf ascuțit și o gumă la capăt.”",
+   "creionul",
+   [
+    "rigla",
+    "pensula",
+    "pixul"
+   ],
+   "Creionul are gumă la capăt.",
+   "✏️"
+  ],
+  [
+   "Ce obiect e descris? „E lată, plată, are gradații și tragem linii drepte cu ea.”",
+   "rigla",
+   [
+    "radiera",
+    "foarfeca",
+    "echerul rotund"
+   ],
+   "Cu rigla tragem linii.",
+   "📏"
+  ],
+  [
+   "Care descriere a unei persoane folosește cuvinte frumoase?",
+   "Bunicul e înalt, are mustață albă și e foarte bun.",
+   [
+    "Bunicul e bătrân, zbârcit și cam morocănos mereu.",
+    "Bunicul e un om cu nas mare și urechi mari.",
+    "Bunicul e lent și uită tot ce i se spune."
+   ],
+   "Descriem cu respect.",
+   "👴"
+  ],
+  [
+   "Ce obiect e descris? „E mic, rotund, din metal, are o gaură și deschide ușa.”",
+   "cheia",
+   [
+    "nasturele",
+    "moneda",
+    "inelul"
+   ],
+   "Cheia deschide ușa.",
+   "🔑"
+  ],
+  [
+   "Ce obiect e descris? „Are un fir lung, e moale, din lână, și îl tricotează bunica.”",
+   "ghemul",
+   [
+    "fularul gata făcut",
+    "perna de pe pat",
+    "mătura din curte"
+   ],
+   "Ghemul e de lână.",
+   "🧶"
+  ],
+  [
+   "Ce animal e descris? „E alb, are lână creață, behăie și ne dă lână.”",
+   "oaia",
+   [
+    "capra",
+    "vaca",
+    "câinele"
+   ],
+   "Oaia behăie și dă lână.",
+   "🐑"
+  ]
+ ]
+}

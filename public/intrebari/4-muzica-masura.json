@@ -1,0 +1,1642 @@
+{
+ "id": "4-muzica-masura",
+ "titlu": "Măsurile de 2, 3 și 4 timpi",
+ "clasa": 4,
+ "materie": "muzica",
+ "usor": [
+  [
+   "Cum se numește timpul pe care îl apăsăm mai mult?",
+   "timp tare",
+   [
+    "timp slab",
+    "timp lung",
+    "timp scurt"
+   ],
+   "Timpul accentuat se numește timp tare.",
+   "💪"
+  ],
+  [
+   "Timpii care nu sunt accentuați se numesc...",
+   "timpi slabi",
+   [
+    "timpi tari",
+    "timpi lungi",
+    "timpi dubli"
+   ],
+   "Ceilalți timpi, neapăsați, sunt slabi."
+  ],
+  [
+   "Linia verticală care desparte măsurile se numește...",
+   "bară de măsură",
+   [
+    "codiță",
+    "portativ",
+    "cheie sol"
+   ],
+   "Barele împart melodia în măsuri.",
+   "🎼"
+  ],
+  [
+   "Grupul de timpi dintre două bare se numește...",
+   "măsură",
+   [
+    "octavă",
+    "pauză",
+    "notă"
+   ],
+   "Măsura e bucata dintre două bare."
+  ],
+  [
+   "Care este timpul tare într-o măsură?",
+   "primul de după bara de măsură",
+   [
+    "ultimul din măsură",
+    "cel mai lung sunet",
+    "cel mai înalt sunet"
+   ],
+   "Timpul tare e mereu primul după bară."
+  ],
+  [
+   "La sfârșitul cântecului se pune...",
+   "bara dublă finală",
+   [
+    "o pauză de optime",
+    "cheia sol",
+    "o notă întreagă"
+   ],
+   "O linie subțire și una groasă arată sfârșitul."
+  ],
+  [
+   "Ce arată cifra de sus de la începutul portativului?",
+   "câți timpi are o măsură",
+   [
+    "câte rânduri are cântecul",
+    "cât de tare cântăm",
+    "cât de repede cântăm"
+   ],
+   "Sus: câți timpi are măsura."
+  ],
+  [
+   "Ce arată cifra de jos, 4?",
+   "că un timp ține cât o pătrime",
+   [
+    "că sunt 4 măsuri",
+    "că sunt 4 rânduri",
+    "că se cântă de 4 ori"
+   ],
+   "Jos, 4: un timp este o pătrime."
+  ],
+  [
+   "Măsura 2/4 se citește...",
+   "doi pătrimi",
+   [
+    "două împărțit la patru",
+    "doi pe patru timpi",
+    "douăzeci și patru"
+   ],
+   "Spunem „doi pătrimi”."
+  ],
+  [
+   "Măsura 3/4 se citește...",
+   "trei pătrimi",
+   [
+    "trei împărțit la patru",
+    "trei pe patru",
+    "treizeci și patru"
+   ],
+   "Spunem „trei pătrimi”."
+  ],
+  [
+   "Câți timpi are măsura 2/4?",
+   "2",
+   [
+    "4",
+    "3",
+    "1"
+   ],
+   "Cifra de sus: 2 timpi."
+  ],
+  [
+   "Câți timpi are măsura 3/4?",
+   "3",
+   [
+    "4",
+    "2",
+    "1"
+   ],
+   "Cifra de sus: 3 timpi."
+  ],
+  [
+   "Câți timpi are măsura 4/4?",
+   "4",
+   [
+    "2",
+    "3",
+    "8"
+   ],
+   "Cifra de sus: 4 timpi."
+  ],
+  [
+   "Măsura de doi timpi se numește...",
+   "binară",
+   [
+    "ternară",
+    "dublă",
+    "finală"
+   ],
+   "Binar vine de la doi."
+  ],
+  [
+   "Măsura de trei timpi se numește...",
+   "ternară",
+   [
+    "binară",
+    "triplă finală",
+    "simplă"
+   ],
+   "Ternar vine de la trei."
+  ],
+  [
+   "Măsura de doi timpi sună...",
+   "tare, slab",
+   [
+    "tare, tare",
+    "slab, tare",
+    "slab, slab"
+   ],
+   "Primul tare, al doilea slab."
+  ],
+  [
+   "Măsura de trei timpi sună...",
+   "tare, slab, slab",
+   [
+    "tare, tare, slab",
+    "slab, slab, tare",
+    "tare, slab, tare"
+   ],
+   "Un timp tare și doi slabi."
+  ],
+  [
+   "Măsura de patru timpi sună...",
+   "tare, slab, semitare, slab",
+   [
+    "tare, slab, slab, slab",
+    "tare, tare, slab, slab",
+    "slab, tare, slab, tare"
+   ],
+   "Al treilea timp e semitare."
+  ],
+  [
+   "Pentru doi timpi, mâna dirijorului se mișcă...",
+   "jos, sus",
+   [
+    "jos, dreapta, sus",
+    "jos, stânga, dreapta, sus",
+    "sus, jos, sus"
+   ],
+   "Jos pe timpul tare, sus pe cel slab.",
+   "👋"
+  ],
+  [
+   "Pentru trei timpi, mâna desenează...",
+   "un triunghi",
+   [
+    "o cruce",
+    "o linie",
+    "un cerc"
+   ],
+   "Jos, dreapta, sus: un triunghi.",
+   "🔺"
+  ],
+  [
+   "Pentru patru timpi, mâna desenează...",
+   "o cruce",
+   [
+    "un triunghi",
+    "o linie",
+    "un pătrat"
+   ],
+   "Jos, stânga, dreapta, sus.",
+   "✝️"
+  ],
+  [
+   "Marșul este în măsură...",
+   "binară",
+   [
+    "ternară",
+    "de 4 timpi",
+    "fără măsură"
+   ],
+   "Stâng, drept: doi timpi.",
+   "🥁"
+  ],
+  [
+   "Valsul este, de obicei, în măsura de...",
+   "3 timpi",
+   [
+    "2 timpi",
+    "4 timpi",
+    "1 timp"
+   ],
+   "Pas mare, doi pași mici: trei timpi.",
+   "💃"
+  ],
+  [
+   "TA, ta, TA, ta. Ce măsură este?",
+   "de 2 timpi",
+   [
+    "de 3 timpi",
+    "de 4 timpi",
+    "de 1 timp"
+   ],
+   "Accentul revine după doi timpi."
+  ],
+  [
+   "TA, ta, ta, TA, ta, ta. Ce măsură este?",
+   "de 3 timpi",
+   [
+    "de 2 timpi",
+    "de 4 timpi",
+    "de 6 timpi"
+   ],
+   "Numără de la un TA la altul: trei."
+  ],
+  [
+   "Bați genunchi, palme, genunchi, palme. În ce măsură bați?",
+   "de 2 timpi",
+   [
+    "de 3 timpi",
+    "de 4 timpi",
+    "de 1 timp"
+   ],
+   "Genunchii revin după doi timpi.",
+   "👏"
+  ],
+  [
+   "Bați genunchi, palme, palme, genunchi, palme, palme. În ce măsură?",
+   "de 3 timpi",
+   [
+    "de 2 timpi",
+    "de 4 timpi",
+    "de 6 timpi"
+   ],
+   "Genunchi + 2 palme = 3 timpi.",
+   "👏"
+  ],
+  [
+   "Pe ce timp batem cu palmele pe genunchi?",
+   "pe timpul tare",
+   [
+    "pe timpii slabi",
+    "la final",
+    "niciodată"
+   ],
+   "Genunchii arată timpul tare."
+  ],
+  [
+   "Pe timpii slabi batem...",
+   "din palme",
+   [
+    "pe genunchi",
+    "din picior",
+    "nimic"
+   ],
+   "Timpii slabi: palme."
+  ],
+  [
+   "În pas de marș, pasul cu stângul cade pe...",
+   "timpul tare",
+   [
+    "timpul slab",
+    "bara dublă",
+    "pauză"
+   ],
+   "Stâng (tare), drept (slab).",
+   "🚶"
+  ],
+  [
+   "Timpul tare este sunetul cel mai înalt din măsură.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Timpul tare e primul după bară, oricât de înalt ar fi."
+  ],
+  [
+   "Măsura binară are trei timpi.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Binară = doi timpi."
+  ],
+  [
+   "Valsul este ternar.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Valsul are trei timpi."
+  ],
+  [
+   "Cifrele 3/4 de la început ne cer să împărțim 3 la 4.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Nu e o socoteală: sus timpii, jos durata unui timp."
+  ],
+  [
+   "Câte pătrimi încap într-o măsură de 2/4?",
+   "2",
+   [
+    "4",
+    "1",
+    "3"
+   ],
+   "Doi timpi = două pătrimi."
+  ],
+  [
+   "Câte pătrimi încap într-o măsură de 3/4?",
+   "3",
+   [
+    "2",
+    "4",
+    "6"
+   ],
+   "Trei timpi = trei pătrimi."
+  ],
+  [
+   "Câte pătrimi încap într-o măsură de 4/4?",
+   "4",
+   [
+    "2",
+    "3",
+    "8"
+   ],
+   "Patru timpi = patru pătrimi."
+  ],
+  [
+   "Ce încape exact într-o măsură de 2/4?",
+   "o doime",
+   [
+    "o notă întreagă",
+    "trei pătrimi",
+    "o optime"
+   ],
+   "Doimea ține doi timpi."
+  ],
+  [
+   "Ce încape exact într-o măsură de 4/4?",
+   "o notă întreagă",
+   [
+    "o doime",
+    "trei pătrimi",
+    "o optime"
+   ],
+   "Nota întreagă ține patru timpi."
+  ],
+  [
+   "În măsura de patru timpi, al treilea timp este...",
+   "semitare",
+   [
+    "cel mai tare",
+    "mereu o pauză",
+    "cel mai lung"
+   ],
+   "Puțin accentuat, mai slab decât primul."
+  ],
+  [
+   "Câte mișcări face mâna la măsura de 3 timpi?",
+   "3",
+   [
+    "2",
+    "4",
+    "1"
+   ],
+   "O mișcare pentru fiecare timp."
+  ],
+  [
+   "Câte mișcări face mâna la măsura de 4 timpi?",
+   "4",
+   [
+    "3",
+    "2",
+    "8"
+   ],
+   "Jos, stânga, dreapta, sus."
+  ],
+  [
+   "„Melc, melc, codobelc” merge pe...",
+   "doi timpi",
+   [
+    "trei timpi",
+    "patru timpi",
+    "cinci timpi"
+   ],
+   "Numărătoarea e binară.",
+   "🐌"
+  ],
+  [
+   "Primul gest al dirijorului, la toate măsurile, este...",
+   "în jos",
+   [
+    "în sus",
+    "spre stânga",
+    "spre dreapta"
+   ],
+   "Pe timpul tare, mâna coboară.",
+   "👇"
+  ],
+  [
+   "A arăta timpii cu mâna, ca dirijorul, se numește...",
+   "a tacta",
+   [
+    "a cânta",
+    "a dansa",
+    "a scrie"
+   ],
+   "A tacta înseamnă a arăta timpii prin mișcări ale mâinii."
+  ],
+  [
+   "Bara dublă finală are...",
+   "o linie subțire și una groasă",
+   [
+    "două linii groase",
+    "o singură linie subțire",
+    "trei linii subțiri"
+   ],
+   "Așa arătăm sfârșitul cântecului."
+  ],
+  [
+   "Ce desparte măsurile între ele?",
+   "bara de măsură",
+   [
+    "cheia sol",
+    "cifra de sus",
+    "stegulețul"
+   ],
+   "Barele verticale împart melodia."
+  ],
+  [
+   "Unde stau cifrele măsurii?",
+   "după cheie, la început",
+   [
+    "la sfârșitul cântecului",
+    "deasupra fiecărei note",
+    "după bara dublă"
+   ],
+   "Două cifre, una peste alta, după cheie."
+  ],
+  [
+   "Ultimul gest al dirijorului, în toate măsurile, este...",
+   "în sus",
+   [
+    "în jos",
+    "spre stânga",
+    "spre dreapta"
+   ],
+   "Ultimul timp, slab: mâna urcă.",
+   "👆"
+  ],
+  [
+   "Toate măsurile unui cântec au aceeași sumă de timpi.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Notele pot fi diferite, dar suma timpilor e aceeași."
+  ],
+  [
+   "Frate Ioane se scrie de obicei în măsura de...",
+   "4 timpi",
+   [
+    "3 timpi",
+    "2 timpi",
+    "5 timpi"
+   ],
+   "Lecția spune: patru timpi."
+  ]
+ ],
+ "normal": [
+  [
+   "Măsura cu timpii tare, slab, slab se numește...",
+   "ternară",
+   [
+    "binară",
+    "de patru timpi",
+    "finală"
+   ],
+   "Trei timpi: ternară."
+  ],
+  [
+   "Pentru măsura binară, mâna se mișcă...",
+   "jos, sus",
+   [
+    "jos, dreapta, sus",
+    "jos, stânga, dreapta, sus",
+    "sus, jos"
+   ],
+   "Două mișcări: jos pe tare, sus pe slab."
+  ],
+  [
+   "Ce mișcări face mâna la măsura de 3 timpi?",
+   "jos, dreapta, sus",
+   [
+    "jos, stânga, sus",
+    "jos, stânga, dreapta, sus",
+    "jos, sus"
+   ],
+   "Triunghiul: jos, dreapta, sus."
+  ],
+  [
+   "Ce mișcări face mâna la măsura de 4 timpi?",
+   "jos, stânga, dreapta, sus",
+   [
+    "jos, dreapta, stânga, sus",
+    "jos, dreapta, sus",
+    "sus, stânga, dreapta, jos"
+   ],
+   "Crucea: jos, stânga, dreapta, sus."
+  ],
+  [
+   "La măsura de trei timpi, după jos, mâna merge...",
+   "spre dreapta",
+   [
+    "spre stânga",
+    "direct în sus",
+    "tot în jos"
+   ],
+   "La trei timpi: jos, dreapta, sus."
+  ],
+  [
+   "La măsura de patru timpi, după jos, mâna merge...",
+   "spre stânga",
+   [
+    "spre dreapta",
+    "direct în sus",
+    "tot în jos"
+   ],
+   "La patru timpi: jos, stânga, dreapta, sus."
+  ],
+  [
+   "Într-o măsură de 3/4 avem o doime. Câți timpi mai lipsesc?",
+   "1",
+   [
+    "2",
+    "3",
+    "0"
+   ],
+   "3 − 2 = 1 timp."
+  ],
+  [
+   "Într-o măsură de 4/4 avem o doime. Ce mai încape?",
+   "încă o doime",
+   [
+    "o notă întreagă",
+    "o singură optime",
+    "trei pătrimi"
+   ],
+   "4 − 2 = 2 timpi: o doime."
+  ],
+  [
+   "Câte optimi încap într-o măsură de 2/4?",
+   "4",
+   [
+    "2",
+    "8",
+    "3"
+   ],
+   "2 timpi × 2 optimi = 4."
+  ],
+  [
+   "Câte optimi încap într-o măsură de 3/4?",
+   "6",
+   [
+    "3",
+    "4",
+    "8"
+   ],
+   "3 timpi × 2 optimi = 6."
+  ],
+  [
+   "Câte optimi încap într-o măsură de 4/4?",
+   "8",
+   [
+    "4",
+    "6",
+    "16"
+   ],
+   "4 timpi × 2 optimi = 8."
+  ],
+  [
+   "Ce încape exact într-o măsură de 3/4?",
+   "o doime și o pătrime",
+   [
+    "două doimi",
+    "o notă întreagă",
+    "o doime și o optime"
+   ],
+   "2 + 1 = 3 timpi."
+  ],
+  [
+   "Ce NU încape exact într-o măsură de 2/4?",
+   "o notă întreagă",
+   [
+    "o doime",
+    "două pătrimi",
+    "patru optimi"
+   ],
+   "Nota întreagă ține 4 timpi."
+  ],
+  [
+   "Ce NU se potrivește într-o măsură de 3/4?",
+   "două doimi",
+   [
+    "trei pătrimi",
+    "o doime și o pătrime",
+    "șase optimi"
+   ],
+   "Două doimi fac 4 timpi."
+  ],
+  [
+   "Care măsură e completă în 2/4?",
+   "ta, ti-ti",
+   [
+    "ta, ta, ta",
+    "ta-a, ta",
+    "ti-ti"
+   ],
+   "1 + 1 = 2 timpi."
+  ],
+  [
+   "Care măsură e completă în 3/4?",
+   "ta-a, ta",
+   [
+    "ta, ta",
+    "ta-a, ta-a",
+    "ta-a-a-a"
+   ],
+   "2 + 1 = 3 timpi."
+  ],
+  [
+   "Care măsură e completă în 4/4?",
+   "ta-a, ta, ta",
+   [
+    "ta, ta, ta",
+    "ta-a, ta-a, ta",
+    "ta-a, ta"
+   ],
+   "2 + 1 + 1 = 4 timpi."
+  ],
+  [
+   "O măsură de 2/4 are 3 optimi. Ce lipsește?",
+   "o optime",
+   [
+    "o pătrime",
+    "o doime",
+    "nimic"
+   ],
+   "3 optimi = 1 timp și jumătate; mai trebuie o jumătate."
+  ],
+  [
+   "O măsură de 4/4 are 3 pătrimi. Ce lipsește?",
+   "o pătrime",
+   [
+    "o doime",
+    "o optime",
+    "nimic"
+   ],
+   "3 + 1 = 4."
+  ],
+  [
+   "O măsură de 3/4 are 2 pătrimi. Ce lipsește?",
+   "o pătrime",
+   [
+    "o doime",
+    "două optimi și o pătrime",
+    "nimic"
+   ],
+   "2 + 1 = 3."
+  ],
+  [
+   "Un dans legănat, cu un pas mare și doi pași mici, este în măsura...",
+   "de 3 timpi",
+   [
+    "de 2 timpi",
+    "de 4 timpi",
+    "de 5 timpi"
+   ],
+   "Pas mare + doi mici = 3 timpi."
+  ],
+  [
+   "Un marș, „stâng, drept”, este în măsura...",
+   "de 2 timpi",
+   [
+    "de 3 timpi",
+    "de 4 timpi",
+    "de 6 timpi"
+   ],
+   "Doi pași, doi timpi: binară."
+  ],
+  [
+   "TA, ta, ta, ta, TA, ta, ta, ta. Ce măsură este?",
+   "de 4 timpi",
+   [
+    "de 3 timpi",
+    "de 2 timpi",
+    "de 8 timpi"
+   ],
+   "De la un TA la altul: patru timpi."
+  ],
+  [
+   "Bați genunchi, palme, palme, palme. În ce măsură bați?",
+   "de 4 timpi",
+   [
+    "de 3 timpi",
+    "de 2 timpi",
+    "de 1 timp"
+   ],
+   "Un genunchi și trei palme."
+  ],
+  [
+   "Cum bați măsura de 3 timpi cu corpul?",
+   "genunchi, palme, palme",
+   [
+    "genunchi, palme",
+    "genunchi, genunchi, palme",
+    "palme, palme, genunchi"
+   ],
+   "Genunchi pe tare, palme pe slabi."
+  ],
+  [
+   "Cum bați măsura de 2 timpi cu corpul?",
+   "genunchi, palme",
+   [
+    "palme, genunchi",
+    "genunchi, palme, palme",
+    "genunchi, genunchi"
+   ],
+   "Tare: genunchi; slab: palme."
+  ],
+  [
+   "Cum bați măsura de 4 timpi cu corpul?",
+   "genunchi, palme, palme, palme",
+   [
+    "genunchi, palme, palme",
+    "palme, palme, palme, genunchi",
+    "genunchi, genunchi, palme, palme"
+   ],
+   "Un timp tare și trei bătăi din palme."
+  ],
+  [
+   "Cât de tare e al treilea timp în 4/4, față de primul?",
+   "mai slab decât primul",
+   [
+    "mai tare decât primul",
+    "la fel de tare",
+    "e mereu tăcut"
+   ],
+   "Semitare: puțin accentuat."
+  ],
+  [
+   "Ce diferă între măsura binară și cea ternară?",
+   "câți timpi slabi urmează după cel tare",
+   [
+    "câte bare duble are cântecul",
+    "înălțimea notelor",
+    "cât de tare cântăm"
+   ],
+   "Binară: un timp slab; ternară: doi."
+  ],
+  [
+   "Prima măsură are o doime, a doua două pătrimi, a treia patru optimi. Sunt toate de câți timpi?",
+   "2",
+   [
+    "4",
+    "3",
+    "1"
+   ],
+   "Fiecare face 2 timpi."
+  ],
+  [
+   "Câte bare de măsură despart 4 măsuri, fără bara finală?",
+   "3",
+   [
+    "4",
+    "2",
+    "5"
+   ],
+   "Între 4 măsuri sunt 3 bare; la final vine bara dublă."
+  ],
+  [
+   "Un cântec de 3/4 are 8 măsuri. Câți timpi are în total?",
+   "24",
+   [
+    "11",
+    "12",
+    "32"
+   ],
+   "8 × 3 = 24."
+  ],
+  [
+   "Un cântec de 2/4 are 8 măsuri. Câți timpi tari are?",
+   "8",
+   [
+    "16",
+    "4",
+    "2"
+   ],
+   "Fiecare măsură are un timp tare."
+  ],
+  [
+   "Un cântec de 4/4 are 4 măsuri. Câți timpi are?",
+   "16",
+   [
+    "8",
+    "12",
+    "4"
+   ],
+   "4 × 4 = 16."
+  ],
+  [
+   "Dacă primul timp e tare, într-o măsură de 3/4 timpul tare revine după...",
+   "3 timpi",
+   [
+    "2 timpi",
+    "4 timpi",
+    "un timp"
+   ],
+   "Fiecare măsură începe cu timpul tare."
+  ],
+  [
+   "Cântă: UNU, doi, trei, UNU, doi, trei. Pe ce cuvânt cade timpul tare?",
+   "unu",
+   [
+    "doi",
+    "trei",
+    "pe toate"
+   ],
+   "Primul timp este tare."
+  ],
+  [
+   "Valsul se numără...",
+   "unu, doi, trei",
+   [
+    "unu, doi",
+    "unu, doi, trei, patru",
+    "unu, unu, unu"
+   ],
+   "Valsul e de trei timpi."
+  ],
+  [
+   "Ce tip de măsură are marșul și ce tip are valsul?",
+   "marșul binar, valsul ternar",
+   [
+    "marșul ternar, valsul binar",
+    "amândouă binare",
+    "amândouă ternare"
+   ],
+   "Marș: stâng, drept. Vals: unu, doi, trei."
+  ],
+  [
+   "De ce ne ajută barele de măsură?",
+   "ne arată unde e timpul tare",
+   [
+    "ne arată ce notă e mai înaltă",
+    "ne spun cât de tare cântăm",
+    "ne arată numele cântecului"
+   ],
+   "Primul timp după bară e tare."
+  ],
+  [
+   "Ana spune că timpul tare e nota cea mai lungă. Ce îi spui?",
+   "timpul tare e primul după bară",
+   [
+    "are dreptate mereu",
+    "timpul tare e ultimul",
+    "timpul tare e nota cea mai înaltă"
+   ],
+   "Nu lungimea, ci locul îl face tare."
+  ],
+  [
+   "Măsura de 4 timpi are, în ordine...",
+   "tare, slab, semitare, slab",
+   [
+    "tare, semitare, slab, slab",
+    "semitare, slab, tare, slab",
+    "tare, slab, slab, semitare"
+   ],
+   "Al treilea e semitare."
+  ],
+  [
+   "Dirijorul face triunghiul jos, dreapta, sus. Ce măsură dirijează?",
+   "de 3 timpi",
+   [
+    "de 2 timpi",
+    "de 4 timpi",
+    "de 6 timpi"
+   ],
+   "Trei mișcări, trei timpi."
+  ],
+  [
+   "Dirijorul face jos, sus, jos, sus. Ce măsură dirijează?",
+   "de 2 timpi",
+   [
+    "de 3 timpi",
+    "de 4 timpi",
+    "de 1 timp"
+   ],
+   "Două mișcări pe măsură."
+  ],
+  [
+   "Dirijorul face jos, stânga, dreapta, sus. Ce măsură dirijează?",
+   "de 4 timpi",
+   [
+    "de 3 timpi",
+    "de 2 timpi",
+    "de 5 timpi"
+   ],
+   "Crucea: patru timpi."
+  ],
+  [
+   "Nota întreagă încape exact într-o măsură de 3/4.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Întreaga ține 4 timpi; măsura are doar 3."
+  ],
+  [
+   "Șase optimi fac o măsură completă de 3/4.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "6 × ½ = 3 timpi."
+  ],
+  [
+   "Ce înseamnă „a tacta” măsura?",
+   "a arăta timpii cu mâna",
+   [
+    "a cânta mai tare",
+    "a scrie notele",
+    "a număra măsurile"
+   ],
+   "Tactăm măsura ca un dirijor.",
+   "👋"
+  ],
+  [
+   "Câte mișcări face mâna la măsura de 2 timpi?",
+   "2",
+   [
+    "3",
+    "4",
+    "1"
+   ],
+   "Jos, sus."
+  ],
+  [
+   "Într-o măsură de 2/4 avem o pătrime. Ce mai încape?",
+   "o pătrime",
+   [
+    "o doime",
+    "o notă întreagă",
+    "o optime"
+   ],
+   "2 − 1 = 1 timp."
+  ],
+  [
+   "Într-o măsură de 4/4 avem trei pătrimi și jumătate. Ce lipsește?",
+   "o optime",
+   [
+    "o pătrime",
+    "o doime",
+    "nimic"
+   ],
+   "Lipsește jumătate de timp: o optime."
+  ],
+  [
+   "Câte pătrimi țin cât două măsuri de 2/4?",
+   "4",
+   [
+    "2",
+    "6",
+    "8"
+   ],
+   "2 + 2 = 4 timpi."
+  ],
+  [
+   "O melodie are 6 timpi în total. Câte măsuri de 3/4 are?",
+   "2",
+   [
+    "3",
+    "6",
+    "1"
+   ],
+   "6 : 3 = 2."
+  ],
+  [
+   "O melodie are 8 timpi în total. Câte măsuri de 2/4 are?",
+   "4",
+   [
+    "2",
+    "8",
+    "6"
+   ],
+   "8 : 2 = 4."
+  ],
+  [
+   "Ce măsură are cei mai mulți timpi?",
+   "4/4",
+   [
+    "3/4",
+    "2/4",
+    "toate la fel"
+   ],
+   "Cifra de sus: 4 timpi."
+  ],
+  [
+   "Care măsură NU are timp semitare?",
+   "3/4",
+   [
+    "4/4",
+    "toate au",
+    "niciuna nu are timp tare"
+   ],
+   "Doar 4/4 are timp semitare."
+  ],
+  [
+   "Măsura de 2/4 are timp semitare.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Doar măsura de 4 timpi are timp semitare."
+  ],
+  [
+   "Pe ce timp coboară mâna dirijorului?",
+   "pe primul timp, cel tare",
+   [
+    "pe ultimul timp",
+    "pe al doilea timp",
+    "pe timpii slabi"
+   ],
+   "Primul gest e mereu în jos."
+  ]
+ ],
+ "greu": [
+  [
+   "Toate măsurile sunt de 2/4: prima are o doime, a doua două pătrimi, a treia patru optimi, ultima trei optimi. Care e greșită?",
+   "ultima",
+   [
+    "prima",
+    "a doua",
+    "a treia"
+   ],
+   "Trei optimi fac doar 1½ timpi; lipsește o optime."
+  ],
+  [
+   "O măsură de 3/4 are: ta, ti-ti. Ce mai lipsește?",
+   "o pătrime",
+   [
+    "o doime",
+    "o optime",
+    "nimic"
+   ],
+   "1 + 1 = 2; mai trebuie 1 timp."
+  ],
+  [
+   "O măsură de 4/4 are: ta-a, ti-ti. Ce mai lipsește?",
+   "o pătrime",
+   [
+    "o doime",
+    "o optime",
+    "nimic"
+   ],
+   "2 + 1 = 3; mai trebuie 1 timp."
+  ],
+  [
+   "O măsură de 4/4 are: ta, ti-ti, ti. Ce mai lipsește?",
+   "o optime și o pătrime",
+   [
+    "o pătrime",
+    "o doime",
+    "o optime"
+   ],
+   "1 + 1 + ½ = 2½; lipsesc 1½ timpi."
+  ],
+  [
+   "O măsură de 3/4 are: ti-ti, ti. Câți timpi lipsesc?",
+   "un timp și jumătate",
+   [
+    "un timp",
+    "doi timpi",
+    "jumătate de timp"
+   ],
+   "1 + ½ = 1½; 3 − 1½ = 1½."
+  ],
+  [
+   "În 2/4 avem o pătrime și o pauză. Ce pauză completează măsura?",
+   "pauza de pătrime",
+   [
+    "pauza de optime",
+    "nicio pauză",
+    "două pauze de pătrime"
+   ],
+   "1 + 1 = 2 timpi."
+  ],
+  [
+   "Care șir de măsuri e scris corect în 3/4?",
+   "ta-a, ta │ ta, ta, ta",
+   [
+    "ta-a, ta │ ta-a, ta-a",
+    "ta, ta │ ta, ta, ta",
+    "ta-a-a-a │ ta, ta, ta"
+   ],
+   "Fiecare măsură trebuie să aibă 3 timpi."
+  ],
+  [
+   "Care șir de măsuri e scris corect în 2/4?",
+   "ta, ta │ ti-ti, ta",
+   [
+    "ta, ta, ta │ ta-a",
+    "ta-a, ta │ ta",
+    "ta │ ti-ti, ta"
+   ],
+   "Fiecare măsură trebuie să aibă 2 timpi."
+  ],
+  [
+   "Ritmul ta-a, ta, ta-a, ta se împarte bine în măsuri de...",
+   "3 timpi",
+   [
+    "2 timpi",
+    "4 timpi",
+    "5 timpi"
+   ],
+   "2 + 1 = 3, apoi iar 2 + 1 = 3."
+  ],
+  [
+   "Ritmul ta, ta, ta, ta, ta, ta, ta, ta, cu accent pe timpii 1, 3, 5, 7, este în măsura de...",
+   "2 timpi",
+   [
+    "3 timpi",
+    "4 timpi",
+    "8 timpi"
+   ],
+   "Accentul revine din doi în doi."
+  ],
+  [
+   "Accentele cad pe timpii 1, 4, 7 și 10. Ce măsură este?",
+   "de 3 timpi",
+   [
+    "de 2 timpi",
+    "de 4 timpi",
+    "de 6 timpi"
+   ],
+   "Din trei în trei timpi."
+  ],
+  [
+   "Accentele cad pe timpii 1, 5, 9. Ce măsură este?",
+   "de 4 timpi",
+   [
+    "de 3 timpi",
+    "de 2 timpi",
+    "de 5 timpi"
+   ],
+   "Din patru în patru timpi."
+  ],
+  [
+   "Un cântec în 3/4 are 16 măsuri. Câte bătăi pe genunchi faci, dacă bați timpul tare?",
+   "16",
+   [
+    "48",
+    "32",
+    "3"
+   ],
+   "Un timp tare în fiecare măsură."
+  ],
+  [
+   "Un cântec în 3/4 are 16 măsuri. Câte bătăi din palme faci pe timpii slabi?",
+   "32",
+   [
+    "16",
+    "48",
+    "3"
+   ],
+   "2 timpi slabi × 16 măsuri = 32."
+  ],
+  [
+   "Un cântec în 4/4 are 6 măsuri. Câți timpi semitari are?",
+   "6",
+   [
+    "12",
+    "24",
+    "18"
+   ],
+   "Unul în fiecare măsură: al treilea timp."
+  ],
+  [
+   "Câți timpi are un cântec de 2/4 cu 12 măsuri?",
+   "24",
+   [
+    "14",
+    "12",
+    "36"
+   ],
+   "12 × 2 = 24."
+  ],
+  [
+   "Un fragment are 12 timpi. Câte măsuri de 3/4 sunt?",
+   "4",
+   [
+    "3",
+    "6",
+    "12"
+   ],
+   "12 : 3 = 4."
+  ],
+  [
+   "Un fragment are 12 timpi. Câte măsuri de 4/4 sunt?",
+   "3",
+   [
+    "4",
+    "6",
+    "12"
+   ],
+   "12 : 4 = 3."
+  ],
+  [
+   "Un fragment are 12 timpi. Câte măsuri de 2/4 sunt?",
+   "6",
+   [
+    "4",
+    "3",
+    "12"
+   ],
+   "12 : 2 = 6."
+  ],
+  [
+   "Un copil dirijează trei timpi, dar mâna lui face jos, stânga, sus. Ce a greșit?",
+   "la trei timpi mâna merge spre dreapta",
+   [
+    "la trei timpi mâna merge întâi în sus",
+    "trebuia să facă patru gesturi",
+    "trebuia să înceapă în sus"
+   ],
+   "Trei timpi: jos, dreapta, sus."
+  ],
+  [
+   "Un copil dirijează patru timpi: jos, dreapta, stânga, sus. Ce a greșit?",
+   "după jos trebuia spre stânga",
+   [
+    "trebuia să înceapă în sus",
+    "trebuia doar trei gesturi",
+    "ultimul gest era în jos"
+   ],
+   "Patru timpi: jos, stânga, dreapta, sus."
+  ],
+  [
+   "Ioana vede 3/4 și împarte 3 la 4. Ce greșeală face?",
+   "cifrele nu sunt o socoteală",
+   [
+    "trebuia să înmulțească",
+    "trebuia să adune",
+    "trebuia să scadă"
+   ],
+   "Sus: câți timpi; jos: ce durată are un timp."
+  ],
+  [
+   "În 4/4: ta-a-a-a │ ta-a, ta-a │ ta, ta, ta, ta. Câte note sunt în total?",
+   "7",
+   [
+    "12",
+    "3",
+    "9"
+   ],
+   "1 + 2 + 4 = 7 note."
+  ],
+  [
+   "În 2/4, câte feluri diferite de a umple măsura sunt în lecție: o doime, două pătrimi, patru optimi?",
+   "3",
+   [
+    "2",
+    "4",
+    "1"
+   ],
+   "Trei feluri, fiecare de 2 timpi."
+  ],
+  [
+   "Ce măsură se potrivește cu dansul „pas mare, pas mic, pas mic”, repetat?",
+   "ternară",
+   [
+    "binară",
+    "de 4 timpi",
+    "fără măsură"
+   ],
+   "Tare, slab, slab."
+  ],
+  [
+   "Ce măsură se potrivește cu mersul „stâng, drept, stâng, drept”?",
+   "binară",
+   [
+    "ternară",
+    "de 4 timpi",
+    "de 6 timpi"
+   ],
+   "Tare, slab."
+  ],
+  [
+   "Numărăm UNU, doi, TREI, patru (trei mai slab decât unu). Ce măsură e?",
+   "de 4 timpi",
+   [
+    "de 2 timpi",
+    "de 3 timpi",
+    "de 8 timpi"
+   ],
+   "Tare, slab, semitare, slab."
+  ],
+  [
+   "Care pereche măsură–gest e corectă?",
+   "3/4 – triunghi",
+   [
+    "2/4 – triunghi",
+    "4/4 – triunghi",
+    "3/4 – cruce"
+   ],
+   "Trei timpi: triunghiul."
+  ],
+  [
+   "Care pereche măsură–gest e greșită?",
+   "2/4 – cruce",
+   [
+    "2/4 – jos, sus",
+    "3/4 – triunghi",
+    "4/4 – cruce"
+   ],
+   "2/4 se dirijează doar jos, sus."
+  ],
+  [
+   "În 3/4, timpul 2 și timpul 3 sunt...",
+   "amândoi slabi",
+   [
+    "amândoi tari",
+    "primul tare, al doilea slab",
+    "semitari"
+   ],
+   "Tare, slab, slab."
+  ],
+  [
+   "În 4/4, care timpi sunt slabi?",
+   "al doilea și al patrulea",
+   [
+    "primul și al treilea",
+    "doar al patrulea",
+    "al treilea și al patrulea"
+   ],
+   "1 tare, 2 slab, 3 semitare, 4 slab."
+  ],
+  [
+   "Ce dans e cel mai probabil binar?",
+   "un marș",
+   [
+    "un vals",
+    "un dans legănat pe trei",
+    "un menuet pe trei timpi"
+   ],
+   "Marșul are doi timpi."
+  ],
+  [
+   "Melodia are 5 măsuri de 3/4. Ultima are doar o doime. Ce lipsește în ultima măsură?",
+   "o pătrime",
+   [
+    "o doime",
+    "o optime",
+    "nimic"
+   ],
+   "Doimea: 2 timpi; mai trebuie 1."
+  ],
+  [
+   "Ce lipsește ca să fie corectă măsura de 4/4: ti-ti, ti-ti, ta?",
+   "o pătrime",
+   [
+    "o doime",
+    "o optime",
+    "nimic"
+   ],
+   "1 + 1 + 1 = 3; lipsește 1 timp."
+  ],
+  [
+   "Câte doimi sunt într-un cântec de 4/4 cu 3 măsuri, dacă fiecare măsură are două doimi?",
+   "6",
+   [
+    "3",
+    "4",
+    "8"
+   ],
+   "3 × 2 = 6."
+  ],
+  [
+   "Măsura 3/4 are o doime și două optimi. E completă?",
+   "da",
+   [
+    "nu"
+   ],
+   "2 + ½ + ½ = 3 timpi."
+  ],
+  [
+   "Măsura 2/4 are o pătrime și trei optimi. E completă?",
+   "nu",
+   [
+    "da"
+   ],
+   "1 + 1½ = 2½ timpi: prea mult."
+  ],
+  [
+   "În 3/4, Mihai pune pe genunchi primul timp și pe palme ceilalți doi. Corect?",
+   "da",
+   [
+    "nu"
+   ],
+   "Tare (genunchi), slab, slab (palme)."
+  ],
+  [
+   "De ce cântecele au bară dublă la final?",
+   "ca să arate sfârșitul cântecului",
+   [
+    "ca să arate timpul tare",
+    "ca să schimbe măsura",
+    "ca să înceapă refrenul"
+   ],
+   "Bara dublă finală încheie cântecul."
+  ],
+  [
+   "Primele cifre arată 2/4. După 3 măsuri, câți timpi tari am bătut?",
+   "3",
+   [
+    "6",
+    "2",
+    "4"
+   ],
+   "Câte unul în fiecare măsură."
+  ],
+  [
+   "Primele cifre arată 4/4. Câte gesturi face dirijorul în 3 măsuri?",
+   "12",
+   [
+    "3",
+    "4",
+    "7"
+   ],
+   "4 gesturi × 3 măsuri."
+  ],
+  [
+   "Primele cifre arată 3/4. Câte gesturi face dirijorul în 5 măsuri?",
+   "15",
+   [
+    "8",
+    "5",
+    "12"
+   ],
+   "3 × 5 = 15."
+  ],
+  [
+   "Ce ar putea fi în a doua măsură, dacă prima, de 4/4, are o notă întreagă?",
+   "două doimi",
+   [
+    "trei pătrimi",
+    "o doime",
+    "cinci pătrimi"
+   ],
+   "Orice măsură de 4/4 are 4 timpi: 2 + 2."
+  ],
+  [
+   "Care e diferența dintre 2/4 și 4/4?",
+   "2/4 are 2 timpi, 4/4 are 4 timpi",
+   [
+    "2/4 are pătrimi, 4/4 are optimi",
+    "2/4 e ternară, 4/4 binară",
+    "nu e nicio diferență"
+   ],
+   "Cifra de sus arată numărul de timpi."
+  ],
+  [
+   "Ce au la fel 2/4, 3/4 și 4/4?",
+   "un timp ține cât o pătrime",
+   [
+    "au același număr de timpi",
+    "se dirijează la fel",
+    "sunt toate ternare"
+   ],
+   "Cifra de jos, 4, e la fel la toate."
+  ],
+  [
+   "Un cântec începe cu TA pe primul cuvânt și are accent din trei în trei silabe. Ce gest faci cu mâna?",
+   "triunghi",
+   [
+    "cruce",
+    "jos, sus",
+    "cerc"
+   ],
+   "Trei timpi: jos, dreapta, sus."
+  ],
+  [
+   "Tu ești dirijorul și arăți 3 timpi. Colegii bat corect...",
+   "genunchi, palme, palme",
+   [
+    "genunchi, palme",
+    "genunchi, palme, palme, palme",
+    "palme, genunchi, palme"
+   ],
+   "Un timp tare, doi slabi."
+  ],
+  [
+   "În ce timp al măsurii de 4/4 face mâna gestul spre dreapta?",
+   "al treilea",
+   [
+    "al doilea",
+    "primul",
+    "al patrulea"
+   ],
+   "Jos (1), stânga (2), dreapta (3), sus (4)."
+  ],
+  [
+   "În ce timp al măsurii de 3/4 face mâna gestul spre dreapta?",
+   "al doilea",
+   [
+    "al treilea",
+    "primul",
+    "al patrulea"
+   ],
+   "Jos (1), dreapta (2), sus (3)."
+  ],
+  [
+   "Pe al câtelea timp urcă mâna în 4/4?",
+   "al patrulea",
+   [
+    "al treilea",
+    "al doilea",
+    "primul"
+   ],
+   "Ultimul timp: sus."
+  ],
+  [
+   "În 3/4, câți timpi slabi sunt în 6 măsuri?",
+   "12",
+   [
+    "6",
+    "18",
+    "9"
+   ],
+   "2 × 6 = 12."
+  ],
+  [
+   "Un ritm are 8 pătrimi cu accent pe a 1-a și a 5-a. Ce măsură e?",
+   "4/4",
+   [
+    "2/4",
+    "3/4",
+    "8/4"
+   ],
+   "Accentul revine după 4 timpi."
+  ],
+  [
+   "O măsură de 3/4 are o pauză de pătrime și o doime. E completă?",
+   "da",
+   [
+    "nu"
+   ],
+   "1 + 2 = 3 timpi."
+  ],
+  [
+   "Două măsuri de 2/4 țin cât o măsură de...",
+   "4/4",
+   [
+    "3/4",
+    "2/4",
+    "6/4"
+   ],
+   "2 + 2 = 4 timpi."
+  ],
+  [
+   "În 4/4 sunt: ti-ti, ta-a și o pauză. Cât ține pauza?",
+   "un timp",
+   [
+    "jumătate de timp",
+    "doi timpi",
+    "nu e nevoie de pauză"
+   ],
+   "1 + 2 = 3; pauza ține 1 timp."
+  ],
+  [
+   "Care dintre măsuri NU se potrivește cu 3/4: ta-a ta, ta ta ta, ti-ti ta-a, ta-a ta-a?",
+   "ta-a ta-a",
+   [
+    "ta-a ta",
+    "ta ta ta",
+    "ti-ti ta-a"
+   ],
+   "Ta-a ta-a are 4 timpi."
+  ]
+ ]
+}

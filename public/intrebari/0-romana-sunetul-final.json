@@ -1,0 +1,1655 @@
+{
+ "id": "0-romana-sunetul-final",
+ "titlu": "Cu ce sunet se termină cuvântul?",
+ "clasa": 0,
+ "materie": "romana",
+ "usor": [
+  [
+   "Cu ce sunet se termină cuvântul „pom”?",
+   "M",
+   [
+    "P",
+    "O"
+   ],
+   "Pom se termină cu m.",
+   "🌳"
+  ],
+  [
+   "Cu ce sunet se termină cuvântul „cal”?",
+   "L",
+   [
+    "C",
+    "A"
+   ],
+   "Cal se termină cu l.",
+   "🐴"
+  ],
+  [
+   "Cu ce sunet se termină cuvântul „urs”?",
+   "S",
+   [
+    "U",
+    "R"
+   ],
+   "Urs se termină cu s.",
+   "🐻"
+  ],
+  [
+   "Cu ce sunet se termină cuvântul „lup”?",
+   "P",
+   [
+    "L",
+    "U"
+   ],
+   "Lup se termină cu p.",
+   "🐺"
+  ],
+  [
+   "Cu ce sunet se termină cuvântul „nas”?",
+   "S",
+   [
+    "N",
+    "A"
+   ],
+   "Nas se termină cu s.",
+   "👃"
+  ],
+  [
+   "Cu ce sunet se termină cuvântul „nor”?",
+   "R",
+   [
+    "N",
+    "O"
+   ],
+   "Nor se termină cu r.",
+   "☁️"
+  ],
+  [
+   "Cu ce sunet se termină cuvântul „pat”?",
+   "T",
+   [
+    "P",
+    "A"
+   ],
+   "Pat se termină cu t.",
+   "🛏️"
+  ],
+  [
+   "Cu ce sunet se termină cuvântul „sac”?",
+   "C",
+   [
+    "S",
+    "A"
+   ],
+   "Sac se termină cu c.",
+   "💰"
+  ],
+  [
+   "Cu ce sunet se termină cuvântul „zid”?",
+   "D",
+   [
+    "Z",
+    "I"
+   ],
+   "Zid se termină cu d.",
+   "🧱"
+  ],
+  [
+   "Cu ce sunet se termină cuvântul „os”?",
+   "S",
+   [
+    "O",
+    "P"
+   ],
+   "Os se termină cu s.",
+   "🦴"
+  ],
+  [
+   "Cu ce sunet se termină cuvântul „ac”?",
+   "C",
+   [
+    "A",
+    "S"
+   ],
+   "Ac se termină cu c.",
+   "🪡"
+  ],
+  [
+   "Cu ce sunet se termină cuvântul „măr”?",
+   "R",
+   [
+    "M",
+    "Ă"
+   ],
+   "Măr se termină cu r.",
+   "🍎"
+  ],
+  [
+   "Cu ce sunet se termină cuvântul „tren”?",
+   "N",
+   [
+    "T",
+    "E"
+   ],
+   "Tren se termină cu n.",
+   "🚂"
+  ],
+  [
+   "Cu ce sunet se termină cuvântul „brad”?",
+   "D",
+   [
+    "B",
+    "A"
+   ],
+   "Brad se termină cu d.",
+   "🎄"
+  ],
+  [
+   "Cu ce sunet se termină cuvântul „lac”?",
+   "C",
+   [
+    "L",
+    "A"
+   ],
+   "Lac se termină cu c.",
+   "🏞️"
+  ],
+  [
+   "Cu ce sunet se termină cuvântul „pix”?",
+   "X",
+   [
+    "P",
+    "I"
+   ],
+   "Pix se termină cu x.",
+   "🖊️"
+  ],
+  [
+   "Cu ce sunet se termină cuvântul „casă”?",
+   "Ă",
+   [
+    "A",
+    "S"
+   ],
+   "Casă se termină cu ă.",
+   "🏠"
+  ],
+  [
+   "Cu ce sunet se termină cuvântul „lună”?",
+   "Ă",
+   [
+    "U",
+    "N"
+   ],
+   "Lună se termină cu ă.",
+   "🌙"
+  ],
+  [
+   "Cu ce sunet se termină cuvântul „vulpe”?",
+   "E",
+   [
+    "V",
+    "P"
+   ],
+   "Vulpe se termină cu e.",
+   "🦊"
+  ],
+  [
+   "Cu ce sunet se termină cuvântul „broască”?",
+   "Ă",
+   [
+    "B",
+    "C"
+   ],
+   "Broască se termină cu ă.",
+   "🐸"
+  ],
+  [
+   "Cu ce sunet se termină cuvântul „mama”?",
+   "A",
+   [
+    "M",
+    "Ă"
+   ],
+   "Mama se termină cu a.",
+   "👩"
+  ],
+  [
+   "Cu ce sunet se termină cuvântul „tata”?",
+   "A",
+   [
+    "T",
+    "Ă"
+   ],
+   "Tata se termină cu a.",
+   "👨"
+  ],
+  [
+   "Cu ce sunet se termină cuvântul „pește”?",
+   "E",
+   [
+    "P",
+    "Ă"
+   ],
+   "Pește se termină cu e.",
+   "🐟"
+  ],
+  [
+   "Cu ce sunet se termină cuvântul „lapte”?",
+   "E",
+   [
+    "L",
+    "Ă"
+   ],
+   "Lapte se termină cu e.",
+   "🥛"
+  ],
+  [
+   "Care cuvânt se termină cu sunetul „m”?",
+   "pom",
+   [
+    "pisică",
+    "pește"
+   ],
+   "Pom se termină cu m.",
+   "🌳"
+  ],
+  [
+   "Care cuvânt se termină cu sunetul „s”?",
+   "urs",
+   [
+    "lup",
+    "cal"
+   ],
+   "Urs se termină cu s.",
+   "🐻"
+  ],
+  [
+   "Care cuvânt se termină cu sunetul „l”?",
+   "cal",
+   [
+    "nas",
+    "pom"
+   ],
+   "Cal se termină cu l.",
+   "🐴"
+  ],
+  [
+   "Care cuvânt se termină cu sunetul „p”?",
+   "lup",
+   [
+    "pat",
+    "pom"
+   ],
+   "Lup se termină cu p.",
+   "🐺"
+  ],
+  [
+   "Care cuvânt se termină cu sunetul „r”?",
+   "nor",
+   [
+    "nas",
+    "pat"
+   ],
+   "Nor se termină cu r.",
+   "☁️"
+  ],
+  [
+   "Care cuvânt se termină cu sunetul „t”?",
+   "pat",
+   [
+    "tren",
+    "nas"
+   ],
+   "Pat se termină cu t.",
+   "🛏️"
+  ],
+  [
+   "Care cuvânt se termină cu sunetul „ă”?",
+   "casă",
+   [
+    "pom",
+    "urs"
+   ],
+   "Casă se termină cu ă.",
+   "🏠"
+  ],
+  [
+   "Care cuvânt se termină cu sunetul „e”?",
+   "vulpe",
+   [
+    "lup",
+    "cal"
+   ],
+   "Vulpe se termină cu e.",
+   "🦊"
+  ],
+  [
+   "Care cuvânt se termină cu sunetul „c”?",
+   "sac",
+   [
+    "cal",
+    "casă"
+   ],
+   "Sac se termină cu c.",
+   "💰"
+  ],
+  [
+   "Care cuvânt se termină cu sunetul „n”?",
+   "tren",
+   [
+    "nas",
+    "nor"
+   ],
+   "Tren se termină cu n.",
+   "🚂"
+  ],
+  [
+   "Care cuvânt se termină cu sunetul „d”?",
+   "brad",
+   [
+    "dop",
+    "dans"
+   ],
+   "Brad se termină cu d.",
+   "🎄"
+  ],
+  [
+   "Care cuvânt se termină cu sunetul „a”?",
+   "mama",
+   [
+    "casă",
+    "pom"
+   ],
+   "Mama se termină cu a.",
+   "👩"
+  ],
+  [
+   "Ultimul sunet se aude la ___ cuvântului.",
+   "sfârșit",
+   [
+    "început",
+    "mijloc"
+   ],
+   "Ultimul sunet e la sfârșit.",
+   "⏹️"
+  ],
+  [
+   "Cum aflăm ultimul sunet?",
+   "spunem cuvântul rar",
+   [
+    "spunem repede",
+    "strigăm"
+   ],
+   "Rar, ascultăm sfârșitul.",
+   "👂"
+  ],
+  [
+   "Pom se termină cu sunetul m.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Pom se termină cu m.",
+   "🌳"
+  ],
+  [
+   "Cal se termină cu sunetul c.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Cal se termină cu l; c e la început.",
+   "🐴"
+  ],
+  [
+   "Urs se termină cu sunetul s.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Urs se termină cu s.",
+   "🐻"
+  ],
+  [
+   "Lup se termină cu sunetul l.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Lup se termină cu p.",
+   "🐺"
+  ],
+  [
+   "Casă se termină cu sunetul ă.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Casă se termină cu ă.",
+   "🏠"
+  ],
+  [
+   "Nas și urs se termină cu același sunet.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Amândouă se termină cu s.",
+   "👃🐻"
+  ],
+  [
+   "Nas și urs se termină cu același sunet. Care?",
+   "S",
+   [
+    "N",
+    "U"
+   ],
+   "Amândouă se termină cu s.",
+   "👃🐻"
+  ],
+  [
+   "Casă și lună se termină cu același sunet. Care?",
+   "Ă",
+   [
+    "A",
+    "E"
+   ],
+   "Amândouă se termină cu ă.",
+   "🏠🌙"
+  ],
+  [
+   "Cu ce sunet se termină cuvântul „cub”?",
+   "B",
+   [
+    "C",
+    "U"
+   ],
+   "Cub se termină cu b.",
+   "🧊"
+  ],
+  [
+   "Cu ce sunet se termină cuvântul „dop”?",
+   "P",
+   [
+    "D",
+    "O"
+   ],
+   "Dop se termină cu p.",
+   "🍾"
+  ],
+  [
+   "Cu ce sunet se termină cuvântul „tort”?",
+   "T",
+   [
+    "R",
+    "O"
+   ],
+   "Tort se termină cu t.",
+   "🎂"
+  ],
+  [
+   "Cu ce sunet se termină cuvântul „pod”?",
+   "D",
+   [
+    "P",
+    "O"
+   ],
+   "Pod se termină cu d.",
+   "🌉"
+  ],
+  [
+   "Cu ce sunet se termină cuvântul „vas”?",
+   "S",
+   [
+    "V",
+    "A"
+   ],
+   "Vas se termină cu s.",
+   "🏺"
+  ],
+  [
+   "Cu ce sunet se termină cuvântul „car”?",
+   "R",
+   [
+    "C",
+    "A"
+   ],
+   "Car se termină cu r.",
+   "🛒"
+  ],
+  [
+   "Cu ce sunet se termină cuvântul „zar”?",
+   "R",
+   [
+    "Z",
+    "A"
+   ],
+   "Zar se termină cu r.",
+   "🎲"
+  ],
+  [
+   "Cu ce sunet se termină cuvântul „gât”?",
+   "T",
+   [
+    "G",
+    "Â"
+   ],
+   "Gât se termină cu t.",
+   "🦒"
+  ],
+  [
+   "Cu ce sunet se termină cuvântul „nod”?",
+   "D",
+   [
+    "N",
+    "O"
+   ],
+   "Nod se termină cu d.",
+   "🪢"
+  ]
+ ],
+ "normal": [
+  [
+   "Cu ce sunet se termină cuvântul „melc”?",
+   "C",
+   [
+    "M",
+    "L"
+   ],
+   "Melc se termină cu c.",
+   "🐌"
+  ],
+  [
+   "Cu ce sunet se termină cuvântul „balon”?",
+   "N",
+   [
+    "B",
+    "O"
+   ],
+   "Balon se termină cu n.",
+   "🎈"
+  ],
+  [
+   "Cu ce sunet se termină cuvântul „pahar”?",
+   "R",
+   [
+    "P",
+    "A"
+   ],
+   "Pahar se termină cu r.",
+   "🥛"
+  ],
+  [
+   "Cu ce sunet se termină cuvântul „cocoș”?",
+   "Ș",
+   [
+    "S",
+    "C"
+   ],
+   "Cocoș se termină cu ș.",
+   "🐓"
+  ],
+  [
+   "Cu ce sunet se termină cuvântul „castel”?",
+   "L",
+   [
+    "C",
+    "E"
+   ],
+   "Castel se termină cu l.",
+   "🏰"
+  ],
+  [
+   "Cu ce sunet se termină cuvântul „cartof”?",
+   "F",
+   [
+    "C",
+    "V"
+   ],
+   "Cartof se termină cu f.",
+   "🥔"
+  ],
+  [
+   "Cu ce sunet se termină cuvântul „morcov”?",
+   "V",
+   [
+    "M",
+    "F"
+   ],
+   "Morcov se termină cu v.",
+   "🥕"
+  ],
+  [
+   "Cu ce sunet se termină cuvântul „pantof”?",
+   "F",
+   [
+    "P",
+    "V"
+   ],
+   "Pantof se termină cu f.",
+   "👞"
+  ],
+  [
+   "Cu ce sunet se termină cuvântul „copac”?",
+   "C",
+   [
+    "P",
+    "A"
+   ],
+   "Copac se termină cu c.",
+   "🌳"
+  ],
+  [
+   "Cu ce sunet se termină cuvântul „robot”?",
+   "T",
+   [
+    "R",
+    "D"
+   ],
+   "Robot se termină cu t.",
+   "🤖"
+  ],
+  [
+   "Cu ce sunet se termină cuvântul „delfin”?",
+   "N",
+   [
+    "D",
+    "M"
+   ],
+   "Delfin se termină cu n.",
+   "🐬"
+  ],
+  [
+   "Cu ce sunet se termină cuvântul „orez”?",
+   "Z",
+   [
+    "O",
+    "S"
+   ],
+   "Orez se termină cu z.",
+   "🍚"
+  ],
+  [
+   "Cu ce sunet se termină cuvântul „iepuraș”?",
+   "Ș",
+   [
+    "I",
+    "R"
+   ],
+   "Iepuraș se termină cu ș.",
+   "🐰"
+  ],
+  [
+   "Cu ce sunet se termină cuvântul „pisică”?",
+   "Ă",
+   [
+    "P",
+    "A"
+   ],
+   "Pisică se termină cu ă.",
+   "🐱"
+  ],
+  [
+   "Cu ce sunet se termină cuvântul „floare”?",
+   "E",
+   [
+    "F",
+    "Ă"
+   ],
+   "Floare se termină cu e.",
+   "🌸"
+  ],
+  [
+   "Cu ce sunet se termină cuvântul „minge”?",
+   "E",
+   [
+    "M",
+    "Ă"
+   ],
+   "Minge se termină cu e.",
+   "⚽"
+  ],
+  [
+   "Cu ce sunet se termină cuvântul „păpușă”?",
+   "Ă",
+   [
+    "P",
+    "A"
+   ],
+   "Păpușă se termină cu ă.",
+   "🪆"
+  ],
+  [
+   "Cu ce sunet se termină cuvântul „elefant”?",
+   "T",
+   [
+    "E",
+    "N"
+   ],
+   "Elefant se termină cu t.",
+   "🐘"
+  ],
+  [
+   "Cu ce sunet se termină cuvântul „ananas”?",
+   "S",
+   [
+    "A",
+    "N"
+   ],
+   "Ananas se termină cu s.",
+   "🍍"
+  ],
+  [
+   "Cu ce sunet se termină cuvântul „bebeluș”?",
+   "Ș",
+   [
+    "B",
+    "S"
+   ],
+   "Bebeluș se termină cu ș.",
+   "👶"
+  ],
+  [
+   "Cu ce sunet se termină cuvântul „telefon”?",
+   "N",
+   [
+    "T",
+    "M"
+   ],
+   "Telefon se termină cu n.",
+   "📞"
+  ],
+  [
+   "Cu ce sunet se termină cuvântul „fular”?",
+   "R",
+   [
+    "F",
+    "L"
+   ],
+   "Fular se termină cu r.",
+   "🧣"
+  ],
+  [
+   "Cu ce sunet se termină cuvântul „vapor”?",
+   "R",
+   [
+    "V",
+    "P"
+   ],
+   "Vapor se termină cu r.",
+   "🚢"
+  ],
+  [
+   "Cu ce sunet se termină cuvântul „curcan”?",
+   "N",
+   [
+    "C",
+    "R"
+   ],
+   "Curcan se termină cu n.",
+   "🦃"
+  ],
+  [
+   "Care cuvânt se termină cu sunetul „s”?",
+   "ananas",
+   [
+    "balon",
+    "pahar"
+   ],
+   "Ananas se termină cu s.",
+   "🍍"
+  ],
+  [
+   "Care cuvânt se termină cu sunetul „n”?",
+   "balon",
+   [
+    "nas",
+    "nor"
+   ],
+   "Balon se termină cu n; nas și nor încep cu n.",
+   "🎈"
+  ],
+  [
+   "Care cuvânt se termină cu sunetul „r”?",
+   "pahar",
+   [
+    "robot",
+    "rață"
+   ],
+   "Pahar se termină cu r; celelalte încep cu r.",
+   "🥛"
+  ],
+  [
+   "Care cuvânt se termină cu sunetul „t”?",
+   "robot",
+   [
+    "tren",
+    "tobă"
+   ],
+   "Robot se termină cu t.",
+   "🤖"
+  ],
+  [
+   "Care cuvânt se termină cu sunetul „c”?",
+   "melc",
+   [
+    "cal",
+    "cocoș"
+   ],
+   "Melc se termină cu c.",
+   "🐌"
+  ],
+  [
+   "Care cuvânt se termină cu sunetul „l”?",
+   "castel",
+   [
+    "lup",
+    "lună"
+   ],
+   "Castel se termină cu l.",
+   "🏰"
+  ],
+  [
+   "Care cuvânt se termină cu sunetul „ș”?",
+   "cocoș",
+   [
+    "șarpe",
+    "soare"
+   ],
+   "Cocoș se termină cu ș.",
+   "🐓"
+  ],
+  [
+   "Care cuvânt se termină cu sunetul „f”?",
+   "cartof",
+   [
+    "fată",
+    "foc"
+   ],
+   "Cartof se termină cu f.",
+   "🥔"
+  ],
+  [
+   "Care cuvânt se termină cu sunetul „e”?",
+   "floare",
+   [
+    "elefant",
+    "pom"
+   ],
+   "Floare se termină cu e.",
+   "🌸"
+  ],
+  [
+   "Care cuvânt se termină cu sunetul „ă”?",
+   "pisică",
+   [
+    "pom",
+    "nas"
+   ],
+   "Pisică se termină cu ă.",
+   "🐱"
+  ],
+  [
+   "Care cuvânt se termină cu același sunet ca „pom”?",
+   "album",
+   [
+    "pod",
+    "pat"
+   ],
+   "Pom și album se termină cu m.",
+   "🌳"
+  ],
+  [
+   "Care cuvânt se termină cu același sunet ca „cal”?",
+   "castel",
+   [
+    "cort",
+    "car"
+   ],
+   "Cal și castel se termină cu l.",
+   "🐴"
+  ],
+  [
+   "Care cuvânt se termină cu același sunet ca „lup”?",
+   "dop",
+   [
+    "lac",
+    "pod"
+   ],
+   "Lup și dop se termină cu p.",
+   "🐺"
+  ],
+  [
+   "Care cuvânt se termină cu același sunet ca „casă”?",
+   "lună",
+   [
+    "vulpe",
+    "pom"
+   ],
+   "Casă și lună se termină cu ă.",
+   "🏠"
+  ],
+  [
+   "Care cuvânt se termină cu același sunet ca „vulpe”?",
+   "lapte",
+   [
+    "lună",
+    "lup"
+   ],
+   "Vulpe și lapte se termină cu e.",
+   "🦊"
+  ],
+  [
+   "Care cuvânt se termină cu același sunet ca „nor”?",
+   "vapor",
+   [
+    "nas",
+    "nod"
+   ],
+   "Nor și vapor se termină cu r.",
+   "☁️"
+  ],
+  [
+   "Melc se termină cu sunetul c.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Melc se termină cu c.",
+   "🐌"
+  ],
+  [
+   "Balon se termină cu sunetul b.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Balon se termină cu n.",
+   "🎈"
+  ],
+  [
+   "Pahar și vapor se termină cu același sunet.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Amândouă se termină cu r.",
+   "🥛🚢"
+  ],
+  [
+   "Floare se termină cu sunetul ă.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Floare se termină cu e.",
+   "🌸"
+  ],
+  [
+   "Cocoș se termină cu sunetul ș.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Cocoș se termină cu ș.",
+   "🐓"
+  ],
+  [
+   "Ce sunet auzi la sfârșitul: nas, urs, ananas?",
+   "S",
+   [
+    "N",
+    "A"
+   ],
+   "Toate se termină cu s.",
+   "👃🐻🍍"
+  ],
+  [
+   "Ce sunet auzi la sfârșitul: pom, album, ham?",
+   "M",
+   [
+    "P",
+    "A"
+   ],
+   "Toate se termină cu m.",
+   "🌳"
+  ],
+  [
+   "Ce sunet auzi la sfârșitul: casă, lună, pisică?",
+   "Ă",
+   [
+    "A",
+    "E"
+   ],
+   "Toate se termină cu ă.",
+   "🏠🌙🐱"
+  ],
+  [
+   "Ce sunet auzi la sfârșitul: vulpe, lapte, pește?",
+   "E",
+   [
+    "Ă",
+    "P"
+   ],
+   "Toate se termină cu e.",
+   "🦊🥛🐟"
+  ],
+  [
+   "Ce sunet auzi la sfârșitul: nor, măr, pahar?",
+   "R",
+   [
+    "N",
+    "A"
+   ],
+   "Toate se termină cu r.",
+   "☁️🍎🥛"
+  ],
+  [
+   "Ce sunet auzi la sfârșitul: pat, tort, robot?",
+   "T",
+   [
+    "P",
+    "R"
+   ],
+   "Toate se termină cu t.",
+   "🛏️🎂🤖"
+  ],
+  [
+   "Cu ce sunet se termină cuvântul „cangur”?",
+   "R",
+   [
+    "C",
+    "G"
+   ],
+   "Cangur se termină cu r.",
+   "🦘"
+  ],
+  [
+   "Cu ce sunet se termină cuvântul „papagal”?",
+   "L",
+   [
+    "P",
+    "G"
+   ],
+   "Papagal se termină cu l.",
+   "🦜"
+  ],
+  [
+   "Cu ce sunet se termină cuvântul „tobogan”?",
+   "N",
+   [
+    "T",
+    "G"
+   ],
+   "Tobogan se termină cu n.",
+   "🛝"
+  ],
+  [
+   "Cu ce sunet se termină cuvântul „zăpadă”?",
+   "Ă",
+   [
+    "Z",
+    "D"
+   ],
+   "Zăpadă se termină cu ă.",
+   "❄️"
+  ],
+  [
+   "Cu ce sunet se termină cuvântul „cort”?",
+   "T",
+   [
+    "C",
+    "R"
+   ],
+   "Cort se termină cu t.",
+   "⛺"
+  ]
+ ],
+ "greu": [
+  [
+   "Care cuvânt NU se termină cu sunetul „s”?",
+   "nor",
+   [
+    "nas",
+    "urs"
+   ],
+   "Nor se termină cu r.",
+   "☁️"
+  ],
+  [
+   "Care cuvânt NU se termină cu sunetul „m”?",
+   "pod",
+   [
+    "pom",
+    "album"
+   ],
+   "Pod se termină cu d.",
+   "🌉"
+  ],
+  [
+   "Care cuvânt NU se termină cu sunetul „ă”?",
+   "vulpe",
+   [
+    "casă",
+    "lună"
+   ],
+   "Vulpe se termină cu e.",
+   "🦊"
+  ],
+  [
+   "Care cuvânt NU se termină cu sunetul „e”?",
+   "pisică",
+   [
+    "lapte",
+    "floare"
+   ],
+   "Pisică se termină cu ă.",
+   "🐱"
+  ],
+  [
+   "Care cuvânt NU se termină cu sunetul „r”?",
+   "balon",
+   [
+    "pahar",
+    "nor"
+   ],
+   "Balon se termină cu n.",
+   "🎈"
+  ],
+  [
+   "Care cuvânt NU se termină cu sunetul „t”?",
+   "dop",
+   [
+    "pat",
+    "robot"
+   ],
+   "Dop se termină cu p.",
+   "🍾"
+  ],
+  [
+   "Care cuvânt NU se termină cu sunetul „l”?",
+   "lup",
+   [
+    "cal",
+    "castel"
+   ],
+   "Lup începe cu l, dar se termină cu p.",
+   "🐺"
+  ],
+  [
+   "Care cuvânt NU se termină cu sunetul „c”?",
+   "cal",
+   [
+    "sac",
+    "melc"
+   ],
+   "Cal începe cu c, dar se termină cu l.",
+   "🐴"
+  ],
+  [
+   "Care cuvânt începe și se termină cu același sunet?",
+   "cuc",
+   [
+    "cal",
+    "lup"
+   ],
+   "Cuc: c la început și la sfârșit.",
+   "🐦"
+  ],
+  [
+   "Care cuvânt începe și se termină cu același sunet?",
+   "tort",
+   [
+    "tren",
+    "pom"
+   ],
+   "Tort: t la început și t la sfârșit.",
+   "🎂"
+  ],
+  [
+   "Care cuvânt începe și se termină cu același sunet?",
+   "sos",
+   [
+    "sac",
+    "os"
+   ],
+   "Sos: s la început și s la sfârșit.",
+   "🥫"
+  ],
+  [
+   "Primul sunet din „lup” este l. Care e ultimul?",
+   "P",
+   [
+    "L",
+    "U"
+   ],
+   "Lup se termină cu p.",
+   "🐺"
+  ],
+  [
+   "Primul sunet din „nas” este n. Care e ultimul?",
+   "S",
+   [
+    "N",
+    "A"
+   ],
+   "Nas se termină cu s.",
+   "👃"
+  ],
+  [
+   "Primul sunet din „tren” este t. Care e ultimul?",
+   "N",
+   [
+    "T",
+    "E"
+   ],
+   "Tren se termină cu n.",
+   "🚂"
+  ],
+  [
+   "Primul sunet din „cal” este c. Care e ultimul?",
+   "L",
+   [
+    "C",
+    "A"
+   ],
+   "Cal se termină cu l.",
+   "🐴"
+  ],
+  [
+   "Ultimul sunet din „pom” e primul sunet din...",
+   "mamă",
+   [
+    "pară",
+    "nas"
+   ],
+   "Pom se termină cu m; mamă începe cu m.",
+   "🔗"
+  ],
+  [
+   "Ultimul sunet din „urs” e primul sunet din...",
+   "soare",
+   [
+    "urs",
+    "rață"
+   ],
+   "Urs se termină cu s; soare începe cu s.",
+   "🔗"
+  ],
+  [
+   "Ultimul sunet din „lup” e primul sunet din...",
+   "pară",
+   [
+    "lună",
+    "urs"
+   ],
+   "Lup se termină cu p; pară începe cu p.",
+   "🔗"
+  ],
+  [
+   "Ultimul sunet din „nor” e primul sunet din...",
+   "rață",
+   [
+    "nas",
+    "ou"
+   ],
+   "Nor se termină cu r; rață începe cu r.",
+   "🔗"
+  ],
+  [
+   "Ultimul sunet din „cal” e primul sunet din...",
+   "lună",
+   [
+    "casă",
+    "ac"
+   ],
+   "Cal se termină cu l; lună începe cu l.",
+   "🔗"
+  ],
+  [
+   "Ultimul sunet din „pat” e primul sunet din...",
+   "tobă",
+   [
+    "pom",
+    "ac"
+   ],
+   "Pat se termină cu t; tobă începe cu t.",
+   "🔗"
+  ],
+  [
+   "Câte cuvinte se termină cu „s”: nas, urs, pom?",
+   "două",
+   [
+    "unul",
+    "trei"
+   ],
+   "Nas și urs: două.",
+   "👃🐻"
+  ],
+  [
+   "Câte cuvinte se termină cu „ă”: casă, lună, vulpe?",
+   "două",
+   [
+    "trei",
+    "unul"
+   ],
+   "Casă și lună: două.",
+   "🏠🌙"
+  ],
+  [
+   "Câte cuvinte se termină cu „r”: nor, măr, pahar?",
+   "trei",
+   [
+    "două",
+    "unul"
+   ],
+   "Toate trei se termină cu r.",
+   "☁️🍎"
+  ],
+  [
+   "Câte cuvinte se termină cu „t”: pat, dop, cal?",
+   "unul",
+   [
+    "două",
+    "trei"
+   ],
+   "Doar pat: unul.",
+   "🛏️"
+  ],
+  [
+   "Câte cuvinte se termină cu „e”: vulpe, pește, lapte?",
+   "trei",
+   [
+    "două",
+    "unul"
+   ],
+   "Toate trei se termină cu e.",
+   "🦊🐟🥛"
+  ],
+  [
+   "În ce cutie punem „urs”: cutia cu s sau cutia cu m?",
+   "cutia cu s",
+   [
+    "cutia cu m",
+    "cutia cu u"
+   ],
+   "Urs se termină cu s.",
+   "🗂️"
+  ],
+  [
+   "În ce cutie punem „album”: cutia cu s sau cutia cu m?",
+   "cutia cu m",
+   [
+    "cutia cu s",
+    "cutia cu a"
+   ],
+   "Album se termină cu m.",
+   "🗂️"
+  ],
+  [
+   "În ce cutie punem „ananas”: cutia cu s sau cutia cu m?",
+   "cutia cu s",
+   [
+    "cutia cu m",
+    "cutia cu a"
+   ],
+   "Ananas se termină cu s.",
+   "🗂️"
+  ],
+  [
+   "În ce cutie punem „ham”: cutia cu s sau cutia cu m?",
+   "cutia cu m",
+   [
+    "cutia cu s",
+    "cutia cu h"
+   ],
+   "Ham se termină cu m.",
+   "🗂️"
+  ],
+  [
+   "Ce cuvânt obținem dacă schimbăm ultimul sunet din „pom” cu „d”?",
+   "pod",
+   [
+    "dop",
+    "pot"
+   ],
+   "Po-d: pod.",
+   "🌉"
+  ],
+  [
+   "Ce cuvânt obținem dacă schimbăm ultimul sunet din „car” cu „l”?",
+   "cal",
+   [
+    "lac",
+    "cap"
+   ],
+   "Ca-l: cal.",
+   "🐴"
+  ],
+  [
+   "Ce cuvânt obținem dacă schimbăm ultimul sunet din „sac” cu „t”?",
+   "sat",
+   [
+    "tac",
+    "sap"
+   ],
+   "Sa-t: sat.",
+   "🏘️"
+  ],
+  [
+   "Ce cuvânt obținem dacă schimbăm ultimul sunet din „nas” cu „p”?",
+   "nap",
+   [
+    "pas",
+    "nor"
+   ],
+   "Na-p: nap, o legumă.",
+   "🥕"
+  ],
+  [
+   "Ce cuvânt obținem dacă schimbăm ultimul sunet din „car” cu „p”?",
+   "cap",
+   [
+    "pac",
+    "cal"
+   ],
+   "Ca-p: cap.",
+   "🙂"
+  ],
+  [
+   "Ce cuvânt obținem dacă schimbăm ultimul sunet din „pat” cu „s”?",
+   "pas",
+   [
+    "sat",
+    "pac"
+   ],
+   "Pa-s: pas.",
+   "👣"
+  ],
+  [
+   "Ce sunet schimbăm ca din „pom” să facem „pod”?",
+   "ultimul",
+   [
+    "primul",
+    "niciunul"
+   ],
+   "Am schimbat ultimul sunet: m cu d.",
+   "🔄"
+  ],
+  [
+   "Ce sunet schimbăm ca din „car” să facem „cal”?",
+   "ultimul",
+   [
+    "primul",
+    "niciunul"
+   ],
+   "Am schimbat ultimul sunet: r cu l.",
+   "🔄"
+  ],
+  [
+   "Ce sunet schimbăm ca din „lac” să facem „sac”?",
+   "primul",
+   [
+    "ultimul",
+    "niciunul"
+   ],
+   "Am schimbat primul sunet: l cu s.",
+   "🔄"
+  ],
+  [
+   "Care pereche se termină cu același sunet?",
+   "nas, urs",
+   [
+    "nas, nor",
+    "pom, pod"
+   ],
+   "Nas și urs se termină cu s.",
+   "👃🐻"
+  ],
+  [
+   "Care pereche se termină cu același sunet?",
+   "casă, lună",
+   [
+    "casă, vulpe",
+    "lup, cal"
+   ],
+   "Casă și lună se termină cu ă.",
+   "🏠🌙"
+  ],
+  [
+   "Care pereche se termină cu același sunet?",
+   "pahar, vapor",
+   [
+    "pahar, pat",
+    "robot, rață"
+   ],
+   "Pahar și vapor se termină cu r.",
+   "🥛🚢"
+  ],
+  [
+   "Care pereche se termină cu același sunet?",
+   "dop, lup",
+   [
+    "dop, dans",
+    "pat, pod"
+   ],
+   "Dop și lup se termină cu p.",
+   "🍾🐺"
+  ],
+  [
+   "Ce sunet e la sfârșit în „cocoș” și la început în „șarpe”?",
+   "Ș",
+   [
+    "S",
+    "C"
+   ],
+   "Cocoș se termină cu ș, șarpe începe cu ș.",
+   "🐓🐍"
+  ],
+  [
+   "Ce sunet e la sfârșit în „balon” și la început în „nas”?",
+   "N",
+   [
+    "B",
+    "S"
+   ],
+   "Balon se termină cu n, nas începe cu n.",
+   "🎈👃"
+  ],
+  [
+   "Ce sunet e la sfârșit în „morcov” și la început în „vulpe”?",
+   "V",
+   [
+    "M",
+    "F"
+   ],
+   "Morcov se termină cu v, vulpe începe cu v.",
+   "🥕🦊"
+  ],
+  [
+   "Cuc începe și se termină cu sunetul c.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Cuc: c la început și la sfârșit.",
+   "🐦"
+  ],
+  [
+   "Din „pom” facem „pod” schimbând primul sunet.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Am schimbat ultimul sunet.",
+   "🌉"
+  ],
+  [
+   "Lup începe cu l și se termină cu p.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Lup: l la început, p la sfârșit.",
+   "🐺"
+  ],
+  [
+   "Nor și nas se termină cu același sunet.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Nor se termină cu r, nas cu s.",
+   "☁️"
+  ],
+  [
+   "Ultimul sunet din „cal” este l.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Cal se termină cu l.",
+   "🐴"
+  ],
+  [
+   "Casă și vulpe se termină cu același sunet.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Casă cu ă, vulpe cu e.",
+   "🏠🦊"
+  ],
+  [
+   "Numele cui se termină cu „a”?",
+   "Ana",
+   [
+    "Dan",
+    "Radu"
+   ],
+   "Ana se termină cu a.",
+   "👧"
+  ],
+  [
+   "Numele cui se termină cu „n”?",
+   "Dan",
+   [
+    "Ana",
+    "Lia"
+   ],
+   "Dan se termină cu n.",
+   "👦"
+  ],
+  [
+   "Numele cui se termină cu „u”?",
+   "Radu",
+   [
+    "Dan",
+    "Mihai"
+   ],
+   "Radu se termină cu u.",
+   "👦"
+  ]
+ ]
+}

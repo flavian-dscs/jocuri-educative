@@ -1,0 +1,1759 @@
+{
+ "id": "3-romana-afisul",
+ "titlu": "Afișul: anunțăm o serbare sau un concurs",
+ "clasa": 3,
+ "materie": "romana",
+ "usor": [
+  [
+   "Ce scriem cel mai mare pe afiș?",
+   "titlul",
+   [
+    "premiile, cu litere mici",
+    "organizatorul",
+    "data"
+   ],
+   "Titlul spune imediat despre ce e vorba.",
+   "🔠"
+  ],
+  [
+   "Ce este sloganul de pe afiș?",
+   "o propoziție care îndeamnă",
+   [
+    "lista premiilor de la concurs",
+    "numele organizatorului",
+    "data concursului"
+   ],
+   "Sloganul te îndeamnă să participi.",
+   "📣"
+  ],
+  [
+   "Ce arată termenul de pe afiș?",
+   "până când participi",
+   [
+    "cât costă biletul de intrare la concurs",
+    "cine a desenat afișul",
+    "cine câștigă"
+   ],
+   "Termenul e data limită.",
+   "📅"
+  ],
+  [
+   "Cum sunt rândurile de pe afiș?",
+   "scurte",
+   [
+    "foarte lungi, ca într-o poveste",
+    "scrise mărunt",
+    "fără cuvinte"
+   ],
+   "Afișul se citește din mers.",
+   "📏"
+  ],
+  [
+   "Care e un slogan?",
+   "Aleargă cu noi!",
+   [
+    "Sala de sport a școlii noastre",
+    "Clasa a III-a",
+    "Luni, ora 10"
+   ],
+   "Sloganul îndeamnă.",
+   "🏃"
+  ],
+  [
+   "Ce afli de la rândul „Pot participa”?",
+   "cine poate concura",
+   [
+    "ce premii se dau câștigătorilor",
+    "când e expoziția",
+    "cine organizează"
+   ],
+   "Cititorul vrea să știe dacă poate participa.",
+   "🙋"
+  ],
+  [
+   "Ce scriem la organizator?",
+   "clasa sau școala",
+   [
+    "numărul de telefon al unui copil din clasă",
+    "adresa unui copil",
+    "numele câinelui"
+   ],
+   "Fără date personale.",
+   "🏫"
+  ],
+  [
+   "De ce afișul are un desen?",
+   "atrage privirea",
+   [
+    "umple locul gol de pe foaie, fără rost",
+    "înlocuiește titlul",
+    "ascunde textul"
+   ],
+   "Desenul se vede de departe.",
+   "🎨"
+  ],
+  [
+   "Care e titlul afișului din lecție?",
+   "Concursul de desene",
+   [
+    "Crosul toamnei din parcul școlii",
+    "Serbarea de Crăciun",
+    "Concursul de lectură"
+   ],
+   "Titlul mare din afiș.",
+   "🎨"
+  ],
+  [
+   "Care e sloganul afișului din lecție?",
+   "Desenează orașul visurilor tale!",
+   [
+    "Concursul de desene al clasei a III-a A",
+    "Termen: 20 mai",
+    "Premii: cărți"
+   ],
+   "Sloganul te îndeamnă.",
+   "🏙️"
+  ],
+  [
+   "Cine poate participa la concursul de desene?",
+   "elevii claselor I–IV",
+   [
+    "doar elevii clasei a III-a A, din sala 5",
+    "părinții",
+    "profesorii"
+   ],
+   "Așa scrie pe afiș.",
+   "👧"
+  ],
+  [
+   "Cui se predă desenul?",
+   "doamnei învățătoare",
+   [
+    "directorului școlii, în biroul lui",
+    "paznicului",
+    "bibliotecarei"
+   ],
+   "„Predați desenul doamnei învățătoare.”",
+   "👩‍🏫"
+  ],
+  [
+   "Până când se predau desenele?",
+   "până pe 20 mai",
+   [
+    "până pe 30 mai, ziua expoziției",
+    "oricând",
+    "până pe 1 iunie"
+   ],
+   "Termenul e 20 mai.",
+   "📅"
+  ],
+  [
+   "Ce premii se dau la concursul de desene?",
+   "diplome și cărți",
+   [
+    "medalii de aur și mingi de fotbal",
+    "bani",
+    "bomboane"
+   ],
+   "„Premii: diplome și cărți.”",
+   "🏆"
+  ],
+  [
+   "Când e expoziția desenelor?",
+   "pe 30 mai",
+   [
+    "pe 20 mai, ziua termenului",
+    "pe 1 mai",
+    "în septembrie"
+   ],
+   "„Expoziția: 30 mai.”",
+   "🖼️"
+  ],
+  [
+   "Unde e expoziția desenelor?",
+   "în holul școlii",
+   [
+    "în parcul de lângă școală, pe iarbă",
+    "în sala de sport",
+    "acasă"
+   ],
+   "„Expoziția: 30 mai, holul școlii.”",
+   "🏫"
+  ],
+  [
+   "Cine organizează concursul de desene?",
+   "clasa a III-a A",
+   [
+    "doamna directoare a școlii, singură",
+    "primăria",
+    "părinții"
+   ],
+   "„Organizator: clasa a III-a A.”",
+   "🏫"
+  ],
+  [
+   "Unde se scrie organizatorul pe afiș?",
+   "jos, mai mic",
+   [
+    "sus, cel mai mare, în locul titlului",
+    "în mijloc, cu roșu",
+    "nicăieri"
+   ],
+   "Organizatorul e mai puțin important.",
+   "⬇️"
+  ],
+  [
+   "Ce culori folosim pe afiș?",
+   "culori vii, dar fără exagerare",
+   [
+    "numai negru și gri, ca să fie serios",
+    "toate culorile, peste tot",
+    "nicio culoare"
+   ],
+   "Culorile atrag privirea.",
+   "🌈"
+  ],
+  [
+   "Ce se întâmplă dacă totul pe afiș e colorat și mare?",
+   "nimic nu mai iese în evidență",
+   [
+    "afișul devine perfect și ușor de citit",
+    "se citește mai repede",
+    "nu se întâmplă nimic"
+   ],
+   "Trebuie să se vadă ce e important.",
+   "⚠️"
+  ],
+  [
+   "Cum se citește un afiș?",
+   "din mers, în câteva clipe",
+   [
+    "pe îndelete, timp de o oră, acasă",
+    "doar noaptea",
+    "cu lupa"
+   ],
+   "De aceea e scurt și clar.",
+   "🚶"
+  ],
+  [
+   "Care slogan e potrivit pentru un concurs de lectură?",
+   "Citește și câștigă!",
+   [
+    "Nu vă grăbiți, stați acasă.",
+    "Am o carte.",
+    "Sala 5."
+   ],
+   "Sloganul îndeamnă.",
+   "📚"
+  ],
+  [
+   "Care e titlul afișului pentru cros, din lecție?",
+   "Crosul toamnei",
+   [
+    "Concursul de desene al școlii",
+    "Aleargă pentru sănătate!",
+    "Serbarea"
+   ],
+   "Titlul mare din afișul de cros.",
+   "🍂"
+  ],
+  [
+   "Care e sloganul afișului pentru cros?",
+   "Aleargă pentru sănătate!",
+   [
+    "Crosul toamnei din parcul școlii",
+    "Premii: medalii",
+    "Pot participa toți"
+   ],
+   "Sloganul îndeamnă.",
+   "🏃"
+  ],
+  [
+   "Ce lipsea de pe afișul pentru cros?",
+   "când are loc",
+   [
+    "titlul mare, colorat, de sus",
+    "cine participă",
+    "premiile"
+   ],
+   "Lipsea „Când?”.",
+   "❓"
+  ],
+  [
+   "Unde se ține crosul, după afiș?",
+   "în parcul de lângă școală",
+   [
+    "în holul școlii, la expoziție",
+    "la mare",
+    "în sala de clasă"
+   ],
+   "„Unde: parcul de lângă școală.”",
+   "🌳"
+  ],
+  [
+   "Ce premii se dau la cros?",
+   "medalii și diplome",
+   [
+    "cărți și creioane colorate",
+    "bani",
+    "jucării"
+   ],
+   "„Premii: medalii și diplome.”",
+   "🥇"
+  ],
+  [
+   "Cine poate participa la cros?",
+   "toți elevii școlii",
+   [
+    "doar elevii clasei a III-a A, din sala 5",
+    "doar profesorii",
+    "doar părinții"
+   ],
+   "„Pot participa: toți elevii școlii.”",
+   "👟"
+  ],
+  [
+   "Pe care dintre cele două anunțuri l-ai citi din mers?",
+   "pe cel cu titlu mare, rânduri scurte și desen",
+   [
+    "pe cel cu text lung, scris mărunt, fără desen",
+    "pe niciunul",
+    "pe amândouă la fel"
+   ],
+   "Afișul bun se vede de departe.",
+   "👀"
+  ],
+  [
+   "Ce NU scriem pe un afiș?",
+   "numărul de telefon al unui copil",
+   [
+    "titlul concursului, mare și colorat",
+    "premiile",
+    "termenul"
+   ],
+   "Afișul îl vede oricine.",
+   "🚫"
+  ],
+  [
+   "Adevărat sau fals? Pe afiș, cel mai important lucru se scrie cel mai mare.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Titlul e cel mai mare.",
+   "✅"
+  ],
+  [
+   "Adevărat sau fals? Un afiș bun are propoziții foarte lungi.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Are rânduri scurte.",
+   "❌"
+  ],
+  [
+   "Adevărat sau fals? Pe afiș scriem adresa copiilor care participă.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Fără date personale.",
+   "❌"
+  ],
+  [
+   "Adevărat sau fals? Sloganul te îndeamnă să participi.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "E o propoziție care îndeamnă.",
+   "✅"
+  ],
+  [
+   "Ce face un afiș?",
+   "anunță ceva ce urmează să aibă loc",
+   [
+    "povestește o întâmplare din trecut, pe larg",
+    "dă rezultatele unui proiect",
+    "e o scrisoare"
+   ],
+   "Afișul anunță.",
+   "📢"
+  ],
+  [
+   "Unde lipim un afiș?",
+   "pe un perete sau la avizier",
+   [
+    "în caietul de teme, între pagini",
+    "în ghiozdan",
+    "sub bancă"
+   ],
+   "Afișul trebuie să fie văzut de toți.",
+   "📌"
+  ],
+  [
+   "Ce scrie la „Termen” pe afișul de desene?",
+   "până pe 20 mai",
+   [
+    "Expoziția: 30 mai, holul școlii",
+    "Premii: diplome",
+    "Organizator: clasa a III-a A"
+   ],
+   "Termenul e data limită.",
+   "📅"
+  ],
+  [
+   "Ce poate fi anunțat printr-un afiș?",
+   "o serbare, un concurs sau o tombolă",
+   [
+    "rezultatele testului unui elev, cu nota",
+    "o rețetă de prăjitură",
+    "o temă"
+   ],
+   "Programa: serbare, concurs, proiect, tombolă.",
+   "🎉"
+  ],
+  [
+   "Ce desen se potrivește pe afișul concursului de desene?",
+   "o pensulă și culori",
+   [
+    "o minge de fotbal și o poartă",
+    "un pește",
+    "un tren"
+   ],
+   "Desenul arată tema.",
+   "🎨"
+  ],
+  [
+   "Ce desen se potrivește pe afișul crosului?",
+   "un copil care aleargă printre frunze",
+   [
+    "o carte deschisă, cu o lupă",
+    "o pensulă",
+    "un pian"
+   ],
+   "Tema e alergarea, toamna.",
+   "🏃"
+  ],
+  [
+   "Ce desen se potrivește pe un afiș pentru serbarea de Crăciun?",
+   "un brad împodobit",
+   [
+    "o plajă cu umbrele și soare",
+    "o floare de primăvară",
+    "un urs care doarme"
+   ],
+   "Bradul e simbolul Crăciunului.",
+   "🎄"
+  ],
+  [
+   "Ce e o tombolă?",
+   "un joc la care câștigi premii trăgând bilete",
+   [
+    "o cursă de alergare prin parc, toamna",
+    "o carte",
+    "o poezie"
+   ],
+   "La tombolă tragi bilețele.",
+   "🎟️"
+  ],
+  [
+   "Ce informație e cea mai importantă pentru cineva care vrea să participe?",
+   "cine poate participa și până când",
+   [
+    "culoarea afișului și mărimea foii",
+    "numele celui care a desenat afișul",
+    "nimic"
+   ],
+   "Așa știe dacă poate și când.",
+   "✔️"
+  ],
+  [
+   "Ce scrie sub titlul afișului, de obicei?",
+   "sloganul",
+   [
+    "organizatorul, cel mai mare",
+    "premiile, cel mai mic",
+    "nimic"
+   ],
+   "Sloganul stă sub titlu.",
+   "⬇️"
+  ],
+  [
+   "De ce rândurile de pe afiș sunt scurte?",
+   "ca să fie citite repede",
+   [
+    "ca să încapă mai multe pe foaie, mărunt",
+    "ca să fie greu de citit",
+    "din greșeală"
+   ],
+   "Afișul se citește din mers.",
+   "⏱️"
+  ],
+  [
+   "Ce te ajută să vezi afișul de departe?",
+   "culorile vii și desenul",
+   [
+    "textul lung, scris mărunt, cu creionul",
+    "foaia albă",
+    "lipsa titlului"
+   ],
+   "Ele atrag privirea.",
+   "👁️"
+  ],
+  [
+   "Ce cuvânt scris pe afiș arată cine organizează?",
+   "Organizator",
+   [
+    "Premii pentru câștigători",
+    "Termen",
+    "Slogan"
+   ],
+   "„Organizator: clasa a III-a A”.",
+   "🏫"
+  ],
+  [
+   "Ce înseamnă „a participa” la un concurs?",
+   "a lua parte la el",
+   [
+    "a-l privi de departe, fără să faci nimic",
+    "a-l organiza",
+    "a-l anula"
+   ],
+   "Participanții concurează.",
+   "🙋"
+  ],
+  [
+   "Ce afiș e mai bun?",
+   "cel cu titlu mare și informații clare",
+   [
+    "cel cu titlu mic și fără dată",
+    "cel fără desen și fără culori",
+    "cel scris de mână mărunt"
+   ],
+   "Clar și ușor de citit.",
+   "👍"
+  ],
+  [
+   "Ce se întâmplă după termen?",
+   "nu se mai primesc desene",
+   [
+    "se dau premiile tuturor, fără concurs",
+    "începe concursul",
+    "se rup desenele"
+   ],
+   "Termenul e ultima zi.",
+   "🚫"
+  ]
+ ],
+ "normal": [
+  [
+   "Ce lipsește de pe afișul: „CROSUL TOAMNEI. Aleargă pentru sănătate! Pot participa: toți elevii. Unde: parcul. Premii: medalii”?",
+   "când are loc",
+   [
+    "titlul mare al crosului",
+    "sloganul care îndeamnă",
+    "locul"
+   ],
+   "Fără dată, nimeni nu știe când să vină.",
+   "❓"
+  ],
+  [
+   "Ce lipsește de pe afișul: „Concurs de ghicitori! Pot participa: clasele II–IV. Data: 5 aprilie. Premii: cărți”?",
+   "cine organizează",
+   [
+    "titlul concursului, mare și colorat",
+    "data concursului",
+    "premiile"
+   ],
+   "Organizatorul lipsește.",
+   "🏫"
+  ],
+  [
+   "Ce lipsește de pe afișul: „Serbarea de Crăciun. Vino cu părinții! Organizator: clasa a III-a B”?",
+   "data, ora și locul",
+   [
+    "titlul serbării, scris mare și colorat",
+    "sloganul",
+    "organizatorul"
+   ],
+   "Trebuie să știm când și unde.",
+   "📅"
+  ],
+  [
+   "Care e ordinea informațiilor pe afișul de concurs, de sus în jos?",
+   "titlul, sloganul, informațiile, organizatorul",
+   [
+    "organizatorul, premiile, titlul, sloganul",
+    "premiile, titlul, data",
+    "sloganul, organizatorul, titlul"
+   ],
+   "Cel mai important e sus.",
+   "🔝"
+  ],
+  [
+   "De ce primul anunț, cel lung și scris mărunt, nu e un afiș bun?",
+   "nu se poate citi din mers, de departe",
+   [
+    "are prea multe desene colorate",
+    "e prea scurt",
+    "are titlul prea mare"
+   ],
+   "Afișul trebuie citit repede.",
+   "😴"
+  ],
+  [
+   "Care slogan e potrivit pentru un concurs de cântece?",
+   "Cântă din tot sufletul!",
+   [
+    "Sala de muzică a școlii",
+    "Clasa a IV-a A",
+    "Termen: 3 martie"
+   ],
+   "Sloganul îndeamnă.",
+   "🎤"
+  ],
+  [
+   "Care slogan e potrivit pentru o tombolă cu scop caritabil?",
+   "Un bilet, un zâmbet pentru cineva!",
+   [
+    "Tombola clasei a III-a din sala 5",
+    "Biletul costă 2 lei",
+    "Premii"
+   ],
+   "Sloganul îndeamnă la participare.",
+   "🎟️"
+  ],
+  [
+   "Care slogan e potrivit pentru un concurs de plantat flori?",
+   "Fă școala să înflorească!",
+   [
+    "Concursul de flori al școlii",
+    "Termen: 10 aprilie",
+    "Curtea școlii"
+   ],
+   "Sloganul îndeamnă.",
+   "🌷"
+  ],
+  [
+   "Care NU este un slogan?",
+   "Clasa a III-a A",
+   [
+    "Vino și tu!",
+    "Participă și câștigă!",
+    "Desenează cu noi!"
+   ],
+   "Nu îndeamnă la nimic.",
+   "❌"
+  ],
+  [
+   "Ce înseamnă „Termen: până pe 20 mai”?",
+   "după 20 mai nu se mai primesc desene",
+   [
+    "concursul începe abia pe 20 mai",
+    "expoziția e pe 20 mai",
+    "premiile se dau pe 20 mai"
+   ],
+   "Termenul e ultima zi.",
+   "📅"
+  ],
+  [
+   "Câte zile sunt între termen (20 mai) și expoziție (30 mai)?",
+   "10",
+   [
+    "20, adică de la 20 la 30 și înapoi",
+    "30",
+    "5"
+   ],
+   "30 − 20 = 10.",
+   "🔢"
+  ],
+  [
+   "Afișul spune „Pot participa: elevii claselor I–IV”. Poate participa un elev din clasa a II-a?",
+   "da",
+   [
+    "nu, doar elevii din clasa a III-a A",
+    "nu, doar cei din clasa a IV-a",
+    "nu se poate ști"
+   ],
+   "Clasa a II-a e între I și IV.",
+   "✅"
+  ],
+  [
+   "Afișul spune „Pot participa: elevii claselor I–IV”. Poate participa fratele tău mai mic, de la grădiniță?",
+   "nu",
+   [
+    "da, oricine poate participa la concurs",
+    "da, dacă desenează frumos",
+    "nu se poate ști"
+   ],
+   "Grădinița nu e între clasele I și IV.",
+   "❌"
+  ],
+  [
+   "De ce nu scriem pe afiș numărul de telefon al unui copil?",
+   "afișul îl vede oricine trece pe acolo",
+   [
+    "pentru că telefonul ocupă prea mult loc",
+    "pentru că nu e frumos colorat",
+    "din obicei"
+   ],
+   "E o regulă de siguranță.",
+   "🔒"
+  ],
+  [
+   "Ce informație ar trebui să fie pe afișul unei serbări?",
+   "data, ora și locul serbării",
+   [
+    "numele tuturor copiilor și adresele lor",
+    "prețul hainelor",
+    "temele"
+   ],
+   "Ca să știe invitații când și unde să vină.",
+   "🎭"
+  ],
+  [
+   "Ce afiș e potrivit pentru „Ziua cărții”?",
+   "Ziua cărții – Adu o carte, ia o carte! – 23 aprilie, biblioteca școlii",
+   [
+    "Cărțile sunt importante pentru noi toți, de aceea vă rugăm să aduceți",
+    "Carte. 23.",
+    "Ziua"
+   ],
+   "Titlu, slogan, dată, loc.",
+   "📚"
+  ],
+  [
+   "Ce faci înainte să desenezi un afiș?",
+   "faci un plan cu informațiile",
+   [
+    "începi direct să colorezi foaia, fără plan",
+    "scrii o poezie",
+    "lipești foaia"
+   ],
+   "Planul te ajută să nu uiți nimic.",
+   "📋"
+  ],
+  [
+   "Ce parte a planului vine după titlu?",
+   "sloganul",
+   [
+    "organizatorul, scris foarte mic",
+    "premiile",
+    "desenul"
+   ],
+   "Titlu, apoi slogan.",
+   "➡️"
+  ],
+  [
+   "Ce ar trebui să fie desenul de pe afiș?",
+   "potrivit cu tema, fără să încarce",
+   [
+    "cât mai mare, peste tot textul",
+    "fără legătură cu tema",
+    "foarte mic, abia vizibil"
+   ],
+   "Desenul ajută, nu încurcă.",
+   "🎨"
+  ],
+  [
+   "Afișul de desene spune „Premii: diplome și cărți”. Ce primește un câștigător?",
+   "o diplomă și o carte",
+   [
+    "o medalie de aur și o minge",
+    "bani",
+    "o excursie"
+   ],
+   "Premiile sunt scrise pe afiș.",
+   "🏆"
+  ],
+  [
+   "Care e diferența dintre afișul de concurs și cel de serbare?",
+   "la concurs apar termenul, cine participă și premiile",
+   [
+    "la serbare apar premii, termen de predare și cine poate concura",
+    "nu e nicio diferență",
+    "afișul de concurs nu are titlu"
+   ],
+   "Concursul are reguli de participare.",
+   "⚖️"
+  ],
+  [
+   "Ce afiș NU respectă regulile?",
+   "unul cu adresa și telefonul unui elev",
+   [
+    "unul cu titlu mare și desen",
+    "unul cu rânduri scurte",
+    "unul cu organizatorul jos"
+   ],
+   "Fără date personale.",
+   "🚫"
+  ],
+  [
+   "Care informație de pe afiș te ajută să nu întârzii cu desenul?",
+   "termenul",
+   [
+    "sloganul care te îndeamnă să desenezi",
+    "desenul",
+    "organizatorul"
+   ],
+   "Termenul arată data limită.",
+   "⏰"
+  ],
+  [
+   "Ce scrii ca slogan pe un afiș pentru curățenia parcului?",
+   "Un parc curat e un parc fericit!",
+   [
+    "Parcul din spatele școlii noastre",
+    "Sâmbătă, ora 9",
+    "Organizator: clasa a III-a"
+   ],
+   "Sloganul îndeamnă.",
+   "🧹"
+  ],
+  [
+   "Adevărat sau fals? Afișul pentru cros din lecție nu spunea când are loc crosul.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Lipsea „Când?”.",
+   "✅"
+  ],
+  [
+   "Adevărat sau fals? Un afiș bun e cel pe care totul e la fel de mare și de colorat.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Atunci nimic nu iese în evidență.",
+   "❌"
+  ],
+  [
+   "Adevărat sau fals? Afișul se citește de obicei pe îndelete, ca o carte.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Se citește din mers.",
+   "❌"
+  ],
+  [
+   "Adevărat sau fals? Sloganul se scrie de obicei sub titlu.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Titlul, apoi sloganul.",
+   "✅"
+  ],
+  [
+   "Ce informație de pe afișul de desene îți spune unde să mergi să vezi lucrările?",
+   "Expoziția: 30 mai, holul școlii",
+   [
+    "Termen: până pe 20 mai",
+    "Pot participa: elevii claselor I–IV",
+    "Premii"
+   ],
+   "Expoziția arată locul și data.",
+   "🖼️"
+  ],
+  [
+   "Ce ai scrie la „Ce faci” pe un afiș pentru concursul de ghicitori?",
+   "Scrie o ghicitoare și predă-o învățătoarei",
+   [
+    "Ghicitorile sunt foarte frumoase și distractive",
+    "Clasa a III-a",
+    "5 aprilie"
+   ],
+   "Spune ce are de făcut participantul.",
+   "❓"
+  ],
+  [
+   "Ce titlu se potrivește pentru un afiș despre un concurs de șah?",
+   "Turneul de șah al școlii",
+   [
+    "Am jucat șah ieri cu bunicul și am câștigat",
+    "Șahul are 64 de pătrățele",
+    "Piesele"
+   ],
+   "Titlul spune despre ce e vorba.",
+   "♟️"
+  ],
+  [
+   "Ce rând e scris corect, scurt, pentru afiș?",
+   "Premii: cărți și diplome",
+   [
+    "Vă anunțăm că la acest concurs se vor acorda niște premii foarte frumoase",
+    "Cărți",
+    "Premii, premii, premii"
+   ],
+   "Rânduri scurte și clare.",
+   "✏️"
+  ],
+  [
+   "Ce rând e scris prea lung pentru un afiș?",
+   "Vă anunțăm cu bucurie că toți elevii care doresc pot participa la concurs",
+   [
+    "Pot participa: toți elevii",
+    "Termen: 20 mai",
+    "Premii: cărți"
+   ],
+   "Pe afiș, rânduri scurte.",
+   "📏"
+  ],
+  [
+   "De ce titlul e scris cu majuscule pe afiș?",
+   "ca să se vadă de departe",
+   [
+    "ca să fie mai greu de citit pentru cei mici",
+    "din greșeală",
+    "ca să ocupe mai puțin loc"
+   ],
+   "Majusculele atrag atenția.",
+   "🔠"
+  ],
+  [
+   "Unde ai lipi afișul pentru concursul de desene, ca să-l vadă mulți elevi?",
+   "pe avizierul din holul școlii",
+   [
+    "în dulapul din clasă, închis cu cheia",
+    "acasă, în cameră",
+    "în ghiozdan"
+   ],
+   "Holul e locul pe unde trec toți.",
+   "📌"
+  ],
+  [
+   "Ce culoare ai alege pentru termen, ca să iasă în evidență?",
+   "roșu",
+   [
+    "gri deschis, ca să nu se vadă prea tare",
+    "alb pe alb",
+    "negru pe negru"
+   ],
+   "Pe afiș, termenul era pe roșu.",
+   "🟥"
+  ],
+  [
+   "Ce înseamnă că desenul „atrage privirea”?",
+   "te face să te uiți la afiș",
+   [
+    "te face să pleci de lângă afiș",
+    "ascunde titlul",
+    "te sperie"
+   ],
+   "Desenul e un magnet pentru ochi.",
+   "🧲"
+  ],
+  [
+   "Ce poate anunța un afiș al unui proiect?",
+   "începutul unei strângeri de cărți pentru bibliotecă",
+   [
+    "rezultatele finale ale proiectului, cu cifre",
+    "o temă de casă",
+    "o scrisoare"
+   ],
+   "Afișul anunță ce urmează.",
+   "📦"
+  ],
+  [
+   "Ce titlu ai da unui afiș pentru tombola de Paști?",
+   "Tombola de Paști",
+   [
+    "Ouă roșii vopsite de bunica, cu ceapă",
+    "Biletul 5",
+    "Premiul cel mare"
+   ],
+   "Titlul anunță evenimentul.",
+   "🐣"
+  ],
+  [
+   "Ce afli din „Pot participa: toți elevii școlii”?",
+   "că orice elev al școlii poate concura",
+   [
+    "că doar profesorii pot participa la cros",
+    "că e interzis să participi",
+    "că nu e loc"
+   ],
+   "Rândul arată cine poate participa.",
+   "👟"
+  ],
+  [
+   "Ce nu ar trebui să lipsească niciodată de pe un afiș?",
+   "titlul, data și locul",
+   [
+    "numele bunicilor organizatorilor",
+    "o poezie lungă",
+    "prețul hârtiei"
+   ],
+   "Fără ele, afișul nu informează.",
+   "✔️"
+  ],
+  [
+   "Ce informație e pusă cel mai mic pe afișul de desene?",
+   "organizatorul",
+   [
+    "titlul concursului, scris cu majuscule mari",
+    "sloganul",
+    "desenul"
+   ],
+   "Organizatorul e jos, mai mic.",
+   "⬇️"
+  ],
+  [
+   "Care slogan îndeamnă la un concurs de dans?",
+   "Dansează cu noi!",
+   [
+    "Sala de festivități, etajul 1, lângă bibliotecă",
+    "Concursul de dans",
+    "Ora 12"
+   ],
+   "Sloganul îndeamnă.",
+   "💃"
+  ],
+  [
+   "Unde se predă desenul, după afiș?",
+   "la doamna învățătoare",
+   [
+    "la cutia poștală de la intrarea în bloc, lângă ușă",
+    "la magazin",
+    "la poștă"
+   ],
+   "„Predați desenul doamnei învățătoare.”",
+   "✏️"
+  ],
+  [
+   "Cine e organizatorul crosului, dacă îl face școala?",
+   "școala",
+   [
+    "un copil anume, cu adresa și telefonul lui scrise",
+    "un magazin",
+    "nimeni"
+   ],
+   "Organizatorul e școala sau clasa.",
+   "🏫"
+  ],
+  [
+   "Ce afli din „Premii: medalii și diplome”?",
+   "ce poți câștiga",
+   [
+    "până când trebuie să te înscrii la cros",
+    "unde e crosul",
+    "cine participă"
+   ],
+   "Premiile te atrag.",
+   "🥇"
+  ],
+  [
+   "Ce cuvânt de pe afiș arată data limită?",
+   "Termen",
+   [
+    "Organizator, scris mic, jos de tot",
+    "Premii",
+    "Slogan"
+   ],
+   "Termenul e data limită.",
+   "⏳"
+  ],
+  [
+   "Ce face Matei după ce citește afișul concursului de ghicitori?",
+   "își pregătește o ghicitoare",
+   [
+    "rupe afișul de pe perete și îl ia acasă",
+    "se supără",
+    "uită de concurs"
+   ],
+   "Afișul l-a convins să participe.",
+   "🧩"
+  ],
+  [
+   "Ce poate face un afiș bun pentru un concurs?",
+   "să convingă mulți copii să participe",
+   [
+    "să-i sperie pe copii ca să nu mai vină la școală",
+    "să ascundă data",
+    "să pună note"
+   ],
+   "Afișul atrage participanți.",
+   "📣"
+  ],
+  [
+   "Ce scrii pe afiș: „Premii: cărți” sau „Câștigătorii vor primi, din partea noastră, niște cărți foarte frumoase”?",
+   "Premii: cărți",
+   [
+    "Câștigătorii vor primi, din partea noastră, niște cărți foarte frumoase",
+    "amândouă",
+    "niciuna"
+   ],
+   "Rânduri scurte.",
+   "✏️"
+  ],
+  [
+   "Care e diferența dintre titlu și slogan?",
+   "titlul spune ce e, sloganul te îndeamnă",
+   [
+    "titlul te îndeamnă să participi, sloganul spune unde e concursul",
+    "sunt la fel",
+    "sloganul e mai mare"
+   ],
+   "Fiecare are rolul lui.",
+   "⚖️"
+  ],
+  [
+   "Ce informație ar trebui scrisă pe afișul de desene la „Ce faci”?",
+   "Predați desenul doamnei învățătoare",
+   [
+    "Expoziția are loc pe 30 mai, în holul școlii",
+    "Premii: diplome",
+    "Organizator"
+   ],
+   "Arată ce ai de făcut.",
+   "🎨"
+  ],
+  [
+   "Cine citește afișul lipit în holul școlii?",
+   "oricine trece pe acolo",
+   [
+    "doar învățătoarea clasei a III-a A, seara",
+    "doar directorul",
+    "nimeni"
+   ],
+   "De aceea nu punem date personale.",
+   "👀"
+  ],
+  [
+   "Ce face titlul scris cel mai mare?",
+   "arată imediat despre ce e vorba",
+   [
+    "ascunde premiile și termenul de cititori, ca să nu le vadă",
+    "umple foaia",
+    "nu face nimic"
+   ],
+   "Titlul se vede primul.",
+   "🔠"
+  ],
+  [
+   "Afișul pentru cros are titlu, slogan, cine participă, loc și premii. Ce lipsește ca să fie complet?",
+   "data și ora",
+   [
+    "un poem despre toamnă, cu rimă împerecheată",
+    "telefonul organizatorului",
+    "numele câștigătorului"
+   ],
+   "Trebuie să știm când.",
+   "📅"
+  ]
+ ],
+ "greu": [
+  [
+   "Ce greșeală are afișul: „Concurs de desene – Organizator: clasa a III-a A” (scris cel mai mare) și jos, mic: „Termen: 20 mai”?",
+   "organizatorul e prea mare, iar titlul prea mic",
+   [
+    "nu are nicio greșeală, e un afiș perfect și bine organizat",
+    "are prea multe desene",
+    "termenul e prea mare"
+   ],
+   "Cel mai important se scrie cel mai mare.",
+   "🔍"
+  ],
+  [
+   "Ai un afiș cu toate rândurile la fel de mari și de colorate. Ce schimbi?",
+   "fac titlul mai mare și restul mai mic",
+   [
+    "colorez și fundalul cu toate culorile",
+    "adaug și mai mult text lung",
+    "nu schimb nimic"
+   ],
+   "Trebuie să iasă în evidență titlul.",
+   "✏️"
+  ],
+  [
+   "Ce plan e complet pentru un afiș de concurs?",
+   "titlu, slogan, cine participă, ce faci și până când, premii, organizator",
+   [
+    "titlu, poezie, adresa organizatorului, numărul de telefon al unui elev, desen",
+    "doar titlul și desenul",
+    "doar premiile"
+   ],
+   "Planul din lecție.",
+   "📋"
+  ],
+  [
+   "Ce informație ar fi greșit pusă pe un afiș de concurs?",
+   "Ana Popescu, strada Florilor nr. 3, tel. 0722...",
+   [
+    "Pot participa: elevii claselor I–IV, din toată școala noastră",
+    "Termen: 20 mai",
+    "Premii: cărți"
+   ],
+   "Fără date personale.",
+   "🚫"
+  ],
+  [
+   "Termenul e „până pe 20 mai”. Ioana predă desenul pe 22 mai. Ce se întâmplă?",
+   "desenul nu mai intră în concurs",
+   [
+    "Ioana primește automat primul premiu",
+    "desenul intră oricum",
+    "concursul se amână pentru ea"
+   ],
+   "După termen nu se mai primesc desene.",
+   "⏰"
+  ],
+  [
+   "Termenul e „până pe 20 mai”, expoziția e pe 30 mai. Ce se întâmplă între ele?",
+   "juriul alege câștigătorii și se pregătește expoziția",
+   [
+    "elevii mai pot preda desene până pe 30 mai, fără nicio problemă",
+    "nu se întâmplă nimic",
+    "se anulează concursul"
+   ],
+   "Timp pentru jurizare și pregătire.",
+   "🧑‍⚖️"
+  ],
+  [
+   "Care slogan e cel mai bun pentru un concurs de reciclare?",
+   "Reciclează azi, pentru un mâine verde!",
+   [
+    "Concursul de reciclare al clasei a III-a A, din sala 5",
+    "Hârtie",
+    "1 martie"
+   ],
+   "Scurt și îndemnător.",
+   "♻️"
+  ],
+  [
+   "Ce afiș respectă regula „ce e important e mare”?",
+   "titlul mare sus, informațiile medii, organizatorul mic jos",
+   [
+    "organizatorul mare sus, titlul mic jos, la colț, iar desenul în mijloc",
+    "totul la fel de mare",
+    "totul mic"
+   ],
+   "Ordinea importanței.",
+   "🔝"
+  ],
+  [
+   "Ce te face să alegi să participi la un concurs, citind afișul?",
+   "sloganul și premiile",
+   [
+    "culoarea foii și grosimea ei",
+    "numele organizatorului mic",
+    "locul unde e lipit afișul"
+   ],
+   "Ele te îndeamnă și te atrag.",
+   "🤩"
+  ],
+  [
+   "De ce afișul pentru cros nu era complet?",
+   "nu spunea data și ora",
+   [
+    "nu avea titlu și slogan",
+    "nu avea desen",
+    "nu spunea premiile"
+   ],
+   "Lipsea „Când?”.",
+   "📅"
+  ],
+  [
+   "Ce ai adăuga pe afișul pentru cros?",
+   "Când: sâmbătă, 5 octombrie, ora 10",
+   [
+    "Ce frumoasă e toamna în parc, cu frunze galbene",
+    "Telefonul unui copil",
+    "O poezie"
+   ],
+   "Data și ora.",
+   "⏰"
+  ],
+  [
+   "Ce afiș ar fi potrivit pentru „Ziua Pământului”?",
+   "Ziua Pământului – Plantează un copac! – 22 aprilie, curtea școlii",
+   [
+    "Pământul este a treia planetă de la Soare și are un singur satelit",
+    "Pământ",
+    "Copac, copac"
+   ],
+   "Titlu, slogan, dată, loc.",
+   "🌍"
+  ],
+  [
+   "Un afiș are titlul mic, fără slogan, și un text lung. Ce fel de anunț seamănă?",
+   "mai mult cu un anunț lung decât cu un afiș",
+   [
+    "cu un afiș foarte bun și atrăgător",
+    "cu o poezie",
+    "cu un fluturaș cu rezultate"
+   ],
+   "Afișul are titlu mare și rânduri scurte.",
+   "📄"
+  ],
+  [
+   "Care e scopul afișului de concurs?",
+   "să convingă cât mai mulți să participe",
+   [
+    "să povestească o întâmplare din vacanță",
+    "să dea notele",
+    "să descrie un animal"
+   ],
+   "Afișul atrage participanți.",
+   "📣"
+  ],
+  [
+   "Ce informație NU e nevoie să apară pe afișul unei serbări?",
+   "numele tuturor copiilor din clasă",
+   [
+    "data și ora serbării, scrise clar și colorat",
+    "locul serbării",
+    "titlul"
+   ],
+   "Ar ocupa prea mult și nu e necesar.",
+   "❌"
+  ],
+  [
+   "Ce ai scrie la „Ce faci” pe afișul unui concurs de povești?",
+   "Scrie o poveste de o pagină și pune-o în cutia de la bibliotecă",
+   [
+    "Poveștile sunt minunate și ne plac tuturor, mai ales cele cu zâne",
+    "Concursul",
+    "Biblioteca școlii"
+   ],
+   "Arată ce trebuie făcut.",
+   "✍️"
+  ],
+  [
+   "Ce desen NU ar fi potrivit pe afișul concursului de desene?",
+   "o minge de fotbal",
+   [
+    "o pensulă",
+    "o paletă cu culori",
+    "un creion colorat"
+   ],
+   "Desenul trebuie să arate tema.",
+   "⚽"
+  ],
+  [
+   "Care pereche e potrivită: titlu și slogan?",
+   "Concursul de lectură – Citește și câștigă!",
+   [
+    "Concursul de lectură – Aleargă pentru sănătate!",
+    "Crosul toamnei – Desenează orașul!",
+    "Serbarea – Citește!"
+   ],
+   "Sloganul se potrivește cu titlul.",
+   "📚"
+  ],
+  [
+   "Ce schimbi ca afișul să fie bun pentru cei care trec grăbiți?",
+   "scurtez rândurile și măresc titlul",
+   [
+    "adaug mai mult text, scris mărunt, cu detalii",
+    "scot titlul",
+    "scot desenul"
+   ],
+   "Afișul se citește din mers.",
+   "🏃"
+  ],
+  [
+   "Afișul spune „Pot participa: elevii claselor III–IV”. Poate participa un elev din clasa I?",
+   "nu",
+   [
+    "da, oricine e elev poate participa",
+    "da, dacă vrea",
+    "nu se poate ști"
+   ],
+   "Clasa I nu e între III și IV.",
+   "❌"
+  ],
+  [
+   "Afișul spune „Pot participa: elevii claselor III–IV”. Câte clase de vârstă pot participa?",
+   "două",
+   [
+    "patru, de la I la IV",
+    "una",
+    "trei"
+   ],
+   "Clasa a III-a și clasa a IV-a.",
+   "2️⃣"
+  ],
+  [
+   "De ce scriem „Organizator: clasa a III-a A”, nu numele unui copil?",
+   "e mai sigur și arată că e un proiect al clasei",
+   [
+    "numele copiilor sunt prea lungi și urâte",
+    "e interzis să existe organizator",
+    "din greșeală"
+   ],
+   "Siguranța și lucrul în echipă.",
+   "🔒"
+  ],
+  [
+   "Un afiș are toate informațiile, dar nu are desen și culori. Ce lipsește?",
+   "ceva care să atragă privirea",
+   [
+    "titlul și termenul concursului",
+    "organizatorul",
+    "sloganul"
+   ],
+   "Desenul și culorile atrag privirea.",
+   "🎨"
+  ],
+  [
+   "Ce informație e mai importantă pentru un participant: premiul sau culoarea afișului?",
+   "premiul",
+   [
+    "culoarea afișului, care trebuie să fie roșie",
+    "amândouă la fel",
+    "niciuna"
+   ],
+   "Premiul îl interesează.",
+   "🏆"
+  ],
+  [
+   "Care afiș e scris corect, fără greșeli de informare?",
+   "Concurs de desene – Termen: 20 mai – Expoziția: 30 mai",
+   [
+    "Concurs de desene – Termen: 30 mai – Expoziția: 20 mai",
+    "Concurs – fără dată",
+    "Expoziția: ieri"
+   ],
+   "Termenul e înaintea expoziției.",
+   "✔️"
+  ],
+  [
+   "De ce expoziția se face după termen, nu înainte?",
+   "trebuie strânse întâi toate desenele",
+   [
+    "ca să nu vină nimeni la expoziție",
+    "din întâmplare",
+    "ca să fie vară"
+   ],
+   "Expunem desenele după ce le-am strâns.",
+   "🖼️"
+  ],
+  [
+   "Ce informație ar trebui pusă pe afișul unei tombole?",
+   "data, locul și ce poți câștiga",
+   [
+    "cine a câștigat tombola de anul trecut și adresa lui",
+    "un text lung",
+    "nimic"
+   ],
+   "Ca la orice afiș.",
+   "🎟️"
+  ],
+  [
+   "Adevărat sau fals? Afișul și anunțul lung pot anunța același concurs, dar afișul se citește mai repede.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Afișul are rânduri scurte și titlu mare.",
+   "✅"
+  ],
+  [
+   "Adevărat sau fals? Dacă afișul nu are termen, toată lumea știe oricum până când să participe.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Termenul trebuie scris.",
+   "❌"
+  ],
+  [
+   "Adevărat sau fals? Desenul de pe afiș trebuie să aibă legătură cu tema.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Desenul arată despre ce e vorba.",
+   "✅"
+  ],
+  [
+   "Adevărat sau fals? Pe afiș putem scrie adresa copilului care organizează, ca să-l găsească toți.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Fără date personale.",
+   "❌"
+  ],
+  [
+   "Ce întrebări trebuie să aibă răspuns pe un afiș de concurs?",
+   "Ce? Cine? Ce faci? Până când? Ce câștigi? Cine organizează?",
+   [
+    "Cine a desenat afișul? Ce culoare are foaia pe care e scris?",
+    "Câte litere are titlul?",
+    "Unde locuiește organizatorul?"
+   ],
+   "Planul afișului răspunde la ele.",
+   "❓"
+  ],
+  [
+   "Care e cel mai bun loc pentru sloganul „Desenează orașul visurilor tale!”?",
+   "chiar sub titlu",
+   [
+    "jos de tot, sub organizator, mic",
+    "pe spatele afișului",
+    "nicăieri"
+   ],
+   "Sloganul urmează titlului.",
+   "⬇️"
+  ],
+  [
+   "Ce face un afiș bun ca să nu fie „încărcat”?",
+   "are spațiu liber între rânduri și puține culori bine alese",
+   [
+    "are text peste tot și toate culorile curcubeului, ca să fie vesel",
+    "are desene peste text",
+    "nu are titlu"
+   ],
+   "Spațiul liber ajută ochiul.",
+   "🧘"
+  ],
+  [
+   "Ce informație ai pune în roșu pe afișul de cros?",
+   "data crosului",
+   [
+    "numele organizatorului, foarte mic",
+    "sloganul în gri",
+    "nimic"
+   ],
+   "Data trebuie să iasă în evidență.",
+   "🟥"
+  ],
+  [
+   "Ce lipsește din „CONCURS DE DESENE – Până pe 20 mai – Premii: cărți”, al doilea anunț din lecție?",
+   "cine poate participa și cine organizează",
+   [
+    "titlul mare, scris colorat",
+    "termenul",
+    "premiile"
+   ],
+   "Mai trebuie completat.",
+   "❓"
+  ],
+  [
+   "Ce ar trebui să facă un elev care vrea să participe la concursul de desene?",
+   "să deseneze orașul visurilor și să predea desenul până pe 20 mai",
+   [
+    "să vină la expoziție pe 30 mai fără desen, doar ca să privească",
+    "să sune la organizator",
+    "să cumpere un bilet"
+   ],
+   "Afișul spune tot.",
+   "🎨"
+  ],
+  [
+   "Afișul spune „Premii: diplome și cărți”. Ce greșeală face Dan care spune că se câștigă o bicicletă?",
+   "n-a citit atent premiile",
+   [
+    "afișul e greșit scris",
+    "Dan are dreptate",
+    "premiile nu contează"
+   ],
+   "Pe afiș scrie diplome și cărți.",
+   "📚"
+  ],
+  [
+   "Ce titlu e mai bun pentru un afiș: „Concursul de desene” sau „Vă anunțăm că va avea loc un concurs de desene”?",
+   "Concursul de desene",
+   [
+    "Vă anunțăm că va avea loc un concurs de desene",
+    "amândouă la fel",
+    "niciunul"
+   ],
+   "Titlul e scurt.",
+   "🔠"
+  ],
+  [
+   "Ce slogan se potrivește unui concurs de matematică?",
+   "Socotește și câștigă!",
+   [
+    "Concursul de matematică al clasei a IV-a",
+    "Sala 3, ora 10",
+    "Premii: diplome"
+   ],
+   "Sloganul îndeamnă.",
+   "➕"
+  ],
+  [
+   "Ce ai scrie pentru „Pot participa” la un concurs doar pentru clasele a III-a?",
+   "elevii claselor a III-a",
+   [
+    "toți elevii școlii, de la clasa I la a IV-a",
+    "părinții",
+    "nimeni"
+   ],
+   "Spunem exact cine poate participa.",
+   "🙋"
+  ],
+  [
+   "Ce urmare are un afiș fără loc și dată pentru o serbare?",
+   "invitații nu știu când și unde să vină",
+   [
+    "serbarea devine mai frumoasă",
+    "vin mai mulți invitați",
+    "nu contează deloc"
+   ],
+   "Informațiile lipsă încurcă.",
+   "🤷"
+  ],
+  [
+   "Ce afiș e mai potrivit pentru copiii mici, care nu citesc încă bine?",
+   "unul cu desene clare și puține cuvinte mari",
+   [
+    "unul cu text lung, fără desene, scris cu litere foarte mici și înghesuite",
+    "unul alb",
+    "unul fără titlu"
+   ],
+   "Desenele îi ajută.",
+   "🧒"
+  ],
+  [
+   "Afișul spune „Termen: 20 mai”. Azi e 15 mai. Câte zile mai ai ca să predai desenul?",
+   "5",
+   [
+    "15, adică data de azi",
+    "20",
+    "35"
+   ],
+   "20 − 15 = 5.",
+   "🔢"
+  ],
+  [
+   "Afișul spune „Expoziția: 30 mai”. Azi e 22 mai. Peste câte zile e expoziția?",
+   "8",
+   [
+    "22, cât arată data de azi",
+    "30",
+    "52"
+   ],
+   "30 − 22 = 8.",
+   "🔢"
+  ],
+  [
+   "Ce ai schimba în sloganul „Concurs.” ca să fie un slogan bun?",
+   "l-aș face să îndemne: „Participă și câștigă!”",
+   [
+    "l-aș scrie mai mic, într-un colț, ca să nu se vadă",
+    "l-aș scoate",
+    "l-aș lăsa așa"
+   ],
+   "Sloganul trebuie să îndemne.",
+   "✏️"
+  ],
+  [
+   "De ce nu are rost un afiș pentru o serbare care a avut loc ieri?",
+   "afișul anunță ce urmează, iar serbarea a trecut",
+   [
+    "serbările nu au nevoie niciodată de afișe, nici înainte, nici după",
+    "afișul ar fi prea mare",
+    "lipsește sloganul"
+   ],
+   "Afișul anunță ce urmează.",
+   "⏮️"
+  ],
+  [
+   "Care informații sunt pe afișul de desene, dar nu pe cel de cros?",
+   "termenul și expoziția",
+   [
+    "titlul mare și sloganul care te îndeamnă să participi",
+    "premiile",
+    "cine participă"
+   ],
+   "Afișul de cros nu avea termen și expoziție.",
+   "🔎"
+  ],
+  [
+   "Ce ai pune pe afiș ca să știe toți că e un concurs al școlii, nu al unui copil?",
+   "Organizator: Școala Gimnazială nr. 1",
+   [
+    "numele, adresa și telefonul unui elev din clasa a III-a",
+    "nimic",
+    "o poezie"
+   ],
+   "Organizatorul e școala.",
+   "🏫"
+  ],
+  [
+   "De ce e bine ca termenul să fie scris pe un fond colorat?",
+   "ca să nu-l scape nimeni din vedere",
+   [
+    "ca afișul să fie mai greu de citit de departe",
+    "ca să ascundă data",
+    "din întâmplare"
+   ],
+   "Termenul e important.",
+   "🟥"
+  ],
+  [
+   "Ce slogan se potrivește pentru „Crosul toamnei”?",
+   "Aleargă pentru sănătate!",
+   [
+    "Citește și câștigă o carte frumoasă!",
+    "Desenează orașul!",
+    "Cântă cu noi!"
+   ],
+   "Sloganul se potrivește cu tema.",
+   "🏃"
+  ],
+  [
+   "Ce desen ai pune pe un afiș pentru concursul de ghicitori?",
+   "un semn de întrebare mare",
+   [
+    "o minge de fotbal și o poartă de pe terenul de sport",
+    "un pește",
+    "o mașină"
+   ],
+   "Desenul arată tema.",
+   "❓"
+  ],
+  [
+   "Care e greșeala din afișul „CONCURS DE CÂNTECE – Termen: 32 aprilie”?",
+   "data nu există",
+   [
+    "titlul e scris prea mare și cu majuscule",
+    "lipsește un desen cu pian",
+    "nicio greșeală"
+   ],
+   "Aprilie are 30 de zile.",
+   "📅"
+  ],
+  [
+   "Ce i-ai spune unui coleg care scrie pe afiș tot regulamentul concursului?",
+   "să scrie doar informațiile importante, pe scurt",
+   [
+    "să scrie și mai mult, cu litere mai mici, ca să încapă tot regulamentul",
+    "să nu pună titlu",
+    "să scoată desenul"
+   ],
+   "Afișul e scurt și clar.",
+   "💬"
+  ],
+  [
+   "Ce urmare are un afiș bine făcut?",
+   "mulți copii află de concurs și participă",
+   [
+    "nu îl observă nimeni din cei care trec pe hol",
+    "copiii se încurcă",
+    "concursul se anulează"
+   ],
+   "Asta e scopul lui.",
+   "🎉"
+  ],
+  [
+   "Ce afiș respectă siguranța copiilor?",
+   "„Organizator: clasa a III-a A”",
+   [
+    "„Organizator: Ana, str. Florilor 3, tel. 0722 111 222”",
+    "„Sunați-o pe Ana acasă”",
+    "„Ana locuiește la blocul 5”"
+   ],
+   "Fără date personale.",
+   "🔒"
+  ]
+ ]
+}

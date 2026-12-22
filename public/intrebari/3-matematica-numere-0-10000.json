@@ -1,0 +1,1855 @@
+{
+ "id": "3-matematica-numere-0-10000",
+ "titlu": "Numerele de la 1 000 la 10 000: formare, citire, scriere",
+ "clasa": 3,
+ "materie": "matematica",
+ "usor": [
+  [
+   "Câte sute fac o mie?",
+   "10",
+   [
+    "100",
+    "1000",
+    "5"
+   ],
+   "Zece sute fac o mie.",
+   "💯"
+  ],
+  [
+   "Cum scriem cu cifre o mie?",
+   "1000",
+   [
+    "100",
+    "10000",
+    "1001"
+   ],
+   "O mie: 1 urmat de trei zerouri.",
+   "🔢"
+  ],
+  [
+   "Câte cifre are numărul 10 000?",
+   "5",
+   [
+    "4",
+    "6",
+    "3"
+   ],
+   "10 000 are cinci cifre: 1 și patru zerouri.",
+   "🔢"
+  ],
+  [
+   "Ce număr urmează după 9999?",
+   "10 000",
+   [
+    "9000",
+    "1000",
+    "9998"
+   ],
+   "9999 + 1 = 10 000.",
+   "🎉"
+  ],
+  [
+   "Câte zerouri are numărul o mie scris cu cifre?",
+   "3",
+   [
+    "2",
+    "4",
+    "1"
+   ],
+   "1000: trei zerouri.",
+   "0️⃣"
+  ],
+  [
+   "Ce număr vine după 9000, numărând din mie în mie?",
+   "10 000",
+   [
+    "9100",
+    "9001",
+    "9010"
+   ],
+   "9000 + 1000 = 10 000.",
+   "🔢"
+  ],
+  [
+   "Care număr are patru cifre?",
+   "3507",
+   [
+    "357",
+    "10000",
+    "375"
+   ],
+   "3507 are patru cifre: 3, 5, 0, 7.",
+   "🔢"
+  ],
+  [
+   "Care număr are patru cifre?",
+   "1060",
+   [
+    "106",
+    "160",
+    "10600"
+   ],
+   "1060 are patru cifre.",
+   "🔢"
+  ],
+  [
+   "Cum se citește 10 000?",
+   "zece mii",
+   [
+    "o mie",
+    "o sută de mii",
+    "zece sute"
+   ],
+   "10 000 se citește „zece mii”.",
+   "🗣️"
+  ],
+  [
+   "Câte mii are numărul 6000?",
+   "6",
+   [
+    "60",
+    "600",
+    "3"
+   ],
+   "6000 = șase mii.",
+   "🔢"
+  ],
+  [
+   "Scrie cu cifre: o mie",
+   "1000",
+   [
+    "1",
+    "1001",
+    "999"
+   ],
+   "O mie are trei zerouri: 1000.",
+   "🔢"
+  ],
+  [
+   "Scrie cu cifre: patru mii opt sute",
+   "4800",
+   [
+    "4008",
+    "4080",
+    "480"
+   ],
+   "Citim miile, apoi restul; zero ține locul gol.",
+   "🔢"
+  ],
+  [
+   "Cum se citește numărul 6000?",
+   "șase mii",
+   [
+    "șase sute",
+    "șaizeci",
+    "șapte mii"
+   ],
+   "Miile întregi se scriu cu trei zerouri.",
+   "🗣️"
+  ],
+  [
+   "Cum se citește numărul 5700?",
+   "cinci mii șapte sute",
+   [
+    "cinci mii șapte",
+    "cinci mii șaptezeci",
+    "cinci sute șaptezeci"
+   ],
+   "5700 are 5 mii; apoi citim restul.",
+   "🗣️"
+  ],
+  [
+   "Numărăm din mie în mie. Ce număr urmează după 6000?",
+   "7000",
+   [
+    "6100",
+    "6001",
+    "6010"
+   ],
+   "Din mie în mie: adăugăm o mie.",
+   "🔢"
+  ],
+  [
+   "Numărăm înapoi din mie în mie. Ce număr vine înainte de 2000?",
+   "1000",
+   [
+    "1900",
+    "1999",
+    "3000"
+   ],
+   "Înapoi din mie în mie: scădem o mie.",
+   "🔢"
+  ],
+  [
+   "Câte cifre are numărul 4172?",
+   "4",
+   [
+    "3",
+    "5",
+    "2"
+   ],
+   "Numerele de la 1000 la 9999 au patru cifre.",
+   "🔢"
+  ],
+  [
+   "Ce număr urmează după 9599?",
+   "9600",
+   [
+    "9609",
+    "9598",
+    "9601"
+   ],
+   "Următorul număr este cu 1 mai mare.",
+   "➡️"
+  ],
+  [
+   "2 mii și 3 sute formează numărul…",
+   "2300",
+   [
+    "2030",
+    "230",
+    "2003"
+   ],
+   "2 mii = 2000, 3 sute = 300.",
+   "🧱"
+  ],
+  [
+   "8000 + 700 = ?",
+   "8700",
+   [
+    "8070",
+    "1500",
+    "8007"
+   ],
+   "Miile rămân, iar sutele se pun pe locul lor.",
+   "➕"
+  ],
+  [
+   "Prima cifră din stânga a numărului 6406 arată…",
+   "miile",
+   [
+    "sutele",
+    "zecile",
+    "unitățile"
+   ],
+   "La un număr de patru cifre, prima cifră arată miile.",
+   "👈"
+  ],
+  [
+   "Scrie cu cifre: nouă mii",
+   "9000",
+   [
+    "900",
+    "9001",
+    "8999"
+   ],
+   "O mie are trei zerouri: 1000.",
+   "🔢"
+  ],
+  [
+   "Scrie cu cifre: opt mii cinci sute",
+   "8500",
+   [
+    "8050",
+    "8005",
+    "805"
+   ],
+   "Citim miile, apoi restul; zero ține locul gol.",
+   "🔢"
+  ],
+  [
+   "Cum se citește numărul 8000?",
+   "opt mii",
+   [
+    "opt sute",
+    "optzeci",
+    "nouă mii"
+   ],
+   "Miile întregi se scriu cu trei zerouri.",
+   "🗣️"
+  ],
+  [
+   "Cum se citește numărul 3500?",
+   "trei mii cinci sute",
+   [
+    "trei mii cinci",
+    "trei mii cincizeci",
+    "treizeci și cinci"
+   ],
+   "3500 are 3 mii; apoi citim restul.",
+   "🗣️"
+  ],
+  [
+   "Numărăm din mie în mie. Ce număr urmează după 5000?",
+   "6000",
+   [
+    "5100",
+    "5001",
+    "5010"
+   ],
+   "Din mie în mie: adăugăm o mie.",
+   "🔢"
+  ],
+  [
+   "Numărăm înapoi din mie în mie. Ce număr vine înainte de 5000?",
+   "4000",
+   [
+    "4900",
+    "4999",
+    "6000"
+   ],
+   "Înapoi din mie în mie: scădem o mie.",
+   "🔢"
+  ],
+  [
+   "Câte cifre are numărul 8591?",
+   "4",
+   [
+    "3",
+    "5",
+    "2"
+   ],
+   "Numerele de la 1000 la 9999 au patru cifre.",
+   "🔢"
+  ],
+  [
+   "Ce număr urmează după 1099?",
+   "1100",
+   [
+    "1109",
+    "1098",
+    "1101"
+   ],
+   "Următorul număr este cu 1 mai mare.",
+   "➡️"
+  ],
+  [
+   "8 mii și 8 sute formează numărul…",
+   "8800",
+   [
+    "8080",
+    "880",
+    "8008"
+   ],
+   "8 mii = 8000, 8 sute = 800.",
+   "🧱"
+  ],
+  [
+   "5000 + 100 = ?",
+   "5100",
+   [
+    "5010",
+    "600",
+    "6000"
+   ],
+   "Miile rămân, iar sutele se pun pe locul lor.",
+   "➕"
+  ],
+  [
+   "Prima cifră din stânga a numărului 8561 arată…",
+   "miile",
+   [
+    "sutele",
+    "zecile",
+    "unitățile"
+   ],
+   "La un număr de patru cifre, prima cifră arată miile.",
+   "👈"
+  ],
+  [
+   "Scrie cu cifre: opt mii opt sute",
+   "8800",
+   [
+    "8080",
+    "8008",
+    "88"
+   ],
+   "Citim miile, apoi restul; zero ține locul gol.",
+   "🔢"
+  ],
+  [
+   "Cum se citește numărul 5000?",
+   "cinci mii",
+   [
+    "cinci sute",
+    "cincizeci",
+    "șase mii"
+   ],
+   "Miile întregi se scriu cu trei zerouri.",
+   "🗣️"
+  ],
+  [
+   "Numărăm din mie în mie. Ce număr urmează după 4000?",
+   "5000",
+   [
+    "4100",
+    "4001",
+    "4010"
+   ],
+   "Din mie în mie: adăugăm o mie.",
+   "🔢"
+  ],
+  [
+   "Numărăm înapoi din mie în mie. Ce număr vine înainte de 8000?",
+   "7000",
+   [
+    "7900",
+    "7999",
+    "9000"
+   ],
+   "Înapoi din mie în mie: scădem o mie.",
+   "🔢"
+  ],
+  [
+   "Câte cifre are numărul 8572?",
+   "4",
+   [
+    "3",
+    "5",
+    "2"
+   ],
+   "Numerele de la 1000 la 9999 au patru cifre.",
+   "🔢"
+  ],
+  [
+   "Ce număr urmează după 1599?",
+   "1600",
+   [
+    "1609",
+    "1598",
+    "1601"
+   ],
+   "Următorul număr este cu 1 mai mare.",
+   "➡️"
+  ],
+  [
+   "5 mii și 9 sute formează numărul…",
+   "5900",
+   [
+    "5090",
+    "590",
+    "5009"
+   ],
+   "5 mii = 5000, 9 sute = 900.",
+   "🧱"
+  ],
+  [
+   "7000 + 700 = ?",
+   "7700",
+   [
+    "7070",
+    "1400",
+    "7007"
+   ],
+   "Miile rămân, iar sutele se pun pe locul lor.",
+   "➕"
+  ],
+  [
+   "Prima cifră din stânga a numărului 1936 arată…",
+   "miile",
+   [
+    "sutele",
+    "zecile",
+    "unitățile"
+   ],
+   "La un număr de patru cifre, prima cifră arată miile.",
+   "👈"
+  ],
+  [
+   "Scrie cu cifre: șase mii",
+   "6000",
+   [
+    "6",
+    "6001",
+    "5999"
+   ],
+   "O mie are trei zerouri: 1000.",
+   "🔢"
+  ],
+  [
+   "Scrie cu cifre: cinci mii o sută",
+   "5100",
+   [
+    "5001",
+    "5010",
+    "510"
+   ],
+   "Citim miile, apoi restul; zero ține locul gol.",
+   "🔢"
+  ],
+  [
+   "Cum se citește numărul 2600?",
+   "două mii șase sute",
+   [
+    "două mii șaizeci",
+    "două mii șase",
+    "douăzeci și șase"
+   ],
+   "2600 are 2 mii; apoi citim restul.",
+   "🗣️"
+  ],
+  [
+   "Câte cifre are numărul 3685?",
+   "4",
+   [
+    "3",
+    "5",
+    "2"
+   ],
+   "Numerele de la 1000 la 9999 au patru cifre.",
+   "🔢"
+  ],
+  [
+   "Ce număr urmează după 2799?",
+   "2800",
+   [
+    "2809",
+    "2798",
+    "2801"
+   ],
+   "Următorul număr este cu 1 mai mare.",
+   "➡️"
+  ],
+  [
+   "5 mii și 1 sută formează numărul…",
+   "5100",
+   [
+    "5010",
+    "510",
+    "5001"
+   ],
+   "5 mii = 5000, 1 sute = 100.",
+   "🧱"
+  ],
+  [
+   "2000 + 800 = ?",
+   "2800",
+   [
+    "2080",
+    "1000",
+    "10000"
+   ],
+   "Miile rămân, iar sutele se pun pe locul lor.",
+   "➕"
+  ],
+  [
+   "Prima cifră din stânga a numărului 9483 arată…",
+   "miile",
+   [
+    "sutele",
+    "zecile",
+    "unitățile"
+   ],
+   "La un număr de patru cifre, prima cifră arată miile.",
+   "👈"
+  ],
+  [
+   "Scrie cu cifre: trei mii",
+   "3000",
+   [
+    "300",
+    "3001",
+    "2999"
+   ],
+   "O mie are trei zerouri: 1000.",
+   "🔢"
+  ],
+  [
+   "Scrie cu cifre: trei mii opt sute",
+   "3800",
+   [
+    "3080",
+    "3008",
+    "38"
+   ],
+   "Citim miile, apoi restul; zero ține locul gol.",
+   "🔢"
+  ],
+  [
+   "Cum se citește numărul 1000?",
+   "o mie",
+   [
+    "o sută",
+    "zece",
+    "două mii"
+   ],
+   "Miile întregi se scriu cu trei zerouri.",
+   "🗣️"
+  ],
+  [
+   "Cum se citește numărul 1200?",
+   "o mie două sute",
+   [
+    "o mie douăzeci",
+    "o mie doi",
+    "o sută doi"
+   ],
+   "1200 are 1 mii; apoi citim restul.",
+   "🗣️"
+  ],
+  [
+   "Numărăm din mie în mie. Ce număr urmează după 2000?",
+   "3000",
+   [
+    "2100",
+    "2001",
+    "2010"
+   ],
+   "Din mie în mie: adăugăm o mie.",
+   "🔢"
+  ],
+  [
+   "Câte cifre are numărul 7501?",
+   "4",
+   [
+    "3",
+    "5",
+    "2"
+   ],
+   "Numerele de la 1000 la 9999 au patru cifre.",
+   "🔢"
+  ],
+  [
+   "Ce număr urmează după 2399?",
+   "2400",
+   [
+    "2409",
+    "2398",
+    "2401"
+   ],
+   "Următorul număr este cu 1 mai mare.",
+   "➡️"
+  ]
+ ],
+ "normal": [
+  [
+   "Care este cel mai mic număr de patru cifre?",
+   "1000",
+   [
+    "1111",
+    "999",
+    "1001"
+   ],
+   "1000 este cel mai mic număr cu patru cifre.",
+   "🔢"
+  ],
+  [
+   "Care este cel mai mare număr de patru cifre?",
+   "9999",
+   [
+    "9000",
+    "10000",
+    "9990"
+   ],
+   "9999 este cel mai mare număr cu patru cifre.",
+   "🔢"
+  ],
+  [
+   "Care este cel mai mare număr de trei cifre?",
+   "999",
+   [
+    "1000",
+    "900",
+    "990"
+   ],
+   "După 999 vine 1000, care are patru cifre.",
+   "🔢"
+  ],
+  [
+   "Care dintre numere se citește „cinci mii opt”?",
+   "5008",
+   [
+    "5800",
+    "5080",
+    "508"
+   ],
+   "Cinci mii opt: 5, 0, 0, 8.",
+   "🗣️"
+  ],
+  [
+   "Care dintre numere se citește „cinci mii optzeci”?",
+   "5080",
+   [
+    "5008",
+    "5800",
+    "580"
+   ],
+   "Cinci mii optzeci: 5, 0, 8, 0.",
+   "🗣️"
+  ],
+  [
+   "Care dintre numere se citește „cinci mii opt sute”?",
+   "5800",
+   [
+    "5008",
+    "5080",
+    "580"
+   ],
+   "Cinci mii opt sute: 5, 8, 0, 0.",
+   "🗣️"
+  ],
+  [
+   "Ce număr urmează după 4999?",
+   "5000",
+   [
+    "4998",
+    "5999",
+    "4000"
+   ],
+   "4999 + 1 = 5000.",
+   "➡️"
+  ],
+  [
+   "Scrie cu cifre: trei mii cinci sute zece",
+   "3510",
+   [
+    "3051",
+    "3501",
+    "351"
+   ],
+   "Citim miile, apoi restul; zero ține locul gol.",
+   "🔢"
+  ],
+  [
+   "Cum se citește numărul 5014?",
+   "cinci mii paisprezece",
+   [
+    "cinci mii o sută patru",
+    "cinci mii o sută patruzeci",
+    "cinci sute paisprezece"
+   ],
+   "5014 are 5 mii; apoi citim restul.",
+   "🗣️"
+  ],
+  [
+   "Cum se citește numărul 6447?",
+   "șase mii patru sute patruzeci și șapte",
+   [
+    "șase mii patru sute patruzeci și opt",
+    "șase mii patru sute patruzeci și șase",
+    "șase mii patru sute patruzeci și nouă"
+   ],
+   "6447 are 6 mii; apoi citim restul.",
+   "🗣️"
+  ],
+  [
+   "Ce număr urmează după 3999?",
+   "4000",
+   [
+    "3998",
+    "4010",
+    "4009"
+   ],
+   "Adăugăm 1: 9 unități + 1 fac o zece nouă.",
+   "➡️"
+  ],
+  [
+   "Ce număr vine chiar înainte de 7000?",
+   "6999",
+   [
+    "6990",
+    "7001",
+    "6900"
+   ],
+   "Înainte de 7000 este 6999.",
+   "⬅️"
+  ],
+  [
+   "Ce număr are 6 mii, 0 sute, 6 zeci și 7 unități?",
+   "6067",
+   [
+    "6670",
+    "6607",
+    "667"
+   ],
+   "Zero stă pe locul sutelor.",
+   "🧱"
+  ],
+  [
+   "Ce număr are 1 mie și 2 unități?",
+   "1002",
+   [
+    "12",
+    "1020",
+    "1200"
+   ],
+   "Sutele și zecile lipsesc: punem zero.",
+   "🧱"
+  ],
+  [
+   "📚 Sunt nouă mii trei sute optzeci de pomi. Scrie numărul cu cifre.",
+   "9380",
+   [
+    "9038",
+    "9308",
+    "938"
+   ],
+   "Citim miile, sutele și zecile; unitățile sunt 0."
+  ],
+  [
+   "Ce număr este cu o mie mai mare decât 5100?",
+   "6100",
+   [
+    "5200",
+    "5110",
+    "5101"
+   ],
+   "Adăugăm o mie: crește cifra miilor.",
+   "⬆️"
+  ],
+  [
+   "Câte cifre de 0 are numărul 9035?",
+   "1",
+   [
+    "0",
+    "2",
+    "3"
+   ],
+   "Numărăm zerourile din scrierea cu cifre.",
+   "0️⃣"
+  ],
+  [
+   "Scrie cu cifre: două mii șapte sute optzeci",
+   "2780",
+   [
+    "2708",
+    "2078",
+    "278"
+   ],
+   "Citim miile, apoi restul; zero ține locul gol.",
+   "🔢"
+  ],
+  [
+   "Cum se citește numărul 9067?",
+   "nouă mii șaizeci și șapte",
+   [
+    "nouă mii șase sute șapte",
+    "nouă mii șase sute șaptezeci",
+    "nouă sute șaizeci și șapte"
+   ],
+   "9067 are 9 mii; apoi citim restul.",
+   "🗣️"
+  ],
+  [
+   "Cum se citește numărul 9828?",
+   "nouă mii opt sute douăzeci și opt",
+   [
+    "nouă mii opt sute douăzeci și nouă",
+    "nouă mii opt sute douăzeci și șapte",
+    "nouă mii opt sute treizeci"
+   ],
+   "9828 are 9 mii; apoi citim restul.",
+   "🗣️"
+  ],
+  [
+   "Ce număr vine chiar înainte de 3000?",
+   "2999",
+   [
+    "2990",
+    "3001",
+    "2900"
+   ],
+   "Înainte de 3000 este 2999.",
+   "⬅️"
+  ],
+  [
+   "Ce număr are 3 mii, 0 sute, 3 zeci și 4 unități?",
+   "3034",
+   [
+    "3304",
+    "3340",
+    "334"
+   ],
+   "Zero stă pe locul sutelor.",
+   "🧱"
+  ],
+  [
+   "Ce număr are 2 mii și 9 unități?",
+   "2009",
+   [
+    "29",
+    "2090",
+    "2900"
+   ],
+   "Sutele și zecile lipsesc: punem zero.",
+   "🧱"
+  ],
+  [
+   "📚 Sunt șase mii nouă sute treizeci de cărți. Scrie numărul cu cifre.",
+   "6930",
+   [
+    "6903",
+    "6093",
+    "693"
+   ],
+   "Citim miile, sutele și zecile; unitățile sunt 0."
+  ],
+  [
+   "Ce număr este cu o mie mai mare decât 1800?",
+   "2800",
+   [
+    "1900",
+    "1810",
+    "1801"
+   ],
+   "Adăugăm o mie: crește cifra miilor.",
+   "⬆️"
+  ],
+  [
+   "Câte cifre de 0 are numărul 5057?",
+   "1",
+   [
+    "0",
+    "2",
+    "3"
+   ],
+   "Numărăm zerourile din scrierea cu cifre.",
+   "0️⃣"
+  ],
+  [
+   "Scrie cu cifre: opt mii opt sute cincizeci",
+   "8850",
+   [
+    "8085",
+    "8805",
+    "885"
+   ],
+   "Citim miile, apoi restul; zero ține locul gol.",
+   "🔢"
+  ],
+  [
+   "Cum se citește numărul 9025?",
+   "nouă mii douăzeci și cinci",
+   [
+    "nouă mii două sute cincizeci",
+    "nouă mii două sute cinci",
+    "nouă sute douăzeci și cinci"
+   ],
+   "9025 are 9 mii; apoi citim restul.",
+   "🗣️"
+  ],
+  [
+   "Cum se citește numărul 7508?",
+   "șapte mii cinci sute opt",
+   [
+    "șapte mii cincizeci și opt",
+    "șapte mii cinci sute optzeci",
+    "șapte sute cincizeci și opt"
+   ],
+   "7508 are 7 mii; apoi citim restul.",
+   "🗣️"
+  ],
+  [
+   "Ce număr urmează după 2599?",
+   "2600",
+   [
+    "2598",
+    "2610",
+    "2609"
+   ],
+   "Adăugăm 1: 9 unități + 1 fac o zece nouă.",
+   "➡️"
+  ],
+  [
+   "Ce număr vine chiar înainte de 4000?",
+   "3999",
+   [
+    "3990",
+    "4001",
+    "3900"
+   ],
+   "Înainte de 4000 este 3999.",
+   "⬅️"
+  ],
+  [
+   "Ce număr are 1 mie, 0 sute, 3 zeci și 2 unități?",
+   "1032",
+   [
+    "1302",
+    "1320",
+    "132"
+   ],
+   "Zero stă pe locul sutelor.",
+   "🧱"
+  ],
+  [
+   "Ce număr are 9 mii și 1 unitate?",
+   "9001",
+   [
+    "91",
+    "9010",
+    "9100"
+   ],
+   "Sutele și zecile lipsesc: punem zero.",
+   "🧱"
+  ],
+  [
+   "📚 Sunt o mie nouă sute nouăzeci de flori. Scrie numărul cu cifre.",
+   "1990",
+   [
+    "1099",
+    "1909",
+    "199"
+   ],
+   "Citim miile, sutele și zecile; unitățile sunt 0."
+  ],
+  [
+   "Ce număr este cu o mie mai mare decât 3800?",
+   "4800",
+   [
+    "3900",
+    "3810",
+    "3801"
+   ],
+   "Adăugăm o mie: crește cifra miilor.",
+   "⬆️"
+  ],
+  [
+   "Câte cifre de 0 are numărul 1062?",
+   "1",
+   [
+    "0",
+    "2",
+    "3"
+   ],
+   "Numărăm zerourile din scrierea cu cifre.",
+   "0️⃣"
+  ],
+  [
+   "Scrie cu cifre: o mie șase sute nouă",
+   "1609",
+   [
+    "1690",
+    "1069",
+    "169"
+   ],
+   "Citim miile, apoi restul; zero ține locul gol.",
+   "🔢"
+  ],
+  [
+   "Cum se citește numărul 2190?",
+   "două mii o sută nouăzeci",
+   [
+    "două mii o sută nouă",
+    "două mii nouăsprezece",
+    "două sute nouăsprezece"
+   ],
+   "2190 are 2 mii; apoi citim restul.",
+   "🗣️"
+  ],
+  [
+   "Cum se citește numărul 9008?",
+   "nouă mii opt",
+   [
+    "nouă mii opt sute",
+    "nouă mii optzeci",
+    "nouă sute opt"
+   ],
+   "9008 are 9 mii; apoi citim restul.",
+   "🗣️"
+  ],
+  [
+   "Ce număr are 7 mii, 0 sute, 4 zeci și 1 unitate?",
+   "7041",
+   [
+    "7401",
+    "7410",
+    "741"
+   ],
+   "Zero stă pe locul sutelor.",
+   "🧱"
+  ],
+  [
+   "Ce număr are 1 mie și 1 unitate?",
+   "1001",
+   [
+    "11",
+    "1010",
+    "1100"
+   ],
+   "Sutele și zecile lipsesc: punem zero.",
+   "🧱"
+  ],
+  [
+   "📚 Sunt șase mii patru sute douăzeci de pomi. Scrie numărul cu cifre.",
+   "6420",
+   [
+    "6402",
+    "6042",
+    "642"
+   ],
+   "Citim miile, sutele și zecile; unitățile sunt 0."
+  ],
+  [
+   "Ce număr este cu o mie mai mare decât 3900?",
+   "4900",
+   [
+    "4000",
+    "3910",
+    "3901"
+   ],
+   "Adăugăm o mie: crește cifra miilor.",
+   "⬆️"
+  ],
+  [
+   "Câte cifre de 0 are numărul 9023?",
+   "1",
+   [
+    "0",
+    "2",
+    "3"
+   ],
+   "Numărăm zerourile din scrierea cu cifre.",
+   "0️⃣"
+  ],
+  [
+   "Scrie cu cifre: două mii nouăzeci și unu",
+   "2091",
+   [
+    "2910",
+    "2901",
+    "291"
+   ],
+   "Citim miile, apoi restul; zero ține locul gol.",
+   "🔢"
+  ],
+  [
+   "Cum se citește numărul 7150?",
+   "șapte mii o sută cincizeci",
+   [
+    "șapte mii cincisprezece",
+    "șapte mii o sută cinci",
+    "șapte sute cincisprezece"
+   ],
+   "7150 are 7 mii; apoi citim restul.",
+   "🗣️"
+  ],
+  [
+   "Cum se citește numărul 1918?",
+   "o mie nouă sute optsprezece",
+   [
+    "o mie nouă sute nouăsprezece",
+    "o mie nouă sute șaptesprezece",
+    "o mie nouă sute douăzeci"
+   ],
+   "1918 are 1 mii; apoi citim restul.",
+   "🗣️"
+  ],
+  [
+   "Ce număr vine chiar înainte de 2000?",
+   "1999",
+   [
+    "1990",
+    "2001",
+    "1900"
+   ],
+   "Înainte de 2000 este 1999.",
+   "⬅️"
+  ],
+  [
+   "Ce număr are 4 mii, 0 sute, 7 zeci și 4 unități?",
+   "4074",
+   [
+    "4704",
+    "4740",
+    "474"
+   ],
+   "Zero stă pe locul sutelor.",
+   "🧱"
+  ],
+  [
+   "Ce număr are 3 mii și 9 unități?",
+   "3009",
+   [
+    "39",
+    "3090",
+    "3900"
+   ],
+   "Sutele și zecile lipsesc: punem zero.",
+   "🧱"
+  ],
+  [
+   "📚 Sunt nouă mii nouă sute zece cărți. Scrie numărul cu cifre.",
+   "9910",
+   [
+    "9091",
+    "9901",
+    "991"
+   ],
+   "Citim miile, sutele și zecile; unitățile sunt 0."
+  ],
+  [
+   "Ce număr este cu o mie mai mare decât 5400?",
+   "6400",
+   [
+    "5500",
+    "5410",
+    "5401"
+   ],
+   "Adăugăm o mie: crește cifra miilor.",
+   "⬆️"
+  ],
+  [
+   "Câte cifre de 0 are numărul 7038?",
+   "1",
+   [
+    "0",
+    "2",
+    "3"
+   ],
+   "Numărăm zerourile din scrierea cu cifre.",
+   "0️⃣"
+  ],
+  [
+   "Scrie cu cifre: două mii patru sute șapte",
+   "2407",
+   [
+    "2470",
+    "2047",
+    "247"
+   ],
+   "Citim miile, apoi restul; zero ține locul gol.",
+   "🔢"
+  ],
+  [
+   "Cum se citește numărul 6230?",
+   "șase mii două sute treizeci",
+   [
+    "șase mii douăzeci și trei",
+    "șase mii două sute trei",
+    "șase sute douăzeci și trei"
+   ],
+   "6230 are 6 mii; apoi citim restul.",
+   "🗣️"
+  ],
+  [
+   "Cum se citește numărul 6592?",
+   "șase mii cinci sute nouăzeci și doi",
+   [
+    "șase mii cinci sute nouăzeci și trei",
+    "șase mii cinci sute nouăzeci și unu",
+    "șase mii cinci sute nouăzeci și patru"
+   ],
+   "6592 are 6 mii; apoi citim restul.",
+   "🗣️"
+  ]
+ ],
+ "greu": [
+  [
+   "Care este cel mai mare număr de patru cifre diferite?",
+   "9876",
+   [
+    "9999",
+    "9867",
+    "9870"
+   ],
+   "Cifre diferite, de la cea mai mare: 9, 8, 7, 6.",
+   "🧩"
+  ],
+  [
+   "Care este cel mai mic număr de patru cifre diferite?",
+   "1023",
+   [
+    "1000",
+    "1234",
+    "1032"
+   ],
+   "Primul 1, apoi 0, 2, 3.",
+   "🧩"
+  ],
+  [
+   "Care este cel mai mic număr de patru cifre care se termină cu 5?",
+   "1005",
+   [
+    "1050",
+    "1500",
+    "5000"
+   ],
+   "1, 0, 0, 5: cel mai mic.",
+   "🔢"
+  ],
+  [
+   "Câte numere sunt de la 1000 până la 1009, inclusiv amândouă?",
+   "10",
+   [
+    "9",
+    "11",
+    "8"
+   ],
+   "1000, 1001, …, 1009: zece numere.",
+   "🔢"
+  ],
+  [
+   "Ana a scris „șapte mii nouă” ca 7900. Ce trebuia să scrie?",
+   "7009",
+   [
+    "7090",
+    "790",
+    "7019"
+   ],
+   "Șapte mii nouă: 7, 0, 0, 9.",
+   "✏️"
+  ],
+  [
+   "Mihai a scris „patru mii douăzeci” ca 4200. Ce trebuia să scrie?",
+   "4020",
+   [
+    "4002",
+    "420",
+    "4220"
+   ],
+   "Patru mii douăzeci: 4, 0, 2, 0.",
+   "✏️"
+  ],
+  [
+   "Ce număr are cifra miilor 6, iar celelalte cifre 0?",
+   "6000",
+   [
+    "600",
+    "60",
+    "6006"
+   ],
+   "6 mii: 6000.",
+   "🔢"
+  ],
+  [
+   "Care număr de patru cifre are toate cifrele egale cu 7?",
+   "7777",
+   [
+    "777",
+    "7000",
+    "7007"
+   ],
+   "Patru cifre de 7.",
+   "🔢"
+  ],
+  [
+   "Câte numere de patru cifre sunt în total, de la 1000 la 9999?",
+   "9000",
+   [
+    "9999",
+    "8999",
+    "1000"
+   ],
+   "Sunt 9999 − 999 = 9000 de numere.",
+   "🔢"
+  ],
+  [
+   "Ce număr vine imediat după cel mai mare număr de patru cifre?",
+   "10 000",
+   [
+    "9999",
+    "1000",
+    "99 999"
+   ],
+   "9999 + 1 = 10 000.",
+   "🎉"
+  ],
+  [
+   "Scrie cu cifre: șase mii șase sute",
+   "6600",
+   [
+    "6060",
+    "6006",
+    "606"
+   ],
+   "Atenție la zerouri: ele țin locurile goale.",
+   "🔢"
+  ],
+  [
+   "Cum se citește numărul 6009?",
+   "șase mii nouă",
+   [
+    "șase mii nouă sute",
+    "șase mii nouăzeci",
+    "șase sute nouă"
+   ],
+   "6009 are 6 mii; apoi citim restul.",
+   "🗣️"
+  ],
+  [
+   "Cu cifrele 9, 0, 2, 5 (fiecare o dată) formează cel mai mare număr.",
+   "9520",
+   [
+    "9502",
+    "9250",
+    "5920"
+   ],
+   "Punem cifrele de la cea mai mare la cea mai mică.",
+   "🧩"
+  ],
+  [
+   "Cu cifrele 0, 4, 3, 7 (fiecare o dată) formează cel mai mic număr de patru cifre.",
+   "3047",
+   [
+    "3407",
+    "3074",
+    "347"
+   ],
+   "Zero nu poate sta primul; după cifra miilor punem zero.",
+   "🧩"
+  ],
+  [
+   "Ce număr este cu o sută mai mare decât 7335?",
+   "7435",
+   [
+    "8335",
+    "7345",
+    "7336"
+   ],
+   "Adăugăm 100.",
+   "⬆️"
+  ],
+  [
+   "Ce număr urmează după 4499?",
+   "4500",
+   [
+    "4509",
+    "4498",
+    "4600"
+   ],
+   "Adăugăm 1: se schimbă și zecile, și sutele.",
+   "➡️"
+  ],
+  [
+   "Numărăm din 100 în 100: 7200, 7300, 7400, … Ce urmează?",
+   "7500",
+   [
+    "7410",
+    "8400",
+    "7401"
+   ],
+   "Din sută în sută: adăugăm 100.",
+   "🔢"
+  ],
+  [
+   "Ce număr are 8 unități, 1 zece, 3 sute, 2 mii?",
+   "2318",
+   [
+    "2319",
+    "2317",
+    "2320"
+   ],
+   "Așezăm fiecare parte la locul ei: mii, sute, zeci, unități.",
+   "🧱"
+  ],
+  [
+   "Ce număr se scrie cu 78 de sute?",
+   "7800",
+   [
+    "780",
+    "7900",
+    "880"
+   ],
+   "78 de sute = 7800.",
+   "💯"
+  ],
+  [
+   "Scrie cu cifre: două mii patru sute",
+   "2400",
+   [
+    "2004",
+    "2040",
+    "204"
+   ],
+   "Atenție la zerouri: ele țin locurile goale.",
+   "🔢"
+  ],
+  [
+   "Cum se citește numărul 8400?",
+   "opt mii patru sute",
+   [
+    "opt mii patru",
+    "opt mii patruzeci",
+    "opt sute patru"
+   ],
+   "8400 are 8 mii; apoi citim restul.",
+   "🗣️"
+  ],
+  [
+   "Cu cifrele 8, 6, 0, 1 (fiecare o dată) formează cel mai mare număr.",
+   "8610",
+   [
+    "8601",
+    "8160",
+    "6810"
+   ],
+   "Punem cifrele de la cea mai mare la cea mai mică.",
+   "🧩"
+  ],
+  [
+   "Cu cifrele 7, 8, 0, 2 (fiecare o dată) formează cel mai mic număr de patru cifre.",
+   "2078",
+   [
+    "2708",
+    "2087",
+    "278"
+   ],
+   "Zero nu poate sta primul; după cifra miilor punem zero.",
+   "🧩"
+  ],
+  [
+   "Ce număr este cu o sută mai mare decât 8199?",
+   "8299",
+   [
+    "9199",
+    "8209",
+    "8200"
+   ],
+   "Adăugăm 100.",
+   "⬆️"
+  ],
+  [
+   "Ce număr urmează după 3399?",
+   "3400",
+   [
+    "3409",
+    "3398",
+    "3500"
+   ],
+   "Adăugăm 1: se schimbă și zecile, și sutele.",
+   "➡️"
+  ],
+  [
+   "Numărăm din 100 în 100: 2400, 2500, 2600, … Ce urmează?",
+   "2700",
+   [
+    "2610",
+    "3600",
+    "2601"
+   ],
+   "Din sută în sută: adăugăm 100.",
+   "🔢"
+  ],
+  [
+   "Ce număr are 5 zeci, 2 mii, 6 unități, 3 sute?",
+   "2356",
+   [
+    "2357",
+    "2355",
+    "2358"
+   ],
+   "Așezăm fiecare parte la locul ei: mii, sute, zeci, unități.",
+   "🧱"
+  ],
+  [
+   "Ce număr se scrie cu 75 de sute?",
+   "7500",
+   [
+    "750",
+    "7600",
+    "850"
+   ],
+   "75 de sute = 7500.",
+   "💯"
+  ],
+  [
+   "Scrie cu cifre: două mii șase",
+   "2006",
+   [
+    "2600",
+    "2060",
+    "206"
+   ],
+   "Atenție la zerouri: ele țin locurile goale.",
+   "🔢"
+  ],
+  [
+   "Cum se citește numărul 1003?",
+   "o mie trei",
+   [
+    "o mie treizeci",
+    "o mie trei sute",
+    "treisprezece"
+   ],
+   "1003 are 1 mii; apoi citim restul.",
+   "🗣️"
+  ],
+  [
+   "Cu cifrele 1, 7, 0, 8 (fiecare o dată) formează cel mai mare număr.",
+   "8710",
+   [
+    "8701",
+    "8170",
+    "7810"
+   ],
+   "Punem cifrele de la cea mai mare la cea mai mică.",
+   "🧩"
+  ],
+  [
+   "Cu cifrele 9, 2, 0, 1 (fiecare o dată) formează cel mai mic număr de patru cifre.",
+   "1029",
+   [
+    "1209",
+    "1092",
+    "129"
+   ],
+   "Zero nu poate sta primul; după cifra miilor punem zero.",
+   "🧩"
+  ],
+  [
+   "Ce număr este cu zece mai mare decât 5674?",
+   "5684",
+   [
+    "6674",
+    "5774",
+    "5675"
+   ],
+   "Adăugăm 10.",
+   "⬆️"
+  ],
+  [
+   "Ce număr urmează după 8499?",
+   "8500",
+   [
+    "8509",
+    "8498",
+    "8600"
+   ],
+   "Adăugăm 1: se schimbă și zecile, și sutele.",
+   "➡️"
+  ],
+  [
+   "Numărăm din 100 în 100: 2700, 2800, 2900, … Ce urmează?",
+   "3000",
+   [
+    "2910",
+    "3900",
+    "2901"
+   ],
+   "Din sută în sută: adăugăm 100.",
+   "🔢"
+  ],
+  [
+   "Ce număr are 9 mii, 6 unități, 1 zece, 5 sute?",
+   "9516",
+   [
+    "9517",
+    "9515",
+    "9518"
+   ],
+   "Așezăm fiecare parte la locul ei: mii, sute, zeci, unități.",
+   "🧱"
+  ],
+  [
+   "Ce număr se scrie cu 83 de sute?",
+   "8300",
+   [
+    "830",
+    "8400",
+    "930"
+   ],
+   "83 de sute = 8300.",
+   "💯"
+  ],
+  [
+   "Scrie cu cifre: nouă mii nouăzeci",
+   "9090",
+   [
+    "9900",
+    "9009",
+    "909"
+   ],
+   "Atenție la zerouri: ele țin locurile goale.",
+   "🔢"
+  ],
+  [
+   "Cum se citește numărul 7700?",
+   "șapte mii șapte sute",
+   [
+    "șapte mii șapte",
+    "șapte mii șaptezeci",
+    "șaptezeci și șapte"
+   ],
+   "7700 are 7 mii; apoi citim restul.",
+   "🗣️"
+  ],
+  [
+   "Cu cifrele 2, 1, 8, 0 (fiecare o dată) formează cel mai mare număr.",
+   "8210",
+   [
+    "8201",
+    "8120",
+    "2810"
+   ],
+   "Punem cifrele de la cea mai mare la cea mai mică.",
+   "🧩"
+  ],
+  [
+   "Cu cifrele 0, 5, 9, 6 (fiecare o dată) formează cel mai mic număr de patru cifre.",
+   "5069",
+   [
+    "5609",
+    "5096",
+    "569"
+   ],
+   "Zero nu poate sta primul; după cifra miilor punem zero.",
+   "🧩"
+  ],
+  [
+   "Ce număr este cu o sută mai mare decât 3802?",
+   "3902",
+   [
+    "4802",
+    "3812",
+    "3803"
+   ],
+   "Adăugăm 100.",
+   "⬆️"
+  ],
+  [
+   "Numărăm din 100 în 100: 7400, 7500, 7600, … Ce urmează?",
+   "7700",
+   [
+    "7610",
+    "8600",
+    "7601"
+   ],
+   "Din sută în sută: adăugăm 100.",
+   "🔢"
+  ],
+  [
+   "Ce număr are 7 zeci, 1 sută, 3 mii, 7 unități?",
+   "3177",
+   [
+    "3178",
+    "3176",
+    "3179"
+   ],
+   "Așezăm fiecare parte la locul ei: mii, sute, zeci, unități.",
+   "🧱"
+  ],
+  [
+   "Ce număr se scrie cu 14 de sute?",
+   "1400",
+   [
+    "140",
+    "1500",
+    "240"
+   ],
+   "14 de sute = 1400.",
+   "💯"
+  ],
+  [
+   "Scrie cu cifre: nouă mii opt sute",
+   "9800",
+   [
+    "9080",
+    "9008",
+    "98"
+   ],
+   "Atenție la zerouri: ele țin locurile goale.",
+   "🔢"
+  ],
+  [
+   "Cu cifrele 2, 3, 4, 0 (fiecare o dată) formează cel mai mare număr.",
+   "4320",
+   [
+    "4302",
+    "4230",
+    "3420"
+   ],
+   "Punem cifrele de la cea mai mare la cea mai mică.",
+   "🧩"
+  ],
+  [
+   "Cu cifrele 5, 1, 0, 2 (fiecare o dată) formează cel mai mic număr de patru cifre.",
+   "1025",
+   [
+    "1205",
+    "1052",
+    "125"
+   ],
+   "Zero nu poate sta primul; după cifra miilor punem zero.",
+   "🧩"
+  ],
+  [
+   "Ce număr este cu o sută mai mare decât 6805?",
+   "6905",
+   [
+    "7805",
+    "6815",
+    "6806"
+   ],
+   "Adăugăm 100.",
+   "⬆️"
+  ],
+  [
+   "Ce număr urmează după 3799?",
+   "3800",
+   [
+    "3809",
+    "3798",
+    "3900"
+   ],
+   "Adăugăm 1: se schimbă și zecile, și sutele.",
+   "➡️"
+  ],
+  [
+   "Numărăm din 100 în 100: 3900, 4000, 4100, … Ce urmează?",
+   "4200",
+   [
+    "4110",
+    "5100",
+    "4101"
+   ],
+   "Din sută în sută: adăugăm 100.",
+   "🔢"
+  ],
+  [
+   "Ce număr are 8 zeci, 5 unități, 3 mii, 4 sute?",
+   "3485",
+   [
+    "3486",
+    "3484",
+    "3487"
+   ],
+   "Așezăm fiecare parte la locul ei: mii, sute, zeci, unități.",
+   "🧱"
+  ],
+  [
+   "Ce număr se scrie cu 95 de sute?",
+   "9500",
+   [
+    "950",
+    "9600",
+    "1050"
+   ],
+   "95 de sute = 9500.",
+   "💯"
+  ],
+  [
+   "Scrie cu cifre: patru mii șase",
+   "4006",
+   [
+    "4600",
+    "4060",
+    "46"
+   ],
+   "Atenție la zerouri: ele țin locurile goale.",
+   "🔢"
+  ],
+  [
+   "Cum se citește numărul 8001?",
+   "opt mii unu",
+   [
+    "opt mii zece",
+    "opt mii o sută",
+    "opt sute zece"
+   ],
+   "8001 are 8 mii; apoi citim restul.",
+   "🗣️"
+  ],
+  [
+   "Cu cifrele 9, 8, 1, 0 (fiecare o dată) formează cel mai mare număr.",
+   "9810",
+   [
+    "9801",
+    "9180",
+    "8910"
+   ],
+   "Punem cifrele de la cea mai mare la cea mai mică.",
+   "🧩"
+  ]
+ ]
+}

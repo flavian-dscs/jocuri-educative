@@ -1,0 +1,1836 @@
+{
+ "id": "1-romana-cuvantul-sunete-inteles",
+ "titlu": "Cuvântul: un grup de sunete care are înțeles",
+ "clasa": 1,
+ "materie": "romana",
+ "usor": [
+  [
+   "Care dintre acestea este un cuvânt cu înțeles?",
+   "mamă",
+   [
+    "mmaă",
+    "ăamm",
+    "amăm"
+   ],
+   "„Mamă” înseamnă ceva.",
+   "👩"
+  ],
+  [
+   "Care variantă este un cuvânt adevărat?",
+   "casă",
+   [
+    "sacă",
+    "ască",
+    "săca"
+   ],
+   "„Casă” are înțeles.",
+   "🏠"
+  ],
+  [
+   "Care grup de sunete are înțeles?",
+   "pom",
+   [
+    "mpo",
+    "opm",
+    "pmo"
+   ],
+   "„Pom” e un copac cu fructe.",
+   "🌳"
+  ],
+  [
+   "Ce grup de sunete înseamnă ceva?",
+   "cal",
+   [
+    "lca",
+    "acl",
+    "cla"
+   ],
+   "Calul e un animal.",
+   "🐴"
+  ],
+  [
+   "Care grup de sunete este un cuvânt?",
+   "soare",
+   [
+    "oaser",
+    "reaso",
+    "asore"
+   ],
+   "Soarele e pe cer.",
+   "☀️"
+  ],
+  [
+   "Ce este cuvântul?",
+   "un grup de sunete care înseamnă ceva",
+   [
+    "un singur desen colorat pe foaie",
+    "o propoziție întreagă cu punct",
+    "un semn de punctuație"
+   ],
+   "Cuvântul are sunete și înțeles.",
+   "💬"
+  ],
+  [
+   "Ce cuvânt se potrivește cu imaginea 🍎?",
+   "măr",
+   [
+    "pară",
+    "prună",
+    "nucă"
+   ],
+   "Imaginea arată un măr.",
+   "🍎"
+  ],
+  [
+   "Ce cuvânt se potrivește cu imaginea 🐟?",
+   "pește",
+   [
+    "broască",
+    "rață",
+    "melc"
+   ],
+   "Imaginea arată un pește.",
+   "🐟"
+  ],
+  [
+   "Ce cuvânt se potrivește cu imaginea 🌙?",
+   "lună",
+   [
+    "soare",
+    "stea",
+    "nor"
+   ],
+   "Imaginea arată luna.",
+   "🌙"
+  ],
+  [
+   "Ce cuvânt se potrivește cu imaginea 🚗?",
+   "mașină",
+   [
+    "bicicletă",
+    "tren",
+    "avion"
+   ],
+   "Imaginea arată o mașină.",
+   "🚗"
+  ],
+  [
+   "Ce cuvânt se potrivește cu imaginea 🐱?",
+   "pisică",
+   [
+    "câine",
+    "iepure",
+    "vulpe"
+   ],
+   "Imaginea arată o pisică.",
+   "🐱"
+  ],
+  [
+   "Ce cuvânt se potrivește cu imaginea 🌲?",
+   "brad",
+   [
+    "floare",
+    "iarbă",
+    "frunză"
+   ],
+   "Imaginea arată un brad.",
+   "🌲"
+  ],
+  [
+   "Ce cuvânt se potrivește cu imaginea 📕?",
+   "carte",
+   [
+    "caiet",
+    "creion",
+    "penar"
+   ],
+   "Imaginea arată o carte.",
+   "📕"
+  ],
+  [
+   "Ce cuvânt se potrivește cu imaginea ⚽?",
+   "minge",
+   [
+    "păpușă",
+    "zmeu",
+    "cub"
+   ],
+   "Imaginea arată o minge.",
+   "⚽"
+  ],
+  [
+   "Ce cuvânt se potrivește cu imaginea 🐝?",
+   "albină",
+   [
+    "fluture",
+    "muscă",
+    "buburuză"
+   ],
+   "Imaginea arată o albină.",
+   "🐝"
+  ],
+  [
+   "Ce cuvânt se potrivește cu imaginea 🍌?",
+   "banană",
+   [
+    "lămâie",
+    "pară",
+    "morcov"
+   ],
+   "Imaginea arată o banană.",
+   "🍌"
+  ],
+  [
+   "Ce cuvânt se potrivește cu imaginea 🐻?",
+   "urs",
+   [
+    "lup",
+    "vulpe",
+    "leu"
+   ],
+   "Imaginea arată un urs.",
+   "🐻"
+  ],
+  [
+   "Ce cuvânt se potrivește cu imaginea 🏠?",
+   "casă",
+   [
+    "școală",
+    "bloc",
+    "cort"
+   ],
+   "Imaginea arată o casă.",
+   "🏠"
+  ],
+  [
+   "Ce cuvânt se potrivește cu imaginea 🦆?",
+   "rață",
+   [
+    "gâscă",
+    "găină",
+    "lebădă"
+   ],
+   "Imaginea arată o rață.",
+   "🦆"
+  ],
+  [
+   "Ce cuvânt se potrivește cu imaginea ☂️?",
+   "umbrelă",
+   [
+    "pălărie",
+    "geacă",
+    "cizmă"
+   ],
+   "Imaginea arată o umbrelă.",
+   "☂️"
+  ],
+  [
+   "Ce cuvânt din propoziția „Pisica bea lapte.” se potrivește cu 🥛?",
+   "lapte",
+   [
+    "pisica",
+    "bea",
+    "apă"
+   ],
+   "🥛 este laptele.",
+   "🥛"
+  ],
+  [
+   "Ce cuvânt din propoziția „Câinele aleargă după minge.” se potrivește cu ⚽?",
+   "minge",
+   [
+    "câinele",
+    "aleargă",
+    "după"
+   ],
+   "⚽ este mingea.",
+   "⚽"
+  ],
+  [
+   "Ce cuvânt din propoziția „Bunicul citește ziarul.” se potrivește cu 📰?",
+   "ziarul",
+   [
+    "bunicul",
+    "citește",
+    "cartea"
+   ],
+   "📰 este ziarul.",
+   "📰"
+  ],
+  [
+   "Ce cuvânt din propoziția „Ana mănâncă un măr.” se potrivește cu 🍎?",
+   "măr",
+   [
+    "Ana",
+    "mănâncă",
+    "un"
+   ],
+   "🍎 este mărul.",
+   "🍎"
+  ],
+  [
+   "Ce cuvânt din propoziția „Peștele înoată în apă.” se potrivește cu 🐟?",
+   "peștele",
+   [
+    "înoată",
+    "în",
+    "apă"
+   ],
+   "🐟 este peștele.",
+   "🐟"
+  ],
+  [
+   "Ce cuvânt din propoziția „Soarele răsare dimineața.” se potrivește cu ☀️?",
+   "soarele",
+   [
+    "răsare",
+    "dimineața",
+    "luna"
+   ],
+   "☀️ este soarele.",
+   "☀️"
+  ],
+  [
+   "Din ce sunt făcute cuvintele?",
+   "din sunete",
+   [
+    "din cifre",
+    "din desene",
+    "din culori"
+   ],
+   "Cuvintele au sunete.",
+   "🔊"
+  ],
+  [
+   "„Mpo” este un cuvânt cu înțeles.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Doar „pom” are înțeles.",
+   "❌"
+  ],
+  [
+   "„Lapte” este un cuvânt.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Are sunete și înțeles.",
+   "✅"
+  ],
+  [
+   "Fiecare cuvânt înseamnă ceva.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Cuvântul are înțeles.",
+   "✅"
+  ],
+  [
+   "Care cuvânt numește un animal?",
+   "vacă",
+   [
+    "masă",
+    "nor",
+    "carte"
+   ],
+   "Vaca e un animal.",
+   "🐄"
+  ],
+  [
+   "Care cuvânt numește un fruct?",
+   "pară",
+   [
+    "cartof",
+    "ceapă",
+    "morcov"
+   ],
+   "Para e un fruct.",
+   "🍐"
+  ],
+  [
+   "Care cuvânt numește o legumă?",
+   "morcov",
+   [
+    "măr",
+    "cireașă",
+    "banană"
+   ],
+   "Morcovul e legumă.",
+   "🥕"
+  ],
+  [
+   "Care cuvânt numește o culoare?",
+   "roșu",
+   [
+    "masă",
+    "pisică",
+    "ușă"
+   ],
+   "Roșu e o culoare.",
+   "🔴"
+  ],
+  [
+   "Care cuvânt numește un obiect de școală?",
+   "creion",
+   [
+    "pernă",
+    "furculiță",
+    "pantof"
+   ],
+   "Creionul e la școală.",
+   "✏️"
+  ],
+  [
+   "Care cuvânt numește o haină?",
+   "geacă",
+   [
+    "lingură",
+    "minge",
+    "caiet"
+   ],
+   "Geaca se îmbracă.",
+   "🧥"
+  ],
+  [
+   "Care cuvânt numește o jucărie?",
+   "păpușă",
+   [
+    "farfurie",
+    "pâine",
+    "ușă"
+   ],
+   "Cu păpușa ne jucăm.",
+   "🪆"
+  ],
+  [
+   "Ce cuvânt spune ce face pisica în „Pisica doarme.”?",
+   "doarme",
+   [
+    "pisica",
+    "pernă",
+    "mănâncă"
+   ],
+   "Pisica doarme.",
+   "😴"
+  ],
+  [
+   "Ce cuvânt spune ce face peștele în „Peștele înoată.”?",
+   "înoată",
+   [
+    "peștele",
+    "zboară",
+    "apa"
+   ],
+   "Peștele înoată.",
+   "🏊"
+  ],
+  [
+   "Care grup de sunete NU are înțeles?",
+   "tasr",
+   [
+    "stea",
+    "nas",
+    "sat"
+   ],
+   "„Tasr” nu înseamnă nimic.",
+   "❓"
+  ],
+  [
+   "Care grup de sunete NU este un cuvânt?",
+   "lbo",
+   [
+    "bol",
+    "lup",
+    "loc"
+   ],
+   "„Lbo” nu înseamnă nimic.",
+   "❓"
+  ],
+  [
+   "Ce grup de sunete nu înseamnă nimic?",
+   "ăam",
+   [
+    "mamă",
+    "tată",
+    "apă"
+   ],
+   "„Ăam” nu înseamnă nimic.",
+   "❓"
+  ],
+  [
+   "Ce cuvânt se potrivește cu imaginea 🌧️?",
+   "ploaie",
+   [
+    "zăpadă",
+    "vânt",
+    "soare"
+   ],
+   "Imaginea arată ploaia.",
+   "🌧️"
+  ],
+  [
+   "Ce cuvânt se potrivește cu imaginea 🐸?",
+   "broască",
+   [
+    "șopârlă",
+    "pește",
+    "melc"
+   ],
+   "Imaginea arată o broască.",
+   "🐸"
+  ],
+  [
+   "Ce cuvânt se potrivește cu imaginea 🎈?",
+   "balon",
+   [
+    "minge",
+    "zmeu",
+    "bulă"
+   ],
+   "Imaginea arată un balon.",
+   "🎈"
+  ],
+  [
+   "Ce cuvânt se potrivește cu imaginea 🦋?",
+   "fluture",
+   [
+    "albină",
+    "pasăre",
+    "gărgăriță"
+   ],
+   "Imaginea arată un fluture.",
+   "🦋"
+  ],
+  [
+   "Ce cuvânt se potrivește cu imaginea 🥕?",
+   "morcov",
+   [
+    "ridiche",
+    "cartof",
+    "dovleac"
+   ],
+   "Imaginea arată un morcov.",
+   "🥕"
+  ],
+  [
+   "Ce cuvânt se potrivește cu imaginea 🍞?",
+   "pâine",
+   [
+    "covrig",
+    "plăcintă",
+    "tort"
+   ],
+   "Imaginea arată o pâine.",
+   "🍞"
+  ],
+  [
+   "Ce cuvânt se potrivește cu imaginea 🐑?",
+   "oaie",
+   [
+    "capră",
+    "vacă",
+    "cal"
+   ],
+   "Imaginea arată o oaie.",
+   "🐑"
+  ],
+  [
+   "Ce cuvânt se potrivește cu imaginea 🔑?",
+   "cheie",
+   [
+    "lacăt",
+    "ușă",
+    "inel"
+   ],
+   "Imaginea arată o cheie.",
+   "🔑"
+  ],
+  [
+   "Ce cuvânt se potrivește cu imaginea 🧦?",
+   "șosetă",
+   [
+    "mănușă",
+    "căciulă",
+    "fular"
+   ],
+   "Imaginea arată o șosetă.",
+   "🧦"
+  ],
+  [
+   "Ce cuvânt se potrivește cu imaginea 🍓?",
+   "căpșună",
+   [
+    "cireașă",
+    "zmeură",
+    "roșie"
+   ],
+   "Imaginea arată o căpșună.",
+   "🍓"
+  ],
+  [
+   "Ce cuvânt se potrivește cu imaginea 🐢?",
+   "țestoasă",
+   [
+    "melc",
+    "arici",
+    "broască"
+   ],
+   "Imaginea arată o țestoasă.",
+   "🐢"
+  ],
+  [
+   "Ce cuvânt se potrivește cu imaginea 🦁?",
+   "leu",
+   [
+    "tigru",
+    "urs",
+    "pisică"
+   ],
+   "Imaginea arată un leu.",
+   "🦁"
+  ],
+  [
+   "Un desen este un cuvânt.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Cuvântul e grup de sunete.",
+   "❌"
+  ]
+ ],
+ "normal": [
+  [
+   "Ce cuvânt obții dacă schimbi ordinea sunetelor din „cal”?",
+   "lac",
+   [
+    "lca",
+    "acl",
+    "cla"
+   ],
+   "Cal – lac: alt înțeles.",
+   "🔄"
+  ],
+  [
+   "Ce cuvânt obții dacă citești invers sunetele din „lac”?",
+   "cal",
+   [
+    "lca",
+    "alc",
+    "acl"
+   ],
+   "lac ↔ cal.",
+   "🔄"
+  ],
+  [
+   "Ce cuvânt obții dacă citești invers sunetele din „sar”?",
+   "ras",
+   [
+    "sra",
+    "asr",
+    "rsa"
+   ],
+   "sar ↔ ras.",
+   "🔄"
+  ],
+  [
+   "Cuvintele „cal” și „lac” au aceleași sunete, dar...",
+   "înțelesuri diferite",
+   [
+    "același înțeles",
+    "aceeași imagine",
+    "nu au niciun înțeles"
+   ],
+   "Ordinea sunetelor schimbă înțelesul.",
+   "🐴"
+  ],
+  [
+   "Ce înseamnă cuvântul „lac”?",
+   "o apă mare, liniștită",
+   [
+    "un animal cu coamă",
+    "o haină de iarnă",
+    "un fruct roșu"
+   ],
+   "Lacul e o apă.",
+   "🏞️"
+  ],
+  [
+   "Ce înseamnă cuvântul „cal”?",
+   "un animal pe care putem călări",
+   [
+    "o apă mare, liniștită",
+    "o plantă din grădină",
+    "un obiect de școală"
+   ],
+   "Calul e un animal.",
+   "🐴"
+  ],
+  [
+   "Ce înseamnă cuvântul „pom”?",
+   "un copac care face fructe",
+   [
+    "o floare mică de câmp",
+    "o casă de lemn",
+    "un animal din pădure"
+   ],
+   "Pomul face fructe.",
+   "🌳"
+  ],
+  [
+   "Ce înseamnă cuvântul „nas”?",
+   "o parte a feței cu care mirosim",
+   [
+    "o parte a mâinii cu care scriem",
+    "un fruct galben și acru",
+    "un animal care zboară"
+   ],
+   "Cu nasul mirosim.",
+   "👃"
+  ],
+  [
+   "Ce înseamnă cuvântul „mere”?",
+   "fructele mărului",
+   [
+    "legumele din grădină",
+    "frunzele bradului",
+    "florile din vază"
+   ],
+   "Merele sunt fructe.",
+   "🍎"
+  ],
+  [
+   "Ce cuvânt din „Rața înoată pe lac.” se potrivește cu 🏞️?",
+   "lac",
+   [
+    "rața",
+    "înoată",
+    "pe"
+   ],
+   "🏞️ arată lacul.",
+   "🏞️"
+  ],
+  [
+   "Ce cuvânt din „Mama coace o pâine.” se potrivește cu 🍞?",
+   "pâine",
+   [
+    "mama",
+    "coace",
+    "o"
+   ],
+   "🍞 este pâinea.",
+   "🍞"
+  ],
+  [
+   "Ce cuvânt din „Ursul mănâncă miere.” se potrivește cu 🍯?",
+   "miere",
+   [
+    "ursul",
+    "mănâncă",
+    "dulce"
+   ],
+   "🍯 este mierea.",
+   "🍯"
+  ],
+  [
+   "Ce cuvinte din „Copiii fac un om de zăpadă.” se potrivesc cu ⛄?",
+   "om de zăpadă",
+   [
+    "copiii fac",
+    "fac un",
+    "un om"
+   ],
+   "⛄ este omul de zăpadă.",
+   "⛄"
+  ],
+  [
+   "Ce cuvânt din „Fluturele stă pe floare.” se potrivește cu 🌸?",
+   "floare",
+   [
+    "fluturele",
+    "stă",
+    "pe"
+   ],
+   "🌸 este floarea.",
+   "🌸"
+  ],
+  [
+   "Ce cuvânt din „Tata repară bicicleta.” se potrivește cu 🚲?",
+   "bicicleta",
+   [
+    "tata",
+    "repară",
+    "mașina"
+   ],
+   "🚲 este bicicleta.",
+   "🚲"
+  ],
+  [
+   "Ce cuvânt din „Bunica tricotează un fular.” se potrivește cu 🧣?",
+   "fular",
+   [
+    "bunica",
+    "tricotează",
+    "un"
+   ],
+   "🧣 este fularul.",
+   "🧣"
+  ],
+  [
+   "Ce cuvânt din „Ana pune ghiozdanul în spate.” se potrivește cu 🎒?",
+   "ghiozdanul",
+   [
+    "Ana",
+    "pune",
+    "spate"
+   ],
+   "🎒 este ghiozdanul.",
+   "🎒"
+  ],
+  [
+   "Ce cuvânt din „Albina zboară spre stup.” se potrivește cu 🐝?",
+   "albina",
+   [
+    "zboară",
+    "spre",
+    "stup"
+   ],
+   "🐝 este albina.",
+   "🐝"
+  ],
+  [
+   "Care imagine se potrivește cu cuvântul „stea”?",
+   "⭐",
+   [
+    "🌙",
+    "☀️",
+    "☁️"
+   ],
+   "⭐ este steaua.",
+   "⭐"
+  ],
+  [
+   "Care imagine se potrivește cu cuvântul „inimă”?",
+   "❤️",
+   [
+    "⭐",
+    "🔵",
+    "🔺"
+   ],
+   "❤️ este inima.",
+   "❤️"
+  ],
+  [
+   "Care imagine se potrivește cu cuvântul „ceas”?",
+   "⏰",
+   [
+    "📱",
+    "📺",
+    "💡"
+   ],
+   "⏰ este ceasul.",
+   "⏰"
+  ],
+  [
+   "Care imagine se potrivește cu cuvântul „vapor”?",
+   "🚢",
+   [
+    "🚗",
+    "✈️",
+    "🚂"
+   ],
+   "🚢 este vaporul.",
+   "🚢"
+  ],
+  [
+   "Care imagine se potrivește cu cuvântul „ciupercă”?",
+   "🍄",
+   [
+    "🌷",
+    "🌵",
+    "🍀"
+   ],
+   "🍄 este ciuperca.",
+   "🍄"
+  ],
+  [
+   "Care imagine se potrivește cu cuvântul „cireșe”?",
+   "🍒",
+   [
+    "🍇",
+    "🍓",
+    "🍑"
+   ],
+   "🍒 sunt cireșele.",
+   "🍒"
+  ],
+  [
+   "Care imagine se potrivește cu cuvântul „pinguin”?",
+   "🐧",
+   [
+    "🦆",
+    "🦉",
+    "🐦"
+   ],
+   "🐧 este pinguinul.",
+   "🐧"
+  ],
+  [
+   "Care cuvânt are mai multe înțelesuri, ca „broască” (animal și încuietoare)?",
+   "cheie",
+   [
+    "pisică",
+    "lapte",
+    "pâine"
+   ],
+   "Cheia ușii și cheia muzicală.",
+   "🔑"
+  ],
+  [
+   "Câte cuvinte cu înțeles sunt aici: „pom, mpo, cal, lca”?",
+   "2",
+   [
+    "1",
+    "3",
+    "4"
+   ],
+   "Pom și cal au înțeles.",
+   "2️⃣"
+  ],
+  [
+   "Câte cuvinte cu înțeles sunt aici: „nas, san, ans, sna”?",
+   "1",
+   [
+    "2",
+    "3",
+    "4"
+   ],
+   "Doar „nas” are înțeles.",
+   "1️⃣"
+  ],
+  [
+   "Câte grupuri fără înțeles sunt aici: „lup, plu, apă, păa”?",
+   "2",
+   [
+    "1",
+    "3",
+    "4"
+   ],
+   "„Plu” și „păa” nu înseamnă nimic.",
+   "2️⃣"
+  ],
+  [
+   "Ce cuvânt NU numește un animal?",
+   "lac",
+   [
+    "cal",
+    "lup",
+    "urs"
+   ],
+   "Lacul e o apă.",
+   "🏞️"
+  ],
+  [
+   "Ce cuvânt NU numește un fruct?",
+   "ardei",
+   [
+    "măr",
+    "pară",
+    "prună"
+   ],
+   "Ardeiul e legumă.",
+   "🫑"
+  ],
+  [
+   "Ce cuvânt NU numește o haină?",
+   "farfurie",
+   [
+    "geacă",
+    "fustă",
+    "bluză"
+   ],
+   "Farfuria e un vas.",
+   "🍽️"
+  ],
+  [
+   "Ce cuvânt NU numește un obiect de școală?",
+   "pernă",
+   [
+    "creion",
+    "caiet",
+    "riglă"
+   ],
+   "Perna e în dormitor.",
+   "🛏️"
+  ],
+  [
+   "Ce cuvânt NU se potrivește cu celelalte? „lup, urs, vulpe, masă”",
+   "masă",
+   [
+    "lup",
+    "urs",
+    "vulpe"
+   ],
+   "Masa nu e animal.",
+   "🪑"
+  ],
+  [
+   "Ce cuvânt NU se potrivește cu celelalte? „roșu, verde, galben, scaun”",
+   "scaun",
+   [
+    "roșu",
+    "verde",
+    "galben"
+   ],
+   "Scaunul nu e culoare.",
+   "🪑"
+  ],
+  [
+   "Ce cuvânt NU se potrivește cu celelalte? „măr, pară, cireașă, ciocan”",
+   "ciocan",
+   [
+    "măr",
+    "pară",
+    "cireașă"
+   ],
+   "Ciocanul nu e fruct.",
+   "🔨"
+  ],
+  [
+   "Ce cuvânt se potrivește cu explicația „Cu ea ne pieptănăm”?",
+   "perie",
+   [
+    "lingură",
+    "foarfecă",
+    "cheie"
+   ],
+   "Cu peria ne pieptănăm.",
+   "🪮"
+  ],
+  [
+   "Ce cuvânt se potrivește cu explicația „Animal care face miau”?",
+   "pisică",
+   [
+    "câine",
+    "vacă",
+    "oaie"
+   ],
+   "Pisica face miau.",
+   "🐱"
+  ],
+  [
+   "Ce cuvânt se potrivește cu explicația „O purtăm pe cap iarna”?",
+   "căciulă",
+   [
+    "fular",
+    "mănuși",
+    "cizme"
+   ],
+   "Căciula se pune pe cap.",
+   "🧢"
+  ],
+  [
+   "Ce cuvânt se potrivește cu explicația „Ne arată ora”?",
+   "ceas",
+   [
+    "calendar",
+    "termometru",
+    "tablou"
+   ],
+   "Ceasul arată ora.",
+   "⏰"
+  ],
+  [
+   "Ce cuvânt se potrivește cu explicația „Din el bem ceai”?",
+   "cană",
+   [
+    "farfurie",
+    "lingură",
+    "tigaie"
+   ],
+   "Din cană bem.",
+   "☕"
+  ],
+  [
+   "„Lac” și „cal” au același înțeles.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Au sunete în altă ordine.",
+   "❌"
+  ],
+  [
+   "Un cuvânt poate avea mai multe înțelesuri.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "„Broască” e animal și încuietoare.",
+   "✅"
+  ],
+  [
+   "„Sna” este un cuvânt cu înțeles.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "„Sna” nu înseamnă nimic.",
+   "❌"
+  ],
+  [
+   "Când rostim un cuvânt, auzim sunete.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Cuvântul e făcut din sunete.",
+   "✅"
+  ],
+  [
+   "Ce cuvânt potrivit din propoziție arată ce vedem pe cer noaptea? „Luna luminează noaptea.”",
+   "luna",
+   [
+    "luminează",
+    "noaptea",
+    "soarele"
+   ],
+   "Luna e pe cer noaptea.",
+   "🌙"
+  ],
+  [
+   "Ce cuvânt potrivit arată ce poartă Dan? „Dan poartă o căciulă roșie.”",
+   "căciulă",
+   [
+    "Dan",
+    "poartă",
+    "roșie"
+   ],
+   "Căciula se poartă.",
+   "🧢"
+  ],
+  [
+   "Ce cuvânt spune culoarea în „Dan poartă o căciulă roșie.”?",
+   "roșie",
+   [
+    "Dan",
+    "poartă",
+    "căciulă"
+   ],
+   "Roșie e culoarea.",
+   "🔴"
+  ],
+  [
+   "Ce cuvânt spune unde în „Pisica doarme pe pernă.”?",
+   "pernă",
+   [
+    "pisica",
+    "doarme",
+    "pe"
+   ],
+   "Pe pernă: locul.",
+   "🛏️"
+  ],
+  [
+   "Ce cuvânt potrivit lipsește? „Cu … tăiem hârtia.”",
+   "foarfeca",
+   [
+    "lingura",
+    "perna",
+    "mingea"
+   ],
+   "Foarfeca taie hârtia.",
+   "✂️"
+  ],
+  [
+   "Ce cuvânt potrivit lipsește? „Cu … ne spălăm pe dinți.”",
+   "periuța",
+   [
+    "lingura",
+    "pieptenele",
+    "buretele de vase"
+   ],
+   "Periuța e pentru dinți.",
+   "🪥"
+  ],
+  [
+   "Ce cuvânt potrivit lipsește? „Cu … măturăm.”",
+   "mătura",
+   [
+    "găleata",
+    "lingura",
+    "perna"
+   ],
+   "Mătura curăță.",
+   "🧹"
+  ],
+  [
+   "Ce cuvânt potrivit lipsește? „Din … bem apă.”",
+   "pahar",
+   [
+    "farfurie",
+    "furculiță",
+    "tigaie"
+   ],
+   "Din pahar bem.",
+   "🥛"
+  ],
+  [
+   "Ce cuvinte se potrivesc cu imaginile 🐝 și 🍯?",
+   "albina și mierea",
+   [
+    "ursul și mierea",
+    "fluturele și floarea",
+    "vaca și laptele"
+   ],
+   "🐝 albină, 🍯 miere.",
+   "🐝"
+  ],
+  [
+   "Ce cuvânt se potrivește cu explicația „Animal care face mu”?",
+   "vacă",
+   [
+    "oaie",
+    "capră",
+    "porc"
+   ],
+   "Vaca face mu.",
+   "🐄"
+  ],
+  [
+   "Ce cuvânt se potrivește cu explicația „Pe el dormim noaptea”?",
+   "pat",
+   [
+    "scaun",
+    "dulap",
+    "covor"
+   ],
+   "Dormim în pat.",
+   "🛏️"
+  ]
+ ],
+ "greu": [
+  [
+   "Ce cuvânt nou obții dacă schimbi primul sunet din „mac” cu „l”?",
+   "lac",
+   [
+    "sac",
+    "rac",
+    "cal"
+   ],
+   "m→l: lac.",
+   "🔄"
+  ],
+  [
+   "Ce cuvânt nou obții dacă schimbi primul sunet din „cal” cu „m”?",
+   "mal",
+   [
+    "lac",
+    "mac",
+    "cap"
+   ],
+   "cal → mal.",
+   "🔄"
+  ],
+  [
+   "Ce cuvânt nou obții dacă schimbi ultimul sunet din „sat” cu „c”?",
+   "sac",
+   [
+    "sar",
+    "nas",
+    "cas"
+   ],
+   "sat → sac.",
+   "🎒"
+  ],
+  [
+   "Ce cuvânt nou obții dacă schimbi primul sunet din „nas” cu „v”?",
+   "vas",
+   [
+    "sac",
+    "mas",
+    "ras"
+   ],
+   "nas → vas.",
+   "🏺"
+  ],
+  [
+   "Ce cuvânt rămâne din „vase” dacă scoți ultimul sunet?",
+   "vas",
+   [
+    "ase",
+    "vae",
+    "vse"
+   ],
+   "vase → vas.",
+   "🏺"
+  ],
+  [
+   "Care grup de sunete devine alt cuvânt dacă îl citești de la sfârșit?",
+   "lac (devine cal)",
+   [
+    "nas (devine san)",
+    "mic (devine cim)",
+    "vin (devine niv)"
+   ],
+   "lac ↔ cal: ambele au înțeles.",
+   "🔄"
+  ],
+  [
+   "Ce cuvânt are aceleași sunete ca „rac”, dar în altă ordine și cu alt înțeles?",
+   "car",
+   [
+    "rca",
+    "acr",
+    "cra"
+   ],
+   "rac ↔ car.",
+   "🦞"
+  ],
+  [
+   "Ce cuvânt nou obții dacă schimbi primul sunet din „mare” cu „s”?",
+   "sare",
+   [
+    "care",
+    "pare",
+    "rame"
+   ],
+   "mare → sare.",
+   "🧂"
+  ],
+  [
+   "Care cuvânt are două înțelesuri?",
+   "broască (animal și încuietoare)",
+   [
+    "pisică (doar un animal)",
+    "lapte (doar băutură)",
+    "pâine (doar mâncare)"
+   ],
+   "Broasca: animal și încuietoarea ușii.",
+   "🐸"
+  ],
+  [
+   "Ce înțeles are „cheie” în „Am deschis ușa cu cheia.”?",
+   "obiectul cu care descuiem",
+   [
+    "semnul de la începutul cântecului",
+    "răspunsul la o ghicitoare",
+    "un fel de pasăre"
+   ],
+   "Cheia descuie ușa.",
+   "🔑"
+  ],
+  [
+   "Ce înțeles are „broască” în „Broasca ușii s-a stricat.”?",
+   "încuietoarea ușii",
+   [
+    "animalul verde care sare",
+    "o jucărie de pluș",
+    "o pasăre de baltă"
+   ],
+   "Broasca ușii e încuietoarea.",
+   "🚪"
+  ],
+  [
+   "Ce înțeles are „broască” în „Broasca sare în lac.”?",
+   "animalul verde care orăcăie",
+   [
+    "încuietoarea de la ușă",
+    "o pasăre care înoată",
+    "o plantă de baltă"
+   ],
+   "Animalul sare în lac.",
+   "🐸"
+  ],
+  [
+   "Ce înțeles are „lac” în „Tata a dat cu lac pe masă.”?",
+   "un fel de vopsea lucioasă",
+   [
+    "o apă mare și liniștită",
+    "o barcă de pescuit",
+    "un pește mic"
+   ],
+   "Lacul de mobilă e lucios.",
+   "🖌️"
+  ],
+  [
+   "Ce înțeles are „lac” în „Rațele înoată pe lac.”?",
+   "o apă mare, liniștită",
+   [
+    "o vopsea lucioasă",
+    "un nor de ploaie",
+    "o pădure deasă"
+   ],
+   "Rațele înoată pe apă.",
+   "🏞️"
+  ],
+  [
+   "Care propoziție folosește „cal” cu înțelesul de animal?",
+   "Calul paște iarbă pe câmp.",
+   [
+    "Am o pisică în curte.",
+    "Lacul e foarte adânc.",
+    "Merele sunt coapte."
+   ],
+   "Calul e animalul.",
+   "🐴"
+  ],
+  [
+   "Care propoziție conține un grup de sunete fără înțeles?",
+   "Ana are un tasr.",
+   [
+    "Ana are un cal.",
+    "Ana are un pom.",
+    "Ana are un sac."
+   ],
+   "„Tasr” nu înseamnă nimic.",
+   "❓"
+  ],
+  [
+   "Care propoziție are toate cuvintele cu înțeles?",
+   "Lupul doarme în pădure.",
+   [
+    "Lupul dmore în pădure.",
+    "Lupul doarme în dpăure.",
+    "Lplu doarme în pădure."
+   ],
+   "Toate cuvintele înseamnă ceva.",
+   "🐺"
+  ],
+  [
+   "Ce cuvânt trebuie reparat ca propoziția să aibă sens? „Pisica bea talpe.”",
+   "talpe → lapte",
+   [
+    "Pisica → Pisici",
+    "bea → beau",
+    "nu trebuie nimic"
+   ],
+   "Sunetele amestecate: lapte.",
+   "🥛"
+  ],
+  [
+   "Ce cuvânt trebuie reparat? „Mama face o rjăpitură.”",
+   "rjăpitură → prăjitură",
+   [
+    "Mama → Tata",
+    "face → fac",
+    "o → un"
+   ],
+   "Sunetele în ordine: prăjitură.",
+   "🍰"
+  ],
+  [
+   "Ce cuvânt trebuie reparat? „Câinele roade un so.”",
+   "so → os",
+   [
+    "câinele → pisica",
+    "roade → doarme",
+    "un → o"
+   ],
+   "„Os” are înțeles.",
+   "🦴"
+  ],
+  [
+   "Câte cuvinte din „Ana mănâncă un măr.” se potrivesc cu o imagine de obiect?",
+   "1 (măr)",
+   [
+    "2 (Ana, măr)",
+    "3 (Ana, un, măr)",
+    "4 (toate)"
+   ],
+   "Doar mărul e obiect.",
+   "🍎"
+  ],
+  [
+   "Câte cuvinte numesc animale în „Câinele și pisica dorm.”?",
+   "2",
+   [
+    "1",
+    "3",
+    "4"
+   ],
+   "Câinele și pisica.",
+   "🐕"
+  ],
+  [
+   "Câte cuvinte numesc fructe în „Am cumpărat mere, pere și pâine.”?",
+   "2",
+   [
+    "1",
+    "3",
+    "4"
+   ],
+   "Mere și pere.",
+   "🍐"
+  ],
+  [
+   "Câte cuvinte numesc culori în „Am un creion roșu și unul verde.”?",
+   "2",
+   [
+    "1",
+    "3",
+    "4"
+   ],
+   "Roșu și verde.",
+   "🎨"
+  ],
+  [
+   "Care pereche de imagini se potrivește cu „Ursul mănâncă miere.”?",
+   "🐻 și 🍯",
+   [
+    "🐻 și 🍎",
+    "🐝 și 🍯",
+    "🐺 și 🍯"
+   ],
+   "Urs și miere.",
+   "🐻"
+  ],
+  [
+   "Care pereche de imagini se potrivește cu „Pisica prinde șoarecele.”?",
+   "🐱 și 🐭",
+   [
+    "🐶 și 🐭",
+    "🐱 și 🐟",
+    "🐰 și 🐭"
+   ],
+   "Pisică și șoarece.",
+   "🐱"
+  ],
+  [
+   "Care pereche de imagini se potrivește cu „Rața înoată pe lac.”?",
+   "🦆 și 🏞️",
+   [
+    "🐔 și 🏞️",
+    "🦆 și 🌲",
+    "🐟 și 🏞️"
+   ],
+   "Rață și lac.",
+   "🦆"
+  ],
+  [
+   "Care pereche de imagini se potrivește cu „Copilul udă floarea.”?",
+   "🧒 și 🌷",
+   [
+    "🧒 și 🌳",
+    "👵 și 🌷",
+    "🧒 și 🍎"
+   ],
+   "Copil și floare.",
+   "🌷"
+  ],
+  [
+   "Ce propoziție se potrivește cu imaginile 🐝 și 🌻?",
+   "Albina stă pe floarea-soarelui.",
+   [
+    "Fluturele zboară peste lac.",
+    "Ursul doarme în bârlog.",
+    "Pisica bea lapte din castron."
+   ],
+   "Albina și floarea-soarelui.",
+   "🌻"
+  ],
+  [
+   "Ce propoziție se potrivește cu imaginile 👧 și 📖?",
+   "Fetița citește o carte.",
+   [
+    "Băiatul aleargă în parc.",
+    "Fetița mănâncă un măr.",
+    "Bunica tricotează un fular."
+   ],
+   "Fetiță și carte.",
+   "📖"
+  ],
+  [
+   "Ce propoziție se potrivește cu imaginile 🐶 și 🦴?",
+   "Cățelul roade un os.",
+   [
+    "Pisica bea lapte cald.",
+    "Cățelul doarme pe pernă.",
+    "Calul paște iarbă verde."
+   ],
+   "Cățel și os.",
+   "🦴"
+  ],
+  [
+   "Ce cuvânt NU are legătură cu imaginea 🏫?",
+   "piscină",
+   [
+    "elev",
+    "tablă",
+    "bancă"
+   ],
+   "Piscina nu e în clasă.",
+   "🏫"
+  ],
+  [
+   "Ce cuvânt NU are legătură cu imaginea 🌊?",
+   "deșert",
+   [
+    "val",
+    "nisip",
+    "scoică"
+   ],
+   "Deșertul nu e la mare.",
+   "🌊"
+  ],
+  [
+   "Ce cuvânt NU are legătură cu imaginea ❄️?",
+   "plajă",
+   [
+    "sanie",
+    "fulg",
+    "om de zăpadă"
+   ],
+   "Plaja e vara.",
+   "❄️"
+  ],
+  [
+   "Ce cuvânt are legătură cu toate: 🐄, 🥛, 🧀?",
+   "vacă",
+   [
+    "oaie",
+    "capră",
+    "găină"
+   ],
+   "Vaca dă lapte, din lapte facem brânză.",
+   "🐄"
+  ],
+  [
+   "Ce cuvânt are legătură cu toate: 🌧️, ☂️, 💧?",
+   "ploaie",
+   [
+    "soare",
+    "zăpadă",
+    "vânt"
+   ],
+   "Ploaia, umbrela, picăturile.",
+   "🌧️"
+  ],
+  [
+   "Cuvântul „lac” poate avea două înțelesuri.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Apă sau vopsea lucioasă.",
+   "✅"
+  ],
+  [
+   "Dacă schimbăm un sunet dintr-un cuvânt, se poate schimba înțelesul.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Nas – vas.",
+   "✅"
+  ],
+  [
+   "Orice grup de sunete este un cuvânt.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Trebuie să aibă înțeles.",
+   "❌"
+  ],
+  [
+   "„Cal” citit invers dă tot „cal”.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Invers dă „lac”.",
+   "❌"
+  ],
+  [
+   "Ce cuvânt potrivit înlocuiește imaginea? „🐱 bea lapte.”",
+   "Pisica",
+   [
+    "Câinele",
+    "Vaca",
+    "Ursul"
+   ],
+   "🐱 este pisica.",
+   "🐱"
+  ],
+  [
+   "Ce cuvânt potrivit înlocuiește imaginea? „Ana mănâncă o 🍌.”",
+   "banană",
+   [
+    "pară",
+    "portocală",
+    "nucă"
+   ],
+   "🍌 este banana.",
+   "🍌"
+  ],
+  [
+   "Ce cuvânt potrivit înlocuiește imaginea? „Tata conduce 🚗.”",
+   "mașina",
+   [
+    "bicicleta",
+    "trenul",
+    "vaporul"
+   ],
+   "🚗 este mașina.",
+   "🚗"
+  ],
+  [
+   "Ce cuvânt potrivit înlocuiește imaginea? „Pe cer zboară un ✈️.”",
+   "avion",
+   [
+    "elicopter",
+    "balon",
+    "zmeu"
+   ],
+   "✈️ este avionul.",
+   "✈️"
+  ],
+  [
+   "Ce cuvânt potrivit înlocuiește imaginea? „Dan stă pe 🪑.”",
+   "scaun",
+   [
+    "masă",
+    "pat",
+    "canapea"
+   ],
+   "🪑 este scaunul.",
+   "🪑"
+  ],
+  [
+   "Ce cuvânt e format din aceleași sunete ca „mere”, dar în altă ordine, și înseamnă tot ceva?",
+   "rame",
+   [
+    "erme",
+    "mree",
+    "emer"
+   ],
+   "Mere – rame.",
+   "🖼️"
+  ],
+  [
+   "Ce cuvânt se formează din sunetele „a”, „p”, „ă” puse în ordinea potrivită?",
+   "apă",
+   [
+    "păa",
+    "ăap",
+    "aăp"
+   ],
+   "Apă – are înțeles.",
+   "💧"
+  ],
+  [
+   "Câte grupuri de sunete au înțeles: „dor, rod, odr, rdo”?",
+   "2",
+   [
+    "1",
+    "3",
+    "4"
+   ],
+   "„Dor” și „rod” au înțeles.",
+   "2️⃣"
+  ],
+  [
+   "Câte grupuri au înțeles: „cal, lac, alc, cla”?",
+   "2",
+   [
+    "1",
+    "3",
+    "4"
+   ],
+   "Cal și lac.",
+   "2️⃣"
+  ],
+  [
+   "Care cuvânt numește ce se vede în 🌳 și 🍎 împreună?",
+   "pom cu fructe",
+   [
+    "brad de Crăciun",
+    "floare de câmp",
+    "tufă de trandafir"
+   ],
+   "Pomul face mere.",
+   "🌳"
+  ],
+  [
+   "Care cuvânt numește ce se vede în 🧒 și 🎒?",
+   "școlar",
+   [
+    "bucătar",
+    "pescar",
+    "șofer"
+   ],
+   "Copilul cu ghiozdan e școlar.",
+   "🎒"
+  ],
+  [
+   "Care cuvânt numește ce se vede în 👨‍🍳 și 🍲?",
+   "bucătar",
+   [
+    "școlar",
+    "pescar",
+    "zidar"
+   ],
+   "Bucătarul gătește.",
+   "👨‍🍳"
+  ],
+  [
+   "Care cuvânt numește ce se vede în 🎣 și 🐟?",
+   "pescar",
+   [
+    "bucătar",
+    "vânzător",
+    "șofer"
+   ],
+   "Pescarul prinde pești.",
+   "🎣"
+  ],
+  [
+   "Ce cuvânt nou obții dacă schimbi ultimul sunet din „pom” cu „d”?",
+   "pod",
+   [
+    "pot",
+    "poc",
+    "dop"
+   ],
+   "pom → pod.",
+   "🌉"
+  ],
+  [
+   "Ce cuvânt nou obții dacă schimbi primul sunet din „rac” cu „s”?",
+   "sac",
+   [
+    "rac",
+    "car",
+    "lac"
+   ],
+   "rac → sac.",
+   "🎒"
+  ],
+  [
+   "Ce propoziție se potrivește cu imaginile 👵 și 🧶?",
+   "Bunica tricotează cu ghemul de lână.",
+   [
+    "Bunicul taie lemne în curte.",
+    "Bunica udă florile din grădină.",
+    "Mama coace pâine în cuptor."
+   ],
+   "Bunică și ghem.",
+   "🧶"
+  ],
+  [
+   "Care pereche de imagini se potrivește cu „Vaca paște iarbă.”?",
+   "🐄 și 🌿",
+   [
+    "🐑 și 🌿",
+    "🐄 și 🌲",
+    "🐴 și 🌸"
+   ],
+   "Vacă și iarbă.",
+   "🐄"
+  ]
+ ]
+}

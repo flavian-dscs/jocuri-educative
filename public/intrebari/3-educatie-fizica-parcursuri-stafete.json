@@ -1,0 +1,1516 @@
+{
+ "id": "3-educatie-fizica-parcursuri-stafete",
+ "titlu": "Parcursuri aplicative și ștafete pe echipe",
+ "clasa": 3,
+ "materie": "educatie-fizica",
+ "usor": [
+  [
+   "Ce leagă un parcurs bun?",
+   "mai multe deprinderi",
+   [
+    "o singură mișcare, repetată mereu",
+    "doar statul pe loc",
+    "doar cititul"
+   ],
+   "Alergăm, sărim, ne târâm și aruncăm."
+  ],
+  [
+   "Ce semn poate marca o stație?",
+   "un jalon",
+   [
+    "o carte lăsată pe jos",
+    "un ghiozdan plin",
+    "o sticlă de sticlă"
+   ],
+   "Jaloane, cercuri, o coardă întinsă jos."
+  ],
+  [
+   "Ce lăsăm între stații?",
+   "loc liber",
+   [
+    "obiecte tari, ca să fie greu",
+    "apă vărsată",
+    "ghiozdane"
+   ],
+   "Între stații trebuie loc liber."
+  ],
+  [
+   "Ce trebuie să știe fiecare copil despre parcurs?",
+   "de unde pornește și unde se termină",
+   [
+    "doar culoarea jaloanelor din colț",
+    "nimic, merge cum vrea",
+    "doar numele colegilor"
+   ],
+   "Traseul trebuie să fie clar."
+  ],
+  [
+   "Ce verificăm mai întâi la o stație nouă?",
+   "dacă e sigură",
+   [
+    "dacă e cea mai grea din toată sala",
+    "dacă e lungă",
+    "dacă e colorată"
+   ],
+   "Siguranța e pe primul loc."
+  ],
+  [
+   "Pot propune și eu o stație?",
+   "da",
+   [
+    "nu"
+   ],
+   "Spui ideea, iar echipa și profesorul verifică dacă e sigură."
+  ],
+  [
+   "Ce nu punem pe jos într-o stație?",
+   "obiecte tari",
+   [
+    "jaloane moi, din plastic ușor",
+    "cercuri",
+    "o coardă"
+   ],
+   "Fără obiecte tari pe jos."
+  ],
+  [
+   "De unde nu sărim într-un parcurs?",
+   "de la înălțime",
+   [
+    "de pe sol, peste o coardă joasă",
+    "peste un cerc",
+    "peste o pernă"
+   ],
+   "Fără sărituri de la înălțime."
+  ],
+  [
+   "Cu cine faci un mini-parcurs acasă?",
+   "cu un adult",
+   [
+    "singur, noaptea, pe întuneric",
+    "cu un copil foarte mic",
+    "cu animalul de companie"
+   ],
+   "Un adult ne supraveghează."
+  ],
+  [
+   "Pe ce mergi în mini-parcursul de acasă?",
+   "pe o bandă lipită pe podea",
+   [
+    "pe marginea canapelei, sus",
+    "pe masă",
+    "pe pervaz"
+   ],
+   "Banda de pe podea e sigură."
+  ],
+  [
+   "Peste ce sari în mini-parcursul de acasă?",
+   "peste o pernă",
+   [
+    "peste masa din sufragerie",
+    "peste un scaun",
+    "de pe pat"
+   ],
+   "O pernă e moale și joasă."
+  ],
+  [
+   "Pe sub ce te târăști acasă?",
+   "pe sub o eșarfă ținută de adult",
+   [
+    "pe sub pat, printre cutii",
+    "pe sub dulap",
+    "pe sub masa cu veselă"
+   ],
+   "Eșarfa e moale și sigură."
+  ],
+  [
+   "Ce arunci în coș în mini-parcursul de acasă?",
+   "un ghem de șosete",
+   [
+    "o minge grea de baschet",
+    "o farfurie",
+    "o jucărie de metal"
+   ],
+   "Ghemul de șosete nu strică nimic."
+  ],
+  [
+   "Unde stă echipa la ștafeta simplă?",
+   "în coloană, în spatele liniei de start",
+   [
+    "împrăștiată pe tot traseul",
+    "în fața liniei",
+    "afară din sală"
+   ],
+   "În coloană, în spatele liniei."
+  ],
+  [
+   "La ștafeta simplă, când pornește următorul?",
+   "când îi atinge palma colegul",
+   [
+    "când vrea el, oricând",
+    "când aude aplauze",
+    "când pleacă primul"
+   ],
+   "Atingerea palmei e semnalul."
+  ],
+  [
+   "Ce predăm la ștafeta cu obiect?",
+   "un bețișor sau o minge",
+   [
+    "o ladă grea de gimnastică",
+    "o bancă",
+    "un scaun"
+   ],
+   "Un obiect ușor."
+  ],
+  [
+   "Cum întinde mâna cel care primește obiectul?",
+   "cu palma deschisă",
+   [
+    "cu pumnul strâns, ca să-l lovească",
+    "cu mâna la spate",
+    "cu mâna în buzunar"
+   ],
+   "Palma deschisă primește obiectul."
+  ],
+  [
+   "La ștafeta cu obiect, când pornește colegul următor?",
+   "când ține obiectul",
+   [
+    "când îl vede pe coleg venind",
+    "când vrea el",
+    "când aude fluierul"
+   ],
+   "Pornim doar după ce ținem bine obiectul."
+  ],
+  [
+   "Ai scăpat mingea pe traseu. Ce faci?",
+   "o ridic și continui",
+   [
+    "o las acolo și alerg mai departe",
+    "o împing cu piciorul",
+    "mă opresc și plâng"
+   ],
+   "O ridici tu și continui de acolo."
+  ],
+  [
+   "De unde continui după ce ai ridicat mingea?",
+   "din locul în care a căzut",
+   [
+    "de la linia de start, de la capăt",
+    "de la sosire",
+    "de unde vreau"
+   ],
+   "Continuăm din locul în care a căzut."
+  ],
+  [
+   "Ai dărâmat un jalon. Ce faci?",
+   "îl pun la loc",
+   [
+    "îl las jos și alerg mai departe",
+    "îl arunc",
+    "îl ascund"
+   ],
+   "Jalonul se pune la loc."
+  ],
+  [
+   "Ce fac colegii cât timp aleargă un coechipier?",
+   "îl încurajează",
+   [
+    "ies pe traseu, lângă el",
+    "se joacă de-a prinselea",
+    "pleacă"
+   ],
+   "Îl încurajăm pe nume."
+  ],
+  [
+   "Unde stau colegii care își așteaptă rândul?",
+   "în spatele liniei",
+   [
+    "pe traseu, lângă stații",
+    "lângă jalon",
+    "la sosire"
+   ],
+   "În spatele liniei de start."
+  ],
+  [
+   "Cum își încurajează colegii coechipierul?",
+   "pe nume",
+   [
+    "cu fluierături și huiduieli",
+    "trăgându-l de mână",
+    "împingându-l"
+   ],
+   "Îl strigăm frumos, pe nume."
+  ],
+  [
+   "Câte ture aleargă fiecare copil la ștafetă?",
+   "o dată",
+   [
+    "de trei ori, doar cei rapizi",
+    "niciodată, doar cei mai buni",
+    "de câte ori vrea"
+   ],
+   "Toți aleargă, fiecare o dată."
+  ],
+  [
+   "Cine câștigă ștafeta?",
+   "echipa rapidă și corectă",
+   [
+    "echipa cea mai gălăgioasă din sală",
+    "doar cel mai rapid copil",
+    "echipa cu tricouri noi"
+   ],
+   "Rapid și corect."
+  ],
+  [
+   "O echipă a ajuns prima, dar a sărit o stație. Ce se întâmplă?",
+   "primește penalizare",
+   [
+    "câștigă oricum, a fost prima",
+    "repetă doar startul",
+    "nu se întâmplă nimic"
+   ],
+   "Greșelile aduc penalizări."
+  ],
+  [
+   "Ce aduce penalizare la ștafetă?",
+   "o stație sărită",
+   [
+    "încurajarea colegilor pe nume",
+    "alergarea rapidă",
+    "predarea corectă"
+   ],
+   "Stație sărită, jalon lăsat jos, predare greșită."
+  ],
+  [
+   "La ștafeta în suveică, cum sunt așezate grupele?",
+   "față în față, la capete",
+   [
+    "una lângă alta, la start",
+    "amestecate pe traseu",
+    "în cerc"
+   ],
+   "Două grupe, față în față."
+  ],
+  [
+   "La ștafeta în suveică, după predare unde mergi?",
+   "la coada coloanei",
+   [
+    "acasă, că am terminat",
+    "înapoi la start, în fugă",
+    "pe traseu"
+   ],
+   "Te așezi la coada coloanei din fața ta."
+  ],
+  [
+   "Cine stabilește ordinea în echipă?",
+   "echipa, împreună",
+   [
+    "doar cel mai rapid copil, singur",
+    "nimeni",
+    "colegii din altă echipă"
+   ],
+   "Echipa își face un plan."
+  ],
+  [
+   "Adevărat sau fals: la ștafetă, următorul poate porni înainte de predare.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Pornim doar după predare."
+  ],
+  [
+   "Adevărat sau fals: echipa câștigă împreună, rapid și corect.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Viteza și corectitudinea contează."
+  ],
+  [
+   "Ce înseamnă un traseu „clar”?",
+   "se vede ușor pe unde treci",
+   [
+    "e foarte întunecat și greu de văzut",
+    "nu are jaloane",
+    "se schimbă mereu"
+   ],
+   "Jaloane colorate, semne ușor de văzut."
+  ],
+  [
+   "Ce obiect poate marca o stație de săritură?",
+   "o coardă întinsă jos",
+   [
+    "o bancă înaltă pusă vertical",
+    "o masă",
+    "un dulap"
+   ],
+   "Coarda joasă e un obstacol sigur."
+  ],
+  [
+   "Ce face profesorul la finalul ștafetei?",
+   "anunță ordinea și numără greșelile",
+   [
+    "pleacă din sală fără să spună nimic",
+    "dă premii doar celui mai rapid",
+    "nu face nimic"
+   ],
+   "Rapid și corect."
+  ],
+  [
+   "Ce e un parcurs aplicativ?",
+   "un traseu cu mai multe stații",
+   [
+    "o singură alergare în linie dreaptă",
+    "un joc de masă",
+    "o temă scrisă"
+   ],
+   "Stații cu deprinderi diferite."
+  ],
+  [
+   "Ce poți face la o stație de echilibru?",
+   "mers pe o bancă",
+   [
+    "aruncare la coș, de departe",
+    "sprint de 30 m",
+    "somn"
+   ],
+   "Banca e o stație de echilibru."
+  ],
+  [
+   "Ce poți face la o stație de târâre?",
+   "trec pe sub o sfoară",
+   [
+    "sar peste ladă, cu elan",
+    "urc pe scară",
+    "arunc mingea"
+   ],
+   "Pe sub, aproape de sol."
+  ],
+  [
+   "Ce poți face la o stație de aruncare?",
+   "arunc mingea în coș",
+   [
+    "trec pe sub bancă",
+    "merg pe vârfuri",
+    "sar coarda"
+   ],
+   "Aruncăm la țintă."
+  ],
+  [
+   "Ce poți face la o stație de săritură?",
+   "sar peste un cerc",
+   [
+    "mă târăsc pe burtă",
+    "pasez mingea",
+    "mă cațăr pe scară"
+   ],
+   "Sărim peste obstacole joase."
+  ],
+  [
+   "Ce faci dacă un coleg din echipa ta greșește predarea?",
+   "îl încurajez",
+   [
+    "îl cert în fața tuturor",
+    "plec din echipă",
+    "râd de el"
+   ],
+   "Echipa se sprijină."
+  ],
+  [
+   "Cum stă coloana la start?",
+   "unul în spatele altuia",
+   [
+    "unul lângă altul, în rând",
+    "în cerc",
+    "împrăștiați"
+   ],
+   "Coloana: unul după altul."
+  ],
+  [
+   "De ce stăm în spatele liniei de start?",
+   "ca să nu încurcăm alergătorul",
+   [
+    "ca să vedem mai bine tavanul",
+    "ca să ne odihnim",
+    "pentru că e mai cald"
+   ],
+   "Traseul trebuie liber."
+  ],
+  [
+   "Ce faci cu bețișorul de ștafetă după ce l-ai primit?",
+   "îl țin bine și alerg",
+   [
+    "îl arunc înainte, spre sosire",
+    "îl las jos",
+    "îl dau înapoi"
+   ],
+   "Îl ținem bine."
+  ],
+  [
+   "Ce înseamnă „ștafetă”?",
+   "o întrecere pe echipe, cu predare",
+   [
+    "un joc individual, de unul singur",
+    "un exercițiu de respirație",
+    "o pauză"
+   ],
+   "Colegii aleargă pe rând și predau."
+  ],
+  [
+   "Cine verifică siguranța unei stații propuse de un elev?",
+   "echipa și profesorul",
+   [
+    "doar elevul care a propus-o",
+    "nimeni",
+    "o altă clasă"
+   ],
+   "Împreună verificăm."
+  ],
+  [
+   "Cum alergăm la ștafetă?",
+   "repede, dar atent",
+   [
+    "cu ochii închiși, ca să fie greu",
+    "împingând colegii",
+    "pe lângă traseu"
+   ],
+   "Rapid și corect."
+  ],
+  [
+   "Ce nu facem când aleargă colegul?",
+   "nu ieșim pe traseu",
+   [
+    "nu-l încurajăm deloc, nici pe nume",
+    "nu stăm în coloană",
+    "nu ne uităm"
+   ],
+   "Colegii stau în spatele liniei."
+  ],
+  [
+   "Ce poziție e „stând”?",
+   "în picioare",
+   [
+    "culcat pe spate, pe saltea",
+    "așezat pe bancă",
+    "în genunchi"
+   ],
+   "Stând înseamnă în picioare."
+  ],
+  [
+   "Ce poziție e „pe genunchi”?",
+   "sprijinit pe genunchi",
+   [
+    "în picioare, drept",
+    "culcat pe burtă",
+    "așezat pe scaun"
+   ],
+   "Una dintre pozițiile fundamentale."
+  ],
+  [
+   "Ce mișcare e o „răsucire”?",
+   "rotesc trunchiul spre o parte",
+   [
+    "sar în lungime, cu elan",
+    "alerg drept înainte",
+    "stau nemișcat"
+   ],
+   "Răsucirea întoarce trunchiul."
+  ]
+ ],
+ "normal": [
+  [
+   "Ordonează ștafeta simplă.",
+   "pornesc, fac traseul, mă întorc, ating palma",
+   [
+    "ating palma, apoi pornesc",
+    "mă întorc, apoi fac traseul",
+    "pornesc înainte de semnal"
+   ],
+   "Traseu, întoarcere, atingerea palmei."
+  ],
+  [
+   "Andrei pornește înainte să-i atingă colegul palma. Ce se întâmplă?",
+   "echipa primește penalizare",
+   [
+    "echipa câștigă un punct în plus",
+    "nu se întâmplă nimic",
+    "Andrei e lăudat"
+   ],
+   "Pornim doar după predare."
+  ],
+  [
+   "Ioana scapă mingea și o împinge cu piciorul înainte. Ce greșește?",
+   "trebuie s-o ridice și să continue",
+   [
+    "nu greșește nimic",
+    "trebuia s-o lase acolo",
+    "trebuia s-o arunce"
+   ],
+   "O ridicăm și continuăm."
+  ],
+  [
+   "Mihai dărâmă un jalon și aleargă mai departe. Ce trebuia?",
+   "să-l pună la loc",
+   [
+    "să-l lovească și mai departe de traseu",
+    "să-l ascundă",
+    "să-l lase"
+   ],
+   "Jalonul căzut aduce penalizare."
+  ],
+  [
+   "Un coleg iese pe traseu ca să-l tragă de mână pe coechipier. E corect?",
+   "nu",
+   [
+    "da"
+   ],
+   "Colegii stau în spatele liniei."
+  ],
+  [
+   "La ștafeta cu obiect, colegul aleargă cu bețișorul, dar tu pleci înainte să-l prinzi. Ce se întâmplă?",
+   "predare greșită",
+   [
+    "ai câștigat timp și puncte pentru echipă",
+    "nimic, e voie",
+    "profesorul te laudă"
+   ],
+   "Pornim doar când ținem obiectul."
+  ],
+  [
+   "De ce întindem mâna cu palma deschisă la ștafeta cu obiect?",
+   "ca să primim ușor obiectul",
+   [
+    "ca să salutăm echipa adversă",
+    "ca să ne odihnim mâna",
+    "ca să-l scăpăm"
+   ],
+   "Palma deschisă primește sigur."
+  ],
+  [
+   "La ștafeta în suveică, unde predai obiectul?",
+   "primului din grupa din față",
+   [
+    "ultimului copil din grupa ta, de la start",
+    "profesorului",
+    "nimănui, îl las jos"
+   ],
+   "Alergăm spre grupa din față."
+  ],
+  [
+   "De ce aleargă toți copiii, chiar dacă unii sunt mai rapizi?",
+   "ștafeta e a întregii echipe",
+   [
+    "ca să piardă echipa mai repede",
+    "e o regulă fără sens",
+    "ca să obosim"
+   ],
+   "Toți participă."
+  ],
+  [
+   "Ce face o echipă bună înainte de ștafetă?",
+   "își face un plan",
+   [
+    "se ceartă cine e cel mai bun",
+    "nu vorbește deloc",
+    "pleacă acasă"
+   ],
+   "Stabilim ordinea împreună."
+  ],
+  [
+   "O echipă termină a doua, dar fără nicio greșeală. Alta termină prima, cu 3 penalizări. Cine poate câștiga?",
+   "echipa a doua, corectă",
+   [
+    "sigur echipa cu penalizări, a fost prima",
+    "niciuna",
+    "amândouă la egalitate, mereu"
+   ],
+   "Penalizările contează."
+  ],
+  [
+   "Ce stație propusă nu e sigură?",
+   "săritură de pe o masă",
+   [
+    "mers pe o bandă lipită pe podea",
+    "târâre pe sub o eșarfă",
+    "aruncare în coș"
+   ],
+   "Fără sărituri de la înălțime."
+  ],
+  [
+   "Ce stație propusă e sigură?",
+   "sărituri peste cercuri pe podea",
+   [
+    "săritură de pe dulap pe saltea",
+    "mers pe spătarul băncii",
+    "târâre printre sticle"
+   ],
+   "Obstacole joase și moi."
+  ],
+  [
+   "Ce faci dacă vezi o stație cu un obiect tare pe jos?",
+   "anunț profesorul",
+   [
+    "sar peste el cu elan mare",
+    "îl lovesc cu piciorul",
+    "nu spun nimic"
+   ],
+   "Siguranța înainte de toate."
+  ],
+  [
+   "Care e rolul jaloanelor colorate?",
+   "arată clar traseul",
+   [
+    "fac sala mai frumoasă și atât",
+    "sunt ținte pentru lovituri",
+    "nu au niciun rol"
+   ],
+   "Traseul trebuie să se vadă clar."
+  ],
+  [
+   "Ce deprinderi poate lega un parcurs?",
+   "alergare, săritură, târâre, aruncare",
+   [
+    "doar cititul și scrisul",
+    "doar somnul",
+    "doar statul pe bancă"
+   ],
+   "Mai multe deprinderi."
+  ],
+  [
+   "Care e un parcurs bun pentru acasă, cu un adult?",
+   "bandă pe podea, pernă, eșarfă, coș",
+   [
+    "săritură de pe pat",
+    "alergare pe scări",
+    "aruncări în geam"
+   ],
+   "Toate obiectele moi și sigure."
+  ],
+  [
+   "Ce faci dacă greșești o stație și sari peste ea?",
+   "mă întorc și o fac",
+   [
+    "merg mai departe, nimeni nu vede",
+    "mă opresc și plâng",
+    "plec din joc"
+   ],
+   "Stația sărită aduce penalizare."
+  ],
+  [
+   "Ce înseamnă să fii „corect” la ștafetă?",
+   "respecți toate regulile",
+   [
+    "alergi cel mai repede",
+    "câștigi cu orice preț",
+    "îi împingi pe ceilalți"
+   ],
+   "Rapid și corect."
+  ],
+  [
+   "Echipa ta a pierdut. Ce faci?",
+   "felicit echipa câștigătoare",
+   [
+    "mă supăr și arunc bețișorul",
+    "dau vina pe un coleg",
+    "plec fără să salut"
+   ],
+   "Ne felicităm unii pe alții."
+  ],
+  [
+   "Care e diferența dintre ștafeta simplă și cea cu obiect?",
+   "palma vs. obiectul predat",
+   [
+    "nu e nicio diferență între ele, doar numele",
+    "la cea simplă alergăm de două ori",
+    "la cea cu obiect nu predăm"
+   ],
+   "Palmă vs. obiect."
+  ],
+  [
+   "Care e diferența dintre ștafeta cu obiect și cea în suveică?",
+   "în suveică grupele stau față în față",
+   [
+    "în suveică nu există niciun obiect de predat",
+    "în suveică aleargă doar unul",
+    "nu e nicio diferență"
+   ],
+   "Două grupe, față în față."
+  ],
+  [
+   "Care pereche e corectă?",
+   "suveică – grupe față în față",
+   [
+    "ștafetă simplă – predăm o minge",
+    "ștafetă cu obiect – atingem palma",
+    "suveică – stăm toți la start"
+   ],
+   "Suveica are grupe față în față."
+  ],
+  [
+   "Care pereche se potrivește?",
+   "ștafetă simplă – atingem palma",
+   [
+    "ștafetă cu obiect – atingem palma",
+    "suveică – grupe una lângă alta",
+    "ștafetă simplă – predăm bețișorul"
+   ],
+   "Ștafeta simplă se face prin atingere."
+  ],
+  [
+   "Care pereche nu se potrivește?",
+   "ștafetă cu obiect – pornim când vedem colegul",
+   [
+    "ștafetă cu obiect – pornim când ținem obiectul",
+    "ștafetă simplă – pornim la atingere",
+    "suveică – mergem la coada coloanei"
+   ],
+   "Pornim doar după ce ținem obiectul."
+  ],
+  [
+   "Care e o deprindere de stabilitate?",
+   "balansarea brațelor",
+   [
+    "alergarea în linie dreaptă",
+    "aruncarea la coș",
+    "săritura în lungime"
+   ],
+   "Stabilitate: îndoire, întindere, răsucire, întoarcere, balansare."
+  ],
+  [
+   "Care e o deprindere de locomoție?",
+   "alergarea",
+   [
+    "balansarea brațelor pe loc",
+    "răsucirea trunchiului",
+    "aruncarea"
+   ],
+   "Locomoția ne mută dintr-un loc în altul."
+  ],
+  [
+   "Care e o deprindere de manipulare?",
+   "aruncarea mingii",
+   [
+    "mersul pe vârfuri",
+    "răsucirea trunchiului",
+    "săritura"
+   ],
+   "Manipularea folosește obiecte."
+  ],
+  [
+   "Ce înseamnă „întoarcere” ca deprindere de stabilitate?",
+   "mă rotesc pe loc",
+   [
+    "alerg drept înainte, fără nicio oprire",
+    "arunc mingea",
+    "sar în lungime"
+   ],
+   "Ne întoarcem pe loc."
+  ],
+  [
+   "Ce înseamnă „îndoire”?",
+   "aplec sau strâng o parte a corpului",
+   [
+    "arunc obiectul cât mai departe de mine",
+    "alerg în cerc",
+    "stau nemișcat"
+   ],
+   "De exemplu, aplecarea trunchiului."
+  ],
+  [
+   "Ce poziție e „așezat”?",
+   "pe șezut",
+   [
+    "în picioare, pe vârfuri",
+    "culcat pe burtă",
+    "pe genunchi"
+   ],
+   "Poziție fundamentală."
+  ],
+  [
+   "Ce poziție e „culcat”?",
+   "întins pe spate sau pe burtă",
+   [
+    "în picioare",
+    "așezat pe scaun",
+    "ghemuit"
+   ],
+   "Poziție fundamentală."
+  ],
+  [
+   "Cum încurajăm un coleg mai lent?",
+   "„Hai, Matei, poți!”",
+   [
+    "„Ești cel mai lent, grăbește-te!”",
+    "„Din cauza ta pierdem!”",
+    "nu spunem nimic"
+   ],
+   "Încurajăm frumos, pe nume."
+  ],
+  [
+   "De ce numără profesorul și greșelile, nu doar timpul?",
+   "ca să câștige cine e corect",
+   [
+    "ca să fie mai lungă ora de sport",
+    "ca să-i supere pe copii",
+    "nu le numără"
+   ],
+   "Câștigă cine e rapid și corect."
+  ],
+  [
+   "Unde se așază copilul care a predat obiectul la suveică?",
+   "la coada coloanei din față",
+   [
+    "în fruntea coloanei lui",
+    "pe traseu",
+    "pe bancă, afară"
+   ],
+   "Se așază la coada coloanei."
+  ],
+  [
+   "Ce se întâmplă dacă doi copii aleargă deodată pe același traseu?",
+   "se pot ciocni",
+   [
+    "ștafeta merge mai repede și mai bine",
+    "e mai sigur",
+    "nu se întâmplă nimic"
+   ],
+   "Pornim pe rând."
+  ],
+  [
+   "Echipa A are 6 copii. Fiecare aleargă o dată. Câte ture face echipa?",
+   "6",
+   [
+    "1",
+    "3",
+    "12"
+   ],
+   "Fiecare copil aleargă o tură."
+  ],
+  [
+   "Echipa are 8 copii, împărțiți egal în 2 grupe la suveică. Câți copii are o grupă?",
+   "4",
+   [
+    "8",
+    "2",
+    "6"
+   ],
+   "8 : 2 = 4."
+  ],
+  [
+   "Parcursul are 5 stații. Ai trecut de 3. Câte au mai rămas?",
+   "2",
+   [
+    "8",
+    "3",
+    "1"
+   ],
+   "5 − 3 = 2."
+  ],
+  [
+   "Adevărat sau fals: la o ștafetă, aleargă doar cei mai rapizi din echipă.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Toți aleargă, fiecare o dată."
+  ],
+  [
+   "Adevărat sau fals: o stație nouă se verifică întâi dacă e sigură.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Siguranța e primul lucru verificat."
+  ],
+  [
+   "Ce greșește echipa care pune cel mai rapid copil să alerge de două ori?",
+   "trebuie ca toți să alerge o dată",
+   [
+    "nu greșește, e o idee foarte bună",
+    "trebuia de trei ori",
+    "nimic"
+   ],
+   "Toți aleargă o dată."
+  ],
+  [
+   "Ce poți propune ca stație nouă, sigură?",
+   "slalom printre jaloane",
+   [
+    "săritură de pe ladă înaltă, fără saltea",
+    "cățărare pe coșul de baschet",
+    "mers pe pervaz"
+   ],
+   "Slalomul e sigur."
+  ],
+  [
+   "Ce faci înainte de ștafetă, dacă ai șiretul dezlegat?",
+   "îl leg",
+   [
+    "alerg oricum, cu grijă",
+    "îl scot",
+    "cer altcuiva să alerge"
+   ],
+   "Șiretul legat ne ferește de căzături."
+  ],
+  [
+   "De ce nu tragem coechipierul de mână pe traseu?",
+   "e periculos și interzis",
+   [
+    "e prea obositor pentru noi, cei din coloană",
+    "nu ne place",
+    "e voie, dacă e lent"
+   ],
+   "Colegii stau în spatele liniei."
+  ],
+  [
+   "Ce înseamnă să încurajezi „pe nume”?",
+   "îl strig cu numele lui",
+   [
+    "strig numele echipei adverse, cât pot de tare",
+    "strig doar „hei”",
+    "nu strig nimic"
+   ],
+   "„Hai, Ana!”"
+  ],
+  [
+   "Cine pornește primul la ștafetă?",
+   "cel stabilit în planul echipei",
+   [
+    "cel care țipă cel mai tare",
+    "cel mai înalt, mereu",
+    "cine apucă primul"
+   ],
+   "Ordinea se stabilește împreună."
+  ],
+  [
+   "Ce exercițiu de stabilitate poate fi o stație?",
+   "balansări de brațe pe un picior",
+   [
+    "o alergare de 50 m în linie dreaptă",
+    "o aruncare la coș",
+    "o săritură în lungime"
+   ],
+   "Stabilitatea se exersează pe loc."
+  ],
+  [
+   "Ce poți folosi ca linie de start?",
+   "o bandă lipită pe jos",
+   [
+    "o bancă pusă de-a curmezișul",
+    "un ghiozdan",
+    "o sticlă"
+   ],
+   "Linia trebuie să fie plată și clară."
+  ],
+  [
+   "Ce fac colegii care au terminat de alergat?",
+   "rămân și îi încurajează",
+   [
+    "pleacă la vestiar, pentru că au terminat",
+    "ies pe traseu",
+    "se joacă cu mingea"
+   ],
+   "Echipa rămâne împreună."
+  ]
+ ],
+ "greu": [
+  [
+   "Care nu e o penalizare la ștafetă?",
+   "încurajarea colegului",
+   [
+    "o stație sărită",
+    "un jalon lăsat jos",
+    "o predare greșită"
+   ],
+   "Încurajarea e un lucru bun."
+  ],
+  [
+   "Care regulă nu face parte din ștafetă?",
+   "cel mai rapid aleargă de două ori",
+   [
+    "pornim doar după predare",
+    "colegii stau în spatele liniei",
+    "ridicăm mingea scăpată și continuăm"
+   ],
+   "Toți aleargă o dată."
+  ],
+  [
+   "Care stație nu se potrivește cu celelalte?",
+   "săritură de pe dulap",
+   [
+    "târâre pe sub o eșarfă",
+    "mers pe o bandă",
+    "aruncare în coș"
+   ],
+   "Celelalte sunt sigure."
+  ],
+  [
+   "Echipa A: 50 de secunde și 2 penalizări de câte 5 secunde. Echipa B: 55 de secunde, fără penalizări. Cine câștigă?",
+   "echipa B",
+   [
+    "echipa A",
+    "egalitate",
+    "niciuna"
+   ],
+   "A: 50 + 10 = 60 de secunde, B: 55."
+  ],
+  [
+   "Echipa A: 46 de secunde, o penalizare de 5 secunde. Echipa B: 52 de secunde, fără penalizări. Cine câștigă?",
+   "echipa A",
+   [
+    "echipa B",
+    "egalitate",
+    "niciuna"
+   ],
+   "A: 46 + 5 = 51, mai puțin decât 52 al echipei B."
+  ],
+  [
+   "Echipa A: 40 de secunde + 3 penalizări de câte 5 secunde. Ce timp final are?",
+   "55 de secunde",
+   [
+    "43 de secunde",
+    "45 de secunde",
+    "60 de secunde"
+   ],
+   "40 + 15 = 55."
+  ],
+  [
+   "Echipa B: 45 de secunde + 2 penalizări de câte 3 secunde. Ce timp final are?",
+   "51 de secunde",
+   [
+    "47 de secunde",
+    "50 de secunde",
+    "48 de secunde"
+   ],
+   "45 + 6 = 51."
+  ],
+  [
+   "La suveică sunt 10 copii, câte 5 în fiecare grupă. Fiecare aleargă o dată. Câte predări sunt până la ultimul alergător?",
+   "9",
+   [
+    "10",
+    "5",
+    "4"
+   ],
+   "Între 10 alergători sunt 9 predări."
+  ],
+  [
+   "O ștafetă are 6 alergători. Câte predări sunt?",
+   "5",
+   [
+    "6",
+    "7",
+    "3"
+   ],
+   "Ultimul nu mai predă."
+  ],
+  [
+   "Parcursul are 4 stații și fiecare copil din cei 5 ai echipei îl face o dată. Câte stații trec în total?",
+   "20",
+   [
+    "9",
+    "15",
+    "25"
+   ],
+   "4 × 5 = 20."
+  ],
+  [
+   "Traseul are 3 stații, iar fiecare stație durează cam 10 secunde. Cât durează traseul?",
+   "cam 30 de secunde",
+   [
+    "cam 13 secunde",
+    "cam 10 secunde",
+    "cam 3 minute și jumătate"
+   ],
+   "3 × 10 = 30."
+  ],
+  [
+   "Ordonează ștafeta cu obiect.",
+   "primesc obiectul, îl țin bine, alerg, îl predau",
+   [
+    "alerg, apoi primesc obiectul, apoi îl țin",
+    "predau înainte să alerg",
+    "pornesc când văd colegul venind"
+   ],
+   "Pornim doar cu obiectul în mână."
+  ],
+  [
+   "Ordonează pașii pentru o stație propusă de tine.",
+   "spun ideea, o verificăm, o construim",
+   [
+    "o construiesc singur, apoi le spun și celorlalți",
+    "sar direct pe ea",
+    "nu spun nimic"
+   ],
+   "Ideea, verificarea, construirea."
+  ],
+  [
+   "Ce ar trebui să schimbe o echipă care câștigă mereu, dar cu multe penalizări?",
+   "să fie mai atentă la reguli",
+   [
+    "să alerge și mai repede, oricum",
+    "să sară mai multe stații",
+    "nimic"
+   ],
+   "Câștigă cine e rapid și corect."
+  ],
+  [
+   "Ce ar trebui să schimbe o echipă corectă, dar lentă?",
+   "să exerseze predarea și traseul",
+   [
+    "să sară peste stații, ca să fie rapidă",
+    "să plece înainte de predare",
+    "să renunțe"
+   ],
+   "Exercițiul aduce viteza."
+  ],
+  [
+   "De ce predarea e un moment important la ștafetă?",
+   "acolo se pierde timp",
+   [
+    "acolo se termină ștafeta pentru toată echipa",
+    "acolo ne odihnim",
+    "nu e important"
+   ],
+   "Predarea bună câștigă timp."
+  ],
+  [
+   "Ce înseamnă un plan bun de echipă?",
+   "fiecare știe când pornește",
+   [
+    "toți pornesc deodată, ca să termine repede",
+    "doar unul aleargă",
+    "fără reguli"
+   ],
+   "Plan, ordine, roluri."
+  ],
+  [
+   "Un coechipier e trist că a greșit. Ce îi spui?",
+   "„Se întâmplă!”",
+   [
+    "„Din cauza ta am pierdut!”",
+    "„Nu mai alergi niciodată.”",
+    "nimic, îl ignor"
+   ],
+   "Încurajăm."
+  ],
+  [
+   "Ce deprindere de stabilitate e la stația „ne întoarcem pe loc la 180°”?",
+   "întoarcerea",
+   [
+    "aruncarea mingii la țintă",
+    "târârea pe burtă",
+    "săritura în lungime"
+   ],
+   "Întoarcerea pe loc."
+  ],
+  [
+   "Ce deprindere de stabilitate e la „ne aplecăm să atingem vârfurile”?",
+   "îndoirea",
+   [
+    "balansarea brațelor",
+    "întoarcerea",
+    "alergarea"
+   ],
+   "Ne îndoim trunchiul."
+  ],
+  [
+   "Ce deprindere de stabilitate e la „ne întindem în sus, pe vârfuri”?",
+   "întinderea",
+   [
+    "răsucirea trunchiului",
+    "îndoirea",
+    "târârea"
+   ],
+   "Ne întindem cât putem."
+  ],
+  [
+   "Care potrivire e greșită?",
+   "aruncarea – deprindere de stabilitate",
+   [
+    "aruncarea – manipulare",
+    "alergarea – locomoție",
+    "răsucirea – stabilitate"
+   ],
+   "Aruncarea e manipulare."
+  ],
+  [
+   "Care potrivire e corectă?",
+   "săritura – locomoție",
+   [
+    "săritura – manipulare",
+    "balansarea – locomoție",
+    "prinderea – stabilitate"
+   ],
+   "Săritura ne deplasează."
+  ],
+  [
+   "Un parcurs are: alergare, aruncare, răsucire. Ce tipuri de deprinderi are?",
+   "locomoție, manipulare, stabilitate",
+   [
+    "doar locomoție, fiindcă alergăm",
+    "doar stabilitate",
+    "doar manipulare"
+   ],
+   "Câte una din fiecare."
+  ],
+  [
+   "Ce stație ai adăuga ca parcursul să aibă și manipulare?",
+   "aruncarea unui săculeț în cerc",
+   [
+    "mers pe vârfuri, fără niciun obiect",
+    "răsucirea trunchiului",
+    "alergare în linie"
+   ],
+   "Manipulăm un obiect."
+  ],
+  [
+   "Ce stație ai adăuga ca parcursul să aibă și stabilitate?",
+   "stat 5 secunde într-un picior",
+   [
+    "alergare până la jalon și înapoi, repede",
+    "aruncare la coș",
+    "pasă de la piept"
+   ],
+   "Echilibrul e stabilitate."
+  ],
+  [
+   "Care e cea mai sigură variantă pentru o stație de săritură?",
+   "peste o coardă ținută jos, pe podea",
+   [
+    "de pe o bancă înaltă pe podea goală",
+    "peste o masă",
+    "de pe ladă, cu capul înainte"
+   ],
+   "Obstacol jos."
+  ],
+  [
+   "Ce faci dacă la suveică ai uitat la ce coloană să te așezi?",
+   "mă așez la coada coloanei din fața mea",
+   [
+    "mă întorc la start, în fruntea coloanei mele",
+    "stau pe traseu",
+    "plec"
+   ],
+   "După predare, la coada coloanei din față."
+  ],
+  [
+   "Echipa are 7 copii. Ce face ca toți să alerge o dată, într-o ordine bună?",
+   "își face o listă cu ordinea",
+   [
+    "aleargă doar 3 dintre ei",
+    "aleargă cine vrea, la întâmplare",
+    "nu aleargă nimeni"
+   ],
+   "Planul echipei."
+  ],
+  [
+   "Ce greșește un copil care strigă la colegul lent „Ești prea încet!”?",
+   "descurajează în loc să încurajeze",
+   [
+    "nu greșește, îl ajută să grăbească",
+    "trebuia să-l tragă de mână",
+    "trebuia să iasă pe traseu"
+   ],
+   "Încurajăm frumos."
+  ],
+  [
+   "Completează: La ștafeta cu obiect, pornim doar după ce ___ bine obiectul.",
+   "ținem",
+   [
+    "vedem",
+    "aruncăm",
+    "scăpăm"
+   ],
+   "Ținem obiectul."
+  ],
+  [
+   "Completează: Dacă scăpăm mingea, o ___ și continuăm.",
+   "ridicăm",
+   [
+    "împingem",
+    "lăsăm",
+    "lovim"
+   ],
+   "O ridicăm noi."
+  ],
+  [
+   "Completează: Câștigă echipa rapidă și ___.",
+   "corectă",
+   [
+    "gălăgioasă",
+    "înaltă",
+    "supărată"
+   ],
+   "Rapid și corect."
+  ],
+  [
+   "Adevărat sau fals: la ștafeta simplă, atingerea palmei e semnalul de plecare.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Atingerea palmei."
+  ],
+  [
+   "Adevărat sau fals: dacă ai scăpat mingea, poți continua de la sosire.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Continuăm din locul în care a căzut."
+  ],
+  [
+   "Ce greșește o echipă care pune obiecte tari pe jos ca obstacole?",
+   "e periculos, se pot lovi",
+   [
+    "e prea ușor pentru copii",
+    "e prea frumos",
+    "nimic"
+   ],
+   "Fără obiecte tari."
+  ],
+  [
+   "De ce traseul trebuie să aibă un final clar?",
+   "ca să știm unde predăm",
+   [
+    "ca să fie mai frumos de privit din tribună",
+    "ca să ne pierdem",
+    "nu trebuie"
+   ],
+   "Fiecare știe unde se termină."
+  ],
+  [
+   "Ce s-ar întâmpla fără jaloane pe traseu?",
+   "s-ar încurca stațiile",
+   [
+    "traseul ar fi mult mai clar pentru toți",
+    "ar fi mai sigur",
+    "nimic"
+   ],
+   "Jaloanele arată traseul."
+  ],
+  [
+   "Ce reacție e potrivită când echipa ta câștigă?",
+   "dăm mâna cu adversarii",
+   [
+    "râdem de echipa care a pierdut",
+    "strigăm „Sunteți slabi!”",
+    "plecăm fără salut"
+   ],
+   "Fair-play."
+  ],
+  [
+   "Ce faci dacă vezi că un coleg din altă echipă a sărit o stație?",
+   "îi spun profesorului, calm",
+   [
+    "strig și îl împing",
+    "sar și eu peste o stație",
+    "tac"
+   ],
+   "Profesorul numără greșelile."
+  ],
+  [
+   "Ce fel de ștafetă e potrivită pentru o sală lungă și îngustă?",
+   "suveica, cu grupe la capete",
+   [
+    "toate echipele în cerc, la mijloc",
+    "ștafeta pe scări",
+    "fără ștafetă"
+   ],
+   "Suveica folosește lungimea sălii."
+  ],
+  [
+   "Ce face colegul care primește la suveică imediat ce a primit obiectul?",
+   "aleargă spre grupa din față",
+   [
+    "se așază jos, fiindcă a terminat",
+    "aruncă obiectul",
+    "așteaptă fluierul final"
+   ],
+   "Continuă ștafeta."
+  ],
+  [
+   "Cum îți dai seama că o predare a fost corectă?",
+   "colegul ține obiectul",
+   [
+    "colegul a pornit înainte să ajungi la el",
+    "obiectul a căzut",
+    "nimeni nu a prins nimic"
+   ],
+   "Obiectul ținut, apoi pornire."
+  ],
+  [
+   "Ce poziție fundamentală folosești la stația de târâre?",
+   "culcat",
+   [
+    "stând în picioare",
+    "așezat pe bancă",
+    "stând pe vârfuri"
+   ],
+   "Culcat, aproape de sol."
+  ],
+  [
+   "Ce poziție fundamentală folosești la stația de aruncare la coș?",
+   "stând",
+   [
+    "culcat pe burtă",
+    "așezat",
+    "pe genunchi, culcat"
+   ],
+   "În picioare aruncăm mai bine."
+  ],
+  [
+   "Ce exercițiu de balansare poți pune într-o stație?",
+   "balansez brațele înainte-înapoi",
+   [
+    "arunc mingea la coș de departe",
+    "alerg în zigzag printre jaloane",
+    "mă târăsc"
+   ],
+   "Balansarea e pe loc."
+  ],
+  [
+   "Ce e mai important la o ștafetă de clasă?",
+   "să participe toți, corect",
+   [
+    "să câștigăm cu orice preț",
+    "să alerge doar cei rapizi",
+    "să nu se respecte regulile"
+   ],
+   "Echipa, regulile, bucuria."
+  ],
+  [
+   "Ce reținem din regula „jalonul dărâmat se pune la loc”?",
+   "traseul rămâne corect",
+   [
+    "jaloanele sunt doar pentru decor, ca să arate frumos",
+    "nu contează traseul",
+    "e o regulă inutilă"
+   ],
+   "Traseul rămâne corect pentru toți."
+  ],
+  [
+   "Care e ordinea pentru un mini-parcurs acasă?",
+   "bandă, pernă, eșarfă, coș",
+   [
+    "dulap, pat, scaun, geam",
+    "scări, balcon, masă",
+    "pat, pervaz, dulap"
+   ],
+   "Toate stațiile moi și sigure."
+  ],
+  [
+   "De ce adultul ține eșarfa la stația de târâre de acasă?",
+   "o ridică dacă o atingi",
+   [
+    "ca să te lovească ușor peste spate",
+    "ca să ți-o pună în cap",
+    "ca să plece"
+   ],
+   "E sigur și se adaptează."
+  ]
+ ]
+}

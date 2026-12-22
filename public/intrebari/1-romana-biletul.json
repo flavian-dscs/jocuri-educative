@@ -1,0 +1,1690 @@
+{
+ "id": "1-romana-biletul",
+ "titlu": "Biletul",
+ "clasa": 1,
+ "materie": "romana",
+ "usor": [
+  [
+   "Câte părți are biletul?",
+   "trei",
+   [
+    "una",
+    "cinci",
+    "zece"
+   ],
+   "Cui îi scriem, mesajul, semnătura.",
+   "📝"
+  ],
+  [
+   "Ce scriem la începutul biletului?",
+   "cui îi scriem",
+   [
+    "numele nostru",
+    "o poezie",
+    "data nașterii"
+   ],
+   "Întâi scriem cui îi scriem."
+  ],
+  [
+   "Ce scriem la sfârșitul biletului?",
+   "numele nostru",
+   [
+    "titlul",
+    "data de naștere",
+    "o întrebare"
+   ],
+   "La sfârșit semnăm."
+  ],
+  [
+   "Cum se numește numele scris la sfârșitul biletului?",
+   "semnătura",
+   [
+    "titlul",
+    "data",
+    "alineatul"
+   ],
+   "Semnătura arată cine a scris."
+  ],
+  [
+   "Unde punem semnătura?",
+   "jos, în dreapta",
+   [
+    "sus, în stânga",
+    "în mijlocul mesajului",
+    "pe margine"
+   ],
+   "Semnătura stă jos, în dreapta."
+  ],
+  [
+   "Cum este mesajul dintr-un bilet?",
+   "scurt și clar",
+   [
+    "foarte lung",
+    "fără înțeles",
+    "scris cu cifre"
+   ],
+   "Ajung una-două propoziții."
+  ],
+  [
+   "Ce semn punem după „Mamă” la începutul biletului?",
+   "virgulă",
+   [
+    "semnul întrebării",
+    "punct",
+    "linie de dialog"
+   ],
+   "Mamă, (virgulă) – apoi mesajul."
+  ],
+  [
+   "Pentru cine scriem un bilet?",
+   "pentru cineva care nu e lângă noi",
+   [
+    "pentru cine stă chiar lângă noi",
+    "doar pentru noi",
+    "pentru nimeni, îl aruncăm"
+   ],
+   "Biletul îi spune ceva cuiva care lipsește."
+  ],
+  [
+   "Ce cuvinte politicoase punem într-un bilet care cere ceva?",
+   "te rog",
+   [
+    "lasă-mă",
+    "pleacă",
+    "grăbește-te"
+   ],
+   "Cerem frumos: te rog, mulțumesc."
+  ],
+  [
+   "Ce cuvânt politicos punem la sfârșitul unei cereri?",
+   "mulțumesc",
+   [
+    "gata",
+    "pa",
+    "hai"
+   ],
+   "Mulțumim când cerem ceva."
+  ],
+  [
+   "Unde lăsăm biletul ca să fie găsit?",
+   "la vedere, pe masă",
+   [
+    "sub pat",
+    "în buzunarul nostru",
+    "în coșul de gunoi"
+   ],
+   "Biletul trebuie să fie văzut."
+  ],
+  [
+   "Ce ne arată semnătura?",
+   "de la cine este biletul",
+   [
+    "ce oră este acum",
+    "cui îi scriem biletul",
+    "unde suntem"
+   ],
+   "Semnătura arată cine a scris."
+  ],
+  [
+   "Cu ce scriem biletul?",
+   "cu litere de mână",
+   [
+    "doar cu desene colorate",
+    "cu cifre",
+    "nu îl scriem"
+   ],
+   "Acum știm să scriem cu litere."
+  ],
+  [
+   "Unde scriem mesajul?",
+   "pe rând nou, cu alineat",
+   [
+    "pe același rând cu „Mamă,”",
+    "pe margine",
+    "sub semnătură"
+   ],
+   "Mesajul începe pe rând nou."
+  ],
+  [
+   "„Mamă, am plecat cu Ioana în parc. Mă întorc la ora 5. Radu” Cine a scris biletul?",
+   "Radu",
+   [
+    "mama",
+    "Ioana",
+    "tata"
+   ],
+   "Semnătura de la sfârșit: Radu.",
+   "📝"
+  ],
+  [
+   "„Mamă, am plecat cu Ioana în parc. Mă întorc la ora 5. Radu” Cui îi scrie Radu?",
+   "mamei",
+   [
+    "Ioanei",
+    "tatălui",
+    "bunicii"
+   ],
+   "Biletul începe cu: Mamă.",
+   "📝"
+  ],
+  [
+   "„Mamă, am plecat cu Ioana în parc. Mă întorc la ora 5. Radu” Unde a plecat Radu?",
+   "în parc",
+   [
+    "la școală",
+    "la bunici",
+    "la piață"
+   ],
+   "Mesajul spune: în parc.",
+   "🌳"
+  ],
+  [
+   "„Mamă, am plecat cu Ioana în parc. Mă întorc la ora 5. Radu” Când se întoarce Radu?",
+   "la ora 5",
+   [
+    "la ora 3",
+    "mâine",
+    "diseară târziu"
+   ],
+   "Mesajul spune: la ora 5.",
+   "⏰"
+  ],
+  [
+   "„Mamă, am plecat cu Ioana în parc. Mă întorc la ora 5. Radu” Cu cine a plecat Radu?",
+   "cu Ioana",
+   [
+    "cu mama",
+    "cu tata",
+    "singur"
+   ],
+   "Mesajul spune: cu Ioana."
+  ],
+  [
+   "Care mesaj e mai clar?",
+   "Sunt la bunica.",
+   [
+    "Am plecat.",
+    "Bla, bla.",
+    "Nu știu unde sunt."
+   ],
+   "Mama află exact unde ești."
+  ],
+  [
+   "Biletul are trei părți.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Cui îi scriem, mesajul, semnătura."
+  ],
+  [
+   "Semnătura se pune la începutul biletului.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Semnătura e la sfârșit, jos, în dreapta."
+  ],
+  [
+   "Mesajul dintr-un bilet trebuie să fie lung.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Mesajul e scurt și clar."
+  ],
+  [
+   "Într-un bilet putem scrie „te rog” și „mulțumesc”.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Sunt cuvinte politicoase."
+  ],
+  [
+   "Ce scrie Radu în bilet după „Mamă,”?",
+   "mesajul",
+   [
+    "semnătura",
+    "data",
+    "titlul"
+   ],
+   "După cui îi scriem vine mesajul."
+  ],
+  [
+   "Ce parte a biletului este „Ana” scris jos, în dreapta?",
+   "semnătura",
+   [
+    "mesajul",
+    "cui îi scriem",
+    "titlul"
+   ],
+   "Numele de jos e semnătura."
+  ],
+  [
+   "Ce parte a biletului este „Tată,” de la început?",
+   "cui îi scriem",
+   [
+    "semnătura",
+    "mesajul",
+    "titlul"
+   ],
+   "La început scriem cui îi scriem."
+  ],
+  [
+   "Ce parte a biletului este „Sunt la bunica.”?",
+   "mesajul",
+   [
+    "semnătura",
+    "cui îi scriem",
+    "titlul"
+   ],
+   "Ce vrem să spunem e mesajul."
+  ],
+  [
+   "Unde punem „Mamă,” în bilet?",
+   "sus, la început",
+   [
+    "jos, la sfârșit",
+    "în mijloc",
+    "pe spate"
+   ],
+   "La început scriem cui îi scriem."
+  ],
+  [
+   "Câte propoziții are, de obicei, mesajul unui bilet?",
+   "una sau două",
+   [
+    "zece",
+    "douăzeci",
+    "cât o carte întreagă"
+   ],
+   "Mesajul e scurt."
+  ],
+  [
+   "De ce lăsăm un bilet?",
+   "ca să anunțăm pe cineva",
+   [
+    "ca să ne jucăm",
+    "ca să desenăm pe hârtie",
+    "ca să exersăm numărarea"
+   ],
+   "Biletul anunță ceva."
+  ],
+  [
+   "Ce cuvânt e politicos?",
+   "te rog",
+   [
+    "dă-mi",
+    "gata",
+    "pleacă"
+   ],
+   "Te rog e politicos."
+  ],
+  [
+   "Biletul pentru tata începe cu…",
+   "Tată,",
+   [
+    "Mamă,",
+    "Bunico,",
+    "Ana"
+   ],
+   "Scriem cui îi este biletul."
+  ],
+  [
+   "Biletul pentru bunica începe cu…",
+   "Bunico,",
+   [
+    "Tată,",
+    "Mamă,",
+    "Radu"
+   ],
+   "Scriem cui îi este biletul."
+  ],
+  [
+   "Ce lucru NU e parte a biletului?",
+   "titlul",
+   [
+    "semnătura",
+    "mesajul",
+    "cui îi scriem"
+   ],
+   "Biletul nu are titlu."
+  ],
+  [
+   "Ce lucru NU e parte a biletului?",
+   "desenul cu tort",
+   [
+    "semnătura",
+    "mesajul",
+    "cui îi scriem"
+   ],
+   "Biletul are trei părți scrise."
+  ],
+  [
+   "Unde punem semnătura: „Radu”?",
+   "jos, în dreapta",
+   [
+    "sus, în stânga",
+    "sus, în dreapta",
+    "în mijloc"
+   ],
+   "Semnătura e jos, în dreapta."
+  ],
+  [
+   "Ce face mama când găsește biletul?",
+   "îl citește",
+   [
+    "îl desenează",
+    "îl cântă",
+    "îl mănâncă"
+   ],
+   "Biletul se citește."
+  ],
+  [
+   "Cu ce semn se termină propoziția „Mă întorc la ora 5”?",
+   "punct",
+   [
+    "semnul întrebării",
+    "virgulă",
+    "linie de dialog"
+   ],
+   "Propoziția care spune ceva se termină cu punct."
+  ],
+  [
+   "Ce scriem ca să cerem frumos?",
+   "te rog",
+   [
+    "nu",
+    "gata",
+    "acum"
+   ],
+   "Cerem frumos cu te rog."
+  ],
+  [
+   "Ce scriem ca să mulțumim?",
+   "mulțumesc",
+   [
+    "te rog",
+    "pa",
+    "hai"
+   ],
+   "Mulțumim cu mulțumesc."
+  ],
+  [
+   "Care e un mesaj potrivit pentru un bilet?",
+   "Sunt în parc.",
+   [
+    "A fost odată.",
+    "Unu, doi, trei.",
+    "Bla bla bla."
+   ],
+   "Mesajul spune ceva important, pe scurt."
+  ],
+  [
+   "Care e un mesaj potrivit pentru un bilet?",
+   "Am hrănit pisica.",
+   [
+    "Cucurigu!",
+    "Abc.",
+    "Tra la la."
+   ],
+   "Mesajul anunță ceva clar."
+  ],
+  [
+   "Ce citim în bilet ca să aflăm de la cine e?",
+   "semnătura",
+   [
+    "mesajul",
+    "prima literă",
+    "virgula"
+   ],
+   "Semnătura e numele celui care a scris."
+  ],
+  [
+   "Ce citim în bilet ca să aflăm pentru cine e?",
+   "începutul",
+   [
+    "semnătura",
+    "ultimul cuvânt",
+    "punctul"
+   ],
+   "La început scrie cui îi scriem."
+  ],
+  [
+   "În biletul lui Radu, ce cuvânt e semnătura?",
+   "Radu",
+   [
+    "Mamă",
+    "Ioana",
+    "parc"
+   ],
+   "Semnătura e la sfârșit: Radu."
+  ],
+  [
+   "Pe ce putem scrie un bilet?",
+   "pe o foaie mică",
+   [
+    "pe peretele camerei",
+    "pe nisip",
+    "pe apă"
+   ],
+   "Biletul se scrie pe o hârtie."
+  ],
+  [
+   "Ce trebuie să fie scrisul din bilet?",
+   "citeț",
+   [
+    "mâzgălit",
+    "foarte mic",
+    "invizibil"
+   ],
+   "Scriem frumos, ca să se înțeleagă."
+  ],
+  [
+   "Ce semn punem după „Mulțumesc” ca să arătăm bucurie?",
+   "semnul exclamării",
+   [
+    "semnul întrebării",
+    "virgula",
+    "linia de dialog"
+   ],
+   "Mulțumesc!"
+  ],
+  [
+   "Biletul începe cu numele celui căruia îi scriem.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Mamă, Tată, Bunico…"
+  ],
+  [
+   "Biletul are titlu scris la mijloc.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Biletul nu are titlu."
+  ],
+  [
+   "Ce scriem ca să spunem unde suntem?",
+   "mesajul",
+   [
+    "semnătura",
+    "titlul",
+    "virgula"
+   ],
+   "Mesajul spune ce vrem."
+  ],
+  [
+   "Pentru cine e biletul „Tată, sunt la Dan. Vlad”?",
+   "pentru tata",
+   [
+    "pentru Vlad",
+    "pentru Dan",
+    "pentru mama"
+   ],
+   "Începe cu „Tată,”."
+  ],
+  [
+   "Cine a scris biletul „Tată, sunt la Dan. Vlad”?",
+   "Vlad",
+   [
+    "tata",
+    "Dan",
+    "mama"
+   ],
+   "Semnătura e Vlad."
+  ],
+  [
+   "Unde e Vlad, după biletul „Tată, sunt la Dan. Vlad”?",
+   "la Dan",
+   [
+    "acasă",
+    "la școală",
+    "la tata"
+   ],
+   "Mesajul spune: sunt la Dan."
+  ]
+ ],
+ "normal": [
+  [
+   "Ce lipsește din bilet? „Bunico, am mâncat supa. Mulțumesc!”",
+   "semnătura",
+   [
+    "cui îi scriem",
+    "mesajul",
+    "nimic, e complet"
+   ],
+   "Biletul are: cui îi scriem, mesajul, semnătura.",
+   "📝"
+  ],
+  [
+   "Ce lipsește din bilet? „Sunt la Dan, la etajul 2. Vin la cină. Ana”",
+   "cui îi scriem",
+   [
+    "semnătura",
+    "mesajul",
+    "nimic, e complet"
+   ],
+   "Biletul are: cui îi scriem, mesajul, semnătura.",
+   "📝"
+  ],
+  [
+   "Ce lipsește din bilet? „Tată, Mihai”",
+   "mesajul",
+   [
+    "semnătura",
+    "cui îi scriem",
+    "nimic, e complet"
+   ],
+   "Biletul are: cui îi scriem, mesajul, semnătura.",
+   "📝"
+  ],
+  [
+   "Ce lipsește din bilet? „Mamă, am dus cățelul la plimbare. Ne întoarcem repede. Elena”",
+   "nimic, e complet",
+   [
+    "semnătura",
+    "cui îi scriem",
+    "mesajul"
+   ],
+   "Biletul are: cui îi scriem, mesajul, semnătura.",
+   "📝"
+  ],
+  [
+   "Ce lipsește din bilet? „Bunicule, te rog, udă florile mele. Mulțumesc!”",
+   "semnătura",
+   [
+    "cui îi scriem",
+    "mesajul",
+    "nimic, e complet"
+   ],
+   "Biletul are: cui îi scriem, mesajul, semnătura.",
+   "📝"
+  ],
+  [
+   "Ce lipsește din bilet? „Am luat mingea ta. Ți-o dau înapoi mâine. Victor”",
+   "cui îi scriem",
+   [
+    "semnătura",
+    "mesajul",
+    "nimic, e complet"
+   ],
+   "Biletul are: cui îi scriem, mesajul, semnătura.",
+   "📝"
+  ],
+  [
+   "Tu ești la vecina Maria și mama nu știe. Ce mesaj e cel mai clar?",
+   "Sunt la vecina Maria.",
+   [
+    "Am plecat undeva, nu știu.",
+    "Nu sunt acasă.",
+    "Pa, mamă."
+   ],
+   "Mesajul spune exact ce trebuie, pe scurt."
+  ],
+  [
+   "Pleci la antrenament și te întorci la 6. Ce mesaj e cel mai clar?",
+   "Sunt la antrenament. Vin la 6.",
+   [
+    "Am plecat. Vin.",
+    "Sunt plecat.",
+    "Vin cândva."
+   ],
+   "Mesajul spune exact ce trebuie, pe scurt."
+  ],
+  [
+   "Vrei ca fratele tău să nu-ți ia caietul. Ce mesaj e politicos și clar?",
+   "Te rog, nu-mi lua caietul.",
+   [
+    "Nu pune mâna!",
+    "Caietul.",
+    "Hai, lasă."
+   ],
+   "Mesajul spune exact ce trebuie, pe scurt."
+  ],
+  [
+   "Bunica ți-a făcut plăcinte. Ce mesaj îi lași?",
+   "Mulțumesc pentru plăcinte!",
+   [
+    "Plăcinte.",
+    "Am văzut ce ai făcut pe masă.",
+    "Bla, bla."
+   ],
+   "Mesajul spune exact ce trebuie, pe scurt."
+  ],
+  [
+   "„Andrei, te rog, nu lua mașinuța mea roșie. Mulțumesc! Tudor” Cine a scris biletul?",
+   "Tudor",
+   [
+    "Andrei",
+    "mama",
+    "tata"
+   ],
+   "Semnătura e la sfârșit.",
+   "🚗"
+  ],
+  [
+   "„Andrei, te rog, nu lua mașinuța mea roșie. Mulțumesc! Tudor” Pentru cine e biletul?",
+   "pentru Andrei",
+   [
+    "pentru Tudor",
+    "pentru mama",
+    "pentru bunica"
+   ],
+   "Biletul începe cu: Andrei.",
+   "🚗"
+  ],
+  [
+   "„Andrei, te rog, nu lua mașinuța mea roșie. Mulțumesc! Tudor” Ce cuvinte politicoase folosește Tudor?",
+   "te rog și mulțumesc",
+   [
+    "mașinuța roșie",
+    "nu lua",
+    "Andrei și Tudor"
+   ],
+   "Te rog și mulțumesc sunt politicoase.",
+   "🚗"
+  ],
+  [
+   "„Andrei, te rog, nu lua mașinuța mea roșie. Mulțumesc! Tudor” Ce îi cere Tudor lui Andrei?",
+   "să nu-i ia mașinuța",
+   [
+    "să-i dea o mașinuță",
+    "să se joace afară",
+    "să-i scrie un bilet"
+   ],
+   "Mesajul: nu lua mașinuța.",
+   "🚗"
+  ],
+  [
+   "Care este ordinea părților unui bilet?",
+   "cui îi scriem, mesajul, semnătura",
+   [
+    "semnătura, mesajul, cui îi scriem",
+    "mesajul, semnătura, cui îi scriem",
+    "cui îi scriem, semnătura, mesajul"
+   ],
+   "Întâi cui, apoi ce, apoi de la cine."
+  ],
+  [
+   "Cu ce cuvânt poate începe un bilet pentru tata?",
+   "Tată,",
+   [
+    "Radu",
+    "Mulțumesc!",
+    "Vin la 5."
+   ],
+   "Începem cu cui îi scriem."
+  ],
+  [
+   "Cu ce cuvânt poate începe un bilet pentru bunica?",
+   "Bunico,",
+   [
+    "Elena",
+    "Pa!",
+    "Sunt la școală."
+   ],
+   "Începem cu cui îi scriem."
+  ],
+  [
+   "Ce poate fi o semnătură?",
+   "Ioana",
+   [
+    "Mamă,",
+    "Te rog!",
+    "Sunt în parc."
+   ],
+   "Semnătura e numele celui care scrie."
+  ],
+  [
+   "De ce scriem cui îi este biletul?",
+   "ca să știe pentru cine e",
+   [
+    "ca biletul să fie mai lung",
+    "ca să nu-l citească",
+    "ca să fie frumos"
+   ],
+   "Așa știe fiecare dacă biletul e pentru el."
+  ],
+  [
+   "De ce semnăm biletul?",
+   "ca să se știe cine l-a scris",
+   [
+    "ca biletul să fie mai lung",
+    "ca să-l ascundem",
+    "ca să nu-l citească nimeni altcineva"
+   ],
+   "Semnătura arată de la cine e."
+  ],
+  [
+   "Ce informații ajută mama într-un bilet?",
+   "unde ești și când te întorci",
+   [
+    "ce culoare îți place cel mai mult",
+    "cum se numește pisica",
+    "ce ai visat"
+   ],
+   "Așa mama nu se îngrijorează."
+  ],
+  [
+   "Biletul lui Radu are trei rânduri de mesaj și zece propoziții. E bine?",
+   "nu, e prea lung",
+   [
+    "da, e foarte bine",
+    "da, cu cât mai lung",
+    "nu, e prea scurt"
+   ],
+   "Biletul are un mesaj scurt."
+  ],
+  [
+   "Dan scrie un bilet. Ce scrie întâi?",
+   "cui îi scrie",
+   [
+    "semnătura",
+    "data",
+    "un titlu frumos"
+   ],
+   "Ordinea: cui, mesajul, semnătura."
+  ],
+  [
+   "Dan a scris „Mamă,” și mesajul. Ce mai scrie?",
+   "semnătura",
+   [
+    "titlul",
+    "data",
+    "nimic"
+   ],
+   "La sfârșit, semnătura."
+  ],
+  [
+   "Ce bilet lași când pleci la colega Maria?",
+   "Sunt la Maria. Vin la 4.",
+   [
+    "Sunt plecat.",
+    "Maria e colegă.",
+    "Ora 4."
+   ],
+   "Spunem unde și când."
+  ],
+  [
+   "Ce bilet lași când ai mâncat ultima prăjitură?",
+   "Am mâncat prăjitura. Iartă-mă!",
+   [
+    "Prăjitura.",
+    "Nu știu nimic despre nicio prăjitură.",
+    "Pa!"
+   ],
+   "Spunem cinstit și clar."
+  ],
+  [
+   "Ce cuvânt lipsește? „Bunico, ___ , cheamă-mă la masă. Mulțumesc! Mihai”",
+   "te rog",
+   [
+    "pleacă",
+    "gata",
+    "grăbește-te"
+   ],
+   "Cerem frumos."
+  ],
+  [
+   "Ce cuvânt lipsește? „Tată, am luat ochelarii tăi. ___! Ana” (vrea să-i spună tatei că e recunoscătoare)",
+   "Mulțumesc",
+   [
+    "Pleacă",
+    "Gata",
+    "Nu"
+   ],
+   "Mulțumim politicos."
+  ],
+  [
+   "Ce vine după semnătură în bilet?",
+   "nimic",
+   [
+    "mesajul",
+    "cui îi scriem",
+    "titlul"
+   ],
+   "Semnătura e ultima."
+  ],
+  [
+   "De ce nu scriem un bilet foarte lung?",
+   "trebuie citit repede",
+   [
+    "nu avem destule litere",
+    "nu e voie",
+    "hârtia e scumpă"
+   ],
+   "Biletul anunță repede ceva."
+  ],
+  [
+   "Ce semn e după „Tată” în „Tată, sunt la Dan.”?",
+   "virgulă",
+   [
+    "punct",
+    "semnul întrebării",
+    "linie de dialog"
+   ],
+   "Tată, (virgulă)."
+  ],
+  [
+   "În „Mamă, sunt la bunica. Vin la 6. Ana”, ce spune mesajul?",
+   "unde e și când vine",
+   [
+    "ce a mâncat la prânz",
+    "cine e bunica",
+    "ce vreme e"
+   ],
+   "Sunt la bunica. Vin la 6."
+  ],
+  [
+   "În „Mamă, sunt la bunica. Vin la 6. Ana”, la ce oră vine Ana?",
+   "la 6",
+   [
+    "la 5",
+    "la 7",
+    "mâine"
+   ],
+   "Mesajul spune: Vin la 6."
+  ],
+  [
+   "În „Mamă, sunt la bunica. Vin la 6. Ana”, unde e Ana?",
+   "la bunica",
+   [
+    "în parc",
+    "la școală",
+    "la Dan"
+   ],
+   "Mesajul spune: sunt la bunica."
+  ],
+  [
+   "Într-un bilet scriem unde suntem și când ne întoarcem.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Asta ajută cititorul."
+  ],
+  [
+   "Semnătura este numele celui căruia îi scriem.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Semnătura este numele celui care scrie."
+  ],
+  [
+   "După „Mamă” punem virgulă.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Mamă, apoi mesajul pe rând nou."
+  ],
+  [
+   "„Mamă, am hrănit peștișorii. Irina” Ce a făcut Irina?",
+   "a hrănit peștii",
+   [
+    "a cumpărat peștișori",
+    "a desenat pești",
+    "a mers la pescuit"
+   ],
+   "Citim cu atenție mesajul.",
+   "🐠"
+  ],
+  [
+   "„Bunicule, am luat bicicleta. O aduc la 7. Tudor” Când aduce Tudor bicicleta?",
+   "la ora 7",
+   [
+    "la ora 5",
+    "mâine dimineață",
+    "peste o săptămână"
+   ],
+   "Citim cu atenție mesajul.",
+   "🚲"
+  ],
+  [
+   "„Andrei, te rog, nu atinge castelul de cuburi. Mulțumesc! Sofia” Ce îl roagă Sofia pe Andrei?",
+   "să nu atingă castelul",
+   [
+    "să construiască un castel nou",
+    "să strângă toate cuburile",
+    "să-i dea cuburi"
+   ],
+   "Citim cu atenție mesajul.",
+   "🏰"
+  ],
+  [
+   "„Tată, mama a sunat. Vine mai târziu. Matei” Cine vine mai târziu?",
+   "mama",
+   [
+    "tata",
+    "Matei",
+    "bunica"
+   ],
+   "Citim cu atenție mesajul.",
+   "📞"
+  ],
+  [
+   "„Mamă, sunt la doamna Popescu, la etajul 3. Lia” La ce etaj e Lia?",
+   "la etajul 3",
+   [
+    "la etajul 1",
+    "la parter",
+    "la ultimul etaj"
+   ],
+   "Citim cu atenție mesajul.",
+   "🏢"
+  ],
+  [
+   "„Ioana, am pus caietul tău pe birou. Dan” Unde e caietul Ioanei?",
+   "pe birou",
+   [
+    "în ghiozdan",
+    "sub pat",
+    "la școală"
+   ],
+   "Citim cu atenție mesajul.",
+   "📓"
+  ],
+  [
+   "„Bunico, mulțumesc pentru fularul cel nou! Ilie” Pentru ce îi mulțumește Ilie bunicii?",
+   "pentru fular",
+   [
+    "pentru căciulă",
+    "pentru plăcinte",
+    "pentru o carte"
+   ],
+   "Citim cu atenție mesajul.",
+   "🧣"
+  ],
+  [
+   "Care bilet are părțile în ordinea bună?",
+   "„Mamă, sunt afară. Ion”",
+   [
+    "„Ion, sunt afară. Mamă”",
+    "„Sunt afară. Ion, Mamă”",
+    "„Ion Mamă, sunt afară.”"
+   ],
+   "Cui, mesajul, semnătura."
+  ],
+  [
+   "Care bilet are părțile în ordinea bună?",
+   "„Tată, am plecat la Ana. Eva”",
+   [
+    "„Eva, am plecat la Ana. Tată”",
+    "„Am plecat la Ana. Tată, Eva”",
+    "„Eva Tată, am plecat la Ana.”"
+   ],
+   "Cui, mesajul, semnătura."
+  ],
+  [
+   "Ce bilet NU e politicos?",
+   "„Dă-mi mingea! Ion”",
+   [
+    "„Te rog, dă-mi mingea! Ion”",
+    "„Mulțumesc pentru minge! Ion”",
+    "„Te rog, ia mingea. Ion”"
+   ],
+   "Când cerem, spunem te rog."
+  ],
+  [
+   "Ana scrie: „Mamă, sunt la bunica.” Ce mai trebuie?",
+   "semnătura",
+   [
+    "cui îi scrie",
+    "un titlu",
+    "o poezie"
+   ],
+   "La sfârșit semnăm."
+  ],
+  [
+   "Ce bilet scrii ca să anunți că ai scos câinele la plimbare?",
+   "Am scos câinele afară.",
+   [
+    "Câinele meu e maro și pufos.",
+    "Îmi plac foarte mult câinii.",
+    "Ham, ham!"
+   ],
+   "Anunțăm ce am făcut.",
+   "🐕"
+  ],
+  [
+   "În „Ioana, am pus caietul tău pe birou. Dan”, ce parte este „Ioana,”?",
+   "cui îi scriem",
+   [
+    "semnătura",
+    "mesajul",
+    "titlul"
+   ],
+   "La început scriem cui îi scriem."
+  ],
+  [
+   "În „Bunico, mulțumesc pentru fular! Ilie”, ce parte este „Ilie”?",
+   "semnătura",
+   [
+    "mesajul",
+    "cui îi scriem",
+    "titlul"
+   ],
+   "Numele de la sfârșit e semnătura."
+  ],
+  [
+   "În „Tată, mama a sunat. Matei”, ce parte este „mama a sunat”?",
+   "mesajul",
+   [
+    "semnătura",
+    "cui îi scriem",
+    "titlul"
+   ],
+   "Ce anunțăm e mesajul."
+  ],
+  [
+   "Cui îi scrie Sofia: „Andrei, te rog, nu atinge castelul. Sofia”?",
+   "lui Andrei",
+   [
+    "mamei",
+    "Sofiei",
+    "tatălui"
+   ],
+   "Biletul începe cu „Andrei,”."
+  ],
+  [
+   "Ce scrie Lia ca să afle mama unde e?",
+   "Sunt la doamna Popescu.",
+   [
+    "Am plecat.",
+    "Mamă,",
+    "Lia"
+   ],
+   "Mesajul spune unde e."
+  ],
+  [
+   "În bilet, după „Mamă,” mesajul începe pe rând nou.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Așa e așezat biletul."
+  ]
+ ],
+ "greu": [
+  [
+   "Pleci la bunica și te întorci seara. Care bilet e cel mai bun?",
+   "„Mamă, sunt la bunica. Vin diseară. Ana”",
+   [
+    "„Ana, sunt la bunica. Vin diseară. Mamă”",
+    "„Mamă, am plecat undeva, nu știu unde. Ana”",
+    "„Sunt la bunica, mamă, vin diseară sau mâine.”"
+   ],
+   "Biletul bun are toate părțile, în ordine, și un mesaj clar.",
+   "📝"
+  ],
+  [
+   "Vrei să-ți împrumute sora ta creioanele. Care bilet e cel mai bun?",
+   "„Ioana, te rog, dă-mi creioanele. Mulțumesc! Dan”",
+   [
+    "„Ioana, dă-mi imediat creioanele tale colorate! Dan”",
+    "„Te rog, dă-mi creioanele colorate. Mulțumesc mult!”",
+    "„Dan, te rog, dă-mi creioanele. Mulțumesc! Ioana”"
+   ],
+   "Biletul bun are toate părțile, în ordine, și un mesaj clar.",
+   "📝"
+  ],
+  [
+   "Ai udat florile bunicului cât a fost plecat. Care bilet e cel mai bun?",
+   "„Bunicule, am udat florile. Sara”",
+   [
+    "„Sara, am udat toate florile. Bunicule”",
+    "„Am udat florile tale din grădină, bunicule.”",
+    "„Bunicule, flori, flori, flori, flori. Sara”"
+   ],
+   "Biletul bun are toate părțile, în ordine, și un mesaj clar.",
+   "📝"
+  ],
+  [
+   "Mergi cu tata la meci până la ora 8. Care bilet pentru mama e cel mai bun?",
+   "„Mamă, sunt cu tata la meci. Venim la 8. Luca”",
+   [
+    "„Luca, sunt cu tata la meci. Venim la 8. Mamă”",
+    "„Mamă, am plecat și venim cândva, poate. Luca”",
+    "„Sunt cu tata la meci și venim la 8, mamă.”"
+   ],
+   "Biletul bun are toate părțile, în ordine, și un mesaj clar.",
+   "📝"
+  ],
+  [
+   "Ce lipsește din biletul „Am plecat. Radu”?",
+   "cui îi scriem și unde a plecat",
+   [
+    "doar semnătura de la sfârșit",
+    "doar cuvintele „te rog”",
+    "nimic, biletul e complet"
+   ],
+   "Verificăm cele trei părți: cui, mesajul, semnătura.",
+   "📝"
+  ],
+  [
+   "Ce lipsește din biletul „Mamă, sunt la Dan.”?",
+   "semnătura",
+   [
+    "cui îi scriem",
+    "mesajul",
+    "nimic, e complet"
+   ],
+   "Verificăm cele trei părți: cui, mesajul, semnătura.",
+   "📝"
+  ],
+  [
+   "Ce lipsește din biletul „Tată, Elena”?",
+   "mesajul",
+   [
+    "cui îi scriem",
+    "semnătura",
+    "nimic, e complet"
+   ],
+   "Verificăm cele trei părți: cui, mesajul, semnătura.",
+   "📝"
+  ],
+  [
+   "Ce lipsește din biletul „Bunico, te rog, cheamă-mă la masă. Mulțumesc! Mihai”?",
+   "nimic, e complet",
+   [
+    "semnătura",
+    "cui îi scriem",
+    "mesajul"
+   ],
+   "Verificăm cele trei părți: cui, mesajul, semnătura.",
+   "📝"
+  ],
+  [
+   "Ce lipsește din biletul „Sunt la antrenament. Vin la 6. Vlad”?",
+   "cui îi scriem",
+   [
+    "semnătura",
+    "mesajul",
+    "nimic, e complet"
+   ],
+   "Verificăm cele trei părți: cui, mesajul, semnătura.",
+   "📝"
+  ],
+  [
+   "Biletul: „Mihai Mamă, sunt la școală.” Ce e greșit?",
+   "semnătura e la început",
+   [
+    "lipsește tot mesajul",
+    "lipsește cui îi scriem",
+    "nimic, biletul e corect"
+   ],
+   "Semnătura stă la sfârșit."
+  ],
+  [
+   "Biletul: „Sunt la piață, Mamă. Ana” Ce e greșit?",
+   "„Mamă” trebuie la început",
+   [
+    "lipsește semnătura de jos",
+    "mesajul e mult prea lung",
+    "nimic, biletul e corect"
+   ],
+   "Biletul începe cu cui îi scriem."
+  ],
+  [
+   "Biletul: „Tată, dă-mi bicicleta! Matei” Ce poate îmbunătăți Matei?",
+   "să scrie „te rog”",
+   [
+    "să scrie mult mai mult text",
+    "să scoată semnătura de la sfârșit",
+    "să nu mai scrie deloc „Tată,”"
+   ],
+   "Când cerem, suntem politicoși."
+  ],
+  [
+   "Biletul: „Mamă, am plecat cu Ioana. Radu” Ce informație ar mai ajuta?",
+   "unde și când",
+   [
+    "ce culoare are haina Ioanei",
+    "cum se numește pisica",
+    "ce a mâncat Radu ieri"
+   ],
+   "Mama vrea să știe unde și când."
+  ],
+  [
+   "Ce semn punem după „Bunicule”, la începutul biletului?",
+   "virgula",
+   [
+    "semnul întrebării",
+    "linia de dialog",
+    "niciun semn"
+   ],
+   "Bunicule, apoi mesajul."
+  ],
+  [
+   "Prin ce se deosebește biletul de o scrisoare?",
+   "e mult mai scurt",
+   [
+    "nu are niciodată semnătură",
+    "nu are cui îi scriem",
+    "e scris doar cu cifre"
+   ],
+   "Biletul are un mesaj scurt."
+  ],
+  [
+   "Cine NU are nevoie de bilet de la tine?",
+   "cine stă lângă tine",
+   [
+    "mama, care e la serviciu",
+    "fratele, care e la școală",
+    "bunica, plecată la piață"
+   ],
+   "Celui de lângă tine îi spui direct."
+  ],
+  [
+   "Ana i-a lăsat bilet lui Dan: „Dan, te aștept în parc. Ana”. Ce mai trebuie să scrie Ana?",
+   "ora",
+   [
+    "numele mamei ei",
+    "ce culoare are parcul",
+    "cum se numește Dan"
+   ],
+   "Fără oră, Dan nu știe când să vină."
+  ],
+  [
+   "Ce mesaj e mai potrivit într-un bilet pentru tata?",
+   "Sunt la Mihai. Vin la 7.",
+   [
+    "Bună ziua, ce mai faceți dumneavoastră?",
+    "A fost odată un împărat bătrân.",
+    "Doi plus doi fac patru, știai?"
+   ],
+   "Biletul spune scurt unde ești și când vii."
+  ],
+  [
+   "Ce cuvânt e semnătura în: „Bunico, am mâncat tot. Mulțumesc! Ilinca”?",
+   "Ilinca",
+   [
+    "Bunico",
+    "Mulțumesc",
+    "tot"
+   ],
+   "Semnătura e la sfârșit."
+  ],
+  [
+   "Ce cuvânt arată cui îi scriem în: „Bunico, am mâncat tot. Mulțumesc! Ilinca”?",
+   "Bunico",
+   [
+    "Ilinca",
+    "Mulțumesc",
+    "tot"
+   ],
+   "La început scriem cui îi scriem."
+  ],
+  [
+   "Ce cuvânt politicos e în: „Bunico, am mâncat tot. Mulțumesc! Ilinca”?",
+   "Mulțumesc",
+   [
+    "Bunico",
+    "Ilinca",
+    "tot"
+   ],
+   "Mulțumesc e un cuvânt politicos."
+  ],
+  [
+   "Câte propoziții are mesajul: „Mamă, sunt la bunica. Vin la 6. Ana”?",
+   "două",
+   [
+    "una",
+    "trei",
+    "patru"
+   ],
+   "Sunt la bunica. / Vin la 6."
+  ],
+  [
+   "Biletul de pe frigider: „Victor, ia laptele din frigider. Mama”. Cine trebuie să ia laptele?",
+   "Victor",
+   [
+    "mama",
+    "tata",
+    "bunica"
+   ],
+   "Biletul e pentru Victor.",
+   "🥛"
+  ],
+  [
+   "Biletul: „Victor, ia laptele din frigider. Mama”. Ce cuvinte politicoase ar putea adăuga mama?",
+   "te rog",
+   [
+    "ia repede",
+    "gata",
+    "imediat"
+   ],
+   "Te rog face cererea politicoasă.",
+   "🥛"
+  ],
+  [
+   "Biletul de pe ușă: „Doamnă învățătoare, Mihnea e răcit și stă acasă. Mama lui Mihnea”. Cui îi scrie mama?",
+   "doamnei învățătoare",
+   [
+    "lui Mihnea",
+    "doctorului",
+    "colegilor"
+   ],
+   "Biletul începe cu „Doamnă învățătoare”."
+  ],
+  [
+   "Biletul: „Doamnă învățătoare, Mihnea e răcit și stă acasă. Mama lui Mihnea”. De ce lipsește Mihnea?",
+   "e răcit",
+   [
+    "e în vacanță",
+    "e la bunici",
+    "nu-i place școala"
+   ],
+   "Mesajul spune că e răcit."
+  ],
+  [
+   "Elena vrea să-i lase vecinei un bilet că a găsit pisica ei. Ce scrie mai întâi?",
+   "Doamnă Maria,",
+   [
+    "Elena",
+    "Mulțumesc!",
+    "Am găsit pisica."
+   ],
+   "Întâi scriem cui îi scriem.",
+   "🐈"
+  ],
+  [
+   "Elena a scris: „Doamnă Maria, am găsit pisica dumneavoastră.” Ce mai scrie la sfârșit?",
+   "Elena",
+   [
+    "Doamnă Maria,",
+    "Pisica",
+    "Te rog!"
+   ],
+   "La sfârșit semnăm.",
+   "🐈"
+  ],
+  [
+   "Care bilet are mesajul cel mai scurt și clar?",
+   "„Tată, sunt la Dan. Vlad”",
+   [
+    "„Tată, sunt la Dan, care e colegul meu, cel cu ochelari și cu ghiozdan albastru. Vlad”",
+    "„Tată, sunt. Vlad”",
+    "„Tată, Vlad”"
+   ],
+   "Un bilet bun e scurt, dar spune tot ce trebuie."
+  ],
+  [
+   "„Mamă, sunt la bunica. Vin la 6. Ana” are toate cele trei părți.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Cui, mesajul, semnătura."
+  ],
+  [
+   "Un bilet fără semnătură e la fel de clar.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Nu știm de la cine e."
+  ],
+  [
+   "Mesajul „Am plecat.” spune clar unde ești.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Nu spune unde."
+  ],
+  [
+   "„Mamă, am hrănit peștișorii. Irina” Cine a scris și pentru cine?",
+   "Irina, pentru mama",
+   [
+    "Mama, pentru Irina",
+    "Irina, pentru doamna învățătoare",
+    "Doamna învățătoare, pentru Irina"
+   ],
+   "La început: cui. La sfârșit: de la cine.",
+   "🐠"
+  ],
+  [
+   "„Bunicule, am luat bicicleta. O aduc la 7. Tudor” Cine a scris și pentru cine?",
+   "Tudor, pentru bunicul",
+   [
+    "Bunicul, pentru Tudor",
+    "Tudor, pentru doamna învățătoare",
+    "Doamna învățătoare, pentru Tudor"
+   ],
+   "La început: cui. La sfârșit: de la cine.",
+   "🚲"
+  ],
+  [
+   "„Andrei, te rog, nu atinge castelul de cuburi. Mulțumesc! Sofia” Cine a scris și pentru cine?",
+   "Sofia, pentru Andrei",
+   [
+    "Andrei, pentru Sofia",
+    "Sofia, pentru doamna învățătoare",
+    "Doamna învățătoare, pentru Sofia"
+   ],
+   "La început: cui. La sfârșit: de la cine.",
+   "🏰"
+  ],
+  [
+   "„Tată, mama a sunat. Vine mai târziu. Matei” Cine a scris și pentru cine?",
+   "Matei, pentru tata",
+   [
+    "Tata, pentru Matei",
+    "Matei, pentru doamna învățătoare",
+    "Doamna învățătoare, pentru Matei"
+   ],
+   "La început: cui. La sfârșit: de la cine.",
+   "📞"
+  ],
+  [
+   "„Mamă, sunt la doamna Popescu, la etajul 3. Lia” Cine a scris și pentru cine?",
+   "Lia, pentru mama",
+   [
+    "Mama, pentru Lia",
+    "Lia, pentru doamna învățătoare",
+    "Doamna învățătoare, pentru Lia"
+   ],
+   "La început: cui. La sfârșit: de la cine.",
+   "🏢"
+  ],
+  [
+   "„Ioana, am pus caietul tău pe birou. Dan” Cine a scris și pentru cine?",
+   "Dan, pentru Ioana",
+   [
+    "Ioana, pentru Dan",
+    "Dan, pentru doamna învățătoare",
+    "Doamna învățătoare, pentru Dan"
+   ],
+   "La început: cui. La sfârșit: de la cine.",
+   "📓"
+  ],
+  [
+   "„Bunico, mulțumesc pentru fularul cel nou! Ilie” Cine a scris și pentru cine?",
+   "Ilie, pentru bunica",
+   [
+    "Bunica, pentru Ilie",
+    "Ilie, pentru doamna învățătoare",
+    "Doamna învățătoare, pentru Ilie"
+   ],
+   "La început: cui. La sfârșit: de la cine.",
+   "🧣"
+  ],
+  [
+   "Ce lipsește ca biletul „Mamă, sunt la Radu. Ana” să fie mai clar?",
+   "ora",
+   [
+    "cine e Radu",
+    "cine e mama",
+    "un titlu frumos"
+   ],
+   "Mama vrea să știe și când vii."
+  ],
+  [
+   "Ce lipsește ca biletul „Tată, vin la 5. Ion” să fie mai clar?",
+   "unde este",
+   [
+    "cine e tata",
+    "un desen colorat",
+    "data nașterii lui Ion"
+   ],
+   "Tata vrea să știe și unde ești."
+  ],
+  [
+   "Radu scrie „Mamă,” pe un rând și mesajul pe rândul următor. E corect?",
+   "da",
+   [
+    "nu, totul pe un singur rând",
+    "nu, mesajul vine primul",
+    "nu, fără „Mamă,”"
+   ],
+   "După „Mamă,” trecem pe rând nou."
+  ],
+  [
+   "De ce e bine să scriem ora în bilet?",
+   "ca să știe când venim",
+   [
+    "ca biletul să fie mai lung",
+    "ca să exersăm cifrele",
+    "ca să nu-l citească nimeni"
+   ],
+   "Cine citește știe când venim."
+  ],
+  [
+   "Ce cuvânt nu e potrivit să începi un bilet pentru mama?",
+   "Radu,",
+   [
+    "Mamă,",
+    "Mămico,",
+    "Mama mea dragă,"
+   ],
+   "Radu e semnătura, nu cui scriem."
+  ],
+  [
+   "Ion a scris: „Bunico, te rog, vino la serbare. Ion”. Ce ar mai fi bine să scrie?",
+   "când e serbarea",
+   [
+    "cum îl cheamă pe el",
+    "cine e bunica lui",
+    "ce culoare are școala"
+   ],
+   "Bunica trebuie să știe când să vină."
+  ],
+  [
+   "Ce bilet e scris greșit?",
+   "„Ana Mamă, sunt la Dan.”",
+   [
+    "„Mamă, sunt la Dan. Ana”",
+    "„Tată, sunt la Dan. Ana”",
+    "„Bunico, sunt la Dan. Ana”"
+   ],
+   "Semnătura nu stă la început."
+  ],
+  [
+   "Ce bilet e complet?",
+   "„Bunicule, am hrănit găinile. Ilie”",
+   [
+    "„Bunicule, am hrănit găinile.”",
+    "„Am hrănit găinile. Ilie”",
+    "„Bunicule, Ilie”"
+   ],
+   "Are cui, mesaj și semnătură.",
+   "🐔"
+  ],
+  [
+   "Ce bilet e complet?",
+   "„Dan, te aștept la 4. Ana”",
+   [
+    "„Dan, te aștept la 4 în parc.”",
+    "„Te aștept la 4 în parc. Ana”",
+    "„Dan, Ana”"
+   ],
+   "Are cui, mesaj și semnătură."
+  ],
+  [
+   "Ordonează părțile: 1) Radu 2) Mamă, 3) sunt la Dan. Care e ordinea bună?",
+   "2, 3, 1",
+   [
+    "1, 2, 3",
+    "3, 2, 1",
+    "1, 3, 2"
+   ],
+   "Cui, mesajul, semnătura."
+  ],
+  [
+   "Ordonează părțile: 1) vin la 7. 2) Ana 3) Tată, Care e ordinea bună?",
+   "3, 1, 2",
+   [
+    "1, 2, 3",
+    "2, 1, 3",
+    "3, 2, 1"
+   ],
+   "Cui, mesajul, semnătura."
+  ],
+  [
+   "Ordonează părțile: 1) Bunico, 2) Ilie 3) am udat roșiile. Care e ordinea bună?",
+   "1, 3, 2",
+   [
+    "2, 1, 3",
+    "3, 1, 2",
+    "1, 2, 3"
+   ],
+   "Cui, mesajul, semnătura."
+  ],
+  [
+   "Mihai vrea să-i ceară tatei voie la Dan. Ce scrie?",
+   "„Tată, pot merge la Dan? Te rog! Mihai”",
+   [
+    "„Mihai, pot merge la Dan? Te rog! Tată”",
+    "„Tată, merg la Dan, gata! Mihai”",
+    "„Pot merge la Dan? Te rog!”"
+   ],
+   "Cerem voie politicos și semnăm."
+  ],
+  [
+   "Ce semn punem la sfârșitul mesajului „Pot merge la Dan”?",
+   "semnul întrebării",
+   [
+    "punct",
+    "virgulă",
+    "linie de dialog"
+   ],
+   "Când întrebăm, punem semnul întrebării."
+  ],
+  [
+   "Biletul are „Mamă,” sus și „Ana” jos. Ce trebuie scris între ele?",
+   "mesajul",
+   [
+    "data",
+    "titlul",
+    "încă o semnătură"
+   ],
+   "Între cui și semnătură e mesajul."
+  ],
+  [
+   "Ion găsește un bilet fără nume la început. Ce nu știe Ion?",
+   "pentru cine e",
+   [
+    "cine l-a scris",
+    "ce scrie în el",
+    "ce culoare are"
+   ],
+   "Fără „Mamă,” sau alt nume, nu știm pentru cine e."
+  ],
+  [
+   "Ion găsește un bilet fără nume la sfârșit. Ce nu știe Ion?",
+   "cine l-a scris",
+   [
+    "pentru cine e",
+    "ce scrie în el",
+    "unde e foaia"
+   ],
+   "Fără semnătură, nu știm cine l-a scris."
+  ]
+ ]
+}

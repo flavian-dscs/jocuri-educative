@@ -1,0 +1,1643 @@
+{
+ "id": "1-muzica-inalt-jos",
+ "titlu": "Sunete înalte și sunete joase",
+ "clasa": 1,
+ "materie": "muzica",
+ "usor": [
+  [
+   "Cum este ciripitul păsărelei?",
+   "înalt",
+   [
+    "jos",
+    "gros",
+    "adânc"
+   ],
+   "Ciripitul e subțire și ascuțit.",
+   "🐦"
+  ],
+  [
+   "Cum este mormăitul ursului?",
+   "jos",
+   [
+    "înalt",
+    "subțire",
+    "ascuțit"
+   ],
+   "Mormăitul e gros și adânc.",
+   "🐻"
+  ],
+  [
+   "Clopoțelul mic sună...",
+   "înalt",
+   [
+    "jos",
+    "gros",
+    "adânc"
+   ],
+   "Clopoțelul mic are sunet subțire.",
+   "🔔"
+  ],
+  [
+   "Toba cea mare bubuie...",
+   "jos",
+   [
+    "înalt",
+    "subțire",
+    "ascuțit"
+   ],
+   "Bubuitul tobei mari e gros.",
+   "🥁"
+  ],
+  [
+   "Un sunet înalt este...",
+   "subțire",
+   [
+    "gros",
+    "mut",
+    "adânc"
+   ],
+   "Sunetul înalt e subțire și ascuțit."
+  ],
+  [
+   "Un sunet jos este...",
+   "gros",
+   [
+    "subțire",
+    "ascuțit",
+    "ciripit"
+   ],
+   "Sunetul jos e gros și adânc."
+  ],
+  [
+   "Când melodia coboară, mâna merge...",
+   "în jos",
+   [
+    "în sus",
+    "la spate",
+    "în buzunar"
+   ],
+   "Mâna arată drumul melodiei."
+  ],
+  [
+   "Când melodia urcă, mâna merge...",
+   "în sus",
+   [
+    "în jos",
+    "la spate",
+    "pe bancă"
+   ],
+   "Mâna urcă odată cu vocea."
+  ],
+  [
+   "Vocile copiilor sunt de obicei mai...",
+   "înalte",
+   [
+    "joase",
+    "groase",
+    "adânci"
+   ],
+   "Copiii au voci subțiri.",
+   "🧒"
+  ],
+  [
+   "Cine are de obicei vocea mai joasă?",
+   "bunicul",
+   [
+    "un copil mic",
+    "păsărica",
+    "colega de bancă"
+   ],
+   "Vocea bunicului e groasă.",
+   "👴"
+  ],
+  [
+   "Un sunet înalt este mereu tare?",
+   "nu",
+   [
+    "da"
+   ],
+   "Înalt nu înseamnă tare."
+  ],
+  [
+   "Melodia urcă. Spre ce sunete merge?",
+   "spre cele înalte",
+   [
+    "spre cele joase",
+    "spre cele groase",
+    "spre cele adânci"
+   ],
+   "Urcă = spre sunete înalte."
+  ],
+  [
+   "Melodia coboară. Spre ce sunete merge?",
+   "spre cele joase",
+   [
+    "spre cele înalte",
+    "spre cele subțiri",
+    "spre cele ascuțite"
+   ],
+   "Coboară = spre sunete joase."
+  ],
+  [
+   "La cântecul cucului, primul sunet este...",
+   "mai sus",
+   [
+    "mai jos",
+    "la fel ca al doilea",
+    "fără sunet"
+   ],
+   "Primul cu e sus, al doilea jos."
+  ],
+  [
+   "La cântecul cucului, al doilea sunet este...",
+   "mai jos",
+   [
+    "mai sus",
+    "la fel ca primul",
+    "fără sunet"
+   ],
+   "Al doilea cu e jos."
+  ],
+  [
+   "Mâna sus înseamnă sunet...",
+   "înalt",
+   [
+    "jos",
+    "gros",
+    "adânc"
+   ],
+   "Mâna sus, sunet înalt."
+  ],
+  [
+   "Mâna jos înseamnă sunet...",
+   "jos",
+   [
+    "înalt",
+    "subțire",
+    "ascuțit"
+   ],
+   "Mâna jos, sunet jos."
+  ],
+  [
+   "Melodia urcă și coboară ca pe o...",
+   "scară",
+   [
+    "minge",
+    "masă",
+    "ușă"
+   ],
+   "Treaptă cu treaptă."
+  ],
+  [
+   "Păsărica ciripește încet. Sunetul ei este...",
+   "înalt",
+   [
+    "jos",
+    "gros",
+    "adânc"
+   ],
+   "Și încet, ciripitul rămâne înalt."
+  ],
+  [
+   "Ce animal face un sunet înalt?",
+   "păsărica",
+   [
+    "ursul",
+    "vaca",
+    "leul"
+   ],
+   "Ciripitul e înalt."
+  ],
+  [
+   "Ce animal face un sunet jos?",
+   "ursul",
+   [
+    "păsărica",
+    "puiul",
+    "șoricelul"
+   ],
+   "Mormăitul e jos."
+  ],
+  [
+   "Sunetul înalt e ascuțit.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Ca ciripitul."
+  ],
+  [
+   "Sunetul jos e subțire.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Sunetul jos e gros."
+  ],
+  [
+   "Vocea bunicului e de obicei mai joasă decât a copilului.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Vocea de bărbat e mai joasă."
+  ],
+  [
+   "Cine ne învață despre sunete înalte și joase?",
+   "Noti",
+   [
+    "Labo",
+    "Inimi",
+    "Moș Martin"
+   ],
+   "Profesoara de muzică Noti."
+  ],
+  [
+   "Cu ce arătăm dacă sunetul e înalt sau jos?",
+   "cu mâna",
+   [
+    "cu nasul",
+    "cu piciorul",
+    "cu urechea"
+   ],
+   "Mâna urcă și coboară."
+  ],
+  [
+   "Ce face mâna când cântăm scara de jos în sus?",
+   "urcă treaptă cu treaptă",
+   [
+    "coboară treaptă cu treaptă",
+    "stă pe loc, nemișcată",
+    "se ascunde la spate"
+   ],
+   "Mâna urcă odată cu vocea."
+  ],
+  [
+   "Ce sunet face șoricelul: „chiț”?",
+   "înalt",
+   [
+    "jos",
+    "gros",
+    "adânc"
+   ],
+   "Chițăitul e subțire."
+  ],
+  [
+   "Ce sunet face vaca: „muuu” gros?",
+   "jos",
+   [
+    "înalt",
+    "subțire",
+    "ascuțit"
+   ],
+   "Mugetul gros e jos."
+  ],
+  [
+   "Ce sunet e mai înalt: ciripitul sau mormăitul?",
+   "ciripitul",
+   [
+    "mormăitul",
+    "amândouă la fel",
+    "niciunul"
+   ],
+   "Ciripitul e subțire."
+  ],
+  [
+   "Ce sunet e mai jos: clopoțelul mic sau toba mare?",
+   "toba mare",
+   [
+    "clopoțelul mic",
+    "amândouă la fel",
+    "niciunul"
+   ],
+   "Toba mare e groasă."
+  ],
+  [
+   "Ce voce e mai înaltă: a copilului sau a bunicului?",
+   "a copilului",
+   [
+    "a bunicului",
+    "amândouă la fel",
+    "niciuna"
+   ],
+   "Vocile copiilor sunt mai înalte."
+  ],
+  [
+   "Ce voce e mai joasă: a bunicului sau a copilului?",
+   "a bunicului",
+   [
+    "a copilului",
+    "amândouă la fel",
+    "niciuna"
+   ],
+   "Vocea bunicului e mai joasă."
+  ],
+  [
+   "Cu ce seamănă un sunet înalt?",
+   "cu ciripitul păsărelei",
+   [
+    "cu mormăitul ursului",
+    "cu bubuitul tobei mari",
+    "cu mugetul unei vaci"
+   ],
+   "Subțire și ascuțit."
+  ],
+  [
+   "Cu ce seamănă un sunet jos?",
+   "cu mormăitul ursului",
+   [
+    "cu ciripitul păsărelei",
+    "cu clopoțelul cel mic",
+    "cu chițăitul șoricelului"
+   ],
+   "Gros și adânc."
+  ],
+  [
+   "Unde e mâna la primul „cu” al cucului?",
+   "sus",
+   [
+    "jos",
+    "la spate",
+    "pe bancă"
+   ],
+   "Primul cu e sus."
+  ],
+  [
+   "Unde e mâna la al doilea „cu” al cucului?",
+   "jos",
+   [
+    "sus",
+    "la spate",
+    "pe cap"
+   ],
+   "Al doilea cu e jos."
+  ],
+  [
+   "Ce înseamnă „melodia urcă”?",
+   "merge spre sunete înalte",
+   [
+    "merge spre sunete joase",
+    "se oprește din cântat",
+    "devine mult mai tare"
+   ],
+   "Urcă spre cele înalte."
+  ],
+  [
+   "Ce înseamnă „melodia coboară”?",
+   "merge spre sunete joase",
+   [
+    "merge spre sunete înalte",
+    "se oprește din cântat",
+    "devine mult mai încetă"
+   ],
+   "Coboară spre cele joase."
+  ],
+  [
+   "Un clopoțel poate suna înalt și încet.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Înalt nu înseamnă tare."
+  ],
+  [
+   "Toba mare poate suna jos și tare.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Jos nu înseamnă încet."
+  ],
+  [
+   "Cântăm scara: pornim de jos și...",
+   "urcăm",
+   [
+    "coborâm",
+    "ne oprim",
+    "sărim"
+   ],
+   "Urcăm treaptă cu treaptă."
+  ],
+  [
+   "Sunetele înalte sunt...",
+   "subțiri",
+   [
+    "groase",
+    "adânci",
+    "mormăite"
+   ],
+   "Ca păsărica."
+  ],
+  [
+   "Sunetele joase sunt...",
+   "groase",
+   [
+    "subțiri",
+    "ascuțite",
+    "ciripite"
+   ],
+   "Ca ursul."
+  ],
+  [
+   "Ce înseamnă un sunet „adânc”?",
+   "e jos și gros",
+   [
+    "e înalt și subțire",
+    "e tare și scurt",
+    "e încet și lung"
+   ],
+   "Adânc = jos."
+  ],
+  [
+   "Ce înseamnă un sunet „ascuțit”?",
+   "e înalt și subțire",
+   [
+    "e jos și gros",
+    "e încet și scurt",
+    "e tare și lung"
+   ],
+   "Ascuțit = înalt."
+  ],
+  [
+   "Ce instrument poate face un sunet jos, gros?",
+   "toba mare",
+   [
+    "clopoțelul mic",
+    "fluierul mic",
+    "triangulul"
+   ],
+   "Toba mare bubuie."
+  ],
+  [
+   "Ce instrument poate face un sunet înalt, subțire?",
+   "clopoțelul mic",
+   [
+    "toba cea mare",
+    "tunetul de vară",
+    "mormăitul ursului"
+   ],
+   "Clopoțelul mic sună subțire."
+  ],
+  [
+   "Ce sunet face pisoiul mic: „miau” subțire?",
+   "înalt",
+   [
+    "jos",
+    "gros",
+    "adânc"
+   ],
+   "Pisoiul mic are voce subțire.",
+   "🐱"
+  ],
+  [
+   "Ce sunet face leul: „rrrr” gros?",
+   "jos",
+   [
+    "înalt",
+    "subțire",
+    "ascuțit"
+   ],
+   "Răgetul gros e jos.",
+   "🦁"
+  ],
+  [
+   "Care e capcana lecției?",
+   "înalt nu înseamnă tare",
+   [
+    "jos înseamnă subțire",
+    "înalt înseamnă gros",
+    "încet înseamnă înalt"
+   ],
+   "Înalt e despre subțire, nu despre putere."
+  ],
+  [
+   "Vocile copiilor sunt mai joase decât vocea bunicului.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Vocile copiilor sunt mai înalte."
+  ],
+  [
+   "Ce face vocea când cântăm de jos în sus?",
+   "urcă",
+   [
+    "coboară",
+    "tace",
+    "mormăie"
+   ],
+   "Urcăm treptele scării."
+  ],
+  [
+   "Ce sunet face puiul: „piu” subțire?",
+   "înalt",
+   [
+    "jos",
+    "gros",
+    "adânc"
+   ],
+   "Piuitul e subțire.",
+   "🐤"
+  ],
+  [
+   "Ce face mâna când melodia coboară treaptă cu treaptă?",
+   "coboară și ea",
+   [
+    "urcă tot mai sus",
+    "stă pe loc",
+    "bate din palme"
+   ],
+   "Mâna arată drumul melodiei."
+  ]
+ ],
+ "normal": [
+  [
+   "Ce lipsește: Înalt: subțire, ca ___ .",
+   "păsărica",
+   [
+    "ursul",
+    "toba mare",
+    "tunetul"
+   ],
+   "Ciripitul e înalt."
+  ],
+  [
+   "Ce lipsește: Jos: gros, ca ___ .",
+   "ursul",
+   [
+    "păsărica",
+    "clopoțelul mic",
+    "șoricelul"
+   ],
+   "Mormăitul e jos."
+  ],
+  [
+   "Ce lipsește: Înalt nu înseamnă ___ .",
+   "tare",
+   [
+    "subțire",
+    "ascuțit",
+    "sus"
+   ],
+   "Înalt e despre sunet subțire, nu despre putere."
+  ],
+  [
+   "Ce nu se potrivește cu celelalte?",
+   "mormăitul ursului",
+   [
+    "ciripitul păsărelei",
+    "clopoțelul cel mic",
+    "chițăitul șoricelului"
+   ],
+   "Mormăitul e jos, restul înalte."
+  ],
+  [
+   "Ce nu se potrivește cu celelalte, după înălțime?",
+   "ciripitul",
+   [
+    "mormăitul ursului",
+    "bubuitul tobei mari",
+    "mugetul vacii"
+   ],
+   "Ciripitul e înalt, restul joase."
+  ],
+  [
+   "Ana cântă tot mai sus, treaptă cu treaptă. Ce face melodia?",
+   "urcă",
+   [
+    "coboară",
+    "stă pe loc",
+    "se oprește"
+   ],
+   "Spre sunete înalte."
+  ],
+  [
+   "Matei cântă tot mai jos, treaptă cu treaptă. Ce face melodia?",
+   "coboară",
+   [
+    "urcă",
+    "stă pe loc",
+    "se oprește"
+   ],
+   "Spre sunete joase."
+  ],
+  [
+   "Ce face mâna lui Matei?",
+   "coboară odată cu vocea",
+   [
+    "urcă odată cu vocea",
+    "stă sus, nemișcată",
+    "bate din palme repede"
+   ],
+   "Mâna arată drumul."
+  ],
+  [
+   "Melodia face sus, jos, sus, jos. Ce face mâna?",
+   "sus, jos, sus, jos",
+   [
+    "jos, sus, jos, sus",
+    "jos, jos, sus, sus",
+    "sus, sus, jos, jos"
+   ],
+   "Mâna urmează melodia."
+  ],
+  [
+   "Cum ar fi „cu-cu” cântat pe dos?",
+   "jos, sus",
+   [
+    "sus, jos",
+    "sus, sus",
+    "jos, jos"
+   ],
+   "Pe dos, întâi jos."
+  ],
+  [
+   "Care pereche animal–sunet e corectă?",
+   "urs, jos",
+   [
+    "păsărică, jos",
+    "urs, înalt",
+    "șoarece, jos"
+   ],
+   "Ursul mormăie jos."
+  ],
+  [
+   "Care pereche instrument–sunet e corectă?",
+   "clopoțel mic, înalt",
+   [
+    "clopoțel mic, jos",
+    "tobă mare, înalt",
+    "tobă mică, gros"
+   ],
+   "Clopoțelul mic e înalt."
+  ],
+  [
+   "Clopoțelul sună încet. E sunetul lui jos?",
+   "nu",
+   [
+    "da"
+   ],
+   "E înalt, chiar dacă e încet."
+  ],
+  [
+   "Toba mare bubuie tare. E sunetul ei înalt?",
+   "nu",
+   [
+    "da"
+   ],
+   "E jos, chiar dacă e tare."
+  ],
+  [
+   "Ce două lucruri diferite nu trebuie să le încurcăm?",
+   "înalt-jos și tare-încet",
+   [
+    "mâna stângă și mâna dreaptă",
+    "ziua și noaptea senină",
+    "vocea și urechea"
+   ],
+   "Înălțimea nu e puterea sunetului."
+  ],
+  [
+   "Păsărica ciripește tare. Sunetul ei este...",
+   "tot înalt",
+   [
+    "jos",
+    "gros",
+    "adânc"
+   ],
+   "Tare sau încet, ciripitul e înalt."
+  ],
+  [
+   "Ursul mormăie încet. Sunetul lui este...",
+   "tot jos",
+   [
+    "înalt",
+    "subțire",
+    "ascuțit"
+   ],
+   "Încet sau tare, mormăitul e jos."
+  ],
+  [
+   "Care descriere e a unui sunet înalt?",
+   "subțire și ascuțit",
+   [
+    "gros și adânc",
+    "tare și lung",
+    "încet și scurt"
+   ],
+   "Înalt = subțire."
+  ],
+  [
+   "Care descriere e a unui sunet jos?",
+   "gros și adânc",
+   [
+    "subțire și ascuțit",
+    "încet și scurt",
+    "tare și repede"
+   ],
+   "Jos = gros."
+  ],
+  [
+   "Ce voce e mai potrivită pentru a imita o păsărică?",
+   "o voce înaltă",
+   [
+    "o voce joasă",
+    "o voce groasă",
+    "o voce adâncă"
+   ],
+   "Ciripitul e înalt."
+  ],
+  [
+   "Ce voce e mai potrivită pentru a imita un urs?",
+   "o voce joasă",
+   [
+    "o voce înaltă",
+    "o voce subțire",
+    "o voce ascuțită"
+   ],
+   "Mormăitul e jos."
+  ],
+  [
+   "Ioana cântă „la” cu mâna sus. Ce sunet arată?",
+   "înalt",
+   [
+    "jos",
+    "gros",
+    "adânc"
+   ],
+   "Mâna sus = înalt."
+  ],
+  [
+   "Radu cântă „la” cu mâna jos. Ce sunet arată?",
+   "jos",
+   [
+    "înalt",
+    "subțire",
+    "ascuțit"
+   ],
+   "Mâna jos = jos."
+  ],
+  [
+   "Cum e vocea unei fetițe față de a tatălui ei?",
+   "mai înaltă",
+   [
+    "mai joasă",
+    "la fel",
+    "mai groasă"
+   ],
+   "Copiii au voci mai înalte."
+  ],
+  [
+   "Cum e vocea tatălui față de a fetiței?",
+   "mai joasă",
+   [
+    "mai înaltă",
+    "la fel",
+    "mai subțire"
+   ],
+   "Vocea de bărbat e mai joasă."
+  ],
+  [
+   "Melodia pornește de jos și urcă. Unde ajunge?",
+   "la sunete înalte",
+   [
+    "la sunete joase",
+    "la sunete groase",
+    "la sunete adânci"
+   ],
+   "Urcă spre înalt."
+  ],
+  [
+   "Melodia pornește de sus și coboară. Unde ajunge?",
+   "la sunete joase",
+   [
+    "la sunete înalte",
+    "la sunete subțiri",
+    "la sunete ascuțite"
+   ],
+   "Coboară spre jos."
+  ],
+  [
+   "Un sunet subțire și încet este...",
+   "înalt",
+   [
+    "jos",
+    "gros",
+    "adânc"
+   ],
+   "Subțire = înalt, oricât de încet."
+  ],
+  [
+   "Un sunet gros și tare este...",
+   "jos",
+   [
+    "înalt",
+    "subțire",
+    "ascuțit"
+   ],
+   "Gros = jos, oricât de tare."
+  ],
+  [
+   "Ce animal se potrivește cu un sunet jos și tare?",
+   "leul care rage",
+   [
+    "puiul care piuie",
+    "vrabia care ciripește",
+    "șoricelul care chițăie"
+   ],
+   "Răgetul e jos și tare."
+  ],
+  [
+   "Ce animal se potrivește cu un sunet înalt și încet?",
+   "puiul care piuie",
+   [
+    "ursul care mormăie",
+    "leul care rage",
+    "vaca care mugește"
+   ],
+   "Piuitul e înalt."
+  ],
+  [
+   "Câte trepte urcăm dacă pornim de pe treapta 1 și ajungem pe treapta 4?",
+   "3",
+   [
+    "4",
+    "5",
+    "1"
+   ],
+   "4 − 1 = 3."
+  ],
+  [
+   "Câte trepte coborâm de pe treapta 5 până pe treapta 2?",
+   "3",
+   [
+    "2",
+    "5",
+    "7"
+   ],
+   "5 − 2 = 3."
+  ],
+  [
+   "Ce face o melodie care rămâne pe aceeași treaptă?",
+   "nu urcă și nu coboară",
+   [
+    "urcă mereu, fără oprire",
+    "coboară mereu, fără oprire",
+    "sare din treaptă în treaptă"
+   ],
+   "Rămâne la același sunet."
+  ],
+  [
+   "Ce face mâna dacă melodia stă pe același sunet?",
+   "stă la aceeași înălțime",
+   [
+    "urcă tot mai sus",
+    "coboară tot mai jos",
+    "se ascunde la spate"
+   ],
+   "Mâna arată drumul."
+  ],
+  [
+   "Un sunet înalt se aude mereu încet.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Înalt poate fi și tare, și încet."
+  ],
+  [
+   "Melodia se plimbă printre sunete înalte și joase.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Urcă și coboară."
+  ],
+  [
+   "Cum sună un clopot mare de biserică, față de un clopoțel mic?",
+   "mai jos",
+   [
+    "mai înalt",
+    "la fel",
+    "mai subțire"
+   ],
+   "Clopotul mare are sunet gros."
+  ],
+  [
+   "Cum sună un fluier mic, față de o tobă mare?",
+   "mai înalt",
+   [
+    "mai jos",
+    "mai gros",
+    "la fel"
+   ],
+   "Fluierul mic e subțire."
+  ],
+  [
+   "Ce instrument ai alege ca să imiți ursul?",
+   "toba mare",
+   [
+    "clopoțelul mic",
+    "triangulul",
+    "fluierul mic"
+   ],
+   "Sunet jos, gros."
+  ],
+  [
+   "Ce instrument ai alege ca să imiți păsărica?",
+   "fluierul mic",
+   [
+    "toba mare",
+    "toba de bas",
+    "clopotul mare"
+   ],
+   "Sunet înalt, subțire."
+  ],
+  [
+   "De ce urcă mâna când melodia urcă?",
+   "ca să arate drumul sunetelor spre înalt",
+   [
+    "ca să batem din palme mai tare",
+    "ca să cântăm mai repede",
+    "ca să salutăm colegii"
+   ],
+   "Mâna arată înălțimea."
+  ],
+  [
+   "Ce înseamnă „treaptă cu treaptă”?",
+   "câte un sunet, pe rând",
+   [
+    "dintr-un salt până sus",
+    "numai înapoi, sărind",
+    "fără niciun sunet"
+   ],
+   "Urcăm câte o treaptă."
+  ],
+  [
+   "Ce greșește un copil care spune „Sunetul e tare, deci e înalt”?",
+   "tare nu înseamnă înalt",
+   [
+    "tare înseamnă subțire",
+    "trebuia să spună gros",
+    "trebuia să spună lung"
+   ],
+   "Înălțimea nu e puterea."
+  ],
+  [
+   "Ce greșește un copil care coboară mâna când melodia urcă?",
+   "mâna trebuie să urce cu melodia",
+   [
+    "mâna trebuie să bată din palme",
+    "mâna trebuie să stea la spate",
+    "mâna trebuie să coboare mai repede"
+   ],
+   "Mâna urmează melodia."
+  ],
+  [
+   "Cucul cântă sus, apoi jos. Ce face melodia lui?",
+   "coboară",
+   [
+    "urcă",
+    "stă pe loc",
+    "se oprește"
+   ],
+   "De la sus la jos = coboară."
+  ],
+  [
+   "Ce sunet e ca un ciripit: subțire sau gros?",
+   "subțire",
+   [
+    "gros",
+    "adânc",
+    "mormăit"
+   ],
+   "Ciripitul e subțire."
+  ],
+  [
+   "Ce sunet e ca un mormăit: subțire sau gros?",
+   "gros",
+   [
+    "subțire",
+    "ascuțit",
+    "ciripit"
+   ],
+   "Mormăitul e gros."
+  ],
+  [
+   "Când cântăm cu vocea scara, pornim de jos și urcăm.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Treaptă cu treaptă, în sus."
+  ],
+  [
+   "Ce face vocea ta când imiți o sirenă care urcă „uuuuu”?",
+   "urcă spre înalt",
+   [
+    "coboară spre jos",
+    "stă pe loc",
+    "se oprește brusc"
+   ],
+   "Sunetul urcă."
+  ],
+  [
+   "Ce face vocea ta când imiți un balon care se dezumflă „fiuuu” în jos?",
+   "coboară spre jos",
+   [
+    "urcă spre înalt",
+    "stă pe loc",
+    "ciripește sus"
+   ],
+   "Sunetul coboară."
+  ],
+  [
+   "Care sunet e cel mai înalt?",
+   "piuitul puiului",
+   [
+    "mormăitul ursului",
+    "mugetul vacii",
+    "bubuitul tobei mari"
+   ],
+   "Piuitul e subțire."
+  ],
+  [
+   "Care sunet e cel mai jos?",
+   "bubuitul tobei mari",
+   [
+    "ciripitul păsării",
+    "clopoțelul cel mic",
+    "piuitul puiului"
+   ],
+   "Bubuitul e gros."
+  ],
+  [
+   "Ce sunet ar face un cățel mic, față de un câine foarte mare?",
+   "mai înalt",
+   [
+    "mai jos",
+    "mai gros",
+    "mai adânc"
+   ],
+   "Animalele mici au adesea voci mai subțiri."
+  ],
+  [
+   "Cântecul cucului: „cu” sus, „cu” jos. Câte sunete diferite are?",
+   "2",
+   [
+    "1",
+    "3",
+    "4"
+   ],
+   "Un sunet sus și unul jos."
+  ]
+ ],
+ "greu": [
+  [
+   "Ordonează de la cel mai înalt la cel mai jos: vocea copilului, vocea bunicului, ciripitul.",
+   "ciripitul, vocea copilului, vocea bunicului",
+   [
+    "vocea bunicului, vocea copilului, ciripitul",
+    "vocea copilului, ciripitul, vocea bunicului",
+    "ciripitul, vocea bunicului, vocea copilului"
+   ],
+   "Ciripitul e cel mai subțire, vocea bunicului cea mai groasă."
+  ],
+  [
+   "Ordonează de la cel mai jos la cel mai înalt: clopoțelul mic, toba mare, vocea copilului.",
+   "toba mare, vocea copilului, clopoțelul mic",
+   [
+    "clopoțelul mic, vocea copilului, toba mare",
+    "vocea copilului, toba mare, clopoțelul mic",
+    "toba mare, clopoțelul mic, vocea copilului"
+   ],
+   "Toba mare e cea mai joasă."
+  ],
+  [
+   "Un sunet e subțire și foarte încet. Ce poți spune sigur?",
+   "e înalt",
+   [
+    "e jos",
+    "e tare",
+    "e gros"
+   ],
+   "Subțire = înalt, oricât de încet."
+  ],
+  [
+   "Un sunet e gros și foarte tare. Ce poți spune sigur?",
+   "e jos",
+   [
+    "e înalt",
+    "e încet",
+    "e subțire"
+   ],
+   "Gros = jos."
+  ],
+  [
+   "Ce afirmație e adevărată?",
+   "Un sunet înalt poate fi încet.",
+   [
+    "Un sunet înalt e mereu tare.",
+    "Un sunet jos e mereu încet.",
+    "Înalt și tare sunt totuna."
+   ],
+   "Înălțimea și puterea sunt diferite."
+  ],
+  [
+   "Ce afirmație e falsă?",
+   "Toba mare are un sunet înalt.",
+   [
+    "Ciripitul păsării e un sunet înalt.",
+    "Mormăitul ursului e un sunet jos.",
+    "Clopoțelul mic are un sunet înalt."
+   ],
+   "Toba mare are sunet jos."
+  ],
+  [
+   "Care pereche e greșită?",
+   "clopoțel mic, sunet jos",
+   [
+    "tobă mare, sunet jos",
+    "păsărică, sunet înalt",
+    "urs mare, sunet jos"
+   ],
+   "Clopoțelul mic e înalt."
+  ],
+  [
+   "Melodia merge: jos, mai sus, și mai sus. Ce face?",
+   "urcă",
+   [
+    "coboară",
+    "stă pe loc",
+    "se oprește"
+   ],
+   "Treaptă cu treaptă, în sus."
+  ],
+  [
+   "Melodia merge: sus, mai jos, și mai jos. Ce face?",
+   "coboară",
+   [
+    "urcă",
+    "stă pe loc",
+    "se oprește"
+   ],
+   "Treaptă cu treaptă, în jos."
+  ],
+  [
+   "Melodia merge: jos, sus, jos. Ce face mâna?",
+   "coboară, urcă, coboară",
+   [
+    "urcă, coboară, urcă",
+    "stă jos, apoi urcă de două ori",
+    "urcă de două ori, apoi coboară"
+   ],
+   "Mâna jos, sus, jos."
+  ],
+  [
+   "Ce melodie arată mâna care face: sus, sus, jos, jos?",
+   "două sunete înalte, apoi două joase",
+   [
+    "două sunete joase, apoi două înalte",
+    "patru sunete înalte, unul după altul",
+    "patru sunete joase, unul după altul"
+   ],
+   "Mâna arată înălțimea."
+  ],
+  [
+   "Ce lipsește din șirul care se repetă: sus, jos, sus, jos, ___ ?",
+   "sus",
+   [
+    "jos",
+    "jos, jos",
+    "sus, sus"
+   ],
+   "Sus și jos alternează."
+  ],
+  [
+   "Ce lipsește din șirul care se repetă: jos, jos, sus, jos, jos, ___ ?",
+   "sus",
+   [
+    "jos",
+    "jos, jos",
+    "sus, sus"
+   ],
+   "Jos, jos, sus se repetă."
+  ],
+  [
+   "Urci pe scara sunetelor de pe treapta 2 pe treapta 6. Câte trepte ai urcat?",
+   "4",
+   [
+    "6",
+    "8",
+    "2"
+   ],
+   "6 − 2 = 4."
+  ],
+  [
+   "Cobori de pe treapta 7 pe treapta 3. Câte trepte ai coborât?",
+   "4",
+   [
+    "3",
+    "7",
+    "10"
+   ],
+   "7 − 3 = 4."
+  ],
+  [
+   "Ești pe treapta 3 și urci 2 trepte. Pe ce treaptă ajungi?",
+   "5",
+   [
+    "1",
+    "2",
+    "6"
+   ],
+   "3 + 2 = 5."
+  ],
+  [
+   "Ești pe treapta 6 și cobori 4 trepte. Pe ce treaptă ajungi?",
+   "2",
+   [
+    "10",
+    "4",
+    "3"
+   ],
+   "6 − 4 = 2."
+  ],
+  [
+   "Ce greșeală e aici: „Cucul cântă întâi jos, apoi sus.”",
+   "cucul cântă întâi sus, apoi jos",
+   [
+    "cucul cântă doar sunete joase",
+    "cucul cântă doar sunete înalte",
+    "cucul cântă trei sunete la rând"
+   ],
+   "Primul cu e sus."
+  ],
+  [
+   "Ce greșeală e aici: „Vocile copiilor sunt mai joase decât ale bunicilor.”",
+   "vocile copiilor sunt mai înalte",
+   [
+    "vocile copiilor sunt mai groase",
+    "vocile tuturor sunt la fel",
+    "bunicii au voci subțiri"
+   ],
+   "Copiii au voci subțiri."
+  ],
+  [
+   "Ce greșeală e aici: „Ursul mormăie înalt.”",
+   "mormăitul e jos",
+   [
+    "ursul ciripește",
+    "ursul chițăie",
+    "mormăitul e subțire"
+   ],
+   "Mormăitul e gros, jos."
+  ],
+  [
+   "Un copil spune: „Clopoțelul sună încet, deci e un sunet jos.” Ce îi răspunzi?",
+   "încet nu înseamnă jos, clopoțelul e înalt",
+   [
+    "ai dreptate, clopoțelul mic e jos",
+    "clopoțelul mic e gros și adânc",
+    "clopoțelul mic sună ca toba mare"
+   ],
+   "Înălțimea nu e puterea."
+  ],
+  [
+   "Un copil spune: „Toba mare sună tare, deci e un sunet înalt.” Ce îi răspunzi?",
+   "tare nu înseamnă înalt, toba e joasă",
+   [
+    "ai dreptate, toba mare e înaltă",
+    "toba mare e subțire și ascuțită",
+    "toba mare sună ca un clopoțel"
+   ],
+   "Capcana lecției."
+  ],
+  [
+   "Ce două proprietăți are bubuitul tobei mari, după lecție?",
+   "jos și tare",
+   [
+    "înalt și încet",
+    "înalt și tare",
+    "subțire și încet"
+   ],
+   "Gros și puternic."
+  ],
+  [
+   "Ce două proprietăți are clopoțelul mic sunat încet?",
+   "înalt și încet",
+   [
+    "jos și tare",
+    "jos și încet",
+    "gros și tare"
+   ],
+   "Subțire și încet."
+  ],
+  [
+   "Care animal are un sunet jos, deși poate fi încet?",
+   "ursul",
+   [
+    "păsărica",
+    "puiul",
+    "șoricelul"
+   ],
+   "Mormăitul e jos și când e încet."
+  ],
+  [
+   "Care animal are un sunet înalt, deși poate fi tare?",
+   "păsărica",
+   [
+    "ursul",
+    "vaca",
+    "leul"
+   ],
+   "Ciripitul e înalt și când e tare."
+  ],
+  [
+   "Melodia „cu-cu, cu-cu” are câte sunete sus?",
+   "2",
+   [
+    "1",
+    "3",
+    "4"
+   ],
+   "Fiecare cu-cu are un sus."
+  ],
+  [
+   "Melodia „cu-cu, cu-cu, cu-cu” are câte sunete jos?",
+   "3",
+   [
+    "2",
+    "6",
+    "1"
+   ],
+   "Fiecare cu-cu are un jos."
+  ],
+  [
+   "Cânți scara pe 5 trepte, de jos în sus. Pe ce treaptă e sunetul cel mai înalt?",
+   "pe a cincea",
+   [
+    "pe prima",
+    "pe a treia",
+    "pe a doua"
+   ],
+   "Sus de tot e cel mai înalt."
+  ],
+  [
+   "Cânți scara pe 5 trepte, de jos în sus. Pe ce treaptă e sunetul cel mai jos?",
+   "pe prima",
+   [
+    "pe a cincea",
+    "pe a patra",
+    "pe a treia"
+   ],
+   "Jos de tot e cel mai jos."
+  ],
+  [
+   "Ce instrument nu se potrivește, după înălțime?",
+   "toba mare",
+   [
+    "clopoțelul mic",
+    "fluierul mic",
+    "triangulul"
+   ],
+   "Toba mare e joasă, restul înalte."
+  ],
+  [
+   "Ce voce nu se potrivește, după înălțime?",
+   "vocea bunicului",
+   [
+    "vocea fetiței",
+    "vocea băiețelului",
+    "vocea colegei"
+   ],
+   "Vocea bunicului e joasă."
+  ],
+  [
+   "Ce sunet e la fel de înalt ca un clopoțel mic?",
+   "ciripitul",
+   [
+    "mormăitul",
+    "bubuitul",
+    "mugetul"
+   ],
+   "Amândouă sunt subțiri."
+  ],
+  [
+   "Ce sunet e la fel de jos ca mormăitul ursului?",
+   "bubuitul tobei mari",
+   [
+    "ciripitul păsării",
+    "clopoțelul cel mic",
+    "piuitul puiului"
+   ],
+   "Amândouă sunt groase."
+  ],
+  [
+   "Dacă înalt ar însemna tare, ce ar fi greșit?",
+   "clopoțelul înalt n-ar mai putea suna încet",
+   [
+    "ursul ar trebui să ciripească",
+    "toba mare ar fi subțire",
+    "cucul ar cânta doar jos"
+   ],
+   "Dar clopoțelul poate suna înalt și încet."
+  ],
+  [
+   "Ce face mâna pentru melodia „jos, jos, sus, sus”?",
+   "stă jos de două ori, apoi sus de două ori",
+   [
+    "stă sus de două ori, apoi jos de două ori",
+    "urcă și coboară de patru ori, repede",
+    "stă jos de patru ori, fără să urce"
+   ],
+   "Mâna arată înălțimea."
+  ],
+  [
+   "Ce melodie arată mâna care face: sus, jos, jos, sus?",
+   "înalt, jos, jos, înalt",
+   [
+    "jos, înalt, înalt, jos",
+    "înalt, înalt, jos, jos",
+    "jos, jos, înalt, înalt"
+   ],
+   "Mâna sus = înalt."
+  ],
+  [
+   "Ce melodie e „pe dos” față de „sus, sus, jos”?",
+   "jos, sus, sus",
+   [
+    "sus, sus, jos",
+    "sus, jos, sus",
+    "jos, jos, sus"
+   ],
+   "De la coadă la cap."
+  ],
+  [
+   "Ce cântec are primul sunet mai sus și al doilea mai jos?",
+   "cântecul cucului",
+   [
+    "mugetul vacii",
+    "bubuitul tunetului",
+    "mormăitul ursului"
+   ],
+   "Cu-cu: sus, jos."
+  ],
+  [
+   "Melodia urcă. Ce NU poate face, în același timp, sunetul?",
+   "să devină mai jos",
+   [
+    "să fie încet",
+    "să fie tare",
+    "să fie lung"
+   ],
+   "Dacă urcă, devine mai înalt."
+  ],
+  [
+   "Melodia coboară. Ce NU poate face, în același timp, sunetul?",
+   "să devină mai înalt",
+   [
+    "să fie încet",
+    "să fie tare",
+    "să fie scurt"
+   ],
+   "Dacă coboară, devine mai jos."
+  ],
+  [
+   "O sirenă face „uuuu” tot mai sus, apoi tot mai jos. Ce face mâna?",
+   "urcă, apoi coboară",
+   [
+    "coboară, apoi urcă",
+    "stă pe loc tot timpul",
+    "bate din palme"
+   ],
+   "Mâna urmează sunetul."
+  ],
+  [
+   "Înalt și tare sunt două lucruri diferite.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Înălțimea e subțire-gros, puterea e tare-încet."
+  ],
+  [
+   "Toba mare poate suna și încet, dar tot jos.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Jos rămâne jos, oricât de încet."
+  ],
+  [
+   "Ciripitul devine jos dacă păsărica cântă încet.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Ciripitul rămâne înalt."
+  ],
+  [
+   "Care e regula lecției?",
+   "înalte sunt subțiri, joase sunt groase; melodia urcă și coboară",
+   [
+    "înalte sunt tari, joase sunt încete",
+    "toate sunetele sunt la fel de înalte",
+    "melodia stă mereu pe același sunet"
+   ],
+   "Iar mâna ne arată drumul."
+  ],
+  [
+   "Cum poți arăta o melodie fără să cânți?",
+   "cu mâna, sus și jos",
+   [
+    "cu ochii închiși",
+    "tropăind tare",
+    "bătând din palme"
+   ],
+   "Mâna arată înălțimea."
+  ],
+  [
+   "Ce fel de sunet ar avea un elefant uriaș?",
+   "jos și gros",
+   [
+    "înalt și subțire",
+    "ascuțit și mic",
+    "subțire, ca un ciripit"
+   ],
+   "Animalele mari au adesea sunete joase.",
+   "🐘"
+  ],
+  [
+   "Ce fel de sunet ar avea un șoricel mic?",
+   "înalt și subțire",
+   [
+    "jos și gros",
+    "adânc și mare",
+    "gros, ca un mormăit"
+   ],
+   "Animalele mici au adesea sunete înalte.",
+   "🐭"
+  ],
+  [
+   "Ce sunet ai cânta cu mâna sus, foarte sus?",
+   "un sunet foarte înalt",
+   [
+    "un sunet foarte jos",
+    "un sunet foarte tare",
+    "un sunet foarte gros"
+   ],
+   "Mâna sus = înalt."
+  ],
+  [
+   "Ce sunet ai cânta cu mâna jos, foarte jos?",
+   "un sunet foarte jos",
+   [
+    "un sunet foarte înalt",
+    "un sunet foarte încet",
+    "un sunet foarte subțire"
+   ],
+   "Mâna jos = jos."
+  ],
+  [
+   "Ce animal se potrivește cu un sunet înalt și scurt: „cip”?",
+   "vrabia",
+   [
+    "ursul",
+    "vaca",
+    "leul"
+   ],
+   "Cip e înalt."
+  ],
+  [
+   "Ce animal se potrivește cu un sunet jos și lung: „muuuu”?",
+   "vaca",
+   [
+    "vrabia",
+    "puiul",
+    "șoricelul"
+   ],
+   "Muuuu e jos."
+  ],
+  [
+   "Ce melodie se potrivește cu urcatul pe un tobogan, apoi coborâtul?",
+   "urcă, apoi coboară",
+   [
+    "coboară, apoi urcă",
+    "stă pe loc",
+    "doar urcă mereu"
+   ],
+   "Sus, apoi jos."
+  ],
+  [
+   "Care melodie urcă tot timpul?",
+   "jos, mai sus, sus",
+   [
+    "sus, mai jos, jos",
+    "sus, jos, sus",
+    "jos, sus, jos"
+   ],
+   "Fiecare sunet e mai sus decât cel dinainte."
+  ]
+ ]
+}

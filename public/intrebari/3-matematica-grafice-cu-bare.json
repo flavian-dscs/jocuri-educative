@@ -1,0 +1,1830 @@
+{
+ "id": "3-matematica-grafice-cu-bare",
+ "titlu": "Graficul cu bare",
+ "clasa": 3,
+ "materie": "matematica",
+ "usor": [
+  [
+   "Ce ne spune titlul unui grafic?",
+   "despre ce este graficul",
+   [
+    "ce culoare au barele",
+    "câte bare sunt desenate",
+    "cine a desenat graficul"
+   ],
+   "Titlul arată subiectul graficului.",
+   "📊"
+  ],
+  [
+   "Câte axe are un grafic cu bare?",
+   "două",
+   [
+    "una",
+    "trei",
+    "patru"
+   ],
+   "O axă jos și una în stânga.",
+   "📊"
+  ],
+  [
+   "Pe axa de jos a graficului bibliotecii sunt scrise…",
+   "zilele săptămânii",
+   [
+    "numerele de cărți",
+    "titlurile cărților",
+    "culorile barelor"
+   ],
+   "Axa de jos arată zilele, cea din stânga numerele.",
+   "📅"
+  ],
+  [
+   "Pe axa din stânga a graficului sunt scrise…",
+   "numerele, după scară",
+   [
+    "zilele săptămânii",
+    "numele elevilor",
+    "titlul graficului"
+   ],
+   "Axa din stânga are scara cu numere.",
+   "📏"
+  ],
+  [
+   "Ce contează când citim o bară?",
+   "înălțimea barei",
+   [
+    "culoarea barei",
+    "lățimea barei",
+    "locul titlului"
+   ],
+   "Înălțimea arată numărul.",
+   "📊"
+  ],
+  [
+   "Toate barele unui grafic au aceeași…",
+   "lățime",
+   [
+    "înălțime",
+    "valoare",
+    "culoare de fiecare dată"
+   ],
+   "Lățimile egale ne ajută să comparăm corect.",
+   "📊"
+  ],
+  [
+   "Bara cea mai înaltă arată…",
+   "cel mai mare număr",
+   [
+    "cel mai mic număr",
+    "prima zi",
+    "ultima zi"
+   ],
+   "Cu cât bara e mai înaltă, cu atât numărul e mai mare.",
+   "📈"
+  ],
+  [
+   "Bara cea mai scurtă arată…",
+   "cel mai mic număr",
+   [
+    "cel mai mare număr",
+    "titlul graficului",
+    "ziua de azi"
+   ],
+   "Bara scurtă înseamnă un număr mic.",
+   "📉"
+  ],
+  [
+   "Scara crește din 10 în 10: 0, 10, 20… Ce număr urmează?",
+   "30",
+   [
+    "21",
+    "25",
+    "40"
+   ],
+   "20 + 10 = 30.",
+   "📊"
+  ],
+  [
+   "Cu ce desenăm frumos un grafic cu bare pe caiet?",
+   "cu rigla și creioane colorate",
+   [
+    "cu pensula mare de perete",
+    "cu degetul pe bancă",
+    "cu foarfeca"
+   ],
+   "Rigla ne ajută să tragem axele și barele drept.",
+   "📏"
+  ],
+  [
+   "De unde luăm datele pentru un grafic?",
+   "dintr-un tabel sau din observații",
+   [
+    "le inventăm",
+    "din culoarea caietului",
+    "nu ne trebuie date"
+   ],
+   "Mai întâi strângem datele, de obicei într-un tabel.",
+   "📋"
+  ],
+  [
+   "O bară se oprește exact pe linia 40. Ce număr arată?",
+   "40",
+   [
+    "30",
+    "50",
+    "4"
+   ],
+   "Citim numărul de pe scară, în dreptul vârfului barei.",
+   "📊"
+  ],
+  [
+   "Adevărat sau fals? Într-un grafic cu bare contează înălțimea barelor.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Înălțimea arată numărul.",
+   "📊"
+  ],
+  [
+   "Adevărat sau fals? O bară mai lată înseamnă un număr mai mare.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Toate barele au aceeași lățime; contează doar înălțimea.",
+   "📊"
+  ],
+  [
+   "Scara graficului crește din 10 în 10. Ce linie urmează după 30?",
+   "40",
+   [
+    "41",
+    "50",
+    "31"
+   ],
+   "30 + 10 = 40.",
+   "📊"
+  ],
+  [
+   "Scara graficului crește din 10 în 10. Ce linie urmează după 50?",
+   "60",
+   [
+    "51",
+    "70",
+    "61"
+   ],
+   "50 + 10 = 60.",
+   "📊"
+  ],
+  [
+   "Scara graficului crește din 10 în 10. Ce linie urmează după 20?",
+   "30",
+   [
+    "21",
+    "40",
+    "31"
+   ],
+   "20 + 10 = 30.",
+   "📊"
+  ],
+  [
+   "Scara graficului crește din 5 în 5. Ce linie urmează după 15?",
+   "20",
+   [
+    "21",
+    "16",
+    "25"
+   ],
+   "15 + 5 = 20.",
+   "📊"
+  ],
+  [
+   "Scara graficului crește din 5 în 5. Ce linie urmează după 25?",
+   "30",
+   [
+    "26",
+    "35",
+    "31"
+   ],
+   "25 + 5 = 30.",
+   "📊"
+  ],
+  [
+   "Scara graficului crește din 5 în 5. Ce linie urmează după 35?",
+   "40",
+   [
+    "45",
+    "36",
+    "41"
+   ],
+   "35 + 5 = 40.",
+   "📊"
+  ],
+  [
+   "Scara graficului crește din 2 în 2. Ce linie urmează după 8?",
+   "10",
+   [
+    "12",
+    "9",
+    "11"
+   ],
+   "8 + 2 = 10.",
+   "📊"
+  ],
+  [
+   "Scara graficului crește din 2 în 2. Ce linie urmează după 14?",
+   "16",
+   [
+    "18",
+    "15",
+    "17"
+   ],
+   "14 + 2 = 16.",
+   "📊"
+  ],
+  [
+   "Scara graficului crește din 10 în 10. Ce linie urmează după 70?",
+   "80",
+   [
+    "81",
+    "71",
+    "90"
+   ],
+   "70 + 10 = 80.",
+   "📊"
+  ],
+  [
+   "Scara graficului crește din 5 în 5. Ce linie urmează după 40?",
+   "45",
+   [
+    "41",
+    "50",
+    "46"
+   ],
+   "40 + 5 = 45.",
+   "📊"
+  ],
+  [
+   "Scara graficului crește din 100 în 100. Ce linie urmează după 300?",
+   "400",
+   [
+    "401",
+    "500",
+    "301"
+   ],
+   "300 + 100 = 400.",
+   "📊"
+  ],
+  [
+   "Scara graficului crește din 20 în 20. Ce linie urmează după 60?",
+   "80",
+   [
+    "61",
+    "81",
+    "100"
+   ],
+   "60 + 20 = 80.",
+   "📊"
+  ],
+  [
+   "Graficul cu bare arată cărțile împrumutate la bibliotecă: luni 30, marți 40, miercuri 35, joi 45. Ce număr arată bara de joi?",
+   "45",
+   [
+    "35",
+    "30",
+    "40"
+   ],
+   "Bara de joi se oprește la 45.",
+   "📚"
+  ],
+  [
+   "Graficul cu bare arată elevii veniți cu bicicleta: luni 25, marți 30, miercuri 45, joi 20. Ce număr arată bara de marți?",
+   "30",
+   [
+    "20",
+    "25",
+    "45"
+   ],
+   "Bara de marți se oprește la 30.",
+   "🚲"
+  ],
+  [
+   "Graficul cu bare arată merele vândute la piață: luni 10, marți 25, miercuri 40, joi 35. Ce număr arată bara de miercuri?",
+   "40",
+   [
+    "25",
+    "10",
+    "35"
+   ],
+   "Bara de miercuri se oprește la 40.",
+   "🍎"
+  ],
+  [
+   "Graficul cu bare arată sticlele strânse la reciclare: luni 50, marți 5, miercuri 20, joi 25. Ce număr arată bara de luni?",
+   "50",
+   [
+    "20",
+    "25",
+    "5"
+   ],
+   "Bara de luni se oprește la 50.",
+   "♻️"
+  ],
+  [
+   "Graficul cu bare arată pâinile coapte la brutărie: luni 45, marți 15, miercuri 35, joi 20. Ce număr arată bara de luni?",
+   "45",
+   [
+    "15",
+    "20",
+    "35"
+   ],
+   "Bara de luni se oprește la 45.",
+   "🍞"
+  ],
+  [
+   "Graficul cu bare arată vizitatorii muzeului: luni 40, marți 15, miercuri 30, joi 10. Ce număr arată bara de luni?",
+   "40",
+   [
+    "30",
+    "15",
+    "10"
+   ],
+   "Bara de luni se oprește la 40.",
+   "🏛️"
+  ],
+  [
+   "Graficul cu bare arată biletele vândute la teatru: luni 25, marți 50, miercuri 5, joi 10. Ce număr arată bara de miercuri?",
+   "5",
+   [
+    "10",
+    "50",
+    "25"
+   ],
+   "Bara de miercuri se oprește la 5.",
+   "🎭"
+  ],
+  [
+   "Graficul cu bare arată puieții plantați în parc: luni 15, marți 30, miercuri 20, joi 10. Ce număr arată bara de luni?",
+   "15",
+   [
+    "30",
+    "10",
+    "20"
+   ],
+   "Bara de luni se oprește la 15.",
+   "🌳"
+  ],
+  [
+   "Graficul cu bare arată cărțile împrumutate la bibliotecă: luni 25, marți 30, miercuri 5, joi 50. Ce număr arată bara de miercuri?",
+   "5",
+   [
+    "50",
+    "30",
+    "25"
+   ],
+   "Bara de miercuri se oprește la 5.",
+   "📚"
+  ],
+  [
+   "Graficul cu bare arată elevii veniți cu bicicleta: luni 35, marți 10, miercuri 15, joi 50. Ce număr arată bara de marți?",
+   "10",
+   [
+    "50",
+    "15",
+    "35"
+   ],
+   "Bara de marți se oprește la 10.",
+   "🚲"
+  ],
+  [
+   "Graficul cu bare arată merele vândute la piață: luni 15, marți 40, miercuri 35, joi 10. Ce număr arată bara de marți?",
+   "40",
+   [
+    "10",
+    "35",
+    "15"
+   ],
+   "Bara de marți se oprește la 40.",
+   "🍎"
+  ],
+  [
+   "Graficul cu bare arată sticlele strânse la reciclare: luni 5, marți 10, miercuri 45, joi 25. Ce număr arată bara de marți?",
+   "10",
+   [
+    "25",
+    "45",
+    "5"
+   ],
+   "Bara de marți se oprește la 10.",
+   "♻️"
+  ],
+  [
+   "Graficul cu bare arată pâinile coapte la brutărie: luni 30, marți 15, miercuri 45, joi 35. Ce număr arată bara de joi?",
+   "35",
+   [
+    "45",
+    "30",
+    "15"
+   ],
+   "Bara de joi se oprește la 35.",
+   "🍞"
+  ],
+  [
+   "Graficul cu bare arată vizitatorii muzeului: luni 15, marți 50, miercuri 40, joi 45. Ce număr arată bara de joi?",
+   "45",
+   [
+    "50",
+    "15",
+    "40"
+   ],
+   "Bara de joi se oprește la 45.",
+   "🏛️"
+  ],
+  [
+   "Graficul cu bare arată biletele vândute la teatru: luni 20, marți 5, miercuri 25, joi 45. Ce număr arată bara de marți?",
+   "5",
+   [
+    "45",
+    "25",
+    "20"
+   ],
+   "Bara de marți se oprește la 5.",
+   "🎭"
+  ],
+  [
+   "Graficul cu bare arată puieții plantați în parc: luni 40, marți 10, miercuri 20, joi 45. Ce număr arată bara de joi?",
+   "45",
+   [
+    "40",
+    "10",
+    "20"
+   ],
+   "Bara de joi se oprește la 45.",
+   "🌳"
+  ],
+  [
+   "Graficul cu bare arată merele vândute la piață: luni 5, marți 35, miercuri 30, joi 15. În ce zi este bara cea mai scurtă?",
+   "luni",
+   [
+    "marți",
+    "joi",
+    "miercuri"
+   ],
+   "Bara cea mai scurtă are cel mai mic număr: 5.",
+   "🍎"
+  ],
+  [
+   "Graficul cu bare arată sticlele strânse la reciclare: luni 30, marți 50, miercuri 40, joi 35. În ce zi este bara cea mai înaltă?",
+   "marți",
+   [
+    "luni",
+    "miercuri",
+    "joi"
+   ],
+   "Bara cea mai înaltă are cel mai mare număr: 50.",
+   "♻️"
+  ],
+  [
+   "Graficul cu bare arată pâinile coapte la brutărie: luni 25, marți 35, miercuri 45, joi 10. În ce zi este bara cea mai scurtă?",
+   "joi",
+   [
+    "luni",
+    "marți",
+    "miercuri"
+   ],
+   "Bara cea mai scurtă are cel mai mic număr: 10.",
+   "🍞"
+  ],
+  [
+   "Graficul cu bare arată vizitatorii muzeului: luni 20, marți 35, miercuri 25, joi 10. În ce zi este bara cea mai înaltă?",
+   "marți",
+   [
+    "joi",
+    "luni",
+    "miercuri"
+   ],
+   "Bara cea mai înaltă are cel mai mare număr: 35.",
+   "🏛️"
+  ],
+  [
+   "Graficul cu bare arată biletele vândute la teatru: luni 35, marți 15, miercuri 5, joi 20. În ce zi este bara cea mai scurtă?",
+   "miercuri",
+   [
+    "joi",
+    "luni",
+    "marți"
+   ],
+   "Bara cea mai scurtă are cel mai mic număr: 5.",
+   "🎭"
+  ],
+  [
+   "Graficul cu bare arată puieții plantați în parc: luni 35, marți 5, miercuri 50, joi 40. În ce zi este bara cea mai înaltă?",
+   "miercuri",
+   [
+    "marți",
+    "joi",
+    "luni"
+   ],
+   "Bara cea mai înaltă are cel mai mare număr: 50.",
+   "🌳"
+  ],
+  [
+   "Graficul cu bare arată cărțile împrumutate la bibliotecă: luni 30, marți 15, miercuri 40, joi 20. În ce zi este bara cea mai scurtă?",
+   "marți",
+   [
+    "miercuri",
+    "joi",
+    "luni"
+   ],
+   "Bara cea mai scurtă are cel mai mic număr: 15.",
+   "📚"
+  ],
+  [
+   "Graficul cu bare arată elevii veniți cu bicicleta: luni 15, marți 5, miercuri 20, joi 50. În ce zi este bara cea mai înaltă?",
+   "joi",
+   [
+    "luni",
+    "miercuri",
+    "marți"
+   ],
+   "Bara cea mai înaltă are cel mai mare număr: 50.",
+   "🚲"
+  ],
+  [
+   "Graficul cu bare arată merele vândute la piață: luni 15, marți 10, miercuri 45, joi 25. În ce zi este bara cea mai scurtă?",
+   "marți",
+   [
+    "miercuri",
+    "joi",
+    "luni"
+   ],
+   "Bara cea mai scurtă are cel mai mic număr: 10.",
+   "🍎"
+  ],
+  [
+   "Graficul cu bare arată sticlele strânse la reciclare: luni 35, marți 10, miercuri 20, joi 45. În ce zi este bara cea mai înaltă?",
+   "joi",
+   [
+    "luni",
+    "marți",
+    "miercuri"
+   ],
+   "Bara cea mai înaltă are cel mai mare număr: 45.",
+   "♻️"
+  ],
+  [
+   "Graficul cu bare arată pâinile coapte la brutărie: luni 45, marți 25, miercuri 10, joi 30. În ce zi este bara cea mai scurtă?",
+   "miercuri",
+   [
+    "joi",
+    "marți",
+    "luni"
+   ],
+   "Bara cea mai scurtă are cel mai mic număr: 10.",
+   "🍞"
+  ],
+  [
+   "Graficul cu bare arată vizitatorii muzeului: luni 5, marți 30, miercuri 40, joi 15. În ce zi este bara cea mai înaltă?",
+   "miercuri",
+   [
+    "marți",
+    "luni",
+    "joi"
+   ],
+   "Bara cea mai înaltă are cel mai mare număr: 40.",
+   "🏛️"
+  ],
+  [
+   "Graficul cu bare arată biletele vândute la teatru: luni 50, marți 45, miercuri 30, joi 15. În ce zi este bara cea mai scurtă?",
+   "joi",
+   [
+    "luni",
+    "miercuri",
+    "marți"
+   ],
+   "Bara cea mai scurtă are cel mai mic număr: 15.",
+   "🎭"
+  ],
+  [
+   "Graficul cu bare arată puieții plantați în parc: luni 45, marți 50, miercuri 5, joi 10. În ce zi este bara cea mai înaltă?",
+   "marți",
+   [
+    "joi",
+    "luni",
+    "miercuri"
+   ],
+   "Bara cea mai înaltă are cel mai mare număr: 50.",
+   "🌳"
+  ]
+ ],
+ "normal": [
+  [
+   "Graficul bibliotecii: luni 25, marți 40, miercuri 15, joi 35, vineri 50. În ce zi s-au împrumutat cele mai puține cărți?",
+   "miercuri",
+   [
+    "luni",
+    "joi",
+    "vineri"
+   ],
+   "Bara de miercuri este cea mai scurtă: 15.",
+   "📚"
+  ],
+  [
+   "Graficul bibliotecii: luni 25, marți 40, miercuri 15, joi 35, vineri 50. În ce zi s-au împrumutat cele mai multe cărți?",
+   "vineri",
+   [
+    "marți",
+    "joi",
+    "luni"
+   ],
+   "Bara de vineri e cea mai înaltă: 50.",
+   "📚"
+  ],
+  [
+   "Graficul bibliotecii: luni 25, marți 40, miercuri 15, joi 35, vineri 50. Cu câte cărți mai multe vineri decât miercuri?",
+   "35",
+   [
+    "65",
+    "25",
+    "15"
+   ],
+   "50 − 15 = 35.",
+   "📚"
+  ],
+  [
+   "Numerele sunt până la 50. Ce scară este potrivită pentru grafic?",
+   "din 10 în 10",
+   [
+    "din 1 în 1",
+    "din 100 în 100",
+    "din 50 în 50"
+   ],
+   "Din 10 în 10, numerele până la 50 încap pe foaie.",
+   "📏"
+  ],
+  [
+   "Numerele sunt până la 10. Ce scară este potrivită?",
+   "din 1 în 1 sau din 2 în 2",
+   [
+    "din 100 în 100",
+    "din 50 în 50",
+    "din 1000 în 1000"
+   ],
+   "Pentru numere mici alegem o scară mică.",
+   "📏"
+  ],
+  [
+   "Ce operație facem ca să aflăm „cu cât mai mult”?",
+   "scăderea",
+   [
+    "adunarea",
+    "înmulțirea",
+    "împărțirea"
+   ],
+   "„Cu cât” înseamnă diferența: scădem.",
+   "➖"
+  ],
+  [
+   "Ce operație facem ca să aflăm „de câte ori mai mult”?",
+   "împărțirea",
+   [
+    "adunarea",
+    "scăderea",
+    "înmulțirea"
+   ],
+   "„De câte ori” înseamnă împărțire.",
+   "➗"
+  ],
+  [
+   "Ce operație facem ca să aflăm totalul din toate barele?",
+   "adunarea",
+   [
+    "scăderea",
+    "împărțirea",
+    "nicio operație"
+   ],
+   "Totalul se află adunând toate barele.",
+   "➕"
+  ],
+  [
+   "Ce desenăm mai întâi când construim un grafic cu bare?",
+   "titlul și cele două axe",
+   [
+    "barele, fără axe",
+    "doar culorile",
+    "numele autorului la mijloc"
+   ],
+   "Titlul, axele și scara, apoi barele.",
+   "📊"
+  ],
+  [
+   "O bară se oprește la jumătate între liniile 20 și 30. Ce număr arată?",
+   "25",
+   [
+    "20",
+    "30",
+    "22"
+   ],
+   "La mijloc între 20 și 30 este 25.",
+   "📊"
+  ],
+  [
+   "Vrem să desenăm bara pentru 45 cu scara din 10 în 10. Unde se oprește?",
+   "la jumătate între 40 și 50",
+   [
+    "exact pe linia 40",
+    "exact pe linia 50",
+    "la jumătate între 30 și 40"
+   ],
+   "45 este la mijloc între 40 și 50.",
+   "📊"
+  ],
+  [
+   "De ce desenăm toate barele cu aceeași lățime?",
+   "ca să comparăm corect înălțimile",
+   [
+    "ca să arate mai colorat",
+    "ca să încapă titlul",
+    "ca să fie mai multe bare"
+   ],
+   "Doar înălțimea trebuie să difere.",
+   "📊"
+  ],
+  [
+   "Adevărat sau fals? Graficul cu bare ne ajută să comparăm datele dintr-o privire.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Vedem imediat care bară e mai înaltă.",
+   "👀"
+  ],
+  [
+   "Scara crește din 10 în 10. O bară se oprește la jumătatea distanței dintre liniile 20 și 30. Ce număr arată?",
+   "25",
+   [
+    "21",
+    "20",
+    "30"
+   ],
+   "La mijloc între 20 și 30 este 25.",
+   "📊"
+  ],
+  [
+   "Scara crește din 10 în 10. O bară se oprește la jumătatea distanței dintre liniile 40 și 50. Ce număr arată?",
+   "45",
+   [
+    "50",
+    "40",
+    "41"
+   ],
+   "La mijloc între 40 și 50 este 45.",
+   "📊"
+  ],
+  [
+   "Scara crește din 10 în 10. O bară se oprește la jumătatea distanței dintre liniile 10 și 20. Ce număr arată?",
+   "15",
+   [
+    "20",
+    "11",
+    "10"
+   ],
+   "La mijloc între 10 și 20 este 15.",
+   "📊"
+  ],
+  [
+   "Scara crește din 10 în 10. O bară se oprește la jumătatea distanței dintre liniile 30 și 40. Ce număr arată?",
+   "35",
+   [
+    "30",
+    "31",
+    "40"
+   ],
+   "La mijloc între 30 și 40 este 35.",
+   "📊"
+  ],
+  [
+   "Scara crește din 10 în 10. O bară se oprește la jumătatea distanței dintre liniile 60 și 70. Ce număr arată?",
+   "65",
+   [
+    "60",
+    "61",
+    "70"
+   ],
+   "La mijloc între 60 și 70 este 65.",
+   "📊"
+  ],
+  [
+   "Scara crește din 10 în 10. O bară se oprește la jumătatea distanței dintre liniile 0 și 10. Ce număr arată?",
+   "5",
+   [
+    "0",
+    "1",
+    "10"
+   ],
+   "La mijloc între 0 și 10 este 5.",
+   "📊"
+  ],
+  [
+   "Scara crește din 10 în 10. O bară se oprește la jumătatea distanței dintre liniile 50 și 60. Ce număr arată?",
+   "55",
+   [
+    "60",
+    "51",
+    "50"
+   ],
+   "La mijloc între 50 și 60 este 55.",
+   "📊"
+  ],
+  [
+   "Scara crește din 20 în 20. O bară se oprește la jumătatea distanței dintre liniile 20 și 40. Ce număr arată?",
+   "30",
+   [
+    "21",
+    "40",
+    "20"
+   ],
+   "La mijloc între 20 și 40 este 30.",
+   "📊"
+  ],
+  [
+   "Scara crește din 20 în 20. O bară se oprește la jumătatea distanței dintre liniile 40 și 60. Ce număr arată?",
+   "50",
+   [
+    "60",
+    "41",
+    "40"
+   ],
+   "La mijloc între 40 și 60 este 50.",
+   "📊"
+  ],
+  [
+   "Scara crește din 100 în 100. O bară se oprește la jumătatea distanței dintre liniile 100 și 200. Ce număr arată?",
+   "150",
+   [
+    "200",
+    "101",
+    "100"
+   ],
+   "La mijloc între 100 și 200 este 150.",
+   "📊"
+  ],
+  [
+   "Graficul cu bare arată elevii veniți cu bicicleta: luni 30, marți 25, miercuri 15, joi 50, vineri 5. Cu cât este mai mare numărul de la bara de marți decât cel de la bara de vineri?",
+   "20",
+   [
+    "25",
+    "30",
+    "15"
+   ],
+   "„Cu cât mai mult” înseamnă scădere: 25 − 5 = 20.",
+   "🚲"
+  ],
+  [
+   "Graficul cu bare arată merele vândute la piață: luni 40, marți 30, miercuri 15, joi 20, vineri 50. Cu cât este mai mare numărul de la bara de marți decât cel de la bara de miercuri?",
+   "15",
+   [
+    "25",
+    "45",
+    "10"
+   ],
+   "„Cu cât mai mult” înseamnă scădere: 30 − 15 = 15.",
+   "🍎"
+  ],
+  [
+   "Graficul cu bare arată sticlele strânse la reciclare: luni 35, marți 50, miercuri 45, joi 5, vineri 30. Cu cât este mai mare numărul de la bara de miercuri decât cel de la bara de luni?",
+   "10",
+   [
+    "5",
+    "80",
+    "20"
+   ],
+   "„Cu cât mai mult” înseamnă scădere: 45 − 35 = 10.",
+   "♻️"
+  ],
+  [
+   "Graficul cu bare arată pâinile coapte la brutărie: luni 50, marți 10, miercuri 45, joi 15, vineri 5. Cu cât este mai mare numărul de la bara de luni decât cel de la bara de marți?",
+   "40",
+   [
+    "35",
+    "60",
+    "50"
+   ],
+   "„Cu cât mai mult” înseamnă scădere: 50 − 10 = 40.",
+   "🍞"
+  ],
+  [
+   "Graficul cu bare arată vizitatorii muzeului: luni 30, marți 45, miercuri 10, joi 40, vineri 25. Cu cât este mai mare numărul de la bara de luni decât cel de la bara de vineri?",
+   "5",
+   [
+    "0",
+    "55",
+    "15"
+   ],
+   "„Cu cât mai mult” înseamnă scădere: 30 − 25 = 5.",
+   "🏛️"
+  ],
+  [
+   "Graficul cu bare arată biletele vândute la teatru: luni 40, marți 45, miercuri 35, joi 15, vineri 30. Cu cât este mai mare numărul de la bara de luni decât cel de la bara de joi?",
+   "25",
+   [
+    "35",
+    "55",
+    "20"
+   ],
+   "„Cu cât mai mult” înseamnă scădere: 40 − 15 = 25.",
+   "🎭"
+  ],
+  [
+   "Graficul cu bare arată puieții plantați în parc: luni 20, marți 45, miercuri 50, joi 10, vineri 40. Cu cât este mai mare numărul de la bara de miercuri decât cel de la bara de vineri?",
+   "10",
+   [
+    "20",
+    "90",
+    "5"
+   ],
+   "„Cu cât mai mult” înseamnă scădere: 50 − 40 = 10.",
+   "🌳"
+  ],
+  [
+   "Graficul cu bare arată cărțile împrumutate la bibliotecă: luni 25, marți 40, miercuri 5, joi 15, vineri 10. Cu cât este mai mare numărul de la bara de joi decât cel de la bara de miercuri?",
+   "10",
+   [
+    "20",
+    "5",
+    "15"
+   ],
+   "„Cu cât mai mult” înseamnă scădere: 15 − 5 = 10.",
+   "📚"
+  ],
+  [
+   "Graficul cu bare arată elevii veniți cu bicicleta: luni 35, marți 40, miercuri 5, joi 30, vineri 15. Cu cât este mai mare numărul de la bara de marți decât cel de la bara de vineri?",
+   "25",
+   [
+    "20",
+    "55",
+    "35"
+   ],
+   "„Cu cât mai mult” înseamnă scădere: 40 − 15 = 25.",
+   "🚲"
+  ],
+  [
+   "Graficul cu bare arată merele vândute la piață: luni 30, marți 40, miercuri 35, joi 15, vineri 50. Cu cât este mai mare numărul de la bara de vineri decât cel de la bara de luni?",
+   "20",
+   [
+    "80",
+    "30",
+    "15"
+   ],
+   "„Cu cât mai mult” înseamnă scădere: 50 − 30 = 20.",
+   "🍎"
+  ],
+  [
+   "Graficul cu bare arată sticlele strânse la reciclare: luni 5, marți 10, miercuri 25, joi 15, vineri 30. Cu cât este mai mare numărul de la bara de miercuri decât cel de la bara de luni?",
+   "20",
+   [
+    "30",
+    "25",
+    "15"
+   ],
+   "„Cu cât mai mult” înseamnă scădere: 25 − 5 = 20.",
+   "♻️"
+  ],
+  [
+   "Graficul cu bare arată pâinile coapte la brutărie: luni 5, marți 50, miercuri 45, joi 25, vineri 30. Cu cât este mai mare numărul de la bara de marți decât cel de la bara de joi?",
+   "25",
+   [
+    "75",
+    "20",
+    "35"
+   ],
+   "„Cu cât mai mult” înseamnă scădere: 50 − 25 = 25.",
+   "🍞"
+  ],
+  [
+   "Graficul cu bare arată vizitatorii muzeului: luni 25, marți 50, miercuri 35, joi 40, vineri 5. Cu cât este mai mare numărul de la bara de marți decât cel de la bara de vineri?",
+   "45",
+   [
+    "40",
+    "50",
+    "55"
+   ],
+   "„Cu cât mai mult” înseamnă scădere: 50 − 5 = 45.",
+   "🏛️"
+  ],
+  [
+   "Graficul cu bare arată biletele vândute la teatru: luni 20, marți 15, miercuri 40, joi 10, vineri 30. Cu cât este mai mare numărul de la bara de miercuri decât cel de la bara de vineri?",
+   "10",
+   [
+    "5",
+    "20",
+    "70"
+   ],
+   "„Cu cât mai mult” înseamnă scădere: 40 − 30 = 10.",
+   "🎭"
+  ],
+  [
+   "Graficul cu bare arată puieții plantați în parc: luni 30, marți 15, miercuri 45, joi 10, vineri 35. Cu cât este mai mare numărul de la bara de miercuri decât cel de la bara de marți?",
+   "30",
+   [
+    "60",
+    "25",
+    "40"
+   ],
+   "„Cu cât mai mult” înseamnă scădere: 45 − 15 = 30.",
+   "🌳"
+  ],
+  [
+   "Graficul cu bare arată cărțile împrumutate la bibliotecă: luni 5, marți 15, miercuri 45, joi 50, vineri 20. Cu cât este mai mare numărul de la bara de miercuri decât cel de la bara de marți?",
+   "30",
+   [
+    "25",
+    "40",
+    "60"
+   ],
+   "„Cu cât mai mult” înseamnă scădere: 45 − 15 = 30.",
+   "📚"
+  ],
+  [
+   "Graficul cu bare arată elevii veniți cu bicicleta: luni 35, marți 5, miercuri 25, joi 20, vineri 10. Cu cât este mai mare numărul de la bara de joi decât cel de la bara de vineri?",
+   "10",
+   [
+    "30",
+    "5",
+    "20"
+   ],
+   "„Cu cât mai mult” înseamnă scădere: 20 − 10 = 10.",
+   "🚲"
+  ],
+  [
+   "Graficul cu bare arată merele vândute la piață: luni 25, marți 20, miercuri 30, joi 15, vineri 10. Cu cât este mai mare numărul de la bara de joi decât cel de la bara de vineri?",
+   "5",
+   [
+    "15",
+    "25",
+    "0"
+   ],
+   "„Cu cât mai mult” înseamnă scădere: 15 − 10 = 5.",
+   "🍎"
+  ],
+  [
+   "Graficul cu bare arată pâinile coapte la brutărie: luni 30, marți 20, miercuri 5, joi 10. În ce zi bara se oprește la 30?",
+   "luni",
+   [
+    "joi",
+    "miercuri",
+    "marți"
+   ],
+   "Căutăm bara care se oprește la 30: luni.",
+   "🍞"
+  ],
+  [
+   "Graficul cu bare arată vizitatorii muzeului: luni 25, marți 40, miercuri 15, joi 10. În ce zi bara se oprește la 15?",
+   "miercuri",
+   [
+    "luni",
+    "joi",
+    "marți"
+   ],
+   "Căutăm bara care se oprește la 15: miercuri.",
+   "🏛️"
+  ],
+  [
+   "Graficul cu bare arată biletele vândute la teatru: luni 10, marți 50, miercuri 35, joi 15. În ce zi bara se oprește la 35?",
+   "miercuri",
+   [
+    "joi",
+    "marți",
+    "luni"
+   ],
+   "Căutăm bara care se oprește la 35: miercuri.",
+   "🎭"
+  ],
+  [
+   "Graficul cu bare arată puieții plantați în parc: luni 35, marți 25, miercuri 50, joi 20. În ce zi bara se oprește la 50?",
+   "miercuri",
+   [
+    "luni",
+    "joi",
+    "marți"
+   ],
+   "Căutăm bara care se oprește la 50: miercuri.",
+   "🌳"
+  ],
+  [
+   "Graficul cu bare arată cărțile împrumutate la bibliotecă: luni 30, marți 15, miercuri 40, joi 10. În ce zi bara se oprește la 30?",
+   "luni",
+   [
+    "miercuri",
+    "joi",
+    "marți"
+   ],
+   "Căutăm bara care se oprește la 30: luni.",
+   "📚"
+  ],
+  [
+   "Graficul cu bare arată elevii veniți cu bicicleta: luni 10, marți 30, miercuri 20, joi 50. În ce zi bara se oprește la 50?",
+   "joi",
+   [
+    "luni",
+    "miercuri",
+    "marți"
+   ],
+   "Căutăm bara care se oprește la 50: joi.",
+   "🚲"
+  ],
+  [
+   "Graficul cu bare arată merele vândute la piață: luni 50, marți 15, miercuri 40, joi 30. În ce zi bara se oprește la 15?",
+   "marți",
+   [
+    "luni",
+    "miercuri",
+    "joi"
+   ],
+   "Căutăm bara care se oprește la 15: marți.",
+   "🍎"
+  ],
+  [
+   "Graficul cu bare arată sticlele strânse la reciclare: luni 45, marți 35, miercuri 5, joi 25. În ce zi bara se oprește la 35?",
+   "marți",
+   [
+    "joi",
+    "miercuri",
+    "luni"
+   ],
+   "Căutăm bara care se oprește la 35: marți.",
+   "♻️"
+  ],
+  [
+   "Graficul cu bare arată pâinile coapte la brutărie: luni 20, marți 10, miercuri 5, joi 50. În ce zi bara se oprește la 10?",
+   "marți",
+   [
+    "joi",
+    "luni",
+    "miercuri"
+   ],
+   "Căutăm bara care se oprește la 10: marți.",
+   "🍞"
+  ],
+  [
+   "Graficul cu bare arată vizitatorii muzeului: luni 45, marți 10, miercuri 25, joi 20. În ce zi bara se oprește la 25?",
+   "miercuri",
+   [
+    "joi",
+    "marți",
+    "luni"
+   ],
+   "Căutăm bara care se oprește la 25: miercuri.",
+   "🏛️"
+  ],
+  [
+   "Graficul cu bare arată biletele vândute la teatru: luni 30, marți 5, miercuri 15, joi 25. În ce zi bara se oprește la 5?",
+   "marți",
+   [
+    "luni",
+    "joi",
+    "miercuri"
+   ],
+   "Căutăm bara care se oprește la 5: marți.",
+   "🎭"
+  ],
+  [
+   "Graficul cu bare arată puieții plantați în parc: luni 10, marți 35, miercuri 30, joi 50. În ce zi bara se oprește la 10?",
+   "luni",
+   [
+    "joi",
+    "miercuri",
+    "marți"
+   ],
+   "Căutăm bara care se oprește la 10: luni.",
+   "🌳"
+  ],
+  [
+   "Graficul cu bare arată cărțile împrumutate la bibliotecă: luni 10, marți 5, miercuri 25, joi 40. În ce zi bara se oprește la 25?",
+   "miercuri",
+   [
+    "marți",
+    "luni",
+    "joi"
+   ],
+   "Căutăm bara care se oprește la 25: miercuri.",
+   "📚"
+  ],
+  [
+   "Graficul cu bare arată elevii veniți cu bicicleta: luni 40, marți 30, miercuri 10, joi 15. În ce zi bara se oprește la 30?",
+   "marți",
+   [
+    "joi",
+    "miercuri",
+    "luni"
+   ],
+   "Căutăm bara care se oprește la 30: marți.",
+   "🚲"
+  ]
+ ],
+ "greu": [
+  [
+   "Graficul bibliotecii: luni 25, marți 40, miercuri 15, joi 35, vineri 50. Câte cărți s-au împrumutat în toată săptămâna?",
+   "165",
+   [
+    "155",
+    "175",
+    "50"
+   ],
+   "25 + 40 + 15 + 35 + 50 = 165.",
+   "📚"
+  ],
+  [
+   "Graficul bibliotecii: luni 25 și vineri 50. De câte ori mai multe cărți vineri decât luni?",
+   "2",
+   [
+    "25",
+    "5",
+    "75"
+   ],
+   "50 : 25 = 2.",
+   "📚"
+  ],
+  [
+   "Graficul bibliotecii: luni 25, marți 40, miercuri 15, joi 35, vineri 50. În câte zile s-au împrumutat peste 30 de cărți?",
+   "3",
+   [
+    "2",
+    "4",
+    "5"
+   ],
+   "Marți 40, joi 35, vineri 50: 3 zile.",
+   "📚"
+  ],
+  [
+   "Graficul bibliotecii: marți 40, joi 35. Câte cărți s-au împrumutat marți și joi, împreună?",
+   "75",
+   [
+    "5",
+    "65",
+    "85"
+   ],
+   "40 + 35 = 75.",
+   "📚"
+  ],
+  [
+   "O bară arată 20 de bilete. Alta este de 3 ori mai înaltă. Câte bilete arată a doua?",
+   "60",
+   [
+    "23",
+    "40",
+    "80"
+   ],
+   "3 × 20 = 60.",
+   "🎭"
+  ],
+  [
+   "Bara de luni arată 30. Bara de marți are cu 15 mai puțin. Ce arată bara de marți?",
+   "15",
+   [
+    "45",
+    "2",
+    "25"
+   ],
+   "30 − 15 = 15.",
+   "📊"
+  ],
+  [
+   "Bara de joi arată 20. Bara de vineri are cu 25 mai mult. Ce arată bara de vineri?",
+   "45",
+   [
+    "5",
+    "40",
+    "50"
+   ],
+   "20 + 25 = 45.",
+   "📊"
+  ],
+  [
+   "Scara crește din 5 în 5. O bară se oprește pe a șasea linie de deasupra lui 0. Ce număr arată?",
+   "30",
+   [
+    "6",
+    "35",
+    "25"
+   ],
+   "6 × 5 = 30.",
+   "📊"
+  ],
+  [
+   "Scara crește din 10 în 10. O bară se oprește la jumătate între a doua și a treia linie de deasupra lui 0. Ce număr arată?",
+   "25",
+   [
+    "20",
+    "30",
+    "23"
+   ],
+   "Liniile sunt 10, 20, 30; la mijloc între 20 și 30 e 25.",
+   "📊"
+  ],
+  [
+   "Barele arată: Ana 12, Dan 18, Ema 12. Ce putem spune?",
+   "barele Anei și Emei sunt la fel de înalte",
+   [
+    "Dan are bara cea mai scurtă",
+    "Ema are bara cea mai înaltă",
+    "toate barele sunt egale"
+   ],
+   "12 = 12: barele au aceeași înălțime.",
+   "📊"
+  ],
+  [
+   "Barele arată: luni 30, marți 30, miercuri 30. Cum arată graficul?",
+   "toate barele au aceeași înălțime",
+   [
+    "barele cresc de la stânga la dreapta",
+    "barele scad de la stânga la dreapta",
+    "prima bară e cea mai înaltă"
+   ],
+   "Numere egale, bare egale.",
+   "📊"
+  ],
+  [
+   "Barele arată: luni 10, marți 20, miercuri 30, joi 40. Ce observi?",
+   "barele cresc cu câte 10",
+   [
+    "barele scad cu câte 10",
+    "barele sunt egale",
+    "barele cresc cu câte 20"
+   ],
+   "Fiecare bară are cu 10 mai mult decât cea dinainte.",
+   "📈"
+  ],
+  [
+   "Adevărat sau fals? Dacă bara de vineri e de două ori mai înaltă decât cea de luni, vineri sunt de două ori mai multe cărți.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Înălțimea barei arată numărul.",
+   "📊"
+  ],
+  [
+   "Graficul arată merele vândute la piață. Bara de marți arată 50, iar cea de miercuri arată 25. De câte ori este mai mare numărul de marți?",
+   "2",
+   [
+    "3",
+    "25",
+    "75"
+   ],
+   "„De câte ori” înseamnă împărțire: 50 : 25 = 2.",
+   "🍎"
+  ],
+  [
+   "Graficul arată puieții plantați în parc. Bara de joi arată 40, iar cea de miercuri arată 10. De câte ori este mai mare numărul de joi?",
+   "4",
+   [
+    "5",
+    "30",
+    "50"
+   ],
+   "„De câte ori” înseamnă împărțire: 40 : 10 = 4.",
+   "🌳"
+  ],
+  [
+   "Graficul arată biletele vândute la teatru. Bara de marți arată 30, iar cea de vineri arată 10. De câte ori este mai mare numărul de marți?",
+   "3",
+   [
+    "4",
+    "20",
+    "40"
+   ],
+   "„De câte ori” înseamnă împărțire: 30 : 10 = 3.",
+   "🎭"
+  ],
+  [
+   "Graficul arată sticlele strânse la reciclare. Bara de miercuri arată 40, iar cea de marți arată 20. De câte ori este mai mare numărul de miercuri?",
+   "2",
+   [
+    "20",
+    "60",
+    "3"
+   ],
+   "„De câte ori” înseamnă împărțire: 40 : 20 = 2.",
+   "♻️"
+  ],
+  [
+   "Graficul arată merele vândute la piață. Bara de vineri arată 45, iar cea de luni arată 15. De câte ori este mai mare numărul de vineri?",
+   "3",
+   [
+    "60",
+    "4",
+    "30"
+   ],
+   "„De câte ori” înseamnă împărțire: 45 : 15 = 3.",
+   "🍎"
+  ],
+  [
+   "Graficul arată sticlele strânse la reciclare. Bara de miercuri arată 60, iar cea de joi arată 20. De câte ori este mai mare numărul de miercuri?",
+   "3",
+   [
+    "40",
+    "4",
+    "80"
+   ],
+   "„De câte ori” înseamnă împărțire: 60 : 20 = 3.",
+   "♻️"
+  ],
+  [
+   "Graficul arată cărțile împrumutate la bibliotecă. Bara de luni arată 20, iar cea de joi arată 10. De câte ori este mai mare numărul de luni?",
+   "2",
+   [
+    "10",
+    "3",
+    "30"
+   ],
+   "„De câte ori” înseamnă împărțire: 20 : 10 = 2.",
+   "📚"
+  ],
+  [
+   "Graficul arată biletele vândute la teatru. Bara de joi arată 50, iar cea de luni arată 10. De câte ori este mai mare numărul de joi?",
+   "5",
+   [
+    "6",
+    "60",
+    "40"
+   ],
+   "„De câte ori” înseamnă împărțire: 50 : 10 = 5.",
+   "🎭"
+  ],
+  [
+   "Graficul arată biletele vândute la teatru. Bara de miercuri arată 35, iar cea de marți arată 5. De câte ori este mai mare numărul de miercuri?",
+   "7",
+   [
+    "8",
+    "30",
+    "40"
+   ],
+   "„De câte ori” înseamnă împărțire: 35 : 5 = 7.",
+   "🎭"
+  ],
+  [
+   "Graficul arată cărțile împrumutate la bibliotecă. Bara de joi arată 30, iar cea de marți arată 15. De câte ori este mai mare numărul de joi?",
+   "2",
+   [
+    "15",
+    "45",
+    "3"
+   ],
+   "„De câte ori” înseamnă împărțire: 30 : 15 = 2.",
+   "📚"
+  ],
+  [
+   "Graficul arată merele vândute la piață. Bara de marți arată 24, iar cea de joi arată 8. De câte ori este mai mare numărul de marți?",
+   "3",
+   [
+    "16",
+    "32",
+    "4"
+   ],
+   "„De câte ori” înseamnă împărțire: 24 : 8 = 3.",
+   "🍎"
+  ],
+  [
+   "Graficul arată merele vândute la piață. Bara de miercuri arată 36, iar cea de marți arată 12. De câte ori este mai mare numărul de miercuri?",
+   "3",
+   [
+    "4",
+    "24",
+    "48"
+   ],
+   "„De câte ori” înseamnă împărțire: 36 : 12 = 3.",
+   "🍎"
+  ],
+  [
+   "Graficul cu bare arată sticlele strânse la reciclare: luni 20, marți 5, miercuri 15, joi 40. Cât fac împreună cele patru bare?",
+   "80",
+   [
+    "85",
+    "90",
+    "70"
+   ],
+   "Adunăm toate barele: 20 + 5 + 15 + 40 = 80.",
+   "♻️"
+  ],
+  [
+   "Graficul cu bare arată pâinile coapte la brutărie: luni 15, marți 30, miercuri 25, joi 5. Cât fac împreună cele patru bare?",
+   "75",
+   [
+    "65",
+    "85",
+    "80"
+   ],
+   "Adunăm toate barele: 15 + 30 + 25 + 5 = 75.",
+   "🍞"
+  ],
+  [
+   "Graficul cu bare arată vizitatorii muzeului: luni 5, marți 40, miercuri 35, joi 10. Cât fac împreună cele patru bare?",
+   "90",
+   [
+    "95",
+    "80",
+    "100"
+   ],
+   "Adunăm toate barele: 5 + 40 + 35 + 10 = 90.",
+   "🏛️"
+  ],
+  [
+   "Graficul cu bare arată biletele vândute la teatru: luni 5, marți 10, miercuri 20, joi 30. Cât fac împreună cele patru bare?",
+   "65",
+   [
+    "55",
+    "75",
+    "70"
+   ],
+   "Adunăm toate barele: 5 + 10 + 20 + 30 = 65.",
+   "🎭"
+  ],
+  [
+   "Graficul cu bare arată puieții plantați în parc: luni 5, marți 30, miercuri 25, joi 10. Cât fac împreună cele patru bare?",
+   "70",
+   [
+    "60",
+    "75",
+    "80"
+   ],
+   "Adunăm toate barele: 5 + 30 + 25 + 10 = 70.",
+   "🌳"
+  ],
+  [
+   "Graficul cu bare arată cărțile împrumutate la bibliotecă: luni 15, marți 20, miercuri 5, joi 30. Cât fac împreună cele patru bare?",
+   "70",
+   [
+    "80",
+    "60",
+    "75"
+   ],
+   "Adunăm toate barele: 15 + 20 + 5 + 30 = 70.",
+   "📚"
+  ],
+  [
+   "Graficul cu bare arată elevii veniți cu bicicleta: luni 30, marți 15, miercuri 25, joi 20. Cât fac împreună cele patru bare?",
+   "90",
+   [
+    "95",
+    "80",
+    "100"
+   ],
+   "Adunăm toate barele: 30 + 15 + 25 + 20 = 90.",
+   "🚲"
+  ],
+  [
+   "Graficul cu bare arată merele vândute la piață: luni 35, marți 30, miercuri 40, joi 20. Cât fac împreună cele patru bare?",
+   "125",
+   [
+    "115",
+    "130",
+    "135"
+   ],
+   "Adunăm toate barele: 35 + 30 + 40 + 20 = 125.",
+   "🍎"
+  ],
+  [
+   "Graficul cu bare arată sticlele strânse la reciclare: luni 30, marți 25, miercuri 10, joi 35. Cât fac împreună cele patru bare?",
+   "100",
+   [
+    "105",
+    "90",
+    "110"
+   ],
+   "Adunăm toate barele: 30 + 25 + 10 + 35 = 100.",
+   "♻️"
+  ],
+  [
+   "Graficul cu bare arată pâinile coapte la brutărie: luni 40, marți 25, miercuri 15, joi 5. Cât fac împreună cele patru bare?",
+   "85",
+   [
+    "90",
+    "75",
+    "95"
+   ],
+   "Adunăm toate barele: 40 + 25 + 15 + 5 = 85.",
+   "🍞"
+  ],
+  [
+   "Graficul cu bare arată vizitatorii muzeului: luni 35, marți 30, miercuri 20, joi 25. Cât fac împreună cele patru bare?",
+   "110",
+   [
+    "115",
+    "120",
+    "100"
+   ],
+   "Adunăm toate barele: 35 + 30 + 20 + 25 = 110.",
+   "🏛️"
+  ],
+  [
+   "Graficul cu bare arată biletele vândute la teatru: luni 20, marți 35, miercuri 30, joi 15. Cât fac împreună cele patru bare?",
+   "100",
+   [
+    "90",
+    "105",
+    "110"
+   ],
+   "Adunăm toate barele: 20 + 35 + 30 + 15 = 100.",
+   "🎭"
+  ],
+  [
+   "Graficul cu bare arată puieții plantați în parc: luni 5, marți 35, miercuri 25, joi 15. Cât fac împreună cele patru bare?",
+   "80",
+   [
+    "90",
+    "70",
+    "85"
+   ],
+   "Adunăm toate barele: 5 + 35 + 25 + 15 = 80.",
+   "🌳"
+  ],
+  [
+   "Graficul cu bare arată cărțile împrumutate la bibliotecă: luni 10, marți 40, miercuri 5, joi 20. Cât fac împreună cele patru bare?",
+   "75",
+   [
+    "80",
+    "85",
+    "65"
+   ],
+   "Adunăm toate barele: 10 + 40 + 5 + 20 = 75.",
+   "📚"
+  ],
+  [
+   "Graficul cu bare arată elevii veniți cu bicicleta: luni 10, marți 20, miercuri 40, joi 25. Cât fac împreună cele patru bare?",
+   "95",
+   [
+    "100",
+    "105",
+    "85"
+   ],
+   "Adunăm toate barele: 10 + 20 + 40 + 25 = 95.",
+   "🚲"
+  ],
+  [
+   "Graficul cu bare arată merele vândute la piață: luni 30, marți 20, miercuri 25, joi 40. Cât fac împreună cele patru bare?",
+   "115",
+   [
+    "120",
+    "125",
+    "105"
+   ],
+   "Adunăm toate barele: 30 + 20 + 25 + 40 = 115.",
+   "🍎"
+  ],
+  [
+   "Graficul cu bare arată sticlele strânse la reciclare: luni 10, marți 40, miercuri 30, joi 25. Cât fac împreună cele patru bare?",
+   "105",
+   [
+    "95",
+    "115",
+    "110"
+   ],
+   "Adunăm toate barele: 10 + 40 + 30 + 25 = 105.",
+   "♻️"
+  ],
+  [
+   "Graficul cu bare arată pâinile coapte la brutărie: luni 15, marți 20, miercuri 10, joi 25. Cât fac împreună cele patru bare?",
+   "70",
+   [
+    "80",
+    "75",
+    "60"
+   ],
+   "Adunăm toate barele: 15 + 20 + 10 + 25 = 70.",
+   "🍞"
+  ],
+  [
+   "Graficul cu bare arată vizitatorii muzeului: luni 30, marți 10, miercuri 45. Ordonează zilele de la bara cea mai scurtă la cea mai înaltă.",
+   "marți, luni, miercuri",
+   [
+    "miercuri, marți, luni",
+    "luni, marți, miercuri",
+    "marți, miercuri, luni"
+   ],
+   "Crescător: 10, 30, 45.",
+   "🏛️"
+  ],
+  [
+   "Graficul cu bare arată biletele vândute la teatru: luni 10, marți 35, miercuri 20. Ordonează zilele de la bara cea mai scurtă la cea mai înaltă.",
+   "luni, miercuri, marți",
+   [
+    "marți, luni, miercuri",
+    "marți, miercuri, luni",
+    "luni, marți, miercuri"
+   ],
+   "Crescător: 10, 20, 35.",
+   "🎭"
+  ],
+  [
+   "Graficul cu bare arată puieții plantați în parc: luni 20, marți 50, miercuri 40. Ordonează zilele de la bara cea mai scurtă la cea mai înaltă.",
+   "luni, miercuri, marți",
+   [
+    "marți, luni, miercuri",
+    "marți, miercuri, luni",
+    "luni, marți, miercuri"
+   ],
+   "Crescător: 20, 40, 50.",
+   "🌳"
+  ],
+  [
+   "Graficul cu bare arată cărțile împrumutate la bibliotecă: luni 35, marți 50, miercuri 15. Ordonează zilele de la bara cea mai scurtă la cea mai înaltă.",
+   "miercuri, luni, marți",
+   [
+    "marți, miercuri, luni",
+    "luni, miercuri, marți",
+    "miercuri, marți, luni"
+   ],
+   "Crescător: 15, 35, 50.",
+   "📚"
+  ],
+  [
+   "Graficul cu bare arată elevii veniți cu bicicleta: luni 50, marți 20, miercuri 10. Ordonează zilele de la bara cea mai scurtă la cea mai înaltă.",
+   "miercuri, marți, luni",
+   [
+    "miercuri, luni, marți",
+    "luni, miercuri, marți",
+    "luni, marți, miercuri"
+   ],
+   "Crescător: 10, 20, 50.",
+   "🚲"
+  ],
+  [
+   "Graficul cu bare arată merele vândute la piață: luni 30, marți 25, miercuri 50. Ordonează zilele de la bara cea mai scurtă la cea mai înaltă.",
+   "marți, luni, miercuri",
+   [
+    "miercuri, marți, luni",
+    "marți, miercuri, luni",
+    "luni, marți, miercuri"
+   ],
+   "Crescător: 25, 30, 50.",
+   "🍎"
+  ],
+  [
+   "Graficul cu bare arată sticlele strânse la reciclare: luni 10, marți 30, miercuri 25. Ordonează zilele de la bara cea mai scurtă la cea mai înaltă.",
+   "luni, miercuri, marți",
+   [
+    "marți, luni, miercuri",
+    "miercuri, luni, marți",
+    "marți, miercuri, luni"
+   ],
+   "Crescător: 10, 25, 30.",
+   "♻️"
+  ],
+  [
+   "Graficul cu bare arată pâinile coapte la brutărie: luni 35, marți 30, miercuri 5. Ordonează zilele de la bara cea mai scurtă la cea mai înaltă.",
+   "miercuri, marți, luni",
+   [
+    "miercuri, luni, marți",
+    "luni, miercuri, marți",
+    "marți, miercuri, luni"
+   ],
+   "Crescător: 5, 30, 35.",
+   "🍞"
+  ],
+  [
+   "Graficul cu bare arată vizitatorii muzeului: luni 50, marți 5, miercuri 10. Ordonează zilele de la bara cea mai scurtă la cea mai înaltă.",
+   "marți, miercuri, luni",
+   [
+    "miercuri, marți, luni",
+    "marți, luni, miercuri",
+    "luni, miercuri, marți"
+   ],
+   "Crescător: 5, 10, 50.",
+   "🏛️"
+  ],
+  [
+   "Graficul cu bare arată biletele vândute la teatru: luni 5, marți 50, miercuri 40. Ordonează zilele de la bara cea mai scurtă la cea mai înaltă.",
+   "luni, miercuri, marți",
+   [
+    "marți, miercuri, luni",
+    "miercuri, luni, marți",
+    "marți, luni, miercuri"
+   ],
+   "Crescător: 5, 40, 50.",
+   "🎭"
+  ],
+  [
+   "Graficul cu bare arată puieții plantați în parc: luni 40, marți 50, miercuri 20. Ordonează zilele de la bara cea mai scurtă la cea mai înaltă.",
+   "miercuri, luni, marți",
+   [
+    "marți, luni, miercuri",
+    "miercuri, marți, luni",
+    "marți, miercuri, luni"
+   ],
+   "Crescător: 20, 40, 50.",
+   "🌳"
+  ],
+  [
+   "Graficul cu bare arată cărțile împrumutate la bibliotecă: luni 15, marți 20, miercuri 10. Ordonează zilele de la bara cea mai scurtă la cea mai înaltă.",
+   "miercuri, luni, marți",
+   [
+    "marți, luni, miercuri",
+    "marți, miercuri, luni",
+    "miercuri, marți, luni"
+   ],
+   "Crescător: 10, 15, 20.",
+   "📚"
+  ]
+ ]
+}

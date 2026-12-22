@@ -1,0 +1,1636 @@
+{
+ "id": "4-romana-poezia",
+ "titlu": "Poezii scurte: citim și înțelegem o poezie",
+ "clasa": 4,
+ "materie": "romana",
+ "usor": [
+  [
+   "Cum se numește un rând dintr-o poezie?",
+   "vers",
+   [
+    "strofă",
+    "rimă",
+    "titlu"
+   ],
+   "Fiecare rând al poeziei este un vers."
+  ],
+  [
+   "Cum se numește un grup de versuri?",
+   "strofă",
+   [
+    "rimă",
+    "paragraf",
+    "vers"
+   ],
+   "Versurile se grupează în strofe."
+  ],
+  [
+   "Cum se numește potrivirea sunetelor de la sfârșitul versurilor?",
+   "rimă",
+   [
+    "strofă",
+    "comparație",
+    "titlu"
+   ],
+   "Rima: versurile se termină la fel (fereastră – glastră)."
+  ],
+  [
+   "Cine scrie poezii?",
+   "poetul",
+   [
+    "pictorul",
+    "cititorul",
+    "ilustratorul"
+   ],
+   "Autorul unei poezii se numește poet."
+  ],
+  [
+   "Câte strofe are poezia „Ploaia de vară”?",
+   "trei",
+   [
+    "două",
+    "patru",
+    "cinci"
+   ],
+   "Poezia are trei strofe."
+  ],
+  [
+   "Câte strofe are poezia „Pensula toamnei”?",
+   "două",
+   [
+    "trei",
+    "patru",
+    "una"
+   ],
+   "„Pensula toamnei” are două strofe."
+  ],
+  [
+   "De câte ori citim o poezie ca s-o înțelegem?",
+   "de cel puțin două ori",
+   [
+    "o singură dată, repede",
+    "doar titlul ei",
+    "numai ultima strofă"
+   ],
+   "Prima dată o ascultăm, a doua oară o citim rar."
+  ],
+  [
+   "Despre ce este poezia „Pensula toamnei”?",
+   "despre toamnă",
+   [
+    "despre iarnă",
+    "despre o pensulă",
+    "despre un pictor"
+   ],
+   "Toamna schimbă culorile satului."
+  ],
+  [
+   "Despre ce este poezia „Ploaia de vară”?",
+   "despre ploaia de vară",
+   [
+    "despre o furtună de iarnă",
+    "despre zăpadă",
+    "despre mare"
+   ],
+   "Titlul ne spune tema."
+  ],
+  [
+   "Ce sunt „boabele de aur, coapte” din „Pensula toamnei”?",
+   "struguri copți",
+   [
+    "bani de aur",
+    "grăunțe de porumb",
+    "mere galbene"
+   ],
+   "Boabele de aur sunt strugurii galbeni, copți."
+  ],
+  [
+   "Cu ce sunt comparate frunzele care cad?",
+   "cu niște scrisori",
+   [
+    "cu niște fluturi",
+    "cu niște monede",
+    "cu niște stele"
+   ],
+   "„Frunzele, ca niște scrisori, cad încet…”"
+  ],
+  [
+   "Ce păsări ne trimit „un semn de dor”?",
+   "cocorii",
+   [
+    "vrăbiile",
+    "porumbeii",
+    "ciorile"
+   ],
+   "Cocorii pleacă toamna spre țările calde."
+  ],
+  [
+   "Cu ce sunt comparați norii în „Ploaia de vară”?",
+   "cu niște oi sure",
+   [
+    "cu niște munți albi",
+    "cu niște bărci",
+    "cu niște perne"
+   ],
+   "„Norii, ca niște oi sure, pasc încet peste pădure.”"
+  ],
+  [
+   "Ce bate la fereastră în „Ploaia de vară”?",
+   "ploaia",
+   [
+    "vântul",
+    "o pasăre",
+    "un copil"
+   ],
+   "„Bate ploaia la fereastră…”"
+  ],
+  [
+   "Ce rămâne peste sat, la sfârșitul ploii?",
+   "curcubeul",
+   [
+    "zăpada",
+    "ceața",
+    "un nor negru"
+   ],
+   "„…ca o cunună, curcubeul colorat.”"
+  ],
+  [
+   "Ce floare udă ploaia?",
+   "mușcata din glastră",
+   [
+    "trandafirul din grădină",
+    "lalelele din parc",
+    "ghioceii din pădure"
+   ],
+   "„udă mușcata din glastră”."
+  ],
+  [
+   "Cu ce cuvânt rimează „fereastră”?",
+   "glastră",
+   [
+    "ușoare",
+    "pădure",
+    "cunună"
+   ],
+   "fereastră – glastră: sună la fel la sfârșit."
+  ],
+  [
+   "Cu ce cuvânt rimează „bună”, în ultima strofă?",
+   "cunună",
+   [
+    "lăsat",
+    "colorat",
+    "ploaie"
+   ],
+   "bună – cunună."
+  ],
+  [
+   "Cu ce cuvânt rimează „sure”?",
+   "pădure",
+   [
+    "fereastră",
+    "lăsat",
+    "însetată"
+   ],
+   "sure – pădure."
+  ],
+  [
+   "Cu ce cuvânt rimează „mână”, în „Pensula toamnei”?",
+   "bătrână",
+   [
+    "noapte",
+    "coapte",
+    "vie"
+   ],
+   "mână – bătrână."
+  ],
+  [
+   "Cu ce cuvânt rimează „noapte”?",
+   "coapte",
+   [
+    "mână",
+    "bătrână",
+    "aur"
+   ],
+   "noapte – coapte."
+  ],
+  [
+   "Cu ce cuvânt rimează „pridvor”?",
+   "dor",
+   [
+    "nori",
+    "scrisori",
+    "sus"
+   ],
+   "pridvor – dor."
+  ],
+  [
+   "Ce cuvânt leagă de obicei o comparație?",
+   "ca",
+   [
+    "dar",
+    "sau",
+    "iar"
+   ],
+   "„Norii, ca niște oi sure”: „ca” leagă comparația."
+  ],
+  [
+   "Ce este o comparație?",
+   "punem alături două lucruri asemănătoare",
+   [
+    "repetăm un cuvânt de două ori",
+    "dăm lucrurilor fapte de om",
+    "potrivim sunetele de la final"
+   ],
+   "Comparăm norii cu oile, legați prin „ca”."
+  ],
+  [
+   "Ce este personificarea?",
+   "lucrurile primesc fapte de om",
+   [
+    "două lucruri sunt puse alături",
+    "un cuvânt se repetă",
+    "versurile rimează între ele"
+   ],
+   "Ploaia „bate la fereastră” ca un om."
+  ],
+  [
+   "Ce este repetiția?",
+   "un cuvânt spus de mai multe ori",
+   [
+    "două cuvinte care rimează",
+    "un lucru care se poartă ca omul",
+    "un rând foarte lung"
+   ],
+   "„Ploaie lină, ploaie bună”: „ploaie” se repetă."
+  ],
+  [
+   "Care cuvânt se repetă în „Ploaie lină, ploaie bună”?",
+   "ploaie",
+   [
+    "lină",
+    "bună",
+    "ai"
+   ],
+   "Cuvântul „ploaie” apare de două ori."
+  ],
+  [
+   "Ce sunt „degețelele ușoare” ale ploii?",
+   "picăturile",
+   [
+    "degetele mamei",
+    "crengile",
+    "frunzele"
+   ],
+   "Ploaia nu are degete: degețelele sunt picăturile."
+  ],
+  [
+   "Cum se numește înțelesul obișnuit al unui cuvânt?",
+   "sens propriu",
+   [
+    "sens figurat",
+    "rimă",
+    "strofă"
+   ],
+   "„Degetele mâinii” este sensul propriu."
+  ],
+  [
+   "Cum se numește înțelesul nou, poetic, al unui cuvânt?",
+   "sens figurat",
+   [
+    "sens propriu",
+    "rimă",
+    "titlu"
+   ],
+   "„Degețelele ploii” = picăturile: sens figurat."
+  ],
+  [
+   "Care este primul indiciu despre o poezie?",
+   "titlul",
+   [
+    "ultimul vers",
+    "numărul de strofe",
+    "punctul final"
+   ],
+   "Titlul ne pregătește pentru ce urmează."
+  ],
+  [
+   "Ce este un tablou într-o poezie?",
+   "o imagine pe care o vedem în minte",
+   [
+    "un desen lipit în carte",
+    "o strofă fără rimă",
+    "o pictură de pe perete"
+   ],
+   "Fiecare strofă ne poate arăta un tablou."
+  ],
+  [
+   "Ce sentiment transmite „Ploaia de vară”?",
+   "bucurie",
+   [
+    "frică",
+    "furie",
+    "plictiseală"
+   ],
+   "Cine spune „ploaie bună” se bucură de ploaie."
+  ],
+  [
+   "Ce sentiment ne transmite strofa cu cocorii?",
+   "dor",
+   [
+    "furie",
+    "frică",
+    "rușine"
+   ],
+   "Cocorii „ne trimit un semn de dor”."
+  ],
+  [
+   "Are toamna o pensulă adevărată?",
+   "nu",
+   [
+    "da"
+   ],
+   "Pensula e un înțeles poetic: toamna schimbă culorile."
+  ],
+  [
+   "O poezie spune mereu exact ce scrie, la propriu.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Multe cuvinte au în poezie un înțeles ascuns."
+  ],
+  [
+   "Unde facem o pauză mai lungă când recităm?",
+   "la punct",
+   [
+    "după fiecare cuvânt",
+    "în mijlocul cuvântului",
+    "nicăieri"
+   ],
+   "Punctul cere o pauză mai lungă."
+  ],
+  [
+   "Unde facem o pauză scurtă când recităm?",
+   "la virgulă",
+   [
+    "la punct",
+    "la titlu",
+    "la sfârșitul poeziei"
+   ],
+   "Virgula cere o pauză scurtă."
+  ],
+  [
+   "Cu ce ton citim „Ploaia de vară”?",
+   "vesel, cald",
+   [
+    "supărat",
+    "speriat",
+    "plictisit"
+   ],
+   "Poezia e plină de bucurie."
+  ],
+  [
+   "Ce face grădina însetată?",
+   "bea din ploaie",
+   [
+    "doarme liniștită",
+    "cântă cu păsările",
+    "se ascunde de nori"
+   ],
+   "„grădina, însetată, bea din ploaie dintr-odată”."
+  ],
+  [
+   "Ce fac norii „ca niște oi sure”?",
+   "pasc încet",
+   [
+    "aleargă repede",
+    "cântă tare",
+    "dorm adânc"
+   ],
+   "„pasc încet peste pădure”."
+  ],
+  [
+   "Unde cad frunzele în „Pensula toamnei”?",
+   "lângă pridvor",
+   [
+    "în fântână",
+    "pe acoperiș",
+    "în pădure"
+   ],
+   "„cad încet lângă pridvor”."
+  ],
+  [
+   "Ce a vopsit toamna?",
+   "via bătrână",
+   [
+    "casa bunicii",
+    "gardul nou",
+    "podul de lemn"
+   ],
+   "„a vopsit via bătrână cu boabe de aur”."
+  ],
+  [
+   "Când a trecut toamna prin sat?",
+   "azi-noapte",
+   [
+    "ieri dimineață",
+    "la amiază",
+    "duminică"
+   ],
+   "„a trecut prin sat azi-noapte”."
+  ],
+  [
+   "Care e cuvântul cel mai potrivit pentru cel care citește o poezie?",
+   "cititor",
+   [
+    "poet",
+    "ilustrator",
+    "editor"
+   ],
+   "Noi suntem cititorii care dezleagă poezia."
+  ],
+  [
+   "Poeziile pot avea un înțeles ascuns, ca o ghicitoare.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Cititorul dezleagă înțelesul ascuns."
+  ],
+  [
+   "Care poet român a scris poezii pentru copii?",
+   "George Coșbuc",
+   [
+    "Hans Christian Andersen",
+    "Carlo Collodi",
+    "Charles Perrault"
+   ],
+   "Coșbuc este poet român."
+  ],
+  [
+   "Care dintre aceștia este poet român?",
+   "Mihai Eminescu",
+   [
+    "Carlo Collodi",
+    "Jules Verne",
+    "Frații Grimm"
+   ],
+   "Eminescu este cel mai cunoscut poet român."
+  ],
+  [
+   "Care dintre aceștia a scris poezii despre natură și anotimpuri?",
+   "Vasile Alecsandri",
+   [
+    "Carlo Collodi",
+    "Charles Perrault",
+    "Lewis Carroll"
+   ],
+   "Alecsandri a scris „Pastelurile”."
+  ],
+  [
+   "Cum se numesc poeziile create de popor, fără autor cunoscut?",
+   "poezii populare",
+   [
+    "poezii moderne",
+    "poezii străine",
+    "poezii scurte"
+   ],
+   "Poezia populară trece din gură în gură."
+  ],
+  [
+   "Care este un text în versuri?",
+   "poezia",
+   [
+    "povestea",
+    "rețeta",
+    "afișul"
+   ],
+   "Poezia este scrisă în versuri."
+  ],
+  [
+   "Cine este comparat cu un bunic, în poezia „Melcul”?",
+   "melcul",
+   [
+    "ariciul",
+    "ursul",
+    "cocorul"
+   ],
+   "Melcul este comparat cu un bunic."
+  ],
+  [
+   "Ce poartă melcul în spate?",
+   "căsuța",
+   [
+    "un sac",
+    "o pensulă",
+    "un coș"
+   ],
+   "Melcul își duce căsuța în spate."
+  ],
+  [
+   "Care vers ne face să auzim ceva?",
+   "Bate ploaia la fereastră",
+   [
+    "Norii, ca niște oi sure",
+    "udă mușcata din glastră",
+    "curcubeul colorat"
+   ],
+   "Auzim ploaia cum bate în geam."
+  ],
+  [
+   "Ce face ploaia după ce udă mușcata?",
+   "pornește, cântătoare",
+   [
+    "se oprește, tristă",
+    "îngheață pe loc",
+    "se ascunde în nori"
+   ],
+   "„și pornește, cântătoare”."
+  ]
+ ],
+ "normal": [
+  [
+   "Ce fel de rimă au versurile „fereastră – ușoare – glastră – cântătoare”?",
+   "încrucișată",
+   [
+    "împerecheată",
+    "îmbrățișată",
+    "nu au rimă"
+   ],
+   "Versul 1 rimează cu 3, versul 2 cu 4."
+  ],
+  [
+   "Ce fel de rimă au versurile „sure – pădure – însetată – dintr-odată”?",
+   "împerecheată",
+   [
+    "încrucișată",
+    "îmbrățișată",
+    "fără rimă deloc"
+   ],
+   "Versurile rimează două câte două."
+  ],
+  [
+   "Ce fel de rimă are ultima strofă: bună, lăsat, cunună, colorat?",
+   "încrucișată",
+   [
+    "împerecheată",
+    "îmbrățișată",
+    "nu are rimă"
+   ],
+   "bună – cunună (1 și 3), lăsat – colorat (2 și 4)."
+  ],
+  [
+   "Cum rimează versurile în rima împerecheată?",
+   "două câte două (1-2, 3-4)",
+   [
+    "primul cu al treilea",
+    "primul cu ultimul",
+    "toate la fel, cu un sunet"
+   ],
+   "Rima împerecheată: perechi de versuri vecine."
+  ],
+  [
+   "Cum rimează versurile în rima îmbrățișată?",
+   "1 cu 4, iar 2 cu 3",
+   [
+    "1 cu 2, iar 3 cu 4",
+    "1 cu 3, iar 2 cu 4",
+    "niciun vers cu altul"
+   ],
+   "Versurile din margine le „îmbrățișează” pe cele din mijloc."
+  ],
+  [
+   "Cum rimează versurile în rima încrucișată?",
+   "1 cu 3, iar 2 cu 4",
+   [
+    "1 cu 2, iar 3 cu 4",
+    "1 cu 4, iar 2 cu 3",
+    "toate cu primul vers"
+   ],
+   "Rimele se încrucișează."
+  ],
+  [
+   "Ce fel de rimă are „Pensula toamnei” (mână, noapte, bătrână, coapte)?",
+   "încrucișată",
+   [
+    "împerecheată",
+    "îmbrățișată",
+    "nu are rimă"
+   ],
+   "mână – bătrână, noapte – coapte."
+  ],
+  [
+   "Ce fel de rimă are poezia „Melcul”: spate, bunic, înserate, spic?",
+   "încrucișată",
+   [
+    "împerecheată",
+    "îmbrățișată",
+    "nu are rimă"
+   ],
+   "spate – înserate (1-3), bunic – spic (2-4)."
+  ],
+  [
+   "Ce fel de rimă au versurile: cer, flori, ger, nori?",
+   "încrucișată",
+   [
+    "împerecheată",
+    "îmbrățișată",
+    "nu au rimă"
+   ],
+   "cer – ger (1-3), flori – nori (2-4)."
+  ],
+  [
+   "Ce fel de rimă au versurile: soare, munte, frunte, floare?",
+   "îmbrățișată",
+   [
+    "împerecheată",
+    "încrucișată",
+    "nu au rimă"
+   ],
+   "soare – floare (1-4), munte – frunte (2-3)."
+  ],
+  [
+   "Ce fel de rimă au versurile: zăpadă, grămadă, fulgi, dulci?",
+   "împerecheată",
+   [
+    "încrucișată",
+    "îmbrățișată",
+    "fără rimă deloc"
+   ],
+   "zăpadă – grămadă, fulgi – dulci."
+  ],
+  [
+   "Care sunt cele patru întrebări pe care ni le punem la a doua citire?",
+   "Despre ce e? Ce văd și aud? Ce simt? Ce vrea să-mi spună?",
+   [
+    "Cine e poetul? Câte strofe are? Ce rimă are? Câți ani are?",
+    "Cât de lungă e? Ce culoare are? Cine o citește? Unde e scrisă?",
+    "Când a fost scrisă? Câte versuri are? Câte rime are? Cine o publică?"
+   ],
+   "Aceste întrebări ne ajută să înțelegem poezia."
+  ],
+  [
+   "Ce înseamnă „toamna, cu pensula-n mână”?",
+   "toamna schimbă culorile",
+   [
+    "toamna e un pictor adevărat",
+    "toamna cumpără pensule",
+    "toamna pictează la școală"
+   ],
+   "Toamna colorează frunzele și strugurii."
+  ],
+  [
+   "Ce înseamnă că cocorii „ne trimit un semn de dor”?",
+   "strigătul lor pare un rămas-bun",
+   [
+    "ne trimit scrisori adevărate",
+    "vor să rămână la noi peste iarnă",
+    "sunt supărați pe noi"
+   ],
+   "Cocorii pleacă, iar strigătul lor ne face să simțim dor."
+  ],
+  [
+   "De ce sunt comparate frunzele cu niște scrisori?",
+   "cad încet, ca niște scrisori trimise",
+   [
+    "sunt scrise cu litere mici și frumoase",
+    "le primim prin poștă",
+    "sunt albe ca hârtia"
+   ],
+   "Frunzele plutesc încet, ca o scrisoare care cade."
+  ],
+  [
+   "De ce seamănă norii cu oile?",
+   "sunt gri, pufoși și se mișcă încet",
+   [
+    "au coarne și mănâncă iarbă",
+    "stau în stână noaptea",
+    "sunt mici și aleargă repede pe cer, noaptea"
+   ],
+   "Comparația pune alături norii și oile sure."
+  ],
+  [
+   "Ce înseamnă că norii „pasc peste pădure”?",
+   "se mișcă încet peste pădure",
+   [
+    "mănâncă iarba din pădure",
+    "aduc oile în pădure",
+    "cad peste copaci"
+   ],
+   "Sens figurat: norii se mișcă încet, ca oile la păscut."
+  ],
+  [
+   "În care vers găsim o personificare?",
+   "grădina, însetată, bea din ploaie",
+   [
+    "norii, ca niște oi sure",
+    "curcubeul colorat",
+    "peste sat, ca o cunună, curcubeul colorat"
+   ],
+   "Grădina „bea”, ca un om."
+  ],
+  [
+   "În care vers găsim o comparație?",
+   "Frunzele, ca niște scrisori",
+   [
+    "a vopsit via bătrână",
+    "cad încet lângă pridvor",
+    "a trecut prin sat azi-noapte"
+   ],
+   "„ca niște scrisori”: comparație."
+  ],
+  [
+   "Care este cealaltă comparație din „Ploaia de vară”, în afară de nori?",
+   "curcubeul, ca o cunună",
+   [
+    "ploaia cântătoare",
+    "grădina însetată",
+    "ploaie lină, ploaie bună"
+   ],
+   "„peste sat, ca o cunună, curcubeul colorat”."
+  ],
+  [
+   "Ce figură de stil este „Ploaie lină, ploaie bună”?",
+   "repetiție",
+   [
+    "comparație",
+    "personificare",
+    "rimă"
+   ],
+   "Cuvântul „ploaie” se repetă."
+  ],
+  [
+   "De ce repetă poetul un cuvânt?",
+   "ca să-l auzim mai bine",
+   [
+    "pentru că a uitat",
+    "ca să umple versul",
+    "ca să facă rima"
+   ],
+   "Repetiția scoate în lumină cuvântul important."
+  ],
+  [
+   "Ce este tema unei poezii?",
+   "despre ce este poezia",
+   [
+    "gândul pe care ni-l transmite",
+    "numele poetului",
+    "felul rimei"
+   ],
+   "Tema spune despre ce este poezia."
+  ],
+  [
+   "Ce este mesajul unei poezii?",
+   "gândul pe care ni-l transmite",
+   [
+    "despre ce este poezia, spus pe scurt",
+    "câte strofe are",
+    "cine a scris-o"
+   ],
+   "Mesajul este ce învățăm din poezie."
+  ],
+  [
+   "Care este tema poeziei „Ploaia de vară”?",
+   "ploaia de vară",
+   [
+    "natura ne face daruri",
+    "ploaia e un musafir rău",
+    "iarna e frumoasă"
+   ],
+   "Tema e scurtă: despre ce e poezia."
+  ],
+  [
+   "Care este un mesaj, nu o temă?",
+   "Natura ne face daruri.",
+   [
+    "Ploaia de vară.",
+    "Toamna.",
+    "Melcul."
+   ],
+   "Mesajul e un gând întreg."
+  ],
+  [
+   "Care este tema „Pensulei toamnei”?",
+   "toamna",
+   [
+    "dorul de cocori",
+    "culorile verii",
+    "via bunicilor"
+   ],
+   "Poezia este despre toamnă."
+  ],
+  [
+   "Ce ne spune „Pensula toamnei” despre toamnă?",
+   "e frumoasă, dar aduce despărțiri",
+   [
+    "e urâtă și rece mereu",
+    "e cel mai trist anotimp, fără nimic bun",
+    "nu aduce nimic nou"
+   ],
+   "Strugurii sunt copți, dar frunzele cad și păsările pleacă."
+  ],
+  [
+   "De unde aflăm cel mai bine mesajul poeziei?",
+   "din toată poezia, mai ales final",
+   [
+    "doar din titlu",
+    "doar din primul vers",
+    "din numele poetului și din anul scrierii"
+   ],
+   "Mesajul se vede din întreaga poezie."
+  ],
+  [
+   "Cine vorbește în ultima strofă din „Ploaia de vară”?",
+   "cineva care privește curcubeul",
+   [
+    "ploaia însăși",
+    "norii sure",
+    "mușcata din glastră, udată de ploaie"
+   ],
+   "Cineva vorbește direct cu ploaia: „ai trecut”."
+  ],
+  [
+   "Cui îi vorbește cel din ultima strofă: „ai trecut, dar ai lăsat”?",
+   "ploii",
+   [
+    "curcubeului",
+    "mamei",
+    "norilor"
+   ],
+   "Vorbește direct cu ploaia."
+  ],
+  [
+   "Ce faci când nu înțelegi un vers?",
+   "îl recitesc și caut înțelesul",
+   [
+    "îl sar și merg mai departe",
+    "spun că e o greșeală",
+    "închid cartea"
+   ],
+   "Un vers ciudat ne cere să căutăm sensul figurat."
+  ],
+  [
+   "Care capcană o face cine crede că norii chiar mănâncă iarbă?",
+   "citește totul la propriu",
+   [
+    "confundă tema cu mesajul",
+    "judecă după o strofă",
+    "uită titlul"
+   ],
+   "Versurile ciudate au sens figurat."
+  ],
+  [
+   "Ce capcană face cine spune că mesajul poeziei e „ploaia”?",
+   "confundă tema cu mesajul",
+   [
+    "citește totul la propriu",
+    "judecă după o strofă",
+    "uită să recite"
+   ],
+   "„Ploaia” e tema; mesajul e un gând întreg."
+  ],
+  [
+   "Ce capcană face cine spune că „Pensula toamnei” e doar veselă, citind prima strofă?",
+   "judecă după o singură strofă",
+   [
+    "confundă tema cu mesajul",
+    "citește prea încet",
+    "nu știe rima"
+   ],
+   "Strofa a doua aduce dor: trebuie citită toată poezia."
+  ],
+  [
+   "Ce scriem în fișa poeziei?",
+   "tema, tablourile, sentimentul, mesajul",
+   [
+    "doar titlul și numele meu",
+    "doar rima și numărul de versuri din fiecare strofă",
+    "o listă de cuvinte grele"
+   ],
+   "Fișa adună tot ce am descoperit."
+  ],
+  [
+   "Câte tablouri are „Ploaia de vară”?",
+   "trei, câte unul pe strofă",
+   [
+    "unul singur, la sfârșit",
+    "cinci, câte unul pe vers",
+    "niciunul, e o poveste"
+   ],
+   "Ploaia la fereastră; norii și grădina; curcubeul."
+  ],
+  [
+   "Ce vedem în primul tablou din „Ploaia de vară”?",
+   "ploaia la fereastră și mușcata",
+   [
+    "curcubeul peste sat",
+    "norii sure care pasc peste pădure",
+    "cocorii pe cer"
+   ],
+   "Prima strofă arată ploaia și mușcata."
+  ],
+  [
+   "Ce vedem în ultimul tablou din „Ploaia de vară”?",
+   "curcubeul peste sat",
+   [
+    "mușcata din glastră",
+    "grădina însetată",
+    "norii peste pădure"
+   ],
+   "Ultima strofă se încheie cu curcubeul."
+  ],
+  [
+   "Ce se vede în tabloul din strofa a doua a „Pensulei toamnei”?",
+   "frunze care cad și cocori pe cer",
+   [
+    "via cu struguri copți",
+    "ploaia la fereastră",
+    "zăpada pe acoperiș"
+   ],
+   "Frunzele cad, cocorii pleacă."
+  ],
+  [
+   "Ce ton se potrivește strofei cu cocorii?",
+   "liniștit, puțin trist",
+   [
+    "vesel și zgomotos",
+    "supărat, răstit",
+    "grăbit și agitat"
+   ],
+   "Strofa transmite dor."
+  ],
+  [
+   "Ce sentiment are cel care spune „Ploaie lină, ploaie bună”?",
+   "recunoștință",
+   [
+    "supărare",
+    "teamă",
+    "plictis"
+   ],
+   "Îi mulțumește ploii."
+  ],
+  [
+   "Ce înseamnă „lină”, în „ploaie lină”?",
+   "blândă, liniștită",
+   [
+    "rece și tare",
+    "scurtă și rară",
+    "murdară"
+   ],
+   "O ploaie lină cade ușor."
+  ],
+  [
+   "Ce înseamnă „glastră”?",
+   "ghiveci de flori",
+   [
+    "fereastră mare",
+    "grădină mică",
+    "găleată"
+   ],
+   "Mușcata stă în glastră, adică în ghiveci."
+  ],
+  [
+   "Ce înseamnă „pridvor”?",
+   "prispă, cerdac la casă",
+   [
+    "pod peste râu",
+    "colț de pădure",
+    "poartă de curte"
+   ],
+   "Pridvorul este partea acoperită din fața casei."
+  ],
+  [
+   "Ce înseamnă „sure”, în „oi sure”?",
+   "cenușii",
+   [
+    "albe ca neaua",
+    "negre ca smoala",
+    "mici"
+   ],
+   "Sur înseamnă cenușiu."
+  ],
+  [
+   "Ce înseamnă „cunună”?",
+   "coroniță",
+   [
+    "curcubeu",
+    "căciulă",
+    "cerc de nori"
+   ],
+   "Cununa este o coroniță; curcubeul e ca o coroniță."
+  ],
+  [
+   "Ce înseamnă „semn de dor” în poezie?",
+   "un rămas-bun care ne face să ne fie dor",
+   [
+    "o scrisoare adevărată, trimisă de cocori",
+    "o pată pe cer",
+    "un semn de circulație"
+   ],
+   "Sens figurat: strigătul cocorilor ne aduce dor."
+  ],
+  [
+   "Ce leagă cititorul bun de o poezie?",
+   "ce a trăit el",
+   [
+    "doar numele poetului",
+    "prețul cărții",
+    "numărul paginii"
+   ],
+   "Așa poezia devine și a lui."
+  ],
+  [
+   "Ioana a cules struguri la bunici. Cu ce strofă din „Pensula toamnei” o poate lega?",
+   "prima, cu via și boabele de aur",
+   [
+    "a doua, cu frunzele",
+    "a doua, cu cocorii",
+    "cu titlul, doar"
+   ],
+   "Prima strofă vorbește despre vie și struguri."
+  ],
+  [
+   "Care dintre acestea NU este o figură de stil învățată?",
+   "titlul",
+   [
+    "comparația",
+    "personificarea",
+    "repetiția"
+   ],
+   "Titlul nu este o figură de stil."
+  ],
+  [
+   "Care vers are sens figurat?",
+   "Toamna, cu pensula-n mână",
+   [
+    "Toamna vin cocorii la noi",
+    "Toamna cad frunzele",
+    "Toamna mergem la școală"
+   ],
+   "Toamna nu ține o pensulă adevărată."
+  ],
+  [
+   "Care vers are doar sens propriu?",
+   "Mama udă florile seara.",
+   [
+    "Ploaia bate cu degețele.",
+    "Grădina bea din ploaie.",
+    "Norii pasc peste pădure."
+   ],
+   "Aici cuvintele au înțelesul obișnuit."
+  ],
+  [
+   "Când recităm „Ploaia de vară”, cum facem ca să se audă ploaia?",
+   "citim rar, cu bucurie, cu pauze",
+   [
+    "țipăm toate versurile",
+    "citim fără pauze",
+    "citim în șoaptă, speriați"
+   ],
+   "Citirea expresivă respectă pauzele și tonul."
+  ]
+ ],
+ "greu": [
+  [
+   "Un vers spune: „Luna, ca un felinar, luminează-n drum”. Ce figură de stil are?",
+   "comparație",
+   [
+    "personificare",
+    "repetiție",
+    "rimă"
+   ],
+   "„ca un felinar”: comparație."
+  ],
+  [
+   "„Vântul fluieră prin sat.” Ce figură de stil are?",
+   "personificare",
+   [
+    "comparație",
+    "repetiție",
+    "sens propriu"
+   ],
+   "Vântul nu fluieră ca omul: personificare."
+  ],
+  [
+   "„Iarnă, iarnă, iarnă grea…” Ce figură de stil are?",
+   "repetiție",
+   [
+    "comparație",
+    "personificare",
+    "rimă"
+   ],
+   "Cuvântul „iarnă” se repetă."
+  ],
+  [
+   "„Pădurea doarme sub zăpadă.” Ce înseamnă, de fapt?",
+   "pădurea e liniștită, iarna",
+   [
+    "copacii au paturi",
+    "pădurea e obosită de toată vara",
+    "animalele dorm în paturi"
+   ],
+   "Sens figurat: totul e liniștit."
+  ],
+  [
+   "„Soarele zâmbește peste câmp.” Ce înseamnă, de fapt?",
+   "soarele strălucește blând",
+   [
+    "soarele are gură",
+    "soarele râde de noi, oamenii",
+    "soarele apune"
+   ],
+   "Personificare: lumina caldă e ca un zâmbet."
+  ],
+  [
+   "„Stelele, ca niște mărgele, pe cer.” Ce sunt comparate cu mărgelele?",
+   "stelele",
+   [
+    "cerul",
+    "norii",
+    "luna"
+   ],
+   "Stelele strălucesc mici, ca mărgelele."
+  ],
+  [
+   "Care vers NU conține o personificare?",
+   "Ploaia cade pe acoperiș.",
+   [
+    "Ploaia cântă pe acoperiș.",
+    "Florile beau apa ploii.",
+    "Vântul șoptește în frunze."
+   ],
+   "Ploaia care cade este sens propriu."
+  ],
+  [
+   "Care vers NU conține o comparație?",
+   "Copacii dansează în vânt.",
+   [
+    "Norii, ca niște oi.",
+    "Frunzele, ca niște scrisori.",
+    "Curcubeul, ca o cunună."
+   ],
+   "„Copacii dansează” e personificare, nu comparație."
+  ],
+  [
+   "Care este tema, dacă mesajul e „Prietenia ne încălzește chiar și iarna”?",
+   "prietenia",
+   [
+    "iarna e rece",
+    "trebuie să ne îmbrăcăm gros",
+    "zăpada e albă"
+   ],
+   "Tema e scurtă: despre ce e poezia."
+  ],
+  [
+   "Ce mesaj se potrivește unei poezii despre un melc care ajunge încet, dar sigur, la spic?",
+   "răbdarea te duce la țintă",
+   [
+    "melcii sunt foarte mici și înceți",
+    "spicul e galben",
+    "melcul are casă"
+   ],
+   "Mesajul este un gând întreg, o învățătură."
+  ],
+  [
+   "Care fișă a poeziei „Ploaia de vară” este corectă?",
+   "temă: ploaia; mesaj: natura ne face daruri",
+   [
+    "temă: natura ne face daruri; mesaj: ploaia",
+    "temă: curcubeul; mesaj: norii sunt oi",
+    "temă: mușcata; mesaj: ploaia e rea"
+   ],
+   "Tema e scurtă, mesajul e un gând întreg."
+  ],
+  [
+   "Un coleg spune: „Pensula toamnei” ne arată că toamna e doar tristă. Ce i-ai răspunde?",
+   "e și frumoasă: via are boabe de aur",
+   [
+    "are dreptate, e doar tristă",
+    "e doar veselă, fără pic de dor sau tristețe",
+    "nu e despre toamnă deloc"
+   ],
+   "Poezia arată și frumusețea, și despărțirile."
+  ],
+  [
+   "Doi colegi înțeleg diferit un vers. Ce e adevărat?",
+   "pot fi bune ambele, dacă se sprijină pe text",
+   [
+    "doar unul are dreptate mereu",
+    "învățătoarea alege un răspuns la întâmplare, mereu",
+    "versul nu are niciun înțeles"
+   ],
+   "Capcană: credem că există un singur răspuns bun."
+  ],
+  [
+   "Ce sentiment transmite strofa: „Frunzele cad una câte una, / pustiu e parcul fără voi”?",
+   "tristețe, dor",
+   [
+    "bucurie, veselie",
+    "furie, ciudă",
+    "frică, groază"
+   ],
+   "„Pustiu” și „fără voi” arată dor."
+  ],
+  [
+   "Ce fel de rimă au versurile: vânt, cânt, nori, flori?",
+   "împerecheată",
+   [
+    "încrucișată",
+    "îmbrățișată",
+    "fără rimă deloc"
+   ],
+   "vânt – cânt, nori – flori: două câte două."
+  ],
+  [
+   "Ce fel de rimă au versurile: dimineață, joacă, ceață, toacă?",
+   "încrucișată",
+   [
+    "împerecheată",
+    "îmbrățișată",
+    "nu au rimă"
+   ],
+   "dimineață – ceață (1-3), joacă – toacă (2-4)."
+  ],
+  [
+   "Ce fel de rimă au versurile: grădină, floare, soare, lumină?",
+   "îmbrățișată",
+   [
+    "încrucișată",
+    "împerecheată",
+    "nu au rimă"
+   ],
+   "grădină – lumină (1-4), floare – soare (2-3)."
+  ],
+  [
+   "Ce fel de rimă au versurile: brad, cad, stea, mea?",
+   "împerecheată",
+   [
+    "încrucișată",
+    "îmbrățișată",
+    "fără rimă deloc"
+   ],
+   "brad – cad, stea – mea."
+  ],
+  [
+   "Cu ce cuvânt ar rima un vers care se termină cu „primăvară”?",
+   "afară",
+   [
+    "iarnă",
+    "soare",
+    "floare"
+   ],
+   "primăvară – afară."
+  ],
+  [
+   "Ce cuvânt potrivit completează rima: „Cade neaua peste sat, / totul e ___.”",
+   "înghețat",
+   [
+    "alb și rece",
+    "frumos tare",
+    "plin de nea"
+   ],
+   "sat – înghețat: rimează."
+  ],
+  [
+   "Ce cuvânt completează rima: „Rândunica s-a întors, / cântă vesel pe ___.”",
+   "jos",
+   [
+    "ram",
+    "casă",
+    "cer"
+   ],
+   "întors – jos: rimează."
+  ],
+  [
+   "De ce putem spune că „pensula toamnei” e o personificare?",
+   "toamna face un lucru de om: pictează",
+   [
+    "toamna e comparată cu un pictor, folosind „ca”",
+    "cuvântul toamnă se repetă",
+    "toamna rimează cu noapte"
+   ],
+   "Pictorul e om; toamna primește fapta lui."
+  ],
+  [
+   "„Cocorii ne trimit un semn de dor.” Ce figură de stil și ce sens?",
+   "personificare, sens figurat",
+   [
+    "comparație, sens propriu",
+    "repetiție, sens propriu",
+    "rimă, sens figurat"
+   ],
+   "Cocorii „trimit” ca oamenii: sens figurat."
+  ],
+  [
+   "Ce legătură e între titlul „Ploaia de vară” și curcubeul de la final?",
+   "ploaia de vară e scurtă, cu soare după",
+   [
+    "ploaia de vară e lungă, rece și fără soare deloc",
+    "curcubeul apare doar iarna",
+    "nu e nicio legătură"
+   ],
+   "Titlul ne pregătește pentru o ploaie caldă, urmată de soare."
+  ],
+  [
+   "De ce versul „Bate ploaia la fereastră” ne face să auzim?",
+   "cuvântul „bate” arată un sunet",
+   [
+    "are rimă cu glastră",
+    "e primul vers",
+    "începe cu o literă mare, ca orice vers"
+   ],
+   "„Bate” sugerează sunetul picăturilor."
+  ],
+  [
+   "Care vers ne face să vedem o culoare?",
+   "curcubeul colorat",
+   [
+    "bate ploaia la fereastră",
+    "pornește, cântătoare",
+    "ai trecut, dar ai lăsat"
+   ],
+   "„Colorat” aduce culorile în minte."
+  ],
+  [
+   "Ce semn de punctuație ne spune să citim cu mirare sau bucurie?",
+   "semnul exclamării",
+   [
+    "virgula",
+    "punctul",
+    "două puncte"
+   ],
+   "Semnul exclamării cere un ton mai puternic."
+  ],
+  [
+   "„Ce frumos e afară!” Cum citim versul?",
+   "cu bucurie și mirare",
+   [
+    "încet, ca o întrebare",
+    "trist, în șoaptă",
+    "fără niciun ton"
+   ],
+   "Semnul exclamării cere bucurie."
+  ],
+  [
+   "„Unde-ați plecat, cocori?” Cum citim versul?",
+   "ca pe o întrebare, cu dor",
+   [
+    "cu veselie mare",
+    "ca pe o poruncă",
+    "fără nicio pauză"
+   ],
+   "Semnul întrebării cere ton întrebător."
+  ],
+  [
+   "Ce strofă ar fi un tablou de iarnă?",
+   "Fulgii cad peste căsuțe, albi ca puful de gâsculițe",
+   [
+    "Via e plină de struguri, galbeni și dulci ca mierea",
+    "Cireșele roșii atârnă în pom",
+    "Ghioceii răsar în grădină"
+   ],
+   "Fulgii și căsuțele albe arată iarna."
+  ],
+  [
+   "Ce sentiment are cel care scrie: „Dragul meu sat, mi-e dor de tine”?",
+   "dor",
+   [
+    "furie",
+    "teamă",
+    "mirare"
+   ],
+   "Spune direct: „mi-e dor”."
+  ],
+  [
+   "De ce a ales poetul cuvântul „degețele” și nu „degete”?",
+   "ploaia pare mică, gingașă",
+   [
+    "degetele sunt mai urâte",
+    "ca să facă o greșeală",
+    "ca să rimeze cu fereastră"
+   ],
+   "Diminutivul arată picături mici, blânde."
+  ],
+  [
+   "De ce „bea grădina din ploaie” și nu „primește apă”?",
+   "ca s-o vedem ca pe o ființă însetată",
+   [
+    "fiindcă grădina are gură și bea ca un om",
+    "pentru rimă cu pădure",
+    "ca să fie mai scurt"
+   ],
+   "Personificarea face imaginea vie."
+  ],
+  [
+   "Matei recită „Ploaia de vară” foarte repede, fără pauze. Ce greșește?",
+   "nu respectă pauzele de la semne",
+   [
+    "alege tonul vesel",
+    "citește titlul",
+    "spune numele poetului înainte de titlu"
+   ],
+   "Citirea expresivă are pauze."
+  ],
+  [
+   "Care întrebare ne ajută să găsim mesajul?",
+   "Ce vrea să-mi spună poezia?",
+   [
+    "Câte versuri are?",
+    "Ce rimă are?",
+    "Cine a desenat-o?"
+   ],
+   "Mesajul răspunde la „Ce vrea să-mi spună?”."
+  ],
+  [
+   "Care întrebare ne ajută să găsim tablourile?",
+   "Ce văd și ce aud?",
+   [
+    "Ce rimă are?",
+    "Cine e poetul?",
+    "Câte strofe are?"
+   ],
+   "Tablourile sunt imaginile văzute și auzite."
+  ],
+  [
+   "„Melcul, ca un bunic, își poartă casa în spate.” Ce aseamănă melcul cu un bunic?",
+   "merge încet, cu grijă",
+   [
+    "e mic și grăbit",
+    "are ochelari",
+    "aleargă repede"
+   ],
+   "Comparația arată mersul încet, gârbovit."
+  ],
+  [
+   "Care strofă are rimă îmbrățișată?",
+   "nor – cânt – vânt – dor",
+   [
+    "soare – vânt – floare – cânt",
+    "lac – pom – mac – om",
+    "nea – stea – brad – cad"
+   ],
+   "nor – dor (1-4), cânt – vânt (2-3)."
+  ],
+  [
+   "Ce adaugă repetiția în: „Dormi, dormi, puișor”?",
+   "un ritm liniștit, de cântec",
+   [
+    "o comparație cu puiul",
+    "o personificare a somnului",
+    "o rimă la final"
+   ],
+   "Repetiția dă ritm de cântec de leagăn."
+  ],
+  [
+   "Ce înțelegi din: „Inima mea e un cuib de rândunele”?",
+   "autorul e plin de bucurie și căldură",
+   [
+    "autorul are păsări în piept",
+    "autorul e bolnav",
+    "autorul construiește cuiburi pentru rândunele"
+   ],
+   "Sens figurat: căldură și bucurie."
+  ],
+  [
+   "Ce înțelegi din versul: „Grădina plânge după tine”?",
+   "grădina pare tristă fără cineva",
+   [
+    "grădina are lacrimi",
+    "plouă foarte tare în grădina din spatele casei",
+    "grădina e uscată"
+   ],
+   "Personificare: grădina pare tristă."
+  ],
+  [
+   "Cine spune adesea gândurile din poezie, chiar dacă vorbește altcineva?",
+   "poetul, prin vocea lui",
+   [
+    "cititorul care recită",
+    "ilustratorul cărții",
+    "editorul cărții"
+   ],
+   "Prin vocea cuiva din poezie, poetul își spune gândurile."
+  ],
+  [
+   "Ce mesaj se potrivește versurilor: „Ce-i dai pământului, îți dă înapoi, / sămânța devine pâine pentru noi”?",
+   "munca e răsplătită",
+   [
+    "pâinea e scumpă",
+    "pământul trebuie arat de toamnă",
+    "semănăm iarna"
+   ],
+   "Munca de semănat aduce pâine."
+  ],
+  [
+   "Ce temă au versurile: „Mama-mi cântă, mama-mi spune / cele mai frumoase lucruri pe lume”?",
+   "mama",
+   [
+    "cântecul de leagăn",
+    "lumea largă",
+    "lucrurile frumoase"
+   ],
+   "Poezia este despre mamă."
+  ],
+  [
+   "Ce sentiment ne transmite strofa: „Curcubeul râde-n zare, / iar copiii sar în soare”?",
+   "bucurie",
+   [
+    "dor",
+    "frică",
+    "supărare"
+   ],
+   "Râsul și săritul arată veselie."
+  ],
+  [
+   "Ce figură de stil este: „Curcubeul râde-n zare”?",
+   "personificare",
+   [
+    "comparație",
+    "repetiție",
+    "rimă"
+   ],
+   "Curcubeul râde ca un om."
+  ],
+  [
+   "Ce înțeles are „boabe de aur” în „Pensula toamnei”?",
+   "sens figurat: struguri galbeni",
+   [
+    "sens propriu: aur adevărat",
+    "sens propriu: grăunțe",
+    "sens figurat: bani câștigați"
+   ],
+   "Strugurii copți strălucesc ca aurul."
+  ],
+  [
+   "Andrei spune: „Poezia despre toamnă nu are sens, frunzele nu sunt scrisori!” Ce capcană face?",
+   "citește totul la propriu",
+   [
+    "confundă tema cu mesajul",
+    "judecă după titlu",
+    "nu știe rima"
+   ],
+   "E o comparație, nu o greșeală."
+  ],
+  [
+   "Care e diferența dintre o poezie și o poveste?",
+   "poezia are versuri și strofe",
+   [
+    "poezia are mereu personaje",
+    "povestea are mereu rimă",
+    "povestea e mereu mai scurtă"
+   ],
+   "Poezia e scrisă în versuri; povestea, în proză."
+  ],
+  [
+   "Care cuvânt NU rimează cu „floare”?",
+   "frunză",
+   [
+    "soare",
+    "mare",
+    "zare"
+   ],
+   "Floare, soare, mare, zare se termină la fel."
+  ],
+  [
+   "Care cuvânt NU rimează cu „vânt”?",
+   "ploaie",
+   [
+    "cânt",
+    "pământ",
+    "avânt"
+   ],
+   "vânt – cânt – pământ – avânt; „ploaie” nu."
+  ],
+  [
+   "Ce ne transmite poezia „Ploaia de vară” prin ploaia care udă mușcata și grădina?",
+   "ploaia aduce viață",
+   [
+    "ploaia strică florile",
+    "ploaia e periculoasă",
+    "grădina e prea udă"
+   ],
+   "Mesajul: ploaia aduce viață și frumusețe."
+  ],
+  [
+   "Unde e bine să cauți poezii de Vasile Alecsandri sau George Coșbuc?",
+   "în cărțile de la bibliotecă",
+   [
+    "în rețetele bunicii",
+    "pe afișele de film",
+    "în dicționarul de sinonime"
+   ],
+   "Biblioteca are cărți cu poezii pentru copii."
+  ],
+  [
+   "Ce face un cititor bun după ce înțelege o poezie?",
+   "o recită cu mai mult suflet",
+   [
+    "o uită repede",
+    "schimbă cuvintele ei cu altele noi, mai ușoare",
+    "o rupe din carte"
+   ],
+   "Înțelegând-o, o spune mai frumos."
+  ]
+ ]
+}

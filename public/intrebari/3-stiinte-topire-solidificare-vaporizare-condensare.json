@@ -1,0 +1,1743 @@
+{
+ "id": "3-stiinte-topire-solidificare-vaporizare-condensare",
+ "titlu": "Transformări ale materiei: topire, solidificare, vaporizare, condensare",
+ "clasa": 3,
+ "materie": "stiinte",
+ "usor": [
+  [
+   "Cum se numește trecerea din stare solidă în stare lichidă?",
+   "topire",
+   [
+    "solidificare prin răcire",
+    "condensare",
+    "evaporare"
+   ],
+   "Topirea are loc prin încălzire.",
+   "🍦"
+  ],
+  [
+   "Cum se numește trecerea din stare lichidă în stare solidă?",
+   "solidificare",
+   [
+    "topire prin încălzire",
+    "vaporizare",
+    "condensare"
+   ],
+   "Solidificarea are loc prin răcire.",
+   "🧊"
+  ],
+  [
+   "Cum se numește trecerea din stare lichidă în gaz?",
+   "vaporizare",
+   [
+    "condensare prin răcire",
+    "topire",
+    "solidificare"
+   ],
+   "Vaporizarea are loc prin încălzire.",
+   "♨️"
+  ],
+  [
+   "Cum se numește trecerea din gaz în stare lichidă?",
+   "condensare",
+   [
+    "vaporizare prin încălzire",
+    "topire",
+    "solidificare"
+   ],
+   "Condensarea are loc prin răcire.",
+   "💧"
+  ],
+  [
+   "Cum se numește trecerea apei în gheață?",
+   "solidificare",
+   [
+    "topire",
+    "condensare",
+    "fierbere"
+   ],
+   "Din lichid în solid, prin răcire.",
+   "🧊"
+  ],
+  [
+   "Înghețata se înmoaie și curge pe băț. Ce transformare este?",
+   "topire",
+   [
+    "solidificare",
+    "condensare",
+    "evaporare"
+   ],
+   "Din solid în lichid.",
+   "🍦"
+  ],
+  [
+   "Untul pus în tigaia caldă se face lichid. Ce transformare este?",
+   "topire",
+   [
+    "solidificare",
+    "condensare",
+    "fierbere"
+   ],
+   "Din solid în lichid, prin încălzire.",
+   "🧈"
+  ],
+  [
+   "Ceara topită care se întărește trece prin:",
+   "solidificare",
+   [
+    "topire",
+    "vaporizare",
+    "condensare"
+   ],
+   "Din lichid în solid, prin răcire.",
+   "🕯️"
+  ],
+  [
+   "Bălțile dispar după ploaie prin:",
+   "evaporare",
+   [
+    "condensare",
+    "solidificare",
+    "topire"
+   ],
+   "Apa trece încet în vapori.",
+   "☀️"
+  ],
+  [
+   "Oglinda aburită din baie arată:",
+   "condensarea",
+   [
+    "topirea",
+    "solidificarea",
+    "fierberea"
+   ],
+   "Vaporii ating oglinda rece și devin picături.",
+   "🪞"
+  ],
+  [
+   "La câte grade fierbe apa?",
+   "100",
+   [
+    "0",
+    "50",
+    "10"
+   ],
+   "Apa fierbe la 100 de grade.",
+   "♨️"
+  ],
+  [
+   "La câte grade se topește gheața?",
+   "la zero grade",
+   [
+    "la o sută de grade",
+    "la zece grade",
+    "la cincizeci de grade"
+   ],
+   "Gheața se topește la 0 grade.",
+   "🧊"
+  ],
+  [
+   "Ciocolata ținută în mână se înmoaie și curge. Este:",
+   "topire",
+   [
+    "condensare",
+    "fierbere",
+    "solidificare"
+   ],
+   "Căldura mâinii o topește.",
+   "🍫"
+  ],
+  [
+   "Cum se numește vaporizarea lentă, la suprafața lichidului?",
+   "evaporare",
+   [
+    "fierbere",
+    "condensare",
+    "topire"
+   ],
+   "Evaporarea e lentă și are loc la suprafață.",
+   "💨"
+  ],
+  [
+   "Cum se numește vaporizarea rapidă, cu bule în tot lichidul?",
+   "fierbere",
+   [
+    "evaporare",
+    "condensare",
+    "solidificare"
+   ],
+   "La fierbere apar bule în tot lichidul.",
+   "🫧"
+  ],
+  [
+   "Ce se întâmplă cu un corp care se topește?",
+   "se încălzește",
+   [
+    "se răcește",
+    "îngheață",
+    "se condensează"
+   ],
+   "Topirea are loc prin încălzire.",
+   "🔥"
+  ],
+  [
+   "Ce se întâmplă cu un lichid care se solidifică?",
+   "se răcește",
+   [
+    "se încălzește",
+    "fierbe",
+    "se evaporă"
+   ],
+   "Solidificarea are loc prin răcire.",
+   "❄️"
+  ],
+  [
+   "Unde se usucă mai repede rufele?",
+   "afară, la soare",
+   [
+    "în dulapul închis",
+    "în baia închisă",
+    "în pivnița rece"
+   ],
+   "Evaporarea e rapidă la căldură și vânt.",
+   "👕"
+  ],
+  [
+   "Ce face apa pusă la congelator?",
+   "se face gheață",
+   [
+    "se face vapori",
+    "fierbe",
+    "dispare"
+   ],
+   "Apa se solidifică.",
+   "🧊"
+  ],
+  [
+   "Ce se formează pe iarbă în diminețile răcoroase?",
+   "roua",
+   [
+    "zăpada",
+    "grindina",
+    "ceața de fum"
+   ],
+   "Vaporii se condensează pe iarba rece.",
+   "🌿"
+  ],
+  [
+   "De ce se umple de picături un pahar rece scos din frigider?",
+   "vaporii din aer se condensează pe el",
+   [
+    "apa din pahar trece prin sticla subțire",
+    "paharul transpiră",
+    "picăturile vin din frigider"
+   ],
+   "Vaporii ating paharul rece.",
+   "🥛"
+  ],
+  [
+   "Ce se topește la căldură?",
+   "gheața",
+   [
+    "piatra de râu",
+    "lemnul",
+    "nisipul"
+   ],
+   "Gheața se topește la 0 grade.",
+   "🧊"
+  ],
+  [
+   "Ce se topește în tigaie?",
+   "untul",
+   [
+    "sarea",
+    "zahărul cubic rece",
+    "făina"
+   ],
+   "Untul se topește la căldură.",
+   "🧈"
+  ],
+  [
+   "Ce se topește la lumânarea aprinsă?",
+   "ceara",
+   [
+    "fitilul",
+    "flacăra",
+    "sfeșnicul de fier"
+   ],
+   "Ceara se topește lângă flacără.",
+   "🕯️"
+  ],
+  [
+   "Ce se întâmplă cu ciocolata topită pusă în forme la rece?",
+   "se întărește",
+   [
+    "fierbe",
+    "se evaporă",
+    "se face gaz"
+   ],
+   "Ciocolata se solidifică.",
+   "🍫"
+  ],
+  [
+   "Ce se întâmplă primăvara cu zăpada?",
+   "se topește",
+   [
+    "se solidifică",
+    "se condensează",
+    "fierbe"
+   ],
+   "Căldura topește zăpada.",
+   "🌸"
+  ],
+  [
+   "Cum se formează norii?",
+   "vaporii se condensează sus, unde e frig",
+   [
+    "gheața se topește sus, în cerul înalt și rece",
+    "apa fierbe în nori",
+    "fumul se solidifică"
+   ],
+   "Condensarea formează norii.",
+   "☁️"
+  ],
+  [
+   "Ce face apa din mări și râuri la soare?",
+   "se evaporă",
+   [
+    "se solidifică",
+    "se topește",
+    "se condensează"
+   ],
+   "Apa trece în vapori.",
+   "🌊"
+  ],
+  [
+   "Topirea are loc prin încălzire.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Corpul primește căldură.",
+   "🔥"
+  ],
+  [
+   "Condensarea are loc prin încălzire.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Condensarea are loc prin răcire.",
+   "❄️"
+  ],
+  [
+   "Fierberea este o vaporizare rapidă.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Apar bule în tot lichidul.",
+   "🫧"
+  ],
+  [
+   "Apa fierbe la 0 grade.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Apa fierbe la 100 de grade.",
+   "♨️"
+  ],
+  [
+   "Ce transformare este drumul invers al topirii?",
+   "solidificarea",
+   [
+    "condensarea",
+    "evaporarea",
+    "fierberea"
+   ],
+   "Topire: solid → lichid; solidificare: lichid → solid.",
+   "🔄"
+  ],
+  [
+   "Ce transformare este drumul invers al vaporizării?",
+   "condensarea",
+   [
+    "topirea",
+    "solidificarea",
+    "fierberea"
+   ],
+   "Vaporizare: lichid → gaz; condensare: gaz → lichid.",
+   "🔄"
+  ],
+  [
+   "Ce iese din oala cu apă care fierbe?",
+   "vapori",
+   [
+    "fum negru",
+    "nisip",
+    "gheață"
+   ],
+   "Apa fierbe și trece în vapori.",
+   "♨️"
+  ],
+  [
+   "Când apar bule de vapori în tot lichidul?",
+   "când fierbe",
+   [
+    "când îngheață",
+    "când e rece",
+    "când se topește"
+   ],
+   "La fierbere.",
+   "🫧"
+  ],
+  [
+   "Ce aparat folosim ca să facem gheață acasă?",
+   "congelatorul",
+   [
+    "aragazul",
+    "cuptorul",
+    "fierbătorul"
+   ],
+   "Congelatorul răcește apa.",
+   "🧊"
+  ],
+  [
+   "Ce aparat folosim ca să fierbem apa?",
+   "fierbătorul",
+   [
+    "congelatorul",
+    "frigiderul",
+    "ventilatorul"
+   ],
+   "Fierbătorul încălzește apa la 100 de grade.",
+   "♨️"
+  ],
+  [
+   "Ce se întâmplă cu gheața scoasă pe masă vara?",
+   "se topește",
+   [
+    "se întărește mai tare",
+    "fierbe",
+    "se condensează"
+   ],
+   "Căldura o topește.",
+   "🧊"
+  ],
+  [
+   "Ce se întâmplă cu o băltoacă iarna, când e ger?",
+   "îngheață",
+   [
+    "fierbe",
+    "se evaporă repede",
+    "se topește"
+   ],
+   "Apa se solidifică.",
+   "🥶"
+  ],
+  [
+   "Ce se întâmplă cu fierul în cuptoarele speciale?",
+   "se topește",
+   [
+    "se evaporă",
+    "se condensează",
+    "îngheață"
+   ],
+   "Fierul se topește la peste 1000 de grade.",
+   "🏭"
+  ],
+  [
+   "Fierul se topește ușor în mână.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Are nevoie de peste 1000 de grade.",
+   "🔩"
+  ],
+  [
+   "Ce transformare are loc la uscarea părului cu prosopul și la aer?",
+   "evaporare",
+   [
+    "solidificare",
+    "condensare",
+    "topire"
+   ],
+   "Apa din păr se evaporă.",
+   "💇"
+  ],
+  [
+   "Ce se întâmplă cu ochelarii reci când intri iarna în casă?",
+   "se aburesc",
+   [
+    "se topesc",
+    "se întăresc",
+    "fierb"
+   ],
+   "Vaporii din casă se condensează pe ei.",
+   "👓"
+  ],
+  [
+   "Ce transformare are loc când se aburesc ochelarii?",
+   "condensare",
+   [
+    "evaporare",
+    "topire",
+    "solidificare"
+   ],
+   "Vaporii devin picături.",
+   "👓"
+  ],
+  [
+   "Ce transformare are loc când îngheață lacul?",
+   "solidificare",
+   [
+    "topire",
+    "evaporare",
+    "condensare"
+   ],
+   "Apa devine gheață.",
+   "⛸️"
+  ],
+  [
+   "Ce transformare are loc când se topesc țurțurii?",
+   "topire",
+   [
+    "solidificare",
+    "condensare",
+    "fierbere"
+   ],
+   "Gheața devine apă.",
+   "🧊"
+  ],
+  [
+   "Câte transformări am învățat în lecție?",
+   "patru",
+   [
+    "două",
+    "trei",
+    "șase"
+   ],
+   "Topire, solidificare, vaporizare, condensare.",
+   "📋"
+  ],
+  [
+   "Când încălzim, corpurile se topesc sau se ___.",
+   "vaporizează",
+   [
+    "solidifică",
+    "condensează",
+    "răcesc"
+   ],
+   "Încălzire: topire, vaporizare.",
+   "🔥"
+  ],
+  [
+   "Când răcim, corpurile se solidifică sau se ___.",
+   "condensează",
+   [
+    "topesc",
+    "evaporă",
+    "fierb"
+   ],
+   "Răcire: solidificare, condensare.",
+   "❄️"
+  ],
+  [
+   "Ce se întâmplă cu un cub de gheață pus în ceai cald?",
+   "se topește repede",
+   [
+    "crește mai mare",
+    "fierbe imediat",
+    "se face vapori reci"
+   ],
+   "Ceaiul cald îl încălzește.",
+   "🍵"
+  ],
+  [
+   "Ce se întâmplă cu sucul pus în forme la congelator?",
+   "se face înghețată pe băț",
+   [
+    "fierbe în forme de la căldura congelatorului",
+    "se evaporă tot",
+    "se face gaz"
+   ],
+   "Sucul se solidifică.",
+   "🍭"
+  ]
+ ],
+ "normal": [
+  [
+   "De ce rufele se usucă mai repede vara, afară?",
+   "e cald și bate vântul",
+   [
+    "e frig, e umbră și nu bate deloc vântul",
+    "e întuneric",
+    "nu e aer"
+   ],
+   "Căldura și vântul grăbesc evaporarea.",
+   "👕"
+  ],
+  [
+   "De ce rufele se usucă greu iarna, în casă?",
+   "e mai rece și nu bate vântul",
+   [
+    "e prea cald în casă pentru rufe ude",
+    "bate vânt tare în casă",
+    "rufele sunt prea uscate"
+   ],
+   "Evaporarea e lentă la rece și fără vânt.",
+   "🏠"
+  ],
+  [
+   "Ce ajută evaporarea să fie mai rapidă?",
+   "căldura, vântul și suprafața mare",
+   [
+    "frigul, umbra și un vas foarte îngust și înalt",
+    "întunericul",
+    "un capac pus pe vas"
+   ],
+   "Așa apa se evaporă mai repede.",
+   "☀️"
+  ],
+  [
+   "De ce se usucă mai repede apa vărsată pe masă decât cea dintr-un pahar?",
+   "e întinsă pe o suprafață mare",
+   [
+    "e mai rece decât cea din pahar",
+    "e mai multă",
+    "e de altă culoare"
+   ],
+   "Suprafața mare grăbește evaporarea.",
+   "💧"
+  ],
+  [
+   "Care e diferența dintre evaporare și fierbere?",
+   "evaporarea e lentă, fierberea e rapidă",
+   [
+    "evaporarea e rapidă, fierberea e lentă",
+    "nu e nicio diferență",
+    "fierberea are loc la rece"
+   ],
+   "Ambele sunt vaporizări.",
+   "🫧"
+  ],
+  [
+   "Unde se formează bulele la fierbere?",
+   "în interiorul lichidului",
+   [
+    "doar pe capacul oalei, nu în apă",
+    "doar la suprafață",
+    "în aerul din cameră"
+   ],
+   "La fierbere, bulele apar în tot lichidul.",
+   "♨️"
+  ],
+  [
+   "De ce se aburește oglinda după un duș fierbinte?",
+   "vaporii ating oglinda rece",
+   [
+    "oglinda se topește de la căldura apei",
+    "apa trece prin perete",
+    "oglinda fierbe"
+   ],
+   "Vaporii se condensează pe oglinda rece.",
+   "🪞"
+  ],
+  [
+   "Ce transformare are loc când ciocolata topită se întărește în frigider?",
+   "solidificare",
+   [
+    "topire",
+    "condensare",
+    "fierbere"
+   ],
+   "Din lichid în solid, prin răcire.",
+   "🍫"
+  ],
+  [
+   "Ce transformare are loc când apa din oală fierbe?",
+   "vaporizare",
+   [
+    "condensare",
+    "solidificare",
+    "topire"
+   ],
+   "Din lichid în gaz.",
+   "♨️"
+  ],
+  [
+   "Ce transformare are loc când apar picături pe capacul oalei?",
+   "condensare",
+   [
+    "evaporare",
+    "topire",
+    "solidificare"
+   ],
+   "Vaporii ating capacul mai rece.",
+   "🍲"
+  ],
+  [
+   "Ce transformare are loc când se usucă cerneala pe caiet?",
+   "evaporare",
+   [
+    "solidificare",
+    "topire",
+    "condensare"
+   ],
+   "Apa din cerneală se evaporă.",
+   "✏️"
+  ],
+  [
+   "Ce transformare are loc când metalul topit se întărește în tipar?",
+   "solidificare",
+   [
+    "topire",
+    "evaporare",
+    "condensare"
+   ],
+   "Metalul se răcește și devine solid.",
+   "🔩"
+  ],
+  [
+   "Ce transformare are loc când untul ținut afară se înmoaie vara?",
+   "topire",
+   [
+    "solidificare",
+    "condensare",
+    "fierbere"
+   ],
+   "Căldura îl topește.",
+   "🧈"
+  ],
+  [
+   "Ce transformare are loc când se formează roua?",
+   "condensare",
+   [
+    "evaporare",
+    "solidificare",
+    "topire"
+   ],
+   "Vaporii se condensează pe iarba rece.",
+   "🌿"
+  ],
+  [
+   "Care pereche este corectă?",
+   "topire – solid în lichid",
+   [
+    "topire – lichid în solid",
+    "condensare – lichid în gaz",
+    "solidificare – gaz în lichid"
+   ],
+   "Topirea: din solid în lichid.",
+   "✅"
+  ],
+  [
+   "Care pereche este corectă?",
+   "condensare – gaz în lichid",
+   [
+    "condensare – lichid în gaz",
+    "vaporizare – gaz în lichid",
+    "topire – lichid în solid"
+   ],
+   "Condensarea: din gaz în lichid.",
+   "✅"
+  ],
+  [
+   "Care pereche este greșită?",
+   "solidificare – prin încălzire",
+   [
+    "topire – prin încălzire",
+    "condensare – prin răcire",
+    "vaporizare – prin încălzire"
+   ],
+   "Solidificarea are loc prin răcire.",
+   "❌"
+  ],
+  [
+   "Care pereche este greșită?",
+   "evaporare – la 0 grade, doar iarna",
+   [
+    "fierbere – la 100 de grade",
+    "topirea gheții – la 0 grade",
+    "condensare – la răcire"
+   ],
+   "Evaporarea are loc la orice temperatură.",
+   "❌"
+  ],
+  [
+   "Care NU este o transformare prin încălzire?",
+   "condensarea",
+   [
+    "topirea",
+    "vaporizarea",
+    "fierberea"
+   ],
+   "Condensarea are loc prin răcire.",
+   "❌"
+  ],
+  [
+   "Care NU este o transformare prin răcire?",
+   "topirea",
+   [
+    "solidificarea",
+    "condensarea",
+    "înghețarea"
+   ],
+   "Topirea are loc prin încălzire.",
+   "❌"
+  ],
+  [
+   "Completează: Topirea este trecerea din stare solidă în stare ___.",
+   "lichidă",
+   [
+    "gazoasă",
+    "solidă",
+    "rece"
+   ],
+   "Solid → lichid.",
+   "🍦"
+  ],
+  [
+   "Completează: Condensarea este trecerea din gaz în ___.",
+   "lichid",
+   [
+    "solid",
+    "gaz",
+    "fum"
+   ],
+   "Gaz → lichid.",
+   "💧"
+  ],
+  [
+   "Completează: Solidificarea are loc prin ___.",
+   "răcire",
+   [
+    "încălzire",
+    "fierbere",
+    "vânt"
+   ],
+   "Lichidul se răcește.",
+   "❄️"
+  ],
+  [
+   "Completează: Fierberea apei are loc la ___ de grade.",
+   "100",
+   [
+    "0",
+    "10",
+    "50"
+   ],
+   "Apa fierbe la 100 de grade.",
+   "♨️"
+  ],
+  [
+   "Completează: Vaporizarea lentă se numește ___.",
+   "evaporare",
+   [
+    "fierbere",
+    "condensare",
+    "topire"
+   ],
+   "Evaporarea are loc la suprafață.",
+   "💨"
+  ],
+  [
+   "Gheața se topește la 0 grade.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "0 grade e temperatura de topire a gheții.",
+   "🧊"
+  ],
+  [
+   "Evaporarea are loc doar la 100 de grade.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Evaporarea are loc și la temperaturi obișnuite.",
+   "☀️"
+  ],
+  [
+   "Roua se formează prin condensare.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Vaporii ating iarba rece.",
+   "🌿"
+  ],
+  [
+   "Pe paharul rece, picăturile vin din apa din pahar, prin sticlă.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Vin din vaporii din aerul camerei.",
+   "🥛"
+  ],
+  [
+   "Ce schimbare îți trebuie ca să topești un corp?",
+   "să-l încălzești",
+   [
+    "să-l răcești",
+    "să-l lovești",
+    "să-l magnetizezi"
+   ],
+   "Topirea are loc prin încălzire.",
+   "🔥"
+  ],
+  [
+   "Ce schimbare îți trebuie ca vaporii să devină apă?",
+   "să-i răcești",
+   [
+    "să-i încălzești",
+    "să-i fierbi",
+    "să-i amesteci cu nisip"
+   ],
+   "Condensarea are loc prin răcire.",
+   "❄️"
+  ],
+  [
+   "În ce ordine apar transformările: apa din lac se evaporă, apoi sus vaporii ___.",
+   "se condensează în nori",
+   [
+    "se topesc în gheață",
+    "fierb în aer",
+    "se solidifică în pietre"
+   ],
+   "Așa se formează norii.",
+   "☁️"
+  ],
+  [
+   "Ce transformări are apa când iarna ninge și primăvara curge în râuri?",
+   "zăpada se topește",
+   [
+    "zăpada se condensează",
+    "zăpada fierbe",
+    "zăpada se evaporă dintr-o dată"
+   ],
+   "Căldura primăverii topește zăpada.",
+   "🌸"
+  ],
+  [
+   "De ce gheața se topește mai repede la soare decât la umbră?",
+   "la soare e mai cald",
+   [
+    "la umbră e mai cald",
+    "soarele răcește gheața",
+    "umbra topește gheața"
+   ],
+   "Căldura grăbește topirea.",
+   "☀️"
+  ],
+  [
+   "De ce lumânarea „plânge” ceară care se întărește pe ea?",
+   "ceara topită se răcește și se solidifică",
+   [
+    "ceara fierbe și dispare",
+    "ceara se condensează din aerul din cameră, încet",
+    "ceara nu se schimbă"
+   ],
+   "Topire la flacără, solidificare mai jos.",
+   "🕯️"
+  ],
+  [
+   "Ce două transformări vezi la o lumânare aprinsă?",
+   "topire și solidificare",
+   [
+    "condensare și fierbere",
+    "evaporare și condensare",
+    "doar fierbere"
+   ],
+   "Ceara se topește, apoi se întărește pe lumânare.",
+   "🕯️"
+  ],
+  [
+   "Ce două transformări vezi la o oală cu apă care fierbe, cu capac?",
+   "vaporizare și condensare",
+   [
+    "topire și solidificare",
+    "doar topire",
+    "doar solidificare"
+   ],
+   "Apa fierbe, vaporii se condensează pe capac.",
+   "🍲"
+  ],
+  [
+   "Ce s-ar întâmpla cu o înghețată lăsată pe masă o oră vara?",
+   "s-ar topi",
+   [
+    "s-ar întări mai tare",
+    "ar fierbe",
+    "s-ar condensa"
+   ],
+   "Căldura o topește.",
+   "🍦"
+  ],
+  [
+   "Ce s-ar întâmpla cu apa lăsată într-o farfurie la soare câteva zile?",
+   "s-ar evapora",
+   [
+    "s-ar solidifica",
+    "s-ar condensa",
+    "s-ar face nisip"
+   ],
+   "Apa trece încet în vapori.",
+   "🍽️"
+  ],
+  [
+   "Ce transformare folosesc oamenii când fac lumânări în forme?",
+   "solidificarea cerii",
+   [
+    "condensarea cerii",
+    "evaporarea cerii",
+    "fierberea cerii"
+   ],
+   "Ceara topită se întărește în formă.",
+   "🕯️"
+  ],
+  [
+   "Ce transformare folosesc oamenii când fac cuburi de gheață?",
+   "solidificarea apei",
+   [
+    "topirea apei",
+    "evaporarea apei",
+    "condensarea gheții"
+   ],
+   "Apa se răcește și devine gheață.",
+   "🧊"
+  ],
+  [
+   "De ce se pune capac pe oală când fierbem apa?",
+   "vaporii nu scapă și apa fierbe mai repede",
+   [
+    "ca să se topească oala",
+    "ca să înghețe apa",
+    "ca să se evapore mai mult apa din oală, în cameră"
+   ],
+   "Capacul ține căldura și vaporii.",
+   "🍲"
+  ],
+  [
+   "Ce observi pe interiorul capacului ridicat de pe oală?",
+   "picături de apă",
+   [
+    "fulgi de zăpadă",
+    "bucăți de gheață",
+    "nisip fin"
+   ],
+   "Vaporii s-au condensat pe capac.",
+   "💧"
+  ],
+  [
+   "Ce temperatură e mai potrivită ca să se solidifice apa?",
+   "sub 0 grade",
+   [
+    "100 de grade",
+    "50 de grade",
+    "30 de grade"
+   ],
+   "Apa îngheață la 0 grade și mai jos.",
+   "🥶"
+  ],
+  [
+   "Ce metal se topește doar la temperaturi foarte mari?",
+   "fierul",
+   [
+    "ciocolata",
+    "untul",
+    "ceara"
+   ],
+   "Fierul se topește la peste 1000 de grade.",
+   "🔩"
+  ],
+  [
+   "Ce transformare are loc când pui o bucată de ciocolată pe un radiator cald?",
+   "topire",
+   [
+    "solidificare la rece",
+    "condensare",
+    "evaporare lentă"
+   ],
+   "Căldura radiatorului o topește.",
+   "🍫"
+  ],
+  [
+   "Ce transformare are loc când apa din acvariu scade încet, fără să curgă?",
+   "evaporare",
+   [
+    "solidificare în gheață",
+    "condensare",
+    "topire"
+   ],
+   "Apa trece încet în vapori.",
+   "🐠"
+  ],
+  [
+   "Ce transformare are loc când pe dinăuntrul cortului apar picături dimineața?",
+   "condensare",
+   [
+    "topire lentă a pânzei",
+    "evaporare",
+    "solidificare"
+   ],
+   "Vaporii se condensează pe pânza rece.",
+   "⛺"
+  ],
+  [
+   "Ce transformare are loc când un om de zăpadă se micșorează la soare?",
+   "topire",
+   [
+    "condensare",
+    "solidificare la căldură",
+    "fierbere"
+   ],
+   "Zăpada se topește.",
+   "⛄"
+  ],
+  [
+   "Ce transformare are loc când siropul fierbinte se întărește în acadele, la rece?",
+   "solidificare",
+   [
+    "topire la rece",
+    "condensare",
+    "evaporare"
+   ],
+   "Siropul se răcește și devine solid.",
+   "🍬"
+  ],
+  [
+   "Ce transformare are loc când apa sărată se usucă și lasă sare pe piele, la mare?",
+   "evaporare",
+   [
+    "solidificare",
+    "topire a sării",
+    "condensare"
+   ],
+   "Apa se evaporă, sarea rămâne.",
+   "🏖️"
+  ],
+  [
+   "În ce stare trece apa când fierbe?",
+   "în stare gazoasă",
+   [
+    "în stare solidă, ca gheața",
+    "în stare lichidă",
+    "rămâne la fel"
+   ],
+   "Apa devine vapori.",
+   "♨️"
+  ],
+  [
+   "Ce se întâmplă cu vaporii care ating un capac rece?",
+   "devin picături de apă",
+   [
+    "devin gheață tare",
+    "devin fum negru",
+    "dispar fără urmă"
+   ],
+   "Vaporii se condensează.",
+   "💧"
+  ],
+  [
+   "Ce transformare are loc când un lac îngheață iarna?",
+   "solidificare",
+   [
+    "topire",
+    "condensare",
+    "evaporare"
+   ],
+   "Apa devine gheață.",
+   "⛸️"
+  ]
+ ],
+ "greu": [
+  [
+   "Ana pune un pahar cu apă la congelator, apoi îl scoate la soare. Ce transformări au loc, în ordine?",
+   "solidificare, apoi topire",
+   [
+    "topire, apoi solidificare",
+    "condensare, apoi fierbere",
+    "evaporare, apoi condensare"
+   ],
+   "Întâi îngheață, apoi se topește.",
+   "🧊"
+  ],
+  [
+   "Ce transformări are apa în circuitul ei: din mare în nori și din nori în ploaie?",
+   "evaporare, apoi condensare",
+   [
+    "topire, apoi solidificare",
+    "solidificare, apoi fierbere",
+    "condensare, apoi evaporare"
+   ],
+   "Apa se evaporă, apoi vaporii se condensează.",
+   "🌧️"
+  ],
+  [
+   "Care afirmație este adevărată?",
+   "când încălzim, corpurile se topesc sau se vaporizează",
+   [
+    "când încălzim, corpurile se solidifică mereu, fără excepție",
+    "când răcim, corpurile fierb",
+    "topirea are loc prin răcire"
+   ],
+   "Încălzire: topire și vaporizare.",
+   "✅"
+  ],
+  [
+   "Care afirmație este adevărată?",
+   "fierberea și evaporarea sunt vaporizări",
+   [
+    "fierberea e o condensare foarte rapidă, cu bule",
+    "evaporarea e o topire",
+    "fierberea are loc la 0 grade"
+   ],
+   "Ambele: lichid → gaz.",
+   "✅"
+  ],
+  [
+   "Care afirmație este greșită?",
+   "gheața se topește la 100 de grade",
+   [
+    "apa fierbe la 100 de grade",
+    "gheața se topește la 0 grade",
+    "fierul se topește la peste 1000 de grade"
+   ],
+   "Gheața se topește la 0 grade.",
+   "❌"
+  ],
+  [
+   "Care afirmație este greșită?",
+   "condensarea are loc prin încălzire",
+   [
+    "topirea are loc prin încălzire",
+    "solidificarea are loc prin răcire",
+    "vaporizarea are loc prin încălzire"
+   ],
+   "Condensarea are loc prin răcire.",
+   "❌"
+  ],
+  [
+   "De ce iarna, pe geamul rece, apar picături pe partea dinăuntru?",
+   "vaporii din casă se condensează pe geamul rece",
+   [
+    "apa de afară trece prin geam, din zăpada de pe pervaz",
+    "geamul se topește",
+    "zăpada fierbe pe geam"
+   ],
+   "Vaporii ating geamul rece.",
+   "🪟"
+  ],
+  [
+   "De ce picăturile de pe paharul rece nu vin din apa din pahar?",
+   "sticla nu lasă apa să treacă",
+   [
+    "sticla e foarte poroasă, ca un burete",
+    "apa din pahar fierbe",
+    "paharul e gol"
+   ],
+   "Picăturile vin din vaporii din aer.",
+   "🥛"
+  ],
+  [
+   "Cum ai verifica dacă picăturile de pe paharul rece vin din aer?",
+   "pui un pahar rece și gol, uscat pe dinafară",
+   [
+    "pui paharul pe aragaz",
+    "pui paharul în soare",
+    "vopsești paharul cu acuarele, ca să vezi picăturile mai bine"
+   ],
+   "Și pe paharul gol, dar rece, apar picături.",
+   "🔍"
+  ],
+  [
+   "De ce o baltă mică dispare mai repede decât un lac?",
+   "are mai puțină apă de evaporat",
+   [
+    "e mai rece decât apa din lacul de munte",
+    "nu primește soare",
+    "apa ei e mai grea"
+   ],
+   "Puțină apă se evaporă repede.",
+   "💧"
+  ],
+  [
+   "De ce se usucă mai repede un prosop întins decât unul făcut ghemotoc?",
+   "suprafața întinsă e mai mare",
+   [
+    "ghemotocul e mai cald",
+    "prosopul întins e mai ud",
+    "ghemotocul are vânt înăuntru"
+   ],
+   "Suprafața mare grăbește evaporarea.",
+   "🧺"
+  ],
+  [
+   "Ce s-ar întâmpla cu o farfurie cu apă și una cu apă acoperită, la soare?",
+   "apa neacoperită se evaporă mai repede",
+   [
+    "apa acoperită se evaporă mai repede",
+    "niciuna nu se evaporă",
+    "amândouă îngheață"
+   ],
+   "Capacul oprește vaporii.",
+   "🍽️"
+  ],
+  [
+   "Ce transformare au vaporii din respirația ta când sufli pe o oglindă rece?",
+   "condensare",
+   [
+    "topire",
+    "solidificare",
+    "fierbere"
+   ],
+   "Vaporii devin picături pe oglinda rece.",
+   "😮‍💨"
+  ],
+  [
+   "De ce iarna vedem „aburul” din gura noastră, iar vara nu?",
+   "aerul rece condensează vaporii respirației",
+   [
+    "vara nu respirăm aer, ci doar vapori calzi",
+    "iarna respirăm fum",
+    "vara aerul topește aburul"
+   ],
+   "Vaporii se condensează în aerul rece.",
+   "🥶"
+  ],
+  [
+   "Un cub de gheață are 0 grade. Ce trebuie să-i faci ca să devină apă?",
+   "să-l încălzești puțin",
+   [
+    "să-l răcești și mai mult",
+    "să-l pui în congelator",
+    "să-l acoperi cu gheață"
+   ],
+   "Topirea are loc prin încălzire.",
+   "🧊"
+  ],
+  [
+   "Apa are 20 de grade. Cu câte grade trebuie încălzită ca să fiarbă?",
+   "80",
+   [
+    "120",
+    "100",
+    "20"
+   ],
+   "100 - 20 = 80.",
+   "♨️"
+  ],
+  [
+   "Apa are 30 de grade. Cu câte grade trebuie răcită ca să înghețe?",
+   "30",
+   [
+    "70",
+    "100",
+    "0"
+   ],
+   "30 - 0 = 30.",
+   "🧊"
+  ],
+  [
+   "Fierul se topește la aproximativ 1500 de grade, gheața la 0. Care are nevoie de mai multă căldură?",
+   "fierul",
+   [
+    "gheața",
+    "au nevoie de la fel",
+    "niciunul"
+   ],
+   "1500 e mult mai mult decât 0.",
+   "🔩"
+  ],
+  [
+   "Un vas are 10 pahare de apă. În fiecare zi se evaporă 2 pahare. După câte zile e gol?",
+   "5",
+   [
+    "8",
+    "12",
+    "20"
+   ],
+   "10 : 2 = 5 zile.",
+   "☀️"
+  ],
+  [
+   "Într-o tavă sunt 4 rânduri de câte 6 cuburi de gheață. Câte cuburi se topesc dacă le lași pe toate pe masă?",
+   "24",
+   [
+    "10",
+    "20",
+    "30"
+   ],
+   "4 × 6 = 24.",
+   "🧊"
+  ],
+  [
+   "Ce transformare folosește un fierar care toarnă metal topit în tipare?",
+   "solidificarea",
+   [
+    "condensarea",
+    "evaporarea",
+    "fierberea"
+   ],
+   "Metalul topit se întărește la rece.",
+   "🔨"
+  ],
+  [
+   "Ce transformare folosește un cofetar care toarnă ciocolată în forme?",
+   "solidificarea",
+   [
+    "topirea",
+    "condensarea",
+    "evaporarea"
+   ],
+   "Ciocolata se întărește la rece.",
+   "🍫"
+  ],
+  [
+   "Ce transformare folosesc oamenii la salinele de lângă mare, ca să obțină sare?",
+   "evaporarea apei",
+   [
+    "condensarea apei",
+    "topirea sării",
+    "solidificarea apei"
+   ],
+   "Apa se evaporă, sarea rămâne.",
+   "🧂"
+  ],
+  [
+   "Ce rămâne în farfurie după ce se evaporă apa sărată?",
+   "sarea",
+   [
+    "apa",
+    "gheața",
+    "nimic"
+   ],
+   "Sarea nu se evaporă.",
+   "🧂"
+  ],
+  [
+   "Care este intrusul: topire, vaporizare, fierbere, condensare?",
+   "condensarea",
+   [
+    "topirea",
+    "vaporizarea",
+    "fierberea"
+   ],
+   "Doar condensarea are loc prin răcire.",
+   "❌"
+  ],
+  [
+   "Care este intrusul: înghețarea apei, întărirea cerii, rouă, ciocolată întărită?",
+   "roua",
+   [
+    "înghețarea apei",
+    "întărirea cerii",
+    "ciocolata întărită"
+   ],
+   "Roua e condensare, celelalte solidificări.",
+   "❌"
+  ],
+  [
+   "Care este intrusul: înghețată topită, unt topit, zăpadă topită, oglindă aburită?",
+   "oglinda aburită",
+   [
+    "înghețata topită",
+    "untul topit",
+    "zăpada topită"
+   ],
+   "Oglinda aburită e condensare.",
+   "❌"
+  ],
+  [
+   "Ce transformări au loc la o lumânare: sus lângă flacără și jos pe margine?",
+   "topire sus, solidificare jos",
+   [
+    "solidificare sus, topire jos",
+    "condensare sus, fierbere jos",
+    "fierbere peste tot"
+   ],
+   "Lângă flacără se topește, mai jos se răcește.",
+   "🕯️"
+  ],
+  [
+   "Ce s-ar întâmpla cu o sticlă plină cu apă, închisă, uitată în congelator?",
+   "apa ar îngheța și ar putea crăpa sticla",
+   [
+    "apa ar fierbe",
+    "apa s-ar evapora prin dopul sticlei, încet, în câteva ore",
+    "sticla s-ar topi"
+   ],
+   "Apa se solidifică și ocupă mai mult loc.",
+   "🍾"
+  ],
+  [
+   "Ce greșește Mihai: „Bălțile dispar pentru că apa intră toată în pământ”?",
+   "o parte din apă se evaporă",
+   [
+    "nu greșește deloc, apa intră toată în pământ",
+    "apa îngheață",
+    "apa se condensează"
+   ],
+   "Apa bălților se evaporă la soare.",
+   "💧"
+  ],
+  [
+   "Ce greșește Ioana: „Norii se formează când apa fierbe în cer”?",
+   "vaporii se condensează la frig",
+   [
+    "nu greșește, norii se fac din apă fierbinte",
+    "norii sunt fum",
+    "norii se topesc"
+   ],
+   "Sus e frig, nu fierbe nimic.",
+   "☁️"
+  ],
+  [
+   "De ce nu putem topi fierul pe aragazul din bucătărie?",
+   "are nevoie de peste 1000 de grade",
+   [
+    "fierul nu se topește niciodată",
+    "aragazul e prea rece pentru gheață",
+    "fierul se evaporă"
+   ],
+   "Doar cuptoarele speciale ajung la asemenea temperaturi.",
+   "🏭"
+  ],
+  [
+   "Ce ordine e corectă pentru apa din congelator scoasă și pusă pe aragaz?",
+   "solidificare, topire, fierbere",
+   [
+    "fierbere, topire, solidificare",
+    "topire, solidificare, fierbere",
+    "condensare, topire, fierbere"
+   ],
+   "Îngheață, se topește, apoi fierbe.",
+   "🔄"
+  ],
+  [
+   "Ce transformări au loc la gheața pusă într-o oală pe foc, fără capac, până dispare?",
+   "topire, apoi vaporizare",
+   [
+    "solidificare, apoi condensare",
+    "condensare, apoi topire",
+    "doar solidificare"
+   ],
+   "Gheață → apă → vapori.",
+   "🔥"
+  ],
+  [
+   "De ce supa fierbinte lăsată fără capac scade în oală?",
+   "apa din ea se vaporizează",
+   [
+    "supa se solidifică de la căldura oalei",
+    "supa se condensează",
+    "oala o bea"
+   ],
+   "Apa se transformă în vapori.",
+   "🍲"
+  ],
+  [
+   "De ce pe sticla rece de suc scoasă din frigider apar picături vara?",
+   "vaporii din aerul cald se condensează pe ea",
+   [
+    "sucul iese prin sticlă",
+    "sticla se topește",
+    "frigiderul o udă pe dinafară cu apa lui, ca să o păstreze rece"
+   ],
+   "Aerul cald are vapori, sticla e rece.",
+   "🧃"
+  ],
+  [
+   "Unde se usucă mai repede o băltoacă: într-o zi caldă cu vânt sau într-o zi rece fără vânt?",
+   "în ziua caldă cu vânt",
+   [
+    "în ziua rece fără vânt",
+    "la fel",
+    "nu se usucă niciodată"
+   ],
+   "Căldura și vântul grăbesc evaporarea.",
+   "🌬️"
+  ],
+  [
+   "Ce transformare face ca țurțurii să se formeze la streașină?",
+   "solidificarea apei care picură",
+   [
+    "topirea apei care picură",
+    "condensarea zăpezii",
+    "fierberea apei"
+   ],
+   "Apa care picură îngheață.",
+   "🧊"
+  ],
+  [
+   "De ce țurțurii se formează doar iarna?",
+   "e destul de frig ca apa să înghețe",
+   [
+    "vara plouă mai mult decât iarna, cu picături mari",
+    "iarna apa fierbe",
+    "vara apa se condensează"
+   ],
+   "Solidificarea cere temperaturi sub 0 grade.",
+   "❄️"
+  ],
+  [
+   "O lumânare arde 2 ore pe zi. Câte ore arde în 5 zile?",
+   "10",
+   [
+    "7",
+    "3",
+    "12"
+   ],
+   "2 × 5 = 10.",
+   "🕯️"
+  ],
+  [
+   "Câte transformări au loc prin încălzire, dintre cele patru din lecție?",
+   "2",
+   [
+    "1",
+    "3",
+    "4"
+   ],
+   "Topirea și vaporizarea.",
+   "🔢"
+  ],
+  [
+   "Câte transformări au loc prin răcire, dintre cele patru din lecție?",
+   "2",
+   [
+    "1",
+    "3",
+    "4"
+   ],
+   "Solidificarea și condensarea.",
+   "🔢"
+  ],
+  [
+   "Ce s-ar întâmpla cu apa din congelator dacă se strică și se încălzește?",
+   "gheața s-ar topi",
+   [
+    "apa ar îngheța și mai tare",
+    "gheața s-ar condensa",
+    "gheața ar fierbe imediat"
+   ],
+   "Căldura topește gheața.",
+   "🧊"
+  ],
+  [
+   "De ce o pată de apă pe tablă dispare repede, dar una de ulei nu?",
+   "apa se evaporă mai ușor decât uleiul",
+   [
+    "uleiul se evaporă mult mai repede decât apa",
+    "tabla absoarbe apa",
+    "uleiul îngheață"
+   ],
+   "Lichidele se evaporă diferit.",
+   "🧽"
+  ],
+  [
+   "Ce transformare are loc când vaporii de apă devin norișori deasupra ceaiului fierbinte?",
+   "condensare",
+   [
+    "topire",
+    "solidificare",
+    "fierbere"
+   ],
+   "Vaporii fierbinți întâlnesc aerul mai rece.",
+   "🍵"
+  ],
+  [
+   "Ana are o tavă cu 12 cuburi de gheață. 5 s-au topit. Câte cuburi au rămas?",
+   "7",
+   [
+    "17",
+    "5",
+    "12"
+   ],
+   "12 - 5 = 7.",
+   "🧊"
+  ],
+  [
+   "O lumânare de 20 cm se micșorează cu 2 cm pe oră. Câți cm are după 3 ore?",
+   "14",
+   [
+    "18",
+    "6",
+    "17"
+   ],
+   "3 × 2 = 6; 20 - 6 = 14.",
+   "🕯️"
+  ],
+  [
+   "Apa dintr-un vas scade cu 1 cm în fiecare zi, prin evaporare. Câți cm scade într-o săptămână?",
+   "7",
+   [
+    "1",
+    "5",
+    "14"
+   ],
+   "7 zile × 1 cm = 7 cm.",
+   "📏"
+  ],
+  [
+   "Ce două transformări au loc în natură când zăpada se topește și apoi apa din băltoace dispare?",
+   "topire, apoi evaporare",
+   [
+    "solidificare, apoi condensare",
+    "condensare, apoi topire",
+    "fierbere, apoi topire"
+   ],
+   "Zăpada se topește, apa se evaporă.",
+   "🌸"
+  ],
+  [
+   "De ce sticla de suc scoasă din frigider iarna, într-o cameră rece, aproape nu se aburește?",
+   "aerul rece are puțini vapori",
+   [
+    "iarna nu există vapori deloc nicăieri",
+    "sticla e caldă",
+    "frigiderul e stricat"
+   ],
+   "Mai puțini vapori, mai puțină condensare.",
+   "🧃"
+  ],
+  [
+   "Ce s-ar întâmpla cu ciocolata uitată în mașină vara, la soare?",
+   "s-ar topi",
+   [
+    "s-ar întări mai tare decât înainte",
+    "s-ar condensa",
+    "ar îngheța"
+   ],
+   "Căldura din mașină o topește.",
+   "🚗"
+  ],
+  [
+   "Ce transformări are ceara când faci o lumânare acasă, cu un adult?",
+   "o topești, apoi se solidifică în formă",
+   [
+    "o condensezi, apoi o evaporăm",
+    "o fierbi până dispare",
+    "o pui la congelator ca s-o topești"
+   ],
+   "Topire la cald, solidificare la rece.",
+   "🕯️"
+  ],
+  [
+   "Ce schimbare ar face apa dintr-o farfurie să se evapore mai încet?",
+   "s-o pui la umbră, la rece",
+   [
+    "s-o pui la soare și la vânt",
+    "s-o întinzi pe o tavă mare",
+    "s-o încălzești pe aragaz"
+   ],
+   "Frigul și umbra încetinesc evaporarea.",
+   "🍽️"
+  ]
+ ]
+}

@@ -1,0 +1,1612 @@
+{
+ "id": "0-romana-despre-ce-este-vorba",
+ "titlu": "Despre ce este vorba? Adevărat sau fals",
+ "clasa": 0,
+ "materie": "romana",
+ "usor": [
+  [
+   "Ana mănâncă un măr. Despre ce este vorba?",
+   "despre Ana și un măr",
+   [
+    "despre o pisică pe gard",
+    "despre mare"
+   ],
+   "Ana mănâncă un măr.",
+   "🍎"
+  ],
+  [
+   "Pisica bea lapte. Despre cine este vorba?",
+   "despre pisică",
+   [
+    "despre câinele vecinului",
+    "despre vacă"
+   ],
+   "Pisica bea lapte.",
+   "🐱"
+  ],
+  [
+   "Tata spală mașina. Cine spală mașina?",
+   "tata",
+   [
+    "mama",
+    "bunica"
+   ],
+   "Tata spală mașina.",
+   "🚗"
+  ],
+  [
+   "Copiii fac un om de zăpadă. Ce fac copiii?",
+   "un om de zăpadă",
+   [
+    "o prăjitură cu mere",
+    "un desen"
+   ],
+   "Copiii fac un om de zăpadă.",
+   "⛄"
+  ],
+  [
+   "Ionuț udă floarea. Ce udă Ionuț?",
+   "floarea",
+   [
+    "mașina",
+    "pisica"
+   ],
+   "Ionuț udă floarea.",
+   "🌷"
+  ],
+  [
+   "Bunica tricotează un fular. Ce tricotează bunica?",
+   "un fular",
+   [
+    "o minge",
+    "o carte"
+   ],
+   "Bunica tricotează un fular.",
+   "🧣"
+  ],
+  [
+   "Câinele aleargă după minge. După ce aleargă?",
+   "după minge",
+   [
+    "după pisică",
+    "după mașină"
+   ],
+   "Câinele aleargă după minge.",
+   "⚽"
+  ],
+  [
+   "Maria citește o carte. Ce face Maria?",
+   "citește",
+   [
+    "cântă",
+    "doarme"
+   ],
+   "Maria citește o carte.",
+   "📖"
+  ],
+  [
+   "Rața înoată pe lac. Unde înoată rața?",
+   "pe lac",
+   [
+    "în pădure",
+    "în casă"
+   ],
+   "Rața înoată pe lac.",
+   "🦆"
+  ],
+  [
+   "Dan mănâncă o banană. Ce fruct mănâncă Dan?",
+   "o banană",
+   [
+    "un măr",
+    "o pară"
+   ],
+   "Dan mănâncă o banană.",
+   "🍌"
+  ],
+  [
+   "Mama face o plăcintă. Ce face mama?",
+   "o plăcintă",
+   [
+    "o supă",
+    "un ceai"
+   ],
+   "Mama face o plăcintă.",
+   "🥧"
+  ],
+  [
+   "Pasărea cântă în copac. Unde cântă pasărea?",
+   "în copac",
+   [
+    "în apă",
+    "sub pat"
+   ],
+   "Pasărea cântă în copac.",
+   "🐦"
+  ],
+  [
+   "Afară ninge. Ce vreme este?",
+   "ninge",
+   [
+    "e soare",
+    "plouă"
+   ],
+   "Afară ninge.",
+   "❄️"
+  ],
+  [
+   "Afară plouă. Ce luăm?",
+   "umbrela",
+   [
+    "ochelarii de soare",
+    "sania"
+   ],
+   "Când plouă, luăm umbrela.",
+   "☂️"
+  ],
+  [
+   "Elena are o rochie roșie. Ce culoare are rochia?",
+   "roșie",
+   [
+    "verde",
+    "albastră"
+   ],
+   "Rochia Elenei e roșie.",
+   "👗"
+  ],
+  [
+   "Radu are un cățel alb. Ce culoare are cățelul?",
+   "alb",
+   [
+    "negru",
+    "maro"
+   ],
+   "Cățelul lui Radu e alb.",
+   "🐶"
+  ],
+  [
+   "Bunicul plantează un pom. Ce plantează bunicul?",
+   "un pom",
+   [
+    "o floare",
+    "un morcov"
+   ],
+   "Bunicul plantează un pom.",
+   "🌳"
+  ],
+  [
+   "Iepurașul mănâncă un morcov. Ce mănâncă iepurașul?",
+   "un morcov",
+   [
+    "un pește",
+    "un os"
+   ],
+   "Iepurașul mănâncă un morcov.",
+   "🥕"
+  ],
+  [
+   "Ursul doarme iarna. Când doarme ursul?",
+   "iarna",
+   [
+    "vara",
+    "dimineața"
+   ],
+   "Ursul doarme iarna.",
+   "🐻"
+  ],
+  [
+   "Andrei se joacă cu trenulețul. Cu ce se joacă?",
+   "cu trenulețul",
+   [
+    "cu mingea roșie",
+    "cu păpușa"
+   ],
+   "Andrei se joacă cu trenulețul.",
+   "🚂"
+  ],
+  [
+   "Ioana desenează un soare. Ce desenează Ioana?",
+   "un soare",
+   [
+    "o lună",
+    "o casă"
+   ],
+   "Ioana desenează un soare.",
+   "☀️"
+  ],
+  [
+   "Peștele înoată în acvariu. Unde înoată peștele?",
+   "în acvariu",
+   [
+    "în copacul înalt",
+    "pe masă"
+   ],
+   "Peștele înoată în acvariu.",
+   "🐟"
+  ],
+  [
+   "Mihai merge la școală. Unde merge Mihai?",
+   "la școală",
+   [
+    "la mare, cu tata",
+    "la munte"
+   ],
+   "Mihai merge la școală.",
+   "🏫"
+  ],
+  [
+   "Ce imagine se potrivește? Băiatul merge cu bicicleta.",
+   "bicicleta",
+   [
+    "barca",
+    "avionul"
+   ],
+   "Băiatul merge cu bicicleta.",
+   "🚲"
+  ],
+  [
+   "Ce imagine se potrivește? Fetița se dă pe tobogan.",
+   "toboganul",
+   [
+    "sania",
+    "bicicleta"
+   ],
+   "Fetița se dă pe tobogan.",
+   "🛝"
+  ],
+  [
+   "Ce imagine se potrivește? Copiii se joacă în nisip.",
+   "nisipul",
+   [
+    "zăpada",
+    "apa"
+   ],
+   "Copiii se joacă în nisip.",
+   "🏖️"
+  ],
+  [
+   "Ce imagine se potrivește? Bunica face pâine.",
+   "pâinea",
+   [
+    "tortul",
+    "supa"
+   ],
+   "Bunica face pâine.",
+   "🍞"
+  ],
+  [
+   "Ce imagine se potrivește? Pisica doarme pe pernă.",
+   "perna",
+   [
+    "masa",
+    "copacul"
+   ],
+   "Pisica doarme pe pernă.",
+   "🐱"
+  ],
+  [
+   "Ana mănâncă un măr. Ana mănâncă o pară.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Ana mănâncă un măr.",
+   "🍎"
+  ],
+  [
+   "Pisica bea lapte. Pisica bea.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Pisica bea lapte.",
+   "🥛"
+  ],
+  [
+   "Tata spală mașina. Mașina e spălată de tata.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Tata spală mașina.",
+   "🚗"
+  ],
+  [
+   "Rața înoată pe lac. Rața zboară.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Rața înoată pe lac.",
+   "🦆"
+  ],
+  [
+   "Afară ninge. Afară e cald și soare.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Afară ninge.",
+   "❄️"
+  ],
+  [
+   "Câinele aleargă după minge. Câinele doarme.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Câinele aleargă.",
+   "🐕"
+  ],
+  [
+   "Mama face o plăcintă. Mama gătește.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Face o plăcintă: gătește.",
+   "🥧"
+  ],
+  [
+   "Bunicul plantează un pom. Bunicul plantează.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Bunicul plantează un pom.",
+   "🌳"
+  ],
+  [
+   "Radu are un cățel alb. Cățelul e negru.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Cățelul e alb.",
+   "🐶"
+  ],
+  [
+   "Pasărea cântă în copac. Pasărea e în copac.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Cântă în copac.",
+   "🐦"
+  ],
+  [
+   "Lia culege flori. Ce culege Lia?",
+   "flori",
+   [
+    "mere",
+    "ciuperci"
+   ],
+   "Lia culege flori.",
+   "💐"
+  ],
+  [
+   "Vrabia ciugulește semințe. Ce ciugulește vrabia?",
+   "semințe",
+   [
+    "brânză",
+    "morcovi"
+   ],
+   "Vrabia ciugulește semințe.",
+   "🐦"
+  ],
+  [
+   "Fluturele stă pe floare. Unde stă fluturele?",
+   "pe floare",
+   [
+    "pe masă",
+    "în apă"
+   ],
+   "Fluturele stă pe floare.",
+   "🦋"
+  ],
+  [
+   "Sora mea cântă la pian. La ce cântă sora?",
+   "la pian",
+   [
+    "la tobă",
+    "la chitară"
+   ],
+   "Sora cântă la pian.",
+   "🎹"
+  ],
+  [
+   "George bea apă. Ce bea George?",
+   "apă",
+   [
+    "lapte",
+    "suc"
+   ],
+   "George bea apă.",
+   "💧"
+  ],
+  [
+   "Vaca paște iarbă. Ce mănâncă vaca?",
+   "iarbă",
+   [
+    "morcovi",
+    "pește"
+   ],
+   "Vaca paște iarbă.",
+   "🐄"
+  ],
+  [
+   "Copiii cântă la serbare. Ce fac copiii?",
+   "cântă",
+   [
+    "dorm",
+    "mănâncă"
+   ],
+   "Copiii cântă.",
+   "🎤"
+  ],
+  [
+   "Mara se uită la stele. La ce se uită Mara?",
+   "la stele",
+   [
+    "la flori",
+    "la pești"
+   ],
+   "Mara se uită la stele.",
+   "⭐"
+  ],
+  [
+   "Bebelușul doarme. Ce face bebelușul?",
+   "doarme",
+   [
+    "plânge",
+    "mănâncă"
+   ],
+   "Bebelușul doarme.",
+   "👶"
+  ],
+  [
+   "Vulpea are coada roșcată. Ce are vulpea roșcat?",
+   "coada",
+   [
+    "nasul",
+    "ochii"
+   ],
+   "Vulpea are coada roșcată.",
+   "🦊"
+  ],
+  [
+   "Florin aprinde lumina. Ce aprinde Florin?",
+   "lumina",
+   [
+    "focul",
+    "lumânarea"
+   ],
+   "Florin aprinde lumina.",
+   "💡"
+  ],
+  [
+   "Bunica are trei găini. Câte găini are bunica?",
+   "trei",
+   [
+    "două",
+    "patru"
+   ],
+   "Bunica are trei găini.",
+   "🐔🐔🐔"
+  ],
+  [
+   "Matei are două mingi. Câte mingi are Matei?",
+   "două",
+   [
+    "una",
+    "trei"
+   ],
+   "Matei are două mingi.",
+   "⚽⚽"
+  ],
+  [
+   "Ana are cinci creioane. Câte creioane are Ana?",
+   "cinci",
+   [
+    "patru",
+    "șase"
+   ],
+   "Ana are cinci creioane.",
+   "✏️"
+  ],
+  [
+   "Melcul merge încet. Cum merge melcul?",
+   "încet",
+   [
+    "repede",
+    "sărind"
+   ],
+   "Melcul merge încet.",
+   "🐌"
+  ],
+  [
+   "Iepurele aleargă repede. Cum aleargă iepurele?",
+   "repede",
+   [
+    "încet",
+    "târâș"
+   ],
+   "Iepurele aleargă repede.",
+   "🐇"
+  ]
+ ],
+ "normal": [
+  [
+   "Maria are un cățel, Lăbuș. Lăbuș o așteaptă la poartă. Despre ce e vorba?",
+   "despre Maria și cățelul ei",
+   [
+    "despre o pisică pe gard",
+    "despre o excursie la munte"
+   ],
+   "Povestea e despre Maria și Lăbuș.",
+   "🐶"
+  ],
+  [
+   "Ionuț plantează o floare și o udă zilnic. Despre ce e vorba?",
+   "despre o floare",
+   [
+    "despre un câine",
+    "despre mare"
+   ],
+   "Ionuț are grijă de o floare.",
+   "🌷"
+  ],
+  [
+   "Bunica face clătite pentru nepoți. Despre ce e vorba?",
+   "despre clătite",
+   [
+    "despre o mașină",
+    "despre școală"
+   ],
+   "Bunica face clătite.",
+   "🥞"
+  ],
+  [
+   "Copiii construiesc un castel de nisip la mare. Unde sunt?",
+   "la mare",
+   [
+    "la munte",
+    "la școală"
+   ],
+   "Castelul de nisip e la mare.",
+   "🏖️"
+  ],
+  [
+   "Ana își caută pisica. O găsește sub pat. Unde era pisica?",
+   "sub pat",
+   [
+    "pe masă",
+    "în grădină"
+   ],
+   "Ana o găsește sub pat.",
+   "🐱"
+  ],
+  [
+   "Radu a pierdut mingea. Sora lui o găsește. Cine găsește mingea?",
+   "sora lui Radu",
+   [
+    "Radu",
+    "mama"
+   ],
+   "Sora lui o găsește.",
+   "⚽"
+  ],
+  [
+   "Tata aduce un brad. Copiii îl împodobesc. Ce fac copiii?",
+   "împodobesc bradul",
+   [
+    "taie bradul",
+    "udă bradul"
+   ],
+   "Copiii împodobesc bradul.",
+   "🎄"
+  ],
+  [
+   "Ioana merge la bunici, la țară. Unde merge Ioana?",
+   "la bunici",
+   [
+    "la mare",
+    "la școală"
+   ],
+   "Ioana merge la bunici.",
+   "🏡"
+  ],
+  [
+   "Mihai și Dan joacă fotbal în curte. Cu ce se joacă?",
+   "cu mingea",
+   [
+    "cu păpușa",
+    "cu trenul"
+   ],
+   "Fotbalul se joacă cu mingea.",
+   "⚽"
+  ],
+  [
+   "Toamna, frunzele cad din copaci. Când cad frunzele?",
+   "toamna",
+   [
+    "vara",
+    "primăvara"
+   ],
+   "Toamna cad frunzele.",
+   "🍂"
+  ],
+  [
+   "Primăvara, ghioceii ies din zăpadă. Ce flori ies?",
+   "ghioceii",
+   [
+    "trandafirii",
+    "lalelele roșii"
+   ],
+   "Ghioceii ies primăvara.",
+   "🌱"
+  ],
+  [
+   "Elena își face ghiozdanul seara. Când își face ghiozdanul?",
+   "seara",
+   [
+    "dimineața",
+    "la prânz"
+   ],
+   "Elena își face ghiozdanul seara.",
+   "🎒"
+  ],
+  [
+   "Pisica Mițu prinde un șoricel. Pe cine prinde Mițu?",
+   "un șoricel",
+   [
+    "o pasăre",
+    "un pește"
+   ],
+   "Mițu prinde un șoricel.",
+   "🐭"
+  ],
+  [
+   "Ce imagine se potrivește? Ploaia udă florile din grădină.",
+   "ploaia pe flori",
+   [
+    "zăpada pe brad",
+    "soarele pe nisip"
+   ],
+   "Ploaia udă florile.",
+   "🌧️"
+  ],
+  [
+   "Ce imagine se potrivește? Copiii se dau cu sania pe deal.",
+   "sania pe deal",
+   [
+    "barca pe lac",
+    "bicicleta pe drum"
+   ],
+   "Sania pe deal, iarna.",
+   "🛷"
+  ],
+  [
+   "Ce imagine se potrivește? Bunicul culege mere din pom.",
+   "coș cu mere",
+   [
+    "coș cu ouă",
+    "coș cu pâine"
+   ],
+   "Bunicul culege mere.",
+   "🍎"
+  ],
+  [
+   "Ce imagine se potrivește? Mama citește o poveste seara.",
+   "o carte",
+   [
+    "un ceas",
+    "o minge"
+   ],
+   "Mama citește din carte.",
+   "📖"
+  ],
+  [
+   "Ce imagine se potrivește? Fetița udă florile.",
+   "o stropitoare",
+   [
+    "o umbrelă",
+    "o lopată"
+   ],
+   "Udăm florile cu stropitoarea.",
+   "🚿"
+  ],
+  [
+   "Maria are un cățel, Lăbuș. Cățelul se numește Lăbuș.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Așa îl cheamă.",
+   "🐶"
+  ],
+  [
+   "Lăbuș o așteaptă pe Maria la poartă. Lăbuș o așteaptă la școală.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "O așteaptă la poartă.",
+   "🚪"
+  ],
+  [
+   "Ionuț plantează o floare. Ionuț plantează un copac.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Ionuț plantează o floare.",
+   "🌷"
+  ],
+  [
+   "Ana găsește pisica sub pat. Pisica era sub pat.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Ana o găsește sub pat.",
+   "🐱"
+  ],
+  [
+   "Copiii fac un castel de nisip la mare. Copiii sunt la munte.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Sunt la mare.",
+   "🏖️"
+  ],
+  [
+   "Toamna, frunzele cad. Frunzele cad toamna.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Așa se spune în text.",
+   "🍂"
+  ],
+  [
+   "Tata aduce un brad. Copiii împodobesc bradul. Tata aduce bradul.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Tata aduce bradul.",
+   "🎄"
+  ],
+  [
+   "Radu a pierdut mingea. Radu a găsit-o singur.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Sora lui o găsește.",
+   "⚽"
+  ],
+  [
+   "Elena își face ghiozdanul seara. Elena își face ghiozdanul dimineața.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Îl face seara.",
+   "🎒"
+  ],
+  [
+   "Mihai și Dan joacă fotbal. Doi copii joacă fotbal.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Mihai și Dan: doi copii.",
+   "⚽"
+  ],
+  [
+   "Ana și Ioana desenează flori. Câte fetițe desenează?",
+   "două",
+   [
+    "una",
+    "trei"
+   ],
+   "Ana și Ioana: două.",
+   "🖍️"
+  ],
+  [
+   "Mama, tata și Radu merg la mare. Câți merg la mare?",
+   "trei",
+   [
+    "doi",
+    "patru"
+   ],
+   "Mama, tata și Radu: trei.",
+   "🏖️"
+  ],
+  [
+   "Pe gard stau două vrăbii și o cioară. Câte păsări sunt?",
+   "trei",
+   [
+    "două",
+    "patru"
+   ],
+   "Două vrăbii și o cioară: trei.",
+   "🐦"
+  ],
+  [
+   "Puiul de rață se pierde. Mama rață îl găsește. Cum se termină?",
+   "puiul e găsit",
+   [
+    "puiul plânge mereu",
+    "rața pleacă"
+   ],
+   "Mama rață își găsește puiul.",
+   "🦆"
+  ],
+  [
+   "Lia scapă înghețata pe jos. Mama îi cumpără alta. Cum se termină?",
+   "Lia are altă înghețată",
+   [
+    "Lia plânge mereu",
+    "mama se supără"
+   ],
+   "Mama îi cumpără alta.",
+   "🍦"
+  ],
+  [
+   "Victor își ajută bunicul la grădină. Ce fel de băiat e Victor?",
+   "harnic",
+   [
+    "leneș",
+    "rău"
+   ],
+   "Ajută: e harnic.",
+   "🌱"
+  ],
+  [
+   "Cățelul aduce ziarul la tata. Ce aduce cățelul?",
+   "ziarul",
+   [
+    "papucii",
+    "mingea"
+   ],
+   "Cățelul aduce ziarul.",
+   "📰"
+  ],
+  [
+   "Pisica s-a urcat în copac și nu mai poate coborî. Unde e pisica?",
+   "în copac",
+   [
+    "pe acoperiș",
+    "în casă"
+   ],
+   "S-a urcat în copac.",
+   "🌳"
+  ],
+  [
+   "Bogdan își pune geaca, fularul și căciula. Ce anotimp e?",
+   "iarna",
+   [
+    "vara",
+    "primăvara"
+   ],
+   "Fular și căciulă purtăm iarna.",
+   "🧣"
+  ],
+  [
+   "Ana poartă costum de baie și ochelari de soare. Unde e Ana?",
+   "la mare",
+   [
+    "la patinoar",
+    "la bibliotecă"
+   ],
+   "Costumul de baie e pentru mare.",
+   "🩱"
+  ],
+  [
+   "Dan suflă în lumânări și toți îi cântă. Ce sărbătorește?",
+   "ziua lui",
+   [
+    "Crăciunul",
+    "Paștele"
+   ],
+   "Lumânări pe tort: ziua lui.",
+   "🎂"
+  ],
+  [
+   "Ioana pune semințe în căsuța păsărelelor. De ce?",
+   "să mănânce păsările",
+   [
+    "să le planteze",
+    "să le arunce"
+   ],
+   "Semințele sunt hrană pentru păsări.",
+   "🐦"
+  ],
+  [
+   "Matei are febră și stă în pat. Cum se simte Matei?",
+   "bolnav",
+   [
+    "foarte vesel",
+    "obosit de joacă"
+   ],
+   "Cu febră, Matei e bolnav.",
+   "🤒"
+  ],
+  [
+   "Mara râde și sare de bucurie. Cum se simte Mara?",
+   "bucuroasă",
+   [
+    "tristă",
+    "supărată"
+   ],
+   "Râde și sare: e bucuroasă.",
+   "😄"
+  ],
+  [
+   "Ce titlu se potrivește? Copiii fac un om de zăpadă.",
+   "Omul de zăpadă",
+   [
+    "Ziua la mare",
+    "Pisica mea"
+   ],
+   "E vorba despre omul de zăpadă.",
+   "⛄"
+  ],
+  [
+   "Ce titlu se potrivește? Bunica face plăcinte cu mere.",
+   "Plăcinta bunicii",
+   [
+    "Mingea pierdută în iarbă",
+    "La școală"
+   ],
+   "E vorba despre plăcinta bunicii.",
+   "🥧"
+  ],
+  [
+   "Ce titlu se potrivește? Lăbuș aleargă după minge.",
+   "Cățelul Lăbuș",
+   [
+    "Floarea",
+    "Ploaia"
+   ],
+   "E vorba despre cățelul Lăbuș.",
+   "🐶"
+  ],
+  [
+   "Ce titlu se potrivește? Copiii se joacă pe plajă.",
+   "O zi la mare",
+   [
+    "Iarna",
+    "La doctor"
+   ],
+   "Plaja e la mare.",
+   "🏖️"
+  ],
+  [
+   "Ce titlu se potrivește? Ursul doarme în bârlog toată iarna.",
+   "Somnul ursului",
+   [
+    "Vulpea șireată",
+    "Ziua mea"
+   ],
+   "E vorba despre somnul ursului.",
+   "🐻"
+  ],
+  [
+   "Ce lucru e cel mai important în: Ana își serbează ziua?",
+   "ziua Anei",
+   [
+    "culoarea rochiei",
+    "vremea"
+   ],
+   "Povestea e despre ziua Anei.",
+   "🎉"
+  ],
+  [
+   "Florin cade de pe bicicletă. Tata îl ajută să se ridice. Cine îl ajută?",
+   "tata",
+   [
+    "mama",
+    "fratele"
+   ],
+   "Tata îl ajută.",
+   "🚲"
+  ],
+  [
+   "Bunica îi dă lui Andrei o carte. Andrei spune mulțumesc. Ce primește?",
+   "o carte",
+   [
+    "o minge",
+    "un măr"
+   ],
+   "Bunica îi dă o carte.",
+   "📕"
+  ],
+  [
+   "Pe masă sunt trei mere. Dan mănâncă unul. Ce face Dan?",
+   "mănâncă un măr",
+   [
+    "mănâncă trei mere",
+    "aruncă un măr"
+   ],
+   "Dan mănâncă unul.",
+   "🍎"
+  ],
+  [
+   "Ce face vântul? Vântul bate și frunzele zboară prin aer.",
+   "suflă frunzele",
+   [
+    "udă florile",
+    "topește zăpada"
+   ],
+   "Vântul face frunzele să zboare.",
+   "🍃"
+  ],
+  [
+   "Bunicul hrănește găinile cu grăunțe. Pe cine hrănește?",
+   "găinile",
+   [
+    "rațele",
+    "porumbeii"
+   ],
+   "Bunicul hrănește găinile.",
+   "🐔"
+  ],
+  [
+   "Ana își spală căței de pluș în cadă. Ce spală Ana?",
+   "jucăriile",
+   [
+    "vasele",
+    "mașina"
+   ],
+   "Cățeii de pluș sunt jucării.",
+   "🧸"
+  ],
+  [
+   "Luni, Mara are sport. Ce zi are Mara sport?",
+   "luni",
+   [
+    "marți",
+    "vineri"
+   ],
+   "Mara are sport luni.",
+   "🏅"
+  ]
+ ],
+ "greu": [
+  [
+   "Maria își ia umbrela când iese. Cum e vremea, probabil?",
+   "plouă",
+   [
+    "e soare",
+    "e cald și senin"
+   ],
+   "Umbrela o luăm când plouă.",
+   "☂️"
+  ],
+  [
+   "Radu își pune pijamaua și se spală pe dinți. Ce urmează?",
+   "se culcă",
+   [
+    "merge la școală",
+    "mănâncă prânzul"
+   ],
+   "Pijamaua o punem înainte de somn.",
+   "🛏️"
+  ],
+  [
+   "Ana caută peste tot și nu-și găsește caietul. Cum se simte?",
+   "îngrijorată",
+   [
+    "foarte veselă",
+    "adormită"
+   ],
+   "Când pierdem ceva, ne îngrijorăm.",
+   "📓"
+  ],
+  [
+   "Ionuț a uitat să ude floarea o săptămână. Cum e floarea acum?",
+   "ofilită",
+   [
+    "înflorită",
+    "mai mare"
+   ],
+   "Fără apă, floarea se ofilește.",
+   "🥀"
+  ],
+  [
+   "Pisica a răsturnat cana cu lapte. Ce e pe jos?",
+   "lapte",
+   [
+    "apă",
+    "suc"
+   ],
+   "Cana era cu lapte.",
+   "🥛"
+  ],
+  [
+   "Afară e zăpadă mare. Copiii scot săniile. Ce anotimp e?",
+   "iarna",
+   [
+    "vara",
+    "toamna"
+   ],
+   "Zăpada și săniile sunt iarna.",
+   "🛷"
+  ],
+  [
+   "Tata și Dan pun undița în apă. Ce vor să prindă?",
+   "pești",
+   [
+    "fluturi",
+    "mere"
+   ],
+   "Cu undița prindem pești.",
+   "🎣"
+  ],
+  [
+   "Bunica pune ouăle în coș. De unde le-a luat?",
+   "de la găini",
+   [
+    "din pom",
+    "din lac"
+   ],
+   "Ouăle le fac găinile.",
+   "🥚"
+  ],
+  [
+   "Mihai își pune casca și pleacă pe bicicletă. De ce poartă cască?",
+   "să-și apere capul",
+   [
+    "să fie cald",
+    "să vadă mai bine"
+   ],
+   "Casca ne apără capul.",
+   "🚴"
+  ],
+  [
+   "Lăbuș stă la poartă și dă din coadă. Vine Maria. Cum e Lăbuș?",
+   "bucuros",
+   [
+    "supărat",
+    "adormit"
+   ],
+   "Coada care se mișcă arată bucurie.",
+   "🐶"
+  ],
+  [
+   "Ana spune: „Pisica mea e neagră, cu o pată albă.” Ce e alb la pisică?",
+   "o pată",
+   [
+    "toată blana",
+    "coada toată"
+   ],
+   "Pisica e neagră, cu o pată albă.",
+   "🐈‍⬛"
+  ],
+  [
+   "Dan are un măr. Îi dă jumătate surorii. Ce fel de băiat e?",
+   "darnic",
+   [
+    "lacom",
+    "leneș"
+   ],
+   "Împarte cu sora: e darnic.",
+   "🍎"
+  ],
+  [
+   "Ioana citește, apoi desenează, apoi doarme. Ce face la sfârșit?",
+   "doarme",
+   [
+    "citește",
+    "desenează"
+   ],
+   "La sfârșit, doarme.",
+   "😴"
+  ],
+  [
+   "Ioana citește, apoi desenează, apoi doarme. Ce face întâi?",
+   "citește",
+   [
+    "desenează",
+    "doarme"
+   ],
+   "Întâi citește.",
+   "📖"
+  ],
+  [
+   "Elena udă florile, apoi hrănește pisica. Ce face după ce udă florile?",
+   "hrănește pisica",
+   [
+    "se culcă",
+    "citește"
+   ],
+   "Apoi hrănește pisica.",
+   "🐱"
+  ],
+  [
+   "Copiii stau la umbră, beau apă și își fac vânt. Cum e afară?",
+   "foarte cald",
+   [
+    "foarte frig",
+    "ninge"
+   ],
+   "Umbra și apa ne ajută când e cald.",
+   "☀️"
+  ],
+  [
+   "Bunicul își pune ochelarii și deschide ziarul. Ce va face?",
+   "va citi",
+   [
+    "va dormi",
+    "va alerga"
+   ],
+   "Cu ochelari și ziar: citește.",
+   "📰"
+  ],
+  [
+   "Matei se uită la ceas și fuge spre școală. De ce se grăbește?",
+   "a întârziat",
+   [
+    "a câștigat",
+    "e duminică"
+   ],
+   "Fuge pentru că e târziu.",
+   "⏰"
+  ],
+  [
+   "Despre ce e vorba? Cățelul a stricat pantoful tatei.",
+   "despre o năzbâtie",
+   [
+    "despre o excursie",
+    "despre o serbare"
+   ],
+   "Cățelul a făcut o năzbâtie.",
+   "👞"
+  ],
+  [
+   "Despre ce e vorba? Ana o ajută pe bunica să care sacoșele.",
+   "despre ajutor",
+   [
+    "despre o ceartă",
+    "despre o joacă"
+   ],
+   "Ana o ajută pe bunica.",
+   "🛍️"
+  ],
+  [
+   "Despre ce e vorba? Radu și Mihai împart sandvișul.",
+   "despre prietenie",
+   [
+    "despre o ceartă",
+    "despre ploaie"
+   ],
+   "Prietenii împart.",
+   "🥪"
+  ],
+  [
+   "Despre ce e vorba? Toată familia face curat în casă.",
+   "despre curățenie",
+   [
+    "despre o călătorie",
+    "despre o boală"
+   ],
+   "Toți fac curat.",
+   "🧹"
+  ],
+  [
+   "Ce titlu se potrivește? Ana și Lia se ceartă, apoi se împacă.",
+   "Prietenele",
+   [
+    "Iarna",
+    "La mare"
+   ],
+   "E vorba despre două prietene.",
+   "👭"
+  ],
+  [
+   "Ce titlu se potrivește? Puiul de pasăre învață să zboare.",
+   "Primul zbor",
+   [
+    "Peștișorul",
+    "Grădina"
+   ],
+   "Puiul zboară prima dată.",
+   "🐣"
+  ],
+  [
+   "Ce titlu se potrivește? Copiii plantează pomi în parc.",
+   "Pomii noștri",
+   [
+    "Ziua mea",
+    "Omul de zăpadă"
+   ],
+   "Copiii plantează pomi.",
+   "🌳"
+  ],
+  [
+   "Maria își ia umbrela. Probabil plouă.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Umbrela o luăm când plouă.",
+   "☂️"
+  ],
+  [
+   "Copiii scot săniile. Probabil e vară.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Săniile sunt pentru iarnă.",
+   "🛷"
+  ],
+  [
+   "Floarea neudată se ofilește.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Fără apă, floarea se ofilește.",
+   "🥀"
+  ],
+  [
+   "Dan îi dă jumătate din măr surorii. Dan e lacom.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Dan e darnic, împarte.",
+   "🍎"
+  ],
+  [
+   "Ioana citește, apoi desenează. Ioana desenează întâi.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Întâi citește.",
+   "📖"
+  ],
+  [
+   "Lăbuș dă din coadă când vine Maria. Lăbuș e bucuros.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Coada care se mișcă arată bucurie.",
+   "🐶"
+  ],
+  [
+   "Matei fuge spre școală pentru că a întârziat. Matei se grăbește.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Fuge: se grăbește.",
+   "🏃"
+  ],
+  [
+   "Bunicul deschide ziarul. Bunicul va găti.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Cu ziarul, bunicul citește.",
+   "📰"
+  ],
+  [
+   "Pisica a răsturnat cana cu lapte. Pe jos e apă.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Pe jos e lapte.",
+   "🥛"
+  ],
+  [
+   "Ana o ajută pe bunica. E o poveste despre ajutor.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Ana ajută: despre ajutor.",
+   "🛍️"
+  ],
+  [
+   "Lia are trei baloane. Unul zboară. Câte îi rămân?",
+   "două",
+   [
+    "trei",
+    "unu"
+   ],
+   "Trei, zboară unul: rămân două.",
+   "🎈"
+  ],
+  [
+   "Radu are două mașinuțe. Primește încă una. Câte are acum?",
+   "trei",
+   [
+    "două",
+    "patru"
+   ],
+   "Două și încă una: trei.",
+   "🚗"
+  ],
+  [
+   "Pe lac sunt patru rațe. Vine încă una. Câte sunt acum?",
+   "cinci",
+   [
+    "patru",
+    "trei"
+   ],
+   "Patru și una: cinci.",
+   "🦆"
+  ],
+  [
+   "Ce NU s-a întâmplat? Ana s-a trezit, s-a spălat și a mâncat.",
+   "Ana a dormit la prânz",
+   [
+    "Ana s-a trezit",
+    "Ana a mâncat"
+   ],
+   "Nu s-a spus nimic despre prânz.",
+   "🌅"
+  ],
+  [
+   "Ce NU s-a întâmplat? Dan a mers la parc și s-a dat în leagăn.",
+   "Dan a mers la mare",
+   [
+    "Dan a mers la parc",
+    "Dan s-a dat în leagăn"
+   ],
+   "Dan a fost în parc, nu la mare.",
+   "🛝"
+  ],
+  [
+   "Ce NU s-a întâmplat? Bunica a copt pâine și a făcut supă.",
+   "bunica a făcut tort",
+   [
+    "bunica a copt pâine",
+    "bunica a făcut supă"
+   ],
+   "Nu s-a vorbit despre tort.",
+   "🍞"
+  ],
+  [
+   "Ce nu știm din: Mara are o pisică albă?",
+   "numele pisicii",
+   [
+    "culoarea pisicii",
+    "cine are pisica"
+   ],
+   "Nu ni s-a spus cum o cheamă.",
+   "🐱"
+  ],
+  [
+   "Ce nu știm din: Tata merge la serviciu cu mașina?",
+   "culoarea mașinii",
+   [
+    "unde merge tata",
+    "cu ce merge"
+   ],
+   "Culoarea nu s-a spus.",
+   "🚗"
+  ],
+  [
+   "Ce imagine se potrivește? Ploua, dar acum a ieșit soarele.",
+   "curcubeul",
+   [
+    "zăpada",
+    "luna"
+   ],
+   "După ploaie, cu soare, apare curcubeul.",
+   "🌈"
+  ],
+  [
+   "Ce imagine se potrivește? Ana e la doctor, că o doare gâtul.",
+   "doctorul",
+   [
+    "marea",
+    "patinoarul"
+   ],
+   "Ana e la doctor.",
+   "🩺"
+  ],
+  [
+   "Ce imagine se potrivește? Florin a prins un pește mare.",
+   "undița",
+   [
+    "sania",
+    "mingea"
+   ],
+   "Peștele se prinde cu undița.",
+   "🎣"
+  ],
+  [
+   "Ce imagine se potrivește? Bebelușul doarme în pătuț.",
+   "pătuțul",
+   [
+    "bicicleta",
+    "toboganul"
+   ],
+   "Bebelușul doarme în pătuț.",
+   "👶"
+  ],
+  [
+   "Ce simte Ioana? Primește o păpușă de ziua ei.",
+   "bucurie",
+   [
+    "frică",
+    "supărare"
+   ],
+   "Un cadou aduce bucurie.",
+   "🎁"
+  ],
+  [
+   "Ce simte Mihai? Și-a pierdut cățelul în parc.",
+   "tristețe",
+   [
+    "bucurie",
+    "mirare veselă"
+   ],
+   "Când pierdem ceva drag, suntem triști.",
+   "🐶"
+  ],
+  [
+   "Ce simte Dan? Aude un tunet puternic noaptea.",
+   "teamă",
+   [
+    "bucurie",
+    "foame"
+   ],
+   "Tunetul ne poate speria.",
+   "⛈️"
+  ],
+  [
+   "Ce simte Mara? Și-a găsit cățelul pierdut.",
+   "bucurie",
+   [
+    "tristețe",
+    "frică"
+   ],
+   "L-a găsit: e bucuroasă.",
+   "🐕"
+  ],
+  [
+   "Ce va face Ana? Își pune costumul de baie la piscină.",
+   "va înota",
+   [
+    "va patina",
+    "va dormi"
+   ],
+   "Costumul de baie e pentru înot.",
+   "🏊"
+  ],
+  [
+   "Ce va face Radu? Își ia ghiozdanul în spate dimineața.",
+   "va merge la școală",
+   [
+    "va dormi",
+    "va înota"
+   ],
+   "Cu ghiozdanul mergem la școală.",
+   "🎒"
+  ],
+  [
+   "Ce va face mama? Pune făină, ouă și lapte în castron.",
+   "o prăjitură",
+   [
+    "o salată",
+    "o supă de pește"
+   ],
+   "Făina, ouăle și laptele fac aluat.",
+   "🥣"
+  ]
+ ]
+}

@@ -1,0 +1,1805 @@
+{
+ "id": "3-arte-nuante-tonuri-griuri",
+ "titlu": "Nuanțe și tonuri; griuri colorate și neutre",
+ "clasa": 3,
+ "materie": "arte",
+ "usor": [
+  [
+   "Verde cu puțin galben dă…",
+   "verde gălbui",
+   [
+    "violet",
+    "gri",
+    "verde albăstrui"
+   ],
+   "Este o nuanță de verde.",
+   "🍃"
+  ],
+  [
+   "Verde cu puțin albastru dă…",
+   "verde albăstrui",
+   [
+    "verde gălbui",
+    "portocaliu",
+    "roz"
+   ],
+   "Este o nuanță de verde, ca bradul.",
+   "🌲"
+  ],
+  [
+   "Ce adăugăm ca să obținem un ton deschis?",
+   "alb",
+   [
+    "negru",
+    "maro",
+    "gri închis"
+   ],
+   "Albul deschide culoarea.",
+   "⚪"
+  ],
+  [
+   "Ce adăugăm ca să obținem un ton închis?",
+   "negru",
+   [
+    "alb",
+    "galben",
+    "bleu"
+   ],
+   "Negrul închide culoarea.",
+   "⚫"
+  ],
+  [
+   "Rozul este un ton deschis de…",
+   "roșu",
+   [
+    "verde",
+    "albastru",
+    "galben"
+   ],
+   "Roșu + alb = roz.",
+   "🌸"
+  ],
+  [
+   "Bleu este un ton deschis de…",
+   "albastru",
+   [
+    "roșu",
+    "verde",
+    "galben"
+   ],
+   "Albastru + mult alb = bleu.",
+   "🩵"
+  ],
+  [
+   "Bleumarin este un ton închis de…",
+   "albastru",
+   [
+    "roșu",
+    "galben",
+    "portocaliu"
+   ],
+   "Albastru + puțin negru = bleumarin.",
+   "🔵"
+  ],
+  [
+   "Din ce obținem griul neutru?",
+   "alb și negru",
+   [
+    "roșu și galben",
+    "albastru și alb",
+    "verde și galben"
+   ],
+   "Alb + negru = gri neutru.",
+   "⚪"
+  ],
+  [
+   "Ce culoare iese din alb și negru?",
+   "gri",
+   [
+    "roz",
+    "bleu",
+    "maro-roșcat"
+   ],
+   "Griul neutru.",
+   "🩶"
+  ],
+  [
+   "Ce ne spune tonul unei culori?",
+   "cât e de deschisă sau închisă",
+   [
+    "ce miros are",
+    "cât costă tubul de vopsea la magazin",
+    "cât e de grea"
+   ],
+   "Tonul = deschis sau închis.",
+   "🎨"
+  ],
+  [
+   "Ce este o nuanță?",
+   "o culoare puțin schimbată",
+   [
+    "o culoare neutră",
+    "un creion",
+    "o pensulă"
+   ],
+   "Culoarea de bază + puțin din alta.",
+   "🎨"
+  ],
+  [
+   "Cum punem negrul în amestec?",
+   "foarte puțin",
+   [
+    "cât mai mult",
+    "jumătate din borcan",
+    "deloc niciodată"
+   ],
+   "Negrul e foarte puternic.",
+   "⚫"
+  ],
+  [
+   "Cu ce luăm puțin negru?",
+   "cu vârful pensulei",
+   [
+    "cu toată pensula",
+    "cu lingura",
+    "cu mâna"
+   ],
+   "Puțin, cu vârful pensulei.",
+   "🖌️"
+  ],
+  [
+   "Pe care îl putem pune mai mult: albul sau negrul?",
+   "albul",
+   [
+    "negrul",
+    "la fel de mult",
+    "niciunul"
+   ],
+   "Albul e mai blând.",
+   "⚪"
+  ],
+  [
+   "Gri cu mai mult alb este un gri…",
+   "deschis",
+   [
+    "închis",
+    "albastru",
+    "roșu"
+   ],
+   "Mai mult alb = mai deschis.",
+   "🩶"
+  ],
+  [
+   "Gri cu mai mult negru este un gri…",
+   "închis",
+   [
+    "deschis",
+    "galben",
+    "verde"
+   ],
+   "Mai mult negru = mai închis.",
+   "🩶"
+  ],
+  [
+   "Ce are în el un gri colorat?",
+   "o umbră de culoare",
+   [
+    "doar alb",
+    "doar negru",
+    "doar alb și apă curată"
+   ],
+   "Ex.: gri albăstrui, gri verzui.",
+   "🩶"
+  ],
+  [
+   "Griul neutru are culoare în el.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Griul neutru e doar alb și negru.",
+   "🩶"
+  ],
+  [
+   "Gri albăstrui este un gri colorat.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Are o umbră de albastru.",
+   "🩶"
+  ],
+  [
+   "Unde folosim griurile colorate?",
+   "la nori de ploaie",
+   [
+    "la soarele de amiază",
+    "la flori de mac",
+    "la portocale"
+   ],
+   "Norii, pietrele, ceața.",
+   "🌧️"
+  ],
+  [
+   "Care este un gri colorat?",
+   "gri verzui",
+   [
+    "gri neutru",
+    "alb",
+    "negru"
+   ],
+   "Are o umbră de verde.",
+   "🩶"
+  ],
+  [
+   "Care este un gri colorat?",
+   "gri rozaliu",
+   [
+    "alb curat",
+    "negru curat",
+    "gri neutru"
+   ],
+   "Are o umbră de roz.",
+   "🩶"
+  ],
+  [
+   "Ce obții din roșu cu mult alb?",
+   "roz",
+   [
+    "vișiniu",
+    "portocaliu",
+    "violet"
+   ],
+   "Roșu deschis = roz.",
+   "🌸"
+  ],
+  [
+   "Ce obții din albastru cu mult alb?",
+   "bleu",
+   [
+    "bleumarin",
+    "verde",
+    "violet"
+   ],
+   "Albastru deschis = bleu.",
+   "🩵"
+  ],
+  [
+   "Ce obții din albastru cu puțin negru?",
+   "bleumarin",
+   [
+    "bleu",
+    "verde",
+    "roz"
+   ],
+   "Albastru închis = bleumarin.",
+   "🔵"
+  ],
+  [
+   "Roșu cu puțin galben e un roșu…",
+   "portocaliu",
+   [
+    "albastru",
+    "verzui",
+    "gri"
+   ],
+   "Ca o flacără.",
+   "🔥"
+  ],
+  [
+   "Câte tuburi le trebuie pictorilor pentru sute de culori?",
+   "doar câteva",
+   [
+    "sute de tuburi",
+    "mii de tuburi",
+    "niciunul"
+   ],
+   "Prin nuanțe, tonuri și griuri.",
+   "🎨"
+  ],
+  [
+   "Cum adăugăm culoarea nouă în amestec?",
+   "câte puțin",
+   [
+    "tot tubul odată",
+    "fără să ne uităm",
+    "cu găleata"
+   ],
+   "Pornim de la culoare și adăugăm treptat.",
+   "🖌️"
+  ],
+  [
+   "De la ce pornim când facem un ton?",
+   "de la culoare",
+   [
+    "de la negru",
+    "de la gri",
+    "de la apă"
+   ],
+   "Adăugăm alb sau negru treptat.",
+   "🎨"
+  ],
+  [
+   "Ce culoare are un nor de ploaie?",
+   "gri",
+   [
+    "galben",
+    "roz",
+    "portocaliu"
+   ],
+   "Norii de ploaie sunt cenușii.",
+   "🌧️"
+  ],
+  [
+   "Ce culoare au pietrele de râu?",
+   "gri",
+   [
+    "roșu aprins",
+    "galben",
+    "roz"
+   ],
+   "Pietrele sunt adesea gri.",
+   "🪨"
+  ],
+  [
+   "Ce culoare are ceața?",
+   "gri deschis",
+   [
+    "roșu închis",
+    "galben aprins",
+    "verde crud"
+   ],
+   "Ceața e un gri deschis.",
+   "🌫️"
+  ],
+  [
+   "O frunză tânără e verde gălbui.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Are mai mult galben.",
+   "🍃"
+  ],
+  [
+   "Bradul e verde gălbui.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Bradul e verde albăstrui.",
+   "🌲"
+  ],
+  [
+   "Rozul e un ton închis.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Rozul e deschis (are alb).",
+   "🌸"
+  ],
+  [
+   "Ce culoare e mai deschisă: roz sau roșu?",
+   "roz",
+   [
+    "roșu",
+    "la fel",
+    "niciuna"
+   ],
+   "Rozul are alb.",
+   "🌸"
+  ],
+  [
+   "Ce culoare e mai închisă: bleu sau bleumarin?",
+   "bleumarin",
+   [
+    "bleu",
+    "la fel",
+    "niciuna"
+   ],
+   "Bleumarinul are negru.",
+   "🔵"
+  ],
+  [
+   "Ce culoare e mai deschisă: gri deschis sau gri închis?",
+   "gri deschis",
+   [
+    "gri închis",
+    "la fel",
+    "niciuna"
+   ],
+   "Are mai mult alb.",
+   "🩶"
+  ],
+  [
+   "Ce face albul cu o culoare?",
+   "o deschide",
+   [
+    "o închide",
+    "o face caldă",
+    "o face verde"
+   ],
+   "Albul luminează.",
+   "⚪"
+  ],
+  [
+   "Ce face negrul cu o culoare?",
+   "o închide",
+   [
+    "o deschide",
+    "o face roz",
+    "o face galbenă"
+   ],
+   "Negrul întunecă.",
+   "⚫"
+  ],
+  [
+   "Ce sunt verde gălbui și verde albăstrui?",
+   "nuanțe de verde",
+   [
+    "tonuri de roșu",
+    "griuri neutre",
+    "culori primare"
+   ],
+   "Amândouă sunt verzi, puțin schimbate.",
+   "🟢"
+  ],
+  [
+   "Ce sunt bleu și bleumarin?",
+   "tonuri de albastru",
+   [
+    "nuanțe de galben",
+    "griuri neutre",
+    "culori calde"
+   ],
+   "Unul deschis, unul închis.",
+   "🔵"
+  ],
+  [
+   "Ce culoare are un zid vechi de piatră?",
+   "gri",
+   [
+    "roz aprins",
+    "galben-lămâie",
+    "portocaliu"
+   ],
+   "Pietrele vechi sunt cenușii.",
+   "🧱"
+  ],
+  [
+   "Care obiect e gri?",
+   "un elefant",
+   [
+    "un măr roșu",
+    "o lămâie",
+    "o căpșună"
+   ],
+   "Elefantul e gri.",
+   "🐘"
+  ],
+  [
+   "Ce obții din verde cu alb?",
+   "verde deschis",
+   [
+    "verde închis",
+    "roșu",
+    "violet"
+   ],
+   "Albul deschide verdele.",
+   "🟢"
+  ],
+  [
+   "Ce obții din verde cu puțin negru?",
+   "verde închis",
+   [
+    "verde deschis",
+    "galben",
+    "roz"
+   ],
+   "Negrul închide verdele.",
+   "🟢"
+  ],
+  [
+   "Ce obții din galben cu puțin alb?",
+   "galben deschis",
+   [
+    "galben închis",
+    "albastru",
+    "verde"
+   ],
+   "Albul îl face mai pal.",
+   "🟡"
+  ],
+  [
+   "Cu ce culoare se lucrează mai atent, fiind foarte puternică?",
+   "negrul",
+   [
+    "albul",
+    "galbenul deschis",
+    "apa"
+   ],
+   "Puțin negru schimbă mult.",
+   "⚫"
+  ],
+  [
+   "Ce e o scară de tonuri?",
+   "culori de la deschis la închis",
+   [
+    "o scară de lemn pentru pictori, în atelier",
+    "un tub de vopsea",
+    "o pensulă lată"
+   ],
+   "Un șir de tonuri ale aceleiași culori.",
+   "🪜"
+  ],
+  [
+   "Un cer de toamnă cu griuri colorate pare…",
+   "adevărat, plin de viață",
+   [
+    "gol și fără nicio culoare",
+    "fierbinte",
+    "neon"
+   ],
+   "Griurile colorate dau viață.",
+   "🍂"
+  ],
+  [
+   "Ce culoare are cenușa?",
+   "gri",
+   [
+    "roșu",
+    "verde aprins",
+    "galben"
+   ],
+   "Cenușa e gri.",
+   "🩶"
+  ],
+  [
+   "Ce culoare are blana unui șoricel?",
+   "gri",
+   [
+    "portocaliu aprins",
+    "verde",
+    "violet"
+   ],
+   "Șoarecii sunt adesea gri.",
+   "🐭"
+  ],
+  [
+   "Un pictor are 5 tuburi. Poate obține multe culori?",
+   "da, prin amestec",
+   [
+    "nu, doar 5",
+    "nu, deloc",
+    "doar 2"
+   ],
+   "Prin nuanțe, tonuri și griuri.",
+   "🎨"
+  ],
+  [
+   "Unde folosim gri închis, într-un peisaj de furtună?",
+   "la norii grei",
+   [
+    "la soarele strălucitor",
+    "la florile de mac",
+    "la iarba însorită"
+   ],
+   "Norii de furtună sunt închiși.",
+   "⛈️"
+  ],
+  [
+   "Ce culoare are un porumbel de oraș?",
+   "gri",
+   [
+    "roșu aprins",
+    "verde crud",
+    "portocaliu"
+   ],
+   "Porumbeii sunt cenușii.",
+   "🕊️"
+  ]
+ ],
+ "normal": [
+  [
+   "Prin ce se deosebește o nuanță de un ton?",
+   "nuanța schimbă culoarea, tonul lumina",
+   [
+    "sunt exact același lucru, doar au nume diferite",
+    "tonul are mereu galben",
+    "nuanța are mereu negru"
+   ],
+   "Nuanța: puțin din altă culoare; tonul: alb sau negru.",
+   "🎨"
+  ],
+  [
+   "Ce faci ca să obții o nuanță de roșu?",
+   "pui în roșu puțin galben",
+   [
+    "pui în roșu mult alb, până devine roz",
+    "pui în roșu mult negru",
+    "pui roșu peste gri"
+   ],
+   "Puțin din altă culoare = nuanță.",
+   "🔴"
+  ],
+  [
+   "Ce faci ca să obții un ton deschis de roșu?",
+   "pui în roșu alb",
+   [
+    "pui în roșu negru",
+    "pui în roșu albastru",
+    "pui în roșu verde"
+   ],
+   "Albul face tonuri deschise.",
+   "🌸"
+  ],
+  [
+   "Ce faci ca să obții un ton închis de verde?",
+   "pui în verde puțin negru",
+   [
+    "pui în verde mult alb",
+    "pui în verde mult galben",
+    "pui în verde roz"
+   ],
+   "Negrul face tonuri închise.",
+   "🌲"
+  ],
+  [
+   "Ordonează de la cel mai deschis la cel mai închis:",
+   "bleu, albastru, bleumarin",
+   [
+    "bleumarin, albastru, bleu",
+    "albastru, bleu, bleumarin",
+    "bleu, bleumarin, albastru"
+   ],
+   "Bleu are alb; bleumarin are negru.",
+   "🪜"
+  ],
+  [
+   "Ordonează de la cel mai închis la cel mai deschis:",
+   "gri închis, gri, gri deschis",
+   [
+    "gri deschis, gri, gri închis",
+    "gri, gri închis, gri deschis",
+    "alb, gri închis, gri"
+   ],
+   "De la mult negru la mult alb.",
+   "🪜"
+  ],
+  [
+   "Ordonează tonurile de roșu de la deschis la închis:",
+   "roz, roșu, vișiniu",
+   [
+    "vișiniu, roșu, roz",
+    "roșu, roz, vișiniu",
+    "roz, vișiniu, roșu"
+   ],
+   "Rozul are alb, vișiniul e închis.",
+   "🪜"
+  ],
+  [
+   "De ce punem negrul cu vârful pensulei?",
+   "e foarte puternic",
+   [
+    "e mult mai scump decât celelalte",
+    "e foarte slab",
+    "se usucă greu"
+   ],
+   "Puțin negru închide mult.",
+   "⚫"
+  ],
+  [
+   "Ai pus prea mult negru și verdele e aproape negru. Ce înveți?",
+   "negrul se adaugă câte puțin",
+   [
+    "negrul nu se folosește niciodată",
+    "albul e mai puternic",
+    "verdele nu se amestecă"
+   ],
+   "Pornim de la culoare și adăugăm puțin.",
+   "⚠️"
+  ],
+  [
+   "Vrei un gri albăstrui pentru un nor. Ce faci?",
+   "pui puțin albastru în gri",
+   [
+    "pui mult roșu în galben",
+    "pui alb în galben",
+    "folosești doar negru, direct din tub"
+   ],
+   "Griul colorat are o umbră de culoare.",
+   "☁️"
+  ],
+  [
+   "Vrei un gri verzui pentru o piatră cu mușchi. Ce faci?",
+   "pui puțin verde în gri",
+   [
+    "pui mult portocaliu în gri și alb",
+    "pui alb în roșu",
+    "folosești doar galben"
+   ],
+   "Griul cu puțin verde devine verzui.",
+   "🪨"
+  ],
+  [
+   "Ce culori opuse pe roată, amestecate cu alb, dau un gri colorat?",
+   "roșu și verde",
+   [
+    "roșu și portocaliu",
+    "galben și portocaliu",
+    "albastru și violet"
+   ],
+   "Culorile față în față dau gri colorat.",
+   "🎡"
+  ],
+  [
+   "Ce mai dă gri colorat, amestecat cu alb?",
+   "galben și violet",
+   [
+    "galben și portocaliu",
+    "verde și albastru",
+    "roșu și portocaliu"
+   ],
+   "Sunt față în față pe roată.",
+   "🎡"
+  ],
+  [
+   "Ce mai dă gri colorat, amestecat cu alb?",
+   "albastru și portocaliu",
+   [
+    "albastru și verde",
+    "roșu și galben",
+    "violet și albastru deschis"
+   ],
+   "Sunt opuse pe roată.",
+   "🎡"
+  ],
+  [
+   "Care e un gri neutru?",
+   "alb cu negru",
+   [
+    "gri cu puțin albastru",
+    "gri cu puțin roz",
+    "gri cu puțin verde"
+   ],
+   "Neutru = fără culoare.",
+   "🩶"
+  ],
+  [
+   "Care NU e un gri colorat?",
+   "gri neutru",
+   [
+    "gri albăstrui",
+    "gri verzui",
+    "gri rozaliu"
+   ],
+   "Acela e gri neutru.",
+   "🩶"
+  ],
+  [
+   "Ce e diferit la un gri colorat față de unul neutru?",
+   "are o umbră de culoare",
+   [
+    "e mereu mai închis",
+    "e mereu mai deschis",
+    "nu se poate picta cu pensula"
+   ],
+   "Griul colorat are culoare în el.",
+   "🩶"
+  ],
+  [
+   "Pictezi un brad. Ce nuanță de verde alegi?",
+   "verde albăstrui",
+   [
+    "verde gălbui",
+    "roz",
+    "portocaliu"
+   ],
+   "Bradul e verde albăstrui.",
+   "🌲"
+  ],
+  [
+   "Pictezi o frunză tânără de primăvară. Ce nuanță alegi?",
+   "verde gălbui",
+   [
+    "verde albăstrui închis",
+    "gri neutru",
+    "bleumarin"
+   ],
+   "Frunza tânără e verde gălbui.",
+   "🌱"
+  ],
+  [
+   "Pictezi o flacără. Ce nuanță de roșu alegi?",
+   "roșu portocaliu",
+   [
+    "roșu violet",
+    "gri rozaliu",
+    "roz pal"
+   ],
+   "Roșul cu puțin galben e ca flacăra.",
+   "🔥"
+  ],
+  [
+   "Pictezi o uniformă de marinar. Ce ton de albastru alegi?",
+   "bleumarin",
+   [
+    "bleu",
+    "albastru-verzui",
+    "gri rozaliu"
+   ],
+   "Bleumarinul e albastru închis.",
+   "⚓"
+  ],
+  [
+   "Pictezi cerul senin de dimineață, foarte luminos. Ce alegi?",
+   "bleu",
+   [
+    "bleumarin",
+    "gri închis",
+    "negru"
+   ],
+   "Bleu e albastru deschis.",
+   "🌤️"
+  ],
+  [
+   "Ce culoare are un zid vechi, umbrit, într-un tablou realist?",
+   "un gri colorat",
+   [
+    "un roșu aprins",
+    "un galben curat",
+    "un alb strălucitor"
+   ],
+   "Zidurile vechi au griuri colorate.",
+   "🧱"
+  ],
+  [
+   "De ce griurile colorate fac tabloul mai adevărat?",
+   "în natură griurile au culoare",
+   [
+    "sunt mai scumpe",
+    "sunt mai strălucitoare decât culorile",
+    "nu se văd"
+   ],
+   "Pietrele și norii au o umbră de culoare.",
+   "🌧️"
+  ],
+  [
+   "Ce este o nuanță de galben?",
+   "galben cu puțin verde",
+   [
+    "galben cu mult negru",
+    "alb cu negru",
+    "albastru cu negru"
+   ],
+   "Galbenul rămâne cel mai mult.",
+   "🟡"
+  ],
+  [
+   "Ce este un ton închis de galben?",
+   "galben cu puțin negru",
+   [
+    "galben cu puțin roșu",
+    "galben cu alb",
+    "verde cu albastru"
+   ],
+   "Negrul închide galbenul.",
+   "🟡"
+  ],
+  [
+   "În nuanța verde gălbui, ce culoare e cea mai multă?",
+   "verdele",
+   [
+    "galbenul",
+    "albul",
+    "negrul"
+   ],
+   "Culoarea de bază rămâne cea mai multă.",
+   "🟢"
+  ],
+  [
+   "În nuanța roșu portocaliu, ce culoare e cea mai multă?",
+   "roșul",
+   [
+    "galbenul",
+    "portocaliul",
+    "albul"
+   ],
+   "Culoarea de bază rămâne cea mai multă.",
+   "🔴"
+  ],
+  [
+   "Cum obții trei tonuri de violet?",
+   "violet cu alb, violet, violet cu negru",
+   [
+    "violet cu galben, apoi cu roșu, apoi cu verde",
+    "doar alb și negru",
+    "violet cu roșu și verde"
+   ],
+   "Alb pentru deschis, negru pentru închis.",
+   "🟣"
+  ],
+  [
+   "Care e intrusul: bleu, bleumarin, albastru, …",
+   "roz",
+   [
+    "azuriu",
+    "albastru deschis",
+    "albastru închis"
+   ],
+   "Rozul e ton de roșu.",
+   "🌸"
+  ],
+  [
+   "Care e intrusul: gri albăstrui, gri verzui, gri rozaliu, …",
+   "gri neutru",
+   [
+    "gri violaceu",
+    "gri gălbui",
+    "gri maroniu"
+   ],
+   "Celelalte sunt griuri colorate.",
+   "🩶"
+  ],
+  [
+   "Care e intrusul: verde gălbui, verde albăstrui, verde închis, …",
+   "roșu portocaliu",
+   [
+    "verde deschis",
+    "verde măsliniu",
+    "verde smarald"
+   ],
+   "Celelalte sunt verzi.",
+   "🟢"
+  ],
+  [
+   "Ce culoare a ceții alegi pentru o dimineață de toamnă?",
+   "gri deschis, puțin colorat",
+   [
+    "roșu aprins",
+    "galben strălucitor, ca soarele de vară",
+    "negru curat"
+   ],
+   "Ceața e un gri deschis.",
+   "🌫️"
+  ],
+  [
+   "Ce faci ca un gri să fie mai cald?",
+   "adaugi puțin roz",
+   [
+    "adaugi mult albastru",
+    "adaugi verde închis",
+    "adaugi negru"
+   ],
+   "Culorile calde încălzesc griul.",
+   "🩶"
+  ],
+  [
+   "Ce faci ca un gri să fie mai rece?",
+   "adaugi puțin albastru",
+   [
+    "adaugi puțin roșu",
+    "adaugi portocaliu",
+    "adaugi galben"
+   ],
+   "Albastrul răcește griul.",
+   "🩶"
+  ],
+  [
+   "Ana vrea roz, dar pune negru în roșu. Ce obține?",
+   "un roșu închis",
+   [
+    "un roz pal",
+    "un galben",
+    "un verde"
+   ],
+   "Pentru roz trebuie alb.",
+   "🔴"
+  ],
+  [
+   "Dan vrea bleumarin, dar pune alb în albastru. Ce obține?",
+   "bleu",
+   [
+    "bleumarin",
+    "violet",
+    "verde"
+   ],
+   "Albul deschide; negrul închide.",
+   "🩵"
+  ],
+  [
+   "Cum faci un gri neutru mai deschis?",
+   "pui mai mult alb",
+   [
+    "pui mai mult negru",
+    "pui albastru",
+    "pui roșu"
+   ],
+   "Albul deschide griul.",
+   "🩶"
+  ],
+  [
+   "Cum faci un gri neutru mai închis?",
+   "pui mai mult negru",
+   [
+    "pui mai mult alb",
+    "pui galben",
+    "pui apă multă"
+   ],
+   "Negrul închide griul.",
+   "🩶"
+  ],
+  [
+   "Ce e greșit: „Nuanța se face doar cu alb și negru”?",
+   "nuanța se face cu altă culoare",
+   [
+    "nuanța nu există",
+    "nuanța se face cu apă",
+    "nuanța se face doar cu creionul negru"
+   ],
+   "Albul și negrul fac tonuri.",
+   "❌"
+  ],
+  [
+   "Pictorii obțin sute de culori din câteva tuburi.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Prin nuanțe, tonuri și griuri.",
+   "🎨"
+  ],
+  [
+   "Bleumarinul are alb în el.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Are puțin negru.",
+   "🔵"
+  ],
+  [
+   "Rozul e un ton al roșului.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Roșu + alb.",
+   "🌸"
+  ],
+  [
+   "Ce culoare îi dai unei pietre de râu, ca să pară adevărată?",
+   "gri cu puțin maro",
+   [
+    "roșu aprins",
+    "verde crud",
+    "galben-lămâie"
+   ],
+   "Pietrele au griuri colorate.",
+   "🪨"
+  ],
+  [
+   "Ce culoare îi dai unui nor de ploaie, ca să pară greu?",
+   "gri închis albăstrui",
+   [
+    "alb strălucitor",
+    "roz pal",
+    "galben deschis"
+   ],
+   "Norii de ploaie sunt închiși.",
+   "🌧️"
+  ],
+  [
+   "Ce culoare iese din roșu, verde și alb amestecate?",
+   "un gri colorat",
+   [
+    "un galben curat",
+    "un albastru curat",
+    "un roșu aprins"
+   ],
+   "Opusele cu alb dau gri colorat.",
+   "🩶"
+  ],
+  [
+   "Ce culoare iese din albastru cu puțin galben?",
+   "un albastru verzui",
+   [
+    "un albastru deschis",
+    "un bleumarin",
+    "un gri neutru"
+   ],
+   "E o nuanță de albastru.",
+   "🔵"
+  ],
+  [
+   "Ce culoare iese din galben cu puțin roșu?",
+   "un galben portocaliu",
+   [
+    "un galben deschis",
+    "un gri",
+    "un galben închis"
+   ],
+   "E o nuanță de galben.",
+   "🟡"
+  ],
+  [
+   "Care pereche arată un ton deschis și unul închis ale aceleiași culori?",
+   "roz și vișiniu",
+   [
+    "roz și verde",
+    "bleu și galben",
+    "gri și portocaliu"
+   ],
+   "Amândouă vin din roșu.",
+   "🔴"
+  ],
+  [
+   "Care pereche arată două nuanțe ale aceleiași culori?",
+   "verde gălbui și verde albăstrui",
+   [
+    "roz și bleu",
+    "alb și negru",
+    "roșu și verde"
+   ],
+   "Ambele sunt verzi, puțin schimbate.",
+   "🟢"
+  ],
+  [
+   "De ce adăugăm câte puțin, nu tot odată?",
+   "ca să putem controla culoarea",
+   [
+    "ca să terminăm vopseaua repede",
+    "ca să murdărim paleta",
+    "ca să nu mai pictăm"
+   ],
+   "Treptat obținem exact ce vrem.",
+   "🖌️"
+  ],
+  [
+   "Pentru un elefant, ce gri alegi?",
+   "gri cu o umbră de maro",
+   [
+    "roz aprins",
+    "verde crud",
+    "galben"
+   ],
+   "Elefantul are un gri cald.",
+   "🐘"
+  ],
+  [
+   "Pentru umbrele de pe zăpadă, ce gri alegi?",
+   "gri albăstrui",
+   [
+    "gri rozaliu cald",
+    "galben",
+    "portocaliu"
+   ],
+   "Umbrele pe zăpadă sunt reci.",
+   "❄️"
+  ],
+  [
+   "Ce faci ca dintr-un roșu să obții 5 tonuri diferite?",
+   "adaugi treptat alb sau negru",
+   [
+    "adaugi verde",
+    "cumperi 5 tuburi noi, de roșuri diferite",
+    "adaugi apă rece"
+   ],
+   "Scara de tonuri.",
+   "🪜"
+  ],
+  [
+   "Ce culoare are mai mult alb: bleu sau albastru?",
+   "bleu",
+   [
+    "albastru",
+    "la fel de mult",
+    "niciuna nu are alb"
+   ],
+   "Bleu e albastru cu mult alb.",
+   "🩵"
+  ]
+ ],
+ "greu": [
+  [
+   "Ai doar albastru, alb și negru. Câte tonuri poți face?",
+   "foarte multe",
+   [
+    "doar unul",
+    "doar trei",
+    "niciunul"
+   ],
+   "Adăugând treptat alb sau negru.",
+   "🪜"
+  ],
+  [
+   "Ai roșu și vrei un roz foarte pal. Ce faci?",
+   "pui mult alb",
+   [
+    "pui mult negru",
+    "pui puțin galben",
+    "pui verde"
+   ],
+   "Cu cât mai mult alb, cu atât mai deschis.",
+   "🌸"
+  ],
+  [
+   "Ai roșu și vrei un roșu-portocaliu închis. Ce adaugi?",
+   "puțin galben și puțin negru",
+   [
+    "mult alb și puțin albastru deschis",
+    "mult albastru",
+    "doar verde"
+   ],
+   "Galbenul dă nuanța, negrul închide tonul.",
+   "🔥"
+  ],
+  [
+   "Ai verde și vrei un verde gălbui deschis. Ce adaugi?",
+   "puțin galben și alb",
+   [
+    "puțin albastru și negru",
+    "doar negru",
+    "roșu"
+   ],
+   "Galbenul schimbă nuanța, albul deschide.",
+   "🌱"
+  ],
+  [
+   "Ai verde și vrei un verde albăstrui închis, de brad. Ce adaugi?",
+   "puțin albastru și puțin negru",
+   [
+    "mult galben și mult alb deschis",
+    "roșu și alb",
+    "doar alb"
+   ],
+   "Albastrul schimbă nuanța, negrul închide.",
+   "🌲"
+  ],
+  [
+   "Ce e un „ton” și ce e o „nuanță” la verde gălbui deschis?",
+   "nuanță: gălbui; ton: deschis",
+   [
+    "nuanță: deschis; ton: gălbui",
+    "ambele sunt nuanțe",
+    "ambele sunt tonuri"
+   ],
+   "Nuanța e direcția culorii, tonul e luminozitatea.",
+   "🎨"
+  ],
+  [
+   "De ce un gri din roșu, verde și alb e „colorat”, nu neutru?",
+   "păstrează urme din culori",
+   [
+    "are negru în el",
+    "e făcut doar din alb și apă curată",
+    "e mai deschis"
+   ],
+   "Griul neutru vine doar din alb și negru.",
+   "🩶"
+  ],
+  [
+   "Care amestec NU dă gri colorat?",
+   "galben cu portocaliu și alb",
+   [
+    "roșu cu verde și alb",
+    "galben cu violet și alb",
+    "albastru cu portocaliu și alb"
+   ],
+   "Galbenul și portocaliul sunt vecine, nu opuse.",
+   "🎡"
+  ],
+  [
+   "De ce pornim de la culoare și adăugăm negru, nu invers?",
+   "negrul acoperă repede culoarea",
+   [
+    "negrul e slab",
+    "culoarea e mai puternică decât negrul",
+    "nu contează deloc"
+   ],
+   "Puțin negru schimbă mult culoarea.",
+   "⚫"
+  ],
+  [
+   "Vrei gri deschis. E mai ușor să pornești de la alb sau de la negru?",
+   "de la alb, adăugând puțin negru",
+   [
+    "de la negru, adăugând puțin alb",
+    "de la roșu",
+    "de la galben"
+   ],
+   "Negrul e puternic; îl adăugăm în alb câte puțin.",
+   "🩶"
+  ],
+  [
+   "Un tablou are doar griuri neutre. Cum pare?",
+   "rece, fără viață",
+   [
+    "foarte cald și vesel",
+    "plin de culoare",
+    "strălucitor"
+   ],
+   "Griurile colorate îi dau viață.",
+   "🩶"
+  ],
+  [
+   "Un pictor pictează un cer de toamnă. Ce culori alege pentru nori ca să pară adevărați?",
+   "griuri colorate",
+   [
+    "doar alb curat",
+    "doar negru",
+    "roșu aprins"
+   ],
+   "Griurile colorate fac norii vii.",
+   "🍂"
+  ],
+  [
+   "Care e scara de tonuri corectă pentru verde?",
+   "verde deschis, verde, verde închis",
+   [
+    "verde, verde gălbui, verde albăstrui",
+    "verde închis, roz, bleu",
+    "galben, verde, albastru"
+   ],
+   "Tonurile merg de la deschis la închis.",
+   "🪜"
+  ],
+  [
+   "Care e un șir de nuanțe, nu de tonuri?",
+   "verde gălbui, verde, verde albăstrui",
+   [
+    "verde deschis, verde, verde închis",
+    "gri deschis, gri, gri închis",
+    "bleu, albastru, bleumarin"
+   ],
+   "Nuanțele schimbă culoarea, nu luminozitatea.",
+   "🎨"
+  ],
+  [
+   "Cum obții un gri rozaliu?",
+   "gri plus puțin roșu",
+   [
+    "gri plus puțin albastru",
+    "gri plus puțin verde",
+    "negru plus galben"
+   ],
+   "Roșul deschis în gri dă rozaliu.",
+   "🩶"
+  ],
+  [
+   "Pictezi o pisică gri, la soare. Ce gri alegi pe partea luminată?",
+   "gri cald, deschis",
+   [
+    "gri rece, foarte închis",
+    "negru curat",
+    "albastru intens"
+   ],
+   "Lumina soarelui încălzește și deschide.",
+   "🐈"
+  ],
+  [
+   "Pictezi aceeași pisică, partea din umbră. Ce gri alegi?",
+   "gri mai închis, mai rece",
+   [
+    "gri deschis, cald, ca în lumina soarelui",
+    "alb curat",
+    "galben deschis"
+   ],
+   "Umbra e mai închisă și mai rece.",
+   "🐈"
+  ],
+  [
+   "Câte culori poți obține din roșu, alb și negru?",
+   "multe tonuri de roșu",
+   [
+    "doar trei",
+    "doar două",
+    "una singură, roșul din tub"
+   ],
+   "Prin amestec treptat.",
+   "🔴"
+  ],
+  [
+   "Un copil spune: „Bleu e o nuanță de albastru.” Ce corectezi?",
+   "bleu e un ton deschis",
+   [
+    "bleu e verde",
+    "bleu e un gri neutru",
+    "nu e nimic de corectat"
+   ],
+   "Bleu se obține cu alb, deci e ton.",
+   "🩵"
+  ],
+  [
+   "Un copil spune: „Verdele albăstrui e un ton.” Ce corectezi?",
+   "e o nuanță de verde",
+   [
+    "e un gri neutru",
+    "e o culoare primară",
+    "nu e nimic de corectat"
+   ],
+   "Se obține cu altă culoare, nu cu alb sau negru.",
+   "🌲"
+  ],
+  [
+   "Ce culoare dă mai multă lumină unei picturi: tonurile deschise sau închise?",
+   "cele deschise",
+   [
+    "cele închise",
+    "la fel",
+    "niciunele"
+   ],
+   "Albul luminează.",
+   "☀️"
+  ],
+  [
+   "Ce ton alegi pentru o seară întunecată?",
+   "tonuri închise",
+   [
+    "tonuri deschise",
+    "doar alb",
+    "doar roz"
+   ],
+   "Seara e întunecată.",
+   "🌆"
+  ],
+  [
+   "Ce faci cu un gri neutru ca să pară piatră caldă, la soare?",
+   "adaugi puțin galben sau ocru",
+   [
+    "adaugi mult albastru",
+    "adaugi negru",
+    "adaugi violet închis"
+   ],
+   "Culorile calde încălzesc griul.",
+   "🪨"
+  ],
+  [
+   "Ce gri e potrivit pentru un zid vechi, umed, cu mușchi?",
+   "gri verzui",
+   [
+    "gri rozaliu",
+    "alb curat",
+    "negru curat"
+   ],
+   "Mușchiul dă o umbră de verde.",
+   "🧱"
+  ],
+  [
+   "Ce gri e potrivit pentru un cer înainte de furtună?",
+   "gri închis, violaceu",
+   [
+    "gri deschis rozaliu",
+    "galben pal",
+    "alb strălucitor"
+   ],
+   "Furtuna are griuri reci, închise.",
+   "⛈️"
+  ],
+  [
+   "În verde gălbui, ce culoare ar fi greșit să pui mai mult decât verdele?",
+   "galbenul",
+   [
+    "verdele",
+    "nicio culoare",
+    "albastrul, puțin"
+   ],
+   "Dacă pui mai mult galben, iese galben verzui.",
+   "⚖️"
+  ],
+  [
+   "Care e diferența dintre galben verzui și verde gălbui?",
+   "culoarea de bază diferă",
+   [
+    "sunt identice",
+    "unul are negru, celălalt are alb",
+    "unul are alb"
+   ],
+   "Culoarea de bază e cea mai multă.",
+   "⚖️"
+  ],
+  [
+   "Care e ordinea pașilor pentru un ton închis bun?",
+   "culoare, apoi negru câte puțin",
+   [
+    "negru întâi, apoi multă culoare peste el",
+    "alb, apoi negru, apoi apă",
+    "totul odată"
+   ],
+   "Pornim de la culoare.",
+   "🖌️"
+  ],
+  [
+   "Ce se întâmplă dacă pui alb în bleumarin?",
+   "devine mai deschis",
+   [
+    "devine mai închis",
+    "devine roșu",
+    "devine galben"
+   ],
+   "Albul deschide orice ton.",
+   "⚪"
+  ],
+  [
+   "Ce se întâmplă dacă pui negru în roz?",
+   "devine mai închis, mai stins",
+   [
+    "devine mai luminos",
+    "devine galben",
+    "devine bleu, ca cerul de dimineață"
+   ],
+   "Negrul închide și stinge.",
+   "⚫"
+  ],
+  [
+   "Care dintre acestea are cel mai mult alb?",
+   "roz pal",
+   [
+    "roșu",
+    "vișiniu",
+    "roșu portocaliu"
+   ],
+   "Cu cât mai pal, cu atât mai mult alb.",
+   "🌸"
+  ],
+  [
+   "Care dintre acestea are cel mai mult negru?",
+   "bleumarin",
+   [
+    "bleu",
+    "albastru",
+    "albastru verzui"
+   ],
+   "Bleumarinul e cel mai închis.",
+   "🔵"
+  ],
+  [
+   "Pentru o piatră la umbră, alegi gri…",
+   "închis, albăstrui",
+   [
+    "deschis, galben",
+    "neutru, alb",
+    "roz aprins"
+   ],
+   "Umbra răcește și închide.",
+   "🪨"
+  ],
+  [
+   "Pentru a picta o dimineață cu ceață, ce tonuri alegi?",
+   "deschise, griuri colorate",
+   [
+    "închise, negre",
+    "aprinse, roșii și portocalii, puternice",
+    "doar galben curat"
+   ],
+   "Ceața face totul pal.",
+   "🌫️"
+  ],
+  [
+   "O pictură cu un singur albastru, în multe tonuri, se numește tablou…",
+   "monocrom",
+   [
+    "multicolor",
+    "neutru",
+    "transparent"
+   ],
+   "Mono = o singură culoare.",
+   "🔵"
+  ],
+  [
+   "Câte tuburi de bază îți trebuie pentru nuanțe de verde, tonuri și griuri?",
+   "galben, albastru, alb, negru",
+   [
+    "doar verde",
+    "doar alb",
+    "doar negru, gri și un tub de roșu"
+   ],
+   "Din acestea obții verdele și variațiile lui.",
+   "🎨"
+  ],
+  [
+   "Pentru un gri colorat cald, ce culori opuse alegi plus alb?",
+   "roșu cu verde, mai mult roșu",
+   [
+    "albastru cu violet",
+    "galben cu portocaliu",
+    "doar albastru"
+   ],
+   "Mai mult din culoarea caldă îl încălzește.",
+   "🩶"
+  ],
+  [
+   "Pentru un gri colorat rece, ce culori opuse alegi plus alb?",
+   "albastru cu portocaliu, mai mult albastru",
+   [
+    "galben cu portocaliu",
+    "roșu cu portocaliu",
+    "doar galben"
+   ],
+   "Mai mult din culoarea rece îl răcește.",
+   "🩶"
+  ],
+  [
+   "Ce faci dacă griul colorat a ieșit prea rozaliu și vrei mai neutru?",
+   "adaugi puțin verde",
+   [
+    "adaugi mai mult roșu",
+    "adaugi galben",
+    "adaugi portocaliu"
+   ],
+   "Opusul roșului neutralizează.",
+   "⚖️"
+  ],
+  [
+   "Ce faci dacă griul a ieșit prea albăstrui?",
+   "adaugi puțin portocaliu",
+   [
+    "adaugi mai mult albastru",
+    "adaugi violet",
+    "adaugi verde"
+   ],
+   "Opusul albastrului neutralizează.",
+   "⚖️"
+  ],
+  [
+   "Albul face o culoare mai închisă.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Albul o face mai deschisă.",
+   "⚪"
+  ],
+  [
+   "Griul neutru se obține din alb și negru.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Fără nicio altă culoare.",
+   "🩶"
+  ],
+  [
+   "O nuanță păstrează culoarea de bază ca cea mai multă.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Se schimbă doar puțin.",
+   "🎨"
+  ],
+  [
+   "Ce tonuri alegi pentru o rochie de vară, ușoară, de culoare roz?",
+   "tonuri deschise de roșu",
+   [
+    "tonuri închise de verde",
+    "griuri neutre închise",
+    "negru"
+   ],
+   "Rozul e un ton deschis de roșu.",
+   "👗"
+  ],
+  [
+   "Ce faci ca un portocaliu să devină mai „pământiu”, ca frunzele uscate?",
+   "adaugi puțin albastru sau negru",
+   [
+    "adaugi mult alb",
+    "adaugi galben",
+    "adaugi roz"
+   ],
+   "Opusul sau negrul îl stinge.",
+   "🍂"
+  ],
+  [
+   "Care e cel mai potrivit amestec pentru un gri cald de lemn vechi?",
+   "gri cu puțin maro-galben",
+   [
+    "gri cu mult albastru",
+    "gri cu verde crud",
+    "doar negru"
+   ],
+   "Lemnul vechi e gri cald.",
+   "🪵"
+  ],
+  [
+   "Pictezi trei munți, aproape, mijloc, departe. Ce tonuri folosești?",
+   "închis, mediu, deschis",
+   [
+    "deschis, mediu, închis",
+    "toți la fel",
+    "toți negri"
+   ],
+   "Ce e departe pare mai deschis.",
+   "🏔️"
+  ],
+  [
+   "De ce pictorii nu folosesc direct negrul din tub pentru umbre?",
+   "umbrele au culoare",
+   [
+    "negrul e prea scump",
+    "negrul nu se vede",
+    "negrul e transparent"
+   ],
+   "Umbrele naturale sunt griuri colorate.",
+   "🌗"
+  ],
+  [
+   "Un elev amestecă roșu cu verde și obține un maro închis. Ce mai adaugă ca să iasă gri colorat?",
+   "alb",
+   [
+    "negru",
+    "roșu",
+    "verde"
+   ],
+   "Albul deschide amestecul spre gri.",
+   "⚪"
+  ],
+  [
+   "Ce gri ai folosi pentru o porumbiță pe un acoperiș, la apus?",
+   "gri rozaliu",
+   [
+    "gri verzui de mușchi",
+    "negru curat",
+    "alb fără culoare"
+   ],
+   "Apusul dă o umbră caldă, rozalie.",
+   "🕊️"
+  ],
+  [
+   "Ce culoare iese dintr-un violet cu puțin roșu?",
+   "o nuanță de violet roșiatic",
+   [
+    "un ton deschis de violet",
+    "un gri neutru",
+    "un galben"
+   ],
+   "Puțin roșu schimbă nuanța.",
+   "🟣"
+  ],
+  [
+   "Ce culoare iese dintr-un violet cu mult alb?",
+   "lila",
+   [
+    "vișiniu",
+    "bleumarin",
+    "verde"
+   ],
+   "Albul face tonul deschis.",
+   "💜"
+  ],
+  [
+   "Ce e lila?",
+   "un ton deschis de violet",
+   [
+    "o nuanță de verde",
+    "un gri neutru",
+    "o culoare primară"
+   ],
+   "Violet + alb.",
+   "💜"
+  ],
+  [
+   "Ce e vișiniul?",
+   "un ton închis de roșu",
+   [
+    "un ton deschis de albastru",
+    "un gri colorat verzui",
+    "o culoare binară"
+   ],
+   "Roșu cu puțin negru.",
+   "🍒"
+  ],
+  [
+   "Care pereche e „ton deschis – ton închis” al aceleiași culori?",
+   "lila – violet închis",
+   [
+    "lila – verde închis",
+    "roz deschis – bleumarin",
+    "bleu – vișiniu"
+   ],
+   "Amândouă sunt violet.",
+   "💜"
+  ]
+ ]
+}

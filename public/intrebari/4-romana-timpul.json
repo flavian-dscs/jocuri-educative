@@ -1,0 +1,1576 @@
+{
+ "id": "4-romana-timpul",
+ "titlu": "Când se petrece acțiunea? Trecut, prezent, viitor",
+ "clasa": 4,
+ "materie": "romana",
+ "usor": [
+  [
+   "Ce arată timpul verbului?",
+   "când se petrece acțiunea",
+   [
+    "cine face acțiunea",
+    "câți fac acțiunea",
+    "unde se petrece acțiunea"
+   ],
+   "Timpul arată când, față de clipa în care vorbim.",
+   "⏰"
+  ],
+  [
+   "Câte timpuri învățăm în această lecție?",
+   "trei",
+   [
+    "două",
+    "patru",
+    "cinci"
+   ],
+   "Trecutul, prezentul și viitorul."
+  ],
+  [
+   "Ce timp arată ce se petrece acum?",
+   "prezentul",
+   [
+    "trecutul",
+    "viitorul",
+    "nu arată niciun timp"
+   ],
+   "Acum scriu: prezent."
+  ],
+  [
+   "Ce timp arată ce s-a petrecut înainte?",
+   "trecutul",
+   [
+    "prezentul",
+    "viitorul",
+    "nu arată niciun timp"
+   ],
+   "Ieri am scris: trecut."
+  ],
+  [
+   "Ce timp arată ce se va petrece?",
+   "viitorul",
+   [
+    "trecutul",
+    "prezentul",
+    "nu arată niciun timp"
+   ],
+   "Mâine voi scrie: viitor."
+  ],
+  [
+   "Ce așezăm în mijlocul axei timpului?",
+   "clipa în care vorbim",
+   [
+    "ziua de ieri",
+    "ziua de mâine",
+    "începutul anului școlar"
+   ],
+   "Față de această clipă alegem timpul.",
+   "➡️"
+  ],
+  [
+   "Care cuvânt este un indiciu pentru trecut?",
+   "ieri",
+   [
+    "mâine",
+    "acum",
+    "curând"
+   ],
+   "Ieri arată trecutul."
+  ],
+  [
+   "Care cuvânt este un indiciu pentru viitor?",
+   "mâine",
+   [
+    "ieri",
+    "acum",
+    "odinioară"
+   ],
+   "Mâine arată viitorul."
+  ],
+  [
+   "Care cuvânt este un indiciu pentru prezent?",
+   "acum",
+   [
+    "ieri",
+    "mâine",
+    "anul trecut"
+   ],
+   "Acum arată prezentul."
+  ],
+  [
+   "Care expresie arată viitorul?",
+   "la anul",
+   [
+    "anul trecut",
+    "odinioară",
+    "ieri seară"
+   ],
+   "La anul = în viitor."
+  ],
+  [
+   "Care expresie arată trecutul?",
+   "anul trecut",
+   [
+    "la anul",
+    "curând",
+    "mâine dimineață"
+   ],
+   "Anul trecut = în trecut."
+  ],
+  [
+   "„Odinioară” este un indiciu pentru...",
+   "trecut",
+   [
+    "prezent",
+    "viitor",
+    "toate timpurile"
+   ],
+   "Odinioară înseamnă demult."
+  ],
+  [
+   "„Curând” este un indiciu pentru...",
+   "viitor",
+   [
+    "trecut",
+    "prezent",
+    "niciun timp"
+   ],
+   "Curând = după clipa în care vorbim."
+  ],
+  [
+   "„Acum scriu.” Verbul este la...",
+   "prezent",
+   [
+    "trecut",
+    "viitor",
+    "niciun timp"
+   ],
+   "Scriu = acum."
+  ],
+  [
+   "„Ieri am scris.” Verbul este la...",
+   "trecut",
+   [
+    "prezent",
+    "viitor",
+    "nu are timp"
+   ],
+   "Am scris = ieri."
+  ],
+  [
+   "„Mâine voi scrie.” Verbul este la...",
+   "viitor",
+   [
+    "trecut",
+    "prezent",
+    "nu are timp"
+   ],
+   "Voi scrie = mâine."
+  ],
+  [
+   "„Ieri am găsit un pui de pisică.” Ce timp?",
+   "trecut",
+   [
+    "prezent",
+    "viitor",
+    "nu se poate ști"
+   ],
+   "Am găsit = trecut.",
+   "🐱"
+  ],
+  [
+   "„Acum doarme în coșul meu.” Ce timp?",
+   "prezent",
+   [
+    "trecut",
+    "viitor",
+    "nu se poate ști"
+   ],
+   "Doarme = acum.",
+   "🐱"
+  ],
+  [
+   "„Mâine îl vom duce la veterinar.” Ce timp?",
+   "viitor",
+   [
+    "trecut",
+    "prezent",
+    "nu se poate ști"
+   ],
+   "Vom duce = viitor.",
+   "🐱"
+  ],
+  [
+   "Ce parte de vorbire arată timpul?",
+   "verbul",
+   [
+    "substantivul",
+    "pronumele",
+    "adjectivul"
+   ],
+   "Verbul arată acțiunea și timpul ei."
+  ],
+  [
+   "Câte cuvinte are de obicei verbul la prezent?",
+   "unul",
+   [
+    "două",
+    "trei",
+    "patru"
+   ],
+   "Cânt, cânți, cântă..."
+  ],
+  [
+   "Câte cuvinte are forma cea mai folosită a trecutului, ca „am cântat”?",
+   "două",
+   [
+    "unul",
+    "trei",
+    "patru"
+   ],
+   "Am + cântat."
+  ],
+  [
+   "Completează la prezent: eu ___ (a citi)",
+   "citesc",
+   [
+    "am citit",
+    "voi citi",
+    "citeam"
+   ],
+   "Citesc = acum."
+  ],
+  [
+   "Completează la trecut: eu ___ (a citi)",
+   "am citit",
+   [
+    "citesc",
+    "voi citi",
+    "o să citesc"
+   ],
+   "Am citit = înainte."
+  ],
+  [
+   "Completează la viitor: eu ___ (a citi)",
+   "voi citi",
+   [
+    "am citit",
+    "citesc",
+    "citeam"
+   ],
+   "Voi citi = după."
+  ],
+  [
+   "Completează: Ieri ___ la bunici. (a merge)",
+   "am mers",
+   [
+    "merg",
+    "voi merge",
+    "o să merg"
+   ],
+   "Ieri cere trecutul."
+  ],
+  [
+   "Completează: Mâine ___ la bunici. (a merge)",
+   "voi merge",
+   [
+    "am mers",
+    "mergeam",
+    "am fost"
+   ],
+   "Mâine cere viitorul."
+  ],
+  [
+   "Completează: Acum ___ tema. (a scrie)",
+   "scriu",
+   [
+    "am scris",
+    "voi scrie",
+    "scriam"
+   ],
+   "Acum cere prezentul."
+  ],
+  [
+   "Ce timp este „era odată”?",
+   "trecut",
+   [
+    "prezent",
+    "viitor",
+    "nu are timp"
+   ],
+   "Era arată ceva ce dura demult."
+  ],
+  [
+   "Cu ce încep multe povești?",
+   "cu „a fost odată”",
+   [
+    "cu „mâine voi”",
+    "cu „acum scriu”",
+    "cu „la anul”"
+   ],
+   "Poveștile spun ce a fost.",
+   "📖"
+  ],
+  [
+   "Care este forma îngrijită a viitorului?",
+   "voi construi",
+   [
+    "o să construiesc",
+    "am să construiesc",
+    "construiam"
+   ],
+   "Voi construi e forma îngrijită."
+  ],
+  [
+   "„O să construiesc” este o formă de...",
+   "viitor",
+   [
+    "trecut",
+    "prezent",
+    "nu e verb"
+   ],
+   "E o formă de zi cu zi a viitorului."
+  ],
+  [
+   "Completează verbul „a fi” la prezent: el ___",
+   "este",
+   [
+    "a fost",
+    "va fi",
+    "era"
+   ],
+   "El este."
+  ],
+  [
+   "Completează verbul „a fi” la trecut: el ___",
+   "a fost",
+   [
+    "este",
+    "va fi",
+    "sunt"
+   ],
+   "El a fost."
+  ],
+  [
+   "Completează verbul „a fi” la viitor: el ___",
+   "va fi",
+   [
+    "a fost",
+    "este",
+    "era"
+   ],
+   "El va fi."
+  ],
+  [
+   "„Apa curge la vale.” De ce e la prezent?",
+   "e mereu adevărat",
+   [
+    "s-a întâmplat ieri",
+    "se va întâmpla mâine",
+    "e o poveste veche"
+   ],
+   "Prezentul arată și ce e mereu adevărat.",
+   "💧"
+  ],
+  [
+   "„Seara citesc.” Ce arată prezentul aici?",
+   "ce facem de obicei",
+   [
+    "ce am făcut o singură dată, ieri",
+    "ce vom face peste un an",
+    "ce nu facem niciodată"
+   ],
+   "Prezentul arată și obiceiurile."
+  ],
+  [
+   "Ce arată „am construit”?",
+   "o acțiune încheiată",
+   [
+    "o acțiune care va urma",
+    "o acțiune de acum",
+    "o acțiune care se repetă mereu"
+   ],
+   "Am construit: gata, s-a terminat."
+  ],
+  [
+   "Ce arată „construia”?",
+   "o acțiune care dura sau se repeta",
+   [
+    "o acțiune care va începe mâine",
+    "o acțiune de chiar acum",
+    "o acțiune care nu a avut loc"
+   ],
+   "Construia arată durata în trecut."
+  ],
+  [
+   "„Ieri” arată trecutul?",
+   "da",
+   [
+    "nu"
+   ],
+   "Ieri = înainte de clipa în care vorbim."
+  ],
+  [
+   "„Mâine” arată prezentul?",
+   "nu",
+   [
+    "da"
+   ],
+   "Mâine arată viitorul."
+  ],
+  [
+   "Verbul „voi cânta” este la viitor?",
+   "da",
+   [
+    "nu"
+   ],
+   "Voi cânta = mai târziu."
+  ],
+  [
+   "Ce rămâne la fel când mutăm o propoziție în alt timp?",
+   "restul propoziției",
+   [
+    "verbul",
+    "indiciul de timp",
+    "niciun cuvânt"
+   ],
+   "Doar verbul și indiciul se schimbă."
+  ],
+  [
+   "Ce se schimbă când mutăm o propoziție în alt timp?",
+   "verbul și indiciul de timp",
+   [
+    "toate cuvintele",
+    "numai punctul",
+    "numele personajelor"
+   ],
+   "Azi plantăm → Ieri am plantat."
+  ],
+  [
+   "Ce timp folosește o rețetă?",
+   "prezentul",
+   [
+    "trecutul",
+    "viitorul",
+    "niciun timp"
+   ],
+   "Rețeta: amesteci, adaugi, coci.",
+   "🍰"
+  ],
+  [
+   "Ce timp folosește mai ales un jurnal?",
+   "trecutul",
+   [
+    "viitorul",
+    "prezentul",
+    "niciun timp"
+   ],
+   "Jurnalul spune ce a fost.",
+   "📔"
+  ],
+  [
+   "Ce timp folosește o invitație?",
+   "viitorul",
+   [
+    "trecutul",
+    "niciun timp",
+    "doar prezentul"
+   ],
+   "Invitația privește spre ce va fi.",
+   "💌"
+  ],
+  [
+   "Ce timp folosește o poveste?",
+   "mai ales trecutul",
+   [
+    "mai ales viitorul",
+    "doar prezentul",
+    "niciun timp"
+   ],
+   "Povestea spune ce a fost."
+  ],
+  [
+   "Care cuvânt nu e un indiciu de timp?",
+   "caiet",
+   [
+    "ieri",
+    "acum",
+    "mâine"
+   ],
+   "Caiet e un obiect."
+  ],
+  [
+   "Completează: Azi ___ flori. (noi, a planta)",
+   "plantăm",
+   [
+    "am plantat",
+    "vom planta",
+    "plantam"
+   ],
+   "Azi cere prezentul."
+  ],
+  [
+   "Completează: Ieri ___ flori. (noi, a planta)",
+   "am plantat",
+   [
+    "plantăm",
+    "vom planta",
+    "o să plantăm"
+   ],
+   "Ieri cere trecutul."
+  ],
+  [
+   "Completează: Mâine ___ flori. (noi, a planta)",
+   "vom planta",
+   [
+    "am plantat",
+    "plantăm",
+    "plantam"
+   ],
+   "Mâine cere viitorul."
+  ]
+ ],
+ "normal": [
+  [
+   "La ce timp este verbul din „Matei a citit o carte.”?",
+   "trecut",
+   [
+    "prezent",
+    "viitor",
+    "nu are verb"
+   ],
+   "A citit = trecut."
+  ],
+  [
+   "La ce timp este verbul din „Ana va desena un fluture.”?",
+   "viitor",
+   [
+    "trecut",
+    "prezent",
+    "nu are verb"
+   ],
+   "Va desena = viitor."
+  ],
+  [
+   "La ce timp este verbul din „Copiii aleargă în curte.”?",
+   "prezent",
+   [
+    "trecut",
+    "viitor",
+    "nu are verb"
+   ],
+   "Aleargă = acum."
+  ],
+  [
+   "La ce timp este verbul din „Bunicul spunea povești.”?",
+   "trecut",
+   [
+    "prezent",
+    "viitor",
+    "nu are verb"
+   ],
+   "Spunea arată ceva ce se repeta în trecut."
+  ],
+  [
+   "La ce timp este verbul din „O să ningă.”?",
+   "viitor",
+   [
+    "trecut",
+    "prezent",
+    "nu are verb"
+   ],
+   "O să ningă = va ninge."
+  ],
+  [
+   "La ce timp este verbul din „Am să te ajut.”?",
+   "viitor",
+   [
+    "trecut",
+    "prezent",
+    "nu are verb"
+   ],
+   "Am să ajut = voi ajuta."
+  ],
+  [
+   "Mută în trecut: „Azi plantăm flori.”",
+   "Ieri am plantat flori.",
+   [
+    "Ieri plantăm flori.",
+    "Mâine vom planta flori.",
+    "Azi am plantat flori ieri."
+   ],
+   "Se schimbă verbul și indiciul."
+  ],
+  [
+   "Mută în viitor: „Azi plantăm flori.”",
+   "Mâine vom planta flori.",
+   [
+    "Mâine plantam flori.",
+    "Ieri am plantat flori.",
+    "Mâine am plantat flori."
+   ],
+   "Se schimbă verbul și indiciul."
+  ],
+  [
+   "Mută în prezent: „Ieri am citit o poveste.”",
+   "Acum citesc o poveste.",
+   [
+    "Acum am citit o poveste.",
+    "Mâine voi citi o poveste.",
+    "Acum citeam o poveste."
+   ],
+   "Acum + citesc."
+  ],
+  [
+   "Mută în viitor: „Ieri am fost la teatru.”",
+   "Mâine voi fi la teatru.",
+   [
+    "Mâine am fost la teatru.",
+    "Acum sunt la teatru.",
+    "Mâine eram la teatru."
+   ],
+   "Am fost → voi fi."
+  ],
+  [
+   "Completează: „Anul trecut ___ în clasa a treia.” (eu, a fi)",
+   "am fost",
+   [
+    "sunt",
+    "voi fi",
+    "o să fiu"
+   ],
+   "Anul trecut cere trecutul."
+  ],
+  [
+   "Completează: „La anul ___ în clasa a cincea.” (eu, a fi)",
+   "voi fi",
+   [
+    "am fost",
+    "sunt",
+    "eram"
+   ],
+   "La anul cere viitorul."
+  ],
+  [
+   "Completează: „Acum ___ în clasa a patra.” (eu, a fi)",
+   "sunt",
+   [
+    "am fost",
+    "voi fi",
+    "eram"
+   ],
+   "Acum cere prezentul."
+  ],
+  [
+   "Care propoziție este la trecut?",
+   "Am urcat până la o cascadă.",
+   [
+    "Urcăm până la o cascadă.",
+    "Vom urca până la o cascadă.",
+    "O să urcăm la cascadă."
+   ],
+   "Am urcat = trecut."
+  ],
+  [
+   "Care propoziție este la viitor?",
+   "Mâine o să coborâm la lac.",
+   [
+    "Ieri am coborât la lac.",
+    "Acum coborâm la lac.",
+    "Coboram la lac."
+   ],
+   "O să coborâm = viitor."
+  ],
+  [
+   "Care propoziție este la prezent?",
+   "Acum stau lângă foc.",
+   [
+    "Ieri am stat lângă foc.",
+    "Voi sta lângă foc.",
+    "Stăteam lângă foc."
+   ],
+   "Stau = acum."
+  ],
+  [
+   "Ce greșeală are: „Ieri mergem la bunici.”?",
+   "ieri cere trecutul",
+   [
+    "mergem e la viitor",
+    "lipsește subiectul",
+    "nu e nicio greșeală"
+   ],
+   "Corect: Ieri am mers la bunici."
+  ],
+  [
+   "Corectează: „Ieri mergem la bunici.”",
+   "Ieri am mers la bunici.",
+   [
+    "Ieri vom merge la bunici.",
+    "Ieri mergeți la bunici.",
+    "Ieri merg la bunici mâine."
+   ],
+   "Ieri cere trecutul."
+  ],
+  [
+   "Corectează: „Mâine am plecat în excursie.”",
+   "Mâine vom pleca în excursie.",
+   [
+    "Mâine plecasem în excursie.",
+    "Ieri vom pleca în excursie.",
+    "Mâine am fost plecat."
+   ],
+   "Mâine cere viitorul."
+  ],
+  [
+   "„Mâine plec la bunici.” Verbul „plec” are forma de...",
+   "prezent, dar arată viitorul",
+   [
+    "trecut, dar arată prezentul",
+    "viitor, cu formă de viitor",
+    "trecut, cu sens de trecut"
+   ],
+   "Indiciul mâine arată viitorul."
+  ],
+  [
+   "„Am plecat” este la...",
+   "trecut",
+   [
+    "viitor",
+    "prezent",
+    "nu are timp"
+   ],
+   "Am plecat = s-a întâmplat."
+  ],
+  [
+   "„Am să plec” este la...",
+   "viitor",
+   [
+    "trecut",
+    "prezent",
+    "nu are timp"
+   ],
+   "Am să plec = o să plec."
+  ],
+  [
+   "De ce citim tot verbul, nu doar primul cuvânt?",
+   "„am” apare și la trecut, și la viitor",
+   [
+    "„am” arată mereu trecutul",
+    "primul cuvânt nu contează",
+    "e mai repede așa"
+   ],
+   "Am plecat (trecut) față de am să plec (viitor)."
+  ],
+  [
+   "Completează la viitor: tu ___ cânta",
+   "vei",
+   [
+    "voi",
+    "va",
+    "vor"
+   ],
+   "Tu vei cânta."
+  ],
+  [
+   "Completează la viitor: voi ___ cânta",
+   "veți",
+   [
+    "vom",
+    "vor",
+    "vei"
+   ],
+   "Voi veți cânta."
+  ],
+  [
+   "Completează la trecut: ei ___ cântat",
+   "au",
+   [
+    "a",
+    "am",
+    "ați"
+   ],
+   "Ei au cântat."
+  ],
+  [
+   "Completează la trecut: noi ___ cântat",
+   "am",
+   [
+    "ați",
+    "au",
+    "a"
+   ],
+   "Noi am cântat."
+  ],
+  [
+   "Ce timp folosim pentru „Ce facem de obicei duminica”?",
+   "prezentul",
+   [
+    "viitorul îngrijit",
+    "trecutul încheiat",
+    "niciun timp"
+   ],
+   "Duminica mergem la bunici."
+  ],
+  [
+   "Care propoziție e mereu adevărată și e la prezent?",
+   "Soarele răsare dimineața.",
+   [
+    "Soarele a răsărit ieri.",
+    "Soarele va răsări mâine.",
+    "Soarele răsărea ieri."
+   ],
+   "Prezentul arată ce e mereu adevărat."
+  ],
+  [
+   "Care propoziție arată o acțiune care se repeta în trecut?",
+   "În fiecare vară mergeam la mare.",
+   [
+    "Vara viitoare voi merge la mare.",
+    "Acum merg la mare.",
+    "Mâine o să merg la mare."
+   ],
+   "Mergeam = se repeta."
+  ],
+  [
+   "Care pereche e la același timp?",
+   "am citit – am scris",
+   [
+    "am citit – voi scrie",
+    "citesc – am scris",
+    "voi citi – scriu"
+   ],
+   "Amândouă sunt la trecut."
+  ],
+  [
+   "Care pereche e la același timp?",
+   "vom merge – vom vedea",
+   [
+    "am mers – vom vedea",
+    "mergem – am văzut",
+    "vom merge – vedem ieri"
+   ],
+   "Amândouă sunt la viitor."
+  ],
+  [
+   "În biletul Irinei, câte momente diferite sunt?",
+   "trei",
+   [
+    "unul",
+    "două",
+    "patru"
+   ],
+   "Ieri, acum, mâine."
+  ],
+  [
+   "Matei a notat în excursie: „Vizităm muzeul.” A doua zi scrie:",
+   "Ieri am vizitat muzeul.",
+   [
+    "Ieri vizităm muzeul.",
+    "Mâine vizităm muzeul.",
+    "Am să vizitez muzeul ieri."
+   ],
+   "A doua zi povestește la trecut."
+  ],
+  [
+   "Ce timp folosește un plan pentru vacanță?",
+   "viitorul",
+   [
+    "trecutul",
+    "doar prezentul",
+    "niciun timp"
+   ],
+   "Planul privește spre viitor."
+  ],
+  [
+   "Ce timp folosește Andrei când povestește o excursie de săptămâna trecută?",
+   "trecutul",
+   [
+    "viitorul",
+    "niciun timp",
+    "doar prezentul"
+   ],
+   "A fost, deci trecut."
+  ],
+  [
+   "Care indiciu se potrivește: „___ am fost la teatru.”?",
+   "Săptămâna trecută",
+   [
+    "Săptămâna viitoare",
+    "Mâine",
+    "Peste o oră"
+   ],
+   "Am fost cere un indiciu de trecut."
+  ],
+  [
+   "Care indiciu se potrivește: „___ vom pleca în tabără.”?",
+   "Vara viitoare",
+   [
+    "Vara trecută",
+    "Ieri",
+    "Odinioară"
+   ],
+   "Vom pleca cere un indiciu de viitor."
+  ],
+  [
+   "Care indiciu se potrivește: „___ citesc o carte.”?",
+   "Acum",
+   [
+    "Ieri",
+    "Anul trecut",
+    "Odinioară"
+   ],
+   "Citesc cere un indiciu de prezent."
+  ],
+  [
+   "Care e verbul la viitor în: „Ieri am cules mere, azi facem plăcintă, mâine o vom mânca.”?",
+   "vom mânca",
+   [
+    "am cules",
+    "facem",
+    "nu are viitor"
+   ],
+   "Vom mânca = mâine."
+  ],
+  [
+   "Care e verbul la trecut în aceeași propoziție: „Ieri am cules mere, azi facem plăcintă.”?",
+   "am cules",
+   [
+    "facem",
+    "azi",
+    "mere"
+   ],
+   "Am cules = ieri."
+  ],
+  [
+   "„Dragă bunico, de trei zile sunt la munte.” Verbul este la...",
+   "prezent",
+   [
+    "trecut",
+    "viitor",
+    "nu are verb"
+   ],
+   "Sunt = acum."
+  ],
+  [
+   "„Ieri am urcat până la o cascadă.” Ce indiciu de timp are?",
+   "ieri",
+   [
+    "cascadă",
+    "am urcat",
+    "până"
+   ],
+   "Ieri spune când."
+  ],
+  [
+   "Ce formă a viitorului este de zi cu zi?",
+   "o să citesc",
+   [
+    "voi citi",
+    "am citit",
+    "citeam"
+   ],
+   "O să și am să sunt forme de zi cu zi."
+  ],
+  [
+   "Care verb e la trecut?",
+   "construia",
+   [
+    "construiește",
+    "va construi",
+    "o să construiască"
+   ],
+   "Construia = în trecut, dura."
+  ],
+  [
+   "Care verb e la prezent?",
+   "construiește",
+   [
+    "a construit",
+    "va construi",
+    "construia"
+   ],
+   "Construiește = acum."
+  ],
+  [
+   "Care verb e la viitor?",
+   "vor construi",
+   [
+    "au construit",
+    "construiesc",
+    "construiau"
+   ],
+   "Vor construi = mai târziu."
+  ],
+  [
+   "Poate un text să aibă propoziții la timpuri diferite?",
+   "da, dacă fiecare spune alt moment",
+   [
+    "nu, niciodată",
+    "doar în poezii",
+    "doar în rețete"
+   ],
+   "Timpul se schimbă doar cu un motiv."
+  ],
+  [
+   "„Mergem la film diseară.” Ce arată indiciul „diseară”?",
+   "că acțiunea va avea loc mai târziu",
+   [
+    "că a fost ieri",
+    "că se repeta demult",
+    "că e mereu adevărat"
+   ],
+   "Prezentul are aici sens de viitor."
+  ],
+  [
+   "„Era o zi frumoasă.” Ce timp?",
+   "trecut",
+   [
+    "prezent",
+    "viitor",
+    "nu are timp"
+   ],
+   "Era = trecut."
+  ],
+  [
+   "„Va fi o zi frumoasă.” Ce timp?",
+   "viitor",
+   [
+    "trecut",
+    "prezent",
+    "nu are timp"
+   ],
+   "Va fi = viitor."
+  ]
+ ],
+ "greu": [
+  [
+   "Care propoziție amestecă greșit timpurile?",
+   "Ieri plouă și am stat în casă.",
+   [
+    "Ieri a plouat și am stat în casă.",
+    "Azi plouă și stau în casă.",
+    "Mâine va ploua și vom sta în casă."
+   ],
+   "Ieri cere trecutul la ambele verbe."
+  ],
+  [
+   "Care propoziție are timpurile bine folosite?",
+   "Ieri am găsit un pui, acum doarme, mâine îl vom duce la veterinar.",
+   [
+    "Ieri găsim un pui, acum a dormit, iar mâine îl ducem la veterinar ieri.",
+    "Ieri vom găsi un pui, acum doarme.",
+    "Acum am găsit un pui ieri."
+   ],
+   "Fiecare propoziție spune alt moment."
+  ],
+  [
+   "„Mâine plec la bunici.” Ce timp arată, de fapt, propoziția?",
+   "viitorul",
+   [
+    "prezentul, fiindcă „plec” e prezent",
+    "trecutul",
+    "niciun timp"
+   ],
+   "Indiciul mâine arată că acțiunea va urma."
+  ],
+  [
+   "Care propoziție are un verb la prezent cu sens de viitor?",
+   "Săptămâna viitoare mergem la munte.",
+   [
+    "Săptămâna trecută am mers la munte.",
+    "Acum merg la școală.",
+    "Apa fierbe la 100 de grade."
+   ],
+   "Mergem, dar săptămâna viitoare."
+  ],
+  [
+   "Care propoziție folosește prezentul pentru ceva mereu adevărat?",
+   "Pământul se învârte în jurul Soarelui.",
+   [
+    "Ieri Pământul s-a învârtit puțin mai repede.",
+    "Mâine voi învârti globul.",
+    "Mergem la munte mâine."
+   ],
+   "Prezentul arată adevăruri de mereu."
+  ],
+  [
+   "„Am plecat” și „am să plec”. Care e diferența?",
+   "primul e trecut, al doilea e viitor",
+   [
+    "amândouă sunt la trecut",
+    "amândouă sunt la viitor",
+    "primul e viitor, iar al doilea e trecut"
+   ],
+   "Citim tot verbul."
+  ],
+  [
+   "Transformă notițele lui Matei: „Urcăm în autobuz, vizităm muzeul.” (a doua zi)",
+   "Ieri am urcat în autobuz și am vizitat muzeul.",
+   [
+    "Ieri urcăm în autobuz și vizităm muzeul.",
+    "Ieri am urcat în autobuz și vizităm muzeul din oraș.",
+    "Mâine am urcat în autobuz și am vizitat."
+   ],
+   "Toate verbele trec la trecut."
+  ],
+  [
+   "Transformă în viitor: „Ieri am plantat un copac și l-am udat.”",
+   "Mâine vom planta un copac și îl vom uda.",
+   [
+    "Mâine am plantat un copac și l-am udat.",
+    "Mâine vom planta un copac și l-am udat bine, ieri.",
+    "Ieri vom planta un copac."
+   ],
+   "Toate verbele trec la viitor, cu indiciul."
+  ],
+  [
+   "Care rând arată verbul „a fi” la trecut, prezent și viitor, în ordine?",
+   "a fost, este, va fi",
+   [
+    "este, a fost, va fi",
+    "va fi, este, a fost",
+    "a fost, va fi, este"
+   ],
+   "Trecut, prezent, viitor."
+  ],
+  [
+   "Care rând arată „a cânta” la viitor, persoanele I–III singular?",
+   "voi cânta, vei cânta, va cânta",
+   [
+    "vom cânta, veți cânta, vor cânta",
+    "am cântat, ai cântat, a cântat",
+    "cânt, cânți, cântă"
+   ],
+   "Viitorul îngrijit, la singular."
+  ],
+  [
+   "În scrisoarea din tabără: „Mâine o să coborâm la lac.” Ce formă de viitor e?",
+   "forma de zi cu zi",
+   [
+    "forma îngrijită",
+    "o formă de trecut",
+    "o formă de prezent"
+   ],
+   "O să coborâm = vom coborî."
+  ],
+  [
+   "Cum scrii îngrijit „o să coborâm”?",
+   "vom coborî",
+   [
+    "am coborât",
+    "coborâm",
+    "coboram"
+   ],
+   "Forma îngrijită: vom coborî."
+  ],
+  [
+   "Cum scrii îngrijit „am să citesc”?",
+   "voi citi",
+   [
+    "am citit",
+    "citesc",
+    "citeam"
+   ],
+   "Am să citesc = voi citi."
+  ],
+  [
+   "Ce greșeală are: „Odinioară, în sat, oamenii vor tăia lemne.”?",
+   "odinioară cere trecutul",
+   [
+    "lipsește subiectul propoziției",
+    "tăia e la prezent",
+    "nu e nicio greșeală"
+   ],
+   "Corect: oamenii tăiau lemne."
+  ],
+  [
+   "Corectează: „Anul trecut vom merge la mare.”",
+   "Anul trecut am mers la mare.",
+   [
+    "Anul trecut mergem la mare.",
+    "Anul viitor am mers la mare.",
+    "Anul trecut o să mergem."
+   ],
+   "Anul trecut cere trecutul."
+  ],
+  [
+   "Ce timp folosim într-o rețetă de clătite?",
+   "prezentul: amestecăm, turnăm, întoarcem",
+   [
+    "trecutul: am amestecat, am turnat",
+    "viitorul: vom amesteca, vom turna",
+    "niciun timp, doar substantive"
+   ],
+   "Rețeta folosește prezentul."
+  ],
+  [
+   "Ce timp folosim într-o invitație la ziua ta?",
+   "viitorul: vom sărbători sâmbătă",
+   [
+    "trecutul: am sărbătorit sâmbătă",
+    "doar prezentul obiceiului",
+    "timpul poveștilor: era odată"
+   ],
+   "Invitația privește spre viitor."
+  ],
+  [
+   "Care text e un jurnal scris seara?",
+   "Azi am mers la piață și am cumpărat mere.",
+   [
+    "Mâine voi merge la piață.",
+    "Amestecăm făina cu ouăle și laptele.",
+    "Vă invităm sâmbătă la serbare."
+   ],
+   "Jurnalul spune ce a fost."
+  ],
+  [
+   "De ce începe povestea cu „A fost odată”?",
+   "povestea spune ce s-a petrecut demult",
+   [
+    "povestea spune ce se va petrece mâine",
+    "povestea e la prezent",
+    "e o regulă fără motiv"
+   ],
+   "Poveștile folosesc trecutul."
+  ],
+  [
+   "„Acum citesc, ieri am citit, mâine voi citi.” Ce s-a schimbat de la o propoziție la alta?",
+   "verbul și indiciul de timp",
+   [
+    "subiectul și obiectul",
+    "doar punctul",
+    "numele cărții"
+   ],
+   "Restul rămâne la fel."
+  ],
+  [
+   "„Seara citesc o poveste.” De ce e la prezent, deși nu se întâmplă chiar acum?",
+   "arată un obicei",
+   [
+    "e o greșeală de exprimare",
+    "arată trecutul",
+    "arată viitorul"
+   ],
+   "Prezentul arată și ce facem de obicei."
+  ],
+  [
+   "Care propoziție arată o acțiune încheiată în trecut?",
+   "Am terminat tema.",
+   [
+    "Terminam tema când a sunat.",
+    "Termin tema.",
+    "Voi termina tema."
+   ],
+   "Am terminat = gata."
+  ],
+  [
+   "Care propoziție arată o acțiune care dura în trecut?",
+   "Citeam când a sunat telefonul.",
+   [
+    "Am citit cartea toată.",
+    "Citesc acum.",
+    "Voi citi diseară."
+   ],
+   "Citeam = dura."
+  ],
+  [
+   "Câte verbe la trecut sunt în: „Ieri am mers în parc, am alergat și am râs.”?",
+   "trei",
+   [
+    "unul",
+    "două",
+    "patru"
+   ],
+   "Am mers, am alergat, am râs."
+  ],
+  [
+   "Câte timpuri diferite sunt în: „Ieri am fost obosit, azi sunt bine, mâine voi alerga.”?",
+   "trei",
+   [
+    "unul",
+    "două",
+    "patru"
+   ],
+   "Trecut, prezent, viitor."
+  ],
+  [
+   "„Ieri am vizitat muzeul și mâine vom merge la teatru.” E corect?",
+   "da, fiecare parte spune alt moment",
+   [
+    "nu, trebuie totul la trecut",
+    "nu, trebuie totul la viitor",
+    "nu, lipsește prezentul din propoziție"
+   ],
+   "Timpul se schimbă cu motiv."
+  ],
+  [
+   "„Dragă bunico, ieri am urcat până la o cascadă. Acum stau lângă foc.” De ce se schimbă timpul?",
+   "propozițiile spun momente diferite",
+   [
+    "e o greșeală de scriere a copilului",
+    "scrisoarea e o rețetă",
+    "bunica a cerut așa"
+   ],
+   "Ieri – trecut, acum – prezent."
+  ],
+  [
+   "Care cuvânt dintr-o propoziție te ajută cel mai sigur să alegi timpul?",
+   "indiciul de timp, ca ieri sau mâine",
+   [
+    "primul substantiv din propoziție",
+    "semnul de punctuație de la final",
+    "numele personajului"
+   ],
+   "Indiciul spune când."
+  ],
+  [
+   "„Voi” din „voi pleca” arată...",
+   "viitorul",
+   [
+    "trecutul",
+    "pronumele voi, copiii",
+    "prezentul"
+   ],
+   "Voi pleca = eu, în viitor."
+  ],
+  [
+   "Completează: „Când eram mic, ___ cu trotineta.” (a merge)",
+   "mergeam",
+   [
+    "voi merge",
+    "merg",
+    "o să merg"
+   ],
+   "Când eram mic = trecut, se repeta."
+  ],
+  [
+   "Completează: „Peste o săptămână ___ vacanța.” (a începe)",
+   "va începe",
+   [
+    "a început",
+    "începea",
+    "a fost început"
+   ],
+   "Peste o săptămână = viitor."
+  ],
+  [
+   "Completează: „Ieri, după ploaie, ___ un curcubeu.” (a apărea)",
+   "a apărut",
+   [
+    "apare",
+    "va apărea",
+    "o să apară"
+   ],
+   "Ieri cere trecutul."
+  ],
+  [
+   "Care propoziție are un timp greșit?",
+   "Mâine am fost la dentist.",
+   [
+    "Mâine voi fi la dentist.",
+    "Ieri am fost la dentist.",
+    "Acum sunt la dentist."
+   ],
+   "Mâine nu se potrivește cu am fost."
+  ],
+  [
+   "Care propoziție este corectă?",
+   "Acum ninge și copiii fac un om de zăpadă.",
+   [
+    "Acum a nins și copiii vor face un om de zăpadă mare.",
+    "Acum ninge și copiii au făcut ieri.",
+    "Acum va ninge și copiii făceau."
+   ],
+   "Ambele verbe arată prezentul."
+  ],
+  [
+   "„Am să-ți scriu din tabără.” Cum spui la fel, cu forma îngrijită?",
+   "Îți voi scrie din tabără.",
+   [
+    "Ți-am scris din tabără.",
+    "Îți scriu din tabără ieri.",
+    "Îți scriam din tabără."
+   ],
+   "Am să scriu = voi scrie."
+  ],
+  [
+   "„Bunica făcea plăcinte în fiecare duminică.” Ce arată verbul?",
+   "o acțiune care se repeta în trecut",
+   [
+    "o acțiune de acum",
+    "o acțiune viitoare",
+    "o acțiune încheiată o singură dată, ieri"
+   ],
+   "Făcea = se repeta."
+  ],
+  [
+   "Ce timp folosește un afiș pentru concertul de sâmbăta viitoare?",
+   "viitorul",
+   [
+    "trecutul",
+    "timpul poveștilor",
+    "doar prezentul obiceiurilor"
+   ],
+   "Afișul privește spre ce va fi."
+  ],
+  [
+   "Dacă mutăm „Copiii au făcut un om de zăpadă.” în prezent, ce cuvinte rămân la fel?",
+   "copiii, un om de zăpadă",
+   [
+    "au făcut",
+    "tot rândul",
+    "niciun cuvânt"
+   ],
+   "Doar verbul și indiciul se schimbă."
+  ],
+  [
+   "Ce verb trebuie schimbat: „Ieri am mers la piață și cumpărăm cireșe.”?",
+   "cumpărăm → am cumpărat",
+   [
+    "am mers → mergem",
+    "ieri → mâine",
+    "piață → piețe"
+   ],
+   "Ieri cere trecutul la ambele verbe."
+  ],
+  [
+   "Care e ordinea corectă pe axa timpului?",
+   "ieri, azi, mâine",
+   [
+    "mâine, azi, ieri",
+    "azi, ieri, mâine",
+    "ieri, mâine, azi"
+   ],
+   "Trecut, prezent, viitor."
+  ],
+  [
+   "Unde stă „anul trecut” pe axa timpului?",
+   "înaintea clipei în care vorbim",
+   [
+    "după clipa în care vorbim, la dreapta",
+    "chiar în clipa în care vorbim",
+    "în afara axei"
+   ],
+   "Anul trecut = trecut."
+  ],
+  [
+   "Unde stă „la anul” pe axa timpului?",
+   "după clipa în care vorbim",
+   [
+    "înaintea clipei în care vorbim",
+    "chiar în clipa în care vorbim",
+    "la începutul axei"
+   ],
+   "La anul = viitor."
+  ],
+  [
+   "Care verb nu e la trecut?",
+   "vom construi",
+   [
+    "am construit",
+    "construia",
+    "a construit"
+   ],
+   "Vom construi e viitor."
+  ],
+  [
+   "Care verb nu e la viitor?",
+   "am construit",
+   [
+    "voi construi",
+    "o să construiesc",
+    "am să construiesc"
+   ],
+   "Am construit e trecut."
+  ],
+  [
+   "Ce timp ar folosi un ghid care spune „Castelul a fost construit acum 500 de ani”?",
+   "trecutul",
+   [
+    "viitorul",
+    "prezentul",
+    "niciun timp"
+   ],
+   "A fost construit demult."
+  ],
+  [
+   "Care e sensul propoziției „Trenul pleacă la ora 8, mâine.”?",
+   "o acțiune viitoare, spusă cu prezentul",
+   [
+    "o acțiune din trecut, încheiată ieri",
+    "o acțiune care se repeta",
+    "un adevăr de mereu"
+   ],
+   "Indiciul mâine arată viitorul."
+  ],
+  [
+   "Ce face Bipo când spune: „Restul propoziției rămâne cum era”?",
+   "explică că doar verbul și indiciul arată timpul",
+   [
+    "explică că se schimbă toate cuvintele",
+    "explică cum se scrie un titlu",
+    "explică ce e un substantiv"
+   ],
+   "Florile tot flori rămân."
+  ],
+  [
+   "Ce timp potrivești într-o știre despre un meci de ieri?",
+   "trecutul: echipa a câștigat",
+   [
+    "viitorul: echipa va câștiga",
+    "prezentul: echipa câștigă mereu",
+    "timpul poveștilor: era odată"
+   ],
+   "Meciul s-a petrecut deja."
+  ],
+  [
+   "Care propoziție are verbul la viitor fără cuvintele „voi, vei, va”?",
+   "O să ningă la noapte.",
+   [
+    "Ninge acum, peste tot.",
+    "A nins toată noaptea trecută.",
+    "Ningea demult."
+   ],
+   "O să ningă = viitor."
+  ],
+  [
+   "Câte cuvinte are verbul „am să plec”?",
+   "trei",
+   [
+    "unul",
+    "două",
+    "patru"
+   ],
+   "Am + să + plec."
+  ],
+  [
+   "Ana scrie: „Ieri am mers la zoo. Văd un elefant.” Ce trebuie corectat?",
+   "„văd” → „am văzut”",
+   [
+    "„am mers” → „merg”",
+    "„ieri” → „mâine”",
+    "nimic, e corect"
+   ],
+   "Același moment, același timp."
+  ],
+  [
+   "„În vacanța trecută am învățat să înot.” Ce indiciu arată timpul?",
+   "în vacanța trecută",
+   [
+    "am învățat",
+    "să înot",
+    "vacanța"
+   ],
+   "Indiciul spune când."
+  ],
+  [
+   "Ce timp folosești când îi explici unui prieten regulile unui joc?",
+   "prezentul",
+   [
+    "trecutul",
+    "viitorul îngrijit",
+    "timpul poveștilor"
+   ],
+   "Regulile sunt mereu valabile."
+  ]
+ ]
+}

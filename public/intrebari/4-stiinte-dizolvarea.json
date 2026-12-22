@@ -1,0 +1,1648 @@
+{
+ "id": "4-stiinte-dizolvarea",
+ "titlu": "Dizolvarea și influența temperaturii asupra ei",
+ "clasa": 4,
+ "materie": "stiinte",
+ "usor": [
+  [
+   "Ce face zahărul pus în ceai?",
+   "se dizolvă",
+   [
+    "se topește ca gheața",
+    "se face nisip",
+    "se evaporă"
+   ],
+   "Apa îi desprinde părticelele și le împrăștie.",
+   "🍵"
+  ],
+  [
+   "Cum se numește lichidul în care se dizolvă zahărul, ca apa?",
+   "dizolvant",
+   [
+    "soluție",
+    "substanță dizolvată",
+    "sediment"
+   ],
+   "Apa este dizolvantul."
+  ],
+  [
+   "Cum se numește materialul care se dizolvă, ca zahărul?",
+   "substanță dizolvată",
+   [
+    "dizolvant",
+    "soluție",
+    "filtrat"
+   ],
+   "Zahărul este substanța dizolvată."
+  ],
+  [
+   "Ce formează împreună apa și zahărul dizolvat?",
+   "o soluție",
+   [
+    "un sediment",
+    "un filtru",
+    "o sită"
+   ],
+   "Dizolvantul și substanța dizolvată formează o soluție."
+  ],
+  [
+   "Ceaiul îndulcit este o soluție.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Zahărul e dizolvat în ceai."
+  ],
+  [
+   "Cum este o soluție?",
+   "limpede",
+   [
+    "tulbure, ca laptele",
+    "cu nisip la fund",
+    "cu straturi de ulei"
+   ],
+   "Prin soluție vedem."
+  ],
+  [
+   "Sarea se dizolvă în apă.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Sarea este solubilă în apă.",
+   "🧂"
+  ],
+  [
+   "Ce material NU se dizolvă în apă?",
+   "nisipul",
+   [
+    "sarea",
+    "zahărul",
+    "mierea"
+   ],
+   "Nisipul este insolubil în apă."
+  ],
+  [
+   "Ce material se dizolvă în apă?",
+   "mierea",
+   [
+    "nisipul",
+    "uleiul",
+    "pietricelele"
+   ],
+   "Mierea este solubilă, dar se dizolvă mai încet.",
+   "🍯"
+  ],
+  [
+   "Cum spunem despre un material care se dizolvă în apă?",
+   "solubil",
+   [
+    "insolubil",
+    "saturat",
+    "topit"
+   ],
+   "Solubil înseamnă că se dizolvă."
+  ],
+  [
+   "Cum spunem despre un material care NU se dizolvă în apă?",
+   "insolubil",
+   [
+    "solubil",
+    "dizolvant",
+    "soluție"
+   ],
+   "Nisipul și uleiul sunt insolubile."
+  ],
+  [
+   "Unde ajunge nisipul pus în apă?",
+   "la fund",
+   [
+    "deasupra apei",
+    "dispare",
+    "se împrăștie în apă"
+   ],
+   "Nisipul nu se dizolvă și cade la fund."
+  ],
+  [
+   "Unde se adună uleiul pus în apă?",
+   "deasupra apei",
+   [
+    "la fundul paharului",
+    "se dizolvă",
+    "în mijlocul apei"
+   ],
+   "Uleiul nu se dizolvă.",
+   "🫒"
+  ],
+  [
+   "În ce apă se dizolvă mai repede zahărul?",
+   "în apa caldă",
+   [
+    "în apa rece",
+    "în apa cu gheață",
+    "la fel în toate"
+   ],
+   "Căldura grăbește dizolvarea.",
+   "☕"
+  ],
+  [
+   "Ce ne ajută să dizolvăm mai repede zahărul?",
+   "amestecarea",
+   [
+    "să lăsăm paharul nemișcat",
+    "să punem gheață",
+    "să punem nisip"
+   ],
+   "Lingurița aduce apă nouă lângă zahăr.",
+   "🥄"
+  ],
+  [
+   "Ce se dizolvă mai repede: zahărul tos sau cubul de zahăr?",
+   "zahărul tos",
+   [
+    "cubul de zahăr",
+    "la fel de repede",
+    "niciunul"
+   ],
+   "Boabele mici se dizolvă mai repede."
+  ],
+  [
+   "Cum arată apa cu făină?",
+   "albă și tulbure",
+   [
+    "limpede și transparentă",
+    "dulce și galbenă",
+    "fără nicio schimbare"
+   ],
+   "Făina nu se dizolvă."
+  ],
+  [
+   "Făina se dizolvă în apă.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Făina se așază încet la fund."
+  ],
+  [
+   "Când nu se mai dizolvă zahărul oricât amestecăm, soluția este ___.",
+   "saturată",
+   [
+    "limpede",
+    "colorată",
+    "topită"
+   ],
+   "Apa nu mai poate primi zahăr."
+  ],
+  [
+   "Gheața se dizolvă la căldură.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Gheața se topește; zahărul se dizolvă."
+  ],
+  [
+   "Ce face gheața la căldură?",
+   "se topește",
+   [
+    "se dizolvă",
+    "se cerne",
+    "se filtrează"
+   ],
+   "Din solid devine lichid.",
+   "🧊"
+  ],
+  [
+   "Dizolvat înseamnă dispărut.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Substanța dizolvată e tot acolo."
+  ],
+  [
+   "Din ce e făcut orice material?",
+   "din părticele foarte mici",
+   [
+    "din apă",
+    "din sare",
+    "din aer cald"
+   ],
+   "Părticelele nu se văd nici cu lupa."
+  ],
+  [
+   "Ce face apa cu părticelele zahărului?",
+   "le desprinde și le împrăștie",
+   [
+    "le lipește între ele",
+    "le face mai mari",
+    "le aruncă afară"
+   ],
+   "Așa se dizolvă zahărul."
+  ],
+  [
+   "De ce e ceaiul dulce peste tot, nu doar la fund?",
+   "zahărul s-a împrăștiat în apă",
+   [
+    "zahărul stă doar la fund",
+    "ceaiul a fost fiert",
+    "lingurița e dulce"
+   ],
+   "Părticelele zahărului sunt peste tot."
+  ],
+  [
+   "Cine pregătește apa caldă la experiment?",
+   "un adult",
+   [
+    "copilul singur",
+    "colegul de bancă",
+    "nimeni"
+   ],
+   "Apa caldă poate arde."
+  ],
+  [
+   "Gustăm zahărul la experiment.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "În laborator nu gustăm nimic."
+  ],
+  [
+   "Ce facem cu apa vărsată pe masă?",
+   "o ștergem imediat",
+   [
+    "o lăsăm acolo",
+    "mai vărsăm",
+    "o gustăm"
+   ],
+   "Așa nu alunecă nimeni."
+  ],
+  [
+   "Ce materiale sunt solubile în apă?",
+   "sarea și zahărul",
+   [
+    "nisipul și uleiul",
+    "pietricelele și nisipul",
+    "uleiul și făina"
+   ],
+   "Ele se dizolvă."
+  ],
+  [
+   "Ce materiale sunt insolubile în apă?",
+   "nisipul și uleiul",
+   [
+    "sarea și zahărul",
+    "mierea și sarea",
+    "zahărul și mierea"
+   ],
+   "Ele nu se dizolvă."
+  ],
+  [
+   "Cum facem siropul?",
+   "mult zahăr în apă încălzită",
+   [
+    "puțin zahăr în apă cu gheață",
+    "nisip în apă rece",
+    "ulei în apă"
+   ],
+   "În apa caldă se dizolvă mult zahăr."
+  ],
+  [
+   "Ce sunt bulele din apa minerală?",
+   "un gaz dizolvat",
+   [
+    "bucăți de sare",
+    "boabe de nisip",
+    "picături de ulei"
+   ],
+   "Gazul e dizolvat în apă.",
+   "🫧"
+  ],
+  [
+   "Când răsuflă mai repede sucul acidulat?",
+   "la cald",
+   [
+    "la rece",
+    "în frigider",
+    "niciodată"
+   ],
+   "Gazele se dizolvă mai puțin în apa caldă."
+  ],
+  [
+   "Unde punem zahărul ca să se dizolve repede?",
+   "în ceaiul cald",
+   [
+    "în ceaiul rece",
+    "în ceaiul cu gheață",
+    "pe farfurie"
+   ],
+   "În apa caldă se dizolvă repede."
+  ],
+  [
+   "O soluție poate fi colorată.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Ceaiul e colorat, dar limpede."
+  ],
+  [
+   "Se așază ceva la fundul unei soluții, după o zi?",
+   "nu",
+   [
+    "da, mult nisip",
+    "da, toată sarea",
+    "da, făina"
+   ],
+   "Într-o soluție nimic nu se așază."
+  ],
+  [
+   "Ce arată cântarul după ce dizolvăm sarea în apă?",
+   "cât apa și sarea la un loc",
+   [
+    "doar cât apa",
+    "doar cât sarea",
+    "mai puțin decât apa"
+   ],
+   "Sarea nu a dispărut.",
+   "⚖️"
+  ],
+  [
+   "Cum recuperăm sarea dizolvată în apă?",
+   "prin evaporare",
+   [
+    "prin cernere",
+    "cu magnetul",
+    "prin filtrare"
+   ],
+   "Apa pleacă, sarea rămâne."
+  ],
+  [
+   "Care sunt cele trei ajutoare ale dizolvării?",
+   "căldura, amestecarea, mărunțirea",
+   [
+    "frigul, liniștea, bucățile mari",
+    "gheața, nisipul, uleiul",
+    "sita, magnetul, filtrul"
+   ],
+   "Toate grăbesc dizolvarea."
+  ],
+  [
+   "Ce face lingurița când amestecăm?",
+   "aduce apă nouă lângă zahăr",
+   [
+    "oprește dizolvarea",
+    "face zahărul mai mare",
+    "răcește apa"
+   ],
+   "Așa zahărul se dizolvă mai repede."
+  ],
+  [
+   "Câte ajutoare ale dizolvării am învățat?",
+   "trei",
+   [
+    "unul",
+    "două",
+    "cinci"
+   ],
+   "Căldura, amestecarea și mărunțirea."
+  ],
+  [
+   "Ce se întâmplă cu zahărul în plus, într-o soluție saturată?",
+   "rămâne la fund",
+   [
+    "se dizolvă oricum",
+    "plutește deasupra",
+    "se evaporă"
+   ],
+   "Apa nu mai poate primi."
+  ],
+  [
+   "Cu ce putem vedea părticelele zahărului dizolvat?",
+   "cu nimic, nici cu lupa",
+   [
+    "cu ochiul liber",
+    "cu lupa mică",
+    "cu ochelarii de soare"
+   ],
+   "Părticelele sunt foarte, foarte mici."
+  ],
+  [
+   "Cum se spune corect: zahărul se topește sau se dizolvă în ceai?",
+   "se dizolvă",
+   [
+    "se topește",
+    "se evaporă",
+    "se cerne"
+   ],
+   "Cercetătorii spun că zahărul se dizolvă."
+  ],
+  [
+   "Ce material se dizolvă mai încet, pentru că e gros?",
+   "mierea",
+   [
+    "sarea fină",
+    "zahărul tos",
+    "nisipul"
+   ],
+   "Mierea e groasă, dar se dizolvă dacă amestecăm."
+  ],
+  [
+   "Unde plutește făina, în apă?",
+   "în bucățele, tulburând apa",
+   [
+    "nicăieri, s-a dizolvat",
+    "deasupra, ca uleiul",
+    "doar la suprafață"
+   ],
+   "Apoi se așază la fund."
+  ],
+  [
+   "Ce gust are apa în care s-a dizolvat sarea?",
+   "sărat",
+   [
+    "dulce",
+    "fără gust",
+    "amar"
+   ],
+   "Sarea e tot acolo."
+  ],
+  [
+   "Ce culoare are ceaiul îndulcit?",
+   "colorat, dar limpede",
+   [
+    "alb și tulbure",
+    "negru și opac",
+    "fără culoare mereu"
+   ],
+   "Soluțiile pot fi colorate."
+  ],
+  [
+   "În ce apă se dizolvă mai mult zahăr?",
+   "în apa caldă",
+   [
+    "în apa rece",
+    "în apa înghețată",
+    "la fel în oricare"
+   ],
+   "Căldura crește cât se dizolvă."
+  ],
+  [
+   "Ce faci ca să faci limonadă rece cu zahărul dizolvat?",
+   "dizolv zahărul în puțină apă caldă",
+   [
+    "pun zahărul direct pe gheață",
+    "pun cuburi întregi în apa rece",
+    "nu amestec deloc"
+   ],
+   "Apoi adaug apa rece și lămâia.",
+   "🍋"
+  ],
+  [
+   "Ce rămâne la fund când pui pietricele în apă?",
+   "pietricelele",
+   [
+    "nimic",
+    "sarea",
+    "zahărul"
+   ],
+   "Pietricelele sunt insolubile."
+  ],
+  [
+   "Ce înseamnă „insolubil în apă”?",
+   "nu se dizolvă în apă",
+   [
+    "se dizolvă foarte repede",
+    "se topește în apă",
+    "plutește mereu"
+   ],
+   "Nisipul este insolubil."
+  ],
+  [
+   "Ce înseamnă „solubil în apă”?",
+   "se dizolvă în apă",
+   [
+    "nu se dizolvă deloc",
+    "se topește la căldură",
+    "cade la fund"
+   ],
+   "Sarea este solubilă."
+  ],
+  [
+   "Ce se dizolvă în apă: uleiul sau mierea?",
+   "mierea",
+   [
+    "uleiul",
+    "amândouă",
+    "niciunul"
+   ],
+   "Uleiul nu se dizolvă."
+  ]
+ ],
+ "normal": [
+  [
+   "Ce se întâmplă cu zahărul când se dizolvă în apă?",
+   "apa îi desprinde părticelele",
+   [
+    "zahărul dispare pentru totdeauna din pahar",
+    "zahărul se face gheață",
+    "zahărul se transformă în apă"
+   ],
+   "Părticelele lui se amestecă printre ale apei."
+  ],
+  [
+   "Care este diferența dintre a se topi și a se dizolva?",
+   "topirea e trecerea din solid în lichid",
+   [
+    "e același lucru, spus în două feluri",
+    "dizolvarea se face doar la frig",
+    "topirea are loc doar în apă"
+   ],
+   "Zahărul se dizolvă, gheața se topește."
+  ],
+  [
+   "Ce exemplu este topire, nu dizolvare?",
+   "gheața devine apă la căldură",
+   [
+    "sarea pusă în supa fierbinte",
+    "zahărul în ceai",
+    "mierea în lapte cald"
+   ],
+   "Gheața trece din solid în lichid."
+  ],
+  [
+   "Ce exemplu este dizolvare, nu topire?",
+   "sarea în supă",
+   [
+    "ciocolata la soare",
+    "gheața pe trotuar",
+    "untul în tigaie"
+   ],
+   "Sarea se împrăștie în supă."
+  ],
+  [
+   "Cum recunoaștem o soluție?",
+   "e limpede și nimic nu se așază",
+   [
+    "e mereu albă și tulbure",
+    "are straturi de ulei deasupra apei",
+    "are nisip la fund"
+   ],
+   "Soluția poate fi colorată, dar e limpede."
+  ],
+  [
+   "De ce apa cu făină NU e o soluție?",
+   "e tulbure, iar făina se așază la fund",
+   [
+    "e prea dulce ca să fie soluție",
+    "e limpede ca apa",
+    "făina s-a dizolvat complet și a dispărut"
+   ],
+   "Făina nu s-a dizolvat."
+  ],
+  [
+   "Care amestec este o soluție?",
+   "apa cu sare",
+   [
+    "apa cu nisip",
+    "apa cu ulei",
+    "apa cu făină"
+   ],
+   "Sarea se dizolvă."
+  ],
+  [
+   "Care amestec NU este o soluție?",
+   "apa cu nisip",
+   [
+    "apa cu zahăr",
+    "apa cu sare",
+    "apa cu miere"
+   ],
+   "Nisipul se așază la fund."
+  ],
+  [
+   "Ce înseamnă că o soluție e saturată?",
+   "nu mai poate dizolva nimic în plus",
+   [
+    "e foarte limpede și colorată frumos",
+    "e foarte caldă",
+    "e colorată"
+   ],
+   "Ce e în plus rămâne la fund."
+  ],
+  [
+   "Cum poți dizolva zahărul rămas la fundul unei soluții saturate?",
+   "încălzind puțin soluția",
+   [
+    "punând câteva cuburi de gheață în ea",
+    "lăsând-o nemișcată",
+    "adăugând nisip"
+   ],
+   "Apa caldă dizolvă mai mult zahăr."
+  ],
+  [
+   "De ce zahărul se dizolvă mai repede în apa caldă?",
+   "părticelele apei se mișcă mai repede",
+   [
+    "apa caldă e mai dulce decât apa rece",
+    "zahărul se topește la cald",
+    "apa caldă e mai grea"
+   ],
+   "Ele lovesc zahărul mai des."
+  ],
+  [
+   "La ce material căldura NU schimbă mult cât se dizolvă?",
+   "sarea",
+   [
+    "zahărul",
+    "mierea",
+    "siropul"
+   ],
+   "Sarea se dizolvă mai repede la cald, dar nu mult mai multă."
+  ],
+  [
+   "De ce zahărul tos se dizolvă mai repede decât cubul?",
+   "apa atinge toate bucățile mici",
+   [
+    "zahărul tos e mai dulce decât cubul",
+    "cubul e mai ușor",
+    "zahărul tos e mai cald"
+   ],
+   "Apa atinge toate bucățile deodată."
+  ],
+  [
+   "De ce amestecarea grăbește dizolvarea?",
+   "aduce mereu apă nouă lângă zahăr",
+   [
+    "răcește apa din pahar și o face mai dulce",
+    "face zahărul mai mare",
+    "oprește apa din mișcare"
+   ],
+   "Zahărul întâlnește mereu apă nouă."
+  ],
+  [
+   "Care sunt cele trei materiale solubile din experimentul cu cinci pahare?",
+   "sare, zahăr, miere",
+   [
+    "nisip, ulei, sare",
+    "zahăr, nisip, miere",
+    "ulei, miere, nisip"
+   ],
+   "Nisipul și uleiul sunt insolubile."
+  ],
+  [
+   "De ce mierea se dizolvă mai încet decât zahărul?",
+   "este groasă",
+   [
+    "este insolubilă",
+    "este mai rece",
+    "este mai mică"
+   ],
+   "Dacă amestecăm, se dizolvă toată."
+  ],
+  [
+   "Ce înseamnă un test corect?",
+   "schimbăm un singur lucru",
+   [
+    "schimbăm toate lucrurile deodată",
+    "nu schimbăm nimic",
+    "ghicim rezultatul"
+   ],
+   "Numai așa știm ce a produs diferența."
+  ],
+  [
+   "Vrei să afli dacă amestecarea grăbește dizolvarea sării. Ce schimbi?",
+   "doar amestecarea",
+   [
+    "apa și sarea",
+    "temperatura și paharele",
+    "toate odată"
+   ],
+   "Apa, sarea, temperatura și paharele rămân la fel."
+  ],
+  [
+   "Trei cuburi de zahăr: în apă rece, călduță și caldă. Care se dizolvă primul?",
+   "cel din apa caldă",
+   [
+    "cel din apa rece",
+    "cel din apa călduță",
+    "toate deodată"
+   ],
+   "Cu cât apa e mai caldă, cu atât mai repede."
+  ],
+  [
+   "Trei cuburi de zahăr: în apă rece, călduță și caldă. Care se dizolvă ultimul?",
+   "cel din apa rece",
+   [
+    "cel din apa caldă",
+    "cel din apa călduță",
+    "toate deodată"
+   ],
+   "Apa rece dizolvă cel mai încet."
+  ],
+  [
+   "Care este ordinea corectă a lucrului cu tabelul?",
+   "predicție, observație, concluzie",
+   [
+    "concluzie, observație, predicție",
+    "observație, predicție, concluzie",
+    "concluzie, predicție, observație"
+   ],
+   "Întâi spunem ce credem, apoi observăm."
+  ],
+  [
+   "Cântărești 200 g de apă și 20 g de sare. Cât arată cântarul după dizolvare?",
+   "220 g",
+   [
+    "200 g",
+    "20 g",
+    "180 g"
+   ],
+   "Sarea nu dispare."
+  ],
+  [
+   "De ce sucul acidulat răsuflă repede la cald?",
+   "gazele se dizolvă mai puțin în apa caldă",
+   [
+    "gazele se dizolvă mult mai mult la cald",
+    "zahărul iese din suc",
+    "sticla se topește"
+   ],
+   "Gazele se poartă invers față de zahăr."
+  ],
+  [
+   "Cum se poartă gazele, față de zahăr, când apa se încălzește?",
+   "se dizolvă mai puțin",
+   [
+    "se dizolvă mult mai mult",
+    "se dizolvă la fel",
+    "se topesc ca gheața"
+   ],
+   "Bulele ies din apa caldă."
+  ],
+  [
+   "De ce punem zahărul în ceai cât e cald?",
+   "în ceaiul cald se dizolvă repede",
+   [
+    "în ceaiul rece se dizolvă mai repede",
+    "zahărul se topește doar la cald",
+    "ceaiul rece nu e dulce"
+   ],
+   "În ceaiul rece ar sta la fund."
+  ],
+  [
+   "Cum se numește apa cu zahăr dizolvat?",
+   "soluție",
+   [
+    "sediment",
+    "filtrat",
+    "amestec tulbure"
+   ],
+   "Zahărul e dizolvat în apă."
+  ],
+  [
+   "În soluția de ceai îndulcit, care este dizolvantul?",
+   "apa",
+   [
+    "zahărul",
+    "lingurița",
+    "cana"
+   ],
+   "Apa este lichidul în care se dizolvă zahărul."
+  ],
+  [
+   "În apa sărată, care este substanța dizolvată?",
+   "sarea",
+   [
+    "apa",
+    "paharul",
+    "lingurița"
+   ],
+   "Sarea se dizolvă în apă."
+  ],
+  [
+   "Ce rămâne pe farfurie după ce apa sărată se evaporă?",
+   "sarea",
+   [
+    "nimic",
+    "nisip",
+    "zahăr"
+   ],
+   "Sarea nu se evaporă."
+  ],
+  [
+   "Ce adaugă un adult când face siropul?",
+   "apă încălzită",
+   [
+    "cuburi de gheață",
+    "nisip fin",
+    "ulei de floarea-soarelui"
+   ],
+   "În apa caldă se dizolvă mult zahăr."
+  ],
+  [
+   "De ce nu atingem apa fierbinte la experiment?",
+   "ne poate arde",
+   [
+    "e prea dulce",
+    "se dizolvă",
+    "e prea limpede"
+   ],
+   "Apa caldă o pregătește un adult."
+  ],
+  [
+   "Ce se întâmplă cu uleiul pus în apă, oricât amestecăm?",
+   "se strânge deasupra",
+   [
+    "se dizolvă complet în apă",
+    "se duce la fundul paharului",
+    "devine o soluție"
+   ],
+   "Uleiul este insolubil în apă."
+  ],
+  [
+   "Ce face o soluție lăsată o zi pe masă?",
+   "rămâne limpede, nimic nu se așază",
+   [
+    "se separă în două straturi diferite, unul peste altul",
+    "se tulbură toată",
+    "se face gheață"
+   ],
+   "Așa recunoaștem o soluție."
+  ],
+  [
+   "De ce nu mai vedem sarea dizolvată, deși e în apă?",
+   "părticelele ei sunt foarte mici",
+   [
+    "sarea a dispărut de tot din apă",
+    "sarea s-a transformat în apă",
+    "sarea s-a evaporat"
+   ],
+   "Nu le vedem nici cu lupa."
+  ],
+  [
+   "Care dintre acestea grăbește dizolvarea?",
+   "mărunțirea",
+   [
+    "răcirea apei",
+    "bucățile mari",
+    "lăsarea nemișcată"
+   ],
+   "Bucățile mici se dizolvă mai repede."
+  ],
+  [
+   "Care dintre acestea NU grăbește dizolvarea?",
+   "răcirea apei",
+   [
+    "amestecarea",
+    "mărunțirea",
+    "încălzirea apei"
+   ],
+   "Apa rece dizolvă mai încet."
+  ],
+  [
+   "Ce material se dizolvă: piperul măcinat sau zahărul?",
+   "zahărul",
+   [
+    "piperul măcinat",
+    "amândouă",
+    "niciunul"
+   ],
+   "Piperul nu se dizolvă."
+  ],
+  [
+   "Ce face ciocolata la soare: se topește sau se dizolvă?",
+   "se topește",
+   [
+    "se dizolvă",
+    "se evaporă",
+    "se cerne"
+   ],
+   "Trece din solid în lichid."
+  ],
+  [
+   "Cum dizolvi un cub de zahăr mai repede, fără apă caldă?",
+   "îl sfărâm și amestec",
+   [
+    "îl las întreg și nemișcat",
+    "pun gheață",
+    "pun nisip lângă el"
+   ],
+   "Mărunțirea și amestecarea ajută."
+  ],
+  [
+   "Ce se întâmplă dacă pui 20 de lingurițe de zahăr într-un pahar cu apă rece?",
+   "o parte rămâne la fund",
+   [
+    "se dizolvă toate imediat",
+    "apa devine tulbure ca laptele",
+    "se face gheață"
+   ],
+   "Soluția devine saturată."
+  ],
+  [
+   "Ce exemplu de soluție colorată știi?",
+   "siropul",
+   [
+    "apa cu nisip",
+    "apa cu făină",
+    "apa cu ulei"
+   ],
+   "Siropul e colorat, dar limpede."
+  ],
+  [
+   "Ce înseamnă că o soluție e limpede?",
+   "vedem prin ea",
+   [
+    "nu are culoare deloc",
+    "nu are gust",
+    "e rece"
+   ],
+   "Limpede nu înseamnă neapărat incolor."
+  ],
+  [
+   "De ce dizolvarea sării în supă e un exemplu bun de soluție?",
+   "sarea nu se vede, dar supa e sărată",
+   [
+    "sarea se vede la fund",
+    "supa devine tulbure, ca apa cu făină",
+    "sarea plutește deasupra"
+   ],
+   "Sarea s-a dizolvat."
+  ],
+  [
+   "Ce face apa cu nisipul?",
+   "nu îl poate dizolva",
+   [
+    "îl dizolvă repede",
+    "îl topește",
+    "îl transformă într-o soluție limpede"
+   ],
+   "Nisipul e insolubil."
+  ],
+  [
+   "Ce schimbare îl ajută pe zahăr să se dizolve și repede, și mai mult?",
+   "încălzirea apei",
+   [
+    "răcirea apei",
+    "bucățile mari",
+    "lăsarea nemișcată"
+   ],
+   "Căldura ajută în ambele feluri."
+  ],
+  [
+   "Care dintre acestea este un gaz dizolvat?",
+   "bulele din apa minerală",
+   [
+    "sarea din supă",
+    "zahărul din ceai",
+    "mierea din lapte"
+   ],
+   "Gazul se vede când iese ca bule."
+  ],
+  [
+   "Ce greșeală e în fraza „Zahărul se topește în ceai”?",
+   "zahărul se dizolvă, nu se topește",
+   [
+    "zahărul se evaporă, nu se topește",
+    "zahărul nu intră în ceai",
+    "nu e nicio greșeală"
+   ],
+   "Topirea e altceva."
+  ],
+  [
+   "Când se dizolvă zahărul cel mai încet?",
+   "cub întreg în apă rece, neamestecat",
+   [
+    "zahăr tos în apă caldă, amestecat",
+    "zahăr tos în apă călduță",
+    "cub sfărâmat în apă caldă"
+   ],
+   "Fără niciun ajutor, dizolvarea e lentă."
+  ],
+  [
+   "De ce soluția saturată are zahăr la fund?",
+   "apa nu mai poate primi zahăr",
+   [
+    "zahărul e insolubil în apă",
+    "apa e prea caldă pentru zahăr",
+    "zahărul e prea mic"
+   ],
+   "Zahărul în plus rămâne nedizolvat."
+  ],
+  [
+   "Cine a avut dreptate: Ana spune „se topește”, Ion „se dizolvă” zahărul în ceai?",
+   "Ion",
+   [
+    "Ana",
+    "amândoi",
+    "niciunul"
+   ],
+   "Zahărul se dizolvă."
+  ],
+  [
+   "Unde se dizolvă repede sarea, dar fără să se dizolve mult mai multă?",
+   "în apa caldă",
+   [
+    "în apa cu gheață",
+    "în ulei",
+    "în nisip"
+   ],
+   "La sare, căldura grăbește, dar nu schimbă mult cantitatea."
+  ],
+  [
+   "Ce material se dizolvă în apă, ca sarea?",
+   "zahărul",
+   [
+    "nisipul de râu",
+    "uleiul de măsline",
+    "pietrișul"
+   ],
+   "Zahărul e solubil în apă."
+  ],
+  [
+   "Ce ajutor al dizolvării e lingurița?",
+   "amestecarea",
+   [
+    "încălzirea",
+    "mărunțirea",
+    "răcirea"
+   ],
+   "Lingurița amestecă."
+  ],
+  [
+   "Ce ajutor al dizolvării e zahărul tos?",
+   "mărunțirea",
+   [
+    "amestecarea",
+    "încălzirea",
+    "răcirea"
+   ],
+   "Boabele mici se dizolvă mai repede."
+  ],
+  [
+   "Ce ajutor al dizolvării e ceaiul fierbinte?",
+   "căldura",
+   [
+    "mărunțirea",
+    "amestecarea",
+    "răcirea"
+   ],
+   "Apa caldă dizolvă mai repede."
+  ]
+ ],
+ "greu": [
+  [
+   "Vrei limonadă rece cu zahăr dizolvat repede. Care plan e cel mai bun?",
+   "zahăr tos în apă caldă, amestec, apoi apă rece",
+   [
+    "cuburi întregi direct în apa cu gheață",
+    "zahăr tos în apă rece, fără amestecare",
+    "zahăr pe lămâie, fără apă"
+   ],
+   "Folosești toate cele trei ajutoare."
+  ],
+  [
+   "Ce trei ajutoare folosește planul pentru limonadă?",
+   "căldura, amestecarea, boabele mici",
+   [
+    "frigul, liniștea și cuburile mari de zahăr",
+    "gheața, sarea, nisipul",
+    "sita, filtrul, magnetul"
+   ],
+   "Zahărul tos, apa caldă și lingurița."
+  ],
+  [
+   "Testezi dacă temperatura grăbește dizolvarea. Ce păstrezi la fel?",
+   "zahărul, apa și amestecarea",
+   [
+    "doar temperatura",
+    "nimic, schimbi tot",
+    "doar paharele, restul schimbi"
+   ],
+   "Schimbi doar temperatura apei."
+  ],
+  [
+   "Elena pune zahăr tos în apă caldă și un cub în apă rece. De ce testul NU e corect?",
+   "a schimbat două lucruri deodată",
+   [
+    "a folosit prea mult zahăr în paharul cu apă caldă",
+    "a folosit doar două pahare",
+    "nu a gustat apa"
+   ],
+   "Nu știm dacă a contat forma sau temperatura."
+  ],
+  [
+   "Ce concluzie corectă tragi din proba cu trei pahare?",
+   "apa mai caldă dizolvă mai repede",
+   [
+    "apa rece dizolvă cel mai repede",
+    "temperatura nu contează",
+    "zahărul se topește la cald"
+   ],
+   "Cubul din apa caldă s-a dizolvat primul."
+  ],
+  [
+   "Ai 300 g de apă și 30 g de zahăr. Cât cântărește soluția?",
+   "330 g",
+   [
+    "300 g",
+    "30 g",
+    "270 g"
+   ],
+   "Zahărul dizolvat e tot acolo."
+  ],
+  [
+   "Soluția cântărește 520 g. Ai pus 500 g de apă. Câtă sare ai dizolvat?",
+   "20 g",
+   [
+    "520 g",
+    "500 g",
+    "1020 g"
+   ],
+   "520 − 500 = 20 de grame."
+  ],
+  [
+   "Cântarul arată 250 g la apă și 10 g la sare. După dizolvare arată 260 g. Ce dovedește?",
+   "sarea nu a dispărut",
+   [
+    "sarea s-a evaporat",
+    "apa s-a îngreunat singură",
+    "cântarul e stricat"
+   ],
+   "Dizolvat nu înseamnă dispărut."
+  ],
+  [
+   "În apa rece se dizolvă 5 lingurițe de zahăr, în cea caldă 12. Câte în plus dizolvă apa caldă?",
+   "7",
+   [
+    "17",
+    "5",
+    "12"
+   ],
+   "12 − 5 = 7."
+  ],
+  [
+   "Un cub de zahăr se dizolvă în 6 minute în apă rece și în 2 minute în apă caldă. De câte ori mai repede în apa caldă?",
+   "de 3 ori",
+   [
+    "de 2 ori",
+    "de 4 ori",
+    "de 8 ori"
+   ],
+   "6 : 2 = 3."
+  ],
+  [
+   "Zahărul tos se dizolvă în 1 minut, cubul în 4 minute. Cu câte minute mai repede tosul?",
+   "3",
+   [
+    "4",
+    "5",
+    "1"
+   ],
+   "4 − 1 = 3 minute."
+  ],
+  [
+   "Ce s-ar întâmpla dacă ai răci o soluție saturată de zahăr făcută la cald?",
+   "o parte din zahăr s-ar așeza la fund",
+   [
+    "s-ar dizolva și mai mult zahăr",
+    "ar deveni apă curată",
+    "s-ar transforma în sare"
+   ],
+   "La rece se dizolvă mai puțin zahăr."
+  ],
+  [
+   "Cum ai recupera sarea dintr-o soluție de apă sărată?",
+   "las apa să se evaporeze",
+   [
+    "o filtrez prin hârtie de filtru",
+    "o cern cu sita",
+    "o răcesc în frigider"
+   ],
+   "Sarea rămâne după ce pleacă apa."
+  ],
+  [
+   "De ce filtrarea nu scoate zahărul dizolvat din apă?",
+   "părticelele dizolvate trec prin filtru",
+   [
+    "zahărul e prea mare pentru găurile filtrului",
+    "zahărul e atras de hârtie",
+    "filtrul dizolvă zahărul"
+   ],
+   "Doar evaporarea îl recuperează."
+  ],
+  [
+   "Care pereche e corectă?",
+   "sarea în apă – dizolvare",
+   [
+    "gheața la soare – dizolvare",
+    "ciocolata la soare – dizolvare",
+    "zahărul în ceai – topire"
+   ],
+   "Topirea e trecerea din solid în lichid; dizolvarea e împrăștierea în apă."
+  ],
+  [
+   "Care afirmație este FALSĂ?",
+   "sarea dizolvată a dispărut din apă",
+   [
+    "apa caldă dizolvă zahărul mai repede",
+    "nisipul e insolubil",
+    "o soluție poate fi colorată"
+   ],
+   "Cântarul arată că sarea e acolo."
+  ],
+  [
+   "Care afirmație este FALSĂ?",
+   "gazele se dizolvă mai bine în apa caldă",
+   [
+    "zahărul tos se dizolvă repede",
+    "mierea e solubilă",
+    "o soluție e limpede"
+   ],
+   "Gazele se dizolvă mai puțin la cald."
+  ],
+  [
+   "Care afirmație este ADEVĂRATĂ?",
+   "o soluție colorată poate fi limpede",
+   [
+    "o soluție e mereu tulbure",
+    "apa cu făină e o soluție limpede",
+    "uleiul e solubil în apă"
+   ],
+   "Ceaiul e colorat, dar limpede."
+  ],
+  [
+   "De ce o sticlă de suc acidulat deschisă la soare face mai multe bule?",
+   "gazul iese din apa caldă",
+   [
+    "sucul se dizolvă în sticlă",
+    "zahărul se evaporă",
+    "sticla se topește"
+   ],
+   "Gazele se dizolvă mai puțin la cald."
+  ],
+  [
+   "Unde ar răsufla mai încet sucul acidulat deschis?",
+   "în frigider",
+   [
+    "la soare",
+    "lângă calorifer",
+    "în mașina încinsă"
+   ],
+   "La rece gazul rămâne dizolvat mai mult."
+  ],
+  [
+   "Un elev pune făină în apă și spune: „Am făcut o soluție.” Ce îi spui?",
+   "nu e soluție: e tulbure",
+   [
+    "are dreptate, făina e solubilă",
+    "e soluție saturată",
+    "e soluție, dar colorată"
+   ],
+   "Făina nu se dizolvă."
+  ],
+  [
+   "Ana vrea să afle dacă mărunțirea contează. Ce compară?",
+   "un cub și zahăr tos, în aceeași apă",
+   [
+    "un cub în apă rece și tos în apă caldă",
+    "un cub amestecat și tos neamestecat",
+    "sare și zahăr în apă diferită"
+   ],
+   "Schimbă doar mărimea bucăților."
+  ],
+  [
+   "De ce în apa caldă părticelele apei desprind mai repede zahărul?",
+   "se mișcă mai repede și îl lovesc mai des",
+   [
+    "stau nemișcate lângă zahăr și îl așteaptă",
+    "sunt mai mari",
+    "sunt mai dulci"
+   ],
+   "Mișcarea grăbește dizolvarea."
+  ],
+  [
+   "Care cană de ceai se îndulcește cel mai repede?",
+   "ceai cald, zahăr tos, amestecat",
+   [
+    "ceai rece, cub de zahăr, neamestecat",
+    "ceai rece, zahăr tos, neamestecat",
+    "ceai cald, cub, neamestecat"
+   ],
+   "Are toate cele trei ajutoare."
+  ],
+  [
+   "Care cană de ceai se îndulcește cel mai încet?",
+   "ceai rece, cub de zahăr, neamestecat",
+   [
+    "ceai cald, zahăr tos, amestecat",
+    "ceai cald, cub, amestecat",
+    "ceai rece, zahăr tos, amestecat"
+   ],
+   "Nu are niciun ajutor."
+  ],
+  [
+   "Ce s-ar vedea dacă ai pune sare, nisip și ulei în același pahar cu apă și ai amesteca?",
+   "apă sărată limpede, nisip jos, ulei sus",
+   [
+    "totul dizolvat, o soluție limpede",
+    "sare jos, nisip sus, ulei la mijloc",
+    "ulei jos, nisip sus"
+   ],
+   "Doar sarea se dizolvă."
+  ],
+  [
+   "Cum ai separa nisipul de apa sărată, apoi sarea de apă?",
+   "filtrez nisipul, apoi evaporez apa",
+   [
+    "evaporez nisipul, apoi filtrez sarea",
+    "cern sarea, apoi filtrez nisipul",
+    "folosesc magnetul"
+   ],
+   "Sarea dizolvată trece prin filtru."
+  ],
+  [
+   "De ce siropul se face cu apă caldă?",
+   "apa caldă dizolvă mult mai mult zahăr",
+   [
+    "apa caldă e mai dulce decât cea rece",
+    "siropul e insolubil",
+    "zahărul se topește la cald"
+   ],
+   "La rece, mult zahăr ar rămâne la fund."
+  ],
+  [
+   "De ce, la sare, apa caldă nu ne ajută să dizolvăm mult mai multă?",
+   "la sare căldura schimbă puțin cantitatea",
+   [
+    "sarea e insolubilă",
+    "sarea se topește la cald",
+    "sarea se evaporă cu apa"
+   ],
+   "La sare diferența e mică."
+  ],
+  [
+   "Andrei amestecă zahăr în apă până rămâne zahăr la fund. Ce poate face ca să se dizolve și acela?",
+   "îl roagă pe un adult să încălzească apa",
+   [
+    "pune gheață în pahar",
+    "mai adaugă zahăr",
+    "lasă paharul nemișcat"
+   ],
+   "Apa caldă dizolvă mai mult zahăr."
+  ],
+  [
+   "Predicția Mariei: „Cubul din apa rece se dizolvă primul.” Ce arată observația?",
+   "e greșită: primul e cel din apa caldă",
+   [
+    "predicția e corectă",
+    "toate se dizolvă deodată",
+    "niciunul nu se dizolvă"
+   ],
+   "Compară predicția cu observația."
+  ],
+  [
+   "Ce material din experimentul cu cinci pahare se dizolvă, dar cel mai încet?",
+   "mierea",
+   [
+    "sarea",
+    "zahărul",
+    "nisipul"
+   ],
+   "Mierea e groasă."
+  ],
+  [
+   "Din 5 materiale testate (sare, nisip, zahăr, ulei, miere), câte sunt solubile?",
+   "3",
+   [
+    "2",
+    "5",
+    "4"
+   ],
+   "Sare, zahăr, miere."
+  ],
+  [
+   "Ce două materiale sunt insolubile, dar unul cade la fund, altul urcă?",
+   "nisipul cade, uleiul urcă",
+   [
+    "uleiul cade, nisipul urcă",
+    "sarea cade, zahărul urcă",
+    "mierea cade, sarea urcă"
+   ],
+   "Nisipul e greu, uleiul plutește."
+  ],
+  [
+   "Ce ar arăta cântarul dacă ai dizolva 2 lingurițe de zahăr de câte 5 g în 100 g de apă?",
+   "110 g",
+   [
+    "100 g",
+    "105 g",
+    "90 g"
+   ],
+   "100 + 5 + 5 = 110 grame."
+  ],
+  [
+   "De ce ceaiul e dulce și sus, și jos, după ce amesteci?",
+   "zahărul dizolvat se împrăștie în toată apa",
+   [
+    "zahărul stă doar sus",
+    "zahărul stă doar la fund",
+    "ceaiul are zahăr doar pe marginile cănii, lângă perete"
+   ],
+   "Soluția e la fel peste tot."
+  ],
+  [
+   "Ce exemplu din bucătărie arată mărunțirea?",
+   "zahărul tos în locul cubului",
+   [
+    "apa caldă în locul celei reci",
+    "lingurița care amestecă",
+    "paharul mai mare"
+   ],
+   "Bucăți mai mici, dizolvare mai rapidă."
+  ],
+  [
+   "Ce exemplu arată amestecarea ca ajutor?",
+   "învârtim lingurița în ceai",
+   [
+    "punem ceaiul la frigider să se răcească",
+    "sfărâmăm cubul",
+    "încălzim apa"
+   ],
+   "Lingurița aduce apă nouă lângă zahăr."
+  ],
+  [
+   "Ce s-ar întâmpla dacă pui un cub de zahăr într-o cană cu ulei?",
+   "nu s-ar dizolva",
+   [
+    "s-ar dizolva repede",
+    "s-ar topi",
+    "s-ar face sirop"
+   ],
+   "Zahărul se dizolvă în apă, nu în ulei."
+  ],
+  [
+   "Ce are o soluție în plus față de apa curată?",
+   "o substanță dizolvată",
+   [
+    "nisip la fund",
+    "un strat de ulei deasupra",
+    "bucăți de făină"
+   ],
+   "Soluția = dizolvant + substanță dizolvată."
+  ],
+  [
+   "Cum arăți că zahărul dizolvat nu a dispărut, fără să guști?",
+   "cântărești înainte și după",
+   [
+    "îl cauți cu lupa în apă",
+    "îl filtrezi",
+    "îl cerni cu o sită foarte deasă"
+   ],
+   "Cântarul arată aceeași greutate totală."
+  ],
+  [
+   "Ce înseamnă că o soluție de sare e saturată, la vedere?",
+   "sarea în plus rămâne la fund",
+   [
+    "apa devine tulbure ca laptele",
+    "sarea plutește deasupra",
+    "apa își schimbă culoarea în alb"
+   ],
+   "Apa nu mai poate primi sare."
+  ],
+  [
+   "De ce nu e un test corect să pui zahăr în apă caldă amestecată și în apă rece neamestecată?",
+   "ai schimbat temperatura și amestecarea",
+   [
+    "ai folosit același zahăr în ambele pahare",
+    "ai folosit două pahare",
+    "ai folosit apă"
+   ],
+   "Schimbăm un singur lucru."
+  ],
+  [
+   "Laura spune: „Apa caldă dizolvă repede orice, chiar și gazele.” Ce greșește?",
+   "gazele se dizolvă mai puțin la cald",
+   [
+    "nisipul se dizolvă și el la cald",
+    "gazele nu există în apă",
+    "nu greșește nimic, are dreptate"
+   ],
+   "Gazele se poartă invers."
+  ],
+  [
+   "Cum ai face să dizolvi o lingură de miere în lapte rece mai repede?",
+   "o amestec bine",
+   [
+    "pun laptele la congelator",
+    "nu amestec deloc, aștept",
+    "adaug nisip"
+   ],
+   "Căldura și amestecarea ajută."
+  ],
+  [
+   "Un pahar are apă și 4 lingurițe de zahăr dizolvate. Adaugi încă 3. Câte lingurițe sunt în pahar?",
+   "7",
+   [
+    "4",
+    "3",
+    "1"
+   ],
+   "4 + 3 = 7 lingurițe."
+  ],
+  [
+   "Dacă din 10 lingurițe de zahăr se dizolvă doar 8, câte rămân la fund?",
+   "2",
+   [
+    "8",
+    "10",
+    "18"
+   ],
+   "10 − 8 = 2; soluția e saturată."
+  ],
+  [
+   "Ce face apa caldă în plus față de apa rece, la zahăr?",
+   "dizolvă mai repede și mai mult",
+   [
+    "dizolvă mai încet și mai puțin",
+    "dizolvă doar mai puțin",
+    "nu dizolvă deloc"
+   ],
+   "Căldura ajută în ambele feluri."
+  ],
+  [
+   "O soluție are 100 g de apă și 25 g de zahăr. Câte grame cântărește?",
+   "125 g",
+   [
+    "100 g",
+    "75 g",
+    "25 g"
+   ],
+   "100 + 25 = 125."
+  ],
+  [
+   "Ai 4 pahare cu apă la fel și testezi temperatura. Ce faci, ca testul să fie corect?",
+   "schimb doar temperatura, restul la fel",
+   [
+    "schimb și zahărul, și apa",
+    "schimb tot în fiecare",
+    "nu schimb nimic"
+   ],
+   "Un singur lucru se schimbă."
+  ],
+  [
+   "Ce material din lecție se dizolvă: sarea, nisipul sau pietricelele?",
+   "sarea",
+   [
+    "nisipul",
+    "pietricelele",
+    "niciunul"
+   ],
+   "Sarea este solubilă."
+  ],
+  [
+   "Un cub se dizolvă în 8 minute fără amestecare și în 2 minute cu amestecare. Cu câte minute mai repede?",
+   "6",
+   [
+    "10",
+    "4",
+    "2"
+   ],
+   "8 − 2 = 6 minute."
+  ],
+  [
+   "În ce stare e zahărul dizolvat în ceai?",
+   "e tot zahăr, împrăștiat în apă",
+   [
+    "s-a transformat în gheață",
+    "s-a topit și a devenit apă",
+    "s-a evaporat în aer"
+   ],
+   "Zahărul nu și-a schimbat natura."
+  ],
+  [
+   "Ce trebuie să faci ca să recuperezi zahărul dintr-un sirop?",
+   "las apa să se evaporeze",
+   [
+    "filtrez siropul",
+    "cern siropul",
+    "pun magnetul"
+   ],
+   "Zahărul rămâne după ce pleacă apa."
+  ],
+  [
+   "Ce nu e o soluție: ceaiul îndulcit, apa sărată sau apa cu nisip?",
+   "apa cu nisip",
+   [
+    "ceaiul îndulcit",
+    "apa sărată",
+    "toate sunt soluții"
+   ],
+   "Nisipul se așază la fund."
+  ]
+ ]
+}

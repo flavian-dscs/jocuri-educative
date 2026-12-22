@@ -1166,6 +1166,10 @@
   ];
   for (const [id, materie, titlu, lista] of LECTII) {
     gen(id, materie, titlu, [0], (rng) => {
+      // banca mare a lecției (public/intrebari/), când e adusă: mai des decât cele câteva întrebări de aici
+      const BL = window.JOCURI_BANCA_LECTII;
+      const mare = BL && rng() < 0.6 ? BL.exercitiu(id, null, rng, materie, titlu) : null;
+      if (mare) return mare;
       const [q, corect, gresite, ajutor] = pick(rng, lista);
       return ex(materie, titlu, q, corect, gresite, rng, ajutor ? { explicatie: ajutor } : {});
     });

@@ -737,6 +737,123 @@ CREATE INDEX IF NOT EXISTS idx_students_class ON students(class_id);
 CREATE INDEX IF NOT EXISTS idx_students_org ON students(org_id);
 CREATE INDEX IF NOT EXISTS idx_sessions_org ON game_sessions(org_id, started_at);
 CREATE INDEX IF NOT EXISTS idx_results_student ON game_results(student_id);
+-- învățarea remedială (ÎR): grupele, ședințele (cu prezența) și datele fiecărui copil (acordul părintelui, obiective, observații)
+CREATE TABLE IF NOT EXISTS ir_grupe (
+  id         INTEGER PRIMARY KEY,
+  org_id     INTEGER NOT NULL REFERENCES organizations(id) ON DELETE CASCADE,
+  class_id   INTEGER NOT NULL REFERENCES classes(id) ON DELETE CASCADE,
+  nume       TEXT NOT NULL,
+  materie    TEXT NOT NULL DEFAULT 'ambele',
+  zile       TEXT NOT NULL DEFAULT '[]',
+  ora        TEXT,
+  elevi      TEXT NOT NULL DEFAULT '[]',
+  active     INTEGER NOT NULL DEFAULT 1,
+  created_by INTEGER REFERENCES users(id) ON DELETE SET NULL,
+  created_at TEXT NOT NULL DEFAULT (datetime('now'))
+);
+CREATE TABLE IF NOT EXISTS ir_sedinte (
+  grupa_id   INTEGER NOT NULL REFERENCES ir_grupe(id) ON DELETE CASCADE,
+  zi         TEXT NOT NULL,
+  materie    TEXT,
+  lectie     TEXT,
+  tema       TEXT NOT NULL DEFAULT '',
+  inscrisi   TEXT NOT NULL DEFAULT '[]',
+  prezenti   TEXT NOT NULL DEFAULT '[]',
+  created_by INTEGER REFERENCES users(id) ON DELETE SET NULL,
+  updated_at TEXT NOT NULL DEFAULT (datetime('now')),
+  PRIMARY KEY (grupa_id, zi)
+);
+CREATE TABLE IF NOT EXISTS ir_elevi (
+  student_id INTEGER PRIMARY KEY REFERENCES students(id) ON DELETE CASCADE,
+  class_id   INTEGER REFERENCES classes(id) ON DELETE CASCADE,
+  acord_la   TEXT,
+  retras_la  TEXT,
+  obiective  TEXT NOT NULL DEFAULT '',
+  observatii TEXT NOT NULL DEFAULT '',
+  updated_at TEXT NOT NULL DEFAULT (datetime('now'))
+);
+CREATE INDEX IF NOT EXISTS idx_ir_grupe_clasa ON ir_grupe(class_id, active);
+-- ÎR: planul individualizat de învățare (PII) al copilului
+CREATE TABLE IF NOT EXISTS ir_pii (
+  student_id  INTEGER PRIMARY KEY REFERENCES students(id) ON DELETE CASCADE,
+  class_id    INTEGER REFERENCES classes(id) ON DELETE CASCADE,
+  inceput     TEXT NOT NULL,
+  revizuire   TEXT,
+  obiective   TEXT NOT NULL DEFAULT '[]',
+  sprijin     TEXT NOT NULL DEFAULT '',
+  familie     TEXT NOT NULL DEFAULT '',
+  responsabil TEXT NOT NULL DEFAULT '',
+  updated_by  INTEGER REFERENCES users(id) ON DELETE SET NULL,
+  updated_at  TEXT NOT NULL DEFAULT (datetime('now'))
+);
+-- literație: probele de citire fluentă (un minut, învățătorul bifează greșelile)
+CREATE TABLE IF NOT EXISTS lectura_fluenta (
+  id         INTEGER PRIMARY KEY,
+  org_id     INTEGER NOT NULL REFERENCES organizations(id) ON DELETE CASCADE,
+  class_id   INTEGER REFERENCES classes(id) ON DELETE SET NULL,
+  student_id INTEGER NOT NULL REFERENCES students(id) ON DELETE CASCADE,
+  created_by INTEGER REFERENCES users(id) ON DELETE SET NULL,
+  zi         TEXT NOT NULL,
+  text_id    TEXT,
+  titlu      TEXT NOT NULL DEFAULT '',
+  nivel      INTEGER,
+  cuvinte    INTEGER NOT NULL,
+  citite     INTEGER NOT NULL,
+  gresite    INTEGER NOT NULL,
+  secunde    INTEGER NOT NULL,
+  cpm        INTEGER NOT NULL,
+  acuratete  INTEGER NOT NULL,
+  greseli    TEXT NOT NULL DEFAULT '[]',
+  nota       TEXT NOT NULL DEFAULT '',
+  created_at TEXT NOT NULL DEFAULT (datetime('now'))
+);
+CREATE INDEX IF NOT EXISTS idx_fluenta_elev ON lectura_fluenta(student_id, zi);
+-- PRIMII: echipa de proiect a școlii (un om poate avea mai multe roluri; pot fi și învățători)
+CREATE TABLE IF NOT EXISTS primii_echipa (
+  org_id     INTEGER NOT NULL REFERENCES organizations(id) ON DELETE CASCADE,
+  user_id    INTEGER NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+  rol        TEXT NOT NULL,
+  created_by INTEGER REFERENCES users(id) ON DELETE SET NULL,
+  created_at TEXT NOT NULL DEFAULT (datetime('now')),
+  PRIMARY KEY (org_id, user_id, rol)
+);
+-- PRIMII: documentele proiectului (grafic, buget, decizii, procese-verbale…), Excel / Word / PDF
+CREATE TABLE IF NOT EXISTS primii_documente (
+  id          INTEGER PRIMARY KEY,
+  org_id      INTEGER NOT NULL REFERENCES organizations(id) ON DELETE CASCADE,
+  categorie   TEXT NOT NULL,
+  titlu       TEXT NOT NULL,
+  nume        TEXT NOT NULL,
+  mime        TEXT NOT NULL,
+  marime      INTEGER NOT NULL,
+  continut    BLOB NOT NULL,
+  created_by  INTEGER REFERENCES users(id) ON DELETE SET NULL,
+  created_at  TEXT NOT NULL DEFAULT (datetime('now')),
+  sters_la    TEXT
+);
+CREATE INDEX IF NOT EXISTS idx_primii_doc_org ON primii_documente(org_id, sters_la, id);
+-- PRIMII: activitățile cu elevii (tag-urile proiectului) și structura arondată a fiecărei clase
+CREATE TABLE IF NOT EXISTS primii_activitati (
+  id           INTEGER PRIMARY KEY,
+  org_id       INTEGER NOT NULL REFERENCES organizations(id) ON DELETE CASCADE,
+  class_id     INTEGER REFERENCES classes(id) ON DELETE SET NULL,
+  tag          TEXT NOT NULL,
+  titlu        TEXT NOT NULL,
+  zi           TEXT NOT NULL,
+  minute       INTEGER NOT NULL DEFAULT 0,
+  participanti TEXT NOT NULL DEFAULT '[]',
+  parinti      INTEGER NOT NULL DEFAULT 0,
+  responsabil  TEXT NOT NULL DEFAULT '',
+  note         TEXT NOT NULL DEFAULT '',
+  created_by   INTEGER REFERENCES users(id) ON DELETE SET NULL,
+  created_at   TEXT NOT NULL DEFAULT (datetime('now')),
+  sters_la     TEXT
+);
+CREATE INDEX IF NOT EXISTS idx_primii_act ON primii_activitati(org_id, sters_la, zi);
+CREATE TABLE IF NOT EXISTS primii_structuri (
+  class_id   INTEGER PRIMARY KEY REFERENCES classes(id) ON DELETE CASCADE,
+  structura  TEXT NOT NULL DEFAULT ''
+);
 CREATE INDEX IF NOT EXISTS idx_results_session ON game_results(session_id);
 CREATE INDEX IF NOT EXISTS idx_sticker_events ON sticker_events(student_id, kind);
 CREATE INDEX IF NOT EXISTS idx_questions_org ON questions(org_id, grade, subject);

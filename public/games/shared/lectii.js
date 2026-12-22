@@ -265,6 +265,15 @@
   function exercitiuDin(l, rng = Math.random, recap = false, avans = false) {
     const materie = MATERIE_JOC[l.subject] || l.subject;
     let ex;
+    // banca mare a lecției din programă (public/intrebari/), când e adusă: jumătate din întrebări
+    const BL = window.JOCURI_BANCA_LECTII;
+    if (BL && !l.gen && rng() < 0.5) {
+      const mare = BL.exercitiu(l.id, recap ? 'usor' : avans ? 'greu' : 'normal', rng, materie, l.titlu);
+      if (mare) {
+        mare.lectie = l.id;
+        return mare;
+      }
+    }
     const legate = window.JOCURI_BANCA ? window.JOCURI_BANCA.pentruLectie(l.id) : [];
     // lecțiile cu multe exerciții proprii iau mai rar din banca mare
     const pBanca = marime(l) >= 100 ? (avans ? 0.5 : 0.3) : avans ? 0.85 : 0.7;

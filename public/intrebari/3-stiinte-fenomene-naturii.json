@@ -1,0 +1,1708 @@
+{
+ "id": "3-stiinte-fenomene-naturii",
+ "titlu": "Fenomene ale naturii: ploaie, ninsoare, vânt, fulger, tunet",
+ "clasa": 3,
+ "materie": "stiinte",
+ "usor": [
+  [
+   "Din ce sunt făcuți norii?",
+   "picături mici de apă",
+   [
+    "fum de la sobele din sat",
+    "vată albă și pufoasă",
+    "praf ridicat de vânt"
+   ],
+   "Norii sunt picături foarte mici de apă.",
+   "☁️"
+  ],
+  [
+   "De ce cad picăturile din nor?",
+   "devin prea grele",
+   [
+    "le împinge soarele în jos",
+    "se topesc de căldură",
+    "le trage luna spre pământ"
+   ],
+   "Picăturile se unesc și devin prea grele ca să plutească.",
+   "🌧️"
+  ],
+  [
+   "Câte brațe are un fulg de zăpadă?",
+   "șase",
+   [
+    "patru",
+    "opt",
+    "cinci"
+   ],
+   "Privit cu lupa, orice fulg are șase brațe.",
+   "❄️"
+  ],
+  [
+   "Din ce se formează fulgii de zăpadă?",
+   "cristale mici de gheață",
+   [
+    "picături de ploaie caldă",
+    "bucăți de vată",
+    "grăunțe de nisip alb"
+   ],
+   "Vaporii devin cristale de gheață care se lipesc.",
+   "❄️"
+  ],
+  [
+   "Există doi fulgi de zăpadă perfect la fel?",
+   "nu",
+   [
+    "da"
+   ],
+   "Nu găsești doi fulgi la fel.",
+   "❄️"
+  ],
+  [
+   "Când cade de obicei grindina?",
+   "vara, la furtună",
+   [
+    "iarna, pe ger mare",
+    "toamna, pe ceață",
+    "primăvara, dimineața"
+   ],
+   "Grindina se formează vara, în norii de furtună.",
+   "🧊"
+  ],
+  [
+   "Ce este grindina?",
+   "boabe de gheață",
+   [
+    "fulgi de zăpadă moi",
+    "picături de ploaie caldă",
+    "bucăți de nor"
+   ],
+   "Grindina e formată din boabe de gheață.",
+   "🧊"
+  ],
+  [
+   "Ce este vântul?",
+   "aer care se mișcă",
+   [
+    "apă care curge prin aer",
+    "lumină care se mișcă",
+    "nori care cad"
+   ],
+   "Vântul este aerul în mișcare.",
+   "🌬️"
+  ],
+  [
+   "Ce încălzește pământul și aerul de deasupra?",
+   "Soarele",
+   [
+    "Luna",
+    "norii",
+    "vântul"
+   ],
+   "Soarele încălzește pământul, iar el încălzește aerul.",
+   "☀️"
+  ],
+  [
+   "Ce face aerul cald?",
+   "urcă",
+   [
+    "coboară",
+    "îngheață",
+    "stă pe loc"
+   ],
+   "Aerul cald e mai ușor și urcă.",
+   "🎈"
+  ],
+  [
+   "Ce instrument arată direcția vântului?",
+   "girueta",
+   [
+    "anemometrul",
+    "termometrul",
+    "cântarul"
+   ],
+   "Girueta arată din ce parte bate vântul.",
+   "🧭"
+  ],
+  [
+   "Ce instrument măsoară viteza vântului?",
+   "anemometrul",
+   [
+    "girueta",
+    "busola",
+    "termometrul"
+   ],
+   "Anemometrul are căușe care se învârt.",
+   "🌀"
+  ],
+  [
+   "Cum se numește vântul foarte puternic?",
+   "vijelie",
+   [
+    "briză",
+    "adiere",
+    "rouă"
+   ],
+   "Vântul foarte puternic e vijelie.",
+   "💨"
+  ],
+  [
+   "Cum se numește adierea care vine dinspre mare ziua?",
+   "briză",
+   [
+    "vijelie",
+    "grindină",
+    "furtună"
+   ],
+   "Ziua, dinspre mare vine briza.",
+   "🏖️"
+  ],
+  [
+   "Cine studiază vremea?",
+   "meteorologii",
+   [
+    "pescarii de pe râu",
+    "croitorii",
+    "brutarii"
+   ],
+   "Meteorologii măsoară vântul, ploaia și temperatura.",
+   "👩‍🔬"
+  ],
+  [
+   "Ce este fulgerul?",
+   "o scânteie uriașă",
+   [
+    "o rază puternică de soare",
+    "o stea căzătoare",
+    "o bucată de nor"
+   ],
+   "Fulgerul e o scânteie electrică uriașă.",
+   "⚡"
+  ],
+  [
+   "Ce este tunetul?",
+   "bubuitul după fulger",
+   [
+    "lumina albă a fulgerului",
+    "ploaia puternică",
+    "vântul rece"
+   ],
+   "Tunetul e zgomotul făcut de aerul încălzit de fulger.",
+   "🔊"
+  ],
+  [
+   "Ce vedem întâi, fulgerul sau auzim tunetul?",
+   "fulgerul",
+   [
+    "tunetul",
+    "amândouă deodată",
+    "niciunul"
+   ],
+   "Lumina ajunge mai repede decât sunetul.",
+   "⚡"
+  ],
+  [
+   "Ce ajunge mai repede la noi?",
+   "lumina fulgerului",
+   [
+    "sunetul tunetului",
+    "picăturile de ploaie",
+    "vântul furtunii"
+   ],
+   "Lumina merge mult mai repede decât sunetul.",
+   "💡"
+  ],
+  [
+   "Ce lovește de obicei fulgerul?",
+   "locurile cele mai înalte",
+   [
+    "gropile adânci din câmp",
+    "pivnițele caselor",
+    "fundul văilor"
+   ],
+   "Fulgerul lovește de obicei locurile înalte.",
+   "🌳"
+  ],
+  [
+   "Unde e cel mai sigur pe furtună?",
+   "în casă",
+   [
+    "sub un copac singuratic",
+    "în apă, la înot",
+    "pe vârful dealului"
+   ],
+   "Cel mai sigur e în casă sau în mașină închisă.",
+   "🏠"
+  ],
+  [
+   "Ce duce fulgerul în pământ, fără pagube?",
+   "paratrăsnetul",
+   [
+    "antena",
+    "girueta",
+    "coșul de fum"
+   ],
+   "Paratrăsnetul de pe acoperiș duce fulgerul în pământ.",
+   "⚡"
+  ],
+  [
+   "Unde se pune paratrăsnetul?",
+   "pe acoperișul clădirii",
+   [
+    "în pivnița de sub casă",
+    "sub pat",
+    "în curte, pe jos"
+   ],
+   "Paratrăsnetul stă pe acoperiș.",
+   "🏢"
+  ],
+  [
+   "Ce faci dacă înoți și începe furtuna?",
+   "ieși imediat din apă",
+   [
+    "mai înoți puțin",
+    "te scufunzi adânc",
+    "stai liniștit în apă"
+   ],
+   "Pe furtună ieșim imediat din apă.",
+   "🏊"
+  ],
+  [
+   "Pe furtună stăm sub un copac singuratic.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Fulgerul lovește copacii înalți.",
+   "🌳"
+  ],
+  [
+   "Vântul este aer care se mișcă.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Vântul e aer în mișcare.",
+   "🌬️"
+  ],
+  [
+   "Grindina cade mai ales iarna.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Grindina cade mai ales vara.",
+   "🧊"
+  ],
+  [
+   "Sunetul merge mai încet decât lumina.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "De aceea auzim tunetul după fulger.",
+   "🔊"
+  ],
+  [
+   "Din ce nori cade grindina?",
+   "din norii de furtună",
+   [
+    "din norii mici și albi",
+    "din ceața de dimineață",
+    "din fumul de la fabrici"
+   ],
+   "Grindina se formează în norii de furtună.",
+   "⛈️"
+  ],
+  [
+   "Ce se întâmplă în nori când e foarte frig?",
+   "vaporii devin cristale",
+   [
+    "picăturile din nor fierb tare",
+    "norii dispar",
+    "apa devine nisip"
+   ],
+   "Vaporii se transformă în cristale de gheață.",
+   "❄️"
+  ],
+  [
+   "Cum vezi brațele unui fulg de zăpadă?",
+   "cu lupa",
+   [
+    "cu ochii închiși",
+    "cu termometrul",
+    "cu girueta"
+   ],
+   "Cu lupa vezi cele șase brațe.",
+   "🔍"
+  ],
+  [
+   "Ce arată căușele anemometrului când se învârt repede?",
+   "că vântul bate tare",
+   [
+    "că plouă puțin peste oraș",
+    "că e foarte frig",
+    "că e soare"
+   ],
+   "Mai repede = vânt mai puternic.",
+   "🌀"
+  ],
+  [
+   "În ce parte arată girueta?",
+   "de unde bate vântul",
+   [
+    "cât e ceasul",
+    "cât e de cald",
+    "câtă ploaie a căzut"
+   ],
+   "Girueta arată direcția vântului.",
+   "🧭"
+  ],
+  [
+   "Unde se încarcă cu electricitate picăturile și gheața?",
+   "în norii de furtună",
+   [
+    "în râurile de la câmpie",
+    "în sol",
+    "în frunze"
+   ],
+   "În norii de furtună picăturile se freacă.",
+   "⛈️"
+  ],
+  [
+   "Cum este tunetul?",
+   "un bubuit puternic",
+   [
+    "o lumină puternică",
+    "o ploaie mare",
+    "o adiere"
+   ],
+   "Tunetul se aude ca un bubuit.",
+   "🔊"
+  ],
+  [
+   "Ce faci când vezi un fulger?",
+   "numeri secundele",
+   [
+    "fugi sub copacul cel mai înalt",
+    "intri în lac",
+    "urci pe deal"
+   ],
+   "Numărând secundele afli cât de departe e furtuna.",
+   "⏱️"
+  ],
+  [
+   "Ce poate face o vijelie?",
+   "rupe crengi",
+   [
+    "încălzește apa",
+    "face zăpadă",
+    "face curcubeu"
+   ],
+   "Vântul foarte puternic poate rupe crengi.",
+   "🌪️"
+  ],
+  [
+   "Ce e mai rece ziua, pe plajă: apa mării sau nisipul?",
+   "apa mării",
+   [
+    "nisipul",
+    "la fel",
+    "niciunul"
+   ],
+   "Nisipul se încălzește mai repede decât apa.",
+   "🏖️"
+  ],
+  [
+   "Ce se încălzește mai repede ziua?",
+   "nisipul",
+   [
+    "apa mării",
+    "gheața",
+    "zăpada"
+   ],
+   "Nisipul se încălzește mai repede decât apa.",
+   "🏖️"
+  ],
+  [
+   "Ce fenomen se aude, dar nu se vede?",
+   "tunetul",
+   [
+    "fulgerul",
+    "ninsoarea",
+    "grindina"
+   ],
+   "Tunetul se aude.",
+   "🔊"
+  ],
+  [
+   "Ce fenomen se vede ca o lumină puternică pe cer?",
+   "fulgerul",
+   [
+    "tunetul",
+    "vântul",
+    "briza"
+   ],
+   "Fulgerul e o scânteie uriașă.",
+   "⚡"
+  ],
+  [
+   "Ce fenomen aduce fulgi albi și moi?",
+   "ninsoarea",
+   [
+    "grindina",
+    "ploaia",
+    "briza"
+   ],
+   "Ninsoarea aduce fulgi de zăpadă.",
+   "🌨️"
+  ],
+  [
+   "Ce fenomen aduce boabe tari de gheață?",
+   "grindina",
+   [
+    "ninsoarea",
+    "roua",
+    "briza"
+   ],
+   "Grindina aduce boabe de gheață.",
+   "🧊"
+  ],
+  [
+   "Mașina închisă e un loc sigur pe furtună.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Mașina închisă și casa sunt locuri sigure.",
+   "🚗"
+  ],
+  [
+   "Ce aer vine în locul aerului cald care urcă?",
+   "aer mai rece",
+   [
+    "aer mai fierbinte",
+    "fum gros",
+    "apă"
+   ],
+   "Aerul rece ia locul celui cald: așa se naște vântul.",
+   "🌬️"
+  ],
+  [
+   "Ce face fulgerul cu aerul de pe drumul lui?",
+   "îl încălzește tare",
+   [
+    "îl îngheață pe loc",
+    "îl face nor de ploaie",
+    "îl face ploaie"
+   ],
+   "Fulgerul încălzește puternic aerul.",
+   "🔥"
+  ],
+  [
+   "Ce stă de obicei pe acoperișul școlii, ca protecție la fulger?",
+   "paratrăsnetul",
+   [
+    "girueta stricată",
+    "antena de radio",
+    "un coș de flori"
+   ],
+   "Paratrăsnetul protejează clădirea.",
+   "🏫"
+  ],
+  [
+   "Unde ascunzi animalele din curte pe furtună?",
+   "în grajd sau șopron",
+   [
+    "sub un copac înalt din curte",
+    "pe dealul gol",
+    "lângă un stâlp"
+   ],
+   "Și animalele se adăpostesc în clădiri.",
+   "🐄"
+  ],
+  [
+   "De ce ținem urechile acoperite când tună foarte tare?",
+   "tunetul e puternic",
+   [
+    "tunetul e rece",
+    "tunetul e ud",
+    "tunetul e luminos"
+   ],
+   "Tunetul e un bubuit foarte puternic.",
+   "🙉"
+  ],
+  [
+   "Pe cer apare fulgerul. Ce urmează să auzi?",
+   "tunetul",
+   [
+    "briza",
+    "ninsoarea",
+    "roua"
+   ],
+   "După fulger urmează tunetul.",
+   "🔊"
+  ],
+  [
+   "Când plouă, ce cade din nori?",
+   "picături de apă",
+   [
+    "fulgi de vată",
+    "boabe de nisip",
+    "bucăți de nor"
+   ],
+   "Ploaia e apă care cade din nori.",
+   "🌧️"
+  ],
+  [
+   "Ce simți pe față când bate vântul?",
+   "aerul care se mișcă",
+   [
+    "apa caldă a mării de vară",
+    "nisipul fierbinte",
+    "lumina lunii"
+   ],
+   "Vântul e aer în mișcare.",
+   "🌬️"
+  ],
+  [
+   "Ce instrument are căușe care se învârt?",
+   "anemometrul",
+   [
+    "girueta",
+    "lupa",
+    "termometrul"
+   ],
+   "Căușele arată viteza vântului.",
+   "🌀"
+  ],
+  [
+   "Ce instrument are o săgeată care se rotește după vânt?",
+   "girueta",
+   [
+    "anemometrul",
+    "cântarul",
+    "rigla"
+   ],
+   "Girueta arată direcția vântului.",
+   "🧭"
+  ]
+ ],
+ "normal": [
+  [
+   "Numeri 6 secunde între fulger și tunet. Cât de departe e furtuna?",
+   "cam 2 kilometri",
+   [
+    "cam 6 kilometri",
+    "chiar deasupra",
+    "cam 3 kilometri"
+   ],
+   "La fiecare 3 secunde, un kilometru: 6 : 3 = 2.",
+   "⚡"
+  ],
+  [
+   "Numeri 3 secunde între fulger și tunet. Cât de departe e furtuna?",
+   "cam 1 kilometru",
+   [
+    "cam 3 kilometri",
+    "cam 10 kilometri",
+    "chiar deasupra casei"
+   ],
+   "3 secunde înseamnă cam un kilometru.",
+   "⚡"
+  ],
+  [
+   "Numeri 9 secunde între fulger și tunet. Cât de departe e furtuna?",
+   "cam 3 kilometri",
+   [
+    "cam 9 kilometri",
+    "cam 1 kilometru",
+    "cam 6 kilometri"
+   ],
+   "9 : 3 = 3 kilometri.",
+   "⚡"
+  ],
+  [
+   "Numeri 12 secunde între fulger și tunet. Cât de departe e furtuna?",
+   "cam 4 kilometri",
+   [
+    "cam 12 kilometri",
+    "cam 2 kilometri",
+    "cam 6 kilometri"
+   ],
+   "12 : 3 = 4 kilometri.",
+   "⚡"
+  ],
+  [
+   "Furtuna e la 2 kilometri. Cam câte secunde treci între fulger și tunet?",
+   "6",
+   [
+    "2",
+    "3",
+    "12"
+   ],
+   "2 × 3 = 6 secunde.",
+   "⏱️"
+  ],
+  [
+   "De ce vedem întâi fulgerul și apoi auzim tunetul?",
+   "lumina merge mai repede",
+   [
+    "tunetul pornește mai târziu",
+    "sunetul e mai greu",
+    "ochii sunt mai buni"
+   ],
+   "Lumina ajunge aproape imediat, sunetul mai încet.",
+   "⚡"
+  ],
+  [
+   "Cum se naște vântul?",
+   "aerul cald urcă, cel rece îi ia locul",
+   [
+    "norii suflă aerul afară din ei",
+    "copacii fac aer mișcându-și ramurile",
+    "marea împinge aerul"
+   ],
+   "Diferența de căldură pune aerul în mișcare.",
+   "🌬️"
+  ],
+  [
+   "De ce bate briza dinspre mare ziua?",
+   "nisipul se încălzește mai repede",
+   [
+    "marea e mai caldă decât nisipul",
+    "peștii fac vânt",
+    "Luna trage aerul"
+   ],
+   "Aerul de deasupra plajei urcă, iar cel de pe mare vine.",
+   "🏖️"
+  ],
+  [
+   "Cum se formează grindina?",
+   "picăturile urcă și îngheață de mai multe ori",
+   [
+    "zăpada se topește pe drumul spre pământ",
+    "ploaia cade pe gheață",
+    "norii se fac piatră"
+   ],
+   "Curenții urcă picăturile, care cresc strat cu strat.",
+   "🧊"
+  ],
+  [
+   "De ce boabele de grindină au straturi?",
+   "urcă și coboară de mai multe ori în nor",
+   [
+    "sunt făcute de oameni în fabrici",
+    "au căzut din munți",
+    "s-au lipit pe jos"
+   ],
+   "La fiecare urcare mai îngheață un strat.",
+   "🧊"
+  ],
+  [
+   "De ce ninge în loc să plouă?",
+   "în nor e foarte frig",
+   [
+    "în nor e foarte cald",
+    "bate briza de la mare",
+    "e prea mult soare"
+   ],
+   "La frig, vaporii devin cristale de gheață.",
+   "❄️"
+  ],
+  [
+   "Cum se formează fulgerul?",
+   "electricitatea din nori sare brusc",
+   [
+    "Soarele aprinde norii cu razele lui",
+    "doi nori se lovesc tare",
+    "vântul scapără scântei"
+   ],
+   "Picăturile și gheața se freacă și se încarcă.",
+   "⚡"
+  ],
+  [
+   "Cum se formează tunetul?",
+   "aerul încălzit se dilată brusc",
+   [
+    "doi nori mari se ciocnesc între ei",
+    "grindina lovește norii",
+    "ploaia cade tare"
+   ],
+   "Fulgerul încălzește aerul, care se umflă dintr-o dată.",
+   "🔊"
+  ],
+  [
+   "Ce înseamnă că aerul „se dilată”?",
+   "se umflă, ocupă mai mult loc",
+   [
+    "se strânge foarte mult și se face mic",
+    "îngheață tot",
+    "se face apă"
+   ],
+   "Dilatarea înseamnă creșterea volumului.",
+   "🎈"
+  ],
+  [
+   "De ce nu stăm sub un copac singuratic pe furtună?",
+   "fulgerul lovește locurile înalte",
+   [
+    "copacul se poate topi de căldura lui",
+    "frunzele fac tunet",
+    "copacul atrage grindina"
+   ],
+   "Copacul înalt poate fi lovit de fulger.",
+   "🌳"
+  ],
+  [
+   "De ce ieșim din apă când începe furtuna?",
+   "fulgerul poate lovi apa",
+   [
+    "apa se face gheață de frig",
+    "peștii se sperie și mușcă",
+    "apa devine sărată"
+   ],
+   "Pe furtună apa este un loc periculos.",
+   "🏊"
+  ],
+  [
+   "Ce face paratrăsnetul?",
+   "duce fulgerul în pământ",
+   [
+    "oprește ploaia",
+    "arată direcția vântului",
+    "măsoară viteza vântului"
+   ],
+   "Paratrăsnetul protejează clădirea.",
+   "⚡"
+  ],
+  [
+   "Ce ar trebui să facă un copil care e prins de furtună în parc?",
+   "să intre într-o clădire",
+   [
+    "să stea sub un copac înalt",
+    "să stea lângă un stâlp",
+    "să urce pe tobogan"
+   ],
+   "Locurile înalte atrag fulgerul.",
+   "🏠"
+  ],
+  [
+   "Care este diferența dintre ploaie și grindină?",
+   "grindina e din gheață",
+   [
+    "ploaia e din gheață",
+    "grindina cade iarna",
+    "nu e nicio diferență"
+   ],
+   "Grindina e formată din boabe de gheață.",
+   "🧊"
+  ],
+  [
+   "Care este diferența dintre ninsoare și grindină?",
+   "grindina cade vara, la furtună",
+   [
+    "ninsoarea cade vara, la furtună",
+    "grindina e moale ca vata",
+    "ninsoarea e lichidă"
+   ],
+   "Ninsoarea cade iarna, grindina vara.",
+   "❄️"
+  ],
+  [
+   "Care este diferența dintre briză și vijelie?",
+   "briza e o adiere ușoară",
+   [
+    "briza e foarte puternică",
+    "vijelia e caldă și ușoară",
+    "nu e nicio diferență"
+   ],
+   "Vijelia e vânt foarte puternic.",
+   "🌬️"
+  ],
+  [
+   "Care este diferența dintre girueta și anemometru?",
+   "girueta arată direcția, anemometrul viteza",
+   [
+    "girueta arată viteza, anemometrul direcția",
+    "amândouă arată temperatura",
+    "amândouă măsoară ploaia"
+   ],
+   "Fiecare măsoară altceva.",
+   "🧭"
+  ],
+  [
+   "Completează: Vântul foarte puternic se numește ___.",
+   "vijelie",
+   [
+    "briză",
+    "adiere",
+    "rouă"
+   ],
+   "Vijelia rupe crengi.",
+   "💨"
+  ],
+  [
+   "Completează: Adierea dinspre mare, ziua, se numește ___.",
+   "briză",
+   [
+    "vijelie",
+    "tunet",
+    "grindină"
+   ],
+   "Briza e răcoroasă.",
+   "🏖️"
+  ],
+  [
+   "Completează: Instrumentul care arată direcția vântului este ___.",
+   "girueta",
+   [
+    "anemometrul",
+    "termometrul",
+    "busola"
+   ],
+   "Girueta se rotește după vânt.",
+   "🧭"
+  ],
+  [
+   "Completează: Bubuitul care urmează fulgerului este ___.",
+   "tunetul",
+   [
+    "grindina",
+    "briza",
+    "ecoul"
+   ],
+   "Tunetul vine după fulger.",
+   "🔊"
+  ],
+  [
+   "Completează: Fulgerul lovește de obicei locurile cele mai ___.",
+   "înalte",
+   [
+    "joase",
+    "umede",
+    "reci"
+   ],
+   "Copacii și clădirile înalte sunt lovite.",
+   "🌳"
+  ],
+  [
+   "Care NU este un loc sigur pe furtună?",
+   "lângă un stâlp înalt",
+   [
+    "în casă",
+    "într-o mașină închisă",
+    "într-o clădire"
+   ],
+   "Stâlpii înalți atrag fulgerul.",
+   "⚠️"
+  ],
+  [
+   "Care NU este un instrument pentru vânt?",
+   "termometrul",
+   [
+    "girueta",
+    "anemometrul",
+    "steagul de la aeroport"
+   ],
+   "Termometrul măsoară temperatura.",
+   "🌡️"
+  ],
+  [
+   "Care NU este o precipitație din lecție?",
+   "briza",
+   [
+    "ploaia",
+    "ninsoarea",
+    "grindina"
+   ],
+   "Briza este un vânt.",
+   "❌"
+  ],
+  [
+   "Care fenomen e legat de electricitate?",
+   "fulgerul",
+   [
+    "ninsoarea",
+    "briza",
+    "ploaia ușoară"
+   ],
+   "Fulgerul e o scânteie electrică.",
+   "⚡"
+  ],
+  [
+   "Care fenomen e legat de mișcarea aerului?",
+   "vântul",
+   [
+    "fulgerul",
+    "grindina",
+    "ninsoarea"
+   ],
+   "Vântul e aer în mișcare.",
+   "🌬️"
+  ],
+  [
+   "Fulgerul este mai fierbinte decât suprafața Soarelui.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Fulgerul încălzește aerul foarte tare.",
+   "🔥"
+  ],
+  [
+   "Girueta măsoară viteza vântului.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Girueta arată direcția; anemometrul, viteza.",
+   "🧭"
+  ],
+  [
+   "Fiecare fulg de zăpadă are șase brațe.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Privit cu lupa, orice fulg are șase brațe.",
+   "❄️"
+  ],
+  [
+   "Paratrăsnetul atrage ploaia.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Paratrăsnetul duce fulgerul în pământ.",
+   "⚡"
+  ],
+  [
+   "Ce se întâmplă cu căușele anemometrului pe vijelie?",
+   "se învârt foarte repede",
+   [
+    "stau pe loc",
+    "se învârt foarte încet",
+    "se topesc"
+   ],
+   "Vântul puternic le învârte repede.",
+   "🌀"
+  ],
+  [
+   "Ce face aerul de deasupra plajei încinse?",
+   "urcă",
+   [
+    "coboară",
+    "îngheață",
+    "se face nor de grindină"
+   ],
+   "Aerul cald e ușor și urcă.",
+   "🏖️"
+  ],
+  [
+   "Ce simți ziua pe plajă, dinspre mare?",
+   "o adiere răcoroasă",
+   [
+    "un vânt fierbinte",
+    "o ninsoare",
+    "o grindină"
+   ],
+   "Briza vine dinspre mare.",
+   "🌊"
+  ],
+  [
+   "Care este ordinea fenomenelor la o furtună?",
+   "fulger, apoi tunet",
+   [
+    "tunet, apoi fulger",
+    "tunet, apoi lumină",
+    "niciuna"
+   ],
+   "Întâi vedem fulgerul, apoi auzim tunetul.",
+   "⚡"
+  ],
+  [
+   "Ce poate strica grindina?",
+   "culturile și geamurile",
+   [
+    "aerul și vântul de afară",
+    "Soarele și Luna",
+    "norii și ceața"
+   ],
+   "Boabele de gheață lovesc tare.",
+   "🌽"
+  ],
+  [
+   "De ce e periculos să fii pe vârful unui deal gol pe furtună?",
+   "ești cel mai înalt loc",
+   [
+    "e prea frig acolo pe furtună",
+    "bate briza",
+    "cade zăpadă"
+   ],
+   "Fulgerul lovește locurile înalte.",
+   "⛰️"
+  ],
+  [
+   "Ce se întâmplă cu picăturile mici dintr-un nor înainte de ploaie?",
+   "se unesc în picături mari",
+   [
+    "se evaporă toate, una câte una",
+    "urcă spre Soare",
+    "devin nisip"
+   ],
+   "Picăturile se lovesc și se unesc.",
+   "💧"
+  ],
+  [
+   "Cine folosește girueta și anemometrul?",
+   "meteorologii",
+   [
+    "brutarii",
+    "pescarii de râu",
+    "croitorii"
+   ],
+   "Meteorologii studiază vremea.",
+   "👩‍🔬"
+  ],
+  [
+   "Ce aduc meteorologii la televizor?",
+   "prognoza vremii",
+   [
+    "știrile sportive",
+    "rețete de mâncare",
+    "desene animate"
+   ],
+   "Ei ne spun ce vreme va fi.",
+   "📺"
+  ],
+  [
+   "Ce culoare are de obicei norul de furtună?",
+   "închisă, cenușie",
+   [
+    "albă, ca vata",
+    "galbenă",
+    "verde"
+   ],
+   "Norii de furtună sunt mari și închiși.",
+   "⛈️"
+  ],
+  [
+   "Ce fenomen apare doar când e foarte frig în nor?",
+   "ninsoarea",
+   [
+    "fulgerul de vară",
+    "briza",
+    "ploaia caldă"
+   ],
+   "La frig se formează fulgi.",
+   "❄️"
+  ],
+  [
+   "Ce faci cu aparatele electrice din casă la o furtună puternică?",
+   "le scoți din priză",
+   [
+    "le pornești pe toate",
+    "le duci afară",
+    "le uzi cu apă"
+   ],
+   "Așa le ferim de stricăciuni.",
+   "🔌"
+  ],
+  [
+   "Ce fenomen sperie animalele cu bubuitul lui?",
+   "tunetul",
+   [
+    "briza de la mare",
+    "ninsoarea liniștită",
+    "roua de dimineață"
+   ],
+   "Tunetul e un bubuit puternic.",
+   "🐕"
+  ],
+  [
+   "Ce măsoară un meteorolog cu anemometrul?",
+   "viteza vântului",
+   [
+    "direcția din care bate vântul",
+    "temperatura aerului",
+    "cantitatea de ploaie"
+   ],
+   "Anemometrul arată cât de repede bate vântul.",
+   "🌀"
+  ],
+  [
+   "Ce fenomen poate face gropițe în zăpadă vara pe munte și strica recolta la câmpie?",
+   "grindina",
+   [
+    "briza",
+    "ceața",
+    "roua"
+   ],
+   "Grindina e gheață căzută din nori de furtună.",
+   "🧊"
+  ]
+ ],
+ "greu": [
+  [
+   "Ana vede fulgerul și numără 15 secunde până la tunet. Cât de departe e furtuna?",
+   "cam 5 kilometri",
+   [
+    "cam 15 kilometri",
+    "cam 3 kilometri",
+    "cam 10 kilometri"
+   ],
+   "15 : 3 = 5 kilometri.",
+   "⚡"
+  ],
+  [
+   "Mihai numără 18 secunde între fulger și tunet. Cât de departe e furtuna?",
+   "cam 6 kilometri",
+   [
+    "cam 18 kilometri",
+    "cam 9 kilometri",
+    "cam 3 kilometri"
+   ],
+   "18 : 3 = 6 kilometri.",
+   "⚡"
+  ],
+  [
+   "La primul fulger numeri 12 secunde, la următorul 6. Ce se întâmplă cu furtuna?",
+   "se apropie",
+   [
+    "se depărtează",
+    "stă pe loc",
+    "a dispărut"
+   ],
+   "Mai puține secunde = furtuna e mai aproape.",
+   "⚠️"
+  ],
+  [
+   "La primul fulger numeri 3 secunde, la următorul 9. Ce se întâmplă cu furtuna?",
+   "se depărtează",
+   [
+    "se apropie",
+    "e deasupra ta",
+    "stă pe loc"
+   ],
+   "Mai multe secunde = furtuna e mai departe.",
+   "✅"
+  ],
+  [
+   "Furtuna e la 4 kilometri. Câte secunde vor trece între fulger și tunet?",
+   "12",
+   [
+    "4",
+    "9",
+    "15"
+   ],
+   "4 × 3 = 12 secunde.",
+   "⏱️"
+  ],
+  [
+   "Vezi fulgerul și auzi tunetul aproape în aceeași clipă. Ce înseamnă?",
+   "furtuna e foarte aproape",
+   [
+    "furtuna e foarte departe",
+    "nu e furtună",
+    "fulgerul a fost slab"
+   ],
+   "Fără pauză între ele, furtuna e chiar lângă tine.",
+   "⚠️"
+  ],
+  [
+   "De ce un fulger aflat la 10 kilometri se vede imediat, dar tunetul ajunge după 30 de secunde?",
+   "lumina e mult mai rapidă",
+   [
+    "tunetul se naște mai târziu",
+    "sunetul ocolește munții",
+    "ochii văd mai departe"
+   ],
+   "Lumina merge aproape instant, sunetul încet.",
+   "⚡"
+  ],
+  [
+   "Care afirmație este adevărată?",
+   "vântul apare din cauza încălzirii aerului",
+   [
+    "vântul e făcut de copacii care se mișcă",
+    "vântul vine de pe Lună",
+    "vântul apare doar noaptea"
+   ],
+   "Aerul cald urcă, aerul rece îi ia locul.",
+   "✅"
+  ],
+  [
+   "Care afirmație este greșită?",
+   "grindina se formează iarna, pe ger",
+   [
+    "grindina cade vara",
+    "grindina vine din nori de furtună",
+    "grindina e din gheață"
+   ],
+   "Grindina cade vara.",
+   "❌"
+  ],
+  [
+   "Care afirmație este greșită?",
+   "tunetul ajunge înaintea fulgerului",
+   [
+    "fulgerul e o scânteie",
+    "tunetul e un bubuit",
+    "lumina e mai rapidă decât sunetul"
+   ],
+   "Auzim tunetul după ce vedem fulgerul.",
+   "❌"
+  ],
+  [
+   "Care afirmație este adevărată?",
+   "fulgerul încălzește aerul foarte tare",
+   [
+    "fulgerul răcește aerul de pe drumul lui",
+    "fulgerul face zăpadă",
+    "fulgerul e rece ca gheața"
+   ],
+   "Fulgerul e mai fierbinte decât suprafața Soarelui.",
+   "✅"
+  ],
+  [
+   "Care pereche este corectă?",
+   "girueta – direcția vântului",
+   [
+    "anemometrul – direcția vântului",
+    "termometrul – viteza vântului",
+    "girueta – temperatura"
+   ],
+   "Girueta arată din ce parte bate vântul.",
+   "✅"
+  ],
+  [
+   "Care pereche este greșită?",
+   "briza – vânt foarte puternic",
+   [
+    "vijelie – vânt foarte puternic",
+    "fulger – scânteie",
+    "tunet – bubuit"
+   ],
+   "Briza e o adiere ușoară.",
+   "❌"
+  ],
+  [
+   "Care pereche este greșită?",
+   "grindina – cristale cu 6 brațe",
+   [
+    "fulg – cristale cu 6 brațe",
+    "grindina – boabe de gheață",
+    "ploaia – picături"
+   ],
+   "Fulgii de zăpadă au 6 brațe.",
+   "❌"
+  ],
+  [
+   "Familia lui Dan e la picnic sub un stejar singuratic când începe să tune. Ce trebuie să facă?",
+   "să meargă repede în mașină",
+   [
+    "să rămână liniștiți sub stejar",
+    "să se urce în stejar",
+    "să ridice umbrelele"
+   ],
+   "Mașina închisă e un loc sigur.",
+   "🚗"
+  ],
+  [
+   "Un copil spune: „Tunetul face fulgerul.” Ce îi răspunzi?",
+   "fulgerul face tunetul",
+   [
+    "are dreptate",
+    "nu au legătură",
+    "tunetul face ploaia"
+   ],
+   "Fulgerul încălzește aerul, care bubuie.",
+   "🔊"
+  ],
+  [
+   "De ce clădirile înalte au paratrăsnet?",
+   "fulgerul lovește locurile înalte",
+   [
+    "ca să arate încotro bate vântul",
+    "ca să adune apa",
+    "ca să facă umbră"
+   ],
+   "Paratrăsnetul duce fulgerul în pământ.",
+   "🏢"
+  ],
+  [
+   "Ce s-ar întâmpla dacă Soarele nu ar încălzi pământul deloc?",
+   "n-ar mai fi diferențe care fac vânt",
+   [
+    "ar fi mult mai multe vijelii pe zi",
+    "ar fi mai multă briză",
+    "aerul ar urca mereu"
+   ],
+   "Vântul se naște din încălzirea aerului.",
+   "☀️"
+  ],
+  [
+   "Noaptea, pe plajă, nisipul se răcește mai repede decât apa. Cum crezi că bate vântul atunci?",
+   "dinspre uscat spre mare",
+   [
+    "dinspre mare spre uscat",
+    "nu bate deloc vânt",
+    "doar în sus"
+   ],
+   "Aerul de deasupra mării, mai cald, urcă.",
+   "🌙"
+  ],
+  [
+   "De ce grindina mare cade din norii foarte înalți de furtună?",
+   "boabele urcă și cresc mult",
+   [
+    "norii înalți sunt calzi",
+    "acolo e Soarele",
+    "acolo nu e apă"
+   ],
+   "Curenții puternici urcă boabele de multe ori.",
+   "🧊"
+  ],
+  [
+   "Ce fenomene pot apărea în același nor de furtună?",
+   "fulger, tunet, ploaie, grindină",
+   [
+    "doar briză ușoară și rouă de dimineață",
+    "doar ninsoare și ceață",
+    "doar curcubeu"
+   ],
+   "Norii de furtună aduc multe fenomene.",
+   "⛈️"
+  ],
+  [
+   "Ce fenomen al lecției NU are legătură cu apa din nori?",
+   "vântul",
+   [
+    "ploaia",
+    "ninsoarea",
+    "grindina"
+   ],
+   "Vântul e mișcarea aerului.",
+   "🌬️"
+  ],
+  [
+   "Care fenomen apare din frecarea picăturilor și a gheții în nor?",
+   "fulgerul",
+   [
+    "briza",
+    "ninsoarea",
+    "roua"
+   ],
+   "Frecarea încarcă norii cu electricitate.",
+   "⚡"
+  ],
+  [
+   "Ce leagă fulgerul de tunet?",
+   "fulgerul încălzește aerul, care bubuie",
+   [
+    "tunetul aprinde fulgerul din nor",
+    "nu au nicio legătură între ele",
+    "amândouă vin de la Lună"
+   ],
+   "Tunetul e urmarea fulgerului.",
+   "🔗"
+  ],
+  [
+   "De ce pe vijelie nu e bine să stăm sub copaci, chiar dacă nu tună?",
+   "pot cădea crengi rupte",
+   [
+    "copacii fac grindină",
+    "frunzele sunt reci",
+    "copacii atrag zăpada"
+   ],
+   "Vântul foarte puternic rupe crengi.",
+   "🌳"
+  ],
+  [
+   "Pe girueta școlii, săgeata arată spre nord. Ce afli?",
+   "direcția vântului",
+   [
+    "viteza vântului",
+    "temperatura aerului",
+    "câtă ploaie a căzut"
+   ],
+   "Girueta arată doar direcția.",
+   "🧭"
+  ],
+  [
+   "Anemometrul se învârte tot mai repede. Ce se întâmplă cu vântul?",
+   "se întețește",
+   [
+    "se oprește",
+    "se încălzește",
+    "își schimbă culoarea"
+   ],
+   "Rotirea mai rapidă arată vânt mai puternic.",
+   "🌀"
+  ],
+  [
+   "Ce i-ai spune unui copil care vrea să se adăpostească de fulger sub un stâlp?",
+   "stâlpul înalt e periculos",
+   [
+    "stâlpul e cel mai sigur loc din parc",
+    "stâlpul oprește tunetul",
+    "stâlpul face briză"
+   ],
+   "Locurile înalte atrag fulgerul.",
+   "⚠️"
+  ],
+  [
+   "Un fulg de zăpadă are 6 brațe. Câte brațe au 4 fulgi împreună?",
+   "24",
+   [
+    "10",
+    "18",
+    "20"
+   ],
+   "4 × 6 = 24.",
+   "❄️"
+  ],
+  [
+   "Câte brațe au împreună 5 fulgi de zăpadă?",
+   "30",
+   [
+    "25",
+    "11",
+    "35"
+   ],
+   "5 × 6 = 30.",
+   "❄️"
+  ],
+  [
+   "Între fulger și tunet trec 21 de secunde. Cât de departe e furtuna?",
+   "cam 7 kilometri",
+   [
+    "cam 21 de kilometri",
+    "cam 3 kilometri",
+    "cam 6 kilometri"
+   ],
+   "21 : 3 = 7 kilometri.",
+   "⚡"
+  ],
+  [
+   "Furtuna e la 5 kilometri și se apropie cu un kilometru pe minut. În câte minute ajunge la 2 kilometri?",
+   "3",
+   [
+    "2",
+    "5",
+    "7"
+   ],
+   "5 - 2 = 3 kilometri, adică 3 minute.",
+   "⏱️"
+  ],
+  [
+   "Ce fenomen se formează doar dacă aerul din nor e sub 0 grade?",
+   "ninsoarea",
+   [
+    "ploaia de vară",
+    "briza",
+    "vântul"
+   ],
+   "Cristalele de gheață se formează la frig.",
+   "❄️"
+  ],
+  [
+   "Unde e mai sigur pe furtună: într-un cort pe deal sau în casa bunicii?",
+   "în casa bunicii",
+   [
+    "în cortul de pe deal",
+    "la fel de sigur",
+    "sub un copac"
+   ],
+   "Clădirea e un adăpost sigur.",
+   "🏠"
+  ],
+  [
+   "De ce copiii nu trebuie să înalțe zmeul pe furtună?",
+   "fulgerul poate lovi zmeul",
+   [
+    "zmeul face grindină dacă zboară sus",
+    "zmeul oprește vântul",
+    "zmeul se topește"
+   ],
+   "Zmeul ridicat sus poate atrage fulgerul.",
+   "🪁"
+  ],
+  [
+   "Ce se întâmplă cu boabele de grindină când ajung la pământ vara?",
+   "se topesc",
+   [
+    "cresc",
+    "se fac fulgi",
+    "urcă înapoi"
+   ],
+   "Vara e cald, gheața se topește.",
+   "☀️"
+  ],
+  [
+   "De ce vântul se simte mai tare pe vârful unui deal decât într-o vale adăpostită?",
+   "nimic nu-l oprește acolo",
+   [
+    "dealul face vânt",
+    "valea e mai caldă",
+    "vântul urcă doar dealuri"
+   ],
+   "Pe dealul gol, aerul se mișcă liber.",
+   "⛰️"
+  ],
+  [
+   "Ce instrument ai folosi ca să afli dacă vântul de azi e mai puternic decât ieri?",
+   "anemometrul",
+   [
+    "girueta",
+    "termometrul",
+    "busola"
+   ],
+   "Anemometrul măsoară viteza vântului.",
+   "🌀"
+  ],
+  [
+   "Ce instrument ai folosi ca să afli dacă vântul a venit dinspre munte?",
+   "girueta",
+   [
+    "anemometrul",
+    "termometrul",
+    "cântarul"
+   ],
+   "Girueta arată direcția vântului.",
+   "🧭"
+  ],
+  [
+   "Care fenomen al naturii poate fi auzit de la mulți kilometri?",
+   "tunetul",
+   [
+    "briza",
+    "ninsoarea",
+    "roua"
+   ],
+   "Tunetul e un bubuit foarte puternic.",
+   "🔊"
+  ],
+  [
+   "Ce s-ar întâmpla dacă picăturile din nor nu s-ar uni niciodată?",
+   "n-ar mai ploua",
+   [
+    "ar ploua mai des",
+    "ar tuna mai tare",
+    "ar bate briza"
+   ],
+   "Picăturile mici plutesc; doar cele mari cad.",
+   "☁️"
+  ],
+  [
+   "Ce asemănare au ninsoarea și grindina?",
+   "amândouă sunt gheață",
+   [
+    "amândouă cad vara",
+    "amândouă sunt lichide",
+    "amândouă sunt vânt"
+   ],
+   "Fulgii și boabele sunt din gheață.",
+   "🧊"
+  ],
+  [
+   "Ce deosebire au fulgerul și tunetul?",
+   "fulgerul se vede, tunetul se aude",
+   [
+    "fulgerul se aude, tunetul se vede",
+    "sunt același lucru",
+    "tunetul e mai rapid"
+   ],
+   "Lumina se vede, sunetul se aude.",
+   "⚡"
+  ],
+  [
+   "De ce briza de la mare e plăcută vara?",
+   "aduce aer mai răcoros",
+   [
+    "aduce zăpadă",
+    "aduce aer fierbinte",
+    "aduce grindină"
+   ],
+   "Aerul de deasupra mării e mai rece.",
+   "🏖️"
+  ],
+  [
+   "Ce fenomen e cel mai periculos pentru cei care înoată?",
+   "fulgerul",
+   [
+    "briza",
+    "roua",
+    "ceața ușoară"
+   ],
+   "Fulgerul poate lovi apa.",
+   "🏊"
+  ],
+  [
+   "Ce trebuie să faci după ce auzi primul tunet, dacă ești pe terenul de sport?",
+   "să intri repede în școală",
+   [
+    "să termini meciul",
+    "să stai în mijlocul terenului",
+    "să urci pe porți"
+   ],
+   "Dacă auzi tunetul, fulgerul poate fi aproape.",
+   "🏫"
+  ],
+  [
+   "Care este ordinea în care se formează ploaia?",
+   "picături mici, se unesc, cad",
+   [
+    "picături mari, se rup, urcă",
+    "fulgi, se topesc, urcă",
+    "vânt, nor, Soare"
+   ],
+   "Picăturile se unesc până devin grele.",
+   "🌧️"
+  ],
+  [
+   "Care este ordinea în care se formează grindina?",
+   "picături urcate, îngheață, cresc, cad",
+   [
+    "fulgi, se topesc, cad",
+    "picături, cad, apoi îngheață jos",
+    "gheață de pe lac urcă în nor"
+   ],
+   "Picăturile urcă, îngheață și cresc strat cu strat.",
+   "🧊"
+  ],
+  [
+   "De ce fulgerul ar alege mai degrabă un brad înalt decât un tufiș?",
+   "bradul e mai înalt",
+   [
+    "tufișul e mai verde",
+    "bradul e mai rece",
+    "tufișul are flori"
+   ],
+   "Fulgerul lovește locurile cele mai înalte.",
+   "🌲"
+  ],
+  [
+   "Care sfat NU e bun pe furtună?",
+   "stai lângă fereastra deschisă",
+   [
+    "intră repede într-o clădire",
+    "ieși din apă",
+    "nu sta sub copaci"
+   ],
+   "Fereastra deschisă nu e un loc bun.",
+   "❌"
+  ],
+  [
+   "De ce se spune că „nu există doi fulgi la fel”?",
+   "fiecare cristal crește altfel",
+   [
+    "fulgii sunt făcuți de om",
+    "toți au alt număr de brațe",
+    "fulgii sunt colorați"
+   ],
+   "Toți au 6 brațe, dar forme diferite.",
+   "❄️"
+  ]
+ ]
+}

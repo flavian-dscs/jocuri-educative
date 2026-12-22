@@ -22,6 +22,10 @@ import { jurnalPagina, utilizareScoala } from './views/utilizare.js';
 import { temePagina } from './views/teme-sezon.js';
 import { evaluarePagina } from './views/evaluare.js';
 import { greseliPagina } from './views/greseli.js';
+import { remedierePagina } from './views/remediere.js';
+import { literatiePagina } from './views/literatie.js';
+import { primiiPagina } from './views/primii.js';
+import { raportIrPagina } from './views/raport-ir.js';
 import { invitaPagina, invitatiePagina } from './views/invita.js';
 import { sunetePornite, comutaSunete } from './sunete.js';
 import { pornesteGhid, ghidLaPrimaIntrare } from './ghid.js';
@@ -57,6 +61,8 @@ const routes = [
   ['/scoala/:orgId/jocuri', school.games],
   ['/scoala/:orgId/jurnal', school.activity],
   ['/scoala/:orgId/intrebari', questions.questionsPage],
+  ['/scoala/:orgId/primii', primiiPagina],
+  ['/scoala/:orgId/raport-ir', raportIrPagina],
   ['/clasa/:id', classroom.classPage],
   ['/clasa/:id/joaca/:gameId', classroom.playPage],
   ['/clasa/:id/raport', raport.raportPage],
@@ -72,6 +78,8 @@ const routes = [
   ['/clasa/:id/teste', evaluarePagina],
   ['/clasa/:id/calificative', evaluarePagina],
   ['/clasa/:id/greseli', greseliPagina],
+  ['/clasa/:id/remediere', remedierePagina],
+  ['/clasa/:id/literatie', literatiePagina],
   ['/clasa/:id/sedinta', sedintaClasa],
   ['/elev/:id/sedinta', sedintaElev],
   ['/elev/:id', classroom.studentPage],
@@ -354,6 +362,8 @@ function layout(main, path, routeOrgId) {
         isAdmin ? navLink(`${base}/elevi`, '🎒', 'Elevi') : null,
         navLink(`${base}/jocuri`, '🎮', 'Jocuri'),
         navLink(`${base}/intrebari`, '❓', 'Întrebări'),
+        navLink(`${base}/primii`, '🎯', 'PRIMII'),
+        isAdmin ? navLink(`${base}/raport-ir`, '📈', 'Raportul ÎR') : null,
         isAdmin ? navLink(`${base}/jurnal`, '📜', 'Jurnal') : null,
       ),
     );
@@ -431,6 +441,9 @@ function meniuClasa(orgId, path, navLink) {
       navLink(`${b}/provocarea-zilei`, '🔥', 'Provocarea zilei'),
       navLink(`${b}/harta`, '🗺️', 'Harta clasei'),
       navLink(`${b}/diplome`, '🏆', 'Diplome'),
+      titlu('Remediere'),
+      navLink(`${b}/remediere`, '🧩', 'Ore remediale (ÎR)'),
+      navLink(`${b}/literatie`, '📖', 'Literație'),
       titlu('Rapoarte și părinți'),
       navLink(`${b}/raport`, '📊', 'Ce le e greu'),
       navLink(`${b}/greseli`, '🧭', 'Harta greșelilor'),

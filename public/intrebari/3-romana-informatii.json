@@ -1,0 +1,1712 @@
+{
+ "id": "3-romana-informatii",
+ "titlu": "Cerem și oferim informații",
+ "clasa": 3,
+ "materie": "romana",
+ "usor": [
+  [
+   "Pe cine întrebi dacă biblioteca are o carte despre dinozauri?",
+   "pe bibliotecară",
+   [
+    "pe șoferul autobuzului",
+    "pe un trecător",
+    "pe vânzătorul de pâine"
+   ],
+   "Bibliotecara știe ce cărți sunt în bibliotecă.",
+   "📚"
+  ],
+  [
+   "Pe cine întrebi la ce oră pleacă trenul spre Brașov?",
+   "pe cineva de la ghișeul gării",
+   [
+    "pe colegul de bancă de la școală",
+    "pe bibliotecara școlii",
+    "pe un copil din parc"
+   ],
+   "La gară, cei de la ghișeu știu orele trenurilor.",
+   "🚉"
+  ],
+  [
+   "Pe cine întrebi ce temă ai pentru mâine?",
+   "pe doamna învățătoare",
+   [
+    "pe vânzătoarea de la magazin",
+    "pe portarul blocului",
+    "pe medicul de familie"
+   ],
+   "Doamna învățătoare dă temele, deci ea știe sigur.",
+   "🏫"
+  ],
+  [
+   "Pe cine întrebi cât costă o pâine la magazin?",
+   "pe vânzătoare",
+   [
+    "pe un client care iese",
+    "pe paznicul parcării",
+    "pe poștașul străzii"
+   ],
+   "Vânzătoarea știe prețurile produselor din magazin.",
+   "🍞"
+  ],
+  [
+   "Pe cine întrebi când se deschide cabinetul medical al școlii?",
+   "pe asistenta medicală",
+   [
+    "pe colegul din clasa întâi",
+    "pe bucătarul cantinei",
+    "pe șoferul microbuzului"
+   ],
+   "Asistenta lucrează la cabinet și știe programul.",
+   "🩺"
+  ],
+  [
+   "Unde te uiți întâi ca să afli ce ore ai marți?",
+   "în orarul clasei",
+   [
+    "în caietul de desen",
+    "pe tabla de șah",
+    "în cartea de povești"
+   ],
+   "Orarul arată ce ore avem în fiecare zi.",
+   "🗓️"
+  ],
+  [
+   "Unde găsești scris la ce oră începe spectacolul?",
+   "pe afișul spectacolului",
+   [
+    "pe ambalajul unei ciocolate",
+    "pe ușa de la baie",
+    "pe biletul de autobuz"
+   ],
+   "Afișul spectacolului arată ziua, ora și locul.",
+   "🎭"
+  ],
+  [
+   "Care întrebare primește doar răspunsul da sau nu?",
+   "Este deschisă biblioteca?",
+   [
+    "Când este deschisă biblioteca?",
+    "Unde este biblioteca?",
+    "Cine lucrează la bibliotecă?"
+   ],
+   "La „Este deschisă?” răspundem doar cu da sau nu.",
+   "❓"
+  ],
+  [
+   "Care întrebare aduce mai multe informații?",
+   "Când pleacă trenul?",
+   [
+    "Pleacă trenul?",
+    "Ai bilet de tren?",
+    "E trenul în gară?"
+   ],
+   "La „Când pleacă trenul?” afli ora exactă, nu doar da sau nu.",
+   "🚆"
+  ],
+  [
+   "Cu ce cuvânt începi întrebarea ca să afli prețul unui caiet?",
+   "Cât",
+   [
+    "Unde",
+    "Cine",
+    "Când"
+   ],
+   "„Cât costă?” ne spune prețul.",
+   "💰"
+  ],
+  [
+   "Cu ce cuvânt începi întrebarea ca să afli locul unei săli?",
+   "Unde",
+   [
+    "Cât",
+    "Cine",
+    "Când"
+   ],
+   "„Unde?” cere un loc.",
+   "📍"
+  ],
+  [
+   "Cu ce cuvânt începi întrebarea ca să afli ora unei întâlniri?",
+   "Când",
+   [
+    "Unde",
+    "Cât",
+    "Ce"
+   ],
+   "„Când?” cere timpul: ziua sau ora.",
+   "⏰"
+  ],
+  [
+   "Cu ce cuvânt începi întrebarea ca să afli cine a scris o carte?",
+   "Cine",
+   [
+    "Când",
+    "Unde",
+    "Cât"
+   ],
+   "„Cine?” cere o persoană.",
+   "✍️"
+  ],
+  [
+   "Programul cercurilor: dans – miercuri, ora 15, sala de sport. Când are loc cercul de dans?",
+   "miercuri, la ora 15",
+   [
+    "marți, la ora 14",
+    "joi, la ora 13",
+    "luni, la ora 12"
+   ],
+   "Pe rândul „dans” scrie: miercuri, ora 15.",
+   "💃"
+  ],
+  [
+   "Programul cercurilor: șah – marți, ora 14, sala 5. În ce sală are loc cercul de șah?",
+   "în sala 5",
+   [
+    "în sala 2",
+    "în sala de sport",
+    "în sala 14"
+   ],
+   "Pe rândul „șah” scrie: sala 5.",
+   "♟️"
+  ],
+  [
+   "Programul cercurilor: pictură – joi, ora 13, sala 2. În ce zi are loc cercul de pictură?",
+   "joi",
+   [
+    "marți",
+    "miercuri",
+    "vineri"
+   ],
+   "Pe rândul „pictură” scrie: joi.",
+   "🎨"
+  ],
+  [
+   "Ce spui la sfârșit, după ce ai primit informația?",
+   "Mulțumesc!",
+   [
+    "Gata, plec.",
+    "Bine că mi-ai zis.",
+    "Asta era tot?"
+   ],
+   "Când cineva ne ajută, îi mulțumim.",
+   "🙏"
+  ],
+  [
+   "Cu ce cuvinte începi politicos o întrebare adresată unui adult necunoscut?",
+   "Mă scuzați,",
+   [
+    "Hei, tu,",
+    "Ascultă aici,",
+    "Zi repede,"
+   ],
+   "„Mă scuzați” este un început politicos.",
+   "🙂"
+  ],
+  [
+   "Un coleg te întreabă unde e sala de sport, dar nu știi. Ce spui?",
+   "Nu știu, întreabă la secretariat.",
+   [
+    "Cred că e sus, la etajul al doilea.",
+    "E undeva pe acolo.",
+    "Nu mă interesează."
+   ],
+   "Spunem sincer că nu știm și îndrumăm spre cine știe.",
+   "🤷"
+  ],
+  [
+   "Care răspuns este complet pentru întrebarea „Când e cercul de șah?”",
+   "Marți, la ora 14, în sala 5.",
+   [
+    "Undeva în școală.",
+    "Nu știu exact.",
+    "Cândva săptămâna asta, prin școală."
+   ],
+   "Un răspuns complet spune ziua, ora și locul.",
+   "✅"
+  ],
+  [
+   "Ce conține un răspuns complet despre o activitate?",
+   "ziua, ora și locul",
+   [
+    "doar ziua",
+    "doar numele meu",
+    "doar locul"
+   ],
+   "Ca să ajungă la timp, omul are nevoie de zi, oră și loc.",
+   "📋"
+  ],
+  [
+   "Ce întrebare pui ca să afli unde se ține serbarea?",
+   "Unde are loc serbarea?",
+   [
+    "Îți place serbarea?",
+    "E frumoasă serbarea?",
+    "Vii la serbare?"
+   ],
+   "„Unde?” cere locul.",
+   "🎉"
+  ],
+  [
+   "Ce întrebare pui ca să afli ora la care începe filmul?",
+   "La ce oră începe filmul?",
+   [
+    "Îți place filmul?",
+    "E lung filmul?",
+    "Ai văzut filmul cel nou de la cinema?"
+   ],
+   "„La ce oră?” cere ora exactă.",
+   "🎬"
+  ],
+  [
+   "Vrei să afli cât costă biletul la muzeu. Pe cine întrebi?",
+   "pe casiera muzeului",
+   [
+    "pe un turist care pleacă",
+    "pe portarul școlii",
+    "pe șoferul de taxi"
+   ],
+   "Casiera vinde biletele și știe prețul.",
+   "🏛️"
+  ],
+  [
+   "Vrei să afli când vine autobuzul. Unde te uiți întâi?",
+   "la orarul din stație",
+   [
+    "pe harta orașului",
+    "în manualul de română",
+    "pe telefonul colegului"
+   ],
+   "În stație este afișat orarul autobuzelor.",
+   "🚌"
+  ],
+  [
+   "Este bine să dăm o informație greșită când nu știm răspunsul?",
+   "nu",
+   [
+    "da"
+   ],
+   "Dacă nu știm, spunem sincer și îndrumăm.",
+   "🚫"
+  ],
+  [
+   "Este bine să spunem de ce întrebăm, ca omul să ne poată ajuta?",
+   "da",
+   [
+    "nu"
+   ],
+   "Când spunem de ce întrebăm, omul înțelege ce ne trebuie.",
+   "💡"
+  ],
+  [
+   "„Ai o radieră?” Ce fel de întrebare este?",
+   "primește doar da sau nu",
+   [
+    "cere locul radierei",
+    "cere prețul radierei",
+    "cere culoarea radierei"
+   ],
+   "La această întrebare se răspunde cu da sau nu.",
+   "✏️"
+  ],
+  [
+   "„Unde este radiera mea?” Ce afli din răspuns?",
+   "locul radierei",
+   [
+    "prețul radierei",
+    "ora la care o primești",
+    "cine a cumpărat-o"
+   ],
+   "„Unde?” cere un loc.",
+   "✏️"
+  ],
+  [
+   "Care cuvânt NU este cuvânt de întrebare?",
+   "mulțumesc",
+   [
+    "cine",
+    "unde",
+    "când"
+   ],
+   "„Mulțumesc” se spune la final, nu întreabă nimic.",
+   "🔤"
+  ],
+  [
+   "Ioana vrea să afle cine a câștigat concursul. Ce întreabă?",
+   "Cine a câștigat concursul?",
+   [
+    "Când a fost concursul?",
+    "Unde a fost concursul?",
+    "Cât a durat concursul?"
+   ],
+   "„Cine?” cere o persoană.",
+   "🏆"
+  ],
+  [
+   "Andrei vrea să afle de ce s-a amânat excursia. Cu ce cuvânt începe întrebarea?",
+   "De ce",
+   [
+    "Unde",
+    "Cine",
+    "Cât"
+   ],
+   "„De ce?” cere motivul.",
+   "🚌"
+  ],
+  [
+   "Afișul: „Teatru de păpuși – sâmbătă, ora 11, Casa de Cultură.” Unde are loc spectacolul?",
+   "la Casa de Cultură",
+   [
+    "la școală",
+    "în parc",
+    "la bibliotecă"
+   ],
+   "Pe afiș scrie locul: Casa de Cultură.",
+   "🎭"
+  ],
+  [
+   "Afișul: „Teatru de păpuși – sâmbătă, ora 11, Casa de Cultură.” La ce oră începe spectacolul?",
+   "la ora 11",
+   [
+    "la ora 10",
+    "la ora 12",
+    "la ora 1"
+   ],
+   "Pe afiș scrie: ora 11.",
+   "🎭"
+  ],
+  [
+   "Afișul: „Teatru de păpuși – sâmbătă, ora 11, Casa de Cultură.” În ce zi are loc?",
+   "sâmbătă",
+   [
+    "duminică",
+    "vineri",
+    "luni"
+   ],
+   "Pe afiș scrie: sâmbătă.",
+   "🎭"
+  ],
+  [
+   "Pe cine întrebi pe ce peron vine trenul?",
+   "pe un angajat al gării",
+   [
+    "pe un copil din tren",
+    "pe vânzătorul de flori",
+    "pe un pasager grăbit"
+   ],
+   "Angajații gării știu peroanele trenurilor.",
+   "🚉"
+  ],
+  [
+   "Pe cine întrebi ce medicament trebuie să iei?",
+   "pe medic",
+   [
+    "pe colegul de clasă",
+    "pe vecinul de bloc",
+    "pe fratele mai mic"
+   ],
+   "Medicul știe ce medicament ne trebuie.",
+   "💊"
+  ],
+  [
+   "Vrei să afli unde e raionul cu jucării în magazin. Pe cine întrebi?",
+   "pe un vânzător",
+   [
+    "pe alt cumpărător",
+    "pe paznicul parcării",
+    "pe un copil mic"
+   ],
+   "Vânzătorii cunosc magazinul.",
+   "🧸"
+  ],
+  [
+   "Ce faci dacă răspunsul primit nu îți spune tot ce îți trebuie?",
+   "mai pun o întrebare",
+   [
+    "plec supărat",
+    "ghicesc restul",
+    "nu mai întreb nimic"
+   ],
+   "Cerem detalii în plus: „Și la ce oră începe?”",
+   "🔁"
+  ],
+  [
+   "Mihai a aflat unde e cercul de robotică. Ce întrebare îi lipsește încă?",
+   "La ce oră începe?",
+   [
+    "Unde este cercul?",
+    "Ce e un cerc?",
+    "Cum mă cheamă?"
+   ],
+   "Mai are nevoie de oră ca să ajungă la timp.",
+   "🤖"
+  ],
+  [
+   "Care întrebare este pusă politicos?",
+   "Mă scuzați, unde este poșta?",
+   [
+    "Unde-i poșta, zi!",
+    "Poșta, unde e?",
+    "Hei, tu, zi-mi repede unde e poșta!"
+   ],
+   "Începem cu „Mă scuzați” și vorbim frumos.",
+   "📮"
+  ],
+  [
+   "Care este primul lucru pe care îl faci când ai nevoie de o informație scrisă pe un afiș din fața ta?",
+   "citesc afișul",
+   [
+    "întreb pe oricine",
+    "plec acasă",
+    "aștept să-mi spună cineva"
+   ],
+   "Întâi ne uităm, apoi întrebăm.",
+   "👀"
+  ],
+  [
+   "Elena oferă o informație. Ce trebuie să fie informația ei?",
+   "corectă și clară",
+   [
+    "lungă și grea",
+    "spusă în grabă",
+    "spusă în șoaptă"
+   ],
+   "Informația oferită trebuie să fie adevărată și ușor de înțeles.",
+   "✔️"
+  ],
+  [
+   "Vrei să afli cât timp durează excursia. Ce cuvinte folosești?",
+   "Cât durează",
+   [
+    "Unde este",
+    "Cine vine",
+    "Ce aduc"
+   ],
+   "„Cât durează?” cere timpul.",
+   "⏳"
+  ],
+  [
+   "Programul bazinului: luni–vineri, între orele 8 și 20. Este deschis bazinul marți?",
+   "da",
+   [
+    "nu"
+   ],
+   "Marți este între luni și vineri.",
+   "🏊"
+  ],
+  [
+   "Programul bazinului: luni–vineri, între orele 8 și 20. Este deschis bazinul duminică?",
+   "nu",
+   [
+    "da"
+   ],
+   "Duminica nu este în program.",
+   "🏊"
+  ],
+  [
+   "La ce întrebare răspunsul este „În sala 2”?",
+   "Unde are loc cercul?",
+   [
+    "Când are loc cercul?",
+    "Cine conduce cercul?",
+    "Cât durează cercul?"
+   ],
+   "„În sala 2” arată un loc, deci răspunde la „Unde?”.",
+   "🚪"
+  ],
+  [
+   "La ce întrebare răspunsul este „Joi, la ora 13”?",
+   "Când are loc cercul?",
+   [
+    "Unde are loc cercul?",
+    "Cine vine la cerc?",
+    "Ce facem la cerc?"
+   ],
+   "„Joi, la ora 13” arată timpul.",
+   "🕐"
+  ],
+  [
+   "La ce întrebare răspunsul este „Doamna Popescu”?",
+   "Cine conduce cercul?",
+   [
+    "Unde are loc cercul?",
+    "Când începe cercul?",
+    "Cât costă cercul?"
+   ],
+   "Un nume de persoană răspunde la „Cine?”.",
+   "👩‍🏫"
+  ],
+  [
+   "La ce întrebare răspunsul este „10 lei”?",
+   "Cât costă biletul?",
+   [
+    "Unde e biletul?",
+    "Cine are biletul?",
+    "Când iei biletul?"
+   ],
+   "„10 lei” este un preț, deci răspunde la „Cât costă?”.",
+   "🎟️"
+  ],
+  [
+   "Bunica te întreabă unde e farmacia. Tu știi. Cum răspunzi?",
+   "La colț, lângă brutărie.",
+   [
+    "Pe acolo, undeva, nu mai știu exact.",
+    "Nu știu, poate.",
+    "Caut-o singură."
+   ],
+   "Răspundem clar, arătând locul exact.",
+   "💊"
+  ],
+  [
+   "Pe cine întrebi ce carte să alegi pentru lectura de vară?",
+   "pe bibliotecară sau învățătoare",
+   [
+    "pe vânzătorul de înghețată din parc",
+    "pe șoferul de autobuz",
+    "pe un trecător grăbit"
+   ],
+   "Ele cunosc cărțile potrivite pentru vârsta ta.",
+   "📖"
+  ],
+  [
+   "Ce spui ca să ceri o informație în plus?",
+   "Și la ce oră începe?",
+   [
+    "Bine, gata, am aflat destul de mult.",
+    "Am înțeles tot.",
+    "Nu mai vreau."
+   ],
+   "Cu o întrebare în plus aflăm ce ne lipsește.",
+   "➕"
+  ]
+ ],
+ "normal": [
+  [
+   "De ce este mai bine să întrebi „Când este deschisă biblioteca?” decât „Este deschisă biblioteca?”",
+   "afli și zilele, și orele",
+   [
+    "e o întrebare mai scurtă",
+    "nu trebuie să saluți",
+    "bibliotecara nu răspunde altfel"
+   ],
+   "A doua întrebare primește doar da sau nu.",
+   "📚"
+  ],
+  [
+   "Care întrebare arată și de ce întrebi?",
+   "Caut sala concursului de șah. Unde e, vă rog?",
+   [
+    "Unde e sala?",
+    "Bună ziua! Unde e sala, vă rog? Mă grăbesc tare.",
+    "Sala de șah e aici, nu?"
+   ],
+   "Când spunem ce căutăm și de ce, primim ajutorul potrivit.",
+   "♟️"
+  ],
+  [
+   "Un coleg nou întreabă: „Când e cercul de pictură?” Care răspuns e complet?",
+   "Joi, la ora 13, în sala 2.",
+   [
+    "Joi.",
+    "În sala 2.",
+    "E un cerc frumos."
+   ],
+   "Răspunsul complet spune ziua, ora și locul.",
+   "🎨"
+  ],
+  [
+   "Un părinte te întreabă unde e cancelaria, dar nu știi. Ce răspuns e potrivit?",
+   "Nu știu, dar la secretariat vă pot ajuta.",
+   [
+    "Cred că e sus, la etaj, ultima ușă din stânga.",
+    "Nu e treaba mea.",
+    "Căutați singur pe hol."
+   ],
+   "Nu ghicim: spunem sincer și îndrumăm.",
+   "🏫"
+  ],
+  [
+   "Ce întrebare în plus pui după ce afli că excursia e sâmbătă?",
+   "La ce oră plecăm și de unde?",
+   [
+    "Sâmbătă e zi de weekend?",
+    "Excursia e sâmbătă?",
+    "Îmi place sâmbăta?"
+   ],
+   "Pe lângă zi, ne trebuie ora și locul plecării.",
+   "🚌"
+  ],
+  [
+   "Care întrebare NU aduce informații noi despre concurs?",
+   "Ai auzit de concurs?",
+   [
+    "Când are loc concursul?",
+    "Unde are loc concursul?",
+    "Cine poate participa?"
+   ],
+   "La ea răspunsul este doar da sau nu.",
+   "🏆"
+  ],
+  [
+   "Ana vrea să afle ce trebuie să aducă la cercul de pictură. Ce întreabă?",
+   "Ce trebuie să aduc la cerc?",
+   [
+    "Când e cercul de pictură?",
+    "Unde e cercul de pictură?",
+    "Cine predă la cerc?"
+   ],
+   "„Ce trebuie să aduc?” cere obiectele necesare.",
+   "🖌️"
+  ],
+  [
+   "Orarul de marți: română, matematică, științe, muzică. Ce oră este a treia?",
+   "științe",
+   [
+    "muzică",
+    "matematică",
+    "română"
+   ],
+   "Numărăm în ordine: română, matematică, științe.",
+   "🗓️"
+  ],
+  [
+   "Orarul de marți: română, matematică, științe, muzică. Câte ore are clasa marți?",
+   "4",
+   [
+    "3",
+    "5",
+    "2"
+   ],
+   "Sunt patru materii scrise în orar.",
+   "🗓️"
+  ],
+  [
+   "Orarul de marți: română, matematică, științe, muzică. Cu ce oră se încheie ziua?",
+   "muzică",
+   [
+    "științe",
+    "română",
+    "sport"
+   ],
+   "Ultima materie din listă este muzica.",
+   "🎵"
+  ],
+  [
+   "Vrei să împrumuți o carte. Care întrebare e cea mai bună pentru bibliotecară?",
+   "Bună ziua! Aveți „Capra cu trei iezi”?",
+   [
+    "Ai cărți?",
+    "Dă-mi o carte.",
+    "Unde sunt cărțile voastre cu povești, zi-mi?"
+   ],
+   "Salutăm, întrebăm politicos și spunem exact ce carte căutăm.",
+   "📕"
+  ],
+  [
+   "Unde cauți întâi programul de vizitare al grădinii zoologice?",
+   "pe panoul de la intrare",
+   [
+    "în caietul de teme",
+    "pe ambalajul biletului",
+    "în manualul de matematică"
+   ],
+   "Programul este afișat la intrare.",
+   "🦁"
+  ],
+  [
+   "Mara întreabă un trecător unde e muzeul. Trecătorul spune: „Nu sunt de aici.” Ce face Mara?",
+   "întreabă pe altcineva sau un agent",
+   [
+    "se supără pe trecător",
+    "pleacă acasă tristă",
+    "merge oriunde la întâmplare, fără să întrebe"
+   ],
+   "Căutăm o altă persoană care știe.",
+   "🏛️"
+  ],
+  [
+   "Care răspuns la „Unde e poșta?” este cel mai clar?",
+   "Pe strada Florilor, lângă școală.",
+   [
+    "Pe acolo, în față.",
+    "Nu e departe.",
+    "Undeva în oraș, nu știu exact pe ce stradă."
+   ],
+   "Răspunsul clar numește locul exact.",
+   "📮"
+  ],
+  [
+   "Ce faci înainte să întrebi pe cineva la ce oră începe ora de înot, dacă ai programul în ghiozdan?",
+   "mă uit în program",
+   [
+    "întreb trei colegi",
+    "sun acasă",
+    "aștept să încep"
+   ],
+   "Întâi căutăm singuri informația scrisă.",
+   "🏊"
+  ],
+  [
+   "„Excursia e vineri.” Ce informații lipsesc ca răspunsul să fie complet?",
+   "ora și locul plecării",
+   [
+    "ziua excursiei",
+    "numele excursiei",
+    "anotimpul"
+   ],
+   "Ziua o știm deja; mai trebuie ora și locul.",
+   "🧭"
+  ],
+  [
+   "Care întrebare cere motivul?",
+   "De ce s-a închis piscina?",
+   [
+    "Când se deschide piscina?",
+    "Unde e piscina?",
+    "Cât costă piscina?"
+   ],
+   "„De ce?” cere motivul.",
+   "❔"
+  ],
+  [
+   "Care întrebare cere modul în care faci ceva?",
+   "Cum ajung la gară?",
+   [
+    "Când ajung la gară?",
+    "Cine e la gară?",
+    "Ce e o gară?"
+   ],
+   "„Cum?” cere drumul sau felul în care faci ceva.",
+   "🗺️"
+  ],
+  [
+   "Afișul: „Concurs de desen – înscrieri până pe 10 mai, la doamna învățătoare.” Până când te poți înscrie?",
+   "până pe 10 mai",
+   [
+    "până pe 1 mai",
+    "până pe 20 mai",
+    "până pe 10 iunie"
+   ],
+   "Pe afiș scrie data: 10 mai.",
+   "🖍️"
+  ],
+  [
+   "Afișul: „Concurs de desen – înscrieri până pe 10 mai, la doamna învățătoare.” La cine te înscrii?",
+   "la doamna învățătoare",
+   [
+    "la director",
+    "la bibliotecară",
+    "la secretară"
+   ],
+   "Afișul spune: la doamna învățătoare.",
+   "🖍️"
+  ],
+  [
+   "Un turist te întreabă unde e parcul. Tu știi drumul. Ce răspuns oferi?",
+   "Mergeți drept și apoi la stânga.",
+   [
+    "Nu vă spun nimic.",
+    "E aproape, căutați singur, o să-l găsiți.",
+    "Parcul e frumos."
+   ],
+   "Oferim o informație clară, care îl ajută să ajungă.",
+   "🌳"
+  ],
+  [
+   "Ce greșeală face Dan când întreabă „Unde?” fără să spună ce caută?",
+   "nu se înțelege ce caută",
+   [
+    "a vorbit prea politicos",
+    "a pus prea multe întrebări",
+    "a salutat prea frumos"
+   ],
+   "Trebuie să spunem clar ce căutăm.",
+   "🤔"
+  ],
+  [
+   "Care pereche e potrivită: informația căutată și persoana care o știe?",
+   "ora mesei – bucătăreasa cantinei",
+   [
+    "ora trenului – bibliotecara",
+    "temele – vânzătoarea",
+    "prețul pâinii – medicul"
+   ],
+   "Bucătăreasa știe la ce oră se servește masa.",
+   "🍲"
+  ],
+  [
+   "Care pereche NU este potrivită?",
+   "programul piscinei – poștașul",
+   [
+    "cărțile – bibliotecara",
+    "temele – învățătoarea",
+    "trenurile – ghișeul gării"
+   ],
+   "Poștașul nu lucrează la piscină.",
+   "🏊"
+  ],
+  [
+   "Ce informație afli din întrebarea „Cât costă intrarea la grădina zoologică?”",
+   "prețul intrării",
+   [
+    "ora de închidere",
+    "locul grădinii",
+    "animalele de acolo"
+   ],
+   "„Cât costă?” cere prețul.",
+   "🎟️"
+  ],
+  [
+   "Ce informație afli din întrebarea „Cât durează filmul?”",
+   "timpul cât ține filmul",
+   [
+    "prețul biletului",
+    "numele filmului",
+    "sala filmului"
+   ],
+   "„Cât durează?” cere timpul.",
+   "🎬"
+  ],
+  [
+   "Ce cuvânt lipsește? „___ se termină ora de sport?”",
+   "Când",
+   [
+    "Unde",
+    "Cine",
+    "Cât"
+   ],
+   "Ne interesează timpul, deci „Când”.",
+   "⚽"
+  ],
+  [
+   "Ce cuvânt lipsește? „___ ai pus mingea?”",
+   "Unde",
+   [
+    "Când",
+    "Cine",
+    "De ce"
+   ],
+   "Ne interesează locul, deci „Unde”.",
+   "⚽"
+  ],
+  [
+   "Ce cuvânt lipsește? „___ a adus florile pe catedră?”",
+   "Cine",
+   [
+    "Unde",
+    "Când",
+    "Cât"
+   ],
+   "Ne interesează persoana, deci „Cine”.",
+   "💐"
+  ],
+  [
+   "Ce cuvânt lipsește? „___ costă un bilet de autobuz?”",
+   "Cât",
+   [
+    "Cine",
+    "Unde",
+    "Când"
+   ],
+   "Ne interesează prețul, deci „Cât”.",
+   "🚌"
+  ],
+  [
+   "Ce cuvânt lipsește? „___ ai întârziat azi?”",
+   "De ce",
+   [
+    "Unde",
+    "Cine",
+    "Cât"
+   ],
+   "Ne interesează motivul, deci „De ce”.",
+   "⏰"
+  ],
+  [
+   "Bunicul te întreabă la ce oră vine autobuzul. Tu nu ești sigur. Ce faci?",
+   "verificăm împreună orarul din stație",
+   [
+    "îi spun o oră la întâmplare, ca să nu aștepte",
+    "îi spun că nu vine azi",
+    "nu îi răspund deloc"
+   ],
+   "Dacă nu știm sigur, căutăm informația corectă.",
+   "🚌"
+  ],
+  [
+   "Răspunde complet: „Unde și când e serbarea?” (afiș: vineri, ora 17, sala de festivități)",
+   "Vineri, la ora 17, în sala de festivități.",
+   [
+    "Vineri, la serbare.",
+    "În sala de festivități, cândva săptămâna asta.",
+    "Ora 17, cred."
+   ],
+   "Spunem toate informațiile din afiș.",
+   "🎉"
+  ],
+  [
+   "Ce înseamnă să oferi o informație?",
+   "să spui altcuiva ce știi",
+   [
+    "să ceri ceva cuiva",
+    "să pleci fără să vorbești",
+    "să râzi de o întrebare"
+   ],
+   "Oferim informații când răspundem cuiva.",
+   "🗣️"
+  ],
+  [
+   "Ce înseamnă să soliciți o informație?",
+   "să ceri să afli ceva",
+   [
+    "să spui ce știi tu",
+    "să citești o poveste",
+    "să scrii o scrisoare"
+   ],
+   "A solicita înseamnă a cere.",
+   "🙋"
+  ],
+  [
+   "Care dintre aceste propoziții oferă o informație?",
+   "Biblioteca se deschide la ora 9.",
+   [
+    "Când se deschide biblioteca școlii noastre?",
+    "Se deschide biblioteca?",
+    "Unde e biblioteca?"
+   ],
+   "Celelalte sunt întrebări, adică cer informații.",
+   "📚"
+  ],
+  [
+   "Care dintre aceste propoziții cere o informație?",
+   "La ce oră vine microbuzul?",
+   [
+    "Microbuzul vine la ora 7.",
+    "Microbuzul e galben.",
+    "Șoferul se numește Ion."
+   ],
+   "Propoziția cu semnul întrebării cere o informație.",
+   "🚐"
+  ],
+  [
+   "Ilinca întreabă: „Doamna învățătoare, la ce pagină e tema?” E o întrebare bună?",
+   "da",
+   [
+    "nu"
+   ],
+   "E adresată cui știe și cere o informație precisă.",
+   "📄"
+  ],
+  [
+   "Vlad întreabă la ghișeul gării: „Mergeți la mare?” E o întrebare bună?",
+   "nu",
+   [
+    "da"
+   ],
+   "Nu e clar ce vrea; trebuia să întrebe când pleacă trenul spre mare.",
+   "🚉"
+  ],
+  [
+   "Care întrebare e mai bună la ghișeul gării?",
+   "La ce oră pleacă trenul spre Constanța?",
+   [
+    "Pleacă trenuri?",
+    "Aveți trenuri bune pentru vacanța de vară?",
+    "Merge trenul?"
+   ],
+   "Ea cere ora exactă pentru un anumit tren.",
+   "🚆"
+  ],
+  [
+   "Ce faci după ce ai primit informația de la secretară?",
+   "îi mulțumesc",
+   [
+    "plec fără vorbă",
+    "o întreb de ce",
+    "îi spun că știam"
+   ],
+   "Mulțumim celui care ne-a ajutat.",
+   "🙏"
+  ],
+  [
+   "Cine oferă informații corecte despre vreme pentru mâine?",
+   "buletinul meteo",
+   [
+    "un coleg care ghicește",
+    "un desen animat",
+    "o poveste cu zâne"
+   ],
+   "Buletinul meteo se face de specialiști.",
+   "🌦️"
+  ],
+  [
+   "Unde afli în ce sală dai concursul de matematică?",
+   "pe lista afișată la intrare",
+   [
+    "în manualul de română",
+    "în caietul colegului",
+    "în poza de clasă"
+   ],
+   "Organizatorii afișează sălile la intrare.",
+   "📋"
+  ],
+  [
+   "Care întrebare primește cel mai complet răspuns despre o excursie?",
+   "Când, unde și cu ce plecăm?",
+   [
+    "Plecăm?",
+    "E frumos?",
+    "Vii și tu în excursie cu noi, la munte?"
+   ],
+   "Ea cere timpul, locul și mijlocul de transport.",
+   "🗺️"
+  ],
+  [
+   "Sora ta mai mică întreabă unde ții creioanele colorate. Ce răspuns e clar?",
+   "În sertarul de sus al biroului.",
+   [
+    "Pe acolo pe undeva, caută și tu prin cameră.",
+    "Caută și tu.",
+    "Nu mai țin minte."
+   ],
+   "Un răspuns clar spune locul exact.",
+   "🖍️"
+  ],
+  [
+   "Ce informație oferă răspunsul „Mâine, la ora 8”?",
+   "timpul",
+   [
+    "locul",
+    "persoana",
+    "prețul"
+   ],
+   "„Mâine, la ora 8” arată când.",
+   "⏰"
+  ],
+  [
+   "Ce informație oferă răspunsul „Lângă fântâna din parc”?",
+   "locul",
+   [
+    "timpul",
+    "prețul",
+    "motivul"
+   ],
+   "„Lângă fântână” arată unde.",
+   "⛲"
+  ],
+  [
+   "Ce informație oferă răspunsul „Pentru că a plouat”?",
+   "motivul",
+   [
+    "locul",
+    "timpul",
+    "prețul"
+   ],
+   "„Pentru că” arată de ce.",
+   "🌧️"
+  ],
+  [
+   "Ce informație oferă răspunsul „Cu trenul”?",
+   "mijlocul de transport",
+   [
+    "locul sosirii",
+    "ora plecării",
+    "prețul biletului de dus-întors"
+   ],
+   "„Cu trenul” spune cum călătorim.",
+   "🚆"
+  ],
+  [
+   "De ce e bine să citești întâi afișul înainte să întrebi?",
+   "poate găsești singur răspunsul",
+   [
+    "ca să nu mai saluți",
+    "ca să întrebi mai târziu, când ai timp",
+    "ca să pierzi timpul"
+   ],
+   "Informația scrisă ne ajută repede.",
+   "📰"
+  ],
+  [
+   "Răzvan a primit răspunsul „Atelierul e la etajul 2.” Ce întrebare în plus îl ajută?",
+   "Și la ce oră începe?",
+   [
+    "Atelierul e la etajul 2?",
+    "Ce e un etaj?",
+    "Unde e etajul 2?"
+   ],
+   "Locul îl știe; mai are nevoie de oră.",
+   "🛠️"
+  ]
+ ],
+ "greu": [
+  [
+   "Care întrebare e cea mai bine pusă unui bibliotecar?",
+   "Bună ziua! Caut o carte despre planete pentru un proiect.",
+   [
+    "Aveți cărți?",
+    "Bună ziua! Dați-mi repede orice carte, nu contează care.",
+    "Cărți cu planete sunt?"
+   ],
+   "Salută, spune ce caută și de ce, apoi cere ajutor politicos.",
+   "🪐"
+  ],
+  [
+   "Elevii trebuie să afle când e vizita la fermă, unde se adună și ce iau cu ei. Câte întrebări cu „când”, „unde”, „ce” le trebuie?",
+   "3",
+   [
+    "1",
+    "2",
+    "4"
+   ],
+   "O întrebare pentru timp, una pentru loc, una pentru lucruri.",
+   "🐄"
+  ],
+  [
+   "Colegul spune: „Cercul de șah e marți.” Ce informații mai lipsesc ca să ajungi la timp?",
+   "ora și sala",
+   [
+    "ziua și numele cercului",
+    "doar ziua",
+    "numele profesorului și ziua"
+   ],
+   "Ziua o ai; mai trebuie ora și locul.",
+   "♟️"
+  ],
+  [
+   "Ce răspuns este și politicos, și sincer, când nu știi drumul spre spital?",
+   "Îmi pare rău, nu știu. Întrebați la farmacie.",
+   [
+    "Habar n-am, plecați.",
+    "Cred că e pe undeva la stânga, după al doilea semafor.",
+    "Nu e treaba mea unde e."
+   ],
+   "Spunem politicos că nu știm și îndrumăm spre cine poate ști.",
+   "🏥"
+  ],
+  [
+   "Program: „Bibliotecă: L–V 8–16, S 9–12, D închis.” Poți merge duminică la ora 10?",
+   "nu, duminica e închis",
+   [
+    "da, e deschis până la 16",
+    "da, e deschis până la 12",
+    "nu, se deschide la 11"
+   ],
+   "Pe program scrie: D închis.",
+   "📚"
+  ],
+  [
+   "Program: „Bibliotecă: L–V 8–16, S 9–12, D închis.” Până la ce oră e deschis sâmbăta?",
+   "până la ora 12",
+   [
+    "până la ora 16",
+    "până la ora 9",
+    "până la ora 8"
+   ],
+   "Pentru sâmbătă (S) scrie 9–12.",
+   "📚"
+  ],
+  [
+   "Program: „Bibliotecă: L–V 8–16, S 9–12, D închis.” Poți merge miercuri la ora 17?",
+   "nu, se închide la 16",
+   [
+    "da, e zi lucrătoare",
+    "da, e deschis până la 17",
+    "nu, miercuri e închis"
+   ],
+   "Miercuri e deschis doar până la ora 16.",
+   "📚"
+  ],
+  [
+   "Cristi întreabă: „Când e excursia?” și primește „Pe 15 iunie.” Ce întrebare îl ajută cel mai mult în plus?",
+   "La ce oră și de unde plecăm?",
+   [
+    "Ce lună e iunie?",
+    "Pe 15 iunie e excursia?",
+    "E vară în iunie?"
+   ],
+   "Data o știe; îi trebuie ora și locul plecării.",
+   "🚌"
+  ],
+  [
+   "Care întrebare are răspunsul cel mai scurt?",
+   "Ai terminat tema?",
+   [
+    "Ce ai avut de făcut la temă?",
+    "Cum ai rezolvat problema?",
+    "De ce ți-a plăcut tema?"
+   ],
+   "La ea se răspunde cu da sau nu.",
+   "📝"
+  ],
+  [
+   "Care schimbare transformă „Vine Maria la film?” într-o întrebare care aduce mai multe informații?",
+   "Cine vine la film?",
+   [
+    "Maria vine la film.",
+    "Vine Maria?",
+    "Maria la film?"
+   ],
+   "„Cine?” cere numele tuturor celor care vin.",
+   "🎬"
+  ],
+  [
+   "Un vizitator întreabă unde e cabinetul de informatică. Știi că e la etajul 1, a doua ușă pe dreapta. Ce faci?",
+   "îi spun exact etajul și ușa",
+   [
+    "îi spun doar „sus”",
+    "îl trimit la poartă",
+    "îi spun să caute singur"
+   ],
+   "Oferim informația completă, ca omul să găsească ușor.",
+   "💻"
+  ],
+  [
+   "Ce greșeală face Paul? Întreabă vânzătoarea de la librărie: „La ce oră pleacă trenul?”",
+   "a întrebat persoana nepotrivită",
+   [
+    "a uitat să spună cât costă",
+    "a pus o întrebare de tip da/nu",
+    "a vorbit prea încet"
+   ],
+   "Vânzătoarea de la librărie nu știe orele trenurilor.",
+   "📚"
+  ],
+  [
+   "Ce greșeală face Irina? Întreabă „Știi unde e sala 7?” și primește „Da.”",
+   "întrebarea cere doar da sau nu",
+   [
+    "a întrebat prea politicos",
+    "a întrebat persoana nepotrivită",
+    "a spus de ce întreabă"
+   ],
+   "Trebuia să întrebe „Unde e sala 7?”.",
+   "🚪"
+  ],
+  [
+   "Care propoziție oferă cele mai multe informații despre concert?",
+   "Concertul e duminică, la ora 18, în parcul central.",
+   [
+    "Concertul e foarte frumos, o să vină multă lume acolo.",
+    "E un concert duminică.",
+    "Concertul e în parc."
+   ],
+   "Ea spune ziua, ora și locul.",
+   "🎻"
+  ],
+  [
+   "Ce întrebare pui ca să afli și ziua, și ora antrenamentului?",
+   "Când are loc antrenamentul?",
+   [
+    "Unde are loc antrenamentul?",
+    "Cine vine la antrenament?",
+    "E greu antrenamentul?"
+   ],
+   "„Când?” cere timpul: ziua și ora.",
+   "⚽"
+  ],
+  [
+   "Vreți să organizați o vizită la muzeu. Ce informație cereți la telefon întâi?",
+   "programul și prețul biletelor",
+   [
+    "numele muzeului",
+    "culoarea clădirii",
+    "ce mâncăm la prânz"
+   ],
+   "Avem nevoie să știm când putem merge și cât costă.",
+   "🏛️"
+  ],
+  [
+   "Bianca vrea să știe ce cărți are biblioteca despre animale. Care e cea mai bună ordine?",
+   "caută în catalog, apoi întreabă bibliotecara",
+   [
+    "ghicește, apoi pleacă",
+    "întreabă un trecător, apoi tace și pleacă acasă",
+    "pleacă, apoi revine"
+   ],
+   "Întâi căutăm singuri, apoi cerem ajutor celui care știe.",
+   "🐾"
+  ],
+  [
+   "Care întrebare e potrivită pentru doamna asistentă?",
+   "Ce trebuie să fac dacă mă doare capul?",
+   [
+    "Ce temă avem la română?",
+    "Când pleacă autobuzul spre centrul orașului?",
+    "Ce carte să citesc?"
+   ],
+   "Asistenta știe despre sănătate.",
+   "🩺"
+  ],
+  [
+   "Un coleg întreabă: „Unde e sala 5?” Tu răspunzi: „Acolo.” De ce nu e un răspuns bun?",
+   "nu spune clar locul",
+   [
+    "e prea lung",
+    "e prea politicos",
+    "spune ora greșită"
+   ],
+   "„Acolo” nu ajută dacă nu arăți direcția.",
+   "👉"
+  ],
+  [
+   "Răspunsul „Da, mâine la ora 9, în curtea școlii.” se potrivește cel mai bine la întrebarea:",
+   "Avem mâine întrecerea sportivă?",
+   [
+    "Unde e curtea școlii?",
+    "Cine organizează întrecerea?",
+    "Cât durează întrecerea?"
+   ],
+   "Răspunde la „da/nu” și adaugă când și unde.",
+   "🏃"
+  ],
+  [
+   "Care răspuns aduce informație în plus, chiar dacă întrebarea era cu da sau nu?",
+   "Da, e deschis până la ora 16.",
+   [
+    "Da.",
+    "Poate.",
+    "Nu știu."
+   ],
+   "Un răspuns bun poate oferi și detalii utile.",
+   "➕"
+  ],
+  [
+   "Ce întrebi la ghișeul gării ca să afli dacă ai loc pe scaun?",
+   "Mai sunt locuri libere în trenul de la ora 10?",
+   [
+    "Când pleacă toate trenurile de azi din gara asta?",
+    "Unde e gara?",
+    "Ce culoare are trenul?"
+   ],
+   "Întrebarea spune exact ce tren și ce informație vrei.",
+   "💺"
+  ],
+  [
+   "Care informație NU este necesară când inviți un prieten la ziua ta?",
+   "culoarea tortului",
+   [
+    "ziua petrecerii",
+    "ora petrecerii",
+    "adresa casei"
+   ],
+   "Prietenul are nevoie să știe când și unde vine.",
+   "🎂"
+  ],
+  [
+   "Un coleg întreabă ce trebuie adus la ora de abilități. Știi doar o parte. Ce răspuns e corect?",
+   "Știu de foarfecă și lipici, restul întreabă-o pe doamna.",
+   [
+    "Nu trebuie nimic.",
+    "Adu tot ce ai acasă, sigur trebuie câte puțin din toate!",
+    "Doar hârtie, sigur."
+   ],
+   "Spunem ce știm sigur și îndrumăm pentru rest.",
+   "✂️"
+  ],
+  [
+   "Întrebarea „Ce am de citit pentru luni?” e potrivită pentru:",
+   "doamna învățătoare",
+   [
+    "vânzătorul de la chioșc",
+    "un vecin de bloc",
+    "un șofer de autobuz"
+   ],
+   "Doamna învățătoare dă lecturile.",
+   "📖"
+  ],
+  [
+   "Care întrebare cere două informații deodată?",
+   "Când și unde ne întâlnim?",
+   [
+    "Unde ne întâlnim?",
+    "Ne întâlnim?",
+    "Cine vine?"
+   ],
+   "Ea cere timpul și locul.",
+   "📍"
+  ],
+  [
+   "Ce ar trebui să răspunzi la „Unde ai găsit cartea asta?”",
+   "La biblioteca școlii, pe raftul cu povești.",
+   [
+    "Am găsit-o ieri după-amiază, când am ieșit la joacă.",
+    "O am de mult timp.",
+    "E o carte faină."
+   ],
+   "Întrebarea cere un loc, deci răspundem cu locul.",
+   "📚"
+  ],
+  [
+   "Ce ar trebui să răspunzi la „Când ai citit cartea?”",
+   "Săptămâna trecută, în vacanță.",
+   [
+    "La bibliotecă.",
+    "Cu fratele meu.",
+    "Pentru că mi-a plăcut mult coperta cărții."
+   ],
+   "Întrebarea cere timpul.",
+   "📚"
+  ],
+  [
+   "Ce ar trebui să răspunzi la „De ce ai ales cartea?”",
+   "Pentru că îmi plac animalele.",
+   [
+    "Ieri după-amiază.",
+    "La librăria din centru, lângă cofetărie.",
+    "Cu mama mea."
+   ],
+   "Întrebarea cere motivul: „pentru că…”.",
+   "📚"
+  ],
+  [
+   "Care întrebare se potrivește cu răspunsul „Cu bicicleta, pe drumul de lângă râu”?",
+   "Cum ajungi la școală?",
+   [
+    "Când ajungi la școală?",
+    "Cine te duce la școală?",
+    "De ce mergi la școală?"
+   ],
+   "Răspunsul arată felul în care ajungi: cu bicicleta.",
+   "🚲"
+  ],
+  [
+   "Care întrebare se potrivește cu răspunsul „Pentru că se repară acoperișul”?",
+   "De ce e închisă sala de sport?",
+   [
+    "Când se deschide sala de sport?",
+    "Unde e sala de sport?",
+    "Cine repară acoperișul?"
+   ],
+   "„Pentru că” răspunde la „De ce?”.",
+   "🏗️"
+  ],
+  [
+   "Ce informație din afiș te ajută să ajungi la timp: „Expoziție – sala 3, 10–14 mai, între orele 9 și 13”?",
+   "zilele și orele",
+   [
+    "doar numărul sălii",
+    "doar luna",
+    "doar cuvântul „expoziție”"
+   ],
+   "Ca să ajungi la timp, ai nevoie de zile și ore.",
+   "🖼️"
+  ],
+  [
+   "„Expoziție – sala 3, 10–14 mai, între orele 9 și 13.” Poți vizita expoziția pe 12 mai la ora 10?",
+   "da",
+   [
+    "nu"
+   ],
+   "12 mai e între 10 și 14 mai, iar ora 10 e între 9 și 13.",
+   "🖼️"
+  ],
+  [
+   "„Expoziție – sala 3, 10–14 mai, între orele 9 și 13.” Poți vizita expoziția pe 15 mai?",
+   "nu",
+   [
+    "da"
+   ],
+   "Expoziția se termină pe 14 mai.",
+   "🖼️"
+  ],
+  [
+   "„Expoziție – sala 3, 10–14 mai, între orele 9 și 13.” Poți vizita expoziția pe 11 mai la ora 15?",
+   "nu, se închide la 13",
+   [
+    "da, e în zilele expoziției",
+    "da, e deschisă toată ziua",
+    "nu, 11 mai nu e în program"
+   ],
+   "Ziua e bună, dar ora 15 e după ora 13.",
+   "🖼️"
+  ],
+  [
+   "Tudor a dat o informație greșită unui coleg și apoi și-a dat seama. Ce e bine să facă?",
+   "să-l anunțe repede de greșeală",
+   [
+    "să tacă și să uite",
+    "să dea vina pe altcineva",
+    "să aștepte să afle singur"
+   ],
+   "Corectăm o informație greșită cât mai repede.",
+   "🔄"
+  ],
+  [
+   "Ce întrebare îți dă mai multe informații despre un animal de la zoo?",
+   "Ce mănâncă ursul și unde trăiește?",
+   [
+    "Ursul e mare și doarme toată iarna în bârlog?",
+    "Ursul doarme?",
+    "E maro ursul?"
+   ],
+   "Întrebările cu „ce” și „unde” aduc informații, nu doar da sau nu.",
+   "🐻"
+  ],
+  [
+   "Ce întrebare pui ca să afli traseul spre muzeu?",
+   "Pe ce drum ajung la muzeu?",
+   [
+    "Muzeul e mare?",
+    "Îți place muzeul?",
+    "Muzeul e vechi?"
+   ],
+   "Ne interesează drumul, nu o părere.",
+   "🗺️"
+  ],
+  [
+   "De ce e bine să spui „Caut sala concursului de șah” și nu doar „Unde e sala?”",
+   "omul știe exact ce sală cauți",
+   [
+    "e o propoziție mai scurtă",
+    "omul nu mai trebuie să răspundă",
+    "nu mai trebuie să mulțumești"
+   ],
+   "În școală sunt multe săli.",
+   "♟️"
+  ],
+  [
+   "Cineva te întreabă: „Cât e ceasul?” Ce răspuns e corect și complet?",
+   "Este ora 10 și un sfert.",
+   [
+    "Este dimineață, aproape de pauza mare.",
+    "Nu e târziu.",
+    "E aproape de prânz."
+   ],
+   "Răspundem exact la ce ni se cere: ora.",
+   "🕙"
+  ],
+  [
+   "Care e ordinea corectă când ceri o informație unui adult?",
+   "salut, întreb, mulțumesc",
+   [
+    "întreb, plec, salut",
+    "mulțumesc, întreb, plec",
+    "plec, salut, întreb"
+   ],
+   "Începem cu salutul și încheiem cu mulțumirea.",
+   "🙂"
+  ],
+  [
+   "Ce informație lipsește din invitația: „Te invit la ziua mea, sâmbătă, la ora 16.”?",
+   "adresa (locul)",
+   [
+    "ziua",
+    "ora",
+    "numele invitatului"
+   ],
+   "Prietenul trebuie să știe unde să vină.",
+   "🎈"
+  ],
+  [
+   "Ce informație lipsește din anunțul: „Ședința cu părinții va avea loc în sala 12.”?",
+   "ziua și ora",
+   [
+    "locul",
+    "numele școlii",
+    "sala"
+   ],
+   "Locul e scris; lipsesc ziua și ora.",
+   "📢"
+  ],
+  [
+   "Care dintre întrebări este cea mai potrivită pentru un ghid la muzeu?",
+   "În ce an a fost făcută această sabie?",
+   [
+    "Unde e toaleta cea mai apropiată de la școală?",
+    "Ce temă avem la mate?",
+    "Când vine autobuzul 5?"
+   ],
+   "Ghidul muzeului știe despre obiectele expuse.",
+   "🗡️"
+  ],
+  [
+   "Când ceri o informație la telefon, ce spui la început?",
+   "salutul și numele meu",
+   [
+    "doar întrebarea",
+    "doar „alo” și închid",
+    "numele colegului"
+   ],
+   "Ne prezentăm, ca persoana să știe cine întreabă.",
+   "📞"
+  ],
+  [
+   "Ce faci dacă nu ai auzit bine informația primită?",
+   "rog să mi se repete",
+   [
+    "ghicesc ce a spus",
+    "plec și nu mai întreb",
+    "spun că am înțeles"
+   ],
+   "Cerem repetarea, ca să avem informația corectă.",
+   "👂"
+  ],
+  [
+   "Andreea vrea să știe cât costă un bilet de copil la teatru. Care întrebare e cea mai precisă?",
+   "Cât costă un bilet pentru copii la spectacolul de sâmbătă?",
+   [
+    "Cât costă biletele?",
+    "Aveți cumva bilete pentru toate spectacolele din săptămâna asta?",
+    "E scump teatrul?"
+   ],
+   "Spune exact ce bilet și ce spectacol.",
+   "🎟️"
+  ],
+  [
+   "Programul: dans – miercuri, ora 15, sala de sport. Care informație oferită de un coleg este greșită?",
+   "Cercul de dans e joi, în sala 5.",
+   [
+    "Cercul de dans e miercuri, în sala de sport.",
+    "Cercul de dans e miercuri, la 15.",
+    "Cercul de dans e la ora 15."
+   ],
+   "Verificăm cu programul înainte să oferim informația.",
+   "💃"
+  ],
+  [
+   "Un elev din clasa I întreabă unde e cantina. Cum îi răspunzi potrivit?",
+   "Vino cu mine, îți arăt unde e.",
+   [
+    "Caută singur pe hol, e undeva la parter.",
+    "Nu te privește.",
+    "E acolo unde e."
+   ],
+   "Unui copil mic îi arătăm drumul, cu răbdare.",
+   "🍽️"
+  ],
+  [
+   "Ce întrebare pui ca să afli cine poate participa la concurs?",
+   "Cine se poate înscrie la concurs?",
+   [
+    "Când e concursul?",
+    "Unde e concursul?",
+    "Cât durează concursul de anul acesta?"
+   ],
+   "„Cine?” cere persoanele.",
+   "🏆"
+  ],
+  [
+   "Ce spune un răspuns complet despre un obiect pierdut găsit în curte?",
+   "ce ai găsit, unde și când",
+   [
+    "doar culoarea și numele obiectului",
+    "doar că l-ai găsit",
+    "doar numele tău"
+   ],
+   "Ca să fie dat înapoi, contează ce, unde și când.",
+   "🧢"
+  ],
+  [
+   "Ce faci înainte să oferi o informație despre care nu ești sigur?",
+   "verific dacă e adevărată",
+   [
+    "o spun repede",
+    "o spun mai tare, ca să mă creadă",
+    "o inventez"
+   ],
+   "O informație oferită trebuie să fie corectă.",
+   "🔍"
+  ]
+ ]
+}

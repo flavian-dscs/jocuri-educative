@@ -1,0 +1,1695 @@
+{
+ "id": "3-stiinte-interactiuni",
+ "titlu": "Interacțiuni între corpuri: gravitațională, magnetică, electrică, frecarea",
+ "clasa": 3,
+ "materie": "stiinte",
+ "usor": [
+  [
+   "Cum se numește în știință faptul că un corp acționează asupra altuia?",
+   "interacțiune",
+   [
+    "reacție chimică",
+    "proprietate",
+    "stare de agregare"
+   ],
+   "Corpurile se influențează între ele: interacțiune.",
+   "🤝"
+  ],
+  [
+   "Câte interacțiuni am învățat în lecție?",
+   "patru",
+   [
+    "două",
+    "trei",
+    "șase sau mai multe"
+   ],
+   "Gravitațională, magnetică, electrică și frecarea.",
+   "📋"
+  ],
+  [
+   "De ce cade o minge scăpată din mână?",
+   "o atrage Pământul",
+   [
+    "o împinge aerul în jos",
+    "o atrage un magnet",
+    "o trage vântul"
+   ],
+   "Pământul atrage toate corpurile.",
+   "⚽"
+  ],
+  [
+   "Ce interacțiune face lucrurile să cadă?",
+   "gravitațională",
+   [
+    "magnetică",
+    "electrică",
+    "frecarea dintre corpuri"
+   ],
+   "Pământul atrage corpurile spre el.",
+   "🍎"
+  ],
+  [
+   "Ce interacțiune ține Luna în jurul Pământului?",
+   "gravitațională",
+   [
+    "magnetică",
+    "electrică",
+    "frecarea dintre corpuri"
+   ],
+   "Atracția Pământului ține Luna pe drumul ei.",
+   "🌙"
+  ],
+  [
+   "Ce interacțiune are loc între un magnet și un cui?",
+   "magnetică",
+   [
+    "electrică",
+    "frecarea",
+    "gravitațională"
+   ],
+   "Magnetul atrage fierul.",
+   "🧲"
+  ],
+  [
+   "Ce interacțiune are loc între un balon frecat de păr și bucățele de hârtie?",
+   "electrică",
+   [
+    "magnetică",
+    "gravitațională",
+    "frecarea"
+   ],
+   "Balonul frecat s-a încărcat electric.",
+   "🎈"
+  ],
+  [
+   "Ce interacțiune frânează o carte împinsă pe bancă?",
+   "frecarea",
+   [
+    "magnetică",
+    "electrică",
+    "gravitațională"
+   ],
+   "Frecarea frânează corpurile care alunecă.",
+   "📕"
+  ],
+  [
+   "Care interacțiune are loc prin atingere?",
+   "frecarea",
+   [
+    "gravitațională",
+    "magnetică",
+    "electrică"
+   ],
+   "Frecarea apare când corpurile se ating.",
+   "✋"
+  ],
+  [
+   "Ce atrage magnetul prin aer, fără s-o atingă?",
+   "o agrafă de fier",
+   [
+    "o bucată de lemn",
+    "o foaie de hârtie",
+    "o gumă de șters"
+   ],
+   "Magnetul atrage fierul de la distanță.",
+   "📎"
+  ],
+  [
+   "Ce simți când împingi cu palma un perete?",
+   "peretele îți apasă palma",
+   [
+    "peretele se mută",
+    "nu simți nimic",
+    "peretele se încălzește"
+   ],
+   "Acțiunea merge în ambele sensuri.",
+   "✋"
+  ],
+  [
+   "Unde alunecă sania cel mai departe?",
+   "pe gheață",
+   [
+    "pe asfalt",
+    "pe nisip",
+    "pe iarbă uscată"
+   ],
+   "Pe gheață frecarea e cea mai mică.",
+   "🛷"
+  ],
+  [
+   "Unde este frecarea mai mare?",
+   "pe asfalt",
+   [
+    "pe gheață",
+    "pe podeaua lustruită",
+    "pe un tobogan ud"
+   ],
+   "Asfaltul e aspru.",
+   "🛣️"
+  ],
+  [
+   "De ce se pune nisip pe trotuarul înghețat?",
+   "ca să nu alunecăm",
+   [
+    "ca să topească gheața",
+    "ca să fie frumos",
+    "ca să fie mai cald"
+   ],
+   "Nisipul mărește frecarea.",
+   "🧂"
+  ],
+  [
+   "Cum micșorăm frecarea la o balama care scârțâie?",
+   "o ungem cu ulei",
+   [
+    "punem nisip pe ea",
+    "o vopsim",
+    "o udăm cu apă"
+   ],
+   "Uleiul micșorează frecarea.",
+   "🚪"
+  ],
+  [
+   "Ce oprește roata bicicletei când frânezi?",
+   "frecarea",
+   [
+    "magnetul",
+    "electricitatea",
+    "lumina"
+   ],
+   "Frânele folosesc frecarea.",
+   "🚲"
+  ],
+  [
+   "De ce avem greutate?",
+   "ne atrage Pământul",
+   [
+    "ne atrage Luna mereu",
+    "ne împinge aerul",
+    "ne trage un magnet"
+   ],
+   "Atracția Pământului ne dă greutate.",
+   "🧍"
+  ],
+  [
+   "Ce se ridică după un balon frecat de păr?",
+   "firele de păr",
+   [
+    "cuiele din cutie",
+    "pietrele",
+    "cărțile grele"
+   ],
+   "Balonul încărcat electric atrage părul.",
+   "💇"
+  ],
+  [
+   "Cu ce frecăm balonul ca să atragă hârtiuțele?",
+   "cu un pulover de lână",
+   [
+    "cu apă rece de la robinet",
+    "cu un magnet",
+    "cu o piatră"
+   ],
+   "Frecarea de lână îl încarcă electric.",
+   "🧶"
+  ],
+  [
+   "Magnetul poate atrage o agrafă printr-o foaie de hârtie.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Interacțiunea magnetică are loc de la distanță.",
+   "🧲"
+  ],
+  [
+   "Frecarea ne ajută să nu alunecăm.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Fără frecare am aluneca la fiecare pas.",
+   "👟"
+  ],
+  [
+   "Pe gheață frecarea este foarte mare.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Pe gheața netedă frecarea e mică.",
+   "⛸️"
+  ],
+  [
+   "Pământul atrage toate corpurile.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Interacțiunea gravitațională.",
+   "🌍"
+  ],
+  [
+   "Uleiul mărește frecarea.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Uleiul micșorează frecarea.",
+   "🛢️"
+  ],
+  [
+   "Ce interacțiune are loc fără atingere, între Pământ și o frunză care cade?",
+   "gravitațională",
+   [
+    "frecarea dintre corpuri",
+    "electrică",
+    "magnetică"
+   ],
+   "Pământul atrage frunza.",
+   "🍂"
+  ],
+  [
+   "Ce face frecarea cu un corp care alunecă?",
+   "îl frânează",
+   [
+    "îl face mai rapid",
+    "îl ridică în aer",
+    "îl topește"
+   ],
+   "Frecarea frânează mișcarea.",
+   "🛑"
+  ],
+  [
+   "Ce tocește frecarea în timp?",
+   "tălpile pantofilor",
+   [
+    "stelele de pe cer",
+    "norii de ploaie",
+    "apa din pahar"
+   ],
+   "Frecarea tocește tălpile și anvelopele.",
+   "👟"
+  ],
+  [
+   "Ce mai tocește frecarea?",
+   "anvelopele mașinii",
+   [
+    "lumina soarelui",
+    "aerul",
+    "vântul de vară"
+   ],
+   "Anvelopele se tocesc prin frecare.",
+   "🚗"
+  ],
+  [
+   "Cum sunt suprafețele care au frecare mare?",
+   "aspre",
+   [
+    "netede",
+    "lucioase",
+    "unse cu ulei"
+   ],
+   "Suprafețele aspre au frecare mare.",
+   "🪨"
+  ],
+  [
+   "Cum sunt suprafețele care au frecare mică?",
+   "netede",
+   [
+    "aspre",
+    "cu nisip",
+    "zgrunțuroase"
+   ],
+   "Pe suprafețe netede frecarea e mică.",
+   "🧊"
+  ],
+  [
+   "Ce s-ar întâmpla fără frecare, când mergem?",
+   "am aluneca",
+   [
+    "am zbura",
+    "am merge mai sigur",
+    "n-am obosi"
+   ],
+   "Frecarea ne ține pe loc.",
+   "🙃"
+  ],
+  [
+   "Ce interacțiune folosește un frigider cu magneței pe ușă?",
+   "magnetică",
+   [
+    "electrică",
+    "gravitațională",
+    "frecarea"
+   ],
+   "Magneții se lipesc de ușa de fier.",
+   "🧲"
+  ],
+  [
+   "De ce nu plutesc oamenii în aer?",
+   "îi atrage Pământul",
+   [
+    "îi ține aerul",
+    "îi atrag pietrele",
+    "îi țin pantofii"
+   ],
+   "Pământul ne atrage spre el.",
+   "🌍"
+  ],
+  [
+   "Ce interacțiune folosește cel care aleargă și nu alunecă?",
+   "frecarea",
+   [
+    "magnetică",
+    "electrică",
+    "gravitațională"
+   ],
+   "Tălpile se freacă de pământ.",
+   "🏃"
+  ],
+  [
+   "Unde alunecă mai ușor o carte: pe o masă lustruită sau pe un covor?",
+   "pe masa lustruită",
+   [
+    "pe covorul gros din cameră",
+    "la fel",
+    "nicăieri"
+   ],
+   "Masa netedă are frecare mică.",
+   "📕"
+  ],
+  [
+   "Ce lucru alunecă pe zăpadă, fiindcă frecarea e mică?",
+   "sania",
+   [
+    "bicicleta",
+    "trotineta",
+    "mașina fără anvelope de iarnă"
+   ],
+   "Sania alunecă ușor pe zăpadă.",
+   "🛷"
+  ],
+  [
+   "Ce se întâmplă cu o minge rostogolită pe iarbă?",
+   "se oprește după un timp",
+   [
+    "merge la nesfârșit",
+    "urcă în aer",
+    "merge tot mai repede"
+   ],
+   "Frecarea o frânează.",
+   "⚽"
+  ],
+  [
+   "Când are loc interacțiunea prin atingere?",
+   "când corpurile se ating",
+   [
+    "când sunt departe unul de altul",
+    "când e noapte",
+    "când plouă"
+   ],
+   "Prin atingere: de exemplu, când lovim o minge.",
+   "🤜"
+  ],
+  [
+   "Care interacțiuni au loc de la distanță?",
+   "gravitațională și magnetică",
+   [
+    "frecarea și lovirea cu piciorul",
+    "doar frecarea",
+    "doar împingerea"
+   ],
+   "Ele acționează fără atingere.",
+   "🧲"
+  ],
+  [
+   "Interacțiunea electrică poate avea loc fără atingere.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Balonul atrage hârtia de la distanță mică.",
+   "🎈"
+  ],
+  [
+   "Ce interacțiune ne face să cădem dacă sărim?",
+   "gravitațională",
+   [
+    "electrică",
+    "magnetică",
+    "frecarea dintre corpuri"
+   ],
+   "Pământul ne atrage înapoi.",
+   "🤸"
+  ],
+  [
+   "Ce interacțiune face pantofii să scârțâie pe parchet?",
+   "frecarea",
+   [
+    "gravitațională",
+    "magnetică",
+    "electrică"
+   ],
+   "Talpa se freacă de parchet.",
+   "👞"
+  ],
+  [
+   "De ce un tobogan neted e plăcut?",
+   "frecarea e mică",
+   [
+    "frecarea e foarte mare",
+    "are magneți",
+    "are electricitate"
+   ],
+   "Pe tobogan neted alunecăm ușor.",
+   "🛝"
+  ],
+  [
+   "Ce se întâmplă cu o frunză de pe ram când se desprinde?",
+   "cade spre pământ",
+   [
+    "urcă spre cer",
+    "stă în aer",
+    "zboară spre Lună"
+   ],
+   "Pământul o atrage.",
+   "🍃"
+  ],
+  [
+   "Ce se întâmplă cu bucățelele de hârtie când apropii balonul frecat?",
+   "sar și se lipesc de el",
+   [
+    "fug de el mereu, cât mai departe",
+    "se topesc",
+    "se fac magnet"
+   ],
+   "Balonul încărcat electric le atrage.",
+   "🎈"
+  ],
+  [
+   "Ce trebuie să faci cu balonul înainte să atragă hârtia?",
+   "să-l freci de păr",
+   [
+    "să-l uzi cu apă",
+    "să-l pui la frigider",
+    "să-l pui lângă magnet"
+   ],
+   "Frecarea îl încarcă electric.",
+   "🎈"
+  ],
+  [
+   "Ce interacțiune folosim când scriem cu creta pe tablă?",
+   "frecarea",
+   [
+    "magnetică",
+    "gravitațională",
+    "electrică"
+   ],
+   "Creta se freacă de tablă și lasă urme.",
+   "✏️"
+  ],
+  [
+   "Ce interacțiune folosim când ștergem cu guma?",
+   "frecarea",
+   [
+    "electrică",
+    "magnetică",
+    "gravitațională"
+   ],
+   "Guma se freacă de hârtie.",
+   "🧽"
+  ],
+  [
+   "Ce corp atrage Luna spre el?",
+   "Pământul",
+   [
+    "Soarele de la noi",
+    "un magnet mare",
+    "norii"
+   ],
+   "Atracția Pământului ține Luna.",
+   "🌍"
+  ],
+  [
+   "Interacțiunea gravitațională are loc doar pe Pământ, nu și pentru Lună.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Pământul atrage și Luna.",
+   "🌙"
+  ],
+  [
+   "Ce simți când tragi de o sfoară legată de un copac?",
+   "sfoara te trage și pe tine",
+   [
+    "copacul fuge de tine",
+    "nu simți nimic",
+    "sfoara se face mai lungă"
+   ],
+   "Acțiunea merge în ambele sensuri.",
+   "🪢"
+  ],
+  [
+   "Care interacțiune ține magnetul lipit de tabla magnetică?",
+   "magnetică",
+   [
+    "gravitațională",
+    "frecarea",
+    "electrică"
+   ],
+   "Magnetul atrage tabla de fier.",
+   "🧲"
+  ],
+  [
+   "Ce interacțiune face ca mărul copt să cadă din pom?",
+   "gravitațională",
+   [
+    "magnetică",
+    "electrică",
+    "frecarea dintre corpuri"
+   ],
+   "Pământul atrage mărul.",
+   "🍎"
+  ]
+ ],
+ "normal": [
+  [
+   "Un balon frecat de pulover ridică firele de păr. Interacțiunea este:",
+   "electrică",
+   [
+    "gravitațională",
+    "magnetică",
+    "frecarea"
+   ],
+   "Balonul s-a încărcat electric.",
+   "🎈"
+  ],
+  [
+   "De ce nu e magnetică interacțiunea dintre balon și hârtie?",
+   "magnetul atrage doar fierul",
+   [
+    "hârtia e făcută din fier subțire",
+    "balonul e un magnet",
+    "hârtia e prea grea"
+   ],
+   "Hârtia nu e atrasă de magneți.",
+   "🧲"
+  ],
+  [
+   "De ce se oprește repede o carte împinsă pe bancă?",
+   "din cauza frecării",
+   [
+    "o atrage un magnet",
+    "o trage Luna",
+    "o oprește electricitatea"
+   ],
+   "Frecarea frânează cartea.",
+   "📕"
+  ],
+  [
+   "De ce alunecă sania mai departe pe gheață decât pe asfalt?",
+   "gheața e netedă, frecare mică",
+   [
+    "gheața e aspră, frecare mare",
+    "asfaltul e lucios",
+    "sania are magneți"
+   ],
+   "Pe suprafețe netede frecarea e mică.",
+   "🛷"
+  ],
+  [
+   "De ce ungem cu ulei balamaua ușii?",
+   "ca să micșorăm frecarea",
+   [
+    "ca să mărim frecarea",
+    "ca s-o facem magnet",
+    "ca s-o încărcăm electric"
+   ],
+   "Uleiul face suprafețele să alunece ușor.",
+   "🛢️"
+  ],
+  [
+   "De ce punem nisip pe trotuar iarna?",
+   "ca să mărim frecarea",
+   [
+    "ca să micșorăm frecarea",
+    "ca să topim zăpada",
+    "ca să atragă magneți"
+   ],
+   "Nisipul face suprafața aspră.",
+   "🧂"
+  ],
+  [
+   "Ce înseamnă că „acțiunea merge în ambele sensuri”?",
+   "și celălalt corp acționează înapoi",
+   [
+    "doar un corp acționează, celălalt nu",
+    "corpurile nu se ating",
+    "nu se întâmplă nimic"
+   ],
+   "Peretele împins îți apasă palma.",
+   "🔄"
+  ],
+  [
+   "Ce interacțiune are loc prin atingere: frecarea sau atracția magnetului?",
+   "frecarea",
+   [
+    "atracția magnetului",
+    "amândouă",
+    "niciuna"
+   ],
+   "Magnetul atrage de la distanță.",
+   "✋"
+  ],
+  [
+   "Care interacțiune NU are loc de la distanță?",
+   "frecarea",
+   [
+    "gravitațională",
+    "magnetică",
+    "electrică"
+   ],
+   "Frecarea cere atingerea corpurilor.",
+   "❌"
+  ],
+  [
+   "Care interacțiune NU este dintre cele patru din lecție?",
+   "culoarea",
+   [
+    "frecarea",
+    "gravitațională",
+    "magnetică"
+   ],
+   "Cele patru: gravitațională, magnetică, electrică, frecarea.",
+   "❌"
+  ],
+  [
+   "Care exemplu arată interacțiunea gravitațională?",
+   "ploaia care cade",
+   [
+    "magnetul care atrage cuiul",
+    "balonul care atrage părul",
+    "frâna bicicletei"
+   ],
+   "Pământul atrage picăturile.",
+   "🌧️"
+  ],
+  [
+   "Care exemplu arată interacțiunea magnetică?",
+   "busola care se rotește",
+   [
+    "mărul care cade",
+    "balonul frecat",
+    "sania care se oprește"
+   ],
+   "Acul busolei e un mic magnet.",
+   "🧭"
+  ],
+  [
+   "Care exemplu arată interacțiunea electrică?",
+   "părul ridicat după pieptene",
+   [
+    "mărul care cade",
+    "cuiul atras de magnet",
+    "frânarea bicicletei"
+   ],
+   "Pieptenele frecat se încarcă electric.",
+   "💇"
+  ],
+  [
+   "Care exemplu arată frecarea?",
+   "frâna care oprește bicicleta",
+   [
+    "mărul care cade din pom",
+    "magnetul care ține agrafa",
+    "balonul cu hârtiile"
+   ],
+   "Frânele folosesc frecarea.",
+   "🚲"
+  ],
+  [
+   "Completează: Pământul atrage toate ___.",
+   "corpurile",
+   [
+    "doar magneții",
+    "doar metalele",
+    "doar hârtiile"
+   ],
+   "Interacțiunea gravitațională.",
+   "🌍"
+  ],
+  [
+   "Completează: Frecarea apare prin ___.",
+   "atingere",
+   [
+    "distanță",
+    "lumină",
+    "căldură"
+   ],
+   "Corpurile trebuie să se atingă.",
+   "✋"
+  ],
+  [
+   "Completează: Pe suprafețe aspre frecarea este ___.",
+   "mare",
+   [
+    "mică",
+    "zero",
+    "lichidă"
+   ],
+   "Asprimea mărește frecarea.",
+   "🪨"
+  ],
+  [
+   "Completează: Uleiul ___ frecarea.",
+   "micșorează",
+   [
+    "mărește",
+    "oprește magnetul",
+    "încarcă electric"
+   ],
+   "Uleiul face alunecarea ușoară.",
+   "🛢️"
+  ],
+  [
+   "Completează: Un balon frecat de păr se încarcă ___.",
+   "electric",
+   [
+    "magnetic",
+    "gravitațional",
+    "cu ulei"
+   ],
+   "Interacțiunea electrică.",
+   "🎈"
+  ],
+  [
+   "Când e frecarea folositoare?",
+   "când mergem și frânăm",
+   [
+    "când tocește pantofii",
+    "când scârțâie ușa",
+    "când tocește anvelopele"
+   ],
+   "Fără frecare am aluneca.",
+   "👟"
+  ],
+  [
+   "Când ne încurcă frecarea?",
+   "când tocește tălpile",
+   [
+    "când frânăm la timp",
+    "când mergem sigur",
+    "când scriem cu creta"
+   ],
+   "Frecarea tocește lucrurile în timp.",
+   "👞"
+  ],
+  [
+   "Ce interacțiune face ca un rucsac să fie greu de purtat?",
+   "gravitațională",
+   [
+    "magnetică",
+    "electrică",
+    "frecarea dintre corpuri"
+   ],
+   "Pământul atrage rucsacul.",
+   "🎒"
+  ],
+  [
+   "De ce cade pixul de pe bancă dacă îl împingi peste margine?",
+   "îl atrage Pământul",
+   [
+    "îl trage un magnet",
+    "îl împinge aerul",
+    "îl atrage creta"
+   ],
+   "Interacțiunea gravitațională.",
+   "🖊️"
+  ],
+  [
+   "Ce interacțiune ajută o mașină să pornească pe un drum de iarnă?",
+   "frecarea anvelopelor",
+   [
+    "atracția Lunii",
+    "interacțiunea magnetică",
+    "electricitatea din nori"
+   ],
+   "Anvelopele de iarnă au frecare mai mare.",
+   "🚗"
+  ],
+  [
+   "Ce interacțiune folosește un magnet de frigider care ține o foaie?",
+   "magnetică",
+   [
+    "electrică",
+    "frecarea",
+    "niciuna"
+   ],
+   "Magnetul atrage ușa de fier prin foaie.",
+   "🧲"
+  ],
+  [
+   "Magnetul atrage o bucată de lemn.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Magnetul atrage fierul, nu lemnul.",
+   "🪵"
+  ],
+  [
+   "Frecarea poate frâna o minge care se rostogolește.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Mingea se oprește din cauza frecării.",
+   "⚽"
+  ],
+  [
+   "Interacțiunea gravitațională are nevoie de atingere.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Pământul atrage corpurile de la distanță.",
+   "🌍"
+  ],
+  [
+   "Balonul frecat poate atrage hârtiuțe.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Interacțiunea electrică.",
+   "🎈"
+  ],
+  [
+   "Ce se întâmplă cu o mingiuță aruncată în sus?",
+   "urcă, apoi cade",
+   [
+    "urcă la nesfârșit",
+    "rămâne în aer",
+    "zboară spre Lună"
+   ],
+   "Pământul o trage înapoi.",
+   "⚽"
+  ],
+  [
+   "Care pereche este corectă?",
+   "busolă – magnetică",
+   [
+    "balon frecat – gravitațională",
+    "frână – electrică",
+    "măr care cade – frecare"
+   ],
+   "Acul busolei e magnet.",
+   "✅"
+  ],
+  [
+   "Care pereche este greșită?",
+   "sanie pe gheață – frecare mare",
+   [
+    "nisip pe gheață – frecare mare",
+    "ulei – frecare mică",
+    "asfalt – frecare mare"
+   ],
+   "Pe gheață frecarea e mică.",
+   "❌"
+  ],
+  [
+   "Care pereche este greșită?",
+   "măr care cade – magnetică",
+   [
+    "magnet și cui – magnetică",
+    "balon și păr – electrică",
+    "frână – frecare"
+   ],
+   "Mărul cade prin interacțiunea gravitațională.",
+   "❌"
+  ],
+  [
+   "Ce interacțiune explică de ce nu cade cartea de pe un raft înclinat puțin?",
+   "frecarea",
+   [
+    "electrică",
+    "magnetică",
+    "niciuna"
+   ],
+   "Frecarea o ține pe loc.",
+   "📚"
+  ],
+  [
+   "Unde ai alerga mai sigur: pe un covor sau pe o podea udă?",
+   "pe covor",
+   [
+    "pe podeaua udă",
+    "la fel",
+    "nicăieri"
+   ],
+   "Pe covor frecarea e mai mare.",
+   "🏃"
+  ],
+  [
+   "De ce se folosesc lanțuri la roțile mașinilor iarna?",
+   "măresc frecarea pe zăpadă",
+   [
+    "micșorează frecarea",
+    "fac mașina magnet",
+    "încarcă electric roțile"
+   ],
+   "Lanțurile împiedică alunecarea.",
+   "⛓️"
+  ],
+  [
+   "De ce patinele au lame netede?",
+   "ca să alunece ușor",
+   [
+    "ca să frâneze tare",
+    "ca să se lipească de gheață",
+    "ca să atragă gheața"
+   ],
+   "Frecarea mică ajută la alunecare.",
+   "⛸️"
+  ],
+  [
+   "Ce interacțiune folosim când frecăm mâinile iarna?",
+   "frecarea",
+   [
+    "magnetică",
+    "gravitațională",
+    "electrică"
+   ],
+   "Frecarea încălzește palmele.",
+   "🙌"
+  ],
+  [
+   "Ce mai produce frecarea, pe lângă frânare?",
+   "căldură",
+   [
+    "gheață",
+    "lumină de lună",
+    "apă"
+   ],
+   "Frecând mâinile, ele se încălzesc.",
+   "🔥"
+  ],
+  [
+   "De ce merge greu o ușă de lemn umflată de umezeală?",
+   "se freacă de toc",
+   [
+    "e atrasă de magnet",
+    "e încărcată electric",
+    "o atrage Luna"
+   ],
+   "Frecarea mare o frânează.",
+   "🚪"
+  ],
+  [
+   "Ce greșeală face Mihai: „Cuiul a căzut pentru că l-a atras magnetul de sub masă”?",
+   "l-a atras Pământul",
+   [
+    "nu a greșit",
+    "l-a atras balonul",
+    "l-a frânat frecarea"
+   ],
+   "Căderea e interacțiune gravitațională.",
+   "🔩"
+  ],
+  [
+   "Ce interacțiune folosește un copil care se dă pe tobogan și apoi se oprește jos?",
+   "gravitațională și frecarea",
+   [
+    "doar magnetică",
+    "doar electrică",
+    "magnetică și electrică"
+   ],
+   "Pământul îl trage, frecarea îl oprește.",
+   "🛝"
+  ],
+  [
+   "Ce interacțiune folosește un copil care merge cu bicicleta în pantă?",
+   "gravitațională",
+   [
+    "magnetică",
+    "electrică",
+    "interacțiunea prin frecare"
+   ],
+   "Pământul trage bicicleta în jos.",
+   "🚲"
+  ],
+  [
+   "Ce interacțiune face un pieptene frecat să atragă bucățele de hârtie?",
+   "electrică",
+   [
+    "magnetică",
+    "gravitațională",
+    "frecarea"
+   ],
+   "Pieptenele s-a încărcat electric.",
+   "💇"
+  ],
+  [
+   "De ce firele de păr „stau ridicate” după ce îți scoți căciula de lână?",
+   "s-au încărcat electric",
+   [
+    "le-a atras un magnet",
+    "le-a atras Pământul",
+    "le-a uns cineva"
+   ],
+   "Frecarea căciulii le încarcă electric.",
+   "🧢"
+  ],
+  [
+   "Care corp atrage toate corpurile de pe el?",
+   "Pământul",
+   [
+    "un magnet mare din pământ",
+    "un balon frecat de păr",
+    "o bucată de lână"
+   ],
+   "Interacțiunea gravitațională.",
+   "🌍"
+  ],
+  [
+   "Ce materiale atrage magnetul?",
+   "fierul",
+   [
+    "lemnul și hârtia",
+    "plasticul și sticla",
+    "lâna și bumbacul"
+   ],
+   "Magnetul atrage fierul.",
+   "🧲"
+  ],
+  [
+   "Ce face frecarea cu o minge rostogolită pe nisip?",
+   "o oprește repede",
+   [
+    "o face să meargă mai departe",
+    "o ridică în aer",
+    "o face magnet"
+   ],
+   "Nisipul aspru are frecare mare.",
+   "🏖️"
+  ],
+  [
+   "Cum are loc interacțiunea dintre un copil și sania pe care o trage?",
+   "prin atingere",
+   [
+    "de la distanță, ca magnetul",
+    "electrică, ca balonul",
+    "niciuna"
+   ],
+   "Copilul atinge sania prin sfoară.",
+   "🛷"
+  ],
+  [
+   "De ce cad frunzele toamna, în loc să urce?",
+   "le atrage Pământul",
+   [
+    "le atrage un magnet din copac",
+    "le împinge Luna în jos",
+    "le încarcă electric ploaia"
+   ],
+   "Pământul atrage toate corpurile.",
+   "🍂"
+  ],
+  [
+   "Ce interacțiune folosește o mașină de spălat podeaua, care freacă murdăria?",
+   "frecarea",
+   [
+    "gravitațională, de la Lună",
+    "magnetică",
+    "electrică, de la balon"
+   ],
+   "Peria freacă podeaua.",
+   "🧽"
+  ],
+  [
+   "Ce se întâmplă dacă apropii un magnet de o monedă de aluminiu?",
+   "nu o atrage",
+   [
+    "o atrage foarte tare",
+    "o topește",
+    "o face să zboare"
+   ],
+   "Magnetul atrage fierul, nu aluminiul.",
+   "🪙"
+  ]
+ ],
+ "greu": [
+  [
+   "Ana împinge peretele cu palma și simte că o apasă și el. Ce arată asta?",
+   "acțiunea merge în ambele sensuri",
+   [
+    "peretele e un magnet foarte puternic",
+    "peretele se încălzește",
+    "doar Ana acționează"
+   ],
+   "Când un corp acționează, și celălalt acționează asupra lui.",
+   "✋"
+  ],
+  [
+   "Un copil spune: „Balonul frecat e un magnet.” De ce greșește?",
+   "balonul atrage hârtie, nu fier",
+   [
+    "balonul atrage doar cuie și agrafe",
+    "balonul nu atrage nimic",
+    "are dreptate"
+   ],
+   "E interacțiune electrică, nu magnetică.",
+   "🎈"
+  ],
+  [
+   "Ce interacțiuni lucrează când un copil se dă cu sania la vale și se oprește jos?",
+   "gravitațională, apoi frecarea",
+   [
+    "doar magnetică, de la zăpadă",
+    "doar electrică",
+    "magnetică și electrică"
+   ],
+   "Pământul trage sania, frecarea o oprește.",
+   "🛷"
+  ],
+  [
+   "Care afirmație este adevărată?",
+   "frecarea apare doar prin atingere",
+   [
+    "frecarea apare de la distanță",
+    "magnetul atrage lemnul",
+    "Pământul atrage doar fierul"
+   ],
+   "Frecarea cere atingere.",
+   "✅"
+  ],
+  [
+   "Care afirmație este adevărată?",
+   "Pământul atrage și Luna",
+   [
+    "Luna nu este atrasă de nimic",
+    "Pământul atrage doar pietrele",
+    "Pământul respinge Luna"
+   ],
+   "Atracția Pământului ține Luna.",
+   "✅"
+  ],
+  [
+   "Care afirmație este greșită?",
+   "uleiul mărește frecarea",
+   [
+    "nisipul mărește frecarea",
+    "gheața are frecare mică",
+    "asfaltul are frecare mare"
+   ],
+   "Uleiul micșorează frecarea.",
+   "❌"
+  ],
+  [
+   "Care afirmație este greșită?",
+   "magnetul atrage hârtia",
+   [
+    "magnetul atrage fierul",
+    "balonul frecat atrage hârtia",
+    "Pământul atrage mingea"
+   ],
+   "Magnetul atrage fierul, nu hârtia.",
+   "❌"
+  ],
+  [
+   "Care pereche este corectă?",
+   "frână de bicicletă – frecare mare",
+   [
+    "patine – frecare mare",
+    "tobogan neted – frecare mare",
+    "gheață – frecare mare"
+   ],
+   "Frânele se bazează pe frecare mare.",
+   "✅"
+  ],
+  [
+   "De ce e mai greu să tragi o ladă pe asfalt decât pe gheață?",
+   "pe asfalt frecarea e mai mare",
+   [
+    "pe gheață frecarea e mai mare",
+    "asfaltul atrage lada",
+    "gheața respinge lada"
+   ],
+   "Asfaltul e aspru.",
+   "📦"
+  ],
+  [
+   "De ce pe drumul cu polei mașinile frânează greu?",
+   "frecarea e foarte mică",
+   [
+    "frecarea e foarte mare",
+    "drumul e magnetic",
+    "mașina e încărcată electric"
+   ],
+   "Gheața netedă are frecare mică.",
+   "🚗"
+  ],
+  [
+   "De ce ar fi greu să scrii cu creionul pe sticlă unsă cu ulei?",
+   "frecarea ar fi prea mică",
+   [
+    "frecarea ar fi prea mare",
+    "sticla atrage creionul",
+    "uleiul e magnetic"
+   ],
+   "Creionul lasă urme prin frecare.",
+   "✏️"
+  ],
+  [
+   "Ce s-ar întâmpla dacă pe Pământ n-ar exista frecare deloc?",
+   "am aluneca și n-am putea frâna",
+   [
+    "am merge mult mai sigur pe gheață",
+    "am frâna mai repede",
+    "nu s-ar schimba nimic"
+   ],
+   "Frecarea ne ajută să mergem și să frânăm.",
+   "🙃"
+  ],
+  [
+   "Ce s-ar întâmpla cu o minge aruncată în sus dacă Pământul n-ar atrage-o?",
+   "n-ar mai cădea",
+   [
+    "ar cădea mai repede",
+    "ar cădea la fel",
+    "s-ar face magnet"
+   ],
+   "Mingea cade datorită atracției Pământului.",
+   "⚽"
+  ],
+  [
+   "Ce două interacțiuni au loc când arunci o minge pe iarbă?",
+   "gravitațională și frecarea",
+   [
+    "magnetică și electrică",
+    "doar electrică",
+    "doar magnetică"
+   ],
+   "Pământul o atrage, iarba o frânează.",
+   "⚽"
+  ],
+  [
+   "Un magnet atrage o agrafă printr-o carte subțire. Ce arată asta?",
+   "interacțiunea are loc de la distanță",
+   [
+    "cartea e făcută din fier, nu din hârtie",
+    "agrafa e din lemn",
+    "magnetul e stricat"
+   ],
+   "Magnetul acționează fără atingere.",
+   "🧲"
+  ],
+  [
+   "Ce interacțiune e cea mai potrivită pentru a ridica pilitura de fier dintr-un amestec cu nisip?",
+   "magnetică",
+   [
+    "electrică",
+    "gravitațională",
+    "frecarea"
+   ],
+   "Magnetul atrage doar fierul.",
+   "🧲"
+  ],
+  [
+   "Ce interacțiune e cea mai potrivită pentru a ridica hârtiuțe fără să le atingi, cu un balon?",
+   "electrică",
+   [
+    "magnetică",
+    "gravitațională",
+    "frecarea"
+   ],
+   "Balonul frecat atrage hârtia.",
+   "🎈"
+  ],
+  [
+   "Ce schimbare ar mări frecarea pantofilor pe gheață?",
+   "tălpi cu crampoane",
+   [
+    "tălpi lustruite",
+    "tălpi unse cu ulei",
+    "tălpi foarte netede"
+   ],
+   "Asprimea mărește frecarea.",
+   "👢"
+  ],
+  [
+   "Ce schimbare ar micșora frecarea unui sertar care se blochează?",
+   "să-l ungi cu ceară",
+   [
+    "să pui nisip pe el",
+    "să-l uzi cu apă",
+    "să-l zgârii cu șmirghel"
+   ],
+   "Ceara face suprafețele alunecoase.",
+   "🗄️"
+  ],
+  [
+   "Ion trage o cutie: pe covor o mișcă greu, pe gresia lustruită ușor. De ce?",
+   "covorul are frecare mai mare",
+   [
+    "gresia are frecare mai mare",
+    "covorul e magnetic",
+    "gresia e încărcată electric"
+   ],
+   "Covorul e mai aspru.",
+   "📦"
+  ],
+  [
+   "De ce o carte nu alunecă de pe o bancă înclinată puțin, dar alunecă de pe una foarte înclinată?",
+   "frecarea o ține doar până la o pantă",
+   [
+    "un magnet ascuns sub bancă o ține",
+    "Pământul nu o atrage",
+    "electricitatea o ține"
+   ],
+   "Pe pantă mare, atracția Pământului învinge frecarea.",
+   "📕"
+  ],
+  [
+   "Care este intrusul: gravitațională, magnetică, electrică, culoarea?",
+   "culoarea",
+   [
+    "gravitațională",
+    "magnetică",
+    "electrică"
+   ],
+   "Culoarea nu e o interacțiune.",
+   "❌"
+  ],
+  [
+   "Care este intrusul după mod de acțiune: gravitațională, magnetică, electrică, frecare?",
+   "frecarea",
+   [
+    "gravitațională",
+    "magnetică",
+    "electrică"
+   ],
+   "Frecarea e singura prin atingere.",
+   "❌"
+  ],
+  [
+   "De ce pierde treptat viteza un hochei pe gheață lovit?",
+   "frecarea mică îl frânează încet",
+   [
+    "gheața îl atrage magnetic spre ea",
+    "crosa îl trage înapoi",
+    "Luna îl frânează"
+   ],
+   "Chiar și pe gheață există puțină frecare.",
+   "🏒"
+  ],
+  [
+   "De ce nisipul de pe trotuar ajută, dar cel de pe derdeluș strică joaca?",
+   "mărește frecarea și sania se oprește",
+   [
+    "micșorează frecarea și sania zboară",
+    "topește zăpada",
+    "face sania magnet"
+   ],
+   "Pe derdeluș vrem frecare mică.",
+   "🛷"
+  ],
+  [
+   "Care dintre exemple are atât interacțiune electrică, cât și frecare?",
+   "frecarea balonului de păr",
+   [
+    "căderea unui măr",
+    "un magnet pe frigider",
+    "o busolă"
+   ],
+   "Frecând balonul, îl încărcăm electric.",
+   "🎈"
+  ],
+  [
+   "Pe Lună lucrurile cad mai încet. Ce interacțiune e mai slabă acolo?",
+   "gravitațională",
+   [
+    "magnetică",
+    "electrică",
+    "frecarea dintre corpuri"
+   ],
+   "Luna atrage corpurile mai slab decât Pământul.",
+   "🌙"
+  ],
+  [
+   "Câte dintre exemplele: măr care cade, sanie oprită, busolă, balon cu păr, sunt interacțiuni de la distanță?",
+   "3",
+   [
+    "1",
+    "2",
+    "4"
+   ],
+   "Mărul, busola, balonul: de la distanță; sania: frecare.",
+   "🔢"
+  ],
+  [
+   "Câte interacțiuni din lecție au loc de la distanță?",
+   "3",
+   [
+    "1",
+    "2",
+    "4"
+   ],
+   "Gravitațională, magnetică și electrică.",
+   "🔢"
+  ],
+  [
+   "Câte interacțiuni din lecție au loc prin atingere?",
+   "1",
+   [
+    "2",
+    "3",
+    "4"
+   ],
+   "Doar frecarea.",
+   "🔢"
+  ],
+  [
+   "O cutie pe asfalt se oprește după 2 metri, pe gheață după de 5 ori mai mult. Câți metri alunecă pe gheață?",
+   "10",
+   [
+    "7",
+    "5",
+    "3"
+   ],
+   "2 × 5 = 10 metri.",
+   "🧊"
+  ],
+  [
+   "O sanie alunecă 30 de metri pe gheață și de 3 ori mai puțin pe zăpadă. Câți metri pe zăpadă?",
+   "10",
+   [
+    "33",
+    "27",
+    "90"
+   ],
+   "30 : 3 = 10 metri.",
+   "🛷"
+  ],
+  [
+   "Ce s-ar întâmpla cu Luna dacă Pământul n-ar mai atrage-o?",
+   "ar pleca de pe drumul ei",
+   [
+    "ar cădea direct pe Pământ, mai repede",
+    "ar sta pe loc",
+    "s-ar face magnet"
+   ],
+   "Atracția Pământului o ține pe drum.",
+   "🌙"
+  ],
+  [
+   "De ce un fotbalist poartă ghete cu crampoane?",
+   "ca să aibă frecare mare",
+   [
+    "ca să alunece pe iarbă",
+    "ca să atragă mingea",
+    "ca să fie mai ușor"
+   ],
+   "Crampoanele împiedică alunecarea.",
+   "⚽"
+  ],
+  [
+   "De ce un patinator nu are crampoane la patine?",
+   "vrea frecare mică pe gheață",
+   [
+    "vrea frecare mare",
+    "crampoanele atrag gheața",
+    "crampoanele sunt magnetice"
+   ],
+   "Lama netedă alunecă ușor.",
+   "⛸️"
+  ],
+  [
+   "Cum are loc interacțiunea dintre baghetă și tobă?",
+   "prin atingere",
+   [
+    "de la distanță, ca magnetul",
+    "electrică, de la nori",
+    "gravitațională, de la Lună"
+   ],
+   "Bagheta atinge toba.",
+   "🥁"
+  ],
+  [
+   "De ce sar hârtiuțele spre balonul frecat, dar nu și spre unul nefrecat?",
+   "doar cel frecat e încărcat electric",
+   [
+    "doar cel nefrecat e un magnet puternic",
+    "frecarea face balonul greu",
+    "hârtia urăște baloanele"
+   ],
+   "Frecarea încarcă balonul.",
+   "🎈"
+  ],
+  [
+   "Ce schimbi la o bicicletă ca frâna să meargă mai bine pe ploaie?",
+   "saboții să nu fie tociți",
+   [
+    "ungi saboții cu ulei",
+    "pui magneți pe roți",
+    "freci roțile de păr"
+   ],
+   "Saboții buni au frecare mare.",
+   "🚲"
+  ],
+  [
+   "Doi copii trag de o sfoară, unul de fiecare capăt. Ce arată asta despre interacțiune?",
+   "fiecare îl trage pe celălalt",
+   [
+    "doar unul trage, celălalt stă",
+    "sfoara nu simte nimic",
+    "niciunul nu trage"
+   ],
+   "Acțiunea merge în ambele sensuri.",
+   "🪢"
+  ],
+  [
+   "Care interacțiune face posibilă scrierea cu stiloul pe hârtie?",
+   "frecarea",
+   [
+    "gravitațională singură",
+    "magnetică",
+    "electrică"
+   ],
+   "Penița se freacă de hârtie.",
+   "🖊️"
+  ],
+  [
+   "Care interacțiune face ca apa să curgă la vale?",
+   "gravitațională",
+   [
+    "magnetică",
+    "electrică",
+    "frecarea dintre corpuri"
+   ],
+   "Pământul atrage apa.",
+   "🏞️"
+  ],
+  [
+   "Care interacțiune folosește macaraua de la reciclare care ridică fierul vechi?",
+   "magnetică",
+   [
+    "gravitațională",
+    "frecarea",
+    "electrică de balon"
+   ],
+   "Macaraua are un magnet mare.",
+   "🏗️"
+  ],
+  [
+   "Ce se întâmplă cu frecarea dacă presari nisip pe un tobogan?",
+   "crește",
+   [
+    "scade",
+    "dispare",
+    "devine magnetică"
+   ],
+   "Nisipul face suprafața aspră.",
+   "🛝"
+  ],
+  [
+   "Ce se întâmplă cu frecarea dacă uzi un tobogan?",
+   "scade",
+   [
+    "crește",
+    "devine electrică",
+    "devine magnetică"
+   ],
+   "Apa face suprafața mai alunecoasă.",
+   "💦"
+  ],
+  [
+   "Ce se întâmplă cu o carte trasă pe bancă de un copil, apoi lăsată?",
+   "se oprește",
+   [
+    "merge la nesfârșit",
+    "urcă pe perete",
+    "zboară"
+   ],
+   "Frecarea o frânează.",
+   "📕"
+  ],
+  [
+   "Ce interacțiune explică de ce o frunză cade încet, plutind, spre pământ?",
+   "gravitațională, frânată de aer",
+   [
+    "magnetică, de la pământul de sub ea",
+    "electrică, din nori",
+    "niciuna"
+   ],
+   "Pământul o atrage, aerul o frânează.",
+   "🍂"
+  ],
+  [
+   "De ce frecarea tocește talpa unui pantof purtat mult?",
+   "talpa se freacă de drum la fiecare pas",
+   [
+    "talpa se topește încet la soarele verii",
+    "talpa e atrasă de Lună",
+    "talpa e magnetică"
+   ],
+   "Frecarea tocește în timp.",
+   "👟"
+  ],
+  [
+   "Ce poate frâna un sertar care se închide greu?",
+   "frecarea mare",
+   [
+    "atracția Lunii",
+    "interacțiunea electrică",
+    "magnetul din sertar"
+   ],
+   "Sertarul se freacă de dulap.",
+   "🗄️"
+  ],
+  [
+   "Ce interacțiune folosește un pescar care scoate un cârlig căzut în apă, cu un magnet?",
+   "magnetică",
+   [
+    "gravitațională",
+    "electrică",
+    "frecarea"
+   ],
+   "Magnetul atrage cârligul de fier.",
+   "🎣"
+  ],
+  [
+   "Unde ar fi mai greu de mers: pe un patinoar sau pe un covor?",
+   "pe patinoar",
+   [
+    "pe covorul gros",
+    "la fel",
+    "nicăieri"
+   ],
+   "Pe gheață frecarea e mică, alunecăm.",
+   "⛸️"
+  ]
+ ]
+}

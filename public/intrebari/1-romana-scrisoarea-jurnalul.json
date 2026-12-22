@@ -1,0 +1,1740 @@
+{
+ "id": "1-romana-scrisoarea-jurnalul",
+ "titlu": "Scrisoarea și jurnalul",
+ "clasa": 1,
+ "materie": "romana",
+ "usor": [
+  [
+   "Ce scriem sus, în dreapta, pe o scrisoare?",
+   "data",
+   [
+    "semnătura",
+    "urarea",
+    "încheierea"
+   ],
+   "Data stă sus, în dreapta.",
+   "✉️"
+  ],
+  [
+   "Cum se numesc cuvintele „Dragă bunico,”?",
+   "formula de adresare",
+   [
+    "semnătura",
+    "încheierea",
+    "data"
+   ],
+   "Prin formula de adresare arătăm cui îi scriem."
+  ],
+  [
+   "Ce semn punem după „Dragă bunico”?",
+   "virgulă",
+   [
+    "punct",
+    "semnul întrebării",
+    "linie de dialog"
+   ],
+   "După formula de adresare punem virgulă."
+  ],
+  [
+   "Unde punem semnătura scrisorii?",
+   "jos, în dreapta",
+   [
+    "sus, în stânga",
+    "sus, în dreapta, lângă dată",
+    "în mijlocul cuprinsului"
+   ],
+   "Semnătura e jos, în dreapta."
+  ],
+  [
+   "Cui îi trimitem o scrisoare?",
+   "cuiva aflat departe",
+   [
+    "cuiva care stă lângă noi",
+    "doar nouă înșine",
+    "nimănui, o păstrăm"
+   ],
+   "Scrisoarea o trimitem cuiva aflat departe.",
+   "📮"
+  ],
+  [
+   "Cum este scrisoarea față de bilet?",
+   "mai lungă",
+   [
+    "mai scurtă",
+    "la fel de scurtă",
+    "fără cuvinte"
+   ],
+   "Scrisoarea e mai lungă decât biletul."
+  ],
+  [
+   "Cum se numește partea în care povestim ce am făcut?",
+   "cuprinsul",
+   [
+    "data",
+    "semnătura",
+    "formula de adresare"
+   ],
+   "În cuprins povestim."
+  ],
+  [
+   "Cu ce începe cuprinsul scrisorii?",
+   "cu alineat",
+   [
+    "cu semnătura",
+    "cu data",
+    "cu un desen mare"
+   ],
+   "Cuprinsul începe cu alineat."
+  ],
+  [
+   "Ce scriem în încheierea scrisorii?",
+   "o urare sau o îmbrățișare",
+   [
+    "data și ora",
+    "formula de adresare",
+    "un titlu de carte"
+   ],
+   "De exemplu: Te îmbrățișez!"
+  ],
+  [
+   "Ce este jurnalul?",
+   "un caiet doar al nostru",
+   [
+    "o scrisoare pentru bunica",
+    "o carte de la bibliotecă",
+    "un caiet al clasei"
+   ],
+   "Jurnalul e secretul nostru.",
+   "📔"
+  ],
+  [
+   "Cu ce începe o pagină de jurnal?",
+   "cu data",
+   [
+    "cu semnătura",
+    "cu un titlu de carte",
+    "cu „Dragă bunico,”"
+   ],
+   "Fiecare pagină de jurnal începe cu data.",
+   "📔"
+  ],
+  [
+   "Ce scriem în jurnal?",
+   "ce am trăit și simțit",
+   [
+    "ce scrie în ziar",
+    "rețete de prăjituri",
+    "numele colegilor"
+   ],
+   "Jurnalul povestește ziua noastră.",
+   "📔"
+  ],
+  [
+   "Cine citește jurnalul tău?",
+   "doar cine vrei tu",
+   [
+    "toată clasa",
+    "toți vecinii",
+    "oricine îl găsește"
+   ],
+   "Jurnalul e secretul tău.",
+   "🔒"
+  ],
+  [
+   "Ce mai putem pune în jurnal, pe lângă text?",
+   "desene",
+   [
+    "bani",
+    "mâncare",
+    "jucării"
+   ],
+   "Jurnalul are text și desene.",
+   "🖍️"
+  ],
+  [
+   "Cât de des scriem în jurnal?",
+   "zi de zi",
+   [
+    "o dată pe an",
+    "niciodată",
+    "doar la școală"
+   ],
+   "În jurnal scriem zi de zi."
+  ],
+  [
+   "Are jurnalul formulă de adresare?",
+   "nu",
+   [
+    "da, mereu",
+    "da, „Dragă bunico,”",
+    "da, la sfârșit"
+   ],
+   "Jurnalul nu are nevoie de formulă de adresare."
+  ],
+  [
+   "Are jurnalul semnătură?",
+   "nu",
+   [
+    "da, mereu",
+    "da, jos în dreapta",
+    "da, sus"
+   ],
+   "Jurnalul nu are nevoie de semnătură."
+  ],
+  [
+   "„20 noiembrie 2026. Dragă bunico, ieri am fost la teatru cu mama. Mi-a plăcut mult! Tu ce mai faci? Te îmbrățișez! Nepotul tău, Victor” Cui îi scrie Victor?",
+   "bunicii",
+   [
+    "mamei",
+    "tatălui",
+    "Ilincăi"
+   ],
+   "Formula de adresare: Dragă bunico.",
+   "✉️"
+  ],
+  [
+   "„20 noiembrie 2026. Dragă bunico, ieri am fost la teatru cu mama. Mi-a plăcut mult! Tu ce mai faci? Te îmbrățișez! Nepotul tău, Victor” Unde a fost Victor?",
+   "la teatru",
+   [
+    "la mare",
+    "la școală",
+    "la bunica"
+   ],
+   "Victor povestește: la teatru.",
+   "🎭"
+  ],
+  [
+   "„20 noiembrie 2026. Dragă bunico, ieri am fost la teatru cu mama. Mi-a plăcut mult! Tu ce mai faci? Te îmbrățișez! Nepotul tău, Victor” Cine a semnat scrisoarea?",
+   "Victor",
+   [
+    "bunica",
+    "mama",
+    "Ana"
+   ],
+   "Semnătura: Nepotul tău, Victor.",
+   "✉️"
+  ],
+  [
+   "„20 noiembrie 2026. Dragă bunico, ieri am fost la teatru cu mama. Mi-a plăcut mult! Tu ce mai faci? Te îmbrățișez! Nepotul tău, Victor” Ce întreabă Victor?",
+   "Tu ce mai faci?",
+   [
+    "Ce oră e?",
+    "Unde e teatrul?",
+    "Cine e mama?"
+   ],
+   "În scrisoare putem întreba ceva.",
+   "✉️"
+  ],
+  [
+   "„15 decembrie 2026. Azi a nins prima dată. Am făcut un om de zăpadă cu Ana. M-am bucurat mult.” Ce s-a întâmplat azi?",
+   "a nins prima dată",
+   [
+    "a plouat toată ziua",
+    "a fost foarte cald",
+    "a venit primăvara"
+   ],
+   "Jurnalul spune: a nins prima dată.",
+   "❄️"
+  ],
+  [
+   "„15 decembrie 2026. Azi a nins prima dată. Am făcut un om de zăpadă cu Ana. M-am bucurat mult.” Cum s-a simțit copilul?",
+   "bucuros",
+   [
+    "trist",
+    "supărat",
+    "speriat"
+   ],
+   "Scrie: M-am bucurat mult.",
+   "⛄"
+  ],
+  [
+   "Vreau să-i povestesc verișoarei mele din alt oraș despre vacanță. Ce scriu?",
+   "o scrisoare",
+   [
+    "un jurnal",
+    "o invitație",
+    "o felicitare"
+   ],
+   "Scrisoarea o trimitem cuiva aflat departe.",
+   "✉️"
+  ],
+  [
+   "Vreau să scriu doar pentru mine ce am făcut azi. Ce scriu?",
+   "în jurnal",
+   [
+    "o scrisoare",
+    "o invitație",
+    "un bilet pentru mama"
+   ],
+   "Jurnalul e doar al nostru.",
+   "📔"
+  ],
+  [
+   "Cui îi scriu copiii scrisori în decembrie?",
+   "lui Moș Crăciun",
+   [
+    "Iepurașului",
+    "Zânei Măseluță",
+    "poștașului"
+   ],
+   "În decembrie îi scriem lui Moș Crăciun.",
+   "🎅"
+  ],
+  [
+   "Cum începe scrisoarea către Moș Crăciun?",
+   "Dragă Moș Crăciun,",
+   [
+    "Cu drag, Ilinca",
+    "Te aștept!",
+    "La mulți ani!"
+   ],
+   "Începem cu formula de adresare.",
+   "🎅"
+  ],
+  [
+   "„Dragă Moș Crăciun, anul acesta am fost cuminte și am învățat să citesc. Aș vrea o carte cu povești. Te aștept cu drag! Ilinca” Ce își dorește Ilinca?",
+   "o carte cu povești",
+   [
+    "o bicicletă",
+    "o păpușă",
+    "un cățel"
+   ],
+   "Scrie: Aș vrea o carte cu povești.",
+   "📚"
+  ],
+  [
+   "Scrisoarea are dată sus, în dreapta.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Data e sus, în dreapta."
+  ],
+  [
+   "Jurnalul îl trimitem prin poștă.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Jurnalul e doar al nostru."
+  ],
+  [
+   "După „Dragă bunico” punem virgulă.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Dragă bunico, apoi cuprinsul."
+  ],
+  [
+   "Ce parte a scrisorii este „Dragă bunicule,”?",
+   "formula de adresare",
+   [
+    "data",
+    "cuprinsul",
+    "încheierea"
+   ],
+   "Scrisoarea: data, adresarea, cuprinsul, încheierea, semnătura.",
+   "👴"
+  ],
+  [
+   "„3 martie 2026 / Dragă bunicule, / Am luat 10 la citire. Tu ai grijă de găini? / Te pup! / Nepoata ta, Ana” Cui îi scrie Ana?",
+   "bunicului",
+   [
+    "mamei",
+    "Ioanei",
+    "mătușii Elena"
+   ],
+   "Formula de adresare arată cui îi scriem.",
+   "👴"
+  ],
+  [
+   "Ce parte a scrisorii este „Fiul tău, Luca”?",
+   "semnătura",
+   [
+    "data",
+    "formula de adresare",
+    "cuprinsul"
+   ],
+   "Scrisoarea: data, adresarea, cuprinsul, încheierea, semnătura.",
+   "🏕️"
+  ],
+  [
+   "„12 iulie 2026 / Dragă mamă, / La tabără e frumos. Am învățat să înot. / Te iubesc! / Fiul tău, Luca” Cui îi scrie Luca?",
+   "mamei",
+   [
+    "Ioanei",
+    "mătușii Elena",
+    "unchiului"
+   ],
+   "Formula de adresare arată cui îi scriem.",
+   "🏕️"
+  ],
+  [
+   "Ce parte a scrisorii este „8 octombrie 2026”?",
+   "data",
+   [
+    "formula de adresare",
+    "cuprinsul",
+    "încheierea"
+   ],
+   "Scrisoarea: data, adresarea, cuprinsul, încheierea, semnătura.",
+   "🐶"
+  ],
+  [
+   "„8 octombrie 2026 / Dragă Ioana, / Mi-e dor de tine. Ce mai face cățelul tău? / Te îmbrățișez! / Prietena ta, Maria” Cui îi scrie Maria?",
+   "Ioanei",
+   [
+    "mătușii Elena",
+    "unchiului",
+    "bunicii"
+   ],
+   "Formula de adresare arată cui îi scriem.",
+   "🐶"
+  ],
+  [
+   "Ce parte a scrisorii este „Cu drag,”?",
+   "încheierea",
+   [
+    "data",
+    "formula de adresare",
+    "cuprinsul"
+   ],
+   "Scrisoarea: data, adresarea, cuprinsul, încheierea, semnătura.",
+   "🛷"
+  ],
+  [
+   "„2 februarie 2026 / Dragă mătușă Elena, / Aici a nins mult. Am făcut o sanie nouă. / Cu drag, / Nepotul tău, Matei” Cui îi scrie Matei?",
+   "mătușii Elena",
+   [
+    "bunicului",
+    "mamei",
+    "Ioanei"
+   ],
+   "Formula de adresare arată cui îi scriem.",
+   "🛷"
+  ],
+  [
+   "Ce parte a scrisorii este „Dragă unchiule,”?",
+   "formula de adresare",
+   [
+    "data",
+    "cuprinsul",
+    "încheierea"
+   ],
+   "Scrisoarea: data, adresarea, cuprinsul, încheierea, semnătura.",
+   "🍅"
+  ],
+  [
+   "„19 mai 2026 / Dragă unchiule, / Am plantat roșii cu tata. Vino să le vezi! / Te așteptăm! / Nepoata ta, Sara” Cui îi scrie Sara?",
+   "unchiului",
+   [
+    "mamei",
+    "Ioanei",
+    "mătușii Elena"
+   ],
+   "Formula de adresare arată cui îi scriem.",
+   "🍅"
+  ],
+  [
+   "Ce parte a scrisorii este „Nepotul tău, Tudor”?",
+   "semnătura",
+   [
+    "data",
+    "formula de adresare",
+    "cuprinsul"
+   ],
+   "Scrisoarea: data, adresarea, cuprinsul, încheierea, semnătura.",
+   "✏️"
+  ],
+  [
+   "„25 noiembrie 2026 / Dragă bunico, / Am învățat literele. Pot să-ți scriu singur! / Te pup mult! / Nepotul tău, Tudor” Cui îi scrie Tudor?",
+   "bunicii",
+   [
+    "Ioanei",
+    "mătușii Elena",
+    "unchiului"
+   ],
+   "Formula de adresare arată cui îi scriem.",
+   "✏️"
+  ],
+  [
+   "Pagina de jurnal: „4 septembrie 2026. Azi a fost prima zi de școală. Am o bancă lângă geam. Am fost cam emoționat.” Ce s-a întâmplat?",
+   "prima zi de școală",
+   [
+    "a înălțat un zmeu",
+    "pisica s-a îmbolnăvit",
+    "a fost la mare"
+   ],
+   "Citim ce a trăit copilul.",
+   "🏫"
+  ],
+  [
+   "Pagina de jurnal: „4 septembrie 2026. Azi a fost prima zi de școală. Am o bancă lângă geam. Am fost cam emoționat.” Cum s-a simțit copilul?",
+   "emoționat",
+   [
+    "bucuros",
+    "trist",
+    "fericit"
+   ],
+   "În jurnal scriem și ce am simțit.",
+   "🏫"
+  ],
+  [
+   "Pagina de jurnal: „1 iunie 2026. Azi e Ziua Copilului. Am primit un zmeu. L-am înălțat cu tata pe deal.” Ce s-a întâmplat?",
+   "a înălțat un zmeu",
+   [
+    "prima zi de școală",
+    "pisica s-a îmbolnăvit",
+    "a fost la mare"
+   ],
+   "Citim ce a trăit copilul.",
+   "🪁"
+  ],
+  [
+   "Pagina de jurnal: „1 iunie 2026. Azi e Ziua Copilului. Am primit un zmeu. L-am înălțat cu tata pe deal.” Cum s-a simțit copilul?",
+   "bucuros",
+   [
+    "emoționat",
+    "speriat",
+    "supărat"
+   ],
+   "În jurnal scriem și ce am simțit.",
+   "🪁"
+  ],
+  [
+   "Ce trimitem prin poștă?",
+   "scrisoarea",
+   [
+    "jurnalul",
+    "caietul de teme",
+    "penarul"
+   ],
+   "Scrisoarea o trimitem cuiva departe.",
+   "📮"
+  ],
+  [
+   "Unde punem scrisoarea ca s-o trimitem?",
+   "în plic",
+   [
+    "în penar",
+    "în frigider",
+    "în ghiozdan"
+   ],
+   "Scrisoarea se pune în plic.",
+   "✉️"
+  ],
+  [
+   "Cine duce scrisorile?",
+   "poștașul",
+   [
+    "brutarul",
+    "doctorul",
+    "șoferul de taxi"
+   ],
+   "Poștașul duce scrisorile.",
+   "📮"
+  ],
+  [
+   "Ce cuvânt începe formula de adresare?",
+   "Dragă",
+   [
+    "Nepotul",
+    "Cu",
+    "Te"
+   ],
+   "Dragă bunico, Dragă mamă."
+  ],
+  [
+   "Ce cuvânt arată cine scrie scrisoarea?",
+   "semnătura",
+   [
+    "data",
+    "adresarea",
+    "plicul"
+   ],
+   "Semnătura arată cine a scris."
+  ],
+  [
+   "Ce cuvânt arată când am scris scrisoarea?",
+   "data",
+   [
+    "semnătura",
+    "încheierea",
+    "adresarea"
+   ],
+   "Data arată ziua."
+  ],
+  [
+   "Cine scrie în jurnalul tău?",
+   "tu",
+   [
+    "bunica",
+    "doamna învățătoare",
+    "colegul de bancă"
+   ],
+   "Jurnalul e doar al tău.",
+   "📔"
+  ],
+  [
+   "Ce poate avea jurnalul ca să-l ținem secret?",
+   "un lăcățel",
+   [
+    "un timbru",
+    "un plic",
+    "o adresă"
+   ],
+   "Jurnalul e secret.",
+   "🔒"
+  ]
+ ],
+ "normal": [
+  [
+   "Ce parte a scrisorii este „Te îmbrățișez!”?",
+   "încheierea",
+   [
+    "data",
+    "semnătura",
+    "formula de adresare"
+   ],
+   "Încheierea are o urare sau o îmbrățișare."
+  ],
+  [
+   "Ce parte a scrisorii este „Nepotul tău, Victor”?",
+   "semnătura",
+   [
+    "încheierea",
+    "cuprinsul",
+    "formula de adresare"
+   ],
+   "Semnătura e jos, în dreapta."
+  ],
+  [
+   "Ce parte a scrisorii este „20 noiembrie 2026”?",
+   "data",
+   [
+    "semnătura",
+    "cuprinsul",
+    "încheierea"
+   ],
+   "Data e sus, în dreapta."
+  ],
+  [
+   "Ce parte a scrisorii este „Ieri am fost la teatru cu mama.”?",
+   "cuprinsul",
+   [
+    "data",
+    "semnătura",
+    "încheierea"
+   ],
+   "În cuprins povestim."
+  ],
+  [
+   "Ce parte a scrisorii este „Dragă mătușă,”?",
+   "formula de adresare",
+   [
+    "încheierea",
+    "semnătura",
+    "data"
+   ],
+   "Arată cui îi scriem."
+  ],
+  [
+   "Care este ordinea părților scrisorii?",
+   "data, adresarea, cuprinsul, încheierea, semnătura",
+   [
+    "semnătura, data, cuprinsul, adresarea, încheierea",
+    "cuprinsul, data, semnătura, încheierea, adresarea",
+    "adresarea, semnătura, data, încheierea, cuprinsul"
+   ],
+   "Ordinea din scrisoarea lui Victor."
+  ],
+  [
+   "Ce parte lipsește? „Dragă Mihai, mi-e dor de tine! Te îmbrățișez! Elena”",
+   "data",
+   [
+    "semnătura",
+    "formula de adresare",
+    "încheierea"
+   ],
+   "Lipsește data de sus, din dreapta."
+  ],
+  [
+   "Ce parte lipsește? „3 martie 2026. Dragă bunicule, am luat 10 la citire! Te pup! ”",
+   "semnătura",
+   [
+    "data",
+    "formula de adresare",
+    "încheierea"
+   ],
+   "Nu știm cine a scris."
+  ],
+  [
+   "Ce parte lipsește? „5 mai 2026. Am plantat flori cu mama. Te îmbrățișez! Andrei”",
+   "formula de adresare",
+   [
+    "data",
+    "semnătura",
+    "încheierea"
+   ],
+   "Nu știm cui îi scrie Andrei."
+  ],
+  [
+   "Ce parte lipsește? „10 iunie 2026. Dragă Ioana, am terminat clasa I! Dan”",
+   "încheierea",
+   [
+    "data",
+    "semnătura",
+    "formula de adresare"
+   ],
+   "Lipsește urarea sau îmbrățișarea."
+  ],
+  [
+   "Ce parte NU are jurnalul?",
+   "semnătura",
+   [
+    "data",
+    "ce am trăit",
+    "ce am simțit"
+   ],
+   "Jurnalul nu are semnătură."
+  ],
+  [
+   "Ce parte NU are jurnalul?",
+   "formula de adresare",
+   [
+    "data",
+    "propoziții despre zi",
+    "desene"
+   ],
+   "Jurnalul nu are „Dragă…”."
+  ],
+  [
+   "Ce are și scrisoarea, și jurnalul?",
+   "data",
+   [
+    "semnătura",
+    "formula de adresare",
+    "încheierea"
+   ],
+   "Amândouă au data."
+  ],
+  [
+   "Prin ce se deosebește jurnalul de scrisoare?",
+   "nu-l trimitem nimănui",
+   [
+    "are dată",
+    "povestește ce am trăit",
+    "e scris de mână"
+   ],
+   "Jurnalul e doar al nostru."
+  ],
+  [
+   "Prin ce se deosebește scrisoarea de bilet?",
+   "e mai lungă și are dată",
+   [
+    "nu are semnătură",
+    "nu spune cui",
+    "e mai scurtă"
+   ],
+   "Scrisoarea e mai lungă și o trimitem departe."
+  ],
+  [
+   "Ce putem face în cuprinsul scrisorii, pe lângă a povesti?",
+   "să întrebăm ceva",
+   [
+    "să semnăm",
+    "să scriem data",
+    "să punem titlu"
+   ],
+   "Putem întreba: Tu ce mai faci?"
+  ],
+  [
+   "Ce propoziție se potrivește în cuprinsul unei scrisori către bunica?",
+   "Am învățat o poezie nouă.",
+   [
+    "Nepotul tău, Victor",
+    "20 noiembrie 2026",
+    "Dragă bunico,"
+   ],
+   "În cuprins povestim ce am făcut."
+  ],
+  [
+   "Ce propoziție se potrivește în încheierea unei scrisori?",
+   "Te pup și te aștept!",
+   [
+    "Ieri am fost la școală.",
+    "Dragă bunico,",
+    "20 noiembrie 2026"
+   ],
+   "Încheierea: urare sau îmbrățișare."
+  ],
+  [
+   "Ce propoziție se potrivește într-o pagină de jurnal?",
+   "Azi m-am jucat cu Ana în parc.",
+   [
+    "Dragă Ana, te invit la mine!",
+    "La mulți ani, Ana!",
+    "Nepotul tău, Victor"
+   ],
+   "În jurnal scriem ce am trăit."
+  ],
+  [
+   "Ce propoziție NU se potrivește într-un jurnal?",
+   "Dragă bunico,",
+   [
+    "Azi am fost la piață.",
+    "M-am bucurat mult.",
+    "Am desenat un cal."
+   ],
+   "Jurnalul nu are formulă de adresare."
+  ],
+  [
+   "„15 decembrie 2026. Azi a nins prima dată. Am făcut un om de zăpadă cu Ana. M-am bucurat mult.” Cu cine a făcut copilul omul de zăpadă?",
+   "cu Ana",
+   [
+    "cu mama",
+    "cu bunica",
+    "singur"
+   ],
+   "Scrie: cu Ana.",
+   "⛄"
+  ],
+  [
+   "„15 decembrie 2026. Azi a nins prima dată. Am făcut un om de zăpadă cu Ana. M-am bucurat mult.” Ce zi era?",
+   "15 decembrie 2026",
+   [
+    "20 noiembrie 2026",
+    "1 ianuarie 2027",
+    "15 martie 2026"
+   ],
+   "Data e la început.",
+   "📔"
+  ],
+  [
+   "„Dragă Moș Crăciun, anul acesta am fost cuminte și am învățat să citesc. Aș vrea o carte cu povești. Te aștept cu drag! Ilinca” Cum spune Ilinca că a fost?",
+   "cuminte",
+   [
+    "obraznică",
+    "supărată",
+    "leneșă"
+   ],
+   "Scrie: am fost cuminte.",
+   "🎅"
+  ],
+  [
+   "„Dragă Moș Crăciun, anul acesta am fost cuminte și am învățat să citesc. Aș vrea o carte cu povești. Te aștept cu drag! Ilinca” Ce a învățat Ilinca anul acesta?",
+   "să citească",
+   [
+    "să înoate",
+    "să cânte la pian",
+    "să meargă pe bicicletă"
+   ],
+   "Scrie: am învățat să citesc.",
+   "🎅"
+  ],
+  [
+   "„Dragă Moș Crăciun, anul acesta am fost cuminte și am învățat să citesc. Aș vrea o carte cu povești. Te aștept cu drag! Ilinca” Ce parte lipsește din scrisoarea Ilincăi?",
+   "data",
+   [
+    "semnătura",
+    "formula de adresare",
+    "cuprinsul"
+   ],
+   "Ilinca nu a scris data sus, în dreapta.",
+   "🎅"
+  ],
+  [
+   "Ce scrii sus, în dreapta, pe scrisoarea către Moș Crăciun, azi?",
+   "22 decembrie 2026",
+   [
+    "Dragă Moș Crăciun,",
+    "Ilinca",
+    "Aș vrea o carte."
+   ],
+   "Data stă sus, în dreapta.",
+   "🎅"
+  ],
+  [
+   "Ce cuvinte politicoase punem în scrisoarea către Moș Crăciun?",
+   "te rog și mulțumesc",
+   [
+    "dă-mi imediat",
+    "vreau acum",
+    "gata, pa"
+   ],
+   "Cerem frumos.",
+   "🎅"
+  ],
+  [
+   "Cum semnăm scrisoarea pentru bunica?",
+   "Nepotul tău, Victor",
+   [
+    "Dragă bunico,",
+    "20 noiembrie",
+    "Te îmbrățișez!"
+   ],
+   "Semnătura arată cine scrie."
+  ],
+  [
+   "Ce semnătură potrivită scrie o nepoată pentru bunicul?",
+   "Nepoata ta, Ana",
+   [
+    "Bunicul tău, Ana",
+    "Dragă bunicule,",
+    "Fratele tău, Ana"
+   ],
+   "Ana e nepoata bunicului."
+  ],
+  [
+   "Ce formulă de adresare scrie Dan pentru unchiul său?",
+   "Dragă unchiule,",
+   [
+    "Dragă bunico,",
+    "Nepotul tău, Dan",
+    "Te îmbrățișez!"
+   ],
+   "Arătăm cui îi scriem."
+  ],
+  [
+   "De ce scriem data pe scrisoare?",
+   "să se știe când am scris-o",
+   [
+    "să fie mai lungă",
+    "să nu o citească nimeni",
+    "să știm cui îi scriem"
+   ],
+   "Data arată când am scris."
+  ],
+  [
+   "De ce scriem data în jurnal?",
+   "să știm în ce zi s-a întâmplat",
+   [
+    "să știm cui îi scriem",
+    "ca să o trimitem",
+    "nu scriem data"
+   ],
+   "Data arată în ce zi am trăit întâmplarea."
+  ],
+  [
+   "Jurnalul îl citește altcineva doar dacă vrei tu.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Jurnalul e secretul tău."
+  ],
+  [
+   "În încheierea scrisorii scriem data.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Data e sus; încheierea are urare sau îmbrățișare."
+  ],
+  [
+   "Ce parte lipsește? „Dragă bunicule, / Am luat 10 la citire. Tu ai grijă de găini? / Te pup! / Nepoata ta, Ana”",
+   "data",
+   [
+    "formula de adresare",
+    "încheierea",
+    "semnătura"
+   ],
+   "Verificăm toate cele cinci părți.",
+   "👴"
+  ],
+  [
+   "Ce parte lipsește? „12 iulie 2026 / Dragă mamă, / La tabără e frumos. Am învățat să înot. / Te iubesc!”",
+   "semnătura",
+   [
+    "data",
+    "formula de adresare",
+    "încheierea"
+   ],
+   "Verificăm toate cele cinci părți.",
+   "🏕️"
+  ],
+  [
+   "Ce parte lipsește? „8 octombrie 2026 / Mi-e dor de tine. Ce mai face cățelul tău? / Te îmbrățișez! / Prietena ta, Maria”",
+   "formula de adresare",
+   [
+    "data",
+    "încheierea",
+    "semnătura"
+   ],
+   "Verificăm toate cele cinci părți.",
+   "🐶"
+  ],
+  [
+   "Ce parte lipsește? „2 februarie 2026 / Dragă mătușă Elena, / Aici a nins mult. Am făcut o sanie nouă. / Nepotul tău, Matei”",
+   "încheierea",
+   [
+    "data",
+    "formula de adresare",
+    "semnătura"
+   ],
+   "Verificăm toate cele cinci părți.",
+   "🛷"
+  ],
+  [
+   "Ce parte lipsește? „Dragă unchiule, / Am plantat roșii cu tata. Vino să le vezi! / Te așteptăm! / Nepoata ta, Sara”",
+   "data",
+   [
+    "formula de adresare",
+    "încheierea",
+    "semnătura"
+   ],
+   "Verificăm toate cele cinci părți.",
+   "🍅"
+  ],
+  [
+   "Ce parte lipsește? „25 noiembrie 2026 / Dragă bunico, / Am învățat literele. Pot să-ți scriu singur! / Te pup mult!”",
+   "semnătura",
+   [
+    "data",
+    "formula de adresare",
+    "încheierea"
+   ],
+   "Verificăm toate cele cinci părți.",
+   "✏️"
+  ],
+  [
+   "Pagina de jurnal: „9 martie 2026. Pisica mea s-a îmbolnăvit. Am dus-o la doctor. Sunt trist.” Ce s-a întâmplat?",
+   "pisica s-a îmbolnăvit",
+   [
+    "prima zi de școală",
+    "a înălțat un zmeu",
+    "a fost la mare"
+   ],
+   "Citim ce a trăit copilul.",
+   "🐈"
+  ],
+  [
+   "Pagina de jurnal: „9 martie 2026. Pisica mea s-a îmbolnăvit. Am dus-o la doctor. Sunt trist.” Cum s-a simțit copilul?",
+   "trist",
+   [
+    "bucuros",
+    "emoționat",
+    "fericit"
+   ],
+   "În jurnal scriem și ce am simțit.",
+   "🐈"
+  ],
+  [
+   "Pagina de jurnal: „20 august 2026. Am fost la mare. Am construit un castel de nisip. A fost minunat!” Ce s-a întâmplat?",
+   "a fost la mare",
+   [
+    "prima zi de școală",
+    "a înălțat un zmeu",
+    "pisica s-a îmbolnăvit"
+   ],
+   "Citim ce a trăit copilul.",
+   "🏖️"
+  ],
+  [
+   "Pagina de jurnal: „20 august 2026. Am fost la mare. Am construit un castel de nisip. A fost minunat!” Cum s-a simțit copilul?",
+   "fericit",
+   [
+    "emoționat",
+    "speriat",
+    "supărat"
+   ],
+   "În jurnal scriem și ce am simțit.",
+   "🏖️"
+  ],
+  [
+   "Ce lipsește din pagina de jurnal: „Azi am fost la bunici. Am cules mere.”?",
+   "data",
+   [
+    "semnătura",
+    "formula de adresare",
+    "încheierea"
+   ],
+   "Pagina de jurnal începe cu data.",
+   "🍎"
+  ],
+  [
+   "Ce cuvânt NU are ce căuta într-un jurnal?",
+   "Dragă bunico,",
+   [
+    "Azi",
+    "M-am bucurat",
+    "Am desenat"
+   ],
+   "Jurnalul nu are formulă de adresare."
+  ],
+  [
+   "Ce se potrivește la sfârșitul scrisorii, înainte de semnătură?",
+   "Te îmbrățișez!",
+   [
+    "Dragă bunico,",
+    "20 noiembrie 2026",
+    "Am fost la teatru."
+   ],
+   "Încheierea e înainte de semnătură."
+  ],
+  [
+   "Ce se potrivește chiar după dată, în scrisoare?",
+   "Dragă bunico,",
+   [
+    "Te îmbrățișez!",
+    "Nepotul tău, Victor",
+    "Mi-a plăcut mult!"
+   ],
+   "După dată vine formula de adresare."
+  ],
+  [
+   "Cum arată pagina de jurnal după dată?",
+   "câteva propoziții despre zi",
+   [
+    "„Dragă jurnalule,”",
+    "o semnătură",
+    "o urare de Crăciun"
+   ],
+   "Scriem câteva propoziții despre ziua noastră."
+  ],
+  [
+   "Matei scrie seara data și două propoziții despre ziua lui. Ce a început?",
+   "un jurnal",
+   [
+    "o scrisoare",
+    "o invitație",
+    "un bilet"
+   ],
+   "Așa începe un jurnal."
+  ],
+  [
+   "Pentru cine e scris jurnalul?",
+   "pentru noi",
+   [
+    "pentru bunica",
+    "pentru poștaș",
+    "pentru Moș Crăciun"
+   ],
+   "Jurnalul e doar al nostru."
+  ],
+  [
+   "Ce trimitem lui Moș Crăciun?",
+   "o scrisoare",
+   [
+    "un jurnal",
+    "o pagină de jurnal",
+    "un bilet pe frigider"
+   ],
+   "Lui Moș Crăciun îi scriem o scrisoare.",
+   "🎅"
+  ],
+  [
+   "Ce lună scrie de obicei pe scrisoarea către Moș Crăciun?",
+   "decembrie",
+   [
+    "iulie",
+    "aprilie",
+    "septembrie"
+   ],
+   "Scriem în decembrie, înainte de Crăciun.",
+   "🎅"
+  ],
+  [
+   "Ce scrie Ilinca în cuprinsul scrisorii către Moș Crăciun?",
+   "ce a făcut și ce își dorește",
+   [
+    "doar data",
+    "doar numele ei",
+    "un titlu"
+   ],
+   "Povestim și cerem frumos.",
+   "🎅"
+  ],
+  [
+   "Ce scrie un copil pe plicul scrisorii, ca să ajungă la bunica?",
+   "adresa bunicii",
+   [
+    "o urare",
+    "o rețetă",
+    "ora de culcare"
+   ],
+   "Poștașul are nevoie de adresă.",
+   "✉️"
+  ],
+  [
+   "Ce lipsește ca să trimitem scrisoarea prin poștă?",
+   "plicul cu adresa",
+   [
+    "jurnalul",
+    "penarul",
+    "o felicitare"
+   ],
+   "Scrisoarea se trimite într-un plic.",
+   "📮"
+  ]
+ ],
+ "greu": [
+  [
+   "Ordonează scrisoarea: 1) Te îmbrățișez! 2) Dragă bunico, 3) 20 noiembrie 2026 4) Victor 5) Am fost la teatru.",
+   "3, 2, 5, 1, 4",
+   [
+    "2, 3, 5, 1, 4",
+    "3, 2, 1, 5, 4",
+    "4, 2, 5, 1, 3"
+   ],
+   "Data, adresarea, cuprinsul, încheierea, semnătura."
+  ],
+  [
+   "Ordonează scrisoarea: 1) Ana 2) Te pup! 3) Dragă mamă, 4) 2 iunie 2026 5) Mă distrez la tabără.",
+   "4, 3, 5, 2, 1",
+   [
+    "3, 4, 5, 2, 1",
+    "4, 3, 2, 5, 1",
+    "1, 3, 5, 2, 4"
+   ],
+   "Data, adresarea, cuprinsul, încheierea, semnătura."
+  ],
+  [
+   "Sofia scrie o scrisoare și pune „Sofia” sus, în dreapta. Ce a greșit?",
+   "acolo se scrie data",
+   [
+    "acolo se scrie urarea",
+    "nu a greșit nimic",
+    "acolo se scrie „Dragă”"
+   ],
+   "Sus, în dreapta, scriem data."
+  ],
+  [
+   "Radu scrie în jurnal: „Dragă jurnalule, … Radu”. Este nevoie de adresare și semnătură?",
+   "nu",
+   [
+    "da, mereu",
+    "doar de semnătură",
+    "doar de adresare"
+   ],
+   "Jurnalul nu are nevoie de ele."
+  ],
+  [
+   "Elena a uitat virgula: „Dragă bunico Mi-e dor de tine.” Unde trebuie virgula?",
+   "după „bunico”",
+   [
+    "după „Dragă”",
+    "după „dor”",
+    "după „tine”"
+   ],
+   "Dragă bunico, (virgulă)."
+  ],
+  [
+   "Mihai vrea să-i spună vărului din Iași ce a făcut în vacanță. Ce scrie și de ce?",
+   "o scrisoare, că vărul e departe",
+   [
+    "un jurnal, că vărul e secret",
+    "o invitație, că îl cheamă la el",
+    "o felicitare, că îi urează"
+   ],
+   "Scrisoarea o trimitem cuiva departe."
+  ],
+  [
+   "Ioana vrea să-și amintească peste ani ziua de azi. Unde scrie?",
+   "în jurnal",
+   [
+    "pe o invitație",
+    "pe o felicitare",
+    "pe tablă"
+   ],
+   "Jurnalul păstrează amintirile noastre."
+  ],
+  [
+   "Ce întrebare e potrivită în scrisoarea pentru bunica?",
+   "Ți-au înflorit trandafirii?",
+   [
+    "Cum mă cheamă pe mine?",
+    "Ce zi e azi la mine acasă?",
+    "Cine sunt eu?"
+   ],
+   "Întrebăm ce mai face cel căruia îi scriem."
+  ],
+  [
+   "Ce încheiere se potrivește într-o scrisoare către Moș Crăciun?",
+   "Mulțumesc și te aștept!",
+   [
+    "Dragă Moș Crăciun,",
+    "22 decembrie 2026",
+    "Am fost cuminte tot anul."
+   ],
+   "Încheierea e la sfârșit, înainte de semnătură.",
+   "🎅"
+  ],
+  [
+   "Ce propoziție e cea mai potrivită pentru cuprinsul scrisorii către Moș Crăciun?",
+   "Am fost cuminte și am ajutat-o pe mama.",
+   [
+    "Dragă Moș Crăciun,",
+    "Cu drag, Ilinca",
+    "20 decembrie 2026"
+   ],
+   "În cuprins povestim și cerem frumos.",
+   "🎅"
+  ],
+  [
+   "Victor a scris o scrisoare, dar n-a pus alineat la cuprins. Ce trebuia să facă?",
+   "să înceapă cuprinsul mai la dreapta",
+   [
+    "să scrie data jos, în stânga paginii",
+    "să semneze sus",
+    "să scrie fără adresare"
+   ],
+   "Cuprinsul începe cu alineat."
+  ],
+  [
+   "Pagina de jurnal: „Azi am fost la grădina zoologică. Am văzut un elefant.” Ce lipsește?",
+   "data",
+   [
+    "semnătura",
+    "formula de adresare",
+    "încheierea"
+   ],
+   "Fiecare pagină de jurnal începe cu data.",
+   "🐘"
+  ],
+  [
+   "Ce desen se potrivește în jurnal, lângă „Azi am făcut un om de zăpadă.”?",
+   "un om de zăpadă",
+   [
+    "un ou încondeiat",
+    "o plajă",
+    "o floare de mac"
+   ],
+   "Desenul arată ce am trăit.",
+   "⛄"
+  ],
+  [
+   "Ce propoziție despre ce am SIMȚIT se potrivește în jurnal?",
+   "Am fost tare fericit.",
+   [
+    "Am mers la piață cu bunica.",
+    "Era luni.",
+    "Am mâncat supă."
+   ],
+   "În jurnal scriem și ce am simțit."
+  ],
+  [
+   "Ce propoziție despre ce am TRĂIT se potrivește în jurnal?",
+   "Am mers cu tata la pescuit.",
+   [
+    "M-am simțit vesel toată ziua.",
+    "Dragă jurnalule,",
+    "Nepotul tău, Ion"
+   ],
+   "Am trăit: am făcut ceva."
+  ],
+  [
+   "Care e o scrisoare, nu un bilet?",
+   "„4 mai. Dragă bunico, ce mai faci? Eu am crescut. Te pup! Ana”",
+   [
+    "„Mamă, sunt la Dan. Ana”",
+    "„Tată, vin la 5. Ana”",
+    "„Dan, ia-ți mingea. Ana”"
+   ],
+   "Scrisoarea are dată și e mai lungă."
+  ],
+  [
+   "Ce semnătură e greșită pentru o scrisoare de la Ana către bunica?",
+   "Bunica ta, Ana",
+   [
+    "Nepoata ta, Ana",
+    "Cu drag, Ana",
+    "Ana"
+   ],
+   "Ana e nepoata, nu bunica."
+  ],
+  [
+   "Ce formulă de adresare e greșită pentru o scrisoare către mama?",
+   "Nepotul tău,",
+   [
+    "Dragă mamă,",
+    "Mămica mea dragă,",
+    "Dragă mămico,"
+   ],
+   "„Nepotul tău” e semnătură, nu adresare."
+  ],
+  [
+   "De ce nu semnăm jurnalul?",
+   "e doar al nostru",
+   [
+    "nu știm să scriem numele",
+    "nu e voie să scriem",
+    "îl scrie altcineva"
+   ],
+   "Știm cine l-a scris: noi."
+  ],
+  [
+   "De ce scrisoarea are formulă de adresare?",
+   "ca să arate cui îi scriem",
+   [
+    "ca să fie secretă",
+    "ca să nu mai aibă nevoie de dată",
+    "ca să fie scurtă"
+   ],
+   "„Dragă bunico,” arată cui îi scriem."
+  ],
+  [
+   "„20 noiembrie 2026. Dragă bunico, ieri am fost la teatru cu mama. Mi-a plăcut mult! Tu ce mai faci? Te îmbrățișez! Nepotul tău, Victor” Ce parte este „Mi-a plăcut mult!”?",
+   "cuprinsul",
+   [
+    "încheierea",
+    "semnătura",
+    "data"
+   ],
+   "Victor povestește ce a simțit, în cuprins."
+  ],
+  [
+   "„20 noiembrie 2026. Dragă bunico, ieri am fost la teatru cu mama. Mi-a plăcut mult! Tu ce mai faci? Te îmbrățișez! Nepotul tău, Victor” Ce a simțit Victor la teatru?",
+   "i-a plăcut mult",
+   [
+    "s-a plictisit",
+    "s-a speriat",
+    "a fost supărat"
+   ],
+   "Scrie: Mi-a plăcut mult!"
+  ],
+  [
+   "„20 noiembrie 2026. Dragă bunico, ieri am fost la teatru cu mama. Mi-a plăcut mult! Tu ce mai faci? Te îmbrățișez! Nepotul tău, Victor” Cine este Victor pentru bunica?",
+   "nepotul ei",
+   [
+    "fiul ei",
+    "fratele ei",
+    "vecinul ei"
+   ],
+   "Semnătura: Nepotul tău."
+  ],
+  [
+   "„Dragă Moș Crăciun, anul acesta am fost cuminte și am învățat să citesc. Aș vrea o carte cu povești. Te aștept cu drag! Ilinca” Ce parte este „Te aștept cu drag!”?",
+   "încheierea",
+   [
+    "cuprinsul",
+    "semnătura",
+    "formula de adresare"
+   ],
+   "E chiar înainte de semnătură.",
+   "🎅"
+  ],
+  [
+   "„15 decembrie 2026. Azi a nins prima dată. Am făcut un om de zăpadă cu Ana. M-am bucurat mult.” De ce nu are semnătură?",
+   "e o pagină de jurnal",
+   [
+    "copilul a uitat s-o scrie",
+    "e o scrisoare",
+    "e o invitație"
+   ],
+   "Jurnalul nu are nevoie de semnătură.",
+   "📔"
+  ],
+  [
+   "„15 decembrie 2026. Azi a nins prima dată. Am făcut un om de zăpadă cu Ana. M-am bucurat mult.” Ce propoziție spune ce a simțit copilul?",
+   "M-am bucurat mult.",
+   [
+    "Azi a nins prima dată.",
+    "Am făcut un om de zăpadă cu Ana.",
+    "15 decembrie 2026."
+   ],
+   "Ce am simțit: m-am bucurat.",
+   "📔"
+  ],
+  [
+   "Scrisoarea către Moș Crăciun are și ea formulă de adresare.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Dragă Moș Crăciun,"
+  ],
+  [
+   "În jurnal scriem doar ce am mâncat.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Scriem ce am trăit și ce am simțit."
+  ],
+  [
+   "O scrisoare fără semnătură e completă.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Lipsește cine a scris."
+  ],
+  [
+   "„3 martie 2026 / Dragă bunicule, / Am luat 10 la citire. Tu ai grijă de găini? / Te pup! / Nepoata ta, Ana” Ce întrebare pune Ana?",
+   "Tu ai grijă de găini?",
+   [
+    "Am luat 10 la citire.",
+    "Te pup!",
+    "Dragă bunicule,"
+   ],
+   "Întrebarea se termină cu semnul întrebării.",
+   "🐔"
+  ],
+  [
+   "„8 octombrie 2026 / Dragă Ioana, / Mi-e dor de tine. Ce mai face cățelul tău? / Te îmbrățișez! / Prietena ta, Maria” Ce vrea să afle Maria?",
+   "ce face cățelul Ioanei",
+   [
+    "ce face mama ei",
+    "unde e tabăra",
+    "când e ziua Ioanei"
+   ],
+   "Maria întreabă: Ce mai face cățelul tău?",
+   "🐶"
+  ],
+  [
+   "„12 iulie 2026 / Dragă mamă, / La tabără e frumos. Am învățat să înot. / Te iubesc! / Fiul tău, Luca” Unde este Luca?",
+   "la tabără",
+   [
+    "acasă",
+    "la bunici",
+    "la școală"
+   ],
+   "Luca scrie: La tabără e frumos.",
+   "🏕️"
+  ],
+  [
+   "„19 mai 2026 / Dragă unchiule, / Am plantat roșii cu tata. Vino să le vezi! / Te așteptăm! / Nepoata ta, Sara” Ce o roagă Sara pe unchiul ei?",
+   "să vină să vadă roșiile",
+   [
+    "să-i trimită roșii",
+    "să planteze flori",
+    "să-i scrie o felicitare"
+   ],
+   "Sara scrie: Vino să le vezi!",
+   "🍅"
+  ],
+  [
+   "„2 februarie 2026 / Dragă mătușă Elena, / Aici a nins mult. Am făcut o sanie nouă. / Cu drag, / Nepotul tău, Matei” Ce vreme e acolo unde e Matei?",
+   "a nins mult",
+   [
+    "e foarte cald",
+    "plouă mereu",
+    "e furtună"
+   ],
+   "Matei scrie: Aici a nins mult.",
+   "❄️"
+  ],
+  [
+   "„25 noiembrie 2026 / Dragă bunico, / Am învățat literele. Pot să-ți scriu singur! / Te pup mult! / Nepotul tău, Tudor” De ce poate Tudor să-i scrie singur bunicii?",
+   "a învățat literele",
+   [
+    "a primit un telefon",
+    "l-a ajutat mama",
+    "a fost în vacanță"
+   ],
+   "Tudor scrie: Am învățat literele.",
+   "✏️"
+  ],
+  [
+   "„3 martie 2026 / Dragă bunicule, / Am luat 10 la citire. Tu ai grijă de găini? / Te pup! / Nepoata ta, Ana” Ce este Ana pentru bunicul?",
+   "nepoata lui",
+   [
+    "fiica lui",
+    "sora lui",
+    "vecina lui"
+   ],
+   "Semnătura: Nepoata ta, Ana.",
+   "👴"
+  ],
+  [
+   "„12 iulie 2026 / Dragă mamă, / La tabără e frumos. Am învățat să înot. / Te iubesc! / Fiul tău, Luca” Ce este Luca pentru mamă?",
+   "fiul ei",
+   [
+    "nepotul ei",
+    "fratele ei",
+    "prietenul ei"
+   ],
+   "Semnătura: Fiul tău, Luca.",
+   "🏕️"
+  ],
+  [
+   "„8 octombrie 2026 / Dragă Ioana, / Mi-e dor de tine. Ce mai face cățelul tău? / Te îmbrățișez! / Prietena ta, Maria” În ce lună a scris Maria?",
+   "în octombrie",
+   [
+    "în martie",
+    "în iulie",
+    "în decembrie"
+   ],
+   "Data: 8 octombrie 2026.",
+   "🍂"
+  ],
+  [
+   "„2 februarie 2026 / Dragă mătușă Elena, / Aici a nins mult. Am făcut o sanie nouă. / Cu drag, / Nepotul tău, Matei” Care e încheierea?",
+   "Cu drag,",
+   [
+    "Dragă mătușă Elena,",
+    "Nepotul tău, Matei",
+    "Aici a nins mult."
+   ],
+   "Încheierea e înainte de semnătură.",
+   "🛷"
+  ],
+  [
+   "Pagina de jurnal: „4 septembrie 2026. Azi a fost prima zi de școală. Am o bancă lângă geam. Am fost cam emoționat.” Ce NU găsim pe această pagină?",
+   "semnătura",
+   [
+    "data",
+    "ce a trăit copilul",
+    "ce a simțit copilul"
+   ],
+   "Jurnalul nu are semnătură.",
+   "🏫"
+  ],
+  [
+   "Pagina de jurnal: „1 iunie 2026. Azi e Ziua Copilului. Am primit un zmeu. L-am înălțat cu tata pe deal.” Ce NU găsim pe această pagină?",
+   "semnătura",
+   [
+    "data",
+    "ce a trăit copilul",
+    "ce a simțit copilul"
+   ],
+   "Jurnalul nu are semnătură.",
+   "🪁"
+  ],
+  [
+   "Pagina de jurnal: „9 martie 2026. Pisica mea s-a îmbolnăvit. Am dus-o la doctor. Sunt trist.” Ce NU găsim pe această pagină?",
+   "semnătura",
+   [
+    "data",
+    "ce a trăit copilul",
+    "ce a simțit copilul"
+   ],
+   "Jurnalul nu are semnătură.",
+   "🐈"
+  ],
+  [
+   "Pagina de jurnal: „20 august 2026. Am fost la mare. Am construit un castel de nisip. A fost minunat!” Ce NU găsim pe această pagină?",
+   "semnătura",
+   [
+    "data",
+    "ce a trăit copilul",
+    "ce a simțit copilul"
+   ],
+   "Jurnalul nu are semnătură.",
+   "🏖️"
+  ],
+  [
+   "Ana vrea să scrie despre ziua ei și să nu afle nimeni. Ce alege?",
+   "jurnalul",
+   [
+    "o scrisoare",
+    "o invitație",
+    "un afiș"
+   ],
+   "Jurnalul e secret."
+  ],
+  [
+   "Dan vrea ca bunica din alt oraș să afle cum a fost la serbare. Ce alege?",
+   "o scrisoare",
+   [
+    "jurnalul lui",
+    "un bilet pe frigider",
+    "o invitație"
+   ],
+   "Bunica e departe: scrisoare."
+  ],
+  [
+   "Ce are scrisoarea și NU are jurnalul?",
+   "semnătura",
+   [
+    "data",
+    "propoziții",
+    "ce am simțit"
+   ],
+   "Jurnalul nu are semnătură."
+  ],
+  [
+   "Ce au și scrisoarea, și jurnalul, pe lângă dată?",
+   "povestim ce am trăit",
+   [
+    "semnătura",
+    "formula de adresare",
+    "încheierea"
+   ],
+   "Amândouă povestesc."
+  ],
+  [
+   "Ce greșeală e în scrisoarea care începe cu „Te îmbrățișez!”?",
+   "încheierea e la început",
+   [
+    "data e la început",
+    "nu are nicio greșeală, e bine",
+    "adresarea e la început"
+   ],
+   "Încheierea stă la sfârșit."
+  ],
+  [
+   "Matei scrie: „Dragă Moș Crăciun, vreau tot magazinul!” Ce poate face mai frumos?",
+   "să ceară politicos un dar",
+   [
+    "să nu mai scrie data",
+    "să scrie mai urât și mai repede",
+    "să nu semneze"
+   ],
+   "Cerem frumos, cu te rog.",
+   "🎅"
+  ],
+  [
+   "Victor își scrie jurnalul, apoi îl citește sora lui fără să-l întrebe. E bine?",
+   "nu",
+   [
+    "da, mereu",
+    "da, dacă e duminică",
+    "da, dacă e scurt"
+   ],
+   "Jurnalul îl citește altcineva doar dacă vrei tu."
+  ],
+  [
+   "Ce semn punem după „Nepotul tău” în semnătura „Nepotul tău, Victor”?",
+   "virgulă",
+   [
+    "punct",
+    "semnul întrebării",
+    "nimic"
+   ],
+   "Nepotul tău, Victor."
+  ],
+  [
+   "În ce colț al foii scriem data pe scrisoare?",
+   "sus, în dreapta",
+   [
+    "jos, în stânga",
+    "jos, în dreapta",
+    "sus, în stânga"
+   ],
+   "Data e sus, în dreapta."
+  ],
+  [
+   "În ce colț al foii scriem semnătura scrisorii?",
+   "jos, în dreapta",
+   [
+    "sus, în dreapta",
+    "sus, în stânga",
+    "jos, în stânga"
+   ],
+   "Semnătura e jos, în dreapta."
+  ],
+  [
+   "Sora ta e în tabără, departe. Ce îi trimiți ca să-i povestești despre pisică?",
+   "o scrisoare",
+   [
+    "jurnalul tău",
+    "o invitație",
+    "o felicitare de Paște"
+   ],
+   "Cuiva departe îi scriem o scrisoare."
+  ],
+  [
+   "Ce propoziție poate fi în ambele: și în scrisoare, și în jurnal?",
+   "Azi am fost la teatru.",
+   [
+    "Dragă bunico,",
+    "Nepotul tău, Victor",
+    "Te îmbrățișez!"
+   ],
+   "Povestirea poate fi în ambele."
+  ]
+ ]
+}

@@ -1,0 +1,1710 @@
+{
+ "id": "2-dezvoltare-la-ce-folosesc-meseriile",
+ "titlu": "La ce folosesc meseriile?",
+ "clasa": 2,
+ "materie": "dezvoltare",
+ "usor": [
+  [
+   "Cine coace pâinea?",
+   "brutarul",
+   [
+    "morarul",
+    "fermierul",
+    "poștașul"
+   ],
+   "Brutarul frământă aluatul și coace pâinea.",
+   "🍞"
+  ],
+  [
+   "Cine cultivă grâul?",
+   "fermierul",
+   [
+    "brutarul",
+    "vânzătorul",
+    "croitorul"
+   ],
+   "Fermierul cultivă grâul pe câmp.",
+   "🌾"
+  ],
+  [
+   "Cine macină grâul și face făină?",
+   "morarul",
+   [
+    "brutarul",
+    "șoferul",
+    "zidarul"
+   ],
+   "Morarul macină grâul la moară.",
+   "🌾"
+  ],
+  [
+   "Cine ne îngrijește când suntem bolnavi?",
+   "medicul",
+   [
+    "zidarul",
+    "poștașul",
+    "tâmplarul"
+   ],
+   "Medicul ne tratează.",
+   "🩺"
+  ],
+  [
+   "Cine repară o mașină stricată?",
+   "mecanicul",
+   [
+    "bucătarul",
+    "frizerul",
+    "bibliotecarul"
+   ],
+   "Mecanicul repară mașini.",
+   "🔧"
+  ],
+  [
+   "Cine are grijă de siguranța noastră?",
+   "polițistul",
+   [
+    "cofetarul",
+    "grădinarul",
+    "pictorul"
+   ],
+   "Polițistul ne păzește.",
+   "👮"
+  ],
+  [
+   "Cine stinge incendiile?",
+   "pompierul",
+   [
+    "instalatorul",
+    "croitorul",
+    "brutarul"
+   ],
+   "Pompierul ne salvează de foc.",
+   "🚒"
+  ],
+  [
+   "Cine ne învață la școală?",
+   "învățătoarea",
+   [
+    "farmacista",
+    "vânzătoarea",
+    "bucătăreasa școlii"
+   ],
+   "Învățătoarea ne învață carte.",
+   "👩‍🏫"
+  ],
+  [
+   "Cine construiește case?",
+   "constructorul",
+   [
+    "bucătarul",
+    "vânzătorul",
+    "frizerul"
+   ],
+   "Constructorii ridică case.",
+   "🏗️"
+  ],
+  [
+   "Cine duce pâinea la magazin?",
+   "șoferul",
+   [
+    "morarul",
+    "fermierul",
+    "medicul"
+   ],
+   "Șoferul transportă pâinea.",
+   "🚚"
+  ],
+  [
+   "Cine ne vinde pâinea la magazin?",
+   "vânzătorul",
+   [
+    "morarul",
+    "fermierul",
+    "brutarul din cartier"
+   ],
+   "Vânzătorul ne-o vinde.",
+   "🏪"
+  ],
+  [
+   "Cine strânge gunoiul de pe străzi?",
+   "lucrătorul de la salubritate",
+   [
+    "poștașul din cartier",
+    "vânzătorul de flori",
+    "bibliotecarul"
+   ],
+   "Salubritatea ține orașul curat.",
+   "🗑️"
+  ],
+  [
+   "Ce s-ar întâmpla fără salubritate?",
+   "gunoi peste tot",
+   [
+    "nimic deosebit",
+    "un oraș mai curat",
+    "mai multe flori"
+   ],
+   "Gunoiul s-ar aduna și ar mirosi urât.",
+   "🗑️"
+  ],
+  [
+   "Care meserie merită respect?",
+   "toate meseriile",
+   [
+    "doar cele de birou",
+    "doar cele bine plătite",
+    "niciuna"
+   ],
+   "Orice muncă cinstită merită respect.",
+   "👏"
+  ],
+  [
+   "Cine poate fi pilot de avion?",
+   "oricine învață",
+   [
+    "doar băieții",
+    "doar fetele",
+    "doar cei înalți"
+   ],
+   "Orice meserie o pot face și femeile, și bărbații.",
+   "✈️"
+  ],
+  [
+   "Cine aduce scrisorile?",
+   "poștașul",
+   [
+    "pompierul",
+    "zidarul",
+    "pădurarul"
+   ],
+   "Poștașul ne aduce scrisori și colete.",
+   "📬"
+  ],
+  [
+   "Cine face haine?",
+   "croitorul",
+   [
+    "brutarul",
+    "mecanicul",
+    "fierarul"
+   ],
+   "Croitorul coase haine.",
+   "🧵"
+  ],
+  [
+   "Cine face mobilă din lemn?",
+   "tâmplarul",
+   [
+    "zidarul",
+    "croitorul",
+    "frizerul"
+   ],
+   "Tâmplarul lucrează lemnul.",
+   "🪚"
+  ],
+  [
+   "Cine tunde părul?",
+   "frizerul",
+   [
+    "farmacistul",
+    "brutarul",
+    "morarul"
+   ],
+   "La frizer ne tundem.",
+   "💇"
+  ],
+  [
+   "Cine pregătește mâncarea la restaurant?",
+   "bucătarul",
+   [
+    "ospătarul de la ușă",
+    "casierul",
+    "paznicul"
+   ],
+   "Bucătarul gătește.",
+   "👨‍🍳"
+  ],
+  [
+   "Cine are grijă de animalele bolnave?",
+   "medicul veterinar",
+   [
+    "medicul dentist",
+    "farmacistul",
+    "mecanicul auto"
+   ],
+   "Veterinarul tratează animalele.",
+   "🐶"
+  ],
+  [
+   "Cine ne îngrijește dinții?",
+   "medicul dentist",
+   [
+    "medicul veterinar",
+    "frizerul",
+    "bucătarul"
+   ],
+   "Dentistul ne îngrijește dinții.",
+   "🦷"
+  ],
+  [
+   "Cine face prăjituri?",
+   "cofetarul",
+   [
+    "morarul",
+    "zidarul",
+    "poștașul"
+   ],
+   "Cofetarul face prăjituri și torturi.",
+   "🎂"
+  ],
+  [
+   "Cine conduce autobuzul?",
+   "șoferul",
+   [
+    "pilotul",
+    "marinarul",
+    "mecanicul"
+   ],
+   "Șoferul conduce autobuzul.",
+   "🚌"
+  ],
+  [
+   "Cine are grijă de pădure?",
+   "pădurarul",
+   [
+    "brutarul",
+    "croitorul",
+    "farmacistul"
+   ],
+   "Pădurarul păzește pădurea.",
+   "🌲"
+  ],
+  [
+   "Câte meserii au muncit pentru o felie de pâine?",
+   "cinci",
+   [
+    "una",
+    "două",
+    "zece"
+   ],
+   "Fermier, morar, brutar, șofer, vânzător.",
+   "🍞"
+  ],
+  [
+   "Ce face fermierul?",
+   "cultivă grâul",
+   [
+    "coace pâinea",
+    "vinde pâinea",
+    "macină grâul"
+   ],
+   "Fermierul cultivă grâul.",
+   "🚜"
+  ],
+  [
+   "Ce face morarul?",
+   "macină grâul",
+   [
+    "coace pâinea",
+    "cultivă grâul",
+    "duce pâinea"
+   ],
+   "Morarul face făină din grâu.",
+   "⚙️"
+  ],
+  [
+   "Ce face brutarul?",
+   "coace pâinea",
+   [
+    "macină grâul",
+    "cultivă grâul",
+    "vinde pâinea"
+   ],
+   "Brutarul coace pâinea.",
+   "🥖"
+  ],
+  [
+   "Ce face polițistul?",
+   "ne păzește",
+   [
+    "ne tunde",
+    "ne vinde pâine",
+    "ne învață"
+   ],
+   "Polițistul are grijă de siguranța noastră.",
+   "👮"
+  ],
+  [
+   "Ce face medicul?",
+   "ne tratează",
+   [
+    "ne construiește casa",
+    "ne aduce scrisori",
+    "ne coace pâine"
+   ],
+   "Medicul ne vindecă.",
+   "🩺"
+  ],
+  [
+   "Ce face mecanicul?",
+   "repară mașini",
+   [
+    "coace pâine",
+    "coase haine",
+    "vinde flori"
+   ],
+   "Mecanicul repară mașini stricate.",
+   "🔧"
+  ],
+  [
+   "Cu ce lucrează zidarul?",
+   "cu cărămizi",
+   [
+    "cu foarfece",
+    "cu aluat",
+    "cu ac și ață"
+   ],
+   "Zidarul ridică ziduri din cărămizi.",
+   "🧱"
+  ],
+  [
+   "Cu ce lucrează medicul?",
+   "cu stetoscopul",
+   [
+    "cu ciocanul",
+    "cu fierăstrăul",
+    "cu mistria"
+   ],
+   "Medicul ascultă inima cu stetoscopul.",
+   "🩺"
+  ],
+  [
+   "Cu ce lucrează croitorul?",
+   "cu ac și ață",
+   [
+    "cu cheia franceză",
+    "cu stetoscopul",
+    "cu lopata"
+   ],
+   "Croitorul coase.",
+   "🪡"
+  ],
+  [
+   "Unde lucrează brutarul?",
+   "la brutărie",
+   [
+    "la spital",
+    "la poștă",
+    "la școală"
+   ],
+   "Brutarul coace pâinea la brutărie.",
+   "🏠"
+  ],
+  [
+   "Unde lucrează medicul?",
+   "la spital",
+   [
+    "la moară",
+    "la brutărie",
+    "la fermă"
+   ],
+   "Medicul lucrează la spital sau la cabinet.",
+   "🏥"
+  ],
+  [
+   "Unde lucrează morarul?",
+   "la moară",
+   [
+    "la spital",
+    "la școală",
+    "la poștă"
+   ],
+   "Morarul macină la moară.",
+   "⚙️"
+  ],
+  [
+   "Orice meserie o pot face și femeile, și bărbații.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Contează să înveți meseria.",
+   "✅"
+  ],
+  [
+   "Doar meseriile de birou sunt importante.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Toate meseriile cinstite sunt importante.",
+   "❌"
+  ],
+  [
+   "Fără fermier n-am avea grâu pentru pâine.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Pâinea începe pe câmp.",
+   "✅"
+  ],
+  [
+   "Cine are nevoie de meserii?",
+   "toată comunitatea",
+   [
+    "doar cei bogați",
+    "doar copiii",
+    "doar bunicii"
+   ],
+   "Meseriile ne ajută pe toți.",
+   "🏘️"
+  ],
+  [
+   "Cum poți ajuta comunitatea de acum?",
+   "udând florile clasei",
+   [
+    "stricând banca",
+    "aruncând gunoaie",
+    "făcând gălăgie"
+   ],
+   "Și copiii pot ajuta.",
+   "🌷"
+  ],
+  [
+   "Cum o poți ajuta pe o vecină în vârstă?",
+   "îi duc cumpărăturile",
+   [
+    "îi fac gălăgie",
+    "îi rup florile",
+    "o ignor"
+   ],
+   "Ajutorul face comunitatea mai bună.",
+   "🛍️"
+  ],
+  [
+   "Cine ne ajută când avem nevoie de medicamente?",
+   "farmacistul",
+   [
+    "tâmplarul",
+    "brutarul",
+    "pădurarul"
+   ],
+   "La farmacie găsim medicamente.",
+   "💊"
+  ],
+  [
+   "Cine curăță și repară țevile de apă?",
+   "instalatorul",
+   [
+    "frizerul",
+    "cofetarul",
+    "poștașul"
+   ],
+   "Instalatorul repară țevile.",
+   "🚰"
+  ],
+  [
+   "Cine ne aduce lumina în case, reparând firele?",
+   "electricianul",
+   [
+    "brutarul",
+    "grădinarul",
+    "frizerul"
+   ],
+   "Electricianul lucrează cu curentul.",
+   "💡"
+  ],
+  [
+   "Cine îngrijește florile din parc?",
+   "grădinarul",
+   [
+    "polițistul",
+    "frizerul",
+    "șoferul"
+   ],
+   "Grădinarul are grijă de plante.",
+   "🌻"
+  ],
+  [
+   "Cine ne împrumută cărți?",
+   "bibliotecara",
+   [
+    "farmacista",
+    "vânzătoarea de pește",
+    "casiera"
+   ],
+   "La bibliotecă împrumutăm cărți.",
+   "📚"
+  ],
+  [
+   "Cine pilotează avionul?",
+   "pilotul",
+   [
+    "marinarul",
+    "șoferul",
+    "mecanicul"
+   ],
+   "Pilotul conduce avionul.",
+   "✈️"
+  ],
+  [
+   "Pentru o felie de pâine muncesc mai mulți oameni.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Cinci meserii pentru o felie!",
+   "✅"
+  ]
+ ],
+ "normal": [
+  [
+   "Ordonează drumul pâinii:",
+   "fermier, morar, brutar, șofer, vânzător",
+   [
+    "brutar, fermier, morar, vânzător, șofer",
+    "morar, fermier, șofer, brutar, vânzător",
+    "vânzător, șofer, brutar, morar, fermier"
+   ],
+   "Pâinea pleacă de pe câmp și ajunge la magazin.",
+   "🍞"
+  ],
+  [
+   "Ce produs realizează morarul?",
+   "făina",
+   [
+    "pâinea",
+    "grâul",
+    "aluatul"
+   ],
+   "Din grâu, morarul face făină.",
+   "🌾"
+  ],
+  [
+   "Ce produs realizează brutarul?",
+   "pâinea",
+   [
+    "făina",
+    "grâul",
+    "laptele"
+   ],
+   "Brutarul coace pâinea din aluat.",
+   "🥖"
+  ],
+  [
+   "Din ce face brutarul aluatul?",
+   "din făină",
+   [
+    "din lemn",
+    "din nisip",
+    "din lapte praf"
+   ],
+   "Aluatul se face din făină și apă.",
+   "🥣"
+  ],
+  [
+   "Ce se întâmplă dacă lipsește morarul?",
+   "nu avem făină pentru pâine",
+   [
+    "grâul crește mai repede",
+    "pâinea ajunge mai repede la magazin",
+    "nu se schimbă nimic"
+   ],
+   "Fiecare meserie e o verigă.",
+   "⛓️"
+  ],
+  [
+   "O comunitate seamănă cu...",
+   "o echipă mare",
+   [
+    "o cursă de unul singur",
+    "o cutie goală",
+    "un joc fără reguli"
+   ],
+   "Ne ajutăm unii pe alții.",
+   "🏘️"
+  ],
+  [
+   "Ce beneficiu aduce medicul comunității?",
+   "sănătatea oamenilor",
+   [
+    "case noi pe stradă",
+    "pâine proaspătă, caldă",
+    "haine noi"
+   ],
+   "Medicul ne ajută să fim sănătoși.",
+   "❤️"
+  ],
+  [
+   "Ce beneficiu aduce constructorul comunității?",
+   "case și drumuri",
+   [
+    "sănătate și medicamente",
+    "pâine și lapte",
+    "cărți și caiete"
+   ],
+   "Constructorii ridică case și fac drumuri.",
+   "🏗️"
+  ],
+  [
+   "Fără ce meserie n-am avea case noi?",
+   "constructorul",
+   [
+    "bucătarul",
+    "vânzătorul",
+    "frizerul"
+   ],
+   "Constructorii ridică case.",
+   "🏠"
+  ],
+  [
+   "Ce beneficiu aduce învățătoarea?",
+   "ne învață carte",
+   [
+    "ne repară mașina",
+    "ne coace pâine",
+    "ne tunde"
+   ],
+   "Învățătoarea ne pregătește pentru viață.",
+   "📚"
+  ],
+  [
+   "Ce beneficiu aduce pompierul?",
+   "ne apără de incendii",
+   [
+    "ne aduce scrisori",
+    "ne face haine",
+    "ne vinde pâine"
+   ],
+   "Pompierul ne salvează.",
+   "🔥"
+  ],
+  [
+   "Doamna Elena e inginer constructor. Ce face ea?",
+   "proiectează și construiește clădiri",
+   [
+    "tratează animalele bolnave",
+    "coace pâine și cozonaci",
+    "repară țevile de apă"
+   ],
+   "Inginerul constructor se ocupă de clădiri.",
+   "🏢"
+  ],
+  [
+   "Domnul Mihai e asistent medical. Unde lucrează?",
+   "la spital",
+   [
+    "la moară",
+    "pe șantier",
+    "la brutărie"
+   ],
+   "Asistentul medical îngrijește bolnavii.",
+   "🏥"
+  ],
+  [
+   "Ce meserie i s-ar potrivi unui copil căruia îi place să repare lucruri?",
+   "electrician sau mecanic",
+   [
+    "cântăreț sau actor",
+    "cofetar sau bucătar",
+    "poștaș sau curier"
+   ],
+   "Reparatul se potrivește acestor meserii.",
+   "🔧"
+  ],
+  [
+   "Ce meserie i s-ar potrivi unui copil căruia îi plac animalele?",
+   "medic veterinar",
+   [
+    "tâmplar",
+    "zidar",
+    "casier"
+   ],
+   "Veterinarul îngrijește animale.",
+   "🐾"
+  ],
+  [
+   "Ce meserie i s-ar potrivi unui copil căruia îi place să deseneze?",
+   "pictor",
+   [
+    "mecanic auto",
+    "pompier",
+    "brutar"
+   ],
+   "Pictorul creează tablouri.",
+   "🎨"
+  ],
+  [
+   "Ce meserie i s-ar potrivi unui copil căruia îi place să gătească?",
+   "bucătar",
+   [
+    "pădurar",
+    "pilot",
+    "poștaș"
+   ],
+   "Bucătarul pregătește mâncarea.",
+   "🍳"
+  ],
+  [
+   "Ce s-ar întâmpla dacă n-ar mai lucra nimeni la salubritate o săptămână?",
+   "orașul s-ar umple de gunoi",
+   [
+    "orașul ar fi mai curat",
+    "nu s-ar observa nimic",
+    "ar fi mai multe flori pe stradă"
+   ],
+   "Gunoiul ar mirosi și ne-am putea îmbolnăvi.",
+   "🗑️"
+  ],
+  [
+   "Unde se poate munci cinstit?",
+   "la birou, pe câmp, pe șantier",
+   [
+    "doar la birou",
+    "doar pe șantier",
+    "doar pe câmp"
+   ],
+   "Orice loc de muncă cinstită contează.",
+   "🏢"
+  ],
+  [
+   "Ce înseamnă „Parada meseriilor”?",
+   "copiii se prezintă ca meseriași",
+   [
+    "un concurs de alergare",
+    "o petrecere cu tort",
+    "o excursie la munte"
+   ],
+   "Fiecare arată ce meserie îi place.",
+   "🎭"
+  ],
+  [
+   "Ce ai purta la Parada meseriilor ca bucătar?",
+   "bonetă albă și șorț",
+   [
+    "cască și vestă de pompier",
+    "halat de medic",
+    "uniformă de pilot"
+   ],
+   "Boneta și șorțul sunt ale bucătarului.",
+   "👨‍🍳"
+  ],
+  [
+   "Ce ai purta la Parada meseriilor ca pompier?",
+   "cască și costum de protecție",
+   [
+    "bonetă și șorț",
+    "halat alb",
+    "uniformă de poștaș"
+   ],
+   "Pompierul se protejează de foc.",
+   "👩‍🚒"
+  ],
+  [
+   "Ce obiect ar ține în mână un medic la paradă?",
+   "un stetoscop",
+   [
+    "o mistrie",
+    "un ciocan",
+    "un făraș"
+   ],
+   "Stetoscopul e unealta medicului.",
+   "🩺"
+  ],
+  [
+   "Ce obiect ar ține un zidar la paradă?",
+   "o mistrie",
+   [
+    "un stetoscop",
+    "un sul de aluat",
+    "o baghetă de dirijor"
+   ],
+   "Cu mistria se pune mortarul.",
+   "🧱"
+  ],
+  [
+   "Ce scrii pe un pliant despre meseriile din zona ta?",
+   "meseriile oamenilor din jur",
+   [
+    "numele jucăriilor tale",
+    "desenele animate preferate de colegi",
+    "mâncărurile preferate"
+   ],
+   "Pliantul prezintă meseriile din zonă.",
+   "📄"
+  ],
+  [
+   "Într-un sat, ce meserie întâlnești des?",
+   "fermierul",
+   [
+    "pilotul de avion",
+    "marinarul",
+    "astronautul"
+   ],
+   "La sat, mulți oameni lucrează pământul.",
+   "🚜"
+  ],
+  [
+   "La mare, ce meserie întâlnești des?",
+   "pescarul",
+   [
+    "minerul",
+    "pădurarul de munte",
+    "ciobanul"
+   ],
+   "Pescarii prind pește.",
+   "🎣"
+  ],
+  [
+   "La munte, ce meserie întâlnești des?",
+   "ciobanul",
+   [
+    "marinarul",
+    "pescarul de mare",
+    "pilotul"
+   ],
+   "Ciobanii păzesc oile la munte.",
+   "🐑"
+  ],
+  [
+   "Cine are grijă de oi?",
+   "ciobanul",
+   [
+    "morarul",
+    "frizerul",
+    "poștașul"
+   ],
+   "Ciobanul păzește turma.",
+   "🐑"
+  ],
+  [
+   "Ce produs ne dă apicultorul?",
+   "mierea",
+   [
+    "laptele",
+    "lâna",
+    "ouăle"
+   ],
+   "Apicultorul îngrijește albinele.",
+   "🍯"
+  ],
+  [
+   "Ce produs ne dă ciobanul?",
+   "brânza și lâna",
+   [
+    "pâinea și făina",
+    "cărțile",
+    "mobila"
+   ],
+   "Ciobanul are grijă de oi.",
+   "🧀"
+  ],
+  [
+   "Ce produs face tâmplarul?",
+   "o masă de lemn",
+   [
+    "o pâine",
+    "o rochie",
+    "un tort"
+   ],
+   "Tâmplarul face mobilă.",
+   "🪑"
+  ],
+  [
+   "Ce produs face croitorul?",
+   "o haină",
+   [
+    "o masă",
+    "o pâine",
+    "o casă"
+   ],
+   "Croitorul coase haine.",
+   "👗"
+  ],
+  [
+   "De ce avem nevoie unii de alții?",
+   "nimeni nu poate face singur totul",
+   [
+    "fiecare poate face singur totul, fără ajutor",
+    "nu avem nevoie",
+    "doar copiii au nevoie de ajutor"
+   ],
+   "Fiecare meserie ne ajută.",
+   "🤝"
+  ],
+  [
+   "Cine tratează mieii și vițeii bolnavi?",
+   "medicul veterinar",
+   [
+    "medicul dentist",
+    "farmacistul",
+    "mecanicul de la service"
+   ],
+   "Veterinarul îngrijește animalele.",
+   "🐮"
+  ],
+  [
+   "Cine conduce trenul?",
+   "mecanicul de locomotivă",
+   [
+    "pilotul de avion",
+    "căpitanul vasului",
+    "șoferul de taxi"
+   ],
+   "Trenul e condus de mecanic.",
+   "🚂"
+  ],
+  [
+   "Cine are grijă de ordine pe stradă și în trafic?",
+   "polițistul",
+   [
+    "brutarul",
+    "croitorul",
+    "pictorul de tablouri"
+   ],
+   "Polițistul dirijează și circulația.",
+   "🚦"
+  ],
+  [
+   "Toate meseriile ajută comunitatea.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Fiecare meserie e utilă.",
+   "✅"
+  ],
+  [
+   "O meserie e importantă doar dacă se lucrează la birou.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Și pe câmp, pe șantier sau pe stradă se muncește important.",
+   "❌"
+  ],
+  [
+   "Ce beneficiu are omul care muncește?",
+   "câștigă bani și se simte util",
+   [
+    "nu câștigă nimic",
+    "se simte inutil",
+    "pierde prieteni"
+   ],
+   "Munca ne aduce bani și mulțumire.",
+   "💼"
+  ],
+  [
+   "Ce ne dă munca fermierului?",
+   "hrană",
+   [
+    "haine",
+    "case",
+    "medicamente"
+   ],
+   "Fermierul produce hrană.",
+   "🥕"
+  ],
+  [
+   "Ce ne dă munca medicului?",
+   "sănătate",
+   [
+    "hrană",
+    "case",
+    "haine"
+   ],
+   "Medicul ne ajută să fim sănătoși.",
+   "❤️"
+  ],
+  [
+   "Ce ne dă munca polițistului?",
+   "siguranță",
+   [
+    "hrană",
+    "haine",
+    "distracție"
+   ],
+   "Polițistul ne păzește.",
+   "🛡️"
+  ],
+  [
+   "Ce ne dă munca constructorului?",
+   "case",
+   [
+    "hrană",
+    "sănătate",
+    "scrisori"
+   ],
+   "Constructorul ridică case.",
+   "🏠"
+  ],
+  [
+   "De ce trebuie să respectăm omul care strânge gunoiul?",
+   "munca lui ne ține orașul curat",
+   [
+    "munca lui nu e importantă",
+    "e o meserie de râs",
+    "nu face nimic"
+   ],
+   "Orice muncă cinstită merită respect.",
+   "🧹"
+  ],
+  [
+   "Cum ajuți comunitatea școlii?",
+   "păstrez curată clasa",
+   [
+    "arunc hârtii pe jos",
+    "rup cărțile bibliotecii",
+    "scriu pe bănci"
+   ],
+   "Și copiii ajută comunitatea.",
+   "🏫"
+  ],
+  [
+   "Cine îți repară bicicleta?",
+   "un mecanic de biciclete",
+   [
+    "un frizer",
+    "un brutar",
+    "un bibliotecar"
+   ],
+   "Mecanicul repară vehicule.",
+   "🚲"
+  ],
+  [
+   "Cine ne aduce coletele acasă?",
+   "curierul",
+   [
+    "pădurarul",
+    "morarul",
+    "zidarul"
+   ],
+   "Curierul livrează pachete.",
+   "📦"
+  ],
+  [
+   "Cine cântă pe scenă?",
+   "cântărețul",
+   [
+    "zidarul",
+    "mecanicul auto",
+    "morarul"
+   ],
+   "Cântărețul ne aduce bucurie.",
+   "🎤"
+  ],
+  [
+   "Cine lucrează la fermă cu tractorul?",
+   "fermierul",
+   [
+    "frizerul de la colț",
+    "pilotul",
+    "bibliotecarul"
+   ],
+   "Fermierul ară pământul cu tractorul.",
+   "🚜"
+  ],
+  [
+   "Cine îngrijește copiii la grădiniță?",
+   "educatoarea",
+   [
+    "farmacista din colț",
+    "vânzătoarea",
+    "casiera de la bancă"
+   ],
+   "Educatoarea are grijă de cei mici.",
+   "🧸"
+  ],
+  [
+   "Cine face pantofi?",
+   "cizmarul",
+   [
+    "brutarul de cartier",
+    "morarul",
+    "frizerul"
+   ],
+   "Cizmarul face și repară încălțăminte.",
+   "👞"
+  ],
+  [
+   "Cine coase un nasture căzut de la haină?",
+   "croitorul",
+   [
+    "electricianul",
+    "mecanicul auto",
+    "pădurarul"
+   ],
+   "Croitorul lucrează cu acul și ața.",
+   "🧵"
+  ],
+  [
+   "Cine lucrează cu foarfeca și pieptenele?",
+   "frizerul",
+   [
+    "zidarul de pe șantier",
+    "morarul",
+    "ciobanul"
+   ],
+   "Frizerul tunde părul.",
+   "✂️"
+  ]
+ ],
+ "greu": [
+  [
+   "Dacă fermierul nu ar semăna grâu, ce s-ar întâmpla cu pâinea?",
+   "nu am mai avea pâine",
+   [
+    "am avea mai multă pâine",
+    "brutarul ar face pâine din nisip",
+    "nu s-ar schimba nimic"
+   ],
+   "Pâinea începe cu grâul.",
+   "🌾"
+  ],
+  [
+   "Care meserie lipsește? „Fermier, ___, brutar, șofer, vânzător.”",
+   "morar",
+   [
+    "croitor",
+    "frizer",
+    "medic"
+   ],
+   "Morarul face făina.",
+   "⚙️"
+  ],
+  [
+   "Care meserie lipsește? „Fermier, morar, brutar, ___, vânzător.”",
+   "șofer",
+   [
+    "pădurar",
+    "dentist",
+    "cofetar"
+   ],
+   "Șoferul duce pâinea la magazin.",
+   "🚚"
+  ],
+  [
+   "Care meserie NU are legătură cu drumul pâinii?",
+   "frizerul",
+   [
+    "fermierul",
+    "morarul",
+    "brutarul"
+   ],
+   "Frizerul tunde, nu face pâine.",
+   "✂️"
+  ],
+  [
+   "Care meserie NU are legătură cu sănătatea?",
+   "tâmplarul",
+   [
+    "medicul",
+    "asistenta medicală",
+    "farmacistul"
+   ],
+   "Tâmplarul lucrează lemnul.",
+   "🪚"
+  ],
+  [
+   "Care meserie NU are legătură cu construcțiile?",
+   "cofetarul",
+   [
+    "zidarul",
+    "inginerul constructor",
+    "electricianul"
+   ],
+   "Cofetarul face prăjituri.",
+   "🍰"
+  ],
+  [
+   "Care propoziție e adevărată?",
+   "și femeile, și bărbații pot fi medici",
+   [
+    "doar bărbații pot fi medici",
+    "doar femeile pot fi medici",
+    "nimeni nu poate fi medic"
+   ],
+   "Orice meserie o poate face oricine învață.",
+   "⚖️"
+  ],
+  [
+   "Cine poate fi inginer constructor?",
+   "și femeile, și bărbații",
+   [
+    "doar bărbații",
+    "doar femeile",
+    "doar cei foarte puternici"
+   ],
+   "Doamna Elena e inginer constructor.",
+   "👷‍♀️"
+  ],
+  [
+   "Cine poate fi asistent medical?",
+   "și bărbații, și femeile",
+   [
+    "doar femeile",
+    "doar bărbații",
+    "doar cei care au bunici medici"
+   ],
+   "Domnul Mihai e asistent medical.",
+   "🧑‍⚕️"
+  ],
+  [
+   "Care e cea mai potrivită pereche meserie – unealtă?",
+   "zidar – mistrie",
+   [
+    "frizer – stetoscop",
+    "medic – foarfecă de grădină",
+    "croitor – ciocan de zidărie"
+   ],
+   "Zidarul folosește mistria.",
+   "🔗"
+  ],
+  [
+   "Care e cea mai potrivită pereche meserie – loc de muncă?",
+   "morar – moară",
+   [
+    "brutar – spital",
+    "medic – moară",
+    "zidar – farmacie"
+   ],
+   "Morarul lucrează la moară.",
+   "🔗"
+  ],
+  [
+   "Care e cea mai potrivită pereche meserie – produs?",
+   "cofetar – tort",
+   [
+    "tâmplar – pâine",
+    "croitor – masă",
+    "brutar – haină"
+   ],
+   "Cofetarul face torturi.",
+   "🔗"
+  ],
+  [
+   "Mașina tatălui lui Radu s-a stricat. Cine îl ajută și cum?",
+   "mecanicul o repară",
+   [
+    "medicul o tratează",
+    "brutarul o coace",
+    "poștașul o duce"
+   ],
+   "Mecanicul repară mașina stricată.",
+   "🚗"
+  ],
+  [
+   "Bunica Ilinca are febră mare. Cine o ajută întâi?",
+   "medicul",
+   [
+    "mecanicul",
+    "pădurarul",
+    "croitorul"
+   ],
+   "Medicul ne tratează.",
+   "🤒"
+  ],
+  [
+   "În cartierul lui Andrei s-a spart o țeavă de apă. Cine vine să o repare?",
+   "instalatorul",
+   [
+    "electricianul",
+    "grădinarul",
+    "brutarul"
+   ],
+   "Instalatorul repară țevile.",
+   "🚰"
+  ],
+  [
+   "În școală s-a stins lumina dintr-o clasă din cauza unui fir rupt. Cine o repară?",
+   "electricianul",
+   [
+    "instalatorul",
+    "zidarul",
+    "bucătarul școlii"
+   ],
+   "Electricianul lucrează cu instalația electrică.",
+   "💡"
+  ],
+  [
+   "Cine lucrează noaptea ca să fim în siguranță?",
+   "polițiștii și pompierii de gardă",
+   [
+    "cofetarii și croitorii",
+    "frizerii și pictorii",
+    "bibliotecarii de la școală"
+   ],
+   "Unii meseriași lucrează și noaptea.",
+   "🌙"
+  ],
+  [
+   "Ce meserii lucrează împreună când se construiește o casă?",
+   "inginerul, zidarul, electricianul",
+   [
+    "brutarul, cofetarul, morarul",
+    "medicul, farmacistul, asistentul",
+    "poștașul, curierul, șoferul"
+   ],
+   "La o casă lucrează mai mulți meseriași.",
+   "🏗️"
+  ],
+  [
+   "Ce meserii lucrează împreună într-un spital?",
+   "medicul, asistenta, infirmiera",
+   [
+    "zidarul, tâmplarul, fierarul",
+    "morarul, brutarul, fermierul",
+    "pilotul, stewardesa, marinarul"
+   ],
+   "La spital lucrează o echipă.",
+   "🏥"
+  ],
+  [
+   "Pentru o haină nouă, cine a muncit înainte de croitor?",
+   "ciobanul care a dat lâna",
+   [
+    "brutarul care a copt pâinea",
+    "mecanicul care a reparat mașina",
+    "pădurarul din munți"
+   ],
+   "Lâna de la oi devine țesătură.",
+   "🐑"
+  ],
+  [
+   "Care e lanțul corect pentru o masă de lemn?",
+   "pădurar, tăietor, tâmplar, vânzător",
+   [
+    "tâmplar, pădurar, vânzător, tăietor",
+    "vânzător, tâmplar, tăietor, pădurar",
+    "tăietor, vânzător, pădurar, tâmplar"
+   ],
+   "Lemnul pleacă din pădure și ajunge la magazin.",
+   "🪑"
+  ],
+  [
+   "Care e lanțul corect pentru laptele de la magazin?",
+   "fermierul mulge vaca, șoferul îl duce, vânzătorul îl vinde",
+   [
+    "vânzătorul mulge vaca, fermierul îl duce",
+    "șoferul îl vinde, fermierul îl bea",
+    "brutarul îl coace, morarul îl macină"
+   ],
+   "Laptele vine de la fermă.",
+   "🥛"
+  ],
+  [
+   "De ce spunem că o comunitate e ca o echipă?",
+   "fiecare are rolul lui și ne ajutăm",
+   [
+    "toți fac același lucru",
+    "fiecare lucrează doar pentru el",
+    "câștigă cel mai puternic"
+   ],
+   "Meseriile se completează.",
+   "🤝"
+  ],
+  [
+   "Care e un beneficiu pentru sine al unei meserii?",
+   "bucuria lucrului bine făcut",
+   [
+    "supărarea de a munci",
+    "plictiseala de zi cu zi în birou",
+    "nimic"
+   ],
+   "Munca ne aduce mulțumire.",
+   "😊"
+  ],
+  [
+   "Care e un beneficiu pentru comunitate al meseriei de profesor?",
+   "oameni care știu carte",
+   [
+    "străzi mai curate",
+    "pâine mai bună și mai ieftină",
+    "haine noi"
+   ],
+   "Profesorii pregătesc oameni învățați.",
+   "🎓"
+  ],
+  [
+   "Ce meserie îți dorești dacă vrei să ajuți oamenii bolnavi și îți place știința?",
+   "medic",
+   [
+    "cofetar",
+    "pilot",
+    "tâmplar"
+   ],
+   "Medicul vindecă oamenii.",
+   "🩺"
+  ],
+  [
+   "Care întrebare potrivită pui unui meseriaș la „Parada meseriilor”?",
+   "Cum ajută meseria dumneavoastră oamenii?",
+   [
+    "Câți bani aveți în buzunar?",
+    "De ce nu sunteți mai înalt?",
+    "Câte jucării aveți acasă?"
+   ],
+   "Aflăm la ce folosește meseria.",
+   "🎤"
+  ],
+  [
+   "Ce ar trebui să conțină un pliant despre meseriile din satul tău?",
+   "meseria, ce face, cum ne ajută",
+   [
+    "doar poze cu jucării",
+    "numele colegilor",
+    "programul televizorului"
+   ],
+   "Pliantul prezintă utilitatea meseriilor.",
+   "📄"
+  ],
+  [
+   "Ce meserie din oraș te ajută dimineața să ajungi la școală cu autobuzul?",
+   "șoferul de autobuz",
+   [
+    "brutarul de la colț",
+    "pădurarul",
+    "ciobanul"
+   ],
+   "Șoferul ne transportă.",
+   "🚌"
+  ],
+  [
+   "Care meserie folosește cele mai multe hărți și busole pe mare?",
+   "marinarul",
+   [
+    "frizerul",
+    "morarul",
+    "cofetarul"
+   ],
+   "Marinarul navighează pe mare.",
+   "🧭"
+  ],
+  [
+   "Fără poștaș, ce n-ar mai ajunge la noi?",
+   "scrisorile și coletele",
+   [
+    "pâinea proaspătă",
+    "lumina electrică din casă",
+    "apa caldă"
+   ],
+   "Poștașul aduce corespondența.",
+   "📬"
+  ],
+  [
+   "Vasile spune: „Meseria de gunoier nu e importantă.” Ce îi răspunzi?",
+   "E importantă, ține orașul curat.",
+   [
+    "Ai dreptate, nu contează.",
+    "Doar la birou e muncă grea.",
+    "Gunoiul se strânge singur."
+   ],
+   "Orice muncă cinstită merită respect.",
+   "🧹"
+  ],
+  [
+   "Ioana spune: „Fetele nu pot fi pilot.” Ce îi răspunzi?",
+   "Oricine învață poate fi pilot.",
+   [
+    "Ai dreptate, doar băieții.",
+    "Doar fetele înalte pot.",
+    "Nimeni nu poate fi pilot."
+   ],
+   "Meseriile nu sunt doar pentru băieți sau fete.",
+   "✈️"
+  ],
+  [
+   "Ce meserie ajută cel mai mult la o inundație?",
+   "pompierul și salvatorul",
+   [
+    "cofetarul și frizerul",
+    "croitorul și pictorul",
+    "bibliotecarul școlii"
+   ],
+   "Salvatorii ne ajută la necazuri.",
+   "🌊"
+  ],
+  [
+   "Care faptă a unui copil ajută comunitatea?",
+   "strânge gunoiul din parc",
+   [
+    "rupe florile din parc",
+    "scrie pe pereți",
+    "lasă apa să curgă la fântână"
+   ],
+   "Și copiii au grijă de locul în care trăiesc.",
+   "🌳"
+  ],
+  [
+   "Ce meserie are nevoie de cele mai multe cunoștințe despre plante?",
+   "grădinarul",
+   [
+    "șoferul",
+    "poștașul",
+    "frizerul"
+   ],
+   "Grădinarul îngrijește plantele.",
+   "🌱"
+  ],
+  [
+   "Pe un șantier lucrează...",
+   "constructorii",
+   [
+    "brutarii",
+    "farmaciștii",
+    "bibliotecarii"
+   ],
+   "Șantierul e locul unde se construiește.",
+   "🚧"
+  ],
+  [
+   "Ce meserie ar avea omul care face planul unei case?",
+   "arhitectul",
+   [
+    "croitorul",
+    "pescarul",
+    "bucătarul"
+   ],
+   "Arhitectul desenează planul.",
+   "📐"
+  ],
+  [
+   "Cine are nevoie de munca morarului?",
+   "brutarul",
+   [
+    "pompierul",
+    "poștașul",
+    "pictorul"
+   ],
+   "Brutarul folosește făina morarului.",
+   "🔗"
+  ],
+  [
+   "Cine are nevoie de munca brutarului?",
+   "vânzătorul și cumpărătorii",
+   [
+    "morarul și fermierul",
+    "fermierul singur, pe câmp",
+    "nimeni"
+   ],
+   "Pâinea ajunge la noi prin magazin.",
+   "🔗"
+  ],
+  [
+   "Câte meserii sunt în lanțul pâinii, dacă scoatem șoferul?",
+   "patru",
+   [
+    "cinci",
+    "trei",
+    "șase"
+   ],
+   "5 − 1 = 4.",
+   "➖"
+  ],
+  [
+   "Andrei, Maria și Ion sunt fermier, medic și zidar. Andrei tratează oameni, Maria cultivă grâu. Ce e Ion?",
+   "zidar",
+   [
+    "medic",
+    "fermier",
+    "brutar"
+   ],
+   "Rămâne meseria de zidar.",
+   "🧩"
+  ],
+  [
+   "Elena, Dan și Sara sunt brutar, poștaș și croitor. Elena coace pâine, Dan aduce scrisori. Ce e Sara?",
+   "croitoreasă",
+   [
+    "brutăriță",
+    "poștăriță",
+    "medic"
+   ],
+   "Rămâne croitoria.",
+   "🧩"
+  ],
+  [
+   "Meseriile ajută doar pe cei care le fac.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Ele ajută întreaga comunitate.",
+   "❌"
+  ],
+  [
+   "Copiii pot ajuta comunitatea încă de acum.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "De exemplu, udând florile clasei.",
+   "✅"
+  ],
+  [
+   "Dacă lipsește o meserie din lanțul pâinii, pâinea nu mai ajunge pe masă.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Toate verigile sunt importante.",
+   "✅"
+  ],
+  [
+   "Care e motivul pentru care respectăm toate meseriile?",
+   "toate ajută comunitatea",
+   [
+    "unele sunt mai frumoase",
+    "unele se fac la birou",
+    "unele aduc mai mulți bani"
+   ],
+   "Fiecare meserie e utilă.",
+   "👏"
+  ],
+  [
+   "Care meserie se potrivește descrierii: „Lucrez cu animale, dar nu sunt medic”?",
+   "crescătorul de animale",
+   [
+    "dentistul",
+    "farmacistul",
+    "cofetarul de la cofetărie"
+   ],
+   "Crescătorul de animale le hrănește.",
+   "🐄"
+  ],
+  [
+   "Care meserie se potrivește: „Lucrez la moară, transform grâul”?",
+   "morarul",
+   [
+    "brutarul",
+    "fermierul",
+    "vânzătorul"
+   ],
+   "Morarul macină grâul.",
+   "⚙️"
+  ],
+  [
+   "Care meserie se potrivește: „Fac pâine noaptea, ca dimineața să fie caldă”?",
+   "brutarul",
+   [
+    "morarul",
+    "poștașul",
+    "fermierul"
+   ],
+   "Brutarii lucrează de multe ori noaptea.",
+   "🌙"
+  ],
+  [
+   "Care e meseria care ne ajută să avem cărți tipărite?",
+   "tipograful",
+   [
+    "zidarul",
+    "ciobanul",
+    "brutarul din sat"
+   ],
+   "Tipograful tipărește cărți.",
+   "📖"
+  ]
+ ]
+}

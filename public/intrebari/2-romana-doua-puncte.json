@@ -1,0 +1,1534 @@
+{
+ "id": "2-romana-doua-puncte",
+ "titlu": "Două puncte",
+ "clasa": 2,
+ "materie": "romana",
+ "usor": [
+  [
+   "Ce semn punem după spus? Mama a spus_ — Vino la masă!",
+   "două puncte",
+   [
+    "virgulă",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Urmează ce spune cineva, pe rândul nou, cu linia de dialog. Înainte punem două puncte."
+  ],
+  [
+   "Ce semn punem după întrebat? Ionuț a întrebat_ — Mergem în parc?",
+   "două puncte",
+   [
+    "virgulă",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Urmează ce spune cineva, pe rândul nou, cu linia de dialog. Înainte punem două puncte."
+  ],
+  [
+   "Ce semn punem după zis? Bunica a zis_ — Bine ați venit!",
+   "două puncte",
+   [
+    "virgulă",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Urmează ce spune cineva, pe rândul nou, cu linia de dialog. Înainte punem două puncte."
+  ],
+  [
+   "Ce semn punem după strigat? Tata a strigat_ — Ai grijă!",
+   "două puncte",
+   [
+    "virgulă",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Urmează ce spune cineva, pe rândul nou, cu linia de dialog. Înainte punem două puncte."
+  ],
+  [
+   "Ce semn punem după răspuns? Ana a răspuns_ — Da, vin imediat.",
+   "două puncte",
+   [
+    "virgulă",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Urmează ce spune cineva, pe rândul nou, cu linia de dialog. Înainte punem două puncte."
+  ],
+  [
+   "Ce semn punem după întrebat? Veverița l-a întrebat_ — Faci provizii pentru iarnă?",
+   "două puncte",
+   [
+    "virgulă",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Urmează ce spune cineva, pe rândul nou, cu linia de dialog. Înainte punem două puncte."
+  ],
+  [
+   "Ce semn punem după spus? Doamna învățătoare a spus_ — Deschideți caietele!",
+   "două puncte",
+   [
+    "virgulă",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Urmează ce spune cineva, pe rândul nou, cu linia de dialog. Înainte punem două puncte."
+  ],
+  [
+   "Ce semn punem după zis? Vulpea a zis_ — Ce frumos cânți!",
+   "două puncte",
+   [
+    "virgulă",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Urmează ce spune cineva, pe rândul nou, cu linia de dialog. Înainte punem două puncte."
+  ],
+  [
+   "Ce semn punem după șoptit? Iepurașul a șoptit_ — Mi-e frig.",
+   "două puncte",
+   [
+    "virgulă",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Urmează ce spune cineva, pe rândul nou, cu linia de dialog. Înainte punem două puncte."
+  ],
+  [
+   "Ce semn punem după mormăit? Ursul a mormăit_ — Vreau miere!",
+   "două puncte",
+   [
+    "virgulă",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Urmează ce spune cineva, pe rândul nou, cu linia de dialog. Înainte punem două puncte."
+  ],
+  [
+   "Ce semn punem după fructe? Am cumpărat fructe_ mere, pere și prune.",
+   "două puncte",
+   [
+    "virgulă",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Cuvântul fructe anunță o înșiruire. Înainte de ea punem două puncte."
+  ],
+  [
+   "Ce semn punem după lucruri? În penar am trei lucruri_ un creion, o riglă și o radieră.",
+   "două puncte",
+   [
+    "virgulă",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Cuvântul lucruri anunță o înșiruire. Înainte de ea punem două puncte."
+  ],
+  [
+   "Ce semn punem după animale? La zoo am văzut animale_ lei, urși și girafe.",
+   "două puncte",
+   [
+    "virgulă",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Cuvântul animale anunță o înșiruire. Înainte de ea punem două puncte."
+  ],
+  [
+   "Ce semn punem după preferate? Am trei culori preferate_ roșu, verde și galben.",
+   "două puncte",
+   [
+    "virgulă",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Cuvântul preferate anunță o înșiruire. Înainte de ea punem două puncte."
+  ],
+  [
+   "Ce semn punem după toate? Ariciul a strâns de toate_ mere, ciuperci și alune.",
+   "două puncte",
+   [
+    "virgulă",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Cuvântul toate anunță o înșiruire. Înainte de ea punem două puncte."
+  ],
+  [
+   "Ce semn punem după legume? În grădină cresc legume_ roșii, ardei și varză.",
+   "două puncte",
+   [
+    "virgulă",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Cuvântul legume anunță o înșiruire. Înainte de ea punem două puncte."
+  ],
+  [
+   "Ce semn punem după sărbători? Iarna avem multe sărbători_ Crăciunul, Anul Nou și Boboteaza.",
+   "două puncte",
+   [
+    "virgulă",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Cuvântul sărbători anunță o înșiruire. Înainte de ea punem două puncte."
+  ],
+  [
+   "Ce semn punem după buni? Am doi prieteni buni_ Ana și Dan.",
+   "două puncte",
+   [
+    "virgulă",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Cuvântul buni anunță o înșiruire. Înainte de ea punem două puncte."
+  ],
+  [
+   "Ce semn punem după întrebat? Bunica a întrebat_ — Ați mâncat?",
+   "două puncte",
+   [
+    "virgulă",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Urmează ce spune cineva, pe rândul nou, cu linia de dialog. Înainte punem două puncte."
+  ],
+  [
+   "Ce semn punem după urlat? Lupul a urlat_ — Auuu!",
+   "două puncte",
+   [
+    "virgulă",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Urmează ce spune cineva, pe rândul nou, cu linia de dialog. Înainte punem două puncte."
+  ],
+  [
+   "Ce semn punem după spus? Ana a spus_ — Mulțumesc frumos!",
+   "două puncte",
+   [
+    "virgulă",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Urmează ce spune cineva, pe rândul nou, cu linia de dialog. Înainte punem două puncte."
+  ],
+  [
+   "Ce semn punem după chițăit? Șoricelul a chițăit_ — Vreau cașcaval!",
+   "două puncte",
+   [
+    "virgulă",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Urmează ce spune cineva, pe rândul nou, cu linia de dialog. Înainte punem două puncte."
+  ],
+  [
+   "Ce semn punem după zis? Doctorul a zis_ — Deschide gura!",
+   "două puncte",
+   [
+    "virgulă",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Urmează ce spune cineva, pe rândul nou, cu linia de dialog. Înainte punem două puncte."
+  ],
+  [
+   "Ce semn punem după cărți? Pe raft sunt multe cărți_ povești, poezii și ghicitori.",
+   "două puncte",
+   [
+    "virgulă",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Cuvântul cărți anunță o înșiruire. Înainte de ea punem două puncte."
+  ],
+  [
+   "Ce semn punem după frați? Am trei frați_ Ion, Vlad și Matei.",
+   "două puncte",
+   [
+    "virgulă",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Cuvântul frați anunță o înșiruire. Înainte de ea punem două puncte."
+  ],
+  [
+   "Ce semn punem după jucării? În cutie sunt jucării_ mașinuțe, păpuși și cuburi.",
+   "două puncte",
+   [
+    "virgulă",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Cuvântul jucării anunță o înșiruire. Înainte de ea punem două puncte."
+  ],
+  [
+   "Ce semn punem după pisoi? Pisica are trei pisoi_ unul alb, unul negru și unul gri.",
+   "două puncte",
+   [
+    "virgulă",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Cuvântul pisoi anunță o înșiruire. Înainte de ea punem două puncte."
+  ],
+  [
+   "Cine vorbește după două puncte? Mama a spus: — Vino la masă!",
+   "Mama",
+   [
+    "Doamna învățătoare",
+    "Tata",
+    "Fetița"
+   ],
+   "Cuvintele dinainte ne spun cine vorbește: Mama."
+  ],
+  [
+   "Cine vorbește după două puncte? Ionuț a întrebat: — Mergem în parc?",
+   "Ionuț",
+   [
+    "Vulpea",
+    "Cocoșul",
+    "Ursul"
+   ],
+   "Cuvintele dinainte ne spun cine vorbește: Ionuț."
+  ],
+  [
+   "Cine vorbește după două puncte? Bunica a zis: — Bine ați venit!",
+   "Bunica",
+   [
+    "Lupul",
+    "Matei",
+    "Vulpea"
+   ],
+   "Cuvintele dinainte ne spun cine vorbește: Bunica."
+  ],
+  [
+   "Cine vorbește după două puncte? Tata a strigat: — Ai grijă!",
+   "Tata",
+   [
+    "Bunicul",
+    "Mihai",
+    "Pisica"
+   ],
+   "Cuvintele dinainte ne spun cine vorbește: Tata."
+  ],
+  [
+   "Cine vorbește după două puncte? Ana a răspuns: — Da, vin imediat.",
+   "Ana",
+   [
+    "Doamna învățătoare",
+    "Matei",
+    "Tata"
+   ],
+   "Cuvintele dinainte ne spun cine vorbește: Ana."
+  ],
+  [
+   "Cine vorbește după două puncte? Veverița l-a întrebat: — Faci provizii pentru iarnă?",
+   "Veverița",
+   [
+    "Mihai",
+    "Fetița",
+    "Șoricelul"
+   ],
+   "Cuvintele dinainte ne spun cine vorbește: Veverița."
+  ],
+  [
+   "Cine vorbește după două puncte? Doamna învățătoare a spus: — Deschideți caietele!",
+   "Doamna învățătoare",
+   [
+    "Ursul",
+    "Matei",
+    "Vulpea"
+   ],
+   "Cuvintele dinainte ne spun cine vorbește: Doamna învățătoare."
+  ],
+  [
+   "Cine vorbește după două puncte? Vulpea a zis: — Ce frumos cânți!",
+   "Vulpea",
+   [
+    "Șoricelul",
+    "Tata",
+    "Veverița"
+   ],
+   "Cuvintele dinainte ne spun cine vorbește: Vulpea."
+  ],
+  [
+   "Cine vorbește după două puncte? Iepurașul a șoptit: — Mi-e frig.",
+   "Iepurașul",
+   [
+    "Ursul",
+    "Mihai",
+    "Dan"
+   ],
+   "Cuvintele dinainte ne spun cine vorbește: Iepurașul."
+  ],
+  [
+   "Cine vorbește după două puncte? Ursul a mormăit: — Vreau miere!",
+   "Ursul",
+   [
+    "Fluturele",
+    "Pisica",
+    "Doctorul"
+   ],
+   "Cuvintele dinainte ne spun cine vorbește: Ursul."
+  ],
+  [
+   "Cine vorbește după două puncte? Cocoșul a cântat: — Cucurigu!",
+   "Cocoșul",
+   [
+    "Matei",
+    "Doctorul",
+    "Mihai"
+   ],
+   "Cuvintele dinainte ne spun cine vorbește: Cocoșul."
+  ],
+  [
+   "Cine vorbește după două puncte? Mihai a exclamat: — Ura, ninge!",
+   "Mihai",
+   [
+    "Bunica",
+    "Tata",
+    "Ionuț"
+   ],
+   "Cuvintele dinainte ne spun cine vorbește: Mihai."
+  ],
+  [
+   "Cum arată semnul două puncte?",
+   "două puncte, unul deasupra celuilalt",
+   [
+    "un punct cu codiță",
+    "o liniuță cu un punct",
+    "două puncte unul lângă altul"
+   ],
+   "Două puncte: :"
+  ],
+  [
+   "Care este semnul două puncte?",
+   ":",
+   [
+    ".",
+    ",",
+    "!"
+   ],
+   "Două puncte: un punct deasupra celuilalt."
+  ],
+  [
+   "Ce ne anunță două puncte?",
+   "că urmează ceva important",
+   [
+    "sfârșitul propoziției",
+    "o greșeală",
+    "o întrebare"
+   ],
+   "Două puncte anunță ce urmează."
+  ],
+  [
+   "Când punem două puncte?",
+   "înainte să vorbească cineva",
+   [
+    "la sfârșitul propoziției",
+    "după fiecare cuvânt",
+    "după titlu"
+   ],
+   "Mama a spus: — Vino la masă!"
+  ],
+  [
+   "Când punem două puncte?",
+   "înainte de o înșiruire anunțată",
+   [
+    "la sfârșitul unei întrebări",
+    "după numele celui chemat",
+    "înainte de și"
+   ],
+   "Am cumpărat fructe: mere, pere și prune."
+  ],
+  [
+   "În câte situații am învățat să folosim două puncte?",
+   "două",
+   [
+    "una",
+    "trei",
+    "patru"
+   ],
+   "Înainte să vorbească cineva și înainte de o înșiruire."
+  ],
+  [
+   "Pe rândul nou, după două puncte, cu ce începe replica?",
+   "cu linia de dialog",
+   [
+    "cu virgula",
+    "cu punctul",
+    "cu semnul întrebării"
+   ],
+   "Replica începe cu linia de dialog: —"
+  ],
+  [
+   "Ce ne spun cuvintele dinaintea celor două puncte, în: Mama a spus:?",
+   "cine vorbește",
+   [
+    "ce culoare are",
+    "când s-a întâmplat",
+    "unde suntem"
+   ],
+   "Mama a spus: aflăm cine vorbește."
+  ],
+  [
+   "Care rând este scris corect?",
+   "Tata a spus:",
+   [
+    "Tata a: spus",
+    "Tata: a spus",
+    "Tata a spus,"
+   ],
+   "Două puncte stau după cuvântul spus."
+  ],
+  [
+   "Care rând este scris corect?",
+   "Bunica a întrebat:",
+   [
+    "Bunica: a întrebat",
+    "Bunica a: întrebat",
+    "Bunica a întrebat."
+   ],
+   "Două puncte stau după întrebat."
+  ],
+  [
+   "După două puncte urmează ceva anunțat.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Două puncte anunță ce urmează."
+  ],
+  [
+   "Două puncte se pun la sfârșitul propoziției, ca punctul.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Două puncte anunță ce urmează: o replică sau o înșiruire."
+  ]
+ ],
+ "normal": [
+  [
+   "Ce semn punem după cântat? Cocoșul a cântat_ — Cucurigu!",
+   "două puncte",
+   [
+    "virgulă",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Urmează ce spune cineva, pe rândul nou, cu linia de dialog. Înainte punem două puncte."
+  ],
+  [
+   "Ce semn punem după exclamat? Mihai a exclamat_ — Ura, ninge!",
+   "două puncte",
+   [
+    "virgulă",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Urmează ce spune cineva, pe rândul nou, cu linia de dialog. Înainte punem două puncte."
+  ],
+  [
+   "Ce semn punem după mama? Fetița a rugat-o pe mama_ — Îmi citești o poveste?",
+   "două puncte",
+   [
+    "virgulă",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Urmează ce spune cineva, pe rândul nou, cu linia de dialog. Înainte punem două puncte."
+  ],
+  [
+   "Ce semn punem după întrebat? Bunicul a întrebat_ — Cine vrea plăcintă?",
+   "două puncte",
+   [
+    "virgulă",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Urmează ce spune cineva, pe rândul nou, cu linia de dialog. Înainte punem două puncte."
+  ],
+  [
+   "Ce semn punem după mieunat? Pisica a mieunat_ — Miau, mi-e foame!",
+   "două puncte",
+   [
+    "virgulă",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Urmează ce spune cineva, pe rândul nou, cu linia de dialog. Înainte punem două puncte."
+  ],
+  [
+   "Ce semn punem după colegului? Dan i-a spus colegului_ — Hai să ne jucăm!",
+   "două puncte",
+   [
+    "virgulă",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Urmează ce spune cineva, pe rândul nou, cu linia de dialog. Înainte punem două puncte."
+  ],
+  [
+   "Ce semn punem după anotimpuri? Anul are patru anotimpuri_ primăvara, vara, toamna și iarna.",
+   "două puncte",
+   [
+    "virgulă",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Cuvântul anotimpuri anunță o înșiruire. Înainte de ea punem două puncte."
+  ],
+  [
+   "Ce semn punem după legume? Am adus de la piață legume_ morcovi, cartofi și ceapă.",
+   "două puncte",
+   [
+    "virgulă",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Cuvântul legume anunță o înșiruire. Înainte de ea punem două puncte."
+  ],
+  [
+   "Ce semn punem după păsări? La fermă sunt multe păsări_ găini, rațe și gâște.",
+   "două puncte",
+   [
+    "virgulă",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Cuvântul păsări anunță o înșiruire. Înainte de ea punem două puncte."
+  ],
+  [
+   "Ce semn punem după prăjituri? Pe masă sunt trei feluri de prăjituri_ cozonac, plăcintă și biscuiți.",
+   "două puncte",
+   [
+    "virgulă",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Cuvântul prăjituri anunță o înșiruire. Înainte de ea punem două puncte."
+  ],
+  [
+   "Ce semn punem după instrumente? Ana cântă la două instrumente_ pian și chitară.",
+   "două puncte",
+   [
+    "virgulă",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Cuvântul instrumente anunță o înșiruire. Înainte de ea punem două puncte."
+  ],
+  [
+   "Ce semn punem după jocuri? În clasa noastră avem multe jocuri_ puzzle, șah și domino.",
+   "două puncte",
+   [
+    "virgulă",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Cuvântul jocuri anunță o înșiruire. Înainte de ea punem două puncte."
+  ],
+  [
+   "Ce semn punem după întrebat? Mama a întrebat_ — Ți-ai făcut tema?",
+   "două puncte",
+   [
+    "virgulă",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Urmează ce spune cineva, pe rândul nou, cu linia de dialog. Înainte punem două puncte."
+  ],
+  [
+   "Ce semn punem după lătrat? Cățelul a lătrat_ — Ham, ham!",
+   "două puncte",
+   [
+    "virgulă",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Urmează ce spune cineva, pe rândul nou, cu linia de dialog. Înainte punem două puncte."
+  ],
+  [
+   "Ce semn punem după răspuns? Matei a răspuns_ — Am terminat tema.",
+   "două puncte",
+   [
+    "virgulă",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Urmează ce spune cineva, pe rândul nou, cu linia de dialog. Înainte punem două puncte."
+  ],
+  [
+   "Ce semn punem după spus? Fluturele a spus_ — Ce floare frumoasă!",
+   "două puncte",
+   [
+    "virgulă",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Urmează ce spune cineva, pe rândul nou, cu linia de dialog. Înainte punem două puncte."
+  ],
+  [
+   "Ce semn punem după zis? Bunicul a zis_ — Afară e ger.",
+   "două puncte",
+   [
+    "virgulă",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Urmează ce spune cineva, pe rândul nou, cu linia de dialog. Înainte punem două puncte."
+  ],
+  [
+   "Ce semn punem după animale? În pădure am văzut animale_ un urs, o vulpe și un iepure.",
+   "două puncte",
+   [
+    "virgulă",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Cuvântul animale anunță o înșiruire. Înainte de ea punem două puncte."
+  ],
+  [
+   "Ce semn punem după ingrediente? Pentru prăjitură folosim trei ingrediente_ făină, ouă și zahăr.",
+   "două puncte",
+   [
+    "virgulă",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Cuvântul ingrediente anunță o înșiruire. Înainte de ea punem două puncte."
+  ],
+  [
+   "Ce semn punem după fructe? Vara mâncăm multe fructe_ cireșe, căpșuni și pepeni.",
+   "două puncte",
+   [
+    "virgulă",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Cuvântul fructe anunță o înșiruire. Înainte de ea punem două puncte."
+  ],
+  [
+   "Ce semn punem după sporturi? Mihai practică două sporturi_ înot și fotbal.",
+   "două puncte",
+   [
+    "virgulă",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Cuvântul sporturi anunță o înșiruire. Înainte de ea punem două puncte."
+  ],
+  [
+   "Ce lucruri sunt înșirate după două puncte? Am cumpărat fructe: mere, pere și prune.",
+   "mere, pere și prune",
+   [
+    "Ana și Dan",
+    "un creion, o riglă și o radieră",
+    "unul alb, unul negru și unul gri"
+   ],
+   "După două puncte vin lucrurile anunțate."
+  ],
+  [
+   "Ce lucruri sunt înșirate după două puncte? În penar am trei lucruri: un creion, o riglă și o radieră.",
+   "un creion, o riglă și o radieră",
+   [
+    "făină, ouă și zahăr",
+    "Ion, Vlad și Matei",
+    "mașinuțe, păpuși și cuburi"
+   ],
+   "După două puncte vin lucrurile anunțate."
+  ],
+  [
+   "Ce lucruri sunt înșirate după două puncte? La zoo am văzut animale: lei, urși și girafe.",
+   "lei, urși și girafe",
+   [
+    "mere, ciuperci și alune",
+    "Ion, Vlad și Matei",
+    "Ana și Dan"
+   ],
+   "După două puncte vin lucrurile anunțate."
+  ],
+  [
+   "Ce lucruri sunt înșirate după două puncte? Am trei culori preferate: roșu, verde și galben.",
+   "roșu, verde și galben",
+   [
+    "cozonac, plăcintă și biscuiți",
+    "lei, urși și girafe",
+    "puzzle, șah și domino"
+   ],
+   "După două puncte vin lucrurile anunțate."
+  ],
+  [
+   "Ce lucruri sunt înșirate după două puncte? Ariciul a strâns de toate: mere, ciuperci și alune.",
+   "mere, ciuperci și alune",
+   [
+    "unul alb, unul negru și unul gri",
+    "Crăciunul, Anul Nou și Boboteaza",
+    "Ion, Vlad și Matei"
+   ],
+   "După două puncte vin lucrurile anunțate."
+  ],
+  [
+   "Ce lucruri sunt înșirate după două puncte? În grădină cresc legume: roșii, ardei și varză.",
+   "roșii, ardei și varză",
+   [
+    "un creion, o riglă și o radieră",
+    "povești, poezii și ghicitori",
+    "mere, pere și prune"
+   ],
+   "După două puncte vin lucrurile anunțate."
+  ],
+  [
+   "Ce lucruri sunt înșirate după două puncte? Iarna avem multe sărbători: Crăciunul, Anul Nou și Boboteaza.",
+   "Crăciunul, Anul Nou și Boboteaza",
+   [
+    "primăvara, vara, toamna și iarna",
+    "cireșe, căpșuni și pepeni",
+    "unul alb, unul negru și unul gri"
+   ],
+   "După două puncte vin lucrurile anunțate."
+  ],
+  [
+   "Ce semn punem după mere? Am cumpărat fructe: mere_ pere și prune.",
+   "virgulă",
+   [
+    "nimic",
+    "două puncte",
+    "punct"
+   ],
+   "Între lucrurile înșirate punem virgulă."
+  ],
+  [
+   "Ce semn punem după creion? În penar am trei lucruri: un creion_ o riglă și o radieră.",
+   "virgulă",
+   [
+    "nimic",
+    "două puncte",
+    "punct"
+   ],
+   "Între lucrurile înșirate punem virgulă."
+  ],
+  [
+   "Ce semn punem după lei? La zoo am văzut animale: lei_ urși și girafe.",
+   "virgulă",
+   [
+    "nimic",
+    "două puncte",
+    "punct"
+   ],
+   "Între lucrurile înșirate punem virgulă."
+  ],
+  [
+   "Ce semn punem după roșu? Am trei culori preferate: roșu_ verde și galben.",
+   "virgulă",
+   [
+    "nimic",
+    "două puncte",
+    "punct"
+   ],
+   "Între lucrurile înșirate punem virgulă."
+  ],
+  [
+   "Ce semn punem după mere? Ariciul a strâns de toate: mere_ ciuperci și alune.",
+   "virgulă",
+   [
+    "nimic",
+    "două puncte",
+    "punct"
+   ],
+   "Între lucrurile înșirate punem virgulă."
+  ],
+  [
+   "Ce semn punem după roșii? În grădină cresc legume: roșii_ ardei și varză.",
+   "virgulă",
+   [
+    "nimic",
+    "două puncte",
+    "punct"
+   ],
+   "Între lucrurile înșirate punem virgulă."
+  ],
+  [
+   "Ce semn punem după Crăciunul? Iarna avem multe sărbători: Crăciunul_ Anul Nou și Boboteaza.",
+   "virgulă",
+   [
+    "nimic",
+    "două puncte",
+    "punct"
+   ],
+   "Între lucrurile înșirate punem virgulă."
+  ],
+  [
+   "Ce punem după pere? Am cumpărat fructe: mere, pere_ și prune.",
+   "nimic",
+   [
+    "virgulă",
+    "două puncte",
+    "punct"
+   ],
+   "Înainte de și nu punem virgulă."
+  ],
+  [
+   "Ce punem după riglă? În penar am trei lucruri: un creion, o riglă_ și o radieră.",
+   "nimic",
+   [
+    "virgulă",
+    "două puncte",
+    "punct"
+   ],
+   "Înainte de și nu punem virgulă."
+  ],
+  [
+   "Ce punem după urși? La zoo am văzut animale: lei, urși_ și girafe.",
+   "nimic",
+   [
+    "virgulă",
+    "două puncte",
+    "punct"
+   ],
+   "Înainte de și nu punem virgulă."
+  ],
+  [
+   "Ce punem după verde? Am trei culori preferate: roșu, verde_ și galben.",
+   "nimic",
+   [
+    "virgulă",
+    "două puncte",
+    "punct"
+   ],
+   "Înainte de și nu punem virgulă."
+  ],
+  [
+   "Ce punem după ciuperci? Ariciul a strâns de toate: mere, ciuperci_ și alune.",
+   "nimic",
+   [
+    "virgulă",
+    "două puncte",
+    "punct"
+   ],
+   "Înainte de și nu punem virgulă."
+  ],
+  [
+   "Ce punem după ardei? În grădină cresc legume: roșii, ardei_ și varză.",
+   "nimic",
+   [
+    "virgulă",
+    "două puncte",
+    "punct"
+   ],
+   "Înainte de și nu punem virgulă."
+  ],
+  [
+   "Care propoziție este scrisă corect?",
+   "Am cumpărat fructe: mere, pere și prune.",
+   [
+    "Am cumpărat fructe, mere, pere și prune.",
+    "Am cumpărat fructe. mere, pere și prune.",
+    "Am cumpărat fructe mere, pere și prune."
+   ],
+   "Înainte de înșiruirea anunțată punem două puncte."
+  ],
+  [
+   "Care propoziție este scrisă corect?",
+   "În penar am trei lucruri: un creion, o riglă și o radieră.",
+   [
+    "În penar am trei lucruri, un creion, o riglă și o radieră.",
+    "În penar am trei lucruri. un creion, o riglă și o radieră.",
+    "În penar am trei lucruri un creion, o riglă și o radieră."
+   ],
+   "Înainte de înșiruirea anunțată punem două puncte."
+  ],
+  [
+   "Care propoziție este scrisă corect?",
+   "La zoo am văzut animale: lei, urși și girafe.",
+   [
+    "La zoo am văzut animale, lei, urși și girafe.",
+    "La zoo am văzut animale. lei, urși și girafe.",
+    "La zoo am văzut animale lei, urși și girafe."
+   ],
+   "Înainte de înșiruirea anunțată punem două puncte."
+  ],
+  [
+   "Care propoziție este scrisă corect?",
+   "Am trei culori preferate: roșu, verde și galben.",
+   [
+    "Am trei culori preferate, roșu, verde și galben.",
+    "Am trei culori preferate. roșu, verde și galben.",
+    "Am trei culori preferate roșu, verde și galben."
+   ],
+   "Înainte de înșiruirea anunțată punem două puncte."
+  ],
+  [
+   "Care propoziție este scrisă corect?",
+   "Ariciul a strâns de toate: mere, ciuperci și alune.",
+   [
+    "Ariciul a strâns de toate, mere, ciuperci și alune.",
+    "Ariciul a strâns de toate. mere, ciuperci și alune.",
+    "Ariciul a strâns de toate mere, ciuperci și alune."
+   ],
+   "Înainte de înșiruirea anunțată punem două puncte."
+  ],
+  [
+   "Ce semn punem după mere? Pe masă sunt fructe: mere_ pere și prune.",
+   "virgulă",
+   [
+    "două puncte",
+    "punct",
+    "nimic"
+   ],
+   "Între lucrurile înșirate punem virgulă."
+  ],
+  [
+   "De ce punem două puncte în: Am cumpărat fructe: mere și pere.?",
+   "urmează o înșiruire",
+   [
+    "vorbește cineva",
+    "e o întrebare",
+    "chemăm pe cineva"
+   ],
+   "Cuvântul fructe anunță ce urmează: mere și pere."
+  ],
+  [
+   "De ce punem două puncte în: Mama a spus: — Vino!?",
+   "urmează ce spune mama",
+   [
+    "urmează o înșiruire",
+    "e sfârșitul textului",
+    "chemăm pe cineva"
+   ],
+   "Pe rândul nou vorbește mama."
+  ],
+  [
+   "Ce semn lucrează împreună cu două puncte, în înșiruire?",
+   "virgula",
+   [
+    "semnul întrebării",
+    "semnul exclamării",
+    "linia de dialog"
+   ],
+   "După două puncte vin lucrurile, despărțite prin virgulă."
+  ],
+  [
+   "Ce semn vine după două puncte, la vorbirea cuiva?",
+   "linia de dialog, pe rând nou",
+   [
+    "virgula, pe același rând",
+    "punctul, pe rând nou",
+    "nimic"
+   ],
+   "Replica începe pe rând nou, cu linia de dialog."
+  ]
+ ],
+ "greu": [
+  [
+   "Care propoziție este scrisă corect?",
+   "În grădină cresc legume: roșii, ardei și varză.",
+   [
+    "În grădină cresc legume, roșii, ardei și varză.",
+    "În grădină cresc legume. roșii, ardei și varză.",
+    "În grădină cresc legume roșii, ardei și varză."
+   ],
+   "Înainte de înșiruirea anunțată punem două puncte."
+  ],
+  [
+   "Care propoziție este scrisă corect?",
+   "Iarna avem multe sărbători: Crăciunul, Anul Nou și Boboteaza.",
+   [
+    "Iarna avem multe sărbători, Crăciunul, Anul Nou și Boboteaza.",
+    "Iarna avem multe sărbători. Crăciunul, Anul Nou și Boboteaza.",
+    "Iarna avem multe sărbători Crăciunul, Anul Nou și Boboteaza."
+   ],
+   "Înainte de înșiruirea anunțată punem două puncte."
+  ],
+  [
+   "Care propoziție este scrisă corect?",
+   "Am doi prieteni buni: Ana și Dan.",
+   [
+    "Am doi prieteni buni, Ana și Dan.",
+    "Am doi prieteni buni. Ana și Dan.",
+    "Am doi prieteni buni Ana și Dan."
+   ],
+   "Înainte de înșiruirea anunțată punem două puncte."
+  ],
+  [
+   "Care propoziție este scrisă corect?",
+   "Anul are patru anotimpuri: primăvara, vara, toamna și iarna.",
+   [
+    "Anul are patru anotimpuri, primăvara, vara, toamna și iarna.",
+    "Anul are patru anotimpuri. primăvara, vara, toamna și iarna.",
+    "Anul are patru anotimpuri primăvara, vara, toamna și iarna."
+   ],
+   "Înainte de înșiruirea anunțată punem două puncte."
+  ],
+  [
+   "Care propoziție este scrisă corect?",
+   "Am adus de la piață legume: morcovi, cartofi și ceapă.",
+   [
+    "Am adus de la piață legume, morcovi, cartofi și ceapă.",
+    "Am adus de la piață legume. morcovi, cartofi și ceapă.",
+    "Am adus de la piață legume morcovi, cartofi și ceapă."
+   ],
+   "Înainte de înșiruirea anunțată punem două puncte."
+  ],
+  [
+   "Care propoziție este scrisă corect?",
+   "La fermă sunt multe păsări: găini, rațe și gâște.",
+   [
+    "La fermă sunt multe păsări, găini, rațe și gâște.",
+    "La fermă sunt multe păsări. găini, rațe și gâște.",
+    "La fermă sunt multe păsări găini, rațe și gâște."
+   ],
+   "Înainte de înșiruirea anunțată punem două puncte."
+  ],
+  [
+   "Care propoziție este scrisă corect?",
+   "Pe masă sunt trei feluri de prăjituri: cozonac, plăcintă și biscuiți.",
+   [
+    "Pe masă sunt trei feluri de prăjituri, cozonac, plăcintă și biscuiți.",
+    "Pe masă sunt trei feluri de prăjituri. cozonac, plăcintă și biscuiți.",
+    "Pe masă sunt trei feluri de prăjituri cozonac, plăcintă și biscuiți."
+   ],
+   "Înainte de înșiruirea anunțată punem două puncte."
+  ],
+  [
+   "Ce semn punem după primăvara? Anul are patru anotimpuri: primăvara_ vara, toamna și iarna.",
+   "virgulă",
+   [
+    "nimic",
+    "două puncte",
+    "punct"
+   ],
+   "Între lucrurile înșirate punem virgulă."
+  ],
+  [
+   "Ce semn punem după morcovi? Am adus de la piață legume: morcovi_ cartofi și ceapă.",
+   "virgulă",
+   [
+    "nimic",
+    "două puncte",
+    "punct"
+   ],
+   "Între lucrurile înșirate punem virgulă."
+  ],
+  [
+   "Ce semn punem după găini? La fermă sunt multe păsări: găini_ rațe și gâște.",
+   "virgulă",
+   [
+    "nimic",
+    "două puncte",
+    "punct"
+   ],
+   "Între lucrurile înșirate punem virgulă."
+  ],
+  [
+   "Ce semn punem după cozonac? Pe masă sunt trei feluri de prăjituri: cozonac_ plăcintă și biscuiți.",
+   "virgulă",
+   [
+    "nimic",
+    "două puncte",
+    "punct"
+   ],
+   "Între lucrurile înșirate punem virgulă."
+  ],
+  [
+   "Ce semn punem după puzzle? În clasa noastră avem multe jocuri: puzzle_ șah și domino.",
+   "virgulă",
+   [
+    "nimic",
+    "două puncte",
+    "punct"
+   ],
+   "Între lucrurile înșirate punem virgulă."
+  ],
+  [
+   "Ce punem după Nou? Iarna avem multe sărbători: Crăciunul, Anul Nou_ și Boboteaza.",
+   "nimic",
+   [
+    "virgulă",
+    "două puncte",
+    "punct"
+   ],
+   "Înainte de și nu punem virgulă."
+  ],
+  [
+   "Ce punem după Ana? Am doi prieteni buni: Ana_ și Dan.",
+   "nimic",
+   [
+    "virgulă",
+    "două puncte",
+    "punct"
+   ],
+   "Înainte de și nu punem virgulă."
+  ],
+  [
+   "Ce punem după toamna? Anul are patru anotimpuri: primăvara, vara, toamna_ și iarna.",
+   "nimic",
+   [
+    "virgulă",
+    "două puncte",
+    "punct"
+   ],
+   "Înainte de și nu punem virgulă."
+  ],
+  [
+   "Ce punem după cartofi? Am adus de la piață legume: morcovi, cartofi_ și ceapă.",
+   "nimic",
+   [
+    "virgulă",
+    "două puncte",
+    "punct"
+   ],
+   "Înainte de și nu punem virgulă."
+  ],
+  [
+   "Ce punem după rațe? La fermă sunt multe păsări: găini, rațe_ și gâște.",
+   "nimic",
+   [
+    "virgulă",
+    "două puncte",
+    "punct"
+   ],
+   "Înainte de și nu punem virgulă."
+  ],
+  [
+   "Ce punem după plăcintă? Pe masă sunt trei feluri de prăjituri: cozonac, plăcintă_ și biscuiți.",
+   "nimic",
+   [
+    "virgulă",
+    "două puncte",
+    "punct"
+   ],
+   "Înainte de și nu punem virgulă."
+  ],
+  [
+   "Ce punem după pian? Ana cântă la două instrumente: pian_ și chitară.",
+   "nimic",
+   [
+    "virgulă",
+    "două puncte",
+    "punct"
+   ],
+   "Înainte de și nu punem virgulă."
+  ],
+  [
+   "Ce punem după șah? În clasa noastră avem multe jocuri: puzzle, șah_ și domino.",
+   "nimic",
+   [
+    "virgulă",
+    "două puncte",
+    "punct"
+   ],
+   "Înainte de și nu punem virgulă."
+  ],
+  [
+   "Care propoziție este scrisă corect?",
+   "Pe raft sunt multe cărți: povești, poezii și ghicitori.",
+   [
+    "Pe raft sunt multe cărți, povești, poezii și ghicitori.",
+    "Pe raft sunt multe cărți. povești, poezii și ghicitori.",
+    "Pe raft sunt multe cărți povești, poezii și ghicitori."
+   ],
+   "Înainte de înșiruirea anunțată punem două puncte."
+  ],
+  [
+   "Care propoziție este scrisă corect?",
+   "Am trei frați: Ion, Vlad și Matei.",
+   [
+    "Am trei frați, Ion, Vlad și Matei.",
+    "Am trei frați. Ion, Vlad și Matei.",
+    "Am trei frați Ion, Vlad și Matei."
+   ],
+   "Înainte de înșiruirea anunțată punem două puncte."
+  ],
+  [
+   "Care propoziție este scrisă corect?",
+   "În cutie sunt jucării: mașinuțe, păpuși și cuburi.",
+   [
+    "În cutie sunt jucării, mașinuțe, păpuși și cuburi.",
+    "În cutie sunt jucării. mașinuțe, păpuși și cuburi.",
+    "În cutie sunt jucării mașinuțe, păpuși și cuburi."
+   ],
+   "Înainte de înșiruirea anunțată punem două puncte."
+  ],
+  [
+   "Care propoziție este scrisă corect?",
+   "Pisica are trei pisoi: unul alb, unul negru și unul gri.",
+   [
+    "Pisica are trei pisoi, unul alb, unul negru și unul gri.",
+    "Pisica are trei pisoi. unul alb, unul negru și unul gri.",
+    "Pisica are trei pisoi unul alb, unul negru și unul gri."
+   ],
+   "Înainte de înșiruirea anunțată punem două puncte."
+  ],
+  [
+   "Care propoziție este scrisă corect?",
+   "În pădure am văzut animale: un urs, o vulpe și un iepure.",
+   [
+    "În pădure am văzut animale, un urs, o vulpe și un iepure.",
+    "În pădure am văzut animale. un urs, o vulpe și un iepure.",
+    "În pădure am văzut animale un urs, o vulpe și un iepure."
+   ],
+   "Înainte de înșiruirea anunțată punem două puncte."
+  ],
+  [
+   "Care propoziție este scrisă corect?",
+   "Pentru prăjitură folosim trei ingrediente: făină, ouă și zahăr.",
+   [
+    "Pentru prăjitură folosim trei ingrediente, făină, ouă și zahăr.",
+    "Pentru prăjitură folosim trei ingrediente. făină, ouă și zahăr.",
+    "Pentru prăjitură folosim trei ingrediente făină, ouă și zahăr."
+   ],
+   "Înainte de înșiruirea anunțată punem două puncte."
+  ],
+  [
+   "Care propoziție este scrisă corect?",
+   "Vara mâncăm multe fructe: cireșe, căpșuni și pepeni.",
+   [
+    "Vara mâncăm multe fructe, cireșe, căpșuni și pepeni.",
+    "Vara mâncăm multe fructe. cireșe, căpșuni și pepeni.",
+    "Vara mâncăm multe fructe cireșe, căpșuni și pepeni."
+   ],
+   "Înainte de înșiruirea anunțată punem două puncte."
+  ],
+  [
+   "Care propoziție este scrisă corect?",
+   "Mihai practică două sporturi: înot și fotbal.",
+   [
+    "Mihai practică două sporturi, înot și fotbal.",
+    "Mihai practică două sporturi. înot și fotbal.",
+    "Mihai practică două sporturi înot și fotbal."
+   ],
+   "Înainte de înșiruirea anunțată punem două puncte."
+  ],
+  [
+   "De câte ori apar două puncte? Ariciul a strâns de toate: mere, ciuperci și alune. Veverița l-a întrebat: — Faci provizii pentru iarnă?",
+   "de două ori",
+   [
+    "o dată",
+    "de trei ori",
+    "niciodată"
+   ],
+   "O dată înaintea înșiruirii și o dată înainte să vorbească veverița."
+  ],
+  [
+   "De ce stau două puncte după întrebat, în: Veverița l-a întrebat:?",
+   "vorbește veverița",
+   [
+    "urmează o înșiruire",
+    "se termină textul",
+    "chemăm pe cineva"
+   ],
+   "Pe rândul următor, veverița își spune întrebarea."
+  ],
+  [
+   "De ce stau două puncte după toate, în: Ariciul a strâns de toate:?",
+   "urmează o înșiruire",
+   [
+    "vorbește ariciul",
+    "vorbește veverița",
+    "se termină textul"
+   ],
+   "Urmează lucrurile strânse: mere, ciuperci și alune."
+  ],
+  [
+   "Câte semne de punctuație lipsesc? Am cumpărat legume_ morcovi_ cartofi și ceapă.",
+   "două",
+   [
+    "unul",
+    "trei",
+    "patru"
+   ],
+   "Două puncte după legume și o virgulă după morcovi."
+  ],
+  [
+   "Ce semne lipsesc? Am cumpărat legume_ morcovi_ cartofi și ceapă.",
+   "două puncte și virgulă",
+   [
+    "virgulă și două puncte",
+    "două puncte și punct",
+    "virgulă și virgulă"
+   ],
+   "Două puncte anunță înșiruirea, virgula desparte lucrurile."
+  ],
+  [
+   "Ce semne lipsesc? Tata a întrebat_ — Cine vine cu mine la pescuit_",
+   "două puncte și semnul întrebării",
+   [
+    "virgulă și punct",
+    "punct și două puncte",
+    "două puncte și semnul exclamării"
+   ],
+   "Tata vorbește (două puncte), apoi întreabă (?)."
+  ],
+  [
+   "Ce semne lipsesc? Mama a strigat_ — Copii_ veniți la masă!",
+   "două puncte și virgulă",
+   [
+    "virgulă și două puncte",
+    "punct și virgulă",
+    "două puncte și punct"
+   ],
+   "Mama vorbește (două puncte); îi cheamă pe copii (virgulă)."
+  ],
+  [
+   "Care text este scris corect?",
+   "Bunica a spus: — Hai la masă!",
+   [
+    "Bunica a spus, — Hai la masă!",
+    "Bunica a spus. — Hai la masă!",
+    "Bunica: a spus — Hai la masă!"
+   ],
+   "Înainte să vorbească bunica, punem două puncte."
+  ],
+  [
+   "Care text este scris corect?",
+   "Ionuț a întrebat: — Mergem în parc?",
+   [
+    "Ionuț a întrebat, — Mergem în parc?",
+    "Ionuț a întrebat: — Mergem în parc!",
+    "Ionuț a întrebat. — Mergem în parc."
+   ],
+   "Două puncte, apoi întrebarea cu ?."
+  ],
+  [
+   "Care text este scris corect?",
+   "Am adus de toate: pâine, lapte și ouă.",
+   [
+    "Am adus de toate, pâine, lapte și ouă.",
+    "Am adus de toate: pâine, lapte, și ouă.",
+    "Am adus de toate: pâine lapte și ouă."
+   ],
+   "Două puncte, virgulă între lucruri, nimic înainte de și."
+  ],
+  [
+   "Câte greșeli sunt? Mama a spus, — Vino la masă!",
+   "una",
+   [
+    "două",
+    "trei",
+    "niciuna"
+   ],
+   "După spus punem două puncte, nu virgulă."
+  ],
+  [
+   "Câte greșeli sunt? Am cules flori: lalele, narcise, și zambile.",
+   "una",
+   [
+    "două",
+    "trei",
+    "niciuna"
+   ],
+   "Înainte de și nu punem virgulă."
+  ],
+  [
+   "Câte greșeli sunt? La zoo am văzut animale: lei, urși și girafe.",
+   "niciuna",
+   [
+    "una",
+    "două",
+    "trei"
+   ],
+   "Totul e scris corect."
+  ],
+  [
+   "Câte greșeli sunt? Am trei culori preferate. roșu verde și galben.",
+   "două",
+   [
+    "una",
+    "trei",
+    "niciuna"
+   ],
+   "Corect: preferate: roșu, verde și galben."
+  ],
+  [
+   "În care propoziție punem două puncte?",
+   "Am trei pisici_ Pufi, Mici și Tom.",
+   [
+    "Pufi_ vino aici!",
+    "Unde e Pufi_",
+    "Pufi doarme_"
+   ],
+   "Trei pisici anunță înșiruirea: două puncte."
+  ],
+  [
+   "În care propoziție punem două puncte?",
+   "Bunica a zis_ — Sunteți cuminți!",
+   [
+    "Bunica_ vino aici!",
+    "Unde e bunica_",
+    "Bunica doarme_"
+   ],
+   "Bunica vorbește pe rândul nou: două puncte."
+  ],
+  [
+   "În care propoziție NU punem două puncte?",
+   "Ana_ vino aici!",
+   [
+    "Ana a spus_ — Vin!",
+    "Ana are două pisici_ Pufi și Tom.",
+    "Ana a întrebat_ — Unde e Tom?"
+   ],
+   "O chemăm pe Ana: punem virgulă."
+  ],
+  [
+   "Ce greșeală a făcut Dan? El a scris: Am cumpărat: fructe mere, pere și prune.",
+   "a pus două puncte în locul greșit",
+   [
+    "a uitat virgula dintre pere și prune",
+    "a uitat punctul",
+    "nu are nicio greșeală"
+   ],
+   "Corect: Am cumpărat fructe: mere, pere și prune."
+  ],
+  [
+   "Ce greșeală a făcut Mara? Ea a scris: Mama a spus. — Vino la masă!",
+   "a pus punct în loc de două puncte",
+   [
+    "a uitat linia de dialog",
+    "a pus virgulă după mama",
+    "nu are nicio greșeală"
+   ],
+   "Înainte să vorbească mama punem două puncte."
+  ],
+  [
+   "Ce vine după două puncte în: Mihai a exclamat:?",
+   "ce spune Mihai",
+   [
+    "o înșiruire de lucruri",
+    "numele autorului",
+    "sfârșitul textului"
+   ],
+   "Pe rândul nou, cu linia de dialog, vorbește Mihai."
+  ],
+  [
+   "Ce vine după două puncte în: Am trei prieteni:?",
+   "numele prietenilor",
+   [
+    "ce spun prietenii",
+    "o întrebare",
+    "titlul textului"
+   ],
+   "Urmează înșiruirea: numele celor trei prieteni."
+  ],
+  [
+   "Două puncte și virgula pot apărea în aceeași propoziție.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Am cumpărat fructe: mere, pere și prune."
+  ],
+  [
+   "După două puncte, la vorbirea cuiva, replica începe pe același rând.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Replica începe pe rând nou, cu linia de dialog."
+  ]
+ ]
+}

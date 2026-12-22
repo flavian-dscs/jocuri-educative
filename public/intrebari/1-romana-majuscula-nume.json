@@ -1,0 +1,1667 @@
+{
+ "id": "1-romana-majuscula-nume",
+ "titlu": "Literă mare la nume de persoane, animale și locuri",
+ "clasa": 1,
+ "materie": "romana",
+ "usor": [
+  [
+   "Care cuvânt se scrie cu literă mare?",
+   "ana",
+   [
+    "masă",
+    "sat",
+    "școală"
+   ],
+   "Ana este un nume, deci se scrie cu literă mare."
+  ],
+  [
+   "Care cuvânt se scrie cu literă mare?",
+   "mihai",
+   [
+    "floare",
+    "țară",
+    "pom"
+   ],
+   "Mihai este un nume, deci se scrie cu literă mare."
+  ],
+  [
+   "Care cuvânt se scrie cu literă mare?",
+   "elena",
+   [
+    "carte",
+    "băiat",
+    "vacă"
+   ],
+   "Elena este un nume, deci se scrie cu literă mare."
+  ],
+  [
+   "Care cuvânt se scrie cu literă mare?",
+   "andrei",
+   [
+    "câine",
+    "fată",
+    "creion"
+   ],
+   "Andrei este un nume, deci se scrie cu literă mare."
+  ],
+  [
+   "Care cuvânt se scrie cu literă mare?",
+   "ioana",
+   [
+    "pisică",
+    "cal",
+    "stradă"
+   ],
+   "Ioana este un nume, deci se scrie cu literă mare."
+  ],
+  [
+   "Care cuvânt se scrie cu literă mare?",
+   "radu",
+   [
+    "oraș",
+    "munte",
+    "mere"
+   ],
+   "Radu este un nume, deci se scrie cu literă mare."
+  ],
+  [
+   "Care cuvânt se scrie cu literă mare?",
+   "maria",
+   [
+    "râu",
+    "școală",
+    "nor"
+   ],
+   "Maria este un nume, deci se scrie cu literă mare."
+  ],
+  [
+   "Care cuvânt se scrie cu literă mare?",
+   "tudor",
+   [
+    "sat",
+    "pom",
+    "masă"
+   ],
+   "Tudor este un nume, deci se scrie cu literă mare."
+  ],
+  [
+   "Care cuvânt se scrie cu literă mare?",
+   "azorel",
+   [
+    "țară",
+    "vacă",
+    "floare"
+   ],
+   "Azorel este un nume, deci se scrie cu literă mare."
+  ],
+  [
+   "Care cuvânt se scrie cu literă mare?",
+   "miți",
+   [
+    "băiat",
+    "creion",
+    "carte"
+   ],
+   "Miți este un nume, deci se scrie cu literă mare."
+  ],
+  [
+   "Care cuvânt se scrie cu literă mare?",
+   "grivei",
+   [
+    "fată",
+    "stradă",
+    "câine"
+   ],
+   "Grivei este un nume, deci se scrie cu literă mare."
+  ],
+  [
+   "Care cuvânt se scrie cu literă mare?",
+   "bobi",
+   [
+    "cal",
+    "mere",
+    "pisică"
+   ],
+   "Bobi este un nume, deci se scrie cu literă mare."
+  ],
+  [
+   "Care cuvânt se scrie cu literă mare?",
+   "pufi",
+   [
+    "munte",
+    "nor",
+    "oraș"
+   ],
+   "Pufi este un nume, deci se scrie cu literă mare."
+  ],
+  [
+   "Care cuvânt se scrie cu literă mare?",
+   "joiana",
+   [
+    "școală",
+    "masă",
+    "râu"
+   ],
+   "Joiana este un nume, deci se scrie cu literă mare."
+  ],
+  [
+   "Care cuvânt se scrie cu literă mare?",
+   "brașov",
+   [
+    "pom",
+    "floare",
+    "sat"
+   ],
+   "Brașov este un nume, deci se scrie cu literă mare."
+  ],
+  [
+   "Care cuvânt se scrie cu literă mare?",
+   "cluj",
+   [
+    "vacă",
+    "carte",
+    "țară"
+   ],
+   "Cluj este un nume, deci se scrie cu literă mare."
+  ],
+  [
+   "Care cuvânt se scrie cu literă mare?",
+   "iași",
+   [
+    "creion",
+    "câine",
+    "băiat"
+   ],
+   "Iași este un nume, deci se scrie cu literă mare."
+  ],
+  [
+   "Care cuvânt se scrie cu literă mare?",
+   "sibiu",
+   [
+    "stradă",
+    "pisică",
+    "fată"
+   ],
+   "Sibiu este un nume, deci se scrie cu literă mare."
+  ],
+  [
+   "Care cuvânt se scrie cu literă mare?",
+   "constanța",
+   [
+    "mere",
+    "oraș",
+    "cal"
+   ],
+   "Constanța este un nume, deci se scrie cu literă mare."
+  ],
+  [
+   "Care cuvânt se scrie cu literă mare?",
+   "timișoara",
+   [
+    "nor",
+    "râu",
+    "munte"
+   ],
+   "Timișoara este un nume, deci se scrie cu literă mare."
+  ],
+  [
+   "Care cuvânt se scrie cu literă mare?",
+   "suceava",
+   [
+    "masă",
+    "sat",
+    "școală"
+   ],
+   "Suceava este un nume, deci se scrie cu literă mare."
+  ],
+  [
+   "Care cuvânt se scrie cu literă mare?",
+   "olt",
+   [
+    "floare",
+    "țară",
+    "pom"
+   ],
+   "Olt este un nume, deci se scrie cu literă mare."
+  ],
+  [
+   "Care cuvânt se scrie cu literă mică?",
+   "masă",
+   [
+    "Maria",
+    "Grivei",
+    "Sibiu"
+   ],
+   "masă nu este un nume, deci se scrie cu literă mică."
+  ],
+  [
+   "Care cuvânt se scrie cu literă mică?",
+   "câine",
+   [
+    "Tudor",
+    "Bobi",
+    "Constanța"
+   ],
+   "câine nu este un nume, deci se scrie cu literă mică."
+  ],
+  [
+   "Care cuvânt se scrie cu literă mică?",
+   "râu",
+   [
+    "Sara",
+    "Pufi",
+    "Timișoara"
+   ],
+   "râu nu este un nume, deci se scrie cu literă mică."
+  ],
+  [
+   "Care cuvânt se scrie cu literă mică?",
+   "băiat",
+   [
+    "Victor",
+    "Joiana",
+    "Suceava"
+   ],
+   "băiat nu este un nume, deci se scrie cu literă mică."
+  ],
+  [
+   "Care cuvânt se scrie cu literă mică?",
+   "munte",
+   [
+    "Ilinca",
+    "Lăbuș",
+    "Olt"
+   ],
+   "munte nu este un nume, deci se scrie cu literă mică."
+  ],
+  [
+   "Care cuvânt se scrie cu literă mică?",
+   "vacă",
+   [
+    "Matei",
+    "Codiță",
+    "Mureș"
+   ],
+   "vacă nu este un nume, deci se scrie cu literă mică."
+  ],
+  [
+   "Cum scriem numele oamenilor?",
+   "cu literă mare",
+   [
+    "cu literă mică",
+    "cu cifre",
+    "cu linie de dialog"
+   ],
+   "Numele oamenilor încep cu literă mare."
+  ],
+  [
+   "Cum scriem numele orașelor?",
+   "cu literă mare",
+   [
+    "cu literă mică",
+    "numai cu cifre",
+    "fără vocale"
+   ],
+   "București, Cluj, Iași – cu literă mare."
+  ],
+  [
+   "Cum scriem numele animalelor de companie?",
+   "cu literă mare",
+   [
+    "cu literă mică",
+    "cu cifre",
+    "între paranteze"
+   ],
+   "Azorel, Miți – cu literă mare.",
+   "🐶"
+  ],
+  [
+   "Cum scriem numele țării noastre?",
+   "România, cu literă mare",
+   [
+    "românia, cu literă mică",
+    "ROmânia, cu două litere mari",
+    "cu cifre"
+   ],
+   "Numele țării începe cu literă mare.",
+   "🇷🇴"
+  ],
+  [
+   "Ce este Brașov?",
+   "un oraș",
+   [
+    "un râu",
+    "un băiat",
+    "o pisică"
+   ],
+   "Brașov este numele unui oraș."
+  ],
+  [
+   "Ce este Olt?",
+   "un râu",
+   [
+    "un oraș",
+    "o fată",
+    "un câine"
+   ],
+   "Oltul este un râu din România."
+  ],
+  [
+   "Ce este Miți, în lecție?",
+   "o pisică",
+   [
+    "un oraș",
+    "un râu",
+    "o țară"
+   ],
+   "Miți este numele unei pisici.",
+   "🐈"
+  ],
+  [
+   "Ce este Azorel, în lecție?",
+   "un cățel",
+   [
+    "un oraș",
+    "un râu",
+    "o floare"
+   ],
+   "Azorel este numele unui cățel.",
+   "🐶"
+  ],
+  [
+   "Numele oamenilor se scriu cu literă mare.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Ana, Mihai, Elena."
+  ],
+  [
+   "Cuvântul „masă” se scrie cu literă mare, oriunde ar fi în propoziție.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Masă nu e un nume; are literă mare doar la începutul propoziției."
+  ],
+  [
+   "Numele orașului „Cluj” se scrie cu literă mare.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Numele de orașe încep cu literă mare."
+  ],
+  [
+   "Numele pisicii „Miți” se scrie cu literă mică.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Numele animalelor se scriu cu literă mare.",
+   "🐈"
+  ],
+  [
+   "Care cuvânt se scrie cu literă mare?",
+   "sara",
+   [
+    "carte",
+    "băiat",
+    "vacă"
+   ],
+   "Sara este un nume, deci se scrie cu literă mare."
+  ],
+  [
+   "Care cuvânt se scrie cu literă mare?",
+   "victor",
+   [
+    "câine",
+    "fată",
+    "creion"
+   ],
+   "Victor este un nume, deci se scrie cu literă mare."
+  ],
+  [
+   "Care cuvânt se scrie cu literă mare?",
+   "ilinca",
+   [
+    "pisică",
+    "cal",
+    "stradă"
+   ],
+   "Ilinca este un nume, deci se scrie cu literă mare."
+  ],
+  [
+   "Care cuvânt se scrie cu literă mare?",
+   "matei",
+   [
+    "oraș",
+    "munte",
+    "mere"
+   ],
+   "Matei este un nume, deci se scrie cu literă mare."
+  ],
+  [
+   "Care cuvânt se scrie cu literă mare?",
+   "lăbuș",
+   [
+    "râu",
+    "școală",
+    "nor"
+   ],
+   "Lăbuș este un nume, deci se scrie cu literă mare."
+  ],
+  [
+   "Care cuvânt se scrie cu literă mare?",
+   "codiță",
+   [
+    "sat",
+    "pom",
+    "masă"
+   ],
+   "Codiță este un nume, deci se scrie cu literă mare."
+  ],
+  [
+   "Care cuvânt se scrie cu literă mare?",
+   "mureș",
+   [
+    "țară",
+    "vacă",
+    "floare"
+   ],
+   "Mureș este un nume, deci se scrie cu literă mare."
+  ],
+  [
+   "Care cuvânt se scrie cu literă mare?",
+   "dunărea",
+   [
+    "băiat",
+    "creion",
+    "carte"
+   ],
+   "Dunărea este un nume, deci se scrie cu literă mare."
+  ],
+  [
+   "Care cuvânt se scrie cu literă mare?",
+   "românia",
+   [
+    "fată",
+    "stradă",
+    "câine"
+   ],
+   "România este un nume, deci se scrie cu literă mare."
+  ],
+  [
+   "Care cuvânt se scrie cu literă mare?",
+   "prut",
+   [
+    "cal",
+    "mere",
+    "pisică"
+   ],
+   "Prut este un nume, deci se scrie cu literă mare."
+  ],
+  [
+   "Ce este Cluj?",
+   "un oraș",
+   [
+    "un râu",
+    "o fată",
+    "un cățel"
+   ],
+   "Cluj este un oraș."
+  ],
+  [
+   "Ce este Prut?",
+   "un râu",
+   [
+    "un oraș",
+    "un băiat",
+    "o vacă"
+   ],
+   "Prutul este un râu."
+  ],
+  [
+   "Ce este Radu?",
+   "un băiat",
+   [
+    "un oraș",
+    "un râu",
+    "o țară"
+   ],
+   "Radu este un nume de băiat."
+  ],
+  [
+   "Ce este Bobi, în lecția „Citim propoziții”?",
+   "un cățel",
+   [
+    "un oraș",
+    "o fată",
+    "un râu"
+   ],
+   "Bobi este cățelul Danei.",
+   "🐶"
+  ],
+  [
+   "Ce este Iași?",
+   "un oraș",
+   [
+    "un râu",
+    "un cățel",
+    "o fată"
+   ],
+   "Iași este un oraș."
+  ]
+ ],
+ "normal": [
+  [
+   "Ce cuvânt trebuie scris cu literă mare? „Eu locuiesc în orașul cluj.”",
+   "cluj",
+   [
+    "locuiesc",
+    "în",
+    "orașul"
+   ],
+   "Cluj este un nume."
+  ],
+  [
+   "Ce cuvânt trebuie scris cu literă mare? „Cățelul meu se numește azorel.”",
+   "azorel",
+   [
+    "meu",
+    "se",
+    "numește"
+   ],
+   "Azorel este un nume."
+  ],
+  [
+   "Ce cuvânt trebuie scris cu literă mare? „Bunica stă în satul rășinari.”",
+   "rășinari",
+   [
+    "stă",
+    "în",
+    "satul"
+   ],
+   "Rășinari este un nume."
+  ],
+  [
+   "Ce cuvânt trebuie scris cu literă mare? „Colegul meu se numește andrei.”",
+   "andrei",
+   [
+    "meu",
+    "se",
+    "numește"
+   ],
+   "Andrei este un nume."
+  ],
+  [
+   "Ce cuvânt trebuie scris cu literă mare? „Am fost cu tata pe malul oltului.”",
+   "oltului",
+   [
+    "tata",
+    "pe",
+    "malul"
+   ],
+   "Oltului este un nume."
+  ],
+  [
+   "Ce cuvânt trebuie scris cu literă mare? „Pisica elenei doarme pe pernă.”",
+   "elenei",
+   [
+    "doarme",
+    "pe",
+    "pernă"
+   ],
+   "Elenei este un nume."
+  ],
+  [
+   "Ce cuvânt trebuie scris cu literă mare? „Vara mergem cu toții la constanța.”",
+   "constanța",
+   [
+    "cu",
+    "toții",
+    "la"
+   ],
+   "Constanța este un nume."
+  ],
+  [
+   "Ce cuvânt trebuie scris cu literă mare? „Calul bunicului se numește fulger.”",
+   "fulger",
+   [
+    "bunicului",
+    "se",
+    "numește"
+   ],
+   "Fulger este un nume."
+  ],
+  [
+   "Ce cuvânt trebuie scris cu literă mare? „Țara noastră se numește românia.”",
+   "românia",
+   [
+    "noastră",
+    "se",
+    "numește"
+   ],
+   "România este un nume."
+  ],
+  [
+   "Ce cuvânt trebuie scris cu literă mare? „Ana și maria sunt surori.”",
+   "maria",
+   [
+    "și",
+    "sunt",
+    "surori"
+   ],
+   "Maria este un nume."
+  ],
+  [
+   "Ce cuvânt trebuie scris cu literă mare? „Am un hamster pe nume riki.”",
+   "riki",
+   [
+    "hamster",
+    "pe",
+    "nume"
+   ],
+   "Riki este un nume."
+  ],
+  [
+   "Ce cuvânt trebuie scris cu literă mare? „Unchiul meu locuiește în iași.”",
+   "iași",
+   [
+    "meu",
+    "locuiește",
+    "în"
+   ],
+   "Iași este un nume."
+  ],
+  [
+   "Câte cuvinte trebuie scrise cu literă mare? „ana și mihai locuiesc în iași.”",
+   "trei",
+   [
+    "una",
+    "două",
+    "patru"
+   ],
+   "Ana, Mihai și Iași."
+  ],
+  [
+   "Câte cuvinte trebuie scrise cu literă mare? „bobi este cățelul lui radu.”",
+   "două",
+   [
+    "una",
+    "trei",
+    "patru"
+   ],
+   "Bobi și Radu."
+  ],
+  [
+   "Câte cuvinte trebuie scrise cu literă mare? „mergem la bunici, în satul vama.”",
+   "două",
+   [
+    "una",
+    "trei",
+    "patru"
+   ],
+   "Mergem (început) și Vama."
+  ],
+  [
+   "Câte cuvinte trebuie scrise cu literă mare? „elena și ioana au o pisică, pe miți.”",
+   "trei",
+   [
+    "una",
+    "două",
+    "patru"
+   ],
+   "Elena, Ioana și Miți."
+  ],
+  [
+   "Câte cuvinte trebuie scrise cu literă mare? „tudor a văzut dunărea la galați.”",
+   "trei",
+   [
+    "una",
+    "două",
+    "patru"
+   ],
+   "Tudor, Dunărea și Galați."
+  ],
+  [
+   "Câte cuvinte trebuie scrise cu literă mare? „pisica doarme pe covor.”",
+   "una",
+   [
+    "două",
+    "trei",
+    "patru"
+   ],
+   "Doar primul cuvânt."
+  ],
+  [
+   "Ce este Timișoara?",
+   "un oraș",
+   [
+    "un râu",
+    "un sat mic",
+    "o fată"
+   ],
+   "Timișoara este un oraș."
+  ],
+  [
+   "Ce este Mureș?",
+   "un râu",
+   [
+    "o pisică",
+    "o țară",
+    "un băiat"
+   ],
+   "Mureșul este un râu."
+  ],
+  [
+   "Ce este Ilinca?",
+   "o fată",
+   [
+    "un oraș",
+    "un râu",
+    "o țară"
+   ],
+   "Ilinca este un nume de fată."
+  ],
+  [
+   "Ce este România?",
+   "o țară",
+   [
+    "un râu",
+    "un oraș",
+    "un sat"
+   ],
+   "România este țara noastră."
+  ],
+  [
+   "Ce este Joiana, în povestea bunicului?",
+   "o vacă",
+   [
+    "un oraș",
+    "un râu",
+    "o țară"
+   ],
+   "Joiana este numele vacii.",
+   "🐄"
+  ],
+  [
+   "Ce este Dunărea?",
+   "un râu (fluviu)",
+   [
+    "un oraș",
+    "un sat",
+    "o fată"
+   ],
+   "Dunărea este un fluviu mare."
+  ],
+  [
+   "De ce scriem „Grivei” cu literă mare?",
+   "e numele unui câine",
+   [
+    "e un cuvânt lung",
+    "e la sfârșit",
+    "e un animal sălbatic"
+   ],
+   "Numele animalelor încep cu literă mare.",
+   "🐕"
+  ],
+  [
+   "De ce scriem „Sibiu” cu literă mare?",
+   "e numele unui oraș",
+   [
+    "e un cuvânt scurt",
+    "e un râu",
+    "e început de rând"
+   ],
+   "Numele orașelor încep cu literă mare."
+  ],
+  [
+   "De ce scriem „câine” cu literă mică în „Am un câine.”?",
+   "nu e un nume",
+   [
+    "e un cuvânt scurt",
+    "e la sfârșit",
+    "e un animal mic"
+   ],
+   "Câine numește orice câine; nu e un nume anume."
+  ],
+  [
+   "Ce cuvânt e scris greșit în „Ana are o Pisică.”?",
+   "Pisică",
+   [
+    "Ana",
+    "are",
+    "o"
+   ],
+   "Pisică nu e un nume."
+  ],
+  [
+   "Ce cuvânt e scris greșit în „Mihai merge la Școală.”?",
+   "Școală",
+   [
+    "Mihai",
+    "merge",
+    "la"
+   ],
+   "Școală nu e un nume."
+  ],
+  [
+   "Ce cuvânt e scris greșit în „Ionel are un cal pe nume roibu.”?",
+   "roibu",
+   [
+    "Ionel",
+    "cal",
+    "nume"
+   ],
+   "Roibu este numele calului.",
+   "🐴"
+  ],
+  [
+   "Ce cuvânt e scris greșit în „Am mers cu Tata la Cluj.”?",
+   "Tata",
+   [
+    "Am",
+    "Cluj",
+    "mers"
+   ],
+   "Tata nu e un nume aici; Cluj este."
+  ],
+  [
+   "În „Mergem la Sibiu.” cuvântul Sibiu e scris corect.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Sibiu este numele unui oraș."
+  ],
+  [
+   "În „Am o pisică pe nume pufi.” totul e scris corect.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Pufi este un nume: Pufi.",
+   "🐈"
+  ],
+  [
+   "Numele râurilor, ca Olt și Mureș, se scriu cu literă mare.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Sunt nume de locuri."
+  ],
+  [
+   "Cuvântul „oraș” se scrie mereu cu literă mare.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Oraș nu e un nume; numele orașului, da."
+  ],
+  [
+   "Ce cuvânt trebuie scris cu literă mare? „Prietenul meu, victor, are un pisoi.”",
+   "victor",
+   [
+    "are",
+    "un",
+    "pisoi"
+   ],
+   "Victor este un nume."
+  ],
+  [
+   "Ce cuvânt trebuie scris cu literă mare? „Mătușa mea locuiește la suceava.”",
+   "suceava",
+   [
+    "mea",
+    "locuiește",
+    "la"
+   ],
+   "Suceava este un nume."
+  ],
+  [
+   "Ce cuvânt trebuie scris cu literă mare? „Am un papagal care se numește coco.”",
+   "coco",
+   [
+    "care",
+    "se",
+    "numește"
+   ],
+   "Coco este un nume."
+  ],
+  [
+   "Ce cuvânt trebuie scris cu literă mare? „Pe râul siret plutesc rațe.”",
+   "siret",
+   [
+    "râul",
+    "plutesc",
+    "rațe"
+   ],
+   "Siret este un nume."
+  ],
+  [
+   "Ce cuvânt trebuie scris cu literă mare? „Învățătoarea noastră se numește doamna popescu.”",
+   "popescu",
+   [
+    "se",
+    "numește",
+    "doamna"
+   ],
+   "Popescu este un nume."
+  ],
+  [
+   "Ce cuvânt trebuie scris cu literă mare? „Vrem să vizităm orașul timișoara.”",
+   "timișoara",
+   [
+    "să",
+    "vizităm",
+    "orașul"
+   ],
+   "Timișoara este un nume."
+  ],
+  [
+   "Ce cuvânt trebuie scris cu literă mare? „Fratele meu, luca, are șase ani.”",
+   "luca",
+   [
+    "are",
+    "șase",
+    "ani"
+   ],
+   "Luca este un nume."
+  ],
+  [
+   "Ce cuvânt trebuie scris cu literă mare? „Vaca lui moș ion dă mult lapte.”",
+   "ion",
+   [
+    "dă",
+    "mult",
+    "lapte"
+   ],
+   "Ion este un nume."
+  ],
+  [
+   "Ce cuvânt trebuie scris cu literă mare? „Ieri am vorbit la telefon cu bunica maria.”",
+   "maria",
+   [
+    "telefon",
+    "cu",
+    "bunica"
+   ],
+   "Maria este un nume."
+  ],
+  [
+   "Ce cuvânt trebuie scris cu literă mare? „Am văzut munții bucegi din tren.”",
+   "bucegi",
+   [
+    "munții",
+    "din",
+    "tren"
+   ],
+   "Bucegi este un nume."
+  ],
+  [
+   "Câte cuvinte trebuie scrise cu literă mare? „vara, maria merge la mare, la mangalia.”",
+   "trei",
+   [
+    "una",
+    "două",
+    "patru"
+   ],
+   "Vara (început), Maria și Mangalia."
+  ],
+  [
+   "Câte cuvinte trebuie scrise cu literă mare? „câinele lui dan se numește lăbuș.”",
+   "trei",
+   [
+    "una",
+    "două",
+    "patru"
+   ],
+   "Câinele (început), Dan și Lăbuș."
+  ],
+  [
+   "Câte cuvinte trebuie scrise cu literă mare? „bianca are o pisică albă.”",
+   "una",
+   [
+    "două",
+    "trei",
+    "patru"
+   ],
+   "Doar Bianca, care e și primul cuvânt."
+  ],
+  [
+   "Câte cuvinte trebuie scrise cu literă mare? „mergem la sibiu cu mașina.”",
+   "două",
+   [
+    "una",
+    "trei",
+    "patru"
+   ],
+   "Mergem (început) și Sibiu."
+  ],
+  [
+   "De ce scriem „Dunărea” cu literă mare?",
+   "e numele unui râu",
+   [
+    "e un cuvânt lung",
+    "e la sfârșit",
+    "e o țară"
+   ],
+   "Numele râurilor încep cu literă mare."
+  ],
+  [
+   "De ce scriem „Tudor” cu literă mare?",
+   "e numele unui băiat",
+   [
+    "e un cuvânt greu",
+    "e un oraș",
+    "e la mijloc"
+   ],
+   "Numele oamenilor încep cu literă mare."
+  ],
+  [
+   "De ce scriem „sat” cu literă mică în „Bunica stă la sat.”?",
+   "nu e un nume anume",
+   [
+    "e un cuvânt scurt",
+    "e la sfârșit",
+    "e un loc mic"
+   ],
+   "Sat numește orice sat."
+  ],
+  [
+   "Ce cuvânt e scris greșit în „Am un Cățel pe nume Bobi.”?",
+   "Cățel",
+   [
+    "Am",
+    "Bobi",
+    "nume"
+   ],
+   "Cățel nu e un nume."
+  ],
+  [
+   "Ce cuvânt e scris greșit în „Locuim în Oraș, la Brașov.”?",
+   "Oraș",
+   [
+    "Locuim",
+    "Brașov",
+    "la"
+   ],
+   "Oraș nu e un nume; Brașov este."
+  ],
+  [
+   "Ce cuvânt e scris greșit în „Sora mea, Ana, are o Păpușă.”?",
+   "Păpușă",
+   [
+    "Sora",
+    "Ana",
+    "mea"
+   ],
+   "Păpușă nu e un nume."
+  ]
+ ],
+ "greu": [
+  [
+   "„Calul meu se numește fulger. Aseară a fost un fulger.” Ce cuvânt scriem cu literă mare?",
+   "primul fulger",
+   [
+    "al doilea fulger",
+    "amândouă",
+    "niciunul"
+   ],
+   "Primul este numele calului; al doilea e fulgerul de pe cer.",
+   "⚡"
+  ],
+  [
+   "„Pisica mea, mura, a mâncat o mură.” Ce cuvânt scriem cu literă mare?",
+   "prima mura",
+   [
+    "a doua mură",
+    "amândouă",
+    "niciunul"
+   ],
+   "Mura este numele pisicii; mura e un fruct.",
+   "🐈"
+  ],
+  [
+   "„Cățelul nostru, fulg, se joacă cu un fulg de zăpadă.” Ce cuvânt scriem cu literă mare?",
+   "primul fulg",
+   [
+    "al doilea fulg",
+    "amândouă",
+    "niciunul"
+   ],
+   "Fulg este numele cățelului.",
+   "❄️"
+  ],
+  [
+   "„Bunica, floarea, udă o floare.” Ce cuvânt scriem cu literă mare?",
+   "primul floarea",
+   [
+    "al doilea floare",
+    "amândouă",
+    "niciunul"
+   ],
+   "Floarea este numele bunicii.",
+   "🌸"
+  ],
+  [
+   "„Vaca bunicului se numește steluța. Pe cer e o steluță.” Ce cuvânt scriem cu literă mare?",
+   "primul steluța",
+   [
+    "al doilea steluță",
+    "amândouă",
+    "niciunul"
+   ],
+   "Steluța este numele vacii.",
+   "⭐"
+  ],
+  [
+   "„Am un iepuraș pe nume ursu. El nu seamănă cu un urs.” Ce cuvânt scriem cu literă mare?",
+   "ursu",
+   [
+    "urs",
+    "iepuraș",
+    "nume"
+   ],
+   "Ursu este numele iepurașului.",
+   "🐰"
+  ],
+  [
+   "Câte greșeli sunt? „Matei și sora lui, ilinca, merg la bunici, în sibiu.”",
+   "două",
+   [
+    "una",
+    "trei",
+    "nicio greșeală"
+   ],
+   "Ilinca și Sibiu trebuie cu literă mare."
+  ],
+  [
+   "Câte greșeli sunt? „Radu are un cățel, Bobi. Ei locuiesc în Iași.”",
+   "nicio greșeală",
+   [
+    "una",
+    "două",
+    "trei"
+   ],
+   "Toate numele au literă mare."
+  ],
+  [
+   "Câte greșeli sunt? „ana a văzut dunărea la tulcea.”",
+   "trei",
+   [
+    "una",
+    "două",
+    "patru"
+   ],
+   "Ana, Dunărea și Tulcea."
+  ],
+  [
+   "Câte greșeli sunt? „Sara are o Pisică pe nume Miți.”",
+   "una",
+   [
+    "două",
+    "trei",
+    "nicio greșeală"
+   ],
+   "Pisică nu e un nume: pisică."
+  ],
+  [
+   "Câte greșeli sunt? „Bunicul din Vama are o Vacă și un Cal.”",
+   "două",
+   [
+    "una",
+    "trei",
+    "nicio greșeală"
+   ],
+   "Vacă și cal nu sunt nume."
+  ],
+  [
+   "Care cuvânt NU este un nume?",
+   "orașul",
+   [
+    "Cluj",
+    "Mihai",
+    "Azorel"
+   ],
+   "Orașul numește orice oraș."
+  ],
+  [
+   "Care cuvânt NU este un nume?",
+   "râul",
+   [
+    "Olt",
+    "Prut",
+    "Siret"
+   ],
+   "Râul numește orice râu."
+  ],
+  [
+   "Care cuvânt NU este un nume?",
+   "fetița",
+   [
+    "Ilinca",
+    "Sara",
+    "Bianca"
+   ],
+   "Fetița numește orice fată."
+  ],
+  [
+   "Care grup are doar cuvinte scrise cu literă mare, oriunde în propoziție?",
+   "Mihai, Iași, Grivei",
+   [
+    "Mihai, oraș, Grivei",
+    "băiat, Iași, câine",
+    "fată, râu, cal"
+   ],
+   "Toate sunt nume."
+  ],
+  [
+   "Care grup are doar cuvinte scrise cu literă mică, în mijlocul propoziției?",
+   "pisică, sat, râu",
+   [
+    "pisică, Sibiu, râu",
+    "Ana, sat, râu",
+    "Miți, Olt, Ana"
+   ],
+   "Niciunul nu e un nume."
+  ],
+  [
+   "Elena scrie: „Am fost la mare, la constanța.” Ce corectează?",
+   "constanța, cu literă mare",
+   [
+    "mare, cu literă mare",
+    "Am, cu literă mică",
+    "nimic, e corect"
+   ],
+   "Constanța e un oraș."
+  ],
+  [
+   "Mihai scrie: „Râul Olt trece prin Sibiu.” Ce corectează?",
+   "nimic, e corect",
+   [
+    "Râul, cu literă mică",
+    "Olt, cu literă mică",
+    "Sibiu, cu literă mică"
+   ],
+   "Râul e primul cuvânt; Olt și Sibiu sunt nume."
+  ],
+  [
+   "Ioana scrie: „Cățelul Meu se numește Lăbuș.” Ce corectează?",
+   "Meu, cu literă mică",
+   [
+    "Lăbuș, cu literă mică",
+    "Cățelul, cu literă mică",
+    "nimic, e corect"
+   ],
+   "Meu nu e nume și nu e la început."
+  ],
+  [
+   "Ce scriem cu literă mare: numele cățelului sau cuvântul „cățel”?",
+   "numele cățelului",
+   [
+    "cuvântul cățel",
+    "amândouă",
+    "niciunul"
+   ],
+   "Doar numele, de exemplu Azorel.",
+   "🐶"
+  ],
+  [
+   "„Mergem la ___ să vedem marea.” Ce cuvânt se potrivește și cum îl scriem?",
+   "Constanța, cu literă mare",
+   [
+    "constanța, cu literă mică",
+    "oraș, cu literă mare",
+    "Mare, cu literă mare"
+   ],
+   "Numele orașului se scrie cu literă mare.",
+   "🌊"
+  ],
+  [
+   "„Prietena mea se numește ___.” Ce completare e scrisă corect?",
+   "Bianca",
+   [
+    "fată",
+    "prietena",
+    "colega"
+   ],
+   "Aici trebuie un nume, cu literă mare."
+  ],
+  [
+   "„Pe râul ___ plutește o barcă.” Ce completare e un nume de râu?",
+   "Mureș",
+   [
+    "Mureșan",
+    "Mihai",
+    "Brașov"
+   ],
+   "Mureș este un râu.",
+   "🚣"
+  ],
+  [
+   "În „Floarea udă florile.” cuvântul Floarea poate fi numele unei fete.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Floarea este și nume de fată.",
+   "🌸"
+  ],
+  [
+   "În „Am văzut un urs.” cuvântul urs trebuie scris cu literă mare.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Urs nu e un nume aici.",
+   "🐻"
+  ],
+  [
+   "În „Satul bunicii se numește Vama.” sunt două cuvinte cu literă mare.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Satul (început) și Vama (nume)."
+  ],
+  [
+   "În „Eu și andrei mergem în parc.” totul e scris corect.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Andrei este un nume: Andrei."
+  ],
+  [
+   "„Bujor a cules un bujor din grădină.” Ce cuvânt e un nume de băiat?",
+   "primul bujor",
+   [
+    "al doilea bujor",
+    "amândouă",
+    "grădină"
+   ],
+   "Bujor de la început e băiatul; al doilea e floarea.",
+   "🌺"
+  ],
+  [
+   "„Viorica a găsit o viorică în pădure.” Ce cuvânt e scris cu literă mare pentru că e un nume?",
+   "Viorica",
+   [
+    "viorică",
+    "pădure",
+    "niciunul"
+   ],
+   "Viorica e numele fetei; viorica e o floare.",
+   "💐"
+  ],
+  [
+   "„Brândușa a văzut o brândușă.” Ce cuvânt scriem cu literă mică?",
+   "a doua brândușă",
+   [
+    "prima Brândușa",
+    "amândouă",
+    "niciunul"
+   ],
+   "A doua este floarea.",
+   "🌸"
+  ],
+  [
+   "„Pisica noastră, codiță, își mișcă codița.” Ce cuvânt scriem cu literă mare?",
+   "primul codiță",
+   [
+    "al doilea codița",
+    "amândouă",
+    "pisica"
+   ],
+   "Codiță e numele pisicii.",
+   "🐈"
+  ],
+  [
+   "„Câinele meu se numește norocel. Azi am avut noroc.” Ce cuvânt scriem cu literă mare?",
+   "norocel",
+   [
+    "noroc",
+    "meu",
+    "azi"
+   ],
+   "Norocel e numele câinelui.",
+   "🐕"
+  ],
+  [
+   "Câte greșeli sunt? „Tata și Unchiul meu au pescuit pe Olt.”",
+   "una",
+   [
+    "două",
+    "trei",
+    "nicio greșeală"
+   ],
+   "Unchiul nu e nume: unchiul."
+  ],
+  [
+   "Câte greșeli sunt? „victor și luca locuiesc în cluj.”",
+   "trei",
+   [
+    "una",
+    "două",
+    "patru"
+   ],
+   "Victor, Luca și Cluj."
+  ],
+  [
+   "Câte greșeli sunt? „Bunica Elena are o grădină în Rășinari.”",
+   "nicio greșeală",
+   [
+    "una",
+    "două",
+    "trei"
+   ],
+   "Bunica e la început, Elena și Rășinari sunt nume."
+  ],
+  [
+   "Câte greșeli sunt? „Matei are un Câine, pe Azorel, și o pisică, pe miți.”",
+   "două",
+   [
+    "una",
+    "trei",
+    "nicio greșeală"
+   ],
+   "câine cu literă mică, Miți cu literă mare."
+  ],
+  [
+   "Andrei scrie: „Am vizitat Muzeul Satului din București.” Ce cuvânt e sigur un nume de oraș?",
+   "București",
+   [
+    "Muzeul",
+    "Satului",
+    "Am"
+   ],
+   "București este capitala României."
+  ],
+  [
+   "Radu scrie: „Pe drumul spre Iași am văzut râul Prut.” Ce corectează?",
+   "nimic, e corect",
+   [
+    "râul, cu literă mare",
+    "Prut, cu literă mică",
+    "Iași, cu literă mică"
+   ],
+   "Iași și Prut sunt nume; râul nu e nume."
+  ],
+  [
+   "Sara scrie: „Iepurașul meu, Pufi, mănâncă Morcovi.” Ce corectează?",
+   "Morcovi, cu literă mică",
+   [
+    "Pufi, cu literă mică",
+    "Iepurașul, cu literă mică",
+    "nimic, e corect"
+   ],
+   "Morcovi nu e un nume."
+  ],
+  [
+   "Ana scrie: „În vacanță am fost la bunici, în satul Vama.” Ce corectează?",
+   "nimic, e corect",
+   [
+    "satul, cu literă mare",
+    "Vama, cu literă mică",
+    "bunici, cu literă mare"
+   ],
+   "Vama este numele satului."
+  ],
+  [
+   "Mihai scrie: „Tudor și Sora lui merg la Școală.” Ce corectează?",
+   "Sora și Școală, cu literă mică",
+   [
+    "Tudor, cu literă mică",
+    "doar Școală, cu literă mică",
+    "nimic, e corect"
+   ],
+   "Sora și școală nu sunt nume."
+  ],
+  [
+   "Care cuvânt NU este un nume?",
+   "cățelușul",
+   [
+    "Grivei",
+    "Lăbuș",
+    "Azorel"
+   ],
+   "Cățelușul numește orice cățel."
+  ],
+  [
+   "Care cuvânt NU este un nume?",
+   "satul",
+   [
+    "Vama",
+    "Rășinari",
+    "Sibiu"
+   ],
+   "Satul numește orice sat."
+  ],
+  [
+   "Care cuvânt este un nume?",
+   "Siret",
+   [
+    "râul",
+    "apa",
+    "malul"
+   ],
+   "Siret este numele unui râu."
+  ],
+  [
+   "Care cuvânt este un nume?",
+   "Constanța",
+   [
+    "marea",
+    "plaja",
+    "nisipul"
+   ],
+   "Constanța este numele unui oraș."
+  ],
+  [
+   "Ce au la fel Olt, Mureș și Prut?",
+   "sunt nume de râuri",
+   [
+    "sunt nume de orașe",
+    "sunt nume de copii",
+    "sunt nume de animale"
+   ],
+   "Toate sunt râuri din România."
+  ],
+  [
+   "Ce au la fel Cluj, Iași și Sibiu?",
+   "sunt nume de orașe",
+   [
+    "sunt nume de râuri",
+    "sunt nume de copii",
+    "sunt nume de animale"
+   ],
+   "Toate sunt orașe."
+  ],
+  [
+   "Ce au la fel Azorel, Grivei și Lăbuș?",
+   "sunt nume de câini",
+   [
+    "sunt nume de orașe",
+    "sunt nume de râuri",
+    "sunt nume de flori"
+   ],
+   "Toate sunt nume de câini din povești.",
+   "🐶"
+  ],
+  [
+   "„Am un câine și o pisică.” De ce nu e nicio literă mare la mijloc?",
+   "nu sunt nume",
+   [
+    "e o propoziție scurtă",
+    "animalele sunt mici",
+    "e o greșeală"
+   ],
+   "Câine și pisică nu sunt nume."
+  ],
+  [
+   "„Am un câine, pe Rex, și o pisică, pe Tina.” Câte litere mari sunt?",
+   "trei",
+   [
+    "una",
+    "două",
+    "patru"
+   ],
+   "Am (început), Rex și Tina.",
+   "🐕"
+  ],
+  [
+   "În „Mergem la mare.” cuvântul mare trebuie scris cu literă mare.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Marea nu e un nume aici.",
+   "🌊"
+  ],
+  [
+   "În „Ion are un cal, pe Fulger.” sunt trei litere mari.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Sunt două: Ion și Fulger.",
+   "🐴"
+  ],
+  [
+   "„În grădina lui moș Vasile e un măr. Mărul are mere dulci.” Ce cuvânt e un nume?",
+   "Vasile",
+   [
+    "Mărul",
+    "grădina",
+    "mere"
+   ],
+   "Mărul are literă mare doar pentru că începe propoziția.",
+   "🍎"
+  ],
+  [
+   "„Pisica Mara stă pe gard. Mara toarce.” De ce are „Mara” literă mare de două ori?",
+   "e numele pisicii",
+   [
+    "e prima dată la început",
+    "e un cuvânt scurt",
+    "e o greșeală"
+   ],
+   "Numele are mereu literă mare.",
+   "🐈"
+  ],
+  [
+   "Ce propoziție are un singur nume?",
+   "Bunicul are o vacă, pe Joiana.",
+   [
+    "Ana și Dan au o vacă.",
+    "Vaca Joiana e la Vama.",
+    "Mihai a mers la Iași."
+   ],
+   "Bunicul nu e nume; Joiana este.",
+   "🐄"
+  ]
+ ]
+}

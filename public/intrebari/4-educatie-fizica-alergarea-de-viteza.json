@@ -1,0 +1,1662 @@
+{
+ "id": "4-educatie-fizica-alergarea-de-viteza",
+ "titlu": "Alergarea de viteză: startul din picioare, pasul de accelerare, pasul lansat",
+ "clasa": 4,
+ "materie": "educatie-fizica",
+ "usor": [
+  [
+   "Alergarea de viteză se mai numește...",
+   "sprint",
+   [
+    "maraton",
+    "semifond",
+    "ștafetă lungă"
+   ],
+   "Sprintul este alergarea de viteză, pe distanță scurtă."
+  ],
+  [
+   "Alergarea de viteză este o probă de...",
+   "atletism",
+   [
+    "gimnastică",
+    "înot",
+    "handbal"
+   ],
+   "Atletismul are probe de alergare, sărituri și aruncări."
+  ],
+  [
+   "Care este prima fază a unei curse de viteză?",
+   "startul",
+   [
+    "sosirea",
+    "accelerarea",
+    "viteza cea mai mare"
+   ],
+   "Cursa începe cu startul."
+  ],
+  [
+   "Care este ultima fază a cursei de viteză?",
+   "sosirea",
+   [
+    "startul",
+    "accelerarea",
+    "încălzirea"
+   ],
+   "Ultima fază este sosirea."
+  ],
+  [
+   "Câte faze are o cursă de viteză?",
+   "4",
+   [
+    "2",
+    "3",
+    "6"
+   ],
+   "Start, accelerare, viteză maximă, sosire."
+  ],
+  [
+   "Clipa în care ambele picioare sunt în aer se numește...",
+   "faza de zbor",
+   [
+    "faza de sprijin",
+    "startul",
+    "sosirea"
+   ],
+   "După împingere, corpul zboară o clipă."
+  ],
+  [
+   "La mers, un picior atinge mereu solul.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "La mers nu există fază de zbor."
+  ],
+  [
+   "La alergare există o clipă cu ambele picioare în aer.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Aceasta e faza de zbor."
+  ],
+  [
+   "Ce comandă urmează după „Pe locuri”?",
+   "Gata",
+   [
+    "Start",
+    "Stop",
+    "Hai"
+   ],
+   "Pe locuri, Gata, apoi semnalul."
+  ],
+  [
+   "Care e prima comandă a startului din picioare?",
+   "Pe locuri",
+   [
+    "Gata",
+    "Start",
+    "Fluier"
+   ],
+   "Întâi „Pe locuri”, când vii la linie."
+  ],
+  [
+   "La pasul de viteză, calci pe...",
+   "pingea",
+   [
+    "călcâi",
+    "marginea tălpii",
+    "toată talpa, apăsat"
+   ],
+   "Pe pingea pasul e elastic și rapid."
+  ],
+  [
+   "Pingeaua este partea...",
+   "din față a tălpii",
+   [
+    "din spate a tălpii",
+    "de sus a piciorului",
+    "din mijlocul gambei"
+   ],
+   "Pingeaua e partea din față a tălpii."
+  ],
+  [
+   "La „Pe locuri”, piciorul mai puternic stă...",
+   "în față",
+   [
+    "în spate",
+    "lângă celălalt",
+    "ridicat în aer"
+   ],
+   "Piciorul puternic stă în față, lângă linie."
+  ],
+  [
+   "Brațele la alergare sunt...",
+   "îndoite din cot",
+   [
+    "întinse drept",
+    "ținute la spate",
+    "ridicate sus"
+   ],
+   "Brațele sunt îndoite și lucrează opus picioarelor."
+  ],
+  [
+   "Brațele lucrează ... picioarelor.",
+   "opus",
+   [
+    "la fel cu",
+    "după",
+    "înaintea"
+   ],
+   "Brațul stâng merge înainte cu piciorul drept."
+  ],
+  [
+   "Înainte de orice alergare facem...",
+   "încălzirea",
+   [
+    "sosirea",
+    "duș",
+    "pauza de masă"
+   ],
+   "Înainte de orice alergare ne încălzim."
+  ],
+  [
+   "Plecarea înainte de semnal se numește...",
+   "start greșit",
+   [
+    "start bun",
+    "sosire",
+    "accelerare"
+   ],
+   "Cine pleacă înainte de semnal face start greșit."
+  ],
+  [
+   "După un start greșit, startul se...",
+   "reia",
+   [
+    "anulează cursa",
+    "câștigă",
+    "termină"
+   ],
+   "Toți revin la linie și startul se reia."
+  ],
+  [
+   "Ce poate fi semnalul de start?",
+   "fluierul",
+   [
+    "un strigăt de la public",
+    "o minge aruncată",
+    "o lumină de acasă"
+   ],
+   "Fluierul, bătaia din palme sau cuvântul „Start”."
+  ],
+  [
+   "La accelerare, primii pași sunt...",
+   "scurți și repezi",
+   [
+    "lungi și rari",
+    "lenți",
+    "înapoi"
+   ],
+   "Primii pași sunt scurți și foarte repezi."
+  ],
+  [
+   "La sosire, ce aplecăm înainte?",
+   "pieptul",
+   [
+    "capul în jos",
+    "un picior",
+    "brațele"
+   ],
+   "Pieptul aplecat trece primul linia."
+  ],
+  [
+   "Unde încetinim după cursă?",
+   "după linie",
+   [
+    "înainte de linie",
+    "la jumătate",
+    "la start"
+   ],
+   "Încetinim abia după linie, treptat."
+  ],
+  [
+   "Fiecare alergător rămâne pe...",
+   "culoarul lui",
+   [
+    "culoarul vecinului",
+    "mijlocul pistei",
+    "iarbă"
+   ],
+   "De la start până după sosire, fiecare pe culoarul lui."
+  ],
+  [
+   "Ana: 10 secunde, Mihai: 9 secunde, la 50 m. Cine a fost mai rapid?",
+   "Mihai",
+   [
+    "Ana",
+    "la fel",
+    "nu se știe"
+   ],
+   "Timpul mai mic înseamnă viteză mai mare."
+  ],
+  [
+   "La viteză, câștigă cine are timpul...",
+   "cel mai mic",
+   [
+    "cel mai mare",
+    "egal cu 10",
+    "rotund"
+   ],
+   "Timpul mai mic = mai rapid."
+  ],
+  [
+   "Cu ce măsoară profesorul timpul cursei?",
+   "cronometrul",
+   [
+    "rigla",
+    "cântarul",
+    "termometrul"
+   ],
+   "Profesorul pornește și oprește cronometrul."
+  ],
+  [
+   "Alergăm cu șiretul...",
+   "legat",
+   [
+    "dezlegat",
+    "în buzunar",
+    "lung pe jos"
+   ],
+   "Șiretul dezlegat ne poate împiedica."
+  ],
+  [
+   "Alergăm pe teren...",
+   "uscat",
+   [
+    "ud",
+    "cu gheață",
+    "cu pietre"
+   ],
+   "Pe teren ud alunecăm."
+  ],
+  [
+   "Între alergări facem pauze cu...",
+   "mers",
+   [
+    "sprint",
+    "sărituri",
+    "rostogoliri"
+   ],
+   "Pauza cu mers ne odihnește."
+  ],
+  [
+   "Ce faci dacă te doare piciorul în cursă?",
+   "mă opresc și spun",
+   [
+    "alerg mai tare",
+    "ascund durerea",
+    "sar peste linie"
+   ],
+   "Nu continuăm cu durere."
+  ],
+  [
+   "Unde ne antrenăm la viteză în afara orei?",
+   "în parc, cu un adult",
+   [
+    "pe stradă",
+    "pe scări",
+    "printre mașini"
+   ],
+   "Pe un loc liber și sigur, cu un adult."
+  ],
+  [
+   "Exercițiul care învață împingerea pe pingea este...",
+   "jocul de gleznă",
+   [
+    "pasul săltat",
+    "genunchii sus",
+    "alergarea lansată"
+   ],
+   "La jocul de gleznă, glezna lucrează ca un arc."
+  ],
+  [
+   "Exercițiul „genunchii sus” pregătește...",
+   "avântul piciorului",
+   [
+    "aterizarea",
+    "respirația",
+    "aruncarea"
+   ],
+   "Genunchiul urcă înainte și sus."
+  ],
+  [
+   "Pasul săltat învață...",
+   "desprinderea",
+   [
+    "aterizarea pe călcâi",
+    "mersul",
+    "căderea"
+   ],
+   "Pasul săltat învață desprinderea."
+  ],
+  [
+   "Pornești încet și crești viteza. Ce exercițiu e?",
+   "alergarea accelerată",
+   [
+    "alergarea lansată",
+    "jocul de gleznă",
+    "pasul săltat"
+   ],
+   "Viteza crește treptat."
+  ],
+  [
+   "Pasul cu care viteza crește după start se numește...",
+   "pasul de accelerare",
+   [
+    "pasul lansat",
+    "pasul de mers",
+    "pasul săltat"
+   ],
+   "Accelerarea: viteza crește."
+  ],
+  [
+   "Pasul cu care alergăm la viteza cea mai mare se numește...",
+   "pasul lansat",
+   [
+    "pasul de accelerare",
+    "pasul de start",
+    "pasul de mers"
+   ],
+   "Pasul lansat: viteza cea mai mare."
+  ],
+  [
+   "Frecvența pașilor arată...",
+   "cât de des pășim",
+   [
+    "cât de lungi sunt pașii",
+    "cât de înalți suntem",
+    "câte ture facem"
+   ],
+   "Frecvența: cât de des pășim."
+  ],
+  [
+   "Sprintul se aleargă pe distanțe...",
+   "scurte",
+   [
+    "foarte lungi",
+    "de 10 kilometri",
+    "de o zi"
+   ],
+   "Sprintul e pe distanțe scurte."
+  ],
+  [
+   "La „Gata”, genunchii sunt...",
+   "îndoiți",
+   [
+    "întinși",
+    "pe sol",
+    "lipiți"
+   ],
+   "La „Gata” îndoim genunchii."
+  ],
+  [
+   "La „Gata”, trunchiul e...",
+   "aplecat înainte",
+   [
+    "drept, pe spate",
+    "culcat",
+    "răsucit"
+   ],
+   "Aplecăm trunchiul înainte."
+  ],
+  [
+   "La sprint, umerii sunt...",
+   "relaxați",
+   [
+    "ridicați spre urechi",
+    "încordați",
+    "strânși"
+   ],
+   "Umerii relaxați ne ajută să alergăm liber."
+  ],
+  [
+   "La sprint, privirea merge...",
+   "înainte, spre sosire",
+   [
+    "în spate",
+    "în jos, la picioare",
+    "spre public"
+   ],
+   "Privim spre sosire."
+  ],
+  [
+   "O distanță des alergată la școală este de...",
+   "50 m",
+   [
+    "5 km",
+    "2 m",
+    "1000 km"
+   ],
+   "De exemplu, 50 de metri."
+  ],
+  [
+   "Mâinile la sprint stau...",
+   "ușor închise",
+   [
+    "strânse pumn",
+    "deschise, rigide",
+    "în buzunar"
+   ],
+   "Mâinile ușor închise, fără încordare."
+  ],
+  [
+   "Atletismul are probe de alergare, sărituri și...",
+   "aruncări",
+   [
+    "înot",
+    "pase",
+    "dribling"
+   ],
+   "Alergare, sărituri, aruncări."
+  ],
+  [
+   "Piciorul din față la start stă chiar în spatele liniei, fără s-o atingă.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Nu atingem linia de start."
+  ],
+  [
+   "Alergarea de viteză e pe distanță lungă.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Sprintul e pe distanță scurtă."
+  ],
+  [
+   "La ce fază a cursei aplecăm pieptul înainte?",
+   "sosirea",
+   [
+    "startul",
+    "accelerarea",
+    "încălzirea"
+   ],
+   "Pieptul aplecat trece primul linia."
+  ],
+  [
+   "Cine dă comenzile la start?",
+   "profesorul",
+   [
+    "un spectator",
+    "alergătorul",
+    "publicul"
+   ],
+   "Profesorul dă comenzile și semnalul."
+  ],
+  [
+   "La sprint alergăm cu toată...",
+   "puterea",
+   [
+    "încetineala",
+    "oboseala",
+    "grija la public"
+   ],
+   "Sprintul se aleargă cu toată puterea."
+  ],
+  [
+   "Bătaia din palme poate fi semnal de start.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Fluierul, bătaia din palme sau „Start”."
+  ],
+  [
+   "Ce parte a piciorului urcă sus la pasul de viteză?",
+   "genunchiul",
+   [
+    "călcâiul",
+    "glezna",
+    "degetul mare"
+   ],
+   "Genunchiul urcă sus."
+  ],
+  [
+   "Ce probe are atletismul?",
+   "alergări, sărituri, aruncări",
+   [
+    "doar fotbal",
+    "doar înot",
+    "dansuri"
+   ],
+   "Atletismul: alergare, sărituri, aruncări."
+  ],
+  [
+   "Când suntem pe culoar, alergăm...",
+   "drept, pe culoarul nostru",
+   [
+    "în zigzag",
+    "pe culoarul vecinului",
+    "înapoi"
+   ],
+   "Fiecare pe culoarul lui."
+  ],
+  [
+   "Ce cuvânt poate fi semnalul de pornire?",
+   "Start",
+   [
+    "Stop",
+    "Gata",
+    "Pauză"
+   ],
+   "Fluierul, palmele sau cuvântul „Start”."
+  ]
+ ],
+ "normal": [
+  [
+   "Prin ce se deosebește alergarea de mers?",
+   "are fază de zbor",
+   [
+    "e mai lentă",
+    "nu folosim brațele",
+    "se face pe călcâie"
+   ],
+   "La alergare, o clipă, ambele picioare sunt în aer."
+  ],
+  [
+   "Care sunt cele două momente ale pasului alergător?",
+   "sprijinul și zborul",
+   [
+    "startul și sosirea",
+    "mersul și săritura",
+    "îndoirea și răsucirea"
+   ],
+   "Pasul alergător: sprijin și zbor."
+  ],
+  [
+   "Ordinea la sprijin: talpa aterizează pe pingea, genunchiul cedează, apoi...",
+   "piciorul împinge",
+   [
+    "piciorul se oprește",
+    "călcâiul apasă",
+    "corpul se așază"
+   ],
+   "Piciorul împinge și se întinde."
+  ],
+  [
+   "Viteza depinde de...",
+   "lungimea și frecvența pașilor",
+   [
+    "culoarea echipamentului",
+    "numărul de comenzi",
+    "mărimea culoarului"
+   ],
+   "Pași lungi și deși."
+  ],
+  [
+   "Pasul bun e lung din...",
+   "împingere",
+   [
+    "întinderea piciorului departe",
+    "aplecarea capului",
+    "ridicarea umerilor"
+   ],
+   "Pasul e lung din împingere."
+  ],
+  [
+   "Un coleg își întinde piciorul foarte departe în față. Ce se întâmplă?",
+   "frânează",
+   [
+    "aleargă mai repede",
+    "zboară mai mult",
+    "nu se întâmplă nimic"
+   ],
+   "Piciorul pus departe în față frânează."
+  ],
+  [
+   "La genunchii sus, ce pregătim?",
+   "avântul piciorului",
+   [
+    "aterizarea pe călcâi",
+    "startul greșit",
+    "aruncarea"
+   ],
+   "Genunchiul urcă înainte și sus."
+  ],
+  [
+   "Pendularea gambei înapoi ajută la...",
+   "revenirea piciorului",
+   [
+    "săritura în sus",
+    "oprirea",
+    "aterizarea"
+   ],
+   "Gamba vine repede înainte."
+  ],
+  [
+   "Iei viteză câțiva metri, apoi alergi la maximum între jaloane. Ce exercițiu e?",
+   "alergarea lansată",
+   [
+    "alergarea accelerată",
+    "jocul de gleznă",
+    "pasul săltat"
+   ],
+   "Intri deja în viteză în porțiunea marcată."
+  ],
+  [
+   "Cum facem exercițiile școlii alergării?",
+   "întâi corect, apoi repede",
+   [
+    "întâi repede, apoi corect",
+    "fără încălzire",
+    "fără pauze"
+   ],
+   "Întâi corect, apoi tot mai repede."
+  ],
+  [
+   "De ce piciorul mai puternic stă în față la start?",
+   "împinge primul",
+   [
+    "e mai frumos",
+    "e mai lung",
+    "nu contează"
+   ],
+   "El împinge primul și cel mai mult."
+  ],
+  [
+   "Cum afli care e piciorul tău puternic?",
+   "urc o treaptă înaltă",
+   [
+    "stau pe un picior la nesfârșit",
+    "mă uit la pantofi",
+    "întreb un coleg"
+   ],
+   "Piciorul cu care urci primul o treaptă înaltă."
+  ],
+  [
+   "La „Pe locuri”, la ce distanță stă piciorul din spate?",
+   "o talpă sau o talpă și jumătate",
+   [
+    "un metru",
+    "lângă celălalt",
+    "trei pași"
+   ],
+   "Celălalt picior stă în spate, la o talpă."
+  ],
+  [
+   "La comanda „Gata”, unde trece greutatea corpului?",
+   "pe piciorul din față",
+   [
+    "pe piciorul din spate",
+    "pe călcâie",
+    "pe brațe"
+   ],
+   "Greutatea în față ne ajută să pornim."
+  ],
+  [
+   "La „Gata”, ce braț stă înainte?",
+   "cel opus piciorului din față",
+   [
+    "cel de aceeași parte",
+    "ambele brațe",
+    "niciunul"
+   ],
+   "Brațul opus piciorului din față stă înainte."
+  ],
+  [
+   "La „Gata”, ce faci până la semnal?",
+   "rămân nemișcat",
+   [
+    "pornesc încet",
+    "mă uit în spate",
+    "sar pe loc"
+   ],
+   "Rămâi nemișcat și privești pista."
+  ],
+  [
+   "Ce picior pornește primul înainte, la semnal?",
+   "piciorul din spate",
+   [
+    "piciorul din față",
+    "amândouă deodată",
+    "niciunul"
+   ],
+   "Piciorul din față împinge, cel din spate face primul pas."
+  ],
+  [
+   "Care e ordinea corectă a startului?",
+   "Pe locuri, Gata, semnal",
+   [
+    "Gata, Pe locuri, semnal",
+    "semnal, Gata, Pe locuri",
+    "Pe locuri, semnal, Gata"
+   ],
+   "Vii la linie, te pregătești, pornești la semnal."
+  ],
+  [
+   "Un coleg pornește la „Gata”, înainte de fluier. Ce se întâmplă?",
+   "start greșit, se reia",
+   [
+    "câștigă cursa",
+    "e normal",
+    "primește un premiu"
+   ],
+   "Plecarea înainte de semnal e start greșit."
+  ],
+  [
+   "De ce ascultăm semnalul, nu-l ghicim?",
+   "să nu facem start greșit",
+   [
+    "să pornim primii",
+    "să ne odihnim",
+    "ca să fim ultimii"
+   ],
+   "Ghicind, putem pleca înainte de semnal."
+  ],
+  [
+   "Ce se întâmplă cu trunchiul în timpul accelerării?",
+   "se ridică treptat",
+   [
+    "rămâne aplecat tot timpul",
+    "se ridică brusc",
+    "se răsucește"
+   ],
+   "Pe măsură ce viteza crește, trunchiul se ridică încet."
+  ],
+  [
+   "La accelerare, pașii devin...",
+   "tot mai lungi",
+   [
+    "tot mai scurți",
+    "tot mai rari și lenți",
+    "la fel ca la start"
+   ],
+   "Pașii se lungesc treptat."
+  ],
+  [
+   "Pe ce porțiune a cursei ține accelerarea?",
+   "primii metri",
+   [
+    "ultimii metri",
+    "toată cursa",
+    "după sosire"
+   ],
+   "Accelerarea ține pe primii metri."
+  ],
+  [
+   "La pasul lansat, genunchiul urcă...",
+   "sus",
+   [
+    "puțin, aproape deloc",
+    "înapoi",
+    "lateral"
+   ],
+   "Genunchiul urcă sus."
+  ],
+  [
+   "La pasul lansat, piciorul din spate...",
+   "se întinde complet",
+   [
+    "rămâne îndoit",
+    "se târăște",
+    "se ridică lateral"
+   ],
+   "Când împinge, piciorul din spate se întinde."
+  ],
+  [
+   "Cum sunt brațele la pasul lansat?",
+   "îndoite, cam în unghi drept",
+   [
+    "întinse, pe lângă corp",
+    "sus, deasupra capului",
+    "la spate, nemișcate"
+   ],
+   "Brațele îndoite din cot, energic înainte-înapoi."
+  ],
+  [
+   "Unde calcă talpa la pasul lansat?",
+   "pe pingea, aproape sub corp",
+   [
+    "pe călcâi, departe în față",
+    "pe toată talpa, apăsat",
+    "pe marginea tălpii"
+   ],
+   "Talpa calcă pe pingea, aproape sub corp."
+  ],
+  [
+   "Cum e trunchiul la pasul lansat?",
+   "aproape drept, ușor aplecat",
+   [
+    "foarte aplecat, ca la start",
+    "lăsat pe spate",
+    "răsucit lateral"
+   ],
+   "Trunchiul e aproape drept."
+  ],
+  [
+   "Cum treci linia de sosire?",
+   "în viteză, cu pieptul înainte",
+   [
+    "încetinind înainte de linie",
+    "sărind peste linie",
+    "uitându-mă în spate"
+   ],
+   "Încetinim abia după linie."
+  ],
+  [
+   "De ce aplecăm pieptul înainte la sosire?",
+   "trece primul linia",
+   [
+    "ca să ne odihnim",
+    "ca să cădem",
+    "ca să vedem pantofii"
+   ],
+   "Pieptul aplecat trece primul linia."
+  ],
+  [
+   "Când oprește profesorul cronometrul?",
+   "când pieptul trece linia",
+   [
+    "când piciorul pleacă",
+    "la „Gata”",
+    "când te oprești de tot"
+   ],
+   "Cronometrul se oprește când pieptul trece linia."
+  ],
+  [
+   "Doi copii aleargă 50 m: unul în 11 secunde, altul în 9 secunde. Cine e mai rapid?",
+   "cel cu 9 secunde",
+   [
+    "cel cu 11 secunde",
+    "sunt la fel",
+    "cel mai înalt"
+   ],
+   "Timpul mai mic = viteză mai mare."
+  ],
+  [
+   "De ce pumnii strânși ne încetinesc?",
+   "încordează corpul",
+   [
+    "ne ajută",
+    "ne încălzesc",
+    "ne țin echilibrul"
+   ],
+   "Încordarea face pasul mai lent."
+  ],
+  [
+   "Ce pățește cine se uită în spate în cursă?",
+   "pierde viteză",
+   [
+    "aleargă mai repede",
+    "câștigă sigur",
+    "nimic"
+   ],
+   "Pierde viteză și poate ieși de pe culoar."
+  ],
+  [
+   "Un coleg calcă apăsat pe călcâie la sprint. Ce îi spui?",
+   "să calce pe pingea",
+   [
+    "să alerge pe vârfuri, sărind",
+    "să calce și mai apăsat",
+    "să meargă"
+   ],
+   "Călcâiele frânează."
+  ],
+  [
+   "Un coleg se ridică drept chiar la primul pas. Ce îi spui?",
+   "să se ridice treptat",
+   [
+    "să rămână aplecat toată cursa",
+    "să sară",
+    "să se oprească"
+   ],
+   "Trunchiul se ridică încet, în accelerare."
+  ],
+  [
+   "La ștafetă primești ștafeta de la coleg. Ce faci?",
+   "accelerez imediat",
+   [
+    "aștept să-mi trag sufletul",
+    "merg încet",
+    "mă întorc"
+   ],
+   "Fiecare clipă contează."
+  ],
+  [
+   "De ce avem loc liber de oprire după sosire?",
+   "să nu ne lovim",
+   [
+    "să ne așezăm",
+    "să sărim",
+    "ca să aplaudăm"
+   ],
+   "După sosire încetinim treptat, departe de pereți."
+  ],
+  [
+   "Pot să mă antrenez la sprint pe stradă?",
+   "nu",
+   [
+    "da"
+   ],
+   "Pe terenul de sport sau în parc, cu un adult."
+  ],
+  [
+   "Ce faci pe loc ca la „Gata”?",
+   "aplec trunchiul",
+   [
+    "mă culc",
+    "sar",
+    "stau drept"
+   ],
+   "Piciorul în față, genunchii îndoiți, trunchiul aplecat."
+  ],
+  [
+   "Ce urmează după faza de accelerare?",
+   "viteza cea mai mare",
+   [
+    "startul",
+    "încălzirea",
+    "comanda Gata"
+   ],
+   "Start, accelerare, viteza maximă, sosire."
+  ],
+  [
+   "Ce urmează după viteza cea mai mare?",
+   "sosirea",
+   [
+    "startul",
+    "accelerarea",
+    "„Pe locuri”"
+   ],
+   "Ultima fază e sosirea."
+  ],
+  [
+   "Ce faci înainte de alergarea de viteză?",
+   "mă încălzesc",
+   [
+    "alerg imediat",
+    "mă odihnesc culcat",
+    "mănânc mult"
+   ],
+   "Încălzirea vine întâi."
+  ],
+  [
+   "Pasul săltat face parte din...",
+   "școala alergării",
+   [
+    "startul din picioare",
+    "sosire",
+    "săritura în înălțime"
+   ],
+   "Exercițiile școlii alergării pregătesc pasul."
+  ],
+  [
+   "Care NU e un exercițiu al școlii alergării?",
+   "rostogolirea",
+   [
+    "jocul de gleznă",
+    "genunchii sus",
+    "pasul săltat"
+   ],
+   "Rostogolirea e la gimnastică."
+  ],
+  [
+   "La pasul lansat, viteza e cea mai mare.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Pasul lansat: viteza maximă."
+  ],
+  [
+   "Pe ce parte a corpului cade greutatea la start, după „Gata”?",
+   "în față",
+   [
+    "în spate",
+    "pe călcâie",
+    "lateral"
+   ],
+   "Greutatea e pe piciorul din față."
+  ],
+  [
+   "Ce înseamnă „sprint”?",
+   "alergare de viteză",
+   [
+    "alergare lungă, lentă",
+    "săritură în lungime",
+    "aruncare cu mingea"
+   ],
+   "Sprintul e alergarea de viteză."
+  ],
+  [
+   "Ce faci la „Pe locuri”?",
+   "vin la linie",
+   [
+    "pornesc",
+    "mă aplec mult",
+    "mă așez"
+   ],
+   "La „Pe locuri” vii la linie."
+  ],
+  [
+   "Ce faci la „Gata”?",
+   "îndoi genunchii, mă aplec",
+   [
+    "pornesc în viteză",
+    "vin la linie",
+    "trec linia"
+   ],
+   "La „Gata” îndoi genunchii și apleci trunchiul."
+  ],
+  [
+   "Care e rolul brațelor la sprint?",
+   "ajută viteza și echilibrul",
+   [
+    "nu au niciun rol",
+    "doar țin ritmul publicului",
+    "frânează"
+   ],
+   "Brațele energice ajută pasul."
+  ],
+  [
+   "Ce se întâmplă la sosire cu viteza?",
+   "rămâne mare până după linie",
+   [
+    "scade înainte de linie",
+    "devine zero la linie",
+    "crește brusc"
+   ],
+   "Încetinim abia după linie."
+  ],
+  [
+   "Ce greșește cine sare la linia de sosire?",
+   "pierde timp",
+   [
+    "câștigă timp",
+    "aleargă corect",
+    "nu greșește"
+   ],
+   "Pieptul aplecat ajunge mai repede."
+  ],
+  [
+   "Alergarea lansată se face după...",
+   "încălzire",
+   [
+    "sosire",
+    "masă",
+    "o oră de pauză"
+   ],
+   "Exercițiile se fac după încălzire."
+  ],
+  [
+   "Unde stă piciorul din spate la „Pe locuri”?",
+   "la o talpă în spate",
+   [
+    "pe linie",
+    "în față",
+    "departe, la 3 m"
+   ],
+   "La o talpă sau o talpă și jumătate."
+  ]
+ ],
+ "greu": [
+  [
+   "Ana aleargă 50 m în 10 secunde, Ioana în 12, Dan în 9. Cine e al doilea?",
+   "Ana",
+   [
+    "Ioana",
+    "Dan",
+    "toți la fel"
+   ],
+   "9 < 10 < 12: Dan, Ana, Ioana."
+  ],
+  [
+   "Patru copii: 9, 11, 10 și 12 secunde. Care timp e cel mai bun?",
+   "9 secunde",
+   [
+    "12 secunde",
+    "11 secunde",
+    "10 secunde"
+   ],
+   "Timpul cel mai mic e cel mai bun."
+  ],
+  [
+   "Mihai: 10 secunde, Ioana: 8 secunde. Cu câte secunde a fost Ioana mai rapidă?",
+   "2",
+   [
+    "18",
+    "8",
+    "1"
+   ],
+   "10 − 8 = 2."
+  ],
+  [
+   "Ordonează fazele cursei:",
+   "start, accelerare, viteză maximă, sosire",
+   [
+    "accelerare, start, sosire, viteză maximă",
+    "start, viteză maximă, accelerare, sosire",
+    "sosire, start, accelerare"
+   ],
+   "Start, accelerare, viteza cea mai mare, sosire."
+  ],
+  [
+   "Care e greșeala: „La Gata stau drept, cu greutatea pe piciorul din spate.”",
+   "trebuie aplecat, greutatea în față",
+   [
+    "nicio greșeală, e poziția bună",
+    "trebuie culcat",
+    "trebuie să sar"
+   ],
+   "La „Gata”: genunchii îndoiți, trunchiul aplecat, greutatea în față."
+  ],
+  [
+   "Dan pornește când aude „Gata”. Ce trebuia să aștepte?",
+   "semnalul",
+   [
+    "„Pe locuri”",
+    "sosirea",
+    "pauza"
+   ],
+   "După „Gata” urmează semnalul."
+  ],
+  [
+   "Startul se reia de 2 ori din cauza aceluiași copil. Ce trebuie el să facă?",
+   "să asculte semnalul",
+   [
+    "să ghicească mai bine",
+    "să plece mai devreme",
+    "să stea în spate"
+   ],
+   "Ascultăm semnalul, nu-l ghicim."
+  ],
+  [
+   "Andrei scrie cu dreapta, dar sare peste baltă cu stângul. Ce picior pune în față la start?",
+   "stângul",
+   [
+    "dreptul",
+    "ambele",
+    "oricare"
+   ],
+   "Piciorul de bătaie, cu care sari, e piciorul puternic."
+  ],
+  [
+   "De ce alergarea pe călcâie e greșită la sprint?",
+   "frânează fiecare pas",
+   [
+    "e prea rapidă",
+    "e prea elastică și ușoară",
+    "e mai sigură"
+   ],
+   "Pe pingea pasul e elastic și rapid."
+  ],
+  [
+   "Pasul e lung din împingere, nu din...",
+   "întinderea piciorului în față",
+   [
+    "lucrul brațelor",
+    "ridicarea genunchiului",
+    "aplecarea pieptului spre sol, la start"
+   ],
+   "Piciorul întins departe în față frânează."
+  ],
+  [
+   "Cum crești viteza în mod corect?",
+   "pași lungi din împingere și deși",
+   [
+    "pași uriași, rari",
+    "pași mici, rari",
+    "doar brațe mai rapide, picioare lente"
+   ],
+   "Viteza = lungime × frecvență."
+  ],
+  [
+   "Care diferență e corectă?",
+   "accelerată: pornesc încet; lansată: intru în viteză",
+   [
+    "accelerată: viteză constantă; lansată: încet",
+    "sunt același exercițiu",
+    "lansată: pe călcâie"
+   ],
+   "La lansată intri deja în viteză în porțiunea marcată."
+  ],
+  [
+   "Ce face trunchiul de la start până la viteza maximă?",
+   "se ridică treptat",
+   [
+    "rămâne la fel",
+    "se apleacă tot mai mult",
+    "se ridică dintr-odată"
+   ],
+   "Aplecat la start, apoi se ridică treptat."
+  ],
+  [
+   "Ce se întâmplă dacă te ridici brusc după start?",
+   "frânezi",
+   [
+    "accelerezi mai bine",
+    "sari mai sus",
+    "nu se întâmplă nimic"
+   ],
+   "Trunchiul aplecat te ajută să împingi înainte."
+  ],
+  [
+   "Ce exercițiu pregătește direct pasul lansat de viteză?",
+   "alergarea lansată",
+   [
+    "jocul de gleznă",
+    "mersul pe vârfuri",
+    "rostogolirea"
+   ],
+   "Alergarea lansată exersează pasul lansat."
+  ],
+  [
+   "Elena încetinește cu 3 pași înainte de linie. Ce pierde?",
+   "timp",
+   [
+    "nimic",
+    "puncte la gimnastică",
+    "culoarul"
+   ],
+   "Trecem linia în viteză."
+  ],
+  [
+   "Ce e GREȘIT la sosire?",
+   "să sari peste linie",
+   [
+    "să apleci pieptul",
+    "să treci în viteză",
+    "să încetinești după linie"
+   ],
+   "Săritura la linie pierde timp."
+  ],
+  [
+   "Matei aleargă cu umerii ridicați și pumnii strânși. Ce îl sfătuiești?",
+   "să se relaxeze",
+   [
+    "să strângă mai tare",
+    "să alerge pe călcâie",
+    "să privească în spate"
+   ],
+   "Încordarea face pasul mai lent."
+  ],
+  [
+   "La „Gata”, Ioana are piciorul stâng în față. Ce braț ține înainte?",
+   "dreptul",
+   [
+    "stângul",
+    "ambele",
+    "niciunul"
+   ],
+   "Brațul opus piciorului din față stă înainte."
+  ],
+  [
+   "Care cuvânt nu se potrivește?",
+   "maraton",
+   [
+    "sprint",
+    "start",
+    "accelerare"
+   ],
+   "Maratonul e o alergare foarte lungă, nu de viteză."
+  ],
+  [
+   "Care cuvânt nu se potrivește cu exercițiile școlii alergării?",
+   "sfoara",
+   [
+    "jocul de gleznă",
+    "genunchii sus",
+    "pasul săltat"
+   ],
+   "Sfoara e un element de gimnastică."
+  ],
+  [
+   "Ce înseamnă faza de zbor?",
+   "ambele picioare în aer",
+   [
+    "ambele picioare pe sol",
+    "un picior pe sol",
+    "mersul pe vârfuri"
+   ],
+   "O clipă, ambele picioare sunt în aer."
+  ],
+  [
+   "Un copil merge repede, dar nu aleargă. De unde știi?",
+   "n-are fază de zbor",
+   [
+    "merge pe pingea",
+    "are brațele îndoite",
+    "e pe culoar"
+   ],
+   "La mers un picior atinge mereu solul."
+  ],
+  [
+   "De ce facem pauze cu mers între alergări?",
+   "ne refacem",
+   [
+    "ne răcim",
+    "pierdem timp",
+    "ne plictisim"
+   ],
+   "Pauza ne ajută să alergăm din nou corect."
+  ],
+  [
+   "De ce pornește întâi piciorul din spate la semnal?",
+   "piciorul din față împinge",
+   [
+    "e mai lung",
+    "e mai slab",
+    "stă chiar lângă linia de start"
+   ],
+   "Cel din față împinge, cel din spate pășește."
+  ],
+  [
+   "Cum ar trebui să arate primii 3 pași după start?",
+   "scurți și foarte repezi",
+   [
+    "lungi, cu sărituri",
+    "rari și lenți",
+    "pe călcâie"
+   ],
+   "Ne scot rapid de pe loc."
+  ],
+  [
+   "Ce ai face dacă terenul e ud la ora de sport?",
+   "spun profesorului",
+   [
+    "alerg mai tare",
+    "alerg pe călcâie",
+    "alerg desculț, ca să nu alunec"
+   ],
+   "Pe teren ud alunecăm; profesorul decide."
+  ],
+  [
+   "De ce rămânem pe culoar până după sosire?",
+   "să nu-i încurcăm pe alții",
+   [
+    "ca să câștigăm",
+    "culoarele sunt colorate diferit",
+    "e mai scurt"
+   ],
+   "Fiecare pe culoarul lui."
+  ],
+  [
+   "Ce frânează alergarea?",
+   "călcâiele și pașii prea lungi",
+   [
+    "pingeaua",
+    "brațele îndoite",
+    "umerii relaxați"
+   ],
+   "Călcâiul și piciorul întins departe frânează."
+  ],
+  [
+   "Ce ajută viteza?",
+   "pingeaua și brațele energice",
+   [
+    "călcâiele apăsate",
+    "pumnii strânși",
+    "privitul în spate"
+   ],
+   "Pe pingea, cu brațele îndoite și energice."
+  ],
+  [
+   "O cursă de 60 m: Alex 11 secunde, Bianca 10 secunde, Cezar 10 secunde. Ce s-a întâmplat?",
+   "Bianca și Cezar egali, primii",
+   [
+    "Alex primul",
+    "Cezar singur primul",
+    "Bianca ultima"
+   ],
+   "Doi au același timp, cel mai mic."
+  ],
+  [
+   "Ce face cronometrul la start?",
+   "pornește la semnal",
+   [
+    "pornește la „Gata”",
+    "pornește la sosire",
+    "nu pornește"
+   ],
+   "Profesorul pornește cronometrul la semnal."
+  ],
+  [
+   "Ce se întâmplă cu genunchiul la aterizarea pe pingea?",
+   "cedează puțin, ca un arc",
+   [
+    "se blochează întins",
+    "se lovește de sol",
+    "se ridică sus, la piept"
+   ],
+   "Genunchiul cedează puțin, ca un arc."
+  ],
+  [
+   "De ce e bine să privim pista la câțiva metri în față la „Gata”?",
+   "corpul rămâne aplecat",
+   [
+    "vedem publicul din tribună",
+    "vedem colegii",
+    "ne odihnim ochii"
+   ],
+   "Privirea în față ne ține poziția."
+  ],
+  [
+   "Ce exercițiu ai alege ca să înveți împingerea pe pingea?",
+   "jocul de gleznă",
+   [
+    "genunchii sus",
+    "pendularea gambei",
+    "alergarea lansată"
+   ],
+   "Jocul de gleznă învață împingerea pe pingea."
+  ],
+  [
+   "Ce exercițiu ai alege ca să aduci repede piciorul înainte?",
+   "pendularea gambei",
+   [
+    "jocul de gleznă",
+    "pasul săltat",
+    "startul"
+   ],
+   "Pendularea gambei înapoi aduce repede piciorul."
+  ],
+  [
+   "Brațul drept merge înainte. Ce picior merge înainte?",
+   "stângul",
+   [
+    "dreptul",
+    "amândouă",
+    "niciunul"
+   ],
+   "Brațele lucrează opus picioarelor."
+  ],
+  [
+   "La ce joc ne ajută pornirea rapidă?",
+   "Ratele și vânătorii",
+   [
+    "șahul",
+    "puzzle-ul",
+    "desenul pe tablă"
+   ],
+   "Pornirea rapidă te scapă de minge."
+  ],
+  [
+   "Viteza depinde doar de lungimea pașilor.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Depinde și de frecvență."
+  ],
+  [
+   "La sosire încetinim imediat înainte de linie.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Încetinim abia după linie."
+  ],
+  [
+   "Pe locuri: piciorul puternic atinge linia de start.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Stă chiar în spatele liniei, fără s-o atingă."
+  ],
+  [
+   "Ce e corect la pasul lansat?",
+   "trunchiul aproape drept",
+   [
+    "trunchiul culcat",
+    "capul dat în spate",
+    "brațele întinse pe lângă corp"
+   ],
+   "Trunchiul e aproape drept, ușor aplecat."
+  ],
+  [
+   "Care afirmație despre start e falsă?",
+   "pornesc la „Gata”",
+   [
+    "pornesc la semnal",
+    "la „Gata” îndoi genunchii",
+    "la „Pe locuri” vin la linie"
+   ],
+   "Pornim doar la semnal."
+  ],
+  [
+   "Ce înseamnă „frecvență mare a pașilor”?",
+   "pași mulți într-un timp scurt",
+   [
+    "pași foarte lungi",
+    "pași rari",
+    "pași pe călcâie, apăsați"
+   ],
+   "Pășim des."
+  ],
+  [
+   "Care e cea mai bună ordine a unui antrenament?",
+   "încălzire, școala alergării, alergări",
+   [
+    "alergări, încălzire, pauză",
+    "școala alergării, fără încălzire",
+    "doar alergări rapide"
+   ],
+   "Încălzirea vine întâi."
+  ],
+  [
+   "Pe ce porțiune alergi la maximum la alergarea lansată?",
+   "între două jaloane",
+   [
+    "de la start",
+    "după sosire",
+    "pe tot terenul de sport"
+   ],
+   "Porțiunea marcată, între jaloane."
+  ],
+  [
+   "De la 50 m: Ana 10 s, Bogdan 11 s, Carla 9 s. Cine e ultimul?",
+   "Bogdan",
+   [
+    "Ana",
+    "Carla",
+    "niciunul"
+   ],
+   "Timpul cel mai mare e ultimul."
+  ],
+  [
+   "Ioana a alergat 50 m în 12 secunde, apoi în 10. Ce s-a întâmplat?",
+   "a alergat mai repede",
+   [
+    "a alergat mai încet",
+    "la fel",
+    "a alergat mai mult"
+   ],
+   "Timpul mai mic = mai rapid."
+  ],
+  [
+   "Ce greșeală are startul: „La Pe locuri, piciorul din față calcă pe linie.”",
+   "piciorul atinge linia",
+   [
+    "trebuia ambele pe linie",
+    "trebuia mai departe de 3 m",
+    "nicio greșeală"
+   ],
+   "Piciorul stă chiar în spatele liniei, fără s-o atingă."
+  ],
+  [
+   "Care faze sunt legate de pasul alergător de accelerare?",
+   "după start, până la viteza maximă",
+   [
+    "după sosire",
+    "înainte de start",
+    "la încălzire"
+   ],
+   "Accelerarea ține primii metri."
+  ],
+  [
+   "Care e diferența dintre accelerare și pasul lansat?",
+   "viteza crește / e maximă",
+   [
+    "e invers",
+    "sunt identice",
+    "doar brațele diferă"
+   ],
+   "Accelerare: crește; lansat: maximă."
+  ],
+  [
+   "Ce exercițiu pregătește direct desprinderea?",
+   "pasul săltat",
+   [
+    "jocul de gleznă",
+    "alergarea lansată",
+    "genunchii sus"
+   ],
+   "Pasul săltat învață desprinderea."
+  ],
+  [
+   "De ce nu ne uităm în spate în cursă?",
+   "pierdem viteză și culoarul",
+   [
+    "ne ajută să câștigăm",
+    "e obligatoriu",
+    "să-i vedem pe ceilalți"
+   ],
+   "Cine se uită în spate pierde viteză."
+  ],
+  [
+   "Ce înseamnă un start „pe comenzi”?",
+   "Pe locuri, Gata, semnal",
+   [
+    "pornește fiecare când vrea",
+    "o singură comandă: Stop",
+    "numărăm până la 100"
+   ],
+   "Startul din picioare se dă pe comenzi."
+  ],
+  [
+   "Cum îți dai seama că un coleg a făcut start greșit?",
+   "a plecat înainte de semnal",
+   [
+    "a plecat după semnal",
+    "a pierdut cursa",
+    "a avut șiretul legat"
+   ],
+   "Plecarea înainte de semnal e start greșit."
+  ],
+  [
+   "Cristi aleargă 50 m în 9 s. Raluca are cu 2 s mai mult. Ce timp are Raluca?",
+   "11 s",
+   [
+    "7 s",
+    "9 s",
+    "18 s"
+   ],
+   "9 + 2 = 11 secunde."
+  ]
+ ]
+}

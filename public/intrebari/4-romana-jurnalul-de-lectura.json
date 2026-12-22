@@ -1,0 +1,1628 @@
+{
+ "id": "4-romana-jurnalul-de-lectura",
+ "titlu": "Jurnalul de lectură",
+ "clasa": 4,
+ "materie": "romana",
+ "usor": [
+  [
+   "Ce este jurnalul de lectură?",
+   "caietul cu cărțile citite",
+   [
+    "caietul cu temele la matematică",
+    "cartea preferată din bibliotecă",
+    "o listă de cumpărături pentru librărie"
+   ],
+   "În jurnal notăm cărțile citite și părerea noastră."
+  ],
+  [
+   "Ce scriem într-un jurnal de lectură?",
+   "cărțile citite și părerea mea",
+   [
+    "doar notele primite la școală",
+    "doar ce am mâncat în fiecare zi",
+    "numerele de telefon ale colegilor"
+   ],
+   "Notăm cartea, povestea și părerea."
+  ],
+  [
+   "Câte părți are o pagină din jurnalul de lectură?",
+   "trei",
+   [
+    "două",
+    "cinci",
+    "una"
+   ],
+   "Despre carte, despre poveste, părerea mea."
+  ],
+  [
+   "Cine este autorul poveștii „Ursul păcălit de vulpe”?",
+   "Ion Creangă",
+   [
+    "Mihai Eminescu",
+    "H. C. Andersen",
+    "Carlo Collodi"
+   ],
+   "Povestea e scrisă de Ion Creangă."
+  ],
+  [
+   "Cine a scris „Punguța cu doi bani”?",
+   "Ion Creangă",
+   [
+    "Carlo Collodi",
+    "George Coșbuc",
+    "H. C. Andersen"
+   ],
+   "Tot Ion Creangă a scris-o."
+  ],
+  [
+   "Cine a scris „Rățușca cea urâtă”?",
+   "H. C. Andersen",
+   [
+    "Ion Creangă",
+    "Carlo Collodi",
+    "Vasile Alecsandri"
+   ],
+   "Hans Christian Andersen a scris-o."
+  ],
+  [
+   "Cine a scris „Aventurile lui Pinocchio”?",
+   "Carlo Collodi",
+   [
+    "Ion Creangă",
+    "H. C. Andersen",
+    "Mihai Eminescu"
+   ],
+   "Carlo Collodi este autorul."
+  ],
+  [
+   "Cine este autorul unei cărți?",
+   "omul care a scris-o",
+   [
+    "omul care a desenat-o",
+    "omul care a vândut-o",
+    "omul care a citit-o primul"
+   ],
+   "Autorul scrie textul cărții."
+  ],
+  [
+   "Cine este ilustratorul?",
+   "cel care face desenele",
+   [
+    "cel care scrie textul cărții",
+    "cel care vinde cartea",
+    "cel care citește cartea"
+   ],
+   "Ilustratorul desenează imaginile."
+  ],
+  [
+   "Ce scriem la „Despre carte”?",
+   "titlul, autorul și data",
+   [
+    "personajele și locul",
+    "ce mi-a plăcut și de ce",
+    "cuvintele noi găsite"
+   ],
+   "Prima parte are datele cărții."
+  ],
+  [
+   "Ce scriem la „Despre poveste”?",
+   "personajele, locul, întâmplările",
+   [
+    "titlul și autorul cărții",
+    "nota cu stele și recomandarea",
+    "doar data de azi"
+   ],
+   "A doua parte e despre ce se petrece în carte."
+  ],
+  [
+   "Ce scriem la „Părerea mea”?",
+   "ce mi-a plăcut și de ce",
+   [
+    "titlul și autorul",
+    "numărul de pagini",
+    "editura cărții"
+   ],
+   "A treia parte e cea personală."
+  ],
+  [
+   "De ce notăm data lecturii?",
+   "ca să știm ordinea cărților",
+   [
+    "ca să știm prețul cărții",
+    "ca să ghicim autorul",
+    "ca să știm câte pagini are"
+   ],
+   "Vedem în ce ordine am citit."
+  ],
+  [
+   "Cine sunt personajele din „Ursul păcălit de vulpe”?",
+   "vulpea, ursul și omul",
+   [
+    "cocoșul, găina și boierul",
+    "Pinocchio și Geppetto",
+    "rățușca și lebedele"
+   ],
+   "Personajele sunt vulpea, ursul și omul cu peștele."
+  ],
+  [
+   "Când are loc „Ursul păcălit de vulpe”?",
+   "iarna",
+   [
+    "vara",
+    "primăvara",
+    "toamna"
+   ],
+   "Întâmplările au loc iarna, lângă o apă înghețată."
+  ],
+  [
+   "Cum pescuiește ursul, păcălit de vulpe?",
+   "cu coada, la copcă",
+   [
+    "cu undița, la râu",
+    "cu plasa, la mare",
+    "cu mâinile, în lac"
+   ],
+   "Vulpea îl păcălește să pescuiască cu coada."
+  ],
+  [
+   "Ce se întâmplă cu coada ursului?",
+   "îi îngheață",
+   [
+    "i se face mai lungă",
+    "se colorează în roșu",
+    "rămâne neschimbată"
+   ],
+   "Coada îi îngheață în copcă."
+  ],
+  [
+   "Ce înseamnă „copcă”?",
+   "gaură în gheață",
+   [
+    "un fel de pește",
+    "o barcă mică",
+    "o undiță lungă"
+   ],
+   "Copca este o gaură făcută în gheață."
+  ],
+  [
+   "Ce scriem la cuvinte noi?",
+   "cuvântul și ce înseamnă",
+   [
+    "doar cuvântul, fără sens",
+    "cuvântul scris invers",
+    "doar prima literă"
+   ],
+   "Notăm cuvântul și sensul lui."
+  ],
+  [
+   "Cât de lung e rezumatul din jurnal?",
+   "două-trei propoziții",
+   [
+    "toată povestea, cuvânt cu cuvânt",
+    "o singură literă",
+    "zece pagini"
+   ],
+   "Scriem doar pe scurt."
+  ],
+  [
+   "Cu ale cui cuvinte scriem rezumatul?",
+   "cu ale mele",
+   [
+    "cu ale autorului, copiate",
+    "cu ale colegului",
+    "cu ale învățătoarei"
+   ],
+   "Rezumatul e spus cu cuvintele noastre."
+  ],
+  [
+   "Care părere are și un motiv?",
+   "Mi-a plăcut, pentru că m-a făcut să râd.",
+   [
+    "Mi-a plăcut.",
+    "Cartea e bună.",
+    "E o carte."
+   ],
+   "Motivul vine după „pentru că”."
+  ],
+  [
+   "Ce dăm la sfârșit unei cărți, în jurnal?",
+   "o notă cu stele",
+   [
+    "o amendă",
+    "un premiu în bani",
+    "o copertă nouă"
+   ],
+   "Nota cu stele arată cât ne-a plăcut."
+  ],
+  [
+   "Ce scriem la recomandare?",
+   "cui aș recomanda cartea",
+   [
+    "cât a costat cartea",
+    "unde am cumpărat-o",
+    "cine a desenat-o"
+   ],
+   "Recomandarea spune cui i-ar plăcea cartea."
+  ],
+  [
+   "O carte nu ți-a plăcut. Ce scrii?",
+   "nu mi-a plăcut și de ce",
+   [
+    "că mi-a plăcut, ca să fie frumos",
+    "nimic, sar pagina din jurnal",
+    "că e cea mai bună carte"
+   ],
+   "Jurnalul e sincer."
+  ],
+  [
+   "Al cui este jurnalul de lectură?",
+   "al meu",
+   [
+    "al bibliotecii",
+    "al autorului",
+    "al editurii"
+   ],
+   "Jurnalul e caietul tău personal."
+  ],
+  [
+   "Unde cauți ilustratorul și editura unei cărți?",
+   "pe foaia de titlu",
+   [
+    "la ultima pagină a poveștii",
+    "în mijlocul cărții",
+    "pe cotorul cărții, mereu"
+   ],
+   "Foaia de titlu are datele cărții."
+  ],
+  [
+   "Unde găsești lista capitolelor unei cărți?",
+   "la cuprins",
+   [
+    "pe copertă",
+    "la foaia de titlu",
+    "pe ultima ilustrație"
+   ],
+   "Cuprinsul arată capitolele și paginile."
+  ],
+  [
+   "Ce este editura?",
+   "firma care tipărește cartea",
+   [
+    "omul care scrie cartea",
+    "omul care desenează cartea",
+    "biblioteca școlii"
+   ],
+   "Editura publică și tipărește cărțile."
+  ],
+  [
+   "Cine este personajul principal în „Rățușca cea urâtă”?",
+   "rățușca",
+   [
+    "lebăda-mamă",
+    "vânătorul",
+    "pisica"
+   ],
+   "Povestea e despre rățușca cea urâtă."
+  ],
+  [
+   "Cine este personajul principal în „Punguța cu doi bani”?",
+   "cocoșul",
+   [
+    "găina",
+    "boierul",
+    "moșul"
+   ],
+   "Cocoșul găsește punguța și o cere înapoi."
+  ],
+  [
+   "Ce găsește cocoșul în „Punguța cu doi bani”?",
+   "o punguță cu doi bani",
+   [
+    "un sac cu grăunțe",
+    "o cheie de aur",
+    "un ou mare"
+   ],
+   "Cocoșul găsește o punguță cu doi bani."
+  ],
+  [
+   "În ce parte scrie Ana: „Mi-a plăcut cocoșul, pentru că nu renunță”?",
+   "părerea mea",
+   [
+    "despre carte",
+    "despre poveste",
+    "cuvinte noi"
+   ],
+   "E părerea ei, cu motiv."
+  ],
+  [
+   "În ce parte scrie Matei: „Ion Creangă”?",
+   "despre carte",
+   [
+    "despre poveste",
+    "părerea mea",
+    "cuvinte noi"
+   ],
+   "Autorul ține de datele cărții."
+  ],
+  [
+   "Unde scrii personajele?",
+   "despre poveste",
+   [
+    "despre carte",
+    "părerea mea",
+    "recomandare"
+   ],
+   "Personajele țin de poveste."
+  ],
+  [
+   "Ce este un citat?",
+   "cuvinte exacte din carte",
+   [
+    "părerea mea despre carte",
+    "rezumatul cărții",
+    "titlul cărții"
+   ],
+   "Citatul copiază exact rânduri din carte."
+  ],
+  [
+   "Cum scriem citatul în jurnal?",
+   "între ghilimele, cu pagina",
+   [
+    "cu cuvintele mele, fără ghilimele",
+    "doar prima literă",
+    "cu majuscule peste tot"
+   ],
+   "Citatul exact stă între ghilimele."
+  ],
+  [
+   "Jurnalul îți arată cât ai crescut ca cititor.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Vezi câte cărți ai citit și ce ai gândit."
+  ],
+  [
+   "Scriem toată povestea în jurnal, cuvânt cu cuvânt.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Scriem doar pe scurt."
+  ],
+  [
+   "Ce faci în jurnal după fiecare carte citită?",
+   "scrii o pagină nouă",
+   [
+    "rupi pagina veche",
+    "ștergi tot ce ai scris",
+    "copiezi coperta"
+   ],
+   "Fiecare carte are pagina ei."
+  ],
+  [
+   "Ce poți adăuga în jurnal, pe lângă cuvinte?",
+   "un desen",
+   [
+    "o bomboană",
+    "o fotografie de familie",
+    "un timbru oarecare"
+   ],
+   "Desenul ne ajută să ne amintim cartea."
+  ],
+  [
+   "Ce înseamnă să recomanzi o carte?",
+   "să spui cui i-ar plăcea",
+   [
+    "să o arunci la gunoi",
+    "să o ascunzi de prieteni",
+    "să o vinzi"
+   ],
+   "Recomandarea e un sfat pentru alți cititori."
+  ],
+  [
+   "Pinocchio este...",
+   "personaj",
+   [
+    "autor",
+    "ilustrator",
+    "editură"
+   ],
+   "Pinocchio e personajul cărții lui Collodi."
+  ],
+  [
+   "Ana a scris la autor: Pinocchio. Ce a greșit?",
+   "a scris personajul, nu autorul",
+   [
+    "a scris autorul corect",
+    "a scris editura",
+    "a scris data lecturii"
+   ],
+   "Pinocchio e personaj; autorul e Carlo Collodi."
+  ],
+  [
+   "Ce lipsește din părerea: „Nu mi-a plăcut cartea.”?",
+   "motivul",
+   [
+    "titlul cărții",
+    "numele autorului",
+    "data lecturii"
+   ],
+   "Trebuie spus și de ce."
+  ],
+  [
+   "Ce cuvânt introduce motivul în părere?",
+   "pentru că",
+   [
+    "dar",
+    "apoi",
+    "sau"
+   ],
+   "„Mi-a plăcut, pentru că…”."
+  ],
+  [
+   "Ce faci cu un cuvânt pe care nu-l înțelegi în carte?",
+   "îl notezi, cu sensul lui",
+   [
+    "îl sari și îl uiți",
+    "îl tai din carte",
+    "îl inventezi"
+   ],
+   "Notăm cuvintele noi la jurnal."
+  ],
+  [
+   "Unde poți afla sensul unui cuvânt nou?",
+   "în dicționar",
+   [
+    "pe copertă",
+    "în cuprins",
+    "în ilustrații"
+   ],
+   "Dicționarul explică sensul cuvintelor."
+  ],
+  [
+   "Jurnalul de lectură se ține...",
+   "carte după carte",
+   [
+    "o singură dată pe an",
+    "doar în vacanța mare",
+    "doar la cererea mamei"
+   ],
+   "Pentru fiecare carte, o pagină."
+  ],
+  [
+   "Ce înseamnă „personaj principal”?",
+   "personajul cel mai important",
+   [
+    "personajul care apare o dată",
+    "autorul cărții",
+    "ilustratorul"
+   ],
+   "Povestea se învârte în jurul lui."
+  ],
+  [
+   "Ce înseamnă „personaj secundar”?",
+   "un personaj mai puțin important",
+   [
+    "personajul cel mai important",
+    "cel care scrie cartea",
+    "cel care citește cartea"
+   ],
+   "Personajele secundare îl ajută sau îl încurcă pe cel principal."
+  ],
+  [
+   "Care este personaj secundar în „Punguța cu doi bani”?",
+   "boierul",
+   [
+    "cocoșul",
+    "autorul",
+    "cititorul"
+   ],
+   "Cocoșul e principal; boierul e secundar."
+  ]
+ ],
+ "normal": [
+  [
+   "Ce are jurnalul de lectură în plus față de fișa cărții?",
+   "părerea și gândurile mele",
+   [
+    "titlul și autorul cărții",
+    "numărul de pagini",
+    "editura și anul"
+   ],
+   "Jurnalul e personal: are părerea mea."
+  ],
+  [
+   "Ce scriem la partea „Pe scurt”?",
+   "întâmplările principale",
+   [
+    "toate amănuntele, unul câte unul",
+    "doar sfârșitul",
+    "doar titlurile capitolelor"
+   ],
+   "Doar ce e important, în ordine."
+  ],
+  [
+   "Care propoziție este doar un amănunt, nu o întâmplare principală?",
+   "Vulpea avea blana roșcată.",
+   [
+    "Vulpea fură peștele omului.",
+    "Ursul pescuiește cu coada.",
+    "Coada ursului îngheață."
+   ],
+   "Culoarea blănii nu schimbă povestea."
+  ],
+  [
+   "Ce înseamnă să scrii rezumatul cu cuvintele tale?",
+   "spui pe scurt, cum ai înțeles",
+   [
+    "copiezi primele rânduri din carte",
+    "scrii doar titlul și autorul",
+    "desenezi fiecare capitol"
+   ],
+   "Repovestim scurt, cu vorbele noastre."
+  ],
+  [
+   "În ce ordine scriem întâmplările în rezumat?",
+   "în ordinea din carte",
+   [
+    "de la sfârșit la început",
+    "la întâmplare, cum vrem",
+    "în ordine alfabetică"
+   ],
+   "Respectăm ordinea întâmplărilor."
+  ],
+  [
+   "Care este rezumatul potrivit pentru „Ursul păcălit de vulpe”?",
+   "Vulpea fură peștele unui om, apoi îl păcălește pe urs să pescuiască cu coada.",
+   [
+    "Ursul și vulpea sunt prieteni.",
+    "A fost iarnă.",
+    "Vulpea e roșcată, ursul e mare și maro, iar afară e iarnă și ninge mult."
+   ],
+   "Rezumatul are întâmplările principale."
+  ],
+  [
+   "Ce este rândul: „Cocoșul găsește o punguță, boierul i-o ia, iar el o cere înapoi”?",
+   "un rezumat",
+   [
+    "un citat",
+    "o părere",
+    "o recomandare"
+   ],
+   "Spune pe scurt întâmplările."
+  ],
+  [
+   "Unde scrie Matei: „Mi-a plăcut cocoșul, pentru că nu renunță”?",
+   "la părerea mea",
+   [
+    "la despre carte",
+    "la cuvinte noi",
+    "la locul acțiunii"
+   ],
+   "Este părerea lui, cu motiv."
+  ],
+  [
+   "Care părere este argumentată?",
+   "Mi-a plăcut Pinocchio, pentru că se schimbă la final.",
+   [
+    "Pinocchio e o carte cu un băiat de lemn și cu multe pagini.",
+    "Mi-a plăcut.",
+    "Nu știu ce să zic."
+   ],
+   "Are și motivul."
+  ],
+  [
+   "Ce scrii la recomandare?",
+   "Aș recomanda-o colegilor care iubesc aventurile.",
+   [
+    "Am citit-o în trei zile.",
+    "Autorul e Carlo Collodi, un scriitor italian de demult.",
+    "Are 200 de pagini."
+   ],
+   "Spui cui i-ar plăcea cartea."
+  ],
+  [
+   "Ce poate nota Matei la sfârșitul unei zile de lectură, la o carte lungă?",
+   "ce a citit azi și ce crede că urmează",
+   [
+    "doar numărul paginii",
+    "nimic, notează la final",
+    "părerea despre altă carte"
+   ],
+   "La cărțile lungi facem însemnări pe zile."
+  ],
+  [
+   "Ce este o predicție în jurnal?",
+   "ce cred că se va întâmpla mai departe",
+   [
+    "ce s-a întâmplat deja în carte",
+    "numele autorului",
+    "titlul capitolului"
+   ],
+   "Ghicim, din indicii, continuarea."
+  ],
+  [
+   "La o carte de informare, ce scrii în locul rezumatului poveștii?",
+   "ce am aflat nou",
+   [
+    "personajele principale",
+    "finalul poveștii",
+    "locul și timpul acțiunii"
+   ],
+   "O carte despre animale nu are poveste, ci informații."
+  ],
+  [
+   "Ce ai putea scrie despre o carte despre animale?",
+   "Am aflat că bufnița vede noaptea.",
+   [
+    "Bufnița e personajul principal.",
+    "Povestea are loc iarna.",
+    "Finalul e fericit."
+   ],
+   "La o carte de informare notăm ce am aflat."
+  ],
+  [
+   "Ce este „lista cărților mele”?",
+   "toate cărțile citite, în ordine",
+   [
+    "cărțile pe care vreau să le vând",
+    "cărțile din librărie",
+    "cărțile colegului"
+   ],
+   "Lista arată ce am citit."
+  ],
+  [
+   "Cum scrii corect un citat în jurnal?",
+   "„Era odată o rățușcă…” (pagina 3)",
+   [
+    "Era odată o rățușcă, fără ghilimele",
+    "„Rățușca era urâtă, cred eu.”",
+    "Pagina 3, fără nimic altceva"
+   ],
+   "Cuvinte exacte, între ghilimele, cu pagina."
+  ],
+  [
+   "De ce scriem pagina lângă citat?",
+   "ca să-l găsim din nou în carte",
+   [
+    "ca să arate frumos",
+    "ca să știm prețul",
+    "ca să numărăm cuvintele"
+   ],
+   "Pagina ne ajută să revenim la citat."
+  ],
+  [
+   "Ce notezi la „cuvinte noi” pentru „copcă”?",
+   "copcă = gaură în gheață",
+   [
+    "copcă = Ion Creangă",
+    "copcă = pagina 5",
+    "copcă = mi-a plăcut"
+   ],
+   "Cuvântul și sensul lui."
+  ],
+  [
+   "Care e o capcană în jurnalul de lectură?",
+   "să copiem toată povestea",
+   [
+    "să scriem părerea sinceră",
+    "să notăm data lecturii",
+    "să scriem cuvintele noi"
+   ],
+   "Rezumatul e scurt, cu cuvintele noastre."
+  ],
+  [
+   "Ce capcană e: „Mi-a plăcut” și nimic altceva?",
+   "părerea fără motiv",
+   [
+    "rezumatul prea lung",
+    "citatul schimbat",
+    "autorul greșit"
+   ],
+   "Părerea are nevoie de motiv."
+  ],
+  [
+   "Ce capcană e să scrii la autor numele personajului principal?",
+   "confuzia autor–personaj",
+   [
+    "părerea fără motiv",
+    "rezumatul prea lung",
+    "lipsa datei"
+   ],
+   "Autorul scrie cartea; personajul e în ea."
+  ],
+  [
+   "Ce capcană e să scrii doar „cartea e frumoasă” la o carte care nu ți-a plăcut?",
+   "nu e sincer",
+   [
+    "e o recomandare bună",
+    "e un rezumat scurt",
+    "e un citat exact"
+   ],
+   "Jurnalul trebuie să fie sincer."
+  ],
+  [
+   "Unde se află personajele din „Ursul păcălit de vulpe”?",
+   "lângă o apă înghețată",
+   [
+    "într-un castel",
+    "pe o insulă",
+    "într-un oraș mare"
+   ],
+   "Locul acțiunii: lângă o apă înghețată."
+  ],
+  [
+   "Ce înseamnă „locul și timpul” în jurnal?",
+   "unde și când se petrece povestea",
+   [
+    "cine și cum a scris povestea",
+    "cât costă și unde se vinde",
+    "câte pagini și câte capitole"
+   ],
+   "Locul și timpul acțiunii."
+  ],
+  [
+   "Ce faci dacă o carte e lungă și nu o termini într-o zi?",
+   "faci însemnări pe zile",
+   [
+    "o lași nescrisă în jurnal",
+    "scrii doar despre prima pagină",
+    "scrii totul la început"
+   ],
+   "Notăm ce citim în fiecare zi."
+  ],
+  [
+   "Ce întrebare poți scrie în jurnal, la o carte lungă?",
+   "Oare va ajunge Pinocchio băiat adevărat?",
+   [
+    "Câte pagini are cartea și câte capitole are în total?",
+    "Cine e editura?",
+    "Cât a costat?"
+   ],
+   "Întrebările ne fac să citim mai departe."
+  ],
+  [
+   "Ce face o pagină de jurnal bine organizată?",
+   "are toate trei părțile, în ordine",
+   [
+    "are doar desene, fără text",
+    "are numai părerea mea",
+    "are doar titlul cărții"
+   ],
+   "Despre carte, despre poveste, părerea mea."
+  ],
+  [
+   "Ana a scris: „Personaje: Ion Creangă.” Ce a greșit?",
+   "a pus autorul la personaje",
+   [
+    "a scris corect personajul",
+    "a uitat data",
+    "a scris o părere"
+   ],
+   "Creangă e autorul, nu personaj."
+  ],
+  [
+   "Care dintre acestea ține de „despre carte”?",
+   "editura și ilustratorul",
+   [
+    "personajele și locul",
+    "ce mi-a plăcut",
+    "cuvintele noi"
+   ],
+   "Datele cărții sunt despre carte."
+  ],
+  [
+   "Ce înseamnă o notă de 5 stele din 5?",
+   "mi-a plăcut foarte mult",
+   [
+    "nu mi-a plăcut deloc",
+    "am citit-o în cinci zile",
+    "are cinci capitole"
+   ],
+   "Nota maximă arată cât ne-a plăcut."
+  ],
+  [
+   "Ce înseamnă o notă de o stea din 5?",
+   "nu prea mi-a plăcut",
+   [
+    "mi-a plăcut foarte mult",
+    "am citit-o o dată",
+    "are o pagină"
+   ],
+   "Nota mică arată că nu ne-a plăcut."
+  ],
+  [
+   "Ce faci cu fragmentul preferat?",
+   "îl notezi ca citat",
+   [
+    "îl rupi din carte",
+    "îl uiți",
+    "îl schimbi"
+   ],
+   "Fragmentul preferat devine citat."
+  ],
+  [
+   "Ce ne arată jurnalul peste un an?",
+   "ce am citit și ce am simțit",
+   [
+    "doar notele de la școală",
+    "prețurile cărților",
+    "numai titlurile filmelor"
+   ],
+   "Jurnalul ne amintește cărțile."
+  ],
+  [
+   "Care e o părere sinceră și argumentată despre o carte plictisitoare?",
+   "Nu mi-a plăcut, pentru că se întâmplă prea puține lucruri.",
+   [
+    "E cea mai bună carte din lume, o recomand tuturor copiilor.",
+    "Nu știu.",
+    "Am citit-o."
+   ],
+   "Sincer și cu motiv."
+  ],
+  [
+   "Ce cuvânt potrivit completează: „Autorul este omul care a ___ cartea.”",
+   "scris",
+   [
+    "desenat",
+    "tipărit",
+    "cumpărat"
+   ],
+   "Autorul scrie cartea."
+  ],
+  [
+   "Ce cuvânt completează: „Ilustratorul a ___ imaginile.”",
+   "desenat",
+   [
+    "scris",
+    "tipărit",
+    "citit"
+   ],
+   "Ilustratorul desenează."
+  ],
+  [
+   "Ce scrii în jurnal la „ce am simțit”?",
+   "M-am întristat când rățușca era singură.",
+   [
+    "Rățușca era gri.",
+    "Cartea are 30 de pagini și multe desene colorate.",
+    "Autorul e Andersen."
+   ],
+   "E un sentiment trezit de carte."
+  ],
+  [
+   "Ce scrii la „ce am învățat”?",
+   "Nu trebuie să judecăm după înfățișare.",
+   [
+    "Rățușca a crescut și a devenit o pasăre mare și albă.",
+    "Lebedele sunt albe.",
+    "Andersen e danez."
+   ],
+   "Învățătura cărții, spusă de tine."
+  ],
+  [
+   "Ce învățătură are „Rățușca cea urâtă”?",
+   "să nu judecăm după înfățișare",
+   [
+    "să nu înotăm iarna",
+    "să nu avem prieteni",
+    "să ne lăudăm mereu"
+   ],
+   "Rățușca „urâtă” devine o lebădă frumoasă."
+  ],
+  [
+   "Ce devine rățușca cea urâtă la final?",
+   "o lebădă",
+   [
+    "o rață sălbatică",
+    "o gâscă",
+    "un cocor"
+   ],
+   "Rățușca era, de fapt, un pui de lebădă."
+  ],
+  [
+   "Ce vrea Pinocchio să devină?",
+   "un băiat adevărat",
+   [
+    "un cal de lemn",
+    "un rege",
+    "un pescar"
+   ],
+   "Pinocchio, păpușa de lemn, vrea să fie băiat."
+  ],
+  [
+   "Ce se întâmplă cu nasul lui Pinocchio când minte?",
+   "crește",
+   [
+    "se micșorează",
+    "se înroșește",
+    "dispare"
+   ],
+   "Nasul îi crește când minte."
+  ],
+  [
+   "Ce sfat e bun pentru jurnalul de lectură?",
+   "scrie imediat după ce termini cartea",
+   [
+    "scrie după un an",
+    "scrie doar titlul",
+    "nu scrie niciodată părerea"
+   ],
+   "Îți amintești mai bine imediat după lectură."
+  ],
+  [
+   "Ce înseamnă „lectură”?",
+   "citire",
+   [
+    "scriere",
+    "desen",
+    "cântec"
+   ],
+   "Lectura înseamnă citirea unei cărți."
+  ],
+  [
+   "De ce e bine să notăm cuvintele noi?",
+   "ca să le învățăm și să le folosim",
+   [
+    "ca să umplem pagina jurnalului cu cât mai multe rânduri",
+    "ca să le uităm",
+    "ca să le ștergem"
+   ],
+   "Așa ne îmbogățim vocabularul."
+  ],
+  [
+   "Ce scrii la „data lecturii”?",
+   "ziua",
+   [
+    "numele bibliotecarei care ți-a dat cartea",
+    "prețul cărții de pe ultima copertă",
+    "numărul de pagini al cărții"
+   ],
+   "Data lecturii e ziua în care ai citit cartea."
+  ],
+  [
+   "Unde scrii „iarna, lângă o apă înghețată”?",
+   "despre poveste",
+   [
+    "despre carte, lângă titlu și autor",
+    "la cuvinte noi, cu sensul lor",
+    "la recomandare, pentru colegi"
+   ],
+   "Locul și timpul țin de poveste."
+  ],
+  [
+   "Ce cuvânt potrivit completează: „Rezumatul spune ___ întâmplările principale.”",
+   "pe scurt",
+   [
+    "cuvânt cu cuvânt, din carte",
+    "de la sfârșit spre început",
+    "doar prin desene colorate"
+   ],
+   "Rezumatul e scurt."
+  ],
+  [
+   "Cine poate citi jurnalul tău de lectură?",
+   "cine vrei tu",
+   [
+    "toată școala, obligatoriu, la avizier",
+    "doar autorul cărții citite",
+    "nimeni, nici măcar tu"
+   ],
+   "Jurnalul e personal: tu alegi."
+  ],
+  [
+   "Ce scrii la „personaje” pentru „Rățușca cea urâtă”?",
+   "rățușca, rața-mamă, lebedele",
+   [
+    "Andersen, editura și ilustratorul",
+    "iarna, lacul și primăvara",
+    "mi-a plăcut, pentru că e frumoasă"
+   ],
+   "Personajele sunt ființele din poveste."
+  ],
+  [
+   "Ce scrii la „timpul acțiunii” pentru o poveste care se petrece vara?",
+   "vara",
+   [
+    "luni, 3 martie, când am citit cartea",
+    "în fiecare seară, înainte de culcare",
+    "după ce termin tema la matematică"
+   ],
+   "Timpul acțiunii e când se petrece povestea."
+  ],
+  [
+   "Care rând e o însemnare de cuvânt nou?",
+   "pridvor = cerdac",
+   [
+    "Mi-a plăcut pridvorul casei din poveste.",
+    "Povestea are loc pe un pridvor larg.",
+    "Autorul a scris cartea pe pridvor."
+   ],
+   "Cuvântul și sensul lui."
+  ],
+  [
+   "Ce faci cu jurnalul la sfârșitul anului școlar?",
+   "îl răsfoiești",
+   [
+    "îl arunci, pentru că nu mai e nevoie de el",
+    "îl dai colegului să-l continue el",
+    "îl rupi și începi altul la fel"
+   ],
+   "Îți amintești cărțile citite."
+  ],
+  [
+   "Câte cărți ar trebui să aibă o pagină de jurnal?",
+   "una",
+   [
+    "toate cărțile citite în vacanța de vară",
+    "trei cărți, una sub alta",
+    "câte încap pe pagină, cât mai multe"
+   ],
+   "Fiecare carte are pagina ei."
+  ],
+  [
+   "Ce semn pui între cuvântul nou și sensul lui?",
+   "liniuță sau egal",
+   [
+    "ghilimele și un semn de întrebare",
+    "trei puncte de suspensie",
+    "un semn de exclamare mare"
+   ],
+   "De exemplu: copcă – gaură în gheață."
+  ]
+ ],
+ "greu": [
+  [
+   "Matei a amestecat notițele: (1) Ion Creangă, (2) cocoșul și boierul, (3) Mi-a plăcut, pentru că e curajos. Unde merge (2)?",
+   "despre poveste",
+   [
+    "despre carte",
+    "părerea mea",
+    "recomandare"
+   ],
+   "Personajele țin de poveste."
+  ],
+  [
+   "Care e ordinea bună într-o pagină de jurnal?",
+   "despre carte, despre poveste, părerea mea",
+   [
+    "părerea mea, despre carte, despre poveste",
+    "despre poveste, părerea mea, despre carte",
+    "părerea mea, despre poveste, despre carte"
+   ],
+   "Întâi datele, apoi povestea, apoi părerea."
+  ],
+  [
+   "Care rezumat al „Punguței cu doi bani” e cel mai bun?",
+   "Cocoșul găsește o punguță, boierul i-o ia, iar cocoșul o cere înapoi până o primește.",
+   [
+    "Cocoșul e frumos, are pene colorate și o creastă roșie, iar baba avea și o găină.",
+    "Boierul are o curte mare.",
+    "Baba avea o găină."
+   ],
+   "Are întâmplările principale, în ordine."
+  ],
+  [
+   "Care rând nu are ce căuta în rezumatul „Rățușcii cele urâte”?",
+   "Rața-mamă avea pene albe și un cioc galben.",
+   [
+    "Rățușca e alungată de ceilalți pentru că e diferită.",
+    "Rățușca trece printr-o iarnă grea.",
+    "Primăvara, vede că e lebădă."
+   ],
+   "E doar un amănunt."
+  ],
+  [
+   "Ana scrie citatul: Pinocchio spunea mereu minciuni (pagina 10). Ce a greșit?",
+   "nu e citat exact și nu are ghilimele",
+   [
+    "pagina trebuia scrisă la început, înainte de citat",
+    "trebuia să scrie autorul",
+    "nu a greșit nimic"
+   ],
+   "E o repovestire, nu un citat."
+  ],
+  [
+   "Ce greșeală are rezumatul: „Ursul, care era maro, a mers la apă. Apoi a fost iarnă. Vulpea a furat peștele.”?",
+   "ordinea e greșită și are amănunte",
+   [
+    "e prea scurt, dar altfel este corect",
+    "are prea multe citate",
+    "e scris de autor"
+   ],
+   "Vulpea fură peștele înainte; culoarea e amănunt."
+  ],
+  [
+   "Care recomandare e mai utilă?",
+   "O recomand celor care iubesc animalele și poveștile cu final fericit.",
+   [
+    "O recomand, e o carte. Am citit-o și mi-a plăcut destul de mult, cred.",
+    "E o carte.",
+    "Am citit-o."
+   ],
+   "Spune clar cui i-ar plăcea și de ce."
+  ],
+  [
+   "Ce notă e potrivită dacă ai scris „Mi-a plăcut foarte mult, am râs mereu”?",
+   "5 stele",
+   [
+    "1 stea",
+    "2 stele",
+    "nicio stea"
+   ],
+   "Nota trebuie să se potrivească cu părerea."
+  ],
+  [
+   "Ce nepotrivire e în: „Nu mi-a plăcut deloc. Nota: 5 stele.”?",
+   "nota nu se potrivește cu părerea",
+   [
+    "rezumatul e greșit și prea lung pentru un jurnal",
+    "autorul lipsește",
+    "citatul e schimbat"
+   ],
+   "Părerea și nota se contrazic."
+  ],
+  [
+   "Care predicție are sens după capitolul în care Pinocchio fuge de acasă?",
+   "Cred că va da de necaz și va regreta.",
+   [
+    "Cred că va deveni împărat chiar de mâine dimineață.",
+    "Cred că Geppetto e o vulpe.",
+    "Cred că se termină cartea."
+   ],
+   "Predicția pleacă de la ce s-a întâmplat."
+  ],
+  [
+   "Pe ce se sprijină o predicție bună?",
+   "pe indicii din ce am citit",
+   [
+    "pe ce am visat azi-noapte",
+    "pe coperta altei cărți",
+    "pe nimic, o ghicim"
+   ],
+   "Indiciile ne ajută să ghicim continuarea."
+  ],
+  [
+   "Matei citește o carte despre planete. Ce rând e potrivit pentru jurnal?",
+   "Am aflat că Jupiter e cea mai mare planetă.",
+   [
+    "Personajul principal al cărții e Soarele, cu prietenii lui.",
+    "Povestea are loc noaptea.",
+    "Finalul e trist."
+   ],
+   "O carte de informare: notăm ce am aflat."
+  ],
+  [
+   "Ce lipsește din pagina: „Titlu: Punguța cu doi bani. Personaje: cocoșul, boierul. Mi-a plăcut, pentru că cocoșul nu renunță.”?",
+   "autorul și data",
+   [
+    "personajele",
+    "părerea",
+    "motivul"
+   ],
+   "Partea „despre carte” e incompletă."
+  ],
+  [
+   "Ce diferență e între fișa cărții și jurnal?",
+   "jurnalul are și gândurile mele",
+   [
+    "fișa are și părerea mea, jurnalul are doar date",
+    "jurnalul are doar titlul",
+    "nu e nicio diferență"
+   ],
+   "Fișa are date; jurnalul are și părerea."
+  ],
+  [
+   "Care parte a paginii e cea mai personală?",
+   "părerea mea",
+   [
+    "despre carte",
+    "despre poveste",
+    "lista cuvintelor"
+   ],
+   "Acolo scriem ce credem și ce simțim."
+  ],
+  [
+   "Care citat e scris corect?",
+   "„Am să mă fac un băiat cuminte.” (p. 45)",
+   [
+    "Am să mă fac un băiat cuminte (p. 45)",
+    "„Pinocchio vrea să fie cuminte, cred eu.” (pagina 45)",
+    "(p. 45) băiat cuminte"
+   ],
+   "Ghilimele, cuvinte exacte, pagina."
+  ],
+  [
+   "Ce sens are „boier” în „Punguța cu doi bani”?",
+   "om bogat, stăpân de moșie",
+   [
+    "un fel de pasăre",
+    "un fel de ban",
+    "un fel de cântec"
+   ],
+   "Boierul era un om bogat."
+  ],
+  [
+   "Ce poți scrie la „ce am învățat” din „Punguța cu doi bani”?",
+   "Când ai dreptate, nu renunța ușor.",
+   [
+    "Cocoșul are pene.",
+    "Baba e supărată pe moș pentru că punguța nu e a ei.",
+    "Doi bani sunt puțini."
+   ],
+   "Învățătura vine din faptele cocoșului."
+  ],
+  [
+   "Ce trăsătură a cocoșului poți nota la personaje?",
+   "curajos și încăpățânat",
+   [
+    "leneș și fricos",
+    "zgârcit și rău",
+    "trist și tăcut"
+   ],
+   "Cere înapoi punguța, fără să se teamă."
+  ],
+  [
+   "Ana a scris rezumatul cu propozițiile exacte din carte. Ce ar trebui să schimbe?",
+   "să-l spună cu cuvintele ei",
+   [
+    "să-l facă mai lung",
+    "să adauge editura",
+    "să pună note"
+   ],
+   "Rezumatul e cu cuvintele noastre."
+  ],
+  [
+   "Care propoziție amestecă greșit părțile jurnalului?",
+   "Despre carte: Mi-a plăcut mult, pentru că e amuzantă.",
+   [
+    "Despre carte: Ion Creangă, citită pe 3 martie, la bunici.",
+    "Despre poveste: vulpea, ursul, iarna.",
+    "Părerea mea: mi-a plăcut finalul."
+   ],
+   "Părerea nu merge la „despre carte”."
+  ],
+  [
+   "Cum arată o însemnare bună pe zile?",
+   "Ziua 2: Pinocchio a ajuns la școală. Mă întreb dacă va învăța.",
+   [
+    "Ziua 2: am citit zece pagini din carte și apoi am mers la joacă.",
+    "Ziua 2: carte bună.",
+    "Ziua 2: 10 pagini, gata."
+   ],
+   "Spune ce s-a întâmplat și ce gândim."
+  ],
+  [
+   "Ce înveți din lista cărților tale, la sfârșitul anului?",
+   "câte și ce fel de cărți ai citit",
+   [
+    "cât au costat toate",
+    "ce note ai luat",
+    "câte desene ai făcut"
+   ],
+   "Lista arată drumul tău de cititor."
+  ],
+  [
+   "Ce înseamnă că jurnalul te ajută să crești ca cititor?",
+   "vezi cum se schimbă gusturile și părerile tale",
+   [
+    "crești în înălțime citind multe cărți, an după an",
+    "înveți doar titluri",
+    "citești doar o carte"
+   ],
+   "Părerile tale devin mai bogate."
+  ],
+  [
+   "Ce carte ai recomanda unui coleg căruia îi plac poveștile cu animale isteți?",
+   "Ursul păcălit de vulpe",
+   [
+    "o carte de bucate",
+    "un dicționar",
+    "un atlas de geografie"
+   ],
+   "Vulpea isteață e personajul principal."
+  ],
+  [
+   "Ce greșește cine scrie: „Personaj principal: omul cu peștele” la „Ursul păcălit de vulpe”?",
+   "omul e personaj secundar",
+   [
+    "omul nu apare deloc",
+    "trebuia scris autorul",
+    "nu greșește nimic"
+   ],
+   "Principale sunt vulpea și ursul."
+  ],
+  [
+   "Care e un cuvânt nou potrivit, din „Ursul păcălit de vulpe”, cu sensul lui?",
+   "copcă – gaură tăiată în gheață",
+   [
+    "urs – animal mare",
+    "iarnă – anotimp",
+    "pește – animal"
+   ],
+   "Un cuvânt pe care nu-l știam."
+  ],
+  [
+   "Care e o legătură bună de scris în jurnal?",
+   "Rățușca mi-a amintit de ziua când am fost nou în clasă.",
+   [
+    "Rățușca e gri.",
+    "Andersen a scris-o.",
+    "Cartea are 20 de pagini și o copertă galbenă, cu o rață pe ea."
+   ],
+   "Jurnalul poate avea și legături cu viața ta."
+  ],
+  [
+   "Ce faci dacă ai uitat ce s-a întâmplat la începutul unei cărți lungi?",
+   "recitești însemnările din jurnal",
+   [
+    "ghicești la întâmplare",
+    "începi altă carte",
+    "scrii orice"
+   ],
+   "De aceea facem însemnări pe zile."
+  ],
+  [
+   "Ce greșeală are pagina: „Titlu: Aventurile lui Pinocchio. Autor: Geppetto”?",
+   "Geppetto e personaj, nu autor",
+   [
+    "titlul e greșit",
+    "lipsește părerea",
+    "nu e nicio greșeală"
+   ],
+   "Autorul este Carlo Collodi."
+  ],
+  [
+   "Ce întrebare ajută la scrierea părerii?",
+   "Ce m-a făcut să râd sau să mă gândesc?",
+   [
+    "Câte pagini are?",
+    "Ce culoare are coperta și cine a desenat-o pe ea?",
+    "Cine a tipărit-o?"
+   ],
+   "Părerea vine din ce am simțit."
+  ],
+  [
+   "Ce e mai potrivit pentru „ce am simțit”, la „Punguța cu doi bani”?",
+   "M-am bucurat când cocoșul și-a primit punguța.",
+   [
+    "Cocoșul are creastă.",
+    "Baba și moșul trăiau la țară, într-o căsuță mică, cu găini.",
+    "Punguța avea doi bani."
+   ],
+   "Un sentiment, nu un fapt."
+  ],
+  [
+   "Care e cel mai bun loc pentru un desen în jurnal?",
+   "lângă părerea mea, cu scena preferată",
+   [
+    "peste titlu, ca să nu se vadă, cu creioane colorate",
+    "pe coperta cărții de la bibliotecă",
+    "în cartea împrumutată"
+   ],
+   "Desenăm în jurnal, nu în carte."
+  ],
+  [
+   "Ce faci cu o carte de la bibliotecă când vrei să notezi citatul?",
+   "îl copiezi în jurnal",
+   [
+    "subliniezi în carte",
+    "rupi pagina",
+    "îndoi colțul"
+   ],
+   "Cartea e a tuturor; scriem în jurnal."
+  ],
+  [
+   "Ce cuvânt e potrivit la „locul acțiunii” pentru „Rățușca cea urâtă”?",
+   "la țară, lângă un lac",
+   [
+    "în cosmos",
+    "pe un vapor de pirați",
+    "într-un oraș cu zgârie-nori"
+   ],
+   "Povestea se petrece în natură, lângă apă."
+  ],
+  [
+   "De ce e utilă o întrebare scrisă în jurnal în timpul lecturii?",
+   "te face să citești atent mai departe",
+   [
+    "îți schimbă finalul cărții",
+    "te scutește de citit",
+    "arată prețul cărții"
+   ],
+   "Cauți răspunsul în paginile următoare."
+  ],
+  [
+   "Ce nu scrii la „despre poveste”?",
+   "nota cu stele",
+   [
+    "personajele",
+    "locul și timpul",
+    "întâmplările principale"
+   ],
+   "Nota ține de părerea mea."
+  ],
+  [
+   "Ce nu scrii la „despre carte”?",
+   "întâmplările principale",
+   [
+    "titlul",
+    "autorul",
+    "data lecturii"
+   ],
+   "Întâmplările țin de poveste."
+  ],
+  [
+   "Ce rezumat al „Ursului păcălit de vulpe” respectă ordinea?",
+   "Vulpea fură peștele; îl păcălește pe urs; ursul rămâne fără coadă.",
+   [
+    "Ursul rămâne fără coadă; vulpea fură peștele.",
+    "Vulpea îl păcălește pe urs; apoi fură peștele; ursul rămâne fără coadă.",
+    "Coada îngheață; vulpea fură peștele."
+   ],
+   "Întâmplările în ordinea din poveste."
+  ],
+  [
+   "Ce explică în povestea lui Creangă de ce ursul are coada scurtă?",
+   "coada i-a înghețat în copcă",
+   [
+    "a mâncat prea mult pește",
+    "a fost mușcat de vulpe",
+    "s-a născut așa"
+   ],
+   "Povestea explică, în glumă, coada scurtă."
+  ],
+  [
+   "Care e o recomandare sinceră pentru o carte de care nu ți-a plăcut finalul?",
+   "O recomand celor care iubesc aventura, dar finalul mi s-a părut grăbit.",
+   [
+    "Nu o recomand nimănui, niciodată, pentru că finalul e foarte grăbit.",
+    "E perfectă.",
+    "O recomand."
+   ],
+   "Poți fi sincer și echilibrat."
+  ],
+  [
+   "De ce e important să scrii data în fiecare pagină?",
+   "vezi în ce ordine și cât de des ai citit",
+   [
+    "ca să fie pagina mai frumoasă și mai plină de cifre",
+    "ca să știi cât costă",
+    "ca să afli autorul"
+   ],
+   "Data arată drumul tău de cititor."
+  ],
+  [
+   "Ce greșeală e în: „Despre poveste: Editura Ion Creangă, 2020”?",
+   "editura ține de „despre carte”",
+   [
+    "anul e greșit",
+    "editura nu există",
+    "nu e nicio greșeală"
+   ],
+   "Editura e o dată a cărții."
+  ],
+  [
+   "Ce gând e potrivit la „ce am învățat” din „Aventurile lui Pinocchio”?",
+   "Minciunile ne aduc necazuri.",
+   [
+    "Pinocchio e de lemn.",
+    "Geppetto e un tâmplar care face jucării din lemn.",
+    "Cartea e italiană."
+   ],
+   "Învățătura vine din faptele lui Pinocchio."
+  ],
+  [
+   "Ce face un cititor care ține jurnal de mai mulți ani?",
+   "își vede gusturile schimbându-se",
+   [
+    "nu mai citește",
+    "uită toate cărțile",
+    "copiază jurnalul altora, ca să-l aibă mai frumos"
+   ],
+   "Jurnalul păstrează istoria lecturilor."
+  ],
+  [
+   "Ce este coperta?",
+   "învelișul cărții",
+   [
+    "prima pagină a poveștii",
+    "lista capitolelor",
+    "ultima propoziție"
+   ],
+   "Coperta acoperă cartea."
+  ],
+  [
+   "Unde merge (1) Ion Creangă, din notițele amestecate ale lui Matei?",
+   "despre carte",
+   [
+    "despre poveste, la personaje",
+    "părerea mea, cu motivul",
+    "cuvinte noi, cu sensul lor"
+   ],
+   "Autorul ține de datele cărții."
+  ],
+  [
+   "Unde merge (3) „Mi-a plăcut, pentru că e curajos”?",
+   "părerea mea",
+   [
+    "despre carte, lângă titlu",
+    "despre poveste, la personaje",
+    "la cuvinte noi, cu sensul"
+   ],
+   "E părerea, cu motiv."
+  ],
+  [
+   "Ce element din pagină arată cel mai bine ce ai simțit?",
+   "părerea",
+   [
+    "titlul cărții scris cu litere mari",
+    "numele editurii și anul apariției",
+    "numărul de pagini al cărții"
+   ],
+   "În părere spui ce ai simțit."
+  ],
+  [
+   "Ce faci dacă nu ești sigur ce înseamnă un cuvânt nou?",
+   "cauți în dicționar",
+   [
+    "îl scrii cu un sens inventat de tine",
+    "îl sari, fără să-l mai notezi",
+    "îl copiezi de trei ori pe pagină"
+   ],
+   "Dicționarul ne dă sensul corect."
+  ],
+  [
+   "Ce trebuie să conțină o recomandare bună?",
+   "cui și de ce",
+   [
+    "doar prețul cărții și unde se găsește",
+    "doar numele autorului și al editurii",
+    "doar numărul de stele, fără cuvinte"
+   ],
+   "Spunem cui i-ar plăcea și de ce."
+  ],
+  [
+   "Ce e greșit în: „Despre poveste: am citit-o pe 5 mai”?",
+   "data e la carte",
+   [
+    "data e scrisă greșit, cu luna mică",
+    "lipsește numele ilustratorului",
+    "nu e nimic greșit în acest rând"
+   ],
+   "Data lecturii ține de „despre carte”."
+  ],
+  [
+   "Ce ar putea nota Ana dacă o carte de informare a învățat-o cum trăiesc albinele?",
+   "ce a aflat",
+   [
+    "personajul principal și finalul poveștii",
+    "locul și timpul acțiunii din poveste",
+    "cine a fost răufăcătorul din carte"
+   ],
+   "La o carte de informare notăm ce am aflat."
+  ],
+  [
+   "Ce face un cititor care are o predicție greșită?",
+   "o corectează",
+   [
+    "rupe pagina pe care a scris-o",
+    "nu mai citește cartea până la capăt",
+    "se supără pe autorul cărții"
+   ],
+   "E normal ca o predicție să nu se adeverească."
+  ],
+  [
+   "Ce cuvinte dintr-o carte notăm la „cuvinte noi”?",
+   "pe cele necunoscute",
+   [
+    "pe toate cuvintele din primul capitol",
+    "doar pe cele scrise cu litere mari",
+    "doar titlurile capitolelor"
+   ],
+   "Notăm ce nu știam."
+  ]
+ ]
+}

@@ -1,0 +1,1860 @@
+{
+ "id": "3-matematica-comparare-ordonare-10000",
+ "titlu": "Compararea și ordonarea numerelor până la 10 000",
+ "clasa": 3,
+ "materie": "matematica",
+ "usor": [
+  [
+   "Care este mai mare: 9999 sau 10 000?",
+   "10 000",
+   [
+    "9999",
+    "sunt egale",
+    "nu se poate ști"
+   ],
+   "10 000 are cinci cifre, 9999 doar patru.",
+   "🐘"
+  ],
+  [
+   "Un număr cu patru cifre față de unul cu trei cifre este…",
+   "mai mare",
+   [
+    "mai mic",
+    "egal",
+    "la fel de mare"
+   ],
+   "Mai multe cifre înseamnă un număr mai mare.",
+   "⚖️"
+  ],
+  [
+   "Care este predecesorul lui 4000?",
+   "3999",
+   [
+    "4001",
+    "3000",
+    "3990"
+   ],
+   "Chiar înainte de 4000 vine 3999.",
+   "⬅️"
+  ],
+  [
+   "Care este succesorul lui 6999?",
+   "7000",
+   [
+    "6998",
+    "6000",
+    "7999"
+   ],
+   "6999 + 1 = 7000.",
+   "➡️"
+  ],
+  [
+   "Ce semn punem între 2020 și 2020?",
+   "=",
+   [
+    "<",
+    ">",
+    "+"
+   ],
+   "Numerele sunt egale.",
+   "⚖️"
+  ],
+  [
+   "Crescător înseamnă…",
+   "de la mic la mare",
+   [
+    "de la mare la mic",
+    "la întâmplare",
+    "doar numere pare"
+   ],
+   "Crescător: numerele cresc.",
+   "📈"
+  ],
+  [
+   "Descrescător înseamnă…",
+   "de la mare la mic",
+   [
+    "de la mic la mare",
+    "la întâmplare",
+    "doar numere impare"
+   ],
+   "Descrescător: numerele scad.",
+   "📉"
+  ],
+  [
+   "Comparăm două numere de patru cifre. De unde începem?",
+   "de la mii",
+   [
+    "de la unități",
+    "de la zeci",
+    "de la sute"
+   ],
+   "Începem din stânga, de la mii.",
+   "👈"
+  ],
+  [
+   "Care comparație este corectă?",
+   "736 < 1161",
+   [
+    "736 > 1161",
+    "736 = 1161",
+    "1161 < 736"
+   ],
+   "Comparăm cifrele de la stânga: 1161 este mai mare.",
+   "⚖️"
+  ],
+  [
+   "Care comparație este corectă?",
+   "5968 > 1417",
+   [
+    "5968 < 1417",
+    "5968 = 1417",
+    "1417 > 5968"
+   ],
+   "Comparăm cifrele de la stânga: 5968 este mai mare.",
+   "⚖️"
+  ],
+  [
+   "Care este cel mai mare număr?",
+   "8491",
+   [
+    "6834",
+    "725",
+    "25"
+   ],
+   "Comparăm cifrele de la stânga la dreapta.",
+   "🐘"
+  ],
+  [
+   "Care este cel mai mic număr?",
+   "177",
+   [
+    "8499",
+    "7901",
+    "4755"
+   ],
+   "Comparăm miile, apoi sutele, zecile, unitățile.",
+   "🐜"
+  ],
+  [
+   "Care este succesorul lui 2120?",
+   "2121",
+   [
+    "2119",
+    "2130",
+    "2220"
+   ],
+   "Succesorul vine chiar după: adăugăm 1.",
+   "➡️"
+  ],
+  [
+   "Care este predecesorul lui 1999?",
+   "1998",
+   [
+    "2000",
+    "1989",
+    "1899"
+   ],
+   "Predecesorul vine chiar înainte: scădem 1.",
+   "⬅️"
+  ],
+  [
+   "Care număr este între 6000 și 7000?",
+   "6435",
+   [
+    "5400",
+    "7300",
+    "8000"
+   ],
+   "Numerele dintre 6000 și 7000 au 6 mii.",
+   "↔️"
+  ],
+  [
+   "Care comparație este corectă?",
+   "779 < 2869",
+   [
+    "779 > 2869",
+    "779 = 2869",
+    "2869 < 779"
+   ],
+   "Comparăm cifrele de la stânga: 2869 este mai mare.",
+   "⚖️"
+  ],
+  [
+   "Care comparație este corectă?",
+   "4848 < 4861",
+   [
+    "4848 > 4861",
+    "4848 = 4861",
+    "4861 < 4848"
+   ],
+   "Comparăm cifrele de la stânga: 4861 este mai mare.",
+   "⚖️"
+  ],
+  [
+   "Care este cel mai mare număr?",
+   "5525",
+   [
+    "2627",
+    "738",
+    "32"
+   ],
+   "Comparăm cifrele de la stânga la dreapta.",
+   "🐘"
+  ],
+  [
+   "Care este cel mai mic număr?",
+   "594",
+   [
+    "1053",
+    "7783",
+    "6773"
+   ],
+   "Comparăm miile, apoi sutele, zecile, unitățile.",
+   "🐜"
+  ],
+  [
+   "Care este succesorul lui 3264?",
+   "3265",
+   [
+    "3263",
+    "3274",
+    "3364"
+   ],
+   "Succesorul vine chiar după: adăugăm 1.",
+   "➡️"
+  ],
+  [
+   "Care este predecesorul lui 9599?",
+   "9598",
+   [
+    "9600",
+    "9589",
+    "9499"
+   ],
+   "Predecesorul vine chiar înainte: scădem 1.",
+   "⬅️"
+  ],
+  [
+   "Care număr este între 6000 și 7000?",
+   "6445",
+   [
+    "5700",
+    "7200",
+    "8000"
+   ],
+   "Numerele dintre 6000 și 7000 au 6 mii.",
+   "↔️"
+  ],
+  [
+   "Care comparație este corectă?",
+   "265 < 5135",
+   [
+    "265 > 5135",
+    "265 = 5135",
+    "5135 < 265"
+   ],
+   "Comparăm cifrele de la stânga: 5135 este mai mare.",
+   "⚖️"
+  ],
+  [
+   "Care comparație este corectă?",
+   "2199 < 5248",
+   [
+    "2199 > 5248",
+    "2199 = 5248",
+    "5248 < 2199"
+   ],
+   "Comparăm cifrele de la stânga: 5248 este mai mare.",
+   "⚖️"
+  ],
+  [
+   "Care este cel mai mare număr?",
+   "9722",
+   [
+    "721",
+    "7054",
+    "33"
+   ],
+   "Comparăm cifrele de la stânga la dreapta.",
+   "🐘"
+  ],
+  [
+   "Care este succesorul lui 8099?",
+   "8100",
+   [
+    "8098",
+    "8109",
+    "8199"
+   ],
+   "Succesorul vine chiar după: adăugăm 1.",
+   "➡️"
+  ],
+  [
+   "Care este predecesorul lui 2899?",
+   "2898",
+   [
+    "2900",
+    "2889",
+    "2799"
+   ],
+   "Predecesorul vine chiar înainte: scădem 1.",
+   "⬅️"
+  ],
+  [
+   "Care număr este între 7000 și 8000?",
+   "7603",
+   [
+    "6300",
+    "8900",
+    "9000"
+   ],
+   "Numerele dintre 7000 și 8000 au 7 mii.",
+   "↔️"
+  ],
+  [
+   "Care comparație este corectă?",
+   "288 < 2888",
+   [
+    "288 > 2888",
+    "288 = 2888",
+    "2888 < 288"
+   ],
+   "Comparăm cifrele de la stânga: 2888 este mai mare.",
+   "⚖️"
+  ],
+  [
+   "Care comparație este corectă?",
+   "5388 > 1842",
+   [
+    "5388 < 1842",
+    "5388 = 1842",
+    "1842 > 5388"
+   ],
+   "Comparăm cifrele de la stânga: 5388 este mai mare.",
+   "⚖️"
+  ],
+  [
+   "Care este cel mai mare număr?",
+   "8467",
+   [
+    "927",
+    "2484",
+    "21"
+   ],
+   "Comparăm cifrele de la stânga la dreapta.",
+   "🐘"
+  ],
+  [
+   "Care este cel mai mic număr?",
+   "708",
+   [
+    "3286",
+    "9751",
+    "8496"
+   ],
+   "Comparăm miile, apoi sutele, zecile, unitățile.",
+   "🐜"
+  ],
+  [
+   "Care este succesorul lui 2999?",
+   "3000",
+   [
+    "2998",
+    "3009",
+    "3099"
+   ],
+   "Succesorul vine chiar după: adăugăm 1.",
+   "➡️"
+  ],
+  [
+   "Care este predecesorul lui 8159?",
+   "8158",
+   [
+    "8160",
+    "8149",
+    "8059"
+   ],
+   "Predecesorul vine chiar înainte: scădem 1.",
+   "⬅️"
+  ],
+  [
+   "Care număr este între 3000 și 4000?",
+   "3470",
+   [
+    "2200",
+    "4100",
+    "5000"
+   ],
+   "Numerele dintre 3000 și 4000 au 3 mii.",
+   "↔️"
+  ],
+  [
+   "Care comparație este corectă?",
+   "8864 > 751",
+   [
+    "8864 < 751",
+    "8864 = 751",
+    "751 > 8864"
+   ],
+   "Comparăm cifrele de la stânga: 8864 este mai mare.",
+   "⚖️"
+  ],
+  [
+   "Care comparație este corectă?",
+   "8171 < 9236",
+   [
+    "8171 > 9236",
+    "8171 = 9236",
+    "9236 < 8171"
+   ],
+   "Comparăm cifrele de la stânga: 9236 este mai mare.",
+   "⚖️"
+  ],
+  [
+   "Care este cel mai mare număr?",
+   "6548",
+   [
+    "892",
+    "5801",
+    "39"
+   ],
+   "Comparăm cifrele de la stânga la dreapta.",
+   "🐘"
+  ],
+  [
+   "Care este cel mai mic număr?",
+   "223",
+   [
+    "3048",
+    "4810",
+    "4330"
+   ],
+   "Comparăm miile, apoi sutele, zecile, unitățile.",
+   "🐜"
+  ],
+  [
+   "Care este succesorul lui 3099?",
+   "3100",
+   [
+    "3098",
+    "3109",
+    "3199"
+   ],
+   "Succesorul vine chiar după: adăugăm 1.",
+   "➡️"
+  ],
+  [
+   "Care este predecesorul lui 6719?",
+   "6718",
+   [
+    "6720",
+    "6709",
+    "6619"
+   ],
+   "Predecesorul vine chiar înainte: scădem 1.",
+   "⬅️"
+  ],
+  [
+   "Care număr este între 2000 și 3000?",
+   "2386",
+   [
+    "1400",
+    "3800",
+    "4000"
+   ],
+   "Numerele dintre 2000 și 3000 au 2 mii.",
+   "↔️"
+  ],
+  [
+   "Care comparație este corectă?",
+   "7011 > 335",
+   [
+    "7011 < 335",
+    "7011 = 335",
+    "335 > 7011"
+   ],
+   "Comparăm cifrele de la stânga: 7011 este mai mare.",
+   "⚖️"
+  ],
+  [
+   "Care comparație este corectă?",
+   "2412 < 3862",
+   [
+    "2412 > 3862",
+    "2412 = 3862",
+    "3862 < 2412"
+   ],
+   "Comparăm cifrele de la stânga: 3862 este mai mare.",
+   "⚖️"
+  ],
+  [
+   "Care este cel mai mare număr?",
+   "4142",
+   [
+    "3679",
+    "688",
+    "10"
+   ],
+   "Comparăm cifrele de la stânga la dreapta.",
+   "🐘"
+  ],
+  [
+   "Care este cel mai mic număr?",
+   "874",
+   [
+    "8758",
+    "9168",
+    "5777"
+   ],
+   "Comparăm miile, apoi sutele, zecile, unitățile.",
+   "🐜"
+  ],
+  [
+   "Care este succesorul lui 9099?",
+   "9100",
+   [
+    "9098",
+    "9109",
+    "9199"
+   ],
+   "Succesorul vine chiar după: adăugăm 1.",
+   "➡️"
+  ],
+  [
+   "Care este predecesorul lui 9798?",
+   "9797",
+   [
+    "9799",
+    "9788",
+    "9698"
+   ],
+   "Predecesorul vine chiar înainte: scădem 1.",
+   "⬅️"
+  ],
+  [
+   "Care număr este între 3000 și 4000?",
+   "3114",
+   [
+    "2300",
+    "4800",
+    "5000"
+   ],
+   "Numerele dintre 3000 și 4000 au 3 mii.",
+   "↔️"
+  ],
+  [
+   "Care comparație este corectă?",
+   "6627 > 612",
+   [
+    "6627 < 612",
+    "6627 = 612",
+    "612 > 6627"
+   ],
+   "Comparăm cifrele de la stânga: 6627 este mai mare.",
+   "⚖️"
+  ],
+  [
+   "Care comparație este corectă?",
+   "7616 < 9139",
+   [
+    "7616 > 9139",
+    "7616 = 9139",
+    "9139 < 7616"
+   ],
+   "Comparăm cifrele de la stânga: 9139 este mai mare.",
+   "⚖️"
+  ],
+  [
+   "Care este cel mai mare număr?",
+   "7230",
+   [
+    "5962",
+    "875",
+    "25"
+   ],
+   "Comparăm cifrele de la stânga la dreapta.",
+   "🐘"
+  ],
+  [
+   "Care este cel mai mic număr?",
+   "747",
+   [
+    "2275",
+    "8076",
+    "9644"
+   ],
+   "Comparăm miile, apoi sutele, zecile, unitățile.",
+   "🐜"
+  ],
+  [
+   "Care este succesorul lui 9954?",
+   "9955",
+   [
+    "9953",
+    "9964",
+    "10054"
+   ],
+   "Succesorul vine chiar după: adăugăm 1.",
+   "➡️"
+  ],
+  [
+   "Care este predecesorul lui 6722?",
+   "6721",
+   [
+    "6723",
+    "6712",
+    "6622"
+   ],
+   "Predecesorul vine chiar înainte: scădem 1.",
+   "⬅️"
+  ],
+  [
+   "Care număr este între 8000 și 9000?",
+   "8248",
+   [
+    "7700",
+    "9300",
+    "10000"
+   ],
+   "Numerele dintre 8000 și 9000 au 8 mii.",
+   "↔️"
+  ]
+ ],
+ "normal": [
+  [
+   "Care comparație este corectă?",
+   "6089 < 6098",
+   [
+    "6089 > 6098",
+    "6089 = 6098",
+    "6098 < 6089"
+   ],
+   "La zeci: 8 < 9.",
+   "⚖️"
+  ],
+  [
+   "Care comparație este corectă?",
+   "7450 > 7405",
+   [
+    "7450 < 7405",
+    "7450 = 7405",
+    "7405 > 7450"
+   ],
+   "La zeci: 5 > 0.",
+   "⚖️"
+  ],
+  [
+   "Care este mai mic: 3200 sau 2999?",
+   "2999",
+   [
+    "3200",
+    "3199",
+    "3000"
+   ],
+   "Două mii e mai puțin decât trei mii.",
+   "🐜"
+  ],
+  [
+   "Vecinii lui 4000 sunt…",
+   "3999 și 4001",
+   [
+    "3990 și 4010",
+    "3000 și 5000",
+    "3999 și 4010"
+   ],
+   "Predecesorul 3999, succesorul 4001.",
+   "🏘️"
+  ],
+  [
+   "Vecinii lui 7100 sunt…",
+   "7099 și 7101",
+   [
+    "7090 și 7110",
+    "7000 și 7200",
+    "7199 și 7101"
+   ],
+   "Scădem 1 și adunăm 1.",
+   "🏘️"
+  ],
+  [
+   "Biblioteca orașului are 4300 de cărți, iar cea a școlii 980. Care are mai multe?",
+   "biblioteca orașului",
+   [
+    "biblioteca școlii",
+    "au la fel de multe",
+    "nu se poate ști"
+   ],
+   "4300 are patru cifre, 980 doar trei.",
+   "📚"
+  ],
+  [
+   "Care comparație este corectă?",
+   "8295 > 8236",
+   [
+    "8295 < 8236",
+    "8295 = 8236",
+    "8236 > 8295"
+   ],
+   "Comparăm cifrele de la stânga: 8295 este mai mare.",
+   "⚖️"
+  ],
+  [
+   "Care comparație este corectă?",
+   "3284 > 2384",
+   [
+    "3284 < 2384",
+    "3284 = 2384",
+    "2384 > 3284"
+   ],
+   "Comparăm cifrele de la stânga: 3284 este mai mare.",
+   "⚖️"
+  ],
+  [
+   "Care comparație este corectă?",
+   "3945 < 4935",
+   [
+    "3945 > 4935",
+    "3945 = 4935",
+    "4935 < 3945"
+   ],
+   "Comparăm cifrele de la stânga: 4935 este mai mare.",
+   "⚖️"
+  ],
+  [
+   "Care este cel mai mare număr?",
+   "8743",
+   [
+    "7843",
+    "7348",
+    "7483"
+   ],
+   "Comparăm cifrele pe rând, de la stânga.",
+   "🐘"
+  ],
+  [
+   "Care este cel mai mic număr?",
+   "3040",
+   [
+    "4030",
+    "4300",
+    "4003"
+   ],
+   "Comparăm cifrele pe rând, de la stânga.",
+   "🐜"
+  ],
+  [
+   "Ordonează crescător: 7893, 3850, 3987",
+   "3850, 3987, 7893",
+   [
+    "3987, 3850, 7893",
+    "3850, 7893, 3987",
+    "7893, 3987, 3850"
+   ],
+   "Crescător: de la cel mai mic la cel mai mare.",
+   "📈"
+  ],
+  [
+   "Ordonează descrescător: 9100, 9263, 6923",
+   "9263, 9100, 6923",
+   [
+    "9100, 9263, 6923",
+    "9263, 6923, 9100",
+    "6923, 9100, 9263"
+   ],
+   "Descrescător: de la cel mai mare la cel mai mic.",
+   "📉"
+  ],
+  [
+   "Care este succesorul lui 5999?",
+   "6000",
+   [
+    "5998",
+    "6009",
+    "6099"
+   ],
+   "Succesorul vine chiar după: adăugăm 1.",
+   "➡️"
+  ],
+  [
+   "Care este predecesorul lui 7099?",
+   "7098",
+   [
+    "7100",
+    "7089",
+    "6999"
+   ],
+   "Predecesorul vine chiar înainte: scădem 1.",
+   "⬅️"
+  ],
+  [
+   "Care comparație este corectă?",
+   "3992 > 3969",
+   [
+    "3992 < 3969",
+    "3992 = 3969",
+    "3969 > 3992"
+   ],
+   "Comparăm cifrele de la stânga: 3992 este mai mare.",
+   "⚖️"
+  ],
+  [
+   "Care comparație este corectă?",
+   "1332 < 3312",
+   [
+    "1332 > 3312",
+    "1332 = 3312",
+    "3312 < 1332"
+   ],
+   "Comparăm cifrele de la stânga: 3312 este mai mare.",
+   "⚖️"
+  ],
+  [
+   "Care comparație este corectă?",
+   "1441 > 1414",
+   [
+    "1441 < 1414",
+    "1441 = 1414",
+    "1414 > 1441"
+   ],
+   "Comparăm cifrele de la stânga: 1441 este mai mare.",
+   "⚖️"
+  ],
+  [
+   "Care este cel mai mic număr?",
+   "3649",
+   [
+    "4639",
+    "9634",
+    "6439"
+   ],
+   "Comparăm cifrele pe rând, de la stânga.",
+   "🐜"
+  ],
+  [
+   "Ordonează crescător: 1240, 1929, 2991",
+   "1240, 1929, 2991",
+   [
+    "1929, 1240, 2991",
+    "1240, 2991, 1929",
+    "2991, 1929, 1240"
+   ],
+   "Crescător: de la cel mai mic la cel mai mare.",
+   "📈"
+  ],
+  [
+   "Ordonează descrescător: 1490, 4561, 6514",
+   "6514, 4561, 1490",
+   [
+    "4561, 6514, 1490",
+    "6514, 1490, 4561",
+    "1490, 4561, 6514"
+   ],
+   "Descrescător: de la cel mai mare la cel mai mic.",
+   "📉"
+  ],
+  [
+   "Care este succesorul lui 7099?",
+   "7100",
+   [
+    "7098",
+    "7109",
+    "7199"
+   ],
+   "Succesorul vine chiar după: adăugăm 1.",
+   "➡️"
+  ],
+  [
+   "Care comparație este corectă?",
+   "8978 > 8977",
+   [
+    "8978 < 8977",
+    "8978 = 8977",
+    "8977 > 8978"
+   ],
+   "Comparăm cifrele de la stânga: 8978 este mai mare.",
+   "⚖️"
+  ],
+  [
+   "Care comparație este corectă?",
+   "4747 > 4477",
+   [
+    "4747 < 4477",
+    "4747 = 4477",
+    "4477 > 4747"
+   ],
+   "Comparăm cifrele de la stânga: 4747 este mai mare.",
+   "⚖️"
+  ],
+  [
+   "Care comparație este corectă?",
+   "5291 > 1295",
+   [
+    "5291 < 1295",
+    "5291 = 1295",
+    "1295 > 5291"
+   ],
+   "Comparăm cifrele de la stânga: 5291 este mai mare.",
+   "⚖️"
+  ],
+  [
+   "Care este cel mai mare număr?",
+   "4381",
+   [
+    "3481",
+    "1483",
+    "3418"
+   ],
+   "Comparăm cifrele pe rând, de la stânga.",
+   "🐘"
+  ],
+  [
+   "Care este cel mai mic număr?",
+   "3344",
+   [
+    "3443",
+    "4334",
+    "4343"
+   ],
+   "Comparăm cifrele pe rând, de la stânga.",
+   "🐜"
+  ],
+  [
+   "Ordonează crescător: 5634, 4365, 5280",
+   "4365, 5280, 5634",
+   [
+    "5280, 4365, 5634",
+    "4365, 5634, 5280",
+    "5634, 5280, 4365"
+   ],
+   "Crescător: de la cel mai mic la cel mai mare.",
+   "📈"
+  ],
+  [
+   "Ordonează descrescător: 4510, 7342, 4273",
+   "7342, 4510, 4273",
+   [
+    "4510, 7342, 4273",
+    "7342, 4273, 4510",
+    "4273, 4510, 7342"
+   ],
+   "Descrescător: de la cel mai mare la cel mai mic.",
+   "📉"
+  ],
+  [
+   "Care este predecesorul lui 1060?",
+   "1059",
+   [
+    "1061",
+    "1050",
+    "960"
+   ],
+   "Predecesorul vine chiar înainte: scădem 1.",
+   "⬅️"
+  ],
+  [
+   "Care comparație este corectă?",
+   "8392 > 8337",
+   [
+    "8392 < 8337",
+    "8392 = 8337",
+    "8337 > 8392"
+   ],
+   "Comparăm cifrele de la stânga: 8392 este mai mare.",
+   "⚖️"
+  ],
+  [
+   "Care comparație este corectă?",
+   "6429 < 9426",
+   [
+    "6429 > 9426",
+    "6429 = 9426",
+    "9426 < 6429"
+   ],
+   "Comparăm cifrele de la stânga: 9426 este mai mare.",
+   "⚖️"
+  ],
+  [
+   "Care comparație este corectă?",
+   "6534 < 6543",
+   [
+    "6534 > 6543",
+    "6534 = 6543",
+    "6543 < 6534"
+   ],
+   "Comparăm cifrele de la stânga: 6543 este mai mare.",
+   "⚖️"
+  ],
+  [
+   "Care este cel mai mare număr?",
+   "7824",
+   [
+    "7428",
+    "4827",
+    "2874"
+   ],
+   "Comparăm cifrele pe rând, de la stânga.",
+   "🐘"
+  ],
+  [
+   "Care este cel mai mic număr?",
+   "4776",
+   [
+    "7746",
+    "6774",
+    "7476"
+   ],
+   "Comparăm cifrele pe rând, de la stânga.",
+   "🐜"
+  ],
+  [
+   "Ordonează crescător: 3441, 1434, 4240",
+   "1434, 3441, 4240",
+   [
+    "3441, 1434, 4240",
+    "1434, 4240, 3441",
+    "4240, 3441, 1434"
+   ],
+   "Crescător: de la cel mai mic la cel mai mare.",
+   "📈"
+  ],
+  [
+   "Ordonează descrescător: 1716, 1176, 7610",
+   "7610, 1716, 1176",
+   [
+    "1716, 7610, 1176",
+    "7610, 1176, 1716",
+    "1176, 1716, 7610"
+   ],
+   "Descrescător: de la cel mai mare la cel mai mic.",
+   "📉"
+  ],
+  [
+   "Care este predecesorul lui 1441?",
+   "1440",
+   [
+    "1442",
+    "1431",
+    "1341"
+   ],
+   "Predecesorul vine chiar înainte: scădem 1.",
+   "⬅️"
+  ],
+  [
+   "Care comparație este corectă?",
+   "4924 < 4970",
+   [
+    "4924 > 4970",
+    "4924 = 4970",
+    "4970 < 4924"
+   ],
+   "Comparăm cifrele de la stânga: 4970 este mai mare.",
+   "⚖️"
+  ],
+  [
+   "Care comparație este corectă?",
+   "6481 > 4681",
+   [
+    "6481 < 4681",
+    "6481 = 4681",
+    "4681 > 6481"
+   ],
+   "Comparăm cifrele de la stânga: 6481 este mai mare.",
+   "⚖️"
+  ],
+  [
+   "Care comparație este corectă?",
+   "5395 < 5593",
+   [
+    "5395 > 5593",
+    "5395 = 5593",
+    "5593 < 5395"
+   ],
+   "Comparăm cifrele de la stânga: 5593 este mai mare.",
+   "⚖️"
+  ],
+  [
+   "Care este cel mai mare număr?",
+   "5752",
+   [
+    "5572",
+    "5275",
+    "2575"
+   ],
+   "Comparăm cifrele pe rând, de la stânga.",
+   "🐘"
+  ],
+  [
+   "Care este cel mai mic număr?",
+   "1756",
+   [
+    "6751",
+    "6571",
+    "6715"
+   ],
+   "Comparăm cifrele pe rând, de la stânga.",
+   "🐜"
+  ],
+  [
+   "Ordonează crescător: 3269, 2639, 6370",
+   "2639, 3269, 6370",
+   [
+    "3269, 2639, 6370",
+    "2639, 6370, 3269",
+    "6370, 3269, 2639"
+   ],
+   "Crescător: de la cel mai mic la cel mai mare.",
+   "📈"
+  ],
+  [
+   "Ordonează descrescător: 9348, 8439, 8490",
+   "9348, 8490, 8439",
+   [
+    "8490, 9348, 8439",
+    "9348, 8439, 8490",
+    "8439, 8490, 9348"
+   ],
+   "Descrescător: de la cel mai mare la cel mai mic.",
+   "📉"
+  ],
+  [
+   "Care este succesorul lui 8548?",
+   "8549",
+   [
+    "8547",
+    "8558",
+    "8648"
+   ],
+   "Succesorul vine chiar după: adăugăm 1.",
+   "➡️"
+  ],
+  [
+   "Care este predecesorul lui 7999?",
+   "7998",
+   [
+    "8000",
+    "7989",
+    "7899"
+   ],
+   "Predecesorul vine chiar înainte: scădem 1.",
+   "⬅️"
+  ],
+  [
+   "Care comparație este corectă?",
+   "1596 > 1549",
+   [
+    "1596 < 1549",
+    "1596 = 1549",
+    "1549 > 1596"
+   ],
+   "Comparăm cifrele de la stânga: 1596 este mai mare.",
+   "⚖️"
+  ],
+  [
+   "Care comparație este corectă?",
+   "2669 < 9662",
+   [
+    "2669 > 9662",
+    "2669 = 9662",
+    "9662 < 2669"
+   ],
+   "Comparăm cifrele de la stânga: 9662 este mai mare.",
+   "⚖️"
+  ],
+  [
+   "Care comparație este corectă?",
+   "1383 < 8313",
+   [
+    "1383 > 8313",
+    "1383 = 8313",
+    "8313 < 1383"
+   ],
+   "Comparăm cifrele de la stânga: 8313 este mai mare.",
+   "⚖️"
+  ],
+  [
+   "Care este cel mai mare număr?",
+   "2503",
+   [
+    "2305",
+    "2350",
+    "2035"
+   ],
+   "Comparăm cifrele pe rând, de la stânga.",
+   "🐘"
+  ],
+  [
+   "Care este cel mai mic număr?",
+   "2456",
+   [
+    "2465",
+    "4265",
+    "6425"
+   ],
+   "Comparăm cifrele pe rând, de la stânga.",
+   "🐜"
+  ],
+  [
+   "Ordonează crescător: 9176, 7280, 7916",
+   "7280, 7916, 9176",
+   [
+    "7916, 7280, 9176",
+    "7280, 9176, 7916",
+    "9176, 7916, 7280"
+   ],
+   "Crescător: de la cel mai mic la cel mai mare.",
+   "📈"
+  ],
+  [
+   "Ordonează descrescător: 1878, 7881, 7550",
+   "7881, 7550, 1878",
+   [
+    "7550, 7881, 1878",
+    "7881, 1878, 7550",
+    "1878, 7550, 7881"
+   ],
+   "Descrescător: de la cel mai mare la cel mai mic.",
+   "📉"
+  ],
+  [
+   "Care este succesorul lui 5399?",
+   "5400",
+   [
+    "5398",
+    "5409",
+    "5499"
+   ],
+   "Succesorul vine chiar după: adăugăm 1.",
+   "➡️"
+  ],
+  [
+   "Care este predecesorul lui 8899?",
+   "8898",
+   [
+    "8900",
+    "8889",
+    "8799"
+   ],
+   "Predecesorul vine chiar înainte: scădem 1.",
+   "⬅️"
+  ]
+ ],
+ "greu": [
+  [
+   "Care este cel mai mare: 5609, 5960 sau 5906?",
+   "5960",
+   [
+    "5906",
+    "5609",
+    "sunt egale"
+   ],
+   "La sute: 9 > 6; apoi la zeci: 6 > 0.",
+   "🐘"
+  ],
+  [
+   "Crescător: 4700, 4070, 7400. Al doilea este…",
+   "4700",
+   [
+    "4070",
+    "7400",
+    "7040"
+   ],
+   "4070 < 4700 < 7400.",
+   "📈"
+  ],
+  [
+   "Ce cifre pot înlocui ■ în 3■52 > 3652?",
+   "7, 8 sau 9",
+   [
+    "0, 1 sau 2",
+    "doar 6",
+    "5, 6 sau 7"
+   ],
+   "■ trebuie să fie mai mare decât 6.",
+   "🔲"
+  ],
+  [
+   "Care număr este cu 1 mai mic decât 10 000?",
+   "9999",
+   [
+    "9000",
+    "1000",
+    "9990"
+   ],
+   "10 000 − 1 = 9999.",
+   "⬅️"
+  ],
+  [
+   "Care este cel mai mic număr de patru cifre mai mare decât 4999?",
+   "5000",
+   [
+    "4998",
+    "5001",
+    "4000"
+   ],
+   "Succesorul lui 4999 este 5000.",
+   "➡️"
+  ],
+  [
+   "Câte numere naturale sunt între 3998 și 4002?",
+   "3",
+   [
+    "4",
+    "5",
+    "2"
+   ],
+   "3999, 4000, 4001.",
+   "🔢"
+  ],
+  [
+   "Ana are 2350 de lei, Ion are 2305 lei. Cine are mai mulți?",
+   "Ana",
+   [
+    "Ion",
+    "au la fel",
+    "nu se poate ști"
+   ],
+   "La zeci: 5 > 0.",
+   "💰"
+  ],
+  [
+   "Un munte are 2544 m, altul 2535 m. Care e mai înalt?",
+   "primul, 2544 m",
+   [
+    "al doilea, 2535 m",
+    "sunt la fel",
+    "nu se poate ști"
+   ],
+   "La zeci: 4 > 3.",
+   "⛰️"
+  ],
+  [
+   "Ce cifră poate înlocui ■? 1■69 < 1369",
+   "0",
+   [
+    "6",
+    "7",
+    "3"
+   ],
+   "Încearcă cifra în locul pătratului și compară de la stânga.",
+   "🔲"
+  ],
+  [
+   "Câte numere naturale sunt între 7998 și 8001?",
+   "2",
+   [
+    "3",
+    "4",
+    "1"
+   ],
+   "Numărăm de la 7999 până la 8000.",
+   "🔢"
+  ],
+  [
+   "Locuitori: Izvoru 1816, Poiana 8611, Cireșu 7633, Brădet 8977. Care sat are cei mai mulți?",
+   "Brădet",
+   [
+    "Izvoru",
+    "Poiana",
+    "Cireșu"
+   ],
+   "Comparăm cifrele de la stânga la dreapta.",
+   "🏘️"
+  ],
+  [
+   "Locuitori: Cireșu 2438, Valea 7126, Brădet 3086, Luncile 2716. Care sat are cei mai puțini?",
+   "Cireșu",
+   [
+    "Valea",
+    "Brădet",
+    "Luncile"
+   ],
+   "Cel mai mic număr înseamnă cei mai puțini locuitori.",
+   "🏘️"
+  ],
+  [
+   "Ordonăm crescător 2977, 7927, 7972, 2797. Al treilea număr este…",
+   "7927",
+   [
+    "2797",
+    "2977",
+    "7972"
+   ],
+   "Așezăm de la cel mai mic la cel mai mare.",
+   "📈"
+  ],
+  [
+   "Ordonăm descrescător 1552, 2155, 2551, 5521. Al treilea număr este…",
+   "2155",
+   [
+    "5521",
+    "2551",
+    "1552"
+   ],
+   "Așezăm de la cel mai mare la cel mai mic.",
+   "📉"
+  ],
+  [
+   "Ordonează crescător: 6420, 6196, 6619",
+   "6196, 6420, 6619",
+   [
+    "6420, 6196, 6619",
+    "6196, 6619, 6420",
+    "6619, 6420, 6196"
+   ],
+   "Crescător: de la cel mai mic la cel mai mare.",
+   "📈"
+  ],
+  [
+   "Ordonează descrescător: 8170, 8951, 5891",
+   "8951, 8170, 5891",
+   [
+    "8170, 8951, 5891",
+    "8951, 5891, 8170",
+    "5891, 8170, 8951"
+   ],
+   "Descrescător: de la cel mai mare la cel mai mic.",
+   "📉"
+  ],
+  [
+   "Vecinii lui 8100 sunt…",
+   "8099 și 8101",
+   [
+    "8090 și 8110",
+    "8099 și 8110",
+    "8101 și 8102"
+   ],
+   "Predecesorul (−1) și succesorul (+1).",
+   "🏘️"
+  ],
+  [
+   "Care este cel mai mare număr de patru cifre care începe cu 7?",
+   "7999",
+   [
+    "7000",
+    "7900",
+    "7990"
+   ],
+   "După 7 punem trei de 9.",
+   "🏆"
+  ],
+  [
+   "Ce cifră poate înlocui ■? 56■4 < 5634",
+   "2",
+   [
+    "7",
+    "5",
+    "6"
+   ],
+   "Încearcă cifra în locul pătratului și compară de la stânga.",
+   "🔲"
+  ],
+  [
+   "Câte numere naturale sunt între 5398 și 5401?",
+   "2",
+   [
+    "3",
+    "4",
+    "1"
+   ],
+   "Numărăm de la 5399 până la 5400.",
+   "🔢"
+  ],
+  [
+   "Locuitori: Livada 8572, Poiana 8580, Cireșu 2587, Izvoru 7973. Care sat are cei mai mulți?",
+   "Poiana",
+   [
+    "Livada",
+    "Cireșu",
+    "Izvoru"
+   ],
+   "Comparăm cifrele de la stânga la dreapta.",
+   "🏘️"
+  ],
+  [
+   "Locuitori: Cireșu 5014, Valea 3541, Luncile 4659, Livada 5431. Care sat are cei mai puțini?",
+   "Valea",
+   [
+    "Cireșu",
+    "Luncile",
+    "Livada"
+   ],
+   "Cel mai mic număr înseamnă cei mai puțini locuitori.",
+   "🏘️"
+  ],
+  [
+   "Ordonăm crescător 6975, 6957, 6795, 7965. Al doilea număr este…",
+   "6957",
+   [
+    "6795",
+    "6975",
+    "7965"
+   ],
+   "Așezăm de la cel mai mic la cel mai mare.",
+   "📈"
+  ],
+  [
+   "Ordonăm descrescător 3352, 3523, 5323, 3325. Al doilea număr este…",
+   "3523",
+   [
+    "5323",
+    "3352",
+    "3325"
+   ],
+   "Așezăm de la cel mai mare la cel mai mic.",
+   "📉"
+  ],
+  [
+   "Ordonează crescător: 1260, 6517, 1765",
+   "1260, 1765, 6517",
+   [
+    "1765, 1260, 6517",
+    "1260, 6517, 1765",
+    "6517, 1765, 1260"
+   ],
+   "Crescător: de la cel mai mic la cel mai mare.",
+   "📈"
+  ],
+  [
+   "Ordonează descrescător: 1968, 6840, 6819",
+   "6840, 6819, 1968",
+   [
+    "6819, 6840, 1968",
+    "6840, 1968, 6819",
+    "1968, 6819, 6840"
+   ],
+   "Descrescător: de la cel mai mare la cel mai mic.",
+   "📉"
+  ],
+  [
+   "Care este cel mai mare număr de patru cifre care începe cu 1?",
+   "1999",
+   [
+    "1000",
+    "1900",
+    "1990"
+   ],
+   "După 1 punem trei de 9.",
+   "🏆"
+  ],
+  [
+   "Câte numere naturale sunt între 8198 și 8201?",
+   "2",
+   [
+    "3",
+    "4",
+    "1"
+   ],
+   "Numărăm de la 8199 până la 8200.",
+   "🔢"
+  ],
+  [
+   "Locuitori: Livada 4173, Valea 6592, Izvoru 7413, Luncile 7852. Care sat are cei mai mulți?",
+   "Luncile",
+   [
+    "Livada",
+    "Valea",
+    "Izvoru"
+   ],
+   "Comparăm cifrele de la stânga la dreapta.",
+   "🏘️"
+  ],
+  [
+   "Locuitori: Cireșu 6016, Poiana 5423, Dealu 5106, Valea 4532. Care sat are cei mai puțini?",
+   "Valea",
+   [
+    "Cireșu",
+    "Poiana",
+    "Dealu"
+   ],
+   "Cel mai mic număr înseamnă cei mai puțini locuitori.",
+   "🏘️"
+  ],
+  [
+   "Ordonăm crescător 4977, 7794, 7479, 7974. Al treilea număr este…",
+   "7794",
+   [
+    "4977",
+    "7479",
+    "7974"
+   ],
+   "Așezăm de la cel mai mic la cel mai mare.",
+   "📈"
+  ],
+  [
+   "Ordonăm descrescător 1929, 2919, 2991, 9219. Al doilea număr este…",
+   "2991",
+   [
+    "9219",
+    "2919",
+    "1929"
+   ],
+   "Așezăm de la cel mai mare la cel mai mic.",
+   "📉"
+  ],
+  [
+   "Ordonează crescător: 7967, 7580, 7679",
+   "7580, 7679, 7967",
+   [
+    "7679, 7580, 7967",
+    "7580, 7967, 7679",
+    "7967, 7679, 7580"
+   ],
+   "Crescător: de la cel mai mic la cel mai mare.",
+   "📈"
+  ],
+  [
+   "Ordonează descrescător: 6485, 5684, 6840",
+   "6840, 6485, 5684",
+   [
+    "6485, 6840, 5684",
+    "6840, 5684, 6485",
+    "5684, 6485, 6840"
+   ],
+   "Descrescător: de la cel mai mare la cel mai mic.",
+   "📉"
+  ],
+  [
+   "Vecinii lui 2090 sunt…",
+   "2089 și 2091",
+   [
+    "2080 și 2100",
+    "2089 și 2100",
+    "2091 și 2092"
+   ],
+   "Predecesorul (−1) și succesorul (+1).",
+   "🏘️"
+  ],
+  [
+   "Ce cifră poate înlocui ■? 82■9 > 8269",
+   "8",
+   [
+    "2",
+    "0",
+    "6"
+   ],
+   "Încearcă cifra în locul pătratului și compară de la stânga.",
+   "🔲"
+  ],
+  [
+   "Câte numere naturale sunt între 4498 și 4504?",
+   "5",
+   [
+    "6",
+    "7",
+    "4"
+   ],
+   "Numărăm de la 4499 până la 4503.",
+   "🔢"
+  ],
+  [
+   "Locuitori: Livada 6686, Poiana 5801, Brădet 6668, Cireșu 6139. Care sat are cei mai mulți?",
+   "Livada",
+   [
+    "Poiana",
+    "Brădet",
+    "Cireșu"
+   ],
+   "Comparăm cifrele de la stânga la dreapta.",
+   "🏘️"
+  ],
+  [
+   "Locuitori: Luncile 7841, Valea 8075, Izvoru 4781, Livada 7236. Care sat are cei mai puțini?",
+   "Izvoru",
+   [
+    "Luncile",
+    "Valea",
+    "Livada"
+   ],
+   "Cel mai mic număr înseamnă cei mai puțini locuitori.",
+   "🏘️"
+  ],
+  [
+   "Ordonăm crescător 4515, 5415, 1455, 5451. Al doilea număr este…",
+   "4515",
+   [
+    "1455",
+    "5415",
+    "5451"
+   ],
+   "Așezăm de la cel mai mic la cel mai mare.",
+   "📈"
+  ],
+  [
+   "Ordonăm descrescător 3862, 2836, 3826, 3628. Al treilea număr este…",
+   "3628",
+   [
+    "3862",
+    "3826",
+    "2836"
+   ],
+   "Așezăm de la cel mai mare la cel mai mic.",
+   "📉"
+  ],
+  [
+   "Ordonează descrescător: 7496, 6794, 4780",
+   "7496, 6794, 4780",
+   [
+    "6794, 7496, 4780",
+    "7496, 4780, 6794",
+    "4780, 6794, 7496"
+   ],
+   "Descrescător: de la cel mai mare la cel mai mic.",
+   "📉"
+  ],
+  [
+   "Vecinii lui 4190 sunt…",
+   "4189 și 4191",
+   [
+    "4180 și 4200",
+    "4189 și 4200",
+    "4191 și 4192"
+   ],
+   "Predecesorul (−1) și succesorul (+1).",
+   "🏘️"
+  ],
+  [
+   "Care este cel mai mare număr de patru cifre care începe cu 8?",
+   "8999",
+   [
+    "8000",
+    "8900",
+    "8990"
+   ],
+   "După 8 punem trei de 9.",
+   "🏆"
+  ],
+  [
+   "Câte numere naturale sunt între 4498 și 4501?",
+   "2",
+   [
+    "3",
+    "4",
+    "1"
+   ],
+   "Numărăm de la 4499 până la 4500.",
+   "🔢"
+  ],
+  [
+   "Locuitori: Dealu 2637, Cireșu 3744, Livada 2415, Poiana 3267. Care sat are cei mai mulți?",
+   "Cireșu",
+   [
+    "Dealu",
+    "Livada",
+    "Poiana"
+   ],
+   "Comparăm cifrele de la stânga la dreapta.",
+   "🏘️"
+  ],
+  [
+   "Locuitori: Livada 6394, Cireșu 6943, Poiana 7002, Valea 6989. Care sat are cei mai puțini?",
+   "Livada",
+   [
+    "Cireșu",
+    "Poiana",
+    "Valea"
+   ],
+   "Cel mai mic număr înseamnă cei mai puțini locuitori.",
+   "🏘️"
+  ],
+  [
+   "Ordonăm crescător 1417, 1714, 1174, 7114. Al treilea număr este…",
+   "1714",
+   [
+    "1174",
+    "1417",
+    "7114"
+   ],
+   "Așezăm de la cel mai mic la cel mai mare.",
+   "📈"
+  ],
+  [
+   "Ordonăm descrescător 4026, 6204, 2406, 4206. Al doilea număr este…",
+   "4206",
+   [
+    "6204",
+    "4026",
+    "2406"
+   ],
+   "Așezăm de la cel mai mare la cel mai mic.",
+   "📉"
+  ],
+  [
+   "Ordonează crescător: 4600, 4532, 4253",
+   "4253, 4532, 4600",
+   [
+    "4532, 4253, 4600",
+    "4253, 4600, 4532",
+    "4600, 4532, 4253"
+   ],
+   "Crescător: de la cel mai mic la cel mai mare.",
+   "📈"
+  ],
+  [
+   "Ordonează descrescător: 1625, 1010, 1562",
+   "1625, 1562, 1010",
+   [
+    "1562, 1625, 1010",
+    "1625, 1010, 1562",
+    "1010, 1562, 1625"
+   ],
+   "Descrescător: de la cel mai mare la cel mai mic.",
+   "📉"
+  ],
+  [
+   "Vecinii lui 3090 sunt…",
+   "3089 și 3091",
+   [
+    "3080 și 3100",
+    "3089 și 3100",
+    "3091 și 3092"
+   ],
+   "Predecesorul (−1) și succesorul (+1).",
+   "🏘️"
+  ],
+  [
+   "Câte numere naturale sunt între 8298 și 8304?",
+   "5",
+   [
+    "6",
+    "7",
+    "4"
+   ],
+   "Numărăm de la 8299 până la 8303.",
+   "🔢"
+  ],
+  [
+   "Locuitori: Dealu 8268, Valea 7289, Brădet 8603, Cireșu 6882. Care sat are cei mai mulți?",
+   "Brădet",
+   [
+    "Dealu",
+    "Valea",
+    "Cireșu"
+   ],
+   "Comparăm cifrele de la stânga la dreapta.",
+   "🏘️"
+  ],
+  [
+   "Locuitori: Dealu 4414, Izvoru 4456, Poiana 5005, Luncile 5644. Care sat are cei mai puțini?",
+   "Dealu",
+   [
+    "Izvoru",
+    "Poiana",
+    "Luncile"
+   ],
+   "Cel mai mic număr înseamnă cei mai puțini locuitori.",
+   "🏘️"
+  ],
+  [
+   "Ordonăm crescător 2611, 6211, 6112, 6121. Al treilea număr este…",
+   "6121",
+   [
+    "2611",
+    "6112",
+    "6211"
+   ],
+   "Așezăm de la cel mai mic la cel mai mare.",
+   "📈"
+  ]
+ ]
+}

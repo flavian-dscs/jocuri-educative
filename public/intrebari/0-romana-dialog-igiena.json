@@ -1,0 +1,1644 @@
+{
+ "id": "0-romana-dialog-igiena",
+ "titlu": "Dialog despre igienă: mâncăm sănătos, ne spălăm pe mâini",
+ "clasa": 0,
+ "materie": "romana",
+ "usor": [
+  [
+   "Cu ce ne spălăm pe mâini?",
+   "cu apă și săpun",
+   [
+    "cu suc de portocale",
+    "cu lapte"
+   ],
+   "Apa și săpunul curăță mâinile.",
+   "🧼"
+  ],
+  [
+   "Cu ce ne ștergem pe mâini?",
+   "cu prosopul",
+   [
+    "cu perna",
+    "cu ziarul"
+   ],
+   "Prosopul curat ne usucă mâinile.",
+   "🧻"
+  ],
+  [
+   "Cu ce ne spălăm pe dinți?",
+   "cu periuța",
+   [
+    "cu pieptenele",
+    "cu lingura"
+   ],
+   "Periuța și pasta curăță dinții.",
+   "🪥"
+  ],
+  [
+   "Cu ce ne pieptănăm?",
+   "cu pieptenele",
+   [
+    "cu periuța de dinți",
+    "cu furculița"
+   ],
+   "Pieptenele descurcă părul.",
+   "💇"
+  ],
+  [
+   "Când ne spălăm pe mâini?",
+   "înainte de masă",
+   [
+    "doar duminica",
+    "niciodată"
+   ],
+   "Mâinile curate înainte de masă ne feresc de boli.",
+   "🍽️"
+  ],
+  [
+   "Când ne spălăm pe mâini?",
+   "după joacă",
+   [
+    "doar vara",
+    "o dată pe an"
+   ],
+   "După joacă, mâinile sunt murdare.",
+   "🧼"
+  ],
+  [
+   "Când ne spălăm pe dinți?",
+   "seara și dimineața",
+   [
+    "doar la ziua mea",
+    "niciodată"
+   ],
+   "Dinții se spală dimineața și seara.",
+   "🪥"
+  ],
+  [
+   "Ce gustare sănătoasă alegi?",
+   "un măr",
+   [
+    "o acadea",
+    "chipsuri"
+   ],
+   "Mărul este sănătos.",
+   "🍎"
+  ],
+  [
+   "Ce gustare sănătoasă alegi?",
+   "o banană",
+   [
+    "bomboane",
+    "o prăjitură mare"
+   ],
+   "Fructele sunt sănătoase.",
+   "🍌"
+  ],
+  [
+   "Ce e mai sănătos?",
+   "morcovul",
+   [
+    "bomboana",
+    "acadeaua"
+   ],
+   "Legumele sunt sănătoase.",
+   "🥕"
+  ],
+  [
+   "Ce e mai sănătos de băut?",
+   "apă",
+   [
+    "suc acidulat",
+    "sirop dulce"
+   ],
+   "Apa este cea mai sănătoasă băutură.",
+   "💧"
+  ],
+  [
+   "Ce e mai sănătos?",
+   "laptele",
+   [
+    "sucul acidulat",
+    "bomboanele"
+   ],
+   "Laptele ne ajută să creștem.",
+   "🥛"
+  ],
+  [
+   "Care e un fruct?",
+   "para",
+   [
+    "morcovul",
+    "pâinea"
+   ],
+   "Para este un fruct.",
+   "🍐"
+  ],
+  [
+   "Care e o legumă?",
+   "castravetele",
+   [
+    "căpșuna",
+    "cireașa"
+   ],
+   "Castravetele este o legumă.",
+   "🥒"
+  ],
+  [
+   "Care e un fruct?",
+   "portocala",
+   [
+    "ardeiul",
+    "cartoful"
+   ],
+   "Portocala este un fruct.",
+   "🍊"
+  ],
+  [
+   "Care e o legumă?",
+   "roșia",
+   [
+    "banana",
+    "strugurele"
+   ],
+   "Roșia se pune în salată de legume.",
+   "🍅"
+  ],
+  [
+   "Ce întrebare pui ca să afli motivul?",
+   "De ce?",
+   [
+    "Cine?",
+    "Unde?"
+   ],
+   "Motivul îl aflăm cu: De ce?",
+   "❓"
+  ],
+  [
+   "Cu ce cuvinte începem răspunsul la „De ce?”",
+   "Pentru că...",
+   [
+    "Bună ziua...",
+    "Cine..."
+   ],
+   "La De ce? răspundem cu: Pentru că...",
+   "💬"
+  ],
+  [
+   "Cum începe răspunsul la „De ce?”",
+   "Pentru că",
+   [
+    "Pentru cine",
+    "Unde"
+   ],
+   "Spunem: Pentru că...",
+   "💬"
+  ],
+  [
+   "Ce se adună pe mâinile murdare?",
+   "microbi",
+   [
+    "flori",
+    "stele"
+   ],
+   "Pe mâini se adună microbi.",
+   "🦠"
+  ],
+  [
+   "Ce folosim la baie, ca să fim curați?",
+   "săpun",
+   [
+    "nisip",
+    "cretă"
+   ],
+   "Săpunul ne curăță.",
+   "🛁"
+  ],
+  [
+   "Ce facem după ce mergem la toaletă?",
+   "ne spălăm pe mâini",
+   [
+    "mâncăm o prăjitură",
+    "dormim"
+   ],
+   "După toaletă, ne spălăm pe mâini.",
+   "🚽"
+  ],
+  [
+   "Ce facem cu fructele înainte să le mâncăm?",
+   "le spălăm",
+   [
+    "le aruncăm",
+    "le pictăm"
+   ],
+   "Fructele se spală înainte de mâncat.",
+   "🍎"
+  ],
+  [
+   "Ce facem cu unghiile lungi?",
+   "le tăiem",
+   [
+    "le pictăm cu carioca",
+    "le roadem"
+   ],
+   "Unghiile se taie, ca să fie curate.",
+   "✂️"
+  ],
+  [
+   "Cum avem dinții după spălat?",
+   "curați",
+   [
+    "murdari",
+    "rupți"
+   ],
+   "Periuța curăță dinții.",
+   "😁"
+  ],
+  [
+   "Ce pune mama pe periuță?",
+   "pastă de dinți",
+   [
+    "gem de căpșuni",
+    "unt"
+   ],
+   "Pasta de dinți curăță.",
+   "🪥"
+  ],
+  [
+   "Ce nu e bine să mâncăm des?",
+   "bomboane",
+   [
+    "mere",
+    "morcovi"
+   ],
+   "Dulciurile, doar din când în când.",
+   "🍬"
+  ],
+  [
+   "Ce nu e bine să mâncăm des?",
+   "cartofi prăjiți",
+   [
+    "pere",
+    "castraveți"
+   ],
+   "Mâncarea prăjită, doar uneori.",
+   "🍟"
+  ],
+  [
+   "Cum ne simțim când mâncăm sănătos?",
+   "puternici",
+   [
+    "bolnavi",
+    "triști"
+   ],
+   "Hrana sănătoasă ne dă putere.",
+   "💪"
+  ],
+  [
+   "Ce facem când strănutăm?",
+   "punem mâna la gură",
+   [
+    "strănutăm pe coleg",
+    "râdem"
+   ],
+   "Ne acoperim gura când strănutăm.",
+   "🤧"
+  ],
+  [
+   "Cu ce ne ștergem nasul?",
+   "cu o batistă",
+   [
+    "cu mâneca",
+    "cu mâna"
+   ],
+   "Batista curată e pentru nas.",
+   "🤧"
+  ],
+  [
+   "Ce ne trebuie ca să facem baie?",
+   "apă și săpun",
+   [
+    "pantofi",
+    "o minge"
+   ],
+   "La baie folosim apă și săpun.",
+   "🛁"
+  ],
+  [
+   "Ce haine purtăm?",
+   "haine curate",
+   [
+    "haine rupte și murdare",
+    "haine ude"
+   ],
+   "Hainele curate ne țin sănătoși.",
+   "👕"
+  ],
+  [
+   "Ce gustare iei la școală?",
+   "un sandviș și un măr",
+   [
+    "doar bomboane și suc",
+    "doar suc"
+   ],
+   "Un sandviș și un fruct sunt sănătoase.",
+   "🥪"
+  ],
+  [
+   "Ne spălăm pe mâini înainte de masă.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Mâinile curate ne feresc de boli.",
+   "🧼"
+  ],
+  [
+   "Bomboanele sunt mai sănătoase decât merele.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Merele sunt mai sănătoase.",
+   "🍎"
+  ],
+  [
+   "Ne spălăm pe dinți seara.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Seara curățăm dinții de mâncare.",
+   "🪥"
+  ],
+  [
+   "Apa este sănătoasă.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Apa e cea mai bună băutură.",
+   "💧"
+  ],
+  [
+   "Fructele se mănâncă nespălate.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Fructele se spală înainte.",
+   "🍐"
+  ],
+  [
+   "La „De ce?” răspundem cu „Pentru că”.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Pentru că ne spune motivul.",
+   "💬"
+  ],
+  [
+   "Câte mere sunt?",
+   "trei",
+   [
+    "două",
+    "patru"
+   ],
+   "Numărăm: unu, doi, trei.",
+   "🍎🍎🍎"
+  ],
+  [
+   "Câți morcovi sunt?",
+   "doi",
+   [
+    "trei",
+    "unu"
+   ],
+   "Numărăm: unu, doi.",
+   "🥕🥕"
+  ],
+  [
+   "Cu ce ne usucăm după baie?",
+   "cu prosopul",
+   [
+    "cu ziarul",
+    "cu perdeaua"
+   ],
+   "Prosopul ne usucă.",
+   "🛁"
+  ],
+  [
+   "Ce mâncăm la micul dejun sănătos?",
+   "lapte și pâine",
+   [
+    "bomboane",
+    "chipsuri"
+   ],
+   "Laptele și pâinea ne dau putere.",
+   "🥛"
+  ],
+  [
+   "Ce aruncăm la coș după ce mâncăm banana?",
+   "coaja",
+   [
+    "banana întreagă",
+    "farfuria"
+   ],
+   "Coaja se aruncă la coș.",
+   "🍌"
+  ],
+  [
+   "Ce bem când ne e sete?",
+   "apă",
+   [
+    "ulei",
+    "oțet"
+   ],
+   "Apa ne potolește setea.",
+   "💧"
+  ],
+  [
+   "Cine ne ajută la spălat dinții?",
+   "periuța",
+   [
+    "furculița",
+    "creionul"
+   ],
+   "Periuța curăță dinții.",
+   "🪥"
+  ],
+  [
+   "Ce facem cu mâinile murdare de vopsea?",
+   "le spălăm",
+   [
+    "le ștergem pe haine",
+    "le băgăm în gură"
+   ],
+   "Le spălăm cu apă și săpun.",
+   "🎨"
+  ],
+  [
+   "Ce facem după ce ne jucăm cu cățelul?",
+   "ne spălăm pe mâini",
+   [
+    "punem mâna în farfurie",
+    "ne culcăm"
+   ],
+   "După ce atingem animale, ne spălăm.",
+   "🐶"
+  ],
+  [
+   "Cu ce ne spălăm pe față dimineața?",
+   "cu apă",
+   [
+    "cu suc",
+    "cu lapte"
+   ],
+   "Ne spălăm pe față cu apă.",
+   "🚿"
+  ],
+  [
+   "Ce fruct e galben și lung?",
+   "banana",
+   [
+    "mărul",
+    "strugurele"
+   ],
+   "Banana e galbenă și lungă.",
+   "🍌"
+  ],
+  [
+   "Ce legumă e portocalie?",
+   "morcovul",
+   [
+    "castravetele",
+    "salata"
+   ],
+   "Morcovul e portocaliu.",
+   "🥕"
+  ],
+  [
+   "Câte periuțe sunt?",
+   "patru",
+   [
+    "trei",
+    "cinci"
+   ],
+   "Numărăm: unu, doi, trei, patru.",
+   "🪥🪥🪥🪥"
+  ],
+  [
+   "Câte săpunuri sunt?",
+   "unul",
+   [
+    "două",
+    "trei"
+   ],
+   "Este un singur săpun.",
+   "🧼"
+  ],
+  [
+   "Ce e sănătos pentru dinți?",
+   "să-i spălăm",
+   [
+    "să mâncăm multe dulciuri",
+    "să nu-i spălăm"
+   ],
+   "Dinții spălați sunt sănătoși.",
+   "😁"
+  ]
+ ],
+ "normal": [
+  [
+   "De ce ne spălăm pe mâini?",
+   "Pentru că pe ele sunt microbi.",
+   [
+    "Pentru că e seară și e târziu.",
+    "Pentru că plouă."
+   ],
+   "Microbii de pe mâini ne pot îmbolnăvi.",
+   "🧼"
+  ],
+  [
+   "De ce ne spălăm pe dinți?",
+   "Pentru că vrem dinți sănătoși.",
+   [
+    "Pentru că afară e foarte frig.",
+    "Pentru că e luni."
+   ],
+   "Dinții spălați rămân sănătoși.",
+   "🪥"
+  ],
+  [
+   "De ce mâncăm fructe și legume?",
+   "Pentru că sunt sănătoase.",
+   [
+    "Pentru că sunt rotunde.",
+    "Pentru că sunt scumpe."
+   ],
+   "Fructele și legumele ne țin sănătoși.",
+   "🍎"
+  ],
+  [
+   "De ce spălăm fructele?",
+   "Pentru că au praf pe ele.",
+   [
+    "Pentru că sunt dulci.",
+    "Pentru că sunt mari."
+   ],
+   "Spălăm praful și microbii.",
+   "🍐"
+  ],
+  [
+   "De ce bem apă?",
+   "Pentru că ne e sete.",
+   [
+    "Pentru că e albastră.",
+    "Pentru că e rece."
+   ],
+   "Apa ne potolește setea.",
+   "💧"
+  ],
+  [
+   "De ce ne tăiem unghiile?",
+   "Pentru că sub ele se adună murdărie.",
+   [
+    "Pentru că vrem să fie colorate cu ojă.",
+    "Pentru că ne plac."
+   ],
+   "Sub unghii se adună murdărie.",
+   "✂️"
+  ],
+  [
+   "De ce nu mâncăm multe dulciuri?",
+   "Pentru că strică dinții.",
+   [
+    "Pentru că sunt colorate.",
+    "Pentru că sunt mici."
+   ],
+   "Zahărul strică dinții.",
+   "🍬"
+  ],
+  [
+   "De ce punem mâna la gură când strănutăm?",
+   "Ca să nu împrăștiem microbi.",
+   [
+    "Ca să ne încălzim nasul și gura.",
+    "Ca să fim amuzanți."
+   ],
+   "Așa nu îmbolnăvim pe alții.",
+   "🤧"
+  ],
+  [
+   "Colegul întreabă: „De ce mănânci morcovi?” Ce răspunzi?",
+   "Pentru că sunt sănătoși.",
+   [
+    "Morcovii sunt în farfurie.",
+    "Nu vreau."
+   ],
+   "Răspundem cu motivul: pentru că...",
+   "🥕"
+  ],
+  [
+   "Mama întreabă: „De ce ai mâinile ude?” Ce răspunzi?",
+   "Pentru că m-am spălat.",
+   [
+    "Mâinile mele sunt aici.",
+    "Da."
+   ],
+   "Spunem motivul, cu pentru că.",
+   "💧"
+  ],
+  [
+   "Tata întreabă: „De ce iei un măr?” Ce răspunzi?",
+   "Pentru că e sănătos.",
+   [
+    "Măr.",
+    "Nu știu, mă duc la joacă!"
+   ],
+   "Spunem motivul: e sănătos.",
+   "🍎"
+  ],
+  [
+   "Ce întrebare are răspunsul „Pentru că am mâinile murdare”?",
+   "De ce te speli?",
+   [
+    "Unde te speli?",
+    "Cu ce te speli?"
+   ],
+   "Pentru că răspunde la De ce?",
+   "🧼"
+  ],
+  [
+   "Ce întrebare are răspunsul „Cu apă și săpun”?",
+   "Cu ce te speli?",
+   [
+    "De ce te speli?",
+    "Când te speli?"
+   ],
+   "Cu apă și săpun spune cu ce.",
+   "🧼"
+  ],
+  [
+   "Ce întrebare are răspunsul „Înainte de masă”?",
+   "Când te speli pe mâini?",
+   [
+    "Cu ce te speli pe mâini?",
+    "Unde e săpunul?"
+   ],
+   "Înainte de masă spune când.",
+   "🍽️"
+  ],
+  [
+   "Ce întrebare are răspunsul „În baie”?",
+   "Unde te speli pe dinți?",
+   [
+    "Când te speli pe dinți?",
+    "De ce te speli?"
+   ],
+   "În baie spune unde.",
+   "🛁"
+  ],
+  [
+   "Care e ordinea bună la spălatul mâinilor?",
+   "apă, săpun, clătire, prosop",
+   [
+    "prosop, săpun, apă, clătire",
+    "săpun, prosop, apă"
+   ],
+   "Întâi udăm, săpunim, clătim, apoi ne ștergem.",
+   "🧼"
+  ],
+  [
+   "Ce facem după ce ne săpunim mâinile?",
+   "le clătim cu apă",
+   [
+    "le ștergem cu săpun",
+    "mâncăm"
+   ],
+   "Clătim spuma cu apă.",
+   "🚰"
+  ],
+  [
+   "Ce facem la sfârșit, după ce ne clătim mâinile?",
+   "le ștergem cu prosopul",
+   [
+    "le murdărim din nou cu pământ",
+    "le săpunim"
+   ],
+   "La sfârșit ne ștergem.",
+   "🧻"
+  ],
+  [
+   "Cât timp ne frecăm mâinile cu săpun?",
+   "cât cântăm un cântecel",
+   [
+    "o clipă",
+    "o oră întreagă, până la cină"
+   ],
+   "Frecăm bine, cam cât un cântecel.",
+   "🎵"
+  ],
+  [
+   "Ce parte a mâinii uităm adesea să o spălăm?",
+   "între degete",
+   [
+    "cotul",
+    "umărul"
+   ],
+   "Spălăm bine și între degete.",
+   "🖐️"
+  ],
+  [
+   "Ce farfurie e mai sănătoasă?",
+   "legume și pește",
+   [
+    "bomboane și suc",
+    "chipsuri și sirop"
+   ],
+   "Legumele și peștele ne dau putere.",
+   "🍽️"
+  ],
+  [
+   "Ce băutură e mai sănătoasă la masă?",
+   "apa",
+   [
+    "sucul acidulat",
+    "siropul"
+   ],
+   "Apa este cea mai sănătoasă.",
+   "💧"
+  ],
+  [
+   "Care NU e o gustare sănătoasă?",
+   "acadeaua",
+   [
+    "mărul",
+    "iaurtul"
+   ],
+   "Acadeaua are mult zahăr.",
+   "🍭"
+  ],
+  [
+   "Care NU e o gustare sănătoasă?",
+   "chipsurile",
+   [
+    "morcovul",
+    "para"
+   ],
+   "Chipsurile au multă sare și grăsime.",
+   "🥔"
+  ],
+  [
+   "Care NU e un obiect de igienă?",
+   "mingea",
+   [
+    "săpunul",
+    "periuța"
+   ],
+   "Mingea e o jucărie.",
+   "⚽"
+  ],
+  [
+   "Care NU e un obiect de igienă?",
+   "creionul",
+   [
+    "prosopul",
+    "pieptenele"
+   ],
+   "Creionul e pentru scris.",
+   "✏️"
+  ],
+  [
+   "Ce împărțim cu prietenii?",
+   "jucăriile",
+   [
+    "periuța de dinți",
+    "prosopul personal"
+   ],
+   "Periuța și prosopul sunt doar ale noastre.",
+   "🧸"
+  ],
+  [
+   "Al cui e prosopul tău?",
+   "doar al meu",
+   [
+    "al tuturor colegilor",
+    "al pisicii"
+   ],
+   "Obiectele de igienă sunt personale.",
+   "🧻"
+  ],
+  [
+   "Ana a mâncat. Ce face apoi?",
+   "se spală pe dinți",
+   [
+    "se culcă pe loc",
+    "mănâncă bomboane"
+   ],
+   "După masă ne spălăm pe dinți.",
+   "🪥"
+  ],
+  [
+   "Radu vine din parc. Ce face întâi acasă?",
+   "se spală pe mâini",
+   [
+    "mănâncă",
+    "se uită la televizor"
+   ],
+   "Întâi ne spălăm pe mâini.",
+   "🧼"
+  ],
+  [
+   "Ioana vrea să mănânce o pară. Ce face întâi?",
+   "o spală",
+   [
+    "o aruncă",
+    "o pune în ghiozdan"
+   ],
+   "Fructele se spală înainte.",
+   "🍐"
+  ],
+  [
+   "Mihai a strănutat în palmă. Ce face apoi?",
+   "se spală pe mâini",
+   [
+    "dă mâna cu colegii",
+    "ia un măr"
+   ],
+   "Pe palmă sunt microbi acum.",
+   "🤧"
+  ],
+  [
+   "Ce facem dacă ne cade mărul pe jos?",
+   "îl spălăm",
+   [
+    "îl mâncăm așa",
+    "îl dăm colegului"
+   ],
+   "Mărul căzut se spală.",
+   "🍎"
+  ],
+  [
+   "Ce mâncare îți dă putere la joacă?",
+   "un fruct",
+   [
+    "o acadea",
+    "o gumă"
+   ],
+   "Fructele ne dau putere.",
+   "🍌"
+  ],
+  [
+   "Ce aliment e făcut din lapte?",
+   "brânza",
+   [
+    "pâinea",
+    "mărul"
+   ],
+   "Brânza se face din lapte.",
+   "🧀"
+  ],
+  [
+   "Ce aliment e făcut din făină?",
+   "pâinea",
+   [
+    "brânza",
+    "laptele"
+   ],
+   "Pâinea se face din făină.",
+   "🍞"
+  ],
+  [
+   "Ce e sănătos să mâncăm în fiecare zi?",
+   "fructe și legume",
+   [
+    "doar dulciuri",
+    "doar chipsuri"
+   ],
+   "Fructele și legumele, în fiecare zi.",
+   "🥗"
+  ],
+  [
+   "Când e bine să ne spălăm pe tot corpul?",
+   "seara, la baie",
+   [
+    "niciodată",
+    "o dată pe lună"
+   ],
+   "Seara facem baie sau duș.",
+   "🛁"
+  ],
+  [
+   "Cum trebuie să fie apa pentru spălat?",
+   "curată",
+   [
+    "murdară",
+    "sărată"
+   ],
+   "Ne spălăm cu apă curată.",
+   "🚰"
+  ],
+  [
+   "Unde aruncăm șervețelul folosit?",
+   "la coș",
+   [
+    "pe jos",
+    "în bancă"
+   ],
+   "Șervețelul folosit merge la coș.",
+   "🗑️"
+  ],
+  [
+   "De ce închidem robinetul cât ne săpunim?",
+   "ca să nu risipim apa",
+   [
+    "ca să înghețe",
+    "ca să cânte"
+   ],
+   "Apa nu trebuie risipită.",
+   "🚰"
+  ],
+  [
+   "Prosopul meu îl pot da oricui.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Prosopul e un obiect personal.",
+   "🧻"
+  ],
+  [
+   "Spălăm și între degete.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Microbii se ascund și acolo.",
+   "🖐️"
+  ],
+  [
+   "După ce mângâiem un cățel, ne spălăm pe mâini.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Pe blana lui sunt microbi.",
+   "🐶"
+  ],
+  [
+   "Răspunsul „Pentru că e sănătos” arată motivul.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Pentru că arată motivul.",
+   "💬"
+  ],
+  [
+   "Chipsurile sunt o gustare sănătoasă.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Chipsurile au multă sare.",
+   "🥔"
+  ],
+  [
+   "Fructele ne fac bine.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Fructele au vitamine.",
+   "🍓"
+  ],
+  [
+   "Ce întrebi ca să afli când ne spălăm pe dinți?",
+   "Când ne spălăm pe dinți?",
+   [
+    "Unde e periuța?",
+    "Cine are periuță?"
+   ],
+   "Momentul îl aflăm cu Când?",
+   "🪥"
+  ],
+  [
+   "Ce întrebi ca să afli motivul?",
+   "De ce mâncăm fructe?",
+   [
+    "Ce fructe sunt?",
+    "Unde sunt fructele?"
+   ],
+   "De ce? cere un motiv.",
+   "🍓"
+  ],
+  [
+   "Ce faci cu mâinile murdare înainte de prânz?",
+   "le speli",
+   [
+    "le ștergi de bancă",
+    "nimic"
+   ],
+   "Înainte de masă, mâinile curate!",
+   "🍽️"
+  ],
+  [
+   "Cum strănutăm frumos?",
+   "în cot sau în batistă",
+   [
+    "spre colegii de lângă noi",
+    "în farfurie"
+   ],
+   "Strănutăm în cot sau în batistă.",
+   "🤧"
+  ],
+  [
+   "Ce facem cu pasta de dinți după spălat?",
+   "o închidem",
+   [
+    "o lăsăm deschisă",
+    "o mâncăm"
+   ],
+   "Închidem tubul de pastă.",
+   "🪥"
+  ],
+  [
+   "Ce bem dimineața, sănătos?",
+   "lapte",
+   [
+    "suc acidulat",
+    "sirop"
+   ],
+   "Laptele e bun la micul dejun.",
+   "🥛"
+  ],
+  [
+   "Ce aliment e o legumă verde?",
+   "castravetele",
+   [
+    "morcovul",
+    "ardeiul roșu"
+   ],
+   "Castravetele e verde.",
+   "🥒"
+  ]
+ ],
+ "greu": [
+  [
+   "Colegul întreabă: „De ce nu mănânci bomboane mereu?” Ce răspunzi?",
+   "Pentru că strică dinții.",
+   [
+    "Bomboane.",
+    "Pentru că sunt dulci și bune."
+   ],
+   "Răspundem cu motivul bun.",
+   "🍬"
+  ],
+  [
+   "Mama întreabă: „De ce te speli după joacă?” Ce răspunzi?",
+   "Pentru că am mâini murdare.",
+   [
+    "Pentru că e seară.",
+    "Pentru că vreau să mă joc iar."
+   ],
+   "Motivul: mâinile sunt murdare.",
+   "🧼"
+  ],
+  [
+   "Bunica întreabă: „De ce bei apă?” Ce răspunzi?",
+   "Pentru că mi-e sete.",
+   [
+    "Apă.",
+    "Pentru că azi e ziua de luni."
+   ],
+   "Răspundem cu motivul.",
+   "💧"
+  ],
+  [
+   "Care răspuns NU spune un motiv?",
+   "Mâinile.",
+   [
+    "Pentru că sunt murdare.",
+    "Pentru că am fost în parc."
+   ],
+   "Mâinile nu spune de ce.",
+   "💬"
+  ],
+  [
+   "Care răspuns e bun la „De ce mâncăm legume?”",
+   "Pentru că ne dau putere.",
+   [
+    "Pentru că sunt verzi.",
+    "Pentru că sunt pe masă."
+   ],
+   "Legumele ne fac puternici.",
+   "🥦"
+  ],
+  [
+   "Care răspuns e bun la „De ce ne spălăm dinții seara?”",
+   "Ca să nu rămână mâncare pe ei.",
+   [
+    "Ca să dormim repede și liniștit.",
+    "Ca să fie întuneric."
+   ],
+   "Mâncarea rămasă strică dinții.",
+   "🪥"
+  ],
+  [
+   "Care e întrebarea pentru „Pentru că sunt sănătoase”?",
+   "De ce mănânci fructe?",
+   [
+    "Ce fructe ai?",
+    "Unde sunt fructele din coș?"
+   ],
+   "Pentru că răspunde la De ce?",
+   "🍎"
+  ],
+  [
+   "Care e întrebarea pentru „Cu periuța și pasta”?",
+   "Cu ce te speli pe dinți?",
+   [
+    "De ce te speli pe dinți?",
+    "Când te speli pe dinți?"
+   ],
+   "Cu periuța spune cu ce.",
+   "🪥"
+  ],
+  [
+   "Care e întrebarea pentru „Dimineața și seara”?",
+   "Când te speli pe dinți?",
+   [
+    "Cu ce te speli pe dinți?",
+    "Unde e pasta?"
+   ],
+   "Dimineața și seara spune când.",
+   "🪥"
+  ],
+  [
+   "Ce vine după ce udăm mâinile?",
+   "ne săpunim",
+   [
+    "ne ștergem",
+    "mâncăm"
+   ],
+   "Întâi udăm, apoi săpunim.",
+   "🧼"
+  ],
+  [
+   "Ce vine înainte să ne ștergem mâinile?",
+   "clătim săpunul",
+   [
+    "luăm săpun",
+    "ne murdărim"
+   ],
+   "Clătim, apoi ștergem.",
+   "🚰"
+  ],
+  [
+   "Ce lipsește? Udăm mâinile, ___, clătim, ștergem.",
+   "săpunim",
+   [
+    "mâncăm",
+    "dormim"
+   ],
+   "Între udat și clătit, ne săpunim.",
+   "🧼"
+  ],
+  [
+   "Ce lipsește? Luăm periuța, ___, ne spălăm dinții.",
+   "punem pastă",
+   [
+    "ne pieptănăm",
+    "mâncăm"
+   ],
+   "Pe periuță punem pastă.",
+   "🪥"
+  ],
+  [
+   "Dan s-a jucat cu nisipul și vrea un sandviș. Ce face întâi?",
+   "se spală pe mâini",
+   [
+    "mănâncă repede",
+    "se șterge pe haine"
+   ],
+   "Întâi spălăm nisipul de pe mâini.",
+   "🥪"
+  ],
+  [
+   "Ana are o singură periuță, iar sora ei a pierdut-o pe a ei. Ce e bine?",
+   "sora primește alta nouă",
+   [
+    "folosesc aceeași periuță amândouă",
+    "sora nu se mai spală"
+   ],
+   "Periuța e personală.",
+   "🪥"
+  ],
+  [
+   "Elena are de ales: suc sau apă, la prânz. Ce e mai sănătos?",
+   "apă",
+   [
+    "suc acidulat",
+    "sirop"
+   ],
+   "Apa e cea mai sănătoasă.",
+   "💧"
+  ],
+  [
+   "Care masă e mai sănătoasă?",
+   "supă, pâine și un măr",
+   [
+    "chipsuri și suc",
+    "bomboane, sirop și o prăjitură"
+   ],
+   "Supa, pâinea și fructele sunt sănătoase.",
+   "🍲"
+  ],
+  [
+   "Care gustare are cel mai puțin zahăr?",
+   "morcovul",
+   [
+    "prăjitura",
+    "acadeaua"
+   ],
+   "Morcovul nu e dulce ca prăjitura.",
+   "🥕"
+  ],
+  [
+   "Ce greșește Matei? Mănâncă un măr căzut pe jos, nespălat.",
+   "nu l-a spălat",
+   [
+    "a mâncat un fruct",
+    "a ales un măr"
+   ],
+   "Mărul căzut trebuie spălat.",
+   "🍎"
+  ],
+  [
+   "Ce greșește Ioana? Strănută și dă apoi mâna cu colegii.",
+   "nu s-a spălat pe mâini",
+   [
+    "a strănutat în cotul lui",
+    "a salutat"
+   ],
+   "După strănut, ne spălăm pe mâini.",
+   "🤧"
+  ],
+  [
+   "Ce greșește Radu? Bea apă din sticla colegului.",
+   "sticla e a altuia",
+   [
+    "a băut apă",
+    "i-a fost sete după alergare"
+   ],
+   "Fiecare bea din sticla lui.",
+   "🧴"
+  ],
+  [
+   "Ce greșește Mara? Lasă robinetul curgând cât se spală pe dinți.",
+   "risipește apa",
+   [
+    "se spală pe dinți",
+    "folosește pastă"
+   ],
+   "Închidem robinetul ca să nu risipim apa.",
+   "🚰"
+  ],
+  [
+   "Ce face bine Victor?",
+   "se spală pe mâini înainte de masă",
+   [
+    "mănâncă doar dulciuri și chipsuri seara",
+    "doarme nespălat"
+   ],
+   "Mâinile curate înainte de masă.",
+   "🧼"
+  ],
+  [
+   "Care obiect de igienă NU e personal?",
+   "săpunul lichid din baie",
+   [
+    "periuța de dinți a fiecăruia",
+    "pieptenele"
+   ],
+   "Periuța și pieptenele sunt doar ale noastre.",
+   "🧴"
+  ],
+  [
+   "Ce NU facem la masă?",
+   "vorbim cu gura plină",
+   [
+    "ne ștergem cu șervețelul",
+    "stăm frumos"
+   ],
+   "Nu vorbim cu gura plină.",
+   "🍽️"
+  ],
+  [
+   "Ce întrebi ca să afli de ce colegul nu mănâncă?",
+   "De ce nu mănânci?",
+   [
+    "Ce mănânci?",
+    "Unde mănânci?"
+   ],
+   "Motivul îl aflăm cu De ce?",
+   "🍽️"
+  ],
+  [
+   "Ce răspunde corect Andrei la „De ce porți căciulă?”",
+   "Pentru că e frig afară.",
+   [
+    "Pentru că e frumos în casă.",
+    "Căciulă."
+   ],
+   "Căciula ne apără de frig.",
+   "🧢"
+  ],
+  [
+   "Care răspuns e o propoziție întreagă despre igienă?",
+   "Mă spăl pe mâini cu săpun.",
+   [
+    "Săpun.",
+    "Mâini."
+   ],
+   "Propoziția spune cine și ce face.",
+   "🧼"
+  ],
+  [
+   "Care sfat e bun pentru dinți sănătoși?",
+   "mai puține dulciuri",
+   [
+    "mai multe bomboane",
+    "fără periuță"
+   ],
+   "Dulciurile multe strică dinții.",
+   "😁"
+  ],
+  [
+   "Care sfat e bun pentru un corp sănătos?",
+   "fructe, apă și mișcare",
+   [
+    "dulciuri și somn puțin",
+    "doar televizor"
+   ],
+   "Fructele, apa și mișcarea ne țin sănătoși.",
+   "🏃"
+  ],
+  [
+   "De ce ne spălăm pe mâini după ce atingem banii?",
+   "Pentru că au trecut prin multe mâini.",
+   [
+    "Pentru că sunt rotunzi, mici și lucioși.",
+    "Pentru că sunt noi."
+   ],
+   "Pe bani sunt microbi de la mulți oameni.",
+   "🪙"
+  ],
+  [
+   "De ce nu ne roadem unghiile?",
+   "Pentru că sub ele sunt microbi.",
+   [
+    "Pentru că sunt tari și nu au gust.",
+    "Pentru că sunt mici."
+   ],
+   "Microbii de sub unghii ajung în gură.",
+   "💅"
+  ],
+  [
+   "Care alimente au vitamine multe?",
+   "fructele și legumele",
+   [
+    "bomboanele și chipsurile",
+    "chipsurile"
+   ],
+   "Fructele și legumele au vitamine.",
+   "🍊"
+  ],
+  [
+   "Ce faci înainte de prânz?",
+   "mă spăl pe mâini",
+   [
+    "mă culc",
+    "mă murdăresc"
+   ],
+   "Înainte de masă ne spălăm pe mâini.",
+   "🍽️"
+  ],
+  [
+   "Care e cea mai bună ordine seara?",
+   "cină, spălat pe dinți, somn",
+   [
+    "somn, cină, baie",
+    "dinți, cină, joacă pe tabletă"
+   ],
+   "După cină spălăm dinții, apoi dormim.",
+   "🌙"
+  ],
+  [
+   "Ce vine ultimul seara?",
+   "ne culcăm",
+   [
+    "ne spălăm pe dinți",
+    "luăm cina"
+   ],
+   "Ultimul lucru seara e somnul.",
+   "😴"
+  ],
+  [
+   "Care fruct e bine să-l spălăm înainte să-l mâncăm?",
+   "strugurii",
+   [
+    "banana curățată",
+    "portocala curățată"
+   ],
+   "Strugurii se mănâncă cu tot cu coajă.",
+   "🍇"
+  ],
+  [
+   "Care aliment se curăță de coajă?",
+   "banana",
+   [
+    "strugurele",
+    "căpșuna"
+   ],
+   "Banana se curăță de coajă.",
+   "🍌"
+  ],
+  [
+   "Ce aliment e o legumă, nu un fruct?",
+   "ardeiul",
+   [
+    "cireașa",
+    "piersica"
+   ],
+   "Ardeiul este o legumă.",
+   "🫑"
+  ],
+  [
+   "Ce aliment e un fruct, nu o legumă?",
+   "caisa",
+   [
+    "ceapa",
+    "varza"
+   ],
+   "Caisa este un fruct.",
+   "🍑"
+  ],
+  [
+   "Care NU e un fruct?",
+   "cartoful",
+   [
+    "mărul",
+    "prunele"
+   ],
+   "Cartoful este o legumă.",
+   "🥔"
+  ],
+  [
+   "Care NU e o legumă?",
+   "strugurele",
+   [
+    "morcovul",
+    "dovleacul"
+   ],
+   "Strugurele este un fruct.",
+   "🍇"
+  ],
+  [
+   "Colegul spune: „Nu-mi place să mă spăl.” Ce îi spui?",
+   "Spălatul ne ferește de boli.",
+   [
+    "Nici eu nu mă mai spăl deloc.",
+    "Nu-ți vorbesc."
+   ],
+   "Îi explicăm de ce e bine.",
+   "🧼"
+  ],
+  [
+   "Colegul spune: „Mănânc doar dulciuri.” Ce sfat îi dai?",
+   "Mănâncă și fructe.",
+   [
+    "Mănâncă mai multe.",
+    "Nu mânca deloc."
+   ],
+   "Fructele sunt sănătoase.",
+   "🍎"
+  ],
+  [
+   "Ce cuvânt lipsește? „Ne spălăm pe mâini ___ sunt murdare.”",
+   "pentru că",
+   [
+    "cine",
+    "unde"
+   ],
+   "Pentru că spune motivul.",
+   "🧼"
+  ],
+  [
+   "Ce cuvânt lipsește? „Mănânc mere pentru ___ sunt sănătoase.”",
+   "că",
+   [
+    "ce",
+    "cine"
+   ],
+   "Spunem: pentru că.",
+   "🍎"
+  ],
+  [
+   "Ce cuvânt lipsește? „___ te speli pe mâini?” „Pentru că am mâncat.”",
+   "De ce",
+   [
+    "Unde",
+    "Cine"
+   ],
+   "Pentru că răspunde la De ce?",
+   "❓"
+  ],
+  [
+   "Ce cuvânt lipsește? „___ te speli?” „Cu apă și săpun.”",
+   "Cu ce",
+   [
+    "De ce",
+    "Când"
+   ],
+   "Cu apă spune cu ce.",
+   "❓"
+  ],
+  [
+   "Ne putem șterge pe mâini cu prosopul colegului.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Prosopul e personal.",
+   "🧻"
+  ],
+  [
+   "Strănutăm în cot ca să nu-i îmbolnăvim pe alții.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Așa nu împrăștiem microbii.",
+   "🤧"
+  ],
+  [
+   "„Pentru că sunt verzi” e un motiv bun pentru a mânca legume.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Mâncăm legume pentru că sunt sănătoase.",
+   "🥦"
+  ],
+  [
+   "După ce ne săpunim, ne ștergem direct cu prosopul.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Întâi clătim săpunul cu apă.",
+   "🚰"
+  ],
+  [
+   "Întrebarea „Când?” ne spune momentul.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Când? cere momentul.",
+   "⏰"
+  ],
+  [
+   "Pâinea se face din făină.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Făina se frământă și se coace.",
+   "🍞"
+  ],
+  [
+   "Care întrebare are răspunsul „Pentru că e cald”?",
+   "De ce bei multă apă?",
+   [
+    "Cu ce bei apă?",
+    "Unde e apa?"
+   ],
+   "Pentru că răspunde la De ce?",
+   "☀️"
+  ],
+  [
+   "Care întrebare are răspunsul „Săpunul”?",
+   "Cu ce te speli?",
+   [
+    "Când te speli?",
+    "De ce te speli?"
+   ],
+   "Săpunul spune cu ce.",
+   "🧼"
+  ]
+ ]
+}

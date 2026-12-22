@@ -1,0 +1,1913 @@
+{
+ "id": "4-matematica-numar-necunoscut",
+ "titlu": "Aflarea numărului necunoscut: mersul invers și metoda balanței",
+ "clasa": 4,
+ "materie": "matematica",
+ "usor": [
+  [
+   "300 000 + ? = 420 000",
+   "120 000",
+   [
+    "720 000",
+    "130 000",
+    "110 000"
+   ],
+   "Scădem din sumă termenul cunoscut: 420 000 − 300 000 = 120 000.",
+   "❓"
+  ],
+  [
+   "La sfârșit facem proba: punem numărul găsit în locul semnului de întrebare.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Dacă egalitatea iese, numărul este bun.",
+   "✔️"
+  ],
+  [
+   "? + 80 000 = 200 000",
+   "120 000",
+   [
+    "280 000",
+    "130 000",
+    "110 000"
+   ],
+   "Termenul necunoscut: 200 000 − 80 000 = 120 000.",
+   "❓"
+  ],
+  [
+   "? + 20 000 = 390 000",
+   "370 000",
+   [
+    "410 000",
+    "380 000",
+    "360 000"
+   ],
+   "Termenul necunoscut: 390 000 − 20 000 = 370 000.",
+   "❓"
+  ],
+  [
+   "? − 40 000 = 460 000",
+   "500 000",
+   [
+    "420 000",
+    "510 000",
+    "490 000"
+   ],
+   "Descăzutul: 460 000 + 40 000 = 500 000.",
+   "❓"
+  ],
+  [
+   "630 000 − ? = 400 000",
+   "230 000",
+   [
+    "250 000",
+    "240 000",
+    "220 000"
+   ],
+   "Scăzătorul: 630 000 − 400 000 = 230 000.",
+   "❓"
+  ],
+  [
+   "Care număr din scădere se află prin adunare?",
+   "descăzutul",
+   [
+    "scăzătorul",
+    "diferența",
+    "niciunul"
+   ],
+   "Doar descăzutul, cel mai mare număr din scădere, se află prin adunare.",
+   "❓"
+  ],
+  [
+   "? + 350 000 = 380 000",
+   "30 000",
+   [
+    "730 000",
+    "40 000",
+    "20 000"
+   ],
+   "Termenul necunoscut: 380 000 − 350 000 = 30 000.",
+   "❓"
+  ],
+  [
+   "A + 222 000 = 469 000. Cât este a?",
+   "247 000",
+   [
+    "691 000",
+    "248 000",
+    "246 000"
+   ],
+   "A = 469 000 − 222 000 = 247 000.",
+   "🔤"
+  ],
+  [
+   "? + 380 000 = 860 000",
+   "480 000",
+   [
+    "490 000",
+    "470 000",
+    "500 000"
+   ],
+   "Termenul necunoscut: 860 000 − 380 000 = 480 000.",
+   "❓"
+  ],
+  [
+   "▢ − 86 000 = 435 000. Ce număr este în pătrățel?",
+   "521 000",
+   [
+    "349 000",
+    "522 000",
+    "520 000"
+   ],
+   "▢ = 435 000 + 86 000 = 521 000.",
+   "🔲"
+  ],
+  [
+   "O balanță în echilibru are pe cele două talere…",
+   "aceeași greutate",
+   [
+    "greutăți diferite",
+    "numai cutii",
+    "nimic"
+   ],
+   "Dacă talerele cântăresc la fel, balanța stă dreaptă.",
+   "⚖️"
+  ],
+  [
+   "A + 57 000 = 93 000. Cât este a?",
+   "36 000",
+   [
+    "150 000",
+    "37 000",
+    "35 000"
+   ],
+   "A = 93 000 − 57 000 = 36 000.",
+   "🔤"
+  ],
+  [
+   "? : 3 = 8 600",
+   "25 800",
+   [
+    "8 600",
+    "8 603",
+    "25 900"
+   ],
+   "Deîmpărțitul: 8 600 × 3 = 25 800.",
+   "❓"
+  ],
+  [
+   "Care este operația opusă înmulțirii?",
+   "împărțirea",
+   [
+    "adunarea",
+    "scăderea",
+    "înmulțirea"
+   ],
+   "Ce am înmulțit cu un număr împărțim la același număr.",
+   "🔁"
+  ],
+  [
+   "860 000 − ? = 750 000",
+   "110 000",
+   [
+    "130 000",
+    "120 000",
+    "100 000"
+   ],
+   "Scăzătorul: 860 000 − 750 000 = 110 000.",
+   "❓"
+  ],
+  [
+   "⚖️ Pe un taler: cutia și 155 000. Pe celălalt: 411 000. Ce număr ascunde cutia?",
+   "256 000",
+   [
+    "566 000",
+    "257 000",
+    "411 000"
+   ],
+   "Luăm 155 000 de pe ambele talere: 411 000 − 155 000 = 256 000.",
+   "⚖️"
+  ],
+  [
+   "? − 30 000 = 500 000",
+   "530 000",
+   [
+    "470 000",
+    "540 000",
+    "520 000"
+   ],
+   "Descăzutul: 500 000 + 30 000 = 530 000.",
+   "❓"
+  ],
+  [
+   "Termenul necunoscut al unei adunări se află prin…",
+   "scădere",
+   [
+    "adunare",
+    "înmulțire",
+    "rotunjire"
+   ],
+   "Din sumă scădem termenul cunoscut.",
+   "❓"
+  ],
+  [
+   "Care este operația opusă împărțirii?",
+   "înmulțirea",
+   [
+    "adunarea",
+    "scăderea",
+    "împărțirea"
+   ],
+   "Înmulțirea și împărțirea se desfac una pe alta.",
+   "🔁"
+  ],
+  [
+   "A + 278 000 = 852 000. Cât este a?",
+   "574 000",
+   [
+    "575 000",
+    "573 000",
+    "584 000"
+   ],
+   "A = 852 000 − 278 000 = 574 000.",
+   "🔤"
+  ],
+  [
+   "⚖️ Pe un taler: cutia și 268 000. Pe celălalt: 453 000. Ce număr ascunde cutia?",
+   "185 000",
+   [
+    "721 000",
+    "186 000",
+    "453 000"
+   ],
+   "Luăm 268 000 de pe ambele talere: 453 000 − 268 000 = 185 000.",
+   "⚖️"
+  ],
+  [
+   "230 000 + ? = 540 000",
+   "310 000",
+   [
+    "770 000",
+    "320 000",
+    "300 000"
+   ],
+   "Scădem din sumă termenul cunoscut: 540 000 − 230 000 = 310 000.",
+   "❓"
+  ],
+  [
+   "▢ − 96 000 = 159 000. Ce număr este în pătrățel?",
+   "255 000",
+   [
+    "63 000",
+    "256 000",
+    "254 000"
+   ],
+   "▢ = 159 000 + 96 000 = 255 000.",
+   "🔲"
+  ],
+  [
+   "Scăzătorul necunoscut se află prin…",
+   "scădere",
+   [
+    "adunare",
+    "înmulțire",
+    "dublare"
+   ],
+   "Din descăzut scădem diferența.",
+   "❓"
+  ],
+  [
+   "? + 200 000 = 320 000",
+   "120 000",
+   [
+    "520 000",
+    "130 000",
+    "110 000"
+   ],
+   "Termenul necunoscut: 320 000 − 200 000 = 120 000.",
+   "❓"
+  ],
+  [
+   "▢ − 271 000 = 154 000. Ce număr este în pătrățel?",
+   "425 000",
+   [
+    "117 000",
+    "426 000",
+    "424 000"
+   ],
+   "▢ = 154 000 + 271 000 = 425 000.",
+   "🔲"
+  ],
+  [
+   "150 000 + ? = 350 000",
+   "200 000",
+   [
+    "500 000",
+    "210 000",
+    "190 000"
+   ],
+   "Scădem din sumă termenul cunoscut: 350 000 − 150 000 = 200 000.",
+   "❓"
+  ],
+  [
+   "▢ − 60 000 = 96 000. Ce număr este în pătrățel?",
+   "156 000",
+   [
+    "36 000",
+    "157 000",
+    "155 000"
+   ],
+   "▢ = 96 000 + 60 000 = 156 000.",
+   "🔲"
+  ],
+  [
+   "? − 180 000 = 150 000",
+   "330 000",
+   [
+    "30 000",
+    "340 000",
+    "320 000"
+   ],
+   "Descăzutul: 150 000 + 180 000 = 330 000.",
+   "❓"
+  ],
+  [
+   "⚖️ Pe un taler: cutia și 107 000. Pe celălalt: 462 000. Ce număr ascunde cutia?",
+   "355 000",
+   [
+    "569 000",
+    "356 000",
+    "462 000"
+   ],
+   "Luăm 107 000 de pe ambele talere: 462 000 − 107 000 = 355 000.",
+   "⚖️"
+  ],
+  [
+   "? + 290 000 = 550 000",
+   "260 000",
+   [
+    "840 000",
+    "270 000",
+    "250 000"
+   ],
+   "Termenul necunoscut: 550 000 − 290 000 = 260 000.",
+   "❓"
+  ],
+  [
+   "? × 3 = 7 200",
+   "2 400",
+   [
+    "21 600",
+    "2 500",
+    "7 197"
+   ],
+   "Factorul necunoscut: 7 200 : 3 = 2 400.",
+   "❓"
+  ],
+  [
+   "? − 300 000 = 270 000",
+   "570 000",
+   [
+    "30 000",
+    "580 000",
+    "560 000"
+   ],
+   "Descăzutul: 270 000 + 300 000 = 570 000.",
+   "❓"
+  ],
+  [
+   "? : 2 = 1 600",
+   "3 200",
+   [
+    "1 600",
+    "1 602",
+    "3 300"
+   ],
+   "Deîmpărțitul: 1 600 × 2 = 3 200.",
+   "❓"
+  ],
+  [
+   "450 000 − ? = 340 000",
+   "110 000",
+   [
+    "790 000",
+    "120 000",
+    "100 000"
+   ],
+   "Scăzătorul: 450 000 − 340 000 = 110 000.",
+   "❓"
+  ],
+  [
+   "⚖️ Pe un taler: cutia și 127 000. Pe celălalt: 226 000. Ce număr ascunde cutia?",
+   "99 000",
+   [
+    "353 000",
+    "100 000",
+    "226 000"
+   ],
+   "Luăm 127 000 de pe ambele talere: 226 000 − 127 000 = 99 000.",
+   "⚖️"
+  ],
+  [
+   "⚖️ Pe un taler: cutia și 140 000. Pe celălalt: 623 000. Ce număr ascunde cutia?",
+   "483 000",
+   [
+    "763 000",
+    "484 000",
+    "623 000"
+   ],
+   "Luăm 140 000 de pe ambele talere: 623 000 − 140 000 = 483 000.",
+   "⚖️"
+  ],
+  [
+   "? : 10 = 1 900",
+   "19 000",
+   [
+    "1 900",
+    "1 910",
+    "19 100"
+   ],
+   "Deîmpărțitul: 1 900 × 10 = 19 000.",
+   "❓"
+  ],
+  [
+   "? − 170 000 = 290 000",
+   "460 000",
+   [
+    "120 000",
+    "470 000",
+    "450 000"
+   ],
+   "Descăzutul: 290 000 + 170 000 = 460 000.",
+   "❓"
+  ],
+  [
+   "? − 310 000 = 40 000",
+   "350 000",
+   [
+    "270 000",
+    "360 000",
+    "340 000"
+   ],
+   "Descăzutul: 40 000 + 310 000 = 350 000.",
+   "❓"
+  ],
+  [
+   "Numărul necunoscut îl putem nota cu…",
+   "?, ▢ sau o literă",
+   [
+    "doar cu 0",
+    "doar cu 1",
+    "cu semnul +"
+   ],
+   "Toate înseamnă un număr pe care încă nu-l știm.",
+   "❓"
+  ],
+  [
+   "⚖️ Pe un taler: cutia și 292 000. Pe celălalt: 510 000. Ce număr ascunde cutia?",
+   "218 000",
+   [
+    "802 000",
+    "219 000",
+    "510 000"
+   ],
+   "Luăm 292 000 de pe ambele talere: 510 000 − 292 000 = 218 000.",
+   "⚖️"
+  ],
+  [
+   "Care este operația opusă adunării?",
+   "scăderea",
+   [
+    "înmulțirea",
+    "adunarea",
+    "împărțirea"
+   ],
+   "Adunarea și scăderea se desfac una pe alta.",
+   "🔁"
+  ],
+  [
+   "80 000 + ? = 620 000",
+   "540 000",
+   [
+    "700 000",
+    "550 000",
+    "530 000"
+   ],
+   "Scădem din sumă termenul cunoscut: 620 000 − 80 000 = 540 000.",
+   "❓"
+  ],
+  [
+   "940 000 − ? = 870 000",
+   "70 000",
+   [
+    "90 000",
+    "80 000",
+    "60 000"
+   ],
+   "Scăzătorul: 940 000 − 870 000 = 70 000.",
+   "❓"
+  ],
+  [
+   "? − 360 000 = 160 000",
+   "520 000",
+   [
+    "200 000",
+    "530 000",
+    "510 000"
+   ],
+   "Descăzutul: 160 000 + 360 000 = 520 000.",
+   "❓"
+  ],
+  [
+   "? + 160 000 = 480 000",
+   "320 000",
+   [
+    "640 000",
+    "330 000",
+    "310 000"
+   ],
+   "Termenul necunoscut: 480 000 − 160 000 = 320 000.",
+   "❓"
+  ],
+  [
+   "? × 5 = 1 500",
+   "300",
+   [
+    "7 500",
+    "400",
+    "1 495"
+   ],
+   "Factorul necunoscut: 1 500 : 5 = 300.",
+   "❓"
+  ],
+  [
+   "La metoda mersului invers pornim de la…",
+   "rezultatul de la sfârșit",
+   [
+    "numărul de la început",
+    "prima operație",
+    "cel mai mic număr"
+   ],
+   "Mergem înapoi, de la ultima operație la prima.",
+   "🔙"
+  ],
+  [
+   "? × 5 = 3 000",
+   "600",
+   [
+    "15 000",
+    "700",
+    "2 995"
+   ],
+   "Factorul necunoscut: 3 000 : 5 = 600.",
+   "❓"
+  ],
+  [
+   "320 000 − ? = 40 000",
+   "280 000",
+   [
+    "360 000",
+    "290 000",
+    "270 000"
+   ],
+   "Scăzătorul: 320 000 − 40 000 = 280 000.",
+   "❓"
+  ],
+  [
+   "Descăzutul necunoscut se află prin…",
+   "adunare",
+   [
+    "scădere",
+    "împărțire",
+    "rotunjire"
+   ],
+   "Diferența plus scăzătorul dă descăzutul.",
+   "❓"
+  ],
+  [
+   "? + 40 000 = 360 000",
+   "320 000",
+   [
+    "400 000",
+    "330 000",
+    "310 000"
+   ],
+   "Termenul necunoscut: 360 000 − 40 000 = 320 000.",
+   "❓"
+  ],
+  [
+   "? + 150 000 = 680 000",
+   "530 000",
+   [
+    "830 000",
+    "540 000",
+    "520 000"
+   ],
+   "Termenul necunoscut: 680 000 − 150 000 = 530 000.",
+   "❓"
+  ],
+  [
+   "750 000 − ? = 670 000",
+   "80 000",
+   [
+    "100 000",
+    "90 000",
+    "70 000"
+   ],
+   "Scăzătorul: 750 000 − 670 000 = 80 000.",
+   "❓"
+  ],
+  [
+   "Ca balanța să rămână în echilibru, ce luăm de pe un taler luăm și…",
+   "de pe celălalt taler",
+   [
+    "de pe niciun taler",
+    "de două ori",
+    "doar din cutie"
+   ],
+   "Facem același lucru pe ambele talere.",
+   "⚖️"
+  ],
+  [
+   "A + 212 000 = 697 000. Cât este a?",
+   "485 000",
+   [
+    "909 000",
+    "486 000",
+    "484 000"
+   ],
+   "A = 697 000 − 212 000 = 485 000.",
+   "🔤"
+  ]
+ ],
+ "normal": [
+  [
+   "⚖️ ? + 56 000 = 309 000 + 55 000. Ce număr ascunde cutia?",
+   "308 000",
+   [
+    "420 000",
+    "254 000",
+    "365 000"
+   ],
+   "În dreapta: 364 000; scădem 56 000: 308 000.",
+   "⚖️"
+  ],
+  [
+   "⚖️ ? + 22 000 = 139 000 + 101 000. Cât cântărește cutia?",
+   "218 000",
+   [
+    "262 000",
+    "240 000",
+    "219 000"
+   ],
+   "Adunăm în dreapta: 240 000, apoi scădem 22 000: 218 000.",
+   "⚖️"
+  ],
+  [
+   "⚖️ ? + ? + ? + 85 000 = 127 000. Cât cântărește o cutie?",
+   "14 000",
+   [
+    "42 000",
+    "15 000",
+    "16 000"
+   ],
+   "Scoatem 85 000: 42 000; apoi 42 000 : 3 = 14 000.",
+   "⚖️"
+  ],
+  [
+   "Un număr × 2, apoi + 150 000, dă 750 000. Care este numărul?",
+   "300 000",
+   [
+    "450 000",
+    "375 000",
+    "600 000"
+   ],
+   "Înapoi: 750 000 − 150 000 = 600 000, apoi : 2 = 300 000.",
+   "🔙"
+  ],
+  [
+   "⚖️ ? + 31 000 + 29 000 = 31 000 + 290 000. Cât cântărește cutia?",
+   "261 000",
+   [
+    "319 000",
+    "230 000",
+    "290 000"
+   ],
+   "31 000 este pe ambele talere și îl scoatem; rămâne ? + 29 000 = 290 000.",
+   "⚖️"
+  ],
+  [
+   "M-am gândit la un număr. Am adunat 130 000, apoi am înmulțit cu 4 și am obținut 1 240 000. Ce număr era?",
+   "180 000",
+   [
+    "440 000",
+    "310 000",
+    "190 000"
+   ],
+   "Înapoi: 1 240 000 : 4 = 310 000, apoi − 130 000 = 180 000.",
+   "🔙"
+  ],
+  [
+   "M-am gândit la un număr. Am scăzut 120 000, apoi am împărțit la 2 și am obținut 60 000. Ce număr era?",
+   "240 000",
+   [
+    "360 000",
+    "0",
+    "120 000"
+   ],
+   "Înapoi: 60 000 × 2 = 120 000, apoi + 120 000 = 240 000.",
+   "🔙"
+  ],
+  [
+   "⚖️ Două cutii la fel și 56 000 cântăresc cât 394 000. Cât cântărește o cutie?",
+   "169 000",
+   [
+    "338 000",
+    "225 000",
+    "179 000"
+   ],
+   "Scoatem 56 000: 338 000; o cutie: 338 000 : 2 = 169 000.",
+   "⚖️"
+  ],
+  [
+   "⚖️ ? + ? + ? + 18 000 = 396 000. Cât cântărește o cutie?",
+   "126 000",
+   [
+    "378 000",
+    "138 000",
+    "132 000"
+   ],
+   "Scoatem 18 000: 378 000; apoi 378 000 : 3 = 126 000.",
+   "⚖️"
+  ],
+  [
+   "Atenție la scăzător! 480 000 − ? = 440 000",
+   "40 000",
+   [
+    "920 000",
+    "50 000",
+    "440 000"
+   ],
+   "Scăzătorul e partea luată: 480 000 − 440 000 = 40 000.",
+   "⚠️"
+  ],
+  [
+   "Într-o problemă, „a dat 4 500 de lei”. La mersul invers, ce facem cu acest număr?",
+   "îl adunăm",
+   [
+    "îl scădem",
+    "îl înmulțim",
+    "îl împărțim"
+   ],
+   "„a dat” înseamnă minus, deci înapoi adunăm.",
+   "🔙"
+  ],
+  [
+   "⚖️ ? + 68 000 = 122 000 + 125 000. Cât cântărește cutia?",
+   "179 000",
+   [
+    "315 000",
+    "247 000",
+    "180 000"
+   ],
+   "Adunăm în dreapta: 247 000, apoi scădem 68 000: 179 000.",
+   "⚖️"
+  ],
+  [
+   "⚖️ ? + ? + ? + 87 000 = 207 000. Cât cântărește o cutie?",
+   "40 000",
+   [
+    "120 000",
+    "98 000",
+    "69 000"
+   ],
+   "Scoatem 87 000: 120 000; apoi 120 000 : 3 = 40 000.",
+   "⚖️"
+  ],
+  [
+   "M-am gândit la un număr. Am adunat 80 000, apoi am înmulțit cu 3 și am obținut 540 000. Ce număr era?",
+   "100 000",
+   [
+    "260 000",
+    "460 000",
+    "180 000"
+   ],
+   "Înapoi: 540 000 : 3 = 180 000, apoi − 80 000 = 100 000.",
+   "🔙"
+  ],
+  [
+   "M-am gândit la un număr. Am scăzut 100 000, apoi am împărțit la 2 și am obținut 370 000. Ce număr era?",
+   "840 000",
+   [
+    "940 000",
+    "640 000",
+    "740 000"
+   ],
+   "Înapoi: 370 000 × 2 = 740 000, apoi + 100 000 = 840 000.",
+   "🔙"
+  ],
+  [
+   "M-am gândit la un număr. Am scăzut 30 000, apoi am împărțit la 2 și am obținut 120 000. Ce număr era?",
+   "270 000",
+   [
+    "300 000",
+    "210 000",
+    "240 000"
+   ],
+   "Înapoi: 120 000 × 2 = 240 000, apoi + 30 000 = 270 000.",
+   "🔙"
+  ],
+  [
+   "⚖️ ? + 83 000 = 522 000 + 45 000. Ce număr ascunde cutia?",
+   "484 000",
+   [
+    "650 000",
+    "477 000",
+    "605 000"
+   ],
+   "În dreapta: 567 000; scădem 83 000: 484 000.",
+   "⚖️"
+  ],
+  [
+   "⚖️ ? + 87 000 = 206 000 + 196 000. Cât cântărește cutia?",
+   "315 000",
+   [
+    "489 000",
+    "402 000",
+    "316 000"
+   ],
+   "Adunăm în dreapta: 402 000, apoi scădem 87 000: 315 000.",
+   "⚖️"
+  ],
+  [
+   "⚖️ ? + 25 000 = 343 000 + 83 000. Ce număr ascunde cutia?",
+   "401 000",
+   [
+    "451 000",
+    "260 000",
+    "368 000"
+   ],
+   "În dreapta: 426 000; scădem 25 000: 401 000.",
+   "⚖️"
+  ],
+  [
+   "⚖️ Două cutii la fel și 92 000 cântăresc cât 470 000. Cât cântărește o cutie?",
+   "189 000",
+   [
+    "378 000",
+    "281 000",
+    "199 000"
+   ],
+   "Scoatem 92 000: 378 000; o cutie: 378 000 : 2 = 189 000.",
+   "⚖️"
+  ],
+  [
+   "⚖️ ? + 14 000 = 181 000 + 32 000. Ce număr ascunde cutia?",
+   "199 000",
+   [
+    "227 000",
+    "149 000",
+    "195 000"
+   ],
+   "În dreapta: 213 000; scădem 14 000: 199 000.",
+   "⚖️"
+  ],
+  [
+   "⚖️ Din 540 000 s-a luat un număr și au rămas 80 000. Ce număr s-a luat?",
+   "460 000",
+   [
+    "620 000",
+    "470 000",
+    "80 000"
+   ],
+   "540 000 = 80 000 + ?, deci ? = 540 000 − 80 000 = 460 000.",
+   "⚖️"
+  ],
+  [
+   "Un număr × 4, apoi + 130 000, dă 370 000. Care este numărul?",
+   "60 000",
+   [
+    "125 000",
+    "92 500",
+    "240 000"
+   ],
+   "Înapoi: 370 000 − 130 000 = 240 000, apoi : 4 = 60 000.",
+   "🔙"
+  ],
+  [
+   "⚖️ Două cutii la fel și 66 000 cântăresc cât 278 000. Cât cântărește o cutie?",
+   "106 000",
+   [
+    "212 000",
+    "172 000",
+    "116 000"
+   ],
+   "Scoatem 66 000: 212 000; o cutie: 212 000 : 2 = 106 000.",
+   "⚖️"
+  ],
+  [
+   "Atenție la scăzător! 650 000 − ? = 620 000",
+   "30 000",
+   [
+    "50 000",
+    "40 000",
+    "620 000"
+   ],
+   "Scăzătorul e partea luată: 650 000 − 620 000 = 30 000.",
+   "⚠️"
+  ],
+  [
+   "Atenție la scăzător! 760 000 − ? = 440 000",
+   "320 000",
+   [
+    "340 000",
+    "330 000",
+    "440 000"
+   ],
+   "Scăzătorul e partea luată: 760 000 − 440 000 = 320 000.",
+   "⚠️"
+  ],
+  [
+   "M-am gândit la un număr. Am scăzut 40 000, apoi am împărțit la 4 și am obținut 230 000. Ce număr era?",
+   "960 000",
+   [
+    "880 000",
+    "920 000",
+    "970 000"
+   ],
+   "Înapoi: 230 000 × 4 = 920 000, apoi + 40 000 = 960 000.",
+   "🔙"
+  ],
+  [
+   "⚖️ ? + 64 000 = 184 000 + 24 000. Cât cântărește cutia?",
+   "144 000",
+   [
+    "272 000",
+    "208 000",
+    "145 000"
+   ],
+   "Adunăm în dreapta: 208 000, apoi scădem 64 000: 144 000.",
+   "⚖️"
+  ],
+  [
+   "⚖️ Două cutii la fel și 92 000 cântăresc cât 330 000. Cât cântărește o cutie?",
+   "119 000",
+   [
+    "238 000",
+    "211 000",
+    "129 000"
+   ],
+   "Scoatem 92 000: 238 000; o cutie: 238 000 : 2 = 119 000.",
+   "⚖️"
+  ],
+  [
+   "Un număr × 3, apoi + 30 000, dă 540 000. Care este numărul?",
+   "170 000",
+   [
+    "190 000",
+    "180 000",
+    "510 000"
+   ],
+   "Înapoi: 540 000 − 30 000 = 510 000, apoi : 3 = 170 000.",
+   "🔙"
+  ],
+  [
+   "M-am gândit la un număr. Am adunat 170 000, apoi am înmulțit cu 3 și am obținut 1 620 000. Ce număr era?",
+   "370 000",
+   [
+    "710 000",
+    "540 000",
+    "380 000"
+   ],
+   "Înapoi: 1 620 000 : 3 = 540 000, apoi − 170 000 = 370 000.",
+   "🔙"
+  ],
+  [
+   "Într-o problemă, „a primit 35 000 de lei”. La mersul invers, ce facem cu acest număr?",
+   "îl scădem",
+   [
+    "îl adunăm",
+    "îl înmulțim",
+    "îl împărțim"
+   ],
+   "„a primit” înseamnă plus, deci înapoi scădem.",
+   "🔙"
+  ],
+  [
+   "⚖️ ? + 77 000 + 73 000 = 77 000 + 240 000. Cât cântărește cutia?",
+   "167 000",
+   [
+    "313 000",
+    "90 000",
+    "240 000"
+   ],
+   "77 000 este pe ambele talere și îl scoatem; rămâne ? + 73 000 = 240 000.",
+   "⚖️"
+  ],
+  [
+   "⚖️ Două cutii la fel și 46 000 cântăresc cât 364 000. Cât cântărește o cutie?",
+   "159 000",
+   [
+    "318 000",
+    "205 000",
+    "169 000"
+   ],
+   "Scoatem 46 000: 318 000; o cutie: 318 000 : 2 = 159 000.",
+   "⚖️"
+  ],
+  [
+   "M-am gândit la un număr. Am adunat 190 000, apoi am înmulțit cu 2 și am obținut 580 000. Ce număr era?",
+   "100 000",
+   [
+    "480 000",
+    "390 000",
+    "290 000"
+   ],
+   "Înapoi: 580 000 : 2 = 290 000, apoi − 190 000 = 100 000.",
+   "🔙"
+  ],
+  [
+   "M-am gândit la un număr. Am scăzut 110 000, apoi am împărțit la 2 și am obținut 140 000. Ce număr era?",
+   "390 000",
+   [
+    "500 000",
+    "170 000",
+    "280 000"
+   ],
+   "Înapoi: 140 000 × 2 = 280 000, apoi + 110 000 = 390 000.",
+   "🔙"
+  ],
+  [
+   "⚖️ Din 870 000 s-a luat un număr și au rămas 690 000. Ce număr s-a luat?",
+   "180 000",
+   [
+    "200 000",
+    "190 000",
+    "690 000"
+   ],
+   "870 000 = 690 000 + ?, deci ? = 870 000 − 690 000 = 180 000.",
+   "⚖️"
+  ],
+  [
+   "⚖️ ? + 79 000 + 55 000 = 79 000 + 211 000. Cât cântărește cutia?",
+   "156 000",
+   [
+    "266 000",
+    "77 000",
+    "211 000"
+   ],
+   "79 000 este pe ambele talere și îl scoatem; rămâne ? + 55 000 = 211 000.",
+   "⚖️"
+  ],
+  [
+   "⚖️ ? + 45 000 + 27 000 = 45 000 + 261 000. Cât cântărește cutia?",
+   "234 000",
+   [
+    "288 000",
+    "189 000",
+    "261 000"
+   ],
+   "45 000 este pe ambele talere și îl scoatem; rămâne ? + 27 000 = 261 000.",
+   "⚖️"
+  ],
+  [
+   "Într-o problemă, „s-au mai adus 2 400 de cărți”. La mersul invers, ce facem cu acest număr?",
+   "îl scădem",
+   [
+    "îl adunăm",
+    "îl înmulțim",
+    "îl împărțim"
+   ],
+   "„s-au mai adus” înseamnă plus, deci înapoi scădem.",
+   "🔙"
+  ],
+  [
+   "⚖️ ? + 83 000 = 284 000 + 156 000. Cât cântărește cutia?",
+   "357 000",
+   [
+    "523 000",
+    "440 000",
+    "358 000"
+   ],
+   "Adunăm în dreapta: 440 000, apoi scădem 83 000: 357 000.",
+   "⚖️"
+  ],
+  [
+   "M-am gândit la un număr. Am adunat 140 000, apoi am înmulțit cu 2 și am obținut 680 000. Ce număr era?",
+   "200 000",
+   [
+    "480 000",
+    "540 000",
+    "340 000"
+   ],
+   "Înapoi: 680 000 : 2 = 340 000, apoi − 140 000 = 200 000.",
+   "🔙"
+  ],
+  [
+   "⚖️ ? + ? + ? + 84 000 = 441 000. Cât cântărește o cutie?",
+   "119 000",
+   [
+    "357 000",
+    "175 000",
+    "147 000"
+   ],
+   "Scoatem 84 000: 357 000; apoi 357 000 : 3 = 119 000.",
+   "⚖️"
+  ],
+  [
+   "⚖️ ? + ? + ? + 31 000 = 190 000. Cât cântărește o cutie?",
+   "53 000",
+   [
+    "159 000",
+    "54 000",
+    "55 000"
+   ],
+   "Scoatem 31 000: 159 000; apoi 159 000 : 3 = 53 000.",
+   "⚖️"
+  ],
+  [
+   "⚖️ ? + 56 000 = 99 000 + 68 000. Ce număr ascunde cutia?",
+   "111 000",
+   [
+    "223 000",
+    "31 000",
+    "155 000"
+   ],
+   "În dreapta: 167 000; scădem 56 000: 111 000.",
+   "⚖️"
+  ],
+  [
+   "Un număr × 2, apoi + 130 000, dă 270 000. Care este numărul?",
+   "70 000",
+   [
+    "200 000",
+    "135 000",
+    "140 000"
+   ],
+   "Înapoi: 270 000 − 130 000 = 140 000, apoi : 2 = 70 000.",
+   "🔙"
+  ],
+  [
+   "⚖️ ? + 45 000 + 72 000 = 45 000 + 125 000. Cât cântărește cutia?",
+   "53 000",
+   [
+    "197 000",
+    "8 000",
+    "125 000"
+   ],
+   "45 000 este pe ambele talere și îl scoatem; rămâne ? + 72 000 = 125 000.",
+   "⚖️"
+  ],
+  [
+   "Atenție la scăzător! 440 000 − ? = 370 000",
+   "70 000",
+   [
+    "810 000",
+    "80 000",
+    "370 000"
+   ],
+   "Scăzătorul e partea luată: 440 000 − 370 000 = 70 000.",
+   "⚠️"
+  ],
+  [
+   "Într-o problemă, „s-au vândut 15 000 de bilete”. La mersul invers, ce facem cu acest număr?",
+   "îl adunăm",
+   [
+    "îl scădem",
+    "îl înmulțim",
+    "îl împărțim"
+   ],
+   "„s-au vândut” înseamnă minus, deci înapoi adunăm.",
+   "🔙"
+  ],
+  [
+   "Atenție la scăzător! 250 000 − ? = 20 000",
+   "230 000",
+   [
+    "270 000",
+    "240 000",
+    "20 000"
+   ],
+   "Scăzătorul e partea luată: 250 000 − 20 000 = 230 000.",
+   "⚠️"
+  ],
+  [
+   "Un număr × 3, apoi + 140 000, dă 650 000. Care este numărul?",
+   "170 000",
+   [
+    "180 000",
+    "175 000",
+    "510 000"
+   ],
+   "Înapoi: 650 000 − 140 000 = 510 000, apoi : 3 = 170 000.",
+   "🔙"
+  ],
+  [
+   "M-am gândit la un număr. Am scăzut 20 000, apoi am împărțit la 5 și am obținut 40 000. Ce număr era?",
+   "220 000",
+   [
+    "300 000",
+    "180 000",
+    "200 000"
+   ],
+   "Înapoi: 40 000 × 5 = 200 000, apoi + 20 000 = 220 000.",
+   "🔙"
+  ],
+  [
+   "⚖️ Din 870 000 s-a luat un număr și au rămas 110 000. Ce număr s-a luat?",
+   "760 000",
+   [
+    "980 000",
+    "770 000",
+    "110 000"
+   ],
+   "870 000 = 110 000 + ?, deci ? = 870 000 − 110 000 = 760 000.",
+   "⚖️"
+  ],
+  [
+   "⚖️ Din 870 000 s-a luat un număr și au rămas 530 000. Ce număr s-a luat?",
+   "340 000",
+   [
+    "360 000",
+    "350 000",
+    "530 000"
+   ],
+   "870 000 = 530 000 + ?, deci ? = 870 000 − 530 000 = 340 000.",
+   "⚖️"
+  ],
+  [
+   "⚖️ Două cutii la fel și 24 000 cântăresc cât 308 000. Cât cântărește o cutie?",
+   "142 000",
+   [
+    "284 000",
+    "166 000",
+    "152 000"
+   ],
+   "Scoatem 24 000: 284 000; o cutie: 284 000 : 2 = 142 000.",
+   "⚖️"
+  ],
+  [
+   "⚖️ ? + 40 000 = 125 000 + 29 000. Cât cântărește cutia?",
+   "114 000",
+   [
+    "194 000",
+    "154 000",
+    "115 000"
+   ],
+   "Adunăm în dreapta: 154 000, apoi scădem 40 000: 114 000.",
+   "⚖️"
+  ],
+  [
+   "M-am gândit la un număr. Am adunat 100 000, apoi am înmulțit cu 4 și am obținut 2 000 000. Ce număr era?",
+   "400 000",
+   [
+    "600 000",
+    "500 000",
+    "410 000"
+   ],
+   "Înapoi: 2 000 000 : 4 = 500 000, apoi − 100 000 = 400 000.",
+   "🔙"
+  ]
+ ],
+ "greu": [
+  [
+   "Un număr a fost împărțit la 2, apoi rezultatul încă o dată la 2. S-a obținut 180 000. Care era numărul?",
+   "720 000",
+   [
+    "360 000",
+    "180 000",
+    "740 000"
+   ],
+   "Înapoi: 180 000 × 2 = 360 000, apoi × 2 = 720 000.",
+   "🔙"
+  ],
+  [
+   "(? − 60 000) + 240 000 = 630 000",
+   "450 000",
+   [
+    "330 000",
+    "390 000",
+    "930 000"
+   ],
+   "Înapoi: 630 000 − 240 000 = 390 000, apoi + 60 000 = 450 000.",
+   "🧩"
+  ],
+  [
+   "O asociație avea o sumă. A cheltuit jumătate din ea și încă 30 000 de lei. I-au rămas 130 000 de lei. Ce sumă avea?",
+   "320 000",
+   [
+    "200 000",
+    "260 000",
+    "350 000"
+   ],
+   "Înapoi: 130 000 + 30 000 = 160 000, apoi × 2 = 320 000.",
+   "💰"
+  ],
+  [
+   "Un număr : 2, apoi − 80 000, dă 100 000. Care este numărul? (atenție la ordine)",
+   "360 000",
+   [
+    "280 000",
+    "40 000",
+    "180 000"
+   ],
+   "Începem cu ultimul pas: 100 000 + 80 000 = 180 000, apoi × 2 = 360 000.",
+   "⚠️"
+  ],
+  [
+   "Un număr a fost împărțit la 2, apoi rezultatul încă o dată la 2. S-a obținut 60 000. Care era numărul?",
+   "240 000",
+   [
+    "120 000",
+    "60 000",
+    "260 000"
+   ],
+   "Înapoi: 60 000 × 2 = 120 000, apoi × 2 = 240 000.",
+   "🔙"
+  ],
+  [
+   "750 000 − (290 000 − ?) = 560 000",
+   "100 000",
+   [
+    "190 000",
+    "480 000",
+    "110 000"
+   ],
+   "Paranteza este 750 000 − 560 000 = 190 000; apoi ? = 290 000 − 190 000 = 100 000.",
+   "🧩"
+  ],
+  [
+   "Un număr − 60 000, apoi : 2, dă 70 000. Ce facem întâi pe drumul înapoi?",
+   "× 2",
+   [
+    "+ 60 000",
+    "− 60 000",
+    ": 2"
+   ],
+   "Ultima operație a fost : 2, deci întâi înmulțim cu 2.",
+   "🔙"
+  ],
+  [
+   "610 000 − (? + 210 000) = 100 000",
+   "300 000",
+   [
+    "720 000",
+    "500 000",
+    "510 000"
+   ],
+   "Paranteza este 610 000 − 100 000 = 510 000; apoi ? = 510 000 − 210 000 = 300 000.",
+   "🧩"
+  ],
+  [
+   "O asociație avea o sumă. A cheltuit jumătate din ea și încă 10 000 de lei. I-au rămas 140 000 de lei. Ce sumă avea?",
+   "300 000",
+   [
+    "260 000",
+    "280 000",
+    "310 000"
+   ],
+   "Înapoi: 140 000 + 10 000 = 150 000, apoi × 2 = 300 000.",
+   "💰"
+  ],
+  [
+   "490 000 − (? + 210 000) = 90 000",
+   "190 000",
+   [
+    "610 000",
+    "370 000",
+    "400 000"
+   ],
+   "Paranteza este 490 000 − 90 000 = 400 000; apoi ? = 400 000 − 210 000 = 190 000.",
+   "🧩"
+  ],
+  [
+   "Două orașe au plantat același număr de copaci, iar un sat a plantat 170 000. Împreună: 270 000. Cât a plantat fiecare dintre primele două?",
+   "50 000",
+   [
+    "100 000",
+    "220 000",
+    "51 000"
+   ],
+   "Scoatem 170 000: 100 000; apoi 100 000 : 2 = 50 000.",
+   "⚖️"
+  ],
+  [
+   "Un număr × 2, apoi − 40 000, apoi : 2 dă 160 000. Care este numărul?",
+   "180 000",
+   [
+    "140 000",
+    "360 000",
+    "200 000"
+   ],
+   "Înapoi: 160 000 × 2 = 320 000, + 40 000 = 360 000, : 2 = 180 000.",
+   "🔙"
+  ],
+  [
+   "570 000 − (? + 260 000) = 100 000",
+   "210 000",
+   [
+    "730 000",
+    "410 000",
+    "470 000"
+   ],
+   "Paranteza este 570 000 − 100 000 = 470 000; apoi ? = 470 000 − 260 000 = 210 000.",
+   "🧩"
+  ],
+  [
+   "Două orașe au plantat același număr de copaci, iar un sat a plantat 80 000. Împreună: 460 000. Cât a plantat fiecare dintre primele două?",
+   "190 000",
+   [
+    "380 000",
+    "270 000",
+    "200 000"
+   ],
+   "Scoatem 80 000: 380 000; apoi 380 000 : 2 = 190 000.",
+   "⚖️"
+  ],
+  [
+   "Un număr × 4, apoi − 10 000, apoi : 2 dă 535 000. Care este numărul?",
+   "270 000",
+   [
+    "265 000",
+    "272 500",
+    "280 000"
+   ],
+   "Înapoi: 535 000 × 2 = 1 070 000, + 10 000 = 1 080 000, : 4 = 270 000.",
+   "🔙"
+  ],
+  [
+   "Un număr a fost împărțit la 2, apoi rezultatul încă o dată la 2. S-a obținut 120 000. Care era numărul?",
+   "480 000",
+   [
+    "240 000",
+    "120 000",
+    "500 000"
+   ],
+   "Înapoi: 120 000 × 2 = 240 000, apoi × 2 = 480 000.",
+   "🔙"
+  ],
+  [
+   "960 000 − (330 000 − ?) = 700 000",
+   "70 000",
+   [
+    "260 000",
+    "590 000",
+    "71 000"
+   ],
+   "Paranteza este 960 000 − 700 000 = 260 000; apoi ? = 330 000 − 260 000 = 70 000.",
+   "🧩"
+  ],
+  [
+   "Un număr : 2, apoi − 10 000, dă 290 000. Care este numărul? (atenție la ordine)",
+   "600 000",
+   [
+    "590 000",
+    "560 000",
+    "300 000"
+   ],
+   "Începem cu ultimul pas: 290 000 + 10 000 = 300 000, apoi × 2 = 600 000.",
+   "⚠️"
+  ],
+  [
+   "O fabrică de sucuri avea niște sticle. A vândut jumătate din ele, apoi a produs încă 190 000. Acum are 360 000 de sticle. Câte avea la început?",
+   "340 000",
+   [
+    "170 000",
+    "720 000",
+    "350 000"
+   ],
+   "Înapoi: 360 000 − 190 000 = 170 000, apoi × 2 = 340 000.",
+   "🏭"
+  ],
+  [
+   "(? − 60 000) + 310 000 = 730 000",
+   "480 000",
+   [
+    "360 000",
+    "420 000",
+    "490 000"
+   ],
+   "Înapoi: 730 000 − 310 000 = 420 000, apoi + 60 000 = 480 000.",
+   "🧩"
+  ],
+  [
+   "Un număr + 60 000, apoi × 2, apoi − 100 000, dă 440 000. Care este numărul?",
+   "210 000",
+   [
+    "110 000",
+    "330 000",
+    "270 000"
+   ],
+   "Înapoi: 440 000 + 100 000 = 540 000, : 2 = 270 000, − 60 000 = 210 000.",
+   "🔙"
+  ],
+  [
+   "460 000 − (? + 90 000) = 280 000",
+   "90 000",
+   [
+    "270 000",
+    "650 000",
+    "180 000"
+   ],
+   "Paranteza este 460 000 − 280 000 = 180 000; apoi ? = 180 000 − 90 000 = 90 000.",
+   "🧩"
+  ],
+  [
+   "650 000 − (270 000 − ?) = 570 000",
+   "190 000",
+   [
+    "80 000",
+    "350 000",
+    "200 000"
+   ],
+   "Paranteza este 650 000 − 570 000 = 80 000; apoi ? = 270 000 − 80 000 = 190 000.",
+   "🧩"
+  ],
+  [
+   "860 000 − (? + 270 000) = 190 000",
+   "400 000",
+   [
+    "940 000",
+    "780 000",
+    "670 000"
+   ],
+   "Paranteza este 860 000 − 190 000 = 670 000; apoi ? = 670 000 − 270 000 = 400 000.",
+   "🧩"
+  ],
+  [
+   "Un număr + 100 000, apoi × 2, apoi − 40 000, dă 420 000. Care este numărul?",
+   "130 000",
+   [
+    "90 000",
+    "330 000",
+    "230 000"
+   ],
+   "Înapoi: 420 000 + 40 000 = 460 000, : 2 = 230 000, − 100 000 = 130 000.",
+   "🔙"
+  ],
+  [
+   "(? − 50 000) + 270 000 = 480 000",
+   "260 000",
+   [
+    "160 000",
+    "210 000",
+    "800 000"
+   ],
+   "Înapoi: 480 000 − 270 000 = 210 000, apoi + 50 000 = 260 000.",
+   "🧩"
+  ],
+  [
+   "900 000 − (? + 230 000) = 300 000",
+   "370 000",
+   [
+    "830 000",
+    "970 000",
+    "600 000"
+   ],
+   "Paranteza este 900 000 − 300 000 = 600 000; apoi ? = 600 000 − 230 000 = 370 000.",
+   "🧩"
+  ],
+  [
+   "Un număr × 3, apoi − 80 000, apoi : 2 dă 155 000. Care este numărul?",
+   "130 000",
+   [
+    "140 000",
+    "390 000",
+    "120 000"
+   ],
+   "Înapoi: 155 000 × 2 = 310 000, + 80 000 = 390 000, : 3 = 130 000.",
+   "🔙"
+  ],
+  [
+   "„Jumătatea” unui număr, la mersul invers, devine…",
+   "înmulțire cu 2",
+   [
+    "împărțire la 2",
+    "scădere cu 2",
+    "adunare cu 2"
+   ],
+   "Jumătatea înseamnă : 2, deci înapoi înmulțim cu 2.",
+   "🔙"
+  ],
+  [
+   "O pepinieră avea niște puieți. A vândut jumătate din ei, apoi a mai primit 100 000. Acum are 570 000 de puieți. Câte avea la început?",
+   "940 000",
+   [
+    "470 000",
+    "950 000",
+    "930 000"
+   ],
+   "Înapoi: 570 000 − 100 000 = 470 000, apoi × 2 = 940 000.",
+   "🏭"
+  ],
+  [
+   "O pepinieră avea niște puieți. A vândut jumătate din ei, apoi a mai primit 40 000. Acum are 600 000 de puieți. Câte avea la început?",
+   "1 120 000",
+   [
+    "1 280 000",
+    "560 000",
+    "1 200 000"
+   ],
+   "Înapoi: 600 000 − 40 000 = 560 000, apoi × 2 = 1 120 000.",
+   "🏭"
+  ],
+  [
+   "„Dublul” unui număr, la mersul invers, devine…",
+   "împărțire la 2",
+   [
+    "înmulțire cu 2",
+    "adunare cu 2",
+    "scădere cu 2"
+   ],
+   "Dublul înseamnă × 2, deci înapoi împărțim la 2.",
+   "🔙"
+  ],
+  [
+   "600 000 − (? + 150 000) = 200 000",
+   "250 000",
+   [
+    "400 000",
+    "550 000",
+    "650 000"
+   ],
+   "Paranteza este 400 000, deci ? = 400 000 − 150 000.",
+   "🧩"
+  ],
+  [
+   "Un număr + 40 000, apoi × 2, apoi − 30 000, dă 630 000. Care este numărul?",
+   "290 000",
+   [
+    "260 000",
+    "370 000",
+    "330 000"
+   ],
+   "Înapoi: 630 000 + 30 000 = 660 000, : 2 = 330 000, − 40 000 = 290 000.",
+   "🔙"
+  ],
+  [
+   "850 000 − (300 000 − ?) = 650 000",
+   "100 000",
+   [
+    "200 000",
+    "500 000",
+    "150 000"
+   ],
+   "Paranteza este 200 000, deci ? = 300 000 − 200 000.",
+   "🧩"
+  ],
+  [
+   "Două școli au strâns același număr de kilograme de hârtie, iar o grădiniță a strâns 100 000. Împreună: 200 000. Cât a strâns fiecare dintre primele două?",
+   "50 000",
+   [
+    "100 000",
+    "150 000",
+    "51 000"
+   ],
+   "Scoatem 100 000: 100 000; apoi 100 000 : 2 = 50 000.",
+   "⚖️"
+  ],
+  [
+   "800 000 − (270 000 − ?) = 560 000",
+   "30 000",
+   [
+    "240 000",
+    "510 000",
+    "31 000"
+   ],
+   "Paranteza este 800 000 − 560 000 = 240 000; apoi ? = 270 000 − 240 000 = 30 000.",
+   "🧩"
+  ],
+  [
+   "Un număr × 3, apoi − 70 000, apoi : 2 dă 295 000. Care este numărul?",
+   "220 000",
+   [
+    "230 000",
+    "660 000",
+    "210 000"
+   ],
+   "Înapoi: 295 000 × 2 = 590 000, + 70 000 = 660 000, : 3 = 220 000.",
+   "🔙"
+  ],
+  [
+   "O asociație avea o sumă. A cheltuit jumătate din ea și încă 90 000 de lei. I-au rămas 50 000 de lei. Ce sumă avea?",
+   "280 000",
+   [
+    "300 000",
+    "100 000",
+    "370 000"
+   ],
+   "Înapoi: 50 000 + 90 000 = 140 000, apoi × 2 = 280 000.",
+   "💰"
+  ],
+  [
+   "Un copil a rezolvat 400 000 − ? = 150 000 așa: 400 000 + 150 000. Ce a greșit?",
+   "scăzătorul se află prin scădere",
+   [
+    "nimic, e corect",
+    "trebuia să înmulțească",
+    "trebuia să împartă"
+   ],
+   "Scăzătorul este partea luată: 400 000 − 150 000 = 250 000.",
+   "⚠️"
+  ],
+  [
+   "(? − 60 000) + 90 000 = 450 000",
+   "420 000",
+   [
+    "300 000",
+    "360 000",
+    "600 000"
+   ],
+   "Înapoi: 450 000 − 90 000 = 360 000, apoi + 60 000 = 420 000.",
+   "🧩"
+  ],
+  [
+   "O fabrică de sucuri avea niște sticle. A vândut jumătate din ele, apoi a produs încă 60 000. Acum are 660 000 de sticle. Câte avea la început?",
+   "1 200 000",
+   [
+    "1 440 000",
+    "600 000",
+    "1 320 000"
+   ],
+   "Înapoi: 660 000 − 60 000 = 600 000, apoi × 2 = 1 200 000.",
+   "🏭"
+  ],
+  [
+   "Un număr + 90 000, apoi × 2, apoi − 30 000, dă 670 000. Care este numărul?",
+   "260 000",
+   [
+    "230 000",
+    "440 000",
+    "350 000"
+   ],
+   "Înapoi: 670 000 + 30 000 = 700 000, : 2 = 350 000, − 90 000 = 260 000.",
+   "🔙"
+  ],
+  [
+   "Două fabrici au făcut același număr de jucării, iar un atelier a făcut 150 000. Împreună: 530 000. Cât a făcut fiecare dintre primele două?",
+   "190 000",
+   [
+    "380 000",
+    "340 000",
+    "200 000"
+   ],
+   "Scoatem 150 000: 380 000; apoi 380 000 : 2 = 190 000.",
+   "⚖️"
+  ],
+  [
+   "Un număr : 2, apoi − 80 000, dă 70 000. Care este numărul? (atenție la ordine)",
+   "300 000",
+   [
+    "220 000",
+    "310 000",
+    "150 000"
+   ],
+   "Începem cu ultimul pas: 70 000 + 80 000 = 150 000, apoi × 2 = 300 000.",
+   "⚠️"
+  ],
+  [
+   "Două școli au strâns același număr de kilograme de hârtie, iar o grădiniță a strâns 50 000. Împreună: 530 000. Cât a strâns fiecare dintre primele două?",
+   "240 000",
+   [
+    "480 000",
+    "290 000",
+    "250 000"
+   ],
+   "Scoatem 50 000: 480 000; apoi 480 000 : 2 = 240 000.",
+   "⚖️"
+  ],
+  [
+   "O pepinieră avea niște puieți. A vândut jumătate din ei, apoi a mai primit 130 000. Acum are 550 000 de puieți. Câte avea la început?",
+   "840 000",
+   [
+    "420 000",
+    "850 000",
+    "830 000"
+   ],
+   "Înapoi: 550 000 − 130 000 = 420 000, apoi × 2 = 840 000.",
+   "🏭"
+  ],
+  [
+   "Un număr × 3, apoi − 70 000, apoi : 5 dă 160 000. Care este numărul?",
+   "290 000",
+   [
+    "300 000",
+    "870 000",
+    "280 000"
+   ],
+   "Înapoi: 160 000 × 5 = 800 000, + 70 000 = 870 000, : 3 = 290 000.",
+   "🔙"
+  ],
+  [
+   "Un număr : 2, apoi − 10 000, dă 170 000. Care este numărul? (atenție la ordine)",
+   "360 000",
+   [
+    "350 000",
+    "320 000",
+    "180 000"
+   ],
+   "Începem cu ultimul pas: 170 000 + 10 000 = 180 000, apoi × 2 = 360 000.",
+   "⚠️"
+  ],
+  [
+   "Un număr : 2, apoi − 20 000, dă 270 000. Care este numărul? (atenție la ordine)",
+   "580 000",
+   [
+    "560 000",
+    "500 000",
+    "290 000"
+   ],
+   "Începem cu ultimul pas: 270 000 + 20 000 = 290 000, apoi × 2 = 580 000.",
+   "⚠️"
+  ],
+  [
+   "720 000 − (250 000 − ?) = 620 000",
+   "150 000",
+   [
+    "100 000",
+    "350 000",
+    "160 000"
+   ],
+   "Paranteza este 720 000 − 620 000 = 100 000; apoi ? = 250 000 − 100 000 = 150 000.",
+   "🧩"
+  ],
+  [
+   "Un număr × 3, apoi − 40 000, apoi : 2 dă 130 000. Care este numărul?",
+   "100 000",
+   [
+    "110 000",
+    "300 000",
+    "90 000"
+   ],
+   "Înapoi: 130 000 × 2 = 260 000, + 40 000 = 300 000, : 3 = 100 000.",
+   "🔙"
+  ],
+  [
+   "Un număr + 60 000, apoi × 2, apoi − 10 000, dă 710 000. Care este numărul?",
+   "300 000",
+   [
+    "290 000",
+    "420 000",
+    "360 000"
+   ],
+   "Înapoi: 710 000 + 10 000 = 720 000, : 2 = 360 000, − 60 000 = 300 000.",
+   "🔙"
+  ],
+  [
+   "O asociație avea o sumă. A cheltuit jumătate din ea și încă 10 000 de lei. I-au rămas 90 000 de lei. Ce sumă avea?",
+   "200 000",
+   [
+    "160 000",
+    "180 000",
+    "210 000"
+   ],
+   "Înapoi: 90 000 + 10 000 = 100 000, apoi × 2 = 200 000.",
+   "💰"
+  ],
+  [
+   "O asociație avea o sumă. A cheltuit jumătate din ea și încă 20 000 de lei. I-au rămas 40 000 de lei. Ce sumă avea?",
+   "120 000",
+   [
+    "40 000",
+    "80 000",
+    "140 000"
+   ],
+   "Înapoi: 40 000 + 20 000 = 60 000, apoi × 2 = 120 000.",
+   "💰"
+  ],
+  [
+   "(? − 90 000) + 50 000 = 200 000",
+   "240 000",
+   [
+    "60 000",
+    "150 000",
+    "340 000"
+   ],
+   "Înapoi: 200 000 − 50 000 = 150 000, apoi + 90 000 = 240 000.",
+   "🧩"
+  ],
+  [
+   "O pepinieră avea niște puieți. A vândut jumătate din ei, apoi a mai primit 40 000. Acum are 580 000 de puieți. Câte avea la început?",
+   "1 080 000",
+   [
+    "1 240 000",
+    "540 000",
+    "1 160 000"
+   ],
+   "Înapoi: 580 000 − 40 000 = 540 000, apoi × 2 = 1 080 000.",
+   "🏭"
+  ],
+  [
+   "(? − 40 000) + 400 000 = 650 000",
+   "290 000",
+   [
+    "210 000",
+    "250 000",
+    "300 000"
+   ],
+   "Înapoi: 650 000 − 400 000 = 250 000, apoi + 40 000 = 290 000.",
+   "🧩"
+  ]
+ ]
+}

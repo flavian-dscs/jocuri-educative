@@ -1,0 +1,1797 @@
+{
+ "id": "3-arte-culori-primare-binare",
+ "titlu": "Culorile primare și culorile binare",
+ "clasa": 3,
+ "materie": "arte",
+ "usor": [
+  [
+   "Care dintre acestea este o culoare primară?",
+   "albastru",
+   [
+    "verde",
+    "mov",
+    "portocaliu"
+   ],
+   "Primarele sunt roșu, galben și albastru.",
+   "🔵"
+  ],
+  [
+   "Care dintre acestea este o culoare primară?",
+   "roșu",
+   [
+    "violet",
+    "verde",
+    "portocaliu"
+   ],
+   "Roșul nu se obține din alte culori.",
+   "🔴"
+  ],
+  [
+   "Care dintre acestea este o culoare primară?",
+   "galben",
+   [
+    "portocaliu",
+    "verde",
+    "violet"
+   ],
+   "Galbenul e culoare primară.",
+   "🟡"
+  ],
+  [
+   "Câte culori primare sunt?",
+   "3",
+   [
+    "2",
+    "5",
+    "7"
+   ],
+   "Roșu, galben și albastru.",
+   "🎨"
+  ],
+  [
+   "Care sunt culorile primare?",
+   "roșu, galben, albastru",
+   [
+    "verde, portocaliu, violet",
+    "alb, negru, gri",
+    "roz, maro, verde-deschis"
+   ],
+   "Ele nu se obțin din alte culori.",
+   "🎨"
+  ],
+  [
+   "Ce obținem din roșu și galben?",
+   "portocaliu",
+   [
+    "verde",
+    "violet",
+    "albastru-verzui"
+   ],
+   "Roșu + galben = portocaliu.",
+   "🟠"
+  ],
+  [
+   "Ce obținem din galben și albastru?",
+   "verde",
+   [
+    "portocaliu",
+    "roz",
+    "violet"
+   ],
+   "Galben + albastru = verde.",
+   "🟢"
+  ],
+  [
+   "Ce obținem din roșu și albastru?",
+   "violet",
+   [
+    "verde",
+    "portocaliu",
+    "galben-verzui"
+   ],
+   "Roșu + albastru = violet (mov).",
+   "🟣"
+  ],
+  [
+   "Cum se mai numește violetul?",
+   "mov",
+   [
+    "verde",
+    "maro",
+    "bej"
+   ],
+   "Violet și mov sunt aceeași culoare.",
+   "🟣"
+  ],
+  [
+   "Care sunt culorile binare?",
+   "verde, portocaliu, violet",
+   [
+    "roșu, galben, albastru",
+    "alb, gri, negru",
+    "roz, bej, maro"
+   ],
+   "Binarele se obțin din două primare.",
+   "🎨"
+  ],
+  [
+   "De ce se numesc „binare”?",
+   "se obțin din două primare",
+   [
+    "au două nume",
+    "se pictează de două ori",
+    "sunt doar două"
+   ],
+   "„Bi” înseamnă doi.",
+   "2️⃣"
+  ],
+  [
+   "Care este o culoare binară?",
+   "verde",
+   [
+    "roșu",
+    "galben",
+    "albastru"
+   ],
+   "Verdele vine din galben și albastru.",
+   "🟢"
+  ],
+  [
+   "Care este o culoare binară?",
+   "portocaliu",
+   [
+    "roșu",
+    "albastru",
+    "galben"
+   ],
+   "Portocaliul vine din roșu și galben.",
+   "🟠"
+  ],
+  [
+   "Care este o culoare binară?",
+   "violet",
+   [
+    "galben",
+    "roșu",
+    "albastru"
+   ],
+   "Violetul vine din roșu și albastru.",
+   "🟣"
+  ],
+  [
+   "Culorile primare se pot obține din alte culori.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Primarele nu se obțin din amestecuri.",
+   "🎨"
+  ],
+  [
+   "Verdele este o culoare binară.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Verde = galben + albastru.",
+   "🟢"
+  ],
+  [
+   "Galben + albastru = ?",
+   "verde",
+   [
+    "violet",
+    "portocaliu",
+    "roșu"
+   ],
+   "Ca iarba!",
+   "🌿"
+  ],
+  [
+   "Roșu + galben = ?",
+   "portocaliu",
+   [
+    "verde",
+    "violet",
+    "albastru"
+   ],
+   "Ca o portocală!",
+   "🍊"
+  ],
+  [
+   "Roșu + albastru = ?",
+   "violet",
+   [
+    "verde",
+    "galben",
+    "portocaliu"
+   ],
+   "Ca strugurii!",
+   "🍇"
+  ],
+  [
+   "Ce culoare are iarba?",
+   "verde",
+   [
+    "violet",
+    "portocaliu",
+    "roșu-aprins"
+   ],
+   "Verdele e binar.",
+   "🌿"
+  ],
+  [
+   "Ce culoare are o portocală?",
+   "portocaliu",
+   [
+    "verde",
+    "violet",
+    "albastru"
+   ],
+   "Portocaliul e binar.",
+   "🍊"
+  ],
+  [
+   "Ce culoare au strugurii negri?",
+   "violet",
+   [
+    "portocaliu",
+    "galben",
+    "verde"
+   ],
+   "Violetul e binar.",
+   "🍇"
+  ],
+  [
+   "Ce culoare are cerul senin?",
+   "albastru",
+   [
+    "portocaliu",
+    "violet",
+    "verde"
+   ],
+   "Albastrul e primar.",
+   "🌤️"
+  ],
+  [
+   "Ce culoare are o lămâie?",
+   "galben",
+   [
+    "violet",
+    "verde închis",
+    "albastru"
+   ],
+   "Galbenul e primar.",
+   "🍋"
+  ],
+  [
+   "Ce culoare are o căpșună coaptă?",
+   "roșu",
+   [
+    "verde",
+    "violet",
+    "albastru"
+   ],
+   "Roșul e primar.",
+   "🍓"
+  ],
+  [
+   "Ce culoare primară lipsește: roșu, galben, …?",
+   "albastru",
+   [
+    "verde",
+    "portocaliu",
+    "violet"
+   ],
+   "Primarele: roșu, galben, albastru.",
+   "🔵"
+  ],
+  [
+   "Ce culoare primară lipsește: galben, albastru, …?",
+   "roșu",
+   [
+    "verde",
+    "violet",
+    "portocaliu"
+   ],
+   "Primarele: roșu, galben, albastru.",
+   "🔴"
+  ],
+  [
+   "Ce culoare primară lipsește: roșu, albastru, …?",
+   "galben",
+   [
+    "violet",
+    "verde",
+    "portocaliu"
+   ],
+   "Primarele: roșu, galben, albastru.",
+   "🟡"
+  ],
+  [
+   "Ce culoare binară lipsește: verde, portocaliu, …?",
+   "violet",
+   [
+    "roșu",
+    "galben",
+    "albastru"
+   ],
+   "Binarele: verde, portocaliu, violet.",
+   "🟣"
+  ],
+  [
+   "Ce culoare binară lipsește: violet, verde, …?",
+   "portocaliu",
+   [
+    "roșu",
+    "albastru",
+    "galben"
+   ],
+   "Binarele: verde, portocaliu, violet.",
+   "🟠"
+  ],
+  [
+   "Ce culoare binară lipsește: portocaliu, violet, …?",
+   "verde",
+   [
+    "roșu",
+    "galben",
+    "albastru"
+   ],
+   "Binarele: verde, portocaliu, violet.",
+   "🟢"
+  ],
+  [
+   "Câte culori amestecăm ca să obținem o binară?",
+   "2",
+   [
+    "1",
+    "4",
+    "6"
+   ],
+   "Două culori primare.",
+   "2️⃣"
+  ],
+  [
+   "Ce faci ca să obții verde?",
+   "amesteci galben cu albastru",
+   [
+    "amesteci roșu cu galben",
+    "amesteci roșu cu albastru",
+    "folosești doar galben"
+   ],
+   "Galben + albastru = verde.",
+   "🟢"
+  ],
+  [
+   "Ce faci ca să obții portocaliu?",
+   "amesteci roșu cu galben",
+   [
+    "amesteci galben cu albastru",
+    "amesteci roșu cu albastru",
+    "folosești doar albastru"
+   ],
+   "Roșu + galben = portocaliu.",
+   "🟠"
+  ],
+  [
+   "Ce faci ca să obții violet?",
+   "amesteci roșu cu albastru",
+   [
+    "amesteci roșu cu galben",
+    "amesteci galben cu albastru",
+    "folosești doar galben"
+   ],
+   "Roșu + albastru = violet.",
+   "🟣"
+  ],
+  [
+   "Ce culoare are un dovleac copt?",
+   "portocaliu",
+   [
+    "violet",
+    "albastru",
+    "verde"
+   ],
+   "Dovleacul e portocaliu.",
+   "🎃"
+  ],
+  [
+   "Ce culoare are o frunză de primăvară?",
+   "verde",
+   [
+    "portocaliu",
+    "violet",
+    "roșu"
+   ],
+   "Frunza tânără e verde.",
+   "🍃"
+  ],
+  [
+   "Ce culoare are o vânătă?",
+   "violet",
+   [
+    "portocaliu",
+    "galben",
+    "verde"
+   ],
+   "Vânăta e violet închis.",
+   "🍆"
+  ],
+  [
+   "Ce culoare are un morcov?",
+   "portocaliu",
+   [
+    "violet",
+    "verde",
+    "albastru"
+   ],
+   "Morcovul e portocaliu.",
+   "🥕"
+  ],
+  [
+   "Ce culoare are o broască?",
+   "verde",
+   [
+    "violet",
+    "portocaliu",
+    "roșu"
+   ],
+   "Broasca e verde.",
+   "🐸"
+  ],
+  [
+   "Ce culoare are o lalea mov?",
+   "violet",
+   [
+    "verde",
+    "portocaliu",
+    "galben"
+   ],
+   "Movul e violet.",
+   "🌷"
+  ],
+  [
+   "Ce culoare are soarele în desene?",
+   "galben",
+   [
+    "violet",
+    "verde",
+    "albastru"
+   ],
+   "Galbenul e culoare primară.",
+   "☀️"
+  ],
+  [
+   "Albastrul este o culoare binară.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Albastrul e primar.",
+   "🔵"
+  ],
+  [
+   "Portocaliul se obține din roșu și galben.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Roșu + galben = portocaliu.",
+   "🟠"
+  ],
+  [
+   "Violetul se obține din galben și albastru.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Galben + albastru = verde; violetul vine din roșu + albastru.",
+   "🟣"
+  ],
+  [
+   "Ce culoare primară e în verde și în portocaliu?",
+   "galben",
+   [
+    "roșu",
+    "albastru",
+    "violet"
+   ],
+   "Galbenul e în amândouă.",
+   "🟡"
+  ],
+  [
+   "Ce culoare primară e în violet și în portocaliu?",
+   "roșu",
+   [
+    "galben",
+    "albastru",
+    "verde"
+   ],
+   "Roșul e în amândouă.",
+   "🔴"
+  ],
+  [
+   "Ce culoare primară e în verde și în violet?",
+   "albastru",
+   [
+    "roșu",
+    "galben",
+    "portocaliu"
+   ],
+   "Albastrul e în amândouă.",
+   "🔵"
+  ],
+  [
+   "Cu ce amesteci culorile pe paletă?",
+   "cu pensula",
+   [
+    "cu rigla",
+    "cu foarfeca",
+    "cu radiera"
+   ],
+   "Pensula amestecă vopselele.",
+   "🖌️"
+  ],
+  [
+   "Pe ce amestecăm culorile?",
+   "pe paletă",
+   [
+    "pe pervaz",
+    "pe ghiozdan",
+    "pe caiet de matematică"
+   ],
+   "Paleta e pentru amestecuri.",
+   "🎨"
+  ],
+  [
+   "Câte culori binare sunt?",
+   "3",
+   [
+    "2",
+    "6",
+    "10"
+   ],
+   "Verde, portocaliu, violet.",
+   "3️⃣"
+  ],
+  [
+   "Ce culori folosește Penso ca să facă „magie”?",
+   "culorile primare",
+   [
+    "doar negru și alb",
+    "doar culorile binare",
+    "doar griuri"
+   ],
+   "Din primare obținem celelalte culori.",
+   "🪄"
+  ],
+  [
+   "Care culoare NU e primară?",
+   "verde",
+   [
+    "roșu",
+    "galben",
+    "albastru"
+   ],
+   "Verdele e binar.",
+   "🟢"
+  ],
+  [
+   "Care culoare NU e binară?",
+   "galben",
+   [
+    "verde",
+    "violet",
+    "portocaliu"
+   ],
+   "Galbenul e primar.",
+   "🟡"
+  ],
+  [
+   "Din culorile primare putem obține multe alte culori.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Ele sunt „părinții” celorlalte culori.",
+   "🌈"
+  ]
+ ],
+ "normal": [
+  [
+   "Ai doar roșu și galben. Ce culoare binară poți obține?",
+   "portocaliu",
+   [
+    "verde",
+    "violet",
+    "albastru-verzui"
+   ],
+   "Roșu + galben = portocaliu.",
+   "🟠"
+  ],
+  [
+   "Ai doar galben și albastru. Ce culoare binară poți obține?",
+   "verde",
+   [
+    "portocaliu",
+    "violet",
+    "roșu-portocaliu"
+   ],
+   "Galben + albastru = verde.",
+   "🟢"
+  ],
+  [
+   "Ai doar roșu și albastru. Ce culoare binară poți obține?",
+   "violet",
+   [
+    "verde",
+    "portocaliu",
+    "galben-verzui"
+   ],
+   "Roșu + albastru = violet.",
+   "🟣"
+  ],
+  [
+   "Vrei să pictezi o portocală, dar nu ai portocaliu. Ce amesteci?",
+   "roșu și galben",
+   [
+    "albastru și galben",
+    "roșu și albastru",
+    "alb și negru"
+   ],
+   "Roșu + galben = portocaliu.",
+   "🍊"
+  ],
+  [
+   "Vrei să pictezi iarba, dar nu ai verde. Ce amesteci?",
+   "galben și albastru",
+   [
+    "roșu și galben",
+    "roșu și albastru",
+    "alb și roșu"
+   ],
+   "Galben + albastru = verde.",
+   "🌿"
+  ],
+  [
+   "Vrei să pictezi struguri, dar nu ai violet. Ce amesteci?",
+   "roșu și albastru",
+   [
+    "galben și albastru",
+    "roșu și galben",
+    "galben și alb"
+   ],
+   "Roșu + albastru = violet.",
+   "🍇"
+  ],
+  [
+   "Ce culoare primară lipsește din verde?",
+   "roșu",
+   [
+    "galben",
+    "albastru",
+    "verde"
+   ],
+   "Verdele are galben și albastru, nu roșu.",
+   "🟢"
+  ],
+  [
+   "Ce culoare primară lipsește din portocaliu?",
+   "albastru",
+   [
+    "roșu",
+    "galben",
+    "portocaliu"
+   ],
+   "Portocaliul are roșu și galben.",
+   "🟠"
+  ],
+  [
+   "Ce culoare primară lipsește din violet?",
+   "galben",
+   [
+    "roșu",
+    "albastru",
+    "violet"
+   ],
+   "Violetul are roșu și albastru.",
+   "🟣"
+  ],
+  [
+   "Amesteci mult galben cu puțin albastru. Ce obții?",
+   "verde-gălbui",
+   [
+    "verde închis-albăstrui",
+    "violet",
+    "portocaliu"
+   ],
+   "Când pui mai mult galben, verdele e gălbui.",
+   "🟢"
+  ],
+  [
+   "Amesteci mult albastru cu puțin galben. Ce obții?",
+   "verde-albăstrui",
+   [
+    "verde-gălbui",
+    "portocaliu",
+    "roșu"
+   ],
+   "Mai mult albastru face verdele albăstrui.",
+   "🟢"
+  ],
+  [
+   "Amesteci mult roșu cu puțin galben. Ce obții?",
+   "portocaliu-roșiatic",
+   [
+    "portocaliu-gălbui",
+    "verde",
+    "violet"
+   ],
+   "Roșul în plus îl face roșiatic.",
+   "🟠"
+  ],
+  [
+   "Amesteci mult galben cu puțin roșu. Ce obții?",
+   "portocaliu-gălbui",
+   [
+    "portocaliu-roșiatic",
+    "violet",
+    "verde"
+   ],
+   "Galbenul în plus îl face gălbui.",
+   "🟠"
+  ],
+  [
+   "Amesteci mult roșu cu puțin albastru. Ce obții?",
+   "violet-roșiatic",
+   [
+    "violet-albăstrui",
+    "verde",
+    "portocaliu"
+   ],
+   "Roșul în plus face un violet roșiatic.",
+   "🟣"
+  ],
+  [
+   "Amesteci mult albastru cu puțin roșu. Ce obții?",
+   "violet-albăstrui",
+   [
+    "violet-roșiatic",
+    "portocaliu",
+    "galben"
+   ],
+   "Albastrul în plus face un violet albăstrui.",
+   "🟣"
+  ],
+  [
+   "Care pereche dă verde?",
+   "galben + albastru",
+   [
+    "roșu + galben",
+    "roșu + albastru",
+    "alb + negru"
+   ],
+   "Galben + albastru = verde.",
+   "🟢"
+  ],
+  [
+   "Care pereche dă portocaliu?",
+   "roșu + galben",
+   [
+    "galben + albastru",
+    "roșu + albastru",
+    "albastru + alb"
+   ],
+   "Roșu + galben = portocaliu.",
+   "🟠"
+  ],
+  [
+   "Care pereche dă violet?",
+   "roșu + albastru",
+   [
+    "galben + albastru",
+    "roșu + galben",
+    "galben + alb"
+   ],
+   "Roșu + albastru = violet.",
+   "🟣"
+  ],
+  [
+   "Care e intrusul: roșu, galben, albastru, …?",
+   "verde",
+   [
+    "roșu aprins",
+    "galben-lămâie",
+    "albastru-cer"
+   ],
+   "Verdele e binar; celelalte sunt nuanțe ale primarelor.",
+   "🟢"
+  ],
+  [
+   "Care e intrusul: verde, portocaliu, violet, …?",
+   "galben",
+   [
+    "verde-gălbui",
+    "portocaliu-roșiatic",
+    "violet-albăstrui"
+   ],
+   "Galbenul e primar.",
+   "🟡"
+  ],
+  [
+   "Ce culoare apare în ambele amestecuri: roșu + galben și roșu + albastru?",
+   "roșu",
+   [
+    "galben",
+    "albastru",
+    "verde"
+   ],
+   "Roșul e comun.",
+   "🔴"
+  ],
+  [
+   "Ce culoare apare în ambele amestecuri: galben + roșu și galben + albastru?",
+   "galben",
+   [
+    "roșu",
+    "albastru",
+    "violet"
+   ],
+   "Galbenul e comun.",
+   "🟡"
+  ],
+  [
+   "Ce culoare apare în ambele amestecuri: albastru + galben și albastru + roșu?",
+   "albastru",
+   [
+    "galben",
+    "roșu",
+    "portocaliu"
+   ],
+   "Albastrul e comun.",
+   "🔵"
+  ],
+  [
+   "Pe roata culorilor, între roșu și galben stă…",
+   "portocaliu",
+   [
+    "verde",
+    "violet",
+    "albastru"
+   ],
+   "Fiecare binară stă între primarele ei.",
+   "🎡"
+  ],
+  [
+   "Pe roata culorilor, între galben și albastru stă…",
+   "verde",
+   [
+    "violet",
+    "portocaliu",
+    "roșu-aprins"
+   ],
+   "Verdele e între galben și albastru.",
+   "🎡"
+  ],
+  [
+   "Pe roata culorilor, între roșu și albastru stă…",
+   "violet",
+   [
+    "verde",
+    "portocaliu",
+    "galben-pai"
+   ],
+   "Violetul e între roșu și albastru.",
+   "🎡"
+  ],
+  [
+   "Ana pictează un dovleac. Are galben și albastru. Ce culoare primară îi mai trebuie?",
+   "roșu",
+   [
+    "verde",
+    "violet",
+    "alb"
+   ],
+   "Portocaliul cere roșu și galben.",
+   "🎃"
+  ],
+  [
+   "Dan pictează o broască. Are roșu și galben. Ce primară îi mai trebuie?",
+   "albastru",
+   [
+    "portocaliu",
+    "verde",
+    "negru"
+   ],
+   "Verdele cere galben și albastru.",
+   "🐸"
+  ],
+  [
+   "Ioana pictează o vânătă. Are galben și roșu. Ce primară îi mai trebuie?",
+   "albastru",
+   [
+    "verde",
+    "galben",
+    "alb"
+   ],
+   "Violetul cere roșu și albastru.",
+   "🍆"
+  ],
+  [
+   "Ce obiect are o culoare binară?",
+   "un ardei verde",
+   [
+    "o roșie coaptă",
+    "o lămâie",
+    "cerul senin"
+   ],
+   "Verdele e binar.",
+   "🫑"
+  ],
+  [
+   "Ce obiect are o culoare primară?",
+   "o lămâie galbenă",
+   [
+    "un morcov",
+    "o frunză verde",
+    "o prună violet"
+   ],
+   "Galbenul e primar.",
+   "🍋"
+  ],
+  [
+   "Cele trei culori primare amestecate împreună dau o culoare…",
+   "închisă, maronie",
+   [
+    "albă, strălucitoare",
+    "galben-deschis",
+    "roz pal"
+   ],
+   "Toate trei împreună dau o culoare închisă.",
+   "🟤"
+  ],
+  [
+   "De ce culorile primare se numesc „primare”?",
+   "sunt primele, nu se obțin din altele",
+   [
+    "sunt cele mai frumoase",
+    "le folosim doar prima dată",
+    "sunt cele mai ieftine"
+   ],
+   "Din ele pornesc toate amestecurile.",
+   "🥇"
+  ],
+  [
+   "Câte amestecuri de câte două primare putem face?",
+   "3",
+   [
+    "2",
+    "6",
+    "9"
+   ],
+   "Roșu+galben, galben+albastru, roșu+albastru.",
+   "3️⃣"
+  ],
+  [
+   "Ce faci dacă verdele tău e prea gălbui?",
+   "adaugi puțin albastru",
+   [
+    "adaugi mai mult galben",
+    "adaugi roșu",
+    "adaugi portocaliu"
+   ],
+   "Albastrul îl face mai verde.",
+   "🟢"
+  ],
+  [
+   "Ce faci dacă portocaliul tău e prea roșu?",
+   "adaugi puțin galben",
+   [
+    "adaugi mai mult roșu",
+    "adaugi albastru",
+    "adaugi violet"
+   ],
+   "Galbenul îl face mai portocaliu.",
+   "🟠"
+  ],
+  [
+   "Ce faci dacă violetul tău e prea albastru?",
+   "adaugi puțin roșu",
+   [
+    "adaugi mai mult albastru",
+    "adaugi galben",
+    "adaugi verde"
+   ],
+   "Roșul echilibrează violetul.",
+   "🟣"
+  ],
+  [
+   "Un curcubeu are și culori primare, și binare.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Are roșu, portocaliu, galben, verde, albastru, violet.",
+   "🌈"
+  ],
+  [
+   "Dacă amesteci verde cu portocaliu, obții o culoare primară.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Primarele nu se obțin din amestecuri.",
+   "🎨"
+  ],
+  [
+   "Un pictor cu doar trei tuburi poate picta și verde, și violet.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Cu roșu, galben și albastru face binarele.",
+   "🎨"
+  ],
+  [
+   "Ce culori folosești pentru un steag cu roșu, galben, albastru?",
+   "trei primare",
+   [
+    "trei binare",
+    "două binare",
+    "doar neutre"
+   ],
+   "Roșu, galben, albastru sunt primare.",
+   "🇷🇴"
+  ],
+  [
+   "Ce culori sunt într-un buchet cu frunze verzi, flori mov și portocalii?",
+   "binare",
+   [
+    "primare",
+    "neutre",
+    "doar griuri"
+   ],
+   "Verde, violet, portocaliu sunt binare.",
+   "💐"
+  ],
+  [
+   "Pentru un pepene verde cu miez roșu, ce culori folosești?",
+   "o binară și o primară",
+   [
+    "două primare",
+    "două binare",
+    "doar neutre"
+   ],
+   "Verdele e binar, roșul e primar.",
+   "🍉"
+  ],
+  [
+   "Ce culoare primară e „vecină” cu verdele pe roată, pe o parte?",
+   "galben",
+   [
+    "roșu",
+    "violet",
+    "portocaliu"
+   ],
+   "Verdele e între galben și albastru.",
+   "🎡"
+  ],
+  [
+   "Ce culoare primară e „vecină” cu violetul pe roată?",
+   "albastru",
+   [
+    "galben",
+    "verde",
+    "portocaliu"
+   ],
+   "Violetul e între roșu și albastru.",
+   "🎡"
+  ],
+  [
+   "Ce culoare primară e „vecină” cu portocaliul pe roată?",
+   "roșu",
+   [
+    "albastru",
+    "verde",
+    "violet"
+   ],
+   "Portocaliul e între roșu și galben.",
+   "🎡"
+  ],
+  [
+   "Ce culoare pare „opusă” roșului pe roată?",
+   "verde",
+   [
+    "portocaliu",
+    "violet",
+    "galben-pai"
+   ],
+   "Verdele nu conține deloc roșu.",
+   "🎡"
+  ],
+  [
+   "Ce culoare pare „opusă” galbenului pe roată?",
+   "violet",
+   [
+    "portocaliu",
+    "verde",
+    "galben-închis"
+   ],
+   "Violetul nu conține galben.",
+   "🎡"
+  ],
+  [
+   "Ce culoare pare „opusă” albastrului pe roată?",
+   "portocaliu",
+   [
+    "verde",
+    "violet",
+    "albastru-închis"
+   ],
+   "Portocaliul nu conține albastru.",
+   "🎡"
+  ],
+  [
+   "Un pictor amestecă galben cu albastru în părți egale. Ce obține?",
+   "verde",
+   [
+    "verde-gălbui",
+    "verde-albăstrui",
+    "portocaliu"
+   ],
+   "În părți egale iese un verde potrivit.",
+   "⚖️"
+  ],
+  [
+   "Ce pui pe paletă înainte de a picta un peisaj cu dealuri verzi?",
+   "galben și albastru",
+   [
+    "roșu și galben",
+    "alb și negru",
+    "roșu și albastru"
+   ],
+   "Din ele faci verdele.",
+   "🏞️"
+  ],
+  [
+   "Care obiect are o culoare binară, nu primară?",
+   "un dovleac",
+   [
+    "o lămâie",
+    "un măr roșu",
+    "o floare de nu-mă-uita albastră"
+   ],
+   "Dovleacul e portocaliu, culoare binară.",
+   "🎃"
+  ],
+  [
+   "Care obiect are o culoare primară, nu binară?",
+   "o căpșună",
+   [
+    "o vânătă",
+    "un castravete",
+    "un morcov"
+   ],
+   "Roșul e primar.",
+   "🍓"
+  ],
+  [
+   "Câte culori primare are fiecare culoare binară?",
+   "2",
+   [
+    "1",
+    "3",
+    "4"
+   ],
+   "Fiecare binară vine din două primare.",
+   "2️⃣"
+  ],
+  [
+   "Pentru un apus cu portocaliu și violet, de câte primare ai nevoie?",
+   "3",
+   [
+    "1",
+    "2",
+    "4"
+   ],
+   "Portocaliu: roșu + galben; violet: roșu + albastru.",
+   "🌅"
+  ]
+ ],
+ "greu": [
+  [
+   "Ai doar galben și albastru. Ce culoare NU poți obține?",
+   "portocaliu",
+   [
+    "verde",
+    "verde-gălbui",
+    "verde-albăstrui"
+   ],
+   "Portocaliul cere roșu.",
+   "🟠"
+  ],
+  [
+   "Ai doar roșu și galben. Ce culoare NU poți obține?",
+   "violet",
+   [
+    "portocaliu",
+    "portocaliu-gălbui",
+    "portocaliu-roșiatic"
+   ],
+   "Violetul cere albastru.",
+   "🟣"
+  ],
+  [
+   "Ai doar roșu și albastru. Ce culoare NU poți obține?",
+   "verde",
+   [
+    "violet",
+    "violet-roșiatic",
+    "violet-albăstrui"
+   ],
+   "Verdele cere galben.",
+   "🟢"
+  ],
+  [
+   "Ai pictat verde, dar îți trebuie portocaliu. Ce primară nouă îți trebuie?",
+   "roșu",
+   [
+    "galben",
+    "albastru",
+    "verde-deschis"
+   ],
+   "Portocaliu = roșu + galben.",
+   "🔴"
+  ],
+  [
+   "Un pictor are doar culori binare. Poate obține roșu curat?",
+   "nu",
+   [
+    "da"
+   ],
+   "Primarele nu se obțin din amestecuri.",
+   "🔴"
+  ],
+  [
+   "Ce două culori binare au amândouă galben în ele?",
+   "verde și portocaliu",
+   [
+    "verde și violet",
+    "violet și portocaliu",
+    "roșu și albastru"
+   ],
+   "Verde = galben + albastru; portocaliu = roșu + galben.",
+   "🟡"
+  ],
+  [
+   "Ce două culori binare au amândouă roșu în ele?",
+   "portocaliu și violet",
+   [
+    "verde și violet",
+    "verde și portocaliu",
+    "galben și albastru"
+   ],
+   "Portocaliu și violet conțin roșu.",
+   "🔴"
+  ],
+  [
+   "Ce două culori binare au amândouă albastru în ele?",
+   "verde și violet",
+   [
+    "portocaliu și verde",
+    "portocaliu și violet",
+    "roșu și galben"
+   ],
+   "Verde și violet conțin albastru.",
+   "🔵"
+  ],
+  [
+   "Ce binară NU conține galben?",
+   "violet",
+   [
+    "verde",
+    "portocaliu",
+    "verde-gălbui"
+   ],
+   "Violet = roșu + albastru.",
+   "🟣"
+  ],
+  [
+   "Ce binară NU conține roșu?",
+   "verde",
+   [
+    "portocaliu",
+    "violet",
+    "portocaliu-roșiatic"
+   ],
+   "Verde = galben + albastru.",
+   "🟢"
+  ],
+  [
+   "Ce binară NU conține albastru?",
+   "portocaliu",
+   [
+    "verde",
+    "violet",
+    "violet-albăstrui"
+   ],
+   "Portocaliu = roșu + galben.",
+   "🟠"
+  ],
+  [
+   "Verdele de iarbă e prea albăstrui. Ce adaugi?",
+   "puțin galben",
+   [
+    "mai mult albastru",
+    "puțin roșu",
+    "puțin violet"
+   ],
+   "Galbenul îl încălzește spre gălbui.",
+   "🌿"
+  ],
+  [
+   "Portocaliul e prea gălbui. Ce adaugi?",
+   "puțin roșu",
+   [
+    "mai mult galben",
+    "puțin albastru",
+    "puțin verde"
+   ],
+   "Roșul îl face mai portocaliu.",
+   "🍊"
+  ],
+  [
+   "Violetul e prea roșiatic. Ce adaugi?",
+   "puțin albastru",
+   [
+    "mai mult roșu",
+    "puțin galben",
+    "puțin portocaliu"
+   ],
+   "Albastrul echilibrează.",
+   "🍇"
+  ],
+  [
+   "Vrei un verde ca lămâia necoaptă, foarte deschis și gălbui. Ce pui mai mult?",
+   "galben",
+   [
+    "albastru",
+    "roșu",
+    "violet"
+   ],
+   "Mai mult galben, puțin albastru.",
+   "🍋"
+  ],
+  [
+   "Vrei un violet ca prunele, mai albăstrui. Ce pui mai mult?",
+   "albastru",
+   [
+    "roșu",
+    "galben",
+    "portocaliu"
+   ],
+   "Mai mult albastru dă violet albăstrui.",
+   "🫐"
+  ],
+  [
+   "Vrei un portocaliu aprins, aproape roșu, ca focul. Ce pui mai mult?",
+   "roșu",
+   [
+    "galben",
+    "albastru",
+    "verde"
+   ],
+   "Mai mult roșu dă portocaliu roșiatic.",
+   "🔥"
+  ],
+  [
+   "Câte culori primare folosești ca să pictezi un curcubeu întreg?",
+   "3",
+   [
+    "6",
+    "2",
+    "1"
+   ],
+   "Din trei primare faci toate binarele curcubeului.",
+   "🌈"
+  ],
+  [
+   "Pe roata culorilor, ce culoare stă între verde și portocaliu?",
+   "galben",
+   [
+    "roșu",
+    "albastru",
+    "violet"
+   ],
+   "Galbenul e între binarele lui.",
+   "🎡"
+  ],
+  [
+   "Pe roata culorilor, ce culoare stă între portocaliu și violet?",
+   "roșu",
+   [
+    "galben",
+    "albastru",
+    "verde"
+   ],
+   "Roșul e între portocaliu și violet.",
+   "🎡"
+  ],
+  [
+   "Pe roata culorilor, ce culoare stă între violet și verde?",
+   "albastru",
+   [
+    "roșu",
+    "galben",
+    "portocaliu"
+   ],
+   "Albastrul e între violet și verde.",
+   "🎡"
+  ],
+  [
+   "Ce culoare e pe roată exact în fața verdelui?",
+   "roșu",
+   [
+    "galben",
+    "albastru",
+    "violet"
+   ],
+   "Roșul nu se găsește în verde, deci e opus.",
+   "🎡"
+  ],
+  [
+   "Ce culoare e pe roată exact în fața violetului?",
+   "galben",
+   [
+    "roșu",
+    "albastru",
+    "verde"
+   ],
+   "Galbenul nu e în violet.",
+   "🎡"
+  ],
+  [
+   "Ce culoare e pe roată exact în fața portocaliului?",
+   "albastru",
+   [
+    "roșu",
+    "galben",
+    "verde"
+   ],
+   "Albastrul nu e în portocaliu.",
+   "🎡"
+  ],
+  [
+   "Un elev spune: „Verde + roșu = galben.” Are dreptate?",
+   "nu, galbenul e primar",
+   [
+    "da, mereu",
+    "da, dacă pui mult verde",
+    "da, dar doar pe hârtie"
+   ],
+   "Primarele nu se obțin din amestec.",
+   "❌"
+  ],
+  [
+   "Un elev spune: „Galben + albastru = verde.” Are dreptate?",
+   "da",
+   [
+    "nu"
+   ],
+   "Exact așa se obține verdele.",
+   "✅"
+  ],
+  [
+   "Un elev spune: „Roșu + galben = violet.” Are dreptate?",
+   "nu",
+   [
+    "da"
+   ],
+   "Roșu + galben = portocaliu.",
+   "❌"
+  ],
+  [
+   "Care tablou e pictat doar cu culori binare?",
+   "frunze verzi, flori mov, fructe portocalii",
+   [
+    "mere roșii, cer albastru, soare galben",
+    "nori albi și umbre gri",
+    "mere roșii și frunze verzi"
+   ],
+   "Verde, violet, portocaliu sunt binare.",
+   "🖼️"
+  ],
+  [
+   "Care tablou e pictat doar cu culori primare?",
+   "soare galben, cer albastru, mac roșu",
+   [
+    "iarbă verde, struguri mov",
+    "dovleac portocaliu, frunze verzi",
+    "nori gri pe cer alb"
+   ],
+   "Galben, albastru, roșu sunt primare.",
+   "🖼️"
+  ],
+  [
+   "Pictezi un steag: roșu, galben, albastru. Câte culori binare folosești?",
+   "0",
+   [
+    "1",
+    "2",
+    "3"
+   ],
+   "Toate trei sunt primare.",
+   "🇷🇴"
+  ],
+  [
+   "Pictezi o portocală pe o față de masă verde. Câte primare îți trebuie în total?",
+   "3",
+   [
+    "2",
+    "1",
+    "4"
+   ],
+   "Portocaliu (roșu+galben) și verde (galben+albastru).",
+   "🍊"
+  ],
+  [
+   "Pictezi o vânătă pe o farfurie galbenă. Ce primare folosești?",
+   "roșu, albastru și galben",
+   [
+    "doar galben",
+    "doar roșu și galben",
+    "doar albastru"
+   ],
+   "Violet = roșu + albastru; plus galbenul farfuriei.",
+   "🍆"
+  ],
+  [
+   "Ce culoare iese dacă amesteci portocaliu cu puțin albastru?",
+   "un maro, mai închis",
+   [
+    "un galben curat",
+    "un roșu curat",
+    "un alb"
+   ],
+   "Amestecul celor trei primare închide culoarea.",
+   "🟤"
+  ],
+  [
+   "De ce Penso spune că din trei primare faci toate celelalte culori?",
+   "binarele și nuanțele vin din ele",
+   [
+    "primarele se vând mai ieftin",
+    "celelalte culori nu există",
+    "pentru că sunt trei"
+   ],
+   "Toate amestecurile pornesc de la primare.",
+   "🪄"
+  ],
+  [
+   "Ce amestec dă un verde mai cald, de primăvară?",
+   "mai mult galben decât albastru",
+   [
+    "mai mult albastru decât galben",
+    "doar albastru",
+    "roșu și albastru"
+   ],
+   "Galbenul încălzește verdele.",
+   "🌱"
+  ],
+  [
+   "Ce amestec dă un verde mai rece, de brad?",
+   "mai mult albastru decât galben",
+   [
+    "mai mult galben decât albastru",
+    "doar galben",
+    "roșu și galben"
+   ],
+   "Albastrul răcește verdele.",
+   "🌲"
+  ],
+  [
+   "Ai roșu, galben, albastru. De câte amestecuri ai nevoie pentru toate binarele?",
+   "3",
+   [
+    "1",
+    "2",
+    "6"
+   ],
+   "Câte unul pentru fiecare binară.",
+   "3️⃣"
+  ],
+  [
+   "Care e o greșeală la amestec?",
+   "pui albastru în portocaliu",
+   [
+    "pui galben în verde",
+    "pui roșu în violet",
+    "pui roșu în portocaliu"
+   ],
+   "Albastrul strică portocaliul (îl înnegrește).",
+   "⚠️"
+  ],
+  [
+   "Ce culoare are un amestec de violet și galben?",
+   "o culoare închisă, maronie",
+   [
+    "un verde strălucitor",
+    "un portocaliu curat",
+    "un albastru deschis"
+   ],
+   "Violetul și galbenul sunt opuse pe roată.",
+   "🟤"
+  ],
+  [
+   "Ce faci ca să nu murdărești galbenul pe paletă?",
+   "speli pensula înainte",
+   [
+    "pui albastru peste el",
+    "nu speli niciodată pensula",
+    "pictezi cu degetul murdar"
+   ],
+   "Pensula curată păstrează culorile curate.",
+   "🖌️"
+  ],
+  [
+   "Ce primară ai „ascunsă” în frunza verde și în soarele portocaliu de seară?",
+   "galben",
+   [
+    "roșu",
+    "albastru",
+    "violet"
+   ],
+   "Amândouă conțin galben.",
+   "🟡"
+  ],
+  [
+   "Ce primară ai „ascunsă” în prună și în cerul de noapte violet?",
+   "albastru",
+   [
+    "galben",
+    "verde",
+    "portocaliu"
+   ],
+   "Violetul conține albastru.",
+   "🔵"
+  ],
+  [
+   "Ce două culori primare dau culoarea unei mandarine?",
+   "roșu și galben",
+   [
+    "galben și albastru",
+    "roșu și albastru",
+    "verde și galben"
+   ],
+   "Mandarina e portocalie.",
+   "🍊"
+  ],
+  [
+   "Ce două culori primare dau culoarea unui castravete?",
+   "galben și albastru",
+   [
+    "roșu și galben",
+    "roșu și albastru",
+    "galben și portocaliu"
+   ],
+   "Castravetele e verde.",
+   "🥒"
+  ],
+  [
+   "Ce două culori primare dau culoarea unei flori de liliac?",
+   "roșu și albastru",
+   [
+    "galben și albastru",
+    "roșu și galben",
+    "albastru și verde"
+   ],
+   "Liliacul e violet.",
+   "🌸"
+  ],
+  [
+   "„Binar” vine de la „doi”. Ce înseamnă pentru culori?",
+   "două primare în amestec",
+   [
+    "două pensule",
+    "doi pictori",
+    "două foi"
+   ],
+   "Fiecare binară are două primare.",
+   "2️⃣"
+  ],
+  [
+   "Ce culori folosești ca să pictezi iarba, cerul și soarele?",
+   "o binară și două primare",
+   [
+    "trei binare",
+    "trei primare",
+    "doar neutre"
+   ],
+   "Verde (binar), albastru și galben (primare).",
+   "🏞️"
+  ],
+  [
+   "Câte culori binare apar într-un tablou cu iarbă, flori mov și morcovi?",
+   "3",
+   [
+    "1",
+    "2",
+    "0"
+   ],
+   "Verde, violet, portocaliu.",
+   "🥕"
+  ],
+  [
+   "O culoare binară poate fi amestecată din alte două binare.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Binarele se obțin din două primare.",
+   "🎨"
+  ],
+  [
+   "Cu galben, albastru și roșu poți picta tot curcubeul.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Amestecând primarele obții binarele.",
+   "🌈"
+  ],
+  [
+   "Roșul se poate obține din portocaliu și violet.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Roșul e primar.",
+   "🔴"
+  ],
+  [
+   "Ce culoare iese din galben și puțin roșu, cum e mierea?",
+   "portocaliu-gălbui",
+   [
+    "verde-gălbui",
+    "violet-roșiatic",
+    "albastru-verzui"
+   ],
+   "Mai mult galben, puțin roșu.",
+   "🍯"
+  ],
+  [
+   "Ce culoare iese din albastru și puțin galben, cum e marea adâncă?",
+   "verde-albăstrui",
+   [
+    "verde-gălbui",
+    "portocaliu-roșiatic",
+    "violet-roșiatic"
+   ],
+   "Mai mult albastru, puțin galben.",
+   "🌊"
+  ],
+  [
+   "Ce culoare iese din roșu și puțin albastru, cum e sfecla?",
+   "violet-roșiatic",
+   [
+    "violet-albăstrui",
+    "verde-gălbui",
+    "portocaliu-gălbui"
+   ],
+   "Mai mult roșu, puțin albastru.",
+   "🟣"
+  ],
+  [
+   "Ce culoare iese din albastru și puțin roșu, cum sunt afinele?",
+   "violet-albăstrui",
+   [
+    "violet-roșiatic",
+    "portocaliu-gălbui",
+    "verde-gălbui"
+   ],
+   "Mai mult albastru, puțin roșu.",
+   "🫐"
+  ]
+ ]
+}

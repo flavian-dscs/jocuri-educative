@@ -1,0 +1,1854 @@
+{
+ "id": "3-matematica-probleme-mai-multe-operatii",
+ "titlu": "Probleme cu două sau mai multe operații",
+ "clasa": 3,
+ "materie": "matematica",
+ "usor": [
+  [
+   "Sofia are 16 lei. Primește 7 lei de la bunici și cheltuie 15 lei. Câți lei are acum?",
+   "8",
+   [
+    "38",
+    "23",
+    "18"
+   ],
+   "16 + 7 = 23; 23 − 15 = 8.",
+   "💰"
+  ],
+  [
+   "Care este primul pas când rezolvăm o problemă?",
+   "citim cu atenție problema",
+   [
+    "scriem răspunsul",
+    "facem proba",
+    "ghicim rezultatul"
+   ],
+   "Întâi înțelegem ce știm și ce aflăm.",
+   "👀"
+  ],
+  [
+   "🚌 În autobuz sunt 53 de oameni. La o stație coboară 25 și urcă 10. Câți oameni sunt acum?",
+   "38",
+   [
+    "88",
+    "18",
+    "28"
+   ],
+   "53 − 25 = 28; 28 + 10 = 38.",
+   "🚌"
+  ],
+  [
+   "Ion are 27 de lei. Primește 17 lei de la bunici și cheltuie 36 de lei. Câți lei are acum?",
+   "8",
+   [
+    "80",
+    "44",
+    "18"
+   ],
+   "27 + 17 = 44; 44 − 36 = 8.",
+   "💰"
+  ],
+  [
+   "🍫 5 ciocolate a câte 6 lei și un suc de 9 lei. Cât costă tot?",
+   "39",
+   [
+    "20",
+    "75",
+    "30"
+   ],
+   "5 × 6 = 30; 30 + 9 = 39.",
+   "🍫"
+  ],
+  [
+   "📦 7 cutii au câte 3 creioane. Se mai aduc 17 creioane. Câte creioane sunt în total?",
+   "38",
+   [
+    "27",
+    "140",
+    "21"
+   ],
+   "7 × 3 = 21; 21 + 17 = 38.",
+   "📦"
+  ],
+  [
+   "Vlad are 27 de lei. Primește 30 de lei de la bunici și cheltuie 17 lei. Câți lei are acum?",
+   "40",
+   [
+    "74",
+    "57",
+    "50"
+   ],
+   "27 + 30 = 57; 57 − 17 = 40.",
+   "💰"
+  ],
+  [
+   "🚌 În autobuz sunt 59 de oameni. La o stație coboară 47 și urcă 7. Câți oameni sunt acum?",
+   "19",
+   [
+    "113",
+    "5",
+    "12"
+   ],
+   "59 − 47 = 12; 12 + 7 = 19.",
+   "🚌"
+  ],
+  [
+   "📦 4 cutii au câte 3 creioane. Se mai aduc 14 creioane. Câte creioane sunt în total?",
+   "26",
+   [
+    "21",
+    "68",
+    "12"
+   ],
+   "4 × 3 = 12; 12 + 14 = 26.",
+   "📦"
+  ],
+  [
+   "🍫 2 ciocolate a câte 9 lei și un suc de 7 lei. Cât costă tot?",
+   "25",
+   [
+    "18",
+    "32",
+    "16"
+   ],
+   "2 × 9 = 18; 18 + 7 = 25.",
+   "🍫"
+  ],
+  [
+   "Luca are 58 de lei. Primește 14 lei de la bunici și cheltuie 36 de lei. Câți lei are acum?",
+   "36",
+   [
+    "108",
+    "8",
+    "46"
+   ],
+   "58 + 14 = 72; 72 − 36 = 36.",
+   "💰"
+  ],
+  [
+   "🍫 3 ciocolate a câte 7 lei și un suc de 5 lei. Cât costă tot?",
+   "26",
+   [
+    "15",
+    "36",
+    "21"
+   ],
+   "3 × 7 = 21; 21 + 5 = 26.",
+   "🍫"
+  ],
+  [
+   "📦 4 cutii au câte 7 creioane. Se mai aduc 5 creioane. Câte creioane sunt în total?",
+   "33",
+   [
+    "16",
+    "48",
+    "28"
+   ],
+   "4 × 7 = 28; 28 + 5 = 33.",
+   "📦"
+  ],
+  [
+   "Adevărat sau fals? După ce rezolvăm, e bine să verificăm rezultatul.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Verificarea ne arată dacă am greșit.",
+   "✔️"
+  ],
+  [
+   "Mihai are 51 de lei. Primește 9 lei de la bunici și cheltuie 49 de lei. Câți lei are acum?",
+   "11",
+   [
+    "109",
+    "60",
+    "21"
+   ],
+   "51 + 9 = 60; 60 − 49 = 11.",
+   "💰"
+  ],
+  [
+   "🍫 6 ciocolate a câte 9 lei și un suc de 8 lei. Cât costă tot?",
+   "62",
+   [
+    "23",
+    "102",
+    "54"
+   ],
+   "6 × 9 = 54; 54 + 8 = 62.",
+   "🍫"
+  ],
+  [
+   "📦 2 cutii au câte 9 creioane. Se mai aduc 15 creioane. Câte creioane sunt în total?",
+   "33",
+   [
+    "26",
+    "48",
+    "18"
+   ],
+   "2 × 9 = 18; 18 + 15 = 33.",
+   "📦"
+  ],
+  [
+   "🚌 În autobuz sunt 40 de oameni. Coboară 12 și urcă 9. Câți sunt acum?",
+   "37",
+   [
+    "43",
+    "61",
+    "28"
+   ],
+   "40 − 12 = 28; 28 + 9 = 37.",
+   "🚌"
+  ],
+  [
+   "🍫 4 ciocolate a câte 5 lei și un suc de 9 lei. Cât costă tot?",
+   "29",
+   [
+    "18",
+    "56",
+    "20"
+   ],
+   "4 × 5 = 20; 20 + 9 = 29.",
+   "🍫"
+  ],
+  [
+   "🚌 În autobuz sunt 24 de oameni. La o stație coboară 9 și urcă 13. Câți oameni sunt acum?",
+   "28",
+   [
+    "46",
+    "2",
+    "15"
+   ],
+   "24 − 9 = 15; 15 + 13 = 28.",
+   "🚌"
+  ],
+  [
+   "📦 8 cutii au câte 3 creioane. Se mai aduc 20 creioane. Câte creioane sunt în total?",
+   "44",
+   [
+    "31",
+    "184",
+    "24"
+   ],
+   "8 × 3 = 24; 24 + 20 = 44.",
+   "📦"
+  ],
+  [
+   "🍫 5 ciocolate a câte 7 lei și un suc de 4 lei. Cât costă tot?",
+   "39",
+   [
+    "16",
+    "55",
+    "35"
+   ],
+   "5 × 7 = 35; 35 + 4 = 39.",
+   "🍫"
+  ],
+  [
+   "🍫 3 ciocolate a câte 7 lei și un suc de 6 lei. Cât costă tot?",
+   "27",
+   [
+    "16",
+    "39",
+    "21"
+   ],
+   "3 × 7 = 21; 21 + 6 = 27.",
+   "🍫"
+  ],
+  [
+   "🚌 În autobuz sunt 56 de oameni. La o stație coboară 22 și urcă 9. Câți oameni sunt acum?",
+   "43",
+   [
+    "87",
+    "25",
+    "34"
+   ],
+   "56 − 22 = 34; 34 + 9 = 43.",
+   "🚌"
+  ],
+  [
+   "🚌 În autobuz sunt 41 de oameni. La o stație coboară 12 și urcă 16. Câți oameni sunt acum?",
+   "45",
+   [
+    "69",
+    "13",
+    "29"
+   ],
+   "41 − 12 = 29; 29 + 16 = 45.",
+   "🚌"
+  ],
+  [
+   "Datele unei probleme sunt…",
+   "numerele cunoscute",
+   [
+    "răspunsul",
+    "întrebarea",
+    "proba"
+   ],
+   "Datele sunt ce știm din enunț.",
+   "🔢"
+  ],
+  [
+   "📦 5 cutii au câte 7 creioane. Se mai aduc 12 creioane. Câte creioane sunt în total?",
+   "47",
+   [
+    "24",
+    "95",
+    "35"
+   ],
+   "5 × 7 = 35; 35 + 12 = 47.",
+   "📦"
+  ],
+  [
+   "🚌 În autobuz sunt 24 de oameni. La o stație coboară 14 și urcă 7. Câți oameni sunt acum?",
+   "17",
+   [
+    "45",
+    "3",
+    "10"
+   ],
+   "24 − 14 = 10; 10 + 7 = 17.",
+   "🚌"
+  ],
+  [
+   "Ce scriem pe scurt la începutul rezolvării?",
+   "ce știm și ce aflăm",
+   [
+    "doar răspunsul",
+    "doar întrebarea",
+    "proba"
+   ],
+   "Datele și ce căutăm.",
+   "📝"
+  ],
+  [
+   "Andrei are 19 lei. Primește 17 lei de la bunici și cheltuie 23 de lei. Câți lei are acum?",
+   "13",
+   [
+    "59",
+    "36",
+    "23"
+   ],
+   "19 + 17 = 36; 36 − 23 = 13.",
+   "💰"
+  ],
+  [
+   "🚌 În autobuz sunt 20 de oameni. La o stație coboară 9 și urcă 4. Câți oameni sunt acum?",
+   "15",
+   [
+    "33",
+    "7",
+    "11"
+   ],
+   "20 − 9 = 11; 11 + 4 = 15.",
+   "🚌"
+  ],
+  [
+   "🚌 În autobuz sunt 23 de oameni. La o stație coboară 17 și urcă 16. Câți oameni sunt acum?",
+   "22",
+   [
+    "56",
+    "6",
+    "32"
+   ],
+   "23 − 17 = 6; 6 + 16 = 22.",
+   "🚌"
+  ],
+  [
+   "🚌 În autobuz sunt 20 de oameni. La o stație coboară 14 și urcă 16. Câți oameni sunt acum?",
+   "22",
+   [
+    "50",
+    "6",
+    "32"
+   ],
+   "20 − 14 = 6; 6 + 16 = 22.",
+   "🚌"
+  ],
+  [
+   "Tudor are 20 de lei. Primește 15 lei de la bunici și cheltuie 9 lei. Câți lei are acum?",
+   "26",
+   [
+    "44",
+    "35",
+    "36"
+   ],
+   "20 + 15 = 35; 35 − 9 = 26.",
+   "💰"
+  ],
+  [
+   "📦 9 cutii au câte 7 creioane. Se mai aduc 12 creioane. Câte creioane sunt în total?",
+   "75",
+   [
+    "28",
+    "171",
+    "63"
+   ],
+   "9 × 7 = 63; 63 + 12 = 75.",
+   "📦"
+  ],
+  [
+   "📦 9 cutii au câte 4 creioane. Se mai aduc 10 creioane. Câte creioane sunt în total?",
+   "46",
+   [
+    "23",
+    "126",
+    "36"
+   ],
+   "9 × 4 = 36; 36 + 10 = 46.",
+   "📦"
+  ],
+  [
+   "Radu are 21 de lei. Primește 20 de lei de la bunici și cheltuie 20 de lei. Câți lei are acum?",
+   "21",
+   [
+    "61",
+    "41",
+    "31"
+   ],
+   "21 + 20 = 41; 41 − 20 = 21.",
+   "💰"
+  ],
+  [
+   "🍫 6 ciocolate a câte 3 lei și un suc de 7 lei. Cât costă tot?",
+   "25",
+   [
+    "16",
+    "60",
+    "18"
+   ],
+   "6 × 3 = 18; 18 + 7 = 25.",
+   "🍫"
+  ],
+  [
+   "Andrei are 47 de lei. Primește 23 de lei de la bunici și cheltuie 47 de lei. Câți lei are acum?",
+   "23",
+   [
+    "117",
+    "70",
+    "33"
+   ],
+   "47 + 23 = 70; 70 − 47 = 23.",
+   "💰"
+  ],
+  [
+   "🍫 3 ciocolate a câte 6 lei și un suc de 7 lei. Cât costă tot?",
+   "25",
+   [
+    "16",
+    "39",
+    "18"
+   ],
+   "3 × 6 = 18; 18 + 7 = 25.",
+   "🍫"
+  ],
+  [
+   "Cum verificăm că 100 − 38 = 62?",
+   "62 + 38 = 100",
+   [
+    "62 − 38 = 24",
+    "100 + 38 = 138",
+    "62 × 38"
+   ],
+   "Adunăm rezultatul cu ce am scăzut.",
+   "✔️"
+  ],
+  [
+   "🍫 4 ciocolate a câte 9 lei și un suc de 3 lei. Cât costă tot?",
+   "39",
+   [
+    "16",
+    "48",
+    "36"
+   ],
+   "4 × 9 = 36; 36 + 3 = 39.",
+   "🍫"
+  ],
+  [
+   "Ultimul pas al rezolvării este…",
+   "scriem răspunsul",
+   [
+    "citim problema",
+    "facem planul",
+    "scriem datele"
+   ],
+   "La final scriem răspunsul problemei.",
+   "✍️"
+  ],
+  [
+   "Câte operații are problema: „Ana are 10 mere, primește 5 și mănâncă 3”?",
+   "2",
+   [
+    "1",
+    "3",
+    "4"
+   ],
+   "O adunare și o scădere.",
+   "🍎"
+  ],
+  [
+   "🚌 În autobuz sunt 44 de oameni. La o stație coboară 25 și urcă 4. Câți oameni sunt acum?",
+   "23",
+   [
+    "73",
+    "15",
+    "19"
+   ],
+   "44 − 25 = 19; 19 + 4 = 23.",
+   "🚌"
+  ],
+  [
+   "Ioana are 36 de lei. Primește 7 lei de la bunici și cheltuie 12 lei. Câți lei are acum?",
+   "31",
+   [
+    "55",
+    "17",
+    "41"
+   ],
+   "36 + 7 = 43; 43 − 12 = 31.",
+   "💰"
+  ],
+  [
+   "Cum verificăm că 4 × 25 = 100?",
+   "100 : 4 = 25",
+   [
+    "100 − 4 = 96",
+    "25 + 4 = 29",
+    "100 × 4 = 400"
+   ],
+   "Împărțim produsul la un factor.",
+   "✔️"
+  ],
+  [
+   "🍫 2 ciocolate a câte 9 lei și un suc de 9 lei. Cât costă tot?",
+   "27",
+   [
+    "20",
+    "36",
+    "18"
+   ],
+   "2 × 9 = 18; 18 + 9 = 27.",
+   "🍫"
+  ],
+  [
+   "📦 7 cutii au câte 8 creioane. Se mai aduc 13 creioane. Câte creioane sunt în total?",
+   "69",
+   [
+    "28",
+    "147",
+    "56"
+   ],
+   "7 × 8 = 56; 56 + 13 = 69.",
+   "📦"
+  ],
+  [
+   "Cum verificăm că 120 : 3 = 40?",
+   "40 × 3 = 120",
+   [
+    "40 + 3 = 43",
+    "120 − 3 = 117",
+    "120 × 3 = 360"
+   ],
+   "Câtul ori împărțitorul dă deîmpărțitul.",
+   "✔️"
+  ],
+  [
+   "📦 2 cutii au câte 10 creioane. Se mai aduc 20 creioane. Câte creioane sunt în total?",
+   "40",
+   [
+    "32",
+    "60",
+    "20"
+   ],
+   "2 × 10 = 20; 20 + 20 = 40.",
+   "📦"
+  ],
+  [
+   "📦 6 cutii au câte 5 creioane. Se mai aduc 7 creioane. Câte creioane sunt în total?",
+   "37",
+   [
+    "18",
+    "72",
+    "30"
+   ],
+   "6 × 5 = 30; 30 + 7 = 37.",
+   "📦"
+  ],
+  [
+   "Planul unei probleme are câte o întrebare pentru fiecare…",
+   "operație",
+   [
+    "număr",
+    "cuvânt",
+    "rând"
+   ],
+   "Fiecare întrebare din plan cere o operație.",
+   "📝"
+  ],
+  [
+   "🍫 3 ciocolate a câte 4 lei și un suc de 8 lei. Cât costă tot?",
+   "20",
+   [
+    "15",
+    "36",
+    "12"
+   ],
+   "3 × 4 = 12; 12 + 8 = 20.",
+   "🍫"
+  ],
+  [
+   "Matei are 22 de lei. Primește 10 lei de la bunici și cheltuie 27 de lei. Câți lei are acum?",
+   "5",
+   [
+    "59",
+    "32",
+    "15"
+   ],
+   "22 + 10 = 32; 32 − 27 = 5.",
+   "💰"
+  ],
+  [
+   "🚌 În autobuz sunt 60 de oameni. La o stație coboară 7 și urcă 3. Câți oameni sunt acum?",
+   "56",
+   [
+    "70",
+    "50",
+    "53"
+   ],
+   "60 − 7 = 53; 53 + 3 = 56.",
+   "🚌"
+  ]
+ ],
+ "normal": [
+  [
+   "🚌 3 clase cu câte 27 de elevi merg în excursie. 7 elevi sunt bolnavi și rămân acasă. Câți elevi merg în excursie?",
+   "74",
+   [
+    "81",
+    "88",
+    "23"
+   ],
+   "3 × 27 = 81; 81 − 7 = 74.",
+   "🚌"
+  ],
+  [
+   "🚌 2 clase cu câte 29 de elevi merg în excursie. 7 elevi sunt bolnavi și rămân acasă. Câți elevi merg în excursie?",
+   "51",
+   [
+    "58",
+    "65",
+    "24"
+   ],
+   "2 × 29 = 58; 58 − 7 = 51.",
+   "🚌"
+  ],
+  [
+   "📚 O librărie primește 3 colete cu câte 10 cărți. Vinde 22 de cărți. Câte cărți au rămas?",
+   "8",
+   [
+    "52",
+    "30",
+    "18"
+   ],
+   "3 × 10 = 30; 30 − 22 = 8.",
+   "📚"
+  ],
+  [
+   "Mama cumpără 3 kg de mere a câte 6 lei și 4 kg de pere a câte 8 lei. Cât plătește?",
+   "50",
+   [
+    "18",
+    "21",
+    "98"
+   ],
+   "Mere: 18 lei; pere: 32 lei; total 50 lei.",
+   "🍐"
+  ],
+  [
+   "📚 O librărie primește 4 colete cu câte 10 cărți. Vinde 7 cărți. Câte cărți au rămas?",
+   "33",
+   [
+    "47",
+    "40",
+    "3"
+   ],
+   "4 × 10 = 40; 40 − 7 = 33.",
+   "📚"
+  ],
+  [
+   "Irina are 11 bile. Matei are de 2 ori mai multe. Câte bile au împreună?",
+   "33",
+   [
+    "22",
+    "13",
+    "24"
+   ],
+   "Matei: 11 × 2 = 22; împreună: 11 + 22 = 33.",
+   "🔵"
+  ],
+  [
+   "Ce operație facem prima: „Tata are 3 saci cu câte 20 kg de cartofi și vinde 15 kg”?",
+   "înmulțirea",
+   [
+    "scăderea",
+    "adunarea",
+    "împărțirea"
+   ],
+   "Întâi aflăm câte kilograme are: 3 × 20.",
+   "🥔"
+  ],
+  [
+   "28 de elevi sunt împărțiți în 4 grupe egale. Din fiecare grupă pleacă 2. Câți elevi rămân într-o grupă?",
+   "5",
+   [
+    "26",
+    "7",
+    "9"
+   ],
+   "28 : 4 = 7; 7 − 2 = 5.",
+   "👧"
+  ],
+  [
+   "24 de elevi sunt împărțiți în 4 grupe egale. Din fiecare grupă pleacă 1. Câți elevi rămân într-o grupă?",
+   "5",
+   [
+    "23",
+    "6",
+    "7"
+   ],
+   "24 : 4 = 6; 6 − 1 = 5.",
+   "👧"
+  ],
+  [
+   "🚌 4 clase cu câte 28 de elevi merg în excursie. 12 elevi sunt bolnavi și rămân acasă. Câți elevi merg în excursie?",
+   "100",
+   [
+    "112",
+    "124",
+    "20"
+   ],
+   "4 × 28 = 112; 112 − 12 = 100.",
+   "🚌"
+  ],
+  [
+   "18 elevi sunt împărțiți în 3 grupe egale. Din fiecare grupă pleacă 2. Câți elevi rămân într-o grupă?",
+   "4",
+   [
+    "16",
+    "6",
+    "8"
+   ],
+   "18 : 3 = 6; 6 − 2 = 4.",
+   "👧"
+  ],
+  [
+   "Luca are 8 bile. Ioana are de 4 ori mai multe. Câte bile au împreună?",
+   "40",
+   [
+    "32",
+    "12",
+    "20"
+   ],
+   "Ioana: 8 × 4 = 32; împreună: 8 + 32 = 40.",
+   "🔵"
+  ],
+  [
+   "Ana are 12 bile. Matei are de 2 ori mai multe. Câte bile au împreună?",
+   "36",
+   [
+    "24",
+    "14",
+    "26"
+   ],
+   "Matei: 12 × 2 = 24; împreună: 12 + 24 = 36.",
+   "🔵"
+  ],
+  [
+   "Ana are 8 bile. Mihai are de 2 ori mai multe. Câte bile au împreună?",
+   "24",
+   [
+    "16",
+    "10",
+    "18"
+   ],
+   "Mihai: 8 × 2 = 16; împreună: 8 + 16 = 24.",
+   "🔵"
+  ],
+  [
+   "Mama cumpără 5 kg de mere a câte 4 lei și 2 kg de pere a câte 5 lei. Cât plătește?",
+   "30",
+   [
+    "20",
+    "16",
+    "63"
+   ],
+   "Mere: 20 lei; pere: 10 lei; total 30 lei.",
+   "🍐"
+  ],
+  [
+   "Mihai are 11 bile. Luca are de 3 ori mai multe. Câte bile au împreună?",
+   "44",
+   [
+    "33",
+    "14",
+    "25"
+   ],
+   "Luca: 11 × 3 = 33; împreună: 11 + 33 = 44.",
+   "🔵"
+  ],
+  [
+   "„Mama cumpără 3 kg de mere a 6 lei și 2 kg de pere a 8 lei, plătește cu 50 de lei.” Ce aflăm ultima dată?",
+   "restul primit",
+   [
+    "prețul merelor",
+    "prețul perelor",
+    "câte kilograme"
+   ],
+   "Restul vine după ce aflăm costul total.",
+   "🧾"
+  ],
+  [
+   "Ce exercițiu unic rezolvă problema cu 4 colete de câte 25 de cărți, din care se vând 38?",
+   "4 × 25 − 38",
+   [
+    "4 + 25 − 38",
+    "4 × (25 − 38)",
+    "25 − 38 × 4"
+   ],
+   "Întâi câte cărți: 4 × 25; apoi scădem 38.",
+   "📚"
+  ],
+  [
+   "Mama cumpără 3 kg de mere a câte 8 lei și 2 kg de pere a câte 7 lei. Cât plătește?",
+   "38",
+   [
+    "24",
+    "20",
+    "75"
+   ],
+   "Mere: 24 lei; pere: 14 lei; total 38 lei.",
+   "🍐"
+  ],
+  [
+   "18 elevi sunt împărțiți în 3 grupe egale. Din fiecare grupă pleacă 1. Câți elevi rămân într-o grupă?",
+   "5",
+   [
+    "17",
+    "6",
+    "7"
+   ],
+   "18 : 3 = 6; 6 − 1 = 5.",
+   "👧"
+  ],
+  [
+   "📚 O librărie primește 5 colete cu câte 25 de cărți. Vinde 76 de cărți. Câte cărți au rămas?",
+   "49",
+   [
+    "201",
+    "125",
+    "59"
+   ],
+   "5 × 25 = 125; 125 − 76 = 49.",
+   "📚"
+  ],
+  [
+   "📚 O librărie primește 3 colete cu câte 25 de cărți. Vinde 57 de cărți. Câte cărți au rămas?",
+   "18",
+   [
+    "132",
+    "75",
+    "28"
+   ],
+   "3 × 25 = 75; 75 − 57 = 18.",
+   "📚"
+  ],
+  [
+   "Ce întrebare lipsește? „Avem 6 cutii cu câte 8 ouă. S-au spart 5 ouă.”",
+   "Câte ouă întregi au rămas?",
+   [
+    "Câte cutii sunt?",
+    "Câte ouă are o cutie?",
+    "Câte ouă s-au spart?"
+   ],
+   "Întrebarea cere ce nu știm încă.",
+   "🥚"
+  ],
+  [
+   "18 elevi sunt împărțiți în 3 grupe egale. Din fiecare grupă pleacă 3. Câți elevi rămân într-o grupă?",
+   "3",
+   [
+    "15",
+    "6",
+    "9"
+   ],
+   "18 : 3 = 6; 6 − 3 = 3.",
+   "👧"
+  ],
+  [
+   "Mama cumpără 4 kg de mere a câte 8 lei și 3 kg de pere a câte 9 lei. Cât plătește?",
+   "59",
+   [
+    "32",
+    "24",
+    "119"
+   ],
+   "Mere: 32 lei; pere: 27 lei; total 59 lei.",
+   "🍐"
+  ],
+  [
+   "„O librărie primește 4 colete cu câte 25 de cărți și vinde 38.” Prima întrebare din plan este…",
+   "Câte cărți a primit?",
+   [
+    "Câte cărți au rămas?",
+    "Câte cărți a vândut?",
+    "Câte colete are?"
+   ],
+   "Nu aflăm ce a rămas până nu știm câte au fost.",
+   "📚"
+  ],
+  [
+   "Matei are 12 bile. Bianca are de 2 ori mai multe. Câte bile au împreună?",
+   "36",
+   [
+    "24",
+    "14",
+    "26"
+   ],
+   "Bianca: 12 × 2 = 24; împreună: 12 + 24 = 36.",
+   "🔵"
+  ],
+  [
+   "📚 O librărie primește 2 colete cu câte 15 cărți. Vinde 7 cărți. Câte cărți au rămas?",
+   "23",
+   [
+    "37",
+    "30",
+    "8"
+   ],
+   "2 × 15 = 30; 30 − 7 = 23.",
+   "📚"
+  ],
+  [
+   "📚 O librărie primește 3 colete cu câte 20 de cărți. Vinde 55 de cărți. Câte cărți au rămas?",
+   "5",
+   [
+    "115",
+    "60",
+    "15"
+   ],
+   "3 × 20 = 60; 60 − 55 = 5.",
+   "📚"
+  ],
+  [
+   "🚌 3 clase cu câte 25 de elevi merg în excursie. 15 elevi sunt bolnavi și rămân acasă. Câți elevi merg în excursie?",
+   "60",
+   [
+    "75",
+    "90",
+    "13"
+   ],
+   "3 × 25 = 75; 75 − 15 = 60.",
+   "🚌"
+  ],
+  [
+   "📚 O librărie primește 3 colete cu câte 25 de cărți. Vinde 61 de cărți. Câte cărți au rămas?",
+   "14",
+   [
+    "136",
+    "75",
+    "24"
+   ],
+   "3 × 25 = 75; 75 − 61 = 14.",
+   "📚"
+  ],
+  [
+   "32 de elevi sunt împărțiți în 4 grupe egale. Din fiecare grupă pleacă 1. Câți elevi rămân într-o grupă?",
+   "7",
+   [
+    "31",
+    "8",
+    "9"
+   ],
+   "32 : 4 = 8; 8 − 1 = 7.",
+   "👧"
+  ],
+  [
+   "Mama cumpără 4 kg de mere a câte 8 lei și 4 kg de pere a câte 7 lei. Cât plătește?",
+   "60",
+   [
+    "32",
+    "23",
+    "120"
+   ],
+   "Mere: 32 lei; pere: 28 lei; total 60 lei.",
+   "🍐"
+  ],
+  [
+   "🚌 3 clase cu câte 26 de elevi merg în excursie. 12 elevi sunt bolnavi și rămân acasă. Câți elevi merg în excursie?",
+   "66",
+   [
+    "78",
+    "90",
+    "17"
+   ],
+   "3 × 26 = 78; 78 − 12 = 66.",
+   "🚌"
+  ],
+  [
+   "54 de elevi sunt împărțiți în 6 grupe egale. Din fiecare grupă pleacă 1. Câți elevi rămân într-o grupă?",
+   "8",
+   [
+    "53",
+    "9",
+    "10"
+   ],
+   "54 : 6 = 9; 9 − 1 = 8.",
+   "👧"
+  ],
+  [
+   "🚌 4 clase cu câte 26 de elevi merg în excursie. 11 elevi sunt bolnavi și rămân acasă. Câți elevi merg în excursie?",
+   "93",
+   [
+    "104",
+    "115",
+    "19"
+   ],
+   "4 × 26 = 104; 104 − 11 = 93.",
+   "🚌"
+  ],
+  [
+   "Mama cumpără 3 kg de mere a câte 6 lei și 4 kg de pere a câte 6 lei. Cât plătește?",
+   "42",
+   [
+    "18",
+    "19",
+    "84"
+   ],
+   "Mere: 18 lei; pere: 24 lei; total 42 lei.",
+   "🍐"
+  ],
+  [
+   "📚 O librărie primește 5 colete cu câte 25 de cărți. Vinde 85 de cărți. Câte cărți au rămas?",
+   "40",
+   [
+    "210",
+    "125",
+    "50"
+   ],
+   "5 × 25 = 125; 125 − 85 = 40.",
+   "📚"
+  ],
+  [
+   "Bianca are 6 bile. Matei are de 2 ori mai multe. Câte bile au împreună?",
+   "18",
+   [
+    "12",
+    "8",
+    "14"
+   ],
+   "Matei: 6 × 2 = 12; împreună: 6 + 12 = 18.",
+   "🔵"
+  ],
+  [
+   "Mama cumpără 3 kg de mere a câte 5 lei și 2 kg de pere a câte 9 lei. Cât plătește?",
+   "33",
+   [
+    "15",
+    "19",
+    "70"
+   ],
+   "Mere: 15 lei; pere: 18 lei; total 33 lei.",
+   "🍐"
+  ],
+  [
+   "36 de elevi sunt împărțiți în 6 grupe egale. Din fiecare grupă pleacă 3. Câți elevi rămân într-o grupă?",
+   "3",
+   [
+    "33",
+    "6",
+    "9"
+   ],
+   "36 : 6 = 6; 6 − 3 = 3.",
+   "👧"
+  ],
+  [
+   "🚌 3 clase cu câte 25 de elevi merg în excursie. 14 elevi sunt bolnavi și rămân acasă. Câți elevi merg în excursie?",
+   "61",
+   [
+    "75",
+    "89",
+    "14"
+   ],
+   "3 × 25 = 75; 75 − 14 = 61.",
+   "🚌"
+  ],
+  [
+   "Ioana are 18 bile. Luca are de 3 ori mai multe. Câte bile au împreună?",
+   "72",
+   [
+    "54",
+    "21",
+    "39"
+   ],
+   "Luca: 18 × 3 = 54; împreună: 18 + 54 = 72.",
+   "🔵"
+  ],
+  [
+   "Irina are 7 bile. Vlad are de 3 ori mai multe. Câte bile au împreună?",
+   "28",
+   [
+    "21",
+    "10",
+    "17"
+   ],
+   "Vlad: 7 × 3 = 21; împreună: 7 + 21 = 28.",
+   "🔵"
+  ],
+  [
+   "Ion are 18 bile. Dan are de 2 ori mai multe. Câte au împreună?",
+   "54",
+   [
+    "36",
+    "20",
+    "38"
+   ],
+   "Dan: 36; împreună 18 + 36 = 54.",
+   "🔵"
+  ],
+  [
+   "🚌 4 clase cu câte 28 de elevi merg în excursie. 6 elevi sunt bolnavi și rămân acasă. Câți elevi merg în excursie?",
+   "106",
+   [
+    "112",
+    "118",
+    "26"
+   ],
+   "4 × 28 = 112; 112 − 6 = 106.",
+   "🚌"
+  ],
+  [
+   "Ce exercițiu unic rezolvă: „6 cutii cu câte 8 ouă; s-au spart 5 ouă. Câte ouă întregi?”",
+   "6 × 8 − 5",
+   [
+    "6 + 8 − 5",
+    "6 × (8 − 5)",
+    "8 − 5 × 6"
+   ],
+   "6 × 8 = 48; 48 − 5 = 43.",
+   "🥚"
+  ],
+  [
+   "45 de elevi în 5 grupe egale. Din fiecare grupă pleacă 2. Câți rămân într-o grupă?",
+   "7",
+   [
+    "9",
+    "43",
+    "35"
+   ],
+   "45 : 5 = 9; 9 − 2 = 7.",
+   "👧"
+  ],
+  [
+   "🚌 4 clase cu câte 27 de elevi merg în excursie. 12 elevi sunt bolnavi și rămân acasă. Câți elevi merg în excursie?",
+   "96",
+   [
+    "108",
+    "120",
+    "19"
+   ],
+   "4 × 27 = 108; 108 − 12 = 96.",
+   "🚌"
+  ],
+  [
+   "Mama cumpără 5 kg de mere a câte 4 lei și 3 kg de pere a câte 9 lei. Cât plătește?",
+   "47",
+   [
+    "20",
+    "21",
+    "104"
+   ],
+   "Mere: 20 lei; pere: 27 lei; total 47 lei.",
+   "🍐"
+  ],
+  [
+   "Sofia are 17 bile. Irina are de 3 ori mai multe. Câte bile au împreună?",
+   "68",
+   [
+    "51",
+    "20",
+    "37"
+   ],
+   "Irina: 17 × 3 = 51; împreună: 17 + 51 = 68.",
+   "🔵"
+  ],
+  [
+   "📚 O librărie primește 3 colete cu câte 20 de cărți. Vinde 48 de cărți. Câte cărți au rămas?",
+   "12",
+   [
+    "108",
+    "60",
+    "22"
+   ],
+   "3 × 20 = 60; 60 − 48 = 12.",
+   "📚"
+  ],
+  [
+   "Adevărat sau fals? O problemă cu două operații are un plan cu o singură întrebare.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Câte o întrebare pentru fiecare operație: două întrebări.",
+   "📝"
+  ],
+  [
+   "📚 O librărie primește 2 colete cu câte 20 de cărți. Vinde 15 cărți. Câte cărți au rămas?",
+   "25",
+   [
+    "55",
+    "40",
+    "5"
+   ],
+   "2 × 20 = 40; 40 − 15 = 25.",
+   "📚"
+  ],
+  [
+   "📚 5 rafturi cu câte 20 de cărți. Se iau 35. Câte rămân?",
+   "65",
+   [
+    "100",
+    "135",
+    "75"
+   ],
+   "5 × 20 = 100; 100 − 35 = 65.",
+   "📚"
+  ],
+  [
+   "Mama cumpără 3 kg de mere a câte 6 lei și 4 kg de pere a câte 7 lei. Cât plătește?",
+   "46",
+   [
+    "18",
+    "20",
+    "91"
+   ],
+   "Mere: 18 lei; pere: 28 lei; total 46 lei.",
+   "🍐"
+  ]
+ ],
+ "greu": [
+  [
+   "Luca are 34 de lei. Cumpără 3 caiete a câte 8 lei, iar cu restul cumpără pixuri a câte 2 lei. Câte pixuri cumpără?",
+   "5",
+   [
+    "10",
+    "17",
+    "6"
+   ],
+   "Caietele: 24 lei; rest 10 lei; 10 : 2 = 5 pixuri.",
+   "🖊️"
+  ],
+  [
+   "Mama cumpără 3 kg de mere a 6 lei și 2 kg de pere a 8 lei. Plătește cu 50 de lei. Cât rest primește?",
+   "16",
+   [
+    "34",
+    "26",
+    "24"
+   ],
+   "18 + 16 = 34; 50 − 34 = 16.",
+   "🧾"
+  ],
+  [
+   "Irina are 19 lei. Cumpără 3 caiete a câte 5 lei, iar cu restul cumpără pixuri a câte 2 lei. Câte pixuri cumpără?",
+   "2",
+   [
+    "4",
+    "9",
+    "3"
+   ],
+   "Caietele: 15 lei; rest 4 lei; 4 : 2 = 2 pixuri.",
+   "🖊️"
+  ],
+  [
+   "🌳 În livadă sunt 8 rânduri cu câte 6 pomi. Se usucă 3 pomi și se plantează 10 pomi noi. Câți pomi sunt acum?",
+   "55",
+   [
+    "48",
+    "45",
+    "61"
+   ],
+   "8 × 6 = 48; 48 − 3 = 45; 45 + 10 = 55.",
+   "🌳"
+  ],
+  [
+   "Mama cumpără 4 kg de mere a 7 lei și 2 kg de pere a 6 lei. Plătește cu 100 de lei. Cât rest primește?",
+   "60",
+   [
+    "40",
+    "72",
+    "88"
+   ],
+   "Mere 28, pere 12, total 40; 100 − 40 = 60.",
+   "🧾"
+  ],
+  [
+   "📖 Prima zi Daria citește 20 de pagini, a doua zi de 2 ori mai multe, iar a treia zi cu 2 mai puține decât a doua. Câte pagini citește în total?",
+   "98",
+   [
+    "60",
+    "62",
+    "100"
+   ],
+   "A doua zi 40; a treia 38; total 20 + 40 + 38 = 98.",
+   "📖"
+  ],
+  [
+   "Andrei are 44 de lei. Cumpără 4 caiete a câte 8 lei, iar cu restul cumpără pixuri a câte 4 lei. Câte pixuri cumpără?",
+   "3",
+   [
+    "12",
+    "11",
+    "4"
+   ],
+   "Caietele: 32 lei; rest 12 lei; 12 : 4 = 3 pixuri.",
+   "🖊️"
+  ],
+  [
+   "La fermă sunt 60 de găini și de 5 ori mai puține rațe. Gâștele sunt cu 5 mai multe decât rațele. Câte păsări sunt în total?",
+   "89",
+   [
+    "72",
+    "77",
+    "125"
+   ],
+   "Rațe: 60 : 5 = 12; gâște: 12 + 5 = 17; total 60 + 12 + 17 = 89.",
+   "🐔"
+  ],
+  [
+   "Mama cumpără 5 kg de mere a 8 lei și 4 kg de pere a 6 lei. Plătește cu 100 de lei. Cât rest primește?",
+   "36",
+   [
+    "64",
+    "60",
+    "76"
+   ],
+   "Mere 40, pere 24, total 64; 100 − 64 = 36.",
+   "🧾"
+  ],
+  [
+   "Mama cumpără 4 kg de mere a 4 lei și 4 kg de pere a 3 lei. Plătește cu 100 de lei. Cât rest primește?",
+   "72",
+   [
+    "28",
+    "84",
+    "88"
+   ],
+   "Mere 16, pere 12, total 28; 100 − 28 = 72.",
+   "🧾"
+  ],
+  [
+   "La fermă sunt 80 de găini și de 5 ori mai puține rațe. Gâștele sunt cu 6 mai multe decât rațele. Câte păsări sunt în total?",
+   "118",
+   [
+    "96",
+    "102",
+    "166"
+   ],
+   "Rațe: 80 : 5 = 16; gâște: 16 + 6 = 22; total 80 + 16 + 22 = 118.",
+   "🐔"
+  ],
+  [
+   "📖 Prima zi Daria citește 12 pagini, a doua zi de 2 ori mai multe, iar a treia zi cu 7 mai puține decât a doua. Câte pagini citește în total?",
+   "53",
+   [
+    "36",
+    "43",
+    "60"
+   ],
+   "A doua zi 24; a treia 17; total 12 + 24 + 17 = 53.",
+   "📖"
+  ],
+  [
+   "Maria are 40 de lei. Cumpără 4 caiete a câte 8 lei, iar cu restul cumpără pixuri a câte 4 lei. Câte pixuri cumpără?",
+   "2",
+   [
+    "8",
+    "10",
+    "3"
+   ],
+   "Caietele: 32 lei; rest 8 lei; 8 : 4 = 2 pixuri.",
+   "🖊️"
+  ],
+  [
+   "📖 Prima zi Daria citește 22 de pagini, a doua zi de 2 ori mai multe, iar a treia zi cu 3 mai puține decât a doua. Câte pagini citește în total?",
+   "107",
+   [
+    "66",
+    "69",
+    "110"
+   ],
+   "A doua zi 44; a treia 41; total 22 + 44 + 41 = 107.",
+   "📖"
+  ],
+  [
+   "La fermă sunt 30 de găini și de 2 ori mai puține rațe. Gâștele sunt cu 18 mai multe decât rațele. Câte păsări sunt în total?",
+   "78",
+   [
+    "45",
+    "63",
+    "60"
+   ],
+   "Rațe: 30 : 2 = 15; gâște: 15 + 18 = 33; total 30 + 15 + 33 = 78.",
+   "🐔"
+  ],
+  [
+   "🌳 În livadă sunt 8 rânduri cu câte 5 pomi. Se usucă 7 pomi și se plantează 6 pomi noi. Câți pomi sunt acum?",
+   "39",
+   [
+    "40",
+    "33",
+    "53"
+   ],
+   "8 × 5 = 40; 40 − 7 = 33; 33 + 6 = 39.",
+   "🌳"
+  ],
+  [
+   "🌳 În livadă sunt 9 rânduri cu câte 10 pomi. Se usucă 9 pomi și se plantează 14 pomi noi. Câți pomi sunt acum?",
+   "95",
+   [
+    "90",
+    "81",
+    "113"
+   ],
+   "9 × 10 = 90; 90 − 9 = 81; 81 + 14 = 95.",
+   "🌳"
+  ],
+  [
+   "La fermă sunt 21 de găini și de 3 ori mai puține rațe. Gâștele sunt cu 12 mai multe decât rațele. Câte păsări sunt în total?",
+   "47",
+   [
+    "28",
+    "40",
+    "54"
+   ],
+   "Rațe: 21 : 3 = 7; gâște: 7 + 12 = 19; total 21 + 7 + 19 = 47.",
+   "🐔"
+  ],
+  [
+   "Ce problemă se rezolvă cu 5 × 8 − 12?",
+   "5 cutii cu câte 8 mere; se mănâncă 12",
+   [
+    "5 mere și 8 pere; se mănâncă 12",
+    "5 cutii cu câte 12 mere; se pun 8",
+    "8 cutii cu câte 12 mere; se iau 5"
+   ],
+   "5 × 8 = 40 mere; 40 − 12 = 28.",
+   "🍎"
+  ],
+  [
+   "O clasă are 28 de elevi; 4 lipsesc. Cei prezenți se așază câte 3 la masă. Câte mese folosesc?",
+   "8",
+   [
+    "9",
+    "7",
+    "24"
+   ],
+   "28 − 4 = 24; 24 : 3 = 8.",
+   "🪑"
+  ],
+  [
+   "Mama cumpără 5 kg de mere a 5 lei și 2 kg de pere a 6 lei. Plătește cu 100 de lei. Cât rest primește?",
+   "63",
+   [
+    "37",
+    "75",
+    "88"
+   ],
+   "Mere 25, pere 12, total 37; 100 − 37 = 63.",
+   "🧾"
+  ],
+  [
+   "Bianca are 21 de lei. Cumpără 3 caiete a câte 3 lei, iar cu restul cumpără pixuri a câte 2 lei. Câte pixuri cumpără?",
+   "6",
+   [
+    "12",
+    "10",
+    "7"
+   ],
+   "Caietele: 9 lei; rest 12 lei; 12 : 2 = 6 pixuri.",
+   "🖊️"
+  ],
+  [
+   "🌳 În livadă sunt 7 rânduri cu câte 6 pomi. Se usucă 9 pomi și se plantează 15 pomi noi. Câți pomi sunt acum?",
+   "48",
+   [
+    "42",
+    "33",
+    "66"
+   ],
+   "7 × 6 = 42; 42 − 9 = 33; 33 + 15 = 48.",
+   "🌳"
+  ],
+  [
+   "🌳 În livadă sunt 8 rânduri cu câte 10 pomi. Se usucă 8 pomi și se plantează 8 pomi noi. Câți pomi sunt acum?",
+   "80",
+   [
+    "72",
+    "96",
+    "64"
+   ],
+   "8 × 10 = 80; 80 − 8 = 72; 72 + 8 = 80.",
+   "🌳"
+  ],
+  [
+   "La fermă sunt 20 de găini și de 4 ori mai puține rațe. Gâștele sunt cu 13 mai multe decât rațele. Câte păsări sunt în total?",
+   "43",
+   [
+    "25",
+    "38",
+    "53"
+   ],
+   "Rațe: 20 : 4 = 5; gâște: 5 + 13 = 18; total 20 + 5 + 18 = 43.",
+   "🐔"
+  ],
+  [
+   "🌳 În livadă sunt 9 rânduri cu câte 9 pomi. Se usucă 4 pomi și se plantează 5 pomi noi. Câți pomi sunt acum?",
+   "82",
+   [
+    "81",
+    "77",
+    "90"
+   ],
+   "9 × 9 = 81; 81 − 4 = 77; 77 + 5 = 82.",
+   "🌳"
+  ],
+  [
+   "Tata are 100 de lei. Cumpără 2 cărți a 25 de lei și un joc de 30 de lei. Câți lei îi rămân?",
+   "20",
+   [
+    "45",
+    "50",
+    "70"
+   ],
+   "2 × 25 + 30 = 80; 100 − 80 = 20.",
+   "💰"
+  ],
+  [
+   "📖 Prima zi Daria citește 23 de pagini, a doua zi de 2 ori mai multe, iar a treia zi cu 6 mai puține decât a doua. Câte pagini citește în total?",
+   "109",
+   [
+    "69",
+    "75",
+    "115"
+   ],
+   "A doua zi 46; a treia 40; total 23 + 46 + 40 = 109.",
+   "📖"
+  ],
+  [
+   "📖 Prima zi Daria citește 11 pagini, a doua zi de 2 ori mai multe, iar a treia zi cu 7 mai puține decât a doua. Câte pagini citește în total?",
+   "48",
+   [
+    "33",
+    "40",
+    "55"
+   ],
+   "A doua zi 22; a treia 15; total 11 + 22 + 15 = 48.",
+   "📖"
+  ],
+  [
+   "La fermă sunt 14 găini și de 2 ori mai puține rațe. Gâștele sunt cu 20 mai multe decât rațele. Câte păsări sunt în total?",
+   "48",
+   [
+    "21",
+    "41",
+    "28"
+   ],
+   "Rațe: 14 : 2 = 7; gâște: 7 + 20 = 27; total 14 + 7 + 27 = 48.",
+   "🐔"
+  ],
+  [
+   "Mama cumpără 2 kg de mere a 4 lei și 3 kg de pere a 7 lei. Plătește cu 100 de lei. Cât rest primește?",
+   "71",
+   [
+    "29",
+    "92",
+    "79"
+   ],
+   "Mere 8, pere 21, total 29; 100 − 29 = 71.",
+   "🧾"
+  ],
+  [
+   "La fermă sunt 72 de găini și de 4 ori mai puține rațe. Gâștele sunt cu 11 mai multe decât rațele. Câte păsări sunt în total?",
+   "119",
+   [
+    "90",
+    "101",
+    "155"
+   ],
+   "Rațe: 72 : 4 = 18; gâște: 18 + 11 = 29; total 72 + 18 + 29 = 119.",
+   "🐔"
+  ],
+  [
+   "Mama cumpără 5 kg de mere a 8 lei și 2 kg de pere a 5 lei. Plătește cu 100 de lei. Cât rest primește?",
+   "50",
+   [
+    "60",
+    "90",
+    "51"
+   ],
+   "Mere 40, pere 10, total 50; 100 − 50 = 50.",
+   "🧾"
+  ],
+  [
+   "Daria are 47 de lei. Cumpără 4 caiete a câte 8 lei, iar cu restul cumpără pixuri a câte 3 lei. Câte pixuri cumpără?",
+   "5",
+   [
+    "15",
+    "6",
+    "4"
+   ],
+   "Caietele: 32 lei; rest 15 lei; 15 : 3 = 5 pixuri.",
+   "🖊️"
+  ],
+  [
+   "Maria a rezolvat o problemă și a obținut 300 de cărți pe un raft mic. Ce ar trebui să facă?",
+   "să verifice calculele",
+   [
+    "să scrie răspunsul",
+    "să adune încă 300",
+    "să șteargă problema"
+   ],
+   "Un rezultat ciudat ne spune să verificăm.",
+   "🔎"
+  ],
+  [
+   "La fermă sunt 72 de găini și de 4 ori mai puține rațe. Gâștele sunt cu 14 mai multe decât rațele. Câte păsări sunt în total?",
+   "122",
+   [
+    "90",
+    "104",
+    "158"
+   ],
+   "Rațe: 72 : 4 = 18; gâște: 18 + 14 = 32; total 72 + 18 + 32 = 122.",
+   "🐔"
+  ],
+  [
+   "Un copil scrie: 4 × 25 − 38 = 72. Verificarea arată o greșeală. Care este rezultatul corect?",
+   "62",
+   [
+    "72",
+    "138",
+    "52"
+   ],
+   "4 × 25 = 100; 100 − 38 = 62.",
+   "✔️"
+  ],
+  [
+   "🌳 În livadă sunt 6 rânduri cu câte 5 pomi. Se usucă 4 pomi și se plantează 6 pomi noi. Câți pomi sunt acum?",
+   "32",
+   [
+    "30",
+    "26",
+    "40"
+   ],
+   "6 × 5 = 30; 30 − 4 = 26; 26 + 6 = 32.",
+   "🌳"
+  ],
+  [
+   "📖 Prima zi Daria citește 24 de pagini, a doua zi de 2 ori mai multe, iar a treia zi cu 3 mai puține decât a doua. Câte pagini citește în total?",
+   "117",
+   [
+    "72",
+    "75",
+    "120"
+   ],
+   "A doua zi 48; a treia 45; total 24 + 48 + 45 = 117.",
+   "📖"
+  ],
+  [
+   "Mama cumpără 5 kg de mere a 6 lei și 3 kg de pere a 5 lei. Plătește cu 50 de lei. Cât rest primește?",
+   "5",
+   [
+    "45",
+    "20",
+    "35"
+   ],
+   "Mere 30, pere 15, total 45; 50 − 45 = 5.",
+   "🧾"
+  ],
+  [
+   "🌳 În livadă sunt 4 rânduri cu câte 6 pomi. Se usucă 9 pomi și se plantează 11 pomi noi. Câți pomi sunt acum?",
+   "26",
+   [
+    "24",
+    "15",
+    "44"
+   ],
+   "4 × 6 = 24; 24 − 9 = 15; 15 + 11 = 26.",
+   "🌳"
+  ],
+  [
+   "📖 Prima zi Daria citește 16 pagini, a doua zi de 2 ori mai multe, iar a treia zi cu 6 mai puține decât a doua. Câte pagini citește în total?",
+   "74",
+   [
+    "48",
+    "54",
+    "80"
+   ],
+   "A doua zi 32; a treia 26; total 16 + 32 + 26 = 74.",
+   "📖"
+  ],
+  [
+   "Ce dată lipsește? „Ana cumpără 4 caiete. Cât plătește?”",
+   "prețul unui caiet",
+   [
+    "numărul caietelor",
+    "numele Anei",
+    "întrebarea"
+   ],
+   "Fără prețul unui caiet nu putem calcula.",
+   "🔎"
+  ],
+  [
+   "Mama cumpără 4 kg de mere a 6 lei și 2 kg de pere a 6 lei. Plătește cu 100 de lei. Cât rest primește?",
+   "64",
+   [
+    "36",
+    "76",
+    "88"
+   ],
+   "Mere 24, pere 12, total 36; 100 − 36 = 64.",
+   "🧾"
+  ],
+  [
+   "Irina are 22 de lei. Cumpără 4 caiete a câte 4 lei, iar cu restul cumpără pixuri a câte 3 lei. Câte pixuri cumpără?",
+   "2",
+   [
+    "6",
+    "7",
+    "3"
+   ],
+   "Caietele: 16 lei; rest 6 lei; 6 : 3 = 2 pixuri.",
+   "🖊️"
+  ],
+  [
+   "🌳 În livadă sunt 4 rânduri cu câte 6 pomi. Se usucă 4 pomi și se plantează 7 pomi noi. Câți pomi sunt acum?",
+   "27",
+   [
+    "24",
+    "20",
+    "35"
+   ],
+   "4 × 6 = 24; 24 − 4 = 20; 20 + 7 = 27.",
+   "🌳"
+  ],
+  [
+   "Adevărat sau fals? 100 − (2 × 25 + 30) = 20",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "2 × 25 = 50; 50 + 30 = 80; 100 − 80 = 20.",
+   "🧮"
+  ],
+  [
+   "Ce exercițiu unic aflăm restul? 3 kg mere a 6 lei, 2 kg pere a 8 lei, plătim cu 50 lei.",
+   "50 − (3 × 6 + 2 × 8)",
+   [
+    "50 − 3 × 6 + 2 × 8",
+    "(50 − 3) × 6 + 2 × 8",
+    "50 − 3 − 6 − 2 − 8"
+   ],
+   "Scădem din 50 costul total: 18 + 16 = 34.",
+   "🧾"
+  ],
+  [
+   "Mama cumpără 2 kg de mere a 7 lei și 3 kg de pere a 3 lei. Plătește cu 50 de lei. Cât rest primește?",
+   "27",
+   [
+    "23",
+    "36",
+    "41"
+   ],
+   "Mere 14, pere 9, total 23; 50 − 23 = 27.",
+   "🧾"
+  ],
+  [
+   "Câte păsări? 120 de găini, de 3 ori mai puține rațe, iar gâște cu 15 mai multe decât rațele.",
+   "215",
+   [
+    "205",
+    "175",
+    "160"
+   ],
+   "Rațe 40, gâște 55; 120 + 40 + 55 = 215.",
+   "🐔"
+  ],
+  [
+   "Radu are 35 de lei. Cumpără 4 caiete a câte 5 lei, iar cu restul cumpără pixuri a câte 3 lei. Câte pixuri cumpără?",
+   "5",
+   [
+    "15",
+    "11",
+    "6"
+   ],
+   "Caietele: 20 lei; rest 15 lei; 15 : 3 = 5 pixuri.",
+   "🖊️"
+  ],
+  [
+   "Andrei are 25 de lei. Cumpără 2 caiete a câte 8 lei, iar cu restul cumpără pixuri a câte 3 lei. Câte pixuri cumpără?",
+   "3",
+   [
+    "9",
+    "8",
+    "4"
+   ],
+   "Caietele: 16 lei; rest 9 lei; 9 : 3 = 3 pixuri.",
+   "🖊️"
+  ],
+  [
+   "📖 Prima zi Daria citește 13 pagini, a doua zi de 2 ori mai multe, iar a treia zi cu 4 mai puține decât a doua. Câte pagini citește în total?",
+   "61",
+   [
+    "39",
+    "43",
+    "65"
+   ],
+   "A doua zi 26; a treia 22; total 13 + 26 + 22 = 61.",
+   "📖"
+  ],
+  [
+   "Ce dată este în plus? „Ion are 9 ani și 24 de timbre. Primește 8 timbre. Câte timbre are?”",
+   "9 ani",
+   [
+    "24 de timbre",
+    "8 timbre",
+    "nicio dată"
+   ],
+   "Vârsta nu ne ajută să aflăm timbrele.",
+   "🔎"
+  ],
+  [
+   "La fermă sunt 26 de găini și de 2 ori mai puține rațe. Gâștele sunt cu 10 mai multe decât rațele. Câte păsări sunt în total?",
+   "62",
+   [
+    "39",
+    "49",
+    "52"
+   ],
+   "Rațe: 26 : 2 = 13; gâște: 13 + 10 = 23; total 26 + 13 + 23 = 62.",
+   "🐔"
+  ],
+  [
+   "Mama cumpără 2 kg de mere a 6 lei și 2 kg de pere a 8 lei. Plătește cu 50 de lei. Cât rest primește?",
+   "22",
+   [
+    "28",
+    "38",
+    "34"
+   ],
+   "Mere 12, pere 16, total 28; 50 − 28 = 22.",
+   "🧾"
+  ]
+ ]
+}
