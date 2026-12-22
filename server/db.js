@@ -795,6 +795,30 @@ CREATE TABLE IF NOT EXISTS lectura_fluenta (
   created_at TEXT NOT NULL DEFAULT (datetime('now'))
 );
 CREATE INDEX IF NOT EXISTS idx_fluenta_elev ON lectura_fluenta(student_id, zi);
+-- PRIMII: echipa de proiect a școlii (un om poate avea mai multe roluri; pot fi și învățători)
+CREATE TABLE IF NOT EXISTS primii_echipa (
+  org_id     INTEGER NOT NULL REFERENCES organizations(id) ON DELETE CASCADE,
+  user_id    INTEGER NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+  rol        TEXT NOT NULL,
+  created_by INTEGER REFERENCES users(id) ON DELETE SET NULL,
+  created_at TEXT NOT NULL DEFAULT (datetime('now')),
+  PRIMARY KEY (org_id, user_id, rol)
+);
+-- PRIMII: documentele proiectului (grafic, buget, decizii, procese-verbale…), Excel / Word / PDF
+CREATE TABLE IF NOT EXISTS primii_documente (
+  id          INTEGER PRIMARY KEY,
+  org_id      INTEGER NOT NULL REFERENCES organizations(id) ON DELETE CASCADE,
+  categorie   TEXT NOT NULL,
+  titlu       TEXT NOT NULL,
+  nume        TEXT NOT NULL,
+  mime        TEXT NOT NULL,
+  marime      INTEGER NOT NULL,
+  continut    BLOB NOT NULL,
+  created_by  INTEGER REFERENCES users(id) ON DELETE SET NULL,
+  created_at  TEXT NOT NULL DEFAULT (datetime('now')),
+  sters_la    TEXT
+);
+CREATE INDEX IF NOT EXISTS idx_primii_doc_org ON primii_documente(org_id, sters_la, id);
 CREATE INDEX IF NOT EXISTS idx_results_session ON game_results(session_id);
 CREATE INDEX IF NOT EXISTS idx_sticker_events ON sticker_events(student_id, kind);
 CREATE INDEX IF NOT EXISTS idx_questions_org ON questions(org_id, grade, subject);

@@ -78,6 +78,8 @@ function createApp() {
   // picturile din atelier sunt imagini: pot trece de limita obișnuită
   app.post('/api/desene', express.json({ limit: '4mb' }));
   app.post(/^\/api\/familie\/copii\/\d+\/desene$/, express.json({ limit: '4mb' }));
+  // PRIMII: documentele proiectului se încarcă așa cum sunt (PDF, Word, Excel), până la 15 MB
+  app.post(/^\/api\/orgs\/\d+\/primii\/documente$/, express.raw({ type: 'application/octet-stream', limit: '15mb' }));
   app.use(express.json({ limit: '200kb' }));
   app.use(cookieParser());
   app.use(loadUser);
@@ -85,7 +87,9 @@ function createApp() {
   // Cererile care modifică date trebuie să fie JSON (protecție simplă împotriva CSRF).
   app.use('/api', (req, _res, next) => {
     const hasBody = Number(req.headers['content-length'] || 0) > 0 || req.headers['transfer-encoding'] !== undefined;
-    if (!['GET', 'HEAD', 'OPTIONS'].includes(req.method) && hasBody && !req.is('application/json')) {
+    // excepție: încărcarea documentelor PRIMII (fișierul ca atare), doar cu antetul X-Incarcare: un alt site nu-l poate trimite fără CORS
+    const incarcare = req.method === 'POST' && /^\/orgs\/\d+\/primii\/documente$/.test(req.path) && req.headers['x-incarcare'] === '1' && req.is('application/octet-stream');
+    if (!['GET', 'HEAD', 'OPTIONS'].includes(req.method) && hasBody && !req.is('application/json') && !incarcare) {
       throw new HttpError(415, 'Cererea trebuie trimisă ca JSON.');
     }
     _res.set('Cache-Control', 'no-store');
@@ -129,6 +133,7 @@ function createApp() {
   app.use('/api', require('./routes/evaluare')); // testele de unitate și calificativele
   app.use('/api', require('./routes/remediere')); // învățarea remedială (ÎR): evaluare inițială, grupe, ora remedială, catalog, fișe de progres
   app.use('/api', require('./routes/literatie').router); // literație: proba de citire fluentă
+  app.use('/api', require('./routes/primii').router); // PRIMII: echipa de proiect
   app.use('/api', require('./routes/album'));
   app.use('/api', require('./routes/desene').prof);
   app.use('/api', require('./routes/questions'));

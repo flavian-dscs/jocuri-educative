@@ -1,17 +1,37 @@
 // Secțiunea PRIMII: pentru echipa de proiect și învățători. Deocamdată: rezumatul finanțării și ce face deja platforma.
 // Urmează (după detaliile de la echipă): progresul elevilor și al activităților, documentele proiectului, raportarea.
-import { h, card, pageHead } from '../ui.js';
+import { h, card, pageHead, toast, confirmModal, fmtDate } from '../ui.js';
+import { api } from '../api.js';
 
 const li = (...x) => h('li', {}, ...x);
 const fapt = (val, et) => h('div', {}, h('b', {}, val), h('span', {}, et));
 
-export function primiiPagina({ params }) {
+const TABURI = [['despre', '📘 Despre finanțare'], ['echipa', '👥 Echipa de proiect'], ['documente', '📁 Documentele proiectului']];
+
+export async function primiiPagina({ params }) {
   const b = `/scoala/${params.orgId}`;
+  const q = new URLSearchParams(location.search);
+  const tab = TABURI.some(([k]) => k === q.get('t')) ? q.get('t') : 'despre';
+  const corp = h('div', { class: 'stack' });
+  const deseneaza = async () => {
+    try {
+      corp.replaceChildren(await ({ despre, echipa, documente }[tab])(params.orgId, deseneaza));
+    } catch (ex) {
+      corp.replaceChildren(h('div', { class: 'form-error' }, ex.message));
+    }
+  };
+  await deseneaza();
   return h('div', { class: 'stack primii' },
     pageHead('🎯 PRIMII', {
       crumbs: [{ label: 'Școala', href: b }, { label: 'PRIMII' }],
-      sub: 'Programul pentru Reușita Învățământului primar prin Măsuri Integrate de Intervenție. Aici, echipa de proiect și învățătorii vor urmări progresul elevilor și al activităților, documentele proiectului și raportarea.',
+      sub: 'Programul pentru Reușita Învățământului primar prin Măsuri Integrate de Intervenție. Aici, echipa de proiect și învățătorii urmăresc progresul elevilor și al activităților, documentele proiectului și raportarea.',
     }),
+    h('div', { class: 'eval-taburi' }, TABURI.map(([k, t]) => h('a', { class: `btn ${k === tab ? 'btn-primary' : ''}`, href: `${b}/primii?t=${k}`, 'data-link': '' }, t))),
+    corp);
+}
+
+function despre() {
+  return h('div', { class: 'stack' },
     h('div', { class: 'lit-rezultat' },
       fapt('7.408,19 lei', 'pe elev, pe an școlar (cost unitar standard)'),
       fapt('3 ani școlari', '2026–2027, 2027–2028, 2028–2029'),
@@ -40,9 +60,87 @@ export function primiiPagina({ params }) {
     card('Ce urmează în această secțiune', h('div', { class: 'stack' },
       h('ul', { class: 'primii-lista' },
         li('Progresul elevilor din grupul-țintă și al activităților făcute de fiecare învățător, pe categoriile proiectului.'),
-        li('Documentele proiectului încărcate de echipă: graficul activităților, bugetul și celelalte.'),
-        li('Raportarea: rapoartele trimestriale și anuale, situațiile de prezență, dosarul elevului.'),
+        li('Evidența pe elev: ce activități a primit fiecare copil și prezența (fișa MATE și planul de servicii educaționale rămân în SIIIR).'),
+        li('Raportarea: formularele vin după ce ministerul trimite instrucțiunile de raportare și nomenclatorul tag-urilor.'),
         li('Mai târziu: analiza documentelor încărcate cu ajutorul inteligenței artificiale și sprijin la planificarea activităților.')),
       h('p', { class: 'muted small' }, 'Sursa: anunțul de lansare a apelului de selecție (28 septembrie 2026), modelul cererii de finanțare și documentul „Întrebări și răspunsuri” al Ministerului Educației și Cercetării (edu.ro/primii). Formularele finale de raportare și nomenclatorul tag-urilor vor fi comunicate de minister după semnarea acordurilor de finanțare.'))),
   );
+}
+
+// =====================================================================  👥 ECHIPA DE PROIECT
+async function echipa(orgId, reincarca) {
+  const d = await api.get(`/orgs/${orgId}/primii/echipa`);
+  const roluri = Object.entries(d.roluri);
+  const inEchipa = d.membri.filter((m) => m.roluri.length);
+  return h('div', { class: 'stack' },
+    card('Echipa de implementare a grantului', h('div', { class: 'stack' },
+      h('p', { class: 'muted small' }, 'Rolurile din cererea de finanțare (secțiunea H.1). Un om poate avea mai multe roluri, iar învățătorii pot face parte din echipă. Membrii echipei văd în secțiunea PRIMII datele tuturor claselor și documentele proiectului. ',
+        d.pot_edita ? 'Bifează rolurile fiecărui coleg; se salvează imediat. Colegii care nu apar aici îi inviți întâi în platformă („Invită un coleg”).' : 'Echipa o alcătuiesc directorul și coordonatorul de grant.'),
+      inEchipa.length ? h('div', { class: 'primii-echipa' }, inEchipa.map((m) => h('div', { class: 'primii-membru' }, h('b', {}, m.nume), h('span', { class: 'muted small' }, m.roluri.map((r) => d.roluri[r]).join(' · '))))) : h('p', { class: 'muted' }, 'Echipa nu are încă membri.'))),
+    d.pot_edita ? card('Rolurile colegilor', h('div', { class: 'table-wrap' }, h('table', { class: 'table primii-roluri' },
+      h('thead', {}, h('tr', {}, h('th', {}, 'Colegul'), roluri.map(([, t]) => h('th', { class: 'primii-rol' }, t)))),
+      h('tbody', {}, d.membri.map((m) => {
+        const ale = new Set(m.roluri);
+        return h('tr', {}, h('td', {}, h('b', {}, m.nume), h('div', { class: 'muted small' }, m.rol_scoala === 'director' ? 'Director' : 'Profesor', m.email ? ` · ${m.email}` : '')),
+          roluri.map(([k, t]) => h('td', { class: 'num' }, h('input', { type: 'checkbox', title: t, 'aria-label': `${m.nume}: ${t}`, checked: ale.has(k), onchange: async (e) => {
+            e.target.checked ? ale.add(k) : ale.delete(k);
+            try {
+              await api.put(`/orgs/${orgId}/primii/echipa/${m.id}`, { roluri: [...ale] });
+              toast('Salvat.');
+            } catch (ex) {
+              toast(ex.message, 'error');
+              reincarca();
+            }
+          } }))));
+      }))))) : null);
+}
+
+// =====================================================================  📁 DOCUMENTELE PROIECTULUI
+const marime = (n) => (!n ? '0 KB' : n >= 1048576 ? `${(n / 1048576).toFixed(1).replace('.', ',')} MB` : `${Math.max(1, Math.round(n / 1024))} KB`);
+const ICON = { pdf: '📕', doc: '📘', docx: '📘', odt: '📘', xls: '📗', xlsx: '📗', ods: '📗' };
+
+async function documente(orgId, reincarca) {
+  const d = await api.get(`/orgs/${orgId}/primii/documente`);
+  const fisier = h('input', { type: 'file', accept: d.extensii.map((e) => `.${e}`).join(','), multiple: true });
+  const categorie = h('select', {}, Object.entries(d.categorii).map(([k, t]) => h('option', { value: k }, t)));
+  const titlu = h('input', { placeholder: 'Titlul (opțional; altfel, numele fișierului)', maxlength: 120 });
+  const stare = h('span', { class: 'muted small' });
+  async function incarca() {
+    const fis = [...fisier.files];
+    if (!fis.length) return toast('Alege un fișier.', 'error');
+    let bune = 0;
+    for (const [i, f] of fis.entries()) {
+      if (f.size > 15 * 1048576) {
+        toast(`${f.name}: e mai mare de 15 MB.`, 'error');
+        continue;
+      }
+      stare.textContent = `Se încarcă ${i + 1} din ${fis.length}: ${f.name}…`;
+      const qs = new URLSearchParams({ nume: f.name, categorie: categorie.value, titlu: fis.length === 1 ? titlu.value : '' });
+      const r = await fetch(`/api/orgs/${orgId}/primii/documente?${qs}`, { method: 'POST', credentials: 'same-origin', headers: { 'Content-Type': 'application/octet-stream', 'X-Incarcare': '1' }, body: f }).catch(() => null);
+      if (!r) return toast('Nu mă pot conecta la server.', 'error');
+      if (!r.ok) toast(`${f.name}: ${(await r.json().catch(() => ({}))).error || 'nu s-a putut încărca.'}`, 'error');
+      else bune++;
+    }
+    stare.textContent = '';
+    if (bune) toast(bune === 1 ? 'Documentul e încărcat.' : `Am încărcat ${bune} documente.`);
+    reincarca();
+  }
+  const pe = Object.keys(d.categorii).map((k) => [k, d.documente.filter((x) => x.categorie === k)]).filter(([, l]) => l.length);
+  return h('div', { class: 'stack' },
+    card('Încarcă un document', h('div', { class: 'stack' },
+      h('p', { class: 'muted small' }, `PDF, Word sau Excel, până la 15 MB fiecare. Le văd doar membrii echipei PRIMII. Ocupat: ${marime(d.ocupat)} din ${marime(d.limita)}.`),
+      h('div', { class: 'actions', style: { flexWrap: 'wrap', alignItems: 'end' } }, h('label', {}, 'Ce fel de document', categorie), h('label', { style: { flex: 1, minWidth: '220px' } }, 'Titlul', titlu), h('label', {}, 'Fișierul', fisier), h('button', { class: 'btn btn-primary', onclick: incarca }, '⬆️ Încarcă')),
+      stare)),
+    pe.length
+      ? pe.map(([k, lista]) => card(`${d.categorii[k]} (${lista.length})`, h('div', { class: 'table-wrap' }, h('table', { class: 'table' },
+          h('tbody', {}, lista.map((x) => h('tr', {},
+            h('td', {}, h('a', { href: `/api/orgs/${orgId}/primii/documente/${x.id}`, download: x.nume }, `${ICON[(x.nume.split('.').pop() || '').toLowerCase()] || '📄'} ${x.titlu}`), h('div', { class: 'muted small' }, x.nume)),
+            h('td', { class: 'muted small' }, marime(x.marime)),
+            h('td', { class: 'muted small' }, fmtDate(x.created_at.slice(0, 10)), x.de_la ? ` · ${x.de_la}` : ''),
+            h('td', {}, x.poate_sterge ? h('button', { class: 'btn btn-ghost btn-sm', title: 'Șterge', onclick: async () => {
+              if (!(await confirmModal({ title: 'Ștergi documentul?', message: x.titlu, confirmLabel: 'Șterge', danger: true }))) return;
+              await api.del(`/orgs/${orgId}/primii/documente/${x.id}`);
+              reincarca();
+            } }, '🗑️') : null)))))))) 
+      : h('div', { class: 'empty' }, 'Încă nu ați încărcat documente. Începeți cu cererea și acordul de finanțare, graficul activităților și bugetul.'));
 }
