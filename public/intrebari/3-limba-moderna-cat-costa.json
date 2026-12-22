@@ -1,0 +1,1524 @@
+{
+ "id": "3-limba-moderna-cat-costa",
+ "titlu": "Cât costă? Prețuri și bani",
+ "clasa": 3,
+ "materie": "limba-moderna",
+ "usor": [
+  [
+   "Cum se numesc banii din Anglia, în lecție?",
+   "lire",
+   [
+    "lei",
+    "euro",
+    "dolari"
+   ],
+   "O liră = one pound."
+  ],
+  [
+   "Cum se spune „o liră” în engleză?",
+   "one pound",
+   [
+    "one penny",
+    "one pounds",
+    "a money"
+   ],
+   "One pound = o liră."
+  ],
+  [
+   "Cum se spune „două lire”?",
+   "two pounds",
+   [
+    "two pound",
+    "twelve pounds",
+    "two money"
+   ],
+   "La plural: pounds."
+  ],
+  [
+   "Cu ce bani plătim în România?",
+   "lei",
+   [
+    "lire",
+    "dolari",
+    "pounds"
+   ],
+   "La noi plătim cu lei."
+  ],
+  [
+   "Ce înseamnă How much is it?",
+   "Cât costă?",
+   [
+    "Câte sunt?",
+    "Cât este ceasul?",
+    "Câți ani are?"
+   ],
+   "How much = cât costă."
+  ],
+  [
+   "Ce înseamnă It’s three pounds?",
+   "Costă trei lire.",
+   [
+    "Sunt trei mingi.",
+    "Are trei ani.",
+    "E ora trei."
+   ],
+   "It’s + preț."
+  ],
+  [
+   "Ce înseamnă expensive?",
+   "scump",
+   [
+    "ieftin",
+    "mic",
+    "rest"
+   ],
+   "Expensive = scump."
+  ],
+  [
+   "Ce înseamnă cheap?",
+   "ieftin",
+   [
+    "scump",
+    "mare",
+    "frumos"
+   ],
+   "Cheap = ieftin."
+  ],
+  [
+   "Ce înseamnă change, la casă?",
+   "restul",
+   [
+    "prețul",
+    "punga",
+    "casa de marcat"
+   ],
+   "Change = rest."
+  ],
+  [
+   "Ce înseamnă Here’s your change?",
+   "Poftim restul.",
+   [
+    "Poftim punga.",
+    "Cât costă?",
+    "Mulțumesc mult."
+   ],
+   "Vânzătorul ne dă restul."
+  ],
+  [
+   "Cum întrebi cât costă mingea?",
+   "How much is the ball?",
+   [
+    "How many balls?",
+    "Can I help you?",
+    "How old is the ball?"
+   ],
+   "How much is...?"
+  ],
+  [
+   "Cum întrebi cât costă cartea?",
+   "How much is the book?",
+   [
+    "How many books?",
+    "What time is the book?",
+    "How old is the book?"
+   ],
+   "How much is the book?"
+  ],
+  [
+   "Ce înseamnă teddy bear?",
+   "ursuleț de pluș",
+   [
+    "minge de fotbal",
+    "carte de povești",
+    "bicicletă"
+   ],
+   "Teddy bear = ursuleț."
+  ],
+  [
+   "Ce înseamnă book?",
+   "carte",
+   [
+    "minge",
+    "bicicletă",
+    "păpușă"
+   ],
+   "Book = carte."
+  ],
+  [
+   "Ce înseamnă ball?",
+   "minge",
+   [
+    "carte",
+    "ursuleț",
+    "bilă de sticlă mare"
+   ],
+   "Ball = minge."
+  ],
+  [
+   "🚲 Bicicleta costă £100. Este...",
+   "expensive",
+   [
+    "cheap",
+    "change",
+    "a pound"
+   ],
+   "100 de lire e mult: scump."
+  ],
+  [
+   "⚽ Mingea mică costă £1. Este...",
+   "cheap",
+   [
+    "expensive",
+    "change",
+    "pounds"
+   ],
+   "O liră e puțin: ieftin."
+  ],
+  [
+   "Ce spui când dai banii la casă?",
+   "Here you are.",
+   [
+    "Here’s your change.",
+    "How much is it?",
+    "It’s cheap."
+   ],
+   "Dăm banii: Here you are."
+  ],
+  [
+   "Cine spune Here’s your change?",
+   "vânzătorul",
+   [
+    "cumpărătorul",
+    "bunica",
+    "ursulețul"
+   ],
+   "Vânzătorul dă restul."
+  ],
+  [
+   "Cine întreabă How much is the book?",
+   "cumpărătorul",
+   [
+    "vânzătorul",
+    "cartea",
+    "nimeni"
+   ],
+   "Clientul întreabă prețul."
+  ],
+  [
+   "Cum arată semnul lirei?",
+   "ca un L cu o liniuță",
+   [
+    "ca un S cu două linii",
+    "ca un cerc",
+    "ca o stea"
+   ],
+   "£ seamănă cu L."
+  ],
+  [
+   "Cine este profesorul din lecție?",
+   "Feni",
+   [
+    "Iepu",
+    "Cifo",
+    "Labo"
+   ],
+   "Feni ne învață engleza."
+  ],
+  [
+   "Unde suntem în vizită în lecție?",
+   "în Anglia",
+   [
+    "în Franța",
+    "la munte",
+    "în Japonia"
+   ],
+   "În Anglia se plătește în lire."
+  ],
+  [
+   "În ce magazin plătim în lecție?",
+   "un magazin de jucării",
+   [
+    "o brutărie",
+    "o farmacie",
+    "o bancă"
+   ],
+   "Cumpărăm jucării."
+  ],
+  [
+   "Folosim is pentru un singur lucru: How much is the ball?",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Un lucru: is."
+  ],
+  [
+   "How much is it? înseamnă Câți ani ai?",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "How much is it? = Cât costă?"
+  ],
+  [
+   "Ce înseamnă pounds?",
+   "lire",
+   [
+    "lei",
+    "mere",
+    "mingi"
+   ],
+   "Pounds = lire."
+  ],
+  [
+   "Ce înseamnă money?",
+   "bani",
+   [
+    "mere",
+    "jucării",
+    "rest"
+   ],
+   "Money = bani."
+  ],
+  [
+   "Ce înseamnă toy shop?",
+   "magazin de jucării",
+   [
+    "brutărie",
+    "școală",
+    "bancă"
+   ],
+   "Toy = jucărie."
+  ],
+  [
+   "Ce înseamnă doll?",
+   "păpușă",
+   [
+    "minge",
+    "carte",
+    "mașinuță"
+   ],
+   "Doll = păpușă."
+  ],
+  [
+   "Ce înseamnă bike?",
+   "bicicletă",
+   [
+    "minge",
+    "carte",
+    "ursuleț"
+   ],
+   "Bike = bicicletă."
+  ],
+  [
+   "Ce spui ca să afli prețul?",
+   "How much is it?",
+   [
+    "How old is it?",
+    "What time is it?",
+    "How many is it?"
+   ],
+   "How much = cât costă."
+  ],
+  [
+   "£1 = ?",
+   "one pound",
+   [
+    "eleven pounds",
+    "two pounds",
+    "three pounds"
+   ],
+   "£1 = one pound."
+  ],
+  [
+   "£2 = ?",
+   "two pounds",
+   [
+    "twelve pounds",
+    "one pound",
+    "four pounds"
+   ],
+   "£2 = two pounds."
+  ],
+  [
+   "£3 = ?",
+   "three pounds",
+   [
+    "thirteen pounds",
+    "two pounds",
+    "five pounds"
+   ],
+   "£3 = three pounds."
+  ],
+  [
+   "£4 = ?",
+   "four pounds",
+   [
+    "fourteen pounds",
+    "three pounds",
+    "six pounds"
+   ],
+   "£4 = four pounds."
+  ],
+  [
+   "£5 = ?",
+   "five pounds",
+   [
+    "fifteen pounds",
+    "four pounds",
+    "seven pounds"
+   ],
+   "£5 = five pounds."
+  ],
+  [
+   "£6 = ?",
+   "six pounds",
+   [
+    "sixteen pounds",
+    "five pounds",
+    "eight pounds"
+   ],
+   "£6 = six pounds."
+  ],
+  [
+   "£7 = ?",
+   "seven pounds",
+   [
+    "seventeen pounds",
+    "six pounds",
+    "nine pounds"
+   ],
+   "£7 = seven pounds."
+  ],
+  [
+   "£8 = ?",
+   "eight pounds",
+   [
+    "eighteen pounds",
+    "seven pounds",
+    "ten pounds"
+   ],
+   "£8 = eight pounds."
+  ],
+  [
+   "£9 = ?",
+   "nine pounds",
+   [
+    "nineteen pounds",
+    "eight pounds",
+    "eleven pounds"
+   ],
+   "£9 = nine pounds."
+  ],
+  [
+   "£10 = ?",
+   "ten pounds",
+   [
+    "twenty pounds",
+    "nine pounds",
+    "twelve pounds"
+   ],
+   "£10 = ten pounds."
+  ],
+  [
+   "£11 = ?",
+   "eleven pounds",
+   [
+    "twenty-one pounds",
+    "ten pounds",
+    "thirteen pounds"
+   ],
+   "£11 = eleven pounds."
+  ],
+  [
+   "£12 = ?",
+   "twelve pounds",
+   [
+    "twenty pounds",
+    "eleven pounds",
+    "fourteen pounds"
+   ],
+   "£12 = twelve pounds."
+  ],
+  [
+   "£15 = ?",
+   "fifteen pounds",
+   [
+    "fifty pounds",
+    "fourteen pounds",
+    "seventeen pounds"
+   ],
+   "£15 = fifteen pounds."
+  ],
+  [
+   "£20 = ?",
+   "twenty pounds",
+   [
+    "twelve pounds",
+    "nineteen pounds",
+    "twenty-two pounds"
+   ],
+   "£20 = twenty pounds."
+  ],
+  [
+   "£40 = ?",
+   "forty pounds",
+   [
+    "fourteen pounds",
+    "thirty-nine pounds",
+    "forty-two pounds"
+   ],
+   "£40 = forty pounds."
+  ],
+  [
+   "£50 = ?",
+   "fifty pounds",
+   [
+    "fifteen pounds",
+    "forty-nine pounds",
+    "fifty-two pounds"
+   ],
+   "£50 = fifty pounds."
+  ],
+  [
+   "£70 = ?",
+   "seventy pounds",
+   [
+    "seventeen pounds",
+    "sixty-nine pounds",
+    "seventy-two pounds"
+   ],
+   "£70 = seventy pounds."
+  ],
+  [
+   "£100 = ?",
+   "one hundred pounds",
+   [
+    "undefined-undefined pounds",
+    "ninety-nine pounds",
+    "one hundred-two pounds"
+   ],
+   "£100 = one hundred pounds."
+  ]
+ ],
+ "normal": [
+  [
+   "How much ___ the apples?",
+   "are",
+   [
+    "is",
+    "am",
+    "be"
+   ],
+   "Pentru mai multe lucruri: are."
+  ],
+  [
+   "How much ___ the ball?",
+   "is",
+   [
+    "are",
+    "am",
+    "be"
+   ],
+   "Pentru un lucru: is."
+  ],
+  [
+   "How much ___ the shoes?",
+   "are",
+   [
+    "is",
+    "am",
+    "be"
+   ],
+   "Pantofii sunt mai mulți: are."
+  ],
+  [
+   "How much ___ the teddy bear?",
+   "is",
+   [
+    "are",
+    "am",
+    "be"
+   ],
+   "Un ursuleț: is."
+  ],
+  [
+   "Cum întrebi cât costă merele?",
+   "How much are the apples?",
+   [
+    "How much is the apples?",
+    "How many apples is?",
+    "How old are the apples?"
+   ],
+   "Mai multe lucruri: are."
+  ],
+  [
+   "Cum întrebi cât costă ursulețul?",
+   "How much is the teddy bear?",
+   [
+    "How much are the teddy bear?",
+    "How many teddy bears?",
+    "How old is the teddy?"
+   ],
+   "Un lucru: is."
+  ],
+  [
+   "Vânzătorul: It’s twelve pounds. Ce înseamnă?",
+   "Costă douăsprezece lire.",
+   [
+    "Costă douăzeci de lire.",
+    "Sunt douăsprezece jucării.",
+    "Costă două lire."
+   ],
+   "Twelve = 12."
+  ],
+  [
+   "Vânzătorul: It’s fifty pounds. Ce înseamnă?",
+   "Costă cincizeci de lire.",
+   [
+    "Costă cincisprezece lire.",
+    "Costă cinci lire.",
+    "Sunt cincizeci de mingi."
+   ],
+   "Fifty = 50."
+  ],
+  [
+   "Ursulețul costă £12. Ce zice copilul în lecție?",
+   "Cam scump!",
+   [
+    "Foarte ieftin!",
+    "E gratis!",
+    "E rest!"
+   ],
+   "Twelve pounds e cam scump."
+  ],
+  [
+   "Ce e mai scump: a ball – £1 sau a bike – £100?",
+   "the bike",
+   [
+    "the ball",
+    "amândouă la fel",
+    "niciunul"
+   ],
+   "100 > 1."
+  ],
+  [
+   "Ce e mai ieftin: a book – £7 sau a teddy bear – £12?",
+   "the book",
+   [
+    "the teddy bear",
+    "amândouă la fel",
+    "niciunul"
+   ],
+   "7 < 12."
+  ],
+  [
+   "Ce cuvânt e opusul lui expensive?",
+   "cheap",
+   [
+    "change",
+    "pound",
+    "much"
+   ],
+   "Scump – ieftin."
+  ],
+  [
+   "Ce cuvânt e opusul lui cheap?",
+   "expensive",
+   [
+    "change",
+    "pounds",
+    "book"
+   ],
+   "Ieftin – scump."
+  ],
+  [
+   "De ce primim change?",
+   "am dat mai mult decât costă",
+   [
+    "am dat exact cât costă",
+    "am cumpărat două lucruri",
+    "e un cadou"
+   ],
+   "Restul e diferența."
+  ],
+  [
+   "Când NU primim rest?",
+   "când dăm exact cât costă",
+   [
+    "când dăm mai mult",
+    "când dăm o bancnotă mare",
+    "mereu primim"
+   ],
+   "Fără diferență, fără rest."
+  ],
+  [
+   "Ordonează dialogul: Here you are. / How much is the book? / It’s seven pounds. Ce vine primul?",
+   "How much is the book?",
+   [
+    "Here you are.",
+    "It’s seven pounds.",
+    "Here’s your change."
+   ],
+   "Întâi întrebăm prețul."
+  ],
+  [
+   "Vânzătorul: It’s seven pounds. Ce faci tu?",
+   "dai banii și spui Here you are",
+   [
+    "spui How much is it? din nou",
+    "pleci fără să plătești",
+    "spui Here’s your change"
+   ],
+   "Plătim."
+  ],
+  [
+   "Cumpărătorul: Here you are. Ce spune vânzătorul, dacă trebuie rest?",
+   "Thank you. Here’s your change.",
+   [
+    "How much is it?",
+    "It’s cheap, goodbye.",
+    "Can I have some change?"
+   ],
+   "Vânzătorul dă restul."
+  ],
+  [
+   "Ce înseamnă How much are the apples?",
+   "Cât costă merele?",
+   [
+    "Câte mere sunt?",
+    "Ce mere sunt?",
+    "Cine are mere?"
+   ],
+   "How much are = cât costă (mai multe)."
+  ],
+  [
+   "Ce înseamnă It’s cheap?",
+   "E ieftin.",
+   [
+    "E scump.",
+    "E restul.",
+    "E închis."
+   ],
+   "Cheap = ieftin."
+  ],
+  [
+   "Ce înseamnă It’s expensive?",
+   "E scump.",
+   [
+    "E ieftin.",
+    "E frumos.",
+    "E gata."
+   ],
+   "Expensive = scump."
+  ],
+  [
+   "Ce înseamnă How many? față de How much?",
+   "How many = câte, How much = cât costă",
+   [
+    "sunt la fel",
+    "How many = cât costă",
+    "How much = câți ani"
+   ],
+   "Numărăm cu many, prețul cu much."
+  ],
+  [
+   "Care întrebare e corectă pentru preț?",
+   "How much is it?",
+   [
+    "How many is it?",
+    "How old is it?",
+    "What time is it?"
+   ],
+   "Prețul: How much."
+  ],
+  [
+   "Care întrebare e corectă pentru număr de lucruri?",
+   "How many balls?",
+   [
+    "How much balls is?",
+    "How old balls?",
+    "What time balls?"
+   ],
+   "Câte: How many."
+  ],
+  [
+   "Completează: Here’s your ___. (restul)",
+   "change",
+   [
+    "pound",
+    "cheap",
+    "much"
+   ],
+   "Change = rest."
+  ],
+  [
+   "Completează: How ___ is the ball?",
+   "much",
+   [
+    "many",
+    "old",
+    "time"
+   ],
+   "How much = cât costă."
+  ],
+  [
+   "Completează: It’s three ___. (lire)",
+   "pounds",
+   [
+    "pound",
+    "poundes",
+    "money"
+   ],
+   "Plural: pounds."
+  ],
+  [
+   "Completează: The bike is £100. It’s very ___.",
+   "expensive",
+   [
+    "cheap",
+    "change",
+    "small"
+   ],
+   "100 de lire e scump."
+  ],
+  [
+   "O minge costă £1. It’s ___.",
+   "cheap",
+   [
+    "expensive",
+    "change",
+    "pounds"
+   ],
+   "O liră: ieftin."
+  ],
+  [
+   "How much is the apples? e corect.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Merele sunt mai multe: How much are the apples?"
+  ],
+  [
+   "Lira se scrie cu semnul £.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "£ = liră."
+  ],
+  [
+   "How much ___ the socks?",
+   "are",
+   [
+    "is",
+    "am",
+    "be"
+   ],
+   "Șosetele sunt mai multe: are."
+  ],
+  [
+   "How much ___ the doll?",
+   "is",
+   [
+    "are",
+    "am",
+    "be"
+   ],
+   "O păpușă: is."
+  ],
+  [
+   "How much ___ the pencils?",
+   "are",
+   [
+    "is",
+    "am",
+    "be"
+   ],
+   "Mai multe creioane: are."
+  ],
+  [
+   "How much ___ the bike?",
+   "is",
+   [
+    "are",
+    "am",
+    "be"
+   ],
+   "O bicicletă: is."
+  ],
+  [
+   "Care e un răspuns potrivit la How much is the doll?",
+   "It’s eight pounds.",
+   [
+    "I’m eight.",
+    "It’s eight o’clock.",
+    "Eight dolls, please."
+   ],
+   "Răspundem cu prețul."
+  ],
+  [
+   "Vânzătorul spune: It’s thirteen pounds. Cât costă?",
+   "£13",
+   [
+    "£30",
+    "£14",
+    "£18"
+   ],
+   "thirteen pounds = £13."
+  ],
+  [
+   "Vânzătorul spune: It’s fourteen pounds. Cât costă?",
+   "£14",
+   [
+    "£40",
+    "£15",
+    "£19"
+   ],
+   "fourteen pounds = £14."
+  ],
+  [
+   "Vânzătorul spune: It’s sixteen pounds. Cât costă?",
+   "£16",
+   [
+    "£60",
+    "£17",
+    "£21"
+   ],
+   "sixteen pounds = £16."
+  ],
+  [
+   "Vânzătorul spune: It’s seventeen pounds. Cât costă?",
+   "£17",
+   [
+    "£70",
+    "£18",
+    "£22"
+   ],
+   "seventeen pounds = £17."
+  ],
+  [
+   "Vânzătorul spune: It’s eighteen pounds. Cât costă?",
+   "£18",
+   [
+    "£80",
+    "£19",
+    "£23"
+   ],
+   "eighteen pounds = £18."
+  ],
+  [
+   "Vânzătorul spune: It’s nineteen pounds. Cât costă?",
+   "£19",
+   [
+    "£90",
+    "£20",
+    "£24"
+   ],
+   "nineteen pounds = £19."
+  ],
+  [
+   "Vânzătorul spune: It’s thirty pounds. Cât costă?",
+   "£30",
+   [
+    "£13",
+    "£31",
+    "£20"
+   ],
+   "thirty pounds = £30."
+  ],
+  [
+   "Vânzătorul spune: It’s sixty pounds. Cât costă?",
+   "£60",
+   [
+    "£16",
+    "£61",
+    "£50"
+   ],
+   "sixty pounds = £60."
+  ],
+  [
+   "Vânzătorul spune: It’s eighty pounds. Cât costă?",
+   "£80",
+   [
+    "£18",
+    "£81",
+    "£70"
+   ],
+   "eighty pounds = £80."
+  ],
+  [
+   "Vânzătorul spune: It’s ninety pounds. Cât costă?",
+   "£90",
+   [
+    "£19",
+    "£91",
+    "£80"
+   ],
+   "ninety pounds = £90."
+  ],
+  [
+   "Vânzătorul spune: It’s twenty-five pounds. Cât costă?",
+   "£25",
+   [
+    "£36",
+    "£26",
+    "£15"
+   ],
+   "twenty-five pounds = £25."
+  ],
+  [
+   "Vânzătorul spune: It’s thirty-five pounds. Cât costă?",
+   "£35",
+   [
+    "£46",
+    "£36",
+    "£25"
+   ],
+   "thirty-five pounds = £35."
+  ],
+  [
+   "Vânzătorul spune: It’s forty-two pounds. Cât costă?",
+   "£42",
+   [
+    "£53",
+    "£43",
+    "£32"
+   ],
+   "forty-two pounds = £42."
+  ],
+  [
+   "Vânzătorul spune: It’s sixty-four pounds. Cât costă?",
+   "£64",
+   [
+    "£75",
+    "£65",
+    "£54"
+   ],
+   "sixty-four pounds = £64."
+  ],
+  [
+   "Vânzătorul spune: It’s ninety-nine pounds. Cât costă?",
+   "£99",
+   [
+    "£110",
+    "£100",
+    "£89"
+   ],
+   "ninety-nine pounds = £99."
+  ]
+ ],
+ "greu": [
+  [
+   "Ce greșeală e în „How much is the shoes?”",
+   "trebuia are",
+   [
+    "trebuia many",
+    "trebuia old",
+    "nu e nicio greșeală"
+   ],
+   "Pantofii sunt mai mulți: are."
+  ],
+  [
+   "Ce greșeală e în „How much are the book?”",
+   "trebuia is",
+   [
+    "trebuia many",
+    "trebuia books are",
+    "nu e nicio greșeală"
+   ],
+   "O carte: is."
+  ],
+  [
+   "Ce greșeală e în „It’s five pound.”",
+   "trebuia pounds",
+   [
+    "trebuia pound’s",
+    "trebuia fives",
+    "nu e nicio greșeală"
+   ],
+   "La plural: pounds."
+  ],
+  [
+   "Ce greșeală e în „How many is the ball?” (vrei prețul)",
+   "trebuia How much",
+   [
+    "trebuia How old",
+    "trebuia are",
+    "nu e nicio greșeală"
+   ],
+   "Prețul: How much."
+  ],
+  [
+   "Ordonează: is / much / the / How / ball",
+   "How much is the ball?",
+   [
+    "How is much the ball?",
+    "The ball how much is?",
+    "Much how is the ball?"
+   ],
+   "How much is the ball?"
+  ],
+  [
+   "Ordonează: your / Here’s / change",
+   "Here’s your change.",
+   [
+    "Your change here’s.",
+    "Change here’s your.",
+    "Here’s change your."
+   ],
+   "Poftim restul."
+  ],
+  [
+   "Ordonează: are / the / How / apples / much",
+   "How much are the apples?",
+   [
+    "How are much the apples?",
+    "The apples how much are?",
+    "How much the apples are?"
+   ],
+   "How much are the apples?"
+  ],
+  [
+   "Ce lipsește? A: How much is the book? B: ___ A: Here you are.",
+   "It’s seven pounds.",
+   [
+    "Here’s your change.",
+    "How much is it?",
+    "Thank you, goodbye."
+   ],
+   "Vânzătorul spune prețul."
+  ],
+  [
+   "Ce lipsește? A: Here you are. B: Thank you. ___",
+   "Here’s your change.",
+   [
+    "How much is it?",
+    "It’s expensive.",
+    "Can I help you?"
+   ],
+   "Vânzătorul dă restul."
+  ],
+  [
+   "Ce cumpărător a dat banii exact?",
+   "Ana: costă £5, dă £5",
+   [
+    "Dan: costă £5, dă £10",
+    "Tom: costă £3, dă £5",
+    "Mara: costă £7, dă £10"
+   ],
+   "Fără rest: sumă exactă."
+  ],
+  [
+   "Cu £10, ce poți cumpăra și primești rest?",
+   "o carte de £7",
+   [
+    "o bicicletă de £100",
+    "un ursuleț de £12",
+    "un joc de £20"
+   ],
+   "7 < 10, primești £3."
+  ],
+  [
+   "Cu £10, ce NU îți ajunge?",
+   "un ursuleț de £12",
+   [
+    "o carte de £7",
+    "o minge de £1",
+    "o carte de £10"
+   ],
+   "12 > 10."
+  ],
+  [
+   "Care e cea mai scumpă jucărie: ball £1, book £7, bike £100, teddy £12?",
+   "the bike",
+   [
+    "the teddy bear",
+    "the book",
+    "the ball"
+   ],
+   "100 e cel mai mare preț."
+  ],
+  [
+   "Care e cea mai ieftină: ball £1, book £7, bike £100, teddy £12?",
+   "the ball",
+   [
+    "the bike",
+    "the book",
+    "the teddy bear"
+   ],
+   "1 e cel mai mic preț."
+  ],
+  [
+   "De ce spune copilul că ursulețul de £12 e „cam scump”?",
+   "costă mai mult decât se aștepta",
+   [
+    "costă o liră",
+    "e gratis",
+    "nu are preț"
+   ],
+   "Twelve pounds e mult pentru o jucărie."
+  ],
+  [
+   "Ce răspuns NU se potrivește la How much is it?",
+   "It’s ten o’clock.",
+   [
+    "It’s ten pounds.",
+    "It’s one pound.",
+    "It’s cheap, two pounds."
+   ],
+   "Ora nu e preț."
+  ],
+  [
+   "Ce întrebare se potrivește cu răspunsul It’s nine pounds.?",
+   "How much is the book?",
+   [
+    "How old are you?",
+    "What time is it?",
+    "How many books?"
+   ],
+   "Răspuns cu preț."
+  ],
+  [
+   "Ce întrebare se potrivește cu It’s nine o’clock.?",
+   "What time is it?",
+   [
+    "How much is it?",
+    "How old are you?",
+    "How many pounds?"
+   ],
+   "Răspuns cu ora."
+  ],
+  [
+   "Un creion costă £2. Cât costă 3 creioane?",
+   "six pounds",
+   [
+    "five pounds",
+    "three pounds",
+    "two pounds"
+   ],
+   "3 × 2 = 6."
+  ],
+  [
+   "O păpușă costă £8, iar o minge £3. Cu cât e mai scumpă păpușa?",
+   "five pounds",
+   [
+    "eleven pounds",
+    "three pounds",
+    "eight pounds"
+   ],
+   "8 − 3 = 5."
+  ],
+  [
+   "Ai £20. Cumperi o carte de £7 și o minge de £3. Câți bani îți rămân?",
+   "ten pounds",
+   [
+    "thirteen pounds",
+    "seventeen pounds",
+    "seven pounds"
+   ],
+   "7 + 3 = 10; 20 − 10 = 10."
+  ],
+  [
+   "Bicicleta costă one hundred pounds. Ai fifty pounds. Câți bani îți mai trebuie?",
+   "fifty pounds",
+   [
+    "fifteen pounds",
+    "one hundred pounds",
+    "sixty pounds"
+   ],
+   "100 − 50 = 50."
+  ],
+  [
+   "Care preț e mai mare: thirteen pounds sau thirty pounds?",
+   "thirty pounds",
+   [
+    "thirteen pounds",
+    "sunt egale",
+    "nu se poate ști"
+   ],
+   "30 > 13."
+  ],
+  [
+   "Care preț e mai mic: fifteen pounds sau fifty pounds?",
+   "fifteen pounds",
+   [
+    "fifty pounds",
+    "sunt egale",
+    "nu se poate ști"
+   ],
+   "15 < 50."
+  ],
+  [
+   "Lucrul costă £4. Dai £10. Cât primești rest (change)?",
+   "six pounds",
+   [
+    "seven pounds",
+    "five pounds",
+    "four pounds"
+   ],
+   "£10 − £4 = £6."
+  ],
+  [
+   "Lucrul costă £9. Dai £20. Cât primești rest (change)?",
+   "eleven pounds",
+   [
+    "twelve pounds",
+    "ten pounds",
+    "nine pounds"
+   ],
+   "£20 − £9 = £11."
+  ],
+  [
+   "Lucrul costă £35. Dai £50. Cât primești rest (change)?",
+   "fifteen pounds",
+   [
+    "sixteen pounds",
+    "fourteen pounds",
+    "thirty-five pounds"
+   ],
+   "£50 − £35 = £15."
+  ],
+  [
+   "Lucrul costă £70. Dai £100. Cât primești rest (change)?",
+   "thirty pounds",
+   [
+    "thirty-one pounds",
+    "twenty-nine pounds",
+    "seventy pounds"
+   ],
+   "£100 − £70 = £30."
+  ],
+  [
+   "Lucrul costă £2. Dai £5. Cât primești rest (change)?",
+   "three pounds",
+   [
+    "four pounds",
+    "two pounds",
+    "five pounds"
+   ],
+   "£5 − £2 = £3."
+  ],
+  [
+   "Lucrul costă £13. Dai £20. Cât primești rest (change)?",
+   "seven pounds",
+   [
+    "eight pounds",
+    "six pounds",
+    "thirteen pounds"
+   ],
+   "£20 − £13 = £7."
+  ],
+  [
+   "Lucrul costă £7. Dai £10. Cât primești rest (change)?",
+   "three pounds",
+   [
+    "four pounds",
+    "two pounds",
+    "seven pounds"
+   ],
+   "£10 − £7 = £3."
+  ],
+  [
+   "Lucrul costă £3. Dai £5. Cât primești rest (change)?",
+   "two pounds",
+   [
+    "three pounds",
+    "one pound",
+    "five pounds"
+   ],
+   "£5 − £3 = £2."
+  ],
+  [
+   "Lucrul costă £12. Dai £20. Cât primești rest (change)?",
+   "eight pounds",
+   [
+    "nine pounds",
+    "seven pounds",
+    "twelve pounds"
+   ],
+   "£20 − £12 = £8."
+  ],
+  [
+   "Lucrul costă £15. Dai £20. Cât primești rest (change)?",
+   "five pounds",
+   [
+    "six pounds",
+    "four pounds",
+    "fifteen pounds"
+   ],
+   "£20 − £15 = £5."
+  ],
+  [
+   "Lucrul costă £6. Dai £10. Cât primești rest (change)?",
+   "four pounds",
+   [
+    "five pounds",
+    "three pounds",
+    "six pounds"
+   ],
+   "£10 − £6 = £4."
+  ],
+  [
+   "Lucrul costă £45. Dai £50. Cât primești rest (change)?",
+   "five pounds",
+   [
+    "six pounds",
+    "four pounds",
+    "forty-five pounds"
+   ],
+   "£50 − £45 = £5."
+  ],
+  [
+   "Lucrul costă £18. Dai £20. Cât primești rest (change)?",
+   "two pounds",
+   [
+    "three pounds",
+    "one pound",
+    "eighteen pounds"
+   ],
+   "£20 − £18 = £2."
+  ],
+  [
+   "Lucrul costă £20. Dai £50. Cât primești rest (change)?",
+   "thirty pounds",
+   [
+    "thirty-one pounds",
+    "twenty-nine pounds",
+    "twenty pounds"
+   ],
+   "£50 − £20 = £30."
+  ],
+  [
+   "Lucrul costă £8. Dai £10. Cât primești rest (change)?",
+   "two pounds",
+   [
+    "three pounds",
+    "one pound",
+    "eight pounds"
+   ],
+   "£10 − £8 = £2."
+  ],
+  [
+   "Lucrul costă £30. Dai £50. Cât primești rest (change)?",
+   "twenty pounds",
+   [
+    "twenty-one pounds",
+    "nineteen pounds",
+    "thirty pounds"
+   ],
+   "£50 − £30 = £20."
+  ],
+  [
+   "Lucrul costă £11. Dai £20. Cât primești rest (change)?",
+   "nine pounds",
+   [
+    "ten pounds",
+    "eight pounds",
+    "eleven pounds"
+   ],
+   "£20 − £11 = £9."
+  ],
+  [
+   "Lucrul costă £60. Dai £100. Cât primești rest (change)?",
+   "forty pounds",
+   [
+    "forty-one pounds",
+    "thirty-nine pounds",
+    "sixty pounds"
+   ],
+   "£100 − £60 = £40."
+  ],
+  [
+   "O minge costă £3, iar o carte £4. Cât costă amândouă?",
+   "seven pounds",
+   [
+    "eight pounds",
+    "one pound",
+    "seventeen pounds"
+   ],
+   "£3 + £4 = £7."
+  ],
+  [
+   "O minge costă £15, iar o carte £15. Cât costă amândouă?",
+   "thirty pounds",
+   [
+    "thirty-one pounds",
+    "one pound",
+    "forty pounds"
+   ],
+   "£15 + £15 = £30."
+  ],
+  [
+   "O minge costă £25, iar o carte £5. Cât costă amândouă?",
+   "thirty pounds",
+   [
+    "thirty-one pounds",
+    "twenty pounds",
+    "forty pounds"
+   ],
+   "£25 + £5 = £30."
+  ],
+  [
+   "O minge costă £2, iar o carte £3. Cât costă amândouă?",
+   "five pounds",
+   [
+    "six pounds",
+    "one pound",
+    "fifteen pounds"
+   ],
+   "£2 + £3 = £5."
+  ],
+  [
+   "O minge costă £5, iar o carte £5. Cât costă amândouă?",
+   "ten pounds",
+   [
+    "eleven pounds",
+    "one pound",
+    "twenty pounds"
+   ],
+   "£5 + £5 = £10."
+  ],
+  [
+   "O minge costă £10, iar o carte £4. Cât costă amândouă?",
+   "fourteen pounds",
+   [
+    "fifteen pounds",
+    "six pounds",
+    "twenty-four pounds"
+   ],
+   "£10 + £4 = £14."
+  ],
+  [
+   "O minge costă £12, iar o carte £8. Cât costă amândouă?",
+   "twenty pounds",
+   [
+    "twenty-one pounds",
+    "four pounds",
+    "thirty pounds"
+   ],
+   "£12 + £8 = £20."
+  ],
+  [
+   "O minge costă £20, iar o carte £15. Cât costă amândouă?",
+   "thirty-five pounds",
+   [
+    "thirty-six pounds",
+    "five pounds",
+    "forty-five pounds"
+   ],
+   "£20 + £15 = £35."
+  ],
+  [
+   "O minge costă £7, iar o carte £6. Cât costă amândouă?",
+   "thirteen pounds",
+   [
+    "fourteen pounds",
+    "one pound",
+    "twenty-three pounds"
+   ],
+   "£7 + £6 = £13."
+  ]
+ ]
+}

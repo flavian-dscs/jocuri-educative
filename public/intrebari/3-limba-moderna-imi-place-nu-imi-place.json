@@ -1,0 +1,1522 @@
+{
+ "id": "3-limba-moderna-imi-place-nu-imi-place",
+ "titlu": "Ce îmi place și ce nu-mi place (la masă, la cumpărături, în parc)",
+ "clasa": 3,
+ "materie": "limba-moderna",
+ "usor": [
+  [
+   "Ce înseamnă I like?",
+   "îmi place",
+   [
+    "nu-mi place",
+    "ador",
+    "am"
+   ],
+   "I like = îmi place."
+  ],
+  [
+   "Ce înseamnă I don’t like?",
+   "nu-mi place",
+   [
+    "îmi place",
+    "ador",
+    "nu am"
+   ],
+   "I don’t like = nu-mi place."
+  ],
+  [
+   "Ce înseamnă I love?",
+   "ador",
+   [
+    "nu-mi place",
+    "am",
+    "vreau puțin"
+   ],
+   "I love = îmi place foarte mult."
+  ],
+  [
+   "Ce înseamnă fish?",
+   "pește",
+   [
+    "carne de pui",
+    "pâine",
+    "ou"
+   ],
+   "Fish = pește."
+  ],
+  [
+   "Ce înseamnă carrots?",
+   "morcovi",
+   [
+    "cartofi",
+    "roșii",
+    "mere"
+   ],
+   "Carrots = morcovi."
+  ],
+  [
+   "Ce înseamnă ice cream?",
+   "înghețată",
+   [
+    "tort",
+    "suc",
+    "ciocolată caldă"
+   ],
+   "Ice cream = înghețată."
+  ],
+  [
+   "Ce înseamnă cake?",
+   "prăjitură, tort",
+   [
+    "pâine",
+    "brânză",
+    "supă"
+   ],
+   "Cake = prăjitură sau tort."
+  ],
+  [
+   "Ce înseamnă the swings?",
+   "leagănele",
+   [
+    "toboganul",
+    "parcul",
+    "mingea"
+   ],
+   "Swings = leagăne."
+  ],
+  [
+   "Ce înseamnă the slide?",
+   "toboganul",
+   [
+    "leagănul",
+    "banca",
+    "nisipul"
+   ],
+   "Slide = tobogan."
+  ],
+  [
+   "Ce înseamnă the rain?",
+   "ploaia",
+   [
+    "soarele",
+    "zăpada",
+    "vântul"
+   ],
+   "Rain = ploaie."
+  ],
+  [
+   "Ce înseamnă I like playing football?",
+   "îmi place să joc fotbal",
+   [
+    "nu-mi place fotbalul",
+    "ador baschetul",
+    "joc fotbal mâine"
+   ],
+   "Playing football = să joc fotbal."
+  ],
+  [
+   "🥕 Nu-ți plac morcovii. Ce spui?",
+   "I don’t like carrots.",
+   [
+    "I like carrots.",
+    "I love carrots.",
+    "I like carrot cake."
+   ],
+   "I don’t like = nu-mi place."
+  ],
+  [
+   "🍕 Îți place pizza. Ce spui?",
+   "I like pizza.",
+   [
+    "I don’t like pizza.",
+    "I am pizza.",
+    "Pizza likes me."
+   ],
+   "I like = îmi place."
+  ],
+  [
+   "🐟 Nu-ți place peștele. Ce spui?",
+   "I don’t like fish.",
+   [
+    "I like fish.",
+    "I love fish.",
+    "I am fish."
+   ],
+   "I don’t like fish."
+  ],
+  [
+   "🍦 Adori înghețata. Ce spui?",
+   "I love ice cream!",
+   [
+    "I don’t like ice cream.",
+    "I like fish.",
+    "I am ice cream."
+   ],
+   "I love = ador."
+  ],
+  [
+   "🎂 Adori tortul. Ce spui?",
+   "I love cake!",
+   [
+    "I don’t like cake.",
+    "I like carrots.",
+    "I have a cake."
+   ],
+   "I love cake!"
+  ],
+  [
+   "Cum întrebi un prieten dacă îi plac merele?",
+   "Do you like apples?",
+   [
+    "Do you have apples?",
+    "How many apples?",
+    "Are you apples?"
+   ],
+   "Do you like...?"
+  ],
+  [
+   "Ce înseamnă Do you like apples?",
+   "Îți plac merele?",
+   [
+    "Ai mere?",
+    "Câte mere?",
+    "Vrei mere?"
+   ],
+   "Do you like = îți place."
+  ],
+  [
+   "Răspunsul scurt pentru DA la Do you like...?",
+   "Yes, I do.",
+   [
+    "Yes, I am.",
+    "No, I don’t.",
+    "Yes, I like do."
+   ],
+   "Yes, I do = da."
+  ],
+  [
+   "Răspunsul scurt pentru NU la Do you like...?",
+   "No, I don’t.",
+   [
+    "No, I am not.",
+    "Yes, I do.",
+    "No, I like."
+   ],
+   "No, I don’t = nu."
+  ],
+  [
+   "🥛 Do you like milk? Îți place laptele.",
+   "Yes, I do.",
+   [
+    "No, I don’t.",
+    "Here you are.",
+    "Yes, I am."
+   ],
+   "Răspuns scurt: da."
+  ],
+  [
+   "🐟 Do you like fish? Nu-ți place.",
+   "No, I don’t.",
+   [
+    "Yes, I do.",
+    "No, I am.",
+    "Yes, please."
+   ],
+   "Răspuns scurt: nu."
+  ],
+  [
+   "🛝 Toboganul se spune...",
+   "the slide",
+   [
+    "the swings",
+    "the park",
+    "the ball"
+   ],
+   "Slide = tobogan."
+  ],
+  [
+   "Leagănele se spun...",
+   "the swings",
+   [
+    "the slide",
+    "the sweets",
+    "the shoes"
+   ],
+   "Swings = leagăne."
+  ],
+  [
+   "Tom ___ ice cream.",
+   "likes",
+   [
+    "like",
+    "liking",
+    "to like"
+   ],
+   "Despre altcineva adăugăm S: likes."
+  ],
+  [
+   "Ana ___ the slide.",
+   "likes",
+   [
+    "like",
+    "liking",
+    "to like"
+   ],
+   "Ana likes the slide."
+  ],
+  [
+   "I ___ pizza.",
+   "like",
+   [
+    "likes",
+    "liking",
+    "is like"
+   ],
+   "Cu I: like, fără S."
+  ],
+  [
+   "Cine este profesorul din lecție?",
+   "Feni",
+   [
+    "Iepu",
+    "Ursi",
+    "Cifo"
+   ],
+   "Feni ne învață engleza."
+  ],
+  [
+   "Unde vorbim despre ce ne place, în lecție?",
+   "la masă, la cumpărături și în parc",
+   [
+    "doar la școală",
+    "doar la doctor",
+    "doar în tren"
+   ],
+   "Trei locuri din lecție."
+  ],
+  [
+   "I love e mai mult decât I like.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "I love = îmi place foarte mult."
+  ],
+  [
+   "I don’t like înseamnă îmi place.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "I don’t like = nu-mi place."
+  ],
+  [
+   "Ce înseamnă pizza?",
+   "pizza",
+   [
+    "pâine prăjită",
+    "supă",
+    "plăcintă cu mere"
+   ],
+   "Pizza se spune la fel."
+  ],
+  [
+   "Ce înseamnă apples?",
+   "mere",
+   [
+    "pere",
+    "morcovi",
+    "banane"
+   ],
+   "Apples = mere."
+  ],
+  [
+   "Ce înseamnă I like the blue dress?",
+   "Îmi place rochia albastră.",
+   [
+    "Nu-mi place rochia albastră.",
+    "Am o rochie albastră.",
+    "Port o rochie albastră."
+   ],
+   "I like = îmi place."
+  ],
+  [
+   "Ce înseamnă I don’t like the yellow dress?",
+   "Nu-mi place rochia galbenă.",
+   [
+    "Îmi place rochia galbenă.",
+    "Ador rochia galbenă.",
+    "Port rochia galbenă."
+   ],
+   "I don’t like = nu-mi place."
+  ],
+  [
+   "Ce înseamnă I love the slide?",
+   "Ador toboganul.",
+   [
+    "Nu-mi place toboganul.",
+    "Am un tobogan.",
+    "Mă dau pe leagăn."
+   ],
+   "I love = ador."
+  ],
+  [
+   "Ce înseamnă I don’t like the rain?",
+   "Nu-mi place ploaia.",
+   [
+    "Îmi place ploaia.",
+    "Ador ploaia.",
+    "Plouă azi."
+   ],
+   "Rain = ploaie."
+  ],
+  [
+   "Ce înseamnă Tom likes pizza?",
+   "Lui Tom îi place pizza.",
+   [
+    "Lui Tom nu-i place pizza.",
+    "Tom are pizza.",
+    "Tom face pizza."
+   ],
+   "Likes = îi place."
+  ],
+  [
+   "Ce înseamnă Ana likes the swings?",
+   "Anei îi plac leagănele.",
+   [
+    "Anei nu-i plac leagănele.",
+    "Ana are leagăne.",
+    "Ana e pe tobogan."
+   ],
+   "Ana likes = Anei îi place."
+  ],
+  [
+   "Ce înseamnă football?",
+   "fotbal",
+   [
+    "baschet",
+    "tenis",
+    "înot"
+   ],
+   "Football = fotbal."
+  ],
+  [
+   "Unde găsim swings și slide?",
+   "în parc",
+   [
+    "la magazin",
+    "în bucătărie",
+    "la școală, în clasă"
+   ],
+   "Leagăne și tobogan sunt în parc."
+  ],
+  [
+   "Ce faci dacă ceva nu-ți place?",
+   "spui I don’t like...",
+   [
+    "spui I love...",
+    "spui Yes, I do.",
+    "spui Here you are."
+   ],
+   "I don’t like = nu-mi place."
+  ],
+  [
+   "Do you like cake? Răspunzi da.",
+   "Yes, I do.",
+   [
+    "No, I don’t.",
+    "Yes, I am.",
+    "Yes, cake."
+   ],
+   "Yes, I do."
+  ],
+  [
+   "Do you like carrots? Răspunzi nu.",
+   "No, I don’t.",
+   [
+    "Yes, I do.",
+    "No, carrots.",
+    "No, I am not."
+   ],
+   "No, I don’t."
+  ],
+  [
+   "Do you like the rain? Răspunzi nu.",
+   "No, I don’t.",
+   [
+    "Yes, I do.",
+    "No, I like.",
+    "Yes, rain."
+   ],
+   "Nu-mi place ploaia."
+  ],
+  [
+   "Care cuvânt e o mâncare?",
+   "fish",
+   [
+    "slide",
+    "swings",
+    "rain"
+   ],
+   "Fish = pește."
+  ],
+  [
+   "Care cuvânt e un loc de joacă din parc?",
+   "slide",
+   [
+    "cake",
+    "fish",
+    "carrots"
+   ],
+   "Slide = tobogan."
+  ],
+  [
+   "Care cuvânt e o legumă?",
+   "carrots",
+   [
+    "ice cream",
+    "cake",
+    "pizza"
+   ],
+   "Morcovii sunt legume."
+  ],
+  [
+   "Care cuvânt e un desert?",
+   "ice cream",
+   [
+    "fish",
+    "carrots",
+    "swings"
+   ],
+   "Înghețata e desert."
+  ],
+  [
+   "Cum spui că îți place să joci fotbal?",
+   "I like playing football.",
+   [
+    "I don’t like football.",
+    "I am football.",
+    "Football likes me."
+   ],
+   "Playing = să joc."
+  ]
+ ],
+ "normal": [
+  [
+   "Tom ___ fish. (îi place)",
+   "likes",
+   [
+    "like",
+    "liking",
+    "is likes"
+   ],
+   "Despre Tom: likes."
+  ],
+  [
+   "Mara ___ carrots. (îi plac)",
+   "likes",
+   [
+    "like",
+    "liking",
+    "is likes"
+   ],
+   "Despre Mara: likes."
+  ],
+  [
+   "I ___ the swings. (îmi plac)",
+   "like",
+   [
+    "likes",
+    "liking",
+    "am like"
+   ],
+   "Cu I: like."
+  ],
+  [
+   "Completează: I ___ like fish. (nu-mi place)",
+   "don’t",
+   [
+    "doesn’t",
+    "not",
+    "am not"
+   ],
+   "I don’t like."
+  ],
+  [
+   "Completează: Do you ___ apples?",
+   "like",
+   [
+    "likes",
+    "liking",
+    "love apples"
+   ],
+   "Do you like...?"
+  ],
+  [
+   "Completează: Yes, I ___.",
+   "do",
+   [
+    "am",
+    "like",
+    "does"
+   ],
+   "Yes, I do."
+  ],
+  [
+   "Completează: No, I ___.",
+   "don’t",
+   [
+    "am not",
+    "doesn’t",
+    "not like"
+   ],
+   "No, I don’t."
+  ],
+  [
+   "Completează: I ___ ice cream! (ador)",
+   "love",
+   [
+    "don’t like",
+    "likes",
+    "loves"
+   ],
+   "I love = ador."
+  ],
+  [
+   "Completează: I like ___ football.",
+   "playing",
+   [
+    "play",
+    "plays",
+    "to playing"
+   ],
+   "I like playing football."
+  ],
+  [
+   "Care e ordinea de la cel mai puțin la cel mai mult?",
+   "I don’t like, I like, I love",
+   [
+    "I love, I like, I don’t like",
+    "I like, I don’t like, I love",
+    "I love, I don’t like, I like"
+   ],
+   "Nu-mi place, îmi place, ador."
+  ],
+  [
+   "Care propoziție arată că ceva îți place cel mai mult?",
+   "I love pizza!",
+   [
+    "I like pizza.",
+    "I don’t like pizza.",
+    "Do you like pizza?"
+   ],
+   "Love e mai tare decât like."
+  ],
+  [
+   "Ana: I like the blue dress. I don’t like the yellow dress. Ce rochie îi place?",
+   "rochia albastră",
+   [
+    "rochia galbenă",
+    "amândouă",
+    "niciuna"
+   ],
+   "Blue = albastru."
+  ],
+  [
+   "Ana: I like the blue dress. I don’t like the yellow dress. Ce rochie nu-i place?",
+   "rochia galbenă",
+   [
+    "rochia albastră",
+    "amândouă",
+    "niciuna"
+   ],
+   "Yellow = galben."
+  ],
+  [
+   "Feni: I love the slide! I don’t like the rain. Ce nu-i place lui Feni?",
+   "ploaia",
+   [
+    "toboganul",
+    "leagănele",
+    "parcul"
+   ],
+   "Rain = ploaie."
+  ],
+  [
+   "Tom: I love cake! I don’t like carrots. Ce adoră Tom?",
+   "tortul",
+   [
+    "morcovii",
+    "peștele",
+    "ploaia"
+   ],
+   "I love cake."
+  ],
+  [
+   "Ce întrebi ca să afli dacă unui prieten îi place fotbalul?",
+   "Do you like football?",
+   [
+    "Do you have football?",
+    "Are you football?",
+    "How many football?"
+   ],
+   "Do you like...?"
+  ],
+  [
+   "Ce întrebi ca să afli dacă unui prieten îi plac leagănele?",
+   "Do you like the swings?",
+   [
+    "Do you swings?",
+    "Are you like swings?",
+    "Have you swings?"
+   ],
+   "Do you like the swings?"
+  ],
+  [
+   "Ce înseamnă Do you like the slide?",
+   "Îți place toboganul?",
+   [
+    "Ai un tobogan în curte?",
+    "Unde e toboganul?",
+    "Vrei pe tobogan?"
+   ],
+   "Do you like = îți place."
+  ],
+  [
+   "Prietenul răspunde: No, I don’t. Ce înseamnă?",
+   "Nu, nu-mi place.",
+   [
+    "Da, îmi place.",
+    "Nu știu ce să zic.",
+    "Nu am."
+   ],
+   "No, I don’t = nu."
+  ],
+  [
+   "Prietenul răspunde: Yes, I do. Ce înseamnă?",
+   "Da, îmi place.",
+   [
+    "Nu, nu-mi place.",
+    "Da, am.",
+    "Da, sunt."
+   ],
+   "Yes, I do = da."
+  ],
+  [
+   "Când adăugăm S la like?",
+   "când vorbim despre altcineva",
+   [
+    "când vorbim despre noi, cu I",
+    "mereu",
+    "niciodată"
+   ],
+   "Tom likes, Ana likes."
+  ],
+  [
+   "Care propoziție e corectă?",
+   "Tom likes pizza.",
+   [
+    "Tom like pizza.",
+    "Tom liking pizza.",
+    "Tom is like pizza."
+   ],
+   "Despre Tom: likes."
+  ],
+  [
+   "Care propoziție e corectă?",
+   "I like apples.",
+   [
+    "I likes apples.",
+    "I liking apples.",
+    "I is like apples."
+   ],
+   "Cu I: like."
+  ],
+  [
+   "Care propoziție e greșită?",
+   "I likes ice cream.",
+   [
+    "I like ice cream.",
+    "I love ice cream.",
+    "Ana likes ice cream."
+   ],
+   "Cu I nu punem S."
+  ],
+  [
+   "Care propoziție e greșită?",
+   "Ana like the swings.",
+   [
+    "Ana likes the swings.",
+    "I like the swings.",
+    "I love the swings."
+   ],
+   "Despre Ana: likes."
+  ],
+  [
+   "Răspunsul la Do you like fish? nu poate fi...",
+   "Yes, I am.",
+   [
+    "Yes, I do.",
+    "No, I don’t.",
+    "No, I don’t like fish."
+   ],
+   "Răspundem cu do / don’t."
+  ],
+  [
+   "Spui ce nu-ți place la masă. Care e potrivit?",
+   "I don’t like fish.",
+   [
+    "I don’t like the swings.",
+    "I love the slide.",
+    "I like playing football."
+   ],
+   "La masă vorbim despre mâncare."
+  ],
+  [
+   "Spui ce-ți place în parc. Care e potrivit?",
+   "I like the swings.",
+   [
+    "I like carrots.",
+    "I don’t like cake.",
+    "I like the blue dress."
+   ],
+   "Leagănele sunt în parc."
+  ],
+  [
+   "Spui ce-ți place la cumpărături. Care e potrivit?",
+   "I like the blue dress.",
+   [
+    "I like the slide.",
+    "I love ice cream.",
+    "I don’t like the rain."
+   ],
+   "La cumpărături alegem haine."
+  ],
+  [
+   "Ce înseamnă I like playing football?",
+   "Îmi place să joc fotbal.",
+   [
+    "Îmi place să privesc fotbal.",
+    "Nu-mi place fotbalul.",
+    "Joc fotbal acum."
+   ],
+   "Playing = a juca."
+  ],
+  [
+   "Care cuvânt e de prisos: pizza, cake, fish, slide?",
+   "slide",
+   [
+    "pizza",
+    "cake",
+    "fish"
+   ],
+   "Slide e tobogan."
+  ],
+  [
+   "Care cuvânt e de prisos: swings, slide, park, carrots?",
+   "carrots",
+   [
+    "swings",
+    "slide",
+    "park"
+   ],
+   "Morcovii sunt mâncare."
+  ],
+  [
+   "Răspunde adevărat: Do you like the rain? (Nu-ți place ploaia)",
+   "No, I don’t.",
+   [
+    "Yes, I do.",
+    "No, I am not.",
+    "Yes, I don’t."
+   ],
+   "No, I don’t."
+  ],
+  [
+   "Ce înseamnă Mum likes carrots?",
+   "Mamei îi plac morcovii.",
+   [
+    "Mamei nu-i plac morcovii.",
+    "Mama are morcovi.",
+    "Mama gătește morcovi."
+   ],
+   "Likes = îi place."
+  ],
+  [
+   "Ce înseamnă Dad likes the rain?",
+   "Tatei îi place ploaia.",
+   [
+    "Tatei nu-i place deloc ploaia.",
+    "Tata stă în ploaie.",
+    "Tata se teme de ploaie."
+   ],
+   "Likes = îi place."
+  ],
+  [
+   "Do you like...? se răspunde cu Yes, I do sau No, I don’t.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Răspunsuri scurte."
+  ],
+  [
+   "Tom like pizza este corect.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Corect: Tom likes pizza."
+  ],
+  [
+   "I love ice cream înseamnă că îmi place puțin înghețata.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "I love = ador."
+  ],
+  [
+   "Ce spune un copil care adoră toboganul?",
+   "I love the slide!",
+   [
+    "I don’t like the slide.",
+    "I like the swings.",
+    "Do you like the slide?"
+   ],
+   "I love = ador."
+  ],
+  [
+   "Ce spune un copil căruia nu-i plac leagănele?",
+   "I don’t like the swings.",
+   [
+    "I love the swings!",
+    "I like the swings.",
+    "The swings don’t like me."
+   ],
+   "I don’t like."
+  ],
+  [
+   "Ce i-ai răspunde la Do you like ice cream?, dacă o adori?",
+   "Yes, I do. I love ice cream!",
+   [
+    "No, I don’t. I love ice cream!",
+    "Yes, I am ice cream.",
+    "No, I do."
+   ],
+   "Da, și o ador."
+  ],
+  [
+   "Ce i-ai răspunde la Do you like carrots?, dacă nu-ți plac?",
+   "No, I don’t.",
+   [
+    "Yes, I do.",
+    "No, I like carrots.",
+    "Yes, I don’t."
+   ],
+   "Nu-mi plac."
+  ],
+  [
+   "Ce înseamnă I like the blue dress, but I don’t like the yellow dress?",
+   "Îmi place rochia albastră, dar nu pe cea galbenă.",
+   [
+    "Îmi plac amândouă rochiile.",
+    "Nu-mi place nicio rochie.",
+    "Îmi place rochia galbenă."
+   ],
+   "But = dar."
+  ],
+  [
+   "Ce înseamnă Mum likes ice cream?",
+   "Mamei îi place înghețata.",
+   [
+    "Mama nu are înghețată.",
+    "Mama face înghețată.",
+    "Mamei nu-i place înghețata."
+   ],
+   "Likes = îi place."
+  ],
+  [
+   "Ce înseamnă I love cake?",
+   "Ador tortul.",
+   [
+    "Nu-mi place tortul.",
+    "Am un tort.",
+    "Fac un tort."
+   ],
+   "I love = ador."
+  ],
+  [
+   "Ce răspunzi la Do you like the swings? dacă îți plac?",
+   "Yes, I do.",
+   [
+    "No, I don’t.",
+    "Yes, I am.",
+    "Here you are."
+   ],
+   "Răspuns scurt: da."
+  ],
+  [
+   "Ce răspunzi la Do you like pizza? dacă nu-ți place?",
+   "No, I don’t.",
+   [
+    "Yes, I do.",
+    "No, I am not.",
+    "Yes, please."
+   ],
+   "Răspuns scurt: nu."
+  ],
+  [
+   "Dan ___ the slide. (îi place)",
+   "likes",
+   [
+    "like",
+    "liking",
+    "is like"
+   ],
+   "Despre Dan: likes."
+  ],
+  [
+   "We ___ the park. (ne place)",
+   "like",
+   [
+    "likes",
+    "liking",
+    "is like"
+   ],
+   "Cu we: like."
+  ],
+  [
+   "Ce înseamnă I like the park?",
+   "Îmi place parcul.",
+   [
+    "Nu-mi place parcul.",
+    "Sunt în parc.",
+    "Ador leagănele."
+   ],
+   "Park = parc."
+  ],
+  [
+   "Ce cuvânt lipsește: I ___ ice cream! (ador)",
+   "love",
+   [
+    "likes",
+    "don’t",
+    "do"
+   ],
+   "I love = ador."
+  ]
+ ],
+ "greu": [
+  [
+   "Ce greșeală e în „Tom like ice cream.”?",
+   "lipsește S: likes",
+   [
+    "trebuia I like",
+    "trebuia ice creams",
+    "nu e nicio greșeală"
+   ],
+   "Despre Tom: likes."
+  ],
+  [
+   "Ce greșeală e în „I likes the slide.”?",
+   "cu I nu punem S: like",
+   [
+    "trebuia slides, la plural",
+    "trebuia Tom",
+    "nu e nicio greșeală"
+   ],
+   "I like."
+  ],
+  [
+   "Ce greșeală e în „Do you like fish? Yes, I am.”?",
+   "trebuia Yes, I do.",
+   [
+    "trebuia Yes, I like.",
+    "trebuia No, I am.",
+    "nu e nicio greșeală"
+   ],
+   "Răspundem cu do."
+  ],
+  [
+   "Ce greșeală e în „Do you like cake? No, I not.”?",
+   "trebuia No, I don’t.",
+   [
+    "trebuia No, I am.",
+    "trebuia Yes, I not.",
+    "nu e nicio greșeală aici"
+   ],
+   "No, I don’t."
+  ],
+  [
+   "Ordonează: like / you / Do / pizza",
+   "Do you like pizza?",
+   [
+    "You do like pizza?",
+    "Like you do pizza?",
+    "Pizza do you like?"
+   ],
+   "Do you like...?"
+  ],
+  [
+   "Ordonează: don’t / I / carrots / like",
+   "I don’t like carrots.",
+   [
+    "I like don’t carrots.",
+    "Don’t I like carrots.",
+    "Carrots I don’t like."
+   ],
+   "I don’t like carrots."
+  ],
+  [
+   "Ordonează: likes / Ana / swings / the",
+   "Ana likes the swings.",
+   [
+    "Ana the swings likes.",
+    "Likes Ana the swings.",
+    "The swings Ana likes."
+   ],
+   "Subiect + likes + lucru."
+  ],
+  [
+   "Ordonează: love / I / slide / the",
+   "I love the slide.",
+   [
+    "I the slide love.",
+    "Love I the slide.",
+    "The slide I love."
+   ],
+   "I love the slide."
+  ],
+  [
+   "Tradu: Nu-mi place peștele, dar ador pizza.",
+   "I don’t like fish, but I love pizza.",
+   [
+    "I like fish, but I don’t like pizza.",
+    "I love fish, but I don’t like pizza.",
+    "I don’t like pizza, but I love fish."
+   ],
+   "Atenție la ordinea cuvintelor."
+  ],
+  [
+   "Tradu: Lui Tom îi plac leagănele.",
+   "Tom likes the swings.",
+   [
+    "Tom like the swings.",
+    "Tom likes the slide.",
+    "I like the swings a lot."
+   ],
+   "Despre Tom: likes."
+  ],
+  [
+   "Tradu: Îți place înghețata?",
+   "Do you like ice cream?",
+   [
+    "You like ice cream?",
+    "Do you love ice cream?",
+    "Are you like ice cream?"
+   ],
+   "Do you like...?"
+  ],
+  [
+   "Tradu: Îmi place să joc fotbal în parc.",
+   "I like playing football in the park.",
+   [
+    "I like the park, not football.",
+    "I don’t like football in the park.",
+    "I love the slide in the park."
+   ],
+   "Playing football = să joc fotbal."
+  ],
+  [
+   "Ana: Do you like carrots? Tom: No, I don’t. I like apples. Ce îi place lui Tom?",
+   "merele",
+   [
+    "morcovii",
+    "peștele",
+    "tortul"
+   ],
+   "I like apples."
+  ],
+  [
+   "Ana: Do you like carrots? Tom: No, I don’t. I like apples. Ce nu-i place lui Tom?",
+   "morcovii",
+   [
+    "merele",
+    "înghețata",
+    "pizza"
+   ],
+   "No, I don’t (carrots)."
+  ],
+  [
+   "Mara: I love the slide. I like the swings. I don’t like the rain. Ce îi place cel mai mult?",
+   "toboganul",
+   [
+    "leagănele",
+    "ploaia",
+    "parcul"
+   ],
+   "Love e cel mai tare."
+  ],
+  [
+   "Dan spune: My sister likes cake. I don’t like cake. Cui îi place tortul?",
+   "surorii lui Dan",
+   [
+    "lui Dan",
+    "amândurora",
+    "nimănui"
+   ],
+   "Sister likes cake."
+  ],
+  [
+   "Ce întrebare are răspunsul Yes, I do. I love the swings!?",
+   "Do you like the swings?",
+   [
+    "Do you like the rain?",
+    "What is your name, please?",
+    "How old are you?"
+   ],
+   "Răspunsul vorbește despre leagăne."
+  ],
+  [
+   "Ce întrebare are răspunsul No, I don’t. I don’t like fish.?",
+   "Do you like fish?",
+   [
+    "Do you like pizza?",
+    "Do you have a fish?",
+    "Are you a fish?"
+   ],
+   "Răspunsul e despre pește."
+  ],
+  [
+   "Care răspuns se potrivește la Do you like pizza?",
+   "Yes, I do. I like pizza a lot.",
+   [
+    "Yes, I am pizza, thank you.",
+    "No, I do.",
+    "Yes, I don’t like pizza."
+   ],
+   "Yes, I do + explicație."
+  ],
+  [
+   "Care e o propoziție despre parc?",
+   "I love the slide.",
+   [
+    "I don’t like fish.",
+    "I like the blue dress.",
+    "I love ice cream."
+   ],
+   "Slide e în parc."
+  ],
+  [
+   "Care e o propoziție despre cumpărături?",
+   "I don’t like the yellow dress.",
+   [
+    "I like the swings.",
+    "I like carrots and apples.",
+    "I don’t like the rain."
+   ],
+   "Alegem haine la magazin."
+  ],
+  [
+   "Care e o propoziție despre masă?",
+   "I don’t like carrots.",
+   [
+    "I love the slide.",
+    "I like the blue dress.",
+    "I like playing football."
+   ],
+   "Morcovii sunt mâncare."
+  ],
+  [
+   "Completează despre tine și Tom: I like pizza and Tom ___ pizza too.",
+   "likes",
+   [
+    "like",
+    "liking",
+    "is like"
+   ],
+   "Despre Tom: likes."
+  ],
+  [
+   "Completează: My mum ___ the swings. (îi plac)",
+   "likes",
+   [
+    "like",
+    "liking",
+    "is like"
+   ],
+   "Despre mama: likes."
+  ],
+  [
+   "Completează: Do you like apples? – Yes, I ___. I love apples!",
+   "do",
+   [
+    "am",
+    "like",
+    "does"
+   ],
+   "Yes, I do."
+  ],
+  [
+   "Care pereche e corectă?",
+   "I like – îmi place",
+   [
+    "I like – nu-mi place",
+    "I love – nu-mi place",
+    "I don’t like – ador"
+   ],
+   "I like = îmi place."
+  ],
+  [
+   "Care pereche e greșită?",
+   "the slide – leagănele",
+   [
+    "the swings – leagănele",
+    "the slide – toboganul",
+    "the rain – ploaia"
+   ],
+   "Slide = tobogan."
+  ],
+  [
+   "Câte lucruri îi plac lui Tom? I like pizza. I love cake. I don’t like fish.",
+   "two",
+   [
+    "three",
+    "one",
+    "four"
+   ],
+   "Pizza și cake."
+  ],
+  [
+   "Câte lucruri nu-i plac Anei? I don’t like fish. I don’t like carrots. I like cake.",
+   "two",
+   [
+    "one",
+    "three",
+    "four"
+   ],
+   "Fish și carrots."
+  ],
+  [
+   "Un prieten spune I love ice cream! Ce îi cumperi cadou?",
+   "o înghețată",
+   [
+    "un pește",
+    "morcovi",
+    "o umbrelă de ploaie"
+   ],
+   "Îi place foarte mult înghețata."
+  ],
+  [
+   "Un prieten spune I don’t like the rain. Ce zi preferă?",
+   "o zi cu soare",
+   [
+    "o zi cu ploaie",
+    "o zi cu furtună",
+    "o zi cu nori de ploaie"
+   ],
+   "Nu-i place ploaia."
+  ],
+  [
+   "Ce face cuvântul don’t în I don’t like?",
+   "schimbă sensul în negativ",
+   [
+    "arată că ador ceva",
+    "arată o întrebare",
+    "nu schimbă nimic"
+   ],
+   "Don’t = nu."
+  ],
+  [
+   "Ce face cuvântul Do în Do you like...?",
+   "arată că e o întrebare",
+   [
+    "arată că e o negație",
+    "înseamnă a face un lucru",
+    "nu are rol"
+   ],
+   "Do începe întrebarea."
+  ],
+  [
+   "Feni încheie: I like, I don’t like, I love. Cum răspundem scurt la Do you like...?",
+   "Yes, I do sau No, I don’t",
+   [
+    "Yes, I am sau No, I am not",
+    "Yes, I like sau No, I like",
+    "Here you are"
+   ],
+   "Răspunsuri scurte cu do."
+  ],
+  [
+   "Tradu: Ador toboganul, dar nu-mi place ploaia.",
+   "I love the slide, but I don’t like the rain.",
+   [
+    "I like the rain, but I don’t like the slide.",
+    "I don’t like the slide, but I love the rain.",
+    "I love the rain and the slide."
+   ],
+   "But = dar."
+  ],
+  [
+   "Tradu: Anei îi place rochia albastră.",
+   "Ana likes the blue dress.",
+   [
+    "Ana like the blue dress.",
+    "Ana likes the yellow dress.",
+    "I like the blue dress."
+   ],
+   "Despre Ana: likes."
+  ],
+  [
+   "Tradu: Nu-mi plac morcovii.",
+   "I don’t like carrots.",
+   [
+    "I like carrots.",
+    "I love carrots.",
+    "I don’t like apples."
+   ],
+   "Carrots = morcovi."
+  ],
+  [
+   "Ordonează: you / the / Do / like / swings",
+   "Do you like the swings?",
+   [
+    "You do like the swings?",
+    "Do the swings you like?",
+    "Like you the swings do?"
+   ],
+   "Do you like...?"
+  ],
+  [
+   "Ordonează: football / I / playing / like",
+   "I like playing football.",
+   [
+    "I playing like football.",
+    "Football I like playing.",
+    "I like football playing."
+   ],
+   "I like playing football."
+  ],
+  [
+   "Ce greșeală e în „Tom likes the swing and I likes the slide.”?",
+   "I likes: trebuia I like",
+   [
+    "Tom likes: trebuia Tom like",
+    "slide e greșit",
+    "nu e nicio greșeală"
+   ],
+   "Cu I, fără S."
+  ],
+  [
+   "Care propoziție e corectă?",
+   "Ana likes the slide and I like the swings.",
+   [
+    "Ana like the slide and I likes the swings.",
+    "Ana likes the slide and I likes the swings.",
+    "Ana like the slide and I like the swings."
+   ],
+   "Ana likes, I like."
+  ],
+  [
+   "Ana spune: I like apples. I love ice cream. I don’t like fish. Ce aduci la petrecere pentru ea?",
+   "ice cream",
+   [
+    "fish",
+    "carrots",
+    "rain"
+   ],
+   "Îi place cel mai mult înghețata."
+  ],
+  [
+   "Tom: I don’t like the rain. I love the slide. Unde vrea să meargă Tom când e soare?",
+   "în parc",
+   [
+    "la piața de pește",
+    "acasă, la geam",
+    "nicăieri"
+   ],
+   "Îi place toboganul din parc."
+  ],
+  [
+   "Câte propoziții sunt negative? I like cake. I don’t like fish. I love pizza. I don’t like carrots.",
+   "two",
+   [
+    "one",
+    "three",
+    "four"
+   ],
+   "Două au don’t."
+  ],
+  [
+   "Câte propoziții arată că ador ceva? I love cake. I like fish. I love the slide.",
+   "two",
+   [
+    "one",
+    "three",
+    "zero"
+   ],
+   "Două au love."
+  ],
+  [
+   "Ce întrebare ai pune ca să afli dacă unei prietene îi place parcul?",
+   "Do you like the park?",
+   [
+    "Do you park?",
+    "Are you the park?",
+    "Is you like the park?"
+   ],
+   "Do you like...?"
+  ],
+  [
+   "Ce răspuns e politicos și complet la Do you like fish?",
+   "No, I don’t. I like pizza.",
+   [
+    "No! Fish is bad!",
+    "No, I am not fish.",
+    "Yes, I don’t."
+   ],
+   "Spunem nu și ce ne place."
+  ],
+  [
+   "Ce înseamnă I like the swings and the slide?",
+   "Îmi plac leagănele și toboganul.",
+   [
+    "Nu-mi plac leagănele.",
+    "Îmi place doar toboganul.",
+    "Ador parcul."
+   ],
+   "And = și."
+  ],
+  [
+   "Ce cuvânt arată o întrebare: Do sau Don’t?",
+   "Do",
+   [
+    "Don’t",
+    "Love",
+    "Like"
+   ],
+   "Do you like...?"
+  ],
+  [
+   "Ce cuvânt arată negația: Do sau Don’t?",
+   "Don’t",
+   [
+    "Do",
+    "Love",
+    "Likes"
+   ],
+   "I don’t like."
+  ],
+  [
+   "Ce i-ai spune lui Feni că îți place cel mai mult în parc?",
+   "I love the swings!",
+   [
+    "I don’t like the swings.",
+    "Do you like the swings?",
+    "The swings like me."
+   ],
+   "I love = ador."
+  ]
+ ]
+}

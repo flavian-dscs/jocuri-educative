@@ -1,0 +1,1552 @@
+{
+ "id": "3-limba-moderna-sarbatori-in-familie",
+ "titlu": "Sărbători în familie: ziua de naștere și Crăciunul",
+ "clasa": 3,
+ "materie": "limba-moderna",
+ "usor": [
+  [
+   "Ce înseamnă birthday?",
+   "ziua de naștere",
+   [
+    "Crăciunul",
+    "petrecerea de Anul Nou",
+    "tortul"
+   ],
+   "Birthday = zi de naștere."
+  ],
+  [
+   "Ce înseamnă birthday party?",
+   "petrecere de ziua de naștere",
+   [
+    "tort de ziua de naștere",
+    "cadou de Crăciun",
+    "colind"
+   ],
+   "Party = petrecere."
+  ],
+  [
+   "Ce înseamnă birthday cake?",
+   "tort aniversar",
+   [
+    "lumânare",
+    "balon",
+    "cadou"
+   ],
+   "Cake = tort."
+  ],
+  [
+   "Ce înseamnă candles?",
+   "lumânări",
+   [
+    "baloane",
+    "cadouri",
+    "colinde"
+   ],
+   "Candles = lumânări."
+  ],
+  [
+   "Ce înseamnă balloons?",
+   "baloane",
+   [
+    "lumânări",
+    "tort",
+    "colinde"
+   ],
+   "Balloons = baloane."
+  ],
+  [
+   "Ce înseamnă presents?",
+   "cadouri",
+   [
+    "baloane",
+    "lumânări",
+    "prăjituri"
+   ],
+   "Presents = cadouri."
+  ],
+  [
+   "Ce înseamnă carols?",
+   "colinde",
+   [
+    "cadouri",
+    "brazi",
+    "lumânări"
+   ],
+   "Carols = colinde."
+  ],
+  [
+   "Ce înseamnă Christmas tree?",
+   "brad de Crăciun",
+   [
+    "Moș Crăciun",
+    "cadou de Crăciun",
+    "colind"
+   ],
+   "Tree = copac, brad."
+  ],
+  [
+   "Cine este Father Christmas?",
+   "Moș Crăciun",
+   [
+    "un bunic oarecare",
+    "un brad",
+    "un colindător"
+   ],
+   "Father Christmas sau Santa."
+  ],
+  [
+   "Moș Crăciun se spune...",
+   "Father Christmas",
+   [
+    "Merry Christmas",
+    "Christmas tree",
+    "Happy birthday"
+   ],
+   "Sau, mai simplu, Santa."
+  ],
+  [
+   "Cum i se mai spune lui Father Christmas?",
+   "Santa",
+   [
+    "Sandy",
+    "Carol",
+    "Candle"
+   ],
+   "Santa = Moș Crăciun."
+  ],
+  [
+   "🎁 Presents înseamnă...",
+   "cadouri",
+   [
+    "baloane",
+    "lumânări",
+    "colinde"
+   ],
+   "🎁 = present."
+  ],
+  [
+   "🎈 Balloons înseamnă...",
+   "baloane",
+   [
+    "tort",
+    "colinde",
+    "cadouri"
+   ],
+   "🎈 = balloon."
+  ],
+  [
+   "🕯️ Candles înseamnă...",
+   "lumânări",
+   [
+    "baloane",
+    "cadouri",
+    "brazi"
+   ],
+   "🕯️ = candle."
+  ],
+  [
+   "🎂 Cum se spune tort aniversar?",
+   "birthday cake",
+   [
+    "birthday party",
+    "Christmas tree",
+    "birthday candle"
+   ],
+   "Birthday cake."
+  ],
+  [
+   "🎄 Cum se spune brad de Crăciun?",
+   "Christmas tree",
+   [
+    "Christmas cake",
+    "Father Christmas",
+    "birthday tree"
+   ],
+   "Christmas tree."
+  ],
+  [
+   "Ce cântăm la ziua de naștere?",
+   "Happy birthday to you!",
+   [
+    "Merry Christmas, Santa!",
+    "Blow out the tree!",
+    "We sing carols!"
+   ],
+   "Toți cântă Happy birthday."
+  ],
+  [
+   "Ce înseamnă Blow out the candles!?",
+   "Suflă în lumânări!",
+   [
+    "Aprinde lumânările!",
+    "Taie tortul!",
+    "Deschide cadourile!"
+   ],
+   "Blow out = a stinge suflând."
+  ],
+  [
+   "Ce înseamnă Happy birthday!?",
+   "La mulți ani! (de ziua ta)",
+   [
+    "Crăciun fericit!",
+    "La revedere!",
+    "Bună dimineața!"
+   ],
+   "Urarea de ziua de naștere."
+  ],
+  [
+   "Ce înseamnă Merry Christmas!?",
+   "Crăciun fericit!",
+   [
+    "La mulți ani de ziua ta!",
+    "An Nou fericit, mâine!",
+    "Bună seara!"
+   ],
+   "Urarea de Crăciun."
+  ],
+  [
+   "Ce înseamnă When is your birthday?",
+   "Când e ziua ta?",
+   [
+    "Câți ani ai?",
+    "Unde e petrecerea?",
+    "Ce cadou vrei?"
+   ],
+   "When = când."
+  ],
+  [
+   "Ziua ta e în mai. Ce răspunzi?",
+   "My birthday is in May.",
+   [
+    "My birthday is in June.",
+    "Happy birthday in May.",
+    "I’m May."
+   ],
+   "In May = în mai."
+  ],
+  [
+   "Ziua ta e în iunie. Ce răspunzi?",
+   "My birthday is in June.",
+   [
+    "My birthday is in May.",
+    "I’m June.",
+    "Merry June!"
+   ],
+   "In June = în iunie."
+  ],
+  [
+   "Cum se spune luna „mai”?",
+   "May",
+   [
+    "March",
+    "June",
+    "Mai"
+   ],
+   "Mai = May."
+  ],
+  [
+   "Cum se spune luna „decembrie”?",
+   "December",
+   [
+    "September",
+    "November",
+    "Decembrie"
+   ],
+   "Decembrie = December."
+  ],
+  [
+   "Cum se spune luna „ianuarie”?",
+   "January",
+   [
+    "June",
+    "July",
+    "Ianuarie"
+   ],
+   "Ianuarie = January."
+  ],
+  [
+   "Cum se spune luna „martie”?",
+   "March",
+   [
+    "May",
+    "Martie",
+    "Marș"
+   ],
+   "Martie = March."
+  ],
+  [
+   "Cum se spune luna „iunie”?",
+   "June",
+   [
+    "July",
+    "January",
+    "Iunie"
+   ],
+   "Iunie = June."
+  ],
+  [
+   "Lunile în engleză se scriu mereu cu literă...",
+   "mare",
+   [
+    "mică",
+    "înclinată",
+    "colorată"
+   ],
+   "January, May, December."
+  ],
+  [
+   "Ce facem de Crăciun cu bradul?",
+   "îl împodobim",
+   [
+    "îl tăiem în bucăți",
+    "îl ascundem",
+    "îl stingem"
+   ],
+   "We decorate the Christmas tree."
+  ],
+  [
+   "Ce înseamnă We decorate the Christmas tree?",
+   "Împodobim bradul de Crăciun.",
+   [
+    "Cumpărăm bradul.",
+    "Desenăm un brad.",
+    "Cântăm lângă brad."
+   ],
+   "Decorate = a împodobi."
+  ],
+  [
+   "Ce înseamnă We sing carols?",
+   "Cântăm colinde.",
+   [
+    "Ascultăm colinde.",
+    "Scriem colinde.",
+    "Dansăm la colinde."
+   ],
+   "Sing = a cânta."
+  ],
+  [
+   "Cine aduce cadouri sub brad?",
+   "Santa",
+   [
+    "the candles",
+    "the balloons",
+    "the carols"
+   ],
+   "Moș Crăciun aduce cadouri."
+  ],
+  [
+   "Unde pune Santa cadourile?",
+   "sub brad",
+   [
+    "pe tort",
+    "în baloane",
+    "în lumânări"
+   ],
+   "Sub brad."
+  ],
+  [
+   "🎄 Cum spui: împodobim bradul?",
+   "We decorate the Christmas tree.",
+   [
+    "We blow out the candles.",
+    "We sing carols.",
+    "We eat the cake."
+   ],
+   "Decorate = a împodobi."
+  ],
+  [
+   "Cine este profesorul din lecție?",
+   "Feni",
+   [
+    "Iepu",
+    "Cifo",
+    "Ursi"
+   ],
+   "Feni ne învață engleza."
+  ],
+  [
+   "Care e sărbătoarea preferată a copilului din lecție?",
+   "Crăciunul",
+   [
+    "ziua de naștere",
+    "Paștele",
+    "1 Iunie"
+   ],
+   "„Crăciunul e sărbătoarea mea preferată!”"
+  ],
+  [
+   "În ce lună e ziua copilului din lecție?",
+   "June",
+   [
+    "May",
+    "March",
+    "December"
+   ],
+   "„My birthday is in June!”"
+  ],
+  [
+   "Câți ani are azi copilul din lecție?",
+   "nouă",
+   [
+    "zece",
+    "opt",
+    "unsprezece"
+   ],
+   "„I’m nine today!”"
+  ],
+  [
+   "Ce urare îi spune copilul mamei de Crăciun?",
+   "Merry Christmas, Mum!",
+   [
+    "Happy birthday, Mum!",
+    "Good morning, Mum!",
+    "Goodbye, Mum!"
+   ],
+   "Merry Christmas!"
+  ],
+  [
+   "Ziua de naștere și Crăciunul se petrec cu familia.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Sunt sărbători în familie."
+  ],
+  [
+   "Candles înseamnă baloane.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Candles = lumânări."
+  ],
+  [
+   "Ce avem pe tortul aniversar?",
+   "lumânări",
+   [
+    "baloane",
+    "colinde",
+    "brazi"
+   ],
+   "Candles pe birthday cake."
+  ],
+  [
+   "Ce umflăm la petrecere?",
+   "baloane",
+   [
+    "lumânări",
+    "cadouri",
+    "colinde"
+   ],
+   "Balloons."
+  ],
+  [
+   "Ce primim de ziua noastră?",
+   "cadouri",
+   [
+    "colinde",
+    "brazi",
+    "lumânări de Crăciun"
+   ],
+   "Presents."
+  ],
+  [
+   "Ce face sărbătoritul după cântec?",
+   "suflă în lumânări",
+   [
+    "împodobește bradul",
+    "cântă colinde",
+    "pleacă acasă"
+   ],
+   "Blow out the candles!"
+  ],
+  [
+   "Ce strigă prietenii la tort?",
+   "Blow out the candles!",
+   [
+    "Merry Christmas, Santa!",
+    "We sing carols!",
+    "Decorate the tree!"
+   ],
+   "Suflă în lumânări!"
+  ],
+  [
+   "Care cuvânt ține de Crăciun?",
+   "carols",
+   [
+    "candles pe tort",
+    "birthday cake",
+    "birthday party"
+   ],
+   "Colindele sunt de Crăciun."
+  ],
+  [
+   "Care cuvânt ține de ziua de naștere?",
+   "birthday cake",
+   [
+    "Christmas tree",
+    "carols",
+    "Father Christmas"
+   ],
+   "Tortul aniversar."
+  ],
+  [
+   "Ce înseamnă Santa brings presents?",
+   "Moș Crăciun aduce cadouri.",
+   [
+    "Moș Crăciun cântă colinde.",
+    "Moș Crăciun cumpără un brad.",
+    "Moș Crăciun suflă în lumânări."
+   ],
+   "Brings = aduce."
+  ],
+  [
+   "Ce înseamnă at home?",
+   "acasă",
+   [
+    "la școală",
+    "în parc",
+    "la bunici, departe"
+   ],
+   "At home = acasă."
+  ]
+ ],
+ "normal": [
+  [
+   "Ce se potrivește cu ziua de naștere?",
+   "cake, candles, balloons",
+   [
+    "tree, carols and Santa",
+    "carols, candles and a tree",
+    "Santa, cake and carols"
+   ],
+   "Toate țin de petrecere."
+  ],
+  [
+   "Ce se potrivește cu Crăciunul?",
+   "tree, carols, Santa",
+   [
+    "cake, candles, balloons",
+    "balloons, party, cake",
+    "candles, Happy birthday, cake"
+   ],
+   "Toate țin de Crăciun."
+  ],
+  [
+   "Care cuvânt e de prisos: cake, candles, balloons, carols?",
+   "carols",
+   [
+    "cake",
+    "candles",
+    "balloons"
+   ],
+   "Colindele sunt de Crăciun."
+  ],
+  [
+   "Care cuvânt e de prisos: tree, carols, Santa, candles?",
+   "candles",
+   [
+    "tree",
+    "carols",
+    "Santa Claus"
+   ],
+   "Lumânările sunt pe tort (în lecție)."
+  ],
+  [
+   "Care cuvânt e de prisos: January, May, June, party?",
+   "party",
+   [
+    "January",
+    "May",
+    "June"
+   ],
+   "Party nu e o lună."
+  ],
+  [
+   "Completează: Happy ___ to you!",
+   "birthday",
+   [
+    "Christmas",
+    "carols",
+    "party"
+   ],
+   "Happy birthday to you!"
+  ],
+  [
+   "Completează: Merry ___!",
+   "Christmas",
+   [
+    "birthday",
+    "candles",
+    "party"
+   ],
+   "Merry Christmas!"
+  ],
+  [
+   "Completează: Blow ___ the candles!",
+   "out",
+   [
+    "on",
+    "off",
+    "in"
+   ],
+   "Blow out = a sufla, a stinge."
+  ],
+  [
+   "Completează: We ___ the Christmas tree.",
+   "decorate",
+   [
+    "blow out",
+    "sing",
+    "eat"
+   ],
+   "Decorate = a împodobi."
+  ],
+  [
+   "Completează: We sing ___.",
+   "carols",
+   [
+    "candles",
+    "presents",
+    "trees"
+   ],
+   "Cântăm colinde."
+  ],
+  [
+   "Completează: When is your ___?",
+   "birthday",
+   [
+    "Christmas tree",
+    "candle",
+    "present"
+   ],
+   "When is your birthday?"
+  ],
+  [
+   "Completează: My birthday is ___ May.",
+   "in",
+   [
+    "on",
+    "at",
+    "is"
+   ],
+   "In May = în mai."
+  ],
+  [
+   "Completează: Santa brings ___.",
+   "presents",
+   [
+    "carols",
+    "candles",
+    "Christmas trees"
+   ],
+   "Moș Crăciun aduce cadouri."
+  ],
+  [
+   "Ana: At Christmas, my family is at home. Unde e familia Anei de Crăciun?",
+   "acasă",
+   [
+    "la mare",
+    "la munte",
+    "la școală"
+   ],
+   "At home = acasă."
+  ],
+  [
+   "Ana: We decorate the tree and we sing carols. Ce face familia Anei de Crăciun?",
+   "împodobește bradul și cântă colinde",
+   [
+    "suflă în lumânări și mănâncă tort",
+    "merge la mare cu prietenii",
+    "umflă baloane și cântă Happy birthday"
+   ],
+   "Decorate the tree, sing carols."
+  ],
+  [
+   "Ce înseamnă tot textul: Santa brings presents!?",
+   "Moș Crăciun aduce cadouri!",
+   [
+    "Moș Crăciun cântă colinde!",
+    "Moș Crăciun împodobește bradul!",
+    "Moș Crăciun are baloane!"
+   ],
+   "Brings = aduce."
+  ],
+  [
+   "Cum întrebi un prieten când e ziua lui?",
+   "When is your birthday?",
+   [
+    "How old are you, Tom?",
+    "What time is it?",
+    "How much is the cake?"
+   ],
+   "When = când."
+  ],
+  [
+   "Prietenul spune: My birthday is in December. Când e ziua lui?",
+   "în decembrie",
+   [
+    "în septembrie",
+    "în noiembrie",
+    "în mai"
+   ],
+   "December = decembrie."
+  ],
+  [
+   "Prietena spune: My birthday is in March. Când e ziua ei?",
+   "în martie",
+   [
+    "în mai",
+    "în iunie",
+    "în ianuarie"
+   ],
+   "March = martie."
+  ],
+  [
+   "Ce înseamnă I’m nine today!?",
+   "Azi împlinesc nouă ani!",
+   [
+    "Azi e ora nouă fix!",
+    "Am nouă cadouri azi!",
+    "Sunt al nouălea în rând!"
+   ],
+   "I’m nine = am nouă ani."
+  ],
+  [
+   "Ce înseamnă Merry Christmas, Dad!?",
+   "Crăciun fericit, tată!",
+   [
+    "La mulți ani, tată drag!",
+    "Bună dimineața, tată!",
+    "Mulțumesc mult, tată!"
+   ],
+   "Urare de Crăciun."
+  ],
+  [
+   "Ce urare spui de ziua unui prieten?",
+   "Happy birthday!",
+   [
+    "Merry Christmas!",
+    "Good night!",
+    "Goodbye!"
+   ],
+   "Happy birthday!"
+  ],
+  [
+   "Ce urare spui pe 25 decembrie?",
+   "Merry Christmas!",
+   [
+    "Happy birthday!",
+    "Good morning, May!",
+    "Blow out the candles!"
+   ],
+   "Merry Christmas!"
+  ],
+  [
+   "Câte lumânări pui pe tortul cuiva care împlinește 9 ani?",
+   "nine candles",
+   [
+    "nineteen candles",
+    "ninety candles",
+    "nine balloons"
+   ],
+   "Câte una pentru fiecare an."
+  ],
+  [
+   "Câte lumânări pui pe tortul cuiva care împlinește 10 ani?",
+   "ten candles",
+   [
+    "twenty candles",
+    "ten presents",
+    "two candles"
+   ],
+   "Ten candles."
+  ],
+  [
+   "Ce faci cu baloanele la petrecere?",
+   "decorăm camera",
+   [
+    "le mâncăm la desert",
+    "le aprindem",
+    "le cântăm cu toții"
+   ],
+   "Baloanele împodobesc."
+  ],
+  [
+   "Ce faci cu cadourile?",
+   "le deschidem",
+   [
+    "le stingem suflând",
+    "le cântăm",
+    "le împodobim cu lumânări"
+   ],
+   "Presents se deschid."
+  ],
+  [
+   "Lunile se scriu cu literă mare: January, May, June.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "În engleză, mereu cu literă mare."
+  ],
+  [
+   "De Crăciun, suflăm în lumânări pe tort.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Asta facem de ziua de naștere."
+  ],
+  [
+   "Carols înseamnă colinde.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "We sing carols."
+  ],
+  [
+   "Care propoziție e despre ziua de naștere?",
+   "We blow out the candles.",
+   [
+    "We decorate the tree.",
+    "We sing carols at home.",
+    "Santa brings presents."
+   ],
+   "Lumânările de pe tort."
+  ],
+  [
+   "Care propoziție e despre Crăciun?",
+   "We sing carols.",
+   [
+    "We blow out the candles.",
+    "Happy birthday to you!",
+    "We eat birthday cake."
+   ],
+   "Colindele."
+  ],
+  [
+   "Care propoziție e scrisă corect?",
+   "My birthday is in May.",
+   [
+    "My birthday is in Mai.",
+    "My Birthday in May is.",
+    "My birthday is May in."
+   ],
+   "Lunile cu literă mare."
+  ],
+  [
+   "Ce lună vine după May?",
+   "June",
+   [
+    "March",
+    "January",
+    "December"
+   ],
+   "Mai, iunie."
+  ],
+  [
+   "Ce lună vine prima în an?",
+   "January",
+   [
+    "December",
+    "May",
+    "March"
+   ],
+   "Ianuarie e prima lună."
+  ],
+  [
+   "Ce lună vine ultima în an?",
+   "December",
+   [
+    "January",
+    "June",
+    "November"
+   ],
+   "Decembrie e ultima."
+  ],
+  [
+   "În ce lună e Crăciunul?",
+   "December",
+   [
+    "January",
+    "June",
+    "May"
+   ],
+   "25 decembrie."
+  ],
+  [
+   "Ce înseamnă tree?",
+   "copac, brad",
+   [
+    "tort aniversar",
+    "cadou",
+    "colind"
+   ],
+   "Christmas tree = brad de Crăciun."
+  ],
+  [
+   "Ce înseamnă party?",
+   "petrecere",
+   [
+    "tort aniversar",
+    "cadou",
+    "colind"
+   ],
+   "Birthday party."
+  ],
+  [
+   "Ce înseamnă present?",
+   "cadou",
+   [
+    "tort",
+    "lumânare",
+    "colind"
+   ],
+   "Present = cadou."
+  ],
+  [
+   "Ce înseamnă candle?",
+   "lumânare",
+   [
+    "balon",
+    "brad",
+    "cadou"
+   ],
+   "Candle = lumânare."
+  ],
+  [
+   "Ce înseamnă balloon?",
+   "balon",
+   [
+    "lumânare",
+    "tort",
+    "colind"
+   ],
+   "Balloon = balon."
+  ],
+  [
+   "Ce înseamnă carol?",
+   "colind",
+   [
+    "cadou",
+    "tort",
+    "brad"
+   ],
+   "Carol = colind."
+  ],
+  [
+   "Completează: Happy birthday to ___!",
+   "you",
+   [
+    "me",
+    "tree",
+    "Santa"
+   ],
+   "Happy birthday to you!"
+  ],
+  [
+   "Ce lună vine după March?",
+   "April",
+   [
+    "May",
+    "February",
+    "June"
+   ],
+   "Martie, aprilie."
+  ],
+  [
+   "Ce lună vine înainte de June?",
+   "May",
+   [
+    "July",
+    "March",
+    "April"
+   ],
+   "Mai, iunie."
+  ],
+  [
+   "Cum se scrie corect luna iulie?",
+   "July",
+   [
+    "Jully",
+    "Iulie",
+    "Juli"
+   ],
+   "Cu literă mare: July."
+  ],
+  [
+   "Cum se scrie corect luna mai?",
+   "May",
+   [
+    "Mai",
+    "Mey",
+    "Mae"
+   ],
+   "Cu literă mare: May."
+  ],
+  [
+   "Ce urare spui unui prieten care împlinește 10 ani?",
+   "Happy birthday!",
+   [
+    "Merry Christmas!",
+    "Blow out!",
+    "Good night!"
+   ],
+   "Happy birthday!"
+  ],
+  [
+   "Ce spui când primești un cadou?",
+   "Thank you!",
+   [
+    "Merry birthday!",
+    "Blow out!",
+    "How much is it?"
+   ],
+   "Mulțumim pentru cadou."
+  ],
+  [
+   "Ce cântă toți la petrecere înainte de tort?",
+   "Happy birthday to you!",
+   [
+    "We sing carols!",
+    "Merry Christmas!",
+    "Blow out the tree!"
+   ],
+   "Cântecul de ziua ta."
+  ],
+  [
+   "Ce face Santa de Crăciun?",
+   "aduce cadouri",
+   [
+    "suflă în lumânări",
+    "umflă baloane",
+    "mănâncă tortul"
+   ],
+   "Santa brings presents."
+  ],
+  [
+   "Unde stă familia Anei de Crăciun?",
+   "at home",
+   [
+    "at school",
+    "in the park",
+    "at the shop"
+   ],
+   "At home = acasă."
+  ]
+ ],
+ "greu": [
+  [
+   "Ordonează: is / When / birthday / your",
+   "When is your birthday?",
+   [
+    "Your birthday is when?",
+    "When your is birthday?",
+    "Is when your birthday?"
+   ],
+   "When is your birthday?"
+  ],
+  [
+   "Ordonează: the / Blow / candles / out",
+   "Blow out the candles!",
+   [
+    "Blow the out candles!",
+    "Out blow the candles!",
+    "The candles out blow!"
+   ],
+   "Blow out the candles!"
+  ],
+  [
+   "Ordonează: decorate / We / tree / the",
+   "We decorate the tree.",
+   [
+    "We the tree decorate.",
+    "Decorate we the tree.",
+    "The tree we decorate."
+   ],
+   "Subiect, verb, apoi ce."
+  ],
+  [
+   "Ordonează: brings / Santa / presents",
+   "Santa brings presents.",
+   [
+    "Presents brings Santa.",
+    "Brings Santa presents.",
+    "Santa presents brings."
+   ],
+   "Santa brings presents."
+  ],
+  [
+   "Ce greșeală e în „My birthday is in june.”?",
+   "June se scrie cu literă mare",
+   [
+    "is e greșit, trebuia are",
+    "in e greșit, trebuia on",
+    "nu e nicio greșeală"
+   ],
+   "Lunile, cu literă mare."
+  ],
+  [
+   "Ce greșeală e în „Merry birthday!”?",
+   "trebuia Happy birthday!",
+   [
+    "trebuia Merry Christmas birthday",
+    "trebuia Happy Christmas tree",
+    "nu e nicio greșeală"
+   ],
+   "La ziua de naștere: Happy birthday."
+  ],
+  [
+   "Ce greșeală e în „Happy birthday!” spus pe 25 decembrie, ca urare de Crăciun?",
+   "trebuia Merry Christmas!",
+   [
+    "trebuia Happy candles!",
+    "trebuia Blow out the tree!",
+    "nu e nicio greșeală"
+   ],
+   "De Crăciun: Merry Christmas."
+  ],
+  [
+   "Ce greșeală e în „We blow out the Christmas tree.”?",
+   "bradul se împodobește: we decorate",
+   [
+    "trebuia we sing the tree",
+    "trebuia we eat the Christmas tree",
+    "nu e nicio greșeală"
+   ],
+   "Blow out e pentru lumânări."
+  ],
+  [
+   "Tradu: Avem baloane și cadouri.",
+   "We have balloons and presents.",
+   [
+    "We have candles and carols.",
+    "We have presents and a big tree.",
+    "We have balloons and candles."
+   ],
+   "Balloons, presents."
+  ],
+  [
+   "Tradu: Cântăm colinde acasă.",
+   "We sing carols at home.",
+   [
+    "We decorate carols at home.",
+    "We sing candles at home.",
+    "We blow out carols at home."
+   ],
+   "Sing carols."
+  ],
+  [
+   "Tradu: Ziua mea e în decembrie.",
+   "My birthday is in December.",
+   [
+    "My birthday is in November.",
+    "Merry December, my birthday.",
+    "I’m December."
+   ],
+   "In December."
+  ],
+  [
+   "Tradu: Moș Crăciun aduce cadouri sub brad.",
+   "Santa brings presents under the tree.",
+   [
+    "Santa sings carols under the tree.",
+    "Santa brings candles on the cake.",
+    "Santa decorates all the presents."
+   ],
+   "Under the tree = sub brad."
+  ],
+  [
+   "Ce lipsește? A: When is your birthday? B: ___",
+   "My birthday is in May.",
+   [
+    "I’m nine today, thank you.",
+    "Merry Christmas!",
+    "Blow out the candles!"
+   ],
+   "Răspundem cu luna."
+  ],
+  [
+   "Ce lipsește? Toți cântă Happy birthday, apoi strigă: ___",
+   "Blow out the candles!",
+   [
+    "We decorate the tree!",
+    "We sing carols!",
+    "Merry Christmas!"
+   ],
+   "La tort suflăm în lumânări."
+  ],
+  [
+   "Ce întrebare are răspunsul My birthday is in January.?",
+   "When is your birthday?",
+   [
+    "How old are you?",
+    "Where is the party, Ana?",
+    "What time is it?"
+   ],
+   "Răspunde cu luna."
+  ],
+  [
+   "Ce întrebare are răspunsul I’m nine today!?",
+   "How old are you?",
+   [
+    "When is your birthday?",
+    "What time is it?",
+    "How many candles?"
+   ],
+   "Vârsta."
+  ],
+  [
+   "Ana are 8 ani. La anul, câte lumânări vor fi pe tort?",
+   "nine",
+   [
+    "eight",
+    "ten",
+    "eighteen"
+   ],
+   "8 + 1 = 9."
+  ],
+  [
+   "Pe tort sunt 9 candles. Sufli și se sting 6. Câte mai ard?",
+   "three",
+   [
+    "six",
+    "nine",
+    "fifteen"
+   ],
+   "9 − 6 = 3."
+  ],
+  [
+   "La petrecere sunt 12 balloons. Se sparg 2. Câte rămân?",
+   "ten",
+   [
+    "twelve",
+    "fourteen",
+    "two"
+   ],
+   "12 − 2 = 10."
+  ],
+  [
+   "Sub brad sunt 5 presents pentru Tom și 4 pentru Lily. Câte cadouri sunt în total?",
+   "nine",
+   [
+    "one",
+    "five",
+    "twenty"
+   ],
+   "5 + 4 = 9."
+  ],
+  [
+   "Dacă ziua ta e în June, câte luni mai sunt până în December, după iunie?",
+   "șase",
+   [
+    "cinci",
+    "douăsprezece",
+    "trei"
+   ],
+   "Iulie, august, septembrie, octombrie, noiembrie, decembrie."
+  ],
+  [
+   "Ce lună e între May și July?",
+   "June",
+   [
+    "January",
+    "March",
+    "December"
+   ],
+   "Mai, iunie, iulie."
+  ],
+  [
+   "Ce lună e înainte de May?",
+   "April",
+   [
+    "June",
+    "March",
+    "January"
+   ],
+   "Aprilie, mai."
+  ],
+  [
+   "Ce lună e după January?",
+   "February",
+   [
+    "December",
+    "March",
+    "June"
+   ],
+   "Ianuarie, februarie."
+  ],
+  [
+   "Care propoziție amestecă greșit sărbătorile?",
+   "We sing carols at the birthday party.",
+   [
+    "We blow out the candles on the cake.",
+    "We decorate the Christmas tree.",
+    "Santa brings presents at Christmas."
+   ],
+   "Colindele sunt de Crăciun."
+  ],
+  [
+   "Ce face familia Anei de Crăciun, după text?",
+   "stă acasă, împodobește bradul, cântă colinde",
+   [
+    "merge la mare și suflă în lumânări",
+    "umflă baloane la școală, cu colegii",
+    "nu face nimic"
+   ],
+   "At home, decorate, sing."
+  ],
+  [
+   "Ce NU face familia Anei de Crăciun, după text?",
+   "suflă în lumânări",
+   [
+    "împodobește bradul",
+    "cântă colinde",
+    "stă acasă"
+   ],
+   "Lumânările sunt la ziua de naștere."
+  ],
+  [
+   "Care e ordinea la o petrecere de ziua ta?",
+   "cântăm Happy birthday, sufli în lumânări, deschizi cadourile",
+   [
+    "sufli în lumânări, apoi aprinzi tortul",
+    "deschizi cadourile înainte să vină musafirii",
+    "cântăm colinde, apoi tort"
+   ],
+   "Cântec, lumânări, cadouri."
+  ],
+  [
+   "Care e ordinea de Crăciun, după lecție?",
+   "împodobim bradul, cântăm colinde, Santa aduce cadouri",
+   [
+    "Santa aduce cadouri, apoi cumpărăm bradul",
+    "suflăm în lumânări, apoi colinde",
+    "cântăm Happy birthday la brad"
+   ],
+   "Bradul, colindele, cadourile."
+  ],
+  [
+   "Ce cuvânt folosim ca să întrebăm „când”?",
+   "When",
+   [
+    "What",
+    "How",
+    "Where"
+   ],
+   "When is your birthday?"
+  ],
+  [
+   "Ce cuvânt urmează după birthday is, înaintea lunii?",
+   "in",
+   [
+    "on",
+    "at",
+    "is"
+   ],
+   "My birthday is in May."
+  ],
+  [
+   "Care două cuvinte înseamnă Moș Crăciun?",
+   "Father Christmas și Santa",
+   [
+    "Merry Christmas și Santa",
+    "Christmas tree și Santa",
+    "Father și Mother Christmas"
+   ],
+   "Father Christmas = Santa."
+  ],
+  [
+   "Care e diferența dintre Merry Christmas și Father Christmas?",
+   "prima e urare, a doua e Moș Crăciun",
+   [
+    "sunt la fel, amândouă sunt urări",
+    "prima e Moș Crăciun",
+    "a doua e o urare de ziua ta"
+   ],
+   "Merry = fericit; Father = tată, moș."
+  ],
+  [
+   "Ce sărbătoare e în fiecare an la date diferite pentru fiecare copil?",
+   "ziua de naștere",
+   [
+    "Crăciunul",
+    "1 Ianuarie",
+    "nicio sărbătoare"
+   ],
+   "Fiecare are ziua lui."
+  ],
+  [
+   "Feni încheie: la ziua de naștere avem tort, lumânări, baloane și cadouri. Ce facem de Crăciun?",
+   "împodobim bradul și cântăm colinde",
+   [
+    "suflăm în lumânările de pe tort",
+    "umflăm baloane colorate",
+    "mâncăm tort aniversar"
+   ],
+   "Decorate the tree, sing carols."
+  ],
+  [
+   "Ce lipsește? A: Merry Christmas, Mum! B: ___",
+   "Merry Christmas!",
+   [
+    "Happy birthday!",
+    "Blow out the candles!",
+    "My birthday is in May."
+   ],
+   "Răspundem cu aceeași urare."
+  ],
+  [
+   "Ce lipsește? A: Happy birthday, Ana! B: ___",
+   "Thank you!",
+   [
+    "Merry Christmas!",
+    "Happy birthday, me!",
+    "Blow out!"
+   ],
+   "Mulțumim pentru urare."
+  ],
+  [
+   "Ce întrebare are răspunsul We decorate the tree and sing carols.?",
+   "What do you do at Christmas?",
+   [
+    "When is your birthday?",
+    "How old are you?",
+    "How much is the tree?"
+   ],
+   "Răspunsul e despre Crăciun."
+  ],
+  [
+   "Lily are ziua în April, Tom în June. Cine are ziua mai devreme în an?",
+   "Lily",
+   [
+    "Tom",
+    "amândoi în aceeași lună",
+    "nu se poate ști"
+   ],
+   "Aprilie e înainte de iunie."
+  ],
+  [
+   "Mara are ziua în December, Dan în March. Cine are ziua mai devreme în an?",
+   "Dan",
+   [
+    "Mara",
+    "amândoi deodată",
+    "nu se poate ști"
+   ],
+   "Martie e înainte de decembrie."
+  ],
+  [
+   "Pe tort sunt 10 candles. Tom suflă și le stinge pe toate. Câte mai ard?",
+   "zero",
+   [
+    "ten",
+    "one",
+    "five"
+   ],
+   "Toate s-au stins."
+  ],
+  [
+   "Câte luni are un an?",
+   "twelve",
+   [
+    "ten",
+    "eleven",
+    "twenty"
+   ],
+   "12 luni."
+  ],
+  [
+   "Sunt 3 balloons roșii și 5 albastre. Câte balloons sunt?",
+   "eight",
+   [
+    "five",
+    "three",
+    "two"
+   ],
+   "3 + 5 = 8."
+  ],
+  [
+   "Ce face sărbătoritul după ce toți cântă Happy birthday?",
+   "blows out the candles",
+   [
+    "decorates the tree",
+    "sings carols",
+    "brings presents"
+   ],
+   "Suflă în lumânări."
+  ],
+  [
+   "Care propoziție e scrisă corect?",
+   "We sing carols at Christmas.",
+   [
+    "We sing carols at Crăciun.",
+    "We sing candles at Christmas.",
+    "We carols sing at Christmas."
+   ],
+   "Christmas cu literă mare."
+  ],
+  [
+   "Care pereche e greșită?",
+   "carols – lumânări",
+   [
+    "candles – lumânări",
+    "carols – colinde",
+    "presents – cadouri"
+   ],
+   "Carols = colinde."
+  ],
+  [
+   "Care pereche e corectă?",
+   "balloons – baloane",
+   [
+    "balloons – cadouri",
+    "presents – baloane",
+    "candles – colinde"
+   ],
+   "Balloons = baloane."
+  ],
+  [
+   "Tradu: Împodobim bradul cu familia.",
+   "We decorate the tree with my family.",
+   [
+    "We blow out the tree with my family.",
+    "We sing the tree with my family.",
+    "We eat the tree with my family."
+   ],
+   "Decorate = a împodobi."
+  ],
+  [
+   "Tradu: Suflă în lumânări, Ana!",
+   "Blow out the candles, Ana!",
+   [
+    "Blow on the balloons, Ana!",
+    "Sing the candles, Ana!",
+    "Decorate the candles, Ana!"
+   ],
+   "Blow out the candles."
+  ],
+  [
+   "Tradu: Crăciun fericit, bunico!",
+   "Merry Christmas, Grandma!",
+   [
+    "Happy birthday, Grandma!",
+    "Merry Grandma, Christmas!",
+    "Happy Christmas tree, Grandma!"
+   ],
+   "Merry Christmas."
+  ],
+  [
+   "Care propoziție e o urare?",
+   "Happy birthday, Tom!",
+   [
+    "We decorate the tree.",
+    "Santa brings presents.",
+    "My birthday is in May."
+   ],
+   "Urarea de ziua lui."
+  ]
+ ]
+}

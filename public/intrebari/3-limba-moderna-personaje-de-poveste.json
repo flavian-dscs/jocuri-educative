@@ -1,0 +1,1524 @@
+{
+ "id": "3-limba-moderna-personaje-de-poveste",
+ "titlu": "Personaje de poveste: cine sunt, cum arată",
+ "clasa": 3,
+ "materie": "limba-moderna",
+ "usor": [
+  [
+   "Cu ce cuvinte încep poveștile englezești?",
+   "Once upon a time",
+   [
+    "Happy birthday",
+    "Good morning",
+    "Dear friend"
+   ],
+   "A fost odată."
+  ],
+  [
+   "Ce înseamnă Once upon a time?",
+   "A fost odată",
+   [
+    "Ce poveste frumoasă",
+    "La revedere",
+    "A fost o zi"
+   ],
+   "Începutul poveștilor."
+  ],
+  [
+   "Ce înseamnă a king?",
+   "un rege",
+   [
+    "o regină",
+    "un prinț",
+    "un uriaș"
+   ],
+   "King = rege."
+  ],
+  [
+   "Ce înseamnă a queen?",
+   "o regină",
+   [
+    "o prințesă",
+    "o zână",
+    "o vrăjitoare"
+   ],
+   "Queen = regină."
+  ],
+  [
+   "Ce înseamnă a prince?",
+   "un prinț",
+   [
+    "un rege",
+    "o prințesă",
+    "un dragon"
+   ],
+   "Prince = prinț."
+  ],
+  [
+   "Ce înseamnă a princess?",
+   "o prințesă",
+   [
+    "o regină",
+    "un prinț",
+    "o zână"
+   ],
+   "Princess = prințesă."
+  ],
+  [
+   "Ce înseamnă a fairy?",
+   "o zână",
+   [
+    "o vrăjitoare",
+    "o prințesă",
+    "o regină"
+   ],
+   "Fairy = zână."
+  ],
+  [
+   "Ce înseamnă a witch?",
+   "o vrăjitoare",
+   [
+    "o zână",
+    "o regină",
+    "o prințesă"
+   ],
+   "Witch = vrăjitoare."
+  ],
+  [
+   "Ce înseamnă a dragon?",
+   "un dragon",
+   [
+    "un uriaș",
+    "un lup",
+    "un rege"
+   ],
+   "Dragon."
+  ],
+  [
+   "Ce înseamnă a giant?",
+   "un uriaș",
+   [
+    "un dragon",
+    "un rege",
+    "un pitic"
+   ],
+   "Giant = uriaș."
+  ],
+  [
+   "🧙‍♀️ A witch este...",
+   "o vrăjitoare",
+   [
+    "o zână",
+    "o regină",
+    "o prințesă"
+   ],
+   "Witch."
+  ],
+  [
+   "🧚 Fairy înseamnă...",
+   "zână",
+   [
+    "vrăjitoare",
+    "prințesă",
+    "regină"
+   ],
+   "Fairy."
+  ],
+  [
+   "👑 Cum se spune rege?",
+   "king",
+   [
+    "queen",
+    "prince",
+    "giant"
+   ],
+   "King."
+  ],
+  [
+   "👸 Cum se spune prințesă?",
+   "princess",
+   [
+    "prince",
+    "queen",
+    "fairy"
+   ],
+   "Princess."
+  ],
+  [
+   "🐉 Cum se spune dragon?",
+   "dragon",
+   [
+    "giant",
+    "wolf",
+    "witch"
+   ],
+   "Dragon."
+  ],
+  [
+   "🐺 Cum se spune lup?",
+   "wolf",
+   [
+    "dragon",
+    "giant",
+    "king"
+   ],
+   "Wolf = lup."
+  ],
+  [
+   "Cum se spune regină?",
+   "queen",
+   [
+    "king",
+    "princess",
+    "witch"
+   ],
+   "Queen."
+  ],
+  [
+   "Cum se spune prinț?",
+   "prince",
+   [
+    "princess",
+    "king",
+    "giant"
+   ],
+   "Prince."
+  ],
+  [
+   "Cum se spune uriaș?",
+   "giant",
+   [
+    "dragon",
+    "king",
+    "wolf"
+   ],
+   "Giant."
+  ],
+  [
+   "Cum se spune vrăjitoare?",
+   "witch",
+   [
+    "fairy",
+    "queen",
+    "wolf"
+   ],
+   "Witch."
+  ],
+  [
+   "Unde locuiesc regele și regina?",
+   "în castel",
+   [
+    "în pădure",
+    "în peșteră",
+    "la fermă"
+   ],
+   "Castle = castel."
+  ],
+  [
+   "Ce este prințul pentru rege și regină?",
+   "fiul lor",
+   [
+    "fratele lor",
+    "unchiul lor",
+    "bunicul lor"
+   ],
+   "Fiul lor."
+  ],
+  [
+   "Ce este prințesa pentru rege și regină?",
+   "fiica lor",
+   [
+    "sora lor",
+    "mătușa lor",
+    "bunica lor"
+   ],
+   "Fiica lor."
+  ],
+  [
+   "Ce înseamnă good?",
+   "bun",
+   [
+    "rău",
+    "mare",
+    "mic"
+   ],
+   "Good = bun."
+  ],
+  [
+   "Ce înseamnă bad?",
+   "rău",
+   [
+    "bun",
+    "mic",
+    "frumos"
+   ],
+   "Bad = rău."
+  ],
+  [
+   "Ce înseamnă beautiful?",
+   "frumoasă",
+   [
+    "urâtă",
+    "mare",
+    "rea"
+   ],
+   "Beautiful = frumoasă."
+  ],
+  [
+   "Ce înseamnă big?",
+   "mare",
+   [
+    "mic",
+    "bun",
+    "înalt"
+   ],
+   "Big = mare."
+  ],
+  [
+   "Ce înseamnă small?",
+   "mic",
+   [
+    "mare",
+    "rău",
+    "lung"
+   ],
+   "Small = mic."
+  ],
+  [
+   "Ce înseamnă teeth?",
+   "dinți",
+   [
+    "ochi",
+    "urechi",
+    "gheare"
+   ],
+   "Teeth = dinți."
+  ],
+  [
+   "Ce înseamnă Who is it?",
+   "Cine este?",
+   [
+    "Ce este?",
+    "Unde este?",
+    "Cum este?"
+   ],
+   "Who = cine."
+  ],
+  [
+   "Care personaj este good?",
+   "the fairy",
+   [
+    "the witch",
+    "the wolf",
+    "the bad giant"
+   ],
+   "The fairy is good."
+  ],
+  [
+   "Care personaj este bad, în lecție?",
+   "the witch",
+   [
+    "the fairy",
+    "the princess",
+    "the queen"
+   ],
+   "The witch is bad."
+  ],
+  [
+   "Cum e zâna, în lecție?",
+   "mică și frumoasă",
+   [
+    "mare și rea",
+    "mare și înaltă",
+    "mică și rea"
+   ],
+   "The fairy is small and beautiful."
+  ],
+  [
+   "Cum e uriașul, în lecție?",
+   "foarte mare și înalt",
+   [
+    "mic și frumos",
+    "mic și rău",
+    "scund și bun"
+   ],
+   "The giant is very big and tall."
+  ],
+  [
+   "Ce are vrăjitoarea pe cap?",
+   "o pălărie neagră",
+   [
+    "o coroană",
+    "o glugă roșie",
+    "o fundă"
+   ],
+   "She’s got a black hat."
+  ],
+  [
+   "Ce nas are vrăjitoarea?",
+   "lung",
+   [
+    "mic",
+    "roșu",
+    "rotund"
+   ],
+   "A long nose."
+  ],
+  [
+   "Cum se numește Scufița Roșie în engleză?",
+   "Little Red Riding Hood",
+   [
+    "Little Red Hat",
+    "The Red Princess",
+    "Little Red Fairy"
+   ],
+   "Little Red Riding Hood."
+  ],
+  [
+   "Cine are o glugă roșie?",
+   "Little Red Riding Hood",
+   [
+    "the wolf",
+    "the queen",
+    "the witch"
+   ],
+   "She’s got a red hood."
+  ],
+  [
+   "Pe cine întâlnește Scufița în pădure?",
+   "lupul",
+   [
+    "dragonul",
+    "uriașul",
+    "regele"
+   ],
+   "The wolf."
+  ],
+  [
+   "The wolf is big and bad. Cum este lupul?",
+   "mare și rău",
+   [
+    "mic și bun",
+    "mare și bun",
+    "mic și rău"
+   ],
+   "Big and bad."
+  ],
+  [
+   "Ce înseamnă hood?",
+   "glugă",
+   [
+    "pălărie",
+    "rochie",
+    "coroană"
+   ],
+   "Hood = glugă."
+  ],
+  [
+   "He’s big and green. He’s got wings. Who is it?",
+   "the dragon",
+   [
+    "the king",
+    "the wolf",
+    "the giant"
+   ],
+   "Dragonul are aripi."
+  ],
+  [
+   "Cine este profesorul din lecție?",
+   "Feni",
+   [
+    "Iepu",
+    "Cifo",
+    "Bipo"
+   ],
+   "Feni ne învață engleza."
+  ],
+  [
+   "Ce povești îi plac copilului din lecție?",
+   "cele cu dragoni și castele",
+   [
+    "cele cu animale de la fermă",
+    "cele cu pirați",
+    "cele cu roboți"
+   ],
+   "„Îmi plac poveștile cu dragoni și castele!”"
+  ],
+  [
+   "Scufița Roșie e o poveste populară, foarte veche.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "E o poveste populară."
+  ],
+  [
+   "The witch is good, în lecție.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "The witch is bad."
+  ],
+  [
+   "A queen este...",
+   "o regină",
+   [
+    "o prințesă",
+    "o zână",
+    "o vrăjitoare"
+   ],
+   "Queen."
+  ],
+  [
+   "A giant este...",
+   "un uriaș",
+   [
+    "un dragon",
+    "un rege",
+    "un lup"
+   ],
+   "Giant."
+  ],
+  [
+   "Bad înseamnă...",
+   "rău",
+   [
+    "bun",
+    "mare",
+    "mic"
+   ],
+   "Bad."
+  ],
+  [
+   "Ce înseamnă wings?",
+   "aripi",
+   [
+    "dinți",
+    "gheare",
+    "picioare"
+   ],
+   "Wings = aripi."
+  ]
+ ],
+ "normal": [
+  [
+   "Ce spune Scufița lupului deghizat?",
+   "Grandma, what big eyes you have!",
+   [
+    "Grandma, what small teeth you have!",
+    "Wolf, you are good!",
+    "Once upon a time!"
+   ],
+   "Ce ochi mari ai!"
+  ],
+  [
+   "Ce înseamnă Grandma, what big eyes you have!?",
+   "Bunico, ce ochi mari ai!",
+   [
+    "Bunico, ce dinți mici ai!",
+    "Bunico, ce urechi mari ai!",
+    "Bunico, unde e lupul?"
+   ],
+   "Big eyes = ochi mari."
+  ],
+  [
+   "🐺 Lupul are dinți mari.",
+   "The wolf has got big teeth.",
+   [
+    "The wolf has got small eyes.",
+    "The fairy has got big teeth.",
+    "The wolf has got small teeth."
+   ],
+   "Big teeth."
+  ],
+  [
+   "Ce înseamnă She’s got a red hood?",
+   "Are o glugă roșie.",
+   [
+    "Are o pălărie roșie.",
+    "Are o rochie roșie.",
+    "E roșie la față."
+   ],
+   "Red hood."
+  ],
+  [
+   "Ce înseamnă Little Red Riding Hood is a little girl?",
+   "Scufița Roșie e o fetiță.",
+   [
+    "Scufița Roșie e o zână.",
+    "Scufița Roșie e bunica.",
+    "Scufița Roșie e mare."
+   ],
+   "Little girl = fetiță."
+  ],
+  [
+   "Ce înseamnă The fairy is small and beautiful?",
+   "Zâna e mică și frumoasă.",
+   [
+    "Zâna e mare și rea.",
+    "Vrăjitoarea e mică.",
+    "Zâna e frumoasă și mare."
+   ],
+   "Small and beautiful."
+  ],
+  [
+   "Ce înseamnă The giant is very big and tall?",
+   "Uriașul e foarte mare și înalt.",
+   [
+    "Uriașul e mic și foarte scund.",
+    "Dragonul e foarte mare.",
+    "Uriașul e bun și frumos."
+   ],
+   "Very big and tall."
+  ],
+  [
+   "Ce înseamnă She’s got a black hat and a long nose?",
+   "Are o pălărie neagră și un nas lung.",
+   [
+    "Are o glugă neagră și un nas mic.",
+    "Are o pălărie roșie și ochi mari.",
+    "E neagră și are părul lung."
+   ],
+   "Black hat, long nose."
+  ],
+  [
+   "Ce înseamnă He’s got big eyes and big teeth?",
+   "Are ochi mari și dinți mari.",
+   [
+    "Are ochi mici și dinți mari.",
+    "Are urechi mari.",
+    "Are ochi mari și dinți mici."
+   ],
+   "Big eyes, big teeth."
+  ],
+  [
+   "Completează: Once ___ a time.",
+   "upon",
+   [
+    "up",
+    "on",
+    "in"
+   ],
+   "Once upon a time."
+  ],
+  [
+   "Completează: The fairy is ___. (bună)",
+   "good",
+   [
+    "bad",
+    "big",
+    "tall"
+   ],
+   "Good = bun."
+  ],
+  [
+   "Completează: The witch is ___. (rea)",
+   "bad",
+   [
+    "good",
+    "small",
+    "beautiful"
+   ],
+   "Bad = rău."
+  ],
+  [
+   "Completează: The wolf has got big ___. (dinți)",
+   "teeth",
+   [
+    "tooths",
+    "eyes",
+    "ears"
+   ],
+   "Teeth = dinți."
+  ],
+  [
+   "Completează: ___ is it? (Cine)",
+   "Who",
+   [
+    "What",
+    "Where",
+    "How"
+   ],
+   "Who = cine."
+  ],
+  [
+   "Completează: The king and the ___ live in the castle. (regina)",
+   "queen",
+   [
+    "princess",
+    "witch",
+    "fairy"
+   ],
+   "Queen."
+  ],
+  [
+   "Completează: The prince is the king’s ___.",
+   "son",
+   [
+    "daughter",
+    "brother",
+    "dad"
+   ],
+   "Prințul e fiul regelui."
+  ],
+  [
+   "Vorbim despre vrăjitoare: ___ got a black hat.",
+   "She’s",
+   [
+    "He’s",
+    "It’s",
+    "I’m"
+   ],
+   "Vrăjitoarea e femeie."
+  ],
+  [
+   "Vorbim despre lup: ___ got big teeth.",
+   "He’s",
+   [
+    "She’s",
+    "I’m",
+    "You’re"
+   ],
+   "În lecție: He’s got big eyes."
+  ],
+  [
+   "Care personaje sunt din castel?",
+   "king, queen, prince, princess",
+   [
+    "fairy, witch, dragon, giant",
+    "wolf, witch, giant, fairy",
+    "dragon, wolf, fairy, witch"
+   ],
+   "Familia regală."
+  ],
+  [
+   "Care personaje sunt fermecate, după lecție?",
+   "fairy, witch, dragon, giant",
+   [
+    "king, queen, prince, princess",
+    "prince, princess, wolf",
+    "queen, wolf, king"
+   ],
+   "Personaje fermecate."
+  ],
+  [
+   "Care cuvânt e de prisos: king, queen, prince, dragon?",
+   "dragon",
+   [
+    "king",
+    "queen",
+    "prince"
+   ],
+   "Dragonul nu e din familia regală."
+  ],
+  [
+   "Care cuvânt e de prisos: fairy, witch, giant, princess?",
+   "princess",
+   [
+    "fairy",
+    "witch",
+    "giant"
+   ],
+   "Prințesa e din castel."
+  ],
+  [
+   "Care cuvânt e de prisos: big, small, good, wolf?",
+   "wolf",
+   [
+    "big",
+    "small",
+    "good"
+   ],
+   "Wolf e un personaj."
+  ],
+  [
+   "Care pereche e opusă?",
+   "good – bad",
+   [
+    "big – tall",
+    "small – beautiful",
+    "good – big"
+   ],
+   "Bun – rău."
+  ],
+  [
+   "Care pereche e opusă?",
+   "big – small",
+   [
+    "good – beautiful",
+    "tall – big",
+    "bad – wolf"
+   ],
+   "Mare – mic."
+  ],
+  [
+   "Care pereche e corectă?",
+   "prince – prinț",
+   [
+    "prince – prințesă",
+    "princess – regină",
+    "queen – prinț"
+   ],
+   "Prince = prinț."
+  ],
+  [
+   "Care pereche e greșită?",
+   "fairy – vrăjitoare",
+   [
+    "witch – vrăjitoare",
+    "fairy – zână",
+    "giant – uriaș"
+   ],
+   "Fairy = zână."
+  ],
+  [
+   "Ghicitoare: She’s small and beautiful. She’s good. Who is it?",
+   "the fairy",
+   [
+    "the witch",
+    "the giant",
+    "the wolf"
+   ],
+   "Zâna."
+  ],
+  [
+   "Ghicitoare: He’s very big and tall. Who is it?",
+   "the giant",
+   [
+    "the prince",
+    "the fairy",
+    "the princess"
+   ],
+   "Uriașul."
+  ],
+  [
+   "Ghicitoare: She’s got a black hat and a long nose. Who is it?",
+   "the witch",
+   [
+    "the fairy",
+    "the queen",
+    "the princess"
+   ],
+   "Vrăjitoarea."
+  ],
+  [
+   "Ghicitoare: She’s a little girl. She’s got a red hood. Who is it?",
+   "Little Red Riding Hood",
+   [
+    "the witch",
+    "the queen",
+    "the fairy"
+   ],
+   "Scufița Roșie."
+  ],
+  [
+   "Ghicitoare: He’s big and bad. He’s got big teeth. Who is it?",
+   "the wolf",
+   [
+    "the king",
+    "the prince",
+    "the fairy"
+   ],
+   "Lupul."
+  ],
+  [
+   "Ghicitoare: She’s the king’s wife. Who is it?",
+   "the queen",
+   [
+    "the princess",
+    "the witch",
+    "the fairy"
+   ],
+   "Soția regelui: regina."
+  ],
+  [
+   "Ghicitoare: He’s the king’s son. Who is it?",
+   "the prince",
+   [
+    "the giant",
+    "the wolf",
+    "the dragon"
+   ],
+   "Fiul regelui: prințul."
+  ],
+  [
+   "Ce întrebare folosim în jocul de ghicit?",
+   "Who is it?",
+   [
+    "What time is it?",
+    "How much is it?",
+    "Where is it?"
+   ],
+   "Who is it? = Cine este?"
+  ],
+  [
+   "Little Red Riding Hood întâlnește lupul în castel.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Îl întâlnește în pădure."
+  ],
+  [
+   "Uriașul e foarte mare și înalt.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "The giant is very big and tall."
+  ],
+  [
+   "Ce înseamnă beautiful princess?",
+   "prințesă frumoasă",
+   [
+    "prințesă rea",
+    "regină frumoasă",
+    "zână mică"
+   ],
+   "Beautiful = frumoasă."
+  ],
+  [
+   "Ce înseamnă bad witch?",
+   "vrăjitoare rea",
+   [
+    "zână rea",
+    "vrăjitoare bună",
+    "regină rea"
+   ],
+   "Bad witch."
+  ],
+  [
+   "Ce înseamnă good fairy?",
+   "zână bună",
+   [
+    "zână rea",
+    "vrăjitoare bună",
+    "prințesă bună"
+   ],
+   "Good fairy."
+  ],
+  [
+   "Ce înseamnă big dragon?",
+   "dragon mare",
+   [
+    "dragon mic",
+    "uriaș mare",
+    "lup mare"
+   ],
+   "Big dragon."
+  ],
+  [
+   "Ce înseamnă small king?",
+   "rege mic",
+   [
+    "regină mică",
+    "uriaș mic",
+    "prinț mare"
+   ],
+   "Small king."
+  ],
+  [
+   "Ghicitoare: He’s the queen’s husband. Who is it?",
+   "the king",
+   [
+    "the prince",
+    "the giant",
+    "the wolf"
+   ],
+   "Soțul reginei: regele."
+  ],
+  [
+   "Ghicitoare: She’s the king’s daughter. Who is it?",
+   "the princess",
+   [
+    "the queen",
+    "the witch",
+    "the fairy"
+   ],
+   "Fiica regelui."
+  ],
+  [
+   "Vorbim despre uriaș: ___ very big.",
+   "He’s",
+   [
+    "She’s",
+    "I’m",
+    "We’re"
+   ],
+   "Uriașul: he."
+  ],
+  [
+   "Vorbim despre zână: ___ beautiful.",
+   "She’s",
+   [
+    "He’s",
+    "I’m",
+    "They’re"
+   ],
+   "Zâna: she."
+  ],
+  [
+   "Completează: Grandma, what big ___ you have!",
+   "eyes",
+   [
+    "hat",
+    "hood",
+    "wings"
+   ],
+   "Big eyes."
+  ],
+  [
+   "Completează: She’s got a red ___. (glugă)",
+   "hood",
+   [
+    "hat",
+    "nose",
+    "wing"
+   ],
+   "Red hood."
+  ],
+  [
+   "Ce înseamnă castle?",
+   "castel",
+   [
+    "pădure",
+    "casă mică",
+    "peșteră"
+   ],
+   "Castle = castel."
+  ],
+  [
+   "Ce înseamnă forest?",
+   "pădure",
+   [
+    "castel",
+    "grădină",
+    "munte"
+   ],
+   "Forest = pădure."
+  ],
+  [
+   "Care e opusul lui bad?",
+   "good",
+   [
+    "big",
+    "tall",
+    "small"
+   ],
+   "Rău – bun."
+  ],
+  [
+   "Care e opusul lui small?",
+   "big",
+   [
+    "good",
+    "bad",
+    "beautiful"
+   ],
+   "Mic – mare."
+  ]
+ ],
+ "greu": [
+  [
+   "Ordonează: upon / Once / time / a",
+   "Once upon a time",
+   [
+    "Upon once a time",
+    "Once a upon time",
+    "A time once upon"
+   ],
+   "A fost odată."
+  ],
+  [
+   "Ordonează: is / Who / it",
+   "Who is it?",
+   [
+    "Is who it?",
+    "It who is?",
+    "Who it is?"
+   ],
+   "Cine este?"
+  ],
+  [
+   "Ordonează: got / He’s / teeth / big",
+   "He’s got big teeth.",
+   [
+    "He’s big got teeth.",
+    "Big teeth he’s got.",
+    "He’s got teeth big."
+   ],
+   "He’s got big teeth."
+  ],
+  [
+   "Ordonează: is / fairy / The / good",
+   "The fairy is good.",
+   [
+    "The good is fairy.",
+    "Fairy the is good.",
+    "Is the fairy good."
+   ],
+   "The fairy is good."
+  ],
+  [
+   "Ordonează: what / Grandma / big / you / eyes / have",
+   "Grandma, what big eyes you have!",
+   [
+    "Grandma, what eyes big you have!",
+    "What big Grandma eyes you have!",
+    "Grandma, you have what big eyes!"
+   ],
+   "Fraza Scufiței."
+  ],
+  [
+   "Ce greșeală e în „The witch is good.”, după lecție?",
+   "vrăjitoarea e rea: bad",
+   [
+    "trebuia witches",
+    "trebuia The fairy is bad",
+    "nu e nicio greșeală"
+   ],
+   "The witch is bad."
+  ],
+  [
+   "Ce greșeală e în „The wolf has got big tooths.”?",
+   "trebuia teeth",
+   [
+    "trebuia tooth",
+    "trebuia small",
+    "nu e nicio greșeală"
+   ],
+   "Pluralul: teeth."
+  ],
+  [
+   "Ce greșeală e în „She’s got a red hood.” despre lup?",
+   "trebuia despre Scufiță, nu lup",
+   [
+    "trebuia blue hood, albastră",
+    "trebuia He’s red",
+    "nu e nicio greșeală"
+   ],
+   "Scufița are gluga roșie."
+  ],
+  [
+   "Ce greșeală e în „The prince is the king’s daughter.”?",
+   "trebuia son",
+   [
+    "trebuia queen",
+    "trebuia princes",
+    "nu e nicio greșeală"
+   ],
+   "Prince = fiul."
+  ],
+  [
+   "Ce greșeală e în „The princess is the king’s son.”?",
+   "trebuia daughter",
+   [
+    "trebuia prince’s",
+    "trebuia queen",
+    "nu e nicio greșeală"
+   ],
+   "Princess = fiica."
+  ],
+  [
+   "Tradu: Zâna e mică și bună.",
+   "The fairy is small and good.",
+   [
+    "The fairy is big and good.",
+    "The witch is small and good.",
+    "The fairy is small and bad."
+   ],
+   "Small and good."
+  ],
+  [
+   "Tradu: Dragonul e mare și verde.",
+   "The dragon is big and green.",
+   [
+    "The dragon is small and green.",
+    "The giant is big and green.",
+    "The dragon is big and red."
+   ],
+   "Big and green."
+  ],
+  [
+   "Tradu: Vrăjitoarea are un nas lung.",
+   "The witch has got a long nose.",
+   [
+    "The fairy has got a long nose.",
+    "The witch has got a small nose.",
+    "The witch is a long nose."
+   ],
+   "Long nose."
+  ],
+  [
+   "Tradu: A fost odată un rege și o regină.",
+   "Once upon a time there was a king and a queen.",
+   [
+    "Once upon a time there was a prince and a fairy.",
+    "A king and a queen, good morning.",
+    "There was a giant and a witch."
+   ],
+   "Once upon a time..."
+  ],
+  [
+   "Tradu: Prințesa e frumoasă.",
+   "The princess is beautiful.",
+   [
+    "The prince is beautiful.",
+    "The queen is beautiful.",
+    "The princess is bad."
+   ],
+   "Beautiful."
+  ],
+  [
+   "Ghicitoare: He’s a king’s son. He’s good. Who is it?",
+   "the prince",
+   [
+    "the king",
+    "the giant",
+    "the wolf"
+   ],
+   "Prințul."
+  ],
+  [
+   "Ghicitoare: She’s good. She’s small. She’s got wings. Who is it?",
+   "the fairy",
+   [
+    "the witch",
+    "the queen",
+    "the dragon"
+   ],
+   "Zâna e mică și bună."
+  ],
+  [
+   "Ghicitoare: He’s green. He’s big. He’s got wings. Who is it?",
+   "the dragon",
+   [
+    "the giant",
+    "the fairy",
+    "the wolf"
+   ],
+   "Dragonul."
+  ],
+  [
+   "Ghicitoare: He’s got big eyes and big teeth. He’s in the forest. Who is it?",
+   "the wolf",
+   [
+    "the king",
+    "the prince",
+    "the giant"
+   ],
+   "Lupul din pădure."
+  ],
+  [
+   "Ce au în comun the giant și the dragon?",
+   "amândoi sunt mari",
+   [
+    "amândoi sunt mici",
+    "amândoi au glugă",
+    "amândoi sunt regi"
+   ],
+   "Big."
+  ],
+  [
+   "Ce au în comun the fairy și the witch?",
+   "amândouă sunt personaje fermecate",
+   [
+    "amândouă sunt bune",
+    "amândouă sunt rele",
+    "amândouă locuiesc în castel"
+   ],
+   "Fermecate."
+  ],
+  [
+   "Care e diferența dintre the fairy și the witch?",
+   "zâna e bună, vrăjitoarea e rea",
+   [
+    "zâna e rea, vrăjitoarea e bună",
+    "sunt la fel",
+    "amândouă sunt rele"
+   ],
+   "Good vs bad."
+  ],
+  [
+   "Care e diferența dintre prince și princess?",
+   "prince e băiat, princess e fată",
+   [
+    "prince e fată, princess e băiat",
+    "sunt la fel",
+    "prince e rege"
+   ],
+   "Fiul și fiica."
+  ],
+  [
+   "Ce descriere se potrivește cu lupul din Scufița Roșie?",
+   "He’s big and bad. He’s got big teeth.",
+   [
+    "He’s small and good. He’s got big wings.",
+    "She’s got a red hood and a basket.",
+    "She’s beautiful and good."
+   ],
+   "Big, bad, big teeth."
+  ],
+  [
+   "Ce descriere se potrivește cu vrăjitoarea?",
+   "She’s bad. She’s got a black hat.",
+   [
+    "She’s good. She’s got wings.",
+    "He’s big and green.",
+    "She’s a little girl with a red hood."
+   ],
+   "Bad, black hat."
+  ],
+  [
+   "Ce descriere se potrivește cu Scufița?",
+   "She’s a little girl. She’s got a red hood.",
+   [
+    "She’s bad. She’s got a black hat and a long nose.",
+    "He’s big and bad.",
+    "She’s the king’s wife."
+   ],
+   "Fetiță, glugă roșie."
+  ],
+  [
+   "Câte personaje din castel sunt în lista: king, witch, queen, giant, prince?",
+   "three",
+   [
+    "two",
+    "four",
+    "five"
+   ],
+   "King, queen, prince."
+  ],
+  [
+   "Câte personaje rele sunt în lista: fairy, witch, wolf, princess?",
+   "two",
+   [
+    "one",
+    "three",
+    "four"
+   ],
+   "Witch și wolf."
+  ],
+  [
+   "Ce personaj NU e în Scufița Roșie?",
+   "the dragon",
+   [
+    "the wolf",
+    "the grandma",
+    "Little Red Riding Hood"
+   ],
+   "Dragonul nu apare."
+  ],
+  [
+   "Ce cuvânt folosim pentru o fată din poveste?",
+   "She’s got",
+   [
+    "He’s got",
+    "I’ve got",
+    "We’ve got"
+   ],
+   "She = ea."
+  ],
+  [
+   "Feni încheie: le descriem cu big, small, good, bad. Ce mai folosim?",
+   "He’s got și She’s got",
+   [
+    "Happy birthday to you",
+    "How much is it?",
+    "What time is it?"
+   ],
+   "She’s got a black hat."
+  ],
+  [
+   "Ce lipsește? Once ___ a time, there was a king.",
+   "upon",
+   [
+    "up",
+    "on",
+    "at"
+   ],
+   "Once upon a time."
+  ],
+  [
+   "Ce lipsește? The witch has ___ a black hat.",
+   "got",
+   [
+    "get",
+    "is",
+    "go"
+   ],
+   "Has got."
+  ],
+  [
+   "Ce lipsește? The wolf is big and ___.",
+   "bad",
+   [
+    "good",
+    "small",
+    "beautiful"
+   ],
+   "Big and bad."
+  ],
+  [
+   "Ce lipsește? ___ is it? – It’s the dragon!",
+   "Who",
+   [
+    "What time",
+    "How much",
+    "Where"
+   ],
+   "Who is it?"
+  ],
+  [
+   "Care propoziție e corectă?",
+   "The fairy is small and beautiful.",
+   [
+    "The fairy is small and beautifuls.",
+    "The fairy are small.",
+    "Fairy the is small."
+   ],
+   "The fairy is..."
+  ],
+  [
+   "Care propoziție e corectă?",
+   "The wolf has got big teeth.",
+   [
+    "The wolf has got big tooths.",
+    "The wolf have got big teeth.",
+    "The wolf got has teeth."
+   ],
+   "Has got, teeth."
+  ],
+  [
+   "Care propoziție e greșită?",
+   "The giant is very small.",
+   [
+    "The giant is very big.",
+    "The giant is tall.",
+    "The fairy is small."
+   ],
+   "Uriașul e mare."
+  ],
+  [
+   "Care propoziție e greșită?",
+   "The fairy is bad.",
+   [
+    "The witch is bad.",
+    "The fairy is good.",
+    "The wolf is bad."
+   ],
+   "Zâna e bună."
+  ],
+  [
+   "Cine e mai mare: the giant sau the fairy?",
+   "the giant",
+   [
+    "the fairy",
+    "sunt la fel",
+    "nu se știe"
+   ],
+   "Uriașul e foarte mare."
+  ],
+  [
+   "Cine e mai mic: the fairy sau the dragon?",
+   "the fairy",
+   [
+    "the dragon",
+    "sunt la fel",
+    "nu se știe"
+   ],
+   "Zâna e mică."
+  ],
+  [
+   "Ce culoare are gluga Scufiței?",
+   "red",
+   [
+    "black",
+    "green",
+    "blue"
+   ],
+   "Red hood."
+  ],
+  [
+   "Ce culoare are pălăria vrăjitoarei?",
+   "black",
+   [
+    "red",
+    "green",
+    "white"
+   ],
+   "Black hat."
+  ],
+  [
+   "Ce culoare are dragonul din ghicitoare?",
+   "green",
+   [
+    "red",
+    "black",
+    "blue"
+   ],
+   "He’s big and green."
+  ],
+  [
+   "Ce personaj are aripi în ghicitoarea lui Feni?",
+   "the dragon",
+   [
+    "the wolf",
+    "the king",
+    "the giant"
+   ],
+   "He’s got wings."
+  ],
+  [
+   "Cui îi spune Scufița „what big eyes you have”?",
+   "lupului deghizat în bunica",
+   [
+    "zânei",
+    "vrăjitoarei",
+    "regelui"
+   ],
+   "Lupul se preface că e bunica."
+  ],
+  [
+   "Câte personaje bune sunt în lista: fairy, witch, prince, wolf?",
+   "two",
+   [
+    "one",
+    "three",
+    "four"
+   ],
+   "Fairy și prince."
+  ],
+  [
+   "Tradu: Lupul e mare și rău.",
+   "The wolf is big and bad.",
+   [
+    "The wolf is small and bad.",
+    "The wolf is big and good.",
+    "The giant is big and bad."
+   ],
+   "Big and bad."
+  ],
+  [
+   "Tradu: Cine este? E zâna!",
+   "Who is it? It’s the fairy!",
+   [
+    "What is it? It’s the witch!",
+    "Where is it? It’s the fairy!",
+    "Who is it? It’s the queen!"
+   ],
+   "Who is it?"
+  ],
+  [
+   "Tradu: Scufița Roșie are o glugă roșie.",
+   "Little Red Riding Hood has got a red hood.",
+   [
+    "Little Red Riding Hood has got a red hat.",
+    "The wolf has got a red hood.",
+    "Little Red Riding Hood is a red hood."
+   ],
+   "Red hood."
+  ]
+ ]
+}

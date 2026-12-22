@@ -1,0 +1,1532 @@
+{
+ "id": "3-limba-moderna-imbracamintea",
+ "titlu": "Hainele mele: îmbrăcămintea și culorile",
+ "clasa": 3,
+ "materie": "limba-moderna",
+ "usor": [
+  [
+   "Cum se spune „haine” în engleză?",
+   "clothes",
+   [
+    "colours",
+    "clocks",
+    "shoes"
+   ],
+   "Clothes = haine."
+  ],
+  [
+   "Ce înseamnă T-shirt?",
+   "tricou",
+   [
+    "cămașă",
+    "geacă",
+    "rochie"
+   ],
+   "T-shirt = tricou."
+  ],
+  [
+   "Ce înseamnă shirt?",
+   "cămașă",
+   [
+    "tricou",
+    "fustă",
+    "căciulă"
+   ],
+   "Shirt = cămașă."
+  ],
+  [
+   "Ce înseamnă jacket?",
+   "geacă",
+   [
+    "cămașă",
+    "fular",
+    "pantaloni"
+   ],
+   "Jacket = geacă."
+  ],
+  [
+   "Ce înseamnă trousers?",
+   "pantaloni",
+   [
+    "pantofi",
+    "mănuși",
+    "șosete"
+   ],
+   "Trousers = pantaloni."
+  ],
+  [
+   "Ce înseamnă dress?",
+   "rochie",
+   [
+    "cămașă",
+    "șosete",
+    "geacă"
+   ],
+   "Dress = rochie."
+  ],
+  [
+   "Ce înseamnă socks?",
+   "șosete",
+   [
+    "pantofi",
+    "fular",
+    "mănuși"
+   ],
+   "Socks = șosete."
+  ],
+  [
+   "Ce înseamnă shoes?",
+   "pantofi",
+   [
+    "șosete",
+    "pantaloni",
+    "mănuși"
+   ],
+   "Shoes = pantofi."
+  ],
+  [
+   "Ce înseamnă hat?",
+   "căciulă sau pălărie",
+   [
+    "fular",
+    "mănuși",
+    "geacă"
+   ],
+   "Hat = căciulă sau pălărie."
+  ],
+  [
+   "Ce înseamnă scarf?",
+   "fular",
+   [
+    "căciulă",
+    "șosete",
+    "rochie"
+   ],
+   "Scarf = fular."
+  ],
+  [
+   "Ce înseamnă gloves?",
+   "mănuși",
+   [
+    "pantofi",
+    "șosete",
+    "fular"
+   ],
+   "Gloves = mănuși."
+  ],
+  [
+   "👗 Cum se spune rochie?",
+   "dress",
+   [
+    "socks",
+    "shirt",
+    "trousers"
+   ],
+   "👗 = dress."
+  ],
+  [
+   "👖 Cum se spune pantaloni?",
+   "trousers",
+   [
+    "T-shirt",
+    "shoes",
+    "gloves"
+   ],
+   "👖 = trousers."
+  ],
+  [
+   "🧦 Cum se spune șosete?",
+   "socks",
+   [
+    "shoes",
+    "scarf",
+    "dress"
+   ],
+   "🧦 = socks."
+  ],
+  [
+   "🧤 Cum se spune mănuși?",
+   "gloves",
+   [
+    "socks",
+    "hat",
+    "trousers"
+   ],
+   "🧤 = gloves."
+  ],
+  [
+   "🧣 Cum se spune fular?",
+   "scarf",
+   [
+    "hat",
+    "shirt",
+    "gloves"
+   ],
+   "🧣 = scarf."
+  ],
+  [
+   "👕 Cum se spune tricou?",
+   "T-shirt",
+   [
+    "trousers",
+    "jacket",
+    "dress"
+   ],
+   "👕 = T-shirt."
+  ],
+  [
+   "🧥 Cum se spune geacă?",
+   "jacket",
+   [
+    "shirt",
+    "trousers",
+    "scarf"
+   ],
+   "🧥 = jacket."
+  ],
+  [
+   "👟 Cum se spune pantofi?",
+   "shoes",
+   [
+    "socks",
+    "gloves",
+    "trousers"
+   ],
+   "👟 = shoes."
+  ],
+  [
+   "Ce înseamnă red?",
+   "roșu",
+   [
+    "albastru",
+    "verde",
+    "galben"
+   ],
+   "Red = roșu."
+  ],
+  [
+   "Ce înseamnă blue?",
+   "albastru",
+   [
+    "maro",
+    "negru",
+    "roz"
+   ],
+   "Blue = albastru."
+  ],
+  [
+   "Ce înseamnă green?",
+   "verde",
+   [
+    "gri",
+    "galben",
+    "roșu"
+   ],
+   "Green = verde."
+  ],
+  [
+   "Ce înseamnă yellow?",
+   "galben",
+   [
+    "alb",
+    "verde",
+    "portocaliu"
+   ],
+   "Yellow = galben."
+  ],
+  [
+   "Ce înseamnă black?",
+   "negru",
+   [
+    "alb",
+    "maro",
+    "albastru"
+   ],
+   "Black = negru."
+  ],
+  [
+   "Ce înseamnă white?",
+   "alb",
+   [
+    "negru",
+    "roz",
+    "galben"
+   ],
+   "White = alb."
+  ],
+  [
+   "Ce înseamnă pink?",
+   "roz",
+   [
+    "roșu",
+    "maro",
+    "portocaliu"
+   ],
+   "Pink = roz."
+  ],
+  [
+   "Ce înseamnă brown?",
+   "maro",
+   [
+    "roz",
+    "portocaliu",
+    "verde"
+   ],
+   "Brown = maro."
+  ],
+  [
+   "Ce înseamnă orange (culoarea)?",
+   "portocaliu",
+   [
+    "maro",
+    "roz",
+    "galben"
+   ],
+   "Orange = portocaliu."
+  ],
+  [
+   "Cum se spune „roz”?",
+   "pink",
+   [
+    "brown",
+    "orange",
+    "purple"
+   ],
+   "Roz = pink."
+  ],
+  [
+   "Cum se spune „maro”?",
+   "brown",
+   [
+    "pink",
+    "black",
+    "orange"
+   ],
+   "Maro = brown."
+  ],
+  [
+   "Ce înseamnă I’m wearing?",
+   "port",
+   [
+    "cumpăr",
+    "îmi place",
+    "spăl"
+   ],
+   "I’m wearing = port (acum)."
+  ],
+  [
+   "Ce înseamnă What are you wearing?",
+   "Ce porți?",
+   [
+    "Ce cumperi?",
+    "Ce culoare îți place?",
+    "Cât costă?"
+   ],
+   "Întrebăm ce haine are cineva."
+  ],
+  [
+   "Ce înseamnă put on?",
+   "a pune pe tine",
+   [
+    "a scoate",
+    "a cumpăra",
+    "a spăla"
+   ],
+   "Put on = a îmbrăca."
+  ],
+  [
+   "Ce înseamnă take off?",
+   "a scoate",
+   [
+    "a pune pe tine",
+    "a cumpăra",
+    "a coase"
+   ],
+   "Take off = a scoate."
+  ],
+  [
+   "Ce înseamnă It’s cold!?",
+   "E frig!",
+   [
+    "E cald!",
+    "E târziu!",
+    "E scump!"
+   ],
+   "Cold = frig."
+  ],
+  [
+   "Ce înseamnă Take off your shoes!?",
+   "Descalță-te!",
+   [
+    "Încalță-te!",
+    "Cumpără pantofi!",
+    "Spală pantofii!"
+   ],
+   "Take off = a scoate."
+  ],
+  [
+   "Ce înseamnă Put on your jacket!?",
+   "Pune-ți geaca!",
+   [
+    "Scoate-ți geaca!",
+    "Cumpără o geacă!",
+    "Spală geaca!"
+   ],
+   "Put on = a pune pe tine."
+  ],
+  [
+   "Ce porți iarna pe mâini?",
+   "gloves",
+   [
+    "socks",
+    "shoes",
+    "T-shirt"
+   ],
+   "Gloves = mănuși."
+  ],
+  [
+   "Ce porți iarna la gât?",
+   "a scarf",
+   [
+    "a dress",
+    "socks",
+    "a T-shirt"
+   ],
+   "Scarf = fular."
+  ],
+  [
+   "Ce porți în picioare, peste șosete?",
+   "shoes",
+   [
+    "gloves",
+    "a hat",
+    "a scarf"
+   ],
+   "Shoes = pantofi."
+  ],
+  [
+   "Cine este profesorul din lecție?",
+   "Feni",
+   [
+    "Iepu",
+    "Bipo",
+    "Labo"
+   ],
+   "Feni ne învață engleza."
+  ],
+  [
+   "Ce culoare are bluza preferată a copilului din lecție?",
+   "verde",
+   [
+    "roșie",
+    "galbenă",
+    "neagră"
+   ],
+   "„Azi port bluza mea preferată, cea verde!”"
+  ],
+  [
+   "Ce haine sunt bune pentru iarnă?",
+   "hat, scarf și gloves",
+   [
+    "dress și sandals",
+    "T-shirt și shorts",
+    "doar socks"
+   ],
+   "Iarna ne îmbrăcăm gros."
+  ],
+  [
+   "Un tricou roșu se spune...",
+   "a red T-shirt",
+   [
+    "a T-shirt red",
+    "a red shirt",
+    "red a T-shirt"
+   ],
+   "Culoarea stă înaintea hainei."
+  ],
+  [
+   "În engleză, culoarea stă înaintea hainei.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "A red T-shirt."
+  ],
+  [
+   "Hat înseamnă mănuși.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Hat = căciulă sau pălărie."
+  ],
+  [
+   "Pantofi negri se spune...",
+   "black shoes",
+   [
+    "shoes black",
+    "blue shoes",
+    "black socks"
+   ],
+   "Culoarea, apoi haina."
+  ],
+  [
+   "O rochie albastră se spune...",
+   "a blue dress",
+   [
+    "a dress blue",
+    "a blue shirt",
+    "a black dress"
+   ],
+   "A blue dress."
+  ],
+  [
+   "O geacă verde se spune...",
+   "a green jacket",
+   [
+    "a jacket green",
+    "a grey jacket",
+    "a green shirt"
+   ],
+   "A green jacket."
+  ],
+  [
+   "Șosete albe se spune...",
+   "white socks",
+   [
+    "socks white",
+    "white shoes",
+    "yellow socks"
+   ],
+   "White socks."
+  ],
+  [
+   "Pantofi maro se spune...",
+   "brown shoes",
+   [
+    "shoes brown",
+    "pink shoes",
+    "brown socks"
+   ],
+   "Brown shoes."
+  ]
+ ],
+ "normal": [
+  [
+   "Cum spui „un tricou galben”?",
+   "a yellow T-shirt",
+   [
+    "a T-shirt yellow",
+    "a yellow shirt",
+    "a white T-shirt"
+   ],
+   "Culoarea înaintea hainei."
+  ],
+  [
+   "Cum spui „pantaloni albaștri”?",
+   "blue trousers",
+   [
+    "trousers blue",
+    "black trousers",
+    "blue shoes"
+   ],
+   "Blue trousers."
+  ],
+  [
+   "Cum spui „o cămașă albă”?",
+   "a white shirt",
+   [
+    "a shirt white",
+    "a white T-shirt",
+    "a white jacket"
+   ],
+   "A white shirt."
+  ],
+  [
+   "Cum spui „o căciulă roșie”?",
+   "a red hat",
+   [
+    "a hat red",
+    "a red scarf",
+    "a red jacket"
+   ],
+   "A red hat."
+  ],
+  [
+   "Cum spui „un fular portocaliu”?",
+   "an orange scarf",
+   [
+    "a scarf orange",
+    "a brown scarf",
+    "an orange hat"
+   ],
+   "Orange începe cu vocală: an orange scarf."
+  ],
+  [
+   "Cum spui „mănuși roz”?",
+   "pink gloves",
+   [
+    "gloves pink",
+    "pink socks",
+    "brown gloves"
+   ],
+   "Pink gloves."
+  ],
+  [
+   "Cum spui „o rochie roz”?",
+   "a pink dress",
+   [
+    "a dress pink",
+    "a red dress",
+    "a pink shirt"
+   ],
+   "A pink dress."
+  ],
+  [
+   "Cum spui „o geacă neagră”?",
+   "a black jacket",
+   [
+    "a jacket black",
+    "a blue jacket",
+    "a black shirt"
+   ],
+   "A black jacket."
+  ],
+  [
+   "Ce înseamnă a brown jacket?",
+   "o geacă maro",
+   [
+    "o cămașă maro",
+    "o geacă roz",
+    "un fular maro"
+   ],
+   "Brown = maro."
+  ],
+  [
+   "Ce înseamnă green socks?",
+   "șosete verzi",
+   [
+    "pantofi verzi",
+    "șosete gri",
+    "mănuși verzi"
+   ],
+   "Socks = șosete."
+  ],
+  [
+   "Ce înseamnă a white dress?",
+   "o rochie albă",
+   [
+    "o cămașă albă",
+    "o rochie neagră",
+    "un tricou alb"
+   ],
+   "Dress = rochie."
+  ],
+  [
+   "Ce înseamnă black trousers?",
+   "pantaloni negri",
+   [
+    "pantofi negri",
+    "pantaloni albaștri",
+    "șosete negre"
+   ],
+   "Trousers = pantaloni."
+  ],
+  [
+   "Ce înseamnă I’m wearing a yellow T-shirt?",
+   "Port un tricou galben.",
+   [
+    "Cumpăr un tricou galben.",
+    "Îmi place tricoul galben.",
+    "Port o cămașă galbenă."
+   ],
+   "I’m wearing = port."
+  ],
+  [
+   "Ana: I’m wearing a pink dress and white shoes. Ce poartă Ana?",
+   "rochie roz și pantofi albi",
+   [
+    "rochie albă și pantofi roz",
+    "cămașă roz și pantofi albi",
+    "rochie roșie și șosete albe"
+   ],
+   "Pink dress, white shoes."
+  ],
+  [
+   "Tom: tricou verde, pantaloni negri. Ce spune Tom?",
+   "I’m wearing a green T-shirt and black trousers.",
+   [
+    "I’m wearing a black T-shirt and green trousers.",
+    "I’m wearing a green dress.",
+    "I’m wearing green trousers and a black shirt."
+   ],
+   "Culoarea înaintea fiecărei haine."
+  ],
+  [
+   "Mara: rochie albastră și pantofi roșii. Ce spune Mara?",
+   "I’m wearing a blue dress and red shoes.",
+   [
+    "I’m wearing a red dress and blue shoes.",
+    "I’m wearing a dress blue and shoes red.",
+    "I’m wearing a blue shirt and red socks."
+   ],
+   "Blue dress, red shoes."
+  ],
+  [
+   "Ce întrebare pui ca să afli ce poartă cineva?",
+   "What are you wearing?",
+   [
+    "What time is it now?",
+    "How much is it?",
+    "How old are you?"
+   ],
+   "What are you wearing? = Ce porți?"
+  ],
+  [
+   "Răspunsul potrivit la What are you wearing?",
+   "I’m wearing a red jacket.",
+   [
+    "I’m nine years old.",
+    "It’s three o’clock.",
+    "It’s five pounds."
+   ],
+   "Spunem hainele."
+  ],
+  [
+   "Mama spune: It’s cold! Put on your scarf! Ce faci?",
+   "îmi pun fularul",
+   [
+    "îmi scot fularul",
+    "îmi pun mănușile",
+    "îmi cumpăr un fular"
+   ],
+   "Put on = a pune."
+  ],
+  [
+   "Mama spune: Take off your jacket, please! Ce faci?",
+   "îmi scot geaca",
+   [
+    "îmi pun geaca",
+    "îmi spăl geaca",
+    "îmi închei geaca"
+   ],
+   "Take off = a scoate."
+  ],
+  [
+   "🧤 Put on your gloves! Ce faci?",
+   "îmi pun mănușile",
+   [
+    "îmi scot mănușile",
+    "îmi pun fularul",
+    "îmi pun șosetele"
+   ],
+   "Gloves = mănuși."
+  ],
+  [
+   "Când intrăm în casă, mama spune...",
+   "Take off your shoes, please!",
+   [
+    "Put on your shoes, please!",
+    "It’s cold, put on your hat!",
+    "Put on your gloves!"
+   ],
+   "Ne descălțăm."
+  ],
+  [
+   "Când e frig afară, mama spune...",
+   "Put on your jacket!",
+   [
+    "Take off your jacket!",
+    "Take off your hat!",
+    "It’s hot, take off!"
+   ],
+   "Ne îmbrăcăm gros."
+  ],
+  [
+   "Completează: I’m ___ a green jacket.",
+   "wearing",
+   [
+    "put",
+    "take",
+    "colour"
+   ],
+   "I’m wearing = port."
+  ],
+  [
+   "Completează: ___ on your hat!",
+   "Put",
+   [
+    "Take",
+    "Wear",
+    "Go"
+   ],
+   "Put on = a pune."
+  ],
+  [
+   "Completează: Take ___ your shoes!",
+   "off",
+   [
+    "on",
+    "in",
+    "at"
+   ],
+   "Take off = a scoate."
+  ],
+  [
+   "Completează: What are you ___?",
+   "wearing",
+   [
+    "putting",
+    "taking",
+    "colour"
+   ],
+   "What are you wearing?"
+  ],
+  [
+   "Ce haină NU porți pe cap?",
+   "socks",
+   [
+    "a hat",
+    "a red hat",
+    "a black hat"
+   ],
+   "Socks se poartă în picioare."
+  ],
+  [
+   "Care cuvânt e de prisos: shirt, T-shirt, jacket, pink?",
+   "pink",
+   [
+    "shirt",
+    "T-shirt",
+    "jacket"
+   ],
+   "Pink e o culoare."
+  ],
+  [
+   "Care cuvânt e de prisos: red, blue, scarf, brown?",
+   "scarf",
+   [
+    "red",
+    "blue",
+    "brown"
+   ],
+   "Scarf e o haină."
+  ],
+  [
+   "Care cuvânt e de prisos: hat, scarf, gloves, dress?",
+   "dress",
+   [
+    "hat",
+    "scarf",
+    "gloves"
+   ],
+   "Hat, scarf, gloves sunt de iarnă."
+  ],
+  [
+   "Care e ordinea corectă în engleză?",
+   "culoarea, apoi haina",
+   [
+    "haina, apoi culoarea",
+    "nu contează",
+    "doar haina"
+   ],
+   "A red T-shirt."
+  ],
+  [
+   "Care e ordinea corectă în română?",
+   "haina, apoi culoarea",
+   [
+    "culoarea, apoi haina",
+    "nu contează",
+    "doar culoarea"
+   ],
+   "Un tricou roșu."
+  ],
+  [
+   "Ce culoare e opusă lui black?",
+   "white",
+   [
+    "brown",
+    "blue",
+    "pink"
+   ],
+   "Alb – negru."
+  ],
+  [
+   "Ce culori are steagul României?",
+   "blue, yellow, red",
+   [
+    "red, white, green",
+    "blue, white, red",
+    "black, red, yellow"
+   ],
+   "Albastru, galben, roșu."
+  ],
+  [
+   "Ce culoare au frunzele vara?",
+   "green",
+   [
+    "brown",
+    "pink",
+    "orange"
+   ],
+   "Frunzele sunt verzi."
+  ],
+  [
+   "Ce culoare are zăpada?",
+   "white",
+   [
+    "black",
+    "brown",
+    "yellow"
+   ],
+   "Zăpada e albă."
+  ],
+  [
+   "Ce culoare are ciocolata?",
+   "brown",
+   [
+    "pink",
+    "white",
+    "green"
+   ],
+   "Ciocolata e maro."
+  ],
+  [
+   "Ce culoare are portocala?",
+   "orange",
+   [
+    "brown",
+    "pink",
+    "blue"
+   ],
+   "Portocala e portocalie."
+  ],
+  [
+   "Put on înseamnă a scoate.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Put on = a pune pe tine."
+  ],
+  [
+   "A T-shirt red e corect în engleză.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Corect: a red T-shirt."
+  ],
+  [
+   "Scarf, hat și gloves se poartă când e frig.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Sunt haine de iarnă."
+  ],
+  [
+   "It’s cold! I’m wearing my hat. Ce înseamnă?",
+   "E frig! Îmi port căciula.",
+   [
+    "E cald! Îmi scot căciula.",
+    "E frig! Cumpăr o căciulă.",
+    "E târziu! Port pălăria."
+   ],
+   "Cold = frig."
+  ],
+  [
+   "Ce porți în picioare, sub pantofi?",
+   "socks",
+   [
+    "a scarf",
+    "gloves",
+    "a hat"
+   ],
+   "Șosetele stau sub pantofi."
+  ],
+  [
+   "Ce haină are mâneci și se încheie cu nasturi?",
+   "a shirt",
+   [
+    "socks",
+    "gloves",
+    "a winter hat"
+   ],
+   "Shirt = cămașă."
+  ],
+  [
+   "Cum spui „șosete roz”?",
+   "pink socks",
+   [
+    "socks pink",
+    "pink shoes",
+    "brown socks"
+   ],
+   "Pink socks."
+  ],
+  [
+   "Cum spui „o cămașă verde”?",
+   "a green shirt",
+   [
+    "a shirt green",
+    "a green skirt",
+    "a grey shirt"
+   ],
+   "A green shirt."
+  ],
+  [
+   "Ce înseamnă a red scarf?",
+   "un fular roșu",
+   [
+    "o căciulă roșie",
+    "un fular roz",
+    "mănuși roșii"
+   ],
+   "Scarf = fular."
+  ],
+  [
+   "Ce înseamnă yellow gloves?",
+   "mănuși galbene",
+   [
+    "șosete galbene",
+    "mănuși albe",
+    "pantofi galbeni"
+   ],
+   "Gloves = mănuși."
+  ],
+  [
+   "Ce înseamnă a black hat?",
+   "o căciulă neagră",
+   [
+    "o căciulă albă",
+    "un fular negru",
+    "o geacă neagră"
+   ],
+   "Hat = căciulă."
+  ],
+  [
+   "Ce culoare are cerul senin?",
+   "blue",
+   [
+    "brown",
+    "pink",
+    "black"
+   ],
+   "Cerul e albastru."
+  ]
+ ],
+ "greu": [
+  [
+   "Ce greșeală e în „I’m wearing a T-shirt blue.”?",
+   "culoarea trebuie înaintea hainei",
+   [
+    "lipsește I’m",
+    "T-shirt e greșit",
+    "nu e nicio greșeală"
+   ],
+   "Corect: a blue T-shirt."
+  ],
+  [
+   "Ce greșeală e în „Put on your shoes!” spus când intrăm în casă?",
+   "trebuia Take off",
+   [
+    "trebuia Put in",
+    "trebuia wearing",
+    "nu e nicio greșeală"
+   ],
+   "În casă ne descălțăm: take off."
+  ],
+  [
+   "Ce greșeală e în „It’s cold! Take off your gloves!”?",
+   "trebuia Put on",
+   [
+    "trebuia Take on",
+    "trebuia It’s hot",
+    "nu e nicio greșeală"
+   ],
+   "Când e frig ne punem mănușile."
+  ],
+  [
+   "Ce greșeală e în „I wearing a red hat.”?",
+   "lipsește ’m: I’m wearing",
+   [
+    "culoarea e după haină",
+    "hat e greșit",
+    "nu e nicio greșeală"
+   ],
+   "Spunem I’m wearing."
+  ],
+  [
+   "Ordonează: wearing / I’m / a / dress / pink",
+   "I’m wearing a pink dress.",
+   [
+    "I’m wearing a dress pink.",
+    "A pink dress I’m wearing.",
+    "I’m a pink wearing dress."
+   ],
+   "Culoarea înaintea hainei."
+  ],
+  [
+   "Ordonează: are / wearing / you / What",
+   "What are you wearing?",
+   [
+    "What you are wearing?",
+    "Are you what wearing?",
+    "Wearing what are you?"
+   ],
+   "What are you wearing?"
+  ],
+  [
+   "Ordonează: your / on / Put / scarf",
+   "Put on your scarf!",
+   [
+    "Put your on scarf!",
+    "On put your scarf!",
+    "Your scarf put on!"
+   ],
+   "Put on your scarf!"
+  ],
+  [
+   "Ordonează: off / Take / shoes / your",
+   "Take off your shoes!",
+   [
+    "Take your off shoes!",
+    "Off take your shoes!",
+    "Shoes take off your!"
+   ],
+   "Take off your shoes!"
+  ],
+  [
+   "Tradu: Port o geacă maro și un fular roșu.",
+   "I’m wearing a brown jacket and a red scarf.",
+   [
+    "I’m wearing a red jacket and a brown scarf.",
+    "I’m wearing a jacket brown and a scarf red.",
+    "I’m wearing a brown shirt and red gloves."
+   ],
+   "Culoarea înaintea fiecărei haine."
+  ],
+  [
+   "Tradu: Port pantaloni negri și șosete albe.",
+   "I’m wearing black trousers and white socks.",
+   [
+    "I’m wearing white trousers and black socks.",
+    "I’m wearing trousers black and socks white.",
+    "I’m wearing black shoes and white socks."
+   ],
+   "Trousers = pantaloni, socks = șosete."
+  ],
+  [
+   "Tradu: Pune-ți căciula, fularul și mănușile!",
+   "Put on your hat, your scarf and your gloves!",
+   [
+    "Take off your hat, your scarf and your gloves!",
+    "Put on your hat, your socks and your shoes!",
+    "Put on your shirt and your gloves!"
+   ],
+   "Haine de iarnă."
+  ],
+  [
+   "Ana spune: I’m wearing a yellow dress. Ce culoare are rochia?",
+   "galbenă",
+   [
+    "albă",
+    "verde",
+    "portocalie"
+   ],
+   "Yellow = galben."
+  ],
+  [
+   "Dan spune: I’m wearing brown shoes and green socks. Ce culoare au șosetele?",
+   "verzi",
+   [
+    "maro",
+    "galbene",
+    "albastre"
+   ],
+   "Green socks."
+  ],
+  [
+   "Dan spune: I’m wearing brown shoes and green socks. Ce culoare au pantofii?",
+   "maro",
+   [
+    "verzi",
+    "roz",
+    "negri"
+   ],
+   "Brown shoes."
+  ],
+  [
+   "E vară și e cald. Ce NU porți?",
+   "gloves and a scarf",
+   [
+    "a T-shirt",
+    "a dress",
+    "a sun hat"
+   ],
+   "Mănușile și fularul sunt de iarnă."
+  ],
+  [
+   "E iarnă și e frig. Ce porți?",
+   "a jacket, a hat and gloves",
+   [
+    "a T-shirt and a summer dress",
+    "socks only",
+    "a summer dress"
+   ],
+   "Haine groase."
+  ],
+  [
+   "Ce răspunzi la What are you wearing? dacă porți tricou alb și pantaloni albaștri?",
+   "I’m wearing a white T-shirt and blue trousers.",
+   [
+    "I’m wearing a blue T-shirt and white trousers.",
+    "I’m white and blue.",
+    "I’m wearing trousers white."
+   ],
+   "Culoarea înaintea hainei."
+  ],
+  [
+   "Ce înseamnă Put on your jacket, it’s cold!?",
+   "Pune-ți geaca, e frig!",
+   [
+    "Scoate-ți geaca, e cald!",
+    "Cumpără o geacă, e frig!",
+    "Pune geaca în dulap!"
+   ],
+   "Put on = a pune pe tine."
+  ],
+  [
+   "Ce faci înainte să ieși iarna afară?",
+   "put on my jacket",
+   [
+    "take off my jacket",
+    "take off my hat",
+    "take off my gloves"
+   ],
+   "Ne îmbrăcăm."
+  ],
+  [
+   "Ce faci când intri în clasă, iarna?",
+   "take off my jacket",
+   [
+    "put on my jacket and my hat",
+    "put on my gloves",
+    "put on my scarf"
+   ],
+   "Înăuntru scoatem geaca."
+  ],
+  [
+   "Care e opusul lui put on?",
+   "take off",
+   [
+    "put off",
+    "take on",
+    "wear on"
+   ],
+   "Put on – take off."
+  ],
+  [
+   "Ce culoare iese din roșu și alb?",
+   "pink",
+   [
+    "brown",
+    "orange",
+    "green"
+   ],
+   "Roșu + alb = roz."
+  ],
+  [
+   "Ce culoare iese din albastru și galben?",
+   "green",
+   [
+    "orange",
+    "pink",
+    "brown"
+   ],
+   "Albastru + galben = verde."
+  ],
+  [
+   "Ce culoare iese din roșu și galben?",
+   "orange",
+   [
+    "green",
+    "pink",
+    "brown"
+   ],
+   "Roșu + galben = portocaliu."
+  ],
+  [
+   "Câte haine numește Tom? I’m wearing a T-shirt, trousers, socks and shoes.",
+   "four",
+   [
+    "three",
+    "five",
+    "two"
+   ],
+   "T-shirt, trousers, socks, shoes."
+  ],
+  [
+   "Ce haine din propoziție sunt pentru picioare: a shirt, socks, a hat, shoes?",
+   "socks and shoes",
+   [
+    "a shirt and a hat",
+    "a hat and socks",
+    "a shirt and shoes"
+   ],
+   "Socks și shoes."
+  ],
+  [
+   "Care propoziție e corectă?",
+   "I’m wearing a green jacket.",
+   [
+    "I’m wearing a jacket green.",
+    "I wearing a green jacket.",
+    "I’m wear a green jacket."
+   ],
+   "I’m wearing + culoare + haină."
+  ],
+  [
+   "Care propoziție e greșită?",
+   "Take on your shoes!",
+   [
+    "Take off your shoes!",
+    "Put on your hat!",
+    "Put on your gloves!"
+   ],
+   "Corect: put on sau take off."
+  ],
+  [
+   "Ce poartă Ana dacă spune: I’m wearing my hat, my scarf and my gloves?",
+   "căciulă, fular și mănuși",
+   [
+    "pălărie, rochie și șosete",
+    "geacă, fular și pantofi",
+    "căciulă, cămașă și mănuși"
+   ],
+   "Hat, scarf, gloves."
+  ],
+  [
+   "Ce anotimp e, dacă Ana poartă hat, scarf și gloves?",
+   "iarna",
+   [
+    "vara",
+    "nu se poate ști",
+    "primăvara caldă"
+   ],
+   "Haine de iarnă."
+  ],
+  [
+   "Mama spune Take off your shoes, please! Unde ești, probabil?",
+   "intri în casă",
+   [
+    "ieși în zăpadă",
+    "mergi la școală",
+    "urci în autobuz"
+   ],
+   "În casă ne descălțăm."
+  ],
+  [
+   "Care culoare NU e din lecția de azi, ci era știută dinainte?",
+   "red",
+   [
+    "pink",
+    "brown",
+    "orange"
+   ],
+   "Azi am adăugat pink, brown și orange."
+  ],
+  [
+   "Ce culori noi s-au învățat azi?",
+   "pink, brown, orange",
+   [
+    "red, blue, green",
+    "black, white, yellow",
+    "red, pink, white"
+   ],
+   "Pink, brown, orange."
+  ],
+  [
+   "Feni încheie: culoarea stă înaintea hainei, spunem ce purtăm cu I’m wearing. Ce mai spune?",
+   "punem hainele cu put on și le scoatem cu take off",
+   [
+    "punem cu take off și scoatem cu put on",
+    "hainele nu se scot",
+    "culoarea stă după haină"
+   ],
+   "Put on – take off."
+  ],
+  [
+   "Tradu: Port o rochie roz și pantofi albi.",
+   "I’m wearing a pink dress and white shoes.",
+   [
+    "I’m wearing a white dress and pink shoes.",
+    "I’m wearing a dress pink and shoes white.",
+    "I’m wearing a pink shirt and white socks."
+   ],
+   "Pink dress, white shoes."
+  ],
+  [
+   "Tradu: Scoate-ți căciula, te rog!",
+   "Take off your hat, please!",
+   [
+    "Put on your hat, please!",
+    "Take off your shoes, please!",
+    "Put off your hat, please!"
+   ],
+   "Take off = a scoate."
+  ],
+  [
+   "Ce răspunzi la What are you wearing? dacă porți o geacă verde?",
+   "I’m wearing a green jacket.",
+   [
+    "I’m wearing a jacket green.",
+    "I’m a green jacket.",
+    "It’s a green, jacket."
+   ],
+   "I’m wearing + culoare + haină."
+  ],
+  [
+   "Mara poartă: a white shirt, a blue dress și black shoes. Ce culoare are rochia?",
+   "albastră",
+   [
+    "albă",
+    "neagră",
+    "roz"
+   ],
+   "Blue dress."
+  ],
+  [
+   "Mara poartă: a white shirt, a blue dress și black shoes. Ce e alb?",
+   "cămașa",
+   [
+    "rochia",
+    "pantofii",
+    "fularul"
+   ],
+   "White shirt."
+  ],
+  [
+   "Câte haine de iarnă sunt în lista: hat, T-shirt, scarf, gloves?",
+   "three",
+   [
+    "four",
+    "two",
+    "one"
+   ],
+   "Hat, scarf, gloves."
+  ],
+  [
+   "Ce haină e de prisos pentru o zi friguroasă: jacket, gloves, scarf, T-shirt?",
+   "T-shirt",
+   [
+    "jacket",
+    "gloves",
+    "scarf"
+   ],
+   "Tricoul e pentru vară."
+  ],
+  [
+   "Care pereche e greșită?",
+   "gloves – șosete",
+   [
+    "socks – șosete",
+    "gloves – mănuși",
+    "scarf – fular"
+   ],
+   "Gloves = mănuși."
+  ],
+  [
+   "Care pereche e greșită?",
+   "trousers – pantofi",
+   [
+    "shoes – pantofi",
+    "trousers – pantaloni",
+    "dress – rochie"
+   ],
+   "Trousers = pantaloni."
+  ],
+  [
+   "Care pereche e corectă?",
+   "brown – maro",
+   [
+    "brown – roz",
+    "pink – maro",
+    "orange – roz"
+   ],
+   "Brown = maro."
+  ],
+  [
+   "Ana spune: Take off your gloves. Ce faci?",
+   "îmi scot mănușile",
+   [
+    "îmi pun mănușile",
+    "îmi scot șosetele",
+    "îmi pun fularul"
+   ],
+   "Take off = a scoate."
+  ],
+  [
+   "Ce înseamnă I’m wearing my hat?",
+   "Îmi port căciula.",
+   [
+    "Îmi scot căciula.",
+    "Îmi cumpăr o căciulă.",
+    "Îmi caut căciula."
+   ],
+   "I’m wearing = port."
+  ],
+  [
+   "Ce propoziție descrie un copil pregătit de zăpadă?",
+   "I’m wearing a hat, a scarf and gloves.",
+   [
+    "I’m wearing a T-shirt and a summer dress.",
+    "I’m taking off my jacket.",
+    "I’m wearing socks and no shoes."
+   ],
+   "Haine de iarnă."
+  ],
+  [
+   "Ce culoare are cărbunele?",
+   "black",
+   [
+    "white",
+    "pink",
+    "orange"
+   ],
+   "Cărbunele e negru."
+  ],
+  [
+   "Ce lipsește: It’s cold! Put ___ your jacket!",
+   "on",
+   [
+    "off",
+    "in",
+    "at"
+   ],
+   "Put on = a pune pe tine."
+  ],
+  [
+   "Ce lipsește: Take ___ your shoes, please!",
+   "off",
+   [
+    "on",
+    "in",
+    "at"
+   ],
+   "Take off = a scoate."
+  ],
+  [
+   "Ce culoare are o banană coaptă?",
+   "yellow",
+   [
+    "brown",
+    "blue",
+    "pink"
+   ],
+   "Banana coaptă e galbenă."
+  ]
+ ]
+}
