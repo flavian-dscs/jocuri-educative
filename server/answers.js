@@ -1,6 +1,6 @@
 'use strict';
 // Răspunsurile elevilor din jocuri și teme: raportul pentru învățător și întrebările greșite care revin.
-const { all, run } = require('./db');
+const { all, run, tx } = require('./db');
 const { SUBJECTS } = require('./questions');
 
 const MATERII = [...Object.keys(SUBJECTS), 'logica'];
@@ -53,7 +53,29 @@ function curata(list) {
   return out;
 }
 
-function salveaza({ orgId, classId, studentId = null, sessionId = null, homeworkId = null }, list) {
+function salveaza(cine, list) {
+  // toate răspunsurile unui joc într-o singură scriere pe disc
+  const n = tx(() => salveazaRanduri(cine, list));
+  if (n && cine.classId) uitaClasa(cine.classId);
+  return n;
+}
+
+// Rapoartele grele ale clasei (raportul, harta greșelilor), ținute minte un minut: un învățător care
+// le deschide de mai multe ori nu le face pe toate din nou. Un răspuns nou al clasei le șterge.
+const MEMORIE = new Map(); // classId → Map(cheie → { t, v })
+const VIATA_MS = 60_000;
+function dinMemorie(classId, cheie, fa) {
+  const m = MEMORIE.get(classId) || MEMORIE.set(classId, new Map()).get(classId);
+  const x = m.get(cheie);
+  if (x && Date.now() - x.t < VIATA_MS) return structuredClone(x.v);
+  const v = fa();
+  m.set(cheie, { t: Date.now(), v });
+  if (MEMORIE.size > 2000) MEMORIE.delete(MEMORIE.keys().next().value);
+  return structuredClone(v);
+}
+const uitaClasa = (classId) => MEMORIE.delete(classId);
+
+function salveazaRanduri({ orgId, classId, studentId = null, sessionId = null, homeworkId = null }, list) {
   const rows = curata(list);
   for (const r of rows) {
     run(
@@ -174,4 +196,4 @@ function deReluat(classId, { perElev = 6, zile = 30 } = {}) {
   return out;
 }
 
-module.exports = { curata, salveaza, raport, profilElev, deReluat, cheieGrup, exercitiu };
+module.exports = { curata, salveaza, raport, profilElev, deReluat, cheieGrup, exercitiu, dinMemorie, uitaClasa };

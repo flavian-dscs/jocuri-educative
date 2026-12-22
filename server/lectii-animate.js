@@ -55,6 +55,12 @@ const NUME_MATERII = {
   rutiera: 'Educație rutieră', siguranta: 'Siguranță și prim ajutor', financiara: 'Educație financiară', ecologie: 'Educație ecologică',
   online: 'Siguranță online', cultura: 'Cultură generală', stiai: 'Știai că?', sah: 'Șah', traditii: 'Tradiții românești', sport: 'Sport și olimpism',
   franceza: 'Limba franceză', germana: 'Limba germană', logica: 'Logică',
+  // opționalele (aceleași nume ca în public/js/materii-nume.js)
+  'aventuri-lumea-sunetelor': 'Aventuri în lumea sunetelor', 'educatie-nutritionala': 'Educație nutrițională',
+  'aventura-universului': 'Aventura cunoașterii Universului', 'educatie-sanatate': 'Educație pentru sănătate',
+  'prevenirea-riscului-rutier': 'Prevenirea riscului rutier', 'comunicare-relationala': 'Comunicare relațională',
+  'de-a-arhitectura': 'De-a arhitectura', 'design-thinking': 'Design Thinking', 'educatie-audiovizuala': 'Educație audiovizuală',
+  'ora-de-fotbal': 'Ora de fotbal', minibaschet: 'Minibaschet', minihandbal: 'Minihandbal', 'viitorii-olimpioni': 'Viitorii olimpioni',
 };
 
 /** Lecția cu acest id (după incarca()), sau null. */

@@ -17,7 +17,20 @@ const { catalog } = require('./catalog');
 function lectiiJoc(g, m) {
   const C = catalog();
   const ids = [...C.unitati.keys()].filter((k) => k.startsWith(`${g}|${m}|`)).flatMap((k) => C.unitati.get(k));
-  return ids.map((id) => ({ id, titlu: C.lectii.get(id).titlu }));
+  return ids.map((id) => ({ id, titlu: C.lectii.get(id).titlu, unitate: C.lectii.get(id).cheieUnitate }));
+}
+/** Lecțiile animate ale unei clase (id-urile din public/js/lectii-animate/index.mjs, în ordinea paginii). */
+function lectiiAnimate(g) {
+  const txt = require('node:fs').readFileSync(require('node:path').join(__dirname, '../public/js/lectii-animate/index.mjs'), 'utf8');
+  const lista = (/LISTA\s*=\s*\[([\s\S]*?)\]/.exec(txt) || [])[1] || '';
+  const pref = g === 0 ? 'cp-' : `cl${g}-`;
+  return [...lista.matchAll(/'([a-z0-9-]+)'/g)].map((m) => m[1]).filter((id) => id.startsWith(pref));
+}
+/** Materiile din catalogul jocurilor pentru o clasă (română și matematică întâi). */
+function materiiJoc(g) {
+  const C = catalog();
+  const m = [...new Set([...C.unitati.keys()].filter((k) => k.startsWith(`${g}|`)).map((k) => k.split('|')[1]))];
+  return [...IR.MATERII, ...m.filter((x) => !IR.MATERII.includes(x))];
 }
 /** 5 întrebări dintr-o lecție (din banca ei dacă e din programă, altfel generate de jocuri). */
 function intrebariLectie(id) {
@@ -107,7 +120,7 @@ function conturi() {
   const clase = all('SELECT * FROM classes WHERE org_id = ? AND active = 1 ORDER BY grade, letter', org.id);
   const profi = membri.map((u) => {
     const c = clase.find((x) => x.homeroom_user_id === u.id);
-    const rol = u.role === 'director' ? 'Director' : c ? `${c.grade === 0 ? 'Învățătoare' : /^(Dan|Mihai|Andrei)/.test(u.name) ? 'Învățător' : 'Învățătoare'} · ${className(c)}` : 'Profesoară de engleză · clasele a III-a și a IV-a';
+    const rol = u.role === 'director' ? 'Director' : c ? `${c.grade === 0 ? 'Învățătoare' : /^(Dan|Mihai|Andrei)/.test(u.name) ? 'Învățător' : 'Învățătoare'} · ${className(c)}` : 'Profesoară de engleză · toate clasele';
     return { tip: 'user', id: u.id, nume: u.name, rol, grade: c?.grade ?? null };
   });
   const parinti = all(
@@ -119,8 +132,14 @@ function conturi() {
 }
 
 /** Scoate școala demo, conturile și părinții ei. */
+// datele de acasă ale familiilor demo (aplicația părinților și a copiilor), fiecare grup în fișierul lui
+const FAMILIE = ['./demo-familie-parinte', './demo-familie-copil'].map((f) => require(f));
+
 function sterge() {
   tx(() => {
+    const elevi = all('SELECT s.id FROM students s JOIN organizations o ON o.id = s.org_id WHERE o.demo = 1').map((x) => x.id);
+    const parinti = all('SELECT id FROM parents WHERE email LIKE ?', `%@${DOMENIU}`).map((x) => x.id);
+    for (const F of FAMILIE) F.sterge({ elevi, parinti });
     for (const o of all('SELECT id FROM organizations WHERE demo = 1')) run('DELETE FROM organizations WHERE id = ?', o.id);
     for (const u of all('SELECT id FROM users WHERE email LIKE ?', `%@${DOMENIU}`)) {
       run('UPDATE licenses SET created_by = NULL WHERE created_by = ?', u.id);
@@ -169,7 +188,7 @@ function creeaza() {
     for (const [grade, numeInv, emailInv, copil, numeParinte] of CLASE) {
       const inv = user(numeInv, emailInv, 'profesor');
       const cid = Number(run('INSERT INTO classes (org_id, grade, letter, school_year, homeroom_user_id) VALUES (?, ?, ?, ?, ?)', org, grade, 'A', an, inv).lastInsertRowid);
-      if (grade >= 3) run("INSERT INTO class_teachers (class_id, user_id, subject) VALUES (?, ?, 'Limba engleză')", cid, engleza);
+      run("INSERT INTO class_teachers (class_id, user_id, subject) VALUES (?, ?, ?)", cid, engleza, grade >= 2 ? 'Limba engleză' : 'Limba engleză (opțional)');
       const elevi = [];
       for (let i = 0; i < ELEVI_PE_CLASA; i++) {
         let first, last, g;
@@ -193,7 +212,8 @@ function creeaza() {
       }
       clase.push({ id: cid, grade, inv, numeInv, elevi, copil, numeParinte });
     }
-    const corect = (e, l, plus = 0) => r() < Math.min(0.98, Math.max(0.05, e.p + (e.dom[IR.lectiaProgramei(l)?.domeniu] || 0) + plus));
+    const grele = new Set(); // lecțiile unităților mai grele (mai multe greșeli)
+    const corect = (e, l, plus = 0) => r() < Math.min(0.98, Math.max(0.05, e.p + (e.dom[IR.lectiaProgramei(l)?.domeniu] || 0) + plus - (grele.has(l) ? 0.3 : 0)));
 
     const raspuns = (o, cls, e, q, ok, cand, { sesiune = null, tema = null } = {}) => {
       const ans = ok ? q.choices[q.correctIndex] : q.choices.find((_, k) => k !== q.correctIndex) || '';
@@ -218,10 +238,17 @@ function creeaza() {
       const lectii = (m) => IR.lectiiPe(g, m).sort((a, b) => a.ordine - b.ordine);
       const lec = { romana: lectii('romana'), matematica: lectii('matematica') };
       // jocurile de la clasă se joacă pe lecțiile jocurilor (catalogul), ca în aplicația adevărată
-      const lecJoc = Object.fromEntries(IR.MATERII.map((m) => {
-        const j = g >= 1 ? lectiiJoc(g, m) : [];
-        return [m, j.length ? j : lec[m]];
-      }));
+      const lecJoc = Object.fromEntries(materiiJoc(g).map((m) => {
+        const j = lectiiJoc(g, m);
+        // la CP, română și matematică vin din programă (catalogul jocurilor nu le are pe unități)
+        return [m, j.length ? j : (lec[m] || []).map((l) => ({ ...l, unitate: `0|${m}|${l.unitate}` }))];
+      }).filter(([, ls]) => ls.length));
+      const materiiCls = Object.keys(lecJoc);
+      // o unitate mai grea la română și la matematică (a doua predată): harta greșelilor are ce arăta
+      for (const m of IR.MATERII.filter((x) => lecJoc[x])) {
+        const u = [...new Set(lecJoc[m].map((l) => l.unitate))][1];
+        for (const l of lecJoc[m]) if (l.unitate === u) grele.add(l.id);
+      }
 
       // ---------- evaluarea inițială ÎR (acum 6 săptămâni) și cea de progres (săptămâna trecută) ----------
       const evaluari = { initiala: {}, progres: {} };
@@ -329,23 +356,27 @@ function creeaza() {
       }
 
       // ---------- jocurile de la clasă (ultimele 5 săptămâni), pe lecțiile predate ----------
-      const predate = { romana: [], matematica: [] };
+      const predate = Object.fromEntries(materiiCls.map((m) => [m, []]));
       const zileJoc = zileDeScoala(36);
-      const total = { romana: lecJoc.romana.length, matematica: lecJoc.matematica.length };
+      // română și matematică se joacă mai des decât celelalte materii
+      const pondere = materiiCls.flatMap((m) => Array(IR.MATERII.includes(m) ? 3 : 1).fill(m));
       zileJoc.forEach((d, k) => {
-        for (const m of IR.MATERII) {
-          // progresul prin programă: de la ~25% la ~40% din lecțiile anului
-          const pana = Math.max(1, Math.round(total[m] * (0.3 + (0.25 * k) / zileJoc.length)));
+        for (const m of materiiCls) {
+          // progresul prin programă: la română și matematică de la ~35% la ~65% din lecțiile anului;
+          // celelalte materii au puține lecții în jocuri și sunt parcurse toate până acum
+          const fr = IR.MATERII.includes(m) ? 0.35 + (0.3 * k) / zileJoc.length : 0.4 + (0.6 * (k + 1)) / zileJoc.length;
+          const pana = Math.max(1, Math.round(lecJoc[m].length * fr));
           for (const l of lecJoc[m].slice(0, pana)) if (!predate[m].some((x) => x.l.id === l.id)) predate[m].push({ l, zi: ziIso(d) });
         }
-        if (r() > 0.7) return; // nu se joacă în fiecare zi
-        const m = k % 2 ? 'matematica' : 'romana';
-        const recente = predate[m].slice(-4);
-        if (!recente.length) return;
+        for (let sesiune = 0; sesiune < 2; sesiune++) {
+        if (r() > (sesiune ? 0.4 : 0.85)) continue; // nu se joacă în fiecare zi
+        const m = sesiune ? alege(pondere) : k % 2 ? 'matematica' : 'romana';
+        const recente = (predate[m] || []).slice(-4);
+        if (!recente.length) continue;
         const l = recente[Math.floor(r() * recente.length)].l;
         const qs = intrebariLectie(l.id);
-        if (qs.length < 3) return;
-        const cand = laOra(d, 9 + (k % 4), 15);
+        if (qs.length < 3) continue;
+        const cand = laOra(d, 9 + ((k + sesiune * 2) % 5), 15);
         const sid = Number(run('INSERT INTO game_sessions (org_id, class_id, user_id, game_id, started_at, ended_at) VALUES (?, ?, ?, ?, ?, ?)', org, cls.id, cls.inv, 'tara-tara', cand, cand).lastInsertRowid);
         for (const e of amesteca(cls.elevi).slice(0, 14 + Math.floor(r() * 10))) {
           let ok = 0;
@@ -360,15 +391,29 @@ function creeaza() {
           e.xp += xp;
           e.coins += ok + (won ? 3 : 0);
         }
+        }
       });
+      // unitățile la care s-a lucrat în joc acoperă și lecțiile mai vechi ale unității (exersate în timp)
+      for (const m of materiiCls)
+        for (const { l, zi } of predate[m]) {
+          const qs = intrebariLectie(l.id).slice(0, 3);
+          if (!qs.length) continue;
+          const cand = laOra(new Date(Date.parse(`${zi}T12:00:00Z`)), 12, 30);
+          for (const e of amesteca(cls.elevi).slice(0, 18))
+            for (const q of qs) raspuns(org, cls, e, q, corect(e, l.id, IR.MATERII.includes(m) ? 0.06 : 0.12), cand, {});
+        }
       // recapitularea lecțiilor predate (de la clasa I; la CP nu se face): unele sunt de recapitulat chiar azi
-      if (g >= 1) for (const m of IR.MATERII)
+      if (g >= 1) for (const m of IR.MATERII.filter((x) => predate[x]))
         for (const { l, zi } of predate[m]) {
           const varsta = Math.round((Date.now() - Date.parse(`${zi}T12:00:00Z`)) / 864e5);
           const step = varsta > 30 ? 3 : varsta > 7 ? 2 : varsta > 1 ? 1 : 0;
           const due = step >= 3 ? null : plusZile(zi, [1, 7, 30][step] + (step ? [0, 1, 7][step] : 0));
           run("INSERT OR IGNORE INTO recaps (class_id, lesson, taught_on, step, due_on, last_on, last_result, source) VALUES (?, ?, ?, ?, ?, ?, ?, 'auto')", cls.id, l.id, zi, step, due && due < ziIso(acum()) ? ziIso(acum()) : due, step ? plusZile(zi, 1) : null, step ? 'bine' : null);
         }
+      // câteva lecții de reluat chiar azi (recapitularea zilei are mereu ce arăta)
+      if (g >= 1)
+        run(`UPDATE recaps SET due_on = ?, step = MAX(step, 1), last_on = COALESCE(last_on, taught_on) WHERE class_id = ? AND lesson IN (
+               SELECT lesson FROM recaps WHERE class_id = ? AND taught_on < ? ORDER BY taught_on DESC LIMIT 3 OFFSET 1)`, ziIso(acum()), cls.id, cls.id, ziIso(zileInUrma(1)));
 
       // ---------- temele obișnuite: una încheiată, una deschisă ----------
       for (const [k, zile] of [[0, 12], [1, 2]]) {
@@ -393,7 +438,16 @@ function creeaza() {
         }
       }
 
-      // ---------- citirea fluentă (clasele I–IV): o probă la început și una acum ----------
+      // ---------- citirea fluentă: la CP o primă probă (cuvinte scurte), la I–IV una la început și una acum ----------
+      if (g === 0)
+        for (const e of cls.elevi) {
+          const citite = Math.max(3, Math.round(6 + e.p * 22 + r() * 5));
+          const gr = Math.max(0, Math.round((1 - e.p) * 5 + r() * 2));
+          run(
+            'INSERT INTO lectura_fluenta (org_id, class_id, student_id, created_by, zi, titlu, nivel, cuvinte, citite, gresite, secunde, cpm, acuratete, created_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, 60, ?, ?, ?)',
+            org, cls.id, e.id, cls.inv, ziIso(zileInUrma(6)), 'Ana și ursul', 0, 40, citite, Math.min(gr, citite - 1), citite - Math.min(gr, citite - 1), Math.round((100 * (citite - Math.min(gr, citite - 1))) / citite), laOra(zileInUrma(6), 11),
+          );
+        }
       if (g >= 1) {
         const norma = [0, 45, 70, 90, 110][g];
         const titluri = ['', 'Iepurașul și morcovul', 'Ursul brun din Carpați', 'Castelul de nisip', 'Drumul apei'];
@@ -411,6 +465,55 @@ function creeaza() {
         }
       }
 
+      // ---------- înțelegerea textului: biletele de lectură pe niveluri (L = literal, I = inferențial, C = critic) ----------
+      const LECTURI = {
+        0: ['Ana și ursul', [['L', 'Cu cine s-a jucat Ana?', 'cu ursulețul', ['cu pisica', 'cu fratele']], ['L', 'Unde s-au jucat?', 'în parc', ['la mare', 'în pădure']], ['I', 'De ce era Ana veselă?', 'și-a găsit ursulețul', ['a plouat', 'a pierdut mingea']], ['C', 'Ce ai face tu dacă ai găsi o jucărie pierdută?', 'o duc celui care a pierdut-o', ['o ascund', 'o arunc']]]],
+        1: ['Iepurașul și morcovul', [['L', 'Ce a găsit iepurașul în grădină?', 'un morcov mare', ['un măr', 'o ciupercă']], ['L', 'Cine l-a ajutat să-l scoată?', 'prietenii lui', ['vulpea', 'nimeni']], ['I', 'De ce n-a putut scoate morcovul singur?', 'era prea mare', ['era prea mic', 'nu-i plăcea']], ['C', 'Ce ne învață povestea?', 'împreună reușim mai ușor', ['e bine să fii singur', 'morcovii sunt mici']]]],
+        2: ['Ursul brun din Carpați', [['L', 'Unde trăiește ursul brun?', 'în pădurile munților', ['la malul mării', 'în deșert']], ['L', 'Ce face ursul iarna?', 'doarme în bârlog', ['zboară spre sud', 'înoată']], ['I', 'De ce mănâncă ursul mult toamna?', 'ca să aibă rezerve pentru iarnă', ['pentru că e supărat', 'ca să slăbească']], ['C', 'Cum ne purtăm când vizităm pădurea?', 'păstrăm liniștea și curățenia', ['lăsăm gunoaie', 'facem gălăgie']]]],
+        3: ['Castelul de nisip', [['L', 'Cu ce au construit copiii castelul?', 'cu nisip ud', ['cu pietre', 'cu lemne']], ['L', 'Ce a stricat castelul?', 'un val mai mare', ['vântul', 'un câine']], ['I', 'Cum s-au simțit copiii la final?', 'triști, apoi hotărâți să-l refacă', ['supărați pe toți', 'indiferenți']], ['C', 'Ce ai fi făcut tu ca să protejezi castelul?', 'l-aș fi construit mai departe de apă', ['l-aș fi lăsat așa', 'aș fi plecat acasă']]]],
+        4: ['Drumul apei', [['L', 'De unde pornește picătura de apă?', 'dintr-un izvor de munte', ['dintr-o fântână', 'din mare']], ['L', 'În ce se varsă râul?', 'în mare', ['într-un lac mic', 'în pământ']], ['I', 'De ce se încălzește apa și urcă în nori?', 'din cauza căldurii soarelui', ['din cauza vântului', 'din cauza pietrelor']], ['C', 'De ce e important să nu poluăm râurile?', 'apa curată e necesară tuturor viețuitoarelor', ['pentru că râurile sunt reci', 'nu e important']]]],
+      };
+      const [titluL, qsL] = LECTURI[g];
+      for (const [zile, plus] of [[20, -0.05], [6, 0.04]]) {
+        const fixed = qsL.map(([nivel, prompt, corectL, gresite]) => {
+          const choices = amesteca([corectL, ...gresite]);
+          return { subject: 'romana', topic: `Lectură: ${titluL}`, prompt, choices, correctIndex: choices.indexOf(corectL), nivel };
+        });
+        const creata = laOra(zileInUrma(zile), 10, 30);
+        const hid = Number(run(
+          "INSERT INTO homework (org_id, class_id, created_by, code, title, grade, lessons, subjects, level, count, kind, show_answers, feedback, only_students, closes_at, options, fixed, active, created_at) VALUES (?, ?, ?, ?, ?, ?, '[]', ?, 'normal', ?, 'bilet', 1, 1, '[]', ?, ?, ?, 0, ?)",
+          org, cls.id, cls.inv, require('./routes/homework').codNou(), `📖 ${titluL}`, Math.max(1, g), JSON.stringify(['romana']), fixed.length, laOra(zileInUrma(zile), 11).replace(' ', 'T') + '.000Z', JSON.stringify({ lectura: `demo-${g}` }), JSON.stringify(fixed), creata,
+        ).lastInsertRowid);
+        for (const e of cls.elevi) {
+          if (r() < 0.05) continue;
+          let ok = 0;
+          for (const q of fixed) {
+            const c = r() < Math.min(0.97, e.p + plus - (q.nivel === 'C' ? 0.12 : q.nivel === 'I' ? 0.06 : 0));
+            ok += c;
+            raspuns(org, cls, e, { ...q, lectie: null }, c, creata, { tema: hid });
+          }
+          rezultat(hid, e, ok, fixed.length, creata);
+        }
+      }
+
+      // ---------- lecțiile animate predate la tablă (Modul Predare) și planul zilei ----------
+      const animate = lectiiAnimate(g);
+      const pred = animate.slice(0, Math.max(6, Math.round(animate.length * 0.3)));
+      pred.forEach((id, k) => {
+        const zile = Math.max(1, Math.round(70 - (68 * k) / pred.length));
+        run('INSERT INTO class_lectii_predate (class_id, lectie, user_id, nivel, created_at) VALUES (?, ?, ?, ?, ?)', cls.id, id, cls.inv, g >= 2 && k % 4 === 0 ? 'complet' : 'baza', laOra(zileInUrma(zile), 9 + (k % 3), 10));
+        if (k % 5 === 0) run('INSERT INTO class_lectii_predate (class_id, lectie, user_id, nivel, created_at) VALUES (?, ?, ?, ?, ?)', cls.id, id, cls.inv, 'baza', laOra(zileInUrma(Math.max(1, zile - 9)), 10, 40));
+      });
+      const urm = animate[pred.length] || animate[0];
+      const plan = (gata) => [
+        { icon: '🔁', text: 'Recapitularea de azi (5 minute)', minute: 5, link: `/clasa/${cls.id}/recapitulare`, gata },
+        ...(urm ? [{ icon: '🎬', text: 'Lecția animată nouă', minute: 15, link: `/lectie-animata.html?l=${urm}&mod=predare&clasa=${g}`, gata }] : []),
+        { icon: '🎮', text: 'Joc la tablă pe lecția de azi', minute: 10, link: null, gata },
+        { icon: '🎟️', text: 'Biletul de ieșire', minute: 3, link: `/clasa/${cls.id}/bilet`, gata: false },
+      ];
+      run('INSERT INTO class_plan (class_id, zi, pasi, updated_at) VALUES (?, ?, ?, ?)', cls.id, ziIso(zileInUrma(1)), JSON.stringify(plan(true)), laOra(zileInUrma(1), 8));
+      run('INSERT INTO class_plan (class_id, zi, pasi, updated_at) VALUES (?, ?, ?, ?)', cls.id, ziIso(acum()), JSON.stringify(plan(false).map((p, i) => ({ ...p, gata: i === 0 }))), laOra(acum(), 7, 50));
+
       // ---------- steluțele clasei, mesajul pentru părinți, diplomele ----------
       const motive = ['ajutor', 'atentie', 'curaj', 'efort', 'prietenie', 'ordine', 'liniste', 'idee'];
       for (const d of zileDeScoala(18)) for (const e of amesteca(cls.elevi).slice(0, 3)) run('INSERT INTO class_stele (class_id, student_id, motiv, user_id, created_at) VALUES (?, ?, ?, ?, ?)', cls.id, e.id, alege(motive), cls.inv, laOra(d, 12));
@@ -419,14 +522,151 @@ function creeaza() {
       for (const e of cls.elevi.filter((x) => x.p > 0.8).slice(0, 4))
         run("INSERT OR IGNORE INTO diplomas (student_id, class_id, kind, key, emoji, title, text, awarded_by, created_at) VALUES (?, ?, 'manual', ?, '🏆', 'Cel mai harnic cititor', 'Pentru că a citit în fiecare zi o poveste.', ?, ?)", e.id, cls.id, `demo-cititor-${e.id}`, cls.inv, laOra(zileInUrma(9), 12));
 
+      // fiecare copil are măcar o steluță de la clasă
+      for (const e of cls.elevi) run('INSERT INTO class_stele (class_id, student_id, motiv, user_id, created_at) VALUES (?, ?, ?, ?, ?)', cls.id, e.id, alege(motive), cls.inv, laOra(zileInUrma(2 + (e.id % 20)), 11));
+
+      // ---------- biletele de ieșire (încheiate), cu feedbackul copiilor ----------
+      const predateRM = IR.MATERII.flatMap((m) => (predate[m] || []).map((x) => ({ ...x, m })));
+      for (const [k, zile] of [[0, 15], [1, 8], [2, 3], [3, 1]]) {
+        const x = predateRM.filter((y) => y.m === (k % 2 ? 'matematica' : 'romana')).at(-1 - k);
+        if (!x) continue;
+        const fixed = intrebariLectie(x.l.id).slice(0, 3);
+        if (fixed.length < 3) continue;
+        const creata = laOra(zileInUrma(zile), 11, 40);
+        const hid = temaNoua(cls, { title: `Bilet: ${x.l.titlu}`.slice(0, 80), kind: 'bilet', lessons: [x.l.id], subjects: [x.m], fixed, creata, closes: laOra(zileInUrma(zile), 12, 10).replace(' ', 'T') + '.000Z' });
+        run('UPDATE homework SET active = 0 WHERE id = ?', hid);
+        for (const e of cls.elevi) {
+          if (r() < 0.06) continue; // absenți
+          let ok = 0;
+          for (const q of fixed) {
+            const c = corect(e, x.l.id, 0.12);
+            ok += c;
+            raspuns(org, cls, e, q, c, creata, { tema: hid });
+          }
+          rezultat(hid, e, ok, 3, creata);
+          run('UPDATE homework_results SET feedback = ? WHERE homework_id = ? AND student_id = ?', ok === 3 ? 'bine' : ok === 2 ? 'aproape' : 'greu', hid, e.id);
+        }
+      }
+
+      // ---------- fișele de lucru (completate online de copii) ----------
+      for (const [k, zile] of [[0, 10], [1, 4]]) {
+        const m = k ? 'matematica' : 'romana';
+        const ls = (predate[m] || []).slice(-4 - k * 2, (predate[m] || []).length - k * 2).map((x) => x.l);
+        const qs = ls.flatMap((l) => intrebariLectie(l.id).slice(0, 3)).slice(0, 10);
+        if (qs.length < 6) continue;
+        const creata = laOra(zileInUrma(zile), 13);
+        const hid = temaNoua(cls, {
+          title: `Fișă: ${ls.at(-1).titlu}`.slice(0, 80), kind: 'fisa', lessons: ls.map((l) => l.id), subjects: [m], fixed: { A: qs }, count: qs.length, creata,
+          options: { variante: 1, tip: 'variante', nume: true, raspunsuri: true, reflectie: false, online: true, rezultate: true },
+        });
+        for (const e of cls.elevi) {
+          if (r() < 0.15) continue;
+          let ok = 0;
+          const cand = laOra(zileInUrma(zile), 13, 20 + (e.id % 30));
+          for (const q of qs) {
+            const c = corect(e, q.lectie, 0.12);
+            ok += c;
+            raspuns(org, cls, e, q, c, cand, { tema: hid });
+          }
+          rezultat(hid, e, ok, qs.length, cand);
+        }
+      }
+
+      // ---------- testele de unitate (de la clasa I): unitățile terminate, cu calificativele puse ----------
+      if (g >= 1) {
+        const Ev = require('./evaluare');
+        for (const m of materiiCls.filter((x) => x !== 'stiai').slice(0, 3)) {
+          const facute = [...new Set(lecJoc[m].map((l) => l.unitate))].filter((u) => lecJoc[m].filter((l) => l.unitate === u).every((l) => predate[m].some((x) => x.l.id === l.id)));
+          facute.slice(0, IR.MATERII.includes(m) ? 2 : 1).forEach((u, k, toate) => {
+            const ls = lecJoc[m].filter((l) => l.unitate === u);
+            const fixed = ls.flatMap((l) => intrebariLectie(l.id)).slice(0, 10);
+            if (fixed.length < 6) return;
+            const zile = 20 - k * 12;
+            const creata = laOra(zileInUrma(zile), 9);
+            const hid = temaNoua(cls, { title: `Test: ${u.split('|')[2]}`.slice(0, 80), kind: 'test', lessons: ls.map((l) => l.id), subjects: [m], fixed, creata, options: { unitate: u, subject: m } });
+            run('UPDATE homework SET active = 0 WHERE id = ?', hid);
+            const ultimul = k === toate.length - 1 && IR.MATERII.includes(m);
+            for (const e of cls.elevi) {
+              if (r() < 0.05) continue;
+              let ok = 0;
+              const cand = laOra(zileInUrma(zile), 9, 30);
+              for (const q of fixed) {
+                const c = corect(e, q.lectie, 0.05);
+                ok += c;
+                raspuns(org, cls, e, q, c, cand, { tema: hid });
+              }
+              rezultat(hid, e, ok, fixed.length, cand);
+              // la ultimul test, învățătorul n-a confirmat încă toate calificativele
+              if (ultimul && r() < 0.4) continue;
+              run('INSERT OR IGNORE INTO calificative (class_id, student_id, subject, homework_id, calificativ, user_id, updated_at) VALUES (?, ?, ?, ?, ?, ?, ?)', cls.id, e.id, m, hid, Ev.propune(Math.round((100 * ok) / fixed.length)), cls.inv, cand);
+            }
+          });
+        }
+        // calificativele pe module: modulul 1 pus, modulul 2 (cel de acum) pus la matematică și început la română
+        const P = Ev.perioade(org).lista;
+        const dinNivel = (e) => (e.p > 0.78 ? 'FB' : e.p > 0.62 ? 'B' : e.p > 0.45 ? 'S' : 'I');
+        // la toate materiile la care s-a lucrat (așa cum le arată pagina calificativelor); la română, modulul 2 e pe jumătate
+        const materiiCal = all('SELECT DISTINCT subject FROM answers WHERE class_id = ? AND subject IS NOT NULL', cls.id).map((x) => x.subject);
+        const pune = (e, m, per, cal, zile) => run('INSERT OR IGNORE INTO calificative (class_id, student_id, subject, perioada, calificativ, user_id, updated_at) VALUES (?, ?, ?, ?, ?, ?, ?)', cls.id, e.id, m, per, cal, cls.inv, laOra(zileInUrma(zile), 15));
+        for (const e of cls.elevi)
+          for (const m of materiiCal) {
+            const plus = IR.MATERII.includes(m) ? 0 : 0.1; // la materiile mai ușoare, calificative ceva mai bune
+            pune(e, m, P[0].id, dinNivel({ p: e.p + plus }), 60);
+            if (m !== 'romana' || r() < 0.6) pune(e, m, P[1].id, dinNivel({ p: e.p + plus + 0.04 }), 1);
+          }
+      }
+
+      // ---------- mascota clasei și galeria cu picturi din Atelier ----------
+      run('INSERT INTO class_mascota (class_id, specie, nume, created_at) VALUES (?, ?, ?, ?)', cls.id, ['puisor', 'catel', 'pisica', 'bufnita', 'delfin'][g], ['Piu', 'Azorel', 'Miți', 'Bufi', 'Stropi'][g], laOra(zileInUrma(70), 10));
+      const PI = require('./demo-imagini');
+      amesteca(cls.elevi).slice(0, 8).forEach((e, k) => {
+        const scena = PI.SCENE[(k + g) % PI.SCENE.length];
+        run('INSERT INTO student_desene (student_id, class_id, user_id, desen, titlu, mime, imagine, trimis, created_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)',
+          e.id, cls.id, cls.inv, 'liber', PI.TITLURI[scena], 'image/png', PI.pictura(scena, e.id), k % 2, laOra(zileInUrma(3 + k * 2), 10, 20));
+      });
+
       for (const e of cls.elevi) run('UPDATE students SET xp = xp + ?, coins = coins + ? WHERE id = ?', e.xp, e.coins, e.id);
     }
+
+    // ---------- întrebările scrise de învățători (intră în jocuri alături de cele din platformă) ----------
+    const INTREBARI = [
+      [1, 'matematica', 'Câte picioare au 2 găini?', '4', ['2', '6']],
+      [1, 'romana', 'Câte silabe are cuvântul „ma-și-nă”?', '3', ['2', '4']],
+      [1, 'romana', 'Care cuvânt începe cu sunetul „s”?', 'soare', ['lună', 'casă']],
+      [2, 'matematica', 'Cât fac 5 × 4?', '20', ['9', '24']],
+      [2, 'romana', 'Care este pluralul cuvântului „floare”?', 'flori', ['floare', 'florii']],
+      [2, 'matematica', 'Câți centimetri are un metru?', '100', ['10', '1000']],
+      [3, 'matematica', 'Cât este jumătate din 36?', '18', ['12', '16']],
+      [3, 'romana', 'Ce parte de vorbire este cuvântul „frumos”?', 'adjectiv', ['substantiv', 'verb']],
+      [3, 'stiinte', 'Ce dă plantelor culoarea verde?', 'clorofila', ['apa', 'pământul']],
+      [4, 'matematica', 'Cât este 1000 − 375?', '625', ['725', '635']],
+      [4, 'geografie', 'Care este cel mai lung râu din România?', 'Dunărea', ['Mureșul', 'Oltul']],
+      [4, 'istorie', 'Cine a unit Țara Românească, Transilvania și Moldova în 1600?', 'Mihai Viteazul', ['Ștefan cel Mare', 'Vlad Țepeș']],
+    ];
+    for (const [g, subject, prompt, answer, wrong] of INTREBARI)
+      run("INSERT INTO questions (org_id, created_by, grade, subject, kind, prompt, answer, wrong, level, created_at) VALUES (?, ?, ?, ?, 'alegere', ?, ?, ?, 'normal', ?)", org, clase.find((c) => c.grade === g).inv, g, subject, prompt, answer, JSON.stringify(wrong), laOra(zileInUrma(20 - g * 3), 19));
+    for (const [g, prompt, answer, wrong] of [[3, 'How do you say „pisică” in English?', 'cat', ['dog', 'cow']], [4, 'Choose the colour: the sky is…', 'blue', ['green', 'red']], [2, 'Cum se spune „mulțumesc” în engleză?', 'thank you', ['hello', 'goodbye']]])
+      run("INSERT INTO questions (org_id, created_by, grade, subject, kind, prompt, answer, wrong, level, created_at) VALUES (?, ?, ?, 'engleza', 'alegere', ?, ?, ?, 'normal', ?)", org, engleza, g, prompt, answer, JSON.stringify(wrong), laOra(zileInUrma(11), 18));
 
     // ---------- PRIMII: echipa, activitățile și structura arondată ----------
     const roluri = [[director, ['coordonator']], [engleza, ['consilier']]];
     for (const c of clase) roluri.push([c.inv, c.grade === 2 ? ['cadru_didactic', 'raportare'] : c.grade === 3 ? ['cadru_didactic', 'mate'] : ['cadru_didactic']]);
     for (const [uid, rs] of roluri) for (const rol of rs) run('INSERT INTO primii_echipa (org_id, user_id, rol, created_by) VALUES (?, ?, ?, ?)', org, uid, rol, director);
     run("INSERT INTO primii_structuri (class_id, structura) VALUES (?, 'Școala Primară Sânpetru (structură arondată)')", clase[4].id);
+    // documentele proiectului (PDF-uri de probă)
+    const PI = require('./demo-imagini');
+    const DOCS = [
+      ['grafic', 'Graficul activităților, anul școlar 2026–2027', 'grafic-activitati.pdf', ['Septembrie: aplicarea fisei MATE si evaluarea initiala', 'Octombrie - iunie: Scoala dupa Scoala, de luni pana joi, 14:00-16:00', 'Saptamanal: 2 ore remediale pe grupe la romana si matematica', 'Lunar: activitate cu parintii si o activitate extracurriculara', 'Iunie: evaluarea finala si raportul anual']],
+      ['decizii', 'Decizia de constituire a echipei de proiect', 'decizie-echipa.pdf', ['Coordonator: Elena Vasilescu, director', 'Responsabil MATE: Dan Stoica', 'Responsabil raportare: Carmen Dobre', 'Consilier: Andreea Lungu', 'Cadre didactice: Ioana Marin, Ana Popa, Laura Ene']],
+      ['procese', 'Proces-verbal: întâlnirea cu părinții din noiembrie', 'proces-verbal-parinti.pdf', ['Au participat 58 de parinti de la clasele CP - IV.', 'S-au prezentat activitatile Scoala dupa Scoala si orele remediale.', 'Parintii au primit fisa "Cum citim acasa, 10 minute pe zi".', 'S-a stabilit urmatoarea intalnire in ianuarie.']],
+      ['prezenta', 'Lista de prezență „Școala după Școală”, decembrie', 'prezenta-sds-decembrie.pdf', ['Clasa pregatitoare A: 18 elevi inscrisi, prezenta medie 91%', 'Clasa I A: 18 elevi inscrisi, prezenta medie 88%', 'Clasa a II-a A: 18 elevi inscrisi, prezenta medie 93%', 'Clasa a III-a A: 18 elevi inscrisi, prezenta medie 87%', 'Clasa a IV-a A: 18 elevi inscrisi, prezenta medie 90%']],
+      ['rapoarte', 'Raportul lunar de activitate, noiembrie', 'raport-noiembrie.pdf', ['125 de elevi in grupul tinta; 60 in grupele de invatare remediala', '105 ore remediale tinute; prezenta medie 90%', 'Progres la citire fluenta: +12 cuvinte/minut in medie', '45 de activitati cu elevii si 5 intalniri cu parintii']],
+      ['mate', 'Planul de servicii pentru elevii din grupul țintă', 'plan-servicii.pdf', ['Servicii: masa calda, rechizite, sprijin la teme, consiliere', 'Elevii identificati cu risc primesc plan individualizat de interventie', 'Revizuirea planului: la sfarsitul fiecarui modul']],
+    ];
+    DOCS.forEach(([categorie, titlu, nume, linii], k) => {
+      const buf = PI.pdf(titlu, linii);
+      run('INSERT INTO primii_documente (org_id, categorie, titlu, nume, mime, marime, continut, created_by, created_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)', org, categorie, titlu, nume, 'application/pdf', buf.length, buf, k % 2 ? clase[2].inv : director, laOra(zileInUrma(80 - k * 12), 13));
+    });
     for (const c of clase) {
       const ids = c.elevi.map((e) => e.id);
       const slabi = c.elevi.filter((e) => e.inGrupa).map((e) => e.id);
@@ -454,6 +694,7 @@ function creeaza() {
     const F = require('./familie');
     // PIN-ul zonei părinților e același la toate familiile demo (îl spunem la prezentare)
     const pinHash = hashPassword(PIN);
+    const familii = [];
     for (const c of clase) {
       const e = c.elevi[0];
       const pid = Number(run(
@@ -485,7 +726,10 @@ function creeaza() {
         run("INSERT INTO stele_copil (student_id, n, sursa, ref, zi, created_at) VALUES (?, ?, 'lectie', '', ?, ?)", e.id, 3 + Math.floor(r() * 3), ziIso(d), laOra(d, 18));
       }
       run('UPDATE students SET xp = xp + ?, coins = coins + ? WHERE id = ?', n * 25, n * 3, e.id);
+      familii.push({ elev: one('SELECT * FROM students WHERE id = ?', e.id), parinte: one('SELECT * FROM parents WHERE id = ?', pid), clasa: one('SELECT * FROM classes WHERE id = ?', c.id) });
     }
+    const ctx = { org, rng: r, familii, colegi: (classId) => all('SELECT * FROM students WHERE class_id = ? ORDER BY id', classId), ajutor: { ziIso, zileInUrma, laOra, plusZile, lunea } };
+    for (const F of FAMILIE) F.populeaza(ctx);
     return org;
   });
 }

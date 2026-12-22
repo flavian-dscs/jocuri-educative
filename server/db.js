@@ -331,6 +331,8 @@ CREATE TABLE IF NOT EXISTS diplomas (
 CREATE INDEX IF NOT EXISTS idx_diplomas_class ON diplomas(class_id, created_at);
 
 CREATE INDEX IF NOT EXISTS idx_answers_class ON answers(class_id, created_at);
+-- harta greșelilor și raportul clasei: grupează pe lecții și elevi doar din index, fără să citească rândurile
+CREATE INDEX IF NOT EXISTS idx_answers_harta ON answers(class_id, created_at, lesson, student_id, correct);
 CREATE INDEX IF NOT EXISTS idx_answers_student ON answers(student_id, cheie);
 CREATE INDEX IF NOT EXISTS idx_homework_class ON homework(class_id, created_at);
 CREATE INDEX IF NOT EXISTS idx_licenses_org ON licenses(org_id);
@@ -863,7 +865,9 @@ CREATE INDEX IF NOT EXISTS idx_log_org ON activity_log(org_id, created_at);
 function open(file = DB_FILE) {
   if (file !== ':memory:') fs.mkdirSync(path.dirname(file), { recursive: true });
   const db = new DatabaseSync(file);
-  db.exec('PRAGMA journal_mode = WAL; PRAGMA foreign_keys = ON; PRAGMA busy_timeout = 5000;');
+  // synchronous = NORMAL: în modul WAL baza rămâne mereu întreagă; doar ultimele scrieri dinaintea unei căderi de curent
+  // pot lipsi. Fără el, fiecare scriere așteaptă discul (fsync), iar serverul stă pe loc la fiecare răspuns salvat.
+  db.exec('PRAGMA journal_mode = WAL; PRAGMA foreign_keys = ON; PRAGMA busy_timeout = 5000; PRAGMA synchronous = NORMAL;');
   db.exec(SCHEMA);
   // meseriile jucate înainte de niveluri: stelele de atunci devin stelele nivelului 1
   db.exec('INSERT OR IGNORE INTO meserii_nivele (student_id, meserie, nivel, stele) SELECT student_id, meserie, 1, stele FROM meserii WHERE stele > 0 AND student_id IN (SELECT id FROM students)');
@@ -1061,6 +1065,8 @@ const db = open();
 
 /** Rulează fn într-o tranzacție; anulează totul dacă apare o eroare. */
 function tx(fn) {
+  // deja într-o tranzacție (o funcție care o folosește e chemată din alta): face parte din ea
+  if (db.isTransaction) return fn();
   db.exec('BEGIN');
   try {
     const result = fn();
