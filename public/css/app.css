@@ -977,3 +977,41 @@ img.emoji-rezerva { display: inline-block; width: 1.1em; height: 1.1em; margin: 
 .gc { display: inline-grid; place-items: center; width: 30px; height: 30px; border-radius: 7px; font-style: normal; font-size: .68rem; font-weight: 800; color: #fff; background: #eceff4; }
 .gc.bine { background: #22a55a; } .gc.aproape { background: #f2b01e; color: #4a3500; } .gc.greu { background: #e04848; }
 .gc.putin { background: repeating-linear-gradient(45deg, #eceff4 0 4px, #dfe3ea 4px 8px); }
+
+/* ---------- Ore remediale (ÎR) ---------- */
+.ir-bulina { display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: .8rem; font-weight: 800; white-space: nowrap; background: #eceff4; color: #475066; }
+.ir-bulina.mic { padding: 2px 4px; background: transparent; }
+.ir-bulina.ir-formata:not(.mic) { background: #dcf5e6; color: #146c3a; }
+.ir-bulina.ir-in-curs:not(.mic) { background: #fff3cf; color: #6b4e00; }
+.ir-bulina.ir-neformata:not(.mic) { background: #fde2e2; color: #9b1c1c; }
+.ir-gol { color: #9aa3b5; }
+.ir-tabel th.ir-dom, .ir-tabel td.ir-dom { text-align: center; width: 34px; }
+.ir-tabel tr.ir-clasa td { background: var(--bg, #f5f7fb); }
+.ir-da { color: #c62828; }
+.ir-legenda { margin: 0; }
+.ir-propusa { padding: 8px 10px; border: 1px dashed #c9cfdb; border-radius: 10px; }
+.ir-grupa { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px; padding: 10px 12px; border: 1px solid #e3e7ee; border-radius: 12px; }
+.ir-zi { display: inline-flex; align-items: center; gap: 4px; margin: 2px 12px 2px 0; }
+.ir-elevi-alege { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 4px 12px; max-height: 46vh; overflow: auto; }
+.ir-elev { display: flex; align-items: center; gap: 6px; padding: 4px 6px; border-radius: 8px; }
+.ir-elev.nevoie { background: #fff5f5; }
+.ir-domenii { display: flex; flex-wrap: wrap; gap: 6px; }
+.ir-pasi { display: flex; flex-wrap: wrap; gap: 6px; }
+.ir-pas-mic { background: #eef2fb; border-radius: 999px; padding: 3px 10px; font-size: .8rem; font-weight: 700; }
+.ir-pas { border-left: 4px solid #7c9cf0; padding: 4px 0 8px 12px; }
+.ir-pas-cap { display: flex; align-items: center; gap: 10px; font-size: 1.05rem; }
+.ir-min { background: #7c9cf0; color: #fff; border-radius: 999px; padding: 1px 8px; font-size: .78rem; font-weight: 800; }
+.ir-cron { font-variant-numeric: tabular-nums; font-weight: 800; color: #475066; }
+.ir-cron.gata { color: #c62828; }
+.ir-tabla { display: grid; gap: 10px; padding-left: 22px; font-size: 1.08rem; }
+.ir-tabla li { line-height: 1.5; }
+.ir-var { color: #3b4763; white-space: pre-wrap; }
+.ir-corect { display: block; color: #146c3a; font-weight: 800; }
+.ir-corect[hidden] { display: none; }
+.ir-niv { font-size: .72rem; font-weight: 800; margin-right: 6px; text-transform: uppercase; color: #6b7489; }
+.ir-viz { font-size: 1.4rem; margin-right: 6px; }
+.ir-catalog th, .ir-catalog td.ir-cel { text-align: center; }
+.ir-p { width: 30px; height: 28px; border-radius: 7px; border: 0; font-weight: 900; cursor: pointer; }
+.ir-p.da { background: #dcf5e6; color: #146c3a; } .ir-p.nu { background: #fde2e2; color: #9b1c1c; }
+.ir-tema { max-width: 70px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.ir-tipar { width: 100%; height: 62vh; border: 1px solid #d5d9e2; border-radius: 10px; background: #fff; }

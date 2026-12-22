@@ -121,6 +121,9 @@ export async function biletLive(cls, id, onChange, opt = {}) {
   async function incarca() {
     try {
       d = await api.get(`/homework/${id}`);
+      // biletul doar pentru unii copii (ex. grupa de la ora remedială): îi arătăm doar pe ei
+      const doar = new Set(d.homework.only_students || []);
+      if (doar.size) d.students = d.students.filter((s) => doar.has(s.id));
     } catch (ex) {
       corp.replaceChildren(h('div', { class: 'form-error' }, ex.message));
       return;

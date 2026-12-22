@@ -1,0 +1,585 @@
+// Ore remediale (ÎR): evaluarea inițială pe domeniile programei, grupele de 6–12 copii, ora remedială de 45 de minute,
+// catalogul ÎR (prezența, absențele pe lună) și fișele: progres individual, acordul părintelui, cererea de retragere.
+// Fără note și fără calificative: o competență e „formată”, „în curs de formare” sau „neformată”.
+import { api } from '../api.js';
+import { h, card, pageHead, modal, toast, confirmModal, fmtDate } from '../ui.js';
+import { hartie, biletLive } from './bilet.js';
+
+const TABURI = [
+  ['evaluare', '🧪 Evaluarea inițială'],
+  ['grupe', '👥 Grupele ÎR'],
+  ['ora', '🕘 Ora remedială'],
+  ['catalog', '📒 Catalogul ÎR'],
+  ['fise', '📄 Fișe și acorduri'],
+];
+const MATERIE = { romana: 'Limba română', matematica: 'Matematică', ambele: 'Română și matematică' };
+const ZILE = ['', 'Luni', 'Marți', 'Miercuri', 'Joi', 'Vineri'];
+const STARE = { formata: ['✅', 'formată', 'ir-formata'], in_curs: ['🟡', 'în curs de formare', 'ir-in-curs'], neformata: ['🔴', 'neformată', 'ir-neformata'] };
+const LUNI = ['ianuarie', 'februarie', 'martie', 'aprilie', 'mai', 'iunie', 'iulie', 'august', 'septembrie', 'octombrie', 'noiembrie', 'decembrie'];
+const numeLuna = (l) => `${LUNI[Number(l.slice(5, 7)) - 1]} ${l.slice(0, 4)}`;
+const azi = () => new Date().toISOString().slice(0, 10);
+const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
+const clasaNume = (g) => (g === 0 ? 'pregătitoare' : `a ${['', 'I', 'II-a', 'III-a', 'IV-a'][g]}`);
+const linkTema = (code) => `${location.origin}/tema/${code}`;
+
+/** Bulina unei competențe: starea, procentul și câte răspunsuri. */
+function bulina(r, { mic = false } = {}) {
+  if (!r || !r.stare) return h('span', { class: `ir-bulina ir-gol ${mic ? 'mic' : ''}`, title: r ? `Prea puține răspunsuri (${r.n})` : 'Nelucrat' }, '·');
+  const [ic, t, cls] = STARE[r.stare];
+  return h('span', { class: `ir-bulina ${cls} ${mic ? 'mic' : ''}`, title: `${t}: ${r.procent}% corecte din ${r.n}` }, mic ? ic : `${ic} ${r.procent}%`);
+}
+const legenda = () => h('p', { class: 'muted small ir-legenda' }, '✅ formată (75%+) · 🟡 în curs de formare (50–74%) · 🔴 neformată (sub 50%) · „·” = prea puține răspunsuri. Fără note și fără calificative.');
+
+/** Un document de tipărit (A4) într-o fereastră, cu butonul „Tipărește” (sau „Salvează ca PDF”). */
+function tiparit(titlu, corp, { mesaj } = {}) {
+  const frame = h('iframe', { class: 'ir-tipar', title: titlu });
+  frame.srcdoc = `<!DOCTYPE html><html lang="ro"><head><meta charset="utf-8"><title>${esc(titlu)}</title><style>${CSS_TIPAR}</style></head><body>${corp}</body></html>`;
+  modal({ title: `🖨️ ${titlu}`, wide: true, body: h('div', {}, mesaj ? h('p', { class: 'muted small' }, mesaj) : null, frame), actions: [h('button', { class: 'btn btn-primary', onclick: () => frame.contentWindow?.print() }, '🖨️ Tipărește / PDF')] });
+}
+
+export async function remedierePagina({ params }) {
+  const q = new URLSearchParams(location.search);
+  const tab = TABURI.some(([k]) => k === q.get('t')) ? q.get('t') : 'evaluare';
+  const corp = h('div', { class: 'stack' }, h('p', { class: 'muted' }, 'Se încarcă…'));
+  let d = null;
+  const incarca = async () => {
+    try {
+      d = await api.get(`/classes/${params.id}/ir`);
+    } catch (ex) {
+      return corp.replaceChildren(h('div', { class: 'form-error' }, ex.message));
+    }
+    const c = d.clasa;
+    const sectiune = { evaluare, grupe, ora, catalog, fise }[tab];
+    corp.replaceChildren(await sectiune(d, incarca, q));
+    titlu.replaceChildren(pageHead('🧩 Ore remediale (ÎR)', {
+      crumbs: [{ label: c.name, href: `/clasa/${c.id}` }, { label: 'Ore remediale' }],
+      sub: 'Învățare remedială: 2 ore pe săptămână, în grupe de 6–12 copii, la limba română și matematică. Evaluezi, formezi grupele, ții ora cu planul gata făcut și urmărești progresul fiecărui copil. Fără note și fără calificative.',
+    }), h('div', { class: 'eval-taburi' }, TABURI.map(([k, t]) => h('a', { class: `btn ${k === tab ? 'btn-primary' : ''}`, href: `/clasa/${c.id}/remediere?t=${k}`, 'data-link': '' }, t))));
+  };
+  const titlu = h('div', {});
+  await incarca();
+  return h('div', { class: 'remediere' }, titlu, corp);
+}
+
+// =====================================================================  🧪 EVALUAREA INIȚIALĂ
+async function evaluare(d, incarca) {
+  const c = d.clasa;
+  const sursa = c.grade === 0 ? 'începutul clasei pregătitoare' : `clasa ${clasaNume(c.grade - 1)}`;
+  const tip = h('select', {}, h('option', { value: 'initiala' }, `Inițială (achizițiile din ${sursa})`), h('option', { value: 'progres' }, `De progres (clasa ${clasaNume(c.grade)})`));
+  const nr = h('select', {}, [10, 15, 20].map((n) => h('option', { value: n, selected: n === (c.grade === 0 ? 10 : 15) }, `${n} întrebări`)));
+  const porneste = async (materie) => {
+    try {
+      const r = await api.post(`/classes/${c.id}/ir/evaluare`, { materie, tip: tip.value, count: Number(nr.value) });
+      toast('Evaluarea e gata. Copiii intră cu codul sau scanează codul QR.');
+      await incarca();
+      evaluareLive(d.clasa, r.homework.id, incarca);
+    } catch (ex) {
+      toast(ex.message, 'error');
+    }
+  };
+  const cuRez = d.elevi.filter((e) => e.initiala.romana || e.initiala.matematica);
+  return h('div', { class: 'stack' },
+    card('Pornește o evaluare', h('div', { class: 'stack' },
+      h('p', {}, 'Întrebările sunt alese din programă, pe domenii (citire, scriere, comunicare, calcul, probleme…). Copiii răspund pe tabletă sau pe foi tipărite; tu vezi pentru fiecare copil ce competențe sunt formate și ce trebuie recuperat.'),
+      h('div', { class: 'actions', style: { flexWrap: 'wrap', alignItems: 'end' } },
+        h('label', {}, 'Tipul', tip), h('label', {}, 'Lungimea', nr),
+        h('button', { class: 'btn btn-primary', onclick: () => porneste('romana') }, '📖 Limba română'),
+        h('button', { class: 'btn btn-primary', onclick: () => porneste('matematica') }, '🔢 Matematică')),
+      h('p', { class: 'muted small' }, c.grade <= 1 ? 'La CP și clasa I, întrebările se citesc cu voce pe tabletă. Pe hârtie, citește-le tu, pe rând.' : 'Sfat: dați evaluarea în prima săptămână de ÎR, apoi o evaluare de progres la jumătatea și la sfârșitul semestrului.'))),
+    d.evaluari.length
+      ? card('Evaluările clasei', h('div', { class: 'table-wrap' }, h('table', { class: 'table' },
+          h('thead', {}, h('tr', {}, h('th', {}, 'Evaluarea'), h('th', {}, 'Data'), h('th', { class: 'num' }, 'Au răspuns'), h('th', {}, ''))),
+          h('tbody', {}, d.evaluari.map((e) => h('tr', {},
+            h('td', {}, h('b', {}, e.title), h('div', { class: 'muted small' }, `${e.tip === 'initiala' ? 'Inițială' : 'De progres'} · întrebări din clasa ${clasaNume(e.sursa)} · ${e.count} întrebări${e.closed ? ' · 🔒 închisă' : ''}`)),
+            h('td', {}, fmtDate(e.created_at)),
+            h('td', { class: 'num' }, `${e.trimise} / ${d.elevi.length}`),
+            h('td', {}, h('div', { class: 'actions' },
+              h('button', { class: 'btn btn-sm', onclick: () => evaluareLive(d.clasa, e.id, incarca) }, '📱 Cod / hârtie'),
+              h('button', { class: 'btn btn-sm btn-primary', disabled: !e.trimise, onclick: () => rezultate(e.id) }, '📊 Pe competențe')))))))))
+      : null,
+    cuRez.length
+      ? card('Cum stă fiecare copil (ultima evaluare inițială)', h('div', { class: 'stack' }, legenda(), h('div', { class: 'table-wrap' }, h('table', { class: 'table ir-tabel' },
+          h('thead', {}, h('tr', {}, h('th', {}, 'Copilul'), ...['romana', 'matematica'].flatMap((m) => d.domenii[m].map((x) => h('th', { class: 'ir-dom', title: `${MATERIE[m]}: ${x.nume}` }, x.icon))), h('th', {}, 'ÎR?'))),
+          h('tbody', {}, d.elevi.map((e) => h('tr', {},
+            h('td', {}, e.nume),
+            ...['romana', 'matematica'].flatMap((m) => d.domenii[m].map((x) => h('td', { class: 'ir-dom' }, e.initiala[m] ? bulina(e.initiala[m].domenii[x.cheie], { mic: true }) : h('span', { class: 'muted' }, '–')))),
+            h('td', {}, ['romana', 'matematica'].some((m) => e.initiala[m]?.nevoie) ? h('b', { class: 'ir-da' }, 'da') : ['romana', 'matematica'].some((m) => e.initiala[m]) ? 'nu' : '–')))))),
+          h('p', { class: 'muted small' }, 'Coloanele: ', ['romana', 'matematica'].flatMap((m) => d.domenii[m].map((x) => `${x.icon} ${x.nume}`)).join(' · '))))
+      : null,
+  );
+}
+
+/** Codul, codul QR, foile de tipărit și trecerea răspunsurilor de pe hârtie (ca la testele de unitate). */
+async function evaluareLive(cls, id, laInchidere) {
+  const corp = h('div', { class: 'stack' }, h('p', { class: 'muted' }, 'Se încarcă…'));
+  const actiuni = h('div', { class: 'actions', style: { flexWrap: 'wrap', marginTop: '14px' } });
+  let timer = null;
+  let d = null;
+  const m = modal({ title: '🧪 Evaluare ÎR', wide: true, body: h('div', {}, corp, actiuni), onClose: () => (clearInterval(timer), laInchidere?.()) });
+  async function incarca() {
+    try {
+      d = await api.get(`/homework/${id}`);
+    } catch (ex) {
+      return corp.replaceChildren(h('div', { class: 'form-error' }, ex.message));
+    }
+    const t = d.homework;
+    const url = linkTema(t.code);
+    const gata = d.students.filter((s) => s.result);
+    corp.replaceChildren(
+      h('div', { class: 'bilet-sus' },
+        h('div', { class: 'stack', style: { flex: 1 } },
+          h('h3', { style: { margin: 0 } }, t.title),
+          h('div', { class: 'muted small' }, `${t.count} întrebări · copiii nu văd răspunsurile corecte · fără note`),
+          t.closed ? h('span', { class: 'badge' }, '🔒 Evaluarea e închisă') : h('div', { class: 'stack', style: { gap: '6px' } }, h('b', {}, '📱 Cu tableta: '), h('div', { class: 'tema-cod' }, t.code), h('div', { class: 'muted small' }, `${location.host}/tema → codul ${t.code}`)),
+          h('b', { style: { marginTop: '6px' } }, '📄 Pe hârtie:'),
+          h('div', { class: 'actions' },
+            h('a', { class: 'btn', href: `${url}?mod=bilete`, target: '_blank', rel: 'noopener' }, '🖨️ Tipărește foile'),
+            h('a', { class: 'btn', href: `${url}?mod=proiectie`, target: '_blank', rel: 'noopener' }, '📽️ Proiectează întrebările'),
+            h('button', { class: 'btn btn-accent', onclick: () => hartie(d, incarca) }, '✍️ Trec răspunsurile de pe foi'))),
+        t.closed ? null : h('img', { class: 'bilet-qr', src: `/api/qr.svg?text=${encodeURIComponent(url)}`, alt: `Cod QR pentru ${url}` })),
+      h('div', { class: 'bilet-total' }, h('b', {}, `${gata.length} din ${d.students.length}`), ' copii au terminat', t.closed ? '' : h('span', { class: 'muted small' }, ' · se actualizează singur')),
+    );
+    actiuni.replaceChildren(
+      h('button', { class: 'btn btn-primary', disabled: !gata.length, onclick: () => rezultate(id) }, '📊 Rezultatele pe competențe'),
+      h('button', { class: 'btn', onclick: async () => { await api.put(`/homework/${t.id}`, { active: t.closed }); incarca(); } }, t.closed ? '🔓 Redeschide' : '🔒 Închide evaluarea'),
+      h('button', { class: 'btn btn-danger', onclick: async () => { if (await confirmModal({ title: 'Ștergi evaluarea?', message: 'Rezultatele ei dispar din fișele de progres.', confirmLabel: 'Șterge', danger: true })) { await api.del(`/homework/${t.id}`); m.close(); } } }, 'Șterge'),
+    );
+  }
+  await incarca();
+  timer = setInterval(() => d && !d.homework.closed && document.visibilityState === 'visible' && incarca(), 6000);
+}
+
+/** Rezultatele unei evaluări: copiii pe rânduri, competențele pe coloane. */
+async function rezultate(id) {
+  let r;
+  try {
+    r = await api.get(`/ir/evaluare/${id}`);
+  } catch (ex) {
+    return toast(ex.message, 'error');
+  }
+  const cu = r.elevi.filter((e) => e.rezultat);
+  const nevoie = cu.filter((e) => e.rezultat.nevoie);
+  modal({
+    title: `📊 ${r.evaluare.title}`,
+    wide: true,
+    body: h('div', { class: 'stack' },
+      h('p', {}, h('b', {}, `${cu.length} copii au răspuns. `), nevoie.length ? h('span', {}, `🔴 ${nevoie.length} au nevoie de ÎR: `, nevoie.map((e) => e.nume).join(', '), '.') : '🎉 Nimeni nu are competențe neformate.'),
+      legenda(),
+      h('div', { class: 'table-wrap' }, h('table', { class: 'table ir-tabel' },
+        h('thead', {}, h('tr', {}, h('th', {}, 'Copilul'), r.domenii.map((x) => h('th', {}, `${x.icon} ${x.nume}`)), h('th', { class: 'num' }, 'Corecte'))),
+        h('tbody', {},
+          h('tr', { class: 'ir-clasa' }, h('td', {}, h('b', {}, 'Toată clasa')), r.domenii.map((x) => h('td', {}, bulina(x.clasa))), h('td', {})),
+          cu.map((e) => h('tr', {}, h('td', {}, e.nume, e.rezultat.nevoie ? h('span', { class: 'ir-da', title: 'Are nevoie de ÎR' }, ' ●') : ''), r.domenii.map((x) => h('td', {}, bulina(e.rezultat.domenii[x.cheie]))), h('td', { class: 'num' }, `${e.rezultat.corecte} / ${e.rezultat.total}`)))))),
+      r.grele.length ? h('div', { class: 'bilet-grea' }, h('b', {}, '⚠️ Unde au greșit cei mai mulți:'), h('ul', {}, r.grele.map((g) => h('li', {}, `„${g.prompt}” (răspuns: ${g.answer}) – ${g.gresite} din ${g.total}`)))) : null,
+    ),
+  });
+}
+
+// =====================================================================  👥 GRUPELE
+async function grupe(d, incarca) {
+  const c = d.clasa;
+  const nume = new Map(d.elevi.map((e) => [e.id, e.nume]));
+  const propusa = d.propuse.filter((p) => p.elevi.some((id) => !d.elevi.find((e) => e.id === id)?.grupa));
+  return h('div', { class: 'stack' },
+    !d.evaluari.length ? h('div', { class: 'empty' }, 'Începe cu evaluarea inițială: din rezultate îți propun grupele. Poți face și grupele de mână, oricând.') : null,
+    propusa.length
+      ? card('💡 Grupe propuse din evaluare', h('div', { class: 'stack' },
+          h('p', { class: 'muted small' }, 'Copiii cu competențe neformate, completați până la 6 cu cei „în curs de formare”. Peste 12 copii fac două grupe amestecate (în fiecare grupă: copii mai siguri și copii cu mai multe goluri).'),
+          propusa.map((p) => h('div', { class: 'ir-propusa' }, h('b', {}, `${p.nume} (${p.elevi.length} copii): `), p.elevi.map((id) => nume.get(id)).join(', '), ' ',
+            h('button', { class: 'btn btn-sm btn-primary', onclick: () => editeazaGrupa(d, { nume: p.nume, elevi: p.elevi, materie: 'ambele', zile: [], ora: '' }, incarca) }, 'Creează grupa')))))
+      : null,
+    card('Grupele ÎR ale clasei', h('div', { class: 'stack' },
+      d.grupe.length
+        ? d.grupe.map((g) => h('div', { class: 'ir-grupa' },
+            h('div', {}, h('b', {}, g.nume), h('span', { class: 'muted small' }, ` · ${MATERIE[g.materie]} · ${g.zile.length ? g.zile.map((z) => ZILE[z]).join(' și ') : 'zilele nu sunt alese'}${g.ora ? `, ora ${g.ora}` : ''} · ${g.sedinte} ședințe${g.ultima ? `, ultima pe ${fmtDate(g.ultima)}` : ''}`),
+              h('div', { class: 'small' }, g.elevi.map((id) => nume.get(id)).filter(Boolean).join(', ') || h('i', {}, 'fără copii')),
+              g.elevi.length < 6 ? h('div', { class: 'muted small' }, `ℹ️ Metodologia recomandă 6–12 copii; grupa are ${g.elevi.length}. Poți aduce copii din altă clasă prin colegul lor învățător.`) : null),
+            h('div', { class: 'actions' },
+              h('a', { class: 'btn btn-sm btn-primary', href: `/clasa/${c.id}/remediere?t=ora&g=${g.id}`, 'data-link': '' }, '🕘 Ora remedială'),
+              h('a', { class: 'btn btn-sm', href: `/clasa/${c.id}/remediere?t=catalog&g=${g.id}`, 'data-link': '' }, '📒 Catalog'),
+              h('button', { class: 'btn btn-sm', onclick: () => editeazaGrupa(d, g, incarca) }, '✏️ Schimbă'),
+              h('button', { class: 'btn btn-sm btn-danger', onclick: async () => { if (await confirmModal({ title: `Închizi ${g.nume}?`, message: 'Ședințele ei rămân în fișele de progres ale copiilor.', confirmLabel: 'Închide grupa', danger: true })) { await api.del(`/ir/grupe/${g.id}`); incarca(); } } }, 'Închide'))))
+        : h('div', { class: 'empty' }, 'Nicio grupă încă.'),
+      h('div', {}, h('button', { class: 'btn', onclick: () => editeazaGrupa(d, { nume: `Grupa ÎR ${d.grupe.length + 1}`, elevi: [], materie: 'ambele', zile: [], ora: '' }, incarca) }, '➕ Grupă nouă')))),
+  );
+}
+
+function editeazaGrupa(d, g, gata) {
+  const ales = new Set(g.elevi);
+  const err = h('div', { class: 'form-error' });
+  const nume = h('input', { value: g.nume, maxlength: 60 });
+  const materie = h('select', {}, Object.entries(MATERIE).map(([k, t]) => h('option', { value: k, selected: k === g.materie }, t)));
+  const ora = h('input', { value: g.ora || '', placeholder: 'ex. 12:00–12:45', maxlength: 20 });
+  const zile = new Set(g.zile);
+  const contor = h('b', {});
+  const numara = () => contor.replaceChildren(`${ales.size} copii aleși${ales.size > 12 ? ' (cel mult 12)' : ''}`);
+  const nevoie = (e) => ['romana', 'matematica'].some((m) => e.initiala[m]?.nevoie);
+  numara();
+  const m = modal({
+    title: g.id ? `✏️ ${g.nume}` : '➕ Grupă ÎR',
+    wide: true,
+    body: h('div', { class: 'stack' },
+      h('div', { class: 'actions', style: { flexWrap: 'wrap' } }, h('label', {}, 'Numele', nume), h('label', {}, 'Materia', materie), h('label', {}, 'Ora', ora)),
+      h('div', {}, h('b', {}, 'Zilele (de obicei două pe săptămână): '), [1, 2, 3, 4, 5].map((z) => h('label', { class: 'ir-zi' }, h('input', { type: 'checkbox', checked: zile.has(z), onchange: (e) => (e.target.checked ? zile.add(z) : zile.delete(z)) }), ZILE[z]))),
+      h('div', {}, contor, h('span', { class: 'muted small' }, ' · ● = are nevoie de ÎR după evaluare · un copil e într-o singură grupă')),
+      h('div', { class: 'ir-elevi-alege' }, d.elevi.map((e) => h('label', { class: `ir-elev ${nevoie(e) ? 'nevoie' : ''}` },
+        h('input', { type: 'checkbox', checked: ales.has(e.id), onchange: (ev) => (ev.target.checked ? ales.add(e.id) : ales.delete(e.id), numara()) }),
+        e.nume, nevoie(e) ? ' ●' : '', e.grupa && e.grupa !== g.id ? h('span', { class: 'muted small' }, ` (în ${d.grupe.find((x) => x.id === e.grupa)?.nume || 'altă grupă'})`) : null))),
+      err),
+    actions: [h('button', { class: 'btn btn-primary', onclick: async () => {
+      const b = { nume: nume.value, materie: materie.value, ora: ora.value, zile: [...zile], elevi: [...ales] };
+      try {
+        await (g.id ? api.put(`/ir/grupe/${g.id}`, b) : api.post(`/classes/${d.clasa.id}/ir/grupe`, b));
+        m.close();
+        toast('Grupa e salvată.');
+        gata();
+      } catch (ex) {
+        err.textContent = ex.message;
+      }
+    } }, 'Salvează')],
+  });
+}
+
+// =====================================================================  🕘 ORA REMEDIALĂ
+async function ora(d, incarca, q) {
+  const c = d.clasa;
+  if (!d.grupe.length) return h('div', { class: 'empty' }, 'Fă întâi o grupă ÎR (fila „Grupele ÎR”).');
+  const g = d.grupe.find((x) => x.id === Number(q.get('g'))) || d.grupe[0];
+  const materie = ['romana', 'matematica'].includes(q.get('m')) ? q.get('m') : g.materie !== 'ambele' ? g.materie : 'romana';
+  const par = new URLSearchParams({ materie });
+  if (q.get('dom')) par.set('domeniu', q.get('dom'));
+  if (q.get('l')) par.set('lectie', q.get('l'));
+  let p;
+  try {
+    p = await api.get(`/ir/grupe/${g.id}/ora?${par}`);
+  } catch (ex) {
+    return h('div', { class: 'form-error' }, ex.message);
+  }
+  const link = (x) => {
+    const u = new URLSearchParams({ t: 'ora', g: g.id, m: materie, ...x });
+    return `/clasa/${c.id}/remediere?${u}`;
+  };
+  const prezenti = new Set(p.copii.map((e) => e.id));
+  const animata = p.animata ? `/lectie-animata.html?l=${p.animata.id}&mod=predare&clasa=${c.id}` : null;
+  const pas = (k) => p.pasi.find((x) => x.cheie === k);
+  const cap = (k) => {
+    const x = pas(k);
+    return h('div', { class: 'ir-pas-cap' }, h('b', {}, `${x.titlu}`), h('span', { class: 'ir-min' }, `${x.minute} min`), cronometru(x.minute));
+  };
+  return h('div', { class: 'stack ir-ora' },
+    card(null, h('div', { class: 'stack' },
+      h('div', { class: 'actions', style: { flexWrap: 'wrap', alignItems: 'end' } },
+        h('label', {}, 'Grupa', h('select', { onchange: (e) => history.replaceState(null, '', link({ g: e.target.value })) || dispatchEvent(new PopStateEvent('popstate')) }, d.grupe.map((x) => h('option', { value: x.id, selected: x.id === g.id }, `${x.nume} (${x.elevi.length})`)))),
+        h('label', {}, 'Materia', h('select', { onchange: (e) => (history.replaceState(null, '', link({ m: e.target.value })), dispatchEvent(new PopStateEvent('popstate'))) }, ['romana', 'matematica'].map((m) => h('option', { value: m, selected: m === materie }, MATERIE[m])))),
+        h('label', {}, 'Lecția', h('select', { onchange: (e) => (history.replaceState(null, '', link({ l: e.target.value })), dispatchEvent(new PopStateEvent('popstate'))) }, p.lectii.map((l) => h('option', { value: l.id, selected: l.id === p.lectie.id }, `${l.facuta ? '✔ ' : ''}${l.titlu} (cl. ${l.grade === 0 ? 'CP' : l.grade})`))))),
+      h('div', { class: 'ir-domenii' }, p.domenii.map((x) => h('a', { class: `btn btn-sm ${x.cheie === p.domeniu.cheie ? 'btn-primary' : ''}`, href: link({ dom: x.cheie }), 'data-link': '', title: x.rezultat ? `${x.rezultat.procent}% corecte în ultimele 60 de zile` : 'Fără răspunsuri recente' }, `${x.icon} ${x.nume}`, x.rezultat?.stare ? ` ${STARE[x.rezultat.stare][0]}` : ''))),
+      h('p', { class: 'muted small' }, p.domeniu.rezultat ? `Grupa: ${p.domeniu.rezultat.procent}% corecte la „${p.domeniu.nume}” în ultimele 60 de zile. ` : '', 'Lecția e aleasă din domeniul cel mai slab al grupei, întâi din clasa anterioară (de acolo vin golurile). ✔ = lucrată deja cu grupa.'))),
+    card(`🕘 Planul orei: ${p.lectie.titlu}`, h('div', { class: 'stack' },
+      h('div', { class: 'ir-pasi' }, p.pasi.map((x) => h('span', { class: 'ir-pas-mic' }, `${x.titlu} · ${x.minute}′`))),
+      h('section', { class: 'ir-pas' }, cap('incalzire'), h('p', { class: 'muted small' }, pas('incalzire').ce), tabla(p.incalzire)),
+      h('section', { class: 'ir-pas' }, cap('lectie'), h('p', { class: 'muted small' }, pas('lectie').ce),
+        animata ? h('a', { class: 'btn btn-primary', href: animata, target: '_blank', rel: 'noopener' }, `🎬 ${p.animata.icon || ''} ${p.animata.titlu}`) : h('p', {}, h('b', {}, p.lectie.titlu), h('span', { class: 'muted small' }, ` · ${p.lectie.unitate}`))),
+      h('section', { class: 'ir-pas' }, cap('exersare'), h('p', { class: 'muted small' }, pas('exersare').ce), tabla(p.exersare, { niveluri: true }),
+        h('div', { class: 'actions' }, h('button', { class: 'btn btn-sm', onclick: () => fisaExersare(p, g, c) }, '🖨️ Tipărește exercițiile (fișă)'))),
+      h('section', { class: 'ir-pas' }, cap('joc'), h('p', { class: 'muted small' }, pas('joc').ce),
+        h('div', { class: 'actions' }, p.animata?.joc ? h('a', { class: 'btn', href: `${p.animata.joc}?clasa=${c.id}`, target: '_blank', rel: 'noopener' }, '🎮 Jocul lecției') : null, h('a', { class: 'btn', href: `/clasa/${c.id}`, 'data-link': '' }, '🎲 Jocurile clasei'))),
+      h('section', { class: 'ir-pas' }, cap('bilet'), h('p', { class: 'muted small' }, pas('bilet').ce),
+        h('div', {}, h('b', {}, 'Prezenți azi: '), p.copii.map((e) => h('label', { class: 'ir-zi' }, h('input', { type: 'checkbox', checked: true, onchange: (ev) => (ev.target.checked ? prezenti.add(e.id) : prezenti.delete(e.id)) }), e.nume))),
+        h('div', { class: 'actions', style: { flexWrap: 'wrap' } },
+          h('button', { class: 'btn btn-primary', onclick: async () => {
+            try {
+              const r = await api.post(`/ir/grupe/${g.id}/bilet`, { lectie: p.lectie.id, prezenti: [...prezenti] });
+              biletLive(c, r.homework.id);
+            } catch (ex) {
+              toast(ex.message, 'error');
+            }
+          } }, '🎟️ Pornește biletul de ieșire'),
+          h('button', { class: 'btn btn-accent', onclick: async () => {
+            try {
+              await api.post(`/ir/grupe/${g.id}/sedinta`, { zi: azi(), prezenti: [...prezenti], materie, lectie: p.lectie.id });
+              toast('Am trecut ședința de azi în catalogul ÎR.');
+            } catch (ex) {
+              toast(ex.message, 'error');
+            }
+          } }, '📒 Trec ședința în catalog'))),
+    )),
+  );
+}
+
+/** Întrebările pe tablă: varianta corectă apare la apăsare. */
+function tabla(lista, { niveluri = false } = {}) {
+  const NIV = ['🟢 ușor', '🟢 ușor', '🟢 ușor', '🟡 normal', '🟡 normal', '🟡 normal', '🔴 greu', '🔴 greu'];
+  return h('ol', { class: 'ir-tabla' }, lista.map((x, i) => {
+    const corect = h('span', { class: 'ir-corect', hidden: true }, `✔ ${x.choices[x.correctIndex]}`, x.explicatie ? h('span', { class: 'muted small' }, ` · ${x.explicatie}`) : null);
+    return h('li', {},
+      niveluri ? h('span', { class: 'ir-niv' }, NIV[i] || '') : null,
+      x.visual ? h('span', { class: 'ir-viz' }, x.visual) : null,
+      h('b', {}, x.prompt), ' ',
+      h('span', { class: 'ir-var' }, x.choices.map((v, k) => `${'ABCD'[k]}) ${v}`).join('   ')), ' ',
+      h('button', { class: 'btn btn-ghost btn-sm', onclick: (e) => ((corect.hidden = !corect.hidden), (e.target.textContent = corect.hidden ? '👁️ Răspunsul' : '🙈 Ascunde')) }, '👁️ Răspunsul'),
+      corect);
+  }));
+}
+
+/** Un mic cronometru pentru pasul orei. */
+function cronometru(minute) {
+  let ramas = minute * 60;
+  let t = null;
+  const afis = h('span', { class: 'ir-cron' }, `${minute}:00`);
+  const fmt = () => `${Math.floor(ramas / 60)}:${String(ramas % 60).padStart(2, '0')}`;
+  const btn = h('button', { class: 'btn btn-ghost btn-sm', onclick: () => {
+    if (t) return (clearInterval(t), (t = null), (btn.textContent = '▶'));
+    btn.textContent = '⏸';
+    t = setInterval(() => {
+      if (!afis.isConnected) return clearInterval(t);
+      ramas = Math.max(0, ramas - 1);
+      afis.textContent = fmt();
+      if (!ramas) (clearInterval(t), (t = null), afis.classList.add('gata'), (btn.textContent = '✔'));
+    }, 1000);
+  } }, '▶');
+  return h('span', { class: 'ir-cron-zona' }, afis, btn);
+}
+
+function fisaExersare(p, g, c) {
+  const NIV = ['ușor', 'ușor', 'ușor', 'normal', 'normal', 'normal', 'greu', 'greu'];
+  const corp = `<h1>${esc(p.lectie.titlu)}</h1><p class="sub">${esc(c.name)} · ${esc(g.nume)} · Numele: ____________________ · Data: __________</p>
+  <ol class="ex">${p.exersare.map((x, i) => `<li><small>${NIV[i] || ''}</small> ${x.visual ? `<span class="viz">${esc(x.visual)}</span> ` : ''}<b>${esc(x.prompt)}</b><div class="var">${x.choices.map((v, k) => `<span>${'ABCD'[k]}) ${esc(v)}</span>`).join('')}</div></li>`).join('')}</ol>
+  <p class="sub">Încercuiește litera răspunsului corect.</p>
+  <div class="raspunsuri"><b>Răspunsuri (pentru învățător):</b> ${p.exersare.map((x, i) => `${i + 1}${'ABCD'[x.correctIndex]}`).join(' · ')}</div>`;
+  tiparit(`Fișă: ${p.lectie.titlu}`, corp);
+}
+
+// =====================================================================  📒 CATALOGUL ÎR
+async function catalog(d, incarca, q) {
+  const c = d.clasa;
+  if (!d.grupe.length) return h('div', { class: 'empty' }, 'Fă întâi o grupă ÎR (fila „Grupele ÎR”).');
+  const g = d.grupe.find((x) => x.id === Number(q.get('g'))) || d.grupe[0];
+  const luna = /^\d{4}-\d{2}$/.test(q.get('luna') || '') ? q.get('luna') : azi().slice(0, 7);
+  const zona = h('div', { class: 'stack' }, h('p', { class: 'muted' }, 'Se încarcă…'));
+  const merg = (x) => (history.replaceState(null, '', `/clasa/${c.id}/remediere?${new URLSearchParams({ t: 'catalog', g: g.id, luna, ...x })}`), dispatchEvent(new PopStateEvent('popstate')));
+  const luniDinApropiere = [...new Set([azi().slice(0, 7), luna])];
+  async function deseneaza() {
+    let r;
+    try {
+      r = await api.get(`/ir/grupe/${g.id}/catalog?luna=${luna}`);
+    } catch (ex) {
+      return zona.replaceChildren(h('div', { class: 'form-error' }, ex.message));
+    }
+    const luni = [...new Set([...luniDinApropiere, ...r.luni])].sort().reverse();
+    const comuta = async (s, e) => {
+      const p = new Set(s.prezenti);
+      p.has(e.id) ? p.delete(e.id) : p.add(e.id);
+      try {
+        await api.post(`/ir/grupe/${g.id}/sedinta`, { zi: s.zi, prezenti: [...p] });
+        deseneaza();
+      } catch (ex) {
+        toast(ex.message, 'error');
+      }
+    };
+    zona.replaceChildren(
+      h('div', { class: 'actions', style: { flexWrap: 'wrap', alignItems: 'end' } },
+        h('label', {}, 'Grupa', h('select', { onchange: (e) => merg({ g: e.target.value }) }, d.grupe.map((x) => h('option', { value: x.id, selected: x.id === g.id }, x.nume)))),
+        h('label', {}, 'Luna', h('select', { onchange: (e) => merg({ luna: e.target.value }) }, luni.map((l) => h('option', { value: l, selected: l === luna }, numeLuna(l))))),
+        h('button', { class: 'btn btn-primary', onclick: () => sedintaNoua(g, r, deseneaza) }, '➕ Ședință'),
+        h('button', { class: 'btn', onclick: () => tiparit(`Catalog ÎR – ${g.nume} – ${numeLuna(luna)}`, catalogHtml(r)) }, '🖨️ Catalogul lunii'),
+        h('button', { class: 'btn', onclick: () => tiparit(`Situația absențelor – ${numeLuna(luna)}`, absenteHtml(r)) }, '🖨️ Raportul absențelor')),
+      r.sedinte.length
+        ? h('div', { class: 'table-wrap' }, h('table', { class: 'table ir-catalog' },
+            h('thead', {}, h('tr', {}, h('th', {}, 'Copilul'), r.sedinte.map((s) => h('th', { title: s.tema || '' }, s.zi.slice(8, 10), h('div', { class: 'muted small' }, ZILE[new Date(s.zi).getDay()]?.slice(0, 2) || ''))), h('th', { class: 'num' }, 'Prezent'), h('th', { class: 'num' }, 'Absențe'))),
+            h('tbody', {}, r.elevi.map((e) => h('tr', {},
+              h('td', {}, e.nume),
+              r.sedinte.map((s) => h('td', { class: 'ir-cel' }, s.inscrisi.includes(e.id) ? h('button', { class: `ir-p ${s.prezenti.includes(e.id) ? 'da' : 'nu'}`, title: 'Apasă ca să schimbi', onclick: () => comuta(s, e) }, s.prezenti.includes(e.id) ? '✓' : 'a') : h('span', { class: 'muted' }, '–'))),
+              h('td', { class: 'num' }, `${e.prezent}/${e.sedinte}`),
+              h('td', { class: 'num' }, e.absente ? h('b', { class: 'ir-da' }, e.absente) : '0')))),
+            h('tfoot', {}, h('tr', {}, h('td', { class: 'muted small' }, 'Ce s-a lucrat'), r.sedinte.map((s) => h('td', { class: 'muted small ir-tema', title: s.tema }, (s.tema || '').slice(0, 18))), h('td', {}), h('td', {})))))
+        : h('div', { class: 'empty' }, `Nicio ședință în ${numeLuna(luna)}. Apasă „➕ Ședință” sau trece ședința din „Ora remedială”.`),
+      h('p', { class: 'muted small' }, '✓ = prezent, a = absent. Apasă pe o căsuță ca să schimbi. Catalogul ÎR e separat de catalogul clasei și nu are note.'),
+    );
+  }
+  await deseneaza();
+  return card(null, zona);
+}
+
+function sedintaNoua(g, r, gata) {
+  const zi = h('input', { type: 'date', value: azi(), max: azi() });
+  const tema = h('input', { maxlength: 300, placeholder: 'ex. Citirea cuvintelor cu grupurile ce, ci' });
+  const prez = new Set(g.elevi);
+  const err = h('div', { class: 'form-error' });
+  const nume = new Map(r.elevi.map((e) => [e.id, e.nume]));
+  const m = modal({
+    title: '➕ Ședință ÎR',
+    body: h('div', { class: 'stack' }, h('label', {}, 'Data', zi), h('label', {}, 'Ce ați lucrat', tema),
+      h('div', {}, h('b', {}, 'Prezenți: '), g.elevi.map((id) => h('label', { class: 'ir-zi' }, h('input', { type: 'checkbox', checked: true, onchange: (e) => (e.target.checked ? prez.add(id) : prez.delete(id)) }), nume.get(id) || `#${id}`))), err),
+    actions: [h('button', { class: 'btn btn-primary', onclick: async () => {
+      try {
+        await api.post(`/ir/grupe/${g.id}/sedinta`, { zi: zi.value, tema: tema.value, prezenti: [...prez] });
+        m.close();
+        gata();
+      } catch (ex) {
+        err.textContent = ex.message;
+      }
+    } }, 'Salvează')],
+  });
+}
+
+const antetDoc = (r, titlu) => `<div class="antet"><div>${esc(r.scoala)}</div><div>Anul școlar ${esc(r.clasa.an || '')}</div></div><h1>${esc(titlu)}</h1>
+  <p class="sub">${esc(r.clasa.name)} · ${esc(r.grupa.nume)} · ${esc(MATERIE[r.grupa.materie])} · ${r.grupa.zile.map((z) => ZILE[z]).join(', ')}${r.grupa.ora ? `, ${esc(r.grupa.ora)}` : ''} · Cadrul didactic: ${esc(r.profesor)}</p>`;
+
+function catalogHtml(r) {
+  return `${antetDoc(r, `Catalog ÎR – ${numeLuna(r.luna)}`)}
+  <table class="grila"><thead><tr><th>Nr.</th><th>Numele și prenumele</th>${r.sedinte.map((s) => `<th>${s.zi.slice(8, 10)}.${s.zi.slice(5, 7)}</th>`).join('')}<th>Abs.</th></tr></thead>
+  <tbody>${r.elevi.map((e, i) => `<tr><td>${i + 1}</td><td class="st">${esc(e.nume)}</td>${r.sedinte.map((s) => `<td>${s.inscrisi.includes(e.id) ? (s.prezenti.includes(e.id) ? '✓' : 'a') : '–'}</td>`).join('')}<td>${e.absente}</td></tr>`).join('')}</tbody></table>
+  <h2>Activitățile desfășurate</h2><table class="grila"><thead><tr><th>Data</th><th>Tema / competențele lucrate</th><th>Prezenți</th></tr></thead>
+  <tbody>${r.sedinte.map((s) => `<tr><td>${s.zi.split('-').reverse().join('.')}</td><td class="st">${esc(s.tema)}</td><td>${s.prezenti.length}/${s.inscrisi.length}</td></tr>`).join('') || '<tr><td colspan="3">—</td></tr>'}</tbody></table>
+  <p class="sub">✓ = prezent · a = absent. Activitățile de învățare remedială nu se notează.</p><div class="semn"><span>Cadru didactic: ____________________</span><span>Director: ____________________</span></div>`;
+}
+
+function absenteHtml(r) {
+  const cu = r.elevi.filter((e) => e.absente);
+  return `${antetDoc(r, `Situația absențelor la ÎR – ${numeLuna(r.luna)}`)}
+  <p>În luna ${numeLuna(r.luna)} au avut loc ${r.sedinte.length} ședințe de învățare remedială.</p>
+  <table class="grila"><thead><tr><th>Nr.</th><th>Numele și prenumele</th><th>Ședințe</th><th>Prezent</th><th>Absențe</th></tr></thead>
+  <tbody>${r.elevi.map((e, i) => `<tr><td>${i + 1}</td><td class="st">${esc(e.nume)}</td><td>${e.sedinte}</td><td>${e.prezent}</td><td>${e.absente}</td></tr>`).join('')}</tbody></table>
+  <p>${cu.length ? `Copii cu absențe: ${cu.map((e) => `${esc(e.nume)} (${e.absente})`).join(', ')}.` : 'Nicio absență în această lună.'}</p>
+  <div class="semn"><span>Cadru didactic: ____________________</span><span>Data: __________</span></div>`;
+}
+
+// =====================================================================  📄 FIȘE ȘI ACORDURI
+async function fise(d, incarca) {
+  const c = d.clasa;
+  const salveaza = async (e, camp, v) => {
+    try {
+      await api.put(`/ir/elevi/${e.id}`, { [camp]: v || null });
+      e[camp] = v || null;
+      toast('Salvat.');
+    } catch (ex) {
+      toast(ex.message, 'error');
+    }
+  };
+  const grupa = new Map(d.grupe.map((g) => [g.id, g.nume]));
+  return h('div', { class: 'stack' },
+    card('Documentele pentru părinți', h('div', { class: 'stack' },
+      h('p', { class: 'muted small' }, 'Participarea la ÎR se face cu acordul scris al părintelui. Tipărește formularul pentru toți copiii din grupe (sau pentru unul singur, din rândul lui) și notează data la care l-ai primit semnat.'),
+      h('div', { class: 'actions', style: { flexWrap: 'wrap' } },
+        h('button', { class: 'btn', onclick: () => acordDoc(d, d.elevi.filter((e) => e.grupa)) }, '🖨️ Acordurile copiilor din grupe'),
+        h('button', { class: 'btn', onclick: () => acordDoc(d, [null]) }, '🖨️ Un formular gol'),
+        h('button', { class: 'btn', onclick: () => retragereDoc(d, [null]) }, '🖨️ Cerere de retragere (goală)')))),
+    card('Copiii', h('div', { class: 'table-wrap' }, h('table', { class: 'table' },
+      h('thead', {}, h('tr', {}, h('th', {}, 'Copilul'), h('th', {}, 'Grupa'), h('th', {}, 'Acord primit'), h('th', {}, 'Retras'), h('th', {}, ''))),
+      h('tbody', {}, d.elevi.map((e) => h('tr', { class: e.grupa || e.acord_la ? '' : 'stins' },
+        h('td', {}, e.nume),
+        h('td', {}, e.grupa ? grupa.get(e.grupa) : h('span', { class: 'muted small' }, '–')),
+        h('td', {}, h('input', { type: 'date', value: e.acord_la || '', max: azi(), onchange: (ev) => salveaza(e, 'acord_la', ev.target.value) })),
+        h('td', {}, h('input', { type: 'date', value: e.retras_la || '', max: azi(), onchange: (ev) => salveaza(e, 'retras_la', ev.target.value) })),
+        h('td', {}, h('div', { class: 'actions' },
+          h('button', { class: 'btn btn-sm btn-primary', onclick: () => fisaProgres(e.id) }, '📈 Fișa de progres'),
+          h('button', { class: 'btn btn-sm', onclick: () => acordDoc(d, [e]) }, 'Acord'),
+          h('button', { class: 'btn btn-sm', onclick: () => retragereDoc(d, [e]) }, 'Retragere'))))))))),
+  );
+}
+
+function acordDoc(d, elevi) {
+  if (!elevi.length) return toast('Niciun copil în grupe încă.', 'error');
+  const c = d.clasa;
+  const una = (e) => `<section class="pagina"><h1>Acordul părintelui pentru participarea la activitățile de învățare remedială</h1>
+  <p>Subsemnatul/Subsemnata ______________________________________, părinte/reprezentant legal al elevului/elevei
+  <b>${e ? esc(e.nume) : '______________________________'}</b>, din <b>${esc(c.name)}</b>, am fost informat/ă că, în urma evaluării,
+  copilul meu poate beneficia de activități de învățare remedială (ÎR) la limba română și/sau matematică, desfășurate la școală,
+  în grupe mici, de regulă de două ori pe săptămână, câte 45 de minute.</p>
+  <p>Am luat la cunoștință că aceste activități nu se notează și nu au calificative, că progresul copilului este urmărit printr-o fișă individuală pe care o pot consulta, și că pot retrage acordul oricând, printr-o cerere scrisă.</p>
+  <p class="opt">☐ <b>SUNT DE ACORD</b> ca fiul meu/fiica mea să participe la activitățile de învățare remedială.</p>
+  <p class="opt">☐ <b>NU SUNT DE ACORD</b>.</p>
+  <p>Telefon de contact al părintelui: ____________________</p>
+  <div class="semn"><span>Data: ______________</span><span>Semnătura părintelui: ____________________</span></div>
+  <p class="sub">Formular orientativ, după metodologia învățării remediale în învățământul primar. Școala îl poate completa cu antetul și numărul de înregistrare.</p></section>`;
+  tiparit('Acordul părintelui (ÎR)', elevi.map(una).join(''), { mesaj: `${elevi.length} ${elevi.length === 1 ? 'formular' : 'formulare'}, câte unul pe pagină.` });
+}
+
+function retragereDoc(d, elevi) {
+  const c = d.clasa;
+  const una = (e) => `<section class="pagina"><h1>Cerere de retragere din activitățile de învățare remedială</h1>
+  <p>Subsemnatul/Subsemnata ______________________________________, părinte/reprezentant legal al elevului/elevei
+  <b>${e ? esc(e.nume) : '______________________________'}</b>, din <b>${esc(c.name)}</b>, vă rog să aprobați retragerea copilului meu
+  din activitățile de învățare remedială, începând cu data de ______________.</p>
+  <p>Motivul (opțional): ____________________________________________________________</p>
+  <div class="semn"><span>Data: ______________</span><span>Semnătura părintelui: ____________________</span></div></section>`;
+  tiparit('Cerere de retragere (ÎR)', elevi.map(una).join(''));
+}
+
+/** Fișa de progres individual: evaluările pe competențe (de la prima la ultima), cum merge acum, prezența, ce s-a lucrat. */
+async function fisaProgres(id) {
+  let f;
+  try {
+    f = await api.get(`/ir/elevi/${id}/fisa`);
+  } catch (ex) {
+    return toast(ex.message, 'error');
+  }
+  const obiective = h('textarea', { rows: 3, maxlength: 2000, placeholder: 'ex. Să citească fluent propoziții scurte; să adune și să scadă până la 100 cu trecere peste ordin.' }, f.obiective);
+  const observatii = h('textarea', { rows: 3, maxlength: 2000, placeholder: 'Ce ai observat: ce merge, ce îl ajută, ce mai trebuie exersat.' }, f.observatii);
+  obiective.value = f.obiective;
+  observatii.value = f.observatii;
+  const frame = h('iframe', { class: 'ir-tipar', title: 'Fișa de progres' });
+  const randeaza = () => (frame.srcdoc = `<!DOCTYPE html><html lang="ro"><head><meta charset="utf-8"><title>Fișa de progres – ${esc(f.elev.nume)}</title><style>${CSS_TIPAR}</style></head><body>${fisaHtml(f, obiective.value, observatii.value)}</body></html>`);
+  let t;
+  const salveaza = () => {
+    clearTimeout(t);
+    t = setTimeout(async () => {
+      randeaza();
+      try {
+        await api.put(`/ir/elevi/${id}`, { obiective: obiective.value, observatii: observatii.value });
+      } catch (ex) {
+        toast(ex.message, 'error');
+      }
+    }, 600);
+  };
+  obiective.addEventListener('input', salveaza);
+  observatii.addEventListener('input', salveaza);
+  randeaza();
+  modal({
+    title: `📈 Fișa de progres: ${f.elev.nume}`,
+    wide: true,
+    body: h('div', { class: 'stack' }, h('label', {}, 'Obiectivele de învățare (planul copilului)', obiective), h('label', {}, 'Observațiile tale', observatii), h('p', { class: 'muted small' }, 'Se salvează singure. Fișa se tipărește pe A4 sau „Salvează ca PDF”.'), frame),
+    actions: [h('button', { class: 'btn btn-primary', onclick: () => frame.contentWindow?.print() }, '🖨️ Tipărește / PDF')],
+  });
+}
+
+function fisaHtml(f, obiective, observatii) {
+  const st = (r) => (r && r.stare ? `${STARE[r.stare][0]} ${STARE[r.stare][1]} (${r.procent}%)` : '—');
+  const materii = ['romana', 'matematica'];
+  const tabel = (m) => {
+    const ev = f.evaluari.filter((e) => e.materie === m);
+    if (!ev.length && !Object.keys(f.acum[m] || {}).length) return '';
+    return `<h2>${MATERIE[m]}</h2><table class="grila"><thead><tr><th>Competența</th>${ev.map((e) => `<th>${e.tip === 'initiala' ? 'Inițial' : 'Progres'}<br><small>${e.data.split('-').reverse().join('.')}</small></th>`).join('')}<th>Acum<br><small>ultimele 45 de zile</small></th></tr></thead>
+    <tbody>${f.domenii[m].map((x) => `<tr><td class="st">${x.icon} ${esc(x.nume)}</td>${ev.map((e) => `<td>${st(e.domenii[x.cheie])}</td>`).join('')}<td>${st(f.acum[m]?.[x.cheie])}</td></tr>`).join('')}</tbody></table>`;
+  };
+  return `<div class="antet"><div>${esc(f.scoala)}</div><div>Anul școlar ${esc(f.clasa.an || '')}</div></div>
+  <h1>Fișa de progres individual – învățare remedială</h1>
+  <p class="sub">Elevul/eleva: <b>${esc(f.elev.nume)}</b> · ${esc(f.clasa.name)} · Cadrul didactic: ${esc(f.profesor)}<br>
+  Acordul părintelui: ${f.acord_la ? f.acord_la.split('-').reverse().join('.') : '—'}${f.retras_la ? ` · Retras: ${f.retras_la.split('-').reverse().join('.')}` : ''} ·
+  Prezență: ${f.prezenta.prezent} din ${f.prezenta.sedinte} ședințe</p>
+  ${materii.map(tabel).join('') || '<p>Copilul nu are încă evaluări.</p>'}
+  <h2>Obiectivele de învățare</h2><div class="cutie">${esc(obiective) || '&nbsp;'}</div>
+  <h2>Ce am lucrat la ÎR</h2>${f.sedinte.length ? `<table class="grila"><thead><tr><th>Data</th><th>Tema</th><th>Prezent</th></tr></thead><tbody>${f.sedinte.map((s) => `<tr><td>${s.zi.split('-').reverse().join('.')}</td><td class="st">${esc(s.tema)}</td><td>${s.prezent ? '✓' : 'a'}</td></tr>`).join('')}</tbody></table>` : '<p>—</p>'}
+  ${f.bilete.length ? `<p class="sub">Biletele de ieșire de la ÎR: ${f.bilete.map((b) => `${b.correct}/${b.total}`).join(' · ')}</p>` : ''}
+  <h2>Observații</h2><div class="cutie">${esc(observatii) || '&nbsp;'}</div>
+  <p class="sub">✅ formată (75%+) · 🟡 în curs de formare (50–74%) · 🔴 neformată (sub 50%). Fișa nu conține note sau calificative.</p>
+  <div class="semn"><span>Cadru didactic: ____________________</span><span>Părinte: ____________________</span></div>`;
+}
+
+const CSS_TIPAR = `
+  @page { size: A4; margin: 14mm; }
+  body { font-family: system-ui, -apple-system, 'Segoe UI', sans-serif; color: #1d2330; font-size: 12.5px; line-height: 1.45; margin: 0; }
+  h1 { font-size: 18px; margin: 6px 0 4px; } h2 { font-size: 14px; margin: 14px 0 6px; }
+  .antet { display: flex; justify-content: space-between; font-size: 11px; color: #555; border-bottom: 1px solid #bbb; padding-bottom: 4px; }
+  .sub { color: #555; font-size: 11.5px; }
+  table.grila { border-collapse: collapse; width: 100%; margin: 4px 0; }
+  .grila th, .grila td { border: 1px solid #999; padding: 3px 5px; text-align: center; font-size: 11.5px; }
+  .grila td.st { text-align: left; } .grila th { background: #f0f2f6; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .cutie { border: 1px solid #999; min-height: 48px; padding: 6px; white-space: pre-wrap; }
+  .semn { display: flex; justify-content: space-between; margin-top: 28px; }
+  .pagina { break-after: page; } .pagina:last-child { break-after: auto; }
+  .opt { font-size: 14px; margin: 10px 0; }
+  ol.ex li { margin: 0 0 12px; } ol.ex small { color: #777; text-transform: uppercase; font-size: 9px; margin-right: 4px; }
+  .var { display: flex; flex-wrap: wrap; gap: 4px 22px; margin-top: 4px; } .viz { font-size: 18px; }
+  .raspunsuri { margin-top: 18px; border-top: 1px dashed #999; padding-top: 6px; font-size: 10.5px; color: #555; }
+`;

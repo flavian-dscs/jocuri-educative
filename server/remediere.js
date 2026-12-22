@@ -146,12 +146,14 @@ function dinLectie(l, niveluri, n, vazute = new Set()) {
 /** Câte întrebări primește fiecare domeniu (după pondere, cel puțin una pentru fiecare, cât ajung). */
 function cote(domenii, total) {
   const suma = domenii.reduce((s, d) => s + DOMENIU[d].pondere, 0);
-  const c = Object.fromEntries(domenii.map((d) => [d, Math.max(1, Math.floor((total * DOMENIU[d].pondere) / suma))]));
+  // cel puțin 2 întrebări pe domeniu (cu una singură nu putem spune nimic), când ajung
+  const min = total >= 2 * domenii.length ? 2 : 1;
+  const c = Object.fromEntries(domenii.map((d) => [d, Math.max(min, Math.floor((total * DOMENIU[d].pondere) / suma))]));
   const ordine = [...domenii].sort((a, b) => DOMENIU[b].pondere - DOMENIU[a].pondere);
   let i = 0;
   while (Object.values(c).reduce((a, b) => a + b, 0) < total) c[ordine[i++ % ordine.length]]++;
   while (Object.values(c).reduce((a, b) => a + b, 0) > total) {
-    const d = [...ordine].reverse().find((k) => c[k] > 1) || ordine[ordine.length - 1];
+    const d = [...ordine].reverse().find((k) => c[k] > min) || [...ordine].reverse().find((k) => c[k] > 1) || ordine[ordine.length - 1];
     c[d]--;
   }
   return c;
