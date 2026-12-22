@@ -330,10 +330,15 @@ CREATE TABLE IF NOT EXISTS diplomas (
 );
 CREATE INDEX IF NOT EXISTS idx_diplomas_class ON diplomas(class_id, created_at);
 
-CREATE INDEX IF NOT EXISTS idx_answers_class ON answers(class_id, created_at);
--- harta greșelilor și raportul clasei: grupează pe lecții și elevi doar din index, fără să citească rândurile
+-- harta greșelilor și raportul clasei: grupează pe lecții și elevi doar din index, fără să citească rândurile.
+-- Începe cu (class_id, created_at), deci ține și locul vechiului idx_answers_class (scos: un index în minus la fiecare răspuns salvat).
 CREATE INDEX IF NOT EXISTS idx_answers_harta ON answers(class_id, created_at, lesson, student_id, correct);
+DROP INDEX IF EXISTS idx_answers_class;
 CREATE INDEX IF NOT EXISTS idx_answers_student ON answers(student_id, cheie);
+-- fișa elevului, rapoartele pe perioadă și drumul de acasă: răspunsurile unui copil pe o perioadă, citite doar din index
+CREATE INDEX IF NOT EXISTS idx_answers_elev_timp ON answers(student_id, created_at, subject, lesson, correct);
+-- rezultatele unei teme (remediere, literație): fără el, fiecare temă citea tot tabelul de răspunsuri
+CREATE INDEX IF NOT EXISTS idx_answers_tema ON answers(homework_id, student_id) WHERE homework_id IS NOT NULL;
 CREATE INDEX IF NOT EXISTS idx_homework_class ON homework(class_id, created_at);
 CREATE INDEX IF NOT EXISTS idx_licenses_org ON licenses(org_id);
 CREATE INDEX IF NOT EXISTS idx_members_user ON org_members(user_id);

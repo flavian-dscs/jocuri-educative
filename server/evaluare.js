@@ -141,7 +141,7 @@ function calificativePerioada(cls, perioadaId) {
   for (const h of teste) rezTeste.set(h.id, new Map(all('SELECT student_id, correct, total FROM homework_results WHERE homework_id = ?', h.id).map((r) => [r.student_id, r])));
   const puseTeste = new Map(all(`SELECT homework_id || ':' || student_id AS k, calificativ FROM calificative WHERE class_id = ? AND homework_id IS NOT NULL`, cls.id).map((r) => [r.k, r.calificativ]));
   const ex = all(
-    `SELECT student_id, subject, COUNT(*) AS n, SUM(correct) AS ok FROM answers WHERE class_id = ? AND student_id IS NOT NULL AND date(created_at) BETWEEN ? AND ? GROUP BY student_id, subject`,
+    `SELECT student_id, subject, COUNT(*) AS n, SUM(correct) AS ok FROM answers WHERE class_id = ? AND student_id IS NOT NULL AND created_at >= ? AND created_at < date(?, '+1 day') GROUP BY student_id, subject`,
     cls.id, per.de, per.pana,
   );
   const exMap = new Map(ex.map((r) => [`${r.student_id}:${r.subject}`, r]));
