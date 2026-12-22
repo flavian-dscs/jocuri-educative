@@ -1,0 +1,1765 @@
+{
+ "id": "3-civica-ce-inseamna-persoana",
+ "titlu": "Ce înseamnă să fim persoane?",
+ "clasa": 3,
+ "materie": "civica",
+ "usor": [
+  [
+   "Ce este o persoană?",
+   "omul",
+   [
+    "orice animal de companie",
+    "orice obiect care se mișcă",
+    "un robot de jucărie"
+   ],
+   "Persoana este omul.",
+   "🧑"
+  ],
+  [
+   "Copilul, pisica, robotul. Care este o persoană?",
+   "copilul",
+   [
+    "pisica, pentru că simte",
+    "robotul, pentru că se mișcă",
+    "toți trei"
+   ],
+   "Doar omul e persoană.",
+   "🧒"
+  ],
+  [
+   "Ce face o persoană cu mintea?",
+   "gândește",
+   [
+    "toarce ca o pisică",
+    "se descarcă",
+    "ruginește"
+   ],
+   "Își pune întrebări și caută răspunsuri.",
+   "🧠"
+  ],
+  [
+   "Ce face o persoană cu inima?",
+   "simte",
+   [
+    "se încarcă la priză",
+    "ruginește",
+    "zboară"
+   ],
+   "Se bucură, se întristează, îi pasă de alții.",
+   "❤️"
+  ],
+  [
+   "Ce face o persoană cu faptele ei?",
+   "alege și răspunde",
+   [
+    "dă mereu vina pe alții",
+    "le ascunde",
+    "le uită"
+   ],
+   "Răspunde pentru alegerile ei.",
+   "🧭"
+  ],
+  [
+   "Ce poate face doar o persoană?",
+   "o promisiune",
+   [
+    "să mănânce de trei ori pe zi",
+    "să doarmă",
+    "să alerge"
+   ],
+   "Animalele nu promit.",
+   "🤝"
+  ],
+  [
+   "Simt și animalele?",
+   "da",
+   [
+    "nu, deloc, niciodată",
+    "doar roboții",
+    "doar pietrele"
+   ],
+   "De aceea le ocrotim.",
+   "🐈"
+  ],
+  [
+   "Ce face pisica lui Lin când e mulțumită?",
+   "toarce",
+   [
+    "scrie o scrisoare",
+    "face o promisiune",
+    "citește"
+   ],
+   "Animalele simt.",
+   "🐈"
+  ],
+  [
+   "De ce ocrotim animalele?",
+   "pentru că simt",
+   [
+    "pentru că fac promisiuni",
+    "pentru că scriu",
+    "pentru că vorbesc"
+   ],
+   "Le pasă și lor.",
+   "🐾"
+  ],
+  [
+   "Cine poate spune în cuvinte ce simte?",
+   "omul",
+   [
+    "pisica",
+    "robotul de jucărie",
+    "câinele"
+   ],
+   "Numai omul.",
+   "💬"
+  ],
+  [
+   "Cine se poate întreba dacă o faptă e bună sau rea?",
+   "omul",
+   [
+    "robotul",
+    "pisica",
+    "mingea"
+   ],
+   "Judecă binele și răul.",
+   "⚖️"
+  ],
+  [
+   "Ce document arată numele tău la naștere?",
+   "certificatul de naștere",
+   [
+    "carnetul de note",
+    "abonamentul la bibliotecă",
+    "biletul de tren"
+   ],
+   "Un document important.",
+   "📜"
+  ],
+  [
+   "Ce scrie în certificatul de naștere?",
+   "numele și locul nașterii",
+   [
+    "jucăria preferată",
+    "numele prietenilor",
+    "nota la matematică"
+   ],
+   "Și data nașterii.",
+   "📜"
+  ],
+  [
+   "Ce mai scrie în certificatul de naștere?",
+   "data nașterii",
+   [
+    "culoarea preferată",
+    "mâncarea preferată",
+    "visul tău"
+   ],
+   "Nume, prenume, dată, loc.",
+   "📅"
+  ],
+  [
+   "Ce este prenumele?",
+   "numele mic",
+   [
+    "numele familiei",
+    "porecla",
+    "numele școlii"
+   ],
+   "Ilinca, Andrei, Maria.",
+   "🏷️"
+  ],
+  [
+   "Ce este numele de familie?",
+   "numele familiei",
+   [
+    "numele mic, ales de părinți",
+    "porecla",
+    "numele câinelui"
+   ],
+   "Popescu, Ionescu.",
+   "👨‍👩‍👧"
+  ],
+  [
+   "În „Ilinca Popescu”, care e prenumele?",
+   "Ilinca",
+   [
+    "Popescu",
+    "amândouă",
+    "niciunul"
+   ],
+   "Numele mic.",
+   "🏷️"
+  ],
+  [
+   "În „Ilinca Popescu”, care e numele de familie?",
+   "Popescu",
+   [
+    "Ilinca",
+    "amândouă",
+    "niciunul"
+   ],
+   "Numele familiei.",
+   "👨‍👩‍👧"
+  ],
+  [
+   "Ce te mai descrie, în afară de nume?",
+   "ce îți place",
+   [
+    "numărul de la pantofi al vecinului",
+    "culoarea autobuzului",
+    "nimic"
+   ],
+   "Și ce știi să faci.",
+   "🎨"
+  ],
+  [
+   "Are cineva exact aceleași răspunsuri ca tine despre sine?",
+   "nu",
+   [
+    "da, toți colegii",
+    "da, toți copiii de 9 ani",
+    "da, frații mereu"
+   ],
+   "Fiecare e unic.",
+   "🌟"
+  ],
+  [
+   "Au toți oamenii aceeași valoare?",
+   "da",
+   [
+    "nu, doar cei bogați",
+    "nu, doar adulții",
+    "doar cei pe care îi cunoști"
+   ],
+   "Toți merită respect.",
+   "⚖️"
+  ],
+  [
+   "Cine merită respect?",
+   "toți oamenii",
+   [
+    "doar prietenii apropiați",
+    "doar cei bogați",
+    "doar cei mari"
+   ],
+   "Bebeluș, bunic, copil nou.",
+   "🤝"
+  ],
+  [
+   "Un bebeluș este o persoană?",
+   "da",
+   [
+    "nu, e prea mic",
+    "doar când vorbește",
+    "doar când merge"
+   ],
+   "Orice om e persoană.",
+   "👶"
+  ],
+  [
+   "Trebuie să cunoști pe cineva ca să te porți frumos cu el?",
+   "nu",
+   [
+    "da, mereu",
+    "doar dacă e bogat",
+    "doar dacă e vecin"
+   ],
+   "Respectăm pe oricine.",
+   "🙂"
+  ],
+  [
+   "Ce faci când întâlnești un om?",
+   "îl saluți",
+   [
+    "îl împingi din drum",
+    "râzi de el",
+    "te faci că nu-l vezi"
+   ],
+   "Gesturi de respect.",
+   "👋"
+  ],
+  [
+   "Ce nu facem niciodată cu un om?",
+   "nu-l tratăm ca pe un lucru",
+   [
+    "nu-l salutăm politicos",
+    "nu-l lăsăm să treacă",
+    "nu-l ascultăm"
+   ],
+   "Omul nu e obiect.",
+   "🚫"
+  ],
+  [
+   "Un copil nou intră în clasă. Ce faci?",
+   "îl salut",
+   [
+    "mă prefac că nu-l văd deloc",
+    "râd de hainele lui",
+    "îl împing"
+   ],
+   "Și mă prezint.",
+   "👋"
+  ],
+  [
+   "Ce înseamnă să răspunzi pentru faptele tale?",
+   "recunoști ce ai făcut",
+   [
+    "dai vina pe colegul de bancă",
+    "fugi repede",
+    "minți"
+   ],
+   "Eu am greșit și repar.",
+   "🙋"
+  ],
+  [
+   "Ai greșit. Ce spui?",
+   "Eu am greșit și repar.",
+   [
+    "N-am fost eu, a fost el!",
+    "Nu știu nimic.",
+    "Nu e treaba mea."
+   ],
+   "Răspunzi pentru faptă.",
+   "🙋"
+  ],
+  [
+   "Ai vărsat apă pe caietul colegului. Ce faci?",
+   "recunosc și îl ajut",
+   [
+    "spun că a fost altcineva din clasă",
+    "plec repede",
+    "râd"
+   ],
+   "Răspund pentru fapta mea.",
+   "💧"
+  ],
+  [
+   "Cine este Bali?",
+   "personajul lecției",
+   [
+    "o pisică din poveste",
+    "un robot",
+    "un document"
+   ],
+   "Bali ne învață educație civică.",
+   "🧑‍🏫"
+  ],
+  [
+   "Ce materie învățăm cu Bali?",
+   "educație civică",
+   [
+    "matematică",
+    "muzică",
+    "sport"
+   ],
+   "Despre persoane și fapte.",
+   "📘"
+  ],
+  [
+   "Un robot de jucărie se mișcă. E o persoană?",
+   "nu",
+   [
+    "da, fiindcă se mișcă",
+    "da, dacă are baterii",
+    "uneori"
+   ],
+   "Robotul nu gândește și nu simte.",
+   "🤖"
+  ],
+  [
+   "Pisica simte. E o persoană?",
+   "nu",
+   [
+    "da, fiindcă simte",
+    "da, dacă toarce",
+    "uneori"
+   ],
+   "Animalele simt, dar nu sunt persoane.",
+   "🐈"
+  ],
+  [
+   "Ce trei lucruri face o persoană?",
+   "gândește, simte, alege",
+   [
+    "mănâncă, doarme, aleargă",
+    "toarce, sare, zboară",
+    "se încarcă, se mișcă, se oprește"
+   ],
+   "Mintea, inima, alegerea.",
+   "🧠"
+  ],
+  [
+   "Persoana este omul.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Orice om e persoană.",
+   "🧑"
+  ],
+  [
+   "Un robot de jucărie este o persoană.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Nu gândește și nu simte.",
+   "🤖"
+  ],
+  [
+   "Toți oamenii merită respect.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Au aceeași valoare.",
+   "⚖️"
+  ],
+  [
+   "Cine scrie numele tău în certificatul de naștere?",
+   "autoritățile, la naștere",
+   [
+    "tu, în clasa a III-a",
+    "colegul de bancă",
+    "învățătoarea"
+   ],
+   "La naștere.",
+   "📜"
+  ],
+  [
+   "Unde te-ai născut apare în…",
+   "certificatul de naștere",
+   [
+    "catalogul clasei",
+    "lista de cumpărături",
+    "jurnal"
+   ],
+   "Locul nașterii.",
+   "📜"
+  ],
+  [
+   "Ce faci când lași pe cineva să treacă?",
+   "arăți respect",
+   [
+    "îl împingi",
+    "îl ignori",
+    "te superi"
+   ],
+   "Gest de respect.",
+   "🚶"
+  ],
+  [
+   "Ce faci dacă cineva cade lângă tine?",
+   "îl ajut să se ridice",
+   [
+    "râd de el, cu ceilalți",
+    "fug",
+    "îl filmez"
+   ],
+   "Îmi pasă de alții.",
+   "🤝"
+  ],
+  [
+   "Ce simte o persoană când e lăudată pentru munca ei?",
+   "bucurie",
+   [
+    "foame",
+    "frig",
+    "somn"
+   ],
+   "Persoana simte.",
+   "😊"
+  ],
+  [
+   "Ce simte o persoană când e jignită?",
+   "tristețe",
+   [
+    "bucurie mare",
+    "căldură",
+    "sete"
+   ],
+   "Cuvintele pot răni.",
+   "😢"
+  ],
+  [
+   "Ce faci dacă ai promis ceva unui prieten?",
+   "țin promisiunea",
+   [
+    "o uit imediat, fără grijă",
+    "râd de el",
+    "o schimb în secret"
+   ],
+   "Promisiunea e importantă.",
+   "🤝"
+  ],
+  [
+   "Ce este un vis, despre tine?",
+   "ce vrei să devii",
+   [
+    "ce ai mâncat ieri",
+    "numele străzii",
+    "numărul de telefon"
+   ],
+   "Visul meu: ...",
+   "🌟"
+  ],
+  [
+   "Ce te descrie: „Știu să merg pe bicicletă.”?",
+   "ce știu să fac",
+   [
+    "ce îmi place să mănânc",
+    "visul meu",
+    "numele meu"
+   ],
+   "Abilitățile tale.",
+   "🚲"
+  ],
+  [
+   "Ce te descrie: „Îmi place să desenez.”?",
+   "ce îmi place",
+   [
+    "numele meu",
+    "data nașterii",
+    "locul nașterii"
+   ],
+   "Preferințele tale.",
+   "🎨"
+  ],
+  [
+   "Ce te descrie: „Andrei și Ana se joacă cu mine.”?",
+   "prietenii mei",
+   [
+    "ce știu să fac",
+    "numele meu",
+    "data nașterii"
+   ],
+   "Prietenii tăi.",
+   "🤝"
+  ],
+  [
+   "Ce te descrie: „Vreau să fiu medic.”?",
+   "visul meu",
+   [
+    "ce îmi place să mănânc",
+    "prietenii mei",
+    "data nașterii"
+   ],
+   "Visul tău.",
+   "🌟"
+  ],
+  [
+   "Un om bogat și unul sărac au aceeași valoare?",
+   "da",
+   [
+    "nu, cel bogat valorează mai mult",
+    "nu, cel sărac",
+    "depinde de haine"
+   ],
+   "Toți au aceeași valoare.",
+   "⚖️"
+  ],
+  [
+   "O vecină în scaun cu rotile merită același respect?",
+   "da",
+   [
+    "nu, mai puțin",
+    "doar dacă o cunoști",
+    "doar duminica"
+   ],
+   "Toți oamenii.",
+   "👩‍🦽"
+  ],
+  [
+   "Ce faci când un coleg nou nu știe unde e sala de sport?",
+   "îi arăt drumul",
+   [
+    "îl las să se rătăcească",
+    "râd de el",
+    "îi spun greșit"
+   ],
+   "Ajutăm.",
+   "🧭"
+  ],
+  [
+   "Ce face o persoană când nu știe ceva?",
+   "pune întrebări",
+   [
+    "se supără pe toată lumea",
+    "se ascunde",
+    "renunță mereu"
+   ],
+   "Caută răspunsuri.",
+   "❓"
+  ],
+  [
+   "Ce faci când vezi pe cineva trist?",
+   "îl întreb ce s-a întâmplat",
+   [
+    "râd de el, cu toată clasa",
+    "îl ignor",
+    "îl împing"
+   ],
+   "Îmi pasă.",
+   "💬"
+  ]
+ ],
+ "normal": [
+  [
+   "Ce are omul în plus față de pisică?",
+   "vorbește despre ce simte",
+   [
+    "simte foamea și caută mâncare",
+    "doarme",
+    "se joacă"
+   ],
+   "Pisica simte, dar nu vorbește.",
+   "💬"
+  ],
+  [
+   "Ce are omul în plus față de un robot de jucărie?",
+   "gândește",
+   [
+    "se mișcă",
+    "are culori",
+    "are roți"
+   ],
+   "Robotul doar se mișcă.",
+   "🤖"
+  ],
+  [
+   "Ce au în comun copilul, pisica și robotul de pe tablă?",
+   "se pot mișca",
+   [
+    "sunt toți persoane",
+    "toți fac promisiuni",
+    "toți gândesc"
+   ],
+   "Dar doar copilul e persoană.",
+   "🏃"
+  ],
+  [
+   "Ce înseamnă că o persoană „alege”?",
+   "decide ce face",
+   [
+    "face doar ce vrea robotul",
+    "nu face nimic",
+    "uită tot"
+   ],
+   "Și răspunde pentru alegeri.",
+   "🧭"
+  ],
+  [
+   "Ce înseamnă că o persoană „simte”?",
+   "are emoții",
+   [
+    "se încarcă la priză",
+    "ruginește",
+    "nu are emoții"
+   ],
+   "Îi pasă de alții.",
+   "❤️"
+  ],
+  [
+   "Ce înseamnă că o persoană „gândește”?",
+   "își pune întrebări",
+   [
+    "doar doarme",
+    "se mișcă la telecomandă",
+    "repetă ce aude"
+   ],
+   "Caută răspunsuri.",
+   "🧠"
+  ],
+  [
+   "Lin spune că pisica lui simte. Are dreptate?",
+   "da, animalele simt",
+   [
+    "nu, animalele nu simt deloc",
+    "doar câinii simt",
+    "doar peștii"
+   ],
+   "De aceea le ocrotim.",
+   "🐈"
+  ],
+  [
+   "Ce poate face Lin, dar nu și pisica lui?",
+   "să promită",
+   [
+    "să se sperie de un zgomot",
+    "să fugă",
+    "să se bucure"
+   ],
+   "Promisiunea e a persoanei.",
+   "🤝"
+  ],
+  [
+   "De ce certificatul de naștere e un document important?",
+   "arată cine ești",
+   [
+    "arată notele de la școală",
+    "arată ce jucării ai",
+    "nu e important"
+   ],
+   "Nume, prenume, dată, loc.",
+   "📜"
+  ],
+  [
+   "Ce informație NU e în certificatul de naștere?",
+   "jucăria preferată",
+   [
+    "prenumele",
+    "data nașterii",
+    "locul nașterii"
+   ],
+   "Doar datele oficiale.",
+   "🧸"
+  ],
+  [
+   "Născută pe 5 mai 2017, la Iași. Ce date sunt acestea?",
+   "data și locul",
+   [
+    "numele și prenumele copilului",
+    "prietenii",
+    "visurile"
+   ],
+   "Ca în certificatul Ilincăi.",
+   "📅"
+  ],
+  [
+   "De ce o persoană nu e doar un nume pe hârtie?",
+   "are gusturi și visuri",
+   [
+    "numele e totul",
+    "hârtia e mai importantă decât omul",
+    "nu are nimic altceva"
+   ],
+   "Te descriu multe lucruri.",
+   "🌟"
+  ],
+  [
+   "Ce face ca fiecare om să fie unic?",
+   "e unic",
+   [
+    "toți au același nume",
+    "toți au aceleași vise",
+    "nimic"
+   ],
+   "Răspunsuri diferite.",
+   "🌟"
+  ],
+  [
+   "De ce toți oamenii au aceeași valoare?",
+   "fiecare om e o persoană",
+   [
+    "unii sunt mai bogați",
+    "unii sunt mai mari",
+    "unii au mai multe jucării"
+   ],
+   "Persoana are valoare.",
+   "⚖️"
+  ],
+  [
+   "Ce gest arată respect față de un necunoscut?",
+   "îl las să treacă",
+   [
+    "îl împing să trec eu",
+    "râd de el",
+    "îl ignor când cere ajutor"
+   ],
+   "Respectul nu cere cunoștință.",
+   "🚶"
+  ],
+  [
+   "Ce înseamnă să tratezi un om ca pe un lucru?",
+   "să-l folosești",
+   [
+    "să-l saluți politicos",
+    "să-l ajuți",
+    "să-l asculți"
+   ],
+   "Omul nu e obiect.",
+   "🚫"
+  ],
+  [
+   "Un coleg te ajută la teme doar ca să-i dai jucăria. Apoi nu mai vorbește cu tine. Ce a făcut?",
+   "te-a folosit",
+   [
+    "s-a purtat frumos",
+    "ți-a fost prieten",
+    "a respectat regula"
+   ],
+   "Nu folosim oamenii.",
+   "🚫"
+  ],
+  [
+   "Ce faci dacă ai stricat din greșeală jucăria fratelui?",
+   "recunosc și o repar",
+   [
+    "o ascund sub pat, în cutie",
+    "spun că a fost pisica",
+    "plec"
+   ],
+   "Răspund pentru faptă.",
+   "🔧"
+  ],
+  [
+   "Ce faci dacă ai lovit fără să vrei un coleg cu mingea?",
+   "îmi cer iertare",
+   [
+    "fug repede din curte",
+    "spun că a fost vântul",
+    "râd"
+   ],
+   "Recunosc și repar.",
+   "⚽"
+  ],
+  [
+   "Ce înseamnă să dai vina pe altul?",
+   "să fugi de vină",
+   [
+    "să-ți asumi fapta",
+    "să repari",
+    "să ajuți"
+   ],
+   "Persoana răspunde pentru ea.",
+   "👉"
+  ],
+  [
+   "Ce e mai corect: „Eu am greșit” sau „A fost el”, când tu ai greșit?",
+   "„Eu am greșit”",
+   [
+    "„A fost el”",
+    "să taci",
+    "să pleci"
+   ],
+   "Răspunzi pentru faptă.",
+   "🙋"
+  ],
+  [
+   "Ce faci când un copil nou nu are cu cine să stea în pauză?",
+   "îl chem la joacă",
+   [
+    "îl las singur, nu e treaba mea",
+    "râd de el",
+    "îl alung"
+   ],
+   "Respect și grijă.",
+   "🤝"
+  ],
+  [
+   "Ce faci ca să-l faci pe colegul nou să se simtă binevenit?",
+   "mă prezint",
+   [
+    "mă uit urât la el",
+    "îi ascund ghiozdanul",
+    "nu-i vorbesc"
+   ],
+   "Salutul și prezentarea.",
+   "👋"
+  ],
+  [
+   "Ce întrebare l-ar ajuta pe colegul nou să se simtă bine?",
+   "Ce îți place să faci?",
+   [
+    "De ce ai venit aici?",
+    "De ce ai haine ciudate?",
+    "Când pleci?"
+   ],
+   "Ne interesăm de el.",
+   "❓"
+  ],
+  [
+   "De ce nu râdem de hainele cuiva?",
+   "îl rănim",
+   [
+    "e foarte amuzant",
+    "e regula jocului",
+    "așa facem prieteni"
+   ],
+   "Toți merită respect.",
+   "👕"
+  ],
+  [
+   "Ce faci în autobuz când urcă un bunic?",
+   "îi ofer locul",
+   [
+    "mă prefac că dorm",
+    "pun ghiozdanul pe scaun",
+    "râd"
+   ],
+   "Respect pentru toți.",
+   "🚌"
+  ],
+  [
+   "Ce faci dacă un necunoscut te întreabă politicos ce oră e?",
+   "îi răspund politicos",
+   [
+    "îl ignor complet",
+    "râd de el",
+    "îi spun o oră greșită"
+   ],
+   "Ne purtăm frumos cu oricine.",
+   "🕐"
+  ],
+  [
+   "Ce faci când un coleg vorbește?",
+   "îl ascult",
+   [
+    "vorbesc peste el, mai tare",
+    "râd",
+    "plec"
+   ],
+   "Ascultarea e respect.",
+   "👂"
+  ],
+  [
+   "Ce diferență e între om și animal, după lecție?",
+   "omul judecă binele și răul",
+   [
+    "animalul gândește în cuvinte",
+    "omul nu simte",
+    "nu e nicio diferență"
+   ],
+   "Omul poate judeca faptele.",
+   "⚖️"
+  ],
+  [
+   "De ce un robot de jucărie nu poate face o promisiune?",
+   "nu gândește",
+   [
+    "e prea mic",
+    "e prea colorat și strălucitor",
+    "nu are roți"
+   ],
+   "Promisiunea e a persoanei.",
+   "🤖"
+  ],
+  [
+   "Ce faci dacă ai promis să-l ajuți pe un coleg și nu mai poți?",
+   "îi spun sincer",
+   [
+    "nu-i spun nimic, dispar",
+    "îl mint",
+    "dau vina pe altul"
+   ],
+   "Sinceritatea.",
+   "💬"
+  ],
+  [
+   "Ce faci dacă vezi pe cineva care e tratat urât?",
+   "chem un adult",
+   [
+    "mă alătur celor care râd, ca să nu ies în evidență",
+    "filmez",
+    "plec"
+   ],
+   "Toți merită respect.",
+   "🙋"
+  ],
+  [
+   "Ce faci dacă greșești la tablă?",
+   "încerc din nou",
+   [
+    "dau vina pe cretă și pe tablă",
+    "plâng și plec",
+    "spun că e tabla stricată"
+   ],
+   "Recunoaștem și reparăm.",
+   "🧑‍🏫"
+  ],
+  [
+   "Care propoziție arată că alegi și răspunzi?",
+   "Am ales să ajut.",
+   [
+    "Altcineva m-a pus să fac asta, nu eu.",
+    "Nu știu de ce am făcut-o.",
+    "Nu e vina mea."
+   ],
+   "Persoana alege.",
+   "🧭"
+  ],
+  [
+   "Ce faci dacă ai uitat să-i dai înapoi cartea colegului?",
+   "i-o dau și îmi cer scuze",
+   [
+    "o păstrez, oricum a uitat",
+    "o arunc",
+    "spun că n-am luat-o"
+   ],
+   "Răspund pentru fapte.",
+   "📕"
+  ],
+  [
+   "Dacă fiecare om e unic, putem compara oamenii ca „mai buni” după haine?",
+   "nu",
+   [
+    "da, mereu",
+    "doar la școală",
+    "doar cei bogați"
+   ],
+   "Toți au aceeași valoare.",
+   "👕"
+  ],
+  [
+   "Ce înseamnă că omul „își pune întrebări”?",
+   "vrea să afle",
+   [
+    "nu-l interesează nimic",
+    "știe deja tot",
+    "doarme"
+   ],
+   "Gândește.",
+   "❓"
+  ],
+  [
+   "Ce faci dacă un coleg nu vorbește bine limba română?",
+   "am răbdare și îl ajut",
+   [
+    "râd de felul în care vorbește",
+    "îl ignor",
+    "îl imit"
+   ],
+   "Respect pentru toți.",
+   "🗣️"
+  ],
+  [
+   "Persoana răspunde pentru faptele ei.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Recunoaște și repară.",
+   "🙋"
+  ],
+  [
+   "Animalele pot face promisiuni.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Doar persoanele.",
+   "🐈"
+  ],
+  [
+   "Trebuie să cunoști un om ca să te porți frumos cu el.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Respectăm pe oricine.",
+   "🙂"
+  ],
+  [
+   "Ce faci ca să afli ce îi place unui coleg?",
+   "îl întreb",
+   [
+    "ghicesc după haine",
+    "îl ignor",
+    "întreb pe altcineva, pe la spate"
+   ],
+   "Întrebăm direct.",
+   "❓"
+  ],
+  [
+   "Ce faci dacă ai spart o fereastră cu mingea?",
+   "spun adultului",
+   [
+    "fug și mă ascund după bloc",
+    "dau vina pe vecin",
+    "tac"
+   ],
+   "Răspunzi pentru faptă.",
+   "🪟"
+  ],
+  [
+   "De ce ne purtăm frumos cu bunicii, chiar dacă merg încet?",
+   "au aceeași valoare",
+   [
+    "sunt mai puțin importanți",
+    "nu merită",
+    "doar dacă ne dau bani"
+   ],
+   "Toți merită respect.",
+   "👴"
+  ],
+  [
+   "Cum arăți că îți pasă de cineva?",
+   "îl întrebi",
+   [
+    "îl ignori când plânge în pauză",
+    "râzi de el",
+    "îi iei lucrurile"
+   ],
+   "Simțim pentru alții.",
+   "❤️"
+  ],
+  [
+   "Ce faci dacă cineva greșește numele tău?",
+   "îl corectez politicos",
+   [
+    "mă supăr și țip la el în fața clasei",
+    "îl jignesc",
+    "îi pun o poreclă"
+   ],
+   "Calm și respect.",
+   "🏷️"
+  ],
+  [
+   "Ce faci când primești un ajutor?",
+   "mulțumesc",
+   [
+    "îl iau și plec fără să spun nimic",
+    "râd",
+    "cer mai mult"
+   ],
+   "Recunoștința.",
+   "🙏"
+  ],
+  [
+   "Ce faci dacă ai fost nedrept cu un coleg?",
+   "îmi cer iertare",
+   [
+    "mă prefac că n-a fost nimic",
+    "îl evit",
+    "îl acuz"
+   ],
+   "Repar fapta.",
+   "🙏"
+  ],
+  [
+   "Cine alege ce faci tu?",
+   "eu",
+   [
+    "robotul meu de jucărie",
+    "pisica",
+    "nimeni"
+   ],
+   "Persoana alege.",
+   "🧭"
+  ],
+  [
+   "Ce poți scrie la „Ce știu să fac” despre tine?",
+   "Știu să înot.",
+   [
+    "M-am născut la Iași.",
+    "Mă cheamă Ana.",
+    "Prietenul meu e Dan."
+   ],
+   "Abilități.",
+   "🏊"
+  ],
+  [
+   "Ce poți scrie la „Prietenii mei”?",
+   "Dan și Maria",
+   [
+    "5 mai 2017",
+    "Iași",
+    "Popescu"
+   ],
+   "Prietenii tăi.",
+   "🤝"
+  ],
+  [
+   "Ce faci dacă un coleg are o părere diferită de a ta?",
+   "îl ascult",
+   [
+    "râd de el",
+    "mă cert",
+    "plec"
+   ],
+   "Fiecare gândește.",
+   "👂"
+  ],
+  [
+   "Un coleg și-a scris greșit numele de familie pe caiet. Ce faci?",
+   "îl ajut să-l corecteze",
+   [
+    "râd de el, că nu-și știe numele",
+    "îi scriu o poreclă",
+    "îi iau caietul"
+   ],
+   "Ajutăm, nu râdem.",
+   "✏️"
+  ]
+ ],
+ "greu": [
+  [
+   "De ce pisica nu e persoană, deși simte?",
+   "nu judecă binele",
+   [
+    "nu are blană",
+    "nu are nume",
+    "e prea mică"
+   ],
+   "Simte, dar nu e persoană.",
+   "🐈"
+  ],
+  [
+   "De ce robotul nu e persoană, deși se mișcă?",
+   "nu gândește",
+   [
+    "nu are culoare",
+    "e prea mic",
+    "are baterii"
+   ],
+   "Mișcarea nu e destul.",
+   "🤖"
+  ],
+  [
+   "Ce trei lucruri le are copilul, dar nu robotul?",
+   "gândire și sentimente",
+   [
+    "roți, baterii, butoane și lumini",
+    "blană, coadă, gheare",
+    "culori și lumini"
+   ],
+   "Ce face omul persoană.",
+   "🧠"
+  ],
+  [
+   "Bebelușul nu vorbește încă. Este persoană?",
+   "da",
+   [
+    "nu, până vorbește",
+    "nu, până merge",
+    "doar după 7 ani"
+   ],
+   "Persoana e omul.",
+   "👶"
+  ],
+  [
+   "Ce legătură e între „alege” și „răspunde”?",
+   "cine alege răspunde",
+   [
+    "cine alege nu răspunde de nimic",
+    "nu e legătură",
+    "răspunde altul"
+   ],
+   "Alegerile au consecințe.",
+   "🧭"
+  ],
+  [
+   "Mara ia o bomboană fără voie și spune că a fost fratele ei. Ce n-a făcut ca persoană?",
+   "n-a spus adevărul",
+   [
+    "n-a gândit deloc",
+    "nu are nume",
+    "nu a simțit"
+   ],
+   "Și a dat vina pe altul.",
+   "🍬"
+  ],
+  [
+   "Ce ar trebui să facă Mara?",
+   "să recunoască",
+   [
+    "să mai ia una",
+    "să tacă",
+    "să dea vina pe pisică sau pe frate"
+   ],
+   "Eu am greșit și repar.",
+   "🙏"
+  ],
+  [
+   "Un coleg îți e prieten doar când îi dai temele. Cum te tratează?",
+   "ca pe un lucru",
+   [
+    "ca pe o persoană",
+    "cu respect",
+    "cu prietenie"
+   ],
+   "Te folosește.",
+   "🚫"
+  ],
+  [
+   "Ce e greșit: „Îl salut doar pe cine cunosc.”?",
+   "îi respectăm pe toți",
+   [
+    "e corect mereu",
+    "nu salutăm pe nimeni",
+    "salutăm doar adulții"
+   ],
+   "Nu trebuie să cunoști pe cineva.",
+   "❌"
+  ],
+  [
+   "Ce e greșit: „Bunicul e bătrân, deci contează mai puțin.”?",
+   "toți valorează la fel",
+   [
+    "e adevărat",
+    "bunicii nu contează",
+    "nimic"
+   ],
+   "Aceeași valoare.",
+   "❌"
+  ],
+  [
+   "Ce e greșit: „Pisica e persoană pentru că toarce.”?",
+   "pisica doar simte",
+   [
+    "e adevărat",
+    "pisica e robot",
+    "nimic"
+   ],
+   "Animalele simt, dar nu sunt persoane.",
+   "❌"
+  ],
+  [
+   "Ilinca Popescu, 5 mai 2017, Iași. Câte informații din certificat sunt aici?",
+   "4",
+   [
+    "2",
+    "3",
+    "5"
+   ],
+   "Prenume, nume, dată, loc.",
+   "🧮"
+  ],
+  [
+   "Ilinca s-a născut în 2017. Câți ani împlinește în 2026?",
+   "9",
+   [
+    "7",
+    "8",
+    "10"
+   ],
+   "2026 − 2017 = 9.",
+   "🧮"
+  ],
+  [
+   "Ce document ai folosi ca să dovedești unde te-ai născut?",
+   "certificatul de naștere",
+   [
+    "carnetul de elev de la școală",
+    "diploma de la concurs",
+    "lista de prieteni"
+   ],
+   "Locul nașterii e acolo.",
+   "📜"
+  ],
+  [
+   "Doi frați gemeni au aceeași dată de naștere. Sunt aceeași persoană?",
+   "nu, fiecare e unic",
+   [
+    "da, sunt identici",
+    "da, dacă au același nume",
+    "nu se știe"
+   ],
+   "Gusturi, vise diferite.",
+   "👯"
+  ],
+  [
+   "De ce ce îți place și visurile tale te descriu mai bine decât numele?",
+   "arată cine ești",
+   [
+    "numele e mai lung și mai greu",
+    "sunt scrise în certificat",
+    "nu te descriu"
+   ],
+   "Persoana nu e doar un nume.",
+   "🌟"
+  ],
+  [
+   "Care propoziție arată respect față de un om necunoscut?",
+   "Îl las să treacă primul.",
+   [
+    "Îl împing ca să ajung primul.",
+    "Mă uit urât la el.",
+    "Râd de cum arată."
+   ],
+   "Gesturi mici de respect.",
+   "🚶"
+  ],
+  [
+   "Care propoziție arată că tratezi omul ca pe un lucru?",
+   "Îl împing din drum.",
+   [
+    "Îl salut când trec pe lângă el.",
+    "Îl ajut să treacă strada.",
+    "Îl ascult."
+   ],
+   "Omul nu e obstacol.",
+   "🚫"
+  ],
+  [
+   "Ce face o persoană care „judecă binele și răul”?",
+   "se întreabă dacă fapta e bună",
+   [
+    "face orice fără să se gândească",
+    "imită pe alții",
+    "nu face nimic"
+   ],
+   "Doar omul poate.",
+   "⚖️"
+  ],
+  [
+   "Ce alegere arată că îți pasă de alții?",
+   "împart umbrela cu un coleg",
+   [
+    "păstrez umbrela doar pentru mine",
+    "râd că el se udă",
+    "fug"
+   ],
+   "Simțim pentru alții.",
+   "☂️"
+  ],
+  [
+   "Ai promis că vii la ziua colegului, dar te-ai îmbolnăvit. Ce faci?",
+   "îl anunț",
+   [
+    "nu-i spun nimic",
+    "spun că a fost vina lui că m-am îmbolnăvit",
+    "mint"
+   ],
+   "Respectăm promisiunea cât putem.",
+   "🎂"
+  ],
+  [
+   "Ce faci dacă greșeala ta a supărat pe cineva, deși n-ai vrut?",
+   "îmi cer iertare și repar",
+   [
+    "spun „nu contează, n-am vrut”",
+    "râd",
+    "plec"
+   ],
+   "Răspundem chiar și fără intenție.",
+   "🙏"
+  ],
+  [
+   "Ce faci dacă vezi că un grup râde de un copil nou?",
+   "le spun să se oprească",
+   [
+    "râd și eu, ca să nu rămân singur",
+    "filmez",
+    "plec"
+   ],
+   "Respectul pentru toți.",
+   "🛑"
+  ],
+  [
+   "Ce faci dacă un coleg te tratează urât, iar tu vrei să-i răspunzi la fel?",
+   "rămân respectuos",
+   [
+    "îl jignesc și eu, chiar mai tare",
+    "îl lovesc",
+    "îi stric lucrurile"
+   ],
+   "Răspund pentru alegerea mea.",
+   "🧭"
+  ],
+  [
+   "De ce spune Bali că persoana „caută răspunsuri”?",
+   "omul vrea să știe",
+   [
+    "omul nu are întrebări",
+    "doar roboții întreabă",
+    "nu caută nimic"
+   ],
+   "Gândirea.",
+   "🔎"
+  ],
+  [
+   "Lin spune: „Să fiu persoană înseamnă să gândesc, să simt, să aleg și să-i respect pe ceilalți.” E complet?",
+   "da",
+   [
+    "nu, lipsește doar mâncatul",
+    "nu, lipsește alergatul",
+    "nu, e greșit"
+   ],
+   "Rezumatul lecției.",
+   "✅"
+  ],
+  [
+   "Care faptă arată că o persoană alege binele?",
+   "ajută",
+   [
+    "râde de el",
+    "îl împinge",
+    "fuge"
+   ],
+   "Alegerea bună.",
+   "🤝"
+  ],
+  [
+   "Ce se întâmplă când dai vina pe altul pentru fapta ta?",
+   "altul suferă",
+   [
+    "toată lumea e fericită",
+    "nu se întâmplă nimic",
+    "devii mai responsabil"
+   ],
+   "Nu e corect.",
+   "⚖️"
+  ],
+  [
+   "De ce e greu uneori să spui „Eu am greșit”?",
+   "ne e rușine",
+   [
+    "e foarte ușor mereu",
+    "nu greșim niciodată",
+    "nu există greșeli"
+   ],
+   "Dar e corect.",
+   "😳"
+  ],
+  [
+   "Ce faci ca să repari dacă ai rupt desenul colegului?",
+   "îl ajut să-l refacă",
+   [
+    "îi dau desenul rupt și râd",
+    "îl arunc",
+    "îl ascund"
+   ],
+   "Reparăm.",
+   "🖍️"
+  ],
+  [
+   "Ce arată că un om e tratat ca persoană, nu ca lucru?",
+   "e ascultat și respectat",
+   [
+    "e folosit doar ca să obții ceva",
+    "e împins din drum",
+    "e ignorat"
+   ],
+   "Respect.",
+   "🤝"
+  ],
+  [
+   "Ce faci dacă un coleg are dizabilități și nu poate juca un joc?",
+   "adaptăm jocul ca să participe",
+   [
+    "îl lăsăm deoparte, să privească",
+    "râdem",
+    "îl trimitem acasă"
+   ],
+   "Aceeași valoare.",
+   "♿"
+  ],
+  [
+   "Care persoană are mai multă valoare: un medic sau un copil?",
+   "au aceeași valoare",
+   [
+    "medicul, mereu",
+    "copilul, mereu",
+    "cel mai înalt"
+   ],
+   "Toți oamenii.",
+   "⚖️"
+  ],
+  [
+   "De ce numele tău a fost scris la naștere?",
+   "ca să fii recunoscut",
+   [
+    "ca să primești note",
+    "ca să ai jucării",
+    "fără motiv"
+   ],
+   "Fiecare persoană are un nume.",
+   "📜"
+  ],
+  [
+   "Ce informație din certificat nu se schimbă niciodată?",
+   "data nașterii",
+   [
+    "jucăria preferată",
+    "visul tău",
+    "prietenii tăi"
+   ],
+   "Ziua în care te-ai născut.",
+   "📅"
+  ],
+  [
+   "Ce informații despre tine se pot schimba în timp?",
+   "gusturile",
+   [
+    "data nașterii",
+    "locul nașterii",
+    "anul nașterii"
+   ],
+   "Crești și te schimbi.",
+   "🌱"
+  ],
+  [
+   "Ce faci dacă un copil spune că nu are prieteni?",
+   "îl invit la joacă",
+   [
+    "îi spun că e vina lui că e singur",
+    "râd",
+    "îl ocolesc"
+   ],
+   "Îmi pasă.",
+   "🤝"
+  ],
+  [
+   "Ce faci dacă ai primit lauda pentru munca altcuiva?",
+   "spun adevărul",
+   [
+    "tac și mă bucur",
+    "mai cer laude",
+    "dau vina pe altul"
+   ],
+   "Sinceritate și responsabilitate.",
+   "🏅"
+  ],
+  [
+   "Ce faci dacă te-ai certat cu un prieten și ai greșit amândoi?",
+   "vorbim și ne cerem iertare",
+   [
+    "aștept să vină el primul, oricât",
+    "nu-i mai vorbesc",
+    "îl bârfesc"
+   ],
+   "Fiecare răspunde pentru partea lui.",
+   "🤝"
+  ],
+  [
+   "Animalele simt, deci le ocrotim.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Grijă pentru animale.",
+   "🐾"
+  ],
+  [
+   "Un om sărac valorează mai puțin.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Aceeași valoare.",
+   "⚖️"
+  ],
+  [
+   "A recunoaște o greșeală e un semn de slăbiciune.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "E un semn de persoană responsabilă.",
+   "💪"
+  ],
+  [
+   "Ce faci dacă vezi un câine rănit pe stradă?",
+   "anunț un adult",
+   [
+    "îl lovesc cu piciorul",
+    "râd",
+    "îl ignor complet"
+   ],
+   "Ocrotim animalele.",
+   "🐕"
+  ],
+  [
+   "De ce omul poate face promisiuni, dar animalul nu?",
+   "înțelege cuvântul dat",
+   [
+    "are mai multă mâncare",
+    "e mai mare",
+    "are haine"
+   ],
+   "Gândirea și cuvintele.",
+   "🤝"
+  ],
+  [
+   "Ce faci la prima întâlnire cu un vecin nou?",
+   "îl salut",
+   [
+    "mă uit urât la el",
+    "închid ușa repede",
+    "râd de bagajele lui"
+   ],
+   "Respect pentru oricine.",
+   "🏠"
+  ],
+  [
+   "Ce înseamnă „a-ți păsa de alții”?",
+   "să ajuți",
+   [
+    "să-i ignori",
+    "să râzi de ei",
+    "să-i folosești"
+   ],
+   "Inima persoanei.",
+   "❤️"
+  ],
+  [
+   "Ce alegere e responsabilă când găsești un portofel pe jos?",
+   "îl dau unui adult",
+   [
+    "îl păstrez pentru mine",
+    "îl arunc",
+    "iau banii"
+   ],
+   "Alegerea bună.",
+   "👛"
+  ],
+  [
+   "Care din acestea e o alegere, nu o simțire?",
+   "să ajut",
+   [
+    "să fiu trist",
+    "să mă bucur",
+    "să mă sperii"
+   ],
+   "Alegerea e o decizie.",
+   "🧭"
+  ],
+  [
+   "Care din acestea e o simțire, nu o alegere?",
+   "bucuria",
+   [
+    "să ajut",
+    "să promit",
+    "să repar"
+   ],
+   "Simțirea vine din inimă.",
+   "😊"
+  ],
+  [
+   "Care din acestea arată gândirea?",
+   "întreb",
+   [
+    "mă bucur",
+    "mă sperii",
+    "plâng"
+   ],
+   "Gândirea caută răspunsuri.",
+   "🧠"
+  ],
+  [
+   "Ce faci dacă un coleg te roagă să minți pentru el?",
+   "refuz politicos",
+   [
+    "mint ca să-l ajut",
+    "spun altă minciună",
+    "îl pârăsc râzând"
+   ],
+   "Alegi binele.",
+   "🙅"
+  ],
+  [
+   "Ce faci dacă ai câștigat un joc?",
+   "îi felicit și pe ceilalți",
+   [
+    "râd de cei care au pierdut",
+    "mă laud tare",
+    "le spun că sunt slabi"
+   ],
+   "Respect pentru toți.",
+   "🏆"
+  ],
+  [
+   "Ce faci dacă ai pierdut un joc?",
+   "îl felicit pe câștigător",
+   [
+    "dau vina pe arbitru și plâng",
+    "stric jocul",
+    "plec supărat"
+   ],
+   "Răspund pentru mine.",
+   "🤝"
+  ]
+ ]
+}

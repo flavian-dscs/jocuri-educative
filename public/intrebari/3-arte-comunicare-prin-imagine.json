@@ -8,7 +8,7 @@
    "Ce este un afiș?",
    "o foaie mare care anunță ceva",
    [
-    "o carte cu multe pagini",
+    "o carte cu multe pagini, legată",
     "o scrisoare pentru bunici",
     "un caiet de desen gol"
    ],
@@ -17,7 +17,7 @@
   ],
   [
    "Unde lipim de obicei un afiș?",
-   "pe perete sau la avizier",
+   "la avizier",
    [
     "în ghiozdan",
     "sub pat",
@@ -39,7 +39,7 @@
   ],
   [
    "Ce este un pliant?",
-   "o foaie împăturită ca o cărticică",
+   "o foaie împăturită",
    [
     "un panou mare de pe stradă",
     "un film scurt la televizor",
@@ -127,7 +127,7 @@
   ],
   [
    "Ce afiș se citește mai bine de departe?",
-   "cu litere mari, în contrast",
+   "cu litere mari",
    [
     "cu litere mici, palide",
     "fără niciun titlu",
@@ -138,7 +138,7 @@
   ],
   [
    "În câte părți se împăturește de obicei un pliant?",
-   "în două sau în trei",
+   "în două sau trei",
    [
     "în zece",
     "deloc",
@@ -149,7 +149,7 @@
   ],
   [
    "Unde găsim adesea pliante?",
-   "la muzeu sau la bibliotecă",
+   "la muzeu",
    [
     "în frigider",
     "în cuibul păsărilor",

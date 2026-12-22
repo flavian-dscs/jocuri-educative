@@ -603,9 +603,9 @@
  "normal": [
   [
    "Prin ce se deosebește o nuanță de un ton?",
-   "nuanța schimbă culoarea, tonul luminozitatea",
+   "nuanța schimbă culoarea, tonul lumina",
    [
-    "sunt exact același lucru",
+    "sunt exact același lucru, doar au nume diferite",
     "tonul are mereu galben",
     "nuanța are mereu negru"
    ],
@@ -768,7 +768,7 @@
   ],
   [
    "Care NU e un gri colorat?",
-   "gri obținut din alb și negru",
+   "gri neutru",
    [
     "gri albăstrui",
     "gri verzui",
@@ -966,7 +966,7 @@
   ],
   [
    "Ce faci ca un gri să fie mai cald?",
-   "adaugi puțin roz sau galben",
+   "adaugi puțin roz",
    [
     "adaugi mult albastru",
     "adaugi verde închis",
