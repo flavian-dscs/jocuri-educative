@@ -33,8 +33,8 @@ export async function programa() {
 
 const DOAR_UNA = new Set(['adevărat', 'fals', 'da', 'nu']);
 /** Erorile unui fișier (listă goală = e bun). */
-// partea maximă de întrebări în care răspunsul corect e cel mai lung (la întâmplare ar fi 25–33%)
-const LUNG_MAX = 0.5;
+// partea maximă de întrebări în care răspunsul corect e cel mai lung (la întâmplare ar fi 25–33%): copilul nu trebuie să-l poată ghici după lungime
+const LUNG_MAX = 0.35;
 
 export function verificaBanca(d, nume, lectii, { lungime = false } = {}) {
   const err = [];
@@ -75,7 +75,7 @@ export function verificaBanca(d, nume, lectii, { lungime = false } = {}) {
     // copilul nu trebuie să ghicească după lungime: răspunsul corect să nu fie mereu cel mai lung
     const cuVariante = lista.filter((q) => Array.isArray(q) && Array.isArray(q[2]) && q[2].length >= 2);
     const lung = cuVariante.filter((q) => String(q[1]).trim().length > Math.max(...q[2].map((g) => String(g).trim().length))).length;
-    if (lungime && cuVariante.length >= 20 && lung / cuVariante.length > LUNG_MAX) e(`${n}: răspunsul corect e cel mai lung în ${Math.round((100 * lung) / cuVariante.length)}% din întrebări (maxim ${100 * LUNG_MAX}%): fă variantele greșite la fel de lungi`);
+    if (lungime && cuVariante.length >= 20 && lung / cuVariante.length > LUNG_MAX) e(`${n}: răspunsul corect e cel mai lung în ${Math.round((100 * lung) / cuVariante.length)}% din întrebări (maxim ${Math.round(100 * LUNG_MAX)}%): fă variantele greșite la fel de lungi`);
   }
   return err;
 }
