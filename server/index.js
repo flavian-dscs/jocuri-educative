@@ -19,7 +19,8 @@ function fisiereOffline() {
       if (e.isDirectory()) umbla(p);
       else {
         const url = '/' + path.relative(PUBLIC, p).split(path.sep).join('/');
-        if (url === '/sw.js' || /\.(map|md|txt)$/.test(url) || /^\/(familie|parinte|tema|diploma)/.test(url) || url.startsWith('/img/icon-')) continue;
+        // fără voci (zeci de mii de mp3-uri, câțiva GB) și fără ce ține doar de aplicația familiei sau de teste
+        if (url === '/sw.js' || /\.(map|md|txt)$/.test(url) || /^\/(familie|parinte|tema|diploma|audio\/|js\/noapte\/|_)/.test(url) || url.startsWith('/img/icon-')) continue;
         lista.push(url);
       }
     }

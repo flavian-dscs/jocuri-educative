@@ -15,7 +15,7 @@ import { imgEmotie, arataEmotie } from './emotii.js';
 
 const app = document.getElementById('app');
 const CLASE = { 0: 'Clasa pregătitoare', 1: 'Clasa I', 2: 'Clasa a II-a', 3: 'Clasa a III-a', 4: 'Clasa a IV-a' };
-const SCRIPTURI = ['lectii', 'lectii-matematica', 'lectii-romana', 'lectii-stiinte', 'lectii-istorie-geografie', 'lectii-alte-materii', 'lectii-extracurricular', 'lectii-stiai', 'lectii-stiai-0', 'lectii-stiai-1', 'lectii-stiai-2', 'lectii-stiai-3', 'lectii-stiai-4', 'plus-matematica', 'plus-romana', 'plus-limbi', 'plus-stiinte', 'plus-arte', 'plus-extra', 'banca', 'banca-romana', 'banca-engleza', 'banca-stiinte', 'banca-societate', 'banca-arte', 'banca-potrivire', 'banca-extracurricular', 'banca-cp', 'materii', 'vizual', 'intrebari', 'raport', 'joc'];
+const SCRIPTURI = ['lectii', 'lectii-matematica', 'lectii-romana', 'lectii-stiinte', 'lectii-istorie-geografie', 'lectii-alte-materii', 'lectii-extracurricular', 'lectii-stiai', 'lectii-stiai-0', 'lectii-stiai-1', 'lectii-stiai-2', 'lectii-stiai-3', 'lectii-stiai-4', 'plus-matematica', 'plus-romana', 'plus-limbi', 'plus-stiinte', 'plus-arte', 'plus-extra', 'banca', 'banca-romana', 'banca-engleza', 'banca-stiinte', 'banca-societate', 'banca-arte', 'banca-potrivire', 'banca-extracurricular', 'banca-cp', 'materii', 'banca-lectii', 'vizual', 'intrebari', 'raport', 'joc'];
 let EU = null; // răspunsul de la /eu
 const PRAG = 8; // răspunsuri corecte din 10 ca să deschidă lecția următoare (la fel ca pe server)
 let materieAleasa = {}; // pe copil: ultima materie deschisă
@@ -3810,6 +3810,18 @@ const ctxNoapte = () => ({
 });
 // poveștile de noapte bună alese de copil la ora de culcare: la ieșire, înapoi la „Noapte bună”
 const ctxNoapteCopil = (c) => ({ ...ctxNoapte(), copii: [c], inapoi: () => acasa(c), dupaIesire: () => acasa(c) });
+/** ⚡ Kooli Fulger: benzile desenate animate, volumul clasei copilului (și cele de dinainte). */
+async function benziFamilie(c) {
+  Kooli.cititor?.opreste?.();
+  const loc = h('div', {});
+  pagina(loc);
+  try {
+    const { raftBenzi } = await import('./benzi-cititor.js');
+    await raftBenzi(loc, { clasa: c.grade ?? 0, cine: `copil-${c.id}`, inapoi: () => acasa(c), laCitit: () => confettiSimplu() });
+  } catch {
+    pagina(card(h('p', { class: 'f-centru' }, '⚡ Kooli Fulger vine curând!'), h('div', { class: 'f-rand-btn' }, h('button', { class: 'f-btn alb', onclick: () => acasa(c) }, '← Înapoi'))));
+  }
+}
 async function scriemFamilie(c) {
   pagina(card(h('p', { class: 'f-centru' }, 'Se încarcă…')));
   try {
@@ -3828,6 +3840,7 @@ function jocuriCard(c) {
     h('button', { class: 'f-joc atelier', onclick: () => atelier(c) }, h('span', { class: 'ic' }, '🎨'), h('b', {}, 'Atelierul de pictură'), h('small', {}, 'Sute de planșe de pictat')),
     h('a', { class: 'f-joc lectii', href: `/lectie-animata.html?copil=${c.id}` }, h('span', { class: 'ic' }, '🎬'), h('b', {}, 'Lecții animate'), h('small', {}, 'Cu profesorii materiilor ⭐')),
     h('button', { class: 'f-joc povesti', onclick: () => povestiEcran(c) }, h('span', { class: 'ic' }, '📚'), h('b', {}, 'Povești'), h('small', {}, 'Ascultă, citește, răspunde')),
+    h('button', { class: 'f-joc benzi', onclick: () => benziFamilie(c) }, h('span', { class: 'ic' }, '⚡'), h('b', {}, 'Kooli Fulger'), h('small', {}, 'Benzi desenate · episod nou lunea')),
     h('button', { class: 'f-joc scriem', onclick: () => scriemFamilie(c) }, h('span', { class: 'ic' }, '✍️'), h('b', {}, 'Scriem'), h('small', {}, 'Litere și cifre cu degetul')),
     h('button', { class: 'f-joc muzeu', onclick: () => muzeuEcran(c, { pagina, api, acasa, confetti: confettiSimplu }) }, h('span', { class: 'ic' }, '🏛️'), h('b', {}, 'Muzeul meu'), h('small', {}, 'Dinozauri și multe altele')),
     daca('lume', h('button', { class: 'f-joc lume', onclick: () => lumeEcran(c) }, h('span', { class: 'ic' }, '🏗️'), h('b', {}, 'Lumea Cuburilor'), h('small', {}, 'Construiește-ți insula'))),
@@ -6349,15 +6362,17 @@ async function timpBonus(c) {
 let motor = null;
 function incarcaMotor() {
   if (motor) return motor;
+  // toate deodată (se descarcă în paralel), dar cu async = false: se execută tot în ordinea din listă
   const una = (f) =>
     new Promise((ok, nu) => {
       const s = document.createElement('script');
       s.src = `/games/shared/${f}.js`;
+      s.async = false;
       s.onload = ok;
       s.onerror = () => nu(new Error('Nu am putut încărca întrebările. Verifică internetul.'));
       document.head.append(s);
     });
-  motor = SCRIPTURI.reduce((p, f) => p.then(() => una(f)), Promise.resolve()).catch((e) => {
+  motor = Promise.all(SCRIPTURI.map(una)).catch((e) => {
     motor = null;
     throw e;
   });

@@ -1,0 +1,1503 @@
+{
+ "id": "0-limba-moderna-salutul",
+ "titlu": "Salutul: Bună! Pa! Ce mai faci?",
+ "clasa": 0,
+ "materie": "limba-moderna",
+ "usor": [
+  [
+   "Te întâlnești cu un prieten. Ce spui?",
+   "Hello!",
+   [
+    "Goodbye!",
+    "Thank you!"
+   ],
+   "Hello spunem când ne întâlnim.",
+   "👋"
+  ],
+  [
+   "Pleci acasă. Ce spui?",
+   "Goodbye!",
+   [
+    "Hello!",
+    "Good morning!"
+   ],
+   "Goodbye spunem când plecăm.",
+   "🚪"
+  ],
+  [
+   "E dimineață. Ce spui?",
+   "Good morning!",
+   [
+    "Goodbye!",
+    "Bye-bye!"
+   ],
+   "Dimineața spunem Good morning.",
+   "🌅"
+  ],
+  [
+   "Ce înseamnă Hello?",
+   "Bună!",
+   [
+    "Pa!",
+    "Mulțumesc!"
+   ],
+   "Hello înseamnă Bună!"
+  ],
+  [
+   "Ce înseamnă Goodbye?",
+   "La revedere!",
+   [
+    "Bună!",
+    "Da!"
+   ],
+   "Goodbye înseamnă La revedere!"
+  ],
+  [
+   "Ce înseamnă Bye-bye?",
+   "Pa-pa!",
+   [
+    "Bună dimineața!",
+    "Mulțumesc!"
+   ],
+   "Bye-bye e Pa-pa!"
+  ],
+  [
+   "Ce înseamnă Hi?",
+   "Bună!",
+   [
+    "Pa!",
+    "Da!"
+   ],
+   "Hi e tot un salut, ca Hello."
+  ],
+  [
+   "Ce înseamnă Good morning?",
+   "Bună dimineața!",
+   [
+    "Noapte bună!",
+    "Pa!"
+   ],
+   "Good morning e Bună dimineața!"
+  ],
+  [
+   "Ce înseamnă thank you?",
+   "mulțumesc",
+   [
+    "bună ziua",
+    "la revedere"
+   ],
+   "Thank you înseamnă mulțumesc."
+  ],
+  [
+   "Ce înseamnă Yes?",
+   "da",
+   [
+    "nu"
+   ],
+   "pa",
+   "Yes înseamnă da."
+  ],
+  [
+   "Cum spui „Bună!” în engleză?",
+   "Hello!",
+   [
+    "Goodbye!",
+    "Yes!"
+   ],
+   "Bună se spune Hello."
+  ],
+  [
+   "Cum spui „Pa!” în engleză?",
+   "Bye-bye!",
+   [
+    "Hello!",
+    "Hi!"
+   ],
+   "Pa se spune Bye-bye."
+  ],
+  [
+   "Cum spui „mulțumesc” în engleză?",
+   "thank you",
+   [
+    "hello",
+    "goodbye"
+   ],
+   "Mulțumesc se spune thank you."
+  ],
+  [
+   "Cum spui „da” în engleză?",
+   "yes",
+   [
+    "hi",
+    "bye"
+   ],
+   "Da se spune yes."
+  ],
+  [
+   "Cum spui „Bună dimineața!” în engleză?",
+   "Good morning!",
+   [
+    "Goodbye!",
+    "Hello, bye!"
+   ],
+   "Dimineața: Good morning!"
+  ],
+  [
+   "Ce facem cu mâna când spunem Hello?",
+   "facem cu mâna",
+   [
+    "batem din picior",
+    "ne ascundem"
+   ],
+   "Salutăm și cu mâna.",
+   "👋"
+  ],
+  [
+   "Ce întrebăm cu How are you?",
+   "ce mai faci",
+   [
+    "cum te cheamă",
+    "câți ani ai"
+   ],
+   "How are you înseamnă Ce mai faci?"
+  ],
+  [
+   "How are you? Ce răspunzi?",
+   "I'm fine, thank you!",
+   [
+    "Goodbye!",
+    "Good morning!"
+   ],
+   "Răspundem I'm fine, thank you."
+  ],
+  [
+   "Feni spune Hello! Ce îi răspunzi?",
+   "Hello, Feni!",
+   [
+    "Goodbye, Feni!",
+    "Thank you!"
+   ],
+   "La Hello răspundem tot cu Hello.",
+   "🦊"
+  ],
+  [
+   "Feni pleacă. Ce îi spui?",
+   "Goodbye, Feni!",
+   [
+    "Hello, Feni!",
+    "Good morning!"
+   ],
+   "Când pleacă cineva, spunem Goodbye."
+  ],
+  [
+   "Intri în clasă dimineața. Ce spui?",
+   "Good morning!",
+   [
+    "Bye-bye!",
+    "Goodbye!"
+   ],
+   "Dimineața spunem Good morning."
+  ],
+  [
+   "Ieși din clasă la final. Ce spui?",
+   "Goodbye!",
+   [
+    "Hello!",
+    "Good morning!"
+   ],
+   "La plecare spunem Goodbye."
+  ],
+  [
+   "Hello și Hi înseamnă amândouă...",
+   "Bună!",
+   [
+    "Pa!",
+    "Mulțumesc!"
+   ],
+   "Hello și Hi sunt saluturi la întâlnire."
+  ],
+  [
+   "Goodbye și Bye-bye înseamnă...",
+   "La revedere!",
+   [
+    "Bună!",
+    "Da!"
+   ],
+   "Le spunem la plecare."
+  ],
+  [
+   "Pe cine salutăm cu Hello?",
+   "pe un prieten",
+   [
+    "pe nimeni",
+    "doar pe câini"
+   ],
+   "Salutăm prietenii cu Hello."
+  ],
+  [
+   "Ce spune vulpița Feni la început?",
+   "Hello!",
+   [
+    "Goodbye!",
+    "Bye-bye!"
+   ],
+   "Feni ne salută cu Hello.",
+   "🦊"
+  ],
+  [
+   "Când spunem Hello?",
+   "când venim",
+   [
+    "când plecăm",
+    "când dormim"
+   ],
+   "Hello e pentru întâlnire."
+  ],
+  [
+   "Când spunem Goodbye?",
+   "când plecăm",
+   [
+    "când venim",
+    "când mâncăm"
+   ],
+   "Goodbye e pentru plecare."
+  ],
+  [
+   "Când spunem Good morning?",
+   "dimineața",
+   [
+    "seara",
+    "la plecare"
+   ],
+   "Good morning e salutul de dimineață."
+  ],
+  [
+   "Ce spunem după ce primim un cadou?",
+   "Thank you!",
+   [
+    "Goodbye!",
+    "Good morning!"
+   ],
+   "Mulțumim: Thank you!",
+   "🎁"
+  ],
+  [
+   "Very good! înseamnă...",
+   "Foarte bine!",
+   [
+    "Foarte rău!",
+    "Pa!"
+   ],
+   "Very good înseamnă foarte bine."
+  ],
+  [
+   "Feni spune Very good! Cum ai răspuns?",
+   "bine",
+   [
+    "greșit",
+    "nu știu"
+   ],
+   "Very good înseamnă foarte bine.",
+   "⭐"
+  ],
+  [
+   "Cine vorbește multe limbi în lecție?",
+   "vulpița Feni",
+   [
+    "ursul",
+    "iepurele"
+   ],
+   "Feni e vulpița poliglotă.",
+   "🦊"
+  ],
+  [
+   "În ce limbă salutăm azi?",
+   "engleză",
+   [
+    "română",
+    "franceză"
+   ],
+   "Lecția e despre salutul în engleză."
+  ],
+  [
+   "Ce salut e mai scurt: Hi sau Hello?",
+   "Hi",
+   [
+    "Hello",
+    "Goodbye"
+   ],
+   "Hi e scurt de tot."
+  ],
+  [
+   "Bunica vine în vizită. Ce îi spui?",
+   "Hello!",
+   [
+    "Goodbye!",
+    "Bye-bye!"
+   ],
+   "Când vine cineva, spunem Hello.",
+   "👵"
+  ],
+  [
+   "Bunica pleacă acasă. Ce îi spui?",
+   "Goodbye!",
+   [
+    "Hello!",
+    "Hi!"
+   ],
+   "Când pleacă, spunem Goodbye.",
+   "👵"
+  ],
+  [
+   "Tata vine de la serviciu. Ce îi spui?",
+   "Hi!",
+   [
+    "Bye-bye!",
+    "Goodbye!"
+   ],
+   "Hi e salutul când vine.",
+   "👨"
+  ],
+  [
+   "Te trezești și o vezi pe mama. Ce spui?",
+   "Good morning!",
+   [
+    "Goodbye!",
+    "Bye-bye!"
+   ],
+   "Dimineața: Good morning!",
+   "🌅"
+  ],
+  [
+   "Cum spunem „Ce mai faci?”",
+   "How are you?",
+   [
+    "Hello!",
+    "Goodbye!"
+   ],
+   "Ce mai faci se spune How are you?"
+  ],
+  [
+   "I'm fine înseamnă...",
+   "sunt bine",
+   [
+    "sunt trist",
+    "am plecat"
+   ],
+   "I'm fine înseamnă sunt bine."
+  ],
+  [
+   "Ce cuvânt e salut de plecare?",
+   "Goodbye",
+   [
+    "Hello",
+    "Hi"
+   ],
+   "Goodbye e pentru plecare."
+  ],
+  [
+   "Ce cuvânt e salut de venire?",
+   "Hello",
+   [
+    "Goodbye",
+    "Bye-bye"
+   ],
+   "Hello e pentru venire."
+  ],
+  [
+   "Mama îți dă un măr. Ce spui?",
+   "Thank you!",
+   [
+    "Goodbye!",
+    "Hello!"
+   ],
+   "Mulțumim: Thank you!",
+   "🍎"
+  ],
+  [
+   "Ce spunem când ne întâlnim? 👋",
+   "Hello!",
+   [
+    "Goodbye!",
+    "Thank you!"
+   ],
+   "La întâlnire spunem Hello."
+  ],
+  [
+   "Soarele răsare, e dimineață. Ce spui? 🌅",
+   "Good morning!",
+   [
+    "Goodbye!",
+    "Hi, bye!"
+   ],
+   "Dimineața spunem Good morning."
+  ],
+  [
+   "Te urci în autobuz și pleci. Prietenului îi spui...",
+   "Bye-bye!",
+   [
+    "Hello!",
+    "Good morning!"
+   ],
+   "La plecare spunem Bye-bye.",
+   "🚌"
+  ],
+  [
+   "Profesoara intră în clasă dimineața. Ce spune?",
+   "Good morning!",
+   [
+    "Goodbye!",
+    "Bye-bye!"
+   ],
+   "Dimineața ne salutăm cu Good morning."
+  ],
+  [
+   "Ce înseamnă „Hello, Ana!”?",
+   "Bună, Ana!",
+   [
+    "Pa, Ana!",
+    "Mulțumesc, Ana!"
+   ],
+   "Hello înseamnă Bună."
+  ],
+  [
+   "Ce înseamnă „Goodbye, Tom!”?",
+   "La revedere, Tom!",
+   [
+    "Bună, Tom!",
+    "Da, Tom!"
+   ],
+   "Goodbye înseamnă La revedere."
+  ],
+  [
+   "Ce înseamnă „Thank you, Feni!”?",
+   "Mulțumesc, Feni!",
+   [
+    "Pa, Feni!",
+    "Bună, Feni!"
+   ],
+   "Thank you înseamnă mulțumesc."
+  ],
+  [
+   "Câte cuvinte are „Good morning”?",
+   "2",
+   [
+    "1",
+    "3"
+   ],
+   "Good și morning: 2 cuvinte."
+  ],
+  [
+   "Câte cuvinte are „Hello”?",
+   "1",
+   [
+    "2",
+    "3"
+   ],
+   "Hello e un singur cuvânt."
+  ],
+  [
+   "Ce spui când primești ajutor?",
+   "Thank you!",
+   [
+    "Goodbye!",
+    "Hello!"
+   ],
+   "Mulțumim: Thank you!"
+  ],
+  [
+   "Ce face Feni când spune Hello?",
+   "ne salută",
+   [
+    "pleacă",
+    "doarme"
+   ],
+   "Hello e un salut."
+  ]
+ ],
+ "normal": [
+  [
+   "Cineva te întreabă: How are you? Ce răspunzi?",
+   "I'm fine, thank you!",
+   [
+    "Goodbye!",
+    "Good morning!"
+   ],
+   "La How are you răspundem I'm fine, thank you."
+  ],
+  [
+   "Cum întrebi un prieten ce mai face?",
+   "How are you?",
+   [
+    "Goodbye!",
+    "Thank you!"
+   ],
+   "Întrebăm How are you?"
+  ],
+  [
+   "Feni spune: How are you? Ce spui?",
+   "I'm fine, thank you!",
+   [
+    "Hello, how are you!",
+    "Bye-bye!"
+   ],
+   "Răspundem că suntem bine."
+  ],
+  [
+   "Ce lipsește? I'm fine, ___ you!",
+   "thank",
+   [
+    "good",
+    "hello"
+   ],
+   "I'm fine, thank you!"
+  ],
+  [
+   "Ce lipsește? Good ___! (dimineața)",
+   "morning",
+   [
+    "bye",
+    "hello"
+   ],
+   "Good morning!"
+  ],
+  [
+   "Ce lipsește? Bye-___!",
+   "bye",
+   [
+    "hello",
+    "fine"
+   ],
+   "Bye-bye!"
+  ],
+  [
+   "Ce lipsește? How are ___?",
+   "you",
+   [
+    "fine",
+    "good"
+   ],
+   "How are you?"
+  ],
+  [
+   "Care e salutul de dimineață?",
+   "Good morning!",
+   [
+    "Goodbye!",
+    "Thank you!"
+   ],
+   "Good morning e pentru dimineață."
+  ],
+  [
+   "Care NU e salut de venire?",
+   "Goodbye!",
+   [
+    "Hello!",
+    "Hi!"
+   ],
+   "Goodbye e salut de plecare."
+  ],
+  [
+   "Care NU e salut de plecare?",
+   "Hello!",
+   [
+    "Goodbye!",
+    "Bye-bye!"
+   ],
+   "Hello e salut de venire."
+  ],
+  [
+   "Care nu se potrivește? Hello, Hi, Goodbye",
+   "Goodbye",
+   [
+    "Hello",
+    "Hi"
+   ],
+   "Hello și Hi sunt la venire, Goodbye la plecare."
+  ],
+  [
+   "Care nu se potrivește? Goodbye, Bye-bye, Hello",
+   "Hello",
+   [
+    "Goodbye",
+    "Bye-bye"
+   ],
+   "Hello e la venire."
+  ],
+  [
+   "Ana vine la tine acasă. Ce spui întâi?",
+   "Hello, Ana!",
+   [
+    "Goodbye, Ana!",
+    "Thank you, Ana!"
+   ],
+   "Când vine, o salutăm."
+  ],
+  [
+   "Ana pleacă de la tine. Ce spui?",
+   "Bye-bye, Ana!",
+   [
+    "Hello, Ana!",
+    "Good morning, Ana!"
+   ],
+   "Când pleacă, spunem Bye-bye."
+  ],
+  [
+   "Tom îți dă creionul. Ce îi spui?",
+   "Thank you, Tom!",
+   [
+    "Goodbye, Tom!",
+    "Hello, Tom!"
+   ],
+   "Mulțumim când primim ceva.",
+   "✏️"
+  ],
+  [
+   "Feni spune: Very good! Ce înseamnă?",
+   "Foarte bine!",
+   [
+    "Pa-pa!",
+    "Mulțumesc!"
+   ],
+   "Very good e o laudă."
+  ],
+  [
+   "Feni spune: Yes! Ce înseamnă?",
+   "Da!",
+   [
+    "Nu!",
+    "Pa!"
+   ],
+   "Yes înseamnă da."
+  ],
+  [
+   "Ce spui dimineața la grădiniță sau școală?",
+   "Good morning!",
+   [
+    "Goodbye!",
+    "I'm fine!"
+   ],
+   "Dimineața spunem Good morning."
+  ],
+  [
+   "Ce spui după ce ți se spune Goodbye?",
+   "Goodbye!",
+   [
+    "Hello!",
+    "Good morning!"
+   ],
+   "Răspundem tot cu Goodbye."
+  ],
+  [
+   "Ce spui după ce ți se spune Good morning?",
+   "Good morning!",
+   [
+    "Goodbye!",
+    "Thank you!"
+   ],
+   "Răspundem tot cu Good morning."
+  ],
+  [
+   "Ce spui după ce ți se spune Hi?",
+   "Hi!",
+   [
+    "Bye-bye!",
+    "Goodbye!"
+   ],
+   "La Hi răspundem cu Hi."
+  ],
+  [
+   "Ce înseamnă I'm fine, thank you?",
+   "Sunt bine, mulțumesc!",
+   [
+    "Pa, mulțumesc!",
+    "Bună, ce faci?"
+   ],
+   "I'm fine, thank you: sunt bine, mulțumesc."
+  ],
+  [
+   "Ce întrebare e How are you?",
+   "Ce mai faci?",
+   [
+    "Cum te cheamă?",
+    "Unde mergi?"
+   ],
+   "How are you înseamnă Ce mai faci?"
+  ],
+  [
+   "Cum spui „Bună, Feni!”?",
+   "Hello, Feni!",
+   [
+    "Goodbye, Feni!",
+    "Thank you, Feni!"
+   ],
+   "Bună se spune Hello."
+  ],
+  [
+   "Cum spui „Pa, Tom!”?",
+   "Bye-bye, Tom!",
+   [
+    "Hello, Tom!",
+    "Hi, Tom!"
+   ],
+   "Pa se spune Bye-bye."
+  ],
+  [
+   "Cum spui „Mulțumesc, Ana!”?",
+   "Thank you, Ana!",
+   [
+    "Hello, Ana!",
+    "Goodbye, Ana!"
+   ],
+   "Mulțumesc se spune thank you."
+  ],
+  [
+   "Ce spui dacă te întâlnești cu Feni la prânz?",
+   "Hello, Feni!",
+   [
+    "Goodbye, Feni!",
+    "I'm fine, Feni!"
+   ],
+   "Hello merge la orice oră."
+  ],
+  [
+   "Cum îi spui lui Tom „Bună dimineața”?",
+   "Good morning, Tom!",
+   [
+    "Goodbye, Tom!",
+    "Thank you, Tom!"
+   ],
+   "Dimineața: Good morning."
+  ],
+  [
+   "Ce spui când închei o joacă și pleci?",
+   "Bye-bye!",
+   [
+    "Hi!",
+    "Good morning!"
+   ],
+   "La plecare: Bye-bye."
+  ],
+  [
+   "Ce răspunzi la Thank you cu un zâmbet?",
+   "😊",
+   [
+    "😢",
+    "😡"
+   ],
+   "Zâmbim frumos."
+  ],
+  [
+   "Ce spui când intri la bunici, seara?",
+   "Hello!",
+   [
+    "Good morning!",
+    "Goodbye!"
+   ],
+   "Seara nu spunem Good morning; spunem Hello."
+  ],
+  [
+   "Cum spui „La revedere, doamna!”?",
+   "Goodbye!",
+   [
+    "Hello!",
+    "Good morning!"
+   ],
+   "La revedere se spune Goodbye."
+  ],
+  [
+   "Ordinea: Hello! How are you? ...",
+   "I'm fine, thank you!",
+   [
+    "Hello!",
+    "Good morning!"
+   ],
+   "După întrebare vine răspunsul."
+  ],
+  [
+   "Ce spui întâi când vezi pe cineva?",
+   "Hello!",
+   [
+    "Goodbye!",
+    "I'm fine!"
+   ],
+   "Întâi salutăm."
+  ],
+  [
+   "Ce spui ultimul, când pleci?",
+   "Goodbye!",
+   [
+    "Hello!",
+    "How are you?"
+   ],
+   "La final spunem Goodbye."
+  ],
+  [
+   "E seară și pleci de la bunica. Ce spui?",
+   "Goodbye!",
+   [
+    "Good morning!",
+    "Hello!"
+   ],
+   "La plecare spunem Goodbye.",
+   "🌙"
+  ],
+  [
+   "E dimineață și pleci de acasă. Mamei îi spui...",
+   "Bye-bye!",
+   [
+    "Good morning!",
+    "Hello!"
+   ],
+   "Când plecăm, spunem Bye-bye, chiar dimineața."
+  ],
+  [
+   "Vecinul te salută: Good morning! Ce e acum?",
+   "dimineață",
+   [
+    "seară",
+    "noapte"
+   ],
+   "Good morning e dimineața."
+  ],
+  [
+   "Câte saluturi de venire știi: Hello, Hi?",
+   "2",
+   [
+    "1",
+    "3"
+   ],
+   "Hello și Hi: 2."
+  ],
+  [
+   "Câte saluturi de plecare știi: Goodbye, Bye-bye?",
+   "2",
+   [
+    "1",
+    "3"
+   ],
+   "Goodbye și Bye-bye: 2."
+  ],
+  [
+   "Ce cuvânt de politețe e thank you?",
+   "mulțumesc",
+   [
+    "te rog",
+    "scuze"
+   ],
+   "Thank you înseamnă mulțumesc."
+  ],
+  [
+   "Feni zâmbește și spune I'm fine. Cum se simte?",
+   "bine",
+   [
+    "rău",
+    "trist"
+   ],
+   "I'm fine: sunt bine.",
+   "😊"
+  ],
+  [
+   "Ce înseamnă „Hi, Ana!”?",
+   "Bună, Ana!",
+   [
+    "Pa, Ana!",
+    "Da, Ana!"
+   ],
+   "Hi înseamnă Bună."
+  ],
+  [
+   "Ce cuvânt din „Good morning” înseamnă „dimineața”?",
+   "morning",
+   [
+    "good",
+    "bye"
+   ],
+   "Morning înseamnă dimineață."
+  ],
+  [
+   "Ce cuvânt înseamnă „bun” în Good morning?",
+   "good",
+   [
+    "morning",
+    "hello"
+   ],
+   "Good înseamnă bun."
+  ],
+  [
+   "Mihai spune Hello când pleacă. E corect?",
+   "nu",
+   [
+    "da"
+   ],
+   "Când plecăm spunem Goodbye."
+  ],
+  [
+   "Ana spune Goodbye când pleacă. E corect?",
+   "da",
+   [
+    "nu"
+   ],
+   "Goodbye e salut de plecare."
+  ],
+  [
+   "Tom spune Good morning dimineața. E corect?",
+   "da",
+   [
+    "nu"
+   ],
+   "Dimineața spunem Good morning."
+  ],
+  [
+   "Ce spui când cineva te întreabă How are you? și ești bine?",
+   "I'm fine!",
+   [
+    "Goodbye!",
+    "Hello!"
+   ],
+   "Spunem că suntem bine."
+  ],
+  [
+   "Ce cuvânt lipsește? Hello, how are ___?",
+   "you",
+   [
+    "me",
+    "bye"
+   ],
+   "Hello, how are you?"
+  ],
+  [
+   "Care salut are două cuvinte la fel?",
+   "Bye-bye",
+   [
+    "Hello",
+    "Goodbye"
+   ],
+   "Bye-bye: bye și bye."
+  ],
+  [
+   "Ce spui când pleacă profesoara?",
+   "Goodbye!",
+   [
+    "Good morning!",
+    "Hi!"
+   ],
+   "La plecare spunem Goodbye."
+  ],
+  [
+   "Ce spui când vezi o colegă la parc?",
+   "Hi!",
+   [
+    "Goodbye!",
+    "Thank you!"
+   ],
+   "O salutăm cu Hi."
+  ],
+  [
+   "Ce spui când îți dă cineva o felie de tort?",
+   "Thank you!",
+   [
+    "Hello!",
+    "Good morning!"
+   ],
+   "Mulțumim: Thank you!",
+   "🍰"
+  ],
+  [
+   "Pe cine întrebăm How are you?",
+   "pe un prieten",
+   [
+    "pe o carte",
+    "pe o masă"
+   ],
+   "Întrebăm oamenii ce mai fac."
+  ],
+  [
+   "Răspunsul la How are you? arată că ești...",
+   "bine",
+   [
+    "plecat",
+    "flămând"
+   ],
+   "I'm fine: sunt bine."
+  ]
+ ],
+ "greu": [
+  [
+   "Ce lipsește? Hello! How are you? I'm fine, ___!",
+   "thank you",
+   [
+    "goodbye",
+    "good morning"
+   ],
+   "I'm fine, thank you!"
+  ],
+  [
+   "Ordinea unei întâlniri: Hello, How are you?, ..., Goodbye",
+   "I'm fine",
+   [
+    "Good morning",
+    "Hi"
+   ],
+   "Între întrebare și plecare: I'm fine."
+  ],
+  [
+   "Ce vine ultimul? Hello, How are you, I'm fine, ...",
+   "Goodbye",
+   [
+    "Hello",
+    "Hi"
+   ],
+   "La final ne luăm la revedere."
+  ],
+  [
+   "Ce vine primul? ..., How are you, I'm fine, Goodbye",
+   "Hello",
+   [
+    "Thank you",
+    "Bye-bye"
+   ],
+   "Întâlnirea începe cu Hello."
+  ],
+  [
+   "Feni spune Hello, apoi How are you? Tu ce spui întâi?",
+   "Hello!",
+   [
+    "Goodbye!",
+    "Bye-bye!"
+   ],
+   "Întâi răspundem la salut."
+  ],
+  [
+   "Ce e greșit? Pleci și spui Good morning!",
+   "trebuia Goodbye",
+   [
+    "e corect",
+    "trebuia Thank you"
+   ],
+   "La plecare spunem Goodbye."
+  ],
+  [
+   "Ce e greșit? Vii și spui Bye-bye!",
+   "trebuia Hello",
+   [
+    "e corect",
+    "trebuia I'm fine"
+   ],
+   "La venire spunem Hello."
+  ],
+  [
+   "Ce e greșit? La How are you răspunzi Goodbye!",
+   "trebuia I'm fine",
+   [
+    "e corect",
+    "trebuia Hello"
+   ],
+   "Răspundem I'm fine, thank you."
+  ],
+  [
+   "Tom îți dă mingea și pleacă. Ce spui, în ordine?",
+   "Thank you! Goodbye!",
+   [
+    "Goodbye! Hello!",
+    "Hello! Good morning!"
+   ],
+   "Întâi mulțumim, apoi ne luăm rămas-bun."
+  ],
+  [
+   "Ana vine dimineața la tine. Ce salut se potrivește cel mai bine?",
+   "Good morning!",
+   [
+    "Goodbye!",
+    "Bye-bye!"
+   ],
+   "Dimineața la venire: Good morning."
+  ],
+  [
+   "Care salut e potrivit și la venire, oricând?",
+   "Hello!",
+   [
+    "Good morning!",
+    "Goodbye!"
+   ],
+   "Hello merge oricând la venire."
+  ],
+  [
+   "Care salut e doar pentru dimineață?",
+   "Good morning!",
+   [
+    "Hello!",
+    "Hi!"
+   ],
+   "Good morning e doar dimineața."
+  ],
+  [
+   "Care cuvânt nu e salut?",
+   "thank you",
+   [
+    "hello",
+    "goodbye"
+   ],
+   "Thank you e mulțumire, nu salut."
+  ],
+  [
+   "Care cuvânt nu e salut?",
+   "yes",
+   [
+    "hi",
+    "bye-bye"
+   ],
+   "Yes înseamnă da."
+  ],
+  [
+   "Care nu se potrivește? Hello, Hi, Good morning, Goodbye",
+   "Goodbye",
+   [
+    "Hi",
+    "Hello"
+   ],
+   "Celelalte sunt la venire."
+  ],
+  [
+   "Care nu se potrivește? Goodbye, Bye-bye, Thank you",
+   "Thank you",
+   [
+    "Goodbye",
+    "Bye-bye"
+   ],
+   "Celelalte sunt de plecare."
+  ],
+  [
+   "Ce cuvânt e și în Goodbye, și în Bye-bye?",
+   "bye",
+   [
+    "good",
+    "hello"
+   ],
+   "Amândouă au bye."
+  ],
+  [
+   "Ce cuvânt e și în Goodbye, și în Good morning?",
+   "good",
+   [
+    "bye",
+    "morning"
+   ],
+   "Amândouă au good."
+  ],
+  [
+   "Ce salut spui la telefon, când răspunzi?",
+   "Hello!",
+   [
+    "Goodbye!",
+    "Thank you!"
+   ],
+   "La telefon începem cu Hello.",
+   "📞"
+  ],
+  [
+   "Ce înseamnă „Good morning, Feni!”?",
+   "Bună dimineața, Feni!",
+   [
+    "Pa, Feni!",
+    "Mulțumesc, Feni!"
+   ],
+   "Good morning: bună dimineața."
+  ],
+  [
+   "Ce înseamnă „Hello! I'm fine!”?",
+   "Bună! Sunt bine!",
+   [
+    "Pa! Sunt trist!",
+    "Bună dimineața! Mulțumesc!"
+   ],
+   "Hello: bună; I'm fine: sunt bine."
+  ],
+  [
+   "Ce înseamnă „Bye-bye! Thank you!”?",
+   "Pa! Mulțumesc!",
+   [
+    "Bună! Da!",
+    "Bună dimineața! Pa!"
+   ],
+   "Bye-bye: pa; thank you: mulțumesc."
+  ],
+  [
+   "Feni a răspuns corect și tu zici...",
+   "Very good!",
+   [
+    "Goodbye!",
+    "How are you?"
+   ],
+   "Very good e o laudă."
+  ],
+  [
+   "Ce spui dacă vrei să știi dacă Tom e bine?",
+   "How are you, Tom?",
+   [
+    "Goodbye, Tom!",
+    "Thank you, Tom!"
+   ],
+   "Întrebăm How are you?"
+  ],
+  [
+   "Ce întrebare are răspunsul „I'm fine”?",
+   "How are you?",
+   [
+    "Hello!",
+    "Good morning!"
+   ],
+   "La How are you răspundem I'm fine."
+  ],
+  [
+   "Câte cuvinte are „How are you”?",
+   "3",
+   [
+    "2",
+    "4"
+   ],
+   "How, are, you: 3 cuvinte."
+  ],
+  [
+   "Câte cuvinte are „Bye-bye”?",
+   "2",
+   [
+    "1",
+    "3"
+   ],
+   "Bye și bye: 2."
+  ],
+  [
+   "Câte saluturi am spus? Hello, Hi, Good morning",
+   "3",
+   [
+    "2",
+    "4"
+   ],
+   "Trei saluturi."
+  ],
+  [
+   "Ai spus Hello la 2 colegi și Hi la 3. Câți ai salutat?",
+   "5",
+   [
+    "4",
+    "6"
+   ],
+   "2 și 3 fac 5."
+  ],
+  [
+   "Ai spus Thank you de 4 ori. Încă o dată. Câte?",
+   "5",
+   [
+    "4",
+    "6"
+   ],
+   "4 și 1 fac 5."
+  ],
+  [
+   "Pleci de la parc, prietenul spune Bye-bye! Tu?",
+   "Bye-bye!",
+   [
+    "Hello!",
+    "Good morning!"
+   ],
+   "Răspundem la fel."
+  ],
+  [
+   "Vii la școală la prânz. Ce salut e mai potrivit?",
+   "Hello!",
+   [
+    "Good morning!",
+    "Goodbye!"
+   ],
+   "Hello merge oricând."
+  ],
+  [
+   "Ce spune copilul politicos după ce primește ceva?",
+   "Thank you!",
+   [
+    "Goodbye!",
+    "Hello!"
+   ],
+   "Politețea: Thank you."
+  ],
+  [
+   "Ce salut faci cu mâna și la venire, și la plecare?",
+   "👋",
+   [
+    "👍",
+    "👏"
+   ],
+   "Facem cu mâna și la Hello, și la Goodbye."
+  ],
+  [
+   "Cum spui „Bună dimineața, doamna!”?",
+   "Good morning!",
+   [
+    "Goodbye!",
+    "Bye-bye!"
+   ],
+   "Bună dimineața: Good morning."
+  ],
+  [
+   "Cum spui „Sunt bine”?",
+   "I'm fine.",
+   [
+    "I'm six.",
+    "Goodbye."
+   ],
+   "Sunt bine: I'm fine."
+  ],
+  [
+   "Cum spui „Ce mai faci, Feni?”",
+   "How are you, Feni?",
+   [
+    "Hello, Feni!",
+    "Bye-bye, Feni!"
+   ],
+   "Ce mai faci: How are you?"
+  ],
+  [
+   "Feni spune Good morning. Tu răspunzi Hello. E bine?",
+   "da",
+   [
+    "nu"
+   ],
+   "Și Hello e un salut bun."
+  ],
+  [
+   "Tom spune Goodbye. Tu răspunzi Bye-bye. E bine?",
+   "da",
+   [
+    "nu"
+   ],
+   "Bye-bye e tot salut de plecare."
+  ],
+  [
+   "Tom spune How are you? Tu spui Thank you! E complet?",
+   "nu",
+   [
+    "da"
+   ],
+   "Spunem I'm fine, thank you."
+  ],
+  [
+   "Ce adaugi? I'm fine, ...",
+   "thank you",
+   [
+    "goodbye",
+    "hello"
+   ],
+   "I'm fine, thank you!"
+  ],
+  [
+   "Ce urmează după „I'm fine, thank you”? Poți întreba și tu...",
+   "How are you?",
+   [
+    "Goodbye!",
+    "Good morning!"
+   ],
+   "Întrebăm și noi ce mai face."
+  ],
+  [
+   "Ce înseamnă „Hi, how are you?”",
+   "Bună, ce mai faci?",
+   [
+    "Pa, mulțumesc!",
+    "Bună dimineața!"
+   ],
+   "Hi: bună; how are you: ce mai faci."
+  ],
+  [
+   "Din ce două cuvinte e Goodbye?",
+   "good și bye",
+   [
+    "good și morning",
+    "hello și bye"
+   ],
+   "Goodbye: good + bye."
+  ],
+  [
+   "Ce cuvânt e un salut românesc ca Hello?",
+   "Bună",
+   [
+    "Pa",
+    "Mulțumesc"
+   ],
+   "Hello înseamnă Bună."
+  ],
+  [
+   "Ce cuvânt e un salut românesc ca Bye-bye?",
+   "Pa",
+   [
+    "Bună",
+    "Da"
+   ],
+   "Bye-bye înseamnă Pa."
+  ],
+  [
+   "Ce salut potrivești cu 🌅?",
+   "Good morning!",
+   [
+    "Goodbye!",
+    "Thank you!"
+   ],
+   "🌅 e dimineață."
+  ],
+  [
+   "Ce salut potrivești cu 🚪 la plecare?",
+   "Goodbye!",
+   [
+    "Hello!",
+    "Good morning!"
+   ],
+   "La ușă, când plecăm: Goodbye."
+  ],
+  [
+   "Ce cuvânt potrivești cu 🎁 primit?",
+   "Thank you!",
+   [
+    "Goodbye!",
+    "Hello!"
+   ],
+   "Pentru cadou mulțumim."
+  ],
+  [
+   "Ce cuvânt potrivești cu 😊 la „How are you?”",
+   "I'm fine!",
+   [
+    "Goodbye!",
+    "Hello!"
+   ],
+   "Zâmbim: I'm fine."
+  ],
+  [
+   "Feni pune o întrebare. Care e întrebare?",
+   "How are you?",
+   [
+    "I'm fine.",
+    "Goodbye."
+   ],
+   "How are you are semn de întrebare."
+  ],
+  [
+   "Care e un răspuns, nu o întrebare?",
+   "I'm fine, thank you.",
+   [
+    "How are you?",
+    "How are you, Tom?"
+   ],
+   "I'm fine e răspuns."
+  ],
+  [
+   "Ce spui când intri în magazin și o vezi pe vânzătoare?",
+   "Hello!",
+   [
+    "Goodbye!",
+    "Bye-bye!"
+   ],
+   "La intrare salutăm cu Hello.",
+   "🏪"
+  ]
+ ]
+}

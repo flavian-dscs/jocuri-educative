@@ -133,7 +133,7 @@
   const ZI_TOKEN = ZI && PARTI[2] === 'p' ? PARTI[3] || '' : null;
   if (ZI) document.title = 'Provocarea zilei – sKOOLplay';
   const cod = (ZI_TOKEN != null ? '' : PARTI[2] || new URLSearchParams(location.search).get('cod') || '').toUpperCase();
-  const SCRIPTURI = ['lectii', 'lectii-matematica', 'lectii-romana', 'lectii-stiinte', 'lectii-istorie-geografie', 'lectii-alte-materii', 'lectii-extracurricular', 'plus-matematica', 'plus-romana', 'plus-limbi', 'plus-stiinte', 'plus-arte', 'plus-extra', 'banca', 'banca-romana', 'banca-engleza', 'banca-stiinte', 'banca-societate', 'banca-arte', 'banca-potrivire', 'banca-extracurricular', 'banca-cp', 'materii', 'vizual', 'intrebari', 'raport', 'joc'];
+  const SCRIPTURI = ['lectii', 'lectii-matematica', 'lectii-romana', 'lectii-stiinte', 'lectii-istorie-geografie', 'lectii-alte-materii', 'lectii-extracurricular', 'plus-matematica', 'plus-romana', 'plus-limbi', 'plus-stiinte', 'plus-arte', 'plus-extra', 'banca', 'banca-romana', 'banca-engleza', 'banca-stiinte', 'banca-societate', 'banca-arte', 'banca-potrivire', 'banca-extracurricular', 'banca-cp', 'materii', 'banca-lectii', 'vizual', 'intrebari', 'raport', 'joc'];
   const NETRIMISE = 'je:teme-netrimise';
   const MOD = new URLSearchParams(location.search).get('mod') || ''; // proiectie | bilete | pregateste
   const LITERE = 'ABCD';
@@ -181,6 +181,7 @@
     return new Promise((ok, nu) => {
       const s = document.createElement('script');
       s.src = src;
+      s.async = false; // se descarcă toate deodată, dar rulează în ordine
       s.onload = ok;
       s.onerror = () => nu(new Error('Nu am putut încărca întrebările. Verifică internetul.'));
       document.head.append(s);
@@ -201,7 +202,7 @@
     localStorage.setItem('jocuri:mod-intrebari', JSON.stringify({ nivel: t.level, profesor: 'amestecat', lectii: t.lessons }));
     localStorage.setItem('jocuri:intrebari-profesor', JSON.stringify({ items: d.questions }));
     try {
-      for (const f of SCRIPTURI) await incarca(`/games/shared/${f}.js`);
+      await Promise.all(SCRIPTURI.map((f) => incarca(`/games/shared/${f}.js`)));
     } catch (err) {
       return arata(card(e('p', { class: 'eroare' }, err.message)));
     }

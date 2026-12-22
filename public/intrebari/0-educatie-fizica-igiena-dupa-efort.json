@@ -1,0 +1,1480 @@
+{
+ "id": "0-educatie-fizica-igiena-dupa-efort",
+ "titlu": "Igiena după ora de sport și grija pentru echipament",
+ "clasa": 0,
+ "materie": "educatie-fizica",
+ "usor": [
+  [
+   "Cu ce ne spălăm pe mâini?",
+   "apă și săpun",
+   [
+    "suc",
+    "nisip"
+   ],
+   "Apa și săpunul curăță mâinile.",
+   "🧼"
+  ],
+  [
+   "După sport suntem...",
+   "transpirați",
+   [
+    "uscați de tot",
+    "adormiți"
+   ],
+   "Efortul ne face să transpirăm."
+  ],
+  [
+   "Ce bem după sport?",
+   "apă",
+   [
+    "suc acidulat",
+    "nimic"
+   ],
+   "Apa e cea mai bună după efort.",
+   "💧"
+  ],
+  [
+   "Cum bem apa după efort?",
+   "câte puțin",
+   [
+    "dintr-odată",
+    "deloc"
+   ],
+   "Bem apă câte puțin."
+  ],
+  [
+   "Ce ne spălăm după sport?",
+   "mâinile și fața",
+   [
+    "pantofii",
+    "ghiozdanul"
+   ],
+   "Ne spălăm pe mâini și pe față."
+  ],
+  [
+   "Cu ce ne ștergem?",
+   "cu prosopul nostru",
+   [
+    "cu tricoul colegului",
+    "cu perdeaua"
+   ],
+   "Fiecare are prosopul lui."
+  ],
+  [
+   "Prosopul îl folosim pe...",
+   "al nostru",
+   [
+    "al colegului",
+    "oricare de pe jos"
+   ],
+   "Prosopul e personal."
+  ],
+  [
+   "Tricoul transpirat îl...",
+   "schimbăm",
+   [
+    "păstrăm toată ziua",
+    "aruncăm"
+   ],
+   "Punem un tricou uscat."
+  ],
+  [
+   "De ce ne schimbăm tricoul transpirat?",
+   "să nu răcim",
+   [
+    "să fim la modă",
+    "să ne murdărim"
+   ],
+   "Tricoul ud ne poate răci."
+  ],
+  [
+   "Unde punem echipamentul?",
+   "în sacul de sport",
+   [
+    "pe jos",
+    "sub bancă, ud"
+   ],
+   "Îl punem frumos în sac."
+  ],
+  [
+   "Tricoul de sport, acasă, îl dăm la...",
+   "spălat",
+   [
+    "frigider",
+    "gunoi"
+   ],
+   "Echipamentul se spală.",
+   "👕"
+  ],
+  [
+   "Ce facem cu adidașii după sport?",
+   "îi aerisim",
+   [
+    "îi ascundem umezi",
+    "îi udăm"
+   ],
+   "Adidașii se aerisesc.",
+   "👟"
+  ],
+  [
+   "La finalul orei ne...",
+   "liniștim",
+   [
+    "certăm",
+    "ascundem"
+   ],
+   "Ne liniștim treptat."
+  ],
+  [
+   "Cum mergem la finalul orei?",
+   "ușor",
+   [
+    "în fugă",
+    "sărind"
+   ],
+   "Mergem ușor ca să ne liniștim."
+  ],
+  [
+   "Cum respirăm la final?",
+   "adânc",
+   [
+    "foarte repede",
+    "deloc"
+   ],
+   "Respirația adâncă ne liniștește."
+  ],
+  [
+   "Ce folosim cu apa la spălat?",
+   "săpunul",
+   [
+    "pasta de dinți",
+    "lipiciul"
+   ],
+   "Săpunul îndepărtează microbii."
+  ],
+  [
+   "Ce simțim după sport?",
+   "sete",
+   [
+    "frig mereu",
+    "somn adânc"
+   ],
+   "După efort ne e sete."
+  ],
+  [
+   "Unde ne spălăm pe mâini?",
+   "la chiuvetă",
+   [
+    "în fântână",
+    "la masă"
+   ],
+   "Ne spălăm la chiuvetă.",
+   "🚰"
+  ],
+  [
+   "Ce e bine să avem în sacul de sport?",
+   "un prosop",
+   [
+    "o pernă",
+    "o oală"
+   ],
+   "Prosopul e în sacul de sport."
+  ],
+  [
+   "Ce e bine să avem în sacul de sport?",
+   "un tricou de schimb",
+   [
+    "o jucărie mare",
+    "o farfurie"
+   ],
+   "Tricoul de schimb ne ține uscați."
+  ],
+  [
+   "Ce se întâmplă dacă stăm transpirați în frig?",
+   "răcim",
+   [
+    "ne încălzim",
+    "creștem"
+   ],
+   "Transpirația în frig ne răcește."
+  ],
+  [
+   "Cine ne ajută să spălăm echipamentul?",
+   "părinții",
+   [
+    "colegul",
+    "nimeni"
+   ],
+   "Acasă, părinții ne ajută."
+  ],
+  [
+   "Sticla de apă e a...",
+   "mea",
+   [
+    "oricui",
+    "colegului"
+   ],
+   "Fiecare bea din sticla lui.",
+   "🍶"
+  ],
+  [
+   "Bem din sticla colegului?",
+   "nu",
+   [
+    "da"
+   ],
+   "Fiecare are sticla lui."
+  ],
+  [
+   "Ne spălăm pe mâini înainte să mâncăm?",
+   "da",
+   [
+    "nu"
+   ],
+   "Mâinile curate sunt sănătoase."
+  ],
+  [
+   "Ce simțim după ce ne spălăm?",
+   "prospețime",
+   [
+    "murdărie",
+    "sete"
+   ],
+   "Apa ne răcorește."
+  ],
+  [
+   "Echipamentul de sport e pentru...",
+   "ora de sport",
+   [
+    "dormit",
+    "teatru"
+   ],
+   "Îl purtăm la sport."
+  ],
+  [
+   "Ce încălțăm la sport?",
+   "adidași",
+   [
+    "papuci de casă",
+    "cizme de cauciuc"
+   ],
+   "Adidașii sunt pentru sport.",
+   "👟"
+  ],
+  [
+   "Ce purtăm la sport?",
+   "tricou",
+   [
+    "palton",
+    "rochie de seară"
+   ],
+   "Tricoul e comod.",
+   "👕"
+  ],
+  [
+   "Ce facem cu mâinile murdare?",
+   "le spălăm",
+   [
+    "le ștergem de haine",
+    "mâncăm cu ele"
+   ],
+   "Ne spălăm pe mâini."
+  ],
+  [
+   "Ce face săpunul?",
+   "spumă",
+   [
+    "gălăgie",
+    "lumină"
+   ],
+   "Săpunul face spumă și curăță.",
+   "🧼"
+  ],
+  [
+   "Ce facem după ce ne spălăm?",
+   "ne ștergem",
+   [
+    "ne udăm iar",
+    "ne murdărim"
+   ],
+   "Ne ștergem cu prosopul."
+  ],
+  [
+   "Cine are grijă de echipamentul meu?",
+   "eu",
+   [
+    "colegul",
+    "nimeni"
+   ],
+   "Fiecare are grijă de lucrurile lui."
+  ],
+  [
+   "Echipamentul îl punem...",
+   "frumos, împăturit",
+   [
+    "aruncat",
+    "pe jos"
+   ],
+   "Îl punem frumos în sac."
+  ],
+  [
+   "Ce e curățenia?",
+   "să fim curați",
+   [
+    "să fim murdari",
+    "să fugim"
+   ],
+   "Curățenia ne ține sănătoși."
+  ],
+  [
+   "Microbii se spală cu...",
+   "apă și săpun",
+   [
+    "suc",
+    "nisip"
+   ],
+   "Săpunul alungă microbii.",
+   "🦠"
+  ],
+  [
+   "Ce facem cu fața transpirată?",
+   "o spălăm",
+   [
+    "o ascundem",
+    "o lăsăm așa"
+   ],
+   "Ne spălăm și pe față."
+  ],
+  [
+   "Ce ne ține sănătoși?",
+   "curățenia",
+   [
+    "murdăria",
+    "lenea"
+   ],
+   "Igiena ne ține sănătoși."
+  ],
+  [
+   "Apa e bună pentru...",
+   "corp",
+   [
+    "pantofi",
+    "creioane"
+   ],
+   "Corpul are nevoie de apă.",
+   "💧"
+  ],
+  [
+   "Bem apă rece ca gheața după efort?",
+   "nu",
+   [
+    "da"
+   ],
+   "Bem apă potrivită, câte puțin."
+  ],
+  [
+   "După sport ne schimbăm și...",
+   "șosetele",
+   [
+    "ghiozdanul",
+    "penarul"
+   ],
+   "Șosetele transpirate se schimbă.",
+   "🧦"
+  ],
+  [
+   "Ce nu lăsăm în sac, ud, zile întregi?",
+   "tricoul de sport",
+   [
+    "creionul",
+    "caietul"
+   ],
+   "Tricoul ud trebuie spălat."
+  ],
+  [
+   "Ce ne trebuie ca să ne spălăm?",
+   "apă",
+   [
+    "nisip",
+    "vopsea"
+   ],
+   "Fără apă nu ne spălăm."
+  ],
+  [
+   "Când ne liniștim?",
+   "la finalul orei",
+   [
+    "la începutul orei",
+    "în timpul cursei"
+   ],
+   "La final ne liniștim."
+  ],
+  [
+   "Ce facem întâi la finalul orei?",
+   "ne liniștim",
+   [
+    "alergăm",
+    "sărim"
+   ],
+   "Mergem ușor și respirăm adânc."
+  ],
+  [
+   "Mâinile curate sunt...",
+   "sănătoase",
+   [
+    "periculoase",
+    "lipicioase"
+   ],
+   "Mâinile curate ne feresc de boli."
+  ],
+  [
+   "Unde ținem prosopul?",
+   "în sacul de sport",
+   [
+    "pe jos",
+    "în buzunarul colegului"
+   ],
+   "Prosopul stă în sac."
+  ],
+  [
+   "Ce miroase urât dacă nu-l spălăm?",
+   "tricoul de sport",
+   [
+    "creionul",
+    "radiera"
+   ],
+   "Tricoul transpirat miroase."
+  ],
+  [
+   "Cine spală tricoul acasă?",
+   "mașina de spălat",
+   [
+    "frigiderul",
+    "televizorul"
+   ],
+   "Mașina de spălat spală hainele."
+  ],
+  [
+   "Putem să ne ștergem pe mâneca hainei?",
+   "nu",
+   [
+    "da"
+   ],
+   "Ne ștergem cu prosopul."
+  ],
+  [
+   "Ce mâncăm după sport?",
+   "un fruct",
+   [
+    "bomboane multe",
+    "chipsuri"
+   ],
+   "Fructele ne dau energie.",
+   "🍎"
+  ],
+  [
+   "Mâinile se spală și între...",
+   "degete",
+   [
+    "urechi",
+    "dinți"
+   ],
+   "Spălăm bine și între degete."
+  ],
+  [
+   "Cât timp ne spălăm pe mâini?",
+   "cât cântăm un cântecel",
+   [
+    "o clipă",
+    "o oră"
+   ],
+   "Spălatul cere puțin timp."
+  ],
+  [
+   "Ne grăbim la spălat?",
+   "nu",
+   [
+    "da"
+   ],
+   "Ne spălăm cu grijă."
+  ],
+  [
+   "Ce face apa caldă?",
+   "ne relaxează",
+   [
+    "ne murdărește",
+    "ne răcește tare"
+   ],
+   "Apa caldă e plăcută."
+  ]
+ ],
+ "normal": [
+  [
+   "Ce facem imediat după sport?",
+   "ne spălăm pe mâini",
+   [
+    "mâncăm cu mâinile murdare",
+    "ne culcăm transpirați"
+   ],
+   "Curățenia ne ține sănătoși."
+  ],
+  [
+   "De ce bem apa câte puțin?",
+   "e mai bine pentru corp",
+   [
+    "e mai gustoasă",
+    "ca să rămână"
+   ],
+   "Câte puțin e mai sănătos după efort."
+  ],
+  [
+   "Ce urmează după ce ne spălăm?",
+   "ne schimbăm",
+   [
+    "ne murdărim",
+    "alergăm"
+   ],
+   "Mă spăl, mă schimb, pun echipamentul în sac."
+  ],
+  [
+   "Ordinea: mă spăl, mă schimb, ...",
+   "pun echipamentul în sac",
+   [
+    "alerg",
+    "mă culc"
+   ],
+   "La final pun echipamentul în sac."
+  ],
+  [
+   "Ce facem întâi?",
+   "ne liniștim",
+   [
+    "ne schimbăm",
+    "plecăm acasă"
+   ],
+   "La final de oră, întâi ne liniștim."
+  ],
+  [
+   "Ce greșește Mihai? Bea toată sticla dintr-odată.",
+   "bea prea repede",
+   [
+    "bea apă",
+    "se spală"
+   ],
+   "Bem câte puțin."
+  ],
+  [
+   "Ce greșește Ana? Își ia prosopul colegei.",
+   "nu e al ei",
+   [
+    "se șterge",
+    "se spală"
+   ],
+   "Folosim doar prosopul nostru."
+  ],
+  [
+   "Ce greșește Dan? Rămâne în tricoul ud.",
+   "poate răci",
+   [
+    "e frumos",
+    "nimic"
+   ],
+   "Ne schimbăm tricoul ud."
+  ],
+  [
+   "Ce greșește Ioana? Lasă adidașii umezi în sac.",
+   "trebuie aerisiți",
+   [
+    "i-a pus bine",
+    "nimic"
+   ],
+   "Adidașii se aerisesc."
+  ],
+  [
+   "De ce folosim prosopul nostru?",
+   "e igienic",
+   [
+    "e mai frumos",
+    "e mai mare"
+   ],
+   "Prosopul personal e mai igienic."
+  ],
+  [
+   "De ce ne spălăm pe față?",
+   "e transpirată",
+   [
+    "e uscată",
+    "ne e foame"
+   ],
+   "Transpirația se spală."
+  ],
+  [
+   "De ce aerisim adidașii?",
+   "să se usuce",
+   [
+    "să se strice",
+    "să se piardă"
+   ],
+   "Aerisiți, se usucă și nu miros."
+  ],
+  [
+   "Ce înseamnă „a aerisi”?",
+   "a lăsa la aer",
+   [
+    "a uda",
+    "a ascunde"
+   ],
+   "Lăsăm aerul să-i usuce."
+  ],
+  [
+   "Ce faci cu tricoul de sport acasă?",
+   "îl dau la spălat",
+   [
+    "îl pun în dulap ud",
+    "îl ascund"
+   ],
+   "Tricoul se spală după fiecare oră."
+  ],
+  [
+   "Ce faci cu sacul de sport?",
+   "îl golesc acasă",
+   [
+    "îl uit în clasă",
+    "îl arunc"
+   ],
+   "Acasă scoatem lucrurile la spălat."
+  ],
+  [
+   "Ce e bine pentru ora următoare?",
+   "echipament curat",
+   [
+    "echipament murdar",
+    "fără echipament"
+   ],
+   "Echipamentul curat e gata de sport."
+  ],
+  [
+   "Ce simte corpul după efort?",
+   "căldură",
+   [
+    "frig",
+    "foame de dulciuri"
+   ],
+   "După efort ne e cald."
+  ],
+  [
+   "Ce e efortul?",
+   "mișcare care ne obosește",
+   [
+    "somnul",
+    "masa"
+   ],
+   "Efortul ne face să transpirăm."
+  ],
+  [
+   "Ce facem după efort mare?",
+   "ne odihnim puțin",
+   [
+    "alergăm iar",
+    "ne culcăm ude"
+   ],
+   "Corpul are nevoie de odihnă."
+  ],
+  [
+   "Câte lucruri ai în sac? 👕🧦👟",
+   "3",
+   [
+    "2",
+    "4"
+   ],
+   "Tricou, șosete, adidași: 3."
+  ],
+  [
+   "Câte prosoape vezi? 🧻🧻",
+   "2",
+   [
+    "1",
+    "3"
+   ],
+   "Sunt 2 prosoape."
+  ],
+  [
+   "Ai 2 tricouri. Unul e ud. Câte uscate?",
+   "1",
+   [
+    "2",
+    "0"
+   ],
+   "2 fără 1 fac 1."
+  ],
+  [
+   "Bei 3 înghițituri, apoi 2. Câte?",
+   "5",
+   [
+    "4",
+    "6"
+   ],
+   "3 și 2 fac 5."
+  ],
+  [
+   "În sac sunt 4 lucruri. Scot unul. Câte rămân?",
+   "3",
+   [
+    "4",
+    "5"
+   ],
+   "4 fără 1 fac 3."
+  ],
+  [
+   "Ce e mai bun după sport?",
+   "apă",
+   [
+    "suc dulce",
+    "cafea"
+   ],
+   "Apa e cea mai bună."
+  ],
+  [
+   "Ce nu bem după sport?",
+   "băuturi energizante",
+   [
+    "apă",
+    "lapte"
+   ],
+   "Copiii beau apă."
+  ],
+  [
+   "Ce e potrivit pentru gustare după sport?",
+   "un măr",
+   [
+    "multe bomboane",
+    "chipsuri"
+   ],
+   "Fructul e sănătos.",
+   "🍎"
+  ],
+  [
+   "De ce ne liniștim la final?",
+   "inima se odihnește",
+   [
+    "ne plictisim",
+    "e noapte"
+   ],
+   "Inima bate mai încet."
+  ],
+  [
+   "Cum bate inima după alergat?",
+   "repede",
+   [
+    "deloc",
+    "foarte încet"
+   ],
+   "După alergat inima bate repede.",
+   "❤️"
+  ],
+  [
+   "Cum devine inima după ce ne liniștim?",
+   "mai liniștită",
+   [
+    "mai rapidă",
+    "se oprește"
+   ],
+   "Inima se liniștește."
+  ],
+  [
+   "Unde punem pantofii de stradă la sport?",
+   "în vestiar",
+   [
+    "pe teren",
+    "în sac cu mâncarea"
+   ],
+   "Îi schimbăm cu adidașii."
+  ],
+  [
+   "Ce e vestiarul?",
+   "locul unde ne schimbăm",
+   [
+    "locul de joacă",
+    "sala de mese"
+   ],
+   "În vestiar ne schimbăm."
+  ],
+  [
+   "Ce facem în vestiar?",
+   "ne schimbăm",
+   [
+    "alergăm",
+    "ne jucăm cu mingea"
+   ],
+   "Vestiarul e pentru schimbat."
+  ],
+  [
+   "Șosetele transpirate le...",
+   "schimbăm",
+   [
+    "păstrăm o săptămână",
+    "dăm colegului"
+   ],
+   "Șosetele curate sunt sănătoase."
+  ],
+  [
+   "De ce nu împrumutăm prosopul?",
+   "microbii trec",
+   [
+    "e greu",
+    "e scump"
+   ],
+   "Prin prosop trec microbii."
+  ],
+  [
+   "De ce nu bem din sticla altuia?",
+   "microbii trec",
+   [
+    "e prea mare",
+    "e grea"
+   ],
+   "Fiecare are sticla lui."
+  ],
+  [
+   "Ce faci dacă ai uitat prosopul?",
+   "spun profesorului",
+   [
+    "iau unul de pe jos",
+    "nu mă spăl"
+   ],
+   "Profesorul ne ajută."
+  ],
+  [
+   "Ce faci dacă ai uitat tricoul de schimb?",
+   "spun profesorului",
+   [
+    "iau al colegului",
+    "stau ud"
+   ],
+   "Cerem ajutor."
+  ],
+  [
+   "Ce faci cu săpunul după folosire?",
+   "îl clătesc și îl las",
+   [
+    "îl arunc",
+    "îl ascund"
+   ],
+   "Lăsăm săpunul curat."
+  ],
+  [
+   "Ce faci cu robinetul după spălat?",
+   "îl închid",
+   [
+    "îl las deschis",
+    "îl rup"
+   ],
+   "Nu risipim apa.",
+   "🚰"
+  ],
+  [
+   "Ce e risipa de apă?",
+   "robinetul lăsat deschis",
+   [
+    "apa băută",
+    "apa pentru spălat"
+   ],
+   "Închidem robinetul."
+  ],
+  [
+   "Ce faci cu sticla goală?",
+   "o pun la reciclat",
+   [
+    "o arunc pe jos",
+    "o las în sală"
+   ],
+   "Ordinea e și ea igienă."
+  ],
+  [
+   "Ce e mai bine: tricou de bumbac sau de lână groasă?",
+   "bumbac",
+   [
+    "lână groasă",
+    "nu contează"
+   ],
+   "Bumbacul e lejer pentru sport."
+  ],
+  [
+   "Ce purtăm afară, la sport, iarna?",
+   "trening",
+   [
+    "tricou subțire",
+    "sandale"
+   ],
+   "Iarna ne îmbrăcăm mai gros."
+  ],
+  [
+   "Ce purtăm la sport vara?",
+   "tricou și pantaloni scurți",
+   [
+    "palton",
+    "căciulă"
+   ],
+   "Vara ne îmbrăcăm subțire."
+  ],
+  [
+   "Ce face transpirația?",
+   "ne răcorește corpul",
+   [
+    "ne colorează",
+    "ne face mai înalți"
+   ],
+   "Transpirația răcorește corpul."
+  ],
+  [
+   "De ce miroase tricoul?",
+   "e transpirat",
+   [
+    "e nou",
+    "e curat"
+   ],
+   "Transpirația lasă miros."
+  ],
+  [
+   "Cine are grijă să avem echipament curat?",
+   "noi și părinții",
+   [
+    "doar profesorul",
+    "nimeni"
+   ],
+   "Ne ajută părinții."
+  ],
+  [
+   "Ce faci când ajungi acasă de la sport?",
+   "golesc sacul",
+   [
+    "îl las închis",
+    "îl arunc"
+   ],
+   "Scoatem lucrurile la spălat."
+  ],
+  [
+   "Ce facem cu unghiile murdare?",
+   "le curățăm",
+   [
+    "le lăsăm",
+    "le pictăm"
+   ],
+   "Și unghiile se spală."
+  ],
+  [
+   "Ce faci cu părul transpirat acasă?",
+   "îl spăl",
+   [
+    "îl las așa",
+    "îl vopsesc"
+   ],
+   "Acasă ne spălăm și pe cap."
+  ],
+  [
+   "Ce faci cu hainele de stradă la sport?",
+   "le pun în vestiar",
+   [
+    "le arunc pe jos",
+    "le port la alergat"
+   ],
+   "Le păstrăm curate în vestiar."
+  ],
+  [
+   "Ce pui întâi în sac la final?",
+   "echipamentul folosit",
+   [
+    "o pietricică",
+    "gunoiul"
+   ],
+   "Echipamentul merge în sac."
+  ],
+  [
+   "Cine își spală mâinile corect?",
+   "cine folosește săpun",
+   [
+    "cine doar le udă",
+    "cine nu le spală"
+   ],
+   "Săpunul e obligatoriu."
+  ],
+  [
+   "Câte mâini spălăm?",
+   "2",
+   [
+    "1",
+    "3"
+   ],
+   "Ne spălăm ambele mâini."
+  ]
+ ],
+ "greu": [
+  [
+   "Ce lipsește? Beau apă, mă spăl, ...",
+   "mă schimb",
+   [
+    "alerg",
+    "dorm"
+   ],
+   "Beau apă, mă spăl, mă schimb."
+  ],
+  [
+   "Ordinea corectă:",
+   "mă liniștesc, beau apă, mă spăl",
+   [
+    "mă spăl, alerg, beau",
+    "mă schimb, alerg, mă spăl"
+   ],
+   "Întâi ne liniștim, apoi bem apă, apoi ne spălăm."
+  ],
+  [
+   "Care nu se potrivește? prosop, săpun, tricou de schimb, minge",
+   "mingea",
+   [
+    "prosopul",
+    "săpunul"
+   ],
+   "Mingea nu e pentru igienă."
+  ],
+  [
+   "Care nu e igienă?",
+   "să împrumut prosopul",
+   [
+    "să mă spăl",
+    "să mă schimb"
+   ],
+   "Prosopul nu se împrumută."
+  ],
+  [
+   "Care nu e igienă?",
+   "să mănânc cu mâini murdare",
+   [
+    "să beau apă",
+    "să mă spăl"
+   ],
+   "Ne spălăm înainte de masă."
+  ],
+  [
+   "Andrei are tricoul ud și iese afară iarna. Ce se poate?",
+   "răcește",
+   [
+    "se încălzește",
+    "nimic"
+   ],
+   "Tricoul ud în frig ne răcește."
+  ],
+  [
+   "Maria bea apă repede, multă. Ce o sfătuiești?",
+   "câte puțin",
+   [
+    "mai repede",
+    "deloc"
+   ],
+   "Câte puțin e mai bine."
+  ],
+  [
+   "Radu pune tricoul ud în dulap. Ce trebuia?",
+   "să-l dea la spălat",
+   [
+    "să-l împăturească",
+    "să-l ascundă"
+   ],
+   "Tricoul ud se spală."
+  ],
+  [
+   "Ana se șterge cu prosopul colegei. Ce trebuia?",
+   "cu prosopul ei",
+   [
+    "cu mâneca",
+    "cu perdeaua"
+   ],
+   "Fiecare cu prosopul lui."
+  ],
+  [
+   "Ce faci înainte de gustare după sport?",
+   "mă spăl pe mâini",
+   [
+    "alerg",
+    "mă culc"
+   ],
+   "Mâinile curate întâi."
+  ],
+  [
+   "De ce nu ne culcăm transpirați?",
+   "putem răci",
+   [
+    "e prea cald",
+    "ne plictisim"
+   ],
+   "Transpirația ne răcește."
+  ],
+  [
+   "Ce sfat îi dai unui coleg transpirat?",
+   "să se schimbe",
+   [
+    "să alerge iar",
+    "să bea suc"
+   ],
+   "Tricoul uscat îl ferește de răceală."
+  ],
+  [
+   "Ai 2 tricouri ude și 1 uscat. Câte tricouri ai?",
+   "3",
+   [
+    "2",
+    "4"
+   ],
+   "2 și 1 fac 3."
+  ],
+  [
+   "Bei 2 pahare dimineața și 2 după sport. Câte?",
+   "4",
+   [
+    "3",
+    "5"
+   ],
+   "2 și 2 fac 4."
+  ],
+  [
+   "În sac ai 5 lucruri. Scoți 2 la spălat. Câte rămân?",
+   "3",
+   [
+    "2",
+    "4"
+   ],
+   "5 fără 2 fac 3."
+  ],
+  [
+   "Avem sport de 2 ori pe săptămână. Câte spălări de tricou?",
+   "2",
+   [
+    "1",
+    "3"
+   ],
+   "După fiecare oră, o spălare."
+  ],
+  [
+   "Sunt 4 copii și 4 prosoape. Ajunge câte unul?",
+   "da",
+   [
+    "nu"
+   ],
+   "Fiecare are prosopul lui."
+  ],
+  [
+   "Sunt 5 copii și 3 prosoape. Câte lipsesc?",
+   "2",
+   [
+    "1",
+    "3"
+   ],
+   "3 și 2 fac 5."
+  ],
+  [
+   "Ce lucru e de prisos în sacul de sport?",
+   "o farfurie",
+   [
+    "prosopul",
+    "tricoul de schimb"
+   ],
+   "Farfuria nu e pentru sport."
+  ],
+  [
+   "Ce ai pune în sacul de sport?",
+   "tricou, prosop, șosete",
+   [
+    "perne, cărți",
+    "farfurii"
+   ],
+   "Echipamentul și prosopul."
+  ],
+  [
+   "Ce te ajută să nu miroasă adidașii?",
+   "să-i aerisești",
+   [
+    "să-i închizi în sac",
+    "să-i uzi"
+   ],
+   "Aerul usucă adidașii."
+  ],
+  [
+   "De ce e bine să ai sticla ta de apă?",
+   "e igienic",
+   [
+    "e mai grea",
+    "e colorată"
+   ],
+   "Fiecare bea din sticla lui."
+  ],
+  [
+   "Ce faci dacă ți-e foarte sete după sport?",
+   "beau puțin, de mai multe ori",
+   [
+    "beau tot deodată",
+    "nu beau"
+   ],
+   "Câte puțin, de mai multe ori."
+  ],
+  [
+   "Ce faci dacă te simți rău după efort?",
+   "spun profesorului",
+   [
+    "ascund",
+    "mai alerg"
+   ],
+   "Spunem imediat unui adult."
+  ],
+  [
+   "Ce e mai sănătos după sport?",
+   "apă și un fruct",
+   [
+    "suc dulce și chipsuri",
+    "nimic"
+   ],
+   "Apa și fructele sunt sănătoase."
+  ],
+  [
+   "Ce faci cu șosetele ude?",
+   "le schimb",
+   [
+    "le las",
+    "le dau colegului"
+   ],
+   "Le schimbăm cu unele uscate."
+  ],
+  [
+   "Ce faci cu tricoul ud la școală?",
+   "îl pun în pungă separată",
+   [
+    "îl pun peste caiete",
+    "îl las pe bancă"
+   ],
+   "Îl ducem acasă la spălat, separat."
+  ],
+  [
+   "De ce punem tricoul ud separat?",
+   "să nu ude restul",
+   [
+    "ca să se piardă",
+    "ca să miroasă"
+   ],
+   "Separat nu udă caietele."
+  ],
+  [
+   "Ce greșește Mara? Se spală doar cu apă.",
+   "uită săpunul",
+   [
+    "se spală prea bine",
+    "nimic"
+   ],
+   "Apa și săpunul curăță."
+  ],
+  [
+   "Ce greșește Ionuț? Lasă robinetul curgând.",
+   "risipește apa",
+   [
+    "se spală",
+    "nimic"
+   ],
+   "Închidem robinetul."
+  ],
+  [
+   "Ce greșește Sara? Nu-și șterge mâinile.",
+   "rămân ude",
+   [
+    "sunt prea curate",
+    "nimic"
+   ],
+   "Ne ștergem cu prosopul."
+  ],
+  [
+   "Ce greșește Vlad? Mănâncă imediat cu mâinile murdare.",
+   "nu s-a spălat",
+   [
+    "mănâncă sănătos",
+    "nimic"
+   ],
+   "Ne spălăm înainte de masă."
+  ],
+  [
+   "Ce urmează după ce ne ștergem?",
+   "ne îmbrăcăm curat",
+   [
+    "ne murdărim",
+    "ne udăm"
+   ],
+   "Apoi ne îmbrăcăm cu haine curate."
+  ],
+  [
+   "Ce faci cu prosopul ud acasă?",
+   "îl întind la uscat",
+   [
+    "îl las în sac",
+    "îl arunc"
+   ],
+   "Prosopul ud se usucă."
+  ],
+  [
+   "Ce rămâne în sac după ce golești tot?",
+   "nimic",
+   [
+    "tricoul ud",
+    "prosopul ud"
+   ],
+   "Golim sacul de tot."
+  ],
+  [
+   "Care e mai bine după efort: apă caldă sau foarte rece?",
+   "apă potrivită",
+   [
+    "foarte rece",
+    "fierbinte"
+   ],
+   "Apa potrivită nu ne face rău."
+  ],
+  [
+   "Ce poate face apa foarte rece după alergare?",
+   "ne doare gâtul",
+   [
+    "ne crește",
+    "ne face mai rapizi"
+   ],
+   "Apa foarte rece ne poate răci gâtul."
+  ],
+  [
+   "Ce faci dacă colegul și-a uitat apa?",
+   "spunem profesorului",
+   [
+    "îi dau sticla mea",
+    "îl las"
+   ],
+   "Profesorul găsește o soluție."
+  ],
+  [
+   "De ce ne liniștim înainte să plecăm din sală?",
+   "ne odihnim corpul",
+   [
+    "ca să întârziem",
+    "ca să dormim"
+   ],
+   "Corpul revine la normal."
+  ],
+  [
+   "Ce faci dacă ai mâncat ceva și apoi sport?",
+   "aștept puțin",
+   [
+    "alerg imediat",
+    "sar tare"
+   ],
+   "După masă așteptăm puțin."
+  ],
+  [
+   "Ce e igiena?",
+   "grija de curățenie",
+   [
+    "un joc",
+    "o mâncare"
+   ],
+   "Igiena e curățenia corpului și a lucrurilor."
+  ],
+  [
+   "Ce e echipamentul sportiv?",
+   "hainele de sport",
+   [
+    "ghiozdanul",
+    "penarul"
+   ],
+   "Tricou, pantaloni, adidași."
+  ],
+  [
+   "Care lucru ține de igiena corpului?",
+   "spălatul",
+   [
+    "alergatul",
+    "săritul"
+   ],
+   "Spălatul ține de igienă."
+  ],
+  [
+   "Care lucru ține de grija pentru echipament?",
+   "spălatul tricoului",
+   [
+    "ruperea lui",
+    "pierderea lui"
+   ],
+   "Spălăm echipamentul."
+  ],
+  [
+   "Care e transportul corect al echipamentului?",
+   "în sacul de sport",
+   [
+    "în mână, aruncat",
+    "în buzunar"
+   ],
+   "Îl ducem în sac."
+  ],
+  [
+   "De ce nu ținem mâncare lângă tricoul ud?",
+   "nu e igienic",
+   [
+    "e prea bun",
+    "e prea greu"
+   ],
+   "Mâncarea trebuie ținută curată."
+  ],
+  [
+   "Ce faci dacă adidașii sunt murdari de noroi?",
+   "îi curăț",
+   [
+    "intru așa în sală",
+    "îi ascund"
+   ],
+   "Adidașii curați nu murdăresc sala."
+  ],
+  [
+   "Ce faci înainte să intri în sală?",
+   "schimb încălțămintea",
+   [
+    "intru cu noroi",
+    "alerg"
+   ],
+   "În sală intrăm cu adidași curați."
+  ],
+  [
+   "Câte lucruri faci după sport? beau, mă spăl, mă schimb",
+   "3",
+   [
+    "2",
+    "4"
+   ],
+   "Trei lucruri."
+  ],
+  [
+   "Ce faci dacă nu e săpun?",
+   "spun profesorului",
+   [
+    "nu mă spăl",
+    "folosesc nisip"
+   ],
+   "Profesorul aduce săpun."
+  ],
+  [
+   "De ce e bine să ne spălăm și fața?",
+   "e transpirată",
+   [
+    "e frumoasă",
+    "e rece"
+   ],
+   "Transpirația de pe față se spală."
+  ],
+  [
+   "Ce faci cu mâinile după ce strângi mingile?",
+   "le spăl",
+   [
+    "le ling",
+    "nimic"
+   ],
+   "Mingile adună praf."
+  ]
+ ]
+}

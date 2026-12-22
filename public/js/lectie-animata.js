@@ -1320,7 +1320,11 @@ function gataPeAzi(scena) {
 async function alegeLectia(scena) {
   document.title = `${PREDARE ? 'Modul Predare' : 'Lecții animate'} · sKOOLplay`;
   const [lectii, clasa] = await Promise.all([
-    Promise.all(LISTA.map((id) => import(`./lectii-animate/${id}.mjs`).then((m) => m.LECTIE))).then((l) => l.filter(Boolean)),
+    // lista scurtă (titluri.json, făcută de scripts/lectii-titluri.mjs); doar dacă lipsește, citim lecțiile una câte una
+    fetch('/js/lectii-animate/titluri.json')
+      .then((r) => (r.ok ? r.json() : Promise.reject()))
+      .then((l) => l.filter((x) => LISTA.includes(x.id)))
+      .catch(() => Promise.all(LISTA.map((id) => import(`./lectii-animate/${id}.mjs`).then((m) => m.LECTIE))).then((l) => l.filter(Boolean))),
     PREDARE && CLASA ? fetch(`/api/classes/${CLASA}/lectii-predate`).then((r) => (r.ok ? r.json() : null)).catch(() => null) : null,
   ]);
   const predate = new Map((clasa?.predate || []).map((p) => [p.lectie, p]));

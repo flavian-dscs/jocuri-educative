@@ -2,7 +2,7 @@
 // Fiecare propoziție devine un mp3 în public/audio/kooli/texte/M/<xx>/<cheie>.mp3 (cheia: public/js/voce-inregistrata.mjs),
 // publicat cu site-ul, așa că nu mai e nevoie de vocea dispozitivului și nici de ElevenLabs când copilul folosește aplicația.
 //
-//   node scripts/voci-texte.mjs colecteaza <muzeu|stiai|intrebari|rezerva|aplicatie|sah|povesti|scriem> <iesire.json> [--clase 0,1] [--n 40]
+//   node scripts/voci-texte.mjs colecteaza <muzeu|stiai|intrebari|rezerva|aplicatie|sah|povesti|scriem|benzi> <iesire.json> [--clase 0,1] [--n 40] [--volume 1,2]
 //       → propozițiile de rostit ({ limba, text, sursa }), exact cum le caută aplicația
 //   node scripts/voci-texte.mjs aplica <colectie.json> ... --din <dosar-cache> --lista <lipsa.json>
 //       → pune în public/ fișierele gata generate (din <dosar-cache>/<cheie>.mp3, făcute prin MCP-ul ElevenLabs)
@@ -235,6 +235,20 @@ function colecteazaPovesti(C) {
     for (const c of dateJs(`public/js/carti/${f}`).__D) carti.push(c.p.map(([, text]) => text));
   for (const pagini of carti) for (const text of pagini) for (const p of propP(text)) C.pune(faraP(p), 'ro', 'povesti');
 }
+/** ⚡ Kooli Fulger (public/js/benzi/v*.js): casetele, textul de jos și baloanele, propoziție cu propoziție, ca în benzi-cititor.js. */
+async function colecteazaBenzi(C, { volume = null } = {}) {
+  const dosar = path.join(RADACINA, 'public/js/benzi');
+  for (const f of require('node:fs').readdirSync(dosar).filter((x) => /^v\d+\.js$/.test(x)).sort()) {
+    const nr = Number(f.slice(1, -3));
+    if (volume && !volume.includes(nr)) continue;
+    const episoade = dateJs(`public/js/benzi/${f}`).__D;
+    for (const ep of episoade)
+      for (const pag of ep.panouri)
+        for (const p of pag.grila || [pag])
+          for (const t of [p.caseta, p.text, ...(p.baloane || []).map((b) => b.t)].filter(Boolean))
+            for (const x of propozitii(t)) C.pune(x, 'ro', `benzi-v${nr}`);
+  }
+}
 /** „Scriem” (public/js/views/scriem.js): „litera a, ca în Albină”, „cifra 3”. */
 function colecteazaScriem(C) {
   const src = require('node:fs').readFileSync(path.join(RADACINA, 'public/js/views/scriem.js'), 'utf8');
@@ -368,6 +382,7 @@ if (comanda === 'colecteaza') {
   else if (sectiune === 'sah') await colecteazaSah(C);
   else if (sectiune === 'povesti') colecteazaPovesti(C);
   else if (sectiune === 'scriem') colecteazaScriem(C);
+  else if (sectiune === 'benzi') await colecteazaBenzi(C, { volume: a.volume ? String(a.volume).split(',').map(Number) : null });
   else if (sectiune === 'rezerva') colecteazaRezerva(C, { clase: a.clase ? String(a.clase).split(',').map(Number) : null });
   else if (sectiune === 'intrebari')
     colecteazaIntrebari(C, {

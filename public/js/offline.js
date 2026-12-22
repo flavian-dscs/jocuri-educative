@@ -14,18 +14,23 @@ export function pregateste(onProgres = () => {}) {
     .then(
       (reg) =>
         new Promise((gata) => {
+          // fără niciun semn de la service worker un minut întreg: ne oprim (cât timp descarcă, așteptăm)
+          let ceas = null;
+          const rabdare = () => (clearTimeout(ceas), (ceas = setTimeout(() => (navigator.serviceWorker.removeEventListener('message', asculta), gata(false)), 60_000)));
           const asculta = (e) => {
             if (e.data?.type !== 'pregatire') return;
+            rabdare();
             onProgres(e.data);
             if (e.data.terminat || e.data.eroare) {
               navigator.serviceWorker.removeEventListener('message', asculta);
+              clearTimeout(ceas);
               if (e.data.terminat) localStorage.setItem(ZI_KEY, new Date().toISOString());
               gata(!!e.data.terminat);
             }
           };
           navigator.serviceWorker.addEventListener('message', asculta);
           (reg.active || navigator.serviceWorker.controller)?.postMessage({ type: 'pregateste' });
-          setTimeout(() => (navigator.serviceWorker.removeEventListener('message', asculta), gata(false)), 120_000);
+          rabdare();
         }),
     )
     .finally(() => (inCurs = null));
@@ -33,9 +38,15 @@ export function pregateste(onProgres = () => {}) {
 }
 
 /** O dată pe zi, în liniște, pe dispozitivele profesorilor. */
+let pornitAutomat = false;
 export function pregatesteAutomat() {
-  if ((pregatitLa() || '').slice(0, 10) === azi()) return;
-  setTimeout(() => pregateste(), 4000);
+  // o singură dată la deschiderea paginii (nu la fiecare ecran), și doar dacă azi nu s-a terminat deja
+  if (pornitAutomat || (pregatitLa() || '').slice(0, 10) === azi()) return;
+  // pe date mobile sau cu „economisire de date” nu descărcăm singuri
+  const net = navigator.connection;
+  if (net?.saveData || /(^|-)2g$/.test(net?.effectiveType || '')) return;
+  pornitAutomat = true;
+  setTimeout(() => pregateste(), 15000);
 }
 
 /** Semnul „Fără internet” din bara de sus. */

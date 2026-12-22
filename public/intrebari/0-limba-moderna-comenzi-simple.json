@@ -1,0 +1,1498 @@
+{
+ "id": "0-limba-moderna-comenzi-simple",
+ "titlu": "Comenzi simple: Vino! Ridică-te! Stai jos! Atinge-ți nasul!",
+ "clasa": 0,
+ "materie": "limba-moderna",
+ "usor": [
+  [
+   "Stand up! Ce faci?",
+   "mă ridic",
+   [
+    "stau jos",
+    "sar"
+   ],
+   "Stand up înseamnă ridică-te.",
+   "🧍"
+  ],
+  [
+   "Sit down! Ce faci?",
+   "stau jos",
+   [
+    "mă ridic",
+    "bat din palme"
+   ],
+   "Sit down înseamnă stai jos.",
+   "🪑"
+  ],
+  [
+   "Jump! Ce faci?",
+   "sar",
+   [
+    "dorm",
+    "stau jos"
+   ],
+   "Jump înseamnă sari.",
+   "🐇"
+  ],
+  [
+   "Clap your hands! Ce faci?",
+   "bat din palme",
+   [
+    "îmi ating nasul",
+    "stau jos"
+   ],
+   "Clap your hands: bate din palme.",
+   "👏"
+  ],
+  [
+   "Touch your nose! Ce faci?",
+   "îmi ating nasul",
+   [
+    "bat din palme",
+    "sar"
+   ],
+   "Touch your nose: atinge-ți nasul.",
+   "👃"
+  ],
+  [
+   "Come here! Ce înseamnă?",
+   "vino aici",
+   [
+    "pleacă",
+    "stai jos"
+   ],
+   "Come here: vino aici.",
+   "🫴"
+  ],
+  [
+   "Cum spui „ridică-te”?",
+   "Stand up!",
+   [
+    "Sit down!",
+    "Jump!"
+   ],
+   "Ridică-te: Stand up!"
+  ],
+  [
+   "Cum spui „stai jos”?",
+   "Sit down!",
+   [
+    "Stand up!",
+    "Jump!"
+   ],
+   "Stai jos: Sit down!"
+  ],
+  [
+   "Cum spui „sari”?",
+   "Jump!",
+   [
+    "Sit down!",
+    "Come here!"
+   ],
+   "Sari: Jump!"
+  ],
+  [
+   "Cum spui „bate din palme”?",
+   "Clap your hands!",
+   [
+    "Touch your nose!",
+    "Come here!"
+   ],
+   "Bate din palme: Clap your hands!"
+  ],
+  [
+   "Cum spui „atinge-ți nasul”?",
+   "Touch your nose!",
+   [
+    "Clap your hands!",
+    "Stand up!"
+   ],
+   "Atinge-ți nasul: Touch your nose!"
+  ],
+  [
+   "Cum spui „vino aici”?",
+   "Come here!",
+   [
+    "Sit down!",
+    "Jump!"
+   ],
+   "Vino aici: Come here!"
+  ],
+  [
+   "Ce comandă arată 🪑?",
+   "Sit down!",
+   [
+    "Jump!",
+    "Stand up!"
+   ],
+   "Pe scaun stăm jos."
+  ],
+  [
+   "Ce comandă arată 👏?",
+   "Clap your hands!",
+   [
+    "Touch your nose!",
+    "Sit down!"
+   ],
+   "Palmele bat."
+  ],
+  [
+   "Ce comandă arată 👃?",
+   "Touch your nose!",
+   [
+    "Clap your hands!",
+    "Jump!"
+   ],
+   "Nasul."
+  ],
+  [
+   "Ce comandă arată 🐇?",
+   "Jump!",
+   [
+    "Sit down!",
+    "Come here!"
+   ],
+   "Iepurele sare."
+  ],
+  [
+   "Ce comandă arată 🧍?",
+   "Stand up!",
+   [
+    "Sit down!",
+    "Clap your hands!"
+   ],
+   "Copilul stă în picioare."
+  ],
+  [
+   "Feni spune Jump! Ca cine sari?",
+   "ca iepurașul",
+   [
+    "ca melcul",
+    "ca peștele"
+   ],
+   "Iepurașul sare."
+  ],
+  [
+   "Feni spune Sit down! Unde stai?",
+   "pe scaun",
+   [
+    "pe masă",
+    "pe tavan"
+   ],
+   "Stăm jos, pe scaun."
+  ],
+  [
+   "Feni spune Stand up! Cum stai?",
+   "în picioare",
+   [
+    "culcat",
+    "pe scaun"
+   ],
+   "Ne ridicăm în picioare."
+  ],
+  [
+   "Ce face Feni când spune Come here?",
+   "face semn cu mâna",
+   [
+    "doarme",
+    "sare"
+   ],
+   "Facem semn cu mâna: vino."
+  ],
+  [
+   "Ce înseamnă nose?",
+   "nas",
+   [
+    "mână",
+    "ochi"
+   ],
+   "Nose e nasul.",
+   "👃"
+  ],
+  [
+   "Ce înseamnă hands?",
+   "mâini",
+   [
+    "nas",
+    "picioare"
+   ],
+   "Hands sunt mâinile.",
+   "🙌"
+  ],
+  [
+   "Ce înseamnă jump?",
+   "sari",
+   [
+    "stai",
+    "dormi"
+   ],
+   "Jump: sari."
+  ],
+  [
+   "Ce înseamnă clap?",
+   "bate din palme",
+   [
+    "sari",
+    "stai"
+   ],
+   "Clap: bate din palme."
+  ],
+  [
+   "Ce înseamnă touch?",
+   "atinge",
+   [
+    "sari",
+    "vino"
+   ],
+   "Touch: atinge."
+  ],
+  [
+   "Jocul: Feni spune, tu...",
+   "faci",
+   [
+    "dormi",
+    "pleci"
+   ],
+   "Feni spune, noi facem."
+  ],
+  [
+   "Ce faci după Stand up!?",
+   "mă ridic",
+   [
+    "mă culc",
+    "plâng"
+   ],
+   "Stand up: mă ridic."
+  ],
+  [
+   "Ești în picioare. Feni spune Sit down! Ce faci?",
+   "mă așez",
+   [
+    "sar",
+    "fug"
+   ],
+   "Sit down: stai jos."
+  ],
+  [
+   "Ești jos. Feni spune Stand up! Ce faci?",
+   "mă ridic",
+   [
+    "mă așez",
+    "dorm"
+   ],
+   "Stand up: mă ridic."
+  ],
+  [
+   "Feni spune: Jump! Jump! Ce faci?",
+   "sar de două ori",
+   [
+    "stau",
+    "bat din palme"
+   ],
+   "Jump de două ori."
+  ],
+  [
+   "Feni spune: Clap your hands! Ce auzi?",
+   "👏",
+   [
+    "🔔",
+    "🎺"
+   ],
+   "Bătăile din palme."
+  ],
+  [
+   "Ce parte a corpului atingi la Touch your nose?",
+   "nasul",
+   [
+    "urechea",
+    "genunchiul"
+   ],
+   "Nose: nasul."
+  ],
+  [
+   "Ce parte a corpului folosești la Clap your hands?",
+   "mâinile",
+   [
+    "picioarele",
+    "nasul"
+   ],
+   "Hands: mâinile."
+  ],
+  [
+   "Ce parte a corpului folosești la Jump?",
+   "picioarele",
+   [
+    "nasul",
+    "urechile"
+   ],
+   "Sărim cu picioarele."
+  ],
+  [
+   "Cu ce semn spui Come here?",
+   "cu mâna",
+   [
+    "cu piciorul",
+    "cu nasul"
+   ],
+   "Facem semn cu mâna."
+  ],
+  [
+   "Câte comenzi: Stand up, Sit down?",
+   "2",
+   [
+    "1",
+    "3"
+   ],
+   "Două comenzi."
+  ],
+  [
+   "Câte comenzi: Jump, Clap, Touch?",
+   "3",
+   [
+    "2",
+    "4"
+   ],
+   "Trei comenzi."
+  ],
+  [
+   "E ca la sport! Ce comandă?",
+   "Jump!",
+   [
+    "Sit down!",
+    "Come here!"
+   ],
+   "Săritura e ca la sport."
+  ],
+  [
+   "Comanda pentru a te așeza în bancă:",
+   "Sit down!",
+   [
+    "Jump!",
+    "Stand up!"
+   ],
+   "În bancă stăm jos."
+  ],
+  [
+   "Comanda pentru a veni la tablă:",
+   "Come here!",
+   [
+    "Sit down!",
+    "Clap your hands!"
+   ],
+   "Vino aici."
+  ],
+  [
+   "Comanda pentru aplauze:",
+   "Clap your hands!",
+   [
+    "Jump!",
+    "Touch your nose!"
+   ],
+   "Aplaudăm cu palmele."
+  ],
+  [
+   "Ce face pisica dacă îi spui Jump?",
+   "sare",
+   [
+    "latră",
+    "înoată"
+   ],
+   "Pisica sare.",
+   "🐱"
+  ],
+  [
+   "Ce face mingea la Jump?",
+   "sare",
+   [
+    "doarme",
+    "cântă"
+   ],
+   "Mingea sare.",
+   "⚽"
+  ],
+  [
+   "Ce înseamnă „Clap, clap!”?",
+   "bat, bat din palme",
+   [
+    "sar, sar",
+    "stau, stau"
+   ],
+   "Clap: bat din palme."
+  ],
+  [
+   "Ce nu e o comandă?",
+   "Hello!",
+   [
+    "Jump!",
+    "Sit down!"
+   ],
+   "Hello e un salut."
+  ],
+  [
+   "Ce nu e o comandă?",
+   "Goodbye!",
+   [
+    "Stand up!",
+    "Come here!"
+   ],
+   "Goodbye e un salut."
+  ],
+  [
+   "Cine dă comenzile în lecție?",
+   "Feni",
+   [
+    "Tom",
+    "Ana"
+   ],
+   "Feni spune, noi facem.",
+   "🦊"
+  ],
+  [
+   "Ne jucăm cu comenzile și acasă?",
+   "da",
+   [
+    "nu"
+   ],
+   "Ne jucăm cu familia."
+  ],
+  [
+   "Feni spune Sit down! și tu sari. E bine?",
+   "nu",
+   [
+    "da"
+   ],
+   "Sit down: stai jos."
+  ],
+  [
+   "Feni spune Jump! și tu sari. E bine?",
+   "da",
+   [
+    "nu"
+   ],
+   "Jump: sari."
+  ],
+  [
+   "Stand up e opusul lui...",
+   "Sit down",
+   [
+    "Jump",
+    "Come here"
+   ],
+   "Ridică-te și stai jos sunt opuse."
+  ],
+  [
+   "Sit down e opusul lui...",
+   "Stand up",
+   [
+    "Clap your hands",
+    "Touch your nose"
+   ],
+   "Stai jos și ridică-te sunt opuse."
+  ],
+  [
+   "Ce cuvânt e despre nas?",
+   "nose",
+   [
+    "hands",
+    "jump"
+   ],
+   "Nose: nas."
+  ],
+  [
+   "Ce cuvânt e despre mâini?",
+   "hands",
+   [
+    "nose",
+    "down"
+   ],
+   "Hands: mâini."
+  ]
+ ],
+ "normal": [
+  [
+   "Ce lipsește? Stand ___!",
+   "up",
+   [
+    "down",
+    "here"
+   ],
+   "Stand up!"
+  ],
+  [
+   "Ce lipsește? Sit ___!",
+   "down",
+   [
+    "up",
+    "here"
+   ],
+   "Sit down!"
+  ],
+  [
+   "Ce lipsește? Come ___!",
+   "here",
+   [
+    "up",
+    "down"
+   ],
+   "Come here!"
+  ],
+  [
+   "Ce lipsește? Touch your ___!",
+   "nose",
+   [
+    "hands",
+    "up"
+   ],
+   "Touch your nose!"
+  ],
+  [
+   "Ce lipsește? Clap your ___!",
+   "hands",
+   [
+    "nose",
+    "down"
+   ],
+   "Clap your hands!"
+  ],
+  [
+   "Ce lipsește? ___ your hands!",
+   "Clap",
+   [
+    "Touch",
+    "Sit"
+   ],
+   "Clap your hands!"
+  ],
+  [
+   "Ce lipsește? ___ your nose!",
+   "Touch",
+   [
+    "Clap",
+    "Stand"
+   ],
+   "Touch your nose!"
+  ],
+  [
+   "Ce lipsește? ___ down!",
+   "Sit",
+   [
+    "Stand",
+    "Come"
+   ],
+   "Sit down!"
+  ],
+  [
+   "Ce lipsește? ___ up!",
+   "Stand",
+   [
+    "Sit",
+    "Come"
+   ],
+   "Stand up!"
+  ],
+  [
+   "Care nu se potrivește? Stand up, Sit down, Hello",
+   "Hello",
+   [
+    "Stand up",
+    "Sit down"
+   ],
+   "Hello e salut."
+  ],
+  [
+   "Care nu se potrivește? Jump, Clap your hands, Goodbye",
+   "Goodbye",
+   [
+    "Jump",
+    "Clap your hands"
+   ],
+   "Goodbye e salut."
+  ],
+  [
+   "Ce comandă e opusă lui Stand up?",
+   "Sit down!",
+   [
+    "Jump!",
+    "Come here!"
+   ],
+   "Ridică-te – stai jos."
+  ],
+  [
+   "Ce comandă e opusă lui Sit down?",
+   "Stand up!",
+   [
+    "Clap your hands!",
+    "Touch your nose!"
+   ],
+   "Stai jos – ridică-te."
+  ],
+  [
+   "Up înseamnă...",
+   "sus",
+   [
+    "jos",
+    "aici"
+   ],
+   "Stand up: în sus."
+  ],
+  [
+   "Down înseamnă...",
+   "jos",
+   [
+    "sus",
+    "aici"
+   ],
+   "Sit down: jos."
+  ],
+  [
+   "Here înseamnă...",
+   "aici",
+   [
+    "sus",
+    "jos"
+   ],
+   "Come here: vino aici."
+  ],
+  [
+   "Your înseamnă...",
+   "al tău",
+   [
+    "al meu",
+    "nu"
+   ],
+   "Touch your nose: nasul tău."
+  ],
+  [
+   "Feni spune Touch your nose! Ce atingi?",
+   "nasul tău",
+   [
+    "nasul lui Feni",
+    "mâna"
+   ],
+   "Your nose: nasul tău."
+  ],
+  [
+   "Ce faci în ordine? Stand up! Jump!",
+   "mă ridic, apoi sar",
+   [
+    "sar, apoi stau",
+    "stau, apoi dorm"
+   ],
+   "Întâi mă ridic, apoi sar."
+  ],
+  [
+   "Ce faci în ordine? Clap your hands! Sit down!",
+   "bat din palme, apoi stau",
+   [
+    "stau, apoi sar",
+    "sar, apoi bat"
+   ],
+   "Întâi bat din palme, apoi stau jos."
+  ],
+  [
+   "Ce faci în ordine? Come here! Sit down!",
+   "vin, apoi stau jos",
+   [
+    "stau, apoi vin",
+    "sar, apoi vin"
+   ],
+   "Vin aici și mă așez."
+  ],
+  [
+   "Feni spune Jump! de 3 ori. Câte sărituri?",
+   "3",
+   [
+    "2",
+    "4"
+   ],
+   "Trei sărituri."
+  ],
+  [
+   "Feni spune Clap your hands! Bați de 2 ori, apoi încă 2. Câte?",
+   "4",
+   [
+    "3",
+    "5"
+   ],
+   "2 și 2 fac 4."
+  ],
+  [
+   "Ana bate din palme de 5 ori. Câte bătăi? 👏👏👏👏👏",
+   "5",
+   [
+    "4",
+    "6"
+   ],
+   "Cinci bătăi."
+  ],
+  [
+   "Tom sare de 4 ori. Câte Jump?",
+   "4",
+   [
+    "3",
+    "5"
+   ],
+   "Patru sărituri."
+  ],
+  [
+   "Mimează: „Ești un cățel!” Ce faci?",
+   "latru și dau din coadă",
+   [
+    "zbor",
+    "înot"
+   ],
+   "Cățelul latră.",
+   "🐶"
+  ],
+  [
+   "Mimează: „Ești o pisică!” Ce faci?",
+   "miorlăi",
+   [
+    "latru",
+    "cotcodăcesc"
+   ],
+   "Pisica face miau.",
+   "🐱"
+  ],
+  [
+   "Mimează: „Ești un iepure!” Ce faci?",
+   "țopăi",
+   [
+    "înot",
+    "zbor"
+   ],
+   "Iepurele țopăie.",
+   "🐇"
+  ],
+  [
+   "Mimează: „Ești o pasăre!” Ce faci?",
+   "dau din brațe",
+   [
+    "mă târăsc",
+    "latru"
+   ],
+   "Pasărea bate din aripi.",
+   "🐦"
+  ],
+  [
+   "Feni e la tablă și spune Come here! Unde mergi?",
+   "la tablă",
+   [
+    "acasă",
+    "sub bancă"
+   ],
+   "Venim lângă Feni."
+  ],
+  [
+   "Feni spune Stand up! Tu stai deja jos. Ce faci?",
+   "mă ridic",
+   [
+    "rămân jos",
+    "sar"
+   ],
+   "Stand up: ridică-te."
+  ],
+  [
+   "Feni spune Sit down! după joacă. Unde stai?",
+   "pe scaun",
+   [
+    "pe masă",
+    "pe jos, culcat"
+   ],
+   "Sit down: stai jos, pe scaun."
+  ],
+  [
+   "Feni vrea să vii la el. Ce spune?",
+   "Come here!",
+   [
+    "Sit down!",
+    "Jump!"
+   ],
+   "Come here: vino aici."
+  ],
+  [
+   "Feni vrea să te așezi. Ce spune?",
+   "Sit down!",
+   [
+    "Stand up!",
+    "Come here!"
+   ],
+   "Sit down: stai jos."
+  ],
+  [
+   "Feni vrea să te ridici. Ce spune?",
+   "Stand up!",
+   [
+    "Sit down!",
+    "Clap your hands!"
+   ],
+   "Stand up: ridică-te."
+  ],
+  [
+   "Feni vrea să sari. Ce spune?",
+   "Jump!",
+   [
+    "Sit down!",
+    "Touch your nose!"
+   ],
+   "Jump: sari."
+  ],
+  [
+   "Feni vrea aplauze. Ce spune?",
+   "Clap your hands!",
+   [
+    "Touch your nose!",
+    "Come here!"
+   ],
+   "Clap your hands: aplaudă."
+  ],
+  [
+   "Feni vrea să-ți arăți nasul. Ce spune?",
+   "Touch your nose!",
+   [
+    "Clap your hands!",
+    "Jump!"
+   ],
+   "Touch your nose."
+  ],
+  [
+   "Feni spune Stand up! Tom stă jos. E corect?",
+   "nu",
+   [
+    "da"
+   ],
+   "Stand up: Tom trebuia să se ridice."
+  ],
+  [
+   "Feni spune Sit down! Ana se așază. E corect?",
+   "da",
+   [
+    "nu"
+   ],
+   "Sit down: stai jos."
+  ],
+  [
+   "Feni spune Clap your hands! Dan sare. Ce trebuia?",
+   "să bată din palme",
+   [
+    "să sară",
+    "să stea"
+   ],
+   "Clap: bate din palme."
+  ],
+  [
+   "Feni spune Touch your nose! Ioana bate din palme. Ce trebuia?",
+   "să-și atingă nasul",
+   [
+    "să sară",
+    "să stea"
+   ],
+   "Touch your nose."
+  ],
+  [
+   "Feni spune Come here! Radu stă jos. Ce trebuia?",
+   "să vină",
+   [
+    "să stea",
+    "să sară"
+   ],
+   "Come here: vino aici."
+  ],
+  [
+   "Ce comandă se potrivește cu 🧍 apoi 🪑?",
+   "Sit down!",
+   [
+    "Stand up!",
+    "Jump!"
+   ],
+   "Din picioare pe scaun: stai jos."
+  ],
+  [
+   "Ce comandă se potrivește cu 🪑 apoi 🧍?",
+   "Stand up!",
+   [
+    "Sit down!",
+    "Clap your hands!"
+   ],
+   "De pe scaun în picioare."
+  ],
+  [
+   "Ce comandă începe cu „Clap”?",
+   "Clap your hands!",
+   [
+    "Touch your nose!",
+    "Come here!"
+   ],
+   "Clap your hands."
+  ],
+  [
+   "Ce comandă începe cu „Touch”?",
+   "Touch your nose!",
+   [
+    "Clap your hands!",
+    "Stand up!"
+   ],
+   "Touch your nose."
+  ],
+  [
+   "Ce comandă are un singur cuvânt?",
+   "Jump!",
+   [
+    "Sit down!",
+    "Come here!"
+   ],
+   "Jump e un cuvânt."
+  ],
+  [
+   "Câte cuvinte are „Sit down”?",
+   "2",
+   [
+    "1",
+    "3"
+   ],
+   "Sit și down."
+  ],
+  [
+   "Câte cuvinte are „Touch your nose”?",
+   "3",
+   [
+    "2",
+    "4"
+   ],
+   "Touch, your, nose."
+  ],
+  [
+   "Ce comandă faci cu picioarele?",
+   "Jump!",
+   [
+    "Clap your hands!",
+    "Touch your nose!"
+   ],
+   "Sărim cu picioarele."
+  ],
+  [
+   "Ce comandă faci cu degetul?",
+   "Touch your nose!",
+   [
+    "Jump!",
+    "Sit down!"
+   ],
+   "Atingem nasul cu degetul."
+  ],
+  [
+   "Cu ce semn zice Feni „Very good”?",
+   "👍",
+   [
+    "👎",
+    "✋"
+   ],
+   "Degetul sus: foarte bine."
+  ],
+  [
+   "Ce jucăm acasă cu familia?",
+   "unul spune, ceilalți fac",
+   [
+    "cine doarme mai mult",
+    "nimic"
+   ],
+   "Jocul comenzilor."
+  ]
+ ],
+ "greu": [
+  [
+   "Ce faci? Stand up! Clap your hands! Sit down!",
+   "mă ridic, bat, stau",
+   [
+    "stau, sar, bat",
+    "sar, stau, bat"
+   ],
+   "Ordinea comenzilor."
+  ],
+  [
+   "Ce faci ultimul? Jump! Touch your nose! Sit down!",
+   "stau jos",
+   [
+    "sar",
+    "ating nasul"
+   ],
+   "Ultima comandă: Sit down."
+  ],
+  [
+   "Ce faci primul? Come here! Jump! Clap your hands!",
+   "vin aici",
+   [
+    "sar",
+    "bat din palme"
+   ],
+   "Prima: Come here."
+  ],
+  [
+   "Ce faci al doilea? Stand up! Jump! Sit down!",
+   "sar",
+   [
+    "stau jos",
+    "mă ridic"
+   ],
+   "A doua: Jump."
+  ],
+  [
+   "Ce comandă lipsește? Stand up! ... Sit down! (ai sărit)",
+   "Jump!",
+   [
+    "Clap your hands!",
+    "Come here!"
+   ],
+   "Ai sărit: Jump."
+  ],
+  [
+   "Ce comandă lipsește? Come here! ... (ai bătut din palme)",
+   "Clap your hands!",
+   [
+    "Jump!",
+    "Sit down!"
+   ],
+   "Ai bătut din palme."
+  ],
+  [
+   "Ești pe scaun. Feni spune Sit down! Ce faci?",
+   "rămân jos",
+   [
+    "sar",
+    "mă ridic"
+   ],
+   "Sunt deja jos."
+  ],
+  [
+   "Ești în picioare. Feni spune Stand up! Ce faci?",
+   "rămân în picioare",
+   [
+    "stau jos",
+    "sar"
+   ],
+   "Sunt deja în picioare."
+  ],
+  [
+   "Ce comandă dai ca un coleg să vină lângă tine?",
+   "Come here!",
+   [
+    "Sit down!",
+    "Jump!"
+   ],
+   "Come here."
+  ],
+  [
+   "Ce comandă dai ca toată clasa să aplaude?",
+   "Clap your hands!",
+   [
+    "Touch your nose!",
+    "Stand up!"
+   ],
+   "Clap your hands."
+  ],
+  [
+   "Ce comandă dai ca toți să se ridice?",
+   "Stand up!",
+   [
+    "Sit down!",
+    "Come here!"
+   ],
+   "Stand up."
+  ],
+  [
+   "Care pereche e corectă?",
+   "Jump – sari",
+   [
+    "Jump – stai",
+    "Jump – vino"
+   ],
+   "Jump: sari."
+  ],
+  [
+   "Care pereche e corectă?",
+   "Sit down – stai jos",
+   [
+    "Sit down – ridică-te",
+    "Sit down – sari"
+   ],
+   "Sit down: stai jos."
+  ],
+  [
+   "Care pereche e corectă?",
+   "Come here – vino aici",
+   [
+    "Come here – pleacă",
+    "Come here – sari"
+   ],
+   "Come here: vino aici."
+  ],
+  [
+   "Care pereche e corectă?",
+   "Clap – palme",
+   [
+    "Clap – nas",
+    "Clap – picioare"
+   ],
+   "Clap your hands: palmele."
+  ],
+  [
+   "Care pereche e corectă?",
+   "Touch – atinge",
+   [
+    "Touch – sari",
+    "Touch – stai"
+   ],
+   "Touch: atinge."
+  ],
+  [
+   "Ce cuvânt e în „Stand up” și înseamnă sus?",
+   "up",
+   [
+    "stand",
+    "down"
+   ],
+   "Up: sus."
+  ],
+  [
+   "Ce cuvânt e în „Sit down” și înseamnă jos?",
+   "down",
+   [
+    "sit",
+    "up"
+   ],
+   "Down: jos."
+  ],
+  [
+   "Ce cuvânt e și în Touch your nose, și în Clap your hands?",
+   "your",
+   [
+    "nose",
+    "clap"
+   ],
+   "Your: al tău."
+  ],
+  [
+   "Ce schimbi în „Touch your nose” ca să atingi mâinile?",
+   "nose cu hands",
+   [
+    "touch cu clap",
+    "your cu my"
+   ],
+   "Touch your hands."
+  ],
+  [
+   "Feni spune: Touch your hands! Ce atingi?",
+   "mâinile",
+   [
+    "nasul",
+    "picioarele"
+   ],
+   "Hands: mâinile."
+  ],
+  [
+   "Feni spune: Clap! Clap! Clap! De câte ori bați?",
+   "3",
+   [
+    "2",
+    "1"
+   ],
+   "Trei clap."
+  ],
+  [
+   "Feni spune: Jump! Jump! Jump! Jump! De câte ori sari?",
+   "4",
+   [
+    "3",
+    "5"
+   ],
+   "Patru jump."
+  ],
+  [
+   "Ai sărit de 2 ori, Feni mai spune Jump! o dată. Câte?",
+   "3",
+   [
+    "2",
+    "4"
+   ],
+   "2 și 1 fac 3."
+  ],
+  [
+   "Ai bătut de 4 ori, apoi încă de 2. Câte?",
+   "6",
+   [
+    "5",
+    "7"
+   ],
+   "4 și 2 fac 6."
+  ],
+  [
+   "Sunt 5 copii în picioare. 2 aud Sit down. Câți rămân în picioare?",
+   "3",
+   [
+    "2",
+    "4"
+   ],
+   "5 fără 2 fac 3."
+  ],
+  [
+   "Care comandă te mișcă din loc?",
+   "Come here!",
+   [
+    "Sit down!",
+    "Touch your nose!"
+   ],
+   "Venim din alt loc."
+  ],
+  [
+   "Care comandă nu te mișcă din loc?",
+   "Clap your hands!",
+   [
+    "Come here!",
+    "Jump!"
+   ],
+   "Batem din palme pe loc."
+  ],
+  [
+   "Care comandă e despre corp?",
+   "Touch your nose!",
+   [
+    "Come here!",
+    "Sit down!"
+   ],
+   "Nasul e parte a corpului."
+  ],
+  [
+   "Ce greșește Tom? La „Come here!” pleacă.",
+   "trebuia să vină",
+   [
+    "nimic",
+    "trebuia să sară"
+   ],
+   "Come here: vino."
+  ],
+  [
+   "Ce greșește Ana? La „Stand up!” se culcă.",
+   "trebuia să se ridice",
+   [
+    "nimic",
+    "trebuia să sară"
+   ],
+   "Stand up: ridică-te."
+  ],
+  [
+   "Ce greșește Dan? La „Clap your hands!” bate din picior.",
+   "trebuia din palme",
+   [
+    "nimic",
+    "trebuia să stea"
+   ],
+   "Hands: mâinile."
+  ],
+  [
+   "Ce greșește Ioana? La „Jump!” stă jos.",
+   "trebuia să sară",
+   [
+    "nimic",
+    "trebuia să bată"
+   ],
+   "Jump: sari."
+  ],
+  [
+   "Ce comandă e la fel cu „Vino aici!”?",
+   "Come here!",
+   [
+    "Go!",
+    "Sit down!"
+   ],
+   "Come here."
+  ],
+  [
+   "Ce comandă e la fel cu „Ridică-te!”?",
+   "Stand up!",
+   [
+    "Sit down!",
+    "Jump!"
+   ],
+   "Stand up."
+  ],
+  [
+   "Ce comandă e la fel cu „Așază-te!”?",
+   "Sit down!",
+   [
+    "Stand up!",
+    "Come here!"
+   ],
+   "Sit down."
+  ],
+  [
+   "Ce comandă pentru un iepuraș? 🐇",
+   "Jump!",
+   [
+    "Sit down!",
+    "Clap your hands!"
+   ],
+   "Iepurele sare."
+  ],
+  [
+   "Ce comandă pentru un copil obosit?",
+   "Sit down!",
+   [
+    "Jump!",
+    "Stand up!"
+   ],
+   "Stăm jos să ne odihnim."
+  ],
+  [
+   "Ce comandă la sfârșitul unui cântec frumos?",
+   "Clap your hands!",
+   [
+    "Sit down!",
+    "Touch your nose!"
+   ],
+   "Aplaudăm cântecul."
+  ],
+  [
+   "Ce comandă la începutul unui joc, când toți stau?",
+   "Stand up!",
+   [
+    "Sit down!",
+    "Touch your nose!"
+   ],
+   "Ne ridicăm pentru joc."
+  ],
+  [
+   "Ce comandă face toată clasa să facă gălăgie frumoasă?",
+   "Clap your hands!",
+   [
+    "Sit down!",
+    "Touch your nose!"
+   ],
+   "Aplauzele fac zgomot vesel."
+  ],
+  [
+   "Ce comandă e bună pentru o pauză de mișcare?",
+   "Jump!",
+   [
+    "Sit down!",
+    "Touch your nose!"
+   ],
+   "Săriturile ne înviorează."
+  ],
+  [
+   "Ce cuvânt din „Come here” înseamnă „vino”?",
+   "come",
+   [
+    "here",
+    "up"
+   ],
+   "Come: vino."
+  ],
+  [
+   "Ce comenzi ai făcut? 🧍👏🪑",
+   "Stand up, clap, sit down",
+   [
+    "Jump, clap, stand up",
+    "Sit down, jump, clap"
+   ],
+   "Ridică-te, bate, stai jos."
+  ],
+  [
+   "Ce comenzi ai făcut? 🐇👃",
+   "Jump, touch your nose",
+   [
+    "Sit down, clap",
+    "Come here, jump"
+   ],
+   "Sari, apoi nasul."
+  ],
+  [
+   "Câte comenzi am învățat: Stand up, Sit down, Come here, Touch your nose, Clap your hands, Jump?",
+   "6",
+   [
+    "5",
+    "7"
+   ],
+   "Șase comenzi."
+  ],
+  [
+   "Ce comandă nu am învățat?",
+   "Go to sleep!",
+   [
+    "Jump!",
+    "Sit down!"
+   ],
+   "Go to sleep nu e în lecție."
+  ],
+  [
+   "Ce faci dacă nu înțelegi comanda?",
+   "mă uit la Feni",
+   [
+    "plec",
+    "plâng"
+   ],
+   "Feni arată și cu gesturi."
+  ],
+  [
+   "Feni arată spre podea și spune Sit down. Ce faci?",
+   "stau jos",
+   [
+    "sar",
+    "vin"
+   ],
+   "Gestul ajută."
+  ],
+  [
+   "Feni ridică palmele și spune Stand up. Ce faci?",
+   "mă ridic",
+   [
+    "stau",
+    "bat"
+   ],
+   "Palmele în sus: ridică-te."
+  ],
+  [
+   "Ce comandă vine după Stand up, ca să sari?",
+   "Jump!",
+   [
+    "Sit down!",
+    "Touch your nose!"
+   ],
+   "După ce te ridici, sari."
+  ],
+  [
+   "Ce comandă vine după Jump, ca să te odihnești?",
+   "Sit down!",
+   [
+    "Stand up!",
+    "Come here!"
+   ],
+   "Stăm jos."
+  ],
+  [
+   "Care comandă are cuvântul „hands”?",
+   "Clap your hands!",
+   [
+    "Touch your nose!",
+    "Stand up!"
+   ],
+   "Clap your hands."
+  ],
+  [
+   "Care comandă are cuvântul „nose”?",
+   "Touch your nose!",
+   [
+    "Clap your hands!",
+    "Jump!"
+   ],
+   "Touch your nose."
+  ],
+  [
+   "Care comandă are cuvântul „here”?",
+   "Come here!",
+   [
+    "Sit down!",
+    "Jump!"
+   ],
+   "Come here."
+  ]
+ ]
+}
