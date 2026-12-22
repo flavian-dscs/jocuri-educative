@@ -1,0 +1,1739 @@
+{
+ "id": "4-romana-deductii-concluzii",
+ "titlu": "Deducții și concluzii simple din text",
+ "clasa": 4,
+ "materie": "romana",
+ "usor": [
+  [
+   "Ce înseamnă a deduce?",
+   "a afla ce textul nu spune direct",
+   [
+    "a copia textul cuvânt cu cuvânt",
+    "a citi doar titlul textului",
+    "a inventa o poveste nouă, a ta, fără text"
+   ],
+   "Pornim de la indicii.",
+   "🕵️"
+  ],
+  [
+   "Ce aflăm deducând se numește...",
+   "deducție",
+   [
+    "predicție",
+    "titlu",
+    "rimă"
+   ],
+   "Deducția descoperă ce e ascuns."
+  ],
+  [
+   "Ce este concluzia?",
+   "ideea care reiese din tot textul",
+   [
+    "primul cuvânt de la începutul textului",
+    "un detaliu oarecare, ales la întâmplare",
+    "numele personajului principal"
+   ],
+   "Punem totul cap la cap.",
+   "💡"
+  ],
+  [
+   "Ce înseamnă „a trage o concluzie”?",
+   "a ajunge la o idee",
+   [
+    "a trage de o sfoară",
+    "a șterge textul",
+    "a sări peste final"
+   ],
+   "E o expresie."
+  ],
+  [
+   "Cu ce cuvânt începem adesea o concluzie?",
+   "deci",
+   [
+    "odată",
+    "ieri",
+    "poate mâine"
+   ],
+   "Și: așadar, prin urmare, în concluzie."
+  ],
+  [
+   "Care cuvinte anunță o concluzie?",
+   "așadar, prin urmare",
+   [
+    "a fost odată, demult",
+    "cred că, probabil că",
+    "mâine, poimâine, joi"
+   ],
+   "„Deci, așadar, prin urmare, în concluzie.”"
+  ],
+  [
+   "Predicția spune...",
+   "ce va urma",
+   [
+    "ce e ascuns acum",
+    "ce s-a întâmplat ieri",
+    "cine a scris textul"
+   ],
+   "Deducția privește ce e deja în text."
+  ],
+  [
+   "Deducția descoperă...",
+   "ce e ascuns chiar acum, în text",
+   [
+    "ce se va întâmpla mâine, în poveste",
+    "cine a cumpărat cartea de la librărie",
+    "titlul următoarei cărți a autorului"
+   ],
+   "Nu e predicție."
+  ],
+  [
+   "Indiciul este...",
+   "o informație din text",
+   [
+    "o părere a mea, fără legătură",
+    "un cuvânt inventat",
+    "o greșeală de tipar"
+   ],
+   "Ne ajută să ne dăm seama."
+  ],
+  [
+   "Ionuț abia a gustat din cană și repetă cântecul în gând. Ce simte?",
+   "emoție",
+   [
+    "plictiseală",
+    "foame mare",
+    "supărare pe mama"
+   ],
+   "Când avem emoții, nu ne e foame.",
+   "😬"
+  ],
+  [
+   "Pe covor sunt urme mici de noroi spre canapea, unde doarme Pufi cu lăbuțele ude. Cine a lăsat urmele?",
+   "cățelul Pufi",
+   [
+    "mama",
+    "Ionuț",
+    "bunicul"
+   ],
+   "Lăbuțele ude sunt indiciul.",
+   "🐾"
+  ],
+  [
+   "Maria intră în clasă cu umbrela udă și ghetele pline de apă. Ce s-a întâmplat înainte?",
+   "a plouat",
+   [
+    "a fost soare",
+    "a nins cu fulgi mari",
+    "a fost caniculă"
+   ],
+   "Umbrela udă e indiciul.",
+   "☔"
+  ],
+  [
+   "„Valurile foșneau, pescărușii țipau deasupra nisipului fierbinte.” Unde se petrece?",
+   "la mare",
+   [
+    "la munte",
+    "la școală",
+    "în pădure"
+   ],
+   "Valuri și pescăruși.",
+   "🌊"
+  ],
+  [
+   "„Valurile foșneau... nisipul fierbinte.” În ce anotimp?",
+   "vara",
+   [
+    "iarna",
+    "toamna",
+    "primăvara devreme"
+   ],
+   "Nisipul fierbinte arată vara.",
+   "☀️"
+  ],
+  [
+   "Ce adăugăm la indiciile din text ca să deducem?",
+   "ce știm din viață",
+   [
+    "ce visăm noaptea",
+    "titlul altei cărți",
+    "numele colegului"
+   ],
+   "Text + ce știm = deducție."
+  ],
+  [
+   "Ce facem ca să verificăm o deducție?",
+   "ne întrebăm „De unde știu?”",
+   [
+    "o ștergem imediat din caiet",
+    "o spunem mai tare, să se audă",
+    "o scriem de trei ori pe tablă"
+   ],
+   "Arătăm indiciul în text."
+  ],
+  [
+   "Dacă nu găsim indiciul în text, ce e de fapt „deducția”?",
+   "o invenție",
+   [
+    "o concluzie",
+    "o predicție bună",
+    "un titlu"
+   ],
+   "Fără indicii, inventăm."
+  ],
+  [
+   "O informație scrisă chiar în text este...",
+   "spusă direct",
+   [
+    "dedusă",
+    "inventată",
+    "prezisă"
+   ],
+   "Apare cuvânt cu cuvânt."
+  ],
+  [
+   "O informație aflată din indicii este...",
+   "dedusă",
+   [
+    "spusă direct",
+    "inventată",
+    "un titlu"
+   ],
+   "Nu e scrisă, dar se poate afla."
+  ],
+  [
+   "O informație care nu e în text și nu se poate deduce este...",
+   "inventată",
+   [
+    "spusă direct",
+    "dedusă",
+    "o concluzie"
+   ],
+   "Nu avem niciun indiciu."
+  ],
+  [
+   "„Ionuț s-a trezit înainte să sune ceasul.” Ce fel de informație este?",
+   "spusă direct",
+   [
+    "dedusă",
+    "inventată",
+    "prezisă"
+   ],
+   "E scrisă chiar în text."
+  ],
+  [
+   "„Ionuț are un frate mai mare.” Ce fel de informație este?",
+   "inventată",
+   [
+    "spusă direct",
+    "dedusă",
+    "o concluzie"
+   ],
+   "Textul nu pomenește frați."
+  ],
+  [
+   "„Ionuț este emoționat.” Ce fel de informație este?",
+   "dedusă",
+   [
+    "spusă direct",
+    "inventată",
+    "un titlu"
+   ],
+   "O aflăm din indicii."
+  ],
+  [
+   "Deducția privește...",
+   "un detaliu",
+   [
+    "tot textul",
+    "doar titlul",
+    "doar autorul"
+   ],
+   "De pildă, cum se simte Ionuț."
+  ],
+  [
+   "Concluzia privește...",
+   "tot textul",
+   [
+    "un singur cuvânt",
+    "doar primul rând",
+    "doar o virgulă"
+   ],
+   "Și ce învățăm din el."
+  ],
+  [
+   "Ionuț vine seara zâmbind, cu o diplomă. Ce deduci?",
+   "a cântat foarte bine",
+   [
+    "a pierdut concursul",
+    "nu a mai mers la concurs",
+    "s-a supărat pe toți"
+   ],
+   "Diploma și zâmbetul.",
+   "🏅"
+  ],
+  [
+   "Ce putem deduce despre un personaj?",
+   "ce simte și cum este",
+   [
+    "ce număr de pantofi poartă",
+    "ce culoare are casa autorului",
+    "câte pagini are cartea"
+   ],
+   "Sentimente și trăsături."
+  ],
+  [
+   "Cine face deducții tot timpul?",
+   "detectivii",
+   [
+    "bucătarii, la cină",
+    "șoferii, în trafic",
+    "grădinarii, la flori"
+   ],
+   "Pun cap la cap indicii.",
+   "🔍"
+  ],
+  [
+   "Andrei tremură, are nasul roșu și își freacă mâinile. Ce deduci?",
+   "îi e frig",
+   [
+    "îi e foarte cald",
+    "e foarte vesel",
+    "îi e sete"
+   ],
+   "Indiciile arată frigul.",
+   "🥶"
+  ],
+  [
+   "Ioana zâmbește larg și sare în sus. Ce deduci?",
+   "e bucuroasă",
+   [
+    "e tristă",
+    "e obosită",
+    "e speriată de ceva"
+   ],
+   "Zâmbetul e indiciul.",
+   "😄"
+  ],
+  [
+   "Mihai cască, se freacă la ochi și își lasă capul pe bancă. Ce deduci?",
+   "e obosit",
+   [
+    "e furios",
+    "e flămând",
+    "e foarte vioi"
+   ],
+   "Căscatul arată oboseala.",
+   "🥱"
+  ],
+  [
+   "Pe masă sunt firimituri, iar în farfurie nu mai e niciun biscuit. Ce s-a întâmplat?",
+   "cineva a mâncat biscuiții",
+   [
+    "biscuiții au zburat pe geam",
+    "biscuiții s-au topit la soare",
+    "nimeni nu a fost în bucătărie"
+   ],
+   "Firimiturile sunt indicii.",
+   "🍪"
+  ],
+  [
+   "Afară, copacii sunt albi, iar copiii poartă fulare. Ce anotimp e?",
+   "iarna",
+   [
+    "vara",
+    "primăvara",
+    "toamna caldă"
+   ],
+   "Copacii albi de zăpadă.",
+   "❄️"
+  ],
+  [
+   "În text: „Copiii purtau ghiozdane și se așezau în bănci.” Unde se petrece?",
+   "la școală",
+   [
+    "la piscină",
+    "la mare",
+    "la piață"
+   ],
+   "Ghiozdane, bănci.",
+   "🏫"
+  ],
+  [
+   "În text: „Mirosea a pâine caldă, iar un om cu bonetă scotea tăvi din cuptor.” Unde se petrece?",
+   "la brutărie",
+   [
+    "la bibliotecă",
+    "la stadion",
+    "în pădure"
+   ],
+   "Pâine caldă, cuptor.",
+   "🍞"
+  ],
+  [
+   "Concluzia ia un detaliu la întâmplare.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Concluzia adună tot textul."
+  ],
+  [
+   "Deducția și predicția sunt același lucru.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Predicția privește viitorul."
+  ],
+  [
+   "Ca să deduci, poți folosi și ce știi din viață.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Indicii + ce știm."
+  ],
+  [
+   "O deducție bună se poate dovedi cu indicii din text.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "„De unde știu?”"
+  ],
+  [
+   "Ariciul adună grăsime toamna și doarme toată iarna. De ce mănâncă mult toamna?",
+   "ca să aibă rezerve pentru iarnă",
+   [
+    "ca să-i crească țepi noi și lungi",
+    "ca să alerge mai repede prin pădure",
+    "ca să nu mai doarmă deloc iarna"
+   ],
+   "Grăsimea îi ajunge peste iarnă.",
+   "🦔"
+  ],
+  [
+   "Ariciul se trezește primăvara slăbit și flămând. Ce deduci?",
+   "a folosit rezervele peste iarnă",
+   [
+    "a mâncat tot timpul, toată iarna",
+    "a fost bolnav în timpul verii",
+    "a alergat prin zăpadă toată iarna"
+   ],
+   "Grăsimea s-a consumat."
+  ],
+  [
+   "Care este concluzia textului despre arici?",
+   "Ariciul se pregătește din toamnă pentru iarnă.",
+   [
+    "Toate animalele dorm toată iarna, fără excepție.",
+    "Ariciul e cel mai drăguț animal din pădure.",
+    "Ariciul are o casă din cărămidă, sub tufă."
+   ],
+   "Ideea întregului text."
+  ],
+  [
+   "Doamna Elena udă zilnic trandafirii și vorbește cu ei. Ce deduci?",
+   "îi iubește florile",
+   [
+    "nu-i plac deloc florile",
+    "e un grădinar plătit",
+    "vrea să vândă florile"
+   ],
+   "Grija zilnică arată dragostea.",
+   "🌹"
+  ],
+  [
+   "Luca a udat grădina doamnei Elena în fiecare seară, cât a lipsit ea. Cum e Luca?",
+   "săritor și harnic",
+   [
+    "leneș și neatent",
+    "supărat pe vecini",
+    "fricos de flori"
+   ],
+   "L-a ajutat fără să fie nevoie."
+  ],
+  [
+   "Doamna Elena i-a dăruit lui Luca primul trandafir înflorit. De ce?",
+   "ca mulțumire pentru ajutor",
+   [
+    "pentru că nu-i mai plăceau",
+    "din greșeală",
+    "ca să scape de el"
+   ],
+   "A fost recunoscătoare."
+  ],
+  [
+   "Ce cuvânt NU anunță o concluzie?",
+   "probabil",
+   [
+    "deci",
+    "așadar",
+    "prin urmare"
+   ],
+   "„Probabil” e pentru predicții."
+  ],
+  [
+   "Cum arăți de unde știi o deducție?",
+   "arăt indiciul în text",
+   [
+    "spun că așa simt",
+    "spun că așa vreau",
+    "spun că mi-a zis colegul"
+   ],
+   "Proba deducției."
+  ],
+  [
+   "Ionuț și-a lustruit pantofii și și-a pus cămașa albă. Cum e el?",
+   "grijuliu",
+   [
+    "leneș",
+    "neatent",
+    "dezordonat"
+   ],
+   "Se pregătește cu grijă."
+  ],
+  [
+   "Bunica pune pe masă șase farfurii și șase pahare. Ce deduci?",
+   "vor mânca șase persoane",
+   [
+    "bunica mănâncă singură",
+    "nu va mânca nimeni azi",
+    "bunica vinde farfurii la piață"
+   ],
+   "Numărul farfuriilor e indiciul.",
+   "🍽️"
+  ],
+  [
+   "Un text: „Câinele a început să latre și să dea din coadă la poartă.” Ce deduci?",
+   "a venit cineva cunoscut",
+   [
+    "câinele doarme liniștit",
+    "e noapte și e liniște",
+    "câinele e bolnav și trist"
+   ],
+   "Dă din coadă: e bucuros.",
+   "🐕"
+  ],
+  [
+   "Trei feluri de informații despre un text sunt: spuse direct, deduse și...",
+   "inventate",
+   [
+    "desenate",
+    "cântate",
+    "numărate pe degete"
+   ],
+   "Inventatele nu au indicii."
+  ],
+  [
+   "Concluzia vine de obicei...",
+   "după ce am citit tot textul",
+   [
+    "înainte de titlu",
+    "la primul cuvânt",
+    "înainte să deschidem cartea"
+   ],
+   "Punem totul cap la cap."
+  ],
+  [
+   "Autorul ne spune mereu totul despre personaje.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Unele lucruri le lasă cititorului."
+  ],
+  [
+   "Care propoziție este o predicție?",
+   "Cred că Dan va câștiga cursa.",
+   [
+    "Dan a câștigat cursa de ieri.",
+    "Dan aleargă foarte repede.",
+    "Dan are adidași roșii, noi."
+   ],
+   "Predicția spune ce va urma."
+  ],
+  [
+   "Care propoziție este o concluzie?",
+   "Deci, prietenia ne face mai puternici.",
+   [
+    "Cred că Ana va veni mâine la noi.",
+    "Ana are o pisică albă și pufoasă.",
+    "Ana a venit ieri de la bunici."
+   ],
+   "Începe cu „deci”."
+  ]
+ ],
+ "normal": [
+  [
+   "Unde merge Ionuț în ziua cea mare? Indicii: cămașa albă, cântecul repetat, „Vei cânta minunat!”",
+   "să cânte în fața unor oameni",
+   [
+    "la o plimbare cu bicicleta",
+    "la piață, după pâine",
+    "la dentist, pentru un control"
+   ],
+   "Leagă toate indiciile."
+  ],
+  [
+   "Care este concluzia potrivită pentru „Ziua cea mare”?",
+   "Pregătirea ne ajută să trecem peste emoții.",
+   [
+    "Cămașa albă aduce mereu diplome la concursuri.",
+    "Dimineața nu trebuie să mâncăm nimic.",
+    "Pantofii lustruiți ne fac cântăreți buni."
+   ],
+   "Ea adună tot textul."
+  ],
+  [
+   "De ce e greșită concluzia „Dimineața nu trebuie să mâncăm”?",
+   "ia un detaliu, nu tot textul",
+   [
+    "e mult prea scurtă pentru o concluzie",
+    "nu începe cu cuvântul „deci”",
+    "e scrisă cu litere mici, nu mari"
+   ],
+   "Concluzia privește tot textul."
+  ],
+  [
+   "Ce deducție se sprijină pe indiciul „abia a gustat din cană”?",
+   "Ionuț are emoții.",
+   [
+    "Ionuț iubește laptele.",
+    "Ionuț e bolnav grav.",
+    "Ionuț nu are cană."
+   ],
+   "Emoțiile taie pofta."
+  ],
+  [
+   "Ce indiciu arată că Ionuț e grijuliu?",
+   "și-a lustruit pantofii",
+   [
+    "abia a gustat din cană",
+    "mama l-a mângâiat",
+    "s-a trezit"
+   ],
+   "Se pregătește atent."
+  ],
+  [
+   "Ce indiciu arată că Ionuț va cânta?",
+   "repetă în gând un cântec",
+   [
+    "și-a pus cămașa albă",
+    "abia a mâncat la micul dejun",
+    "s-a trezit înainte de ceas"
+   ],
+   "Cântecul repetat."
+  ],
+  [
+   "Elena închide cartea, oftează și se uită pe geam. Ploaia nu se mai oprește. Ce deduci?",
+   "se plictisește în casă",
+   [
+    "e foarte veselă, afară, la joacă",
+    "e la plajă, la soare",
+    "a câștigat un concurs de citit"
+   ],
+   "Oftatul și ploaia.",
+   "🌧️"
+  ],
+  [
+   "Textul: „Când a intrat Radu, toată clasa a strigat: «La mulți ani!»” Ce deduci?",
+   "e ziua lui Radu",
+   [
+    "Radu e nou în școală",
+    "Radu a întârziat",
+    "Radu pleacă în vacanță"
+   ],
+   "„La mulți ani” e indiciul.",
+   "🎂"
+  ],
+  [
+   "Textul: „Petra a terminat testul prima și a zâmbit mulțumită.” Ce deduci?",
+   "testul i s-a părut ușor",
+   [
+    "nu a scris nimic pe foaie",
+    "a fost foarte tristă după test",
+    "a uitat pixul acasă"
+   ],
+   "Zâmbetul mulțumit."
+  ],
+  [
+   "Textul: „Lumina se aprindea pe rând în casele satului.” Când se petrece?",
+   "seara",
+   [
+    "la prânz",
+    "dimineața la 10",
+    "la amiază"
+   ],
+   "Se aprind luminile.",
+   "🌆"
+  ],
+  [
+   "Textul: „Frunzele galbene foșneau sub pașii copiilor.” Ce anotimp e?",
+   "toamna",
+   [
+    "vara",
+    "iarna",
+    "primăvara"
+   ],
+   "Frunze galbene căzute.",
+   "🍂"
+  ],
+  [
+   "Textul: „Bunicul a scos din șopron sania și a uns tălpicile.” Ce anotimp vine?",
+   "iarna",
+   [
+    "vara",
+    "toamna devreme",
+    "primăvara"
+   ],
+   "Sania e pentru zăpadă.",
+   "🛷"
+  ],
+  [
+   "Textul: „Ghetele lui Matei erau pline de noroi, iar pantalonii rupți la genunchi.” Ce s-a întâmplat?",
+   "a căzut afară, prin noroi",
+   [
+    "a stat toată ziua în casă",
+    "a fost la o nuntă",
+    "a înotat în piscină"
+   ],
+   "Noroiul și genunchiul rupt."
+  ],
+  [
+   "Textul: „Vaza era spartă, iar mingea stătea lângă cioburi.” Cine sau ce a spart vaza?",
+   "mingea",
+   [
+    "vântul",
+    "un fluture",
+    "pisica de la vecini"
+   ],
+   "Mingea e lângă cioburi.",
+   "⚽"
+  ],
+  [
+   "Textul: „Pe zăpadă se vedeau urme mici cu patru degete, care duceau spre pădure.” Ce deduci?",
+   "a trecut un animal spre pădure",
+   [
+    "a trecut un om cu bocanci mari",
+    "a trecut o mașină pe acolo",
+    "nu a trecut nimeni pe zăpadă"
+   ],
+   "Urmele cu patru degete.",
+   "🐾"
+  ],
+  [
+   "Care informație e dedusă din „Maria a intrat cu umbrela udă”?",
+   "A plouat.",
+   [
+    "Maria are umbrelă.",
+    "Maria a intrat în clasă.",
+    "Umbrela e udă."
+   ],
+   "Celelalte sunt spuse direct."
+  ],
+  [
+   "Care informație e spusă direct în „Pufi dormea pe canapea, cu lăbuțele ude”?",
+   "Pufi dormea pe canapea.",
+   [
+    "Pufi a lăsat urmele.",
+    "Pufi a fost afară.",
+    "Pufi a călcat prin noroi."
+   ],
+   "E scrisă chiar în text."
+  ],
+  [
+   "Care informație e inventată pentru textul despre Pufi?",
+   "Pufi are cinci ani.",
+   [
+    "Pufi dormea pe canapea.",
+    "Pufi a lăsat urmele.",
+    "Pufi a fost afară."
+   ],
+   "Nu avem niciun indiciu despre vârstă."
+  ],
+  [
+   "Ce fel de informație e „Doamna Elena iubește florile”?",
+   "dedusă",
+   [
+    "spusă direct",
+    "inventată",
+    "o predicție"
+   ],
+   "Din grija zilnică și vorbele cu trandafirii."
+  ],
+  [
+   "Ce fel de informație e „Vecinii se opreau la gard să privească florile”?",
+   "spusă direct",
+   [
+    "dedusă",
+    "inventată",
+    "o concluzie"
+   ],
+   "E scrisă chiar în text."
+  ],
+  [
+   "Ce fel de informație e „Doamna Elena are un câine”?",
+   "inventată",
+   [
+    "spusă direct",
+    "dedusă",
+    "o concluzie"
+   ],
+   "Textul nu spune și nu sugerează."
+  ],
+  [
+   "Care e concluzia textului despre doamna Elena și Luca?",
+   "Binele făcut aduce bucurie și prietenie.",
+   [
+    "Trandafirii cresc doar seara.",
+    "Vecinii nu au grădini.",
+    "Stropitoarea e cea mai importantă unealtă."
+   ],
+   "Ideea întregului text."
+  ],
+  [
+   "De ce vecinii se opreau să privească florile?",
+   "erau foarte frumoase",
+   [
+    "erau ofilite și uscate",
+    "erau flori de plastic",
+    "nu existau deloc flori"
+   ],
+   "Grija doamnei Elena le făcea frumoase."
+  ],
+  [
+   "Care e diferența dintre deducție și concluzie?",
+   "deducția privește un detaliu, concluzia tot textul",
+   [
+    "deducția privește tot textul, concluzia un detaliu",
+    "deducția și concluzia sunt exact același lucru",
+    "concluzia este de fapt o predicție despre final"
+   ],
+   "Deducția e mică, concluzia e mare."
+  ],
+  [
+   "Ce întrebare te ajută să verifici o deducție?",
+   "„De unde știu?”",
+   [
+    "„Cât e ceasul?”",
+    "„Cine e autorul?”",
+    "„Câte pagini?”"
+   ],
+   "Arătăm indiciul."
+  ],
+  [
+   "Elevul spune: „Ionuț are un câine.” Întrebat „De unde știi?”, nu poate arăta nimic. Ce a făcut?",
+   "a inventat",
+   [
+    "a dedus corect",
+    "a tras o concluzie",
+    "a făcut o predicție bună"
+   ],
+   "Fără indiciu, e invenție."
+  ],
+  [
+   "Ce deduci: „Ana a primit 10 la test și a sunat-o imediat pe mama”?",
+   "Ana e bucuroasă și vrea să împărtășească vestea",
+   [
+    "Ana e supărată pe mama ei",
+    "Ana și-a pierdut telefonul",
+    "Ana nu a dat deloc testul"
+   ],
+   "Vestea bună se spune repede."
+  ],
+  [
+   "Ce deduci: „Copiii vorbeau în șoaptă și mergeau pe vârfuri pe lângă camera bebelușului”?",
+   "bebelușul doarme",
+   [
+    "bebelușul plânge tare",
+    "nu e nimeni acasă",
+    "e o petrecere zgomotoasă"
+   ],
+   "Liniștea e pentru somn.",
+   "👶"
+  ],
+  [
+   "Ce deduci: „Tudor a deschis umbrela, deși nu ploua, și se uita la soare”?",
+   "se apăra de soare",
+   [
+    "ploua tare",
+    "era noapte",
+    "bătea un vânt rece"
+   ],
+   "Umbrela de soare."
+  ],
+  [
+   "Text informativ: „Cămila poate merge zile întregi fără apă prin deșert.” Ce deduci?",
+   "e potrivită pentru deșert",
+   [
+    "trăiește toată viața în apă",
+    "îi este frică de nisip",
+    "bea apă din oră în oră"
+   ],
+   "Rezistă fără apă.",
+   "🐫"
+  ],
+  [
+   "Text informativ: „Urșii polari au blana albă și groasă.” De ce albă?",
+   "ca să nu se vadă pe zăpadă",
+   [
+    "ca să fie la modă, în pădure",
+    "pentru că la ei e mereu vară",
+    "ca să sperie peștii din apă"
+   ],
+   "Se confundă cu zăpada.",
+   "🐻‍❄️"
+  ],
+  [
+   "Text informativ: „Plantele își întorc frunzele spre fereastră.” Ce deduci?",
+   "au nevoie de lumină",
+   [
+    "le e frică de întuneric la noapte",
+    "vor să iasă afară",
+    "nu au nevoie de soare"
+   ],
+   "Caută lumina.",
+   "🪴"
+  ],
+  [
+   "Care e concluzia unui text despre cum albinele polenizează florile?",
+   "Albinele sunt foarte importante pentru plante.",
+   [
+    "Albinele înțeapă mereu pe toată lumea.",
+    "Florile sunt toate galbene.",
+    "Mierea e dulce și bună cu ceai."
+   ],
+   "Ideea întregului text.",
+   "🐝"
+  ],
+  [
+   "Ce deduci: „La finalul meciului, jucătorii roșii plângeau, iar albaștrii săreau de bucurie”?",
+   "au câștigat albaștrii",
+   [
+    "au câștigat roșii",
+    "a fost egal",
+    "nu s-a jucat deloc meciul"
+   ],
+   "Bucuria arată victoria."
+  ],
+  [
+   "Ce deduci: „Mihai și-a uitat caietul acasă. A doua zi și-a făcut o listă pe ușă”?",
+   "vrea să nu mai uite",
+   [
+    "vrea să decoreze ușa",
+    "nu-i pasă de caiet",
+    "a pierdut ușa"
+   ],
+   "Lista îl ajută să-și amintească."
+  ],
+  [
+   "Ce deduci despre Luca, care udă grădina vecinei fără să fie rugat?",
+   "e un vecin bun",
+   [
+    "e un vecin rău",
+    "e foarte leneș",
+    "nu știe ce e grădina"
+   ],
+   "Ajută din proprie inițiativă."
+  ],
+  [
+   "Concluzia: „Deci, ...”. Ce urmează după „deci”?",
+   "ideea întregului text",
+   [
+    "un detaliu oarecare",
+    "titlul textului",
+    "primul cuvânt din text"
+   ],
+   "„Deci” anunță concluzia."
+  ],
+  [
+   "Toți copiii aduc cadouri și baloane la Irina acasă. Ce deduci?",
+   "e o petrecere pentru Irina",
+   [
+    "Irina se mută",
+    "Irina e bolnavă",
+    "e o zi de școală obișnuită"
+   ],
+   "Cadouri și baloane.",
+   "🎈"
+  ],
+  [
+   "„Pe tablă scria: «Test la matematică». Toți copiii repetau tabla înmulțirii.” Ce deduci?",
+   "urmează un test",
+   [
+    "e vacanță",
+    "e ora de muzică",
+    "s-a terminat școala"
+   ],
+   "Repetă înainte de test."
+  ],
+  [
+   "„Ușa frigiderului era deschisă, iar pe jos era o băltoacă de lapte.” Ce deduci?",
+   "s-a vărsat laptele",
+   [
+    "a plouat în bucătărie",
+    "frigiderul e nou",
+    "laptele e în cutie"
+   ],
+   "Băltoaca de lapte."
+  ],
+  [
+   "O deducție bună trebuie să se potrivească cu toate indiciile.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Nu doar cu unul."
+  ],
+  [
+   "Concluzia poate începe cu „în concluzie”.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Ca și „deci”, „așadar”."
+  ],
+  [
+   "Deducția inventează lucruri care nu sunt în text.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Deducția se sprijină pe indicii."
+  ],
+  [
+   "„Prin urmare” anunță...",
+   "o concluzie",
+   [
+    "o predicție",
+    "un titlu",
+    "o întrebare"
+   ],
+   "Ca „deci”."
+  ],
+  [
+   "Ce poți deduce despre un loc din „cădeau ace de brad pe potecă”?",
+   "e o pădure de brazi",
+   [
+    "e o plajă cu nisip",
+    "e un deșert fierbinte",
+    "e un oraș mare, aglomerat"
+   ],
+   "Acele de brad.",
+   "🌲"
+  ],
+  [
+   "Ce poți deduce din „ceasul arăta 7, iar Ionuț se grăbea spre ușă cu ghiozdanul”?",
+   "e dimineață și merge la școală",
+   [
+    "e seară și merge la culcare",
+    "e vacanță și se joacă",
+    "e duminică la prânz, la bunici"
+   ],
+   "Ora și ghiozdanul."
+  ],
+  [
+   "Care deducție NU se potrivește cu „Maria a intrat cu umbrela udă și ghetele pline de apă”?",
+   "A fost o zi însorită.",
+   [
+    "A plouat.",
+    "Maria a fost afară.",
+    "Maria s-a udat la picioare."
+   ],
+   "Umbrela udă arată ploaia."
+  ],
+  [
+   "Doi copii citesc același text. Unul deduce „e frig”, celălalt „e cald”. Cum aflăm cine are dreptate?",
+   "căutăm indiciile în text",
+   [
+    "ascultăm cine vorbește mai tare",
+    "dăm cu banul",
+    "votăm în clasă"
+   ],
+   "Proba „De unde știu?”."
+  ],
+  [
+   "Ce deduci: „Radu a deschis frigiderul, a oftat și l-a închis la loc, gol”?",
+   "Radu e flămând și nu are ce mânca",
+   [
+    "Radu e sătul după masă",
+    "frigiderul e plin de bunătăți",
+    "Radu caută o jucărie"
+   ],
+   "Frigiderul gol și oftatul."
+  ],
+  [
+   "Ce deduci: „Copiii au intrat în sală în vârful picioarelor, vorbind în șoaptă printre rafturi”?",
+   "sunt la bibliotecă",
+   [
+    "sunt pe stadion",
+    "sunt la un concert rock",
+    "sunt în curtea școlii"
+   ],
+   "Rafturi și liniște.",
+   "📚"
+  ],
+  [
+   "Ce deduci: „Sara a pus termometrul și s-a întors în pat, sub plapumă”?",
+   "Sara e bolnavă",
+   [
+    "Sara pleacă la școală",
+    "Sara se joacă afară",
+    "Sara face o prăjitură"
+   ],
+   "Termometrul e indiciul.",
+   "🤒"
+  ],
+  [
+   "Ce deduci: „Mașinile claxonau, iar oamenii se grăbeau printre blocuri înalte”?",
+   "e într-un oraș mare",
+   [
+    "e într-un sat liniștit",
+    "e în mijlocul pădurii",
+    "e pe o insulă pustie"
+   ],
+   "Blocuri și mașini.",
+   "🏙️"
+  ],
+  [
+   "Ce deduci: „Florin a primit un cățel și nu se mai dezlipea de el”?",
+   "Florin e foarte bucuros de cățel",
+   [
+    "Florin nu vrea cățelul",
+    "Florin are alergie",
+    "Florin e supărat"
+   ],
+   "Nu se dezlipește de el."
+  ],
+  [
+   "Ce fel de informație e „Ionuț a mers la un concurs”, din textul „Ziua cea mare”?",
+   "dedusă",
+   [
+    "spusă direct",
+    "inventată",
+    "o predicție"
+   ],
+   "Din diplomă și cântec."
+  ],
+  [
+   "Care cuvânt NU începe o concluzie?",
+   "cred că",
+   [
+    "deci",
+    "așadar",
+    "în concluzie"
+   ],
+   "„Cred că” e pentru predicții."
+  ],
+  [
+   "Concluzia textului „Maria cu umbrela udă” ar fi o informație despre...",
+   "tot ce s-a întâmplat, pe scurt",
+   [
+    "un singur cuvânt din text",
+    "numele autorului",
+    "culoarea umbrelei"
+   ],
+   "Concluzia adună tot."
+  ],
+  [
+   "Ce deduci: „Pe tabla curată, Vlad a scris singur data și a șters băncile”?",
+   "Vlad e de serviciu",
+   [
+    "Vlad e nou în clasă",
+    "Vlad nu vine la școală",
+    "Vlad a stricat tabla"
+   ],
+   "Ce face elevul de serviciu."
+  ]
+ ],
+ "greu": [
+  [
+   "Care deducție are cel mai puternic indiciu? „Dan avea mâinile pătate de vopsea verde.”",
+   "Dan a pictat ceva verde.",
+   [
+    "Dan iubește foarte mult broaștele.",
+    "Dan e bolnav și trebuie la doctor.",
+    "Dan a mâncat salată verde la prânz."
+   ],
+   "Vopseaua e indiciul direct."
+  ],
+  [
+   "Care deducție nu se poate dovedi cu textul „Ana a deschis fereastra și și-a făcut vânt cu un caiet”?",
+   "Ana are o soră mai mare.",
+   [
+    "Anei îi este cald în cameră.",
+    "În cameră e zăpușeală, e prea cald.",
+    "Ana caută puțin aer proaspăt."
+   ],
+   "Nu avem indicii despre frați."
+  ],
+  [
+   "Text: „Vasile a ajuns la gară cu sufletul la gură. Trenul tocmai pleca.” Ce deduci?",
+   "a alergat și aproape a pierdut trenul",
+   [
+    "a venit cu o oră mai devreme decât trebuia",
+    "nu voia deloc să plece cu trenul",
+    "a dormit toată noaptea în gară"
+   ],
+   "„Cu sufletul la gură”: alergase.",
+   "🚆"
+  ],
+  [
+   "Text: „Copacul era plin de mere roșii, iar coșurile de sub el erau goale.” Ce deduci?",
+   "merele încă nu au fost culese",
+   [
+    "merele au fost mâncate de oameni",
+    "e iarnă și ninge peste copac",
+    "copacul e uscat de mult timp"
+   ],
+   "Coșurile goale.",
+   "🍎"
+  ],
+  [
+   "Text: „La întoarcerea din vacanță, Ilinca avea pielea bronzată și o scoică în buzunar.” Unde a fost?",
+   "la mare",
+   [
+    "la munte, la schi",
+    "la bunici, la oraș",
+    "într-o peșteră"
+   ],
+   "Bronzul și scoica.",
+   "🐚"
+  ],
+  [
+   "Text: „Grădinarul s-a uitat la cer, a strâns uneltele și a acoperit răsadurile.” Ce deduci?",
+   "se apropie o ploaie sau o furtună",
+   [
+    "va fi o zi senină, cu soare",
+    "grădinarul pleacă în vacanță la mare",
+    "grădinarul nu mai are ce face azi"
+   ],
+   "Acoperă răsadurile."
+  ],
+  [
+   "Text: „Vulpea a sărit, dar n-a ajuns la struguri. A plecat spunând că sunt acri.” Ce deduci?",
+   "se preface că nu-i pasă",
+   [
+    "strugurii erau chiar acri",
+    "vulpea nu voia struguri deloc",
+    "vulpea a mâncat strugurii"
+   ],
+   "Nu a reușit, așa că se scuză.",
+   "🍇"
+  ],
+  [
+   "Care concluzie se potrivește fabulei cu vulpea și strugurii?",
+   "Când nu reușim, nu e bine să ne prefacem.",
+   [
+    "Strugurii sunt mereu acri, oricând.",
+    "Vulpile nu pot sări deloc în sus.",
+    "Toamna e cel mai frumos anotimp."
+   ],
+   "Ideea întregului text."
+  ],
+  [
+   "Text: „Greierele a cântat toată vara. Iarna a bătut la ușa furnicii, tremurând de foame.” Ce deduci?",
+   "greierele nu și-a strâns provizii",
+   [
+    "greierele avea foarte multă mâncare",
+    "furnica era leneșă și nu muncea",
+    "iarna a fost caldă, ca vara"
+   ],
+   "Foamea arată lipsa proviziilor.",
+   "🦗"
+  ],
+  [
+   "Care e concluzia fabulei cu greierele și furnica?",
+   "Cine muncește la timp nu duce lipsă.",
+   [
+    "Greierele cântă foarte frumos vara.",
+    "Iarna e mereu friguroasă.",
+    "Furnica are o ușă de lemn."
+   ],
+   "Ideea întregului text.",
+   "🐜"
+  ],
+  [
+   "Pune în ordine: (1) concluzia, (2) citesc textul, (3) găsesc indicii, (4) deduc detalii.",
+   "2, 3, 4, 1",
+   [
+    "1, 2, 3, 4",
+    "3, 2, 1, 4",
+    "4, 3, 2, 1"
+   ],
+   "Citim, căutăm indicii, deducem, apoi concluzionăm."
+  ],
+  [
+   "Care afirmație despre deducție e adevărată?",
+   "se sprijină pe indicii și pe ce știm din viață",
+   [
+    "e o presupunere despre ce va urma",
+    "nu are nevoie de niciun text",
+    "e mereu scrisă cuvânt cu cuvânt în text"
+   ],
+   "Text + experiență."
+  ],
+  [
+   "Care afirmație despre concluzie e falsă?",
+   "privește un singur detaliu",
+   [
+    "adună tot ce am aflat din text",
+    "poate începe cu „deci” sau „așadar”",
+    "vine după ce am citit tot textul"
+   ],
+   "Concluzia privește întregul."
+  ],
+  [
+   "Elevul: „Concluzia: Ionuț poartă cămașă albă.” Ce e greșit?",
+   "e un detaliu, nu ideea întregului text",
+   [
+    "e prea lungă pentru o concluzie",
+    "nu e scrisă nicăieri în text",
+    "e de fapt o predicție despre final"
+   ],
+   "Concluzia adună totul."
+  ],
+  [
+   "Elevul: „Deduc că Ionuț va lua premiul.” Ce a făcut de fapt?",
+   "o predicție",
+   [
+    "o deducție",
+    "o concluzie",
+    "o informație spusă direct"
+   ],
+   "Privește viitorul."
+  ],
+  [
+   "Elevul: „Ionuț e emoționat. De unde știu? Așa cred eu.” Ce lipsește?",
+   "indiciul din text",
+   [
+    "titlul textului",
+    "o concluzie",
+    "o predicție"
+   ],
+   "Proba cere indicii."
+  ],
+  [
+   "Text: „Cristi a pus cheia sub preș și a plecat cu rucsacul în spate.” Ce deduci?",
+   "cineva va veni și va avea nevoie de cheie",
+   [
+    "Cristi a pierdut cheia pe drum",
+    "Cristi nu are casă, stă pe stradă",
+    "Cristi a uitat rucsacul acasă"
+   ],
+   "Cheia lăsată pentru altcineva."
+  ],
+  [
+   "Text: „Pisica stătea nemișcată lângă o gaură din perete, cu ochii mari.” Ce deduci?",
+   "pândește un șoarece",
+   [
+    "doarme adânc",
+    "se uită la televizor",
+    "s-a speriat de un câine"
+   ],
+   "Pânda la gaură.",
+   "🐈"
+  ],
+  [
+   "Text: „Vântul a smuls acoperișul magaziei, iar crengile zăceau pe drum.” Ce s-a întâmplat?",
+   "a fost o furtună puternică",
+   [
+    "a fost o zi liniștită, cu soare",
+    "a nins ușor toată noaptea",
+    "a fost un cutremur foarte mic"
+   ],
+   "Indiciile arată vântul puternic."
+  ],
+  [
+   "Text: „Mama a găsit pe masă o felicitare făcută de mână și un buchet de flori de câmp.” Ce deduci?",
+   "copiii i-au pregătit o surpriză",
+   [
+    "mama și-a cumpărat singură flori",
+    "florile au crescut singure pe masă",
+    "tata a uitat flori pe masă"
+   ],
+   "Făcută de mână.",
+   "💐"
+  ],
+  [
+   "Ce trei lucruri pot fi spuse despre un text?",
+   "spuse direct, deduse, inventate",
+   [
+    "titlu, autor, preț, editură",
+    "început, mijloc, sfârșit",
+    "rime, strofe, versuri, titlu"
+   ],
+   "Trei feluri de informații."
+  ],
+  [
+   "„Ionuț a primit o diplomă.” E spusă direct, dedusă sau inventată?",
+   "spusă direct",
+   [
+    "dedusă",
+    "inventată",
+    "o predicție"
+   ],
+   "Textul spune: „cu o diplomă în mână”."
+  ],
+  [
+   "„Ionuț a cântat bine.” E spusă direct, dedusă sau inventată?",
+   "dedusă",
+   [
+    "spusă direct",
+    "inventată",
+    "o predicție"
+   ],
+   "Din diplomă și zâmbet."
+  ],
+  [
+   "„Ionuț a cântat la pian.” E spusă direct, dedusă sau inventată?",
+   "inventată",
+   [
+    "spusă direct",
+    "dedusă",
+    "o concluzie"
+   ],
+   "Textul spune că a cântat, nu că a cântat la pian."
+  ],
+  [
+   "Text informativ: „Toamna, veverița ascunde nuci în scorburi și în pământ.” Ce deduci?",
+   "își face provizii pentru iarnă",
+   [
+    "vrea să planteze o pădure",
+    "se joacă de-a v-ați ascunselea",
+    "nu-i plac nucile"
+   ],
+   "Ca ariciul, se pregătește.",
+   "🐿️"
+  ],
+  [
+   "Concluzia comună pentru textele despre arici și veveriță:",
+   "Animalele se pregătesc pentru iarnă.",
+   [
+    "Toate animalele dorm iarna, fără excepție.",
+    "Veverițele sunt mai bune decât aricii.",
+    "Ariciul fură nucile veveriței."
+   ],
+   "Ideea comună."
+  ],
+  [
+   "Text: „În fiecare dimineață, Paul ducea pâine bătrânei din vecini.” Ce deduci despre Paul?",
+   "e milos și îi pasă de alții",
+   [
+    "e leneș și nu vrea să ajute",
+    "e supărat pe bătrâna vecină",
+    "nu mănâncă niciodată pâine"
+   ],
+   "Ajută zilnic."
+  ],
+  [
+   "Text: „Bătrâna i-a dat lui Paul un borcan cu dulceață.” De ce?",
+   "ca să-i mulțumească",
+   [
+    "ca să-l pedepsească",
+    "din greșeală",
+    "ca să scape de borcan"
+   ],
+   "Recunoștința."
+  ],
+  [
+   "Care concluzie se potrivește textului cu Paul și bătrâna?",
+   "Ajutorul dat cu drag e prețuit.",
+   [
+    "Dulceața este foarte dulce.",
+    "Pâinea se cumpără doar dimineața.",
+    "Toți bătrânii au borcane."
+   ],
+   "Ideea întregului text."
+  ],
+  [
+   "Deducția „Pufi a lăsat urmele” se sprijină pe două indicii. Care?",
+   "urmele duc spre canapea și Pufi are lăbuțele ude",
+   [
+    "covorul e alb, iar canapeaua e foarte moale",
+    "Pufi doarme adânc și este un cățel mic",
+    "urmele sunt mari, iar covorul e foarte curat"
+   ],
+   "Ambele indicii leagă urmele de Pufi."
+  ],
+  [
+   "Ce ar face deducția despre Pufi mai puțin sigură?",
+   "o pisică cu labele ude lângă el",
+   [
+    "culoarea albă a covorului",
+    "canapeaua moale și curată",
+    "faptul că Pufi doarme adânc"
+   ],
+   "Ar exista încă un posibil vinovat."
+  ],
+  [
+   "Ce indiciu ar arăta că Maria NU s-a udat de ploaie, ci de la stropitoare?",
+   "umbrela e uscată, doar ghetele ude",
+   [
+    "umbrela ei, udă leoarcă",
+    "ghetele ei pline de apă",
+    "ploaia care bate afară"
+   ],
+   "Umbrela uscată schimbă deducția."
+  ],
+  [
+   "Text: „Ușa clasei era încuiată, iar pe ea scria: «Excursie la muzeu».” Unde sunt elevii?",
+   "la muzeu",
+   [
+    "în clasă",
+    "acasă, bolnavi",
+    "la piscină"
+   ],
+   "Anunțul de pe ușă.",
+   "🏛️"
+  ],
+  [
+   "Text: „Toată noaptea s-a auzit tunând. Dimineața, curtea era plină de bălți.” Ce s-a întâmplat noaptea?",
+   "a plouat cu tunete",
+   [
+    "a nins liniștit",
+    "a fost secetă",
+    "a fost o petrecere"
+   ],
+   "Tunetele și bălțile."
+  ],
+  [
+   "Care deducție e greșită? „Elena a terminat de citit cartea și a plâns la final.”",
+   "Cartea a fost plictisitoare.",
+   [
+    "Finalul a mișcat-o.",
+    "Cartea a emoționat-o.",
+    "Elena a citit până la capăt."
+   ],
+   "Plânsul arată emoție, nu plictiseală."
+  ],
+  [
+   "Text: „Clopoțelul a sunat, iar copiii au ieșit în fugă în curte, cu mingea.” Ce deduci?",
+   "a început pauza",
+   [
+    "a început ora de română",
+    "s-a terminat anul",
+    "copiii pleacă acasă cu autobuzul"
+   ],
+   "Ies în curte cu mingea.",
+   "🔔"
+  ],
+  [
+   "Text: „Ana a găsit sub brad o cutie cu numele ei.” Ce deduci?",
+   "e Crăciunul și a primit un cadou",
+   [
+    "e ziua școlii și primește diplomă",
+    "e vară și Ana e la mare",
+    "Ana și-a pierdut o cutie veche"
+   ],
+   "Bradul și cutia.",
+   "🎄"
+  ],
+  [
+   "Concluzia unui text despre poluarea râului: „Fabrica aruncă deșeuri, peștii mor, oamenii se îmbolnăvesc.”",
+   "Trebuie să protejăm apele.",
+   [
+    "Peștii sunt mici și repezi.",
+    "Fabricile sunt mari și înalte.",
+    "Râul curge spre mare."
+   ],
+   "Ideea care reiese din tot."
+  ],
+  [
+   "De ce e greșită concluzia „Toate animalele dorm iarna” la textul despre arici?",
+   "textul vorbește doar despre arici",
+   [
+    "e mult prea scurtă",
+    "nu începe cu „deci”",
+    "textul nu are niciun arici"
+   ],
+   "Nu generalizăm fără indicii."
+  ],
+  [
+   "Care e diferența dintre informația dedusă și cea inventată?",
+   "dedusa are indicii, inventata nu",
+   [
+    "inventata are indicii, dedusa nu",
+    "nu e nicio diferență între ele",
+    "dedusa e mereu scrisă în text"
+   ],
+   "Indiciile fac diferența."
+  ],
+  [
+   "Text: „Cosmin a desenat un soare și o casă. A scris dedesubt: «Pentru mama».” Ce deduci?",
+   "desenul e un cadou pentru mama",
+   [
+    "Cosmin nu știe deloc să deseneze",
+    "desenul e pentru doamna învățătoare",
+    "mama a desenat soarele și casa"
+   ],
+   "Dedicația e indiciul."
+  ],
+  [
+   "Text: „Bebelușul plângea, iar mama încălzea laptele.” Ce deduci?",
+   "bebelușului îi e foame",
+   [
+    "bebelușul râde",
+    "laptele e pentru pisică",
+    "mama e supărată"
+   ],
+   "Laptele încălzit."
+  ],
+  [
+   "Ce faci dacă două indicii duc la deducții diferite?",
+   "caut mai multe indicii în text",
+   [
+    "aleg una la întâmplare",
+    "inventez o a treia deducție",
+    "renunț la text și nu mai citesc"
+   ],
+   "Mai multe indicii, mai multă siguranță."
+  ],
+  [
+   "Text: „Vânzătorul a lipit pe ușă un bilet: «Revin în 10 minute».” Ce deduci?",
+   "magazinul e închis pentru puțin timp",
+   [
+    "magazinul s-a închis pentru totdeauna",
+    "vânzătorul e chiar acum în magazin",
+    "magazinul e nou și se deschide azi"
+   ],
+   "Biletul spune că revine."
+  ],
+  [
+   "Text: „Pe pervaz era un pahar cu apă și o periuță de pictură.” Ce deduci?",
+   "cineva a pictat cu acuarele",
+   [
+    "cineva s-a spălat pe dinți la geam",
+    "cineva a băut un ceai fierbinte",
+    "cineva a plantat o floare în pahar"
+   ],
+   "Periuța de pictură.",
+   "🎨"
+  ],
+  [
+   "Care concluzie e prea largă pentru „Luca a ajutat-o pe doamna Elena”?",
+   "Toți copiii udă grădini.",
+   [
+    "Ajutorul aduce prietenie.",
+    "E bine să-i ajuți pe vecini.",
+    "Faptele bune sunt răsplătite."
+   ],
+   "Nu putem spune despre toți."
+  ],
+  [
+   "Care pereche e corectă?",
+   "deducție – detaliu ascuns",
+   [
+    "concluzie – un detaliu",
+    "predicție – ce s-a întâmplat",
+    "deducție – ce va urma"
+   ],
+   "Deducția descoperă un detaliu."
+  ],
+  [
+   "Care pereche e greșită?",
+   "predicție – ce e ascuns acum",
+   [
+    "predicție – ce va urma",
+    "concluzie – ideea întregului",
+    "deducție – din indicii"
+   ],
+   "Predicția privește viitorul."
+  ],
+  [
+   "Text: „Lacul era acoperit de gheață groasă, iar copiii alunecau râzând.” Ce deduci?",
+   "e iarnă și copiii patinează",
+   [
+    "e vară și copiii înoată",
+    "lacul e secat",
+    "copiii sunt triști"
+   ],
+   "Gheață groasă și alunecat.",
+   "⛸️"
+  ],
+  [
+   "Text: „La ora 12, cartofii erau puși pe foc, iar mama tăia salata.” Ce deduci?",
+   "se pregătește prânzul",
+   [
+    "se pregătește micul dejun",
+    "nu va mânca nimeni",
+    "e miezul nopții"
+   ],
+   "Ora 12 și gătitul."
+  ],
+  [
+   "Care deducție NU se sprijină pe textul „Dorel a câștigat la șah și a dat mâna cu adversarul”?",
+   "Dorel are un frate mai mic.",
+   [
+    "Dorel e un jucător bun.",
+    "Dorel e sportiv și politicos.",
+    "Dorel știe regulile șahului."
+   ],
+   "Despre frați nu avem indicii.",
+   "♟️"
+  ],
+  [
+   "Text: „Toți elevii aveau ochelari de soare și pălării. Autocarul oprea lângă dune.” Unde sunt?",
+   "la mare, pe plajă",
+   [
+    "la munte, pe pârtie",
+    "într-o peșteră",
+    "la cinema"
+   ],
+   "Dunele de nisip și soarele."
+  ],
+  [
+   "Care concluzie e potrivită pentru: „Mihai a exersat zilnic la vioară. La serbare a cântat fără greșeală.”",
+   "Exercițiul zilnic aduce reușita.",
+   [
+    "Vioara e un instrument mic.",
+    "Serbările sunt lungi.",
+    "Mihai are o vioară maro."
+   ],
+   "Ideea întregului text.",
+   "🎻"
+  ],
+  [
+   "Care concluzie e potrivită pentru: „Ilinca a mințit-o pe mama. Apoi s-a simțit rău și i-a spus adevărul.”",
+   "Adevărul spus ne liniștește.",
+   [
+    "Mama e înaltă.",
+    "Ilinca are păr lung.",
+    "Seara e liniște."
+   ],
+   "Ideea întregului text."
+  ],
+  [
+   "Text: „Bogdan a ascuns biletul în buzunar și s-a înroșit când l-a întrebat profesoara.” Ce deduci?",
+   "biletul e ceva ce nu voia să arate",
+   [
+    "Bogdan nu are buzunare",
+    "biletul e o diplomă",
+    "profesoara a scris biletul"
+   ],
+   "Înroșirea e indiciul."
+  ],
+  [
+   "De ce e importantă proba „De unde știu?”?",
+   "ne ferește să inventăm",
+   [
+    "ne face să citim mai repede",
+    "ne ajută să scriem frumos",
+    "ne dă un titlu nou"
+   ],
+   "Arătăm indiciul."
+  ],
+  [
+   "Text: „Lângă ușă stăteau trei perechi de pantofi mici și una mare.” Ce deduci?",
+   "în casă sunt trei copii și un adult",
+   [
+    "în casă nu stă nimeni",
+    "în casă e doar un copil",
+    "sunt pantofi de vânzare"
+   ],
+   "Mărimea pantofilor e indiciul."
+  ]
+ ]
+}

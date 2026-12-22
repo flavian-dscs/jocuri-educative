@@ -1,0 +1,1600 @@
+{
+ "id": "4-muzica-improvizam-melodii",
+ "titlu": "Inventăm mici melodii",
+ "clasa": 4,
+ "materie": "muzica",
+ "usor": [
+  [
+   "Ce înseamnă să improvizezi?",
+   "să inventezi muzica pe loc",
+   [
+    "să citești o melodie scrisă",
+    "să cânți doar refrenul",
+    "să copiezi un cântec cunoscut"
+   ],
+   "Improvizația e muzică inventată pe loc.",
+   "💡"
+  ],
+  [
+   "Cel care inventează și scrie muzică se numește...",
+   "compozitor",
+   [
+    "dirijor de orchestră",
+    "spectator",
+    "coregraf"
+   ],
+   "Azi devii compozitor!",
+   "✍️"
+  ],
+  [
+   "O bucățică scurtă de melodie, care se repetă, se numește...",
+   "motiv",
+   [
+    "refren",
+    "portativ",
+    "măsură"
+   ],
+   "Melodia se construiește din motive."
+  ],
+  [
+   "O parte de melodie, ca o propoziție, se numește...",
+   "frază muzicală",
+   [
+    "notă lungă",
+    "cheie sol",
+    "pauză de pătrime"
+   ],
+   "Fraza e ca o propoziție."
+  ],
+  [
+   "De ce repetăm motivul?",
+   "ca să-l ținem minte",
+   [
+    "ca să fie plictisitor",
+    "ca să umplem timpul",
+    "ca să greșim mai puțin la scris"
+   ],
+   "Repetarea ajută urechea."
+  ],
+  [
+   "De ce schimbăm puțin motivul?",
+   "ca să fie interesant",
+   [
+    "ca să-l uităm repede",
+    "ca să fie mai greu de cântat",
+    "ca să nu mai sune deloc"
+   ],
+   "Schimbarea aduce ceva nou."
+  ],
+  [
+   "Cât ține împreună perechea de optimi, ti-ti?",
+   "un timp",
+   [
+    "jumătate de timp",
+    "doi timpi",
+    "patru timpi"
+   ],
+   "Fiecare optime: jumătate de timp."
+  ],
+  [
+   "Cât ține pătrimea?",
+   "un timp",
+   [
+    "doi timpi",
+    "jumătate de timp",
+    "patru timpi"
+   ],
+   "Ta: un timp."
+  ],
+  [
+   "Cât ține doimea?",
+   "doi timpi",
+   [
+    "un timp",
+    "patru timpi",
+    "jumătate de timp"
+   ],
+   "Ta-a: doi timpi."
+  ],
+  [
+   "Unde stă nota sol pe portativ?",
+   "pe linia a doua",
+   [
+    "pe linia întâi",
+    "în spațiul al doilea",
+    "pe linia a treia"
+   ],
+   "Cheia sol pornește de acolo."
+  ],
+  [
+   "Unde stă nota mi pe portativ?",
+   "pe linia întâi",
+   [
+    "pe linia a doua",
+    "în spațiul întâi",
+    "sub portativ"
+   ],
+   "Mi stă pe linia de jos."
+  ],
+  [
+   "Unde stă nota la pe portativ?",
+   "în spațiul al doilea",
+   [
+    "pe linia a doua",
+    "pe linia a treia",
+    "în spațiul întâi"
+   ],
+   "Deasupra lui sol."
+  ],
+  [
+   "Unde stă nota do de jos?",
+   "pe prima linie suplimentară",
+   [
+    "pe linia întâi a portativului",
+    "în spațiul întâi",
+    "pe linia a doua"
+   ],
+   "Sub portativ."
+  ],
+  [
+   "Avem voie să folosim sol, mi și la. Ce notă NU folosim?",
+   "fa",
+   [
+    "sol",
+    "mi",
+    "la"
+   ],
+   "Fa nu e în grup."
+  ],
+  [
+   "Ce sunete lăsăm deoparte din grupul celor cinci sunete?",
+   "fa și si",
+   [
+    "do și re",
+    "mi și sol",
+    "sol și la"
+   ],
+   "Grupul: do, re, mi, sol, la."
+  ],
+  [
+   "Grupul celor cinci sunete este...",
+   "do, re, mi, sol, la",
+   [
+    "do, re, mi, fa, sol",
+    "re, mi, fa, sol, la",
+    "do, mi, fa, si, la"
+   ],
+   "Fără fa și si."
+  ],
+  [
+   "De ce sună bine împreună do, re, mi, sol, la?",
+   "între ele nu sunt semitonuri",
+   [
+    "sunt toate scrise pe linii",
+    "sunt toate scrise în spații",
+    "sunt cele mai joase note ale pianului"
+   ],
+   "De aceea sună bine oricum le-am așeza."
+  ],
+  [
+   "Pe ce notă se oprește, de obicei, întrebarea muzicală?",
+   "sol",
+   [
+    "do",
+    "re",
+    "fa"
+   ],
+   "Pe sol melodia rămâne în aer."
+  ],
+  [
+   "Pe ce notă se termină răspunsul, ca să sune încheiat?",
+   "do",
+   [
+    "sol",
+    "re",
+    "la"
+   ],
+   "Pe do melodia se odihnește."
+  ],
+  [
+   "Un răspuns care se termină pe do sună...",
+   "încheiat",
+   [
+    "neterminat",
+    "greșit",
+    "ca o întrebare"
+   ],
+   "Ca o propoziție cu punct."
+  ],
+  [
+   "Un răspuns care se termină pe re sună...",
+   "neterminat",
+   [
+    "încheiat",
+    "perfect",
+    "ca un final"
+   ],
+   "Parcă mai are ceva de spus."
+  ],
+  [
+   "Când melodia urcă, mâna...",
+   "urcă",
+   [
+    "coboară",
+    "stă pe loc",
+    "bate din palme"
+   ],
+   "Mișcarea arată melodia.",
+   "⬆️"
+  ],
+  [
+   "Când melodia coboară, mâna...",
+   "coboară",
+   [
+    "urcă",
+    "stă pe loc",
+    "se ascunde"
+   ],
+   "Mâna urmează melodia.",
+   "⬇️"
+  ],
+  [
+   "În jocul corpul-portativ, unde punem mâinile la do?",
+   "pe genunchi",
+   [
+    "pe cap",
+    "pe umeri",
+    "pe talie"
+   ],
+   "Do e cel mai jos.",
+   "🦵"
+  ],
+  [
+   "În jocul corpul-portativ, unde punem mâinile la mi?",
+   "pe talie",
+   [
+    "pe genunchi",
+    "pe umeri",
+    "pe cap"
+   ],
+   "Mi e între do și sol."
+  ],
+  [
+   "În jocul corpul-portativ, unde punem mâinile la sol?",
+   "pe umeri",
+   [
+    "pe talie",
+    "pe cap",
+    "pe genunchi"
+   ],
+   "Sol e mai sus.",
+   "💪"
+  ],
+  [
+   "În jocul corpul-portativ, unde punem mâinile la la?",
+   "pe cap",
+   [
+    "pe umeri",
+    "pe talie",
+    "pe genunchi"
+   ],
+   "La e cel mai sus.",
+   "🙆"
+  ],
+  [
+   "Cu ce putem scrie melodii, în afară de caiet?",
+   "cu un program pe calculator",
+   [
+    "cu un microfon fără sunet",
+    "cu o radieră de creion",
+    "cu un pix fără pastă"
+   ],
+   "Un program de scris note.",
+   "💻"
+  ],
+  [
+   "Programul de pe calculator cântă...",
+   "exact ce am scris",
+   [
+    "ce vrea el",
+    "doar melodii celebre",
+    "doar la tobe"
+   ],
+   "Așa auzim greșelile."
+  ],
+  [
+   "Pe calculator, după ce am așezat notele, ce facem?",
+   "le ascultăm și schimbăm ce nu ne place",
+   [
+    "le ștergem imediat pe toate",
+    "nu le mai ascultăm deloc",
+    "închidem programul fără să salvăm"
+   ],
+   "Apoi salvăm."
+  ],
+  [
+   "La final, melodia de pe calculator o...",
+   "salvăm",
+   [
+    "ștergem",
+    "uităm",
+    "stricăm"
+   ],
+   "Ca să o putem asculta mai târziu.",
+   "💾"
+  ],
+  [
+   "Pe calculator putem alege instrumentul care cântă.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Pian, flaut, vioară..."
+  ],
+  [
+   "Improvizația înseamnă harababură.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Ne ascultăm, intrăm pe rând, păstrăm timpii."
+  ],
+  [
+   "O melodie se poate îmbunătăți oricând.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Ascultăm și schimbăm ce nu ne place."
+  ],
+  [
+   "Ritmul dat este ta, ta, ti-ti, ta. Câte note scriem?",
+   "5",
+   [
+    "4",
+    "6",
+    "3"
+   ],
+   "Ta, ta, ti, ti, ta."
+  ],
+  [
+   "Ritmul ta, ta, ti-ti, ta are câți timpi?",
+   "4",
+   [
+    "5",
+    "3",
+    "6"
+   ],
+   "1 + 1 + 1 + 1."
+  ],
+  [
+   "Când ritmul este dat, ce avem voie să schimbăm?",
+   "înălțimile notelor",
+   [
+    "numărul de timpi",
+    "duratele notelor",
+    "numărul de note din ritm"
+   ],
+   "Ritmul rămâne la fel."
+  ],
+  [
+   "În măsura de doi pătrimi, fiecare măsură are...",
+   "doi timpi",
+   [
+    "patru timpi",
+    "trei timpi",
+    "un timp"
+   ],
+   "2/4: doi timpi."
+  ],
+  [
+   "Care melodie e mai ușor de cântat?",
+   "una cu pași mici și un salt mic",
+   [
+    "una numai cu salturi mari",
+    "una fără nicio notă vecină",
+    "una care sare mereu de jos până sus"
+   ],
+   "Pașii mici sunt cântabili."
+  ],
+  [
+   "Pașii mici sunt între note...",
+   "vecine",
+   [
+    "foarte depărtate",
+    "cu același nume",
+    "de pe aceeași linie"
+   ],
+   "Do-re, re-mi sunt pași."
+  ],
+  [
+   "Când improvizăm împreună, intrăm...",
+   "pe rând",
+   [
+    "toți deodată, fără să ascultăm",
+    "la întâmplare",
+    "doar la sfârșit"
+   ],
+   "Așa iese muzică, nu gălăgie."
+  ],
+  [
+   "În jocul ecoului, ce schimbăm în fraza colegului?",
+   "o singură notă",
+   [
+    "toate notele",
+    "ritmul",
+    "nimic"
+   ],
+   "Ecoul păstrează fraza aproape la fel.",
+   "🔊"
+  ],
+  [
+   "În lanțul melodiilor, ce face ultimul copil?",
+   "încheie pe do",
+   [
+    "începe o melodie nouă",
+    "cântă doar pe sol",
+    "tace"
+   ],
+   "Ca un punct la final."
+  ],
+  [
+   "Cu sol, mi și la sunt făcute multe...",
+   "numărători și strigături ale copiilor",
+   [
+    "simfonii foarte lungi",
+    "marșuri militare de paradă",
+    "valsuri celebre de la Viena"
+   ],
+   "Sunete simple, de joacă."
+  ],
+  [
+   "Pornim de la ceva dat: câteva sunete sau...",
+   "un ritm",
+   [
+    "un titlu",
+    "o culoare",
+    "un desen"
+   ],
+   "Două căi de a improviza."
+  ],
+  [
+   "Ce face întrebarea muzicală, ca un om?",
+   "parcă ridică din umeri și așteaptă",
+   [
+    "se așază liniștit pe scaun",
+    "pleacă grăbit din sală",
+    "doarme adânc în pat"
+   ],
+   "Rămâne în aer, pe sol."
+  ],
+  [
+   "Ce face răspunsul muzical, ca un om?",
+   "se așază liniștit pe scaun",
+   [
+    "ridică din umeri și așteaptă",
+    "fuge repede afară",
+    "întreabă din nou ceva"
+   ],
+   "Se odihnește pe do."
+  ],
+  [
+   "Ce urmează după „aleg durata notei” pe calculator?",
+   "o așez pe portativ",
+   [
+    "o șterg",
+    "salvez imediat",
+    "închid programul"
+   ],
+   "Apoi ascult ce am scris."
+  ],
+  [
+   "La sfârșitul răspunsului, pe do, mâna...",
+   "coboară jos, ca un punct",
+   [
+    "se ridică sus, pe cap",
+    "rămâne pe umeri",
+    "bate din palme de trei ori"
+   ],
+   "Do e pe genunchi."
+  ],
+  [
+   "Do, re, mi, sol, la sunt...",
+   "5 sunete",
+   [
+    "7 sunete",
+    "3 sunete",
+    "4 sunete"
+   ],
+   "Grupul de cinci sunete."
+  ],
+  [
+   "Sol, mi, la sunt...",
+   "3 sunete",
+   [
+    "2 sunete",
+    "4 sunete",
+    "5 sunete"
+   ],
+   "Un grup mic de sunete."
+  ],
+  [
+   "Melodia sol, mi, sol-sol, mi folosește doar notele...",
+   "sol și mi",
+   [
+    "sol, mi și la",
+    "do și re",
+    "fa și si"
+   ],
+   "Doar două sunete."
+  ],
+  [
+   "Muzica inventată pe loc se numește...",
+   "improvizație",
+   [
+    "compoziție scrisă",
+    "repetiție",
+    "dictare"
+   ],
+   "Improvizăm pe loc."
+  ]
+ ],
+ "normal": [
+  [
+   "Fraza a fost do, re, mi-mi, sol. Care e un ecou cu o singură notă schimbată?",
+   "do, re, mi-mi, la",
+   [
+    "do, re, mi-mi, sol",
+    "la, sol, mi, do",
+    "sol, la, sol-sol, mi"
+   ],
+   "Doar ultima notă s-a schimbat."
+  ],
+  [
+   "Fraza a fost sol, mi, sol-sol, la. Care e un ecou cu o singură notă schimbată?",
+   "sol, mi, sol-sol, mi",
+   [
+    "sol, mi, sol-sol, la",
+    "do, re, mi, sol",
+    "la, la, sol, mi"
+   ],
+   "Doar ultima notă s-a schimbat."
+  ],
+  [
+   "Motivul do-re, mi e repetat, apoi schimbat: mi-sol, la. Ce a rămas la fel?",
+   "ritmul",
+   [
+    "notele",
+    "înălțimea",
+    "nimic"
+   ],
+   "Același ritm, mai sus."
+  ],
+  [
+   "Motivul do-re, mi urcă în mi-sol, la. Ce s-a schimbat?",
+   "înălțimile notelor",
+   [
+    "ritmul",
+    "numărul de timpi",
+    "durata"
+   ],
+   "Același ritm, alte note."
+  ],
+  [
+   "Întrebarea a fost do, re, mi-mi, sol. Răspunsul: la, sol, mi-re, ___. Ce notă punem la sfârșit?",
+   "do",
+   [
+    "sol",
+    "re",
+    "la"
+   ],
+   "Ca să sune încheiat."
+  ],
+  [
+   "Pe același ritm ta, ta, ti-ti, ta, care e o melodie corectă?",
+   "sol, mi, sol-sol, la",
+   [
+    "sol, mi, sol, la",
+    "sol-sol, mi-mi, la-la",
+    "sol, mi, sol-sol, la, mi"
+   ],
+   "Cinci note pe ritmul dat."
+  ],
+  [
+   "Care melodie folosește doar sunetele sol, mi, la?",
+   "la, sol, mi, sol",
+   [
+    "sol, fa, mi, sol",
+    "do, re, mi, sol",
+    "la, si, sol, mi"
+   ],
+   "Fără alte note."
+  ],
+  [
+   "Care melodie folosește doar do, re, mi, sol, la?",
+   "do, mi, sol, la",
+   [
+    "do, re, fa, sol",
+    "mi, sol, si, la",
+    "re, fa, la, si"
+   ],
+   "Fără fa și si."
+  ],
+  [
+   "Care melodie folosește o notă interzisă din grupul de cinci sunete?",
+   "do, re, fa, mi",
+   [
+    "do, re, mi, sol",
+    "sol, la, sol, mi",
+    "la, sol, mi, do"
+   ],
+   "Fa nu e în grup."
+  ],
+  [
+   "Avem ritmul ta, ti-ti, ta-a. Câte note scriem?",
+   "4",
+   [
+    "3",
+    "5",
+    "6"
+   ],
+   "Ta, ti, ti, ta-a."
+  ],
+  [
+   "Avem ritmul ta, ti-ti, ta-a. Câți timpi are?",
+   "4",
+   [
+    "3",
+    "5",
+    "6"
+   ],
+   "1 + 1 + 2."
+  ],
+  [
+   "Avem ritmul ti-ti, ti-ti. Câte note scriem?",
+   "4",
+   [
+    "2",
+    "3",
+    "5"
+   ],
+   "Patru optimi."
+  ],
+  [
+   "Avem ritmul ti-ti, ti-ti. Câți timpi are?",
+   "2",
+   [
+    "4",
+    "1",
+    "3"
+   ],
+   "Două perechi de optimi."
+  ],
+  [
+   "Ritmul dat e ta, ta. Un copil scrie do, re, mi. Ce a greșit?",
+   "a adăugat o notă",
+   [
+    "a schimbat înălțimile",
+    "a folosit do",
+    "nu a greșit nimic"
+   ],
+   "Ritmul are 2 note, nu 3."
+  ],
+  [
+   "Ritmul dat e ta, ta, ti-ti, ta. Un copil scrie do, re, mi, sol. Ce lipsește?",
+   "o notă",
+   [
+    "un timp în plus",
+    "o pauză lungă",
+    "nimic"
+   ],
+   "Ritmul are 5 note."
+  ],
+  [
+   "Ce se întâmplă dacă adăugăm note la un ritm dat?",
+   "măsura ar avea prea mulți timpi",
+   [
+    "melodia sună mai bine",
+    "ritmul rămâne același",
+    "nu se întâmplă nimic"
+   ],
+   "Păstrăm ritmul întocmai."
+  ],
+  [
+   "Melodia coboară de la la până la do. Ce face mâna în jocul corpul-portativ?",
+   "coboară de pe cap pe genunchi",
+   [
+    "urcă de pe genunchi pe cap",
+    "stă pe umeri",
+    "rămâne pe talie"
+   ],
+   "La: cap; do: genunchi."
+  ],
+  [
+   "Melodia urcă de la do la sol. Ce face mâna?",
+   "urcă de pe genunchi pe umeri",
+   [
+    "coboară de pe umeri pe genunchi",
+    "stă pe cap",
+    "rămâne pe talie"
+   ],
+   "Do: genunchi; sol: umeri."
+  ],
+  [
+   "Melodia mi, sol, la. Unde ajung mâinile la final?",
+   "pe cap",
+   [
+    "pe umeri",
+    "pe talie",
+    "pe genunchi"
+   ],
+   "La e pe cap."
+  ],
+  [
+   "Melodia la, sol, mi, do. Unde ajung mâinile la final?",
+   "pe genunchi",
+   [
+    "pe cap",
+    "pe umeri",
+    "pe talie"
+   ],
+   "Do e pe genunchi."
+  ],
+  [
+   "Melodia sol, mi, sol, mi. Între ce locuri se mișcă mâinile?",
+   "umeri și talie",
+   [
+    "cap și genunchi",
+    "talie și genunchi",
+    "cap și umeri"
+   ],
+   "Sol: umeri; mi: talie."
+  ],
+  [
+   "De ce întrebarea se oprește pe sol?",
+   "ca să rămână în aer și să aștepte răspuns",
+   [
+    "ca să se termine definitiv",
+    "pentru că sol e cea mai joasă notă",
+    "pentru că pe sol nu se cântă"
+   ],
+   "Pe sol melodia nu e încă acasă."
+  ],
+  [
+   "De ce răspunsul se termină pe do?",
+   "ca să sune încheiat, acasă",
+   [
+    "ca să rămână în aer",
+    "ca să sune neterminat",
+    "pentru că do e cea mai înaltă notă"
+   ],
+   "Ca o propoziție cu punct."
+  ],
+  [
+   "Întrebarea și răspunsul au de obicei...",
+   "același ritm",
+   [
+    "ritmuri cu totul diferite",
+    "niciun ritm",
+    "doar pauze"
+   ],
+   "A doua frază, pe același ritm, se întoarce pe do."
+  ],
+  [
+   "Ce greșeală are melodia do, la, do, la, do?",
+   "are numai salturi mari",
+   [
+    "are prea mulți pași mici",
+    "nu folosește do",
+    "folosește fa"
+   ],
+   "Greu de cântat și de ținut minte."
+  ],
+  [
+   "Care melodie e cea mai cântabilă?",
+   "do, re, mi, re, do",
+   [
+    "do, la, re, la, do",
+    "la, do, la, do, la",
+    "do, la, mi, la, do"
+   ],
+   "Pași mici, între note vecine."
+  ],
+  [
+   "Ce faci în lanțul melodiilor?",
+   "fiecare copil adaugă o măsură",
+   [
+    "toți cântă deodată ce vor",
+    "un singur copil cântă tot",
+    "nimeni nu cântă"
+   ],
+   "Ultimul încheie pe do."
+  ],
+  [
+   "În lanțul melodiilor, ce sunete folosim?",
+   "do, re, mi, sol, la",
+   [
+    "doar fa și si",
+    "toate cele 7 note cu diezi",
+    "doar do"
+   ],
+   "Grupul de cinci sunete."
+  ],
+  [
+   "În ce ordine lucrăm pe calculator?",
+   "alegem durata, așezăm nota, ascultăm, schimbăm, salvăm",
+   [
+    "salvăm, ștergem, ascultăm, alegem",
+    "ascultăm, salvăm, alegem, ștergem",
+    "ștergem tot, apoi salvăm"
+   ],
+   "Pașii programului."
+  ],
+  [
+   "De ce e util că programul cântă ce am scris?",
+   "auzim imediat dacă o notă e greșită",
+   [
+    "cântă mai frumos decât noi",
+    "scrie singur melodia",
+    "nu mai trebuie să ascultăm"
+   ],
+   "Ascultăm și corectăm."
+  ],
+  [
+   "Ce mai putem alege în program, în afară de note?",
+   "instrumentul care cântă",
+   [
+    "culoarea pupitrului",
+    "numele dirijorului",
+    "sala de concert"
+   ],
+   "Pian, flaut, vioară."
+  ],
+  [
+   "Un coleg improvizează pe ritmul tău altă melodie. Ce e la fel?",
+   "ritmul",
+   [
+    "înălțimile",
+    "notele",
+    "nimic"
+   ],
+   "Dintr-un ritm se nasc multe melodii."
+  ],
+  [
+   "Din același ritm se pot naște...",
+   "multe melodii",
+   [
+    "o singură melodie",
+    "nicio melodie",
+    "doar un refren"
+   ],
+   "Schimbăm înălțimile."
+  ],
+  [
+   "Improvizăm cu toată clasa. Ce regulă e importantă?",
+   "ne ascultăm și intrăm pe rând",
+   [
+    "cântăm cât mai tare",
+    "fiecare cântă când vrea",
+    "nu ascultăm pe nimeni"
+   ],
+   "Așa iese muzică."
+  ],
+  [
+   "Un salt mic din când în când într-o melodie e...",
+   "bun, face melodia interesantă",
+   [
+    "interzis",
+    "mereu greșit",
+    "imposibil de cântat"
+   ],
+   "Pași mici, cu un salt din când în când."
+  ],
+  [
+   "Pe ce notă ar suna „neterminat” un răspuns?",
+   "sol",
+   [
+    "do",
+    "do de jos, pe genunchi",
+    "do, ca un punct"
+   ],
+   "Pe sol rămâne în aer."
+  ],
+  [
+   "Motivul se repetă întâi ca să...",
+   "îl țină minte toată lumea",
+   [
+    "îl uite toată lumea",
+    "sune urât",
+    "fie mai lung decât trebuie"
+   ],
+   "Repetarea ajută memoria."
+  ],
+  [
+   "Melodia sol, mi, sol-sol, mi, la-la, sol, mi folosește câte sunete diferite?",
+   "3",
+   [
+    "2",
+    "4",
+    "5"
+   ],
+   "Sol, mi, la."
+  ],
+  [
+   "Câte note are melodia sol, mi, sol-sol, mi?",
+   "5",
+   [
+    "4",
+    "3",
+    "6"
+   ],
+   "Sol, mi, sol, sol, mi."
+  ],
+  [
+   "Fa și si lipsesc din grupul de cinci sunete.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Grupul: do, re, mi, sol, la."
+  ],
+  [
+   "Un ecou corect schimbă toate notele.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Schimbă o singură notă."
+  ],
+  [
+   "Răspunsul care se încheie pe do sună ca o propoziție cu punct.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Se odihnește acasă."
+  ],
+  [
+   "Ce faci dacă melodia ta sună urât?",
+   "o asculți și schimbi ce nu-ți place",
+   [
+    "o arunci și renunți",
+    "o cânți mai tare",
+    "nu o mai asculți"
+   ],
+   "Se poate îmbunătăți oricând."
+  ],
+  [
+   "Ce faci dacă nu-ți vine nicio idee?",
+   "pornești de la sunete sau un ritm dat",
+   [
+    "renunți la muzică",
+    "copiezi alt cântec",
+    "taci tot timpul"
+   ],
+   "Ceva dat te ajută să începi."
+  ],
+  [
+   "Câte note are ritmul ta, ta, ta-a?",
+   "3",
+   [
+    "4",
+    "2",
+    "5"
+   ],
+   "Ta, ta, ta-a."
+  ],
+  [
+   "Ce notă stă deasupra lui sol, în spațiul al doilea?",
+   "la",
+   [
+    "fa",
+    "mi",
+    "si"
+   ],
+   "La, în grupul de cinci sunete."
+  ],
+  [
+   "Ce face mâna când melodia stă pe aceeași notă?",
+   "stă pe loc",
+   [
+    "urcă",
+    "coboară",
+    "bate din palme"
+   ],
+   "Nota se repetă, mâna nu se mișcă."
+  ],
+  [
+   "Melodia: do, re, mi, re, do. Cum se mișcă?",
+   "urcă, apoi coboară, pas cu pas",
+   [
+    "coboară, apoi urcă, prin salturi",
+    "stă pe loc",
+    "urcă tot timpul"
+   ],
+   "Pași mici, sus și jos."
+  ],
+  [
+   "Câte sunete are grupul sol, mi, la, față de grupul de cinci?",
+   "cu 2 mai puține",
+   [
+    "cu 2 mai multe",
+    "la fel",
+    "cu 5 mai puține"
+   ],
+   "3 față de 5."
+  ],
+  [
+   "Melodia sol, la, sol, mi folosește doar sunete din grupul sol, mi, la.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Sol, la, mi."
+  ],
+  [
+   "Motiv înseamnă o melodie foarte lungă.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Motivul e o bucățică scurtă."
+  ],
+  [
+   "Cine poate fi compozitor la ora de muzică?",
+   "oricare elev care inventează o melodie",
+   [
+    "doar profesorul",
+    "doar un muzician celebru",
+    "nimeni din clasă"
+   ],
+   "Azi devii compozitor!"
+  ],
+  [
+   "Melodia ta: do, re, mi, sol, la, sol, mi, re, ___. Ce notă încheie frumos?",
+   "do",
+   [
+    "sol",
+    "la",
+    "re"
+   ],
+   "Întoarcerea acasă."
+  ],
+  [
+   "Ce notă din grupul de cinci e cea mai înaltă?",
+   "la",
+   [
+    "sol",
+    "mi",
+    "do"
+   ],
+   "Do, re, mi, sol, la."
+  ],
+  [
+   "Ce notă din grupul de cinci e cea mai joasă?",
+   "do",
+   [
+    "re",
+    "mi",
+    "la"
+   ],
+   "Do de jos."
+  ],
+  [
+   "Improvizația se poate face și cu mișcări ale corpului.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Melodia și mișcarea merg împreună."
+  ]
+ ],
+ "greu": [
+  [
+   "Ritmul ta, ti-ti, ta, ti-ti are câte note și câți timpi?",
+   "6 note, 4 timpi",
+   [
+    "4 note, 6 timpi",
+    "6 note, 6 timpi",
+    "4 note, 4 timpi"
+   ],
+   "1 + 2 + 1 + 2 = 6 note; 4 timpi."
+  ],
+  [
+   "Ritmul ti-ti, ta, ta-a are câte note și câți timpi?",
+   "4 note, 4 timpi",
+   [
+    "3 note, 4 timpi",
+    "4 note, 3 timpi",
+    "5 note, 4 timpi"
+   ],
+   "Ti, ti, ta, ta-a; 1 + 1 + 2."
+  ],
+  [
+   "Ritmul dat e ta, ti-ti. Care melodie îl respectă?",
+   "sol, mi-la",
+   [
+    "sol, mi, la, do",
+    "sol-mi, la",
+    "sol, mi"
+   ],
+   "O pătrime și două optimi."
+  ],
+  [
+   "Ritmul dat e ti-ti, ta. Care melodie îl respectă?",
+   "do-re, mi",
+   [
+    "do, re, mi, sol",
+    "do, re-mi",
+    "do-re-mi, sol"
+   ],
+   "Două optimi, apoi o pătrime."
+  ],
+  [
+   "În 2/4, ritmul ta, ta │ ti-ti, ta are câte măsuri?",
+   "2",
+   [
+    "1",
+    "3",
+    "4"
+   ],
+   "Fiecare are 2 timpi."
+  ],
+  [
+   "În 2/4, câte măsuri are ritmul ta, ta, ti-ti, ta?",
+   "2",
+   [
+    "1",
+    "3",
+    "4"
+   ],
+   "4 timpi : 2 = 2 măsuri."
+  ],
+  [
+   "Întrebarea: do, re, mi-mi, sol. Care e un răspuns bun?",
+   "la, sol, mi-re, do",
+   [
+    "la, sol, mi-re, sol",
+    "do, re, mi-mi, re",
+    "la, la, la-la, la"
+   ],
+   "Același ritm, se încheie pe do."
+  ],
+  [
+   "Întrebarea: sol, mi, sol-sol, la. Care e un răspuns bun?",
+   "sol, mi, re-re, do",
+   [
+    "sol, mi, sol-sol, sol",
+    "la, sol, la-la, re",
+    "sol, mi, sol, do, la"
+   ],
+   "Același ritm, final pe do."
+  ],
+  [
+   "Care pereche întrebare–răspuns e corectă?",
+   "întrebare pe sol, răspuns pe do",
+   [
+    "întrebare pe do, răspuns pe sol",
+    "amândouă pe sol",
+    "amândouă pe re"
+   ],
+   "Sol: în aer; do: acasă."
+  ],
+  [
+   "Răspunsul unui coleg se termină pe re. Ce sfat îi dai?",
+   "să încheie pe do",
+   [
+    "să încheie pe sol",
+    "să adauge salturi mari",
+    "să cânte mai tare"
+   ],
+   "Pe re sună neterminat."
+  ],
+  [
+   "Un coleg compune: do, la, do, la, do, la. Ce sfat îi dai?",
+   "să folosească mai mulți pași mici",
+   [
+    "să adauge mai multe salturi",
+    "să schimbe ritmul dat",
+    "să încheie pe sol"
+   ],
+   "Salturile mari, la rând, sunt greu de cântat."
+  ],
+  [
+   "Un coleg schimbă ritmul dat ta, ta, ti-ti, ta în ta, ta, ta, ta. Ce greșeală face?",
+   "nu păstrează ritmul dat",
+   [
+    "folosește prea multe note",
+    "încheie pe do",
+    "folosește sol"
+   ],
+   "Ritmul se păstrează întocmai."
+  ],
+  [
+   "Un coleg folosește fa în melodia din grupul de cinci sunete. Ce îi spui?",
+   "fa nu e în grupul dat",
+   [
+    "fa e obligatoriu",
+    "trebuia să folosească și si",
+    "nu greșește nimic"
+   ],
+   "Grupul: do, re, mi, sol, la."
+  ],
+  [
+   "Clasa improvizează toată deodată, fără să se asculte. Ce iese?",
+   "gălăgie în loc de muzică",
+   [
+    "o simfonie perfectă",
+    "un cor frumos",
+    "o melodie clară"
+   ],
+   "Intrăm pe rând și ne ascultăm."
+  ],
+  [
+   "Motivul e mi-sol, la. Repetat și schimbat cu un pas mai sus, ce ar putea fi?",
+   "sol-la, do de sus",
+   [
+    "mi-sol, la",
+    "re-mi, fa",
+    "la-sol, mi"
+   ],
+   "Același ritm, mai sus."
+  ],
+  [
+   "Motivul e do-re, mi. Ce variantă păstrează ritmul, dar schimbă notele?",
+   "sol-la, sol",
+   [
+    "do-re, mi",
+    "do, re, mi, sol",
+    "do-re-mi, sol"
+   ],
+   "Două optimi și o pătrime."
+  ],
+  [
+   "Ce variantă e o repetare exactă a motivului do-re, mi?",
+   "do-re, mi",
+   [
+    "re-mi, sol",
+    "do, re-mi",
+    "mi-re, do"
+   ],
+   "Aceleași note, același ritm."
+  ],
+  [
+   "Corpul-portativ: genunchi, talie, umeri, cap. Ce melodie ai cântat?",
+   "do, mi, sol, la",
+   [
+    "la, sol, mi, do",
+    "do, re, mi, fa",
+    "mi, sol, la, do"
+   ],
+   "Do-genunchi, mi-talie, sol-umeri, la-cap."
+  ],
+  [
+   "Corpul-portativ: cap, umeri, talie, genunchi. Ce melodie ai cântat?",
+   "la, sol, mi, do",
+   [
+    "do, mi, sol, la",
+    "sol, la, mi, do",
+    "la, mi, sol, do"
+   ],
+   "Melodia coboară."
+  ],
+  [
+   "Corpul-portativ: umeri, cap, umeri, talie. Ce melodie ai cântat?",
+   "sol, la, sol, mi",
+   [
+    "la, sol, la, mi",
+    "sol, mi, sol, la",
+    "mi, la, mi, sol"
+   ],
+   "Sol-umeri, la-cap, mi-talie."
+  ],
+  [
+   "În corpul-portativ, de câte ori atingi genunchii la melodia do, mi, do, sol, do?",
+   "3",
+   [
+    "2",
+    "1",
+    "4"
+   ],
+   "Do apare de trei ori."
+  ],
+  [
+   "Melodia ta: sol, mi, sol, la. Se termină pe la. E un răspuns încheiat?",
+   "nu, sună neterminat",
+   [
+    "da, la e notă de final",
+    "da, orice notă încheie",
+    "nu, pentru că are sol"
+   ],
+   "Răspunsul se încheie pe do."
+  ],
+  [
+   "Lanțul are 6 copii, fiecare cu o măsură de 2 timpi. Câți timpi are melodia?",
+   "12",
+   [
+    "6",
+    "8",
+    "14"
+   ],
+   "6 × 2 = 12."
+  ],
+  [
+   "Lanțul are 5 copii, fiecare cu o măsură. Câte măsuri are melodia?",
+   "5",
+   [
+    "10",
+    "6",
+    "4"
+   ],
+   "O măsură de fiecare copil."
+  ],
+  [
+   "În lanțul melodiilor, ce notă cântă ultimul copil la final?",
+   "do",
+   [
+    "sol",
+    "re",
+    "la"
+   ],
+   "Încheie pe do."
+  ],
+  [
+   "Pe calculator ai scris o melodie care se termină pe sol. Ce faci după ce o asculți?",
+   "schimbi ultima notă în do",
+   [
+    "salvezi și pleci",
+    "ștergi tot",
+    "schimbi instrumentul în tobă"
+   ],
+   "Ascultăm și corectăm."
+  ],
+  [
+   "Pe calculator, programul cântă o notă greșită pe care ai scris-o. Ce înseamnă?",
+   "ai scris nota greșit",
+   [
+    "programul e stricat",
+    "instrumentul e greșit",
+    "nu contează"
+   ],
+   "Programul cântă exact ce scrii."
+  ],
+  [
+   "Ce pas lipsește: aleg durata, așez nota, ___, schimb, salvez?",
+   "ascult ce am scris",
+   [
+    "șterg tot",
+    "închid programul",
+    "aleg alt calculator"
+   ],
+   "Ascult, apoi schimb."
+  ],
+  [
+   "Cu ce grup de sunete e mai greu să greșești armonia?",
+   "do, re, mi, sol, la",
+   [
+    "do, re, mi, fa, sol, la, si",
+    "fa, si, do",
+    "mi, fa, si, do"
+   ],
+   "Fără semitonuri."
+  ],
+  [
+   "Între mi și fa și între si și do e...",
+   "un semiton",
+   [
+    "un ton",
+    "o octavă",
+    "nicio distanță"
+   ],
+   "De aceea le lăsăm deoparte."
+  ],
+  [
+   "Câte note diferite folosește melodia do, re, mi-mi, sol?",
+   "4",
+   [
+    "5",
+    "3",
+    "6"
+   ],
+   "Do, re, mi, sol."
+  ],
+  [
+   "Câte note scrise are melodia do, re, mi-mi, sol?",
+   "5",
+   [
+    "4",
+    "6",
+    "3"
+   ],
+   "Mi se repetă."
+  ],
+  [
+   "Ritmul ta, ta, ti-ti, ta are câte bătăi din palme?",
+   "5",
+   [
+    "4",
+    "6",
+    "3"
+   ],
+   "Patru timpi, cinci bătăi."
+  ],
+  [
+   "Două melodii pe același ritm: do, re, mi-mi, sol și sol, mi, sol-sol, la. Ce au diferit?",
+   "înălțimile",
+   [
+    "ritmul",
+    "numărul de note",
+    "numărul de timpi"
+   ],
+   "Același ritm, alte note."
+  ],
+  [
+   "O melodie are numai note repetate: sol, sol, sol, sol. Ce i-ar lipsi?",
+   "schimbarea, ca să fie interesantă",
+   [
+    "repetiția",
+    "ritmul",
+    "timpii"
+   ],
+   "Repetăm, dar și schimbăm."
+  ],
+  [
+   "Ce face o melodie interesantă și ușor de ținut minte?",
+   "repetiție și puțină schimbare",
+   [
+    "numai salturi mari",
+    "numai schimbare, fără repetiție",
+    "numai o singură notă"
+   ],
+   "Echilibru între cele două."
+  ],
+  [
+   "Melodia: do, re, mi, sol, la, sol, mi, re, do. Cum se mișcă mâna?",
+   "urcă, apoi coboară",
+   [
+    "coboară, apoi urcă",
+    "stă pe loc",
+    "urcă tot timpul"
+   ],
+   "Melodia urcă până la la și revine."
+  ],
+  [
+   "Unde se află nota la față de sol pe portativ?",
+   "deasupra, în spațiul al doilea",
+   [
+    "dedesubt, pe linia întâi",
+    "pe aceeași linie",
+    "sub portativ"
+   ],
+   "La e o treaptă peste sol."
+  ],
+  [
+   "Ce notă din grupul de cinci stă pe prima linie suplimentară?",
+   "do",
+   [
+    "re",
+    "mi",
+    "sol"
+   ],
+   "Do de jos."
+  ],
+  [
+   "Ce notă din grupul de cinci atârnă sub linia întâi?",
+   "re",
+   [
+    "do",
+    "mi",
+    "sol"
+   ],
+   "Re e între do și mi."
+  ],
+  [
+   "Ce notă lipsește între mi și sol în grupul de cinci?",
+   "fa",
+   [
+    "re",
+    "la",
+    "si"
+   ],
+   "Fa e lăsată deoparte."
+  ],
+  [
+   "Ce notă lipsește între la și do de sus în grupul de cinci?",
+   "si",
+   [
+    "sol",
+    "re",
+    "fa"
+   ],
+   "Si e lăsată deoparte."
+  ],
+  [
+   "Dacă motivul are ritmul ti-ti, ta și îl repetăm de 3 ori, câți timpi are?",
+   "6",
+   [
+    "3",
+    "9",
+    "4"
+   ],
+   "2 timpi × 3 = 6."
+  ],
+  [
+   "Dacă motivul are 3 note și îl repetăm de 4 ori, câte note are?",
+   "12",
+   [
+    "7",
+    "3",
+    "16"
+   ],
+   "3 × 4 = 12."
+  ],
+  [
+   "Întrebarea are 5 note, răspunsul la fel. Câte note au împreună?",
+   "10",
+   [
+    "5",
+    "8",
+    "12"
+   ],
+   "5 + 5 = 10."
+  ],
+  [
+   "Întrebarea și răspunsul au fiecare 4 timpi. Câte măsuri de 2/4 au împreună?",
+   "4",
+   [
+    "2",
+    "8",
+    "6"
+   ],
+   "8 timpi : 2 = 4."
+  ],
+  [
+   "Care afirmație despre improvizație este adevărată?",
+   "pornim de la sunete sau ritm dat",
+   [
+    "nu avem nevoie de nicio regulă",
+    "trebuie să cântăm toți deodată",
+    "schimbăm ritmul dat după plac"
+   ],
+   "Ceva dat ne ajută."
+  ],
+  [
+   "Care afirmație este falsă?",
+   "răspunsul sună încheiat pe re",
+   [
+    "întrebarea se oprește pe sol",
+    "răspunsul se încheie pe do",
+    "ritmul dat se păstrează"
+   ],
+   "Pe re sună neterminat."
+  ],
+  [
+   "Ana inventează pe ritmul ta, ta, ti-ti, ta: do, mi, sol-sol, do. Respectă ritmul?",
+   "da",
+   [
+    "nu"
+   ],
+   "Cinci note: do, mi, sol, sol, do."
+  ],
+  [
+   "Vlad inventează pe ritmul ta, ta, ti-ti, ta: do, mi, sol, do. Respectă ritmul?",
+   "nu",
+   [
+    "da"
+   ],
+   "Are doar patru note."
+  ],
+  [
+   "Ce melodie ar fi un răspuns bun la întrebarea la, sol, mi, sol?",
+   "la, sol, mi, do",
+   [
+    "la, sol, mi, sol",
+    "sol, la, sol, la",
+    "mi, sol, la, re"
+   ],
+   "Același ritm, final pe do."
+  ]
+ ]
+}

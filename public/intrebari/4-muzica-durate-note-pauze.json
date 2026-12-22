@@ -1,0 +1,1574 @@
+{
+ "id": "4-muzica-durate-note-pauze",
+ "titlu": "Duratele notelor și ale pauzelor",
+ "clasa": 4,
+ "materie": "muzica",
+ "usor": [
+  [
+   "Ce înseamnă durata unui sunet?",
+   "cât timp ține sunetul",
+   [
+    "cât de sus sună",
+    "cât de tare sună",
+    "cine cântă sunetul"
+   ],
+   "Durata arată cât ține un sunet.",
+   "⏱️"
+  ],
+  [
+   "Cum se numesc bătăile egale după care măsurăm durata?",
+   "timpi",
+   [
+    "note",
+    "pauze",
+    "măsuri"
+   ],
+   "Timpii sunt bătăi egale, ca tic-tacul ceasului.",
+   "🥁"
+  ],
+  [
+   "Locul notei pe portativ arată înălțimea. Ce arată forma notei?",
+   "durata",
+   [
+    "înălțimea",
+    "tăria",
+    "numele notei"
+   ],
+   "Forma notei ne spune cât ține sunetul."
+  ],
+  [
+   "Câți timpi ține nota întreagă?",
+   "4",
+   [
+    "2",
+    "1",
+    "3"
+   ],
+   "Nota întreagă ține patru timpi: ta-a-a-a."
+  ],
+  [
+   "Câți timpi ține doimea?",
+   "2",
+   [
+    "1",
+    "4",
+    "3"
+   ],
+   "Doimea ține doi timpi: ta-a."
+  ],
+  [
+   "Câți timpi ține pătrimea?",
+   "1",
+   [
+    "2",
+    "4",
+    "3"
+   ],
+   "Pătrimea ține un timp: ta."
+  ],
+  [
+   "Cât ține optimea?",
+   "jumătate de timp",
+   [
+    "un timp",
+    "doi timpi",
+    "patru timpi"
+   ],
+   "Optimea ține jumătate de timp: ti."
+  ],
+  [
+   "Nota cu capul gol, fără codiță, este...",
+   "nota întreagă",
+   [
+    "doimea",
+    "pătrimea",
+    "optimea"
+   ],
+   "Capul gol fără codiță: nota întreagă."
+  ],
+  [
+   "Nota cu capul gol și codiță este...",
+   "doimea",
+   [
+    "nota întreagă",
+    "pătrimea",
+    "optimea"
+   ],
+   "Capul gol cu codiță: doimea."
+  ],
+  [
+   "Nota cu capul plin și codiță, fără steguleț, este...",
+   "pătrimea",
+   [
+    "doimea",
+    "optimea",
+    "nota întreagă"
+   ],
+   "Capul plin cu codiță: pătrimea."
+  ],
+  [
+   "Nota cu capul plin, codiță și steguleț este...",
+   "optimea",
+   [
+    "pătrimea",
+    "doimea",
+    "nota întreagă"
+   ],
+   "Stegulețul arată optimea."
+  ],
+  [
+   "Pătrimea o spunem...",
+   "ta",
+   [
+    "ti",
+    "ta-a",
+    "ta-a-a-a"
+   ],
+   "Pătrimea: ta, un timp."
+  ],
+  [
+   "Optimea o spunem...",
+   "ti",
+   [
+    "ta",
+    "ta-a",
+    "ti-ti-ti"
+   ],
+   "Optimea: ti, jumătate de timp."
+  ],
+  [
+   "Doimea o spunem...",
+   "ta-a",
+   [
+    "ta",
+    "ti",
+    "ta-a-a-a"
+   ],
+   "Doimea ține doi timpi: ta-a."
+  ],
+  [
+   "Nota întreagă o spunem...",
+   "ta-a-a-a",
+   [
+    "ta-a",
+    "ta",
+    "ti-ti"
+   ],
+   "Patru timpi: ta-a-a-a."
+  ],
+  [
+   "Două optimi unite le spunem...",
+   "ti-ti",
+   [
+    "ta-ta",
+    "ta-a",
+    "ti"
+   ],
+   "Două optimi: ti-ti, un timp."
+  ],
+  [
+   "Care notă ține cel mai mult?",
+   "nota întreagă",
+   [
+    "doimea",
+    "pătrimea",
+    "optimea"
+   ],
+   "Nota întreagă ține patru timpi."
+  ],
+  [
+   "Care notă ține cel mai puțin?",
+   "optimea",
+   [
+    "pătrimea",
+    "doimea",
+    "nota întreagă"
+   ],
+   "Optimea ține doar jumătate de timp."
+  ],
+  [
+   "Câte doimi țin cât o notă întreagă?",
+   "2",
+   [
+    "4",
+    "3",
+    "8"
+   ],
+   "Doimea e jumătate din întreagă."
+  ],
+  [
+   "Câte pătrimi țin cât o notă întreagă?",
+   "4",
+   [
+    "2",
+    "3",
+    "8"
+   ],
+   "O întreagă = patru pătrimi."
+  ],
+  [
+   "Câte optimi țin cât o pătrime?",
+   "2",
+   [
+    "4",
+    "1",
+    "8"
+   ],
+   "Două optimi = un timp."
+  ],
+  [
+   "Câte pătrimi țin cât o doime?",
+   "2",
+   [
+    "4",
+    "1",
+    "3"
+   ],
+   "Doimea: doi timpi; pătrimea: unul."
+  ],
+  [
+   "Câte optimi țin cât o notă întreagă?",
+   "8",
+   [
+    "4",
+    "6",
+    "2"
+   ],
+   "Ultimul rând al arborelui: opt optimi."
+  ],
+  [
+   "Cum se numește o tăcere măsurată în muzică?",
+   "pauză",
+   [
+    "codiță",
+    "notă",
+    "cheie"
+   ],
+   "Pauza este tăcerea scrisă pe portativ.",
+   "🤫"
+  ],
+  [
+   "Pauza de pătrime ține...",
+   "un timp",
+   [
+    "jumătate de timp",
+    "doi timpi",
+    "patru timpi"
+   ],
+   "Pauza ține cât nota cu același nume."
+  ],
+  [
+   "Pauza de optime ține...",
+   "jumătate de timp",
+   [
+    "un timp",
+    "doi timpi",
+    "patru timpi"
+   ],
+   "Cât o optime."
+  ],
+  [
+   "Pauza care arată ca un fulger mic este...",
+   "pauza de pătrime",
+   [
+    "pauza de optime",
+    "nota întreagă",
+    "doimea"
+   ],
+   "Fulgerul mic: pauza de pătrime.",
+   "⚡"
+  ],
+  [
+   "Pauza care arată ca un 7 cu un punct este...",
+   "pauza de optime",
+   [
+    "pauza de pătrime",
+    "optimea",
+    "doimea"
+   ],
+   "Seamănă cu un șapte cu punct."
+  ],
+  [
+   "În timpul unei pauze, noi...",
+   "tăcem, dar numărăm timpii",
+   [
+    "ne oprim din numărat",
+    "cântăm mai încet",
+    "cântăm mai repede"
+   ],
+   "Timpii merg mai departe și în pauză.",
+   "🤫"
+  ],
+  [
+   "Linia subțire lipită de capul notei se numește...",
+   "codiță",
+   [
+    "steguleț",
+    "cap",
+    "bară"
+   ],
+   "Codița poate sta în sus sau în jos."
+  ],
+  [
+   "Semnul de la capătul codiței optimii se numește...",
+   "steguleț",
+   [
+    "codiță",
+    "cap gol",
+    "pauză"
+   ],
+   "Optimea are un steguleț.",
+   "🚩"
+  ],
+  [
+   "O pătrime cu codița în jos ține...",
+   "un timp, ca orice pătrime",
+   [
+    "doi timpi",
+    "jumătate de timp",
+    "nimic"
+   ],
+   "Direcția codiței nu schimbă durata."
+  ],
+  [
+   "Codița în jos schimbă durata notei.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Pătrimea rămâne pătrime oricum ar sta codița."
+  ],
+  [
+   "Două optimi unite printr-o bară țin cât o pătrime.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Două jumătăți de timp fac un timp."
+  ],
+  [
+   "Doimea este jumătate din nota întreagă.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "De aceea se numește doime."
+  ],
+  [
+   "Pătrimea ține mai mult decât doimea.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Pătrimea: un timp; doimea: doi."
+  ],
+  [
+   "Pauza de pătrime ține cât o pătrime.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Fiecare pauză ține cât nota cu același nume."
+  ],
+  [
+   "Câți timpi țin împreună două pătrimi?",
+   "2",
+   [
+    "1",
+    "3",
+    "4"
+   ],
+   "1 + 1 = 2 timpi."
+  ],
+  [
+   "Câți timpi țin împreună două doimi?",
+   "4",
+   [
+    "2",
+    "3",
+    "6"
+   ],
+   "2 + 2 = 4 timpi."
+  ],
+  [
+   "Câți timpi țin împreună o doime și o pătrime?",
+   "3",
+   [
+    "2",
+    "4",
+    "1"
+   ],
+   "2 + 1 = 3 timpi."
+  ],
+  [
+   "Ta, ta. Câți timpi?",
+   "2",
+   [
+    "1",
+    "3",
+    "4"
+   ],
+   "Două pătrimi: doi timpi."
+  ],
+  [
+   "Ti-ti. Câți timpi?",
+   "1",
+   [
+    "2",
+    "jumătate",
+    "3"
+   ],
+   "Două optimi: un timp."
+  ],
+  [
+   "La „Melc, melc, codobelc”, la fiecare pătrime facem...",
+   "un pas mare",
+   [
+    "doi pași mici",
+    "o săritură",
+    "o oprire"
+   ],
+   "Pătrimea: un pas mare.",
+   "🐌"
+  ],
+  [
+   "La „Melc, melc, codobelc”, la cele două optimi facem...",
+   "doi pași mici și repezi",
+   [
+    "un pas mare și rar",
+    "un salt pe loc",
+    "o pauză lungă"
+   ],
+   "Două optimi: doi pași mici.",
+   "🐌"
+  ],
+  [
+   "Cuvântul „măr”, spus o dată, are ritmul...",
+   "ta",
+   [
+    "ti-ti",
+    "ta-a",
+    "ti"
+   ],
+   "Măr: o silabă, un timp.",
+   "🍎"
+  ],
+  [
+   "Cuvântul „pru-nă”, spus repede, are ritmul...",
+   "ti-ti",
+   [
+    "ta",
+    "ta-a",
+    "ta-ta-ta"
+   ],
+   "Două silabe repezi într-un timp.",
+   "🍑"
+  ],
+  [
+   "În jocul statuilor, la pauză...",
+   "încremenești ca o statuie",
+   [
+    "alergi pe vârfuri",
+    "mergi foarte încet",
+    "faci pași mari"
+   ],
+   "Când muzica tace, încremenim.",
+   "🗿"
+  ],
+  [
+   "În jocul statuilor, la optimi...",
+   "alergi ușor pe vârfuri",
+   [
+    "mergi foarte încet",
+    "încremenești",
+    "stai pe loc"
+   ],
+   "Optimile sunt repezi.",
+   "🏃"
+  ],
+  [
+   "În jocul statuilor, la nota întreagă...",
+   "mergi foarte încet",
+   [
+    "alergi pe vârfuri",
+    "sari",
+    "încremenești"
+   ],
+   "Nota întreagă e cea mai lungă."
+  ],
+  [
+   "Doimea are...",
+   "capul gol și codiță",
+   [
+    "capul plin și codiță",
+    "capul gol, fără codiță",
+    "capul plin și steguleț"
+   ],
+   "Capul gol cu codiță: doimea."
+  ],
+  [
+   "Pătrimea are...",
+   "capul plin și codiță",
+   [
+    "capul gol și codiță",
+    "capul gol, fără codiță",
+    "capul plin și steguleț"
+   ],
+   "Capul plin, codiță, fără steguleț."
+  ],
+  [
+   "Nota întreagă are codiță.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Nota întreagă are doar capul gol."
+  ],
+  [
+   "O notă întreagă ține cât...",
+   "patru pătrimi",
+   [
+    "două pătrimi",
+    "trei pătrimi",
+    "o pătrime"
+   ],
+   "1 întreagă = 4 pătrimi."
+  ]
+ ],
+ "normal": [
+  [
+   "Ta, ta, ti-ti, ta. Câți timpi sunt?",
+   "4",
+   [
+    "5",
+    "3",
+    "6"
+   ],
+   "1 + 1 + 1 + 1 = 4 timpi."
+  ],
+  [
+   "Ta, ti-ti, ta-a. Câți timpi sunt în total?",
+   "4",
+   [
+    "3",
+    "5",
+    "6"
+   ],
+   "1 + 1 + 2 = 4 timpi."
+  ],
+  [
+   "Ta-a, ta, ta. Câți timpi sunt?",
+   "4",
+   [
+    "3",
+    "5",
+    "2"
+   ],
+   "2 + 1 + 1 = 4."
+  ],
+  [
+   "Ti-ti, ti-ti, ta. Câți timpi sunt?",
+   "3",
+   [
+    "5",
+    "6",
+    "4"
+   ],
+   "1 + 1 + 1 = 3 timpi."
+  ],
+  [
+   "Ta-a-a-a. Câți timpi sunt?",
+   "4",
+   [
+    "1",
+    "2",
+    "3"
+   ],
+   "Nota întreagă: patru timpi."
+  ],
+  [
+   "Ta-a, ta-a. Câți timpi sunt?",
+   "4",
+   [
+    "2",
+    "3",
+    "6"
+   ],
+   "2 + 2 = 4."
+  ],
+  [
+   "O doime și două pătrimi țin împreună...",
+   "4 timpi",
+   [
+    "3 timpi",
+    "2 timpi",
+    "5 timpi"
+   ],
+   "2 + 1 + 1 = 4."
+  ],
+  [
+   "O pătrime și două optimi țin împreună...",
+   "2 timpi",
+   [
+    "3 timpi",
+    "1 timp",
+    "4 timpi"
+   ],
+   "1 + 1 = 2."
+  ],
+  [
+   "Patru optimi țin împreună...",
+   "2 timpi",
+   [
+    "4 timpi",
+    "1 timp",
+    "8 timpi"
+   ],
+   "4 × jumătate = 2 timpi."
+  ],
+  [
+   "O pătrime și o pauză de pătrime țin...",
+   "2 timpi",
+   [
+    "1 timp",
+    "3 timpi",
+    "jumătate de timp"
+   ],
+   "1 + 1 = 2. Și pauza se numără."
+  ],
+  [
+   "O optime și o pauză de optime țin...",
+   "1 timp",
+   [
+    "2 timpi",
+    "jumătate de timp",
+    "4 timpi"
+   ],
+   "Jumătate + jumătate = un timp."
+  ],
+  [
+   "Ta, ta și o pauză de pătrime. Câți timpi sunt?",
+   "3",
+   [
+    "2",
+    "4",
+    "1"
+   ],
+   "Pauza ține și ea un timp."
+  ],
+  [
+   "Ce notă ține cât două pătrimi?",
+   "doimea",
+   [
+    "nota întreagă",
+    "optimea",
+    "pauza de optime"
+   ],
+   "Doimea: doi timpi."
+  ],
+  [
+   "Ce notă ține cât două optimi?",
+   "pătrimea",
+   [
+    "doimea",
+    "nota întreagă",
+    "pauza de optime"
+   ],
+   "Pătrimea: un timp."
+  ],
+  [
+   "Ce notă ține cât două doimi?",
+   "nota întreagă",
+   [
+    "pătrimea",
+    "optimea",
+    "pauza de pătrime"
+   ],
+   "Nota întreagă: patru timpi."
+  ],
+  [
+   "Ce pauză ține cât o optime?",
+   "pauza de optime",
+   [
+    "pauza de pătrime",
+    "doimea",
+    "nota întreagă"
+   ],
+   "Pauza ține cât nota cu același nume."
+  ],
+  [
+   "Arborele duratelor: o întreagă = 2 doimi = ___ pătrimi.",
+   "4",
+   [
+    "3",
+    "6",
+    "8"
+   ],
+   "Fiecare doime se împarte în două pătrimi."
+  ],
+  [
+   "Arborele duratelor: o întreagă = 4 pătrimi = ___ optimi.",
+   "8",
+   [
+    "6",
+    "4",
+    "16"
+   ],
+   "Fiecare pătrime se împarte în două optimi."
+  ],
+  [
+   "De unde vine numele „pătrime”?",
+   "e un sfert din nota întreagă",
+   [
+    "are patru steguleți",
+    "se cântă de patru ori",
+    "are patru codițe"
+   ],
+   "Pătrime înseamnă a patra parte."
+  ],
+  [
+   "De unde vine numele „optime”?",
+   "e a opta parte din nota întreagă",
+   [
+    "se cântă de opt ori",
+    "are opt steguleți",
+    "ține opt timpi"
+   ],
+   "Opt optimi = o întreagă."
+  ],
+  [
+   "De unde vine numele „doime”?",
+   "e jumătate din nota întreagă",
+   [
+    "are două codițe",
+    "se cântă de două ori",
+    "ține doar un timp"
+   ],
+   "Două doimi = o întreagă."
+  ],
+  [
+   "Nota are capul gol și o codiță. Cât ține?",
+   "2 timpi",
+   [
+    "4 timpi",
+    "1 timp",
+    "jumătate de timp"
+   ],
+   "Capul gol cu codiță: doimea."
+  ],
+  [
+   "Nota are capul plin, codiță și steguleț. Cât ține?",
+   "jumătate de timp",
+   [
+    "un timp",
+    "doi timpi",
+    "patru timpi"
+   ],
+   "Optimea."
+  ],
+  [
+   "Nota are capul gol, fără codiță. Cât ține?",
+   "4 timpi",
+   [
+    "2 timpi",
+    "1 timp",
+    "3 timpi"
+   ],
+   "Nota întreagă."
+  ],
+  [
+   "Doimea și pătrimea au amândouă codiță. Cum le deosebim?",
+   "după cap: gol sau plin",
+   [
+    "după codiță: sus sau jos",
+    "după culoarea portativului",
+    "după lungimea codiței"
+   ],
+   "Capul gol: doime. Capul plin: pătrime."
+  ],
+  [
+   "Două optimi cu steguleți și două optimi unite cu bară. Care țin mai mult?",
+   "la fel de mult",
+   [
+    "cele cu steguleți",
+    "cele unite cu bară",
+    "nu se poate ști"
+   ],
+   "Bara doar grupează optimile."
+  ],
+  [
+   "De ce unim optimile cu o bară?",
+   "ca să le citim mai ușor",
+   [
+    "ca să țină mai mult",
+    "ca să sune mai tare",
+    "ca să devină pătrimi"
+   ],
+   "Bara le grupează, nu le lungește."
+  ],
+  [
+   "Fragmentul din „Frate Ioane”: sol, la, sol, fa (optimi), mi, do (pătrimi). Câte optimi sunt?",
+   "4",
+   [
+    "2",
+    "6",
+    "3"
+   ],
+   "Optimile unite: sol, la, sol, fa."
+  ],
+  [
+   "Fragmentul „Frate Ioane”: 4 optimi și 2 pătrimi. Câți timpi ține?",
+   "4",
+   [
+    "6",
+    "3",
+    "8"
+   ],
+   "4 optimi = 2 timpi; 2 pătrimi = 2 timpi."
+  ],
+  [
+   "„Melc, melc, co-do-belc”. Ce ritm are „co-do”?",
+   "ti-ti",
+   [
+    "ta",
+    "ta-a",
+    "ta-ta"
+   ],
+   "Două silabe repezi: două optimi."
+  ],
+  [
+   "„Melc, melc, co-do-belc”. Ce ritm are „melc”?",
+   "ta",
+   [
+    "ti-ti",
+    "ta-a",
+    "ti"
+   ],
+   "O silabă pe un timp: pătrime."
+  ],
+  [
+   "Câți pași facem la „Melc, melc, co-do, belc”?",
+   "5",
+   [
+    "4",
+    "3",
+    "6"
+   ],
+   "Melc, melc (2 mari), co-do (2 mici), belc (1 mare)."
+  ],
+  [
+   "Câți timpi are „Melc, melc, co-do, belc”?",
+   "4",
+   [
+    "5",
+    "3",
+    "6"
+   ],
+   "Ta, ta, ti-ti, ta: 4 timpi."
+  ],
+  [
+   "Spune: măr, măr, pru-nă, măr. Ce ritm ai bătut?",
+   "ta, ta, ti-ti, ta",
+   [
+    "ti-ti, ta, ta, ta",
+    "ta, ti-ti, ta, ta",
+    "ta-a, ti-ti, ta"
+   ],
+   "Măr = ta; pru-nă = ti-ti."
+  ],
+  [
+   "Ce ritm are „pere, măr”, spus cu „pe-re” repede?",
+   "ti-ti, ta",
+   [
+    "ta, ti-ti",
+    "ta, ta",
+    "ta-a, ti"
+   ],
+   "Pe-re: două optimi; măr: o pătrime."
+  ],
+  [
+   "Cifrele de la începutul cântecului ne spun că fiecare măsură are 4 timpi. Care măsură e completă?",
+   "ta, ta, ti-ti, ta",
+   [
+    "ta, ta, ta",
+    "ta-a, ta-a, ta",
+    "ti-ti, ta"
+   ],
+   "1 + 1 + 1 + 1 = 4."
+  ],
+  [
+   "Măsura are 4 timpi. Ce mai trebuie după „ta-a, ta”?",
+   "o pătrime",
+   [
+    "o doime",
+    "o optime",
+    "o notă întreagă"
+   ],
+   "2 + 1 = 3; lipsește un timp."
+  ],
+  [
+   "Măsura are 4 timpi. Ce mai trebuie după „ta, ta”?",
+   "o doime",
+   [
+    "o pătrime",
+    "o optime",
+    "o notă întreagă"
+   ],
+   "1 + 1 = 2; mai trebuie 2 timpi."
+  ],
+  [
+   "Măsura are 4 timpi și conține deja o notă întreagă. Ce mai încape?",
+   "nimic",
+   [
+    "o pătrime",
+    "o doime",
+    "două optimi"
+   ],
+   "Nota întreagă umple singură 4 timpi."
+  ],
+  [
+   "Bate din palme: ta, ta, ta, pauză. La pauză ce faci?",
+   "desfaci mâinile în tăcere",
+   [
+    "bați mai tare",
+    "bați de două ori",
+    "te oprești din numărat"
+   ],
+   "La pauză nu batem, dar numărăm.",
+   "👏"
+  ],
+  [
+   "Care e ordinea de la nota cea mai lungă la cea mai scurtă?",
+   "întreagă, doime, pătrime, optime",
+   [
+    "optime, pătrime, doime, întreagă",
+    "doime, întreagă, pătrime, optime",
+    "întreagă, pătrime, doime, optime"
+   ],
+   "4, 2, 1, ½ timpi."
+  ],
+  [
+   "Care e ordinea de la nota cea mai scurtă la cea mai lungă?",
+   "optime, pătrime, doime, întreagă",
+   [
+    "întreagă, doime, pătrime, optime",
+    "pătrime, optime, doime, întreagă",
+    "optime, doime, pătrime, întreagă"
+   ],
+   "½, 1, 2, 4 timpi."
+  ],
+  [
+   "Care NU ține un timp?",
+   "o doime",
+   [
+    "o pătrime",
+    "două optimi",
+    "o pauză de pătrime"
+   ],
+   "Doimea ține doi timpi."
+  ],
+  [
+   "Care ține jumătate de timp?",
+   "pauza de optime",
+   [
+    "pauza de pătrime",
+    "pătrimea",
+    "doimea"
+   ],
+   "Pauza de optime: cât o optime."
+  ],
+  [
+   "Pauza de pătrime ține cât...",
+   "două optimi",
+   [
+    "o doime",
+    "o notă întreagă",
+    "o optime"
+   ],
+   "Un timp = două optimi."
+  ],
+  [
+   "Ana spune că în pauză nu mai numără. Ce greșeală face?",
+   "timpii merg mai departe și în pauză",
+   [
+    "pauza nu are durată",
+    "în pauză cântăm încet",
+    "pauza ține patru timpi"
+   ],
+   "Numărăm în gând și în pauză."
+  ],
+  [
+   "Câte pătrimi încap într-o măsură de 4 timpi?",
+   "4",
+   [
+    "2",
+    "3",
+    "8"
+   ],
+   "4 × 1 timp."
+  ],
+  [
+   "Câte optimi încap într-o măsură de 4 timpi?",
+   "8",
+   [
+    "4",
+    "6",
+    "2"
+   ],
+   "8 × jumătate de timp = 4."
+  ],
+  [
+   "Câte doimi încap într-o măsură de 4 timpi?",
+   "2",
+   [
+    "4",
+    "1",
+    "3"
+   ],
+   "2 × 2 timpi."
+  ],
+  [
+   "Nota întreagă e cea mai lungă notă din lecție.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Ține patru timpi."
+  ],
+  [
+   "Optimea are capul gol.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Optimea are capul plin, codiță și steguleț."
+  ],
+  [
+   "Ce ritm ține 2 timpi?",
+   "ta-a",
+   [
+    "ta",
+    "ti-ti",
+    "ti"
+   ],
+   "Ta-a e doimea."
+  ]
+ ],
+ "greu": [
+  [
+   "Ta-a, ti-ti, ta, ta-a-a-a. Câți timpi sunt?",
+   "8",
+   [
+    "7",
+    "9",
+    "6"
+   ],
+   "2 + 1 + 1 + 4 = 8."
+  ],
+  [
+   "Ti-ti, ti-ti, ta-a, pauză de pătrime. Câți timpi sunt?",
+   "5",
+   [
+    "4",
+    "6",
+    "3"
+   ],
+   "1 + 1 + 2 + 1 = 5."
+  ],
+  [
+   "O doime, o pătrime, două optimi și o pauză de pătrime. Câți timpi?",
+   "5",
+   [
+    "4",
+    "6",
+    "3"
+   ],
+   "2 + 1 + 1 + 1 = 5."
+  ],
+  [
+   "Două doimi și o notă întreagă. Câți timpi?",
+   "8",
+   [
+    "6",
+    "4",
+    "3"
+   ],
+   "2 + 2 + 4 = 8."
+  ],
+  [
+   "Șase optimi țin cât...",
+   "3 pătrimi",
+   [
+    "6 pătrimi",
+    "2 pătrimi",
+    "o doime"
+   ],
+   "6 × jumătate = 3 timpi."
+  ],
+  [
+   "O notă întreagă ține cât câte optimi și o doime?",
+   "4 optimi și o doime",
+   [
+    "2 optimi și o doime",
+    "6 optimi și o doime",
+    "8 optimi și o doime"
+   ],
+   "4 optimi = 2 timpi; plus doimea = 4."
+  ],
+  [
+   "Câte pătrimi țin cât o doime și o notă întreagă împreună?",
+   "6",
+   [
+    "4",
+    "5",
+    "8"
+   ],
+   "2 + 4 = 6 timpi."
+  ],
+  [
+   "Câte optimi țin cât o doime?",
+   "4",
+   [
+    "2",
+    "6",
+    "8"
+   ],
+   "Doimea: 2 timpi = 4 optimi."
+  ],
+  [
+   "Câte optimi țin cât trei pătrimi?",
+   "6",
+   [
+    "3",
+    "4",
+    "8"
+   ],
+   "3 timpi = 6 optimi."
+  ],
+  [
+   "Câte doimi țin cât 8 pătrimi?",
+   "4",
+   [
+    "2",
+    "8",
+    "6"
+   ],
+   "8 timpi : 2 = 4 doimi."
+  ],
+  [
+   "O măsură de 4 timpi: ta, ti-ti, ___. Ce poate completa?",
+   "o doime",
+   [
+    "o pătrime",
+    "o notă întreagă",
+    "o optime"
+   ],
+   "1 + 1 = 2; lipsesc 2 timpi."
+  ],
+  [
+   "O măsură de 4 timpi: ti-ti, ti-ti, ta, ___. Ce lipsește?",
+   "o pătrime",
+   [
+    "o doime",
+    "o notă întreagă",
+    "o optime"
+   ],
+   "1 + 1 + 1 = 3; lipsește un timp."
+  ],
+  [
+   "O măsură de 4 timpi: ta-a, ti, ___. Ce lipsește ca să fie completă?",
+   "o optime și o pătrime",
+   [
+    "o pătrime",
+    "o doime",
+    "două pătrimi"
+   ],
+   "2 + ½ = 2½; lipsesc 1½ timpi."
+  ],
+  [
+   "Măsura de 4 timpi are: o doime, o pătrime și o pauză. Ce pauză este?",
+   "pauza de pătrime",
+   [
+    "pauza de optime",
+    "nicio pauză",
+    "două pauze de optime și o pătrime"
+   ],
+   "2 + 1 = 3; pauza ține 1 timp."
+  ],
+  [
+   "Care măsură NU are 4 timpi?",
+   "ta-a, ta-a, ta",
+   [
+    "ta, ta, ta, ta",
+    "ta-a, ti-ti, ta",
+    "ti-ti, ti-ti, ta-a"
+   ],
+   "2 + 2 + 1 = 5 timpi."
+  ],
+  [
+   "Care măsură are exact 3 timpi?",
+   "ta, ti-ti, ta",
+   [
+    "ta-a, ta-a",
+    "ta, ta, ta, ta",
+    "ta-a-a-a"
+   ],
+   "1 + 1 + 1 = 3."
+  ],
+  [
+   "Care măsură are exact 2 timpi?",
+   "ti-ti, ta",
+   [
+    "ta, ta, ta",
+    "ta-a, ta",
+    "ta-a-a-a"
+   ],
+   "1 + 1 = 2."
+  ],
+  [
+   "Care ritm ține la fel cât o notă întreagă?",
+   "ta, ta, ti-ti, ta",
+   [
+    "ta, ti-ti, ta",
+    "ta-a, ta-a, ta",
+    "ti-ti, ti-ti, ti-ti"
+   ],
+   "1 + 1 + 1 + 1 = 4."
+  ],
+  [
+   "Care pereche ține la fel de mult?",
+   "o doime și patru optimi",
+   [
+    "o doime și două optimi",
+    "o pătrime și patru optimi",
+    "o întreagă și trei pătrimi"
+   ],
+   "2 timpi = 4 × ½."
+  ],
+  [
+   "Care pereche NU ține la fel de mult?",
+   "o pătrime și o doime",
+   [
+    "o pătrime și două optimi",
+    "o doime și două pătrimi",
+    "o întreagă și două doimi"
+   ],
+   "Pătrimea: 1 timp; doimea: 2."
+  ],
+  [
+   "Pauza de pătrime + pauza de optime + o optime țin...",
+   "2 timpi",
+   [
+    "1 timp",
+    "jumătate de timp",
+    "3 timpi"
+   ],
+   "1 + ½ + ½ = 2."
+  ],
+  [
+   "Vlad bate „ta, ta, ta” și o pauză de pătrime, de 3 ori la rând. Câți timpi a numărat?",
+   "12",
+   [
+    "9",
+    "3",
+    "16"
+   ],
+   "(1 + 1 + 1 + 1) × 3 = 12."
+  ],
+  [
+   "Un cântec are 4 măsuri de câte 4 timpi. Câte pătrimi ar încăpea în tot cântecul?",
+   "16",
+   [
+    "8",
+    "12",
+    "4"
+   ],
+   "4 × 4 = 16."
+  ],
+  [
+   "Un cântec are 2 măsuri de câte 4 timpi, doar cu optimi. Câte optimi sunt?",
+   "16",
+   [
+    "8",
+    "4",
+    "12"
+   ],
+   "8 timpi × 2 optimi = 16."
+  ],
+  [
+   "Ritmul „măr, pru-nă, măr, pru-nă” are câți timpi?",
+   "4",
+   [
+    "6",
+    "5",
+    "3"
+   ],
+   "Ta, ti-ti, ta, ti-ti: 4 timpi."
+  ],
+  [
+   "Câte optimi sunt în „măr, pru-nă, măr, pru-nă”?",
+   "4",
+   [
+    "2",
+    "6",
+    "3"
+   ],
+   "Fiecare „pru-nă” are două optimi."
+  ],
+  [
+   "Ce cuvânt, spus repede, are ritmul ti-ti?",
+   "me-re",
+   [
+    "cal",
+    "pom",
+    "nuc"
+   ],
+   "Me-re: două silabe repezi într-un timp.",
+   "🍎"
+  ],
+  [
+   "Ritmul „ta, ti-ti” se potrivește cu cuvintele:",
+   "măr, pru-nă",
+   [
+    "pru-nă, măr",
+    "măr, măr",
+    "pru-nă, pru-nă"
+   ],
+   "Măr = ta; pru-nă = ti-ti."
+  ],
+  [
+   "Melodia are 4 optimi unite câte două și 2 pătrimi. Câte bare de unire vezi?",
+   "2",
+   [
+    "4",
+    "1",
+    "3"
+   ],
+   "Optimile sunt unite două câte două: 2 bare."
+  ],
+  [
+   "Un elev scrie o pătrime cu codița în jos și spune că ține jumătate de timp. Ce îi spui?",
+   "codița în jos nu schimbă durata",
+   [
+    "are dreptate",
+    "ține doi timpi",
+    "ține patru timpi"
+   ],
+   "Pătrimea ține un timp oricum."
+  ],
+  [
+   "Un elev confundă doimea cu nota întreagă. Ce să caute?",
+   "codița: doimea are, întreaga nu",
+   [
+    "capul: doimea e plin",
+    "stegulețul: doimea are",
+    "bara: doimea e unită"
+   ],
+   "Amândouă au capul gol; codița le deosebește."
+  ],
+  [
+   "Un elev confundă optimea cu pătrimea. Ce să caute?",
+   "stegulețul sau bara",
+   [
+    "capul gol",
+    "lipsa codiței",
+    "culoarea notei"
+   ],
+   "Optimea are steguleț sau e unită cu bară."
+  ],
+  [
+   "Doi copii bat același ritm de 4 timpi: Ana cu o notă întreagă, Ion cu pătrimi. Câte bătăi de palme face Ion?",
+   "4",
+   [
+    "1",
+    "2",
+    "8"
+   ],
+   "4 pătrimi = 4 bătăi."
+  ],
+  [
+   "Ana bate 4 timpi doar cu optimi. Câte bătăi face?",
+   "8",
+   [
+    "4",
+    "6",
+    "16"
+   ],
+   "Fiecare timp are două optimi."
+  ],
+  [
+   "O melodie: doime, doime, întreagă. Dacă o batem doar cu pătrimi, câte pătrimi?",
+   "8",
+   [
+    "3",
+    "4",
+    "6"
+   ],
+   "2 + 2 + 4 = 8 timpi."
+  ],
+  [
+   "Câte pauze de optime țin cât o pauză de pătrime?",
+   "2",
+   [
+    "4",
+    "1",
+    "3"
+   ],
+   "Jumătate + jumătate = un timp."
+  ],
+  [
+   "Câte pauze de pătrime țin cât o doime?",
+   "2",
+   [
+    "1",
+    "4",
+    "3"
+   ],
+   "Doimea = 2 timpi."
+  ],
+  [
+   "Ce ține mai mult: o doime sau trei optimi?",
+   "o doime",
+   [
+    "trei optimi",
+    "la fel",
+    "nu se poate ști"
+   ],
+   "Doimea: 2 timpi; trei optimi: 1 timp și jumătate."
+  ],
+  [
+   "Ce ține mai mult: trei pătrimi sau o doime?",
+   "trei pătrimi",
+   [
+    "o doime",
+    "la fel",
+    "nu se poate compara"
+   ],
+   "3 timpi față de 2."
+  ],
+  [
+   "Ce ține mai mult: patru optimi sau o pătrime?",
+   "patru optimi",
+   [
+    "o pătrime",
+    "la fel",
+    "nu se poate ști"
+   ],
+   "4 optimi = 2 timpi."
+  ],
+  [
+   "Ce ține la fel cât trei pătrimi?",
+   "o doime și o pătrime",
+   [
+    "o doime și o optime",
+    "două doimi",
+    "o întreagă"
+   ],
+   "2 + 1 = 3."
+  ],
+  [
+   "Ce ține la fel cât o pătrime și jumătate?",
+   "trei optimi",
+   [
+    "două optimi",
+    "patru optimi",
+    "o doime"
+   ],
+   "3 × ½ = 1½ timpi."
+  ],
+  [
+   "Joc: întreaga = mers foarte încet, pătrimea = pași obișnuiți, optimea = alergare. Ritm: optime, optime, întreagă. Ce faci?",
+   "alergi, alergi, apoi mergi foarte încet",
+   [
+    "mergi încet, apoi alergi",
+    "încremenești de trei ori",
+    "faci trei pași obișnuiți"
+   ],
+   "Optimi: alergare; întreaga: încet."
+  ],
+  [
+   "Joc: la pauză încremenești. Ritm: ta, pauză, ta, pauză. De câte ori încremenești?",
+   "de 2 ori",
+   [
+    "o dată",
+    "de 4 ori",
+    "de 3 ori"
+   ],
+   "Sunt două pauze."
+  ],
+  [
+   "Ce semn arată că tăcem jumătate de timp?",
+   "pauza de optime",
+   [
+    "pauza de pătrime",
+    "optimea",
+    "bara de măsură"
+   ],
+   "Pauza de optime ține ½ timp."
+  ],
+  [
+   "În „ta, ta, ti-ti, ta” înlocuim „ti-ti” cu o pauză de pătrime. Câți timpi are acum?",
+   "4",
+   [
+    "3",
+    "5",
+    "2"
+   ],
+   "Pauza de pătrime ține tot 1 timp."
+  ],
+  [
+   "În „ta-a, ta, ta” înlocuim „ta-a” cu două pătrimi. Câți timpi are acum?",
+   "4",
+   [
+    "3",
+    "5",
+    "6"
+   ],
+   "1 + 1 + 1 + 1 = 4."
+  ],
+  [
+   "Primul rând al arborelui are o notă întreagă. Câte note are rândul optimilor?",
+   "8",
+   [
+    "4",
+    "16",
+    "6"
+   ],
+   "1, 2, 4, 8."
+  ],
+  [
+   "Al doilea rând al arborelui are 2 doimi. Câte note are rândul de sub el?",
+   "4 pătrimi",
+   [
+    "4 optimi",
+    "3 pătrimi",
+    "8 pătrimi"
+   ],
+   "Fiecare doime se împarte în 2 pătrimi."
+  ],
+  [
+   "Optimea ține cât jumătate de pătrime.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Două optimi = o pătrime."
+  ],
+  [
+   "Patru optimi țin cât o notă întreagă.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Patru optimi = 2 timpi; întreaga = 4."
+  ],
+  [
+   "Bara dintre două optimi le face să țină cât o doime.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Bara doar le grupează; împreună țin un timp."
+  ]
+ ]
+}

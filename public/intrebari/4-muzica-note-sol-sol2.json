@@ -1,0 +1,1663 @@
+{
+ "id": "4-muzica-note-sol-sol2",
+ "titlu": "Notele de la sol (octava mică) la sol2",
+ "clasa": 4,
+ "materie": "muzica",
+ "usor": [
+  [
+   "Câte linii are portativul?",
+   "5",
+   [
+    "4",
+    "6",
+    "7"
+   ],
+   "Portativul are cinci linii orizontale.",
+   "🎼"
+  ],
+  [
+   "Câte spații are portativul?",
+   "4",
+   [
+    "5",
+    "3",
+    "6"
+   ],
+   "Între cele cinci linii sunt patru spații.",
+   "🎼"
+  ],
+  [
+   "Cum numărăm liniile portativului?",
+   "de jos în sus",
+   [
+    "de sus în jos",
+    "de la dreapta",
+    "la întâmplare"
+   ],
+   "Linia întâi este cea de jos, linia a cincea este cea de sus."
+  ],
+  [
+   "Cheia sol pornește de pe linia...",
+   "a doua",
+   [
+    "întâi",
+    "a treia",
+    "a cincea"
+   ],
+   "Cheia sol se încolăcește în jurul liniei a doua.",
+   "🎼"
+  ],
+  [
+   "După cheia sol, ce notă stă pe linia a doua?",
+   "sol1",
+   [
+    "do1",
+    "la1",
+    "mi1"
+   ],
+   "Cheia sol ne arată că pe linia a doua stă sol1."
+  ],
+  [
+   "Care este ordinea notelor?",
+   "do, re, mi, fa, sol, la, si",
+   [
+    "do, mi, re, fa, sol, si, la",
+    "re, do, mi, fa, la, sol, si",
+    "do, re, fa, mi, sol, la, si"
+   ],
+   "Cele șapte note se repetă mereu în această ordine.",
+   "🎵"
+  ],
+  [
+   "Câte note diferite au nume în șirul do, re, mi, fa, sol, la, si?",
+   "7",
+   [
+    "8",
+    "5",
+    "6"
+   ],
+   "Sunt șapte nume de note; după si vine iar do."
+  ],
+  [
+   "După nota si vine iar...",
+   "do",
+   [
+    "re",
+    "la",
+    "sol"
+   ],
+   "Ordinea se repetă: ..., la, si, do."
+  ],
+  [
+   "Cuvântul „octavă” vine de la numărul...",
+   "opt",
+   [
+    "șapte",
+    "cinci",
+    "doi"
+   ],
+   "De la o notă la următoarea cu același nume numărăm opt note."
+  ],
+  [
+   "Nota scrisă mai sus pe portativ sună...",
+   "mai înalt",
+   [
+    "mai jos",
+    "mai încet",
+    "mai lung"
+   ],
+   "Locul notei arată înălțimea sunetului.",
+   "⬆️"
+  ],
+  [
+   "Nota scrisă mai jos pe portativ sună...",
+   "mai jos, mai gros",
+   [
+    "mai înalt, mai subțire",
+    "mai tare",
+    "mai repede"
+   ],
+   "Cu cât nota stă mai jos, cu atât sunetul e mai gros.",
+   "⬇️"
+  ],
+  [
+   "Pe linia întâi a portativului stă nota...",
+   "mi1",
+   [
+    "do1",
+    "sol1",
+    "fa1"
+   ],
+   "Pe linii, de jos în sus: mi1, sol1, si1, re2, fa2."
+  ],
+  [
+   "Pe linia a treia, cea din mijloc, stă nota...",
+   "si1",
+   [
+    "la1",
+    "do2",
+    "sol1"
+   ],
+   "Sol1 pe linia a doua, la1 în spațiu, si1 pe linia a treia."
+  ],
+  [
+   "Pe linia a cincea, cea de sus, stă nota...",
+   "fa2",
+   [
+    "sol2",
+    "mi2",
+    "re2"
+   ],
+   "Fa2 stă pe linia de sus a portativului."
+  ],
+  [
+   "Ce notă stă deasupra liniei a cincea?",
+   "sol2",
+   [
+    "fa2",
+    "la2",
+    "mi2"
+   ],
+   "Sol2 stă deasupra portativului, lipit de linia a cincea."
+  ],
+  [
+   "Nota do2 stă...",
+   "în spațiul al treilea",
+   [
+    "pe linia a treia",
+    "sub portativ",
+    "pe linia a patra"
+   ],
+   "Do2 stă în spațiul al treilea."
+  ],
+  [
+   "Nota re2 stă...",
+   "pe linia a patra",
+   [
+    "în spațiul al patrulea",
+    "pe linia a cincea",
+    "pe linia a treia"
+   ],
+   "Imediat peste do2, pe linia a patra, stă re2."
+  ],
+  [
+   "Nota mi2 stă...",
+   "în spațiul al patrulea",
+   [
+    "pe linia a patra",
+    "pe linia a cincea",
+    "în spațiul al treilea"
+   ],
+   "De la re2 urcăm o treaptă: mi2 în spațiul al patrulea."
+  ],
+  [
+   "Nota do1 stă...",
+   "pe prima linie suplimentară de jos",
+   [
+    "pe linia întâi",
+    "în spațiul întâi",
+    "deasupra liniei a cincea"
+   ],
+   "Do1 este tăiat de o linie scurtă sub portativ."
+  ],
+  [
+   "Ce este o linie suplimentară?",
+   "o linie scurtă, sub sau peste portativ",
+   [
+    "a șasea linie lungă a portativului",
+    "linia cheii sol",
+    "o linie pentru titlul cântecului"
+   ],
+   "Linia suplimentară se desenează doar pentru nota care are nevoie."
+  ],
+  [
+   "Pe a doua linie suplimentară de jos stă nota...",
+   "la",
+   [
+    "si",
+    "sol",
+    "do1"
+   ],
+   "Pe prima linie stă do1, pe a doua stă la."
+  ],
+  [
+   "Ce notă atârnă chiar sub prima linie suplimentară de jos?",
+   "si",
+   [
+    "la",
+    "re1",
+    "sol"
+   ],
+   "Do1 stă pe linie, iar si atârnă sub ea."
+  ],
+  [
+   "Ce notă stă sub cele două linii suplimentare de jos?",
+   "sol",
+   [
+    "la",
+    "si",
+    "do"
+   ],
+   "Sol din octava mică este cea mai de jos notă de azi."
+  ],
+  [
+   "Notele sol, la și si de sub do1 fac parte din...",
+   "octava mică",
+   [
+    "octava întâi",
+    "octava a doua",
+    "octava mare"
+   ],
+   "Notele de sub do1 sunt din octava mică."
+  ],
+  [
+   "Notele de la do1 la si1 fac parte din...",
+   "octava întâi",
+   [
+    "octava mică",
+    "octava a doua",
+    "octava a treia"
+   ],
+   "Cifra 1 ne arată octava întâi."
+  ],
+  [
+   "Nota do2 face parte din...",
+   "octava a doua",
+   [
+    "octava întâi",
+    "octava mică",
+    "octava a treia"
+   ],
+   "De la do2 în sus începe octava a doua."
+  ],
+  [
+   "Ce ne arată cifra mică de lângă numele notei, ca la sol1?",
+   "octava",
+   [
+    "durata",
+    "tăria sunetului",
+    "linia"
+   ],
+   "Cifra ne spune din ce octavă face parte nota."
+  ],
+  [
+   "Care notă sună mai sus: sol1 sau sol2?",
+   "sol2",
+   [
+    "sol1",
+    "sună la fel",
+    "nu se poate ști"
+   ],
+   "Sol2 sună cu o octavă mai sus."
+  ],
+  [
+   "Care notă sună mai jos: sol din octava mică sau sol1?",
+   "sol din octava mică",
+   [
+    "sol1",
+    "sună la fel de jos",
+    "nu se poate ști"
+   ],
+   "Sol din octava mică stă sub portativ."
+  ],
+  [
+   "Pe pian, sunetele joase sunt...",
+   "în stânga",
+   [
+    "în dreapta",
+    "la mijloc",
+    "pe clapele negre"
+   ],
+   "Pe pian urcăm spre dreapta și coborâm spre stânga.",
+   "🎹"
+  ],
+  [
+   "Pe pian, sunetele înalte sunt...",
+   "în dreapta",
+   [
+    "în stânga",
+    "la mijloc",
+    "doar sus"
+   ],
+   "Spre dreapta sunetele urcă.",
+   "🎹"
+  ],
+  [
+   "Care e cea mai înaltă notă învățată în clasa a IV-a?",
+   "sol2",
+   [
+    "do2",
+    "fa2",
+    "la2"
+   ],
+   "Lecția merge de la sol din octava mică la sol2."
+  ],
+  [
+   "Care e cea mai joasă notă din lecție?",
+   "sol din octava mică",
+   [
+    "do1",
+    "la din octava mică",
+    "mi1"
+   ],
+   "Sol din octava mică stă sub două linii suplimentare."
+  ],
+  [
+   "Liniile suplimentare se numără printre liniile portativului.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Liniile suplimentare nu se numără; portativul are tot 5 linii."
+  ],
+  [
+   "Sol1 și sol2 au același nume.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Au același nume, dar sol2 sună mai sus."
+  ],
+  [
+   "Pentru sol2 avem nevoie de o linie suplimentară.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Sol2 stă deasupra liniei a cincea, lipit de ea, fără linie suplimentară."
+  ],
+  [
+   "În spațiul întâi stă nota...",
+   "fa1",
+   [
+    "mi1",
+    "sol1",
+    "la1"
+   ],
+   "În spații, de jos în sus: fa1, la1, do2, mi2."
+  ],
+  [
+   "În spațiul al doilea stă nota...",
+   "la1",
+   [
+    "sol1",
+    "si1",
+    "fa1"
+   ],
+   "La1 stă între linia a doua și linia a treia."
+  ],
+  [
+   "Ce notă vine după sol în ordinea notelor?",
+   "la",
+   [
+    "fa",
+    "si",
+    "do"
+   ],
+   "Ordinea: ..., fa, sol, la, si."
+  ],
+  [
+   "Ce notă vine înainte de mi?",
+   "re",
+   [
+    "fa",
+    "do",
+    "sol"
+   ],
+   "Ordinea: do, re, mi."
+  ],
+  [
+   "Completează: do, re, mi, ___, sol.",
+   "fa",
+   [
+    "la",
+    "si",
+    "re"
+   ],
+   "După mi vine fa.",
+   "🎵"
+  ],
+  [
+   "Completează: sol, la, si, ___.",
+   "do",
+   [
+    "re",
+    "fa",
+    "sol"
+   ],
+   "După si vine iar do.",
+   "🎵"
+  ],
+  [
+   "Când nota stă pe linie, linia o taie...",
+   "pe mijloc",
+   [
+    "deloc",
+    "doar sus",
+    "doar jos"
+   ],
+   "Capul notei de pe linie e tăiat pe mijloc."
+  ],
+  [
+   "Când nota stă în spațiu, capul ei...",
+   "stă între două linii și le atinge",
+   [
+    "este tăiat de o linie pe mijloc",
+    "stă deasupra portativului",
+    "nu atinge nicio linie lungă"
+   ],
+   "În spațiu nota stă între două linii."
+  ],
+  [
+   "Câte note numărăm de la sol1 la sol2?",
+   "8",
+   [
+    "7",
+    "9",
+    "6"
+   ],
+   "Sol, la, si, do, re, mi, fa, sol: opt note."
+  ],
+  [
+   "Ce notă stă pe linia a doua?",
+   "sol1",
+   [
+    "la1",
+    "fa1",
+    "mi1"
+   ],
+   "Acolo pornește cheia sol."
+  ],
+  [
+   "Ce notă stă pe linia a patra?",
+   "re2",
+   [
+    "do2",
+    "mi2",
+    "si1"
+   ],
+   "Do2 în spațiul al treilea, re2 pe linia a patra."
+  ],
+  [
+   "La notele de sub linia a treia, codița merge...",
+   "în sus, în dreapta capului",
+   [
+    "în jos, în stânga capului",
+    "în sus, în stânga capului",
+    "în jos, în dreapta capului"
+   ],
+   "Sub linia a treia codița urcă."
+  ],
+  [
+   "La notele de la linia a treia în sus, codița merge...",
+   "în jos, în stânga capului",
+   [
+    "în sus, în dreapta capului",
+    "în sus, în stânga capului",
+    "în jos, în dreapta capului"
+   ],
+   "Așa nota nu iese prea mult din portativ."
+  ],
+  [
+   "Notele sol, la, si din octava mică se scriu...",
+   "sub portativ",
+   [
+    "deasupra portativului",
+    "pe linia a treia",
+    "în spațiul al patrulea"
+   ],
+   "Ele au nevoie de linii suplimentare de jos."
+  ],
+  [
+   "Do1 stă pe linia suplimentară. Si stă...",
+   "sub ea",
+   [
+    "pe ea",
+    "deasupra ei",
+    "pe linia întâi"
+   ],
+   "Si atinge linia, dar nu este tăiat de ea."
+  ],
+  [
+   "Cele cinci linii pe care scriem notele se numesc...",
+   "portativ",
+   [
+    "cheie",
+    "octavă",
+    "codiță"
+   ],
+   "Portativul are cinci linii și patru spații.",
+   "🎼"
+  ],
+  [
+   "Semnul de la începutul portativului care arată locul lui sol1 este...",
+   "cheia sol",
+   [
+    "cheia fa",
+    "linia suplimentară",
+    "semnul de repetiție"
+   ],
+   "Cheia sol pornește de pe linia a doua."
+  ],
+  [
+   "Linia subțire lipită de capul notei se numește...",
+   "codiță",
+   [
+    "cheie",
+    "portativ",
+    "spațiu"
+   ],
+   "Codița merge în sus sau în jos, după locul notei."
+  ],
+  [
+   "Mi doi stă mai sus decât re doi.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Mi2 e în spațiul al patrulea, deasupra lui re2."
+  ]
+ ],
+ "normal": [
+  [
+   "Ce notă stă pe linia a treia, cu o treaptă peste la1?",
+   "si1",
+   [
+    "do2",
+    "sol1",
+    "re2"
+   ],
+   "De la la1 urcăm o treaptă pe linia a treia: si1."
+  ],
+  [
+   "Nota stă în spațiul al patrulea, deasupra lui re2. Ce notă este?",
+   "mi2",
+   [
+    "fa2",
+    "do2",
+    "sol2"
+   ],
+   "O treaptă peste re2 este mi2."
+  ],
+  [
+   "Ce note stau pe cele cinci linii, de jos în sus?",
+   "mi1, sol1, si1, re2, fa2",
+   [
+    "fa1, la1, do2, mi2, sol2",
+    "do1, mi1, sol1, si1, re2",
+    "mi1, fa1, sol1, la1, si1"
+   ],
+   "Pe linii: mi, sol, si, re, fa."
+  ],
+  [
+   "Ce note stau în cele patru spații, de jos în sus?",
+   "fa1, la1, do2, mi2",
+   [
+    "mi1, sol1, si1, re2",
+    "re1, fa1, la1, do2",
+    "fa1, sol1, la1, si1"
+   ],
+   "În spații: fa, la, do, mi."
+  ],
+  [
+   "Care dintre aceste note stă pe o linie a portativului?",
+   "si1",
+   [
+    "la1",
+    "do2",
+    "fa1"
+   ],
+   "Si1 stă pe linia a treia; celelalte stau în spații."
+  ],
+  [
+   "Care dintre aceste note stă într-un spațiu?",
+   "do2",
+   [
+    "re2",
+    "sol1",
+    "mi1"
+   ],
+   "Do2 stă în spațiul al treilea."
+  ],
+  [
+   "Care notă NU stă pe o linie a portativului?",
+   "mi2",
+   [
+    "mi1",
+    "re2",
+    "fa2"
+   ],
+   "Mi2 stă în spațiul al patrulea."
+  ],
+  [
+   "Care notă NU face parte din octava mică?",
+   "do1",
+   [
+    "sol",
+    "la",
+    "si"
+   ],
+   "Do1 este începutul octavei întâi."
+  ],
+  [
+   "Care notă NU face parte din octava a doua?",
+   "si1",
+   [
+    "do2",
+    "mi2",
+    "sol2"
+   ],
+   "Si1 este ultima notă a octavei întâi."
+  ],
+  [
+   "Unde scriem nota la1?",
+   "în spațiul al doilea",
+   [
+    "pe a doua linie suplimentară",
+    "pe linia a doua",
+    "pe linia a treia"
+   ],
+   "La1 e o treaptă peste sol1. Pe linia suplimentară stă la din octava mică."
+  ],
+  [
+   "Unde stă nota la din octava mică?",
+   "pe a doua linie suplimentară de jos",
+   [
+    "în spațiul al doilea",
+    "pe linia întâi",
+    "sub prima linie suplimentară"
+   ],
+   "La din octava mică are nevoie de două linii suplimentare."
+  ],
+  [
+   "Nota este tăiată pe mijloc de prima linie suplimentară de jos. Ce notă este?",
+   "do1",
+   [
+    "si",
+    "re1",
+    "la"
+   ],
+   "Do1 e tăiat de linie; si atârnă sub ea, re1 stă deasupra."
+  ],
+  [
+   "Pe ce linie a portativului stă mi1?",
+   "pe linia întâi",
+   [
+    "pe prima linie suplimentară",
+    "pe linia a doua",
+    "pe linia a treia"
+   ],
+   "Liniile suplimentare nu se numără; mi1 e pe linia întâi."
+  ],
+  [
+   "Ce notă atârnă sub linia întâi a portativului, deasupra lui do1?",
+   "re1",
+   [
+    "mi1",
+    "si",
+    "fa1"
+   ],
+   "Între do1 și mi1 stă re1."
+  ],
+  [
+   "Scriem re2 ca pătrime. Încotro merge codița?",
+   "în jos, în stânga capului",
+   [
+    "în sus, în dreapta capului",
+    "în sus, în stânga capului",
+    "nu are codiță"
+   ],
+   "Re2 stă deasupra liniei a treia, deci codița coboară."
+  ],
+  [
+   "Scriem fa1 ca pătrime. Încotro merge codița?",
+   "în sus, în dreapta capului",
+   [
+    "în jos, în stânga capului",
+    "în jos, în dreapta capului",
+    "nu are codiță"
+   ],
+   "Fa1 stă sub linia a treia, deci codița urcă."
+  ],
+  [
+   "Nota si1 are codița...",
+   "în jos, în stânga capului",
+   [
+    "în sus, în dreapta capului",
+    "în sus, în stânga capului",
+    "fără codiță"
+   ],
+   "De la linia a treia în sus, codița coboară."
+  ],
+  [
+   "Nota sol1 are codița...",
+   "în sus, în dreapta capului",
+   [
+    "în jos, în stânga capului",
+    "în jos, în dreapta capului",
+    "în sus, în stânga capului"
+   ],
+   "Sol1 stă pe linia a doua, sub linia a treia."
+  ],
+  [
+   "Nota fa2 are codița...",
+   "în jos, în stânga capului",
+   [
+    "în sus, în dreapta capului",
+    "în sus, în stânga capului",
+    "în jos, în dreapta capului"
+   ],
+   "Fa2 stă sus, deci codița coboară."
+  ],
+  [
+   "Care notă sună mai sus: mi2 sau la1?",
+   "mi2",
+   [
+    "la1",
+    "sună la fel",
+    "nu se știe fără să cântăm"
+   ],
+   "Mi2 stă mai sus pe portativ."
+  ],
+  [
+   "Care notă sună mai jos: si din octava mică sau re1?",
+   "si din octava mică",
+   [
+    "re1",
+    "sună la fel",
+    "nu se poate ști"
+   ],
+   "Si stă sub do1, re1 deasupra lui do1."
+  ],
+  [
+   "Care notă sună cel mai sus?",
+   "fa2",
+   [
+    "si1",
+    "do2",
+    "re2"
+   ],
+   "Fa2 stă pe linia a cincea, cea mai sus dintre ele."
+  ],
+  [
+   "Care notă sună cel mai jos?",
+   "la din octava mică",
+   [
+    "do1",
+    "re1",
+    "si din octava mică"
+   ],
+   "La stă pe a doua linie suplimentară de jos."
+  ],
+  [
+   "Ordonează de la cea mai joasă: do2, sol1, la (octava mică).",
+   "la, sol1, do2",
+   [
+    "sol1, la, do2",
+    "do2, sol1, la",
+    "la, do2, sol1"
+   ],
+   "Mai jos pe portativ înseamnă mai jos ca sunet."
+  ],
+  [
+   "De la do1 la do2 câte note numărăm?",
+   "8",
+   [
+    "7",
+    "9",
+    "10"
+   ],
+   "Do, re, mi, fa, sol, la, si, do: o octavă."
+  ],
+  [
+   "Câte trei note cu numele sol am învățat?",
+   "3",
+   [
+    "2",
+    "4",
+    "1"
+   ],
+   "Sol din octava mică, sol1 și sol2."
+  ],
+  [
+   "Sol din octava mică stă sub două linii suplimentare. Sol1 stă...",
+   "pe linia a doua",
+   [
+    "pe linia întâi",
+    "în spațiul al doilea",
+    "sub portativ"
+   ],
+   "Cheia sol arată locul lui sol1."
+  ],
+  [
+   "Din sol1 urcăm o octavă. Ajungem la...",
+   "sol2",
+   [
+    "la1",
+    "sol din octava mică",
+    "do2"
+   ],
+   "O octavă mai sus are același nume: sol2."
+  ],
+  [
+   "Din do2 coborâm o octavă. Ajungem la...",
+   "do1",
+   [
+    "si1",
+    "do din octava mică",
+    "sol1"
+   ],
+   "O octavă mai jos: do1."
+  ],
+  [
+   "Urcăm 2 trepte de la sol1. La ce notă ajungem?",
+   "si1",
+   [
+    "la1",
+    "do2",
+    "fa1"
+   ],
+   "Sol1, la1, si1."
+  ],
+  [
+   "Coborâm 2 trepte de la do1. La ce notă ajungem?",
+   "la din octava mică",
+   [
+    "si din octava mică",
+    "sol din octava mică",
+    "re1"
+   ],
+   "Do1, si, la."
+  ],
+  [
+   "Urcăm 3 trepte de la do2. La ce notă ajungem?",
+   "fa2",
+   [
+    "mi2",
+    "sol2",
+    "re2"
+   ],
+   "Do2, re2, mi2, fa2."
+  ],
+  [
+   "O notă stă pe linia a cincea. Ce notă este?",
+   "fa2",
+   [
+    "sol2",
+    "mi2",
+    "re2"
+   ],
+   "Pe ultima linie stă fa2."
+  ],
+  [
+   "Prima notă stă pe a doua linie suplimentară, a doua pe linia a doua. Care sunt notele?",
+   "la, apoi sol1",
+   [
+    "sol, apoi la1",
+    "la, apoi la1",
+    "si, apoi sol1"
+   ],
+   "A doua linie suplimentară: la; linia a doua: sol1."
+  ],
+  [
+   "Cântecul „Frate Ioane” se încheie cu do, sol, do. Unde stă acest sol?",
+   "sub două linii suplimentare",
+   [
+    "pe linia a doua",
+    "deasupra portativului",
+    "în spațiul al doilea"
+   ],
+   "Melodia coboară sub do1, deci e sol din octava mică."
+  ],
+  [
+   "Pe pian, sol din octava mică se află...",
+   "la stânga lui do1",
+   [
+    "la dreapta lui do1",
+    "la dreapta lui sol2",
+    "chiar pe do2"
+   ],
+   "Sunetele joase sunt în stânga.",
+   "🎹"
+  ],
+  [
+   "Pe pian, sol2 se află...",
+   "la dreapta lui do2",
+   [
+    "la stânga lui do1",
+    "la stânga lui sol1",
+    "între sol și la mic"
+   ],
+   "Sunetele înalte sunt în dreapta.",
+   "🎹"
+  ],
+  [
+   "Pentru ce desenăm linii suplimentare?",
+   "pentru note care nu încap pe portativ",
+   [
+    "pentru a decora portativul",
+    "pentru a arăta cheia sol",
+    "pentru a număra măsurile"
+   ],
+   "Linia suplimentară e scurtă, doar cât capul notei."
+  ],
+  [
+   "De ce codița merge în jos la notele de sus?",
+   "ca nota să nu iasă prea mult din portativ",
+   [
+    "ca nota să sune mai tare",
+    "ca nota să fie mai lungă",
+    "ca să fie mai frumoasă"
+   ],
+   "Codița se îndreaptă spre mijlocul portativului."
+  ],
+  [
+   "Do1 și si din octava mică seamănă. Cum le deosebim?",
+   "do1 e tăiat de linie, si atârnă sub ea",
+   [
+    "si e tăiat de linie, do1 atârnă sub ea",
+    "amândouă stau pe linie",
+    "do1 stă deasupra portativului"
+   ],
+   "Do1 pe linia suplimentară, si sub ea."
+  ],
+  [
+   "Joc: la notele de sus te ridici pe vârfuri, la cele de jos te ghemuiești. Ce faci la sol2?",
+   "mă ridic pe vârfuri",
+   [
+    "mă ghemuiesc",
+    "stau drept",
+    "mă așez pe scaun"
+   ],
+   "Sol2 e cea mai înaltă notă din lecție."
+  ],
+  [
+   "Joc: la notele de jos te ghemuiești. Ce faci la nota la de pe a doua linie suplimentară?",
+   "mă ghemuiesc",
+   [
+    "mă ridic pe vârfuri",
+    "stau drept",
+    "sar într-un picior"
+   ],
+   "Nota e jos, sub portativ."
+  ],
+  [
+   "Joc: la notele din mijlocul portativului stai drept. Ce notă e în mijloc?",
+   "si1",
+   [
+    "sol2",
+    "sol din octava mică",
+    "do1"
+   ],
+   "Si1 stă pe linia a treia, cea din mijloc."
+  ],
+  [
+   "Pe ce linie stă sol1 și pe ce linie stă si1?",
+   "a doua și a treia",
+   [
+    "întâi și a doua",
+    "a treia și a patra",
+    "a doua și a patra"
+   ],
+   "Sol1 pe linia a doua, si1 pe linia a treia."
+  ],
+  [
+   "Între re2 și fa2 stă nota...",
+   "mi2",
+   [
+    "do2",
+    "sol2",
+    "si1"
+   ],
+   "Re, mi, fa."
+  ],
+  [
+   "Între sol1 și si1 stă nota...",
+   "la1",
+   [
+    "fa1",
+    "do2",
+    "mi1"
+   ],
+   "Sol, la, si."
+  ],
+  [
+   "Între do1 și mi1 stă nota...",
+   "re1",
+   [
+    "si",
+    "fa1",
+    "sol1"
+   ],
+   "Do, re, mi."
+  ],
+  [
+   "Care note au nevoie de linii suplimentare de jos?",
+   "do1, si, la, sol",
+   [
+    "mi1, re1, do1, si",
+    "fa1, mi1, re1, do1",
+    "sol1, la1, si1, do2"
+   ],
+   "Do1 și notele din octava mică au linii suplimentare."
+  ],
+  [
+   "Re1 are nevoie de linie suplimentară proprie.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Re1 atârnă sub linia întâi, nu are linie proprie."
+  ],
+  [
+   "Fa1 și fa2 au același nume, dar fa2 sună mai sus.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Fa2 e cu o octavă mai sus decât fa1."
+  ],
+  [
+   "Nota din spațiul al treilea este o notă din octava a doua.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "În spațiul al treilea stă do2."
+  ],
+  [
+   "Ce notă este cu o treaptă mai jos decât sol1?",
+   "fa1",
+   [
+    "la1",
+    "mi1",
+    "re1"
+   ],
+   "Fa, sol: fa1 stă în spațiul întâi."
+  ],
+  [
+   "Ce notă este cu o treaptă mai sus decât fa2?",
+   "sol2",
+   [
+    "mi2",
+    "la2",
+    "sol1"
+   ],
+   "După fa vine sol: sol2, deasupra portativului."
+  ],
+  [
+   "Ce notă este cu o treaptă mai sus decât si din octava mică?",
+   "do1",
+   [
+    "re1",
+    "la",
+    "si1"
+   ],
+   "După si vine do: do1."
+  ]
+ ],
+ "greu": [
+  [
+   "Prima notă stă pe a doua linie suplimentară, a doua pe linia a doua, a treia în spațiul al treilea. Ce note sunt?",
+   "la, sol1, do2",
+   [
+    "sol, la1, do2",
+    "la, sol1, mi2",
+    "si, sol1, do2"
+   ],
+   "A doua linie suplimentară: la; linia a doua: sol1; spațiul al treilea: do2."
+  ],
+  [
+   "Melodia: mi1 (linia 1), sol1 (linia 2), si1 (linia 3). Cum se mișcă melodia?",
+   "urcă din linie în linie",
+   [
+    "coboară din linie în linie",
+    "stă pe loc",
+    "urcă din spațiu în spațiu"
+   ],
+   "Linia 1, 2, 3: urcă, sărind spațiile."
+  ],
+  [
+   "Melodia: mi2, re2, do2, si1. Ce face melodia?",
+   "coboară treaptă cu treaptă",
+   [
+    "urcă treaptă cu treaptă",
+    "sare câte o octavă",
+    "stă pe aceeași notă"
+   ],
+   "Mi, re, do, si: coboară câte o treaptă."
+  ],
+  [
+   "O notă stă cu o treaptă sub sol2. A doua stă cu o octavă sub ea. Care e a doua notă?",
+   "fa1",
+   [
+    "fa2",
+    "mi1",
+    "sol1"
+   ],
+   "O treaptă sub sol2 e fa2; o octavă mai jos: fa1."
+  ],
+  [
+   "Sunt 3 note: sol (octava mică), sol1, sol2. Câte octave sunt de la cea mai joasă la cea mai înaltă?",
+   "2",
+   [
+    "1",
+    "3",
+    "16"
+   ],
+   "De la sol mic la sol1 o octavă, de la sol1 la sol2 încă una."
+  ],
+  [
+   "De la la (octava mică) la la1, câte note numărăm?",
+   "8",
+   [
+    "7",
+    "9",
+    "15"
+   ],
+   "La, si, do, re, mi, fa, sol, la: o octavă."
+  ],
+  [
+   "Câte note diferite, cu octava lor, se scriu de la sol (octava mică) la sol2?",
+   "15",
+   [
+    "14",
+    "16",
+    "8"
+   ],
+   "Sol, la, si mici (3) + 7 din octava întâi + do2–sol2 (5) = 15."
+  ],
+  [
+   "Câte note din lecție stau pe liniile portativului (fără liniile suplimentare)?",
+   "5",
+   [
+    "4",
+    "6",
+    "7"
+   ],
+   "Mi1, sol1, si1, re2, fa2."
+  ],
+  [
+   "Câte note din lecție stau în spațiile portativului?",
+   "4",
+   [
+    "5",
+    "3",
+    "6"
+   ],
+   "Fa1, la1, do2, mi2."
+  ],
+  [
+   "Nota stă cu 2 trepte peste do2. Unde se scrie?",
+   "în spațiul al patrulea",
+   [
+    "pe linia a patra",
+    "pe linia a cincea",
+    "în spațiul al treilea"
+   ],
+   "Do2, re2, mi2: mi2 stă în spațiul al patrulea."
+  ],
+  [
+   "Nota stă cu 2 trepte sub mi1. Unde se scrie?",
+   "pe prima linie suplimentară de jos",
+   [
+    "sub prima linie suplimentară",
+    "pe linia întâi",
+    "în spațiul întâi"
+   ],
+   "Mi1, re1, do1: do1 stă pe prima linie suplimentară."
+  ],
+  [
+   "Nota stă cu 3 trepte sub do1. Ce notă este?",
+   "sol din octava mică",
+   [
+    "la din octava mică",
+    "fa din octava mică",
+    "si din octava mică"
+   ],
+   "Do1, si, la, sol."
+  ],
+  [
+   "Un copil spune: „Mi1 stă pe a doua linie, pentru că numără și linia suplimentară a lui do1.” Unde e greșeala?",
+   "liniile suplimentare nu se numără",
+   [
+    "mi1 stă în spațiul întâi",
+    "do1 nu are linie suplimentară",
+    "liniile se numără de sus"
+   ],
+   "Mi1 stă pe linia întâi a portativului."
+  ],
+  [
+   "Ana a scris sol2 pe o linie suplimentară de sus. Ce corectare îi faci?",
+   "sol2 stă deasupra liniei a cincea, fără linie suplimentară",
+   [
+    "sol2 stă pe linia a cincea",
+    "sol2 stă pe linia a doua",
+    "sol2 stă în spațiul al patrulea"
+   ],
+   "Pe prima linie suplimentară de sus ar sta la2."
+  ],
+  [
+   "Mihai a scris do2 pe linia a treia. Ce notă a scris de fapt?",
+   "si1",
+   [
+    "la1",
+    "do2",
+    "re2"
+   ],
+   "Pe linia a treia stă si1; do2 e în spațiul al treilea."
+  ],
+  [
+   "Ioana a scris la1 pe a doua linie suplimentară de jos. Ce notă a scris de fapt?",
+   "la din octava mică",
+   [
+    "la1",
+    "sol din octava mică",
+    "si din octava mică"
+   ],
+   "Pe a doua linie suplimentară stă la din octava mică; la1 e în spațiul al doilea."
+  ],
+  [
+   "O notă are codița în sus, în dreapta capului. Unde ar putea sta?",
+   "în spațiul al doilea",
+   [
+    "pe linia a patra",
+    "în spațiul al patrulea",
+    "pe linia a cincea"
+   ],
+   "Codița urcă doar la notele de sub linia a treia."
+  ],
+  [
+   "O notă are codița în jos, în stânga capului. Care poate fi?",
+   "re2",
+   [
+    "fa1",
+    "sol1",
+    "la1"
+   ],
+   "Re2 stă peste linia a treia."
+  ],
+  [
+   "Care șir conține doar note cu codița în sus?",
+   "mi1, sol1, la1",
+   [
+    "mi1, si1, do2",
+    "sol1, re2, fa2",
+    "la1, si1, mi2"
+   ],
+   "Toate stau sub linia a treia."
+  ],
+  [
+   "Care șir conține doar note cu codița în jos?",
+   "si1, re2, fa2",
+   [
+    "sol1, si1, re2",
+    "fa1, la1, do2",
+    "mi1, sol1, si1"
+   ],
+   "De la linia a treia în sus codița coboară."
+  ],
+  [
+   "Care pereche e formată din note aflate la o octavă distanță?",
+   "la1 și la din octava mică",
+   [
+    "la1 și si1",
+    "sol1 și la1",
+    "do1 și re1"
+   ],
+   "Același nume, octave diferite."
+  ],
+  [
+   "Pe linii stau mi, sol, si, re, fa. Ce notă lipsește din șirul mi1, sol1, ___, re2, fa2?",
+   "si1",
+   [
+    "la1",
+    "do2",
+    "si din octava mică"
+   ],
+   "Pe linia a treia stă si1."
+  ],
+  [
+   "În spații stau fa, la, do, mi. Ce notă lipsește din șirul fa1, la1, ___, mi2?",
+   "do2",
+   [
+    "si1",
+    "re2",
+    "do1"
+   ],
+   "În spațiul al treilea stă do2."
+  ],
+  [
+   "Care șir e ordonat de la sunetul cel mai jos la cel mai înalt?",
+   "sol, do1, la1, re2",
+   [
+    "do1, sol, la1, re2",
+    "sol, la1, do1, re2",
+    "re2, la1, do1, sol"
+   ],
+   "Sol mic, do1, la1, re2: urcăm pe portativ."
+  ],
+  [
+   "Care șir e ordonat de la sunetul cel mai înalt la cel mai jos?",
+   "sol2, mi2, si1, fa1",
+   [
+    "mi2, sol2, si1, fa1",
+    "fa1, si1, mi2, sol2",
+    "sol2, si1, mi2, fa1"
+   ],
+   "Coborâm pe portativ: sol2, mi2, si1, fa1."
+  ],
+  [
+   "Nota A stă în spațiul al doilea, nota B pe a doua linie suplimentară de jos. Ce putem spune?",
+   "au același nume, B sună cu o octavă mai jos",
+   [
+    "au același nume, B sună cu o octavă mai sus",
+    "sunt note diferite, B sună mai sus",
+    "sunt aceeași notă, sună la fel"
+   ],
+   "A este la1, B este la din octava mică."
+  ],
+  [
+   "Nota A stă pe linia a doua, nota B deasupra liniei a cincea. Ce putem spune?",
+   "amândouă sunt sol, B e cu o octavă mai sus",
+   [
+    "amândouă sunt sol, A e mai sus",
+    "A e sol, B e la",
+    "sunt la fel de înalte"
+   ],
+   "Sol1 și sol2."
+  ],
+  [
+   "Câte linii suplimentare de jos îi trebuie notei sol din octava mică?",
+   "2",
+   [
+    "1",
+    "3",
+    "0"
+   ],
+   "Sol atârnă sub a doua linie suplimentară."
+  ],
+  [
+   "Câte linii suplimentare de jos îi trebuie notei si din octava mică?",
+   "1",
+   [
+    "2",
+    "0",
+    "3"
+   ],
+   "Si atârnă sub prima linie suplimentară."
+  ],
+  [
+   "Care notă e mai aproape de do1: si din octava mică sau mi1?",
+   "si din octava mică",
+   [
+    "mi1",
+    "sunt la fel de aproape",
+    "niciuna"
+   ],
+   "Si e la o treaptă de do1, mi1 la două trepte."
+  ],
+  [
+   "Pornim de la si1, urcăm 4 trepte. La ce notă ajungem?",
+   "fa2",
+   [
+    "mi2",
+    "sol2",
+    "re2"
+   ],
+   "Si1, do2, re2, mi2, fa2."
+  ],
+  [
+   "Pornim de la re2, coborâm 4 trepte. La ce notă ajungem?",
+   "la1",
+   [
+    "si1",
+    "sol1",
+    "do2"
+   ],
+   "Re2, do2, si1, la1."
+  ],
+  [
+   "Pornim de la sol2 și coborâm 7 trepte. La ce notă ajungem?",
+   "sol1",
+   [
+    "la1",
+    "fa1",
+    "sol din octava mică"
+   ],
+   "7 trepte în jos = o octavă: sol1."
+  ],
+  [
+   "Pornim de la sol (octava mică) și urcăm 3 trepte. La ce notă ajungem?",
+   "do1",
+   [
+    "si din octava mică",
+    "re1",
+    "mi1"
+   ],
+   "Sol, la, si, do1."
+  ],
+  [
+   "O melodie începe pe linia întâi și urcă 4 trepte. Pe ce notă se oprește?",
+   "si1",
+   [
+    "la1",
+    "sol1",
+    "do2"
+   ],
+   "Mi1, fa1, sol1, la1, si1."
+  ],
+  [
+   "O melodie începe deasupra portativului și coboară 2 trepte. Pe ce notă se oprește?",
+   "mi2",
+   [
+    "fa2",
+    "re2",
+    "do2"
+   ],
+   "Sol2, fa2, mi2."
+  ],
+  [
+   "Câte note din lecție au cifra 2 în nume?",
+   "5",
+   [
+    "4",
+    "6",
+    "7"
+   ],
+   "Do2, re2, mi2, fa2, sol2."
+  ],
+  [
+   "Care notă e cea mai joasă dintre: re1, si, mi1, la?",
+   "la",
+   [
+    "si",
+    "re1",
+    "mi1"
+   ],
+   "La din octava mică stă pe a doua linie suplimentară."
+  ],
+  [
+   "Care notă e cea mai înaltă dintre: si1, do2, la1, re2?",
+   "re2",
+   [
+    "do2",
+    "si1",
+    "la1"
+   ],
+   "Re2 stă pe linia a patra."
+  ],
+  [
+   "Melodia „sol1, la1, si1, do2” urcă. Câte note sunt pe linii?",
+   "2",
+   [
+    "1",
+    "3",
+    "4"
+   ],
+   "Sol1 și si1 stau pe linii; la1 și do2 în spații."
+  ],
+  [
+   "În finalul „do, sol, do” din Frate Ioane, cât de departe e sol de do1?",
+   "3 trepte mai jos",
+   [
+    "3 trepte mai sus",
+    "o octavă mai jos",
+    "o treaptă mai jos"
+   ],
+   "Do1, si, la, sol: trei trepte în jos."
+  ],
+  [
+   "Pe pian, ce notă e mai la dreapta: fa1 sau do2?",
+   "do2",
+   [
+    "fa1",
+    "sunt în același loc",
+    "nu se poate ști"
+   ],
+   "Do2 sună mai sus, deci e mai la dreapta.",
+   "🎹"
+  ],
+  [
+   "Pe pian mergi spre stânga de la do1. Ce notă albă întâlnești prima?",
+   "si din octava mică",
+   [
+    "re1",
+    "la din octava mică",
+    "si1"
+   ],
+   "Spre stânga coborâm: do1, apoi si.",
+   "🎹"
+  ],
+  [
+   "Două note sunt la o octavă distanță. Una e pe linia întâi. Unde poate fi cealaltă?",
+   "în spațiul al patrulea",
+   [
+    "pe linia a cincea",
+    "în spațiul al treilea",
+    "pe linia a doua"
+   ],
+   "Mi1 pe linia întâi; mi2 în spațiul al patrulea."
+  ],
+  [
+   "Două note sunt la o octavă. Una stă în spațiul întâi. Unde e cealaltă?",
+   "pe linia a cincea",
+   [
+    "deasupra liniei a cincea",
+    "în spațiul al patrulea",
+    "pe linia a patra"
+   ],
+   "Fa1 în spațiul întâi; fa2 pe linia a cincea."
+  ],
+  [
+   "Do2 e în spațiul al treilea. Do1 e pe prima linie suplimentară de jos. Câte trepte sunt între ele, numărând ambele capete?",
+   "8",
+   [
+    "7",
+    "9",
+    "6"
+   ],
+   "Do, re, mi, fa, sol, la, si, do: 8 note."
+  ],
+  [
+   "Nota este tăiată de a doua linie suplimentară de jos. Cu o octavă mai sus, unde e?",
+   "în spațiul al doilea",
+   [
+    "pe linia a doua",
+    "pe linia a treia",
+    "pe prima linie suplimentară"
+   ],
+   "La din octava mică → la1, în spațiul al doilea."
+  ],
+  [
+   "Ce notă se scrie la fel ca sol1, dar cu o octavă mai jos?",
+   "sol sub două linii suplimentare",
+   [
+    "sol deasupra portativului",
+    "la pe a doua linie suplimentară",
+    "fa în spațiul întâi"
+   ],
+   "Sol din octava mică."
+  ],
+  [
+   "Care afirmație este adevărată?",
+   "si1 stă pe linia a treia",
+   [
+    "si1 stă în spațiul al treilea",
+    "do2 stă pe linia a treia",
+    "re2 stă în spațiul al patrulea"
+   ],
+   "Si1 pe linia a treia, do2 în spațiul al treilea."
+  ],
+  [
+   "Care afirmație este falsă?",
+   "fa2 stă deasupra portativului",
+   [
+    "mi1 stă pe linia întâi",
+    "do2 stă în spațiul al treilea",
+    "la1 stă în spațiul al doilea"
+   ],
+   "Fa2 stă pe linia a cincea; sol2 e deasupra."
+  ],
+  [
+   "Melodia sare de la do1 la do2. Ce salt face?",
+   "o octavă în sus",
+   [
+    "o octavă în jos",
+    "o treaptă în sus",
+    "două trepte în sus"
+   ],
+   "Același nume, mai sus: o octavă."
+  ],
+  [
+   "Melodia sare de la sol1 la sol din octava mică. Ce salt face?",
+   "o octavă în jos",
+   [
+    "o octavă în sus",
+    "o treaptă în jos",
+    "trei trepte în jos"
+   ],
+   "Sol din octava mică e cu o octavă sub sol1."
+  ],
+  [
+   "Câte note din octava întâi stau sub linia a treia (deci au codița în sus)?",
+   "6",
+   [
+    "5",
+    "7",
+    "4"
+   ],
+   "Do1, re1, mi1, fa1, sol1, la1: 6 note."
+  ],
+  [
+   "Cele 3 note din octava mică stau toate...",
+   "sub portativ",
+   [
+    "pe portativ",
+    "deasupra portativului",
+    "pe linia întâi"
+   ],
+   "Sol, la, si au nevoie de linii suplimentare."
+  ],
+  [
+   "Care notă din octava a doua stă pe o linie?",
+   "re2",
+   [
+    "do2",
+    "mi2",
+    "sol2"
+   ],
+   "Re2 pe linia a patra (și fa2 pe linia a cincea)."
+  ],
+  [
+   "Care pereche are o notă pe linie și una în spațiu?",
+   "sol1 și la1",
+   [
+    "sol1 și si1",
+    "mi1 și sol1",
+    "re2 și fa2"
+   ],
+   "Sol1 pe linie, la1 în spațiu."
+  ]
+ ]
+}

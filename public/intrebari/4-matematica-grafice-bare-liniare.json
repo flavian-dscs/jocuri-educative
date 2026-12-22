@@ -1,0 +1,1704 @@
+{
+ "id": "4-matematica-grafice-bare-liniare",
+ "titlu": "Grafice cu bare și grafice liniare",
+ "clasa": 4,
+ "materie": "matematica",
+ "usor": [
+  [
+   "Ce ne spune titlul unui grafic?",
+   "despre ce este graficul",
+   [
+    "cât înseamnă un pătrățel",
+    "care este cel mai mare număr",
+    "câte bare are graficul"
+   ],
+   "Titlul spune despre ce este graficul.",
+   "📊"
+  ],
+  [
+   "Ce ne spune scara unui grafic?",
+   "cât înseamnă un pătrățel",
+   [
+    "despre ce este graficul",
+    "care bară e cea mai înaltă",
+    "câte axe are graficul"
+   ],
+   "Scara arată cât înseamnă un pătrățel, de exemplu 1 pătrățel = 10.",
+   "📏"
+  ],
+  [
+   "Câte axe are un grafic cu bare?",
+   "2",
+   [
+    "1",
+    "3",
+    "4"
+   ],
+   "Un grafic are o axă orizontală și una verticală."
+  ],
+  [
+   "Ce grafic folosim ca să comparăm lucruri diferite, cum ar fi fructele preferate?",
+   "graficul cu bare",
+   [
+    "graficul liniar",
+    "axa timpului",
+    "tabelul de ore"
+   ],
+   "Barele compară lucruri diferite.",
+   "🍎"
+  ],
+  [
+   "Ce grafic folosim ca să arătăm cum se schimbă temperatura în timp?",
+   "graficul liniar",
+   [
+    "graficul cu bare",
+    "scara graficului",
+    "titlul graficului"
+   ],
+   "Graficul liniar urmărește o mărime în timp.",
+   "🌡️"
+  ],
+  [
+   "Pe un grafic liniar, linia urcă. Ce înseamnă?",
+   "mărimea crește",
+   [
+    "mărimea scade",
+    "mărimea rămâne la fel",
+    "graficul e greșit"
+   ],
+   "Linia care urcă arată o creștere.",
+   "↗️"
+  ],
+  [
+   "Pe un grafic liniar, linia coboară. Ce înseamnă?",
+   "mărimea scade",
+   [
+    "mărimea crește",
+    "mărimea rămâne la fel",
+    "scara s-a schimbat"
+   ],
+   "Linia care coboară arată o scădere.",
+   "↘️"
+  ],
+  [
+   "Pe un grafic liniar, linia stă orizontală. Ce înseamnă?",
+   "a rămas la fel",
+   [
+    "a crescut mult",
+    "a scăzut puțin",
+    "a crescut puțin"
+   ],
+   "Linia orizontală nici nu urcă, nici nu coboară.",
+   "➡️"
+  ],
+  [
+   "Un pătrățel = 10 elevi. O bară urcă 6 pătrățele. Câți elevi arată?",
+   "60",
+   [
+    "6",
+    "16",
+    "600"
+   ],
+   "6 pătrățele × 10 elevi = 60 de elevi."
+  ],
+  [
+   "Un pătrățel = 10 elevi. O bară urcă 4 pătrățele. Câți elevi arată?",
+   "40",
+   [
+    "4",
+    "14",
+    "50"
+   ],
+   "4 × 10 = 40 de elevi."
+  ],
+  [
+   "Un pătrățel = 10 kg. O bară urcă 8 pătrățele. Câte kilograme arată?",
+   "80",
+   [
+    "8",
+    "18",
+    "70"
+   ],
+   "8 × 10 = 80 de kilograme."
+  ],
+  [
+   "Un pătrățel = 2 grade. Un punct stă la 5 pătrățele de jos. Câte grade arată?",
+   "10",
+   [
+    "5",
+    "7",
+    "12"
+   ],
+   "5 × 2 = 10 grade."
+  ],
+  [
+   "Un pătrățel = 2 grade. Un punct stă la 3 pătrățele de jos. Câte grade arată?",
+   "6",
+   [
+    "3",
+    "5",
+    "8"
+   ],
+   "3 × 2 = 6 grade."
+  ],
+  [
+   "Un pătrățel = 10. O bară urcă 3 pătrățele și jumătate. Ce număr arată?",
+   "35",
+   [
+    "30",
+    "3",
+    "40"
+   ],
+   "3 pătrățele fac 30, jumătatea de pătrățel înseamnă 5: 30 + 5 = 35."
+  ],
+  [
+   "Un pătrățel = 10. Jumătate de pătrățel înseamnă:",
+   "5",
+   [
+    "10",
+    "2",
+    "1"
+   ],
+   "Jumătate din 10 este 5."
+  ],
+  [
+   "Un pătrățel = 10 elevi. Câte pătrățele urcă bara pentru 30 de elevi?",
+   "3",
+   [
+    "30",
+    "10",
+    "4"
+   ],
+   "30 : 10 = 3 pătrățele."
+  ],
+  [
+   "Un pătrățel = 10 elevi. Câte pătrățele urcă bara pentru 70 de elevi?",
+   "7",
+   [
+    "70",
+    "10",
+    "6"
+   ],
+   "70 : 10 = 7 pătrățele."
+  ],
+  [
+   "Barele arată: dans 80 de elevi, șah 40, pictură 20. La ce cerc merg cei mai mulți elevi?",
+   "dans",
+   [
+    "șah",
+    "pictură",
+    "teatru"
+   ],
+   "Bara cea mai înaltă, 80, este la dans.",
+   "💃"
+  ],
+  [
+   "Barele arată: dans 80 de elevi, șah 40, pictură 20. La ce cerc merg cei mai puțini elevi?",
+   "pictură",
+   [
+    "șah",
+    "dans",
+    "teatru"
+   ],
+   "Bara cea mai scundă, 20, este la pictură.",
+   "🎨"
+  ],
+  [
+   "Ce înseamnă un sondaj?",
+   "aceeași întrebare pusă mai multor oameni",
+   [
+    "o întrebare pusă unui singur om",
+    "un grafic desenat pe tablă",
+    "o măsurare cu rigla"
+   ],
+   "La sondaj întrebăm mai mulți oameni același lucru și numărăm răspunsurile.",
+   "🗳️"
+  ],
+  [
+   "La un grafic cu bare, toate barele au aceeași lățime. Ce contează?",
+   "înălțimea barei",
+   [
+    "culoarea barei",
+    "lățimea barei",
+    "ordinea culorilor"
+   ],
+   "Barele au aceeași lățime; contează cât de sus urcă."
+  ],
+  [
+   "La graficul liniar, ce desenăm pentru fiecare oră sau zi?",
+   "un punct",
+   [
+    "o bară",
+    "un cerc mare",
+    "un pătrat colorat"
+   ],
+   "Pentru fiecare valoare punem un punct, apoi unim punctele."
+  ],
+  [
+   "Cum unim punctele unui grafic liniar?",
+   "în ordine, cu segmente drepte",
+   [
+    "la întâmplare, cu linii curbe",
+    "de la dreapta la stânga, sărind",
+    "doar primul cu ultimul punct"
+   ],
+   "Punctele se unesc în ordine, de la stânga la dreapta, cu segmente drepte."
+  ],
+  [
+   "Pe axa orizontală a unui grafic liniar punem de obicei...",
+   "timpul",
+   [
+    "culorile",
+    "numele copiilor",
+    "fructele"
+   ],
+   "Graficul liniar urmărește o mărime în timp: ore, zile, luni.",
+   "⏰"
+  ],
+  [
+   "Ce grafic alegi pentru numărul de elevi din fiecare clasă a școlii?",
+   "graficul cu bare",
+   [
+    "graficul liniar",
+    "axa timpului",
+    "linia punctată"
+   ],
+   "Clasele sunt lucruri diferite, pe care le comparăm.",
+   "🏫"
+  ],
+  [
+   "Ce grafic alegi pentru înălțimea unei plante, măsurată în fiecare săptămână?",
+   "graficul liniar",
+   [
+    "graficul cu bare",
+    "tabelul cu bare",
+    "sondajul"
+   ],
+   "Aceeași plantă, măsurată în timp: graficul liniar.",
+   "🌱"
+  ],
+  [
+   "Graficul cu bare compară lucruri diferite.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Barele compară, de exemplu, sporturi, clase sau fructe."
+  ],
+  [
+   "Graficul liniar arată cum se schimbă o mărime în timp.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Linia urmărește aceeași mărime pe ore, zile sau luni."
+  ],
+  [
+   "Ca să citim corect un grafic, ne uităm întâi la scară.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Fără scară nu știm cât înseamnă un pătrățel."
+  ],
+  [
+   "Barele: mere 30 kg, pere 50 kg. Care bară e mai înaltă?",
+   "bara perelor",
+   [
+    "bara merelor",
+    "sunt la fel de înalte",
+    "nu se poate ști"
+   ],
+   "50 este mai mare decât 30.",
+   "🍐"
+  ],
+  [
+   "Barele: luni 20 de bilete, marți 35 de bilete. În ce zi s-au vândut mai multe bilete?",
+   "marți",
+   [
+    "luni",
+    "miercuri",
+    "în ambele la fel"
+   ],
+   "35 este mai mare decât 20.",
+   "🎟️"
+  ],
+  [
+   "Fotbalul are 60 de elevi, baschetul 30. Cu câți elevi mai mulți preferă fotbalul?",
+   "30",
+   [
+    "90",
+    "2",
+    "20"
+   ],
+   "Cu câți mai mulți: 60 − 30 = 30.",
+   "⚽"
+  ],
+  [
+   "Șahul are 40 de elevi, teatrul 45. Câți elevi merg împreună la cele două cercuri?",
+   "85",
+   [
+    "5",
+    "80",
+    "95"
+   ],
+   "Împreună: 40 + 45 = 85.",
+   "♟️"
+  ],
+  [
+   "Luni au fost 8 grade, marți 14 grade. Cu câte grade a crescut temperatura?",
+   "6",
+   [
+    "22",
+    "8",
+    "14"
+   ],
+   "14 − 8 = 6 grade.",
+   "🌡️"
+  ],
+  [
+   "Scara se alege după...",
+   "cel mai mare număr din tabel",
+   [
+    "cel mai mic număr din tabel",
+    "numărul de bare",
+    "culoarea graficului"
+   ],
+   "Cel mai mare număr trebuie să încapă pe foaie."
+  ],
+  [
+   "Pe axa verticală a graficului cu bare stau...",
+   "numerele",
+   [
+    "titlurile",
+    "culorile",
+    "orele"
+   ],
+   "În stânga, pe axa verticală, sunt numerele, crescând cu pași egali.",
+   "🔢"
+  ],
+  [
+   "Pe axa orizontală a graficului cu bare stau...",
+   "lucrurile comparate",
+   [
+    "numerele mari",
+    "scara graficului",
+    "titlul graficului"
+   ],
+   "Jos stau etichetele: cercuri, fructe, clase."
+  ],
+  [
+   "Numerele de pe axa verticală cresc din 10 în 10: 0, 10, 20, ___. Ce urmează?",
+   "30",
+   [
+    "25",
+    "40",
+    "21"
+   ],
+   "Pașii sunt egali: 20 + 10 = 30."
+  ],
+  [
+   "Pe axa timpului: ora 8, 10, 12, ___. Ce oră urmează?",
+   "14",
+   [
+    "13",
+    "16",
+    "11"
+   ],
+   "Orele cresc din două în două: 12 + 2 = 14.",
+   "⏰"
+  ],
+  [
+   "Barele pot sta și culcate, una sub alta.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Barele orizontale se citesc la fel: contează lungimea lor."
+  ],
+  [
+   "Totalul dintr-un grafic cu bare îl aflăm prin...",
+   "adunare",
+   [
+    "scădere",
+    "împărțire",
+    "înmulțire"
+   ],
+   "Totalul înseamnă să aduni toate barele.",
+   "➕"
+  ],
+  [
+   "„Cu câți mai mulți?” aflăm prin...",
+   "scădere",
+   [
+    "adunare",
+    "înmulțire",
+    "împărțire"
+   ],
+   "Cu câți mai mulți înseamnă diferență: scădem.",
+   "➖"
+  ],
+  [
+   "„De câte ori mai mulți?” aflăm prin...",
+   "împărțire",
+   [
+    "adunare",
+    "scădere",
+    "înmulțire"
+   ],
+   "De câte ori mai mult înseamnă împărțire.",
+   "➗"
+  ],
+  [
+   "Un pătrățel = 5 elevi. O bară urcă 4 pătrățele. Câți elevi arată?",
+   "20",
+   [
+    "4",
+    "9",
+    "25"
+   ],
+   "4 × 5 = 20 de elevi."
+  ],
+  [
+   "Un pătrățel = 100 de lei. O bară urcă 3 pătrățele. Câți lei arată?",
+   "300",
+   [
+    "3",
+    "103",
+    "30"
+   ],
+   "3 × 100 = 300 de lei.",
+   "💰"
+  ],
+  [
+   "Ce grafic alegi ca să compari culorile preferate ale colegilor?",
+   "graficul cu bare",
+   [
+    "graficul liniar",
+    "axa timpului",
+    "linia orizontală"
+   ],
+   "Culorile sunt lucruri diferite, deci barele.",
+   "🖍️"
+  ],
+  [
+   "Ce grafic alegi pentru temperatura măsurată din oră în oră?",
+   "graficul liniar",
+   [
+    "graficul cu bare",
+    "tabelul culorilor",
+    "sondajul"
+   ],
+   "Temperatura se schimbă în timp: graficul liniar.",
+   "⏱️"
+  ],
+  [
+   "Fiecare bară a unui grafic arată o valoare din tabel.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Din fiecare număr al tabelului desenăm o bară."
+  ],
+  [
+   "Ce urmează după ce strângem datele printr-un sondaj?",
+   "le trecem într-un tabel",
+   [
+    "desenăm doar titlul",
+    "ștergem răspunsurile",
+    "alegem culorile"
+   ],
+   "Numărăm răspunsurile și le trecem în tabel, apoi construim graficul.",
+   "📋"
+  ],
+  [
+   "Punctul de luni stă la 3 pătrățele, cel de marți la 6. Linia de la luni la marți...",
+   "urcă",
+   [
+    "coboară",
+    "stă orizontală",
+    "dispare"
+   ],
+   "Punctul de marți e mai sus, deci linia urcă."
+  ],
+  [
+   "Punctul de joi stă la 6 pătrățele, cel de vineri la 4. Linia de la joi la vineri...",
+   "coboară",
+   [
+    "urcă",
+    "stă orizontală",
+    "se oprește"
+   ],
+   "Punctul de vineri e mai jos, deci linia coboară."
+  ],
+  [
+   "Punctele de miercuri și joi stau amândouă la 5 pătrățele. Linia dintre ele...",
+   "stă orizontală",
+   [
+    "urcă mult",
+    "coboară mult",
+    "urcă puțin"
+   ],
+   "Aceeași înălțime: linia stă orizontală."
+  ],
+  [
+   "Barele arată: luni 25 de cărți, marți 40, miercuri 15. În ce zi s-au citit cele mai puține cărți?",
+   "miercuri",
+   [
+    "luni",
+    "marți",
+    "joi"
+   ],
+   "15 este cel mai mic număr.",
+   "📚"
+  ],
+  [
+   "Un pătrățel = 10. Bara urcă 2 pătrățele și jumătate. Ce număr arată?",
+   "25",
+   [
+    "20",
+    "30",
+    "2"
+   ],
+   "2 pătrățele fac 20, plus jumătate (5): 25."
+  ],
+  [
+   "Ce parte NU face parte dintr-un grafic?",
+   "semnătura elevului",
+   [
+    "titlul",
+    "axele",
+    "scara"
+   ],
+   "Graficul are titlu, două axe și scară."
+  ],
+  [
+   "Un pătrățel = 2 grade. Câte grade înseamnă jumătate de pătrățel?",
+   "1",
+   [
+    "2",
+    "5",
+    "10"
+   ],
+   "Jumătate din 2 este 1."
+  ]
+ ],
+ "normal": [
+  [
+   "Un pătrățel = 10. O bară urcă 6 pătrățele și jumătate. Ce număr arată?",
+   "65",
+   [
+    "60",
+    "6",
+    "70"
+   ],
+   "6 pătrățele fac 60, jumătatea încă 5: 65."
+  ],
+  [
+   "Un pătrățel = 10 elevi. Bara teatrului urcă 4 pătrățele și jumătate. Câți elevi merg la teatru?",
+   "45",
+   [
+    "40",
+    "4",
+    "50"
+   ],
+   "40 + 5 = 45 de elevi.",
+   "🎭"
+  ],
+  [
+   "Un pătrățel = 10 elevi. Bara roboticii urcă 5 pătrățele și jumătate. Câți elevi sunt?",
+   "55",
+   [
+    "5",
+    "50",
+    "60"
+   ],
+   "Atenție la scară: 50 + 5 = 55 de elevi.",
+   "🤖"
+  ],
+  [
+   "Un pătrățel = 10 elevi. Câte pătrățele urcă bara pentru 45 de elevi?",
+   "4 și jumătate",
+   [
+    "45",
+    "5",
+    "4"
+   ],
+   "40 înseamnă 4 pătrățele, 5 înseamnă jumătate de pătrățel."
+  ],
+  [
+   "Un pătrățel = 2 grade. Un punct stă la 7 pătrățele și jumătate. Câte grade arată?",
+   "15",
+   [
+    "14",
+    "7",
+    "16"
+   ],
+   "7 × 2 = 14, plus jumătate de pătrățel (1): 15 grade."
+  ],
+  [
+   "Un pătrățel = 2 grade. Câte pătrățele urcă punctul pentru 18 grade?",
+   "9",
+   [
+    "18",
+    "8",
+    "36"
+   ],
+   "18 : 2 = 9 pătrățele."
+  ],
+  [
+   "Cel mai mare număr din tabel este 400. Ce scară alegi?",
+   "1 pătrățel = 100",
+   [
+    "1 pătrățel = 1",
+    "1 pătrățel = 1000",
+    "1 pătrățel = 2"
+   ],
+   "Cu 100 pe pătrățel, 400 încape în 4 pătrățele."
+  ],
+  [
+   "Cel mai mare număr din tabel este 80. Ce scară e potrivită?",
+   "1 pătrățel = 10",
+   [
+    "1 pătrățel = 1",
+    "1 pătrățel = 100",
+    "1 pătrățel = 1000"
+   ],
+   "Cu 10 pe pătrățel, 80 încape în 8 pătrățele."
+  ],
+  [
+   "Cel mai mare număr din tabel este 600. Ce scară alegi?",
+   "1 pătrățel = 100",
+   [
+    "1 pătrățel = 1",
+    "1 pătrățel = 2",
+    "1 pătrățel = 1000"
+   ],
+   "600 încape în 6 pătrățele de câte 100."
+  ],
+  [
+   "De ce nu alegem scara 1 pătrățel = 1 pentru numărul 80?",
+   "ne-ar trebui 80 de pătrățele",
+   [
+    "barele ar fi prea scurte",
+    "graficul n-ar avea titlu",
+    "nu se poate scrie 80"
+   ],
+   "Cu 1 pe pătrățel graficul nu încape pe foaie."
+  ],
+  [
+   "Dans 80 de elevi, șah 40. Cu câți elevi mai mulți merg la dans?",
+   "40",
+   [
+    "120",
+    "2",
+    "20"
+   ],
+   "80 − 40 = 40 de elevi."
+  ],
+  [
+   "Robotică 55 de elevi, pictură 20. Cu câți elevi mai mulți merg la robotică?",
+   "35",
+   [
+    "75",
+    "45",
+    "25"
+   ],
+   "55 − 20 = 35."
+  ],
+  [
+   "Dans 80 de elevi, pictură 20. De câte ori mai mulți elevi merg la dans?",
+   "de 4 ori",
+   [
+    "de 60 de ori",
+    "de 2 ori",
+    "de 100 de ori"
+   ],
+   "80 : 20 = 4."
+  ],
+  [
+   "Șah 40 de elevi, pictură 20. De câte ori mai mulți merg la șah?",
+   "de 2 ori",
+   [
+    "de 20 de ori",
+    "de 60 de ori",
+    "de 4 ori"
+   ],
+   "40 : 20 = 2. Răspunsul 20 ar fi „cu câți mai mulți”."
+  ],
+  [
+   "Dans 90 de elevi, șah 30. De câte ori mai mulți elevi merg la dans?",
+   "de 3 ori",
+   [
+    "de 60 de ori",
+    "de 30 de ori",
+    "de 6 ori"
+   ],
+   "90 : 30 = 3."
+  ],
+  [
+   "Barele: șah 40, dans 80, robotică 55, pictură 20, teatru 45. Câți elevi sunt în total?",
+   "240",
+   [
+    "200",
+    "230",
+    "250"
+   ],
+   "40 + 80 + 55 + 20 + 45 = 240."
+  ],
+  [
+   "Barele: luni 30 de bilete, marți 45, miercuri 25. Câte bilete s-au vândut în total?",
+   "100",
+   [
+    "90",
+    "95",
+    "110"
+   ],
+   "30 + 45 + 25 = 100.",
+   "🎟️"
+  ],
+  [
+   "Barele: fotbal 60, înot 45, baschet 30, tenis 25, handbal 40. Câți elevi au răspuns?",
+   "200",
+   [
+    "190",
+    "205",
+    "180"
+   ],
+   "60 + 45 + 30 + 25 + 40 = 200."
+  ],
+  [
+   "Ora 8: 5 grade. Ora 12: 17 grade. Cu câte grade a crescut temperatura?",
+   "12",
+   [
+    "22",
+    "17",
+    "13"
+   ],
+   "17 − 5 = 12 grade."
+  ],
+  [
+   "Ora 16: 18 grade. Ora 18: 12 grade. Ce s-a întâmplat cu temperatura?",
+   "a scăzut cu 6 grade",
+   [
+    "a crescut cu 6 grade",
+    "a scăzut cu 30 de grade",
+    "a rămas la fel"
+   ],
+   "18 − 12 = 6, iar linia coboară."
+  ],
+  [
+   "Ora 14: 18 grade. Ora 16: 18 grade. Cum arată linia între aceste ore?",
+   "orizontală",
+   [
+    "urcă",
+    "coboară",
+    "lipsește"
+   ],
+   "Temperatura a rămas la fel."
+  ],
+  [
+   "Temperaturi: luni 6, marți 12, miercuri 14, joi 10, vineri 8 grade. Între ce zile a crescut cel mai mult?",
+   "luni și marți",
+   [
+    "marți și miercuri",
+    "joi și vineri",
+    "miercuri și joi"
+   ],
+   "De la 6 la 12: +6 grade, cea mai mare creștere."
+  ],
+  [
+   "Temperaturi: luni 6, marți 12, miercuri 14, joi 10, vineri 8 grade. În ce zi a fost cel mai cald?",
+   "miercuri",
+   [
+    "marți",
+    "joi",
+    "vineri"
+   ],
+   "14 grade este cea mai mare temperatură.",
+   "☀️"
+  ],
+  [
+   "Temperaturi: luni 6, marți 12, miercuri 14, joi 10, vineri 8 grade. De la ce zi a început să scadă?",
+   "de la miercuri",
+   [
+    "de la luni",
+    "de la marți",
+    "de la vineri"
+   ],
+   "După miercuri (14) urmează joi (10): scade."
+  ],
+  [
+   "Pe axa timpului scrie: ora 8, 10, 12, 16. Ce oră lipsește?",
+   "14",
+   [
+    "11",
+    "13",
+    "15"
+   ],
+   "Orele cresc din 2 în 2: după 12 vine 14."
+  ],
+  [
+   "Pe axa timpului scrie: luni, marți, joi, vineri. Ce lipsește?",
+   "miercuri",
+   [
+    "sâmbătă",
+    "duminică",
+    "nu lipsește nimic"
+   ],
+   "Zilele vin una după alta: marți, miercuri, joi."
+  ],
+  [
+   "Ce grafic alegi pentru înălțimea unui copil, măsurată în fiecare an?",
+   "graficul liniar",
+   [
+    "graficul cu bare",
+    "un sondaj în clasă",
+    "tabelul cu fructe"
+   ],
+   "Același copil, măsurat în timp.",
+   "📏"
+  ],
+  [
+   "Ce grafic alegi pentru numărul de mere, pere și prune culese de bunicul?",
+   "graficul cu bare",
+   [
+    "graficul liniar",
+    "axa timpului",
+    "un singur punct"
+   ],
+   "Merele, perele și prunele sunt lucruri diferite.",
+   "🍑"
+  ],
+  [
+   "Ce grafic alegi pentru numărul de vizitatori ai muzeului, lună de lună?",
+   "graficul liniar",
+   [
+    "graficul cu bare culcate",
+    "doar tabelul cu fructe",
+    "un singur pătrățel"
+   ],
+   "Numărul se schimbă în timp, lună de lună.",
+   "🏛️"
+  ],
+  [
+   "De ce nu unim cu o linie barele pentru cercuri diferite?",
+   "cercurile nu vin unul după altul în timp",
+   [
+    "liniile sunt greu de desenat",
+    "barele sunt prea înalte",
+    "așa ar ieși prea frumos"
+   ],
+   "Linia are sens doar pentru o mărime care se schimbă în timp."
+  ],
+  [
+   "Un copil a numărat 5 pătrățele și jumătate la bara roboticii și a spus „5 elevi și jumătate”. Ce a uitat?",
+   "scara graficului",
+   [
+    "titlul graficului",
+    "culoarea barei",
+    "lățimea barei"
+   ],
+   "Fiecare pătrățel înseamnă 10: 55 de elevi."
+  ],
+  [
+   "Un pătrățel = 10 elevi. Bara A urcă 7 pătrățele, bara B 3 pătrățele. Cu câți elevi mai mulți arată A?",
+   "40",
+   [
+    "4",
+    "10",
+    "100"
+   ],
+   "70 − 30 = 40 de elevi."
+  ],
+  [
+   "Un pătrățel = 100 de lei. O bară urcă 2 pătrățele și jumătate. Câți lei arată?",
+   "250",
+   [
+    "200",
+    "25",
+    "205"
+   ],
+   "2 × 100 = 200, plus jumătate (50): 250 de lei.",
+   "💰"
+  ],
+  [
+   "Un pătrățel = 5 kg. O bară urcă 7 pătrățele. Câte kilograme arată?",
+   "35",
+   [
+    "12",
+    "30",
+    "40"
+   ],
+   "7 × 5 = 35 de kilograme."
+  ],
+  [
+   "Un pătrățel = 20 de cărți. O bară urcă 4 pătrățele. Câte cărți arată?",
+   "80",
+   [
+    "24",
+    "40",
+    "60"
+   ],
+   "4 × 20 = 80 de cărți.",
+   "📚"
+  ],
+  [
+   "Un pătrățel = 50 de lei. Câte pătrățele urcă bara pentru 200 de lei?",
+   "4",
+   [
+    "2",
+    "5",
+    "40"
+   ],
+   "200 : 50 = 4 pătrățele."
+  ],
+  [
+   "Cu cât o bucată de linie e mai înclinată, cu atât schimbarea e...",
+   "mai mare",
+   [
+    "mai mică",
+    "la fel",
+    "fără importanță"
+   ],
+   "Linia abruptă arată o schimbare mare."
+  ],
+  [
+   "Barele: clasa a II-a 24 de elevi, clasa a III-a 28, clasa a IV-a 26. Ce clasă are cei mai mulți elevi?",
+   "clasa a III-a",
+   [
+    "clasa a II-a",
+    "clasa a IV-a",
+    "toate la fel"
+   ],
+   "28 este cel mai mare număr.",
+   "🏫"
+  ],
+  [
+   "Barele: mere 70 kg, pere 40 kg. Cu câte kilograme mai multe mere sunt?",
+   "30",
+   [
+    "110",
+    "3",
+    "40"
+   ],
+   "70 − 40 = 30 de kilograme.",
+   "🍎"
+  ],
+  [
+   "Ordonează de la bara cea mai înaltă: șah 40, dans 80, pictură 20.",
+   "dans, șah, pictură",
+   [
+    "pictură, șah, dans",
+    "șah, dans, pictură",
+    "dans, pictură, șah"
+   ],
+   "80 > 40 > 20."
+  ],
+  [
+   "Bara A arată 60 de elevi, bara B 30 de elevi. Bara A este...",
+   "de 2 ori mai înaltă",
+   [
+    "de 30 de ori mai înaltă",
+    "la fel de înaltă",
+    "de 3 ori mai înaltă"
+   ],
+   "60 : 30 = 2."
+  ],
+  [
+   "Scara este 1 pătrățel = 10. Bara de 60 urcă 6 pătrățele. Câte pătrățele urcă bara de 30?",
+   "3",
+   [
+    "6",
+    "30",
+    "4"
+   ],
+   "30 : 10 = 3 pătrățele."
+  ],
+  [
+   "O plantă: săptămâna 1, 2 cm; săptămâna 2, 5 cm; săptămâna 3, 9 cm. Cu câți cm a crescut în total?",
+   "7",
+   [
+    "9",
+    "16",
+    "11"
+   ],
+   "9 − 2 = 7 cm.",
+   "🌱"
+  ],
+  [
+   "O plantă: săptămâna 1, 2 cm; săptămâna 2, 5 cm; săptămâna 3, 9 cm. Când a crescut mai mult?",
+   "între săptămânile 2 și 3",
+   [
+    "între săptămânile 1 și 2",
+    "a crescut la fel",
+    "nu a crescut deloc"
+   ],
+   "De la 5 la 9 cm: +4; de la 2 la 5 cm: +3."
+  ],
+  [
+   "Pe un grafic liniar, linia doar urcă de la luni la vineri. Ce putem spune?",
+   "mărimea a crescut în fiecare zi",
+   [
+    "mărimea a scăzut în fiecare zi",
+    "mărimea a rămas la fel",
+    "luni a fost cea mai mare"
+   ],
+   "Linia care urcă tot timpul arată creștere."
+  ],
+  [
+   "Numerele de pe axa verticală: 0, 100, 200, ___, 400. Ce lipsește?",
+   "300",
+   [
+    "250",
+    "350",
+    "210"
+   ],
+   "Pașii sunt egali, din 100 în 100."
+  ],
+  [
+   "Numerele de pe axa verticală: 0, 2, 4, 6, ___. Ce urmează?",
+   "8",
+   [
+    "7",
+    "10",
+    "12"
+   ],
+   "Din 2 în 2: 6 + 2 = 8."
+  ],
+  [
+   "Pe un grafic liniar, primul punct de la stânga arată...",
+   "prima măsurare în timp",
+   [
+    "cea mai mare valoare",
+    "cea mai mică valoare",
+    "titlul graficului"
+   ],
+   "Timpul merge de la stânga la dreapta."
+  ],
+  [
+   "Ce informație NU aflăm dintr-un grafic cu bare despre cercuri?",
+   "numele elevilor de la cerc",
+   [
+    "ce cerc are cei mai mulți elevi",
+    "câți elevi are fiecare cerc",
+    "totalul elevilor"
+   ],
+   "Graficul arată numere, nu nume."
+  ],
+  [
+   "Într-un grafic cu bare, barele trebuie să stea la distanțe egale.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Barele au aceeași lățime și distanțe egale."
+  ],
+  [
+   "Pe axa timpului, orele pot sări, de exemplu 8, 10, 16, la distanțe egale.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Pașii trebuie să fie egali, altfel linia ne păcălește."
+  ],
+  [
+   "Graficul liniar e bun pentru a compara fructele preferate ale clasei.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Fructele sunt lucruri diferite: alegem barele."
+  ],
+  [
+   "Bara șahului: 40 de elevi. Bara dansului: 80. Bara dansului e cu câte pătrățele mai înaltă, dacă 1 pătrățel = 10?",
+   "4",
+   [
+    "40",
+    "8",
+    "2"
+   ],
+   "80 − 40 = 40, iar 40 : 10 = 4 pătrățele."
+  ],
+  [
+   "Luni 30 de elevi la bibliotecă, marți 45. Câți elevi au fost în cele două zile?",
+   "75",
+   [
+    "15",
+    "65",
+    "85"
+   ],
+   "30 + 45 = 75.",
+   "📖"
+  ],
+  [
+   "Ora 10: 10 grade. Ora 12: 15 grade. Cu câte grade a crescut?",
+   "5",
+   [
+    "25",
+    "10",
+    "15"
+   ],
+   "15 − 10 = 5 grade."
+  ],
+  [
+   "Un pătrățel = 10. O bară urcă 9 pătrățele. Ce număr arată?",
+   "90",
+   [
+    "9",
+    "19",
+    "80"
+   ],
+   "9 × 10 = 90."
+  ]
+ ],
+ "greu": [
+  [
+   "Școala vrea cel puțin 50 de elevi la fiecare cerc. Șahul are 40, pictura 20, teatrul 45. Câți elevi noi trebuie în total?",
+   "45",
+   [
+    "10",
+    "30",
+    "35"
+   ],
+   "La șah lipsesc 10, la pictură 30, la teatru 5: 10 + 30 + 5 = 45."
+  ],
+  [
+   "Fiecare cerc trebuie să aibă cel puțin 50 de elevi. Șahul are 35. Câți elevi mai trebuie la șah?",
+   "15",
+   [
+    "35",
+    "25",
+    "85"
+   ],
+   "50 − 35 = 15."
+  ],
+  [
+   "Linia punctată e trasă la 50. Barele: șah 40, dans 80, robotică 55, pictură 20. Câte bare trec de linie?",
+   "2",
+   [
+    "1",
+    "3",
+    "4"
+   ],
+   "Dans (80) și robotica (55) trec de 50."
+  ],
+  [
+   "Un pătrățel = 10 elevi. Dansul are 80 de elevi, șahul 40. Cu câte pătrățele e mai înaltă bara dansului?",
+   "4",
+   [
+    "40",
+    "8",
+    "2"
+   ],
+   "80 − 40 = 40 de elevi, adică 4 pătrățele."
+  ],
+  [
+   "Barele: fotbal 60, înot 45, baschet 30, tenis 25, handbal 40. Câți elevi au ales fotbal sau înot?",
+   "105",
+   [
+    "95",
+    "115",
+    "100"
+   ],
+   "60 + 45 = 105."
+  ],
+  [
+   "Barele: fotbal 60, înot 45, baschet 30, tenis 25, handbal 40. Câți elevi NU au ales fotbalul?",
+   "140",
+   [
+    "200",
+    "60",
+    "150"
+   ],
+   "Total 200, iar 200 − 60 = 140."
+  ],
+  [
+   "Barele: fotbal 60, baschet 30, tenis 25. De câte ori mai mulți au ales fotbalul decât baschetul?",
+   "de 2 ori",
+   [
+    "de 30 de ori",
+    "de 3 ori",
+    "de 35 de ori"
+   ],
+   "60 : 30 = 2."
+  ],
+  [
+   "Cercurile au 40, 80, 55, 20 și 45 de elevi. Cu câți elevi mai mulți are cercul cel mai mare decât cel mai mic?",
+   "60",
+   [
+    "100",
+    "40",
+    "35"
+   ],
+   "80 − 20 = 60."
+  ],
+  [
+   "Cel mai mare număr din tabel este 450. Ce scară se potrivește cel mai bine?",
+   "1 pătrățel = 50",
+   [
+    "1 pătrățel = 1",
+    "1 pătrățel = 1000",
+    "1 pătrățel = 2"
+   ],
+   "450 : 50 = 9 pătrățele, încape pe foaie."
+  ],
+  [
+   "Un pătrățel = 50 de lei. O bară urcă 6 pătrățele și jumătate. Câți lei arată?",
+   "325",
+   [
+    "300",
+    "650",
+    "350"
+   ],
+   "6 × 50 = 300, plus jumătate (25): 325 de lei."
+  ],
+  [
+   "Un pătrățel = 20 de kg. O bară urcă 3 pătrățele și jumătate. Câte kilograme arată?",
+   "70",
+   [
+    "60",
+    "35",
+    "80"
+   ],
+   "3 × 20 = 60, plus jumătate (10): 70 kg."
+  ],
+  [
+   "Un pătrățel = 4 grade. Un punct stă la 5 pătrățele și jumătate. Câte grade arată?",
+   "22",
+   [
+    "20",
+    "24",
+    "9"
+   ],
+   "5 × 4 = 20, plus jumătate (2): 22 de grade."
+  ],
+  [
+   "Temperaturi: ora 8, 6 grade; ora 10, 10; ora 12, 15; ora 14, 18; ora 16, 18; ora 18, 12. Între ce ore a crescut cel mai mult?",
+   "între 10 și 12",
+   [
+    "între 8 și 10",
+    "între 12 și 14",
+    "între 14 și 16"
+   ],
+   "+4, +5, +3, 0: cea mai mare creștere e între 10 și 12."
+  ],
+  [
+   "Temperaturi: ora 8, 6 grade; ora 12, 15; ora 16, 18; ora 18, 12. Cu câte grade a fost mai cald la ora 16 decât la ora 8?",
+   "12",
+   [
+    "24",
+    "6",
+    "18"
+   ],
+   "18 − 6 = 12 grade."
+  ],
+  [
+   "Temperaturi: ora 14, 18 grade; ora 16, 18; ora 18, 12. Ce povestește linia după ora 14?",
+   "stă orizontală, apoi coboară",
+   [
+    "urcă tot timpul",
+    "coboară, apoi urcă",
+    "stă orizontală până la final"
+   ],
+   "De la 18 la 18 (orizontală), apoi la 12 (coboară)."
+  ],
+  [
+   "O plantă: săptămâna 1, 3 cm; săptămâna 2, 7 cm; săptămâna 3, 12 cm; săptămâna 4, 14 cm. În ce săptămână a crescut cel mai mult?",
+   "în săptămâna a 3-a",
+   [
+    "în săptămâna a 2-a",
+    "în săptămâna a 4-a",
+    "a crescut la fel"
+   ],
+   "+4, +5, +2: cel mai mult între săptămânile 2 și 3.",
+   "🌱"
+  ],
+  [
+   "O plantă: 3 cm, 7 cm, 12 cm, 14 cm, în patru săptămâni. Cu câți cm a crescut de la prima la ultima măsurare?",
+   "11",
+   [
+    "14",
+    "17",
+    "36"
+   ],
+   "14 − 3 = 11 cm."
+  ],
+  [
+   "Biblioteca: ianuarie 120 de cărți împrumutate, februarie 150, martie 90. Câte cărți în total?",
+   "360",
+   [
+    "340",
+    "350",
+    "370"
+   ],
+   "120 + 150 + 90 = 360.",
+   "📚"
+  ],
+  [
+   "Biblioteca: ianuarie 120 de cărți, februarie 150, martie 90. Cu câte cărți mai puține în martie decât în februarie?",
+   "60",
+   [
+    "30",
+    "240",
+    "50"
+   ],
+   "150 − 90 = 60."
+  ],
+  [
+   "Biblioteca: ianuarie 120 de cărți, februarie 150, martie 90. Cum arată linia de la februarie la martie?",
+   "coboară",
+   [
+    "urcă",
+    "stă orizontală",
+    "dispare"
+   ],
+   "150 → 90: scade, linia coboară."
+  ],
+  [
+   "Mere 80 kg, pere 40 kg, prune 20 kg. Câte kilograme de pere și prune sunt, împreună, față de mere?",
+   "cu 20 kg mai puține",
+   [
+    "cu 20 kg mai multe",
+    "la fel de multe",
+    "cu 60 kg mai puține"
+   ],
+   "40 + 20 = 60, iar 80 − 60 = 20.",
+   "🍐"
+  ],
+  [
+   "Mere 80 kg, prune 20 kg. De câte ori mai multe mere sunt decât prune?",
+   "de 4 ori",
+   [
+    "de 60 de ori",
+    "de 3 ori",
+    "de 100 de ori"
+   ],
+   "80 : 20 = 4."
+  ],
+  [
+   "O bară arată 48 de elevi, scara e 1 pătrățel = 8. Câte pătrățele urcă bara?",
+   "6",
+   [
+    "8",
+    "5",
+    "40"
+   ],
+   "48 : 8 = 6 pătrățele."
+  ],
+  [
+   "Scara: 1 pătrățel = 10. Bara A urcă 7 pătrățele și jumătate, bara B 4 pătrățele. Cu cât e mai mare A?",
+   "35",
+   [
+    "3",
+    "30",
+    "40"
+   ],
+   "75 − 40 = 35."
+  ],
+  [
+   "Barele culcate: Ana a citit 12 cărți, Mihai 18, Ioana 9. Cu câte cărți a citit Mihai mai mult decât Ioana?",
+   "9",
+   [
+    "27",
+    "6",
+    "3"
+   ],
+   "18 − 9 = 9 cărți.",
+   "📖"
+  ],
+  [
+   "Barele culcate: Ana a citit 12 cărți, Mihai 18, Ioana 9. Care e ordinea de la cea mai lungă bară?",
+   "Mihai, Ana, Ioana",
+   [
+    "Ioana, Ana, Mihai",
+    "Ana, Mihai, Ioana",
+    "Mihai, Ioana, Ana"
+   ],
+   "18 > 12 > 9."
+  ],
+  [
+   "Barele: clasa A 24 de elevi, clasa B 28, clasa C 26, clasa D 22. Câți elevi sunt în cele patru clase?",
+   "100",
+   [
+    "90",
+    "98",
+    "102"
+   ],
+   "24 + 28 + 26 + 22 = 100."
+  ],
+  [
+   "Barele: clasa A 24, B 28, C 26, D 22. Câte clase au mai mult de 25 de elevi?",
+   "2",
+   [
+    "1",
+    "3",
+    "4"
+   ],
+   "Doar B (28) și C (26)."
+  ],
+  [
+   "Trei bare: 30, 60 și 90. Una dintre ele e de 3 ori mai mare decât alta. Care?",
+   "90 față de 30",
+   [
+    "60 față de 30",
+    "90 față de 60",
+    "30 față de 90"
+   ],
+   "90 : 30 = 3."
+  ],
+  [
+   "Vânzări de bilete: luni 40, marți 40, miercuri 65. Pe un grafic liniar, cum arată linia?",
+   "orizontală, apoi urcă",
+   [
+    "urcă, apoi coboară",
+    "coboară, apoi urcă",
+    "urcă tot timpul"
+   ],
+   "Luni = marți: orizontală; miercuri mai mult: urcă."
+  ],
+  [
+   "Ce grafic ar arăta cum s-a schimbat numărul de elevi ai școlii în ultimii 5 ani?",
+   "graficul liniar",
+   [
+    "graficul cu bare pentru cercuri",
+    "un sondaj despre fructe",
+    "axa cu nume de copii"
+   ],
+   "O singură mărime urmărită în timp."
+  ],
+  [
+   "Ce grafic ar compara câte medalii a luat fiecare școală la concurs?",
+   "graficul cu bare",
+   [
+    "graficul liniar pe ore",
+    "o linie între școli",
+    "axa timpului"
+   ],
+   "Școlile sunt lucruri diferite, pe care le comparăm.",
+   "🏅"
+  ],
+  [
+   "Un elev a pus pe axa timpului: ianuarie, februarie, aprilie, mai, la distanțe egale. Ce greșeală a făcut?",
+   "a sărit luna martie",
+   [
+    "a pus lunile în ordine",
+    "a folosit lunile",
+    "a început cu ianuarie"
+   ],
+   "Pașii trebuie să fie egali; lipsește martie."
+  ],
+  [
+   "Un elev a unit cu o linie barele pentru sporturi. Ce greșeală a făcut?",
+   "sporturile nu vin unele după altele în timp",
+   [
+    "a pus barele prea aproape",
+    "a desenat titlul prea mare",
+    "a folosit scara corectă"
+   ],
+   "Linia are sens doar pentru o mărime în timp."
+  ],
+  [
+   "Temperatura a crescut de la 4 la 16 grade în 3 ore, câte la fel în fiecare oră. Cu câte grade pe oră?",
+   "4",
+   [
+    "12",
+    "3",
+    "16"
+   ],
+   "16 − 4 = 12, iar 12 : 3 = 4 grade pe oră."
+  ],
+  [
+   "Graficul: luni 10 sticle strânse, marți 25, miercuri 40. Dacă tot așa continuă, câte vor fi joi?",
+   "55",
+   [
+    "50",
+    "45",
+    "60"
+   ],
+   "Crește cu 15 pe zi: 40 + 15 = 55.",
+   "♻️"
+  ],
+  [
+   "Graficul: 5, 10, 15, 20 de pagini citite în 4 zile. Câte pagini s-au citit în total?",
+   "50",
+   [
+    "20",
+    "40",
+    "45"
+   ],
+   "5 + 10 + 15 + 20 = 50."
+  ],
+  [
+   "Concursul: echipa Albastră 120 de puncte, Roșie 90, Verde 150. Cu câte puncte trebuia să mai aibă Roșie ca să egaleze Verde?",
+   "60",
+   [
+    "30",
+    "90",
+    "240"
+   ],
+   "150 − 90 = 60."
+  ],
+  [
+   "Echipa Albastră 120 de puncte, Roșie 90, Verde 150. Câte puncte au strâns împreună?",
+   "360",
+   [
+    "350",
+    "340",
+    "300"
+   ],
+   "120 + 90 + 150 = 360."
+  ],
+  [
+   "Un pătrățel = 10. Bara A urcă 8 pătrățele. Bara B e de 2 ori mai mică. Ce număr arată B?",
+   "40",
+   [
+    "4",
+    "160",
+    "60"
+   ],
+   "A = 80, iar 80 : 2 = 40."
+  ],
+  [
+   "Un pătrățel = 10. Bara șahului e de 4 pătrățele, bara dansului de 2 ori mai înaltă. Câți elevi merg la dans?",
+   "80",
+   [
+    "40",
+    "8",
+    "60"
+   ],
+   "Șah 40, dans 40 × 2 = 80."
+  ],
+  [
+   "Un pătrățel = 10 elevi. Câte pătrățele urcă bara pentru 65 de elevi?",
+   "6 și jumătate",
+   [
+    "65",
+    "6",
+    "7 și jumătate"
+   ],
+   "60 = 6 pătrățele, 5 = jumătate de pătrățel."
+  ],
+  [
+   "Graficul arată: 3 elevi au 1 frate, 5 elevi au 2 frați. Câți frați au în total acești elevi?",
+   "13",
+   [
+    "8",
+    "10",
+    "15"
+   ],
+   "3 × 1 + 5 × 2 = 3 + 10 = 13."
+  ],
+  [
+   "Ana spune: „Linia coboară, deci luni a fost cel mai frig”. Linia coboară de luni la vineri. Are dreptate?",
+   "nu, vineri a fost cel mai frig",
+   [
+    "da, luni a fost cel mai frig",
+    "nu, miercuri a fost cel mai frig",
+    "nu se poate ști nimic"
+   ],
+   "Linia coboară: temperatura scade, deci ultima zi e cea mai rece."
+  ],
+  [
+   "Un tabel are valorile 15, 35, 25, 45. Ce scară e cea mai potrivită?",
+   "1 pătrățel = 5",
+   [
+    "1 pătrățel = 100",
+    "1 pătrățel = 1000",
+    "1 pătrățel = 3"
+   ],
+   "Toate numerele se împart exact la 5, iar 45 încape în 9 pătrățele."
+  ],
+  [
+   "Cu scara 1 pătrățel = 5, câte pătrățele urcă bara pentru 35?",
+   "7",
+   [
+    "5",
+    "30",
+    "35"
+   ],
+   "35 : 5 = 7 pătrățele."
+  ],
+  [
+   "Temperaturile au fost: 12, 12, 12 grade, trei zile la rând. Cum arată linia?",
+   "orizontală",
+   [
+    "urcă",
+    "coboară",
+    "în zigzag"
+   ],
+   "Valori egale: linia stă orizontală."
+  ],
+  [
+   "Barele: lapte 30 de sticle, suc 45, apă 75. Apa e cât laptele și sucul împreună?",
+   "da",
+   [
+    "nu"
+   ],
+   "30 + 45 = 75."
+  ],
+  [
+   "Dacă scara se schimbă de la 1 pătrățel = 10 la 1 pătrățel = 20, bara pentru 80 devine...",
+   "mai scundă, de 4 pătrățele",
+   [
+    "mai înaltă, de 16 pătrățele",
+    "la fel, de 8 pătrățele",
+    "mai scundă, de 2 pătrățele"
+   ],
+   "80 : 20 = 4 pătrățele."
+  ],
+  [
+   "Excursie: clasa a IV-a A, 28 de elevi; a IV-a B, 26. Autocarul are 50 de locuri. Câți elevi nu încap?",
+   "4",
+   [
+    "2",
+    "24",
+    "6"
+   ],
+   "28 + 26 = 54, iar 54 − 50 = 4.",
+   "🚌"
+  ],
+  [
+   "Pe graficul cu bare: martie 40 de flori plantate, aprilie de 2 ori mai multe. Câte flori în cele două luni?",
+   "120",
+   [
+    "80",
+    "60",
+    "100"
+   ],
+   "Aprilie: 80; total: 40 + 80 = 120.",
+   "🌷"
+  ],
+  [
+   "Linia graficului urcă de la 8 la 20 grade, apoi coboară la 14. Cu câte grade a scăzut?",
+   "6",
+   [
+    "12",
+    "14",
+    "20"
+   ],
+   "20 − 14 = 6 grade."
+  ],
+  [
+   "O bară arată 90 de elevi, alta 30. Cu câți mai mulți și de câte ori mai mulți?",
+   "cu 60, de 3 ori",
+   [
+    "cu 3, de 60 de ori",
+    "cu 60, de 60 de ori",
+    "cu 30, de 3 ori"
+   ],
+   "90 − 30 = 60; 90 : 30 = 3."
+  ],
+  [
+   "Graficul liniar al greutății unui cățel: 2 kg, 4 kg, 6 kg, 8 kg, lună de lună. Ce putem prezice pentru luna următoare?",
+   "10 kg",
+   [
+    "8 kg",
+    "9 kg",
+    "12 kg"
+   ],
+   "Crește cu 2 kg pe lună: 8 + 2 = 10.",
+   "🐶"
+  ]
+ ]
+}

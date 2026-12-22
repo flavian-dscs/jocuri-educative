@@ -1,0 +1,1730 @@
+{
+ "id": "4-romana-diagrama-venn",
+ "titlu": "Diagrama Venn: asemănări și deosebiri",
+ "clasa": 4,
+ "materie": "romana",
+ "usor": [
+  [
+   "Ce înseamnă a compara?",
+   "a căuta asemănări și deosebiri",
+   [
+    "a număra lucrurile de pe masă",
+    "a desena un singur lucru",
+    "a alege la întâmplare un lucru"
+   ],
+   "Ce au la fel și ce au diferit.",
+   "⚖️"
+  ],
+  [
+   "Ce este asemănarea?",
+   "ce au la fel lucrurile comparate",
+   [
+    "ce are doar unul dintre lucruri",
+    "ce nu are niciunul dintre ele",
+    "numele celui care face comparația"
+   ],
+   "La fel = asemănare."
+  ],
+  [
+   "Ce este deosebirea?",
+   "ce are doar unul dintre lucruri",
+   [
+    "ce au la fel amândouă lucrurile",
+    "ce nu are niciunul, deloc",
+    "titlul diagramei, sus"
+   ],
+   "Diferit = deosebire."
+  ],
+  [
+   "Creionul și pixul servesc amândouă la scris. Ce este aceasta?",
+   "o asemănare",
+   [
+    "o deosebire",
+    "un criteriu",
+    "un titlu"
+   ],
+   "Au la fel.",
+   "✏️"
+  ],
+  [
+   "Creionul se ascute, pixul nu. Ce este aceasta?",
+   "o deosebire",
+   [
+    "o asemănare",
+    "zona comună",
+    "un criteriu"
+   ],
+   "Doar creionul se ascute."
+  ],
+  [
+   "Câte cercuri are diagrama Venn?",
+   "2",
+   [
+    "1",
+    "3",
+    "4"
+   ],
+   "Două cercuri care se suprapun.",
+   "⭕"
+  ],
+  [
+   "Cum sunt așezate cercurile diagramei Venn?",
+   "se suprapun la mijloc",
+   [
+    "stau departe unul de altul",
+    "unul e în interiorul celuilalt",
+    "sunt unul sub altul, separat"
+   ],
+   "Au o parte comună."
+  ],
+  [
+   "După cine poartă numele diagrama Venn?",
+   "John Venn, matematician englez",
+   [
+    "un pictor francez foarte celebru",
+    "un scriitor român de basme și povești",
+    "un explorator spaniol care a călătorit mult"
+   ],
+   "Matematician englez."
+  ],
+  [
+   "Ce reprezintă fiecare cerc?",
+   "unul dintre lucrurile comparate",
+   [
+    "o asemănare între cele două lucruri",
+    "un criteriu după care comparăm",
+    "titlul întregii diagrame, scris mare"
+   ],
+   "Un cerc pentru fiecare lucru."
+  ],
+  [
+   "Cum se numește partea unde cercurile se suprapun?",
+   "zona comună",
+   [
+    "zona liberă",
+    "capul diagramei",
+    "marginea de jos"
+   ],
+   "La mijloc."
+  ],
+  [
+   "Unde scriem asemănările?",
+   "în zona comună, la mijloc",
+   [
+    "în părțile din afară ale cercurilor",
+    "sub diagramă, într-o notă",
+    "în titlu, deasupra cercurilor"
+   ],
+   "Ce au la fel, la mijloc."
+  ],
+  [
+   "Unde scriem deosebirile?",
+   "în părțile din afară ale cercurilor",
+   [
+    "în zona comună, la mijloc, o dată",
+    "deasupra diagramei, în titlu, mare",
+    "nicăieri, deosebirile nu se scriu"
+   ],
+   "Ce are doar unul."
+  ],
+  [
+   "Ce este un criteriu de comparație?",
+   "aspectul după care comparăm",
+   [
+    "o asemănare scrisă la mijloc",
+    "o greșeală din diagramă",
+    "cercul cel mai mare"
+   ],
+   "De exemplu culoarea, hrana."
+  ],
+  [
+   "Care poate fi un criteriu de comparație?",
+   "hrana",
+   [
+    "amândoi",
+    "și...și",
+    "pe când"
+   ],
+   "Aspectul după care comparăm."
+  ],
+  [
+   "Care poate fi un criteriu de comparație?",
+   "culoarea",
+   [
+    "zona comună",
+    "asemănarea",
+    "cercul"
+   ],
+   "Și mărimea, felul de a fi."
+  ],
+  [
+   "Câți pași are construirea diagramei Venn?",
+   "5",
+   [
+    "3",
+    "4",
+    "2"
+   ],
+   "Aleg, criterii, la fel/diferit, scriu, verific."
+  ],
+  [
+   "Primul pas: ce facem?",
+   "aleg cele două lucruri pe care le compar",
+   [
+    "scriu direct textul de comparație, fără diagramă",
+    "desenez trei cercuri separate, departe unul de altul",
+    "verific ideile de la mijloc cu „și..., și...”"
+   ],
+   "Întâi alegem."
+  ],
+  [
+   "Albina și fluturele sunt amândoi insecte. Unde scriem?",
+   "la mijloc",
+   [
+    "doar la albină",
+    "doar la fluture",
+    "nicăieri"
+   ],
+   "Au la fel.",
+   "🐝"
+  ],
+  [
+   "Albina și fluturele au amândoi 6 picioare. Unde scriem?",
+   "la mijloc",
+   [
+    "doar la albină",
+    "doar la fluture",
+    "în titlu"
+   ],
+   "Asemănare.",
+   "🦋"
+  ],
+  [
+   "Albina și fluturele se hrănesc cu nectar din flori. Unde scriem?",
+   "la mijloc",
+   [
+    "doar la albină",
+    "doar la fluture",
+    "sub diagramă"
+   ],
+   "Amândoi beau nectar."
+  ],
+  [
+   "Unde trăiește albina?",
+   "în stup, cu familia ei",
+   [
+    "singură, prin livezi și pajiști",
+    "în apă, pe fundul lacului",
+    "sub pământ, ca râma"
+   ],
+   "Deosebire față de fluture."
+  ],
+  [
+   "Unde trăiește fluturele?",
+   "singur, prin livezi și pajiști",
+   [
+    "în stup, împreună cu familia",
+    "în apă, pe fundul lacului adânc",
+    "în pământ, ca furnicile și râmele"
+   ],
+   "Deosebire față de albină."
+  ],
+  [
+   "Albina face miere. Ce scriem la fluture, pe același criteriu?",
+   "nu face miere",
+   [
+    "are aripi colorate",
+    "e o insectă",
+    "bea nectar"
+   ],
+   "Criteriul: ce produc."
+  ],
+  [
+   "Matei și Radu sunt colegi de bancă. Unde scriem?",
+   "la mijloc",
+   [
+    "doar la Matei",
+    "doar la Radu",
+    "nicăieri"
+   ],
+   "Amândoi sunt colegi de bancă.",
+   "👦"
+  ],
+  [
+   "Matei e vorbăreț. Ce scriem la Radu, pe același criteriu?",
+   "e liniștit",
+   [
+    "citește atlase",
+    "vrea să fie explorator",
+    "iubește animalele"
+   ],
+   "Criteriul: cum sunt."
+  ],
+  [
+   "Ce face Matei în pauze?",
+   "joacă fotbal",
+   [
+    "citește atlase",
+    "doarme",
+    "desenează"
+   ],
+   "Matei e vorbăreț.",
+   "⚽"
+  ],
+  [
+   "Ce face Radu în pauze?",
+   "citește atlase",
+   [
+    "joacă fotbal",
+    "cântă la chitară",
+    "aleargă prin curte"
+   ],
+   "Radu e liniștit.",
+   "📚"
+  ],
+  [
+   "Ce vrea să devină Matei?",
+   "medic veterinar",
+   [
+    "explorator",
+    "pilot de avion",
+    "profesor de sport"
+   ],
+   "Iubește animalele."
+  ],
+  [
+   "Ce vrea să devină Radu?",
+   "explorator",
+   [
+    "medic veterinar",
+    "bucătar",
+    "cântăreț"
+   ],
+   "Citește atlase.",
+   "🧭"
+  ],
+  [
+   "Amândoi băieții merg duminica la adăpostul de câini. Unde scriem?",
+   "la mijloc",
+   [
+    "doar la Matei",
+    "doar la Radu",
+    "sub diagramă"
+   ],
+   "Asemănare.",
+   "🐕"
+  ],
+  [
+   "Ce cuvinte arată o asemănare?",
+   "amândoi, și..., și...",
+   [
+    "pe când, spre deosebire de",
+    "iar, în schimb",
+    "dar, însă"
+   ],
+   "Ce au la fel."
+  ],
+  [
+   "Ce cuvinte arată o deosebire?",
+   "pe când, spre deosebire de",
+   [
+    "amândoi, și..., și..., la fel",
+    "la fel ca, tot așa ca",
+    "amândouă, deopotrivă, la fel"
+   ],
+   "Ce au diferit."
+  ],
+  [
+   "Completează: „... Matei, ... Radu iubesc animalele.”",
+   "Și, și",
+   [
+    "Pe când, iar",
+    "Nici, dar",
+    "Spre, de"
+   ],
+   "Asemănare: și..., și..."
+  ],
+  [
+   "Bicicleta și trotineta au amândouă roți și ghidon. Unde scriem?",
+   "la mijloc",
+   [
+    "doar la bicicletă",
+    "doar la trotinetă",
+    "nicăieri"
+   ],
+   "Asemănare.",
+   "🚲"
+  ],
+  [
+   "Bicicleta o pedalăm. Ce scriem la trotinetă, pe același criteriu?",
+   "o împingem cu piciorul",
+   [
+    "are roți și ghidon",
+    "purtăm cască pe ea",
+    "e un mijloc de transport"
+   ],
+   "Criteriul: cum o punem în mișcare.",
+   "🛴"
+  ],
+  [
+   "„Și pe bicicletă, și pe trotinetă purtăm cască.” Unde scriem?",
+   "la mijloc",
+   [
+    "doar la bicicletă",
+    "doar la trotinetă",
+    "nicăieri"
+   ],
+   "E adevărat pentru amândouă.",
+   "⛑️"
+  ],
+  [
+   "Pentru mai mult de două lucruri, ce e mai potrivit?",
+   "tabelul",
+   [
+    "diagrama Venn cu două cercuri",
+    "un singur cerc",
+    "o poezie"
+   ],
+   "Tabelul compară mai multe."
+  ],
+  [
+   "Diagrama Venn e potrivită când comparăm...",
+   "două lucruri",
+   [
+    "zece lucruri",
+    "un singur lucru",
+    "nimic"
+   ],
+   "Două cercuri."
+  ],
+  [
+   "O idee scrisă la mijloc trebuie să fie adevărată pentru amândouă.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Zona comună."
+  ],
+  [
+   "Deosebirile se scriu în zona comună.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Deosebirile stau în părți."
+  ],
+  [
+   "Putem compara și două texte cu diagrama Venn.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Povestea și textul informativ."
+  ],
+  [
+   "Ce scriem în zona comună la cele două texte despre veverițe?",
+   "din alunele uitate cresc copaci",
+   [
+    "veverița are un nume, Ronțăilă",
+    "veverița vorbește ca un om",
+    "veverița râde și se bucură"
+   ],
+   "Amândouă spun asta.",
+   "🐿️"
+  ],
+  [
+   "Veverița Ronțăilă vorbește și are un nume. Unde scriem?",
+   "doar la poveste",
+   [
+    "doar la textul informativ",
+    "la mijloc",
+    "nicăieri"
+   ],
+   "Textul informativ nu dă nume."
+  ],
+  [
+   "Ce fel de text este povestea cu Ronțăilă?",
+   "literar",
+   [
+    "informativ",
+    "un tabel",
+    "o rețetă"
+   ],
+   "Are personaje și întâmplări inventate."
+  ],
+  [
+   "Ce fel de text e cel despre toate veverițele care ascund alune?",
+   "informativ",
+   [
+    "literar",
+    "o poezie",
+    "o ghicitoare"
+   ],
+   "Dă informații adevărate."
+  ],
+  [
+   "Ce ascund veverițele toamna?",
+   "alune și ghinde",
+   [
+    "pietre și frunze",
+    "mere și pere",
+    "ciuperci uscate"
+   ],
+   "În multe locuri.",
+   "🌰"
+  ],
+  [
+   "Ce a văzut Ronțăilă primăvara?",
+   "un alun mic răsărit",
+   [
+    "o grădină plină de flori",
+    "un lac cu apă limpede",
+    "o altă veveriță, prietena ei"
+   ],
+   "Din aluna uitată.",
+   "🌱"
+  ],
+  [
+   "Ce a spus Ronțăilă râzând?",
+   "„Mi-am pus singură grădina!”",
+   [
+    "„Unde sunt toate alunele mele?”",
+    "„Mi-e tare foame, vreau alune!”",
+    "„Vine iarna, să mă ascund!”"
+   ],
+   "Vorbește, deci e personaj."
+  ],
+  [
+   "Albina și fluturele: ce criteriu e „unde trăiesc”?",
+   "un criteriu de comparație",
+   [
+    "o asemănare între ei",
+    "zona comună a diagramei",
+    "unul dintre cele două cercuri"
+   ],
+   "Aspectul după care comparăm."
+  ],
+  [
+   "Ce are doar albina, față de fluture?",
+   "face miere",
+   [
+    "e insectă",
+    "are 6 picioare",
+    "bea nectar"
+   ],
+   "Deosebire.",
+   "🍯"
+  ],
+  [
+   "Ce au la fel creionul și pixul?",
+   "servesc la scris",
+   [
+    "se ascut",
+    "se șterg cu guma",
+    "au mină de grafit"
+   ],
+   "Asemănare."
+  ],
+  [
+   "Ce are doar creionul, față de pix?",
+   "scrisul se șterge cu guma",
+   [
+    "servește la scris",
+    "se ține în mână",
+    "e folosit la școală, de elevi"
+   ],
+   "Deosebire."
+  ],
+  [
+   "Ce au la fel pisica și câinele?",
+   "sunt animale de companie",
+   [
+    "amândoi miaună când le e foame",
+    "amândoi latră la străini",
+    "amândoi zboară prin curte"
+   ],
+   "Asemănare.",
+   "🐱"
+  ],
+  [
+   "Ce are doar pisica, față de câine?",
+   "miaună",
+   [
+    "e animal",
+    "are blană",
+    "are patru picioare"
+   ],
+   "Deosebire."
+  ],
+  [
+   "Ce are doar câinele, față de pisică?",
+   "latră",
+   [
+    "are coadă",
+    "are blană",
+    "doarme"
+   ],
+   "Deosebire.",
+   "🐶"
+  ],
+  [
+   "Diagrama Venn ne ajută să așezăm o comparație...",
+   "simplu și ordonat",
+   [
+    "încurcat și greu de citit",
+    "doar în cuvinte lungi",
+    "doar cu cifre"
+   ],
+   "Ca să nu încurcăm ideile."
+  ],
+  [
+   "Ce comparăm într-o diagramă cu „soarele” și „luna”?",
+   "două corpuri cerești",
+   [
+    "două animale sălbatice",
+    "două texte literare",
+    "două personaje de basm"
+   ],
+   "Fiecare cerc e unul.",
+   "🌞"
+  ]
+ ],
+ "normal": [
+  [
+   "Care e ordinea pașilor la diagrama Venn?",
+   "aleg lucrurile, stabilesc criteriile, decid la fel sau diferit, scriu, verific",
+   [
+    "scriu, verific, aleg lucrurile, stabilesc criteriile, decid la fel sau diferit",
+    "verific, scriu textul, aleg un singur lucru, desenez un cerc, gata",
+    "desenez cercurile, apoi închid caietul și nu mai scriu nimic în ele"
+   ],
+   "Cinci pași."
+  ],
+  [
+   "La al patrulea pas, unde scriem ce e diferit?",
+   "în părți, în pereche",
+   [
+    "la mijloc, o singură dată",
+    "în titlu, sus",
+    "nicăieri"
+   ],
+   "Deosebirile în perechi."
+  ],
+  [
+   "Ce facem la al cincilea pas?",
+   "verificăm fiecare idee de la mijloc",
+   [
+    "ștergem toată diagrama și o luăm de la capăt",
+    "adăugăm încă un cerc, al treilea",
+    "scriem doar titlul diagramei, mare"
+   ],
+   "Cu și..., și..."
+  ],
+  [
+   "Cum verificăm o idee de la mijloc?",
+   "o spunem cu „și..., și...” și vedem dacă e adevărată",
+   [
+    "o spunem cu „pe când” și vedem dacă sună frumos",
+    "o scriem de trei ori și o subliniem cu roșu, apăsat",
+    "o citim invers, de la coadă la cap, cu voce tare"
+   ],
+   "Trebuie să fie adevărată pentru amândouă."
+  ],
+  [
+   "Verificăm: „Și Matei, și Radu joacă fotbal în pauze.” E adevărat?",
+   "nu, o mutăm la Matei",
+   [
+    "da, rămâne la mijloc",
+    "nu, o mutăm la Radu",
+    "nu, o ștergem complet"
+   ],
+   "Radu citește atlase."
+  ],
+  [
+   "Verificăm: „Și albina, și fluturele fac miere.” E adevărat?",
+   "nu, o mutăm la albină",
+   [
+    "da, rămâne la mijloc",
+    "nu, o mutăm la fluture",
+    "da, o scriem în ambele părți"
+   ],
+   "Doar albina face miere."
+  ],
+  [
+   "Care e prima capcană a diagramei Venn?",
+   "aceeași idee scrisă în ambele părți",
+   [
+    "o idee scrisă o singură dată, la mijloc",
+    "o pereche pe același criteriu",
+    "verificarea cu și..., și..."
+   ],
+   "E de fapt o asemănare."
+  ],
+  [
+   "Un elev scrie „are 6 picioare” și la albină, și la fluture. Ce trebuie să facă?",
+   "să o scrie o singură dată, la mijloc",
+   [
+    "să o lase în ambele părți, așa e bine",
+    "să o șteargă de tot, nu e importantă",
+    "să o mute în titlul diagramei, sus"
+   ],
+   "E o asemănare."
+  ],
+  [
+   "Care e a doua capcană?",
+   "deosebiri fără pereche, pe criterii diferite",
+   [
+    "asemănări scrise corect la mijloc",
+    "verificarea ideilor cu „și..., și...”",
+    "folosirea criteriilor de comparație"
+   ],
+   "Perechea pe același criteriu."
+  ],
+  [
+   "Ce face pereche cu „trăiește în stup” la fluture?",
+   "trăiește singur",
+   [
+    "are aripi colorate",
+    "e insectă",
+    "bea nectar"
+   ],
+   "Același criteriu: unde trăiesc."
+  ],
+  [
+   "Care idee face pereche cu „Matei vrea să fie medic veterinar”?",
+   "Radu vrea să fie explorator",
+   [
+    "Radu e un băiat liniștit",
+    "Radu citește atlase în pauze",
+    "Radu iubește foarte mult animalele"
+   ],
+   "Același criteriu."
+  ],
+  [
+   "Care idee face pereche cu „Matei joacă fotbal în pauze”?",
+   "Radu citește atlase în pauze",
+   [
+    "Radu vrea să fie explorator",
+    "Radu e un băiat liniștit",
+    "Radu e coleg de bancă cu Matei"
+   ],
+   "Același criteriu: ce fac în pauze."
+  ],
+  [
+   "Care e a treia capcană?",
+   "la mijloc ajunge ceva adevărat doar pentru unul",
+   [
+    "scriem asemănările la mijloc, o dată",
+    "scriem deosebirile în perechi, pe criterii",
+    "comparăm după criterii, pe rând"
+   ],
+   "Verificăm cu și..., și..."
+  ],
+  [
+   "De ce „are aripi colorate” nu face pereche cu „trăiește în stup”?",
+   "sunt criterii diferite",
+   [
+    "sunt prea lungi",
+    "sunt amândouă asemănări",
+    "nu sunt despre insecte"
+   ],
+   "Unul e aspectul, altul locul."
+  ],
+  [
+   "Ce criterii putem folosi la personaje?",
+   "cum sunt, ce fac, ce le place, ce vor să devină",
+   [
+    "câte litere are numele fiecăruia",
+    "ce culoare are coperta cărții",
+    "câte pagini are textul cu ei"
+   ],
+   "Criterii pentru personaje."
+  ],
+  [
+   "Ce criterii am folosit la albină și fluture?",
+   "ce sunt, picioare, hrană, unde trăiesc, ce produc",
+   [
+    "ce culoare are cartea, cine a scris-o, câte pagini are",
+    "ce vor să devină, ce le place, cum sunt ca fire",
+    "cum se pedalează, ce purtăm pe cap, cum stăm pe ele"
+   ],
+   "Cinci criterii."
+  ],
+  [
+   "Câte asemănări erau la mijloc în diagrama albină–fluture?",
+   "3",
+   [
+    "1",
+    "5",
+    "0"
+   ],
+   "Insecte, 6 picioare, nectar."
+  ],
+  [
+   "Care e asemănarea dintre poveste și textul informativ despre veverițe?",
+   "amândouă spun că din alunele uitate cresc copaci",
+   [
+    "amândouă au o veveriță care vorbește și râde",
+    "amândouă dau un nume veveriței, Ronțăilă",
+    "amândouă sunt poezii cu rimă, despre toamnă"
+   ],
+   "Ce au în comun."
+  ],
+  [
+   "Ce scriem doar la textul informativ despre veverițe?",
+   "vorbește despre toate veverițele",
+   [
+    "veverița are un nume, Ronțăilă",
+    "veverița vorbește și râde tare",
+    "veverița are emoții, se bucură"
+   ],
+   "Informații adevărate, generale."
+  ],
+  [
+   "Ce scriem doar la poveste?",
+   "veverița are nume, vorbește, are emoții",
+   [
+    "din alune cresc copaci noi, cu timpul",
+    "veverițele ascund alune și ghinde",
+    "e vorba despre toamnă și primăvară"
+   ],
+   "Text literar."
+  ],
+  [
+   "Ce arată diagrama despre cele două texte?",
+   "unul e literar, celălalt informativ",
+   [
+    "amândouă sunt poezii cu rimă",
+    "amândouă sunt texte informative",
+    "amândouă sunt întâmplări inventate"
+   ],
+   "Felul textelor."
+  ],
+  [
+   "Cum scriem textul de comparație din diagramă?",
+   "întâi asemănările, apoi deosebirile, pe perechi",
+   [
+    "întâi deosebirile, apoi titlul, la final nimic altceva",
+    "doar asemănările, fără nicio deosebire scrisă",
+    "doar cuvintele din cercuri, unul lângă altul, fără legături"
+   ],
+   "Ordinea textului."
+  ],
+  [
+   "Care propoziție arată o asemănare?",
+   "Și albina, și fluturele sunt insecte.",
+   [
+    "Albina trăiește în stup, pe când fluturele trăiește singur.",
+    "Spre deosebire de fluture, albina face miere.",
+    "Fluturele nu face miere, iar albina face."
+   ],
+   "„Și..., și...”."
+  ],
+  [
+   "Care propoziție arată o deosebire?",
+   "Matei e vorbăreț, pe când Radu e liniștit.",
+   [
+    "Și Matei, și Radu iubesc animalele.",
+    "Amândoi plimbă câinii duminica, la adăpost.",
+    "Matei și Radu sunt colegi de bancă."
+   ],
+   "„Pe când”."
+  ],
+  [
+   "Completează: „Albina trăiește în stup, ... fluturele trăiește singur.”",
+   "pe când",
+   [
+    "și",
+    "amândoi",
+    "la fel ca"
+   ],
+   "Deosebire."
+  ],
+  [
+   "Completează: „... de Radu, Matei vrea să fie medic veterinar.”",
+   "Spre deosebire",
+   [
+    "La fel ca",
+    "Și cu",
+    "Amândoi"
+   ],
+   "Deosebire."
+  ],
+  [
+   "Completează: „... iubesc animalele.” (Matei și Radu)",
+   "Amândoi",
+   [
+    "Pe când",
+    "Spre deosebire",
+    "Iar"
+   ],
+   "Asemănare."
+  ],
+  [
+   "„Matei, la fel ca Radu, merge la adăpost.” Ce arată „la fel ca”?",
+   "o asemănare",
+   [
+    "o deosebire",
+    "un criteriu",
+    "o greșeală"
+   ],
+   "Au la fel."
+  ],
+  [
+   "„În pauze, Matei joacă fotbal, iar Radu citește.” Ce arată „iar”?",
+   "o deosebire, pe pereche",
+   [
+    "o asemănare între ei",
+    "zona comună a diagramei",
+    "titlul textului de comparație"
+   ],
+   "Pune alături două lucruri diferite."
+  ],
+  [
+   "De ce e bine să scriem deosebirile una în dreptul celeilalte?",
+   "ca să se vadă că răspund la același criteriu",
+   [
+    "ca să ocupe mai mult loc pe foaie, să pară multe",
+    "ca să pară diagrama mai colorată și mai veselă",
+    "ca să nu mai trebuiască să le citim pe toate"
+   ],
+   "Perechi pe criterii."
+  ],
+  [
+   "Ce are doar trotineta, față de bicicletă?",
+   "o împingem cu piciorul",
+   [
+    "are roți",
+    "are ghidon",
+    "purtăm cască pe ea"
+   ],
+   "Deosebire."
+  ],
+  [
+   "Ce are doar bicicleta, față de trotinetă?",
+   "pedale",
+   [
+    "roți",
+    "ghidon",
+    "cască"
+   ],
+   "Deosebire."
+  ],
+  [
+   "Pe bicicletă stăm pe șa. Ce scriem la trotinetă, pe același criteriu?",
+   "stăm în picioare",
+   [
+    "o împingem cu piciorul",
+    "are roți",
+    "purtăm cască"
+   ],
+   "Criteriul: cum stăm."
+  ],
+  [
+   "Ce idee ar fi greșit scrisă la mijloc, la bicicletă și trotinetă?",
+   "au pedale",
+   [
+    "au roți",
+    "au ghidon",
+    "purtăm cască"
+   ],
+   "Doar bicicleta are pedale."
+  ],
+  [
+   "Ce idee ar fi greșit scrisă la mijloc, la Matei și Radu?",
+   "e vorbăreț",
+   [
+    "sunt colegi de bancă",
+    "iubesc animalele",
+    "merg la adăpost duminica"
+   ],
+   "Doar Matei e vorbăreț."
+  ],
+  [
+   "Ce comparăm cu diagrama Venn, din cele de mai jos?",
+   "două personaje dintr-o poveste",
+   [
+    "cinci orașe după populație",
+    "zece copii după înălțime",
+    "douăzeci de animale după greutate"
+   ],
+   "Două lucruri."
+  ],
+  [
+   "De ce pentru cinci orașe folosim tabelul, nu diagrama Venn?",
+   "tabelul compară mai multe lucruri după aceleași criterii",
+   [
+    "diagrama Venn e mult prea colorată pentru orașe",
+    "tabelul nu are deloc criterii de comparație",
+    "diagrama Venn nu are cercuri, ci doar linii"
+   ],
+   "Venn: două lucruri."
+  ],
+  [
+   "Mărul e roșu, para e galbenă. Ce criteriu e?",
+   "culoarea",
+   [
+    "gustul",
+    "forma",
+    "mărimea fructului"
+   ],
+   "Aspectul comparat.",
+   "🍎"
+  ],
+  [
+   "Mărul și para sunt fructe. Unde scriem?",
+   "la mijloc",
+   [
+    "doar la măr",
+    "doar la pară",
+    "nicăieri"
+   ],
+   "Asemănare.",
+   "🍐"
+  ],
+  [
+   "Iarna e rece, vara e caldă. Ce criteriu e?",
+   "temperatura",
+   [
+    "culoarea",
+    "mărimea",
+    "gustul zăpezii"
+   ],
+   "Aspectul comparat."
+  ],
+  [
+   "Iarna și vara sunt anotimpuri. Unde scriem?",
+   "la mijloc",
+   [
+    "doar la iarnă",
+    "doar la vară",
+    "sub diagramă"
+   ],
+   "Asemănare.",
+   "❄️"
+  ],
+  [
+   "Ce face pereche cu „iarna ninge” la vară?",
+   "vara sunt zile lungi și calde",
+   [
+    "vara e tot un anotimp, ca iarna",
+    "vara copiii nu merg la școală",
+    "vara are trei luni, ca iarna"
+   ],
+   "Același criteriu: vremea."
+  ],
+  [
+   "Diagrama Venn poate compara și obiecte, și ființe, și texte.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Orice două lucruri."
+  ],
+  [
+   "O deosebire fără pereche este o greșeală în diagramă.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Perechea pe același criteriu."
+  ],
+  [
+   "Diagrama Venn e mai bună decât tabelul pentru 10 lucruri.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Pentru multe, tabelul."
+  ],
+  [
+   "O idee adevărată doar pentru unul poate sta la mijloc.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Mijlocul e pentru amândoi."
+  ],
+  [
+   "Ce au la fel trenul și autobuzul?",
+   "transportă oameni",
+   [
+    "merg pe șine",
+    "merg pe șosea",
+    "au aripi mari"
+   ],
+   "Asemănare.",
+   "🚌"
+  ],
+  [
+   "Ce face pereche cu „trenul merge pe șine” la autobuz?",
+   "autobuzul merge pe șosea",
+   [
+    "autobuzul transportă oameni",
+    "autobuzul are roți",
+    "autobuzul are șofer"
+   ],
+   "Același criteriu: pe unde merg."
+  ],
+  [
+   "Ce cuvânt NU arată o deosebire?",
+   "amândoi",
+   [
+    "pe când",
+    "iar",
+    "spre deosebire de"
+   ],
+   "Amândoi arată asemănare."
+  ],
+  [
+   "Ce cuvânt NU arată o asemănare?",
+   "în schimb",
+   [
+    "amândoi",
+    "și..., și...",
+    "la fel ca"
+   ],
+   "În schimb arată deosebire."
+  ],
+  [
+   "Ce au la fel ghiozdanul și geanta?",
+   "în ele cărăm lucruri",
+   [
+    "amândouă au roți",
+    "amândouă se poartă pe cap",
+    "amândouă se mănâncă"
+   ],
+   "Asemănare.",
+   "🎒"
+  ],
+  [
+   "Ghiozdanul se poartă în spate. Ce scriem la geantă, pe același criteriu?",
+   "se poartă pe umăr sau în mână",
+   [
+    "în ea cărăm lucruri",
+    "are fermoar",
+    "e făcută din material"
+   ],
+   "Criteriul: cum o purtăm."
+  ],
+  [
+   "Ce au la fel ziua și noaptea?",
+   "fac parte din cele 24 de ore",
+   [
+    "amândouă sunt luminoase",
+    "amândouă sunt întunecate",
+    "amândouă au soare"
+   ],
+   "Asemănare."
+  ],
+  [
+   "Ziua e lumină. Ce scriem la noapte, pe același criteriu?",
+   "e întuneric",
+   [
+    "are 24 de ore",
+    "e parte din zi",
+    "vine mereu"
+   ],
+   "Criteriul: lumina.",
+   "🌙"
+  ],
+  [
+   "Ce criteriu se potrivește pentru „câinele are blană, peștele are solzi”?",
+   "ce le acoperă corpul",
+   [
+    "unde trăiesc",
+    "ce mănâncă",
+    "cât sunt de mari"
+   ],
+   "Același criteriu.",
+   "🐟"
+  ],
+  [
+   "Câinele și peștele sunt animale. Unde scriem?",
+   "la mijloc",
+   [
+    "doar la câine",
+    "doar la pește",
+    "nicăieri"
+   ],
+   "Asemănare."
+  ]
+ ],
+ "greu": [
+  [
+   "Un elev a scris la mijloc „face miere”, la albină și fluture. Ce trebuie să facă?",
+   "să o mute la albină și să pună „nu face miere” la fluture",
+   [
+    "să o lase la mijloc, așa e bine, e o asemănare",
+    "să o scrie și la fluture, separat, ca să fie egal",
+    "să șteargă tot cercul albinei și să înceapă din nou"
+   ],
+   "Verifică cu și..., și..."
+  ],
+  [
+   "Un elev pune „are aripi colorate” la fluture, în dreptul lui „trăiește în stup” al albinei. Ce greșește?",
+   "perechea nu e pe același criteriu",
+   [
+    "a scris o asemănare la mijloc, din greșeală",
+    "a uitat să pună titlul diagramei",
+    "nu a greșit nimic, e o pereche bună"
+   ],
+   "Pereche: „trăiește singur”."
+  ],
+  [
+   "Care pereche de deosebiri e corectă?",
+   "albina: face miere / fluturele: nu face miere",
+   [
+    "albina: face miere / fluturele: aripi colorate",
+    "albina: trăiește în stup / fluturele: bea nectar",
+    "albina: insectă / fluturele: insectă"
+   ],
+   "Același criteriu."
+  ],
+  [
+   "Care pereche de deosebiri e greșită?",
+   "Matei: vorbăreț / Radu: vrea să fie explorator",
+   [
+    "Matei: vorbăreț / Radu: liniștit, tăcut",
+    "Matei: fotbal în pauze / Radu: atlase în pauze",
+    "Matei: medic veterinar / Radu: explorator"
+   ],
+   "Criterii diferite."
+  ],
+  [
+   "Care e textul de comparație bine scris?",
+   "Și Matei, și Radu iubesc animalele. Matei e vorbăreț, pe când Radu e liniștit.",
+   [
+    "Matei e vorbăreț. Amândoi sunt liniștiți. Radu joacă fotbal în pauze.",
+    "Matei, Radu, animale, vorbăreț, liniștit, fotbal, atlase, adăpost, câini.",
+    "Și Matei, și Radu joacă fotbal, pe când amândoi citesc atlase."
+   ],
+   "Asemănări, apoi deosebiri."
+  ],
+  [
+   "Ce e greșit în: „Și Matei, și Radu vor să fie medici veterinari.”?",
+   "doar Matei vrea să fie medic veterinar",
+   [
+    "nimic, propoziția e corectă",
+    "amândoi vor să fie exploratori, de fapt",
+    "niciunul nu vrea să aibă o meserie"
+   ],
+   "Radu vrea explorator."
+  ],
+  [
+   "Ce e greșit în: „Matei e vorbăreț, pe când Radu iubește animalele.”?",
+   "deosebirile nu sunt pe același criteriu",
+   [
+    "nu folosește cuvântul „pe când”",
+    "Matei nu e deloc vorbăreț, e tăcut",
+    "Radu nu iubește deloc animalele"
+   ],
+   "Pereche: „Radu e liniștit”."
+  ],
+  [
+   "Comparăm basmul și textul informativ. Ce putem scrie la mijloc?",
+   "amândouă sunt texte scrise în proză",
+   [
+    "amândouă au personaje fantastice",
+    "amândouă dau informații adevărate",
+    "amândouă au zmei și împărați"
+   ],
+   "Asemănare reală."
+  ],
+  [
+   "Ce scriem doar la basm, față de textul informativ?",
+   "personaje și întâmplări inventate",
+   [
+    "informații adevărate despre lume",
+    "cifre și date exacte, din știință",
+    "explicații științifice, cu termeni"
+   ],
+   "Text literar."
+  ],
+  [
+   "Ce scriem doar la textul informativ, față de basm?",
+   "informații adevărate despre lume",
+   [
+    "personaje cu puteri magice",
+    "întâmplări inventate de autor",
+    "formula „A fost odată ca niciodată”"
+   ],
+   "Text informativ."
+  ],
+  [
+   "Cum transformi perechea „albina: în stup / fluturele: singur” într-o propoziție?",
+   "Albina trăiește în stup, pe când fluturele trăiește singur.",
+   [
+    "Albina și fluturele trăiesc amândoi în stup.",
+    "Albina stup, fluturele singur, livezi, pajiști.",
+    "Și albina, și fluturele trăiesc singuri, prin livezi."
+   ],
+   "Deosebire, cu „pe când”."
+  ],
+  [
+   "Cum transformi ideea de la mijloc „bea nectar” într-o propoziție?",
+   "Și albina, și fluturele beau nectar din flori.",
+   [
+    "Albina bea nectar, pe când fluturele nu.",
+    "Spre deosebire de albină, fluturele bea nectar.",
+    "Albina nectar fluture."
+   ],
+   "Asemănare, cu „și..., și...”."
+  ],
+  [
+   "De ce verificarea cu „și..., și...” e utilă?",
+   "arată dacă ideea e adevărată pentru amândouă",
+   [
+    "arată câte cuvinte are fiecare idee",
+    "arată criteriul după care comparăm",
+    "arată titlul diagramei, scris sus"
+   ],
+   "Mijlocul trebuie să fie comun."
+  ],
+  [
+   "Pisica: miaună, se cațără. Câinele: latră, nu se cațără. Câte perechi de deosebiri sunt?",
+   "2",
+   [
+    "1",
+    "3",
+    "4"
+   ],
+   "Glasul și cățăratul."
+  ],
+  [
+   "Pisica și câinele: au blană, au coadă, sunt animale de companie. Câte asemănări sunt?",
+   "3",
+   [
+    "2",
+    "4",
+    "1"
+   ],
+   "Toate la mijloc."
+  ],
+  [
+   "Ce criteriu are perechea „pisica miaună / câinele latră”?",
+   "glasul, sunetul pe care îl scot",
+   [
+    "culoarea blănii lor",
+    "mărimea corpului lor",
+    "hrana preferată a lor"
+   ],
+   "Același criteriu."
+  ],
+  [
+   "Ce criteriu are perechea „Matei: medic veterinar / Radu: explorator”?",
+   "ce vor să devină",
+   [
+    "ce fac în pauze",
+    "cum sunt ca fire",
+    "ce le place mult"
+   ],
+   "Același criteriu."
+  ],
+  [
+   "Ce criteriu are perechea „bicicleta: pedalăm / trotineta: împingem cu piciorul”?",
+   "cum o punem în mișcare",
+   [
+    "ce purtăm pe cap",
+    "ce părți are fiecare",
+    "cum stăm pe ea, așezați"
+   ],
+   "Același criteriu."
+  ],
+  [
+   "Ce criteriu are perechea „albina: în stup / fluturele: singur, prin livezi”?",
+   "unde trăiesc",
+   [
+    "ce produc",
+    "ce mănâncă",
+    "câte picioare au"
+   ],
+   "Același criteriu."
+  ],
+  [
+   "Când scriem textul din diagramă, de unde începem?",
+   "cu asemănările",
+   [
+    "cu deosebirile",
+    "cu titlul cercurilor",
+    "cu criteriile"
+   ],
+   "Apoi deosebirile, pe perechi."
+  ],
+  [
+   "Un elev compară 4 sporturi cu diagrama Venn cu două cercuri. Ce îi recomanzi?",
+   "să folosească un tabel",
+   [
+    "să deseneze un cerc mai mare",
+    "să compare doar două sporturi, oricum",
+    "să scrie totul la mijloc"
+   ],
+   "Pentru mai multe lucruri, tabelul."
+  ],
+  [
+   "Ce e adevărat despre zona comună?",
+   "conține ce e adevărat pentru amândouă lucrurile",
+   [
+    "conține ce are doar primul lucru comparat",
+    "conține criteriile de comparație, pe rând",
+    "conține titlul diagramei, scris cu litere mari"
+   ],
+   "Asemănările."
+  ],
+  [
+   "Ce e fals despre diagrama Venn?",
+   "deosebirile se scriu la mijloc",
+   [
+    "are două cercuri care se suprapun",
+    "asemănările stau la mijloc",
+    "comparăm după criterii"
+   ],
+   "Deosebirile stau în părți."
+  ],
+  [
+   "„Spre deosebire de Radu, Matei vrea să fie medic veterinar.” Unde stă în diagramă „medic veterinar”?",
+   "în cercul lui Matei, în afara zonei comune",
+   [
+    "la mijloc, în zona comună a celor două cercuri",
+    "în cercul lui Radu, în partea lui din afară",
+    "în afara ambelor cercuri, sub diagramă"
+   ],
+   "E o deosebire."
+  ],
+  [
+   "Poveste: „Ursulețul Moțu doarme iarna și visează miere.” Text informativ: „Urșii hibernează iarna.” Ce scriem la mijloc?",
+   "ursul doarme iarna",
+   [
+    "ursul are un nume",
+    "ursul visează miere",
+    "ursul vorbește"
+   ],
+   "Ce au în comun.",
+   "🐻"
+  ],
+  [
+   "Din același exemplu, ce scriem doar la poveste?",
+   "ursul are nume și visează",
+   [
+    "ursul doarme toată iarna",
+    "urșii hibernează iarna",
+    "e vorba despre anotimpul iarna"
+   ],
+   "Elemente literare."
+  ],
+  [
+   "Text 1: „Pinguinii nu zboară, dar înoată.” Text 2: „Vulturii zboară sus.” Ce criteriu compară cele două?",
+   "cum se deplasează păsările",
+   [
+    "ce culoare au penele păsărilor",
+    "unde își fac păsările cuibul",
+    "ce mănâncă fiecare pasăre"
+   ],
+   "Zboară sau înoată.",
+   "🐧"
+  ],
+  [
+   "Pinguinul și vulturul sunt amândoi păsări. Unde scriem?",
+   "la mijloc",
+   [
+    "doar la pinguin",
+    "doar la vultur",
+    "nicăieri"
+   ],
+   "Asemănare."
+  ],
+  [
+   "Ce face pereche cu „pinguinul nu zboară” la vultur?",
+   "vulturul zboară sus",
+   [
+    "vulturul e o pasăre",
+    "vulturul are pene",
+    "vulturul are cioc tare"
+   ],
+   "Același criteriu."
+  ],
+  [
+   "Care e o asemănare reală între mare și lac?",
+   "amândouă sunt ape",
+   [
+    "amândouă sunt sărate",
+    "amândouă au valuri uriașe",
+    "amândouă sunt foarte mari"
+   ],
+   "Verifică cu și..., și...",
+   "🌊"
+  ],
+  [
+   "Care idee despre mare și lac trebuie mutată de la mijloc?",
+   "apa e sărată",
+   [
+    "sunt ape",
+    "au pești",
+    "pot fi folosite pentru înot"
+   ],
+   "Doar marea e sărată."
+  ],
+  [
+   "Ce propoziție folosește corect „la fel ca”?",
+   "Lacul, la fel ca marea, are pești.",
+   [
+    "Lacul, la fel ca marea, e sărat.",
+    "Marea, la fel ca lacul, e mică.",
+    "Lacul, la fel ca marea, nu are apă."
+   ],
+   "Asemănare adevărată."
+  ],
+  [
+   "Ce propoziție folosește corect „în schimb”?",
+   "Marea e sărată, lacul, în schimb, are apă dulce.",
+   [
+    "Marea e apă, lacul, în schimb, e tot o apă.",
+    "Marea are pești, lacul, în schimb, are tot pești.",
+    "Marea e sărată, lacul, în schimb, e tot sărat."
+   ],
+   "Deosebire adevărată."
+  ],
+  [
+   "De ce diagrama Venn ne ajută la lectură?",
+   "ne arată clar cum se aseamănă și se deosebesc personajele",
+   [
+    "ne spune ce se va întâmpla mai departe în text",
+    "ne dă titlul textului pe care îl citim",
+    "ne arată câte pagini are cartea pe care o citim"
+   ],
+   "Comparăm personaje."
+  ],
+  [
+   "Doi frați din poveste: unul harnic, altul leneș. Ce criteriu e?",
+   "felul de a fi",
+   [
+    "culoarea părului",
+    "vârsta",
+    "ce mănâncă"
+   ],
+   "Trăsătura de caracter."
+  ],
+  [
+   "Ce face pereche cu „fratele mare a muncit toată ziua”?",
+   "fratele mic a dormit toată ziua",
+   [
+    "fratele mic e tot un frate",
+    "fratele mic are ochi albaștri",
+    "fratele mic apare în poveste"
+   ],
+   "Același criteriu: ce fac."
+  ],
+  [
+   "Unde scrii „sunt frați” pentru cei doi frați din poveste?",
+   "la mijloc",
+   [
+    "doar la fratele mare",
+    "doar la fratele mic",
+    "nicăieri"
+   ],
+   "Asemănare."
+  ],
+  [
+   "Câte cercuri ar trebui pentru a compara trei lucruri într-o diagramă Venn?",
+   "3",
+   [
+    "2",
+    "1",
+    "4"
+   ],
+   "Dar la mai multe, tabelul e mai simplu."
+  ],
+  [
+   "Ce face un cititor care compară două personaje cu o diagramă Venn?",
+   "caută în text dovezi pentru fiecare idee",
+   [
+    "scrie ideile din imaginația lui",
+    "copiază doar titlul textului",
+    "scrie doar ce îi place lui mai mult"
+   ],
+   "Ideile vin din text."
+  ],
+  [
+   "Ce idee NU poate apărea în diagrama lui Matei și Radu, pentru că nu e în text?",
+   "Matei are o soră mai mare.",
+   [
+    "Matei joacă fotbal în pauze.",
+    "Radu citește atlase în pauze.",
+    "Amândoi iubesc mult animalele."
+   ],
+   "Nu inventăm."
+  ],
+  [
+   "Ce idee despre Matei și Radu e corect scrisă în zona comună?",
+   "plimbă câinii de la adăpost duminica",
+   [
+    "joacă fotbal în pauze, cu colegii",
+    "citesc atlase în pauze, în clasă",
+    "vor să fie exploratori, când vor fi mari"
+   ],
+   "Amândoi."
+  ],
+  [
+   "Ce propoziție de comparație e completă și corectă?",
+   "Bicicleta o pedalăm, pe când trotineta o împingem cu piciorul.",
+   [
+    "Bicicleta pedale, trotineta picior, cască, roți, ghidon, gata.",
+    "Și bicicleta, și trotineta le punem în mișcare pedalând.",
+    "Bicicleta o pedalăm, pe când trotineta are roți și ghidon."
+   ],
+   "Pereche corectă, propoziție întreagă."
+  ],
+  [
+   "Ce cuvinte de legătură se potrivesc pentru deosebiri, într-o singură propoziție?",
+   "iar, pe când, în schimb",
+   [
+    "amândoi, la fel ca, și..., și...",
+    "deci, așadar, prin urmare",
+    "mai întâi, apoi, la final"
+   ],
+   "Deosebiri."
+  ],
+  [
+   "Ce cuvinte se potrivesc pentru asemănări?",
+   "amândoi, la fel ca, și..., și...",
+   [
+    "iar, pe când, în schimb, dar",
+    "spre deosebire de, dar, însă",
+    "deci, așadar, în concluzie, prin urmare"
+   ],
+   "Asemănări."
+  ],
+  [
+   "Ce greșeală face: „Pisica latră, pe când câinele miaună.”?",
+   "a inversat deosebirile",
+   [
+    "a folosit greșit „pe când”",
+    "a scris o asemănare",
+    "nu are nicio greșeală"
+   ],
+   "Pisica miaună."
+  ],
+  [
+   "Ce greșeală face: „Și pisica, și câinele miaună.”?",
+   "a pus o deosebire ca asemănare",
+   [
+    "a folosit greșit „pe când”",
+    "a scris o pereche corectă de deosebiri",
+    "nu are nicio greșeală, e corectă"
+   ],
+   "Doar pisica miaună."
+  ],
+  [
+   "Ce diagramă e corectă pentru „soare” și „lună”, la mijloc?",
+   "se văd pe cer",
+   [
+    "ne dau căldură",
+    "strălucesc ziua",
+    "sunt stele"
+   ],
+   "Ce e adevărat pentru amândouă."
+  ],
+  [
+   "Ce idee despre soare și lună trebuie mutată de la mijloc?",
+   "ne dau căldură",
+   [
+    "se văd pe cer",
+    "sunt rotunde, privite de pe Pământ",
+    "au fost studiate de oameni"
+   ],
+   "Doar soarele ne încălzește."
+  ],
+  [
+   "Ce face pereche cu „soarele e o stea” la lună?",
+   "luna e un satelit al Pământului",
+   [
+    "luna se vede pe cer, noaptea",
+    "luna e rotundă, uneori",
+    "luna e foarte departe de noi"
+   ],
+   "Același criteriu: ce este.",
+   "🌙"
+  ],
+  [
+   "Text: „Ana și Ioana sunt surori. Ana are păr blond, Ioana are păr negru. Amândouă cântă în cor.” Ce scriem la mijloc?",
+   "sunt surori și cântă în cor",
+   [
+    "au păr blond",
+    "au păr negru",
+    "doar Ana cântă"
+   ],
+   "Ce au la fel."
+  ],
+  [
+   "Din textul cu Ana și Ioana, ce pereche de deosebiri e corectă?",
+   "Ana: păr blond / Ioana: păr negru",
+   [
+    "Ana: păr blond / Ioana: cântă în cor",
+    "Ana: soră / Ioana: soră",
+    "Ana: cântă / Ioana: cântă"
+   ],
+   "Același criteriu: culoarea părului."
+  ],
+  [
+   "Ce text de comparație e corect pentru Ana și Ioana?",
+   "Și Ana, și Ioana cântă în cor, dar Ana e blondă, pe când Ioana are păr negru.",
+   [
+    "Ana și Ioana au păr blond și cântă în cor.",
+    "Ana cântă în cor, pe când Ioana nu cântă deloc.",
+    "Ana, Ioana, surori, blond, negru, cor, cântă."
+   ],
+   "Asemănări, apoi deosebiri."
+  ],
+  [
+   "Câte asemănări scriem la mijloc pentru Ana și Ioana?",
+   "2",
+   [
+    "1",
+    "3",
+    "0"
+   ],
+   "Sunt surori și cântă în cor."
+  ],
+  [
+   "Ce greșeală face: „Ana e blondă, la fel ca Ioana.”?",
+   "folosește o asemănare pentru o deosebire",
+   [
+    "nu folosește „și..., și...”",
+    "numele sunt greșite",
+    "nu are nicio greșeală"
+   ],
+   "Ioana are păr negru."
+  ],
+  [
+   "Comparăm o carte și o tabletă. Ce idee e corectă la mijloc?",
+   "pe amândouă putem citi",
+   [
+    "amândouă au baterie",
+    "amândouă au pagini de hârtie",
+    "amândouă se încarcă la priză"
+   ],
+   "Verifică cu și..., și...",
+   "📱"
+  ],
+  [
+   "Ce face pereche cu „cartea are pagini de hârtie” la tabletă?",
+   "tableta are ecran",
+   [
+    "pe tabletă putem citi",
+    "tableta e ușoară",
+    "tableta e folosită de copii"
+   ],
+   "Același criteriu: pe ce citim."
+  ],
+  [
+   "Ce idee despre carte și tabletă trebuie mutată la tabletă?",
+   "are nevoie de baterie",
+   [
+    "putem citi pe ea",
+    "o putem ține în mână",
+    "o putem folosi acasă"
+   ],
+   "Cartea nu are baterie."
+  ]
+ ]
+}

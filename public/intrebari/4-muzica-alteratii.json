@@ -1,0 +1,1607 @@
+{
+ "id": "4-muzica-alteratii",
+ "titlu": "Alterațiile: diezul, bemolul, becarul",
+ "clasa": 4,
+ "materie": "muzica",
+ "usor": [
+  [
+   "Cum se numesc semnele care schimbă înălțimea unei note?",
+   "alterații",
+   [
+    "nuanțe",
+    "pauze",
+    "chei"
+   ],
+   "Diezul, bemolul și becarul sunt alterații.",
+   "🎼"
+  ],
+  [
+   "Câte alterații am învățat?",
+   "3",
+   [
+    "2",
+    "4",
+    "5"
+   ],
+   "Diezul, bemolul și becarul."
+  ],
+  [
+   "Ce face diezul pus în fața unei note?",
+   "o urcă cu un semiton",
+   [
+    "o coboară cu un semiton",
+    "o face mai tare",
+    "o face mai lungă"
+   ],
+   "Diezul urcă nota cu un semiton.",
+   "♯"
+  ],
+  [
+   "Ce face bemolul pus în fața unei note?",
+   "o coboară cu un semiton",
+   [
+    "o urcă cu un semiton",
+    "o face mai încet",
+    "o face mai scurtă"
+   ],
+   "Bemolul coboară nota cu un semiton.",
+   "♭"
+  ],
+  [
+   "Ce face becarul?",
+   "anulează diezul sau bemolul",
+   [
+    "urcă nota cu un ton",
+    "coboară nota cu un ton",
+    "dublează durata notei"
+   ],
+   "Becarul aduce nota la sunetul natural.",
+   "♮"
+  ],
+  [
+   "Semnul ca un mic gard, care urcă nota, este...",
+   "diezul",
+   [
+    "bemolul",
+    "becarul",
+    "cheia sol"
+   ],
+   "Diezul are două linii drepte și două oblice.",
+   "♯"
+  ],
+  [
+   "Semnul care seamănă cu un b mic este...",
+   "bemolul",
+   [
+    "diezul",
+    "becarul",
+    "pauza"
+   ],
+   "Bemolul seamănă cu litera b mică.",
+   "♭"
+  ],
+  [
+   "Semnul care seamănă cu un pătrățel cu două codițe este...",
+   "becarul",
+   [
+    "diezul",
+    "bemolul",
+    "cheia sol"
+   ],
+   "Becarul are o codiță în sus și una în jos.",
+   "♮"
+  ],
+  [
+   "Semnul ♯ se numește...",
+   "diez",
+   [
+    "bemol",
+    "becar",
+    "pauză"
+   ],
+   "♯ este diezul."
+  ],
+  [
+   "Semnul ♭ se numește...",
+   "bemol",
+   [
+    "diez",
+    "becar",
+    "cheie"
+   ],
+   "♭ este bemolul."
+  ],
+  [
+   "Semnul ♮ se numește...",
+   "becar",
+   [
+    "diez",
+    "bemol",
+    "octavă"
+   ],
+   "♮ este becarul."
+  ],
+  [
+   "Câte semitonuri fac un ton?",
+   "2",
+   [
+    "1",
+    "3",
+    "4"
+   ],
+   "Semiton înseamnă jumătate de ton."
+  ],
+  [
+   "Semiton înseamnă...",
+   "jumătate de ton",
+   [
+    "două tonuri",
+    "o pauză scurtă",
+    "un sunet tare"
+   ],
+   "Două semitonuri fac un ton."
+  ],
+  [
+   "Pe pian, semitonul este drumul de la o clapă la...",
+   "vecina ei cea mai apropiată",
+   [
+    "clapa cu același nume",
+    "ultima clapă din dreapta",
+    "prima clapă din stânga"
+   ],
+   "Vecina poate fi albă sau neagră.",
+   "🎹"
+  ],
+  [
+   "Câte clape albe are pianul de la do la si?",
+   "7",
+   [
+    "5",
+    "8",
+    "12"
+   ],
+   "Do, re, mi, fa, sol, la, si.",
+   "🎹"
+  ],
+  [
+   "Câte clape negre sunt de la do până la si?",
+   "5",
+   [
+    "7",
+    "2",
+    "3"
+   ],
+   "O grupă de două și una de trei: cinci.",
+   "🎹"
+  ],
+  [
+   "Clapele negre ale pianului stau în grupe de câte...",
+   "două și trei",
+   [
+    "una și patru",
+    "patru și cinci",
+    "câte șase"
+   ],
+   "Grupele au două și trei clape negre.",
+   "🎹"
+  ],
+  [
+   "Unde găsești nota do pe pian?",
+   "în stânga grupei de două clape negre",
+   [
+    "în dreapta grupei de trei clape negre",
+    "în mijlocul grupei de trei",
+    "în dreapta grupei de două"
+   ],
+   "Do e clapa albă din stânga grupei de două.",
+   "🎹"
+  ],
+  [
+   "Între ce clape albe vecine NU există clapă neagră?",
+   "mi și fa",
+   [
+    "do și re",
+    "fa și sol",
+    "sol și la"
+   ],
+   "Între mi și fa e doar un semiton."
+  ],
+  [
+   "Între si și do există o clapă neagră.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Între si și do, ca și între mi și fa, nu e clapă neagră."
+  ],
+  [
+   "De la do la re este...",
+   "un ton",
+   [
+    "un semiton",
+    "o octavă",
+    "o pauză"
+   ],
+   "Un semiton până la clapa neagră și încă unul până la re."
+  ],
+  [
+   "De la mi la fa este...",
+   "un semiton",
+   [
+    "un ton",
+    "două tonuri",
+    "o octavă"
+   ],
+   "Între mi și fa nu există clapă neagră."
+  ],
+  [
+   "Fa cu diez în față se citește...",
+   "fa diez",
+   [
+    "diez fa",
+    "fa bemol",
+    "sol diez"
+   ],
+   "Spunem întâi numele notei, apoi alterația."
+  ],
+  [
+   "Si cu bemol în față se citește...",
+   "si bemol",
+   [
+    "bemol si",
+    "si diez",
+    "la bemol"
+   ],
+   "Numele notei, apoi alterația."
+  ],
+  [
+   "Nota sol cu diez în față se citește...",
+   "sol diez",
+   [
+    "diez sol",
+    "sol bemol",
+    "la diez"
+   ],
+   "Se citește după numele notei."
+  ],
+  [
+   "Unde se scrie alterația?",
+   "în fața notei",
+   [
+    "după notă",
+    "sub notă",
+    "deasupra portativului"
+   ],
+   "Diezul sau bemolul stă înaintea notei."
+  ],
+  [
+   "Alterația se scrie în fața notei, dar se citește...",
+   "după numele notei",
+   [
+    "înaintea numelui notei",
+    "deloc",
+    "de două ori"
+   ],
+   "Spunem „mi bemol”, nu „bemol mi”."
+  ],
+  [
+   "Pe pian, fa diez este clapa neagră din...",
+   "dreapta lui fa",
+   [
+    "stânga lui fa",
+    "stânga lui mi",
+    "dreapta lui si"
+   ],
+   "Diezul urcă, iar pe pian urcăm spre dreapta.",
+   "🎹"
+  ],
+  [
+   "Pe pian, si bemol este clapa neagră din...",
+   "stânga lui si",
+   [
+    "dreapta lui si",
+    "dreapta lui do",
+    "stânga lui fa"
+   ],
+   "Bemolul coboară: spre stânga.",
+   "🎹"
+  ],
+  [
+   "Diezul face nota mai tare.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Diezul schimbă înălțimea, nu tăria."
+  ],
+  [
+   "Alterațiile schimbă...",
+   "înălțimea notei",
+   [
+    "tăria notei",
+    "durata notei",
+    "culoarea notei"
+   ],
+   "Diezul și bemolul mută nota mai sus sau mai jos."
+  ],
+  [
+   "Ce semn anulează un diez?",
+   "becarul",
+   [
+    "bemolul",
+    "încă un diez",
+    "cheia sol"
+   ],
+   "Becarul aduce nota la sunetul natural."
+  ],
+  [
+   "Ce semn anulează un bemol?",
+   "becarul",
+   [
+    "diezul",
+    "încă un bemol",
+    "bara de măsură"
+   ],
+   "Becarul anulează orice alterație."
+  ],
+  [
+   "Notă naturală înseamnă nota...",
+   "fără alterație",
+   [
+    "cu diez",
+    "cu bemol",
+    "cu două diezuri"
+   ],
+   "Nota naturală e pe clapa albă."
+  ],
+  [
+   "Fa diez, apoi fa cu becar. A doua oară cântăm...",
+   "fa natural",
+   [
+    "fa diez",
+    "sol bemol",
+    "mi natural"
+   ],
+   "Becarul anulează diezul."
+  ],
+  [
+   "Si bemol, apoi si cu becar. A doua oară cântăm...",
+   "si natural",
+   [
+    "si bemol",
+    "la diez",
+    "do natural"
+   ],
+   "Becarul anulează bemolul."
+  ],
+  [
+   "Bemolul coboară nota cu...",
+   "un semiton",
+   [
+    "un ton",
+    "o octavă",
+    "două tonuri"
+   ],
+   "Bemolul coboară nota cu jumătate de ton."
+  ],
+  [
+   "Diezul urcă nota cu...",
+   "un semiton",
+   [
+    "un ton",
+    "o octavă",
+    "trei semitonuri"
+   ],
+   "Diezul urcă nota cu jumătate de ton."
+  ],
+  [
+   "Două semitonuri fac...",
+   "un ton",
+   [
+    "o octavă",
+    "o măsură",
+    "un becar"
+   ],
+   "Două jumătăți fac un întreg."
+  ],
+  [
+   "Clapa neagră dintre fa și sol se numește fa diez sau...",
+   "sol bemol",
+   [
+    "fa bemol",
+    "sol diez",
+    "la bemol"
+   ],
+   "Coborând de la sol, o numim sol bemol.",
+   "🎹"
+  ],
+  [
+   "Clapa neagră dintre do și re se numește do diez sau...",
+   "re bemol",
+   [
+    "do bemol",
+    "re diez",
+    "mi bemol"
+   ],
+   "Coborând de la re, este re bemol.",
+   "🎹"
+  ],
+  [
+   "O clapă neagră poate avea două nume.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Fa diez și sol bemol sunt aceeași clapă."
+  ],
+  [
+   "Alterația scrisă lângă notă ține...",
+   "până la bara de măsură",
+   [
+    "tot cântecul",
+    "doar o notă",
+    "până la refren"
+   ],
+   "Alterația accidentală ține până la bara de măsură."
+  ],
+  [
+   "Alterația scrisă la cheie ține...",
+   "tot cântecul",
+   [
+    "o singură măsură",
+    "o singură notă",
+    "până la pauză"
+   ],
+   "Alterațiile de la cheie, de la începutul rândului, țin tot cântecul."
+  ],
+  [
+   "Alterațiile de la cheie se scriu...",
+   "la începutul fiecărui rând",
+   [
+    "la sfârșitul cântecului",
+    "doar deasupra notelor",
+    "sub portativ"
+   ],
+   "Se scriu lângă cheia sol, la început de rând."
+  ],
+  [
+   "Jocul alterațiilor: la „diez” ridici brațele puțin. La „bemol” le...",
+   "cobori puțin",
+   [
+    "ridici mult",
+    "ții la mijloc",
+    "bați din palme"
+   ],
+   "Bemolul coboară nota.",
+   "🙆"
+  ],
+  [
+   "Jocul alterațiilor: la „becar” aduci brațele...",
+   "înapoi la mijloc",
+   [
+    "foarte sus",
+    "foarte jos",
+    "la spate"
+   ],
+   "Becarul aduce nota la sunetul natural.",
+   "🙆"
+  ],
+  [
+   "Alterația stă pe aceeași linie sau în același spațiu cu nota.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Altfel ar privi altă notă."
+  ],
+  [
+   "Clapele albe poartă numele celor 7 note.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Do, re, mi, fa, sol, la, si."
+  ],
+  [
+   "Ce urcă nota: diezul sau bemolul?",
+   "diezul",
+   [
+    "bemolul",
+    "becarul",
+    "niciunul"
+   ],
+   "Diezul urcă, bemolul coboară."
+  ],
+  [
+   "Ce coboară nota: diezul sau bemolul?",
+   "bemolul",
+   [
+    "diezul",
+    "becarul",
+    "cheia sol"
+   ],
+   "Bemolul coboară nota cu un semiton."
+  ],
+  [
+   "Cum citim nota mi cu un bemol în față?",
+   "mi bemol",
+   [
+    "bemol mi",
+    "mi diez",
+    "fa bemol"
+   ],
+   "Se citește după numele notei."
+  ],
+  [
+   "Cum citim nota do cu un diez în față?",
+   "do diez",
+   [
+    "diez do",
+    "do bemol",
+    "re diez"
+   ],
+   "Numele notei, apoi alterația."
+  ],
+  [
+   "Cum citim nota la cu un bemol în față?",
+   "la bemol",
+   [
+    "bemol la",
+    "la diez",
+    "si bemol"
+   ],
+   "Numele notei, apoi alterația."
+  ]
+ ],
+ "normal": [
+  [
+   "Pe linia întâi este o notă cu bemol în față. Ce notă este?",
+   "mi bemol",
+   [
+    "mi diez",
+    "fa bemol",
+    "sol bemol"
+   ],
+   "Pe linia întâi stă mi; semnul b mic e bemolul."
+  ],
+  [
+   "Pe linia a doua este o notă cu diez în față. Ce notă este?",
+   "sol diez",
+   [
+    "sol bemol",
+    "la diez",
+    "fa diez"
+   ],
+   "Pe linia a doua stă sol."
+  ],
+  [
+   "Pe linia a treia este o notă cu bemol în față. Ce notă este?",
+   "si bemol",
+   [
+    "si diez",
+    "la bemol",
+    "do bemol"
+   ],
+   "Pe linia a treia stă si."
+  ],
+  [
+   "În spațiul întâi este o notă cu diez în față. Ce notă este?",
+   "fa diez",
+   [
+    "fa bemol",
+    "mi diez",
+    "sol diez"
+   ],
+   "În spațiul întâi stă fa."
+  ],
+  [
+   "În spațiul al doilea este o notă cu bemol în față. Ce notă este?",
+   "la bemol",
+   [
+    "la diez",
+    "sol bemol",
+    "si bemol"
+   ],
+   "În spațiul al doilea stă la."
+  ],
+  [
+   "Pe prima linie suplimentară de jos e o notă cu diez. Ce notă este?",
+   "do diez",
+   [
+    "do bemol",
+    "re diez",
+    "si diez"
+   ],
+   "Pe prima linie suplimentară stă do1."
+  ],
+  [
+   "Sol diez este aceeași clapă ca...",
+   "la bemol",
+   [
+    "sol bemol",
+    "fa diez",
+    "la diez"
+   ],
+   "Clapa dintre sol și la: urcând de la sol, coborând de la la.",
+   "🎹"
+  ],
+  [
+   "Re bemol este aceeași clapă ca...",
+   "do diez",
+   [
+    "re diez",
+    "mi bemol",
+    "do bemol"
+   ],
+   "Clapa dintre do și re.",
+   "🎹"
+  ],
+  [
+   "Mi bemol este aceeași clapă ca...",
+   "re diez",
+   [
+    "mi diez",
+    "fa bemol",
+    "do diez"
+   ],
+   "Clapa dintre re și mi.",
+   "🎹"
+  ],
+  [
+   "Si bemol este aceeași clapă ca...",
+   "la diez",
+   [
+    "si diez",
+    "la bemol",
+    "do bemol"
+   ],
+   "Clapa dintre la și si.",
+   "🎹"
+  ],
+  [
+   "Clapa neagră dintre sol și la se numește...",
+   "sol diez sau la bemol",
+   [
+    "sol bemol sau la diez",
+    "fa diez sau sol bemol",
+    "la diez sau si bemol"
+   ],
+   "Urcând de la sol: sol diez; coborând de la la: la bemol.",
+   "🎹"
+  ],
+  [
+   "Clapa neagră dintre re și mi se numește...",
+   "re diez sau mi bemol",
+   [
+    "re bemol sau mi diez",
+    "do diez sau re bemol",
+    "mi diez sau fa bemol"
+   ],
+   "Urcând de la re: re diez; coborând de la mi: mi bemol.",
+   "🎹"
+  ],
+  [
+   "Între ce două perechi de note vecine este doar un semiton?",
+   "mi–fa și si–do",
+   [
+    "do–re și fa–sol",
+    "re–mi și la–si",
+    "sol–la și do–re"
+   ],
+   "Acolo nu există clapă neagră."
+  ],
+  [
+   "De la fa la sol este...",
+   "un ton",
+   [
+    "un semiton",
+    "o octavă",
+    "jumătate de semiton"
+   ],
+   "Între fa și sol este o clapă neagră."
+  ],
+  [
+   "De la si la do este...",
+   "un semiton",
+   [
+    "un ton",
+    "o octavă",
+    "două tonuri"
+   ],
+   "Între si și do nu e clapă neagră."
+  ],
+  [
+   "De la mi la fa e mai aproape decât de la fa la sol.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Mi–fa: un semiton; fa–sol: un ton."
+  ],
+  [
+   "De la fa la fa diez este...",
+   "un semiton",
+   [
+    "un ton",
+    "o octavă",
+    "două tonuri"
+   ],
+   "Diezul urcă nota cu un semiton."
+  ],
+  [
+   "De la si la si bemol este...",
+   "un semiton în jos",
+   [
+    "un semiton în sus",
+    "un ton în jos",
+    "un ton în sus"
+   ],
+   "Bemolul coboară cu un semiton."
+  ],
+  [
+   "În aceeași măsură avem fa diez, apoi fa fără semn. Al doilea fa este...",
+   "fa diez",
+   [
+    "fa natural",
+    "fa bemol",
+    "sol diez"
+   ],
+   "Alterația ține până la bara de măsură."
+  ],
+  [
+   "Fa diez în prima măsură. După bara de măsură apare fa fără semn. Ce cântăm?",
+   "fa natural",
+   [
+    "fa diez",
+    "fa bemol",
+    "sol bemol"
+   ],
+   "Alterația accidentală se oprește la bara de măsură."
+  ],
+  [
+   "La cheie e un diez pe linia lui fa. În cântec apare fa1 fără semn. Cum îl cântăm?",
+   "fa diez",
+   [
+    "fa natural",
+    "fa bemol",
+    "sol natural"
+   ],
+   "Alterația de la cheie ține pentru toate notele fa."
+  ],
+  [
+   "Diez la cheie pe linia lui fa. Vrei fa natural într-o măsură. Ce scrii?",
+   "un becar în fața notei",
+   [
+    "un bemol în fața notei",
+    "încă un diez la cheie",
+    "o pauză înaintea notei"
+   ],
+   "Becarul anulează alterația de la cheie, până la bara de măsură."
+  ],
+  [
+   "Diez la cheie pe fa. Am pus becar pe fa în măsura 2. În măsura 3, fa fără semn este...",
+   "fa diez",
+   [
+    "fa natural",
+    "fa bemol",
+    "mi natural"
+   ],
+   "Becarul ține doar până la bara de măsură; apoi revine diezul de la cheie."
+  ],
+  [
+   "Alterația scrisă chiar lângă o notă se numește...",
+   "alterație accidentală",
+   [
+    "alterație la cheie",
+    "alterație dublă",
+    "alterație finală"
+   ],
+   "Ea ține până la bara de măsură."
+  ],
+  [
+   "Un diez la cheie pe linia a cincea, locul lui fa2, se aplică...",
+   "tuturor notelor fa",
+   [
+    "doar lui fa2",
+    "doar lui fa1",
+    "tuturor notelor sol"
+   ],
+   "La cheie, alterația ține pentru toate notele cu acel nume."
+  ],
+  [
+   "Cântăm sol, fa diez, sol. Fa diez e cât de departe de sol?",
+   "un semiton",
+   [
+    "un ton",
+    "o octavă",
+    "două tonuri"
+   ],
+   "Fa diez e clapa neagră chiar sub sol."
+  ],
+  [
+   "Diezul face nota...",
+   "mai înaltă cu un semiton",
+   [
+    "mai tare",
+    "mai lungă cu un timp",
+    "mai scurtă"
+   ],
+   "Diezul nu schimbă nici tăria, nici durata."
+  ],
+  [
+   "Pentru sunete tari și încete folosim...",
+   "nuanțele piano și forte",
+   [
+    "diezul și bemolul",
+    "becarul",
+    "cheia sol"
+   ],
+   "Alterațiile schimbă doar înălțimea."
+  ],
+  [
+   "Andrei a scris diezul cu o treaptă mai sus decât capul notei. Ce s-a întâmplat?",
+   "diezul privește altă notă",
+   [
+    "nota sună mai tare",
+    "nota sună mai lung",
+    "nimic nu se schimbă"
+   ],
+   "Alterația trebuie să fie exact pe locul notei."
+  ],
+  [
+   "Care e ordinea corectă când scrii sol diez?",
+   "întâi diezul, apoi nota",
+   [
+    "întâi nota, apoi diezul",
+    "diezul sub notă",
+    "diezul la sfârșitul măsurii"
+   ],
+   "Semnul stă în fața notei."
+  ],
+  [
+   "Cântecul are bemol la cheie pe linia lui si. Ce cântăm la fiecare si?",
+   "si bemol",
+   [
+    "si natural",
+    "si diez",
+    "la bemol"
+   ],
+   "Bemolul de la cheie ține tot cântecul."
+  ],
+  [
+   "Pornim de la re și urcăm un semiton. Ajungem la...",
+   "re diez",
+   [
+    "re bemol",
+    "mi",
+    "do diez"
+   ],
+   "Diezul urcă un semiton."
+  ],
+  [
+   "Pornim de la la și coborâm un semiton. Ajungem la...",
+   "la bemol",
+   [
+    "la diez",
+    "sol",
+    "si bemol"
+   ],
+   "Bemolul coboară un semiton."
+  ],
+  [
+   "Pornim de la mi și urcăm un semiton. Ajungem la...",
+   "fa",
+   [
+    "o clapă neagră",
+    "fa diez",
+    "sol"
+   ],
+   "Între mi și fa nu e clapă neagră: urmează direct fa."
+  ],
+  [
+   "Pornim de la do și coborâm un semiton. Ajungem la...",
+   "si",
+   [
+    "o clapă neagră",
+    "si bemol",
+    "la"
+   ],
+   "Între si și do e doar un semiton."
+  ],
+  [
+   "Pornim de la do și urcăm un ton. Ajungem la...",
+   "re",
+   [
+    "do diez",
+    "mi",
+    "re diez"
+   ],
+   "Un ton = două semitonuri: do → do diez → re."
+  ],
+  [
+   "Pornim de la sol și coborâm un ton. Ajungem la...",
+   "fa",
+   [
+    "fa diez",
+    "mi",
+    "sol bemol"
+   ],
+   "Sol → sol bemol (fa diez) → fa."
+  ],
+  [
+   "Care alterație ne aduce înapoi pe clapa albă?",
+   "becarul",
+   [
+    "diezul",
+    "bemolul",
+    "cheia sol"
+   ],
+   "Becarul face nota naturală."
+  ],
+  [
+   "Câte nume poate avea clapa neagră dintre do și re?",
+   "2",
+   [
+    "1",
+    "3",
+    "5"
+   ],
+   "Do diez sau re bemol."
+  ],
+  [
+   "Fa diez pe pian e clapa...",
+   "neagră",
+   [
+    "albă",
+    "roșie",
+    "cea mai din stânga"
+   ],
+   "Fa diez e clapa neagră din dreapta lui fa.",
+   "🎹"
+  ],
+  [
+   "Bemolul pus lângă si îl duce pe clapa...",
+   "neagră din stânga lui si",
+   [
+    "albă din dreapta lui si",
+    "neagră din dreapta lui si",
+    "albă din stânga lui si"
+   ],
+   "Coborâm spre stânga, pe clapa neagră.",
+   "🎹"
+  ],
+  [
+   "Care propoziție e corectă?",
+   "bemolul coboară nota cu un semiton",
+   [
+    "bemolul urcă nota cu un semiton",
+    "bemolul face nota mai încet",
+    "bemolul anulează diezul"
+   ],
+   "Becarul anulează; bemolul coboară."
+  ],
+  [
+   "Care propoziție e greșită?",
+   "becarul urcă nota cu un ton",
+   [
+    "diezul urcă nota cu un semiton",
+    "bemolul coboară nota cu un semiton",
+    "becarul anulează alterația"
+   ],
+   "Becarul doar anulează alterația."
+  ],
+  [
+   "Brațele sunt ridicate după diez. Ce semn le aduce înapoi la mijloc?",
+   "becarul",
+   [
+    "bemolul",
+    "încă un diez",
+    "cheia sol"
+   ],
+   "Bemolul le-ar coborî sub mijloc."
+  ],
+  [
+   "Jocul alterațiilor e „ca un lift cu un singur etaj”. De ce?",
+   "diezul și bemolul mută nota doar un semiton",
+   [
+    "liftul merge o octavă",
+    "notele urcă doar pe clapele albe",
+    "becarul urcă foarte sus"
+   ],
+   "Alterația mută nota doar un pas mic."
+  ],
+  [
+   "Cum se citește nota din spațiul al treilea cu diez în față?",
+   "do diez",
+   [
+    "do bemol",
+    "si diez",
+    "re diez"
+   ],
+   "În spațiul al treilea stă do2."
+  ],
+  [
+   "Cum se citește nota de pe linia a patra cu bemol în față?",
+   "re bemol",
+   [
+    "re diez",
+    "mi bemol",
+    "do bemol"
+   ],
+   "Pe linia a patra stă re2."
+  ],
+  [
+   "Care e semnul pentru „mi bemol”?",
+   "♭ în fața lui mi",
+   [
+    "♯ în fața lui mi",
+    "♮ în fața lui mi",
+    "♭ după mi"
+   ],
+   "Bemolul se scrie în fața notei."
+  ],
+  [
+   "În aceeași măsură: do diez, do diez, apoi do cu becar. Al treilea do este...",
+   "do natural",
+   [
+    "do diez",
+    "do bemol",
+    "re bemol"
+   ],
+   "Becarul anulează diezul."
+  ],
+  [
+   "Cântecul are diez la cheie pe fa. Câte note fa diez cântăm dacă în cântec sunt 6 note fa fără becar?",
+   "6",
+   [
+    "1",
+    "0",
+    "3"
+   ],
+   "Diezul de la cheie ține pentru toate notele fa."
+  ],
+  [
+   "De la do până la do, între note vecine e câte un ton, cu excepția...",
+   "mi–fa și si–do",
+   [
+    "do–re și re–mi",
+    "fa–sol și sol–la",
+    "la–si și do–re"
+   ],
+   "Acolo e doar un semiton."
+  ]
+ ],
+ "greu": [
+  [
+   "Câte semitonuri sunt de la do la mi?",
+   "4",
+   [
+    "2",
+    "3",
+    "5"
+   ],
+   "Do → re: 2 semitonuri; re → mi: încă 2. Total 4."
+  ],
+  [
+   "Câte semitonuri sunt de la mi la sol?",
+   "3",
+   [
+    "2",
+    "4",
+    "5"
+   ],
+   "Mi → fa: 1; fa → sol: 2. Total 3."
+  ],
+  [
+   "Câte semitonuri sunt de la la la do?",
+   "3",
+   [
+    "2",
+    "4",
+    "5"
+   ],
+   "La → si: 2; si → do: 1. Total 3."
+  ],
+  [
+   "Câte tonuri sunt de la do la re?",
+   "1",
+   [
+    "2",
+    "3",
+    "0"
+   ],
+   "Do → re: un ton."
+  ],
+  [
+   "Câte semitonuri sunt de la fa la la?",
+   "4",
+   [
+    "3",
+    "2",
+    "5"
+   ],
+   "Fa → sol: 2; sol → la: 2. Total 4."
+  ],
+  [
+   "Câte semitonuri sunt de la si la re (mai sus)?",
+   "3",
+   [
+    "2",
+    "4",
+    "5"
+   ],
+   "Si → do: 1; do → re: 2."
+  ],
+  [
+   "Pornim de la fa diez și coborâm un semiton. Ajungem la...",
+   "fa",
+   [
+    "mi",
+    "sol",
+    "sol bemol"
+   ],
+   "Fa diez e cu un semiton peste fa."
+  ],
+  [
+   "Pornim de la si bemol și urcăm un ton. Ajungem la...",
+   "do",
+   [
+    "si",
+    "do diez",
+    "la"
+   ],
+   "Si bemol → si (semiton) → do (încă un semiton)."
+  ],
+  [
+   "Pornim de la re bemol și urcăm un semiton. Ajungem la...",
+   "re",
+   [
+    "re diez",
+    "mi bemol",
+    "do"
+   ],
+   "Re bemol e cu un semiton sub re."
+  ],
+  [
+   "Pornim de la mi și coborâm un ton. Ajungem la...",
+   "re",
+   [
+    "re diez",
+    "do",
+    "mi bemol"
+   ],
+   "Mi → mi bemol → re: două semitonuri."
+  ],
+  [
+   "Care pereche NU este aceeași clapă neagră?",
+   "do diez și mi bemol",
+   [
+    "do diez și re bemol",
+    "fa diez și sol bemol",
+    "la diez și si bemol"
+   ],
+   "Do diez = re bemol; mi bemol = re diez."
+  ],
+  [
+   "Care pereche este aceeași clapă neagră?",
+   "sol diez și la bemol",
+   [
+    "sol diez și sol bemol",
+    "la diez și la bemol",
+    "fa diez și fa bemol"
+   ],
+   "Clapa dintre sol și la."
+  ],
+  [
+   "Ce clapă neagră se poate numi și „la diez”?",
+   "si bemol",
+   [
+    "la bemol",
+    "sol diez",
+    "si diez"
+   ],
+   "Clapa dintre la și si."
+  ],
+  [
+   "Ce clapă neagră se poate numi și „sol bemol”?",
+   "fa diez",
+   [
+    "sol diez",
+    "fa bemol",
+    "la bemol"
+   ],
+   "Clapa dintre fa și sol."
+  ],
+  [
+   "De ce nu există clapă neagră între mi și fa?",
+   "pentru că mi și fa sunt deja la un semiton",
+   [
+    "pentru că pianul e prea mic",
+    "pentru că fa e mai jos decât mi",
+    "pentru că mi are diez la cheie"
+   ],
+   "Între ele e cea mai mică distanță: semitonul."
+  ],
+  [
+   "Măsura 1: sol diez, la, sol. Ce cântăm la al doilea sol?",
+   "sol diez",
+   [
+    "sol natural",
+    "sol bemol",
+    "la bemol"
+   ],
+   "Diezul ține până la bara de măsură."
+  ],
+  [
+   "Măsura 1: si bemol, si. Măsura 2: si. Cum cântăm cele trei note si?",
+   "si bemol, si bemol, si natural",
+   [
+    "si bemol, si natural, si natural",
+    "si bemol, si bemol, si bemol",
+    "si natural, si bemol, si natural"
+   ],
+   "În măsura 1 bemolul ține; în măsura 2 si e natural."
+  ],
+  [
+   "Bemol la cheie pe si. Măsura 1: si cu becar, apoi si. Măsura 2: si. Cum sună?",
+   "natural, natural, bemol",
+   [
+    "bemol, bemol, natural",
+    "natural, bemol, bemol",
+    "natural, natural, natural"
+   ],
+   "Becarul ține până la bară; apoi revine bemolul de la cheie."
+  ],
+  [
+   "Diez la cheie pe fa. În măsura 1 sunt două note fa: prima cu becar. Cum cântăm a doua?",
+   "fa natural",
+   [
+    "fa diez",
+    "fa bemol",
+    "sol bemol"
+   ],
+   "Becarul ține până la bara de măsură."
+  ],
+  [
+   "Diez la cheie pe fa. Melodia are fa1 și fa2. Pe care le cântăm cu diez?",
+   "pe amândouă",
+   [
+    "doar pe fa2",
+    "doar pe fa1",
+    "pe niciunul"
+   ],
+   "Alterația de la cheie privește toate notele fa."
+  ],
+  [
+   "Fa diez pe linia întâi? Ce greșeală e aici?",
+   "pe linia întâi stă mi, nu fa",
+   [
+    "pe linia întâi stă sol",
+    "diezul nu se scrie pe linie",
+    "fa nu poate avea diez"
+   ],
+   "Fa1 stă în spațiul întâi."
+  ],
+  [
+   "Un copil citește „diez sol”. Cum e corect?",
+   "sol diez",
+   [
+    "diez sol",
+    "sol bemol",
+    "sol natural"
+   ],
+   "Numele notei, apoi alterația."
+  ],
+  [
+   "Elena spune: „Diezul face nota mai lungă.” Ce îi răspunzi?",
+   "nu, diezul schimbă doar înălțimea",
+   [
+    "da, cu un timp",
+    "da, cu jumătate de timp",
+    "nu, diezul face nota mai tare"
+   ],
+   "Durata o arată forma notei, nu alterația."
+  ],
+  [
+   "Matei spune: „Bemolul face sunetul mai încet.” Ce îi răspunzi?",
+   "nu, bemolul coboară nota cu un semiton",
+   [
+    "da, ca piano",
+    "da, dar doar la pian",
+    "nu, bemolul urcă nota"
+   ],
+   "Încet și tare sunt nuanțe."
+  ],
+  [
+   "Care șir urcă doar câte un semiton?",
+   "do, do diez, re, re diez",
+   [
+    "do, re, mi, fa",
+    "do, re bemol, mi bemol, fa",
+    "do, re, re diez, fa"
+   ],
+   "Fiecare pas e de la o clapă la vecina ei."
+  ],
+  [
+   "Care șir coboară doar câte un semiton?",
+   "mi, mi bemol, re, re bemol",
+   [
+    "mi, re, do, si",
+    "mi, re, re bemol, si",
+    "mi, mi bemol, do, si"
+   ],
+   "Fiecare pas coboară o clapă."
+  ],
+  [
+   "Câte clape (albe și negre) sunt de la do până la si, inclusiv?",
+   "12",
+   [
+    "7",
+    "5",
+    "10"
+   ],
+   "7 albe + 5 negre = 12.",
+   "🎹"
+  ],
+  [
+   "Câte semitonuri sunt de la do la următorul do?",
+   "12",
+   [
+    "7",
+    "8",
+    "10"
+   ],
+   "O octavă are 12 semitonuri."
+  ],
+  [
+   "De la mi la fa și de la si la do: câte semitonuri în total?",
+   "2",
+   [
+    "1",
+    "4",
+    "3"
+   ],
+   "Câte unul fiecare."
+  ],
+  [
+   "Care notă e mai înaltă: fa diez sau fa?",
+   "fa diez",
+   [
+    "fa",
+    "sunt la fel",
+    "nu se poate ști"
+   ],
+   "Diezul urcă fa cu un semiton."
+  ],
+  [
+   "Care notă e mai joasă: la bemol sau la?",
+   "la bemol",
+   [
+    "la",
+    "sunt la fel",
+    "nu se poate ști"
+   ],
+   "Bemolul coboară nota."
+  ],
+  [
+   "Care notă e mai înaltă: sol bemol sau fa?",
+   "sol bemol",
+   [
+    "fa",
+    "sunt la fel",
+    "nu se poate ști"
+   ],
+   "Sol bemol = fa diez, cu un semiton peste fa."
+  ],
+  [
+   "Ordonează de la cel mai jos: re, do diez, re diez.",
+   "do diez, re, re diez",
+   [
+    "re, do diez, re diez",
+    "re diez, re, do diez",
+    "do diez, re diez, re"
+   ],
+   "Do diez < re < re diez."
+  ],
+  [
+   "Ordonează de la cel mai înalt: si, si bemol, la.",
+   "si, si bemol, la",
+   [
+    "si bemol, si, la",
+    "la, si bemol, si",
+    "si, la, si bemol"
+   ],
+   "Si bemol e între la și si."
+  ],
+  [
+   "Între la și si este clapa neagră. Cum o numim dacă pornim de la si?",
+   "si bemol",
+   [
+    "la diez",
+    "si diez",
+    "la bemol"
+   ],
+   "Coborând de la si: si bemol."
+  ],
+  [
+   "Între do și re este clapa neagră. Cum o numim dacă pornim de la do?",
+   "do diez",
+   [
+    "re bemol",
+    "do bemol",
+    "re diez"
+   ],
+   "Urcând de la do: do diez."
+  ],
+  [
+   "Ce se întâmplă dacă pui becar în fața unei note fără alterație și fără nimic la cheie?",
+   "nota rămâne naturală",
+   [
+    "nota urcă un semiton",
+    "nota coboară un semiton",
+    "nota devine pauză"
+   ],
+   "Becarul doar anulează; nota e deja naturală."
+  ],
+  [
+   "Ce trei semne sunt toate alterații?",
+   "diezul, bemolul, becarul",
+   [
+    "diezul, cheia sol, pauza",
+    "bemolul, bara, portativul",
+    "becarul, octava, codița"
+   ],
+   "Alterațiile schimbă înălțimea notei."
+  ],
+  [
+   "La cheie: un diez pe fa. Un elev cântă fa natural peste tot. Ce a uitat?",
+   "alterația de la cheie",
+   [
+    "bara de măsură",
+    "nuanța forte",
+    "semnul de repetiție"
+   ],
+   "Diezul de la cheie ține tot cântecul."
+  ],
+  [
+   "Într-o măsură: fa diez, sol, fa. Câte note fa diez se cântă?",
+   "2",
+   [
+    "1",
+    "3",
+    "0"
+   ],
+   "Al doilea fa e tot diez, în aceeași măsură."
+  ],
+  [
+   "Măsura 1: do diez. Măsura 2: do, do cu becar, do. Câte note do diez cântăm în total?",
+   "1",
+   [
+    "2",
+    "3",
+    "4"
+   ],
+   "În măsura 2, do e natural; becarul nu schimbă nimic acolo."
+  ],
+  [
+   "Măsura 1: mi bemol, mi, mi cu becar, mi. Cum sună notele, în ordine?",
+   "bemol, bemol, natural, natural",
+   [
+    "bemol, natural, natural, natural",
+    "bemol, bemol, bemol, natural",
+    "bemol, natural, bemol, natural"
+   ],
+   "Bemolul ține până la becar, care ține până la bară."
+  ],
+  [
+   "Trei note pe linia a doua: prima cu diez, a doua fără semn, a treia cu becar, toate în aceeași măsură. Ce cântăm?",
+   "sol diez, sol diez, sol",
+   [
+    "sol diez, sol, sol",
+    "sol diez, sol diez, sol diez",
+    "sol, sol diez, sol"
+   ],
+   "Diezul ține până la becar."
+  ],
+  [
+   "Pe linia a cincea e o notă cu bemol. Ce notă este?",
+   "fa bemol",
+   [
+    "fa diez",
+    "sol bemol",
+    "mi bemol"
+   ],
+   "Pe linia a cincea stă fa2."
+  ],
+  [
+   "Deasupra liniei a cincea e o notă cu diez. Ce notă este?",
+   "sol diez",
+   [
+    "sol bemol",
+    "fa diez",
+    "la diez"
+   ],
+   "Deasupra portativului stă sol2."
+  ],
+  [
+   "Ce distanță e între fa diez și sol?",
+   "un semiton",
+   [
+    "un ton",
+    "nicio distanță",
+    "o octavă"
+   ],
+   "Fa diez e chiar clapa de sub sol."
+  ],
+  [
+   "Ce distanță e între fa și sol bemol?",
+   "un semiton",
+   [
+    "un ton",
+    "nicio distanță",
+    "o octavă"
+   ],
+   "Sol bemol = fa diez, cu un semiton peste fa."
+  ],
+  [
+   "Ce distanță e între fa diez și sol bemol pe pian?",
+   "niciuna, e aceeași clapă",
+   [
+    "un semiton",
+    "un ton",
+    "o octavă"
+   ],
+   "Aceeași clapă neagră, cu două nume."
+  ],
+  [
+   "Dacă urci de la si un semiton, nu ajungi pe o clapă neagră. De ce?",
+   "între si și do nu e clapă neagră",
+   [
+    "si nu poate avea diez",
+    "do e o clapă neagră",
+    "pianul se termină la si"
+   ],
+   "De la si urci direct la do."
+  ],
+  [
+   "Câte clape negre sunt între do și fa (fără do și fa)?",
+   "2",
+   [
+    "3",
+    "1",
+    "0"
+   ],
+   "Do diez și re diez; între mi și fa nu e niciuna."
+  ],
+  [
+   "Câte clape negre sunt între fa și si (fără fa și si)?",
+   "3",
+   [
+    "2",
+    "4",
+    "1"
+   ],
+   "Fa diez, sol diez, la diez."
+  ],
+  [
+   "Melodia: sol, fa diez, sol. Cum se mișcă?",
+   "coboară un semiton, apoi urcă înapoi",
+   [
+    "urcă un ton, apoi coboară",
+    "coboară un ton, apoi urcă",
+    "stă pe același sunet"
+   ],
+   "Fa diez e cu un semiton sub sol."
+  ],
+  [
+   "Melodia: la, si bemol, la. Cum se mișcă?",
+   "urcă un semiton, apoi coboară înapoi",
+   [
+    "coboară un semiton, apoi urcă",
+    "urcă un ton, apoi coboară",
+    "stă pe loc"
+   ],
+   "Si bemol e cu un semiton peste la."
+  ]
+ ]
+}
