@@ -1,0 +1,2015 @@
+{
+ "id": "3-matematica-masa-kilogramul",
+ "titlu": "Măsurarea masei: kilogramul, cântarul și balanța",
+ "clasa": 3,
+ "materie": "matematica",
+ "usor": [
+  [
+   "Câte grame are un kilogram?",
+   "1000",
+   [
+    "100",
+    "10",
+    "500"
+   ],
+   "Kilo înseamnă o mie: 1 kg = 1000 g.",
+   "⚖️"
+  ],
+  [
+   "Câte kilograme are o tonă?",
+   "1000",
+   [
+    "100",
+    "10",
+    "500"
+   ],
+   "O tonă are 1000 de kilograme.",
+   "🚚"
+  ],
+  [
+   "Câte kilograme are un chintal?",
+   "100",
+   [
+    "1000",
+    "10",
+    "50"
+   ],
+   "Un chintal are 100 de kilograme.",
+   "🌾"
+  ],
+  [
+   "Cu ce instrument măsurăm masa unui obiect?",
+   "cântarul",
+   [
+    "rigla",
+    "ceasul",
+    "termometrul"
+   ],
+   "Masa se măsoară cu cântarul sau cu balanța.",
+   "⚖️"
+  ],
+  [
+   "Balanța are două…",
+   "talere",
+   [
+    "roți",
+    "ace",
+    "rigle"
+   ],
+   "Pe cele două talere punem obiectele și greutățile.",
+   "⚖️"
+  ],
+  [
+   "Când talerele balanței stau la aceeași înălțime, balanța este…",
+   "în echilibru",
+   [
+    "stricată",
+    "goală",
+    "înclinată"
+   ],
+   "Echilibru: aceeași masă pe ambele talere.",
+   "⚖️"
+  ],
+  [
+   "Pe balanță, talerul cu obiectul mai greu…",
+   "coboară",
+   [
+    "urcă",
+    "stă pe loc",
+    "se rotește"
+   ],
+   "Talerul mai greu coboară, cel mai ușor urcă.",
+   "⚖️"
+  ],
+  [
+   "Pe balanță, talerul cu obiectul mai ușor…",
+   "urcă",
+   [
+    "coboară",
+    "cade jos",
+    "se rupe"
+   ],
+   "Talerul mai ușor urcă.",
+   "⚖️"
+  ],
+  [
+   "În ce unitate măsurăm masa unui camion?",
+   "tone",
+   [
+    "grame",
+    "centimetri",
+    "litri"
+   ],
+   "Un camion e foarte greu: îl cântărim în tone.",
+   "🚚"
+  ],
+  [
+   "În ce unitate măsurăm masa unei ciocolate?",
+   "grame",
+   [
+    "tone",
+    "litri",
+    "metri"
+   ],
+   "O ciocolată e ușoară: o cântărim în grame.",
+   "🍫"
+  ],
+  [
+   "În ce unitate măsurăm masa unui copil?",
+   "kilograme",
+   [
+    "tone",
+    "grame",
+    "metri"
+   ],
+   "Un copil are câteva zeci de kilograme.",
+   "🧒"
+  ],
+  [
+   "Ce cântar ne arată câte kilograme avem noi?",
+   "cântarul din baie",
+   [
+    "cântarul din bucătărie",
+    "ceasul din clasă",
+    "rigla de pe bancă"
+   ],
+   "Ne cântărim pe cântarul din baie.",
+   "🧒"
+  ],
+  [
+   "Ce arată de obicei cântarul din bucătărie?",
+   "grame",
+   [
+    "tone",
+    "metri",
+    "minute"
+   ],
+   "În bucătărie cântărim cantități mici, în grame.",
+   "🍰"
+  ],
+  [
+   "Ce e mai greu: 1 kg de pene sau 1 kg de fier?",
+   "la fel de grele",
+   [
+    "fierul",
+    "penele",
+    "nu se poate ști"
+   ],
+   "Amândouă au exact un kilogram.",
+   "🪶"
+  ],
+  [
+   "O jumătate de kilogram înseamnă…",
+   "500 g",
+   [
+    "50 g",
+    "200 g",
+    "100 g"
+   ],
+   "Jumătate din 1000 g este 500 g.",
+   "⚖️"
+  ],
+  [
+   "Care unitate de măsură este cea mai mare?",
+   "tona",
+   [
+    "kilogramul",
+    "gramul",
+    "chintalul"
+   ],
+   "1 tonă = 1000 kg; este cea mai mare dintre ele.",
+   "🐘"
+  ],
+  [
+   "Ce unitate de măsură este cea mai mică?",
+   "gramul",
+   [
+    "kilogramul",
+    "tona",
+    "chintalul"
+   ],
+   "Gramul e pentru lucrurile foarte ușoare.",
+   "🍬"
+  ],
+  [
+   "Cum se scrie prescurtat kilogramul?",
+   "kg",
+   [
+    "km",
+    "g",
+    "kl"
+   ],
+   "Kilogramul se scrie kg.",
+   "⚖️"
+  ],
+  [
+   "Cum se scrie prescurtat gramul?",
+   "g",
+   [
+    "gr",
+    "kg",
+    "m"
+   ],
+   "Gramul se scrie g.",
+   "⚖️"
+  ],
+  [
+   "Ce măsurăm cu balanța?",
+   "masa",
+   [
+    "lungimea",
+    "timpul",
+    "temperatura"
+   ],
+   "Balanța compară și măsoară masa.",
+   "⚖️"
+  ],
+  [
+   "Ce măsurăm în kilograme?",
+   "masa unui sac cu cartofi",
+   [
+    "lungimea unei bănci",
+    "durata unei pauze",
+    "apa dintr-o sticlă"
+   ],
+   "Kilogramul este unitate pentru masă.",
+   "🥔"
+  ],
+  [
+   "Un elefant cântărește câteva…",
+   "tone",
+   [
+    "grame",
+    "kilometri",
+    "litri"
+   ],
+   "Elefantul e foarte greu: are câteva tone.",
+   "🐘"
+  ],
+  [
+   "Masa unui măr se măsoară cel mai potrivit în…",
+   "grame",
+   [
+    "tone",
+    "chintale",
+    "metri"
+   ],
+   "Mărul e ușor, așa că îl cântărim în grame.",
+   "🍎"
+  ],
+  [
+   "Masa unui sac de ciment se măsoară în…",
+   "kilograme",
+   [
+    "grame",
+    "tone",
+    "litri"
+   ],
+   "Un sac de ciment are câteva zeci de kilograme.",
+   "🧱"
+  ],
+  [
+   "Balanța e în echilibru. Ce înseamnă?",
+   "pe talere e aceeași masă",
+   [
+    "talerul stâng e mai greu",
+    "talerul drept e mai greu",
+    "balanța e goală de tot"
+   ],
+   "La echilibru, ambele talere au aceeași masă.",
+   "⚖️"
+  ],
+  [
+   "Pe talerul stâng este un ananas, pe cel drept un măr. Talerul stâng coboară. Ce e mai greu?",
+   "ananasul",
+   [
+    "mărul",
+    "sunt la fel",
+    "talerul drept"
+   ],
+   "Talerul care coboară are masa mai mare.",
+   "🍍"
+  ],
+  [
+   "Kilogramul este o unitate de măsură pentru…",
+   "masă",
+   [
+    "lungime",
+    "timp",
+    "capacitate"
+   ],
+   "Kilogramul măsoară masa.",
+   "⚖️"
+  ],
+  [
+   "Un pachet cu unt are 200…",
+   "g",
+   [
+    "kg",
+    "t",
+    "m"
+   ],
+   "Untul e ușor: are 200 de grame.",
+   "🧈"
+  ],
+  [
+   "Un sac cu făină are 50…",
+   "kg",
+   [
+    "g",
+    "t",
+    "m"
+   ],
+   "Un sac mare de făină are 50 de kilograme.",
+   "🌾"
+  ],
+  [
+   "Masa este cât de … este un obiect.",
+   "greu",
+   [
+    "lung",
+    "înalt",
+    "cald"
+   ],
+   "Masa ne arată cât de greu este un obiect.",
+   "⚖️"
+  ],
+  [
+   "Un pepene stă pe balanță în echilibru cu greutăți de 3 kg și 3 kg. Ce masă are?",
+   "6 kg",
+   [
+    "7 kg",
+    "9 kg",
+    "5 kg"
+   ],
+   "Adunăm greutățile: 3 kg + 3 kg = 6 kg.",
+   "🍉"
+  ],
+  [
+   "Un dovleac stă pe balanță în echilibru cu greutăți de 4 kg și 2 kg. Ce masă are?",
+   "6 kg",
+   [
+    "5 kg",
+    "8 kg",
+    "7 kg"
+   ],
+   "Adunăm greutățile: 4 kg + 2 kg = 6 kg.",
+   "🎃"
+  ],
+  [
+   "Un sac cu cartofi stă pe balanță în echilibru cu greutăți de 5 kg și 4 kg. Ce masă are?",
+   "9 kg",
+   [
+    "10 kg",
+    "20 kg",
+    "8 kg"
+   ],
+   "Adunăm greutățile: 5 kg + 4 kg = 9 kg.",
+   "🥔"
+  ],
+  [
+   "Un coș cu mere stă pe balanță în echilibru cu greutăți de 2 kg și 2 kg. Ce masă are?",
+   "4 kg",
+   [
+    "5 kg",
+    "6 kg",
+    "3 kg"
+   ],
+   "Adunăm greutățile: 2 kg + 2 kg = 4 kg.",
+   "🍎"
+  ],
+  [
+   "O pisică stă pe balanță în echilibru cu greutăți de 4 kg și 1 kg. Ce masă are?",
+   "5 kg",
+   [
+    "7 kg",
+    "6 kg",
+    "4 kg"
+   ],
+   "Adunăm greutățile: 4 kg + 1 kg = 5 kg.",
+   "🐈"
+  ],
+  [
+   "Un ghiozdan stă pe balanță în echilibru cu greutăți de 6 kg și 2 kg. Ce masă are?",
+   "8 kg",
+   [
+    "12 kg",
+    "7 kg",
+    "9 kg"
+   ],
+   "Adunăm greutățile: 6 kg + 2 kg = 8 kg.",
+   "🎒"
+  ],
+  [
+   "Un coș cu struguri stă pe balanță în echilibru cu greutăți de 3 kg și 1 kg. Ce masă are?",
+   "4 kg",
+   [
+    "5 kg",
+    "3 kg",
+    "6 kg"
+   ],
+   "Adunăm greutățile: 3 kg + 1 kg = 4 kg.",
+   "🍇"
+  ],
+  [
+   "O lădiță cu roșii stă pe balanță în echilibru cu greutăți de 2 kg și 3 kg. Ce masă are?",
+   "5 kg",
+   [
+    "6 kg",
+    "3 kg",
+    "4 kg"
+   ],
+   "Adunăm greutățile: 2 kg + 3 kg = 5 kg.",
+   "🍅"
+  ],
+  [
+   "Un cățel stă pe balanță în echilibru cu greutăți de 5 kg și 3 kg. Ce masă are?",
+   "8 kg",
+   [
+    "7 kg",
+    "9 kg",
+    "15 kg"
+   ],
+   "Adunăm greutățile: 5 kg + 3 kg = 8 kg.",
+   "🐕"
+  ],
+  [
+   "Un sac cu nuci stă pe balanță în echilibru cu greutăți de 1 kg și 2 kg. Ce masă are?",
+   "3 kg",
+   [
+    "5 kg",
+    "4 kg",
+    "2 kg"
+   ],
+   "Adunăm greutățile: 1 kg + 2 kg = 3 kg.",
+   "🌰"
+  ],
+  [
+   "10 kg + 8 kg = ?",
+   "18 kg",
+   [
+    "28 kg",
+    "17 kg",
+    "19 kg"
+   ],
+   "Adunăm numerele și păstrăm unitatea: 18 kg.",
+   "⚖️"
+  ],
+  [
+   "7 kg + 1 kg = ?",
+   "8 kg",
+   [
+    "9 kg",
+    "18 kg",
+    "7 kg"
+   ],
+   "Adunăm numerele și păstrăm unitatea: 8 kg.",
+   "⚖️"
+  ],
+  [
+   "2 kg + 2 kg = ?",
+   "4 kg",
+   [
+    "3 kg",
+    "14 kg",
+    "5 kg"
+   ],
+   "Adunăm numerele și păstrăm unitatea: 4 kg.",
+   "⚖️"
+  ],
+  [
+   "11 kg + 1 kg = ?",
+   "12 kg",
+   [
+    "11 kg",
+    "13 kg",
+    "22 kg"
+   ],
+   "Adunăm numerele și păstrăm unitatea: 12 kg.",
+   "⚖️"
+  ],
+  [
+   "10 kg + 4 kg = ?",
+   "14 kg",
+   [
+    "24 kg",
+    "13 kg",
+    "15 kg"
+   ],
+   "Adunăm numerele și păstrăm unitatea: 14 kg.",
+   "⚖️"
+  ],
+  [
+   "7 kg + 7 kg = ?",
+   "14 kg",
+   [
+    "24 kg",
+    "13 kg",
+    "15 kg"
+   ],
+   "Adunăm numerele și păstrăm unitatea: 14 kg.",
+   "⚖️"
+  ],
+  [
+   "8 kg + 1 kg = ?",
+   "9 kg",
+   [
+    "10 kg",
+    "19 kg",
+    "8 kg"
+   ],
+   "Adunăm numerele și păstrăm unitatea: 9 kg.",
+   "⚖️"
+  ],
+  [
+   "4 kg + 6 kg = ?",
+   "10 kg",
+   [
+    "9 kg",
+    "20 kg",
+    "11 kg"
+   ],
+   "Adunăm numerele și păstrăm unitatea: 10 kg.",
+   "⚖️"
+  ],
+  [
+   "8 kg + 5 kg = ?",
+   "13 kg",
+   [
+    "14 kg",
+    "23 kg",
+    "12 kg"
+   ],
+   "Adunăm numerele și păstrăm unitatea: 13 kg.",
+   "⚖️"
+  ],
+  [
+   "6 kg + 6 kg = ?",
+   "12 kg",
+   [
+    "11 kg",
+    "13 kg",
+    "22 kg"
+   ],
+   "Adunăm numerele și păstrăm unitatea: 12 kg.",
+   "⚖️"
+  ],
+  [
+   "8 kg + 7 kg = ?",
+   "15 kg",
+   [
+    "16 kg",
+    "14 kg",
+    "25 kg"
+   ],
+   "Adunăm numerele și păstrăm unitatea: 15 kg.",
+   "⚖️"
+  ],
+  [
+   "19 kg − 3 kg = ?",
+   "16 kg",
+   [
+    "22 kg",
+    "17 kg",
+    "15 kg"
+   ],
+   "Scădem: 19 − 3 = 16, deci 16 kg.",
+   "⚖️"
+  ],
+  [
+   "12 kg − 3 kg = ?",
+   "9 kg",
+   [
+    "8 kg",
+    "10 kg",
+    "15 kg"
+   ],
+   "Scădem: 12 − 3 = 9, deci 9 kg.",
+   "⚖️"
+  ],
+  [
+   "19 kg − 7 kg = ?",
+   "12 kg",
+   [
+    "13 kg",
+    "11 kg",
+    "26 kg"
+   ],
+   "Scădem: 19 − 7 = 12, deci 12 kg.",
+   "⚖️"
+  ],
+  [
+   "16 kg − 3 kg = ?",
+   "13 kg",
+   [
+    "19 kg",
+    "14 kg",
+    "12 kg"
+   ],
+   "Scădem: 16 − 3 = 13, deci 13 kg.",
+   "⚖️"
+  ],
+  [
+   "12 kg − 2 kg = ?",
+   "10 kg",
+   [
+    "14 kg",
+    "9 kg",
+    "11 kg"
+   ],
+   "Scădem: 12 − 2 = 10, deci 10 kg.",
+   "⚖️"
+  ],
+  [
+   "14 kg − 4 kg = ?",
+   "10 kg",
+   [
+    "9 kg",
+    "11 kg",
+    "18 kg"
+   ],
+   "Scădem: 14 − 4 = 10, deci 10 kg.",
+   "⚖️"
+  ],
+  [
+   "10 kg − 6 kg = ?",
+   "4 kg",
+   [
+    "3 kg",
+    "5 kg",
+    "16 kg"
+   ],
+   "Scădem: 10 − 6 = 4, deci 4 kg.",
+   "⚖️"
+  ],
+  [
+   "11 kg − 3 kg = ?",
+   "8 kg",
+   [
+    "7 kg",
+    "14 kg",
+    "9 kg"
+   ],
+   "Scădem: 11 − 3 = 8, deci 8 kg.",
+   "⚖️"
+  ],
+  [
+   "10 kg − 5 kg = ?",
+   "5 kg",
+   [
+    "15 kg",
+    "6 kg",
+    "4 kg"
+   ],
+   "Scădem: 10 − 5 = 5, deci 5 kg.",
+   "⚖️"
+  ]
+ ],
+ "normal": [
+  [
+   "1 kg = ___ g",
+   "1000",
+   [
+    "100",
+    "10",
+    "10 000"
+   ],
+   "Un kilogram are o mie de grame.",
+   "⚖️"
+  ],
+  [
+   "1 tonă = ___ kg",
+   "1000",
+   [
+    "100",
+    "10",
+    "10 000"
+   ],
+   "O tonă are o mie de kilograme.",
+   "🚚"
+  ],
+  [
+   "1 chintal = ___ kg",
+   "100",
+   [
+    "1000",
+    "10",
+    "50"
+   ],
+   "Un chintal are o sută de kilograme.",
+   "🌾"
+  ],
+  [
+   "Care este cea mai potrivită masă pentru o pisică?",
+   "4 kg",
+   [
+    "4 g",
+    "4 tone",
+    "40 kg"
+   ],
+   "O pisică are câteva kilograme.",
+   "🐈"
+  ],
+  [
+   "Care este cea mai potrivită masă pentru o ciocolată?",
+   "100 g",
+   [
+    "100 kg",
+    "1 tonă",
+    "10 kg"
+   ],
+   "O ciocolată obișnuită are 100 de grame.",
+   "🍫"
+  ],
+  [
+   "Care este cea mai potrivită masă pentru un elefant?",
+   "5 tone",
+   [
+    "5 kg",
+    "50 g",
+    "5 chintale"
+   ],
+   "Un elefant are câteva tone.",
+   "🐘"
+  ],
+  [
+   "Care este cea mai potrivită masă pentru un elev de clasa a III-a?",
+   "30 kg",
+   [
+    "30 g",
+    "3 tone",
+    "300 kg"
+   ],
+   "Un copil de 9 ani are în jur de 30 kg.",
+   "🧒"
+  ],
+  [
+   "Care este cea mai potrivită masă pentru un măr?",
+   "150 g",
+   [
+    "150 kg",
+    "15 kg",
+    "1 tonă"
+   ],
+   "Un măr are câteva sute de grame.",
+   "🍎"
+  ],
+  [
+   "Care obiect se cântărește cel mai potrivit în tone?",
+   "un camion încărcat",
+   [
+    "o pâine",
+    "un caiet",
+    "o portocală"
+   ],
+   "Doar lucrurile foarte grele se cântăresc în tone.",
+   "🚚"
+  ],
+  [
+   "Care obiect se cântărește cel mai potrivit în grame?",
+   "o lingură de zahăr",
+   [
+    "un sac de grâu",
+    "un autobuz",
+    "o vacă"
+   ],
+   "Lucrurile foarte ușoare se cântăresc în grame.",
+   "🥄"
+  ],
+  [
+   "Care obiect se cântărește cel mai potrivit în kilograme?",
+   "un sac cu cartofi",
+   [
+    "un nasture",
+    "o radieră",
+    "un tren"
+   ],
+   "Un sac cu cartofi are câteva kilograme.",
+   "🥔"
+  ],
+  [
+   "Ce cântar folosește vânzătorul din piață pentru fructe?",
+   "cântarul care arată kilograme",
+   [
+    "rigla care arată centimetri",
+    "ceasul care arată ore",
+    "termometrul cu grade"
+   ],
+   "La piață, fructele se cântăresc în kilograme.",
+   "🍇"
+  ],
+  [
+   "Pe un taler sunt 3 kg, pe celălalt 5 kg. Ce se întâmplă?",
+   "coboară talerul cu 5 kg",
+   [
+    "coboară talerul cu 3 kg",
+    "balanța e în echilibru",
+    "urcă ambele talere"
+   ],
+   "Talerul cu masa mai mare (5 kg) coboară.",
+   "⚖️"
+  ],
+  [
+   "Pe un taler sunt 2 kg + 2 kg, pe celălalt 4 kg. Ce se întâmplă?",
+   "balanța e în echilibru",
+   [
+    "coboară talerul cu 4 kg",
+    "coboară talerul cu 2 kg + 2 kg",
+    "urcă ambele"
+   ],
+   "2 kg + 2 kg = 4 kg: aceeași masă pe ambele talere.",
+   "⚖️"
+  ],
+  [
+   "Un măr e pe talerul stâng, o pară pe cel drept. Talerul drept urcă. Ce e mai ușor?",
+   "para",
+   [
+    "mărul",
+    "sunt la fel",
+    "talerul stâng"
+   ],
+   "Talerul care urcă are masa mai mică.",
+   "🍐"
+  ],
+  [
+   "Care greutăți pun în echilibru un pepene de 6 kg?",
+   "5 kg și 1 kg",
+   [
+    "5 kg și 2 kg",
+    "3 kg și 2 kg",
+    "4 kg și 1 kg"
+   ],
+   "5 kg + 1 kg = 6 kg.",
+   "🍉"
+  ],
+  [
+   "Care greutăți pun în echilibru o pungă de 700 g?",
+   "500 g și 200 g",
+   [
+    "500 g și 100 g",
+    "200 g și 200 g",
+    "600 g și 200 g"
+   ],
+   "500 g + 200 g = 700 g.",
+   "🛍️"
+  ],
+  [
+   "Care greutăți pun în echilibru un dovleac de 9 kg?",
+   "5 kg, 2 kg și 2 kg",
+   [
+    "5 kg, 2 kg și 1 kg",
+    "5 kg și 5 kg",
+    "2 kg, 2 kg și 2 kg"
+   ],
+   "5 kg + 2 kg + 2 kg = 9 kg.",
+   "🎃"
+  ],
+  [
+   "Ce e mai greu: un kilogram de vată sau un kilogram de nisip?",
+   "au aceeași masă",
+   [
+    "nisipul e mai greu",
+    "vata e mai grea",
+    "depinde de sac"
+   ],
+   "Amândouă au câte un kilogram.",
+   "⚖️"
+  ],
+  [
+   "Adunăm 3 kg și 4 kg. Ce unitate are rezultatul?",
+   "kilograme",
+   [
+    "grame",
+    "tone",
+    "metri"
+   ],
+   "Păstrăm aceeași unitate de măsură: 7 kg.",
+   "⚖️"
+  ],
+  [
+   "Care calcul este scris corect?",
+   "5 kg + 3 kg = 8 kg",
+   [
+    "5 kg + 3 kg = 8 g",
+    "5 kg + 3 kg = 53 kg",
+    "5 kg + 3 kg = 8 m"
+   ],
+   "Adunăm numerele și păstrăm unitatea kg.",
+   "✏️"
+  ],
+  [
+   "Câte pachete de 500 g au împreună 1 kg?",
+   "2",
+   [
+    "5",
+    "10",
+    "1"
+   ],
+   "500 g + 500 g = 1000 g = 1 kg.",
+   "🧈"
+  ],
+  [
+   "Câte ciocolate de 100 g au împreună 1 kg?",
+   "10",
+   [
+    "100",
+    "5",
+    "1000"
+   ],
+   "10 × 100 g = 1000 g.",
+   "🍫"
+  ],
+  [
+   "Câte chintale are o tonă?",
+   "10",
+   [
+    "100",
+    "1000",
+    "5"
+   ],
+   "10 × 100 kg = 1000 kg.",
+   "🚚"
+  ],
+  [
+   "Ce e mai greu: 1 kg sau 900 g?",
+   "1 kg",
+   [
+    "900 g",
+    "sunt la fel",
+    "nu se pot compara"
+   ],
+   "1 kg = 1000 g, mai mult decât 900 g.",
+   "⚖️"
+  ],
+  [
+   "Ce e mai ușor: 1 tonă sau 999 kg?",
+   "999 kg",
+   [
+    "1 tonă",
+    "sunt la fel",
+    "nu se pot compara"
+   ],
+   "O tonă are 1000 kg, deci 999 kg e mai puțin.",
+   "🚚"
+  ],
+  [
+   "Adevărat sau fals? Un kilogram de pene este mai ușor decât un kilogram de fier.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Amândouă au aceeași masă: un kilogram.",
+   "🪶"
+  ],
+  [
+   "Adevărat sau fals? Cântarul din bucătărie arată de obicei grame.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "În bucătărie cântărim cantități mici, în grame.",
+   "🍰"
+  ],
+  [
+   "Adevărat sau fals? Masa unui camion se măsoară în grame.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Camionul e foarte greu: îl cântărim în tone.",
+   "🚚"
+  ],
+  [
+   "Punga de făină stă în echilibru cu greutăți de 300 g, 100 g și 100 g. Ce masă are?",
+   "500 g",
+   [
+    "400 g",
+    "410 g",
+    "600 g"
+   ],
+   "300 g + 100 g + 100 g = 500 g.",
+   "🛍️"
+  ],
+  [
+   "Pachetul cu zahăr stă în echilibru cu greutăți de 200 g, 100 g și 20 g. Ce masă are?",
+   "320 g",
+   [
+    "310 g",
+    "420 g",
+    "300 g"
+   ],
+   "200 g + 100 g + 20 g = 320 g.",
+   "📦"
+  ],
+  [
+   "Borcanul cu miere stă în echilibru cu greutăți de 200 g, 100 g și 100 g. Ce masă are?",
+   "400 g",
+   [
+    "300 g",
+    "310 g",
+    "500 g"
+   ],
+   "200 g + 100 g + 100 g = 400 g.",
+   "🍯"
+  ],
+  [
+   "Punga cu orez stă în echilibru cu greutăți de 200 g, 200 g și 20 g. Ce masă are?",
+   "420 g",
+   [
+    "410 g",
+    "520 g",
+    "400 g"
+   ],
+   "200 g + 200 g + 20 g = 420 g.",
+   "🍚"
+  ],
+  [
+   "Cutia cu biscuiți stă în echilibru cu greutăți de 200 g, 200 g și 100 g. Ce masă are?",
+   "500 g",
+   [
+    "410 g",
+    "400 g",
+    "600 g"
+   ],
+   "200 g + 200 g + 100 g = 500 g.",
+   "🍪"
+  ],
+  [
+   "Punga cu bomboane stă în echilibru cu greutăți de 500 g, 100 g și 100 g. Ce masă are?",
+   "700 g",
+   [
+    "600 g",
+    "610 g",
+    "800 g"
+   ],
+   "500 g + 100 g + 100 g = 700 g.",
+   "🍬"
+  ],
+  [
+   "Pachetul cu cafea stă în echilibru cu greutăți de 200 g, 100 g și 100 g. Ce masă are?",
+   "400 g",
+   [
+    "310 g",
+    "500 g",
+    "300 g"
+   ],
+   "200 g + 100 g + 100 g = 400 g.",
+   "☕"
+  ],
+  [
+   "Punga cu fasole stă în echilibru cu greutăți de 200 g, 200 g și 20 g. Ce masă are?",
+   "420 g",
+   [
+    "410 g",
+    "400 g",
+    "520 g"
+   ],
+   "200 g + 200 g + 20 g = 420 g.",
+   "🫘"
+  ],
+  [
+   "Ai 7 cutii a câte 3 kg. Câte kilograme au împreună?",
+   "21 kg",
+   [
+    "24 kg",
+    "10 kg",
+    "18 kg"
+   ],
+   "7 × 3 kg = 21 kg.",
+   "📦"
+  ],
+  [
+   "Ai 3 cutii a câte 6 kg. Câte kilograme au împreună?",
+   "18 kg",
+   [
+    "24 kg",
+    "9 kg",
+    "12 kg"
+   ],
+   "3 × 6 kg = 18 kg.",
+   "📦"
+  ],
+  [
+   "Ai 6 saci a câte 4 kg. Câte kilograme au împreună?",
+   "24 kg",
+   [
+    "10 kg",
+    "28 kg",
+    "20 kg"
+   ],
+   "6 × 4 kg = 24 kg.",
+   "📦"
+  ],
+  [
+   "Ai 7 pachete a câte 4 kg. Câte kilograme au împreună?",
+   "28 kg",
+   [
+    "32 kg",
+    "24 kg",
+    "11 kg"
+   ],
+   "7 × 4 kg = 28 kg.",
+   "📦"
+  ],
+  [
+   "Ai 7 lăzi a câte 2 kg. Câte kilograme au împreună?",
+   "14 kg",
+   [
+    "16 kg",
+    "9 kg",
+    "12 kg"
+   ],
+   "7 × 2 kg = 14 kg.",
+   "📦"
+  ],
+  [
+   "Ai 6 pungi a câte 2 kg. Câte kilograme au împreună?",
+   "12 kg",
+   [
+    "14 kg",
+    "10 kg",
+    "8 kg"
+   ],
+   "6 × 2 kg = 12 kg.",
+   "📦"
+  ],
+  [
+   "Ai 3 lăzi a câte 2 kg. Câte kilograme au împreună?",
+   "6 kg",
+   [
+    "8 kg",
+    "5 kg",
+    "4 kg"
+   ],
+   "3 × 2 kg = 6 kg.",
+   "📦"
+  ],
+  [
+   "Ai 4 pachete a câte 6 kg. Câte kilograme au împreună?",
+   "24 kg",
+   [
+    "18 kg",
+    "30 kg",
+    "10 kg"
+   ],
+   "4 × 6 kg = 24 kg.",
+   "📦"
+  ],
+  [
+   "Ai 5 pungi a câte 5 kg. Câte kilograme au împreună?",
+   "25 kg",
+   [
+    "20 kg",
+    "30 kg",
+    "10 kg"
+   ],
+   "5 × 5 kg = 25 kg.",
+   "📦"
+  ],
+  [
+   "Bunicul a cules 42 kg de mere și 39 kg de pere. Câte kilograme a cules în total?",
+   "81 kg",
+   [
+    "3 kg",
+    "71 kg",
+    "91 kg"
+   ],
+   "42 kg + 39 kg = 81 kg.",
+   "🧺"
+  ],
+  [
+   "Tata a cules 54 kg de cartofi și 39 kg de ceapă. Câte kilograme a cules în total?",
+   "93 kg",
+   [
+    "83 kg",
+    "15 kg",
+    "103 kg"
+   ],
+   "54 kg + 39 kg = 93 kg.",
+   "🧺"
+  ],
+  [
+   "Mama a cules 41 kg de prune și 28 kg de cireșe. Câte kilograme a cules în total?",
+   "69 kg",
+   [
+    "13 kg",
+    "59 kg",
+    "79 kg"
+   ],
+   "41 kg + 28 kg = 69 kg.",
+   "🧺"
+  ],
+  [
+   "Unchiul Ion a cules 36 kg de roșii și 39 kg de ardei. Câte kilograme a cules în total?",
+   "75 kg",
+   [
+    "76 kg",
+    "65 kg",
+    "85 kg"
+   ],
+   "36 kg + 39 kg = 75 kg.",
+   "🧺"
+  ],
+  [
+   "Mătușa Maria a cules 22 kg de nuci și 21 kg de alune. Câte kilograme a cules în total?",
+   "43 kg",
+   [
+    "33 kg",
+    "1 kg",
+    "53 kg"
+   ],
+   "22 kg + 21 kg = 43 kg.",
+   "🧺"
+  ],
+  [
+   "Bunica a cules 58 kg de struguri și 31 kg de gutui. Câte kilograme a cules în total?",
+   "89 kg",
+   [
+    "27 kg",
+    "99 kg",
+    "79 kg"
+   ],
+   "58 kg + 31 kg = 89 kg.",
+   "🧺"
+  ],
+  [
+   "Vecinul Petru a cules 51 kg de morcovi și 28 kg de varză. Câte kilograme a cules în total?",
+   "79 kg",
+   [
+    "69 kg",
+    "89 kg",
+    "23 kg"
+   ],
+   "51 kg + 28 kg = 79 kg.",
+   "🧺"
+  ],
+  [
+   "Doamna Elena a cules 33 kg de caise și 22 kg de piersici. Câte kilograme a cules în total?",
+   "55 kg",
+   [
+    "45 kg",
+    "65 kg",
+    "11 kg"
+   ],
+   "33 kg + 22 kg = 55 kg.",
+   "🧺"
+  ],
+  [
+   "Un sac cu făină are 44 kg, iar altul are 29 kg. Cu câte kilograme este mai greu primul?",
+   "15 kg",
+   [
+    "5 kg",
+    "25 kg",
+    "73 kg"
+   ],
+   "„Cu câte mai greu” înseamnă scădere: 44 − 29 = 15.",
+   "⚖️"
+  ],
+  [
+   "Un sac cu făină are 69 kg, iar altul are 51 kg. Cu câte kilograme este mai greu primul?",
+   "18 kg",
+   [
+    "120 kg",
+    "8 kg",
+    "28 kg"
+   ],
+   "„Cu câte mai greu” înseamnă scădere: 69 − 51 = 18.",
+   "⚖️"
+  ],
+  [
+   "Un sac cu făină are 72 kg, iar altul are 56 kg. Cu câte kilograme este mai greu primul?",
+   "16 kg",
+   [
+    "128 kg",
+    "26 kg",
+    "6 kg"
+   ],
+   "„Cu câte mai greu” înseamnă scădere: 72 − 56 = 16.",
+   "⚖️"
+  ],
+  [
+   "Un sac cu făină are 65 kg, iar altul are 37 kg. Cu câte kilograme este mai greu primul?",
+   "28 kg",
+   [
+    "18 kg",
+    "38 kg",
+    "102 kg"
+   ],
+   "„Cu câte mai greu” înseamnă scădere: 65 − 37 = 28.",
+   "⚖️"
+  ],
+  [
+   "Un sac cu porumb are 44 kg, iar altul are 35 kg. Cu câte kilograme este mai greu primul?",
+   "9 kg",
+   [
+    "19 kg",
+    "10 kg",
+    "79 kg"
+   ],
+   "„Cu câte mai greu” înseamnă scădere: 44 − 35 = 9.",
+   "⚖️"
+  ],
+  [
+   "Un sac cu cartofi are 58 kg, iar altul are 46 kg. Cu câte kilograme este mai greu primul?",
+   "12 kg",
+   [
+    "22 kg",
+    "2 kg",
+    "104 kg"
+   ],
+   "„Cu câte mai greu” înseamnă scădere: 58 − 46 = 12.",
+   "⚖️"
+  ],
+  [
+   "Un sac cu porumb are 52 kg, iar altul are 29 kg. Cu câte kilograme este mai greu primul?",
+   "23 kg",
+   [
+    "13 kg",
+    "33 kg",
+    "81 kg"
+   ],
+   "„Cu câte mai greu” înseamnă scădere: 52 − 29 = 23.",
+   "⚖️"
+  ],
+  [
+   "Un sac cu cartofi are 49 kg, iar altul are 40 kg. Cu câte kilograme este mai greu primul?",
+   "9 kg",
+   [
+    "19 kg",
+    "89 kg",
+    "10 kg"
+   ],
+   "„Cu câte mai greu” înseamnă scădere: 49 − 40 = 9.",
+   "⚖️"
+  ],
+  [
+   "Un sac cu grâu are 71 kg, iar altul are 49 kg. Cu câte kilograme este mai greu primul?",
+   "22 kg",
+   [
+    "32 kg",
+    "120 kg",
+    "12 kg"
+   ],
+   "„Cu câte mai greu” înseamnă scădere: 71 − 49 = 22.",
+   "⚖️"
+  ]
+ ],
+ "greu": [
+  [
+   "Pe un taler sunt 2 mere identice, pe celălalt 400 g. Balanța e în echilibru. Ce masă are un măr?",
+   "200 g",
+   [
+    "400 g",
+    "800 g",
+    "100 g"
+   ],
+   "400 g : 2 = 200 g.",
+   "🍎"
+  ],
+  [
+   "Pe un taler sunt 3 cutii identice, pe celălalt 9 kg. Balanța e în echilibru. Ce masă are o cutie?",
+   "3 kg",
+   [
+    "9 kg",
+    "27 kg",
+    "6 kg"
+   ],
+   "9 kg : 3 = 3 kg.",
+   "📦"
+  ],
+  [
+   "Pe un taler sunt 4 pachete identice, pe celălalt 8 kg. Balanța e în echilibru. Cât are un pachet?",
+   "2 kg",
+   [
+    "4 kg",
+    "32 kg",
+    "12 kg"
+   ],
+   "8 kg : 4 = 2 kg.",
+   "📦"
+  ],
+  [
+   "Un pepene are 5 kg, iar un dovleac 7 kg. Le punem pe talere diferite. Ce greutate adăugăm lângă pepene pentru echilibru?",
+   "2 kg",
+   [
+    "12 kg",
+    "7 kg",
+    "5 kg"
+   ],
+   "7 kg − 5 kg = 2 kg.",
+   "🍉"
+  ],
+  [
+   "Pe talerul stâng: 5 kg și 2 kg. Pe cel drept: 4 kg. Câte kilograme mai punem pe dreapta pentru echilibru?",
+   "3 kg",
+   [
+    "7 kg",
+    "11 kg",
+    "1 kg"
+   ],
+   "Stânga are 7 kg; 7 − 4 = 3 kg.",
+   "⚖️"
+  ],
+  [
+   "Pe talerul stâng: 500 g și 200 g. Pe cel drept: 500 g. Ce greutate mai punem pe dreapta pentru echilibru?",
+   "200 g",
+   [
+    "700 g",
+    "500 g",
+    "100 g"
+   ],
+   "Stânga are 700 g; 700 − 500 = 200 g.",
+   "⚖️"
+  ],
+  [
+   "Care obiect stă în echilibru cu 1 kg?",
+   "o pungă de 1000 g",
+   [
+    "o pungă de 100 g",
+    "o pungă de 10 g",
+    "o pungă de 900 g"
+   ],
+   "1 kg = 1000 g.",
+   "⚖️"
+  ],
+  [
+   "Ordonează crescător: 1 tonă, 1 kg, 1 g.",
+   "1 g, 1 kg, 1 tonă",
+   [
+    "1 tonă, 1 kg, 1 g",
+    "1 kg, 1 g, 1 tonă",
+    "1 g, 1 tonă, 1 kg"
+   ],
+   "De la cea mai mică: gramul, apoi kilogramul, apoi tona.",
+   "📊"
+  ],
+  [
+   "Ordonează descrescător masele: 30 kg, 300 kg, 3 kg.",
+   "300 kg, 30 kg, 3 kg",
+   [
+    "3 kg, 30 kg, 300 kg",
+    "30 kg, 300 kg, 3 kg",
+    "300 kg, 3 kg, 30 kg"
+   ],
+   "De la mare la mic: 300, 30, 3.",
+   "📊"
+  ],
+  [
+   "Care masă este greșit aleasă?",
+   "o bicicletă de 15 g",
+   [
+    "un câine de 15 kg",
+    "un caiet de 50 g",
+    "un tractor de 3 tone"
+   ],
+   "O bicicletă are câteva kilograme, nu grame.",
+   "🚲"
+  ],
+  [
+   "Care masă este greșit aleasă?",
+   "o pâine de 500 kg",
+   [
+    "o pâine de 500 g",
+    "un sac de 50 kg",
+    "o vacă de 500 kg"
+   ],
+   "O pâine are câteva sute de grame.",
+   "🍞"
+  ],
+  [
+   "Care unitate nu este pentru masă?",
+   "metrul",
+   [
+    "gramul",
+    "tona",
+    "chintalul"
+   ],
+   "Metrul măsoară lungimea, nu masa.",
+   "📏"
+  ],
+  [
+   "Care instrument nu măsoară masa?",
+   "termometrul",
+   [
+    "balanța",
+    "cântarul din baie",
+    "cântarul din piață"
+   ],
+   "Termometrul măsoară temperatura.",
+   "🌡️"
+  ],
+  [
+   "Andrei are 32 kg, iar ghiozdanul lui are 4 kg. Cât arată cântarul când urcă Andrei cu ghiozdanul în spate?",
+   "36 kg",
+   [
+    "28 kg",
+    "32 kg",
+    "34 kg"
+   ],
+   "32 kg + 4 kg = 36 kg.",
+   "🎒"
+  ],
+  [
+   "Pe cântar urcă tata cu Ioana în brațe: 104 kg. Tata singur are 78 kg. Câte kilograme are Ioana?",
+   "26 kg",
+   [
+    "182 kg",
+    "36 kg",
+    "24 kg"
+   ],
+   "104 − 78 = 26.",
+   "👨‍👧"
+  ],
+  [
+   "O pungă cu 3 kg de mere și una cu 2 kg de pere stau pe un taler. Câte greutăți de 1 kg punem pe celălalt pentru echilibru?",
+   "5",
+   [
+    "3",
+    "2",
+    "6"
+   ],
+   "3 kg + 2 kg = 5 kg, adică 5 greutăți de 1 kg.",
+   "⚖️"
+  ],
+  [
+   "Ce masă are o jumătate de tonă?",
+   "500 kg",
+   [
+    "50 kg",
+    "5 kg",
+    "500 g"
+   ],
+   "O tonă are 1000 kg; jumătate are 500 kg.",
+   "🚚"
+  ],
+  [
+   "Un sac are 25 kg. Ce masă au 4 astfel de saci?",
+   "100 kg",
+   [
+    "29 kg",
+    "75 kg",
+    "125 kg"
+   ],
+   "4 × 25 kg = 100 kg, adică un chintal.",
+   "🌾"
+  ],
+  [
+   "Adevărat sau fals? Pentru operații cu mase, numerele trebuie să aibă aceeași unitate de măsură.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Adunăm kilograme cu kilograme, grame cu grame.",
+   "⚖️"
+  ],
+  [
+   "Adevărat sau fals? Dacă un taler coboară, pe el se află masa mai mică.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Talerul cu masa mai mare coboară.",
+   "⚖️"
+  ],
+  [
+   "Pe un taler stau un sac cu nuci și o greutate de 3 kg. Pe celălalt, 11 kg. Balanța e în echilibru. Ce masă are sacul?",
+   "8 kg",
+   [
+    "14 kg",
+    "7 kg",
+    "11 kg"
+   ],
+   "Din 11 kg scădem greutatea de lângă obiect: 11 − 3 = 8 kg.",
+   "🌰"
+  ],
+  [
+   "Pe un taler stau un ghiozdan și o greutate de 3 kg. Pe celălalt, 6 kg. Balanța e în echilibru. Ce masă are ghiozdanul?",
+   "3 kg",
+   [
+    "9 kg",
+    "2 kg",
+    "6 kg"
+   ],
+   "Din 6 kg scădem greutatea de lângă obiect: 6 − 3 = 3 kg.",
+   "🎒"
+  ],
+  [
+   "Pe un taler stau un coș cu mere și o greutate de 2 kg. Pe celălalt, 7 kg. Balanța e în echilibru. Ce masă are coșul?",
+   "5 kg",
+   [
+    "4 kg",
+    "9 kg",
+    "7 kg"
+   ],
+   "Din 7 kg scădem greutatea de lângă obiect: 7 − 2 = 5 kg.",
+   "🍎"
+  ],
+  [
+   "Pe un taler stau o lădiță cu roșii și o greutate de 2 kg. Pe celălalt, 8 kg. Balanța e în echilibru. Ce masă are lădița?",
+   "6 kg",
+   [
+    "10 kg",
+    "8 kg",
+    "5 kg"
+   ],
+   "Din 8 kg scădem greutatea de lângă obiect: 8 − 2 = 6 kg.",
+   "🍅"
+  ],
+  [
+   "Pe un taler stau un cățel și o greutate de 1 kg. Pe celălalt, 6 kg. Balanța e în echilibru. Ce masă are cățelul?",
+   "5 kg",
+   [
+    "4 kg",
+    "7 kg",
+    "6 kg"
+   ],
+   "Din 6 kg scădem greutatea de lângă obiect: 6 − 1 = 5 kg.",
+   "🐕"
+  ],
+  [
+   "Pe un taler stau un coș cu struguri și o greutate de 2 kg. Pe celălalt, 12 kg. Balanța e în echilibru. Ce masă are coșul?",
+   "10 kg",
+   [
+    "14 kg",
+    "9 kg",
+    "12 kg"
+   ],
+   "Din 12 kg scădem greutatea de lângă obiect: 12 − 2 = 10 kg.",
+   "🍇"
+  ],
+  [
+   "Pe un taler stau un pepene și o greutate de 1 kg. Pe celălalt, 6 kg. Balanța e în echilibru. Ce masă are pepenele?",
+   "5 kg",
+   [
+    "6 kg",
+    "7 kg",
+    "4 kg"
+   ],
+   "Din 6 kg scădem greutatea de lângă obiect: 6 − 1 = 5 kg.",
+   "🍉"
+  ],
+  [
+   "Pe un taler stau o pisică și o greutate de 1 kg. Pe celălalt, 6 kg. Balanța e în echilibru. Ce masă are pisica?",
+   "5 kg",
+   [
+    "4 kg",
+    "7 kg",
+    "6 kg"
+   ],
+   "Din 6 kg scădem greutatea de lângă obiect: 6 − 1 = 5 kg.",
+   "🐈"
+  ],
+  [
+   "Pe un taler stau un dovleac și o greutate de 3 kg. Pe celălalt, 10 kg. Balanța e în echilibru. Ce masă are dovleacul?",
+   "7 kg",
+   [
+    "10 kg",
+    "13 kg",
+    "6 kg"
+   ],
+   "Din 10 kg scădem greutatea de lângă obiect: 10 − 3 = 7 kg.",
+   "🎃"
+  ],
+  [
+   "Pe un taler stau un sac cu cartofi și o greutate de 2 kg. Pe celălalt, 9 kg. Balanța e în echilibru. Ce masă are sacul?",
+   "7 kg",
+   [
+    "6 kg",
+    "11 kg",
+    "9 kg"
+   ],
+   "Din 9 kg scădem greutatea de lângă obiect: 9 − 2 = 7 kg.",
+   "🥔"
+  ],
+  [
+   "Mama a cumpărat 3 kg de mere și de 4 ori mai multe kilograme de pere. Câte kilograme a cumpărat în total?",
+   "15 kg",
+   [
+    "12 kg",
+    "7 kg",
+    "18 kg"
+   ],
+   "pere: 4 × 3 = 12 kg; total: 3 + 12 = 15 kg.",
+   "🛒"
+  ],
+  [
+   "Mama a cumpărat 6 kg de cartofi și de 2 ori mai multe kilograme de ceapă. Câte kilograme a cumpărat în total?",
+   "18 kg",
+   [
+    "8 kg",
+    "24 kg",
+    "12 kg"
+   ],
+   "ceapă: 2 × 6 = 12 kg; total: 6 + 12 = 18 kg.",
+   "🛒"
+  ],
+  [
+   "Mama a cumpărat 9 kg de prune și de 2 ori mai multe kilograme de cireșe. Câte kilograme a cumpărat în total?",
+   "27 kg",
+   [
+    "36 kg",
+    "18 kg",
+    "11 kg"
+   ],
+   "cireșe: 2 × 9 = 18 kg; total: 9 + 18 = 27 kg.",
+   "🛒"
+  ],
+  [
+   "Mama a cumpărat 6 kg de roșii și de 2 ori mai multe kilograme de ardei. Câte kilograme a cumpărat în total?",
+   "18 kg",
+   [
+    "12 kg",
+    "24 kg",
+    "8 kg"
+   ],
+   "ardei: 2 × 6 = 12 kg; total: 6 + 12 = 18 kg.",
+   "🛒"
+  ],
+  [
+   "Mama a cumpărat 6 kg de nuci și de 3 ori mai multe kilograme de alune. Câte kilograme a cumpărat în total?",
+   "24 kg",
+   [
+    "9 kg",
+    "18 kg",
+    "30 kg"
+   ],
+   "alune: 3 × 6 = 18 kg; total: 6 + 18 = 24 kg.",
+   "🛒"
+  ],
+  [
+   "Mama a cumpărat 6 kg de struguri și de 3 ori mai multe kilograme de gutui. Câte kilograme a cumpărat în total?",
+   "24 kg",
+   [
+    "18 kg",
+    "9 kg",
+    "30 kg"
+   ],
+   "gutui: 3 × 6 = 18 kg; total: 6 + 18 = 24 kg.",
+   "🛒"
+  ],
+  [
+   "Mama a cumpărat 7 kg de morcovi și de 2 ori mai multe kilograme de varză. Câte kilograme a cumpărat în total?",
+   "21 kg",
+   [
+    "14 kg",
+    "28 kg",
+    "9 kg"
+   ],
+   "varză: 2 × 7 = 14 kg; total: 7 + 14 = 21 kg.",
+   "🛒"
+  ],
+  [
+   "Mama a cumpărat 3 kg de caise și de 2 ori mai multe kilograme de piersici. Câte kilograme a cumpărat în total?",
+   "9 kg",
+   [
+    "12 kg",
+    "6 kg",
+    "5 kg"
+   ],
+   "piersici: 2 × 3 = 6 kg; total: 3 + 6 = 9 kg.",
+   "🛒"
+  ],
+  [
+   "Mama a cumpărat 2 kg de mere și de 4 ori mai multe kilograme de pere. Câte kilograme a cumpărat în total?",
+   "10 kg",
+   [
+    "6 kg",
+    "8 kg",
+    "12 kg"
+   ],
+   "pere: 4 × 2 = 8 kg; total: 2 + 8 = 10 kg.",
+   "🛒"
+  ],
+  [
+   "Un camion are 4 tone de nisip. Descarcă 3 tone, apoi încarcă 2 tone. Câte tone are acum?",
+   "3 tone",
+   [
+    "1 tonă",
+    "6 tone",
+    "9 tone"
+   ],
+   "4 − 3 = 1, apoi 1 + 2 = 3 tone.",
+   "🚚"
+  ],
+  [
+   "Un camion are 9 tone de nisip. Descarcă 3 tone, apoi încarcă 5 tone. Câte tone are acum?",
+   "11 tone",
+   [
+    "6 tone",
+    "17 tone",
+    "1 tonă"
+   ],
+   "9 − 3 = 6, apoi 6 + 5 = 11 tone.",
+   "🚚"
+  ],
+  [
+   "Un camion are 4 tone de nisip. Descarcă 1 tonă, apoi încarcă 4 tone. Câte tone are acum?",
+   "7 tone",
+   [
+    "8 tone",
+    "9 tone",
+    "3 tone"
+   ],
+   "4 − 1 = 3, apoi 3 + 4 = 7 tone.",
+   "🚚"
+  ],
+  [
+   "Un camion are 6 tone de nisip. Descarcă 1 tonă, apoi încarcă 6 tone. Câte tone are acum?",
+   "11 tone",
+   [
+    "13 tone",
+    "5 tone",
+    "12 tone"
+   ],
+   "6 − 1 = 5, apoi 5 + 6 = 11 tone.",
+   "🚚"
+  ],
+  [
+   "Un camion are 8 tone de nisip. Descarcă 6 tone, apoi încarcă 4 tone. Câte tone are acum?",
+   "6 tone",
+   [
+    "18 tone",
+    "2 tone",
+    "12 tone"
+   ],
+   "8 − 6 = 2, apoi 2 + 4 = 6 tone.",
+   "🚚"
+  ],
+  [
+   "Un camion are 7 tone de nisip. Descarcă 3 tone, apoi încarcă 3 tone. Câte tone are acum?",
+   "7 tone",
+   [
+    "13 tone",
+    "4 tone",
+    "1 tonă"
+   ],
+   "7 − 3 = 4, apoi 4 + 3 = 7 tone.",
+   "🚚"
+  ],
+  [
+   "Un camion are 7 tone de nisip. Descarcă 3 tone, apoi încarcă 2 tone. Câte tone are acum?",
+   "6 tone",
+   [
+    "4 tone",
+    "12 tone",
+    "2 tone"
+   ],
+   "7 − 3 = 4, apoi 4 + 2 = 6 tone.",
+   "🚚"
+  ],
+  [
+   "Un camion are 4 tone de nisip. Descarcă 3 tone, apoi încarcă 5 tone. Câte tone are acum?",
+   "6 tone",
+   [
+    "12 tone",
+    "9 tone",
+    "1 tonă"
+   ],
+   "4 − 3 = 1, apoi 1 + 5 = 6 tone.",
+   "🚚"
+  ],
+  [
+   "În coș sunt 2 ciocolate de câte 200 g și un pachet de unt de 300 g. Ce masă au împreună?",
+   "700 g",
+   [
+    "500 g",
+    "400 g",
+    "900 g"
+   ],
+   "2 × 200 g = 400 g, plus 300 g fac 700 g.",
+   "🧺"
+  ],
+  [
+   "În coș sunt 2 ciocolate de câte 100 g și un pachet de unt de 300 g. Ce masă au împreună?",
+   "500 g",
+   [
+    "600 g",
+    "400 g",
+    "200 g"
+   ],
+   "2 × 100 g = 200 g, plus 300 g fac 500 g.",
+   "🧺"
+  ],
+  [
+   "În coș sunt 2 ciocolate de câte 100 g și un pachet de unt de 250 g. Ce masă au împreună?",
+   "450 g",
+   [
+    "550 g",
+    "200 g",
+    "350 g"
+   ],
+   "2 × 100 g = 200 g, plus 250 g fac 450 g.",
+   "🧺"
+  ],
+  [
+   "În coș sunt 4 ciocolate de câte 200 g și un pachet de unt de 200 g. Ce masă au împreună?",
+   "1000 g",
+   [
+    "800 g",
+    "400 g",
+    "1200 g"
+   ],
+   "4 × 200 g = 800 g, plus 200 g fac 1000 g.",
+   "🧺"
+  ],
+  [
+   "În coș sunt 2 ciocolate de câte 200 g și un pachet de unt de 100 g. Ce masă au împreună?",
+   "500 g",
+   [
+    "400 g",
+    "300 g",
+    "700 g"
+   ],
+   "2 × 200 g = 400 g, plus 100 g fac 500 g.",
+   "🧺"
+  ],
+  [
+   "În coș sunt 2 ciocolate de câte 200 g și un pachet de unt de 250 g. Ce masă au împreună?",
+   "650 g",
+   [
+    "850 g",
+    "450 g",
+    "400 g"
+   ],
+   "2 × 200 g = 400 g, plus 250 g fac 650 g.",
+   "🧺"
+  ],
+  [
+   "În coș sunt 4 ciocolate de câte 100 g și un pachet de unt de 300 g. Ce masă au împreună?",
+   "700 g",
+   [
+    "400 g",
+    "800 g",
+    "600 g"
+   ],
+   "4 × 100 g = 400 g, plus 300 g fac 700 g.",
+   "🧺"
+  ],
+  [
+   "Bunica are 18 kg de cartofi și folosește câte 2 kg pe săptămână. Pentru câte săptămâni îi ajung?",
+   "9",
+   [
+    "16",
+    "8",
+    "10"
+   ],
+   "Împărțim: 18 : 2 = 9.",
+   "🥔"
+  ],
+  [
+   "Bunica are 10 kg de cartofi și folosește câte 2 kg pe săptămână. Pentru câte săptămâni îi ajung?",
+   "5",
+   [
+    "4",
+    "6",
+    "8"
+   ],
+   "Împărțim: 10 : 2 = 5.",
+   "🥔"
+  ],
+  [
+   "Bunica are 16 kg de cartofi și folosește câte 4 kg pe săptămână. Pentru câte săptămâni îi ajung?",
+   "4",
+   [
+    "5",
+    "3",
+    "12"
+   ],
+   "Împărțim: 16 : 4 = 4.",
+   "🥔"
+  ],
+  [
+   "Bunica are 12 kg de cartofi și folosește câte 3 kg pe săptămână. Pentru câte săptămâni îi ajung?",
+   "4",
+   [
+    "5",
+    "9",
+    "3"
+   ],
+   "Împărțim: 12 : 3 = 4.",
+   "🥔"
+  ],
+  [
+   "Bunica are 15 kg de cartofi și folosește câte 3 kg pe săptămână. Pentru câte săptămâni îi ajung?",
+   "5",
+   [
+    "4",
+    "12",
+    "6"
+   ],
+   "Împărțim: 15 : 3 = 5.",
+   "🥔"
+  ],
+  [
+   "Bunica are 32 kg de cartofi și folosește câte 4 kg pe săptămână. Pentru câte săptămâni îi ajung?",
+   "8",
+   [
+    "28",
+    "9",
+    "7"
+   ],
+   "Împărțim: 32 : 4 = 8.",
+   "🥔"
+  ]
+ ]
+}

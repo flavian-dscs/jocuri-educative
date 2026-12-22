@@ -1,0 +1,1817 @@
+{
+ "id": "3-muzica-portativul",
+ "titlu": "Portativul, cheia sol și notele de la do1 la do2",
+ "clasa": 3,
+ "materie": "muzica",
+ "usor": [
+  [
+   "Câte linii are portativul?",
+   "cinci",
+   [
+    "patru",
+    "șapte",
+    "trei"
+   ],
+   "Portativul are cinci linii orizontale.",
+   "🎼"
+  ],
+  [
+   "Câte spații are portativul, între linii?",
+   "patru",
+   [
+    "cinci",
+    "trei",
+    "șase"
+   ],
+   "Între cinci linii sunt patru spații.",
+   "🎼"
+  ],
+  [
+   "Cum se mai numește portativul, în joacă?",
+   "casa notelor",
+   [
+    "scara pianului",
+    "cutia cu sunete",
+    "harta cântecului"
+   ],
+   "Pe portativ „locuiesc” notele.",
+   "🏠"
+  ],
+  [
+   "Liniile portativului se numără…",
+   "de jos în sus",
+   [
+    "de sus în jos",
+    "de la dreapta la stânga",
+    "pe sărite"
+   ],
+   "Linia întâi este cea de jos.",
+   "⬆️"
+  ],
+  [
+   "Care este linia întâi a portativului?",
+   "cea de jos",
+   [
+    "cea de sus",
+    "cea din mijloc",
+    "linia suplimentară"
+   ],
+   "Numărăm de jos în sus.",
+   "🎼"
+  ],
+  [
+   "Care este linia a cincea a portativului?",
+   "cea de sus",
+   [
+    "cea de jos",
+    "cea din mijloc",
+    "a doua de jos"
+   ],
+   "A cincea este ultima, sus.",
+   "🎼"
+  ],
+  [
+   "Cum sunt liniile portativului?",
+   "orizontale, paralele, la distanțe egale",
+   [
+    "verticale și strâmbe",
+    "încrucișate ca o plasă",
+    "rotunde, ca niște cercuri"
+   ],
+   "Cinci linii drepte, paralele, egal depărtate.",
+   "📏"
+  ],
+  [
+   "Semnul încolăcit de la începutul portativului se numește…",
+   "cheia sol",
+   [
+    "cheia do",
+    "gama Do",
+    "bara de măsură"
+   ],
+   "Cheia sol stă la începutul portativului.",
+   "🎼"
+  ],
+  [
+   "De pe ce linie pornește cheia sol?",
+   "de pe linia a doua",
+   [
+    "de pe linia întâi",
+    "de pe linia a cincea",
+    "de pe linia a treia"
+   ],
+   "Cheia sol se învârte în jurul liniei a doua.",
+   "🎼"
+  ],
+  [
+   "Ce notă stă pe linia pe care pornește cheia sol?",
+   "sol",
+   [
+    "do",
+    "mi",
+    "la"
+   ],
+   "De aici vine și numele: cheia sol.",
+   "🎼"
+  ],
+  [
+   "O notă poate sta pe o linie sau…",
+   "într-un spațiu",
+   [
+    "în afara foii",
+    "pe cheia sol",
+    "pe titlu"
+   ],
+   "Notele stau pe linii sau în spațiile dintre ele.",
+   "🎼"
+  ],
+  [
+   "O notă care stă pe o linie este…",
+   "tăiată de linie pe mijloc",
+   [
+    "deasupra portativului",
+    "pusă între două linii",
+    "scrisă lângă cheie"
+   ],
+   "Linia trece prin mijlocul notei.",
+   "🎵"
+  ],
+  [
+   "O notă care stă într-un spațiu se află…",
+   "între două linii",
+   [
+    "tăiată de o linie pe mijloc",
+    "sub portativ",
+    "deasupra cheii"
+   ],
+   "Spațiul este locul dintre două linii.",
+   "🎵"
+  ],
+  [
+   "Do de jos nu încape pe portativ. Ce primește?",
+   "o linie suplimentară",
+   [
+    "o cheie nouă",
+    "un spațiu în plus",
+    "o culoare nouă"
+   ],
+   "O linie mică, doar a lui, sub portativ.",
+   "➖"
+  ],
+  [
+   "Pe ce fel de linie se scrie do de jos?",
+   "pe o linie suplimentară",
+   [
+    "pe linia a cincea",
+    "pe linia a doua",
+    "pe linia întâi"
+   ],
+   "Linia suplimentară e mică, sub portativ.",
+   "➖"
+  ],
+  [
+   "Notele urcă pe portativ la fel cum urcă…",
+   "vocea",
+   [
+    "apa în pahar",
+    "mașina pe drum",
+    "soarele seara"
+   ],
+   "Cu cât nota stă mai sus, cu atât sunetul e mai înalt.",
+   "🎤"
+  ],
+  [
+   "Unde se scrie un sunet mai înalt?",
+   "mai sus pe portativ",
+   [
+    "mai jos pe portativ",
+    "mai la stânga",
+    "sub cheia sol"
+   ],
+   "Notele înalte stau sus.",
+   "⬆️"
+  ],
+  [
+   "Unde se scrie un sunet mai jos?",
+   "mai jos pe portativ",
+   [
+    "mai sus pe portativ",
+    "pe linia a cincea",
+    "deasupra portativului"
+   ],
+   "Notele joase stau jos.",
+   "⬇️"
+  ],
+  [
+   "Adevărat sau fals? Portativul are cinci linii și patru spații.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Cinci linii, iar între ele patru spații.",
+   "🎼"
+  ],
+  [
+   "Adevărat sau fals? Linia întâi a portativului este cea de sus.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Numărăm de jos în sus: linia întâi e jos.",
+   "🎼"
+  ],
+  [
+   "Ce notă stă în spațiul de deasupra lui sol?",
+   "la",
+   [
+    "fa",
+    "si",
+    "mi"
+   ],
+   "Sol, apoi o treaptă mai sus: la.",
+   "🎵"
+  ],
+  [
+   "Ce notă stă pe linia a treia, cea din mijlocul portativului?",
+   "si",
+   [
+    "la",
+    "do de sus",
+    "sol"
+   ],
+   "Linia a treia este a lui si.",
+   "🎵"
+  ],
+  [
+   "Câte linii are portativul, fără liniile suplimentare?",
+   "cinci",
+   [
+    "șase",
+    "patru",
+    "zece"
+   ],
+   "Cinci linii lungi.",
+   "🎼"
+  ],
+  [
+   "Unde se scrie cheia sol?",
+   "la începutul portativului",
+   [
+    "la sfârșitul cântecului",
+    "sub portativ",
+    "în mijlocul portativului"
+   ],
+   "Cheia sol stă la început.",
+   "🎼"
+  ],
+  [
+   "Cum arată cheia sol?",
+   "ca un semn încolăcit",
+   [
+    "ca un cerc gol",
+    "ca o linie dreaptă",
+    "ca un punct mic"
+   ],
+   "Cheia sol se învârte ca o spirală.",
+   "🌀"
+  ],
+  [
+   "Cum este linia suplimentară, față de liniile portativului?",
+   "mică, doar pentru o notă",
+   [
+    "mai lungă decât toate",
+    "groasă și roșie",
+    "la fel de lungă"
+   ],
+   "E o liniuță scurtă.",
+   "➖"
+  ],
+  [
+   "Unde stă linia suplimentară a lui do de jos?",
+   "sub portativ",
+   [
+    "deasupra portativului",
+    "pe linia a treia",
+    "lângă cheia sol"
+   ],
+   "Do de jos e sub portativ.",
+   "⬇️"
+  ],
+  [
+   "Ce scriem pe portativ?",
+   "note muzicale",
+   [
+    "litere și cuvinte",
+    "numere de telefon",
+    "desene cu flori"
+   ],
+   "Portativul este „casa notelor”.",
+   "🎵"
+  ],
+  [
+   "Care este nota cea mai de jos pe care o învățăm pe portativ?",
+   "do de jos",
+   [
+    "re",
+    "mi",
+    "do de sus"
+   ],
+   "Do de jos, pe linia suplimentară.",
+   "⬇️"
+  ],
+  [
+   "Care este nota cea mai de sus pe care o învățăm pe portativ?",
+   "do de sus",
+   [
+    "si",
+    "la",
+    "sol"
+   ],
+   "Do de sus, în spațiul al treilea.",
+   "⬆️"
+  ],
+  [
+   "Câte note învățăm să scriem pe portativ, de la do de jos la do de sus?",
+   "opt",
+   [
+    "șapte",
+    "cinci",
+    "zece"
+   ],
+   "Do, re, mi, fa, sol, la, si, do: opt note.",
+   "🔢"
+  ],
+  [
+   "Ce spațiu este între linia întâi și linia a doua?",
+   "spațiul întâi",
+   [
+    "spațiul al doilea",
+    "spațiul al treilea",
+    "spațiul al patrulea"
+   ],
+   "Spațiile se numără tot de jos în sus.",
+   "🎼"
+  ],
+  [
+   "Ce spațiu este între linia a treia și linia a patra?",
+   "spațiul al treilea",
+   [
+    "spațiul întâi",
+    "spațiul al doilea",
+    "spațiul al patrulea"
+   ],
+   "Linia 3 – spațiul 3 – linia 4.",
+   "🎼"
+  ],
+  [
+   "Ce spațiu este chiar sub linia a cincea?",
+   "spațiul al patrulea",
+   [
+    "spațiul întâi",
+    "spațiul al treilea",
+    "spațiul al doilea"
+   ],
+   "Al patrulea spațiu e ultimul, sus.",
+   "🎼"
+  ],
+  [
+   "Ce notă stă pe linia întâi?",
+   "mi",
+   [
+    "do de jos",
+    "re",
+    "fa"
+   ],
+   "Pe linia întâi stă mi.",
+   "🎼"
+  ],
+  [
+   "Ce notă stă pe linia a doua?",
+   "sol",
+   [
+    "mi",
+    "la",
+    "fa"
+   ],
+   "Pe linia a doua stă sol.",
+   "🎼"
+  ],
+  [
+   "Ce notă stă pe linia a treia?",
+   "si",
+   [
+    "do de sus",
+    "la",
+    "sol"
+   ],
+   "Pe linia a treia stă si.",
+   "🎼"
+  ],
+  [
+   "Ce notă stă în spațiul întâi?",
+   "fa",
+   [
+    "mi",
+    "re",
+    "sol"
+   ],
+   "În spațiul întâi stă fa.",
+   "🎼"
+  ],
+  [
+   "Ce notă stă în spațiul al doilea?",
+   "la",
+   [
+    "sol",
+    "fa",
+    "si"
+   ],
+   "În spațiul al doilea stă la.",
+   "🎼"
+  ],
+  [
+   "Ce notă stă în spațiul al treilea?",
+   "do de sus",
+   [
+    "sol",
+    "la",
+    "si"
+   ],
+   "În spațiul al treilea stă do de sus.",
+   "🎼"
+  ],
+  [
+   "Ce notă stă pe linia suplimentară de sub portativ?",
+   "do de jos",
+   [
+    "mi",
+    "fa",
+    "re"
+   ],
+   "Pe linia suplimentară de sub portativ stă do de jos.",
+   "🎼"
+  ],
+  [
+   "Ce notă stă sub linia întâi, lipit de ea?",
+   "re",
+   [
+    "do de jos",
+    "mi",
+    "fa"
+   ],
+   "Sub linia întâi, lipit de ea stă re.",
+   "🎼"
+  ],
+  [
+   "Nota mi stă pe o linie sau într-un spațiu?",
+   "pe o linie",
+   [
+    "deasupra portativului",
+    "într-un spațiu",
+    "pe o linie suplimentară"
+   ],
+   "Mi stă pe linia întâi.",
+   "🎼"
+  ],
+  [
+   "Nota fa stă pe o linie sau într-un spațiu?",
+   "într-un spațiu",
+   [
+    "deasupra portativului",
+    "pe o linie",
+    "pe o linie suplimentară"
+   ],
+   "Fa stă în spațiul întâi.",
+   "🎼"
+  ],
+  [
+   "Nota sol stă pe o linie sau într-un spațiu?",
+   "pe o linie",
+   [
+    "deasupra portativului",
+    "pe o linie suplimentară",
+    "într-un spațiu"
+   ],
+   "Sol stă pe linia a doua.",
+   "🎼"
+  ],
+  [
+   "Nota la stă pe o linie sau într-un spațiu?",
+   "într-un spațiu",
+   [
+    "pe o linie",
+    "deasupra portativului",
+    "pe o linie suplimentară"
+   ],
+   "La stă în spațiul al doilea.",
+   "🎼"
+  ],
+  [
+   "Nota si stă pe o linie sau într-un spațiu?",
+   "pe o linie",
+   [
+    "deasupra portativului",
+    "pe o linie suplimentară",
+    "într-un spațiu"
+   ],
+   "Si stă pe linia a treia.",
+   "🎼"
+  ],
+  [
+   "Nota do de sus stă pe o linie sau într-un spațiu?",
+   "într-un spațiu",
+   [
+    "pe o linie suplimentară",
+    "deasupra portativului",
+    "pe o linie"
+   ],
+   "Do de sus stă în spațiul al treilea.",
+   "🎼"
+  ],
+  [
+   "Nota do de jos stă pe o linie sau într-un spațiu?",
+   "pe o linie suplimentară",
+   [
+    "într-un spațiu",
+    "deasupra portativului",
+    "pe o linie"
+   ],
+   "Do de jos stă pe linia suplimentară de sub portativ.",
+   "🎼"
+  ],
+  [
+   "Pe a câta linie stă nota mi?",
+   "pe linia întâi",
+   [
+    "pe linia a doua",
+    "pe linia a patra",
+    "pe linia a treia"
+   ],
+   "Mi stă pe linia întâi.",
+   "🎼"
+  ],
+  [
+   "Pe a câta linie stă nota sol?",
+   "pe linia a doua",
+   [
+    "pe linia a patra",
+    "pe linia întâi",
+    "pe linia a treia"
+   ],
+   "Sol stă pe linia a doua.",
+   "🎼"
+  ],
+  [
+   "Pe a câta linie stă nota si?",
+   "pe linia a treia",
+   [
+    "pe linia a patra",
+    "pe linia întâi",
+    "pe linia a doua"
+   ],
+   "Si stă pe linia a treia.",
+   "🎼"
+  ],
+  [
+   "În al câtelea spațiu stă nota fa?",
+   "în spațiul întâi",
+   [
+    "în spațiul al treilea",
+    "în spațiul al doilea",
+    "în spațiul al patrulea"
+   ],
+   "Fa stă în spațiul întâi.",
+   "🎼"
+  ],
+  [
+   "În al câtelea spațiu stă nota la?",
+   "în spațiul al doilea",
+   [
+    "în spațiul al treilea",
+    "în spațiul întâi",
+    "în spațiul al patrulea"
+   ],
+   "La stă în spațiul al doilea.",
+   "🎼"
+  ],
+  [
+   "În al câtelea spațiu stă nota do de sus?",
+   "în spațiul al treilea",
+   [
+    "în spațiul al doilea",
+    "în spațiul al patrulea",
+    "în spațiul întâi"
+   ],
+   "Do de sus stă în spațiul al treilea.",
+   "🎼"
+  ]
+ ],
+ "normal": [
+  [
+   "Ce notă stă pe linia care trece prin mijlocul cheii sol?",
+   "sol",
+   [
+    "la",
+    "mi",
+    "do"
+   ],
+   "Cheia se învârte în jurul liniei a doua: sol.",
+   "🔑"
+  ],
+  [
+   "Cum găsim nota la, pornind de la cheia sol?",
+   "urcăm o treaptă de la sol",
+   [
+    "coborâm o treaptă de la sol",
+    "urcăm două linii",
+    "coborâm la linia întâi"
+   ],
+   "Sol → la: o treaptă mai sus.",
+   "🪜"
+  ],
+  [
+   "Cum găsim nota fa, pornind de la cheia sol?",
+   "coborâm o treaptă de la sol",
+   [
+    "urcăm o treaptă de la sol",
+    "urcăm trei trepte",
+    "coborâm două linii"
+   ],
+   "Sol → fa: o treaptă mai jos.",
+   "🪜"
+  ],
+  [
+   "Ce note sunt scrise pe linii, în gama Do, inclusiv pe linia suplimentară?",
+   "do de jos, mi, sol, si",
+   [
+    "re, fa, la, do de sus",
+    "do de jos, re, mi, fa",
+    "mi, fa, sol, la"
+   ],
+   "Liniile: do (suplimentară), mi, sol, si.",
+   "🎼"
+  ],
+  [
+   "Ce note sunt scrise în spații, în gama Do?",
+   "fa, la, do de sus",
+   [
+    "mi, sol, si",
+    "re, mi, fa",
+    "do de jos, re, mi"
+   ],
+   "Spațiile: fa, la, do de sus.",
+   "🎼"
+  ],
+  [
+   "Ce notă stă imediat deasupra lui mi, în spațiul întâi?",
+   "fa",
+   [
+    "sol",
+    "re",
+    "la"
+   ],
+   "Mi pe linia întâi, fa în spațiul întâi.",
+   "🎵"
+  ],
+  [
+   "Ce notă stă imediat sub sol, în spațiul întâi?",
+   "fa",
+   [
+    "mi",
+    "la",
+    "re"
+   ],
+   "Sub sol, în spațiul întâi, stă fa.",
+   "🎵"
+  ],
+  [
+   "Ce note stau pe primele trei linii ale portativului?",
+   "mi, sol, si",
+   [
+    "fa, la, do",
+    "do, re, mi",
+    "sol, la, si"
+   ],
+   "Trucul liniilor: mi, sol, si.",
+   "🎼"
+  ],
+  [
+   "Ce note stau în primele trei spații ale portativului?",
+   "fa, la, do",
+   [
+    "mi, sol, si",
+    "re, fa, la",
+    "do, re, mi"
+   ],
+   "Trucul spațiilor: fa, la, do.",
+   "🎼"
+  ],
+  [
+   "O treaptă pe portativ înseamnă să trecem…",
+   "de pe o linie în spațiul de lângă",
+   [
+    "de pe o linie pe linia următoare",
+    "din spațiu în spațiul următor",
+    "de pe portativ pe foaie"
+   ],
+   "Linie, spațiu, linie, spațiu, pe rând.",
+   "🪜"
+  ],
+  [
+   "Pornim de la sol și urcăm o treaptă. Unde ajungem?",
+   "în spațiul al doilea",
+   [
+    "pe linia a treia",
+    "în spațiul întâi",
+    "pe linia a patra"
+   ],
+   "Sol e pe linia a doua; deasupra e spațiul al doilea.",
+   "⬆️"
+  ],
+  [
+   "Pornim de la sol și coborâm o treaptă. Unde ajungem?",
+   "în spațiul întâi",
+   [
+    "pe linia întâi",
+    "în spațiul al doilea",
+    "pe linia a treia"
+   ],
+   "Sub linia a doua este spațiul întâi.",
+   "⬇️"
+  ],
+  [
+   "Care notă stă pe o linie?",
+   "mi",
+   [
+    "fa",
+    "la",
+    "re"
+   ],
+   "Mi stă pe linia întâi.",
+   "🎵"
+  ],
+  [
+   "Care notă stă într-un spațiu?",
+   "la",
+   [
+    "sol",
+    "si",
+    "mi"
+   ],
+   "La stă în spațiul al doilea.",
+   "🎵"
+  ],
+  [
+   "Care notă nu stă pe o linie a portativului?",
+   "fa",
+   [
+    "mi",
+    "sol",
+    "si"
+   ],
+   "Fa stă în spațiul întâi.",
+   "🎵"
+  ],
+  [
+   "Care notă nu stă într-un spațiu al portativului?",
+   "sol",
+   [
+    "fa",
+    "la",
+    "do de sus"
+   ],
+   "Sol stă pe linia a doua.",
+   "🎵"
+  ],
+  [
+   "De ce numim cheia „cheia sol”?",
+   "pentru că arată unde stă nota sol",
+   [
+    "pentru că deschide o ușă",
+    "pentru că e desenată cu soare",
+    "pentru că e prima notă"
+   ],
+   "Ea ne spune: pe linia a doua stă sol.",
+   "🔑"
+  ],
+  [
+   "Cu ce ne ajută cheia sol?",
+   "să găsim toate notele, pornind de la sol",
+   [
+    "să cântăm mai tare",
+    "să numărăm bătăile",
+    "să desenăm portativul"
+   ],
+   "De la sol urcăm sau coborâm câte o treaptă.",
+   "🔑"
+  ],
+  [
+   "Câte linii suplimentare folosim pentru notele de la do de jos la do de sus?",
+   "una, pentru do de jos",
+   [
+    "două, pentru do de jos și re",
+    "niciuna",
+    "câte una pentru fiecare notă"
+   ],
+   "Doar do de jos are nevoie de linie suplimentară.",
+   "➖"
+  ],
+  [
+   "Când desenăm o linie suplimentară?",
+   "doar când avem nevoie de ea",
+   [
+    "mereu, la fiecare notă",
+    "niciodată",
+    "doar la sfârșit de cântec"
+   ],
+   "E o linie mică, pentru notele care nu încap.",
+   "➖"
+  ],
+  [
+   "Unde stă do de sus pe portativ?",
+   "în spațiul al treilea",
+   [
+    "pe linia a cincea",
+    "pe linia a treia",
+    "sub portativ"
+   ],
+   "Deasupra lui si, în spațiul al treilea.",
+   "🎵"
+  ],
+  [
+   "Ce notă are aceeași literă de început ca nota din spațiul al treilea?",
+   "do de jos",
+   [
+    "re",
+    "si",
+    "sol"
+   ],
+   "În spațiul al treilea stă do de sus: tot do.",
+   "🎵"
+  ],
+  [
+   "Adevărat sau fals? Re stă sub linia întâi, lipit de ea.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Re atinge linia întâi de dedesubt.",
+   "🎵"
+  ],
+  [
+   "Unde stă nota do de jos pe portativ?",
+   "pe linia suplimentară de sub portativ",
+   [
+    "sub linia întâi, lipit de ea",
+    "în spațiul întâi",
+    "pe linia întâi"
+   ],
+   "Do de jos stă pe linia suplimentară de sub portativ.",
+   "🎼"
+  ],
+  [
+   "Unde stă nota re pe portativ?",
+   "sub linia întâi, lipit de ea",
+   [
+    "pe linia întâi",
+    "pe linia suplimentară de sub portativ",
+    "în spațiul întâi"
+   ],
+   "Re stă sub linia întâi, lipit de ea.",
+   "🎼"
+  ],
+  [
+   "Unde stă nota mi pe portativ?",
+   "pe linia întâi",
+   [
+    "pe linia suplimentară de sub portativ",
+    "în spațiul întâi",
+    "sub linia întâi, lipit de ea"
+   ],
+   "Mi stă pe linia întâi.",
+   "🎼"
+  ],
+  [
+   "Unde stă nota fa pe portativ?",
+   "în spațiul întâi",
+   [
+    "pe linia întâi",
+    "sub linia întâi, lipit de ea",
+    "pe linia a doua"
+   ],
+   "Fa stă în spațiul întâi.",
+   "🎼"
+  ],
+  [
+   "Unde stă nota sol pe portativ?",
+   "pe linia a doua",
+   [
+    "în spațiul al doilea",
+    "în spațiul întâi",
+    "pe linia întâi"
+   ],
+   "Sol stă pe linia a doua.",
+   "🎼"
+  ],
+  [
+   "Unde stă nota la pe portativ?",
+   "în spațiul al doilea",
+   [
+    "pe linia a doua",
+    "în spațiul întâi",
+    "pe linia a treia"
+   ],
+   "La stă în spațiul al doilea.",
+   "🎼"
+  ],
+  [
+   "Unde stă nota si pe portativ?",
+   "pe linia a treia",
+   [
+    "pe linia a patra",
+    "în spațiul al treilea",
+    "pe linia a doua"
+   ],
+   "Si stă pe linia a treia.",
+   "🎼"
+  ],
+  [
+   "Unde stă nota do de sus pe portativ?",
+   "în spațiul al treilea",
+   [
+    "în spațiul al doilea",
+    "pe linia a doua",
+    "pe linia a cincea"
+   ],
+   "Do de sus stă în spațiul al treilea.",
+   "🎼"
+  ],
+  [
+   "Pe portativ, ce notă stă imediat deasupra lui do de jos?",
+   "re",
+   [
+    "mi",
+    "sol",
+    "fa"
+   ],
+   "Urcăm o treaptă: de pe linie în spațiu sau din spațiu pe linie. După do de jos vine re.",
+   "⬆️"
+  ],
+  [
+   "Pe portativ, ce notă stă imediat deasupra lui re?",
+   "mi",
+   [
+    "do de jos",
+    "sol",
+    "fa"
+   ],
+   "Urcăm o treaptă: de pe linie în spațiu sau din spațiu pe linie. După re vine mi.",
+   "⬆️"
+  ],
+  [
+   "Pe portativ, ce notă stă imediat deasupra lui mi?",
+   "fa",
+   [
+    "la",
+    "re",
+    "sol"
+   ],
+   "Urcăm o treaptă: de pe linie în spațiu sau din spațiu pe linie. După mi vine fa.",
+   "⬆️"
+  ],
+  [
+   "Pe portativ, ce notă stă imediat deasupra lui fa?",
+   "sol",
+   [
+    "la",
+    "si",
+    "mi"
+   ],
+   "Urcăm o treaptă: de pe linie în spațiu sau din spațiu pe linie. După fa vine sol.",
+   "⬆️"
+  ],
+  [
+   "Pe portativ, ce notă stă imediat deasupra lui sol?",
+   "la",
+   [
+    "do de sus",
+    "fa",
+    "si"
+   ],
+   "Urcăm o treaptă: de pe linie în spațiu sau din spațiu pe linie. După sol vine la.",
+   "⬆️"
+  ],
+  [
+   "Pe portativ, ce notă stă imediat deasupra lui la?",
+   "si",
+   [
+    "do de sus",
+    "sol",
+    "fa"
+   ],
+   "Urcăm o treaptă: de pe linie în spațiu sau din spațiu pe linie. După la vine si.",
+   "⬆️"
+  ],
+  [
+   "Pe portativ, ce notă stă imediat deasupra lui si?",
+   "do de sus",
+   [
+    "sol",
+    "la",
+    "fa"
+   ],
+   "Urcăm o treaptă: de pe linie în spațiu sau din spațiu pe linie. După si vine do de sus.",
+   "⬆️"
+  ],
+  [
+   "Între ce note stă re pe portativ?",
+   "între do de jos și mi",
+   [
+    "între fa și do de jos",
+    "între do de jos și fa",
+    "între mi și fa"
+   ],
+   "Sub re este do de jos, deasupra este mi.",
+   "🎵"
+  ],
+  [
+   "Între ce note stă mi pe portativ?",
+   "între re și fa",
+   [
+    "între do de jos și re",
+    "între fa și sol",
+    "între re și sol"
+   ],
+   "Sub mi este re, deasupra este fa.",
+   "🎵"
+  ],
+  [
+   "Între ce note stă fa pe portativ?",
+   "între mi și sol",
+   [
+    "între sol și la",
+    "între re și mi",
+    "între mi și la"
+   ],
+   "Sub fa este mi, deasupra este sol.",
+   "🎵"
+  ],
+  [
+   "Între ce note stă sol pe portativ?",
+   "între fa și la",
+   [
+    "între mi și fa",
+    "între la și si",
+    "între fa și si"
+   ],
+   "Sub sol este fa, deasupra este la.",
+   "🎵"
+  ],
+  [
+   "Între ce note stă la pe portativ?",
+   "între sol și si",
+   [
+    "între sol și do de sus",
+    "între si și do de sus",
+    "între fa și sol"
+   ],
+   "Sub la este sol, deasupra este si.",
+   "🎵"
+  ],
+  [
+   "Între ce note stă si pe portativ?",
+   "între la și do de sus",
+   [
+    "între la și sol",
+    "între do de sus și sol",
+    "între sol și la"
+   ],
+   "Sub si este la, deasupra este do de sus.",
+   "🎵"
+  ],
+  [
+   "Ce notă stă cu două trepte mai sus decât mi, pe același fel de loc (tot pe o linie)?",
+   "sol",
+   [
+    "si",
+    "fa",
+    "la"
+   ],
+   "Mi → fa → sol.",
+   "🪜"
+  ],
+  [
+   "Ce notă stă cu două trepte mai sus decât sol, pe același fel de loc (tot pe o linie)?",
+   "si",
+   [
+    "la",
+    "do de sus",
+    "fa"
+   ],
+   "Sol → la → si.",
+   "🪜"
+  ],
+  [
+   "Ce notă stă cu două trepte mai sus decât fa, pe același fel de loc (tot într-un spațiu)?",
+   "la",
+   [
+    "do de sus",
+    "si",
+    "sol"
+   ],
+   "Fa → sol → la.",
+   "🪜"
+  ],
+  [
+   "Ce notă stă cu două trepte mai sus decât la, pe același fel de loc (tot într-un spațiu)?",
+   "do de sus",
+   [
+    "fa",
+    "sol",
+    "si"
+   ],
+   "La → si → do de sus.",
+   "🪜"
+  ],
+  [
+   "Prima notă stă pe linia suplimentară de sub portativ, a doua sub linia întâi, lipit de ea. Ce note citim?",
+   "do de jos, re",
+   [
+    "re, do de jos",
+    "do de jos, mi",
+    "mi, re"
+   ],
+   "Pe linia suplimentară de sub portativ stă do de jos; sub linia întâi, lipit de ea stă re.",
+   "🎼"
+  ],
+  [
+   "Prima notă stă sub linia întâi, lipit de ea, a doua pe linia întâi. Ce note citim?",
+   "re, mi",
+   [
+    "re, fa",
+    "do de jos, mi",
+    "mi, re"
+   ],
+   "Sub linia întâi, lipit de ea stă re; pe linia întâi stă mi.",
+   "🎼"
+  ],
+  [
+   "Prima notă stă pe linia întâi, a doua în spațiul întâi. Ce note citim?",
+   "mi, fa",
+   [
+    "mi, sol",
+    "re, fa",
+    "fa, mi"
+   ],
+   "Pe linia întâi stă mi; în spațiul întâi stă fa.",
+   "🎼"
+  ],
+  [
+   "Prima notă stă în spațiul întâi, a doua pe linia a doua. Ce note citim?",
+   "fa, sol",
+   [
+    "sol, fa",
+    "fa, la",
+    "mi, sol"
+   ],
+   "În spațiul întâi stă fa; pe linia a doua stă sol.",
+   "🎼"
+  ],
+  [
+   "Prima notă stă pe linia a doua, a doua în spațiul al doilea. Ce note citim?",
+   "sol, la",
+   [
+    "sol, si",
+    "fa, la",
+    "la, sol"
+   ],
+   "Pe linia a doua stă sol; în spațiul al doilea stă la.",
+   "🎼"
+  ],
+  [
+   "Prima notă stă în spațiul al doilea, a doua pe linia a treia. Ce note citim?",
+   "la, si",
+   [
+    "si, la",
+    "sol, si",
+    "la, do de sus"
+   ],
+   "În spațiul al doilea stă la; pe linia a treia stă si.",
+   "🎼"
+  ],
+  [
+   "Prima notă stă pe linia a treia, a doua în spațiul al treilea. Ce note citim?",
+   "si, do de sus",
+   [
+    "si, la",
+    "do de sus, si",
+    "la, do de sus"
+   ],
+   "Pe linia a treia stă si; în spațiul al treilea stă do de sus.",
+   "🎼"
+  ]
+ ],
+ "greu": [
+  [
+   "Numărăm doar notele scrise pe linii, de la do de jos la do de sus. Câte sunt?",
+   "patru",
+   [
+    "trei",
+    "cinci",
+    "opt"
+   ],
+   "Do de jos (linie suplimentară), mi, sol, si.",
+   "🔢"
+  ],
+  [
+   "Numărăm notele din spațiile portativului, de la do de jos la do de sus. Câte sunt?",
+   "trei",
+   [
+    "patru",
+    "două",
+    "cinci"
+   ],
+   "Fa, la, do de sus.",
+   "🔢"
+  ],
+  [
+   "Din gama Do, câte note stau pe linii ale portativului, fără linia suplimentară?",
+   "trei",
+   [
+    "patru",
+    "cinci",
+    "două"
+   ],
+   "Mi, sol și si.",
+   "🔢"
+  ],
+  [
+   "Pornim de la mi și urcăm două trepte. Unde ajungem?",
+   "pe linia a doua",
+   [
+    "în spațiul al doilea",
+    "pe linia a treia",
+    "în spațiul întâi"
+   ],
+   "Mi (linia 1) → fa (spațiul 1) → sol (linia 2).",
+   "🪜"
+  ],
+  [
+   "Pornim de la la și urcăm două trepte. Ce notă e acolo?",
+   "do de sus",
+   [
+    "si",
+    "sol",
+    "re"
+   ],
+   "La → si → do de sus.",
+   "🪜"
+  ],
+  [
+   "Pornim de la si și coborâm trei trepte. Ce notă e acolo?",
+   "fa",
+   [
+    "sol",
+    "mi",
+    "la"
+   ],
+   "Si → la → sol → fa.",
+   "🪜"
+  ],
+  [
+   "O notă stă pe linia a doua, alta pe linia de deasupra ei. Ce urcare face melodia?",
+   "de la sol la si",
+   [
+    "de la sol la la",
+    "de la mi la sol",
+    "de la la la do de sus"
+   ],
+   "Linia a doua: sol; linia a treia: si.",
+   "🎼"
+  ],
+  [
+   "Câte trepte sunt de la o linie la linia următoare?",
+   "două",
+   [
+    "una",
+    "trei",
+    "patru"
+   ],
+   "Linie → spațiu → linie: două trepte.",
+   "🪜"
+  ],
+  [
+   "Între ce linii se află spațiul al doilea?",
+   "între linia a doua și a treia",
+   [
+    "între linia întâi și a doua",
+    "între linia a treia și a patra",
+    "între linia a patra și a cincea"
+   ],
+   "Spațiile se numără tot de jos în sus.",
+   "🎼"
+  ],
+  [
+   "Între ce linii stă nota fa?",
+   "între linia întâi și linia a doua",
+   [
+    "între linia a doua și a treia",
+    "sub linia întâi",
+    "între linia a treia și a patra"
+   ],
+   "Fa stă în spațiul întâi.",
+   "🎵"
+  ],
+  [
+   "Ce notă e scrisă mai sus pe portativ: la sau fa?",
+   "la",
+   [
+    "fa",
+    "sunt la aceeași înălțime",
+    "nu se poate ști"
+   ],
+   "La e în spațiul al doilea, fa în spațiul întâi.",
+   "🎵"
+  ],
+  [
+   "Ce notă e scrisă mai jos pe portativ: re sau sol?",
+   "re",
+   [
+    "sol",
+    "sunt la aceeași înălțime",
+    "nu se poate ști"
+   ],
+   "Re e sub linia întâi, sol pe linia a doua.",
+   "🎵"
+  ],
+  [
+   "Un coleg a scris sol pe linia întâi. Ce notă a scris de fapt?",
+   "mi",
+   [
+    "sol",
+    "fa",
+    "re"
+   ],
+   "Pe linia întâi stă mi; sol stă pe linia a doua.",
+   "🔍"
+  ],
+  [
+   "Un coleg a scris do de sus pe linia a treia. Ce notă a scris de fapt?",
+   "si",
+   [
+    "do de sus",
+    "la",
+    "sol"
+   ],
+   "Pe linia a treia stă si; do de sus stă în spațiul al treilea.",
+   "🔍"
+  ],
+  [
+   "Trucul liniilor e „mi, sol, si”. Ce notă stă pe linia a doua, după truc?",
+   "sol",
+   [
+    "mi",
+    "si",
+    "la"
+   ],
+   "A doua din „mi, sol, si” este sol.",
+   "💡"
+  ],
+  [
+   "Trucul spațiilor e „fa, la, do”. Ce notă stă în spațiul al treilea, după truc?",
+   "do de sus",
+   [
+    "fa",
+    "la",
+    "si"
+   ],
+   "A treia din „fa, la, do” este do de sus.",
+   "💡"
+  ],
+  [
+   "Ce notă stă imediat deasupra liniei a treia?",
+   "do de sus",
+   [
+    "si",
+    "la",
+    "re"
+   ],
+   "Deasupra liniei a treia este spațiul al treilea: do de sus.",
+   "🎵"
+  ],
+  [
+   "Ce notă stă imediat sub linia întâi, lipită de ea?",
+   "re",
+   [
+    "do de jos",
+    "mi",
+    "fa"
+   ],
+   "Re atinge linia întâi pe dedesubt.",
+   "🎵"
+  ],
+  [
+   "Ce notă stă imediat sub re?",
+   "do de jos",
+   [
+    "mi",
+    "si",
+    "fa"
+   ],
+   "Sub re vine do de jos, pe linia suplimentară.",
+   "🎵"
+  ],
+  [
+   "Pe portativ sunt scrise, de la stânga la dreapta, note tot mai sus. Ce face melodia?",
+   "urcă",
+   [
+    "coboară",
+    "stă pe loc",
+    "tace"
+   ],
+   "Cu cât notele stau mai sus, cu atât sunetul e mai înalt.",
+   "📈"
+  ],
+  [
+   "Pe linia a doua e scris sol. Mai sus cu trei trepte e scrisă altă notă. Care?",
+   "do de sus",
+   [
+    "si",
+    "la",
+    "re"
+   ],
+   "Sol → la → si → do de sus.",
+   "🪜"
+  ],
+  [
+   "Pe linia a treia e scris si. Mai jos cu patru trepte e scrisă altă notă. Care?",
+   "mi",
+   [
+    "fa",
+    "re",
+    "sol"
+   ],
+   "Si → la → sol → fa → mi.",
+   "🪜"
+  ],
+  [
+   "De la do de jos la do de sus sunt câte trepte pe portativ?",
+   "șapte",
+   [
+    "opt",
+    "șase",
+    "cinci"
+   ],
+   "Opt note, deci șapte trepte între prima și ultima.",
+   "🪜"
+  ],
+  [
+   "Nota mi stă pe linia întâi. Unde stă nota care sună cu o treaptă mai jos?",
+   "lipit sub linia întâi",
+   [
+    "pe linia suplimentară",
+    "în spațiul întâi",
+    "pe linia a doua"
+   ],
+   "Sub mi, lipit de linia întâi, stă re.",
+   "⬇️"
+  ],
+  [
+   "Ce notă stă la jumătatea drumului dintre mi (linia întâi) și si (linia a treia)?",
+   "sol",
+   [
+    "fa",
+    "la",
+    "do de sus"
+   ],
+   "Mi, fa, SOL, la, si: sol e la mijloc, pe linia a doua.",
+   "🎯"
+  ],
+  [
+   "O melodie are notele: linia întâi, linia a doua, linia a treia. Ce face vocea?",
+   "urcă din două în două trepte",
+   [
+    "coboară treaptă cu treaptă",
+    "stă pe aceeași notă",
+    "urcă treaptă cu treaptă"
+   ],
+   "Mi, sol, si: sare peste fa și la.",
+   "📈"
+  ],
+  [
+   "O melodie are notele: spațiul al treilea, spațiul al doilea, spațiul întâi. Ce face vocea?",
+   "coboară din două în două trepte",
+   [
+    "urcă din două în două trepte",
+    "stă pe loc",
+    "coboară treaptă cu treaptă"
+   ],
+   "Do de sus, la, fa: sare peste si și sol.",
+   "📉"
+  ],
+  [
+   "Pe ce linie stă nota care are aceeași poziție cu cheia sol?",
+   "pe linia a doua",
+   [
+    "pe linia întâi",
+    "pe linia a treia",
+    "pe linia a cincea"
+   ],
+   "Cheia sol și nota sol: linia a doua.",
+   "🔑"
+  ],
+  [
+   "Ce note se scriu pe portativ fără să atingă nicio linie a portativului?",
+   "fa, la, do de sus",
+   [
+    "mi, sol, si",
+    "re, mi, fa",
+    "do de jos și re"
+   ],
+   "Ele stau în spații, între linii.",
+   "🎼"
+  ],
+  [
+   "Ce notă atinge linia întâi doar de dedesubt?",
+   "re",
+   [
+    "mi",
+    "fa",
+    "do de jos"
+   ],
+   "Re stă lipit sub linia întâi.",
+   "🎵"
+  ],
+  [
+   "Adevărat sau fals? Do de sus stă pe linia a cincea.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Do de sus stă în spațiul al treilea.",
+   "🎵"
+  ],
+  [
+   "Adevărat sau fals? Fa stă în spațiul dintre linia întâi și linia a doua.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Acesta este spațiul întâi.",
+   "🎵"
+  ],
+  [
+   "Pe portativ, ce notă stă imediat sub do de sus?",
+   "si",
+   [
+    "sol",
+    "fa",
+    "la"
+   ],
+   "Coborâm o treaptă: sub do de sus stă si.",
+   "⬇️"
+  ],
+  [
+   "Pe portativ, ce notă stă imediat sub si?",
+   "la",
+   [
+    "sol",
+    "fa",
+    "do de sus"
+   ],
+   "Coborâm o treaptă: sub si stă la.",
+   "⬇️"
+  ],
+  [
+   "Pe portativ, ce notă stă imediat sub la?",
+   "sol",
+   [
+    "mi",
+    "si",
+    "fa"
+   ],
+   "Coborâm o treaptă: sub la stă sol.",
+   "⬇️"
+  ],
+  [
+   "Pe portativ, ce notă stă imediat sub sol?",
+   "fa",
+   [
+    "re",
+    "mi",
+    "la"
+   ],
+   "Coborâm o treaptă: sub sol stă fa.",
+   "⬇️"
+  ],
+  [
+   "Pe portativ, ce notă stă imediat sub fa?",
+   "mi",
+   [
+    "sol",
+    "do de jos",
+    "re"
+   ],
+   "Coborâm o treaptă: sub fa stă mi.",
+   "⬇️"
+  ],
+  [
+   "Pe portativ, ce notă stă imediat sub mi?",
+   "re",
+   [
+    "do de jos",
+    "fa",
+    "sol"
+   ],
+   "Coborâm o treaptă: sub mi stă re.",
+   "⬇️"
+  ],
+  [
+   "Pe portativ, ce notă stă imediat sub re?",
+   "do de jos",
+   [
+    "fa",
+    "sol",
+    "mi"
+   ],
+   "Coborâm o treaptă: sub re stă do de jos.",
+   "⬇️"
+  ],
+  [
+   "O notă stă pe linia întâi, alta pe linia a doua. Ce note sunt, de jos în sus?",
+   "mi, sol",
+   [
+    "sol, mi",
+    "re, sol",
+    "fa, la"
+   ],
+   "Pe linia întâi: mi; pe linia a doua: sol. Sunt pe linii.",
+   "🎼"
+  ],
+  [
+   "O notă stă pe linia a doua, alta pe linia a treia. Ce note sunt, de jos în sus?",
+   "sol, si",
+   [
+    "fa, si",
+    "si, sol",
+    "la, do de sus"
+   ],
+   "Pe linia a doua: sol; pe linia a treia: si. Sunt pe linii.",
+   "🎼"
+  ],
+  [
+   "O notă stă în spațiul întâi, alta în spațiul al doilea. Ce note sunt, de jos în sus?",
+   "fa, la",
+   [
+    "la, fa",
+    "sol, si",
+    "mi, la"
+   ],
+   "În spațiul întâi: fa; în spațiul al doilea: la. Sunt în spații.",
+   "🎼"
+  ],
+  [
+   "O notă stă în spațiul al doilea, alta în spațiul al treilea. Ce note sunt, de jos în sus?",
+   "la, do de sus",
+   [
+    "si, la",
+    "do de sus, la",
+    "sol, do de sus"
+   ],
+   "În spațiul al doilea: la; în spațiul al treilea: do de sus. Sunt în spații.",
+   "🎼"
+  ],
+  [
+   "O notă stă pe linia întâi, alta pe linia a treia. Ce note sunt, de jos în sus?",
+   "mi, si",
+   [
+    "fa, la",
+    "re, si",
+    "si, mi"
+   ],
+   "Pe linia întâi: mi; pe linia a treia: si. Sunt pe linii.",
+   "🎼"
+  ],
+  [
+   "O notă stă în spațiul întâi, alta în spațiul al treilea. Ce note sunt, de jos în sus?",
+   "fa, do de sus",
+   [
+    "sol, si",
+    "do de sus, fa",
+    "mi, do de sus"
+   ],
+   "În spațiul întâi: fa; în spațiul al treilea: do de sus. Sunt în spații.",
+   "🎼"
+  ],
+  [
+   "Notele stau, pe rând: pe linia întâi; în spațiul întâi; pe linia a doua. Ce cântăm?",
+   "mi, fa, sol",
+   [
+    "fa, sol, la",
+    "sol, fa, mi",
+    "re, mi, fa"
+   ],
+   "Citim fiecare notă de la stânga la dreapta: mi, fa, sol.",
+   "🎼"
+  ],
+  [
+   "Notele stau, pe rând: pe linia a doua; în spațiul al doilea; pe linia a treia. Ce cântăm?",
+   "sol, la, si",
+   [
+    "la, si, do de sus",
+    "si, la, sol",
+    "fa, sol, la"
+   ],
+   "Citim fiecare notă de la stânga la dreapta: sol, la, si.",
+   "🎼"
+  ],
+  [
+   "Notele stau, pe rând: în spațiul al treilea; pe linia a treia; în spațiul al doilea. Ce cântăm?",
+   "do de sus, si, la",
+   [
+    "si, la, sol",
+    "la, si, do de sus",
+    "do de sus, do de sus, si"
+   ],
+   "Citim fiecare notă de la stânga la dreapta: do de sus, si, la.",
+   "🎼"
+  ],
+  [
+   "Notele stau, pe rând: pe linia suplimentară; lipit sub linia întâi; pe linia întâi. Ce cântăm?",
+   "do de jos, re, mi",
+   [
+    "do de jos, do de jos, re",
+    "mi, re, do de jos",
+    "re, mi, fa"
+   ],
+   "Citim fiecare notă de la stânga la dreapta: do de jos, re, mi.",
+   "🎼"
+  ],
+  [
+   "Notele stau, pe rând: pe linia a doua; în spațiul întâi; pe linia întâi. Ce cântăm?",
+   "sol, fa, mi",
+   [
+    "la, sol, fa",
+    "mi, fa, sol",
+    "fa, mi, re"
+   ],
+   "Citim fiecare notă de la stânga la dreapta: sol, fa, mi.",
+   "🎼"
+  ],
+  [
+   "Notele stau, pe rând: pe linia a treia; în spațiul al doilea; pe linia a doua. Ce cântăm?",
+   "si, la, sol",
+   [
+    "do de sus, si, la",
+    "sol, la, si",
+    "la, sol, fa"
+   ],
+   "Citim fiecare notă de la stânga la dreapta: si, la, sol.",
+   "🎼"
+  ],
+  [
+   "Notele stau, pe rând: pe linia întâi; pe linia a doua; pe linia a treia. Ce cântăm?",
+   "mi, sol, si",
+   [
+    "si, sol, mi",
+    "re, fa, la",
+    "fa, la, do de sus"
+   ],
+   "Citim fiecare notă de la stânga la dreapta: mi, sol, si.",
+   "🎼"
+  ],
+  [
+   "Notele stau, pe rând: în spațiul întâi; în spațiul al doilea; în spațiul al treilea. Ce cântăm?",
+   "fa, la, do de sus",
+   [
+    "do de sus, la, fa",
+    "sol, si, do de sus",
+    "mi, sol, si"
+   ],
+   "Citim fiecare notă de la stânga la dreapta: fa, la, do de sus.",
+   "🎼"
+  ],
+  [
+   "Notele stau, pe rând: în spațiul al doilea; pe linia a doua; în spațiul întâi. Ce cântăm?",
+   "la, sol, fa",
+   [
+    "sol, fa, mi",
+    "fa, sol, la",
+    "si, la, sol"
+   ],
+   "Citim fiecare notă de la stânga la dreapta: la, sol, fa.",
+   "🎼"
+  ],
+  [
+   "Notele stau, pe rând: lipit sub linia întâi; pe linia întâi; în spațiul întâi. Ce cântăm?",
+   "re, mi, fa",
+   [
+    "mi, fa, sol",
+    "fa, mi, re",
+    "do de jos, re, mi"
+   ],
+   "Citim fiecare notă de la stânga la dreapta: re, mi, fa.",
+   "🎼"
+  ]
+ ]
+}

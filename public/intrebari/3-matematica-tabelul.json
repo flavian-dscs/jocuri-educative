@@ -1,0 +1,1797 @@
+{
+ "id": "3-matematica-tabelul",
+ "titlu": "Tabelul: rând, coloană, celulă; sortarea datelor",
+ "clasa": 3,
+ "materie": "matematica",
+ "usor": [
+  [
+   "Căsuța unui tabel se numește…",
+   "celulă",
+   [
+    "coloană",
+    "rând",
+    "titlu"
+   ],
+   "Fiecare căsuță a tabelului este o celulă.",
+   "📋"
+  ],
+  [
+   "Primul rând, cu titlurile coloanelor, se numește…",
+   "capul tabelului",
+   [
+    "coloana Total",
+    "ultimul rând",
+    "celula goală"
+   ],
+   "Capul tabelului spune ce conține fiecare coloană.",
+   "📋"
+  ],
+  [
+   "Căsuțele așezate una lângă alta, de la stânga la dreapta, formează un…",
+   "rând",
+   [
+    "stâlp",
+    "coloană",
+    "titlu"
+   ],
+   "Rândul merge orizontal, de la stânga la dreapta.",
+   "↔️"
+  ],
+  [
+   "Căsuțele așezate una sub alta, de sus în jos, formează o…",
+   "coloană",
+   [
+    "linie de rând",
+    "celulă",
+    "margine"
+   ],
+   "Coloana merge vertical, de sus în jos.",
+   "↕️"
+  ],
+  [
+   "Unde se află o celulă?",
+   "unde se întâlnesc un rând și o coloană",
+   [
+    "numai în capul tabelului",
+    "în afara tabelului",
+    "doar în coloana Total"
+   ],
+   "Celula este la întâlnirea unui rând cu o coloană.",
+   "📋"
+  ],
+  [
+   "Ce ne spune capul tabelului?",
+   "ce conține fiecare coloană",
+   [
+    "cine a câștigat concursul",
+    "câte rânduri are tabelul",
+    "ce dată este azi"
+   ],
+   "Capul tabelului are titlurile coloanelor.",
+   "📋"
+  ],
+  [
+   "Ce scriem în coloana „Total”?",
+   "suma numerelor de pe rând",
+   [
+    "cel mai mic număr",
+    "numele elevului",
+    "diferența numerelor"
+   ],
+   "Totalul înseamnă adunarea valorilor de pe rând.",
+   "➕"
+  ],
+  [
+   "Ordinea de la mic la mare se numește…",
+   "crescătoare",
+   [
+    "descrescătoare",
+    "alfabetică",
+    "amestecată"
+   ],
+   "Crescător: numerele cresc, de la mic la mare.",
+   "📈"
+  ],
+  [
+   "Ordinea de la mare la mic se numește…",
+   "descrescătoare",
+   [
+    "crescătoare",
+    "alfabetică",
+    "întâmplătoare"
+   ],
+   "Descrescător: numerele scad, de la mare la mic.",
+   "📉"
+  ],
+  [
+   "Ordinea după prima literă a numelui se numește…",
+   "alfabetică",
+   [
+    "crescătoare",
+    "descrescătoare",
+    "numerică"
+   ],
+   "Alfabetic: după literele alfabetului.",
+   "🔤"
+  ],
+  [
+   "Să sortăm datele înseamnă să le…",
+   "așezăm într-o anumită ordine",
+   [
+    "ștergem din tabel",
+    "scriem de două ori",
+    "colorăm în roșu"
+   ],
+   "Sortarea așază datele într-o ordine.",
+   "🗂️"
+  ],
+  [
+   "Ordonăm crescător: 7, 3, 9. Care număr este primul?",
+   "3",
+   [
+    "7",
+    "9",
+    "1"
+   ],
+   "Crescător începe cu cel mai mic număr.",
+   "📈"
+  ],
+  [
+   "Ordonăm descrescător: 4, 8, 6. Care număr este primul?",
+   "8",
+   [
+    "4",
+    "6",
+    "2"
+   ],
+   "Descrescător începe cu cel mai mare număr.",
+   "📉"
+  ],
+  [
+   "Alfabetic, cine este primul: Radu, Elena, Matei?",
+   "Elena",
+   [
+    "Matei",
+    "Radu",
+    "Ana"
+   ],
+   "E vine înaintea lui M și R în alfabet.",
+   "🔤"
+  ],
+  [
+   "Un tabel are 3 rânduri și 2 coloane, fără capul tabelului. Câte celule cu date are?",
+   "6",
+   [
+    "5",
+    "3",
+    "2"
+   ],
+   "3 × 2 = 6 celule.",
+   "📋"
+  ],
+  [
+   "Câte cărți a citit Mihai în octombrie, dacă pe rândul lui, în coloana „octombrie”, scrie 5?",
+   "5",
+   [
+    "4",
+    "9",
+    "1"
+   ],
+   "Citim celula de la întâlnirea rândului cu coloana.",
+   "📚"
+  ],
+  [
+   "Adevărat sau fals? Capul tabelului este ultimul rând.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Capul tabelului este primul rând.",
+   "📋"
+  ],
+  [
+   "Adevărat sau fals? Rândurile tabelului merg de la stânga la dreapta.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Rândul este orizontal.",
+   "↔️"
+  ],
+  [
+   "Tabelul „Cărți citite”: Matei – 9, Luca – 5, Bianca – 8, Daria – 12. Câte cărți a citit Luca?",
+   "5",
+   [
+    "12",
+    "9",
+    "8"
+   ],
+   "Găsim rândul lui Luca și citim celula: 5.",
+   "📚"
+  ],
+  [
+   "Tabelul „Mere culese”: George – 4, Daria – 12, Radu – 9, Matei – 5. Câte mere a cules George?",
+   "4",
+   [
+    "12",
+    "5",
+    "9"
+   ],
+   "Găsim rândul lui George și citim celula: 4.",
+   "🍎"
+  ],
+  [
+   "Tabelul „Flori plantate”: Elena – 6, George – 7, Mihai – 3, Irina – 5. Câte flori a plantat Mihai?",
+   "3",
+   [
+    "7",
+    "5",
+    "6"
+   ],
+   "Găsim rândul lui Mihai și citim celula: 3.",
+   "🌷"
+  ],
+  [
+   "Tabelul „Desene făcute”: Irina – 9, Elena – 7, Luca – 4, Bianca – 8. Câte desene a făcut Bianca?",
+   "8",
+   [
+    "9",
+    "7",
+    "4"
+   ],
+   "Găsim rândul Biancăi și citim celula: 8.",
+   "🎨"
+  ],
+  [
+   "Tabelul „Goluri marcate”: Matei – 2, Ana – 3, Ioana – 5, Irina – 6. Câte goluri a marcat Irina?",
+   "6",
+   [
+    "5",
+    "3",
+    "2"
+   ],
+   "Găsim rândul Irinei și citim celula: 6.",
+   "⚽"
+  ],
+  [
+   "Tabelul „Ture alergate”: Vlad – 11, Elena – 6, George – 12, Daria – 3. Câte ture a alergat Daria?",
+   "3",
+   [
+    "6",
+    "11",
+    "12"
+   ],
+   "Găsim rândul Dariei și citim celula: 3.",
+   "🏃"
+  ],
+  [
+   "Tabelul „Stele primite”: Ana – 6, Cezar – 3, George – 8, Elena – 2. Câte stele a primit Cezar?",
+   "3",
+   [
+    "2",
+    "6",
+    "8"
+   ],
+   "Găsim rândul lui Cezar și citim celula: 3.",
+   "⭐"
+  ],
+  [
+   "Tabelul „Nuci adunate”: Cezar – 3, Elena – 4, George – 5, Vlad – 12. Câte nuci a adunat Cezar?",
+   "3",
+   [
+    "4",
+    "12",
+    "5"
+   ],
+   "Găsim rândul lui Cezar și citim celula: 3.",
+   "🌰"
+  ],
+  [
+   "Tabelul „Cărți citite”: Matei – 11, Elena – 12, Daria – 10, Cezar – 2. Câte cărți a citit Elena?",
+   "12",
+   [
+    "2",
+    "10",
+    "11"
+   ],
+   "Găsim rândul Elenei și citim celula: 12.",
+   "📚"
+  ],
+  [
+   "Tabelul „Mere culese”: Sofia – 7, Radu – 12, Luca – 5, Ioana – 11. Câte mere a cules Sofia?",
+   "7",
+   [
+    "11",
+    "12",
+    "5"
+   ],
+   "Găsim rândul Sofiei și citim celula: 7.",
+   "🍎"
+  ],
+  [
+   "Tabelul „Flori plantate”: Mihai – 4, Daria – 8, Vlad – 5, Ana – 12. Câte flori a plantat Ana?",
+   "12",
+   [
+    "5",
+    "8",
+    "4"
+   ],
+   "Găsim rândul Anei și citim celula: 12.",
+   "🌷"
+  ],
+  [
+   "Tabelul „Desene făcute”: Irina – 5, Luca – 12, Radu – 2, Tudor – 8. Câte desene a făcut Radu?",
+   "2",
+   [
+    "8",
+    "12",
+    "5"
+   ],
+   "Găsim rândul lui Radu și citim celula: 2.",
+   "🎨"
+  ],
+  [
+   "Tabelul „Goluri marcate”: Ana – 12, Matei – 9, Vlad – 7, Irina – 4. Câte goluri a marcat Irina?",
+   "4",
+   [
+    "12",
+    "9",
+    "7"
+   ],
+   "Găsim rândul Irinei și citim celula: 4.",
+   "⚽"
+  ],
+  [
+   "Tabelul „Ture alergate”: Bianca – 8, Sofia – 7, Ioana – 11, Mihai – 2. Câte ture a alergat Mihai?",
+   "2",
+   [
+    "11",
+    "8",
+    "7"
+   ],
+   "Găsim rândul lui Mihai și citim celula: 2.",
+   "🏃"
+  ],
+  [
+   "Tabelul „Stele primite”: Daria – 3, Cezar – 9, Irina – 5, Elena – 8. Câte stele a primit Irina?",
+   "5",
+   [
+    "8",
+    "3",
+    "9"
+   ],
+   "Găsim rândul Irinei și citim celula: 5.",
+   "⭐"
+  ],
+  [
+   "Tabelul „Nuci adunate”: Ana – 11, George – 12, Ioana – 3, Tudor – 2. Câte nuci a adunat George?",
+   "12",
+   [
+    "2",
+    "11",
+    "3"
+   ],
+   "Găsim rândul lui George și citim celula: 12.",
+   "🌰"
+  ],
+  [
+   "Tabelul „Desene făcute”: Bianca – 12, Radu – 5, Tudor – 3, Matei – 10. Cine a făcut cele mai puține desene?",
+   "Tudor",
+   [
+    "Matei",
+    "Radu",
+    "Bianca"
+   ],
+   "Cel mai mic număr din tabel este 3.",
+   "🎨"
+  ],
+  [
+   "Tabelul „Goluri marcate”: Luca – 11, Mihai – 8, Bianca – 7, Sofia – 9. Cine a marcat cele mai multe goluri?",
+   "Luca",
+   [
+    "Sofia",
+    "Bianca",
+    "Mihai"
+   ],
+   "Cel mai mare număr din tabel este 11.",
+   "⚽"
+  ],
+  [
+   "Tabelul „Ture alergate”: Radu – 6, Irina – 2, Ioana – 14, Vlad – 3. Cine a alergat cele mai puține ture?",
+   "Irina",
+   [
+    "Vlad",
+    "Radu",
+    "Ioana"
+   ],
+   "Cel mai mic număr din tabel este 2.",
+   "🏃"
+  ],
+  [
+   "Tabelul „Stele primite”: Bianca – 9, Vlad – 4, Matei – 12, Daria – 3. Cine a primit cele mai multe stele?",
+   "Matei",
+   [
+    "Bianca",
+    "Daria",
+    "Vlad"
+   ],
+   "Cel mai mare număr din tabel este 12.",
+   "⭐"
+  ],
+  [
+   "Tabelul „Nuci adunate”: Matei – 4, Bianca – 9, Vlad – 13, Cezar – 11. Cine a adunat cele mai puține nuci?",
+   "Matei",
+   [
+    "Vlad",
+    "Cezar",
+    "Bianca"
+   ],
+   "Cel mai mic număr din tabel este 4.",
+   "🌰"
+  ],
+  [
+   "Tabelul „Cărți citite”: Luca – 9, Sofia – 11, Tudor – 15, Vlad – 14. Cine a citit cele mai multe cărți?",
+   "Tudor",
+   [
+    "Sofia",
+    "Luca",
+    "Vlad"
+   ],
+   "Cel mai mare număr din tabel este 15.",
+   "📚"
+  ],
+  [
+   "Tabelul „Mere culese”: Mihai – 2, Matei – 1, Ana – 6, Tudor – 12. Cine a cules cele mai puține mere?",
+   "Matei",
+   [
+    "Tudor",
+    "Ana",
+    "Mihai"
+   ],
+   "Cel mai mic număr din tabel este 1.",
+   "🍎"
+  ],
+  [
+   "Tabelul „Flori plantate”: Sofia – 9, Radu – 2, Irina – 10, Tudor – 3. Cine a plantat cele mai multe flori?",
+   "Irina",
+   [
+    "Radu",
+    "Sofia",
+    "Tudor"
+   ],
+   "Cel mai mare număr din tabel este 10.",
+   "🌷"
+  ],
+  [
+   "Tabelul „Desene făcute”: Luca – 5, Irina – 12, Daria – 6, Matei – 4. Cine a făcut cele mai puține desene?",
+   "Matei",
+   [
+    "Irina",
+    "Luca",
+    "Daria"
+   ],
+   "Cel mai mic număr din tabel este 4.",
+   "🎨"
+  ],
+  [
+   "Tabelul „Goluri marcate”: Ana – 1, Matei – 9, Bianca – 4, George – 7. Cine a marcat cele mai multe goluri?",
+   "Matei",
+   [
+    "Bianca",
+    "Ana",
+    "George"
+   ],
+   "Cel mai mare număr din tabel este 9.",
+   "⚽"
+  ],
+  [
+   "Tabelul „Ture alergate”: Matei – 9, Cezar – 11, Radu – 14, Sofia – 10. Cine a alergat cele mai puține ture?",
+   "Matei",
+   [
+    "Cezar",
+    "Radu",
+    "Sofia"
+   ],
+   "Cel mai mic număr din tabel este 9.",
+   "🏃"
+  ],
+  [
+   "Tabelul „Stele primite”: Ana – 1, Sofia – 10, Ioana – 12, Mihai – 14. Cine a primit cele mai multe stele?",
+   "Mihai",
+   [
+    "Sofia",
+    "Ana",
+    "Ioana"
+   ],
+   "Cel mai mare număr din tabel este 14.",
+   "⭐"
+  ],
+  [
+   "Tabelul „Nuci adunate”: Ana – 7, Sofia – 6, Daria – 8, Ioana – 5. Cine a adunat cele mai puține nuci?",
+   "Ioana",
+   [
+    "Sofia",
+    "Ana",
+    "Daria"
+   ],
+   "Cel mai mic număr din tabel este 5.",
+   "🌰"
+  ],
+  [
+   "Tabelul „Ture alergate”: Bianca – 8, Vlad – 5, Sofia – 6, Tudor – 11. Cine a alergat 5 ture?",
+   "Vlad",
+   [
+    "Sofia",
+    "Bianca",
+    "Tudor"
+   ],
+   "Căutăm numărul 5 în tabel: este pe rândul lui Vlad.",
+   "🏃"
+  ],
+  [
+   "Tabelul „Stele primite”: Petra – 2, Bianca – 3, Mihai – 8, George – 12. Cine a primit 8 stele?",
+   "Mihai",
+   [
+    "Petra",
+    "Bianca",
+    "George"
+   ],
+   "Căutăm numărul 8 în tabel: este pe rândul lui Mihai.",
+   "⭐"
+  ],
+  [
+   "Tabelul „Nuci adunate”: Vlad – 3, Luca – 6, George – 10, Tudor – 11. Cine a adunat 11 nuci?",
+   "Tudor",
+   [
+    "Luca",
+    "George",
+    "Vlad"
+   ],
+   "Căutăm numărul 11 în tabel: este pe rândul lui Tudor.",
+   "🌰"
+  ],
+  [
+   "Tabelul „Cărți citite”: Irina – 5, Daria – 3, Ioana – 6, George – 4. Cine a citit 4 cărți?",
+   "George",
+   [
+    "Daria",
+    "Ioana",
+    "Irina"
+   ],
+   "Căutăm numărul 4 în tabel: este pe rândul lui George.",
+   "📚"
+  ],
+  [
+   "Tabelul „Mere culese”: Bianca – 9, Luca – 10, Cezar – 8, Matei – 12. Cine a cules 9 mere?",
+   "Bianca",
+   [
+    "Matei",
+    "Luca",
+    "Cezar"
+   ],
+   "Căutăm numărul 9 în tabel: este pe rândul Biancăi.",
+   "🍎"
+  ],
+  [
+   "Tabelul „Flori plantate”: Tudor – 10, Sofia – 3, George – 2, Matei – 12. Cine a plantat 10 flori?",
+   "Tudor",
+   [
+    "Matei",
+    "George",
+    "Sofia"
+   ],
+   "Căutăm numărul 10 în tabel: este pe rândul lui Tudor.",
+   "🌷"
+  ],
+  [
+   "Tabelul „Desene făcute”: Mihai – 10, Sofia – 4, Tudor – 6, Vlad – 7. Cine a făcut 7 desene?",
+   "Vlad",
+   [
+    "Sofia",
+    "Mihai",
+    "Tudor"
+   ],
+   "Căutăm numărul 7 în tabel: este pe rândul lui Vlad.",
+   "🎨"
+  ],
+  [
+   "Tabelul „Goluri marcate”: Matei – 7, Irina – 5, Elena – 11, Ioana – 3. Cine a marcat 3 goluri?",
+   "Ioana",
+   [
+    "Elena",
+    "Matei",
+    "Irina"
+   ],
+   "Căutăm numărul 3 în tabel: este pe rândul Ioanei.",
+   "⚽"
+  ],
+  [
+   "Tabelul „Ture alergate”: Luca – 9, Vlad – 8, Bianca – 2, Daria – 3. Cine a alergat 3 ture?",
+   "Daria",
+   [
+    "Bianca",
+    "Luca",
+    "Vlad"
+   ],
+   "Căutăm numărul 3 în tabel: este pe rândul Dariei.",
+   "🏃"
+  ]
+ ],
+ "normal": [
+  [
+   "Ana a citit 4 cărți în octombrie și 3 în noiembrie. Ce scriem în coloana „Total”?",
+   "7",
+   [
+    "1",
+    "43",
+    "12"
+   ],
+   "4 + 3 = 7.",
+   "📚"
+  ],
+  [
+   "Radu a citit 6 cărți în octombrie și 2 în noiembrie. Ce scriem în coloana „Total”?",
+   "8",
+   [
+    "4",
+    "62",
+    "12"
+   ],
+   "6 + 2 = 8.",
+   "📚"
+  ],
+  [
+   "Totaluri: Mihai 9, Radu 8, Ana 7, Ioana 5. Cine a câștigat concursul de lectură?",
+   "Mihai",
+   [
+    "Radu",
+    "Ana",
+    "Ioana"
+   ],
+   "Totalul cel mai mare este 9, al lui Mihai.",
+   "🏆"
+  ],
+  [
+   "Totaluri: Ioana 5, Ana 7, Radu 8, Mihai 9. Cine este al doilea în ordine crescătoare?",
+   "Ana",
+   [
+    "Ioana",
+    "Radu",
+    "Mihai"
+   ],
+   "Crescător: Ioana (5), Ana (7)…",
+   "📈"
+  ],
+  [
+   "Ce ordine au numerele 9, 8, 7, 5?",
+   "descrescătoare",
+   [
+    "crescătoare",
+    "alfabetică",
+    "amestecată"
+   ],
+   "Numerele scad: de la mare la mic.",
+   "📉"
+  ],
+  [
+   "Ce ordine au numerele 2, 5, 8, 11?",
+   "crescătoare",
+   [
+    "descrescătoare",
+    "alfabetică",
+    "nicio ordine"
+   ],
+   "Numerele cresc: de la mic la mare.",
+   "📈"
+  ],
+  [
+   "Ce ordine au numele Ana, Ioana, Mihai, Radu?",
+   "alfabetică",
+   [
+    "crescătoare",
+    "descrescătoare",
+    "după vârstă"
+   ],
+   "Primele litere A, I, M, R sunt în ordinea alfabetului.",
+   "🔤"
+  ],
+  [
+   "Care șir este ordonat crescător?",
+   "3, 6, 10, 12",
+   [
+    "12, 10, 6, 3",
+    "6, 3, 10, 12",
+    "3, 10, 6, 12"
+   ],
+   "Fiecare număr e mai mare decât cel dinainte.",
+   "📈"
+  ],
+  [
+   "Care șir este ordonat descrescător?",
+   "15, 11, 7, 2",
+   [
+    "2, 7, 11, 15",
+    "11, 15, 7, 2",
+    "15, 7, 11, 2"
+   ],
+   "Fiecare număr e mai mic decât cel dinainte.",
+   "📉"
+  ],
+  [
+   "Care listă de nume este ordonată alfabetic?",
+   "Bogdan, Dana, Lia, Sorin",
+   [
+    "Dana, Bogdan, Lia, Sorin",
+    "Sorin, Lia, Dana, Bogdan",
+    "Bogdan, Lia, Dana, Sorin"
+   ],
+   "B, D, L, S sunt în ordinea alfabetului.",
+   "🔤"
+  ],
+  [
+   "Notăm într-un tabel vremea din fiecare zi a săptămânii. Câte rânduri cu date avem, câte unul pe zi?",
+   "7",
+   [
+    "5",
+    "12",
+    "30"
+   ],
+   "O săptămână are 7 zile.",
+   "☀️"
+  ],
+  [
+   "Vrem să aflăm cine a citit cel mai mult. Cum sortăm tabelul?",
+   "descrescător, după total",
+   [
+    "alfabetic, după nume",
+    "crescător, după nume",
+    "după culoarea cărții"
+   ],
+   "Descrescător, cel cu totalul cel mai mare ajunge primul.",
+   "📉"
+  ],
+  [
+   "Ce poți afla dintr-o privire în coloana „Total”?",
+   "câte a făcut fiecare în total",
+   [
+    "ce dată este azi",
+    "cine este cel mai înalt",
+    "ce culoare are tabelul"
+   ],
+   "Coloana Total e un rezumat pentru fiecare rând.",
+   "➕"
+  ],
+  [
+   "Clasa a numărat păsările văzute în parc. Unde notăm observațiile ca să le citim ușor?",
+   "într-un tabel",
+   [
+    "pe un bilet pierdut",
+    "doar în minte",
+    "pe tablă, fără ordine"
+   ],
+   "Tabelul ordonează datele și le face ușor de citit.",
+   "🐦"
+  ],
+  [
+   "Adevărat sau fals? Sortarea alfabetică se face după prima literă a numelui.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Alfabetic înseamnă după literele alfabetului.",
+   "🔤"
+  ],
+  [
+   "Tabelul „Cărți citite” (octombrie / noiembrie): Elena 9 / 9, Radu 7 / 7, Vlad 3 / 8. Cât scriem în coloana „Total” pentru Elena?",
+   "18",
+   [
+    "19",
+    "0",
+    "17"
+   ],
+   "Adunăm celulele de pe rândul Elenei: 9 + 9 = 18.",
+   "📚"
+  ],
+  [
+   "Tabelul „Mere culese” (luni / marți): Vlad 7 / 9, Mihai 8 / 5, Irina 4 / 2. Cât scriem în coloana „Total” pentru Irina?",
+   "6",
+   [
+    "2",
+    "5",
+    "7"
+   ],
+   "Adunăm celulele de pe rândul Irinei: 4 + 2 = 6.",
+   "🍎"
+  ],
+  [
+   "Tabelul „Flori plantate” (dimineața / după-amiaza): Elena 5 / 9, Tudor 9 / 8, Mihai 9 / 2. Cât scriem în coloana „Total” pentru Elena?",
+   "14",
+   [
+    "15",
+    "13",
+    "4"
+   ],
+   "Adunăm celulele de pe rândul Elenei: 5 + 9 = 14.",
+   "🌷"
+  ],
+  [
+   "Tabelul „Desene făcute” (ianuarie / februarie): Luca 5 / 7, George 3 / 5, Irina 9 / 3. Cât scriem în coloana „Total” pentru George?",
+   "8",
+   [
+    "2",
+    "7",
+    "9"
+   ],
+   "Adunăm celulele de pe rândul lui George: 3 + 5 = 8.",
+   "🎨"
+  ],
+  [
+   "Tabelul „Goluri marcate” (octombrie / noiembrie): Cezar 8 / 9, Ana 2 / 1, Irina 5 / 3. Cât scriem în coloana „Total” pentru Irina?",
+   "8",
+   [
+    "2",
+    "7",
+    "9"
+   ],
+   "Adunăm celulele de pe rândul Irinei: 5 + 3 = 8.",
+   "⚽"
+  ],
+  [
+   "Tabelul „Ture alergate” (luni / marți): Tudor 7 / 1, Mihai 8 / 5, George 3 / 7. Cât scriem în coloana „Total” pentru George?",
+   "10",
+   [
+    "4",
+    "11",
+    "9"
+   ],
+   "Adunăm celulele de pe rândul lui George: 3 + 7 = 10.",
+   "🏃"
+  ],
+  [
+   "Tabelul „Stele primite” (dimineața / după-amiaza): Tudor 7 / 8, Bianca 5 / 8, Daria 3 / 1. Cât scriem în coloana „Total” pentru Daria?",
+   "4",
+   [
+    "5",
+    "3",
+    "2"
+   ],
+   "Adunăm celulele de pe rândul Dariei: 3 + 1 = 4.",
+   "⭐"
+  ],
+  [
+   "Tabelul „Nuci adunate” (ianuarie / februarie): Luca 8 / 1, Vlad 5 / 7, Bianca 8 / 7. Cât scriem în coloana „Total” pentru Vlad?",
+   "12",
+   [
+    "11",
+    "2",
+    "13"
+   ],
+   "Adunăm celulele de pe rândul lui Vlad: 5 + 7 = 12.",
+   "🌰"
+  ],
+  [
+   "Tabelul „Cărți citite” (octombrie / noiembrie): Matei 3 / 2, Cezar 9 / 3, Radu 7 / 2. Cât scriem în coloana „Total” pentru Radu?",
+   "9",
+   [
+    "10",
+    "8",
+    "5"
+   ],
+   "Adunăm celulele de pe rândul lui Radu: 7 + 2 = 9.",
+   "📚"
+  ],
+  [
+   "Tabelul „Mere culese” (luni / marți): George 8 / 6, Elena 4 / 5, Ana 7 / 9. Cât scriem în coloana „Total” pentru Elena?",
+   "9",
+   [
+    "8",
+    "1",
+    "10"
+   ],
+   "Adunăm celulele de pe rândul Elenei: 4 + 5 = 9.",
+   "🍎"
+  ],
+  [
+   "Tabelul „Flori plantate” (dimineața / după-amiaza): Tudor 3 / 4, Cezar 3 / 6, Irina 4 / 4. Cât scriem în coloana „Total” pentru Tudor?",
+   "7",
+   [
+    "1",
+    "6",
+    "8"
+   ],
+   "Adunăm celulele de pe rândul lui Tudor: 3 + 4 = 7.",
+   "🌷"
+  ],
+  [
+   "Tabelul „Desene făcute” (ianuarie / februarie): Bianca 7 / 1, Mihai 8 / 3, George 6 / 5. Cât scriem în coloana „Total” pentru George?",
+   "11",
+   [
+    "12",
+    "10",
+    "1"
+   ],
+   "Adunăm celulele de pe rândul lui George: 6 + 5 = 11.",
+   "🎨"
+  ],
+  [
+   "Tabelul „Goluri marcate” (octombrie / noiembrie): Elena 5 / 7, Tudor 8 / 8, Mihai 9 / 4. Cât scriem în coloana „Total” pentru Elena?",
+   "12",
+   [
+    "13",
+    "2",
+    "11"
+   ],
+   "Adunăm celulele de pe rândul Elenei: 5 + 7 = 12.",
+   "⚽"
+  ],
+  [
+   "Tabelul „Flori plantate” (luni / marți): Daria 2 / 3, Irina 8 / 7, Ana 7 / 6. Ce scrie în celula de pe rândul Anei și coloana „marți”?",
+   "6",
+   [
+    "7",
+    "3",
+    "13"
+   ],
+   "Rândul Anei se întâlnește cu coloana „marți” în celula cu 6.",
+   "🌷"
+  ],
+  [
+   "Tabelul „Desene făcute” (dimineața / după-amiaza): Elena 8 / 7, Matei 7 / 5, Bianca 6 / 5. Ce scrie în celula de pe rândul lui Matei și coloana „după-amiaza”?",
+   "5",
+   [
+    "7",
+    "6",
+    "12"
+   ],
+   "Rândul lui Matei se întâlnește cu coloana „după-amiaza” în celula cu 5.",
+   "🎨"
+  ],
+  [
+   "Tabelul „Goluri marcate” (ianuarie / februarie): Luca 3 / 6, George 3 / 6, Bianca 3 / 3. Ce scrie în celula de pe rândul Biancăi și coloana „ianuarie”?",
+   "3",
+   [
+    "6",
+    "2",
+    "4"
+   ],
+   "Rândul Biancăi se întâlnește cu coloana „ianuarie” în celula cu 3.",
+   "⚽"
+  ],
+  [
+   "Tabelul „Ture alergate” (octombrie / noiembrie): Sofia 3 / 8, Cezar 9 / 3, Ioana 1 / 7. Ce scrie în celula de pe rândul Sofiei și coloana „noiembrie”?",
+   "8",
+   [
+    "7",
+    "3",
+    "11"
+   ],
+   "Rândul Sofiei se întâlnește cu coloana „noiembrie” în celula cu 8.",
+   "🏃"
+  ],
+  [
+   "Tabelul „Stele primite” (luni / marți): Ana 1 / 9, Luca 9 / 7, Petra 8 / 4. Ce scrie în celula de pe rândul Petrei și coloana „marți”?",
+   "4",
+   [
+    "8",
+    "9",
+    "7"
+   ],
+   "Rândul Petrei se întâlnește cu coloana „marți” în celula cu 4.",
+   "⭐"
+  ],
+  [
+   "Tabelul „Nuci adunate” (dimineața / după-amiaza): Ioana 7 / 8, Ana 7 / 1, Daria 2 / 4. Ce scrie în celula de pe rândul Dariei și coloana „dimineața”?",
+   "2",
+   [
+    "6",
+    "7",
+    "4"
+   ],
+   "Rândul Dariei se întâlnește cu coloana „dimineața” în celula cu 2.",
+   "🌰"
+  ],
+  [
+   "Tabelul „Cărți citite” (ianuarie / februarie): Cezar 1 / 3, Luca 9 / 3, Sofia 1 / 2. Ce scrie în celula de pe rândul Sofiei și coloana „ianuarie”?",
+   "1",
+   [
+    "9",
+    "2",
+    "3"
+   ],
+   "Rândul Sofiei se întâlnește cu coloana „ianuarie” în celula cu 1.",
+   "📚"
+  ],
+  [
+   "Tabelul „Mere culese” (octombrie / noiembrie): Radu 5 / 4, Cezar 6 / 9, Luca 8 / 1. Ce scrie în celula de pe rândul lui Cezar și coloana „octombrie”?",
+   "6",
+   [
+    "9",
+    "5",
+    "8"
+   ],
+   "Rândul lui Cezar se întâlnește cu coloana „octombrie” în celula cu 6.",
+   "🍎"
+  ],
+  [
+   "Tabelul „Flori plantate” (luni / marți): Luca 3 / 3, Bianca 3 / 8, Tudor 9 / 3. Ce scrie în celula de pe rândul lui Tudor și coloana „luni”?",
+   "9",
+   [
+    "12",
+    "10",
+    "3"
+   ],
+   "Rândul lui Tudor se întâlnește cu coloana „luni” în celula cu 9.",
+   "🌷"
+  ],
+  [
+   "Tabelul „Desene făcute” (dimineața / după-amiaza): Ioana 9 / 4, Ana 4 / 1, Sofia 5 / 6. Ce scrie în celula de pe rândul Ioanei și coloana „după-amiaza”?",
+   "4",
+   [
+    "1",
+    "6",
+    "9"
+   ],
+   "Rândul Ioanei se întâlnește cu coloana „după-amiaza” în celula cu 4.",
+   "🎨"
+  ],
+  [
+   "Tabelul „Goluri marcate” (ianuarie / februarie): Radu 5 / 9, Sofia 7 / 1, Tudor 2 / 1. Ce scrie în celula de pe rândul lui Tudor și coloana „februarie”?",
+   "1",
+   [
+    "3",
+    "9",
+    "2"
+   ],
+   "Rândul lui Tudor se întâlnește cu coloana „februarie” în celula cu 1.",
+   "⚽"
+  ],
+  [
+   "Tabelul „Ture alergate” (octombrie / noiembrie): Mihai 1 / 6, Vlad 7 / 1, Irina 1 / 8. Ce scrie în celula de pe rândul lui Mihai și coloana „noiembrie”?",
+   "6",
+   [
+    "1",
+    "7",
+    "8"
+   ],
+   "Rândul lui Mihai se întâlnește cu coloana „noiembrie” în celula cu 6.",
+   "🏃"
+  ],
+  [
+   "Tabelul „Stele primite” (luni / marți): Radu 1 / 6, Ioana 9 / 3, Daria 8 / 3. Ce scrie în celula de pe rândul lui Radu și coloana „marți”?",
+   "6",
+   [
+    "3",
+    "1",
+    "7"
+   ],
+   "Rândul lui Radu se întâlnește cu coloana „marți” în celula cu 6.",
+   "⭐"
+  ],
+  [
+   "Ordonăm alfabetic numele: Luca, George, Irina, Daria. Care nume este al treilea?",
+   "Irina",
+   [
+    "Daria",
+    "George",
+    "Luca"
+   ],
+   "Alfabetic: Daria, George, Irina, Luca.",
+   "🔤"
+  ],
+  [
+   "Ordonăm alfabetic numele: Matei, Ana, Petra, Irina. Care nume este al treilea?",
+   "Matei",
+   [
+    "Irina",
+    "Petra",
+    "Ana"
+   ],
+   "Alfabetic: Ana, Irina, Matei, Petra.",
+   "🔤"
+  ],
+  [
+   "Ordonăm alfabetic numele: Cezar, Matei, Bianca, Irina. Care nume este primul?",
+   "Bianca",
+   [
+    "Irina",
+    "Cezar",
+    "Matei"
+   ],
+   "Alfabetic: Bianca, Cezar, Irina, Matei.",
+   "🔤"
+  ],
+  [
+   "Ordonăm alfabetic numele: Bianca, Tudor, Elena, Daria. Care nume este al doilea?",
+   "Daria",
+   [
+    "Elena",
+    "Bianca",
+    "Tudor"
+   ],
+   "Alfabetic: Bianca, Daria, Elena, Tudor.",
+   "🔤"
+  ],
+  [
+   "Ordonăm alfabetic numele: Sofia, Radu, Ana, Vlad. Care nume este al doilea?",
+   "Radu",
+   [
+    "Vlad",
+    "Sofia",
+    "Ana"
+   ],
+   "Alfabetic: Ana, Radu, Sofia, Vlad.",
+   "🔤"
+  ],
+  [
+   "Ordonăm alfabetic numele: Irina, Vlad, Ana, Cezar. Care nume este al doilea?",
+   "Cezar",
+   [
+    "Ana",
+    "Irina",
+    "Vlad"
+   ],
+   "Alfabetic: Ana, Cezar, Irina, Vlad.",
+   "🔤"
+  ],
+  [
+   "Ordonăm alfabetic numele: Elena, Sofia, Bianca, Tudor. Care nume este al doilea?",
+   "Elena",
+   [
+    "Sofia",
+    "Bianca",
+    "Tudor"
+   ],
+   "Alfabetic: Bianca, Elena, Sofia, Tudor.",
+   "🔤"
+  ],
+  [
+   "Ordonăm alfabetic numele: Elena, Tudor, Irina, Luca. Care nume este al treilea?",
+   "Luca",
+   [
+    "Tudor",
+    "Irina",
+    "Elena"
+   ],
+   "Alfabetic: Elena, Irina, Luca, Tudor.",
+   "🔤"
+  ],
+  [
+   "Ordonăm alfabetic numele: Mihai, Tudor, Ioana, George. Care nume este ultimul?",
+   "Tudor",
+   [
+    "Ioana",
+    "George",
+    "Mihai"
+   ],
+   "Alfabetic: George, Ioana, Mihai, Tudor.",
+   "🔤"
+  ],
+  [
+   "Ordonăm alfabetic numele: Elena, Radu, George, Ioana. Care nume este ultimul?",
+   "Radu",
+   [
+    "George",
+    "Ioana",
+    "Elena"
+   ],
+   "Alfabetic: Elena, George, Ioana, Radu.",
+   "🔤"
+  ],
+  [
+   "Ordonăm alfabetic numele: Mihai, Ana, Sofia, Bianca. Care nume este ultimul?",
+   "Sofia",
+   [
+    "Ana",
+    "Mihai",
+    "Bianca"
+   ],
+   "Alfabetic: Ana, Bianca, Mihai, Sofia.",
+   "🔤"
+  ],
+  [
+   "Ordonăm alfabetic numele: Vlad, Elena, Ioana, Matei. Care nume este primul?",
+   "Elena",
+   [
+    "Vlad",
+    "Matei",
+    "Ioana"
+   ],
+   "Alfabetic: Elena, Ioana, Matei, Vlad.",
+   "🔤"
+  ],
+  [
+   "Ordonăm alfabetic numele: Daria, Bianca, Mihai, Irina. Care nume este al treilea?",
+   "Irina",
+   [
+    "Daria",
+    "Mihai",
+    "Bianca"
+   ],
+   "Alfabetic: Bianca, Daria, Irina, Mihai.",
+   "🔤"
+  ]
+ ],
+ "greu": [
+  [
+   "Tabel: Ana 4 / 3, Radu 6 / 2, Mihai 5 / 4, Ioana 3 / 2 (oct. / nov.). Câte cărți au citit toți în noiembrie?",
+   "11",
+   [
+    "18",
+    "29",
+    "12"
+   ],
+   "Adunăm coloana noiembrie: 3 + 2 + 4 + 2 = 11.",
+   "📚"
+  ],
+  [
+   "Tabel: Ana 4 / 3, Radu 6 / 2, Mihai 5 / 4, Ioana 3 / 2 (oct. / nov.). Câte cărți au citit toți în octombrie?",
+   "18",
+   [
+    "11",
+    "29",
+    "16"
+   ],
+   "4 + 6 + 5 + 3 = 18.",
+   "📚"
+  ],
+  [
+   "Tabel: Ana 4 / 3, Radu 6 / 2, Mihai 5 / 4 (oct. / nov.). Cine a citit mai mult în noiembrie decât în octombrie?",
+   "nimeni",
+   [
+    "Ana",
+    "Radu",
+    "Mihai"
+   ],
+   "Toți au citit mai puțin în noiembrie.",
+   "📚"
+  ],
+  [
+   "Tabel (oct. / nov.): Dan 2 / 6, Lia 5 / 5, Sorin 7 / 1. Cine are totalul cel mai mic?",
+   "Sorin și Dan, la egalitate",
+   [
+    "Lia",
+    "Sorin, singur",
+    "Dan, singur"
+   ],
+   "Dan: 8, Lia: 10, Sorin: 8.",
+   "⚖️"
+  ],
+  [
+   "Totaluri: Ioana 5, Ana 7, Radu 8, Mihai 9. Cine este al treilea în ordine descrescătoare?",
+   "Ana",
+   [
+    "Radu",
+    "Ioana",
+    "Mihai"
+   ],
+   "Descrescător: Mihai 9, Radu 8, Ana 7, Ioana 5.",
+   "📉"
+  ],
+  [
+   "Ordonăm descrescător: 14, 9, 21, 17. Ce număr este al treilea?",
+   "14",
+   [
+    "9",
+    "17",
+    "21"
+   ],
+   "Descrescător: 21, 17, 14, 9.",
+   "📉"
+  ],
+  [
+   "Ordonăm crescător: 30, 12, 25, 18. Ce număr este al doilea?",
+   "18",
+   [
+    "12",
+    "25",
+    "30"
+   ],
+   "Crescător: 12, 18, 25, 30.",
+   "📈"
+  ],
+  [
+   "Ordonăm alfabetic: Ilinca, Ion, Iulia. Cine este primul?",
+   "Ilinca",
+   [
+    "Ion",
+    "Iulia",
+    "toți la egalitate"
+   ],
+   "Toți încep cu I; comparăm a doua literă: l, o, u.",
+   "🔤"
+  ],
+  [
+   "Ordonăm alfabetic: Maria, Marius, Matei. Care nume este ultimul?",
+   "Matei",
+   [
+    "Maria",
+    "Marius",
+    "nu se poate ști"
+   ],
+   "Mar… vine înainte de Mat…; Maria înainte de Marius.",
+   "🔤"
+  ],
+  [
+   "Tabel: Ana 7, Dan 7, Ema 4. Sortăm descrescător. Ce observi?",
+   "Ana și Dan au același număr",
+   [
+    "Ema este prima",
+    "Dan e singur pe primul loc",
+    "nu se poate sorta"
+   ],
+   "Ana și Dan au amândoi 7: sunt la egalitate.",
+   "⚖️"
+  ],
+  [
+   "Un tabel are capul tabelului și încă 5 rânduri cu date, fiecare cu 3 celule. Câte celule cu date sunt?",
+   "15",
+   [
+    "8",
+    "18",
+    "20"
+   ],
+   "5 × 3 = 15.",
+   "📋"
+  ],
+  [
+   "Într-un tabel, coloana „Total” arată 12 pentru Vlad. În octombrie a citit 5 cărți. Câte a citit în noiembrie?",
+   "7",
+   [
+    "17",
+    "12",
+    "6"
+   ],
+   "12 − 5 = 7.",
+   "📚"
+  ],
+  [
+   "Într-un tabel, coloana „Total” arată 15 pentru Ema. În noiembrie a citit 9 cărți. Câte a citit în octombrie?",
+   "6",
+   [
+    "24",
+    "7",
+    "9"
+   ],
+   "15 − 9 = 6.",
+   "📚"
+  ],
+  [
+   "Adevărat sau fals? Dacă sortăm crescător după total, câștigătorul concursului ajunge pe ultimul rând.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Crescător, totalul cel mai mare e la sfârșit.",
+   "📈"
+  ],
+  [
+   "Tabelul „Mere culese”: Radu – 4, Tudor – 5, Vlad – 11, Luca – 12. Ordonăm crescător după numărul de mere. Cine este pe locul al doilea?",
+   "Tudor",
+   [
+    "Luca",
+    "Radu",
+    "Vlad"
+   ],
+   "Crescător: 4, 5, 11, 12.",
+   "🍎"
+  ],
+  [
+   "Tabelul „Flori plantate”: Luca – 15, Bianca – 13, Irina – 2, Vlad – 6. Ordonăm descrescător după numărul de flori. Cine este pe locul al doilea?",
+   "Bianca",
+   [
+    "Vlad",
+    "Irina",
+    "Luca"
+   ],
+   "Descrescător: 15, 13, 6, 2.",
+   "🌷"
+  ],
+  [
+   "Tabelul „Desene făcute”: George – 11, Radu – 7, Luca – 15, Cezar – 14. Ordonăm crescător după numărul de desene. Cine este pe locul al treilea?",
+   "Cezar",
+   [
+    "Radu",
+    "George",
+    "Luca"
+   ],
+   "Crescător: 7, 11, 14, 15.",
+   "🎨"
+  ],
+  [
+   "Tabelul „Goluri marcate”: Matei – 14, George – 10, Sofia – 15, Luca – 3. Ordonăm descrescător după numărul de goluri. Cine este pe locul al treilea?",
+   "George",
+   [
+    "Sofia",
+    "Matei",
+    "Luca"
+   ],
+   "Descrescător: 15, 14, 10, 3.",
+   "⚽"
+  ],
+  [
+   "Tabelul „Ture alergate”: Luca – 13, Radu – 6, Mihai – 8, Sofia – 14. Ordonăm crescător după numărul de ture. Cine este pe locul al treilea?",
+   "Luca",
+   [
+    "Sofia",
+    "Mihai",
+    "Radu"
+   ],
+   "Crescător: 6, 8, 13, 14.",
+   "🏃"
+  ],
+  [
+   "Tabelul „Stele primite”: Daria – 12, Vlad – 11, Cezar – 13, Tudor – 7. Ordonăm descrescător după numărul de stele. Cine este pe locul al doilea?",
+   "Daria",
+   [
+    "Tudor",
+    "Cezar",
+    "Vlad"
+   ],
+   "Descrescător: 13, 12, 11, 7.",
+   "⭐"
+  ],
+  [
+   "Tabelul „Nuci adunate”: Ioana – 10, Sofia – 7, George – 6, Tudor – 15. Ordonăm crescător după numărul de nuci. Cine este pe locul al treilea?",
+   "Ioana",
+   [
+    "Tudor",
+    "Sofia",
+    "George"
+   ],
+   "Crescător: 6, 7, 10, 15.",
+   "🌰"
+  ],
+  [
+   "Tabelul „Cărți citite”: Ioana – 8, Matei – 3, Petra – 11, Irina – 10. Ordonăm descrescător după numărul de cărți. Cine este pe locul al treilea?",
+   "Ioana",
+   [
+    "Petra",
+    "Matei",
+    "Irina"
+   ],
+   "Descrescător: 11, 10, 8, 3.",
+   "📚"
+  ],
+  [
+   "Tabelul „Mere culese”: Irina – 7, Cezar – 10, Tudor – 13, Matei – 2. Ordonăm crescător după numărul de mere. Cine este pe locul al treilea?",
+   "Cezar",
+   [
+    "Irina",
+    "Matei",
+    "Tudor"
+   ],
+   "Crescător: 2, 7, 10, 13.",
+   "🍎"
+  ],
+  [
+   "Tabelul „Flori plantate”: Matei – 6, Radu – 14, Cezar – 3, Daria – 5. Ordonăm descrescător după numărul de flori. Cine este pe locul al treilea?",
+   "Daria",
+   [
+    "Matei",
+    "Cezar",
+    "Radu"
+   ],
+   "Descrescător: 14, 6, 5, 3.",
+   "🌷"
+  ],
+  [
+   "Tabelul „Desene făcute”: Tudor – 2, Ana – 11, Matei – 13, Daria – 10. Ordonăm crescător după numărul de desene. Cine este pe locul al doilea?",
+   "Daria",
+   [
+    "Ana",
+    "Tudor",
+    "Matei"
+   ],
+   "Crescător: 2, 10, 11, 13.",
+   "🎨"
+  ],
+  [
+   "Tabelul „Goluri marcate”: Radu – 14, George – 13, Irina – 2, Tudor – 12. Ordonăm descrescător după numărul de goluri. Cine este pe locul al doilea?",
+   "George",
+   [
+    "Radu",
+    "Tudor",
+    "Irina"
+   ],
+   "Descrescător: 14, 13, 12, 2.",
+   "⚽"
+  ],
+  [
+   "Tabelul „Ture alergate”: Ana – 3, Sofia – 4, Luca – 5, Radu – 10. Ordonăm crescător după numărul de ture. Cine este pe locul al treilea?",
+   "Luca",
+   [
+    "Sofia",
+    "Ana",
+    "Radu"
+   ],
+   "Crescător: 3, 4, 5, 10.",
+   "🏃"
+  ],
+  [
+   "Tabelul „Goluri marcate”: Irina – 18, Sofia – 11, Vlad – 4, Matei – 7. Cu câte goluri mai multe a marcat Irina decât Vlad?",
+   "14",
+   [
+    "22",
+    "18",
+    "15"
+   ],
+   "Scădem: 18 − 4 = 14.",
+   "⚽"
+  ],
+  [
+   "Tabelul „Ture alergate”: Petra – 16, Ioana – 6, Elena – 15, Mihai – 18. Cu câte ture mai multe a alergat Elena decât Ioana?",
+   "9",
+   [
+    "21",
+    "10",
+    "15"
+   ],
+   "Scădem: 15 − 6 = 9.",
+   "🏃"
+  ],
+  [
+   "Tabelul „Stele primite”: Bianca – 5, Ioana – 9, Tudor – 16, Radu – 12. Cu câte stele mai multe a primit Tudor decât Ioana?",
+   "7",
+   [
+    "25",
+    "8",
+    "16"
+   ],
+   "Scădem: 16 − 9 = 7.",
+   "⭐"
+  ],
+  [
+   "Tabelul „Nuci adunate”: Ana – 13, Sofia – 18, Luca – 15, Mihai – 6. Cu câte nuci mai multe a adunat Sofia decât Mihai?",
+   "12",
+   [
+    "24",
+    "18",
+    "13"
+   ],
+   "Scădem: 18 − 6 = 12.",
+   "🌰"
+  ],
+  [
+   "Tabelul „Cărți citite”: Radu – 12, Elena – 18, Tudor – 11, Bianca – 5. Cu câte cărți mai multe a citit Radu decât Tudor?",
+   "1",
+   [
+    "2",
+    "12",
+    "23"
+   ],
+   "Scădem: 12 − 11 = 1.",
+   "📚"
+  ],
+  [
+   "Tabelul „Mere culese”: Tudor – 16, Petra – 3, Sofia – 9, Cezar – 13. Cu câte mere mai multe a cules Tudor decât Cezar?",
+   "3",
+   [
+    "29",
+    "4",
+    "16"
+   ],
+   "Scădem: 16 − 13 = 3.",
+   "🍎"
+  ],
+  [
+   "Tabelul „Flori plantate”: Petra – 13, Ana – 14, Luca – 7, Daria – 9. Cu câte flori mai multe a plantat Petra decât Daria?",
+   "4",
+   [
+    "5",
+    "22",
+    "13"
+   ],
+   "Scădem: 13 − 9 = 4.",
+   "🌷"
+  ],
+  [
+   "Tabelul „Desene făcute”: Elena – 9, Luca – 8, Vlad – 17, Ana – 5. Cu câte desene mai multe a făcut Luca decât Ana?",
+   "3",
+   [
+    "8",
+    "4",
+    "13"
+   ],
+   "Scădem: 8 − 5 = 3.",
+   "🎨"
+  ],
+  [
+   "Tabelul „Goluri marcate”: George – 3, Petra – 16, Cezar – 9, Radu – 6. Cu câte goluri mai multe a marcat Cezar decât Radu?",
+   "3",
+   [
+    "9",
+    "15",
+    "4"
+   ],
+   "Scădem: 9 − 6 = 3.",
+   "⚽"
+  ],
+  [
+   "Tabelul „Ture alergate”: Matei – 15, Ana – 10, Petra – 16, Mihai – 13. Cu câte ture mai multe a alergat Matei decât Ana?",
+   "5",
+   [
+    "6",
+    "25",
+    "15"
+   ],
+   "Scădem: 15 − 10 = 5.",
+   "🏃"
+  ],
+  [
+   "Tabelul „Stele primite”: Matei – 18, Ana – 7, Irina – 10, Cezar – 11. Cu câte stele mai multe a primit Matei decât Cezar?",
+   "7",
+   [
+    "8",
+    "18",
+    "29"
+   ],
+   "Scădem: 18 − 11 = 7.",
+   "⭐"
+  ],
+  [
+   "Tabelul „Nuci adunate”: Sofia – 17, George – 6, Ana – 5, Luca – 7. Cu câte nuci mai multe a adunat Luca decât Ana?",
+   "2",
+   [
+    "3",
+    "12",
+    "7"
+   ],
+   "Scădem: 7 − 5 = 2.",
+   "🌰"
+  ],
+  [
+   "Tabelul „Cărți citite”: Vlad – 7, Petra – 10, Matei – 14, Tudor – 16. Cu câte cărți mai multe a citit Matei decât Vlad?",
+   "7",
+   [
+    "8",
+    "14",
+    "21"
+   ],
+   "Scădem: 14 − 7 = 7.",
+   "📚"
+  ],
+  [
+   "Tabelul „Stele primite”: Sofia – 7, Vlad – 6, Tudor – 9, Mihai – 13. Câte stele au primit toți copiii împreună?",
+   "35",
+   [
+    "45",
+    "34",
+    "36"
+   ],
+   "Adunăm toată coloana: 7 + 6 + 9 + 13 = 35.",
+   "⭐"
+  ],
+  [
+   "Tabelul „Nuci adunate”: Cezar – 2, Luca – 9, Mihai – 4, Ana – 13. Câte nuci au adunat toți copiii împreună?",
+   "28",
+   [
+    "38",
+    "29",
+    "27"
+   ],
+   "Adunăm toată coloana: 2 + 9 + 4 + 13 = 28.",
+   "🌰"
+  ],
+  [
+   "Tabelul „Cărți citite”: Petra – 4, Ioana – 9, Mihai – 6, Radu – 7. Câte cărți au citit toți copiii împreună?",
+   "26",
+   [
+    "25",
+    "36",
+    "27"
+   ],
+   "Adunăm toată coloana: 4 + 9 + 6 + 7 = 26.",
+   "📚"
+  ],
+  [
+   "Tabelul „Mere culese”: Mihai – 14, Vlad – 5, George – 11, Cezar – 8. Câte mere au cules toți copiii împreună?",
+   "38",
+   [
+    "48",
+    "39",
+    "37"
+   ],
+   "Adunăm toată coloana: 14 + 5 + 11 + 8 = 38.",
+   "🍎"
+  ],
+  [
+   "Tabelul „Flori plantate”: Ioana – 5, Ana – 10, Matei – 4, Radu – 11. Câte flori au plantat toți copiii împreună?",
+   "30",
+   [
+    "29",
+    "40",
+    "31"
+   ],
+   "Adunăm toată coloana: 5 + 10 + 4 + 11 = 30.",
+   "🌷"
+  ],
+  [
+   "Tabelul „Desene făcute”: George – 14, Sofia – 7, Ioana – 10, Ana – 8. Câte desene au făcut toți copiii împreună?",
+   "39",
+   [
+    "49",
+    "38",
+    "40"
+   ],
+   "Adunăm toată coloana: 14 + 7 + 10 + 8 = 39.",
+   "🎨"
+  ],
+  [
+   "Tabelul „Goluri marcate”: Elena – 11, Sofia – 5, Daria – 4, Vlad – 12. Câte goluri au marcat toți copiii împreună?",
+   "32",
+   [
+    "31",
+    "42",
+    "33"
+   ],
+   "Adunăm toată coloana: 11 + 5 + 4 + 12 = 32.",
+   "⚽"
+  ],
+  [
+   "Tabelul „Ture alergate”: Vlad – 13, George – 2, Tudor – 4, Cezar – 8. Câte ture au alergat toți copiii împreună?",
+   "27",
+   [
+    "26",
+    "28",
+    "37"
+   ],
+   "Adunăm toată coloana: 13 + 2 + 4 + 8 = 27.",
+   "🏃"
+  ],
+  [
+   "Tabelul „Stele primite”: Ana – 14, Mihai – 10, Matei – 13, Tudor – 2. Câte stele au primit toți copiii împreună?",
+   "39",
+   [
+    "38",
+    "49",
+    "40"
+   ],
+   "Adunăm toată coloana: 14 + 10 + 13 + 2 = 39.",
+   "⭐"
+  ],
+  [
+   "Tabelul „Nuci adunate”: Radu – 7, Bianca – 5, Elena – 10, Vlad – 4. Câte nuci au adunat toți copiii împreună?",
+   "26",
+   [
+    "27",
+    "25",
+    "36"
+   ],
+   "Adunăm toată coloana: 7 + 5 + 10 + 4 = 26.",
+   "🌰"
+  ],
+  [
+   "Tabelul „Cărți citite”: Vlad – 14, Bianca – 9, Tudor – 3, Mihai – 6. Câte cărți au citit toți copiii împreună?",
+   "32",
+   [
+    "33",
+    "42",
+    "31"
+   ],
+   "Adunăm toată coloana: 14 + 9 + 3 + 6 = 32.",
+   "📚"
+  ],
+  [
+   "Tabelul „Mere culese”: Matei – 2, Ioana – 12, George – 11, Mihai – 10. Câte mere au cules toți copiii împreună?",
+   "35",
+   [
+    "45",
+    "36",
+    "34"
+   ],
+   "Adunăm toată coloana: 2 + 12 + 11 + 10 = 35.",
+   "🍎"
+  ],
+  [
+   "Tabelul „Flori plantate”: Irina – 6, Elena – 13, Petra – 5, Matei – 8. Câte flori au plantat toți copiii împreună?",
+   "32",
+   [
+    "42",
+    "33",
+    "31"
+   ],
+   "Adunăm toată coloana: 6 + 13 + 5 + 8 = 32.",
+   "🌷"
+  ]
+ ]
+}

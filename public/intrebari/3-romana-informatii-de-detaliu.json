@@ -1,0 +1,1766 @@
+{
+ "id": "3-romana-informatii-de-detaliu",
+ "titlu": "Citim cu creionul în mână: găsim informații de detaliu în text",
+ "clasa": 3,
+ "materie": "romana",
+ "usor": [
+  [
+   "Ce este ideea unui text?",
+   "ce e cel mai important în text",
+   [
+    "un cuvânt greu din text",
+    "titlul scris de două ori",
+    "ultima literă din text"
+   ],
+   "Ideea spune pe scurt despre ce e textul.",
+   "💡"
+  ],
+  [
+   "Ce sunt informațiile de detaliu?",
+   "informații mici și precise",
+   [
+    "ideea cea mai importantă",
+    "titlul textului",
+    "numele autorului"
+   ],
+   "Ora, culorile, numerele sunt detalii.",
+   "🔍"
+  ],
+  [
+   "Cu ce citim, ca să găsim detaliile?",
+   "cu creionul în mână",
+   [
+    "cu ochii închiși",
+    "cu radioul pornit",
+    "cu cartea invers"
+   ],
+   "Subliniem ușor detaliile găsite.",
+   "✏️"
+  ],
+  [
+   "Unde subliniem detaliile?",
+   "pe o fișă sau în caiet",
+   [
+    "pe bancă",
+    "pe perete",
+    "pe mâna colegului"
+   ],
+   "Nu desenăm în cartea de la bibliotecă.",
+   "📝"
+  ],
+  [
+   "Ce facem întâi, când căutăm un detaliu?",
+   "citim întrebarea",
+   [
+    "citim tot textul de trei ori",
+    "închidem cartea",
+    "ghicim răspunsul"
+   ],
+   "Întrebarea ne spune ce căutăm.",
+   "❓"
+  ],
+  [
+   "Ce căutăm în întrebare?",
+   "cuvântul care ne ajută",
+   [
+    "cea mai lungă literă",
+    "numele autorului",
+    "semnul de punctuație"
+   ],
+   "Cuvântul ne duce la rândul potrivit.",
+   "🔑"
+  ],
+  [
+   "După ce găsim rândul potrivit, ce facem?",
+   "îl citim încă o dată și subliniem",
+   [
+    "citim tot textul de la capăt",
+    "trecem la altă carte",
+    "ștergem rândul"
+   ],
+   "Recitim și subliniem răspunsul.",
+   "✍️"
+  ],
+  [
+   "Ce facem dacă textul nu spune ceva?",
+   "răspundem „textul nu spune”",
+   [
+    "ghicim un răspuns",
+    "inventăm ceva frumos",
+    "scriem orice"
+   ],
+   "Nu ghicim și nu inventăm.",
+   "🚫"
+  ],
+  [
+   "În textul „Excursia la munte”, unde a mers clasa a treia?",
+   "la munte",
+   [
+    "la mare",
+    "la muzeu",
+    "la bunici"
+   ],
+   "Chiar titlul ne spune.",
+   "⛰️"
+  ],
+  [
+   "În textul „Excursia la munte”, în ce zi a plecat clasa?",
+   "sâmbătă",
+   [
+    "duminică",
+    "luni",
+    "vineri"
+   ],
+   "„Sâmbătă, clasa a treia a plecat…”",
+   "📅"
+  ],
+  [
+   "În textul „Excursia la munte”, la ce oră a pornit autocarul?",
+   "la ora opt",
+   [
+    "la ora trei",
+    "la ora nouă",
+    "la ora zece"
+   ],
+   "Cuvântul care ne ajută este „ora”.",
+   "🕗"
+  ],
+  [
+   "În textul „Excursia la munte”, de unde a pornit autocarul?",
+   "din fața școlii",
+   [
+    "din gară",
+    "din fața primăriei",
+    "din parc"
+   ],
+   "„…din fața școlii.”",
+   "🏫"
+  ],
+  [
+   "În textul „Excursia la munte”, cât a durat drumul până la cabană?",
+   "trei ore",
+   [
+    "opt ore",
+    "o oră",
+    "o zi"
+   ],
+   "„După trei ore, copiii au ajuns…”",
+   "⏳"
+  ],
+  [
+   "În textul „Excursia la munte”, cum se numea cabana?",
+   "Poiana Mare",
+   [
+    "Valea Florilor",
+    "Poiana Mică",
+    "Vârful Înalt"
+   ],
+   "„…la cabana Poiana Mare.”",
+   "🏠"
+  ],
+  [
+   "În textul „Excursia la munte”, ce culoare avea acoperișul cabanei?",
+   "verde",
+   [
+    "roșu",
+    "albastru",
+    "maro"
+   ],
+   "„Cabana avea acoperiș verde…”",
+   "🟩"
+  ],
+  [
+   "În textul „Excursia la munte”, ce era în curtea cabanei?",
+   "o fântână",
+   [
+    "un leagăn",
+    "un lac",
+    "un câine"
+   ],
+   "„…și o fântână în curte.”",
+   "⛲"
+  ],
+  [
+   "În textul „Excursia la munte”, ce a primit fiecare copil?",
+   "un măr roșu",
+   [
+    "o pară galbenă",
+    "o carte",
+    "o bomboană"
+   ],
+   "„…le-a dat tuturor câte un măr roșu.”",
+   "🍎"
+  ],
+  [
+   "În textul „Excursia la munte”, cine le-a dat merele copiilor?",
+   "doamna învățătoare",
+   [
+    "șoferul autocarului",
+    "cabanierul",
+    "un părinte"
+   ],
+   "„Doamna învățătoare le-a dat tuturor…”",
+   "👩‍🏫"
+  ],
+  [
+   "În textul „Excursia la munte”, ce au privit copiii seara?",
+   "stelele",
+   [
+    "luna plină",
+    "un film",
+    "munții de zăpadă"
+   ],
+   "„Seara, au privit stelele…”",
+   "⭐"
+  ],
+  [
+   "În textul „Excursia la munte”, cum era cerul seara?",
+   "senin",
+   [
+    "înnorat",
+    "ploios",
+    "cețos"
+   ],
+   "„…de pe cerul senin.”",
+   "🌌"
+  ],
+  [
+   "Care este ideea textului „Excursia la munte”?",
+   "clasa a mers în excursie la munte",
+   [
+    "acoperișul era verde",
+    "autocarul a pornit la ora opt",
+    "copiii au primit mere"
+   ],
+   "Ideea e ce e cel mai important.",
+   "💡"
+  ],
+  [
+   "Adevărat sau fals? Detaliile sunt informații mici și precise.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Ora, culoarea, numărul sunt detalii.",
+   "🔍"
+  ],
+  [
+   "Textul: „Luni, Dan a plantat trei brazi în grădina bunicului. Apoi a udat florile cu un furtun verde.” Când a plantat Dan brazii?",
+   "luni",
+   [
+    "marți",
+    "duminică",
+    "textul nu spune"
+   ],
+   "Caută în text cuvântul din întrebare și citește rândul acela.",
+   "🌲"
+  ],
+  [
+   "Textul: „Luni, Dan a plantat trei brazi în grădina bunicului. Apoi a udat florile cu un furtun verde.” Unde a plantat Dan brazii?",
+   "în grădina bunicului",
+   [
+    "în curtea școlii",
+    "în parc",
+    "în pădure"
+   ],
+   "Caută în text cuvântul din întrebare și citește rândul acela.",
+   "🌲"
+  ],
+  [
+   "Textul: „Marți, la ora zece, Ioana a mers la bibliotecă. A împrumutat două cărți despre delfini.” Câte cărți a împrumutat Ioana?",
+   "două",
+   [
+    "zece",
+    "trei",
+    "una"
+   ],
+   "Caută în text cuvântul din întrebare și citește rândul acela.",
+   "📚"
+  ],
+  [
+   "Textul: „Marți, la ora zece, Ioana a mers la bibliotecă. A împrumutat două cărți despre delfini.” Unde a mers Ioana?",
+   "la bibliotecă",
+   [
+    "la piață",
+    "la școală",
+    "la bunici"
+   ],
+   "Caută în text cuvântul din întrebare și citește rândul acela.",
+   "📚"
+  ],
+  [
+   "Textul: „Pisica Mița are blana albă și ochii verzi. Doarme toată ziua pe pernuța de lângă sobă.” Ce culoare are blana Miței?",
+   "albă",
+   [
+    "verde",
+    "neagră",
+    "gri"
+   ],
+   "Caută în text cuvântul din întrebare și citește rândul acela.",
+   "🐈"
+  ],
+  [
+   "Textul: „Pisica Mița are blana albă și ochii verzi. Doarme toată ziua pe pernuța de lângă sobă.” Unde doarme Mița?",
+   "pe pernuța de lângă sobă",
+   [
+    "în coșul de rufe",
+    "pe pervaz",
+    "sub pat"
+   ],
+   "Caută în text cuvântul din întrebare și citește rândul acela.",
+   "🐈"
+  ],
+  [
+   "Textul: „Sâmbătă, familia Popescu a plecat la mare cu trenul. Drumul a durat șase ore.” Cât a durat drumul?",
+   "șase ore",
+   [
+    "două ore",
+    "o zi",
+    "textul nu spune"
+   ],
+   "Caută în text cuvântul din întrebare și citește rândul acela.",
+   "🚆"
+  ],
+  [
+   "Textul: „Sâmbătă, familia Popescu a plecat la mare cu trenul. Drumul a durat șase ore.” În ce zi au plecat?",
+   "sâmbătă",
+   [
+    "duminică",
+    "vineri",
+    "luni"
+   ],
+   "Caută în text cuvântul din întrebare și citește rândul acela.",
+   "🚆"
+  ],
+  [
+   "Textul: „Andrei are nouă ani. În ghiozdanul lui albastru poartă un penar cu cinci creioane colorate.” Câți ani are Andrei?",
+   "nouă",
+   [
+    "cinci",
+    "zece",
+    "opt"
+   ],
+   "Caută în text cuvântul din întrebare și citește rândul acela.",
+   "🎒"
+  ],
+  [
+   "Textul: „Andrei are nouă ani. În ghiozdanul lui albastru poartă un penar cu cinci creioane colorate.” Câte creioane colorate are în penar?",
+   "cinci",
+   [
+    "nouă",
+    "șase",
+    "patru"
+   ],
+   "Caută în text cuvântul din întrebare și citește rândul acela.",
+   "🎒"
+  ],
+  [
+   "Textul: „Vineri, elevii au plantat lalele în curtea școlii, ca să fie frumoasă la serbarea de 1 iunie.” De ce au plantat elevii flori?",
+   "ca să fie frumoasă curtea la serbare",
+   [
+    "ca să le vândă la piață",
+    "ca să le dea mamelor",
+    "textul nu spune"
+   ],
+   "Caută în text cuvântul din întrebare și citește rândul acela.",
+   "🌷"
+  ],
+  [
+   "Textul: „Bunica a copt o plăcintă cu mere. A pus-o la răcit pe pervaz, la ora patru.” Ce plăcintă a copt bunica?",
+   "cu mere",
+   [
+    "cu brânză",
+    "cu cireșe",
+    "cu dovleac"
+   ],
+   "Caută în text cuvântul din întrebare și citește rândul acela.",
+   "🥧"
+  ],
+  [
+   "Textul: „Bunica a copt o plăcintă cu mere. A pus-o la răcit pe pervaz, la ora patru.” La ce oră a pus bunica plăcinta la răcit?",
+   "la ora patru",
+   [
+    "la ora cinci",
+    "la ora două",
+    "textul nu spune"
+   ],
+   "Caută în text cuvântul din întrebare și citește rândul acela.",
+   "🥧"
+  ],
+  [
+   "Textul: „Joi, Maria a mers la medic, pentru că o durea gâtul. Doctorița i-a dat un sirop de cireșe.” Ce i-a dat doctorița Mariei?",
+   "un sirop de cireșe",
+   [
+    "un sirop de căpșuni",
+    "niște pastile",
+    "un ceai de tei"
+   ],
+   "Caută în text cuvântul din întrebare și citește rândul acela.",
+   "🩺"
+  ],
+  [
+   "Textul: „În parc sunt patru bănci roșii și un lac cu rațe. Duminica, acolo cântă o fanfară.” Câte bănci sunt în parc?",
+   "patru",
+   [
+    "două",
+    "cinci",
+    "textul nu spune"
+   ],
+   "Caută în text cuvântul din întrebare și citește rândul acela.",
+   "🦆"
+  ],
+  [
+   "Textul: „În parc sunt patru bănci roșii și un lac cu rațe. Duminica, acolo cântă o fanfară.” Ce păsări sunt pe lac?",
+   "rațe",
+   [
+    "lebede",
+    "gâște",
+    "porumbei"
+   ],
+   "Caută în text cuvântul din întrebare și citește rândul acela.",
+   "🦆"
+  ],
+  [
+   "Textul: „Cățelul Azor are o zgardă albastră. Seara, Radu îl plimbă prin cartier timp de o jumătate de oră.” Când îl plimbă Radu pe Azor?",
+   "seara",
+   [
+    "dimineața",
+    "la prânz",
+    "textul nu spune"
+   ],
+   "Caută în text cuvântul din întrebare și citește rândul acela.",
+   "🐕"
+  ],
+  [
+   "Textul: „Clasa a doua a pregătit o serbare. Elevii au cântat cinci cântece și au recitat o poezie despre toamnă.” Câte cântece au cântat elevii?",
+   "cinci",
+   [
+    "două",
+    "trei",
+    "șase"
+   ],
+   "Caută în text cuvântul din întrebare și citește rândul acela.",
+   "🎤"
+  ],
+  [
+   "Textul: „Clasa a doua a pregătit o serbare. Elevii au cântat cinci cântece și au recitat o poezie despre toamnă.” Ce clasă a pregătit serbarea?",
+   "clasa a doua",
+   [
+    "clasa a treia",
+    "clasa a patra",
+    "clasa întâi"
+   ],
+   "Caută în text cuvântul din întrebare și citește rândul acela.",
+   "🎤"
+  ],
+  [
+   "Textul: „Pe 1 martie, Elena i-a dăruit mamei un mărțișor în formă de ghiocel. Mama l-a prins în piept.” Ce formă avea mărțișorul?",
+   "de ghiocel",
+   [
+    "de inimioară",
+    "de buburuză",
+    "de trifoi"
+   ],
+   "Caută în text cuvântul din întrebare și citește rândul acela.",
+   "🌼"
+  ],
+  [
+   "Textul: „Pe 1 martie, Elena i-a dăruit mamei un mărțișor în formă de ghiocel. Mama l-a prins în piept.” Unde a prins mama mărțișorul?",
+   "în piept",
+   [
+    "în păr",
+    "pe geantă",
+    "pe ușă"
+   ],
+   "Caută în text cuvântul din întrebare și citește rândul acela.",
+   "🌼"
+  ],
+  [
+   "Textul: „Vulpea a ieșit din vizuină la apusul soarelui. A traversat pârâul pe un trunchi căzut.” Când a ieșit vulpea din vizuină?",
+   "la apusul soarelui",
+   [
+    "la răsăritul soarelui",
+    "la prânz",
+    "textul nu spune"
+   ],
+   "Caută în text cuvântul din întrebare și citește rândul acela.",
+   "🦊"
+  ],
+  [
+   "Textul: „Vulpea a ieșit din vizuină la apusul soarelui. A traversat pârâul pe un trunchi căzut.” De unde a ieșit vulpea?",
+   "din vizuină",
+   [
+    "din pădure",
+    "din pârâu",
+    "din coteț"
+   ],
+   "Caută în text cuvântul din întrebare și citește rândul acela.",
+   "🦊"
+  ],
+  [
+   "Întrebarea „Unde se află cabana?” cere…",
+   "locul",
+   [
+    "cauza",
+    "un număr",
+    "o însușire"
+   ],
+   "Cuvântul-întrebare ne spune ce căutăm.",
+   "❓"
+  ],
+  [
+   "Întrebarea „Cât costă caietul?” cere…",
+   "un număr",
+   [
+    "cauza",
+    "o însușire",
+    "locul"
+   ],
+   "Cuvântul-întrebare ne spune ce căutăm.",
+   "❓"
+  ],
+  [
+   "Întrebarea „De ce au închis fereastra?” cere…",
+   "cauza",
+   [
+    "o însușire",
+    "timpul",
+    "locul"
+   ],
+   "Cuvântul-întrebare ne spune ce căutăm.",
+   "❓"
+  ],
+  [
+   "Întrebarea „Câte pisici are vecina?” cere…",
+   "un număr",
+   [
+    "o însușire",
+    "cauza",
+    "locul"
+   ],
+   "Cuvântul-întrebare ne spune ce căutăm.",
+   "❓"
+  ],
+  [
+   "Întrebarea „La ce oră pleacă trenul?” cere…",
+   "timpul",
+   [
+    "o însușire",
+    "un număr",
+    "cauza"
+   ],
+   "Cuvântul-întrebare ne spune ce căutăm.",
+   "❓"
+  ],
+  [
+   "Întrebarea „Unde s-a ascuns iepurele?” cere…",
+   "locul",
+   [
+    "timpul",
+    "o însușire",
+    "un număr"
+   ],
+   "Cuvântul-întrebare ne spune ce căutăm.",
+   "❓"
+  ],
+  [
+   "Întrebarea „De ce s-au bucurat copiii?” cere…",
+   "cauza",
+   [
+    "o însușire",
+    "locul",
+    "timpul"
+   ],
+   "Cuvântul-întrebare ne spune ce căutăm.",
+   "❓"
+  ]
+ ],
+ "normal": [
+  [
+   "Care este o informație de detaliu din „Excursia la munte”?",
+   "acoperișul verde",
+   [
+    "clasa a mers în excursie",
+    "textul vorbește despre o excursie",
+    "e o poveste despre munte"
+   ],
+   "Detaliul e o informație mică și precisă.",
+   "🔍"
+  ],
+  [
+   "Ce cuvânt te ajută să răspunzi la „La ce oră a pornit autocarul?”?",
+   "ora",
+   [
+    "la",
+    "ce",
+    "a"
+   ],
+   "Cauți rândul cu „ora”.",
+   "🔑"
+  ],
+  [
+   "Ce cuvânt te ajută să răspunzi la „Ce era în curtea cabanei?”?",
+   "curte",
+   [
+    "era",
+    "ce",
+    "în"
+   ],
+   "Cauți rândul cu „curte”.",
+   "🔑"
+  ],
+  [
+   "Ce înseamnă cuvântul „tuturor”, în „le-a dat tuturor câte un măr”?",
+   "fiecăruia",
+   [
+    "nimănui",
+    "doar unuia",
+    "doar învățătoarei"
+   ],
+   "Tuturor înseamnă fiecăruia.",
+   "🍎"
+  ],
+  [
+   "Ce înseamnă „a sublinia”?",
+   "a trage o linie sub cuvinte",
+   [
+    "a șterge cuvintele",
+    "a colora tot rândul",
+    "a rupe pagina"
+   ],
+   "Subliniem ușor, cu creionul.",
+   "✏️"
+  ],
+  [
+   "Ce cere cuvântul-întrebare „când”?",
+   "timpul",
+   [
+    "locul",
+    "un număr",
+    "cauza"
+   ],
+   "Când ne cere ziua sau ora.",
+   "🕐"
+  ],
+  [
+   "Ce cere cuvântul-întrebare „unde”?",
+   "locul",
+   [
+    "timpul",
+    "un număr",
+    "o culoare"
+   ],
+   "Unde ne cere locul.",
+   "📍"
+  ],
+  [
+   "Ce cer cuvintele-întrebare „câți” sau „cât”?",
+   "un număr",
+   [
+    "locul",
+    "timpul",
+    "cauza"
+   ],
+   "Câți copii? Cât a durat?",
+   "🔢"
+  ],
+  [
+   "Ce cere cuvântul-întrebare „de ce”?",
+   "cauza, adică motivul",
+   [
+    "locul",
+    "o culoare",
+    "un număr"
+   ],
+   "De ce? Pentru că…",
+   "🤔"
+  ],
+  [
+   "Ce cer cuvintele-întrebare „cum” sau „ce culoare”?",
+   "o însușire",
+   [
+    "un număr",
+    "locul",
+    "timpul"
+   ],
+   "Cum era? Ce culoare avea?",
+   "🎨"
+  ],
+  [
+   "Ce cer cuvintele „cu ce”, în „Cu ce au călătorit copiii?”?",
+   "mijlocul de călătorie",
+   [
+    "locul sosirii",
+    "ora plecării",
+    "numărul copiilor"
+   ],
+   "Cu trenul, cu autocarul…",
+   "🚆"
+  ],
+  [
+   "În textul „Excursia la stupină”, ce au vizitat copiii?",
+   "o stupină",
+   [
+    "o fermă de vaci",
+    "o grădină zoologică",
+    "o fabrică"
+   ],
+   "Ideea principală: vizita la stupină.",
+   "🐝"
+  ],
+  [
+   "În textul „Excursia la stupină”, cu ce au plecat copiii?",
+   "cu trenul",
+   [
+    "cu autocarul",
+    "cu mașina",
+    "pe jos"
+   ],
+   "„Copiii au plecat cu trenul…”",
+   "🚆"
+  ],
+  [
+   "În textul „Excursia la stupină”, la ce oră au plecat copiii?",
+   "la ora nouă",
+   [
+    "la ora opt",
+    "la ora zece",
+    "la ora trei"
+   ],
+   "„…cu trenul la ora nouă.”",
+   "🕘"
+  ],
+  [
+   "În textul „Excursia la stupină”, unde au coborât copiii?",
+   "în satul Valea Florilor",
+   [
+    "la cabana Poiana Mare",
+    "în orașul Brașov",
+    "în fața școlii"
+   ],
+   "„…au coborât în satul Valea Florilor.”",
+   "🌼"
+  ],
+  [
+   "În textul „Excursia la stupină”, cum se numea apicultorul?",
+   "domnul Pavel",
+   [
+    "domnul Popescu",
+    "domnul Andrei",
+    "domnul Mihai"
+   ],
+   "„Domnul Pavel, apicultorul…”",
+   "👨‍🌾"
+  ],
+  [
+   "În textul „Excursia la stupină”, câți stupi avea apicultorul?",
+   "douăzeci și patru",
+   [
+    "nouă",
+    "trei",
+    "patruzeci și doi"
+   ],
+   "Cauți rândul cu „stupi”.",
+   "🐝"
+  ],
+  [
+   "În textul „Excursia la stupină”, ce culoare aveau stupii?",
+   "galbeni",
+   [
+    "albi",
+    "verzi",
+    "roșii"
+   ],
+   "„…douăzeci și patru de stupi galbeni.”",
+   "🟨"
+  ],
+  [
+   "În textul „Excursia la stupină”, ce culoare aveau costumele copiilor?",
+   "albe",
+   [
+    "galbene",
+    "verzi",
+    "albastre"
+   ],
+   "„Copiii au primit costume albe…”",
+   "🥼"
+  ],
+  [
+   "În textul „Excursia la stupină”, ce fel de miere au primit copiii?",
+   "miere de tei",
+   [
+    "miere de salcâm",
+    "miere de flori",
+    "miere de mană"
+   ],
+   "„…un borcănel cu miere de tei.”",
+   "🍯"
+  ],
+  [
+   "În textul „Excursia la stupină”, în ce zi a fost excursia?",
+   "joi",
+   [
+    "sâmbătă",
+    "luni",
+    "vineri"
+   ],
+   "„Joi, clasa a treia B…”",
+   "📅"
+  ],
+  [
+   "Ce semn pui pe margine când știai deja informația?",
+   "bifa",
+   [
+    "plusul",
+    "semnul întrebării",
+    "semnul exclamării"
+   ],
+   "Bifa = știam deja.",
+   "✔️"
+  ],
+  [
+   "Ce semn pui pe margine când informația e nouă pentru tine?",
+   "plusul",
+   [
+    "bifa",
+    "semnul exclamării",
+    "punctul"
+   ],
+   "Plusul = informație nouă.",
+   "➕"
+  ],
+  [
+   "Ce semn pui pe margine când nu înțelegi ceva?",
+   "semnul întrebării",
+   [
+    "bifa",
+    "plusul",
+    "virgula"
+   ],
+   "Apoi întrebi.",
+   "❓"
+  ],
+  [
+   "Ce semn pui pe margine când o informație te surprinde?",
+   "semnul exclamării",
+   [
+    "bifa",
+    "plusul",
+    "linia"
+   ],
+   "Semnul exclamării = mă surprinde!",
+   "❗"
+  ],
+  [
+   "Adevărat sau fals? Ca să găsim un detaliu, citim tot textul de la capăt, de fiecare dată.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Căutăm doar rândul cu cuvântul care ne ajută.",
+   "🔍"
+  ],
+  [
+   "Textul: „Luni, Dan a plantat trei brazi în grădina bunicului. Apoi a udat florile cu un furtun verde.” Câți brazi a plantat Dan?",
+   "trei",
+   [
+    "doi",
+    "patru",
+    "cinci"
+   ],
+   "Caută în text cuvântul din întrebare și citește rândul acela.",
+   "🌲"
+  ],
+  [
+   "Textul: „Luni, Dan a plantat trei brazi în grădina bunicului. Apoi a udat florile cu un furtun verde.” Ce culoare avea furtunul?",
+   "verde",
+   [
+    "albastru",
+    "roșu",
+    "galben"
+   ],
+   "Caută în text cuvântul din întrebare și citește rândul acela.",
+   "🌲"
+  ],
+  [
+   "Textul: „Marți, la ora zece, Ioana a mers la bibliotecă. A împrumutat două cărți despre delfini.” La ce oră a mers Ioana la bibliotecă?",
+   "la ora zece",
+   [
+    "la ora două",
+    "la ora opt",
+    "textul nu spune"
+   ],
+   "Caută în text cuvântul din întrebare și citește rândul acela.",
+   "📚"
+  ],
+  [
+   "Textul: „Marți, la ora zece, Ioana a mers la bibliotecă. A împrumutat două cărți despre delfini.” Despre ce erau cărțile?",
+   "despre delfini",
+   [
+    "despre dinozauri",
+    "despre stele",
+    "despre munți"
+   ],
+   "Caută în text cuvântul din întrebare și citește rândul acela.",
+   "📚"
+  ],
+  [
+   "Textul: „Pisica Mița are blana albă și ochii verzi. Doarme toată ziua pe pernuța de lângă sobă.” Ce culoare au ochii Miței?",
+   "verzi",
+   [
+    "albaștri",
+    "albi",
+    "căprui"
+   ],
+   "Caută în text cuvântul din întrebare și citește rândul acela.",
+   "🐈"
+  ],
+  [
+   "Textul: „Sâmbătă, familia Popescu a plecat la mare cu trenul. Drumul a durat șase ore.” Cu ce au călătorit membrii familiei Popescu?",
+   "cu trenul",
+   [
+    "cu mașina",
+    "cu avionul",
+    "cu autocarul"
+   ],
+   "Caută în text cuvântul din întrebare și citește rândul acela.",
+   "🚆"
+  ],
+  [
+   "Textul: „Sâmbătă, familia Popescu a plecat la mare cu trenul. Drumul a durat șase ore.” Unde a plecat familia Popescu?",
+   "la mare",
+   [
+    "la munte",
+    "la bunici",
+    "la țară"
+   ],
+   "Caută în text cuvântul din întrebare și citește rândul acela.",
+   "🚆"
+  ],
+  [
+   "Textul: „Andrei are nouă ani. În ghiozdanul lui albastru poartă un penar cu cinci creioane colorate.” Ce culoare are ghiozdanul lui Andrei?",
+   "albastru",
+   [
+    "roșu",
+    "verde",
+    "negru"
+   ],
+   "Caută în text cuvântul din întrebare și citește rândul acela.",
+   "🎒"
+  ],
+  [
+   "Textul: „Vineri, elevii au plantat lalele în curtea școlii, ca să fie frumoasă la serbarea de 1 iunie.” Ce flori au plantat elevii?",
+   "lalele",
+   [
+    "trandafiri",
+    "ghiocei",
+    "margarete"
+   ],
+   "Caută în text cuvântul din întrebare și citește rândul acela.",
+   "🌷"
+  ],
+  [
+   "Textul: „Vineri, elevii au plantat lalele în curtea școlii, ca să fie frumoasă la serbarea de 1 iunie.” Unde au plantat elevii florile?",
+   "în curtea școlii",
+   [
+    "în parc",
+    "în grădina bunicii",
+    "pe balcon"
+   ],
+   "Caută în text cuvântul din întrebare și citește rândul acela.",
+   "🌷"
+  ],
+  [
+   "Textul: „Bunica a copt o plăcintă cu mere. A pus-o la răcit pe pervaz, la ora patru.” Unde a pus bunica plăcinta la răcit?",
+   "pe pervaz",
+   [
+    "pe masă",
+    "în frigider",
+    "pe balcon"
+   ],
+   "Caută în text cuvântul din întrebare și citește rândul acela.",
+   "🥧"
+  ],
+  [
+   "Textul: „Joi, Maria a mers la medic, pentru că o durea gâtul. Doctorița i-a dat un sirop de cireșe.” De ce a mers Maria la medic?",
+   "pentru că o durea gâtul",
+   [
+    "pentru că o durea burta",
+    "pentru că avea febră mare",
+    "textul nu spune"
+   ],
+   "Caută în text cuvântul din întrebare și citește rândul acela.",
+   "🩺"
+  ],
+  [
+   "Textul: „Joi, Maria a mers la medic, pentru că o durea gâtul. Doctorița i-a dat un sirop de cireșe.” Când a mers Maria la medic?",
+   "joi",
+   [
+    "vineri",
+    "marți",
+    "textul nu spune"
+   ],
+   "Caută în text cuvântul din întrebare și citește rândul acela.",
+   "🩺"
+  ],
+  [
+   "Textul: „În parc sunt patru bănci roșii și un lac cu rațe. Duminica, acolo cântă o fanfară.” Ce culoare au băncile din parc?",
+   "roșii",
+   [
+    "verzi",
+    "albastre",
+    "maro"
+   ],
+   "Caută în text cuvântul din întrebare și citește rândul acela.",
+   "🦆"
+  ],
+  [
+   "Textul: „În parc sunt patru bănci roșii și un lac cu rațe. Duminica, acolo cântă o fanfară.” Când cântă fanfara în parc?",
+   "duminica",
+   [
+    "sâmbăta",
+    "în fiecare zi",
+    "textul nu spune"
+   ],
+   "Caută în text cuvântul din întrebare și citește rândul acela.",
+   "🦆"
+  ],
+  [
+   "Textul: „Cățelul Azor are o zgardă albastră. Seara, Radu îl plimbă prin cartier timp de o jumătate de oră.” Ce culoare are zgarda lui Azor?",
+   "albastră",
+   [
+    "roșie",
+    "verde",
+    "neagră"
+   ],
+   "Caută în text cuvântul din întrebare și citește rândul acela.",
+   "🐕"
+  ],
+  [
+   "Textul: „Cățelul Azor are o zgardă albastră. Seara, Radu îl plimbă prin cartier timp de o jumătate de oră.” Cât durează plimbarea?",
+   "o jumătate de oră",
+   [
+    "o oră",
+    "două ore",
+    "zece minute"
+   ],
+   "Caută în text cuvântul din întrebare și citește rândul acela.",
+   "🐕"
+  ],
+  [
+   "Textul: „Clasa a doua a pregătit o serbare. Elevii au cântat cinci cântece și au recitat o poezie despre toamnă.” Despre ce era poezia recitată?",
+   "despre toamnă",
+   [
+    "despre iarnă",
+    "despre mama",
+    "despre școală"
+   ],
+   "Caută în text cuvântul din întrebare și citește rândul acela.",
+   "🎤"
+  ],
+  [
+   "Textul: „Pe 1 martie, Elena i-a dăruit mamei un mărțișor în formă de ghiocel. Mama l-a prins în piept.” Ce i-a dăruit Elena mamei?",
+   "un mărțișor",
+   [
+    "o felicitare",
+    "un buchet de flori",
+    "o carte"
+   ],
+   "Caută în text cuvântul din întrebare și citește rândul acela.",
+   "🌼"
+  ],
+  [
+   "Textul: „Pe 1 martie, Elena i-a dăruit mamei un mărțișor în formă de ghiocel. Mama l-a prins în piept.” Când i-a dăruit Elena mărțișorul?",
+   "pe 1 martie",
+   [
+    "pe 8 martie",
+    "pe 1 iunie",
+    "de Crăciun"
+   ],
+   "Caută în text cuvântul din întrebare și citește rândul acela.",
+   "🌼"
+  ],
+  [
+   "Textul: „Vulpea a ieșit din vizuină la apusul soarelui. A traversat pârâul pe un trunchi căzut.” Pe unde a traversat vulpea pârâul?",
+   "pe un trunchi căzut",
+   [
+    "pe un pod de piatră",
+    "înot",
+    "pe pietre"
+   ],
+   "Caută în text cuvântul din întrebare și citește rândul acela.",
+   "🦊"
+  ],
+  [
+   "Întrebarea „Când începe ora de muzică?” cere…",
+   "timpul",
+   [
+    "locul",
+    "o însușire",
+    "cauza"
+   ],
+   "Cuvântul-întrebare ne spune ce căutăm.",
+   "❓"
+  ],
+  [
+   "Întrebarea „Unde a pus Ana cheile?” cere…",
+   "locul",
+   [
+    "o însușire",
+    "cauza",
+    "timpul"
+   ],
+   "Cuvântul-întrebare ne spune ce căutăm.",
+   "❓"
+  ],
+  [
+   "Întrebarea „Câți elevi sunt în clasă?” cere…",
+   "un număr",
+   [
+    "o însușire",
+    "locul",
+    "timpul"
+   ],
+   "Cuvântul-întrebare ne spune ce căutăm.",
+   "❓"
+  ],
+  [
+   "Întrebarea „De ce a plâns copilul?” cere…",
+   "cauza",
+   [
+    "o însușire",
+    "locul",
+    "un număr"
+   ],
+   "Cuvântul-întrebare ne spune ce căutăm.",
+   "❓"
+  ],
+  [
+   "Întrebarea „Ce culoare are mașina?” cere…",
+   "o însușire",
+   [
+    "locul",
+    "timpul",
+    "cauza"
+   ],
+   "Cuvântul-întrebare ne spune ce căutăm.",
+   "❓"
+  ],
+  [
+   "Întrebarea „Cum era vremea în excursie?” cere…",
+   "o însușire",
+   [
+    "timpul",
+    "un număr",
+    "cauza"
+   ],
+   "Cuvântul-întrebare ne spune ce căutăm.",
+   "❓"
+  ],
+  [
+   "Întrebarea „În ce zi vine bunica?” cere…",
+   "timpul",
+   [
+    "o însușire",
+    "locul",
+    "cauza"
+   ],
+   "Cuvântul-întrebare ne spune ce căutăm.",
+   "❓"
+  ]
+ ],
+ "greu": [
+  [
+   "Întrebarea: „Câți copii au mers în excursia la munte?” Ce răspunzi?",
+   "textul nu spune",
+   [
+    "treizeci",
+    "douăzeci și patru",
+    "trei"
+   ],
+   "Textul nu dă numărul copiilor. Nu inventăm.",
+   "🚫"
+  ],
+  [
+   "Întrebarea: „Ce culoare avea autocarul?” (Excursia la munte). Ce răspunzi?",
+   "textul nu spune",
+   [
+    "verde",
+    "roșu",
+    "galben"
+   ],
+   "Textul nu spune culoarea autocarului.",
+   "🚫"
+  ],
+  [
+   "Întrebarea: „Câte albine erau într-un stup?” (Excursia la stupină). Ce răspunzi?",
+   "textul nu spune",
+   [
+    "douăzeci și patru",
+    "o mie",
+    "nouă"
+   ],
+   "Textul nu spune câte albine erau.",
+   "🚫"
+  ],
+  [
+   "În textul „Excursia la stupină”, copiii au plecat la ora nouă și au coborât după o oră. La ce oră au ajuns în sat?",
+   "la ora zece",
+   [
+    "la ora nouă",
+    "la ora unu",
+    "la ora opt"
+   ],
+   "Nouă plus o oră: ora zece.",
+   "🧩"
+  ],
+  [
+   "În textul „Excursia la munte”, autocarul a pornit la ora opt. Drumul a durat trei ore. La ce oră au ajuns la cabană?",
+   "la ora unsprezece",
+   [
+    "la ora opt",
+    "la ora trei",
+    "la ora zece"
+   ],
+   "Opt plus trei ore: ora unsprezece.",
+   "🧩"
+  ],
+  [
+   "De ce au primit copiii costume albe la stupină?",
+   "ca să nu fie înțepați",
+   [
+    "ca să fie frumoși în poze",
+    "ca să nu le fie frig",
+    "textul nu spune"
+   ],
+   "„…ca să nu fie înțepați.”",
+   "🐝"
+  ],
+  [
+   "Întrebarea: „Cu ce au călătorit copiii la stupină?” Un copil răspunde: „În satul Valea Florilor”. Ce a greșit?",
+   "a răspuns la întrebarea „unde”",
+   [
+    "a răspuns la întrebarea „când”",
+    "a răspuns corect",
+    "a răspuns la „câți”"
+   ],
+   "„Cu ce” cere mijlocul: cu trenul.",
+   "🤔"
+  ],
+  [
+   "Întrebarea: „La ce oră au plecat copiii la stupină?” Un copil răspunde „douăzeci și patru”. Ce capcană nu a ocolit?",
+   "numerele care seamănă",
+   [
+    "inventarea răspunsului",
+    "cuvântul „tuturor”",
+    "semnul exclamării"
+   ],
+   "24 este numărul stupilor, nu ora.",
+   "🪤"
+  ],
+  [
+   "Care este răspunsul cu o propoziție întreagă la „Cu ce au călătorit copiii?”?",
+   "Copiii au călătorit cu trenul.",
+   [
+    "Cu trenul.",
+    "Trenul.",
+    "Au plecat la ora nouă."
+   ],
+   "Folosim cuvintele din întrebare.",
+   "✍️"
+  ],
+  [
+   "Care este răspunsul cu o propoziție întreagă la „Unde are loc târgul?”?",
+   "Târgul are loc în curtea școlii.",
+   [
+    "În curte.",
+    "Curtea școlii.",
+    "Târgul începe la ora zece."
+   ],
+   "Răspunsul se înțelege și fără întrebare.",
+   "✍️"
+  ],
+  [
+   "Afișul: „Târgul de toamnă. Sâmbătă, 12 octombrie, de la ora 10, în curtea școlii.” La ce oră începe târgul?",
+   "la ora 10",
+   [
+    "la ora 12",
+    "sâmbătă",
+    "în octombrie"
+   ],
+   "12 e ziua, nu ora.",
+   "🕙"
+  ],
+  [
+   "Afișul: „Târgul de toamnă. Sâmbătă, 12 octombrie, de la ora 10, în curtea școlii.” În ce lună este târgul?",
+   "octombrie",
+   [
+    "septembrie",
+    "noiembrie",
+    "textul nu spune"
+   ],
+   "„…12 octombrie…”",
+   "🍂"
+  ],
+  [
+   "Afișul spune: „Banii strânși merg la biblioteca școlii.” Pentru ce se strâng bani la târg?",
+   "pentru biblioteca școlii",
+   [
+    "pentru o excursie la munte",
+    "pentru o petrecere",
+    "textul nu spune"
+   ],
+   "Cauți rândul cu „banii”.",
+   "📚"
+  ],
+  [
+   "Afișul: „Prăjituri și jucării făcute de elevi.” Cine a făcut prăjiturile?",
+   "elevii",
+   [
+    "părinții",
+    "bucătarul școlii",
+    "textul nu spune"
+   ],
+   "„…făcute de elevi.”",
+   "🧁"
+  ],
+  [
+   "Care detaliu din „Excursia la stupină” ar primi semnul exclamării, pentru că surprinde?",
+   "albinele lucrătoare trăiesc vara doar câteva săptămâni",
+   [
+    "copiii au plecat cu trenul",
+    "excursia a fost joi",
+    "domnul Pavel era apicultor"
+   ],
+   "E o informație care ne surprinde.",
+   "❗"
+  ],
+  [
+   "Care este ideea principală a textului „Excursia la stupină”?",
+   "clasa a vizitat o stupină",
+   [
+    "stupii erau galbeni",
+    "mierea era de tei",
+    "trenul a plecat la nouă"
+   ],
+   "Restul sunt detalii.",
+   "💡"
+  ],
+  [
+   "Întrebarea: „Când au privit copiii stelele?” Ce răspuns e corect?",
+   "seara",
+   [
+    "sâmbătă dimineața",
+    "după trei ore de mers",
+    "la ora opt"
+   ],
+   "„Seara, au privit stelele…”",
+   "🌙"
+  ],
+  [
+   "Întrebarea: „Unde au ajuns copiii după trei ore?” Ce răspuns e corect?",
+   "la cabană",
+   [
+    "în fața școlii, la autocar",
+    "acasă, la părinți",
+    "la stupina domnului Pavel"
+   ],
+   "„…au ajuns la cabana Poiana Mare.”",
+   "🏠"
+  ],
+  [
+   "Ce detaliu NU apare în „Excursia la munte”?",
+   "culoarea autocarului",
+   [
+    "ora plecării",
+    "numele cabanei",
+    "culoarea acoperișului"
+   ],
+   "Textul nu spune ce culoare avea autocarul.",
+   "🚌"
+  ],
+  [
+   "Ce detaliu NU apare în „Excursia la stupină”?",
+   "numele trenului",
+   [
+    "ora plecării",
+    "numele satului",
+    "culoarea stupilor"
+   ],
+   "Textul nu spune numele trenului.",
+   "🚆"
+  ],
+  [
+   "Ce număr din „Excursia la stupină” arată ora?",
+   "nouă",
+   [
+    "douăzeci și patru",
+    "trei",
+    "unu"
+   ],
+   "„…la ora nouă.”",
+   "🕘"
+  ],
+  [
+   "Ce număr din „Excursia la stupină” arată câți stupi erau?",
+   "douăzeci și patru",
+   [
+    "nouă",
+    "trei",
+    "o oră"
+   ],
+   "„…douăzeci și patru de stupi galbeni.”",
+   "🐝"
+  ],
+  [
+   "Ce număr din „Excursia la munte” arată cât a durat drumul?",
+   "trei",
+   [
+    "opt",
+    "unu",
+    "zece"
+   ],
+   "„După trei ore…”",
+   "⏳"
+  ],
+  [
+   "Câte detalii despre timp găsești în „Sâmbătă, la ora opt, autocarul a pornit”?",
+   "două",
+   [
+    "unul",
+    "trei",
+    "niciunul"
+   ],
+   "Sâmbătă și ora opt.",
+   "🕗"
+  ],
+  [
+   "Câte detalii despre culoare găsești în „Cabana avea acoperiș verde, uși maro și o fântână”?",
+   "două",
+   [
+    "unul",
+    "trei",
+    "patru"
+   ],
+   "Verde și maro.",
+   "🎨"
+  ],
+  [
+   "Ce mai poți afla din „Afișul: sâmbătă, de la ora 10, în curtea școlii”, pentru mama?",
+   "ziua, ora și locul",
+   [
+    "doar ziua",
+    "doar locul",
+    "prețul prăjiturilor"
+   ],
+   "Trei detalii dintr-o privire.",
+   "📋"
+  ],
+  [
+   "Ce detaliu lipsește din afișul: „Târgul de toamnă. Sâmbătă, în curtea școlii.”?",
+   "ora",
+   [
+    "ziua",
+    "locul",
+    "numele târgului"
+   ],
+   "Afișul nu spune ora.",
+   "🕙"
+  ],
+  [
+   "Adevărat sau fals? Uneori un detaliu se află din două rânduri ale textului.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "De exemplu, ora sosirii din ora plecării și durată.",
+   "🧩"
+  ],
+  [
+   "Textul: „Ana a citit 12 pagini luni și 8 pagini marți.” Câte pagini a citit Ana în cele două zile?",
+   "douăzeci",
+   [
+    "doisprezece",
+    "opt",
+    "patru"
+   ],
+   "12 + 8 = 20.",
+   "🧩"
+  ],
+  [
+   "Textul: „Lecția a început la ora nouă. După o oră a sunat de pauză.” La ce oră a sunat de pauză?",
+   "la ora zece",
+   [
+    "la ora nouă",
+    "la ora unu",
+    "la ora opt"
+   ],
+   "Nouă plus o oră: zece.",
+   "🧩"
+  ],
+  [
+   "Textul: „Excursia a ținut de vineri până duminică.” Câte zile a ținut excursia?",
+   "trei",
+   [
+    "două",
+    "una",
+    "patru"
+   ],
+   "Vineri, sâmbătă, duminică: trei zile.",
+   "🧩"
+  ],
+  [
+   "Textul: „Mama a cumpărat 10 ouă. A folosit 4 la prăjitură.” Câte ouă i-au rămas mamei?",
+   "șase",
+   [
+    "patru",
+    "zece",
+    "paisprezece"
+   ],
+   "10 − 4 = 6.",
+   "🧩"
+  ],
+  [
+   "Textul: „Copiii au plecat la ora opt. Drumul a durat două ore.” La ce oră au ajuns copiii?",
+   "la ora zece",
+   [
+    "la ora opt",
+    "la ora două",
+    "la ora șase"
+   ],
+   "Opt plus două ore: ora zece.",
+   "🧩"
+  ],
+  [
+   "Textul: „Mihai a plecat de acasă la ora șapte. A mers pe jos o oră până la școală.” La ce oră a ajuns Mihai la școală?",
+   "la ora opt",
+   [
+    "la ora șapte",
+    "la ora unu",
+    "la ora nouă"
+   ],
+   "Șapte plus o oră: ora opt.",
+   "🧩"
+  ],
+  [
+   "Textul: „Filmul a început la ora cinci și a durat două ore.” La ce oră s-a terminat filmul?",
+   "la ora șapte",
+   [
+    "la ora cinci",
+    "la ora două",
+    "la ora trei"
+   ],
+   "Cinci plus două ore: ora șapte.",
+   "🧩"
+  ],
+  [
+   "Textul: „Ana avea zece timbre. A primit de la bunicul încă cinci.” Câte timbre are acum Ana?",
+   "cincisprezece",
+   [
+    "zece",
+    "cinci",
+    "douăzeci"
+   ],
+   "Zece plus cinci: cincisprezece.",
+   "🧩"
+  ],
+  [
+   "Textul: „În coș erau opt mere. Radu a mâncat două.” Câte mere au rămas în coș?",
+   "șase",
+   [
+    "opt",
+    "două",
+    "zece"
+   ],
+   "Opt minus două: șase.",
+   "🧩"
+  ],
+  [
+   "Textul: „Tabăra a început luni și a ținut trei zile.” În ce zi s-a terminat tabăra?",
+   "miercuri",
+   [
+    "luni",
+    "joi",
+    "marți"
+   ],
+   "Luni, marți, miercuri: trei zile.",
+   "🧩"
+  ],
+  [
+   "Textul: „Dana este cu doi ani mai mare decât fratele ei. Fratele are șapte ani.” Câți ani are Dana?",
+   "nouă",
+   [
+    "șapte",
+    "doi",
+    "cinci"
+   ],
+   "Șapte plus doi: nouă.",
+   "🧩"
+  ],
+  [
+   "Textul: „Trenul a plecat la ora nouă. A ajuns în oraș după trei ore.” La ce oră a ajuns trenul în oraș?",
+   "la ora douăsprezece",
+   [
+    "la ora nouă",
+    "la ora trei",
+    "la ora șase"
+   ],
+   "Nouă plus trei ore: ora douăsprezece.",
+   "🧩"
+  ],
+  [
+   "Textul: „Luni, Dan a plantat trei brazi în grădina bunicului.” Câți ani are Dan?",
+   "textul nu spune",
+   [
+    "trei ani",
+    "nouă ani",
+    "zece ani împliniți"
+   ],
+   "Textul nu dă această informație. Nu ghicim și nu inventăm.",
+   "🚫"
+  ],
+  [
+   "Textul: „Marți, la ora zece, Ioana a mers la bibliotecă.” Cu ce a mers Ioana la bibliotecă?",
+   "textul nu spune",
+   [
+    "cu autobuzul școlii",
+    "pe jos",
+    "cu bicicleta"
+   ],
+   "Textul nu dă această informație. Nu ghicim și nu inventăm.",
+   "🚫"
+  ],
+  [
+   "Textul: „Pisica Mița are blana albă și ochii verzi.” Câți ani are pisica Mița?",
+   "textul nu spune",
+   [
+    "doi ani",
+    "un an",
+    "cinci ani și jumătate"
+   ],
+   "Textul nu dă această informație. Nu ghicim și nu inventăm.",
+   "🚫"
+  ],
+  [
+   "Textul: „Sâmbătă, familia Popescu a plecat la mare cu trenul.” La ce oră a plecat trenul?",
+   "textul nu spune",
+   [
+    "la ora opt",
+    "sâmbătă dimineața, devreme",
+    "la ora șase"
+   ],
+   "Textul nu dă această informație. Nu ghicim și nu inventăm.",
+   "🚫"
+  ],
+  [
+   "Textul: „În parc sunt patru bănci roșii și un lac cu rațe.” Câte rațe sunt pe lac?",
+   "textul nu spune",
+   [
+    "patru rațe",
+    "zece rațe și doi boboci",
+    "o rață"
+   ],
+   "Textul nu dă această informație. Nu ghicim și nu inventăm.",
+   "🚫"
+  ],
+  [
+   "Textul: „Bunica a copt o plăcintă cu mere.” Câte mere a pus bunica în plăcintă?",
+   "textul nu spune",
+   [
+    "cinci mere roșii și mari",
+    "zece mere",
+    "un măr"
+   ],
+   "Textul nu dă această informație. Nu ghicim și nu inventăm.",
+   "🚫"
+  ],
+  [
+   "Textul: „Cățelul Azor are o zgardă albastră.” Ce rasă este cățelul Azor?",
+   "textul nu spune",
+   [
+    "ciobănesc românesc de munte",
+    "pechinez",
+    "dalmațian"
+   ],
+   "Textul nu dă această informație. Nu ghicim și nu inventăm.",
+   "🚫"
+  ],
+  [
+   "Textul: „Clasa a doua a pregătit o serbare cu cinci cântece.” În ce zi a fost serbarea?",
+   "textul nu spune",
+   [
+    "vineri",
+    "duminică, la ora cinci",
+    "luni"
+   ],
+   "Textul nu dă această informație. Nu ghicim și nu inventăm.",
+   "🚫"
+  ],
+  [
+   "Vrei să afli ora la care începe filmul. Ce cuvânt-întrebare folosești?",
+   "la ce oră",
+   [
+    "unde",
+    "de ce",
+    "câți"
+   ],
+   "Cuvântul-întrebare arată ce fel de informație căutăm.",
+   "❓"
+  ],
+  [
+   "Vrei să afli locul unde a fost găsit cățelul. Ce cuvânt-întrebare folosești?",
+   "unde",
+   [
+    "când",
+    "câte",
+    "de ce"
+   ],
+   "Cuvântul-întrebare arată ce fel de informație căutăm.",
+   "❓"
+  ],
+  [
+   "Vrei să afli motivul pentru care a întârziat Mihai. Ce cuvânt-întrebare folosești?",
+   "de ce",
+   [
+    "unde",
+    "când",
+    "câți"
+   ],
+   "Cuvântul-întrebare arată ce fel de informație căutăm.",
+   "❓"
+  ],
+  [
+   "Vrei să afli numărul de pagini ale cărții. Ce cuvânt-întrebare folosești?",
+   "câte",
+   [
+    "unde",
+    "de ce",
+    "cum"
+   ],
+   "Cuvântul-întrebare arată ce fel de informație căutăm.",
+   "❓"
+  ],
+  [
+   "Vrei să afli cum arăta cabana. Ce cuvânt-întrebare folosești?",
+   "cum",
+   [
+    "câte",
+    "unde",
+    "când"
+   ],
+   "Cuvântul-întrebare arată ce fel de informație căutăm.",
+   "❓"
+  ],
+  [
+   "Vrei să afli cu ce a venit bunicul. Ce cuvinte-întrebare folosești?",
+   "cu ce",
+   [
+    "unde",
+    "când",
+    "câți"
+   ],
+   "Cuvântul-întrebare arată ce fel de informație căutăm.",
+   "❓"
+  ]
+ ]
+}
