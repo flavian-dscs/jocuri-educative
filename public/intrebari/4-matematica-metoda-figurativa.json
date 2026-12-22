@@ -1,0 +1,1882 @@
+{
+ "id": "4-matematica-metoda-figurativa",
+ "titlu": "Probleme: metoda reprezentării grafice",
+ "clasa": 4,
+ "materie": "matematica",
+ "usor": [
+  [
+   "Un segment înseamnă 81. Cât înseamnă 2 segmente egale?",
+   "162",
+   [
+    "83",
+    "243",
+    "163"
+   ],
+   "81 × 2 = 162.",
+   "📏"
+  ],
+  [
+   "Două clase au strâns împreună 570 de kilograme de hârtie. Prima clasă are cu 30 mai mult. Cât are a doua clasă?",
+   "270",
+   [
+    "300",
+    "540",
+    "285"
+   ],
+   "Scoatem bucata în plus: 570 − 30 = 540; 540 : 2 = 270.",
+   "📏"
+  ],
+  [
+   "Numărul mic este 79, iar cel mare are cu 45 mai mult. Care este suma lor?",
+   "203",
+   [
+    "124",
+    "158",
+    "248"
+   ],
+   "Mare: 79 + 45 = 124; suma: 79 + 124 = 203.",
+   "➕"
+  ],
+  [
+   "Suma a două numere este 90. Unul este de 2 ori mai mare decât celălalt. Care este numărul mare?",
+   "60",
+   [
+    "30",
+    "88",
+    "45"
+   ],
+   "Numărul mic: 90 : 3 = 30; mare: 30 × 2 = 60.",
+   "📏"
+  ],
+  [
+   "Două clase au strâns împreună 560 de kilograme de hârtie. Prima clasă are cu 80 mai mult. Cât are a doua clasă?",
+   "240",
+   [
+    "320",
+    "480",
+    "280"
+   ],
+   "Scoatem bucata în plus: 560 − 80 = 480; 480 : 2 = 240.",
+   "📏"
+  ],
+  [
+   "Doi frați au strâns împreună 450 de lei. Primul are cu 50 mai mult. Cât are al doilea?",
+   "200",
+   [
+    "250",
+    "400",
+    "225"
+   ],
+   "Scoatem bucata în plus: 450 − 50 = 400; 400 : 2 = 200.",
+   "📏"
+  ],
+  [
+   "Suma a două numere este 80. Unul este de 3 ori mai mare decât celălalt. Care este numărul mare?",
+   "60",
+   [
+    "20",
+    "77",
+    "63"
+   ],
+   "Numărul mic: 80 : 4 = 20; mare: 20 × 3 = 60.",
+   "📏"
+  ],
+  [
+   "Diferența a două numere ne spune…",
+   "cu cât e mai mare unul",
+   [
+    "totul, împreună",
+    "de câte ori e mai mare",
+    "câte segmente avem"
+   ],
+   "Diferența = cât are în plus numărul mare.",
+   "➖"
+  ],
+  [
+   "Suma a două numere este 168. Unul este de 3 ori mai mare decât celălalt. Care este numărul mare?",
+   "126",
+   [
+    "42",
+    "165",
+    "56"
+   ],
+   "Numărul mic: 168 : 4 = 42; mare: 42 × 3 = 126.",
+   "📏"
+  ],
+  [
+   "Suma a două numere este 172. Un număr este de 3 ori mai mare decât celălalt. Care este numărul mic?",
+   "43",
+   [
+    "44",
+    "129",
+    "169"
+   ],
+   "3 + 1 = 4 segmente; 172 : 4 = 43.",
+   "📏"
+  ],
+  [
+   "Primul pas la rezolvarea unei probleme este…",
+   "să citim atent ce se dă și ce se cere",
+   [
+    "să desenăm orice",
+    "să calculăm direct",
+    "să scriem răspunsul"
+   ],
+   "Apoi desenăm, rezolvăm și verificăm.",
+   "📖"
+  ],
+  [
+   "Un segment înseamnă 54. Cât înseamnă 2 segmente egale?",
+   "108",
+   [
+    "56",
+    "162",
+    "109"
+   ],
+   "54 × 2 = 108.",
+   "📏"
+  ],
+  [
+   "Suma a două numere este 220. Unul este de 4 ori mai mare decât celălalt. Care este numărul mare?",
+   "176",
+   [
+    "44",
+    "216",
+    "55"
+   ],
+   "Numărul mic: 220 : 5 = 44; mare: 44 × 4 = 176.",
+   "📏"
+  ],
+  [
+   "Un număr este de 7 ori mai mare decât altul. Câte segmente unitate desenăm pentru el?",
+   "7",
+   [
+    "8",
+    "6",
+    "1"
+   ],
+   "De 7 ori mai mare înseamnă 7 segmente egale cu unitatea.",
+   "📏"
+  ],
+  [
+   "Suma a două numere este 185. Unul este de 4 ori mai mare decât celălalt. Care este numărul mare?",
+   "148",
+   [
+    "37",
+    "181",
+    "152"
+   ],
+   "Numărul mic: 185 : 5 = 37; mare: 37 × 4 = 148.",
+   "📏"
+  ],
+  [
+   "Suma a două numere este 85. Un număr este de 4 ori mai mare decât celălalt. Care este numărul mic?",
+   "17",
+   [
+    "18",
+    "68",
+    "81"
+   ],
+   "4 + 1 = 5 segmente; 85 : 5 = 17.",
+   "📏"
+  ],
+  [
+   "Două numere: unul are un segment, celălalt 5 segmente egale. Câte segmente egale sunt în total?",
+   "6",
+   [
+    "5",
+    "7",
+    "10"
+   ],
+   "1 + 5 = 6 segmente egale.",
+   "📏"
+  ],
+  [
+   "Suma a două numere este 80. Un număr este de 3 ori mai mare decât celălalt. Care este numărul mic?",
+   "20",
+   [
+    "21",
+    "60",
+    "77"
+   ],
+   "3 + 1 = 4 segmente; 80 : 4 = 20.",
+   "📏"
+  ],
+  [
+   "Suma a două numere este 40. Un număr este de 3 ori mai mare decât celălalt. Care este numărul mic?",
+   "10",
+   [
+    "11",
+    "30",
+    "37"
+   ],
+   "3 + 1 = 4 segmente; 40 : 4 = 10.",
+   "📏"
+  ],
+  [
+   "Suma a două numere este 125. Un număr este de 4 ori mai mare decât celălalt. Care este numărul mic?",
+   "25",
+   [
+    "26",
+    "100",
+    "121"
+   ],
+   "4 + 1 = 5 segmente; 125 : 5 = 25.",
+   "📏"
+  ],
+  [
+   "Un număr este de 2 ori mai mare decât altul. Câte segmente unitate desenăm pentru el?",
+   "2",
+   [
+    "3",
+    "1",
+    "4"
+   ],
+   "De 2 ori mai mare înseamnă 2 segmente egale cu unitatea.",
+   "📏"
+  ],
+  [
+   "Doi frați au strâns împreună 440 de lei. Primul are cu 20 mai mult. Cât are al doilea?",
+   "210",
+   [
+    "230",
+    "420",
+    "220"
+   ],
+   "Scoatem bucata în plus: 440 − 20 = 420; 420 : 2 = 210.",
+   "📏"
+  ],
+  [
+   "Un segment înseamnă 22. Cât înseamnă 4 segmente egale?",
+   "88",
+   [
+    "26",
+    "110",
+    "66"
+   ],
+   "22 × 4 = 88.",
+   "📏"
+  ],
+  [
+   "Doi frați au strâns împreună 240 de lei. Primul are cu 80 mai mult. Cât are al doilea?",
+   "80",
+   [
+    "160",
+    "120",
+    "81"
+   ],
+   "Scoatem bucata în plus: 240 − 80 = 160; 160 : 2 = 80.",
+   "📏"
+  ],
+  [
+   "Numărul mic este 61, iar cel mare are cu 15 mai mult. Care este suma lor?",
+   "137",
+   [
+    "76",
+    "122",
+    "152"
+   ],
+   "Mare: 61 + 15 = 76; suma: 61 + 76 = 137.",
+   "➕"
+  ],
+  [
+   "Suma a două numere este 117. Un număr este de 2 ori mai mare decât celălalt. Care este numărul mic?",
+   "39",
+   [
+    "40",
+    "78",
+    "115"
+   ],
+   "2 + 1 = 3 segmente; 117 : 3 = 39.",
+   "📏"
+  ],
+  [
+   "Segmentul unitate îl primește numărul…",
+   "cel mai mic",
+   [
+    "cel mai mare",
+    "oricare",
+    "suma"
+   ],
+   "Celelalte numere se desenează din segmente unitate.",
+   "📏"
+  ],
+  [
+   "Doi frați au strâns împreună 170 de lei. Primul are cu 50 mai mult. Cât are al doilea?",
+   "60",
+   [
+    "110",
+    "120",
+    "85"
+   ],
+   "Scoatem bucata în plus: 170 − 50 = 120; 120 : 2 = 60.",
+   "📏"
+  ],
+  [
+   "Triplul unui număr are…",
+   "3 segmente unitate",
+   [
+    "1 segment unitate",
+    "2 segmente unitate",
+    "4 segmente unitate"
+   ],
+   "Triplul înseamnă de 3 ori.",
+   "3️⃣"
+  ],
+  [
+   "Suma a două numere este 250. Unul este de 4 ori mai mare decât celălalt. Care este numărul mare?",
+   "200",
+   [
+    "50",
+    "246",
+    "204"
+   ],
+   "Numărul mic: 250 : 5 = 50; mare: 50 × 4 = 200.",
+   "📏"
+  ],
+  [
+   "Două numere: unul are un segment, celălalt 6 segmente egale. Câte segmente egale sunt în total?",
+   "7",
+   [
+    "6",
+    "8",
+    "12"
+   ],
+   "1 + 6 = 7 segmente egale.",
+   "📏"
+  ],
+  [
+   "Două rafturi au împreună 220 de cărți. Primul raft are cu 60 mai mult. Cât are al doilea raft?",
+   "80",
+   [
+    "140",
+    "160",
+    "110"
+   ],
+   "Scoatem bucata în plus: 220 − 60 = 160; 160 : 2 = 80.",
+   "📏"
+  ],
+  [
+   "Doi frați au strâns împreună 550 de lei. Primul are cu 70 mai mult. Cât are al doilea?",
+   "240",
+   [
+    "310",
+    "480",
+    "275"
+   ],
+   "Scoatem bucata în plus: 550 − 70 = 480; 480 : 2 = 240.",
+   "📏"
+  ],
+  [
+   "Un segment înseamnă 85. Cât înseamnă 3 segmente egale?",
+   "255",
+   [
+    "88",
+    "340",
+    "170"
+   ],
+   "85 × 3 = 255.",
+   "📏"
+  ],
+  [
+   "Două rafturi au împreună 240 de cărți. Primul raft are cu 60 mai mult. Cât are al doilea raft?",
+   "90",
+   [
+    "150",
+    "180",
+    "120"
+   ],
+   "Scoatem bucata în plus: 240 − 60 = 180; 180 : 2 = 90.",
+   "📏"
+  ],
+  [
+   "Suma a două numere este 87. Unul este de 2 ori mai mare decât celălalt. Care este numărul mare?",
+   "58",
+   [
+    "29",
+    "85",
+    "60"
+   ],
+   "Numărul mic: 87 : 3 = 29; mare: 29 × 2 = 58.",
+   "📏"
+  ],
+  [
+   "Suma a două numere înseamnă…",
+   "totul, împreună",
+   [
+    "cu cât e mai mare unul",
+    "de câte ori e mai mare",
+    "jumătatea lor"
+   ],
+   "Suma = numerele adunate.",
+   "➕"
+  ],
+  [
+   "Suma a două numere este 210. Un număr este de 4 ori mai mare decât celălalt. Care este numărul mic?",
+   "42",
+   [
+    "43",
+    "168",
+    "206"
+   ],
+   "4 + 1 = 5 segmente; 210 : 5 = 42.",
+   "📏"
+  ],
+  [
+   "Un număr este de 5 ori mai mare decât altul. Câte segmente unitate desenăm pentru el?",
+   "5",
+   [
+    "6",
+    "4",
+    "1"
+   ],
+   "De 5 ori mai mare înseamnă 5 segmente egale cu unitatea.",
+   "📏"
+  ],
+  [
+   "Doi copii au împreună 170 de abțibilduri. Ana are cu 10 mai mult. Cât are Ion?",
+   "80",
+   [
+    "90",
+    "160",
+    "85"
+   ],
+   "Scoatem bucata în plus: 170 − 10 = 160; 160 : 2 = 80.",
+   "📏"
+  ],
+  [
+   "Numărul mic este 34, iar cel mare are cu 30 mai mult. Care este suma lor?",
+   "98",
+   [
+    "64",
+    "68",
+    "128"
+   ],
+   "Mare: 34 + 30 = 64; suma: 34 + 64 = 98.",
+   "➕"
+  ],
+  [
+   "Un segment înseamnă 11. Cât înseamnă 2 segmente egale?",
+   "22",
+   [
+    "13",
+    "33",
+    "23"
+   ],
+   "11 × 2 = 22.",
+   "📏"
+  ],
+  [
+   "Un număr este cu 15 mai mare decât altul. Ce desenăm pentru el?",
+   "un segment la fel și o bucată de 15",
+   [
+    "15 segmente",
+    "un segment mai scurt",
+    "doar o bucată de 15"
+   ],
+   "Are cât celălalt și încă 15.",
+   "📏"
+  ],
+  [
+   "Dublul unui număr are…",
+   "2 segmente unitate",
+   [
+    "1 segment unitate",
+    "3 segmente unitate",
+    "jumătate de segment"
+   ],
+   "Dublul înseamnă de 2 ori.",
+   "2️⃣"
+  ],
+  [
+   "Doi copii au împreună 780 de abțibilduri. Ana are cu 80 mai mult. Cât are Ion?",
+   "350",
+   [
+    "430",
+    "700",
+    "390"
+   ],
+   "Scoatem bucata în plus: 780 − 80 = 700; 700 : 2 = 350.",
+   "📏"
+  ],
+  [
+   "Un segment înseamnă 27. Cât înseamnă 3 segmente egale?",
+   "81",
+   [
+    "30",
+    "108",
+    "54"
+   ],
+   "27 × 3 = 81.",
+   "📏"
+  ],
+  [
+   "Numărul mic este 18, iar cel mare are cu 35 mai mult. Care este suma lor?",
+   "71",
+   [
+    "53",
+    "36",
+    "106"
+   ],
+   "Mare: 18 + 35 = 53; suma: 18 + 53 = 71.",
+   "➕"
+  ],
+  [
+   "Suma a două numere este 174. Un număr este de 2 ori mai mare decât celălalt. Care este numărul mic?",
+   "58",
+   [
+    "87",
+    "116",
+    "172"
+   ],
+   "2 + 1 = 3 segmente; 174 : 3 = 58.",
+   "📏"
+  ],
+  [
+   "Doi copii au împreună 660 de abțibilduri. Ana are cu 20 mai mult. Cât are Ion?",
+   "320",
+   [
+    "340",
+    "640",
+    "330"
+   ],
+   "Scoatem bucata în plus: 660 − 20 = 640; 640 : 2 = 320.",
+   "📏"
+  ],
+  [
+   "Două numere: unul are un segment, celălalt 2 segmente egale. Câte segmente egale sunt în total?",
+   "3",
+   [
+    "2",
+    "4",
+    "5"
+   ],
+   "1 + 2 = 3 segmente egale.",
+   "📏"
+  ],
+  [
+   "„O treime din” se desenează la fel ca…",
+   "de 3 ori mai puțin",
+   [
+    "de 3 ori mai mult",
+    "cu 3 mai puțin",
+    "cu 3 mai mult"
+   ],
+   "Numărul mic are un segment, cel mare trei.",
+   "📏"
+  ],
+  [
+   "La final, verificăm…",
+   "toate condițiile problemei",
+   [
+    "doar suma",
+    "doar desenul",
+    "nimic"
+   ],
+   "Rezultatele trebuie să se potrivească cu tot enunțul.",
+   "✔️"
+  ],
+  [
+   "Numărul mic este 82, iar cel mare are cu 10 mai mult. Care este suma lor?",
+   "174",
+   [
+    "92",
+    "164",
+    "184"
+   ],
+   "Mare: 82 + 10 = 92; suma: 82 + 92 = 174.",
+   "➕"
+  ],
+  [
+   "Suma a două numere este 40. Unul este de 3 ori mai mare decât celălalt. Care este numărul mare?",
+   "30",
+   [
+    "10",
+    "37",
+    "33"
+   ],
+   "Numărul mic: 40 : 4 = 10; mare: 10 × 3 = 30.",
+   "📏"
+  ],
+  [
+   "Suma a două numere este 260. Un număr este de 4 ori mai mare decât celălalt. Care este numărul mic?",
+   "52",
+   [
+    "65",
+    "208",
+    "256"
+   ],
+   "4 + 1 = 5 segmente; 260 : 5 = 52.",
+   "📏"
+  ],
+  [
+   "Un număr este de 6 ori mai mare decât altul. Câte segmente unitate desenăm pentru el?",
+   "6",
+   [
+    "7",
+    "5",
+    "1"
+   ],
+   "De 6 ori mai mare înseamnă 6 segmente egale cu unitatea.",
+   "📏"
+  ],
+  [
+   "Suma a două numere este 188. Un număr este de 3 ori mai mare decât celălalt. Care este numărul mic?",
+   "47",
+   [
+    "48",
+    "141",
+    "185"
+   ],
+   "3 + 1 = 4 segmente; 188 : 4 = 47.",
+   "📏"
+  ]
+ ],
+ "normal": [
+  [
+   "Suma a două numere este 452, iar diferența lor 60. Care este numărul mic?",
+   "196",
+   [
+    "256",
+    "392",
+    "226"
+   ],
+   "(452 − 60) : 2 = 196.",
+   "📏"
+  ],
+  [
+   "Suma a două numere este 664, iar diferența lor 150. Care este numărul mare?",
+   "407",
+   [
+    "257",
+    "514",
+    "332"
+   ],
+   "Mic: (664 − 150) : 2 = 257; mare: 257 + 150 = 407.",
+   "📏"
+  ],
+  [
+   "Un număr este de 5 ori mai mare decât altul și cu 712 mai mare. Care este numărul mic?",
+   "178",
+   [
+    "179",
+    "712",
+    "890"
+   ],
+   "Diferența are 5 − 1 = 4 segmente: 712 : 4 = 178.",
+   "📏"
+  ],
+  [
+   "Un număr este de 4 ori mai mare decât altul și cu 273 mai mare. Care este numărul mic?",
+   "91",
+   [
+    "92",
+    "273",
+    "364"
+   ],
+   "Diferența are 4 − 1 = 3 segmente: 273 : 3 = 91.",
+   "📏"
+  ],
+  [
+   "Suma a două numere este 352, iar diferența lor 70. Care este numărul mic?",
+   "141",
+   [
+    "211",
+    "282",
+    "176"
+   ],
+   "(352 − 70) : 2 = 141.",
+   "📏"
+  ],
+  [
+   "Suma a două numere este 468. Unul este o cincime din celălalt. Care este numărul mic?",
+   "78",
+   [
+    "390",
+    "79",
+    "77"
+   ],
+   "Mic: 1 segment, mare: 5; 468 : 6 = 78.",
+   "📏"
+  ],
+  [
+   "Suma a două numere este 620, iar diferența lor 230. Care este numărul mare?",
+   "425",
+   [
+    "195",
+    "390",
+    "310"
+   ],
+   "Mic: (620 − 230) : 2 = 195; mare: 195 + 230 = 425.",
+   "📏"
+  ],
+  [
+   "Suma a două numere este 276. Unul este jumătate din celălalt. Care este numărul mic?",
+   "92",
+   [
+    "184",
+    "138",
+    "93"
+   ],
+   "Mic: 1 segment, mare: 2; 276 : 3 = 92.",
+   "📏"
+  ],
+  [
+   "Un număr este de 3 ori mai mare decât altul și cu 362 mai mare. Care este numărul mic?",
+   "181",
+   [
+    "182",
+    "362",
+    "543"
+   ],
+   "Diferența are 3 − 1 = 2 segmente: 362 : 2 = 181.",
+   "📏"
+  ],
+  [
+   "Sala mare are de 4 ori mai multe locuri decât sala mică, adică cu 435 mai multe. Câte locuri are sala mare?",
+   "580",
+   [
+    "435",
+    "145",
+    "584"
+   ],
+   "Un segment: 435 : 3 = 145; sala mare: 145 × 4 = 580.",
+   "🎭"
+  ],
+  [
+   "Suma a două numere este 458, iar diferența lor 270. Care este numărul mare?",
+   "364",
+   [
+    "94",
+    "188",
+    "229"
+   ],
+   "Mic: (458 − 270) : 2 = 94; mare: 94 + 270 = 364.",
+   "📏"
+  ],
+  [
+   "Un număr este de 6 ori mai mare decât altul și cu 60 mai mare. Care este numărul mic?",
+   "12",
+   [
+    "10",
+    "60",
+    "72"
+   ],
+   "Diferența are 6 − 1 = 5 segmente: 60 : 5 = 12.",
+   "📏"
+  ],
+  [
+   "Un număr este de 2 ori mai mare decât altul. Diferența lor este 730. Cât înseamnă un segment unitate?",
+   "730",
+   [
+    "365",
+    "1 460",
+    "740"
+   ],
+   "Diferența cuprinde 2 − 1 = 1 segment: 730 : 1 = 730.",
+   "📏"
+  ],
+  [
+   "Un număr este de 7 ori mai mare decât altul și cu 912 mai mare. Care este numărul mic?",
+   "152",
+   [
+    "153",
+    "912",
+    "1 064"
+   ],
+   "Diferența are 7 − 1 = 6 segmente: 912 : 6 = 152.",
+   "📏"
+  ],
+  [
+   "Mihai are de 2 ori mai puține cărți decât Ana. Cine primește segmentul unitate?",
+   "Mihai",
+   [
+    "Ana",
+    "amândoi",
+    "niciunul"
+   ],
+   "Unitatea o primește cel care are mai puțin.",
+   "📏"
+  ],
+  [
+   "Un număr este de 3 ori mai mare decât altul și cu 226 mai mare. Care este numărul mic?",
+   "113",
+   [
+    "114",
+    "226",
+    "339"
+   ],
+   "Diferența are 3 − 1 = 2 segmente: 226 : 2 = 113.",
+   "📏"
+  ],
+  [
+   "Suma a două numere este 978, iar diferența lor 300. Care este numărul mic?",
+   "339",
+   [
+    "639",
+    "678",
+    "489"
+   ],
+   "(978 − 300) : 2 = 339.",
+   "📏"
+  ],
+  [
+   "Suma a două numere este 322, iar diferența lor 180. Care este numărul mare?",
+   "251",
+   [
+    "71",
+    "142",
+    "161"
+   ],
+   "Mic: (322 − 180) : 2 = 71; mare: 71 + 180 = 251.",
+   "📏"
+  ],
+  [
+   "Un număr este de 3 ori mai mare decât altul. Diferența lor este 740. Cât înseamnă un segment unitate?",
+   "370",
+   [
+    "740",
+    "380",
+    "1 110"
+   ],
+   "Diferența cuprinde 3 − 1 = 2 segmente: 740 : 2 = 370.",
+   "📏"
+  ],
+  [
+   "Suma a două numere este 528, iar diferența lor 250. Care este numărul mare?",
+   "389",
+   [
+    "139",
+    "278",
+    "264"
+   ],
+   "Mic: (528 − 250) : 2 = 139; mare: 139 + 250 = 389.",
+   "📏"
+  ],
+  [
+   "Un număr este de 4 ori mai mare decât altul. Diferența lor este 1 920. Cât înseamnă un segment unitate?",
+   "640",
+   [
+    "1 920",
+    "480",
+    "2 560"
+   ],
+   "Diferența cuprinde 4 − 1 = 3 segmente: 1 920 : 3 = 640.",
+   "📏"
+  ],
+  [
+   "Un număr este de 6 ori mai mare decât altul și cu 500 mai mare. Care este numărul mic?",
+   "100",
+   [
+    "101",
+    "500",
+    "600"
+   ],
+   "Diferența are 6 − 1 = 5 segmente: 500 : 5 = 100.",
+   "📏"
+  ],
+  [
+   "Un număr este de 7 ori mai mare decât altul și cu 996 mai mare. Care este numărul mic?",
+   "166",
+   [
+    "167",
+    "996",
+    "1 162"
+   ],
+   "Diferența are 7 − 1 = 6 segmente: 996 : 6 = 166.",
+   "📏"
+  ],
+  [
+   "Suma a două numere este 720. Unul este un sfert din celălalt. Care este numărul mic?",
+   "144",
+   [
+    "576",
+    "180",
+    "154"
+   ],
+   "Mic: 1 segment, mare: 4; 720 : 5 = 144.",
+   "📏"
+  ],
+  [
+   "Sala mare are de 3 ori mai multe locuri decât sala mică, adică cu 240 mai multe. Câte locuri are sala mare?",
+   "360",
+   [
+    "240",
+    "120",
+    "320"
+   ],
+   "Un segment: 240 : 2 = 120; sala mare: 120 × 3 = 360.",
+   "🎭"
+  ],
+  [
+   "Suma a două numere este 406, iar diferența lor 40. Care este numărul mic?",
+   "183",
+   [
+    "223",
+    "366",
+    "203"
+   ],
+   "(406 − 40) : 2 = 183.",
+   "📏"
+  ],
+  [
+   "Suma a două numere este 744, iar diferența lor 180. Care este numărul mic?",
+   "282",
+   [
+    "462",
+    "564",
+    "372"
+   ],
+   "(744 − 180) : 2 = 282.",
+   "📏"
+  ],
+  [
+   "Suma a două numere este 514, iar diferența lor 140. Care este numărul mare?",
+   "327",
+   [
+    "187",
+    "374",
+    "257"
+   ],
+   "Mic: (514 − 140) : 2 = 187; mare: 187 + 140 = 327.",
+   "📏"
+  ],
+  [
+   "Suma a două numere este 798. Unul este o cincime din celălalt. Care este numărul mic?",
+   "133",
+   [
+    "665",
+    "134",
+    "143"
+   ],
+   "Mic: 1 segment, mare: 5; 798 : 6 = 133.",
+   "📏"
+  ],
+  [
+   "Într-o cutie sunt 217 bile, roșii și albe. Bilele roșii sunt de 6 ori mai multe decât cele albe. Câte bile albe sunt?",
+   "31",
+   [
+    "186",
+    "37",
+    "211"
+   ],
+   "6 + 1 = 7 segmente egale; 217 : 7 = 31.",
+   "🍎"
+  ],
+  [
+   "Suma a două numere este 564. Unul este o cincime din celălalt. Care este numărul mic?",
+   "94",
+   [
+    "470",
+    "95",
+    "93"
+   ],
+   "Mic: 1 segment, mare: 5; 564 : 6 = 94.",
+   "📏"
+  ],
+  [
+   "Un număr este de 6 ori mai mare decât altul și cu 970 mai mare. Care este numărul mic?",
+   "194",
+   [
+    "195",
+    "970",
+    "1 164"
+   ],
+   "Diferența are 6 − 1 = 5 segmente: 970 : 5 = 194.",
+   "📏"
+  ],
+  [
+   "La un spectacol sunt 272 de copii, fete și băieți. Fetele sunt de 3 ori mai multe decât băieții. Câți băieți sunt?",
+   "68",
+   [
+    "204",
+    "71",
+    "269"
+   ],
+   "3 + 1 = 4 segmente egale; 272 : 4 = 68.",
+   "🍎"
+  ],
+  [
+   "Sala mare are de 4 ori mai multe locuri decât sala mică, adică cu 183 mai multe. Câte locuri are sala mare?",
+   "244",
+   [
+    "183",
+    "61",
+    "248"
+   ],
+   "Un segment: 183 : 3 = 61; sala mare: 61 × 4 = 244.",
+   "🎭"
+  ],
+  [
+   "Sala mare are de 6 ori mai multe locuri decât sala mică, adică cu 370 mai multe. Câte locuri are sala mare?",
+   "444",
+   [
+    "370",
+    "74",
+    "450"
+   ],
+   "Un segment: 370 : 5 = 74; sala mare: 74 × 6 = 444.",
+   "🎭"
+  ],
+  [
+   "Suma a două numere este 198, iar diferența lor 110. Care este numărul mare?",
+   "154",
+   [
+    "44",
+    "88",
+    "99"
+   ],
+   "Mic: (198 − 110) : 2 = 44; mare: 44 + 110 = 154.",
+   "📏"
+  ],
+  [
+   "Suma a două numere este 505. Unul este un sfert din celălalt. Care este numărul mic?",
+   "101",
+   [
+    "404",
+    "102",
+    "111"
+   ],
+   "Mic: 1 segment, mare: 4; 505 : 5 = 101.",
+   "📏"
+  ],
+  [
+   "Suma a două numere este 892, iar diferența lor 130. Care este numărul mic?",
+   "381",
+   [
+    "511",
+    "762",
+    "446"
+   ],
+   "(892 − 130) : 2 = 381.",
+   "📏"
+  ],
+  [
+   "Sala mare are de 6 ori mai multe locuri decât sala mică, adică cu 890 mai multe. Câte locuri are sala mare?",
+   "1 068",
+   [
+    "890",
+    "178",
+    "1 074"
+   ],
+   "Un segment: 890 : 5 = 178; sala mare: 178 × 6 = 1 068.",
+   "🎭"
+  ],
+  [
+   "Suma a două numere este 658, iar diferența lor 90. Care este numărul mare?",
+   "374",
+   [
+    "284",
+    "568",
+    "329"
+   ],
+   "Mic: (658 − 90) : 2 = 284; mare: 284 + 90 = 374.",
+   "📏"
+  ],
+  [
+   "Sala mare are de 5 ori mai multe locuri decât sala mică, adică cu 720 mai multe. Câte locuri are sala mare?",
+   "900",
+   [
+    "720",
+    "180",
+    "864"
+   ],
+   "Un segment: 720 : 4 = 180; sala mare: 180 × 5 = 900.",
+   "🎭"
+  ],
+  [
+   "Suma a două numere este 88. Unul este o treime din celălalt. Care este numărul mic?",
+   "22",
+   [
+    "66",
+    "23",
+    "21"
+   ],
+   "Mic: 1 segment, mare: 3; 88 : 4 = 22.",
+   "📏"
+  ],
+  [
+   "Suma a două numere este 848, iar diferența lor 280. Care este numărul mare?",
+   "564",
+   [
+    "284",
+    "568",
+    "424"
+   ],
+   "Mic: (848 − 280) : 2 = 284; mare: 284 + 280 = 564.",
+   "📏"
+  ],
+  [
+   "Într-o cutie sunt 496 de bile, roșii și albe. Bilele roșii sunt de 3 ori mai multe decât cele albe. Câte bile albe sunt?",
+   "124",
+   [
+    "372",
+    "127",
+    "493"
+   ],
+   "3 + 1 = 4 segmente egale; 496 : 4 = 124.",
+   "🍎"
+  ],
+  [
+   "La un spectacol sunt 210 copii, fete și băieți. Fetele sunt de 6 ori mai multe decât băieții. Câți băieți sunt?",
+   "30",
+   [
+    "180",
+    "35",
+    "204"
+   ],
+   "6 + 1 = 7 segmente egale; 210 : 7 = 30.",
+   "🍎"
+  ],
+  [
+   "Într-o livadă sunt 774 de pomi, meri și peri. Merii sunt de 5 ori mai mulți decât perii. Câți peri sunt?",
+   "129",
+   [
+    "645",
+    "134",
+    "769"
+   ],
+   "5 + 1 = 6 segmente egale; 774 : 6 = 129.",
+   "🍎"
+  ],
+  [
+   "Într-o livadă sunt 426 de pomi, meri și peri. Merii sunt de 2 ori mai mulți decât perii. Câți peri sunt?",
+   "142",
+   [
+    "284",
+    "213",
+    "424"
+   ],
+   "2 + 1 = 3 segmente egale; 426 : 3 = 142.",
+   "🍎"
+  ],
+  [
+   "Sala mare are de 4 ori mai multe locuri decât sala mică, adică cu 369 mai multe. Câte locuri are sala mare?",
+   "492",
+   [
+    "369",
+    "123",
+    "496"
+   ],
+   "Un segment: 369 : 3 = 123; sala mare: 123 × 4 = 492.",
+   "🎭"
+  ],
+  [
+   "Într-o cutie sunt 600 de bile, roșii și albe. Bilele roșii sunt de 4 ori mai multe decât cele albe. Câte bile albe sunt?",
+   "120",
+   [
+    "480",
+    "150",
+    "596"
+   ],
+   "4 + 1 = 5 segmente egale; 600 : 5 = 120.",
+   "🍎"
+  ],
+  [
+   "Mihai are de 4 ori mai puține cărți decât Ana. Cine primește segmentul unitate?",
+   "Mihai",
+   [
+    "Ana",
+    "amândoi",
+    "niciunul"
+   ],
+   "Unitatea o primește cel care are mai puțin.",
+   "📏"
+  ],
+  [
+   "Într-o livadă sunt 423 de pomi, meri și peri. Merii sunt de 2 ori mai mulți decât perii. Câți peri sunt?",
+   "141",
+   [
+    "282",
+    "143",
+    "421"
+   ],
+   "2 + 1 = 3 segmente egale; 423 : 3 = 141.",
+   "🍎"
+  ],
+  [
+   "Suma a două numere este 164, iar diferența lor 70. Care este numărul mare?",
+   "117",
+   [
+    "47",
+    "94",
+    "82"
+   ],
+   "Mic: (164 − 70) : 2 = 47; mare: 47 + 70 = 117.",
+   "📏"
+  ],
+  [
+   "Sala mare are de 4 ori mai multe locuri decât sala mică, adică cu 66 mai multe. Câte locuri are sala mare?",
+   "88",
+   [
+    "66",
+    "22",
+    "92"
+   ],
+   "Un segment: 66 : 3 = 22; sala mare: 22 × 4 = 88.",
+   "🎭"
+  ],
+  [
+   "Suma a două numere este 458, iar diferența lor 280. Care este numărul mic?",
+   "89",
+   [
+    "369",
+    "178",
+    "229"
+   ],
+   "(458 − 280) : 2 = 89.",
+   "📏"
+  ],
+  [
+   "Un număr este de 4 ori mai mare decât altul. Diferența lor este 780. Cât înseamnă un segment unitate?",
+   "260",
+   [
+    "780",
+    "195",
+    "1 040"
+   ],
+   "Diferența cuprinde 4 − 1 = 3 segmente: 780 : 3 = 260.",
+   "📏"
+  ],
+  [
+   "Suma a două numere este 710, iar diferența lor 240. Care este numărul mic?",
+   "235",
+   [
+    "475",
+    "470",
+    "355"
+   ],
+   "(710 − 240) : 2 = 235.",
+   "📏"
+  ],
+  [
+   "Un număr este de 6 ori mai mare decât altul și cu 510 mai mare. Care este numărul mic?",
+   "102",
+   [
+    "85",
+    "510",
+    "612"
+   ],
+   "Diferența are 6 − 1 = 5 segmente: 510 : 5 = 102.",
+   "📏"
+  ],
+  [
+   "Suma a două numere este 352, iar diferența lor 20. Care este numărul mic?",
+   "166",
+   [
+    "186",
+    "332",
+    "176"
+   ],
+   "(352 − 20) : 2 = 166.",
+   "📏"
+  ]
+ ],
+ "greu": [
+  [
+   "Două rafturi au împreună 252 de cărți. Dacă mutăm 13 cărți de pe primul pe al doilea, au la fel. Câte cărți are primul raft?",
+   "139",
+   [
+    "126",
+    "152",
+    "113"
+   ],
+   "Primul are cu 26 mai mult. Al doilea: (252 − 26) : 2 = 113; primul: 113 + 26 = 139.",
+   "📚"
+  ],
+  [
+   "Trei numere au suma 144. Al doilea este de 2 ori primul, iar al treilea este egal cu primul. Care este primul număr?",
+   "36",
+   [
+    "48",
+    "72",
+    "37"
+   ],
+   "1 + 2 + 1 = 4 segmente; 144 : 4 = 36.",
+   "📏"
+  ],
+  [
+   "Două rafturi au împreună 140 de cărți. Dacă mutăm 5 cărți de pe primul pe al doilea, au la fel. Câte cărți are primul raft?",
+   "75",
+   [
+    "70",
+    "80",
+    "65"
+   ],
+   "Primul are cu 10 mai mult. Al doilea: (140 − 10) : 2 = 65; primul: 65 + 10 = 75.",
+   "📚"
+  ],
+  [
+   "Suma a două numere este 528. Unul este de 3 ori celălalt și încă 40. Care este exercițiul pentru numărul mic?",
+   "(528 − 40) : 4",
+   [
+    "(528 + 40) : 4",
+    "(528 − 40) : 3",
+    "528 : 4 − 40"
+   ],
+   "Scoatem bucata în plus, apoi împărțim la 4 segmente: 122.",
+   "🧮"
+  ],
+  [
+   "Suma a două numere este 245. Unul este de 4 ori celălalt și încă 20. Care este exercițiul pentru numărul mic?",
+   "(245 − 20) : 5",
+   [
+    "(245 + 20) : 5",
+    "(245 − 20) : 4",
+    "245 : 5 − 20"
+   ],
+   "Scoatem bucata în plus, apoi împărțim la 5 segmente: 45.",
+   "🧮"
+  ],
+  [
+   "Suma a două numere este 225. Unul este de 2 ori celălalt și încă 60. Care este exercițiul pentru numărul mic?",
+   "(225 − 60) : 3",
+   [
+    "(225 + 60) : 3",
+    "(225 − 60) : 2",
+    "225 : 3 − 60"
+   ],
+   "Scoatem bucata în plus, apoi împărțim la 3 segmente: 55.",
+   "🧮"
+  ],
+  [
+   "Suma a două numere este 181. Unul este cu 15 mai mic decât triplul celuilalt. Ce facem cu 15?",
+   "îl adunăm la 181",
+   [
+    "îl scădem din 181",
+    "îl înmulțim cu 3",
+    "nu-l folosim"
+   ],
+   "Bucata care lipsește o completăm și o adăugăm și la total.",
+   "⚠️"
+  ],
+  [
+   "Într-o tabără sunt 371 de copii, la munte și la mare. La mare sunt cu 25 mai puțini decât triplul celor de la munte. Câți sunt la munte?",
+   "99",
+   [
+    "96",
+    "92",
+    "132"
+   ],
+   "Adăugăm bucata care lipsește: 371 + 25 = 396; 396 : 4 = 99.",
+   "⛺"
+  ],
+  [
+   "La un festival au venit 399 de copii. Fetele au fost de 2 ori mai multe decât băieții și încă 45. Câți băieți au venit?",
+   "118",
+   [
+    "148",
+    "177",
+    "354"
+   ],
+   "Scoatem bucata în plus: 399 − 45 = 354; 354 : 3 = 118.",
+   "🎪"
+  ],
+  [
+   "Două rafturi au împreună 118 cărți. Dacă mutăm 13 cărți de pe primul pe al doilea, au la fel. Câte cărți are primul raft?",
+   "72",
+   [
+    "59",
+    "85",
+    "46"
+   ],
+   "Primul are cu 26 mai mult. Al doilea: (118 − 26) : 2 = 46; primul: 46 + 26 = 72.",
+   "📚"
+  ],
+  [
+   "La un festival au venit 124 de copii. Fetele au fost de 2 ori mai multe decât băieții și încă 40. Câți băieți au venit?",
+   "28",
+   [
+    "33",
+    "42",
+    "84"
+   ],
+   "Scoatem bucata în plus: 124 − 40 = 84; 84 : 3 = 28.",
+   "🎪"
+  ],
+  [
+   "Diferența a două numere este 124, iar unul e de 5 ori celălalt. Radu împarte 124 la 5. Este corect?",
+   "nu, împarte la 4",
+   [
+    "da, e corect",
+    "nu, împarte la 6",
+    "nu, înmulțește cu 5"
+   ],
+   "Diferența are doar 4 segmente în plus: 124 : 4 = 31.",
+   "⚠️"
+  ],
+  [
+   "Diferența a două numere este 435, iar unul e de 6 ori celălalt. Radu împarte 435 la 6. Este corect?",
+   "nu, împarte la 5",
+   [
+    "da, e corect",
+    "nu, împarte la 7",
+    "nu, înmulțește cu 6"
+   ],
+   "Diferența are doar 5 segmente în plus: 435 : 5 = 87.",
+   "⚠️"
+  ],
+  [
+   "Într-o tabără sunt 308 copii, la munte și la mare. La mare sunt cu 40 mai puțini decât triplul celor de la munte. Câți sunt la munte?",
+   "87",
+   [
+    "67",
+    "77",
+    "116"
+   ],
+   "Adăugăm bucata care lipsește: 308 + 40 = 348; 348 : 4 = 87.",
+   "⛺"
+  ],
+  [
+   "Trei frați au împreună 316 lei. Al doilea are cu 22 lei mai mult decât primul, iar al treilea cu 32 lei mai mult decât al doilea. Câți lei are primul?",
+   "80",
+   [
+    "87",
+    "105",
+    "102"
+   ],
+   "Scoatem bucățile în plus: 316 − 22 − 54 = 240; 240 : 3 = 80.",
+   "💰"
+  ],
+  [
+   "La un festival au venit 292 de copii. Fetele au fost de 3 ori mai multe decât băieții și încă 40. Câți băieți au venit?",
+   "63",
+   [
+    "83",
+    "84",
+    "252"
+   ],
+   "Scoatem bucata în plus: 292 − 40 = 252; 252 : 4 = 63.",
+   "🎪"
+  ],
+  [
+   "Trei școli au strâns împreună 758 kg de hârtie. A doua a strâns dublul primei, iar a treia cu 70 kg mai mult decât prima. Cât a strâns prima școală?",
+   "172",
+   [
+    "207",
+    "229",
+    "344"
+   ],
+   "758 − 70 = 688; 1 + 2 + 1 = 4 segmente; 688 : 4 = 172.",
+   "♻️"
+  ],
+  [
+   "Trei frați au împreună 253 de lei. Al doilea are cu 11 lei mai mult decât primul, iar al treilea cu 39 lei mai mult decât al doilea. Câți lei are primul?",
+   "64",
+   [
+    "67",
+    "84",
+    "75"
+   ],
+   "Scoatem bucățile în plus: 253 − 11 − 50 = 192; 192 : 3 = 64.",
+   "💰"
+  ],
+  [
+   "Perele sunt o cincime din mere. Dacă perele au un segment, câte segmente au merele?",
+   "5",
+   [
+    "1",
+    "6",
+    "4"
+   ],
+   "O cincime din = de 5 ori mai puțin.",
+   "🍐"
+  ],
+  [
+   "Un pix și un penar costă împreună 60 de lei. Penarul costă de 3 ori cât pixul. Cât costă pixul?",
+   "15",
+   [
+    "45",
+    "20",
+    "57"
+   ],
+   "3 + 1 = 4 segmente; 60 : 4 = 15.",
+   "🛍️"
+  ],
+  [
+   "Trei numere au suma 552. Al doilea este de 4 ori primul, iar al treilea este egal cu primul. Care este primul număr?",
+   "92",
+   [
+    "94",
+    "184",
+    "368"
+   ],
+   "1 + 4 + 1 = 6 segmente; 552 : 6 = 92.",
+   "📏"
+  ],
+  [
+   "Diferența a două numere este 394, iar unul e de 3 ori celălalt. Radu împarte 394 la 3. Este corect?",
+   "nu, împarte la 2",
+   [
+    "da, e corect",
+    "nu, împarte la 4",
+    "nu, înmulțește cu 3"
+   ],
+   "Diferența are doar 2 segmente în plus: 394 : 2 = 197.",
+   "⚠️"
+  ],
+  [
+   "Trei școli au strâns împreună 794 kg de hârtie. A doua a strâns dublul primei, iar a treia cu 130 kg mai mult decât prima. Cât a strâns prima școală?",
+   "166",
+   [
+    "231",
+    "221",
+    "332"
+   ],
+   "794 − 130 = 664; 1 + 2 + 1 = 4 segmente; 664 : 4 = 166.",
+   "♻️"
+  ],
+  [
+   "Trei școli au strâns împreună 1 122 kg de hârtie. A doua a strâns dublul primei, iar a treia cu 90 kg mai mult decât prima. Cât a strâns prima școală?",
+   "258",
+   [
+    "303",
+    "344",
+    "516"
+   ],
+   "1 122 − 90 = 1 032; 1 + 2 + 1 = 4 segmente; 1 032 : 4 = 258.",
+   "♻️"
+  ],
+  [
+   "O carte și un caiet costă împreună 32 de lei. Cartea costă de 3 ori cât caietul. Cât costă caietul?",
+   "8",
+   [
+    "24",
+    "9",
+    "29"
+   ],
+   "3 + 1 = 4 segmente; 32 : 4 = 8.",
+   "🛍️"
+  ],
+  [
+   "La un festival au venit 191 de copii. Fetele au fost de 3 ori mai multe decât băieții și încă 15. Câți băieți au venit?",
+   "44",
+   [
+    "49",
+    "54",
+    "176"
+   ],
+   "Scoatem bucata în plus: 191 − 15 = 176; 176 : 4 = 44.",
+   "🎪"
+  ],
+  [
+   "Suma a două numere este 261. Unul este cu 15 mai mic decât dublul celuilalt. Ce facem cu 15?",
+   "îl adunăm la 261",
+   [
+    "îl scădem din 261",
+    "îl înmulțim cu 2",
+    "nu-l folosim"
+   ],
+   "Bucata care lipsește o completăm și o adăugăm și la total.",
+   "⚠️"
+  ],
+  [
+   "Trei școli au strâns împreună 1 206 kg de hârtie. A doua a strâns dublul primei, iar a treia cu 170 kg mai mult decât prima. Cât a strâns prima școală?",
+   "259",
+   [
+    "344",
+    "345",
+    "518"
+   ],
+   "1 206 − 170 = 1 036; 1 + 2 + 1 = 4 segmente; 1 036 : 4 = 259.",
+   "♻️"
+  ],
+  [
+   "O minge și o rachetă costă împreună 90 de lei. Racheta costă de 5 ori cât mingea. Cât costă mingea?",
+   "15",
+   [
+    "75",
+    "18",
+    "85"
+   ],
+   "5 + 1 = 6 segmente; 90 : 6 = 15.",
+   "🛍️"
+  ],
+  [
+   "Trei frați au împreună 390 de lei. Al doilea are cu 14 lei mai mult decât primul, iar al treilea cu 20 lei mai mult decât al doilea. Câți lei are primul?",
+   "114",
+   [
+    "118",
+    "130",
+    "128"
+   ],
+   "Scoatem bucățile în plus: 390 − 14 − 34 = 342; 342 : 3 = 114.",
+   "💰"
+  ],
+  [
+   "Suma a două numere este 413. Unul este de 2 ori celălalt și încă 50. Care este exercițiul pentru numărul mic?",
+   "(413 − 50) : 3",
+   [
+    "(413 + 50) : 3",
+    "(413 − 50) : 2",
+    "413 : 3 − 50"
+   ],
+   "Scoatem bucata în plus, apoi împărțim la 3 segmente: 121.",
+   "🧮"
+  ],
+  [
+   "La un festival au venit 366 de copii. Fetele au fost de 2 ori mai multe decât băieții și încă 30. Câți băieți au venit?",
+   "112",
+   [
+    "132",
+    "168",
+    "336"
+   ],
+   "Scoatem bucata în plus: 366 − 30 = 336; 336 : 3 = 112.",
+   "🎪"
+  ],
+  [
+   "La un festival au venit 361 de copii. Fetele au fost de 2 ori mai multe decât băieții și încă 40. Câți băieți au venit?",
+   "107",
+   [
+    "112",
+    "117",
+    "321"
+   ],
+   "Scoatem bucata în plus: 361 − 40 = 321; 321 : 3 = 107.",
+   "🎪"
+  ],
+  [
+   "Diferența a două numere este 825, iar unul e de 6 ori celălalt. Radu împarte 825 la 6. Este corect?",
+   "nu, împarte la 5",
+   [
+    "da, e corect",
+    "nu, împarte la 7",
+    "nu, înmulțește cu 6"
+   ],
+   "Diferența are doar 5 segmente în plus: 825 : 5 = 165.",
+   "⚠️"
+  ],
+  [
+   "Suma a două numere este 118. Unul este cu 5 mai mic decât dublul celuilalt. Ce facem cu 5?",
+   "îl adunăm la 118",
+   [
+    "îl scădem din 118",
+    "îl înmulțim cu 2",
+    "nu-l folosim"
+   ],
+   "Bucata care lipsește o completăm și o adăugăm și la total.",
+   "⚠️"
+  ],
+  [
+   "Trei școli au strâns împreună 702 kg de hârtie. A doua a strâns dublul primei, iar a treia cu 90 kg mai mult decât prima. Cât a strâns prima școală?",
+   "153",
+   [
+    "198",
+    "204",
+    "306"
+   ],
+   "702 − 90 = 612; 1 + 2 + 1 = 4 segmente; 612 : 4 = 153.",
+   "♻️"
+  ],
+  [
+   "La un festival au venit 305 copii. Fetele au fost de 3 ori mai multe decât băieții și încă 5. Câți băieți au venit?",
+   "75",
+   [
+    "80",
+    "100",
+    "300"
+   ],
+   "Scoatem bucata în plus: 305 − 5 = 300; 300 : 4 = 75.",
+   "🎪"
+  ],
+  [
+   "Într-o tabără sunt 475 de copii, la munte și la mare. La mare sunt cu 5 mai puțini decât triplul celor de la munte. Câți sunt la munte?",
+   "120",
+   [
+    "117",
+    "118",
+    "160"
+   ],
+   "Adăugăm bucata care lipsește: 475 + 5 = 480; 480 : 4 = 120.",
+   "⛺"
+  ],
+  [
+   "Trei numere au suma 224. Al doilea este de 2 ori primul, iar al treilea este egal cu primul. Care este primul număr?",
+   "56",
+   [
+    "58",
+    "74",
+    "112"
+   ],
+   "1 + 2 + 1 = 4 segmente; 224 : 4 = 56.",
+   "📏"
+  ],
+  [
+   "Într-o tabără sunt 186 de copii, la munte și la mare. La mare sunt cu 30 mai puțini decât triplul celor de la munte. Câți sunt la munte?",
+   "54",
+   [
+    "39",
+    "46",
+    "72"
+   ],
+   "Adăugăm bucata care lipsește: 186 + 30 = 216; 216 : 4 = 54.",
+   "⛺"
+  ],
+  [
+   "Două rafturi au împreună 138 de cărți. Dacă mutăm 9 cărți de pe primul pe al doilea, au la fel. Câte cărți are primul raft?",
+   "78",
+   [
+    "69",
+    "87",
+    "60"
+   ],
+   "Primul are cu 18 mai mult. Al doilea: (138 − 18) : 2 = 60; primul: 60 + 18 = 78.",
+   "📚"
+  ],
+  [
+   "O carte și un caiet costă împreună 84 de lei. Cartea costă de 5 ori cât caietul. Cât costă caietul?",
+   "14",
+   [
+    "70",
+    "15",
+    "79"
+   ],
+   "5 + 1 = 6 segmente; 84 : 6 = 14.",
+   "🛍️"
+  ],
+  [
+   "Trei școli au strâns împreună 644 kg de hârtie. A doua a strâns dublul primei, iar a treia cu 120 kg mai mult decât prima. Cât a strâns prima școală?",
+   "131",
+   [
+    "191",
+    "174",
+    "262"
+   ],
+   "644 − 120 = 524; 1 + 2 + 1 = 4 segmente; 524 : 4 = 131.",
+   "♻️"
+  ],
+  [
+   "Trei frați au împreună 307 lei. Al doilea are cu 24 lei mai mult decât primul, iar al treilea cu 28 lei mai mult decât al doilea. Câți lei are primul?",
+   "77",
+   [
+    "85",
+    "102",
+    "101"
+   ],
+   "Scoatem bucățile în plus: 307 − 24 − 52 = 231; 231 : 3 = 77.",
+   "💰"
+  ],
+  [
+   "Suma a două numere este 47. Unul este cu 40 mai mic decât dublul celuilalt. Ce facem cu 40?",
+   "îl adunăm la 47",
+   [
+    "îl scădem din 47",
+    "îl înmulțim cu 2",
+    "nu-l folosim"
+   ],
+   "Bucata care lipsește o completăm și o adăugăm și la total.",
+   "⚠️"
+  ],
+  [
+   "Un pix și un penar costă împreună 15 lei. Penarul costă de 4 ori cât pixul. Cât costă pixul?",
+   "3",
+   [
+    "12",
+    "4",
+    "11"
+   ],
+   "4 + 1 = 5 segmente; 15 : 5 = 3.",
+   "🛍️"
+  ],
+  [
+   "Într-o tabără sunt 245 de copii, la munte și la mare. La mare sunt cu 25 mai puțini decât de 4 ori numărul celor de la munte. Câți sunt la munte?",
+   "54",
+   [
+    "44",
+    "49",
+    "67"
+   ],
+   "Adăugăm bucata care lipsește: 245 + 25 = 270; 270 : 5 = 54.",
+   "⛺"
+  ],
+  [
+   "Două rafturi au împreună 200 de cărți. Dacă mutăm 14 cărți de pe primul pe al doilea, au la fel. Câte cărți are primul raft?",
+   "114",
+   [
+    "100",
+    "128",
+    "86"
+   ],
+   "Primul are cu 28 mai mult. Al doilea: (200 − 28) : 2 = 86; primul: 86 + 28 = 114.",
+   "📚"
+  ],
+  [
+   "Într-o tabără sunt 61 de copii, la munte și la mare. La mare sunt cu 5 mai puțini decât dublul celor de la munte. Câți sunt la munte?",
+   "22",
+   [
+    "19",
+    "20",
+    "33"
+   ],
+   "Adăugăm bucata care lipsește: 61 + 5 = 66; 66 : 3 = 22.",
+   "⛺"
+  ],
+  [
+   "Trei frați au împreună 504 lei. Al doilea are cu 19 lei mai mult decât primul, iar al treilea cu 34 lei mai mult decât al doilea. Câți lei are primul?",
+   "144",
+   [
+    "150",
+    "168",
+    "163"
+   ],
+   "Scoatem bucățile în plus: 504 − 19 − 53 = 432; 432 : 3 = 144.",
+   "💰"
+  ],
+  [
+   "Suma a două numere este 327. Unul este de 2 ori celălalt și încă 90. Care este exercițiul pentru numărul mic?",
+   "(327 − 90) : 3",
+   [
+    "(327 + 90) : 3",
+    "(327 − 90) : 2",
+    "327 : 3 − 90"
+   ],
+   "Scoatem bucata în plus, apoi împărțim la 3 segmente: 79.",
+   "🧮"
+  ],
+  [
+   "Într-o tabără sunt 450 de copii, la munte și la mare. La mare sunt cu 30 mai puțini decât de 4 ori numărul celor de la munte. Câți sunt la munte?",
+   "96",
+   [
+    "84",
+    "90",
+    "120"
+   ],
+   "Adăugăm bucata care lipsește: 450 + 30 = 480; 480 : 5 = 96.",
+   "⛺"
+  ],
+  [
+   "Trei numere au suma 318. Al doilea este de 4 ori primul, iar al treilea este egal cu primul. Care este primul număr?",
+   "53",
+   [
+    "55",
+    "106",
+    "212"
+   ],
+   "1 + 4 + 1 = 6 segmente; 318 : 6 = 53.",
+   "📏"
+  ],
+  [
+   "Trei numere au suma 522. Al doilea este de 4 ori primul, iar al treilea este egal cu primul. Care este primul număr?",
+   "87",
+   [
+    "89",
+    "174",
+    "348"
+   ],
+   "1 + 4 + 1 = 6 segmente; 522 : 6 = 87.",
+   "📏"
+  ],
+  [
+   "O carte și un caiet costă împreună 45 de lei. Cartea costă de 4 ori cât caietul. Cât costă cartea?",
+   "36",
+   [
+    "9",
+    "11",
+    "40"
+   ],
+   "Caietul: 45 : 5 = 9; cartea: 9 × 4 = 36.",
+   "📕"
+  ]
+ ]
+}

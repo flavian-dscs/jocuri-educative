@@ -1,0 +1,1825 @@
+{
+ "id": "4-matematica-inmultire-trei-cifre",
+ "titlu": "Înmulțirea când factorii au trei cifre",
+ "clasa": 4,
+ "materie": "matematica",
+ "usor": [
+  [
+   "590 × 720 = ?",
+   "424 800",
+   [
+    "42 480",
+    "424 700",
+    "424 900"
+   ],
+   "59 × 72 = 4 248, apoi cele două zerouri.",
+   "0️⃣"
+  ],
+  [
+   "Ca să înmulțim cu 300, înmulțim cu 3 și…",
+   "adăugăm două zerouri",
+   [
+    "adăugăm un zero",
+    "adăugăm trei zerouri",
+    "adăugăm 300"
+   ],
+   "300 = 3 × 100.",
+   "0️⃣"
+  ],
+  [
+   "872 × 100 = ?",
+   "87 200",
+   [
+    "8 720",
+    "872 000",
+    "972"
+   ],
+   "Ori 100 adăugăm două zerouri: 87 200.",
+   "💯"
+  ],
+  [
+   "295 × 200 = ?",
+   "59 000",
+   [
+    "5 900",
+    "590",
+    "49 000"
+   ],
+   "295 × 2 = 590, apoi două zerouri: 59 000.",
+   "✖️"
+  ],
+  [
+   "34 × 500 = ?",
+   "17 000",
+   [
+    "1 700",
+    "170 000",
+    "27 000"
+   ],
+   "34 × 5 = 170, apoi două zerouri.",
+   "✖️"
+  ],
+  [
+   "53 × 300 = ?",
+   "15 900",
+   [
+    "1 590",
+    "159 000",
+    "25 900"
+   ],
+   "53 × 3 = 159, apoi două zerouri.",
+   "✖️"
+  ],
+  [
+   "219 × 300 = ?",
+   "65 700",
+   [
+    "6 570",
+    "657",
+    "75 700"
+   ],
+   "219 × 3 = 657, apoi două zerouri: 65 700.",
+   "✖️"
+  ],
+  [
+   "209 × 51 = ?",
+   "10 659",
+   [
+    "1 254",
+    "11 659",
+    "10 759"
+   ],
+   "Două produse parțiale, al doilea decalat: 10 659.",
+   "✖️"
+  ],
+  [
+   "37 × 400 = ?",
+   "14 800",
+   [
+    "1 480",
+    "148 000",
+    "15 800"
+   ],
+   "37 × 4 = 148, apoi două zerouri.",
+   "✖️"
+  ],
+  [
+   "Câte produse parțiale scriem la 412 × 934? (fără rânduri de zerouri)",
+   "3",
+   [
+    "4",
+    "1",
+    "2"
+   ],
+   "Câte cifre diferite de zero are al doilea factor, atâtea rânduri.",
+   "📝"
+  ],
+  [
+   "151 × 200 = ?",
+   "30 200",
+   [
+    "3 020",
+    "302",
+    "29 200"
+   ],
+   "151 × 2 = 302, apoi două zerouri: 30 200.",
+   "✖️"
+  ],
+  [
+   "225 × 200 = ?",
+   "45 000",
+   [
+    "4 500",
+    "450",
+    "35 000"
+   ],
+   "225 × 2 = 450, apoi două zerouri: 45 000.",
+   "✖️"
+  ],
+  [
+   "245 × 200 = ?",
+   "49 000",
+   [
+    "4 900",
+    "490",
+    "50 000"
+   ],
+   "245 × 2 = 490, apoi două zerouri: 49 000.",
+   "✖️"
+  ],
+  [
+   "Dacă rotunjim ambii factori în sus, rezultatul estimat este…",
+   "mai mare decât produsul",
+   [
+    "mai mic decât produsul",
+    "egal cu produsul",
+    "zero"
+   ],
+   "Am mărit ambii factori, deci și produsul.",
+   "⬆️"
+  ],
+  [
+   "Al treilea produs parțial se scrie decalat cu…",
+   "două locuri",
+   [
+    "un loc",
+    "trei locuri",
+    "niciun loc"
+   ],
+   "Primul sub unități, al doilea sub zeci, al treilea sub sute.",
+   "↙️"
+  ],
+  [
+   "380 × 790 = ?",
+   "300 200",
+   [
+    "30 020",
+    "299 200",
+    "301 200"
+   ],
+   "38 × 79 = 3 002, apoi cele două zerouri.",
+   "0️⃣"
+  ],
+  [
+   "La 324 × 152, cifra 1 înseamnă de fapt…",
+   "1 sută",
+   [
+    "1 unitate",
+    "1 zece",
+    "1 mie"
+   ],
+   "Deci înmulțim cu 100.",
+   "💯"
+  ],
+  [
+   "Câte produse parțiale scriem la 621 × 986? (fără rânduri de zerouri)",
+   "3",
+   [
+    "4",
+    "1",
+    "2"
+   ],
+   "Câte cifre diferite de zero are al doilea factor, atâtea rânduri.",
+   "📝"
+  ],
+  [
+   "Produsul a două numere de trei cifre poate trece de 1 000 000.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Cel mai mare este 999 × 999 = 998 001.",
+   "🔢"
+  ],
+  [
+   "153 × 100 = ?",
+   "15 300",
+   [
+    "1 530",
+    "153 000",
+    "253"
+   ],
+   "Ori 100 adăugăm două zerouri: 15 300.",
+   "💯"
+  ],
+  [
+   "75 × 900 = ?",
+   "67 500",
+   [
+    "6 750",
+    "675 000",
+    "68 500"
+   ],
+   "75 × 9 = 675, apoi două zerouri.",
+   "✖️"
+  ],
+  [
+   "69 × 400 = ?",
+   "27 600",
+   [
+    "2 760",
+    "276 000",
+    "27 700"
+   ],
+   "69 × 4 = 276, apoi două zerouri.",
+   "✖️"
+  ],
+  [
+   "999 × 999 = ?",
+   "998 001",
+   [
+    "999 999",
+    "1 000 000",
+    "989 001"
+   ],
+   "Este cel mai mare produs a două numere de trei cifre.",
+   "🔢"
+  ],
+  [
+   "Câte produse parțiale scriem la 366 × 639? (fără rânduri de zerouri)",
+   "3",
+   [
+    "4",
+    "1",
+    "2"
+   ],
+   "Câte cifre diferite de zero are al doilea factor, atâtea rânduri.",
+   "📝"
+  ],
+  [
+   "787 × 100 = ?",
+   "78 700",
+   [
+    "7 870",
+    "787 000",
+    "887"
+   ],
+   "Ori 100 adăugăm două zerouri: 78 700.",
+   "💯"
+  ],
+  [
+   "760 × 510 = ?",
+   "387 600",
+   [
+    "38 760",
+    "388 600",
+    "386 600"
+   ],
+   "76 × 51 = 3 876, apoi cele două zerouri.",
+   "0️⃣"
+  ],
+  [
+   "Câte produse parțiale scriem la 259 × 902? (fără rânduri de zerouri)",
+   "2",
+   [
+    "4",
+    "3",
+    "1"
+   ],
+   "Câte cifre diferite de zero are al doilea factor, atâtea rânduri.",
+   "📝"
+  ],
+  [
+   "907 × 100 = ?",
+   "90 700",
+   [
+    "9 070",
+    "907 000",
+    "1 007"
+   ],
+   "Ori 100 adăugăm două zerouri: 90 700.",
+   "💯"
+  ],
+  [
+   "593 × 100 = ?",
+   "59 300",
+   [
+    "5 930",
+    "593 000",
+    "693"
+   ],
+   "Ori 100 adăugăm două zerouri: 59 300.",
+   "💯"
+  ],
+  [
+   "162 × 200 = ?",
+   "32 400",
+   [
+    "3 240",
+    "324",
+    "32 500"
+   ],
+   "162 × 2 = 324, apoi două zerouri: 32 400.",
+   "✖️"
+  ],
+  [
+   "131 × 200 = ?",
+   "26 200",
+   [
+    "2 620",
+    "262",
+    "36 200"
+   ],
+   "131 × 2 = 262, apoi două zerouri: 26 200.",
+   "✖️"
+  ],
+  [
+   "Câte cifre are cel mult produsul a două numere de trei cifre?",
+   "6",
+   [
+    "5",
+    "7",
+    "9"
+   ],
+   "999 × 999 = 998 001, care are 6 cifre.",
+   "🔢"
+  ],
+  [
+   "576 × 55 = ?",
+   "31 680",
+   [
+    "5 760",
+    "32 680",
+    "30 680"
+   ],
+   "Două produse parțiale, al doilea decalat: 31 680.",
+   "✖️"
+  ],
+  [
+   "980 × 100 = ?",
+   "98 000",
+   [
+    "9 800",
+    "980 000",
+    "1 080"
+   ],
+   "Ori 100 adăugăm două zerouri: 98 000.",
+   "💯"
+  ],
+  [
+   "399 × 100 = ?",
+   "39 900",
+   [
+    "3 990",
+    "399 000",
+    "499"
+   ],
+   "Ori 100 adăugăm două zerouri: 39 900.",
+   "💯"
+  ],
+  [
+   "Proba înmulțirii o facem…",
+   "schimbând ordinea factorilor",
+   [
+    "adunând factorii",
+    "scăzând factorii",
+    "rotunjind produsul"
+   ],
+   "Înmulțim din nou, cu factorii inversați.",
+   "✔️"
+  ],
+  [
+   "74 × 600 = ?",
+   "44 400",
+   [
+    "4 440",
+    "444 000",
+    "45 400"
+   ],
+   "74 × 6 = 444, apoi două zerouri.",
+   "✖️"
+  ],
+  [
+   "393 × 74 = ?",
+   "29 082",
+   [
+    "4 323",
+    "29 182",
+    "28 982"
+   ],
+   "Două produse parțiale, al doilea decalat: 29 082.",
+   "✖️"
+  ],
+  [
+   "Câte produse parțiale scriem la 860 × 282? (fără rânduri de zerouri)",
+   "3",
+   [
+    "4",
+    "1",
+    "2"
+   ],
+   "Câte cifre diferite de zero are al doilea factor, atâtea rânduri.",
+   "📝"
+  ],
+  [
+   "570 × 420 = ?",
+   "239 400",
+   [
+    "23 940",
+    "239 500",
+    "239 300"
+   ],
+   "57 × 42 = 2 394, apoi cele două zerouri.",
+   "0️⃣"
+  ],
+  [
+   "660 × 100 = ?",
+   "66 000",
+   [
+    "6 600",
+    "660 000",
+    "760"
+   ],
+   "Ori 100 adăugăm două zerouri: 66 000.",
+   "💯"
+  ],
+  [
+   "272 × 200 = ?",
+   "54 400",
+   [
+    "5 440",
+    "544",
+    "54 500"
+   ],
+   "272 × 2 = 544, apoi două zerouri: 54 400.",
+   "✖️"
+  ],
+  [
+   "227 × 28 = ?",
+   "6 356",
+   [
+    "2 270",
+    "6 346",
+    "6 366"
+   ],
+   "Două produse parțiale, al doilea decalat: 6 356.",
+   "✖️"
+  ],
+  [
+   "630 × 770 = ?",
+   "485 100",
+   [
+    "48 510",
+    "485 000",
+    "485 200"
+   ],
+   "63 × 77 = 4 851, apoi cele două zerouri.",
+   "0️⃣"
+  ],
+  [
+   "848 × 23 = ?",
+   "19 504",
+   [
+    "4 240",
+    "19 503",
+    "19 505"
+   ],
+   "Două produse parțiale, al doilea decalat: 19 504.",
+   "✖️"
+  ],
+  [
+   "899 × 91 = ?",
+   "81 809",
+   [
+    "8 990",
+    "82 809",
+    "80 809"
+   ],
+   "Două produse parțiale, al doilea decalat: 81 809.",
+   "✖️"
+  ],
+  [
+   "296 × 300 = ?",
+   "88 800",
+   [
+    "8 880",
+    "888",
+    "87 800"
+   ],
+   "296 × 3 = 888, apoi două zerouri: 88 800.",
+   "✖️"
+  ],
+  [
+   "51 × 900 = ?",
+   "45 900",
+   [
+    "4 590",
+    "459 000",
+    "46 900"
+   ],
+   "51 × 9 = 459, apoi două zerouri.",
+   "✖️"
+  ],
+  [
+   "90 × 400 = ?",
+   "36 000",
+   [
+    "3 600",
+    "360 000",
+    "46 000"
+   ],
+   "90 × 4 = 360, apoi două zerouri.",
+   "✖️"
+  ],
+  [
+   "41 × 700 = ?",
+   "28 700",
+   [
+    "2 870",
+    "287 000",
+    "28 600"
+   ],
+   "41 × 7 = 287, apoi două zerouri.",
+   "✖️"
+  ],
+  [
+   "39 × 600 = ?",
+   "23 400",
+   [
+    "2 340",
+    "234 000",
+    "33 400"
+   ],
+   "39 × 6 = 234, apoi două zerouri.",
+   "✖️"
+  ],
+  [
+   "211 × 200 = ?",
+   "42 200",
+   [
+    "4 220",
+    "422",
+    "32 200"
+   ],
+   "211 × 2 = 422, apoi două zerouri: 42 200.",
+   "✖️"
+  ],
+  [
+   "328 × 300 = ?",
+   "98 400",
+   [
+    "9 840",
+    "984",
+    "98 500"
+   ],
+   "328 × 3 = 984, apoi două zerouri: 98 400.",
+   "✖️"
+  ],
+  [
+   "974 × 100 = ?",
+   "97 400",
+   [
+    "9 740",
+    "974 000",
+    "1 074"
+   ],
+   "Ori 100 adăugăm două zerouri: 97 400.",
+   "💯"
+  ]
+ ],
+ "normal": [
+  [
+   "Care este proba pentru 983 × 918 = 902 394?",
+   "918 × 983",
+   [
+    "983 + 918",
+    "902 394 − 983",
+    "983 × 918 + 983"
+   ],
+   "Schimbăm ordinea factorilor; produsul trebuie să iasă la fel.",
+   "✔️"
+  ],
+  [
+   "Adunăm produsele parțiale: 406 + 36 540 + 162 400 = ?",
+   "199 346",
+   [
+    "198 346",
+    "200 346",
+    "199 246"
+   ],
+   "Adunăm pe coloane; locurile goale țin loc de zerouri.",
+   "➕"
+  ],
+  [
+   "510 × 540 = ?",
+   "275 400",
+   [
+    "27 540",
+    "375 400",
+    "175 400"
+   ],
+   "Lăsăm zerourile deoparte: 51 × 54 = 2 754, apoi scriem cele două zerouri.",
+   "0️⃣"
+  ],
+  [
+   "978 × 542 = ?",
+   "530 076",
+   [
+    "89 976",
+    "530 077",
+    "530 075"
+   ],
+   "Trei produse parțiale, fiecare decalat cu încă un loc: 1 956 + 39 120 + 489 000 = 530 076.",
+   "✖️"
+  ],
+  [
+   "420 × 610 = ?",
+   "256 200",
+   [
+    "25 620",
+    "356 200",
+    "266 200"
+   ],
+   "Lăsăm zerourile deoparte: 42 × 61 = 2 562, apoi scriem cele două zerouri.",
+   "0️⃣"
+  ],
+  [
+   "540 × 490 = ?",
+   "264 600",
+   [
+    "26 460",
+    "364 600",
+    "254 600"
+   ],
+   "Lăsăm zerourile deoparte: 54 × 49 = 2 646, apoi scriem cele două zerouri.",
+   "0️⃣"
+  ],
+  [
+   "Estimează (rotunjește la sute): 499 × 211 ≈ ?",
+   "100 000",
+   [
+    "10 000",
+    "1 000 000",
+    "120 000"
+   ],
+   "500 × 200 = 100 000.",
+   "🎯"
+  ],
+  [
+   "284 × 768 = ?",
+   "218 112",
+   [
+    "39 192",
+    "218 212",
+    "218 012"
+   ],
+   "Trei produse parțiale, fiecare decalat cu încă un loc: 2 272 + 17 040 + 198 800 = 218 112.",
+   "✖️"
+  ],
+  [
+   "La 350 × 725, al treilea rând înseamnă de fapt…",
+   "245 000",
+   [
+    "24 500",
+    "246 000",
+    "2 450"
+   ],
+   "Cifra 7 înseamnă sute: 245 000.",
+   "↙️"
+  ],
+  [
+   "133 × 914 = ?",
+   "121 562",
+   [
+    "13 832",
+    "121 563",
+    "121 561"
+   ],
+   "Trei produse parțiale, fiecare decalat cu încă un loc: 532 + 1 330 + 119 700 = 121 562.",
+   "✖️"
+  ],
+  [
+   "699 × 839 = ?",
+   "586 461",
+   [
+    "83 181",
+    "585 461",
+    "587 461"
+   ],
+   "Trei produse parțiale, fiecare decalat cu încă un loc: 6 291 + 20 970 + 559 200 = 586 461.",
+   "✖️"
+  ],
+  [
+   "Estimează (rotunjește la sute): 233 × 671 ≈ ?",
+   "140 000",
+   [
+    "14 000",
+    "240 000",
+    "210 000"
+   ],
+   "200 × 700 = 140 000.",
+   "🎯"
+  ],
+  [
+   "661 × 186 = ?",
+   "122 946",
+   [
+    "63 456",
+    "122 947",
+    "122 945"
+   ],
+   "Trei produse parțiale, fiecare decalat cu încă un loc: 3 966 + 52 880 + 66 100 = 122 946.",
+   "✖️"
+  ],
+  [
+   "647 × 719 = ?",
+   "465 193",
+   [
+    "57 583",
+    "465 203",
+    "465 183"
+   ],
+   "Trei produse parțiale, fiecare decalat cu încă un loc: 5 823 + 6 470 + 452 900 = 465 193.",
+   "✖️"
+  ],
+  [
+   "995 × 838 = ?",
+   "833 810",
+   [
+    "117 410",
+    "933 810",
+    "733 810"
+   ],
+   "Trei produse parțiale, fiecare decalat cu încă un loc: 7 960 + 29 850 + 796 000 = 833 810.",
+   "✖️"
+  ],
+  [
+   "714 × 758 = ?",
+   "541 212",
+   [
+    "91 392",
+    "641 212",
+    "441 212"
+   ],
+   "Trei produse parțiale, fiecare decalat cu încă un loc: 5 712 + 35 700 + 499 800 = 541 212.",
+   "✖️"
+  ],
+  [
+   "Care este proba pentru 412 × 917 = 377 804?",
+   "917 × 412",
+   [
+    "412 + 917",
+    "377 804 − 412",
+    "412 × 917 + 412"
+   ],
+   "Schimbăm ordinea factorilor; produsul trebuie să iasă la fel.",
+   "✔️"
+  ],
+  [
+   "Adunăm produsele parțiale: 6 874 + 58 920 + 491 000 = ?",
+   "556 794",
+   [
+    "456 794",
+    "656 794",
+    "556 804"
+   ],
+   "Adunăm pe coloane; locurile goale țin loc de zerouri.",
+   "➕"
+  ],
+  [
+   "Care este proba pentru 837 × 825 = 690 525?",
+   "825 × 837",
+   [
+    "837 + 825",
+    "690 525 − 837",
+    "837 × 825 + 837"
+   ],
+   "Schimbăm ordinea factorilor; produsul trebuie să iasă la fel.",
+   "✔️"
+  ],
+  [
+   "546 × 282 = ?",
+   "153 972",
+   [
+    "55 692",
+    "154 972",
+    "152 972"
+   ],
+   "Trei produse parțiale, fiecare decalat cu încă un loc: 1 092 + 43 680 + 109 200 = 153 972.",
+   "✖️"
+  ],
+  [
+   "La 602 × 415, al treilea rând înseamnă de fapt…",
+   "240 800",
+   [
+    "24 080",
+    "241 800",
+    "2 408"
+   ],
+   "Cifra 4 înseamnă sute: 240 800.",
+   "↙️"
+  ],
+  [
+   "881 × 885 = ?",
+   "779 685",
+   [
+    "145 365",
+    "789 685",
+    "769 685"
+   ],
+   "Trei produse parțiale, fiecare decalat cu încă un loc: 4 405 + 70 480 + 704 800 = 779 685.",
+   "✖️"
+  ],
+  [
+   "Adunăm produsele parțiale: 2 755 + 49 590 + 385 700 = ?",
+   "438 045",
+   [
+    "438 044",
+    "438 046",
+    "437 045"
+   ],
+   "Adunăm pe coloane; locurile goale țin loc de zerouri.",
+   "➕"
+  ],
+  [
+   "Adunăm produsele parțiale: 1 512 + 15 120 + 75 600 = ?",
+   "92 232",
+   [
+    "92 132",
+    "92 332",
+    "92 233"
+   ],
+   "Adunăm pe coloane; locurile goale țin loc de zerouri.",
+   "➕"
+  ],
+  [
+   "471 × 534 = ?",
+   "251 514",
+   [
+    "39 564",
+    "251 504",
+    "251 524"
+   ],
+   "Trei produse parțiale, fiecare decalat cu încă un loc: 1 884 + 14 130 + 235 500 = 251 514.",
+   "✖️"
+  ],
+  [
+   "894 × 835 = ?",
+   "746 490",
+   [
+    "102 810",
+    "756 490",
+    "736 490"
+   ],
+   "Trei produse parțiale, fiecare decalat cu încă un loc: 4 470 + 26 820 + 715 200 = 746 490.",
+   "✖️"
+  ],
+  [
+   "265 × 235 = ?",
+   "62 275",
+   [
+    "14 575",
+    "62 175",
+    "62 375"
+   ],
+   "Trei produse parțiale, fiecare decalat cu încă un loc: 1 325 + 7 950 + 53 000 = 62 275.",
+   "✖️"
+  ],
+  [
+   "925 × 417 = ?",
+   "385 725",
+   [
+    "52 725",
+    "384 725",
+    "386 725"
+   ],
+   "Trei produse parțiale, fiecare decalat cu încă un loc: 6 475 + 9 250 + 370 000 = 385 725.",
+   "✖️"
+  ],
+  [
+   "Estimează (rotunjește la sute): 206 × 850 ≈ ?",
+   "180 000",
+   [
+    "18 000",
+    "280 000",
+    "270 000"
+   ],
+   "200 × 900 = 180 000.",
+   "🎯"
+  ],
+  [
+   "451 × 662 = ?",
+   "298 562",
+   [
+    "55 022",
+    "299 562",
+    "297 562"
+   ],
+   "Trei produse parțiale, fiecare decalat cu încă un loc: 902 + 27 060 + 270 600 = 298 562.",
+   "✖️"
+  ],
+  [
+   "950 × 380 = ?",
+   "361 000",
+   [
+    "36 100",
+    "461 000",
+    "362 000"
+   ],
+   "Lăsăm zerourile deoparte: 95 × 38 = 3 610, apoi scriem cele două zerouri.",
+   "0️⃣"
+  ],
+  [
+   "La 613 × 477, al doilea rând înseamnă de fapt…",
+   "42 910",
+   [
+    "4 291",
+    "429 100",
+    "43 910"
+   ],
+   "Cifra 7 înseamnă zeci: 42 910.",
+   "↙️"
+  ],
+  [
+   "531 × 327 = ?",
+   "173 637",
+   [
+    "30 267",
+    "172 637",
+    "174 637"
+   ],
+   "Trei produse parțiale, fiecare decalat cu încă un loc: 3 717 + 10 620 + 159 300 = 173 637.",
+   "✖️"
+  ],
+  [
+   "350 × 664 = ?",
+   "232 400",
+   [
+    "43 400",
+    "232 500",
+    "232 300"
+   ],
+   "Trei produse parțiale, fiecare decalat cu încă un loc: 1 400 + 21 000 + 210 000 = 232 400.",
+   "✖️"
+  ],
+  [
+   "Estimează (rotunjește la sute): 303 × 573 ≈ ?",
+   "180 000",
+   [
+    "18 000",
+    "280 000",
+    "240 000"
+   ],
+   "300 × 600 = 180 000.",
+   "🎯"
+  ],
+  [
+   "La 389 × 965, al doilea rând înseamnă de fapt…",
+   "23 340",
+   [
+    "2 334",
+    "233 400",
+    "24 340"
+   ],
+   "Cifra 6 înseamnă zeci: 23 340.",
+   "↙️"
+  ],
+  [
+   "La 605 × 416, al treilea rând înseamnă de fapt…",
+   "242 000",
+   [
+    "24 200",
+    "243 000",
+    "2 420"
+   ],
+   "Cifra 4 înseamnă sute: 242 000.",
+   "↙️"
+  ],
+  [
+   "976 × 993 = ?",
+   "969 168",
+   [
+    "178 608",
+    "969 268",
+    "969 068"
+   ],
+   "Trei produse parțiale, fiecare decalat cu încă un loc: 2 928 + 87 840 + 878 400 = 969 168.",
+   "✖️"
+  ],
+  [
+   "157 × 913 = ?",
+   "143 341",
+   [
+    "16 171",
+    "144 341",
+    "142 341"
+   ],
+   "Trei produse parțiale, fiecare decalat cu încă un loc: 471 + 1 570 + 141 300 = 143 341.",
+   "✖️"
+  ],
+  [
+   "597 × 633 = ?",
+   "377 901",
+   [
+    "55 521",
+    "378 001",
+    "377 801"
+   ],
+   "Trei produse parțiale, fiecare decalat cu încă un loc: 1 791 + 17 910 + 358 200 = 377 901.",
+   "✖️"
+  ],
+  [
+   "719 × 173 = ?",
+   "124 387",
+   [
+    "59 677",
+    "124 487",
+    "124 287"
+   ],
+   "Trei produse parțiale, fiecare decalat cu încă un loc: 2 157 + 50 330 + 71 900 = 124 387.",
+   "✖️"
+  ],
+  [
+   "La 917 × 364, al treilea rând înseamnă de fapt…",
+   "275 100",
+   [
+    "27 510",
+    "276 100",
+    "2 751"
+   ],
+   "Cifra 3 înseamnă sute: 275 100.",
+   "↙️"
+  ],
+  [
+   "241 × 537 = ?",
+   "129 417",
+   [
+    "20 967",
+    "229 417",
+    "129 416"
+   ],
+   "Trei produse parțiale, fiecare decalat cu încă un loc: 1 687 + 7 230 + 120 500 = 129 417.",
+   "✖️"
+  ],
+  [
+   "La 660 × 871, al doilea rând înseamnă de fapt…",
+   "46 200",
+   [
+    "4 620",
+    "462 000",
+    "47 200"
+   ],
+   "Cifra 7 înseamnă zeci: 46 200.",
+   "↙️"
+  ],
+  [
+   "755 × 487 = ?",
+   "367 685",
+   [
+    "95 885",
+    "267 685",
+    "467 685"
+   ],
+   "Trei produse parțiale, fiecare decalat cu încă un loc: 5 285 + 60 400 + 302 000 = 367 685.",
+   "✖️"
+  ],
+  [
+   "375 × 192 = ?",
+   "72 000",
+   [
+    "38 250",
+    "82 000",
+    "62 000"
+   ],
+   "Trei produse parțiale, fiecare decalat cu încă un loc: 750 + 33 750 + 37 500 = 72 000.",
+   "✖️"
+  ],
+  [
+   "Adunăm produsele parțiale: 1 299 + 12 990 + 173 200 = ?",
+   "187 489",
+   [
+    "187 499",
+    "187 479",
+    "187 488"
+   ],
+   "Adunăm pe coloane; locurile goale țin loc de zerouri.",
+   "➕"
+  ],
+  [
+   "494 × 844 = ?",
+   "416 936",
+   [
+    "61 256",
+    "516 936",
+    "316 936"
+   ],
+   "Trei produse parțiale, fiecare decalat cu încă un loc: 1 976 + 19 760 + 395 200 = 416 936.",
+   "✖️"
+  ],
+  [
+   "240 × 760 = ?",
+   "182 400",
+   [
+    "18 240",
+    "282 400",
+    "183 400"
+   ],
+   "Lăsăm zerourile deoparte: 24 × 76 = 1 824, apoi scriem cele două zerouri.",
+   "0️⃣"
+  ],
+  [
+   "740 × 540 = ?",
+   "399 600",
+   [
+    "39 960",
+    "499 600",
+    "299 600"
+   ],
+   "Lăsăm zerourile deoparte: 74 × 54 = 3 996, apoi scriem cele două zerouri.",
+   "0️⃣"
+  ],
+  [
+   "La 117 × 962, al treilea rând înseamnă de fapt…",
+   "105 300",
+   [
+    "10 530",
+    "106 300",
+    "1 053"
+   ],
+   "Cifra 9 înseamnă sute: 105 300.",
+   "↙️"
+  ],
+  [
+   "635 × 386 = ?",
+   "245 110",
+   [
+    "73 660",
+    "255 110",
+    "235 110"
+   ],
+   "Trei produse parțiale, fiecare decalat cu încă un loc: 3 810 + 50 800 + 190 500 = 245 110.",
+   "✖️"
+  ],
+  [
+   "Estimează (rotunjește la sute): 269 × 473 ≈ ?",
+   "150 000",
+   [
+    "15 000",
+    "250 000",
+    "200 000"
+   ],
+   "300 × 500 = 150 000.",
+   "🎯"
+  ],
+  [
+   "Estimează (rotunjește la sute): 938 × 221 ≈ ?",
+   "180 000",
+   [
+    "18 000",
+    "280 000",
+    "200 000"
+   ],
+   "900 × 200 = 180 000.",
+   "🎯"
+  ],
+  [
+   "Care este proba pentru 359 × 368 = 132 112?",
+   "368 × 359",
+   [
+    "359 + 368",
+    "132 112 − 359",
+    "359 × 368 + 359"
+   ],
+   "Schimbăm ordinea factorilor; produsul trebuie să iasă la fel.",
+   "✔️"
+  ],
+  [
+   "112 × 582 = ?",
+   "65 184",
+   [
+    "14 784",
+    "64 184",
+    "66 184"
+   ],
+   "Trei produse parțiale, fiecare decalat cu încă un loc: 224 + 8 960 + 56 000 = 65 184.",
+   "✖️"
+  ]
+ ],
+ "greu": [
+  [
+   "Fără să calculezi: 25 × 43 este mai mic decât…",
+   "1 500",
+   [
+    "800",
+    "150",
+    "68"
+   ],
+   "Rotunjim ambii factori în sus: 30 × 50 = 1 500.",
+   "⬆️"
+  ],
+  [
+   "Ce ordin de mărime are produsul 238 × 398?",
+   "zeci de mii",
+   [
+    "mii",
+    "sute de mii",
+    "milioane"
+   ],
+   "Estimăm: 200 × 400 = 80 000; exact 94 724.",
+   "🎯"
+  ],
+  [
+   "Fără să calculezi: între ce numere se află 24 × 93?",
+   "1 800 și 3 000",
+   [
+    "180 și 300",
+    "18 000 și 30 000",
+    "3 000 și 4 800"
+   ],
+   "20 × 90 = 1 800 și 30 × 100 = 3 000.",
+   "📏"
+  ],
+  [
+   "Atenție la zero: 728 × 307 = ?",
+   "223 496",
+   [
+    "26 936",
+    "223 495",
+    "223 497"
+   ],
+   "Sărim rândul de zerouri, dar rândul sutelor stă sub sute: 5 096 + 218 400 = 223 496.",
+   "0️⃣"
+  ],
+  [
+   "Nu uita zerourile: 400 × 280 = ?",
+   "112 000",
+   [
+    "11 200",
+    "1 120",
+    "212 000"
+   ],
+   "4 × 28 = 112, apoi cele trei zerouri: 112 000.",
+   "0️⃣"
+  ],
+  [
+   "O brutărie coace în fiecare zi 347 de pâini. Câte pâini în 292 de zile?",
+   "101 324",
+   [
+    "38 864",
+    "639",
+    "100 324"
+   ],
+   "347 × 292 = 101 324.",
+   "🏭"
+  ],
+  [
+   "Fără să calculezi: între ce numere se află 895 × 678?",
+   "480 000 și 630 000",
+   [
+    "48 000 și 63 000",
+    "4 800 și 6 300",
+    "580 000 și 730 000"
+   ],
+   "Rotunjim în jos: 480 000; rotunjim în sus: 630 000.",
+   "📏"
+  ],
+  [
+   "375 × 248 = ?",
+   "93 000",
+   [
+    "9 300",
+    "92 000",
+    "930 000"
+   ],
+   "Estimarea 400 × 200 = 80 000 arată că avem zeci de mii.",
+   "🚲"
+  ],
+  [
+   "O fabrică a făcut 37 000 de biciclete. Fiecare are 2 roți. Câte roți au trebuit?",
+   "74 000",
+   [
+    "37 002",
+    "7 400",
+    "73 000"
+   ],
+   "37 000 × 2 = 74 000.",
+   "🚲"
+  ],
+  [
+   "Fără să calculezi: între ce numere se află 566 × 366?",
+   "150 000 și 240 000",
+   [
+    "15 000 și 24 000",
+    "1 500 și 2 400",
+    "250 000 și 340 000"
+   ],
+   "Rotunjim în jos: 150 000; rotunjim în sus: 240 000.",
+   "📏"
+  ],
+  [
+   "Atenție la zero: 191 × 804 = ?",
+   "153 564",
+   [
+    "16 044",
+    "153 565",
+    "153 563"
+   ],
+   "Sărim rândul de zerouri, dar rândul sutelor stă sub sute: 764 + 152 800 = 153 564.",
+   "0️⃣"
+  ],
+  [
+   "Fără să calculezi: între ce numere se află 22 × 69?",
+   "1 200 și 2 100",
+   [
+    "120 și 210",
+    "12 000 și 21 000",
+    "2 100 și 3 300"
+   ],
+   "20 × 60 = 1 200 și 30 × 70 = 2 100.",
+   "📏"
+  ],
+  [
+   "Elena a decalat al treilea rând doar cu un loc și a obținut 70 970 la 755 × 634. Cât este corect?",
+   "478 670",
+   [
+    "70 970",
+    "578 670",
+    "378 670"
+   ],
+   "Al treilea rând se decalează cu două locuri: 478 670.",
+   "🕵️"
+  ],
+  [
+   "Fără să calculezi: între ce numere se află 738 × 403?",
+   "280 000 și 400 000",
+   [
+    "28 000 și 40 000",
+    "2 800 și 4 000",
+    "380 000 și 500 000"
+   ],
+   "Rotunjim în jos: 280 000; rotunjim în sus: 400 000.",
+   "📏"
+  ],
+  [
+   "Ce ordin de mărime are produsul 123 × 821?",
+   "sute de mii",
+   [
+    "mii",
+    "zeci de mii",
+    "milioane"
+   ],
+   "Estimăm: 100 × 800 = 80 000; exact 100 983.",
+   "🎯"
+  ],
+  [
+   "Fără să calculezi: între ce numere se află 524 × 160?",
+   "50 000 și 120 000",
+   [
+    "5 000 și 12 000",
+    "500 și 1 200",
+    "150 000 și 220 000"
+   ],
+   "Rotunjim în jos: 50 000; rotunjim în sus: 120 000.",
+   "📏"
+  ],
+  [
+   "Fără să calculezi: între ce numere se află 625 × 481?",
+   "240 000 și 350 000",
+   [
+    "24 000 și 35 000",
+    "2 400 și 3 500",
+    "340 000 și 450 000"
+   ],
+   "Rotunjim în jos: 240 000; rotunjim în sus: 350 000.",
+   "📏"
+  ],
+  [
+   "O fabrică a făcut 31 300 de mașini. Fiecare are 4 roți. Câte roți au trebuit?",
+   "125 200",
+   [
+    "31 304",
+    "12 520",
+    "115 200"
+   ],
+   "31 300 × 4 = 125 200.",
+   "🚲"
+  ],
+  [
+   "19 × 27 este mai mic decât 20 × 30 = 600, pentru că…",
+   "am rotunjit ambii factori în sus",
+   [
+    "am rotunjit în jos",
+    "am adunat factorii",
+    "am uitat un zero"
+   ],
+   "Cu factori mai mari, produsul crește.",
+   "⬆️"
+  ],
+  [
+   "Fără să calculezi: între ce numere se află 23 × 82?",
+   "1 600 și 2 700",
+   [
+    "160 și 270",
+    "16 000 și 27 000",
+    "2 700 și 4 300"
+   ],
+   "20 × 80 = 1 600 și 30 × 90 = 2 700.",
+   "📏"
+  ],
+  [
+   "Fără să calculezi: între ce numere se află 74 × 23?",
+   "1 400 și 2 400",
+   [
+    "140 și 240",
+    "14 000 și 24 000",
+    "2 400 și 3 800"
+   ],
+   "70 × 20 = 1 400 și 80 × 30 = 2 400.",
+   "📏"
+  ],
+  [
+   "Fără să calculezi: între ce numere se află 436 × 250?",
+   "80 000 și 150 000",
+   [
+    "8 000 și 15 000",
+    "800 și 1 500",
+    "180 000 și 250 000"
+   ],
+   "Rotunjim în jos: 80 000; rotunjim în sus: 150 000.",
+   "📏"
+  ],
+  [
+   "Un atelier face în fiecare săptămână 418 jucării. Câte jucării în 245 de săptămâni?",
+   "102 410",
+   [
+    "27 170",
+    "663",
+    "112 410"
+   ],
+   "418 × 245 = 102 410.",
+   "🏭"
+  ],
+  [
+   "Ce ordin de mărime are produsul 619 × 865?",
+   "sute de mii",
+   [
+    "mii",
+    "zeci de mii",
+    "milioane"
+   ],
+   "Estimăm: 600 × 900 = 540 000; exact 535 435.",
+   "🎯"
+  ],
+  [
+   "Nu uita zerourile: 600 × 360 = ?",
+   "216 000",
+   [
+    "21 600",
+    "2 160",
+    "316 000"
+   ],
+   "6 × 36 = 216, apoi cele trei zerouri: 216 000.",
+   "0️⃣"
+  ],
+  [
+   "Tudor a decalat al treilea rând doar cu un loc și a obținut 30 186 la 258 × 477. Cât este corect?",
+   "123 066",
+   [
+    "30 186",
+    "122 966",
+    "123 166"
+   ],
+   "Al treilea rând se decalează cu două locuri: 123 066.",
+   "🕵️"
+  ],
+  [
+   "Un atelier face în fiecare săptămână 404 jucării. Câte jucării în 214 săptămâni?",
+   "86 456",
+   [
+    "13 736",
+    "618",
+    "85 456"
+   ],
+   "404 × 214 = 86 456.",
+   "🏭"
+  ],
+  [
+   "Atenție la zero: 892 × 706 = ?",
+   "629 752",
+   [
+    "67 792",
+    "619 752",
+    "639 752"
+   ],
+   "Sărim rândul de zerouri, dar rândul sutelor stă sub sute: 5 352 + 624 400 = 629 752.",
+   "0️⃣"
+  ],
+  [
+   "Ce ordin de mărime are produsul 228 × 386?",
+   "zeci de mii",
+   [
+    "mii",
+    "sute de mii",
+    "milioane"
+   ],
+   "Estimăm: 200 × 400 = 80 000; exact 88 008.",
+   "🎯"
+  ],
+  [
+   "Nu uita zerourile: 500 × 610 = ?",
+   "305 000",
+   [
+    "30 500",
+    "3 050",
+    "405 000"
+   ],
+   "5 × 61 = 305, apoi cele trei zerouri: 305 000.",
+   "0️⃣"
+  ],
+  [
+   "Atenție la zero: 609 × 408 = ?",
+   "248 472",
+   [
+    "29 232",
+    "247 472",
+    "249 472"
+   ],
+   "Sărim rândul de zerouri, dar rândul sutelor stă sub sute: 4 872 + 243 600 = 248 472.",
+   "0️⃣"
+  ],
+  [
+   "O fabrică a făcut 35 300 de biciclete. Fiecare are 2 roți. Câte roți au trebuit?",
+   "70 600",
+   [
+    "35 302",
+    "7 060",
+    "80 600"
+   ],
+   "35 300 × 2 = 70 600.",
+   "🚲"
+  ],
+  [
+   "Fără să calculezi: 33 × 94 este mai mic decât…",
+   "4 000",
+   [
+    "2 700",
+    "400",
+    "127"
+   ],
+   "Rotunjim ambii factori în sus: 40 × 100 = 4 000.",
+   "⬆️"
+  ],
+  [
+   "Fără să calculezi: 213 × 342 se află între…",
+   "60 000 și 120 000",
+   [
+    "6 000 și 12 000",
+    "600 000 și 1 200 000",
+    "20 000 și 30 000"
+   ],
+   "200 × 300 = 60 000 și 300 × 400 = 120 000.",
+   "📏"
+  ],
+  [
+   "Nu uita zerourile: 800 × 930 = ?",
+   "744 000",
+   [
+    "74 400",
+    "7 440",
+    "844 000"
+   ],
+   "8 × 93 = 744, apoi cele trei zerouri: 744 000.",
+   "0️⃣"
+  ],
+  [
+   "Atenție la zero: 967 × 703 = ?",
+   "679 801",
+   [
+    "70 591",
+    "679 802",
+    "679 800"
+   ],
+   "Sărim rândul de zerouri, dar rândul sutelor stă sub sute: 2 901 + 676 900 = 679 801.",
+   "0️⃣"
+  ],
+  [
+   "Elena a decalat al treilea rând doar cu un loc și a obținut 101 244 la 649 × 786. Cât este corect?",
+   "510 114",
+   [
+    "101 244",
+    "510 104",
+    "510 124"
+   ],
+   "Al treilea rând se decalează cu două locuri: 510 114.",
+   "🕵️"
+  ],
+  [
+   "O fabrică produce în fiecare zi 325 de biciclete. Câte biciclete în 265 de zile de lucru?",
+   "86 125",
+   [
+    "27 625",
+    "590",
+    "86 225"
+   ],
+   "325 × 265 = 86 125.",
+   "🏭"
+  ],
+  [
+   "Fără să calculezi: între ce numere se află 69 × 71?",
+   "4 200 și 5 600",
+   [
+    "420 și 560",
+    "42 000 și 56 000",
+    "5 600 și 9 800"
+   ],
+   "60 × 70 = 4 200 și 70 × 80 = 5 600.",
+   "📏"
+  ],
+  [
+   "Un atelier face în fiecare săptămână 237 de jucării. Câte jucării în 229 de săptămâni?",
+   "54 273",
+   [
+    "11 613",
+    "466",
+    "55 273"
+   ],
+   "237 × 229 = 54 273.",
+   "🏭"
+  ],
+  [
+   "Ce ordin de mărime are produsul 191 × 385?",
+   "zeci de mii",
+   [
+    "mii",
+    "sute de mii",
+    "milioane"
+   ],
+   "Estimăm: 200 × 400 = 80 000; exact 73 535.",
+   "🎯"
+  ],
+  [
+   "Atenție la zero: 112 × 707 = ?",
+   "79 184",
+   [
+    "8 624",
+    "78 184",
+    "80 184"
+   ],
+   "Sărim rândul de zerouri, dar rândul sutelor stă sub sute: 784 + 78 400 = 79 184.",
+   "0️⃣"
+  ],
+  [
+   "Fără să calculezi: între ce numere se află 87 × 58?",
+   "4 000 și 5 400",
+   [
+    "400 și 540",
+    "40 000 și 54 000",
+    "5 400 și 9 400"
+   ],
+   "80 × 50 = 4 000 și 90 × 60 = 5 400.",
+   "📏"
+  ],
+  [
+   "Un atelier face în fiecare săptămână 291 de jucării. Câte jucării în 234 de săptămâni?",
+   "68 094",
+   [
+    "15 714",
+    "525",
+    "68 194"
+   ],
+   "291 × 234 = 68 094.",
+   "🏭"
+  ],
+  [
+   "Nu uita zerourile: 400 × 570 = ?",
+   "228 000",
+   [
+    "22 800",
+    "2 280",
+    "328 000"
+   ],
+   "4 × 57 = 228, apoi cele trei zerouri: 228 000.",
+   "0️⃣"
+  ],
+  [
+   "Tudor a decalat al treilea rând doar cu un loc și a obținut 90 160 la 920 × 818. Cât este corect?",
+   "752 560",
+   [
+    "90 160",
+    "752 660",
+    "752 460"
+   ],
+   "Al treilea rând se decalează cu două locuri: 752 560.",
+   "🕵️"
+  ],
+  [
+   "Atenție la zero: 775 × 801 = ?",
+   "620 775",
+   [
+    "62 775",
+    "720 775",
+    "520 775"
+   ],
+   "Sărim rândul de zerouri, dar rândul sutelor stă sub sute: 775 + 620 000 = 620 775.",
+   "0️⃣"
+  ],
+  [
+   "Atenție la zero: 842 × 701 = ?",
+   "590 242",
+   [
+    "59 782",
+    "600 242",
+    "580 242"
+   ],
+   "Sărim rândul de zerouri, dar rândul sutelor stă sub sute: 842 + 589 400 = 590 242.",
+   "0️⃣"
+  ],
+  [
+   "Fără să calculezi: 79 × 34 este mai mic decât…",
+   "3 200",
+   [
+    "2 100",
+    "320",
+    "113"
+   ],
+   "Rotunjim ambii factori în sus: 80 × 40 = 3 200.",
+   "⬆️"
+  ],
+  [
+   "243 × 207 = ?",
+   "50 301",
+   [
+    "6 561",
+    "50 401",
+    "49 301"
+   ],
+   "1 701 + 48 600 = 50 301; rândul sutelor stă sub sute.",
+   "0️⃣"
+  ],
+  [
+   "Atenție la zero: 320 × 708 = ?",
+   "226 560",
+   [
+    "24 960",
+    "216 560",
+    "236 560"
+   ],
+   "Sărim rândul de zerouri, dar rândul sutelor stă sub sute: 2 560 + 224 000 = 226 560.",
+   "0️⃣"
+  ],
+  [
+   "Radu a decalat al treilea rând doar cu un loc și a obținut 16 510 la 254 × 245. Cât este corect?",
+   "62 230",
+   [
+    "16 510",
+    "63 230",
+    "61 230"
+   ],
+   "Al treilea rând se decalează cu două locuri: 62 230.",
+   "🕵️"
+  ],
+  [
+   "Fără să calculezi: 15 × 91 este mai mic decât…",
+   "2 000",
+   [
+    "900",
+    "200",
+    "106"
+   ],
+   "Rotunjim ambii factori în sus: 20 × 100 = 2 000.",
+   "⬆️"
+  ],
+  [
+   "Atenție la zero: 670 × 705 = ?",
+   "472 350",
+   [
+    "50 250",
+    "473 350",
+    "471 350"
+   ],
+   "Sărim rândul de zerouri, dar rândul sutelor stă sub sute: 3 350 + 469 000 = 472 350.",
+   "0️⃣"
+  ],
+  [
+   "Fără să calculezi: 48 × 65 este mai mic decât…",
+   "3 500",
+   [
+    "2 400",
+    "350",
+    "113"
+   ],
+   "Rotunjim ambii factori în sus: 50 × 70 = 3 500.",
+   "⬆️"
+  ]
+ ]
+}

@@ -1,0 +1,1937 @@
+{
+ "id": "4-matematica-sutimea",
+ "titlu": "Zecimea și sutimea: fracții cu numitorul 10 și 100",
+ "clasa": 4,
+ "materie": "matematica",
+ "usor": [
+  [
+   "Într-un pătrat cu 100 de pătrățele, am colorat 8. Ce fracție am colorat?",
+   "8/100",
+   [
+    "8/10",
+    "100/8",
+    "92/100"
+   ],
+   "8 pătrățele din 100: 8/100.",
+   "🟩"
+  ],
+  [
+   "O bandă e împărțită în 10 părți egale. Am colorat nouă părți. Ce fracție este?",
+   "9/10",
+   [
+    "10/9",
+    "9/100",
+    "1/10"
+   ],
+   "9 părți din 10 părți egale: 9/10.",
+   "🎨"
+  ],
+  [
+   "Câți bani înseamnă 15/100 dintr-un leu?",
+   "15 bani",
+   [
+    "150 de bani",
+    "85 de bani",
+    "15 lei"
+   ],
+   "Un leu are 100 de bani; un ban este o sutime de leu.",
+   "🪙"
+  ],
+  [
+   "Un gard are 10 scânduri egale. Am vopsit trei scânduri. Ce fracție este?",
+   "3/10",
+   [
+    "10/3",
+    "3/100",
+    "7/10"
+   ],
+   "3 părți din 10 părți egale: 3/10.",
+   "🪵"
+  ],
+  [
+   "Într-un pătrat cu 100 de pătrățele, am colorat 69. Ce fracție am colorat?",
+   "69/100",
+   [
+    "69/10",
+    "100/69",
+    "31/100"
+   ],
+   "69 de pătrățele din 100: 69/100.",
+   "🟩"
+  ],
+  [
+   "O ciocolată are 10 pătrățele egale. Ai mâncat șapte pătrățele. Ce fracție este?",
+   "7/10",
+   [
+    "10/7",
+    "7/100",
+    "3/10"
+   ],
+   "7 părți din 10 părți egale: 7/10.",
+   "🍫"
+  ],
+  [
+   "Cum citim 85/100?",
+   "optzeci și cinci de sutimi",
+   [
+    "optzeci și cinci de zecimi",
+    "optzeci și cinci sutimi",
+    "optzeci și șase de sutimi"
+   ],
+   "De la douăzeci în sus spunem „de”: … de sutimi.",
+   "📖"
+  ],
+  [
+   "Câte sutimi sunt în 3 rânduri întregi ale pătratului de 100?",
+   "30",
+   [
+    "3",
+    "300",
+    "13"
+   ],
+   "Un rând are 10 pătrățele, adică 10 sutimi: 3 × 10 = 30.",
+   "🟩"
+  ],
+  [
+   "Într-un pătrat cu 100 de pătrățele, am colorat 66. Ce fracție am colorat?",
+   "66/100",
+   [
+    "66/10",
+    "100/66",
+    "34/100"
+   ],
+   "66 de pătrățele din 100: 66/100.",
+   "🟩"
+  ],
+  [
+   "O ciocolată are 10 pătrățele egale. Ai mâncat trei pătrățele. Ce fracție este?",
+   "3/10",
+   [
+    "10/3",
+    "3/100",
+    "7/10"
+   ],
+   "3 părți din 10 părți egale: 3/10.",
+   "🍫"
+  ],
+  [
+   "Un decimetru este ce parte dintr-un metru?",
+   "o zecime",
+   [
+    "o sutime",
+    "un sfert",
+    "o miime"
+   ],
+   "Un metru are 10 decimetri.",
+   "📏"
+  ],
+  [
+   "Am colorat 8/10 dintr-o bandă. Câte zecimi au rămas necolorate?",
+   "2",
+   [
+    "8",
+    "10",
+    "3"
+   ],
+   "Întregul are 10 zecimi: 10 − 8 = 2.",
+   "🎨"
+  ],
+  [
+   "Câte sutimi sunt în 6 rânduri întregi ale pătratului de 100?",
+   "60",
+   [
+    "6",
+    "600",
+    "16"
+   ],
+   "Un rând are 10 pătrățele, adică 10 sutimi: 6 × 10 = 60.",
+   "🟩"
+  ],
+  [
+   "Cum citim 59/100?",
+   "cincizeci și nouă de sutimi",
+   [
+    "cincizeci și nouă de zecimi",
+    "cincizeci și nouă sutimi",
+    "șaizeci de sutimi"
+   ],
+   "De la douăzeci în sus spunem „de”: … de sutimi.",
+   "📖"
+  ],
+  [
+   "Într-un pătrat cu 100 de pătrățele, am colorat 53. Ce fracție am colorat?",
+   "53/100",
+   [
+    "53/10",
+    "100/53",
+    "47/100"
+   ],
+   "53 de pătrățele din 100: 53/100.",
+   "🟩"
+  ],
+  [
+   "Câte sutimi sunt în 2 rânduri întregi ale pătratului de 100?",
+   "20",
+   [
+    "2",
+    "200",
+    "12"
+   ],
+   "Un rând are 10 pătrățele, adică 10 sutimi: 2 × 10 = 20.",
+   "🟩"
+  ],
+  [
+   "Într-un pătrat cu 100 de pătrățele, am colorat 68. Ce fracție am colorat?",
+   "68/100",
+   [
+    "68/10",
+    "100/68",
+    "32/100"
+   ],
+   "68 de pătrățele din 100: 68/100.",
+   "🟩"
+  ],
+  [
+   "Am colorat 7/10 dintr-o bandă. Câte zecimi au rămas necolorate?",
+   "3",
+   [
+    "7",
+    "10",
+    "4"
+   ],
+   "Întregul are 10 zecimi: 10 − 7 = 3.",
+   "🎨"
+  ],
+  [
+   "O ciocolată are 10 pătrățele egale. Ai mâncat două pătrățele. Ce fracție este?",
+   "2/10",
+   [
+    "10/2",
+    "2/100",
+    "8/10"
+   ],
+   "2 părți din 10 părți egale: 2/10.",
+   "🍫"
+  ],
+  [
+   "O ciocolată are 10 pătrățele egale. Ai mâncat un pătrățel. Ce fracție este?",
+   "1/10",
+   [
+    "10/1",
+    "1/100",
+    "9/10"
+   ],
+   "1 părți din 10 părți egale: 1/10.",
+   "🍫"
+  ],
+  [
+   "Am colorat 3/10 dintr-o bandă. Câte zecimi au rămas necolorate?",
+   "7",
+   [
+    "3",
+    "10",
+    "8"
+   ],
+   "Întregul are 10 zecimi: 10 − 3 = 7.",
+   "🎨"
+  ],
+  [
+   "O bandă e împărțită în 10 părți egale. Am colorat opt părți. Ce fracție este?",
+   "8/10",
+   [
+    "10/8",
+    "8/100",
+    "2/10"
+   ],
+   "8 părți din 10 părți egale: 8/10.",
+   "🎨"
+  ],
+  [
+   "Cum citim 3/100?",
+   "trei sutimi",
+   [
+    "trei zecimi",
+    "patru sutimi",
+    "două sutimi"
+   ],
+   "Sutime și zecime sunt cuvinte feminine: o sutime, două sutimi.",
+   "📖"
+  ],
+  [
+   "Câți bani înseamnă 52/100 dintr-un leu?",
+   "52 de bani",
+   [
+    "520 de bani",
+    "48 de bani",
+    "52 de lei"
+   ],
+   "Un leu are 100 de bani; un ban este o sutime de leu.",
+   "🪙"
+  ],
+  [
+   "Cum citim 17/100?",
+   "șaptesprezece sutimi",
+   [
+    "șaptesprezece zecimi",
+    "optsprezece sutimi",
+    "șaisprezece sutimi"
+   ],
+   "Sutime și zecime sunt cuvinte feminine: o sutime, două sutimi.",
+   "📖"
+  ],
+  [
+   "Câte sutimi sunt în 8 rânduri întregi ale pătratului de 100?",
+   "80",
+   [
+    "8",
+    "800",
+    "18"
+   ],
+   "Un rând are 10 pătrățele, adică 10 sutimi: 8 × 10 = 80.",
+   "🟩"
+  ],
+  [
+   "Într-un pătrat cu 100 de pătrățele, am colorat 14. Ce fracție am colorat?",
+   "14/100",
+   [
+    "14/10",
+    "100/14",
+    "86/100"
+   ],
+   "14 pătrățele din 100: 14/100.",
+   "🟩"
+  ],
+  [
+   "O zecime este o parte din…",
+   "10 părți egale",
+   [
+    "100 de părți egale",
+    "2 părți egale",
+    "10 părți oarecare"
+   ],
+   "Numitorul 10: am împărțit întregul în 10.",
+   "🔟"
+  ],
+  [
+   "Cum citim 1/100?",
+   "o sutime",
+   [
+    "o zecime",
+    "un sutime",
+    "două sutimi"
+   ],
+   "Sutime și zecime sunt cuvinte feminine: o sutime, două sutimi.",
+   "📖"
+  ],
+  [
+   "Într-un pătrat cu 100 de pătrățele, am colorat 63. Ce fracție am colorat?",
+   "63/100",
+   [
+    "63/10",
+    "100/63",
+    "37/100"
+   ],
+   "63 de pătrățele din 100: 63/100.",
+   "🟩"
+  ],
+  [
+   "Câți bani înseamnă 87/100 dintr-un leu?",
+   "87 de bani",
+   [
+    "870 de bani",
+    "13 bani",
+    "87 de lei"
+   ],
+   "Un leu are 100 de bani; un ban este o sutime de leu.",
+   "🪙"
+  ],
+  [
+   "Câte zecimi formează un întreg?",
+   "10",
+   [
+    "100",
+    "1",
+    "1 000"
+   ],
+   "Zece zecimi fac un întreg.",
+   "⚪"
+  ],
+  [
+   "Câte sutimi formează un întreg?",
+   "100",
+   [
+    "10",
+    "1",
+    "1 000"
+   ],
+   "O sută de sutimi fac un întreg.",
+   "⚪"
+  ],
+  [
+   "O bandă e împărțită în 10 părți egale. Am colorat patru părți. Ce fracție este?",
+   "4/10",
+   [
+    "10/4",
+    "4/100",
+    "6/10"
+   ],
+   "4 părți din 10 părți egale: 4/10.",
+   "🎨"
+  ],
+  [
+   "Cum citim 86/100?",
+   "optzeci și șase de sutimi",
+   [
+    "optzeci și șase de zecimi",
+    "optzeci și șase sutimi",
+    "optzeci și șapte de sutimi"
+   ],
+   "De la douăzeci în sus spunem „de”: … de sutimi.",
+   "📖"
+  ],
+  [
+   "Am colorat 1/10 dintr-o bandă. Câte zecimi au rămas necolorate?",
+   "9",
+   [
+    "1",
+    "10",
+    "99"
+   ],
+   "Întregul are 10 zecimi: 10 − 1 = 9.",
+   "🎨"
+  ],
+  [
+   "Într-un pătrat cu 100 de pătrățele, am colorat 79. Ce fracție am colorat?",
+   "79/100",
+   [
+    "79/10",
+    "100/79",
+    "21/100"
+   ],
+   "79 de pătrățele din 100: 79/100.",
+   "🟩"
+  ],
+  [
+   "Câte sutimi sunt în 7 rânduri întregi ale pătratului de 100?",
+   "70",
+   [
+    "7",
+    "700",
+    "17"
+   ],
+   "Un rând are 10 pătrățele, adică 10 sutimi: 7 × 10 = 70.",
+   "🟩"
+  ],
+  [
+   "Câți bani înseamnă 72/100 dintr-un leu?",
+   "72 de bani",
+   [
+    "720 de bani",
+    "28 de bani",
+    "72 de lei"
+   ],
+   "Un leu are 100 de bani; un ban este o sutime de leu.",
+   "🪙"
+  ],
+  [
+   "Cum citim 13/100?",
+   "treisprezece sutimi",
+   [
+    "treisprezece zecimi",
+    "paisprezece sutimi",
+    "douăsprezece sutimi"
+   ],
+   "Sutime și zecime sunt cuvinte feminine: o sutime, două sutimi.",
+   "📖"
+  ],
+  [
+   "Am colorat 9/10 dintr-o bandă. Câte zecimi au rămas necolorate?",
+   "1",
+   [
+    "9",
+    "10",
+    "2"
+   ],
+   "Întregul are 10 zecimi: 10 − 9 = 1.",
+   "🎨"
+  ],
+  [
+   "Cum citim 91/100?",
+   "nouăzeci și una de sutimi",
+   [
+    "nouăzeci și una de zecimi",
+    "nouăzeci și una sutimi",
+    "nouăzeci și unu de sutimi"
+   ],
+   "De la douăzeci în sus spunem „de”: … de sutimi.",
+   "📖"
+  ],
+  [
+   "Cum citim 90/100?",
+   "nouăzeci de sutimi",
+   [
+    "nouăzeci de zecimi",
+    "nouăzeci sutimi",
+    "nouăzeci și una de sutimi"
+   ],
+   "De la douăzeci în sus spunem „de”: … de sutimi.",
+   "📖"
+  ],
+  [
+   "Cum citim 55/100?",
+   "cincizeci și cinci de sutimi",
+   [
+    "cincizeci și cinci de zecimi",
+    "cincizeci și cinci sutimi",
+    "cincizeci și șase de sutimi"
+   ],
+   "De la douăzeci în sus spunem „de”: … de sutimi.",
+   "📖"
+  ],
+  [
+   "Câte sutimi sunt în 9 rânduri întregi ale pătratului de 100?",
+   "90",
+   [
+    "9",
+    "900",
+    "19"
+   ],
+   "Un rând are 10 pătrățele, adică 10 sutimi: 9 × 10 = 90.",
+   "🟩"
+  ],
+  [
+   "Într-un pătrat cu 100 de pătrățele, am colorat 76. Ce fracție am colorat?",
+   "76/100",
+   [
+    "76/10",
+    "100/76",
+    "24/100"
+   ],
+   "76 de pătrățele din 100: 76/100.",
+   "🟩"
+  ],
+  [
+   "O bandă e împărțită în 10 părți egale. Am colorat una parte. Ce fracție este?",
+   "1/10",
+   [
+    "10/1",
+    "1/100",
+    "9/10"
+   ],
+   "1 părți din 10 părți egale: 1/10.",
+   "🎨"
+  ],
+  [
+   "Câte sutimi sunt în 4 rânduri întregi ale pătratului de 100?",
+   "40",
+   [
+    "4",
+    "400",
+    "14"
+   ],
+   "Un rând are 10 pătrățele, adică 10 sutimi: 4 × 10 = 40.",
+   "🟩"
+  ],
+  [
+   "Într-un pătrat cu 100 de pătrățele, am colorat 37. Ce fracție am colorat?",
+   "37/100",
+   [
+    "37/10",
+    "100/37",
+    "63/100"
+   ],
+   "37 de pătrățele din 100: 37/100.",
+   "🟩"
+  ],
+  [
+   "Câți bani înseamnă 8/100 dintr-un leu?",
+   "8 bani",
+   [
+    "80 de bani",
+    "92 de bani",
+    "8 lei"
+   ],
+   "Un leu are 100 de bani; un ban este o sutime de leu.",
+   "🪙"
+  ],
+  [
+   "O sutime este o parte din…",
+   "100 de părți egale",
+   [
+    "10 părți egale",
+    "1 000 de părți egale",
+    "100 de părți oarecare"
+   ],
+   "Numitorul 100: am împărțit întregul în 100.",
+   "💯"
+  ],
+  [
+   "Cum citim 41/100?",
+   "patruzeci și una de sutimi",
+   [
+    "patruzeci și una de zecimi",
+    "patruzeci și una sutimi",
+    "patruzeci și unu de sutimi"
+   ],
+   "De la douăzeci în sus spunem „de”: … de sutimi.",
+   "📖"
+  ],
+  [
+   "Cum citim 58/100?",
+   "cincizeci și opt de sutimi",
+   [
+    "cincizeci și opt de zecimi",
+    "cincizeci și opt sutimi",
+    "cincizeci și nouă de sutimi"
+   ],
+   "De la douăzeci în sus spunem „de”: … de sutimi.",
+   "📖"
+  ],
+  [
+   "Cum citim 27/100?",
+   "douăzeci și șapte de sutimi",
+   [
+    "douăzeci și șapte de zecimi",
+    "douăzeci și șapte sutimi",
+    "douăzeci și opt de sutimi"
+   ],
+   "De la douăzeci în sus spunem „de”: … de sutimi.",
+   "📖"
+  ],
+  [
+   "Cum citim 40/100?",
+   "patruzeci de sutimi",
+   [
+    "patruzeci de zecimi",
+    "patruzeci sutimi",
+    "patruzeci și una de sutimi"
+   ],
+   "De la douăzeci în sus spunem „de”: … de sutimi.",
+   "📖"
+  ],
+  [
+   "Un gard are 10 scânduri egale. Am vopsit opt scânduri. Ce fracție este?",
+   "8/10",
+   [
+    "10/8",
+    "8/100",
+    "2/10"
+   ],
+   "8 părți din 10 părți egale: 8/10.",
+   "🪵"
+  ],
+  [
+   "Un centimetru este ce parte dintr-un metru?",
+   "o sutime",
+   [
+    "o zecime",
+    "o jumătate",
+    "o miime"
+   ],
+   "Un metru are 100 de centimetri.",
+   "📏"
+  ]
+ ],
+ "normal": [
+  [
+   "Sunt colorate 97/100 din pătrat. Ce fracție NU este colorată?",
+   "3/100",
+   [
+    "97/100",
+    "13/100",
+    "3/10"
+   ],
+   "100 − 97 = 3.",
+   "🟩"
+  ],
+  [
+   "În pătratul de 100 s-au colorat 6 rânduri întregi și încă 9 pătrățele. Ce fracție s-a colorat?",
+   "69/100",
+   [
+    "15/100",
+    "6/10",
+    "96/100"
+   ],
+   "6 × 10 + 9 = 69 pătrățele.",
+   "🟩"
+  ],
+  [
+   "Sunt colorate 43/100 din pătrat. Ce fracție NU este colorată?",
+   "57/100",
+   [
+    "43/100",
+    "67/100",
+    "57/10"
+   ],
+   "100 − 43 = 57.",
+   "🟩"
+  ],
+  [
+   "În pătratul de 100 s-au colorat 2 rânduri întregi și încă 9 pătrățele. Ce fracție s-a colorat?",
+   "29/100",
+   [
+    "11/100",
+    "2/10",
+    "92/100"
+   ],
+   "2 × 10 + 9 = 29 pătrățele.",
+   "🟩"
+  ],
+  [
+   "87 de centimetri de panglică reprezintă ce fracție dintr-un metru?",
+   "87/100",
+   [
+    "87/10",
+    "13/100",
+    "87/1000"
+   ],
+   "Un metru are 100 de centimetri.",
+   "🎀"
+  ],
+  [
+   "În pătratul de 100 s-au colorat 6 rânduri întregi și încă 7 pătrățele. Ce fracție s-a colorat?",
+   "67/100",
+   [
+    "13/100",
+    "6/10",
+    "76/100"
+   ],
+   "6 × 10 + 7 = 67 pătrățele.",
+   "🟩"
+  ],
+  [
+   "Pe o axă de la 0 la 1, împărțită în 10 părți egale, punctul e la a 4-a liniuță după 0. Ce fracție arată?",
+   "4/10",
+   [
+    "4/100",
+    "5/10",
+    "6/10"
+   ],
+   "Fiecare parte e o zecime; 4 părți: 4/10.",
+   "📍"
+  ],
+  [
+   "9 centimetri de panglică reprezintă ce fracție dintr-un metru?",
+   "9/100",
+   [
+    "9/10",
+    "91/100",
+    "9/1000"
+   ],
+   "Un metru are 100 de centimetri.",
+   "🎀"
+  ],
+  [
+   "Scrie cu cifre: nouăzeci și cinci de sutimi",
+   "95/100",
+   [
+    "95/10",
+    "100/95",
+    "85/100"
+   ],
+   "Numărul spus întâi e numărătorul; „sutimi” înseamnă numitorul 100.",
+   "✍️"
+  ],
+  [
+   "6/10 din pătrat ocupă cât…",
+   "60/100",
+   [
+    "6/100",
+    "16/100",
+    "600/100"
+   ],
+   "Șase zecimi sunt 6 rânduri, adică 60 de sutimi.",
+   "🟩"
+  ],
+  [
+   "În pătratul de 100 s-au colorat 7 rânduri întregi și încă 2 pătrățele. Ce fracție s-a colorat?",
+   "72/100",
+   [
+    "9/100",
+    "7/10",
+    "27/100"
+   ],
+   "7 × 10 + 2 = 72 pătrățele.",
+   "🟩"
+  ],
+  [
+   "În pătratul de 100 s-au colorat 4 rânduri întregi și încă 8 pătrățele. Ce fracție s-a colorat?",
+   "48/100",
+   [
+    "12/100",
+    "4/10",
+    "84/100"
+   ],
+   "4 × 10 + 8 = 48 pătrățele.",
+   "🟩"
+  ],
+  [
+   "Scrie cu cifre: șaizeci de sutimi",
+   "60/100",
+   [
+    "60/10",
+    "100/60",
+    "70/100"
+   ],
+   "Numărul spus întâi e numărătorul; „sutimi” înseamnă numitorul 100.",
+   "✍️"
+  ],
+  [
+   "53 de centimetri de panglică reprezintă ce fracție dintr-un metru?",
+   "53/100",
+   [
+    "53/10",
+    "47/100",
+    "53/1000"
+   ],
+   "Un metru are 100 de centimetri.",
+   "🎀"
+  ],
+  [
+   "Sunt colorate 56/100 din pătrat. Ce fracție NU este colorată?",
+   "44/100",
+   [
+    "56/100",
+    "54/100",
+    "44/10"
+   ],
+   "100 − 56 = 44.",
+   "🟩"
+  ],
+  [
+   "1/10 din pătrat ocupă cât…",
+   "10/100",
+   [
+    "1/100",
+    "11/100",
+    "100/100"
+   ],
+   "O zecime este un rând, adică 10 de sutimi.",
+   "🟩"
+  ],
+  [
+   "O bomboană costă 40 de bani. Ce fracție dintr-un leu este?",
+   "40/100",
+   [
+    "40/10",
+    "60/100",
+    "40/1000"
+   ],
+   "Un ban este o sutime dintr-un leu.",
+   "🍬"
+  ],
+  [
+   "3/10 din pătrat ocupă cât…",
+   "30/100",
+   [
+    "3/100",
+    "13/100",
+    "300/100"
+   ],
+   "Trei zecimi sunt 3 rânduri, adică 30 de sutimi.",
+   "🟩"
+  ],
+  [
+   "În pătratul de 100 s-au colorat 7 rânduri întregi și încă 1 pătrățel. Ce fracție s-a colorat?",
+   "71/100",
+   [
+    "8/100",
+    "7/10",
+    "17/100"
+   ],
+   "7 × 10 + 1 = 71 pătrățele.",
+   "🟩"
+  ],
+  [
+   "Scrie cu cifre: optzeci și șase de sutimi",
+   "86/100",
+   [
+    "86/10",
+    "100/86",
+    "96/100"
+   ],
+   "Numărul spus întâi e numărătorul; „sutimi” înseamnă numitorul 100.",
+   "✍️"
+  ],
+  [
+   "5 centimetri de panglică reprezintă ce fracție dintr-un metru?",
+   "5/100",
+   [
+    "5/10",
+    "95/100",
+    "5/1000"
+   ],
+   "Un metru are 100 de centimetri.",
+   "🎀"
+  ],
+  [
+   "Scrie cu cifre: cincizeci și șase de sutimi",
+   "56/100",
+   [
+    "56/10",
+    "100/56",
+    "66/100"
+   ],
+   "Numărul spus întâi e numărătorul; „sutimi” înseamnă numitorul 100.",
+   "✍️"
+  ],
+  [
+   "Pe o axă de la 0 la 1, împărțită în 10 părți egale, punctul e la a 7-a liniuță după 0. Ce fracție arată?",
+   "7/10",
+   [
+    "7/100",
+    "8/10",
+    "3/10"
+   ],
+   "Fiecare parte e o zecime; 7 părți: 7/10.",
+   "📍"
+  ],
+  [
+   "Sunt colorate 89/100 din pătrat. Ce fracție NU este colorată?",
+   "11/100",
+   [
+    "89/100",
+    "21/100",
+    "11/10"
+   ],
+   "100 − 89 = 11.",
+   "🟩"
+  ],
+  [
+   "9 decimetri reprezintă ce fracție dintr-un metru?",
+   "9/10",
+   [
+    "9/100",
+    "10/9",
+    "1/10"
+   ],
+   "Un metru are 10 decimetri.",
+   "📏"
+  ],
+  [
+   "Sunt colorate 6/100 din pătrat. Ce fracție NU este colorată?",
+   "94/100",
+   [
+    "6/100",
+    "104/100",
+    "94/10"
+   ],
+   "100 − 6 = 94.",
+   "🟩"
+  ],
+  [
+   "Scrie cu cifre: treizeci și una de sutimi",
+   "31/100",
+   [
+    "31/10",
+    "100/31",
+    "41/100"
+   ],
+   "Numărul spus întâi e numărătorul; „sutimi” înseamnă numitorul 100.",
+   "✍️"
+  ],
+  [
+   "4/10 din pătrat ocupă cât…",
+   "40/100",
+   [
+    "4/100",
+    "14/100",
+    "400/100"
+   ],
+   "Patru zecimi sunt 4 rânduri, adică 40 de sutimi.",
+   "🟩"
+  ],
+  [
+   "Pe o axă de la 0 la 1, împărțită în 10 părți egale, punctul e la a 3-a liniuță după 0. Ce fracție arată?",
+   "3/10",
+   [
+    "3/100",
+    "4/10",
+    "7/10"
+   ],
+   "Fiecare parte e o zecime; 3 părți: 3/10.",
+   "📍"
+  ],
+  [
+   "15 centimetri de panglică reprezintă ce fracție dintr-un metru?",
+   "15/100",
+   [
+    "15/10",
+    "85/100",
+    "15/1000"
+   ],
+   "Un metru are 100 de centimetri.",
+   "🎀"
+  ],
+  [
+   "3 decimetri reprezintă ce fracție dintr-un metru?",
+   "3/10",
+   [
+    "3/100",
+    "10/3",
+    "7/10"
+   ],
+   "Un metru are 10 decimetri.",
+   "📏"
+  ],
+  [
+   "59 de centimetri de panglică reprezintă ce fracție dintr-un metru?",
+   "59/100",
+   [
+    "59/10",
+    "41/100",
+    "59/1000"
+   ],
+   "Un metru are 100 de centimetri.",
+   "🎀"
+  ],
+  [
+   "Sunt colorate 47/100 din pătrat. Ce fracție NU este colorată?",
+   "53/100",
+   [
+    "47/100",
+    "63/100",
+    "53/10"
+   ],
+   "100 − 47 = 53.",
+   "🟩"
+  ],
+  [
+   "Scrie cu cifre: șaizeci și opt de sutimi",
+   "68/100",
+   [
+    "68/10",
+    "100/68",
+    "78/100"
+   ],
+   "Numărul spus întâi e numărătorul; „sutimi” înseamnă numitorul 100.",
+   "✍️"
+  ],
+  [
+   "5 decimetri reprezintă ce fracție dintr-un metru?",
+   "5/10",
+   [
+    "5/100",
+    "10/5",
+    "6/10"
+   ],
+   "Un metru are 10 decimetri.",
+   "📏"
+  ],
+  [
+   "În pătratul de 100 s-au colorat 5 rânduri întregi și încă 2 pătrățele. Ce fracție s-a colorat?",
+   "52/100",
+   [
+    "7/100",
+    "5/10",
+    "25/100"
+   ],
+   "5 × 10 + 2 = 52 pătrățele.",
+   "🟩"
+  ],
+  [
+   "65 de centimetri de panglică reprezintă ce fracție dintr-un metru?",
+   "65/100",
+   [
+    "65/10",
+    "35/100",
+    "65/1000"
+   ],
+   "Un metru are 100 de centimetri.",
+   "🎀"
+  ],
+  [
+   "9/10 din pătrat ocupă cât…",
+   "90/100",
+   [
+    "9/100",
+    "19/100",
+    "900/100"
+   ],
+   "Nouă zecimi sunt 9 rânduri, adică 90 de sutimi.",
+   "🟩"
+  ],
+  [
+   "5/10 din pătrat ocupă cât…",
+   "50/100",
+   [
+    "5/100",
+    "15/100",
+    "500/100"
+   ],
+   "Cinci zecimi sunt 5 rânduri, adică 50 de sutimi.",
+   "🟩"
+  ],
+  [
+   "Sunt colorate 65/100 din pătrat. Ce fracție NU este colorată?",
+   "35/100",
+   [
+    "65/100",
+    "45/100",
+    "35/10"
+   ],
+   "100 − 65 = 35.",
+   "🟩"
+  ],
+  [
+   "4 decimetri reprezintă ce fracție dintr-un metru?",
+   "4/10",
+   [
+    "4/100",
+    "10/4",
+    "6/10"
+   ],
+   "Un metru are 10 decimetri.",
+   "📏"
+  ],
+  [
+   "Scrie cu cifre: treizeci și trei de sutimi",
+   "33/100",
+   [
+    "33/10",
+    "100/33",
+    "43/100"
+   ],
+   "Numărul spus întâi e numărătorul; „sutimi” înseamnă numitorul 100.",
+   "✍️"
+  ],
+  [
+   "Scrie cu cifre: douăzeci și cinci de sutimi",
+   "25/100",
+   [
+    "25/10",
+    "100/25",
+    "35/100"
+   ],
+   "Numărul spus întâi e numărătorul; „sutimi” înseamnă numitorul 100.",
+   "✍️"
+  ],
+  [
+   "O bomboană costă 75 de bani. Ce fracție dintr-un leu este?",
+   "75/100",
+   [
+    "75/10",
+    "25/100",
+    "75/1000"
+   ],
+   "Un ban este o sutime dintr-un leu.",
+   "🍬"
+  ],
+  [
+   "Scrie cu cifre: nouăzeci și patru de sutimi",
+   "94/100",
+   [
+    "94/10",
+    "100/94",
+    "84/100"
+   ],
+   "Numărul spus întâi e numărătorul; „sutimi” înseamnă numitorul 100.",
+   "✍️"
+  ],
+  [
+   "Pe o axă de la 0 la 1, împărțită în 10 părți egale, punctul e la a 9-a liniuță după 0. Ce fracție arată?",
+   "9/10",
+   [
+    "9/100",
+    "10/10",
+    "1/10"
+   ],
+   "Fiecare parte e o zecime; 9 părți: 9/10.",
+   "📍"
+  ],
+  [
+   "Scrie cu cifre: treizeci și șase de sutimi",
+   "36/100",
+   [
+    "36/10",
+    "100/36",
+    "46/100"
+   ],
+   "Numărul spus întâi e numărătorul; „sutimi” înseamnă numitorul 100.",
+   "✍️"
+  ],
+  [
+   "Sunt colorate 75/100 din pătrat. Ce fracție NU este colorată?",
+   "25/100",
+   [
+    "75/100",
+    "35/100",
+    "25/10"
+   ],
+   "100 − 75 = 25.",
+   "🟩"
+  ],
+  [
+   "O bomboană costă 85 de bani. Ce fracție dintr-un leu este?",
+   "85/100",
+   [
+    "85/10",
+    "15/100",
+    "85/1000"
+   ],
+   "Un ban este o sutime dintr-un leu.",
+   "🍬"
+  ],
+  [
+   "Sunt colorate 3/100 din pătrat. Ce fracție NU este colorată?",
+   "97/100",
+   [
+    "3/100",
+    "107/100",
+    "97/10"
+   ],
+   "100 − 3 = 97.",
+   "🟩"
+  ],
+  [
+   "O bomboană costă 15 bani. Ce fracție dintr-un leu este?",
+   "15/100",
+   [
+    "15/10",
+    "85/100",
+    "15/1000"
+   ],
+   "Un ban este o sutime dintr-un leu.",
+   "🍬"
+  ],
+  [
+   "În pătratul de 100 s-au colorat 2 rânduri întregi și încă 2 pătrățele. Ce fracție s-a colorat?",
+   "22/100",
+   [
+    "4/100",
+    "2/10",
+    "32/100"
+   ],
+   "2 × 10 + 2 = 22 pătrățele.",
+   "🟩"
+  ],
+  [
+   "Pe o axă de la 0 la 1, împărțită în 10 părți egale, punctul e la prima liniuță după 0. Ce fracție arată?",
+   "1/10",
+   [
+    "1/100",
+    "2/10",
+    "9/10"
+   ],
+   "Fiecare parte e o zecime; 1 părți: 1/10.",
+   "📍"
+  ],
+  [
+   "O bomboană costă 60 de bani. Ce fracție dintr-un leu este?",
+   "60/100",
+   [
+    "60/10",
+    "40/100",
+    "60/1000"
+   ],
+   "Un ban este o sutime dintr-un leu.",
+   "🍬"
+  ],
+  [
+   "O bomboană costă 25 de bani. Ce fracție dintr-un leu este?",
+   "25/100",
+   [
+    "25/10",
+    "75/100",
+    "25/1000"
+   ],
+   "Un ban este o sutime dintr-un leu.",
+   "🍬"
+  ],
+  [
+   "Sunt colorate 76/100 din pătrat. Ce fracție NU este colorată?",
+   "24/100",
+   [
+    "76/100",
+    "34/100",
+    "24/10"
+   ],
+   "100 − 76 = 24.",
+   "🟩"
+  ],
+  [
+   "Scrie cu cifre: douăzeci și șapte de sutimi",
+   "27/100",
+   [
+    "27/10",
+    "100/27",
+    "37/100"
+   ],
+   "Numărul spus întâi e numărătorul; „sutimi” înseamnă numitorul 100.",
+   "✍️"
+  ],
+  [
+   "Pe o axă de la 0 la 1, împărțită în 10 părți egale, punctul e la a 2-a liniuță după 0. Ce fracție arată?",
+   "2/10",
+   [
+    "2/100",
+    "3/10",
+    "8/10"
+   ],
+   "Fiecare parte e o zecime; 2 părți: 2/10.",
+   "📍"
+  ],
+  [
+   "În pătratul de 100 s-au colorat 6 rânduri întregi și încă 6 pătrățele. Ce fracție s-a colorat?",
+   "66/100",
+   [
+    "12/100",
+    "6/10",
+    "76/100"
+   ],
+   "6 × 10 + 6 = 66 pătrățele.",
+   "🟩"
+  ],
+  [
+   "8/10 din pătrat ocupă cât…",
+   "80/100",
+   [
+    "8/100",
+    "18/100",
+    "800/100"
+   ],
+   "Opt zecimi sunt 8 rânduri, adică 80 de sutimi.",
+   "🟩"
+  ]
+ ],
+ "greu": [
+  [
+   "Ai 1 leu și cumperi ceva de 62 de bani. Ce fracție de leu îți rămâne?",
+   "38/100",
+   [
+    "62/100",
+    "8/10",
+    "38/10"
+   ],
+   "1 leu = 100 de bani; 100 − 62 = 38.",
+   "🪙"
+  ],
+  [
+   "Ana a colorat 1/10 din pătrat, iar Ion încă 20/100. Ce fracție au colorat împreună?",
+   "30/100",
+   [
+    "21/100",
+    "21/110",
+    "21/10"
+   ],
+   "1/10 = 10/100; 10 + 20 = 30.",
+   "🟩"
+  ],
+  [
+   "Ai 1 leu și cumperi ceva de 46 de bani. Ce fracție de leu îți rămâne?",
+   "54/100",
+   [
+    "46/100",
+    "4/10",
+    "54/10"
+   ],
+   "1 leu = 100 de bani; 100 − 46 = 54.",
+   "🪙"
+  ],
+  [
+   "Care fracție este cea mai mare: 84/100, 83/100, 6/100?",
+   "84/100",
+   [
+    "83/100",
+    "6/100",
+    "84/1000"
+   ],
+   "La același numitor, mai mare e cea cu numărătorul mai mare.",
+   "🏆"
+  ],
+  [
+   "Ai 1 leu și cumperi ceva de 8 bani. Ce fracție de leu îți rămâne?",
+   "92/100",
+   [
+    "8/100",
+    "2/10",
+    "92/10"
+   ],
+   "1 leu = 100 de bani; 100 − 8 = 92.",
+   "🪙"
+  ],
+  [
+   "Ana a colorat 4/10 din pătrat, iar Ion încă 12/100. Ce fracție au colorat împreună?",
+   "52/100",
+   [
+    "16/100",
+    "16/110",
+    "16/10"
+   ],
+   "4/10 = 40/100; 40 + 12 = 52.",
+   "🟩"
+  ],
+  [
+   "Câți centimetri mai trebuie la 27/100 m ca să avem un metru întreg?",
+   "73",
+   [
+    "27",
+    "3",
+    "83"
+   ],
+   "100 − 27 = 73 cm.",
+   "📏"
+  ],
+  [
+   "Dintr-o școală cu 100 de elevi, 21 merg la cercul de pictură. Ce fracție din elevi NU merg?",
+   "79/100",
+   [
+    "21/100",
+    "79/10",
+    "21/10"
+   ],
+   "100 − 21 = 79.",
+   "♟️"
+  ],
+  [
+   "Câți centimetri mai trebuie la 44/100 m ca să avem un metru întreg?",
+   "56",
+   [
+    "44",
+    "6",
+    "66"
+   ],
+   "100 − 44 = 56 cm.",
+   "📏"
+  ],
+  [
+   "Care este mai mare: 5/10 sau 7/100?",
+   "5/10",
+   [
+    "7/100",
+    "sunt egale",
+    "nu se pot compara"
+   ],
+   "5/10 = 50/100; comparăm 50 cu 7.",
+   "⚖️"
+  ],
+  [
+   "Care este mai mare: 9/10 sau 35/100?",
+   "9/10",
+   [
+    "35/100",
+    "sunt egale",
+    "nu se pot compara"
+   ],
+   "9/10 = 90/100; comparăm 90 cu 35.",
+   "⚖️"
+  ],
+  [
+   "Câți centimetri mai trebuie la 59/100 m ca să avem un metru întreg?",
+   "41",
+   [
+    "59",
+    "1",
+    "51"
+   ],
+   "100 − 59 = 41 cm.",
+   "📏"
+  ],
+  [
+   "Ion zice că 9/10 și 9/100 din pătrat sunt la fel. Are dreptate?",
+   "nu, 9/10 e mai mare",
+   [
+    "da, au același numărător",
+    "nu, 9/100 e mai mare",
+    "da, ambele sunt fracții"
+   ],
+   "9/10 = 9 rânduri; 9/100 = doar 9 pătrățele.",
+   "⚠️"
+  ],
+  [
+   "Ai 1 leu și cumperi ceva de 66 de bani. Ce fracție de leu îți rămâne?",
+   "34/100",
+   [
+    "66/100",
+    "4/10",
+    "34/10"
+   ],
+   "1 leu = 100 de bani; 100 − 66 = 34.",
+   "🪙"
+  ],
+  [
+   "Ai 1 leu și cumperi ceva de 82 de bani. Ce fracție de leu îți rămâne?",
+   "18/100",
+   [
+    "82/100",
+    "8/10",
+    "18/10"
+   ],
+   "1 leu = 100 de bani; 100 − 82 = 18.",
+   "🪙"
+  ],
+  [
+   "Ai 1 leu și cumperi ceva de 38 de bani. Ce fracție de leu îți rămâne?",
+   "62/100",
+   [
+    "38/100",
+    "2/10",
+    "62/10"
+   ],
+   "1 leu = 100 de bani; 100 − 38 = 62.",
+   "🪙"
+  ],
+  [
+   "Ion zice că 4/10 și 4/100 din pătrat sunt la fel. Are dreptate?",
+   "nu, 4/10 e mai mare",
+   [
+    "da, au același numărător",
+    "nu, 4/100 e mai mare",
+    "da, ambele sunt fracții"
+   ],
+   "4/10 = 4 rânduri; 4/100 = doar 4 pătrățele.",
+   "⚠️"
+  ],
+  [
+   "Care fracție este cea mai mare: 47/100, 58/100, 44/100?",
+   "58/100",
+   [
+    "47/100",
+    "44/100",
+    "58/1000"
+   ],
+   "La același numitor, mai mare e cea cu numărătorul mai mare.",
+   "🏆"
+  ],
+  [
+   "Câți centimetri mai trebuie la 34/100 m ca să avem un metru întreg?",
+   "66",
+   [
+    "34",
+    "6",
+    "76"
+   ],
+   "100 − 34 = 66 cm.",
+   "📏"
+  ],
+  [
+   "Care fracție este cea mai mare: 26/100, 91/100, 66/100?",
+   "91/100",
+   [
+    "26/100",
+    "66/100",
+    "91/1000"
+   ],
+   "La același numitor, mai mare e cea cu numărătorul mai mare.",
+   "🏆"
+  ],
+  [
+   "Care este mai mare: 6/10 sau 40/100?",
+   "6/10",
+   [
+    "40/100",
+    "sunt egale",
+    "nu se pot compara"
+   ],
+   "6/10 = 60/100; comparăm 60 cu 40.",
+   "⚖️"
+  ],
+  [
+   "Ana a colorat 4/10 din pătrat, iar Ion încă 47/100. Ce fracție au colorat împreună?",
+   "87/100",
+   [
+    "51/100",
+    "51/110",
+    "51/10"
+   ],
+   "4/10 = 40/100; 40 + 47 = 87.",
+   "🟩"
+  ],
+  [
+   "Care este mai mare: 6/10 sau 21/100?",
+   "6/10",
+   [
+    "21/100",
+    "sunt egale",
+    "nu se pot compara"
+   ],
+   "6/10 = 60/100; comparăm 60 cu 21.",
+   "⚖️"
+  ],
+  [
+   "Câți centimetri mai trebuie la 41/100 m ca să avem un metru întreg?",
+   "59",
+   [
+    "41",
+    "9",
+    "69"
+   ],
+   "100 − 41 = 59 cm.",
+   "📏"
+  ],
+  [
+   "Ion zice că 3/10 și 3/100 din pătrat sunt la fel. Are dreptate?",
+   "nu, 3/10 e mai mare",
+   [
+    "da, au același numărător",
+    "nu, 3/100 e mai mare",
+    "da, ambele sunt fracții"
+   ],
+   "3/10 = 3 rânduri; 3/100 = doar 3 pătrățele.",
+   "⚠️"
+  ],
+  [
+   "Dintr-o școală cu 100 de elevi, 11 merg la cercul de pictură. Ce fracție din elevi NU merg?",
+   "89/100",
+   [
+    "11/100",
+    "89/10",
+    "11/10"
+   ],
+   "100 − 11 = 89.",
+   "♟️"
+  ],
+  [
+   "Care este mai mare: 7/10 sau 7/100?",
+   "7/10",
+   [
+    "7/100",
+    "sunt egale",
+    "nu se pot compara"
+   ],
+   "7/10 = 70/100; comparăm 70 cu 7.",
+   "⚖️"
+  ],
+  [
+   "7/100 din pătrat înseamnă…",
+   "7 pătrățele",
+   [
+    "7 rânduri întregi",
+    "70 de pătrățele",
+    "7 pătrate întregi"
+   ],
+   "7/10 = 7 rânduri; 7/100 = doar 7 pătrățele.",
+   "⚠️"
+  ],
+  [
+   "Dintr-o școală cu 100 de elevi, 32 merg la cercul de șah. Ce fracție din elevi NU merg?",
+   "68/100",
+   [
+    "32/100",
+    "68/10",
+    "32/10"
+   ],
+   "100 − 32 = 68.",
+   "♟️"
+  ],
+  [
+   "Care fracție este cea mai mare: 99/100, 10/100, 63/100?",
+   "99/100",
+   [
+    "10/100",
+    "63/100",
+    "99/1000"
+   ],
+   "La același numitor, mai mare e cea cu numărătorul mai mare.",
+   "🏆"
+  ],
+  [
+   "Ai 1 leu și cumperi ceva de 25 de bani. Ce fracție de leu îți rămâne?",
+   "75/100",
+   [
+    "25/100",
+    "5/10",
+    "75/10"
+   ],
+   "1 leu = 100 de bani; 100 − 25 = 75.",
+   "🪙"
+  ],
+  [
+   "Ai 1 leu și cumperi ceva de 50 de bani. Ce fracție de leu îți rămâne?",
+   "50/100",
+   [
+    "9/10",
+    "50/10",
+    "60/100"
+   ],
+   "1 leu = 100 de bani; 100 − 50 = 50.",
+   "🪙"
+  ],
+  [
+   "Ce fracție este egală cu 4/10?",
+   "40/100",
+   [
+    "4/100",
+    "14/100",
+    "40/10"
+   ],
+   "O zecime = 10 sutimi; 4 zecimi = 40 de sutimi.",
+   "🟰"
+  ],
+  [
+   "Ana a colorat 4/10 din pătrat, iar Ion încă 42/100. Ce fracție au colorat împreună?",
+   "82/100",
+   [
+    "46/100",
+    "46/110",
+    "46/10"
+   ],
+   "4/10 = 40/100; 40 + 42 = 82.",
+   "🟩"
+  ],
+  [
+   "Ai 1 leu și cumperi ceva de 20 de bani. Ce fracție de leu îți rămâne?",
+   "80/100",
+   [
+    "20/100",
+    "9/10",
+    "80/10"
+   ],
+   "1 leu = 100 de bani; 100 − 20 = 80.",
+   "🪙"
+  ],
+  [
+   "Care este mai mare: 8/10 sau 83/100?",
+   "83/100",
+   [
+    "8/10",
+    "sunt egale",
+    "nu se pot compara"
+   ],
+   "8/10 = 80/100; comparăm 80 cu 83.",
+   "⚖️"
+  ],
+  [
+   "Ana a colorat 1/10 din pătrat, iar Ion încă 27/100. Ce fracție au colorat împreună?",
+   "37/100",
+   [
+    "28/100",
+    "28/110",
+    "28/10"
+   ],
+   "1/10 = 10/100; 10 + 27 = 37.",
+   "🟩"
+  ],
+  [
+   "Care fracție este cea mai mare: 61/100, 27/100, 30/100?",
+   "61/100",
+   [
+    "27/100",
+    "30/100",
+    "61/1000"
+   ],
+   "La același numitor, mai mare e cea cu numărătorul mai mare.",
+   "🏆"
+  ],
+  [
+   "Ai 1 leu și cumperi ceva de 24 de bani. Ce fracție de leu îți rămâne?",
+   "76/100",
+   [
+    "24/100",
+    "6/10",
+    "76/10"
+   ],
+   "1 leu = 100 de bani; 100 − 24 = 76.",
+   "🪙"
+  ],
+  [
+   "Ce fracție este egală cu 7/10?",
+   "70/100",
+   [
+    "7/100",
+    "17/100",
+    "70/10"
+   ],
+   "O zecime = 10 sutimi; 7 zecimi = 70 de sutimi.",
+   "🟰"
+  ],
+  [
+   "Care fracție este cea mai mare: 63/100, 90/100, 32/100?",
+   "90/100",
+   [
+    "63/100",
+    "32/100",
+    "90/1000"
+   ],
+   "La același numitor, mai mare e cea cu numărătorul mai mare.",
+   "🏆"
+  ],
+  [
+   "Ana a colorat 2/10 din pătrat, iar Ion încă 34/100. Ce fracție au colorat împreună?",
+   "54/100",
+   [
+    "36/100",
+    "36/110",
+    "36/10"
+   ],
+   "2/10 = 20/100; 20 + 34 = 54.",
+   "🟩"
+  ],
+  [
+   "Dintr-o școală cu 100 de elevi, 17 merg la cercul de pictură. Ce fracție din elevi NU merg?",
+   "83/100",
+   [
+    "17/100",
+    "83/10",
+    "17/10"
+   ],
+   "100 − 17 = 83.",
+   "♟️"
+  ],
+  [
+   "Care este mai mare: 9/10 sau 98/100?",
+   "98/100",
+   [
+    "9/10",
+    "sunt egale",
+    "nu se pot compara"
+   ],
+   "9/10 = 90/100; comparăm 90 cu 98.",
+   "⚖️"
+  ],
+  [
+   "Care este mai mare: 2/10 sau 9/100?",
+   "2/10",
+   [
+    "9/100",
+    "sunt egale",
+    "nu se pot compara"
+   ],
+   "2/10 = 20/100; comparăm 20 cu 9.",
+   "⚖️"
+  ],
+  [
+   "Care este mai mare: 7/10 sau 79/100?",
+   "79/100",
+   [
+    "7/10",
+    "sunt egale",
+    "nu se pot compara"
+   ],
+   "7/10 = 70/100; comparăm 70 cu 79.",
+   "⚖️"
+  ],
+  [
+   "Câți centimetri mai trebuie la 62/100 m ca să avem un metru întreg?",
+   "38",
+   [
+    "62",
+    "8",
+    "48"
+   ],
+   "100 − 62 = 38 cm.",
+   "📏"
+  ],
+  [
+   "Câți centimetri mai trebuie la 28/100 m ca să avem un metru întreg?",
+   "72",
+   [
+    "28",
+    "2",
+    "82"
+   ],
+   "100 − 28 = 72 cm.",
+   "📏"
+  ],
+  [
+   "Dintr-o școală cu 100 de elevi, 44 merg la cercul de pictură. Ce fracție din elevi NU merg?",
+   "56/100",
+   [
+    "44/100",
+    "56/10",
+    "44/10"
+   ],
+   "100 − 44 = 56.",
+   "♟️"
+  ],
+  [
+   "Care este mai mare: 9/10 sau 88/100?",
+   "9/10",
+   [
+    "88/100",
+    "sunt egale",
+    "nu se pot compara"
+   ],
+   "9/10 = 90/100; comparăm 90 cu 88.",
+   "⚖️"
+  ],
+  [
+   "Ion zice că 6/10 și 6/100 din pătrat sunt la fel. Are dreptate?",
+   "nu, 6/10 e mai mare",
+   [
+    "da, au același numărător",
+    "nu, 6/100 e mai mare",
+    "da, ambele sunt fracții"
+   ],
+   "6/10 = 6 rânduri; 6/100 = doar 6 pătrățele.",
+   "⚠️"
+  ],
+  [
+   "Ce fracție este egală cu 6/10?",
+   "60/100",
+   [
+    "6/100",
+    "16/100",
+    "60/10"
+   ],
+   "O zecime = 10 sutimi; 6 zecimi = 60 de sutimi.",
+   "🟰"
+  ],
+  [
+   "Ana a colorat 2/10 din pătrat, iar Ion încă 14/100. Ce fracție au colorat împreună?",
+   "34/100",
+   [
+    "16/100",
+    "16/110",
+    "16/10"
+   ],
+   "2/10 = 20/100; 20 + 14 = 34.",
+   "🟩"
+  ],
+  [
+   "Câți centimetri mai trebuie la 54/100 m ca să avem un metru întreg?",
+   "46",
+   [
+    "54",
+    "6",
+    "56"
+   ],
+   "100 − 54 = 46 cm.",
+   "📏"
+  ],
+  [
+   "1/100 din pătrat înseamnă…",
+   "1 pătrățel",
+   [
+    "1 rând întreg",
+    "10 de pătrățele",
+    "1 pătrate întregi"
+   ],
+   "1/10 = 1 rând; 1/100 = doar 1 pătrățel.",
+   "⚠️"
+  ],
+  [
+   "Ce fracție este egală cu 3/10?",
+   "30/100",
+   [
+    "3/100",
+    "13/100",
+    "30/10"
+   ],
+   "O zecime = 10 sutimi; 3 zecimi = 30 de sutimi.",
+   "🟰"
+  ],
+  [
+   "Dintr-o școală cu 100 de elevi, 35 merg la cercul de șah. Ce fracție din elevi NU merg?",
+   "65/100",
+   [
+    "35/100",
+    "65/10",
+    "35/10"
+   ],
+   "100 − 35 = 65.",
+   "♟️"
+  ],
+  [
+   "Ana a colorat 2/10 din pătrat, iar Ion încă 28/100. Ce fracție au colorat împreună?",
+   "48/100",
+   [
+    "30/100",
+    "30/110",
+    "30/10"
+   ],
+   "2/10 = 20/100; 20 + 28 = 48.",
+   "🟩"
+  ]
+ ]
+}

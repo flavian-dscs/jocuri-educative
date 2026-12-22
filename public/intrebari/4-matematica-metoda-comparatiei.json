@@ -1,0 +1,1874 @@
+{
+ "id": "4-matematica-metoda-comparatiei",
+ "titlu": "Probleme: metoda comparației",
+ "clasa": 4,
+ "materie": "matematica",
+ "usor": [
+  [
+   "5 pixuri costă 10 lei. Cât costă un pix?",
+   "2",
+   [
+    "5",
+    "3",
+    "1"
+   ],
+   "10 : 5 = 2.",
+   "🖊️"
+  ],
+  [
+   "3 mingi și o coardă costă 14 lei. 3 mingi și 2 coarde costă 16 lei. Ce s-a cumpărat în plus a doua oară?",
+   "o coardă",
+   [
+    "o minge",
+    "2 coarde",
+    "3 mingi"
+   ],
+   "Primul produs rămâne la fel; al doilea crește de la 1 la 2, adică cu 1.",
+   "⚽"
+  ],
+  [
+   "4 kg de mere și 1 kg de pere costă 42 de lei. 4 kg de mere și 3 kg de pere costă 46 de lei. Cât costă 1 kg de pere?",
+   "2",
+   [
+    "4",
+    "10",
+    "3"
+   ],
+   "2 kg de pere costă 46 − 42 = 4 lei; 4 : 2 = 2.",
+   "🍐"
+  ],
+  [
+   "4 mingi și 4 coarde costă 84 de lei. 4 mingi și 7 coarde costă 117 lei. Cât costă o coardă?",
+   "11",
+   [
+    "33",
+    "10",
+    "12"
+   ],
+   "3 coarde costă 117 − 84 = 33 lei; 33 : 3 = 11.",
+   "⚽"
+  ],
+  [
+   "O pâine și 2 cornuri costă 27 de lei. O pâine și 6 cornuri costă 67 de lei. Cât costă un corn?",
+   "10",
+   [
+    "40",
+    "7",
+    "11"
+   ],
+   "4 cornuri costă 67 − 27 = 40 lei; 40 : 4 = 10.",
+   "🥐"
+  ],
+  [
+   "Un suc și 4 brioșe costă 58 de lei. Un suc și 6 brioșe costă 80 de lei. Cu câți lei costă mai mult a doua cumpărătură?",
+   "22",
+   [
+    "138",
+    "80",
+    "11"
+   ],
+   "80 − 58 = 22 lei.",
+   "🧁"
+  ],
+  [
+   "4 pixuri costă 40 de lei. Cât costă un pix?",
+   "10",
+   [
+    "36",
+    "11",
+    "4"
+   ],
+   "40 : 4 = 10.",
+   "🖊️"
+  ],
+  [
+   "Știm că 1 kg de caise costă 9 lei. Câți lei costă 3 kg de caise?",
+   "27",
+   [
+    "12",
+    "36",
+    "26"
+   ],
+   "3 × 9 = 27.",
+   "🍒"
+  ],
+  [
+   "4 mingi și 4 coarde costă 72 de lei. 4 mingi și 7 coarde costă 102 lei. Cu câți lei costă mai mult a doua cumpărătură?",
+   "30",
+   [
+    "174",
+    "102",
+    "10"
+   ],
+   "102 − 72 = 30 lei.",
+   "⚽"
+  ],
+  [
+   "O pâine și un corn costă 15 lei. O pâine și 4 cornuri costă 39 de lei. Cât costă un corn?",
+   "8",
+   [
+    "24",
+    "7",
+    "9"
+   ],
+   "3 cornuri costă 39 − 15 = 24 lei; 24 : 3 = 8.",
+   "🥐"
+  ],
+  [
+   "5 pixuri costă 15 lei. Cât costă un pix?",
+   "3",
+   [
+    "10",
+    "4",
+    "5"
+   ],
+   "15 : 5 = 3.",
+   "🖊️"
+  ],
+  [
+   "4 mingi și 4 coarde costă 40 de lei. 4 mingi și 7 coarde costă 49 de lei. Cât costă o coardă?",
+   "3",
+   [
+    "9",
+    "7",
+    "4"
+   ],
+   "3 coarde costă 49 − 40 = 9 lei; 9 : 3 = 3.",
+   "⚽"
+  ],
+  [
+   "După ce aflăm prețul unui obiect, celălalt îl aflăm…",
+   "înlocuind într-un rând",
+   [
+    "ghicind",
+    "adunând sumele",
+    "împărțind la 2"
+   ],
+   "Scădem din sumă ce costă obiectele cunoscute.",
+   "🔁"
+  ],
+  [
+   "3 kg de cireșe și 1 kg de caise costă 38 de lei. 3 kg de cireșe și 5 kg de caise costă 70 de lei. Cât costă 1 kg de caise?",
+   "8",
+   [
+    "32",
+    "10",
+    "9"
+   ],
+   "4 kg de caise costă 70 − 38 = 32 lei; 32 : 4 = 8.",
+   "🍒"
+  ],
+  [
+   "4 pixuri costă 12 lei. Cât costă un pix?",
+   "3",
+   [
+    "8",
+    "4",
+    "2"
+   ],
+   "12 : 4 = 3.",
+   "🖊️"
+  ],
+  [
+   "1 kg de mere și 2 kg de pere costă 15 lei. 1 kg de mere și 3 kg de pere costă 19 lei. Cu câți lei costă mai mult a doua cumpărătură?",
+   "4",
+   [
+    "34",
+    "19",
+    "5"
+   ],
+   "19 − 15 = 4 lei.",
+   "🍐"
+  ],
+  [
+   "3 cărți și 4 caiete costă 81 de lei. 3 cărți și 7 caiete costă 117 lei. Cât costă un caiet?",
+   "12",
+   [
+    "36",
+    "11",
+    "13"
+   ],
+   "3 caiete costă 117 − 81 = 36 lei; 36 : 3 = 12.",
+   "📚"
+  ],
+  [
+   "5 pixuri costă 35 de lei. Cât costă un pix?",
+   "7",
+   [
+    "30",
+    "8",
+    "5"
+   ],
+   "35 : 5 = 7.",
+   "🖊️"
+  ],
+  [
+   "3 sucuri și o brioșă costă 57 de lei. 3 sucuri și 2 brioșe costă 69 de lei. Ce s-a cumpărat în plus a doua oară?",
+   "o brioșă",
+   [
+    "un suc",
+    "2 brioșe",
+    "3 sucuri"
+   ],
+   "Primul produs rămâne la fel; al doilea crește de la 1 la 2, adică cu 1.",
+   "🧁"
+  ],
+  [
+   "Un caiet și 2 pixuri costă 35 de lei. Un caiet și 3 pixuri costă 45 de lei. Cât costă un pix?",
+   "10",
+   [
+    "11",
+    "15",
+    "12"
+   ],
+   "Un pix costă 45 − 35 = 10 lei.",
+   "📒"
+  ],
+  [
+   "2 caiete și 4 pixuri costă 38 de lei. 2 caiete și 7 pixuri costă 62 de lei. Cât costă un pix?",
+   "8",
+   [
+    "24",
+    "3",
+    "9"
+   ],
+   "3 pixuri costă 62 − 38 = 24 lei; 24 : 3 = 8.",
+   "📒"
+  ],
+  [
+   "2 cărți și un caiet costă 39 de lei. 2 cărți și 5 caiete costă 83 de lei. Ce s-a cumpărat în plus a doua oară?",
+   "4 caiete",
+   [
+    "4 cărți",
+    "5 caiete",
+    "2 cărți"
+   ],
+   "Primul produs rămâne la fel; al doilea crește de la 1 la 5, adică cu 4.",
+   "📚"
+  ],
+  [
+   "2 caiete și un pix costă 19 lei. 2 caiete și 5 pixuri costă 47 de lei. Cât costă un pix?",
+   "7",
+   [
+    "28",
+    "6",
+    "8"
+   ],
+   "4 pixuri costă 47 − 19 = 28 lei; 28 : 4 = 7.",
+   "📒"
+  ],
+  [
+   "O minge și 3 coarde costă 24 de lei. O minge și 4 coarde costă 31 de lei. Ce s-a cumpărat în plus a doua oară?",
+   "o coardă",
+   [
+    "o minge",
+    "4 coarde",
+    "2 coarde"
+   ],
+   "Primul produs rămâne la fel; al doilea crește de la 3 la 4, adică cu 1.",
+   "⚽"
+  ],
+  [
+   "Când o mărime este la fel în ambele rânduri, ea…",
+   "se elimină prin scădere",
+   [
+    "se înmulțește",
+    "se adună de două ori",
+    "se pierde"
+   ],
+   "Scăzând rândurile, mărimea egală dispare.",
+   "➖"
+  ],
+  [
+   "O minge și 4 coarde costă 34 de lei. O minge și 5 coarde costă 42 de lei. Cu câți lei costă mai mult a doua cumpărătură?",
+   "8",
+   [
+    "76",
+    "42",
+    "9"
+   ],
+   "42 − 34 = 8 lei.",
+   "⚽"
+  ],
+  [
+   "Știm că 1 kg de caise costă 8 lei. Câți lei costă 4 kg de caise?",
+   "32",
+   [
+    "12",
+    "40",
+    "31"
+   ],
+   "4 × 8 = 32.",
+   "🍒"
+  ],
+  [
+   "4 pixuri costă 32 de lei. Cât costă un pix?",
+   "8",
+   [
+    "28",
+    "9",
+    "4"
+   ],
+   "32 : 4 = 8.",
+   "🖊️"
+  ],
+  [
+   "3 kg de cireșe și 2 kg de caise costă 48 de lei. 3 kg de cireșe și 6 kg de caise costă 72 de lei. Cu câți lei costă mai mult a doua cumpărătură?",
+   "24",
+   [
+    "120",
+    "72",
+    "6"
+   ],
+   "72 − 48 = 24 lei.",
+   "🍒"
+  ],
+  [
+   "4 cărți și 2 caiete costă 66 de lei. 4 cărți și 3 caiete costă 73 de lei. Cu câți lei costă mai mult a doua cumpărătură?",
+   "7",
+   [
+    "139",
+    "73",
+    "8"
+   ],
+   "73 − 66 = 7 lei.",
+   "📚"
+  ],
+  [
+   "3 mingi și o coardă costă 19 lei. 3 mingi și 4 coarde costă 49 de lei. Cu câți lei costă mai mult a doua cumpărătură?",
+   "30",
+   [
+    "68",
+    "49",
+    "10"
+   ],
+   "49 − 19 = 30 lei.",
+   "⚽"
+  ],
+  [
+   "O pâine și 3 cornuri costă 12 lei. O pâine și 7 cornuri costă 20 de lei. Ce s-a cumpărat în plus a doua oară?",
+   "4 cornuri",
+   [
+    "4 pâini",
+    "7 cornuri",
+    "o pâine"
+   ],
+   "Primul produs rămâne la fel; al doilea crește de la 3 la 7, adică cu 4.",
+   "🥐"
+  ],
+  [
+   "Știm că un pix costă 9 lei. Câți lei costă 5 pixuri?",
+   "45",
+   [
+    "14",
+    "54",
+    "44"
+   ],
+   "5 × 9 = 45.",
+   "📒"
+  ],
+  [
+   "O pâine și 4 cornuri costă 41 de lei. O pâine și 7 cornuri costă 62 de lei. Cu câți lei costă mai mult a doua cumpărătură?",
+   "21",
+   [
+    "103",
+    "62",
+    "7"
+   ],
+   "62 − 41 = 21 lei.",
+   "🥐"
+  ],
+  [
+   "3 creioane și 2 gume costă 37 de lei. 3 creioane și 6 gume costă 57 de lei. Cu câți lei costă mai mult a doua cumpărătură?",
+   "20",
+   [
+    "94",
+    "57",
+    "5"
+   ],
+   "57 − 37 = 20 lei.",
+   "✏️"
+  ],
+  [
+   "2 mingi și o coardă costă 25 de lei. 2 mingi și 4 coarde costă 46 de lei. Cu câți lei costă mai mult a doua cumpărătură?",
+   "21",
+   [
+    "71",
+    "46",
+    "7"
+   ],
+   "46 − 25 = 21 lei.",
+   "⚽"
+  ],
+  [
+   "O minge și 4 coarde costă 30 de lei. O minge și 8 coarde costă 46 de lei. Ce s-a cumpărat în plus a doua oară?",
+   "4 coarde",
+   [
+    "4 mingi",
+    "8 coarde",
+    "o minge"
+   ],
+   "Primul produs rămâne la fel; al doilea crește de la 4 la 8, adică cu 4.",
+   "⚽"
+  ],
+  [
+   "2 pâini și 4 cornuri costă 42 de lei. 2 pâini și 8 cornuri costă 78 de lei. Cât costă un corn?",
+   "9",
+   [
+    "36",
+    "3",
+    "10"
+   ],
+   "4 cornuri costă 78 − 42 = 36 lei; 36 : 4 = 9.",
+   "🥐"
+  ],
+  [
+   "4 kg de mere și 1 kg de pere costă 56 de lei. 4 kg de mere și 4 kg de pere costă 80 de lei. Cu câți lei costă mai mult a doua cumpărătură?",
+   "24",
+   [
+    "136",
+    "80",
+    "8"
+   ],
+   "80 − 56 = 24 lei.",
+   "🍐"
+  ],
+  [
+   "2 caiete și 2 pixuri costă 44 de lei. 2 caiete și 5 pixuri costă 80 de lei. Cât costă un pix?",
+   "12",
+   [
+    "36",
+    "10",
+    "13"
+   ],
+   "3 pixuri costă 80 − 44 = 36 lei; 36 : 3 = 12.",
+   "📒"
+  ],
+  [
+   "Știm că un caiet costă 9 lei. Câți lei costă 4 caiete?",
+   "36",
+   [
+    "13",
+    "45",
+    "35"
+   ],
+   "4 × 9 = 36.",
+   "📚"
+  ],
+  [
+   "4 sucuri și 3 brioșe costă 77 de lei. 4 sucuri și 4 brioșe costă 84 de lei. Cât costă o brioșă?",
+   "7",
+   [
+    "8",
+    "14",
+    "9"
+   ],
+   "O brioșă costă 84 − 77 = 7 lei.",
+   "🧁"
+  ],
+  [
+   "3 sucuri și 4 brioșe costă 36 de lei. 3 sucuri și 7 brioșe costă 45 de lei. Cu câți lei costă mai mult a doua cumpărătură?",
+   "9",
+   [
+    "81",
+    "45",
+    "3"
+   ],
+   "45 − 36 = 9 lei.",
+   "🧁"
+  ],
+  [
+   "2 kg de mere și 3 kg de pere costă 43 de lei. 2 kg de mere și 7 kg de pere costă 79 de lei. Cât costă 1 kg de pere?",
+   "9",
+   [
+    "36",
+    "8",
+    "10"
+   ],
+   "4 kg de pere costă 79 − 43 = 36 lei; 36 : 4 = 9.",
+   "🍐"
+  ],
+  [
+   "2 pixuri costă 14 lei. Cât costă un pix?",
+   "7",
+   [
+    "12",
+    "8",
+    "2"
+   ],
+   "14 : 2 = 7.",
+   "🖊️"
+  ],
+  [
+   "Un caiet și un pix costă 19 lei. Un caiet și 2 pixuri costă 31 de lei. Cât costă un pix?",
+   "12",
+   [
+    "13",
+    "7",
+    "14"
+   ],
+   "Un pix costă 31 − 19 = 12 lei.",
+   "📒"
+  ],
+  [
+   "Diferența dintre sume vine de la…",
+   "mărimea care s-a schimbat",
+   [
+    "mărimea care e la fel",
+    "ambele mărimi",
+    "niciuna"
+   ],
+   "Doar ce e diferit poate schimba suma.",
+   "🔍"
+  ],
+  [
+   "Știm că 1 kg de pere costă 2 lei. Câți lei costă 2 kg de pere?",
+   "4",
+   [
+    "6",
+    "3",
+    "5"
+   ],
+   "2 × 2 = 4.",
+   "🍐"
+  ],
+  [
+   "Metoda comparației ne ajută când avem…",
+   "două mărimi necunoscute în două situații",
+   [
+    "o singură operație",
+    "doar o sumă",
+    "un desen cu segmente"
+   ],
+   "Comparăm cele două situații.",
+   "⚖️"
+  ],
+  [
+   "3 cărți și 2 caiete costă 19 lei. 3 cărți și 4 caiete costă 23 de lei. Cât costă un caiet?",
+   "2",
+   [
+    "4",
+    "5",
+    "3"
+   ],
+   "2 caiete costă 23 − 19 = 4 lei; 4 : 2 = 2.",
+   "📚"
+  ],
+  [
+   "Știm că 1 kg de caise costă 4 lei. Câți lei costă 5 kg de caise?",
+   "20",
+   [
+    "9",
+    "24",
+    "19"
+   ],
+   "5 × 4 = 20.",
+   "🍒"
+  ],
+  [
+   "Știm că o gumă costă 3 lei. Câți lei costă 5 gume?",
+   "15",
+   [
+    "8",
+    "18",
+    "14"
+   ],
+   "5 × 3 = 15.",
+   "✏️"
+  ],
+  [
+   "2 pixuri costă 6 lei. Cât costă un pix?",
+   "3",
+   [
+    "4",
+    "2",
+    "5"
+   ],
+   "6 : 2 = 3.",
+   "🖊️"
+  ],
+  [
+   "Știm că o coardă costă 5 lei. Câți lei costă 4 coarde?",
+   "20",
+   [
+    "9",
+    "25",
+    "19"
+   ],
+   "4 × 5 = 20.",
+   "⚽"
+  ],
+  [
+   "La metoda comparației, așezăm datele…",
+   "unele sub altele, pe rânduri",
+   [
+    "într-un desen cu segmente",
+    "de la final spre început",
+    "oricum"
+   ],
+   "Așa vedem ce e la fel și ce diferă.",
+   "📋"
+  ],
+  [
+   "3 cărți și 2 caiete costă 32 de lei. 3 cărți și 5 caiete costă 53 de lei. Ce s-a cumpărat în plus a doua oară?",
+   "3 caiete",
+   [
+    "3 cărți",
+    "5 caiete",
+    "4 caiete"
+   ],
+   "Primul produs rămâne la fel; al doilea crește de la 2 la 5, adică cu 3.",
+   "📚"
+  ]
+ ],
+ "normal": [
+  [
+   "O pâine și 3 cornuri costă 33 de lei. 3 pâini și 12 cornuri costă 126 de lei. Cât costă un corn?",
+   "9",
+   [
+    "93",
+    "6",
+    "10"
+   ],
+   "Înmulțim primul rând cu 3: 99 de lei; 126 − 99 = 27, adică 3 cornuri; un corn: 9.",
+   "🥐"
+  ],
+  [
+   "O familie plătește la teatru 66 de lei pentru un adult și 3 copii. Alta plătește 79 de lei pentru un adult și 4 copii. Cât costă biletul unui copil?",
+   "13",
+   [
+    "14",
+    "27",
+    "18"
+   ],
+   "Un copil în plus: 79 − 66 = 13.",
+   "🎭"
+  ],
+  [
+   "3 creioane și 2 gume costă 19 lei. Dacă cumpărăm de 4 ori mai mult, obținem…",
+   "12 creioane și 8 gume = 76 de lei",
+   [
+    "12 creioane și 2 gume = 76 de lei",
+    "12 creioane și 8 gume = 19 lei",
+    "3 creioane și 8 gume = 76 de lei"
+   ],
+   "Înmulțim tot rândul: ambele cantități și suma.",
+   "✏️"
+  ],
+  [
+   "O pâine și 2 cornuri costă 21 de lei. 2 pâini și 5 cornuri costă 50 de lei. Cât costă un corn?",
+   "8",
+   [
+    "29",
+    "5",
+    "9"
+   ],
+   "Înmulțim primul rând cu 2: 42 de lei; 50 − 42 = 8, adică un corn; un corn: 8.",
+   "🥐"
+  ],
+  [
+   "Un creion și o gumă costă 11 lei. 2 creioane și 4 gume costă 26 de lei. Cât costă o gumă?",
+   "2",
+   [
+    "15",
+    "9",
+    "3"
+   ],
+   "Înmulțim primul rând cu 2: 22 de lei; 26 − 22 = 4, adică 2 gume; o gumă: 2.",
+   "✏️"
+  ],
+  [
+   "Elena știe: 1 kg de cireșe și 1 kg de caise costă 13 lei, iar 1 kg de caise costă 7 lei. Cât plătește pentru 1 kg de cireșe?",
+   "6",
+   [
+    "20",
+    "13",
+    "7"
+   ],
+   "13 − 1 × 7 = 6.",
+   "🍒"
+  ],
+  [
+   "3 pâini și 3 cornuri costă 51 de lei. 9 pâini și 11 cornuri costă 175 de lei. Ce facem întâi?",
+   "înmulțim primul rând cu 3",
+   [
+    "scădem direct sumele",
+    "împărțim al doilea rând la 4",
+    "adunăm cele două rânduri"
+   ],
+   "Așa avem 9 pâini în ambele rânduri.",
+   "🥐"
+  ],
+  [
+   "2 pâini și 2 cornuri costă 34 de lei. 6 pâini și 8 cornuri costă 126 de lei. Ce facem întâi?",
+   "înmulțim primul rând cu 3",
+   [
+    "scădem direct sumele",
+    "împărțim al doilea rând la 4",
+    "adunăm cele două rânduri"
+   ],
+   "Așa avem 6 pâini în ambele rânduri.",
+   "🥐"
+  ],
+  [
+   "O familie plătește la teatru 85 de lei pentru 2 adulți și 3 copii. Alta plătește 106 lei pentru 2 adulți și 6 copii. Cât costă biletul unui copil?",
+   "7",
+   [
+    "21",
+    "32",
+    "12"
+   ],
+   "3 copii în plus: 106 − 85 = 21; 21 : 3 = 7.",
+   "🎭"
+  ],
+  [
+   "5 sucuri și 3 brioșe costă 105 lei, iar 5 sucuri și 5 brioșe costă 125 de lei. Cât costă un suc?",
+   "15",
+   [
+    "10",
+    "75",
+    "16"
+   ],
+   "O brioșă costă 10; 5 sucuri: 105 − 30 = 75; 75 : 5 = 15.",
+   "🧁"
+  ],
+  [
+   "3 cărți și 2 caiete costă 59 de lei, iar 3 cărți și 3 caiete costă 69 de lei. Cât costă o carte?",
+   "13",
+   [
+    "10",
+    "39",
+    "14"
+   ],
+   "Un caiet costă 10; 3 cărți: 59 − 20 = 39; 39 : 3 = 13.",
+   "📚"
+  ],
+  [
+   "2 pâini și 2 cornuri costă 24 de lei. 6 pâini și 8 cornuri costă 86 de lei. Cât costă un corn?",
+   "7",
+   [
+    "62",
+    "5",
+    "8"
+   ],
+   "Înmulțim primul rând cu 3: 72 de lei; 86 − 72 = 14, adică 2 cornuri; un corn: 7.",
+   "🥐"
+  ],
+  [
+   "2 sucuri și 2 brioșe costă 44 de lei. 6 sucuri și 7 brioșe costă 139 de lei. Cât costă o brioșă?",
+   "7",
+   [
+    "95",
+    "15",
+    "8"
+   ],
+   "Înmulțim primul rând cu 3: 132 de lei; 139 − 132 = 7, adică o brioșă; o brioșă: 7.",
+   "🧁"
+  ],
+  [
+   "2 pâini și 2 cornuri: 28 de lei; 2 pâini și 4 cornuri: 34 de lei. Costă un corn 3 lei?",
+   "da",
+   [
+    "nu"
+   ],
+   "34 − 28 = 6, iar 6 : 2 = 3.",
+   "🥐"
+  ],
+  [
+   "O carte și 2 caiete costă 32 de lei. 3 cărți și 8 caiete costă 120 de lei. Cât costă un caiet?",
+   "12",
+   [
+    "88",
+    "8",
+    "13"
+   ],
+   "Înmulțim primul rând cu 3: 96 de lei; 120 − 96 = 24, adică 2 caiete; un caiet: 12.",
+   "📚"
+  ],
+  [
+   "3 kg de cireșe și 2 kg de caise: 46 de lei; 3 kg de cireșe și 5 kg de caise: 70 de lei. Costă 1 kg de caise 8 lei?",
+   "da",
+   [
+    "nu"
+   ],
+   "70 − 46 = 24, iar 24 : 3 = 8.",
+   "🍒"
+  ],
+  [
+   "O familie plătește la teatru 120 de lei pentru 3 adulți și 3 copii. Alta plătește 159 de lei pentru 3 adulți și 6 copii. Cât costă biletul unui copil?",
+   "13",
+   [
+    "39",
+    "27",
+    "18"
+   ],
+   "3 copii în plus: 159 − 120 = 39; 39 : 3 = 13.",
+   "🎭"
+  ],
+  [
+   "3 pâini și un corn costă 13 lei. 6 pâini și 3 cornuri costă 33 de lei. Ce facem întâi?",
+   "înmulțim primul rând cu 2",
+   [
+    "scădem direct sumele",
+    "împărțim al doilea rând la 3",
+    "adunăm cele două rânduri"
+   ],
+   "Așa avem 6 pâini în ambele rânduri.",
+   "🥐"
+  ],
+  [
+   "3 mingi și o coardă costă 42 de lei, iar 3 mingi și 5 coarde costă 90 de lei. Cât costă o minge?",
+   "10",
+   [
+    "12",
+    "30",
+    "11"
+   ],
+   "O coardă costă 12; 3 mingi: 42 − 12 = 30; 30 : 3 = 10.",
+   "⚽"
+  ],
+  [
+   "Un caiet și 3 pixuri costă 45 de lei. Dacă cumpărăm de 3 ori mai mult, obținem…",
+   "3 caiete și 9 pixuri = 135 de lei",
+   [
+    "3 caiete și 3 pixuri = 135 de lei",
+    "3 caiete și 9 pixuri = 45 de lei",
+    "un caiet și 9 pixuri = 135 de lei"
+   ],
+   "Înmulțim tot rândul: ambele cantități și suma.",
+   "📒"
+  ],
+  [
+   "3 kg de mere și 3 kg de pere costă 48 de lei, iar 3 kg de mere și 6 kg de pere costă 81 de lei. Cât costă 1 kg de mere?",
+   "5",
+   [
+    "11",
+    "15",
+    "6"
+   ],
+   "1 kg de pere costă 11; 3 kg de mere: 48 − 33 = 15; 15 : 3 = 5.",
+   "🍐"
+  ],
+  [
+   "2 kg de mere și 3 kg de pere costă 53 de lei. 4 kg de mere și 9 kg de pere costă 133 de lei. Cât costă 1 kg de pere?",
+   "9",
+   [
+    "80",
+    "13",
+    "10"
+   ],
+   "Înmulțim primul rând cu 2: 106 lei; 133 − 106 = 27, adică 3 kg de pere; 1 kg de pere: 9.",
+   "🍐"
+  ],
+  [
+   "1 kg de mere și 3 kg de pere costă 50 de lei. 2 kg de mere și 7 kg de pere costă 112 lei. Cât costă 1 kg de pere?",
+   "12",
+   [
+    "62",
+    "14",
+    "13"
+   ],
+   "Înmulțim primul rând cu 2: 100 de lei; 112 − 100 = 12, adică 1 kg de pere; 1 kg de pere: 12.",
+   "🍐"
+  ],
+  [
+   "2 creioane și 3 gume costă 27 de lei, iar 2 creioane și 5 gume costă 37 de lei. Cât costă un creion?",
+   "6",
+   [
+    "5",
+    "12",
+    "7"
+   ],
+   "O gumă costă 5; 2 creioane: 27 − 15 = 12; 12 : 2 = 6.",
+   "✏️"
+  ],
+  [
+   "Ioana știe: o carte și un caiet costă 14 lei, iar un caiet costă 11 lei. Cât plătește pentru o carte?",
+   "3",
+   [
+    "25",
+    "14",
+    "4"
+   ],
+   "14 − 1 × 11 = 3.",
+   "📚"
+  ],
+  [
+   "Vlad știe: un creion și o gumă costă 16 lei, iar o gumă costă 2 lei. Cât plătește pentru un creion?",
+   "14",
+   [
+    "18",
+    "16",
+    "15"
+   ],
+   "16 − 1 × 2 = 14.",
+   "✏️"
+  ],
+  [
+   "1 kg de mere și 3 kg de pere costă 23 de lei. Dacă cumpărăm de 4 ori mai mult, obținem…",
+   "4 kg de mere și 12 kg de pere = 92 de lei",
+   [
+    "4 kg de mere și 3 kg de pere = 92 de lei",
+    "4 kg de mere și 12 kg de pere = 23 de lei",
+    "1 kg de mere și 12 kg de pere = 92 de lei"
+   ],
+   "Înmulțim tot rândul: ambele cantități și suma.",
+   "🍐"
+  ],
+  [
+   "O familie plătește la teatru 106 lei pentru 3 adulți și 4 copii. Alta plătește 136 de lei pentru 3 adulți și 7 copii. Cât costă biletul unui copil?",
+   "10",
+   [
+    "30",
+    "22",
+    "15"
+   ],
+   "3 copii în plus: 136 − 106 = 30; 30 : 3 = 10.",
+   "🎭"
+  ],
+  [
+   "3 mingi și 2 coarde costă 44 de lei. 9 mingi și 9 coarde costă 144 de lei. Ce facem întâi?",
+   "înmulțim primul rând cu 3",
+   [
+    "scădem direct sumele",
+    "împărțim al doilea rând la 4",
+    "adunăm cele două rânduri"
+   ],
+   "Așa avem 9 mingi în ambele rânduri.",
+   "⚽"
+  ],
+  [
+   "2 sucuri și 3 brioșe: 16 lei; 2 sucuri și 5 brioșe: 24 de lei. Costă o brioșă 4 lei?",
+   "da",
+   [
+    "nu"
+   ],
+   "24 − 16 = 8, iar 8 : 2 = 4.",
+   "🧁"
+  ],
+  [
+   "4 mingi și o coardă costă 58 de lei, iar 4 mingi și 3 coarde costă 70 de lei. Cât costă o minge?",
+   "13",
+   [
+    "6",
+    "52",
+    "14"
+   ],
+   "O coardă costă 6; 4 mingi: 58 − 6 = 52; 52 : 4 = 13.",
+   "⚽"
+  ],
+  [
+   "3 kg de mere și 2 kg de pere costă 27 de lei. 6 kg de mere și 6 kg de pere costă 60 de lei. Cât costă 1 kg de pere?",
+   "3",
+   [
+    "33",
+    "7",
+    "4"
+   ],
+   "Înmulțim primul rând cu 2: 54 de lei; 60 − 54 = 6, adică 2 kg de pere; 1 kg de pere: 3.",
+   "🍐"
+  ],
+  [
+   "3 sucuri și o brioșă costă 30 de lei. 9 sucuri și 6 brioșe costă 117 lei. Cât costă o brioșă?",
+   "9",
+   [
+    "87",
+    "7",
+    "10"
+   ],
+   "Înmulțim primul rând cu 3: 90 de lei; 117 − 90 = 27, adică 3 brioșe; o brioșă: 9.",
+   "🧁"
+  ],
+  [
+   "5 cărți și 2 caiete costă 44 de lei, iar 5 cărți și 3 caiete costă 56 de lei. Cât costă o carte?",
+   "4",
+   [
+    "12",
+    "20",
+    "5"
+   ],
+   "Un caiet costă 12; 5 cărți: 44 − 24 = 20; 20 : 5 = 4.",
+   "📚"
+  ],
+  [
+   "2 mingi și 2 coarde costă 34 de lei. 4 mingi și 6 coarde costă 84 de lei. Cât costă o coardă?",
+   "8",
+   [
+    "50",
+    "9",
+    "10"
+   ],
+   "Înmulțim primul rând cu 2: 68 de lei; 84 − 68 = 16, adică 2 coarde; o coardă: 8.",
+   "⚽"
+  ],
+  [
+   "O familie plătește la teatru 104 lei pentru 2 adulți și 2 copii. Alta plătește 123 de lei pentru 2 adulți și 3 copii. Cât costă biletul unui copil?",
+   "19",
+   [
+    "20",
+    "33",
+    "24"
+   ],
+   "Un copil în plus: 123 − 104 = 19.",
+   "🎭"
+  ],
+  [
+   "4 caiete și 2 pixuri costă 26 de lei, iar 4 caiete și 5 pixuri costă 35 de lei. Cât costă un caiet?",
+   "5",
+   [
+    "3",
+    "20",
+    "6"
+   ],
+   "Un pix costă 3; 4 caiete: 26 − 6 = 20; 20 : 4 = 5.",
+   "📒"
+  ],
+  [
+   "O pâine și 2 cornuri costă 27 de lei. Dacă cumpărăm de 2 ori mai mult, obținem…",
+   "2 pâini și 4 cornuri = 54 de lei",
+   [
+    "2 pâini și 2 cornuri = 54 de lei",
+    "2 pâini și 4 cornuri = 27 de lei",
+    "o pâine și 4 cornuri = 54 de lei"
+   ],
+   "Înmulțim tot rândul: ambele cantități și suma.",
+   "🥐"
+  ],
+  [
+   "3 creioane și o gumă costă 42 de lei. 9 creioane și 6 gume costă 144 de lei. Ce facem întâi?",
+   "înmulțim primul rând cu 3",
+   [
+    "scădem direct sumele",
+    "împărțim al doilea rând la 4",
+    "adunăm cele două rânduri"
+   ],
+   "Așa avem 9 creioane în ambele rânduri.",
+   "✏️"
+  ],
+  [
+   "2 sucuri și o brioșă costă 21 de lei, iar 2 sucuri și 2 brioșe costă 24 de lei. Cât costă un suc?",
+   "9",
+   [
+    "3",
+    "18",
+    "10"
+   ],
+   "O brioșă costă 3; 2 sucuri: 21 − 3 = 18; 18 : 2 = 9.",
+   "🧁"
+  ],
+  [
+   "Elena știe: 3 mingi și 2 coarde costă 52 de lei, iar o coardă costă 8 lei. Cât plătește pentru 3 mingi?",
+   "36",
+   [
+    "44",
+    "68",
+    "37"
+   ],
+   "52 − 2 × 8 = 36.",
+   "⚽"
+  ],
+  [
+   "5 caiete și 2 pixuri costă 47 de lei, iar 5 caiete și 6 pixuri costă 91 de lei. Cât costă un caiet?",
+   "5",
+   [
+    "11",
+    "25",
+    "6"
+   ],
+   "Un pix costă 11; 5 caiete: 47 − 22 = 25; 25 : 5 = 5.",
+   "📒"
+  ],
+  [
+   "O familie plătește la teatru 58 de lei pentru 2 adulți și 2 copii. Alta plătește 76 de lei pentru 2 adulți și 5 copii. Cât costă biletul unui copil?",
+   "6",
+   [
+    "18",
+    "23",
+    "11"
+   ],
+   "3 copii în plus: 76 − 58 = 18; 18 : 3 = 6.",
+   "🎭"
+  ],
+  [
+   "3 cărți și 3 caiete costă 57 de lei, iar 3 cărți și 4 caiete costă 66 de lei. Cât costă o carte?",
+   "10",
+   [
+    "9",
+    "30",
+    "11"
+   ],
+   "Un caiet costă 9; 3 cărți: 57 − 27 = 30; 30 : 3 = 10.",
+   "📚"
+  ],
+  [
+   "2 sucuri și 4 brioșe costă 52 de lei, iar 2 sucuri și 7 brioșe costă 85 de lei. Cât costă un suc?",
+   "4",
+   [
+    "11",
+    "8",
+    "5"
+   ],
+   "O brioșă costă 11; 2 sucuri: 52 − 44 = 8; 8 : 2 = 4.",
+   "🧁"
+  ],
+  [
+   "3 cărți și 2 caiete costă 49 de lei. Dacă cumpărăm de 2 ori mai mult, obținem…",
+   "6 cărți și 4 caiete = 98 de lei",
+   [
+    "6 cărți și 2 caiete = 98 de lei",
+    "6 cărți și 4 caiete = 49 de lei",
+    "3 cărți și 4 caiete = 98 de lei"
+   ],
+   "Înmulțim tot rândul: ambele cantități și suma.",
+   "📚"
+  ],
+  [
+   "3 mingi și 2 coarde: 29 de lei; 3 mingi și 4 coarde: 43 de lei. Costă o coardă 8 lei?",
+   "nu",
+   [
+    "da"
+   ],
+   "43 − 29 = 14, iar 14 : 2 = 7.",
+   "⚽"
+  ],
+  [
+   "2 sucuri și 2 brioșe costă 28 de lei. Dacă cumpărăm de 2 ori mai mult, obținem…",
+   "4 sucuri și 4 brioșe = 56 de lei",
+   [
+    "4 sucuri și 2 brioșe = 56 de lei",
+    "4 sucuri și 4 brioșe = 28 de lei",
+    "2 sucuri și 4 brioșe = 56 de lei"
+   ],
+   "Înmulțim tot rândul: ambele cantități și suma.",
+   "🧁"
+  ],
+  [
+   "2 caiete și 3 pixuri costă 24 de lei. 4 caiete și 8 pixuri costă 60 de lei. Ce facem întâi?",
+   "înmulțim primul rând cu 2",
+   [
+    "scădem direct sumele",
+    "împărțim al doilea rând la 3",
+    "adunăm cele două rânduri"
+   ],
+   "Așa avem 4 caiete în ambele rânduri.",
+   "📒"
+  ],
+  [
+   "Elena știe: o pâine și 3 cornuri costă 21 de lei, iar un corn costă 3 lei. Cât plătește pentru o pâine?",
+   "12",
+   [
+    "18",
+    "30",
+    "15"
+   ],
+   "21 − 3 × 3 = 12.",
+   "🥐"
+  ],
+  [
+   "Maria știe: 3 pâini și un corn costă 37 de lei, iar un corn costă 7 lei. Cât plătește pentru 3 pâini?",
+   "30",
+   [
+    "44",
+    "37",
+    "31"
+   ],
+   "37 − 1 × 7 = 30.",
+   "🥐"
+  ],
+  [
+   "5 creioane și 4 gume costă 92 de lei, iar 5 creioane și 8 gume costă 124 de lei. Cât costă un creion?",
+   "12",
+   [
+    "8",
+    "60",
+    "13"
+   ],
+   "O gumă costă 8; 5 creioane: 92 − 32 = 60; 60 : 5 = 12.",
+   "✏️"
+  ],
+  [
+   "Un caiet și un pix costă 13 lei. 2 caiete și 5 pixuri costă 50 de lei. Cât costă un pix?",
+   "8",
+   [
+    "37",
+    "5",
+    "9"
+   ],
+   "Înmulțim primul rând cu 2: 26 de lei; 50 − 26 = 24, adică 3 pixuri; un pix: 8.",
+   "📒"
+  ],
+  [
+   "4 caiete și 3 pixuri costă 46 de lei, iar 4 caiete și 6 pixuri costă 52 de lei. Cât costă un caiet?",
+   "10",
+   [
+    "2",
+    "40",
+    "11"
+   ],
+   "Un pix costă 2; 4 caiete: 46 − 6 = 40; 40 : 4 = 10.",
+   "📒"
+  ],
+  [
+   "2 kg de mere și 2 kg de pere costă 24 de lei. 6 kg de mere și 8 kg de pere costă 80 de lei. Cât costă 1 kg de pere?",
+   "4",
+   [
+    "56",
+    "8",
+    "5"
+   ],
+   "Înmulțim primul rând cu 3: 72 de lei; 80 − 72 = 8, adică 2 kg de pere; 1 kg de pere: 4.",
+   "🍐"
+  ],
+  [
+   "3 sucuri și 3 brioșe costă 30 de lei, iar 3 sucuri și 7 brioșe costă 58 de lei. Cât costă un suc?",
+   "3",
+   [
+    "7",
+    "9",
+    "4"
+   ],
+   "O brioșă costă 7; 3 sucuri: 30 − 21 = 9; 9 : 3 = 3.",
+   "🧁"
+  ],
+  [
+   "O familie plătește la teatru 67 de lei pentru un adult și 4 copii. Alta plătește 97 de lei pentru un adult și 7 copii. Cât costă biletul unui copil?",
+   "10",
+   [
+    "30",
+    "27",
+    "15"
+   ],
+   "3 copii în plus: 97 − 67 = 30; 30 : 3 = 10.",
+   "🎭"
+  ],
+  [
+   "Un creion și 3 gume costă 39 de lei. 2 creioane și 9 gume costă 108 lei. Cât costă o gumă?",
+   "10",
+   [
+    "69",
+    "9",
+    "11"
+   ],
+   "Înmulțim primul rând cu 2: 78 de lei; 108 − 78 = 30, adică 3 gume; o gumă: 10.",
+   "✏️"
+  ],
+  [
+   "3 creioane și 3 gume costă 45 de lei. 9 creioane și 11 gume costă 143 de lei. Cât costă o gumă?",
+   "4",
+   [
+    "98",
+    "11",
+    "5"
+   ],
+   "Înmulțim primul rând cu 3: 135 de lei; 143 − 135 = 8, adică 2 gume; o gumă: 4.",
+   "✏️"
+  ]
+ ],
+ "greu": [
+  [
+   "2 autocare și 4 microbuze duc 152 de elevi. 2 autocare și 5 microbuze duc 171 de elevi. Câte locuri are un autocar?",
+   "38",
+   [
+    "19",
+    "95",
+    "40"
+   ],
+   "Microbuz: 19; 152 − 76 = 76; 76 : 2 = 38.",
+   "🚌"
+  ],
+  [
+   "2 pâini și 2 cornuri costă 42 de lei. 4 pâini și 3 cornuri costă 73 de lei. Cât costă un corn?",
+   "11",
+   [
+    "10",
+    "31",
+    "12"
+   ],
+   "Facem 4 pâini în ambele rânduri: 84 de lei și 73 de lei; diferența 11 lei e pentru un corn.",
+   "🥐"
+  ],
+  [
+   "3 kg de mere și 4 kg de pere costă 36 de lei. 5 kg de mere și 5 kg de pere costă 55 de lei. Cât costă 1 kg de pere?",
+   "3",
+   [
+    "8",
+    "19",
+    "4"
+   ],
+   "Facem 15 kg de mere în ambele rânduri: 180 de lei și 165 de lei; diferența 15 lei e pentru 5 kg de pere.",
+   "🍐"
+  ],
+  [
+   "3 caiete și 3 pixuri costă 27 de lei. 4 caiete și 2 pixuri costă 30 de lei. Cât costă un pix?",
+   "3",
+   [
+    "6",
+    "4",
+    "5"
+   ],
+   "Facem 12 caiete în ambele rânduri: 108 lei și 90 de lei; diferența 18 lei e pentru 6 pixuri.",
+   "📒"
+  ],
+  [
+   "2 kg de mere și 2 kg de pere costă 18 lei. Un copil scrie că 6 kg de mere și 2 kg de pere costă 54 de lei. Ce a greșit?",
+   "n-a înmulțit și kg de pere",
+   [
+    "nimic, e corect",
+    "n-a înmulțit suma",
+    "trebuia să adune 3"
+   ],
+   "Înmulțim tot rândul: 6 kg de mere și 6 kg de pere costă 54 lei.",
+   "🕵️"
+  ],
+  [
+   "2 kg de cireșe și 4 kg de caise costă 48 de lei. 5 kg de cireșe și 3 kg de caise costă 78 de lei. Cât costă 1 kg de caise?",
+   "6",
+   [
+    "12",
+    "30",
+    "7"
+   ],
+   "Facem 10 kg de cireșe în ambele rânduri: 240 de lei și 156 de lei; diferența 84 lei e pentru 14 kg de caise.",
+   "🍒"
+  ],
+  [
+   "6 sucuri și 8 brioșe costă 138 de lei. 3 sucuri și 7 brioșe costă 105 lei. Cât costă o brioșă?",
+   "12",
+   [
+    "33",
+    "7",
+    "13"
+   ],
+   "Înjumătățim primul rând: 3 sucuri și 4 brioșe = 69 de lei; diferența 36 e pentru 3 brioșe.",
+   "🧁"
+  ],
+  [
+   "O carte costă cât 3 caiete. 3 cărți și 4 caiete costă 91 de lei. Cât costă un caiet?",
+   "7",
+   [
+    "21",
+    "13",
+    "9"
+   ],
+   "Înlocuim: 3 cărți = 9 caiete, deci 13 caiete costă 91; 91 : 13 = 7.",
+   "📚"
+  ],
+  [
+   "O minge costă cât 2 coarde. 3 mingi și o coardă costă 35 de lei. Cât costă o coardă?",
+   "5",
+   [
+    "10",
+    "6",
+    "35"
+   ],
+   "Înlocuim: 3 mingi = 6 coarde, deci 7 coarde costă 35; 35 : 7 = 5.",
+   "⚽"
+  ],
+  [
+   "O pâine costă cât 2 cornuri. O pâine și 3 cornuri costă 10 lei. Cât costă un corn?",
+   "2",
+   [
+    "4",
+    "3",
+    "1"
+   ],
+   "Înlocuim: o pâine = 2 cornuri, deci 5 cornuri costă 10; 10 : 5 = 2.",
+   "🥐"
+  ],
+  [
+   "2 kg de mere și 3 kg de pere costă 34 de lei. 4 kg de mere și 5 kg de pere costă 60 de lei. Cât costă 1 kg de mere?",
+   "5",
+   [
+    "8",
+    "26",
+    "4"
+   ],
+   "Dublăm: 4 mere + 6 pere = 68; pere: 68 − 60 = 8; mere: (34 − 24) : 2 = 5.",
+   "🍎"
+  ],
+  [
+   "Ai aflat 1 kg de cireșe = 12 lei și 1 kg de caise = 3 lei. Cum verifici?",
+   "1 × 12 + 4 × 3 = 24",
+   [
+    "12 + 3 = 24",
+    "1 × 12 + 2 × 3 = 24",
+    "24 − 18 = 12"
+   ],
+   "Facem proba în celălalt rând, cu toate cantitățile.",
+   "✔️"
+  ],
+  [
+   "2 caiete și 4 pixuri costă 64 de lei. 5 caiete și 5 pixuri costă 110 lei. Cât costă un pix?",
+   "10",
+   [
+    "12",
+    "46",
+    "11"
+   ],
+   "Facem 10 caiete în ambele rânduri: 320 de lei și 220 de lei; diferența 100 lei e pentru 10 pixuri.",
+   "📒"
+  ],
+  [
+   "Un autocar și 4 microbuze duc 75 de elevi. Un autocar și 5 microbuze duc 85 de elevi. Câte locuri are un autocar?",
+   "35",
+   [
+    "10",
+    "45",
+    "37"
+   ],
+   "Microbuz: 10; 75 − 40 = 35; 35 : 1 = 35.",
+   "🚌"
+  ],
+  [
+   "2 creioane și 2 gume costă 28 de lei. Un copil scrie că 6 creioane și 2 gume costă 84 de lei. Ce a greșit?",
+   "n-a înmulțit și gume",
+   [
+    "nimic, e corect",
+    "n-a înmulțit suma",
+    "trebuia să adune 3"
+   ],
+   "Înmulțim tot rândul: 6 creioane și 6 gume costă 84 lei.",
+   "🕵️"
+  ],
+  [
+   "2 creioane și 4 gume costă 26 de lei. 4 creioane și 5 gume costă 40 de lei. Cât costă o gumă?",
+   "4",
+   [
+    "5",
+    "14",
+    "6"
+   ],
+   "Facem 4 creioane în ambele rânduri: 52 de lei și 40 de lei; diferența 12 lei e pentru 3 gume.",
+   "✏️"
+  ],
+  [
+   "2 kg de cireșe și 4 kg de caise costă 58 de lei. 3 kg de cireșe și 2 kg de caise costă 59 de lei. Cât costă 1 kg de caise?",
+   "7",
+   [
+    "15",
+    "1",
+    "8"
+   ],
+   "Facem 6 kg de cireșe în ambele rânduri: 174 de lei și 118 lei; diferența 56 lei e pentru 8 kg de caise.",
+   "🍒"
+  ],
+  [
+   "2 sucuri și 3 brioșe costă 22 de lei. 4 sucuri și 2 brioșe costă 28 de lei. Cât costă o brioșă?",
+   "4",
+   [
+    "5",
+    "6",
+    "3"
+   ],
+   "Facem 4 sucuri în ambele rânduri: 44 de lei și 28 de lei; diferența 16 lei e pentru 4 brioșe.",
+   "🧁"
+  ],
+  [
+   "4 pâini și 8 cornuri costă 88 de lei. 2 pâini și 5 cornuri costă 54 de lei. Cât costă un corn?",
+   "10",
+   [
+    "34",
+    "2",
+    "11"
+   ],
+   "Înjumătățim primul rând: 2 pâini și 4 cornuri = 44 de lei; diferența 10 e pentru un corn.",
+   "🥐"
+  ],
+  [
+   "4 creioane și 8 gume costă 152 de lei. 2 creioane și 7 gume costă 112 lei. Cât costă o gumă?",
+   "12",
+   [
+    "40",
+    "14",
+    "13"
+   ],
+   "Înjumătățim primul rând: 2 creioane și 4 gume = 76 de lei; diferența 36 e pentru 3 gume.",
+   "✏️"
+  ],
+  [
+   "3 pâini și 3 cornuri costă 63 de lei. 5 pâini și 3 cornuri costă 87 de lei. Cât costă un corn?",
+   "9",
+   [
+    "12",
+    "24",
+    "10"
+   ],
+   "Facem 15 pâini în ambele rânduri: 315 lei și 261 de lei; diferența 54 lei e pentru 6 cornuri.",
+   "🥐"
+  ],
+  [
+   "Un suc costă cât 4 brioșe. 2 sucuri și 2 brioșe costă 50 de lei. Cât costă o brioșă?",
+   "5",
+   [
+    "20",
+    "6",
+    "25"
+   ],
+   "Înlocuim: 2 sucuri = 8 brioșe, deci 10 brioșe costă 50; 50 : 10 = 5.",
+   "🧁"
+  ],
+  [
+   "2 kg de cireșe și 3 kg de caise costă 45 de lei. 4 kg de cireșe și 5 kg de caise costă 79 de lei. Cât costă 1 kg de caise?",
+   "11",
+   [
+    "6",
+    "34",
+    "12"
+   ],
+   "Facem 4 kg de cireșe în ambele rânduri: 90 de lei și 79 de lei; diferența 11 lei e pentru 1 kg de caise.",
+   "🍒"
+  ],
+  [
+   "2 creioane și 3 gume costă 31 de lei. 5 creioane și 2 gume costă 50 de lei. Cât costă o gumă?",
+   "5",
+   [
+    "8",
+    "19",
+    "6"
+   ],
+   "Facem 10 creioane în ambele rânduri: 155 de lei și 100 de lei; diferența 55 lei e pentru 11 gume.",
+   "✏️"
+  ],
+  [
+   "3 sucuri și 2 brioșe costă 29 de lei. 5 sucuri și 5 brioșe costă 60 de lei. Cât costă o brioșă?",
+   "7",
+   [
+    "5",
+    "31",
+    "8"
+   ],
+   "Facem 15 sucuri în ambele rânduri: 145 de lei și 180 de lei; diferența 35 lei e pentru 5 brioșe.",
+   "🧁"
+  ],
+  [
+   "O minge costă cât 2 coarde. O minge și o coardă costă 24 de lei. Cât costă o coardă?",
+   "8",
+   [
+    "16",
+    "12",
+    "24"
+   ],
+   "Înlocuim: o minge = 2 coarde, deci 3 coarde costă 24; 24 : 3 = 8.",
+   "⚽"
+  ],
+  [
+   "2 autocare și 4 microbuze duc 140 de elevi. 2 autocare și 5 microbuze duc 156 de elevi. Câte locuri are un autocar?",
+   "38",
+   [
+    "16",
+    "92",
+    "40"
+   ],
+   "Microbuz: 16; 140 − 64 = 76; 76 : 2 = 38.",
+   "🚌"
+  ],
+  [
+   "6 pâini și 4 cornuri costă 56 de lei. 3 pâini și 5 cornuri costă 52 de lei. Cât costă un corn?",
+   "8",
+   [
+    "4",
+    "9",
+    "10"
+   ],
+   "Înjumătățim primul rând: 3 pâini și 2 cornuri = 28 de lei; diferența 24 e pentru 3 cornuri.",
+   "🥐"
+  ],
+  [
+   "4 pâini și 6 cornuri costă 58 de lei. 2 pâini și 6 cornuri costă 44 de lei. Cât costă un corn?",
+   "5",
+   [
+    "14",
+    "7",
+    "6"
+   ],
+   "Înjumătățim primul rând: 2 pâini și 3 cornuri = 29 de lei; diferența 15 e pentru 3 cornuri.",
+   "🥐"
+  ],
+  [
+   "3 autocare și 3 microbuze duc 171 de elevi. 3 autocare și 5 microbuze duc 193 de elevi. Câte locuri are un autocar?",
+   "46",
+   [
+    "11",
+    "149",
+    "48"
+   ],
+   "Microbuz: 22 : 2 = 11; 171 − 33 = 138; 138 : 3 = 46.",
+   "🚌"
+  ],
+  [
+   "2 autocare și 2 microbuze duc 98 de elevi. 2 autocare și 4 microbuze duc 122 de elevi. Câte locuri are un autocar?",
+   "37",
+   [
+    "12",
+    "86",
+    "39"
+   ],
+   "Microbuz: 24 : 2 = 12; 98 − 24 = 74; 74 : 2 = 37.",
+   "🚌"
+  ],
+  [
+   "2 mingi și 8 coarde costă 66 de lei. O minge și 6 coarde costă 43 de lei. Cât costă o coardă?",
+   "5",
+   [
+    "23",
+    "13",
+    "6"
+   ],
+   "Înjumătățim primul rând: o minge și 4 coarde = 33 de lei; diferența 10 e pentru 2 coarde.",
+   "⚽"
+  ],
+  [
+   "4 caiete și 3 pixuri costă 49 de lei. Un copil scrie că 8 caiete și 3 pixuri costă 98 de lei. Ce a greșit?",
+   "n-a înmulțit și pixuri",
+   [
+    "nimic, e corect",
+    "n-a înmulțit suma",
+    "trebuia să adune 2"
+   ],
+   "Înmulțim tot rândul: 8 caiete și 6 pixuri costă 98 lei.",
+   "🕵️"
+  ],
+  [
+   "4 pâini și 6 cornuri costă 48 de lei. 2 pâini și 6 cornuri costă 42 de lei. Cât costă un corn?",
+   "6",
+   [
+    "3",
+    "7",
+    "8"
+   ],
+   "Înjumătățim primul rând: 2 pâini și 3 cornuri = 24 de lei; diferența 18 e pentru 3 cornuri.",
+   "🥐"
+  ],
+  [
+   "O pâine costă cât 4 cornuri. O pâine și un corn costă 25 de lei. Cât costă un corn?",
+   "5",
+   [
+    "20",
+    "6",
+    "25"
+   ],
+   "Înlocuim: o pâine = 4 cornuri, deci 5 cornuri costă 25; 25 : 5 = 5.",
+   "🥐"
+  ],
+  [
+   "O carte costă cât 4 caiete. O carte și 4 caiete costă 96 de lei. Cât costă un caiet?",
+   "12",
+   [
+    "48",
+    "13",
+    "24"
+   ],
+   "Înlocuim: o carte = 4 caiete, deci 8 caiete costă 96; 96 : 8 = 12.",
+   "📚"
+  ],
+  [
+   "O pâine costă cât 2 cornuri. O pâine și 4 cornuri costă 36 de lei. Cât costă un corn?",
+   "6",
+   [
+    "12",
+    "7",
+    "9"
+   ],
+   "Înlocuim: o pâine = 2 cornuri, deci 6 cornuri costă 36; 36 : 6 = 6.",
+   "🥐"
+  ],
+  [
+   "2 mingi și 6 coarde costă 66 de lei. O minge și 5 coarde costă 45 de lei. Cât costă o coardă?",
+   "6",
+   [
+    "21",
+    "15",
+    "7"
+   ],
+   "Înjumătățim primul rând: o minge și 3 coarde = 33 de lei; diferența 12 e pentru 2 coarde.",
+   "⚽"
+  ],
+  [
+   "2 cărți și 3 caiete costă 31 de lei. 5 cărți și 5 caiete costă 70 de lei. Cât costă un caiet?",
+   "3",
+   [
+    "11",
+    "39",
+    "4"
+   ],
+   "Facem 10 cărți în ambele rânduri: 155 de lei și 140 de lei; diferența 15 lei e pentru 5 caiete.",
+   "📚"
+  ],
+  [
+   "2 kg de cireșe și 4 kg de caise costă 48 de lei. 4 kg de cireșe și 3 kg de caise costă 46 de lei. Cât costă 1 kg de caise?",
+   "10",
+   [
+    "4",
+    "2",
+    "11"
+   ],
+   "Facem 4 kg de cireșe în ambele rânduri: 96 de lei și 46 de lei; diferența 50 lei e pentru 5 kg de caise.",
+   "🍒"
+  ],
+  [
+   "6 pâini și 4 cornuri costă 42 de lei. 3 pâini și 5 cornuri costă 30 de lei. Cât costă un corn?",
+   "3",
+   [
+    "12",
+    "6",
+    "4"
+   ],
+   "Jumătate din primul: 3 pâini + 2 cornuri = 21; 30 − 21 = 9 pentru 3 cornuri.",
+   "🥐"
+  ],
+  [
+   "Un creion costă cât 4 gume. 2 creioane și 4 gume costă 72 de lei. Cât costă o gumă?",
+   "6",
+   [
+    "24",
+    "12",
+    "18"
+   ],
+   "Înlocuim: 2 creioane = 8 gume, deci 12 gume costă 72; 72 : 12 = 6.",
+   "✏️"
+  ],
+  [
+   "Ai aflat 1 kg de cireșe = 15 lei și 1 kg de caise = 4 lei. Cum verifici?",
+   "3 × 15 + 5 × 4 = 65",
+   [
+    "15 + 4 = 65",
+    "3 × 15 + 3 × 4 = 65",
+    "65 − 57 = 15"
+   ],
+   "Facem proba în celălalt rând, cu toate cantitățile.",
+   "✔️"
+  ],
+  [
+   "6 kg de mere și 6 kg de pere costă 108 lei. 3 kg de mere și 4 kg de pere costă 65 de lei. Cât costă 1 kg de pere?",
+   "11",
+   [
+    "43",
+    "7",
+    "12"
+   ],
+   "Înjumătățim primul rând: 3 kg de mere și 3 kg de pere = 54 de lei; diferența 11 e pentru 1 kg de pere.",
+   "🍐"
+  ],
+  [
+   "2 pâini și 2 cornuri costă 36 de lei. 4 pâini și 2 cornuri costă 60 de lei. Cât costă un corn?",
+   "6",
+   [
+    "12",
+    "24",
+    "7"
+   ],
+   "Facem 4 pâini în ambele rânduri: 72 de lei și 60 de lei; diferența 12 lei e pentru 2 cornuri.",
+   "🥐"
+  ],
+  [
+   "2 creioane și 6 gume costă 94 de lei. Un creion și 5 gume costă 69 de lei. Cât costă o gumă?",
+   "11",
+   [
+    "25",
+    "14",
+    "12"
+   ],
+   "Înjumătățim primul rând: un creion și 3 gume = 47 de lei; diferența 22 e pentru 2 gume.",
+   "✏️"
+  ],
+  [
+   "Un suc costă cât 2 brioșe. 2 sucuri și o brioșă costă 45 de lei. Cât costă o brioșă?",
+   "9",
+   [
+    "18",
+    "15",
+    "45"
+   ],
+   "Înlocuim: 2 sucuri = 4 brioșe, deci 5 brioșe costă 45; 45 : 5 = 9.",
+   "🧁"
+  ],
+  [
+   "Un caiet costă cât 4 pixuri. Un caiet și un pix costă 20 de lei. Cât costă un pix?",
+   "4",
+   [
+    "16",
+    "10",
+    "20"
+   ],
+   "Înlocuim: un caiet = 4 pixuri, deci 5 pixuri costă 20; 20 : 5 = 4.",
+   "📒"
+  ],
+  [
+   "4 kg de cireșe și 4 kg de caise costă 28 de lei. 2 kg de cireșe și 5 kg de caise costă 29 de lei. Cât costă 1 kg de caise?",
+   "5",
+   [
+    "1",
+    "2",
+    "6"
+   ],
+   "Înjumătățim primul rând: 2 kg de cireșe și 2 kg de caise = 14 lei; diferența 15 e pentru 3 kg de caise.",
+   "🍒"
+  ],
+  [
+   "Ai aflat 1 kg de mere = 9 lei și 1 kg de pere = 2 lei. Cum verifici?",
+   "1 × 9 + 4 × 2 = 17",
+   [
+    "9 + 2 = 17",
+    "1 × 9 + 3 × 2 = 17",
+    "17 − 15 = 9"
+   ],
+   "Facem proba în celălalt rând, cu toate cantitățile.",
+   "✔️"
+  ],
+  [
+   "Ai aflat o pâine = 14 lei și un corn = 7 lei. Cum verifici?",
+   "3 × 14 + 3 × 7 = 63",
+   [
+    "14 + 7 = 63",
+    "3 × 14 + 2 × 7 = 63",
+    "63 − 56 = 14"
+   ],
+   "Facem proba în celălalt rând, cu toate cantitățile.",
+   "✔️"
+  ],
+  [
+   "3 pâini și 3 cornuri costă 60 de lei. 4 pâini și 5 cornuri costă 88 de lei. Cât costă un corn?",
+   "8",
+   [
+    "12",
+    "28",
+    "9"
+   ],
+   "Facem 12 pâini în ambele rânduri: 240 de lei și 264 de lei; diferența 24 lei e pentru 3 cornuri.",
+   "🥐"
+  ],
+  [
+   "4 mingi și 4 coarde costă 68 de lei. Un copil scrie că 8 mingi și 4 coarde costă 136 de lei. Ce a greșit?",
+   "n-a înmulțit și coarde",
+   [
+    "nimic, e corect",
+    "n-a înmulțit suma",
+    "trebuia să adune 2"
+   ],
+   "Înmulțim tot rândul: 8 mingi și 8 coarde costă 136 lei.",
+   "🕵️"
+  ],
+  [
+   "2 cărți și 8 caiete costă 44 de lei. O carte și 6 caiete costă 28 de lei. Cât costă un caiet?",
+   "3",
+   [
+    "16",
+    "10",
+    "4"
+   ],
+   "Înjumătățim primul rând: o carte și 4 caiete = 22 de lei; diferența 6 e pentru 2 caiete.",
+   "📚"
+  ],
+  [
+   "Un autocar și 3 microbuze duc 110 elevi. Un autocar și 4 microbuze duc 129 de elevi. Câte locuri are un autocar?",
+   "53",
+   [
+    "19",
+    "72",
+    "55"
+   ],
+   "Microbuz: 19; 110 − 57 = 53; 53 : 1 = 53.",
+   "🚌"
+  ]
+ ]
+}

@@ -1,0 +1,1940 @@
+{
+ "id": "4-matematica-adunare-scadere-cu-trecere",
+ "titlu": "Adunarea și scăderea până la 1 000 000, cu trecere peste ordin",
+ "clasa": 4,
+ "materie": "matematica",
+ "usor": [
+  [
+   "La unități avem 8 sus și 9 jos. Ce facem?",
+   "desfacem o zece",
+   [
+    "scriem 1",
+    "scriem 0",
+    "trecem mai departe"
+   ],
+   "Din 8 nu putem lua 9, deci desfacem o zece: 18 − 9 = 9.",
+   "🔓"
+  ],
+  [
+   "1 821 + 3 976 = ?",
+   "5 797",
+   [
+    "4 797",
+    "5 897",
+    "5 697"
+   ],
+   "Adunăm de la unități și mutăm 1 când o coloană trece de 9: 5 797.",
+   "➕"
+  ],
+  [
+   "La adunarea a trei numere, într-o coloană putem muta și 2.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Trei cifre pot da peste 19, de exemplu 9 + 7 + 8 = 24.",
+   "➕"
+  ],
+  [
+   "36 537 − 7 810 = ?",
+   "28 727",
+   [
+    "31 327",
+    "39 727",
+    "18 727"
+   ],
+   "Când cifra de sus e prea mică, desfacem o unitate din ordinul din stânga: 28 727.",
+   "➖"
+  ],
+  [
+   "La unități: 8 + 6 = 14. Ce facem?",
+   "scriem 4, mutăm 1",
+   [
+    "scriem 14, nu mutăm",
+    "scriem 1, mutăm 4",
+    "scriem 4, nu mutăm"
+   ],
+   "Scriem cifra unităților și mutăm o zece în coloana din stânga.",
+   "✍️"
+  ],
+  [
+   "140 000 − 90 000 = ?",
+   "50 000",
+   [
+    "5 000",
+    "60 000",
+    "230 000"
+   ],
+   "14 − 9 = 5, deci 50 000.",
+   "➖"
+  ],
+  [
+   "50 000 + 80 000 = ?",
+   "130 000",
+   [
+    "13 000",
+    "30 000",
+    "140 000"
+   ],
+   "5 + 8 = 13, deci 13 zeci de mii: 130 000.",
+   "➕"
+  ],
+  [
+   "140 000 − 50 000 = ?",
+   "90 000",
+   [
+    "9 000",
+    "100 000",
+    "190 000"
+   ],
+   "14 − 5 = 9, deci 90 000.",
+   "➖"
+  ],
+  [
+   "La unități avem 7 sus și 9 jos. Ce facem?",
+   "desfacem o zece",
+   [
+    "scriem 2",
+    "scriem 0",
+    "trecem mai departe"
+   ],
+   "Din 7 nu putem lua 9, deci desfacem o zece: 17 − 9 = 8.",
+   "🔓"
+  ],
+  [
+   "La unități: 4 + 8 = 12. Ce facem?",
+   "scriem 2, mutăm 1",
+   [
+    "scriem 12, nu mutăm",
+    "scriem 1, mutăm 2",
+    "scriem 2, nu mutăm"
+   ],
+   "Scriem cifra unităților și mutăm o zece în coloana din stânga.",
+   "✍️"
+  ],
+  [
+   "13 053 + 14 380 = ?",
+   "27 433",
+   [
+    "27 333",
+    "27 533",
+    "27 443"
+   ],
+   "Adunăm de la unități și mutăm 1 când o coloană trece de 9: 27 433.",
+   "➕"
+  ],
+  [
+   "13 276 − 4 088 = ?",
+   "9 188",
+   [
+    "11 212",
+    "19 298",
+    "9 088"
+   ],
+   "Când cifra de sus e prea mică, desfacem o unitate din ordinul din stânga: 9 188.",
+   "➖"
+  ],
+  [
+   "110 000 − 60 000 = ?",
+   "50 000",
+   [
+    "5 000",
+    "60 000",
+    "170 000"
+   ],
+   "11 − 6 = 5, deci 50 000.",
+   "➖"
+  ],
+  [
+   "9 299 − 808 = ?",
+   "8 491",
+   [
+    "9 691",
+    "9 491",
+    "8 490"
+   ],
+   "Când cifra de sus e prea mică, desfacem o unitate din ordinul din stânga: 8 491.",
+   "➖"
+  ],
+  [
+   "La unități avem 7 sus și 8 jos. Ce facem?",
+   "desfacem o zece",
+   [
+    "scriem 1",
+    "scriem 0",
+    "trecem mai departe"
+   ],
+   "Din 7 nu putem lua 8, deci desfacem o zece: 17 − 8 = 9.",
+   "🔓"
+  ],
+  [
+   "52 916 + 45 099 = ?",
+   "98 015",
+   [
+    "97 905",
+    "98 016",
+    "98 014"
+   ],
+   "Adunăm de la unități și mutăm 1 când o coloană trece de 9: 98 015.",
+   "➕"
+  ],
+  [
+   "1 538 + 2 536 = ?",
+   "4 074",
+   [
+    "3 064",
+    "4 084",
+    "4 064"
+   ],
+   "Adunăm de la unități și mutăm 1 când o coloană trece de 9: 4 074.",
+   "➕"
+  ],
+  [
+   "24 629 − 6 197 = ?",
+   "18 432",
+   [
+    "22 572",
+    "28 532",
+    "18 431"
+   ],
+   "Când cifra de sus e prea mică, desfacem o unitate din ordinul din stânga: 18 432.",
+   "➖"
+  ],
+  [
+   "2 357 + 6 779 = ?",
+   "9 136",
+   [
+    "8 026",
+    "9 236",
+    "9 036"
+   ],
+   "Adunăm de la unități și mutăm 1 când o coloană trece de 9: 9 136.",
+   "➕"
+  ],
+  [
+   "O sută de mii desfăcută în zeci de mii înseamnă…",
+   "10 zeci de mii",
+   [
+    "100 de zeci de mii",
+    "10 mii",
+    "1 000 de mii"
+   ],
+   "O sută de mii are zece zeci de mii.",
+   "🔓"
+  ],
+  [
+   "Proba scăderii se face prin…",
+   "adunare",
+   [
+    "împărțire",
+    "înmulțire",
+    "rotunjire"
+   ],
+   "Diferența plus scăzătorul dă descăzutul.",
+   "✔️"
+  ],
+  [
+   "O mie desfăcută în sute înseamnă…",
+   "10 sute",
+   [
+    "100 de sute",
+    "o sută",
+    "1 000 de sute"
+   ],
+   "O mie are zece sute.",
+   "🔓"
+  ],
+  [
+   "90 000 + 20 000 = ?",
+   "110 000",
+   [
+    "11 000",
+    "10 000",
+    "120 000"
+   ],
+   "9 + 2 = 11, deci 11 zeci de mii: 110 000.",
+   "➕"
+  ],
+  [
+   "60 000 + 60 000 = ?",
+   "120 000",
+   [
+    "12 000",
+    "20 000",
+    "130 000"
+   ],
+   "6 + 6 = 12, deci 12 zeci de mii: 120 000.",
+   "➕"
+  ],
+  [
+   "La unități: 9 + 4 = 13. Ce facem?",
+   "scriem 3, mutăm 1",
+   [
+    "scriem 13, nu mutăm",
+    "scriem 1, mutăm 3",
+    "scriem 3, nu mutăm"
+   ],
+   "Scriem cifra unităților și mutăm o zece în coloana din stânga.",
+   "✍️"
+  ],
+  [
+   "4 086 + 3 286 = ?",
+   "7 372",
+   [
+    "7 262",
+    "7 373",
+    "7 371"
+   ],
+   "Adunăm de la unități și mutăm 1 când o coloană trece de 9: 7 372.",
+   "➕"
+  ],
+  [
+   "160 000 − 90 000 = ?",
+   "70 000",
+   [
+    "7 000",
+    "80 000",
+    "250 000"
+   ],
+   "16 − 9 = 7, deci 70 000.",
+   "➖"
+  ],
+  [
+   "Proba adunării se face prin…",
+   "scădere",
+   [
+    "adunare cu zero",
+    "înmulțire",
+    "rotunjire"
+   ],
+   "Suma minus un termen dă celălalt termen.",
+   "✔️"
+  ],
+  [
+   "25 186 + 29 421 = ?",
+   "54 607",
+   [
+    "44 507",
+    "54 507",
+    "54 707"
+   ],
+   "Adunăm de la unități și mutăm 1 când o coloană trece de 9: 54 607.",
+   "➕"
+  ],
+  [
+   "10 zeci de mii fac…",
+   "o sută de mii",
+   [
+    "o mie",
+    "zece mii",
+    "un milion"
+   ],
+   "Zece zeci de mii fac o sută de mii.",
+   "🧱"
+  ],
+  [
+   "La unități: 3 + 7 = 10. Ce facem?",
+   "scriem 0, mutăm 1",
+   [
+    "scriem 10, nu mutăm",
+    "scriem 1, mutăm 0",
+    "scriem 0, nu mutăm"
+   ],
+   "Scriem cifra unităților și mutăm o zece în coloana din stânga.",
+   "✍️"
+  ],
+  [
+   "2 529 − 892 = ?",
+   "1 637",
+   [
+    "2 377",
+    "2 737",
+    "1 636"
+   ],
+   "Când cifra de sus e prea mică, desfacem o unitate din ordinul din stânga: 1 637.",
+   "➖"
+  ],
+  [
+   "9 642 − 814 = ?",
+   "8 828",
+   [
+    "9 232",
+    "9 838",
+    "9 828"
+   ],
+   "Când cifra de sus e prea mică, desfacem o unitate din ordinul din stânga: 8 828.",
+   "➖"
+  ],
+  [
+   "8 013 − 292 = ?",
+   "7 721",
+   [
+    "8 281",
+    "8 821",
+    "8 721"
+   ],
+   "Când cifra de sus e prea mică, desfacem o unitate din ordinul din stânga: 7 721.",
+   "➖"
+  ],
+  [
+   "1 930 + 6 906 = ?",
+   "8 836",
+   [
+    "7 836",
+    "8 837",
+    "8 835"
+   ],
+   "Adunăm de la unități și mutăm 1 când o coloană trece de 9: 8 836.",
+   "➕"
+  ],
+  [
+   "180 000 − 90 000 = ?",
+   "90 000",
+   [
+    "9 000",
+    "100 000",
+    "270 000"
+   ],
+   "18 − 9 = 9, deci 90 000.",
+   "➖"
+  ],
+  [
+   "La unități: 6 + 9 = 15. Ce facem?",
+   "scriem 5, mutăm 1",
+   [
+    "scriem 15, nu mutăm",
+    "scriem 1, mutăm 5",
+    "scriem 5, nu mutăm"
+   ],
+   "Scriem cifra unităților și mutăm o zece în coloana din stânga.",
+   "✍️"
+  ],
+  [
+   "4 000 + 9 000 = ?",
+   "13 000",
+   [
+    "1 300",
+    "3 000",
+    "14 000"
+   ],
+   "4 mii + 9 mii = 13 mii.",
+   "➕"
+  ],
+  [
+   "18 562 + 75 554 = ?",
+   "94 116",
+   [
+    "83 016",
+    "84 116",
+    "94 216"
+   ],
+   "Adunăm de la unități și mutăm 1 când o coloană trece de 9: 94 116.",
+   "➕"
+  ],
+  [
+   "28 722 + 21 705 = ?",
+   "50 427",
+   [
+    "49 427",
+    "60 427",
+    "40 427"
+   ],
+   "Adunăm de la unități și mutăm 1 când o coloană trece de 9: 50 427.",
+   "➕"
+  ],
+  [
+   "52 258 + 34 405 = ?",
+   "86 663",
+   [
+    "86 653",
+    "96 663",
+    "76 663"
+   ],
+   "Adunăm de la unități și mutăm 1 când o coloană trece de 9: 86 663.",
+   "➕"
+  ],
+  [
+   "10 sute de mii fac…",
+   "un milion",
+   [
+    "o mie",
+    "o sută de mii",
+    "zece mii"
+   ],
+   "Zece sute de mii fac 1 000 000.",
+   "🧱"
+  ],
+  [
+   "10 sute fac…",
+   "o mie",
+   [
+    "o sută",
+    "zece mii",
+    "o sută de mii"
+   ],
+   "Zece sute fac o mie.",
+   "🧱"
+  ],
+  [
+   "40 000 + 80 000 = ?",
+   "120 000",
+   [
+    "12 000",
+    "20 000",
+    "130 000"
+   ],
+   "4 + 8 = 12, deci 12 zeci de mii: 120 000.",
+   "➕"
+  ],
+  [
+   "La unități avem 6 sus și 9 jos. Ce facem?",
+   "desfacem o zece",
+   [
+    "scriem 3",
+    "scriem 0",
+    "trecem mai departe"
+   ],
+   "Din 6 nu putem lua 9, deci desfacem o zece: 16 − 9 = 7.",
+   "🔓"
+  ],
+  [
+   "Cu trecere peste ordin la adunare înseamnă că într-o coloană suma…",
+   "trece de 9",
+   [
+    "este cel mult 9",
+    "este 0",
+    "este exact 5"
+   ],
+   "Atunci scriem unitățile și mutăm 1 în stânga.",
+   "➕"
+  ],
+  [
+   "21 051 − 6 419 = ?",
+   "14 632",
+   [
+    "25 448",
+    "25 642",
+    "24 632"
+   ],
+   "Când cifra de sus e prea mică, desfacem o unitate din ordinul din stânga: 14 632.",
+   "➖"
+  ],
+  [
+   "29 103 − 8 863 = ?",
+   "20 240",
+   [
+    "21 760",
+    "21 340",
+    "20 340"
+   ],
+   "Când cifra de sus e prea mică, desfacem o unitate din ordinul din stânga: 20 240.",
+   "➖"
+  ],
+  [
+   "70 000 + 60 000 = ?",
+   "130 000",
+   [
+    "13 000",
+    "30 000",
+    "140 000"
+   ],
+   "7 + 6 = 13, deci 13 zeci de mii: 130 000.",
+   "➕"
+  ],
+  [
+   "8 910 − 714 = ?",
+   "8 196",
+   [
+    "8 204",
+    "8 206",
+    "7 196"
+   ],
+   "Când cifra de sus e prea mică, desfacem o unitate din ordinul din stânga: 8 196.",
+   "➖"
+  ],
+  [
+   "4 502 − 489 = ?",
+   "4 013",
+   [
+    "4 187",
+    "4 123",
+    "4 003"
+   ],
+   "Când cifra de sus e prea mică, desfacem o unitate din ordinul din stânga: 4 013.",
+   "➖"
+  ],
+  [
+   "90 000 + 80 000 = ?",
+   "170 000",
+   [
+    "17 000",
+    "70 000",
+    "180 000"
+   ],
+   "9 + 8 = 17, deci 17 zeci de mii: 170 000.",
+   "➕"
+  ],
+  [
+   "140 000 − 60 000 = ?",
+   "80 000",
+   [
+    "8 000",
+    "90 000",
+    "200 000"
+   ],
+   "14 − 6 = 8, deci 80 000.",
+   "➖"
+  ],
+  [
+   "7 000 + 6 000 = ?",
+   "13 000",
+   [
+    "1 300",
+    "3 000",
+    "14 000"
+   ],
+   "7 mii + 6 mii = 13 mii.",
+   "➕"
+  ],
+  [
+   "9 000 + 4 000 = ?",
+   "13 000",
+   [
+    "1 300",
+    "3 000",
+    "14 000"
+   ],
+   "9 mii + 4 mii = 13 mii.",
+   "➕"
+  ],
+  [
+   "1 136 + 7 225 = ?",
+   "8 361",
+   [
+    "8 351",
+    "8 371",
+    "8 461"
+   ],
+   "Adunăm de la unități și mutăm 1 când o coloană trece de 9: 8 361.",
+   "➕"
+  ],
+  [
+   "Când mutăm 1 de la sute la unitățile de mii, trecem din clasa unităților în clasa…",
+   "miilor",
+   [
+    "zecilor",
+    "sutelor",
+    "milioanelor"
+   ],
+   "Zece sute fac o mie, deci trecem în clasa miilor.",
+   "🏷️"
+  ],
+  [
+   "60 000 + 70 000 = ?",
+   "130 000",
+   [
+    "13 000",
+    "30 000",
+    "140 000"
+   ],
+   "6 + 7 = 13, deci 13 zeci de mii: 130 000.",
+   "➕"
+  ]
+ ],
+ "normal": [
+  [
+   "505 433 + 96 564 = ?",
+   "601 997",
+   [
+    "591 997",
+    "601 998",
+    "601 996"
+   ],
+   "Adunăm de la unități și mutăm 1 când o coloană trece de 9: 601 997.",
+   "📏"
+  ],
+  [
+   "216 955 + 394 804 = ?",
+   "611 759",
+   [
+    "500 759",
+    "611 659",
+    "611 859"
+   ],
+   "Adunăm de la unități și mutăm 1 când o coloană trece de 9: 611 759.",
+   "➕"
+  ],
+  [
+   "428 351 + 315 791 = ?",
+   "744 142",
+   [
+    "733 042",
+    "744 132",
+    "744 152"
+   ],
+   "Adunăm de la unități și mutăm 1 când o coloană trece de 9: 744 142.",
+   "➕"
+  ],
+  [
+   "Care este proba pentru 496 444 − 151 347 = 345 097?",
+   "345 097 + 151 347 = 496 444",
+   [
+    "496 444 + 151 347 = 345 097",
+    "345 097 − 151 347 = 496 444",
+    "496 444 + 345 097 = 151 347"
+   ],
+   "Proba scăderii: diferența plus scăzătorul dă descăzutul.",
+   "✔️"
+  ],
+  [
+   "554 881 + 380 739 = ?",
+   "935 620",
+   [
+    "834 510",
+    "935 720",
+    "935 520"
+   ],
+   "Adunăm de la unități și mutăm 1 când o coloană trece de 9: 935 620.",
+   "➕"
+  ],
+  [
+   "730 330 − 427 046 = ?",
+   "303 284",
+   [
+    "317 316",
+    "313 394",
+    "303 384"
+   ],
+   "Când cifra de sus e prea mică, desfacem o unitate din ordinul din stânga: 303 284.",
+   "➖"
+  ],
+  [
+   "539 869 + 397 639 = ?",
+   "937 508",
+   [
+    "826 498",
+    "938 508",
+    "936 508"
+   ],
+   "Adunăm de la unități și mutăm 1 când o coloană trece de 9: 937 508.",
+   "➕"
+  ],
+  [
+   "794 527 − 408 562 = ?",
+   "385 965",
+   [
+    "394 045",
+    "396 065",
+    "395 965"
+   ],
+   "Când cifra de sus e prea mică, desfacem o unitate din ordinul din stânga: 385 965.",
+   "➖"
+  ],
+  [
+   "537 189 + 153 667 = 680 746",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Cineva a uitat să mute; corect este 690 856.",
+   "🔎"
+  ],
+  [
+   "Estimează, rotunjind la zeci de mii: 170 940 + 746 510 ≈ ?",
+   "920 000",
+   [
+    "930 000",
+    "910 000",
+    "820 000"
+   ],
+   "170 940 ≈ 170 000 și 746 510 ≈ 750 000; 170 000 + 750 000 = 920 000.",
+   "🎯"
+  ],
+  [
+   "199 822 + 498 289 = ?",
+   "698 111",
+   [
+    "587 001",
+    "708 111",
+    "688 111"
+   ],
+   "Adunăm de la unități și mutăm 1 când o coloană trece de 9: 698 111.",
+   "➕"
+  ],
+  [
+   "810 092 − 139 514 = ?",
+   "670 578",
+   [
+    "729 582",
+    "781 588",
+    "670 588"
+   ],
+   "Când cifra de sus e prea mică, desfacem o unitate din ordinul din stânga: 670 578.",
+   "➖"
+  ],
+  [
+   "860 257 − 39 846 = ?",
+   "820 411",
+   [
+    "839 611",
+    "831 411",
+    "820 311"
+   ],
+   "Când cifra de sus e prea mică, desfacem o unitate din ordinul din stânga: 820 411.",
+   "📏"
+  ],
+  [
+   "241 373 − 159 475 = ?",
+   "81 898",
+   [
+    "118 102",
+    "192 908",
+    "80 898"
+   ],
+   "Când cifra de sus e prea mică, desfacem o unitate din ordinul din stânga: 81 898.",
+   "➖"
+  ],
+  [
+   "487 222 + 312 778 = ?",
+   "800 000",
+   [
+    "799 990",
+    "790 000",
+    "900 000"
+   ],
+   "Fiecare coloană dă 10 și mutăm 1 mereu: 800 000.",
+   "🎯"
+  ],
+  [
+   "119 738 + 800 335 = ?",
+   "920 073",
+   [
+    "919 063",
+    "921 073",
+    "919 073"
+   ],
+   "Adunăm de la unități și mutăm 1 când o coloană trece de 9: 920 073.",
+   "➕"
+  ],
+  [
+   "453 365 − 83 533 = ?",
+   "369 832",
+   [
+    "430 232",
+    "470 832",
+    "369 831"
+   ],
+   "Când cifra de sus e prea mică, desfacem o unitate din ordinul din stânga: 369 832.",
+   "📏"
+  ],
+  [
+   "907 480 − 885 484 = ?",
+   "21 996",
+   [
+    "182 004",
+    "122 006",
+    "20 996"
+   ],
+   "Când cifra de sus e prea mică, desfacem o unitate din ordinul din stânga: 21 996.",
+   "➖"
+  ],
+  [
+   "920 603 − 844 409 = ?",
+   "76 194",
+   [
+    "124 206",
+    "186 204",
+    "75 194"
+   ],
+   "Când cifra de sus e prea mică, desfacem o unitate din ordinul din stânga: 76 194.",
+   "➖"
+  ],
+  [
+   "728 116 − 474 251 = ?",
+   "253 865",
+   [
+    "354 145",
+    "354 965",
+    "353 865"
+   ],
+   "Când cifra de sus e prea mică, desfacem o unitate din ordinul din stânga: 253 865.",
+   "➖"
+  ],
+  [
+   "Care este proba pentru 773 908 − 184 532 = 589 376?",
+   "589 376 + 184 532 = 773 908",
+   [
+    "773 908 + 184 532 = 589 376",
+    "589 376 − 184 532 = 773 908",
+    "773 908 + 589 376 = 184 532"
+   ],
+   "Proba scăderii: diferența plus scăzătorul dă descăzutul.",
+   "✔️"
+  ],
+  [
+   "928 814 + 38 748 = ?",
+   "967 562",
+   [
+    "956 552",
+    "967 462",
+    "967 662"
+   ],
+   "Adunăm de la unități și mutăm 1 când o coloană trece de 9: 967 562.",
+   "📏"
+  ],
+  [
+   "183 287 + 116 713 = ?",
+   "300 000",
+   [
+    "299 990",
+    "290 000",
+    "400 000"
+   ],
+   "Fiecare coloană dă 10 și mutăm 1 mereu: 300 000.",
+   "🎯"
+  ],
+  [
+   "433 725 + 463 796 = 896 411",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Cineva a uitat să mute; corect este 897 521.",
+   "🔎"
+  ],
+  [
+   "637 233 − 355 604 = ?",
+   "281 629",
+   [
+    "322 431",
+    "382 639",
+    "291 629"
+   ],
+   "Când cifra de sus e prea mică, desfacem o unitate din ordinul din stânga: 281 629.",
+   "➖"
+  ],
+  [
+   "Estimează, rotunjind la zeci de mii: 683 825 + 228 542 ≈ ?",
+   "910 000",
+   [
+    "920 000",
+    "900 000",
+    "810 000"
+   ],
+   "683 825 ≈ 680 000 și 228 542 ≈ 230 000; 680 000 + 230 000 = 910 000.",
+   "🎯"
+  ],
+  [
+   "890 066 − 197 775 = ?",
+   "692 291",
+   [
+    "707 711",
+    "703 391",
+    "692 292"
+   ],
+   "Când cifra de sus e prea mică, desfacem o unitate din ordinul din stânga: 692 291.",
+   "➖"
+  ],
+  [
+   "522 286 + 117 558 + 152 593 = ?",
+   "792 437",
+   [
+    "781 227",
+    "792 438",
+    "792 436"
+   ],
+   "Adunăm trei cifre în fiecare coloană și mutăm cât trece de 9: 792 437.",
+   "➕"
+  ],
+  [
+   "929 750 + 69 343 = ?",
+   "999 093",
+   [
+    "988 093",
+    "998 993",
+    "999 193"
+   ],
+   "Adunăm de la unități și mutăm 1 când o coloană trece de 9: 999 093.",
+   "📏"
+  ],
+  [
+   "391 214 + 156 592 + 428 288 = ?",
+   "976 094",
+   [
+    "865 984",
+    "986 094",
+    "966 094"
+   ],
+   "Adunăm trei cifre în fiecare coloană și mutăm cât trece de 9: 976 094.",
+   "➕"
+  ],
+  [
+   "449 459 − 83 968 = ?",
+   "365 491",
+   [
+    "446 511",
+    "466 591",
+    "365 591"
+   ],
+   "Când cifra de sus e prea mică, desfacem o unitate din ordinul din stânga: 365 491.",
+   "📏"
+  ],
+  [
+   "Care este proba pentru 763 415 − 306 952 = 456 463?",
+   "456 463 + 306 952 = 763 415",
+   [
+    "763 415 + 306 952 = 456 463",
+    "456 463 − 306 952 = 763 415",
+    "763 415 + 456 463 = 306 952"
+   ],
+   "Proba scăderii: diferența plus scăzătorul dă descăzutul.",
+   "✔️"
+  ],
+  [
+   "827 464 − 23 759 = ?",
+   "803 705",
+   [
+    "804 315",
+    "804 715",
+    "803 704"
+   ],
+   "Când cifra de sus e prea mică, desfacem o unitate din ordinul din stânga: 803 705.",
+   "📏"
+  ],
+  [
+   "843 526 − 468 943 = ?",
+   "374 583",
+   [
+    "425 423",
+    "485 683",
+    "374 683"
+   ],
+   "Când cifra de sus e prea mică, desfacem o unitate din ordinul din stânga: 374 583.",
+   "➖"
+  ],
+  [
+   "178 493 + 390 660 = 569 153",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Calculul este corect.",
+   "🔎"
+  ],
+  [
+   "Estimează, rotunjind la zeci de mii: 469 539 + 137 817 ≈ ?",
+   "610 000",
+   [
+    "620 000",
+    "600 000",
+    "710 000"
+   ],
+   "469 539 ≈ 470 000 și 137 817 ≈ 140 000; 470 000 + 140 000 = 610 000.",
+   "🎯"
+  ],
+  [
+   "257 766 + 316 467 = ?",
+   "574 233",
+   [
+    "563 123",
+    "575 233",
+    "573 233"
+   ],
+   "Adunăm de la unități și mutăm 1 când o coloană trece de 9: 574 233.",
+   "➕"
+  ],
+  [
+   "390 308 + 458 844 = ?",
+   "849 152",
+   [
+    "748 142",
+    "850 152",
+    "848 152"
+   ],
+   "Adunăm de la unități și mutăm 1 când o coloană trece de 9: 849 152.",
+   "➕"
+  ],
+  [
+   "60 627 + 239 373 = ?",
+   "300 000",
+   [
+    "299 990",
+    "290 000",
+    "400 000"
+   ],
+   "Fiecare coloană dă 10 și mutăm 1 mereu: 300 000.",
+   "🎯"
+  ],
+  [
+   "499 844 + 313 895 = ?",
+   "813 739",
+   [
+    "702 639",
+    "814 739",
+    "812 739"
+   ],
+   "Adunăm de la unități și mutăm 1 când o coloană trece de 9: 813 739.",
+   "➕"
+  ],
+  [
+   "Estimează, rotunjind la zeci de mii: 352 739 + 272 053 ≈ ?",
+   "620 000",
+   [
+    "630 000",
+    "610 000",
+    "720 000"
+   ],
+   "352 739 ≈ 350 000 și 272 053 ≈ 270 000; 350 000 + 270 000 = 620 000.",
+   "🎯"
+  ],
+  [
+   "883 384 + 95 382 = ?",
+   "978 766",
+   [
+    "878 666",
+    "978 666",
+    "978 866"
+   ],
+   "Adunăm de la unități și mutăm 1 când o coloană trece de 9: 978 766.",
+   "📏"
+  ],
+  [
+   "Care este proba pentru 709 678 + 207 092 = 916 770?",
+   "916 770 − 207 092 = 709 678",
+   [
+    "916 770 + 207 092 = 709 678",
+    "709 678 − 207 092 = 916 770",
+    "916 770 − 709 678 = 916 770"
+   ],
+   "Proba adunării: din sumă scădem un termen și obținem celălalt.",
+   "✔️"
+  ],
+  [
+   "194 763 + 199 523 = ?",
+   "394 286",
+   [
+    "283 286",
+    "394 285",
+    "394 287"
+   ],
+   "Adunăm de la unități și mutăm 1 când o coloană trece de 9: 394 286.",
+   "➕"
+  ],
+  [
+   "362 262 − 295 674 = ?",
+   "66 588",
+   [
+    "133 412",
+    "177 698",
+    "56 588"
+   ],
+   "Când cifra de sus e prea mică, desfacem o unitate din ordinul din stânga: 66 588.",
+   "➖"
+  ],
+  [
+   "87 657 + 412 343 = ?",
+   "500 000",
+   [
+    "499 990",
+    "490 000",
+    "600 000"
+   ],
+   "Fiecare coloană dă 10 și mutăm 1 mereu: 500 000.",
+   "🎯"
+  ],
+  [
+   "Care este proba pentru 570 579 + 274 211 = 844 790?",
+   "844 790 − 274 211 = 570 579",
+   [
+    "844 790 + 274 211 = 570 579",
+    "570 579 − 274 211 = 844 790",
+    "844 790 − 570 579 = 844 790"
+   ],
+   "Proba adunării: din sumă scădem un termen și obținem celălalt.",
+   "✔️"
+  ],
+  [
+   "147 456 + 295 031 + 390 202 = ?",
+   "832 689",
+   [
+    "622 689",
+    "822 689",
+    "842 689"
+   ],
+   "Adunăm trei cifre în fiecare coloană și mutăm cât trece de 9: 832 689.",
+   "➕"
+  ],
+  [
+   "Care este proba pentru 184 469 + 778 367 = 962 836?",
+   "962 836 − 778 367 = 184 469",
+   [
+    "962 836 + 778 367 = 184 469",
+    "184 469 − 778 367 = 962 836",
+    "962 836 − 184 469 = 962 836"
+   ],
+   "Proba adunării: din sumă scădem un termen și obținem celălalt.",
+   "✔️"
+  ],
+  [
+   "Care este proba pentru 264 140 − 218 949 = 45 191?",
+   "45 191 + 218 949 = 264 140",
+   [
+    "264 140 + 218 949 = 45 191",
+    "45 191 − 218 949 = 264 140",
+    "264 140 + 45 191 = 218 949"
+   ],
+   "Proba scăderii: diferența plus scăzătorul dă descăzutul.",
+   "✔️"
+  ],
+  [
+   "268 941 + 187 585 = ?",
+   "456 526",
+   [
+    "345 426",
+    "455 526",
+    "457 526"
+   ],
+   "Adunăm de la unități și mutăm 1 când o coloană trece de 9: 456 526.",
+   "➕"
+  ],
+  [
+   "308 655 + 196 821 + 487 816 = ?",
+   "993 292",
+   [
+    "871 282",
+    "992 292",
+    "994 292"
+   ],
+   "Adunăm trei cifre în fiecare coloană și mutăm cât trece de 9: 993 292.",
+   "➕"
+  ],
+  [
+   "363 224 + 476 839 = ?",
+   "840 063",
+   [
+    "739 053",
+    "830 063",
+    "850 063"
+   ],
+   "Adunăm de la unități și mutăm 1 când o coloană trece de 9: 840 063.",
+   "➕"
+  ],
+  [
+   "467 386 + 437 114 = ?",
+   "904 500",
+   [
+    "894 490",
+    "914 500",
+    "894 500"
+   ],
+   "Adunăm de la unități și mutăm 1 când o coloană trece de 9: 904 500.",
+   "➕"
+  ],
+  [
+   "382 363 + 617 637 = ?",
+   "1 000 000",
+   [
+    "999 990",
+    "990 000",
+    "900 000"
+   ],
+   "Fiecare coloană dă 10 și mutăm 1 mereu: 1 000 000.",
+   "🎯"
+  ],
+  [
+   "Care este proba pentru 657 494 + 229 719 = 887 213?",
+   "887 213 − 229 719 = 657 494",
+   [
+    "887 213 + 229 719 = 657 494",
+    "657 494 − 229 719 = 887 213",
+    "887 213 − 657 494 = 887 213"
+   ],
+   "Proba adunării: din sumă scădem un termen și obținem celălalt.",
+   "✔️"
+  ],
+  [
+   "701 706 − 178 337 = ?",
+   "523 369",
+   [
+    "677 431",
+    "633 479",
+    "523 368"
+   ],
+   "Când cifra de sus e prea mică, desfacem o unitate din ordinul din stânga: 523 369.",
+   "➖"
+  ],
+  [
+   "288 178 + 103 260 + 528 266 = ?",
+   "919 704",
+   [
+    "809 594",
+    "909 704",
+    "929 704"
+   ],
+   "Adunăm trei cifre în fiecare coloană și mutăm cât trece de 9: 919 704.",
+   "➕"
+  ],
+  [
+   "631 171 − 187 176 = ?",
+   "443 995",
+   [
+    "556 005",
+    "554 005",
+    "443 895"
+   ],
+   "Când cifra de sus e prea mică, desfacem o unitate din ordinul din stânga: 443 995.",
+   "➖"
+  ]
+ ],
+ "greu": [
+  [
+   "La 600 004 − 257 317, de ce zerourile devin 9?",
+   "păstrăm 9 și desfacem 1 mai departe",
+   [
+    "pentru că 0 − 1 = 9",
+    "așa arată mai frumos",
+    "pentru că adunăm 9"
+   ],
+   "Desfacem din ordin în ordin: din fiecare 10 păstrăm 9 și dăm 1 mai departe.",
+   "🔓"
+  ],
+  [
+   "La unitățile de mii avem 1 și scădem 5. La zecile de mii e 0. De unde desfacem?",
+   "din sutele de mii",
+   [
+    "din zecile de mii",
+    "din sute",
+    "din unități"
+   ],
+   "Zecile de mii sunt 0, deci mergem mai departe, la sutele de mii.",
+   "🔓"
+  ],
+  [
+   "Scădere din zerouri: 200 007 − 143 247 = ?",
+   "56 760",
+   [
+    "143 240",
+    "156 760",
+    "57 760"
+   ],
+   "Desfacem din ordin în ordin; zerourile devin 9: 56 760.",
+   "0️⃣"
+  ],
+  [
+   "Maria a scris 727 424 − 655 730 = 132 314, scăzând mereu cifra mică din cea mare. Care este diferența corectă?",
+   "71 694",
+   [
+    "132 314",
+    "172 794",
+    "72 694"
+   ],
+   "Desfacem din ordinul din stânga când cifra de sus e mai mică: 71 694.",
+   "🕵️"
+  ],
+  [
+   "625 480 + 374 520 = ?",
+   "1 000 000",
+   [
+    "999 000",
+    "900 000",
+    "990 000"
+   ],
+   "Mutăm 1 la fiecare coloană; ultimul 1 deschide ordinul milioanelor.",
+   "🎯"
+  ],
+  [
+   "Într-un oraș s-au vândut în iunie 338 400 de bilete, iar în iulie cu 144 000 mai puține. Câte bilete în total?",
+   "532 800",
+   [
+    "194 400",
+    "820 800",
+    "531 800"
+   ],
+   "Întâi 338 400 − 144 000 = 194 400, apoi 338 400 + 194 400 = 532 800.",
+   "🌷"
+  ],
+  [
+   "Andrei a scris 494 624 − 467 761 = 33 143, scăzând mereu cifra mică din cea mare. Care este diferența corectă?",
+   "26 863",
+   [
+    "33 143",
+    "37 963",
+    "16 863"
+   ],
+   "Desfacem din ordinul din stânga când cifra de sus e mai mică: 26 863.",
+   "🕵️"
+  ],
+  [
+   "811 410 − ? = 242 388",
+   "569 022",
+   [
+    "669 022",
+    "631 178",
+    "559 022"
+   ],
+   "Scăzătorul: 811 410 − 242 388 = 569 022.",
+   "❓"
+  ],
+  [
+   "Mihai a calculat 487 387 + 396 426 = 773 703, dar a uitat să mute. Care este rezultatul corect?",
+   "883 813",
+   [
+    "773 703",
+    "883 814",
+    "883 812"
+   ],
+   "Mutăm 1 de fiecare dată când o coloană trece de 9: 883 813.",
+   "🕵️"
+  ],
+  [
+   "Scădere din zerouri: 1 000 006 − 212 801 = ?",
+   "787 205",
+   [
+    "887 205",
+    "787 204",
+    "787 206"
+   ],
+   "Desfacem din ordin în ordin; zerourile devin 9: 787 205.",
+   "0️⃣"
+  ],
+  [
+   "Într-un oraș s-au vândut în iunie 173 350 de bilete, iar în iulie cu 126 000 mai puține. Câte bilete în total?",
+   "220 700",
+   [
+    "47 350",
+    "472 700",
+    "230 700"
+   ],
+   "Întâi 173 350 − 126 000 = 47 350, apoi 173 350 + 47 350 = 220 700.",
+   "🌷"
+  ],
+  [
+   "Într-un oraș s-au plantat primăvara 254 300 de flori, iar vara cu 173 000 mai puține. Câte flori în total?",
+   "335 600",
+   [
+    "81 300",
+    "681 600",
+    "345 600"
+   ],
+   "Întâi 254 300 − 173 000 = 81 300, apoi 254 300 + 81 300 = 335 600.",
+   "🌷"
+  ],
+  [
+   "Scădere din zerouri: 1 000 000 − 791 180 = ?",
+   "208 820",
+   [
+    "308 820",
+    "209 820",
+    "207 820"
+   ],
+   "Desfacem din ordin în ordin; zerourile devin 9: 208 820.",
+   "0️⃣"
+  ],
+  [
+   "Scădere din zerouri: 300 000 − 242 642 = ?",
+   "57 358",
+   [
+    "142 642",
+    "157 358",
+    "57 368"
+   ],
+   "Desfacem din ordin în ordin; zerourile devin 9: 57 358.",
+   "0️⃣"
+  ],
+  [
+   "353 589 − ? = 23 951",
+   "329 638",
+   [
+    "377 540",
+    "330 438",
+    "329 648"
+   ],
+   "Scăzătorul: 353 589 − 23 951 = 329 638.",
+   "❓"
+  ],
+  [
+   "Elevii au strâns hârtie: 61 400 kg, 263 200 kg și 73 500 kg. Câte kilograme în total?",
+   "398 100",
+   [
+    "297 100",
+    "388 100",
+    "408 100"
+   ],
+   "Adunăm cei trei termeni, cu trecere: 398 100 kg.",
+   "♻️"
+  ],
+  [
+   "Mihai a calculat 417 342 + 427 098 = 834 330, dar a uitat să mute. Care este rezultatul corect?",
+   "844 440",
+   [
+    "834 330",
+    "854 440",
+    "834 440"
+   ],
+   "Mutăm 1 de fiecare dată când o coloană trece de 9: 844 440.",
+   "🕵️"
+  ],
+  [
+   "Cât îi lipsește lui 648 731 până la 999 999?",
+   "351 268",
+   [
+    "352 268",
+    "350 268",
+    "451 268"
+   ],
+   "999 999 − 648 731 = 351 268.",
+   "🎯"
+  ],
+  [
+   "Scădere din zerouri: 200 000 − 104 528 = ?",
+   "95 472",
+   [
+    "104 528",
+    "195 472",
+    "95 473"
+   ],
+   "Desfacem din ordin în ordin; zerourile devin 9: 95 472.",
+   "0️⃣"
+  ],
+  [
+   "? − 605 738 = 315 446",
+   "921 184",
+   [
+    "290 292",
+    "921 183",
+    "921 185"
+   ],
+   "Descăzutul: 315 446 + 605 738 = 921 184.",
+   "❓"
+  ],
+  [
+   "Într-un oraș s-au plantat primăvara 293 400 de flori, iar vara cu 15 800 mai puține. Câte flori în total?",
+   "571 000",
+   [
+    "277 600",
+    "602 600",
+    "471 000"
+   ],
+   "Întâi 293 400 − 15 800 = 277 600, apoi 293 400 + 277 600 = 571 000.",
+   "🌷"
+  ],
+  [
+   "Cât îi lipsește lui 746 466 până la 999 999?",
+   "253 533",
+   [
+    "254 533",
+    "153 533",
+    "353 533"
+   ],
+   "999 999 − 746 466 = 253 533.",
+   "🎯"
+  ],
+  [
+   "278 469 + 356 787 + 194 658 = ?",
+   "829 914",
+   [
+    "819 914",
+    "829 814",
+    "828 914"
+   ],
+   "La trei termeni putem muta și 2: suma este 829 914.",
+   "➕"
+  ],
+  [
+   "Andrei a scris 711 960 − 304 372 = 413 612, scăzând mereu cifra mică din cea mare. Care este diferența corectă?",
+   "407 588",
+   [
+    "413 612",
+    "417 698",
+    "406 588"
+   ],
+   "Desfacem din ordinul din stânga când cifra de sus e mai mică: 407 588.",
+   "🕵️"
+  ],
+  [
+   "? − 228 022 = 387 568",
+   "615 590",
+   [
+    "159 546",
+    "605 590",
+    "625 590"
+   ],
+   "Descăzutul: 387 568 + 228 022 = 615 590.",
+   "❓"
+  ],
+  [
+   "Ce cifră lipsește? 23_ 381 + 476 970 = 714 351",
+   "7",
+   [
+    "8",
+    "6",
+    "4"
+   ],
+   "Facem proba prin scădere: 714 351 − 476 970 = 237 381.",
+   "🕵️"
+  ],
+  [
+   "? + 188 544 = 634 734",
+   "446 190",
+   [
+    "823 278",
+    "556 290",
+    "445 190"
+   ],
+   "Termenul necunoscut: 634 734 − 188 544 = 446 190.",
+   "❓"
+  ],
+  [
+   "? + 138 997 = 921 371",
+   "782 374",
+   [
+    "882 374",
+    "893 484",
+    "782 364"
+   ],
+   "Termenul necunoscut: 921 371 − 138 997 = 782 374.",
+   "❓"
+  ],
+  [
+   "676 185 − ? = 534 477",
+   "141 708",
+   [
+    "241 708",
+    "142 312",
+    "141 718"
+   ],
+   "Scăzătorul: 676 185 − 534 477 = 141 708.",
+   "❓"
+  ],
+  [
+   "Ce cifră lipsește? 3_7 280 + 432 853 = 830 133",
+   "9",
+   [
+    "0",
+    "8",
+    "3"
+   ],
+   "Facem proba prin scădere: 830 133 − 432 853 = 397 280.",
+   "🕵️"
+  ],
+  [
+   "Într-un oraș s-au plantat primăvara 313 300 de flori, iar vara cu 6 500 mai puține. Câte flori în total?",
+   "620 100",
+   [
+    "306 800",
+    "633 100",
+    "630 100"
+   ],
+   "Întâi 313 300 − 6 500 = 306 800, apoi 313 300 + 306 800 = 620 100.",
+   "🌷"
+  ],
+  [
+   "Scădere din zerouri: 600 000 − 186 962 = ?",
+   "413 038",
+   [
+    "586 962",
+    "513 038",
+    "413 039"
+   ],
+   "Desfacem din ordin în ordin; zerourile devin 9: 413 038.",
+   "0️⃣"
+  ],
+  [
+   "Ana a scris 909 937 − 681 999 = 388 062, scăzând mereu cifra mică din cea mare. Care este diferența corectă?",
+   "227 938",
+   [
+    "388 062",
+    "328 048",
+    "227 928"
+   ],
+   "Desfacem din ordinul din stânga când cifra de sus e mai mică: 227 938.",
+   "🕵️"
+  ],
+  [
+   "Elevii au strâns hârtie: 77 500 kg, 217 700 kg și 81 800 kg. Câte kilograme în total?",
+   "377 000",
+   [
+    "265 000",
+    "367 000",
+    "387 000"
+   ],
+   "Adunăm cei trei termeni, cu trecere: 377 000 kg.",
+   "♻️"
+  ],
+  [
+   "? + 249 550 = 528 642",
+   "279 092",
+   [
+    "778 192",
+    "389 192",
+    "280 092"
+   ],
+   "Termenul necunoscut: 528 642 − 249 550 = 279 092.",
+   "❓"
+  ],
+  [
+   "50 008 − 35 126 = ?",
+   "14 882",
+   [
+    "25 122",
+    "13 882",
+    "15 882"
+   ],
+   "Desfacem din primul ordin diferit de zero; zerourile dintre devin 9: 14 882.",
+   "0️⃣"
+  ],
+  [
+   "Cât îi lipsește lui 852 589 până la 999 999?",
+   "147 410",
+   [
+    "148 410",
+    "147 310",
+    "147 510"
+   ],
+   "999 999 − 852 589 = 147 410.",
+   "🎯"
+  ],
+  [
+   "100 004 − 51 128 = ?",
+   "48 876",
+   [
+    "151 124",
+    "48 875",
+    "48 877"
+   ],
+   "Desfacem din primul ordin diferit de zero; zerourile dintre devin 9: 48 876.",
+   "0️⃣"
+  ],
+  [
+   "Elevii au strâns hârtie: 71 100 kg, 255 700 kg și 54 300 kg. Câte kilograme în total?",
+   "381 100",
+   [
+    "270 100",
+    "382 100",
+    "380 100"
+   ],
+   "Adunăm cei trei termeni, cu trecere: 381 100 kg.",
+   "♻️"
+  ],
+  [
+   "854 086 − ? = 392 233",
+   "461 853",
+   [
+    "561 853",
+    "542 253",
+    "461 753"
+   ],
+   "Scăzătorul: 854 086 − 392 233 = 461 853.",
+   "❓"
+  ],
+  [
+   "? + 118 942 = 267 252",
+   "148 310",
+   [
+    "386 194",
+    "159 310",
+    "148 210"
+   ],
+   "Termenul necunoscut: 267 252 − 118 942 = 148 310.",
+   "❓"
+  ],
+  [
+   "? − 122 985 = 159 775",
+   "282 760",
+   [
+    "36 790",
+    "292 760",
+    "272 760"
+   ],
+   "Descăzutul: 159 775 + 122 985 = 282 760.",
+   "❓"
+  ],
+  [
+   "Cât îi lipsește lui 200 907 până la 300 000?",
+   "99 093",
+   [
+    "100 907",
+    "100 093",
+    "98 993"
+   ],
+   "300 000 − 200 907 = 99 093.",
+   "🎯"
+  ],
+  [
+   "Ana a scris 450 584 − 210 649 = 240 145, scăzând mereu cifra mică din cea mare. Care este diferența corectă?",
+   "239 935",
+   [
+    "240 145",
+    "240 945",
+    "239 934"
+   ],
+   "Desfacem din ordinul din stânga când cifra de sus e mai mică: 239 935.",
+   "🕵️"
+  ],
+  [
+   "? − 138 984 = 207 939",
+   "346 923",
+   [
+    "68 955",
+    "346 922",
+    "346 924"
+   ],
+   "Descăzutul: 207 939 + 138 984 = 346 923.",
+   "❓"
+  ],
+  [
+   "Elena a calculat 343 816 + 188 867 = 421 673, dar a uitat să mute. Care este rezultatul corect?",
+   "532 683",
+   [
+    "421 673",
+    "532 783",
+    "532 583"
+   ],
+   "Mutăm 1 de fiecare dată când o coloană trece de 9: 532 683.",
+   "🕵️"
+  ],
+  [
+   "400 008 − 313 764 = ?",
+   "86 244",
+   [
+    "113 764",
+    "87 244",
+    "85 244"
+   ],
+   "Desfacem din primul ordin diferit de zero; zerourile dintre devin 9: 86 244.",
+   "0️⃣"
+  ],
+  [
+   "Ce cifră lipsește? 297 _08 + 368 495 = 665 803",
+   "3",
+   [
+    "4",
+    "2",
+    "8"
+   ],
+   "Facem proba prin scădere: 665 803 − 368 495 = 297 308.",
+   "🕵️"
+  ],
+  [
+   "Scădere din zerouri: 500 008 − 388 805 = ?",
+   "111 203",
+   [
+    "288 803",
+    "211 203",
+    "110 203"
+   ],
+   "Desfacem din ordin în ordin; zerourile devin 9: 111 203.",
+   "0️⃣"
+  ],
+  [
+   "Scădere din zerouri: 200 050 − 120 222 = ?",
+   "79 828",
+   [
+    "120 232",
+    "179 828",
+    "79 829"
+   ],
+   "Desfacem din ordin în ordin; zerourile devin 9: 79 828.",
+   "0️⃣"
+  ],
+  [
+   "Într-un oraș s-au vândut în iunie 206 200 de bilete, iar în iulie cu 15 800 mai puține. Câte bilete în total?",
+   "396 600",
+   [
+    "190 400",
+    "428 200",
+    "496 600"
+   ],
+   "Întâi 206 200 − 15 800 = 190 400, apoi 206 200 + 190 400 = 396 600.",
+   "🌷"
+  ],
+  [
+   "Dan a calculat 642 467 + 180 991 = 722 358, dar a uitat să mute. Care este rezultatul corect?",
+   "823 458",
+   [
+    "722 358",
+    "723 458",
+    "923 458"
+   ],
+   "Mutăm 1 de fiecare dată când o coloană trece de 9: 823 458.",
+   "🕵️"
+  ],
+  [
+   "Ce cifră lipsește? 1_7 157 + 399 352 = 546 509",
+   "4",
+   [
+    "5",
+    "3",
+    "9"
+   ],
+   "Facem proba prin scădere: 546 509 − 399 352 = 147 157.",
+   "🕵️"
+  ],
+  [
+   "Cât îi lipsește lui 321 893 până la 500 000?",
+   "178 107",
+   [
+    "221 893",
+    "179 107",
+    "278 107"
+   ],
+   "500 000 − 321 893 = 178 107.",
+   "🎯"
+  ],
+  [
+   "Cea mai rapidă verificare că un rezultat nu e departe de adevăr este…",
+   "estimarea",
+   [
+    "ghicirea",
+    "copierea",
+    "scrierea cu litere"
+   ],
+   "Rotunjim termenii și calculăm în minte.",
+   "🎯"
+  ],
+  [
+   "Elena a calculat 188 956 + 395 971 = 473 827, dar a uitat să mute. Care este rezultatul corect?",
+   "584 927",
+   [
+    "473 827",
+    "583 927",
+    "585 927"
+   ],
+   "Mutăm 1 de fiecare dată când o coloană trece de 9: 584 927.",
+   "🕵️"
+  ],
+  [
+   "Scădere din zerouri: 200 020 − 106 884 = ?",
+   "93 136",
+   [
+    "106 864",
+    "193 136",
+    "83 136"
+   ],
+   "Desfacem din ordin în ordin; zerourile devin 9: 93 136.",
+   "0️⃣"
+  ],
+  [
+   "Ce cifră lipsește? 12_ 389 + 592 441 = 713 830",
+   "1",
+   [
+    "2",
+    "0",
+    "3"
+   ],
+   "Facem proba prin scădere: 713 830 − 592 441 = 121 389.",
+   "🕵️"
+  ],
+  [
+   "100 004 − 52 997 = ?",
+   "47 007",
+   [
+    "152 993",
+    "46 997",
+    "47 017"
+   ],
+   "Desfacem din primul ordin diferit de zero; zerourile dintre devin 9: 47 007.",
+   "0️⃣"
+  ]
+ ]
+}

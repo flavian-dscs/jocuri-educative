@@ -1,0 +1,1867 @@
+{
+ "id": "4-matematica-inmultire-doua-cifre",
+ "titlu": "Înmulțirea cu un număr de două cifre",
+ "clasa": 4,
+ "materie": "matematica",
+ "usor": [
+  [
+   "361 × 10 = ?",
+   "3 610",
+   [
+    "36 100",
+    "371",
+    "3 620"
+   ],
+   "Înmulțit cu 10, adăugăm un zero: 3 610.",
+   "🔟"
+  ],
+  [
+   "Câte produse parțiale scriem la 282 × 53?",
+   "2",
+   [
+    "3",
+    "1",
+    "4"
+   ],
+   "53 are două cifre, deci scriem două rânduri.",
+   "📝"
+  ],
+  [
+   "295 × 30 = ?",
+   "8 850",
+   [
+    "885",
+    "88 500",
+    "8 750"
+   ],
+   "295 × 3 = 885, apoi adăugăm un zero: 8 850.",
+   "✖️"
+  ],
+  [
+   "49 × 80 = ?",
+   "3 920",
+   [
+    "392",
+    "39 200",
+    "3 930"
+   ],
+   "49 × 8 = 392, apoi adăugăm un zero: 3 920.",
+   "✖️"
+  ],
+  [
+   "Dacă factorul de două cifre stă primul, ca la 36 × 245, ce facem?",
+   "schimbăm ordinea factorilor",
+   [
+    "scriem 36 sus",
+    "împărțim",
+    "adunăm factorii"
+   ],
+   "Scriem sus numărul mai lung; produsul nu se schimbă.",
+   "🔄"
+  ],
+  [
+   "34 × 16 = ?",
+   "544",
+   [
+    "238",
+    "2 074",
+    "543"
+   ],
+   "34 × 6 = 204 și 34 × 10 = 340; adunăm: 544.",
+   "✖️"
+  ],
+  [
+   "30 × 60 = ?",
+   "1 800",
+   [
+    "180",
+    "18 000",
+    "1 810"
+   ],
+   "30 × 6 = 180, apoi adăugăm un zero: 1 800.",
+   "✖️"
+  ],
+  [
+   "19 × 80 = ?",
+   "1 520",
+   [
+    "152",
+    "15 200",
+    "1 530"
+   ],
+   "19 × 8 = 152, apoi adăugăm un zero: 1 520.",
+   "✖️"
+  ],
+  [
+   "65 × 21 = 65 × 20 + 65 × 1 = ?",
+   "1 365",
+   [
+    "1 301",
+    "1 300",
+    "2 365"
+   ],
+   "1 300 + 65 = 1 365.",
+   "🧱"
+  ],
+  [
+   "38 × 50 = ?",
+   "1 900",
+   [
+    "190",
+    "19 000",
+    "1 910"
+   ],
+   "38 × 5 = 190, apoi adăugăm un zero: 1 900.",
+   "✖️"
+  ],
+  [
+   "268 × 10 = ?",
+   "2 680",
+   [
+    "26 800",
+    "278",
+    "2 690"
+   ],
+   "Înmulțit cu 10, adăugăm un zero: 2 680.",
+   "🔟"
+  ],
+  [
+   "34 × 11 = ?",
+   "374",
+   [
+    "68",
+    "373",
+    "375"
+   ],
+   "34 × 1 = 34 și 34 × 10 = 340; adunăm: 374.",
+   "✖️"
+  ],
+  [
+   "Cum desfacem 53 după ordine?",
+   "50 + 3",
+   [
+    "5 + 3",
+    "50 + 30",
+    "5 × 3"
+   ],
+   "53 are 5 zeci și 3 unități.",
+   "🧱"
+  ],
+  [
+   "84 × 10 = ?",
+   "840",
+   [
+    "8 400",
+    "94",
+    "850"
+   ],
+   "Înmulțit cu 10, adăugăm un zero: 840.",
+   "🔟"
+  ],
+  [
+   "77 × 50 = ?",
+   "3 850",
+   [
+    "385",
+    "38 500",
+    "3 860"
+   ],
+   "77 × 5 = 385, apoi adăugăm un zero: 3 850.",
+   "✖️"
+  ],
+  [
+   "662 × 7 = ?",
+   "4 634",
+   [
+    "4 534",
+    "4 734",
+    "3 634"
+   ],
+   "Înmulțim de la unități și adunăm ce am ținut minte: 4 634.",
+   "✖️"
+  ],
+  [
+   "258 × 2 = ?",
+   "516",
+   [
+    "616",
+    "416",
+    "526"
+   ],
+   "Înmulțim de la unități și adunăm ce am ținut minte: 516.",
+   "✖️"
+  ],
+  [
+   "34 = 30 + 4",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Desfacem numărul după ordine: 3 zeci și 4 unități.",
+   "🧱"
+  ],
+  [
+   "340 × 10 = ?",
+   "3 400",
+   [
+    "34 000",
+    "350",
+    "3 410"
+   ],
+   "Înmulțit cu 10, adăugăm un zero: 3 400.",
+   "🔟"
+  ],
+  [
+   "728 × 10 = ?",
+   "7 280",
+   [
+    "72 800",
+    "738",
+    "7 290"
+   ],
+   "Înmulțit cu 10, adăugăm un zero: 7 280.",
+   "🔟"
+  ],
+  [
+   "228 × 20 = ?",
+   "4 560",
+   [
+    "456",
+    "45 600",
+    "4 460"
+   ],
+   "228 × 2 = 456, apoi adăugăm un zero: 4 560.",
+   "✖️"
+  ],
+  [
+   "23 × 18 = ?",
+   "414",
+   [
+    "207",
+    "1 863",
+    "314"
+   ],
+   "23 × 8 = 184 și 23 × 10 = 230; adunăm: 414.",
+   "✖️"
+  ],
+  [
+   "Cum desfacem 33 după ordine?",
+   "30 + 3",
+   [
+    "3 + 3",
+    "30 + 30",
+    "3 × 3"
+   ],
+   "33 are 3 zeci și 3 unități.",
+   "🧱"
+  ],
+  [
+   "31 × 12 = ?",
+   "372",
+   [
+    "93",
+    "651",
+    "362"
+   ],
+   "31 × 2 = 62 și 31 × 10 = 310; adunăm: 372.",
+   "✖️"
+  ],
+  [
+   "451 × 3 = ?",
+   "1 353",
+   [
+    "2 353",
+    "1 352",
+    "1 354"
+   ],
+   "Înmulțim de la unități și adunăm ce am ținut minte: 1 353.",
+   "✖️"
+  ],
+  [
+   "20 × 51 = 20 × 50 + 20 × 1 = ?",
+   "1 020",
+   [
+    "1 001",
+    "1 000",
+    "2 020"
+   ],
+   "1 000 + 20 = 1 020.",
+   "🧱"
+  ],
+  [
+   "98 × 12 = 98 × 10 + 98 × 2 = ?",
+   "1 176",
+   [
+    "982",
+    "980",
+    "1 276"
+   ],
+   "980 + 196 = 1 176.",
+   "🧱"
+  ],
+  [
+   "223 × 30 = ?",
+   "6 690",
+   [
+    "669",
+    "66 900",
+    "6 680"
+   ],
+   "223 × 3 = 669, apoi adăugăm un zero: 6 690.",
+   "✖️"
+  ],
+  [
+   "45 × 80 = ?",
+   "3 600",
+   [
+    "360",
+    "36 000",
+    "3 610"
+   ],
+   "45 × 8 = 360, apoi adăugăm un zero: 3 600.",
+   "✖️"
+  ],
+  [
+   "69 × 70 = ?",
+   "4 830",
+   [
+    "483",
+    "48 300",
+    "4 840"
+   ],
+   "69 × 7 = 483, apoi adăugăm un zero: 4 830.",
+   "✖️"
+  ],
+  [
+   "Cum se numesc rândurile pe care le adunăm la înmulțirea în coloană?",
+   "produse parțiale",
+   [
+    "factori",
+    "resturi",
+    "termeni necunoscuți"
+   ],
+   "Fiecare rând este o bucată din produs.",
+   "📝"
+  ],
+  [
+   "26 × 89 = 26 × 80 + 26 × 9 = ?",
+   "2 314",
+   [
+    "2 089",
+    "2 080",
+    "1 314"
+   ],
+   "2 080 + 234 = 2 314.",
+   "🧱"
+  ],
+  [
+   "60 × 50 = ?",
+   "3 000",
+   [
+    "300",
+    "30 000",
+    "3 010"
+   ],
+   "60 × 5 = 300, apoi adăugăm un zero: 3 000.",
+   "✖️"
+  ],
+  [
+   "11 × 15 = ?",
+   "165",
+   [
+    "66",
+    "561",
+    "265"
+   ],
+   "11 × 5 = 55 și 11 × 10 = 110; adunăm: 165.",
+   "✖️"
+  ],
+  [
+   "13 × 17 = ?",
+   "221",
+   [
+    "104",
+    "923",
+    "121"
+   ],
+   "13 × 7 = 91 și 13 × 10 = 130; adunăm: 221.",
+   "✖️"
+  ],
+  [
+   "Al doilea produs parțial se scrie…",
+   "decalat cu un loc spre stânga",
+   [
+    "sub unități",
+    "decalat spre dreapta",
+    "deasupra primului"
+   ],
+   "Pentru că înmulțim, de fapt, cu zeci.",
+   "↙️"
+  ],
+  [
+   "13 × 14 = ?",
+   "182",
+   [
+    "65",
+    "533",
+    "183"
+   ],
+   "13 × 4 = 52 și 13 × 10 = 130; adunăm: 182.",
+   "✖️"
+  ],
+  [
+   "189 × 30 = ?",
+   "5 670",
+   [
+    "567",
+    "56 700",
+    "4 670"
+   ],
+   "189 × 3 = 567, apoi adăugăm un zero: 5 670.",
+   "✖️"
+  ],
+  [
+   "896 × 10 = ?",
+   "8 960",
+   [
+    "89 600",
+    "906",
+    "8 970"
+   ],
+   "Înmulțit cu 10, adăugăm un zero: 8 960.",
+   "🔟"
+  ],
+  [
+   "297 × 20 = ?",
+   "5 940",
+   [
+    "594",
+    "59 400",
+    "5 930"
+   ],
+   "297 × 2 = 594, apoi adăugăm un zero: 5 940.",
+   "✖️"
+  ],
+  [
+   "974 × 4 = ?",
+   "3 896",
+   [
+    "3 895",
+    "3 897",
+    "3 886"
+   ],
+   "Înmulțim de la unități și adunăm ce am ținut minte: 3 896.",
+   "✖️"
+  ],
+  [
+   "Câte produse parțiale scriem la 470 × 29?",
+   "2",
+   [
+    "3",
+    "1",
+    "4"
+   ],
+   "29 are două cifre, deci scriem două rânduri.",
+   "📝"
+  ],
+  [
+   "Cel mai mic produs dintre un număr de trei cifre și unul de două cifre este…",
+   "1 000",
+   [
+    "100",
+    "110",
+    "10 000"
+   ],
+   "100 × 10 = 1 000.",
+   "🔎"
+  ],
+  [
+   "303 × 10 = ?",
+   "3 030",
+   [
+    "30 300",
+    "313",
+    "3 040"
+   ],
+   "Înmulțit cu 10, adăugăm un zero: 3 030.",
+   "🔟"
+  ],
+  [
+   "146 × 20 = ?",
+   "2 920",
+   [
+    "292",
+    "29 200",
+    "3 920"
+   ],
+   "146 × 2 = 292, apoi adăugăm un zero: 2 920.",
+   "✖️"
+  ],
+  [
+   "Cum desfacem 98 după ordine?",
+   "90 + 8",
+   [
+    "9 + 8",
+    "90 + 80",
+    "9 × 8"
+   ],
+   "98 are 9 zeci și 8 unități.",
+   "🧱"
+  ],
+  [
+   "11 × 19 = ?",
+   "209",
+   [
+    "110",
+    "1 001",
+    "109"
+   ],
+   "11 × 9 = 99 și 11 × 10 = 110; adunăm: 209.",
+   "✖️"
+  ],
+  [
+   "832 × 10 = ?",
+   "8 320",
+   [
+    "83 200",
+    "842",
+    "8 330"
+   ],
+   "Înmulțit cu 10, adăugăm un zero: 8 320.",
+   "🔟"
+  ],
+  [
+   "Rândul decalat 708 înseamnă de fapt 708.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Rândul decalat înseamnă 7 080.",
+   "↙️"
+  ],
+  [
+   "Ca să înmulțim cu 30, înmulțim cu 3 și…",
+   "adăugăm un zero",
+   [
+    "adăugăm 3",
+    "ștergem un zero",
+    "adăugăm două zerouri"
+   ],
+   "30 = 3 × 10.",
+   "0️⃣"
+  ],
+  [
+   "31 × 25 = 31 × 20 + 31 × 5 = ?",
+   "775",
+   [
+    "625",
+    "620",
+    "765"
+   ],
+   "620 + 155 = 775.",
+   "🧱"
+  ],
+  [
+   "12 × 14 = ?",
+   "168",
+   [
+    "60",
+    "492",
+    "167"
+   ],
+   "12 × 4 = 48 și 12 × 10 = 120; adunăm: 168.",
+   "✖️"
+  ],
+  [
+   "85 × 96 = 85 × 90 + 85 × 6 = ?",
+   "8 160",
+   [
+    "7 656",
+    "7 650",
+    "8 170"
+   ],
+   "7 650 + 510 = 8 160.",
+   "🧱"
+  ],
+  [
+   "906 × 5 = ?",
+   "4 530",
+   [
+    "4 630",
+    "4 430",
+    "4 540"
+   ],
+   "Înmulțim de la unități și adunăm ce am ținut minte: 4 530.",
+   "✖️"
+  ],
+  [
+   "La 236 × 34, cifra 3 înseamnă de fapt…",
+   "3 zeci",
+   [
+    "3 unități",
+    "3 sute",
+    "3 mii"
+   ],
+   "Deci înmulțim cu 30, nu cu 3.",
+   "🔟"
+  ],
+  [
+   "301 × 6 = ?",
+   "1 806",
+   [
+    "1 805",
+    "1 807",
+    "1 816"
+   ],
+   "Înmulțim de la unități și adunăm ce am ținut minte: 1 806.",
+   "✖️"
+  ]
+ ],
+ "normal": [
+  [
+   "350 × 45 = ?",
+   "15 750",
+   [
+    "3 150",
+    "18 900",
+    "15 740"
+   ],
+   "350 × 5 = 1 750 și 350 × 40 = 14 000; adunăm: 15 750.",
+   "✖️"
+  ],
+  [
+   "562 × 90 = ?",
+   "50 580",
+   [
+    "5 058",
+    "505 800",
+    "49 580"
+   ],
+   "562 × 9 = 5 058, apoi adăugăm un zero.",
+   "✖️"
+  ],
+  [
+   "419 × 76 = ?",
+   "31 844",
+   [
+    "5 447",
+    "28 073",
+    "31 843"
+   ],
+   "419 × 6 = 2 514 și 419 × 70 = 29 330; adunăm: 31 844.",
+   "✖️"
+  ],
+  [
+   "99 × 99 = ?",
+   "9 801",
+   [
+    "1 782",
+    "8 801",
+    "9 802"
+   ],
+   "99 × 9 = 891 și 99 × 90 = 8 910; adunăm: 9 801.",
+   "✖️"
+  ],
+  [
+   "71 × 88 = ?",
+   "6 248",
+   [
+    "1 136",
+    "6 238",
+    "6 258"
+   ],
+   "71 × 8 = 568 și 71 × 80 = 5 680; adunăm: 6 248.",
+   "✖️"
+  ],
+  [
+   "426 × 42 = ?",
+   "17 892",
+   [
+    "2 556",
+    "10 224",
+    "17 891"
+   ],
+   "426 × 2 = 852 și 426 × 40 = 17 040; adunăm: 17 892.",
+   "✖️"
+  ],
+  [
+   "La 262 × 24, primul produs parțial (262 × 4) este…",
+   "1 048",
+   [
+    "524",
+    "1 058",
+    "2 048"
+   ],
+   "Înmulțim cu cifra unităților: 262 × 4 = 1 048.",
+   "📝"
+  ],
+  [
+   "Fără să calculezi exact: 367 × 12 este cam…",
+   "3 700",
+   [
+    "370",
+    "37 000",
+    "7 600"
+   ],
+   "Rotunjim la zeci: 370 × 10 = 3 700.",
+   "🎯"
+  ],
+  [
+   "871 × 34 = ?",
+   "29 614",
+   [
+    "6 097",
+    "37 453",
+    "19 614"
+   ],
+   "871 × 4 = 3 484 și 871 × 30 = 26 130; adunăm: 29 614.",
+   "✖️"
+  ],
+  [
+   "Care este proba pentru 747 × 38 = 28 386?",
+   "38 × 747",
+   [
+    "747 + 38",
+    "28 386 − 747",
+    "747 × 39"
+   ],
+   "Schimbăm ordinea factorilor și înmulțim din nou.",
+   "✔️"
+  ],
+  [
+   "851 × 48 = ?",
+   "40 848",
+   [
+    "10 212",
+    "71 484",
+    "39 848"
+   ],
+   "851 × 8 = 6 808 și 851 × 40 = 34 040; adunăm: 40 848.",
+   "✖️"
+  ],
+  [
+   "60 × 31 = ?",
+   "1 860",
+   [
+    "240",
+    "780",
+    "1 960"
+   ],
+   "60 × 1 = 60 și 60 × 30 = 1 800; adunăm: 1 860.",
+   "✖️"
+  ],
+  [
+   "Care este proba pentru 628 × 59 = 37 052?",
+   "59 × 628",
+   [
+    "628 + 59",
+    "37 052 − 628",
+    "628 × 60"
+   ],
+   "Schimbăm ordinea factorilor și înmulțim din nou.",
+   "✔️"
+  ],
+  [
+   "La 548 × 32, primul produs parțial (548 × 2) este…",
+   "1 096",
+   [
+    "1 644",
+    "1 106",
+    "1 086"
+   ],
+   "Înmulțim cu cifra unităților: 548 × 2 = 1 096.",
+   "📝"
+  ],
+  [
+   "76 × 32 = ?",
+   "2 432",
+   [
+    "380",
+    "1 748",
+    "2 422"
+   ],
+   "76 × 2 = 152 și 76 × 30 = 2 280; adunăm: 2 432.",
+   "✖️"
+  ],
+  [
+   "Desfacem: 426 × 31 = …",
+   "426 × 30 + 426 × 1",
+   [
+    "426 × 30 + 1",
+    "426 × 3 + 426 × 1",
+    "426 + 30 × 1"
+   ],
+   "Înmulțim cu fiecare bucată a lui 31, apoi adunăm produsele.",
+   "🧱"
+  ],
+  [
+   "La 455 × 53, primul produs parțial (455 × 3) este…",
+   "1 365",
+   [
+    "2 275",
+    "1 375",
+    "2 365"
+   ],
+   "Înmulțim cu cifra unităților: 455 × 3 = 1 365.",
+   "📝"
+  ],
+  [
+   "Fără să calculezi exact: 225 × 36 este cam…",
+   "9 200",
+   [
+    "920",
+    "92 000",
+    "12 000"
+   ],
+   "Rotunjim la zeci: 230 × 40 = 9 200.",
+   "🎯"
+  ],
+  [
+   "918 × 52 = ?",
+   "47 736",
+   [
+    "6 426",
+    "22 950",
+    "47 726"
+   ],
+   "918 × 2 = 1 836 și 918 × 50 = 45 900; adunăm: 47 736.",
+   "✖️"
+  ],
+  [
+   "Fără să calculezi exact: 536 × 98 este cam…",
+   "54 000",
+   [
+    "5 400",
+    "540 000",
+    "60 500"
+   ],
+   "Rotunjim la zeci: 540 × 100 = 54 000.",
+   "🎯"
+  ],
+  [
+   "Care este proba pentru 635 × 38 = 24 130?",
+   "38 × 635",
+   [
+    "635 + 38",
+    "24 130 − 635",
+    "635 × 39"
+   ],
+   "Schimbăm ordinea factorilor și înmulțim din nou.",
+   "✔️"
+  ],
+  [
+   "55 × 53 = ?",
+   "2 915",
+   [
+    "440",
+    "1 925",
+    "1 915"
+   ],
+   "55 × 3 = 165 și 55 × 50 = 2 750; adunăm: 2 915.",
+   "✖️"
+  ],
+  [
+   "555 × 36 = ?",
+   "19 980",
+   [
+    "4 995",
+    "34 965",
+    "19 880"
+   ],
+   "555 × 6 = 3 330 și 555 × 30 = 16 650; adunăm: 19 980.",
+   "✖️"
+  ],
+  [
+   "La 429 × 55, al doilea rând este 429 × 5. Ce valoare are de fapt acest rând?",
+   "21 450",
+   [
+    "2 145",
+    "214 500",
+    "22 450"
+   ],
+   "Cifra 5 înseamnă 50: 429 × 50 = 21 450.",
+   "↙️"
+  ],
+  [
+   "106 × 97 = ?",
+   "10 282",
+   [
+    "1 696",
+    "8 374",
+    "11 282"
+   ],
+   "106 × 7 = 742 și 106 × 90 = 9 540; adunăm: 10 282.",
+   "✖️"
+  ],
+  [
+   "Desfacem: 568 × 89 = …",
+   "568 × 80 + 568 × 9",
+   [
+    "568 × 80 + 9",
+    "568 × 8 + 568 × 9",
+    "568 + 80 × 9"
+   ],
+   "Înmulțim cu fiecare bucată a lui 89, apoi adunăm produsele.",
+   "🧱"
+  ],
+  [
+   "307 × 74 = ?",
+   "22 718",
+   [
+    "3 377",
+    "14 429",
+    "12 718"
+   ],
+   "307 × 4 = 1 228 și 307 × 70 = 21 490; adunăm: 22 718.",
+   "✖️"
+  ],
+  [
+   "Fără să calculezi exact: 543 × 99 este cam…",
+   "54 000",
+   [
+    "5 400",
+    "540 000",
+    "60 500"
+   ],
+   "Rotunjim la zeci: 540 × 100 = 54 000.",
+   "🎯"
+  ],
+  [
+   "550 × 60 = ?",
+   "33 000",
+   [
+    "3 300",
+    "330 000",
+    "32 000"
+   ],
+   "550 × 6 = 3 300, apoi adăugăm un zero.",
+   "✖️"
+  ],
+  [
+   "574 × 14 = ?",
+   "8 036",
+   [
+    "2 870",
+    "23 534",
+    "8 046"
+   ],
+   "574 × 4 = 2 296 și 574 × 10 = 5 740; adunăm: 8 036.",
+   "✖️"
+  ],
+  [
+   "557 × 29 = ?",
+   "16 153",
+   [
+    "6 127",
+    "51 244",
+    "16 163"
+   ],
+   "557 × 9 = 5 013 și 557 × 20 = 11 140; adunăm: 16 153.",
+   "✖️"
+  ],
+  [
+   "204 × 79 = ?",
+   "16 116",
+   [
+    "3 264",
+    "19 788",
+    "17 116"
+   ],
+   "204 × 9 = 1 836 și 204 × 70 = 14 280; adunăm: 16 116.",
+   "✖️"
+  ],
+  [
+   "Desfacem: 653 × 22 = …",
+   "653 × 20 + 653 × 2",
+   [
+    "653 × 20 + 2",
+    "653 × 2 + 653 × 2",
+    "653 + 20 × 2"
+   ],
+   "Înmulțim cu fiecare bucată a lui 22, apoi adunăm produsele.",
+   "🧱"
+  ],
+  [
+   "730 × 22 = ?",
+   "16 060",
+   [
+    "2 920",
+    "16 070",
+    "16 050"
+   ],
+   "730 × 2 = 1 460 și 730 × 20 = 14 600; adunăm: 16 060.",
+   "✖️"
+  ],
+  [
+   "330 × 27 = ?",
+   "8 910",
+   [
+    "2 970",
+    "23 760",
+    "9 010"
+   ],
+   "330 × 7 = 2 310 și 330 × 20 = 6 600; adunăm: 8 910.",
+   "✖️"
+  ],
+  [
+   "707 × 57 = ?",
+   "40 299",
+   [
+    "8 484",
+    "53 025",
+    "40 399"
+   ],
+   "707 × 7 = 4 949 și 707 × 50 = 35 350; adunăm: 40 299.",
+   "✖️"
+  ],
+  [
+   "La 827 × 39, al doilea rând este 827 × 3. Ce valoare are de fapt acest rând?",
+   "24 810",
+   [
+    "2 481",
+    "248 100",
+    "7 443"
+   ],
+   "Cifra 3 înseamnă 30: 827 × 30 = 24 810.",
+   "↙️"
+  ],
+  [
+   "965 × 89 = ?",
+   "85 885",
+   [
+    "16 405",
+    "94 570",
+    "85 895"
+   ],
+   "965 × 9 = 8 685 și 965 × 80 = 77 200; adunăm: 85 885.",
+   "✖️"
+  ],
+  [
+   "La 853 × 92, primul produs parțial (853 × 2) este…",
+   "1 706",
+   [
+    "7 677",
+    "1 716",
+    "1 696"
+   ],
+   "Înmulțim cu cifra unităților: 853 × 2 = 1 706.",
+   "📝"
+  ],
+  [
+   "517 × 72 = ?",
+   "37 224",
+   [
+    "4 653",
+    "13 959",
+    "37 223"
+   ],
+   "517 × 2 = 1 034 și 517 × 70 = 36 190; adunăm: 37 224.",
+   "✖️"
+  ],
+  [
+   "688 × 96 = ?",
+   "66 048",
+   [
+    "10 320",
+    "47 472",
+    "65 048"
+   ],
+   "688 × 6 = 4 128 și 688 × 90 = 61 920; adunăm: 66 048.",
+   "✖️"
+  ],
+  [
+   "La 156 × 34, al doilea rând este 156 × 3. Ce valoare are de fapt acest rând?",
+   "4 680",
+   [
+    "468",
+    "46 800",
+    "624"
+   ],
+   "Cifra 3 înseamnă 30: 156 × 30 = 4 680.",
+   "↙️"
+  ],
+  [
+   "Desfacem: 771 × 57 = …",
+   "771 × 50 + 771 × 7",
+   [
+    "771 × 50 + 7",
+    "771 × 5 + 771 × 7",
+    "771 + 50 × 7"
+   ],
+   "Înmulțim cu fiecare bucată a lui 57, apoi adunăm produsele.",
+   "🧱"
+  ],
+  [
+   "172 × 46 = ?",
+   "7 912",
+   [
+    "1 720",
+    "11 008",
+    "7 902"
+   ],
+   "172 × 6 = 1 032 și 172 × 40 = 6 880; adunăm: 7 912.",
+   "✖️"
+  ],
+  [
+   "129 × 43 = ?",
+   "5 547",
+   [
+    "903",
+    "4 386",
+    "5 647"
+   ],
+   "129 × 3 = 387 și 129 × 40 = 5 160; adunăm: 5 547.",
+   "✖️"
+  ],
+  [
+   "245 × 87 = ?",
+   "21 315",
+   [
+    "3 675",
+    "19 110",
+    "21 305"
+   ],
+   "245 × 7 = 1 715 și 245 × 80 = 19 600; adunăm: 21 315.",
+   "✖️"
+  ],
+  [
+   "873 × 72 = ?",
+   "62 856",
+   [
+    "7 857",
+    "23 571",
+    "62 956"
+   ],
+   "873 × 2 = 1 746 și 873 × 70 = 61 110; adunăm: 62 856.",
+   "✖️"
+  ],
+  [
+   "852 × 88 = ?",
+   "74 976",
+   [
+    "13 632",
+    "84 976",
+    "64 976"
+   ],
+   "852 × 8 = 6 816 și 852 × 80 = 68 160; adunăm: 74 976.",
+   "✖️"
+  ],
+  [
+   "329 × 90 = ?",
+   "29 610",
+   [
+    "2 961",
+    "296 100",
+    "29 710"
+   ],
+   "329 × 9 = 2 961, apoi adăugăm un zero.",
+   "✖️"
+  ],
+  [
+   "244 × 40 = ?",
+   "9 760",
+   [
+    "976",
+    "97 600",
+    "9 770"
+   ],
+   "244 × 4 = 976, apoi adăugăm un zero.",
+   "✖️"
+  ],
+  [
+   "461 × 70 = ?",
+   "32 270",
+   [
+    "3 227",
+    "322 700",
+    "33 270"
+   ],
+   "461 × 7 = 3 227, apoi adăugăm un zero.",
+   "✖️"
+  ],
+  [
+   "La 247 × 52, al doilea rând este 247 × 5. Ce valoare are de fapt acest rând?",
+   "12 350",
+   [
+    "1 235",
+    "123 500",
+    "494"
+   ],
+   "Cifra 5 înseamnă 50: 247 × 50 = 12 350.",
+   "↙️"
+  ],
+  [
+   "La 738 × 33, al doilea rând este 738 × 3. Ce valoare are de fapt acest rând?",
+   "22 140",
+   [
+    "2 214",
+    "221 400",
+    "23 140"
+   ],
+   "Cifra 3 înseamnă 30: 738 × 30 = 22 140.",
+   "↙️"
+  ],
+  [
+   "Fără să calculezi exact: 322 × 92 este cam…",
+   "28 800",
+   [
+    "2 880",
+    "288 000",
+    "33 000"
+   ],
+   "Rotunjim la zeci: 320 × 90 = 28 800.",
+   "🎯"
+  ],
+  [
+   "393 × 51 = ?",
+   "20 043",
+   [
+    "2 358",
+    "5 895",
+    "20 053"
+   ],
+   "393 × 1 = 393 și 393 × 50 = 19 650; adunăm: 20 043.",
+   "✖️"
+  ],
+  [
+   "41 × 25 = ?",
+   "1 025",
+   [
+    "287",
+    "2 132",
+    "1 026"
+   ],
+   "41 × 5 = 205 și 41 × 20 = 820; adunăm: 1 025.",
+   "✖️"
+  ]
+ ],
+ "greu": [
+  [
+   "Estimează: care rezultat e potrivit pentru 231 × 54?",
+   "12 474",
+   [
+    "2 079",
+    "124 740",
+    "924"
+   ],
+   "≈ 200 × 50 = 10 000, deci 12 474.",
+   "🎯"
+  ],
+  [
+   "O sală are 24 de rânduri a câte 249 de locuri. Au venit 5 764 de spectatori. Câte locuri au rămas libere?",
+   "212",
+   [
+    "5 976",
+    "312",
+    "112"
+   ],
+   "Locuri: 249 × 24 = 5 976; libere: 5 976 − 5 764 = 212.",
+   "🏟️"
+  ],
+  [
+   "77 × 723 = ? (scrie sus numărul mai lung)",
+   "55 671",
+   [
+    "10 122",
+    "800",
+    "55 571"
+   ],
+   "723 × 77 = 55 671; ordinea factorilor nu schimbă produsul.",
+   "🔄"
+  ],
+  [
+   "La 608 × 81, primul rând este 608. Cât este al doilea rând, 608 × 8, scris decalat?",
+   "4 864",
+   [
+    "608",
+    "48 640",
+    "4 964"
+   ],
+   "Fiecare rând începe curat, fără ce am ținut minte la primul: 608 × 8 = 4 864.",
+   "🧠"
+  ],
+  [
+   "Cineva a obținut 3 288 la 274 × 66, fără să decaleze. Cât este corect?",
+   "18 084",
+   [
+    "3 288",
+    "17 984",
+    "18 184"
+   ],
+   "Al doilea rând valorează 16 440; suma corectă: 18 084.",
+   "🕵️"
+  ],
+  [
+   "Cum calculăm repede 578 × 50?",
+   "578 × 5, apoi un zero",
+   [
+    "578 × 5, apoi două zerouri",
+    "578 + 50",
+    "578 × 10 + 5"
+   ],
+   "50 = 5 × 10, deci nu scriem un rând de zerouri.",
+   "⚡"
+  ],
+  [
+   "Vlad a calculat 959 × 47 = 10 549. Ce a greșit?",
+   "nu a decalat al doilea rând",
+   [
+    "nimic, e corect",
+    "a uitat un număr ținut minte",
+    "a schimbat ordinea factorilor"
+   ],
+   "Rezultatul e prea mic; corect este 45 073.",
+   "🕵️"
+  ],
+  [
+   "O sală are 24 de rânduri a câte 301 locuri. Au venit 6 164 de spectatori. Câte locuri au rămas libere?",
+   "1 060",
+   [
+    "7 224",
+    "1 160",
+    "1 050"
+   ],
+   "Locuri: 301 × 24 = 7 224; libere: 7 224 − 6 164 = 1 060.",
+   "🏟️"
+  ],
+  [
+   "Un caiet costă 21 lei. Școala cumpără 336 caiete și plătește cu 8 000 de lei. Cât primește rest?",
+   "944",
+   [
+    "7 056",
+    "6 992",
+    "954"
+   ],
+   "Costul: 336 × 21 = 7 056; restul: 8 000 − 7 056 = 944.",
+   "📒"
+  ],
+  [
+   "Estimează: care rezultat e potrivit pentru 643 × 68?",
+   "43 724",
+   [
+    "9 002",
+    "437 240",
+    "5 144"
+   ],
+   "≈ 600 × 70 = 42 000, deci 43 724.",
+   "🎯"
+  ],
+  [
+   "O livadă are 342 de rânduri, cu câte 29 de pomi pe rând. Câți pomi sunt în livadă?",
+   "9 918",
+   [
+    "3 762",
+    "371",
+    "9 917"
+   ],
+   "342 × 29 = 9 918.",
+   "🌳"
+  ],
+  [
+   "Ana a calculat 198 × 51 = 1 188. Ce a greșit?",
+   "nu a decalat al doilea rând",
+   [
+    "nimic, e corect",
+    "a uitat un număr ținut minte",
+    "a schimbat ordinea factorilor"
+   ],
+   "Rezultatul e prea mic; corect este 10 098.",
+   "🕵️"
+  ],
+  [
+   "83 × 474 = ? (scrie sus numărul mai lung)",
+   "39 342",
+   [
+    "5 214",
+    "557",
+    "39 341"
+   ],
+   "474 × 83 = 39 342; ordinea factorilor nu schimbă produsul.",
+   "🔄"
+  ],
+  [
+   "O sală are 18 rânduri a câte 241 de locuri. Au venit 3 773 de spectatori. Câte locuri au rămas libere?",
+   "565",
+   [
+    "4 338",
+    "665",
+    "465"
+   ],
+   "Locuri: 241 × 18 = 4 338; libere: 4 338 − 3 773 = 565.",
+   "🏟️"
+  ],
+  [
+   "Fără să calculezi: 32 × 28 este cam…",
+   "900",
+   [
+    "90",
+    "9 000",
+    "60"
+   ],
+   "Rotunjim: 30 × 30 = 900.",
+   "🎯"
+  ],
+  [
+   "Atenție la zero: 801 × 84 = ?",
+   "67 284",
+   [
+    "9 612",
+    "6 804",
+    "66 284"
+   ],
+   "Zero ori orice cifră dă zero, dar adunăm ce am ținut minte: 67 284.",
+   "0️⃣"
+  ],
+  [
+   "Un caiet costă 11 lei. Școala cumpără 440 caiete și plătește cu 5 000 de lei. Cât primește rest?",
+   "160",
+   [
+    "4 840",
+    "4 120",
+    "260"
+   ],
+   "Costul: 440 × 11 = 4 840; restul: 5 000 − 4 840 = 160.",
+   "📒"
+  ],
+  [
+   "Atenție la zero: 601 × 69 = ?",
+   "41 469",
+   [
+    "9 015",
+    "4 209",
+    "41 470"
+   ],
+   "Zero ori orice cifră dă zero, dar adunăm ce am ținut minte: 41 469.",
+   "0️⃣"
+  ],
+  [
+   "Un depozit are 187 de paleți, cu câte 35 de cutii pe palet. Câte cutii sunt în depozit?",
+   "6 545",
+   [
+    "1 496",
+    "222",
+    "6 555"
+   ],
+   "187 × 35 = 6 545.",
+   "🌳"
+  ],
+  [
+   "Un caiet costă 22 lei. Școala cumpără 172 caiete și plătește cu 5 000 de lei. Cât primește rest?",
+   "1 216",
+   [
+    "3 784",
+    "4 312",
+    "2 216"
+   ],
+   "Costul: 172 × 22 = 3 784; restul: 5 000 − 3 784 = 1 216.",
+   "📒"
+  ],
+  [
+   "Cum calculăm repede 402 × 20?",
+   "402 × 2, apoi un zero",
+   [
+    "402 × 2, apoi două zerouri",
+    "402 + 20",
+    "402 × 10 + 2"
+   ],
+   "20 = 2 × 10, deci nu scriem un rând de zerouri.",
+   "⚡"
+  ],
+  [
+   "Estimează: care rezultat e potrivit pentru 741 × 77?",
+   "57 057",
+   [
+    "10 374",
+    "570 570",
+    "5 187"
+   ],
+   "≈ 700 × 80 = 56 000, deci 57 057.",
+   "🎯"
+  ],
+  [
+   "Vlad a calculat 891 × 83 = 9 801. Ce a greșit?",
+   "nu a decalat al doilea rând",
+   [
+    "nimic, e corect",
+    "a uitat un număr ținut minte",
+    "a schimbat ordinea factorilor"
+   ],
+   "Rezultatul e prea mic; corect este 73 953.",
+   "🕵️"
+  ],
+  [
+   "La 891 × 29, primul rând este 8 019. Cât este al doilea rând, 891 × 2, scris decalat?",
+   "1 782",
+   [
+    "1 790",
+    "8 019",
+    "17 820"
+   ],
+   "Fiecare rând începe curat, fără ce am ținut minte la primul: 891 × 2 = 1 782.",
+   "🧠"
+  ],
+  [
+   "Ioana a calculat 797 × 46 = 7 970. Ce a greșit?",
+   "nu a decalat al doilea rând",
+   [
+    "nimic, e corect",
+    "a uitat un număr ținut minte",
+    "a schimbat ordinea factorilor"
+   ],
+   "Rezultatul e prea mic; corect este 36 662.",
+   "🕵️"
+  ],
+  [
+   "O bibliotecă are 136 de rafturi, cu câte 31 de cărți pe raft. Câte cărți sunt în bibliotecă?",
+   "4 216",
+   [
+    "544",
+    "167",
+    "4 217"
+   ],
+   "136 × 31 = 4 216.",
+   "🌳"
+  ],
+  [
+   "Cineva a obținut 4 482 la 498 × 27, fără să decaleze. Cât este corect?",
+   "13 446",
+   [
+    "4 482",
+    "13 445",
+    "13 447"
+   ],
+   "Al doilea rând valorează 9 960; suma corectă: 13 446.",
+   "🕵️"
+  ],
+  [
+   "Fără să calculezi: 95 × 63 este cam…",
+   "6 000",
+   [
+    "600",
+    "60 000",
+    "160"
+   ],
+   "Rotunjim: 100 × 60 = 6 000.",
+   "🎯"
+  ],
+  [
+   "Cineva a obținut 6 253 la 481 × 67, fără să decaleze. Cât este corect?",
+   "32 227",
+   [
+    "6 253",
+    "32 327",
+    "32 127"
+   ],
+   "Al doilea rând valorează 28 860; suma corectă: 32 227.",
+   "🕵️"
+  ],
+  [
+   "27 × 577 = ? (scrie sus numărul mai lung)",
+   "15 579",
+   [
+    "5 193",
+    "604",
+    "14 579"
+   ],
+   "577 × 27 = 15 579; ordinea factorilor nu schimbă produsul.",
+   "🔄"
+  ],
+  [
+   "Cineva a obținut 5 760 la 960 × 42, fără să decaleze. Cât este corect?",
+   "40 320",
+   [
+    "5 760",
+    "41 320",
+    "39 320"
+   ],
+   "Al doilea rând valorează 38 400; suma corectă: 40 320.",
+   "🕵️"
+  ],
+  [
+   "Fără să calculezi: 99 × 43 este cam…",
+   "4 000",
+   [
+    "400",
+    "40 000",
+    "140"
+   ],
+   "Rotunjim: 100 × 40 = 4 000.",
+   "🎯"
+  ],
+  [
+   "Cineva a obținut 10 650 la 710 × 96, fără să decaleze. Cât este corect?",
+   "68 160",
+   [
+    "10 650",
+    "68 260",
+    "68 060"
+   ],
+   "Al doilea rând valorează 63 900; suma corectă: 68 160.",
+   "🕵️"
+  ],
+  [
+   "O sală are 24 de rânduri a câte 235 de locuri. Au venit 5 241 de spectatori. Câte locuri au rămas libere?",
+   "399",
+   [
+    "5 640",
+    "499",
+    "389"
+   ],
+   "Locuri: 235 × 24 = 5 640; libere: 5 640 − 5 241 = 399.",
+   "🏟️"
+  ],
+  [
+   "O livadă are 288 de rânduri, cu câte 33 de pomi pe rând. Câți pomi sunt în livadă?",
+   "9 504",
+   [
+    "1 728",
+    "321",
+    "9 514"
+   ],
+   "288 × 33 = 9 504.",
+   "🌳"
+  ],
+  [
+   "Maria a calculat 893 × 93 = 10 716. Ce a greșit?",
+   "nu a decalat al doilea rând",
+   [
+    "nimic, e corect",
+    "a uitat un număr ținut minte",
+    "a schimbat ordinea factorilor"
+   ],
+   "Rezultatul e prea mic; corect este 83 049.",
+   "🕵️"
+  ],
+  [
+   "O sală are 25 de rânduri a câte 152 de locuri. Au venit 3 181 de spectatori. Câte locuri au rămas libere?",
+   "619",
+   [
+    "3 800",
+    "719",
+    "519"
+   ],
+   "Locuri: 152 × 25 = 3 800; libere: 3 800 − 3 181 = 619.",
+   "🏟️"
+  ],
+  [
+   "Estimează: care rezultat e potrivit pentru 259 × 41?",
+   "10 619",
+   [
+    "1 295",
+    "106 190",
+    "259"
+   ],
+   "≈ 300 × 40 = 12 000, deci 10 619.",
+   "🎯"
+  ],
+  [
+   "O livadă are 159 de rânduri, cu câte 38 de pomi pe rând. Câți pomi sunt în livadă?",
+   "6 042",
+   [
+    "1 749",
+    "197",
+    "6 032"
+   ],
+   "159 × 38 = 6 042.",
+   "🌳"
+  ],
+  [
+   "Un caiet costă 14 lei. Școala cumpără 219 caiete și plătește cu 4 000 de lei. Cât primește rest?",
+   "934",
+   [
+    "3 066",
+    "2 905",
+    "834"
+   ],
+   "Costul: 219 × 14 = 3 066; restul: 4 000 − 3 066 = 934.",
+   "📒"
+  ],
+  [
+   "Un depozit are 138 de paleți, cu câte 12 cutii pe palet. Câte cutii sunt în depozit?",
+   "1 656",
+   [
+    "414",
+    "150",
+    "1 666"
+   ],
+   "138 × 12 = 1 656.",
+   "🌳"
+  ],
+  [
+   "62 × 129 = ? (scrie sus numărul mai lung)",
+   "7 998",
+   [
+    "1 032",
+    "191",
+    "8 098"
+   ],
+   "129 × 62 = 7 998; ordinea factorilor nu schimbă produsul.",
+   "🔄"
+  ],
+  [
+   "Cum calculăm repede 202 × 90?",
+   "202 × 9, apoi un zero",
+   [
+    "202 × 9, apoi două zerouri",
+    "202 + 90",
+    "202 × 10 + 9"
+   ],
+   "90 = 9 × 10, deci nu scriem un rând de zerouri.",
+   "⚡"
+  ],
+  [
+   "Atenție la zero: 202 × 54 = ?",
+   "10 908",
+   [
+    "1 818",
+    "1 188",
+    "11 908"
+   ],
+   "Zero ori orice cifră dă zero, dar adunăm ce am ținut minte: 10 908.",
+   "0️⃣"
+  ],
+  [
+   "Un caiet costă 18 lei. Școala cumpără 138 caiete și plătește cu 3 000 de lei. Cât primește rest?",
+   "516",
+   [
+    "2 484",
+    "1 758",
+    "515"
+   ],
+   "Costul: 138 × 18 = 2 484; restul: 3 000 − 2 484 = 516.",
+   "📒"
+  ],
+  [
+   "Cum calculăm repede 526 × 50?",
+   "526 × 5, apoi un zero",
+   [
+    "526 × 5, apoi două zerouri",
+    "526 + 50",
+    "526 × 10 + 5"
+   ],
+   "50 = 5 × 10, deci nu scriem un rând de zerouri.",
+   "⚡"
+  ],
+  [
+   "O sală are 23 de rânduri a câte 293 de locuri. Au venit 5 490 de spectatori. Câte locuri au rămas libere?",
+   "1 249",
+   [
+    "6 739",
+    "1 349",
+    "1 239"
+   ],
+   "Locuri: 293 × 23 = 6 739; libere: 6 739 − 5 490 = 1 249.",
+   "🏟️"
+  ],
+  [
+   "21 × 390 = ? (scrie sus numărul mai lung)",
+   "8 190",
+   [
+    "1 170",
+    "411",
+    "8 290"
+   ],
+   "390 × 21 = 8 190; ordinea factorilor nu schimbă produsul.",
+   "🔄"
+  ],
+  [
+   "Atenție la zero: 706 × 16 = ?",
+   "11 296",
+   [
+    "4 942",
+    "1 216",
+    "21 296"
+   ],
+   "Zero ori orice cifră dă zero, dar adunăm ce am ținut minte: 11 296.",
+   "0️⃣"
+  ],
+  [
+   "La 643 × 43, primul rând este 1 929. Cât este al doilea rând, 643 × 4, scris decalat?",
+   "2 572",
+   [
+    "2 573",
+    "1 929",
+    "25 720"
+   ],
+   "Fiecare rând începe curat, fără ce am ținut minte la primul: 643 × 4 = 2 572.",
+   "🧠"
+  ],
+  [
+   "La 809 × 74, primul rând este 3 236. Cât este al doilea rând, 809 × 7, scris decalat?",
+   "5 663",
+   [
+    "5 666",
+    "3 236",
+    "56 630"
+   ],
+   "Fiecare rând începe curat, fără ce am ținut minte la primul: 809 × 7 = 5 663.",
+   "🧠"
+  ],
+  [
+   "Fără să calculezi: 68 × 42 este cam…",
+   "2 800",
+   [
+    "280",
+    "28 000",
+    "110"
+   ],
+   "Rotunjim: 70 × 40 = 2 800.",
+   "🎯"
+  ],
+  [
+   "Atenție la zero: 405 × 27 = ?",
+   "10 935",
+   [
+    "3 645",
+    "1 215",
+    "11 935"
+   ],
+   "Zero ori orice cifră dă zero, dar adunăm ce am ținut minte: 10 935.",
+   "0️⃣"
+  ],
+  [
+   "Atenție la zero: 206 × 47 = ?",
+   "9 682",
+   [
+    "2 266",
+    "1 222",
+    "9 582"
+   ],
+   "Zero ori orice cifră dă zero, dar adunăm ce am ținut minte: 9 682.",
+   "0️⃣"
+  ],
+  [
+   "Un caiet costă 13 lei. Școala cumpără 195 caiete și plătește cu 3 000 de lei. Cât primește rest?",
+   "465",
+   [
+    "2 535",
+    "2 220",
+    "455"
+   ],
+   "Costul: 195 × 13 = 2 535; restul: 3 000 − 2 535 = 465.",
+   "📒"
+  ],
+  [
+   "Estimează: care rezultat e potrivit pentru 380 × 75?",
+   "28 500",
+   [
+    "4 560",
+    "285 000",
+    "1 900"
+   ],
+   "≈ 400 × 80 = 32 000, deci 28 500.",
+   "🎯"
+  ],
+  [
+   "La 891 × 46, primul rând este 5 346. Cât este al doilea rând, 891 × 4, scris decalat?",
+   "3 564",
+   [
+    "3 569",
+    "5 346",
+    "35 640"
+   ],
+   "Fiecare rând începe curat, fără ce am ținut minte la primul: 891 × 4 = 3 564.",
+   "🧠"
+  ]
+ ]
+}

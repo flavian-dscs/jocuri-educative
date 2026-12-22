@@ -1,0 +1,1836 @@
+{
+ "id": "4-matematica-inmultire-cu-o-cifra",
+ "titlu": "Înmulțirea unui număr mai mic decât 1 000 000 cu un număr de o cifră",
+ "clasa": 4,
+ "materie": "matematica",
+ "usor": [
+  [
+   "2 222 × 4 = ?",
+   "8 888",
+   [
+    "8 788",
+    "8 988",
+    "8 887"
+   ],
+   "Înmulțim de la dreapta, ordin cu ordin, și adunăm ce am ținut minte: 8 888.",
+   "✖️"
+  ],
+  [
+   "699 × 5 = ?",
+   "3 495",
+   [
+    "55",
+    "3 095",
+    "3 485"
+   ],
+   "Înmulțim de la dreapta, ordin cu ordin, și adunăm ce am ținut minte: 3 495.",
+   "✖️"
+  ],
+  [
+   "30 343 × 2 = ?",
+   "60 686",
+   [
+    "50 686",
+    "70 686",
+    "60 687"
+   ],
+   "Înmulțim de la dreapta, ordin cu ordin, și adunăm ce am ținut minte: 60 686.",
+   "✖️"
+  ],
+  [
+   "3 312 × 3 = ?",
+   "9 936",
+   [
+    "9 926",
+    "9 946",
+    "9 935"
+   ],
+   "Înmulțim de la dreapta, ordin cu ordin, și adunăm ce am ținut minte: 9 936.",
+   "✖️"
+  ],
+  [
+   "773 × 9 = ?",
+   "6 957",
+   [
+    "337",
+    "6 357",
+    "6 857"
+   ],
+   "Înmulțim de la dreapta, ordin cu ordin, și adunăm ce am ținut minte: 6 957.",
+   "✖️"
+  ],
+  [
+   "47 000 + 47 000 + 47 000 = 47 000 × ?",
+   "3",
+   [
+    "4",
+    "2",
+    "47 000"
+   ],
+   "Am adunat de 3 ori același număr, deci înmulțim cu 3.",
+   "➕"
+  ],
+  [
+   "12 003 × 3 = ?",
+   "36 009",
+   [
+    "35 009",
+    "37 009",
+    "26 009"
+   ],
+   "Înmulțim de la dreapta, ordin cu ordin, și adunăm ce am ținut minte: 36 009.",
+   "✖️"
+  ],
+  [
+   "70 000 × 5 = ?",
+   "350 000",
+   [
+    "35 000",
+    "3 500",
+    "70 005"
+   ],
+   "7 × 5 = 35, apoi păstrăm zerourile: 350 000.",
+   "✖️"
+  ],
+  [
+   "379 941 × 1 = ?",
+   "379 941",
+   [
+    "0",
+    "379 942",
+    "379 931"
+   ],
+   "Orice număr înmulțit cu 1 rămâne același.",
+   "1️⃣"
+  ],
+  [
+   "Înmulțirea este o adunare repetată de…",
+   "termeni egali",
+   [
+    "termeni diferiți",
+    "zerouri",
+    "scăderi"
+   ],
+   "De exemplu, 12 000 × 3 = 12 000 + 12 000 + 12 000.",
+   "➕"
+  ],
+  [
+   "7 000 × 6 = ?",
+   "42 000",
+   [
+    "4 200",
+    "420 000",
+    "7 006"
+   ],
+   "7 × 6 = 42, apoi păstrăm zerourile: 42 000.",
+   "✖️"
+  ],
+  [
+   "Descompune: 2 213 × 2 = …",
+   "2 000 × 2 + 200 × 2 + 10 × 2 + 3 × 2",
+   [
+    "2 000 + 200 + 10 + 3 × 2",
+    "2 000 + 2 + 200 + 2 + 10 + 2 + 3 + 2",
+    "2 000 × 2 + 213"
+   ],
+   "Înmulțim fiecare ordin cu același număr, apoi adunăm produsele.",
+   "🧱"
+  ],
+  [
+   "7 000 × 5 = ?",
+   "35 000",
+   [
+    "3 500",
+    "350 000",
+    "7 005"
+   ],
+   "7 × 5 = 35, apoi păstrăm zerourile: 35 000.",
+   "✖️"
+  ],
+  [
+   "686 353 × 0 = ?",
+   "0",
+   [
+    "686 353",
+    "1",
+    "10"
+   ],
+   "Orice număr înmulțit cu 0 dă 0.",
+   "0️⃣"
+  ],
+  [
+   "10 203 × 3 = ?",
+   "30 609",
+   [
+    "30 608",
+    "30 610",
+    "30 509"
+   ],
+   "Înmulțim de la dreapta, ordin cu ordin, și adunăm ce am ținut minte: 30 609.",
+   "✖️"
+  ],
+  [
+   "40 000 × 4 = ?",
+   "160 000",
+   [
+    "16 000",
+    "1 600",
+    "40 004"
+   ],
+   "4 × 4 = 16, apoi păstrăm zerourile: 160 000.",
+   "✖️"
+  ],
+  [
+   "3 332 × 3 = ?",
+   "9 996",
+   [
+    "9 986",
+    "8 996",
+    "9 995"
+   ],
+   "Înmulțim de la dreapta, ordin cu ordin, și adunăm ce am ținut minte: 9 996.",
+   "✖️"
+  ],
+  [
+   "31 132 × 3 = ?",
+   "93 396",
+   [
+    "93 395",
+    "93 397",
+    "93 406"
+   ],
+   "Înmulțim de la dreapta, ordin cu ordin, și adunăm ce am ținut minte: 93 396.",
+   "✖️"
+  ],
+  [
+   "684 096 × 0 = ?",
+   "0",
+   [
+    "684 096",
+    "1",
+    "10"
+   ],
+   "Orice număr înmulțit cu 0 dă 0.",
+   "0️⃣"
+  ],
+  [
+   "3 × 12 000 = 12 000 × 3",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Ordinea factorilor nu schimbă produsul.",
+   "🔄"
+  ],
+  [
+   "Numărul ținut minte îl adunăm…",
+   "după înmulțire",
+   [
+    "înainte de înmulțire",
+    "la sfârșit, o singură dată",
+    "niciodată"
+   ],
+   "Întâi înmulțim cifra, apoi adunăm ce am ținut minte.",
+   "🧠"
+  ],
+  [
+   "913 758 × 0 = ?",
+   "0",
+   [
+    "913 758",
+    "1",
+    "10"
+   ],
+   "Orice număr înmulțit cu 0 dă 0.",
+   "0️⃣"
+  ],
+  [
+   "1 000 × 4 = ?",
+   "4 000",
+   [
+    "400",
+    "40 000",
+    "1 004"
+   ],
+   "1 × 4 = 4, apoi păstrăm zerourile: 4 000.",
+   "✖️"
+  ],
+  [
+   "Înmulțirea în coloană începe de la…",
+   "unități",
+   [
+    "sutele de mii",
+    "cifra cea mai mare",
+    "mijlocul numărului"
+   ],
+   "Înmulțim de la dreapta la stânga, ordin cu ordin.",
+   "✍️"
+  ],
+  [
+   "90 000 × 3 = ?",
+   "270 000",
+   [
+    "27 000",
+    "2 700",
+    "90 003"
+   ],
+   "9 × 3 = 27, apoi păstrăm zerourile: 270 000.",
+   "✖️"
+  ],
+  [
+   "90 000 × 5 = ?",
+   "450 000",
+   [
+    "45 000",
+    "4 500",
+    "90 005"
+   ],
+   "9 × 5 = 45, apoi păstrăm zerourile: 450 000.",
+   "✖️"
+  ],
+  [
+   "984 × 6 = ?",
+   "5 904",
+   [
+    "484",
+    "5 404",
+    "5 905"
+   ],
+   "Înmulțim de la dreapta, ordin cu ordin, și adunăm ce am ținut minte: 5 904.",
+   "✖️"
+  ],
+  [
+   "9 000 × 6 = ?",
+   "54 000",
+   [
+    "5 400",
+    "540 000",
+    "9 006"
+   ],
+   "9 × 6 = 54, apoi păstrăm zerourile: 54 000.",
+   "✖️"
+  ],
+  [
+   "3 000 × 3 = ?",
+   "9 000",
+   [
+    "900",
+    "90 000",
+    "3 003"
+   ],
+   "3 × 3 = 9, apoi păstrăm zerourile: 9 000.",
+   "✖️"
+  ],
+  [
+   "54 000 + 54 000 + 54 000 = 54 000 × ?",
+   "3",
+   [
+    "4",
+    "2",
+    "54 000"
+   ],
+   "Am adunat de 3 ori același număr, deci înmulțim cu 3.",
+   "➕"
+  ],
+  [
+   "13 232 × 2 = ?",
+   "26 464",
+   [
+    "27 464",
+    "25 464",
+    "16 464"
+   ],
+   "Înmulțim de la dreapta, ordin cu ordin, și adunăm ce am ținut minte: 26 464.",
+   "✖️"
+  ],
+  [
+   "1 232 × 3 = ?",
+   "3 696",
+   [
+    "3 697",
+    "3 695",
+    "3 796"
+   ],
+   "Înmulțim de la dreapta, ordin cu ordin, și adunăm ce am ținut minte: 3 696.",
+   "✖️"
+  ],
+  [
+   "Descompune: 2 333 × 2 = …",
+   "2 000 × 2 + 300 × 2 + 30 × 2 + 3 × 2",
+   [
+    "2 000 + 300 + 30 + 3 × 2",
+    "2 000 + 2 + 300 + 2 + 30 + 2 + 3 + 2",
+    "2 000 × 2 + 333"
+   ],
+   "Înmulțim fiecare ordin cu același număr, apoi adunăm produsele.",
+   "🧱"
+  ],
+  [
+   "Cum se numesc numerele pe care le înmulțim?",
+   "factori",
+   [
+    "termeni",
+    "produse",
+    "resturi"
+   ],
+   "Factor × factor = produs.",
+   "📘"
+  ],
+  [
+   "60 000 × 5 = ?",
+   "300 000",
+   [
+    "30 000",
+    "3 000",
+    "60 005"
+   ],
+   "6 × 5 = 30, apoi păstrăm zerourile: 300 000.",
+   "✖️"
+  ],
+  [
+   "40 008 × 0 = ?",
+   "0",
+   [
+    "40 008",
+    "1",
+    "10"
+   ],
+   "Orice număr înmulțit cu 0 dă 0.",
+   "0️⃣"
+  ],
+  [
+   "4 000 × 6 = ?",
+   "24 000",
+   [
+    "2 400",
+    "240 000",
+    "4 006"
+   ],
+   "4 × 6 = 24, apoi păstrăm zerourile: 24 000.",
+   "✖️"
+  ],
+  [
+   "1 223 × 3 = ?",
+   "3 669",
+   [
+    "3 659",
+    "3 679",
+    "3 569"
+   ],
+   "Înmulțim de la dreapta, ordin cu ordin, și adunăm ce am ținut minte: 3 669.",
+   "✖️"
+  ],
+  [
+   "Descompune: 1 423 × 2 = …",
+   "1 000 × 2 + 400 × 2 + 20 × 2 + 3 × 2",
+   [
+    "1 000 + 400 + 20 + 3 × 2",
+    "1 000 + 2 + 400 + 2 + 20 + 2 + 3 + 2",
+    "1 000 × 2 + 423"
+   ],
+   "Înmulțim fiecare ordin cu același număr, apoi adunăm produsele.",
+   "🧱"
+  ],
+  [
+   "Dublul unui număr înseamnă numărul…",
+   "înmulțit cu 2",
+   [
+    "adunat cu 2",
+    "împărțit la 2",
+    "înmulțit cu 3"
+   ],
+   "Dublul = de două ori.",
+   "✌️"
+  ],
+  [
+   "În coloană, factorul de o cifră se scrie sub…",
+   "unități",
+   [
+    "prima cifră din stânga",
+    "sute",
+    "zeci de mii"
+   ],
+   "Factorul de o cifră stă sub cifra unităților.",
+   "✍️"
+  ],
+  [
+   "52 000 + 52 000 = 52 000 × ?",
+   "2",
+   [
+    "3",
+    "1",
+    "52 000"
+   ],
+   "Am adunat de 2 ori același număr, deci înmulțim cu 2.",
+   "➕"
+  ],
+  [
+   "200 000 × 5 = ?",
+   "1 000 000",
+   [
+    "100 000",
+    "10 000",
+    "200 005"
+   ],
+   "2 × 5 = 10, apoi păstrăm zerourile: 1 000 000.",
+   "✖️"
+  ],
+  [
+   "42 002 × 2 = ?",
+   "84 004",
+   [
+    "84 005",
+    "84 003",
+    "74 004"
+   ],
+   "Înmulțim de la dreapta, ordin cu ordin, și adunăm ce am ținut minte: 84 004.",
+   "✖️"
+  ],
+  [
+   "98 000 + 98 000 + 98 000 + 98 000 = 98 000 × ?",
+   "4",
+   [
+    "5",
+    "3",
+    "98 000"
+   ],
+   "Am adunat de 4 ori același număr, deci înmulțim cu 4.",
+   "➕"
+  ],
+  [
+   "156 × 8 = ?",
+   "1 248",
+   [
+    "808",
+    "848",
+    "2 248"
+   ],
+   "Înmulțim de la dreapta, ordin cu ordin, și adunăm ce am ținut minte: 1 248.",
+   "✖️"
+  ],
+  [
+   "70 000 × 7 = ?",
+   "490 000",
+   [
+    "49 000",
+    "4 900",
+    "70 007"
+   ],
+   "7 × 7 = 49, apoi păstrăm zerourile: 490 000.",
+   "✖️"
+  ],
+  [
+   "Triplul unui număr înseamnă numărul…",
+   "înmulțit cu 3",
+   [
+    "adunat cu 3",
+    "înmulțit cu 2",
+    "împărțit la 3"
+   ],
+   "Triplul = de trei ori.",
+   "3️⃣"
+  ],
+  [
+   "32 133 × 3 = ?",
+   "96 399",
+   [
+    "96 389",
+    "96 409",
+    "97 399"
+   ],
+   "Înmulțim de la dreapta, ordin cu ordin, și adunăm ce am ținut minte: 96 399.",
+   "✖️"
+  ],
+  [
+   "2 000 × 8 = ?",
+   "16 000",
+   [
+    "1 600",
+    "160 000",
+    "2 008"
+   ],
+   "2 × 8 = 16, apoi păstrăm zerourile: 16 000.",
+   "✖️"
+  ],
+  [
+   "688 × 6 = ?",
+   "4 128",
+   [
+    "688",
+    "3 628",
+    "4 228"
+   ],
+   "Înmulțim de la dreapta, ordin cu ordin, și adunăm ce am ținut minte: 4 128.",
+   "✖️"
+  ],
+  [
+   "Cum se numește rezultatul înmulțirii?",
+   "produs",
+   [
+    "factor",
+    "sumă",
+    "cât"
+   ],
+   "Rezultatul înmulțirii este produsul.",
+   "📘"
+  ],
+  [
+   "Descompune: 1 122 × 4 = …",
+   "1 000 × 4 + 100 × 4 + 20 × 4 + 2 × 4",
+   [
+    "1 000 + 100 + 20 + 2 × 4",
+    "1 000 + 4 + 100 + 4 + 20 + 4 + 2 + 4",
+    "1 000 × 4 + 122"
+   ],
+   "Înmulțim fiecare ordin cu același număr, apoi adunăm produsele.",
+   "🧱"
+  ],
+  [
+   "536 × 6 = ?",
+   "3 216",
+   [
+    "86",
+    "3 016",
+    "3 217"
+   ],
+   "Înmulțim de la dreapta, ordin cu ordin, și adunăm ce am ținut minte: 3 216.",
+   "✖️"
+  ],
+  [
+   "2 101 × 4 = ?",
+   "8 404",
+   [
+    "8 394",
+    "8 414",
+    "8 304"
+   ],
+   "Înmulțim de la dreapta, ordin cu ordin, și adunăm ce am ținut minte: 8 404.",
+   "✖️"
+  ]
+ ],
+ "normal": [
+  [
+   "107 185 × 8 = ?",
+   "857 480",
+   [
+    "806 840",
+    "867 480",
+    "847 480"
+   ],
+   "Înmulțim de la dreapta, ordin cu ordin, și adunăm ce am ținut minte: 857 480.",
+   "0️⃣"
+  ],
+  [
+   "23 961 × 5 = ?",
+   "119 805",
+   [
+    "5 505",
+    "109 805",
+    "129 805"
+   ],
+   "Înmulțim de la dreapta, ordin cu ordin, și adunăm ce am ținut minte: 119 805.",
+   "✖️"
+  ],
+  [
+   "33 410 × 6 = ?",
+   "200 460",
+   [
+    "88 460",
+    "180 460",
+    "200 470"
+   ],
+   "Înmulțim de la dreapta, ordin cu ordin, și adunăm ce am ținut minte: 200 460.",
+   "✖️"
+  ],
+  [
+   "118 087 × 8 = ?",
+   "944 696",
+   [
+    "884 046",
+    "844 696",
+    "944 796"
+   ],
+   "Înmulțim de la dreapta, ordin cu ordin, și adunăm ce am ținut minte: 944 696.",
+   "0️⃣"
+  ],
+  [
+   "61 420 × 4 = ?",
+   "245 680",
+   [
+    "44 680",
+    "246 680",
+    "244 680"
+   ],
+   "Înmulțim de la dreapta, ordin cu ordin, și adunăm ce am ținut minte: 245 680.",
+   "✖️"
+  ],
+  [
+   "41 672 × 8 = ?",
+   "333 376",
+   [
+    "28 866",
+    "323 376",
+    "333 375"
+   ],
+   "Înmulțim de la dreapta, ordin cu ordin, și adunăm ce am ținut minte: 333 376.",
+   "✖️"
+  ],
+  [
+   "218 027 × 2 = ?",
+   "436 054",
+   [
+    "426 044",
+    "426 054",
+    "446 054"
+   ],
+   "Înmulțim de la dreapta, ordin cu ordin, și adunăm ce am ținut minte: 436 054.",
+   "✖️"
+  ],
+  [
+   "24 677 × 9 = ?",
+   "222 093",
+   [
+    "86 433",
+    "182 093",
+    "221 093"
+   ],
+   "Înmulțim de la dreapta, ordin cu ordin, și adunăm ce am ținut minte: 222 093.",
+   "✖️"
+  ],
+  [
+   "16 600 × 2 = ?",
+   "33 200",
+   [
+    "332",
+    "3 320",
+    "34 200"
+   ],
+   "Lăsăm zerourile deoparte: 166 × 2 = 332, apoi le scriem la sfârșit.",
+   "✖️"
+  ],
+  [
+   "288 265 × 2 = ?",
+   "576 530",
+   [
+    "466 420",
+    "476 530",
+    "676 530"
+   ],
+   "Înmulțim de la dreapta, ordin cu ordin, și adunăm ce am ținut minte: 576 530.",
+   "✖️"
+  ],
+  [
+   "54 100 × 3 = ?",
+   "162 300",
+   [
+    "1 623",
+    "16 230",
+    "161 300"
+   ],
+   "Lăsăm zerourile deoparte: 541 × 3 = 1 623, apoi le scriem la sfârșit.",
+   "✖️"
+  ],
+  [
+   "73 270 × 6 = ?",
+   "439 620",
+   [
+    "28 220",
+    "429 620",
+    "539 620"
+   ],
+   "Înmulțim de la dreapta, ordin cu ordin, și adunăm ce am ținut minte: 439 620.",
+   "✖️"
+  ],
+  [
+   "105 038 × 3 = ?",
+   "315 114",
+   [
+    "305 094",
+    "315 115",
+    "315 113"
+   ],
+   "Înmulțim de la dreapta, ordin cu ordin, și adunăm ce am ținut minte: 315 114.",
+   "✖️"
+  ],
+  [
+   "Estimează (rotunjește la mii): 72 440 × 6 este aproape de…",
+   "432 000",
+   [
+    "43 200",
+    "532 000",
+    "438 000"
+   ],
+   "72 440 ≈ 72 000; 72 000 × 6 = 432 000.",
+   "🎯"
+  ],
+  [
+   "Care este proba pentru 82 899 × 4 = 331 596?",
+   "82 899 + 82 899 + 82 899 + 82 899",
+   [
+    "82 899 + 82 899 + 82 899 + 82 899 + 82 899",
+    "82 899 + 4",
+    "331 596 + 82 899"
+   ],
+   "Înmulțirea cu 4 înseamnă același număr adunat de 4 ori.",
+   "✔️"
+  ],
+  [
+   "164 791 × 6 = ?",
+   "988 746",
+   [
+    "664 246",
+    "688 746",
+    "988 646"
+   ],
+   "Înmulțim de la dreapta, ordin cu ordin, și adunăm ce am ținut minte: 988 746.",
+   "✖️"
+  ],
+  [
+   "35 590 × 4 = ?",
+   "142 360",
+   [
+    "20 060",
+    "122 360",
+    "143 360"
+   ],
+   "Înmulțim de la dreapta, ordin cu ordin, și adunăm ce am ținut minte: 142 360.",
+   "✖️"
+  ],
+  [
+   "Coloana: 4 × 7, plus 6 ținut minte. Cât fac?",
+   "34",
+   [
+    "70",
+    "28",
+    "35"
+   ],
+   "Întâi înmulțim: 4 × 7 = 28, apoi adunăm 6: 34.",
+   "🧠"
+  ],
+  [
+   "154 308 × 6 = ?",
+   "925 848",
+   [
+    "604 808",
+    "625 848",
+    "825 848"
+   ],
+   "Înmulțim de la dreapta, ordin cu ordin, și adunăm ce am ținut minte: 925 848.",
+   "0️⃣"
+  ],
+  [
+   "40 989 × 4 = ?",
+   "163 956",
+   [
+    "60 626",
+    "164 056",
+    "163 856"
+   ],
+   "Înmulțim de la dreapta, ordin cu ordin, și adunăm ce am ținut minte: 163 956.",
+   "✖️"
+  ],
+  [
+   "22 814 × 3 = ?",
+   "68 442",
+   [
+    "66 432",
+    "68 342",
+    "68 542"
+   ],
+   "Înmulțim de la dreapta, ordin cu ordin, și adunăm ce am ținut minte: 68 442.",
+   "✖️"
+  ],
+  [
+   "60 250 × 8 = ?",
+   "482 000",
+   [
+    "80 600",
+    "492 000",
+    "472 000"
+   ],
+   "Înmulțim de la dreapta, ordin cu ordin, și adunăm ce am ținut minte: 482 000.",
+   "✖️"
+  ],
+  [
+   "Coloana: 9 × 7, plus 6 ținut minte. Cât fac?",
+   "69",
+   [
+    "105",
+    "63",
+    "70"
+   ],
+   "Întâi înmulțim: 9 × 7 = 63, apoi adunăm 6: 69.",
+   "🧠"
+  ],
+  [
+   "148 502 × 6 = ?",
+   "891 012",
+   [
+    "648 002",
+    "691 012",
+    "891 022"
+   ],
+   "Înmulțim de la dreapta, ordin cu ordin, și adunăm ce am ținut minte: 891 012.",
+   "✖️"
+  ],
+  [
+   "Estimează (rotunjește la mii): 29 597 × 3 este aproape de…",
+   "90 000",
+   [
+    "9 000",
+    "900 000",
+    "93 000"
+   ],
+   "29 597 ≈ 30 000; 30 000 × 3 = 90 000.",
+   "🎯"
+  ],
+  [
+   "1 410 × 9 = ?",
+   "12 690",
+   [
+    "1 269",
+    "12 680",
+    "12 700"
+   ],
+   "Lăsăm zerourile deoparte: 141 × 9 = 1 269, apoi le scriem la sfârșit.",
+   "✖️"
+  ],
+  [
+   "58 270 × 9 = ?",
+   "524 430",
+   [
+    "52 830",
+    "454 430",
+    "424 430"
+   ],
+   "Înmulțim de la dreapta, ordin cu ordin, și adunăm ce am ținut minte: 524 430.",
+   "✖️"
+  ],
+  [
+   "180 645 × 2 = ?",
+   "361 290",
+   [
+    "260 280",
+    "261 290",
+    "361 390"
+   ],
+   "Înmulțim de la dreapta, ordin cu ordin, și adunăm ce am ținut minte: 361 290.",
+   "✖️"
+  ],
+  [
+   "419 182 × 2 = ?",
+   "838 364",
+   [
+    "828 264",
+    "838 464",
+    "838 264"
+   ],
+   "Înmulțim de la dreapta, ordin cu ordin, și adunăm ce am ținut minte: 838 364.",
+   "✖️"
+  ],
+  [
+   "479 701 × 2 = ?",
+   "959 402",
+   [
+    "848 402",
+    "859 402",
+    "959 412"
+   ],
+   "Înmulțim de la dreapta, ordin cu ordin, și adunăm ce am ținut minte: 959 402.",
+   "0️⃣"
+  ],
+  [
+   "110 931 × 9 = ?",
+   "998 379",
+   [
+    "990 179",
+    "898 379",
+    "998 378"
+   ],
+   "Înmulțim de la dreapta, ordin cu ordin, și adunăm ce am ținut minte: 998 379.",
+   "✖️"
+  ],
+  [
+   "140 988 × 5 = ?",
+   "704 940",
+   [
+    "500 500",
+    "504 940",
+    "714 940"
+   ],
+   "Înmulțim de la dreapta, ordin cu ordin, și adunăm ce am ținut minte: 704 940.",
+   "0️⃣"
+  ],
+  [
+   "Care este proba pentru 77 619 × 4 = 310 476?",
+   "77 619 + 77 619 + 77 619 + 77 619",
+   [
+    "77 619 + 77 619 + 77 619 + 77 619 + 77 619",
+    "77 619 + 4",
+    "310 476 + 77 619"
+   ],
+   "Înmulțirea cu 4 înseamnă același număr adunat de 4 ori.",
+   "✔️"
+  ],
+  [
+   "56 792 × 4 = ?",
+   "227 168",
+   [
+    "4 868",
+    "207 168",
+    "217 168"
+   ],
+   "Înmulțim de la dreapta, ordin cu ordin, și adunăm ce am ținut minte: 227 168.",
+   "✖️"
+  ],
+  [
+   "57 300 × 5 = ?",
+   "286 500",
+   [
+    "2 865",
+    "28 650",
+    "186 500"
+   ],
+   "Lăsăm zerourile deoparte: 573 × 5 = 2 865, apoi le scriem la sfârșit.",
+   "✖️"
+  ],
+  [
+   "Coloana: 9 × 7, plus 1 ținut minte. Cât fac?",
+   "64",
+   [
+    "70",
+    "63",
+    "65"
+   ],
+   "Întâi înmulțim: 9 × 7 = 63, apoi adunăm 1: 64.",
+   "🧠"
+  ],
+  [
+   "150 904 × 6 = ?",
+   "905 424",
+   [
+    "600 404",
+    "605 424",
+    "805 424"
+   ],
+   "Înmulțim de la dreapta, ordin cu ordin, și adunăm ce am ținut minte: 905 424.",
+   "0️⃣"
+  ],
+  [
+   "57 931 × 8 = ?",
+   "463 448",
+   [
+    "6 248",
+    "403 448",
+    "363 448"
+   ],
+   "Înmulțim de la dreapta, ordin cu ordin, și adunăm ce am ținut minte: 463 448.",
+   "✖️"
+  ],
+  [
+   "Care este proba pentru 18 420 × 3 = 55 260?",
+   "18 420 + 18 420 + 18 420",
+   [
+    "18 420 + 18 420 + 18 420 + 18 420",
+    "18 420 + 3",
+    "55 260 + 18 420"
+   ],
+   "Înmulțirea cu 3 înseamnă același număr adunat de 3 ori.",
+   "✔️"
+  ],
+  [
+   "Coloana: 8 × 3, plus 2 ținut minte. Cât fac?",
+   "26",
+   [
+    "30",
+    "24",
+    "27"
+   ],
+   "Întâi înmulțim: 8 × 3 = 24, apoi adunăm 2: 26.",
+   "🧠"
+  ],
+  [
+   "Coloana: 9 × 5, plus 2 ținut minte. Cât fac?",
+   "47",
+   [
+    "55",
+    "45",
+    "48"
+   ],
+   "Întâi înmulțim: 9 × 5 = 45, apoi adunăm 2: 47.",
+   "🧠"
+  ],
+  [
+   "8 510 × 3 = ?",
+   "25 530",
+   [
+    "2 553",
+    "15 530",
+    "35 530"
+   ],
+   "Lăsăm zerourile deoparte: 851 × 3 = 2 553, apoi le scriem la sfârșit.",
+   "✖️"
+  ],
+  [
+   "98 200 × 9 = ?",
+   "883 800",
+   [
+    "8 838",
+    "88 380",
+    "983 800"
+   ],
+   "Lăsăm zerourile deoparte: 982 × 9 = 8 838, apoi le scriem la sfârșit.",
+   "✖️"
+  ],
+  [
+   "116 799 × 7 = ?",
+   "817 593",
+   [
+    "772 933",
+    "717 593",
+    "816 593"
+   ],
+   "Înmulțim de la dreapta, ordin cu ordin, și adunăm ce am ținut minte: 817 593.",
+   "✖️"
+  ],
+  [
+   "166 438 × 3 = ?",
+   "499 314",
+   [
+    "388 294",
+    "399 314",
+    "599 314"
+   ],
+   "Înmulțim de la dreapta, ordin cu ordin, și adunăm ce am ținut minte: 499 314.",
+   "✖️"
+  ],
+  [
+   "84 856 × 5 = ?",
+   "424 280",
+   [
+    "50",
+    "404 280",
+    "524 280"
+   ],
+   "Înmulțim de la dreapta, ordin cu ordin, și adunăm ce am ținut minte: 424 280.",
+   "✖️"
+  ],
+  [
+   "Care este proba pentru 72 914 × 4 = 291 656?",
+   "72 914 + 72 914 + 72 914 + 72 914",
+   [
+    "72 914 + 72 914 + 72 914 + 72 914 + 72 914",
+    "72 914 + 4",
+    "291 656 + 72 914"
+   ],
+   "Înmulțirea cu 4 înseamnă același număr adunat de 4 ori.",
+   "✔️"
+  ],
+  [
+   "Estimează (rotunjește la mii): 64 333 × 6 este aproape de…",
+   "384 000",
+   [
+    "38 400",
+    "484 000",
+    "390 000"
+   ],
+   "64 333 ≈ 64 000; 64 000 × 6 = 384 000.",
+   "🎯"
+  ],
+  [
+   "19 544 × 6 = ?",
+   "117 264",
+   [
+    "64 044",
+    "67 264",
+    "118 264"
+   ],
+   "Înmulțim de la dreapta, ordin cu ordin, și adunăm ce am ținut minte: 117 264.",
+   "✖️"
+  ],
+  [
+   "133 961 × 7 = ?",
+   "937 727",
+   [
+    "711 327",
+    "737 727",
+    "936 727"
+   ],
+   "Înmulțim de la dreapta, ordin cu ordin, și adunăm ce am ținut minte: 937 727.",
+   "✖️"
+  ],
+  [
+   "Estimează (rotunjește la mii): 13 852 × 3 este aproape de…",
+   "42 000",
+   [
+    "4 200",
+    "420 000",
+    "45 000"
+   ],
+   "13 852 ≈ 14 000; 14 000 × 3 = 42 000.",
+   "🎯"
+  ],
+  [
+   "Estimează (rotunjește la mii): 28 976 × 3 este aproape de…",
+   "87 000",
+   [
+    "8 700",
+    "870 000",
+    "90 000"
+   ],
+   "28 976 ≈ 29 000; 29 000 × 3 = 87 000.",
+   "🎯"
+  ],
+  [
+   "143 952 × 5 = ?",
+   "719 760",
+   [
+    "505 550",
+    "519 760",
+    "729 760"
+   ],
+   "Înmulțim de la dreapta, ordin cu ordin, și adunăm ce am ținut minte: 719 760.",
+   "✖️"
+  ],
+  [
+   "71 723 × 5 = ?",
+   "358 615",
+   [
+    "55 505",
+    "458 615",
+    "258 615"
+   ],
+   "Înmulțim de la dreapta, ordin cu ordin, și adunăm ce am ținut minte: 358 615.",
+   "✖️"
+  ],
+  [
+   "65 777 × 6 = ?",
+   "394 662",
+   [
+    "60 222",
+    "364 662",
+    "395 662"
+   ],
+   "Înmulțim de la dreapta, ordin cu ordin, și adunăm ce am ținut minte: 394 662.",
+   "✖️"
+  ]
+ ],
+ "greu": [
+  [
+   "34 000 × 8 = ? (atenție la ultimul ordin)",
+   "272 000",
+   [
+    "242 000",
+    "72 000",
+    "172 000"
+   ],
+   "La ultimul ordin scriem tot numărul, cu ce am ținut minte: 272 000.",
+   "⚠️"
+  ],
+  [
+   "O școală cumpără 6 table interactive a câte 3 985 de lei. Are 40 000 de lei. Câți lei îi rămân?",
+   "16 090",
+   [
+    "23 910",
+    "20 075",
+    "17 090"
+   ],
+   "Costul: 3 985 × 6 = 23 910; rămân 40 000 − 23 910 = 16 090.",
+   "🏫"
+  ],
+  [
+   "O școală cumpără 4 biciclete a câte 7 667 de lei. Are 50 000 de lei. Câți lei îi rămân?",
+   "19 332",
+   [
+    "30 668",
+    "26 999",
+    "19 432"
+   ],
+   "Costul: 7 667 × 4 = 30 668; rămân 50 000 − 30 668 = 19 332.",
+   "🏫"
+  ],
+  [
+   "Care produs este mai mare: 68 000 × 6 sau 50 000 × 8?",
+   "68 000 × 6",
+   [
+    "50 000 × 8",
+    "sunt egale",
+    "nu se poate ști"
+   ],
+   "68 000 × 6 = 408 000, iar 50 000 × 8 = 400 000.",
+   "⚖️"
+  ],
+  [
+   "Care produs este mai mare: 56 000 × 5 sau 41 000 × 7?",
+   "41 000 × 7",
+   [
+    "56 000 × 5",
+    "sunt egale",
+    "nu se poate ști"
+   ],
+   "56 000 × 5 = 280 000, iar 41 000 × 7 = 287 000.",
+   "⚖️"
+  ],
+  [
+   "Ce cifră lipsește în produs? 57 656 × 5 = 2882_0",
+   "8",
+   [
+    "9",
+    "7",
+    "3"
+   ],
+   "Calculăm produsul întreg: 288 280.",
+   "🕵️"
+  ],
+  [
+   "23 000 × 5 = ? (atenție la ultimul ordin)",
+   "115 000",
+   [
+    "105 000",
+    "15 000",
+    "125 000"
+   ],
+   "La ultimul ordin scriem tot numărul, cu ce am ținut minte: 115 000.",
+   "⚠️"
+  ],
+  [
+   "Un magazin a vândut 8 zile la rând câte 61 700 de cărți, iar în ultima zi încă 5 000 de cărți. Câte cărți a vândut?",
+   "498 600",
+   [
+    "533 600",
+    "493 600",
+    "598 600"
+   ],
+   "61 700 × 8 = 493 600, apoi + 5 000 = 498 600.",
+   "🛒"
+  ],
+  [
+   "Ana are 203 600 de puncte într-un joc, iar Radu are triplul lor. Câte puncte au împreună?",
+   "814 400",
+   [
+    "610 800",
+    "203 603",
+    "814 500"
+   ],
+   "Radu: 203 600 × 3 = 610 800; împreună: 814 400.",
+   "🎮"
+  ],
+  [
+   "92 000 × 7 = ? (atenție la ultimul ordin)",
+   "644 000",
+   [
+    "634 000",
+    "44 000",
+    "654 000"
+   ],
+   "La ultimul ordin scriem tot numărul, cu ce am ținut minte: 644 000.",
+   "⚠️"
+  ],
+  [
+   "Mihai a adunat ce ținea minte înainte de înmulțire și a obținut 12 168 la 2 716 × 3. Cât este corect?",
+   "8 148",
+   [
+    "12 168",
+    "6 138",
+    "9 148"
+   ],
+   "Întâi înmulțim, apoi adunăm ce am ținut minte: 8 148.",
+   "🕵️"
+  ],
+  [
+   "Un stadion mic are 6 900 de locuri. Stadionul nou are de 7 ori mai multe. Câte locuri are?",
+   "48 300",
+   [
+    "6 907",
+    "2 300",
+    "47 300"
+   ],
+   "De 7 ori mai mult înseamnă înmulțire: 6 900 × 7 = 48 300.",
+   "🏙️"
+  ],
+  [
+   "6 × 23 154: ce facem ca să-l scriem în coloană?",
+   "schimbăm ordinea factorilor",
+   [
+    "scriem 6 sub 2",
+    "adunăm 6 de 23 154 ori",
+    "împărțim la 6"
+   ],
+   "Produsul rămâne același; scriem 23 154 × 6.",
+   "🔄"
+  ],
+  [
+   "Un magazin a vândut 6 zile la rând câte 83 600 de cărți, iar în ultima zi încă 6 000 de cărți. Câte cărți a vândut?",
+   "507 600",
+   [
+    "537 600",
+    "501 600",
+    "517 600"
+   ],
+   "83 600 × 6 = 501 600, apoi + 6 000 = 507 600.",
+   "🛒"
+  ],
+  [
+   "65 000 × 8 = ?",
+   "520 000",
+   [
+    "480 000",
+    "52 000",
+    "500 000"
+   ],
+   "6 × 8 = 48, plus 4 ținut minte, 52: 520 000.",
+   "⚠️"
+  ],
+  [
+   "Ce cifră lipsește în produs? 80 465 × 7 = 5_3255",
+   "6",
+   [
+    "7",
+    "5",
+    "1"
+   ],
+   "Calculăm produsul întreg: 563 255.",
+   "🕵️"
+  ],
+  [
+   "O fermă are 9 700 de găini. Ferma cea mare are de 9 ori mai multe. Câte găini are?",
+   "87 300",
+   [
+    "9 709",
+    "1 300",
+    "87 200"
+   ],
+   "De 9 ori mai mult înseamnă înmulțire: 9 700 × 9 = 87 300.",
+   "🏙️"
+  ],
+  [
+   "O școală cumpără 4 table interactive a câte 4 105 lei. Are 20 000 de lei. Câți lei îi rămân?",
+   "3 580",
+   [
+    "16 420",
+    "7 685",
+    "2 580"
+   ],
+   "Costul: 4 105 × 4 = 16 420; rămân 20 000 − 16 420 = 3 580.",
+   "🏫"
+  ],
+  [
+   "Sara a adunat ce ținea minte înainte de înmulțire și a obținut 40 555 la 4 735 × 5. Cât este corect?",
+   "23 675",
+   [
+    "40 555",
+    "555",
+    "13 675"
+   ],
+   "Întâi înmulțim, apoi adunăm ce am ținut minte: 23 675.",
+   "🕵️"
+  ],
+  [
+   "Ana are 242 000 de puncte într-un joc, iar Radu are triplul lor. Câte puncte au împreună?",
+   "968 000",
+   [
+    "726 000",
+    "242 003",
+    "868 000"
+   ],
+   "Radu: 242 000 × 3 = 726 000; împreună: 968 000.",
+   "🎮"
+  ],
+  [
+   "Ce cifră lipsește în produs? 92 423 × 9 = 8_1807",
+   "3",
+   [
+    "4",
+    "2",
+    "8"
+   ],
+   "Calculăm produsul întreg: 831 807.",
+   "🕵️"
+  ],
+  [
+   "Un magazin a vândut 6 zile la rând câte 36 700 de bilete, iar în ultima zi încă 6 000 de bilete. Câte bilete a vândut?",
+   "226 200",
+   [
+    "256 200",
+    "220 200",
+    "326 200"
+   ],
+   "36 700 × 6 = 220 200, apoi + 6 000 = 226 200.",
+   "🛒"
+  ],
+  [
+   "Un magazin a vândut 2 zile la rând câte 51 900 de bilete, iar în ultima zi încă 1 000 de bilete. Câte bilete a vândut?",
+   "104 800",
+   [
+    "105 800",
+    "103 800",
+    "204 800"
+   ],
+   "51 900 × 2 = 103 800, apoi + 1 000 = 104 800.",
+   "🛒"
+  ],
+  [
+   "Estimează și verifică: 45 244 × 3 = 235 732. Rezultatul poate fi corect?",
+   "nu, e departe de estimare",
+   [
+    "da, e aproape de estimare",
+    "da, orice rezultat e bun",
+    "nu se poate verifica"
+   ],
+   "Estimarea: 45 000 × 3 = 135 000; exact: 135 732.",
+   "🎯"
+  ],
+  [
+   "Care produs este mai mare: 54 000 × 3 sau 24 000 × 7?",
+   "24 000 × 7",
+   [
+    "54 000 × 3",
+    "sunt egale",
+    "nu se poate ști"
+   ],
+   "54 000 × 3 = 162 000, iar 24 000 × 7 = 168 000.",
+   "⚖️"
+  ],
+  [
+   "Estimează și verifică: 62 381 × 2 = 124 762. Rezultatul poate fi corect?",
+   "da, e aproape de estimare",
+   [
+    "nu, e departe de estimare",
+    "da, orice rezultat e bun",
+    "nu se poate verifica"
+   ],
+   "Estimarea: 62 000 × 2 = 124 000; exact: 124 762.",
+   "🎯"
+  ],
+  [
+   "Ana are 78 200 de puncte într-un joc, iar Radu are dublul lor. Câte puncte au împreună?",
+   "234 600",
+   [
+    "156 400",
+    "78 202",
+    "244 600"
+   ],
+   "Radu: 78 200 × 2 = 156 400; împreună: 234 600.",
+   "🎮"
+  ],
+  [
+   "Un stadion mic are 1 000 de locuri. Stadionul nou are de 3 ori mai multe. Câte locuri are?",
+   "3 000",
+   [
+    "1 003",
+    "2 000",
+    "4 000"
+   ],
+   "De 3 ori mai mult înseamnă înmulțire: 1 000 × 3 = 3 000.",
+   "🏙️"
+  ],
+  [
+   "O școală cumpără 9 calculatoare a câte 9 070 de lei. Are 90 000 de lei. Câți lei îi rămân?",
+   "8 370",
+   [
+    "81 630",
+    "17 440",
+    "8 380"
+   ],
+   "Costul: 9 070 × 9 = 81 630; rămân 90 000 − 81 630 = 8 370.",
+   "🏫"
+  ],
+  [
+   "22 000 × 6 = ? (atenție la ultimul ordin)",
+   "132 000",
+   [
+    "122 000",
+    "32 000",
+    "232 000"
+   ],
+   "La ultimul ordin scriem tot numărul, cu ce am ținut minte: 132 000.",
+   "⚠️"
+  ],
+  [
+   "Mihai a adunat ce ținea minte înainte de înmulțire și a obținut 171 203 la 3 947 × 9. Cât este corect?",
+   "35 523",
+   [
+    "171 203",
+    "7 163",
+    "35 423"
+   ],
+   "Întâi înmulțim, apoi adunăm ce am ținut minte: 35 523.",
+   "🕵️"
+  ],
+  [
+   "Ana are 134 100 de puncte într-un joc, iar Radu are dublul lor. Câte puncte au împreună?",
+   "402 300",
+   [
+    "268 200",
+    "134 102",
+    "401 300"
+   ],
+   "Radu: 134 100 × 2 = 268 200; împreună: 402 300.",
+   "🎮"
+  ],
+  [
+   "Care produs este mai mare: 54 000 × 6 sau 107 000 × 3?",
+   "54 000 × 6",
+   [
+    "107 000 × 3",
+    "sunt egale",
+    "nu se poate ști"
+   ],
+   "54 000 × 6 = 324 000, iar 107 000 × 3 = 321 000.",
+   "⚖️"
+  ],
+  [
+   "O școală cumpără 4 biciclete a câte 2 418 lei. Are 20 000 de lei. Câți lei îi rămân?",
+   "10 328",
+   [
+    "9 672",
+    "12 746",
+    "20 328"
+   ],
+   "Costul: 2 418 × 4 = 9 672; rămân 20 000 − 9 672 = 10 328.",
+   "🏫"
+  ],
+  [
+   "Ana are 243 400 de puncte într-un joc, iar Radu are dublul lor. Câte puncte au împreună?",
+   "730 200",
+   [
+    "486 800",
+    "243 402",
+    "730 300"
+   ],
+   "Radu: 243 400 × 2 = 486 800; împreună: 730 200.",
+   "🎮"
+  ],
+  [
+   "Un magazin a vândut 4 zile la rând câte 35 300 de sticle, iar în ultima zi încă 6 000 de sticle. Câte sticle a vândut?",
+   "147 200",
+   [
+    "165 200",
+    "141 200",
+    "247 200"
+   ],
+   "35 300 × 4 = 141 200, apoi + 6 000 = 147 200.",
+   "🛒"
+  ],
+  [
+   "O școală cumpără 8 table interactive a câte 7 140 de lei. Are 60 000 de lei. Câți lei îi rămân?",
+   "2 880",
+   [
+    "57 120",
+    "10 020",
+    "2 980"
+   ],
+   "Costul: 7 140 × 8 = 57 120; rămân 60 000 − 57 120 = 2 880.",
+   "🏫"
+  ],
+  [
+   "45 000 × 6 = ? (atenție la ultimul ordin)",
+   "270 000",
+   [
+    "240 000",
+    "70 000",
+    "370 000"
+   ],
+   "La ultimul ordin scriem tot numărul, cu ce am ținut minte: 270 000.",
+   "⚠️"
+  ],
+  [
+   "32 000 × 9 = ? (atenție la ultimul ordin)",
+   "288 000",
+   [
+    "278 000",
+    "88 000",
+    "298 000"
+   ],
+   "La ultimul ordin scriem tot numărul, cu ce am ținut minte: 288 000.",
+   "⚠️"
+  ],
+  [
+   "Ce cifră lipsește în produs? 74 600 × 3 = 22_800",
+   "3",
+   [
+    "4",
+    "2",
+    "8"
+   ],
+   "Calculăm produsul întreg: 223 800.",
+   "🕵️"
+  ],
+  [
+   "Care produs este mai mare: 48 000 × 4 sau 25 000 × 8?",
+   "25 000 × 8",
+   [
+    "48 000 × 4",
+    "sunt egale",
+    "nu se poate ști"
+   ],
+   "48 000 × 4 = 192 000, iar 25 000 × 8 = 200 000.",
+   "⚖️"
+  ],
+  [
+   "Estimează și verifică: 80 906 × 6 = 385 436. Rezultatul poate fi corect?",
+   "nu, e departe de estimare",
+   [
+    "da, e aproape de estimare",
+    "da, orice rezultat e bun",
+    "nu se poate verifica"
+   ],
+   "Estimarea: 81 000 × 6 = 486 000; exact: 485 436.",
+   "🎯"
+  ],
+  [
+   "Ce cifră lipsește în produs? 86 594 × 8 = 6927_2",
+   "5",
+   [
+    "6",
+    "4",
+    "0"
+   ],
+   "Calculăm produsul întreg: 692 752.",
+   "🕵️"
+  ],
+  [
+   "Ioana a adunat ce ținea minte înainte de înmulțire și a obținut 28 208 la 6 137 × 4. Cât este corect?",
+   "24 548",
+   [
+    "28 208",
+    "4 428",
+    "23 548"
+   ],
+   "Întâi înmulțim, apoi adunăm ce am ținut minte: 24 548.",
+   "🕵️"
+  ],
+  [
+   "304 027 × 3 = ?",
+   "912 081",
+   [
+    "912 071",
+    "902 081",
+    "912 181"
+   ],
+   "Zero ori 3 dă 0, dar adunăm ce am ținut minte.",
+   "0️⃣"
+  ],
+  [
+   "Un magazin a vândut 2 zile la rând câte 36 900 de cărți, iar în ultima zi încă 4 000 de cărți. Câte cărți a vândut?",
+   "77 800",
+   [
+    "81 800",
+    "73 800",
+    "78 800"
+   ],
+   "36 900 × 2 = 73 800, apoi + 4 000 = 77 800.",
+   "🛒"
+  ],
+  [
+   "Un oraș are 9 400 de locuitori. Orașul vecin are de 4 ori mai mulți. Câți locuitori are?",
+   "37 600",
+   [
+    "9 404",
+    "6 600",
+    "27 600"
+   ],
+   "De 4 ori mai mult înseamnă înmulțire: 9 400 × 4 = 37 600.",
+   "🏙️"
+  ],
+  [
+   "O școală cumpără 5 calculatoare a câte 6 599 de lei. Are 40 000 de lei. Câți lei îi rămân?",
+   "7 005",
+   [
+    "32 995",
+    "13 604",
+    "7 006"
+   ],
+   "Costul: 6 599 × 5 = 32 995; rămân 40 000 − 32 995 = 7 005.",
+   "🏫"
+  ],
+  [
+   "Estimează și verifică: 14 606 × 8 = 116 848. Rezultatul poate fi corect?",
+   "da, e aproape de estimare",
+   [
+    "nu, e departe de estimare",
+    "da, orice rezultat e bun",
+    "nu se poate verifica"
+   ],
+   "Estimarea: 15 000 × 8 = 120 000; exact: 116 848.",
+   "🎯"
+  ],
+  [
+   "Un stadion mic are 9 333 de locuri. Stadionul nou are de 2 ori mai multe. Câte locuri are?",
+   "18 666",
+   [
+    "9 335",
+    "8 666",
+    "18 656"
+   ],
+   "De 2 ori mai mult înseamnă înmulțire: 9 333 × 2 = 18 666.",
+   "🏙️"
+  ],
+  [
+   "Estimează și verifică: 91 169 × 2 = 182 338. Rezultatul poate fi corect?",
+   "da, e aproape de estimare",
+   [
+    "nu, e departe de estimare",
+    "da, orice rezultat e bun",
+    "nu se poate verifica"
+   ],
+   "Estimarea: 91 000 × 2 = 182 000; exact: 182 338.",
+   "🎯"
+  ],
+  [
+   "Ioana a adunat ce ținea minte înainte de înmulțire și a obținut 15 129 la 3 643 × 3. Cât este corect?",
+   "10 929",
+   [
+    "15 129",
+    "9 829",
+    "10 919"
+   ],
+   "Întâi înmulțim, apoi adunăm ce am ținut minte: 10 929.",
+   "🕵️"
+  ],
+  [
+   "Un oraș are 8 000 de locuitori. Orașul vecin are de 9 ori mai mulți. Câți locuitori are?",
+   "72 000",
+   [
+    "8 009",
+    "2 000",
+    "71 000"
+   ],
+   "De 9 ori mai mult înseamnă înmulțire: 8 000 × 9 = 72 000.",
+   "🏙️"
+  ],
+  [
+   "Ana are 270 700 de puncte într-un joc, iar Radu are dublul lor. Câte puncte au împreună?",
+   "812 100",
+   [
+    "541 400",
+    "270 702",
+    "712 100"
+   ],
+   "Radu: 270 700 × 2 = 541 400; împreună: 812 100.",
+   "🎮"
+  ],
+  [
+   "47 × 3 = ? (adunăm ținutul minte după înmulțire)",
+   "141",
+   [
+    "181",
+    "121",
+    "147"
+   ],
+   "7 × 3 = 21, scriem 1, ținem 2; 4 × 3 = 12, plus 2 = 14.",
+   "🧠"
+  ],
+  [
+   "Un oraș are 8 900 de locuitori. Orașul vecin are de 4 ori mai mulți. Câți locuitori are?",
+   "35 600",
+   [
+    "8 904",
+    "2 600",
+    "45 600"
+   ],
+   "De 4 ori mai mult înseamnă înmulțire: 8 900 × 4 = 35 600.",
+   "🏙️"
+  ]
+ ]
+}

@@ -1,0 +1,1900 @@
+{
+ "id": "4-matematica-proprietati-adunare-calcul-rapid",
+ "titlu": "Proprietățile adunării, estimare și calcul rapid",
+ "clasa": 4,
+ "materie": "matematica",
+ "usor": [
+  [
+   "Pe clase: 653 900 + 12 000 = ?",
+   "665 900",
+   [
+    "773 900",
+    "674 000",
+    "664 900"
+   ],
+   "Adunăm miile: 653 000 + 12 000 = 665 000, apoi punem unitățile: 665 900.",
+   "🏷️"
+  ],
+  [
+   "Pe clase: 107 800 + 54 000 = ?",
+   "161 800",
+   [
+    "647 800",
+    "169 000",
+    "261 800"
+   ],
+   "Adunăm miile: 107 000 + 54 000 = 161 000, apoi punem unitățile: 161 800.",
+   "🏷️"
+  ],
+  [
+   "Comutativitatea adunării spune că…",
+   "putem schimba ordinea termenilor",
+   [
+    "putem schimba semnul",
+    "suma este mereu zero",
+    "scădem în orice ordine"
+   ],
+   "A + b = b + a.",
+   "🔄"
+  ],
+  [
+   "Estimează: 583 000 + 371 000 este aproape de…",
+   "950 000",
+   [
+    "95 000",
+    "850 000",
+    "960 000"
+   ],
+   "Rotunjim la zeci de mii: 580 000 + 370 000 = 950 000.",
+   "🎯"
+  ],
+  [
+   "Pe clase: 536 200 + 40 000 = ?",
+   "576 200",
+   [
+    "936 200",
+    "578 000",
+    "676 200"
+   ],
+   "Adunăm miile: 536 000 + 40 000 = 576 000, apoi punem unitățile: 576 200.",
+   "🏷️"
+  ],
+  [
+   "Ce proprietate folosim: 700 000 + 83 000 + 720 = 720 + 83 000 + 700 000?",
+   "comutativitatea",
+   [
+    "asociativitatea",
+    "elementul neutru",
+    "rotunjirea"
+   ],
+   "Am schimbat doar ordinea termenilor.",
+   "🔄"
+  ],
+  [
+   "(250 000 + 175 000) + 25 000 = 250 000 + (175 000 + 25 000)",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Asociativitatea: putem grupa termenii oricum.",
+   "🧺"
+  ],
+  [
+   "Calculează ușor: 85 000 + 49 000 + 15 000 = ?",
+   "149 000",
+   [
+    "159 000",
+    "148 000",
+    "134 000"
+   ],
+   "Grupăm 85 000 + 15 000 = 100 000, apoi adăugăm 49 000.",
+   "🧺"
+  ],
+  [
+   "(93 000 + 289 000) + 15 000 = 93 000 + (289 000 + 15 000). Ce proprietate vedem?",
+   "asociativitatea",
+   [
+    "comutativitatea",
+    "elementul neutru",
+    "compensarea"
+   ],
+   "Am grupat altfel termenii, iar suma a rămas aceeași.",
+   "🧺"
+  ],
+  [
+   "(220 000 + 111 000) + 85 000 = 220 000 + (111 000 + 85 000). Ce proprietate vedem?",
+   "asociativitatea",
+   [
+    "comutativitatea",
+    "elementul neutru",
+    "compensarea"
+   ],
+   "Am grupat altfel termenii, iar suma a rămas aceeași.",
+   "🧺"
+  ],
+  [
+   "Ca să rotunjim la mii, ne uităm la cifra…",
+   "sutelor",
+   [
+    "miilor",
+    "unităților",
+    "zecilor de mii"
+   ],
+   "Ne uităm la cifra din dreapta ordinului la care rotunjim.",
+   "🎯"
+  ],
+  [
+   "Estimează: 441 000 + 183 000 este aproape de…",
+   "620 000",
+   [
+    "720 000",
+    "62 000",
+    "520 000"
+   ],
+   "Rotunjim la zeci de mii: 440 000 + 180 000 = 620 000.",
+   "🎯"
+  ],
+  [
+   "Rotunjește 324 114 la mii.",
+   "324 000",
+   [
+    "325 000",
+    "320 000",
+    "324 100"
+   ],
+   "Ne uităm la cifra sutelor: 324 114 ≈ 324 000.",
+   "🎯"
+  ],
+  [
+   "Estimează: 734 000 + 373 000 este aproape de…",
+   "1 100 000",
+   [
+    "1 200 000",
+    "110 000",
+    "1 000 000"
+   ],
+   "Rotunjim la zeci de mii: 730 000 + 370 000 = 1 100 000.",
+   "🎯"
+  ],
+  [
+   "Pe clase: 569 600 + 32 000 = ?",
+   "601 600",
+   [
+    "889 600",
+    "607 000",
+    "591 600"
+   ],
+   "Adunăm miile: 569 000 + 32 000 = 601 000, apoi punem unitățile: 601 600.",
+   "🏷️"
+  ],
+  [
+   "Ce proprietate folosim: 300 000 + 93 000 + 250 = 250 + 93 000 + 300 000?",
+   "comutativitatea",
+   [
+    "asociativitatea",
+    "elementul neutru",
+    "rotunjirea"
+   ],
+   "Am schimbat doar ordinea termenilor.",
+   "🔄"
+  ],
+  [
+   "45 900 + 67 900 = 67 900 + ?",
+   "45 900",
+   [
+    "67 900",
+    "113 800",
+    "55 900"
+   ],
+   "Schimbăm ordinea termenilor: suma rămâne aceeași.",
+   "🔄"
+  ],
+  [
+   "432 550 + ? = 432 550",
+   "0",
+   [
+    "1",
+    "432 550",
+    "10"
+   ],
+   "Dacă suma este egală cu un termen, celălalt termen este 0.",
+   "0️⃣"
+  ],
+  [
+   "Rotunjește 339 037 la mii.",
+   "339 000",
+   [
+    "340 000",
+    "349 000",
+    "329 000"
+   ],
+   "Ne uităm la cifra sutelor: 339 037 ≈ 339 000.",
+   "🎯"
+  ],
+  [
+   "Estimează: 801 000 + 144 000 este aproape de…",
+   "940 000",
+   [
+    "94 000",
+    "840 000",
+    "950 000"
+   ],
+   "Rotunjim la zeci de mii: 800 000 + 140 000 = 940 000.",
+   "🎯"
+  ],
+  [
+   "Rotunjește 606 986 la sute de mii.",
+   "600 000",
+   [
+    "700 000",
+    "1 000 000",
+    "610 000"
+   ],
+   "Ne uităm la cifra zecilor de mii: 606 986 ≈ 600 000.",
+   "🎯"
+  ],
+  [
+   "0 + 911 150 = ?",
+   "911 150",
+   [
+    "0",
+    "911 151",
+    "911 160"
+   ],
+   "Zero este elementul neutru al adunării.",
+   "0️⃣"
+  ],
+  [
+   "Calculează ușor: 20 000 + 23 000 + 80 000 = ?",
+   "123 000",
+   [
+    "133 000",
+    "122 000",
+    "43 000"
+   ],
+   "Grupăm 20 000 + 80 000 = 100 000, apoi adăugăm 23 000.",
+   "🧺"
+  ],
+  [
+   "735 216 + 0 = 735 216. Ce proprietate vedem?",
+   "elementul neutru",
+   [
+    "comutativitatea",
+    "asociativitatea",
+    "rotunjirea"
+   ],
+   "Zero adunat cu orice număr îl lasă neschimbat.",
+   "0️⃣"
+  ],
+  [
+   "Rotunjește 875 069 la zeci de mii.",
+   "880 000",
+   [
+    "870 000",
+    "900 000",
+    "875 000"
+   ],
+   "Ne uităm la cifra miilor: 875 069 ≈ 880 000.",
+   "🎯"
+  ],
+  [
+   "Calculează ușor: 40 000 + 33 000 + 60 000 = ?",
+   "133 000",
+   [
+    "143 000",
+    "132 000",
+    "73 000"
+   ],
+   "Grupăm 40 000 + 60 000 = 100 000, apoi adăugăm 33 000.",
+   "🧺"
+  ],
+  [
+   "57 600 + 68 100 = 68 100 + ?",
+   "57 600",
+   [
+    "68 100",
+    "125 700",
+    "56 600"
+   ],
+   "Schimbăm ordinea termenilor: suma rămâne aceeași.",
+   "🔄"
+  ],
+  [
+   "Rotunjește 147 490 la zeci de mii.",
+   "150 000",
+   [
+    "140 000",
+    "100 000",
+    "147 000"
+   ],
+   "Ne uităm la cifra miilor: 147 490 ≈ 150 000.",
+   "🎯"
+  ],
+  [
+   "Scăderea are aceleași proprietăți ca adunarea.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "La scădere nu putem schimba ordinea numerelor.",
+   "⚠️"
+  ],
+  [
+   "Calculează ușor: 4 000 + 4 400 + 6 000 = ?",
+   "14 400",
+   [
+    "15 400",
+    "14 300",
+    "8 400"
+   ],
+   "Grupăm 4 000 + 6 000 = 10 000, apoi adăugăm 4 400.",
+   "🧺"
+  ],
+  [
+   "25 600 + 51 600 = 51 600 + ?",
+   "25 600",
+   [
+    "51 600",
+    "77 200",
+    "25 700"
+   ],
+   "Schimbăm ordinea termenilor: suma rămâne aceeași.",
+   "🔄"
+  ],
+  [
+   "Calculează ușor: 82 + 15 + 18 = ?",
+   "115",
+   [
+    "125",
+    "114",
+    "97"
+   ],
+   "Grupăm 82 + 18 = 100, apoi adăugăm 15.",
+   "🧺"
+  ],
+  [
+   "(247 000 + 93 000) + 139 000 = 247 000 + (93 000 + 139 000). Ce proprietate vedem?",
+   "asociativitatea",
+   [
+    "comutativitatea",
+    "elementul neutru",
+    "compensarea"
+   ],
+   "Am grupat altfel termenii, iar suma a rămas aceeași.",
+   "🧺"
+  ],
+  [
+   "Rotunjește 937 014 la mii.",
+   "937 000",
+   [
+    "938 000",
+    "940 000",
+    "947 000"
+   ],
+   "Ne uităm la cifra sutelor: 937 014 ≈ 937 000.",
+   "🎯"
+  ],
+  [
+   "770 889 + 0 = 770 889. Ce proprietate vedem?",
+   "elementul neutru",
+   [
+    "comutativitatea",
+    "asociativitatea",
+    "rotunjirea"
+   ],
+   "Zero adunat cu orice număr îl lasă neschimbat.",
+   "0️⃣"
+  ],
+  [
+   "Ce proprietate folosim: 200 000 + 61 000 + 615 = 615 + 61 000 + 200 000?",
+   "comutativitatea",
+   [
+    "asociativitatea",
+    "elementul neutru",
+    "rotunjirea"
+   ],
+   "Am schimbat doar ordinea termenilor.",
+   "🔄"
+  ],
+  [
+   "324 000 + 809 000 = 809 000 + 324 000. Ce proprietate vedem?",
+   "comutativitatea",
+   [
+    "asociativitatea",
+    "elementul neutru",
+    "scăderea unei sume"
+   ],
+   "Am schimbat ordinea termenilor, iar suma a rămas aceeași.",
+   "🔄"
+  ],
+  [
+   "448 000 + 563 000 = 563 000 + 448 000. Ce proprietate vedem?",
+   "comutativitatea",
+   [
+    "asociativitatea",
+    "elementul neutru",
+    "scăderea unei sume"
+   ],
+   "Am schimbat ordinea termenilor, iar suma a rămas aceeași.",
+   "🔄"
+  ],
+  [
+   "73 100 + 47 800 = 47 800 + ?",
+   "73 100",
+   [
+    "47 800",
+    "120 900",
+    "73 200"
+   ],
+   "Schimbăm ordinea termenilor: suma rămâne aceeași.",
+   "🔄"
+  ],
+  [
+   "Care este elementul neutru al adunării?",
+   "0",
+   [
+    "1",
+    "10",
+    "100"
+   ],
+   "Zero adunat cu un număr îl lasă neschimbat.",
+   "0️⃣"
+  ],
+  [
+   "Estimează: 613 000 + 454 000 este aproape de…",
+   "1 060 000",
+   [
+    "1 160 000",
+    "106 000",
+    "960 000"
+   ],
+   "Rotunjim la zeci de mii: 610 000 + 450 000 = 1 060 000.",
+   "🎯"
+  ],
+  [
+   "0 + 151 827 = ?",
+   "151 827",
+   [
+    "0",
+    "151 828",
+    "151 927"
+   ],
+   "Zero este elementul neutru al adunării.",
+   "0️⃣"
+  ],
+  [
+   "35 200 + 52 600 = 52 600 + ?",
+   "35 200",
+   [
+    "52 600",
+    "87 800",
+    "35 100"
+   ],
+   "Schimbăm ordinea termenilor: suma rămâne aceeași.",
+   "🔄"
+  ],
+  [
+   "Dacă cifra la care ne uităm este 5, rotunjim…",
+   "în sus",
+   [
+    "în jos",
+    "la zero",
+    "nu rotunjim"
+   ],
+   "La 5, 6, 7, 8, 9 rotunjim în sus.",
+   "⬆️"
+  ],
+  [
+   "Pe clase: 641 100 + 22 000 = ?",
+   "663 100",
+   [
+    "861 100",
+    "664 000",
+    "663 000"
+   ],
+   "Adunăm miile: 641 000 + 22 000 = 663 000, apoi punem unitățile: 663 100.",
+   "🏷️"
+  ],
+  [
+   "Asociativitatea ne lasă să…",
+   "grupăm termenii oricum",
+   [
+    "schimbăm adunarea cu scăderea",
+    "scoatem un termen",
+    "adunăm doar doi termeni"
+   ],
+   "Parantezele arată ce adunăm întâi; suma iese la fel.",
+   "🧺"
+  ],
+  [
+   "Ce proprietate folosim: 200 000 + 96 000 + 534 = 534 + 96 000 + 200 000?",
+   "comutativitatea",
+   [
+    "asociativitatea",
+    "elementul neutru",
+    "rotunjirea"
+   ],
+   "Am schimbat doar ordinea termenilor.",
+   "🔄"
+  ],
+  [
+   "Rotunjește 42 977 la mii.",
+   "43 000",
+   [
+    "42 000",
+    "40 000",
+    "44 000"
+   ],
+   "Ne uităm la cifra sutelor: 42 977 ≈ 43 000.",
+   "🎯"
+  ],
+  [
+   "Rotunjește 505 686 la mii.",
+   "506 000",
+   [
+    "505 000",
+    "510 000",
+    "505 700"
+   ],
+   "Ne uităm la cifra sutelor: 505 686 ≈ 506 000.",
+   "🎯"
+  ],
+  [
+   "Rotunjește 727 121 la zeci de mii.",
+   "730 000",
+   [
+    "720 000",
+    "700 000",
+    "727 000"
+   ],
+   "Ne uităm la cifra miilor: 727 121 ≈ 730 000.",
+   "🎯"
+  ],
+  [
+   "140 000 + 145 000 = 145 000 + 140 000. Ce proprietate vedem?",
+   "comutativitatea",
+   [
+    "asociativitatea",
+    "elementul neutru",
+    "scăderea unei sume"
+   ],
+   "Am schimbat ordinea termenilor, iar suma a rămas aceeași.",
+   "🔄"
+  ],
+  [
+   "484 429 + ? = 484 429",
+   "0",
+   [
+    "1",
+    "484 429",
+    "10"
+   ],
+   "Dacă suma este egală cu un termen, celălalt termen este 0.",
+   "0️⃣"
+  ],
+  [
+   "A estima un rezultat înseamnă…",
+   "a afla cam cât este",
+   [
+    "a-l calcula exact",
+    "a-l scrie cu litere",
+    "a-l copia"
+   ],
+   "Rotunjim și calculăm în minte cu numere rotunde.",
+   "🎯"
+  ],
+  [
+   "Rotunjește 293 407 la zeci de mii.",
+   "290 000",
+   [
+    "300 000",
+    "293 000",
+    "280 000"
+   ],
+   "Ne uităm la cifra miilor: 293 407 ≈ 290 000.",
+   "🎯"
+  ],
+  [
+   "Calculează ușor: 23 000 + 46 000 + 77 000 = ?",
+   "146 000",
+   [
+    "156 000",
+    "145 000",
+    "69 000"
+   ],
+   "Grupăm 23 000 + 77 000 = 100 000, apoi adăugăm 46 000.",
+   "🧺"
+  ]
+ ],
+ "normal": [
+  [
+   "Rotunjește 479 268 la sute de mii.",
+   "500 000",
+   [
+    "400 000",
+    "480 000",
+    "0"
+   ],
+   "Ne uităm la cifra zecilor de mii: 479 268 ≈ 500 000.",
+   "🎯"
+  ],
+  [
+   "Adaugă la ambele numere: 468 000 − 299 000 = ?",
+   "169 000",
+   [
+    "167 000",
+    "168 000",
+    "179 000"
+   ],
+   "469 000 − 300 000 = 169 000: diferența nu se schimbă.",
+   "🔧"
+  ],
+  [
+   "Descompune pe clase: 166 200 + 193 700 = ?",
+   "359 900",
+   [
+    "359 800",
+    "360 000",
+    "369 900"
+   ],
+   "Adunăm separat miile și sutele: 359 900.",
+   "🏷️"
+  ],
+  [
+   "Adaugă la ambele numere: 668 000 − 99 000 = ?",
+   "569 000",
+   [
+    "567 000",
+    "568 000",
+    "579 000"
+   ],
+   "669 000 − 100 000 = 569 000: diferența nu se schimbă.",
+   "🔧"
+  ],
+  [
+   "Scădem o sumă: 620 000 − 290 000 − 10 000 = ?",
+   "320 000",
+   [
+    "340 000",
+    "330 000",
+    "420 000"
+   ],
+   "290 000 + 10 000 = 300 000, apoi 620 000 − 300 000 = 320 000.",
+   "➖"
+  ],
+  [
+   "Estimează (la zeci de mii): 679 700 − 384 900 ≈ ?",
+   "300 000",
+   [
+    "310 000",
+    "290 000",
+    "320 000"
+   ],
+   "680 000 − 380 000 = 300 000.",
+   "🎯"
+  ],
+  [
+   "Estimează (la zeci de mii): 176 900 + 109 300 ≈ ?",
+   "290 000",
+   [
+    "300 000",
+    "280 000",
+    "200 000"
+   ],
+   "180 000 + 110 000 = 290 000.",
+   "🎯"
+  ],
+  [
+   "Rotunjește și compensează: 549 000 + 399 000 = ?",
+   "948 000",
+   [
+    "950 000",
+    "949 000",
+    "947 000"
+   ],
+   "549 000 + 400 000 − 1 000 = 948 000.",
+   "🔧"
+  ],
+  [
+   "Scădem o sumă: 490 000 − 150 000 − 50 000 = ?",
+   "290 000",
+   [
+    "390 000",
+    "300 000",
+    "280 000"
+   ],
+   "150 000 + 50 000 = 200 000, apoi 490 000 − 200 000 = 290 000.",
+   "➖"
+  ],
+  [
+   "Ce lipsește? (331 000 + 362 000) + 89 000 = 331 000 + (___ + 89 000)",
+   "362 000",
+   [
+    "331 000",
+    "89 000",
+    "693 000"
+   ],
+   "Asociativitatea: termenii rămân aceiași, se schimbă doar gruparea.",
+   "🧺"
+  ],
+  [
+   "Rotunjește 764 470 la zeci de mii.",
+   "760 000",
+   [
+    "770 000",
+    "764 000",
+    "800 000"
+   ],
+   "Ne uităm la cifra miilor: 764 470 ≈ 760 000.",
+   "🎯"
+  ],
+  [
+   "Calculatorul ne ajută să…",
+   "verificăm rezultatul",
+   [
+    "ghicim regula",
+    "rotunjim fără să gândim",
+    "schimbăm problema"
+   ],
+   "Estimăm înainte, ca să prindem o tastă apăsată greșit.",
+   "🧮"
+  ],
+  [
+   "Scade pe bucăți: 910 000 − 470 000 = ?",
+   "440 000",
+   [
+    "580 000",
+    "450 000",
+    "510 000"
+   ],
+   "910 000 − 400 000 = 510 000, apoi − 70 000 = 440 000.",
+   "🔧"
+  ],
+  [
+   "Estimează (la zeci de mii): 667 100 − 189 600 ≈ ?",
+   "480 000",
+   [
+    "490 000",
+    "470 000",
+    "860 000"
+   ],
+   "670 000 − 190 000 = 480 000.",
+   "🎯"
+  ],
+  [
+   "Grupează și calculează: 26 000 + 8 800 + 1 200 + 74 000 = ?",
+   "110 000",
+   [
+    "120 000",
+    "109 000",
+    "200 000"
+   ],
+   "8 800 + 1 200 = 10 000 și 74 000 + 26 000 = 100 000; împreună 110 000.",
+   "🧺"
+  ],
+  [
+   "Ce lipsește? (358 000 + 279 000) + 51 000 = 358 000 + (___ + 51 000)",
+   "279 000",
+   [
+    "358 000",
+    "51 000",
+    "637 000"
+   ],
+   "Asociativitatea: termenii rămân aceiași, se schimbă doar gruparea.",
+   "🧺"
+  ],
+  [
+   "Estimează (la zeci de mii): 539 700 + 116 700 ≈ ?",
+   "660 000",
+   [
+    "670 000",
+    "650 000",
+    "600 000"
+   ],
+   "540 000 + 120 000 = 660 000.",
+   "🎯"
+  ],
+  [
+   "Adaugă la ambele numere: 660 000 − 99 000 = ?",
+   "561 000",
+   [
+    "559 000",
+    "560 000",
+    "571 000"
+   ],
+   "661 000 − 100 000 = 561 000: diferența nu se schimbă.",
+   "🔧"
+  ],
+  [
+   "Descompune pe clase: 394 600 + 182 700 = ?",
+   "577 300",
+   [
+    "577 200",
+    "577 400",
+    "587 300"
+   ],
+   "Adunăm separat miile și sutele: 577 300.",
+   "🏷️"
+  ],
+  [
+   "Ce lipsește? (106 000 + 313 000) + 30 000 = 106 000 + (___ + 30 000)",
+   "313 000",
+   [
+    "106 000",
+    "30 000",
+    "419 000"
+   ],
+   "Asociativitatea: termenii rămân aceiași, se schimbă doar gruparea.",
+   "🧺"
+  ],
+  [
+   "Estimează (la zeci de mii): 334 200 + 244 700 ≈ ?",
+   "570 000",
+   [
+    "580 000",
+    "560 000",
+    "500 000"
+   ],
+   "330 000 + 240 000 = 570 000.",
+   "🎯"
+  ],
+  [
+   "Grupează: 6 100 + 8 300 + 3 900 + 1 700 = ?",
+   "20 000",
+   [
+    "30 000",
+    "19 000",
+    "10 000"
+   ],
+   "Facem perechi care dau 10 000: 6 100 + 3 900 și 8 300 + 1 700.",
+   "🧺"
+  ],
+  [
+   "Grupează și calculează: 7 500 + 55 000 + 2 500 + 45 000 = ?",
+   "110 000",
+   [
+    "120 000",
+    "109 000",
+    "200 000"
+   ],
+   "7 500 + 2 500 = 10 000 și 45 000 + 55 000 = 100 000; împreună 110 000.",
+   "🧺"
+  ],
+  [
+   "Cum calculezi ușor 846 000 − 320 000?",
+   "846 000 − 300 000 − 20 000",
+   [
+    "846 000 − 300 000 + 20 000",
+    "846 000 − 32 000",
+    "800 000 − 320 000"
+   ],
+   "Scăzătorul se poate descompune, iar bucățile le scădem pe rând.",
+   "🔧"
+  ],
+  [
+   "Rotunjește 364 023 la zeci de mii.",
+   "360 000",
+   [
+    "370 000",
+    "364 000",
+    "400 000"
+   ],
+   "Ne uităm la cifra miilor: 364 023 ≈ 360 000.",
+   "🎯"
+  ],
+  [
+   "Scădem o sumă: 800 000 − 150 000 − 50 000 = ?",
+   "600 000",
+   [
+    "700 000",
+    "610 000",
+    "590 000"
+   ],
+   "150 000 + 50 000 = 200 000, apoi 800 000 − 200 000 = 600 000.",
+   "➖"
+  ],
+  [
+   "Scade pe bucăți: 915 000 − 310 000 = ?",
+   "605 000",
+   [
+    "625 000",
+    "615 000",
+    "505 000"
+   ],
+   "915 000 − 300 000 = 615 000, apoi − 10 000 = 605 000.",
+   "🔧"
+  ],
+  [
+   "Rotunjește 739 298 la zeci de mii.",
+   "740 000",
+   [
+    "730 000",
+    "739 000",
+    "700 000"
+   ],
+   "Ne uităm la cifra miilor: 739 298 ≈ 740 000.",
+   "🎯"
+  ],
+  [
+   "Scade pe bucăți: 964 000 − 380 000 = ?",
+   "584 000",
+   [
+    "744 000",
+    "594 000",
+    "664 000"
+   ],
+   "964 000 − 300 000 = 664 000, apoi − 80 000 = 584 000.",
+   "🔧"
+  ],
+  [
+   "Grupează: 4 600 + 4 900 + 5 400 + 5 100 = ?",
+   "20 000",
+   [
+    "30 000",
+    "19 000",
+    "10 000"
+   ],
+   "Facem perechi care dau 10 000: 4 600 + 5 400 și 4 900 + 5 100.",
+   "🧺"
+  ],
+  [
+   "Adaugă la ambele numere: 847 000 − 299 000 = ?",
+   "548 000",
+   [
+    "546 000",
+    "547 000",
+    "558 000"
+   ],
+   "848 000 − 300 000 = 548 000: diferența nu se schimbă.",
+   "🔧"
+  ],
+  [
+   "Descompune pe clase: 488 600 + 292 400 = ?",
+   "781 000",
+   [
+    "771 000",
+    "791 000",
+    "780 000"
+   ],
+   "Adunăm separat miile și sutele: 781 000.",
+   "🏷️"
+  ],
+  [
+   "Scădem o sumă: 930 000 − 120 000 − 80 000 = ?",
+   "730 000",
+   [
+    "890 000",
+    "740 000",
+    "830 000"
+   ],
+   "120 000 + 80 000 = 200 000, apoi 930 000 − 200 000 = 730 000.",
+   "➖"
+  ],
+  [
+   "Adaugă la ambele numere: 697 000 − 98 000 = ?",
+   "599 000",
+   [
+    "595 000",
+    "597 000",
+    "619 000"
+   ],
+   "699 000 − 100 000 = 599 000: diferența nu se schimbă.",
+   "🔧"
+  ],
+  [
+   "Rotunjește și compensează: 407 000 + 299 000 = ?",
+   "706 000",
+   [
+    "708 000",
+    "707 000",
+    "705 000"
+   ],
+   "407 000 + 300 000 − 1 000 = 706 000.",
+   "🔧"
+  ],
+  [
+   "Estimează (la zeci de mii): 469 700 + 181 400 ≈ ?",
+   "650 000",
+   [
+    "660 000",
+    "640 000",
+    "500 000"
+   ],
+   "470 000 + 180 000 = 650 000.",
+   "🎯"
+  ],
+  [
+   "Estimează (la zeci de mii): 623 200 − 218 500 ≈ ?",
+   "400 000",
+   [
+    "410 000",
+    "390 000",
+    "840 000"
+   ],
+   "620 000 − 220 000 = 400 000.",
+   "🎯"
+  ],
+  [
+   "Estimează (la zeci de mii): 525 500 + 132 300 ≈ ?",
+   "660 000",
+   [
+    "670 000",
+    "650 000",
+    "600 000"
+   ],
+   "530 000 + 130 000 = 660 000.",
+   "🎯"
+  ],
+  [
+   "Cum calculezi ușor 215 000 + 399 000?",
+   "215 000 + 400 000 − 1 000",
+   [
+    "215 000 + 400 000 + 1 000",
+    "215 000 + 300 000 − 1 000",
+    "215 000 − 400 000 + 1 000"
+   ],
+   "Rotunjim 399 000 la 400 000 și scădem mia pusă în plus.",
+   "🔧"
+  ],
+  [
+   "Grupează: 47 000 + 49 000 + 53 000 + 51 000 = ?",
+   "200 000",
+   [
+    "300 000",
+    "190 000",
+    "100 000"
+   ],
+   "Facem perechi care dau 100 000: 47 000 + 53 000 și 49 000 + 51 000.",
+   "🧺"
+  ],
+  [
+   "Rotunjește 429 023 la zeci de mii.",
+   "430 000",
+   [
+    "420 000",
+    "429 000",
+    "400 000"
+   ],
+   "Ne uităm la cifra miilor: 429 023 ≈ 430 000.",
+   "🎯"
+  ],
+  [
+   "Scădem o sumă: 810 000 − 230 000 − 70 000 = ?",
+   "510 000",
+   [
+    "650 000",
+    "520 000",
+    "610 000"
+   ],
+   "230 000 + 70 000 = 300 000, apoi 810 000 − 300 000 = 510 000.",
+   "➖"
+  ],
+  [
+   "Estimează (la zeci de mii): 724 800 − 213 900 ≈ ?",
+   "510 000",
+   [
+    "520 000",
+    "500 000",
+    "930 000"
+   ],
+   "720 000 − 210 000 = 510 000.",
+   "🎯"
+  ],
+  [
+   "Adaugă la ambele numere: 813 000 − 298 000 = ?",
+   "515 000",
+   [
+    "511 000",
+    "513 000",
+    "535 000"
+   ],
+   "815 000 − 300 000 = 515 000: diferența nu se schimbă.",
+   "🔧"
+  ],
+  [
+   "Descompune pe clase: 179 800 + 211 200 = ?",
+   "391 000",
+   [
+    "381 000",
+    "401 000",
+    "392 000"
+   ],
+   "Adunăm separat miile și sutele: 391 000.",
+   "🏷️"
+  ],
+  [
+   "Estimează (la zeci de mii): 710 900 − 215 900 ≈ ?",
+   "490 000",
+   [
+    "500 000",
+    "480 000",
+    "930 000"
+   ],
+   "710 000 − 220 000 = 490 000.",
+   "🎯"
+  ],
+  [
+   "Rotunjește și compensează: 552 000 + 298 000 = ?",
+   "850 000",
+   [
+    "854 000",
+    "852 000",
+    "848 000"
+   ],
+   "552 000 + 300 000 − 2 000 = 850 000.",
+   "🔧"
+  ],
+  [
+   "Scade pe bucăți: 715 000 − 170 000 = ?",
+   "545 000",
+   [
+    "685 000",
+    "555 000",
+    "615 000"
+   ],
+   "715 000 − 100 000 = 615 000, apoi − 70 000 = 545 000.",
+   "🔧"
+  ],
+  [
+   "Estimează (la zeci de mii): 426 300 + 216 500 ≈ ?",
+   "650 000",
+   [
+    "660 000",
+    "640 000",
+    "600 000"
+   ],
+   "430 000 + 220 000 = 650 000.",
+   "🎯"
+  ],
+  [
+   "Descompune pe clase: 466 800 + 236 700 = ?",
+   "703 500",
+   [
+    "703 600",
+    "703 400",
+    "603 500"
+   ],
+   "Adunăm separat miile și sutele: 703 500.",
+   "🏷️"
+  ],
+  [
+   "Rotunjește 140 902 la zeci de mii.",
+   "140 000",
+   [
+    "150 000",
+    "141 000",
+    "100 000"
+   ],
+   "Ne uităm la cifra miilor: 140 902 ≈ 140 000.",
+   "🎯"
+  ],
+  [
+   "Scade pe bucăți: 804 000 − 150 000 = ?",
+   "654 000",
+   [
+    "754 000",
+    "664 000",
+    "704 000"
+   ],
+   "804 000 − 100 000 = 704 000, apoi − 50 000 = 654 000.",
+   "🔧"
+  ],
+  [
+   "Grupează: 3 400 + 4 400 + 6 600 + 5 600 = ?",
+   "20 000",
+   [
+    "30 000",
+    "19 000",
+    "10 000"
+   ],
+   "Facem perechi care dau 10 000: 3 400 + 6 600 și 4 400 + 5 600.",
+   "🧺"
+  ],
+  [
+   "Grupează și calculează: 1 100 + 8 900 + 83 000 + 17 000 = ?",
+   "110 000",
+   [
+    "120 000",
+    "109 000",
+    "200 000"
+   ],
+   "1 100 + 8 900 = 10 000 și 83 000 + 17 000 = 100 000; împreună 110 000.",
+   "🧺"
+  ],
+  [
+   "Rotunjește și compensează: 104 000 + 198 000 = ?",
+   "302 000",
+   [
+    "306 000",
+    "304 000",
+    "300 000"
+   ],
+   "104 000 + 200 000 − 2 000 = 302 000.",
+   "🔧"
+  ],
+  [
+   "Ce lipsește? (133 000 + 386 000) + 50 000 = 133 000 + (___ + 50 000)",
+   "386 000",
+   [
+    "133 000",
+    "50 000",
+    "519 000"
+   ],
+   "Asociativitatea: termenii rămân aceiași, se schimbă doar gruparea.",
+   "🧺"
+  ],
+  [
+   "Rotunjește și compensează: 458 000 + 198 000 = ?",
+   "656 000",
+   [
+    "660 000",
+    "658 000",
+    "654 000"
+   ],
+   "458 000 + 200 000 − 2 000 = 656 000.",
+   "🔧"
+  ],
+  [
+   "Rotunjește și compensează: 563 000 + 99 000 = ?",
+   "662 000",
+   [
+    "664 000",
+    "663 000",
+    "661 000"
+   ],
+   "563 000 + 100 000 − 1 000 = 662 000.",
+   "🔧"
+  ]
+ ],
+ "greu": [
+  [
+   "492 700 + 175 400. Estimarea: 670 000. Pe ecran: 769 100. Rezultatul de pe ecran e bun?",
+   "nu, e prea mare",
+   [
+    "da, e bun",
+    "nu, e prea mic",
+    "nu se poate ști"
+   ],
+   "Rezultatul exact, 668 100, trebuie să fie aproape de estimare.",
+   "🧮"
+  ],
+  [
+   "Care egalitate este adevărată?",
+   "351 000 − 227 000 = 124 000",
+   [
+    "227 000 − 351 000 = 124 000",
+    "351 000 − 227 000 = 126 000",
+    "351 000 − 227 000 = 227 000 − 351 000"
+   ],
+   "La scădere nu putem schimba ordinea numerelor.",
+   "⚠️"
+  ],
+  [
+   "Cum calculezi ușor 188 000 + 297 000?",
+   "188 000 + 300 000 − 3 000",
+   [
+    "188 000 + 300 000 + 3 000",
+    "188 000 − 300 000 + 3 000",
+    "191 000 + 300 000"
+   ],
+   "Rotunjim 297 000 la 300 000 și scădem 3 000 puși în plus.",
+   "🔧"
+  ],
+  [
+   "Cum calculezi ușor 485 000 + 199 000?",
+   "485 000 + 200 000 − 1 000",
+   [
+    "485 000 + 200 000 + 1 000",
+    "485 000 − 200 000 + 1 000",
+    "486 000 + 200 000"
+   ],
+   "Rotunjim 199 000 la 200 000 și scădem 1 000 puși în plus.",
+   "🔧"
+  ],
+  [
+   "Au strâns 295 300 kg. Câte kilograme lipsesc până la 300 000?",
+   "4 700",
+   [
+    "5 700",
+    "14 700",
+    "4 300"
+   ],
+   "300 000 − 295 300 = 4 700.",
+   "♻️"
+  ],
+  [
+   "O școală a strâns 40 400 lei, 55 300 lei și 105 300 lei. Cât mai trebuie până la 250 000 de lei?",
+   "49 000",
+   [
+    "154 300",
+    "59 000",
+    "1 000"
+   ],
+   "Total: 201 000; 250 000 − 201 000 = 49 000.",
+   "🐷"
+  ],
+  [
+   "Trei luni: 102 500 kg, 95 400 kg și 101 300 kg. Au trecut de 300 000 kg?",
+   "nu, au strâns 299 200 kg",
+   [
+    "da, au strâns 300 200 kg",
+    "da, au strâns 300 800 kg",
+    "nu, au strâns 289 200 kg"
+   ],
+   "Aproape de prag estimarea nu ajunge: calculăm exact.",
+   "♻️"
+  ],
+  [
+   "Trei luni: 95 800 kg, 102 200 kg și 401 300 kg. Au trecut de 600 000 kg?",
+   "nu, au strâns 599 300 kg",
+   [
+    "da, au strâns 600 300 kg",
+    "da, au strâns 600 700 kg",
+    "nu, au strâns 589 300 kg"
+   ],
+   "Aproape de prag estimarea nu ajunge: calculăm exact.",
+   "♻️"
+  ],
+  [
+   "Cum calculezi ușor 369 000 + 97 000?",
+   "369 000 + 100 000 − 3 000",
+   [
+    "369 000 + 100 000 + 3 000",
+    "369 000 − 100 000 + 3 000",
+    "372 000 + 100 000"
+   ],
+   "Rotunjim 97 000 la 100 000 și scădem 3 000 puși în plus.",
+   "🔧"
+  ],
+  [
+   "Trei luni: 90 900 kg, 113 900 kg și 394 800 kg. Au trecut de 600 000 kg?",
+   "nu, au strâns 599 600 kg",
+   [
+    "da, au strâns 600 600 kg",
+    "da, au strâns 600 400 kg",
+    "nu, au strâns 589 600 kg"
+   ],
+   "Aproape de prag estimarea nu ajunge: calculăm exact.",
+   "♻️"
+  ],
+  [
+   "Atenție la compensare: 682 000 − 197 000 = ?",
+   "485 000",
+   [
+    "479 000",
+    "482 000",
+    "491 000"
+   ],
+   "Am scăzut 200 000, cu 3 000 prea mult, deci adăugăm înapoi 3 000: 485 000.",
+   "⚠️"
+  ],
+  [
+   "Rotunjit la zeci de mii, 45 000 devine…",
+   "50 000",
+   [
+    "40 000",
+    "45 000",
+    "46 000"
+   ],
+   "Cifra miilor este 5, deci rotunjim în sus.",
+   "🎯"
+  ],
+  [
+   "Care număr, rotunjit la zeci de mii, devine 90 000?",
+   "86 588",
+   [
+    "81 089",
+    "95 601",
+    "79 307"
+   ],
+   "Numerele de la 85 000 la 94 999 se rotunjesc la 90 000.",
+   "🎯"
+  ],
+  [
+   "Rotunjește la zeci de mii: 124 999",
+   "120 000",
+   [
+    "130 000",
+    "125 000",
+    "100 000"
+   ],
+   "Ne uităm doar la cifra miilor, care este 4: 124 999 ≈ 120 000.",
+   "🎯"
+  ],
+  [
+   "Ca să calculezi ușor 491 000 − 295 000, adaugi 5 000 la ambele numere. Ce obții?",
+   "496 000 − 300 000",
+   [
+    "486 000 − 300 000",
+    "491 000 − 300 000",
+    "496 000 − 290 000"
+   ],
+   "Diferența nu se schimbă dacă adăugăm același număr la descăzut și la scăzător.",
+   "🔧"
+  ],
+  [
+   "Care număr, rotunjit la zeci de mii, devine 50 000?",
+   "45 949",
+   [
+    "42 475",
+    "56 321",
+    "36 765"
+   ],
+   "Numerele de la 45 000 la 54 999 se rotunjesc la 50 000.",
+   "🎯"
+  ],
+  [
+   "Care număr, rotunjit la zeci de mii, devine 70 000?",
+   "65 764",
+   [
+    "63 197",
+    "75 128",
+    "57 171"
+   ],
+   "Numerele de la 65 000 la 74 999 se rotunjesc la 70 000.",
+   "🎯"
+  ],
+  [
+   "Care este cel mai mare număr care, rotunjit la mii, devine 34 000?",
+   "34 499",
+   [
+    "34 500",
+    "34 999",
+    "34 450"
+   ],
+   "Până la 34 499, cifra sutelor (4) ne trimite în jos, la 34 000.",
+   "🎯"
+  ],
+  [
+   "Care număr, rotunjit la zeci de mii, devine 80 000?",
+   "77 201",
+   [
+    "71 049",
+    "87 935",
+    "69 651"
+   ],
+   "Numerele de la 75 000 la 84 999 se rotunjesc la 80 000.",
+   "🎯"
+  ],
+  [
+   "Atenție la compensare: 432 000 − 299 000 = ?",
+   "133 000",
+   [
+    "131 000",
+    "132 000",
+    "135 000"
+   ],
+   "Am scăzut 300 000, cu 1 000 prea mult, deci adăugăm înapoi 1 000: 133 000.",
+   "⚠️"
+  ],
+  [
+   "361 200 + 142 300. Estimarea: 500 000. Pe ecran: 605 500. Rezultatul de pe ecran e bun?",
+   "nu, e prea mare",
+   [
+    "da, e bun",
+    "nu, e prea mic",
+    "nu se poate ști"
+   ],
+   "Rezultatul exact, 503 500, trebuie să fie aproape de estimare.",
+   "🧮"
+  ],
+  [
+   "O școală a strâns 57 800 lei, 46 900 lei și 96 300 lei. Cât mai trebuie până la 250 000 de lei?",
+   "49 000",
+   [
+    "145 300",
+    "59 000",
+    "1 000"
+   ],
+   "Total: 201 000; 250 000 − 201 000 = 49 000.",
+   "🐷"
+  ],
+  [
+   "O școală a strâns 52 300 lei, 46 100 lei și 103 600 lei. Cât mai trebuie până la 250 000 de lei?",
+   "48 000",
+   [
+    "151 600",
+    "58 000",
+    "2 000"
+   ],
+   "Total: 202 000; 250 000 − 202 000 = 48 000.",
+   "🐷"
+  ],
+  [
+   "Ca să calculezi ușor 818 000 − 143 000, adaugi 7 000 la ambele numere. Ce obții?",
+   "825 000 − 150 000",
+   [
+    "811 000 − 150 000",
+    "818 000 − 150 000",
+    "825 000 − 136 000"
+   ],
+   "Diferența nu se schimbă dacă adăugăm același număr la descăzut și la scăzător.",
+   "🔧"
+  ],
+  [
+   "Care este cel mai mare număr care, rotunjit la mii, devine 64 000?",
+   "64 499",
+   [
+    "64 500",
+    "64 999",
+    "64 450"
+   ],
+   "Până la 64 499, cifra sutelor (4) ne trimite în jos, la 64 000.",
+   "🎯"
+  ],
+  [
+   "87 600 + 112 400 + 95 300 = ?",
+   "295 300",
+   [
+    "305 300",
+    "294 300",
+    "300 000"
+   ],
+   "Grupăm 87 600 + 112 400 = 200 000, apoi adăugăm 95 300.",
+   "🧺"
+  ],
+  [
+   "Ca să calculezi ușor 808 000 − 179 000, adaugi 1 000 la ambele numere. Ce obții?",
+   "809 000 − 180 000",
+   [
+    "807 000 − 180 000",
+    "808 000 − 180 000",
+    "809 000 − 178 000"
+   ],
+   "Diferența nu se schimbă dacă adăugăm același număr la descăzut și la scăzător.",
+   "🔧"
+  ],
+  [
+   "Rotunjește la zeci de mii: 304 999",
+   "300 000",
+   [
+    "310 000",
+    "305 000",
+    "280 000"
+   ],
+   "Ne uităm doar la cifra miilor, care este 4: 304 999 ≈ 300 000.",
+   "🎯"
+  ],
+  [
+   "Rotunjește la zeci de mii: 265 000",
+   "270 000",
+   [
+    "260 000",
+    "265 000",
+    "300 000"
+   ],
+   "Ne uităm doar la cifra miilor, care este 5: 265 000 ≈ 270 000.",
+   "🎯"
+  ],
+  [
+   "Cum calculezi ușor 125 000 + 299 000?",
+   "125 000 + 300 000 − 1 000",
+   [
+    "125 000 + 300 000 + 1 000",
+    "125 000 − 300 000 + 1 000",
+    "126 000 + 300 000"
+   ],
+   "Rotunjim 299 000 la 300 000 și scădem 1 000 puși în plus.",
+   "🔧"
+  ],
+  [
+   "Atenție la compensare: 564 000 − 99 000 = ?",
+   "465 000",
+   [
+    "463 000",
+    "464 000",
+    "467 000"
+   ],
+   "Am scăzut 100 000, cu 1 000 prea mult, deci adăugăm înapoi 1 000: 465 000.",
+   "⚠️"
+  ],
+  [
+   "Care este cel mai mic număr care, rotunjit la mii, devine 97 000?",
+   "96 500",
+   [
+    "96 501",
+    "96 000",
+    "96 499"
+   ],
+   "De la 96 500 în sus, cifra sutelor (5) ne trimite în sus, la 97 000.",
+   "🎯"
+  ],
+  [
+   "Trei luni: 114 600 kg, 114 500 kg și 371 100 kg. Au trecut de 600 000 kg?",
+   "da, au strâns 600 200 kg",
+   [
+    "nu, au strâns 599 200 kg",
+    "nu, au strâns 599 800 kg",
+    "da, au strâns 610 200 kg"
+   ],
+   "Aproape de prag estimarea nu ajunge: calculăm exact.",
+   "♻️"
+  ],
+  [
+   "Rotunjește la mii: 559 500",
+   "560 000",
+   [
+    "559 000",
+    "559 500",
+    "558 000"
+   ],
+   "Ne uităm doar la cifra sutelor, care este 5: 559 500 ≈ 560 000.",
+   "🎯"
+  ],
+  [
+   "Rotunjește la mii: 123 499",
+   "123 000",
+   [
+    "124 000",
+    "123 500",
+    "120 000"
+   ],
+   "Ne uităm doar la cifra sutelor, care este 4: 123 499 ≈ 123 000.",
+   "🎯"
+  ],
+  [
+   "Atenție la compensare: 773 000 − 98 000 = ?",
+   "675 000",
+   [
+    "671 000",
+    "673 000",
+    "679 000"
+   ],
+   "Am scăzut 100 000, cu 2 000 prea mult, deci adăugăm înapoi 2 000: 675 000.",
+   "⚠️"
+  ],
+  [
+   "Atenție la compensare: 690 000 − 399 000 = ?",
+   "291 000",
+   [
+    "289 000",
+    "290 000",
+    "293 000"
+   ],
+   "Am scăzut 400 000, cu 1 000 prea mult, deci adăugăm înapoi 1 000: 291 000.",
+   "⚠️"
+  ],
+  [
+   "Care este cel mai mare număr care, rotunjit la mii, devine 31 000?",
+   "31 499",
+   [
+    "31 500",
+    "31 999",
+    "31 450"
+   ],
+   "Până la 31 499, cifra sutelor (4) ne trimite în jos, la 31 000.",
+   "🎯"
+  ],
+  [
+   "Care număr, rotunjit la zeci de mii, devine 90 000?",
+   "87 459",
+   [
+    "84 223",
+    "96 403",
+    "77 109"
+   ],
+   "Numerele de la 85 000 la 94 999 se rotunjesc la 90 000.",
+   "🎯"
+  ],
+  [
+   "Care egalitate este adevărată?",
+   "551 000 − 177 000 = 374 000",
+   [
+    "177 000 − 551 000 = 374 000",
+    "551 000 − 177 000 = 376 000",
+    "551 000 − 177 000 = 177 000 − 551 000"
+   ],
+   "La scădere nu putem schimba ordinea numerelor.",
+   "⚠️"
+  ],
+  [
+   "Rotunjește la mii: 401 500",
+   "402 000",
+   [
+    "401 000",
+    "401 500",
+    "400 000"
+   ],
+   "Ne uităm doar la cifra sutelor, care este 5: 401 500 ≈ 402 000.",
+   "🎯"
+  ],
+  [
+   "Atenție la compensare: 860 000 − 298 000 = ?",
+   "562 000",
+   [
+    "558 000",
+    "560 000",
+    "566 000"
+   ],
+   "Am scăzut 300 000, cu 2 000 prea mult, deci adăugăm înapoi 2 000: 562 000.",
+   "⚠️"
+  ],
+  [
+   "Care egalitate este adevărată?",
+   "630 000 − 202 000 = 428 000",
+   [
+    "202 000 − 630 000 = 428 000",
+    "630 000 − 202 000 = 430 000",
+    "630 000 − 202 000 = 202 000 − 630 000"
+   ],
+   "La scădere nu putem schimba ordinea numerelor.",
+   "⚠️"
+  ],
+  [
+   "269 100 + 172 300. Estimarea: 440 000. Pe ecran: 335 400. Rezultatul de pe ecran e bun?",
+   "nu, e prea mic",
+   [
+    "da, e bun",
+    "nu, e prea mare",
+    "nu se poate ști"
+   ],
+   "Rezultatul exact, 441 400, trebuie să fie aproape de estimare.",
+   "🧮"
+  ],
+  [
+   "Rotunjește la mii: 368 499",
+   "368 000",
+   [
+    "369 000",
+    "368 500",
+    "370 000"
+   ],
+   "Ne uităm doar la cifra sutelor, care este 4: 368 499 ≈ 368 000.",
+   "🎯"
+  ],
+  [
+   "Trei luni: 92 300 kg, 102 200 kg și 405 900 kg. Au trecut de 600 000 kg?",
+   "da, au strâns 600 400 kg",
+   [
+    "nu, au strâns 599 400 kg",
+    "nu, au strâns 599 600 kg",
+    "da, au strâns 610 400 kg"
+   ],
+   "Aproape de prag estimarea nu ajunge: calculăm exact.",
+   "♻️"
+  ],
+  [
+   "(800 000 − 300 000) − 100 000 și 800 000 − (300 000 − 100 000). Rezultatele sunt…",
+   "diferite: 400 000 și 600 000",
+   [
+    "egale: 400 000",
+    "egale: 600 000",
+    "diferite: 500 000 și 200 000"
+   ],
+   "La scădere nu mutăm parantezele cum vrem.",
+   "⚠️"
+  ],
+  [
+   "Rotunjit la zeci de mii, 64 999 devine…",
+   "60 000",
+   [
+    "70 000",
+    "65 000",
+    "64 000"
+   ],
+   "Ne uităm doar la cifra miilor, 4, deci rotunjim în jos.",
+   "🎯"
+  ],
+  [
+   "Care este cel mai mic număr care, rotunjit la mii, devine 67 000?",
+   "66 500",
+   [
+    "66 501",
+    "66 000",
+    "66 499"
+   ],
+   "De la 66 500 în sus, cifra sutelor (5) ne trimite în sus, la 67 000.",
+   "🎯"
+  ],
+  [
+   "Atenție la compensare: 846 000 − 197 000 = ?",
+   "649 000",
+   [
+    "643 000",
+    "646 000",
+    "655 000"
+   ],
+   "Am scăzut 200 000, cu 3 000 prea mult, deci adăugăm înapoi 3 000: 649 000.",
+   "⚠️"
+  ],
+  [
+   "Care egalitate este adevărată?",
+   "473 000 − 136 000 = 337 000",
+   [
+    "136 000 − 473 000 = 337 000",
+    "473 000 − 136 000 = 339 000",
+    "473 000 − 136 000 = 136 000 − 473 000"
+   ],
+   "La scădere nu putem schimba ordinea numerelor.",
+   "⚠️"
+  ],
+  [
+   "Cum calculezi ușor 584 000 + 199 000?",
+   "584 000 + 200 000 − 1 000",
+   [
+    "584 000 + 200 000 + 1 000",
+    "584 000 − 200 000 + 1 000",
+    "585 000 + 200 000"
+   ],
+   "Rotunjim 199 000 la 200 000 și scădem 1 000 puși în plus.",
+   "🔧"
+  ],
+  [
+   "Ca să calculezi ușor 529 000 − 188 000, adaugi 2 000 la ambele numere. Ce obții?",
+   "531 000 − 190 000",
+   [
+    "527 000 − 190 000",
+    "529 000 − 190 000",
+    "531 000 − 186 000"
+   ],
+   "Diferența nu se schimbă dacă adăugăm același număr la descăzut și la scăzător.",
+   "🔧"
+  ],
+  [
+   "610 000 − 298 000 = ?",
+   "312 000",
+   [
+    "308 000",
+    "322 000",
+    "302 000"
+   ],
+   "Am scăzut 300 000, cu 2 000 prea mult, deci adunăm 2 000 înapoi.",
+   "⚠️"
+  ],
+  [
+   "432 200 + 113 500. Estimarea: 540 000. Pe ecran: 545 700. Rezultatul de pe ecran e bun?",
+   "da, e bun",
+   [
+    "nu, e prea mic",
+    "nu, e prea mare",
+    "nu se poate ști"
+   ],
+   "Rezultatul exact, 545 700, trebuie să fie aproape de estimare.",
+   "🧮"
+  ],
+  [
+   "500 900 + 110 700. Estimarea: 610 000. Pe ecran: 714 600. Rezultatul de pe ecran e bun?",
+   "nu, e prea mare",
+   [
+    "da, e bun",
+    "nu, e prea mic",
+    "nu se poate ști"
+   ],
+   "Rezultatul exact, 611 600, trebuie să fie aproape de estimare.",
+   "🧮"
+  ],
+  [
+   "206 700 + 105 600. Estimarea: 320 000. Pe ecran: 417 300. Rezultatul de pe ecran e bun?",
+   "nu, e prea mare",
+   [
+    "da, e bun",
+    "nu, e prea mic",
+    "nu se poate ști"
+   ],
+   "Rezultatul exact, 312 300, trebuie să fie aproape de estimare.",
+   "🧮"
+  ],
+  [
+   "Ca să calculezi ușor 551 000 − 144 000, adaugi 6 000 la ambele numere. Ce obții?",
+   "557 000 − 150 000",
+   [
+    "545 000 − 150 000",
+    "551 000 − 150 000",
+    "557 000 − 138 000"
+   ],
+   "Diferența nu se schimbă dacă adăugăm același număr la descăzut și la scăzător.",
+   "🔧"
+  ],
+  [
+   "Care este cel mai mic număr care, rotunjit la mii, devine 18 000?",
+   "17 500",
+   [
+    "17 501",
+    "17 000",
+    "17 499"
+   ],
+   "De la 17 500 în sus, cifra sutelor (5) ne trimite în sus, la 18 000.",
+   "🎯"
+  ]
+ ]
+}
