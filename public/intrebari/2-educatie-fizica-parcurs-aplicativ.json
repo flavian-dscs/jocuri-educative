@@ -587,7 +587,7 @@
    [
     "două mâini și capul",
     "un genunchi și nasul",
-    "o mână și un cot"
+    "o mână și un cot sprijinit"
    ],
    "Mereu trei puncte pe scară.",
    "🪜"
@@ -597,7 +597,7 @@
    "mă întorc încet și continui",
    [
     "sar jos de pe bancă",
-    "mă întorc foarte repede",
+    "mă întorc foarte repede, dintr-o săritură",
     "mă opresc și stau"
    ],
    "Întoarcere atentă.",
@@ -664,7 +664,7 @@
    [
     "două",
     "trei",
-    "zece"
+    "zece capcane"
    ],
    "Grabă, vârful degetelor, genunchi întinși, mobila, ușile.",
    "5️⃣"
@@ -673,7 +673,7 @@
    "De ce nu ne cățărăm pe mobilă acasă?",
    "se poate răsturna peste noi",
    [
-    "e prea joasă pentru noi",
+    "e prea joasă pentru noi, copiii",
     "e prea frumoasă",
     "nu e niciun motiv"
    ],
@@ -871,7 +871,7 @@
    "Ce înseamnă „banca înclinată”?",
    "banca sprijinită mai sus la un capăt",
    [
-    "banca întoarsă cu picioarele în sus",
+    "banca întoarsă cu picioarele în sus, pe saltea",
     "banca ruptă",
     "banca de pe hol"
    ],
@@ -1030,7 +1030,7 @@
    "Ce poți folosi acasă pentru echilibru?",
    "o linie imaginară pe covor",
    [
-    "balustrada de la balcon",
+    "balustrada de la balcon, sus",
     "marginea căzii",
     "spătarul scaunului"
    ],
@@ -1087,7 +1087,7 @@
    [
     "îl lăsăm să atârne în gol",
     "îl ridicăm până la piept",
-    "îl punem pe colegul de jos"
+    "îl punem pe umărul colegului de jos"
    ],
    "Pas cu pas.",
    "🪜"
@@ -1253,7 +1253,7 @@
    "se poate rupe și se poate răni",
    [
     "nu greșește, e tracțiune",
-    "trebuia să se legene mai tare",
+    "trebuia să se legene mai tare, mai sus",
     "trebuia să o facă zilnic"
    ],
    "Tracțiunea doar pe aparatele de la sală.",
@@ -1294,11 +1294,11 @@
   ],
   [
    "Care e diferența dintre tracțiune și împingere?",
-   "la tracțiune tragem spre noi, la împingere depărtăm",
+   "tragem sau împingem",
    [
-    "sunt la fel",
-    "la tracțiune împingem",
-    "la împingere tragem spre noi"
+    "sunt la fel, doar numele diferă",
+    "la tracțiune împingem, la împingere tragem",
+    "amândouă înseamnă să sărim"
    ],
    "Două mișcări opuse.",
    "⚖️"
@@ -1331,7 +1331,7 @@
    [
     "mersul pe vârfuri",
     "flamingo",
-    "mersul pe linie"
+    "mersul pe linie, încet"
    ],
    "Ne tragem cu brațele.",
    "💪"
@@ -1373,7 +1373,7 @@
    "Ce mișcare din parcurs facem când cărăm sacoșa de cumpărături?",
    "transport de obiecte",
    [
-    "cățărare pe scară",
+    "cățărare pe scara fixă",
     "rostogolire",
     "escaladare"
    ],
@@ -1430,7 +1430,7 @@
    [
     "două",
     "șase",
-    "zece"
+    "zece stații"
    ],
    "Echilibru, escaladare, cățărare, tracțiune–împingere.",
    "4️⃣"
@@ -1507,7 +1507,7 @@
    [
     "trece înapoi prin stații",
     "rămâne pe aparat",
-    "începe din nou fără semnal"
+    "începe din nou, fără niciun semnal"
    ],
    "Traseul rămâne liber.",
    "↩️"

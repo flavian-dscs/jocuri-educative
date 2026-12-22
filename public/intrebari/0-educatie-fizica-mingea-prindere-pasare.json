@@ -528,8 +528,8 @@
    "De ce strigăm numele colegului?",
    "să fie pregătit",
    [
-    "să-l sperii",
-    "să plece"
+    "să-l sperii tare",
+    "să plece din joc"
    ],
    "Așa știe că vine mingea."
   ],
@@ -537,8 +537,8 @@
    "De ce pasăm nu prea tare?",
    "ca s-o poată prinde",
    [
-    "ca să-l lovim",
-    "ca să nu ajungă"
+    "ca să-l lovim cu ea",
+    "ca să nu ajungă la el"
    ],
    "Pasa bună se prinde ușor."
   ],
@@ -591,7 +591,7 @@
    "Ce e autoaruncarea?",
    "arunc și prind singur",
    [
-    "pasez colegului",
+    "pasez colegului de lângă",
     "lovesc cu piciorul"
    ],
    "Arunc mingea în sus și o prind."
@@ -618,8 +618,8 @@
    "Unde trimitem mingea?",
    "spre pieptul colegului",
    [
-    "spre capul colegului",
-    "spre picioare"
+    "spre capul colegului, sus",
+    "spre picioarele lui"
    ],
    "Pasăm spre piept, unde o prinde."
   ],
@@ -627,8 +627,8 @@
    "Mingea cade. Ce facem?",
    "o luăm și reîncercăm",
    [
-    "plângem",
-    "o lovim"
+    "plângem și ne supărăm",
+    "o lovim cu piciorul"
    ],
    "Încercăm din nou."
   ],
@@ -699,7 +699,7 @@
    "Ce mingi am folosit în lecție?",
    "tenis, volei, fotbal",
    [
-    "doar ping-pong",
+    "doar mingi de ping-pong",
     "baloane de săpun"
    ],
    "Mingi de tenis, volei și fotbal."
@@ -717,8 +717,8 @@
    "Mingea vine sus, peste cap. Ce faci?",
    "ridic brațele",
    [
-    "mă culc",
-    "mă întorc"
+    "mă culc pe jos",
+    "mă întorc cu spatele"
    ],
    "Ridicăm brațele spre minge."
   ],
@@ -726,7 +726,7 @@
    "Mingea vine jos. Ce faci?",
    "mă aplec puțin",
    [
-    "sar",
+    "sar cât pot de sus",
     "stau drept"
    ],
    "Ne aplecăm puțin spre minge."
@@ -736,7 +736,7 @@
    "îi îndoi puțin",
    [
     "îi țin țepeni",
-    "îi lipesc"
+    "îi lipesc strâns"
    ],
    "Genunchii ușor îndoiți ne ajută."
   ],
@@ -744,8 +744,8 @@
    "Cum prindem: mingea vine, noi...",
    "o întâmpinăm cu palmele",
    [
-    "ne ferim",
-    "închidem ochii"
+    "ne ferim într-o parte",
+    "închidem ochii de frică"
    ],
    "Mergem cu palmele spre ea."
   ],
@@ -753,8 +753,8 @@
    "Ce faci după ce ai pasat?",
    "mă pregătesc iar",
    [
-    "plec",
-    "mă așez"
+    "plec din joc",
+    "mă așez pe bancă"
    ],
    "Mingea poate veni înapoi."
   ],
@@ -763,7 +763,7 @@
    "o pun în coș",
    [
     "o iau acasă",
-    "o arunc"
+    "o arunc pe teren"
    ],
    "Mingile rămân în sală, în coș."
   ],
@@ -815,8 +815,8 @@
    "La „Rațele și vânătorii” mingea e aruncată...",
    "la picioare, ușor",
    [
-    "în cap",
-    "tare în față"
+    "în cap, cât de tare",
+    "tare, în față"
    ],
    "Aruncăm ușor, sub genunchi."
   ],
@@ -906,7 +906,7 @@
    "De ce aducem mingea la piept?",
    "s-o ținem bine",
    [
-    "s-o scăpăm",
+    "s-o scăpăm pe jos",
     "s-o aruncăm"
    ],
    "La piept mingea e în siguranță."
@@ -924,8 +924,8 @@
    "Ce e greșit?",
    "să arunc tare în coleg",
    [
-    "să pasez ușor",
-    "să strig numele"
+    "să pasez ușor, la piept",
+    "să strig numele colegului"
    ],
    "Nu aruncăm tare în colegi."
   ],
@@ -985,9 +985,9 @@
   ],
   [
    "Ce facem cu palmele după prindere?",
-   "strângem mingea la piept",
+   "o strângem la piept",
    [
-    "o scăpăm",
+    "o scăpăm repede pe jos",
     "batem din palme"
    ],
    "Strângem mingea la piept."
@@ -1007,8 +1007,8 @@
    "Ce lipsește? Privesc, ..., aduc la piept.",
    "palmele coșuleț",
    [
-    "arunc",
-    "strig"
+    "arunc mingea departe",
+    "strig tare"
    ],
    "Privim, facem coșulețul, aducem la piept."
   ],
@@ -1061,8 +1061,8 @@
    "Ana scapă mingea mereu. Ce o ajută?",
    "să privească mingea",
    [
-    "să închidă ochii",
-    "să fugă"
+    "să închidă ochii strâns",
+    "să fugă de minge"
    ],
    "Privirea ne ajută să prindem."
   ],
@@ -1070,8 +1070,8 @@
    "Mingea vine prea tare. Ce faci?",
    "trag mâinile spre piept",
    [
-    "mă dau la o parte",
-    "lovesc mingea"
+    "mă dau repede la o parte",
+    "lovesc mingea cu pumnul"
    ],
    "Primim mingea și o tragem spre piept."
   ],
@@ -1079,7 +1079,7 @@
    "Care pasă e mai bună?",
    "ușoară, la piept",
    [
-    "tare, în cap",
+    "tare, drept în cap",
     "sus, peste tot"
    ],
    "Pasa ușoară la piept se prinde bine."
@@ -1186,8 +1186,8 @@
    "Ce înseamnă „autoaruncare”?",
    "arunc și prind eu",
    [
-    "colegul aruncă",
-    "nu arunc"
+    "colegul aruncă la mine",
+    "nu arunc deloc"
    ],
    "Eu arunc, tot eu prind."
   ],
@@ -1213,8 +1213,8 @@
    "Ce faci dacă colegul nu e atent?",
    "îi strig numele",
    [
-    "arunc oricum",
-    "arunc tare"
+    "arunc oricum spre el",
+    "arunc foarte tare"
    ],
    "Îl anunțăm întâi."
   ],
@@ -1222,8 +1222,8 @@
    "Mingea a lovit un coleg din greșeală. Ce faci?",
    "îmi cer scuze",
    [
-    "râd",
-    "fug"
+    "râd de el",
+    "fug repede în altă parte"
    ],
    "Ne cerem scuze și îl întrebăm cum e."
   ],
@@ -1231,8 +1231,8 @@
    "Ce faci cu o minge spartă?",
    "o dau profesorului",
    [
-    "joc cu ea",
-    "o ascund"
+    "joc cu ea mai departe",
+    "o ascund în dulap"
    ],
    "Profesorul o schimbă."
   ],
@@ -1249,7 +1249,7 @@
    "Care e ordinea la pasare?",
    "țin la piept, strig, împing",
    [
-    "împing, strig, țin",
+    "împing, strig, țin la piept",
     "strig, împing, prind"
    ],
    "Ținem, anunțăm, apoi pasăm."

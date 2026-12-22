@@ -1,0 +1,1782 @@
+{
+ "id": "2-romana-litera-x",
+ "titlu": "Litera x: cs sau gz",
+ "clasa": 2,
+ "materie": "romana",
+ "usor": [
+  [
+   "🚕 Care cuvânt este scris corect?",
+   "taxi",
+   [
+    "tacsi",
+    "tagzi",
+    "taksi"
+   ],
+   "Auzim două sunete, dar scriem o singură literă: x. Taxi.",
+   "🚕"
+  ],
+  [
+   "🎷 Care cuvânt este scris corect?",
+   "saxofon",
+   [
+    "sacsofon",
+    "sagzofon",
+    "saksofon"
+   ],
+   "Auzim două sunete, dar scriem o singură literă: x. Saxofon.",
+   "🎷"
+  ],
+  [
+   "🥊 Care cuvânt este scris corect?",
+   "box",
+   [
+    "bocs",
+    "bogz",
+    "boks"
+   ],
+   "Auzim două sunete, dar scriem o singură literă: x. Box.",
+   "🥊"
+  ],
+  [
+   "🚌 Care cuvânt este scris corect?",
+   "excursie",
+   [
+    "ecscursie",
+    "egzcursie",
+    "ekscursie"
+   ],
+   "Auzim două sunete, dar scriem o singură literă: x. Excursie.",
+   "🚌"
+  ],
+  [
+   "🖼️ Care cuvânt este scris corect?",
+   "expoziție",
+   [
+    "ecspoziție",
+    "egzpoziție",
+    "ekspoziție"
+   ],
+   "Auzim două sunete, dar scriem o singură literă: x. Expoziție.",
+   "🖼️"
+  ],
+  [
+   "🧑‍🏫 Care cuvânt este scris corect?",
+   "explicație",
+   [
+    "ecsplicație",
+    "egzplicație",
+    "eksplicație"
+   ],
+   "Auzim două sunete, dar scriem o singură literă: x. Explicație.",
+   "🧑‍🏫"
+  ],
+  [
+   "👦 Care cuvânt este scris corect?",
+   "Alex",
+   [
+    "Alecs",
+    "Alegz",
+    "Aleks"
+   ],
+   "Auzim două sunete, dar scriem o singură literă: x. Alex.",
+   "👦"
+  ],
+  [
+   "🎶 Care cuvânt este scris corect?",
+   "xilofon",
+   [
+    "csilofon",
+    "gzilofon",
+    "ksilofon"
+   ],
+   "Auzim două sunete, dar scriem o singură literă: x. Xilofon.",
+   "🎶"
+  ],
+  [
+   "🖊️ Care cuvânt este scris corect?",
+   "pix",
+   [
+    "pics",
+    "pigz",
+    "piks"
+   ],
+   "Auzim două sunete, dar scriem o singură literă: x. Pix.",
+   "🖊️"
+  ],
+  [
+   "👽 Care cuvânt este scris corect?",
+   "extraterestru",
+   [
+    "ecstraterestru",
+    "egztraterestru",
+    "ekstraterestru"
+   ],
+   "Auzim două sunete, dar scriem o singură literă: x. Extraterestru.",
+   "👽"
+  ],
+  [
+   "📝 Care cuvânt este scris corect?",
+   "examen",
+   [
+    "ecsamen",
+    "egzamen",
+    "eksamen"
+   ],
+   "Auzim două sunete, dar scriem o singură literă: x. Examen.",
+   "📝"
+  ],
+  [
+   "💡 Care cuvânt este scris corect?",
+   "exemplu",
+   [
+    "ecsemplu",
+    "egzemplu",
+    "eksemplu"
+   ],
+   "Auzim două sunete, dar scriem o singură literă: x. Exemplu.",
+   "💡"
+  ],
+  [
+   "✏️ Care cuvânt este scris corect?",
+   "exercițiu",
+   [
+    "ecsercițiu",
+    "egzercițiu",
+    "eksercițiu"
+   ],
+   "Auzim două sunete, dar scriem o singură literă: x. Exercițiu.",
+   "✏️"
+  ],
+  [
+   "🎯 Care cuvânt este scris corect?",
+   "exact",
+   [
+    "ecsact",
+    "egzact",
+    "eksact"
+   ],
+   "Auzim două sunete, dar scriem o singură literă: x. Exact.",
+   "🎯"
+  ],
+  [
+   "🌍 Care cuvânt este scris corect?",
+   "există",
+   [
+    "ecsistă",
+    "egzistă",
+    "eksistă"
+   ],
+   "Auzim două sunete, dar scriem o singură literă: x. Există.",
+   "🌍"
+  ],
+  [
+   "🎷 Ce literă lipsește? sa_ofon",
+   "x",
+   [
+    "s",
+    "z",
+    "c"
+   ],
+   "Auzim c și s, dar scriem o singură literă: x.",
+   "🎷"
+  ],
+  [
+   "🚌 Ce literă lipsește? e_cursie",
+   "x",
+   [
+    "s",
+    "z",
+    "c"
+   ],
+   "Auzim c și s, dar scriem o singură literă: x.",
+   "🚌"
+  ],
+  [
+   "🖼️ Ce literă lipsește? e_poziție",
+   "x",
+   [
+    "s",
+    "z",
+    "c"
+   ],
+   "Auzim c și s, dar scriem o singură literă: x.",
+   "🖼️"
+  ],
+  [
+   "🧑‍🏫 Ce literă lipsește? e_plicație",
+   "x",
+   [
+    "s",
+    "z",
+    "c"
+   ],
+   "Auzim c și s, dar scriem o singură literă: x.",
+   "🧑‍🏫"
+  ],
+  [
+   "🎶 Ce literă lipsește? _ilofon",
+   "x",
+   [
+    "s",
+    "z",
+    "c"
+   ],
+   "Auzim c și s, dar scriem o singură literă: x.",
+   "🎶"
+  ],
+  [
+   "👽 Ce literă lipsește? e_traterestru",
+   "x",
+   [
+    "s",
+    "z",
+    "c"
+   ],
+   "Auzim c și s, dar scriem o singură literă: x.",
+   "👽"
+  ],
+  [
+   "⭐ Ce literă lipsește? e_celent",
+   "x",
+   [
+    "s",
+    "z",
+    "c"
+   ],
+   "Auzim c și s, dar scriem o singură literă: x.",
+   "⭐"
+  ],
+  [
+   "🧭 Ce literă lipsește? e_plorator",
+   "x",
+   [
+    "s",
+    "z",
+    "c"
+   ],
+   "Auzim c și s, dar scriem o singură literă: x.",
+   "🧭"
+  ],
+  [
+   "🐱 Ce literă lipsește? Feli_",
+   "x",
+   [
+    "s",
+    "z",
+    "c"
+   ],
+   "Auzim c și s, dar scriem o singură literă: x.",
+   "🐱"
+  ],
+  [
+   "📝 Ce literă lipsește? e_amen",
+   "x",
+   [
+    "s",
+    "z",
+    "c"
+   ],
+   "Auzim g și z, dar scriem o singură literă: x.",
+   "📝"
+  ],
+  [
+   "💡 Ce literă lipsește? e_emplu",
+   "x",
+   [
+    "s",
+    "z",
+    "c"
+   ],
+   "Auzim g și z, dar scriem o singură literă: x.",
+   "💡"
+  ],
+  [
+   "✏️ Ce literă lipsește? e_ercițiu",
+   "x",
+   [
+    "s",
+    "z",
+    "c"
+   ],
+   "Auzim g și z, dar scriem o singură literă: x.",
+   "✏️"
+  ],
+  [
+   "🎯 Ce literă lipsește? e_act",
+   "x",
+   [
+    "s",
+    "z",
+    "c"
+   ],
+   "Auzim g și z, dar scriem o singură literă: x.",
+   "🎯"
+  ],
+  [
+   "🌍 Ce literă lipsește? e_istă",
+   "x",
+   [
+    "s",
+    "z",
+    "c"
+   ],
+   "Auzim g și z, dar scriem o singură literă: x.",
+   "🌍"
+  ],
+  [
+   "🏋️ Ce literă lipsește? e_ersez",
+   "x",
+   [
+    "s",
+    "z",
+    "c"
+   ],
+   "Auzim g și z, dar scriem o singură literă: x.",
+   "🏋️"
+  ],
+  [
+   "🥭 Ce literă lipsește? e_otic",
+   "x",
+   [
+    "s",
+    "z",
+    "c"
+   ],
+   "Auzim g și z, dar scriem o singură literă: x.",
+   "🥭"
+  ],
+  [
+   "🚕 Cum citim x în cuvântul taxi?",
+   "c și s",
+   [
+    "g și z",
+    "c și z",
+    "g și s"
+   ],
+   "În taxi, x se citește c și s.",
+   "🚕"
+  ],
+  [
+   "🎷 Cum citim x în cuvântul saxofon?",
+   "c și s",
+   [
+    "g și z",
+    "c și z",
+    "g și s"
+   ],
+   "În saxofon, x se citește c și s.",
+   "🎷"
+  ],
+  [
+   "🥊 Cum citim x în cuvântul box?",
+   "c și s",
+   [
+    "g și z",
+    "c și z",
+    "g și s"
+   ],
+   "În box, x se citește c și s.",
+   "🥊"
+  ],
+  [
+   "🚌 Cum citim x în cuvântul excursie?",
+   "c și s",
+   [
+    "g și z",
+    "c și z",
+    "g și s"
+   ],
+   "După ex vine o consoană, deci x se citește c și s: excursie.",
+   "🚌"
+  ],
+  [
+   "🖼️ Cum citim x în cuvântul expoziție?",
+   "c și s",
+   [
+    "g și z",
+    "c și z",
+    "g și s"
+   ],
+   "După ex vine o consoană, deci x se citește c și s: expoziție.",
+   "🖼️"
+  ],
+  [
+   "🧑‍🏫 Cum citim x în cuvântul explicație?",
+   "c și s",
+   [
+    "g și z",
+    "c și z",
+    "g și s"
+   ],
+   "După ex vine o consoană, deci x se citește c și s: explicație.",
+   "🧑‍🏫"
+  ],
+  [
+   "📝 Cum citim x în cuvântul examen?",
+   "g și z",
+   [
+    "c și s",
+    "c și z",
+    "g și s"
+   ],
+   "După ex vine o vocală, deci x se citește g și z: examen.",
+   "📝"
+  ],
+  [
+   "💡 Cum citim x în cuvântul exemplu?",
+   "g și z",
+   [
+    "c și s",
+    "c și z",
+    "g și s"
+   ],
+   "După ex vine o vocală, deci x se citește g și z: exemplu.",
+   "💡"
+  ],
+  [
+   "✏️ Cum citim x în cuvântul exercițiu?",
+   "g și z",
+   [
+    "c și s",
+    "c și z",
+    "g și s"
+   ],
+   "După ex vine o vocală, deci x se citește g și z: exercițiu.",
+   "✏️"
+  ],
+  [
+   "🎯 Cum citim x în cuvântul exact?",
+   "g și z",
+   [
+    "c și s",
+    "c și z",
+    "g și s"
+   ],
+   "După ex vine o vocală, deci x se citește g și z: exact.",
+   "🎯"
+  ],
+  [
+   "Câte sunete ascunde litera x?",
+   "două",
+   [
+    "unul",
+    "trei",
+    "patru"
+   ],
+   "X ascunde două sunete: c și s sau g și z."
+  ],
+  [
+   "Câte litere scriem pentru sunetele c și s din taxi?",
+   "una",
+   [
+    "două",
+    "trei",
+    "niciuna"
+   ],
+   "Scriem o singură literă: x.",
+   "🚕"
+  ],
+  [
+   "Ce literă scriem când auzim repede c și s, ca în taxi?",
+   "x",
+   [
+    "s",
+    "z",
+    "c"
+   ],
+   "Pentru c și s spuse repede scriem x.",
+   "🚕"
+  ],
+  [
+   "Ce literă scriem când auzim repede g și z, ca în examen?",
+   "x",
+   [
+    "z",
+    "g",
+    "s"
+   ],
+   "Pentru g și z spuse repede scriem x.",
+   "📝"
+  ],
+  [
+   "Care cuvânt are litera x?",
+   "taxi",
+   [
+    "tată",
+    "casă",
+    "masă"
+   ],
+   "Ta-xi.",
+   "🚕"
+  ],
+  [
+   "Care cuvânt are litera x?",
+   "saxofon",
+   [
+    "telefon",
+    "sare",
+    "vioară"
+   ],
+   "Sa-xo-fon.",
+   "🎷"
+  ],
+  [
+   "Care cuvânt are litera x?",
+   "examen",
+   [
+    "elev",
+    "elefant",
+    "erou"
+   ],
+   "E-xa-men.",
+   "📝"
+  ],
+  [
+   "Care cuvânt are litera x?",
+   "pix",
+   [
+    "pisc",
+    "pipă",
+    "pită"
+   ],
+   "Pix.",
+   "🖊️"
+  ],
+  [
+   "Taxi se scrie cu x.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Auzim c și s, scriem x."
+  ],
+  [
+   "Care cuvânt are litera x?",
+   "expoziție",
+   [
+    "poezie",
+    "poveste",
+    "poză"
+   ],
+   "Ex-po-zi-ți-e.",
+   "🖼️"
+  ],
+  [
+   "Care cuvânt are litera x?",
+   "xilofon",
+   [
+    "telefon",
+    "pian",
+    "flaut"
+   ],
+   "Xi-lo-fon.",
+   "🎶"
+  ],
+  [
+   "Examen se scrie cu g și z.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Examen se scrie cu x."
+  ]
+ ],
+ "normal": [
+  [
+   "⭐ Cum se scrie corect?",
+   "excelent",
+   [
+    "ecscelent",
+    "egzcelent",
+    "ekscelent"
+   ],
+   "Auzim două sunete, dar scriem o singură literă: x. Excelent.",
+   "⭐"
+  ],
+  [
+   "🧭 Cum se scrie corect?",
+   "explorator",
+   [
+    "ecsplorator",
+    "egzplorator",
+    "eksplorator"
+   ],
+   "Auzim două sunete, dar scriem o singură literă: x. Explorator.",
+   "🧭"
+  ],
+  [
+   "🐱 Cum se scrie corect?",
+   "Felix",
+   [
+    "Felics",
+    "Feligz",
+    "Feliks"
+   ],
+   "Auzim două sunete, dar scriem o singură literă: x. Felix.",
+   "🐱"
+  ],
+  [
+   "📄 Cum se scrie corect?",
+   "text",
+   [
+    "tecst",
+    "tegzt",
+    "tekst"
+   ],
+   "Auzim două sunete, dar scriem o singură literă: x. Text.",
+   "📄"
+  ],
+  [
+   "🧘 Cum se scrie corect?",
+   "relaxare",
+   [
+    "relacsare",
+    "relagzare",
+    "relaksare"
+   ],
+   "Auzim două sunete, dar scriem o singură literă: x. Relaxare.",
+   "🧘"
+  ],
+  [
+   "🫧 Cum se scrie corect?",
+   "oxigen",
+   [
+    "ocsigen",
+    "ogzigen",
+    "oksigen"
+   ],
+   "Auzim două sunete, dar scriem o singură literă: x. Oxigen.",
+   "🫧"
+  ],
+  [
+   "🐶 Cum se scrie corect?",
+   "Max",
+   [
+    "Macs",
+    "Magz",
+    "Maks"
+   ],
+   "Auzim două sunete, dar scriem o singură literă: x. Max.",
+   "🐶"
+  ],
+  [
+   "🏋️ Cum se scrie corect?",
+   "exersez",
+   [
+    "ecsersez",
+    "egzersez",
+    "eksersez"
+   ],
+   "Auzim două sunete, dar scriem o singură literă: x. Exersez.",
+   "🏋️"
+  ],
+  [
+   "🥭 Cum se scrie corect?",
+   "exotic",
+   [
+    "ecsotic",
+    "egzotic",
+    "eksotic"
+   ],
+   "Auzim două sunete, dar scriem o singură literă: x. Exotic.",
+   "🥭"
+  ],
+  [
+   "😲 Cum se scrie corect?",
+   "exagerat",
+   [
+    "ecsagerat",
+    "egzagerat",
+    "eksagerat"
+   ],
+   "Auzim două sunete, dar scriem o singură literă: x. Exagerat.",
+   "😲"
+  ],
+  [
+   "👦 Cum citim x în cuvântul Alex?",
+   "c și s",
+   [
+    "g și z",
+    "c și z",
+    "g și s"
+   ],
+   "În Alex, x se citește c și s.",
+   "👦"
+  ],
+  [
+   "🎶 Cum citim x în cuvântul xilofon?",
+   "c și s",
+   [
+    "g și z",
+    "c și z",
+    "g și s"
+   ],
+   "În xilofon, x se citește c și s.",
+   "🎶"
+  ],
+  [
+   "🖊️ Cum citim x în cuvântul pix?",
+   "c și s",
+   [
+    "g și z",
+    "c și z",
+    "g și s"
+   ],
+   "În pix, x se citește c și s.",
+   "🖊️"
+  ],
+  [
+   "👽 Cum citim x în cuvântul extraterestru?",
+   "c și s",
+   [
+    "g și z",
+    "c și z",
+    "g și s"
+   ],
+   "După ex vine o consoană, deci x se citește c și s: extraterestru.",
+   "👽"
+  ],
+  [
+   "⭐ Cum citim x în cuvântul excelent?",
+   "c și s",
+   [
+    "g și z",
+    "c și z",
+    "g și s"
+   ],
+   "După ex vine o consoană, deci x se citește c și s: excelent.",
+   "⭐"
+  ],
+  [
+   "🧭 Cum citim x în cuvântul explorator?",
+   "c și s",
+   [
+    "g și z",
+    "c și z",
+    "g și s"
+   ],
+   "După ex vine o consoană, deci x se citește c și s: explorator.",
+   "🧭"
+  ],
+  [
+   "🐱 Cum citim x în cuvântul Felix?",
+   "c și s",
+   [
+    "g și z",
+    "c și z",
+    "g și s"
+   ],
+   "În Felix, x se citește c și s.",
+   "🐱"
+  ],
+  [
+   "📄 Cum citim x în cuvântul text?",
+   "c și s",
+   [
+    "g și z",
+    "c și z",
+    "g și s"
+   ],
+   "În text, x se citește c și s.",
+   "📄"
+  ],
+  [
+   "🧘 Cum citim x în cuvântul relaxare?",
+   "c și s",
+   [
+    "g și z",
+    "c și z",
+    "g și s"
+   ],
+   "În relaxare, x se citește c și s.",
+   "🧘"
+  ],
+  [
+   "🫧 Cum citim x în cuvântul oxigen?",
+   "c și s",
+   [
+    "g și z",
+    "c și z",
+    "g și s"
+   ],
+   "În oxigen, x se citește c și s.",
+   "🫧"
+  ],
+  [
+   "🐶 Cum citim x în cuvântul Max?",
+   "c și s",
+   [
+    "g și z",
+    "c și z",
+    "g și s"
+   ],
+   "În Max, x se citește c și s.",
+   "🐶"
+  ],
+  [
+   "🌍 Cum citim x în cuvântul există?",
+   "g și z",
+   [
+    "c și s",
+    "c și z",
+    "g și s"
+   ],
+   "După ex vine o vocală, deci x se citește g și z: există.",
+   "🌍"
+  ],
+  [
+   "🏋️ Cum citim x în cuvântul exersez?",
+   "g și z",
+   [
+    "c și s",
+    "c și z",
+    "g și s"
+   ],
+   "După ex vine o vocală, deci x se citește g și z: exersez.",
+   "🏋️"
+  ],
+  [
+   "🥭 Cum citim x în cuvântul exotic?",
+   "g și z",
+   [
+    "c și s",
+    "c și z",
+    "g și s"
+   ],
+   "După ex vine o vocală, deci x se citește g și z: exotic.",
+   "🥭"
+  ],
+  [
+   "😲 Cum citim x în cuvântul exagerat?",
+   "g și z",
+   [
+    "c și s",
+    "c și z",
+    "g și s"
+   ],
+   "După ex vine o vocală, deci x se citește g și z: exagerat.",
+   "😲"
+  ],
+  [
+   "Ce literă vine după ex în cuvântul excursie?",
+   "c",
+   [
+    "x",
+    "e",
+    "u"
+   ],
+   "Ex-cur-sie: după ex vine c, o consoană.",
+   "🚌"
+  ],
+  [
+   "Ce literă vine după ex în cuvântul examen?",
+   "a",
+   [
+    "m",
+    "x",
+    "e"
+   ],
+   "E-xa-men: după ex vine a, o vocală.",
+   "📝"
+  ],
+  [
+   "Ce literă vine după ex în cuvântul expoziție?",
+   "p",
+   [
+    "o",
+    "x",
+    "e"
+   ],
+   "Ex-po-zi-ți-e: după ex vine p, o consoană.",
+   "🖼️"
+  ],
+  [
+   "Ce vine după ex în cuvântul exemplu?",
+   "o vocală",
+   [
+    "o consoană",
+    "litera x",
+    "un spațiu"
+   ],
+   "După ex vine e, o vocală: citim g și z.",
+   "💡"
+  ],
+  [
+   "Ce vine după ex în cuvântul explicație?",
+   "o consoană",
+   [
+    "o vocală",
+    "litera x",
+    "un spațiu"
+   ],
+   "După ex vine p, o consoană: citim c și s."
+  ],
+  [
+   "Dacă după ex vine o consoană, cum citim x?",
+   "c și s",
+   [
+    "g și z",
+    "c și z",
+    "g și s"
+   ],
+   "Ex + consoană: c și s. Excursie."
+  ],
+  [
+   "Dacă după ex vine o vocală, cum citim x?",
+   "g și z",
+   [
+    "c și s",
+    "c și z",
+    "g și s"
+   ],
+   "Ex + vocală: g și z. Examen."
+  ],
+  [
+   "În care cuvânt x se citește g și z?",
+   "exemplu",
+   [
+    "excursie",
+    "taxi",
+    "saxofon"
+   ],
+   "După ex vine e, o vocală.",
+   "💡"
+  ],
+  [
+   "În care cuvânt x se citește g și z?",
+   "exact",
+   [
+    "expoziție",
+    "box",
+    "pix"
+   ],
+   "După ex vine a, o vocală.",
+   "🎯"
+  ],
+  [
+   "În care cuvânt x se citește c și s?",
+   "excursie",
+   [
+    "examen",
+    "exemplu",
+    "exercițiu"
+   ],
+   "După ex vine c, o consoană.",
+   "🚌"
+  ],
+  [
+   "În care cuvânt x se citește c și s?",
+   "taxi",
+   [
+    "examen",
+    "exact",
+    "exotic"
+   ],
+   "În taxi, x e în mijloc: c și s.",
+   "🚕"
+  ],
+  [
+   "Completează: Alex merge în ___.",
+   "excursie",
+   [
+    "egzcursie",
+    "ecscursie",
+    "escursie"
+   ],
+   "Excursie se scrie cu x.",
+   "🚌"
+  ],
+  [
+   "Completează: Am luat un ___ până la gară.",
+   "taxi",
+   [
+    "tacsi",
+    "tagzi",
+    "tasi"
+   ],
+   "Taxi se scrie cu x.",
+   "🚕"
+  ],
+  [
+   "Completează: Am văzut o ___ de desene.",
+   "expoziție",
+   [
+    "ecspoziție",
+    "egspoziție",
+    "espoziție"
+   ],
+   "Expoziție se scrie cu x.",
+   "🖼️"
+  ],
+  [
+   "Completează: Mâine dăm un ___ la matematică.",
+   "examen",
+   [
+    "egzamen",
+    "ecsamen",
+    "ezamen"
+   ],
+   "Examen se scrie cu x.",
+   "📝"
+  ],
+  [
+   "Completează: Am rezolvat un ___ greu.",
+   "exercițiu",
+   [
+    "egzercițiu",
+    "ecsercițiu",
+    "ezercițiu"
+   ],
+   "Exercițiu se scrie cu x.",
+   "✏️"
+  ],
+  [
+   "Completează: Unchiul meu cântă la ___.",
+   "saxofon",
+   [
+    "sacsofon",
+    "sagzofon",
+    "sasofon"
+   ],
+   "Saxofon se scrie cu x.",
+   "🎷"
+  ],
+  [
+   "Completează: Scriu tema cu un ___ albastru.",
+   "pix",
+   [
+    "pics",
+    "pigz",
+    "pis"
+   ],
+   "Pix se scrie cu x.",
+   "🖊️"
+  ],
+  [
+   "Care cuvânt nu se potrivește după cum citim x? examen, exemplu, exact, excursie",
+   "excursie",
+   [
+    "examen",
+    "exemplu",
+    "exact"
+   ],
+   "În excursie citim c și s. În celelalte, g și z."
+  ],
+  [
+   "Auzim tacsiuri. Cum scriem corect?",
+   "taxiuri",
+   [
+    "tacsiuri",
+    "tagziuri",
+    "taksiuri"
+   ],
+   "Auzim c și s, scriem x.",
+   "🚕"
+  ],
+  [
+   "Completează: ___ este colegul meu de bancă.",
+   "Alex",
+   [
+    "Alecs",
+    "Alegz",
+    "Aleks"
+   ],
+   "Alex se scrie cu x.",
+   "👦"
+  ],
+  [
+   "Completează: Cățelul meu se numește ___.",
+   "Max",
+   [
+    "Macs",
+    "Magz",
+    "Maks"
+   ],
+   "Max se scrie cu x.",
+   "🐶"
+  ],
+  [
+   "Completează: Am citit un ___ despre toamnă.",
+   "text",
+   [
+    "tecst",
+    "tegzt",
+    "tekst"
+   ],
+   "Text se scrie cu x.",
+   "📄"
+  ],
+  [
+   "Completează: Pisica ___ doarme pe pernă.",
+   "Felix",
+   [
+    "Felics",
+    "Feligz",
+    "Feliks"
+   ],
+   "Felix se scrie cu x.",
+   "🐱"
+  ],
+  [
+   "Completează: Doamna învățătoare ne dă o ___.",
+   "explicație",
+   [
+    "ecsplicație",
+    "egzplicație",
+    "esplicație"
+   ],
+   "Explicație se scrie cu x.",
+   "🧑‍🏫"
+  ],
+  [
+   "Completează: Ana a luat nota zece. E ___!",
+   "excelent",
+   [
+    "ecscelent",
+    "egzcelent",
+    "escelent"
+   ],
+   "Excelent se scrie cu x.",
+   "⭐"
+  ],
+  [
+   "Completează: Am ajuns ___ la ora opt.",
+   "exact",
+   [
+    "ecsact",
+    "ezact",
+    "egsact"
+   ],
+   "Exact se scrie cu x.",
+   "⏰"
+  ],
+  [
+   "Completează: Dă-mi un ___!",
+   "exemplu",
+   [
+    "egzemplu",
+    "ecsemplu",
+    "esemplu"
+   ],
+   "Exemplu se scrie cu x.",
+   "💡"
+  ],
+  [
+   "Completează: Cânt la ___ cu bețișoare.",
+   "xilofon",
+   [
+    "csilofon",
+    "gzilofon",
+    "ksilofon"
+   ],
+   "Xilofon se scrie cu x.",
+   "🎶"
+  ],
+  [
+   "Completează: Plantele ne dau ___.",
+   "oxigen",
+   [
+    "ocsigen",
+    "ogzigen",
+    "oksigen"
+   ],
+   "Oxigen se scrie cu x.",
+   "🌿"
+  ],
+  [
+   "Care cuvânt nu se potrivește după cum citim x? taxi, box, pix, examen",
+   "examen",
+   [
+    "taxi",
+    "box",
+    "pix"
+   ],
+   "În examen citim g și z. În celelalte, c și s."
+  ]
+ ],
+ "greu": [
+  [
+   "🥭 Gândește-te la regulă. Cum citim x în cuvântul exotic?",
+   "g și z",
+   [
+    "c și s",
+    "c și z",
+    "g și s"
+   ],
+   "După ex vine o vocală, deci x se citește g și z: exotic.",
+   "🥭"
+  ],
+  [
+   "😲 Gândește-te la regulă. Cum citim x în cuvântul exagerat?",
+   "g și z",
+   [
+    "c și s",
+    "c și z",
+    "g și s"
+   ],
+   "După ex vine o vocală, deci x se citește g și z: exagerat.",
+   "😲"
+  ],
+  [
+   "👽 Gândește-te la regulă. Cum citim x în cuvântul extraterestru?",
+   "c și s",
+   [
+    "g și z",
+    "c și z",
+    "g și s"
+   ],
+   "După ex vine o consoană, deci x se citește c și s: extraterestru.",
+   "👽"
+  ],
+  [
+   "⭐ Gândește-te la regulă. Cum citim x în cuvântul excelent?",
+   "c și s",
+   [
+    "g și z",
+    "c și z",
+    "g și s"
+   ],
+   "După ex vine o consoană, deci x se citește c și s: excelent.",
+   "⭐"
+  ],
+  [
+   "🧭 Gândește-te la regulă. Cum citim x în cuvântul explorator?",
+   "c și s",
+   [
+    "g și z",
+    "c și z",
+    "g și s"
+   ],
+   "După ex vine o consoană, deci x se citește c și s: explorator.",
+   "🧭"
+  ],
+  [
+   "🫧 Gândește-te la regulă. Cum citim x în cuvântul oxigen?",
+   "c și s",
+   [
+    "g și z",
+    "c și z",
+    "g și s"
+   ],
+   "În oxigen, x se citește c și s.",
+   "🫧"
+  ],
+  [
+   "🧘 Gândește-te la regulă. Cum citim x în cuvântul relaxare?",
+   "c și s",
+   [
+    "g și z",
+    "c și z",
+    "g și s"
+   ],
+   "În relaxare, x se citește c și s.",
+   "🧘"
+  ],
+  [
+   "Câte cuvinte cu x sunt? Alex merge în excursie.",
+   "două",
+   [
+    "unul",
+    "trei",
+    "patru"
+   ],
+   "Alex și excursie."
+  ],
+  [
+   "Câte cuvinte cu x sunt? Ia un taxi până la expoziție.",
+   "două",
+   [
+    "unul",
+    "trei",
+    "patru"
+   ],
+   "Taxi și expoziție."
+  ],
+  [
+   "Câte cuvinte cu x sunt? Alex merge în excursie. Ia un taxi până la expoziție. Acolo vede un saxofon vechi.",
+   "cinci",
+   [
+    "patru",
+    "trei",
+    "șase"
+   ],
+   "Alex, excursie, taxi, expoziție, saxofon."
+  ],
+  [
+   "Câte cuvinte cu x sunt? Felix face un exercițiu cu pixul.",
+   "trei",
+   [
+    "două",
+    "patru",
+    "unul"
+   ],
+   "Felix, exercițiu, pixul."
+  ],
+  [
+   "În câte cuvinte x se citește g și z? Exact acest exemplu e la examen.",
+   "trei",
+   [
+    "două",
+    "unul",
+    "niciunul"
+   ],
+   "Exact, exemplu, examen: după ex vine o vocală."
+  ],
+  [
+   "În câte cuvinte x se citește c și s? Alex a dat examen după excursie.",
+   "două",
+   [
+    "unul",
+    "trei",
+    "niciunul"
+   ],
+   "Alex și excursie. În examen citim g și z."
+  ],
+  [
+   "Care propoziție este scrisă corect?",
+   "Max a luat un taxi.",
+   [
+    "Macs a luat un taxi.",
+    "Max a luat un tacsi.",
+    "Macs a luat un tacsi."
+   ],
+   "Max și taxi se scriu cu x.",
+   "🚕"
+  ],
+  [
+   "Care propoziție este scrisă corect?",
+   "Exercițiul este exact.",
+   [
+    "Egzercițiul este exact.",
+    "Exercițiul este egzact.",
+    "Ecsercițiul este exact."
+   ],
+   "Exercițiul și exact se scriu cu x."
+  ],
+  [
+   "Care propoziție este scrisă corect?",
+   "Felix cântă la xilofon.",
+   [
+    "Felics cântă la xilofon.",
+    "Felix cântă la csilofon.",
+    "Felics cântă la csilofon."
+   ],
+   "Felix și xilofon se scriu cu x.",
+   "🎶"
+  ],
+  [
+   "Care propoziție este scrisă corect?",
+   "Explicația e un exemplu bun.",
+   [
+    "Ecsplicația e un exemplu bun.",
+    "Explicația e un egzemplu bun.",
+    "Ecsplicația e un egzemplu bun."
+   ],
+   "Explicația și exemplu se scriu cu x."
+  ],
+  [
+   "Care propoziție este scrisă corect?",
+   "Am citit textul de la expoziție.",
+   [
+    "Am citit tecstul de la expoziție.",
+    "Am citit textul de la ecspoziție.",
+    "Am citit tecstul de la ecspoziție."
+   ],
+   "Textul și expoziție se scriu cu x.",
+   "🖼️"
+  ],
+  [
+   "Care propoziție este scrisă corect?",
+   "Extraterestrul are un pix.",
+   [
+    "Ecstraterestrul are un pix.",
+    "Extraterestrul are un pics.",
+    "Egztraterestrul are un pix."
+   ],
+   "Extraterestrul și pix se scriu cu x.",
+   "👽"
+  ],
+  [
+   "Câte greșeli sunt? Alecs a mers în ecscursie.",
+   "două",
+   [
+    "una",
+    "trei",
+    "niciuna"
+   ],
+   "Alecs și ecscursie. Corect: Alex, excursie."
+  ],
+  [
+   "Câte greșeli sunt? La egzamen am scris cu pixul.",
+   "una",
+   [
+    "două",
+    "trei",
+    "niciuna"
+   ],
+   "Egzamen. Corect: examen."
+  ],
+  [
+   "Câte greșeli sunt? Taxiul a ajuns exact la timp.",
+   "niciuna",
+   [
+    "una",
+    "două",
+    "trei"
+   ],
+   "Taxiul și exact sunt scrise corect."
+  ],
+  [
+   "Câte greșeli sunt? Am făcut un egzercițiu cu tacsiuri.",
+   "două",
+   [
+    "una",
+    "trei",
+    "niciuna"
+   ],
+   "Egzercițiu și tacsiuri. Corect: exercițiu, taxiuri."
+  ],
+  [
+   "Ioana a scris egzemplu. Ce trebuie să corecteze?",
+   "gz cu x",
+   [
+    "x cu gz",
+    "e cu i",
+    "p cu b"
+   ],
+   "Sunetele g și z se scriu cu o singură literă: x."
+  ],
+  [
+   "Matei a scris tacsi. Ce trebuie să corecteze?",
+   "cs cu x",
+   [
+    "x cu cs",
+    "t cu d",
+    "a cu ă"
+   ],
+   "Sunetele c și s se scriu cu o singură literă: x."
+  ],
+  [
+   "Ce literă vine după ex în cuvântul exotic?",
+   "o",
+   [
+    "x",
+    "t",
+    "e"
+   ],
+   "E-xo-tic: după ex vine o, o vocală.",
+   "🥭"
+  ],
+  [
+   "Ce literă vine după ex în cuvântul extraterestru?",
+   "t",
+   [
+    "r",
+    "x",
+    "e"
+   ],
+   "Ex-tra-te-res-tru: după ex vine t, o consoană.",
+   "👽"
+  ],
+  [
+   "De ce citim g și z în exercițiu?",
+   "după ex vine o vocală",
+   [
+    "după ex vine o consoană",
+    "x e la sfârșit",
+    "e cuvânt lung"
+   ],
+   "După ex vine e, o vocală.",
+   "✏️"
+  ],
+  [
+   "De ce citim c și s în explicație?",
+   "după ex vine o consoană",
+   [
+    "după ex vine o vocală",
+    "x e la început",
+    "e cuvânt scurt"
+   ],
+   "După ex vine p, o consoană."
+  ],
+  [
+   "De ce scriem taxi cu x, nu cu cs?",
+   "c și s spuse repede se scriu cu x",
+   [
+    "taxi e un cuvânt scurt",
+    "așa arată mai frumos",
+    "x se citește s"
+   ],
+   "Pentru c și s spuse repede scriem o literă: x.",
+   "🚕"
+  ],
+  [
+   "Care pereche are x citit la fel?",
+   "taxi și excursie",
+   [
+    "taxi și examen",
+    "exemplu și box",
+    "exact și pix"
+   ],
+   "Taxi și excursie: c și s."
+  ],
+  [
+   "Care pereche are x citit la fel?",
+   "examen și exact",
+   [
+    "examen și taxi",
+    "exact și box",
+    "exemplu și pix"
+   ],
+   "Examen și exact: g și z."
+  ],
+  [
+   "Care cuvânt este scris greșit?",
+   "ecsplorator",
+   [
+    "exotic",
+    "taxi",
+    "exemplu"
+   ],
+   "Corect: explorator, cu x."
+  ],
+  [
+   "Care cuvânt este scris greșit?",
+   "egzagerat",
+   [
+    "excursie",
+    "saxofon",
+    "Alex"
+   ],
+   "Corect: exagerat, cu x."
+  ],
+  [
+   "Care cuvânt este scris greșit?",
+   "relacsare",
+   [
+    "exercițiu",
+    "pix",
+    "exact"
+   ],
+   "Corect: relaxare, cu x."
+  ],
+  [
+   "Care cuvânt este scris greșit?",
+   "ocsigen",
+   [
+    "expoziție",
+    "Felix",
+    "examen"
+   ],
+   "Corect: oxigen, cu x."
+  ],
+  [
+   "Ce cuvânt formezi? e + xa + men",
+   "examen",
+   [
+    "egzamen",
+    "ecsamen",
+    "esamen"
+   ],
+   "E-xa-men, scris cu x.",
+   "📝"
+  ],
+  [
+   "Ce cuvânt formezi? sa + xo + fon",
+   "saxofon",
+   [
+    "sacsofon",
+    "sagzofon",
+    "sasofon"
+   ],
+   "Sa-xo-fon, scris cu x.",
+   "🎷"
+  ],
+  [
+   "Ce cuvânt formezi? ex + cur + si + e",
+   "excursie",
+   [
+    "ecscursie",
+    "egzcursie",
+    "escursie"
+   ],
+   "Ex-cur-si-e, scris cu x.",
+   "🚌"
+  ],
+  [
+   "În cuvântul exact, x se citește c și s.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "După ex vine a, o vocală: g și z."
+  ],
+  [
+   "În cuvântul excursie, x se citește c și s.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "După ex vine c, o consoană."
+  ],
+  [
+   "Litera x se scrie în locul a două sunete.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "X ține locul lui c și s sau g și z."
+  ],
+  [
+   "Câte cuvinte cu x sunt? Max și Felix fac exerciții.",
+   "trei",
+   [
+    "două",
+    "patru",
+    "unul"
+   ],
+   "Max, Felix, exerciții."
+  ],
+  [
+   "În câte cuvinte x se citește c și s? Felix face un exercițiu cu pixul.",
+   "două",
+   [
+    "unul",
+    "trei",
+    "niciunul"
+   ],
+   "Felix și pixul. În exercițiu citim g și z."
+  ],
+  [
+   "În câte cuvinte x se citește g și z? Exemplul de la examen a fost exact.",
+   "trei",
+   [
+    "două",
+    "unul",
+    "niciunul"
+   ],
+   "Exemplul, examen, exact."
+  ],
+  [
+   "În care cuvânt x se citește g și z?",
+   "exersez",
+   [
+    "explorez",
+    "taxi",
+    "box"
+   ],
+   "După ex vine e, o vocală.",
+   "🏋️"
+  ],
+  [
+   "În care cuvânt x se citește c și s?",
+   "exploratorul",
+   [
+    "exemplul",
+    "examenul",
+    "exercițiul"
+   ],
+   "După ex vine p, o consoană.",
+   "🧭"
+  ],
+  [
+   "Câte litere are cuvântul taxi?",
+   "patru",
+   [
+    "cinci",
+    "trei",
+    "șase"
+   ],
+   "T, a, x, i: patru litere.",
+   "🚕"
+  ],
+  [
+   "Câte sunete auzim în cuvântul taxi?",
+   "cinci",
+   [
+    "patru",
+    "trei",
+    "șase"
+   ],
+   "T, a, c, s, i: cinci sunete.",
+   "🚕"
+  ],
+  [
+   "Câte litere are cuvântul pix?",
+   "trei",
+   [
+    "patru",
+    "două",
+    "cinci"
+   ],
+   "P, i, x: trei litere.",
+   "🖊️"
+  ],
+  [
+   "Câte sunete auzim în cuvântul pix?",
+   "patru",
+   [
+    "trei",
+    "cinci",
+    "două"
+   ],
+   "P, i, c, s: patru sunete.",
+   "🖊️"
+  ],
+  [
+   "Câte litere are cuvântul examen?",
+   "șase",
+   [
+    "șapte",
+    "cinci",
+    "opt"
+   ],
+   "E, x, a, m, e, n: șase litere.",
+   "📝"
+  ],
+  [
+   "Care propoziție este scrisă corect?",
+   "Exploratorul a găsit un pix.",
+   [
+    "Ecsploratorul a găsit un pix.",
+    "Exploratorul a găsit un pics.",
+    "Ecsploratorul a găsit un pics."
+   ],
+   "Exploratorul și pix se scriu cu x.",
+   "🧭"
+  ],
+  [
+   "Care propoziție este scrisă corect?",
+   "Băiatul se relaxează după examen.",
+   [
+    "Băiatul se relacsează după examen.",
+    "Băiatul se relaxează după egzamen.",
+    "Băiatul se relacsează după egzamen."
+   ],
+   "Relaxează și examen se scriu cu x.",
+   "🧘"
+  ],
+  [
+   "Auzim bocs. Cum scriem corect?",
+   "box",
+   [
+    "bocs",
+    "bogz",
+    "bos"
+   ],
+   "Box: auzim c și s, scriem x.",
+   "🥊"
+  ],
+  [
+   "Auzim egzact. Cum scriem corect?",
+   "exact",
+   [
+    "egzact",
+    "ecsact",
+    "esact"
+   ],
+   "Exact: auzim g și z, scriem x.",
+   "🎯"
+  ]
+ ]
+}

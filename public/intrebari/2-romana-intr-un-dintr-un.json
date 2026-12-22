@@ -1,0 +1,1612 @@
+{
+ "id": "2-romana-intr-un-dintr-un",
+ "titlu": "într-un, într-o, dintr-un, dintr-o",
+ "clasa": 2,
+ "materie": "romana",
+ "usor": [
+  [
+   "Ce lipsește? Peștele înoată … lac.",
+   "într-un",
+   [
+    "într-o",
+    "dintr-un",
+    "dintr-o"
+   ],
+   "Spunem un lac, iar ceva este în lac: într-un lac."
+  ],
+  [
+   "Ce lipsește? Pasărea și-a făcut cuib … copac.",
+   "într-un",
+   [
+    "într-o",
+    "dintr-un",
+    "dintr-o"
+   ],
+   "Spunem un copac, iar ceva este în copac: într-un copac."
+  ],
+  [
+   "Ce lipsește? Am pus florile … vas.",
+   "într-un",
+   [
+    "într-o",
+    "dintr-un",
+    "dintr-o"
+   ],
+   "Spunem un vas, iar ceva este în vas: într-un vas."
+  ],
+  [
+   "Ce lipsește? Am pus creioanele … penar.",
+   "într-un",
+   [
+    "într-o",
+    "dintr-un",
+    "dintr-o"
+   ],
+   "Spunem un penar, iar ceva este în penar: într-un penar."
+  ],
+  [
+   "Ce lipsește? Am pus scrisoarea … plic.",
+   "într-un",
+   [
+    "într-o",
+    "dintr-un",
+    "dintr-o"
+   ],
+   "Spunem un plic, iar ceva este în plic: într-un plic."
+  ],
+  [
+   "Ce lipsește? Locuim … casă mare.",
+   "într-o",
+   [
+    "într-un",
+    "dintr-un",
+    "dintr-o"
+   ],
+   "Spunem o casă, iar ceva este în casă: într-o casă."
+  ],
+  [
+   "Ce lipsește? Am pus apa … sticlă.",
+   "într-o",
+   [
+    "într-un",
+    "dintr-un",
+    "dintr-o"
+   ],
+   "Spunem o sticlă, iar ceva este în sticlă: într-o sticlă."
+  ],
+  [
+   "Ce lipsește? Am găsit un măr … grădină.",
+   "într-o",
+   [
+    "într-un",
+    "dintr-un",
+    "dintr-o"
+   ],
+   "Spunem o grădină, iar ceva este în grădină: într-o grădină."
+  ],
+  [
+   "Ce lipsește? Am pus ouăle … cutie.",
+   "într-o",
+   [
+    "într-un",
+    "dintr-un",
+    "dintr-o"
+   ],
+   "Spunem o cutie, iar ceva este în cutie: într-o cutie."
+  ],
+  [
+   "Ce lipsește? Tata pune hainele … valiză.",
+   "într-o",
+   [
+    "într-un",
+    "dintr-un",
+    "dintr-o"
+   ],
+   "Spunem o valiză, iar ceva este în valiză: într-o valiză."
+  ],
+  [
+   "Ce lipsește? Fluturele a ieșit … cocon.",
+   "dintr-un",
+   [
+    "într-un",
+    "într-o",
+    "dintr-o"
+   ],
+   "Spunem un cocon, iar ceva iese din cocon: dintr-un cocon."
+  ],
+  [
+   "Ce lipsește? Am băut apă … pahar.",
+   "dintr-un",
+   [
+    "într-un",
+    "într-o",
+    "dintr-o"
+   ],
+   "Spunem un pahar, iar ceva iese din pahar: dintr-un pahar."
+  ],
+  [
+   "Ce lipsește? Am luat o bomboană … borcan.",
+   "dintr-un",
+   [
+    "într-un",
+    "într-o",
+    "dintr-o"
+   ],
+   "Spunem un borcan, iar ceva iese din borcan: dintr-un borcan."
+  ],
+  [
+   "Ce lipsește? Am scos o carte … ghiozdan.",
+   "dintr-un",
+   [
+    "într-un",
+    "într-o",
+    "dintr-o"
+   ],
+   "Spunem un ghiozdan, iar ceva iese din ghiozdan: dintr-un ghiozdan."
+  ],
+  [
+   "Ce lipsește? Am băut lapte … cană.",
+   "dintr-o",
+   [
+    "într-un",
+    "într-o",
+    "dintr-un"
+   ],
+   "Spunem o cană, iar ceva iese din cană: dintr-o cană."
+  ],
+  [
+   "Ce lipsește? Vulpea a ieșit … vizuină.",
+   "dintr-o",
+   [
+    "într-un",
+    "într-o",
+    "dintr-un"
+   ],
+   "Spunem o vizuină, iar ceva iese din vizuină: dintr-o vizuină."
+  ],
+  [
+   "Ce lipsește? Am luat un măr … farfurie.",
+   "dintr-o",
+   [
+    "într-un",
+    "într-o",
+    "dintr-un"
+   ],
+   "Spunem o farfurie, iar ceva iese din farfurie: dintr-o farfurie."
+  ],
+  [
+   "Ce lipsește? Peștele a sărit … găleată.",
+   "dintr-o",
+   [
+    "într-un",
+    "într-o",
+    "dintr-un"
+   ],
+   "Spunem o găleată, iar ceva iese din găleată: dintr-o găleată."
+  ],
+  [
+   "Ce lipsește? Câinele doarme … cușcă.",
+   "într-o",
+   [
+    "într-un",
+    "dintr-un",
+    "dintr-o"
+   ],
+   "Spunem o cușcă, iar ceva este în cușcă: într-o cușcă."
+  ],
+  [
+   "Ce lipsește? Am pus mingea … sac.",
+   "într-un",
+   [
+    "într-o",
+    "dintr-un",
+    "dintr-o"
+   ],
+   "Spunem un sac, iar ceva este în sac: într-un sac."
+  ],
+  [
+   "Ce lipsește? Bunica a pus dulceața … borcan.",
+   "într-un",
+   [
+    "într-o",
+    "dintr-un",
+    "dintr-o"
+   ],
+   "Spunem un borcan, iar ceva este în borcan: într-un borcan."
+  ],
+  [
+   "Ce lipsește? Copilul s-a ascuns … dulap.",
+   "într-un",
+   [
+    "într-o",
+    "dintr-un",
+    "dintr-o"
+   ],
+   "Spunem un dulap, iar ceva este în dulap: într-un dulap."
+  ],
+  [
+   "Ce lipsește? Mama a pus flori … glastră.",
+   "într-o",
+   [
+    "într-un",
+    "dintr-un",
+    "dintr-o"
+   ],
+   "Spunem o glastră, iar ceva este în glastră: într-o glastră."
+  ],
+  [
+   "Ce lipsește? Am pus jucăria … ladă.",
+   "într-o",
+   [
+    "într-un",
+    "dintr-un",
+    "dintr-o"
+   ],
+   "Spunem o ladă, iar ceva este în ladă: într-o ladă."
+  ],
+  [
+   "Ce lipsește? Șoricelul a ieșit … gaură.",
+   "dintr-o",
+   [
+    "într-un",
+    "într-o",
+    "dintr-un"
+   ],
+   "Spunem o gaură, iar ceva iese din gaură: dintr-o gaură."
+  ],
+  [
+   "Ce lipsește? Am luat un creion … penar.",
+   "dintr-un",
+   [
+    "într-un",
+    "într-o",
+    "dintr-o"
+   ],
+   "Spunem un penar, iar ceva iese din penar: dintr-un penar."
+  ],
+  [
+   "Ce lipsește? Am scos apă … fântână.",
+   "dintr-o",
+   [
+    "într-un",
+    "într-o",
+    "dintr-un"
+   ],
+   "Spunem o fântână, iar ceva iese din fântână: dintr-o fântână."
+  ],
+  [
+   "Ce lipsește? Am cules mere … pom.",
+   "dintr-un",
+   [
+    "într-un",
+    "într-o",
+    "dintr-o"
+   ],
+   "Spunem un pom, iar ceva iese din pom: dintr-un pom."
+  ],
+  [
+   "Ce lipsește? Am mers la mare … vacanță.",
+   "într-o",
+   [
+    "într-un",
+    "dintr-un",
+    "dintr-o"
+   ],
+   "Spunem o vacanță, iar ceva este în vacanță: într-o vacanță."
+  ],
+  [
+   "Ce lipsește? Am scos haine … dulap.",
+   "dintr-un",
+   [
+    "într-un",
+    "într-o",
+    "dintr-o"
+   ],
+   "Spunem un dulap, iar ceva iese din dulap: dintr-un dulap."
+  ],
+  [
+   "Ce lipsește? Am băut ceai … ceașcă.",
+   "dintr-o",
+   [
+    "într-un",
+    "într-o",
+    "dintr-un"
+   ],
+   "Spunem o ceașcă, iar ceva iese din ceașcă: dintr-o ceașcă."
+  ],
+  [
+   "Ce lipsește? Pisoiul doarme … pătuț.",
+   "într-un",
+   [
+    "într-o",
+    "dintr-un",
+    "dintr-o"
+   ],
+   "Spunem un pătuț, iar ceva este în pătuț: într-un pătuț."
+  ],
+  [
+   "Ce lipsește? Mașina a ieșit … garaj.",
+   "dintr-un",
+   [
+    "într-un",
+    "într-o",
+    "dintr-o"
+   ],
+   "Spunem un garaj, iar ceva iese din garaj: dintr-un garaj."
+  ],
+  [
+   "Ce lipsește? Am pus zahăr … bol.",
+   "într-un",
+   [
+    "într-o",
+    "dintr-un",
+    "dintr-o"
+   ],
+   "Spunem un bol, iar ceva este în bol: într-un bol."
+  ],
+  [
+   "Cum scriem împreună în și un?",
+   "într-un",
+   [
+    "întrun",
+    "în tr-un",
+    "într un"
+   ],
+   "În + un = într-un, cu cratimă."
+  ],
+  [
+   "Cum scriem împreună în și o?",
+   "într-o",
+   [
+    "întro",
+    "în tr-o",
+    "într o"
+   ],
+   "În + o = într-o, cu cratimă."
+  ],
+  [
+   "Cum scriem împreună din și un?",
+   "dintr-un",
+   [
+    "dintrun",
+    "din tr-un",
+    "dintr un"
+   ],
+   "Din + un = dintr-un, cu cratimă."
+  ],
+  [
+   "Cum scriem împreună din și o?",
+   "dintr-o",
+   [
+    "dintro",
+    "din tr-o",
+    "dintr o"
+   ],
+   "Din + o = dintr-o, cu cratimă."
+  ],
+  [
+   "Care este scris corect?",
+   "într-o",
+   [
+    "întro",
+    "în tr-o",
+    "în-tro"
+   ],
+   "Într-o: lipit, cu cratimă între r și o."
+  ],
+  [
+   "Care este scris corect?",
+   "dintr-un",
+   [
+    "dintrun",
+    "din-trun",
+    "dintr un"
+   ],
+   "Dintr-un: cu cratimă între r și un."
+  ],
+  [
+   "Care este scris corect?",
+   "într-un",
+   [
+    "întrun",
+    "în trun",
+    "în-trun"
+   ],
+   "Într-un: cu cratimă între r și un."
+  ],
+  [
+   "Care este scris corect?",
+   "dintr-o",
+   [
+    "dintro",
+    "din tro",
+    "din-tro"
+   ],
+   "Dintr-o: cu cratimă între r și o."
+  ],
+  [
+   "Cum se numește liniuța din într-un?",
+   "cratimă",
+   [
+    "virgulă",
+    "punct",
+    "linie de dialog"
+   ],
+   "Liniuța mică dintre cuvinte este cratima."
+  ],
+  [
+   "Ce literă apare când lipim în și un?",
+   "r",
+   [
+    "t",
+    "n",
+    "d"
+   ],
+   "În + un = într-un: apare litera r."
+  ],
+  [
+   "Ce semn punem între r și o în dintr-o?",
+   "cratima",
+   [
+    "virgula",
+    "punctul",
+    "nimic"
+   ],
+   "Dintr-o se scrie cu cratimă."
+  ],
+  [
+   "Cum alegem între un și o?",
+   "după cuvântul care urmează",
+   [
+    "după primul cuvânt",
+    "după cum vrem",
+    "după lungimea propoziției"
+   ],
+   "Spunem un copac, deci într-un copac."
+  ],
+  [
+   "Spunem o casă. Ce scriem?",
+   "într-o casă",
+   [
+    "într-un casă",
+    "întro casă",
+    "în tr-o casă"
+   ],
+   "O casă, deci într-o casă."
+  ],
+  [
+   "Spunem un copac. Ce scriem?",
+   "într-un copac",
+   [
+    "într-o copac",
+    "întrun copac",
+    "în tr-un copac"
+   ],
+   "Un copac, deci într-un copac."
+  ],
+  [
+   "Spunem o cană. Ce scriem?",
+   "dintr-o cană",
+   [
+    "dintr-un cană",
+    "dintro cană",
+    "din tr-o cană"
+   ],
+   "O cană, deci dintr-o cană."
+  ],
+  [
+   "Spunem un pahar. Ce scriem?",
+   "dintr-un pahar",
+   [
+    "dintr-o pahar",
+    "dintrun pahar",
+    "din tr-un pahar"
+   ],
+   "Un pahar, deci dintr-un pahar."
+  ],
+  [
+   "Într-un se scrie cu cratimă.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Într-un, într-o, dintr-un, dintr-o: mereu cu cratimă."
+  ],
+  [
+   "Dintr-o se poate scrie și dintro.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Se scrie mereu dintr-o, cu cratimă."
+  ],
+  [
+   "În + o = într-o.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "În și o se lipesc: într-o."
+  ]
+ ],
+ "normal": [
+  [
+   "Ce lipsește? Pisica doarme … coș.",
+   "într-un",
+   [
+    "într-o",
+    "dintr-un",
+    "dintr-o"
+   ],
+   "Spunem un coș, iar ceva este în coș: într-un coș."
+  ],
+  [
+   "Ce lipsește? Locuim … bloc înalt.",
+   "într-un",
+   [
+    "într-o",
+    "dintr-un",
+    "dintr-o"
+   ],
+   "Spunem un bloc, iar ceva este în bloc: într-un bloc."
+  ],
+  [
+   "Ce lipsește? Ursul doarme … bârlog.",
+   "într-un",
+   [
+    "într-o",
+    "dintr-un",
+    "dintr-o"
+   ],
+   "Spunem un bârlog, iar ceva este în bârlog: într-un bârlog."
+  ],
+  [
+   "Ce lipsește? Am scris tema … caiet nou.",
+   "într-un",
+   [
+    "într-o",
+    "dintr-un",
+    "dintr-o"
+   ],
+   "Spunem un caiet, iar ceva este în caiet: într-un caiet."
+  ],
+  [
+   "Ce lipsește? Albinele trăiesc … stup.",
+   "într-un",
+   [
+    "într-o",
+    "dintr-un",
+    "dintr-o"
+   ],
+   "Spunem un stup, iar ceva este în stup: într-un stup."
+  ],
+  [
+   "Ce lipsește? Ana citește povestea … carte.",
+   "într-o",
+   [
+    "într-un",
+    "dintr-un",
+    "dintr-o"
+   ],
+   "Spunem o carte, iar ceva este în carte: într-o carte."
+  ],
+  [
+   "Ce lipsește? … zi, un arici a ieșit la plimbare.",
+   "Într-o",
+   [
+    "Într-un",
+    "Dintr-un",
+    "Dintr-o"
+   ],
+   "Spunem o zi, iar ceva este în zi: într-o zi."
+  ],
+  [
+   "Ce lipsește? Ne jucăm … poiană.",
+   "într-o",
+   [
+    "într-un",
+    "dintr-un",
+    "dintr-o"
+   ],
+   "Spunem o poiană, iar ceva este în poiană: într-o poiană."
+  ],
+  [
+   "Ce lipsește? Melcul se ascunde … cochilie.",
+   "într-o",
+   [
+    "într-un",
+    "dintr-un",
+    "dintr-o"
+   ],
+   "Spunem o cochilie, iar ceva este în cochilie: într-o cochilie."
+  ],
+  [
+   "Ce lipsește? Supa fierbe … oală.",
+   "într-o",
+   [
+    "într-un",
+    "dintr-un",
+    "dintr-o"
+   ],
+   "Spunem o oală, iar ceva este în oală: într-o oală."
+  ],
+  [
+   "Ce lipsește? Ariciul a ieșit … tufiș.",
+   "dintr-un",
+   [
+    "într-un",
+    "într-o",
+    "dintr-o"
+   ],
+   "Spunem un tufiș, iar ceva iese din tufiș: dintr-un tufiș."
+  ],
+  [
+   "Ce lipsește? Puiul a ieșit … ou.",
+   "dintr-un",
+   [
+    "într-un",
+    "într-o",
+    "dintr-o"
+   ],
+   "Spunem un ou, iar ceva iese din ou: dintr-un ou."
+  ],
+  [
+   "Ce lipsește? Apa curge … izvor.",
+   "dintr-un",
+   [
+    "într-un",
+    "într-o",
+    "dintr-o"
+   ],
+   "Spunem un izvor, iar ceva iese din izvor: dintr-un izvor."
+  ],
+  [
+   "Ce lipsește? Copiii au coborât … autobuz.",
+   "dintr-un",
+   [
+    "într-un",
+    "într-o",
+    "dintr-o"
+   ],
+   "Spunem un autobuz, iar ceva iese din autobuz: dintr-un autobuz."
+  ],
+  [
+   "Ce lipsește? Ana a luat o carte … bibliotecă.",
+   "dintr-o",
+   [
+    "într-un",
+    "într-o",
+    "dintr-un"
+   ],
+   "Spunem o bibliotecă, iar ceva iese din bibliotecă: dintr-o bibliotecă."
+  ],
+  [
+   "Ce lipsește? Pisica a sărit … cutie.",
+   "dintr-o",
+   [
+    "într-un",
+    "într-o",
+    "dintr-un"
+   ],
+   "Spunem o cutie, iar ceva iese din cutie: dintr-o cutie."
+  ],
+  [
+   "Ce lipsește? Am scos jucăriile … ladă.",
+   "dintr-o",
+   [
+    "într-un",
+    "într-o",
+    "dintr-un"
+   ],
+   "Spunem o ladă, iar ceva iese din ladă: dintr-o ladă."
+  ],
+  [
+   "Ce lipsește? Am tăiat o felie … pâine.",
+   "dintr-o",
+   [
+    "într-un",
+    "într-o",
+    "dintr-un"
+   ],
+   "Spunem o pâine, iar ceva iese din pâine: dintr-o pâine."
+  ],
+  [
+   "Ce lipsește? Bunica pune supa … castron.",
+   "într-un",
+   [
+    "într-o",
+    "dintr-un",
+    "dintr-o"
+   ],
+   "Spunem un castron, iar ceva este în castron: într-un castron."
+  ],
+  [
+   "Ce lipsește? Copiii se joacă … parc.",
+   "într-un",
+   [
+    "într-o",
+    "dintr-un",
+    "dintr-o"
+   ],
+   "Spunem un parc, iar ceva este în parc: într-un parc."
+  ],
+  [
+   "Ce lipsește? Am ascuns comoara … cufăr.",
+   "într-un",
+   [
+    "într-o",
+    "dintr-un",
+    "dintr-o"
+   ],
+   "Spunem un cufăr, iar ceva este în cufăr: într-un cufăr."
+  ],
+  [
+   "Ce lipsește? Ariciul a adormit … culcuș moale.",
+   "într-un",
+   [
+    "într-o",
+    "dintr-un",
+    "dintr-o"
+   ],
+   "Spunem un culcuș, iar ceva este în culcuș: într-un culcuș."
+  ],
+  [
+   "Ce lipsește? Mama toarnă laptele … pahar.",
+   "într-un",
+   [
+    "într-o",
+    "dintr-un",
+    "dintr-o"
+   ],
+   "Spunem un pahar, iar ceva este în pahar: într-un pahar."
+  ],
+  [
+   "Ce lipsește? Am călătorit … tren lung.",
+   "într-un",
+   [
+    "într-o",
+    "dintr-un",
+    "dintr-o"
+   ],
+   "Spunem un tren, iar ceva este în tren: într-un tren."
+  ],
+  [
+   "Ce lipsește? Ne-am adăpostit … cort.",
+   "într-un",
+   [
+    "într-o",
+    "dintr-un",
+    "dintr-o"
+   ],
+   "Spunem un cort, iar ceva este în cort: într-un cort."
+  ],
+  [
+   "Ce lipsește? Peștișorul trăiește … acvariu.",
+   "într-un",
+   [
+    "într-o",
+    "dintr-un",
+    "dintr-o"
+   ],
+   "Spunem un acvariu, iar ceva este în acvariu: într-un acvariu."
+  ],
+  [
+   "Ce lipsește? Bunicul stă … căsuță la munte.",
+   "într-o",
+   [
+    "într-un",
+    "dintr-un",
+    "dintr-o"
+   ],
+   "Spunem o căsuță, iar ceva este în căsuță: într-o căsuță."
+  ],
+  [
+   "Ce lipsește? Am mers … excursie.",
+   "într-o",
+   [
+    "într-un",
+    "dintr-un",
+    "dintr-o"
+   ],
+   "Spunem o excursie, iar ceva este în excursie: într-o excursie."
+  ],
+  [
+   "Ce lipsește? Pisica s-a ascuns … cutie.",
+   "într-o",
+   [
+    "într-un",
+    "dintr-un",
+    "dintr-o"
+   ],
+   "Spunem o cutie, iar ceva este în cutie: într-o cutie."
+  ],
+  [
+   "Ce lipsește? Am pus cumpărăturile … sacoșă.",
+   "într-o",
+   [
+    "într-un",
+    "dintr-un",
+    "dintr-o"
+   ],
+   "Spunem o sacoșă, iar ceva este în sacoșă: într-o sacoșă."
+  ],
+  [
+   "Ce lipsește? Cerbul a apărut … pădure.",
+   "dintr-o",
+   [
+    "într-un",
+    "într-o",
+    "dintr-un"
+   ],
+   "Spunem o pădure, iar ceva iese din pădure: dintr-o pădure."
+  ],
+  [
+   "Ce lipsește? Ne plimbăm … pădure.",
+   "într-o",
+   [
+    "într-un",
+    "dintr-un",
+    "dintr-o"
+   ],
+   "Spunem o pădure, iar ceva este în pădure: într-o pădure."
+  ],
+  [
+   "Ce lipsește? Ursul a scos miere … stup.",
+   "dintr-un",
+   [
+    "într-un",
+    "într-o",
+    "dintr-o"
+   ],
+   "Spunem un stup, iar ceva iese din stup: dintr-un stup."
+  ],
+  [
+   "Ce lipsește? Am văzut un film … cinematograf.",
+   "într-un",
+   [
+    "într-o",
+    "dintr-un",
+    "dintr-o"
+   ],
+   "Spunem un cinematograf, iar ceva este în cinematograf: într-un cinematograf."
+  ],
+  [
+   "Ce lipsește? Am cumpărat pâine … magazin.",
+   "dintr-un",
+   [
+    "într-un",
+    "într-o",
+    "dintr-o"
+   ],
+   "Spunem un magazin, iar ceva iese din magazin: dintr-un magazin."
+  ],
+  [
+   "Ce lipsește? Am intrat … magazin.",
+   "într-un",
+   [
+    "într-o",
+    "dintr-un",
+    "dintr-o"
+   ],
+   "Spunem un magazin, iar ceva este în magazin: într-un magazin."
+  ],
+  [
+   "Ce lipsește? Am auzit o poveste … carte veche.",
+   "dintr-o",
+   [
+    "într-un",
+    "într-o",
+    "dintr-un"
+   ],
+   "Spunem o carte, iar ceva iese din carte: dintr-o carte."
+  ],
+  [
+   "Ce lipsește? Am pus scrisoarea … cutie poștală.",
+   "într-o",
+   [
+    "într-un",
+    "dintr-un",
+    "dintr-o"
+   ],
+   "Spunem o cutie, iar ceva este în cutie: într-o cutie."
+  ],
+  [
+   "Ce lipsește? Vrăbiuța a zburat … cuib.",
+   "dintr-un",
+   [
+    "într-un",
+    "într-o",
+    "dintr-o"
+   ],
+   "Spunem un cuib, iar ceva iese din cuib: dintr-un cuib."
+  ],
+  [
+   "Ce lipsește? Am pus ceaiul … cană.",
+   "într-o",
+   [
+    "într-un",
+    "dintr-un",
+    "dintr-o"
+   ],
+   "Spunem o cană, iar ceva este în cană: într-o cană."
+  ],
+  [
+   "Ce lipsește? Bunica a scos cozonacul … tavă.",
+   "dintr-o",
+   [
+    "într-un",
+    "într-o",
+    "dintr-un"
+   ],
+   "Spunem o tavă, iar ceva iese din tavă: dintr-o tavă."
+  ],
+  [
+   "Ce lipsește? Cățelul a fugit … curte.",
+   "dintr-o",
+   [
+    "într-un",
+    "într-o",
+    "dintr-un"
+   ],
+   "Spunem o curte, iar ceva iese din curte: dintr-o curte."
+  ],
+  [
+   "Ce cuvânt urmează după într-un?",
+   "copac",
+   [
+    "casă",
+    "cutie",
+    "carte"
+   ],
+   "Spunem un copac: într-un copac."
+  ],
+  [
+   "Ce cuvânt urmează după într-o?",
+   "cutie",
+   [
+    "coș",
+    "lac",
+    "penar"
+   ],
+   "Spunem o cutie: într-o cutie."
+  ],
+  [
+   "Ce cuvânt urmează după dintr-un?",
+   "borcan",
+   [
+    "cană",
+    "sticlă",
+    "ladă"
+   ],
+   "Spunem un borcan: dintr-un borcan."
+  ],
+  [
+   "Ce cuvânt urmează după dintr-o?",
+   "sticlă",
+   [
+    "pahar",
+    "ou",
+    "izvor"
+   ],
+   "Spunem o sticlă: dintr-o sticlă."
+  ],
+  [
+   "Ce înseamnă dintr-o?",
+   "din + o",
+   [
+    "în + o",
+    "din + un",
+    "de + o"
+   ],
+   "Dintr-o vine din din și o."
+  ],
+  [
+   "Ce înseamnă într-un?",
+   "în + un",
+   [
+    "din + un",
+    "în + o",
+    "la + un"
+   ],
+   "Într-un vine din în și un."
+  ],
+  [
+   "Ce scriem înainte de pădure, când intrăm în ea?",
+   "într-o",
+   [
+    "într-un",
+    "dintr-o",
+    "dintr-un"
+   ],
+   "O pădure; intrăm în ea: într-o pădure."
+  ],
+  [
+   "Ce scriem înainte de cuib, când pasărea iese din el?",
+   "dintr-un",
+   [
+    "dintr-o",
+    "într-un",
+    "într-o"
+   ],
+   "Un cuib; iese din el: dintr-un cuib."
+  ],
+  [
+   "Ce scriem înainte de cușcă, când cățelul stă în ea?",
+   "într-o",
+   [
+    "într-un",
+    "dintr-o",
+    "dintr-un"
+   ],
+   "O cușcă; stă în ea: într-o cușcă."
+  ],
+  [
+   "Ce scriem înainte de sertar, când scoatem ceva din el?",
+   "dintr-un",
+   [
+    "dintr-o",
+    "într-un",
+    "într-o"
+   ],
+   "Un sertar; scoatem din el: dintr-un sertar."
+  ],
+  [
+   "Ce scriem înainte de piscină, când înotăm în ea?",
+   "într-o",
+   [
+    "într-un",
+    "dintr-o",
+    "dintr-un"
+   ],
+   "O piscină; înotăm în ea: într-o piscină."
+  ],
+  [
+   "Ce scriem înainte de acvariu, când peștele sare din el?",
+   "dintr-un",
+   [
+    "dintr-o",
+    "într-un",
+    "într-o"
+   ],
+   "Un acvariu; sare din el: dintr-un acvariu."
+  ],
+  [
+   "Când folosim dintr-un sau dintr-o?",
+   "când ceva iese din ceva",
+   [
+    "când ceva stă în ceva",
+    "când e ziua cuiva",
+    "când întrebăm ceva"
+   ],
+   "Din arată de unde iese ceva."
+  ]
+ ],
+ "greu": [
+  [
+   "Ce lipsește? Rața înoată … baltă.",
+   "într-o",
+   [
+    "într-un",
+    "dintr-un",
+    "dintr-o"
+   ],
+   "Spunem o baltă, iar ceva este în baltă: într-o baltă."
+  ],
+  [
+   "Ce lipsește? Am adus o pară … pungă.",
+   "într-o",
+   [
+    "într-un",
+    "dintr-un",
+    "dintr-o"
+   ],
+   "Spunem o pungă, iar ceva este în pungă: într-o pungă."
+  ],
+  [
+   "Ce lipsește? Iepurele a sărit … lan de grâu.",
+   "dintr-un",
+   [
+    "într-un",
+    "într-o",
+    "dintr-o"
+   ],
+   "Spunem un lan, iar ceva iese din lan: dintr-un lan."
+  ],
+  [
+   "Ce lipsește? Am citit o știre … ziar.",
+   "dintr-un",
+   [
+    "într-un",
+    "într-o",
+    "dintr-o"
+   ],
+   "Spunem un ziar, iar ceva iese din ziar: dintr-un ziar."
+  ],
+  [
+   "Ce lipsește? Am făcut o mască … ziar vechi.",
+   "dintr-un",
+   [
+    "într-un",
+    "într-o",
+    "dintr-o"
+   ],
+   "Spunem un ziar, iar ceva iese din ziar: dintr-un ziar."
+  ],
+  [
+   "Ce lipsește? Am mâncat o bucată … măr.",
+   "dintr-un",
+   [
+    "într-un",
+    "într-o",
+    "dintr-o"
+   ],
+   "Spunem un măr, iar ceva iese din măr: dintr-un măr."
+  ],
+  [
+   "Ce lipsește? Am primit o scrisoare … țară îndepărtată.",
+   "dintr-o",
+   [
+    "într-un",
+    "într-o",
+    "dintr-un"
+   ],
+   "Spunem o țară, iar ceva iese din țară: dintr-o țară."
+  ],
+  [
+   "Ce lipsește? Fumul iese … sobă.",
+   "dintr-o",
+   [
+    "într-un",
+    "într-o",
+    "dintr-un"
+   ],
+   "Spunem o sobă, iar ceva iese din sobă: dintr-o sobă."
+  ],
+  [
+   "Ce lipsește? Andrei vine … altă școală.",
+   "dintr-o",
+   [
+    "într-un",
+    "într-o",
+    "dintr-un"
+   ],
+   "Spunem o școală, iar ceva iese din școală: dintr-o școală."
+  ],
+  [
+   "Ce lipsește? Am cules flori … poiană.",
+   "dintr-o",
+   [
+    "într-un",
+    "într-o",
+    "dintr-un"
+   ],
+   "Spunem o poiană, iar ceva iese din poiană: dintr-o poiană."
+  ],
+  [
+   "Ce lipsește? Gâștele înoată … iaz.",
+   "într-un",
+   [
+    "într-o",
+    "dintr-un",
+    "dintr-o"
+   ],
+   "Spunem un iaz, iar ceva este în iaz: într-un iaz."
+  ],
+  [
+   "Ce lipsește? Ploaia cade … nor.",
+   "dintr-un",
+   [
+    "într-un",
+    "într-o",
+    "dintr-o"
+   ],
+   "Spunem un nor, iar ceva iese din nor: dintr-un nor."
+  ],
+  [
+   "Ce lipsește? Mama a turnat ceaiul … ceainic.",
+   "dintr-un",
+   [
+    "într-un",
+    "într-o",
+    "dintr-o"
+   ],
+   "Spunem un ceainic, iar ceva iese din ceainic: dintr-un ceainic."
+  ],
+  [
+   "Ce lipsește? Sora mea doarme … pat mare.",
+   "într-un",
+   [
+    "într-o",
+    "dintr-un",
+    "dintr-o"
+   ],
+   "Spunem un pat, iar ceva este în pat: într-un pat."
+  ],
+  [
+   "Ce lipsește? Pisica a sărit … coș … cutie.",
+   "dintr-un, într-o",
+   [
+    "dintr-o, într-un",
+    "într-un, dintr-o",
+    "dintr-un, într-un"
+   ],
+   "Iese din coș (un coș) și intră în cutie (o cutie)."
+  ],
+  [
+   "Ce lipsește? Am turnat apa … sticlă … pahar.",
+   "dintr-o, într-un",
+   [
+    "dintr-un, într-o",
+    "într-o, dintr-un",
+    "dintr-o, într-o"
+   ],
+   "Din sticlă (o sticlă) în pahar (un pahar)."
+  ],
+  [
+   "Ce lipsește? Puiul a ieșit … ou și s-a ascuns … cutie.",
+   "dintr-un, într-o",
+   [
+    "dintr-o, într-un",
+    "într-un, dintr-o",
+    "dintr-un, dintr-o"
+   ],
+   "Un ou, o cutie."
+  ],
+  [
+   "Ce lipsește? Am mutat peștișorul … borcan … acvariu.",
+   "dintr-un, într-un",
+   [
+    "dintr-o, într-o",
+    "într-un, dintr-un",
+    "dintr-un, într-o"
+   ],
+   "Un borcan, un acvariu."
+  ],
+  [
+   "Ce lipsește? Am luat cartea … ghiozdan și am pus-o … bibliotecă.",
+   "dintr-un, într-o",
+   [
+    "dintr-o, într-un",
+    "într-un, dintr-o",
+    "dintr-un, într-un"
+   ],
+   "Un ghiozdan, o bibliotecă."
+  ],
+  [
+   "Ce lipsește? Albina zboară … floare … altă floare.",
+   "dintr-o, într-o",
+   [
+    "dintr-un, într-un",
+    "într-o, dintr-o",
+    "dintr-o, într-un"
+   ],
+   "O floare, altă floare."
+  ],
+  [
+   "Ce lipsește? Am mutat florile … ghiveci … glastră.",
+   "dintr-un, într-o",
+   [
+    "dintr-o, într-un",
+    "într-un, dintr-o",
+    "dintr-un, într-un"
+   ],
+   "Un ghiveci, o glastră."
+  ],
+  [
+   "Ce lipsește? Fluturele a ieșit … cocon și a zburat … grădină.",
+   "dintr-un, într-o",
+   [
+    "dintr-o, într-un",
+    "într-un, dintr-o",
+    "dintr-un, dintr-o"
+   ],
+   "Un cocon, o grădină."
+  ],
+  [
+   "Ce lipsește? Bunica a scos cozonacul … cuptor și l-a pus … coș.",
+   "dintr-un, într-un",
+   [
+    "dintr-o, într-o",
+    "într-un, dintr-un",
+    "dintr-un, într-o"
+   ],
+   "Un cuptor, un coș."
+  ],
+  [
+   "Ce lipsește? Mama a turnat supa … oală … castron.",
+   "dintr-o, într-un",
+   [
+    "dintr-un, într-o",
+    "într-o, dintr-un",
+    "dintr-o, într-o"
+   ],
+   "O oală, un castron."
+  ],
+  [
+   "Câte cratime lipsesc? Într-o zi am băut lapte dintro cană.",
+   "una",
+   [
+    "două",
+    "trei",
+    "niciuna"
+   ],
+   "Doar dintro: corect este dintr-o."
+  ],
+  [
+   "Care propoziție este scrisă corect?",
+   "Ariciul doarme într-un culcuș.",
+   [
+    "Ariciul doarme întrun culcuș.",
+    "Ariciul doarme într-o culcuș.",
+    "Ariciul doarme în tr-un culcuș."
+   ],
+   "Un culcuș: într-un culcuș.",
+   "🦔"
+  ],
+  [
+   "Care propoziție este scrisă corect?",
+   "Am scos apă dintr-o fântână.",
+   [
+    "Am scos apă dintro fântână.",
+    "Am scos apă dintr-un fântână.",
+    "Am scos apă din tr-o fântână."
+   ],
+   "O fântână: dintr-o fântână."
+  ],
+  [
+   "Care propoziție este scrisă corect?",
+   "Cerbul a ieșit dintr-o pădure.",
+   [
+    "Cerbul a ieșit dintro pădure.",
+    "Cerbul a ieșit dintr-un pădure.",
+    "Cerbul a ieșit din-tro pădure."
+   ],
+   "O pădure: dintr-o pădure.",
+   "🦌"
+  ],
+  [
+   "Care propoziție este scrisă corect?",
+   "Pisica doarme într-un coș.",
+   [
+    "Pisica doarme întrun coș.",
+    "Pisica doarme într-o coș.",
+    "Pisica doarme în tr-un coș."
+   ],
+   "Un coș, deci într-un coș, cu cratimă."
+  ],
+  [
+   "Care propoziție este scrisă corect?",
+   "Am băut apă dintr-o sticlă.",
+   [
+    "Am băut apă dintro sticlă.",
+    "Am băut apă dintr-un sticlă.",
+    "Am băut apă din tr-o sticlă."
+   ],
+   "O sticlă, deci dintr-o sticlă."
+  ],
+  [
+   "Care propoziție este scrisă corect?",
+   "Locuim într-o casă mică.",
+   [
+    "Locuim întro casă mică.",
+    "Locuim într-un casă mică.",
+    "Locuim în tr-o casă mică."
+   ],
+   "O casă, deci într-o casă."
+  ],
+  [
+   "Care propoziție este scrisă corect?",
+   "Puiul a ieșit dintr-un ou.",
+   [
+    "Puiul a ieșit dintrun ou.",
+    "Puiul a ieșit dintr-o ou.",
+    "Puiul a ieșit din tr-un ou."
+   ],
+   "Un ou, deci dintr-un ou."
+  ],
+  [
+   "Care propoziție este scrisă corect?",
+   "Într-o zi am mers la munte.",
+   [
+    "Întro zi am mers la munte.",
+    "Într-un zi am mers la munte.",
+    "În tr-o zi am mers la munte."
+   ],
+   "O zi, deci într-o zi."
+  ],
+  [
+   "Câte cuvinte învățate azi sunt? Într-o zi, un arici a ieșit dintr-un tufiș.",
+   "două",
+   [
+    "unul",
+    "trei",
+    "patru"
+   ],
+   "Într-o și dintr-un."
+  ],
+  [
+   "Câte cuvinte învățate azi sunt? Într-o zi, un arici a ieșit dintr-un tufiș. A găsit un măr într-o grădină. Apoi a adormit într-un culcuș moale.",
+   "patru",
+   [
+    "trei",
+    "două",
+    "cinci"
+   ],
+   "Într-o, dintr-un, într-o, într-un."
+  ],
+  [
+   "Câte cratime lipsesc? Am luat apă dintro cană și am pus-o întrun vas.",
+   "două",
+   [
+    "una",
+    "trei",
+    "niciuna"
+   ],
+   "Dintr-o și într-un trebuie scrise cu cratimă."
+  ],
+  [
+   "Câte greșeli sunt? Pisica stă într-o cutie și apoi sare dintr-un cutie.",
+   "una",
+   [
+    "două",
+    "trei",
+    "niciuna"
+   ],
+   "Dintr-un cutie e greșit: spunem o cutie, deci dintr-o cutie."
+  ],
+  [
+   "Câte greșeli sunt? Ursul doarme într-un bârlog.",
+   "niciuna",
+   [
+    "una",
+    "două",
+    "trei"
+   ],
+   "Un bârlog, deci într-un bârlog. Este corect."
+  ],
+  [
+   "Mihai a scris întrun. Ce a uitat?",
+   "cratima",
+   [
+    "litera r",
+    "litera t",
+    "un punct"
+   ],
+   "Se scrie într-un, cu cratimă."
+  ],
+  [
+   "Ana a scris într-o lac. Ce trebuie să schimbe?",
+   "o cu un",
+   [
+    "un cu o",
+    "în cu din",
+    "lac cu lacul"
+   ],
+   "Spunem un lac, deci într-un lac."
+  ],
+  [
+   "Victor a scris dintr-un cană. Ce trebuie să schimbe?",
+   "un cu o",
+   [
+    "o cu un",
+    "din cu în",
+    "cană cu cana"
+   ],
+   "Spunem o cană, deci dintr-o cană."
+  ],
+  [
+   "Pisica intră în cutie. Apoi iese … cutie.",
+   "dintr-o",
+   [
+    "într-o",
+    "dintr-un",
+    "într-un"
+   ],
+   "Iese din cutie, iar spunem o cutie: dintr-o cutie."
+  ],
+  [
+   "Fluturele iese din cocon. Înainte stătea … cocon.",
+   "într-un",
+   [
+    "dintr-un",
+    "într-o",
+    "dintr-o"
+   ],
+   "Stătea în cocon, iar spunem un cocon: într-un cocon."
+  ],
+  [
+   "Mama scoate prăjitura … cuptor.",
+   "dintr-un",
+   [
+    "într-un",
+    "dintr-o",
+    "într-o"
+   ],
+   "Scoate din cuptor, iar spunem un cuptor."
+  ],
+  [
+   "Peștele sare … apă și cade înapoi.",
+   "din",
+   [
+    "dintr-o",
+    "într-o",
+    "dintr-un"
+   ],
+   "Spunem din apă. Aici nu urmează un sau o."
+  ],
+  [
+   "Care pereche e scrisă corect?",
+   "într-un copac, dintr-o cană",
+   [
+    "într-o copac, dintr-un cană",
+    "întrun copac, dintro cană",
+    "într-un copac, dintr-un cană"
+   ],
+   "Un copac, o cană."
+  ],
+  [
+   "Care pereche e scrisă corect?",
+   "dintr-un ou, într-o cutie",
+   [
+    "dintr-o ou, într-un cutie",
+    "dintrun ou, întro cutie",
+    "dintr-un ou, într-un cutie"
+   ],
+   "Un ou, o cutie."
+  ],
+  [
+   "Care cuvinte se scriu cu cratimă?",
+   "într-un și dintr-o",
+   [
+    "întrun și dintro",
+    "în și din",
+    "un și o"
+   ],
+   "Formele lipite se scriu cu cratimă."
+  ],
+  [
+   "Ce literă nu se schimbă în toate patru formele?",
+   "r",
+   [
+    "n",
+    "o",
+    "u"
+   ],
+   "Toate au tr: într-un, într-o, dintr-un, dintr-o."
+  ],
+  [
+   "În câte forme scriem un la sfârșit?",
+   "două",
+   [
+    "una",
+    "trei",
+    "patru"
+   ],
+   "Într-un și dintr-un."
+  ],
+  [
+   "Într-un și într-o se scriu legat, fără cratimă.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Se scriu mereu cu cratimă."
+  ],
+  [
+   "Spunem un ou, deci scriem dintr-un ou.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Un ou: dintr-un ou."
+  ],
+  [
+   "Spunem o carte, deci scriem într-un carte.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "O carte: într-o carte."
+  ]
+ ]
+}

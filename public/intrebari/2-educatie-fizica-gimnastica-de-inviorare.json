@@ -9,7 +9,7 @@
    "dimineața, după trezire",
    [
     "seara, înainte de somn",
-    "după prânz, la masă",
+    "după prânz, la masă, cu familia",
     "noaptea, în pat"
    ],
    "Înviorarea ne trezește dimineața.",
@@ -20,7 +20,7 @@
    "cam cinci minute",
    [
     "o oră întreagă",
-    "toată dimineața",
+    "toată dimineața, până la prânz",
     "o zi"
    ],
    "Înviorarea e scurtă.",
@@ -65,7 +65,7 @@
    [
     "un pește în apă",
     "o broască",
-    "un melc"
+    "un melc pe frunză"
    ],
    "Ne ridicăm pe vârfuri și întindem brațele.",
    "🐈"
@@ -385,7 +385,7 @@
    "Ce facem dacă amețim?",
    "ne oprim și ne așezăm",
    [
-    "continuăm mai repede",
+    "continuăm mai repede, mai tare",
     "sărim pe pat",
     "alergăm"
    ],
@@ -397,7 +397,7 @@
    "pentru aer proaspăt",
    [
     "ca să plecăm afară",
-    "ca să fie zgomot",
+    "ca să fie zgomot mare",
     "ca să intre praful"
    ],
    "Aerul proaspăt ne înviorează.",
@@ -529,7 +529,7 @@
    "deschidem fereastra",
    [
     "pornim televizorul",
-    "ne culcăm",
+    "ne culcăm la loc",
     "mâncăm"
    ],
    "Aer proaspăt și loc liber.",
@@ -693,7 +693,7 @@
    "Când pieptul se deschide, ce facem?",
    "tragem aer pe nas",
    [
-    "dăm aerul afară",
+    "dăm aerul afară pe gură",
     "ținem aerul",
     "tușim"
    ],
@@ -794,7 +794,7 @@
    [
     "ne face să adormim",
     "ne murdărește",
-    "ne încălzește prea tare"
+    "ne încălzește mult prea tare"
    ],
    "Apă răcoroasă pe față.",
    "💦"
@@ -836,7 +836,7 @@
    "Cum este ritmul înviorării?",
    "liniștit, fără grabă",
    [
-    "rapid, ca o cursă",
+    "rapid, ca o cursă de mașini",
     "foarte tare",
     "cu sărituri mari"
    ],
@@ -904,7 +904,7 @@
    [
     "ca să ne grăbim",
     "ca să ne încurcăm",
-    "nu are niciun rost"
+    "nu are niciun rost, deloc"
    ],
    "Numărarea ne ține ritmul.",
    "🔢"
@@ -913,7 +913,7 @@
    "Ce faci după ce ai amețit și te-ai oprit?",
    "mă așez și spun unui adult",
    [
-    "mă ridic și fac sărituri",
+    "mă ridic și fac sărituri înalte",
     "continui exercițiul",
     "nu spun nimănui"
    ],
@@ -1039,7 +1039,7 @@
    "Cum respirăm în timpul exercițiilor?",
    "liniștit, tot timpul",
    [
-    "ne ținem respirația",
+    "ne ținem respirația mult",
     "doar la final",
     "foarte repede"
    ],
@@ -1142,7 +1142,7 @@
    [
     "trebuie mai repede",
     "trebuie pe pat",
-    "nu e nicio capcană"
+    "nu e nicio capcană aici"
    ],
    "Mișcări controlate, fără grabă.",
    "🐢"
@@ -1186,7 +1186,7 @@
    [
     "gât",
     "cap",
-    "mâini"
+    "mâini și degete"
    ],
    "Trunchiul e între brațe și picioare.",
    "🙆"
@@ -1197,7 +1197,7 @@
    [
     "întindere spre tavan",
     "aplecări de cap",
-    "cercuri cu brațele"
+    "cercuri mari cu brațele"
    ],
    "Așa se încheie complexul.",
    "🌬️"
@@ -1349,7 +1349,7 @@
    "Care e diferența dintre înviorare și o cursă?",
    "înviorarea e lentă și controlată",
    [
-    "înviorarea e mai rapidă",
+    "înviorarea e mai rapidă decât cursa",
     "sunt la fel",
     "cursa e mai lentă"
    ],
@@ -1361,7 +1361,7 @@
    "rotirea repede, de jur împrejur",
    [
     "aplecarea ușoară înainte",
-    "aplecarea spre un umăr",
+    "aplecarea spre un umăr, apoi spre celălalt",
     "aplecarea înapoi, încet"
    ],
    "Gâtul e delicat.",
@@ -1417,7 +1417,7 @@
    [
     "genuflexiunile",
     "mersul pe loc",
-    "aplecările laterale"
+    "aplecările laterale ale trunchiului"
    ],
    "Începem cu o întindere.",
    "🐈"
@@ -1483,7 +1483,7 @@
    [
     "e corect așa",
     "inspirăm pe urechi",
-    "nu respirăm"
+    "nu respirăm deloc la coborâre"
    ],
    "Brațele jos: expir.",
    "❌"
@@ -1619,7 +1619,7 @@
    "ne încurajăm unii pe alții",
    [
     "ne certăm pe covor",
-    "e mai periculos",
+    "e mai periculos decât singuri",
     "nu e bine"
    ],
    "Împreună e mai plăcut.",
@@ -1642,7 +1642,7 @@
    [
     "încep cu ce îmi place mai mult",
     "sar peste unele",
-    "fac doar genuflexiuni"
+    "fac doar genuflexiuni, fără altceva"
    ],
    "De sus în jos.",
    "⬇️"

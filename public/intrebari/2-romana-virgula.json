@@ -1,0 +1,1570 @@
+{
+ "id": "2-romana-virgula",
+ "titlu": "Virgula: când chemăm pe cineva și când enumerăm",
+ "clasa": 2,
+ "materie": "romana",
+ "usor": [
+  [
+   "Ce punem după Ana? Ana_ vino la masă!",
+   "virgulă",
+   [
+    "nimic",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Îl chemăm pe cineva: după Ana punem virgulă."
+  ],
+  [
+   "Ce punem după Mihai? Mihai_ ai terminat tema?",
+   "virgulă",
+   [
+    "nimic",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Îl chemăm pe cineva: după Mihai punem virgulă."
+  ],
+  [
+   "Ce punem după Ioana? Ioana_ ce desenezi?",
+   "virgulă",
+   [
+    "nimic",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Îl chemăm pe cineva: după Ioana punem virgulă."
+  ],
+  [
+   "Ce punem după Mamă? Mamă_ te ajut eu!",
+   "virgulă",
+   [
+    "nimic",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Îl chemăm pe cineva: după Mamă punem virgulă."
+  ],
+  [
+   "Ce punem după Copii? Copii_ a început pauza!",
+   "virgulă",
+   [
+    "nimic",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Îl chemăm pe cineva: după Copii punem virgulă."
+  ],
+  [
+   "Ce punem după Bunico? Bunico_ ce ai în coș?",
+   "virgulă",
+   [
+    "nimic",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Îl chemăm pe cineva: după Bunico punem virgulă."
+  ],
+  [
+   "Ce punem după Tată? Tată_ mergem la pescuit?",
+   "virgulă",
+   [
+    "nimic",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Îl chemăm pe cineva: după Tată punem virgulă."
+  ],
+  [
+   "Ce punem după Elena? Elena_ vino să vezi!",
+   "virgulă",
+   [
+    "nimic",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Îl chemăm pe cineva: după Elena punem virgulă."
+  ],
+  [
+   "Ce punem după Doamnă învățătoare? Doamnă învățătoare_ pot să ies la tablă?",
+   "virgulă",
+   [
+    "nimic",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Îl chemăm pe cineva: după Doamnă învățătoare punem virgulă."
+  ],
+  [
+   "Ce punem după Matei? Matei_ ai grijă!",
+   "virgulă",
+   [
+    "nimic",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Îl chemăm pe cineva: după Matei punem virgulă."
+  ],
+  [
+   "Ce punem înainte de Ana? Vino la masă_ Ana!",
+   "virgulă",
+   [
+    "nimic",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Îl chemăm pe cineva la sfârșit: virgula stă înaintea numelui."
+  ],
+  [
+   "Ce punem înainte de Ioana? Ai venit_ Ioana?",
+   "virgulă",
+   [
+    "nimic",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Îl chemăm pe cineva la sfârșit: virgula stă înaintea numelui."
+  ],
+  [
+   "Ce punem înainte de mamă? Mulțumesc_ mamă!",
+   "virgulă",
+   [
+    "nimic",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Îl chemăm pe cineva la sfârșit: virgula stă înaintea numelui."
+  ],
+  [
+   "Ce punem înainte de copii? Bună dimineața_ copii!",
+   "virgulă",
+   [
+    "nimic",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Îl chemăm pe cineva la sfârșit: virgula stă înaintea numelui."
+  ],
+  [
+   "Ce punem înainte de bunico? Te iubesc_ bunico!",
+   "virgulă",
+   [
+    "nimic",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Îl chemăm pe cineva la sfârșit: virgula stă înaintea numelui."
+  ],
+  [
+   "Ce punem înainte de Victor? Ce faci_ Victor?",
+   "virgulă",
+   [
+    "nimic",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Îl chemăm pe cineva la sfârșit: virgula stă înaintea numelui."
+  ],
+  [
+   "Ce punem după mere? Am cumpărat mere_ pere și prune.",
+   "virgulă",
+   [
+    "nimic",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Înșirăm mai multe lucruri: între ele punem virgulă."
+  ],
+  [
+   "Ce punem după lei? Am văzut lei_ tigri și zebre.",
+   "virgulă",
+   [
+    "nimic",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Înșirăm mai multe lucruri: între ele punem virgulă."
+  ],
+  [
+   "Ce punem după creioane? În penar am creioane_ pixuri și o riglă.",
+   "virgulă",
+   [
+    "nimic",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Înșirăm mai multe lucruri: între ele punem virgulă."
+  ],
+  [
+   "Ce punem după ouă? Bunica a adus ouă_ lapte, brânză și miere.",
+   "virgulă",
+   [
+    "nimic",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Înșirăm mai multe lucruri: între ele punem virgulă."
+  ],
+  [
+   "Ce punem după farfurii? Pe masă sunt farfurii_ pahare și linguri.",
+   "virgulă",
+   [
+    "nimic",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Înșirăm mai multe lucruri: între ele punem virgulă."
+  ],
+  [
+   "Ce punem după roșii? În grădină cresc roșii_ ardei și castraveți.",
+   "virgulă",
+   [
+    "nimic",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Înșirăm mai multe lucruri: între ele punem virgulă."
+  ],
+  [
+   "Ce punem după vara? Îmi plac vara_ toamna și iarna.",
+   "virgulă",
+   [
+    "nimic",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Înșirăm mai multe lucruri: între ele punem virgulă."
+  ],
+  [
+   "Ce punem după roșu? Am pictat cu roșu_ galben și albastru.",
+   "virgulă",
+   [
+    "nimic",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Înșirăm mai multe lucruri: între ele punem virgulă."
+  ],
+  [
+   "Ce punem după pere? Am cumpărat mere, pere_ și prune.",
+   "nimic",
+   [
+    "virgulă",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Înainte de și nu punem virgulă."
+  ],
+  [
+   "Ce punem după tigri? Am văzut lei, tigri_ și zebre.",
+   "nimic",
+   [
+    "virgulă",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Înainte de și nu punem virgulă."
+  ],
+  [
+   "Ce punem după pixuri? În penar am creioane, pixuri_ și o riglă.",
+   "nimic",
+   [
+    "virgulă",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Înainte de și nu punem virgulă."
+  ],
+  [
+   "Ce punem după brânză? Bunica a adus ouă, lapte, brânză_ și miere.",
+   "nimic",
+   [
+    "virgulă",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Înainte de și nu punem virgulă."
+  ],
+  [
+   "Ce punem după Radu? Radu_ ai văzut mingea?",
+   "virgulă",
+   [
+    "nimic",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Îl chemăm pe cineva: după Radu punem virgulă."
+  ],
+  [
+   "Ce punem după Sofia? Sofia_ hai să citim!",
+   "virgulă",
+   [
+    "nimic",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Îl chemăm pe cineva: după Sofia punem virgulă."
+  ],
+  [
+   "Ce punem după Bunicule? Bunicule_ vii la serbare?",
+   "virgulă",
+   [
+    "nimic",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Îl chemăm pe cineva: după Bunicule punem virgulă."
+  ],
+  [
+   "Ce punem după Iulia? Iulia_ ce culoare îți place?",
+   "virgulă",
+   [
+    "nimic",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Îl chemăm pe cineva: după Iulia punem virgulă."
+  ],
+  [
+   "Ce punem după Andrei? Andrei_ ai terminat?",
+   "virgulă",
+   [
+    "nimic",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Îl chemăm pe cineva: după Andrei punem virgulă."
+  ],
+  [
+   "Ce punem înainte de bunico? Ce mai faci_ bunico?",
+   "virgulă",
+   [
+    "nimic",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Îl chemăm pe cineva la sfârșit: virgula stă înaintea numelui."
+  ],
+  [
+   "Ce punem înainte de Sofia? Bravo_ Sofia!",
+   "virgulă",
+   [
+    "nimic",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Îl chemăm pe cineva la sfârșit: virgula stă înaintea numelui."
+  ],
+  [
+   "Ce punem înainte de tată? La mulți ani_ tată!",
+   "virgulă",
+   [
+    "nimic",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Îl chemăm pe cineva la sfârșit: virgula stă înaintea numelui."
+  ],
+  [
+   "Ce punem după păpușă? Ana are o păpușă_ o minge și un ursuleț.",
+   "virgulă",
+   [
+    "nimic",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Înșirăm mai multe lucruri: între ele punem virgulă."
+  ],
+  [
+   "Ce punem după nori? Pe cer sunt nori_ păsări și un avion.",
+   "virgulă",
+   [
+    "nimic",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Înșirăm mai multe lucruri: între ele punem virgulă."
+  ],
+  [
+   "Ce punem după cartofi? Mama a cumpărat cartofi_ ceapă și morcovi.",
+   "virgulă",
+   [
+    "nimic",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Înșirăm mai multe lucruri: între ele punem virgulă."
+  ],
+  [
+   "Ce punem după urși? În pădure trăiesc urși_ lupi, vulpi și iepuri.",
+   "virgulă",
+   [
+    "nimic",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Înșirăm mai multe lucruri: între ele punem virgulă."
+  ],
+  [
+   "Cum arată virgula?",
+   "ca un punct cu codiță",
+   [
+    "ca o liniuță cu punct",
+    "ca două puncte",
+    "ca un cârlig"
+   ],
+   "Virgula: ,"
+  ],
+  [
+   "Care semn este virgula?",
+   ",",
+   [
+    ".",
+    "!",
+    ":"
+   ],
+   "Virgula arată ca un punct cu codiță."
+  ],
+  [
+   "Ce facem când citim și ajungem la virgulă?",
+   "o mică pauză",
+   [
+    "ne oprim de tot",
+    "strigăm",
+    "întrebăm"
+   ],
+   "La virgulă facem o mică pauză."
+  ],
+  [
+   "Unde stă virgula?",
+   "în interiorul propoziției",
+   [
+    "la sfârșitul propoziției",
+    "doar în titlu",
+    "la începutul rândului"
+   ],
+   "Virgula stă în mijlocul propoziției."
+  ],
+  [
+   "Când punem virgula?",
+   "când chemăm pe cineva",
+   [
+    "la sfârșitul propoziției",
+    "înainte de și",
+    "după titlu"
+   ],
+   "Ana, vino la masă!"
+  ],
+  [
+   "Când punem virgula?",
+   "când înșirăm mai multe lucruri",
+   [
+    "înainte de și",
+    "după fiecare propoziție",
+    "când terminăm de scris"
+   ],
+   "Mere, pere și prune."
+  ],
+  [
+   "Punem virgulă înainte de și?",
+   "nu",
+   [
+    "da"
+   ],
+   "Înainte de și nu punem virgulă."
+  ],
+  [
+   "În Ana, vino la masă!, cine este chemat?",
+   "Ana",
+   [
+    "masa",
+    "mama",
+    "nimeni"
+   ],
+   "O chemăm pe Ana, de aceea punem virgulă după nume."
+  ],
+  [
+   "În Vino la masă, Ana!, unde stă virgula?",
+   "înaintea numelui",
+   [
+    "după nume",
+    "la sfârșit",
+    "nicăieri"
+   ],
+   "Când numele e la sfârșit, virgula stă înaintea lui."
+  ],
+  [
+   "Virgula desparte numele celui chemat de restul propoziției.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Ana, vino la masă!"
+  ],
+  [
+   "Între lucrurile înșirate punem virgulă.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Mere, pere și prune."
+  ],
+  [
+   "Înainte de și punem virgulă.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Și leagă ultimele două lucruri, fără virgulă."
+  ]
+ ],
+ "normal": [
+  [
+   "Ce punem după Ilinca? Ilinca_ îți place cartea?",
+   "virgulă",
+   [
+    "nimic",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Îl chemăm pe cineva: după Ilinca punem virgulă."
+  ],
+  [
+   "Ce punem după Prieteni? Prieteni_ haideți la joacă!",
+   "virgulă",
+   [
+    "nimic",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Îl chemăm pe cineva: după Prieteni punem virgulă."
+  ],
+  [
+   "Ce punem după Bunicule? Bunicule_ spune-mi o poveste!",
+   "virgulă",
+   [
+    "nimic",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Îl chemăm pe cineva: după Bunicule punem virgulă."
+  ],
+  [
+   "Ce punem după Surioară? Surioară_ hai afară!",
+   "virgulă",
+   [
+    "nimic",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Îl chemăm pe cineva: după Surioară punem virgulă."
+  ],
+  [
+   "Ce punem înainte de Dan? Ai grijă_ Dan!",
+   "virgulă",
+   [
+    "nimic",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Îl chemăm pe cineva la sfârșit: virgula stă înaintea numelui."
+  ],
+  [
+   "Ce punem înainte de Mara? Hai la joacă_ Mara!",
+   "virgulă",
+   [
+    "nimic",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Îl chemăm pe cineva la sfârșit: virgula stă înaintea numelui."
+  ],
+  [
+   "Ce punem înainte de tată? Noapte bună_ tată!",
+   "virgulă",
+   [
+    "nimic",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Îl chemăm pe cineva la sfârșit: virgula stă înaintea numelui."
+  ],
+  [
+   "Ce punem înainte de Pufi? Unde ești_ Pufi?",
+   "virgulă",
+   [
+    "nimic",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Îl chemăm pe cineva la sfârșit: virgula stă înaintea numelui."
+  ],
+  [
+   "Ce punem după vaci? La fermă sunt vaci_ oi, capre și porci.",
+   "virgulă",
+   [
+    "nimic",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Înșirăm mai multe lucruri: între ele punem virgulă."
+  ],
+  [
+   "Ce punem după cărți? În ghiozdan am cărți_ caiete și un penar.",
+   "virgulă",
+   [
+    "nimic",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Înșirăm mai multe lucruri: între ele punem virgulă."
+  ],
+  [
+   "Ce punem după supă? Am mâncat supă_ friptură și prăjitură.",
+   "virgulă",
+   [
+    "nimic",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Înșirăm mai multe lucruri: între ele punem virgulă."
+  ],
+  [
+   "Ce punem după cântă? Copiii cântă_ dansează și râd.",
+   "virgulă",
+   [
+    "nimic",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Înșirăm mai multe lucruri: între ele punem virgulă."
+  ],
+  [
+   "Ce punem după mere? Toamna avem mere_ struguri și nuci.",
+   "virgulă",
+   [
+    "nimic",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Înșirăm mai multe lucruri: între ele punem virgulă."
+  ],
+  [
+   "Ce punem după bănci? În parc sunt bănci_ leagăne și tobogane.",
+   "virgulă",
+   [
+    "nimic",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Înșirăm mai multe lucruri: între ele punem virgulă."
+  ],
+  [
+   "Ce punem după pahare? Pe masă sunt farfurii, pahare_ și linguri.",
+   "nimic",
+   [
+    "virgulă",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Înainte de și nu punem virgulă."
+  ],
+  [
+   "Ce punem după ardei? În grădină cresc roșii, ardei_ și castraveți.",
+   "nimic",
+   [
+    "virgulă",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Înainte de și nu punem virgulă."
+  ],
+  [
+   "Ce punem după toamna? Îmi plac vara, toamna_ și iarna.",
+   "nimic",
+   [
+    "virgulă",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Înainte de și nu punem virgulă."
+  ],
+  [
+   "Ce punem după galben? Am pictat cu roșu, galben_ și albastru.",
+   "nimic",
+   [
+    "virgulă",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Înainte de și nu punem virgulă."
+  ],
+  [
+   "Ce punem după capre? La fermă sunt vaci, oi, capre_ și porci.",
+   "nimic",
+   [
+    "virgulă",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Înainte de și nu punem virgulă."
+  ],
+  [
+   "Ce punem după caiete? În ghiozdan am cărți, caiete_ și un penar.",
+   "nimic",
+   [
+    "virgulă",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Înainte de și nu punem virgulă."
+  ],
+  [
+   "Ce punem după Tudor? Tudor_ închide ușa!",
+   "virgulă",
+   [
+    "nimic",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Îl chemăm pe cineva: după Tudor punem virgulă."
+  ],
+  [
+   "Ce punem după Mamă? Mamă_ mi-e foame!",
+   "virgulă",
+   [
+    "nimic",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Îl chemăm pe cineva: după Mamă punem virgulă."
+  ],
+  [
+   "Ce punem după Doamnă? Doamnă_ vă mulțumesc!",
+   "virgulă",
+   [
+    "nimic",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Îl chemăm pe cineva: după Doamnă punem virgulă."
+  ],
+  [
+   "Ce punem după Colegi? Colegi_ vă aștept la mine!",
+   "virgulă",
+   [
+    "nimic",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Îl chemăm pe cineva: după Colegi punem virgulă."
+  ],
+  [
+   "Ce punem înainte de Tudor? Unde mergi_ Tudor?",
+   "virgulă",
+   [
+    "nimic",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Îl chemăm pe cineva la sfârșit: virgula stă înaintea numelui."
+  ],
+  [
+   "Ce punem înainte de colegi? Pa_ colegi!",
+   "virgulă",
+   [
+    "nimic",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Îl chemăm pe cineva la sfârșit: virgula stă înaintea numelui."
+  ],
+  [
+   "Ce punem înainte de Iulia? Te aștept_ Iulia!",
+   "virgulă",
+   [
+    "nimic",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Îl chemăm pe cineva la sfârșit: virgula stă înaintea numelui."
+  ],
+  [
+   "Ce punem după minge? Ana are o păpușă, o minge_ și un ursuleț.",
+   "nimic",
+   [
+    "virgulă",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Înainte de și nu punem virgulă."
+  ],
+  [
+   "Ce punem după păsări? Pe cer sunt nori, păsări_ și un avion.",
+   "nimic",
+   [
+    "virgulă",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Înainte de și nu punem virgulă."
+  ],
+  [
+   "Ce punem după ceapă? Mama a cumpărat cartofi, ceapă_ și morcovi.",
+   "nimic",
+   [
+    "virgulă",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Înainte de și nu punem virgulă."
+  ],
+  [
+   "Ce punem după vulpi? În pădure trăiesc urși, lupi, vulpi_ și iepuri.",
+   "nimic",
+   [
+    "virgulă",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Înainte de și nu punem virgulă."
+  ],
+  [
+   "Care propoziție este scrisă corect?",
+   "Ana, vino la masă!",
+   [
+    "Ana vino la masă!",
+    "Ana vino, la masă!",
+    "Ana, vino, la masă!"
+   ],
+   "Chemăm pe cineva: virgula stă imediat după cuvântul cu care chemăm."
+  ],
+  [
+   "Care propoziție este scrisă corect?",
+   "Mihai, ai terminat tema?",
+   [
+    "Mihai ai terminat tema?",
+    "Mihai ai, terminat tema?",
+    "Mihai, ai, terminat tema?"
+   ],
+   "Chemăm pe cineva: virgula stă imediat după cuvântul cu care chemăm."
+  ],
+  [
+   "Care propoziție este scrisă corect?",
+   "Ioana, ce desenezi?",
+   [
+    "Ioana ce desenezi?",
+    "Ioana ce, desenezi?",
+    "Ioana, ce, desenezi?"
+   ],
+   "Chemăm pe cineva: virgula stă imediat după cuvântul cu care chemăm."
+  ],
+  [
+   "Care propoziție este scrisă corect?",
+   "Mamă, te ajut eu!",
+   [
+    "Mamă te ajut eu!",
+    "Mamă te, ajut eu!",
+    "Mamă, te, ajut eu!"
+   ],
+   "Chemăm pe cineva: virgula stă imediat după cuvântul cu care chemăm."
+  ],
+  [
+   "Care propoziție este scrisă corect?",
+   "Copii, a început pauza!",
+   [
+    "Copii a început pauza!",
+    "Copii a, început pauza!",
+    "Copii, a, început pauza!"
+   ],
+   "Chemăm pe cineva: virgula stă imediat după cuvântul cu care chemăm."
+  ],
+  [
+   "Care propoziție este scrisă corect?",
+   "Bunico, ce ai în coș?",
+   [
+    "Bunico ce ai în coș?",
+    "Bunico ce, ai în coș?",
+    "Bunico, ce, ai în coș?"
+   ],
+   "Chemăm pe cineva: virgula stă imediat după cuvântul cu care chemăm."
+  ],
+  [
+   "Care propoziție este scrisă corect?",
+   "Tată, mergem la pescuit?",
+   [
+    "Tată mergem la pescuit?",
+    "Tată mergem, la pescuit?",
+    "Tată, mergem, la pescuit?"
+   ],
+   "Chemăm pe cineva: virgula stă imediat după cuvântul cu care chemăm."
+  ],
+  [
+   "Care propoziție este scrisă corect?",
+   "Am cumpărat mere, pere și prune.",
+   [
+    "Am cumpărat mere pere și prune.",
+    "Am cumpărat mere, pere, și prune.",
+    "Am cumpărat, mere, pere și prune."
+   ],
+   "Între lucrurile înșirate punem virgulă, dar înainte de și nu punem."
+  ],
+  [
+   "Care propoziție este scrisă corect?",
+   "Am văzut lei, tigri și zebre.",
+   [
+    "Am văzut lei tigri și zebre.",
+    "Am văzut lei, tigri, și zebre.",
+    "Am văzut, lei, tigri și zebre."
+   ],
+   "Între lucrurile înșirate punem virgulă, dar înainte de și nu punem."
+  ],
+  [
+   "Care propoziție este scrisă corect?",
+   "În penar am creioane, pixuri și o riglă.",
+   [
+    "În penar am creioane pixuri și o riglă.",
+    "În penar am creioane, pixuri, și o riglă.",
+    "În penar am, creioane, pixuri și o riglă."
+   ],
+   "Între lucrurile înșirate punem virgulă, dar înainte de și nu punem."
+  ],
+  [
+   "Care propoziție este scrisă corect?",
+   "Bunica a adus ouă, lapte, brânză și miere.",
+   [
+    "Bunica a adus ouă lapte brânză și miere.",
+    "Bunica a adus ouă, lapte, brânză, și miere.",
+    "Bunica a adus, ouă, lapte, brânză și miere."
+   ],
+   "Între lucrurile înșirate punem virgulă, dar înainte de și nu punem."
+  ],
+  [
+   "Care propoziție este scrisă corect?",
+   "Pe masă sunt farfurii, pahare și linguri.",
+   [
+    "Pe masă sunt farfurii pahare și linguri.",
+    "Pe masă sunt farfurii, pahare, și linguri.",
+    "Pe masă sunt, farfurii, pahare și linguri."
+   ],
+   "Între lucrurile înșirate punem virgulă, dar înainte de și nu punem."
+  ],
+  [
+   "Care propoziție este scrisă corect?",
+   "În grădină cresc roșii, ardei și castraveți.",
+   [
+    "În grădină cresc roșii ardei și castraveți.",
+    "În grădină cresc roșii, ardei, și castraveți.",
+    "În grădină cresc, roșii, ardei și castraveți."
+   ],
+   "Între lucrurile înșirate punem virgulă, dar înainte de și nu punem."
+  ],
+  [
+   "Câte virgule lipsesc? Am cumpărat mere pere și prune.",
+   "una",
+   [
+    "niciuna",
+    "două",
+    "trei"
+   ],
+   "Corect: Am cumpărat mere, pere și prune."
+  ],
+  [
+   "Câte virgule lipsesc? Am văzut lei tigri și zebre.",
+   "una",
+   [
+    "niciuna",
+    "două",
+    "trei"
+   ],
+   "Corect: Am văzut lei, tigri și zebre."
+  ],
+  [
+   "Câte virgule lipsesc? În penar am creioane pixuri și o riglă.",
+   "una",
+   [
+    "niciuna",
+    "două",
+    "trei"
+   ],
+   "Corect: În penar am creioane, pixuri și o riglă."
+  ],
+  [
+   "Câte virgule lipsesc? Bunica a adus ouă lapte brânză și miere.",
+   "două",
+   [
+    "niciuna",
+    "una",
+    "trei"
+   ],
+   "Corect: Bunica a adus ouă, lapte, brânză și miere."
+  ],
+  [
+   "Câte virgule lipsesc? Pe masă sunt farfurii pahare și linguri.",
+   "una",
+   [
+    "niciuna",
+    "două",
+    "trei"
+   ],
+   "Corect: Pe masă sunt farfurii, pahare și linguri."
+  ],
+  [
+   "Care propoziție este scrisă corect?",
+   "Vino aici, Dan!",
+   [
+    "Vino, aici Dan!",
+    "Vino aici Dan!",
+    "Vino, aici, Dan!"
+   ],
+   "Îl chemăm pe Dan la sfârșit: virgula stă înaintea numelui."
+  ],
+  [
+   "Care propoziție este scrisă corect?",
+   "Te iubesc, mamă!",
+   [
+    "Te, iubesc mamă!",
+    "Te iubesc mamă!",
+    "Te, iubesc, mamă!"
+   ],
+   "Mama e chemată la sfârșit: virgulă înainte."
+  ],
+  [
+   "Care propoziție este scrisă corect?",
+   "Mulțumesc, bunico!",
+   [
+    "Mulțumesc bunico!",
+    "Mulțumesc bunico,",
+    "Mul, țumesc bunico!"
+   ],
+   "Bunica e chemată: virgulă înainte de bunico."
+  ],
+  [
+   "Câte virgule sunt? — Bunico, ce ai în coș? — Am adus ouă, lapte, brânză și miere.",
+   "trei",
+   [
+    "două",
+    "patru",
+    "una"
+   ],
+   "Una după bunico și două între lucrurile din coș."
+  ]
+ ],
+ "greu": [
+  [
+   "Care propoziție este scrisă corect?",
+   "Elena, vino să vezi!",
+   [
+    "Elena vino să vezi!",
+    "Elena vino, să vezi!",
+    "Elena, vino, să vezi!"
+   ],
+   "Chemăm pe cineva: virgula stă imediat după cuvântul cu care chemăm."
+  ],
+  [
+   "Care propoziție este scrisă corect?",
+   "Doamnă învățătoare, pot să ies la tablă?",
+   [
+    "Doamnă învățătoare pot să ies la tablă?",
+    "Doamnă învățătoare pot, să ies la tablă?",
+    "Doamnă învățătoare, pot, să ies la tablă?"
+   ],
+   "Chemăm pe cineva: virgula stă imediat după cuvântul cu care chemăm."
+  ],
+  [
+   "Care propoziție este scrisă corect?",
+   "Matei, ai grijă!",
+   [
+    "Matei ai grijă!",
+    "Matei ai, grijă!",
+    "Matei, ai, grijă!"
+   ],
+   "Chemăm pe cineva: virgula stă imediat după cuvântul cu care chemăm."
+  ],
+  [
+   "Care propoziție este scrisă corect?",
+   "Ilinca, îți place cartea?",
+   [
+    "Ilinca îți place cartea?",
+    "Ilinca îți, place cartea?",
+    "Ilinca, îți, place cartea?"
+   ],
+   "Chemăm pe cineva: virgula stă imediat după cuvântul cu care chemăm."
+  ],
+  [
+   "Care propoziție este scrisă corect?",
+   "Prieteni, haideți la joacă!",
+   [
+    "Prieteni haideți la joacă!",
+    "Prieteni haideți, la joacă!",
+    "Prieteni, haideți, la joacă!"
+   ],
+   "Chemăm pe cineva: virgula stă imediat după cuvântul cu care chemăm."
+  ],
+  [
+   "Care propoziție este scrisă corect?",
+   "Bunicule, spune-mi o poveste!",
+   [
+    "Bunicule spune-mi o poveste!",
+    "Bunicule spune-mi, o poveste!",
+    "Bunicule, spune-mi, o poveste!"
+   ],
+   "Chemăm pe cineva: virgula stă imediat după cuvântul cu care chemăm."
+  ],
+  [
+   "Care propoziție este scrisă corect?",
+   "Surioară, hai afară!",
+   [
+    "Surioară hai afară!",
+    "Surioară hai, afară!",
+    "Surioară, hai, afară!"
+   ],
+   "Chemăm pe cineva: virgula stă imediat după cuvântul cu care chemăm."
+  ],
+  [
+   "Care propoziție este scrisă corect?",
+   "Îmi plac vara, toamna și iarna.",
+   [
+    "Îmi plac vara toamna și iarna.",
+    "Îmi plac vara, toamna, și iarna.",
+    "Îmi plac, vara, toamna și iarna."
+   ],
+   "Între lucrurile înșirate punem virgulă, dar înainte de și nu punem."
+  ],
+  [
+   "Care propoziție este scrisă corect?",
+   "Am pictat cu roșu, galben și albastru.",
+   [
+    "Am pictat cu roșu galben și albastru.",
+    "Am pictat cu roșu, galben, și albastru.",
+    "Am pictat cu, roșu, galben și albastru."
+   ],
+   "Între lucrurile înșirate punem virgulă, dar înainte de și nu punem."
+  ],
+  [
+   "Care propoziție este scrisă corect?",
+   "La fermă sunt vaci, oi, capre și porci.",
+   [
+    "La fermă sunt vaci oi capre și porci.",
+    "La fermă sunt vaci, oi, capre, și porci.",
+    "La fermă sunt, vaci, oi, capre și porci."
+   ],
+   "Între lucrurile înșirate punem virgulă, dar înainte de și nu punem."
+  ],
+  [
+   "Care propoziție este scrisă corect?",
+   "În ghiozdan am cărți, caiete și un penar.",
+   [
+    "În ghiozdan am cărți caiete și un penar.",
+    "În ghiozdan am cărți, caiete, și un penar.",
+    "În ghiozdan am, cărți, caiete și un penar."
+   ],
+   "Între lucrurile înșirate punem virgulă, dar înainte de și nu punem."
+  ],
+  [
+   "Care propoziție este scrisă corect?",
+   "Am mâncat supă, friptură și prăjitură.",
+   [
+    "Am mâncat supă friptură și prăjitură.",
+    "Am mâncat supă, friptură, și prăjitură.",
+    "Am mâncat, supă, friptură și prăjitură."
+   ],
+   "Între lucrurile înșirate punem virgulă, dar înainte de și nu punem."
+  ],
+  [
+   "Care propoziție este scrisă corect?",
+   "Copiii cântă, dansează și râd.",
+   [
+    "Copiii cântă dansează și râd.",
+    "Copiii cântă, dansează, și râd.",
+    "Copiii, cântă, dansează și râd."
+   ],
+   "Între lucrurile înșirate punem virgulă, dar înainte de și nu punem."
+  ],
+  [
+   "Câte virgule lipsesc? În grădină cresc roșii ardei și castraveți.",
+   "una",
+   [
+    "niciuna",
+    "două",
+    "trei"
+   ],
+   "Corect: În grădină cresc roșii, ardei și castraveți."
+  ],
+  [
+   "Câte virgule lipsesc? Îmi plac vara toamna și iarna.",
+   "una",
+   [
+    "niciuna",
+    "două",
+    "trei"
+   ],
+   "Corect: Îmi plac vara, toamna și iarna."
+  ],
+  [
+   "Câte virgule lipsesc? Am pictat cu roșu galben și albastru.",
+   "una",
+   [
+    "niciuna",
+    "două",
+    "trei"
+   ],
+   "Corect: Am pictat cu roșu, galben și albastru."
+  ],
+  [
+   "Câte virgule lipsesc? La fermă sunt vaci oi capre și porci.",
+   "două",
+   [
+    "niciuna",
+    "una",
+    "trei"
+   ],
+   "Corect: La fermă sunt vaci, oi, capre și porci."
+  ],
+  [
+   "Câte virgule lipsesc? În ghiozdan am cărți caiete și un penar.",
+   "una",
+   [
+    "niciuna",
+    "două",
+    "trei"
+   ],
+   "Corect: În ghiozdan am cărți, caiete și un penar."
+  ],
+  [
+   "Câte virgule lipsesc? Am mâncat supă friptură și prăjitură.",
+   "una",
+   [
+    "niciuna",
+    "două",
+    "trei"
+   ],
+   "Corect: Am mâncat supă, friptură și prăjitură."
+  ],
+  [
+   "Câte virgule lipsesc? Copiii cântă dansează și râd.",
+   "una",
+   [
+    "niciuna",
+    "două",
+    "trei"
+   ],
+   "Corect: Copiii cântă, dansează și râd."
+  ],
+  [
+   "Câte virgule lipsesc? Am citit am scris și am desenat.",
+   "una",
+   [
+    "niciuna",
+    "două",
+    "trei"
+   ],
+   "Corect: Am citit, am scris și am desenat."
+  ],
+  [
+   "Câte virgule lipsesc? Luni marți și miercuri merg la înot.",
+   "una",
+   [
+    "niciuna",
+    "două",
+    "trei"
+   ],
+   "Corect: Luni, marți și miercuri merg la înot."
+  ],
+  [
+   "Câte virgule lipsesc? În acvariu sunt pești roșii galbeni și albaștri.",
+   "una",
+   [
+    "niciuna",
+    "două",
+    "trei"
+   ],
+   "Corect: În acvariu sunt pești roșii, galbeni și albaștri."
+  ],
+  [
+   "Câte virgule lipsesc? Iarna ne dăm cu sania cu patinele și cu schiurile.",
+   "una",
+   [
+    "niciuna",
+    "două",
+    "trei"
+   ],
+   "Corect: Iarna ne dăm cu sania, cu patinele și cu schiurile."
+  ],
+  [
+   "Care propoziție este scrisă corect?",
+   "Am citit, am scris și am desenat.",
+   [
+    "Am citit am scris și am desenat.",
+    "Am citit, am scris, și am desenat.",
+    "Am, citit, am scris și am desenat."
+   ],
+   "Între lucrurile înșirate punem virgulă, dar înainte de și nu punem."
+  ],
+  [
+   "Care propoziție este scrisă corect?",
+   "Luni, marți și miercuri merg la înot.",
+   [
+    "Luni marți și miercuri merg la înot.",
+    "Luni, marți, și miercuri merg la înot.",
+    "Luni marți, și miercuri merg la înot."
+   ],
+   "Între lucrurile înșirate punem virgulă, dar înainte de și nu punem."
+  ],
+  [
+   "Care propoziție este scrisă corect?",
+   "În acvariu sunt pești roșii, galbeni și albaștri.",
+   [
+    "În acvariu sunt pești roșii galbeni și albaștri.",
+    "În acvariu sunt pești roșii, galbeni, și albaștri.",
+    "În acvariu sunt pești, roșii, galbeni și albaștri."
+   ],
+   "Între lucrurile înșirate punem virgulă, dar înainte de și nu punem."
+  ],
+  [
+   "Câte virgule lipsesc? Mihai ai adus mere pere și nuci?",
+   "două",
+   [
+    "una",
+    "trei",
+    "patru"
+   ],
+   "Mihai, ai adus mere, pere și nuci?"
+  ],
+  [
+   "Câte virgule lipsesc? Mamă am cumpărat pâine lapte și ouă.",
+   "două",
+   [
+    "una",
+    "trei",
+    "patru"
+   ],
+   "Mamă, am cumpărat pâine, lapte și ouă."
+  ],
+  [
+   "Câte virgule lipsesc? Copii luați caietele creioanele și rigla!",
+   "două",
+   [
+    "una",
+    "trei",
+    "patru"
+   ],
+   "Copii, luați caietele, creioanele și rigla!"
+  ],
+  [
+   "Câte virgule lipsesc? Ana Maria și Dan merg la școală.",
+   "una",
+   [
+    "două",
+    "trei",
+    "niciuna"
+   ],
+   "Ana, Maria și Dan: înșirăm nume, nu chemăm pe nimeni."
+  ],
+  [
+   "Câte virgule lipsesc? Ana vino să vezi!",
+   "una",
+   [
+    "două",
+    "trei",
+    "niciuna"
+   ],
+   "Ana, vino să vezi!"
+  ],
+  [
+   "Câte virgule lipsesc? Ana și Dan se joacă.",
+   "niciuna",
+   [
+    "una",
+    "două",
+    "trei"
+   ],
+   "Sunt doar două nume legate prin și: fără virgulă."
+  ],
+  [
+   "În care propoziție virgula arată că chemăm pe cineva?",
+   "Maria, ai văzut pisica?",
+   [
+    "Maria, Ana și Dan cântă.",
+    "Am mere, pere și prune.",
+    "Am văzut lei, urși și zebre."
+   ],
+   "O chemăm pe Maria: Maria, ai văzut…"
+  ],
+  [
+   "În care propoziție virgula desparte lucruri înșirate?",
+   "Am un câine, o pisică și un papagal.",
+   [
+    "Câine, vino aici!",
+    "Ioana, ce faci?",
+    "Te iubesc, mamă!"
+   ],
+   "Înșirăm animalele."
+  ],
+  [
+   "De ce punem virgulă în: Ana, Maria și Dan cântă?",
+   "înșirăm nume",
+   [
+    "o chemăm pe Ana",
+    "urmează o întrebare",
+    "e sfârșitul propoziției"
+   ],
+   "Aici nu chemăm pe nimeni, ci înșirăm numele copiilor."
+  ],
+  [
+   "De ce punem virgulă în: Ana, vino aici!?",
+   "o chemăm pe Ana",
+   [
+    "înșirăm nume",
+    "urmează și",
+    "e sfârșitul propoziției"
+   ],
+   "Chemăm pe cineva: virgulă după nume."
+  ],
+  [
+   "Care propoziție este scrisă corect?",
+   "Dan, adu mere, pere și nuci!",
+   [
+    "Dan adu mere, pere și nuci!",
+    "Dan, adu mere pere și nuci!",
+    "Dan, adu mere, pere, și nuci!"
+   ],
+   "Virgulă după Dan, între lucruri, dar nu înainte de și."
+  ],
+  [
+   "Care propoziție este scrisă corect?",
+   "Bunico, am cules flori, mure și fragi.",
+   [
+    "Bunico am cules flori, mure și fragi.",
+    "Bunico, am cules flori mure și fragi.",
+    "Bunico, am cules, flori, mure și fragi."
+   ],
+   "Virgulă după bunico și între lucrurile înșirate."
+  ],
+  [
+   "Care propoziție este scrisă corect?",
+   "Copii, aduceți cărți, caiete și creioane!",
+   [
+    "Copii aduceți cărți, caiete și creioane!",
+    "Copii, aduceți cărți caiete și creioane!",
+    "Copii, aduceți cărți, caiete, și creioane!"
+   ],
+   "Chemăm copiii și înșirăm lucrurile."
+  ],
+  [
+   "Care propoziție este scrisă corect?",
+   "Ioana, Mara și Ilinca dansează.",
+   [
+    "Ioana Mara și Ilinca dansează.",
+    "Ioana, Mara, și Ilinca dansează.",
+    "Ioana, Mara și, Ilinca dansează."
+   ],
+   "Înșirăm nume: virgulă între ele, fără virgulă înainte de și."
+  ],
+  [
+   "Ce punem după Ioana? Ioana_ Mara și Ilinca dansează.",
+   "virgulă",
+   [
+    "nimic",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Înșirăm numele fetelor: între ele punem virgulă."
+  ],
+  [
+   "Ce punem după Mara? Ioana, Mara_ și Ilinca dansează.",
+   "nimic",
+   [
+    "virgulă",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Înainte de și nu punem virgulă."
+  ],
+  [
+   "Ce punem înainte de Radu? Hai repede_ Radu!",
+   "virgulă",
+   [
+    "nimic",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Îl chemăm pe Radu la sfârșit: virgula stă înainte."
+  ],
+  [
+   "Ce punem după bunica? Bunica_ mama și tata au venit la serbare.",
+   "virgulă",
+   [
+    "nimic",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Înșirăm persoanele: virgulă între ele."
+  ],
+  [
+   "Câte virgule sunt? Elena, ai adus mere, pere, prune și caise?",
+   "trei",
+   [
+    "două",
+    "patru",
+    "una"
+   ],
+   "După Elena, după mere și după pere."
+  ],
+  [
+   "Câte virgule sunt? Vino repede, Ionuț, că pleacă trenul!",
+   "două",
+   [
+    "una",
+    "trei",
+    "niciuna"
+   ],
+   "Ionuț e chemat în mijloc: virgulă înainte și după."
+  ],
+  [
+   "Ce greșeală are propoziția: Am pisici, câini, și iepuri?",
+   "virgula înainte de și",
+   [
+    "lipsește o virgulă",
+    "lipsește punctul",
+    "nu are greșeli"
+   ],
+   "Înainte de și nu punem virgulă."
+  ],
+  [
+   "Ce greșeală are propoziția: Andrei ai terminat?",
+   "lipsește virgula după Andrei",
+   [
+    "virgula e înainte de și",
+    "lipsește punctul",
+    "nu are greșeli"
+   ],
+   "Îl chemăm pe Andrei: Andrei, ai terminat?"
+  ],
+  [
+   "Ce greșeală are propoziția: Mergem la mare, Ana?",
+   "nu are greșeli",
+   [
+    "lipsește o virgulă",
+    "virgula e greșită",
+    "lipsește și"
+   ],
+   "O chemăm pe Ana la sfârșit: virgula stă înainte. Corect!"
+  ],
+  [
+   "Când numele celui chemat e la sfârșit, virgula stă înaintea lui.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Vino la masă, Ana!"
+  ],
+  [
+   "În Ana și Dan citesc. punem virgulă după Ana.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Între două nume legate prin și nu punem virgulă."
+  ]
+ ]
+}

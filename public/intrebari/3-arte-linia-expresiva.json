@@ -1,0 +1,1803 @@
+{
+ "id": "3-arte-linia-expresiva",
+ "titlu": "Linia expresivă: trasare, hașurare, schițe",
+ "clasa": 3,
+ "materie": "arte",
+ "usor": [
+  [
+   "Cum pare o linie groasă, apăsată?",
+   "puternică",
+   [
+    "delicată și ușoară",
+    "îndepărtată și ștearsă",
+    "invizibilă"
+   ],
+   "Linia groasă, apăsată, pare puternică și apropiată.",
+   "✏️"
+  ],
+  [
+   "Cum pare o linie subțire, ușoară?",
+   "delicată",
+   [
+    "puternică și grea",
+    "foarte apăsată",
+    "groasă și neagră"
+   ],
+   "Linia subțire pare delicată și îndepărtată.",
+   "✏️"
+  ],
+  [
+   "Ce creion lasă linii mai negre și mai moi?",
+   "cel notat cu B",
+   [
+    "cel notat cu H",
+    "creionul colorat alb",
+    "pixul albastru"
+   ],
+   "Creioanele B sunt moi și negre.",
+   "✏️"
+  ],
+  [
+   "Ce creion lasă linii subțiri și deschise?",
+   "cel notat cu H",
+   [
+    "cel notat cu B",
+    "cel notat cu 2B",
+    "cărbunele moale"
+   ],
+   "Creioanele H sunt tari.",
+   "✏️"
+  ],
+  [
+   "Ce creion este mijlociu, nici prea tare, nici prea moale?",
+   "HB",
+   [
+    "2B",
+    "H tare",
+    "cărbunele"
+   ],
+   "HB e la mijloc între H și B.",
+   "✏️"
+  ],
+  [
+   "Ce înseamnă să hașurezi?",
+   "să faci linii dese, alăturate",
+   [
+    "să ștergi tot desenul",
+    "să colorezi cu acuarelă",
+    "să decupezi o formă"
+   ],
+   "Hașura e făcută din linii alăturate.",
+   "✏️"
+  ],
+  [
+   "Ce arătăm cu hașura?",
+   "lumina și umbra",
+   [
+    "doar titlul",
+    "mirosul",
+    "sunetul"
+   ],
+   "Hașurile arată unde e umbră.",
+   "🌗"
+  ],
+  [
+   "Unde punem hașurile cele mai dese?",
+   "în umbră",
+   [
+    "în lumină",
+    "pe fundalul alb",
+    "nicăieri"
+   ],
+   "Umbra e partea cea mai închisă.",
+   "🌑"
+  ],
+  [
+   "Unde lăsăm hârtia aproape albă?",
+   "unde cade lumina",
+   [
+    "în umbra cea mai adâncă",
+    "sub obiect, pe masă",
+    "pe conturul din umbră"
+   ],
+   "Lumina o arătăm lăsând hârtia albă.",
+   "💡"
+  ],
+  [
+   "Ce facem cu liniile în umbra cea mai adâncă?",
+   "le încrucișăm",
+   [
+    "le ștergem",
+    "le rărim",
+    "le colorăm cu galben"
+   ],
+   "Hașura încrucișată face umbra adâncă.",
+   "#️⃣"
+  ],
+  [
+   "Mărul este luminat din stânga. Unde va fi umbra lui?",
+   "în dreapta",
+   [
+    "în stânga",
+    "deasupra",
+    "nu are umbră"
+   ],
+   "Umbra e în partea opusă luminii.",
+   "🍎"
+  ],
+  [
+   "Ce este o schiță?",
+   "un desen rapid",
+   [
+    "un tablou terminat",
+    "o fotografie",
+    "o sculptură"
+   ],
+   "Schița prinde repede o idee.",
+   "📓"
+  ],
+  [
+   "Cu ce începem o schiță?",
+   "cu formele mari, ușor",
+   [
+    "cu detaliile mici",
+    "cu radiera",
+    "cu umbra cea mai neagră"
+   ],
+   "Întâi formele mari, trasate ușor.",
+   "⭕"
+  ],
+  [
+   "Cine face schițe înainte de a picta un tablou?",
+   "pictorii",
+   [
+    "bucătarii",
+    "șoferii",
+    "poștașii"
+   ],
+   "Pictorii fac schițe ca să-și pregătească tabloul.",
+   "🎨"
+  ],
+  [
+   "Cine face schițe înainte de a desena o casă?",
+   "arhitecții",
+   [
+    "pescarii",
+    "fotbaliștii",
+    "brutarii"
+   ],
+   "Arhitecții schițează clădirile.",
+   "🏛️"
+  ],
+  [
+   "Ce formă folosim pentru capul pisicii, în schiță?",
+   "un cerc",
+   [
+    "un triunghi ascuțit",
+    "o linie frântă",
+    "un pătrat mare"
+   ],
+   "Capul e rotund, deci începem cu un cerc.",
+   "🐈"
+  ],
+  [
+   "Ce formă folosim pentru corpul pisicii, în schiță?",
+   "un oval",
+   [
+    "o stea",
+    "o linie dreaptă",
+    "un romb mic"
+   ],
+   "Corpul alungit seamănă cu un oval.",
+   "🐈"
+  ],
+  [
+   "Ce unealtă folosim pentru linia expresivă?",
+   "creionul",
+   [
+    "foarfeca",
+    "lipiciul",
+    "rigla de lemn"
+   ],
+   "Cu creionul trasăm linii groase sau subțiri.",
+   "✏️"
+  ],
+  [
+   "Ce schimbă linia expresivă?",
+   "grosimea și apăsarea",
+   [
+    "culoarea hârtiei",
+    "mărimea foii",
+    "forma mesei"
+   ],
+   "Linia expresivă e mai groasă sau mai subțire.",
+   "✏️"
+  ],
+  [
+   "Ce face hașura pe un măr?",
+   "îl face să pară rotund",
+   [
+    "îl face plat",
+    "îl face mai mic",
+    "îl face să dispară"
+   ],
+   "Umbra dă volum mărului.",
+   "🍎"
+  ],
+  [
+   "Unde mai apare umbra mărului?",
+   "pe masă, lângă măr",
+   [
+    "pe cer",
+    "în altă cameră",
+    "nicăieri"
+   ],
+   "Mărul își aruncă umbra pe masă.",
+   "🍎"
+  ],
+  [
+   "Schița se face încet, timp de o lună.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Schița e un desen rapid.",
+   "📓"
+  ],
+  [
+   "Creionul B este moale.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "B lasă linii negre, catifelate.",
+   "✏️"
+  ],
+  [
+   "Creionul H lasă linii foarte negre.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "H e tare și lasă linii deschise.",
+   "✏️"
+  ],
+  [
+   "La început, liniile schiței se trasează…",
+   "ușor",
+   [
+    "foarte apăsat",
+    "cu pixul",
+    "cu markerul"
+   ],
+   "Liniile ușoare se pot potrivi apoi.",
+   "✏️"
+  ],
+  [
+   "La urmă, în schiță, apăsăm…",
+   "conturul bun",
+   [
+    "toate liniile greșite",
+    "radiera",
+    "foaia"
+   ],
+   "Conturul bun se întărește la sfârșit.",
+   "✏️"
+  ],
+  [
+   "Ce linie e mai apropiată de privitor?",
+   "linia groasă",
+   [
+    "linia subțire",
+    "linia ștearsă",
+    "linia punctată pal"
+   ],
+   "Linia groasă pare aproape.",
+   "✏️"
+  ],
+  [
+   "Ce linie pare mai departe?",
+   "linia subțire, ușoară",
+   [
+    "linia groasă, apăsată",
+    "linia neagră",
+    "linia dublă, apăsată"
+   ],
+   "Liniile subțiri par îndepărtate.",
+   "✏️"
+  ],
+  [
+   "Ce linie e făcută din puncte?",
+   "linia punctată",
+   [
+    "linia dreaptă continuă",
+    "linia frântă",
+    "linia curbă groasă"
+   ],
+   "Punctele alăturate fac o linie punctată.",
+   "⋯"
+  ],
+  [
+   "Ce fel de linie are colțuri, ca un fulger?",
+   "frântă",
+   [
+    "curbă",
+    "dreaptă",
+    "ondulată"
+   ],
+   "Linia frântă are colțuri.",
+   "⚡"
+  ],
+  [
+   "Ce fel de linie e ca un val?",
+   "curbă",
+   [
+    "frântă",
+    "dreaptă",
+    "în zigzag"
+   ],
+   "Valul e o linie curbă.",
+   "🌊"
+  ],
+  [
+   "Ce fel de linie e ca o riglă?",
+   "dreaptă",
+   [
+    "curbă",
+    "spirală",
+    "ondulată"
+   ],
+   "Linia dreaptă nu se îndoaie.",
+   "📏"
+  ],
+  [
+   "Ce faci cu liniile ușoare de la începutul schiței?",
+   "le lași sub desen",
+   [
+    "le ștergi pe toate",
+    "le tai cu foarfeca",
+    "le colorezi cu roșu"
+   ],
+   "Ele arată drumul mâinii.",
+   "✏️"
+  ],
+  [
+   "Hașura cu linii curbe urmează…",
+   "forma obiectului",
+   [
+    "marginea foii",
+    "liniile caietului",
+    "direcția vântului"
+   ],
+   "Liniile curbe arată rotunjimea.",
+   "🍎"
+  ],
+  [
+   "Partea din umbră a conturului o trasăm…",
+   "mai apăsat",
+   [
+    "mai ușor",
+    "deloc",
+    "cu galben"
+   ],
+   "Umbra se arată cu linie mai apăsată.",
+   "✏️"
+  ],
+  [
+   "Partea luminată a conturului o trasăm…",
+   "mai ușor",
+   [
+    "mai apăsat",
+    "cu negru gros",
+    "de trei ori"
+   ],
+   "Lumina se arată cu linie ușoară.",
+   "✏️"
+  ],
+  [
+   "Ce e „2B”?",
+   "un creion moale",
+   [
+    "un creion foarte tare",
+    "o radieră",
+    "o pensulă"
+   ],
+   "2B e moale și negru.",
+   "✏️"
+  ],
+  [
+   "Ce elemente de limbaj plastic folosim la desen?",
+   "punctul, linia, forma",
+   [
+    "sunetul, mirosul",
+    "gustul, auzul",
+    "vântul, ploaia"
+   ],
+   "Desenul se face cu punct, linie, formă.",
+   "✏️"
+  ],
+  [
+   "Câți pași are o schiță, după lecție?",
+   "3",
+   [
+    "1",
+    "7",
+    "10"
+   ],
+   "Forme mari, potrivire, contur și umbre.",
+   "3️⃣"
+  ],
+  [
+   "Hașurile dese fac o zonă mai…",
+   "închisă",
+   [
+    "deschisă",
+    "albă",
+    "lucioasă"
+   ],
+   "Cu cât liniile sunt mai dese, cu atât e mai închis.",
+   "🌑"
+  ],
+  [
+   "Hașurile rare fac o zonă mai…",
+   "deschisă",
+   [
+    "neagră",
+    "închisă",
+    "adâncă"
+   ],
+   "Liniile rare lasă mult alb.",
+   "🌤️"
+  ],
+  [
+   "Ce dă viață unui contur?",
+   "grosimea care se schimbă",
+   [
+    "aceeași grosime peste tot",
+    "linia ștearsă",
+    "conturul lipsă"
+   ],
+   "Contur mai gros în umbră, mai subțire în lumină.",
+   "✏️"
+  ],
+  [
+   "Unde își țin pictorii schițele?",
+   "în caietul de schițe",
+   [
+    "în frigider",
+    "în acvariu",
+    "în cutia poștală"
+   ],
+   "Caietul de schițe e pentru desene rapide.",
+   "📓"
+  ],
+  [
+   "Ce simțim când hașurăm după rotunjimea mărului?",
+   "volumul",
+   [
+    "mirosul",
+    "gustul",
+    "sunetul"
+   ],
+   "Liniile care urmează forma arată volumul.",
+   "🍎"
+  ],
+  [
+   "O minge desenată cu hașuri pare…",
+   "rotundă",
+   [
+    "plată",
+    "pătrată",
+    "transparentă"
+   ],
+   "Umbra dă impresia de volum.",
+   "⚽"
+  ],
+  [
+   "Lumina vine de sus. Unde e umbra?",
+   "jos",
+   [
+    "sus",
+    "peste tot",
+    "nicăieri"
+   ],
+   "Umbra e opusă luminii.",
+   "💡"
+  ],
+  [
+   "Pentru un fir de păr delicat folosim linie…",
+   "subțire",
+   [
+    "foarte groasă",
+    "apăsată, neagră",
+    "dublă"
+   ],
+   "Ce e delicat, desenăm subțire.",
+   "✏️"
+  ],
+  [
+   "Pentru trunchiul unui stejar puternic folosim linie…",
+   "groasă",
+   [
+    "foarte subțire",
+    "punctată, palidă",
+    "ștearsă"
+   ],
+   "Ce e puternic, desenăm gros.",
+   "🌳"
+  ],
+  [
+   "Hașura încrucișată arată umbra cea mai adâncă.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Liniile încrucișate închid cel mai mult.",
+   "#️⃣"
+  ],
+  [
+   "Cu același creion putem face și lumină, și umbră.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Contează cum apăsăm și cât de des hașurăm.",
+   "✏️"
+  ],
+  [
+   "Ce schimbi ca linia să fie mai închisă?",
+   "apeși mai tare",
+   [
+    "apeși mai ușor",
+    "ții creionul în aer",
+    "folosești radiera"
+   ],
+   "Apăsarea face linia mai închisă.",
+   "✏️"
+  ],
+  [
+   "Ce schimbi ca linia să fie mai deschisă?",
+   "apeși mai ușor",
+   [
+    "apeși mai tare",
+    "folosești 2B",
+    "trasezi de zece ori"
+   ],
+   "Apăsarea ușoară lasă linie deschisă.",
+   "✏️"
+  ],
+  [
+   "Ce faci prima dată când schițezi o cană?",
+   "trasezi ușor forma mare",
+   [
+    "desenezi florile de pe ea",
+    "apeși conturul negru",
+    "ștergi foaia"
+   ],
+   "Începem cu formele mari.",
+   "☕"
+  ],
+  [
+   "Schița prinde…",
+   "o idee, repede",
+   [
+    "toate detaliile, încet",
+    "un sunet",
+    "un miros"
+   ],
+   "Schița e un desen rapid pentru o idee.",
+   "💡"
+  ],
+  [
+   "Unde cade lumina pe măr, hârtia rămâne…",
+   "aproape albă",
+   [
+    "neagră",
+    "hașurată încrucișat",
+    "roșie"
+   ],
+   "Lumina = alb.",
+   "🍎"
+  ]
+ ],
+ "normal": [
+  [
+   "Desenezi un munte departe și un copac aproape. Cum trasezi muntele?",
+   "cu linie subțire, ușoară",
+   [
+    "cu linie groasă, foarte apăsată",
+    "cu cel mai negru creion",
+    "cu hașură încrucișată"
+   ],
+   "Ce e departe pare subțire și delicat.",
+   "⛰️"
+  ],
+  [
+   "Desenezi un copac în față. Cum îl trasezi?",
+   "mai gros, mai apăsat",
+   [
+    "foarte subțire, abia vizibil",
+    "cu creionul cel mai tare, H",
+    "doar cu linii punctate"
+   ],
+   "Ce e aproape pare puternic.",
+   "🌳"
+  ],
+  [
+   "Vrei o umbră neagră, catifelată. Ce creion alegi?",
+   "2B",
+   [
+    "H",
+    "HB",
+    "creion alb"
+   ],
+   "2B e moale și negru.",
+   "✏️"
+  ],
+  [
+   "Vrei linii fine pentru un plan de casă. Ce creion alegi?",
+   "H",
+   [
+    "2B",
+    "cărbune",
+    "creion cerat negru"
+   ],
+   "H lasă linii subțiri, deschise.",
+   "📐"
+  ],
+  [
+   "Ordonează creioanele de la cel mai tare la cel mai moale:",
+   "H, HB, 2B",
+   [
+    "2B, HB, H",
+    "HB, 2B, H",
+    "2B, H, HB"
+   ],
+   "H e tare, HB mijlociu, 2B moale.",
+   "✏️"
+  ],
+  [
+   "Ordonează hașura de la lumină la umbră:",
+   "alb, linii rare, linii încrucișate",
+   [
+    "linii încrucișate, alb, linii rare",
+    "linii rare, alb, linii încrucișate",
+    "linii dese, linii rare, linii încrucișate"
+   ],
+   "Lumina e albă, umbra e încrucișată.",
+   "🌗"
+  ],
+  [
+   "Lumina vine din dreapta. Unde hașurezi mai des pe minge?",
+   "în stânga",
+   [
+    "în dreapta",
+    "în mijloc",
+    "pe tot cercul la fel"
+   ],
+   "Umbra e în partea opusă luminii.",
+   "⚽"
+  ],
+  [
+   "Lumina vine din stânga. Încotro cade umbra pe masă?",
+   "spre dreapta",
+   [
+    "spre stânga",
+    "în sus, spre lampă",
+    "sub lampă"
+   ],
+   "Umbra purtată pleacă în partea opusă.",
+   "💡"
+  ],
+  [
+   "De ce un măr hașurat pare rotund, nu plat?",
+   "lumina și umbra arată volumul",
+   [
+    "e desenat cu roșu aprins și verde",
+    "are o codiță",
+    "e mic"
+   ],
+   "Trecerea de la lumină la umbră dă volum.",
+   "🍎"
+  ],
+  [
+   "Ce linii de hașură folosești ca să arăți rotunjimea unei mingi?",
+   "curbe, după formă",
+   [
+    "drepte, verticale",
+    "frânte, în zigzag",
+    "doar puncte mari"
+   ],
+   "Liniile care urmează forma arată volumul.",
+   "⚽"
+  ],
+  [
+   "Care e pasul al doilea într-o schiță?",
+   "potrivim mărimea și locul",
+   [
+    "apăsăm conturul final",
+    "trasăm formele mari",
+    "ștergem tot"
+   ],
+   "Pasul 1: forme mari; pasul 2: potrivim; pasul 3: contur și umbre.",
+   "2️⃣"
+  ],
+  [
+   "Care e ultimul pas în schiță?",
+   "conturul apăsat și umbrele",
+   [
+    "formele mari, ușor",
+    "potrivirea formelor",
+    "alegerea foii"
+   ],
+   "La urmă apăsăm conturul bun și hașurăm.",
+   "3️⃣"
+  ],
+  [
+   "De ce nu ștergem fiecare linie greșită din schiță?",
+   "fac schița vie",
+   [
+    "radiera e interzisă la ora de desen",
+    "foaia se rupe mereu",
+    "creionul nu se șterge"
+   ],
+   "Liniile de început arată drumul mâinii.",
+   "✏️"
+  ],
+  [
+   "Cu ce forme începi schița unei case?",
+   "dreptunghi și triunghi",
+   [
+    "cerc și oval",
+    "spirală și stea",
+    "doar puncte"
+   ],
+   "Corpul casei e dreptunghi, acoperișul triunghi.",
+   "🏠"
+  ],
+  [
+   "Cu ce forme începi schița unui om de zăpadă?",
+   "cercuri",
+   [
+    "triunghiuri",
+    "linii frânte",
+    "pătrate"
+   ],
+   "Omul de zăpadă e făcut din bulgări rotunzi.",
+   "⛄"
+  ],
+  [
+   "Cu ce forme începi schița unei cărți închise?",
+   "un dreptunghi",
+   [
+    "un cerc",
+    "un oval",
+    "o spirală"
+   ],
+   "Cartea are formă de dreptunghi.",
+   "📕"
+  ],
+  [
+   "Ce face o linie care se îngroașă și se subțiază?",
+   "pare vie, în mișcare",
+   [
+    "pare moartă, rigidă, fără mișcare",
+    "dispare complet",
+    "rămâne la fel"
+   ],
+   "Linia expresivă își schimbă grosimea.",
+   "✏️"
+  ],
+  [
+   "Ce simți la o linie groasă, neagră, apăsată?",
+   "putere",
+   [
+    "delicatețe",
+    "ușurință",
+    "depărtare"
+   ],
+   "Linia apăsată transmite forță.",
+   "💪"
+  ],
+  [
+   "Ce simți la o linie fină, ușoară, ca un fir?",
+   "delicatețe",
+   [
+    "putere",
+    "greutate",
+    "apropiere"
+   ],
+   "Linia fină e gingașă.",
+   "🪶"
+  ],
+  [
+   "Unde trasezi mai apăsat conturul unei cani luminate din stânga?",
+   "pe partea dreaptă",
+   [
+    "pe partea stângă",
+    "nicăieri",
+    "doar sus"
+   ],
+   "Partea din umbră e cea din dreapta.",
+   "☕"
+  ],
+  [
+   "Ce creion te ajută să faci o schiță ușoară, la început?",
+   "unul tare, ca HB sau H",
+   [
+    "cel mai moale creion, 6B, apăsat",
+    "un marker negru",
+    "pixul cu gel"
+   ],
+   "Liniile ușoare se fac mai bine cu un creion mai tare.",
+   "✏️"
+  ],
+  [
+   "Cum faci o zonă de semiumbră?",
+   "linii paralele, rare",
+   [
+    "hârtie albă, fără linii",
+    "linii încrucișate foarte dese",
+    "o pată de cerneală"
+   ],
+   "Semiumbra e între lumină și umbră.",
+   "🌗"
+  ],
+  [
+   "Care desen arată umbra cea mai adâncă?",
+   "liniile încrucișate dese",
+   [
+    "liniile rare, paralele",
+    "hârtia albă",
+    "un singur punct"
+   ],
+   "Încrucișarea închide cel mai mult.",
+   "#️⃣"
+  ],
+  [
+   "Ce face un pictor cu o schiță?",
+   "își pregătește tabloul",
+   [
+    "o vinde în loc de tablou mereu",
+    "o aruncă înainte să o vadă",
+    "o colorează doar cu negru"
+   ],
+   "Schița e un pas înainte de lucrarea finală.",
+   "🎨"
+  ],
+  [
+   "Cât timp poate dura o schiță a pisicii?",
+   "câteva minute",
+   [
+    "câteva luni",
+    "un an",
+    "o săptămână întreagă"
+   ],
+   "Schița e rapidă.",
+   "🐈"
+  ],
+  [
+   "Ce e greșit: „Schița începe cu detaliile mici”?",
+   "începe cu formele mari",
+   [
+    "începe cu radiera",
+    "începe cu umbrele negre",
+    "începe cu semnătura"
+   ],
+   "Detaliile vin la urmă.",
+   "⭕"
+  ],
+  [
+   "Ce e adevărat despre creionul B?",
+   "lasă linii negre",
+   [
+    "e cel mai tare creion",
+    "lasă linii foarte deschise",
+    "nu se poate șterge"
+   ],
+   "B vine de la moale și negru.",
+   "✏️"
+  ],
+  [
+   "Ce e adevărat despre creionul H?",
+   "e tare",
+   [
+    "e moale și lasă linii negre",
+    "e cea mai moale mină",
+    "e o pensulă"
+   ],
+   "H înseamnă tare.",
+   "✏️"
+  ],
+  [
+   "Ce arată hașura pe masă, lângă măr?",
+   "umbra purtată",
+   [
+    "lumina mărului",
+    "codița",
+    "culoarea roșie"
+   ],
+   "Mărul aruncă umbră pe masă.",
+   "🍎"
+  ],
+  [
+   "De ce trasăm la început ușor?",
+   "ca să putem corecta",
+   [
+    "ca să rupem foaia",
+    "ca să nu se vadă nimic",
+    "ca să terminăm mai târziu"
+   ],
+   "Liniile ușoare se pot potrivi.",
+   "✏️"
+  ],
+  [
+   "Ce linie folosești pentru valurile liniștite ale unui lac?",
+   "curbă, subțire",
+   [
+    "frântă, groasă",
+    "dreaptă, apăsată",
+    "încrucișată"
+   ],
+   "Lacul liniștit are linii curbe, ușoare.",
+   "🌊"
+  ],
+  [
+   "Ce linie folosești pentru un fulger?",
+   "frântă, apăsată",
+   [
+    "curbă, delicată",
+    "punctată, palidă",
+    "spirală subțire"
+   ],
+   "Fulgerul are colțuri și forță.",
+   "⚡"
+  ],
+  [
+   "Ce linie folosești pentru fumul care se ridică ușor?",
+   "curbă, subțire",
+   [
+    "frântă, groasă",
+    "dreaptă, apăsată",
+    "încrucișată"
+   ],
+   "Fumul e delicat și ondulat.",
+   "💨"
+  ],
+  [
+   "Ce linie folosești pentru marginea unui bloc înalt?",
+   "dreaptă",
+   [
+    "ondulată",
+    "spirală",
+    "în zigzag mărunt"
+   ],
+   "Clădirile au muchii drepte.",
+   "🏢"
+  ],
+  [
+   "Cum arăți că un câine aleargă, într-o schiță rapidă?",
+   "câteva linii de mișcare",
+   [
+    "îl desenezi nemișcat, cu detalii",
+    "îl ștergi",
+    "îl colorezi gri"
+   ],
+   "Liniile rapide sugerează mișcarea.",
+   "🐕"
+  ],
+  [
+   "Ce hașurezi la un ou luminat de sus?",
+   "partea de jos",
+   [
+    "partea de sus",
+    "nimic",
+    "doar conturul de sus"
+   ],
+   "Umbra e jos, opus luminii.",
+   "🥚"
+  ],
+  [
+   "Care e intrusul: H, HB, 2B, …",
+   "acuarelă",
+   [
+    "4B",
+    "6B",
+    "2H"
+   ],
+   "Acuarela e vopsea, nu creion.",
+   "🎨"
+  ],
+  [
+   "Care e intrusul: hașură, schiță, contur, …",
+   "lipici",
+   [
+    "linie",
+    "punct",
+    "umbră"
+   ],
+   "Lipiciul nu e element de desen.",
+   "🧴"
+  ],
+  [
+   "Ce faci dacă umbra mărului e prea deschisă?",
+   "hașurezi mai des",
+   [
+    "ștergi toată umbra",
+    "rărești liniile",
+    "o lași albă"
+   ],
+   "Liniile dese închid umbra.",
+   "🍎"
+  ],
+  [
+   "Ce faci dacă partea luminată e prea închisă?",
+   "o deschizi cu radiera",
+   [
+    "mai adaugi hașuri",
+    "o înnegrești",
+    "încrucișezi liniile"
+   ],
+   "Lumina trebuie să rămână deschisă.",
+   "🧽"
+  ],
+  [
+   "Ce desen e o schiță?",
+   "o pisică din cercuri, rapidă",
+   [
+    "un tablou în ulei, terminat",
+    "o fotografie color",
+    "o statuie din bronz"
+   ],
+   "Schița e rapidă, cu forme simple.",
+   "🐈"
+  ],
+  [
+   "Contur gros peste tot, la fel. Ce efect are?",
+   "desenul pare plat",
+   [
+    "desenul prinde viață",
+    "obiectul pare rotund",
+    "apare lumina"
+   ],
+   "Grosimea variată dă viață.",
+   "✏️"
+  ],
+  [
+   "Ce creion e potrivit pentru umbra adâncă a unei peșteri?",
+   "un creion moale, B",
+   [
+    "un creion tare, H",
+    "un creion colorat galben",
+    "o cretă albă"
+   ],
+   "B dă negru intens.",
+   "🕳️"
+  ],
+  [
+   "Ce e o hașură paralelă?",
+   "linii alăturate, în aceeași direcție",
+   [
+    "linii care se încrucișează",
+    "o pată",
+    "un cerc"
+   ],
+   "Liniile paralele nu se ating.",
+   "🟰"
+  ],
+  [
+   "Ce e o hașură încrucișată?",
+   "linii care se taie unele pe altele",
+   [
+    "linii doar verticale, care nu se ating",
+    "un singur punct",
+    "hârtie albă"
+   ],
+   "Se încrucișează două direcții.",
+   "#️⃣"
+  ],
+  [
+   "Pe care parte a unei cani luminate din dreapta e umbra?",
+   "pe stânga",
+   [
+    "pe dreapta",
+    "pe fundul canei doar",
+    "nicăieri"
+   ],
+   "Umbra e opusă luminii.",
+   "☕"
+  ],
+  [
+   "Ce schițe face un arhitect?",
+   "schițe de clădiri",
+   [
+    "schițe de rochii",
+    "schițe de prăjituri",
+    "schițe de melodii"
+   ],
+   "Arhitectul proiectează case.",
+   "🏛️"
+  ],
+  [
+   "Ce faci ca o linie să pară că se depărtează?",
+   "o subțiezi treptat",
+   [
+    "o îngroși treptat",
+    "o faci mai neagră",
+    "o încrucișezi"
+   ],
+   "Linia care se subțiază pare că pleacă departe.",
+   "➖"
+  ],
+  [
+   "O linie groasă pare mai aproape decât una subțire.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Grosimea sugerează apropierea.",
+   "✏️"
+  ],
+  [
+   "Hașurile se pun doar în partea luminată.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Hașurăm umbra; lumina rămâne albă.",
+   "🌗"
+  ],
+  [
+   "Schița are mereu toate detaliile.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Schița e rapidă, fără multe detalii.",
+   "📓"
+  ],
+  [
+   "Liniile rapide de schiță arată mișcarea mâinii.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Ele fac schița vie.",
+   "✋"
+  ],
+  [
+   "Ce faci după ce ai trasat ușor formele mari?",
+   "le potrivești mărimea și locul",
+   [
+    "apeși toate liniile cât mai tare",
+    "arunci foaia",
+    "colorezi fondul cu negru"
+   ],
+   "Al doilea pas e potrivirea.",
+   "📏"
+  ],
+  [
+   "Ce obiect desenat cu hașuri curbe pare cel mai rotund?",
+   "o minge",
+   [
+    "o carte",
+    "o riglă",
+    "o ușă"
+   ],
+   "Mingea e rotundă; hașura curbă o arată.",
+   "⚽"
+  ],
+  [
+   "Pentru aripa unui fluture, alegi linie…",
+   "fină, delicată",
+   [
+    "groasă, apăsată",
+    "frântă, neagră",
+    "încrucișată, densă"
+   ],
+   "Aripa e ușoară.",
+   "🦋"
+  ]
+ ],
+ "greu": [
+  [
+   "Desenezi doi copaci: unul aproape, unul departe. Ce faci?",
+   "aproape gros, departe subțire",
+   [
+    "amândoi la fel de groși",
+    "aproape subțire, departe gros",
+    "amândoi cu hașură încrucișată"
+   ],
+   "Grosimea arată distanța.",
+   "🌳"
+  ],
+  [
+   "Lampa e în dreapta sus. Unde e umbra cea mai închisă pe minge?",
+   "jos, în stânga",
+   [
+    "sus, în dreapta",
+    "chiar în mijloc",
+    "sus, în stânga"
+   ],
+   "Umbra e opusă luminii.",
+   "💡"
+  ],
+  [
+   "Lampa e în stânga. Unde cade umbra mărului pe masă?",
+   "în dreapta mărului",
+   [
+    "în stânga mărului",
+    "deasupra mărului",
+    "sub lampă"
+   ],
+   "Umbra purtată pleacă de la lumină.",
+   "🍎"
+  ],
+  [
+   "Pe un desen, umbra mărului e în stânga. De unde vine lumina?",
+   "din dreapta",
+   [
+    "din stânga",
+    "de jos",
+    "din spatele privitorului, egal"
+   ],
+   "Lumina e opusă umbrei.",
+   "🍎"
+  ],
+  [
+   "Ai doar un creion HB. Cum obții o umbră mai închisă?",
+   "apeși mai tare și încrucișezi",
+   [
+    "apeși mai ușor",
+    "rărești liniile",
+    "lași hârtia albă"
+   ],
+   "Apăsarea și încrucișarea închid tonul.",
+   "✏️"
+  ],
+  [
+   "Ai doar un creion 2B. Cum obții o linie deschisă?",
+   "apeși foarte ușor",
+   [
+    "apeși foarte tare",
+    "încrucișezi liniile",
+    "treci de trei ori"
+   ],
+   "Și cu B poți face linii ușoare, cu apăsare mică.",
+   "✏️"
+  ],
+  [
+   "Ce greșeală a făcut Vlad: a hașurat dens partea luminată a mărului?",
+   "a pus umbra unde e lumină",
+   [
+    "a folosit creion",
+    "a desenat un măr",
+    "a făcut schiță"
+   ],
+   "Partea luminată rămâne aproape albă.",
+   "🍎"
+  ],
+  [
+   "Ana desenează o cană. Contur la fel de gros peste tot. Ce o sfătuiești?",
+   "mai gros în umbră, mai fin în lumină",
+   [
+    "mai gros peste tot, cu marker negru",
+    "fără contur deloc",
+    "contur doar cu galben"
+   ],
+   "Grosimea variată dă viață.",
+   "☕"
+  ],
+  [
+   "De ce arhitectul face mai întâi o schiță, nu direct planul final?",
+   "ca să-și verifice ideea repede",
+   [
+    "ca să consume cât mai mult timp",
+    "ca să nu deseneze deloc",
+    "ca să-l vândă"
+   ],
+   "Schița e un pas rapid de gândire.",
+   "🏛️"
+  ],
+  [
+   "Ordinea corectă a unei schițe de pisică:",
+   "cerc și oval, potrivire, contur",
+   [
+    "mustăți, cerc, oval",
+    "contur, mustăți, cerc",
+    "umbre, contur, cerc"
+   ],
+   "Forme mari, potrivire, apoi contur și umbre.",
+   "🐈"
+  ],
+  [
+   "Care desen are cea mai multă profunzime?",
+   "munți fini, copac gros în față",
+   [
+    "totul cu aceeași linie groasă, apăsată",
+    "totul cu linie subțire",
+    "munți groși în față"
+   ],
+   "Linia variată arată planurile.",
+   "🏞️"
+  ],
+  [
+   "Ce fel de hașură alegi pentru o cutie pătrată?",
+   "linii drepte, după fețele cutiei",
+   [
+    "linii curbe, ca la minge",
+    "spirale",
+    "puncte mari, așezate la întâmplare"
+   ],
+   "Hașura urmează forma.",
+   "📦"
+  ],
+  [
+   "Ce fel de hașură alegi pentru o pară?",
+   "linii curbe, după rotunjime",
+   [
+    "linii drepte, verticale, egale",
+    "zigzag ascuțit",
+    "fără hașură"
+   ],
+   "Para e rotunjită.",
+   "🍐"
+  ],
+  [
+   "Trei zone: lumină, semiumbră, umbră. Ce pui în semiumbră?",
+   "linii paralele rare",
+   [
+    "hârtie albă",
+    "linii încrucișate dese",
+    "un contur negru gros"
+   ],
+   "Semiumbra e între alb și încrucișat.",
+   "🌗"
+  ],
+  [
+   "De ce un desen cu toate liniile egale pare „rece”?",
+   "nu are expresie",
+   [
+    "e prea colorat",
+    "are prea multă umbră",
+    "e prea rotund"
+   ],
+   "Linia expresivă variază.",
+   "✏️"
+  ],
+  [
+   "Care creion dintre acestea e cel mai moale?",
+   "4B",
+   [
+    "2B",
+    "HB",
+    "H"
+   ],
+   "Cu cât numărul de dinaintea lui B e mai mare, cu atât e mai moale.",
+   "✏️"
+  ],
+  [
+   "Care creion e cel mai tare?",
+   "2H",
+   [
+    "H",
+    "HB",
+    "B"
+   ],
+   "Cu cât numărul de dinaintea lui H e mai mare, cu atât e mai tare.",
+   "✏️"
+  ],
+  [
+   "Vrei să schițezi un cal în fugă. Ce linii alegi?",
+   "rapide, ușoare, curbe",
+   [
+    "lente, egale, drepte",
+    "doar puncte",
+    "groase și încrucișate"
+   ],
+   "Liniile rapide sugerează mișcarea.",
+   "🐎"
+  ],
+  [
+   "De ce liniile ușoare din schiță nu se șterg toate?",
+   "arată căutarea formei",
+   [
+    "sunt foarte greu de șters cu radiera",
+    "e interzis",
+    "nu se văd"
+   ],
+   "Ele fac schița vie.",
+   "✏️"
+  ],
+  [
+   "Desenezi o păpădie. Ce linie alegi pentru puful ei?",
+   "subțire, delicată",
+   [
+    "groasă, neagră",
+    "dreaptă, apăsată",
+    "încrucișată, densă"
+   ],
+   "Puful e foarte ușor.",
+   "🌼"
+  ],
+  [
+   "Desenezi o stâncă grea. Ce linie alegi?",
+   "groasă, apăsată, frântă",
+   [
+    "subțire, curbă, ușoară, ca un fir",
+    "punctată, palidă",
+    "spirală fină"
+   ],
+   "Stânca e grea și colțuroasă.",
+   "🪨"
+  ],
+  [
+   "Unde e umbra pe fața unui om luminat din stânga?",
+   "pe partea dreaptă a feței",
+   [
+    "pe partea stângă",
+    "pe frunte, egal",
+    "nicăieri"
+   ],
+   "Umbra e opusă sursei de lumină.",
+   "🙂"
+  ],
+  [
+   "Un desen are hârtie albă sus, linii dese jos. De unde vine lumina?",
+   "de sus",
+   [
+    "de jos",
+    "din stânga, jos",
+    "din spate, jos"
+   ],
+   "Partea albă e cea luminată.",
+   "☀️"
+  ],
+  [
+   "Ce schimbi dacă umbra mingii nu pare rotundă?",
+   "hașurezi curb, după formă",
+   [
+    "hașurezi drept, vertical",
+    "ștergi toată umbra",
+    "îngroși conturul peste tot"
+   ],
+   "Hașura curbă arată volumul.",
+   "⚽"
+  ],
+  [
+   "Ce rol are umbra purtată pe masă?",
+   "așază obiectul pe masă",
+   [
+    "face obiectul să zboare",
+    "colorează obiectul",
+    "șterge conturul"
+   ],
+   "Fără ea, obiectul pare că plutește.",
+   "🍎"
+  ],
+  [
+   "Ce e mai potrivit pentru o schiță în parc?",
+   "creion și caiet de schițe",
+   [
+    "acuarelă și o pânză mare, pe șevalet",
+    "lut și sârmă",
+    "ac și ață"
+   ],
+   "Schița se face rapid, cu creionul.",
+   "📓"
+  ],
+  [
+   "Ce efect are hașura încrucișată pe un trunchi de copac?",
+   "îl face să pară umbrit, rotund",
+   [
+    "îl face alb și strălucitor ca zăpada",
+    "îl face transparent",
+    "îl face să dispară"
+   ],
+   "Umbra dă volum.",
+   "🌳"
+  ],
+  [
+   "Care pereche e corectă?",
+   "H – tare, deschis",
+   [
+    "B – tare, deschis",
+    "HB – foarte moale",
+    "2B – cel mai tare"
+   ],
+   "H e tare, B e moale.",
+   "✏️"
+  ],
+  [
+   "Care pereche e corectă?",
+   "linie groasă – aproape",
+   [
+    "linie subțire – aproape",
+    "linie groasă – departe",
+    "linie ștearsă – puternic"
+   ],
+   "Groasă pare aproape, subțire pare departe.",
+   "✏️"
+  ],
+  [
+   "Care pereche e corectă?",
+   "lumină – hârtie albă",
+   [
+    "umbră – hârtie albă",
+    "lumină – hașură încrucișată",
+    "semiumbră – negru complet"
+   ],
+   "Lumina rămâne albă.",
+   "🌗"
+  ],
+  [
+   "Mihai a hașurat la fel de des peste tot mărul. Ce lipsește?",
+   "trecerea de la lumină la umbră",
+   [
+    "culoarea roșie",
+    "codița",
+    "foaia"
+   ],
+   "Volumul vine din trecere.",
+   "🍎"
+  ],
+  [
+   "De ce schițăm cu un cerc și un oval o pisică, nu direct blana?",
+   "întâi forma mare, apoi detaliile",
+   [
+    "blana nu se desenează",
+    "cercul e mai frumos decât blana",
+    "așa e mai încet"
+   ],
+   "Formele mari dau proporțiile.",
+   "🐈"
+  ],
+  [
+   "Care e cea mai bună ordine a liniilor într-o schiță?",
+   "ușoare la început, apăsate la final",
+   [
+    "apăsate la început, ușoare la final",
+    "toate apăsate",
+    "toate șterse"
+   ],
+   "Conturul bun se apasă la urmă.",
+   "✏️"
+  ],
+  [
+   "Cum arăți că un drum se pierde în depărtare?",
+   "liniile se subțiază și se apropie",
+   [
+    "liniile se îngroașă",
+    "liniile se depărtează tot mai mult",
+    "liniile devin încrucișate"
+   ],
+   "Ce e departe pare mic și fin.",
+   "🛤️"
+  ],
+  [
+   "Ce linie transmite liniștea unui câmp întins?",
+   "orizontală, ușoară",
+   [
+    "frântă, apăsată",
+    "în zigzag",
+    "încrucișată"
+   ],
+   "Liniile orizontale par liniștite.",
+   "🌾"
+  ],
+  [
+   "Ce linie transmite agitația unei furtuni?",
+   "frântă, apăsată, repezită",
+   [
+    "orizontală, calmă, ca un lac liniștit",
+    "o singură linie fină",
+    "cerc perfect"
+   ],
+   "Liniile agitate transmit energie.",
+   "⛈️"
+  ],
+  [
+   "Cu ce seamănă umbra cea mai adâncă într-un desen în creion?",
+   "o plasă de linii dese",
+   [
+    "o foaie albă",
+    "o linie rară",
+    "un punct mic"
+   ],
+   "Încrucișarea face o rețea densă.",
+   "#️⃣"
+  ],
+  [
+   "Ce te ajută să desenezi un măr care nu pare decupat și lipit?",
+   "umbra purtată pe masă",
+   [
+    "un contur gros, egal peste tot",
+    "fără umbră",
+    "un fond negru"
+   ],
+   "Umbra purtată îl așază pe suprafață.",
+   "🍎"
+  ],
+  [
+   "Lumina vine din față. Unde e umbra purtată?",
+   "în spatele obiectului",
+   [
+    "în fața obiectului",
+    "deasupra",
+    "pe lampă"
+   ],
+   "Umbra pleacă în direcția opusă luminii.",
+   "💡"
+  ],
+  [
+   "De ce pictorii păstrează caietele de schițe?",
+   "sunt idei pentru alte lucrări",
+   [
+    "sunt goale",
+    "sunt de vânzare la magazinul de artă",
+    "le aruncă oricum"
+   ],
+   "Schițele sunt depozitul de idei.",
+   "📓"
+  ],
+  [
+   "Care afirmație e greșită?",
+   "Hașura rară arată umbra adâncă",
+   [
+    "Creionul B e moale",
+    "Schița e rapidă",
+    "Linia groasă pare aproape"
+   ],
+   "Umbra adâncă se arată cu linii dese, încrucișate.",
+   "❌"
+  ],
+  [
+   "Care afirmație e corectă?",
+   "Schița începe cu linii ușoare",
+   [
+    "Schița începe cu umbrele cele mai negre",
+    "Creionul H e cel mai moale",
+    "Lumina se hașurează des"
+   ],
+   "Liniile ușoare se pot potrivi.",
+   "✅"
+  ],
+  [
+   "Ce instrument te ajută să faci trecerea lină de la umbră la lumină?",
+   "apăsarea controlată a creionului",
+   [
+    "foarfeca",
+    "rigla",
+    "lipiciul"
+   ],
+   "Apeși tot mai ușor spre lumină.",
+   "✏️"
+  ],
+  [
+   "Desenul unui nor pufos: cum îl conturezi?",
+   "cu linii curbe, ușoare",
+   [
+    "cu linii frânte, groase",
+    "cu linii drepte, apăsate",
+    "cu hașură încrucișată neagră"
+   ],
+   "Norul e moale și ușor.",
+   "☁️"
+  ],
+  [
+   "Desenul unei uși de lemn: ce linii folosești mai ales?",
+   "drepte",
+   [
+    "spirale",
+    "curbe ondulate",
+    "puncte mari"
+   ],
+   "Ușa are margini drepte.",
+   "🚪"
+  ],
+  [
+   "Ai o schiță prea mică în colțul foii. La ce pas trebuia corectat?",
+   "la potrivirea mărimii și locului",
+   [
+    "la conturul final",
+    "la semnătură",
+    "la colorare"
+   ],
+   "Pasul 2 potrivește mărimea și locul.",
+   "📏"
+  ],
+  [
+   "Cum faci ca un fir de iarbă din față să pară mai aproape decât cele din spate?",
+   "îl desenezi mai gros",
+   [
+    "îl desenezi mai subțire",
+    "îl ștergi",
+    "îl faci punctat"
+   ],
+   "Linia groasă aduce în față.",
+   "🌿"
+  ],
+  [
+   "Ce arată două linii, una groasă și una subțire, care pornesc din același loc?",
+   "una pare aproape, alta departe",
+   [
+    "sunt la aceeași distanță",
+    "amândouă sunt departe",
+    "amândouă sunt în umbră, la fel de aproape"
+   ],
+   "Grosimea sugerează adâncimea.",
+   "✏️"
+  ],
+  [
+   "Desenezi un castron. Unde pui hașurile curbe?",
+   "pe partea din umbră, după rotunjime",
+   [
+    "drept, pe tot castronul",
+    "doar pe masă",
+    "în partea luminată"
+   ],
+   "Hașura curbă pe umbră arată volumul.",
+   "🥣"
+  ],
+  [
+   "Ce faci ca să arăți că o sferă e luminată puternic?",
+   "lași o pată albă pe partea luminii",
+   [
+    "o hașurezi toată la fel",
+    "o colorezi complet negru, cu cărbune",
+    "îi ștergi conturul"
+   ],
+   "Pata albă e reflexul luminii.",
+   "⚪"
+  ],
+  [
+   "O linie groasă care devine subțire spre capăt pare…",
+   "că se depărtează",
+   [
+    "că se apropie",
+    "că stă pe loc",
+    "că dispare brusc"
+   ],
+   "Subțierea sugerează distanța.",
+   "➖"
+  ],
+  [
+   "Schițele se pot face și cu stiloul, nu doar cu creionul.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Orice instrument care trasează linii poate fi folosit.",
+   "🖊️"
+  ],
+  [
+   "Umbra purtată e întotdeauna de aceeași parte cu lumina.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Umbra e opusă luminii.",
+   "💡"
+  ],
+  [
+   "Creionul 6B e mai moale decât creionul 2B.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Cu cât numărul e mai mare, cu atât B e mai moale.",
+   "✏️"
+  ],
+  [
+   "Care e partea cea mai luminoasă a unei mingi luminate de sus?",
+   "partea de sus",
+   [
+    "partea de jos",
+    "umbra de pe masă",
+    "marginea de jos"
+   ],
+   "Lumina cade sus.",
+   "⚽"
+  ]
+ ]
+}

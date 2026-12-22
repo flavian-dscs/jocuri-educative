@@ -585,7 +585,7 @@
    [
     "ca să ne jucăm o oră",
     "ca să plecăm din cameră",
-    "ca să nu mai facem deloc tema"
+    "ca să nu mai facem deloc tema azi"
    ],
    "Mișcarea ne înviorează.",
    "🙆"
@@ -616,7 +616,7 @@
    "Ce le ajută pe copii să învețe?",
    "liniștea, ordinea și lumina bună",
    [
-    "gălăgia, jucăriile și telefonul",
+    "gălăgia, jucăriile și telefonul pornit",
     "foamea și oboseala",
     "televizorul și tableta"
    ],
@@ -672,7 +672,7 @@
    "gălăgia din cameră",
    [
     "lampa de pe birou",
-    "caietul de teme",
+    "caietul de teme, curat",
     "dicționarul"
    ],
    "Gălăgia ne încurcă.",
@@ -737,7 +737,7 @@
    "Cu ce scriau bunicii la școală, demult?",
    "cu tocul și cerneala",
    [
-    "cu pixul electronic",
+    "cu pixul electronic, cu ecran",
     "cu tableta",
     "cu telefonul"
    ],
@@ -770,8 +770,8 @@
    "Elena învață greu dimineața devreme și ușor după-amiaza. Ce ar trebui să scrie în jurnal?",
    "că învață mai ușor după-amiaza",
    [
-    "că nu învață niciodată",
-    "că dimineața e cel mai bine",
+    "că nu învață niciodată nimic",
+    "că dimineața e cel mai bine pentru el",
     "că nu contează ora"
    ],
    "Jurnalul ne ajută să ne cunoaștem.",
@@ -914,7 +914,7 @@
    "mănânc o gustare sănătoasă înainte",
    [
     "nu mănânc nimic toată ziua",
-    "mănânc dulciuri în timpul temei",
+    "mănânc multe dulciuri în timpul temei",
     "las tema pentru seară"
    ],
    "Mâncarea sănătoasă ne dă energie.",
@@ -980,7 +980,7 @@
    "mulțumit și curajos",
    [
     "rușinat și trist",
-    "supărat și obosit",
+    "supărat și foarte obosit",
     "speriat"
    ],
    "Întrebările aduc înțelegere.",
@@ -1023,7 +1023,7 @@
    "Cum ajungeau mulți bunici la școală?",
    "pe jos, uneori de departe",
    [
-    "cu trotineta electrică",
+    "cu trotineta electrică, nouă",
     "cu tableta",
     "cu avionul"
    ],
@@ -1133,7 +1133,7 @@
    [
     "liniște, televizor, pauze",
     "gălăgie, lumină bună, apă",
-    "telefon, lampă, caiet"
+    "telefon pornit, lampă, caiet"
    ],
    "Televizorul, gălăgia și telefonul ne încurcă.",
    "✅"
@@ -1199,7 +1199,7 @@
    [
     "ecrane",
     "jucării",
-    "zgomot"
+    "zgomot mare"
    ],
    "Întrebările ne ajută să înțelegem.",
    "❓"
@@ -1320,7 +1320,7 @@
    [
     "să învețe mai repede",
     "să bea mult suc",
-    "să stea la tabletă ca să se relaxeze"
+    "să stea la tabletă ca să se relaxeze seara"
    ],
    "Energia și odihna ajută învățarea.",
    "🍎"
@@ -1340,7 +1340,7 @@
    "Ce faci întâi când găsești un cuvânt nou într-o lecție?",
    "întreb sau caut ce înseamnă",
    [
-    "sar peste el mereu",
+    "sar peste el mereu, fără să întreb",
     "îl șterg",
     "mă opresc din citit de tot"
    ],
@@ -1473,7 +1473,7 @@
    "se putea șterge și refolosi",
    [
     "se putea juca pe ea",
-    "avea ecran tactil colorat",
+    "avea ecran tactil colorat, mare",
     "avea internet"
    ],
    "Tăblița se ștergea și se scria din nou.",
@@ -1485,7 +1485,7 @@
    [
     "aveau prea multe tablete",
     "aveau prea multe jocuri",
-    "aveau prea mult timp liber"
+    "aveau prea mult timp liber, zilnic"
    ],
    "Resursele erau puține.",
    "📚"
@@ -1505,9 +1505,9 @@
    "Ce faci dacă ai o întrebare și doamna învățătoare explică altcuiva?",
    "aștept rândul și ridic mâna",
    [
-    "strig peste ceilalți",
+    "strig peste ceilalți colegi",
     "plec la ea în bancă",
-    "renunț la întrebare pe loc"
+    "renunț la întrebare chiar pe loc"
    ],
    "Așteptăm rândul politicos.",
    "✋"
@@ -1675,7 +1675,7 @@
    "Ce ai învățat din povestea despre televizorul pornit?",
    "că un hoț de atenție ne încetinește",
    [
-    "că televizorul ajută la matematică",
+    "că televizorul pornit ajută la matematică",
     "că tema durează mereu o oră",
     "că nu trebuie să facem teme"
    ],

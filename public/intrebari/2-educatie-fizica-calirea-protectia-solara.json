@@ -563,7 +563,7 @@
    [
     "două",
     "zece",
-    "una"
+    "una singură"
    ],
    "Treptat, zilnic, doar sănătoși, cu acordul părinților.",
    "4️⃣"
@@ -607,7 +607,7 @@
    [
     "două",
     "opt",
-    "unul"
+    "unul singur"
    ],
    "Pălărie, cremă, apă, haine subțiri și deschise, umbră.",
    "5️⃣"
@@ -673,7 +673,7 @@
    [
     "apa ne face rău vara",
     "bem doar seara",
-    "nu e nicio capcană"
+    "nu e nicio capcană aici"
    ],
    "Bem puțin câte puțin.",
    "💧"
@@ -805,7 +805,7 @@
    [
     "doar tălpile",
     "doar părul",
-    "tot corpul cu gheață"
+    "tot corpul, cu gheață"
    ],
    "Așa ne călim cu apă.",
    "💧"
@@ -847,7 +847,7 @@
    "Ce înseamnă că o umbră e „mai scurtă decât tine”?",
    "soarele e sus și puternic",
    [
-    "soarele e jos și blând",
+    "soarele e jos și foarte blând",
     "e noapte",
     "plouă"
    ],
@@ -891,7 +891,7 @@
    "Ce faci la mare, după ce ieși din apă?",
    "adultul îmi pune din nou cremă",
    [
-    "stau ud la soare fără cremă",
+    "stau ud la soare, fără nicio cremă",
     "mă culc pe nisip la prânz",
     "nu beau apă"
    ],
@@ -959,7 +959,7 @@
    [
     "îmi scot tricoul",
     "stau ud în vânt",
-    "mă întind pe iarba udă"
+    "mă întind pe iarba udă, rece"
    ],
    "Ne apărăm de vânt.",
    "🌬️"
@@ -1162,7 +1162,7 @@
    "Mihai vrea să joace fotbal vara la ora 1, pe terenul fără umbră. Ce îi propui?",
    "să joace dimineața sau spre seară",
    [
-    "să joace la ora 2, tot în soare",
+    "să joace la ora 2, tot în soare, mult",
     "să joace fără pălărie",
     "să nu bea apă"
    ],
@@ -1284,7 +1284,7 @@
    "nu privim soarele niciodată",
    [
     "e corect așa",
-    "trebuie ochelari mai negri",
+    "trebuie ochelari mai negri, de soare",
     "trebuie fără ochelari"
    ],
    "Nici cu ochelari.",
@@ -1305,7 +1305,7 @@
    "Care e diferența dintre soarele de dimineață și cel de la amiază?",
    "dimineața e blând, la amiază e puternic",
    [
-    "dimineața e puternic, la amiază blând",
+    "dimineața e puternic, iar la amiază e blând",
     "sunt la fel",
     "dimineața nu e soare"
    ],
@@ -1338,7 +1338,7 @@
    "De ce nu stăm ore întregi la soare, chiar dacă ne călim?",
    "prea mult soare ne face rău",
    [
-    "soarele nu ne face nimic",
+    "soarele nu ne face nimic, niciodată",
     "stăm cât vrem",
     "ca să ne plictisim"
    ],
@@ -1349,7 +1349,7 @@
    "Care sunt pașii corecți la semnalele de alarmă de la soare?",
    "umbră, apă, spun unui adult",
    [
-    "mai alerg, apoi beau suc",
+    "mai alerg un tur, apoi beau suc",
     "mă culc la soare",
     "nu spun nimănui"
    ],
@@ -1405,7 +1405,7 @@
    "îmi închid geaca și respir pe nas",
    [
     "îmi scot geaca",
-    "alerg cu gura larg deschisă",
+    "alerg cu gura larg deschisă, în vânt",
     "stau ud în vânt, fără căciulă"
    ],
    "Ne apărăm de frig.",
@@ -1471,7 +1471,7 @@
    "ei știu ce ne face bine",
    [
     "ca să ne laude",
-    "ca să ne cumpere ceva",
+    "ca să ne cumpere ceva frumos",
     "nu e important"
    ],
    "Părinții ne ajută cu măsură.",

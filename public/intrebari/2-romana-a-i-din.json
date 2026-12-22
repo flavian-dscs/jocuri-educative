@@ -1,0 +1,1755 @@
+{
+ "id": "2-romana-a-i-din",
+ "titlu": "â sau î?",
+ "clasa": 2,
+ "materie": "romana",
+ "usor": [
+  [
+   "🍞 Care cuvânt este scris corect?",
+   "pâine",
+   [
+    "pîine",
+    "paine",
+    "piine"
+   ],
+   "Pâine: sunetul e în interiorul cuvântului, deci scriem â din a.",
+   "🍞"
+  ],
+  [
+   "🐶 Care cuvânt este scris corect?",
+   "câine",
+   [
+    "cîine",
+    "caine",
+    "ciine"
+   ],
+   "Câine: sunetul e în interiorul cuvântului, deci scriem â din a.",
+   "🐶"
+  ],
+  [
+   "✋ Care cuvânt este scris corect?",
+   "mână",
+   [
+    "mînă",
+    "mană",
+    "mină"
+   ],
+   "Mână: sunetul e în interiorul cuvântului, deci scriem â din a.",
+   "✋"
+  ],
+  [
+   "🇷🇴 Care cuvânt este scris corect?",
+   "România",
+   [
+    "Romînia",
+    "Romania",
+    "Rominia"
+   ],
+   "România: sunetul e în interiorul cuvântului, deci scriem â din a.",
+   "🇷🇴"
+  ],
+  [
+   "🎵 Care cuvânt este scris corect?",
+   "cântec",
+   [
+    "cîntec",
+    "cantec",
+    "cintec"
+   ],
+   "Cântec: sunetul e în interiorul cuvântului, deci scriem â din a.",
+   "🎵"
+  ],
+  [
+   "🌾 Care cuvânt este scris corect?",
+   "câmp",
+   [
+    "cîmp",
+    "camp",
+    "cimp"
+   ],
+   "Câmp: sunetul e în interiorul cuvântului, deci scriem â din a.",
+   "🌾"
+  ],
+  [
+   "📅 Care cuvânt este scris corect?",
+   "mâine",
+   [
+    "mîine",
+    "maine",
+    "miine"
+   ],
+   "Mâine: sunetul e în interiorul cuvântului, deci scriem â din a.",
+   "📅"
+  ],
+  [
+   "💭 Care cuvânt este scris corect?",
+   "gând",
+   [
+    "gînd",
+    "gand",
+    "gind"
+   ],
+   "Gând: sunetul e în interiorul cuvântului, deci scriem â din a.",
+   "💭"
+  ],
+  [
+   "💨 Care cuvânt este scris corect?",
+   "vânt",
+   [
+    "vînt",
+    "vant",
+    "vint"
+   ],
+   "Vânt: sunetul e în interiorul cuvântului, deci scriem â din a.",
+   "💨"
+  ],
+  [
+   "🏞️ Care cuvânt este scris corect?",
+   "râu",
+   [
+    "rîu",
+    "rau",
+    "riu"
+   ],
+   "Râu: sunetul e în interiorul cuvântului, deci scriem â din a.",
+   "🏞️"
+  ],
+  [
+   "🧀 Care cuvânt este scris corect?",
+   "brânză",
+   [
+    "brînză",
+    "branză",
+    "brinză"
+   ],
+   "Brânză: sunetul e în interiorul cuvântului, deci scriem â din a.",
+   "🧀"
+  ],
+  [
+   "🐴 Care cuvânt este scris corect?",
+   "mânz",
+   [
+    "mînz",
+    "manz",
+    "minz"
+   ],
+   "Mânz: sunetul e în interiorul cuvântului, deci scriem â din a.",
+   "🐴"
+  ],
+  [
+   "👼 Care cuvânt este scris corect?",
+   "înger",
+   [
+    "ânger",
+    "inger",
+    "anger"
+   ],
+   "Înger: sunetul e la începutul cuvântului, deci scriem î din i.",
+   "👼"
+  ],
+  [
+   "🏊 Care cuvânt este scris corect?",
+   "înot",
+   [
+    "ânot",
+    "inot",
+    "anot"
+   ],
+   "Înot: sunetul e la începutul cuvântului, deci scriem î din i.",
+   "🏊"
+  ],
+  [
+   "🤴 Care cuvânt este scris corect?",
+   "împărat",
+   [
+    "âmpărat",
+    "impărat",
+    "ampărat"
+   ],
+   "Împărat: sunetul e la începutul cuvântului, deci scriem î din i.",
+   "🤴"
+  ],
+  [
+   "🐢 Care cuvânt este scris corect?",
+   "încet",
+   [
+    "âncet",
+    "incet",
+    "ancet"
+   ],
+   "Încet: sunetul e la începutul cuvântului, deci scriem î din i.",
+   "🐢"
+  ],
+  [
+   "🍦 Care cuvânt este scris corect?",
+   "înghețată",
+   [
+    "ânghețată",
+    "inghețată",
+    "anghețată"
+   ],
+   "Înghețată: sunetul e la începutul cuvântului, deci scriem î din i.",
+   "🍦"
+  ],
+  [
+   "🦒 Care cuvânt este scris corect?",
+   "înalt",
+   [
+    "ânalt",
+    "inalt",
+    "analt"
+   ],
+   "Înalt: sunetul e la începutul cuvântului, deci scriem î din i.",
+   "🦒"
+  ],
+  [
+   "⬆️ Care cuvânt este scris corect?",
+   "înainte",
+   [
+    "ânainte",
+    "inainte",
+    "anainte"
+   ],
+   "Înainte: sunetul e la începutul cuvântului, deci scriem î din i.",
+   "⬆️"
+  ],
+  [
+   "🪜 Care cuvânt este scris corect?",
+   "a coborî",
+   [
+    "a coborâ",
+    "a cobori",
+    "a cobora"
+   ],
+   "A coborî: sunetul e la sfârșitul cuvântului, deci scriem î din i.",
+   "🪜"
+  ],
+  [
+   "🐦 Ce literă lipsește? r_ndunică",
+   "â",
+   [
+    "î",
+    "a",
+    "i"
+   ],
+   "Rândunică: sunetul e în interiorul cuvântului, deci scriem â din a.",
+   "🐦"
+  ],
+  [
+   "😊 Ce literă lipsește? z_mbet",
+   "â",
+   [
+    "î",
+    "a",
+    "i"
+   ],
+   "Zâmbet: sunetul e în interiorul cuvântului, deci scriem â din a.",
+   "😊"
+  ],
+  [
+   "👴 Ce literă lipsește? bătr_n",
+   "â",
+   [
+    "î",
+    "a",
+    "i"
+   ],
+   "Bătrân: sunetul e în interiorul cuvântului, deci scriem â din a.",
+   "👴"
+  ],
+  [
+   "🌾 Ce literă lipsește? gr_u",
+   "â",
+   [
+    "î",
+    "a",
+    "i"
+   ],
+   "Grâu: sunetul e în interiorul cuvântului, deci scriem â din a.",
+   "🌾"
+  ],
+  [
+   "🧚 Ce literă lipsește? z_nă",
+   "â",
+   [
+    "î",
+    "a",
+    "i"
+   ],
+   "Zână: sunetul e în interiorul cuvântului, deci scriem â din a.",
+   "🧚"
+  ],
+  [
+   "🪿 Ce literă lipsește? g_scă",
+   "â",
+   [
+    "î",
+    "a",
+    "i"
+   ],
+   "Gâscă: sunetul e în interiorul cuvântului, deci scriem â din a.",
+   "🪿"
+  ],
+  [
+   "🪱 Ce literă lipsește? r_mă",
+   "â",
+   [
+    "î",
+    "a",
+    "i"
+   ],
+   "Râmă: sunetul e în interiorul cuvântului, deci scriem â din a.",
+   "🪱"
+  ],
+  [
+   "🗓️ Ce literă lipsește? s_mbătă",
+   "â",
+   [
+    "î",
+    "a",
+    "i"
+   ],
+   "Sâmbătă: sunetul e în interiorul cuvântului, deci scriem â din a.",
+   "🗓️"
+  ],
+  [
+   "🌑 Ce literă lipsește? _ntuneric",
+   "î",
+   [
+    "â",
+    "i",
+    "a"
+   ],
+   "Întuneric: sunetul e la începutul cuvântului, deci scriem î din i.",
+   "🌑"
+  ],
+  [
+   "🌸 Ce literă lipsește? _nflorit",
+   "î",
+   [
+    "â",
+    "i",
+    "a"
+   ],
+   "Înflorit: sunetul e la începutul cuvântului, deci scriem î din i.",
+   "🌸"
+  ],
+  [
+   "🤝 Ce literă lipsește? _mpreună",
+   "î",
+   [
+    "â",
+    "i",
+    "a"
+   ],
+   "Împreună: sunetul e la începutul cuvântului, deci scriem î din i.",
+   "🤝"
+  ],
+  [
+   "👩‍🏫 Ce literă lipsește? _nvățătoare",
+   "î",
+   [
+    "â",
+    "i",
+    "a"
+   ],
+   "Învățătoare: sunetul e la începutul cuvântului, deci scriem î din i.",
+   "👩‍🏫"
+  ],
+  [
+   "☀️ Ce literă lipsește? _nsorit",
+   "î",
+   [
+    "â",
+    "i",
+    "a"
+   ],
+   "Însorit: sunetul e la începutul cuvântului, deci scriem î din i.",
+   "☀️"
+  ],
+  [
+   "🤔 Ce literă lipsește? a hotăr_",
+   "î",
+   [
+    "â",
+    "i",
+    "a"
+   ],
+   "A hotărî: sunetul e la sfârșitul cuvântului, deci scriem î din i.",
+   "🤔"
+  ],
+  [
+   "🍞 Ce literă lipsește? p_ine",
+   "â",
+   [
+    "î",
+    "a",
+    "i"
+   ],
+   "Pâine: sunetul e în interiorul cuvântului, deci scriem â din a.",
+   "🍞"
+  ],
+  [
+   "🐶 Ce literă lipsește? c_ine",
+   "â",
+   [
+    "î",
+    "a",
+    "i"
+   ],
+   "Câine: sunetul e în interiorul cuvântului, deci scriem â din a.",
+   "🐶"
+  ],
+  [
+   "✋ Ce literă lipsește? m_nă",
+   "â",
+   [
+    "î",
+    "a",
+    "i"
+   ],
+   "Mână: sunetul e în interiorul cuvântului, deci scriem â din a.",
+   "✋"
+  ],
+  [
+   "🇷🇴 Ce literă lipsește? Rom_nia",
+   "â",
+   [
+    "î",
+    "a",
+    "i"
+   ],
+   "România: sunetul e în interiorul cuvântului, deci scriem â din a.",
+   "🇷🇴"
+  ],
+  [
+   "🎵 Ce literă lipsește? c_ntec",
+   "â",
+   [
+    "î",
+    "a",
+    "i"
+   ],
+   "Cântec: sunetul e în interiorul cuvântului, deci scriem â din a.",
+   "🎵"
+  ],
+  [
+   "🌾 Ce literă lipsește? c_mp",
+   "â",
+   [
+    "î",
+    "a",
+    "i"
+   ],
+   "Câmp: sunetul e în interiorul cuvântului, deci scriem â din a.",
+   "🌾"
+  ],
+  [
+   "👼 Ce literă lipsește? _nger",
+   "î",
+   [
+    "â",
+    "i",
+    "a"
+   ],
+   "Înger: sunetul e la începutul cuvântului, deci scriem î din i.",
+   "👼"
+  ],
+  [
+   "🏊 Ce literă lipsește? _not",
+   "î",
+   [
+    "â",
+    "i",
+    "a"
+   ],
+   "Înot: sunetul e la începutul cuvântului, deci scriem î din i.",
+   "🏊"
+  ],
+  [
+   "🤴 Ce literă lipsește? _mpărat",
+   "î",
+   [
+    "â",
+    "i",
+    "a"
+   ],
+   "Împărat: sunetul e la începutul cuvântului, deci scriem î din i.",
+   "🤴"
+  ],
+  [
+   "🐢 Ce literă lipsește? _ncet",
+   "î",
+   [
+    "â",
+    "i",
+    "a"
+   ],
+   "Încet: sunetul e la începutul cuvântului, deci scriem î din i.",
+   "🐢"
+  ],
+  [
+   "Ce literă scriem la începutul cuvântului?",
+   "î din i",
+   [
+    "â din a",
+    "a",
+    "i"
+   ],
+   "La început scriem î din i: înger."
+  ],
+  [
+   "Ce literă scriem în interiorul cuvântului?",
+   "â din a",
+   [
+    "î din i",
+    "a",
+    "i"
+   ],
+   "În interior scriem â din a: pâine."
+  ],
+  [
+   "Ce literă scriem la sfârșitul cuvântului?",
+   "î din i",
+   [
+    "â din a",
+    "a",
+    "e"
+   ],
+   "La sfârșit scriem î din i: a coborî."
+  ],
+  [
+   "Cum se citesc î din i și â din a?",
+   "la fel",
+   [
+    "diferit",
+    "ca a",
+    "ca i"
+   ],
+   "Se citesc la fel, dar se scriu în locuri diferite."
+  ],
+  [
+   "În ce cuvânt scriem â?",
+   "pâine",
+   [
+    "înger",
+    "înot",
+    "a coborî"
+   ],
+   "Pâine: sunetul e în interior.",
+   "🍞"
+  ],
+  [
+   "În ce cuvânt scriem î?",
+   "înger",
+   [
+    "câine",
+    "mână",
+    "pâine"
+   ],
+   "Înger: sunetul e la început.",
+   "👼"
+  ],
+  [
+   "Care cuvânt începe cu î?",
+   "înot",
+   [
+    "mână",
+    "câine",
+    "râu"
+   ],
+   "Î-not.",
+   "🏊"
+  ],
+  [
+   "Care cuvânt are â în interior?",
+   "câine",
+   [
+    "înger",
+    "încet",
+    "înalt"
+   ],
+   "Câi-ne.",
+   "🐶"
+  ],
+  [
+   "Cuvântul înger începe cu î din i.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "La început scriem î din i."
+  ],
+  [
+   "Cuvântul pâine se scrie cu î din i.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "În interior scriem â din a: pâine."
+  ],
+  [
+   "Cuvântul România se scrie cu â.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "În interior: â din a."
+  ]
+ ],
+ "normal": [
+  [
+   "Unde se aude sunetul î sau â în cuvântul târg?",
+   "în interior",
+   [
+    "la început",
+    "la sfârșit",
+    "în două locuri"
+   ],
+   "Târg: sunetul e în interiorul cuvântului, deci scriem â din a.",
+   "🎪"
+  ],
+  [
+   "Unde se aude sunetul î sau â în cuvântul când?",
+   "în interior",
+   [
+    "la început",
+    "la sfârșit",
+    "în două locuri"
+   ],
+   "Când: sunetul e în interiorul cuvântului, deci scriem â din a.",
+   "⏰"
+  ],
+  [
+   "Unde se aude sunetul î sau â în cuvântul mâncare?",
+   "în interior",
+   [
+    "la început",
+    "la sfârșit",
+    "în două locuri"
+   ],
+   "Mâncare: sunetul e în interiorul cuvântului, deci scriem â din a.",
+   "🍲"
+  ],
+  [
+   "Unde se aude sunetul î sau â în cuvântul stâlp?",
+   "în interior",
+   [
+    "la început",
+    "la sfârșit",
+    "în două locuri"
+   ],
+   "Stâlp: sunetul e în interiorul cuvântului, deci scriem â din a.",
+   "🏮"
+  ],
+  [
+   "Unde se aude sunetul î sau â în cuvântul plânge?",
+   "în interior",
+   [
+    "la început",
+    "la sfârșit",
+    "în două locuri"
+   ],
+   "Plânge: sunetul e în interiorul cuvântului, deci scriem â din a.",
+   "😢"
+  ],
+  [
+   "Unde se aude sunetul î sau â în cuvântul râde?",
+   "în interior",
+   [
+    "la început",
+    "la sfârșit",
+    "în două locuri"
+   ],
+   "Râde: sunetul e în interiorul cuvântului, deci scriem â din a.",
+   "😄"
+  ],
+  [
+   "Unde se aude sunetul î sau â în cuvântul întuneric?",
+   "la început",
+   [
+    "la sfârșit",
+    "în interior",
+    "în două locuri"
+   ],
+   "Întuneric: sunetul e la începutul cuvântului, deci scriem î din i.",
+   "🌑"
+  ],
+  [
+   "Unde se aude sunetul î sau â în cuvântul înflorit?",
+   "la început",
+   [
+    "la sfârșit",
+    "în interior",
+    "în două locuri"
+   ],
+   "Înflorit: sunetul e la începutul cuvântului, deci scriem î din i.",
+   "🌸"
+  ],
+  [
+   "Unde se aude sunetul î sau â în cuvântul împreună?",
+   "la început",
+   [
+    "la sfârșit",
+    "în interior",
+    "în două locuri"
+   ],
+   "Împreună: sunetul e la începutul cuvântului, deci scriem î din i.",
+   "🤝"
+  ],
+  [
+   "Unde se aude sunetul î sau â în cuvântul învățătoare?",
+   "la început",
+   [
+    "la sfârșit",
+    "în interior",
+    "în două locuri"
+   ],
+   "Învățătoare: sunetul e la începutul cuvântului, deci scriem î din i.",
+   "👩‍🏫"
+  ],
+  [
+   "Unde se aude sunetul î sau â în cuvântul însorit?",
+   "la început",
+   [
+    "la sfârșit",
+    "în interior",
+    "în două locuri"
+   ],
+   "Însorit: sunetul e la începutul cuvântului, deci scriem î din i.",
+   "☀️"
+  ],
+  [
+   "Unde se aude sunetul î sau â în cuvântul hotărî?",
+   "la sfârșit",
+   [
+    "la început",
+    "în interior",
+    "în două locuri"
+   ],
+   "A hotărî: sunetul e la sfârșitul cuvântului, deci scriem î din i.",
+   "🤔"
+  ],
+  [
+   "Unde se aude sunetul î sau â în cuvântul doborî?",
+   "la sfârșit",
+   [
+    "la început",
+    "în interior",
+    "în două locuri"
+   ],
+   "A doborî: sunetul e la sfârșitul cuvântului, deci scriem î din i.",
+   "🌲"
+  ],
+  [
+   "Unde se aude sunetul î sau â în cuvântul izvorî?",
+   "la sfârșit",
+   [
+    "la început",
+    "în interior",
+    "în două locuri"
+   ],
+   "A izvorî: sunetul e la sfârșitul cuvântului, deci scriem î din i.",
+   "💧"
+  ],
+  [
+   "Unde se aude sunetul î sau â în cuvântul pâine?",
+   "în interior",
+   [
+    "la început",
+    "la sfârșit",
+    "în două locuri"
+   ],
+   "Pâine: sunetul e în interiorul cuvântului, deci scriem â din a.",
+   "🍞"
+  ],
+  [
+   "Unde se aude sunetul î sau â în cuvântul câine?",
+   "în interior",
+   [
+    "la început",
+    "la sfârșit",
+    "în două locuri"
+   ],
+   "Câine: sunetul e în interiorul cuvântului, deci scriem â din a.",
+   "🐶"
+  ],
+  [
+   "Unde se aude sunetul î sau â în cuvântul mână?",
+   "în interior",
+   [
+    "la început",
+    "la sfârșit",
+    "în două locuri"
+   ],
+   "Mână: sunetul e în interiorul cuvântului, deci scriem â din a.",
+   "✋"
+  ],
+  [
+   "Unde se aude sunetul î sau â în cuvântul România?",
+   "în interior",
+   [
+    "la început",
+    "la sfârșit",
+    "în două locuri"
+   ],
+   "România: sunetul e în interiorul cuvântului, deci scriem â din a.",
+   "🇷🇴"
+  ],
+  [
+   "Unde se aude sunetul î sau â în cuvântul cântec?",
+   "în interior",
+   [
+    "la început",
+    "la sfârșit",
+    "în două locuri"
+   ],
+   "Cântec: sunetul e în interiorul cuvântului, deci scriem â din a.",
+   "🎵"
+  ],
+  [
+   "Unde se aude sunetul î sau â în cuvântul câmp?",
+   "în interior",
+   [
+    "la început",
+    "la sfârșit",
+    "în două locuri"
+   ],
+   "Câmp: sunetul e în interiorul cuvântului, deci scriem â din a.",
+   "🌾"
+  ],
+  [
+   "Unde se aude sunetul î sau â în cuvântul înger?",
+   "la început",
+   [
+    "la sfârșit",
+    "în interior",
+    "în două locuri"
+   ],
+   "Înger: sunetul e la începutul cuvântului, deci scriem î din i.",
+   "👼"
+  ],
+  [
+   "Unde se aude sunetul î sau â în cuvântul înot?",
+   "la început",
+   [
+    "la sfârșit",
+    "în interior",
+    "în două locuri"
+   ],
+   "Înot: sunetul e la începutul cuvântului, deci scriem î din i.",
+   "🏊"
+  ],
+  [
+   "🎪 Care cuvânt este scris corect?",
+   "târg",
+   [
+    "tîrg",
+    "targ",
+    "tirg"
+   ],
+   "Târg: sunetul e în interiorul cuvântului, deci scriem â din a.",
+   "🎪"
+  ],
+  [
+   "⏰ Care cuvânt este scris corect?",
+   "când",
+   [
+    "cînd",
+    "cand",
+    "cind"
+   ],
+   "Când: sunetul e în interiorul cuvântului, deci scriem â din a.",
+   "⏰"
+  ],
+  [
+   "🍲 Care cuvânt este scris corect?",
+   "mâncare",
+   [
+    "mîncare",
+    "mancare",
+    "mincare"
+   ],
+   "Mâncare: sunetul e în interiorul cuvântului, deci scriem â din a.",
+   "🍲"
+  ],
+  [
+   "🏮 Care cuvânt este scris corect?",
+   "stâlp",
+   [
+    "stîlp",
+    "stalp",
+    "stilp"
+   ],
+   "Stâlp: sunetul e în interiorul cuvântului, deci scriem â din a.",
+   "🏮"
+  ],
+  [
+   "😢 Care cuvânt este scris corect?",
+   "plânge",
+   [
+    "plînge",
+    "plange",
+    "plinge"
+   ],
+   "Plânge: sunetul e în interiorul cuvântului, deci scriem â din a.",
+   "😢"
+  ],
+  [
+   "😄 Care cuvânt este scris corect?",
+   "râde",
+   [
+    "rîde",
+    "rade",
+    "ride"
+   ],
+   "Râde: sunetul e în interiorul cuvântului, deci scriem â din a.",
+   "😄"
+  ],
+  [
+   "🌾 Care cuvânt este scris corect?",
+   "fân",
+   [
+    "fîn",
+    "fan",
+    "fin"
+   ],
+   "Fân: sunetul e în interiorul cuvântului, deci scriem â din a.",
+   "🌾"
+  ],
+  [
+   "🧑 Care cuvânt este scris corect?",
+   "tânăr",
+   [
+    "tînăr",
+    "tanăr",
+    "tinăr"
+   ],
+   "Tânăr: sunetul e în interiorul cuvântului, deci scriem â din a.",
+   "🧑"
+  ],
+  [
+   "👟 Care cuvânt este scris corect?",
+   "încălțăminte",
+   [
+    "âncălțăminte",
+    "incălțăminte",
+    "ancălțăminte"
+   ],
+   "Încălțăminte: sunetul e la începutul cuvântului, deci scriem î din i.",
+   "👟"
+  ],
+  [
+   "🤗 Care cuvânt este scris corect?",
+   "îmbrățișare",
+   [
+    "âmbrățișare",
+    "imbrățișare",
+    "ambrățișare"
+   ],
+   "Îmbrățișare: sunetul e la începutul cuvântului, deci scriem î din i.",
+   "🤗"
+  ],
+  [
+   "🌲 Care cuvânt este scris corect?",
+   "a doborî",
+   [
+    "a doborâ",
+    "a dobori",
+    "a dobora"
+   ],
+   "A doborî: sunetul e la sfârșitul cuvântului, deci scriem î din i.",
+   "🌲"
+  ],
+  [
+   "Ce literă lipsește? Noi cobor_m scările.",
+   "â",
+   [
+    "î",
+    "a",
+    "i"
+   ],
+   "Coborâm: sunetul e în interior, deci â.",
+   "🪜"
+  ],
+  [
+   "Ce literă lipsește? Vrem să cobor_m.",
+   "â",
+   [
+    "î",
+    "a",
+    "i"
+   ],
+   "Coborâm: în interior scriem â.",
+   "🪜"
+  ],
+  [
+   "Ce literă lipsește? Trebuie să cobor_ scările.",
+   "î",
+   [
+    "â",
+    "i",
+    "a"
+   ],
+   "Coborî: sunetul e la sfârșit, deci î.",
+   "🪜"
+  ],
+  [
+   "Ce literă lipsește? Noi hotăr_m ce jucăm.",
+   "â",
+   [
+    "î",
+    "a",
+    "i"
+   ],
+   "Hotărâm: sunetul e în interior.",
+   "🤔"
+  ],
+  [
+   "Ce literă lipsește? Nu știu ce să hotăr_.",
+   "î",
+   [
+    "â",
+    "i",
+    "a"
+   ],
+   "Hotărî: sunetul e la sfârșit.",
+   "🤔"
+  ],
+  [
+   "Ce literă lipsește? _n parc sunt flori.",
+   "Î",
+   [
+    "Â",
+    "I",
+    "A"
+   ],
+   "În: la început scriem Î din i.",
+   "🌳"
+  ],
+  [
+   "Completează: Am mâncat ___ cu unt.",
+   "pâine",
+   [
+    "pîine",
+    "paine",
+    "piine"
+   ],
+   "Pâine, cu â în interior.",
+   "🍞"
+  ],
+  [
+   "Completează: ___ latră la poartă.",
+   "Câinele",
+   [
+    "Cîinele",
+    "Cainele",
+    "Ciinele"
+   ],
+   "Câinele, cu â în interior.",
+   "🐶"
+  ],
+  [
+   "Completează: ___ mergem la bunici.",
+   "Mâine",
+   [
+    "Mîine",
+    "Maine",
+    "Miine"
+   ],
+   "Mâine, cu â în interior.",
+   "📅"
+  ],
+  [
+   "Completează: Locuim în ___.",
+   "România",
+   [
+    "Romînia",
+    "Romania",
+    "Rominia"
+   ],
+   "România, cu â în interior.",
+   "🇷🇴"
+  ],
+  [
+   "Completează: Mergem ___ la școală.",
+   "împreună",
+   [
+    "âmpreună",
+    "impreună",
+    "ampreună"
+   ],
+   "Împreună începe cu î din i.",
+   "🤝"
+  ],
+  [
+   "Completează: Mihai e un copil ___.",
+   "înalt",
+   [
+    "ânalt",
+    "inalt",
+    "analt"
+   ],
+   "Înalt începe cu î din i.",
+   "🦒"
+  ],
+  [
+   "Completează: Am mâncat o ___ de vanilie.",
+   "înghețată",
+   [
+    "ânghețată",
+    "inghețată",
+    "anghețată"
+   ],
+   "Înghețată începe cu î din i.",
+   "🍦"
+  ],
+  [
+   "Completează: Bunica merge ___ pe drum.",
+   "încet",
+   [
+    "âncet",
+    "incet",
+    "ancet"
+   ],
+   "Încet începe cu î din i.",
+   "🐢"
+  ],
+  [
+   "Câte litere â sunt? Mâine mănânc pâine.",
+   "trei",
+   [
+    "două",
+    "una",
+    "patru"
+   ],
+   "Mâine, mănânc, pâine: câte un â."
+  ],
+  [
+   "Câte litere î sunt? Îngerul a înotat.",
+   "două",
+   [
+    "una",
+    "trei",
+    "niciuna"
+   ],
+   "Îngerul, înotat: î la început."
+  ],
+  [
+   "Care cuvânt nu se potrivește? câine, mână, pâine, înger",
+   "înger",
+   [
+    "câine",
+    "mână",
+    "pâine"
+   ],
+   "Înger are î la început. Celelalte au â."
+  ],
+  [
+   "Care cuvânt nu se potrivește? înot, încet, înalt, vânt",
+   "vânt",
+   [
+    "înot",
+    "încet",
+    "înalt"
+   ],
+   "Vânt are â în interior. Celelalte încep cu î."
+  ],
+  [
+   "De ce scriem â în cuvântul mână?",
+   "sunetul e în interior",
+   [
+    "sunetul e la început",
+    "sunetul e la sfârșit",
+    "e cuvânt scurt"
+   ],
+   "În interior scriem â din a.",
+   "✋"
+  ],
+  [
+   "De ce scriem î în cuvântul a coborî?",
+   "sunetul e la sfârșit",
+   [
+    "sunetul e în interior",
+    "sunetul e la început",
+    "e cuvânt lung"
+   ],
+   "La sfârșit scriem î din i.",
+   "🪜"
+  ],
+  [
+   "De ce scriem î în cuvântul înot?",
+   "sunetul e la început",
+   [
+    "sunetul e în interior",
+    "sunetul e la sfârșit",
+    "e cuvânt scurt"
+   ],
+   "La început scriem î din i.",
+   "🏊"
+  ]
+ ],
+ "greu": [
+  [
+   "Care propoziție este scrisă corect?",
+   "Mâine înotăm în râu.",
+   [
+    "Mîine înotăm în râu.",
+    "Mâine ânotăm în râu.",
+    "Mâine înotăm în rîu."
+   ],
+   "Mâine și râu cu â, înotăm cu î."
+  ],
+  [
+   "Care propoziție este scrisă corect?",
+   "Câinele aleargă pe câmp.",
+   [
+    "Cîinele aleargă pe câmp.",
+    "Câinele aleargă pe cîmp.",
+    "Cîinele aleargă pe cîmp."
+   ],
+   "Câinele și câmp: â în interior.",
+   "🐶"
+  ],
+  [
+   "Care propoziție este scrisă corect?",
+   "Noi coborâm încet.",
+   [
+    "Noi coborîm încet.",
+    "Noi coborâm âncet.",
+    "Noi coborîm âncet."
+   ],
+   "Coborâm cu â (interior), încet cu î (început)."
+  ],
+  [
+   "Care propoziție este scrisă corect?",
+   "Mama a hotărât să plecăm.",
+   [
+    "Mama a hotărît să plecăm.",
+    "Mama a hotarât să plecăm.",
+    "Mama a hotărît să plecâm."
+   ],
+   "Hotărât: sunetul e în interior, deci â."
+  ],
+  [
+   "Care propoziție este scrisă corect?",
+   "Îngerul zâmbește în vis.",
+   [
+    "Ângerul zâmbește în vis.",
+    "Îngerul zîmbește în vis.",
+    "Îngerul zâmbește ân vis."
+   ],
+   "Îngerul și în cu î, zâmbește cu â."
+  ],
+  [
+   "Care propoziție este scrisă corect?",
+   "Bătrânul hrănește gâștele.",
+   [
+    "Bătrînul hrănește gâștele.",
+    "Bătrânul hrănește gîștele.",
+    "Bătrînul hrănește gîștele."
+   ],
+   "Bătrânul și gâștele: â în interior.",
+   "👴"
+  ],
+  [
+   "Care propoziție este scrisă corect?",
+   "La târg cumpărăm brânză.",
+   [
+    "La tîrg cumpărăm brânză.",
+    "La târg cumpărăm brînză.",
+    "La tîrg cumpărăm brînză."
+   ],
+   "Târg și brânză: â în interior.",
+   "🧀"
+  ],
+  [
+   "Care propoziție este scrisă corect?",
+   "Rândunica a venit înapoi.",
+   [
+    "Rîndunica a venit înapoi.",
+    "Rândunica a venit ânapoi.",
+    "Rândunica a venit inapoi."
+   ],
+   "Rândunica cu â, înapoi cu î.",
+   "🐦"
+  ],
+  [
+   "Care propoziție este scrisă corect?",
+   "Zâna cântă un cântec.",
+   [
+    "Zîna cântă un cântec.",
+    "Zâna cîntă un cântec.",
+    "Zâna cântă un cîntec."
+   ],
+   "Zâna, cântă, cântec: â în interior.",
+   "🧚"
+  ],
+  [
+   "Care propoziție este scrisă corect?",
+   "Vântul bate încet.",
+   [
+    "Vîntul bate încet.",
+    "Vântul bate âncet.",
+    "Vântul bate incet."
+   ],
+   "Vântul cu â, încet cu î.",
+   "💨"
+  ],
+  [
+   "Care cuvânt are și î, și â?",
+   "întâi",
+   [
+    "înger",
+    "câine",
+    "mână"
+   ],
+   "Întâi: î la început, â în interior."
+  ],
+  [
+   "Care cuvânt are și î, și â?",
+   "întâmplare",
+   [
+    "încet",
+    "pâine",
+    "râu"
+   ],
+   "Întâmplare: î la început, â în interior."
+  ],
+  [
+   "Care cuvânt are și î, și â?",
+   "a târî",
+   [
+    "a coborî",
+    "vânt",
+    "înot"
+   ],
+   "A târî: â în interior, î la sfârșit."
+  ],
+  [
+   "Care cuvânt are de două ori â?",
+   "fântână",
+   [
+    "câine",
+    "înger",
+    "mână"
+   ],
+   "Fân-tâ-nă: două â în interior.",
+   "⛲"
+  ],
+  [
+   "Care cuvânt are de două ori â?",
+   "pârâu",
+   [
+    "râu",
+    "pâine",
+    "înot"
+   ],
+   "Pâ-râu: două â în interior.",
+   "🏞️"
+  ],
+  [
+   "Cum se scrie corect?",
+   "întâlnire",
+   [
+    "întîlnire",
+    "ântâlnire",
+    "întalnire"
+   ],
+   "Î la început, â în interior."
+  ],
+  [
+   "Cum se scrie corect?",
+   "încântat",
+   [
+    "încîntat",
+    "âncântat",
+    "încantat"
+   ],
+   "Î la început, â în interior.",
+   "😊"
+  ],
+  [
+   "Cum se scrie corect?",
+   "fântână",
+   [
+    "fîntînă",
+    "fântînă",
+    "fîntână"
+   ],
+   "Ambele sunete sunt în interior: â.",
+   "⛲"
+  ],
+  [
+   "Cum se scrie corect?",
+   "pârâu",
+   [
+    "pîrîu",
+    "pârîu",
+    "pîrâu"
+   ],
+   "Ambele sunete sunt în interior: â.",
+   "🏞️"
+  ],
+  [
+   "Cum se scrie corect?",
+   "a târî",
+   [
+    "a tîrî",
+    "a târâ",
+    "a tîrâ"
+   ],
+   "Â în interior, î la sfârșit."
+  ],
+  [
+   "De câte ori se aude sunetul î, â în cuvântul pârâu?",
+   "de două ori",
+   [
+    "o dată",
+    "de trei ori",
+    "niciodată"
+   ],
+   "Pâ-râu: de două ori."
+  ],
+  [
+   "De câte ori scriem â în cuvântul mâncând?",
+   "de două ori",
+   [
+    "o dată",
+    "de trei ori",
+    "niciodată"
+   ],
+   "Mân-când: de două ori, în interior."
+  ],
+  [
+   "Câte litere â sunt? Mâine mănânc pâine cu brânză.",
+   "patru",
+   [
+    "trei",
+    "cinci",
+    "două"
+   ],
+   "Mâine, mănânc, pâine, brânză."
+  ],
+  [
+   "Câte litere î sunt? În iarnă îmi place înghețata.",
+   "trei",
+   [
+    "două",
+    "patru",
+    "una"
+   ],
+   "În, îmi, înghețata."
+  ],
+  [
+   "Câte litere â sunt? Câinele bătrân stă lângă fântână.",
+   "cinci",
+   [
+    "patru",
+    "trei",
+    "șase"
+   ],
+   "Câinele, bătrân, lângă și două în fântână."
+  ],
+  [
+   "Câte cuvinte încep cu î? Îngerul înoată încet în râu.",
+   "patru",
+   [
+    "trei",
+    "două",
+    "cinci"
+   ],
+   "Îngerul, înoată, încet, în."
+  ],
+  [
+   "Ana a scris cîine. Ce trebuie să schimbe?",
+   "î cu â",
+   [
+    "â cu î",
+    "c cu ch",
+    "i cu e"
+   ],
+   "Sunetul e în interior: câine."
+  ],
+  [
+   "Dan a scris ânger. Ce trebuie să schimbe?",
+   "â cu î",
+   [
+    "î cu â",
+    "g cu gh",
+    "e cu ea"
+   ],
+   "Sunetul e la început: înger."
+  ],
+  [
+   "Mara a scris a coborâ. Ce trebuie să schimbe?",
+   "â cu î",
+   [
+    "î cu â",
+    "o cu oa",
+    "a cu ă"
+   ],
+   "Sunetul e la sfârșit: a coborî."
+  ],
+  [
+   "Ilie a scris noi coborîm. Ce trebuie să schimbe?",
+   "î cu â",
+   [
+    "â cu î",
+    "o cu oa",
+    "m cu n"
+   ],
+   "Sunetul e în interior: coborâm."
+  ],
+  [
+   "A coborî. Noi …",
+   "coborâm",
+   [
+    "coborîm",
+    "coboram",
+    "coborim"
+   ],
+   "Sunetul a ajuns în interior: â.",
+   "🪜"
+  ],
+  [
+   "A hotărî. Noi …",
+   "hotărâm",
+   [
+    "hotărîm",
+    "hotăram",
+    "hotărim"
+   ],
+   "Sunetul a ajuns în interior: â.",
+   "🤔"
+  ],
+  [
+   "A doborî. Noi …",
+   "doborâm",
+   [
+    "doborîm",
+    "doboram",
+    "doborim"
+   ],
+   "Sunetul a ajuns în interior: â.",
+   "🌲"
+  ],
+  [
+   "A târî. Noi …",
+   "târâm",
+   [
+    "tîrîm",
+    "târîm",
+    "tîrâm"
+   ],
+   "Ambele sunete sunt în interior: â."
+  ],
+  [
+   "De ce scriem a coborî cu î, dar coborâm cu â?",
+   "sunetul și-a schimbat locul",
+   [
+    "sunt cuvinte diferite",
+    "așa e mai frumos",
+    "coborâm e la plural"
+   ],
+   "În coborâm, sunetul nu mai e la sfârșit, ci în interior."
+  ],
+  [
+   "Care cuvânt este scris greșit?",
+   "rîu",
+   [
+    "pâine",
+    "înot",
+    "a coborî"
+   ],
+   "Corect: râu, cu â în interior."
+  ],
+  [
+   "Care cuvânt este scris greșit?",
+   "âncet",
+   [
+    "mâine",
+    "câmp",
+    "a hotărî"
+   ],
+   "Corect: încet, cu î la început."
+  ],
+  [
+   "Care cuvânt este scris greșit?",
+   "a doborâ",
+   [
+    "înger",
+    "zână",
+    "târg"
+   ],
+   "Corect: a doborî, cu î la sfârșit."
+  ],
+  [
+   "Care cuvânt este scris greșit?",
+   "brînză",
+   [
+    "înalt",
+    "gând",
+    "vânt"
+   ],
+   "Corect: brânză, cu â în interior."
+  ],
+  [
+   "Câte cuvinte sunt scrise greșit? Mîine mergem la rîu.",
+   "două",
+   [
+    "unul",
+    "trei",
+    "niciunul"
+   ],
+   "Mîine și rîu. Corect: mâine, râu."
+  ],
+  [
+   "Câte cuvinte sunt scrise greșit? Îngerul cântă încet.",
+   "niciunul",
+   [
+    "unul",
+    "două",
+    "trei"
+   ],
+   "Toate sunt corecte."
+  ],
+  [
+   "Câte cuvinte sunt scrise greșit? Ân târg am cumpărat brînză.",
+   "două",
+   [
+    "unul",
+    "trei",
+    "niciunul"
+   ],
+   "Ân și brînză. Corect: în, brânză."
+  ],
+  [
+   "În cuvântul întâi scriem î la început și â în interior.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Î-ntâi: î la început, â în interior."
+  ],
+  [
+   "În cuvântul coborâm scriem î.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Sunetul e în interior: coborâm."
+  ],
+  [
+   "Cuvântul râu se scrie rîu.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "În interior scriem â: râu."
+  ],
+  [
+   "Care pereche este scrisă corect?",
+   "a coborî – coborâm",
+   [
+    "a coborâ – coborâm",
+    "a coborî – coborîm",
+    "a coborâ – coborîm"
+   ],
+   "La sfârșit î, în interior â."
+  ],
+  [
+   "Care pereche este scrisă corect?",
+   "a hotărî – hotărâm",
+   [
+    "a hotărâ – hotărâm",
+    "a hotărî – hotărîm",
+    "a hotărâ – hotărîm"
+   ],
+   "La sfârșit î, în interior â."
+  ],
+  [
+   "Ce literă lipsește din ambele? r_u, p_ine",
+   "â",
+   [
+    "î",
+    "a",
+    "i"
+   ],
+   "Ambele au sunetul în interior."
+  ],
+  [
+   "Ce literă lipsește din ambele? _nger, a cobor_",
+   "î",
+   [
+    "â",
+    "i",
+    "a"
+   ],
+   "La început și la sfârșit: î."
+  ],
+  [
+   "Ce literă lipsește? Nu vreau să cobor_ acum.",
+   "î",
+   [
+    "â",
+    "i",
+    "a"
+   ],
+   "Coborî: sunetul e la sfârșit."
+  ],
+  [
+   "Ce literă lipsește? Voi hotăr_ți unde mergem.",
+   "â",
+   [
+    "î",
+    "a",
+    "i"
+   ],
+   "Hotărâți: sunetul e în interior."
+  ],
+  [
+   "Ce literă lipsește? Ei au hotăr_t să plece.",
+   "â",
+   [
+    "î",
+    "a",
+    "i"
+   ],
+   "Hotărât: sunetul e în interior."
+  ],
+  [
+   "Ce literă lipsește? Afară e _ntuneric.",
+   "î",
+   [
+    "â",
+    "i",
+    "a"
+   ],
+   "Întuneric: sunetul e la început.",
+   "🌑"
+  ],
+  [
+   "Ce literă lipsește? Bunicul are o fânt_nă.",
+   "â",
+   [
+    "î",
+    "a",
+    "i"
+   ],
+   "Fântână: sunetul e în interior.",
+   "⛲"
+  ],
+  [
+   "Ce literă lipsește? Apa începe să izvor_.",
+   "î",
+   [
+    "â",
+    "i",
+    "a"
+   ],
+   "Izvorî: sunetul e la sfârșit.",
+   "💧"
+  ]
+ ]
+}

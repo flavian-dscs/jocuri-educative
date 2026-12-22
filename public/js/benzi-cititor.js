@@ -344,7 +344,7 @@ export function citesteEpisod(container, ep, opt = {}) {
           h('p', {}, vaUrma ? 'Ce crezi că se va întâmpla mai departe? Povestește-i cuiva!' : 'Kooli are energie plină, datorită ție!'),
           urm?.disponibil ? h('button', { class: 'bz-btn galben', onclick: urm.deschide }, `▶ Episodul ${urm.nr}`) : urm ? h('p', {}, `⏳ Episodul ${urm.nr} apare ${dataScurta(urm.data)}.`) : null,
           h('div', { class: 'bz-volume', style: { justifyContent: 'center', marginTop: '10px' } },
-            h('button', { class: 'bz-btn', onclick: () => { gata = false; idx = 0; radacina.replaceChildren(...corp()); arata(); if (mod === 'asculta') porneste(); } }, '🔁 Din nou'),
+            h('button', { class: 'bz-btn', onclick: () => { gata = false; idx = 0; radacina.replaceChildren(...corp().filter(Boolean)); arata(); if (mod === 'asculta') porneste(); } }, '🔁 Din nou'),
             opt.inapoi ? h('button', { class: 'bz-btn', onclick: () => (opresteVocea(), opt.inapoi()) }, '📚 Toate episoadele') : null))),
     );
   }
@@ -362,7 +362,7 @@ export function citesteEpisod(container, ep, opt = {}) {
   ];
   deseneazaModuri();
   radacina.classList.toggle('doar-imagini', mod === 'singur');
-  radacina.replaceChildren(...corp());
+  radacina.replaceChildren(...corp().filter(Boolean));
   container.replaceChildren(radacina);
   arata();
   if (pornit) ruleaza();

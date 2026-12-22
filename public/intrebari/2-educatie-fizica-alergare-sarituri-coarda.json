@@ -130,7 +130,7 @@
    "bastoane pe sol",
    [
     "ziduri înalte",
-    "mașini parcate",
+    "mașini parcate pe stradă",
     "copaci mari"
    ],
    "Bastoane, gărdulețe joase.",
@@ -198,7 +198,7 @@
    "Cum aterizăm după o săritură?",
    "pe vârfuri, ca un arc",
    [
-    "pe călcâie, țepeni",
+    "pe călcâie, țepeni ca un băț",
     "pe genunchi",
     "pe spate"
    ],
@@ -242,7 +242,7 @@
    "Cum ne aplecăm la întoarcerea de la jalon?",
    "puțin spre interior",
    [
-    "mult spre exterior",
+    "mult spre exterior, în afară",
     "în spate",
     "deloc"
    ],
@@ -464,7 +464,7 @@
    [
     "coatele lângă corp",
     "mânerele ușor",
-    "încheieturile"
+    "încheieturile mâinilor"
    ],
    "Rotește din umeri.",
    "🪢"
@@ -552,7 +552,7 @@
    "Ce face Ioana greșit: rotește din umeri și sare foarte sus?",
    "din încheieturi, sărituri mici",
    [
-    "trebuie să sară și mai sus",
+    "trebuie să sară și mai sus, cât poate",
     "trebuie să rotească mai larg",
     "nu greșește nimic"
    ],
@@ -730,7 +730,7 @@
    [
     "trag tare de coardă până se rupe",
     "arunc coarda în colegi",
-    "mă supăr și plec acasă"
+    "mă supăr și plec acasă, fără să spun"
    ],
    "Reluăm încet.",
    "🪢"
@@ -838,7 +838,7 @@
    "Ce înseamnă desprinderea de pe un picior?",
    "pornim săritura de pe un picior",
    [
-    "săritura pornește de pe ambele",
+    "săritura pornește de pe ambele picioare",
     "nu sărim",
     "aterizăm pe mâini"
    ],
@@ -988,7 +988,7 @@
    [
     "urechile",
     "ochii",
-    "nasul"
+    "nasul și gura"
    ],
    "Gleznele lucrează la sărituri.",
    "🦶"
@@ -1177,7 +1177,7 @@
    [
     "două",
     "opt",
-    "una"
+    "una singură"
    ],
    "Aterizare, încălțări, loc, teren, gât.",
    "5️⃣"
@@ -1221,7 +1221,7 @@
    [
     "e corect așa",
     "ne întoarcem sărind",
-    "ne întoarcem prin obstacole"
+    "ne întoarcem prin obstacole, repede"
    ],
    "Nu încurcăm colegii.",
    "❌"
@@ -1287,7 +1287,7 @@
    [
     "sari și mai sus, cât poți",
     "rotește din umeri",
-    "ține coatele departe de corp"
+    "ține coatele departe de corp, larg"
    ],
    "Săritura mică obosește mai greu.",
    "🐇"
@@ -1296,7 +1296,7 @@
    "Ce sfat îi dai lui Vlad, care răstoarnă jaloanele?",
    "încetinește puțin și fă pași mici",
    [
-    "aleargă mai repede, cu pași mari",
+    "aleargă mai repede, cu pași foarte mari",
     "închide ochii",
     "ocolește larg tot terenul"
    ],
@@ -1340,7 +1340,7 @@
    "Ce semnal e potrivit pentru un copil care nu aude bine?",
    "un semnal vizual, cu stegulețul",
    [
-    "un fluier mai tare și mai lung",
+    "un fluier mai tare și mai lung, de trei ori",
     "o șoaptă la ureche",
     "un semnal la telefon"
    ],
@@ -1374,7 +1374,7 @@
    "alergarea pe loc",
    [
     "mersul ghemuit",
-    "rostogolirea",
+    "rostogolirea înainte",
     "târârea"
    ],
    "De pe un picior pe altul.",
@@ -1417,7 +1417,7 @@
    "De ce ne aplecăm spre interior la jalon?",
    "ca să nu ne ducă viteza în afară",
    [
-    "ca să atingem jalonul cu mâna",
+    "ca să atingem jalonul cu mâna dreaptă",
     "ca să cădem",
     "ca să ne oprim lângă el"
    ],
@@ -1428,7 +1428,7 @@
    "Ce faci dacă în timpul traseului începe să plouă și iarba devine udă?",
    "încetinesc și ascult profesorul",
    [
-    "alerg mai repede pe iarba udă",
+    "alerg mai repede pe iarba udă, alunecând",
     "sar la coardă pe iarbă",
     "nu mă opresc"
    ],

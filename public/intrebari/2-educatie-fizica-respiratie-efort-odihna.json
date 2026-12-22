@@ -43,7 +43,7 @@
    [
     "obosim repede",
     "ne plictisim",
-    "dormim mai bine"
+    "dormim mai bine noaptea"
    ],
    "Mușchii încălziți se rănesc mai greu.",
    "🛡️"
@@ -63,7 +63,7 @@
    "Cum se numește odihna în care ne mișcăm încet?",
    "odihnă activă",
    [
-    "somn adânc",
+    "somn adânc, pe saltea",
     "încălzire",
     "sprint"
    ],
@@ -158,7 +158,7 @@
    [
     "sete",
     "somn",
-    "foame"
+    "foame mare"
    ],
    "Aerul ne dă putere.",
    "💪"
@@ -190,7 +190,7 @@
    "odihna activă",
    [
     "încălzirea",
-    "efortul mare",
+    "efortul mare, maxim",
     "startul"
    ],
    "După efort, odihna.",
@@ -268,7 +268,7 @@
    [
     "se oprește",
     "bate mai încet",
-    "nu se schimbă"
+    "nu se schimbă deloc"
    ],
    "Efortul grăbește inima.",
    "❤️"
@@ -311,7 +311,7 @@
    "inima bate încă repede",
    [
     "ne e prea frig",
-    "e interzis să dormim",
+    "e interzis să dormim la sport",
     "nu e niciun motiv"
    ],
    "Mersul ușor ajută inima.",
@@ -473,7 +473,7 @@
    [
     "încălzire",
     "sprint",
-    "efort maxim"
+    "efort maxim, din nou"
    ],
    "Ne refacem mișcându-ne.",
    "🚶"
@@ -560,7 +560,7 @@
    "tragem mult aer, adânc",
    [
     "dăm aerul afară tare",
-    "ne ținem respirația",
+    "ne ținem respirația mult",
     "respirăm scurt și des"
    ],
    "Umplem bine plămânii.",
@@ -570,7 +570,7 @@
    "Ce înseamnă o expirație forțată?",
    "dăm aerul afară cu putere",
    [
-    "tragem aer pe nas încet",
+    "tragem aer pe nas, foarte încet",
     "nu respirăm deloc",
     "înghițim aer"
    ],
@@ -933,7 +933,7 @@
    "Ce este „repausul”?",
    "perioada de odihnă",
    [
-    "perioada de efort",
+    "perioada de efort mare",
     "încălzirea",
     "alergarea"
    ],
@@ -989,7 +989,7 @@
    "alergarea de viteză",
    [
     "mersul ușor",
-    "respirația adâncă",
+    "respirația adâncă, liniștită",
     "statul pe bancă"
    ],
    "Viteza cere efort mare.",
@@ -1360,7 +1360,7 @@
    [
     "cât de repede alergăm",
     "câți colegi sunt în echipă",
-    "ce culoare are tricoul"
+    "ce culoare are tricoul nostru"
    ],
    "Echilibrul dintre lucru și odihnă.",
    "⚖️"
@@ -1414,7 +1414,7 @@
    "încălzirea e la început",
    [
     "e corect așa",
-    "încălzirea e la mijloc",
+    "încălzirea e la mijlocul orei",
     "nu facem încălzire"
    ],
    "Înainte de efort.",
@@ -1426,7 +1426,7 @@
    [
     "e corect așa",
     "alergăm mai tare",
-    "stăm în picioare nemișcați"
+    "stăm în picioare nemișcați, ca statuile"
    ],
    "Odihna activă.",
    "❌"
@@ -1479,7 +1479,7 @@
    "Ce faci după meciul din parc?",
    "mă plimb ușor și beau apă",
    [
-    "mă culc pe iarbă imediat",
+    "mă culc pe iarbă imediat, transpirat",
     "încep alt meci",
     "mănânc multe dulciuri"
    ],
@@ -1523,7 +1523,7 @@
    "Ce rol are nasul în respirație?",
    "încălzește și curăță aerul",
    [
-    "ne ajută să auzim",
+    "ne ajută să auzim mai bine",
     "ne ține de cald urechile",
     "nu are rol"
    ],
@@ -1585,7 +1585,7 @@
    [
     "culcatul e mai obositor",
     "odihna activă e mai rapidă",
-    "nu e mai bună"
+    "nu e mai bună deloc"
    ],
    "Treptat e mai sănătos.",
    "🚶"

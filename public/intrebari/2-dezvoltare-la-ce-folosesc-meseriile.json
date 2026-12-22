@@ -87,7 +87,7 @@
    [
     "farmacista",
     "vânzătoarea",
-    "bucătăreasa"
+    "bucătăreasa școlii"
    ],
    "Învățătoarea ne învață carte.",
    "👩‍🏫"
@@ -120,7 +120,7 @@
    [
     "morarul",
     "fermierul",
-    "brutarul"
+    "brutarul din cartier"
    ],
    "Vânzătorul ne-o vinde.",
    "🏪"
@@ -608,7 +608,7 @@
    "nu avem făină pentru pâine",
    [
     "grâul crește mai repede",
-    "pâinea ajunge mai repede",
+    "pâinea ajunge mai repede la magazin",
     "nu se schimbă nimic"
    ],
    "Fiecare meserie e o verigă.",
@@ -630,7 +630,7 @@
    "sănătatea oamenilor",
    [
     "case noi pe stradă",
-    "pâine proaspătă",
+    "pâine proaspătă, caldă",
     "haine noi"
    ],
    "Medicul ne ajută să fim sănătoși.",
@@ -828,7 +828,7 @@
    "meseriile oamenilor din jur",
    [
     "numele jucăriilor tale",
-    "desenele animate preferate",
+    "desenele animate preferate de colegi",
     "mâncărurile preferate"
    ],
    "Pliantul prezintă meseriile din zonă.",
@@ -926,7 +926,7 @@
    "De ce avem nevoie unii de alții?",
    "nimeni nu poate face singur totul",
    [
-    "fiecare poate face singur totul",
+    "fiecare poate face singur totul, fără ajutor",
     "nu avem nevoie",
     "doar copiii au nevoie de ajutor"
    ],
@@ -939,7 +939,7 @@
    [
     "medicul dentist",
     "farmacistul",
-    "mecanicul"
+    "mecanicul de la service"
    ],
    "Veterinarul îngrijește animalele.",
    "🐮"
@@ -961,7 +961,7 @@
    [
     "brutarul",
     "croitorul",
-    "pictorul"
+    "pictorul de tablouri"
    ],
    "Polițistul dirijează și circulația.",
    "🚦"
@@ -1088,7 +1088,7 @@
    "cântărețul",
    [
     "zidarul",
-    "mecanicul",
+    "mecanicul auto",
     "morarul"
    ],
    "Cântărețul ne aduce bucurie.",

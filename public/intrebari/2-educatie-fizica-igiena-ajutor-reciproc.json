@@ -567,7 +567,7 @@
    [
     "ne schimbăm tricoul, alergăm, ne spălăm",
     "ne spălăm, alergăm, mergem ușor",
-    "ne așezăm brusc, nu ne spălăm, plecăm"
+    "ne așezăm brusc, nu ne spălăm și plecăm acasă"
    ],
    "Întâi mers ușor, apoi spălat și tricou uscat.",
    "🔢"
@@ -730,7 +730,7 @@
    "Ce faci cu tricoul transpirat după oră?",
    "îl pun într-o pungă și îl duc la spălat",
    [
-    "îl las în dulap o săptămână întreagă",
+    "îl las ud în dulap o săptămână întreagă",
     "îl dau unui coleg",
     "îl port și mâine"
    ],
@@ -785,7 +785,7 @@
    "Ce facem dacă un coleg spune „Nu, mulțumesc” la ajutor?",
    "respectăm răspunsul",
    [
-    "îl ajutăm cu forța",
+    "îl ajutăm cu forța, oricum",
     "ne supărăm",
     "râdem de el"
    ],
@@ -874,8 +874,8 @@
    "dacă are șireturile legate",
    [
     "dacă are bani de buzunar",
-    "dacă are telefonul",
-    "dacă are bomboane"
+    "dacă are telefonul încărcat",
+    "dacă are bomboane în ghiozdan"
    ],
    "Verificări reciproce de echipament.",
    "👟"
@@ -928,7 +928,7 @@
    "Când e potrivit să-i ținem gleznele unui coleg?",
    "la abdomene, în pereche",
    [
-    "la alergarea de viteză",
+    "la alergarea de viteză, pe pistă",
     "la săritura la coardă",
     "la înot"
    ],
@@ -1043,8 +1043,8 @@
    "Cine își alege singur cum să-l ajute pe coleg la exercițiu?",
    "nimeni, ne arată profesorul",
    [
-    "fiecare copil cum vrea",
-    "cel mai mare copil",
+    "fiecare copil cum vrea el",
+    "cel mai mare copil din clasă",
     "căpitanul"
    ],
    "Ajutăm cum arată profesorul.",
@@ -1089,7 +1089,7 @@
    [
     "a început să râdă",
     "a obosit profesorul",
-    "a sunat clopoțelul de intrare"
+    "a sunat clopoțelul de intrare în clase"
    ],
    "Apoi schimbăm rolurile.",
    "🔁"
@@ -1168,7 +1168,7 @@
    [
     "colegul",
     "fratele",
-    "prietenul"
+    "prietenul cel mai bun"
    ],
    "Profesorul ne arată.",
    "👨‍🏫"
@@ -1200,7 +1200,7 @@
    "să mutăm un coleg căzut care nu se ridică",
    [
     "să-i spunem bravo",
-    "să ținem saltelele drepte la rostogolire",
+    "să ținem saltelele drepte la rostogolire, cu grijă",
     "să mergem pe lângă bancă"
    ],
    "Îl putem răni mai tare.",
@@ -1232,7 +1232,7 @@
    "Ana a căzut și spune că o doare glezna. Ce faci întâi?",
    "rămân lângă ea și chem profesorul",
    [
-    "o ridic și o duc repede la bancă",
+    "o ridic și o duc repede la bancă, singur",
     "îi spun să mai alerge",
     "o las și continui"
    ],
@@ -1254,7 +1254,7 @@
    "Ioana a terminat sportul și vrea să plece direct la ore cu tricoul ud. Ce îi spui?",
    "Schimbă tricoul, ca să nu răcești.",
    [
-    "E bine, se usucă singur pe tine.",
+    "E bine, se usucă singur pe tine, afară.",
     "Pune o geacă peste el.",
     "Dă-mi mie tricoul tău ud."
    ],
@@ -1342,7 +1342,7 @@
    "Care e rolul copilului care numără la abdomene?",
    "ține gleznele și numără cu voce tare",
    [
-    "face abdomenele în locul colegului",
+    "face abdomenele în locul colegului, mai repede",
     "stă deoparte",
     "strigă la coleg"
    ],
@@ -1397,7 +1397,7 @@
    "Ce greșeală e în: „Am amețit, dar continui ca să termin”?",
    "mă opresc și spun profesorului",
    [
-    "trebuie să alerg mai repede",
+    "trebuie să alerg mai repede, ca să treacă",
     "e corect așa",
     "mă culc pe pistă"
    ],
@@ -1508,7 +1508,7 @@
    "durere, amețeală sau stare de rău",
    [
     "zâmbet și energie multă",
-    "respirație liniștită și ușoară",
+    "respirație liniștită și ușoară, ca în somn",
     "sete mică"
    ],
    "Ne oprim și anunțăm.",

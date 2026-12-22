@@ -174,7 +174,7 @@
    "crește și se odihnește",
    [
     "se îmbolnăvește",
-    "obosește și mai tare",
+    "obosește și mai tare a doua zi",
     "uită tot"
    ],
    "În somn corpul crește și se odihnește.",
@@ -420,7 +420,7 @@
    [
     "cina",
     "povestea",
-    "ghiozdanul"
+    "ghiozdanul pregătit"
    ],
    "Ziua începe cu micul dejun.",
    "🥐"
@@ -442,7 +442,7 @@
    [
     "facem tema",
     "mergem la culcare",
-    "ne spălăm pe dinți"
+    "ne spălăm pe dinți și ne culcăm"
    ],
    "După școală, masa și puțină odihnă.",
    "🍲"
@@ -1177,7 +1177,7 @@
    [
     "tabletă, tabletă, cină, somn la 23:00",
     "joacă, televizor, temă la 22:00",
-    "temă, televizor până la miezul nopții"
+    "temă, apoi televizor până la miezul nopții"
    ],
    "Programul bun are temă, joacă, somn la timp.",
    "🗓️"
@@ -1219,7 +1219,7 @@
    "Ce greșeală are programul lui Dan: „7:00 joacă pe tabletă, 8:00 școala”?",
    "lipsesc igiena și micul dejun",
    [
-    "școala începe prea devreme",
+    "școala începe mult prea devreme",
     "trezirea e prea târzie",
     "nu e nicio greșeală"
    ],
@@ -1275,7 +1275,7 @@
    "să închidă ecranul mai devreme",
    [
     "să se trezească mai devreme",
-    "să stea mai mult la tabletă",
+    "să stea și mai mult la tabletă",
     "să nu mai mănânce"
    ],
    "Ecranele seara târziu ne strică somnul.",
@@ -1285,7 +1285,7 @@
    "Care e motivul principal pentru care un copil are nevoie de zece ore de somn?",
    "corpul crește și se odihnește",
    [
-    "ca să nu meargă la școală",
+    "ca să nu meargă la școală a doua zi",
     "ca să nu facă teme",
     "ca să nu se joace"
    ],
@@ -1562,7 +1562,7 @@
    [
     "încă două ore de teme",
     "o oră la telefon",
-    "să nu mai fac nimic"
+    "să nu mai fac nimic toată ziua"
    ],
    "Alternăm efortul cu mișcarea.",
    "🚶"
@@ -1582,7 +1582,7 @@
    "Ce înseamnă un program flexibil?",
    "se poate schimba când e nevoie",
    [
-    "nu se schimbă niciodată",
+    "nu se schimbă niciodată, orice ar fi",
     "se face fără ore",
     "se schimbă în fiecare minut"
    ],

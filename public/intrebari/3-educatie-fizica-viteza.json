@@ -1,0 +1,1579 @@
+{
+ "id": "3-educatie-fizica-viteza",
+ "titlu": "Viteza: de reacție, de execuție și de deplasare",
+ "clasa": 3,
+ "materie": "educatie-fizica",
+ "usor": [
+  [
+   "Câte „fețe” are viteza în lecție?",
+   "3",
+   [
+    "2",
+    "5",
+    "10"
+   ],
+   "De reacție, de execuție și de deplasare."
+  ],
+  [
+   "Ce este viteza de reacție?",
+   "cât de repede pornești la semnal",
+   [
+    "cât de mult poți alerga fără pauză",
+    "cât de sus sari",
+    "cât de greu ridici"
+   ],
+   "Timpul dintre semnal și prima mișcare."
+  ],
+  [
+   "Profesorul fluieră și pornești. Semnalul a fost...",
+   "auzit",
+   [
+    "văzut cu ochii",
+    "simțit pe umăr",
+    "mirosit"
+   ],
+   "Fluierul îl auzim.",
+   "📣"
+  ],
+  [
+   "Profesorul ridică un steguleț și pornești. Semnalul a fost...",
+   "văzut",
+   [
+    "auzit cu urechile",
+    "simțit pe spate",
+    "gustat"
+   ],
+   "Stegulețul îl vedem.",
+   "🚩"
+  ],
+  [
+   "Un coleg te atinge pe umăr și pornești. Semnalul a fost...",
+   "simțit",
+   [
+    "auzit de departe",
+    "văzut cu ochii",
+    "mirosit"
+   ],
+   "Atingerea o simțim pe piele."
+  ],
+  [
+   "Ce viteză măsoară testul riglei?",
+   "de reacție",
+   [
+    "de deplasare pe 20 de metri",
+    "de execuție",
+    "de rezistență"
+   ],
+   "Prindem rigla imediat ce cade."
+  ],
+  [
+   "La testul riglei, ce înseamnă un număr mai mic?",
+   "am reacționat mai repede",
+   [
+    "am reacționat mai încet",
+    "am prins rigla de sus",
+    "rigla e stricată"
+   ],
+   "Cu cât numărul e mai mic, cu atât reacția e mai rapidă.",
+   "📏"
+  ],
+  [
+   "Cine dă drumul riglei la test?",
+   "un adult",
+   [
+    "tu, cu cealaltă mână",
+    "un copil mic",
+    "nimeni"
+   ],
+   "Adultul îi dă drumul fără să te anunțe."
+  ],
+  [
+   "Ce este viteza de execuție?",
+   "o singură mișcare foarte iute",
+   [
+    "o alergare foarte lungă și lentă",
+    "o pauză lungă",
+    "o săritură în apă"
+   ],
+   "Contează cât de iute e mișcarea."
+  ],
+  [
+   "Care exercițiu antrenează viteza de execuție?",
+   "bătăi rapide din palme",
+   [
+    "alergarea lungă și foarte lentă",
+    "statul într-un picior",
+    "somnul de prânz"
+   ],
+   "O mișcare scurtă, cât mai iute."
+  ],
+  [
+   "Ce arată viteza de deplasare?",
+   "cât de repede parcurgi o distanță",
+   [
+    "cât de sus poți să sari",
+    "cât de mult cântărești",
+    "cât de înalt ești"
+   ],
+   "De exemplu, cât de repede alergi 20 de metri."
+  ],
+  [
+   "Pe ce parte a tălpii alergăm când vrem să fim rapizi?",
+   "pe pingea",
+   [
+    "pe călcâie",
+    "apăsat, pe toată talpa",
+    "pe marginea tălpii"
+   ],
+   "Pingeaua e partea din față a tălpii."
+  ],
+  [
+   "Ce este pingeaua?",
+   "partea din față a tălpii",
+   [
+    "călcâiul piciorului",
+    "partea din spate a gleznei",
+    "degetul mic"
+   ],
+   "Alergăm repede pe pingea."
+  ],
+  [
+   "Cum ținem corpul la alergarea de viteză?",
+   "ușor aplecat înainte",
+   [
+    "lăsat mult pe spate",
+    "foarte rigid și drept",
+    "aplecat lateral"
+   ],
+   "Corpul ușor aplecat ne duce înainte."
+  ],
+  [
+   "Cum ținem brațele la alergarea de viteză?",
+   "îndoite din cot",
+   [
+    "întinse sus, deasupra capului",
+    "lipite de corp, nemișcate",
+    "în buzunare"
+   ],
+   "Brațele îndoite se mișcă iute."
+  ],
+  [
+   "Cum se mișcă brațele la alergarea de viteză?",
+   "înainte și înapoi",
+   [
+    "prin fața pieptului",
+    "deloc, stau nemișcate",
+    "în cercuri mari"
+   ],
+   "Pe lângă corp, înainte și înapoi."
+  ],
+  [
+   "Unde privim când alergăm de viteză?",
+   "spre sosire",
+   [
+    "la picioarele noastre",
+    "în spate, la colegi",
+    "spre cer"
+   ],
+   "Privim înainte, spre linia de sosire.",
+   "🏁"
+  ],
+  [
+   "Ce facem între două alergări de viteză?",
+   "pauză cu mers",
+   [
+    "încă o alergare, fără oprire",
+    "ne culcăm pe jos",
+    "mâncăm ceva"
+   ],
+   "Mergem și ne liniștim respirația."
+  ],
+  [
+   "Când facem alergări de viteză?",
+   "după încălzire",
+   [
+    "imediat după masă",
+    "la începutul orei, cu mușchii reci",
+    "înainte de somn"
+   ],
+   "Viteza cere mușchi încălziți."
+  ],
+  [
+   "Pe ce distanțe antrenăm viteza de deplasare?",
+   "scurte",
+   [
+    "foarte lungi, de câțiva kilometri",
+    "de o oră întreagă",
+    "până obosim de tot"
+   ],
+   "Câteva zeci de metri."
+  ],
+  [
+   "O lovitură foarte iute în minge arată viteza...",
+   "de execuție",
+   [
+    "de deplasare pe distanțe lungi",
+    "de reacție",
+    "de rezistență"
+   ],
+   "O singură mișcare iute."
+  ],
+  [
+   "Cât de repede alergi 20 de metri arată viteza...",
+   "de deplasare",
+   [
+    "de reacție la fluier",
+    "de execuție",
+    "de echilibru"
+   ],
+   "Parcurgi o distanță."
+  ],
+  [
+   "Pornești imediat ce auzi fluierul. Ce viteză folosești?",
+   "de reacție",
+   [
+    "de deplasare",
+    "de execuție a unei lovituri",
+    "de rezistență"
+   ],
+   "Reacționăm la semnal."
+  ],
+  [
+   "Viteza obosește corpul...",
+   "repede",
+   [
+    "foarte încet, abia după ore",
+    "deloc",
+    "doar seara"
+   ],
+   "De aceea alergăm scurt, cu pauze lungi."
+  ],
+  [
+   "Ce fel de pauze facem la antrenamentul de viteză?",
+   "lungi",
+   [
+    "foarte scurte, de o secundă",
+    "niciuna",
+    "doar la final"
+   ],
+   "Pauzele lungi ne refac."
+  ],
+  [
+   "Adevărat sau fals: viteza o antrenăm doar după încălzire.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Mușchii încălziți sunt pregătiți de efort."
+  ],
+  [
+   "Adevărat sau fals: brațele merg prin fața pieptului la alergarea de viteză.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Brațele merg înainte și înapoi, pe lângă corp."
+  ],
+  [
+   "Adevărat sau fals: dacă mișcăm brațele mai repede, picioarele merg și ele mai repede.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Picioarele urmează ritmul brațelor."
+  ],
+  [
+   "Ce urmează picioarele la alergare?",
+   "ritmul brațelor",
+   [
+    "vântul din spate",
+    "umbra colegilor",
+    "muzica din boxe"
+   ],
+   "Brațele rapide, picioare rapide."
+  ],
+  [
+   "Unde antrenăm alergarea de viteză?",
+   "afară sau la sală",
+   [
+    "pe hol, printre colegi",
+    "în clasă, printre bănci",
+    "pe scările școlii"
+   ],
+   "Avem nevoie de loc liber."
+  ],
+  [
+   "În ce joc folosim toate cele trei viteze?",
+   "Ratele și vânătorii",
+   [
+    "Țară, țară, vrem ostași",
+    "Fazan",
+    "Telefonul fără fir"
+   ],
+   "Vedem mingea, ne ferim și fugim."
+  ],
+  [
+   "Ce semnal e auzit?",
+   "fluierul",
+   [
+    "stegulețul",
+    "atingerea pe umăr",
+    "brațul ridicat"
+   ],
+   "Fluierul îl auzim."
+  ],
+  [
+   "Ce semnal e văzut?",
+   "stegulețul ridicat",
+   [
+    "fluierul profesorului",
+    "bătaia din palme",
+    "atingerea pe umăr"
+   ],
+   "Stegulețul îl vedem."
+  ],
+  [
+   "Cum facem pașii mărunți pe loc pentru viteză?",
+   "pe vârfuri, cât mai repede",
+   [
+    "pe călcâie, foarte încet",
+    "cu genunchii întinși, rar",
+    "cu ochii închiși"
+   ],
+   "Pași mărunți, repezi, pe vârfuri."
+  ],
+  [
+   "Câte bătăi din palme poți face în 10 secunde? Ce antrenezi așa?",
+   "viteza de execuție",
+   [
+    "viteza de deplasare",
+    "rezistența",
+    "mobilitatea"
+   ],
+   "Mișcări scurte, cât mai iuți."
+  ],
+  [
+   "Ce rămâne important chiar dacă mișcarea e foarte rapidă?",
+   "să fie corectă",
+   [
+    "să fie zgomotoasă",
+    "să fie strâmbă",
+    "să fie cu ochii închiși"
+   ],
+   "Repede, dar corect."
+  ],
+  [
+   "Ce facem după o alergare de viteză, ca să ne liniștim?",
+   "mergem la pas",
+   [
+    "ne culcăm imediat pe jos",
+    "alergăm din nou",
+    "sărim coarda"
+   ],
+   "Mersul liniștește respirația."
+  ],
+  [
+   "La testul riglei, ce ții deschis lângă capătul de jos?",
+   "degetul mare și arătătorul",
+   [
+    "toată palma, lipită",
+    "doar degetul mic",
+    "ambele mâini"
+   ],
+   "Prinzi rigla între degetul mare și arătător."
+  ],
+  [
+   "La testul riglei, adultul te anunță când dă drumul?",
+   "nu",
+   [
+    "da"
+   ],
+   "Nu te anunță, ca să vadă cât de repede reacționezi."
+  ],
+  [
+   "De câte ori încerci testul riglei?",
+   "de mai multe ori",
+   [
+    "o singură dată",
+    "niciodată",
+    "de o sută de ori"
+   ],
+   "Încerci de câteva ori și notezi cel mai bun."
+  ],
+  [
+   "Ce rezultat notezi la testul riglei?",
+   "cel mai bun",
+   [
+    "cel mai slab dintre toate",
+    "primul, oricum ar fi",
+    "niciunul"
+   ],
+   "Notezi cel mai bun rezultat."
+  ],
+  [
+   "Ai prins rigla la 12 cm și la 8 cm. Când ai reacționat mai repede?",
+   "la 8 cm",
+   [
+    "la 12 cm",
+    "la fel de repede",
+    "nu se poate ști"
+   ],
+   "Numărul mai mic arată reacție mai rapidă."
+  ],
+  [
+   "Ai prins rigla la 10 cm și la 15 cm. Care e rezultatul mai bun?",
+   "10 cm",
+   [
+    "15 cm",
+    "25 cm",
+    "5 cm"
+   ],
+   "Numărul mai mic e mai bun."
+  ],
+  [
+   "O atingere pe umăr este un stimul...",
+   "tactil",
+   [
+    "auditiv",
+    "vizual",
+    "muzical"
+   ],
+   "Tactil înseamnă simțit prin atingere."
+  ],
+  [
+   "Fluierul este un stimul...",
+   "auditiv",
+   [
+    "vizual",
+    "tactil",
+    "luminos"
+   ],
+   "Auditiv înseamnă auzit."
+  ],
+  [
+   "Stegulețul ridicat este un stimul...",
+   "vizual",
+   [
+    "auditiv",
+    "tactil",
+    "sonor"
+   ],
+   "Vizual înseamnă văzut."
+  ],
+  [
+   "Care exercițiu e pentru viteza de reacție?",
+   "start la fluier",
+   [
+    "alergare ușoară de 10 minute",
+    "întinderi lente",
+    "mers pe bancă"
+   ],
+   "Pornim imediat la semnal."
+  ],
+  [
+   "Care exercițiu e pentru viteza de deplasare?",
+   "alergare de 20 de metri",
+   [
+    "prinderea riglei",
+    "o bătaie din palme",
+    "stat într-un picior"
+   ],
+   "Parcurgem repede o distanță."
+  ],
+  [
+   "Ce înseamnă „sosire”?",
+   "locul unde se termină cursa",
+   [
+    "locul de unde pornim",
+    "pauza dintre curse",
+    "linia de la mijloc"
+   ],
+   "La sosire terminăm cursa."
+  ],
+  [
+   "Ce înseamnă „start”?",
+   "locul și momentul plecării",
+   [
+    "sfârșitul cursei",
+    "pauza de odihnă",
+    "locul de băut apă"
+   ],
+   "La start pornim."
+  ],
+  [
+   "Iepu se laudă că e cel mai...",
+   "iute iepuraș",
+   [
+    "puternic urs",
+    "lent melc",
+    "înalt copac"
+   ],
+   "Iepurii sunt foarte rapizi.",
+   "🐰"
+  ],
+  [
+   "Ce simți după o alergare de viteză?",
+   "respir mai repede",
+   [
+    "respir mai rar ca în somn",
+    "nu simt nimic",
+    "mi se face frig"
+   ],
+   "Efortul rapid ne face să respirăm des."
+  ],
+  [
+   "Ce viteză folosești când lovești repede mingea cu piciorul?",
+   "de execuție",
+   [
+    "de reacție la fluier",
+    "de deplasare",
+    "de echilibru"
+   ],
+   "O singură mișcare foarte iute."
+  ],
+  [
+   "Ce faci dacă te doare ceva în timpul unui sprint?",
+   "mă opresc și spun profesorului",
+   [
+    "alerg și mai repede",
+    "ascund durerea",
+    "mai fac trei sprinturi"
+   ],
+   "Durerea e un semnal de oprire."
+  ]
+ ],
+ "normal": [
+  [
+   "Ai prins rigla la 14 cm, 9 cm și 11 cm. Care e cel mai bun rezultat?",
+   "9 cm",
+   [
+    "14 cm",
+    "11 cm",
+    "34 cm"
+   ],
+   "Cel mai mic număr arată cea mai rapidă reacție."
+  ],
+  [
+   "Ana a prins rigla la 7 cm, iar Dan la 13 cm. Cine a reacționat mai repede?",
+   "Ana",
+   [
+    "Dan",
+    "amândoi la fel",
+    "niciunul"
+   ],
+   "Ana a prins-o mai jos pe riglă, adică mai repede."
+  ],
+  [
+   "Andrei a alergat 20 m în 5 secunde, iar Maria în 4 secunde. Cine a fost mai rapid?",
+   "Maria",
+   [
+    "Andrei",
+    "au fost la fel",
+    "nu se poate ști"
+   ],
+   "Timpul mai mic înseamnă viteză mai mare."
+  ],
+  [
+   "Timpi la 30 m: Ion 7 s, Ema 6 s, Radu 8 s. Cine a câștigat?",
+   "Ema",
+   [
+    "Ion",
+    "Radu",
+    "Ion și Radu"
+   ],
+   "Cel mai mic timp câștigă."
+  ],
+  [
+   "Timpi la 20 m: Lia 5 s, Toma 4 s, Sara 6 s. Cine a fost ultimul?",
+   "Sara",
+   [
+    "Toma",
+    "Lia",
+    "Toma și Lia"
+   ],
+   "Cel mai mare timp e ultimul."
+  ],
+  [
+   "Ai făcut 30 de bătăi din palme în 10 secunde, iar a doua oară 34. Cu câte ai făcut mai multe?",
+   "4",
+   [
+    "3",
+    "14",
+    "64"
+   ],
+   "34 − 30 = 4."
+  ],
+  [
+   "De ce alergăm repede doar pe distanțe scurte la antrenament?",
+   "viteza obosește corpul repede",
+   [
+    "distanțele lungi sunt interzise",
+    "nu avem destul loc niciodată",
+    "așa e mai plictisitor"
+   ],
+   "Efortul maxim nu poate ține mult."
+  ],
+  [
+   "De ce facem pauze lungi între alergările de viteză?",
+   "ca să ne refacem",
+   [
+    "ca să ne plictisim pe margine",
+    "ca să răcim mușchii",
+    "ca să plecăm acasă"
+   ],
+   "După pauză putem fi din nou rapizi."
+  ],
+  [
+   "De ce nu ducem brațele prin fața pieptului la sprint?",
+   "ca să nu ne răsucim",
+   [
+    "ca să nu ne vadă colegii",
+    "ca să ne fie cald",
+    "ca să alergăm mai încet"
+   ],
+   "Brațele pe lângă corp țin corpul drept."
+  ],
+  [
+   "Elena aleargă pe călcâie la sprint. Ce îi spui?",
+   "aleargă pe pingea",
+   [
+    "aleargă și mai apăsat pe călcâie",
+    "ține brațele nemișcate",
+    "privește în jos, la tălpi"
+   ],
+   "Pe pingea alergăm mai repede."
+  ],
+  [
+   "Victor aleargă privind în spate, la colegi. Ce greșește?",
+   "trebuie să privească spre sosire",
+   [
+    "nu greșește nimic, e foarte bine",
+    "trebuie să privească spre cer",
+    "trebuie să închidă ochii"
+   ],
+   "Privim înainte, spre sosire."
+  ],
+  [
+   "George ține brațele întinse și nemișcate la sprint. Ce îi spui?",
+   "îndoaie-le din cot și mișcă-le",
+   [
+    "ține-le și mai drepte, ca bețele",
+    "pune-le în buzunare",
+    "ține-le sus"
+   ],
+   "Brațele active ne ajută să fim rapizi."
+  ],
+  [
+   "Care e greșeala: „Am alergat 5 sprinturi la rând, fără nicio pauză.”",
+   "lipsesc pauzele cu mers",
+   [
+    "prea puține sprinturi pentru o oră",
+    "trebuia mai repede",
+    "trebuia pe călcâie"
+   ],
+   "Între sprinturi facem pauză cu mers."
+  ],
+  [
+   "Care e greșeala: „Am început ora cu un sprint, fără încălzire.”",
+   "lipsește încălzirea",
+   [
+    "sprintul a fost prea scurt",
+    "trebuia cu ochii închiși",
+    "nu e nicio greșeală"
+   ],
+   "Viteza vine doar după încălzire."
+  ],
+  [
+   "Care pereche e corectă?",
+   "fluier – semnal auzit",
+   [
+    "steguleț – semnal auzit",
+    "atingere – semnal văzut",
+    "fluier – semnal simțit"
+   ],
+   "Fluierul se aude."
+  ],
+  [
+   "Care pereche se potrivește?",
+   "viteză de execuție – o lovitură iute",
+   [
+    "viteză de reacție – alergare de 30 m",
+    "viteză de deplasare – testul riglei",
+    "viteză de execuție – start la fluier"
+   ],
+   "Execuția e o singură mișcare iute."
+  ],
+  [
+   "Ce viteză arată un portar care sare imediat după minge când o vede lovită?",
+   "de reacție",
+   [
+    "de deplasare pe teren",
+    "de rezistență",
+    "de mobilitate"
+   ],
+   "Reacționează la un semnal văzut."
+  ],
+  [
+   "Ce viteză arată un copil care bate de multe ori din palme, foarte repede?",
+   "de execuție și repetiție",
+   [
+    "de deplasare pe 50 de metri",
+    "de reacție la atingere",
+    "de echilibru static"
+   ],
+   "Mișcări scurte, repetate iute."
+  ],
+  [
+   "Ce viteză folosești când alergi până la linia de sosire?",
+   "de deplasare",
+   [
+    "de execuție a unei bătăi",
+    "de reacție la steguleț",
+    "de echilibru"
+   ],
+   "Parcurgi o distanță."
+  ],
+  [
+   "La un start, ce viteză folosești prima dată?",
+   "de reacție",
+   [
+    "de deplasare pe toată cursa",
+    "de rezistență",
+    "de mobilitate"
+   ],
+   "Întâi reacționăm la semnal."
+  ],
+  [
+   "Ce înseamnă viteza de repetiție?",
+   "aceeași mișcare, de multe ori, iute",
+   [
+    "o mișcare făcută o singură dată, încet",
+    "o pauză foarte lungă",
+    "o alergare lentă"
+   ],
+   "Repetăm iute aceeași mișcare."
+  ],
+  [
+   "Care joc antrenează viteza de reacție la un semnal văzut?",
+   "pornim când se ridică stegulețul",
+   [
+    "alergăm ușor zece minute în jurul terenului",
+    "stăm într-un picior",
+    "facem întinderi"
+   ],
+   "Semnalul vizual e stegulețul."
+  ],
+  [
+   "Care joc antrenează viteza de reacție la un semnal tactil?",
+   "pornim când ne atinge colegul pe umăr",
+   [
+    "pornim când auzim fluierul",
+    "pornim când vedem stegulețul",
+    "nu pornim deloc"
+   ],
+   "Tactil înseamnă prin atingere."
+  ],
+  [
+   "Care e diferența dintre viteza de execuție și cea de deplasare?",
+   "execuția e o mișcare, deplasarea e o distanță",
+   [
+    "sunt exact la fel",
+    "execuția e mai lentă",
+    "deplasarea e o bătaie din palme"
+   ],
+   "Execuție: o mișcare. Deplasare: un drum."
+  ],
+  [
+   "Testul riglei: de ce nu te anunță adultul când dă drumul?",
+   "ca să vadă reacția ta",
+   [
+    "ca să râdă puțin de tine",
+    "ca să cadă rigla pe jos",
+    "ca să fie mai ușor pentru tine"
+   ],
+   "Altfel ai ghici momentul."
+  ],
+  [
+   "Cum aleargă un copil când „alergăm pe distanțe și direcții variate”?",
+   "schimbă direcția la semnal",
+   [
+    "aleargă doar în cerc, încet",
+    "stă pe loc",
+    "merge cu spatele, rar"
+   ],
+   "Schimbăm direcția rapid."
+  ],
+  [
+   "La alergarea cu schimbare de direcție, ce te ajută să nu cazi?",
+   "pași mărunți la întoarcere",
+   [
+    "pași uriași la întoarcere",
+    "ochii închiși",
+    "brațele ținute în buzunare"
+   ],
+   "Pașii mici ne țin echilibrul."
+  ],
+  [
+   "Ce alegi pentru antrenamentul de viteză?",
+   "4 alergări de 20 m, cu pauze",
+   [
+    "o alergare de o oră, fără pauză",
+    "20 de sprinturi fără oprire",
+    "stat pe bancă"
+   ],
+   "Scurt, rapid, cu pauze."
+  ],
+  [
+   "Ce simte un copil care face sprint după sprint, fără pauze?",
+   "obosește și devine mai lent",
+   [
+    "devine tot mai rapid, la fiecare sprint",
+    "nu simte nimic",
+    "se odihnește"
+   ],
+   "Fără pauze, viteza scade."
+  ],
+  [
+   "De ce e bine să fii rapid la Ratele și vânătorii?",
+   "ca să te ferești de minge",
+   [
+    "ca să prinzi rațele cu mâna",
+    "ca să stai pe loc",
+    "ca să arunci departe"
+   ],
+   "Reacționăm, ne ferim și fugim."
+  ],
+  [
+   "Ce faci în pauza dintre două sprinturi?",
+   "merg și respir liniștit",
+   [
+    "mă așez pe jos, pe betonul rece",
+    "alerg în continuare",
+    "beau multă apă rece"
+   ],
+   "Mersul ne reface."
+  ],
+  [
+   "Adevărat sau fals: la viteza de execuție contează cât drum parcurgi.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Contează cât de iute e mișcarea, nu drumul."
+  ],
+  [
+   "Adevărat sau fals: un semnal poate fi auzit, văzut sau simțit.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Trei feluri de semnale: auditiv, vizual, tactil."
+  ],
+  [
+   "Adevărat sau fals: la testul riglei, un număr mai mare e un rezultat mai bun.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Numărul mai mic e mai bun."
+  ],
+  [
+   "Care e ordinea bună la ora de viteză?",
+   "încălzire, sprinturi cu pauze, revenire",
+   [
+    "sprinturi, încălzire, plecare",
+    "revenire, sprinturi, încălzire",
+    "sprinturi fără pauză"
+   ],
+   "Întâi încălzirea, la final revenirea."
+  ],
+  [
+   "Care parte a corpului „dă ritmul” picioarelor la sprint?",
+   "brațele",
+   [
+    "urechile",
+    "gâtul",
+    "ochii"
+   ],
+   "Picioarele urmează brațele."
+  ],
+  [
+   "Ce poziție are corpul la start, gata de pornire?",
+   "ușor aplecat înainte",
+   [
+    "lăsat pe spate, relaxat",
+    "așezat pe jos",
+    "întors cu spatele la pistă"
+   ],
+   "Aplecarea ne ajută să pornim repede."
+  ],
+  [
+   "De ce alergăm pe pingea, nu pe călcâie?",
+   "pașii sunt mai iuți",
+   [
+    "pe călcâie e mai rapid",
+    "pingeaua e mai moale",
+    "așa nu obosim deloc"
+   ],
+   "Pingeaua ne împinge înainte."
+  ],
+  [
+   "Ce poți face acasă pentru viteza de execuție?",
+   "pași mărunți pe loc, 10 secunde",
+   [
+    "alergări de 50 m pe hol",
+    "sprint pe scări",
+    "săritura peste canapea"
+   ],
+   "Exerciții pe loc, în siguranță."
+  ],
+  [
+   "Ce NU faci acasă pentru viteză?",
+   "sprint pe holul îngust",
+   [
+    "testul riglei cu un adult",
+    "bătăi din palme 10 secunde",
+    "pași mărunți pe loc"
+   ],
+   "Sprintul se face afară sau la sală."
+  ],
+  [
+   "Ce semnal ar fi potrivit pentru un copil care nu aude bine?",
+   "stegulețul ridicat",
+   [
+    "fluierul",
+    "strigătul „start”",
+    "clopoțelul de la intrare"
+   ],
+   "Un semnal vizual se vede."
+  ],
+  [
+   "Ce semnal poți folosi când nu te poți uita la profesor?",
+   "fluierul",
+   [
+    "stegulețul ridicat",
+    "un gest cu mâna",
+    "o lumină mică"
+   ],
+   "Un semnal auzit nu trebuie văzut."
+  ],
+  [
+   "Care e greșeala: „Mă uit la picioare când alerg.”",
+   "trebuie să privesc spre sosire",
+   [
+    "trebuie să privesc în spate",
+    "nu e o greșeală",
+    "trebuie să închid ochii"
+   ],
+   "Privim înainte, spre sosire."
+  ],
+  [
+   "Care e greșeala: „Alerg de viteză imediat după ce am mâncat.”",
+   "după masă, corpul are nevoie de odihnă",
+   [
+    "nu e nicio greșeală",
+    "trebuia să mănânc mai mult",
+    "trebuia să alerg pe călcâie"
+   ],
+   "Nu alergăm repede imediat după masă."
+  ],
+  [
+   "Câte semnale diferite poți folosi la un start?",
+   "3: auzit, văzut, simțit",
+   [
+    "doar unul, fluierul profesorului",
+    "10 feluri de fluiere",
+    "niciunul"
+   ],
+   "Stimuli auditivi, vizuali, tactili."
+  ],
+  [
+   "Ce viteză folosește un copil care prinde o minge aruncată brusc spre el?",
+   "de reacție",
+   [
+    "de deplasare pe distanțe lungi",
+    "de rezistență",
+    "de mobilitate"
+   ],
+   "Reacționează la ce vede."
+  ],
+  [
+   "Ce viteză folosește un jucător care fuge spre poartă pe tot terenul?",
+   "de deplasare",
+   [
+    "de reacție la fluier",
+    "de execuție a unui pas",
+    "de echilibru"
+   ],
+   "Parcurge o distanță mare repede."
+  ],
+  [
+   "Ce faci dacă ai prins rigla la 20 cm la prima încercare?",
+   "mai încerc de câteva ori",
+   [
+    "renunț la test pentru totdeauna",
+    "mă supăr pe adult",
+    "notez 20 și plec"
+   ],
+   "Încercăm de mai multe ori, notăm cel mai bun."
+  ],
+  [
+   "Ce arată bătăile din palme numărate în 10 secunde?",
+   "cât de iute repeți o mișcare",
+   [
+    "cât de departe alergi",
+    "cât de mult rezisti",
+    "cât de sus sari"
+   ],
+   "Viteza de execuție și repetiție."
+  ],
+  [
+   "Care e semnul că ai alergat prea mult fără pauză?",
+   "nu mai pot fi rapid și gâfâi",
+   [
+    "sunt tot mai rapid la fiecare tură",
+    "respir foarte liniștit",
+    "nu simt nimic"
+   ],
+   "Atunci facem pauză cu mers."
+  ],
+  [
+   "Ce alegi pentru încălzire înainte de sprint?",
+   "alergare ușoară și mișcări ale încheieturilor",
+   [
+    "un sprint maxim, direct",
+    "stat jos 10 minute",
+    "un somn scurt"
+   ],
+   "Încălzirea pregătește mușchii."
+  ],
+  [
+   "Viteza de deplasare se poate antrena și pe direcții variate. Ce înseamnă?",
+   "înainte, lateral, înapoi, în zigzag",
+   [
+    "doar înainte, în linie",
+    "doar pe loc",
+    "doar cu ochii închiși"
+   ],
+   "Schimbăm direcțiile."
+  ]
+ ],
+ "greu": [
+  [
+   "Ai prins rigla la 15 cm, 12 cm, 18 cm și 10 cm. Care e cel mai bun și care e cel mai slab?",
+   "10 cm și 18 cm",
+   [
+    "18 cm și 10 cm",
+    "12 cm și 15 cm",
+    "10 cm și 12 cm"
+   ],
+   "Cel mai mic număr e cel mai bun, cel mai mare cel mai slab."
+  ],
+  [
+   "Ai prins rigla la 16 cm, apoi la 11 cm. Cu câți cm te-ai îmbunătățit?",
+   "5",
+   [
+    "27",
+    "6",
+    "4"
+   ],
+   "16 − 11 = 5."
+  ],
+  [
+   "Timpi la 30 m: Ana 6 s, Bogdan 7 s, Carla 5 s, Dan 8 s. Care e ordinea de la primul la ultimul?",
+   "Carla, Ana, Bogdan, Dan",
+   [
+    "Dan, Bogdan, Ana, Carla",
+    "Ana, Carla, Dan, Bogdan",
+    "Carla, Bogdan, Ana, Dan"
+   ],
+   "Ordonăm de la timpul cel mai mic la cel mai mare."
+  ],
+  [
+   "Faci 4 sprinturi de 20 m. Câți metri alergi de viteză în total?",
+   "80",
+   [
+    "24",
+    "40",
+    "60"
+   ],
+   "4 × 20 = 80."
+  ],
+  [
+   "Faci 6 sprinturi de 30 m. Câți metri alergi de viteză?",
+   "180",
+   [
+    "36",
+    "120",
+    "150"
+   ],
+   "6 × 30 = 180."
+  ],
+  [
+   "Între 5 sprinturi faci pauze. Câte pauze sunt între ele?",
+   "4",
+   [
+    "5",
+    "6",
+    "10"
+   ],
+   "Între 5 alergări sunt 4 pauze."
+  ],
+  [
+   "Între 4 sprinturi faci pauze de câte 2 minute. Cât durează pauzele în total?",
+   "6 minute",
+   [
+    "8 minute",
+    "4 minute",
+    "2 minute"
+   ],
+   "3 pauze × 2 minute = 6 minute."
+  ],
+  [
+   "Ai făcut 28 de bătăi din palme în 10 secunde. Dacă ai păstra ritmul, câte ai face în 20 de secunde?",
+   "56",
+   [
+    "38",
+    "48",
+    "30"
+   ],
+   "28 × 2 = 56."
+  ],
+  [
+   "În 10 secunde faci 40 de pași mărunți. Câți pași faci în 5 secunde, în același ritm?",
+   "20",
+   [
+    "45",
+    "35",
+    "80"
+   ],
+   "Jumătate din timp, jumătate din pași."
+  ],
+  [
+   "Care exercițiu nu antrenează viteza?",
+   "stat într-un picior",
+   [
+    "start la fluier",
+    "sprint de 20 m",
+    "bătăi rapide din palme"
+   ],
+   "Statul nemișcat antrenează echilibrul."
+  ],
+  [
+   "Care exercițiu nu antrenează viteza de reacție?",
+   "alergarea ușoară de 10 minute",
+   [
+    "testul riglei",
+    "start la steguleț",
+    "prinderea unei mingi aruncate brusc"
+   ],
+   "Alergarea ușoară antrenează rezistența."
+  ],
+  [
+   "Care exercițiu nu se potrivește cu celelalte?",
+   "testul riglei",
+   [
+    "sprint de 20 m",
+    "alergare în zigzag",
+    "alergare de 30 m"
+   ],
+   "Celelalte trei sunt pentru viteza de deplasare."
+  ],
+  [
+   "Care exercițiu nu face parte din grupul lor?",
+   "sprintul de 30 m",
+   [
+    "bătăi din palme 10 s",
+    "pași mărunți pe loc",
+    "lovitură iute în minge"
+   ],
+   "Celelalte sunt pentru viteza de execuție."
+  ],
+  [
+   "La un start, profesorul fluieră și ridică stegulețul în același timp. Cine pornește mai repede?",
+   "cine reacționează mai repede",
+   [
+    "cine are pantofii cei mai noi",
+    "cine stă cel mai departe",
+    "cine e mai înalt"
+   ],
+   "Reacția la semnal face diferența."
+  ],
+  [
+   "Andrei pornește înainte de fluier. Ce înseamnă?",
+   "start greșit",
+   [
+    "reacție foarte bună, de campion",
+    "start corect",
+    "viteză de execuție"
+   ],
+   "Pornirea înainte de semnal e un start greșit."
+  ],
+  [
+   "Un copil aleargă cu corpul lăsat pe spate și pe călcâie. Ce două lucruri schimbă?",
+   "se apleacă ușor și aleargă pe pingea",
+   [
+    "se lasă și mai mult pe spate",
+    "ține brațele nemișcate",
+    "privește în sus și încetinește"
+   ],
+   "Corpul aplecat înainte și pingeaua."
+  ],
+  [
+   "Ioana aleargă cu brațele prin fața pieptului și se răsucește. Ce îi spui?",
+   "brațele pe lângă corp",
+   [
+    "brațele sus, peste cap",
+    "brațele nemișcate, lipite de corp",
+    "brațele în cercuri mari"
+   ],
+   "Așa nu se mai răsucește."
+  ],
+  [
+   "Ce s-ar întâmpla dacă ai face 10 sprinturi fără pauză?",
+   "ai deveni tot mai lent",
+   [
+    "ai deveni tot mai rapid",
+    "nu s-ar schimba nimic",
+    "te-ai odihni"
+   ],
+   "Viteza cere pauze lungi."
+  ],
+  [
+   "De ce o pauză lungă cu mers e mai bună decât să stai culcat pe jos?",
+   "mersul liniștește corpul încet",
+   [
+    "culcatul e interzis peste tot, oricând",
+    "mersul e mai obositor",
+    "nu e nicio diferență"
+   ],
+   "Mersul ajută revenirea."
+  ],
+  [
+   "Care antrenament e cel mai bun pentru viteza de deplasare?",
+   "5 × 20 m, cu pauze cu mers",
+   [
+    "1 alergare de 3 km",
+    "5 × 20 m, fără pauze",
+    "5 minute de stat pe bancă, liniștit"
+   ],
+   "Distanțe scurte, cu pauze."
+  ],
+  [
+   "La Ratele și vânătorii, în ce ordine folosești vitezele?",
+   "reacție, execuție, deplasare",
+   [
+    "deplasare, reacție, execuție",
+    "execuție, deplasare, reacție",
+    "doar deplasare"
+   ],
+   "Vezi mingea, te ferești iute, fugi."
+  ],
+  [
+   "Ai alergat 20 m în 5 s. După o lună, în 4 s. Ce s-a întâmplat?",
+   "ai devenit mai rapid",
+   [
+    "ai devenit mai lent decât înainte",
+    "ai alergat mai mult",
+    "ai obosit"
+   ],
+   "Timpul mai mic arată viteză mai mare."
+  ],
+  [
+   "Cu câte secunde s-a îmbunătățit timpul de la 6 s la 5 s?",
+   "cu 1 secundă",
+   [
+    "cu 11 secunde",
+    "cu 5 secunde",
+    "cu 6 secunde"
+   ],
+   "6 − 5 = 1."
+  ],
+  [
+   "Ce viteză folosește un copil care fuge, iar la fluier se oprește brusc și se întoarce?",
+   "reacție și deplasare",
+   [
+    "doar rezistență",
+    "doar mobilitate",
+    "doar echilibru static"
+   ],
+   "Reacționează la fluier și se deplasează."
+  ],
+  [
+   "Care exemplu arată un stimul tactil la start?",
+   "colegul din spate te bate ușor pe umăr",
+   [
+    "profesorul fluieră tare",
+    "profesorul ridică stegulețul",
+    "aprinde o lanternă"
+   ],
+   "Tactil înseamnă prin atingere."
+  ],
+  [
+   "Care exemplu arată un stimul auditiv?",
+   "profesorul bate din palme",
+   [
+    "profesorul ridică mâna",
+    "profesorul aprinde o lumină",
+    "colegul te atinge"
+   ],
+   "Bătaia din palme se aude."
+  ],
+  [
+   "Care exemplu arată un stimul vizual?",
+   "profesorul coboară brusc brațul",
+   [
+    "profesorul fluieră",
+    "colegul te atinge ușor pe spate",
+    "profesorul strigă „start”"
+   ],
+   "Brațul coborât se vede."
+  ],
+  [
+   "De ce testul riglei se repetă de mai multe ori?",
+   "o încercare poate fi o întâmplare",
+   [
+    "rigla se strică după prima încercare",
+    "adultul vrea să se joace",
+    "ca să obosim"
+   ],
+   "Mai multe încercări dau un rezultat sigur."
+  ],
+  [
+   "Ce ar arăta prinderea riglei la 2 cm de fiecare dată?",
+   "o reacție foarte rapidă",
+   [
+    "o reacție foarte lentă",
+    "că nu ai prins-o niciodată",
+    "că rigla e prea scurtă"
+   ],
+   "Aproape de capăt înseamnă foarte repede."
+  ],
+  [
+   "Ce se întâmplă cu viteza dacă mușchii sunt reci?",
+   "e mai mică și ne putem răni",
+   [
+    "e mai mare decât oricând",
+    "nu se schimbă deloc",
+    "dispare complet"
+   ],
+   "Încălzirea ne face rapizi și ne ferește de accidentări."
+  ],
+  [
+   "Ce ar trebui să facă un copil care vrea să alerge mai repede, dar ține brațele moi și lente?",
+   "să miște brațele mai iute",
+   [
+    "să țină brațele în buzunare",
+    "să alerge pe călcâie",
+    "să se lase pe spate"
+   ],
+   "Picioarele urmează brațele."
+  ],
+  [
+   "Alergi un sprint de 20 m în zigzag, printre jaloane. Ce antrenezi în plus față de linia dreaptă?",
+   "schimbarea de direcție",
+   [
+    "rezistența pe distanțe lungi",
+    "mobilitatea gâtului",
+    "forța brațelor"
+   ],
+   "Direcții variate."
+  ],
+  [
+   "Care pereche e greșită?",
+   "testul riglei – viteza de deplasare",
+   [
+    "fluierul – stimul auditiv",
+    "sprintul – viteza de deplasare",
+    "bătăi din palme – viteza de execuție"
+   ],
+   "Testul riglei măsoară reacția."
+  ],
+  [
+   "Care pereche nu se potrivește?",
+   "atingere pe umăr – stimul vizual",
+   [
+    "steguleț – stimul vizual",
+    "fluier – stimul auditiv",
+    "bătaie din palme – stimul auditiv"
+   ],
+   "Atingerea e un stimul tactil."
+  ],
+  [
+   "Completează: Cu cât numărul de pe riglă e mai ___, cu atât reacția e mai rapidă.",
+   "mic",
+   [
+    "mare",
+    "lung",
+    "colorat"
+   ],
+   "Prinzi rigla mai devreme, deci mai jos."
+  ],
+  [
+   "Completează: La sprint alergăm pe ___, cu brațele îndoite din cot.",
+   "pingea",
+   [
+    "călcâie",
+    "toată talpa",
+    "marginea tălpii"
+   ],
+   "Pingeaua e partea din față a tălpii."
+  ],
+  [
+   "Completează: Între sprinturi facem pauze ___, cu mers.",
+   "lungi",
+   [
+    "scurte",
+    "inexistente",
+    "grăbite"
+   ],
+   "Viteza obosește repede, deci pauzele sunt lungi."
+  ],
+  [
+   "Adevărat sau fals: viteza de reacție poate fi antrenată și acasă, cu testul riglei.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Testul riglei se face cu un adult, acasă."
+  ],
+  [
+   "Adevărat sau fals: un copil rapid nu are nevoie de încălzire.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Toți ne încălzim înainte de viteză."
+  ],
+  [
+   "Ce greșește Mihai: „Fac sprinturi pe scările blocului, ca să fiu rapid.”",
+   "scările nu sunt un loc sigur",
+   [
+    "nu greșește, e perfect așa",
+    "trebuia să alerge pe călcâie",
+    "trebuia fără pauze"
+   ],
+   "Viteza se antrenează afară sau la sală."
+  ],
+  [
+   "Care antrenament combină toate cele trei viteze?",
+   "start la semnal, lovitură iute, sprint",
+   [
+    "doar alergare lungă",
+    "doar stat într-un picior",
+    "doar întinderi"
+   ],
+   "Reacție, execuție și deplasare."
+  ],
+  [
+   "Doi copii au timpi de 5 s la 20 m, dar unul a reacționat mai târziu la fluier. Ce înseamnă?",
+   "acela aleargă mai repede pe drum",
+   [
+    "acela e mai lent pe drum",
+    "au aceeași viteză de reacție",
+    "nu se poate alerga așa"
+   ],
+   "A pornit mai târziu, dar a ajuns la fel."
+  ],
+  [
+   "De ce se spune că viteza are „trei fețe”?",
+   "reacția, execuția și deplasarea sunt diferite",
+   [
+    "e o glumă fără sens",
+    "avem trei picioare",
+    "alergăm de trei ori"
+   ],
+   "Fiecare se antrenează altfel."
+  ],
+  [
+   "Ce schimbi la un joc de reacție ca să fie mai greu?",
+   "semnalul vine pe neașteptate",
+   [
+    "semnalul e anunțat dinainte, cu numărătoare",
+    "nu mai e semnal",
+    "toți pornesc oricând"
+   ],
+   "Semnalul neașteptat testează reacția."
+  ],
+  [
+   "Lucia face 20 de pași mărunți în 5 s, iar Paul 25 în 5 s. Cu câți pași a făcut Paul mai mult?",
+   "5",
+   [
+    "45",
+    "10",
+    "4"
+   ],
+   "25 − 20 = 5."
+  ],
+  [
+   "Ai 12 minute pentru sprinturi: fiecare sprint cu pauza lui durează 3 minute. Câte sprinturi faci?",
+   "4",
+   [
+    "3",
+    "9",
+    "36"
+   ],
+   "12 : 3 = 4."
+  ],
+  [
+   "Ce alegi pentru o oră de viteză în ziua în care e foarte cald?",
+   "sprinturi mai puține, pauze la umbră, apă",
+   [
+    "mai multe sprinturi, fără apă",
+    "sprinturi în soare, fără pauze",
+    "nicio încălzire"
+   ],
+   "Avem grijă de corp în căldură."
+  ],
+  [
+   "Care dintre acestea e o viteză de execuție, nu de deplasare?",
+   "o fentă rapidă, pe loc",
+   [
+    "un sprint de 30 m",
+    "alergare în zigzag",
+    "alergarea până la linia de sosire"
+   ],
+   "Fenta e o mișcare scurtă, pe loc."
+  ],
+  [
+   "Care dintre acestea e viteză de deplasare, nu de reacție?",
+   "alergarea de la start la sosire",
+   [
+    "pornirea la fluier",
+    "prinderea riglei",
+    "săritura după minge când o vezi"
+   ],
+   "Parcurgerea distanței."
+  ],
+  [
+   "De ce alergările de viteză la clasa a treia sunt de câteva zeci de metri, nu de sute?",
+   "viteza maximă ține puțin",
+   [
+    "sutele de metri nu există",
+    "terenul e mereu mic",
+    "așa e mai obositor"
+   ],
+   "Distanțele scurte păstrează viteza mare."
+  ],
+  [
+   "Care e cel mai bun loc pentru sprint?",
+   "terenul de sport, fără obstacole",
+   [
+    "parcarea, printre mașini",
+    "holul școlii",
+    "pe marginea drumului, pe trotuar"
+   ],
+   "Siguranța e pe primul loc."
+  ],
+  [
+   "Ce faci după ultima alergare de viteză a orei?",
+   "merg și fac întinderi ușoare",
+   [
+    "mă așez brusc pe jos",
+    "mai fac un sprint maxim",
+    "plec în fugă acasă"
+   ],
+   "Revenirea liniștește corpul."
+  ]
+ ]
+}

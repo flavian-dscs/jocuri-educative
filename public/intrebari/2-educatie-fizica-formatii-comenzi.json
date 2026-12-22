@@ -174,7 +174,7 @@
    "spre dreapta",
    [
     "spre stânga",
-    "în spate",
+    "în spate, peste umăr",
     "în jos"
    ],
    "Întoarcem capul spre dreapta.",
@@ -306,7 +306,7 @@
    "ne oprim",
    [
     "pornim",
-    "alergăm",
+    "alergăm în cerc",
     "sărim"
    ],
    "„Stai” înseamnă oprire.",
@@ -365,7 +365,7 @@
    [
     "numele lui",
     "vârsta lui",
-    "o poezie"
+    "o poezie scurtă"
    ],
    "Numărăm unu, doi, pe rând.",
    "🔢"
@@ -518,7 +518,7 @@
    "La dreapta!",
    [
     "La stânga!",
-    "Repaus!",
+    "Pe loc repaus!",
     "Marș!"
    ],
    "Comanda ne spune direcția.",
@@ -598,7 +598,7 @@
    [
     "aliniați",
     "drepți",
-    "amândouă"
+    "amândouă deodată"
    ],
    "„La dreapta” ne pregătește.",
    "📣"
@@ -827,7 +827,7 @@
    "Cine e „unu” și cine e „doi” la numărare?",
    "pe rând, din față spre spate",
    [
-    "cei înalți sunt unu",
+    "cei înalți sunt unu, ceilalți doi",
     "fetele sunt doi",
     "alege fiecare ce număr vrea"
    ],
@@ -861,7 +861,7 @@
    "comenzi scurte",
    [
     "povești lungi",
-    "cântece",
+    "cântece vesele",
     "ghicitori"
    ],
    "Comenzile sunt scurte și clare.",
@@ -1064,7 +1064,7 @@
    "în poziția drepți",
    [
     "culcați pe jos",
-    "așezați pe bancă",
+    "așezați pe bancă, la perete",
     "sărind"
    ],
    "La „Drepți” suntem gata.",
@@ -1143,7 +1143,7 @@
    "pas oblic înainte, lângă al 5-lea",
    [
     "rămâne pe loc",
-    "pas înapoi, lângă al 7-lea",
+    "pas înapoi, lângă al 7-lea, în spate",
     "merge în fața coloanei"
    ],
    "Cei cu doi vin lângă colegul cu unu din fața lor.",
@@ -1286,7 +1286,7 @@
    "pregătire",
    [
     "pornire",
-    "oprire",
+    "oprire bruscă",
     "aliniere"
    ],
    "Pregătire, apoi execuție.",
@@ -1318,7 +1318,7 @@
    "Ce greșeală e în: „La «La dreapta... aliniați!» întorc capul spre stânga”?",
    "capul se întoarce spre dreapta",
    [
-    "capul nu se întoarce deloc",
+    "capul nu se întoarce deloc, privim în jos",
     "ne așezăm",
     "e corect așa"
    ],
@@ -1384,7 +1384,7 @@
    "Care e cel mai sigur loc pentru jocul „Comanda ascunsă” acasă?",
    "un loc liber, fără mobilă",
    [
-    "lângă vitrina cu pahare",
+    "lângă vitrina cu pahare, în sufragerie",
     "pe scări",
     "pe pat"
    ],
@@ -1395,7 +1395,7 @@
    "De ce între cele două părți ale comenzii e o pauză?",
    "ca să ne pregătim în gând",
    [
-    "ca să pornim deja",
+    "ca să pornim deja, înaintea celorlalți",
     "ca să vorbim",
     "ca să plecăm"
    ],
@@ -1417,7 +1417,7 @@
    "Ce se întâmplă dacă un copil nu ascultă comanda până la capăt?",
    "pornește prea devreme",
    [
-    "pornește la timp",
+    "pornește exact la timp, corect",
     "merge mai frumos",
     "nimic"
    ],
@@ -1450,7 +1450,7 @@
    "Ce poziție păstrăm după ce ne aliniem?",
    "Drepți, privind înainte",
    [
-    "repaus, privind în jos",
+    "repaus, privind în jos, la pantofi",
     "ghemuit",
     "capul spre dreapta"
    ],
@@ -1538,7 +1538,7 @@
    "Ce face un copil după ce a auzit „La stânga!”?",
    "se întoarce cu fața spre stânga",
    [
-    "se întoarce spre dreapta",
+    "se întoarce cu fața spre dreapta, ușor",
     "face un pas înainte",
     "se așază"
    ],
@@ -1654,7 +1654,7 @@
    "se mută cei cu doi",
    [
     "e corect așa",
-    "se mută toți",
+    "se mută toți copiii",
     "nu se mută nimeni"
    ],
    "Cei cu unu rămân pe loc.",

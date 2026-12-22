@@ -1,0 +1,1860 @@
+{
+ "id": "3-matematica-siruri-reguli",
+ "titlu": "Șiruri de numere și modele repetitive: găsim regula",
+ "clasa": 3,
+ "materie": "matematica",
+ "usor": [
+  [
+   "Cum numărăm din 2 în 2? 2, 4, 6, …",
+   "8",
+   [
+    "7",
+    "10",
+    "9"
+   ],
+   "Adunăm 2.",
+   "📈"
+  ],
+  [
+   "Cum numărăm din 3 în 3? 3, 6, 9, …",
+   "12",
+   [
+    "10",
+    "11",
+    "13"
+   ],
+   "Adunăm 3.",
+   "📈"
+  ],
+  [
+   "Ce urmează? 🔴🔵🔴🔵🔴 …",
+   "🔵",
+   [
+    "🔴",
+    "🟢",
+    "🟡"
+   ],
+   "Roșu, albastru se repetă.",
+   "🔁"
+  ],
+  [
+   "Ce urmează? ⭐🌙🌙⭐🌙🌙⭐ …",
+   "🌙",
+   [
+    "⭐",
+    "☀️",
+    "☁️"
+   ],
+   "Grupul stea, lună, lună se repetă.",
+   "🔁"
+  ],
+  [
+   "43, 44, 45, 46, ? Ce număr urmează?",
+   "47",
+   [
+    "48",
+    "45",
+    "46"
+   ],
+   "Regula: adunăm 1 de fiecare dată.",
+   "📈"
+  ],
+  [
+   "16, 21, 26, 31, ? Ce număr urmează?",
+   "36",
+   [
+    "41",
+    "37",
+    "26"
+   ],
+   "Regula: adunăm 5 de fiecare dată.",
+   "📈"
+  ],
+  [
+   "170, 180, 190, 200, ? Ce număr urmează?",
+   "210",
+   [
+    "220",
+    "190",
+    "200"
+   ],
+   "Regula: adunăm 10 de fiecare dată.",
+   "📈"
+  ],
+  [
+   "5900, 6000, 6100, 6200, ? Ce număr urmează?",
+   "6300",
+   [
+    "6400",
+    "6310",
+    "6100"
+   ],
+   "Regula: adunăm 100 de fiecare dată.",
+   "📈"
+  ],
+  [
+   "Ce număr lipsește? 79, ?, 89, 94, 99",
+   "84",
+   [
+    "85",
+    "83",
+    "89"
+   ],
+   "Fiecare număr crește cu 5.",
+   "❓"
+  ],
+  [
+   "Care este regula șirului 214, 209, 204, 199?",
+   "scădem 5",
+   [
+    "adunăm 5",
+    "scădem 6",
+    "scădem 4"
+   ],
+   "Calculăm diferența dintre doi vecini.",
+   "🕵️"
+  ],
+  [
+   "51, 48, 45, 42, ? Ce număr urmează?",
+   "39",
+   [
+    "36",
+    "38",
+    "45"
+   ],
+   "Regula: scădem 3 de fiecare dată.",
+   "📉"
+  ],
+  [
+   "53, 50, 47, 44, ? Ce număr urmează?",
+   "41",
+   [
+    "38",
+    "40",
+    "47"
+   ],
+   "Regula: scădem 3 de fiecare dată.",
+   "📉"
+  ],
+  [
+   "440, 430, 420, 410, ? Ce număr urmează?",
+   "400",
+   [
+    "390",
+    "420",
+    "410"
+   ],
+   "Regula: scădem 10 de fiecare dată.",
+   "📉"
+  ],
+  [
+   "7700, 7600, 7500, 7400, ? Ce număr urmează?",
+   "7300",
+   [
+    "7200",
+    "7290",
+    "7500"
+   ],
+   "Regula: scădem 100 de fiecare dată.",
+   "📉"
+  ],
+  [
+   "Ce număr lipsește? 87, 90, ?, 96, 99",
+   "93",
+   [
+    "94",
+    "92",
+    "96"
+   ],
+   "Fiecare număr crește cu 3.",
+   "❓"
+  ],
+  [
+   "Care este regula șirului 285, 295, 305, 315?",
+   "adunăm 10",
+   [
+    "scădem 10",
+    "adunăm 20",
+    "adunăm 9"
+   ],
+   "Calculăm diferența dintre doi vecini.",
+   "🕵️"
+  ],
+  [
+   "11, 9, 7, 5, ? Ce număr urmează?",
+   "3",
+   [
+    "1",
+    "2",
+    "7"
+   ],
+   "Regula: scădem 2 de fiecare dată.",
+   "📉"
+  ],
+  [
+   "88, 83, 78, 73, ? Ce număr urmează?",
+   "68",
+   [
+    "63",
+    "67",
+    "78"
+   ],
+   "Regula: scădem 5 de fiecare dată.",
+   "📉"
+  ],
+  [
+   "820, 810, 800, 790, ? Ce număr urmează?",
+   "780",
+   [
+    "770",
+    "800",
+    "790"
+   ],
+   "Regula: scădem 10 de fiecare dată.",
+   "📉"
+  ],
+  [
+   "7900, 8000, 8100, 8200, ? Ce număr urmează?",
+   "8300",
+   [
+    "8400",
+    "8310",
+    "8100"
+   ],
+   "Regula: adunăm 100 de fiecare dată.",
+   "📈"
+  ],
+  [
+   "Ce număr lipsește? 70, 80, 90, ?, 110",
+   "100",
+   [
+    "110",
+    "90",
+    "101"
+   ],
+   "Fiecare număr crește cu 10.",
+   "❓"
+  ],
+  [
+   "Care este regula șirului 154, 149, 144, 139?",
+   "scădem 5",
+   [
+    "adunăm 5",
+    "scădem 6",
+    "scădem 4"
+   ],
+   "Calculăm diferența dintre doi vecini.",
+   "🕵️"
+  ],
+  [
+   "73, 75, 77, 79, ? Ce număr urmează?",
+   "81",
+   [
+    "83",
+    "82",
+    "77"
+   ],
+   "Regula: adunăm 2 de fiecare dată.",
+   "📈"
+  ],
+  [
+   "400, 410, 420, 430, ? Ce număr urmează?",
+   "440",
+   [
+    "450",
+    "420",
+    "430"
+   ],
+   "Regula: adunăm 10 de fiecare dată.",
+   "📈"
+  ],
+  [
+   "4700, 4600, 4500, 4400, ? Ce număr urmează?",
+   "4300",
+   [
+    "4200",
+    "4290",
+    "4500"
+   ],
+   "Regula: scădem 100 de fiecare dată.",
+   "📉"
+  ],
+  [
+   "Ce număr lipsește? 21, 23, ?, 27, 29",
+   "25",
+   [
+    "26",
+    "24",
+    "27"
+   ],
+   "Fiecare număr crește cu 2.",
+   "❓"
+  ],
+  [
+   "Care este regula șirului 272, 269, 266, 263?",
+   "scădem 3",
+   [
+    "adunăm 3",
+    "scădem 4",
+    "scădem 2"
+   ],
+   "Calculăm diferența dintre doi vecini.",
+   "🕵️"
+  ],
+  [
+   "48, 45, 42, 39, ? Ce număr urmează?",
+   "36",
+   [
+    "33",
+    "35",
+    "42"
+   ],
+   "Regula: scădem 3 de fiecare dată.",
+   "📉"
+  ],
+  [
+   "63, 68, 73, 78, ? Ce număr urmează?",
+   "83",
+   [
+    "88",
+    "84",
+    "73"
+   ],
+   "Regula: adunăm 5 de fiecare dată.",
+   "📈"
+  ],
+  [
+   "280, 270, 260, 250, ? Ce număr urmează?",
+   "240",
+   [
+    "230",
+    "260",
+    "250"
+   ],
+   "Regula: scădem 10 de fiecare dată.",
+   "📉"
+  ],
+  [
+   "7700, 7800, 7900, 8000, ? Ce număr urmează?",
+   "8100",
+   [
+    "8200",
+    "8110",
+    "7900"
+   ],
+   "Regula: adunăm 100 de fiecare dată.",
+   "📈"
+  ],
+  [
+   "Ce număr lipsește? 40, 50, 60, ?, 80",
+   "70",
+   [
+    "80",
+    "60",
+    "71"
+   ],
+   "Fiecare număr crește cu 10.",
+   "❓"
+  ],
+  [
+   "Care este regula șirului 487, 482, 477, 472?",
+   "scădem 5",
+   [
+    "adunăm 5",
+    "scădem 6",
+    "scădem 4"
+   ],
+   "Calculăm diferența dintre doi vecini.",
+   "🕵️"
+  ],
+  [
+   "35, 33, 31, 29, ? Ce număr urmează?",
+   "27",
+   [
+    "25",
+    "26",
+    "31"
+   ],
+   "Regula: scădem 2 de fiecare dată.",
+   "📉"
+  ],
+  [
+   "61, 56, 51, 46, ? Ce număr urmează?",
+   "41",
+   [
+    "36",
+    "40",
+    "51"
+   ],
+   "Regula: scădem 5 de fiecare dată.",
+   "📉"
+  ],
+  [
+   "740, 730, 720, 710, ? Ce număr urmează?",
+   "700",
+   [
+    "690",
+    "720",
+    "710"
+   ],
+   "Regula: scădem 10 de fiecare dată.",
+   "📉"
+  ],
+  [
+   "5300, 5200, 5100, 5000, ? Ce număr urmează?",
+   "4900",
+   [
+    "4800",
+    "4890",
+    "5100"
+   ],
+   "Regula: scădem 100 de fiecare dată.",
+   "📉"
+  ],
+  [
+   "Ce număr lipsește? 66, 68, 70, ?, 74",
+   "72",
+   [
+    "73",
+    "71",
+    "74"
+   ],
+   "Fiecare număr crește cu 2.",
+   "❓"
+  ],
+  [
+   "Care este regula șirului 103, 106, 109, 112?",
+   "adunăm 3",
+   [
+    "scădem 3",
+    "adunăm 4",
+    "adunăm 2"
+   ],
+   "Calculăm diferența dintre doi vecini.",
+   "🕵️"
+  ],
+  [
+   "51, 52, 53, 54, ? Ce număr urmează?",
+   "55",
+   [
+    "56",
+    "53",
+    "54"
+   ],
+   "Regula: adunăm 1 de fiecare dată.",
+   "📈"
+  ],
+  [
+   "75, 78, 81, 84, ? Ce număr urmează?",
+   "87",
+   [
+    "90",
+    "88",
+    "81"
+   ],
+   "Regula: adunăm 3 de fiecare dată.",
+   "📈"
+  ],
+  [
+   "610, 620, 630, 640, ? Ce număr urmează?",
+   "650",
+   [
+    "660",
+    "630",
+    "640"
+   ],
+   "Regula: adunăm 10 de fiecare dată.",
+   "📈"
+  ],
+  [
+   "4000, 4100, 4200, 4300, ? Ce număr urmează?",
+   "4400",
+   [
+    "4500",
+    "4410",
+    "4200"
+   ],
+   "Regula: adunăm 100 de fiecare dată.",
+   "📈"
+  ],
+  [
+   "Ce număr lipsește? 2, ?, 8, 11, 14",
+   "5",
+   [
+    "6",
+    "4",
+    "8"
+   ],
+   "Fiecare număr crește cu 3.",
+   "❓"
+  ],
+  [
+   "Care este regula șirului 62, 57, 52, 47?",
+   "scădem 5",
+   [
+    "adunăm 5",
+    "scădem 6",
+    "scădem 4"
+   ],
+   "Calculăm diferența dintre doi vecini.",
+   "🕵️"
+  ],
+  [
+   "48, 51, 54, 57, ? Ce număr urmează?",
+   "60",
+   [
+    "63",
+    "61",
+    "54"
+   ],
+   "Regula: adunăm 3 de fiecare dată.",
+   "📈"
+  ],
+  [
+   "60, 55, 50, 45, ? Ce număr urmează?",
+   "40",
+   [
+    "35",
+    "39",
+    "50"
+   ],
+   "Regula: scădem 5 de fiecare dată.",
+   "📉"
+  ],
+  [
+   "150, 140, 130, 120, ? Ce număr urmează?",
+   "110",
+   [
+    "100",
+    "130",
+    "120"
+   ],
+   "Regula: scădem 10 de fiecare dată.",
+   "📉"
+  ],
+  [
+   "3000, 2900, 2800, 2700, ? Ce număr urmează?",
+   "2600",
+   [
+    "2500",
+    "2590",
+    "2800"
+   ],
+   "Regula: scădem 100 de fiecare dată.",
+   "📉"
+  ],
+  [
+   "Ce număr lipsește? 72, 77, ?, 87, 92",
+   "82",
+   [
+    "83",
+    "81",
+    "87"
+   ],
+   "Fiecare număr crește cu 5.",
+   "❓"
+  ],
+  [
+   "Care este regula șirului 479, 477, 475, 473?",
+   "scădem 2",
+   [
+    "adunăm 2",
+    "scădem 3",
+    "scădem 4"
+   ],
+   "Calculăm diferența dintre doi vecini.",
+   "🕵️"
+  ],
+  [
+   "55, 53, 51, 49, ? Ce număr urmează?",
+   "47",
+   [
+    "45",
+    "46",
+    "51"
+   ],
+   "Regula: scădem 2 de fiecare dată.",
+   "📉"
+  ],
+  [
+   "51, 46, 41, 36, ? Ce număr urmează?",
+   "31",
+   [
+    "26",
+    "30",
+    "41"
+   ],
+   "Regula: scădem 5 de fiecare dată.",
+   "📉"
+  ],
+  [
+   "480, 490, 500, 510, ? Ce număr urmează?",
+   "520",
+   [
+    "530",
+    "500",
+    "510"
+   ],
+   "Regula: adunăm 10 de fiecare dată.",
+   "📈"
+  ],
+  [
+   "Care este regula șirului 127, 125, 123, 121?",
+   "scădem 2",
+   [
+    "adunăm 2",
+    "scădem 3",
+    "scădem 4"
+   ],
+   "Calculăm diferența dintre doi vecini.",
+   "🕵️"
+  ],
+  [
+   "75, 74, 73, 72, ? Ce număr urmează?",
+   "71",
+   [
+    "70",
+    "73",
+    "72"
+   ],
+   "Regula: scădem 1 de fiecare dată.",
+   "📉"
+  ]
+ ],
+ "normal": [
+  [
+   "120, 145, 170, ?",
+   "195",
+   [
+    "180",
+    "190",
+    "200"
+   ],
+   "Adunăm 25.",
+   "📈"
+  ],
+  [
+   "1000, 1250, 1500, ?",
+   "1750",
+   [
+    "1600",
+    "2000",
+    "1550"
+   ],
+   "Adunăm 250.",
+   "📈"
+  ],
+  [
+   "3600, 3300, 3000, ?",
+   "2700",
+   [
+    "2600",
+    "2800",
+    "3300"
+   ],
+   "Scădem 300.",
+   "📉"
+  ],
+  [
+   "9000, 8500, 8000, ?",
+   "7500",
+   [
+    "7000",
+    "7900",
+    "8500"
+   ],
+   "Scădem 500.",
+   "📉"
+  ],
+  [
+   "3, 6, 12, 24, ?",
+   "48",
+   [
+    "27",
+    "36",
+    "30"
+   ],
+   "Dublăm de fiecare dată.",
+   "✖️"
+  ],
+  [
+   "1930, 1630, 1330, 1030, ? Ce număr urmează?",
+   "730",
+   [
+    "430",
+    "720",
+    "1330"
+   ],
+   "Regula: scădem 300 de fiecare dată.",
+   "📉"
+  ],
+  [
+   "350, 375, 400, 425, ? Ce număr urmează?",
+   "450",
+   [
+    "475",
+    "460",
+    "400"
+   ],
+   "Regula: adunăm 25 de fiecare dată.",
+   "📈"
+  ],
+  [
+   "Ce număr lipsește? 980, 1030, 1080, ?, 1180",
+   "1130",
+   [
+    "1140",
+    "1120",
+    "1180"
+   ],
+   "Fiecare număr crește cu 50.",
+   "❓"
+  ],
+  [
+   "Care este regula șirului 144, 194, 244, 294?",
+   "adunăm 50",
+   [
+    "scădem 50",
+    "adunăm 60",
+    "adunăm 40"
+   ],
+   "Calculăm diferența dintre doi vecini.",
+   "🕵️"
+  ],
+  [
+   "7, 14, 28, 56, ? Ce număr urmează?",
+   "112",
+   [
+    "84",
+    "63",
+    "114"
+   ],
+   "Fiecare număr se dublează (× 2).",
+   "✖️"
+  ],
+  [
+   "Modelul 🍎🟢🔵 se repetă. Ce stă pe locul 9?",
+   "🔵",
+   [
+    "🍎",
+    "🟢",
+    "🟣"
+   ],
+   "Numărăm din 3 în 3: grupurile se termină pe locurile 3, 6, 9, 12, 15.",
+   "🔁"
+  ],
+  [
+   "Modelul 🔵🟢🍎🍐 se repetă. Ce stă pe locul 11?",
+   "🍎",
+   [
+    "🔵",
+    "🟢",
+    "🍐"
+   ],
+   "Grupul are 4 elemente: se termină pe locurile 4, 8, 12, 16.",
+   "🔁"
+  ],
+  [
+   "570, 770, 970, 1170, ? Ce număr urmează?",
+   "1370",
+   [
+    "1570",
+    "1380",
+    "970"
+   ],
+   "Regula: adunăm 200 de fiecare dată.",
+   "📈"
+  ],
+  [
+   "450, 475, 500, 525, ? Ce număr urmează?",
+   "550",
+   [
+    "575",
+    "560",
+    "500"
+   ],
+   "Regula: adunăm 25 de fiecare dată.",
+   "📈"
+  ],
+  [
+   "Ce număr lipsește? 0, ?, 500, 750, 1000",
+   "250",
+   [
+    "260",
+    "240",
+    "500"
+   ],
+   "Fiecare număr crește cu 250.",
+   "❓"
+  ],
+  [
+   "Care este regula șirului 519, 419, 319, 219?",
+   "scădem 100",
+   [
+    "adunăm 100",
+    "scădem 110",
+    "scădem 90"
+   ],
+   "Calculăm diferența dintre doi vecini.",
+   "🕵️"
+  ],
+  [
+   "4, 8, 16, 32, ? Ce număr urmează?",
+   "64",
+   [
+    "48",
+    "36",
+    "66"
+   ],
+   "Fiecare număr se dublează (× 2).",
+   "✖️"
+  ],
+  [
+   "Modelul 🟢🟡🔴 se repetă. Ce stă pe locul 12?",
+   "🔴",
+   [
+    "🟢",
+    "🟡",
+    "🟣"
+   ],
+   "Numărăm din 3 în 3: grupurile se termină pe locurile 3, 6, 9, 12, 15.",
+   "🔁"
+  ],
+  [
+   "Modelul ⭐🍐🍎🔴 se repetă. Ce stă pe locul 9?",
+   "⭐",
+   [
+    "🍐",
+    "🍎",
+    "🔴"
+   ],
+   "Grupul are 4 elemente: se termină pe locurile 4, 8, 12, 16.",
+   "🔁"
+  ],
+  [
+   "1730, 1480, 1230, 980, ? Ce număr urmează?",
+   "730",
+   [
+    "480",
+    "720",
+    "1230"
+   ],
+   "Regula: scădem 250 de fiecare dată.",
+   "📉"
+  ],
+  [
+   "280, 255, 230, 205, ? Ce număr urmează?",
+   "180",
+   [
+    "155",
+    "170",
+    "230"
+   ],
+   "Regula: scădem 25 de fiecare dată.",
+   "📉"
+  ],
+  [
+   "Ce număr lipsește? 430, 455, 480, ?, 530",
+   "505",
+   [
+    "515",
+    "495",
+    "530"
+   ],
+   "Fiecare număr crește cu 25.",
+   "❓"
+  ],
+  [
+   "Care este regula șirului 52, 302, 552, 802?",
+   "adunăm 250",
+   [
+    "scădem 250",
+    "adunăm 260",
+    "adunăm 240"
+   ],
+   "Calculăm diferența dintre doi vecini.",
+   "🕵️"
+  ],
+  [
+   "9, 18, 36, 72, ? Ce număr urmează?",
+   "144",
+   [
+    "108",
+    "81",
+    "146"
+   ],
+   "Fiecare număr se dublează (× 2).",
+   "✖️"
+  ],
+  [
+   "Modelul 🟡🌙🔴 se repetă. Ce stă pe locul 9?",
+   "🔴",
+   [
+    "🟡",
+    "🌙",
+    "🟣"
+   ],
+   "Numărăm din 3 în 3: grupurile se termină pe locurile 3, 6, 9, 12, 15.",
+   "🔁"
+  ],
+  [
+   "Modelul 🍐⭐🔵🔴 se repetă. Ce stă pe locul 15?",
+   "🔵",
+   [
+    "🍐",
+    "⭐",
+    "🔴"
+   ],
+   "Grupul are 4 elemente: se termină pe locurile 4, 8, 12, 16.",
+   "🔁"
+  ],
+  [
+   "1660, 1910, 2160, 2410, ? Ce număr urmează?",
+   "2660",
+   [
+    "2910",
+    "2670",
+    "2160"
+   ],
+   "Regula: adunăm 250 de fiecare dată.",
+   "📈"
+  ],
+  [
+   "40, 60, 80, 100, ? Ce număr urmează?",
+   "120",
+   [
+    "140",
+    "130",
+    "80"
+   ],
+   "Regula: adunăm 20 de fiecare dată.",
+   "📈"
+  ],
+  [
+   "Ce număr lipsește? 530, 555, ?, 605, 630",
+   "580",
+   [
+    "590",
+    "570",
+    "605"
+   ],
+   "Fiecare număr crește cu 25.",
+   "❓"
+  ],
+  [
+   "Care este regula șirului 1205, 1005, 805, 605?",
+   "scădem 200",
+   [
+    "adunăm 200",
+    "scădem 210",
+    "scădem 190"
+   ],
+   "Calculăm diferența dintre doi vecini.",
+   "🕵️"
+  ],
+  [
+   "1, 2, 4, 8, ? Ce număr urmează?",
+   "16",
+   [
+    "12",
+    "9",
+    "18"
+   ],
+   "Fiecare număr se dublează (× 2).",
+   "✖️"
+  ],
+  [
+   "Modelul 🔵🍎🔴 se repetă. Ce stă pe locul 13?",
+   "🔵",
+   [
+    "🍎",
+    "🔴",
+    "🟣"
+   ],
+   "Numărăm din 3 în 3: grupurile se termină pe locurile 3, 6, 9, 12, 15.",
+   "🔁"
+  ],
+  [
+   "Modelul 🍎🟡🌙⭐ se repetă. Ce stă pe locul 14?",
+   "🟡",
+   [
+    "🍎",
+    "🌙",
+    "⭐"
+   ],
+   "Grupul are 4 elemente: se termină pe locurile 4, 8, 12, 16.",
+   "🔁"
+  ],
+  [
+   "900, 925, 950, 975, ? Ce număr urmează?",
+   "1000",
+   [
+    "1025",
+    "1010",
+    "950"
+   ],
+   "Regula: adunăm 25 de fiecare dată.",
+   "📈"
+  ],
+  [
+   "260, 210, 160, 110, ? Ce număr urmează?",
+   "60",
+   [
+    "10",
+    "50",
+    "160"
+   ],
+   "Regula: scădem 50 de fiecare dată.",
+   "📉"
+  ],
+  [
+   "Ce număr lipsește? 1000, 1100, 1200, ?, 1400",
+   "1300",
+   [
+    "1310",
+    "1290",
+    "1400"
+   ],
+   "Fiecare număr crește cu 100.",
+   "❓"
+  ],
+  [
+   "Care este regula șirului 373, 573, 773, 973?",
+   "adunăm 200",
+   [
+    "scădem 200",
+    "adunăm 210",
+    "adunăm 190"
+   ],
+   "Calculăm diferența dintre doi vecini.",
+   "🕵️"
+  ],
+  [
+   "Modelul 🔴⭐🌙 se repetă. Ce stă pe locul 10?",
+   "🔴",
+   [
+    "⭐",
+    "🌙",
+    "🟣"
+   ],
+   "Numărăm din 3 în 3: grupurile se termină pe locurile 3, 6, 9, 12, 15.",
+   "🔁"
+  ],
+  [
+   "Modelul ⭐🔵🟢🔴 se repetă. Ce stă pe locul 15?",
+   "🟢",
+   [
+    "⭐",
+    "🔵",
+    "🔴"
+   ],
+   "Grupul are 4 elemente: se termină pe locurile 4, 8, 12, 16.",
+   "🔁"
+  ],
+  [
+   "1230, 1205, 1180, 1155, ? Ce număr urmează?",
+   "1130",
+   [
+    "1105",
+    "1120",
+    "1180"
+   ],
+   "Regula: scădem 25 de fiecare dată.",
+   "📉"
+  ],
+  [
+   "310, 285, 260, 235, ? Ce număr urmează?",
+   "210",
+   [
+    "185",
+    "200",
+    "260"
+   ],
+   "Regula: scădem 25 de fiecare dată.",
+   "📉"
+  ],
+  [
+   "Ce număr lipsește? 100, 350, 600, ?, 1100",
+   "850",
+   [
+    "860",
+    "840",
+    "1100"
+   ],
+   "Fiecare număr crește cu 250.",
+   "❓"
+  ],
+  [
+   "Care este regula șirului 101, 351, 601, 851?",
+   "adunăm 250",
+   [
+    "scădem 250",
+    "adunăm 260",
+    "adunăm 240"
+   ],
+   "Calculăm diferența dintre doi vecini.",
+   "🕵️"
+  ],
+  [
+   "Modelul 🌙🍐🟡 se repetă. Ce stă pe locul 7?",
+   "🌙",
+   [
+    "🍐",
+    "🟡",
+    "🟣"
+   ],
+   "Numărăm din 3 în 3: grupurile se termină pe locurile 3, 6, 9, 12, 15.",
+   "🔁"
+  ],
+  [
+   "Modelul 🔴🍎🍐⭐ se repetă. Ce stă pe locul 16?",
+   "⭐",
+   [
+    "🔴",
+    "🍎",
+    "🍐"
+   ],
+   "Grupul are 4 elemente: se termină pe locurile 4, 8, 12, 16.",
+   "🔁"
+  ],
+  [
+   "390, 690, 990, 1290, ? Ce număr urmează?",
+   "1590",
+   [
+    "1890",
+    "1600",
+    "990"
+   ],
+   "Regula: adunăm 300 de fiecare dată.",
+   "📈"
+  ],
+  [
+   "270, 220, 170, 120, ? Ce număr urmează?",
+   "70",
+   [
+    "20",
+    "60",
+    "170"
+   ],
+   "Regula: scădem 50 de fiecare dată.",
+   "📉"
+  ],
+  [
+   "Ce număr lipsește? 280, 330, ?, 430, 480",
+   "380",
+   [
+    "390",
+    "370",
+    "430"
+   ],
+   "Fiecare număr crește cu 50.",
+   "❓"
+  ],
+  [
+   "Care este regula șirului 1519, 1219, 919, 619?",
+   "scădem 300",
+   [
+    "adunăm 300",
+    "scădem 310",
+    "scădem 290"
+   ],
+   "Calculăm diferența dintre doi vecini.",
+   "🕵️"
+  ],
+  [
+   "3, 6, 12, 24, ? Ce număr urmează?",
+   "48",
+   [
+    "36",
+    "27",
+    "50"
+   ],
+   "Fiecare număr se dublează (× 2).",
+   "✖️"
+  ],
+  [
+   "Modelul 🟡🌙⭐ se repetă. Ce stă pe locul 9?",
+   "⭐",
+   [
+    "🟡",
+    "🌙",
+    "🟣"
+   ],
+   "Numărăm din 3 în 3: grupurile se termină pe locurile 3, 6, 9, 12, 15.",
+   "🔁"
+  ],
+  [
+   "Modelul 🔴🟡🟢🍐 se repetă. Ce stă pe locul 8?",
+   "🍐",
+   [
+    "🔴",
+    "🟡",
+    "🟢"
+   ],
+   "Grupul are 4 elemente: se termină pe locurile 4, 8, 12, 16.",
+   "🔁"
+  ],
+  [
+   "180, 230, 280, 330, ? Ce număr urmează?",
+   "380",
+   [
+    "430",
+    "390",
+    "280"
+   ],
+   "Regula: adunăm 50 de fiecare dată.",
+   "📈"
+  ],
+  [
+   "310, 260, 210, 160, ? Ce număr urmează?",
+   "110",
+   [
+    "60",
+    "100",
+    "210"
+   ],
+   "Regula: scădem 50 de fiecare dată.",
+   "📉"
+  ],
+  [
+   "Ce număr lipsește? 600, ?, 650, 675, 700",
+   "625",
+   [
+    "635",
+    "615",
+    "650"
+   ],
+   "Fiecare număr crește cu 25.",
+   "❓"
+  ],
+  [
+   "Care este regula șirului 566, 466, 366, 266?",
+   "scădem 100",
+   [
+    "adunăm 100",
+    "scădem 110",
+    "scădem 90"
+   ],
+   "Calculăm diferența dintre doi vecini.",
+   "🕵️"
+  ]
+ ],
+ "greu": [
+  [
+   "1, 4, 3, 6, 5, 8, ?",
+   "7",
+   [
+    "10",
+    "9",
+    "11"
+   ],
+   "Adunăm 3, apoi scădem 1.",
+   "🔁"
+  ],
+  [
+   "1, 2, 4, 7, 11, ?",
+   "16",
+   [
+    "15",
+    "14",
+    "22"
+   ],
+   "Diferențele: 1, 2, 3, 4, apoi 5.",
+   "📈"
+  ],
+  [
+   "10, 11, 13, 16, 20, ?",
+   "25",
+   [
+    "24",
+    "21",
+    "30"
+   ],
+   "Diferențele: 1, 2, 3, 4, 5.",
+   "📈"
+  ],
+  [
+   "2, 7, 5, 10, 8, ?",
+   "13",
+   [
+    "6",
+    "11",
+    "3"
+   ],
+   "Adunăm 5, apoi scădem 2.",
+   "🔁"
+  ],
+  [
+   "5, 10, 20, 40, ?",
+   "80",
+   [
+    "45",
+    "60",
+    "50"
+   ],
+   "Dublăm de fiecare dată.",
+   "✖️"
+  ],
+  [
+   "Modelul 🔴🔵🔵 se repetă. Ce stă pe locul 10?",
+   "🔴",
+   [
+    "🔵",
+    "🟢",
+    "🟡"
+   ],
+   "Locul 9 încheie al treilea grup; 10 începe unul nou.",
+   "🔁"
+  ],
+  [
+   "Modelul 🔴🔵🔵 se repetă. Ce stă pe locul 14?",
+   "🔵",
+   [
+    "🔴",
+    "🟢",
+    "🟡"
+   ],
+   "Locul 12 încheie un grup; 13 e 🔴, 14 e 🔵.",
+   "🔁"
+  ],
+  [
+   "6, 9, 7, 10, 8, 11, ? Ce număr urmează?",
+   "14",
+   [
+    "9",
+    "12",
+    "13"
+   ],
+   "Regula: adunăm 3, apoi scădem 2.",
+   "🔁"
+  ],
+  [
+   "20, 23, 27, 32, 38, ? Ce număr urmează?",
+   "45",
+   [
+    "44",
+    "46",
+    "47"
+   ],
+   "Diferențele cresc cu 1: 3, 4, 5, …",
+   "📈"
+  ],
+  [
+   "60, 120, 240, 480, ? Ce număr urmează?",
+   "960",
+   [
+    "720",
+    "600",
+    "900"
+   ],
+   "Fiecare număr se dublează.",
+   "✖️"
+  ],
+  [
+   "Modelul 🍐🟡⭐🍎 se repetă. Ce stă pe locul 34?",
+   "🟡",
+   [
+    "🍐",
+    "⭐",
+    "🍎"
+   ],
+   "Grupul are 4 elemente: numărăm din 4 în 4.",
+   "🔁"
+  ],
+  [
+   "Modelul 🟦🍐🍐 se repetă. Câte 🍐 sunt în primele 9 locuri?",
+   "6",
+   [
+    "3",
+    "9",
+    "7"
+   ],
+   "Sunt 3 grupuri, fiecare cu câte 2.",
+   "🔁"
+  ],
+  [
+   "Ce număr lipsește? 600, 725, 850, ?, 1100, 1225",
+   "975",
+   [
+    "985",
+    "965",
+    "1100"
+   ],
+   "Pasul este 125.",
+   "❓"
+  ],
+  [
+   "Șirul începe cu 1000 și crește din 500 în 500. Al 5-lea număr este…",
+   "3000",
+   [
+    "3500",
+    "2500",
+    "3010"
+   ],
+   "Primul e 1000; adăugăm 500 de 4 ori.",
+   "🔢"
+  ],
+  [
+   "8, 13, 12, 17, 16, 21, ? Ce număr urmează?",
+   "26",
+   [
+    "20",
+    "25",
+    "22"
+   ],
+   "Regula: adunăm 5, apoi scădem 1.",
+   "🔁"
+  ],
+  [
+   "8, 9, 11, 14, 18, ? Ce număr urmează?",
+   "23",
+   [
+    "22",
+    "24",
+    "25"
+   ],
+   "Diferențele cresc cu 1: 1, 2, 3, …",
+   "📈"
+  ],
+  [
+   "30, 60, 120, 240, ? Ce număr urmează?",
+   "480",
+   [
+    "360",
+    "300",
+    "450"
+   ],
+   "Fiecare număr se dublează.",
+   "✖️"
+  ],
+  [
+   "Modelul 🔵🟡🍐🟢 se repetă. Ce stă pe locul 38?",
+   "🟡",
+   [
+    "🔵",
+    "🍐",
+    "🟢"
+   ],
+   "Grupul are 4 elemente: numărăm din 4 în 4.",
+   "🔁"
+  ],
+  [
+   "Modelul ⭐🔺🔺 se repetă. Câte 🔺 sunt în primele 12 locuri?",
+   "8",
+   [
+    "4",
+    "12",
+    "9"
+   ],
+   "Sunt 4 grupuri, fiecare cu câte 2.",
+   "🔁"
+  ],
+  [
+   "Ce număr lipsește? 700, 725, 750, 775, ?, 825",
+   "800",
+   [
+    "810",
+    "790",
+    "825"
+   ],
+   "Pasul este 25.",
+   "❓"
+  ],
+  [
+   "Șirul începe cu 4000 și crește din 500 în 500. Al 8-lea număr este…",
+   "7500",
+   [
+    "8000",
+    "7000",
+    "7510"
+   ],
+   "Primul e 4000; adăugăm 500 de 7 ori.",
+   "🔢"
+  ],
+  [
+   "8, 11, 10, 13, 12, 15, ? Ce număr urmează?",
+   "18",
+   [
+    "14",
+    "17",
+    "16"
+   ],
+   "Regula: adunăm 3, apoi scădem 1.",
+   "🔁"
+  ],
+  [
+   "19, 20, 22, 25, 29, ? Ce număr urmează?",
+   "34",
+   [
+    "33",
+    "35",
+    "36"
+   ],
+   "Diferențele cresc cu 1: 1, 2, 3, …",
+   "📈"
+  ],
+  [
+   "90, 180, 360, 720, ? Ce număr urmează?",
+   "1440",
+   [
+    "1080",
+    "900",
+    "1350"
+   ],
+   "Fiecare număr se dublează.",
+   "✖️"
+  ],
+  [
+   "Modelul 🔴🟢🌙⭐ se repetă. Ce stă pe locul 19?",
+   "🌙",
+   [
+    "🔴",
+    "🟢",
+    "⭐"
+   ],
+   "Grupul are 4 elemente: numărăm din 4 în 4.",
+   "🔁"
+  ],
+  [
+   "Modelul 🌙⭐⭐ se repetă. Câte ⭐ sunt în primele 18 locuri?",
+   "12",
+   [
+    "6",
+    "18",
+    "13"
+   ],
+   "Sunt 6 grupuri, fiecare cu câte 2.",
+   "🔁"
+  ],
+  [
+   "Ce număr lipsește? 500, ?, 600, 650, 700, 750",
+   "550",
+   [
+    "560",
+    "540",
+    "600"
+   ],
+   "Pasul este 50.",
+   "❓"
+  ],
+  [
+   "Șirul începe cu 1000 și crește din 50 în 50. Al 5-lea număr este…",
+   "1200",
+   [
+    "1250",
+    "1150",
+    "1210"
+   ],
+   "Primul e 1000; adăugăm 50 de 4 ori.",
+   "🔢"
+  ],
+  [
+   "8, 10, 9, 11, 10, 12, ? Ce număr urmează?",
+   "14",
+   [
+    "11",
+    "13",
+    "15"
+   ],
+   "Regula: adunăm 2, apoi scădem 1.",
+   "🔁"
+  ],
+  [
+   "13, 15, 18, 22, 27, ? Ce număr urmează?",
+   "33",
+   [
+    "32",
+    "34",
+    "35"
+   ],
+   "Diferențele cresc cu 1: 2, 3, 4, …",
+   "📈"
+  ],
+  [
+   "40, 80, 160, 320, ? Ce număr urmează?",
+   "640",
+   [
+    "480",
+    "400",
+    "600"
+   ],
+   "Fiecare număr se dublează.",
+   "✖️"
+  ],
+  [
+   "Modelul 🍎🔵⭐🍐 se repetă. Ce stă pe locul 26?",
+   "🔵",
+   [
+    "🍎",
+    "⭐",
+    "🍐"
+   ],
+   "Grupul are 4 elemente: numărăm din 4 în 4.",
+   "🔁"
+  ],
+  [
+   "Modelul 🌙🔺🔺 se repetă. Câte 🔺 sunt în primele 18 locuri?",
+   "12",
+   [
+    "6",
+    "18",
+    "13"
+   ],
+   "Sunt 6 grupuri, fiecare cu câte 2.",
+   "🔁"
+  ],
+  [
+   "Ce număr lipsește? 400, 650, ?, 1150, 1400, 1650",
+   "900",
+   [
+    "910",
+    "890",
+    "1150"
+   ],
+   "Pasul este 250.",
+   "❓"
+  ],
+  [
+   "Șirul începe cu 3000 și crește din 200 în 200. Al 7-lea număr este…",
+   "4200",
+   [
+    "4400",
+    "4000",
+    "4210"
+   ],
+   "Primul e 3000; adăugăm 200 de 6 ori.",
+   "🔢"
+  ],
+  [
+   "2, 4, 3, 5, 4, 6, ? Ce număr urmează?",
+   "8",
+   [
+    "5",
+    "7",
+    "9"
+   ],
+   "Regula: adunăm 2, apoi scădem 1.",
+   "🔁"
+  ],
+  [
+   "11, 13, 16, 20, 25, ? Ce număr urmează?",
+   "31",
+   [
+    "30",
+    "32",
+    "33"
+   ],
+   "Diferențele cresc cu 1: 2, 3, 4, …",
+   "📈"
+  ],
+  [
+   "10, 20, 40, 80, ? Ce număr urmează?",
+   "160",
+   [
+    "120",
+    "100",
+    "150"
+   ],
+   "Fiecare număr se dublează.",
+   "✖️"
+  ],
+  [
+   "Modelul 🍎⭐🟢🍐 se repetă. Ce stă pe locul 33?",
+   "🍎",
+   [
+    "⭐",
+    "🟢",
+    "🍐"
+   ],
+   "Grupul are 4 elemente: numărăm din 4 în 4.",
+   "🔁"
+  ],
+  [
+   "Modelul 🍐🔺🔺 se repetă. Câte 🔺 sunt în primele 9 locuri?",
+   "6",
+   [
+    "3",
+    "9",
+    "7"
+   ],
+   "Sunt 3 grupuri, fiecare cu câte 2.",
+   "🔁"
+  ],
+  [
+   "Ce număr lipsește? 1300, 1350, 1400, ?, 1500, 1550",
+   "1450",
+   [
+    "1460",
+    "1440",
+    "1500"
+   ],
+   "Pasul este 50.",
+   "❓"
+  ],
+  [
+   "Șirul începe cu 2000 și crește din 50 în 50. Al 8-lea număr este…",
+   "2350",
+   [
+    "2400",
+    "2300",
+    "2360"
+   ],
+   "Primul e 2000; adăugăm 50 de 7 ori.",
+   "🔢"
+  ],
+  [
+   "7, 8, 10, 13, 17, ? Ce număr urmează?",
+   "22",
+   [
+    "21",
+    "23",
+    "24"
+   ],
+   "Diferențele cresc cu 1: 1, 2, 3, …",
+   "📈"
+  ],
+  [
+   "8, 16, 32, 64, ? Ce număr urmează?",
+   "128",
+   [
+    "96",
+    "80",
+    "120"
+   ],
+   "Fiecare număr se dublează.",
+   "✖️"
+  ],
+  [
+   "Modelul 🟢⭐🌙🔴 se repetă. Ce stă pe locul 32?",
+   "🔴",
+   [
+    "🟢",
+    "⭐",
+    "🌙"
+   ],
+   "Grupul are 4 elemente: numărăm din 4 în 4.",
+   "🔁"
+  ],
+  [
+   "Modelul 🟦⭐⭐ se repetă. Câte ⭐ sunt în primele 9 locuri?",
+   "6",
+   [
+    "3",
+    "9",
+    "7"
+   ],
+   "Sunt 3 grupuri, fiecare cu câte 2.",
+   "🔁"
+  ],
+  [
+   "Ce număr lipsește? 500, 525, ?, 575, 600, 625",
+   "550",
+   [
+    "560",
+    "540",
+    "575"
+   ],
+   "Pasul este 25.",
+   "❓"
+  ],
+  [
+   "Șirul începe cu 3000 și crește din 250 în 250. Al 5-lea număr este…",
+   "4000",
+   [
+    "4250",
+    "3750",
+    "4010"
+   ],
+   "Primul e 3000; adăugăm 250 de 4 ori.",
+   "🔢"
+  ],
+  [
+   "1, 7, 3, 9, 5, 11, ? Ce număr urmează?",
+   "17",
+   [
+    "7",
+    "13",
+    "15"
+   ],
+   "Regula: adunăm 6, apoi scădem 4.",
+   "🔁"
+  ],
+  [
+   "12, 15, 19, 24, 30, ? Ce număr urmează?",
+   "37",
+   [
+    "36",
+    "38",
+    "39"
+   ],
+   "Diferențele cresc cu 1: 3, 4, 5, …",
+   "📈"
+  ],
+  [
+   "15, 30, 60, 120, ? Ce număr urmează?",
+   "240",
+   [
+    "180",
+    "150",
+    "225"
+   ],
+   "Fiecare număr se dublează.",
+   "✖️"
+  ],
+  [
+   "Modelul 🔴🟡🟢🍐 se repetă. Ce stă pe locul 23?",
+   "🟢",
+   [
+    "🔴",
+    "🟡",
+    "🍐"
+   ],
+   "Grupul are 4 elemente: numărăm din 4 în 4.",
+   "🔁"
+  ],
+  [
+   "Modelul ⭐🟦🟦 se repetă. Câte 🟦 sunt în primele 24 locuri?",
+   "16",
+   [
+    "8",
+    "24",
+    "17"
+   ],
+   "Sunt 8 grupuri, fiecare cu câte 2.",
+   "🔁"
+  ],
+  [
+   "Ce număr lipsește? 1800, 2200, 2600, ?, 3400, 3800",
+   "3000",
+   [
+    "3010",
+    "2990",
+    "3400"
+   ],
+   "Pasul este 400.",
+   "❓"
+  ],
+  [
+   "Șirul începe cu 2000 și crește din 25 în 25. Al 5-lea număr este…",
+   "2100",
+   [
+    "2125",
+    "2075",
+    "2110"
+   ],
+   "Primul e 2000; adăugăm 25 de 4 ori.",
+   "🔢"
+  ],
+  [
+   "1, 2, 4, 7, 11, ? Ce număr urmează?",
+   "16",
+   [
+    "15",
+    "17",
+    "18"
+   ],
+   "Diferențele cresc cu 1: 1, 2, 3, …",
+   "📈"
+  ]
+ ]
+}

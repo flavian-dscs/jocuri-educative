@@ -1,0 +1,1799 @@
+{
+ "id": "3-arte-transparenta-opacitate",
+ "titlu": "Transparență și opacitate: acuarelă, guașă, tempera",
+ "clasa": 3,
+ "materie": "arte",
+ "usor": [
+  [
+   "Care dintre aceste culori este transparentă?",
+   "acuarela",
+   [
+    "guașa",
+    "tempera",
+    "vopseaua de perete"
+   ],
+   "Prin acuarelă se vede ce e dedesubt.",
+   "💧"
+  ],
+  [
+   "Care dintre aceste culori este opacă?",
+   "guașa",
+   [
+    "acuarela",
+    "apa colorată",
+    "cerneala diluată"
+   ],
+   "Guașa acoperă tot.",
+   "🧱"
+  ],
+  [
+   "Ce culoare acoperă bine, ca un zid?",
+   "tempera",
+   [
+    "acuarela",
+    "apa colorată",
+    "acuarela foarte diluată"
+   ],
+   "Tempera e opacă.",
+   "🧱"
+  ],
+  [
+   "Cu ce seamănă o culoare transparentă?",
+   "cu o sticlă colorată",
+   [
+    "cu un zid de cărămidă",
+    "cu o ușă de lemn",
+    "cu o piatră"
+   ],
+   "Vezi prin ea ce e dedesubt.",
+   "🪟"
+  ],
+  [
+   "Cu ce seamănă o culoare opacă?",
+   "cu un zid",
+   [
+    "cu o fereastră curată",
+    "cu o sticlă colorată",
+    "cu apa limpede"
+   ],
+   "Acoperă tot ce e dedesubt.",
+   "🧱"
+  ],
+  [
+   "Ce înseamnă „transparent”?",
+   "se vede prin el",
+   [
+    "acoperă tot",
+    "e foarte gros",
+    "nu are culoare deloc, nici apă"
+   ],
+   "Ca o fereastră.",
+   "🪟"
+  ],
+  [
+   "Ce înseamnă „opac”?",
+   "acoperă tot",
+   [
+    "se vede prin el",
+    "e mereu alb",
+    "e făcut din apă"
+   ],
+   "Ca un zid.",
+   "🧱"
+  ],
+  [
+   "Cu ce diluăm acuarela?",
+   "cu multă apă",
+   [
+    "cu ulei",
+    "cu lipici",
+    "cu nisip"
+   ],
+   "Acuarela se lucrează cu apă.",
+   "💧"
+  ],
+  [
+   "La acuarelă, cum obținem albul?",
+   "lăsăm hârtia albă",
+   [
+    "punem mult negru",
+    "răzuim foaia",
+    "punem lipici"
+   ],
+   "Albul e chiar hârtia.",
+   "📄"
+  ],
+  [
+   "Ce culori sunt opace?",
+   "guașa și tempera",
+   [
+    "acuarela și apa",
+    "doar acuarela",
+    "doar cerneala"
+   ],
+   "Guașa și tempera acoperă.",
+   "🎨"
+  ],
+  [
+   "Ce culoare e transparentă?",
+   "acuarela",
+   [
+    "guașa",
+    "tempera",
+    "plastilina"
+   ],
+   "Lumina trece prin acuarelă.",
+   "💧"
+  ],
+  [
+   "Pe ce hârtie pictăm cu acuarelă?",
+   "pe hârtie groasă",
+   [
+    "pe folie de aluminiu",
+    "pe hârtie de ziar subțire",
+    "pe sticlă"
+   ],
+   "Hârtia groasă suportă apa.",
+   "📄"
+  ],
+  [
+   "De ce acuarela pare luminoasă?",
+   "lumina trece prin ea",
+   [
+    "are sclipici",
+    "e fluorescentă",
+    "are becuri"
+   ],
+   "Lumina se întoarce din hârtia albă.",
+   "✨"
+  ],
+  [
+   "Galben uscat, apoi albastru transparent peste. Ce apare?",
+   "verde",
+   [
+    "roșu",
+    "portocaliu",
+    "violet"
+   ],
+   "Prin albastru se vede galbenul: verde.",
+   "🟢"
+  ],
+  [
+   "Cum devine guașa după uscare?",
+   "mată",
+   [
+    "lucioasă ca sticla",
+    "transparentă",
+    "lichidă"
+   ],
+   "Mată = fără luciu.",
+   "🎨"
+  ],
+  [
+   "Ce înseamnă „mat”?",
+   "fără luciu",
+   [
+    "foarte lucios",
+    "transparent",
+    "ud"
+   ],
+   "Suprafața mată nu strălucește.",
+   "🎨"
+  ],
+  [
+   "Pictăm stele galbene peste un cer albastru închis, uscat. Ce folosim?",
+   "guașă",
+   [
+    "acuarelă",
+    "apă colorată",
+    "acuarelă diluată"
+   ],
+   "Guașa acoperă fondul închis.",
+   "⭐"
+  ],
+  [
+   "Cu ce putem repara o greșeală, pictând peste ea?",
+   "cu guașă",
+   [
+    "cu acuarelă",
+    "cu apă",
+    "cu acuarelă foarte diluată"
+   ],
+   "Guașa acoperă greșeala.",
+   "🛠️"
+  ],
+  [
+   "Unde găsim tempera?",
+   "în tuburi sau borcănașe",
+   [
+    "în pungi de făină",
+    "în sticle de suc",
+    "în cutii de chibrituri"
+   ],
+   "Tempera e cremoasă.",
+   "🫙"
+  ],
+  [
+   "Cum este tempera?",
+   "cremoasă",
+   [
+    "ca apa",
+    "tare ca piatra",
+    "ca nisipul"
+   ],
+   "Se întinde ușor.",
+   "🎨"
+  ],
+  [
+   "Pentru ce e potrivită tempera?",
+   "afișe, măști, decoruri",
+   [
+    "băut",
+    "spălat pe mâini",
+    "gătit"
+   ],
+   "Tempera acoperă bine.",
+   "🎭"
+  ],
+  [
+   "Cu ce își făceau demult meșterii tempera?",
+   "cu gălbenuș de ou",
+   [
+    "cu lapte",
+    "cu zahăr",
+    "cu miere"
+   ],
+   "Pulberi colorate + gălbenuș.",
+   "🥚"
+  ],
+  [
+   "Ce au pictat meșterii vechi cu tempera de ou?",
+   "icoane",
+   [
+    "mașini",
+    "afișe de film",
+    "telefoane"
+   ],
+   "Icoanele își păstrează culorile.",
+   "🖼️"
+  ],
+  [
+   "Ce purtăm când pictăm?",
+   "un șorț",
+   [
+    "o geacă de iarnă",
+    "o pelerină de ploaie",
+    "costumul de baie"
+   ],
+   "Șorțul ne protejează hainele.",
+   "🧑‍🎨"
+  ],
+  [
+   "Ce facem cu pensula între culori?",
+   "o spălăm",
+   [
+    "o rupem",
+    "o băgăm în gură",
+    "o aruncăm"
+   ],
+   "Pensula curată păstrează culorile curate.",
+   "🖌️"
+  ],
+  [
+   "Ducem pensula la gură?",
+   "nu",
+   [
+    "da"
+   ],
+   "Culorile nu se mănâncă.",
+   "🚫"
+  ],
+  [
+   "Ce ținem pe masă când pictăm?",
+   "un pahar cu apă curată",
+   [
+    "o farfurie cu supă",
+    "un pahar cu lapte",
+    "o sticlă de suc"
+   ],
+   "Apa curată spală pensula.",
+   "🥛"
+  ],
+  [
+   "Acuarela acoperă tot ce e dedesubt.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Acuarela e transparentă.",
+   "💧"
+  ],
+  [
+   "Guașa acoperă bine.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Guașa e opacă.",
+   "🧱"
+  ],
+  [
+   "Tempera e o culoare opacă.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Acoperă bine.",
+   "🧱"
+  ],
+  [
+   "La acuarelă, albul îl luăm din tub.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Albul e hârtia lăsată nepictată.",
+   "📄"
+  ],
+  [
+   "Spuma valurilor, la acuarelă, o…",
+   "lăsăm nepictată",
+   [
+    "pictăm cu negru",
+    "acoperim cu verde",
+    "tăiem cu foarfeca"
+   ],
+   "Albul e chiar hârtia.",
+   "🌊"
+  ],
+  [
+   "Zăpada, la acuarelă, o…",
+   "lăsăm albă, nepictată",
+   [
+    "pictăm cu negru",
+    "pictăm cu roșu",
+    "acoperim cu guașă maro"
+   ],
+   "Albul vine din hârtie.",
+   "❄️"
+  ],
+  [
+   "La acuarelă lucrăm de la…",
+   "deschis spre închis",
+   [
+    "închis spre deschis",
+    "negru spre alb",
+    "fond spre detalii negre"
+   ],
+   "Nu putem acoperi închisul cu deschis.",
+   "🪜"
+  ],
+  [
+   "Ce are guașa în ea, ca să acopere?",
+   "o pastă albă",
+   [
+    "apă multă",
+    "zahăr",
+    "sare"
+   ],
+   "Pasta o face opacă.",
+   "🎨"
+  ],
+  [
+   "Cum e guașa față de acuarelă?",
+   "mai groasă",
+   [
+    "mai subțire",
+    "mai apoasă",
+    "transparentă"
+   ],
+   "Guașa e o pastă groasă.",
+   "🎨"
+  ],
+  [
+   "Câte cutii de culori deschide Penso?",
+   "3",
+   [
+    "1",
+    "2",
+    "5"
+   ],
+   "Acuarelă, guașă, tempera.",
+   "🎨"
+  ],
+  [
+   "Care NU e o culoare opacă?",
+   "acuarela",
+   [
+    "guașa",
+    "tempera",
+    "vopseaua de afiș"
+   ],
+   "Acuarela e transparentă.",
+   "💧"
+  ],
+  [
+   "Pe un fond negru, uscat, pictezi un fluture alb. Ce folosești?",
+   "guașă albă",
+   [
+    "acuarelă galbenă",
+    "apă",
+    "acuarelă diluată"
+   ],
+   "Guașa acoperă negrul.",
+   "🦋"
+  ],
+  [
+   "Ce culoare folosim pentru o mască de carnaval din carton?",
+   "tempera",
+   [
+    "apă colorată",
+    "acuarelă foarte diluată",
+    "ceai"
+   ],
+   "Tempera acoperă bine cartonul.",
+   "🎭"
+  ],
+  [
+   "Ce vedem prin stratul de acuarelă?",
+   "stratul de dedesubt",
+   [
+    "nimic",
+    "doar negru",
+    "un zid"
+   ],
+   "Acuarela e transparentă.",
+   "👀"
+  ],
+  [
+   "Ce face o culoare opacă cu desenul de dedesubt?",
+   "îl acoperă",
+   [
+    "îl arată",
+    "îl luminează",
+    "îl dublează"
+   ],
+   "Opacul ascunde.",
+   "🧱"
+  ],
+  [
+   "O fereastră curată este…",
+   "transparentă",
+   [
+    "opacă",
+    "mată",
+    "acoperită"
+   ],
+   "Vedem prin ea.",
+   "🪟"
+  ],
+  [
+   "Un perete de cărămidă este…",
+   "opac",
+   [
+    "transparent",
+    "lichid",
+    "ca sticla"
+   ],
+   "Nu vedem prin el.",
+   "🧱"
+  ],
+  [
+   "Ce material e transparent?",
+   "sticla curată",
+   [
+    "lemnul",
+    "cărămida",
+    "cartonul"
+   ],
+   "Prin sticlă vedem.",
+   "🪟"
+  ],
+  [
+   "Ce material e opac?",
+   "lemnul",
+   [
+    "sticla",
+    "apa limpede",
+    "folia transparentă"
+   ],
+   "Lemnul nu lasă să se vadă prin el.",
+   "🪵"
+  ],
+  [
+   "Unde punem apă, când pictăm cu acuarelă?",
+   "în pahar și pe pensulă",
+   [
+    "în penar",
+    "în ghiozdan",
+    "pe pantofi"
+   ],
+   "Acuarela cere apă.",
+   "💧"
+  ],
+  [
+   "Ce culoare ai alege pentru un decor mare de serbare?",
+   "tempera",
+   [
+    "acuarelă transparentă",
+    "apă colorată",
+    "ceai"
+   ],
+   "Tempera e bună la decoruri.",
+   "🏰"
+  ],
+  [
+   "Ce culori au păstrat icoanele vechi sute de ani?",
+   "tempera cu ou",
+   [
+    "acuarela de azi",
+    "carioca",
+    "creta"
+   ],
+   "Tempera de ou ține mult.",
+   "🖼️"
+  ],
+  [
+   "Ce adăugăm la acuarelă ca să fie mai deschisă?",
+   "apă",
+   [
+    "negru",
+    "lipici",
+    "nisip"
+   ],
+   "Mai multă apă = mai deschis.",
+   "💧"
+  ],
+  [
+   "Guașa devine lucioasă după uscare.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Guașa devine mată.",
+   "🎨"
+  ],
+  [
+   "Ce culoare se întinde ușor și acoperă bine?",
+   "tempera",
+   [
+    "acuarela",
+    "apa",
+    "acuarela diluată"
+   ],
+   "Tempera e cremoasă și opacă.",
+   "🖌️"
+  ],
+  [
+   "Pictăm cerul cu acuarelă și apoi un nor alb cu acuarelă albă. Se vede bine?",
+   "nu",
+   [
+    "da"
+   ],
+   "La acuarelă lăsăm hârtia albă pentru nor.",
+   "☁️"
+  ],
+  [
+   "Ce faci ca să vezi dacă o culoare e transparentă?",
+   "o pui peste un desen",
+   [
+    "o miroși",
+    "o guști",
+    "o agiți"
+   ],
+   "Dacă vezi desenul prin ea, e transparentă.",
+   "🔍"
+  ],
+  [
+   "Ce facem după ce pictăm?",
+   "spălăm pensulele",
+   [
+    "lăsăm pensulele murdare",
+    "aruncăm paharul pe jos",
+    "punem pensula în gură"
+   ],
+   "Curățăm după lucru.",
+   "🧼"
+  ]
+ ],
+ "normal": [
+  [
+   "Prin ce se deosebește acuarela de guașă?",
+   "acuarela e transparentă",
+   [
+    "acuarela acoperă mai bine",
+    "guașa e transparentă",
+    "guașa se diluează cu multă apă"
+   ],
+   "Acuarela lasă să se vadă dedesubt.",
+   "💧"
+  ],
+  [
+   "De ce pe acuarelă nu putem picta deschis peste închis?",
+   "se vede închisul prin ea",
+   [
+    "acuarela e opacă",
+    "hârtia se rupe sigur",
+    "culoarea deschisă e prea grea"
+   ],
+   "Acuarela e transparentă.",
+   "🪜"
+  ],
+  [
+   "De ce guașa permite deschis peste închis?",
+   "e opacă",
+   [
+    "e transparentă",
+    "e foarte apoasă",
+    "nu are culoare"
+   ],
+   "Pasta albă o face acoperitoare.",
+   "🧱"
+  ],
+  [
+   "Ai un cer de acuarelă cu greșeli. Le poți acoperi cu acuarelă deschisă?",
+   "nu",
+   [
+    "da"
+   ],
+   "Acuarela nu acoperă.",
+   "💧"
+  ],
+  [
+   "Ai un cer de guașă cu o pată. Ce faci?",
+   "pictezi peste, după uscare",
+   [
+    "torni apă peste el",
+    "îl ștergi cu guma",
+    "îl acoperi cu acuarelă"
+   ],
+   "Guașa acoperă greșeala după uscare.",
+   "🛠️"
+  ],
+  [
+   "Roșu uscat, apoi galben transparent peste. Ce apare unde se suprapun?",
+   "portocaliu",
+   [
+    "verde",
+    "violet",
+    "albastru"
+   ],
+   "Prin galben se vede roșul.",
+   "🟠"
+  ],
+  [
+   "Albastru uscat, apoi roșu transparent peste. Ce apare?",
+   "violet",
+   [
+    "verde",
+    "portocaliu",
+    "galben"
+   ],
+   "Prin roșu se vede albastrul.",
+   "🟣"
+  ],
+  [
+   "Galben uscat, apoi albastru guașă groasă peste. Ce vezi?",
+   "doar albastru",
+   [
+    "verde",
+    "portocaliu",
+    "violet"
+   ],
+   "Guașa opacă acoperă galbenul.",
+   "🔵"
+  ],
+  [
+   "De ce se vede verde la suprapunerea galbenului cu albastrul de acuarelă?",
+   "se vede stratul de jos",
+   [
+    "acuarela e opacă",
+    "galbenul dispare",
+    "hârtia e verde"
+   ],
+   "Transparența amestecă culorile optic.",
+   "🟢"
+  ],
+  [
+   "Pictezi un lac cu acuarelă. Cum faci reflexele albe ale soarelui?",
+   "lași hârtia nepictată acolo",
+   [
+    "le pictezi cu negru",
+    "le pictezi cu guașă neagră, groasă, la final",
+    "le faci cu creion maro"
+   ],
+   "Albul la acuarelă e hârtia.",
+   "☀️"
+  ],
+  [
+   "Pictezi zăpadă pe un fond albastru-închis de guașă. Ce faci?",
+   "pictezi fulgi cu guașă albă",
+   [
+    "lași hârtia albă",
+    "pui apă pe fond",
+    "pictezi cu acuarelă albă"
+   ],
+   "Guașa albă acoperă fondul.",
+   "❄️"
+  ],
+  [
+   "Care e ordinea corectă la acuarelă?",
+   "întâi deschis, apoi închis",
+   [
+    "întâi negrul, apoi galbenul",
+    "întâi umbrele negre, apoi lumina",
+    "toate odată, ude"
+   ],
+   "Lucrăm de la deschis spre închis.",
+   "🪜"
+  ],
+  [
+   "Pentru un afiș de serbare, mare și colorat, ce alegi?",
+   "tempera",
+   [
+    "acuarelă foarte diluată",
+    "apă colorată",
+    "ceai"
+   ],
+   "Tempera acoperă bine.",
+   "🪧"
+  ],
+  [
+   "Pentru un cer de dimineață, delicat și luminos, ce alegi?",
+   "acuarela",
+   [
+    "guașă neagră",
+    "tempera groasă",
+    "vopsea de gard"
+   ],
+   "Acuarela e transparentă și luminoasă.",
+   "🌅"
+  ],
+  [
+   "Ce face hârtia albă sub acuarelă?",
+   "întoarce lumina",
+   [
+    "absoarbe toată lumina",
+    "o acoperă",
+    "o face opacă"
+   ],
+   "De aceea acuarela strălucește.",
+   "📄"
+  ],
+  [
+   "De ce pentru acuarelă alegem hârtie groasă?",
+   "suportă multă apă",
+   [
+    "e mai ieftină",
+    "e mai colorată",
+    "e transparentă"
+   ],
+   "Hârtia subțire se încrețește.",
+   "📄"
+  ],
+  [
+   "Ce se întâmplă dacă pui foarte multă apă în acuarelă?",
+   "culoarea devine mai deschisă",
+   [
+    "culoarea devine opacă",
+    "culoarea devine neagră",
+    "culoarea devine mată și lucioasă"
+   ],
+   "Apa o diluează.",
+   "💧"
+  ],
+  [
+   "Ce culoare are guașa după ce se usucă?",
+   "e mată, fără luciu",
+   [
+    "e lucioasă ca sticla",
+    "e transparentă",
+    "dispare"
+   ],
+   "Guașa uscată e mată.",
+   "🎨"
+  ],
+  [
+   "Care pereche e corectă?",
+   "acuarelă – transparentă",
+   [
+    "guașă – transparentă",
+    "tempera – transparentă",
+    "acuarelă – opacă"
+   ],
+   "Acuarela e transparentă.",
+   "✅"
+  ],
+  [
+   "Care pereche e corectă?",
+   "guașă – opacă",
+   [
+    "acuarelă – opacă",
+    "guașă – transparentă",
+    "tempera – ca sticla"
+   ],
+   "Guașa e opacă.",
+   "✅"
+  ],
+  [
+   "Ce aveau meșterii în tempera lor?",
+   "pulberi și gălbenuș",
+   [
+    "apă și zahăr",
+    "lapte și făină",
+    "sare și ulei"
+   ],
+   "Gălbenușul lega pulberile.",
+   "🥚"
+  ],
+  [
+   "De ce icoanele vechi își păstrează culorile?",
+   "tempera de ou ține mult",
+   [
+    "sunt pictate ieri",
+    "sunt fotografii",
+    "sunt din plastic"
+   ],
+   "Tempera e rezistentă.",
+   "🖼️"
+  ],
+  [
+   "Ce culoare alegi pentru a picta peste o pictură greșită, uscată?",
+   "guașă sau tempera",
+   [
+    "acuarelă",
+    "apă",
+    "acuarelă cu multă apă"
+   ],
+   "Ambele sunt opace.",
+   "🛠️"
+  ],
+  [
+   "Ce culoare alegi pentru suprapuneri unde vrei să vezi stratul de jos?",
+   "acuarelă",
+   [
+    "guașă",
+    "tempera",
+    "vopsea de perete"
+   ],
+   "Doar acuarela e transparentă.",
+   "💧"
+  ],
+  [
+   "Ce faci cu pensula când treci de la albastru la galben?",
+   "o speli în apă curată",
+   [
+    "o pui direct în galben",
+    "o ștergi de haine",
+    "o lingi"
+   ],
+   "Altfel galbenul se murdărește.",
+   "🖌️"
+  ],
+  [
+   "De ce purtăm șorț?",
+   "ca să nu ne pătăm hainele",
+   [
+    "ca să fim mai repezi decât colegii",
+    "ca să pictăm mai bine",
+    "ca să ne fie cald"
+   ],
+   "Culorile pătează.",
+   "🧑‍🎨"
+  ],
+  [
+   "Pictezi un vitraliu cu culori care lasă lumina să treacă. Ce alegi?",
+   "culori transparente",
+   [
+    "culori opace",
+    "guașă groasă",
+    "tempera albă"
+   ],
+   "Lumina trece prin ele.",
+   "🌈"
+  ],
+  [
+   "Care obiect e transparent ca acuarela?",
+   "o folie colorată",
+   [
+    "o farfurie de lut",
+    "o carte",
+    "o cutie de carton"
+   ],
+   "Prin folie se vede.",
+   "🪟"
+  ],
+  [
+   "Care obiect e opac ca guașa?",
+   "un carton",
+   [
+    "o folie transparentă",
+    "o sticlă curată",
+    "apa limpede"
+   ],
+   "Prin carton nu se vede.",
+   "📦"
+  ],
+  [
+   "Ce se vede printr-o pată de acuarelă galbenă pusă peste un text?",
+   "textul, gălbui",
+   [
+    "nimic",
+    "doar galben",
+    "o pată neagră"
+   ],
+   "Acuarela e transparentă.",
+   "📄"
+  ],
+  [
+   "Ce se vede printr-o pată de guașă galbenă groasă pusă peste un text?",
+   "nimic din text",
+   [
+    "textul, clar",
+    "textul, colorat",
+    "textul, mărit"
+   ],
+   "Guașa acoperă.",
+   "🧱"
+  ],
+  [
+   "De ce acuarela e bună pentru cer și apă?",
+   "e transparentă și luminoasă",
+   [
+    "e groasă, mată și acoperă tot",
+    "acoperă tot",
+    "e cremoasă ca pasta"
+   ],
+   "Cerul și apa par luminoase.",
+   "🌊"
+  ],
+  [
+   "De ce tempera e bună pentru măști?",
+   "acoperă bine cartonul",
+   [
+    "se vede prin ea",
+    "e ca apa",
+    "nu are culoare"
+   ],
+   "E opacă și cremoasă.",
+   "🎭"
+  ],
+  [
+   "Ce faci dacă guașa e prea groasă și nu se întinde?",
+   "adaugi puțină apă",
+   [
+    "adaugi nisip",
+    "o încălzești la foc",
+    "o lași în soare o lună"
+   ],
+   "Puțină apă o face mai ușor de întins.",
+   "💧"
+  ],
+  [
+   "Ce faci dacă acuarela e prea închisă?",
+   "adaugi apă",
+   [
+    "adaugi negru",
+    "adaugi guașă",
+    "o lași să se usuce"
+   ],
+   "Apa o diluează.",
+   "💧"
+  ],
+  [
+   "Ce e greșit: „La acuarelă pictăm albul cu guașă albă”?",
+   "albul e hârtia",
+   [
+    "albul nu există",
+    "albul e negru",
+    "albul se face cu creion"
+   ],
+   "La acuarelă păstrăm hârtia albă.",
+   "❌"
+  ],
+  [
+   "Prin ce seamănă guașa și tempera?",
+   "amândouă sunt opace",
+   [
+    "amândouă sunt transparente",
+    "se diluează mult",
+    "sunt din ou"
+   ],
+   "Amândouă acoperă bine.",
+   "🎨"
+  ],
+  [
+   "Ce tehnică ai alege pentru un cer ca o sticlă colorată?",
+   "acuarela",
+   [
+    "guașa",
+    "tempera",
+    "modelajul"
+   ],
+   "Transparența amintește de sticlă.",
+   "🌌"
+  ],
+  [
+   "Ce tehnică ai alege pentru litere galbene pe fond negru?",
+   "guașa",
+   [
+    "acuarela",
+    "apa colorată",
+    "creionul H"
+   ],
+   "Guașa acoperă fondul negru.",
+   "🔤"
+  ],
+  [
+   "Ce faci cu paharul cu apă murdară?",
+   "îl schimbi cu apă curată",
+   [
+    "îl bei",
+    "îl verși pe colegi",
+    "pui pensula în gură"
+   ],
+   "Apa curată păstrează culorile.",
+   "🥛"
+  ],
+  [
+   "Guașa se poate picta deschis peste închis.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Fiind opacă, acoperă.",
+   "🧱"
+  ],
+  [
+   "Prin acuarelă vedem desenul de dedesubt.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Acuarela e transparentă.",
+   "💧"
+  ],
+  [
+   "Tempera se face doar din apă.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Tempera e cremoasă, opacă.",
+   "🎨"
+  ],
+  [
+   "Pentru o pictură cu straturi suprapuse vizibile, alegi…",
+   "acuarelă",
+   [
+    "guașă",
+    "tempera",
+    "plastilină"
+   ],
+   "Straturile se văd unul prin altul.",
+   "💧"
+  ],
+  [
+   "Ce culoare iese dintr-un strat de galben transparent peste albastru uscat?",
+   "verde",
+   [
+    "portocaliu",
+    "violet",
+    "roșu"
+   ],
+   "Galben + albastru = verde.",
+   "🟢"
+  ],
+  [
+   "Ce culoare iese dintr-un strat de albastru transparent peste roșu uscat?",
+   "violet",
+   [
+    "portocaliu",
+    "verde",
+    "galben"
+   ],
+   "Albastru + roșu = violet.",
+   "🟣"
+  ],
+  [
+   "Ce culoare iese dintr-un strat de roșu transparent peste galben uscat?",
+   "portocaliu",
+   [
+    "verde",
+    "violet",
+    "albastru"
+   ],
+   "Roșu + galben = portocaliu.",
+   "🟠"
+  ],
+  [
+   "Ai pictat cu acuarelă pe hârtie subțire și s-a încrețit. Ce schimbi?",
+   "folosești hârtie groasă",
+   [
+    "pui mai multă apă",
+    "pictezi pe ziar",
+    "folosești folie"
+   ],
+   "Hârtia groasă suportă apa.",
+   "📄"
+  ],
+  [
+   "Ce vezi la o icoană veche pictată cu tempera?",
+   "culori care țin de sute de ani",
+   [
+    "culori care se șterg într-o zi",
+    "o fotografie",
+    "un ecran"
+   ],
+   "Tempera de ou e trainică.",
+   "🖼️"
+  ],
+  [
+   "Ce faci înainte să pictezi peste guașă?",
+   "aștepți să se usuce",
+   [
+    "torni apă",
+    "o ștergi",
+    "o freci cu buretele"
+   ],
+   "Peste guașa udă, culorile se amestecă.",
+   "⏳"
+  ],
+  [
+   "Care cutie e cea transparentă?",
+   "acuarela",
+   [
+    "guașa",
+    "tempera",
+    "toate trei"
+   ],
+   "Doar acuarela e transparentă.",
+   "📦"
+  ],
+  [
+   "Ce faci cu pensula la final?",
+   "o speli și o pui la uscat",
+   [
+    "o lași în vopsea până mâine dimineață",
+    "o rupi",
+    "o ascunzi murdară"
+   ],
+   "Pensula îngrijită ține mult.",
+   "🖌️"
+  ],
+  [
+   "Unde e bine să lucrezi cu acuarela pe foaie?",
+   "pe o masă plană",
+   [
+    "pe genunchi, cu hârtie de ziar",
+    "pe perete, fără sprijin",
+    "în pat"
+   ],
+   "Apa ar curge pe foaia înclinată.",
+   "🪑"
+  ],
+  [
+   "Ce face un strat gros de guașă peste o linie de creion?",
+   "o ascunde",
+   [
+    "o arată mai clar",
+    "o dublează",
+    "o colorează transparent"
+   ],
+   "Guașa e opacă.",
+   "✏️"
+  ],
+  [
+   "Ce culoare ai alege pentru un curcubeu delicat, peste un cer abia colorat?",
+   "acuarelă",
+   [
+    "guașă groasă, care acoperă cerul",
+    "tempera opacă",
+    "vopsea de perete"
+   ],
+   "Acuarela păstrează delicatețea.",
+   "🌈"
+  ]
+ ],
+ "greu": [
+  [
+   "Pictezi un peisaj de iarnă cu acuarelă. Ce faci cu zăpada de pe acoperiș?",
+   "las hârtia albă acolo",
+   [
+    "o pictez cu guașă neagră",
+    "o pictez prima cu albastru închis",
+    "o acopăr cu violet"
+   ],
+   "La acuarelă albul vine din hârtie.",
+   "🏠"
+  ],
+  [
+   "Pictezi același peisaj cu guașă, pe fond albastru închis. Cum faci zăpada?",
+   "o pictez cu guașă albă peste",
+   [
+    "las hârtia albă",
+    "pun apă pe fond",
+    "folosesc acuarelă albă"
+   ],
+   "Guașa albă acoperă fondul.",
+   "❄️"
+  ],
+  [
+   "De ce la acuarelă pictăm întâi cerul deschis și apoi copacii închiși?",
+   "deschisul nu acoperă închisul",
+   [
+    "cerul se usucă mai greu",
+    "copacii sunt mai mici",
+    "așa e mai repede"
+   ],
+   "Transparența cere ordinea deschis → închis.",
+   "🌳"
+  ],
+  [
+   "Ai acuarelă albastră și galbenă. Cum faci verde fără să le amesteci pe paletă?",
+   "suprapui straturi pe hârtie",
+   [
+    "le pui alături, fără atingere",
+    "pictezi doar cu galben",
+    "folosești guașă"
+   ],
+   "Straturile transparente se amestecă optic.",
+   "🟢"
+  ],
+  [
+   "Un copil pictează galben cu guașă peste albastru uscat de guașă. Ce obține?",
+   "galben",
+   [
+    "verde",
+    "violet",
+    "portocaliu"
+   ],
+   "Guașa opacă acoperă culoarea de dedesubt.",
+   "🟡"
+  ],
+  [
+   "Un copil pictează galben cu acuarelă peste albastru uscat de acuarelă. Ce obține?",
+   "verde",
+   [
+    "galben curat",
+    "albastru curat",
+    "violet"
+   ],
+   "Acuarela lasă să se vadă stratul de jos.",
+   "🟢"
+  ],
+  [
+   "Ce efect are pasta albă din guașă?",
+   "face culoarea opacă",
+   [
+    "o face transparentă",
+    "o face lucioasă",
+    "o face să miroasă"
+   ],
+   "Pasta acoperă dedesubtul.",
+   "🎨"
+  ],
+  [
+   "De ce guașa pare mai „plată” decât acuarela?",
+   "e mată și opacă",
+   [
+    "e lucioasă",
+    "e transparentă",
+    "are multă apă"
+   ],
+   "Lumina nu trece prin ea.",
+   "🎨"
+  ],
+  [
+   "Care tehnică e cea mai potrivită pentru stele mici galbene pe un cer de noapte, pictat deja?",
+   "guașa",
+   [
+    "acuarela",
+    "apa colorată",
+    "creionul H"
+   ],
+   "Doar o culoare opacă acoperă cerul închis.",
+   "⭐"
+  ],
+  [
+   "Care tehnică e cea mai potrivită pentru un cer de apus, cu culori topite și luminoase?",
+   "acuarela",
+   [
+    "guașa groasă",
+    "tempera opacă",
+    "carioca"
+   ],
+   "Transparența dă luminozitate.",
+   "🌅"
+  ],
+  [
+   "Un decor de serbare trebuie văzut de departe. Ce alegi?",
+   "tempera",
+   [
+    "acuarela foarte diluată",
+    "creion moale",
+    "apă colorată"
+   ],
+   "Tempera e opacă și vie.",
+   "🏰"
+  ],
+  [
+   "Ce culoare ai folosi pentru un balon din sticlă colorată, prin care se vede fundalul?",
+   "acuarelă",
+   [
+    "guașă",
+    "tempera",
+    "vopsea de perete"
+   ],
+   "Transparența arată fundalul.",
+   "🎈"
+  ],
+  [
+   "Cum faci un geam de fereastră prin care se văd perdelele?",
+   "un strat transparent",
+   [
+    "un strat opac de guașă",
+    "tempera albă groasă",
+    "nu se poate picta"
+   ],
+   "Transparența lasă să se vadă.",
+   "🪟"
+  ],
+  [
+   "Ce ar strica o acuarelă luminoasă?",
+   "straturi groase, cu negru",
+   [
+    "hârtia albă",
+    "apa curată",
+    "pensula moale"
+   ],
+   "Acuarela vrea transparență.",
+   "⚠️"
+  ],
+  [
+   "Ce se întâmplă dacă pictezi peste guașă încă udă?",
+   "culorile se amestecă pe foaie",
+   [
+    "culoarea de sus acoperă perfect",
+    "foaia devine transparentă",
+    "nu se întâmplă nimic"
+   ],
+   "De aceea așteptăm uscarea.",
+   "💦"
+  ],
+  [
+   "Care e intrusul: acuarelă, apă, transparent, …",
+   "opac",
+   [
+    "luminos",
+    "diluat",
+    "suprapunere"
+   ],
+   "Opac e contrariul.",
+   "❓"
+  ],
+  [
+   "Care e intrusul: guașă, tempera, opac, …",
+   "transparent",
+   [
+    "acoperă",
+    "mat",
+    "pastă"
+   ],
+   "Guașa și tempera nu sunt transparente.",
+   "❓"
+  ],
+  [
+   "Ce material folosit de meșteri lega pulberile colorate în tempera?",
+   "gălbenușul de ou",
+   [
+    "apa de ploaie",
+    "uleiul de motor",
+    "nisipul"
+   ],
+   "Gălbenușul e un liant natural.",
+   "🥚"
+  ],
+  [
+   "De ce meșterii foloseau ou și pulberi, nu tuburi?",
+   "atunci nu existau tuburi",
+   [
+    "oul era mai ieftin ca apa",
+    "tuburile erau interzise",
+    "pulberile erau mai grele"
+   ],
+   "Își făceau singuri culorile.",
+   "🥚"
+  ],
+  [
+   "Pictezi spuma valurilor cu acuarelă. Ce greșeală faci dacă pictezi toată marea albastră?",
+   "pierzi albul spumei",
+   [
+    "spuma devine roșie",
+    "hârtia devine opacă",
+    "nu e nicio greșeală"
+   ],
+   "Albul trebuie păstrat de la început.",
+   "🌊"
+  ],
+  [
+   "Ce faci dacă ai pictat din greșeală peste locul alb, la acuarelă?",
+   "albul e greu de recuperat",
+   [
+    "pui acuarelă albă și devine perfect",
+    "torni negru",
+    "nu se vede nimic"
+   ],
+   "De aceea planificăm albul dinainte.",
+   "⚠️"
+  ],
+  [
+   "Ce tehnică permite corectarea greșelilor cel mai ușor?",
+   "guașa",
+   [
+    "acuarela",
+    "apa colorată",
+    "cerneala diluată"
+   ],
+   "Pictezi peste după uscare.",
+   "🛠️"
+  ],
+  [
+   "Ai o acuarelă galbenă și vrei un portocaliu în colț. Ce faci, după uscare?",
+   "treci un strat de roșu transparent",
+   [
+    "pui guașă albă",
+    "pui apă curată",
+    "pui galben gros"
+   ],
+   "Roșul peste galben dă portocaliu.",
+   "🟠"
+  ],
+  [
+   "Cum faci un fluture alb pe fond negru, în acuarelă?",
+   "lași forma fluturelui nepictată",
+   [
+    "pictezi fluturele cu acuarelă albă",
+    "pui galben peste negru",
+    "pui apă pe negru"
+   ],
+   "Albul la acuarelă e hârtia.",
+   "🦋"
+  ],
+  [
+   "Ce culoare alegi pentru afișul unei piese de teatru, cu litere vii?",
+   "tempera",
+   [
+    "acuarelă diluată",
+    "creion H",
+    "apă cu puțin galben"
+   ],
+   "Tempera e potrivită pentru afișe.",
+   "🪧"
+  ],
+  [
+   "Ce efect au mai multe straturi de acuarelă peste același loc?",
+   "locul devine mai închis",
+   [
+    "locul devine mai alb",
+    "locul devine opac ca zidul",
+    "nu se schimbă"
+   ],
+   "Straturile transparente se adună.",
+   "🪜"
+  ],
+  [
+   "Pentru ce ai păstra hârtia albă la o acuarelă cu o lumânare?",
+   "pentru flacăra luminoasă",
+   [
+    "pentru umbra mesei de lemn",
+    "pentru fundalul negru",
+    "pentru ceara topită"
+   ],
+   "Lumina cea mai puternică e hârtia albă.",
+   "🕯️"
+  ],
+  [
+   "De ce guașa uscată nu strălucește?",
+   "e mată",
+   [
+    "e transparentă",
+    "are apă multă",
+    "e de sticlă"
+   ],
+   "Mat = fără luciu.",
+   "🎨"
+  ],
+  [
+   "O sticlă colorată și o foaie de acuarelă au în comun…",
+   "transparența",
+   [
+    "opacitatea",
+    "greutatea",
+    "mirosul"
+   ],
+   "Prin amândouă trece lumina.",
+   "🪟"
+  ],
+  [
+   "Un zid și un strat de guașă au în comun…",
+   "opacitatea",
+   [
+    "transparența",
+    "faptul că sunt ude",
+    "luciul"
+   ],
+   "Amândouă acoperă.",
+   "🧱"
+  ],
+  [
+   "Ce faci prima dată la o acuarelă cu un soare pe cer?",
+   "păstrezi locul soarelui deschis",
+   [
+    "pictezi cerul închis peste tot, de la început",
+    "pictezi soarele cu negru",
+    "pui guașă albă"
+   ],
+   "Planificăm luminile de la început.",
+   "☀️"
+  ],
+  [
+   "Care e o regulă de siguranță la pictură?",
+   "nu ducem pensula la gură",
+   [
+    "bem apa de pensulă",
+    "pictăm pe colegi",
+    "aruncăm apa pe jos"
+   ],
+   "Culorile nu se înghit.",
+   "🚫"
+  ],
+  [
+   "De ce schimbăm apa din pahar când e foarte murdară?",
+   "murdărește culorile deschise",
+   [
+    "se evaporă",
+    "devine transparentă",
+    "nu contează"
+   ],
+   "Apa murdară înnegrește acuarela.",
+   "🥛"
+  ],
+  [
+   "Ce tehnică ai alege pentru o pictură pe un carton maro, colorat?",
+   "guașa",
+   [
+    "acuarela",
+    "apa colorată",
+    "cerneala diluată"
+   ],
+   "Doar opacul acoperă fondul maro.",
+   "📦"
+  ],
+  [
+   "De ce acuarela pe carton maro nu se vede bine?",
+   "se vede maroul prin ea",
+   [
+    "e prea opacă",
+    "e prea groasă",
+    "cartonul maro o respinge ca ceara"
+   ],
+   "Prin acuarelă se vede fondul.",
+   "📦"
+  ],
+  [
+   "Ce tehnică veche românească folosește tempera cu ou?",
+   "pictura de icoane",
+   [
+    "origami",
+    "quillingul",
+    "fotografia"
+   ],
+   "Icoanele pe lemn erau pictate cu tempera.",
+   "🖼️"
+  ],
+  [
+   "Ce culoare are un strat de acuarelă galbenă peste o linie neagră de tuș?",
+   "linia rămâne vizibilă",
+   [
+    "linia dispare complet",
+    "linia devine albă",
+    "linia devine roșie"
+   ],
+   "Acuarela nu acoperă.",
+   "✒️"
+  ],
+  [
+   "Ce culoare are un strat de guașă galbenă groasă peste o linie neagră de tuș?",
+   "linia dispare sub galben",
+   [
+    "linia rămâne neagră, vizibilă",
+    "linia devine verde",
+    "linia devine albă"
+   ],
+   "Guașa acoperă.",
+   "✒️"
+  ],
+  [
+   "Ce tehnică alegi pentru o ilustrație de carte, delicată, cu lumină?",
+   "acuarela",
+   [
+    "tempera pentru afiș",
+    "guașă pe fond negru",
+    "lut"
+   ],
+   "Acuarela dă delicatețe și lumină.",
+   "📖"
+  ],
+  [
+   "Ce combinație folosesc unii pictori: fond de acuarelă și detalii cu…",
+   "guașă albă",
+   [
+    "acuarelă albă",
+    "apă curată",
+    "lipici"
+   ],
+   "Guașa albă adaugă lumini peste acuarelă.",
+   "✨"
+  ],
+  [
+   "Acuarela pare luminoasă pentru că lumina se întoarce din hârtie.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Lumina trece prin culoare și revine.",
+   "✨"
+  ],
+  [
+   "Peste o guașă uscată putem picta cu altă guașă și o acoperim.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Guașa e opacă.",
+   "🧱"
+  ],
+  [
+   "La acuarelă e bine să începem cu cele mai închise culori.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Începem cu cele deschise.",
+   "🪜"
+  ],
+  [
+   "Ce faci ca o culoare de acuarelă să fie aproape ca o ceață?",
+   "o diluezi cu multă apă",
+   [
+    "pui puțină apă și mult negru",
+    "o amesteci cu guașă",
+    "o usuci la soare"
+   ],
+   "Multă apă face culoarea foarte transparentă.",
+   "🌫️"
+  ],
+  [
+   "Ce faci ca o culoare de guașă să fie mai deschisă?",
+   "adaugi guașă albă",
+   [
+    "adaugi doar apă multă",
+    "adaugi negru",
+    "o lași să se usuce"
+   ],
+   "Guașa se deschide cu alb.",
+   "⚪"
+  ],
+  [
+   "Ce faci ca o culoare de acuarelă să fie mai deschisă?",
+   "adaugi apă",
+   [
+    "adaugi guașă albă",
+    "adaugi negru",
+    "adaugi tempera"
+   ],
+   "Acuarela se deschide cu apă.",
+   "💧"
+  ],
+  [
+   "Ce diferență e la deschiderea culorii: acuarelă și guașă?",
+   "acuarela cu apă, guașa cu alb",
+   [
+    "amândouă cu negru",
+    "acuarela cu alb, guașa cu apă",
+    "nu se pot deschide"
+   ],
+   "Acuarela: apă; guașa: alb.",
+   "⚖️"
+  ],
+  [
+   "Ce tehnică ai alege pentru un poster cu un dragon roșu pe fond verde închis?",
+   "tempera sau guașă",
+   [
+    "acuarelă diluată",
+    "apă colorată",
+    "creion H"
+   ],
+   "Roșul trebuie să acopere verdele.",
+   "🐉"
+  ],
+  [
+   "Ce efect are pictura transparentă pe un vitraliu desenat?",
+   "pare că lumina trece prin el",
+   [
+    "pare un zid gros, din cărămidă",
+    "pare mat",
+    "pare de lemn"
+   ],
+   "Transparența imită sticla.",
+   "⛪"
+  ],
+  [
+   "Ce faci ca stelele de guașă să nu se amestece cu cerul?",
+   "aștepți să se usuce cerul",
+   [
+    "pictezi pe cerul ud",
+    "pui multă apă pe cer",
+    "freci cerul ud cu degetul, repede"
+   ],
+   "Pe guașa uscată culorile nu se amestecă.",
+   "⭐"
+  ],
+  [
+   "Un elev a pictat o lună cu acuarelă albă pe cer albastru-închis. De ce nu se vede?",
+   "e transparentă",
+   [
+    "luna e prea mare",
+    "albastrul e opac",
+    "hârtia e neagră"
+   ],
+   "Trebuia lăsată hârtia albă sau guașă albă.",
+   "🌙"
+  ],
+  [
+   "Ce tehnici am învățat azi, după cum acoperă?",
+   "transparentă și opacă",
+   [
+    "caldă și rece",
+    "primară și binară",
+    "netedă și aspră"
+   ],
+   "Acuarela vs guașa și tempera.",
+   "📚"
+  ],
+  [
+   "Ce folosesc pentru un tablou cu o pânză de păianjen albă pe fond întunecat, deja uscat?",
+   "guașă albă, cu pensulă subțire",
+   [
+    "acuarelă albă diluată",
+    "doar apă",
+    "creion H"
+   ],
+   "Guașa albă acoperă fondul întunecat.",
+   "🕸️"
+  ],
+  [
+   "Ce pui sub foaia de acuarelă, ca să nu se ude masa?",
+   "un carton sau ziar",
+   [
+    "un covor",
+    "o carte de la bibliotecă",
+    "nimic, mereu"
+   ],
+   "Protejăm masa.",
+   "🗞️"
+  ],
+  [
+   "Cu ce se aseamănă mai mult tempera: cu guașa sau cu acuarela?",
+   "cu guașa",
+   [
+    "cu acuarela",
+    "cu apa colorată",
+    "cu cerneala diluată"
+   ],
+   "Amândouă sunt opace.",
+   "🎨"
+  ]
+ ]
+}

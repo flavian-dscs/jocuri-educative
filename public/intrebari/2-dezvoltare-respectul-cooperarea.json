@@ -30,8 +30,8 @@
    "Ce înseamnă compromisul?",
    "fiecare cedează puțin",
    [
-    "câștigă cel mai tare",
-    "nimeni nu cedează",
+    "câștigă cel care strigă mai tare",
+    "nimeni nu cedează deloc",
     "unul ia totul"
    ],
    "Compromisul înseamnă că fiecare renunță la puțin.",
@@ -169,7 +169,7 @@
    "Cum îi asculți pe colegi?",
    "până termină de vorbit",
    [
-    "îi întrerup mereu",
+    "îi întrerup mereu, cu glume",
     "mă uit în altă parte",
     "vorbesc peste ei"
    ],
@@ -191,7 +191,7 @@
    "Ce ne ajută să ne facem prieteni?",
    "un hobby comun",
    [
-    "o ceartă mare",
+    "o ceartă mare, din pauză",
     "o glumă urâtă",
     "o poreclă"
    ],
@@ -213,7 +213,7 @@
    "Care faptă arată cooperare?",
    "ne împărțim treaba",
    [
-    "fac totul singur",
+    "fac totul singur, fără ei",
     "nu ajut deloc",
     "ascund lipiciul"
    ],
@@ -236,7 +236,7 @@
    "orice coleg cumsecade",
    [
     "doar cel mai înalt",
-    "doar cel cu jucării",
+    "doar cel cu jucării scumpe",
     "doar cel mai mare"
    ],
    "Prietenia nu ține de înălțime sau de jucării.",
@@ -356,9 +356,9 @@
    "Ce faci dacă ai stricat din greșeală jocul colegului?",
    "îmi cer scuze și ajut",
    [
-    "fug repede",
-    "ascund jocul",
-    "spun că n-am fost eu"
+    "fug repede din clasă",
+    "ascund jocul stricat",
+    "spun că n-am fost eu deloc"
    ],
    "Ne cerem scuze și reparăm cât putem.",
    "🧱"
@@ -368,7 +368,7 @@
    "mulțumire",
    [
     "ceartă",
-    "supărare",
+    "supărare mare",
     "scuză"
    ],
    "Așa arătăm recunoștință.",
@@ -475,7 +475,7 @@
    [
     "bucurie",
     "mândrie",
-    "veselie"
+    "veselie mare"
    ],
    "Când îl primim în joc, îl facem fericit.",
    "😢"
@@ -485,7 +485,7 @@
    "îl felicit",
    [
     "mă supăr",
-    "îl acuz",
+    "îl acuz că a trișat",
     "plec"
    ],
    "Felicitarea arată respect.",
@@ -761,7 +761,7 @@
    "Un coechipier nu are idei. Ce faci?",
    "îi propun un rol potrivit",
    [
-    "îl dau afară din echipă",
+    "îl dau afară din echipă, supărat",
     "râd de el",
     "îl las să stea"
    ],
@@ -893,8 +893,8 @@
    "Ce arată respectul față de doamna învățătoare?",
    "o ascult și ridic mâna",
    [
-    "vorbesc când vreau",
-    "mă plimb prin clasă",
+    "vorbesc când vreau eu",
+    "mă plimb prin clasă, pe la bănci",
     "strig răspunsul"
    ],
    "La oră ridicăm mâna și ascultăm.",
@@ -926,7 +926,7 @@
    "De ce e bine să avem reguli când ne jucăm?",
    "ca să fie corect pentru toți",
    [
-    "ca să câștige mereu același",
+    "ca să câștige mereu același copil",
     "ca să ne certăm",
     "ca să nu se joace nimeni"
    ],
@@ -992,7 +992,7 @@
    "Ce poți face ca să-ți păstrezi un prieten?",
    "să petreci timp cu el",
    [
-    "să-l uiți după o zi",
+    "să-l uiți după o singură zi",
     "să-l minți",
     "să-l cerți mereu"
    ],
@@ -1083,7 +1083,7 @@
    "Ce ne face să cooperăm ușor cu cineva?",
    "un interes comun",
    [
-    "o ceartă veche",
+    "o ceartă veche, din grădiniță",
     "o poreclă urâtă",
     "o minciună"
    ],
@@ -1106,7 +1106,7 @@
    "îl întreb dacă îmi dă voie",
    [
     "i-o iau din mână",
-    "aștept să plece și o iau",
+    "aștept să plece și o iau pe ascuns",
     "o lovesc din mâna lui"
    ],
    "Cerem voie înainte să luăm.",
@@ -1240,7 +1240,7 @@
    "cerem voie înainte să luăm",
    [
     "vorbim frumos cu toți",
-    "ascultăm părerile altora",
+    "ascultăm părerile tuturor celorlalți",
     "respectăm un nu"
    ],
    "Lucrurile altora le luăm doar cu voie.",
@@ -1272,7 +1272,7 @@
    "Ce pereche de cuvinte e corectă?",
    "cooperare – un scop comun",
    [
-    "compromis – câștigă unul",
+    "compromis – câștigă unul singur",
     "respect – vorbe urâte",
     "prietenie – minciună"
    ],
@@ -1295,7 +1295,7 @@
    "fiecare își poate spune părerea",
    [
     "doar căpitanul are idei",
-    "ideile bune sunt doar ale mele",
+    "ideile bune sunt doar ale mele, mereu",
     "nimeni nu vorbește"
    ],
    "Respectăm ideile fiecăruia.",
@@ -1317,7 +1317,7 @@
    "avem același scop și ne place",
    [
     "ne certăm mai puțin pe teme",
-    "nu mai avem nevoie de reguli",
+    "nu mai avem nevoie de nicio regulă",
     "câștigă mereu unul"
    ],
    "Interesele comune ne apropie.",
@@ -1372,7 +1372,7 @@
    "compromis",
    [
     "concurs",
-    "conflict",
+    "conflict mare",
     "capriciu"
    ],
    "Compromisul înseamnă cedare reciprocă.",
@@ -1684,7 +1684,7 @@
    "De ce e important să cerem voie înainte să luăm un lucru?",
    "pentru că nu e al nostru",
    [
-    "ca să-l putem strica",
+    "ca să-l putem strica mai târziu",
     "ca să nu ne vadă nimeni",
     "nu e important"
    ],
@@ -1697,7 +1697,7 @@
    [
     "scriu pe pereți",
     "rup cărțile",
-    "arunc hârtii pe jos"
+    "arunc hârtii pe jos, sub bancă"
    ],
    "Avem grijă de lucrurile comune.",
    "🏫"

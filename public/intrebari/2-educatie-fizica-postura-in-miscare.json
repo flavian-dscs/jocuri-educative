@@ -761,7 +761,7 @@
    "Ce înseamnă că talpa „se derulează”?",
    "trece de pe călcâi pe vârf",
    [
-    "stă toată pe sol, apăsată",
+    "stă toată pe sol, apăsată tare",
     "se ridică pe vârf întâi",
     "se târăște"
    ],
@@ -839,7 +839,7 @@
    "Elena, pe ambii umeri, cu bretelele strânse",
    [
     "Radu, pe un singur umăr",
-    "Ana, cu bretelele foarte lungi, lăsate jos",
+    "Ana, cu bretelele foarte lungi, lăsate până jos",
     "Victor, târându-l pe jos"
    ],
    "Ghiozdanul lipit de spate.",
@@ -861,7 +861,7 @@
    "se odihnesc ochii",
    [
     "ne obosesc ochii",
-    "ne doare spatele",
+    "ne doare spatele tare",
     "ne strâmbăm"
    ],
    "Privitul departe odihnește ochii.",
@@ -928,7 +928,7 @@
    [
     "ai spatelui",
     "ai gâtului",
-    "ai degetelor"
+    "ai degetelor mici"
    ],
    "Picioarele fac efortul, nu spatele.",
    "🦵"
@@ -1064,7 +1064,7 @@
    "stăm sprijiniți, nu cocoșați",
    [
     "stăm cu capul pe genunchi",
-    "stăm cu gâtul strâmbat",
+    "stăm cu gâtul strâmbat într-o parte",
     "stăm culcați pe burtă"
    ],
    "Și la ecran ținem spatele drept.",
@@ -1175,7 +1175,7 @@
    "Ce greșeală e în: „La mers, brațul drept vine înainte odată cu piciorul drept”?",
    "brațul opus vine înainte",
    [
-    "e corect așa",
+    "e corect așa, brațul vine cu piciorul",
     "brațele nu se mișcă",
     "vine piciorul stâng"
    ],
@@ -1242,7 +1242,7 @@
    "stăm cocoșați, cu umerii în față",
    [
     "ghiozdanul pe un umăr",
-    "ridicăm cu genunchii întinși",
+    "ridicăm lucruri cu genunchii întinși",
     "ne încordăm ca un soldat"
    ],
    "La ecran ne cocoșăm ușor.",
@@ -1254,7 +1254,7 @@
    [
     "două",
     "trei",
-    "zece"
+    "zece capcane"
    ],
    "Cocoșat, ghiozdan pe un umăr, genunchi întinși, încordare, nemișcare.",
    "5️⃣"
@@ -1307,7 +1307,7 @@
    "Ce i-ai spune unui coleg care merge cu privirea în pământ?",
    "Ridică privirea, înainte!",
    [
-    "Uită-te mai jos!",
+    "Uită-te mai jos, la pantofi!",
     "Închide ochii!",
     "Privește în spate!"
    ],
@@ -1352,7 +1352,7 @@
    "stând, cu spatele lipit",
    [
     "culcat pe spate",
-    "stând pe genunchi",
+    "stând pe genunchi, pe saltea",
     "așezat pe scaun"
    ],
    "Proba se face în picioare.",
@@ -1429,7 +1429,7 @@
    "greutatea e departe de corp",
    [
     "ghiozdanul e prea ușor",
-    "ține prea aproape",
+    "ține obiectul prea aproape de el",
     "nu e nicio problemă"
    ],
    "Lipit de corp e mai ușor.",
@@ -1472,7 +1472,7 @@
    "Dintre aceste poziții, care se face pe genunchi?",
    "stând pe genunchi",
    [
-    "stând depărtat",
+    "stând depărtat, cu brațele sus",
     "așezat",
     "culcat"
    ],
@@ -1494,7 +1494,7 @@
    "De ce postura „ca un soldat de lemn” nu e corectă?",
    "e prea încordată",
    [
-    "e prea relaxată",
+    "e prea relaxată, moale",
     "e prea cocoșată",
     "e prea aplecată"
    ],
@@ -1517,7 +1517,7 @@
    "spatele drept, capul sus",
    [
     "capul pe bancă",
-    "corpul întors complet",
+    "corpul întors complet spre geam",
     "culcat pe braț"
    ],
    "Privim tabla cu spatele drept.",
@@ -1538,7 +1538,7 @@
    "Ce postură are un copil care e obosit și trist, de obicei?",
    "umerii căzuți și capul plecat",
    [
-    "umerii relaxați și capul sus",
+    "umerii relaxați și capul sus, drept",
     "spatele drept",
     "privirea înainte"
    ],
@@ -1643,7 +1643,7 @@
    "se poate strâmba postura",
    [
     "crește mai repede",
-    "stă mai drept",
+    "stă mai drept ca înainte",
     "nimic"
    ],
    "Greutatea pe ambele picioare.",

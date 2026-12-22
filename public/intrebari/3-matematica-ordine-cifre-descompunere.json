@@ -1,0 +1,1860 @@
+{
+ "id": "3-matematica-ordine-cifre-descompunere",
+ "titlu": "Mii, sute, zeci și unități: compunerea și descompunerea numerelor",
+ "clasa": 3,
+ "materie": "matematica",
+ "usor": [
+  [
+   "Câte unități are o zece?",
+   "10",
+   [
+    "100",
+    "1",
+    "5"
+   ],
+   "O zece = 10 unități.",
+   "🔟"
+  ],
+  [
+   "Câte zeci are o sută?",
+   "10",
+   [
+    "100",
+    "1",
+    "1000"
+   ],
+   "O sută = 10 zeci.",
+   "💯"
+  ],
+  [
+   "Câte sute are o mie?",
+   "10",
+   [
+    "100",
+    "1",
+    "1000"
+   ],
+   "O mie = 10 sute.",
+   "🔢"
+  ],
+  [
+   "În 3333, cât valorează primul 3 din stânga?",
+   "3000",
+   [
+    "3",
+    "30",
+    "300"
+   ],
+   "Primul 3 stă la mii.",
+   "💰"
+  ],
+  [
+   "În 3333, cât valorează ultimul 3 din dreapta?",
+   "3",
+   [
+    "30",
+    "300",
+    "3000"
+   ],
+   "Ultimul 3 stă la unități.",
+   "💰"
+  ],
+  [
+   "Care cifră arată miile într-un număr de patru cifre?",
+   "prima din stânga",
+   [
+    "prima din dreapta",
+    "a doua din stânga",
+    "a treia din stânga"
+   ],
+   "Miile stau primele, în stânga.",
+   "👈"
+  ],
+  [
+   "Care este cifra miilor în 2613?",
+   "2",
+   [
+    "3",
+    "1",
+    "6"
+   ],
+   "Locurile, de la dreapta: unități, zeci, sute, mii.",
+   "🔍"
+  ],
+  [
+   "Care este cifra unităților în 6905?",
+   "5",
+   [
+    "0",
+    "9",
+    "6"
+   ],
+   "Locurile, de la dreapta: unități, zeci, sute, mii.",
+   "🔍"
+  ],
+  [
+   "În 9630, cât valorează cifra 9?",
+   "9000",
+   [
+    "9",
+    "90",
+    "900"
+   ],
+   "Cifra 9 stă la miilor, deci valorează 9000.",
+   "💰"
+  ],
+  [
+   "6000 + 800 + 60 + 3 = ?",
+   "6863",
+   [
+    "3686",
+    "6836",
+    "6683"
+   ],
+   "Fiecare parte stă la locul ei; zero ține locul gol.",
+   "🧱"
+  ],
+  [
+   "2852 = ? + 800 + 50 + 2",
+   "2000",
+   [
+    "2",
+    "20",
+    "200"
+   ],
+   "Cifra 2 stă la miilor: valorează 2000.",
+   "❓"
+  ],
+  [
+   "Ce număr are 2 mii, 4 sute, 3 zeci și 1 unitate?",
+   "2431",
+   [
+    "1342",
+    "2341",
+    "4231"
+   ],
+   "Mii, sute, zeci, unități, de la stânga la dreapta.",
+   "🧱"
+  ],
+  [
+   "Care este cifra sutelor în 4318?",
+   "3",
+   [
+    "8",
+    "1",
+    "4"
+   ],
+   "Locurile, de la dreapta: unități, zeci, sute, mii.",
+   "🔍"
+  ],
+  [
+   "Care este cifra unităților în 7641?",
+   "1",
+   [
+    "4",
+    "6",
+    "7"
+   ],
+   "Locurile, de la dreapta: unități, zeci, sute, mii.",
+   "🔍"
+  ],
+  [
+   "7000 + 200 + 10 + 4 = ?",
+   "7214",
+   [
+    "7241",
+    "2714",
+    "4127"
+   ],
+   "Fiecare parte stă la locul ei; zero ține locul gol.",
+   "🧱"
+  ],
+  [
+   "8513 = 8000 + 500 + ? + 3",
+   "10",
+   [
+    "1",
+    "100",
+    "1000"
+   ],
+   "Cifra 1 stă la zecilor: valorează 10.",
+   "❓"
+  ],
+  [
+   "Ce număr are 5 mii, 5 sute, 9 zeci și 2 unități?",
+   "5592",
+   [
+    "2955",
+    "5952",
+    "5593"
+   ],
+   "Mii, sute, zeci, unități, de la stânga la dreapta.",
+   "🧱"
+  ],
+  [
+   "Care este cifra zecilor în 6975?",
+   "7",
+   [
+    "5",
+    "9",
+    "6"
+   ],
+   "Locurile, de la dreapta: unități, zeci, sute, mii.",
+   "🔍"
+  ],
+  [
+   "Care este cifra miilor în 9563?",
+   "9",
+   [
+    "3",
+    "6",
+    "5"
+   ],
+   "Locurile, de la dreapta: unități, zeci, sute, mii.",
+   "🔍"
+  ],
+  [
+   "În 8973, cât valorează cifra 9?",
+   "900",
+   [
+    "9",
+    "90",
+    "9000"
+   ],
+   "Cifra 9 stă la sutelor, deci valorează 900.",
+   "💰"
+  ],
+  [
+   "2000 + 100 + 10 + 7 = ?",
+   "2117",
+   [
+    "1217",
+    "7112",
+    "2171"
+   ],
+   "Fiecare parte stă la locul ei; zero ține locul gol.",
+   "🧱"
+  ],
+  [
+   "6791 = 6000 + 700 + 90 + ?",
+   "1",
+   [
+    "10",
+    "100",
+    "1000"
+   ],
+   "Cifra 1 stă la unităților: valorează 1.",
+   "❓"
+  ],
+  [
+   "Ce număr are 9 mii, 8 sute, 7 zeci și 5 unități?",
+   "9875",
+   [
+    "5789",
+    "9785",
+    "8975"
+   ],
+   "Mii, sute, zeci, unități, de la stânga la dreapta.",
+   "🧱"
+  ],
+  [
+   "Care este cifra zecilor în 7405?",
+   "0",
+   [
+    "5",
+    "4",
+    "7"
+   ],
+   "Locurile, de la dreapta: unități, zeci, sute, mii.",
+   "🔍"
+  ],
+  [
+   "Care este cifra miilor în 1489?",
+   "1",
+   [
+    "9",
+    "8",
+    "4"
+   ],
+   "Locurile, de la dreapta: unități, zeci, sute, mii.",
+   "🔍"
+  ],
+  [
+   "În 9381, cât valorează cifra 3?",
+   "300",
+   [
+    "3",
+    "30",
+    "3000"
+   ],
+   "Cifra 3 stă la sutelor, deci valorează 300.",
+   "💰"
+  ],
+  [
+   "4000 + 300 + 40 + 2 = ?",
+   "4342",
+   [
+    "2434",
+    "3442",
+    "4432"
+   ],
+   "Fiecare parte stă la locul ei; zero ține locul gol.",
+   "🧱"
+  ],
+  [
+   "3173 = 3000 + 100 + 70 + ?",
+   "3",
+   [
+    "30",
+    "300",
+    "3000"
+   ],
+   "Cifra 3 stă la unităților: valorează 3.",
+   "❓"
+  ],
+  [
+   "Ce număr are 8 mii, 3 sute, 6 zeci și 3 unități?",
+   "8363",
+   [
+    "3638",
+    "8633",
+    "3863"
+   ],
+   "Mii, sute, zeci, unități, de la stânga la dreapta.",
+   "🧱"
+  ],
+  [
+   "Care este cifra sutelor în 8392?",
+   "3",
+   [
+    "2",
+    "9",
+    "8"
+   ],
+   "Locurile, de la dreapta: unități, zeci, sute, mii.",
+   "🔍"
+  ],
+  [
+   "Care este cifra unităților în 9615?",
+   "5",
+   [
+    "1",
+    "6",
+    "9"
+   ],
+   "Locurile, de la dreapta: unități, zeci, sute, mii.",
+   "🔍"
+  ],
+  [
+   "În 1486, cât valorează cifra 6?",
+   "6",
+   [
+    "60",
+    "600",
+    "6000"
+   ],
+   "Cifra 6 stă la unităților, deci valorează 6.",
+   "💰"
+  ],
+  [
+   "9000 + 500 + 80 + 3 = ?",
+   "9583",
+   [
+    "5983",
+    "3859",
+    "9853"
+   ],
+   "Fiecare parte stă la locul ei; zero ține locul gol.",
+   "🧱"
+  ],
+  [
+   "7122 = 7000 + 100 + ? + 2",
+   "20",
+   [
+    "2",
+    "200",
+    "2000"
+   ],
+   "Cifra 2 stă la zecilor: valorează 20.",
+   "❓"
+  ],
+  [
+   "Ce număr are 4 mii, 1 sută, 9 zeci și 5 unități?",
+   "4195",
+   [
+    "5914",
+    "4915",
+    "1495"
+   ],
+   "Mii, sute, zeci, unități, de la stânga la dreapta.",
+   "🧱"
+  ],
+  [
+   "Care este cifra unităților în 6518?",
+   "8",
+   [
+    "1",
+    "5",
+    "6"
+   ],
+   "Locurile, de la dreapta: unități, zeci, sute, mii.",
+   "🔍"
+  ],
+  [
+   "Care este cifra unităților în 4319?",
+   "9",
+   [
+    "1",
+    "3",
+    "4"
+   ],
+   "Locurile, de la dreapta: unități, zeci, sute, mii.",
+   "🔍"
+  ],
+  [
+   "În 9251, cât valorează cifra 5?",
+   "50",
+   [
+    "5",
+    "500",
+    "5000"
+   ],
+   "Cifra 5 stă la zecilor, deci valorează 50.",
+   "💰"
+  ],
+  [
+   "2000 + 300 + 10 + 4 = ?",
+   "2314",
+   [
+    "4132",
+    "2134",
+    "2341"
+   ],
+   "Fiecare parte stă la locul ei; zero ține locul gol.",
+   "🧱"
+  ],
+  [
+   "9985 = 9000 + ? + 80 + 5",
+   "900",
+   [
+    "9",
+    "90",
+    "9000"
+   ],
+   "Cifra 9 stă la sutelor: valorează 900.",
+   "❓"
+  ],
+  [
+   "Ce număr are 7 mii, 5 sute, 5 zeci și 7 unități?",
+   "7557",
+   [
+    "5757",
+    "7558",
+    "7556"
+   ],
+   "Mii, sute, zeci, unități, de la stânga la dreapta.",
+   "🧱"
+  ],
+  [
+   "Care este cifra miilor în 1497?",
+   "1",
+   [
+    "7",
+    "9",
+    "4"
+   ],
+   "Locurile, de la dreapta: unități, zeci, sute, mii.",
+   "🔍"
+  ],
+  [
+   "Care este cifra unităților în 5793?",
+   "3",
+   [
+    "9",
+    "7",
+    "5"
+   ],
+   "Locurile, de la dreapta: unități, zeci, sute, mii.",
+   "🔍"
+  ],
+  [
+   "În 5706, cât valorează cifra 5?",
+   "5000",
+   [
+    "5",
+    "50",
+    "500"
+   ],
+   "Cifra 5 stă la miilor, deci valorează 5000.",
+   "💰"
+  ],
+  [
+   "3625 = 3000 + 600 + 20 + ?",
+   "5",
+   [
+    "50",
+    "500",
+    "5000"
+   ],
+   "Cifra 5 stă la unităților: valorează 5.",
+   "❓"
+  ],
+  [
+   "Ce număr are 2 mii, 7 sute, 9 zeci și 7 unități?",
+   "2797",
+   [
+    "7972",
+    "2977",
+    "7297"
+   ],
+   "Mii, sute, zeci, unități, de la stânga la dreapta.",
+   "🧱"
+  ],
+  [
+   "Care este cifra miilor în 3059?",
+   "3",
+   [
+    "9",
+    "5",
+    "0"
+   ],
+   "Locurile, de la dreapta: unități, zeci, sute, mii.",
+   "🔍"
+  ],
+  [
+   "Care este cifra unităților în 6720?",
+   "0",
+   [
+    "2",
+    "7",
+    "6"
+   ],
+   "Locurile, de la dreapta: unități, zeci, sute, mii.",
+   "🔍"
+  ],
+  [
+   "În 7045, cât valorează cifra 7?",
+   "7000",
+   [
+    "7",
+    "70",
+    "700"
+   ],
+   "Cifra 7 stă la miilor, deci valorează 7000.",
+   "💰"
+  ],
+  [
+   "6000 + 800 + 70 + 3 = ?",
+   "6873",
+   [
+    "6783",
+    "6837",
+    "3786"
+   ],
+   "Fiecare parte stă la locul ei; zero ține locul gol.",
+   "🧱"
+  ],
+  [
+   "4625 = ? + 600 + 20 + 5",
+   "4000",
+   [
+    "4",
+    "40",
+    "400"
+   ],
+   "Cifra 4 stă la miilor: valorează 4000.",
+   "❓"
+  ],
+  [
+   "Ce număr are 4 mii, 6 sute, 2 zeci și 2 unități?",
+   "4622",
+   [
+    "2264",
+    "4262",
+    "6422"
+   ],
+   "Mii, sute, zeci, unități, de la stânga la dreapta.",
+   "🧱"
+  ],
+  [
+   "Care este cifra miilor în 9850?",
+   "9",
+   [
+    "0",
+    "5",
+    "8"
+   ],
+   "Locurile, de la dreapta: unități, zeci, sute, mii.",
+   "🔍"
+  ],
+  [
+   "Care este cifra miilor în 4620?",
+   "4",
+   [
+    "0",
+    "2",
+    "6"
+   ],
+   "Locurile, de la dreapta: unități, zeci, sute, mii.",
+   "🔍"
+  ],
+  [
+   "În 2436, cât valorează cifra 4?",
+   "400",
+   [
+    "4",
+    "40",
+    "4000"
+   ],
+   "Cifra 4 stă la sutelor, deci valorează 400.",
+   "💰"
+  ],
+  [
+   "8000 + 400 + 30 + 3 = ?",
+   "8433",
+   [
+    "3348",
+    "8343",
+    "4833"
+   ],
+   "Fiecare parte stă la locul ei; zero ține locul gol.",
+   "🧱"
+  ]
+ ],
+ "normal": [
+  [
+   "8507 = 8000 + ? + 7",
+   "500",
+   [
+    "5",
+    "50",
+    "5000"
+   ],
+   "Cifra 5 stă la sute: 500.",
+   "❓"
+  ],
+  [
+   "7083 = 7000 + ? + 3",
+   "80",
+   [
+    "8",
+    "800",
+    "83"
+   ],
+   "Cifra 8 stă la zeci: 80.",
+   "❓"
+  ],
+  [
+   "Cifra sutelor din 3400 este…",
+   "4",
+   [
+    "34",
+    "3",
+    "0"
+   ],
+   "Cifra sutelor este 4; numărul de sute în total este 34.",
+   "🔍"
+  ],
+  [
+   "Câte bancnote de 100 de lei fac 3400 de lei?",
+   "34",
+   [
+    "4",
+    "340",
+    "3"
+   ],
+   "3400 = 34 de sute.",
+   "💵"
+  ],
+  [
+   "Câte bancnote de 10 lei fac 250 de lei?",
+   "25",
+   [
+    "5",
+    "250",
+    "2"
+   ],
+   "250 = 25 de zeci.",
+   "💵"
+  ],
+  [
+   "Câte bancnote de 1000 de lei fac 6000 de lei?",
+   "6",
+   [
+    "60",
+    "600",
+    "16"
+   ],
+   "6000 = 6 mii.",
+   "💵"
+  ],
+  [
+   "3000 + 500 + 30 = ?",
+   "3530",
+   [
+    "3053",
+    "3503",
+    "353"
+   ],
+   "Fiecare parte stă la locul ei; zero ține locul gol.",
+   "🧱"
+  ],
+  [
+   "2000 + 500 + 1 = ?",
+   "2501",
+   [
+    "2051",
+    "2510",
+    "251"
+   ],
+   "Fiecare parte stă la locul ei; zero ține locul gol.",
+   "🧱"
+  ],
+  [
+   "Cum descompunem numărul 9153?",
+   "9000 + 100 + 50 + 3",
+   [
+    "900 + 100 + 50 + 3",
+    "9000 + 500 + 10 + 3",
+    "9000 + 10 + 50 + 3"
+   ],
+   "Fiecare cifră valorează după locul ei.",
+   "🧩"
+  ],
+  [
+   "Cum descompunem numărul 3480?",
+   "3000 + 400 + 80",
+   [
+    "300 + 400 + 80",
+    "3000 + 800 + 40",
+    "3000 + 40 + 80"
+   ],
+   "Fiecare cifră valorează după locul ei.",
+   "🧩"
+  ],
+  [
+   "8967 = ? + 900 + 60 + 7",
+   "8000",
+   [
+    "8",
+    "80",
+    "800"
+   ],
+   "Cifra 8 stă la miilor: valorează 8000.",
+   "❓"
+  ],
+  [
+   "Câte sute are în total numărul 5300?",
+   "53",
+   [
+    "3",
+    "5",
+    "530"
+   ],
+   "Fiecare mie are 10 sute: 5300 are 53 de sute.",
+   "💯"
+  ],
+  [
+   "48 de sute = ?",
+   "4800",
+   [
+    "480",
+    "4848",
+    "4008"
+   ],
+   "48 de sute = 4800.",
+   "💯"
+  ],
+  [
+   "Care este cifra sutelor în 4702?",
+   "7",
+   [
+    "2",
+    "0",
+    "4"
+   ],
+   "Locurile, de la dreapta: unități, zeci, sute, mii.",
+   "🔍"
+  ],
+  [
+   "În 3914, cât valorează cifra 1?",
+   "10",
+   [
+    "1",
+    "100",
+    "1000"
+   ],
+   "Cifra 1 stă la zecilor, deci valorează 10.",
+   "💰"
+  ],
+  [
+   "1 mie și 1 zece = ?",
+   "1010",
+   [
+    "1001",
+    "101",
+    "1100"
+   ],
+   "Sutele și unitățile sunt 0.",
+   "🧱"
+  ],
+  [
+   "8000 + 300 + 10 = ?",
+   "8310",
+   [
+    "8031",
+    "8301",
+    "831"
+   ],
+   "Fiecare parte stă la locul ei; zero ține locul gol.",
+   "🧱"
+  ],
+  [
+   "8000 + 200 + 7 = ?",
+   "8207",
+   [
+    "8270",
+    "8027",
+    "827"
+   ],
+   "Fiecare parte stă la locul ei; zero ține locul gol.",
+   "🧱"
+  ],
+  [
+   "Cum descompunem numărul 6681?",
+   "6000 + 600 + 80 + 1",
+   [
+    "600 + 600 + 80 + 1",
+    "6000 + 800 + 60 + 1",
+    "6000 + 60 + 80 + 1"
+   ],
+   "Fiecare cifră valorează după locul ei.",
+   "🧩"
+  ],
+  [
+   "6931 = ? + 900 + 30 + 1",
+   "6000",
+   [
+    "6",
+    "60",
+    "600"
+   ],
+   "Cifra 6 stă la miilor: valorează 6000.",
+   "❓"
+  ],
+  [
+   "Câte sute are în total numărul 6300?",
+   "63",
+   [
+    "3",
+    "6",
+    "630"
+   ],
+   "Fiecare mie are 10 sute: 6300 are 63 de sute.",
+   "💯"
+  ],
+  [
+   "36 de sute = ?",
+   "3600",
+   [
+    "360",
+    "3636",
+    "3006"
+   ],
+   "36 de sute = 3600.",
+   "💯"
+  ],
+  [
+   "Care este cifra sutelor în 9573?",
+   "5",
+   [
+    "3",
+    "7",
+    "9"
+   ],
+   "Locurile, de la dreapta: unități, zeci, sute, mii.",
+   "🔍"
+  ],
+  [
+   "În 5702, cât valorează cifra 7?",
+   "700",
+   [
+    "7",
+    "70",
+    "7000"
+   ],
+   "Cifra 7 stă la sutelor, deci valorează 700.",
+   "💰"
+  ],
+  [
+   "1 mie și 5 zeci = ?",
+   "1050",
+   [
+    "1005",
+    "105",
+    "1500"
+   ],
+   "Sutele și unitățile sunt 0.",
+   "🧱"
+  ],
+  [
+   "6000 + 8 = ?",
+   "6008",
+   [
+    "6800",
+    "6080",
+    "680"
+   ],
+   "Fiecare parte stă la locul ei; zero ține locul gol.",
+   "🧱"
+  ],
+  [
+   "7000 + 100 + 50 = ?",
+   "7150",
+   [
+    "7015",
+    "7105",
+    "715"
+   ],
+   "Fiecare parte stă la locul ei; zero ține locul gol.",
+   "🧱"
+  ],
+  [
+   "Cum descompunem numărul 2567?",
+   "2000 + 500 + 60 + 7",
+   [
+    "200 + 500 + 60 + 7",
+    "2000 + 600 + 50 + 7",
+    "2000 + 50 + 60 + 7"
+   ],
+   "Fiecare cifră valorează după locul ei.",
+   "🧩"
+  ],
+  [
+   "Cum descompunem numărul 4407?",
+   "4000 + 400 + 7",
+   [
+    "400 + 400 + 7",
+    "4000 + 400 + 70",
+    "4000 + 40 + 7"
+   ],
+   "Fiecare cifră valorează după locul ei.",
+   "🧩"
+  ],
+  [
+   "2991 = 2000 + 900 + ? + 1",
+   "90",
+   [
+    "9",
+    "900",
+    "9000"
+   ],
+   "Cifra 9 stă la zecilor: valorează 90.",
+   "❓"
+  ],
+  [
+   "Câte sute are în total numărul 1300?",
+   "13",
+   [
+    "3",
+    "1",
+    "130"
+   ],
+   "Fiecare mie are 10 sute: 1300 are 13 de sute.",
+   "💯"
+  ],
+  [
+   "58 de sute = ?",
+   "5800",
+   [
+    "580",
+    "5858",
+    "5008"
+   ],
+   "58 de sute = 5800.",
+   "💯"
+  ],
+  [
+   "Care este cifra sutelor în 6035?",
+   "0",
+   [
+    "5",
+    "3",
+    "6"
+   ],
+   "Locurile, de la dreapta: unități, zeci, sute, mii.",
+   "🔍"
+  ],
+  [
+   "În 3072, cât valorează cifra 2?",
+   "2",
+   [
+    "20",
+    "200",
+    "2000"
+   ],
+   "Cifra 2 stă la unităților, deci valorează 2.",
+   "💰"
+  ],
+  [
+   "9 mii și 4 zeci = ?",
+   "9040",
+   [
+    "9004",
+    "904",
+    "9400"
+   ],
+   "Sutele și unitățile sunt 0.",
+   "🧱"
+  ],
+  [
+   "1000 + 1 = ?",
+   "1001",
+   [
+    "1100",
+    "1010",
+    "101"
+   ],
+   "Fiecare parte stă la locul ei; zero ține locul gol.",
+   "🧱"
+  ],
+  [
+   "6000 + 800 + 50 = ?",
+   "6850",
+   [
+    "6805",
+    "6085",
+    "685"
+   ],
+   "Fiecare parte stă la locul ei; zero ține locul gol.",
+   "🧱"
+  ],
+  [
+   "Cum descompunem numărul 1855?",
+   "1000 + 800 + 50 + 5",
+   [
+    "100 + 800 + 50 + 5",
+    "1000 + 500 + 80 + 5",
+    "1000 + 80 + 50 + 5"
+   ],
+   "Fiecare cifră valorează după locul ei.",
+   "🧩"
+  ],
+  [
+   "Cum descompunem numărul 8015?",
+   "8000 + 10 + 5",
+   [
+    "800 + 10 + 5",
+    "8000 + 50 + 1",
+    "8000 + 1 + 5"
+   ],
+   "Fiecare cifră valorează după locul ei.",
+   "🧩"
+  ],
+  [
+   "2425 = 2000 + ? + 20 + 5",
+   "400",
+   [
+    "4",
+    "40",
+    "4000"
+   ],
+   "Cifra 4 stă la sutelor: valorează 400.",
+   "❓"
+  ],
+  [
+   "Câte sute are în total numărul 6500?",
+   "65",
+   [
+    "5",
+    "6",
+    "650"
+   ],
+   "Fiecare mie are 10 sute: 6500 are 65 de sute.",
+   "💯"
+  ],
+  [
+   "77 de sute = ?",
+   "7700",
+   [
+    "770",
+    "7777",
+    "7007"
+   ],
+   "77 de sute = 7700.",
+   "💯"
+  ],
+  [
+   "Care este cifra sutelor în 6018?",
+   "0",
+   [
+    "8",
+    "1",
+    "6"
+   ],
+   "Locurile, de la dreapta: unități, zeci, sute, mii.",
+   "🔍"
+  ],
+  [
+   "În 3769, cât valorează cifra 7?",
+   "700",
+   [
+    "7",
+    "70",
+    "7000"
+   ],
+   "Cifra 7 stă la sutelor, deci valorează 700.",
+   "💰"
+  ],
+  [
+   "1 mie și 7 zeci = ?",
+   "1070",
+   [
+    "1007",
+    "107",
+    "1700"
+   ],
+   "Sutele și unitățile sunt 0.",
+   "🧱"
+  ],
+  [
+   "1000 + 60 + 2 = ?",
+   "1062",
+   [
+    "1620",
+    "1602",
+    "162"
+   ],
+   "Fiecare parte stă la locul ei; zero ține locul gol.",
+   "🧱"
+  ],
+  [
+   "5000 + 300 + 50 = ?",
+   "5350",
+   [
+    "5035",
+    "5305",
+    "535"
+   ],
+   "Fiecare parte stă la locul ei; zero ține locul gol.",
+   "🧱"
+  ],
+  [
+   "Cum descompunem numărul 1719?",
+   "1000 + 700 + 10 + 9",
+   [
+    "100 + 700 + 10 + 9",
+    "1000 + 100 + 70 + 9",
+    "1000 + 70 + 10 + 9"
+   ],
+   "Fiecare cifră valorează după locul ei.",
+   "🧩"
+  ],
+  [
+   "Cum descompunem numărul 7032?",
+   "7000 + 30 + 2",
+   [
+    "700 + 30 + 2",
+    "7000 + 20 + 3",
+    "7000 + 3 + 2"
+   ],
+   "Fiecare cifră valorează după locul ei.",
+   "🧩"
+  ],
+  [
+   "8784 = 8000 + 700 + ? + 4",
+   "80",
+   [
+    "8",
+    "800",
+    "8000"
+   ],
+   "Cifra 8 stă la zecilor: valorează 80.",
+   "❓"
+  ],
+  [
+   "Câte sute are în total numărul 1200?",
+   "12",
+   [
+    "2",
+    "1",
+    "120"
+   ],
+   "Fiecare mie are 10 sute: 1200 are 12 de sute.",
+   "💯"
+  ],
+  [
+   "98 de sute = ?",
+   "9800",
+   [
+    "980",
+    "9898",
+    "9008"
+   ],
+   "98 de sute = 9800.",
+   "💯"
+  ],
+  [
+   "Care este cifra sutelor în 4532?",
+   "5",
+   [
+    "2",
+    "3",
+    "4"
+   ],
+   "Locurile, de la dreapta: unități, zeci, sute, mii.",
+   "🔍"
+  ],
+  [
+   "În 1984, cât valorează cifra 1?",
+   "1000",
+   [
+    "1",
+    "10",
+    "100"
+   ],
+   "Cifra 1 stă la miilor, deci valorează 1000.",
+   "💰"
+  ],
+  [
+   "4 mii și 1 zece = ?",
+   "4010",
+   [
+    "4001",
+    "401",
+    "4100"
+   ],
+   "Sutele și unitățile sunt 0.",
+   "🧱"
+  ],
+  [
+   "6000 + 600 + 4 = ?",
+   "6604",
+   [
+    "6064",
+    "6640",
+    "664"
+   ],
+   "Fiecare parte stă la locul ei; zero ține locul gol.",
+   "🧱"
+  ]
+ ],
+ "greu": [
+  [
+   "Câte sute are în total numărul 10 000?",
+   "100",
+   [
+    "10",
+    "1000",
+    "0"
+   ],
+   "10 000 = 100 de sute.",
+   "💯"
+  ],
+  [
+   "Ce număr are 25 de sute și 3 unități?",
+   "2503",
+   [
+    "2530",
+    "253",
+    "2053"
+   ],
+   "25 de sute = 2500; plus 3.",
+   "🧱"
+  ],
+  [
+   "Ce număr are 4 mii și 12 zeci?",
+   "4120",
+   [
+    "4012",
+    "4210",
+    "412"
+   ],
+   "12 zeci = 120; 4000 + 120.",
+   "🧱"
+  ],
+  [
+   "Ce număr are 3 mii, 15 sute?",
+   "4500",
+   [
+    "3150",
+    "3015",
+    "31500"
+   ],
+   "15 sute = 1500; 3000 + 1500 = 4500.",
+   "🧱"
+  ],
+  [
+   "Ce număr de patru cifre are toate cifrele 5, în afară de sute, unde stă 0?",
+   "5055",
+   [
+    "5505",
+    "5550",
+    "555"
+   ],
+   "Mii 5, sute 0, zeci 5, unități 5.",
+   "🔍"
+  ],
+  [
+   "Câte numere de patru cifre au cifra miilor 9 și celelalte cifre 0 sau 9?",
+   "8",
+   [
+    "4",
+    "9",
+    "6"
+   ],
+   "9000, 9009, 9090, 9099, 9900, 9909, 9990, 9999.",
+   "🧩"
+  ],
+  [
+   "În ce număr cifra 7 valorează 700?",
+   "2785",
+   [
+    "7285",
+    "2875",
+    "2857"
+   ],
+   "Cifra 7 trebuie să stea la sute.",
+   "🔍"
+  ],
+  [
+   "În ce număr cifra 4 valorează 40?",
+   "6143",
+   [
+    "6413",
+    "4163",
+    "6134"
+   ],
+   "Cifra 4 trebuie să stea la zeci.",
+   "🔍"
+  ],
+  [
+   "Care număr are cifra sutelor 2 și cifra unităților 5?",
+   "8205",
+   [
+    "8502",
+    "2805",
+    "8025"
+   ],
+   "Sutele: a doua cifră din stânga; unitățile: ultima.",
+   "🔍"
+  ],
+  [
+   "Care este cel mai mare număr de patru cifre cu cifra zecilor 3?",
+   "9939",
+   [
+    "9999",
+    "3999",
+    "9399"
+   ],
+   "Punem 9 peste tot, în afară de zeci, unde stă 3.",
+   "🏆"
+  ],
+  [
+   "Care este cel mai mic număr de patru cifre cu cifra sutelor 5?",
+   "1500",
+   [
+    "5000",
+    "1050",
+    "1005"
+   ],
+   "Cel mai mic: 1 la mii, 5 la sute, 0 în rest.",
+   "🔍"
+  ],
+  [
+   "Ce număr obții dacă la 6127 mărești cifra sutelor cu 1?",
+   "6227",
+   [
+    "6128",
+    "6137",
+    "7127"
+   ],
+   "Cifra sutelor crește cu 1: numărul crește cu 100.",
+   "⬆️"
+  ],
+  [
+   "Ce număr are cifra miilor 1, cifra unităților 5, iar sutele și zecile 0?",
+   "1005",
+   [
+    "1050",
+    "5001",
+    "105"
+   ],
+   "Zero ține locul sutelor și al zecilor.",
+   "🧱"
+  ],
+  [
+   "În 1231, cât valorează a doua cifră din stânga?",
+   "200",
+   [
+    "20",
+    "2",
+    "2000"
+   ],
+   "A doua cifră din stânga stă la sute.",
+   "💰"
+  ],
+  [
+   "Câte sute are în total numărul 9482?",
+   "94",
+   [
+    "4",
+    "9",
+    "948"
+   ],
+   "Fiecare mie are 10 sute: 9482 are 94 de sute.",
+   "💯"
+  ],
+  [
+   "Câte zeci are în total numărul 1580?",
+   "158",
+   [
+    "8",
+    "15",
+    "1580"
+   ],
+   "1580 = 158 de zeci.",
+   "🔟"
+  ],
+  [
+   "Cum descompunem numărul 2290?",
+   "2000 + 200 + 90",
+   [
+    "200 + 200 + 90",
+    "2000 + 900 + 20",
+    "2000 + 20 + 90"
+   ],
+   "Fiecare cifră valorează după locul ei.",
+   "🧩"
+  ],
+  [
+   "7000 + 60 + 5 = ?",
+   "7065",
+   [
+    "7605",
+    "7650",
+    "765"
+   ],
+   "Fiecare parte stă la locul ei; zero ține locul gol.",
+   "🧱"
+  ],
+  [
+   "1000 + 50 + 6 + 500 = ?",
+   "1556",
+   [
+    "1565",
+    "5156",
+    "1557"
+   ],
+   "Ordinea termenilor nu contează: așezăm fiecare parte la locul ei.",
+   "🧩"
+  ],
+  [
+   "400 + 4 + 8000 = ?",
+   "8404",
+   [
+    "448",
+    "8044",
+    "8440"
+   ],
+   "Mii, sute, zeci (0), unități.",
+   "🧩"
+  ],
+  [
+   "Care număr are cifra sutelor 0 și cifra unităților 7?",
+   "8007",
+   [
+    "8700",
+    "1807",
+    "8070"
+   ],
+   "Sutele: a doua cifră din stânga; unitățile: ultima.",
+   "🔍"
+  ],
+  [
+   "Care este cel mai mare număr de patru cifre cu cifra zecilor 1?",
+   "9919",
+   [
+    "9999",
+    "1999",
+    "9199"
+   ],
+   "Punem 9 peste tot, în afară de zeci, unde stă 1.",
+   "🏆"
+  ],
+  [
+   "Care este cel mai mic număr de patru cifre cu cifra sutelor 9?",
+   "1900",
+   [
+    "9000",
+    "1090",
+    "1009"
+   ],
+   "Cel mai mic: 1 la mii, 9 la sute, 0 în rest.",
+   "🔍"
+  ],
+  [
+   "Ce număr obții dacă la 5617 mărești cifra sutelor cu 1?",
+   "5717",
+   [
+    "5618",
+    "5627",
+    "6617"
+   ],
+   "Cifra sutelor crește cu 1: numărul crește cu 100.",
+   "⬆️"
+  ],
+  [
+   "Ce număr are cifra miilor 2, cifra unităților 8, iar sutele și zecile 0?",
+   "2008",
+   [
+    "2080",
+    "8002",
+    "208"
+   ],
+   "Zero ține locul sutelor și al zecilor.",
+   "🧱"
+  ],
+  [
+   "În 4564, cât valorează a doua cifră din stânga?",
+   "500",
+   [
+    "50",
+    "5",
+    "5000"
+   ],
+   "A doua cifră din stânga stă la sute.",
+   "💰"
+  ],
+  [
+   "Câte sute are în total numărul 3101?",
+   "31",
+   [
+    "1",
+    "3",
+    "310"
+   ],
+   "Fiecare mie are 10 sute: 3101 are 31 de sute.",
+   "💯"
+  ],
+  [
+   "Câte zeci are în total numărul 1850?",
+   "185",
+   [
+    "5",
+    "18",
+    "1850"
+   ],
+   "1850 = 185 de zeci.",
+   "🔟"
+  ],
+  [
+   "Cum descompunem numărul 5701?",
+   "5000 + 700 + 1",
+   [
+    "500 + 700 + 1",
+    "5000 + 700 + 10",
+    "5000 + 70 + 1"
+   ],
+   "Fiecare cifră valorează după locul ei.",
+   "🧩"
+  ],
+  [
+   "2000 + 100 + 80 = ?",
+   "2180",
+   [
+    "2018",
+    "2108",
+    "218"
+   ],
+   "Fiecare parte stă la locul ei; zero ține locul gol.",
+   "🧱"
+  ],
+  [
+   "2 + 8000 + 30 + 400 = ?",
+   "8432",
+   [
+    "2834",
+    "8342",
+    "4832"
+   ],
+   "Ordinea termenilor nu contează: așezăm fiecare parte la locul ei.",
+   "🧩"
+  ],
+  [
+   "500 + 8 + 3000 = ?",
+   "3508",
+   [
+    "583",
+    "3058",
+    "3580"
+   ],
+   "Mii, sute, zeci (0), unități.",
+   "🧩"
+  ],
+  [
+   "Care număr are cifra sutelor 5 și cifra unităților 3?",
+   "9503",
+   [
+    "9305",
+    "5903",
+    "9053"
+   ],
+   "Sutele: a doua cifră din stânga; unitățile: ultima.",
+   "🔍"
+  ],
+  [
+   "Ce număr are cifra miilor 6, cifra unităților 1, iar sutele și zecile 0?",
+   "6001",
+   [
+    "6010",
+    "1006",
+    "601"
+   ],
+   "Zero ține locul sutelor și al zecilor.",
+   "🧱"
+  ],
+  [
+   "În 6786, cât valorează a doua cifră din stânga?",
+   "700",
+   [
+    "70",
+    "7",
+    "7000"
+   ],
+   "A doua cifră din stânga stă la sute.",
+   "💰"
+  ],
+  [
+   "Câte sute are în total numărul 2441?",
+   "24",
+   [
+    "4",
+    "2",
+    "244"
+   ],
+   "Fiecare mie are 10 sute: 2441 are 24 de sute.",
+   "💯"
+  ],
+  [
+   "Câte zeci are în total numărul 4020?",
+   "402",
+   [
+    "2",
+    "40",
+    "4020"
+   ],
+   "4020 = 402 de zeci.",
+   "🔟"
+  ],
+  [
+   "Cum descompunem numărul 4208?",
+   "4000 + 200 + 8",
+   [
+    "400 + 200 + 8",
+    "4000 + 200 + 80",
+    "4000 + 20 + 8"
+   ],
+   "Fiecare cifră valorează după locul ei.",
+   "🧩"
+  ],
+  [
+   "7000 + 100 + 90 = ?",
+   "7190",
+   [
+    "7019",
+    "7109",
+    "719"
+   ],
+   "Fiecare parte stă la locul ei; zero ține locul gol.",
+   "🧱"
+  ],
+  [
+   "4 + 600 + 3000 + 30 = ?",
+   "3634",
+   [
+    "4633",
+    "3364",
+    "6334"
+   ],
+   "Ordinea termenilor nu contează: așezăm fiecare parte la locul ei.",
+   "🧩"
+  ],
+  [
+   "800 + 8 + 9000 = ?",
+   "9808",
+   [
+    "889",
+    "9088",
+    "9880"
+   ],
+   "Mii, sute, zeci (0), unități.",
+   "🧩"
+  ],
+  [
+   "Care este cel mai mare număr de patru cifre cu cifra zecilor 8?",
+   "9989",
+   [
+    "9999",
+    "8999",
+    "9899"
+   ],
+   "Punem 9 peste tot, în afară de zeci, unde stă 8.",
+   "🏆"
+  ],
+  [
+   "Care este cel mai mic număr de patru cifre cu cifra sutelor 4?",
+   "1400",
+   [
+    "4000",
+    "1040",
+    "1004"
+   ],
+   "Cel mai mic: 1 la mii, 4 la sute, 0 în rest.",
+   "🔍"
+  ],
+  [
+   "Ce număr obții dacă la 8039 mărești cifra sutelor cu 1?",
+   "8139",
+   [
+    "8040",
+    "8049",
+    "9039"
+   ],
+   "Cifra sutelor crește cu 1: numărul crește cu 100.",
+   "⬆️"
+  ],
+  [
+   "Ce număr are cifra miilor 6, cifra unităților 5, iar sutele și zecile 0?",
+   "6005",
+   [
+    "6050",
+    "5006",
+    "605"
+   ],
+   "Zero ține locul sutelor și al zecilor.",
+   "🧱"
+  ],
+  [
+   "Câte sute are în total numărul 2436?",
+   "24",
+   [
+    "4",
+    "2",
+    "243"
+   ],
+   "Fiecare mie are 10 sute: 2436 are 24 de sute.",
+   "💯"
+  ],
+  [
+   "Câte zeci are în total numărul 6850?",
+   "685",
+   [
+    "5",
+    "68",
+    "6850"
+   ],
+   "6850 = 685 de zeci.",
+   "🔟"
+  ],
+  [
+   "Cum descompunem numărul 4808?",
+   "4000 + 800 + 8",
+   [
+    "400 + 800 + 8",
+    "4000 + 800 + 80",
+    "4000 + 80 + 8"
+   ],
+   "Fiecare cifră valorează după locul ei.",
+   "🧩"
+  ],
+  [
+   "3000 + 10 = ?",
+   "3010",
+   [
+    "3100",
+    "3001",
+    "31"
+   ],
+   "Fiecare parte stă la locul ei; zero ține locul gol.",
+   "🧱"
+  ],
+  [
+   "9000 + 5 + 900 + 10 = ?",
+   "9915",
+   [
+    "9591",
+    "9195",
+    "9916"
+   ],
+   "Ordinea termenilor nu contează: așezăm fiecare parte la locul ei.",
+   "🧩"
+  ],
+  [
+   "900 + 1 + 8000 = ?",
+   "8901",
+   [
+    "918",
+    "8091",
+    "8910"
+   ],
+   "Mii, sute, zeci (0), unități.",
+   "🧩"
+  ],
+  [
+   "Care număr are cifra sutelor 6 și cifra unităților 8?",
+   "1638",
+   [
+    "1836",
+    "6138",
+    "1368"
+   ],
+   "Sutele: a doua cifră din stânga; unitățile: ultima.",
+   "🔍"
+  ],
+  [
+   "Care este cel mai mic număr de patru cifre cu cifra sutelor 3?",
+   "1300",
+   [
+    "3000",
+    "1030",
+    "1003"
+   ],
+   "Cel mai mic: 1 la mii, 3 la sute, 0 în rest.",
+   "🔍"
+  ],
+  [
+   "Ce număr obții dacă la 9534 mărești cifra sutelor cu 1?",
+   "9634",
+   [
+    "9535",
+    "9544",
+    "9434"
+   ],
+   "Cifra sutelor crește cu 1: numărul crește cu 100.",
+   "⬆️"
+  ],
+  [
+   "Ce număr are cifra miilor 6, cifra unităților 4, iar sutele și zecile 0?",
+   "6004",
+   [
+    "6040",
+    "4006",
+    "604"
+   ],
+   "Zero ține locul sutelor și al zecilor.",
+   "🧱"
+  ],
+  [
+   "Câte sute are în total numărul 4608?",
+   "46",
+   [
+    "6",
+    "4",
+    "460"
+   ],
+   "Fiecare mie are 10 sute: 4608 are 46 de sute.",
+   "💯"
+  ]
+ ]
+}
