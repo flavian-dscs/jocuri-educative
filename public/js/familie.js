@@ -1630,7 +1630,29 @@ async function concursParinte(el) {
 // =================================================================== Premium
 const lei = (bani) => `${(bani / 100).toLocaleString('ro-RO', { minimumFractionDigits: bani % 100 ? 2 : 0, maximumFractionDigits: 2 })} lei`;
 const dataRo = (iso) => new Date(iso).toLocaleDateString('ro-RO', { day: 'numeric', month: 'long', year: 'numeric' });
-const BENEFICII = ['⏱️ Timp nelimitat, pentru toți copiii', '📝 Toate fișele, pe tabletă sau tipărite', '🔓 Deblochezi lecțiile în ce ordine vrei', '🏆 Avantaje la concursul național (în curând)'];
+// Ce e diferit între planuri (aceleași valori ca pe server: limita pe zi, fișe, chat, concurs, mina, magazin, animăluțe, traseu, garderoba)
+const comparatiePlanuri = () => [
+  ['⏱️ Timp pe zi', `${min(EU.limita)} minute de copil`, 'Fără limită, sau cât alegeți voi'],
+  ['🗺️ Lecțiile', 'Pe rând, în ordinea programei', 'Și în ce ordine vreți voi'],
+  ['📝 Fișe de lucru', 'Una pe săptămână', 'Toate, pe tabletă sau tipărite'],
+  ['💬 Chat cu prietenii aprobați', '—', 'Între 8:00 și 20:00, cu filtru'],
+  ['⚔️ Provocarea săptămânii cu prietenii', '—', '✓'],
+  ['🏆 Concursul', 'O încercare pe zi', 'Două pe zi și seturi de antrenament'],
+  ['🎮 Bănuți din întrebările jocurilor', 'Până la 10 pe zi', 'Până la 30 pe zi'],
+  ['⛏️ Mina din Lumea Cuburilor', '15 răspunsuri cu cuburi pe zi', '80 pe zi'],
+  ['🏪 Magazinul meu', '15 clienți pe zi', '60 pe zi și Magazinul de jucării'],
+  ['🥚 Animăluțele mele', 'Un ou la 3 lecții', 'Un ou la 2 lecții și mai multă hrană'],
+  ['🔴 Traseul cu obstacole', 'Ușor și Mediu', 'Și traseul Greu'],
+  ['👕 Garderoba', 'Toate hainele obișnuite', 'Și 5 obiecte speciale'],
+];
+function tabelPlanuri() {
+  return h('div', { class: 'f-comparatie' },
+    h('p', { class: 'f-mic' }, '📚 Toate lecțiile, poveștile, Muzeul, Școala de șah și jocurile sunt și în planul gratuit, în limita de timp pe zi. Premium adaugă timp și câteva lucruri în plus:'),
+    h('table', {},
+      h('thead', {}, h('tr', {}, h('th', {}, ''), h('th', {}, 'Gratuit'), h('th', { class: 'premium' }, '⭐ Premium'))),
+      h('tbody', {}, comparatiePlanuri().map(([ce, g, p]) => h('tr', {}, h('th', { scope: 'row' }, ce), h('td', {}, g), h('td', { class: 'premium' }, p))))),
+    h('p', { class: 'f-mic' }, 'Un singur abonament pentru toți copiii din familie. Fără reclame în ambele planuri.'));
+}
 function cardPlan() {
   const p = EU.parinte;
   const pl = p.plan;
@@ -1673,7 +1695,6 @@ function cardPlan() {
         h('small', {}, `adică ${lei(Math.round(P.an.bani / 12))} pe lună`),
         h('button', { class: 'f-btn', onclick: (e) => plateste('an', e.target) }, 'Alege anual'))),
     h('p', { class: 'f-mic f-centru' }, pl.plata ? '🔒 Plată sigură cu cardul, Apple Pay sau Google Pay. Se reînnoiește automat; îl poți opri oricând, dintr-un clic.' : 'Plata online va fi disponibilă în curând.'));
-  const beneficii = h('ul', { class: 'f-beneficii' }, BENEFICII.map((b) => h('li', {}, b)));
   let continut;
   if (pl.abonament) {
     continut = [
@@ -1685,13 +1706,13 @@ function cardPlan() {
   } else if (p.premium) {
     continut = [
       h('div', { class: 'f-plan premium' }, h('b', {}, '⭐ Premium'), h('span', { class: 'f-mic' }, `Activ până pe ${dataRo(p.premium_until)}. Ca să rămână după aceea, alege un abonament:`)),
+      h('details', { class: 'f-comparatie-ascuns' }, h('summary', {}, 'Ce rămâne după, fără abonament?'), tabelPlanuri()),
       oferte,
     ];
   } else {
     continut = [
       h('div', { class: 'f-plan' }, h('b', {}, 'Planul gratuit'), h('span', { class: 'f-mic' }, `${min(EU.limita)} minute pe zi pentru fiecare copil, lecțiile în ordine, o fișă pe săptămână (după 3 zile de învățat în săptămâna aceea).`)),
-      h('h3', { class: 'f-h3' }, 'Cu Premium:'),
-      beneficii,
+      tabelPlanuri(),
       pl.proba
         ? h('div', { class: 'f-rand-btn' }, h('button', { class: 'btn-mare', onclick: async (e) => {
           e.target.disabled = true;
