@@ -1,0 +1,313 @@
+// Literație: proba de citire fluentă (un minut, fără microfon: învățătorul atinge cuvintele greșite),
+// textele din viața de zi cu zi (afiș, bilet, rețetă, orar…) cu întrebări pe trei niveluri de înțelegere
+// și drumul spre celelalte resurse de citit și scris ale platformei.
+import { api } from '../api.js';
+import { h, card, pageHead, modal, toast, confirmModal, fmtDate } from '../ui.js';
+import { cartiClasa } from '../carti/index.js';
+
+const TABURI = [
+  ['fluenta', '⏱️ Citire fluentă'],
+  ['texte', '📰 Texte din viața de zi cu zi'],
+  ['resurse', '📚 Resurse de citit și scris'],
+];
+const CLASE = ['CP', 'I', 'a II-a', 'a III-a', 'a IV-a'];
+const NIVEL = { L: ['📍', 'literal', 'Răspunsul e scris în text.'], I: ['🔎', 'inferențial', 'Răspunsul se deduce din text.'], C: ['💭', 'critic', 'Părerea, scopul textului, ce lipsește.'] };
+const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
+
+export async function literatiePagina({ params }) {
+  const q = new URLSearchParams(location.search);
+  const tab = TABURI.some(([k]) => k === q.get('t')) ? q.get('t') : 'fluenta';
+  const corp = h('div', { class: 'stack' }, h('p', { class: 'muted' }, 'Se încarcă…'));
+  const sus = h('div', {});
+  const c = (await api.get(`/classes/${params.id}/fluenta`).catch((ex) => ({ eroare: ex.message })));
+  if (c.eroare) return h('div', { class: 'form-error' }, c.eroare);
+  const cls = c.clasa;
+  sus.replaceChildren(pageHead('📖 Literație', {
+    crumbs: [{ label: cls.name, href: `/clasa/${cls.id}` }, { label: 'Literație' }],
+    sub: 'Citit, înțeles și scris, la clasă și la orele remediale: proba de citire fluentă, texte din viața de zi cu zi cu întrebări pe trei niveluri și toate cărțile și exercițiile de scris ale platformei.',
+  }), h('div', { class: 'eval-taburi' }, TABURI.map(([k, t]) => h('a', { class: `btn ${k === tab ? 'btn-primary' : ''}`, href: `/clasa/${cls.id}/literatie?t=${k}`, 'data-link': '' }, t))));
+  const deseneaza = async () => corp.replaceChildren(await ({ fluenta, texte, resurse }[tab])(cls, q, deseneaza));
+  await deseneaza();
+  return h('div', { class: 'literatie' }, sus, corp);
+}
+
+// =====================================================================  ⏱️ CITIRE FLUENTĂ
+function grafic(ms, reper) {
+  if (!ms.length) return h('span', { class: 'muted small' }, '—');
+  const W = 150, H = 36, max = Math.max(reper?.[1] || 0, ...ms.map((m) => m.cpm), 10);
+  const x = (i) => (ms.length === 1 ? W / 2 : 4 + (i * (W - 8)) / (ms.length - 1));
+  const y = (v) => H - 3 - ((H - 6) * v) / max;
+  const linie = ms.map((m, i) => `${i ? 'L' : 'M'}${x(i).toFixed(1)},${y(m.cpm).toFixed(1)}`).join(' ');
+  const svg = `<svg viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="Evoluția cuvintelor pe minut">${reper ? `<rect x="0" y="${y(reper[1]).toFixed(1)}" width="${W}" height="${(y(reper[0]) - y(reper[1])).toFixed(1)}" fill="#e6f4ea"/>` : ''}<path d="${linie}" fill="none" stroke="#3b6fe0" stroke-width="2"/>${ms.map((m, i) => `<circle cx="${x(i).toFixed(1)}" cy="${y(m.cpm).toFixed(1)}" r="2.6" fill="${m.acuratete >= 95 ? '#3b6fe0' : '#e0a100'}"><title>${m.zi}: ${m.cpm} cuvinte/minut, ${m.acuratete}%</title></circle>`).join('')}</svg>`;
+  const s = h('span', { class: 'lit-grafic' });
+  s.innerHTML = svg;
+  return s;
+}
+
+async function fluenta(cls, q, reincarca) {
+  const d = await api.get(`/classes/${cls.id}/fluenta`);
+  const reper = d.repere[cls.grade] || null;
+  const masurati = d.elevi.filter((e) => e.masuratori.length);
+  const ultima = (e) => e.masuratori[e.masuratori.length - 1];
+  const sub = reper ? masurati.filter((e) => ultima(e).cpm < reper[0]) : [];
+  return h('div', { class: 'stack' },
+    card('Cum se face proba (1 minut)', h('div', { class: 'stack' },
+      h('ol', { class: 'lit-pasi' },
+        h('li', {}, 'Alegi un text potrivit (o carte a clasei sau a clasei anterioare) și i-l dai copilului: pe hârtie sau pe un al doilea ecran.'),
+        h('li', {}, 'Apeși ▶ și copilul citește cu voce tare. Tu atingi pe ecran fiecare cuvânt citit greșit, sărit sau citit după mai mult de 3 secunde.'),
+        h('li', {}, 'După un minut, atingi ultimul cuvânt citit. Platforma calculează cuvintele citite corect pe minut și acuratețea.')),
+      h('p', { class: 'muted small' }, reper ? `Repere orientative pentru clasa ${CLASE[cls.grade]}, spre finalul anului: ${reper[0]}–${reper[1]} cuvinte corecte pe minut, cu acuratețe de cel puțin ${d.acurateteBuna}%. Nu sunt norme oficiale; contează progresul fiecărui copil. Repetă proba o dată pe lună, cu texte de același nivel.` : 'La clasa pregătitoare, proba se poate face spre finalul anului, cu cărțile ușoare de clasa I. Contează progresul fiecărui copil.'))),
+    sub.length ? h('div', { class: 'bilet-grea' }, h('b', {}, `📌 Sub reper la ultima probă (${sub.length}): `), sub.map((e) => `${e.nume} (${ultima(e).cpm})`).join(', '), h('div', { class: 'muted small' }, 'Îi poți include în grupele de la orele remediale.')) : null,
+    card(`Copiii clasei (${masurati.length} din ${d.elevi.length} au cel puțin o probă)`, h('div', { class: 'table-wrap' }, h('table', { class: 'table' },
+      h('thead', {}, h('tr', {}, h('th', {}, 'Copilul'), h('th', { class: 'num' }, 'Cuvinte/minut'), h('th', { class: 'num' }, 'Acuratețe'), h('th', {}, 'Evoluție'), h('th', {}, 'Ultima probă'), h('th', {}, ''))),
+      h('tbody', {}, d.elevi.map((e) => {
+        const u = ultima(e);
+        const prima = e.masuratori[0];
+        return h('tr', {},
+          h('td', {}, e.nume),
+          h('td', { class: 'num' }, u ? h('b', { class: reper && u.cpm < reper[0] ? 'ir-da' : '' }, u.cpm) : '—', u && e.masuratori.length > 1 ? h('div', { class: 'muted small' }, `${u.cpm - prima.cpm >= 0 ? '+' : ''}${u.cpm - prima.cpm} față de prima`) : null),
+          h('td', { class: 'num' }, u ? `${u.acuratete}%` : '—'),
+          h('td', {}, grafic(e.masuratori, reper)),
+          h('td', {}, u ? h('span', { class: 'small' }, fmtDate(u.zi), h('div', { class: 'muted small' }, u.titlu)) : h('span', { class: 'muted small' }, 'nicio probă')),
+          h('td', {}, h('div', { class: 'actions' },
+            h('button', { class: 'btn btn-sm btn-primary', onclick: () => proba(cls, e, reincarca) }, '⏱️ Probă'),
+            e.masuratori.length ? h('button', { class: 'btn btn-sm', onclick: () => istoric(e, reincarca) }, 'Istoric') : null)));
+      }))))),
+  );
+}
+
+function istoric(e, reincarca) {
+  const m = modal({
+    title: `⏱️ ${e.nume}: probele de citire`,
+    wide: true,
+    body: h('div', { class: 'table-wrap' }, h('table', { class: 'table' },
+      h('thead', {}, h('tr', {}, h('th', {}, 'Data'), h('th', {}, 'Textul'), h('th', { class: 'num' }, 'Citite'), h('th', { class: 'num' }, 'Greșeli'), h('th', { class: 'num' }, 'Secunde'), h('th', { class: 'num' }, 'Cuv./min'), h('th', { class: 'num' }, 'Acuratețe'), h('th', {}, ''))),
+      h('tbody', {}, [...e.masuratori].reverse().map((x) => h('tr', {},
+        h('td', {}, fmtDate(x.zi)), h('td', {}, x.titlu, x.nivel != null ? h('span', { class: 'muted small' }, ` · cl. ${CLASE[x.nivel]}`) : null),
+        h('td', { class: 'num' }, x.citite), h('td', { class: 'num' }, x.gresite), h('td', { class: 'num' }, x.secunde), h('td', { class: 'num' }, h('b', {}, x.cpm)), h('td', { class: 'num' }, `${x.acuratete}%`),
+        h('td', {}, h('button', { class: 'btn btn-ghost btn-sm', title: 'Șterge', onclick: async () => {
+          if (!(await confirmModal({ title: 'Ștergi proba?', message: `${fmtDate(x.zi)} · ${x.cpm} cuvinte/minut`, confirmLabel: 'Șterge', danger: true }))) return;
+          await api.del(`/fluenta/${x.id}`);
+          m.close();
+          reincarca();
+        } }, '🗑️'))))))),
+  });
+}
+
+/** Textul unei cărți, ca listă de cuvinte (păstrăm punctuația lipită de cuvânt). */
+const cuvinteDin = (carte) => carte.pagini.map((p) => p.text).join(' ').replace(/\s+/g, ' ').trim().split(' ').filter(Boolean);
+
+async function proba(cls, elev, reincarca) {
+  let nivel = Math.max(1, Math.min(4, cls.grade));
+  let carti = [];
+  let carte = null;
+  const alegeClasa = h('select', { onchange: async (e) => { nivel = Number(e.target.value); await incarcaCarti(); } }, [1, 2, 3, 4].map((g) => h('option', { value: g, selected: g === nivel }, `Cărți de clasa ${CLASE[g]}`)));
+  const alegeCarte = h('select', { onchange: (e) => alege(carti.find((x) => x.id === e.target.value)) });
+  const zona = h('div', { class: 'lit-proba' });
+  const m = modal({ title: `⏱️ Proba de citire: ${elev.nume}`, wide: true, body: h('div', { class: 'stack' }, h('div', { class: 'actions', style: { flexWrap: 'wrap', alignItems: 'end' } }, h('label', {}, 'Nivelul', alegeClasa), h('label', { style: { flex: 1 } }, 'Textul', alegeCarte)), zona), onClose: () => clearInterval(timer) });
+  let timer = null;
+  async function incarcaCarti() {
+    carti = (await cartiClasa(nivel)).filter((x) => cuvinteDin(x).length >= 25);
+    const dif = ['', '🟢', '🔵', '🔴'];
+    alegeCarte.replaceChildren(...carti.map((x) => h('option', { value: x.id }, `${dif[x.dificultate] || ''} ${x.titlu} (${cuvinteDin(x).length} cuvinte)`)));
+    alege(carti[0]);
+  }
+  function alege(x) {
+    clearInterval(timer);
+    carte = x;
+    if (!carte) return zona.replaceChildren(h('p', { class: 'muted' }, 'Nu sunt texte la acest nivel.'));
+    const cuv = cuvinteDin(carte);
+    const gresite = new Set();
+    let stare = 'gata'; // gata → citeste → final → rezultat
+    let ramas = 60;
+    let inceput = 0;
+    let secunde = 60;
+    let ultimul = null;
+    const ceas = h('div', { class: 'lit-ceas' }, '1:00');
+    const info = h('div', { class: 'muted small' }, 'Apasă ▶ când copilul începe să citească. Atinge cuvintele greșite.');
+    const spans = cuv.map((w, i) => h('span', { class: 'lit-cuv', onclick: () => atinge(i) }, w));
+    const text = h('div', { class: 'lit-text' }, spans.flatMap((s) => [s, ' ']));
+    const butoane = h('div', { class: 'actions', style: { flexWrap: 'wrap' } });
+    const rezultat = h('div', {});
+    function atinge(i) {
+      if (stare === 'citeste') {
+        gresite.has(i) ? gresite.delete(i) : gresite.add(i);
+        spans[i].classList.toggle('gresit', gresite.has(i));
+      } else if (stare === 'final') {
+        ultimul = i;
+        spans.forEach((s, k) => s.classList.toggle('dupa', k > i));
+        calculeaza();
+      }
+    }
+    function porneste() {
+      stare = 'citeste';
+      inceput = Date.now();
+      info.textContent = 'Copilul citește. Atinge cuvintele greșite (încă o atingere anulează).';
+      timer = setInterval(() => {
+        ramas = Math.max(0, 60 - Math.floor((Date.now() - inceput) / 1000));
+        ceas.textContent = `${Math.floor(ramas / 60)}:${String(ramas % 60).padStart(2, '0')}`;
+        if (!ramas) opreste(60);
+      }, 250);
+      deseneazaButoane();
+    }
+    function opreste(s, totTextul = false) {
+      clearInterval(timer);
+      secunde = Math.max(10, s);
+      ceas.classList.add('gata');
+      if (totTextul) {
+        ultimul = cuv.length - 1;
+        stare = 'final';
+        return calculeaza();
+      }
+      stare = 'final';
+      info.textContent = '⏹ Timpul a expirat. Atinge ultimul cuvânt citit de copil.';
+      text.classList.add('alege-final');
+      deseneazaButoane();
+    }
+    function calculeaza() {
+      stare = 'rezultat';
+      text.classList.remove('alege-final');
+      const citite = ultimul + 1;
+      const gr = [...gresite].filter((i) => i <= ultimul).length;
+      const cpm = Math.round(((citite - gr) * 60) / secunde);
+      const acc = citite ? Math.round((100 * (citite - gr)) / citite) : 0;
+      info.textContent = 'Poți atinge alt cuvânt ca ultim citit, dacă te-ai înșelat.';
+      stare = 'final';
+      rezultat.replaceChildren(h('div', { class: 'lit-rezultat' },
+        h('div', {}, h('b', {}, cpm), h('span', {}, 'cuvinte corecte pe minut')),
+        h('div', {}, h('b', {}, `${acc}%`), h('span', {}, 'acuratețe')),
+        h('div', {}, h('b', {}, `${citite}`), h('span', {}, `cuvinte citite în ${secunde} s`)),
+        h('div', {}, h('b', {}, gr), h('span', {}, 'greșeli'))),
+        ...(acc < 90 ? [h('p', { class: 'muted small' }, 'ℹ️ Sub 90% acuratețe, textul e greu pentru copil acum: data viitoare alege unul mai ușor.')] : []));
+      const nota = h('input', { maxlength: 300, placeholder: 'Observații (opțional): silabisește, sare rândul, citește fără intonație…' });
+      butoane.replaceChildren(nota, h('button', { class: 'btn btn-primary', onclick: async () => {
+        try {
+          await api.post(`/classes/${cls.id}/fluenta`, { student_id: elev.id, text_id: carte.id, titlu: carte.titlu, nivel, cuvinte: cuv.length, citite, gresite: gr, secunde, greseli: [...gresite].filter((i) => i <= ultimul), nota: nota.value });
+          toast(`Salvat: ${cpm} cuvinte corecte pe minut.`);
+          m.close();
+          reincarca();
+        } catch (ex) {
+          toast(ex.message, 'error');
+        }
+      } }, '💾 Salvează proba'), h('button', { class: 'btn', onclick: () => alege(carte) }, '↺ De la capăt'));
+    }
+    function deseneazaButoane() {
+      if (stare === 'gata') butoane.replaceChildren(h('button', { class: 'btn btn-primary btn-mare', onclick: porneste }, '▶ Start (1 minut)'), h('button', { class: 'btn', onclick: () => textCopil(carte, cuv) }, '🖥️ Textul pentru copil'));
+      else if (stare === 'citeste') butoane.replaceChildren(h('button', { class: 'btn', onclick: () => opreste(Math.round((Date.now() - inceput) / 1000), true) }, '🏁 A terminat textul'), h('button', { class: 'btn', onclick: () => opreste(Math.round((Date.now() - inceput) / 1000)) }, '⏹ Oprește acum'));
+      else butoane.replaceChildren();
+    }
+    deseneazaButoane();
+    zona.replaceChildren(h('div', { class: 'lit-sus' }, ceas, info), butoane, rezultat, text);
+  }
+  await incarcaCarti();
+}
+
+/** Textul curat, mare, într-o fereastră separată (pe al doilea ecran / tabla), sau tipărit. */
+function textCopil(carte, cuv) {
+  const w = window.open('', '_blank');
+  if (!w) return toast('Browserul a blocat fereastra nouă.', 'error');
+  w.document.write(`<!DOCTYPE html><html lang="ro"><head><meta charset="utf-8"><title>${esc(carte.titlu)}</title><style>body{font-family:system-ui,sans-serif;max-width:900px;margin:30px auto;padding:0 20px;font-size:30px;line-height:1.7;color:#1d2330}h1{font-size:34px}button{font-size:18px}@media print{button{display:none}body{font-size:22px}}</style></head><body><button onclick="print()">🖨️ Tipărește</button><h1>${esc(carte.titlu)}</h1><p>${esc(cuv.join(' '))}</p></body></html>`);
+  w.document.close();
+}
+
+// =====================================================================  📰 TEXTE DIN VIAȚA DE ZI CU ZI
+async function texte(cls, q) {
+  const g = /^[0-4]$/.test(q.get('c') || '') ? Number(q.get('c')) : cls.grade >= 0 && cls.grade <= 4 ? cls.grade : 1;
+  let lista = [];
+  try {
+    lista = (await import(`../texte-functionale/c${g}.js`)).default;
+  } catch {
+    lista = [];
+  }
+  return h('div', { class: 'stack' },
+    h('div', { class: 'actions', style: { flexWrap: 'wrap' } }, [0, 1, 2, 3, 4].map((k) => h('a', { class: `btn btn-sm ${k === g ? 'btn-primary' : ''}`, href: `/clasa/${cls.id}/literatie?t=texte&c=${k}`, 'data-link': '' }, `Clasa ${CLASE[k]}`))),
+    h('p', { class: 'muted small' }, 'Texte pe care copiii le întâlnesc în viața de zi cu zi. Întrebările sunt pe trei niveluri: ', Object.values(NIVEL).map(([ic, n, t]) => h('span', { title: t }, `${ic} ${n}  `)), '. Le poți arăta pe tablă sau tipări ca fișă.'),
+    lista.length
+      ? h('div', { class: 'lit-grila' }, lista.map((t) => h('button', { class: 'lit-carte', onclick: () => deschideText(t, cls) }, h('span', { class: 'lit-icon' }, t.icon), h('b', {}, t.titlu), h('span', { class: 'muted small' }, TIP[t.tip] || t.tip))))
+      : h('div', { class: 'empty' }, 'Textele pentru această clasă sunt în pregătire.'),
+  );
+}
+
+const TIP = { afis: 'Afiș', bilet: 'Bilet', invitatie: 'Invitație', reteta: 'Rețetă', orar: 'Orar', instructiuni: 'Instrucțiuni', meniu: 'Meniu', eticheta: 'Etichetă', program: 'Program', anunt: 'Anunț', scrisoare: 'Scrisoare', email: 'E-mail', 'bilet-calatorie': 'Bilet de călătorie', harta: 'Hartă', tabel: 'Tabel', reclama: 'Reclamă', regulament: 'Regulament', fluturas: 'Fluturaș', 'carte-postala': 'Carte poștală', semne: 'Semne și pictograme' };
+
+/** Documentul: blocurile textului, desenate ca afiș, foaie, bilet, carte poștală, etichetă sau ecran. */
+function documentHtml(t) {
+  const bloc = ([k, v]) => {
+    if (k === 'h') return `<h1>${esc(v)}</h1>`;
+    if (k === 'h2') return `<h2>${esc(v)}</h2>`;
+    if (k === 'p') return `<p>${esc(v)}</p>`;
+    if (k === 'mic') return `<p class="mic">${esc(v)}</p>`;
+    if (k === 'nota') return `<p class="nota">${esc(v)}</p>`;
+    if (k === 'semn') return `<p class="semn">${esc(v)}</p>`;
+    if (k === 'icon') return `<p class="icon">${esc(v)}</p>`;
+    if (k === 'li') return `<ul>${(v || []).map((x) => `<li>${esc(x)}</li>`).join('')}</ul>`;
+    if (k === 'ol') return `<ol>${(v || []).map((x) => `<li>${esc(x)}</li>`).join('')}</ol>`;
+    if (k === 'kv') return `<dl>${(v || []).map(([a, b]) => `<dt>${esc(a)}</dt><dd>${esc(b)}</dd>`).join('')}</dl>`;
+    if (k === 'tab') return `<table>${(v || []).map((r, i) => `<tr>${r.map((x) => (i ? `<td>${esc(x)}</td>` : `<th>${esc(x)}</th>`)).join('')}</tr>`).join('')}</table>`;
+    return '';
+  };
+  return `<div class="doc doc-${esc(t.forma || 'foaie')}">${(t.blocuri || []).map(bloc).join('')}</div>`;
+}
+
+function deschideText(t, cls) {
+  const doc = h('div', { class: 'lit-doc-zona' });
+  doc.innerHTML = documentHtml(t);
+  const intrebari = h('ol', { class: 'ir-tabla' }, t.intrebari.map(([qq, corect, gresite, niv]) => {
+    const variante = [corect, ...gresite].sort((a, b) => a.localeCompare(b, 'ro'));
+    const rasp = h('span', { class: 'ir-corect', hidden: true }, `✔ ${corect}`);
+    return h('li', {}, h('span', { class: 'ir-niv', title: NIVEL[niv]?.[2] }, `${NIVEL[niv]?.[0] || ''} ${NIVEL[niv]?.[1] || ''}`), h('b', {}, qq), ' ', h('span', { class: 'ir-var' }, variante.map((v, k) => `${'ABCD'[k]}) ${v}`).join('   ')), ' ',
+      h('button', { class: 'btn btn-ghost btn-sm', onclick: (e) => ((rasp.hidden = !rasp.hidden), (e.target.textContent = rasp.hidden ? '👁️ Răspunsul' : '🙈 Ascunde')) }, '👁️ Răspunsul'), rasp);
+  }));
+  modal({
+    title: `${t.icon} ${t.titlu}`,
+    wide: true,
+    body: h('div', { class: 'lit-text-functional' }, doc, h('div', {}, h('h3', {}, 'Întrebări'), intrebari)),
+    actions: [h('button', { class: 'btn', onclick: () => fisa(t, cls) }, '🖨️ Fișa (text + întrebări)'), h('button', { class: 'btn btn-primary', onclick: () => doc.requestFullscreen?.() }, '📽️ Pe tot ecranul')],
+  });
+}
+
+function fisa(t, cls) {
+  const w = window.open('', '_blank');
+  if (!w) return toast('Browserul a blocat fereastra nouă.', 'error');
+  const q = t.intrebari.map(([qq, corect, gresite, niv]) => {
+    const v = [corect, ...gresite].sort((a, b) => a.localeCompare(b, 'ro'));
+    return { qq, v, k: v.indexOf(corect), niv };
+  });
+  w.document.write(`<!DOCTYPE html><html lang="ro"><head><meta charset="utf-8"><title>${esc(t.titlu)}</title><style>${CSS_DOC}
+  body{font-family:system-ui,sans-serif;color:#1d2330;max-width:780px;margin:20px auto;padding:0 14px;font-size:14px}
+  .cap{display:flex;justify-content:space-between;color:#555;font-size:12px;border-bottom:1px solid #bbb;margin-bottom:10px}
+  ol.q li{margin:0 0 12px}.var{display:flex;flex-wrap:wrap;gap:4px 22px;margin-top:4px}small{color:#777}
+  .rasp{margin-top:18px;border-top:1px dashed #999;padding-top:6px;font-size:11px;color:#555}button{font-size:16px}@media print{button{display:none}}</style></head><body>
+  <button onclick="print()">🖨️ Tipărește</button>
+  <div class="cap"><span>${esc(cls.name)} · Numele: ____________________</span><span>Data: __________</span></div>
+  ${documentHtml(t)}
+  <h3>Citește textul și încercuiește răspunsul corect.</h3>
+  <ol class="q">${q.map((x) => `<li><small>${NIVEL[x.niv]?.[0] || ''}</small> <b>${esc(x.qq)}</b><div class="var">${x.v.map((v, k) => `<span>${'ABCD'[k]}) ${esc(v)}</span>`).join('')}</div></li>`).join('')}</ol>
+  <div class="rasp">Răspunsuri: ${q.map((x, i) => `${i + 1}${'ABCD'[x.k]}`).join(' · ')} · 📍 literal · 🔎 inferențial · 💭 critic</div></body></html>`);
+  w.document.close();
+}
+
+const CSS_DOC = `.doc{border:2px solid #333;border-radius:10px;padding:14px 18px;margin:8px 0 14px;background:#fff;line-height:1.45}
+.doc h1{font-size:22px;margin:4px 0 8px}.doc h2{font-size:16px;margin:10px 0 4px}.doc .mic{font-size:12px;color:#555}
+.doc .nota{background:#fff6d6;border-left:4px solid #e0a100;padding:4px 8px}.doc .semn{text-align:right;font-style:italic}
+.doc .icon{font-size:30px;letter-spacing:6px}.doc table{border-collapse:collapse}.doc td,.doc th{border:1px solid #999;padding:3px 8px}
+.doc dl{display:grid;grid-template-columns:max-content 1fr;gap:2px 12px}.doc dt{font-weight:700}.doc dd{margin:0}
+.doc-afis{text-align:center;border-width:4px;background:#fffdf3}.doc-afis ul,.doc-afis ol{text-align:left;display:inline-block}
+.doc-bilet{border-style:dashed;max-width:420px}.doc-card{border-color:#c7a4e8;background:#fcf8ff;max-width:520px}
+.doc-eticheta{max-width:380px;border-radius:4px;font-size:13px}.doc-ecran{border-radius:18px;border-color:#555;background:#f7f9fc;max-width:520px}
+.doc-tabel table{width:100%}`;
+
+// =====================================================================  📚 RESURSE
+async function resurse(cls) {
+  const b = `/clasa/${cls.id}`;
+  const r = (href, ic, t, d, extern) => h('a', { class: 'lit-resursa', href, ...(extern ? { target: '_blank', rel: 'noopener' } : { 'data-link': '' }) }, h('span', { class: 'lit-icon' }, ic), h('b', {}, t), h('span', { class: 'muted small' }, d));
+  return h('div', { class: 'lit-grila' },
+    r(`${b}/povesti`, '📚', 'Cărți de citit', 'Peste 380 de cărți pe niveluri (ușor, normal, greu), cu voce și întrebări de înțelegere.'),
+    r(`${b}/scriem`, '✍️', 'Scriem literele', 'Literele de mână, pas cu pas, pe tablă.'),
+    r(`${b}/literatie?t=texte`, '📰', 'Texte din viața de zi cu zi', 'Afișe, bilete, rețete, orare, cu întrebări pe trei niveluri.'),
+    r(`${b}/literatie?t=fluenta`, '⏱️', 'Citire fluentă', 'Proba de un minut: cuvinte corecte pe minut și acuratețe.'),
+    r(`/lectie-animata.html?mod=predare&clasa=${cls.id}`, '🎬', 'Lecțiile animate de limba română', 'Toate competențele de citire și scriere din programă.', true),
+    r(`${b}/remediere`, '🧩', 'Ore remediale (ÎR)', 'Evaluare pe competențe, grupe și ora de 45 de minute gata pregătită.'),
+    r(`${b}/bilet`, '🎟️', 'Bilet de ieșire', 'Verifici în 3 minute ce au înțeles copiii din lecția de azi.'),
+  );
+}

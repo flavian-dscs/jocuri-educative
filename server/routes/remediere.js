@@ -296,6 +296,7 @@ router.get('/ir/elevi/:sid/fisa', (req, res) => {
     prezenta: { sedinte: sedinte.length, prezent: sedinte.filter((r) => r.prezent).length },
     sedinte: sedinte.slice(-30),
     bilete: bilete.slice(-20),
+    fluenta: require('./literatie').aleElevului(s.id, 12),
   });
 });
 

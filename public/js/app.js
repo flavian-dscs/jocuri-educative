@@ -23,6 +23,7 @@ import { temePagina } from './views/teme-sezon.js';
 import { evaluarePagina } from './views/evaluare.js';
 import { greseliPagina } from './views/greseli.js';
 import { remedierePagina } from './views/remediere.js';
+import { literatiePagina } from './views/literatie.js';
 import { invitaPagina, invitatiePagina } from './views/invita.js';
 import { sunetePornite, comutaSunete } from './sunete.js';
 import { pornesteGhid, ghidLaPrimaIntrare } from './ghid.js';
@@ -74,6 +75,7 @@ const routes = [
   ['/clasa/:id/calificative', evaluarePagina],
   ['/clasa/:id/greseli', greseliPagina],
   ['/clasa/:id/remediere', remedierePagina],
+  ['/clasa/:id/literatie', literatiePagina],
   ['/clasa/:id/sedinta', sedintaClasa],
   ['/elev/:id/sedinta', sedintaElev],
   ['/elev/:id', classroom.studentPage],
@@ -435,6 +437,7 @@ function meniuClasa(orgId, path, navLink) {
       navLink(`${b}/diplome`, '🏆', 'Diplome'),
       titlu('Remediere'),
       navLink(`${b}/remediere`, '🧩', 'Ore remediale (ÎR)'),
+      navLink(`${b}/literatie`, '📖', 'Literație'),
       titlu('Rapoarte și părinți'),
       navLink(`${b}/raport`, '📊', 'Ce le e greu'),
       navLink(`${b}/greseli`, '🧭', 'Harta greșelilor'),

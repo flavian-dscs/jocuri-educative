@@ -560,6 +560,7 @@ function fisaHtml(f, obiective, observatii) {
   ${materii.map(tabel).join('') || '<p>Copilul nu are încă evaluări.</p>'}
   <h2>Obiectivele de învățare</h2><div class="cutie">${esc(obiective) || '&nbsp;'}</div>
   <h2>Ce am lucrat la ÎR</h2>${f.sedinte.length ? `<table class="grila"><thead><tr><th>Data</th><th>Tema</th><th>Prezent</th></tr></thead><tbody>${f.sedinte.map((s) => `<tr><td>${s.zi.split('-').reverse().join('.')}</td><td class="st">${esc(s.tema)}</td><td>${s.prezent ? '✓' : 'a'}</td></tr>`).join('')}</tbody></table>` : '<p>—</p>'}
+  ${f.fluenta?.length ? `<h2>Citirea fluentă (cuvinte corecte pe minut)</h2><table class="grila"><thead><tr><th>Data</th><th>Textul</th><th>Cuv./min</th><th>Acuratețe</th></tr></thead><tbody>${f.fluenta.map((x) => `<tr><td>${x.zi.split('-').reverse().join('.')}</td><td class="st">${esc(x.titlu)}</td><td>${x.cpm}</td><td>${x.acuratete}%</td></tr>`).join('')}</tbody></table>` : ''}
   ${f.bilete.length ? `<p class="sub">Biletele de ieșire de la ÎR: ${f.bilete.map((b) => `${b.correct}/${b.total}`).join(' · ')}</p>` : ''}
   <h2>Observații</h2><div class="cutie">${esc(observatii) || '&nbsp;'}</div>
   <p class="sub">✅ formată (75%+) · 🟡 în curs de formare (50–74%) · 🔴 neformată (sub 50%). Fișa nu conține note sau calificative.</p>

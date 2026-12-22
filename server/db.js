@@ -773,6 +773,28 @@ CREATE TABLE IF NOT EXISTS ir_elevi (
   updated_at TEXT NOT NULL DEFAULT (datetime('now'))
 );
 CREATE INDEX IF NOT EXISTS idx_ir_grupe_clasa ON ir_grupe(class_id, active);
+-- literație: probele de citire fluentă (un minut, învățătorul bifează greșelile)
+CREATE TABLE IF NOT EXISTS lectura_fluenta (
+  id         INTEGER PRIMARY KEY,
+  org_id     INTEGER NOT NULL REFERENCES organizations(id) ON DELETE CASCADE,
+  class_id   INTEGER REFERENCES classes(id) ON DELETE SET NULL,
+  student_id INTEGER NOT NULL REFERENCES students(id) ON DELETE CASCADE,
+  created_by INTEGER REFERENCES users(id) ON DELETE SET NULL,
+  zi         TEXT NOT NULL,
+  text_id    TEXT,
+  titlu      TEXT NOT NULL DEFAULT '',
+  nivel      INTEGER,
+  cuvinte    INTEGER NOT NULL,
+  citite     INTEGER NOT NULL,
+  gresite    INTEGER NOT NULL,
+  secunde    INTEGER NOT NULL,
+  cpm        INTEGER NOT NULL,
+  acuratete  INTEGER NOT NULL,
+  greseli    TEXT NOT NULL DEFAULT '[]',
+  nota       TEXT NOT NULL DEFAULT '',
+  created_at TEXT NOT NULL DEFAULT (datetime('now'))
+);
+CREATE INDEX IF NOT EXISTS idx_fluenta_elev ON lectura_fluenta(student_id, zi);
 CREATE INDEX IF NOT EXISTS idx_results_session ON game_results(session_id);
 CREATE INDEX IF NOT EXISTS idx_sticker_events ON sticker_events(student_id, kind);
 CREATE INDEX IF NOT EXISTS idx_questions_org ON questions(org_id, grade, subject);
