@@ -228,7 +228,7 @@
           el(
             'section',
             { class: `jumatate ${side}${ctx.esteBot(side) ? ' la-kooli mic' : ctx.laDistanta(side) ? ' la-distanta mic' : ''}` },
-            el('div', { class: 'eticheta' }, el('span', { class: 'nume' }, j.bot ? `🤖 ${j.nume}` : j.nume), medalii),
+            el('div', { class: 'eticheta' }, el('span', { class: 'nume' }, Joc.numeCuPoza(j)), medalii),
             titlu,
             scena,
             el('div', { class: 'cronometru' }, cron),
@@ -262,7 +262,7 @@
         }
         function deseneaza() {
           if (p.id === 'sprint') {
-            scena.replaceChildren(el('div', { class: 'pista' }, Array.from({ length: SPRINT }, () => el('span'))), el('span', { class: 'alergator', style: { left: `calc(${(pasi / SPRINT) * 88}% + 4px)` } }, j.bot ? '🤖' : side === 'left' ? '🏃' : '🏃‍♀️'));
+            scena.replaceChildren(el('div', { class: 'pista' }, Array.from({ length: SPRINT }, () => el('span'))), el('span', { class: 'alergator', style: { left: `calc(${(pasi / SPRINT) * 88}% + 4px)` } }, j.bot ? Joc.kooli('cat-emoji') : side === 'left' ? '🏃' : '🏃‍♀️'));
           } else if (p.id === 'saritura') {
             scena.replaceChildren(el('span', { class: 'stacheta' }, stacheta < STACHETE.length ? `Stacheta: ${INALTIMI[stacheta]} · ${STACHETE[stacheta]} s` : '🏆 Toate stachetele!'));
           } else {

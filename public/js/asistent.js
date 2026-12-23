@@ -8,7 +8,19 @@ const SUGESTII = {
   vizitator: ['Ce este sKOOLplay?', 'Cum încearcă școala mea gratuit?', 'Pe ce dispozitive merge?'],
 };
 const CHEIE = 'kooli:asistent';
-const IMG = '/img/mascote/emotii/kooli-salut.webp';
+// Kooli: întâi poza lui (mică, se încarcă imediat), apoi, când a sosit, animația cu salutul (câteva sute de KB);
+// dacă animația nu vine (conexiune lentă, fără internet), rămâne poza, niciodată un loc gol.
+const IMG = '/img/mascote/kooli-192.webp';
+const IMG_SALUT = '/img/mascote/emotii/kooli-salut.webp';
+function salutaCand(...imgs) {
+  try {
+    const c = navigator.connection;
+    if (c && (c.saveData || /(^|-)[23]g$/.test(c.effectiveType || ''))) return;
+  } catch {}
+  const a = new Image();
+  a.onload = () => imgs.forEach((i) => (i.src = IMG_SALUT));
+  a.src = IMG_SALUT;
+}
 
 function el(tag, props = {}, ...copii) {
   const e = document.createElement(tag);
@@ -97,6 +109,7 @@ export function asistent({ public: publicul = 'vizitator' } = {}) {
   const buton = el('button', { class: 'ka-btn', type: 'button', 'aria-label': 'Întreabă-l pe Kooli', hidden: true },
     el('img', { src: IMG, alt: '' }), el('span', { class: 'ka-eticheta' }, 'Aveți o întrebare? Întrebați-l pe Kooli'));
   document.body.append(buton, panou);
+  salutaCand(buton.querySelector('img'), panou.querySelector('.ka-sus img'));
 
   const bula = (m) => {
     const b = el('div', { class: `ka-m ${m.rol}` }, m.text);

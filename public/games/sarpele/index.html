@@ -225,7 +225,7 @@
         const parte = el('div', { class: 'parte' });
         const cls = [`jumatate ${side}`, j.bot ? 'la-kooli' : departe ? 'la-distanta' : '', duo ? (mica ? 'mica' : 'mare') : ''].join(' ').trim();
         ctx.zona.append(
-          el('section', { class: cls }, el('div', { class: 'eticheta' }, el('span', { class: 'nume' }, j.bot ? `🤖 ${j.nume}` : j.nume), punctaj, s.ceas), parte, el('div', { class: 'ecran-telefon' }, tablita, sageti)),
+          el('section', { class: cls }, el('div', { class: 'eticheta' }, el('span', { class: 'nume' }, Joc.numeCuPoza(j)), punctaj, s.ceas), parte, el('div', { class: 'ecran-telefon' }, tablita, sageti)),
         );
         // acasă, pe telefon: tragi cu degetul pe tablă în direcția dorită
         if (ctx.acasa && local) {

@@ -260,7 +260,7 @@
         tastatura.classList.toggle('asteapta', !local);
         if (cineAlege) {
           cineAlege.className = `cine-alege ${local && eTu(cine) ? 'tu' : ''}`;
-          cineAlege.textContent = solo ? 'Alege o literă! 👇' : j.bot ? '🤖 Kooli alege o literă…' : !local ? `⏳ ${j.nume} alege o literă…` : eTu(cine) ? 'E rândul tău: alege o literă! 👇' : `${j.nume}, alege o literă! 👇`;
+          cineAlege.replaceChildren(...[].concat(solo ? 'Alege o literă! 👇' : j.bot ? [Joc.kooli(), ' Kooli alege o literă…'] : !local ? `⏳ ${j.nume} alege o literă…` : eTu(cine) ? 'E rândul tău: alege o literă! 👇' : `${j.nume}, alege o literă! 👇`));
         }
         // singur: fără cronometru (nu trece rândul la nimeni)
         if (!solo) {

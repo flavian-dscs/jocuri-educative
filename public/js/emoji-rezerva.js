@@ -112,4 +112,44 @@
   }
   if (document.body) porneste();
   else document.addEventListener('DOMContentLoaded', porneste);
+
+  // ---------- imaginile care nu se încarcă: niciodată „X”-ul de imagine ruptă ----------
+  // Kooli și mascotele au ca rezervă tot poza lor: animația → poza mare a personajului (Kooli: kooli-512, păstrată și
+  // fără internet) → poza lui Kooli. Orice altă imagine care nu se încarcă se ascunde (își păstrează locul) și
+  // reapare singură dacă primește mai târziu o poză bună.
+  const KOOLI = '/img/mascote/kooli-512.webp';
+  function rezervaPentru(src) {
+    const m = /\/img\/mascote\/(?:emotii\/)?([a-z]+)-[a-z0-9]+\.webp(?:[?#].*)?$/.exec(src);
+    if (!m) return null;
+    const mare = `/img/mascote/${m[1]}-512.webp`;
+    if (!src.includes(mare)) return mare;
+    return src.includes(KOOLI) ? null : KOOLI;
+  }
+  function imagineRupta(i) {
+    const src = i.getAttribute('src') || '';
+    if (!src || src.startsWith('data:') || i.classList.contains('emoji-rezerva')) return;
+    const n = Number(i.dataset.rezerva || 0);
+    const alta = n < 3 ? rezervaPentru(src) : null;
+    if (alta) {
+      i.dataset.rezerva = String(n + 1);
+      i.src = alta;
+      return;
+    }
+    i.dataset.rezervaAscunsa = '1';
+    i.style.visibility = 'hidden';
+  }
+  document.addEventListener('error', (e) => e.target instanceof HTMLImageElement && imagineRupta(e.target), true);
+  document.addEventListener('load', (e) => {
+    const i = e.target;
+    if (!(i instanceof HTMLImageElement) || !i.dataset.rezervaAscunsa) return;
+    delete i.dataset.rezervaAscunsa;
+    i.style.visibility = '';
+  }, true);
+  // cele care au căzut înainte să pornească scriptul
+  const verificaDejaRupte = () => {
+    // (fără SVG: unele browsere le dau lățimea 0 și când s-au încărcat bine)
+    for (const i of document.images) if (i.complete && i.naturalWidth === 0 && i.getAttribute('src') && !/\.svg([?#]|$)/i.test(i.src)) imagineRupta(i);
+  };
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', verificaDejaRupte);
+  else verificaDejaRupte();
 })();

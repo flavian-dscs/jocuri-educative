@@ -8,7 +8,7 @@ import { h } from './ui.js';
 import { cartiClasa, DIFICULTATI } from './carti/index.js';
 
 const VOCI = {
-  K: { ic: '🤖', nume: 'Kooli', desc: 'Prietenul tău' },
+  K: { ic: null, nume: 'Kooli', desc: 'Prietenul tău' }, // Kooli apare cu poza lui (pozaKooli), nu cu un emoji
   P: { ic: '👩‍🦳', nume: 'Povestitoarea', desc: 'Voce caldă de femeie' },
   B: { ic: '👨‍🦳', nume: 'Povestitorul', desc: 'Voce caldă de bărbat' },
 };
@@ -169,7 +169,7 @@ async function noapteDupaId(id) {
   return completeaza(toate.find((p) => p.id === id));
 }
 
-let pozaKooli = null; // poza lui Kooli (băiat sau fată), din ctx.kooliPoza
+let pozaKooli = '/img/mascote/kooli-192.webp'; // poza lui Kooli (băiat sau fată), din ctx.kooliPoza
 function alegeVoce(c, laSchimbare, mic = false) {
   const rand = h('div', { class: `pov-voci ${mic ? 'mic' : ''}`, role: 'radiogroup', 'aria-label': 'Cine citește' });
   const deseneaza = () => {
@@ -177,7 +177,7 @@ function alegeVoce(c, laSchimbare, mic = false) {
     rand.replaceChildren(...Object.entries(VOCI).map(([k, x]) => h('button', {
       class: `pov-voce ${k === v ? 'aleasa' : ''}`, role: 'radio', 'aria-checked': String(k === v),
       onclick: () => (salveazaVocea(c, k), deseneaza(), laSchimbare?.(k)),
-    }, h('span', { class: 'ic' }, k === 'K' && pozaKooli ? h('img', { src: pozaKooli, alt: '', style: { width: '1.6em', height: '1.6em', objectFit: 'contain', verticalAlign: 'middle' } }) : x.ic), h('b', {}, x.nume), mic ? null : h('small', {}, x.desc))));
+    }, h('span', { class: 'ic' }, k === 'K' ? h('img', { src: pozaKooli, alt: '', style: { width: '1.6em', height: '1.6em', objectFit: 'contain', verticalAlign: 'middle' } }) : x.ic), h('b', {}, x.nume), mic ? null : h('small', {}, x.desc))));
   };
   deseneaza();
   return rand;
@@ -300,7 +300,7 @@ export function citestePoveste(c, carte, ctx, opt = {}) {
   const cineEl = h('div', { class: `pov-cine ${v === 'K' ? 'kooli' : ''}` });
   const butonPlay = h('button', { class: 'pov-ctrl mare', 'aria-label': 'Citește' }, '▶');
   const butonAuto = h('button', { class: `pov-ctrl auto ${auto ? 'pornit' : ''}`, title: 'Dă pagina singură' }, '🔁');
-  const deseneazaCine = () => cineEl.replaceChildren(v === 'K' && ctx.kooliPoza ? h('img', { src: ctx.kooliPoza, alt: 'Kooli' }) : h('span', {}, VOCI[v].ic), h('small', {}, VOCI[v].nume));
+  const deseneazaCine = () => cineEl.replaceChildren(v === 'K' ? h('img', { src: ctx.kooliPoza || pozaKooli, alt: 'Kooli' }) : h('span', {}, VOCI[v].ic), h('small', {}, VOCI[v].nume));
   deseneazaCine();
 
   const propPagina = () => propozitii(pagini[idx].text);

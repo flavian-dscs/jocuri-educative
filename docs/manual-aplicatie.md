@@ -163,6 +163,10 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
   (o piatră, o statuetă) nu au butonul. Promptul pentru pozele sălilor: `docs/prompt-muzeu-sali.md`.
   Toate cele 84 de exponate au acum ilustrația lor (în sală, pe fișă și în „Cine sunt eu?”), în locul emoji-ului:
   640×640 px, webp, ~79 KB fiecare (originalele aveau 1,9 MB).
+- **Kooli cu poza lui peste tot**: în jocurile copilăriei jucate acasă „cu Kooli” (etichete, mesaje, „Joci cu Kooli”), la
+  poveștile citite și în asistent apare poza lui Kooli, nu 🤖. O imagine care nu se încarcă (fără internet) nu mai arată „X”:
+  pozele personajelor trec pe rezerva lor (în final poza lui Kooli, păstrată și offline), celelalte se ascund. Testul
+  `test/imagini.test.js` pică dacă o cale de imagine trimite la un fișier lipsă sau dacă 🤖 apare lângă Kooli.
 - **⚽ Opționalele de sport (lecții animate)**: Ora de fotbal (CP–IV), Minibaschet și Minihandbal (III–IV), Viitorii
   olimpioni (IV): 127 de lecții după programele opționalelor (reguli, mișcarea explicată, siguranță, fair-play), cu bănci de
   întrebări pe trei niveluri. Se aleg ca orice lecție opțională, din lista lecțiilor clasei.

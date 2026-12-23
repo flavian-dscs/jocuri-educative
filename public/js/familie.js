@@ -3318,7 +3318,7 @@ async function jocuriPentruRoata(c, mod, partener) {
   if (mod === 'oricare' || mod === 'kooli') {
     const v = victoriiKooli(c);
     const niv = KOOLI_NIVELE.find((n) => !v[n.id]) || KOOLI_NIVELE[1];
-    app('kooli-intrebari', '🤖', `Întrebări cu ${niv.nume}`, () => joacaCuKooli(c, niv));
+    app('kooli-intrebari', '', `Întrebări cu ${niv.nume}`, () => joacaCuKooli(c, niv));
     pool[pool.length - 1].poza = srcMascota(Kooli.personajKooli());
   }
   if (mod === 'familie') app('familie-intrebari', '❓', 'Întrebări pe rând', () => joacaFamilie(c, partener));
@@ -4281,7 +4281,7 @@ function traseuJoc(c, d, n, t) {
 }
 
 // =================================================================== Traseul în doi
-// 🤖 Cu Kooli: Kooli aleargă pe același traseu (umbra lui), cine ajunge primul la 🏆 câștigă.
+// Cu Kooli: Kooli aleargă pe același traseu (umbra lui), cine ajunge primul la 🏆 câștigă.
 // 👪 Cu familia, pe același telefon: întâi copilul, apoi partenerul, pe același traseu; partenerul își vede „umbra”
 //    copilului (drumul lui, înregistrat) și câștigă timpul mai bun.
 // 🌐 Cu un prieten, online: pornesc deodată (după 3, 2, 1), fiecare pe telefonul lui, și se văd unul pe altul.
@@ -4346,7 +4346,7 @@ const cfgTraseu = (c, d, n, t, extra) => ({
   ...extra,
 });
 
-/** 🤖 Cursa cu Kooli. */
+/** Cursa cu Kooli. */
 async function traseuCuKooli(c, d, n) {
   const t = await api(`/copii/${c.id}/traseu/start`, { nivel: n.id });
   let kooliTimp = null;
@@ -4626,7 +4626,7 @@ async function traseuOnline(c, st, d = null) {
 // =================================================================== Mina în doi: săpăm împreună până la comoară
 // Un singur tunel, comun: fiecare răspuns bun (al oricăruia) sapă un cub. La capăt e comoara 💎.
 // Răspunsurile copilului merg la Mina lui (cuburile intră pe insulă, ca de obicei); ale celuilalt doar sapă tunelul.
-// 🤖 Cu Kooli: pe rând; când Kooli greșește, copilul îl poate ajuta. 👪 Cu familia: pe rând, pe același telefon.
+// Cu Kooli: pe rând; când Kooli greșește, copilul îl poate ajuta. 👪 Cu familia: pe rând, pe același telefon.
 // 🌐 Online: fiecare răspunde pe telefonul lui, deodată; tunelul crește cu răspunsurile amândurora.
 const MINA_DOI = { kooli: 8, familie: 8, online: 10 };
 const somn = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -4692,7 +4692,7 @@ function comoaraMinei(c, { cu, adus, eu, el, reia, inapoi, kooliPers }) {
   if (kooliPers) Kooli.spuneText(`Am ajuns la comoară, ${c.first_name}! Ce echipă suntem!`).catch?.(() => {});
 }
 
-/** 🤖 / 👪 Mina pe rând (cu Kooli sau cu cineva din familie, pe același telefon). */
+/** Kooli / 👪 Mina pe rând (cu Kooli sau cu cineva din familie, pe același telefon). */
 async function minaPeRand(c, cum, cine) {
   const kooli = cum === 'kooli';
   const niv = kooli ? cine : null;
@@ -5846,7 +5846,7 @@ function magazinRezultat(c, { cu, eu, el, persK, asteptam, reia, inapoi, inapoiT
   return arata;
 }
 
-/** 🤖 Alegerea lui Kooli pentru magazin. */
+/** Alegerea lui Kooli pentru magazin. */
 function magazinKooliNivel(c) {
   pagina(
     h('div', { class: 'f-bara' }, h('button', { class: 'btn-mic', onclick: () => joacaKooliNivel(c) }, '←'), h('div', { class: 'nume' }, '🏪 Magazinul în doi', h('small', {}, 'Tu și Kooli, fiecare cu magazinul lui'))),

@@ -1327,7 +1327,7 @@
           });
           if (bot || departe) {
             nod.classList.add(bot ? 'la-kooli' : 'la-distanta');
-            nod.prepend(el('div', { class: 'cine-raspunde' }, bot ? '🤖 Kooli se gândește…' : `⏳ Răspunde ${ctx.jucator(side).nume}…`));
+            nod.prepend(el('div', { class: 'cine-raspunde' }, bot ? [kooli(), ' Kooli se gândește…'] : `⏳ Răspunde ${ctx.jucator(side).nume}…`));
           }
           if (bot) {
             const ms = ctx.botTimp() * (ex.potrivire ? 1.5 : 1);
@@ -1441,7 +1441,7 @@
     // =================== acasă (aplicația familiei) ===================
     const MODURI_ACASA = {
       singur: ['🎯', 'Joci singur'],
-      kooli: ['🤖', 'Joci cu Kooli'],
+      kooli: [null, 'Joci cu Kooli'],
       familie: ['👪', `Joci cu ${ACASA?.cu || 'familia'}`],
       online: ['⚔️', `Joci online cu ${ACASA?.cu || 'prietenul tău'}`],
     };
@@ -1469,7 +1469,7 @@
         el(
           'main',
           { class: 'setari acasa' },
-          el('div', { class: 'erou' }, el('div', { class: 'icon-mare' }, joc.icon), el('h1', {}, joc.titlu), el('div', { class: 'mod-acasa' }, `${ic} ${ce}`), el('p', {}, joc.descriereAcasa?.[ACASA.mod] || joc.descriere)),
+          el('div', { class: 'erou' }, el('div', { class: 'icon-mare' }, joc.icon), el('h1', {}, joc.titlu), el('div', { class: 'mod-acasa' }, ic ?? kooli(), ` ${ce}`), el('p', {}, joc.descriereAcasa?.[ACASA.mod] || joc.descriere)),
           el('section', { class: 'card reguli' }, el('h2', {}, 'Cum se joacă'), el('ul', {}, reguliAcasa().map((r) => el('li', {}, r)))),
           cutie || el('button', { class: 'btn-mare', onclick: ecranMeci }, '▶ Începe jocul'),
         ),
@@ -1517,13 +1517,13 @@
       const [icon, h1, sub] = solo
         ? ['⭐', titlu || `Bravo, ${nume.left}!`, null]
         : impreuna
-          ? ['🎉', titlu || 'Ați reușit împreună!', ACASA.mod === 'kooli' ? 'Kooli a fost un coechipier grozav! 🤖' : 'Bravo amândurora!']
+          ? ['🎉', titlu || 'Ați reușit împreună!', ACASA.mod === 'kooli' ? ['Kooli a fost un coechipier grozav! ', kooli()] : 'Bravo amândurora!']
         : w === 'egal'
           ? ['🤝', 'Egalitate!', 'Bravo amândurora!']
           : familie
             ? ['🏆', titlu || `A câștigat ${nume[w]}!`, 'Bravo! Mai jucați o dată?']
           : castigat
-            ? ['🏆', `Ai câștigat, ${nume[EU]}!`, ACASA.mod === 'kooli' ? 'Kooli te felicită! 🤖' : 'Bravo!']
+            ? ['🏆', `Ai câștigat, ${nume[EU]}!`, ACASA.mod === 'kooli' ? ['Kooli te felicită! ', kooli()] : 'Bravo!']
             : ['💪', `A câștigat ${altul}!`, ACASA.mod === 'kooli' ? 'Kooli a avut noroc de data asta. Mai încerci?' : 'Cere revanșa!'];
       const nota = el('p', { class: 'nota-revansa' });
       const inca = el('button', { class: 'btn-mare' }, RETEA ? '🔁 Revanșa!' : '🔁 Încă o dată');
@@ -1692,5 +1692,11 @@
     parti[parti.length - 1] = /[cg]a$/i.test(ult) ? ult.slice(0, -1) + 'ăi' : /ea$/i.test(ult) ? ult.slice(0, -1) + 'i' : ult.slice(0, -1) + 'ei';
     return parti.join('');
   };
-  window.Joc = { porneste, el, sunet, raspunsuri, butonRaport, deschideRaport, shuffle, ton, citeste: citesteCuVoce, opresteVocea, butonEcranMare, inregistrare, reia, lui, vorbit, lipsaVoce };
+  // Kooli (adversarul de acasă) apare mereu cu poza lui, niciodată ca emoji de robot.
+  const KOOLI_POZA = '/img/mascote/kooli-192.webp';
+  const kooli = (cls = '') => el('img', { class: `kooli-poza ${cls}`.trim(), src: KOOLI_POZA, alt: '', draggable: false, decoding: 'async' });
+  /** Eticheta unui jucător: la Kooli, cu poza lui în față. */
+  const numeCuPoza = (j) => (j?.bot ? [kooli(), ' ', j.nume] : j?.nume);
+
+  window.Joc = { porneste, el, kooli, numeCuPoza, sunet, raspunsuri, butonRaport, deschideRaport, shuffle, ton, citeste: citesteCuVoce, opresteVocea, butonEcranMare, inregistrare, reia, lui, vorbit, lipsaVoce };
 })();

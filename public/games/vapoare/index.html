@@ -338,7 +338,7 @@
         const tinta = alt(cine);
         ctx.zona.classList.add('asteapta');
         const arata = (text) => {
-          indemn.textContent = text;
+          indemn.replaceChildren(...[].concat(text));
           jos.replaceChildren(...(mesaj ? [el('div', { class: 'indemn', style: { color: 'var(--muted)' } }, mesaj)] : []), indemn, ceasEl);
         };
         ctx.mutare(cine, {
@@ -357,7 +357,7 @@
           bot: () => tintaKooli(tinta),
           aplica: (k) => alege(tinta, k),
         });
-        if (j.bot) arata('🤖 Kooli țintește…');
+        if (j.bot) arata([Joc.kooli(), ' Kooli țintește…']);
       }
 
       /** O lovitură în marea „side”, de la „trage” (după răspuns corect sau, la singur, pirații după o greșeală). */

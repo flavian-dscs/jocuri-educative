@@ -242,7 +242,7 @@
       if (jucate >= RUNDE) return final();
       runda.textContent = `Runda ${jucate + 1} din ${RUNDE}`;
       zona.className = 'meci comun acasa-st dans';
-      const dansatori = ctx.esteBot('right') ? ['💃', '🤖', '🎶'] : ['💃', '🕺', '🎶'];
+      const dansatori = ctx.esteBot('right') ? ['💃', Joc.kooli('cat-emoji'), '🎶'] : ['💃', '🕺', '🎶'];
       scena.replaceChildren(
         el('div', { class: 'dansatori' }, dansatori.map((d) => el('span', {}, d))),
         el('div', { class: 'strigat' }, ctx.solo ? 'Dansează!' : 'Dansați!'),
@@ -280,7 +280,7 @@
         const j = ctx.jucator(s);
         const mica = duo && (ctx.online ? s !== ctx.eu : j.bot);
         stari[s] = el('div', { class: 'stare' });
-        const p = el('div', { class: `pad ${s} ${mica ? 'mica' : ''}` }, ctx.solo ? null : el('span', { class: 'cine' }, j.bot ? `🤖 ${j.nume}` : j.nume));
+        const p = el('div', { class: `pad ${s} ${mica ? 'mica' : ''}` }, ctx.solo ? null : el('span', { class: 'cine' }, Joc.numeCuPoza(j)));
         noduri[s] = ctx.raspunsuri(cuPoze, {
           side: s,
           simplu: true,

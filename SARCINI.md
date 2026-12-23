@@ -260,8 +260,10 @@ Tot ce a cerut Flavian și nu e încă gata. Ordinea e cea confirmată; ce e „
 - [x] Muzeul meu: pozele celor 84 de exponate din celelalte 7 săli (de la Flavian, 23 dec.): PNG 1024 px, 160,9 MB →
   webp 640 px, 6,6 MB (~79 KB pe poză), în `public/img/muzeu/<sala>/<exponat>.webp`; testul `test/muzeu.test.js`.
 - [ ] Muzeul meu, ce mai rămâne: vocea faptelor din sălile noi (credite).
-- [ ] Imaginile care nu se încarcă (X) și fața de robot 🤖 în locul lui Kooli: verificare în toată aplicația (cerut de
-  Flavian, 23 dec.; un agent verifică acum, cu test ca să nu mai apară).
+- [x] Imaginile care nu se încarcă (X) și fața de robot 🤖 în locul lui Kooli (cerut de Flavian, 23 dec.): 🤖 scos din
+  jocurile copilăriei „cu Kooli”, poveștile citite și familie.html; rezervă pentru orice imagine ruptă
+  (`public/js/emoji-rezerva.js`); asistentul pornește cu poza mică a lui Kooli; testul `test/imagini.test.js`.
+  🤖 rămâne doar unde e chiar un robot (Atelierul de Logică, roboțeii din Bătălia Culorilor, poveștile cu roboți).
 - [x] Clepsi refăcut ca băiat (desen nou, cu mustață): poza fixă și emoțiile.
 
 **După toate lecțiile obligatorii**
@@ -307,7 +309,8 @@ Tot ce a cerut Flavian și nu e încă gata. Ordinea e cea confirmată; ce e „
   cu emailul „De adăugat în listă”; echipa le adaugă din „Școli înscrise gratuit” → „Adaugă în listă”.
   Opțional: `EMAIL_ECHIPA` = adresa care primește anunțurile (implicit contact@digitalitysmart.ro).
 - [ ] **Asistentul Kooli (chat)**: fără cheie răspunde din ghidul `server/date/asistent.md`. Cu `ANTHROPIC_API_KEY` pe Render
-  răspunde cu AI (implicit `claude-opus-5-6`; `ASISTENT_MODEL=claude-haiku-5-5` îl face mult mai ieftin). Limite:
+  răspunde cu AI (implicit `claude-haiku-5-5`, ales de Flavian pe 23 dec.: ~0,5 cenți pe răspuns, ~20.000 de răspunsuri
+  la 100 $; `ASISTENT_MODEL=claude-opus-5-6` dă răspunsuri mai bune, de ~4–30 de ori mai scumpe). De pus o limită lunară în Console → Billing. Limite:
   `ASISTENT_LIMITA_PERSOANA` (40/zi), `ASISTENT_LIMITA_ZI` (2000 de răspunsuri AI pe zi). Ghidul se completează după
   întrebările din „Întrebări din chat” (mai ales cele cu 👎).
 

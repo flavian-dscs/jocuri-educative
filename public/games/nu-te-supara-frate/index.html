@@ -279,7 +279,7 @@
             bot: () => alegere(s, n),
             aplica: (k) => (m.includes(k) ? muta(s, k, n) : muta(s, m[0], n)),
           });
-          if (cineAlege.bot) dreapta.replaceChildren(el('div', { class: 'indemn' }, `Kooli a dat ${n}.`), el('div', { class: 'indemn', style: { color: 'var(--muted)' } }, '🤖 Kooli alege pionul…'));
+          if (cineAlege.bot) dreapta.replaceChildren(el('div', { class: 'indemn' }, `Kooli a dat ${n}.`), el('div', { class: 'indemn', style: { color: 'var(--muted)' } }, Joc.kooli(), ' Kooli alege pionul…'));
         });
       }
 

@@ -302,3 +302,7 @@ html.acasa .bara .titlu { white-space: nowrap; overflow: hidden; text-overflow: 
   html.acasa .bara .titlu { font-size: 1rem; }
   html.acasa .bara .volum { width: 70px; }
 }
+
+/* Kooli cu poza lui (în locul unui emoji), cât textul din jur */
+.kooli-poza { display: inline-block; width: 1.35em; height: 1.35em; object-fit: contain; vertical-align: -0.35em; }
+.kooli-poza.cat-emoji { width: 1.1em; height: 1.1em; vertical-align: -0.15em; }

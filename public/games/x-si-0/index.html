@@ -142,12 +142,12 @@
             dreapta.replaceChildren(el('div', { class: 'indemn' }, ctx.solo ? 'Alege o căsuță! 👆' : `${j.nume}, alege o căsuță! 👆`));
           },
           asteapta() {
-            dreapta.replaceChildren(el('div', { class: 'indemn' }, j.bot ? '🤖 Kooli alege o căsuță…' : `⏳ ${j.nume} alege o căsuță…`));
+            dreapta.replaceChildren(el('div', { class: 'indemn' }, j.bot ? [Joc.kooli(), ' Kooli alege o căsuță…'] : `⏳ ${j.nume} alege o căsuță…`));
           },
           bot: () => alegereKooli(cine),
           aplica: (i) => alege(i),
         });
-        if (j.bot) dreapta.replaceChildren(el('div', { class: 'indemn' }, '🤖 Kooli alege o căsuță…'));
+        if (j.bot) dreapta.replaceChildren(el('div', { class: 'indemn' }, Joc.kooli(), ' Kooli alege o căsuță…'));
       }
 
       let ceas = null;

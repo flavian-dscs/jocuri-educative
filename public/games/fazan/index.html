@@ -200,7 +200,7 @@
         panouri.right.classList.toggle('activ', cine === 'right');
         if (ctx.solo) runda.textContent = 'Scapă de fazan! 🐓';
         else if (ctx.acasa && eTu(cine)) runda.replaceChildren(el('span', { class: 'tu' }, 'E rândul tău! 👇'));
-        else runda.replaceChildren('Rândul lui ', el('span', { class: `nume ${cine}`, style: { color: '#fff', padding: '2px 12px', borderRadius: '999px' } }, j.bot ? `🤖 ${j.nume}` : j.nume));
+        else runda.replaceChildren('Rândul lui ', el('span', { class: `nume ${cine}`, style: { color: '#fff', padding: '2px 12px', borderRadius: '999px' } }, Joc.numeCuPoza(j)));
         deseneaza();
         const ex = cuFazan && ctx.rand() < 0.3 ? intrebareFazan(ctx.rand, ctx.shuffle) : ctx.intrebare(cine);
         let gata = false;
