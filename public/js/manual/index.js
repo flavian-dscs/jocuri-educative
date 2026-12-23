@@ -25,6 +25,7 @@ export const NOUTATI = [
       'Teme, bilete de ieșire și fișe de lucru și la **clasa pregătitoare**, din lecțiile CP.',
       '🗂️ **Fișele pentru ședință**: observațiile se salvează în cont și se văd de pe orice calculator.',
       'Acasă: 🐉 dragonii din poveștile de noapte bună au desen și sunete, iar în 🏛️ Muzeu fiecare dinozaur are ilustrația și sunetul lui; în celelalte săli, 37 de exponate se pot asculta („🔉 Cum se aude?”).',
+      'Acasă, în 🏛️ **Muzeul meu**, toate cele 84 de exponate din celelalte 7 săli au acum ilustrația lor, ușoară (se încarcă repede și pe telefon).',
       '🧾 **ALOP și CFP**: cheltuielile, de la propunere la plată, cu viza CFP, aprobarea directorului, registrul vizelor și execuția pe articole bugetare.',
       '📑 **Bugetul și CAB**: creditele pe articole, cât a rămas disponibil (viza CFP nu trece peste el), codurile angajamentelor din CAB și ce mai e de înregistrat acolo.',
     ],

@@ -21,8 +21,8 @@ Ce cere Flavian pe parcurs se notează aici, la locul potrivit, și apoi se cont
    Viitorii olimpioni), ca lecțiile de educație fizică: reguli, mișcarea explicată, siguranță, fair-play.
 6. ✅ „Știai că?” (P6): 140 de lecții, 7 unități pe clasă (verificat 23 dec. cu `scripts/verifica-stiai.mjs`).
    Lipsește doar vocea (credite, din 18 ian. 2027).
-7. ⏳ Muzeul meu (P7): sălile, sunetele și pozele dinozaurilor sunt gata; lipsesc pozele celor 84 de exponate
-   (de la Flavian) și vocea faptelor (credite).
+7. ✅ Muzeul meu (P7): toate cele 8 săli au pozele lor (cele 84 de exponate de la Flavian, 23 dec., micșorate de la
+   160,9 MB la 6,6 MB). Lipsește doar vocea faptelor (credite).
 8. ✅ Benzile desenate „Kooli Fulger” (P8): 5 volume × 10 episoade (`public/js/benzi/`). Lipsește doar vocea.
 9. ✅ Școala de șah (P9): etapele 1–4 gata. Lipsesc vocile lecțiilor (și „Pioni” → „Poni” în lecția cu voce).
 10. Contabilitate: CAB → OPME → Forexebug → EduSAL.
@@ -248,8 +248,11 @@ Tot ce a cerut Flavian și nu e încă gata. Ordinea e cea confirmată; ce e „
 - [ ] Vocile lecțiilor fără voce (după reîncărcarea creditelor ElevenLabs, reînnoire 18 ian. 2027).
 - [x] Muzeul meu: sunetele dinozaurilor (40) și ale exponatelor care chiar scot sunet din celelalte săli (37 din 84).
 - [x] Muzeul meu: pozele celor 40 de specii de dinozauri (de la Flavian, 23 dec.), în `public/img/muzeu/dinozauri/`.
-- [ ] Muzeul meu, ce mai rămâne: vocea faptelor din sălile noi (credite) și pozele celorlalte 7 săli
-  (84, promptul în `docs/prompt-muzeu-sali.md`), de la Flavian.
+- [x] Muzeul meu: pozele celor 84 de exponate din celelalte 7 săli (de la Flavian, 23 dec.): PNG 1024 px, 160,9 MB →
+  webp 640 px, 6,6 MB (~79 KB pe poză), în `public/img/muzeu/<sala>/<exponat>.webp`; testul `test/muzeu.test.js`.
+- [ ] Muzeul meu, ce mai rămâne: vocea faptelor din sălile noi (credite).
+- [ ] Imaginile care nu se încarcă (X) și fața de robot 🤖 în locul lui Kooli: verificare în toată aplicația (cerut de
+  Flavian, 23 dec.; un agent verifică acum, cu test ca să nu mai apară).
 - [x] Clepsi refăcut ca băiat (desen nou, cu mustață): poza fixă și emoțiile.
 
 **După toate lecțiile obligatorii**

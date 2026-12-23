@@ -159,7 +159,7 @@ async function specii() {
 // ------------------------------------------------------------ ajutoare: imagine, mărimi, texte
 const hash = (t) => [...String(t)].reduce((a, ch) => (a * 31 + ch.codePointAt(0)) >>> 0, 7);
 const EMOJI = { teropod: '🦖', 'reptilă marină': '🦎', pterozaur: '🪽' };
-/** Imaginea speciei sau a exponatului: ilustrația (dinozaurii au toți), altfel emoji-ul. */
+/** Imaginea speciei sau a exponatului: ilustrația (toate sălile o au), altfel emoji-ul. */
 export function poza(sp, px = 64, mare = false) {
   const lat = sp.img && mare ? px * 1.7 : px * 1.15; // ilustrația, pe fișă, mai mare decât emoji-ul
   const el = h('span', { class: `mz-poza ${mare ? 'mare' : ''}`, style: { fontSize: `${px}px`, width: `${sp.img ? lat : px * 1.2}px`, height: `${sp.img ? lat : px * 1.15}px` } });
@@ -435,7 +435,8 @@ function rezultat(c, u, sp, toate, bune, total, r) {
 // ------------------------------------------------------------ celelalte săli (animale, plante, spațiu…): același fel de exponate
 const SALI_DATE = new Map();
 const dateSala = (id) => {
-  if (!SALI_DATE.has(id)) SALI_DATE.set(id, fetch(`/js/muzeu/${id}.json`).then((r) => r.json()));
+  // fiecare exponat are ilustrația lui (640×640, webp), în public/img/muzeu/<sala>/<exponat>.webp; emoji-ul rămâne de rezervă
+  if (!SALI_DATE.has(id)) SALI_DATE.set(id, fetch(`/js/muzeu/${id}.json`).then((r) => r.json()).then((d) => ({ ...d, exponate: d.exponate.map((x) => ({ img: `/img/muzeu/${id}/${x.id}.webp`, ...x })) })));
   return SALI_DATE.get(id);
 };
 const filtruSala = {};

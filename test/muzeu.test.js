@@ -127,3 +127,17 @@ test('o sală nouă: exponatul intră în vitrină și abțibildul sălii', asyn
     server.close();
   }
 });
+
+test('fiecare exponat din sălile noi are ilustrația lui (webp mic, 640 px)', () => {
+  const fs = require('node:fs');
+  const path = require('node:path');
+  const { SALI } = require('../server/muzeu');
+  for (const s of SALI.filter((x) => x.id !== 'dinozauri')) {
+    const d = require(`../public/js/${s.fisier}`);
+    for (const x of d.exponate) {
+      const f = path.join(__dirname, '..', 'public', 'img', 'muzeu', s.id, `${x.id}.webp`);
+      assert.ok(fs.existsSync(f), `lipsește ${s.id}/${x.id}.webp`);
+      assert.ok(fs.statSync(f).size < 250_000, `${s.id}/${x.id}.webp e prea mare`);
+    }
+  }
+});
