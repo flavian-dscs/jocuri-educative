@@ -98,6 +98,7 @@ aplicația.”
    - Raportarea
 5. **Biroul școlii (secretariat, contabilitate, personal de proiect)**: vezi articolele de mai jos
    - 💼 Unde sunt în meniu: grupurile „Biroul școlii” și „Contabilitate”, filele de sus (`birou-meniu-grupuri`, v129)
+   - 📚 Datele de exemplu din Contabilitate: ce sunt, banda, cine le pune și le șterge (`birou-date-exemplu`, v129)
    - 🗄️ Documentele biroului: încărcarea pe categorii și luni, categoriile proprii (`birou-documente-birou`,
      `birou-documente-categorii`)
 6. **Pontajul**: vezi articolele de mai jos
@@ -205,6 +206,18 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
 ## Ce e nou
 
 ### v129 (încă nepublicată)
+- **📚 Date de exemplu în Contabilitate (școli adevărate).** Flavian, pe live, în școala lui: „🕐 Plata cu ora, ALOP,
+  CFP, bugetul sunt goale, totul e gol; pune niște date, ca să înțeleg ce documente merg unde”. Pe live nu există școala
+  demo (`SEED_DEMO=0`). Acum administratorul platformei, în fișa școlii (🏫 Școli → școala), are cardul **„📚 Date de
+  exemplu (contabilitate)”**: „📚 Încarcă date de exemplu (contabilitate)” (alege contul în numele căruia apar aprobările,
+  implicit directorul) și „🗑️ Șterge datele de exemplu”. Datele sunt cele din demo (`server/seed-demo.js`, refăcut cu
+  funcțiile `…Pentru(c)`, comune demo-ului și exemplului: `incarcaExemplu`), cu texte „exemplu” / „EXEMPLU-…” peste tot;
+  persoanele de la plata cu ora și salarii sunt profesorii școlii (sau „Profesor Exemplu N”), fără conturi noi, fără
+  pontaj, echipă PRIMII sau setări CFP. Un modul în care școala are deja date se sare. Evidența: tabelul `date_exemplu`
+  (tabelul și cheia fiecărui rând pus), ca ștergerea să scoată doar acele rânduri (`server/date-exemplu.js`); se pune o
+  singură dată; totul într-o tranzacție. Pe cele 8 pagini (plata cu ora … documentele biroului) apare banda „📚 Aici sunt
+  date de exemplu, ca să vedeți cum arată fluxul. Le șterge administratorul platformei.” (`public/js/date-exemplu.js`).
+  Articol nou: `birou-date-exemplu`; note în `birou-alop-flux`, `birou-cab-buget`. Test: `test/date-exemplu.test.js`.
 - **⬇️ Descărcările nu mai blochează aplicația.** Flavian: la „⬇️ Toate orele” (🕐 Plata cu ora) aplicația „a rămas
   în gând” și au apărut „litere chinezești”. Butoanele erau linkuri simple (`<a href="/api/…csv" download>`): unde
   `download` nu e respectat (aplicația instalată Capacitor, browserele încorporate), adresa se deschidea ca pagină peste

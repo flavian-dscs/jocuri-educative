@@ -24,6 +24,7 @@ import { barChart } from '../charts.js';
 import { numeMaterie } from '../materii-nume.js';
 import { butonRetrage } from './questions.js';
 import { acordaLicenta, actiuniLicenta } from './licente.js';
+import { uitaExemplu } from '../date-exemplu.js';
 
 const ORG_TYPES = [
   ['scoala', 'Școală gimnazială / primară'],
@@ -474,7 +475,7 @@ function go(path) {
 }
 
 export async function orgDetail({ params, refresh }) {
-  const d = await api.get(`/platform/orgs/${params.id}`);
+  const [d, ex] = await Promise.all([api.get(`/platform/orgs/${params.id}`), api.get(`/platform/orgs/${params.id}/date-exemplu`).catch(() => null)]);
   const o = d.org;
   const reload = () => refresh();
 
@@ -561,6 +562,47 @@ export async function orgDetail({ params, refresh }) {
     showSecret({ title: 'Parolă resetată', who: m.name, email: m.email, password: res.tempPassword });
   };
 
+  // 📚 datele de exemplu ale contabilității (server/date-exemplu.js): doar administratorul platformei le pune și le șterge
+  const ROL_EX = { director: 'Director', profesor: 'Profesor', secretariat: 'Secretariat', contabilitate: 'Contabilitate', proiect: 'Personal proiect' };
+  const incarcaExemplu = () =>
+    formModal({
+      title: '📚 Încarcă date de exemplu (contabilitate)',
+      submitLabel: '📚 Încarcă datele de exemplu',
+      intro: h('div', {},
+        h('p', {}, 'Punem în școală date inventate, ca să se vadă cum arată fluxul în 🕐 Plata cu ora, 🧾 ALOP și CFP, 📑 Bugetul și CAB, 💸 Plăți (OPME), 📅 Forexebug, 💶 Salarii (EduSAL), 📊 Rapoarte și 🗄️ Documentele biroului.'),
+        h('p', { class: 'muted small' }, 'Furnizorii, facturile și codurile scriu „exemplu” / „EXEMPLU-…”. Pe aceste pagini școala vede banda „📚 Aici sunt date de exemplu”. Nu se fac conturi noi; un modul în care școala are deja date proprii se sare. Le scoateți oricând cu „🗑️ Șterge datele de exemplu”: pleacă doar ele.')),
+      fields: [
+        { name: 'user_id', label: 'În numele cui apar aprobările (directorul)', type: 'select', options: (ex?.membri || []).map((m) => [String(m.id), `${m.name} (${ROL_EX[m.role] || m.role})`]), value: String(ex?.membri?.[0]?.id || '') },
+      ],
+      onSubmit: async (v, m) => {
+        const r = await api.post(`/platform/orgs/${o.id}/date-exemplu`, { user_id: Number(v.user_id) || null });
+        m.close();
+        uitaExemplu(o.id);
+        toast(`Am pus datele de exemplu în: ${r.puse.map((x) => x.nume).join(', ')}.${r.sarite.length ? ` Sărite (școala avea deja date): ${r.sarite.map((x) => x.nume).join(', ')}.` : ''}`);
+        reload();
+      },
+    });
+  const stergeExemplu = async () => {
+    if (!(await confirmModal({ title: 'Ștergeți datele de exemplu?', message: 'Pleacă doar datele de exemplu puse de noi (cu tot ce s-a făcut pe ele, de ex. un pas pe un dosar de exemplu). Ce a trecut școala rămâne.', confirmLabel: '🗑️ Șterge', danger: true }))) return;
+    const r = await api.del(`/platform/orgs/${o.id}/date-exemplu`);
+    uitaExemplu(o.id);
+    toast(`Datele de exemplu au fost șterse (${fmtNum(r.sterse)} rânduri).`);
+    reload();
+  };
+  const cardExemplu = ex
+    ? card(
+      '📚 Date de exemplu (contabilitate)',
+      ex.are
+        ? h('div', {},
+          h('p', {}, h('b', {}, 'Școala are date de exemplu'), ` (${fmtNum(ex.randuri)} rânduri, puse ${fmtDateTime(ex.incarcat_la)}) în: ${ex.module.map((x) => x.nume).join(', ') || '—'}.`),
+          h('p', { class: 'muted small' }, 'Pe paginile acestor module, școala vede banda „📚 Aici sunt date de exemplu, ca să vedeți cum arată fluxul. Le șterge administratorul platformei.”'))
+        : h('p', { class: 'muted' }, 'Pentru o școală care vrea să vadă cum arată fluxul contabilității (plata cu ora, ALOP și CFP, bugetul și CAB, plățile, Forexebug, salariile, rapoartele): punem date inventate, marcate „exemplu”, și le scoatem când nu mai trebuie.'),
+      [ex.are
+        ? h('button', { class: 'btn btn-danger btn-sm', onclick: stergeExemplu }, '🗑️ Șterge datele de exemplu')
+        : h('button', { class: 'btn btn-sm', onclick: incarcaExemplu, disabled: !ex.membri.length, title: ex.membri.length ? null : 'Adăugați întâi directorul școlii' }, '📚 Încarcă date de exemplu (contabilitate)')],
+    )
+    : null;
+
   const st = o.license;
   return h(
     'div',
@@ -631,6 +673,7 @@ export async function orgDetail({ params, refresh }) {
         ),
       ),
     ),
+    cardExemplu,
     o.notes ? card('Observații interne', h('p', { style: { whiteSpace: 'pre-wrap' } }, o.notes)) : null,
   );
 }

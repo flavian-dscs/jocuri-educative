@@ -38,6 +38,7 @@ import { invitaPagina, invitatiePagina } from './views/invita.js';
 import { inscrierePagina, alaturaPagina, confirmaPagina, configScoli } from './views/inscriere-scoala.js';
 import { scoliGratuitePagina } from './views/scoli-gratuite.js';
 import { asistentIntrebariPagina } from './views/asistent-intrebari.js';
+import { bandaExemplu } from './date-exemplu.js';
 import { leagaDescarcarile } from './descarca.js';
 import { cereriPrimiiPagina } from './views/primii-admin.js';
 import { sunetePornite, comutaSunete } from './sunete.js';
@@ -520,7 +521,7 @@ function layout(main, path, routeOrgId) {
   );
   sidebar.addEventListener('click', (e) => e.target.closest('a') && sidebar.classList.remove('open'));
   const toggle = h('button', { class: 'btn menu-toggle', onclick: () => sidebar.classList.toggle('open') }, '☰ Meniu');
-  return h('div', { class: `layout ${meniuMic() ? 'meniu-mic' : ''}` }, sidebar, h('div', { class: 'coloana-main' }, h('div', { class: 'topbar-mobile' }, toggle, h('a', { href: '/', 'data-link': '', class: 'logo-mobil' }, h('img', { src: '/img/logo/skoolplay-text.webp', alt: 'sKOOLplay' }))), baraSus(path), fileGrup(grupuri.find((g) => g.aici)), main));
+  return h('div', { class: `layout ${meniuMic() ? 'meniu-mic' : ''}` }, sidebar, h('div', { class: 'coloana-main' }, h('div', { class: 'topbar-mobile' }, toggle, h('a', { href: '/', 'data-link': '', class: 'logo-mobil' }, h('img', { src: '/img/logo/skoolplay-text.webp', alt: 'sKOOLplay' }))), baraSus(path), fileGrup(grupuri.find((g) => g.aici)), bandaExemplu(path), main));
 }
 
 // ---------- Grupurile din meniu: 🗂️ Biroul școlii și 💼 Contabilitate ----------

@@ -120,6 +120,9 @@ function createApp() {
   app.use('/api', utilizare.prof); // timpul activ al profesorilor (doar cât se atinge ecranul)
   app.use('/api/platform', utilizare.admin);
   app.use('/api/platform', require('./routes/primii-cereri').admin); // 🎯 Cereri PRIMII: modelele trimise de școli, documentele gata
+  const exemplu = require('./date-exemplu');
+  app.use('/api/platform', exemplu.admin); // 📚 datele de exemplu ale contabilității într-o școală (le pune și le șterge administratorul)
+  app.use('/api', exemplu.scoala); // are școala date de exemplu? (banda de pe paginile contabilității)
   app.use('/api/platform', require('./routes/platform'));
   app.use('/api/orgs', require('./routes/orgs'));
   app.use('/api/familie', require('./routes/familie').router); // aplicația pentru familii (cont de părinte)

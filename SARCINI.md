@@ -92,6 +92,13 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
     la butonul „🤖 Generează cu AI (în curând)” din 🎯 Cereri PRIMII). De făcut: citirea PDF/Word/Excel, cererea către
     API, fișierul rezultat (Word/Excel) pus ca ciornă pentru verificarea noastră, apoi „⬆️ Încarcă documentul gata”.
     Pentru școli rămâne blocat până hotărăște Flavian; de hotărât și costul pe cerere și o notificare (email) la cerere nouă.
+- [x] **Date în modulele de contabilitate, ca să se înțeleagă fluxul** (Flavian: „la plata cu oră, ALOP, CFP, buget e
+  gol; bagă-mi niște date”). Făcut (v129): administratorul platformei, din fișa școlii, pune și șterge **date de exemplu**
+  (aceleași ca în demo, marcate „exemplu” / „EXEMPLU-…”), cu banda „📚 Aici sunt date de exemplu…” pe cele 8 pagini.
+  Decizii: doar administratorul platformei (școala nu are buton); fără conturi noi (pașii apar în numele directorului,
+  al contabilului sau al secretarei, dacă școala îi are); nu se ating pontajul, echipa PRIMII și setarea CFP; un modul cu
+  date proprii se sare; ștergerea scoate exact rândurile puse (`date_exemplu`). De făcut pe live: „📚 Încarcă date de
+  exemplu (contabilitate)” în fișa școlii lui Flavian, după publicare.
 
 Publicarea pe live: **o dată, la finalul zilei**, nu după fiecare modul (Flavian, 23 dec.). Până atunci, versiunile
 se adună pe branch.

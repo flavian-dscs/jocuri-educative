@@ -185,6 +185,7 @@ export default [
       'Plata propriu-zisă se face tot prin Trezorerie.',
       'O cheltuială pe un proiect (de exemplu, PRIMII) se leagă de proiect la propunere (câmpul „Proiectul”) sau, din „Deschide”, cu **„🎯 Proiectul”**. Apare apoi în **📊 Rapoarte**, pe proiect.',
       'Profesorii și personalul de proiect nu au acces.',
+      'Pagina e goală și vreți să vedeți întâi cum arată fluxul? Cereți **date de exemplu**: le pune și le șterge administratorul platformei (vedeți „Ce sunt datele de exemplu din Contabilitate și cum scap de ele?”).',
     ],
   },
   {
@@ -234,6 +235,7 @@ export default [
       'O propunere de angajare peste disponibil primește un avertisment, iar viza CFP pe ea nu se poate da până nu se suplimentează creditele.',
       'Articolele folosite în ALOP fără buget introdus apar cu „neintrodus”: la ele disponibilul nu se verifică.',
       '**„⬇️ Bugetul și angajamentele”** descarcă situația pentru Excel. E un tabel de lucru, nu un fișier de import în CAB.',
+      'Cu banda „📚 Aici sunt date de exemplu” sus, bugetul și codurile „EXEMPLU-…” sunt inventate: le șterge administratorul platformei.',
     ],
   },
   {
@@ -389,6 +391,26 @@ export default [
       'Documentele proiectului apar pe categorii (titlul, fișierul, data); se deschid din **📁 Documente**.',
       'Fiecare vede doar ce vede și pe pagina de unde vin datele: cheltuielile, directorul, secretariatul și contabilitatea; coordonatorul și responsabilul financiar PRIMII văd pontajul și documentele.',
       'Raportul e intern, de lucru: nu înlocuiește raportările oficiale.',
+    ],
+  },
+  {
+    id: 'birou-date-exemplu',
+    titlu: 'Ce sunt datele de exemplu din Contabilitate și cum scap de ele?',
+    roluri: ['director', 'secretariat', 'contabilitate'],
+    pagini: ['/scoala/:orgId/plata-cu-ora', '/scoala/:orgId/alop', '/scoala/:orgId/cab', '/scoala/:orgId/opme', '/scoala/:orgId/forexebug', '/scoala/:orgId/salarii', '/scoala/:orgId/rapoarte', '/scoala/:orgId/documente-birou'],
+    cuvinte: 'date de exemplu exemplu demo proba gol nu e nimic cum arata fluxul flux invat contabilitate sterg banda galbena administrator platforma',
+    pasi: [
+      'Dacă paginile din **💼 Contabilitate** sunt goale și vreți să vedeți cum arată fluxul, cereți echipei sKOOLplay **date de exemplu** pentru școala dumneavoastră.',
+      'Administratorul platformei le pune din fișa școlii (Platformă → **🏫 Școli** → școala → **„📚 Încarcă date de exemplu (contabilitate)”**). Alege și în numele cui apar aprobările (de obicei, directorul).',
+      'Pe paginile **🕐 Plata cu ora**, **🧾 ALOP și CFP**, **📑 Bugetul și CAB**, **💸 Plăți (OPME)**, **📅 Forexebug**, **💶 Salarii (EduSAL)**, **📊 Rapoarte** și **🗄️ Documentele biroului** apare sus banda galbenă „📚 Aici sunt date de exemplu, ca să vedeți cum arată fluxul. Le șterge administratorul platformei.”',
+      'Când nu mai aveți nevoie de ele, cereți ștergerea: administratorul apasă **„🗑️ Șterge datele de exemplu”** și banda dispare.',
+    ],
+    note: [
+      'Totul e inventat și scrie „exemplu”: dosare ALOP în toate stările (cu vize CFP și un refuz), furnizori ca „Papetăria Exemplu SRL”, facturi „(exemplu)”, coduri CAB „EXEMPLU-…”, conturi și IBAN-uri cu „EXEMPLU”, formularele Forexebug cu depuneri (una respinsă, una întârziată), un lot de plăți, ore plătite cu ora pe două luni, variabile și state de salarii (numele scriu „(exemplu)”) și câteva documente de probă.',
+      'La plata cu ora și la salarii apar profesorii școlii; dacă școala nu are destui, apar „Profesor Exemplu 1”, „Profesor Asociat Exemplu”. Nu se fac conturi noi, iar pontajul, echipa PRIMII și setările școlii (de exemplu, persoana cu CFP) nu se ating.',
+      'Un modul în care școala avea deja date proprii se sare: nu punem exemple peste datele dumneavoastră.',
+      'Puteți încerca pe ele orice pas (o viză, o aprobare, o plată). La ștergere pleacă doar datele de exemplu (și ce s-a făcut pe ele); ce ați trecut dumneavoastră rămâne.',
+      'Nu trimiteți nimic din ele mai departe (state, exporturi): nu sunt date reale.',
     ],
   },
   {
