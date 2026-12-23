@@ -126,6 +126,13 @@ aplicația.”
 - Da, dacă predă: e învățătorul/dirigintele unei clase sau e trecut ca profesor la o clasă.
 - Pagina „Profesori și personal” arată câte locuri de profesor sunt ocupate din câte permite licența.
 
+### Unde găsesc prezentarea publică a platformei? (v127)
+- Pagina **Despre sKOOLplay** (`/despre`), cu linkul jos pe pagina de intrare.
+- Se poate trimite colegilor sau directorului: spune ce face platforma pentru învățători, școli, PRIMII și familii.
+- Se poate deschide fără cont.
+- Motoarele de căutare găsesc paginile publice prin `robots.txt` și `sitemap.xml`. Aplicația din spatele contului nu se
+  indexează.
+
 ## Ordinea de lucru propusă
 
 1. Pagina „📘 Manualul aplicației”:
