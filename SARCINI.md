@@ -303,7 +303,7 @@ Tot ce a cerut Flavian și nu e încă gata. Ordinea e cea confirmată; ce e „
 - [ ] Limita de 10 minute pe zi pornită la lansare (vezi mai jos).
 - [ ] Cufărul cu jocuri închis iar (deschidere treptată) la lansare (vezi mai jos).
 - [ ] Testarea cu clase înainte de publicul larg.
-- [ ] Aplicațiile din magazine: build iOS, cheile doar în GitHub Secrets (butonul Înapoi pe Android: gata).
+- [x] Aplicațiile din magazine: build iOS automat cu urcare în TestFlight (merge din 17 dec.), AAB semnat și urcare automată în Google Play (testare internă) când sunt cheile în GitHub Secrets (butonul Înapoi pe Android: gata). De făcut de Flavian: cheile Android în Secrets (vezi `aplicatie/README.md`).
 - [x] Părintele cu contul lui, de pe telefonul lui (duel live părinte–copil): gata, vezi „Joacă acasă fără echipe”.
 
 ## La lansare (când spunem „gata, publicăm pe live”)
@@ -435,7 +435,7 @@ Ce mai presupune:
 - [x] Butonul „Înapoi” de pe Android (23 dec., `public/js/nativ.js`): închide întâi fereastra/panoul deschis, apoi apasă
   butonul de întoarcere al ecranului („← …”, „🏠 Acasă”), apoi pagina de dinainte; pe primul ecran trimite aplicația în fundal.
   Merge fără versiune nouă în magazin (pluginul @capacitor/app e deja în aplicație). De încercat pe o tabletă reală.
-- [ ] Build-ul iOS automat (CI) și cheile pentru App Store / Google Play puse doar în GitHub Secrets.
+- [x] Build-ul iOS automat (CI) și cheile pentru App Store / Google Play puse doar în GitHub Secrets. iOS: TestFlight merge. Android: semnarea nu rula deloc (condiția citea o variabilă încă nedefinită, reparat); urcarea în Google Play e gata, așteaptă cheile: `ANDROID_KEYSTORE_BASE64`, `ANDROID_KEYSTORE_PASSWORD`, `ANDROID_KEY_ALIAS`, `ANDROID_KEY_PASSWORD`, `GOOGLE_PLAY_SERVICE_ACCOUNT_JSON`.
 
 ## Testare pe ecrane: verificăm mereu și telefoanele pliabile (cerut de Flavian, 23 dec.)
 
