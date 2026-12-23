@@ -272,7 +272,9 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
   literele rare cu numele lor (chiu, dublu ve, ics, i grec). Nu se schimbă: cuvintele de o literă („a”, „o”, „e”),
   numeralele romane („clasa I”, „secolul X”), litera clasei („clasa I B”), unitățile („5 m”), prescurtările („T. rex”,
   „P.S.”) și lecțiile de limbi străine. Afișarea rămâne aceeași; doar vocea primește litera scrisă cum se spune
-  (`public/js/litere-rostite.mjs`). Vocile se refac pe rând; până atunci se aude înregistrarea de dinainte.
+  (`public/js/litere-rostite.mjs`). „B b” de pe tablă se spune „bâ mare, bâ mic”, iar semnele de calcul în cuvinte
+  („ori”, „minus”, „împărțit la”; scorul „2 - 1” → „2 la 1”). Lecțiile de litere CP și clasa I au vocile noi (23 de
+  lecții, 23 dec.); celelalte se refac pe rând, iar până atunci se aude înregistrarea de dinainte.
 - **📚 Kooli știe tot conținutul platformei**, cu cifrele exacte numărate din datele ei: câte lecții sunt pe fiecare clasă
   și disciplină (de exemplu 46 de lecții de matematică la clasa a IV-a, toate cu Aprofundată și Completă), titlurile lor,
   câte întrebări are banca, jocurile de la clasă și de acasă, poveștile, cărțile, muzeul, meseriile și celelalte; știe pe
