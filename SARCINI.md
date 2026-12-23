@@ -6,16 +6,23 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
 Publicarea pe live: **o dată, la finalul zilei**, nu după fiecare modul (Flavian, 23 dec.). Până atunci, versiunile
 se adună pe branch.
 
-1. Planul discuției cu contabilul: e rapid și deblochează întâlnirea (PCO e deja gata de arătat).
-2. ALOP + CFP (pornit).
-3. Analiza celor șase firme de contabilitate bugetară.
-4. Manualul aplicației în platformă (prioritate foarte mare).
-5. Lecțiile materiilor opționale.
-6. „Știai că?”.
-7. Muzeul meu.
-8. Benzile desenate „Kooli Fulger”.
-9. Școala de șah (cea mai avansată, deci cea mai puțin urgentă).
-După ALOP + CFP: CAB → OPME → Forexebug → EduSAL (în ordinea modulului Contabilitate).
+**Regula lui Flavian (23 dec.): le facem pe toate, în ordinea de mai jos, una după alta, fără oprire, până la ultima.**
+Ce cere Flavian pe parcurs se notează aici, la locul potrivit, și apoi se continuă lista.
+
+1. ✅ Planul discuției cu contabilul.
+2. ✅ ALOP + CFP.
+3. ✅ Analiza celor șase firme de contabilitate bugetară.
+4. Manualul aplicației în platformă (prioritate foarte mare):
+   - ✅ pagina, căutarea, „❔ Cum fac?”, Kooli din manual;
+   - ✅ „👉 Arată-mi” (+ verificarea pe toate articolele și repararea pașilor care nu găsesc butonul);
+   - ⏳ ghidul de pornire pentru profesor, refăcut (cerut pe 23 dec.: lecțiile, jocurile, ce e interesant);
+   - clipurile cu vocea lui Kooli: când sunt credite de voce (reînnoire 18 ian. 2027).
+5. Lecțiile materiilor opționale (P5; 13 discipline, ~370 de lecții, programele în `curriculum/optionale/`).
+6. „Știai că?” (P6).
+7. Muzeul meu (P7; sălile, sunetele și pozele dinozaurilor sunt gata; pozele celor 84 de exponate vin de la Flavian).
+8. Benzile desenate „Kooli Fulger” (P8).
+9. Școala de șah (P9).
+10. Contabilitate: CAB → OPME → Forexebug → EduSAL.
 
 ## 📘 Manualul aplicației (ghidul profesorului): PRIORITATE FOARTE MARE (cerut pe 23 decembrie 2026)
 
@@ -36,7 +43,8 @@ Planul complet e în `docs/manual-aplicatie.md`, iar regula permanentă e în `C
 - [ ] **Ghidul de pornire pentru profesor, refăcut** (cerut de Flavian, 23 dec.): cel de acum arată doar meniul și nu-i
   place deloc. Noul tur trebuie să arate ce e interesant pentru profesor: lecțiile animate (deschide una),
   jocurile la tablă (cum pornește un joc cu clasa), „Ce facem azi”, temele pentru acasă, poveștile și cărțile,
-  steluțele/mascota clasei, rapoartele. Se face după „Arată-mi”, cu același mecanism (luminează și se apasă).
+  steluțele/mascota clasei, rapoartele. Se face imediat după „Arată-mi”, înainte de P5, cu același mecanism
+  (luminează și se apasă).
 - [ ] Clipurile (Playwright pe școala demo + vocea lui Kooli), refăcute automat la schimbări.
 - [x] Testul `test/manual.test.js` (fiecare pagină din meniu are articol; articolele trimit doar spre pagini existente).
 - [ ] „Ce e nou” la fiecare publicare: `docs/manual-aplicatie.md` + `NOUTATI` din `public/js/manual/index.js`.
