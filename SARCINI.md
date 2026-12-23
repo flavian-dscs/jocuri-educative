@@ -56,7 +56,10 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
     - [x] Restul literelor, în încă două lecții (Flavian: „fă toate task-urile”): `cp-desenam-litere-mana-2` (c, t, d, l, b,
       h, k, f, L l, D d) și `cp-desenam-litere-mana-3` (r, s, v, p, g, j, z, ă, â, î, ș, ț).
     - [ ] Vocile celor trei lecții (Bipo, după 18 ian.): `node scripts/voci-lectie.mjs genereaza --lectie <id>`.
-- [ ] **🏛️ Muzeul: cel puțin 200 de exponate în fiecare sală** (acum 8 săli, 124 de exponate în total). Doar lucruri
+- [x] **🏛️ Muzeul: cel puțin 200 de exponate în fiecare sală** (gata în v129: 1.623 în total; dinozauri 211, celelalte
+  200–204; exponatele fără desen apar cu emoji, lista desenelor e `public/img/muzeu/imagini.json`).
+  - [ ] Ilustrațiile exponatelor noi (~1.500): prompt în `docs/prompt-muzeu-sali.md`, după decizia lui Flavian.
+  - [ ] Vocea lui Kooli pentru faptele noi, după 18 ian. (credite). (Înainte: 8 săli, 124 de exponate.) Doar lucruri
   reale, verificabile (la dinozauri doar specii care au existat; unde nu sunt destule reale, nu inventăm). Textele pentru
   copii, ca cele de acum; vocea lui Kooli pentru exponatele noi după 18 ian. (credite).
 - [x] **Kooli știe tot despre platformă** (v129): lecții (câte, pe clase și materii), jocuri, întrebări, povești, meserii și

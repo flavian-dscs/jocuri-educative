@@ -206,6 +206,13 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
 ## Ce e nou
 
 ### v129 (încă nepublicată)
+- **🏛️ Muzeul meu: cel puțin 200 de exponate în fiecare sală** (Flavian: „200 de exponate reale în fiecare sală, nimic
+  inventat”). Dinozauri 211 specii (`public/js/dinozauri/specii.json`), Animalele lumii 200, Lumea plantelor 204,
+  Arheologia 200, Spațiul 204, Roci și cristale 201, Satul de demult 203, Invențiile 200 (`public/js/muzeu/*.json`):
+  1.623 în total (înainte 124). Ce nu era sigur a rămas afară (ex. Salina Praid, închisă în 2025; Caloianul; inventatori
+  români cu fapte nesigure). Ilustrațiile: `public/img/muzeu/imagini.json` (`node scripts/muzeu-imagini.mjs`) spune ce
+  desene există; restul exponatelor apar cu emoji (fără loc gol). Fosilele din România: „în Transilvania” (nu doar
+  Hațeg). Vocea faptelor noi: după 18 ian. (credite).
 - **📚 Date de exemplu în Contabilitate (școli adevărate).** Flavian, pe live, în școala lui: „🕐 Plata cu ora, ALOP,
   CFP, bugetul sunt goale, totul e gol; pune niște date, ca să înțeleg ce documente merg unde”. Pe live nu există școala
   demo (`SEED_DEMO=0`). Acum administratorul platformei, în fișa școlii (🏫 Școli → școala), are cardul **„📚 Date de
