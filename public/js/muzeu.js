@@ -150,9 +150,16 @@ const CSS = `
 let stil = false;
 const puneStil = () => stil || ((stil = true), document.head.append(Object.assign(document.createElement('style'), { textContent: CSS })));
 
+// ilustrațiile care există (scripts/muzeu-imagini.mjs): exponatele fără ilustrație apar cu emoji-ul lor
+let IMAGINI = null;
+const imagini = () => (IMAGINI ??= fetch('/img/muzeu/imagini.json').then((r) => (r.ok ? r.json() : {})).catch(() => ({}))
+  .then((d) => Object.fromEntries(Object.entries(d).map(([sala, l]) => [sala, new Set(l)]))));
+const areImagine = (im, sala, id) => im[sala]?.has(id);
+
 let DATE = null;
 async function specii() {
-  DATE ??= fetch('/js/dinozauri/specii.json').then((r) => r.json()).then((d) => d.specii.map((sp) => ({ img: `/img/muzeu/dinozauri/${sp.id}.webp`, ...sp })));
+  DATE ??= Promise.all([fetch('/js/dinozauri/specii.json').then((r) => r.json()), imagini()])
+    .then(([d, im]) => d.specii.map((sp) => ({ img: areImagine(im, 'dinozauri', sp.id) ? `/img/muzeu/dinozauri/${sp.id}.webp` : null, ...sp })));
   return DATE;
 }
 
@@ -247,7 +254,7 @@ function intrebariExponat(sp, toate, grade) {
   pune(sp.dinozaur ? `Cu ce se apăra sau vâna ${n}?` : `Ce avea special ${n}?`, sp.arma, alte.map((x) => x.arma), `${n}: ${sp.arma}.`);
   pune(`Era ${n} un dinozaur?`, sp.dinozaur ? 'Da' : 'Nu', [sp.dinozaur ? 'Nu' : 'Da'], sp.dinozaur ? `Da, ${n} era un dinozaur.` : `Nu! ${n} a trăit în vremea dinozaurilor, dar nu era dinozaur.`);
   pune(`A trăit ${n} în același timp cu oamenii?`, 'Nu, cu mult înainte', ['Da, acum 100 de ani', 'Da, trăiește și azi'], `${n} a trăit ${vechime(sp)}. Oamenii au apărut mult mai târziu.`);
-  if (sp.din_romania) pune(`Unde au fost găsite fosilele lui ${n}?`, 'în România', ['pe Lună', 'în Australia', 'în America de Sud'], `${n} a trăit în Țara Hațegului, în România de azi.`);
+  if (sp.din_romania) pune(`Unde au fost găsite fosilele lui ${n}?`, 'în România', ['pe Lună', 'în Australia', 'în America de Sud'], `Fosilele lui ${n} au fost găsite în Transilvania, în România de azi.`);
   if (grade >= 2) {
     pune(`În ce perioadă a trăit ${n}?`, sp.perioada, ['Triasic', 'Jurasic', 'Cretacic'], `${n} a trăit în ${sp.perioada}, ${vechime(sp)}.`);
     if (!sp.din_romania) pune(`Pe ce continent au fost găsite fosilele lui ${n}?`, sp.continent[0], CONTINENTE.filter((x) => !sp.continent.includes(x)), `Fosilele lui ${n} au fost găsite în ${sp.continent.join(', ')}.`);
@@ -363,7 +370,7 @@ function fisa(c, u, sp, toate) {
     sp.greutate_kg ? ['⚖️ Greutate', `cam ${textGreutate(sp.greutate_kg)} · ${catGreutate(sp.greutate_kg)}`] : null,
     [`${HRANA_EM[sp.hrana]} Ce mânca`, HRANA[sp.hrana]],
     ['🕰️ Când a trăit', `${vechime(sp)} (${sp.perioada})`],
-    ['🌍 Unde', sp.din_romania ? 'în România, în Țara Hațegului' : sp.continent.join(', ')],
+    ['🌍 Unde', sp.din_romania ? 'în România, în Transilvania' : sp.continent.join(', ')],
     ['🛡️ Arma lui', sp.arma],
     ['⭐ Superputerea', sp.superputere],
   ].filter(Boolean);
@@ -436,7 +443,8 @@ function rezultat(c, u, sp, toate, bune, total, r) {
 const SALI_DATE = new Map();
 const dateSala = (id) => {
   // fiecare exponat are ilustrația lui (640×640, webp), în public/img/muzeu/<sala>/<exponat>.webp; emoji-ul rămâne de rezervă
-  if (!SALI_DATE.has(id)) SALI_DATE.set(id, fetch(`/js/muzeu/${id}.json`).then((r) => r.json()).then((d) => ({ ...d, exponate: d.exponate.map((x) => ({ img: `/img/muzeu/${id}/${x.id}.webp`, ...x })) })));
+  if (!SALI_DATE.has(id)) SALI_DATE.set(id, Promise.all([fetch(`/js/muzeu/${id}.json`).then((r) => r.json()), imagini()])
+    .then(([d, im]) => ({ ...d, exponate: d.exponate.map((x) => ({ img: areImagine(im, id, x.id) ? `/img/muzeu/${id}/${x.id}.webp` : null, ...x })) })));
   return SALI_DATE.get(id);
 };
 const filtruSala = {};

@@ -128,16 +128,24 @@ test('o sală nouă: exponatul intră în vitrină și abțibildul sălii', asyn
   }
 });
 
-test('fiecare exponat din sălile noi are ilustrația lui (webp mic, 640 px)', () => {
+test('ilustrațiile muzeului: lista e la zi, fișierele sunt mici, exponatele fără ilustrație au emoji', () => {
   const fs = require('node:fs');
   const path = require('node:path');
+  const { execFileSync } = require('node:child_process');
+  execFileSync(process.execPath, [path.join(__dirname, '../scripts/muzeu-imagini.mjs'), '--verifica']);
+  const im = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'public', 'img', 'muzeu', 'imagini.json'), 'utf8'));
   const { SALI } = require('../server/muzeu');
-  for (const s of SALI.filter((x) => x.id !== 'dinozauri')) {
-    const d = require(`../public/js/${s.fisier}`);
-    for (const x of d.exponate) {
-      const f = path.join(__dirname, '..', 'public', 'img', 'muzeu', s.id, `${x.id}.webp`);
-      assert.ok(fs.existsSync(f), `lipsește ${s.id}/${x.id}.webp`);
-      assert.ok(fs.statSync(f).size < 250_000, `${s.id}/${x.id}.webp e prea mare`);
+  for (const s of SALI) {
+    const are = new Set(im[s.id] || []);
+    const lista = s.id === 'dinozauri' ? require(`../public/js/${s.fisier}`).specii : require(`../public/js/${s.fisier}`).exponate;
+    // cele dintâi exponate ale fiecărei săli au ilustrație (cele noi o primesc când le desenăm)
+    assert.ok(lista.slice(0, 12).every((x) => are.has(x.id)), `${s.id}: primele exponate au ilustrație`);
+    for (const x of lista) {
+      if (are.has(x.id)) {
+        const f = path.join(__dirname, '..', 'public', 'img', 'muzeu', s.id, `${x.id}.webp`);
+        assert.ok(fs.statSync(f).size < 250_000, `${s.id}/${x.id}.webp e prea mare`);
+      } else if (s.id !== 'dinozauri') assert.ok(x.emoji, `${s.id}/${x.id}: fără ilustrație, are nevoie de emoji`);
+      else assert.ok(x.grup, `dinozauri/${x.id}: fără ilustrație, emoji-ul vine din grup`);
     }
   }
 });

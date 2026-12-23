@@ -63,12 +63,19 @@ function caiDinamice(cale) {
     return Object.entries(EMOTII).flatMap(([n, st]) => st.map((s) => `/img/mascote/emotii/${n}-${s}.webp`));
   }
   if (/^\/img\/mascote\/\$\{/.test(dupaImg)) return [...MASCOTE].flatMap((n) => [`/img/mascote/${n}-192.webp`, `/img/mascote/${n}-512.webp`]);
+  // muzeul cere doar ilustrațiile din public/img/muzeu/imagini.json (celelalte exponate au emoji)
+  const imaginiMuzeu = () => JSON.parse(citeste('img/muzeu/imagini.json'));
   if (dupaImg === '/img/muzeu/dinozauri/${sp.id}.webp') {
-    return JSON.parse(citeste('js/dinozauri/specii.json')).specii.map((s) => `/img/muzeu/dinozauri/${s.id}.webp`);
+    const are = new Set(imaginiMuzeu().dinozauri || []);
+    return JSON.parse(citeste('js/dinozauri/specii.json')).specii.filter((s) => are.has(s.id)).map((s) => `/img/muzeu/dinozauri/${s.id}.webp`);
   }
   if (dupaImg === '/img/muzeu/${id}/${x.id}.webp') {
-    return fs.readdirSync(path.join(PUBLIC, 'js/muzeu')).filter((f) => f.endsWith('.json')).flatMap((f) =>
-      JSON.parse(citeste(`js/muzeu/${f}`)).exponate.map((x) => `/img/muzeu/${f.replace('.json', '')}/${x.id}.webp`));
+    const im = imaginiMuzeu();
+    return fs.readdirSync(path.join(PUBLIC, 'js/muzeu')).filter((f) => f.endsWith('.json')).flatMap((f) => {
+      const sala = f.replace('.json', '');
+      const are = new Set(im[sala] || []);
+      return JSON.parse(citeste(`js/muzeu/${f}`)).exponate.filter((x) => are.has(x.id)).map((x) => `/img/muzeu/${sala}/${x.id}.webp`);
+    });
   }
   if (dupaImg.startsWith('/img/povesti/dragoni/${')) {
     const sursa = citeste('js/povesti-familie.js');
