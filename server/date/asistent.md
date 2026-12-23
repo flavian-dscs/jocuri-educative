@@ -56,7 +56,7 @@ Pe pagina de autentificare, apăsați „Am uitat parola” și scrieți emailul
 Verificați dosarele Spam, Promoții sau Actualizări. Dacă tot nu apare, din pagina școlii puteți cere din nou emailul de confirmare, sau ne scrieți la contact@digitalitysmart.ro.
 
 ## Pe ce dispozitive merge
-Pe calculator, tabla interactivă, tabletă și telefon, în browser (Chrome, Edge, Safari, Firefox), fără instalare. Se poate adăuga și pe ecranul telefonului ca aplicație. Pe telefoanele pliabile, deschideți ecranul mare pentru lecții. Multe lecții și jocuri merg și fără internet după ce au fost deschise o dată.
+Pe calculator, tabla interactivă, tabletă și telefon, în browser (Chrome, Edge, Safari, Firefox), fără instalare. Se poate adăuga și pe ecranul telefonului ca aplicație. Pe telefoanele pliabile, deschideți ecranul mare pentru lecții. Multe lecții și jocuri merg și fără internet după ce au fost deschise o dată. În aplicația sKOOLplay de pe Android, butonul „Înapoi” al telefonului închide întâi fereastra deschisă, apoi duce la ecranul de dinainte; pe primul ecran trimite aplicația în fundal, nu o închide.
 
 ## Generarea întrebărilor cu AI
 Învățătorii pot genera întrebări noi cu „✨ Generează cu AI”, în pagina cu întrebările profesorului. Rezultatul e o ciornă: învățătorul o verifică și o modifică înainte să o salveze.

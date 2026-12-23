@@ -167,6 +167,8 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
   poveștile citite și în asistent apare poza lui Kooli, nu 🤖. O imagine care nu se încarcă (fără internet) nu mai arată „X”:
   pozele personajelor trec pe rezerva lor (în final poza lui Kooli, păstrată și offline), celelalte se ascund. Testul
   `test/imagini.test.js` pică dacă o cale de imagine trimite la un fișier lipsă sau dacă 🤖 apare lângă Kooli.
+- **📱 Butonul „Înapoi” pe Android (aplicația pentru familii)**: închide fereastra deschisă, apoi duce la ecranul de
+  dinainte; pe primul ecran trimite aplicația în fundal, nu o închide.
 - **⚽ Opționalele de sport (lecții animate)**: Ora de fotbal (CP–IV), Minibaschet și Minihandbal (III–IV), Viitorii
   olimpioni (IV): 127 de lecții după programele opționalelor (reguli, mișcarea explicată, siguranță, fair-play), cu bănci de
   întrebări pe trei niveluri. Se aleg ca orice lecție opțională, din lista lecțiilor clasei.

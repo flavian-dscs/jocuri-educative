@@ -277,7 +277,7 @@ Tot ce a cerut Flavian și nu e încă gata. Ordinea e cea confirmată; ce e „
 - [ ] Limita de 10 minute pe zi pornită la lansare (vezi mai jos).
 - [ ] Cufărul cu jocuri închis iar (deschidere treptată) la lansare (vezi mai jos).
 - [ ] Testarea cu clase înainte de publicul larg.
-- [ ] Aplicațiile din magazine: butonul Înapoi pe Android, build iOS, cheile doar în GitHub Secrets.
+- [ ] Aplicațiile din magazine: build iOS, cheile doar în GitHub Secrets (butonul Înapoi pe Android: gata).
 - [ ] Părintele cu contul lui, de pe telefonul lui (duel live părinte–copil).
 
 ## La lansare (când spunem „gata, publicăm pe live”)
@@ -408,7 +408,9 @@ Ce mai presupune:
 
 ## Aplicația de pe telefon / tabletă
 
-- [ ] Butonul „Înapoi” de pe Android: să închidă fereastra deschisă, nu toată aplicația.
+- [x] Butonul „Înapoi” de pe Android (23 dec., `public/js/nativ.js`): închide întâi fereastra/panoul deschis, apoi apasă
+  butonul de întoarcere al ecranului („← …”, „🏠 Acasă”), apoi pagina de dinainte; pe primul ecran trimite aplicația în fundal.
+  Merge fără versiune nouă în magazin (pluginul @capacitor/app e deja în aplicație). De încercat pe o tabletă reală.
 - [ ] Build-ul iOS automat (CI) și cheile pentru App Store / Google Play puse doar în GitHub Secrets.
 
 ## Testare pe ecrane: verificăm mereu și telefoanele pliabile (cerut de Flavian, 23 dec.)

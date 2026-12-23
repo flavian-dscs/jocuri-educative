@@ -31,6 +31,7 @@ export const NOUTATI = [
       '📅 **Forexebug**: calendarul raportărilor (ce e de depus și până când, ce e depus, validat sau respins, cu alerte pentru întârzieri) și reconcilierea plăților din ALOP cu cele raportate.',
       '💸 **Plăți (OPME)**: ordonanțările aprobate se adună în loturi, verificate (IBAN, CUI, contul de la Trezorerie, codul din CAB), cu borderou de tipărit; după plată, dosarele trec singure la „Plătit”.',
       'Kooli apare peste tot cu poza lui (și în jocurile copilăriei jucate acasă „cu Kooli”), iar o imagine care nu se încarcă nu mai lasă semnul de imagine ruptă.',
+      '📱 În aplicația de pe Android, butonul **„Înapoi”** al telefonului închide fereastra deschisă și duce la ecranul de dinainte, fără să închidă aplicația.',
       '⚽ **Opționalele de sport** pentru lecțiile animate: Ora de fotbal (CP–IV), Minibaschet și Minihandbal (III–IV), Viitorii olimpioni (IV), 127 de lecții cu reguli, mișcarea explicată, siguranță și fair-play, fiecare cu jocurile ei de întrebări.',
       '📑 **Bugetul și CAB**: creditele pe articole, cât a rămas disponibil (viza CFP nu trece peste el), codurile angajamentelor din CAB și ce mai e de înregistrat acolo.',
     ],
