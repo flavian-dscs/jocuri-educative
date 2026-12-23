@@ -3,6 +3,9 @@
 Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul lucrurilor de făcut.
 
 ## 🎯 Ordinea de lucru acum (stabilită cu Flavian, 23 decembrie 2026)
+Publicarea pe live: **o dată, la finalul zilei**, nu după fiecare modul (Flavian, 23 dec.). Până atunci, versiunile
+se adună pe branch.
+
 1. Planul discuției cu contabilul: e rapid și deblochează întâlnirea (PCO e deja gata de arătat).
 2. ALOP + CFP (pornit).
 3. Analiza celor șase firme de contabilitate bugetară.
