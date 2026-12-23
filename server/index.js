@@ -20,7 +20,7 @@ function fisiereOffline() {
       else {
         const url = '/' + path.relative(PUBLIC, p).split(path.sep).join('/');
         // fără voci (zeci de mii de mp3-uri, câțiva GB) și fără ce ține doar de aplicația familiei sau de teste
-        if (url === '/sw.js' || /\.(map|md|txt)$/.test(url) || /^\/(familie|parinte|tema|diploma|audio\/|js\/noapte\/|_)/.test(url) || url.startsWith('/img/icon-')) continue;
+        if (url === '/sw.js' || url === '/sitemap.xml' || url.startsWith('/profesori/') || /\.(map|md|txt)$/.test(url) || /^\/(familie|parinte|tema|diploma|audio\/|js\/noapte\/|_)/.test(url) || url.startsWith('/img/icon-')) continue;
         lista.push(url);
       }
     }
@@ -156,6 +156,8 @@ function createApp() {
   });
 
   app.use(express.static(PUBLIC, { extensions: ['html'], maxAge: '1h' }));
+  // Rutele publice inexistente răspund 404, nu pagina SPA a portalului (evită soft-404 în indexare).
+  app.get(/^\/profesori(?:\/.*)?$/, (_req, res) => res.status(404).type('text').send('Resursa nu există.'));
   // paginile fără cont: tema elevului și pagina părinților
   app.get(/^\/verifica\/[A-Za-z0-9-]{4,20}\/?$/, (_req, res) => res.sendFile(path.join(PUBLIC, 'verifica.html')));
   app.get(/^\/tema(\/[A-Za-z0-9-]{0,12})?\/?$/, (_req, res) => res.sendFile(path.join(PUBLIC, 'tema.html')));

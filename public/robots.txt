@@ -1,0 +1,17 @@
+# Pagini publice sKOOLplay: https://www.jocuri.dscs.ro/profesori/
+User-agent: *
+Disallow: /api/
+Disallow: /scoala/
+Disallow: /clasa/
+Disallow: /elev/
+Disallow: /platforma/
+Disallow: /autentificare
+Disallow: /schimba-parola
+Disallow: /profil
+Disallow: /parinte/
+Disallow: /tema/
+Disallow: /zi/
+Disallow: /familie?
+Disallow: /alatura-te/
+Disallow: /lectie-animata.html?
+Sitemap: https://www.jocuri.dscs.ro/sitemap.xml

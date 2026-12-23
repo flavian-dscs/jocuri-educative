@@ -20,6 +20,8 @@ self.addEventListener('fetch', (e) => {
   const req = e.request;
   const url = new URL(req.url);
   if (req.method !== 'GET' || url.origin !== location.origin || url.pathname.startsWith('/api/')) return;
+  // Zona publică are HTML independent: nu trebuie să înlocuiască niciodată index.html al portalului din cache.
+  if (url.pathname === '/profesori' || url.pathname.startsWith('/profesori/') || ['/robots.txt', '/sitemap.xml'].includes(url.pathname)) return;
   // paginile portalului au toate același index.html; tema și părinții au paginile lor
   const pagina = req.mode === 'navigate';
   // vocile (mp3): tot întâi rețeaua (Safari vrea răspunsuri pe bucăți la sunete), dar copia rămâne peste versiuni

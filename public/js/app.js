@@ -659,6 +659,7 @@ function loginPage() {
       h('div', { class: 'logo' }, sigla()),
       form,
       h('p', { style: { marginTop: '14px', textAlign: 'center' } }, h('a', { href: '#', onclick: (e) => (e.preventDefault(), root.replaceChildren(amUitatPage())) }, 'Am uitat parola')),
+      h('p', { style: { textAlign: 'center' } }, h('a', { href: '/profesori/' }, 'Descoperiți sKOOLplay și resursele gratuite pentru profesori')),
       // Conturile de aici sunt ale școlilor (create de director/administrator); părinții își fac singuri cont în aplicația pentru acasă.
       h('div', { class: 'auth-familie' },
         h('b', {}, '👨‍👩‍👧 Sunteți părinte?'),
