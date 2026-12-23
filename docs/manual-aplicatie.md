@@ -205,6 +205,17 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
 ## Ce e nou
 
 ### v129 (încă nepublicată)
+- **⬇️ Descărcările nu mai blochează aplicația.** Flavian: la „⬇️ Toate orele” (🕐 Plata cu ora) aplicația „a rămas
+  în gând” și au apărut „litere chinezești”. Butoanele erau linkuri simple (`<a href="/api/…csv" download>`): unde
+  `download` nu e respectat (aplicația instalată Capacitor, browserele încorporate), adresa se deschidea ca pagină peste
+  aplicație, fără întoarcere, iar Capacitor (pe Android) o trimite ca `text/html` cu scriptul lui injectat (CSV-ul apărea
+  ca text stricat). Acum toate linkurile `<a download>` spre `/api/` din aplicația școlii trec prin `public/js/descarca.js`:
+  fetch cu contul, butonul arată „⏳ Se pregătește fișierul…”, fișierul se salvează din octeții primiți (BOM-ul UTF-8
+  rămâne: diacriticele în Excel), eroarea serverului apare ca mesaj, iar după 60 s cererea se oprește. În aplicația
+  instalată: „Partajează” unde se poate, altfel un mesaj că fișierul se descarcă din browser. Statul „toate” are acum
+  numele `plata-cu-ora-AAAA-LL-toate.csv`. Serverul: exporturile se fac în 1–8 ms pe datele demo; la rapoarte, un interval
+  uriaș (1000–9999) e refuzat pe loc (înainte: 290 ms de calcul). Articol: `birou-pco-aprob`. Teste: `test/descarca.test.js`,
+  `test/pco.test.js`.
 - **✍️ Literele de mână în lecțiile despre litere.** Cerut de Flavian („le pui litere de tipar; ei trebuie să învețe
   întâi literele de mână: d mic de mână, D mare de mână, toate literele”). Fontul **Playwrite România** (OFL, după
   scrisul de școală din România, cu ș și ț cu virgulă; `public/css/fonturi/playwrite-ro-400.woff2`, 59 KB). Pe tablă,

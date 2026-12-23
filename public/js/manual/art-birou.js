@@ -160,6 +160,7 @@ export default [
       'Directorul și secretariatul pot trece ore pentru oricine: aleg persoana din „Treceți orele pentru”.',
       '**„+ Cadru didactic asociat”** adaugă o persoană fără cont în platformă. Nu ocupă loc în licență.',
       '**„⬇️ Toate orele”** descarcă și lunile neaprobate.',
+      'După clic, butonul arată **„⏳ Se pregătește fișierul…”** până vine fișierul (de obicei o clipă); pagina rămâne deschisă. Dacă apare o problemă sau serverul nu răspunde într-un minut, vedeți un mesaj și apăsați din nou. La fel la toate butoanele „⬇️” din 💼 Contabilitate și 🗂️ Biroul școlii.',
       'Sumele nu se calculează aici: tariful și plata se fac în EduSAL.',
     ],
   },

@@ -38,6 +38,7 @@ import { invitaPagina, invitatiePagina } from './views/invita.js';
 import { inscrierePagina, alaturaPagina, confirmaPagina, configScoli } from './views/inscriere-scoala.js';
 import { scoliGratuitePagina } from './views/scoli-gratuite.js';
 import { asistentIntrebariPagina } from './views/asistent-intrebari.js';
+import { leagaDescarcarile } from './descarca.js';
 import { cereriPrimiiPagina } from './views/primii-admin.js';
 import { sunetePornite, comutaSunete } from './sunete.js';
 import { pornesteGhid, ghidLaPrimaIntrare } from './ghid.js';
@@ -142,6 +143,8 @@ document.addEventListener('click', (e) => {
   e.preventDefault();
   navigate(a.getAttribute('href'));
 });
+// ⬇️ fișierele de la server (statele, exporturile pentru Excel, documentele) se cer cu fetch, nu prin navigare
+leagaDescarcarile();
 window.addEventListener('popstate', render);
 // un buton care cere ceva serverului și primește un refuz (de ex. „doar învățătorul clasei…”) nu tace: arătăm mesajul
 window.addEventListener('unhandledrejection', (e) => {

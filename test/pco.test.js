@@ -88,6 +88,38 @@ test('plata cu ora: ore, trimitere, aprobare, blocare, stat', async () => {
     assert.match(csv.body, /Victor Neagu/);
     assert.equal((await prof('GET', `/orgs/${org}/pco.csv?luna=${luna}`)).status, 403);
 
+    // statul se descarcă prin fetch (descarca.js): antetul dă tipul, numele (cu „-toate”) și BOM-ul pentru Excel
+    const brut = async (cookieDe, url) => {
+      const c = cookieDe ? await (async () => {
+        const r = await fetch(`${root}/api/auth/login`, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ email: cookieDe, password: 'demo1234' }) });
+        return r.headers.get('set-cookie').split(';')[0];
+      })() : '';
+      const t0 = Date.now();
+      const res = await fetch(root + '/api' + url, { headers: c ? { cookie: c } : {} });
+      return { res, octeti: Buffer.from(await res.arrayBuffer()), ms: Date.now() - t0 };
+    };
+    for (const [email, toate, nume] of [
+      ['contabil@scoala-demo.ro', false, `plata-cu-ora-${luna}.csv`],
+      ['director@scoala-demo.ro', true, `plata-cu-ora-${luna}-toate.csv`],
+      ['secretariat@scoala-demo.ro', true, `plata-cu-ora-${luna}-toate.csv`],
+    ]) {
+      const { res, octeti, ms } = await brut(email, `/orgs/${org}/pco.csv?luna=${luna}${toate ? '&toate=1' : ''}`);
+      assert.equal(res.status, 200, email);
+      assert.equal(res.headers.get('content-type'), 'text/csv; charset=utf-8');
+      assert.equal(res.headers.get('content-disposition'), `attachment; filename="${nume}"`);
+      assert.equal(octeti.subarray(0, 3).toString('hex'), 'efbbbf', 'BOM UTF-8 (diacriticele în Excel)');
+      const text = octeti.toString('utf8');
+      assert.match(text, toate ? /· toate"/ : /doar lunile aprobate/);
+      assert.match(text, /"Numele și prenumele"/, 'diacriticele rămân UTF-8');
+      assert.match(text, /"TOTAL"/);
+      assert.ok(ms < 1000, `statul vine repede (${ms} ms)`);
+    }
+    assert.equal((await brut(null, `/orgs/${org}/pco.csv?luna=${luna}&toate=1`)).res.status, 401, 'fără cont: 401 (JSON), nu o pagină');
+    const refuz = await brut('invatator4@scoala-demo.ro', `/orgs/${org}/pco.csv?luna=${luna}&toate=1`);
+    assert.equal(refuz.res.status, 403, 'profesorul nu descarcă statul școlii');
+    assert.match(JSON.parse(refuz.octeti.toString('utf8')).error, /directorul, secretariatul și contabilitatea/, 'mesajul pe care îl arată descarca.js');
+    assert.equal((await brut('contabil@scoala-demo.ro', `/orgs/${org}/pco.csv?luna=nu-e-luna&toate=1`)).res.status, 200, 'o lună greșită devine luna curentă');
+
     assert.equal((await dir('PUT', `/orgs/${org}/pco/luna`, { luna, persoana: eu, actiune: 'redeschide' })).status, 200);
     assert.equal((await prof('DELETE', `/orgs/${org}/pco/ore/${r.body.ora.id}`)).status, 200, 'după redeschidere se poate corecta');
 

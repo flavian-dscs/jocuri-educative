@@ -3,6 +3,14 @@
 Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul lucrurilor de făcut.
 
 ## 🆕 Cerute de Flavian în seara de 23 decembrie (după publicarea v128)
+- [x] **„⬇️ Toate orele” (Plata cu ora) a blocat aplicația** („stă în gând”, apoi „litere chinezești”). Cauza: butoanele
+  de descărcare erau linkuri simple spre `/api/…csv`; serverul răspunde în 1–8 ms, dar unde `download` nu e respectat
+  (aplicația instalată, browserele încorporate) adresa se deschidea ca pagină peste aplicație, fără întoarcere, cu CSV-ul
+  afișat ca text stricat. Făcut (v129): `public/js/descarca.js` (fetch + salvare din octeți, „⏳ Se pregătește fișierul…”,
+  mesaj la eroare, oprire după 60 s), pentru toate linkurile `<a download>` spre `/api/` din aplicația școlii; la rapoarte,
+  intervalul uriaș e refuzat înainte de calcul. Decizie: nu mutăm exporturile pe alt server, sunt mici și rapide (măsurat).
+  - [ ] Pe telefon, în aplicația instalată, salvarea unui fișier cere un plugin nativ (`@capacitor/filesystem` +
+    `@capacitor/share`) și o versiune nouă în magazine; până atunci: „Partajează” unde merge, altfel mesaj că se descarcă din browser.
 - [x] **Emoțiile personajelor la fiecare replică** din lecțiile animate (v129). Cauza: emoția venea doar din pozele
   „salută / gândește / bucuros” și din bucurie sau întrebare; explicațiile de la tablă (poza „arata”, 78% din replici)
   rămâneau cu poza nemișcată, de aceea Bipo „nu avea trăiri”. Acum: curios sau bucuros la explicații, gânditor la

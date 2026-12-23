@@ -278,7 +278,7 @@ function concursCard() {
               h('button', { class: 'btn btn-sm', onclick: () => detalii.replaceChildren(clasament(c)) }, '📊 Clasamente'),
               h('button', { class: 'btn btn-sm', onclick: () => detalii.replaceChildren(parteneri(c, load)) }, `🤝 Parteneri (${c.parteneri.length})`),
               h('button', { class: 'btn btn-sm', onclick: () => detalii.replaceChildren(formular(c, load)) }, '✏️ Modifică'),
-              h('a', { class: 'btn btn-sm', href: `/api/platform/concursuri/${c.id}/export` }, '⬇️ Câștigătorii (CSV)')),
+              h('a', { class: 'btn btn-sm', href: `/api/platform/concursuri/${c.id}/export`, download: '' }, '⬇️ Câștigătorii (CSV)')),
             detalii);
         }))
         : h('p', { class: 'muted small' }, 'Nicio ediție încă.'),

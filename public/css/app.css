@@ -145,6 +145,8 @@ p { margin: 0; }
 }
 .btn:hover { background: #f4f1ea; text-decoration: none; }
 .btn:disabled { opacity: .55; cursor: not-allowed; }
+/* ⬇️ un fișier care se pregătește (descarca.js): butonul arată „⏳ Se pregătește fișierul…” și nu mai primește clicuri */
+.se-descarca { opacity: .7; cursor: progress; pointer-events: none; }
 .btn-primary { background: var(--primary); border-color: var(--primary); color: #fff; }
 .btn-primary:hover { background: var(--primary-hover); }
 .btn-accent { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }

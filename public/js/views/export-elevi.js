@@ -1,25 +1,11 @@
 // 📤 Exportul pe elev: tabelul pentru raportările de proiect (de exemplu PRIMII), pe modul sau pe tot anul.
 import { api } from '../api.js';
-import { h, card, toast } from '../ui.js';
+import { h, card } from '../ui.js';
+import { descarcaFisier } from '../descarca.js';
 
 export function exportEleviCard(c) {
   // fișierul vine de la server (cu toate coloanele); îl salvăm cu numele dat de server
-  const descarca = async (btn, perioada) => {
-    btn.disabled = true;
-    try {
-      const res = await fetch(`/api/classes/${c.id}/export-elevi.csv?perioada=${encodeURIComponent(perioada)}`, { credentials: 'same-origin' });
-      if (!res.ok) throw new Error('Tabelul nu s-a putut descărca. Încearcă din nou.');
-      const nume = /filename="([^"]+)"/.exec(res.headers.get('content-disposition') || '')?.[1] || 'elevi.csv';
-      const a = h('a', { href: URL.createObjectURL(await res.blob()), download: nume });
-      document.body.append(a);
-      a.click();
-      setTimeout(() => (URL.revokeObjectURL(a.href), a.remove()), 1000);
-    } catch (ex) {
-      toast(ex.message, 'error');
-    } finally {
-      btn.disabled = false;
-    }
-  };
+  const descarca = (btn, perioada) => descarcaFisier(`/api/classes/${c.id}/export-elevi.csv?perioada=${encodeURIComponent(perioada)}`, { buton: btn });
   const body = h('div', {}, h('p', { class: 'muted' }, 'Se încarcă…'));
   const arata = (perioada = '') => api.get(`/classes/${c.id}/export-elevi${perioada ? `?perioada=${encodeURIComponent(perioada)}` : ''}`).then((r) => {
     const col = (nume) => r.coloane.indexOf(nume);

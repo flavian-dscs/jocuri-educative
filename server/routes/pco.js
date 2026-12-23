@@ -102,8 +102,10 @@ function situatie(orgId, luna, doar = null) {
   const lista = persoane(orgId).filter((p) => !doar || p.cheie === doar);
   const ore = all(`SELECT * FROM pco_ore WHERE org_id = ? AND substr(zi, 1, 7) = ? ORDER BY zi, id`, orgId, luna);
   const luni = new Map(all('SELECT * FROM pco_luni WHERE org_id = ? AND luna = ?', orgId, luna).map((l) => [l.persoana, l]));
+  const pePersoane = new Map(); // orele grupate o singură dată (nu câte un filtru pe toată luna pentru fiecare persoană)
+  for (const o of ore) (pePersoane.get(o.persoana) || pePersoane.set(o.persoana, []).get(o.persoana)).push(o);
   return lista.map((p) => {
-    const ale = ore.filter((o) => o.persoana === p.cheie);
+    const ale = pePersoane.get(p.cheie) || [];
     const peMotive = Object.fromEntries(Object.keys(MOTIVE).map((k) => [k, ale.filter((o) => o.motiv === k).reduce((t, o) => t + o.ore, 0)]));
     const l = luni.get(p.cheie) || { stare: 'deschisa' };
     return { ...p, stare: l.stare, trimisa_la: l.trimisa_la || null, aprobata_la: l.aprobata_la || null, total: ale.reduce((t, o) => t + o.ore, 0), pe_motive: peMotive, ore: ale.map(iesire) };
@@ -233,7 +235,7 @@ router.get('/orgs/:orgId/pco.csv', (req, res) => {
   const total = ['', 'TOTAL', '', ...Object.keys(MOTIVE).map((k) => sit.reduce((t, p) => t + p.pe_motive[k], 0)), sit.reduce((t, p) => t + p.total, 0), ''];
   const detaliu = sit.flatMap((p) => p.ore.map((o) => [p.nume, o.zi, o.clasa, o.disciplina, o.ore, MOTIVE[o.motiv], o.inlocuit, o.nota]));
   res.setHeader('Content-Type', 'text/csv; charset=utf-8');
-  res.setHeader('Content-Disposition', `attachment; filename="plata-cu-ora-${luna}.csv"`);
+  res.setHeader('Content-Disposition', `attachment; filename="plata-cu-ora-${luna}${doarAprobate ? '' : '-toate'}.csv"`);
   res.send(csv([
     [`Situația orelor plătite cu ora · ${luna}${doarAprobate ? ' · doar lunile aprobate de director' : ' · toate'}`],
     [],
