@@ -10,7 +10,7 @@ export default [
     note: [
       'Contul îl face directorul din **🎓 Profesori și personal**. Personalul de proiect (de exemplu, expertul angajat în PRIMII) îl poate face și coordonatorul de proiect.',
       'Nu există limită: se pot face oricâte conturi de acest fel și nu ocupă locuri de profesor din licență.',
-      'Văd: **🗂️ Biroul școlii**, **⏱️ Pontaj** și **📁 Documente**. Secretariatul și contabilitatea văd și **🕐 Plata cu ora**, **🧾 ALOP și CFP**, **📑 Bugetul și CAB**, **💸 Plăți (OPME)**, **📅 Forexebug**, **💶 Salarii (EduSAL)**, **📊 Rapoarte** și **🗄️ Documentele biroului**.',
+      'În meniu văd grupul **🗂️ Biroul școlii** (cu **🏠 Panoul biroului** și **⏱️ Pontaj**) și **📁 Documentele proiectului**. Secretariatul și contabilitatea mai au, în **🗂️ Biroul școlii**, **🗄️ Documentele biroului** și grupul **💼 Contabilitate**: **🕐 Plata cu ora**, **🧾 ALOP și CFP**, **📑 Bugetul și CAB**, **💸 Plăți (OPME)**, **📅 Forexebug**, **💶 Salarii (EduSAL)** și **📊 Rapoarte**.',
       'Nu văd clasele, elevii (nici numele lor), jocurile, lecțiile, întrebările, temele și invitațiile.',
       'Secretariatul vede emailul și telefonul colegilor; contabilitatea și personalul de proiect, doar numele.',
     ],
@@ -21,11 +21,30 @@ export default [
     roluri: ['director', 'secretariat', 'contabilitate', 'proiect'],
     pagini: ['/scoala/:orgId/birou'],
     cuvinte: 'birou secretariat licenta personal statistici',
-    pasi: ['Meniu → **🗂️ Biroul școlii**.'],
+    pasi: ['Meniu → **🗂️ Biroul școlii** → **🏠 Panoul biroului**.'],
     note: [
       'Sus: licența școlii, numărul de elevi, de clase și de profesori.',
       'Clasele cele mai active și lista personalului.',
-      'Scurtături spre **⏱️ Pontajul**, **🕐 Plata cu ora**, **🧾 ALOP și CFP**, **📑 Bugetul și CAB**, **💸 Plăți (OPME)**, **📅 Forexebug**, **💶 Salarii (EduSAL)**, **📊 Rapoarte**, **🗄️ Documentele biroului** și **📁 Documentele proiectului**.',
+      'Scurtături, în aceleași grupuri ca meniul: la Biroul școlii, **⏱️ Pontajul**, **🗄️ Documentele biroului** și **📁 Documentele proiectului**; la Contabilitate, **🕐 Plata cu ora**, **🧾 ALOP și CFP**, **📑 Bugetul și CAB**, **💸 Plăți (OPME)**, **📅 Forexebug**, **💶 Salarii (EduSAL)** și **📊 Rapoarte**.',
+    ],
+  },
+  {
+    id: 'birou-meniu-grupuri',
+    titlu: 'Unde găsesc în meniu contabilitatea și paginile biroului?',
+    roluri: ['director', 'secretariat', 'contabilitate', 'proiect'],
+    pagini: ['/scoala/:orgId/birou'],
+    cuvinte: 'meniu grup submeniu contabilitate biroul scolii unde gasesc module file sus deschid strang sageata alop cab opme forexebug salarii rapoarte pontaj documente',
+    pasi: [
+      'În meniul din stânga, apăsați **💼 Contabilitate**: lista se deschide în jos.',
+      'Alegeți modulul, de exemplu **🧾 ALOP și CFP**.',
+      'Sus, pe pagina modulului, apar filele grupului (aceleași module): de acolo treceți direct la altul, fără meniu.',
+    ],
+    note: [
+      'Meniul are două grupuri care se deschid în jos: **🗂️ Biroul școlii** (🏠 Panoul biroului, ⏱️ Pontaj, 🗄️ Documentele biroului) și **💼 Contabilitate** (🕐 Plata cu ora, 🧾 ALOP și CFP, 📑 Bugetul și CAB, 💸 Plăți (OPME), 📅 Forexebug, 💶 Salarii (EduSAL), 📊 Rapoarte).',
+      'Grupul paginii deschise stă deschis singur. Pe celelalte le deschideți sau le strângeți cu un clic pe titlu; meniul ține minte cum le-ați lăsat.',
+      'Cu meniul strâns (doar iconițe, butonul « de sus), grupurile rămân: apăsați iconița 🗂️ sau 💼 ca să apară iconițele paginilor.',
+      'Pe telefon: **„☰ Meniu”**, apoi titlul grupului. Filele de sus se derulează cu degetul, spre stânga.',
+      'Profesorii au în meniu doar ⏱️ Pontaj și 🕐 Plata cu ora, fără grupuri. Personalul de proiect are 🗂️ Biroul școlii, fără Contabilitate.',
     ],
   },
   {
@@ -35,7 +54,7 @@ export default [
     pagini: ['/scoala/:orgId/pontaj'],
     cuvinte: 'pontaj ore lucrate condica foaie colectiva prezenta',
     pasi: [
-      'Meniu → **⏱️ Pontaj**.',
+      'Meniu → **⏱️ Pontaj** (la director și la personal, în grupul 🗂️ Biroul școlii).',
       'Alegeți ziua, numărul de ore (din sfert în sfert de oră, de exemplu 2,5) și scrieți activitatea.',
       'Apăsați **„+ Adaugă orele”**.',
     ],
@@ -53,7 +72,7 @@ export default [
     pagini: ['/scoala/:orgId/pontaj'],
     cuvinte: 'pontaj export excel centralizator luna',
     pasi: [
-      'Meniu → **⏱️ Pontaj**.',
+      'Meniu → **🗂️ Biroul școlii** → **⏱️ Pontaj**.',
       'În „Pontajul tuturor” apare totalul de ore și de zile pe persoană. Apăsați pe nume pentru detalii.',
       'Apăsați **„⬇️ Export pentru Excel”** pentru luna aleasă.',
     ],
@@ -70,7 +89,7 @@ export default [
     pagini: ['/scoala/:orgId/pontaj'],
     cuvinte: 'semnez semnatura semnare pontaj director verificat aprob condica luna blocat retrag semnatura deblochez modificat dupa semnare',
     pasi: [
-      'Meniu → **⏱️ Pontaj**. Cu ‹ › alegeți luna.',
+      'Meniu → **🗂️ Biroul școlii** → **⏱️ Pontaj**. Cu ‹ › alegeți luna.',
       'În „Pontajul tuturor”, la persoana dorită, apăsați **„✍️ Semnează pontajul”**, apoi **„✍️ Semnează”**. Ca să semnați deodată pe toți cei nesemnați, apăsați **„✍️ Semnează pontajul tuturor”**.',
       'Pentru o corectură, apăsați **„↩️ Retrage semnătura”**, scrieți motivul (opțional) și apăsați din nou **„↩️ Retrage semnătura”**. Persoana își corectează orele, apoi semnați din nou.',
     ],
@@ -115,7 +134,7 @@ export default [
     pagini: ['/scoala/:orgId/plata-cu-ora'],
     cuvinte: 'plata cu ora pco suplinire post vacant ore suplimentare fisa individuala',
     pasi: [
-      'Meniu → **🕐 Plata cu ora**.',
+      'Meniu → **🕐 Plata cu ora** (la director și la secretariat, în grupul 💼 Contabilitate).',
       'Alegeți ziua, numărul de ore, clasa, disciplina și motivul. La suplinire, scrieți și numele colegului absent.',
       'Apăsați **„+ Adaugă orele”**.',
       'La sfârșitul lunii, apăsați **„📤 Trimite luna spre aprobare”**.',
@@ -132,7 +151,7 @@ export default [
     pagini: ['/scoala/:orgId/plata-cu-ora'],
     cuvinte: 'plata cu ora aprobare centralizator stat edusal salarii asociat export',
     pasi: [
-      'Meniu → **🕐 Plata cu ora**.',
+      'Meniu → **💼 Contabilitate** → **🕐 Plata cu ora**.',
       'În **Centralizatorul școlii** vedeți fiecare persoană, cu orele pe motive, totalul și starea lunii.',
       'Directorul apasă **„✔ Aprobă”**, iar luna se blochează. Tot directorul o poate redeschide cu **„Redeschide”**.',
       'Apăsați **„⬇️ Statul pentru salarizare”** pentru fișierul de Excel sau EduSAL, cu lunile aprobate.',
@@ -151,7 +170,7 @@ export default [
     pagini: ['/scoala/:orgId/alop'],
     cuvinte: 'alop angajare lichidare ordonantare plata factura cheltuiala dosar furnizor',
     pasi: [
-      'Meniu → **🧾 ALOP și CFP** → **„+ Propunere de angajare”**: obiectul, beneficiarul, sursa de finanțare, articolul bugetar și suma.',
+      'Meniu → **💼 Contabilitate** → **🧾 ALOP și CFP** → **„+ Propunere de angajare”**: obiectul, beneficiarul, sursa de finanțare, articolul bugetar și suma.',
       'Persoana cu CFP apasă **„✅ Viza CFP”** sau **„⛔ Refuză viza”**, cu motivul.',
       'Directorul apasă **„✔ Aprobă”**: angajamentul e aprobat.',
       'Contabilitatea apasă **„🧾 Lichidează”** și trece documentul justificativ (de exemplu, factura) și suma de plată.',
@@ -173,7 +192,7 @@ export default [
     roluri: ['director', 'secretariat', 'contabilitate'],
     pagini: ['/scoala/:orgId/alop'],
     cuvinte: 'alop de facut blocat intarziere executie articole buget fisa dosarului',
-    pasi: ['Meniu → **🧾 ALOP și CFP**.'],
+    pasi: ['Meniu → **💼 Contabilitate** → **🧾 ALOP și CFP**.'],
     note: [
       '**„De făcut de dumneavoastră”** arată doar dosarele care așteaptă după dumneavoastră.',
       '**„⚠️ Stau de mai mult de 5 zile”** arată dosarele blocate și la cine.',
@@ -203,7 +222,7 @@ export default [
     pagini: ['/scoala/:orgId/cab'],
     cuvinte: 'buget credite articol bugetar disponibil rectificare virare angajat cab',
     pasi: [
-      'Meniu → **📑 Bugetul și CAB** → **„+ Articol în buget”**: sursa de finanțare, articolul și creditele aprobate pe an.',
+      'Meniu → **💼 Contabilitate** → **📑 Bugetul și CAB** → **„+ Articol în buget”**: sursa de finanțare, articolul și creditele aprobate pe an.',
       'La o rectificare sau o virare, apăsați **„✏️ Modifică”** pe rândul articolului și scrieți motivul.',
       'În **Bugetul pe articole** vedeți, pe fiecare rând, creditele, ce s-a angajat, ce e în curs de angajare, ce s-a plătit și ce a rămas **disponibil**.',
     ],
@@ -223,7 +242,7 @@ export default [
     pagini: ['/scoala/:orgId/cab', '/scoala/:orgId/alop'],
     cuvinte: 'cab cod angajament indicator receptie factura forexebug ordin de plata op',
     pasi: [
-      'Meniu → **📑 Bugetul și CAB** → **De făcut în CAB**: angajamentele aprobate fără cod și facturile cu recepția neînregistrată.',
+      'Meniu → **💼 Contabilitate** → **📑 Bugetul și CAB** → **De făcut în CAB**: angajamentele aprobate fără cod și facturile cu recepția neînregistrată.',
       'Înregistrați angajamentul în CAB (Forexebug), apoi apăsați **„✏️ Codul din CAB”** și treceți codul și indicatorul primite.',
       'După factură, înregistrați recepția în CAB și apăsați **„✔ Recepția”**.',
     ],
@@ -241,7 +260,7 @@ export default [
     pagini: ['/scoala/:orgId/opme'],
     cuvinte: 'opme ordin de plata multiplu trezorerie forexebug lot borderou iban cui plati',
     pasi: [
-      'Meniu → **💸 Plăți (OPME)**. La **De plătit** sunt ordonanțările aprobate în ALOP, fiecare cu verificarea ei.',
+      'Meniu → **💼 Contabilitate** → **💸 Plăți (OPME)**. La **De plătit** sunt ordonanțările aprobate în ALOP, fiecare cu verificarea ei.',
       'Unde apare semnul ⛔, apăsați **„✏️ IBAN / CUI”** și corectați datele beneficiarului.',
       'Bifați plățile gata de plată și apăsați **„📦 Pregătește lotul cu plățile bifate”**, cu data plății.',
       'Introduceți lotul în Forexebug (OPME), după **„🖨️ Borderou”**. Apoi apăsați **„📤 Trimis în Forexebug”** și treceți numărul.',
@@ -263,7 +282,7 @@ export default [
     pagini: ['/scoala/:orgId/forexebug'],
     cuvinte: 'forexebug raportari termen calendar formular depus validat respins f1118 f1115 f1102 trezorerie',
     pasi: [
-      'Meniu → **📅 Forexebug**. Sus, la **De urmărit**, sunt raportările întârziate și cele cu termen în următoarele 5 zile.',
+      'Meniu → **💼 Contabilitate** → **📅 Forexebug**. Sus, la **De urmărit**, sunt raportările întârziate și cele cu termen în următoarele 5 zile.',
       'Prima dată adăugați formularele pe care le depune școala: **„+ Formular”** (codul, cât de des, ziua termenului) sau **„📋 Adaugă lista obișnuită”**.',
       'După ce depuneți în Forexebug, apăsați **„✏️”** la perioada respectivă și treceți starea: depus, validat sau respins, cu numărul și data.',
       'Dacă un formular e respins, treceți motivul. Rămâne la „De urmărit” până îl treceți ca depus din nou.',
@@ -283,7 +302,7 @@ export default [
     pagini: ['/scoala/:orgId/forexebug'],
     cuvinte: 'reconciliere executie platit raportat diferenta alop forexebug cont de executie',
     pasi: [
-      'Meniu → **📅 Forexebug** → **Reconcilierea plăților**. Pe fiecare lună, sursă și articol apare cât s-a plătit în ALOP.',
+      'Meniu → **💼 Contabilitate** → **📅 Forexebug** → **Reconcilierea plăților**. Pe fiecare lună, sursă și articol apare cât s-a plătit în ALOP.',
       'Cu **„✏️”** treceți cât s-a raportat ca plătit în Forexebug (din contul de execuție). Sumele lipsă le adăugați cu **„+ Sumă raportată”**.',
       'Coloana **Diferența** arată în roșu ce nu se potrivește. ✔ 0 înseamnă că suma e aceeași.',
     ],
@@ -300,7 +319,7 @@ export default [
     pagini: ['/scoala/:orgId/salarii'],
     cuvinte: 'salarii edusal variabile concediu odihna medical fara plata absente spor incadrare grad stat de plata',
     pasi: [
-      'Meniu → **💶 Salarii (EduSAL)**. Alegeți luna cu săgețile.',
+      'Meniu → **💼 Contabilitate** → **💶 Salarii (EduSAL)**. Alegeți luna cu săgețile.',
       'Apăsați **„+ Variabilă”** (sau „+” în dreptul unei persoane): concediu de odihnă, medical, fără plată, absențe, modificare de spor sau de încadrare.',
       'La concedii și absențe treceți intervalul și zilele lucrătoare. La concediul medical, în detalii, codul indemnizației și seria certificatului.',
       'Orele plătite cu ora apar singure, după ce directorul aprobă luna în **🕐 Plata cu ora**.',
@@ -319,7 +338,7 @@ export default [
     pagini: ['/scoala/:orgId/salarii'],
     cuvinte: 'stat de plata edusal verificare brut net nepotriviri alop salarii dosar',
     pasi: [
-      'Meniu → **💶 Salarii (EduSAL)**, luna dorită → **„📋 Încarcă statul din EduSAL”**.',
+      'Meniu → **💼 Contabilitate** → **💶 Salarii (EduSAL)**, luna dorită → **„📋 Încarcă statul din EduSAL”**.',
       'Lipiți din Excel o linie pe persoană, cu coloanele în ordinea: nume, brut, net, ore PCO, zile CO, zile CM.',
       'Aplicația compară fiecare rând cu variabilele lunii și cu luna trecută: ⛔ nepotriviri (ore, zile CO/CM, net peste brut), ⚠️ de văzut (nume negăsit, brut schimbat mult fără motiv, persoane lipsă).',
       'Când statul e în regulă, apăsați **„🧾 Fă dosarul ALOP pentru salarii”**, cu sursa și suma. Dosarul merge apoi pe drumul obișnuit din ALOP.',
@@ -337,7 +356,7 @@ export default [
     pagini: ['/scoala/:orgId/rapoarte'],
     cuvinte: 'raport rapoarte luna lunar interval contabilitate angajamente plati ordonantari alop cab opme pco pontaj edusal excel tiparire centralizator',
     pasi: [
-      'Meniu → **📊 Rapoarte** → **📅 Pe luni**.',
+      'Meniu → **💼 Contabilitate** → **📊 Rapoarte** → **📅 Pe luni**.',
       'La „De la” și „Până la” alegeți lunile (pentru o singură lună, aceeași la amândouă), apoi apăsați **Arată raportul**.',
       'Raportul are, pe rând: ALOP pe faze (propuneri, angajamente aprobate, lichidări, ordonanțări aprobate, plăți), sumele pe surse și articole bugetare (cu indicatorul din CAB), loturile de plăți (OPME), plata cu ora, pontajul și variabilele EduSAL ale lunilor.',
       'Apăsați **⬇️ Pentru Excel** ca să descărcați tabelul sau **🖨️ Tipărește** pentru hârtie (meniul și butoanele nu apar pe foaie).',
@@ -358,7 +377,7 @@ export default [
     pagini: ['/scoala/:orgId/rapoarte', '/scoala/:orgId/pontaj'],
     cuvinte: 'raport proiect primii cheltuieli proiect pontaj personal proiect documente categorii coordonator responsabil financiar',
     pasi: [
-      'Meniu → **📊 Rapoarte** → **🎯 Pe proiect**. Coordonatorul și responsabilul financiar PRIMII ajung aici din **⏱️ Pontaj** → **📊 Raportul proiectului**.',
+      'Meniu → **💼 Contabilitate** → **📊 Rapoarte** → **🎯 Pe proiect**. Coordonatorul și responsabilul financiar PRIMII ajung aici din **⏱️ Pontaj** → **📊 Raportul proiectului**.',
       'Ca o cheltuială să intre în raport, în **🧾 ALOP și CFP** alegeți proiectul la propunere sau, la un dosar deschis, apăsați **🎯 Proiectul**.',
       'Alegeți lunile la „De la” și „Până la” și apăsați **Arată raportul**.',
       'Descărcați cu **⬇️ Pentru Excel** sau tipăriți cu **🖨️ Tipărește**.',
@@ -378,7 +397,7 @@ export default [
     pagini: ['/scoala/:orgId/documente'],
     cuvinte: 'documente fisiere incarcare proiect primii dosar pdf word excel',
     pasi: [
-      'Meniu → **📁 Documente**.',
+      'Meniu → **📁 Documentele proiectului**.',
       'La „Încarcă un document”, alegeți ce fel de document este, scrieți titlul și alegeți fișierul.',
       'Apăsați **„⬆️ Încarcă”**.',
     ],
@@ -394,7 +413,7 @@ export default [
     pagini: ['/scoala/:orgId/documente-birou'],
     cuvinte: 'documente birou state de plata stat contracte contract decizii decizie adrese corespondenta acte arhiva fisiere incarcare pdf word excel luna',
     pasi: [
-      'Meniu → **🗄️ Documentele biroului**.',
+      'Meniu → **🗂️ Biroul școlii** → **🗄️ Documentele biroului**.',
       'La „Încarc un document”, alegeți categoria (de exemplu, „State de plată”), luna la care se referă documentul, scrieți titlul (opțional) și alegeți fișierul.',
       'Apăsați **„⬆️ Încarcă”**.',
       'Mai jos, în „Documentele”, alegeți categoria și luna ca să găsiți un document. Apăsați pe titlu ca să-l descărcați.',
@@ -414,7 +433,7 @@ export default [
     pagini: ['/scoala/:orgId/documente-birou'],
     cuvinte: 'categorie noua documente birou dosar propriu achizitii inventar sterg categoria',
     pasi: [
-      'Meniu → **🗄️ Documentele biroului**.',
+      'Meniu → **🗂️ Biroul școlii** → **🗄️ Documentele biroului**.',
       'În „Documentele”, apăsați **„➕ Categorie nouă”**.',
       'Scrieți numele (de exemplu, „Achiziții”) și apăsați **„Adaugă categoria”**.',
     ],

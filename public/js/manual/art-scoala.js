@@ -69,8 +69,8 @@ export default [
     cuvinte: 'meniu navigare bara stanga sectiuni unde gasesc pagini lista',
     pasi: [],
     note: [
-      'Sus, sub numele școlii: **⭐ Clasele mele**, **🎮 Jocuri**, **❓ Întrebări**, **🎯 PRIMII**, **⏱️ Pontaj** și **🕐 Plata cu ora**.',
-      'Directorul mai vede: **🏠 Panoul școlii**, **🏷️ Toate clasele**, **🎓 Profesori și personal**, **🎒 Elevi**, **🗂️ Biroul școlii**, **🧾 ALOP și CFP**, **📑 Bugetul și CAB**, **💸 Plăți (OPME)**, **📅 Forexebug**, **💶 Salarii (EduSAL)**, **📈 Raportul ÎR** și **📜 Jurnal**.',
+      'Sus, sub numele școlii: **⭐ Clasele mele**, **🎮 Jocuri**, **❓ Întrebări**, **🎯 PRIMII**, **⏱️ Pontaj** și **🕐 Plata cu ora** (la director, acestea două stau în grupurile de mai jos).',
+      'Directorul mai vede: **🏠 Panoul școlii**, **🏷️ Toate clasele**, **🎓 Profesori și personal**, **🎒 Elevi**, **📈 Raportul ÎR**, **📜 Jurnal** și două grupuri care se deschid în jos cu un clic pe titlu: **🗂️ Biroul școlii** (🏠 Panoul biroului, ⏱️ Pontaj, 🗄️ Documentele biroului) și **💼 Contabilitate** (🕐 Plata cu ora, 🧾 ALOP și CFP, 📑 Bugetul și CAB, 💸 Plăți (OPME), 📅 Forexebug, 💶 Salarii (EduSAL), 📊 Rapoarte). Pe paginile unui grup, aceleași pagini apar și ca file sus.',
       'Mai jos, secțiunea **Clasa mea** cuprinde paginile clasei deschise, grupate pe: Pe tablă, Lecții și teme, Remediere, Rapoarte și părinți. Dacă aveți mai multe clase, o alegeți din lista de sub titlu.',
       'În partea de jos a meniului: numele și rolul dumneavoastră, **🔊 Sunete pornite**, **🤝 Invită un coleg**, **🎖️ Adeverință portofoliu**, **📘 Manualul aplicației**, **👤 Contul meu** și **🚪 Ieșire**.',
       'În bara de sus a paginii: **„← Înapoi”**, mărimea scrisului (**A−** și **A+**), **🔤 Ușor de citit**, **🌓 Contrast**, **❔ Cum fac?** (articolele din manual pentru pagina deschisă, fiecare cu **👉 Arată-mi**) și **❓ Ghid**.',

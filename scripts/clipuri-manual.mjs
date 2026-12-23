@@ -122,6 +122,8 @@ const CLIPURI = {
   'birou-forexebug-calendar': { rol: 'contabilitate', nuApasa: [2, 3] },
   'birou-salarii-variabile': { rol: 'secretariat', nuApasa: [2, 4, 5] },
   'birou-rapoarte-luni': { rol: 'contabilitate', nuApasa: [4] },
+  // meniul: grupul 💼 Contabilitate se deschide în jos, apoi un modul; filele de sus doar se descriu
+  'birou-meniu-grupuri': { rol: 'contabilitate', tinte: { 3: { selector: '.meniu-file' } }, nuApasa: [3] },
   // pontajul: fiecare își trece orele; directorul semnează (pe serverul de clip, nu pe cel real)
   'birou-pontaj-trec': { rol: 'secretariat', tinte: { 2: { selector: 'input[name=activitate]', scrie: 'Arhivarea dosarelor elevilor' } } },
   'birou-pontaj-toti': { rol: 'contabilitate', nuApasa: [3] },

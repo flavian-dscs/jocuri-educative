@@ -95,6 +95,7 @@ aplicația.”
    - Documentele proiectului
    - Raportarea
 5. **Biroul școlii (secretariat, contabilitate, personal de proiect)**: vezi articolele de mai jos
+   - 💼 Unde sunt în meniu: grupurile „Biroul școlii” și „Contabilitate”, filele de sus (`birou-meniu-grupuri`, v129)
    - 🗄️ Documentele biroului: încărcarea pe categorii și luni, categoriile proprii (`birou-documente-birou`,
      `birou-documente-categorii`)
 6. **Pontajul**: vezi articolele de mai jos
@@ -202,6 +203,16 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
 ## Ce e nou
 
 ### v129 (încă nepublicată)
+- **💼 Meniul școlii: grupurile „Contabilitate” și „Biroul școlii”.** Cerut de Flavian: paginile de contabilitate nu
+  mai stau înșirate în meniu. Grupul **💼 Contabilitate** (Plata cu ora, ALOP și CFP, Bugetul și CAB, Plăți OPME,
+  Forexebug, Salarii EduSAL, Rapoarte) și grupul **🗂️ Biroul școlii** (🏠 Panoul biroului, Pontaj, Documentele biroului)
+  se deschid în jos cu un clic pe titlu (▾), stau deschise singure pe paginile lor și țin minte cum le-a lăsat omul.
+  Pe pagina unui modul, sus, apar filele grupului (ca materiile înainte de joc), ca să treci la alt modul fără meniu.
+  Același model la ambele grupuri, și cu meniul strâns (doar iconițe), și pe telefon (filele se derulează). Accesul nu
+  s-a schimbat: profesorii au doar Pontaj și Plata cu ora (fără grupuri), personalul de proiect doar Biroul școlii (fără
+  Documentele biroului) și „📁 Documentele proiectului” (fostul „Documente”). Pașii „Meniu → …” din articolele biroului
+  numesc acum grupul; „👉 Arată-mi” deschide singur grupul când luminează o pagină din el; ghidul de pornire arată cele
+  două grupuri. Articol nou: `birou-meniu-grupuri`. Codul: `grupMeniu` și `fileGrup` în `public/js/app.js`.
 - **🎭 Emoții la fiecare replică în lecțiile animate.** Profesorul lecției are o emoție animată la fiecare replică (înainte,
   78% din replici, explicațiile de la tablă, rămâneau cu poza nemișcată): curios sau bucuros când explică, gânditor la
   „Atenție” / „Ține minte”, bravo la „Așa este!”, curios la întrebări. Regula: `public/js/emotii-replici.mjs`.

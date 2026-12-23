@@ -7,6 +7,15 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
   „salută / gândește / bucuros” și din bucurie sau întrebare; explicațiile de la tablă (poza „arata”, 78% din replici)
   rămâneau cu poza nemișcată, de aceea Bipo „nu avea trăiri”. Acum: curios sau bucuros la explicații, gânditor la
   „Atenție”, bravo la „Așa este!” (`public/js/emotii-replici.mjs`). Tristețea rămâne doar la răspunsul greșit.
+- [x] **Meniul: secțiunea „Contabilitate”, ca submeniu** (Flavian: „nu-mi place cum ai pus meniul în stânga”; vrea
+  Plata cu ora, ALOP, CFP, bugetul/CAB, plățile OPME, Forexebug și salariile într-o secțiune Contabilitate, care se
+  deschide în jos sau ca meniu sus, ca la jocuri, la fel peste tot; Documentele biroului în Biroul școlii). Decizie (v129):
+  amândouă, același model la fiecare grup: în stânga, grupurile **💼 Contabilitate** (și 📊 Rapoarte) și **🗂️ Biroul
+  școlii** (🏠 Panoul biroului, ⏱️ Pontaj, 🗄️ Documentele biroului) se deschid în jos, deschise singure pe paginile lor;
+  pe pagina unui modul, sus, filele grupului (stilul filelor de materii de dinainte de joc). Pontajul stă la Biroul școlii
+  (îl trece fiecare, îl semnează directorul). PRIMII rămâne link separat; „📁 Documente” (documentele PRIMII, la personal)
+  devine „📁 Documentele proiectului”. Accesul e neschimbat: la profesori, Pontaj și Plata cu ora rămân linkuri simple
+  (un grup cu o singură pagină nu se face grup). Adresele vechi (`/documente-birou` etc.) rămân aceleași.
 - [ ] **Literele rostite corect, în română** (Flavian: „la P zice pi în engleză”, „Z nu se zice ze, se zice zâ”;
   insistă mult). Decizie: consoanele ca la abecedar, cu „â” (bâ, pâ, zâ…), cele rare cu numele (chiu, dublu ve, ics,
   i grec). ✅ Regula, pentru lecții, jocuri, povești și Kooli (`public/js/litere-rostite.mjs`), cu vocea veche păstrată

@@ -30,17 +30,23 @@ export async function birouPagina({ params }) {
       tile('Clase', fmtNum(info.counts.classes)),
       tile('Profesori', fmtNum(info.counts.teachers), lic ? `licența permite ${fmtNum(lic.max_teachers)}` : null),
       sesiuni != null ? tile('Ore de joc la clasă', fmtNum(sesiuni), 'sesiuni în ultimele 30 de zile') : null),
-    h('div', { class: 'actions', style: { margin: '12px 0' } },
+    // scurtăturile, în aceleași grupuri ca meniul: 🗂️ Biroul școlii și 💼 Contabilitate
+    h('div', { class: 'actions', style: { margin: '12px 0 8px' } },
+      h('b', { class: 'muted small' }, '🗂️ Biroul școlii:'),
       h('a', { class: 'btn btn-primary', href: `/scoala/${orgId}/pontaj`, 'data-link': '' }, '⏱️ Pontajul'),
-      info.role !== 'proiect' ? h('a', { class: 'btn', href: `/scoala/${orgId}/plata-cu-ora`, 'data-link': '' }, '🕐 Plata cu ora') : null,
-      info.role !== 'proiect' ? h('a', { class: 'btn', href: `/scoala/${orgId}/alop`, 'data-link': '' }, '🧾 ALOP și CFP') : null,
-      info.role !== 'proiect' ? h('a', { class: 'btn', href: `/scoala/${orgId}/cab`, 'data-link': '' }, '📑 Bugetul și CAB') : null,
-      info.role !== 'proiect' ? h('a', { class: 'btn', href: `/scoala/${orgId}/opme`, 'data-link': '' }, '💸 Plăți (OPME)') : null,
-      info.role !== 'proiect' ? h('a', { class: 'btn', href: `/scoala/${orgId}/forexebug`, 'data-link': '' }, '📅 Forexebug') : null,
-      info.role !== 'proiect' ? h('a', { class: 'btn', href: `/scoala/${orgId}/salarii`, 'data-link': '' }, '💶 Salarii (EduSAL)') : null,
-      info.role !== 'proiect' ? h('a', { class: 'btn', href: `/scoala/${orgId}/rapoarte`, 'data-link': '' }, '📊 Rapoarte') : null,
       info.role !== 'proiect' ? h('a', { class: 'btn', href: `/scoala/${orgId}/documente-birou`, 'data-link': '' }, '🗄️ Documentele biroului') : null,
       h('a', { class: 'btn', href: `/scoala/${orgId}/documente`, 'data-link': '' }, '📁 Documentele proiectului')),
+    info.role !== 'proiect'
+      ? h('div', { class: 'actions', style: { margin: '0 0 12px' } },
+          h('b', { class: 'muted small' }, '💼 Contabilitate:'),
+          h('a', { class: 'btn', href: `/scoala/${orgId}/plata-cu-ora`, 'data-link': '' }, '🕐 Plata cu ora'),
+          h('a', { class: 'btn', href: `/scoala/${orgId}/alop`, 'data-link': '' }, '🧾 ALOP și CFP'),
+          h('a', { class: 'btn', href: `/scoala/${orgId}/cab`, 'data-link': '' }, '📑 Bugetul și CAB'),
+          h('a', { class: 'btn', href: `/scoala/${orgId}/opme`, 'data-link': '' }, '💸 Plăți (OPME)'),
+          h('a', { class: 'btn', href: `/scoala/${orgId}/forexebug`, 'data-link': '' }, '📅 Forexebug'),
+          h('a', { class: 'btn', href: `/scoala/${orgId}/salarii`, 'data-link': '' }, '💶 Salarii (EduSAL)'),
+          h('a', { class: 'btn', href: `/scoala/${orgId}/rapoarte`, 'data-link': '' }, '📊 Rapoarte'))
+      : null,
     u && u.topClasses.length
       ? card('Cele mai active clase (30 de zile)', table([{ label: 'Clasa', render: (c) => c.name }, { label: 'Sesiuni', class: 'num', render: (c) => fmtNum(c.sessions) }], u.topClasses))
       : null,
