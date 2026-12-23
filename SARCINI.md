@@ -28,8 +28,13 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
   insistă mult). Decizie: consoanele ca la abecedar, cu „â” (bâ, pâ, zâ…), cele rare cu numele (chiu, dublu ve, ics,
   i grec). ✅ Regula, pentru lecții, jocuri, povești și Kooli (`public/js/litere-rostite.mjs`), cu vocea veche păstrată
   până la refacere. De refăcut vocile: 1.740 de replici în 236 de lecții (~133.000 de caractere) și 375 de propoziții
-  ale lui Kooli (~6.900). Azi (~22.000 de credite până la limită): lecțiile de litere CP și clasa I și propozițiile
-  lui Kooli; restul după 18 ian. (`node scripts/voci-lectie.mjs genereaza --lectie <id> --din <dosar>` arată ce lipsește).
+  ale lui Kooli (~6.900). „B b” de pe tablă se spune „bâ mare, bâ mic”; semnele de calcul în cuvinte (ori, minus,
+  împărțit la). ✅ Refăcute pe 23 dec. (19.073 de credite, oprit la limită): 23 de lecții de litere, toate CP și clasa I
+  (consoane 1–2, desenăm literele, sunetul final, vocalele; toate `cl1-literele-*`, alfabetul, sunetele cuvântului,
+  schimbăm un sunet, sunete care se cântă). Rămase pentru după 18 ian.: cl1-vocale, cl2-litera-x(-complet, 17 replici
+  rămase), cl2-ordinea-alfabetica(-complet), cl2-muzica-pauza(-complet), toate celelalte lecții și propozițiile lui
+  Kooli (`node scripts/voci-lectie.mjs genereaza --lectie <id> --din <dosar>` arată ce lipsește). De ascultat de Flavian:
+  „sunetul mâ”, „cânți sunetul pâ. Nu merge!” (cl1-sunete-care-se-canta), „Chiu.”, „Dublu ve.”, „I grec.”.
 - [x] **Literele de mână în lecțiile despre litere** (Flavian: „le pui litere de tipar; ei trebuie să învețe întâi
   literele de mână, d mic de mână, D mare de mână, toate literele”). Făcut (v129), fără să schimbăm nicio replică (vocile
   rămân): fontul Playwrite România (scrisul de școală din România, OFL), pe tablă tiparul și alături scrisul de mână, mare
