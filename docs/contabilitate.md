@@ -45,7 +45,7 @@ Cerut de Flavian pe 23 decembrie 2026. Îl construim secțiune cu secțiune.
 3. **CAB**: făcut în v128 (nepublicat), detalii mai jos. Bugetul pe articole, disponibilul, codurile angajamentelor din CAB pe dosarele ALOP, lista operațiunilor de făcut în CAB.
 4. **OPME**: făcut în v128 (nepublicat), detalii mai jos. Loturi de plăți din ordonanțările aprobate, verificate înainte de Forexebug.
 5. **Forexebug**: calendarul raportărilor, execuția pe articole și reconcilierea cu ce s-a raportat.
-6. **EduSAL**: datele de intrare (pontaj, PCO, concedii, modificări de sporuri) și verificarea statelor primite.
+6. **EduSAL**: făcut în v128 (nepublicat), detalii mai jos. Datele de intrare și verificarea statelor primite.
 
 ## Platforme din piață (trimise de Flavian, de analizat)
 
@@ -255,3 +255,29 @@ De întrebat contabilul (pentru Forexebug):
 - Ce formulare depuneți lunar, trimestrial și anual, și cu ce termene exacte?
 - Ce raport din Forexebug folosiți pentru plățile pe articole (contul de execuție)? Îl puteți exporta în Excel?
 - Ați vrea și importul acelui raport în platformă, în loc să treceți sumele de mână?
+
+## Salarii (EduSAL) (v128)
+
+- Salariile **nu** le calculăm: se calculează în EduSAL. Platforma pregătește datele de intrare și verifică statul primit.
+- **Persoanele**: directorul, profesorii, secretariatul, contabilitatea și cadrele didactice asociate (cele din Plata cu
+  ora). Personalul de proiect nu intră (e plătit din proiect).
+- **Variabilele lunii**: concediu de odihnă, concediu medical (codul indemnizației și certificatul, în detalii), concediu
+  fără plată, absențe nemotivate (cu interval și zile lucrătoare), modificare de spor, schimbare de încadrare (funcție,
+  grad, tranșă, normă), altă modificare (cu detalii și documentul). Orele plătite cu ora intră automat, doar după
+  aprobarea directorului.
+- **Fluxul lunii**: în lucru (secretariatul, directorul) → trimisă contabilității (doar contabilitatea și directorul mai
+  corectează) → preluată în EduSAL (blocată). Contabilitatea sau directorul o pot redeschide.
+- **Statul primit**: contabilitatea lipește din Excel un tabel de lucru cu coloanele noastre: Nume; Brut; Net; Ore PCO;
+  Zile CO; Zile CM. Verificări:
+  - nepotriviri (opresc dosarul, dacă nu se confirmă): ore PCO diferite de cele aprobate, zile CO/CM diferite de
+    variabile, net peste brut, persoană cu ore PCO aprobate care lipsește din stat;
+  - de văzut: nume negăsit în personal, persoană lipsă din stat, brut schimbat cu peste 15% față de luna trecută fără
+    o variabilă care să explice.
+- **Dosarul ALOP pentru salarii**: propunerea de angajare cu suma trecută de contabil (implicit articolul 10.01.01
+  Salarii de bază), legat de lună; după el, statul nu se mai schimbă.
+- În demo: luna trecută are statul cu o zi de CM în minus și un salt de brut neexplicat; luna aceasta, variabile în lucru.
+
+De întrebat contabilul (pentru EduSAL):
+- Ce coloane are statul sau centralizatorul pe care îl exportați din EduSAL? Ce sumă trece în ALOP (brut + CAM?)
+- Pe ce articole împărțiți salariile (10.01.01, 10.01.05 sporuri, 10.03.07 CAM)? Un dosar sau mai multe pe lună?
+- Ce variabile vă trimite acum secretariatul și în ce formă?

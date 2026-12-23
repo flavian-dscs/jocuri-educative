@@ -103,7 +103,7 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
 | `art-scoala.js` | Primii pași și școala (director, profesori) |
 | `art-clasa.js` | La clasă: lecții, jocuri, unelte |
 | `art-elevi.js` | Elevii: evaluare, teme, ÎR, părinți, fișa elevului |
-| `art-birou.js` | Biroul școlii: pontaj, plata cu ora, ALOP și CFP, bugetul și CAB, plățile OPME, Forexebug, documente |
+| `art-birou.js` | Biroul școlii: pontaj, plata cu ora, ALOP și CFP, bugetul și CAB, plățile OPME, Forexebug, salariile EduSAL, documente |
 
 - Fiecare articol are: `id`, `titlu` (o întrebare), `roluri`, `pagini` (rutele din `public/js/app.js` unde apare la
   „❔ Cum fac?”), `cuvinte` (sinonime pentru căutare), `pasi` și `note`. Butoanele se scriu **îngroșat**, cu „…”.
@@ -180,6 +180,11 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
   luni. Pentru fiecare perioadă: depus / validat / respins (cu numărul și motivul); alerte pentru întârzieri și
   termenele din următoarele 5 zile. Reconcilierea: plățile din ALOP pe lună, sursă și articol, lângă sumele
   raportate, cu diferențele în roșu. Articole noi: `birou-forexebug-calendar`, `birou-forexebug-reconciliere`.
+- **💶 Salarii (EduSAL)**: variabilele lunii pe persoane (concediu de odihnă, medical, fără plată, absențe, modificări de
+  spor și de încadrare; orele PCO aprobate apar singure). Luna: în lucru → trimisă contabilității → preluată în EduSAL
+  (blocată; se poate redeschide). Statul primit din EduSAL se lipește ca tabel (Nume; Brut; Net; Ore PCO; Zile CO;
+  Zile CM) și se verifică: nepotriviri cu variabilele, nume negăsite, persoane lipsă, brut schimbat cu peste 15% fără
+  motiv. Din statul verificat, dosarul ALOP pentru salarii. Articole noi: `birou-salarii-variabile`, `birou-salarii-stat`.
 
 ### v127 (publicată pe 23 decembrie 2026)
 - **Conturi pentru secretariat, contabilitate și personal de proiect**:

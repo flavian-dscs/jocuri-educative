@@ -154,6 +154,7 @@ function createApp() {
   app.use('/api', require('./routes/cab').router); // 📑 Bugetul pe articole și datele din CAB (codul angajamentului, recepții)
   app.use('/api', require('./routes/opme').router); // 💸 Plățile (OPME): loturi din ordonanțările aprobate, verificate înainte de Forexebug
   app.use('/api', require('./routes/forexebug').router); // 📅 Forexebug: calendarul raportărilor și reconcilierea plăților cu execuția raportată
+  app.use('/api', require('./routes/edusal').router); // 💶 Salarii (EduSAL): variabilele lunii și verificarea statului primit
   app.use('/api', require('./routes/pco').router); // 🕐 plata cu ora (PCO), cu aprobarea directorului și statul pentru salarizare
   app.use('/api', require('./routes/pontaj').router); // ⏱️ pontajul (profesori, personal de proiect, secretariat, contabilitate)
   app.use('/api', require('./routes/album'));

@@ -263,6 +263,64 @@ function completeazaForexebugDemo() {
   });
 }
 
+/** Salariile în demo: variabile pe două luni, statul lunii trecute (inventat, cu o nepotrivire și un salt de brut) și cel de acum două luni. */
+function completeazaSalariiDemo() {
+  const org = one('SELECT id FROM organizations WHERE name = ?', DEMO_NAME)?.id;
+  if (!org) return;
+  const { persoane } = require('./routes/edusal'); // creează și tabelele
+  if (one('SELECT 1 AS x FROM sal_variabile WHERE org_id = ?', org)) return;
+  const oameni = persoane(org);
+  const sec = one("SELECT id FROM users WHERE email = 'secretariat@scoala-demo.ro'")?.id;
+  const cont = one("SELECT id FROM users WHERE email = 'contabil@scoala-demo.ro'")?.id;
+  if (!sec || !cont || oameni.length < 4) return;
+  const luna = (d) => d.toISOString().slice(0, 7);
+  const acum = new Date();
+  const acum1 = new Date(Date.UTC(acum.getUTCFullYear(), acum.getUTCMonth() - 1, 1));
+  const acum2 = new Date(Date.UTC(acum.getUTCFullYear(), acum.getUTCMonth() - 2, 1));
+  const [L0, L1, L2] = [luna(acum), luna(acum1), luna(acum2)];
+  const zi = (l, d) => `${l}-${String(d).padStart(2, '0')}`;
+  const v = (l, p, tip, de, pana, zile, detalii, doc = '') =>
+    run('INSERT INTO sal_variabile (org_id, luna, persoana, tip, de_la, pana_la, zile, detalii, document, created_by) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)', org, l, p.cheie, tip, de, pana, zile, detalii, doc, sec);
+  const interni = oameni.filter((p) => p.cheie.startsWith('u:'));
+  const [a, b, c, d] = interni;
+  // brutul de bază, inventat, pe funcție (în bani)
+  const baza = (p, i) => ({ Director: 812000, Profesor: 545000 + (i % 5) * 31500, Secretariat: 431000, Contabilitate: 468000 }[p.functie] || 400000);
+  const pco = (l) => new Map(all(
+    `SELECT o.persoana, SUM(o.ore) AS ore FROM pco_ore o JOIN pco_luni x ON x.org_id = o.org_id AND x.persoana = o.persoana AND x.luna = ?
+      WHERE o.org_id = ? AND substr(o.zi, 1, 7) = ? AND x.stare = 'aprobata' GROUP BY o.persoana`, l, org, l).map((r) => [r.persoana, r.ore]));
+  const stat = (l, ajust) => {
+    const ore = pco(l);
+    const plati = oameni.filter((p) => p.cheie.startsWith('u:') || ore.get(p.cheie));
+    plati.forEach((p, i) => {
+      let r = { brut: p.cheie.startsWith('e:') ? 0 : baza(p, i), zile_co: 0, zile_cm: 0, ore_pco: ore.get(p.cheie) || 0 };
+      r.brut += r.ore_pco * 6150;
+      r = ajust(p, r);
+      run('INSERT INTO sal_stat (org_id, luna, rand, nume, persoana, brut, net, ore_pco, zile_co, zile_cm, importat_de) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)',
+        org, l, i + 1, p.nume, p.cheie, r.brut, Math.round(r.brut * 0.585), r.ore_pco, r.zile_co, r.zile_cm, cont);
+    });
+  };
+  tx(() => {
+    // acum două luni: statul de bază, preluat
+    stat(L2, (p, r) => r);
+    run("INSERT INTO sal_luni (org_id, luna, stare, trimisa_la, trimisa_de, preluata_la, preluata_de) VALUES (?, ?, 'preluata', datetime('now'), ?, datetime('now'), ?)", org, L2, sec, cont);
+    // luna trecută: un concediu de odihnă, unul medical, un spor nou; statul are o zi de CM în minus și un salt de brut neexplicat
+    v(L1, a, 'co', zi(L1, 10), zi(L1, 12), 3, '', 'Cererea nr. DEMO-14');
+    v(L1, b, 'cm', zi(L1, 5), zi(L1, 9), 5, 'Cod indemnizație 01 (boală obișnuită), certificat DEMO 0001234', 'Certificat medical DEMO');
+    v(L1, c, 'spor', zi(L1, 1), '', 0, 'Spor pentru clasa simultană (exemplu)', 'Decizia DEMO-7');
+    stat(L1, (p, r) => {
+      if (p.cheie === a.cheie) r.zile_co = 3;
+      if (p.cheie === b.cheie) r.zile_cm = 4; // în variabile sunt 5: verificarea arată nepotrivirea
+      if (p.cheie === c.cheie) r.brut += 32000;
+      if (d && p.cheie === d.cheie) r.brut += 120000; // salt fără variabilă: verificarea atenționează
+      return r;
+    });
+    run("INSERT INTO sal_luni (org_id, luna, stare, trimisa_la, trimisa_de) VALUES (?, ?, 'trimisa', datetime('now'), ?)", org, L1, sec);
+    // luna aceasta: în lucru
+    v(L0, c, 'co', zi(L0, 3), zi(L0, 4), 2, '', 'Cererea nr. DEMO-21');
+    if (d) v(L0, d, 'incadrare', zi(L0, 1), '', 0, 'Trece la gradul didactic II (exemplu)', 'Decizia DEMO-9');
+  });
+}
+
 function seedDemo() {
   if (one('SELECT 1 AS x FROM organizations WHERE name = ?', DEMO_NAME)) {
     completeazaDemo();
@@ -271,6 +329,7 @@ function seedDemo() {
     completeazaCabDemo();
     completeazaOpmeDemo();
     completeazaForexebugDemo();
+    completeazaSalariiDemo();
     return false;
   }
   tx(() => {
@@ -378,6 +437,7 @@ function seedDemo() {
   completeazaCabDemo();
   completeazaOpmeDemo();
   completeazaForexebugDemo();
+  completeazaSalariiDemo();
   printAccounts();
   return true;
 }

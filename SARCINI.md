@@ -116,7 +116,9 @@ Detaliile, deciziile și lista platformelor din piață sunt în `docs/contabili
 - [x] Forexebug (v128, nepublicat): calendarul raportărilor (formularele trecute de contabil; lista obișnuită doar
   la cerere, „de verificat”), stările depus / validat / respins, alerte, reconcilierea plăților ALOP cu cele raportate.
   Nu întocmim și nu depunem raportările; nu ghicim formatul lor. Sărbătorile legale nu mută termenul (de adăugat).
-- [ ] EduSAL.
+- [x] EduSAL (v128, nepublicat): variabilele lunii (concedii, absențe, modificări; orele PCO aprobate), fluxul
+  trimisă → preluată, verificarea statului lipit din Excel (coloanele noastre), dosarul ALOP pentru salarii.
+  Nu calculăm salarii; nu ghicim formatul EduSAL. Toate cele 7 părți de contabilitate sunt făcute.
 
 ## Conturi de personal + director gratuit + pontaj (făcut în v127, nepublicat)
 - [x] Roluri noi:

@@ -1,4 +1,4 @@
-// Articolele manualului: biroul școlii (personal, pontaj, plata cu ora, ALOP și CFP, bugetul și CAB, plățile OPME, Forexebug, licența). Se actualizează odată cu paginile.
+// Articolele manualului: biroul școlii (personal, pontaj, plata cu ora, ALOP și CFP, bugetul și CAB, plățile OPME, Forexebug, salariile EduSAL, licența). Se actualizează odată cu paginile.
 export default [
   {
     id: 'birou-conturi-personal',
@@ -10,7 +10,7 @@ export default [
     note: [
       'Contul îl face directorul din **🎓 Profesori și personal**. Personalul de proiect (de exemplu, expertul angajat în PRIMII) îl poate face și coordonatorul de proiect.',
       'Nu există limită: se pot face oricâte conturi de acest fel și nu ocupă locuri de profesor din licență.',
-      'Văd: **🗂️ Biroul școlii**, **⏱️ Pontaj** și **📁 Documente**. Secretariatul și contabilitatea văd și **🕐 Plata cu ora**, **🧾 ALOP și CFP**, **📑 Bugetul și CAB**, **💸 Plăți (OPME)** și **📅 Forexebug**.',
+      'Văd: **🗂️ Biroul școlii**, **⏱️ Pontaj** și **📁 Documente**. Secretariatul și contabilitatea văd și **🕐 Plata cu ora**, **🧾 ALOP și CFP**, **📑 Bugetul și CAB**, **💸 Plăți (OPME)**, **📅 Forexebug** și **💶 Salarii (EduSAL)**.',
       'Nu văd clasele, elevii (nici numele lor), jocurile, lecțiile, întrebările, temele și invitațiile.',
       'Secretariatul vede emailul și telefonul colegilor; contabilitatea și personalul de proiect, doar numele.',
     ],
@@ -25,7 +25,7 @@ export default [
     note: [
       'Sus: licența școlii, numărul de elevi, de clase și de profesori.',
       'Clasele cele mai active și lista personalului.',
-      'Scurtături spre **⏱️ Pontaj**, **🕐 Plata cu ora**, **🧾 ALOP și CFP**, **📑 Bugetul și CAB**, **💸 Plăți (OPME)**, **📅 Forexebug** și **📁 Documente**.',
+      'Scurtături spre **⏱️ Pontaj**, **🕐 Plata cu ora**, **🧾 ALOP și CFP**, **📑 Bugetul și CAB**, **💸 Plăți (OPME)**, **📅 Forexebug**, **💶 Salarii (EduSAL)** și **📁 Documente**.',
     ],
   },
   {
@@ -268,6 +268,43 @@ export default [
       'Plățile din ALOP intră în luna în care s-a trecut plata (pasul „Plătit”).',
       'O diferență poate veni dintr-o plată netrecută în ALOP, dintr-un articol greșit sau dintr-o plată făcută în altă lună.',
       'Totul se descarcă cu **„⬇️ Pentru Excel”**, ca tabel de lucru.',
+    ],
+  },
+  {
+    id: 'birou-salarii-variabile',
+    titlu: 'Cum pregătesc datele lunii pentru salarii (EduSAL)?',
+    roluri: ['director', 'secretariat', 'contabilitate'],
+    pagini: ['/scoala/:orgId/salarii'],
+    cuvinte: 'salarii edusal variabile concediu odihna medical fara plata absente spor incadrare grad stat de plata',
+    pasi: [
+      'Meniu → **💶 Salarii (EduSAL)**. Alegeți luna cu săgețile.',
+      'Apăsați **„+ Variabilă”** (sau „+” în dreptul unei persoane): concediu de odihnă, medical, fără plată, absențe, modificare de spor sau de încadrare.',
+      'La concedii și absențe treceți intervalul și zilele lucrătoare. La concediul medical, în detalii, codul indemnizației și seria certificatului.',
+      'Orele plătite cu ora apar singure, după ce directorul aprobă luna în **🕐 Plata cu ora**.',
+      'Când ați terminat, apăsați **„📤 Trimite contabilității”**. Contabilitatea le trece în EduSAL și apasă **„✔ Preluată în EduSAL”**: luna se blochează.',
+    ],
+    note: [
+      'Salariile nu se calculează în platformă: se calculează tot în EduSAL. Aici sunt doar datele de intrare.',
+      'După trimitere, doar contabilitatea și directorul mai corectează. O lună preluată se poate redeschide cu **„↩ Redeschide”**.',
+      '**„⬇️ Pentru Excel”** descarcă variabilele lunii ca tabel de lucru, nu ca fișier de import în EduSAL.',
+    ],
+  },
+  {
+    id: 'birou-salarii-stat',
+    titlu: 'Cum verific statul de plată primit din EduSAL?',
+    roluri: ['director', 'contabilitate'],
+    pagini: ['/scoala/:orgId/salarii'],
+    cuvinte: 'stat de plata edusal verificare brut net nepotriviri alop salarii dosar',
+    pasi: [
+      'Meniu → **💶 Salarii (EduSAL)**, luna dorită → **„📋 Încarcă statul din EduSAL”**.',
+      'Lipiți din Excel o linie pe persoană: **Nume; Brut; Net; Ore PCO; Zile CO; Zile CM**.',
+      'Aplicația compară fiecare rând cu variabilele lunii și cu luna trecută: ⛔ nepotriviri (ore, zile CO/CM, net peste brut), ⚠️ de văzut (nume negăsit, brut schimbat mult fără motiv, persoane lipsă).',
+      'Când statul e în regulă, apăsați **„🧾 Fă dosarul ALOP pentru salarii”**, cu sursa și suma. Dosarul merge apoi pe drumul obișnuit din ALOP.',
+    ],
+    note: [
+      'Numele se potrivesc fără diacritice și în orice ordine a cuvintelor.',
+      'După ce s-a făcut dosarul ALOP, statul lunii nu se mai schimbă.',
+      'Statul îl încarcă și dosarul îl face doar contabilitatea.',
     ],
   },
   {
