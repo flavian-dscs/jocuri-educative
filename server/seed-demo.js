@@ -227,6 +227,42 @@ function completeazaOpmeDemo() {
   });
 }
 
+/** Forexebug în demo: lista obișnuită de formulare, depunerile anului (una respinsă, una întârziată) și reconcilierea. */
+function completeazaForexebugDemo() {
+  const org = one('SELECT id FROM organizations WHERE name = ?', DEMO_NAME)?.id;
+  if (!org) return;
+  const { perioade, OBISNUITE } = require('./routes/forexebug');
+  if (one('SELECT 1 AS x FROM fx_formulare WHERE org_id = ?', org)) return;
+  const cont = one("SELECT id FROM users WHERE email = 'contabil@scoala-demo.ro'")?.id;
+  if (!cont) return;
+  const an = new Date().getFullYear();
+  const azi = new Date().toISOString().slice(0, 10);
+  tx(() => {
+    for (const [cod, denumire, periodicitate, zi] of OBISNUITE) run('INSERT INTO fx_formulare (org_id, cod, denumire, periodicitate, zi_termen, de_verificat) VALUES (?, ?, ?, ?, ?, 1)', org, cod, denumire, periodicitate, zi);
+    const forms = all('SELECT * FROM fx_formulare WHERE org_id = ? ORDER BY cod', org);
+    let ultimaTrecuta = null; // cea mai recentă perioadă lunară cu termenul trecut: acolo arătăm o respingere și o întârziere
+    for (const f of forms)
+      for (const p of perioade(f, an))
+        if (p.termen < azi && f.periodicitate === 'lunar' && (!ultimaTrecuta || p.perioada > ultimaTrecuta)) ultimaTrecuta = p.perioada;
+    for (const f of forms)
+      for (const p of perioade(f, an)) {
+        if (p.termen >= azi) continue;
+        let stare = 'validat';
+        let obs = '';
+        if (p.perioada === ultimaTrecuta && f.cod === 'F1115') continue; // întârziat
+        if (p.perioada === ultimaTrecuta && f.cod === 'F1102') (stare = 'respins'), (obs = 'Exemplu: totalurile nu se potriveau cu balanța; de retrimis.');
+        if (p.perioada === ultimaTrecuta && f.cod === 'F1118') stare = 'depus';
+        run('INSERT INTO fx_depuneri (org_id, formular_id, perioada, stare, data, referinta, observatii, user_id) VALUES (?, ?, ?, ?, ?, ?, ?, ?)', org, f.id, p.perioada, stare, p.termen, `DEMO-${f.cod}-${p.perioada}`, obs, cont);
+      }
+    // reconcilierea: plățile demo din ALOP, raportate; la apă suma raportată diferă, ca să se vadă diferența
+    for (const r of all(
+      `SELECT CAST(substr(p.created_at, 6, 2) AS INTEGER) AS luna, d.sursa, d.articol, COALESCE(d.lichidat, d.suma) AS suma
+         FROM alop_dosare d JOIN alop_pasi p ON p.dosar_id = d.id AND p.pas = 'plata' WHERE d.org_id = ? AND substr(p.created_at, 1, 4) = ?`,
+      org, String(an),
+    )) run('INSERT OR REPLACE INTO fx_executie (org_id, an, luna, sursa, articol, platit, user_id) VALUES (?, ?, ?, ?, ?, ?, ?)', org, an, r.luna, r.sursa, r.articol, /Apă/.test(r.articol) ? r.suma - 2000 : r.suma, cont);
+  });
+}
+
 function seedDemo() {
   if (one('SELECT 1 AS x FROM organizations WHERE name = ?', DEMO_NAME)) {
     completeazaDemo();
@@ -234,6 +270,7 @@ function seedDemo() {
     completeazaAlopDemo();
     completeazaCabDemo();
     completeazaOpmeDemo();
+    completeazaForexebugDemo();
     return false;
   }
   tx(() => {
@@ -340,6 +377,7 @@ function seedDemo() {
   completeazaAlopDemo();
   completeazaCabDemo();
   completeazaOpmeDemo();
+  completeazaForexebugDemo();
   printAccounts();
   return true;
 }

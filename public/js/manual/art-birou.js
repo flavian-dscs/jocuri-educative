@@ -1,4 +1,4 @@
-// Articolele manualului: biroul școlii (personal, pontaj, plata cu ora, ALOP și CFP, bugetul și CAB, plățile OPME, licența). Se actualizează odată cu paginile.
+// Articolele manualului: biroul școlii (personal, pontaj, plata cu ora, ALOP și CFP, bugetul și CAB, plățile OPME, Forexebug, licența). Se actualizează odată cu paginile.
 export default [
   {
     id: 'birou-conturi-personal',
@@ -10,7 +10,7 @@ export default [
     note: [
       'Contul îl face directorul din **🎓 Profesori și personal**. Personalul de proiect (de exemplu, expertul angajat în PRIMII) îl poate face și coordonatorul de proiect.',
       'Nu există limită: se pot face oricâte conturi de acest fel și nu ocupă locuri de profesor din licență.',
-      'Văd: **🗂️ Biroul școlii**, **⏱️ Pontaj** și **📁 Documente**. Secretariatul și contabilitatea văd și **🕐 Plata cu ora**, **🧾 ALOP și CFP**, **📑 Bugetul și CAB** și **💸 Plăți (OPME)**.',
+      'Văd: **🗂️ Biroul școlii**, **⏱️ Pontaj** și **📁 Documente**. Secretariatul și contabilitatea văd și **🕐 Plata cu ora**, **🧾 ALOP și CFP**, **📑 Bugetul și CAB**, **💸 Plăți (OPME)** și **📅 Forexebug**.',
       'Nu văd clasele, elevii (nici numele lor), jocurile, lecțiile, întrebările, temele și invitațiile.',
       'Secretariatul vede emailul și telefonul colegilor; contabilitatea și personalul de proiect, doar numele.',
     ],
@@ -25,7 +25,7 @@ export default [
     note: [
       'Sus: licența școlii, numărul de elevi, de clase și de profesori.',
       'Clasele cele mai active și lista personalului.',
-      'Scurtături spre **⏱️ Pontaj**, **🕐 Plata cu ora**, **🧾 ALOP și CFP**, **📑 Bugetul și CAB**, **💸 Plăți (OPME)** și **📁 Documente**.',
+      'Scurtături spre **⏱️ Pontaj**, **🕐 Plata cu ora**, **🧾 ALOP și CFP**, **📑 Bugetul și CAB**, **💸 Plăți (OPME)**, **📅 Forexebug** și **📁 Documente**.',
     ],
   },
   {
@@ -231,6 +231,43 @@ export default [
       'Cât timp un dosar e într-un lot, nu se plătește și nu se anulează separat. Lotul se poate anula cu **„✖”**.',
       'Platforma nu face fișierul OPME și nu trimite nimic la Trezorerie: OPME se întocmește, se semnează și se trimite tot în Forexebug.',
       'Loturile le pregătesc directorul sau contabilitatea. Secretariatul doar le vede.',
+    ],
+  },
+  {
+    id: 'birou-forexebug-calendar',
+    titlu: 'Cum țin evidența raportărilor din Forexebug?',
+    roluri: ['director', 'contabilitate', 'secretariat'],
+    pagini: ['/scoala/:orgId/forexebug'],
+    cuvinte: 'forexebug raportari termen calendar formular depus validat respins f1118 f1115 f1102 trezorerie',
+    pasi: [
+      'Meniu → **📅 Forexebug**. Sus, la **De urmărit**, sunt raportările întârziate și cele cu termen în următoarele 5 zile.',
+      'Prima dată adăugați formularele pe care le depune școala: **„+ Formular”** (codul, cât de des, ziua termenului) sau **„📋 Adaugă lista obișnuită”**.',
+      'După ce depuneți în Forexebug, apăsați **„✏️”** la perioada respectivă și treceți starea: depus, validat sau respins, cu numărul și data.',
+      'Dacă un formular e respins, treceți motivul. Rămâne la „De urmărit” până îl treceți ca depus din nou.',
+      'Lunile trecute deja validate se ascund din calendar; le vedeți cu **„Tot anul”**.',
+    ],
+    note: [
+      'Termenul e ziua aleasă din luna de după perioadă. Dacă pică sâmbătă sau duminică, aplicația îl mută pe luni. Sărbătorile legale nu le mută: verificați-le.',
+      'Lista obișnuită e marcată **„de verificat”**: denumirile și termenele se confirmă cu contabilul. Când corectați un formular cu „✏️”, marcajul dispare.',
+      'Platforma nu întocmește și nu depune raportările: ele se fac tot în Forexebug. Aici țineți doar evidența.',
+      'Stările le trece contabilitatea. Directorul și secretariatul văd calendarul.',
+    ],
+  },
+  {
+    id: 'birou-forexebug-reconciliere',
+    titlu: 'Cum verific dacă plățile raportate se potrivesc cu ALOP?',
+    roluri: ['director', 'contabilitate'],
+    pagini: ['/scoala/:orgId/forexebug'],
+    cuvinte: 'reconciliere executie platit raportat diferenta alop forexebug cont de executie',
+    pasi: [
+      'Meniu → **📅 Forexebug** → **Reconcilierea plăților**. Pe fiecare lună, sursă și articol apare cât s-a plătit în ALOP.',
+      'Cu **„✏️”** treceți cât s-a raportat ca plătit în Forexebug (din contul de execuție). Sumele lipsă le adăugați cu **„+ Sumă raportată”**.',
+      'Coloana **Diferența** arată în roșu ce nu se potrivește. ✔ 0 înseamnă că suma e aceeași.',
+    ],
+    note: [
+      'Plățile din ALOP intră în luna în care s-a trecut plata (pasul „Plătit”).',
+      'O diferență poate veni dintr-o plată netrecută în ALOP, dintr-un articol greșit sau dintr-o plată făcută în altă lună.',
+      'Totul se descarcă cu **„⬇️ Pentru Excel”**, ca tabel de lucru.',
     ],
   },
   {

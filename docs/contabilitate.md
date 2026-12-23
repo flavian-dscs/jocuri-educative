@@ -235,3 +235,23 @@ De întrebat contabilul (pentru OPME):
 - Câte plăți puneți de obicei într-un OPME? Le grupați pe surse sau și pe articole?
 - Ce scrieți la explicația plății (lungimea maximă, formula)?
 - Ne puteți arăta un OPME cu date de test, ca să verificăm dacă merită un export în formatul lui?
+
+## Forexebug: calendarul raportărilor și reconcilierea (v128)
+
+- Raportările se întocmesc, se semnează și se depun tot în Forexebug. Platforma ține evidența și arată ce urmează.
+- **Formularele** le trece contabilul: codul, denumirea, cât de des (lunar, trimestrial, anual) și ziua termenului din
+  luna de după perioadă (la anual, luna și ziua din anul următor). Butonul „Adaugă lista obișnuită” pune F1118 (ziua 5),
+  F1115 și F1102 (ziua 20), F1144 trimestrial (ziua 25), din notițele noastre, **marcate „de verificat”**: nu le-am
+  confirmat pe actul normativ. Corectarea unui formular scoate marcajul.
+- Termenul care pică sâmbăta sau duminica trece pe luni. Sărbătorile legale nu sunt încă luate în calcul.
+- **Stările** pe perioadă: depus, validat, respins (cu motiv), cu numărul / recipisa și data. Alerte: întârziate și
+  termenele din următoarele 5 zile; un formular respins rămâne în alertă până e depus din nou.
+- **Reconcilierea**: plățile din ALOP (luna = data pasului „Plătit”), pe lună, sursă și articol, lângă sumele raportate
+  ca plătite în Forexebug (introduse de contabil din contul de execuție); diferențele sunt evidențiate.
+- CSV-ul e tabel de lucru. În demo: lista obișnuită, depuneri validate pe lunile trecute, o întârziere, o respingere
+  și o diferență de 20 lei la apă.
+
+De întrebat contabilul (pentru Forexebug):
+- Ce formulare depuneți lunar, trimestrial și anual, și cu ce termene exacte?
+- Ce raport din Forexebug folosiți pentru plățile pe articole (contul de execuție)? Îl puteți exporta în Excel?
+- Ați vrea și importul acelui raport în platformă, în loc să treceți sumele de mână?

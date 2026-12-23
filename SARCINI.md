@@ -113,7 +113,10 @@ Detaliile, deciziile și lista platformelor din piață sunt în `docs/contabili
   - loturi de plăți din ordonanțările aprobate, câte o sursă (un cont plătitor) pe lot;
   - verificări: IBAN și CUI (cifrele de control), contul școlii la Trezorerie, suma, codul din CAB;
   - pregătit → trimis în Forexebug → plătit (dosarele ALOP devin plătite); borderou și CSV de lucru, nu fișierul OPME.
-- [ ] Forexebug, apoi EduSAL.
+- [x] Forexebug (v128, nepublicat): calendarul raportărilor (formularele trecute de contabil; lista obișnuită doar
+  la cerere, „de verificat”), stările depus / validat / respins, alerte, reconcilierea plăților ALOP cu cele raportate.
+  Nu întocmim și nu depunem raportările; nu ghicim formatul lor. Sărbătorile legale nu mută termenul (de adăugat).
+- [ ] EduSAL.
 
 ## Conturi de personal + director gratuit + pontaj (făcut în v127, nepublicat)
 - [x] Roluri noi:

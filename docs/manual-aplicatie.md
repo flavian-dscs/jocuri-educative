@@ -103,7 +103,7 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
 | `art-scoala.js` | Primii pași și școala (director, profesori) |
 | `art-clasa.js` | La clasă: lecții, jocuri, unelte |
 | `art-elevi.js` | Elevii: evaluare, teme, ÎR, părinți, fișa elevului |
-| `art-birou.js` | Biroul școlii: pontaj, plata cu ora, ALOP și CFP, bugetul și CAB, plățile OPME, documente |
+| `art-birou.js` | Biroul școlii: pontaj, plata cu ora, ALOP și CFP, bugetul și CAB, plățile OPME, Forexebug, documente |
 
 - Fiecare articol are: `id`, `titlu` (o întrebare), `roluri`, `pagini` (rutele din `public/js/app.js` unde apare la
   „❔ Cum fac?”), `cuvinte` (sinonime pentru căutare), `pasi` și `note`. Butoanele se scriu **îngroșat**, cu „…”.
@@ -175,6 +175,11 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
   verificate înainte de Forexebug: IBAN și CUI cu cifrele de control, contul școlii la Trezorerie, suma, codul din CAB.
   Lotul: pregătit → trimis în Forexebug (cu numărul) → plătit (dosarele ALOP trec la „Plătit”, cu OP-ul completat).
   Borderou de tipărit și CSV ca tabel de lucru (nu fișierul OPME). Articol nou: `birou-opme-lot`.
+- **📅 Forexebug**: calendarul raportărilor pe an. Formularele le trece contabilul (cod, lunar / trimestrial / anual,
+  ziua termenului); lista „obișnuită” se adaugă la cerere, marcată „de verificat”. Termenul trece de pe weekend pe
+  luni. Pentru fiecare perioadă: depus / validat / respins (cu numărul și motivul); alerte pentru întârzieri și
+  termenele din următoarele 5 zile. Reconcilierea: plățile din ALOP pe lună, sursă și articol, lângă sumele
+  raportate, cu diferențele în roșu. Articole noi: `birou-forexebug-calendar`, `birou-forexebug-reconciliere`.
 
 ### v127 (publicată pe 23 decembrie 2026)
 - **Conturi pentru secretariat, contabilitate și personal de proiect**:

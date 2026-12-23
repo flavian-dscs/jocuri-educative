@@ -70,7 +70,7 @@ export default [
     pasi: [],
     note: [
       'Sus, sub numele școlii: **⭐ Clasele mele**, **🎮 Jocuri**, **❓ Întrebări**, **🎯 PRIMII**, **⏱️ Pontaj** și **🕐 Plata cu ora**.',
-      'Directorul mai vede: **🏠 Panoul școlii**, **🏷️ Toate clasele**, **🎓 Profesori și personal**, **🎒 Elevi**, **🗂️ Biroul școlii**, **🧾 ALOP și CFP**, **📑 Bugetul și CAB**, **💸 Plăți (OPME)**, **📈 Raportul ÎR** și **📜 Jurnal**.',
+      'Directorul mai vede: **🏠 Panoul școlii**, **🏷️ Toate clasele**, **🎓 Profesori și personal**, **🎒 Elevi**, **🗂️ Biroul școlii**, **🧾 ALOP și CFP**, **📑 Bugetul și CAB**, **💸 Plăți (OPME)**, **📅 Forexebug**, **📈 Raportul ÎR** și **📜 Jurnal**.',
       'Mai jos, secțiunea **Clasa mea** cuprinde paginile clasei deschise, grupate pe: Pe tablă, Lecții și teme, Remediere, Rapoarte și părinți. Dacă aveți mai multe clase, o alegeți din lista de sub titlu.',
       'În partea de jos a meniului: numele și rolul dumneavoastră, **🔊 Sunete pornite**, **🤝 Invită un coleg**, **🎖️ Adeverință portofoliu**, **📘 Manualul aplicației**, **👤 Contul meu** și **🚪 Ieșire**.',
       'În bara de sus a paginii: **„← Înapoi”**, mărimea scrisului (**A−** și **A+**), **🔤 Ușor de citit**, **🌓 Contrast**, **❔ Cum fac?** (articolele din manual pentru pagina deschisă, fiecare cu **👉 Arată-mi**) și **❓ Ghid**.',
@@ -294,7 +294,7 @@ export default [
     ],
     note: [
       'Aceste conturi nu au acces la clase, elevi, jocuri sau lecții. Ele văd biroul școlii (licența și rapoartele, fără nume de elevi), pontajul și documentele.',
-      'Personalul de proiect nu vede **Plata cu ora**, **ALOP și CFP**, **Bugetul și CAB** și **Plăți (OPME)**.',
+      'Personalul de proiect nu vede **Plata cu ora**, **ALOP și CFP**, **Bugetul și CAB**, **Plăți (OPME)** și **Forexebug**.',
       'Nu ocupă locuri de profesor din licență și puteți face oricâte.',
     ],
   },
