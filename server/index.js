@@ -198,8 +198,8 @@ if (require.main === module) {
   setInterval(() => N.rezumatSeara().catch((e) => console.error('Rezumat seara:', e.message)), 10 * 60e3).unref();
   // duminică seara: raportul săptămânii pentru părinți (în aplicație, pe email și pe telefon)
   setInterval(() => N.raportSaptamanal().catch((e) => console.error('Raport săptămânal:', e.message)), 10 * 60e3).unref();
-  // 🎁 mesajul „mâine se termină cele 7 zile de Premium gratuit” (o dată pe cont)
-  setInterval(() => { try { N.finalProba(); } catch (e) { console.error('Final probă:', e.message); } }, 30 * 60e3).unref();
+  // ⭐ Premium (gratuit sau plătit): mesajele „mai aveți 3 / 2 / 1 zile” (câte o dată fiecare)
+  setInterval(() => { try { N.mementouriPremium(); } catch (e) { console.error('Mementouri Premium:', e.message); } }, 30 * 60e3).unref();
   require('./cp-exercitii').incarca(); // întrebările de la pregătitoare (Mina, traseul, concursul)
   require('./lectii-animate').incarca(); // titlurile lecțiilor animate, pentru mesaje și raport
   setInterval(() => require('./comunitate').incheie(), 30 * 60e3).unref(); // liga: încheie săptămâna trecută

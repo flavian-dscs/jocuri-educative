@@ -51,16 +51,29 @@ test('proba Premium la înscriere: oprită în teste, 7 zile după lansare, apoi
     const copil = (await b('POST', '/copii', { first_name: 'Ana', grade: 2, gender: 'F' })).body.copil;
     assert.equal(F.ramas(copil.id), null, 'Premium: fără limită de timp');
 
-    // cu o zi înainte de final: un singur mesaj pentru părinte
+    // cu 3, 2 și 1 zile înainte de final: câte un mesaj, fiecare o singură dată
     const p = one('SELECT * FROM parents WHERE email = ?', 'nou@ex.ro');
-    assert.equal(N.finalProba(), 0, 'încă nu');
-    run('UPDATE parents SET premium_until = ? WHERE id = ?', new Date(Date.now() + 20 * 3600e3).toISOString(), p.id);
-    assert.equal(N.finalProba(), 1);
-    assert.equal(N.finalProba(), 0, 'o singură dată');
-    const m = all("SELECT * FROM notificari WHERE parent_id = ? AND kind = 'premium'", p.id);
-    assert.equal(m.length, 1);
-    assert.match(m[0].title, /Mâine se termină/);
+    const pana = Date.parse(p.premium_until);
+    const mesaje = () => all("SELECT title FROM notificari WHERE parent_id = ? AND kind = 'premium' ORDER BY id", p.id).map((x) => x.title);
+    assert.equal(N.mementouriPremium(pana - 5 * 864e5), 0, 'încă nu: mai sunt 5 zile');
+    assert.equal(N.mementouriPremium(pana - 2.5 * 864e5), 1, 'mai sunt 3 zile (rotunjit în sus)');
+    assert.equal(N.mementouriPremium(pana - 2.4 * 864e5), 0, 'o singură dată');
+    assert.equal(N.mementouriPremium(pana - 1.5 * 864e5), 1, 'mai sunt 2 zile');
+    assert.equal(N.mementouriPremium(pana - 0.5 * 864e5), 1, 'mai e o zi');
+    assert.equal(N.mementouriPremium(pana - 0.2 * 864e5), 0);
+    assert.deepEqual(mesaje(), ['Mai aveți 3 zile de Premium gratuit', 'Mai aveți 2 zile de Premium gratuit', 'Mai aveți o zi de Premium gratuit']);
     assert.equal((await b('GET', '/notificari')).status, 200);
+
+    // abonament plătit care se reînnoiește singur: „se reînnoiește în 3 zile”; abonament oprit: „mai aveți…”
+    const lunar = new Date(Date.now() + 2.5 * 864e5).toISOString();
+    run("UPDATE parents SET abonament = 'active', abonament_plan = 'luna', abonament_anulat = 0, premium_until = ? WHERE id = ?", lunar, p.id);
+    assert.equal(N.mementouriPremium(), 1);
+    assert.equal(mesaje().at(-1), 'Abonamentul Premium lunar se reînnoiește în 3 zile');
+    const anual = new Date(Date.now() + 0.5 * 864e5).toISOString();
+    run("UPDATE parents SET abonament_plan = 'an', abonament_anulat = 1, premium_until = ? WHERE id = ?", anual, p.id);
+    assert.equal(N.mementouriPremium(), 1);
+    assert.equal(mesaje().at(-1), 'Mai aveți o zi de Premium');
+    run("UPDATE parents SET abonament = NULL, abonament_plan = NULL, abonament_anulat = 0 WHERE id = ?", p.id);
 
     // după cele 7 zile: planul gratuit, 10 minute pe zi
     run('UPDATE parents SET premium_until = ? WHERE id = ?', new Date(Date.now() - 1000).toISOString(), p.id);

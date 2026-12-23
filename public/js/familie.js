@@ -1885,7 +1885,7 @@ async function incarcaMesaje(cardNotif) {
           n.citita = true;
           incarcaMesaje(cardNotif);
         } },
-          h('span', { class: 'ic' }, '🎁'),
+          h('span', { class: 'ic' }, '⭐'),
           h('span', { class: 't' }, h('b', {}, n.title), h('small', {}, `${x.text || ''} · ${cand(n.created_at)}`)),
           h('span', {}, '')));
     }
