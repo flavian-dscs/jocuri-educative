@@ -205,7 +205,15 @@ async function genereaza(id, a) {
   const harta = {};
   let noi = 0, caractere = 0;
   const limba = M.LECTIE.limba;
-  for (const { cine, text } of C.replici(M)) {
+  // vocile de dinainte (literele încă nerostite românește): rămân folosite până se înregistrează replica nouă
+  const hartaVeche = await readFile(path.join(dosar, 'voci.json'), 'utf8').then(JSON.parse, () => ({}));
+  const pastreazaVechea = (cine, text, vechi = []) => {
+    for (const v of vechi) {
+      const f = v !== text && hartaVeche[`${cine}|${v}`];
+      if (f) harta[`${cine}|${v}`] = f;
+    }
+  };
+  for (const { cine, text, vechi } of C.replici(M)) {
     const voce = voci[cine];
     const parti = limba ? bucati(text, M.STRAINE) : [{ text, strain: false }];
     const mixt = parti.some((b) => b.strain);
@@ -217,6 +225,7 @@ async function genereaza(id, a) {
     const unde = path.join(dosar, fisier);
     if (await access(unde).then(() => true, () => false)) continue;
     if (a.proba) {
+      pastreazaVechea(cine, text, vechi);
       noi++, (caractere += text.length);
       if (a.arata && mixt) console.log(`  ${cine}  ${parti.map((b) => (b.strain ? `[${b.text}]` : b.text)).join(' ')}`);
       continue;
@@ -239,6 +248,7 @@ async function genereaza(id, a) {
     } catch (e) {
       if (!e.lipsa) throw e;
       delete harta[`${cine}|${text}`];
+      pastreazaVechea(cine, text, vechi);
       continue;
     }
     await writeFile(unde, audio);

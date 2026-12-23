@@ -1,5 +1,5 @@
 'use strict';
-// 👫 Jocurile în grup, în direct: până la 4 copii în aceeași cameră (Lumea Cuburilor, Orașul Isteț, Bătălia Culorilor).
+// 👫 Jocurile în grup, în direct: până la 4 copii în aceeași cameră (Lumea Cuburilor, Orașul sKOOLplay, Bătălia Culorilor).
 //  - gazda deschide camera și își invită prietenii (doar prietenii aprobați de părinți); intră doar cei invitați;
 //  - fără chat: doar reacții dintr-o listă fixă; copiii apar cu prenumele, inițiala și avatarul;
 //  - gazda poate trimite pe oricine acasă (nu mai poate intra în camera asta);
@@ -7,7 +7,7 @@
 //  - în Lumea Cuburilor fiecare cub e verificat aici: cine îl pune îl plătește din inventarul lui, iar un musafir
 //    poate scoate doar cuburile puse de el. Insula gazdei stă în memorie cât e camera deschisă și se scrie în
 //    baza de date la câteva secunde și la închidere.
-//  - în Orașul Isteț fiecare își conduce mașina în orașul lui (același plan pentru toți); se văd mașinile celor din
+//  - în Orașul sKOOLplay fiecare își conduce mașina în orașul lui (același plan pentru toți); se văd mașinile celor din
 //    același cartier, reacțiile și anunțurile jocului (o tură terminată, un drum cu trenul).
 //  - în Bătălia Culorilor telefonul gazdei „ține” valurile (țintele, șefii); serverul doar duce mai departe starea
 //    țintelor, stropii prietenilor care le nimeresc și cine a spălat ce. Fiecare își primește pe server runda lui.
@@ -25,7 +25,7 @@ const REACTII = {
   salut: '👋 Salut!', hai: '🏃 Hai după mine!', uite: '👀 Uite aici!', bravo: '👏 Bravo!',
   super: '🤩 Super!', haha: '😄 Haha!', inima: '❤️', stea: '⭐', ajutor: '🧱 Mă ajuți?', casa: '🏠 Facem o casă?',
 };
-const JOCURI = { lume: { titlu: 'Lumea Cuburilor împreună', icon: '🏝️' }, oras: { titlu: 'Orașul Isteț împreună', icon: '🏙️' }, culori: { titlu: 'Bătălia Culorilor împreună', icon: '💦' } };
+const JOCURI = { lume: { titlu: 'Lumea Cuburilor împreună', icon: '🏝️' }, oras: { titlu: 'Orașul sKOOLplay împreună', icon: '🏙️' }, culori: { titlu: 'Bătălia Culorilor împreună', icon: '💦' } };
 const SC = () => require('./setari-copil');
 const reactiiPentru = (joc) => (joc === 'oras' ? Or().REACTII : REACTII);
 

@@ -181,6 +181,9 @@ export function pornesteTur(pasi, { antet = (i, n) => `${i + 1} din ${n}`, etich
     if (t !== tinta) {
       tinta = t;
       if (t) {
+        // o pagină dintr-un grup strâns al meniului (💼 Contabilitate, 🗂️ Biroul școlii): deschidem grupul
+        const g = t.closest('.nav-grup:not(.deschis)');
+        if (g && !g.querySelector('.nav-grup-cap')?.contains(t)) g.dispatchEvent(new Event('deschide-grup'));
         const s = sidebar();
         if (s && s.contains(t) && innerWidth <= 900) s.classList.add('open');
         else s?.classList.remove('open');

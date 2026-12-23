@@ -122,6 +122,15 @@ const CLIPURI = {
   'birou-forexebug-calendar': { rol: 'contabilitate', nuApasa: [2, 3] },
   'birou-salarii-variabile': { rol: 'secretariat', nuApasa: [2, 4, 5] },
   'birou-rapoarte-luni': { rol: 'contabilitate', nuApasa: [4] },
+  // meniul: grupul 💼 Contabilitate se deschide în jos, apoi un modul; filele de sus doar se descriu
+  'birou-meniu-grupuri': { rol: 'contabilitate', tinte: { 3: { selector: '.meniu-file' } }, nuApasa: [3] },
+  // pontajul: fiecare își trece orele; directorul semnează (pe serverul de clip, nu pe cel real)
+  'birou-pontaj-trec': { rol: 'secretariat', tinte: { 2: { selector: 'input[name=activitate]', scrie: 'Arhivarea dosarelor elevilor' } } },
+  'birou-pontaj-toti': { rol: 'contabilitate', nuApasa: [3] },
+  'birou-pontaj-semnez': { rol: 'director', tinte: { 2: { selector: 'main tbody tr button.btn-primary', serie: ['✍️ Semnează pontajul', '✍️ Semnează'] }, 3: { nume: ['↩️ Retrage semnătura'] } } },
+  // documentele biroului: fișierul nu se alege în clip, așa că „⬆️ Încarcă” doar se arată
+  'birou-documente-birou': { rol: 'secretariat', tinte: { 2: { selector: 'main select', alege: 'State de plată' } }, nuApasa: [3] },
+  'birou-documente-categorii': { rol: 'secretariat', tinte: { 3: { selector: '.modal input[name=nume]', scrie: 'Inventar' } } },
   // părintele, în aplicația pentru acasă (familia demo a clasei a II-a: Sofia); „familie-nou”: contul se face în clip
   'familie-cont-nou': {
     rol: 'familie-nou',

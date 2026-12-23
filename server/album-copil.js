@@ -190,8 +190,8 @@ const JOCURI = [
   ['pictura-10', 'desene', '🖼️', '10 desene', 'ai pictat 10 planșe', (id) => n('SELECT COUNT(*) AS n FROM student_desene WHERE student_id = ? AND user_id IS NULL', id), 10],
   ['duel-primul', 'duel', '🤝', 'Primul duel', 'ai jucat primul duel cu un prieten', dueluri, 1],
   ['recap-5', 'recapitulare', '🔁', '5 recapitulări', 'ai făcut 5 recapitulări', (id) => n('SELECT COUNT(*) AS n FROM recap_familie_zi WHERE student_id = ?', id), 5],
-  // 🏙️ Orașul Isteț
-  ['oras-prima', 'oras', '🚗', 'Prima tură în oraș', 'ai terminat o tură de lucru în Orașul Isteț', (id) => n('SELECT COUNT(*) AS n FROM oras_meserii WHERE student_id = ?', id), 1],
+  // 🏙️ Orașul sKOOLplay
+  ['oras-prima', 'oras', '🚗', 'Prima tură în oraș', 'ai terminat o tură de lucru în Orașul sKOOLplay', (id) => n('SELECT COUNT(*) AS n FROM oras_meserii WHERE student_id = ?', id), 1],
   ['oras-permis', 'oras', '🪪', 'Permis de conducere', 'ai oprit corect la semaforul roșu de 10 ori', (id) => n('SELECT opriri AS n FROM oras_stare WHERE student_id = ?', id), 10],
   ['oras-postas', 'oras', '📮', 'Poștașul orașului', 'ai făcut o tură perfectă de poștaș în oraș', (id) => n("SELECT COUNT(*) AS n FROM oras_meserii WHERE student_id = ? AND meserie = 'postas' AND stele = 3", id), 1],
   ['oras-cumparator', 'oras', '🛒', 'Cumpărătorul isteț', 'ai făcut ture perfecte la Magazin și la Bancă', (id) => n("SELECT COUNT(*) AS n FROM oras_meserii WHERE student_id = ? AND meserie IN ('vanzator', 'casier') AND stele = 3", id), 2],
@@ -200,9 +200,11 @@ const JOCURI = [
   ['oras-port', 'oras', '⚓', 'Lupul de mare', 'ai lucrat în toate cele 6 meserii din Portul și Aeroportul', (id) => n("SELECT COUNT(*) AS n FROM oras_meserii WHERE student_id = ? AND meserie IN ('pilot', 'meteorolog', 'marinar', 'astronaut', 'programator', 'reciclare')", id), 6],
   ['oras-sat', 'oras', '🌾', 'Prietenul satului', 'ai lucrat în toate cele 6 meserii din Satul de lângă oraș', (id) => n("SELECT COUNT(*) AS n FROM oras_meserii WHERE student_id = ? AND meserie IN ('fermier', 'morar', 'cioban', 'olar', 'apicultor', 'fierar')", id), 6],
   ['oras-garaj', 'oras', '🚌', 'Garajul meu', 'ți-ai cumpărat un vehicul nou în garaj', (id) => n("SELECT COUNT(*) AS n FROM oras_garaj WHERE student_id = ? AND obiect LIKE 'vehicul:%'", id), 1],
-  ['oras-impreuna', 'oras', '🤝', 'Orașul cu prietenii', 'ai condus prin Orașul Isteț împreună cu un prieten', (id) => n('SELECT impreuna AS n FROM oras_stare WHERE student_id = ?', id), 1],
+  ['oras-impreuna', 'oras', '🤝', 'Orașul cu prietenii', 'ai condus prin Orașul sKOOLplay împreună cu un prieten', (id) => n('SELECT impreuna AS n FROM oras_stare WHERE student_id = ?', id), 1],
   ['oras-gasca', 'oras', '🚙', 'Gașca din oraș', 'ai condus prin oraș cu prietenii de 5 ori', (id) => n('SELECT impreuna AS n FROM oras_stare WHERE student_id = ?', id), 5],
-  ['oras-10', 'oras', '🏙️', '10 meserii în oraș', 'ai lucrat în 10 meserii din Orașul Isteț', (id) => n('SELECT COUNT(*) AS n FROM oras_meserii WHERE student_id = ?', id), 10],
+  ['oras-10', 'oras', '🏙️', '10 meserii în oraș', 'ai lucrat în 10 meserii din Orașul sKOOLplay', (id) => n('SELECT COUNT(*) AS n FROM oras_meserii WHERE student_id = ?', id), 10],
+  ['oras-casa', 'oras', '🏡', 'În vizită', 'ai răspuns bine la întrebarea unui personaj, în casa lui', (id) => n('SELECT COUNT(*) AS n FROM oras_case WHERE student_id = ? AND corecte > 0', id), 1],
+  ['oras-case', 'oras', '🏘️', 'Prietenul personajelor', 'ai răspuns bine în toate cele 21 de case de pe Strada personajelor', (id) => n('SELECT COUNT(*) AS n FROM oras_case WHERE student_id = ? AND corecte > 0', id), 21],
   // ♟️ Școala de șah
   ['sah-prima', 'sah', '♟️', 'Primul pion', 'ai terminat prima lecție de șah', (id) => n('SELECT COUNT(*) AS n FROM sah_lectii WHERE student_id = ?', id), 1],
   ['sah-calul', 'sah', '🐴', 'Calul săritor', 'ai învățat cum sare calul', (id) => n("SELECT COUNT(*) AS n FROM sah_lectii WHERE student_id = ? AND lectie = 'calul'", id), 1],

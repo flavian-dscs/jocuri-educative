@@ -36,7 +36,7 @@ db.exec(`CREATE TABLE IF NOT EXISTS setari_copil (
 {
   const col = db.prepare('PRAGMA table_info(setari_copil)').all().map((c) => c.name);
   if (col.length && !col.includes('microfon')) db.exec('ALTER TABLE setari_copil ADD COLUMN microfon INTEGER NOT NULL DEFAULT 1');
-  // 🌐 jocul în direct cu prietenii (camerele din Lumea Cuburilor / Orașul Isteț / Bătălia Culorilor, duelul live, șahul live): pornit implicit
+  // 🌐 jocul în direct cu prietenii (camerele din Lumea Cuburilor / Orașul sKOOLplay / Bătălia Culorilor, duelul live, șahul live): pornit implicit
   if (col.length && !col.includes('online')) db.exec('ALTER TABLE setari_copil ADD COLUMN online INTEGER NOT NULL DEFAULT 1');
 }
 // câte povești de noapte bună a ascultat copilul în noaptea asta (după ora de culcare): cel mult POVESTI_NOAPTE

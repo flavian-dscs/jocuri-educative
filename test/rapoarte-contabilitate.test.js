@@ -158,7 +158,7 @@ test('Rapoarte: pe luni, pe proiect, drepturi, CSV', async () => {
     assert.match(r.body, /Raport pe proiect: PRIMII/);
     assert.match(r.body, /"Jocuri de logică PRIMII";"Firma Test SRL"/);
     assert.match(r.body, /"Pontajul personalului de proiect \(ore\)"/);
-    assert.match(r.body, /"Bugetul";"Bugetul proiectului PRIMII \(exemplu\)"/);
+    assert.match(r.body, /"Bugetul proiectului";"Bugetul proiectului PRIMII \(exemplu\)"/);
     assert.match(r.body, new RegExp(`"";"5\\.400,00";"[^"]+";"[^"]+";"6\\.370,00"`), 'totalul plătit');
 
     // ---------- drepturile ----------
@@ -202,6 +202,10 @@ test('Rapoarte: pe luni, pe proiect, drepturi, CSV', async () => {
     // perioada: ordinea lunilor și cel mult 24 de luni
     assert.equal((await cont('GET', `/orgs/${org}/rapoarte/luni?de_la=${L0}&pana_la=${L2}`)).status, 400);
     assert.equal((await cont('GET', `/orgs/${org}/rapoarte/luni?de_la=2020-01&pana_la=2026-12`)).status, 400);
+    // un interval uriaș e refuzat pe loc (limita se verifică înainte de a face lista lunilor)
+    const t0 = Date.now();
+    assert.equal((await cont('GET', `/orgs/${org}/rapoarte/luni.csv?de_la=1000-01&pana_la=9999-12`)).status, 400);
+    assert.ok(Date.now() - t0 < 100, `refuzul vine repede (${Date.now() - t0} ms)`);
     assert.deepEqual(require('../server/routes/rapoarte').listaLuni('2025-11', '2026-02'), ['2025-11', '2025-12', '2026-01', '2026-02']);
   } finally {
     server.close();

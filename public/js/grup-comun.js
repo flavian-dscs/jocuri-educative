@@ -1,4 +1,4 @@
-// 👫 Ce au comun jocurile în grup (Lumea Cuburilor, Orașul Isteț): legătura în direct și panoul cu cine e în joc.
+// 👫 Ce au comun jocurile în grup (Lumea Cuburilor, Orașul sKOOLplay): legătura în direct și panoul cu cine e în joc.
 import { h } from './ui.js';
 
 const adresa = (c, gid) => `${location.protocol === 'https:' ? 'wss' : 'ws'}://${location.host}/ws/grup?copil=${c.id}&camera=${encodeURIComponent(gid)}`;

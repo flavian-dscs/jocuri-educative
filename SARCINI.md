@@ -2,7 +2,123 @@
 
 Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul lucrurilor de făcut.
 
-## 🎯 Ordinea de lucru acum (stabilită cu Flavian, 23 decembrie 2026)
+## 🆕 Cerute de Flavian în seara de 23 decembrie (după publicarea v128)
+- [x] **„⬇️ Toate orele” (Plata cu ora) a blocat aplicația** („stă în gând”, apoi „litere chinezești”). Cauza: butoanele
+  de descărcare erau linkuri simple spre `/api/…csv`; serverul răspunde în 1–8 ms, dar unde `download` nu e respectat
+  (aplicația instalată, browserele încorporate) adresa se deschidea ca pagină peste aplicație, fără întoarcere, cu CSV-ul
+  afișat ca text stricat. Făcut (v129): `public/js/descarca.js` (fetch + salvare din octeți, „⏳ Se pregătește fișierul…”,
+  mesaj la eroare, oprire după 60 s), pentru toate linkurile `<a download>` spre `/api/` din aplicația școlii; la rapoarte,
+  intervalul uriaș e refuzat înainte de calcul. Decizie: nu mutăm exporturile pe alt server, sunt mici și rapide (măsurat).
+  - [x] Pe telefon, în aplicația instalată, salvarea unui fișier: pluginurile native `@capacitor/filesystem` +
+    `@capacitor/share` sunt în `aplicatie/` (v129); `descarca.js` scrie fișierul în Cache și deschide „Partajează”,
+    iar versiunile instalate fără pluginuri păstrează varianta veche („Partajează” unde merge, altfel mesaj). Fără
+    permisiuni noi (Android: `cache-path` din `file_paths.xml`; iOS: fără schimbări în Info.plist).
+    - [ ] Versiunea nouă în magazine: se construiește singură când modificarea din `aplicatie/` ajunge pe `platforma`
+      (GitHub Actions „Aplicația (Android + iOS)”: AAB-ul urcă în Google Play pe pista internă, ca ciornă, iar iOS urcă
+      în TestFlight). Rămâne de făcut de Flavian: promovarea în producție în Play Console și trimiterea la verificare în
+      App Store Connect. Până atunci, telefoanele cu versiunea veche văd mesajul cu browserul.
+- [x] **Emoțiile personajelor la fiecare replică** din lecțiile animate (v129). Cauza: emoția venea doar din pozele
+  „salută / gândește / bucuros” și din bucurie sau întrebare; explicațiile de la tablă (poza „arata”, 78% din replici)
+  rămâneau cu poza nemișcată, de aceea Bipo „nu avea trăiri”. Acum: curios sau bucuros la explicații, gânditor la
+  „Atenție”, bravo la „Așa este!” (`public/js/emotii-replici.mjs`). Tristețea rămâne doar la răspunsul greșit.
+- [x] **Meniul: secțiunea „Contabilitate”, ca submeniu** (Flavian: „nu-mi place cum ai pus meniul în stânga”; vrea
+  Plata cu ora, ALOP, CFP, bugetul/CAB, plățile OPME, Forexebug și salariile într-o secțiune Contabilitate, care se
+  deschide în jos sau ca meniu sus, ca la jocuri, la fel peste tot; Documentele biroului în Biroul școlii). Decizie (v129):
+  amândouă, același model la fiecare grup: în stânga, grupurile **💼 Contabilitate** (și 📊 Rapoarte) și **🗂️ Biroul
+  școlii** (🏠 Panoul biroului, ⏱️ Pontaj, 🗄️ Documentele biroului) se deschid în jos, deschise singure pe paginile lor;
+  pe pagina unui modul, sus, filele grupului (stilul filelor de materii de dinainte de joc). Pontajul stă la Biroul școlii
+  (îl trece fiecare, îl semnează directorul). PRIMII rămâne link separat; „📁 Documente” (documentele PRIMII, la personal)
+  devine „📁 Documentele proiectului”. Accesul e neschimbat: la profesori, Pontaj și Plata cu ora rămân linkuri simple
+  (un grup cu o singură pagină nu se face grup). Adresele vechi (`/documente-birou` etc.) rămân aceleași.
+- [ ] **Literele rostite corect, în română** (Flavian: „la P zice pi în engleză”, „Z nu se zice ze, se zice zâ”;
+  insistă mult). Decizie: consoanele ca la abecedar, cu „â” (bâ, pâ, zâ…), cele rare cu numele (chiu, dublu ve, ics,
+  i grec). ✅ Regula, pentru lecții, jocuri, povești și Kooli (`public/js/litere-rostite.mjs`), cu vocea veche păstrată
+  până la refacere. De refăcut vocile: 1.740 de replici în 236 de lecții (~133.000 de caractere) și 375 de propoziții
+  ale lui Kooli (~6.900). „B b” de pe tablă se spune „bâ mare, bâ mic”; semnele de calcul în cuvinte (ori, minus,
+  împărțit la). ✅ Refăcute pe 23 dec. (19.073 de credite, oprit la limită): 23 de lecții de litere, toate CP și clasa I
+  (consoane 1–2, desenăm literele, sunetul final, vocalele; toate `cl1-literele-*`, alfabetul, sunetele cuvântului,
+  schimbăm un sunet, sunete care se cântă). Rămase pentru după 18 ian.: cl1-vocale, cl2-litera-x(-complet, 17 replici
+  rămase), cl2-ordinea-alfabetica(-complet), cl2-muzica-pauza(-complet), toate celelalte lecții și propozițiile lui
+  Kooli (`node scripts/voci-lectie.mjs genereaza --lectie <id> --din <dosar>` arată ce lipsește). De ascultat de Flavian:
+  „sunetul mâ”, „cânți sunetul pâ. Nu merge!” (cl1-sunete-care-se-canta), „Chiu.”, „Dublu ve.”, „I grec.”.
+- [x] **Literele de mână în lecțiile despre litere** (Flavian: „le pui litere de tipar; ei trebuie să învețe întâi
+  literele de mână, d mic de mână, D mare de mână, toate literele”). Făcut (v129), fără să schimbăm nicio replică (vocile
+  rămân): fontul Playwrite România (scrisul de școală din România, OFL), pe tablă tiparul și alături scrisul de mână, mare
+  și mic, la toate cele 31 de litere, în 20 de lecții (CP: vocalele, consoanele 1 și 2, „Desenăm literele”; clasa I: cele
+  14 lecții „Literele …”, alfabetul, copierea și transcrierea). Decizii: unde lecția e despre recunoașterea literelor din
+  carte, rămân amândouă (tipar + de mână); unde e despre scris, litera de pe tablă e cea de mână.
+  - [ ] **Explicațiile vorbite descriu încă forma de tipar** în câteva lecții („L mic e doar un bețișor drept”, „V are un
+    vârf ascuțit”, „X ca două bețe încrucișate”, „F mare seamănă cu E”, „G mare e un C cu liniuță”, „H e o scăriță”;
+    CP „Desenăm literele de tipar” desenează din linii doar tiparul). Pe tablă scrie „de tipar” lângă ele, dar o replică
+    nouă pentru forma de mână cere voce nouă: de scris și de înregistrat după 18 ian. (credite).
+  - [x] **Lecția „✍️ Desenăm literele de mână”** (CP, `cp-desenam-litere-mana`; Flavian: „Daaa, îmi place direcția”):
+    copilul urmărește cu degetul literele de mână pe tablă (pasul nou `urm`, `public/js/urmarire-litera.js`), cu steluțe.
+    - [x] Restul literelor, în încă două lecții (Flavian: „fă toate task-urile”): `cp-desenam-litere-mana-2` (c, t, d, l, b,
+      h, k, f, L l, D d) și `cp-desenam-litere-mana-3` (r, s, v, p, g, j, z, ă, â, î, ș, ț).
+    - [ ] Vocile celor trei lecții (Bipo, după 18 ian.): `node scripts/voci-lectie.mjs genereaza --lectie <id>`.
+- [x] **🏛️ Muzeul: cel puțin 200 de exponate în fiecare sală** (gata în v129: 1.623 în total; dinozauri 211, celelalte
+  200–204; exponatele fără desen apar cu emoji, lista desenelor e `public/img/muzeu/imagini.json`).
+  - [ ] Ilustrațiile exponatelor noi (~1.500): prompt în `docs/prompt-muzeu-sali.md`, după decizia lui Flavian.
+  - [ ] Vocea lui Kooli pentru faptele noi, după 18 ian. (credite). (Înainte: 8 săli, 124 de exponate.) Doar lucruri
+  reale, verificabile (la dinozauri doar specii care au existat; unde nu sunt destule reale, nu inventăm). Textele pentru
+  copii, ca cele de acum; vocea lui Kooli pentru exponatele noi după 18 ian. (credite).
+- [x] **Kooli știe tot despre platformă** (v129): lecții (câte, pe clase și materii), jocuri, întrebări, povești, meserii și
+  fiecare secțiune în detaliu, mai ales Remedierea (ÎR + Literație), PRIMII și Contabilitatea. Decizii:
+  - cifrele nu se scriu de mână: `server/catalog-asistent.js` le numără din datele reale la prima întrebare (programa din
+    `curriculum/`, lecțiile animate, băncile din `public/intrebari/`, `server/games.js`, ecranul de acasă din `familie.js`,
+    Cufărul, poveștile, cărțile, benzile, muzeul, meseriile, șahul…) și le ține în memorie; cresc singure cu conținutul;
+  - în promptul de sistem stă un rezumat scurt cu cifrele (~7.000 de tokeni, stabil, deci din cache), iar titlurile și
+    listele le cere modelul prin 4 unelte (doar conținut, nimic despre utilizatori sau copii), cel mult 4 cereri pe
+    răspuns; costul cu Haiku rămâne sub 1 cent pe răspuns;
+  - manualul îi era trimis deja întreg; acum e pe capitole și cu rolurile fiecărui articol, iar regulile secțiunilor mari
+    (domeniile și pragurile ÎR, reperele de citire fluentă, rolurile / tag-urile / categoriile PRIMII, fila „Despre
+    finanțare”) se scot din cod, ca să nu rămână în urmă;
+  - fără AI, „Câte … sunt?” primește cifra exactă; articol nou în manual: „Ce știe Kooli, asistentul, și cum îl întreb?”.
+- [x] **Orașul Isteț devine „Orașul sKOOLplay”**, iar fiecare personaj din platformă (Kooli, Bipo, Cifo, Poni și
+  ceilalți) primește **casa lui** în oraș. Vechiul punct „Orășelul sKOOLplay” se închide (îl acoperă orașul).
+  Făcut (v129): numele nou peste tot în aplicația de acasă, manual și Kooli (id-ul `oras` rămâne, deci progresul rămâne).
+  Cartier nou, **🏡 Strada personajelor** (4 × 6, cu trenul de la Gară, deschis din prima zi): 21 de case (Kooli, cu Kooli
+  băiat și Kooli fată în aceeași casă, și cele 20 de mascote), Piața personajelor și Caruselul. În casă: salutul animat,
+  replica personajului (doar text), „📚 Lecțiile lui …” și o întrebare din materia lui (1 bănuț, o dată pe zi pe casă, cel
+  mult 5 case pe zi; insigna „🏡 Prietenul personajelor” după toate cele 21). Decizii: Kooli fată nu are casă separată (e
+  aceeași mascotă). Flavian (23 dec.): în Casa lui Kooli apare doar Kooli-ul ales de copil (fată sau băiat), nu amândoi. Benzile „Kooli Fulger” păstrează „Orașul Isteț” în poveste
+  (replicile au voce înregistrată; schimbarea textului ar cere înregistrări noi): de hotărât de Flavian.
+
+- [x] **PRIMII: contractul, anexele, bugetul și graficul de activități se văd în platformă** (Flavian: „nu văd deloc
+  anexele, contractul, bugetul, graficul de activități”). Făcut (v129): în „📁 Documentele proiectului”, sus, documentele
+  de bază, fiecare cu locul lui („✓ Încărcat” / „Încă neîncărcat” și „⬆️ Încărcați”): Contractul de finanțare, Anexele
+  contractului (mai multe fișiere), Bugetul proiectului, Graficul de activități, Cererea de finanțare (versiunile vechi
+  rămân în listă); dedesubt, celelalte categorii; ✏️ mută un document în alt loc. Lista e într-un singur loc:
+  `DOCUMENTE_CHEIE` din `server/routes/primii.js` (un rând pe document). În demo nu am pus contract sau anexe inventate.
+  - [ ] **De la Flavian: lista tuturor documentelor proiectului** (a zis că o trimite). Se adaugă ca rânduri în
+    `DOCUMENTE_CHEIE` (manualul și Kooli o citesc de acolo; articolele `scoala-primii-documente`, `birou-documente`).
+- [x] **PRIMII: „🤖 Documente generate”** (Flavian: școala încarcă draftul a ceea ce trebuie să iasă, noi îl generăm în
+  spate cu Claude și îl verificăm; secțiunea AI blocată pentru ei). Făcut (v129): fila nouă în 🎯 PRIMII (și în
+  „📁 Documentele proiectului” la personal): școala trimite modelul (PDF, Word, Excel) și ce trebuie să conțină și vede
+  starea: Trimis → În lucru → Gata (descarcă documentul gata; mesajul nostru apare lângă cerere; se retrage cât e
+  „Trimis”). Școala nu are niciun buton de AI. Administratorii platformei: **🎯 Cereri PRIMII** (`/platforma/primii`,
+  cu numărul cererilor noi în meniu): toate cererile tuturor școlilor, modelul, documentele proiectului școlii, starea,
+  mesajul și „⬆️ Încarcă documentul gata” (cererea trece singură la „Gata”). Aceleași reguli ca la documente (15 MB,
+  300 MB pe școală, socotite împreună). Cod: `server/routes/primii-cereri.js`, tabelul `primii_cereri`.
+  - [x] **Pasul următor: generarea cu Claude, în spate (doar administratorii).** Făcut (v129): în 🎯 Cereri PRIMII,
+    „🤖 Generează cu AI” (`server/primii-generare.js`): modelul, nota și documentele proiectului merg la Claude (PDF ca
+    document; Word/Excel .docx/.xlsx/.odt/.ods citite ca text în `server/office.js`, fără biblioteci noi; .doc/.xls vechi
+    nu se pot citi și apar la „Nu au intrat în generare”), răspunsul structurat devine un document Word pus ca **ciornă**
+    (doar la administratori): „⬇️ Descarcă ciorna”, „✅ Trimite școlii” sau „⬆️ Încarcă documentul gata” corectat.
+    În fundal, cel mult 3 minute; o generare odată pe cerere; `PRIMII_LIMITA_ZI` (30) pe zi; jurnalul ține tokenii.
+    Pe Render: `ANTHROPIC_API_KEY` (aceeași ca la Kooli); opțional `PRIMII_MODEL`, `PRIMII_LIMITA_ZI`. Pentru modelele
+    Excel, ciorna e deocamdată tot Word.
+  - [ ] **Pentru școli rămâne blocat până hotărăște Flavian; de hotărât costul pe cerere** (și dacă trecem în termeni
+    că documentele proiectului pot fi trimise la un asistent AI; pagina școlii spune deja că un om verifică documentul). ✅ Email la fiecare cerere nouă (Flavian: „da, vreau”), către `EMAIL_ECHIPA` (altfel
+    contact@digitalitysmart.ro), ca alertele cu școli noi.
+- [x] **Date în modulele de contabilitate, ca să se înțeleagă fluxul** (Flavian: „la plata cu oră, ALOP, CFP, buget e
+  gol; bagă-mi niște date”). Făcut (v129): administratorul platformei, din fișa școlii, pune și șterge **date de exemplu**
+  (aceleași ca în demo, marcate „exemplu” / „EXEMPLU-…”), cu banda „📚 Aici sunt date de exemplu…” pe cele 8 pagini.
+  Decizii: doar administratorul platformei (școala nu are buton); fără conturi noi (pașii apar în numele directorului,
+  al contabilului sau al secretarei, dacă școala îi are); nu se ating pontajul, echipa PRIMII și setarea CFP; un modul cu
+  date proprii se sare; ștergerea scoate exact rândurile puse (`date_exemplu`). De făcut pe live: „📚 Încarcă date de
+  exemplu (contabilitate)” în fișa școlii lui Flavian, după publicare.
+
 Publicarea pe live: **o dată, la finalul zilei**, nu după fiecare modul (Flavian, 23 dec.). Până atunci, versiunile
 se adună pe branch.
 
@@ -53,7 +169,7 @@ Planul complet e în `docs/manual-aplicatie.md`, iar regula permanentă e în `C
   - [x] Clipuri cu subtitrare pentru 27 de articole importante (profesor și director), „▶️ Vezi clipul” în manual și în
     „❔ Cum fac?”, `scripts/clipuri-manual.mjs` (`verifica` / `schimbate` după amprenta pașilor), v128.
   - [ ] Vocea lui Kooli pe pași (după credite): `voci-texte.mjs colecteaza clipuri`, apoi „voce”: „M” în `index.json`.
-  - [x] Clipuri și pentru celelalte articole (v128): 71 de clipuri, 26,5 MB (limita în test: 40 MB), cele mai folosite întâi:
+  - [x] Clipuri și pentru celelalte articole (v128): 76 de clipuri, 28 MB (limita în test: 40 MB; pontajul și documentele biroului adăugate după publicare), cele mai folosite întâi:
     clasa, elevii, profesorii și personalul, biroul școlii și 10 pentru aplicația familiei (capitol nou pentru părinți, cu
     **📘 Ajutor** în zona părintelui). Fără clip: articolele fără date în demo (Harta greșelilor, calificativele, „Ce le e
     greu”), pontajul și documentele biroului (ecrane în schimbare), semaforul (microfon).
@@ -452,7 +568,7 @@ Ce mai presupune:
   Îl termină o dată ca să arate că se poate trece, apoi îl publică doar pentru prietenii aprobați. Prietenii îl joacă:
   prima sosire dă 💰 2 bănuți (de 3 ori pe zi), autorul primește 💰 1 (până la 10 pe zi); prietenii dau 1–3 steluțe.
   Dacă schimbă piesele, traseul redevine ciornă până îl termină din nou. Pentru clasă: mai târziu, cu B2G.
-- [ ] **„Orășelul sKOOLplay”**: o piață 3D cu porți spre jocuri (și spre clădirile meseriilor: spital, remiză, atelier,
+- [x] (închis, 23 dec.: îl acoperă Orașul sKOOLplay) **„Orășelul sKOOLplay”**: o piață 3D cu porți spre jocuri (și spre clădirile meseriilor: spital, remiză, atelier,
   magazin, școală, aeroport, autogară); prietenii apar ca „umbre”. Apoi, mai târziu, joc împreună în direct.
   Siguranță: fără chat liber (doar replici gata făcute), doar prieteni aprobați de părinți.
 

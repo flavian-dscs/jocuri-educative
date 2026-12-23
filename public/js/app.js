@@ -38,6 +38,9 @@ import { invitaPagina, invitatiePagina } from './views/invita.js';
 import { inscrierePagina, alaturaPagina, confirmaPagina, configScoli } from './views/inscriere-scoala.js';
 import { scoliGratuitePagina } from './views/scoli-gratuite.js';
 import { asistentIntrebariPagina } from './views/asistent-intrebari.js';
+import { bandaExemplu } from './date-exemplu.js';
+import { leagaDescarcarile } from './descarca.js';
+import { cereriPrimiiPagina } from './views/primii-admin.js';
 import { sunetePornite, comutaSunete } from './sunete.js';
 import { pornesteGhid, ghidLaPrimaIntrare } from './ghid.js';
 import { pornesteContor, opresteContor } from './activitate.js';
@@ -63,6 +66,7 @@ const routes = [
   ['/platforma/licente', licentePagina, 'superadmin'],
   ['/platforma/scoli-gratuite', scoliGratuitePagina, 'superadmin'],
   ['/platforma/intrebari-chat', asistentIntrebariPagina, 'superadmin'],
+  ['/platforma/primii', cereriPrimiiPagina, 'superadmin'],
   ['/platforma/utilizatori', platform.users, 'superadmin'],
   ['/platforma/jurnal', jurnalPagina, 'superadmin'],
   ['/platforma/jurnal/scoala/:id', utilizareScoala, 'superadmin'],
@@ -140,6 +144,8 @@ document.addEventListener('click', (e) => {
   e.preventDefault();
   navigate(a.getAttribute('href'));
 });
+// ⬇️ fișierele de la server (statele, exporturile pentru Excel, documentele) se cer cu fetch, nu prin navigare
+leagaDescarcarile();
 window.addEventListener('popstate', render);
 // un buton care cere ceva serverului și primește un refuz (de ex. „doar învățătorul clasei…”) nu tace: arătăm mesajul
 window.addEventListener('unhandledrejection', (e) => {
@@ -317,6 +323,11 @@ async function render() {
   const derulat = meniuVechi ? meniuVechi.scrollTop : 0;
   root.replaceChildren(layout(main, path, r?.params.orgId ? Number(r.params.orgId) : null));
   if (derulat) root.querySelector('.sidebar').scrollTop = derulat;
+  // la prima deschidere, pagina dintr-un grup al meniului se vede în meniu; filele de sus arată fila paginii
+  else root.querySelector('.sidebar .nav-grup .nav-link.active')?.scrollIntoView({ block: 'nearest' });
+  const file = root.querySelector('.meniu-file');
+  const fila = file?.querySelector('.fila.activa');
+  if (fila && file.scrollWidth > file.clientWidth) file.scrollLeft = fila.offsetLeft - (file.clientWidth - fila.offsetWidth) / 2;
   window.scrollTo(0, 0);
 
   if (!r || (r.need === 'superadmin' && !state.user.is_superadmin)) {
@@ -349,6 +360,14 @@ function puneNumar(link) {
   link.querySelector('.nav-badge')?.remove();
   if (raportariNoi > 0) link.append(h('span', { class: 'nav-badge', title: `${raportariNoi} de verificat` }, String(raportariNoi)));
 }
+// 🎯 Cereri PRIMII: câte cereri de documente trimise de școli nu au fost încă luate în lucru
+function badgeCereriPrimii(link) {
+  api.get('/platform/primii/cereri/numar').then((r) => {
+    link.querySelector('.nav-badge')?.remove();
+    if (r.noi > 0) link.append(h('span', { class: 'nav-badge', title: `${r.noi} de pregătit` }, String(r.noi)));
+  }).catch(() => {});
+  return link;
+}
 function badgeRaportari(link) {
   puneNumar(link);
   api.get('/platform/intrebari-raportate/numar').then((r) => ((raportariNoi = r.noi), puneNumar(link))).catch(() => {});
@@ -372,6 +391,16 @@ function layout(main, path, routeOrgId) {
       h('span', { class: 'ico' }, ico),
       h('span', { class: 'nav-text' }, label),
     );
+  // grupurile din meniu (🗂️ Biroul școlii, 💼 Contabilitate): un titlu care se deschide în jos, cu paginile lui;
+  // pe pagina unui grup, aceleași pagini apar și ca file sus (ca la alegerea materiei înainte de joc)
+  const grupuri = [];
+  const grup = (cheie, ico, label, linkuri) => {
+    const l = linkuri.filter(Boolean);
+    if (l.length < 2) return l[0] || null;
+    const aici = l.some((x) => x.classList.contains('active'));
+    grupuri.push({ cheie, ico, label, linkuri: l, aici });
+    return grupMeniu(cheie, ico, label, l, aici);
+  };
 
   const sections = [];
   if (u.is_superadmin) {
@@ -385,6 +414,7 @@ function layout(main, path, routeOrgId) {
         navLink('/platforma/licente', '🔑', 'Licențe'),
         navLink('/platforma/scoli-gratuite', '🎁', 'Școli înscrise gratuit'),
         navLink('/platforma/intrebari-chat', '💬', 'Întrebări din chat'),
+        badgeCereriPrimii(navLink('/platforma/primii', '🎯', 'Cereri PRIMII')),
         navLink('/platforma/utilizatori', '👥', 'Utilizatori'),
         navLink('/platforma/jurnal', '📜', 'Jurnal activitate'),
         badgeRaportari(navLink('/platforma/intrebari-raportate', '🚩', 'Întrebări raportate')),
@@ -402,6 +432,16 @@ function layout(main, path, routeOrgId) {
     const base = `/scoala/${orgId}`;
     const isAdmin = role === 'director' || u.is_superadmin;
     const personal = ROLURI_PERSONAL.includes(role);
+    const grupContabilitate = () =>
+      grup('contabilitate', '💼', 'Contabilitate', [
+        navLink(`${base}/plata-cu-ora`, '🕐', 'Plata cu ora'),
+        navLink(`${base}/alop`, '🧾', 'ALOP și CFP'),
+        navLink(`${base}/cab`, '📑', 'Bugetul și CAB'),
+        navLink(`${base}/opme`, '💸', 'Plăți (OPME)'),
+        navLink(`${base}/forexebug`, '📅', 'Forexebug'),
+        navLink(`${base}/salarii`, '💶', 'Salarii (EduSAL)'),
+        navLink(`${base}/rapoarte`, '📊', 'Rapoarte'),
+      ]);
     const switcher =
       state.orgs.length > 1
         ? h(
@@ -423,7 +463,15 @@ function layout(main, path, routeOrgId) {
         h('div', { class: 'nav-title' }, org ? org.name : 'Școala'),
         switcher,
         ...(personal
-          ? [navLink(`${base}/birou`, '🗂️', 'Biroul școlii'), role !== 'proiect' ? navLink(`${base}/plata-cu-ora`, '🕐', 'Plata cu ora') : null, role !== 'proiect' ? navLink(`${base}/alop`, '🧾', 'ALOP și CFP') : null, role !== 'proiect' ? navLink(`${base}/cab`, '📑', 'Bugetul și CAB') : null, role !== 'proiect' ? navLink(`${base}/opme`, '💸', 'Plăți (OPME)') : null, role !== 'proiect' ? navLink(`${base}/forexebug`, '📅', 'Forexebug') : null, role !== 'proiect' ? navLink(`${base}/salarii`, '💶', 'Salarii (EduSAL)') : null, role !== 'proiect' ? navLink(`${base}/rapoarte`, '📊', 'Rapoarte') : null, navLink(`${base}/pontaj`, '⏱️', 'Pontaj'), role !== 'proiect' ? navLink(`${base}/documente-birou`, '🗄️', 'Documentele biroului') : null, navLink(`${base}/documente`, '📁', 'Documente')]
+          ? [
+              grup('birou', '🗂️', 'Biroul școlii', [
+                navLink(`${base}/birou`, '🏠', 'Panoul biroului'),
+                navLink(`${base}/pontaj`, '⏱️', 'Pontaj'),
+                role !== 'proiect' ? navLink(`${base}/documente-birou`, '🗄️', 'Documentele biroului') : null,
+              ]),
+              role !== 'proiect' ? grupContabilitate() : null,
+              navLink(`${base}/documente`, '📁', 'Documentele proiectului'),
+            ]
           : [
               isAdmin ? navLink(base, '🏠', 'Panoul școlii', true) : null,
               navLink(`${base}/clasele-mele`, '⭐', 'Clasele mele'),
@@ -433,18 +481,15 @@ function layout(main, path, routeOrgId) {
               navLink(`${base}/jocuri`, '🎮', 'Jocuri'),
               navLink(`${base}/intrebari`, '❓', 'Întrebări'),
               navLink(`${base}/primii`, '🎯', 'PRIMII'),
-              navLink(`${base}/pontaj`, '⏱️', 'Pontaj'),
-              navLink(`${base}/plata-cu-ora`, '🕐', 'Plata cu ora'),
-              isAdmin ? navLink(`${base}/birou`, '🗂️', 'Biroul școlii') : null,
-              isAdmin ? navLink(`${base}/alop`, '🧾', 'ALOP și CFP') : null,
-              isAdmin ? navLink(`${base}/cab`, '📑', 'Bugetul și CAB') : null,
-              isAdmin ? navLink(`${base}/opme`, '💸', 'Plăți (OPME)') : null,
-              isAdmin ? navLink(`${base}/forexebug`, '📅', 'Forexebug') : null,
-              isAdmin ? navLink(`${base}/salarii`, '💶', 'Salarii (EduSAL)') : null,
-              isAdmin ? navLink(`${base}/rapoarte`, '📊', 'Rapoarte') : null,
-              isAdmin ? navLink(`${base}/documente-birou`, '🗄️', 'Documentele biroului') : null,
               isAdmin ? navLink(`${base}/raport-ir`, '📈', 'Raportul ÎR') : null,
               isAdmin ? navLink(`${base}/jurnal`, '📜', 'Jurnal') : null,
+              // profesorii: doar pontajul și plata cu ora (un singur link în grup = linkul simplu, fără titlu)
+              grup('birou', '🗂️', 'Biroul școlii', [
+                isAdmin ? navLink(`${base}/birou`, '🏠', 'Panoul biroului') : null,
+                navLink(`${base}/pontaj`, '⏱️', 'Pontaj'),
+                isAdmin ? navLink(`${base}/documente-birou`, '🗄️', 'Documentele biroului') : null,
+              ]),
+              isAdmin ? grupContabilitate() : grup('contabilitate', '💼', 'Contabilitate', [navLink(`${base}/plata-cu-ora`, '🕐', 'Plata cu ora')]),
             ]),
       ),
     );
@@ -476,7 +521,55 @@ function layout(main, path, routeOrgId) {
   );
   sidebar.addEventListener('click', (e) => e.target.closest('a') && sidebar.classList.remove('open'));
   const toggle = h('button', { class: 'btn menu-toggle', onclick: () => sidebar.classList.toggle('open') }, '☰ Meniu');
-  return h('div', { class: `layout ${meniuMic() ? 'meniu-mic' : ''}` }, sidebar, h('div', { class: 'coloana-main' }, h('div', { class: 'topbar-mobile' }, toggle, h('a', { href: '/', 'data-link': '', class: 'logo-mobil' }, h('img', { src: '/img/logo/skoolplay-text.webp', alt: 'sKOOLplay' }))), baraSus(path), main));
+  return h('div', { class: `layout ${meniuMic() ? 'meniu-mic' : ''}` }, sidebar, h('div', { class: 'coloana-main' }, h('div', { class: 'topbar-mobile' }, toggle, h('a', { href: '/', 'data-link': '', class: 'logo-mobil' }, h('img', { src: '/img/logo/skoolplay-text.webp', alt: 'sKOOLplay' }))), baraSus(path), fileGrup(grupuri.find((g) => g.aici)), bandaExemplu(path), main));
+}
+
+// ---------- Grupurile din meniu: 🗂️ Biroul școlii și 💼 Contabilitate ----------
+// Același model peste tot: în stânga, titlul grupului se deschide în jos (▾) cu paginile lui; e deschis singur pe
+// paginile grupului și ține minte cum l-a lăsat omul. Pe pagina unui grup, sus apar filele grupului (ca materiile
+// înainte de joc), ca să treceți dintr-un modul în altul fără meniu. Merge și cu meniul strâns (doar iconițe) și pe telefon.
+const cheieGrup = (k) => `je:meniu-grup:${k}`;
+function grupTinut(k) {
+  try {
+    return localStorage.getItem(cheieGrup(k)) === '1';
+  } catch {
+    return false;
+  }
+}
+function grupMeniu(cheie, ico, label, linkuri, aici) {
+  const id = `meniu-grup-${cheie}`;
+  const pune = (deschis, tine) => {
+    el.classList.toggle('deschis', deschis);
+    cap.setAttribute('aria-expanded', String(deschis));
+    cap.title = `${label}: ${deschis ? 'strânge' : 'deschide'} lista`;
+    if (tine) {
+      try {
+        localStorage.setItem(cheieGrup(cheie), deschis ? '1' : '0');
+      } catch {
+        /* fără localStorage, grupul rămâne așa doar pe pagina curentă */
+      }
+    }
+  };
+  const cap = h('button', { type: 'button', class: `nav-link nav-grup-cap ${aici ? 'are-activ' : ''}`, 'aria-controls': id, onclick: () => pune(!el.classList.contains('deschis'), true) },
+    h('span', { class: 'ico' }, ico),
+    h('span', { class: 'nav-text' }, label),
+    h('span', { class: 'nav-grup-sageata', 'aria-hidden': 'true' }, '▾'));
+  const el = h('div', { class: 'nav-grup', 'data-grup': cheie }, cap, h('div', { class: 'nav-grup-copii', id, role: 'group', 'aria-label': label }, linkuri));
+  pune(aici || grupTinut(cheie), false);
+  // „👉 Arată-mi” și ghidul deschid grupul când luminează o pagină din el
+  el.addEventListener('deschide-grup', () => pune(true, false));
+  return el;
+}
+/** Filele de sus ale grupului în care e pagina curentă (aceleași pagini ca în meniu, pentru același om). */
+function fileGrup(g) {
+  if (!g) return null;
+  return h('nav', { class: 'lectii-file meniu-file', 'aria-label': g.label, 'data-grup': g.cheie },
+    h('span', { class: 'meniu-file-titlu' }, `${g.ico} ${g.label}`),
+    g.linkuri.map((l) => {
+      const activ = l.classList.contains('active');
+      return h('a', { href: l.getAttribute('href'), 'data-link': '', class: `fila ${activ ? 'activa' : ''}`, 'aria-current': activ ? 'page' : null },
+        h('span', { 'aria-hidden': 'true' }, l.querySelector('.ico').textContent), ' ', l.querySelector('.nav-text').textContent);
+    }));
 }
 
 // ---------- „Clasa mea” în meniul din stânga ----------

@@ -565,7 +565,7 @@
   .lume-mesaj { top: 45%; }
   .lume-ajutor { bottom: calc(96px + env(safe-area-inset-bottom)); }
   .lume-mesaj.vizibil, .lume-ajutor.vizibil { opacity: 1; }
-  /* 🏙️ Orașul Isteț */
+  /* 🏙️ Orașul sKOOLplay */
   .oras-zona { position: relative; flex: 1; display: flex; min-height: 0; }
   .oras-tinta { position: absolute; left: 50%; top: 10px; transform: translateX(-50%); max-width: calc(100% - 20px); overflow: hidden; text-overflow: ellipsis; background: #f97316; color: #fff; font-weight: 900; padding: 6px 14px; border-radius: 99px; box-shadow: 0 2px 8px #0003; white-space: nowrap; opacity: 0; transition: opacity .3s; pointer-events: none; }
   .oras-tinta.vizibil { opacity: 1; }
@@ -587,6 +587,17 @@
   .oras-bulevard { text-align: center; background: #4b5563; color: #fde047; font-weight: 800; font-size: .8rem; border-radius: 8px; padding: 4px; }
   .oras-cl-sus { display: flex; gap: 12px; align-items: center; border-radius: 16px; padding: 10px 14px; color: #1e293b; }
   .oras-cl-sus .ic { font-size: 2.6rem; }
+  /* 🏡 casa unui personaj */
+  .oras-casa-sus { border-bottom: 6px solid; }
+  .oras-casa-fete { display: flex; justify-content: center; align-items: flex-end; gap: 4px; }
+  .oras-casa-img { width: 150px; height: 150px; object-fit: contain; }
+  .oras-casa-img.mic { width: 96px; height: 96px; }
+  .oras-casa-replica { background: #f8fafc; border-radius: 14px; padding: 10px 12px; margin: 0; font-size: 1.02rem; line-height: 1.4; position: relative; }
+  .oras-casa-replica::before { content: ''; position: absolute; top: -10px; left: 50%; margin-left: -10px; border: 10px solid transparent; border-top: 0; border-bottom-color: #f8fafc; }
+  .oras-casa-q { display: grid; gap: 8px; }
+  .oras-casa-q h3 { margin: 4px 0 0; }
+  .lume-panou.oras-casa .f-intrebare { font-size: clamp(1.05rem, 3.4vmin, 1.45rem); margin: 4px 0 6px; }
+  @media (max-height: 640px) { .oras-casa-img { width: 104px; height: 104px; } .oras-casa-img.mic { width: 70px; height: 70px; } }
   .oras-stele { font-size: 1.8rem; margin: 0; }
   .oras-insigne { display: flex; flex-wrap: wrap; gap: 6px; }
   .oras-harta-cl.apa { background-image: linear-gradient(180deg, transparent 55%, #38bdf8aa 55%) !important; }

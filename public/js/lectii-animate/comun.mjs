@@ -57,10 +57,26 @@ export function rostire(t, gen) {
 export function textAfisat(t, copil) {
   return rostire(t.replaceAll('{nume}', copil.nume || (copil.gen === 'F' ? 'prietenă' : 'prietene')), copil.gen);
 }
-export const pronunta = (t) =>
+import { litereRo, faraNumeLitere, litereOpriteAcum, NUME_LITERE } from '../litere-rostite.mjs';
+export { litereRo, faraNumeLitere, NUME_LITERE };
+/** Vocea dinainte (fără numele literelor): înregistrările vechi rămân până se refac. */
+export const pronuntaVeche = (t) =>
   String(t).replace(/(\d)[ \u00a0\u202f](?=\d{3}(?!\d))/g, '$1') // „345 000” → „345000” (grupele de câte trei cifre)
     .replace(/(\d)\s*%/g, '$1 la sută') // „25%” → „25 la sută”
     .replace(/\s*\+\s*/g, ' plus ').replace(/\s*=\s*/g, ' egal ').replace(/\b112\b/g, 'unu-unu-doi').replace(/\s+/g, ' ').trim();
+// Semnele de calcul se spun în cuvinte (vocea citea „×” ca pe litera x, iar „−”, „:” deloc).
+const OP = String.raw`[\d)\]]`, DUPA = String.raw`(?=\s*[\d(\[])`;
+export const semneRostite = (t) =>
+  String(t)
+    .replace(/(terminat\s+\d+)\s*[-−–]\s*(?=\d)/g, '$1 la ') // scorul: „2 - 1” → „2 la 1”
+    .replace(new RegExp(`(${OP})\\s*[×·]` + DUPA, 'g'), '$1 ori ')
+    .replace(new RegExp(`(${OP})\\s*[-−–]\\s` + DUPA, 'g'), '$1 minus ')
+    .replace(new RegExp(`(${OP})\\s+[−]` + DUPA, 'g'), '$1 minus ')
+    .replace(new RegExp(String.raw`([)\]])\s+:` + DUPA, 'g'), '$1 împărțit la ') // „(50 - 14) : 4” (nu și ora „10 : 30”)
+    .replace(new RegExp(`(${OP})\\s*÷` + DUPA, 'g'), '$1 împărțit la ')
+    .replace(/(^|[\s(])[−]\s*(?=\d)/g, '$1minus ')
+    .replace(/\s+/g, ' ');
+export const pronunta = (t) => litereRo(semneRostite(pronuntaVeche(t)));
 
 // Variantele de răspuns le citește și profesorul (pentru cei mici, care nu citesc încă), una câte una.
 // Numerele le scriem în cuvinte („Doi.”): o cifră singură, vocea o citea greșit („Dub”, „Foarte”).
@@ -116,7 +132,7 @@ const SEMN_SINGUR = { '<': 'Semnul mai mic', '>': 'Semnul mai mare', '=': 'Semnu
 export function variantaRostita(v) {
   const singur = Object.hasOwn(SEMN_SINGUR, String(v).trim()) && SEMN_SINGUR[String(v).trim()]; // hasOwn: „constructor” e un cuvânt, nu Object
   if (singur) return `${singur}.`;
-  let t = pronunta(String(v).replace(FARA_EMOJI, ' '))
+  let t = pronuntaVeche(String(v).replace(FARA_EMOJI, ' '))
     .replace(/(\d)\s*\/\s*(?=\d)/g, '$1 supra ') // fracțiile: „3/4” → „trei supra patru”
     .replace(/(\d)\s*[×·]\s*(?=\d)/g, '$1 ori ')
     .replace(/(\d)(?:\s+:\s+|\s*÷\s*)(?=\d)/g, '$1 împărțit la ')
@@ -215,7 +231,7 @@ export function randRostit(r) {
     .replace(/\s+–\s+/g, ': ')
     .replace(/\.?\s+\/\s+/g, '. ')
     .replace(/(\d+)–(\d+)/g, '$1 – $2');
-  t = pronunta(t).replace(/(\d+) – (\d+)/g, (_, a, b) => `de la ${a} la ${b}`);
+  t = pronuntaVeche(t).replace(/(\d+) – (\d+)/g, (_, a, b) => `de la ${a} la ${b}`);
   t = intaiLuna(unitatiInCuvinte(t));
   t = t.replace(/\d+/g, (x, poz, tot) => numarRostit(Number(x), tot.slice(poz + x.length).trim()));
   t = t.replace(/\s+([,.:;!?])/g, '$1').replace(/([?!]),/g, '$1').replace(/\s+/g, ' ').trim().replace(/[,;:]+$/, '');
@@ -229,8 +245,18 @@ export const cardRostit = (card) => [card.titlu, ...card.randuri].map(randRostit
 // Toate replicile care se aud, o singură dată fiecare: { cine, text }.
 // cine: B = profesorul (mascota), CM = copilul (băiat), CF = copilul (fată).
 export function replici(M) {
+  const inainte = litereOpriteAcum();
+  faraNumeLitere(!!M.LECTIE?.limba);
   const r = new Map();
-  const adauga = (cine, t) => r.set(`${cine}|${pronunta(t)}`, { cine, text: pronunta(t) });
+  // vechi: textul cu care s-a înregistrat vocea înainte de literele rostite românește (păstrată până se reface)
+  // („B.” și „b.” devin amândouă „bâ.”: vechi le ține pe toate)
+  const adauga = (cine, t) => {
+    const k = `${cine}|${pronunta(t)}`;
+    const v = pronuntaVeche(t);
+    const e = r.get(k);
+    if (e) e.vechi.includes(v) || e.vechi.push(v);
+    else r.set(k, { cine, text: pronunta(t), vechi: [v] });
+  };
   for (const pas of M.PASI) {
     if (pas.q) {
       adauga('B', pas.q.rostit || pas.q.text);
@@ -240,11 +266,14 @@ export function replici(M) {
     } else if (pas.c === 'C') for (const g of ['M', 'F']) adauga('C' + g, rostire(pas.t, g));
     else for (const g of ['M', 'F', 'P']) adauga('B', rostire(pas.t, g)); // P: profesorul vorbește clasei
     if (pas.s?.card) for (const r of cardRostit(pas.s.card)) adauga('B', r);
+    // pasul „urm” (urmărim litera de mână cu degetul): lauda și îndemnul profesorului după „Gata!”
+    if (pas.urm) for (const t of [pas.urm.bine, pas.urm.inca]) if (t) for (const g of ['M', 'F', 'P']) adauga('B', rostire(t, g));
   }
   for (const e of M.exercitii?.() || []) {
     adauga('B', e.rostit || e.q);
     for (const v of e.var) if (variantaRostita(v)) adauga('B', variantaRostita(v));
   }
+  faraNumeLitere(inainte);
   return [...r.values()];
 }
 

@@ -1,8 +1,9 @@
-// 🏙️ Orașul Isteț (3D): copilul conduce o mașinuță (sau bicicleta, autobuzul, mașina de pompieri din garaj)
+// 🏙️ Orașul sKOOLplay (3D): copilul conduce o mașinuță (sau bicicleta, autobuzul, mașina de pompieri din garaj)
 // prin oraș, cu Kooli pe scaunul din dreapta. Străzile fac un caroiaj: centrul are 4 coloane × 5 rânduri de clădiri,
 // iar Bulevardul Meseriilor (între rândurile 1 și 2) are trei semafoare cu treceri de pietoni. Cartierele (Parcul și
 // Lacul, Portul și Aeroportul, Satul) au 4 × 2 locuri, fiecare cu peisajul lui: lacul cu rațe, marea cu vapoare și
-// avioane, câmpurile cu animale. Mașina merge doar pe stradă și se oprește moale la margine; la semaforul roșu nu
+// avioane, câmpurile cu animale. 🏡 Strada personajelor (4 × 6) are casele lui Kooli și ale mascotelor materiilor:
+// fiecare casă în culorile personajului, cu firma lui și cu personajul la ușă (țopăie când te apropii). Mașina merge doar pe stradă și se oprește moale la margine; la semaforul roșu nu
 // intră în intersecție. Fiecare clădire are în față un loc de oprire: acolo copilul intră.
 // Grafica e făcută din cod (fără desene noi), ca să meargă și pe telefoane mai vechi.
 import * as THREE from '/vendor/three/three.module.min.js';
@@ -46,6 +47,8 @@ const TEME = {
     oameni: ['🏃', '🚴', '🧒', '🐕', '👨‍👩‍👧', '🛹', '🏃‍♀️'] },
   port: { cer: '#bde7ff', iarba: '#9ccc65', asfalt: '#475569', gazon: '#a3d977', trotuar: '#cbd5e1', marcaj: true,
     oameni: ['🧑‍✈️', '👷', '🚶', '🧳', '🚶‍♀️', '🧑‍🚀', '🧑‍🔧'] },
+  personaje: { cer: '#a5dcff', iarba: '#86d46f', asfalt: '#57534e', gazon: '#9ee07f', trotuar: '#fde68a', marcaj: true,
+    oameni: ['🧒', '👧', '👦', '🎈', '🐕', '👨‍👩‍👧', '🧑‍🦽'] },
   sat: { cer: '#b9e6ff', iarba: '#8fc95a', asfalt: '#b08954', gazon: '#9bd46a', trotuar: '#c9a26b', marcaj: false,
     oameni: ['🧑‍🌾', '🐓', '🐕', '👵', '🐈', '🧓', '🐖'] },
 };
@@ -250,6 +253,7 @@ export class Oras {
       gz.position.set(x, 0.16, z);
       sc.add(t, gz);
       if (c.fel === 'apa') this.laApa(c, x, z);
+      else if (c.fel === 'casa') this.casaPersonaj(c, x, z);
       else if (c.fel === 'loc') this.deVizitat(c, x, z);
       else this.cladire(c, x, z);
       if (c.fel !== 'apa') for (const [a, b] of [[-1, -1], [1, -1]]) this.copac(x + a * (LOT - 1.1), z + b * (LOT - 1.1), 0.75);
@@ -311,6 +315,70 @@ export class Oras {
     sc.add(ic);
   }
 
+  /**
+   * 🏡 Casa unui personaj: o căsuță în culorile lui (pereții și acoperișul), cu ferestre, ușă, coș, gard, firma
+   * „Casa lui …” și personajul (poza lui) în fața ușii. La Kooli stau amândoi: Kooli băiat și Kooli fată.
+   */
+  casaPersonaj(c, x, z) {
+    const sc = this.scene;
+    const L = (cul) => new THREE.MeshLambertMaterial({ color: cul });
+    const W = 8.4;
+    const H = 4.6;
+    const D = 7;
+    const zc = z - 1.4;
+    const tex = ferestre(c.culoare || '#fef3c7');
+    tex.repeat.set(W / 4, 1.3);
+    const mat = new THREE.MeshLambertMaterial({ map: tex });
+    const corp = new THREE.Mesh(new THREE.BoxGeometry(W, H, D), [mat, mat, L('#64748b'), mat, mat, mat]);
+    corp.position.set(x, H / 2 + 0.3, zc);
+    const acoperis = new THREE.Mesh(new THREE.ConeGeometry(W * 0.78, 3.4, 4), L(c.acoperis || '#dc2626'));
+    acoperis.rotation.y = Math.PI / 4;
+    acoperis.position.set(x, H + 0.3 + 1.7, zc);
+    const cos = new THREE.Mesh(new THREE.BoxGeometry(0.9, 2.2, 0.9), L('#9a3412'));
+    cos.position.set(x + 2.2, H + 2.2, zc - 1.2);
+    // ușa în culoarea acoperișului, cu clanță aurie
+    const usa = new THREE.Mesh(new THREE.BoxGeometry(1.8, 2.7, 0.2), L(c.acoperis || '#7c4a1e'));
+    usa.position.set(x, 1.65, zc + D / 2 + 0.05);
+    const clanta = new THREE.Mesh(new THREE.SphereGeometry(0.12, 8, 6), L('#facc15'));
+    clanta.position.set(x + 0.6, 1.6, zc + D / 2 + 0.2);
+    // aleea până la stradă
+    const alee = new THREE.Mesh(new THREE.BoxGeometry(1.8, 0.05, LOT - D / 2 + 0.6), L('#e7e5e4'));
+    alee.position.set(x, 0.34, zc + D / 2 + (LOT - D / 2 + 0.6) / 2);
+    sc.add(corp, acoperis, cos, usa, clanta, alee);
+    // gardul din față, cu o poartă deschisă
+    const gard = L('#fafaf9');
+    for (let k = -6; k <= 6; k++) {
+      if (Math.abs(k) <= 1) continue;
+      const st = new THREE.Mesh(new THREE.BoxGeometry(0.18, 0.9, 0.18), gard);
+      st.position.set(x + k * 0.55, 0.75, z + LOT - 1.1);
+      sc.add(st);
+    }
+    for (const sx of [-1, 1]) {
+      const bara = new THREE.Mesh(new THREE.BoxGeometry(2.9, 0.12, 0.12), gard);
+      bara.position.set(x + sx * 2.3, 0.95, z + LOT - 1.1);
+      sc.add(bara);
+    }
+    // firma și semnul personajului pe acoperiș
+    const f = firma(c.icon, c.nume);
+    f.position.set(x, H + 5, z + 1);
+    sc.add(f);
+    const semn = textSprite(c.icon, 2);
+    semn.position.set(x, 3.6, zc + D / 2 + 0.4);
+    sc.add(semn);
+    // personajul la ușă (la Kooli: Kooli-ul ales de copil, băiat sau fată)
+    const cine = [[c.personaj === 'kooli' ? this.o.kooli || 'kooli' : c.personaj, 0]];
+    for (const [p, dx] of cine) {
+      if (!p) continue;
+      imagineSprite(`/img/mascote/${p}-192.webp`, 2.8, 2.8, (s) => {
+        if (this.oprit) return;
+        const y = 1.75;
+        s.position.set(x + dx + (dx ? 0 : 2.4), y, zc + D / 2 + 1.6);
+        sc.add(s);
+        (this.personaje ||= []).push({ s, y, x: s.position.x, z: s.position.z, u: x + z + dx });
+      });
+    }
+  }
+
   /** Un loc pe apă (Plaja lacului, Portul): apa umple lotul; în față, o căsuță cu firma; pe apă, o barcă. */
   laApa(c, x, z) {
     const sc = this.scene;
@@ -365,6 +433,40 @@ export class Oras {
         st.position.set(x + dx, 1.8, z - 1);
         sc.add(st);
       }
+    } else if (c.id === 'piata-personaje') {
+      // fântâna arteziană din piață, cu o stea deasupra
+      const bazin = new THREE.Mesh(new THREE.CylinderGeometry(3.2, 3.4, 0.8, 24), L('#e7e5e4'));
+      bazin.position.set(x, 0.7, z - 1);
+      const apa = new THREE.Mesh(new THREE.CircleGeometry(2.9, 24), this.mApa);
+      apa.rotation.x = -Math.PI / 2;
+      apa.position.set(x, 1.12, z - 1);
+      const stalp = new THREE.Mesh(new THREE.CylinderGeometry(0.35, 0.5, 2.6, 12), L('#d6d3d1'));
+      stalp.position.set(x, 2.2, z - 1);
+      sc.add(bazin, apa, stalp);
+      const stea = textSprite('⭐', 2.2);
+      stea.position.set(x, 4.4, z - 1);
+      sc.add(stea);
+      (this.plutesc ||= []).push({ s: stea, y: 4.4, u: x });
+      H = 3;
+    } else if (c.id === 'carusel') {
+      const baza = new THREE.Mesh(new THREE.CylinderGeometry(3.4, 3.4, 0.5, 24), L('#fde68a'));
+      baza.position.set(x, 0.55, z - 1);
+      const ax = new THREE.Mesh(new THREE.CylinderGeometry(0.3, 0.3, 4.2, 10), L('#facc15'));
+      ax.position.set(x, 2.6, z - 1);
+      const cort = new THREE.Mesh(new THREE.ConeGeometry(3.8, 2, 16), L('#ec4899'));
+      cort.position.set(x, 5.4, z - 1);
+      sc.add(baza, ax, cort);
+      const roata = new THREE.Group();
+      roata.position.set(x, 0, z - 1);
+      ['🐴', '🦄', '🐴', '🦄'].forEach((e, k) => {
+        const u = (k / 4) * Math.PI * 2;
+        const s = textSprite(e, 1.8);
+        s.position.set(Math.cos(u) * 2.4, 2, Math.sin(u) * 2.4);
+        roata.add(s);
+      });
+      sc.add(roata);
+      this.carusel = roata;
+      H = 5;
     } else {
       const ghizd = new THREE.Mesh(new THREE.CylinderGeometry(1.4, 1.5, 1.4, 16), L('#9ca3af'));
       ghizd.position.set(x, 1, z - 1);
@@ -429,6 +531,13 @@ export class Oras {
       pista.position.y = 0.01;
       for (let x = -50; x <= 50; x += 8) suprafata(4, 0.6, new THREE.MeshBasicMaterial({ color: '#f8fafc' }), x, g.MZ + 20, 0.02);
       sprite('🛫', 4, 0, 2, g.MZ + 20, 'dus', { v: 9, de: 120, axa: 'x' });
+    } else if (g.cartier === 'personaje') {
+      // baloane colorate deasupra străzii și flori de jur împrejur
+      for (let k = 0; k < 8; k++) sprite('🎈', 2.2, -g.MX + 6 + k * ((g.MX * 2 - 12) / 7), 16 + (k % 3) * 2, (k % 2 ? -1 : 1) * (g.MZ + 6), 'pasc', { u: k });
+      for (let k = 0; k < 36; k++) {
+        const u = (k / 36) * Math.PI * 2;
+        sprite(['🌷', '🌼', '🌻', '🌸'][k % 4], 1.2, Math.cos(u) * (g.MX + 8), 0.6, Math.sin(u) * (g.MZ + 8), 'fix');
+      }
     } else if (g.cartier === 'sat') {
       const culori = ['#facc15', '#a16207', '#65a30d', '#fde047', '#84cc16'];
       for (let k = 0; k < 10; k++) {
@@ -856,6 +965,13 @@ export class Oras {
       }
     }
     for (const b of this.plutesc || []) b.s.position.y = b.y + Math.sin(t * 1.5 + b.u) * 0.15;
+    if (this.carusel) this.carusel.rotation.y = t * 0.6;
+    // personajele de la uși: se leagănă ușor; când mașina e aproape, țopăie (te salută)
+    for (const q of this.personaje || []) {
+      const aproape = this.p && Math.hypot(q.x - this.p.x, q.z - (this.p.z - 2)) < 12;
+      q.s.position.y = q.y + (aproape ? Math.abs(Math.sin(t * 7 + q.u)) * 0.6 : Math.abs(Math.sin(t * 1.6 + q.u)) * 0.12);
+      q.s.material.rotation = aproape ? Math.sin(t * 7 + q.u) * 0.12 : 0;
+    }
     if (this.lumFar) this.lumFar.material.color.set(Math.sin(t * 3) > 0 ? '#fde047' : '#fef9c3');
     if (this.girofar) this.girofar.material.color.set(Math.sin(t * 10) > 0 ? '#3b82f6' : '#ef4444');
 

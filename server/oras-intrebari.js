@@ -1,5 +1,5 @@
 'use strict';
-// 🏙️ Orașul Isteț: întrebările meseriilor noi (cele din „De-a meseriile” vin din server/meserii.js).
+// 🏙️ Orașul sKOOLplay: întrebările meseriilor noi (cele din „De-a meseriile” vin din server/meserii.js).
 // Fiecare meserie are câteva tipuri de sarcini: (r, clasa) → { scena, text, choices, corect }.
 // Numerele rămân în programa clasei: pregătitoare până la 10, clasa I până la 20 (aici), a II-a până la 100,
 // a III-a și a IV-a până la 1000; fără numere negative.

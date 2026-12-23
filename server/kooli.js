@@ -154,7 +154,10 @@ const numar = (x) => {
 // doar numere și „operații” (variantele de răspuns, „3 plus 4”, „ce număr vine după 7”)
 const DOAR_CALCUL = /^(?:[\d,.\s?!:;()-]|plus|minus|ori|împărțit|supra|la|egal|cât|cu|ce|număr|mai|mic|mare|decât|sau|și|este)*$/iu;
 /** Ce i se trimite lui ElevenLabs: `{ text, norm }` (norm: să citească el numerele din propoziție). */
+// literele singure se spun românește, ca la abecedar („bâ”, „pâ”, „zâ”), nu cum le-ar citi vocea (P → „pi”)
+const { litereRo } = require('../public/js/litere-rostite.mjs');
 function deRostit(t) {
+  t = litereRo(t);
   if (!/\d/.test(t)) return { text: t, norm: false };
   if (!DOAR_CALCUL.test(t)) return { text: t, norm: true };
   let r = t.replace(/(\d)\.(?=\d{3}\b)/g, '$1').replace(/\d+(?:,\d+)?/g, numar).replace(/\s+/g, ' ').trim();

@@ -119,7 +119,9 @@ function pasiGhid() {
   if (inMeniu('a[href$="/profesori"]')) pasi.push({ selector: '.sidebar a[href$="/profesori"]', titlu: '🎓 Profesorii școlii', text: 'Ca director, adăugați aici profesorii. Fiecare primește un email cu un link ca să-și aleagă parola.', apasa: false, indiciu: '' });
   if (!clasa && inMeniu('a[href$="/clase"]')) pasi.push({ selector: '.sidebar a[href$="/clase"]', titlu: '🏷️ Toate clasele', text: 'Clasele școlii, cu învățătorii și elevii lor. Deschideți o clasă ca să vedeți jocurile pe tablă, lecțiile animate, temele și rapoartele ei, ca profesorii.', apasa: false, indiciu: '' });
   if (inMeniu('a[href$="/raport-ir"]')) pasi.push({ selector: '.sidebar a[href$="/raport-ir"]', titlu: '📈 Raportul ÎR', text: 'Învățarea remedială la clasele CP–IV, pe toată școala: copiii în ÎR, grupele, planurile individualizate, orele ținute, prezența și progresul.', apasa: false, indiciu: '' });
-  if (inMeniu('a[href$="/birou"]')) pasi.push({ selector: '.sidebar a[href$="/birou"]', titlu: '🗂️ Biroul școlii', text: 'Licența, cifrele școlii, pontajul, plata cu ora, ALOP și CFP, documentele proiectului.', apasa: false, indiciu: '' });
+  // grupurile din meniu: titlul se deschide în jos cu paginile lui (luminăm titlul, nu o pagină ascunsă în grup)
+  if (inMeniu('[data-grup="birou"] .nav-grup-cap')) pasi.push({ selector: '.sidebar [data-grup="birou"] .nav-grup-cap', titlu: '🗂️ Biroul școlii', text: 'Apăsați titlul ca să se deschidă în jos: **🏠 Panoul biroului** (licența, cifrele școlii, personalul), **⏱️ Pontaj** și **🗄️ Documentele biroului**.', apasa: false, indiciu: '' });
+  if (inMeniu('[data-grup="contabilitate"] .nav-grup-cap')) pasi.push({ selector: '.sidebar [data-grup="contabilitate"] .nav-grup-cap', titlu: '💼 Contabilitate', text: 'Tot ce ține de bani, într-un singur loc: plata cu ora, ALOP și CFP, bugetul și CAB, plățile (OPME), Forexebug, salariile (EduSAL) și rapoartele. Pe aceste pagini, aceleași module apar și ca file sus.', apasa: false, indiciu: '' });
   pasi.push(
     {
       selector: '.buton-cum-fac',

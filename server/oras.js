@@ -1,11 +1,12 @@
 'use strict';
-// 🏙️ Orașul Isteț: copilul conduce o mașinuță printr-un oraș 3D, cu Kooli în dreapta.
+// 🏙️ Orașul sKOOLplay (până în v129: „Orașul Isteț”): copilul conduce o mașinuță printr-un oraș 3D, cu Kooli în dreapta.
 // Etapa 1, centrul: 20 de clădiri (4 coloane × 5 rânduri): Casa mea (de aici pornește), Gara și 18 clădiri cu câte
 // o meserie: 13 din „De-a meseriile” și 5 meserii noi (bibliotecar, casier, farmacist, brutar, ghid de muzeu; bibliotecarul
 // și marinarul sunt acum și în „De-a meseriile”, dar în oraș își păstrează întrebările, doar uniforma vine de acolo).
 // Etapa 2, cartierele, cu trenul de la Gară (4 × 2 locuri fiecare: gara cartierului, 6 meserii și un loc de vizitat):
 //  🌳 Parcul și Lacul, ⚓ Portul și Aeroportul, 🌾 Satul de lângă oraș: 7 meserii din „De-a meseriile” și 11 noi.
 //  Cartierele se deschid cu stelele de oraș. În garajul de acasă: vehicule noi și culori, cu bănuți.
+//  🏡 Strada personajelor (deschisă din prima): casele lui Kooli și ale celor 20 de mascote (server/oras-case.js).
 //  - la o clădire, copilul începe o tură de lucru: 3–5 sarcini; la fiecare, conduce până la o clădire din oraș
 //    și acolo răspunde la o întrebare pe măsura clasei lui;
 //  - stele de oraș (1–3) pe meserie, după răspunsuri: nu se cheltuiesc, sunt progresul orașului;
@@ -103,9 +104,12 @@ const HARTA = [
   ['muzeul', '🏛️', 'Muzeul', 'ghid', 3, 4, '#e7e5e4', 2],
 ];
 // Cartierele: [id, icon, nume, coloane, rânduri, stele de oraș ca să se deschidă, locuri]
-// Un loc: [id, icon, nume, meserie | null, coloana, rândul, culoare, etaje, fel?] (fel: 'apa' = lot cu apă, 'loc' = de vizitat)
+// Un loc: [id, icon, nume, meserie | null, coloana, rândul, culoare, etaje, fel?, personaj?]
+// (fel: 'apa' = lot cu apă, 'loc' = de vizitat, 'casa' = casa unui personaj)
+const Case = require('./oras-case');
 const CARTIERE = [
   ['centru', '🏙️', 'Centrul orașului', 4, 5, 0, HARTA],
+  ['personaje', '🏡', 'Strada personajelor', 4, 6, 0, Case.LOCURI],
   ['parc', '🌳', 'Parcul și Lacul', 4, 2, 6, [
     ['gara-parc', '🚉', 'Gara Parcului', null, 0, 0, '#94a3b8', 1],
     ['sera', '🌷', 'Sera cu flori', 'gradinar', 1, 0, '#bbf7d0', 1],
@@ -137,10 +141,10 @@ const CARTIERE = [
     ['fantana', '🪣', 'Fântâna satului', null, 3, 1, '#a7f3d0', 1, 'loc'],
   ]],
 ].map(([id, icon, nume, cols, rows, prag, locuri]) => ({ id, icon, nume, cols, rows, prag, locuri }));
-const CLADIRI = CARTIERE.flatMap((k) => k.locuri.map(([id, icon, nume, meserie, col, rand, culoare, etaje, fel]) => ({ id, icon, nume, meserie, col, rand, culoare, etaje, fel: fel || null, cartier: k.id })));
+const CLADIRI = CARTIERE.flatMap((k) => k.locuri.map(([id, icon, nume, meserie, col, rand, culoare, etaje, fel, personaj]) => ({ id, icon, nume, meserie, col, rand, culoare, etaje, fel: fel || null, personaj: personaj || null, cartier: k.id })));
 const CLADIRE = new Map(CLADIRI.map((c) => [c.id, c]));
 const CARTIER = new Map(CARTIERE.map((k) => [k.id, k]));
-const GARI = new Set(['gara', 'gara-parc', 'gara-port', 'gara-sat']);
+const GARI = new Set(CLADIRI.filter((c) => c.id.startsWith('gara')).map((c) => c.id));
 const NOUA = new Map(NOI.map((m) => [m.id, m]));
 // bibliotecarul și marinarul au venit întâi în oraș, apoi și în „De-a meseriile”: în oraș rămân cu întrebările lor,
 // dar prima tură perfectă dă și aici uniforma meseriei
@@ -264,10 +268,14 @@ function pentruCopil(s, cartierId = 'centru') {
   const g = Math.max(0, Math.min(4, F().gradeOf(s) ?? 1));
   return {
     cartier: { id: k.id, icon: k.icon, nume: k.nume, cols: k.cols, rows: k.rows },
-    cladiri: CLADIRI.filter((c) => c.cartier === k.id).map(({ id, icon, nume, meserie: me, col, rand, culoare, etaje, fel }) => ({ id, icon, nume, meserie: me, col, rand, culoare, etaje, fel })),
+    cladiri: CLADIRI.filter((c) => c.cartier === k.id).map(({ id, icon, nume, meserie: me, col, rand, culoare, etaje, fel, personaj }) => {
+      const p = personaj && Case.PERSONAJE.find((x) => x.id === personaj);
+      return { id, icon, nume, meserie: me, col, rand, culoare, etaje, fel, ...(p ? { personaj, acoperis: p.acoperis } : {}) };
+    }),
     cartiere: CARTIERE.map((x) => {
       const ms = meserii.filter((m) => m.cartier === x.id);
-      return { id: x.id, icon: x.icon, nume: x.nume, prag: x.prag, deschis: cartierDeschis(x, total), testare: x.prag > total && testare(), stele: ms.reduce((n, m) => n + m.stele, 0), stele_max: ms.length * 3, meserii: ms.length, incercate: ms.filter((m) => m.stele > 0).length };
+      const case_ = CLADIRI.filter((c) => c.cartier === x.id && c.fel === 'casa').length;
+      return { id: x.id, icon: x.icon, nume: x.nume, prag: x.prag, deschis: cartierDeschis(x, total), testare: x.prag > total && testare(), stele: ms.reduce((n, m) => n + m.stele, 0), stele_max: ms.length * 3, meserii: ms.length, incercate: ms.filter((m) => m.stele > 0).length, ...(case_ ? { case: case_ } : {}) };
     }),
     meserii,
     stele: total,
@@ -275,6 +283,7 @@ function pentruCopil(s, cartierId = 'centru') {
     sarcini_pe_tura: pePrag(g),
     banuti: { pe_tura: BANUTI.pe_tura, ramase_azi: Math.max(0, BANUTI.ture_pe_zi - azi) },
     semafor: { opriri: Math.min(PERMIS, opriri(s.id)), permis: PERMIS },
+    case: Case.stare(s.id),
     garaj: stareGaraj(s.id),
     coins: one('SELECT coins FROM students WHERE id = ?', s.id)?.coins ?? 0,
     reactii: REACTII,
@@ -457,4 +466,4 @@ function impreuna(s, jid, { poz, reactie, anunt, dupa } = {}) {
   };
 }
 
-module.exports = { REACTII, impreuna, CLADIRI, CARTIERE, MESERII_ORAS, NOI, SARCINI_NOI, BANUTI, PERMIS, VEHICULE, CULORI, pentruCopil, start, raspunde, semafor, garaj, stele, __corect: (tura, i) => ture.get(tura)?.sarcini[i]?.corect };
+module.exports = { REACTII, impreuna, CLADIRI, CARTIERE, Case, MESERII_ORAS, NOI, SARCINI_NOI, BANUTI, PERMIS, VEHICULE, CULORI, pentruCopil, start, raspunde, semafor, garaj, stele, __corect: (tura, i) => ture.get(tura)?.sarcini[i]?.corect };

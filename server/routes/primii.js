@@ -66,10 +66,18 @@ router.put('/orgs/:orgId/primii/echipa/:userId', (req, res) => {
 
 
 // ---------- documentele proiectului ----------
-const CATEGORII = {
-  cerere: 'Cererea și acordul de finanțare',
-  grafic: 'Graficul activităților',
-  buget: 'Bugetul',
+// Documentele de bază ale proiectului: fiecare are locul lui pe pagină („încărcat” sau „încă neîncărcat”), în ordinea de aici.
+// Lista completă vine de la Flavian: un document nou = un rând aici (cheie, iconiță, titlu, ce este;
+// „mai_multe: true” când sunt mai multe fișiere la fel de importante, ca anexele). Cheia e și categoria documentului.
+const DOCUMENTE_CHEIE = [
+  { cheie: 'contract', ico: '📜', titlu: 'Contractul de finanțare', ce: 'Contractul (acordul) de finanțare semnat de școală cu Ministerul Educației și Cercetării.' },
+  { cheie: 'anexe', ico: '📎', titlu: 'Anexele contractului', ce: 'Fiecare anexă a contractului, ca fișier separat (de exemplu, Anexa 1, Anexa 2).', mai_multe: true },
+  { cheie: 'buget', ico: '💰', titlu: 'Bugetul proiectului', ce: 'Bugetul aprobat. La o rectificare încărcați versiunea nouă; cele vechi rămân în listă.' },
+  { cheie: 'grafic', ico: '🗓️', titlu: 'Graficul de activități', ce: 'Calendarul activităților proiectului, pe luni și pe ani școlari.' },
+  { cheie: 'cerere', ico: '📝', titlu: 'Cererea de finanțare', ce: 'Cererea de finanțare depusă de școală.' },
+];
+// celelalte documente (de lucru, fără loc fix), pe categorii
+const ALTE_CATEGORII = {
   decizii: 'Decizii (echipa, numiri)',
   procese: 'Procese-verbale',
   prezenta: 'Liste de prezență și registre',
@@ -77,6 +85,7 @@ const CATEGORII = {
   mate: 'MATE și planuri de servicii',
   altele: 'Alte documente',
 };
+const CATEGORII = Object.fromEntries([...DOCUMENTE_CHEIE.map((d) => [d.cheie, d.titlu]), ...Object.entries(ALTE_CATEGORII)]);
 // tipurile primite, după extensie, cu semnătura de la începutul fișierului
 const PDF = [0x25, 0x50, 0x44, 0x46];
 const ZIP = [0x50, 0x4b, 0x03, 0x04];
@@ -91,6 +100,10 @@ const TIPURI = {
   xls: ['application/vnd.ms-excel', OLE],
 };
 const MAX_SCOALA = 300 * 1024 * 1024;
+/** Spațiul ocupat de școală în PRIMII: documentele proiectului și cererile de documente (modelul și documentul gata). */
+const ocupatScoala = (orgId) =>
+  one('SELECT COALESCE(SUM(marime), 0) AS n FROM primii_documente WHERE org_id = ? AND sters_la IS NULL', orgId).n +
+  one('SELECT COALESCE(SUM(marime + rez_marime), 0) AS n FROM primii_cereri WHERE org_id = ? AND sters_la IS NULL', orgId).n;
 /** Fișierul încărcat: numele curățat, tipul după extensie și semnătura de la început (folosit și de 🗄️ Documentele biroului). */
 function verificaFisier(buf, numeBrut) {
   if (!buf || !buf.length) throw new HttpError(400, 'Alegeți un fișier.');
@@ -124,8 +137,10 @@ router.get('/orgs/:orgId/primii/documente', (req, res) => {
   const conduce = poateConduce(req.user, orgId);
   res.json({
     categorii: CATEGORII,
+    cheie: DOCUMENTE_CHEIE,
+    alte: ALTE_CATEGORII,
     extensii: Object.keys(TIPURI),
-    ocupat: one('SELECT COALESCE(SUM(marime), 0) AS n FROM primii_documente WHERE org_id = ? AND sters_la IS NULL', orgId).n,
+    ocupat: ocupatScoala(orgId),
     limita: MAX_SCOALA,
     documente: docs.map((d) => ({ ...docOut(d), poate_sterge: conduce || d.created_by === req.user.id })),
   });
@@ -138,8 +153,7 @@ router.post('/orgs/:orgId/primii/documente', (req, res) => {
   const { nume, mime } = verificaFisier(buf, req.query.nume);
   const categorie = CATEGORII[req.query.categorie] ? String(req.query.categorie) : 'altele';
   const titlu = String(req.query.titlu || '').trim().slice(0, 120) || nume.replace(/\.[^.]+$/, '');
-  const ocupat = one('SELECT COALESCE(SUM(marime), 0) AS n FROM primii_documente WHERE org_id = ? AND sters_la IS NULL', orgId).n;
-  if (ocupat + buf.length > MAX_SCOALA) throw new HttpError(413, 'S-a umplut spațiul pentru documentele proiectului (300 MB). Șterge documentele vechi.');
+  if (ocupatScoala(orgId) + buf.length > MAX_SCOALA) throw new HttpError(413, 'S-a umplut spațiul pentru documentele proiectului (300 MB). Ștergeți documentele vechi.');
   const r = run('INSERT INTO primii_documente (org_id, categorie, titlu, nume, mime, marime, continut, created_by) VALUES (?, ?, ?, ?, ?, ?, ?, ?)', orgId, categorie, titlu, nume, mime, buf.length, buf, req.user.id);
   log(req.user.id, orgId, 'document PRIMII', { document: titlu });
   res.status(201).json({ document: docOut(one('SELECT id, categorie, titlu, nume, marime, created_at FROM primii_documente WHERE id = ?', Number(r.lastInsertRowid))) });
@@ -151,6 +165,21 @@ router.get('/orgs/:orgId/primii/documente/:id', (req, res) => {
   const d = one('SELECT * FROM primii_documente WHERE id = ? AND org_id = ? AND sters_la IS NULL', Number(req.params.id), orgId);
   if (!d) throw new HttpError(404, 'Documentul nu există.');
   trimiteDocument(res, d);
+});
+
+// titlul sau locul documentului (de exemplu, un contract încărcat la „Alte documente” se mută la „Contractul de finanțare”)
+router.put('/orgs/:orgId/primii/documente/:id', (req, res) => {
+  const orgId = Number(req.params.orgId);
+  cereEchipa(req, orgId);
+  const d = one('SELECT id, created_by, titlu, categorie FROM primii_documente WHERE id = ? AND org_id = ? AND sters_la IS NULL', Number(req.params.id), orgId);
+  if (!d) throw new HttpError(404, 'Documentul nu există.');
+  if (!poateConduce(req.user, orgId) && d.created_by !== req.user.id) throw new HttpError(403, 'Puteți schimba doar documentele încărcate de dumneavoastră.');
+  const categorie = req.body?.categorie == null ? d.categorie : String(req.body.categorie);
+  if (!CATEGORII[categorie]) throw new HttpError(400, 'Alegeți locul documentului.');
+  const titlu = req.body?.titlu == null ? d.titlu : str(req.body.titlu, 'Titlul', { max: 120 });
+  run('UPDATE primii_documente SET categorie = ?, titlu = ? WHERE id = ?', categorie, titlu, d.id);
+  log(req.user.id, orgId, 'document PRIMII schimbat', { document: titlu, categorie: CATEGORII[categorie] });
+  res.json({ ok: true });
 });
 
 router.delete('/orgs/:orgId/primii/documente/:id', (req, res) => {
@@ -307,4 +336,4 @@ router.put('/orgs/:orgId/primii/structuri/:classId', (req, res) => {
   res.json({ structura });
 });
 
-module.exports = { router, ROLURI, CATEGORII, TAGURI, inEchipa, poateConduce, verificaFisier, trimiteDocument, TIPURI };
+module.exports = { router, ROLURI, CATEGORII, DOCUMENTE_CHEIE, ALTE_CATEGORII, TAGURI, inEchipa, poateConduce, cereEchipa, verificaFisier, trimiteDocument, TIPURI, MAX_SCOALA, ocupatScoala };

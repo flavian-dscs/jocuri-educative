@@ -4,7 +4,7 @@ const test = require('node:test');
 const assert = require('node:assert/strict');
 
 test('rândurile de pe cartonaș se rostesc corect (numere, semne, gen)', async () => {
-  const { randRostit, cardRostit, replici } = await import('../public/js/lectii-animate/comun.mjs');
+  const { randRostit, cardRostit, replici, pronunta } = await import('../public/js/lectii-animate/comun.mjs');
   assert.equal(randRostit('24 = 2 zeci și 4 unități.'), 'Douăzeci și patru egal două zeci și patru unități.');
   assert.equal(randRostit('10 unități fac 1 zece.'), 'Zece unități fac o zece.');
   assert.equal(randRostit('Bancnote: 1 leu, 5 lei, 10 lei'), 'Bancnote: un leu, cinci lei, zece lei.');
@@ -26,7 +26,7 @@ test('rândurile de pe cartonaș se rostesc corect (numere, semne, gen)', async 
     for (const p of M.PASI || []) {
       if (!p.s?.card) continue;
       for (const r of cardRostit(p.s.card)) {
-        assert.ok(voci.has(r), `${f}: lipsește vocea pentru „${r}”`);
+        assert.ok(voci.has(M.LECTIE?.limba ? r : pronunta(r)), `${f}: lipsește vocea pentru „${r}”`);
         assert.doesNotMatch(r, /\d|[+=×→←·]|,\.$/, `${f}: „${r}” are cifre sau semne necitite`);
       }
     }

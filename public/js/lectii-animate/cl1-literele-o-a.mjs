@@ -1,15 +1,16 @@
 // Comunicare în limba română, clasa I (abecedarul): Literele O o și Ă ă – sunetul, locul lui în cuvânt,
 // silabe, cuvinte și o propoziție doar cu literele învățate (M, A, N, U, E, I, R, C, O, Ă). Profesor: Bipo.
 import { FINAL, randCuv, coloanaCuv } from './comun.mjs';
+import { tiparSiMana, tiparPesteMana } from './scris-de-mana.mjs';
 
 export const LECTIE = { id: 'cl1-literele-o-a', titlu: 'Literele O o și Ă ă', icon: '🥚', clasa: 1, materie: 'romana', mascota: 'bipo', catalog: null, joc: '/games/academia-cuvintelor/', programa: ['1-romana-literele-o-a-mic'] };
 export const CAPITOLE = ['Pornim', 'Litera O', 'Litera Ă', 'Citim', 'Regula'];
 
-// litera nouă, mare pe tablă
-const mare = (w) => [{ k: 'L', w, x: 312, y: 150, m: 150, c: '#fef9c3' }];
+// litera nouă, mare pe tablă: de tipar (ca în carte) și de mână (cum o scriem în caiet)
+const mare = (w) => tiparSiMana('L', w, 312, 150, 130);
 // litera sus, trei desene și, sub fiecare, unde se aude sunetul în cuvânt
 const unde = (lit, lista) => [
-  { k: 'L', w: lit, x: 312, y: 48, m: 56, c: '#fef9c3' },
+  ...tiparSiMana('L', lit, 312, 48, 56, { etichete: false, dx: 80 }),
   ...lista.flatMap(([k, e, l, loc], i) => {
     const x = [140, 312, 484][i];
     return [{ k, e, l, x, y: 165, m: 76 }, { k: `${k}u`, w: loc, box: true, m: 20, bg: '#fde68a', x, y: 305 }];
@@ -38,7 +39,7 @@ export const PASI = [
   { c: 'C', poza: 'gandeste', t: 'Pot să citesc și o propoziție întreagă?' },
   { c: 'B', poza: 'bucuros', t: 'Sigur! Citește cu mine: Mama are o cană mare. Ion are o nucă.', s: { obiecte: propozitii('☕', ['Mama are o cană mare.', 'Ion are o nucă.']) } },
   { c: 'B', q: { text: 'Ce are mama?', var: ['o cană', 'o nucă', 'un nor'], corect: 'o cană', bine: 'Bravo! Mama are o cană mare.', rau: 'Citește din nou: Mama are o cană mare.' } },
-  { cap: 4, c: 'B', poza: 'arata', t: 'Ține minte: O este rotund, ca un cerc. Ă seamănă cu A, dar are căciuliță. Acum poți citi mult mai multe cuvinte!', s: { obiecte: [], card: { titlu: '⭐ Literele O o și Ă ă', randuri: ['O o: ou, nor, radio.', 'Ă ă are căciuliță: cămilă, rață.', 'Mama are o cană mare.'] } } },
+  { cap: 4, c: 'B', poza: 'arata', t: 'Ține minte: O este rotund, ca un cerc. Ă seamănă cu A, dar are căciuliță. Acum poți citi mult mai multe cuvinte!', s: { obiecte: [], card: { mana: 'O o   Ă ă', titlu: '⭐ Literele O o și Ă ă', randuri: ['O o: ou, nor, radio.', 'Ă ă are căciuliță: cămilă, rață.', 'Mama are o cană mare.'] } } },
   FINAL,
 ];
 

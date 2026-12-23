@@ -1,15 +1,16 @@
 // Comunicare în limba română, clasa I (abecedarul): Literele L l și S s – sunetul, locul lui în cuvânt,
 // silabe, cuvinte și propoziții doar cu literele învățate până acum. Profesor: Bipo.
 import { FINAL, randCuv, coloanaCuv } from './comun.mjs';
+import { tiparSiMana, tiparPesteMana } from './scris-de-mana.mjs';
 
 export const LECTIE = { id: 'cl1-literele-l-s', titlu: 'Literele L l și S s', icon: '🦁', clasa: 1, materie: 'romana', mascota: 'bipo', catalog: null, joc: '/games/academia-cuvintelor/', programa: ['1-romana-literele-l-s'] };
 export const CAPITOLE = ['Pornim', 'Litera L', 'Litera S', 'Citim', 'Regula'];
 
-// litera nouă, mare pe tablă
-const mare = (w) => [{ k: 'L', w, x: 312, y: 150, m: 150, c: '#fef9c3' }];
+// litera nouă, mare pe tablă: de tipar (ca în carte) și de mână (cum o scriem în caiet)
+const mare = (w) => tiparSiMana('L', w, 312, 150, 130);
 // litera sus, trei desene și, sub fiecare, unde se aude sunetul în cuvânt
 const unde = (lit, lista) => [
-  { k: 'L', w: lit, x: 312, y: 48, m: 56, c: '#fef9c3' },
+  ...tiparSiMana('L', lit, 312, 48, 56, { etichete: false, dx: 80 }),
   ...lista.flatMap(([k, e, l, loc], i) => {
     const x = [140, 312, 484][i];
     return [{ k, e, l, x, y: 165, m: 76 }, { k: `${k}u`, w: loc, box: true, m: 20, bg: '#fde68a', x, y: 305 }];
@@ -38,7 +39,7 @@ export const PASI = [
   { c: 'C', poza: 'bucuros', t: 'Acum vreau să citesc o propoziție!' },
   { c: 'B', poza: 'bucuros', t: 'Hai! Citește cu mine: Sorin are un cal mic. Ela are o casă mare.', s: { obiecte: propozitii('🐴', ['Sorin are un cal mic.', 'Ela are o casă mare.']) } },
   { c: 'B', q: { text: 'Ce are Sorin?', var: ['un cal', 'un lac', 'o casă'], corect: 'un cal', bine: 'Bravo! Sorin are un cal mic.', rau: 'Citește din nou: Sorin are un cal mic.' } },
-  { cap: 4, c: 'B', poza: 'arata', t: 'Ține minte: L mic e un bețișor drept, iar S are două curbe. Cu ele citim cuvinte noi, ca lună, sare și insulă.', s: { obiecte: [], card: { titlu: '⭐ Literele L l și S s', randuri: ['L l: lună, balon, cal.', 'S s: soare, masă, urs.', 'Sorin are un cal mic.'] } } },
+  { cap: 4, c: 'B', poza: 'arata', t: 'Ține minte: L mic e un bețișor drept, iar S are două curbe. Cu ele citim cuvinte noi, ca lună, sare și insulă.', s: { obiecte: [], card: { mana: 'L l   S s', titlu: '⭐ Literele L l și S s', randuri: ['L l: lună, balon, cal.', 'S s: soare, masă, urs.', 'Sorin are un cal mic.'] } } },
   FINAL,
 ];
 

@@ -11,9 +11,15 @@ test('emoția se alege din poză sau din replică', async () => {
   assert.strictEqual(emotieDin('arata', 'Foarte bine spus, {nume}!'), 'fericit');
   assert.strictEqual(emotieDin('arata', 'Câte pagini mai are de citit?'), 'curios');
   assert.strictEqual(emotieDin('arata', 'Îmi dai pâinea, te rog?”'), 'curios');
-  // fără emoție: explicațiile, chiar dacă au „minunat” sau „perfect” la mijloc, și tristețea din text
-  assert.strictEqual(emotieDin('arata', 'Liliacul are un truc minunat.'), null);
-  assert.strictEqual(emotieDin('arata', 'Nici ei nu sunt perfect la fel.'), null);
-  assert.strictEqual(emotieDin('arata', 'Dacă ai greșit, spui: Eu am greșit și repar.'), null);
-  assert.strictEqual(emotieDin('arata', 'Supermarketul e aproape.'), null);
+  // cerut de Flavian: personajul are trăiri la fiecare replică (nu mai rămâne cu poza nemișcată la explicații)
+  assert.strictEqual(emotieDin('arata', 'Așa este! Iată litera B: b mare și b mic.'), 'bravo');
+  assert.strictEqual(emotieDin('arata', 'Atenție să nu îl încurci pe b cu d!'), 'ganditor');
+  assert.strictEqual(emotieDin('arata', 'Ține minte cele patru grupuri cu litera h.'), 'ganditor');
+  for (const t of ['Liliacul are un truc minunat.', 'Supermarketul e aproape.']) {
+    assert.ok(['curios', 'fericit'].includes(emotieDin('arata', t)));
+    assert.strictEqual(emotieDin('arata', t), emotieDin('arata', t)); // aceeași replică, aceeași emoție
+  }
+  assert.strictEqual(emotieDin('arata', 'Și literele rare au și ele locul lor!'), 'fericit');
+  // tristețea nu vine din text
+  assert.notStrictEqual(emotieDin('arata', 'Dacă ai greșit, spui: Eu am greșit și repar.'), 'trist');
 });

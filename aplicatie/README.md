@@ -9,6 +9,10 @@ Ce adaugă aplicația peste site:
 - **pagina „Nu ai internet”** (`www/offline.html`), cu buton de reîncercare;
 - **voce pe Android**: browserul încorporat din Android nu are voce, așa că `public/js/nativ.js` leagă
   lecțiile și jocurile la vocea telefonului (pluginul TextToSpeech);
+- **salvarea fișierelor** (statele, exporturile pentru Excel, documentele): `public/js/descarca.js` scrie fișierul în
+  memoria temporară a aplicației (pluginul Filesystem, `Directory.Cache`) și deschide „Partajează” al telefonului
+  (pluginul Share): Salvează în Fișiere, Drive, e-mail. Pluginurile native intră doar cu o versiune nouă în magazine;
+  versiunile mai vechi arată un mesaj că fișierul se descarcă din browser. Fără permisiuni noi;
 - **marcajul `in-aplicatie`** pe pagină, ca să ascundem ce nu are sens în aplicație (instalarea, autentificarea cu Google).
 
 ## Construire

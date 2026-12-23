@@ -169,7 +169,7 @@ test('Lumea Cuburilor împreună: invitații, cuburi verificate, trimis acasă, 
     const b = Buffer.from(one('SELECT blocuri FROM lumi WHERE student_id = ?', ana.id).blocuri, 'base64');
     assert.strictEqual(b[2 + 2 * Lu.X + sus * Lu.X * Lu.Z], 8);
 
-    // 🏙️ Orașul Isteț împreună: altă cameră, aceleași reguli (Dan poate veni aici, a fost trimis acasă doar de pe insulă)
+    // 🏙️ Orașul sKOOLplay împreună: altă cameră, aceleași reguli (Dan poate veni aici, a fost trimis acasă doar de pe insulă)
     const oras = (await A.p('POST', `/copii/${ana.id}/grup`, { joc: 'oras' })).body;
     assert.strictEqual(oras.joc, 'oras');
     assert.notStrictEqual(oras.id, cam.id);

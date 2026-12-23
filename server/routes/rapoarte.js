@@ -54,8 +54,10 @@ function perioada(q, implicitDeLa) {
   const panaLa = eLuna(q.pana_la) ? String(q.pana_la) : eLuna(q.luna) ? String(q.luna) : acum;
   const deLa = eLuna(q.de_la) ? String(q.de_la) : eLuna(q.luna) ? String(q.luna) : implicitDeLa || panaLa;
   if (deLa > panaLa) throw new HttpError(400, 'Luna de început trebuie să fie înaintea celei de sfârșit.');
+  // limita se verifică înainte de a face lista lunilor (un interval de 9.000 de ani ar ține serverul ocupat)
+  const nr = (l) => Number(l.slice(0, 4)) * 12 + Number(l.slice(5, 7));
+  if (nr(panaLa) - nr(deLa) + 1 > MAX_LUNI) throw new HttpError(400, `Alegeți cel mult ${MAX_LUNI} de luni deodată.`);
   const luni = listaLuni(deLa, panaLa);
-  if (luni.length > MAX_LUNI) throw new HttpError(400, `Alegeți cel mult ${MAX_LUNI} de luni deodată.`);
   return { de_la: deLa, pana_la: panaLa, luni };
 }
 

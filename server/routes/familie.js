@@ -1079,7 +1079,7 @@ router.post('/copii/:id/meserii/raspuns', (req, res) => {
   res.json(Me.raspunde(copilul(req), String(req.body?.tura || ''), Number(req.body?.i), Number.isInteger(ales) ? ales : -1));
 });
 
-// ---------- 🏙️ Orașul Isteț: centrul și cartierele (Parc, Port, Sat), 36 de meserii, garajul ----------
+// ---------- 🏙️ Orașul sKOOLplay: centrul, Strada personajelor și cartierele (Parc, Port, Sat), 36 de meserii, garajul ----------
 const Or = require('../oras');
 router.get('/copii/:id/oras', (req, res) => {
   const s = copilul(req);
@@ -1098,6 +1098,16 @@ router.post('/copii/:id/oras/raspuns', (req, res) => {
   res.json(Or.raspunde(copilul(req), String(req.body?.tura || ''), Number(req.body?.i), Number.isInteger(ales) ? ales : -1));
 });
 router.post('/copii/:id/oras/semafor', (req, res) => res.json(Or.semafor(copilul(req), req.body?.opriri)));
+// 🏡 casele personajelor (Strada personajelor): intră (salutul și o întrebare din materia personajului), apoi răspunde
+router.post('/copii/:id/oras/casa', (req, res) => {
+  const s = copilul(req);
+  if (F.ramas(s.id) === 0) throw new HttpError(429, 'Timpul de azi s-a terminat.');
+  res.json(Or.Case.intra(s, req.body?.personaj));
+});
+router.post('/copii/:id/oras/casa/raspuns', (req, res) => {
+  const ales = Number(req.body?.ales);
+  res.json(Or.Case.raspunde(copilul(req), String(req.body?.vizita || ''), Number.isInteger(ales) ? ales : -1));
+});
 
 // ---------- ♟️ Școala de șah: lecțiile cu Poni, centurile, Războiul pionilor, colecția ----------
 const Sah = require('../sah');

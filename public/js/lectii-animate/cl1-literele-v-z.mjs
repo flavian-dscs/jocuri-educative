@@ -1,15 +1,16 @@
 // Comunicare în limba română, clasa I (abecedarul): Literele V v și Z z – sunetul, locul lui în cuvânt,
 // silabe, cuvinte și propoziții doar cu literele învățate până acum. Profesor: Bipo.
 import { FINAL, randCuv, coloanaCuv } from './comun.mjs';
+import { tiparSiMana, tiparPesteMana } from './scris-de-mana.mjs';
 
 export const LECTIE = { id: 'cl1-literele-v-z', titlu: 'Literele V v și Z z', icon: '🦊', clasa: 1, materie: 'romana', mascota: 'bipo', catalog: null, joc: '/games/academia-cuvintelor/', programa: ['1-romana-literele-v-z'] };
 export const CAPITOLE = ['Pornim', 'Litera V', 'Litera Z', 'Citim', 'Regula'];
 
-// litera nouă, mare pe tablă
-const mare = (w) => [{ k: 'L', w, x: 312, y: 150, m: 150, c: '#fef9c3' }];
+// litera nouă, mare pe tablă: de tipar (ca în carte) și de mână (cum o scriem în caiet)
+const mare = (w) => tiparSiMana('L', w, 312, 150, 130);
 // litera sus, trei desene și, sub fiecare, unde se aude sunetul în cuvânt
 const unde = (lit, lista) => [
-  { k: 'L', w: lit, x: 312, y: 48, m: 56, c: '#fef9c3' },
+  ...tiparSiMana('L', lit, 312, 48, 56, { etichete: false, dx: 80 }),
   ...lista.flatMap(([k, e, l, loc], i) => {
     const x = [140, 312, 484][i];
     return [{ k, e, l, x, y: 165, m: 76 }, { k: `${k}u`, w: loc, box: true, m: 20, bg: '#fde68a', x, y: 305 }];
@@ -38,7 +39,7 @@ export const PASI = [
   { c: 'C', poza: 'gandeste', t: 'Acum o propoziție, te rog!' },
   { c: 'B', poza: 'bucuros', t: 'Citește cu mine: Vara, Vlad are un zmeu. Zmeul lui Vlad e sus.', s: { obiecte: propozitii('🪁', ['Vara, Vlad are un zmeu.', 'Zmeul lui Vlad e sus.']) } },
   { c: 'B', q: { text: 'Ce are Vlad?', var: ['un zmeu', 'o vază', 'un zar'], corect: 'un zmeu', bine: 'Bravo! Vara, Vlad are un zmeu.', rau: 'Citește din nou: Vara, Vlad are un zmeu.' } },
-  { cap: 4, c: 'B', poza: 'arata', t: 'Ține minte: V are un vârf ascuțit în jos, iar Z seamănă cu un fulger. Cu ele citim vapor, covor și zmeu.', s: { obiecte: [], card: { titlu: '⭐ Literele V v și Z z', randuri: ['V v: vulpe, avion, morcov.', 'Z z: zebră, vază, orez.', 'Vara, Vlad are un zmeu.'] } } },
+  { cap: 4, c: 'B', poza: 'arata', t: 'Ține minte: V are un vârf ascuțit în jos, iar Z seamănă cu un fulger. Cu ele citim vapor, covor și zmeu.', s: { obiecte: [], card: { mana: 'V v   Z z', titlu: '⭐ Literele V v și Z z', randuri: ['V v: vulpe, avion, morcov.', 'Z z: zebră, vază, orez.', 'Vara, Vlad are un zmeu.'] } } },
   FINAL,
 ];
 

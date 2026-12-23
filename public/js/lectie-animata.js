@@ -14,8 +14,10 @@
 import { avatarSVG } from './avatar.js';
 import { sunet, confetti } from './sunete.js';
 import * as TimpOffline from './timp-offline.mjs';
-import { rostire, pronunta, textAfisat, variantaRostita, randRostit, grupeCate5 } from './lectii-animate/comun.mjs';
+import { rostire, pronunta, pronuntaVeche, faraNumeLitere, textAfisat, variantaRostita, randRostit, grupeCate5 } from './lectii-animate/comun.mjs';
 import { LISTA, COMPLETE, INTEGRALE } from './lectii-animate/index.mjs';
+import { MARIME_MANA } from './lectii-animate/scris-de-mana.mjs';
+import { tablaDeUrmarit } from './urmarire-litera.js';
 import { NUME_MASCOTA, srcMascota } from './mascote.js';
 import { puneEmotie, emotieDin, preincarca, areEmotie, srcEmotie, colegul, incarcaEmotii, kooliDupaVoce } from './emotii.js';
 import { numeMaterie } from './materii-nume.js';
@@ -148,8 +150,9 @@ function spune(text, cine, laInceput, gen = 'M') {
     vorbireaCurenta = fin;
     laInceput?.();
     if (!cuVoce) return void setTimeout(fin, durata);
-    const rostit = pronunta(text);
-    const fisier = INREG[`${cine === 'C' ? 'C' + gen : cine}|${rostit}`];
+    const vocea = cine === 'C' ? 'C' + gen : cine;
+    // întâi înregistrarea cu literele rostite românește („be”, „pe”); până se reface, cea veche
+    const fisier = INREG[`${vocea}|${pronunta(text)}`] || INREG[`${vocea}|${pronuntaVeche(text)}`];
     if (fisier && player) {
       player.onended = fin;
       player.onerror = () => doarText();
@@ -255,6 +258,7 @@ export async function porneste() {
   if (NIVEL === 'integral') M = await import(`./lectii-animate/${id}-integral.mjs`).catch(() => ((NIVEL = 'complet'), null));
   if (NIVEL === 'complet') M = await import(`./lectii-animate/${id}-complet.mjs`).catch(() => ((NIVEL = 'baza'), MB));
   ({ LECTIE, CAPITOLE, PASI } = M);
+  faraNumeLitere(!!LECTIE.limba); // la limbile străine, literele se spun în limba lecției
   DOSAR = `/audio/lectii/${LECTIE.id}/`;
   PROFESOR = { nume: NUME_MASCOTA[LECTIE.mascota], img: srcMascota(LECTIE.mascota, true) };
   document.title = `${LECTIE.titlu} · sKOOLplay`;
@@ -335,13 +339,16 @@ export async function porneste() {
         obiecteEl.set(k, el);
         void el.offsetWidth;
       }
-      const sig = JSON.stringify([o.e, o.img, o.w, o.l, o.m, o.h, o.c, o.box, o.bg]);
+      const sig = JSON.stringify([o.e, o.img, o.w, o.l, o.m, o.h, o.c, o.box, o.bg, o.mana]);
       if (el.dataset.sig !== sig) {
         el.dataset.sig = sig;
+        // scrisul de mână (lectii-animate/scris-de-mana.mjs): mana: true = textul de mână; 'si' = de tipar și, dedesubt, de mână
+        const deMana = o.mana === true;
         el.replaceChildren(...[
           o.img ? $('img', { src: o.img, alt: '', style: { width: (o.m || 90) + 'px', height: (o.h || o.m || 90) + 'px' } }) : null,
           o.e ? $('span', { class: 'e', style: { fontSize: (o.m || 72) + 'px' } }, grupeCate5(o.e)) : null,
-          o.w ? $('span', { class: o.box ? 'w box' : 'w', style: { fontSize: (o.m || 40) + 'px', color: o.c || null, background: o.bg || null } }, grupeCate5(o.w)) : null,
+          o.w ? $('span', { class: `w${o.box ? ' box' : ''}${deMana ? ' de-mana' : ''}${o.mana === 'si' ? ' si-mana' : ''}`, style: { fontSize: Math.round((o.m || 40) * (deMana && !o.box ? MARIME_MANA : 1)) + 'px', color: o.c || null, background: o.bg || null } },
+            grupeCate5(o.w), o.mana === 'si' ? $('span', { class: 'de-mana' }, o.w) : null) : null,
           o.l ? $('small', {}, o.l) : null].filter(Boolean));
       }
       Object.assign(el.style, { left: o.x + 'px', top: o.y + 'px', transitionDelay: (o.d || 0) + 's' });
@@ -483,7 +490,9 @@ export async function porneste() {
       const sig = JSON.stringify(s.card);
       if (s.card && regula.dataset.sig !== sig) {
         regula.dataset.sig = sig;
-        regula.replaceChildren($('h3', {}, s.card.titlu), ...s.card.randuri.map((r, j) => $('p', {}, $('i', {}, String(j + 1)), r)));
+        // card.mana: un rând scris de mână (nu se citește cu voce; div, nu p, ca să nu intre în rândurile citite)
+        regula.replaceChildren($('h3', {}, s.card.titlu), ...s.card.randuri.map((r, j) => $('p', {}, $('i', {}, String(j + 1)), r)),
+          ...(s.card.mana ? [$('div', { class: 'rand-mana' }, $('i', {}, '✍️'), $('span', { class: 'de-mana' }, s.card.mana.replace(/(\S) (?=\S)/g, '$1\u00a0')))] : [])); // „B b” nu se rupe pe două rânduri
         // rândurile lungi nu ies din cartonaș: micșorăm scrisul doar cât e nevoie
         // (fără animație cât măsurăm, altfel citim mărimea veche)
         const h3 = regula.querySelector('h3');
@@ -602,6 +611,8 @@ export async function porneste() {
   function ascundeTot() {
     for (const b of Object.values(balon)) b.classList.remove('vizibil');
     intrebare.classList.remove('vizibil');
+    tabla.querySelector('.urm-strat')?.remove();
+    intrebare.classList.remove('urm');
     for (const p of Object.values(PERS)) p.classList.remove('vorbeste', 'arata', 'saluta', 'gandeste', 'bucuros');
     emotie('B', null);
     emotie('C', null);
@@ -634,6 +645,59 @@ export async function porneste() {
       if (tok === rulare) await somn(250);
     }
     randuri.forEach((r) => r?.classList.remove('citeste'));
+  }
+  // ✍️ Pasul „urm”: profesorul scrie litera de mână pe liniatura de caiet, apoi copilul o urmărește cu degetul.
+  // pas.urm = { litere: 'a' sau 'A a', bine: lauda, inca: îndemnul de a mai încerca }. Nu blochează lecția:
+  // „Mai departe” e mereu acolo (pentru copilul care nu vrea și pentru Modul Predare).
+  async function urmareste(pas, tok) {
+    const T = tablaDeUrmarit(pas.urm.litere);
+    const strat = $('div', { class: 'urm-strat' }, T.el);
+    tabla.append(strat);
+    await vorbeste(pas.c || 'B', pas.t, pas.poza || 'arata', tok);
+    if (tok !== rulare) return;
+    await T.arataCum();
+    if (tok !== rulare) return;
+    balon.B.classList.remove('vizibil');
+    emotie('B', 'curios');
+    emotie('C', 'ganditor');
+    const stele = $('div', { class: 'urm-stele' });
+    let incercari = 0;
+    await new Promise((gata) => {
+      let terminat = false;
+      const fin = () => !terminat && ((terminat = true), clearInterval(veghe), gata());
+      const veghe = setInterval(() => (tok !== rulare || !strat.isConnected) && fin(), 200);
+      let ocupat = false;
+      const cuPauza = (fn) => async () => {
+        if (ocupat) return;
+        ocupat = true;
+        try { await fn(); } finally { ocupat = false; }
+      };
+      const verifica = cuPauza(async () => {
+        if (!T.aScris()) return;
+        const r = T.verifica();
+        incercari++;
+        stele.textContent = '⭐'.repeat(r.stele) + '☆'.repeat(3 - r.stele);
+        const bine = r.stele >= 2;
+        sunet(r.stele === 3 ? 'fanfara' : bine ? 'corect' : 'gresit');
+        if (r.stele === 3) confetti(40);
+        emotie('B', bine ? 'fericit' : 'ganditor');
+        emotie('C', bine ? 'fericit' : 'ganditor');
+        await vorbeste('B', bine ? pas.urm.bine : pas.urm.inca, bine ? 'bucuros' : 'arata', tok);
+        if (bine || incercari >= 3) return fin();
+        T.sterge();
+        stele.textContent = '';
+      });
+      intrebare.replaceChildren(
+        $('h2', {}, '✍️ Urmărește cu degetul: ', $('span', { class: 'de-mana' }, pas.urm.litere)),
+        $('div', { class: 'urm-butoane' },
+          $('button', { class: 'btn-alb', onclick: cuPauza(async () => (T.sterge(), (stele.textContent = ''), await T.arataCum())) }, '👀 Arată-mi cum'),
+          $('button', { class: 'btn-alb', onclick: () => (T.sterge(), (stele.textContent = '')) }, '🧽 Șterge'),
+          $('button', { class: 'urm-gata', onclick: verifica }, '✅ Gata!'),
+          $('button', { class: 'btn-alb urm-sari', onclick: () => (tacere(), fin()) }, 'Mai departe ➜')),
+        stele);
+      intrebare.classList.add('vizibil', 'urm');
+    });
+    intrebare.classList.remove('vizibil', 'urm');
   }
   async function intreaba(pas, tok) {
     const { text: tq, corect, bine, rau } = pas.q;
@@ -694,6 +758,7 @@ export async function porneste() {
     arataCapitolul();
     if (pas.cap != null) tineMinteCapitolul(pas.cap);
     if (pas.q) return intreaba(pas, tok);
+    if (pas.urm) return urmareste(pas, tok);
     await vorbeste(pas.c, pas.t, pas.poza, tok);
     if (generala && pas.s?.card && tok === rulare) await citesteCartonas(pas.s.card, tok);
     if (pas.sunet && tok === rulare) {

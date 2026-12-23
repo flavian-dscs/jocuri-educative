@@ -294,7 +294,7 @@ export default [
     titlu: 'Cum predau o lecție animată la tablă?',
     roluri: ['profesor', 'director'],
     pagini: ['/clasa/:id'],
-    cuvinte: 'lectii animate modul predare mascota materiei lectie tabla film',
+    cuvinte: 'lectii animate modul predare mascota materiei lectie tabla film litere de mana tipar',
     pasi: [
       'În meniul din stânga, la „Clasa mea”, apăsați **„🎬 Lecții animate”**. Se deschide o filă nouă.',
       'Alegeți lecția. Implicit vedeți lecțiile clasei dumneavoastră; pentru celelalte apăsați **„Toate lecțiile”**.',
@@ -307,6 +307,8 @@ export default [
       'La unele lecții puteți alege și varianta lecției, iar unele au **„📄 Fișa lecției”**.',
       'Cu **„← Alte lecții”** vă întoarceți la listă.',
       'O lecție animată se poate pune și în planul zilei, din „📋 Ce facem azi”.',
+      'La lecțiile despre litere (CP și clasa I), pe tablă apare fiecare literă **de tipar** (ca în carte) și, alături sau dedesubt, **de mână** (cum o scriu copiii în caiet), mare și mică. Pe cartonașul „Ține minte”, ultimul rând (✍️) arată literele lecției scrise de mână.',
+      'Lecțiile **„✍️ Desenăm literele de mână”** (clasa pregătitoare, Limba română, trei lecții: i, u, n, m, o, a, e; apoi literele cu bucle înalte c, t, d, l, b, h, k, f; apoi literele cu coadă și cu semne r, s, v, p, g, j, z, ă, â, î, ș, ț): Bipo scrie litera pe rândul de caiet, apoi copilul o **urmărește cu degetul** pe tablă (sau cu mouse-ul), de la punctul verde, după săgeți, și apasă **„✅ Gata!”** (primește 1–3 steluțe). **„👀 Arată-mi cum”** o scrie din nou, **„🧽 Șterge”** o ia de la capăt, iar **„Mai departe ➜”** trece la pasul următor oricând. Pe tabla interactivă, la clasă, elevii ies pe rând și scriu cu degetul.',
     ],
   },
   {
