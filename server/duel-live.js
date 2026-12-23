@@ -37,8 +37,9 @@ function expira() {
   run(`UPDATE dueluri_live SET stare = 'expirat' WHERE stare = 'invitat' AND created_at < datetime('now', ?)`, `-${INVITATIE_SEC} seconds`);
 }
 
-/** Duelul înaintează după ceasul serverului: închide întrebările la care au răspuns amândoi sau la care a trecut timpul. */
-function avanseaza(d, acum = Date.now()) {
+/** Duelul înaintează după ceasul serverului: închide întrebările la care au răspuns amândoi sau la care a trecut timpul.
+ * `salv` scrie duelul înapoi (duelul cu părintele, din duel-parinte.js, are tabelul lui). */
+function avanseaza(d, acum = Date.now(), salv = salveaza) {
   if (d.stare !== 'joc') return d;
   let schimbat = false;
   while (d.stare === 'joc' && acum >= d.deschis_la) {
@@ -59,7 +60,7 @@ function avanseaza(d, acum = Date.now()) {
     d.i = i + 1;
     d.deschis_la = inchis + REZ_MS;
   }
-  if (schimbat) salveaza(d);
+  if (schimbat) salv(d);
   return d;
 }
 
@@ -193,4 +194,4 @@ function pentruCopil(s) {
   return { invitatii, in_joc: j?.id ?? null, acum: Date.now() };
 }
 
-module.exports = { N, SEC, START_MS, REZ_MS, INVITATIE_SEC, invita, accepta, refuza, raspunde, stare, pentruCopil, avanseaza, activ };
+module.exports = { N, SEC, START_MS, REZ_MS, INVITATIE_SEC, PE_ZI, scor, timp, invita, accepta, refuza, raspunde, stare, pentruCopil, avanseaza, activ };

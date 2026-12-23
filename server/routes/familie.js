@@ -860,6 +860,31 @@ router.post('/copii/:id/duel-live/:did/raspuns', (req, res) => {
   const ales = Number(req.body?.ales);
   res.json(DL.raspunde(copilul(req), Number(req.params.did), Number(req.body?.i), Number.isInteger(ales) ? ales : -1));
 });
+// ⚔️ duelul LIVE părinte–copil, fiecare pe telefonul lui, în același cont de familie (duel-parinte.js).
+// Telefonul părintelui se recunoaște după tokenul duelului (`t`), primit când trimite invitația din zona părintelui
+// (cu PIN) sau când acceptă invitația copilului (fără PIN: doar ca să joace, fără acces la zona părintelui).
+const DP = require('../duel-parinte');
+const tokenDuel = (req) => String(req.body?.t || req.query?.t || '');
+const alesDuel = (req) => {
+  const ales = Number(req.body?.ales);
+  return Number.isInteger(ales) ? ales : -1;
+};
+router.get('/duel-parinte', (req, res) => res.json(DP.pentruFamilie(cont(req), Number(req.query.copil) || null)));
+router.get('/duel-parinte/copil/:sid', (req, res) => {
+  const p = zonaParinte(req);
+  res.json(DP.info(p, copilul(req, p, req.params.sid)));
+});
+router.post('/duel-parinte', (req, res) => res.status(201).json(DP.parinteInvita(zonaParinte(req), Number(req.body?.copil), String(req.body?.domeniu || ''))));
+router.get('/duel-parinte/:did', (req, res) => res.json(DP.stareParinte(cont(req), Number(req.params.did), tokenDuel(req))));
+router.post('/duel-parinte/:did/accept', (req, res) => res.json(DP.parinteAccepta(cont(req), Number(req.params.did))));
+router.post('/duel-parinte/:did/refuz', (req, res) => res.json(DP.parinteRefuza(cont(req), Number(req.params.did), tokenDuel(req))));
+router.post('/duel-parinte/:did/raspuns', (req, res) => res.json(DP.parinteRaspunde(cont(req), Number(req.params.did), tokenDuel(req), Number(req.body?.i), alesDuel(req))));
+router.get('/copii/:id/duel-parinte', (req, res) => res.json(DP.info(cont(req), copilul(req))));
+router.post('/copii/:id/duel-parinte', (req, res) => res.status(201).json(DP.copilInvita(cont(req), copilul(req), String(req.body?.domeniu || ''), String(req.body?.cine || ''))));
+router.get('/copii/:id/duel-parinte/:did', (req, res) => res.json(DP.stareCopil(cont(req), copilul(req), Number(req.params.did))));
+router.post('/copii/:id/duel-parinte/:did/accept', (req, res) => res.json(DP.copilAccepta(cont(req), copilul(req), Number(req.params.did))));
+router.post('/copii/:id/duel-parinte/:did/refuz', (req, res) => res.json(DP.copilRefuza(cont(req), copilul(req), Number(req.params.did))));
+router.post('/copii/:id/duel-parinte/:did/raspuns', (req, res) => res.json(DP.copilRaspunde(cont(req), copilul(req), Number(req.params.did), Number(req.body?.i), alesDuel(req))));
 // jocurile clasei acasă: catalogul (cu modurile fiecăruia), rezultatele, jocul ONLINE cu un prieten
 const JO = require('../joc-online');
 router.get('/jocuri-clasice', (req, res) => {

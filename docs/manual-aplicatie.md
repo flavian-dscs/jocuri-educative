@@ -146,6 +146,11 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
 
 ### v128 (încă nepublicată)
 - **🇪🇸🇮🇹 Lecții animate în spaniolă și italiană** (clasa I, cu Feni): salutul și culorile, ca la franceză și germană.
+- **⚔️ Duel live părinte–copil (acasă)**: fiecare pe telefonul lui, în același cont de familie. Părintele: zona părintelui →
+  „⚔️ Provoacă-l pe … la duel” → domeniul; copilul primește invitația oriunde e în aplicație. Copilul: „Cu familia” →
+  Mama / Tata / Bunica / Bunicul → „📱 Pe telefoane diferite (live)”; invitația apare pe celelalte telefoane ale familiei,
+  iar părintele joacă fără PIN. Telefonul părintelui e recunoscut după tokenul duelului. Întrebări de la clasa copilului,
+  ca la duelul live cu prietenul; nu intră în scorurile și insignele dintre prieteni (ghidul lui Kooli: `server/date/asistent.md`).
 - **📘 Manualul aplicației** în platformă: articole pas cu pas pentru toate paginile, cu căutare (și fără diacritice).
 - **„❔ Cum fac?”** sus, pe fiecare pagină: articolele paginii pe care sunteți.
 - **Kooli** răspunde din manual și pune linkurile spre articole.

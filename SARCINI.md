@@ -292,7 +292,7 @@ Tot ce a cerut Flavian și nu e încă gata. Ordinea e cea confirmată; ce e „
 - [ ] Cufărul cu jocuri închis iar (deschidere treptată) la lansare (vezi mai jos).
 - [ ] Testarea cu clase înainte de publicul larg.
 - [ ] Aplicațiile din magazine: build iOS, cheile doar în GitHub Secrets (butonul Înapoi pe Android: gata).
-- [ ] Părintele cu contul lui, de pe telefonul lui (duel live părinte–copil).
+- [x] Părintele cu contul lui, de pe telefonul lui (duel live părinte–copil): gata, vezi „Joacă acasă fără echipe”.
 
 ## La lansare (când spunem „gata, publicăm pe live”)
 
@@ -437,7 +437,21 @@ Nimic nu are voie să iasă din ecran pe lățime, nici pe 344 px.
 ## Joacă acasă fără echipe (făcut)
 - [x] La finalul lecției animate, în aplicația familiei, „🎮 Acum un joc!” nu mai deschide jocul de clasă cu Echipa Roșie / Echipa Albastră, ci ecranul „Cu cine joci?”: 🎯 Singur (10 întrebări contra cronometrului, serii 🔥, record personal), ⚔️ Cu un prieten (duel live), 👪 Cu mama sau tata / bunicii / fratele, pe rând, pe același telefon (fratele primește întrebări de la clasa lui).
 - [x] Card nou acasă: „🎮 Hai la joacă”. Verificat: nu mai rămâne nicio cale din aplicația familiei spre jocurile pe echipe (acestea rămân doar pentru clasă / tablă).
-- [ ] Mai târziu: părintele cu contul lui, de pe telefonul lui (duel live părinte–copil pe două dispozitive).
+- [x] Părintele cu contul lui, de pe telefonul lui (duel live părinte–copil pe două dispozitive). Decizii:
+  - nu facem conturi noi pentru părinți: ambele telefoane sunt în ACELAȘI cont de familie. Telefonul care trimite invitația
+    din zona părintelui (cu PIN), sau care acceptă invitația copilului, primește un **token al duelului** (ținut în memorie
+    și în sessionStorage; pe server doar amprenta sha256) și e „părintele” pentru acel duel; celălalt telefon joacă drept
+    copilul ales pe el, ca peste tot;
+  - din zona părintelui: „⚔️ Provoacă-l pe … la duel” (la fiecare copil) → domeniul → invitația apare pe telefonul
+    copilului oriunde ar fi în aplicație („👪 Mama/Tata te provoacă la duel!”, Accept / Nu acum);
+  - copilul: „Cu familia” → Mama / Tata / Bunica / Bunicul → „📱 Pe telefoane diferite (live)”; invitația apare pe
+    celelalte telefoane ale familiei cu aplicația deschisă (oriunde: „Cine învață azi?”, zona părintelui, alt copil);
+    ca să joace, părintele NU are nevoie de PIN, iar acceptarea nu deschide zona părintelui;
+  - întrebările de la clasa copilului; jocul, scorul și câștigătorul ca la duelul live cu prietenul;
+  - tabel separat `dueluri_parinte`: nu intră în scorurile, insignele „⚔️ dueluri câștigate” și abțibildurile dintre
+    prieteni (duelul live cu prietenul nu dă bănuți, deci nici acesta); are doar „Scorul cu părinții”;
+  - un singur duel părinte–copil activ o dată în familie; cel mult 30 pe zi; invitația expiră după 90 de secunde;
+  - fără chat și fără date noi despre copil (cine joacă se alege dintr-o listă fixă: Mama, Tata, Bunica, Bunicul).
 
 ## Franceza: cuvintele cu â / î (23 dec.)
 - [x] „le gâteau”, „s’il te plaît”, „la maîtresse” erau luate drept românești (din cauza lui â / î) și le citea vocea

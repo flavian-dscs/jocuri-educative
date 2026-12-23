@@ -21,6 +21,7 @@ const TABELE = [
   'trasee_copii', 'student_desene', 'atelier_bani', 'povesti_copil', 'povesti_zi', 'noapte_povesti', 'scriem_copil',
   'cartile_partide', 'cartile_stare', 'sporturi_stare', 'sporturi_zi', 'lume_inimi', 'lumi', 'test_unitate', 'unitati_copil',
   'recap_familie', 'recap_familie_zi', 'animata_nivel', 'animata_efort', 'avatar_obiecte', 'stiai_zi',
+  'dueluri_parinte',
 ];
 
 // modulele care își creează tabelele la încărcare
