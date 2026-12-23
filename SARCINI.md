@@ -226,8 +226,9 @@ Tot ce a cerut Flavian și nu e încă gata. Ordinea e cea confirmată; ce e „
   Rămân doar cele 29 de lecții de Ed. fizică (la final, „fără lecțiile la sport” acum).
   Decis de Flavian (20 dec.): nu eliminăm nimic deocamdată — lecțiile de sport deja făcute (CP–III) și Joc și mișcare rămân.
 - [ ] Vocile lecțiilor fără voce (după reîncărcarea creditelor ElevenLabs, reînnoire 18 ian. 2027).
-- [ ] Muzeul meu, ce mai rămâne: sunetele animalelor (credite de voce), vocea faptelor din sălile noi (credite),
-  pozele dinozaurilor de la Nano Banana.
+- [x] Muzeul meu: sunetele dinozaurilor (40) și ale exponatelor care chiar scot sunet din celelalte săli (37 din 84).
+- [ ] Muzeul meu, ce mai rămâne: vocea faptelor din sălile noi (credite), pozele dinozaurilor (40, promptul în
+  `docs/prompt-dinozauri-muzeu.md`) și pozele celorlalte 7 săli (84, promptul în `docs/prompt-muzeu-sali.md`), de la Flavian.
 - [x] Clepsi refăcut ca băiat (desen nou, cu mustață): poza fixă și emoțiile.
 
 **După toate lecțiile obligatorii**

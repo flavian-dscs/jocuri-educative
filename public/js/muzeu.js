@@ -178,6 +178,26 @@ export function cantaSpecia(sp) {
   a.play().catch(() => {});
 }
 const opresteSunetSpecie = () => { try { sunetSpecie?.pause(); } catch { /* nimic */ } sunetSpecie = null; };
+/** Exponatele din celelalte săli care chiar scot un sunet (fișierele: /audio/sunete/muzeu/<sala>/<id>.mp3). */
+const CU_SUNET = {
+  animale: ['zimbrul', 'ursul-brun', 'lupul', 'elefantul-african', 'pelicanul-comun', 'barza-alba', 'pinguinul-imperial', 'balena-albastra', 'cameleonul', 'albina-melifera'],
+  satul: ['casa-taraneasca', 'fantana-cu-cumpana', 'poarta-maramureseana', 'razboiul-de-tesut', 'furca-si-fusul', 'moara-de-apa', 'plugul-tras-de-boi', 'colindul-si-plugusorul'],
+  inventii: ['roata', 'hartia', 'tiparul-lui-gutenberg', 'becul-electric', 'telefonul', 'bicicleta', 'avionul', 'internetul'],
+  arheologie: ['toporul-de-piatra', 'uneltele-arheologului'],
+  roci: ['stalactitele-si-stalagmitele', 'vulcanii-noroiosi', 'cuartul-si-ametistul'],
+  plante: ['graul', 'bambusul', 'bradul', 'capcana-lui-venus'],
+  spatiu: ['apollo-11', 'statia-spatiala-internationala'],
+};
+export const areSunetMuzeu = (sala, id) => !!CU_SUNET[sala]?.includes(id);
+function cantaExponat(sala, x) {
+  if (!areSunetMuzeu(sala, x.id)) return;
+  try { sunetSpecie?.pause(); } catch { /* nimic */ }
+  Kooli.cititor?.opreste?.();
+  const a = new Audio(`/audio/sunete/muzeu/${sala}/${x.id}.mp3`);
+  a.volume = 0.5;
+  sunetSpecie = a;
+  a.play().catch(() => {});
+}
 const nr = (x) => String(x).replace('.', ',');
 /** „5 metri”, „20 de metri”, „113 milioane” (în română, „de” după numerele care se termină în 20–99 sau 00). */
 const cu = (n, cuv) => { const k = Math.round(Math.abs(n)) % 100; return Number.isInteger(n) && n >= 20 && (k === 0 || k >= 20) ? `${nr(n)} de ${cuv}` : `${nr(n)} ${cuv}`; };
@@ -452,13 +472,18 @@ async function salaMuzeu(c, u, id) {
 
 function fisaMuzeu(c, u, d, x) {
   const spune = () => Kooli.spuneText(x.nume).catch?.(() => {});
+  const cuSunet = areSunetMuzeu(d.id, x.id);
+  const canta = () => cantaExponat(d.id, x);
   u.pagina(h('div', { class: 'mz' },
-    h('div', { class: 'mz-sus' }, h('button', { class: 'f-btn alb', onclick: () => (Kooli.cititor.opreste(), salaMuzeu(c, u, d.id)) }, '← Sala'), h('span', {}), h('button', { class: 'f-btn alb', 'aria-label': 'Ascultă', onclick: spune }, '🔊')),
+    h('div', { class: 'mz-sus' }, h('button', { class: 'f-btn alb', onclick: () => (Kooli.cititor.opreste(), opresteSunetSpecie(), salaMuzeu(c, u, d.id)) }, '← Sala'), h('span', {}), h('button', { class: 'f-btn alb', 'aria-label': 'Ascultă', onclick: spune }, '🔊')),
     h('section', { class: 'f-card mz-fisa' },
-      h('div', {}, poza(x, 120, true)),
+      cuSunet ? h('div', { class: 'mz-cu-sunet', title: 'Atinge ca să-l auzi', onclick: canta }, poza(x, 120, true)) : h('div', {}, poza(x, 120, true)),
       h('h1', {}, x.nume, x.din_romania ? ' 🇷🇴' : ''),
       h('div', { class: 'mz-date' }, ...x.date.map(([t, v]) => h('div', {}, h('b', {}, t), h('span', {}, v)))),
-      h('div', { class: 'f-rand-btn' }, h('button', { class: 'btn-mare', onclick: () => povesteMuzeu(c, u, d, x) }, '▶ Află mai multe')))));
+      d.id === 'spatiu' && cuSunet ? h('p', { class: 'f-mic' }, '👂 În spațiu nu se aude nimic, fiindcă acolo nu e aer. Sunetul e de pe Pământ, la plecarea rachetei, sau dinăuntrul stației, unde astronauții au aer.') : null,
+      h('div', { class: 'f-rand-btn' },
+        cuSunet ? h('button', { class: 'btn-mare alb', onclick: canta }, '🔉 Cum se aude?') : null,
+        h('button', { class: 'btn-mare', onclick: () => (opresteSunetSpecie(), povesteMuzeu(c, u, d, x)) }, '▶ Află mai multe')))));
   if (!Kooli.citesteSingur(c)) setTimeout(spune, 400);
 }
 
