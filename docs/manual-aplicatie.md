@@ -205,7 +205,7 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
 
 ## Ce e nou
 
-### v129 (încă nepublicată)
+### v129 (publicată pe 24 decembrie 2026)
 - **🏛️ Muzeul meu: cel puțin 200 de exponate în fiecare sală** (Flavian: „200 de exponate reale în fiecare sală, nimic
   inventat”). Dinozauri 211 specii (`public/js/dinozauri/specii.json`), Animalele lumii 200, Lumea plantelor 204,
   Arheologia 200, Spațiul 204, Roci și cristale 201, Satul de demult 203, Invențiile 200 (`public/js/muzeu/*.json`):
