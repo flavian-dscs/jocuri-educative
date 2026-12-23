@@ -1,7 +1,7 @@
 // 📘 Pagina „Manualul aplicației”: căutare, capitole, articole pas cu pas și „Ce e nou”.
 // Butonul „❔ Cum fac?” din bara de sus deschide articolele paginii curente (cumFac).
 import { h, card, pageHead, modal } from '../ui.js';
-import { CAPITOLE, ARTICOLE, NOUTATI, cauta, pentruPagina, dupaId } from '../manual/index.js';
+import { CAPITOLE, ARTICOLE, NOUTATI, cauta, pentruPagina, dupaId, pentruParinti } from '../manual/index.js';
 import { aratami } from '../arata-mi.js';
 import { butonClip } from './clip-manual.js';
 
@@ -21,8 +21,10 @@ export function articolEl(a, ctx = {}) {
     a.pasi.length ? h('ol', { class: 'manual-pasi' }, a.pasi.map((p) => h('li', {}, text(p)))) : null,
     a.note.length ? h('ul', { class: 'manual-note' }, a.note.map((n) => h('li', {}, text(n)))) : null,
     h('div', { class: 'manual-butoane' },
-      a.pasi.length ? h('button', { class: 'btn btn-sm btn-primary', title: 'Vă duc pe pagină și vă arăt, pas cu pas, ce butoane să apăsați', onclick: () => aratami(a, ctx) }, '👉 Arată-mi') : null,
+      // articolele pentru părinți sunt despre aplicația de acasă: acolo duce linkul, nu turul „Arată-mi”
+      a.pasi.length && !pentruParinti(a) ? h('button', { class: 'btn btn-sm btn-primary', title: 'Vă duc pe pagină și vă arăt, pas cu pas, ce butoane să apăsați', onclick: () => aratami(a, ctx) }, '👉 Arată-mi') : null,
       a.pasi.length ? butonClip(a) : null,
+      pentruParinti(a) ? h('a', { class: 'btn btn-sm', href: '/familie', target: '_blank', rel: 'noopener' }, '🏠 Aplicația pentru acasă') : null,
       unde && unde !== location.pathname ? h('a', { class: 'btn btn-sm', href: unde, 'data-link': '' }, '➡️ Deschide pagina') : null),
   );
 }
@@ -96,7 +98,7 @@ export async function manualPagina(state) {
   if (caut.value) arata();
   setTimeout(() => (deschis ? document.getElementById(`art-${deschis.id}`)?.scrollIntoView({ block: 'start' }) : caut.focus()), 80);
   // din Kooli: „👉 Arată-mi” deschide direct turul articolului
-  if (deschis && q.get('arata') === '1') setTimeout(() => aratami(deschis, ctx), 150);
+  if (deschis && q.get('arata') === '1' && !pentruParinti(deschis)) setTimeout(() => aratami(deschis, ctx), 150);
 
   return h('div', { class: 'manual' },
     pageHead('📘 Manualul aplicației', { sub: `${ARTICOLE.length} de articole, pas cu pas. Pe orice pagină, butonul „❔ Cum fac?” de sus vă arată articolele paginii respective, „👉 Arată-mi” vă duce pe pagină și luminează butoanele de apăsat, iar la articolele importante „▶️ Vezi clipul” vă arată pașii într-un clip scurt.` }),

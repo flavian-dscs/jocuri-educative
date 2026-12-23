@@ -4,12 +4,14 @@ import scoala from './art-scoala.js';
 import clasa from './art-clasa.js';
 import elevi from './art-elevi.js';
 import birou from './art-birou.js';
+import familie from './art-familie.js';
 
 export const CAPITOLE = [
   { id: 'scoala', titlu: 'Primii pași și școala', articole: scoala },
   { id: 'clasa', titlu: 'La clasă: lecții, jocuri, unelte', articole: clasa },
   { id: 'elevi', titlu: 'Elevii: evaluare, teme, ÎR, părinți', articole: elevi },
   { id: 'birou', titlu: 'Biroul școlii: pontaj, plata cu ora, ALOP și CFP, bugetul și CAB, plățile, Forexebug, salariile, documentele', articole: birou },
+  { id: 'familie', titlu: 'Aplicația pentru acasă (părinți)', articole: familie },
 ];
 export const ARTICOLE = CAPITOLE.flatMap((c) => c.articole.map((a) => ({ ...a, capitol: c.id })));
 
@@ -23,7 +25,9 @@ export const NOUTATI = [
       '🇪🇸🇮🇹 Patru lecții animate noi cu Feni, la clasa I: **¡Hola!** și **Los colores** (spaniolă), **Ciao!** și **I colori** (italiană).',
       '📘 Manualul aplicației: toate paginile explicate pas cu pas, cu căutare. Butonul **„❔ Cum fac?”** de sus deschide articolele paginii pe care sunteți.',
       '👉 **Arată-mi**: la fiecare articol, aplicația vă duce pe pagina potrivită și luminează, pas cu pas, butonul de apăsat.',
-      '▶️ **Vezi clipul**: articolele cele mai folosite (lecțiile animate, jocurile la tablă, „Ce facem azi”, temele, elevii, părinții, rapoartele, profesorii, clasele, licența) au un clip scurt cu pașii pe ecran: butonul luminat, cursorul care îl apasă și textul pasului. Vocea lui Kooli vine curând.',
+      '▶️ **Vezi clipul**: 71 de articole au un clip scurt cu pașii pe ecran (butonul luminat, cursorul care îl apasă și textul pasului): la clasă, elevii, profesorii și personalul, licența, biroul școlii și aplicația pentru acasă. Clipurile se refac singure înainte de fiecare publicare, când se schimbă pașii. Vocea lui Kooli vine curând.',
+      '🏠 Pentru părinți, în aplicația de acasă: **📘 Ajutor** sus, în zona părintelui (și **📘 Cum încep?** pe ecranul de intrare): 14 întrebări pas cu pas (contul, PIN-ul, timpul pe zi, jocul cu prietenii, Premium, duelul, prietenii, „Harta mea”, săptămâna copilului, bănuții), cu căutare și clipuri. Același capitol e și în manualul școlii.',
+      'La „+ Profesor” pe pagina clasei, lista are doar profesorii și directorul (fără conturile de secretariat și contabilitate).',
       '🧭 **Ghidul de pornire, refăcut**: vă arată jocurile pe tablă, o lecție animată (chiar peste pagină), planul zilei, cărțile, steluțele, temele și raportul.',
       'Kooli răspunde din manual și vă dă linkul spre articolul potrivit, cu „👉 Arată-mi”.',
       '🐣 **„✏️ Schimbă mascota”**: alt animăluț sau alt nume, cu același progres.',
@@ -104,6 +108,9 @@ export function cauta(text, rol) {
     .filter((x, _, toate) => x.scor >= toate[0].scor * 0.4) // fără rezultatele mult mai slabe decât cel mai bun
     .map((x) => x.a);
 }
+
+/** Articolele pentru părinți (aplicația familiei): în aplicația școlii nu au „Arată-mi”, ci linkul spre aplicația de acasă. */
+export const pentruParinti = (a) => a.roluri.every((r) => r === 'parinte');
 
 /** Articolele unei pagini (după tiparul rutei), întâi cele pentru rolul meu. */
 export function pentruPagina(tipar, rol) {

@@ -150,7 +150,8 @@ export async function classPage({ params, refresh }) {
   const addTeacher = async () => {
     const { members } = await api.get(`/orgs/${c.org_id}/members`);
     const taken = new Set([...d.teachers.map((t) => t.id)]);
-    const options = members.filter((m) => m.active && !taken.has(m.id)).map((m) => [m.id, m.name]);
+    // doar profesorii și directorul (secretariatul și contabilitatea nu predau la clase)
+    const options = members.filter((m) => m.active && ['director', 'profesor'].includes(m.role) && !taken.has(m.id)).map((m) => [m.id, m.name]);
     if (!options.length) return toast('Toți profesorii școlii sunt deja la această clasă.', 'error');
     formModal({
       title: 'Adaugă profesor la clasă',

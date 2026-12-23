@@ -111,7 +111,7 @@ export default [
       'Clipurile sunt făcute pe școala demo (elevi și clase de probă), deci numele de pe ecran diferă de ale dumneavoastră.',
       'Clipul nu pornește singur și se descarcă doar când apăsați „▶️ Vezi clipul” (nu intră în pregătirea pentru fără internet).',
       'Deocamdată clipurile au doar textul pașilor; vocea lui Kooli vine mai târziu.',
-      'Deocamdată au clip articolele cele mai folosite: lecțiile animate, jocurile la tablă, „Ce facem azi”, temele, clasa și elevii, părinții, rapoartele, profesorii, clasele și licența școlii.',
+      'Au clip articolele cele mai folosite (71): lecțiile animate, jocurile la tablă (ce exersăm, echipele, 1 la 1, absenții), „Ce facem azi”, temele, recapitularea, provocarea zilei, diplomele, uneltele de pe tablă, steluțele, mascota, clasa și elevii, întrebările proprii, contul meu, profesorii și personalul, clasele, licența, biroul școlii (plata cu ora, ALOP, bugetul, OPME, Forexebug, salariile, rapoartele) și aplicația pentru acasă a părinților.',
     ],
   },
   {

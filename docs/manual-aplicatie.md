@@ -89,12 +89,13 @@ aplicația.”
      `birou-documente-categorii`)
 6. **Pontajul**: vezi articolele de mai jos
    - ✍️ Semnarea pontajului de director și retragerea semnăturii (`birou-pontaj-semnez`)
-7. **Familia (aplicația de acasă)**
-   - Contul de părinte
-   - Legarea copilului
-   - Timpul de joc
-   - Setările copilului (accesibilitate, 🎤 Repetarea la microfon)
-   - Premium
+7. **Familia (aplicația de acasă)**: capitolul „Aplicația pentru acasă (părinți)”, `art-familie.js` (v128)
+   - Contul de familie și primul copil; PIN-ul părintelui
+   - Timpul pe zi și ora de culcare
+   - Setările copilului (jocul în direct cu prietenii, 🎤 Repetarea la microfon)
+   - Premium; duelul live părinte–copil; prietenii copilului
+   - „🧭 Harta mea”, „📊 Săptămâna”, bănuții, promisiunea, legarea de școală, mesajele
+   - Unde e ajutorul: **📘 Ajutor** în zona părintelui, **📘 Cum încep?** pe ecranul de intrare
 8. **Invită un coleg** și perioada gratuită a școlii
 9. **Contul meu**: date, parolă, notificări
 10. **Ce e nou** (pe versiuni)
@@ -108,6 +109,7 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
 | `art-scoala.js` | Primii pași și școala (director, profesori) |
 | `art-clasa.js` | La clasă: lecții, jocuri, unelte |
 | `art-elevi.js` | Elevii: evaluare, teme, ÎR, părinți, fișa elevului |
+| `art-familie.js` | Aplicația pentru acasă (părinți): roluri `['parinte']`, fără pagini din platformă |
 | `art-birou.js` | Biroul școlii: pontaj (și semnarea lui), plata cu ora, ALOP și CFP, bugetul și CAB, plățile OPME, Forexebug, salariile EduSAL, rapoartele, documentele proiectului și ale biroului |
 
 - Fiecare articol are: `id`, `titlu` (o întrebare), `roluri`, `pagini` (rutele din `public/js/app.js` unde apare la
@@ -148,10 +150,23 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
    - ✅ Comenzi: `node scripts/clipuri-manual.mjs <id>...`, `toate`, `verifica` (ce clipuri sunt vechi: amprenta pașilor din
      `public/manual/clipuri/index.json` nu mai e cea a articolului), `schimbate` (le reface doar pe cele vechi sau lipsă).
      Lista articolelor cu clip și ce se apasă la fiecare pas: `CLIPURI` din script. Durează ~1 minut pe clip (câte 2 deodată).
-   - ✅ 27 de clipuri (11 MB, 0,1–0,8 MB fiecare): profesor (pagina clasei, lecția animată, jocul la tablă, „Ce facem azi” și planul pe
-     tablă, elev nou, raportul, steluțele, roata, cronometrul, cărțile de citit, temele și rezultatele lor, biletul de ieșire, fișa de
-     lucru, raportul pentru părinți, linkul pentru părinți, pagina elevului, testul de unitate, provocarea zilei, invitarea
-     unui coleg) și director (profesor nou, clasă nouă, locurile din licență, codul de licență, elevii, setările școlii).
+   - ✅ 71 de clipuri (26,5 MB, 0,2–0,8 MB fiecare; limita din test: 40 MB):
+     - profesor: pagina clasei, lecția animată, jocul la tablă (ce exersăm, echipele, 1 la 1, absenții la jocurile cu toată
+       clasa), „Ce facem azi” și planul pe tablă, elev nou și lista de elevi, raportul și tabelul pentru proiecte, steluțele și
+       ținta, mascota, roata, cronometrul, grupele, cărțile de citit și Kooli Fulger, temele și rezultatele lor, biletul de
+       ieșire, fișa de lucru, recapitularea („Am predat azi”), provocarea zilei și lecțiile ei, diplomele, harta clasei, fișele
+       pentru ședință, raportul și linkul pentru părinți, pagina elevului (modificare, scoatere), testul de unitate, jocurile
+       (pornire, favorite), întrebările proprii, contul meu și parola, plata cu ora, invitarea unui coleg;
+     - director: profesor nou, cont pentru secretariat/contabilitate, rolul și parola colegilor, clasă nouă, modificarea clasei
+       și profesorii la clasă, locurile și codul de licență, elevii, setările școlii, aprobarea plății cu ora;
+     - biroul școlii (contabilitatea și secretariatul demo): ALOP de la propunere la plată, bugetul și CAB, loturile OPME,
+       Forexebug, variabilele EduSAL, rapoartele pe luni;
+     - părinți (familia demo, clasa a II-a): contul nou și primul copil, PIN-ul, timpul pe zi, jocul cu prietenii și
+       microfonul, Premium, duelul live, prietenii, „Harta mea”, săptămâna copilului, ajutorul.
+     - Fără clip deocamdată: articolele care au nevoie de date pe care școala demo nu le are încă (Harta greșelilor,
+       calificativele, „Ce le e greu”), pontajul și documentele biroului (ecrane schimbate acum), semaforul (microfonul).
+     - Pașii care ar trimite e-mailuri, ar șterge date, ar schimba parole sau ar descărca/tipări doar se luminează
+       (`nuApasa`). `--poze <dosar>` salvează câte o captură pe pas, ca să se verifice clipul fără să fie privit.
    - ✅ „▶️ Vezi clipul” în manual și în „❔ Cum fac?” (doar la articolele cu clip): player cu controale, nu pornește singur,
      pașii scriși dedesubt (un clic sare la pas), se închide cu ✕ sau Esc (fereastra „Cum fac?” rămâne). Codul:
      `public/js/views/clip-manual.js`, `public/js/manual/clipuri.mjs`. Testul: `test/clipuri-manual.test.js` (fișierele
@@ -161,8 +176,16 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
    - ⏳ Vocea lui Kooli: locul e pregătit. `node scripts/voci-texte.mjs colecteaza clipuri <iesire.json>` dă textele pașilor;
      după ce mp3-urile sunt puse în `public/audio/kooli/texte/M/`, câmpul „voce” al clipului din `index.json` devine „M”, iar
      playerul citește fiecare pas când clipul ajunge la el.
-   - ⏳ Refacerea „automată”: deocamdată `verifica` / `schimbate` se rulează de mână după o schimbare (nu în teste, nu la
-     publicare).
+   - ✅ Refacerea automată (v128): `.github/workflows/clipuri-manual.yml`, la fiecare PR spre `platforma` (adică înainte de
+     publicare) și la cerere (Actions → „Clipurile manualului” → Run workflow). Rulează `verifica`; dacă e ceva vechi sau lipsă,
+     instalează Chromium (Playwright) și ffmpeg, rulează `schimbate`, verifică clipurile cu `test/clipuri-manual.test.js` și pune
+     clipurile noi pe ramura PR-ului, în commitul „Manual: clipurile refăcute automat”. Fără buclă: commitul făcut de GitHub
+     Actions nu pornește alte rulări, iar dacă ultimul commit e chiar acesta, rularea se oprește. PR-urile din fork-uri sunt
+     sărite. Local rămâne la fel: `verifica`, apoi `schimbate`.
+   - ✅ Pentru părinți (v128): în aplicația de acasă, **📘 Ajutor** (zona părintelui) și **📘 Cum încep?** (ecranul de intrare)
+     deschid capitolul „Aplicația pentru acasă (părinți)”, cu căutare, pașii scriși și „▶️ Vezi clipul” (`public/js/ajutor-familie.js`).
+     În manualul școlii, la articolele pentru părinți nu apare „👉 Arată-mi” (paginile sunt în aplicația de acasă), ci
+     „🏠 Aplicația pentru acasă”.
 
 ## Ce e nou
 
@@ -193,9 +216,15 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
 - **„❔ Cum fac?”** sus, pe fiecare pagină: articolele paginii pe care sunteți.
 - **Kooli** răspunde din manual și pune linkurile spre articole.
 - **👉 Arată-mi**: la fiecare articol, aplicația deschide pagina potrivită și luminează, pas cu pas, butonul de apăsat.
-- **▶️ Vezi clipul**: articolele cele mai folosite au un clip scurt, făcut automat pe școala demo: butonul luminat, cursorul
-  care îl apasă și textul pasului jos. Din manual și din „❔ Cum fac?”; nu pornește singur și se descarcă doar la apăsare.
-  Vocea lui Kooli vine după credite.
+- **▶️ Vezi clipul**: 71 de articole au un clip scurt, făcut automat pe școala demo (și pe familia demo): butonul luminat,
+  cursorul care îl apasă și textul pasului jos. Din manual și din „❔ Cum fac?”; nu pornește singur și se descarcă doar la
+  apăsare. Vocea lui Kooli vine după credite.
+- **Clipurile se refac singure înainte de publicare**: la fiecare PR spre `platforma`, GitHub Actions
+  (`.github/workflows/clipuri-manual.yml`) reface clipurile ale căror pași s-au schimbat și le pune pe ramura PR-ului.
+- **🏠 Ajutorul pentru părinți**: capitol nou în manual, „Aplicația pentru acasă (părinți)” (14 articole, `art-familie.js`), și
+  butoanele **📘 Ajutor** (zona părintelui) și **📘 Cum încep?** (ecranul de intrare) în aplicația de acasă, cu căutare și clipuri.
+- **Profesorii clasei**: la „+ Profesor”, lista are doar profesorii și directorul (contabilitatea și secretariatul nu mai
+  apar, oricum nu puteau fi adăugați).
 - **🧭 Ghidul de pornire, refăcut**: pentru profesor, un tur prin ce contează la clasă: deschide un joc (Quiz Arena), arată o
   lecție animată chiar peste pagină, apoi planul zilei, cărțile, steluțele și mascota, uneltele, temele și raportul.
 - **🐣 Mascota clasei**: „✏️ Schimbă mascota” (alt animăluț sau alt nume, cu același progres).

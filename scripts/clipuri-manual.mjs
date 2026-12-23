@@ -8,7 +8,8 @@
 //   node scripts/clipuri-manual.mjs toate              → toate clipurile din lista CLIPURI de mai jos
 //   node scripts/clipuri-manual.mjs verifica           → ce clipuri sunt vechi (pașii s-au schimbat) sau lipsesc
 //   node scripts/clipuri-manual.mjs schimbate          → le reface doar pe cele vechi sau lipsă
-//   opțiuni: --pastreaza (nu șterge înregistrarea brută), --port <n>, --paralel <n> (câte deodată; implicit 2)
+//   opțiuni: --pastreaza (nu șterge înregistrarea brută), --port <n>, --paralel <n> (câte deodată; implicit 2),
+//            --poze <dosar> (câte o poză la fiecare pas, ca să vedeți repede unde cade lumina)
 //
 // Vocea lui Kooli (mai târziu, după credite): `node scripts/voci-texte.mjs colecteaza clipuri <iesire.json>` dă textele
 // pașilor; după ce mp3-urile sunt puse în public/, câmpul „voce” din index.json devine „M” și playerul le redă.
@@ -63,6 +64,39 @@ const CLIPURI = {
   'elevi-test-unitate': { rol: 'profesor', start: 'clasa' },
   'elevi-provocarea-zilei': { rol: 'profesor', start: 'clasa', nuApasa: [4] },
   'scoala-invita-coleg': { rol: 'profesor', start: 'clasa', tinte: { 2: { selector: 'input[name=email]', scrie: 'coleg@exemplu.ro' } } },
+  // jocul la tablă: pagina jocului, înainte de pornire („▶ Pornește jocul” doar se arată: clipul rămâne mic)
+  'clasa-ce-exersam': {
+    rol: 'profesor',
+    start: '/clasa/{clasa}/joaca/quiz-arena',
+    tinte: { 1: { nume: ['🔵 Normal'] }, 2: { nume: ['📖 Lecția predată azi'] }, 3: { selector: 'label.lectie-opt' }, 4: { nume: ['🔀 Amestec din materii'] }, 5: { selector: 'main select' } },
+    nuApasa: [5],
+  },
+  'clasa-echipe': { rol: 'profesor', start: '/clasa/{clasa}/joaca/quiz-arena', tinte: { 1: { faraTinta: true }, 4: { selector: '.team-col.left .chip' }, 5: { selector: '.team-col.right input', scrie: 'Echipa Stelelor' } }, nuApasa: [6] },
+  'clasa-unu-la-unu': { rol: 'profesor', start: '/clasa/{clasa}/joaca/quiz-arena', tinte: { 1: { faraTinta: true }, 3: { selector: '.team-col.left select' } }, nuApasa: [3, 5] },
+  'clasa-joc-toata-clasa': { rol: 'profesor', start: '/clasa/{clasa}/joaca/statuile', tinte: { 1: { faraTinta: true }, 2: { selector: '.team-col .chip:nth-child(3)' }, 3: { selector: '.chip.off' } }, nuApasa: [4] },
+  'clasa-adaug-lista-elevi': { rol: 'profesor', start: 'clasa', tinte: { 3: { selector: '.modal textarea', scrie: 'Popescu Ana, F\nIonescu Mihai, M\nStan Ioana, F' }, 4: { faraTinta: true }, 5: { faraTinta: true } } },
+  'clasa-grupe': { rol: 'profesor', tinte: { 3: { faraTinta: true } } },
+  'clasa-stele-tinta': { rol: 'profesor', tinte: { 3: { selector: '.modal input[type=number]', scrie: '60' }, 4: { selector: '.modal input:not([type=number])', scrie: '10 minute de joacă în plus' } } },
+  'clasa-mascota': { rol: 'profesor', tinte: { 3: { selector: '.modal input', scrie: 'Pufi' } } },
+  'clasa-kooli-fulger': { rol: 'profesor' },
+  'clasa-export-elevi': { rol: 'profesor', tinte: { 3: { selector: 'main select' } }, nuApasa: [2, 3, 4] },
+  'elevi-recapitulare-am-predat': { rol: 'profesor', tinte: { 1: { selector: '.sidebar a[href$="/recapitulare"]' }, 3: { selector: '.modal label:not(:has(b)) input[type=checkbox]' } } },
+  'elevi-diploma-noua': { rol: 'profesor', tinte: { 3: { nume: ['Cel mai bun cititor'] }, 5: { nume: ['Toată clasa'] } }, nuApasa: [4, 6] },
+  'elevi-sedinta-fise': { rol: 'profesor', tinte: { 2: { faraTinta: true }, 3: { selector: 'main select' }, 4: { selector: 'main textarea', scrie: 'Dragi părinți, copiii au lucrat foarte frumos în această lună.' } }, nuApasa: [3, 6] },
+  'elevi-harta-clasei': { rol: 'profesor', tinte: { 3: { faraTinta: true } } },
+  'elevi-provocarea-lectii': { rol: 'profesor', tinte: { 3: { selector: '.modal label:not(:has(b)) input[type=checkbox]' } }, nuApasa: [4] },
+  'elevi-modifica-scoate': { rol: 'profesor', start: '/elev/{elev}', tinte: { 1: { faraTinta: true }, 4: { nume: ['Scoate din clasă'] } }, nuApasa: [4] },
+  'scoala-jocuri-pornesc': { rol: 'profesor', tinte: { 2: { selector: 'input.joc-cauta', scrie: 'Quiz' }, 3: { selector: '.joc-tile .joc-nume' }, 4: { selector: '.joaca-cu .btn' } }, nuApasa: [4] },
+  'scoala-jocuri-favorite': { rol: 'profesor' },
+  'scoala-intrebare-noua': {
+    rol: 'profesor',
+    tinte: { 4: { selector: '.modal textarea[name=prompt]', scrie: 'Cât face 7 + 5?' }, 5: { selector: '.modal input[name=answer_alegere]', scrie: '12\t11\t13' } },
+    nuApasa: [3, 6],
+  },
+  'scoala-contul-meu': { rol: 'profesor', tinte: { 2: { selector: 'input[name=phone]', scrie: '0722 123 456' } } },
+  // parola nu se schimbă de-adevăratelea: celelalte clipuri intră cu ea
+  'scoala-schimb-parola': { rol: 'profesor', tinte: { 2: { selector: 'input[name=current]', scrie: 'demo1234' }, 3: { selector: 'input[name=password]', scrie: 'parola-noua-1\t\tparola-noua-1' }, 4: { selector: 'form:has(input[name=current]) button[type=submit]' } }, nuApasa: [4] },
+  'birou-pco-trec': { rol: 'profesor', tinte: { 2: { selector: 'main input[type=number]' } }, nuApasa: [2, 3, 4] },
   // director
   'scoala-adaug-profesor': {
     rol: 'director',
@@ -74,9 +108,55 @@ const CLIPURI = {
   'scoala-cod-licenta': { rol: 'director', nuApasa: [4] },
   'scoala-elevi': { rol: 'director', start: 'scoala', tinte: { 2: { selector: 'input[type=search]', scrie: 'Popescu' }, 3: { selector: 'tr.clickable' } } },
   'scoala-setari': { rol: 'director', nuApasa: [3, 4] },
+  'scoala-cont-personal': { rol: 'director', tinte: { 3: { selector: '.modal input[name=name]', scrie: 'Ioana Pop\tioana.pop@exemplu.ro' }, 4: { selector: '.modal select', alege: 'Contabilitate' } } },
+  // rolul și parola colegilor nu se schimbă de-adevăratelea (celelalte clipuri intră cu ei)
+  'scoala-rol-coleg': { rol: 'director', tinte: { 2: { selector: 'table td button.btn-sm' }, 3: { selector: '.modal select[name=role]' } }, nuApasa: [3, 4] },
+  'scoala-resetez-parola': { rol: 'director', nuApasa: [3, 4] },
+  'clasa-modific': { rol: 'director', start: 'clasa', tinte: { 3: { faraTinta: true } } },
+  'clasa-profesori': { rol: 'director', start: 'clasa', tinte: { 3: { selector: '.modal input[name=subject]', scrie: 'Educație muzicală' } }, nuApasa: [5] },
+  'birou-pco-aprob': { rol: 'director', tinte: { 3: { nume: ['✔ Aprobă'] } }, nuApasa: [4] },
+  // biroul școlii: secretariatul și contabilitatea demo
+  'birou-alop-flux': { rol: 'contabilitate', nuApasa: [1, 2, 3, 4, 5, 6] },
+  'birou-cab-buget': { rol: 'contabilitate', nuApasa: [1, 2] },
+  'birou-opme-lot': { rol: 'contabilitate', nuApasa: [2, 3, 4, 5] },
+  'birou-forexebug-calendar': { rol: 'contabilitate', nuApasa: [2, 3] },
+  'birou-salarii-variabile': { rol: 'secretariat', nuApasa: [2, 4, 5] },
+  'birou-rapoarte-luni': { rol: 'contabilitate', nuApasa: [4] },
+  // părintele, în aplicația pentru acasă (familia demo a clasei a II-a: Sofia); „familie-nou”: contul se face în clip
+  'familie-cont-nou': {
+    rol: 'familie-nou',
+    tinte: {
+      2: { selector: 'input[name=name]', scrie: 'Maria Popescu\tmaria.popescu@exemplu.ro\tparola-buna-1' },
+      3: { selector: 'input[name=acord]' },
+      5: { selector: 'input[name=pin]', scrie: '2580' },
+      7: { selector: 'input[name=first_name]', scrie: 'Ana' },
+      8: { selector: 'select[name=grade]', alege: 'Clasa a II-a' },
+      9: { nume: ['👧 Fată'] },
+    },
+  },
+  'familie-pin': { rol: 'parinte', pin: false, tinte: { 2: { selector: '.f-taste', serie: ['1', '2', '3', '4'], zona: '.f-taste' }, 3: { selector: 'input[name=pin]', scrie: '2580' } } },
+  // „Poate câștiga timp în plus” e deja pornit în familia demo: cursorul doar îl arată
+  'familie-timp': { rol: 'parinte', pregatire: ['Părinte'], tinte: { 2: { nume: ['30 minute pe zi'] }, 4: { nume: ['de la 20:30'] }, 5: { nume: ['7:00'] } }, nuApasa: [3] },
+  'familie-setari-joc': {
+    rol: 'parinte',
+    pregatire: ['Părinte'],
+    tinte: { 2: { selector: 'section.f-card:nth-last-of-type(2) label.f-comutator' }, 3: { selector: 'section.f-card:last-of-type label.f-comutator' }, 4: { selector: 'section.f-card:nth-last-of-type(3) h2' } },
+    nuApasa: [4],
+  },
+  // Premium: familia demo are deja Premium și plata online nu e pornită („În curând”): butoanele doar se arată
+  'familie-premium': { rol: 'parinte', pregatire: ['Părinte'], tinte: { 3: { faraTinta: true }, 4: { selector: '.f-oferta.recomandat .f-btn' }, 5: { faraTinta: true } }, nuApasa: [1, 4] },
+  'familie-duel': { rol: 'parinte', pregatire: ['Părinte'], tinte: { 1: { faraTinta: true }, 2: { nume: ['Provoac-o pe Sofia la duel'] }, 3: { selector: 'button.f-domeniu' }, 4: { faraTinta: true }, 5: { faraTinta: true } } },
+  'familie-prieteni': { rol: 'parinte', pregatire: ['Părinte'], tinte: { 2: { nume: ['✓ Aprob'] }, 3: { selector: 'input[name=cod]', scrie: 'DAN-4821' } }, nuApasa: [1, 4] },
+  // materia cu o unitate galbenă (are „🎯 Exersează asta”)
+  'familie-harta': { rol: 'parinte', pregatire: ['Părinte'], tinte: { 2: { selector: '.f-hm-chip:has(b.galben)' }, 3: { selector: '.f-hm-legenda' } }, nuApasa: [3] },
+  'familie-raport': { rol: 'parinte', pregatire: ['Părinte'], tinte: { 2: { selector: '.f-sapt' } }, nuApasa: [2, 3] },
+  'familie-ajutor': { rol: 'parinte', pregatire: ['Părinte'], tinte: { 1: { nume: ['📘 Ajutor'] }, 2: { selector: '.aj-cauta', scrie: 'PIN' } } },
 };
-const CONTURI = { profesor: 'invatatoare@scoala-demo.ro', director: 'director@scoala-demo.ro' };
+// conturile școlii demo (server/seed-demo.js, SEED_DEMO=1); părintele vine din școala demo pentru prezentări
+// (server/demo-scoala.js), în care intră administratorul serverului de test: familia clasei a II-a (Sofia)
+const CONTURI = { profesor: 'invatatoare@scoala-demo.ro', director: 'director@scoala-demo.ro', secretariat: 'secretariat@scoala-demo.ro', contabilitate: 'contabil@scoala-demo.ro' };
 const PAROLA = 'demo1234';
+const ADMIN = { email: 'admin@clipuri.local', parola: `admin-${process.pid}-${Date.now()}` };
 
 const amprenta = (a) => createHash('sha1').update(textAmprenta(a)).digest('hex').slice(0, 16);
 const articole = () => new Map(require('../server/manual.js').articole().map((a) => [a.id, a]));
@@ -122,7 +202,8 @@ async function pornesteServer(port) {
   await mkdir(LUCRU, { recursive: true });
   const db = path.join(LUCRU, 'clipuri.db');
   for (const f of [db, `${db}-wal`, `${db}-shm`]) await rm(f, { force: true });
-  const env = { ...process.env, PORT: String(port), DB_FILE: db, SEED_DEMO: '1', ADMIN_PASSWORD: `admin-${Date.now()}`, ANTHROPIC_API_KEY: '', ELEVENLABS_API_KEY: '' };
+  // fără chei: nicio cerere spre AI, voci, plăți sau emailuri adevărate din clipuri
+  const env = { ...process.env, PORT: String(port), DB_FILE: db, SEED_DEMO: '1', ADMIN_EMAIL: ADMIN.email, ADMIN_PASSWORD: ADMIN.parola, ANTHROPIC_API_KEY: '', ELEVENLABS_API_KEY: '', STRIPE_SECRET_KEY: '', BREVO_API_KEY: '', VAPID_PRIVATE_KEY: '' };
   const p = spawn(process.execPath, ['--disable-warning=ExperimentalWarning', 'server/index.js'], { cwd: RADACINA, env, stdio: ['ignore', 'pipe', 'pipe'] });
   let jurnal = '';
   p.stdout.on('data', (d) => (jurnal += d));
@@ -146,6 +227,12 @@ async function pornesteServer(port) {
 // Se pune la fiecare încărcare de pagină (addInitScript).
 function pregatestePagina({ userId, orgId, clasaId }) {
   if (!/^https?:$/.test(location.protocol)) return; // paginile de eroare ale browserului
+  // fără recunoașterea vocii: în Chromium fără ecran, întrebarea „merge pe acest dispozitiv?” oprește pagina
+  for (const k of ['SpeechRecognition', 'webkitSpeechRecognition']) {
+    try {
+      Object.defineProperty(window, k, { value: undefined, configurable: true });
+    } catch {}
+  }
   try {
     localStorage.setItem(`je:ghid:${userId}`, '1');
     if (orgId && clasaId) localStorage.setItem(`je:clasa:${orgId}`, String(clasaId));
@@ -174,7 +261,7 @@ function pregatestePagina({ userId, orgId, clasaId }) {
     const st = document.createElement('style');
     st.textContent = `
       .arata-bula { position: fixed !important; opacity: 0 !important; pointer-events: none !important; }
-      .ghid-umbra { display: none !important; }
+      .ghid-umbra, .demo-bara { display: none !important; }
       .ghid-lumina { position: fixed; z-index: 2147483640; border-radius: 10px; box-shadow: 0 0 0 4px #ffd54a, 0 0 0 9999px rgba(20, 24, 40, .55);
         pointer-events: none; transition: all .25s ease; }
       #clip-cursor { position: fixed; left: 640px; top: 400px; width: 30px; height: 30px; z-index: 2147483647; pointer-events: none;
@@ -271,20 +358,59 @@ async function luminaPas(page, titlu, text, tinta = {}) {
 const asteapta = (ms) => new Promise((r) => setTimeout(r, ms));
 const timpCitire = (t) => Math.min(4200, Math.max(2000, 900 + String(t).replace(/\*\*/g, '').length * 26));
 
-async function intraCu(request, baza, rol) {
+async function intraCu(request, baza, cfg) {
+  const rol = cfg.rol;
+  if (rol === 'familie-nou') return {}; // contul nou se face chiar în clip
+  if (rol === 'parinte') return intraParinte(request, baza, cfg);
   const r = await request.post(`${baza}/api/auth/login`, { data: { email: CONTURI[rol], password: PAROLA } });
   if (!r.ok()) throw new Error(`nu pot intra cu ${CONTURI[rol]}: ${r.status()}`);
   const { user, orgs } = await r.json();
   await request.post(`${baza}/api/auth/acord`);
   const orgId = orgs[0]?.id;
-  const clase = (await (await request.get(`${baza}/api/orgs/${orgId}/classes`)).json()).classes || [];
+  // secretariatul și contabilitatea nu văd clasele: pentru ei rămân doar paginile școlii
+  const rc = await request.get(`${baza}/api/orgs/${orgId}/classes`);
+  const clase = rc.ok() ? (await rc.json()).classes || [] : [];
   const clasa = clase.find((c) => c.homeroom_user_id === user.id) || clase.find((c) => c.students > 0) || clase[0];
   const detalii = clasa ? await (await request.get(`${baza}/api/classes/${clasa.id}`)).json() : null;
   return { userId: user.id, orgId, clasaId: clasa?.id || null, elevId: detalii?.students?.[0]?.id || null };
 }
 
+// Școala demo pentru prezentări se face o singură dată pe server (prima intrare o creează; două deodată ar reface-o)
+let demoCreat = null;
+async function intraAdmin(request, baza) {
+  const r = await request.post(`${baza}/api/auth/login`, { data: { email: ADMIN.email, password: ADMIN.parola } });
+  if (!r.ok()) throw new Error(`nu pot intra ca administrator: ${r.status()}`);
+  await request.post(`${baza}/api/auth/acord`);
+  const d = await request.post(`${baza}/api/demo/intra`);
+  if (!d.ok()) throw new Error(`școala demo nu s-a deschis: ${d.status()} ${await d.text()}`);
+}
+/** Părintele demo al clasei a II-a, în aplicația familiei (cu zona părintelui deschisă, afară de cfg.pin === false). */
+async function intraParinte(request, baza, cfg) {
+  const { request: pw } = require('playwright');
+  demoCreat ||= (async () => {
+    const api = await pw.newContext();
+    try {
+      await intraAdmin(api, baza);
+    } finally {
+      await api.dispose();
+    }
+  })();
+  await demoCreat;
+  await intraAdmin(request, baza);
+  const { conturi = [] } = await (await request.get(`${baza}/api/demo/stare`)).json();
+  const p = conturi.find((x) => x.tip === 'parinte' && x.grade === (cfg.clasaCopil ?? 2)) || conturi.find((x) => x.tip === 'parinte');
+  if (!p) throw new Error('școala demo nu are părinți');
+  const r = await request.post(`${baza}/api/demo/schimba`, { data: { tip: 'parinte', id: p.id } });
+  if (!r.ok()) throw new Error(`nu pot intra ca părinte: ${r.status()}`);
+  if (cfg.pin === false) await request.post(`${baza}/api/familie/pin/inchide`); // clipul arată și PIN-ul
+  return { parinte: p.id };
+}
+
 /** Adresa de pornire a articolului, cu școala, clasa și elevul contului demo. */
 function adresaStart(a, ctx, start) {
+  if (ctx.rol === 'parinte' || ctx.rol === 'familie-nou') return start || '/familie';
+  // o adresă scrisă de mână: {org}, {clasa}, {elev} se înlocuiesc cu ale contului demo
+  if (start?.startsWith('/')) return start.replace('{org}', ctx.orgId).replace('{clasa}', ctx.clasaId).replace('{elev}', ctx.elevId);
   if (start === 'clasa' && ctx.clasaId) return `/clasa/${ctx.clasaId}`;
   if (start === 'scoala') return `/scoala/${ctx.orgId}`;
   for (const p of a.pagini || []) {
@@ -294,12 +420,14 @@ function adresaStart(a, ctx, start) {
   return ctx.clasaId && ctx.rol === 'profesor' ? `/clasa/${ctx.clasaId}` : `/scoala/${ctx.orgId}`;
 }
 
-async function inregistreaza(browser, baza, a, cfg) {
+async function inregistreaza(browser, baza, a, cfg, poze = null) {
   const { request } = require('playwright');
   const api = await request.newContext();
-  const ctx = { ...(await intraCu(api, baza, cfg.rol)), rol: cfg.rol };
+  const ctx = { ...(await intraCu(api, baza, cfg)), rol: cfg.rol };
   const stare = await api.storageState();
   await api.dispose();
+  // fără bara școlii demo (ea se arată doar cu semnul acesta) în clipurile părinților
+  stare.cookies = stare.cookies.filter((c) => c.name !== 'je_demo');
   const brut = path.join(LUCRU, `brut-${a.id}`);
   await rm(brut, { recursive: true, force: true });
   const context = await browser.newContext({
@@ -319,7 +447,7 @@ async function inregistreaza(browser, baza, a, cfg) {
   pagina.on('dialog', (d) => d.dismiss().catch(() => {}));
   pagina.on('pageerror', (e) => erori.push(e.message));
   await pagina.goto(`${baza}${adresaStart(a, ctx, cfg.start)}`, { waitUntil: 'networkidle' }).catch(() => {});
-  await pagina.waitForSelector('.sidebar', { timeout: 8000 }).catch(() => {});
+  await pagina.waitForSelector('.sidebar, .f-card', { timeout: 8000 }).catch(() => {});
   // ce trebuie să existe pe pagină înainte de clip (de ex. câțiva pași în planul zilei); nu intră în clip
   for (const t of cfg.pregatire || []) {
     await pagina.getByText(t, { exact: false }).first().click({ timeout: 3000 }).catch(() => console.log(`  (${a.id}: n-am găsit „${t}” la pregătire)`));
@@ -334,7 +462,8 @@ async function inregistreaza(browser, baza, a, cfg) {
     pasi.push({ t: Math.max(0, Math.round(((Date.now() - t0) / 1000 - start) * 10) / 10), text });
     await pagina.evaluate(({ titlu, i, n, text }) => window.__clip?.sub(titlu, i, n, text), { titlu: a.titlu, i, n: a.pasi.length, text }).catch(() => {});
     const alta = cfg.tinte?.[i + 1] || {};
-    const tinta = await luminaPas(pagina, a.titlu, text, { nume: alta.nume, selector: alta.selector }).catch(() => null);
+    const tinta = alta.faraTinta ? null : await luminaPas(pagina, a.titlu, text, { nume: alta.nume, selector: alta.selector }).catch(() => null);
+    if (!tinta && !alta.faraTinta) console.log(`  (${a.id}, pasul ${i + 1}: butonul nu e pe ecran)`);
     if (tinta) {
       await pagina.evaluate(({ x, y }) => window.__clip?.muta(x, y), tinta).catch(() => {});
       await asteapta(950);
@@ -350,7 +479,26 @@ async function inregistreaza(browser, baza, a, cfg) {
         await pagina.evaluate(({ x, y }) => window.__clip?.muta(x, y), tinta).catch(() => {});
         await asteapta(800);
       }
-      if (alta.alege != null) {
+      if (poze) await pagina.screenshot({ path: path.join(poze, `${a.id}-${i + 1}.png`) }).catch(() => {});
+      if (alta.serie) {
+        // mai multe apăsări la rând (de ex. cifrele PIN-ului), fiecare cu cursorul pe butonul ei
+        await pagina.evaluate(() => window.__turClip?.inchide()).catch(() => {});
+        for (const n of alta.serie) {
+          const loc = await pagina.evaluate(({ n, zona }) => {
+            const b = [...document.querySelectorAll(`${zona || ''} button`)].find((x) => x.textContent.trim() === n && x.offsetParent);
+            const r = b?.getBoundingClientRect();
+            return r ? { x: Math.round(r.left + r.width / 2), y: Math.round(r.top + r.height / 2) } : null;
+          }, { n, zona: alta.zona }).catch(() => null);
+          if (!loc) continue;
+          await pagina.evaluate(({ x, y }) => window.__clip?.muta(x, y), loc).catch(() => {});
+          await asteapta(700);
+          await pagina.evaluate(() => window.__clip?.apasa()).catch(() => {});
+          await pagina.mouse.click(loc.x, loc.y).catch(() => {});
+          await asteapta(250);
+        }
+        await pagina.waitForLoadState('networkidle', { timeout: 2500 }).catch(() => {});
+        await asteapta(500);
+      } else if (alta.alege != null) {
         await pagina.evaluate(() => window.__clip?.apasa()).catch(() => {});
         await pagina.selectOption(alta.selector, { label: alta.alege }, { timeout: 1500 }).catch(() =>
           pagina.evaluate(({ sel, text }) => {
@@ -362,6 +510,7 @@ async function inregistreaza(browser, baza, a, cfg) {
       } else if (alta.scrie != null) {
         await pagina.evaluate(() => window.__turClip?.inchide()).catch(() => {});
         await pagina.mouse.click(tinta.x, tinta.y).catch(() => {});
+        await pagina.keyboard.press('ControlOrMeta+A').catch(() => {}); // ce era scris se înlocuiește
         for (const [k, bucata] of alta.scrie.split('\t').entries()) {
           if (k) await pagina.keyboard.press('Tab').catch(() => {});
           await pagina.keyboard.type(bucata, { delay: 45 }).catch(() => {});
@@ -375,12 +524,13 @@ async function inregistreaza(browser, baza, a, cfg) {
         await pagina.waitForLoadState('networkidle', { timeout: 2500 }).catch(() => {});
         await asteapta(600);
       }
-    }
+    } else if (poze) await pagina.screenshot({ path: path.join(poze, `${a.id}-${i + 1}.png`) }).catch(() => {});
     const ramas = timpCitire(text) - (Date.now() - inceput);
     if (ramas > 0) await asteapta(ramas);
     await pagina.evaluate(() => window.__turClip?.inchide()).catch(() => {});
   }
   await asteapta(500);
+  if (poze) await pagina.screenshot({ path: path.join(poze, `${a.id}-final.png`) }).catch(() => {});
   const durata = (Date.now() - t0) / 1000 - start;
   const video = pagina.video();
   await context.close();
@@ -404,7 +554,10 @@ const actualizeazaIndex = (f) =>
     await scrieIndex(idx);
   }));
 
-async function fa(ids, { pastreaza = false, port = null, paralel = 2 } = {}) {
+/** Rolul cu care se face clipul unui articol fără rând în CLIPURI. */
+const rolImplicit = (a) => (a.roluri.includes('profesor') ? 'profesor' : a.roluri.includes('parinte') ? 'parinte' : a.roluri.includes('director') ? 'director' : a.roluri[0]);
+
+async function fa(ids, { pastreaza = false, port = null, paralel = 2, poze = null } = {}) {
   const A = articole();
   for (const id of ids) {
     if (!A.get(id)) throw new Error(`nu există articolul ${id}`);
@@ -412,6 +565,7 @@ async function fa(ids, { pastreaza = false, port = null, paralel = 2 } = {}) {
   }
   const { chromium } = require('playwright');
   await mkdir(DOSAR, { recursive: true });
+  if (poze) await mkdir(poze, { recursive: true });
   const p = port || (await portLiber());
   const server = await pornesteServer(p);
   const baza = `http://localhost:${p}`;
@@ -420,8 +574,8 @@ async function fa(ids, { pastreaza = false, port = null, paralel = 2 } = {}) {
   const coada = [...ids];
   const unu = async (id) => {
     const a = A.get(id);
-    const cfg = CLIPURI[id] || { rol: a.roluri.includes('profesor') ? 'profesor' : 'director' };
-    const r = await inregistreaza(browser, baza, a, cfg);
+    const cfg = CLIPURI[id] || { rol: rolImplicit(a) };
+    const r = await inregistreaza(browser, baza, a, cfg, poze);
     const tmp = path.join(LUCRU, `${id}.webm`); // întâi alături, ca un clip neterminat să nu ajungă în public/
     let crf = 44;
     await micsoreaza(r.sursa, tmp, r.start, crf);
@@ -473,9 +627,12 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const port = ip >= 0 ? Number(arg[ip + 1]) : null;
   const ipar = arg.indexOf('--paralel');
   const paralel = ipar >= 0 ? Number(arg[ipar + 1]) : 2;
-  const ids = arg.filter((x, i) => !x.startsWith('--') && arg[i - 1] !== '--port' && arg[i - 1] !== '--paralel');
+  const ipoze = arg.indexOf('--poze');
+  const poze = ipoze >= 0 ? path.resolve(arg[ipoze + 1]) : null;
+  const cuValoare = new Set(['--port', '--paralel', '--poze']);
+  const ids = arg.filter((x, i) => !x.startsWith('--') && !cuValoare.has(arg[i - 1]));
   if (!ids.length) {
-    console.log('Comenzi: <id-articol>... | toate | verifica | schimbate   (opțiuni: --pastreaza, --port <n>, --paralel <n>)');
+    console.log('Comenzi: <id-articol>... | toate | verifica | schimbate   (opțiuni: --pastreaza, --port <n>, --paralel <n>, --poze <dosar>)');
     process.exit(1);
   }
   if (ids[0] === 'verifica') {
@@ -490,10 +647,10 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
   } else if (ids[0] === 'schimbate') {
     const de = (await stare()).filter((x) => x.s === 'de refăcut' || x.s === 'lipsă').map((x) => x.id);
     if (!de.length) console.log('Toate clipurile sunt la zi.');
-    else await fa(de, { pastreaza, port, paralel });
+    else await fa(de, { pastreaza, port, paralel, poze });
   } else if (ids[0] === 'toate') {
-    await fa(Object.keys(CLIPURI), { pastreaza, port, paralel });
+    await fa(Object.keys(CLIPURI), { pastreaza, port, paralel, poze });
   } else {
-    await fa(ids, { pastreaza, port, paralel });
+    await fa(ids, { pastreaza, port, paralel, poze });
   }
 }

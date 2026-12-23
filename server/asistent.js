@@ -179,7 +179,7 @@ pub.post('/asistent', async (req, res) => {
   }
   const r = run('INSERT INTO asistent_intrebari (user_id, public, intrebare, raspuns, sursa) VALUES (?, ?, ?, ?, ?)', req.user?.id ?? null, publicul, intrebare, raspuns, sursa);
   // linkurile spre manual (doar pentru școli: manualul e în aplicația profesorilor)
-  const articole = publicul === 'scoala' && req.user ? manual.cauta(intrebare, 3).map((x) => ({ id: x.articol.id, titlu: x.articol.titlu, pasi: x.articol.pasi.length > 0 })) : [];
+  const articole = publicul === 'scoala' && req.user ? manual.cauta(intrebare, 3).map((x) => ({ id: x.articol.id, titlu: x.articol.titlu, pasi: x.articol.pasi.length > 0 && !x.articol.roluri.every((r) => r === 'parinte') })) : [];
   res.json({ id: Number(r.lastInsertRowid), text: raspuns, titlu, sursa, articole });
 });
 

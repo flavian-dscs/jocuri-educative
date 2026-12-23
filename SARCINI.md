@@ -53,8 +53,12 @@ Planul complet e în `docs/manual-aplicatie.md`, iar regula permanentă e în `C
   - [x] Clipuri cu subtitrare pentru 27 de articole importante (profesor și director), „▶️ Vezi clipul” în manual și în
     „❔ Cum fac?”, `scripts/clipuri-manual.mjs` (`verifica` / `schimbate` după amprenta pașilor), v128.
   - [ ] Vocea lui Kooli pe pași (după credite): `voci-texte.mjs colecteaza clipuri`, apoi „voce”: „M” în `index.json`.
-  - [ ] Clipuri și pentru celelalte articole cu pași (și pentru aplicația familiei), dacă mărimea repo-ului o permite.
-  - [ ] Refacerea cu adevărat automată (de exemplu, `verifica` înainte de publicare).
+  - [x] Clipuri și pentru celelalte articole (v128): 71 de clipuri, 26,5 MB (limita în test: 40 MB), cele mai folosite întâi:
+    clasa, elevii, profesorii și personalul, biroul școlii și 10 pentru aplicația familiei (capitol nou pentru părinți, cu
+    **📘 Ajutor** în zona părintelui). Fără clip: articolele fără date în demo (Harta greșelilor, calificativele, „Ce le e
+    greu”), pontajul și documentele biroului (ecrane în schimbare), semaforul (microfon).
+  - [x] Refacerea automată (v128): `.github/workflows/clipuri-manual.yml`, la fiecare PR spre `platforma` reface clipurile
+    vechi și le pune pe ramura PR-ului („Manual: clipurile refăcute automat”). Local: `verifica` / `schimbate`.
 - [x] Testul `test/manual.test.js` (fiecare pagină din meniu are articol; articolele trimit doar spre pagini existente).
 - [ ] „Ce e nou” la fiecare publicare: `docs/manual-aplicatie.md` + `NOUTATI` din `public/js/manual/index.js`.
 - Găsite la scrierea articolelor (de decis / de reparat):

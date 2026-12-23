@@ -10,7 +10,7 @@ const manual = require('../server/manual');
 
 const DOSAR = path.join(__dirname, '..', 'public', 'manual', 'clipuri');
 const MAX_CLIP = 2.5 * 1024 * 1024; // un clip
-const MAX_TOTAL = 25 * 1024 * 1024; // toate clipurile din repo
+const MAX_TOTAL = 40 * 1024 * 1024; // toate clipurile din repo (istoria git e deja mare: nu mai mult de atât)
 
 test('fiecare clip are fișierul și articolul lui, iar fișierele sunt mici', () => {
   const idx = JSON.parse(fs.readFileSync(path.join(DOSAR, 'index.json'), 'utf8'));

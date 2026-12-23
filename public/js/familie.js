@@ -286,8 +286,15 @@ function intrare(tab = 'nou') {
       google ? [h('div', { class: 'f-sau' }, 'sau'), google] : null,
     ),
     h('p', { class: 'f-mic f-centru' }, 'Contul este al părintelui. Copiii folosesc aplicația din profilul lor, fără email și fără parolă.'),
+    h('div', { class: 'f-rand-btn' }, h('button', { type: 'button', class: 'f-btn alb', onclick: () => ajutor(() => intrare(tab), 'familie-cont-nou') }, '📘 Cum încep?')),
     legaturiLegale(),
   );
+}
+
+/** 📘 Ajutorul pentru părinți (articolele manualului, cu clipuri): din zona părintelui și de pe ecranul de intrare. */
+function ajutor(inapoi, idArticol = null) {
+  ecranAdult = true;
+  import('./ajutor-familie.js').then((A) => A.ajutorFamilie({ pagina, card, inapoi }, idArticol)).catch((e) => alert(e.message));
 }
 
 const legaturiLegale = () => h('p', { class: 'f-mic f-centru' }, h('a', { href: '/siguranta', target: '_blank' }, '🛡️ Cum îl protejăm pe copil'), ' · ', h('a', { href: '/termeni', target: '_blank' }, 'Termeni și condiții'), ' · ', h('a', { href: '/confidentialitate', target: '_blank' }, 'Confidențialitate'));
@@ -647,7 +654,7 @@ async function zonaParinte(mesajSus) {
   const cardCopii = card(h('h2', {}, `👧👦 Copiii (${EU.copii.length})`), EU.copii.length ? listaCopii : h('p', { class: 'f-sub' }, 'Primul pas: adaugă copilul care învață. 👇'), h('h2', { style: { marginTop: '16px' } }, '+ Copil nou'), copilMesaj, copilForm,
     h('p', { class: 'f-mic', style: { marginTop: '14px' } }, 'Copilul are deja cont la școală? ', h('button', { class: 'f-link', onclick: () => adaugaScoala.replaceChildren(...legaForm('nou')) }, 'Adaugă-l cu linkul de la învățător')), adaugaScoala);
   pagina(
-    h('div', { class: 'f-bara' }, h('div', { class: 'nume' }, '👪 Zona părintelui', h('small', {}, p.email)), h('div', { class: 'dreapta' }, h('button', { class: 'f-btn', onclick: inchideZona }, 'Gata ✓'))),
+    h('div', { class: 'f-bara' }, h('div', { class: 'nume' }, '👪 Zona părintelui', h('small', {}, p.email)), h('div', { class: 'dreapta' }, h('button', { class: 'btn-mic', title: 'Cum fac? Ajutorul aplicației, pas cu pas, cu clipuri', onclick: () => ajutor(() => zonaParinte()) }, '📘 Ajutor'), h('button', { class: 'f-btn', onclick: inchideZona }, 'Gata ✓'))),
     sus,
     // părinte nou: întâi adaugă copilul, restul după
     EU.copii.length ? null : cardCopii,

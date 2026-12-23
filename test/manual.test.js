@@ -11,7 +11,7 @@ const app = fs.readFileSync(path.join(__dirname, '..', 'public', 'js', 'app.js')
 const RUTE = new Set([...app.matchAll(/^\s*\['(\/[^']*)',\s*\w/gm)].map((m) => m[1]));
 // clasa: rutele din sectiuneClasa sunt scrise cu .map(k => [`/clasa/:id/${k}`, ...])
 for (const m of app.matchAll(/\[([^\]]+)\]\.map\(\(k\) => \[`\/clasa\/:id\/\$\{k\}`/g)) for (const k of m[1].matchAll(/'([\w-]+)'/g)) RUTE.add(`/clasa/:id/${k[1]}`);
-const ROLURI = new Set(['director', 'profesor', 'secretariat', 'contabilitate', 'proiect']);
+const ROLURI = new Set(['director', 'profesor', 'secretariat', 'contabilitate', 'proiect', 'parinte']);
 
 test('rutele aplicației se citesc din app.js', () => {
   for (const r of ['/manual', '/scoala/:orgId/alop', '/clasa/:id', '/clasa/:id/teme', '/profil']) assert.ok(RUTE.has(r), `lipsește ${r}`);
@@ -49,6 +49,35 @@ test('fiecare pagină din meniu are cel puțin un articol', () => {
   assert.ok(pagini.length > 30, `meniul citit greșit: ${pagini.length}`);
   const lipsa = pagini.filter((p) => !acoperite.has(p));
   assert.deepEqual(lipsa, [], `pagini din meniu fără articol în manual: ${lipsa.join(', ')}`);
+});
+
+test('capitolul pentru părinți: articolele aplicației de acasă, butoanele ca pe ecran, ajutorul din zona părintelui', () => {
+  const idx = fs.readFileSync(path.join(__dirname, '..', 'public', 'js', 'manual', 'index.js'), 'utf8');
+  assert.match(idx, /import familie from '\.\/art-familie\.js'/);
+  assert.match(idx, /id: 'familie', titlu: 'Aplicația pentru acasă \(părinți\)'/);
+  const ale = manual.articole().filter((a) => a.id.startsWith('familie-'));
+  assert.ok(ale.length >= 10, `doar ${ale.length} articole pentru părinți`);
+  for (const a of ale) {
+    assert.deepEqual(a.roluri, ['parinte'], `${a.id}: e doar pentru părinți`);
+    assert.deepEqual(a.pagini, [], `${a.id}: paginile aplicației școlii nu sunt ale familiei`);
+  }
+  for (const id of ['familie-cont-nou', 'familie-pin', 'familie-timp', 'familie-setari-joc', 'familie-premium', 'familie-duel', 'familie-prieteni', 'familie-harta', 'familie-banuti']) assert.ok(ale.some((a) => a.id === id), `lipsește ${id}`);
+  // fiecare buton numit cu **…** într-un pas există în aplicația familiei (scris la fel)
+  const dir = path.join(__dirname, '..', 'public');
+  const surse = ['js/familie.js', 'js/ajutor-familie.js'].map((f) => fs.readFileSync(path.join(dir, f), 'utf8')).join('\n');
+  const curat = (t) => t.replace(/^[„"]|[”"]$/g, '').trim();
+  const lipsa = [];
+  for (const a of ale) for (const p of a.pasi) for (const m of p.matchAll(/\*\*(.+?)\*\*/g)) {
+    const t = curat(m[1]);
+    if (t.includes('…')) continue; // numele copilului
+    if (!surse.includes(t)) lipsa.push(`${a.id}: „${t}”`);
+  }
+  assert.deepEqual(lipsa, [], 'butoane din articole care nu (mai) sunt în aplicația familiei');
+  // intrarea spre ajutor: din zona părintelui și de pe ecranul de intrare
+  const fam = fs.readFileSync(path.join(dir, 'js', 'familie.js'), 'utf8');
+  assert.match(fam, /'📘 Ajutor'/);
+  assert.match(fam, /'📘 Cum încep\?'/);
+  assert.match(fam, /import\('\.\/ajutor-familie\.js'\)/);
 });
 
 test('căutarea găsește articolul potrivit, și fără diacritice', () => {
