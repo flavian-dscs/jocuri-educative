@@ -190,7 +190,12 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
 
 ## Ce e nou
 
-### v128 (încă nepublicată)
+### v129 (încă nepublicată)
+- **🎭 Emoții la fiecare replică în lecțiile animate.** Profesorul lecției are o emoție animată la fiecare replică (înainte,
+  78% din replici, explicațiile de la tablă, rămâneau cu poza nemișcată): curios sau bucuros când explică, gânditor la
+  „Atenție” / „Ține minte”, bravo la „Așa este!”, curios la întrebări. Regula: `public/js/emotii-replici.mjs`.
+
+### v128 (publicată pe 23 decembrie 2026)
 - **👷 De-a meseriile: 25 de meserii și 50 de niveluri (acasă)**. Meserii noi: 🦷 dentist, 📚 bibliotecar, 🌲 pădurar,
   ⚓ marinar, 🎭 actor, fiecare cu uniforma și insigna ei. Fiecare meserie are acum 50 de niveluri, în 5 trepte de câte 10
   (🧰 de bază, 🥉 bronz, 🥈 argint, 🥇 aur, 💎 diamant); la fiecare treaptă, o abilitate nouă (socoteli în doi pași, ochi de

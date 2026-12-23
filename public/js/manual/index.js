@@ -17,6 +17,12 @@ export const ARTICOLE = CAPITOLE.flatMap((c) => c.articole.map((a) => ({ ...a, c
 
 export const NOUTATI = [
   {
+    versiune: 129,
+    puncte: [
+      '🎭 În **lecțiile animate**, profesorul (Bipo, Cifo și ceilalți) are o emoție animată la **fiecare replică**: e curios când explică, gânditor la „Atenție!”, bucuros la „Bravo!”. Înainte, la explicațiile de la tablă rămânea nemișcat.',
+    ],
+  },
+  {
     versiune: 128,
     puncte: [
       '👷 Acasă, în **De-a meseriile**: 5 meserii noi (🦷 dentist, 📚 bibliotecar, 🌲 pădurar, ⚓ marinar, 🎭 actor) și **50 de niveluri** la fiecare meserie, în 5 trepte (de bază, bronz, argint, aur, diamant), cu ceva nou de învățat la fiecare treaptă și „🏆 Tura mare” la nivelul 10, 20, 30, 40 și 50. Stelele câștigate până acum rămân.',

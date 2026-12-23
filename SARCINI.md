@@ -2,7 +2,21 @@
 
 Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul lucrurilor de făcut.
 
-## 🎯 Ordinea de lucru acum (stabilită cu Flavian, 23 decembrie 2026)
+## 🆕 Cerute de Flavian în seara de 23 decembrie (după publicarea v128)
+- [x] **Emoțiile personajelor la fiecare replică** din lecțiile animate (v129). Cauza: emoția venea doar din pozele
+  „salută / gândește / bucuros” și din bucurie sau întrebare; explicațiile de la tablă (poza „arata”, 78% din replici)
+  rămâneau cu poza nemișcată, de aceea Bipo „nu avea trăiri”. Acum: curios sau bucuros la explicații, gânditor la
+  „Atenție”, bravo la „Așa este!” (`public/js/emotii-replici.mjs`). Tristețea rămâne doar la răspunsul greșit.
+- [ ] **Literele rostite corect** în lecțiile de litere (Bipo spunea greșit „B”, „Z”, „b mare și b mic”): vocea citea
+  litera singură cum credea ea. Se rezolvă cu un text rostit separat pentru litere (afișarea rămâne la fel), apoi
+  vocile acelor replici se înregistrează din nou (~900 de replici în ~500 de lecții; azi mai sunt ~22.000 de credite
+  până la limită, deci în mare parte după 18 ian. sau cu credite în plus). Aștept de la Flavian cum se rostesc
+  literele (vezi mai jos).
+- [ ] **Kooli știe tot despre platformă**: lecții (câte, pe clase și materii), jocuri, întrebări, povești, meserii și
+  fiecare secțiune în detaliu, mai ales Remedierea (ÎR + Literație), PRIMII și Contabilitatea.
+- [ ] **Orașul Isteț devine „Orașul sKOOLplay”**, iar fiecare personaj din platformă (Kooli, Bipo, Cifo, Poni și
+  ceilalți) primește **casa lui** în oraș. Vechiul punct „Orășelul sKOOLplay” se închide (îl acoperă orașul).
+
 Publicarea pe live: **o dată, la finalul zilei**, nu după fiecare modul (Flavian, 23 dec.). Până atunci, versiunile
 se adună pe branch.
 
@@ -452,7 +466,7 @@ Ce mai presupune:
   Îl termină o dată ca să arate că se poate trece, apoi îl publică doar pentru prietenii aprobați. Prietenii îl joacă:
   prima sosire dă 💰 2 bănuți (de 3 ori pe zi), autorul primește 💰 1 (până la 10 pe zi); prietenii dau 1–3 steluțe.
   Dacă schimbă piesele, traseul redevine ciornă până îl termină din nou. Pentru clasă: mai târziu, cu B2G.
-- [ ] **„Orășelul sKOOLplay”**: o piață 3D cu porți spre jocuri (și spre clădirile meseriilor: spital, remiză, atelier,
+- [x] (închis, 23 dec.: îl acoperă Orașul sKOOLplay) **„Orășelul sKOOLplay”**: o piață 3D cu porți spre jocuri (și spre clădirile meseriilor: spital, remiză, atelier,
   magazin, școală, aeroport, autogară); prietenii apar ca „umbre”. Apoi, mai târziu, joc împreună în direct.
   Siguranță: fără chat liber (doar replici gata făcute), doar prieteni aprobați de părinți.
 
