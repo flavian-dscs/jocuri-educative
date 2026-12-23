@@ -40,10 +40,21 @@ Ordinea propusă:
 5. Forexebug (calendarul raportărilor și reconcilierea);
 6. EduSAL (datele de intrare și verificarea statelor).
 
-Așteptăm de la Flavian:
-- platformele care au implementat deja părți din ele;
-- un contabil de școală pentru o discuție;
-- mostre anonimizate: formulare, exporturi, registre.
+Detaliile, deciziile și lista platformelor din piață sunt în `docs/contabilitate.md`.
+- [x] PCO: plata cu ora (v127, nepublicat):
+  - ore pe zile, clase și discipline;
+  - trimitere → aprobarea directorului → blocare;
+  - cadre didactice asociate, fișa individuală, statul CSV pentru EduSAL;
+  - date demo inventate.
+- [x] Decizie: fiecare școală cu PJ are contabilul ei (contul e legat de o singură școală, cu arondatele).
+- [x] Mostrele le facem noi, cu date inventate. Formatele de import (CAB, Forexebug, OPME) urmează exact documentația
+  oficială și se verifică o dată cu un fișier real.
+- [ ] Analiza paginilor publice ale platformelor din listă (inspirație, fără copiere).
+- [ ] Planul discuției cu contabilul (Flavian are pe cineva):
+  - ce îi arăți;
+  - întrebările pe fiecare secțiune;
+  - ce informații ne trebuie.
+- [ ] ALOP + CFP, apoi CAB, OPME, Forexebug, EduSAL.
 
 ## Conturi de personal + director gratuit + pontaj (făcut în v127, nepublicat)
 - [x] Roluri noi:

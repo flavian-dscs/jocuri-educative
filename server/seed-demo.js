@@ -49,9 +49,66 @@ function completeazaDemo() {
   });
 }
 
+/**
+ * Biroul școlii în demo: conturile de secretariat și contabilitate, plus ore plătite cu ora și pontaj, cu date inventate
+ * (luna trecută aprobată, luna aceasta în lucru), ca să se poată arăta fluxul unui contabil.
+ */
+function completeazaBirouDemo() {
+  const org = one('SELECT id FROM organizations WHERE name = ?', DEMO_NAME)?.id;
+  if (!org) return;
+  require('./routes/pco'); // tabelele PCO
+  require('./routes/pontaj'); // tabela pontajului
+  const id = (email) => one('SELECT id FROM users WHERE email = ?', email)?.id;
+  tx(() => {
+    for (const [name, email, role] of [['Gabriela Ionescu', 'secretariat@scoala-demo.ro', 'secretariat'], ['Florin Matei', 'contabil@scoala-demo.ro', 'contabilitate']]) {
+      if (id(email)) continue;
+      const uid = Number(run('INSERT INTO users (email, name, password_hash, must_change_password) VALUES (?, ?, ?, 0)', email, name, hashPassword(PASSWORD)).lastInsertRowid);
+      run('INSERT INTO org_members (org_id, user_id, role) VALUES (?, ?, ?)', org, uid, role);
+    }
+    if (one('SELECT 1 AS x FROM pco_ore WHERE org_id = ?', org)) return;
+    const extern = `e:${Number(run("INSERT INTO pco_externi (org_id, nume, functie) VALUES (?, 'Victor Neagu', 'Profesor de limba engleză (asociat)')", org).lastInsertRowid)}`;
+    const p = (email) => `u:${id(email)}`;
+    // zilele lucrătoare dintr-o lună, până azi
+    const azi = new Date().toISOString().slice(0, 10);
+    const zile = (luna) => {
+      const z = [];
+      for (let d = new Date(`${luna}-01T12:00:00Z`); d.toISOString().slice(0, 7) === luna; d.setUTCDate(d.getUTCDate() + 1)) {
+        const s = d.toISOString().slice(0, 10);
+        if (d.getUTCDay() % 6 && s <= azi) z.push(s);
+      }
+      return z;
+    };
+    const acum = azi.slice(0, 7);
+    const trecuta = new Date(Date.UTC(Number(acum.slice(0, 4)), Number(acum.slice(5, 7)) - 2, 1)).toISOString().slice(0, 7);
+    const director = id('director@scoala-demo.ro');
+    const ore = [
+      // [persoana, clasa, disciplina, motiv, colegul suplinit, ore pe zi, din câte în câte zile]
+      [p('profesor@scoala-demo.ro'), 'Clasa a VI-a B', 'Limba engleză', 'post_vacant', '', 2, 3],
+      [p('diriginte@scoala-demo.ro'), 'Clasa a III-a B', 'Matematică', 'suplinire', 'Dan Stoica', 1, 5],
+      [extern, 'Clasa a IV-a A', 'Limba engleză', 'asociat', '', 2, 4],
+      [p('invatator1@scoala-demo.ro'), 'Clasa a II-a A', 'Comunicare în limba română', 'suplinire', 'Carmen Dobre', 4, 9],
+    ];
+    for (const luna of [trecuta, acum]) {
+      const z = zile(luna);
+      for (const [pers, clasa, disc, motiv, inloc, n, pas] of ore) {
+        for (let i = 1; i < z.length; i += pas) {
+          run('INSERT INTO pco_ore (org_id, persoana, zi, ore, clasa, disciplina, motiv, inlocuit, created_by) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)', org, pers, z[i], n, clasa, disc, motiv, inloc, director);
+        }
+        if (luna === trecuta) run("INSERT OR IGNORE INTO pco_luni (org_id, persoana, luna, stare, trimisa_la, aprobata_de, aprobata_la) VALUES (?, ?, ?, 'aprobata', datetime('now'), ?, datetime('now'))", org, pers, luna, director);
+      }
+      // luna aceasta: două luni trimise, restul în lucru
+      if (luna === acum) for (const pers of [ore[0][0], extern]) run("INSERT OR IGNORE INTO pco_luni (org_id, persoana, luna, stare, trimisa_la) VALUES (?, ?, ?, 'trimisa', datetime('now'))", org, pers, luna);
+      for (const [email, act, h, pas] of [['secretariat@scoala-demo.ro', 'Dosarele grupului-țintă PRIMII', 2, 2], ['contabil@scoala-demo.ro', 'Evidența financiară a proiectului PRIMII', 3, 3]]) {
+        for (let i = 0; i < z.length; i += pas) run('INSERT INTO pontaj (org_id, user_id, zi, ore, activitate) VALUES (?, ?, ?, ?, ?)', org, id(email), z[i], h, act);
+      }
+    }
+  });
+}
+
 function seedDemo() {
   if (one('SELECT 1 AS x FROM organizations WHERE name = ?', DEMO_NAME)) {
     completeazaDemo();
+    completeazaBirouDemo();
     return false;
   }
   tx(() => {
@@ -154,6 +211,7 @@ function seedDemo() {
   }
   });
   completeazaDemo();
+  completeazaBirouDemo();
   printAccounts();
   return true;
 }
@@ -167,7 +225,9 @@ console.log('  invatatoare@scoala-demo.ro – învățătoare la Clasa a II-a A'
 console.log('  invatator3@scoala-demo.ro   – învățător la Clasa a III-a B');
 console.log('  invatator4@scoala-demo.ro   – învățătoare la Clasa a IV-a A');
 console.log('  diriginte@scoala-demo.ro   – diriginte la Clasa a VI-a B');
-console.log('  profesor@scoala-demo.ro    – profesor la a II-a A și a VI-a B\n');
+console.log('  profesor@scoala-demo.ro    – profesor la a II-a A și a VI-a B');
+console.log('  secretariat@scoala-demo.ro – secretariat (biroul școlii, plata cu ora, pontaj, documente)');
+console.log('  contabil@scoala-demo.ro    – contabilitate (biroul școlii, plata cu ora, pontaj, documente)\n');
 }
 
 /**

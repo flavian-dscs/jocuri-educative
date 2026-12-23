@@ -150,6 +150,7 @@ function createApp() {
   app.use('/api', require('./routes/remediere')); // învățarea remedială (ÎR): evaluare inițială, grupe, ora remedială, catalog, fișe de progres
   app.use('/api', require('./routes/literatie').router); // literație: proba de citire fluentă
   app.use('/api', require('./routes/primii').router); // PRIMII: echipa de proiect
+  app.use('/api', require('./routes/pco').router); // 🕐 plata cu ora (PCO), cu aprobarea directorului și statul pentru salarizare
   app.use('/api', require('./routes/pontaj').router); // ⏱️ pontajul (profesori, personal de proiect, secretariat, contabilitate)
   app.use('/api', require('./routes/album'));
   app.use('/api', require('./routes/desene').prof);

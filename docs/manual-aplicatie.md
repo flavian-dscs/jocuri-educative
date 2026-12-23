@@ -133,6 +133,23 @@ aplicația.”
 - Motoarele de căutare găsesc paginile publice prin `robots.txt` și `sitemap.xml`. Aplicația din spatele contului nu se
   indexează.
 
+### Cum trec orele plătite cu ora? (v127)
+1. Meniu → **🕐 Plata cu ora**.
+2. Alegeți ziua, numărul de ore, clasa, disciplina și motivul. La suplinire, scrieți și numele colegului absent.
+3. **„+ Adaugă orele”**.
+4. La final de lună: **„📤 Trimite luna spre aprobare”**.
+- După trimitere nu mai puteți schimba orele; pentru o corectură, scrieți secretariatului.
+- **„🖨️ Fișa individuală”** se tipărește și se semnează.
+
+### Cum aprob plata cu ora și cum descarc statul? (v127, director, secretariat, contabilitate)
+- Pe pagina **Plata cu ora**, **Centralizatorul școlii** arată fiecare persoană, cu orele pe motive, totalul și starea.
+- Directorul apasă **„✔ Aprobă”**, iar luna se blochează. Tot directorul o poate redeschide cu **„Redeschide”**.
+- Directorul și secretariatul pot trece ore pentru oricine. Aleg persoana din „Treceți orele pentru”.
+- **„+ Cadru didactic asociat”** adaugă o persoană fără cont în platformă (nu ocupă loc în licență).
+- **„⬇️ Statul pentru salarizare”** descarcă un fișier pentru Excel/EduSAL, doar cu lunile aprobate. **„⬇️ Toate orele”**
+  descarcă tot.
+- Sumele nu se calculează aici: tariful și plata se fac în EduSAL.
+
 ## Ordinea de lucru propusă
 
 1. Pagina „📘 Manualul aplicației”:
