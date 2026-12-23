@@ -228,7 +228,7 @@ Tot ce a cerut Flavian și nu e încă gata. Ordinea e cea confirmată; ce e „
    - [x] Etapa 1: parcul cu 10 valuri și steluțe (3/6/10), Laboratorul lui Labo (5 întrebări pe set, un cristal
      pe răspuns bun, 20 pe zi; 60 pe perioada testării), 3 stropitori (pistol, dublă, tun cu baloane) și 3
      abilități (salt dublu, role, scut-umbrelă) deblocate pentru totdeauna, recorduri, 8 abțibilduri, în cufăr.
-   - [ ] Etapa 2–4: încă 4 lumi cu „șefi” prietenoși, restul stropitorilor și abilităților, Lada-întrebare,
+   - [x] Etapa 2–4 (gata): încă 4 lumi cu „șefi” prietenoși, restul stropitorilor și abilităților, Lada-întrebare,
      costume; joc în doi (co-op); arena „Pictează”.
 3c. [x] Orașul Isteț și Lumea Cuburilor online cu mai mulți prieteni (cerut de Flavian pe 20 decembrie 2026).
    Decizii: pentru început cel mult 4 copii deodată, cu gazda cu tot (Flavian, 20 decembrie). Rămâne la 4 și la lansare;
@@ -382,7 +382,7 @@ Ce mai presupune:
 
 ## Personaje
 
-- [ ] **Clepsi (Istorie) devine băiat.** Vocea lui Clepsi este de bărbat (Leon Ciobanu), iar vocea ne place și rămâne.
+- [x] **Clepsi (Istorie) devine băiat** (gata: poza nouă și emoțiile). Vocea lui Clepsi este de bărbat (Leon Ciobanu), iar vocea ne place și rămâne.
   Desenul actual are însă gene lungi și trăsături de fetiță. Trebuie refăcută ilustrația ca personaj masculin,
   cu aceleași elemente: clepsidră albastru cu galben, pălăria de explorator cu busola, sulul de pergament, numele „Clepsi” pe soclu.
   Fișierele de înlocuit: `public/img/mascote/clepsi-192.webp` și `clepsi-512.webp` (fundal transparent).
@@ -415,9 +415,7 @@ Ce mai presupune:
 
 ## Lecții (prioritatea: obligatoriile, de la pregătitoare în sus; opționalele abia după)
 
-- [ ] Pregătitoare, ce lipsește: Dezvoltare personală 0/16, Arte vizuale 0/16, Muzică și mișcare 0/16,
-  Educație fizică 0/15, Limba modernă 0/8 (stadiul exact: `curriculum/STADIU.md`).
-- [ ] Apoi clasa I (română 7/54, matematică 10/52, restul), apoi a II-a, a III-a, a IV-a.
+- [x] Toate lecțiile din programă (CP–IV, obligatorii și opționale): 1308 din 1308 (`curriculum/STADIU.md`).
 
 ## Aplicația de pe telefon / tabletă
 
