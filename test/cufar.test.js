@@ -35,7 +35,9 @@ test('cufărul cu jocuri: start, descoperiri, chei, părinte', async () => {
     const ion = (await p('POST', '/copii', { first_name: 'Ion', grade: 2, gender: 'M' })).body.copil;
     let st = (await p('GET', `/copii/${ion.id}/cufar`)).body;
     assert.deepEqual(st.deschise.sort(), [...C.START].sort());
-    assert.equal(st.chei.ramase, 0);
+    assert.equal(st.chei.castigate, 0);
+    assert.equal(st.chei.de_ales, 0);
+    assert.equal(st.chei.urmatorul_la, 3);
     assert.deepEqual(st.urmatoarea, { prag: 2, lipsa: 2 });
     assert.equal((await p('POST', `/copii/${ion.id}/cufar/deschide`, { joc: 'elasticul' })).status, 402);
     assert.equal((await p('POST', `/copii/${ion.id}/cufar/deschide`, { joc: 'magazin' })).status, 400, 'descoperirile nu se cumpără');
@@ -45,15 +47,19 @@ test('cufărul cu jocuri: start, descoperiri, chei, părinte', async () => {
     st = (await p('GET', `/copii/${ion.id}/cufar`)).body;
     assert.ok(st.deschise.includes('magazin'));
     assert.deepEqual(st.nou.map((x) => x.id), ['magazin']);
-    assert.equal(st.chei.ramase, 3);
+    assert.equal(st.chei.castigate, 3);
+    assert.equal(st.chei.de_ales, 1, 'la 3 chei se alege un joc');
     st = (await p('POST', `/copii/${ion.id}/cufar/vazut`, {})).body;
     assert.equal(st.nou.length, 0, 'descoperirea se arată o singură dată');
     st = (await p('POST', `/copii/${ion.id}/cufar/deschide`, { joc: 'elasticul' })).body;
     assert.ok(st.deschise.includes('elasticul'));
-    assert.equal(st.chei.ramase, 0);
+    // cheile sunt progres: nu se cheltuie, rămân 3; următorul joc se alege la 6 chei
+    assert.equal(st.chei.castigate, 3);
+    assert.equal(st.chei.de_ales, 0);
+    assert.equal(st.chei.urmatorul_la, 6);
     assert.equal((await p('POST', `/copii/${ion.id}/cufar/deschide`, { joc: 'fazan' })).status, 402);
-    // un joc deja deschis nu mai costă
-    assert.equal((await p('POST', `/copii/${ion.id}/cufar/deschide`, { joc: 'elasticul' })).body.chei.ramase, 0);
+    // un joc deja deschis nu mai folosește un loc
+    assert.equal((await p('POST', `/copii/${ion.id}/cufar/deschide`, { joc: 'elasticul' })).body.chei.de_ales, 0);
     assert.equal(C.eDeschis(ion.id, 'elasticul'), true);
     assert.equal(C.eDeschis(ion.id, 'fazan'), false);
     assert.equal(C.eDeschis(ion.id, 'un-joc-nou'), true);

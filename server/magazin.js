@@ -1,9 +1,10 @@
 'use strict';
 // Magazinul meu: copilul are o cofetărie (apoi fructărie și magazin de jucării). Vin clienți, cer produse;
-// copilul calculează cât costă și dă restul cu bancnote și monede. Banii de joc (lei) se folosesc
-// pentru produse noi, decor și magazine noi. Comenzile și răspunsurile se verifică pe server.
-// Toate sumele sunt în bani (100 bani = 1 leu).
-const { one, run } = require('./db');
+// copilul calculează cât costă și dă restul cu bancnote și monede. Leii sunt doar banii de la casă, cu care
+// se socotește; nu se strâng. Clientul servit perfect aduce un bănuț 💰 (singura monedă a copilului), iar cu
+// bănuții se cumpără produse noi, decor și magazine noi. Comenzile și răspunsurile se verifică pe server.
+// Sumele din comenzi sunt în bani (100 bani = 1 leu). Leii strânși până în v128 au devenit bănuți (20 lei = 1 bănuț).
+const { one, run, db } = require('./db');
 const { HttpError } = require('./auth');
 const F = require('./familie');
 
@@ -14,19 +15,31 @@ const PRETURI = {
   3: [600, 1200, 1500, 2500, 3000, 4000, 4500, 5000, 3500],
   4: [250, 450, 750, 1250, 1500, 2250, 3000, 4500, 1750],
 };
-const COST_PRODUS = [0, 0, 0, 60, 120, 180, 250, 350, 500]; // lei de joc, pentru deblocare
+const COST_PRODUS = [0, 0, 0, 3, 6, 9, 12, 18, 25]; // bănuți, pentru deblocare
 const TEME = [
   { id: 'cofetarie', nume: 'Cofetăria', icon: '🧁', cost: 0, produse: [['briosa', '🧁', 'Brioșă'], ['fursec', '🍪', 'Fursec'], ['corn', '🥐', 'Corn'], ['gogoasa', '🍩', 'Gogoașă'], ['inghetata', '🍦', 'Înghețată'], ['ciocolata', '🍫', 'Ciocolată'], ['placinta', '🥧', 'Plăcintă'], ['prajitura', '🍰', 'Prăjitură'], ['tort', '🎂', 'Tort']] },
-  { id: 'fructarie', nume: 'Fructăria', icon: '🍎', cost: 800, produse: [['mar', '🍎', 'Măr'], ['banana', '🍌', 'Banană'], ['para', '🍐', 'Pară'], ['struguri', '🍇', 'Struguri'], ['capsuni', '🍓', 'Căpșuni'], ['pepene', '🍉', 'Pepene'], ['ananas', '🍍', 'Ananas'], ['mango', '🥭', 'Mango'], ['cirese', '🍒', 'Cireșe']] },
-  { id: 'jucarii', nume: 'Magazinul de jucării', icon: '🧸', cost: 1500, premium: true, produse: [['ursulet', '🧸', 'Ursuleț'], ['yoyo', '🪀', 'Yo-yo'], ['balon', '🎈', 'Balon'], ['minge', '⚽', 'Minge'], ['zmeu', '🪁', 'Zmeu'], ['trenulet', '🚂', 'Trenuleț'], ['robot', '🤖', 'Robot'], ['zar', '🎲', 'Joc cu zaruri'], ['trotineta', '🛴', 'Trotinetă']] },
+  { id: 'fructarie', nume: 'Fructăria', icon: '🍎', cost: 40, produse: [['mar', '🍎', 'Măr'], ['banana', '🍌', 'Banană'], ['para', '🍐', 'Pară'], ['struguri', '🍇', 'Struguri'], ['capsuni', '🍓', 'Căpșuni'], ['pepene', '🍉', 'Pepene'], ['ananas', '🍍', 'Ananas'], ['mango', '🥭', 'Mango'], ['cirese', '🍒', 'Cireșe']] },
+  { id: 'jucarii', nume: 'Magazinul de jucării', icon: '🧸', cost: 75, premium: true, produse: [['ursulet', '🧸', 'Ursuleț'], ['yoyo', '🪀', 'Yo-yo'], ['balon', '🎈', 'Balon'], ['minge', '⚽', 'Minge'], ['zmeu', '🪁', 'Zmeu'], ['trenulet', '🚂', 'Trenuleț'], ['robot', '🤖', 'Robot'], ['zar', '🎲', 'Joc cu zaruri'], ['trotineta', '🛴', 'Trotinetă']] },
 ];
-const DECOR = [['planta', '🪴', 'Plantă', 40], ['baloane', '🎈', 'Baloane', 50], ['lumini', '💡', 'Lumini', 80], ['tablou', '🖼️', 'Tablou', 100], ['muzica', '🎵', 'Muzică', 150], ['firma', '⭐', 'Firmă luminoasă', 250]];
+const DECOR = [['planta', '🪴', 'Plantă', 2], ['baloane', '🎈', 'Baloane', 3], ['lumini', '💡', 'Lumini', 4], ['tablou', '🖼️', 'Tablou', 5], ['muzica', '🎵', 'Muzică', 8], ['firma', '⭐', 'Firmă luminoasă', 12]]; // prețuri în bănuți
 const BANCNOTE = { 1: [100, 500], 2: [100, 500, 1000, 5000], 3: [100, 500, 1000, 5000, 10000], 4: [50, 100, 500, 1000, 5000, 10000] };
 const PLATI = [1000, 2000, 5000, 10000, 20000];
 const MAX_TOTAL = { 1: 900, 2: 9000, 3: 19000, 4: 19000 };
 const CLIENTI_ZI = { gratuit: 15, premium: 60 };
-const BANUTI = { la: 5, max_zi: 5 }; // 1 bănuț la fiecare 5 clienți serviți perfect, cel mult 5 pe zi
+const BANUTI = { max_zi: 10 }; // 1 bănuț pentru fiecare client servit perfect, cel mult 10 pe zi
+const LEI_PE_BANUT = 20; // pentru leii strânși până în v128
 const CLIENTI = [['👧', 'Ioana'], ['👦', 'Matei'], ['👩', 'Doamna Elena'], ['👨', 'Domnul Radu'], ['👵', 'Bunica Maria'], ['👴', 'Bunicul Ion'], ['🧑', 'Alex'], ['👱‍♀️', 'Sofia'], ['🧔', 'Domnul Andrei'], ['👩‍🦰', 'Doamna Ana'], ['🧒', 'Luca'], ['👮', 'Polițistul Dan'], ['👩‍🍳', 'Bucătăreasa Irina'], ['🧑‍🚒', 'Pompierul Vlad']];
+
+// o singură monedă: leii strânși înainte devin bănuți (20 lei = 1 bănuț, rotunjit în sus, ca nimeni să nu piardă)
+function mutaLei() {
+  db.exec(`BEGIN;
+UPDATE students SET coins = coins + (SELECT (lei + ${LEI_PE_BANUT - 1}) / ${LEI_PE_BANUT} FROM magazin WHERE student_id = students.id)
+  WHERE id IN (SELECT student_id FROM magazin WHERE lei > 0);
+UPDATE magazin SET lei = 0 WHERE lei > 0;
+COMMIT;`);
+}
+mutaLei();
+const bani = (id) => one('SELECT coins FROM students WHERE id = ?', id)?.coins || 0;
 
 const lei = (bani) => (bani % 100 ? (bani / 100).toFixed(2).replace('.', ',') : String(bani / 100));
 const grad = (s) => Math.min(4, Math.max(1, F.gradeOf(s)));
@@ -59,7 +72,7 @@ function pentruCopil(s) {
     teme: TEME.map((t) => ({ id: t.id, nume: t.nume, icon: t.icon, cost: t.cost, premium: !!t.premium, deblocat: t.cost === 0 || d.has(`tema:${t.id}`) })),
     produse: produse(m, g),
     decor: DECOR.map(([id, emoji, nume, cost]) => ({ id, emoji, nume, cost, are: d.has(`decor:${id}`) })),
-    lei: m.lei,
+    bani: bani(s.id),
     stele: m.stele,
     clienti: { azi: azi(m).clienti, max: premium ? CLIENTI_ZI.premium : CLIENTI_ZI.gratuit },
     bancnote: BANCNOTE[g],
@@ -99,15 +112,14 @@ function client(s, r = Math.random) {
   for (const v of cand) if (v > 0 && variante.size < 4) variante.add(v);
   const optiuni = [...variante].sort(() => r() - 0.5);
   const [emoji, nume] = CLIENTI[Math.floor(r() * CLIENTI.length)];
-  // după o lecție, clientul curios întreabă ceva din lecție (bacșiș și cuburi pentru insulă, dacă răspunzi bine)
+  // după o lecție, clientul curios întreabă ceva din lecție (comoara lecției: bănuți, dacă răspunzi bine)
   const lq = require('./lectie-joc').urmatoarea(s, 'magazin');
   asteapta.set(s.id, { total, plata, rest: plata - total, lq });
   const intrebare = lq ? { prompt: lq.prompt, rostit: lq.rostit || undefined, choices: lq.choices, sunet: lq.sunet || undefined, lectie: require('./lectie-joc').focus(s) } : undefined;
   return { client: { emoji, nume }, comanda, plata, optiuni, intrebare };
 }
 
-/** Răspunsul la întrebarea din lecție a clientului: bacșiș (lei de joc) și cuburi pentru insulă. */
-const BACSIS_LECTIE = 3;
+/** Răspunsul la întrebarea din lecție a clientului: comoara lecției (bănuți, ca în orice joc după lecție). */
 function raspundeLectie(s, ales) {
   const p = asteapta.get(s.id);
   if (!p?.lq) throw new HttpError(409, 'Clientul nu are nicio întrebare.');
@@ -115,12 +127,8 @@ function raspundeLectie(s, ales) {
   p.lq = null;
   const corect = Number(ales) === q.corect;
   let comoara;
-  if (corect) {
-    stare(s);
-    run('UPDATE magazin SET lei = lei + ? WHERE student_id = ?', BACSIS_LECTIE, s.id);
-    comoara = require('./lectie-joc').rasplata(s, 1);
-  }
-  return { corect, corectIndex: q.corect, bacsis: corect ? BACSIS_LECTIE : 0, lei: stare(s).lei, comoara };
+  if (corect) comoara = require('./lectie-joc').rasplata(s, 1);
+  return { corect, corectIndex: q.corect, bani: bani(s.id), comoara };
 }
 
 /** Pasul 1: cât costă tot. Copilul află imediat dacă a calculat bine (și totalul corect). */
@@ -139,17 +147,13 @@ function raspunde(s, { rest }) {
   const m = stare(s);
   const okT = p.okT;
   const okR = Number(rest) === p.rest;
-  const d = deblocate(m);
-  const bacsis = okT && okR ? DECOR.filter(([id]) => d.has(`decor:${id}`)).length * 0.05 : 0;
-  const castig = Math.round((p.total / 100) * ((okT ? 0.5 : 0) + (okR ? 0.5 : 0)) * (1 + bacsis));
   const a = azi(m);
   const corecti = a.corecti + (okT && okR ? 1 : 0);
-  let banuti = 0;
-  if (okT && okR && corecti % BANUTI.la === 0 && corecti / BANUTI.la <= BANUTI.max_zi) banuti = 1;
-  run('UPDATE magazin SET lei = lei + ?, stele = stele + ?, zi = ?, clienti_n = ?, corecti_n = ? WHERE student_id = ?', castig, okT && okR ? 1 : 0, F.ziRo(), a.clienti + 1, corecti, s.id);
+  const banuti = okT && okR && corecti <= BANUTI.max_zi ? 1 : 0;
+  run('UPDATE magazin SET stele = stele + ?, zi = ?, clienti_n = ?, corecti_n = ? WHERE student_id = ?', okT && okR ? 1 : 0, F.ziRo(), a.clienti + 1, corecti, s.id);
   if (banuti) run('UPDATE students SET coins = coins + ? WHERE id = ?', banuti, s.id);
   const dupa = stare(s);
-  return { corect_total: okT, corect_rest: okR, total: p.total, plata: p.plata, rest: p.rest, castig, lei: dupa.lei, stele: dupa.stele, banuti, clienti: { azi: a.clienti + 1, max: F.premiumCopil(s.id) ? CLIENTI_ZI.premium : CLIENTI_ZI.gratuit } };
+  return { corect_total: okT, corect_rest: okR, total: p.total, plata: p.plata, rest: p.rest, bani: bani(s.id), stele: dupa.stele, banuti, banuti_azi: Math.min(corecti, BANUTI.max_zi), banuti_max: BANUTI.max_zi, clienti: { azi: a.clienti + 1, max: F.premiumCopil(s.id) ? CLIENTI_ZI.premium : CLIENTI_ZI.gratuit } };
 }
 
 function cumpara(s, tip, id) {
@@ -176,8 +180,8 @@ function cumpara(s, tip, id) {
     cheie = `tema:${id}`;
   } else throw new HttpError(400, 'Ce vrei să cumperi?');
   if (!cost || d.has(cheie)) return { ok: true, deja: true };
-  const u = run('UPDATE magazin SET lei = lei - ? WHERE student_id = ? AND lei >= ?', cost, s.id, cost);
-  if (!u.changes) throw new HttpError(400, `Îți mai trebuie ${cost - m.lei} lei. Servește mai mulți clienți! 🛒`);
+  const u = run('UPDATE students SET coins = coins - ? WHERE id = ? AND coins >= ?', cost, s.id, cost);
+  if (!u.changes) throw new HttpError(400, `Îți mai trebuie ${cost - bani(s.id)} bănuți. Servește mai mulți clienți! 🛒`);
   d.add(cheie);
   run('UPDATE magazin SET deblocate = ? WHERE student_id = ?', JSON.stringify([...d]), s.id);
   if (tip === 'tema') run('UPDATE magazin SET tema = ? WHERE student_id = ?', id, s.id);
@@ -192,4 +196,4 @@ function schimbaTema(s, id) {
   return { ok: true };
 }
 
-module.exports = { TEME, DECOR, PRETURI, BANCNOTE, CLIENTI_ZI, BANUTI, lei, pentruCopil, client, raspundeTotal, raspunde, cumpara, schimbaTema, raspundeLectie, _asteapta: asteapta };
+module.exports = { mutaLei, TEME, DECOR, PRETURI, BANCNOTE, CLIENTI_ZI, BANUTI, lei, pentruCopil, client, raspundeTotal, raspunde, cumpara, schimbaTema, raspundeLectie, _asteapta: asteapta };

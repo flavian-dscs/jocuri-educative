@@ -5,7 +5,7 @@
 // magazinul, traseele, picturile, poveștile, cărțile, sporturile, insula, testele de unitate, recapitularea,
 // lecțiile animate, garderoba, „Știai că?”). Totul pe măsura clasei copilului: la CP mai puțin, la a IV-a mai mult.
 // Valorile urmează exact formatul scris de jocuri (aceleași id-uri de obiecte, plante, exponate, lecții).
-// Ziua de azi rămâne liberă: plafoanele zilei (bănuți, cristale, ture) nu sunt atinse, ca la prezentare
+// Ziua de azi rămâne liberă: plafoanele zilei (bănuți, ture) nu sunt atinse, ca la prezentare
 // copilul să poată juca și câștiga.
 const { one, all, run } = require('./db');
 
@@ -312,9 +312,10 @@ function culori(c) {
   const abilitate = ob.filter((o) => o.startsWith('abilitate:')).at(-1)?.slice(10) || null;
   const costum = ob.find((o) => o.startsWith('costum:'))?.slice(7) || null;
   const runde = 6 + c.g * 4;
+  // cristale: 0 (o singură monedă, bănuții); c.int rămâne, ca restul numerelor demo să nu se schimbe
   run(`INSERT INTO culori_stare (student_id, cristale, arma, abilitate, runde, curatate, val_max, stele_max, raspunsuri_bune, costum, pict_runde, pict_castig, pict_max, impreuna)
        VALUES (?, ?, ?, ?, ?, ?, 10, 3, ?, ?, ?, ?, ?, 0)`,
-  c.id, c.int(3, 9), arma, abilitate, runde, runde * 14 + c.int(5, 30), 20 + c.g * 18, costum, 2 + c.g, 1 + Math.floor(c.g / 2), 55 + c.g * 6);
+  c.id, (c.int(3, 9), 0), arma, abilitate, runde, runde * 14 + c.int(5, 30), 20 + c.g * 18, costum, 2 + c.g, 1 + Math.floor(c.g / 2), 55 + c.g * 6);
   // lumile: parcul curat; plaja (și, la cei mari, zăpada) cu șeful lor împrietenit
   const lumi = [['parc', 3, 10, 0], ...(c.g >= 1 ? [['plaja', c.g >= 3 ? 3 : 2, c.g >= 3 ? 10 : 7, c.g >= 3 ? 1 : 0]] : []), ...(c.g >= 3 ? [['iarna', c.g >= 4 ? 2 : 1, c.g >= 4 ? 7 : 4, 0]] : [])];
   for (const [lume, stele, val, sef] of lumi) run('INSERT INTO culori_lumi (student_id, lume, stele, val_max, sef) VALUES (?, ?, ?, ?, ?)', c.id, lume, stele, val, sef);
@@ -349,10 +350,11 @@ function meserii(c) {
 
 // ---------------------------------------------------------------- 🧁 magazinul
 function magazin(c) {
+  // lei: 0 (o singură monedă, bănuții); c.int rămâne, ca restul numerelor demo să nu se schimbe
   const stele = [12, 18, 30, 45, 62][c.g];
   const deblocate = ['cofetarie:gogoasa', 'decor:planta', ...(c.g >= 1 ? ['decor:baloane', 'cofetarie:inghetata'] : []), ...(c.g >= 2 ? ['cofetarie:ciocolata', 'decor:lumini'] : []), ...(c.g >= 3 ? ['tema:fructarie', 'decor:tablou'] : [])];
   run('INSERT INTO magazin (student_id, tema, lei, stele, deblocate, zi, clienti_n, corecti_n) VALUES (?, ?, ?, ?, ?, ?, ?, ?)',
-    c.id, 'cofetarie', c.int(40, 140), stele, JSON.stringify(deblocate), c.zi(1), c.int(6, 12), c.int(5, 10));
+    c.id, 'cofetarie', (c.int(40, 140), 0), stele, JSON.stringify(deblocate), c.zi(1), c.int(6, 12), c.int(5, 10));
 }
 
 // ---------------------------------------------------------------- 🏁 traseul săptămânii

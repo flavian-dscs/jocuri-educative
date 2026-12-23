@@ -226,7 +226,7 @@ const JOCURI = [
   ['culori-val5', 'culori', '🌷', 'Parcul înflorește', 'ai curățat 5 valuri într-o rundă', (id) => n('SELECT val_max AS n FROM culori_stare WHERE student_id = ?', id), 5],
   ['culori-parc', 'culori', '🌈', 'Parcul curat', 'ai curățat tot parcul, toate cele 10 valuri', (id) => n('SELECT val_max AS n FROM culori_stare WHERE student_id = ?', id), 10],
   ['culori-100', 'culori', '🧽', 'Marele curățător', 'ai stropit 100 de ținte în parc', (id) => n('SELECT curatate AS n FROM culori_stare WHERE student_id = ?', id), 100],
-  ['culori-cristal', 'culori', '💎', 'Primul cristal', 'ai răspuns bine în Laboratorul lui Labo', (id) => n('SELECT raspunsuri_bune AS n FROM culori_stare WHERE student_id = ?', id), 1],
+  ['culori-cristal', 'culori', '🧪', 'Primul experiment', 'ai răspuns bine în Laboratorul lui Labo', (id) => n('SELECT raspunsuri_bune AS n FROM culori_stare WHERE student_id = ?', id), 1],
   ['culori-savant', 'culori', '🧪', 'Micul savant', 'ai dat 50 de răspunsuri bune în Laborator', (id) => n('SELECT raspunsuri_bune AS n FROM culori_stare WHERE student_id = ?', id), 50],
   ['culori-arma', 'culori', '🎈', 'Stropitoare nouă', 'ai deblocat o stropitoare nouă', (id) => n("SELECT COUNT(*) AS n FROM culori_obiecte WHERE student_id = ? AND obiect LIKE 'arma:%'", id), 1],
   ['culori-abilitate', 'culori', '🛼', 'Abilitate nouă', 'ai deblocat o abilitate', (id) => n("SELECT COUNT(*) AS n FROM culori_obiecte WHERE student_id = ? AND obiect LIKE 'abilitate:%'", id), 1],

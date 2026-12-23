@@ -46,6 +46,7 @@ test('creșterea: fără apă nu crește; cu apă crește după timpul etapei; �
 test('serverul: plantăm, udăm cu răspunsuri, culegem, planta lunii, straturi noi, bănuți cu plafon', async () => {
   const { createApp, ensureSuperadmin } = require('../server/index');
   const K = require('../server/gradina');
+  const { run } = require('../server/db');
   ensureSuperadmin();
   const server = createApp().listen(0);
   await new Promise((r) => server.once('listening', r));
@@ -69,6 +70,7 @@ test('serverul: plantăm, udăm cu răspunsuri, culegem, planta lunii, straturi 
     assert.strictEqual(st.deschise, 4);
     assert.deepStrictEqual(st.straturi, []);
     const bani0 = st.coins;
+    assert.strictEqual(st.dar_azi, true, 'prima sămânță din zi e în dar');
 
     // ce nu se poate
     assert.strictEqual((await p('POST', `${u}/planteaza`, { loc: 0, planta: 'rosii' })).status, 400, 'roșiile nu se pun în decembrie');
@@ -76,6 +78,11 @@ test('serverul: plantăm, udăm cu răspunsuri, culegem, planta lunii, straturi 
     assert.strictEqual((await p('POST', `${u}/planteaza`, { loc: 0, planta: 'cactus' })).status, 400);
     assert.strictEqual((await p('POST', `${u}/planteaza`, { loc: 0, planta: 'crenguta-cires' })).status, 200);
     assert.strictEqual((await p('POST', `${u}/planteaza`, { loc: 0, planta: 'grau' })).status, 409, 'stratul e ocupat');
+    assert.strictEqual((await p('GET', u)).body.dar_azi, false);
+    // fără bănuți, a doua sămânță nu se poate cumpăra
+    run('UPDATE students SET coins = 0 WHERE id = ?', c.id);
+    assert.strictEqual((await p('POST', `${u}/planteaza`, { loc: 1, planta: 'ceapa-verde' })).status, 402);
+    run('UPDATE students SET coins = ? WHERE id = ?', bani0, c.id);
     assert.strictEqual((await p('POST', `${u}/intrebare`, { loc: 1 })).status, 404, 'stratul gol');
     assert.strictEqual((await p('POST', `${u}/culege`, { loc: 0, parte: 'floare' })).status, 409, 'nu e gata');
 
@@ -143,7 +150,7 @@ test('serverul: plantăm, udăm cu răspunsuri, culegem, planta lunii, straturi 
       st = r;
     }
     assert.strictEqual(st.bani_azi, 10);
-    assert.strictEqual(st.coins, bani0 + 10);
+    assert.strictEqual(st.coins, bani0 + 10 - 4 * K.PRET_SAMANTA, 'patru semințe cumpărate, prima a fost în dar');
 
     // scoatem o plantă
     await p('POST', `${u}/planteaza`, { loc: 2, planta: 'grau' });

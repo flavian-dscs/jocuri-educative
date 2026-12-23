@@ -382,6 +382,24 @@ export default [
     ],
   },
   {
+    id: 'elevi-banuti-acasa',
+    titlu: 'Ce le spun părinților despre 💰 bănuți în aplicația de acasă?',
+    roluri: ['profesor', 'director'],
+    pagini: [],
+    cuvinte: 'banuti moneda bani acasa aplicatia familiei recompense cumpara magazin cufar chei stele cristale lei gradina animalut seminte gustare',
+    pasi: [
+      'Acasă există o singură monedă: **💰 bănuții**. În bara de sus copilul vede un singur număr: câți bănuți are.',
+      'Bănuții se câștigă doar cu răspunsuri bune: după o lecție, în orice joc (1 bănuț la 2 răspunsuri bune), în Magazinul meu (un bănuț pentru fiecare client servit perfect), în Grădină, în Bătălia Culorilor (Laboratorul), la cărți, la sporturi, în atelierul de pictură. Fiecare joc are o limită pe zi.',
+      'Cu bănuții se cumpără orice, din orice joc: cuburi pentru insulă, haine în Garderobă, un ou nou sau o gustare pentru animăluț, semințe în Grădină, produse și decor în Magazinul meu, stropitori și costume în Bătălia Culorilor.',
+      '🔑 Cheile și ⭐ stelele nu sunt bani: arată cât a învățat copilul și nu se cheltuie. În Cufărul cu jocuri, la fiecare 3 chei strânse copilul mai alege un joc; cheile rămân ale lui.',
+    ],
+    note: [
+      'Cuburile se cumpără sau se sapă în Mină (cu răspunsuri bune); lecțiile nu mai dau cuburi separat.',
+      'Ce strânsese copilul înainte în alte monede a trecut în bănuți: cristalele din Bătălia Culorilor 1 la 1, iar leii din Magazinul meu 20 de lei = 1 bănuț. Nimic nu s-a pierdut.',
+      'În Grădină, prima sămânță din fiecare zi e în dar, ca un copil fără bănuți să poată planta. La Magazinul meu, leii rămân doar banii de la casă, cu care copilul socotește restul.',
+    ],
+  },
+  {
     id: 'elevi-link-parinti',
     titlu: 'Cum le dau părinților linkul către progresul copilului?',
     roluri: ['profesor', 'director'],

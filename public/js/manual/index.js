@@ -17,6 +17,7 @@ export const NOUTATI = [
   {
     versiune: 128,
     puncte: [
+      '💰 Acasă, **o singură monedă: bănuții**. Orice răspuns bun aduce bănuți (cu o limită pe zi), iar cu ei copilul cumpără orice: cuburi, haine, semințe în Grădină, o gustare pentru animăluț, produse în Magazinul meu, stropitori în Bătălia Culorilor. Cristalele și leii strânși au trecut în bănuți. 🔑 Cheile și ⭐ stelele arată progresul și nu se mai cheltuie: în Cufăr, la fiecare 3 chei copilul alege încă un joc.',
       '🌐 Acasă, părintele poate opri **jocul în direct cu prietenii** (camerele de joc împreună, duelul live, șahul live) din ⚙️ Setări.',
       '🇪🇸🇮🇹 Patru lecții animate noi cu Feni, la clasa I: **¡Hola!** și **Los colores** (spaniolă), **Ciao!** și **I colori** (italiană).',
       '📘 Manualul aplicației: toate paginile explicate pas cu pas, cu căutare. Butonul **„❔ Cum fac?”** de sus deschide articolele paginii pe care sunteți.',

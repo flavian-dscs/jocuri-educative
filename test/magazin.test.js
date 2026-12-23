@@ -1,5 +1,5 @@
 'use strict';
-// Magazinul meu: clienți, totalul comenzii, restul, câștiguri în lei de joc, deblocări, limite zilnice.
+// Magazinul meu: clienți, totalul comenzii, restul, bănuți pentru clienții serviți perfect, deblocări cu bănuți, limite zilnice.
 process.env.DB_FILE = ':memory:';
 process.env.LIMITA_ZILNICA = 'da'; // testele verifică și limita de timp (oprită în perioada de test)
 process.env.ADMIN_PASSWORD = 'parola-admin';
@@ -29,7 +29,8 @@ test('magazinul meu', async () => {
     const ana = (await p('POST', '/copii', { first_name: 'Ana', grade: 2, gender: 'F' })).body.copil;
     let d = (await p('GET', `/copii/${ana.id}/magazin`)).body;
     assert.equal(d.tema, 'cofetarie');
-    assert.equal(d.lei, 0);
+    const b0 = d.bani; // bănuții copilului (singura monedă)
+    assert.ok(Number.isInteger(b0));
     assert.equal(d.produse.filter((x) => x.deblocat).length, 3);
     assert.deepEqual(d.bancnote, M.BANCNOTE[2]);
     assert.equal((await p('POST', `/copii/${ana.id}/magazin/total`, { total: 100 })).status, 409, 'niciun client');
@@ -46,13 +47,13 @@ test('magazinul meu', async () => {
     let r = (await p('POST', `/copii/${ana.id}/magazin/raspuns`, { rest: c.plata - total })).body;
     assert.equal(r.corect_total, true);
     assert.equal(r.corect_rest, true);
-    assert.equal(r.castig, Math.round(total / 100));
-    assert.equal(r.lei, r.castig);
+    assert.equal(r.banuti, 1, 'un bănuț pentru clientul servit perfect');
+    assert.equal(r.bani, b0 + 1);
     assert.equal(r.stele, 1);
     assert.equal(r.clienti.azi, 1);
     assert.equal((await p('POST', `/copii/${ana.id}/magazin/raspuns`, { rest: 0 })).status, 409, 'clientul a plecat');
 
-    // totalul greșit: a doua încercare nu schimbă verdictul, câștigul e pe jumătate
+    // totalul greșit: a doua încercare nu schimbă verdictul și nu primește bănuț
     c = (await p('POST', `/copii/${ana.id}/magazin/client`, {})).body;
     const tot2 = c.comanda.reduce((a, x) => a + x.pret * x.cant, 0);
     t = (await p('POST', `/copii/${ana.id}/magazin/total`, { total: tot2 + 1 })).body;
@@ -61,10 +62,10 @@ test('magazinul meu', async () => {
     assert.equal((await p('POST', `/copii/${ana.id}/magazin/total`, { total: tot2 })).body.corect, false);
     r = (await p('POST', `/copii/${ana.id}/magazin/raspuns`, { rest: c.plata - tot2 })).body;
     assert.equal(r.corect_total, false);
-    assert.equal(r.castig, Math.round(tot2 / 200));
+    assert.equal(r.banuti, 0);
     assert.equal(r.stele, 1);
 
-    // bănuți la fiecare 5 clienți perfecți
+    // câte un bănuț pentru fiecare client perfect
     const coins0 = one('SELECT coins FROM students WHERE id = ?', ana.id).coins;
     let banuti = 0;
     for (let k = 0; k < 4; k++) {
@@ -73,28 +74,35 @@ test('magazinul meu', async () => {
       await p('POST', `/copii/${ana.id}/magazin/total`, { total: tt });
       banuti += (await p('POST', `/copii/${ana.id}/magazin/raspuns`, { rest: c.plata - tt })).body.banuti;
     }
-    assert.equal(banuti, 1);
-    assert.equal(one('SELECT coins FROM students WHERE id = ?', ana.id).coins, coins0 + 1);
+    assert.equal(banuti, 4);
+    assert.equal(one('SELECT coins FROM students WHERE id = ?', ana.id).coins, coins0 + 4);
 
-    // cumpărături cu lei de joc
-    run('UPDATE magazin SET lei = 100 WHERE student_id = ?', ana.id);
+    // cumpărături cu bănuți
+    run('UPDATE students SET coins = 5 WHERE id = ?', ana.id);
     assert.equal((await p('POST', `/copii/${ana.id}/magazin/cumpara`, { tip: 'produs', id: 'inghetata' })).status, 400, 'nu ajung banii');
     assert.equal((await p('POST', `/copii/${ana.id}/magazin/cumpara`, { tip: 'produs', id: 'gogoasa' })).status, 200);
     d = (await p('GET', `/copii/${ana.id}/magazin`)).body;
-    assert.equal(d.lei, 40);
+    assert.equal(d.bani, 2);
     assert.equal(d.produse.find((x) => x.id === 'gogoasa').deblocat, true);
     assert.equal((await p('POST', `/copii/${ana.id}/magazin/cumpara`, { tip: 'decor', id: 'planta' })).status, 200);
     assert.equal((await p('POST', `/copii/${ana.id}/magazin/cumpara`, { tip: 'tema', id: 'jucarii' })).status, 403, 'jucăriile sunt Premium');
     assert.equal((await p('POST', `/copii/${ana.id}/magazin/tema`, { id: 'fructarie' })).status, 403, 'fructăria nu e deschisă');
-    run('UPDATE magazin SET lei = 900 WHERE student_id = ?', ana.id);
+    run('UPDATE students SET coins = 50 WHERE id = ?', ana.id);
     assert.equal((await p('POST', `/copii/${ana.id}/magazin/cumpara`, { tip: 'tema', id: 'fructarie' })).status, 200);
     d = (await p('GET', `/copii/${ana.id}/magazin`)).body;
     assert.equal(d.tema, 'fructarie');
-    assert.equal(d.lei, 100);
+    assert.equal(d.bani, 10);
     assert.equal(d.decor.find((x) => x.id === 'planta').are, true);
     assert.equal((await p('POST', `/copii/${ana.id}/magazin/tema`, { id: 'cofetarie' })).status, 200);
     d = (await p('GET', `/copii/${ana.id}/magazin`)).body;
     assert.equal(d.produse.find((x) => x.id === 'gogoasa').deblocat, true, 'produsele deblocate rămân');
+
+    // o singură monedă: leii strânși înainte de v128 devin bănuți (20 lei = 1 bănuț, rotunjit în sus), o singură dată
+    run('UPDATE magazin SET lei = 41 WHERE student_id = ?', ana.id);
+    M.mutaLei();
+    M.mutaLei();
+    assert.equal(one('SELECT coins FROM students WHERE id = ?', ana.id).coins, 10 + 3);
+    assert.equal(one('SELECT lei FROM magazin WHERE student_id = ?', ana.id).lei, 0);
 
     // limita de clienți pe zi
     run('UPDATE magazin SET clienti_n = ? WHERE student_id = ?', M.CLIENTI_ZI.gratuit, ana.id);

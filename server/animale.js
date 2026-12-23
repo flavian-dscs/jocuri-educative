@@ -3,8 +3,9 @@
 // dintre cele pe care nu le are încă (fără noroc). Cele 3 animăluțe speciale se deblochează precis:
 // după 10, 20 și 30 de lecții terminate.
 // Animăluțul crește când copilul îl „hrănește” răspunzând corect la întrebări (verificate pe server)
-// și evoluează în 3 etape. Animăluțul ales îl însoțește pe insulă și pe traseu.
-const { one, all, run } = require('./db');
+// și evoluează în 3 etape. Cu 💰 bănuți (singura monedă a copilului) îi poate cumpăra și o gustare: câteva pe zi,
+// ca animăluțul să crească mai ales din răspunsuri. Animăluțul ales îl însoțește pe insulă și pe traseu.
+const { one, all, run, db } = require('./db');
 const { HttpError } = require('./auth');
 const F = require('./familie');
 
@@ -34,6 +35,21 @@ const OU = { gratuit: 3, premium: 2 }; // câte lecții noi clocesc un ou
 const PRET_OU = 30; // bănuți
 const HRANA_ZI = { gratuit: 10, premium: 40 };
 const MAX_ANIMALE = 40;
+// gustările cumpărate cu bănuți: [id, emoji, nume, preț în bănuți, puncte de creștere]
+const GUSTARI = [
+  ['mar', '🍎', 'Un măr', 2, 10],
+  ['morcov', '🥕', 'Un morcov', 3, 15],
+  ['biscuit', '🍪', 'Un biscuit', 5, 25],
+  ['briosa', '🧁', 'O brioșă', 8, 40],
+].map(([id, emoji, nume, pret, xp]) => ({ id, emoji, nume, pret, xp }));
+const GUSTARI_ZI = 3;
+db.exec(`CREATE TABLE IF NOT EXISTS animale_gustari (
+  student_id INTEGER NOT NULL REFERENCES students(id) ON DELETE CASCADE,
+  zi         TEXT NOT NULL,
+  n          INTEGER NOT NULL DEFAULT 0,
+  PRIMARY KEY (student_id, zi)
+)`);
+const gustariAzi = (s) => one('SELECT n FROM animale_gustari WHERE student_id = ? AND zi = ?', s.id, F.ziRo())?.n || 0;
 
 const etapa = (xp) => (xp >= PRAG[2] ? 3 : xp >= PRAG[1] ? 2 : 1);
 const necesar = (s) => (F.premiumCopil(s.id) ? OU.premium : OU.gratuit);
@@ -83,6 +99,7 @@ function pentruCopil(s) {
     bani: x.coins,
     premium,
     hrana: { azi: hranaAzi(x), max: premium ? HRANA_ZI.premium : HRANA_ZI.gratuit, corect: XP_CORECT },
+    gustari: { lista: GUSTARI, azi: gustariAzi(s), max: GUSTARI_ZI },
     animale,
     lectii,
     // toate animăluțele se văd de la început (copilul alege ce clocește); cele speciale au pragul lor de lecții
@@ -100,7 +117,7 @@ function clocire(s, { cumpara = false, specie = null } = {}) {
   if (one('SELECT COUNT(*) AS n FROM animale WHERE student_id = ?', s.id).n >= MAX_ANIMALE) throw new HttpError(400, 'Ai deja foarte multe animăluțe! 🐾');
   if (cumpara) {
     const u = run('UPDATE students SET coins = coins - ? WHERE id = ? AND coins >= ?', PRET_OU, s.id, PRET_OU);
-    if (!u.changes) throw new HttpError(400, `Un ou costă ${PRET_OU} bănuți, iar tu ai ${x.coins}. 🪙`);
+    if (!u.changes) throw new HttpError(400, `Un ou costă ${PRET_OU} bănuți, iar tu ai ${x.coins}. 💰`);
   } else {
     if (x.ou_caldura < necesar(s)) throw new HttpError(409, `Oul mai are nevoie de ${necesar(s) - x.ou_caldura} lecții noi ca să se clocească. 🥚`);
     run('UPDATE students SET ou_caldura = ou_caldura - ? WHERE id = ?', necesar(s), s.id);
@@ -158,4 +175,20 @@ function raspunde(s, aid, ales) {
   return { corect, corectIndex: p.q.corect, animal: dupa, evoluat: dupa.etapa > inainte, hrana: { azi: n, max: F.premiumCopil(s.id) ? HRANA_ZI.premium : HRANA_ZI.gratuit } };
 }
 
-module.exports = { SPECII, PRAG, XP_MAX, XP_CORECT, OU, PRET_OU, HRANA_ZI, etapa, companion, caldura, lectiiTerminate, disponibile, pentruCopil, clocire, alege, intrebare, raspunde, _asteapta: asteapta };
+/** O gustare cumpărată cu bănuți: crește animăluțul, cel mult GUSTARI_ZI pe zi. */
+function gustare(s, aid, id) {
+  const a = animalul(s, aid);
+  const g = GUSTARI.find((x) => x.id === id);
+  if (!g) throw new HttpError(404, 'Gustarea nu există.');
+  if (a.xp >= XP_MAX) throw new HttpError(409, 'Animăluțul a crescut la maximum! 🏆');
+  if (gustariAzi(s) >= GUSTARI_ZI) throw new HttpError(429, `Azi a primit deja ${GUSTARI_ZI} gustări. Mâine mai poți! Până atunci, hrănește-l cu răspunsuri bune. 🍎`);
+  const u = run('UPDATE students SET coins = coins - ? WHERE id = ? AND coins >= ?', g.pret, s.id, g.pret);
+  if (!u.changes) throw new HttpError(402, `${g.nume} costă ${g.pret} bănuți, iar tu ai ${elev(s).coins}. 💰`);
+  run('INSERT INTO animale_gustari (student_id, zi, n) VALUES (?, ?, 1) ON CONFLICT (student_id, zi) DO UPDATE SET n = n + 1', s.id, F.ziRo());
+  const inainte = etapa(a.xp);
+  run('UPDATE animale SET xp = MIN(?, xp + ?) WHERE id = ?', XP_MAX, g.xp, a.id);
+  const dupa = out(one('SELECT * FROM animale WHERE id = ?', a.id), elev(s).animal_ales);
+  return { gustare: g, animal: dupa, evoluat: dupa.etapa > inainte, bani: elev(s).coins, gustari: { azi: gustariAzi(s), max: GUSTARI_ZI } };
+}
+
+module.exports = { GUSTARI, GUSTARI_ZI, gustare, SPECII, PRAG, XP_MAX, XP_CORECT, OU, PRET_OU, HRANA_ZI, etapa, companion, caldura, lectiiTerminate, disponibile, pentruCopil, clocire, alege, intrebare, raspunde, _asteapta: asteapta };

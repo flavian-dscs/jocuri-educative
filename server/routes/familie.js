@@ -843,7 +843,7 @@ router.get('/copii/:id/joc-acasa', (req, res) => {
   if (ramas === 0) throw new HttpError(429, 'Timpul de azi s-a terminat.');
   res.json({ ...D.deAcasa(s, String(req.query.domeniu || 'auto'), Number(req.query.n) || 10), ramas });
 });
-// „Din lecția de azi”: lecția aleasă pentru jocuri și comoara ei (cuburi pentru insulă)
+// „Din lecția de azi”: lecția aleasă pentru jocuri și comoara ei (bănuți)
 const LJ = require('../lectie-joc');
 router.get('/copii/:id/lectie-joc', (req, res) => res.json(LJ.stare(copilul(req))));
 router.post('/copii/:id/lectie-joc', async (req, res) => res.json(await LJ.alege(copilul(req), req.body?.lectie, req.body?.nivel)));
@@ -1163,6 +1163,7 @@ router.get('/copii/:id/animale/:aid/intrebare', (req, res) => {
   res.json(An.intrebare(s, req.params.aid));
 });
 router.post('/copii/:id/animale/:aid/raspuns', (req, res) => res.json(An.raspunde(copilul(req), req.params.aid, req.body?.ales)));
+router.post('/copii/:id/animale/:aid/gustare', (req, res) => res.json(An.gustare(copilul(req), req.params.aid, String(req.body?.gustare || ''))));
 
 // ---------- Magazinul meu ----------
 const Mg = require('../magazin');

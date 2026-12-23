@@ -4033,7 +4033,8 @@ function joacaKooliFinal(c, niv, scor, d, cursa = false) {
 
 // =================================================================== 🗝️ Cufărul cu jocuri
 // Jocurile se deschid treptat: câteva de la început, altele se descoperă după lecții, iar pe altele
-// copilul le alege cu 🔑 chei (o cheie pe lecție). Starea vine de la server (/cufar) la fiecare intrare acasă.
+// copilul le alege cu 🔑 chei (o cheie pe lecție; la fiecare 3 chei strânse mai alege un joc). Cheile sunt progres:
+// nu se cheltuie, doar cresc. Starea vine de la server (/cufar) la fiecare intrare acasă.
 const cufar = {}; // copil → starea cufărului
 let cufarCurent = null; // al copilului care se joacă acum
 const cufarLaOra = {}; // când a venit ultima dată de la server
@@ -4062,7 +4063,7 @@ function butonCufar(c) {
   const inchise = cf.jocuri.filter((j) => !j.deschis).length;
   if (!inchise) return null;
   return card(h('button', { class: 'f-cufar-intrare', onclick: () => cufarEcran(c) }, h('span', { class: 'ic' }, '🗝️'),
-    h('div', {}, h('b', {}, `Încă ${inchise} jocuri te așteaptă în cufăr`), h('small', {}, cf.chei.ramase >= cf.chei.cost ? `Ai ${cf.chei.ramase} chei: deschide unul acum!` : 'Le descoperi învățând: fiecare lecție îți dă o cheie 🔑'))));
+    h('div', {}, h('b', {}, `Încă ${inchise} jocuri te așteaptă în cufăr`), h('small', {}, cf.chei.de_ales ? 'Poți alege un joc nou acum! 🔑' : 'Le descoperi învățând: fiecare lecție îți dă o cheie 🔑'))));
 }
 const deschideJocCufar = (c, j) => {
   if (j.fel === 'clasa') return catalogJocuri(null, { toate: true }).then((l) => {
@@ -4088,12 +4089,12 @@ async function cufarEcran(c, deschisAcum = null) {
       mesaj.replaceChildren(h('div', { class: 'f-ok galben' }, e.message));
     }
   };
-  const poate = cf.chei.ramase >= cf.chei.cost;
+  const poate = cf.chei.de_ales > 0;
   const placa = (j) => {
     if (j.deschis) return h('button', { class: `f-cufar-joc deschis ${j.id === deschisAcum ? 'abia' : ''}`, onclick: () => deschideJocCufar(c, j) }, h('span', { class: 'ic' }, j.icon), h('b', {}, j.titlu), h('small', {}, '▶ Joacă'));
     if (j.cum === 'chei')
-      return h('button', { class: `f-cufar-joc chei ${poate ? 'poate' : ''}`, onclick: () => (poate ? deschide(j) : mesaj.replaceChildren(h('div', { class: 'f-ok galben' }, `Îți trebuie ${cf.chei.cost} chei 🔑. Fiecare lecție terminată îți dă una!`))) },
-        h('span', { class: 'ic' }, j.icon), h('b', {}, j.titlu), h('small', {}, poate ? `🔑 ${j.cost}: deschide!` : `🔒 ${j.cost} chei`));
+      return h('button', { class: `f-cufar-joc chei ${poate ? 'poate' : ''}`, onclick: () => (poate ? deschide(j) : mesaj.replaceChildren(h('div', { class: 'f-ok galben' }, `Următorul joc se deschide la ${cf.chei.urmatorul_la} chei 🔑. Fiecare lecție terminată îți dă una!`))) },
+        h('span', { class: 'ic' }, j.icon), h('b', {}, j.titlu), h('small', {}, poate ? '🔑 Deschide-l!' : `🔒 la ${cf.chei.urmatorul_la} chei`));
     return h('div', { class: 'f-cufar-joc ascuns' }, h('span', { class: 'ic' }, '❓'), h('b', {}, 'Joc secret'), h('small', {}, `după ${j.prag} lecții`));
   };
   const deschise = cf.jocuri.filter((j) => j.deschis);
@@ -4104,10 +4105,10 @@ async function cufarEcran(c, deschisAcum = null) {
     h('div', { class: 'f-bara' }, h('button', { class: 'btn-mic', title: 'Înapoi', onclick: () => acasa(c) }, '←'), h('div', { class: 'nume' }, '🗝️ Cufărul cu jocuri', h('small', {}, `${deschise.length} din ${cf.jocuri.length} jocuri deschise`))),
     card(h('div', { class: 'f-cufar-cap' },
       h('div', { class: `f-cufar-mare ${deschisAcum ? 'deschis' : ''}` }, deschisAcum ? '🎁' : '🧰'),
-      h('div', {}, h('div', { class: 'f-cufar-chei' }, `🔑 × ${cf.chei.ramase}`), h('small', {}, `Ai terminat ${cf.lectii} ${cf.lectii === 1 ? 'lecție' : 'lecții'}. Fiecare lecție îți dă o cheie, o medalie la Marea provocare îți dă două, iar testul unității cu Bine sau Foarte bine îți dă una sau două.`))),
+      h('div', {}, h('div', { class: 'f-cufar-chei' }, `🔑 × ${cf.chei.castigate}`), h('small', {}, `Ai terminat ${cf.lectii} ${cf.lectii === 1 ? 'lecție' : 'lecții'}. Fiecare lecție îți dă o cheie, o medalie la Marea provocare îți dă două, iar testul unității cu Bine sau Foarte bine îți dă una sau două. Cheile rămân ale tale: nu se cheltuie.`))),
       urm ? h('div', { class: 'f-cufar-urm' }, h('div', {}, `❓ Următorul joc secret apare după încă ${urm.lipsa} ${urm.lipsa === 1 ? 'lecție' : 'lecții'}`), h('div', { class: 'f-cufar-bara' }, h('span', { style: { width: `${Math.round(((urm.prag - urm.lipsa) / urm.prag) * 100)}%` } }))) : null,
       mesaj),
-    cuChei.length ? card(h('h2', {}, '🔑 Alege tu ce deschizi'), h('p', { class: 'f-mic' }, `Fiecare costă ${cf.chei.cost} chei.`), h('div', { class: 'f-cufar-grila' }, cuChei.map(placa))) : null,
+    cuChei.length ? card(h('h2', {}, '🔑 Alege tu ce deschizi'), h('p', { class: 'f-mic' }, cf.chei.de_ales ? `Poți alege ${cf.chei.de_ales === 1 ? 'un joc' : `${cf.chei.de_ales} jocuri`} acum. La fiecare ${cf.chei.cost} chei strânse, mai alegi unul.` : `La fiecare ${cf.chei.cost} chei strânse, mai alegi un joc. Următorul: la ${cf.chei.urmatorul_la} chei.`), h('div', { class: 'f-cufar-grila' }, cuChei.map(placa))) : null,
     secrete.length ? card(h('h2', {}, '❓ Jocuri secrete'), h('p', { class: 'f-mic' }, 'Se deschid singure când termini lecțiile. Ce o fi?'), h('div', { class: 'f-cufar-grila' }, secrete.map(placa))) : null,
     card(h('h2', {}, '✅ Jocurile tale'), h('div', { class: 'f-cufar-grila' }, deschise.map(placa))),
   );
@@ -4206,8 +4207,8 @@ function jocuriCard(c) {
     daca('magazin', h('button', { class: 'f-joc magazin', onclick: () => magazinEcran(c) }, h('span', { class: 'ic' }, '🏪'), h('b', {}, 'Magazinul meu'), h('small', {}, 'Vinde și dă restul'))),
     h('button', { class: 'f-joc garderoba', onclick: () => garderoba(c) }, h('span', { class: 'ic' }, '👕'), h('b', {}, 'Garderoba'), h('small', {}, 'Îmbracă-ți personajul')),
     cf && !cf.toate ? h('button', { class: 'f-joc cufar', onclick: () => cufarEcran(c) }, h('span', { class: 'ic' }, '🗝️'), h('b', {}, 'Cufărul cu jocuri'),
-      h('small', {}, cf.chei.ramase >= cf.chei.cost ? `Ai ${cf.chei.ramase} 🔑: alege un joc!` : `${cf.jocuri.filter((j) => !j.deschis).length} jocuri de descoperit`),
-      cf.chei.ramase >= cf.chei.cost ? h('b', { class: 'f-nr' }, '!') : null) : null);
+      h('small', {}, cf.chei.de_ales ? '🔑 Alege un joc nou!' : `${cf.jocuri.filter((j) => !j.deschis).length} jocuri de descoperit`),
+      cf.chei.de_ales ? h('b', { class: 'f-nr' }, '!') : null) : null);
 }
 
 // =================================================================== albumul cu abțibilduri
@@ -4406,7 +4407,8 @@ async function animalEcran(c, a, d) {
   const mare = h('div', { class: 'f-animal-scena' }, animalEl(a, true));
   const info = h('div', {});
   const ceas = cronometruJoc(c, d.ramas, () => gataPeAzi(c));
-  const deseneazaInfo = () => info.replaceChildren(
+  const baniPill = h('span', { class: 'f-pill bani' }, `💰 ${d.bani}`);
+  const deseneazaInfo = () => (baniPill.textContent = `💰 ${d.bani}`, info.replaceChildren(
     h('div', { class: 'f-raritate' }, RAR[a.raritate]),
     h('h1', {}, a.nume),
     h('div', { class: 'f-centru' }, stele(a.etapa), a.etapa < 3 ? ` · următoarea etapă la ${a.urmatoarea} puncte de creștere` : ' · etapa maximă!'),
@@ -4420,7 +4422,36 @@ async function animalEcran(c, a, d) {
         a.ales = true;
         deseneazaInfo();
       } }, '🤝 Ia-l cu tine')),
-    h('p', { class: 'f-mic f-centru' }, 'Animăluțul ales te însoțește pe insulă și pe traseu.'));
+    h('p', { class: 'f-mic f-centru' }, 'Animăluțul ales te însoțește pe insulă și pe traseu.'),
+    gustari()));
+  // 🛍️ gustări cumpărate cu bănuți (câteva pe zi; animăluțul crește mai ales din răspunsuri)
+  function gustari() {
+    const g = d.gustari;
+    if (!g || (a.etapa === 3 && a.xp >= a.urmatoarea)) return null; // a crescut la maximum
+    const plin = g.azi >= g.max;
+    return h('div', { class: 'f-gustari' },
+      h('h3', {}, `🛍️ Cumpără-i o gustare · ${g.azi}/${g.max} azi`),
+      h('div', { class: 'f-rand-btn' }, g.lista.map((x) => h('button', { class: 'f-btn alb', disabled: plin || d.bani < x.pret, title: `${x.nume}: +${x.xp} puncte de creștere`, onclick: async (e) => {
+        e.currentTarget.disabled = true;
+        let r;
+        try {
+          r = await api(`/copii/${c.id}/animale/${a.id}/gustare`, { gustare: x.id });
+        } catch (err) {
+          return zona.replaceChildren(eroare(err.message));
+        }
+        Object.assign(a, r.animal);
+        d.bani = r.bani;
+        d.gustari = { ...d.gustari, ...r.gustari };
+        window.Joc?.sunet?.ok?.();
+        mare.replaceChildren(animalEl(a, true), h('span', { class: 'f-hrana-plus' }, `${x.emoji} +${x.xp} 😋`));
+        deseneazaInfo();
+        if (r.evoluat) {
+          const strat = h('div', { class: 'f-clocire' }, h('div', { class: 'f-clocire-card' }, h('div', { class: 'f-raritate' }, '✨ A EVOLUAT! ✨'), animalEl(a, true), h('h2', {}, `${a.nume} a crescut!`), h('p', { class: 'f-sub' }, stele(a.etapa)), h('button', { class: 'btn-mare', onclick: () => strat.remove() }, 'Uau! 🎉')));
+          document.body.append(strat);
+        }
+      } }, `${x.emoji} 💰 ${x.pret}`))),
+      h('p', { class: 'f-mic f-centru' }, plin ? 'Destule gustări pe azi! Mâine mai poți. Până atunci, hrănește-l cu răspunsuri bune. 🍎' : `Ai 💰 ${d.bani}. Cu cât răspunzi mai bine, cu atât strângi mai mulți bănuți.`));
+  }
   async function hraneste() {
     let q;
     try {
@@ -4450,7 +4481,7 @@ async function animalEcran(c, a, d) {
   }
   deseneazaInfo();
   pagina(
-    h('div', { class: 'f-bara' }, h('button', { class: 'btn-mic', onclick: () => animaleEcran(c) }, '←'), h('div', { class: 'nume' }, a.nume, h('small', {}, RAR[a.raritate])), h('div', { class: 'dreapta' }, ceas.pill)),
+    h('div', { class: 'f-bara' }, h('button', { class: 'btn-mic', onclick: () => animaleEcran(c) }, '←'), h('div', { class: 'nume' }, a.nume, h('small', {}, RAR[a.raritate])), h('div', { class: 'dreapta' }, ceas.pill, baniPill)),
     card(mare, info),
     zona);
 }
@@ -5725,7 +5756,7 @@ async function magazinEcran(c, tab = 'vanzare') {
   if (d.ramas === 0) return gataPeAzi(c);
   const T = d.teme.find((t) => t.id === d.tema);
   const ceas = cronometruJoc(c, d.ramas, () => gataPeAzi(c));
-  const banii = h('span', { class: 'f-pill bani' }, `💵 ${d.lei} lei`);
+  const banii = h('span', { class: 'f-pill bani' }, `💰 ${d.bani}`);
   const clientEl = h('div', { class: 'f-mag-client' });
   const scena = h('div', { class: `f-mag-scena ${d.tema}` },
     h('div', { class: 'f-mag-copertina' }),
@@ -5749,7 +5780,7 @@ async function magazinEcran(c, tab = 'vanzare') {
 
   function asteapta() {
     clientEl.replaceChildren();
-    zona.replaceChildren(h('div', { class: 'f-intro' }, h('p', { class: 'f-sub' }, 'Clienții plătesc, iar tu calculezi cât costă și dai restul corect. Cu banii câștigați deblochezi produse noi și decor! 💵'), h('div', { class: 'f-rand-btn' }, h('button', { class: 'btn-mare', onclick: urmatorul }, '🔔 Deschide ușa'))));
+    zona.replaceChildren(h('div', { class: 'f-intro' }, h('p', { class: 'f-sub' }, 'Clienții plătesc, iar tu calculezi cât costă și dai restul corect. Fiecare client servit perfect îți aduce un bănuț 💰, cu care deblochezi produse noi și decor!'), h('div', { class: 'f-rand-btn' }, h('button', { class: 'btn-mare', onclick: urmatorul }, '🔔 Deschide ușa'))));
   }
   async function urmatorul() {
     let x;
@@ -5765,7 +5796,7 @@ async function magazinEcran(c, tab = 'vanzare') {
     if (x.intrebare) return clientCurios(x);
     comandaClient(x);
   }
-  // după o lecție: clientul întreabă întâi ceva din lecție (bacșiș și cuburi pentru insulă)
+  // după o lecție: clientul întreabă întâi ceva din lecție (comoara lecției: bănuți)
   function clientCurios(x) {
     const q = x.intrebare;
     clientEl.replaceChildren(h('div', { class: 'f-mag-om intra' }, x.client.emoji), h('div', { class: 'f-mag-bula' }, h('b', {}, `${x.client.nume}: `), 'Bună ziua! Înainte să cumpăr, am o întrebare din lecția ta! 🤔'));
@@ -5780,11 +5811,11 @@ async function magazinEcran(c, tab = 'vanzare') {
       variante[r.corectIndex].classList.add('bine');
       if (!r.corect) variante[k].classList.add('rau');
       window.Joc?.sunet?.[r.corect ? 'ok' : 'gresit']?.();
-      if (r.corect) (d.lei = r.lei), (banii.textContent = `💵 ${r.lei} lei`);
+      if (r.corect) (d.bani = r.bani), (banii.textContent = `💰 ${r.bani}`);
       clientEl.querySelector('.f-mag-bula').replaceChildren(h('b', {}, `${x.client.nume}: `), r.corect ? 'Corect! Ce bine că știi! 😄' : 'Aha, acum am aflat răspunsul corect! 🙂');
       zona.firstChild.append(h('div', { class: `lume-rezultat ${r.corect ? 'bine' : 'rau'}` },
         h('b', {}, r.corect ? 'Bravo! 👏' : 'Nu e corect, dar data viitoare știi! 💪'),
-        r.corect ? h('div', { class: 'f-recompensa' }, h('span', {}, `💵 +${r.bacsis} lei bacșiș`), r.comoara?.banuti ? h('span', {}, `💰 +${r.comoara.banuti} ${r.comoara.banuti === 1 ? 'bănuț' : 'bănuți'}`) : null) : null,
+        r.corect && r.comoara?.banuti ? h('div', { class: 'f-recompensa' }, h('span', {}, `💰 +${r.comoara.banuti} ${r.comoara.banuti === 1 ? 'bănuț' : 'bănuți'}`)) : null,
         h('div', { class: 'f-rand-btn' }, h('button', { class: 'btn-mare', onclick: () => comandaClient(x) }, '🛒 Acum comanda'))));
     } }, t));
     zona.replaceChildren(h('div', { class: 'lume-mina' },
@@ -5829,15 +5860,15 @@ async function magazinEcran(c, tab = 'vanzare') {
       h('div', { class: 'f-rand-btn' }, h('button', { class: 'btn-mare', onclick: async (e) => {
         e.currentTarget.disabled = true;
         const r = await api(`/copii/${c.id}/magazin/raspuns`, { rest: tava.reduce((a, b) => a + b, 0) });
-        d.lei = r.lei;
-        banii.textContent = `💵 ${r.lei} lei`;
+        d.bani = r.bani;
+        banii.textContent = `💰 ${r.bani}`;
         const fericit = r.corect_total && r.corect_rest;
         clientEl.querySelector('.f-mag-om').textContent = fericit ? '😄' : r.corect_rest ? '🙂' : '😕';
         clientEl.querySelector('.f-mag-bula').replaceChildren(fericit ? 'Mulțumesc! Revin cu drag! 💛' : r.corect_rest ? 'Mulțumesc!' : `Hm, restul trebuia să fie ${sumaLei(r.rest)}.`);
         zona.replaceChildren(h('div', { class: `lume-rezultat ${r.corect_rest ? 'bine' : 'rau'}` },
           h('span', { class: 'mare' }, fericit ? '🤩' : r.corect_rest ? '🙂' : '🤔'),
           h('b', {}, r.corect_rest ? `Rest corect: ${sumaLei(r.rest)}!` : `Restul corect era ${sumaLei(r.rest)}: ${sumaLei(r.plata)} − ${sumaLei(r.total)} = ${sumaLei(r.rest)}.`),
-          r.castig ? h('div', { class: 'f-recompensa' }, h('span', {}, `💵 +${r.castig} lei`), r.banuti ? h('span', {}, `💰 +${r.banuti} bănuț`) : null) : null,
+          r.banuti ? h('div', { class: 'f-recompensa' }, h('span', {}, '💰 +1 bănuț')) : fericit && r.banuti_azi >= r.banuti_max ? h('p', { class: 'f-mic f-centru' }, `Azi ai strâns toți cei ${r.banuti_max} bănuți din magazin. Clienții tot se bucură de tine! 😄`) : null,
           h('div', { class: 'f-rand-btn' }, h('button', { class: 'btn-mare', onclick: urmatorul }, '🔔 Următorul client'))));
       } }, '✔ Dă restul'))));
     deseneaza();
@@ -5854,14 +5885,14 @@ async function magazinEcran(c, tab = 'vanzare') {
     const rand = (em, nume, sub, actiune) => h('div', { class: 'f-mag-rand' }, h('span', { class: 'em' }, em), h('div', {}, h('b', {}, nume), h('div', { class: 'f-mic' }, sub)), actiune);
     zona.replaceChildren(
       h('h3', {}, `🛍️ Produse noi pentru ${T.nume.toLowerCase()}`),
-      ...d.produse.map((p) => rand(p.emoji, p.nume, `se vinde cu ${sumaLei(p.pret)}`, p.deblocat ? h('span', { class: 'f-pill' }, '✓ pe raft') : h('button', { class: 'f-btn', disabled: d.lei < p.cost, onclick: () => cumpara('produs', p.id) }, `💵 ${p.cost} lei`))),
-      h('h3', {}, '🎨 Decor (clienții lasă bacșiș!)'),
-      ...d.decor.map((x) => rand(x.emoji, x.nume, '+5% bacșiș la clienții mulțumiți', x.are ? h('span', { class: 'f-pill' }, '✓ al tău') : h('button', { class: 'f-btn', disabled: d.lei < x.cost, onclick: () => cumpara('decor', x.id) }, `💵 ${x.cost} lei`))),
+      ...d.produse.map((p) => rand(p.emoji, p.nume, `se vinde cu ${sumaLei(p.pret)}`, p.deblocat ? h('span', { class: 'f-pill' }, '✓ pe raft') : h('button', { class: 'f-btn', disabled: d.bani < p.cost, onclick: () => cumpara('produs', p.id) }, `💰 ${p.cost}`))),
+      h('h3', {}, '🎨 Decor'),
+      ...d.decor.map((x) => rand(x.emoji, x.nume, 'face magazinul mai frumos', x.are ? h('span', { class: 'f-pill' }, '✓ al tău') : h('button', { class: 'f-btn', disabled: d.bani < x.cost, onclick: () => cumpara('decor', x.id) }, `💰 ${x.cost}`))),
       h('h3', {}, '🏪 Magazinele tale'),
-      ...d.teme.map((t) => rand(t.icon, t.nume, t.id === d.tema ? 'deschis acum' : t.deblocat ? 'poți să-l deschizi' : t.premium && !d.premium ? 'doar cu Premium ⭐' : `costă ${t.cost} lei`,
+      ...d.teme.map((t) => rand(t.icon, t.nume, t.id === d.tema ? 'deschis acum' : t.deblocat ? 'poți să-l deschizi' : t.premium && !d.premium ? 'doar cu Premium ⭐' : `costă ${t.cost} bănuți`,
         t.id === d.tema ? h('span', { class: 'f-pill' }, '✓ acum')
           : t.deblocat ? h('button', { class: 'f-btn alb', onclick: async () => (await api(`/copii/${c.id}/magazin/tema`, { id: t.id }), magazinEcran(c, 'imbunatatiri')) }, 'Deschide')
-            : h('button', { class: 'f-btn', disabled: d.lei < t.cost || (t.premium && !d.premium), onclick: () => cumpara('tema', t.id) }, `💵 ${t.cost} lei`))));
+            : h('button', { class: 'f-btn', disabled: d.bani < t.cost || (t.premium && !d.premium), onclick: () => cumpara('tema', t.id) }, `💰 ${t.cost}`))));
   }
 }
 

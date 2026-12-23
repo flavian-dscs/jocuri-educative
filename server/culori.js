@@ -3,8 +3,9 @@
 // noroi, monștrii din baloane, roboțeii și extratereștrii pufoși; stropiți, ei se spală și pleacă fericiți.
 //  - Joaca liberă: valuri tot mai mari; runda aduce steluțe (după valurile curățate) și abțibilduri;
 //  - Laboratorul lui Labo: seturi de 5 întrebări din toate materiile clasei copilului; fiecare răspuns bun aduce
-//    un cristal (cel mult CRISTALE_PE_ZI pe zi). Răspunsurile corecte stau doar pe server.
-//  - Cu cristalele se deblochează, pentru totdeauna, stropitori și abilități (public/js/culori-date.mjs).
+//    un bănuț 💰 (cel mult BANUTI_PE_ZI pe zi). Răspunsurile corecte stau doar pe server.
+//  - Cu bănuții (singura monedă a copilului) se deblochează, pentru totdeauna, stropitori, abilități și costume
+//    (public/js/culori-date.mjs). Până în v128 jocul avea cristalele lui; cele strânse au devenit bănuți, 1 la 1.
 const crypto = require('node:crypto');
 const { one, all, run, db } = require('./db');
 const { HttpError } = require('./auth');
@@ -13,7 +14,7 @@ const D = require('../public/js/culori-date.mjs');
 db.exec(`
 CREATE TABLE IF NOT EXISTS culori_stare (
   student_id  INTEGER PRIMARY KEY REFERENCES students(id) ON DELETE CASCADE,
-  cristale    INTEGER NOT NULL DEFAULT 0,
+  cristale    INTEGER NOT NULL DEFAULT 0,     -- vechile cristale (până în v128); acum mereu 0, au trecut la bănuți
   arma        TEXT NOT NULL DEFAULT 'pistol',
   abilitate   TEXT,
   runde       INTEGER NOT NULL DEFAULT 0,
@@ -39,7 +40,7 @@ CREATE TABLE IF NOT EXISTS culori_lumi (
 CREATE TABLE IF NOT EXISTS culori_zi (
   student_id INTEGER NOT NULL REFERENCES students(id) ON DELETE CASCADE,
   zi         TEXT NOT NULL,
-  cristale   INTEGER NOT NULL DEFAULT 0,      -- cristale câștigate azi în Laborator
+  cristale   INTEGER NOT NULL DEFAULT 0,      -- bănuți câștigați azi în Laborator (coloana își păstrează vechiul nume)
   PRIMARY KEY (student_id, zi)
 )`);
 
@@ -50,11 +51,22 @@ for (const [col, tip] of [['costum', 'TEXT'], ['pict_runde', 'INTEGER NOT NULL D
   } catch { /* există deja */ }
 }
 
+// o singură monedă: cristalele strânse înainte devin bănuți, 1 la 1 (o singură dată: după asta rămân 0)
+function mutaCristale() {
+  db.exec(`BEGIN;
+UPDATE students SET coins = coins + (SELECT cristale FROM culori_stare WHERE student_id = students.id)
+  WHERE id IN (SELECT student_id FROM culori_stare WHERE cristale > 0);
+UPDATE culori_stare SET cristale = 0 WHERE cristale > 0;
+COMMIT;`);
+}
+mutaCristale();
+
 const F = () => require('./familie');
 const ziRo = () => F().ziRo();
 const testare = () => require('./cufar').PENTRU_TESTARE;
 // pe perioada testării, colegii pot încerca mai repede toate stropitorile
-const peZi = () => (testare() ? D.CRISTALE_PE_ZI * 3 : D.CRISTALE_PE_ZI);
+const peZi = () => (testare() ? D.BANUTI_PE_ZI * 3 : D.BANUTI_PE_ZI);
+const bani = (id) => one('SELECT coins FROM students WHERE id = ?', id)?.coins || 0;
 const stare = (id) => one('SELECT * FROM culori_stare WHERE student_id = ?', id) || { cristale: 0, arma: 'pistol', abilitate: null, costum: null, runde: 0, curatate: 0, val_max: 0, stele_max: 0, raspunsuri_bune: 0, pict_runde: 0, pict_castig: 0, pict_max: 0 };
 const azi = (id) => one('SELECT cristale FROM culori_zi WHERE student_id = ? AND zi = ?', id, ziRo())?.cristale || 0;
 const are = (id) => new Set(all('SELECT obiect FROM culori_obiecte WHERE student_id = ?', id).map((r) => r.obiect));
@@ -75,14 +87,14 @@ function lumi(id) {
   });
 }
 
-/** Ecranul jocului: cristalele, ce are copilul, ce a ales, recordurile. */
+/** Ecranul jocului: bănuții, ce are copilul, ce a ales, recordurile. */
 function pentruCopil(s) {
   const st = stare(s.id);
   const a = are(s.id);
   const e = (fel, x) => !x.pret || a.has(`${fel}:${x.id}`);
   return {
-    cristale: st.cristale,
-    cristale_azi: azi(s.id),
+    bani: bani(s.id),
+    bani_azi: azi(s.id),
     pe_zi: peZi(),
     pe_set: D.PE_SET,
     arma: D.ARME.some((x) => x.id === st.arma && e('arma', x)) ? st.arma : 'pistol',
@@ -110,7 +122,7 @@ function curata() {
 
 /** Un set nou de întrebări din toată materia clasei copilului. */
 function laborator(s) {
-  if (azi(s.id) >= peZi()) throw new HttpError(429, `Azi ai strâns toate cele ${peZi()} cristale. Labo te așteaptă mâine cu întrebări noi!`);
+  if (azi(s.id) >= peZi()) throw new HttpError(429, `Azi ai strâns toți cei ${peZi()} bănuți din Laborator. Labo te așteaptă mâine cu întrebări noi!`);
   curata();
   const q = require('./duel').intrebari(F().gradeOf(s), 'amestec', crypto.randomInt(1, 2 ** 31), D.PE_SET);
   if (q.length < 3) throw new HttpError(503, 'Nu am găsit întrebări acum. Încearcă puțin mai târziu.');
@@ -119,12 +131,12 @@ function laborator(s) {
   return {
     set: id,
     intrebari: q.map((x) => ({ prompt: x.prompt, rostit: x.rostit || undefined, visual: x.visual, choices: x.choices, materie: x.materie })),
-    cristale_azi: azi(s.id),
+    bani_azi: azi(s.id),
     pe_zi: peZi(),
   };
 }
 
-/** Răspunsul la întrebarea i a setului: un cristal pentru răspunsul bun (până la plafonul zilei). */
+/** Răspunsul la întrebarea i a setului: un bănuț pentru răspunsul bun (până la plafonul zilei). */
 function raspuns(s, { set, i, ales } = {}) {
   const t = seturi.get(String(set || ''));
   if (!t || t.student !== s.id) throw new HttpError(404, 'Setul s-a terminat. Începe unul nou!');
@@ -133,37 +145,37 @@ function raspuns(s, { set, i, ales } = {}) {
   const x = t.q[k];
   const corect = Number(ales) === x.corect;
   t.raspunsuri.push(corect);
-  let cristal = 0;
+  let banut = 0;
   if (corect) {
     asigura(s.id);
     run('UPDATE culori_stare SET raspunsuri_bune = raspunsuri_bune + 1 WHERE student_id = ?', s.id);
     if (azi(s.id) < peZi()) {
-      cristal = 1;
+      banut = 1;
       run('INSERT INTO culori_zi (student_id, zi, cristale) VALUES (?, ?, 1) ON CONFLICT (student_id, zi) DO UPDATE SET cristale = cristale + 1', s.id, ziRo());
-      run('UPDATE culori_stare SET cristale = cristale + 1 WHERE student_id = ?', s.id);
+      run('UPDATE students SET coins = coins + 1 WHERE id = ?', s.id);
     }
   }
   const gata = t.raspunsuri.length >= t.q.length;
   if (gata) seturi.delete(String(set));
   return {
-    corect, raspuns: x.corect, cristal, gata,
+    corect, raspuns: x.corect, banut, gata,
     corecte: t.raspunsuri.filter(Boolean).length, din: t.q.length,
-    cristale: stare(s.id).cristale, cristale_azi: azi(s.id), pe_zi: peZi(),
+    bani: bani(s.id), bani_azi: azi(s.id), pe_zi: peZi(),
   };
 }
 
 // ---------------------------------------------------------------- 🎒 echipamentul
-/** Deblochează cu cristale o stropitoare sau o abilitate (o singură dată, pentru totdeauna). */
+/** Deblochează cu bănuți o stropitoare, o abilitate sau un costum (o singură dată, pentru totdeauna). */
 function deblocheaza(s, { obiect } = {}) {
   const cheie = String(obiect || '');
   const x = D.OBIECT.get(cheie);
   if (!x) throw new HttpError(404, 'Nu există așa ceva în Laborator.');
   if (!x.pret || are(s.id).has(cheie)) return { ...pentruCopil(s), deblocat: null };
   asigura(s.id);
-  // scăderea cristalelor e o singură comandă, cu condiția să ajungă (două atingeri rapide nu plătesc de două ori)
-  if (!run('UPDATE culori_stare SET cristale = cristale - ? WHERE student_id = ? AND cristale >= ?', x.pret, s.id, x.pret).changes) throw new HttpError(402, `Îți mai trebuie ${x.pret - stare(s.id).cristale} cristale. Răspunde la întrebări în Laborator!`);
+  // plata e o singură comandă, cu condiția să ajungă (două atingeri rapide nu plătesc de două ori)
+  if (!run('UPDATE students SET coins = coins - ? WHERE id = ? AND coins >= ?', x.pret, s.id, x.pret).changes) throw new HttpError(402, `Îți mai trebuie ${x.pret - bani(s.id)} bănuți. Răspunde la întrebări în Laborator!`);
   if (!run('INSERT OR IGNORE INTO culori_obiecte (student_id, obiect) VALUES (?, ?)', s.id, cheie).changes) {
-    run('UPDATE culori_stare SET cristale = cristale + ? WHERE student_id = ?', x.pret, s.id); // îl avea deja: îi dăm cristalele înapoi
+    run('UPDATE students SET coins = coins + ? WHERE id = ?', x.pret, s.id); // îl avea deja: îi dăm bănuții înapoi
   }
   const [fel, id] = cheie.split(':');
   run(`UPDATE culori_stare SET ${{ arma: 'arma', abilitate: 'abilitate', costum: 'costum' }[fel]} = ? WHERE student_id = ?`, id, s.id);
@@ -199,7 +211,7 @@ function alege(s, { arma, abilitate, costum } = {}) {
 }
 
 // ---------------------------------------------------------------- 📦 Lada-întrebare (în timpul rundei)
-/** O întrebare din clasa copilului; răspunsul bun dă „super-apa” în joc (nu cristale: Laboratorul rămâne locul lor). */
+/** O întrebare din clasa copilului; răspunsul bun dă „super-apa” în joc (nu bănuți: Laboratorul rămâne locul lor). */
 function lada(s) {
   curata();
   const q = require('./duel').intrebari(F().gradeOf(s), 'amestec', crypto.randomInt(1, 2 ** 31), 1);
@@ -270,4 +282,4 @@ function picteaza(s, { eu, kooli, secunde } = {}) {
   return { ...pentruCopil(s), eu: e, kooli: k, castig, stele, record_nou: completa && e > inainte.pict_max };
 }
 
-module.exports = { picteaza, pentruCopil, laborator, raspuns, deblocheaza, alege, runda, lada, ladaRaspuns, lumi, maxTinte };
+module.exports = { mutaCristale, picteaza, pentruCopil, laborator, raspuns, deblocheaza, alege, runda, lada, ladaRaspuns, lumi, maxTinte };

@@ -125,7 +125,7 @@ function cumpara(s, id, { nivel, premium }) {
   if (o.premium && !premium) throw new HttpError(403, 'Obiectul acesta este doar pentru Premium. ⭐');
   if (nivel < o.nivel) throw new HttpError(403, `Se deblochează la nivelul ${o.nivel}.`);
   const r = run('UPDATE students SET coins = coins - ? WHERE id = ? AND coins >= ?', o.pret, s.id, o.pret);
-  if (!r.changes) throw new HttpError(400, `Îți mai trebuie ${o.pret - s.coins} bănuți. Fă o lecție nouă ca să câștigi bănuți! 🪙`);
+  if (!r.changes) throw new HttpError(400, `Îți mai trebuie ${o.pret - s.coins} bănuți. Fă o lecție nouă ca să câștigi bănuți! 💰`);
   run('INSERT OR IGNORE INTO avatar_obiecte (student_id, obiect) VALUES (?, ?)', s.id, o.id);
   return { ok: true, bani: one('SELECT coins FROM students WHERE id = ?', s.id).coins };
 }

@@ -13,7 +13,7 @@ function incarcaCss() {
   document.head.append(h('link', { rel: 'stylesheet', href: '/css/gradina.css' }));
 }
 const greseala = (c, e) => U.pagina(U.card(U.eroare(e.message), h('div', { class: 'f-rand-btn' }, h('button', { class: 'f-btn alb', onclick: () => U.acasa(c) }, '← Înapoi'))));
-const bani = (n) => h('span', { class: 'f-pill gr-bani' }, `🪙 ${n}`);
+const bani = (n) => h('span', { class: 'f-pill gr-bani' }, `💰 ${n}`);
 const minute = (ms) => {
   const s = Math.ceil(ms / 1000);
   return s >= 60 ? `${Math.ceil(s / 60)} min` : `${s} s`;
@@ -134,7 +134,7 @@ function gradina(c, st, mesaj = null) {
         h('button', { class: 'f-btn albastru', onclick: () => ierbar(c, st) }, `📗 Ierbarul (${Object.keys(st.ierbar).length}/${G.PLANTE.length})`),
         h('button', { class: 'f-btn albastru', onclick: () => calendar(c, st) }, `📅 Calendarul (${st.lunar.length}/12)`)),
       U.card(
-        h('p', { class: 'gr-mic' }, `🧺 Recolte: ${st.recolte} · 💧 Răspunsuri bune: ${st.picaturi} · 🪙 bănuți din grădină azi: ${st.bani_azi}/${st.bani_pe_zi}`),
+        h('p', { class: 'gr-mic' }, `🧺 Recolte: ${st.recolte} · 💧 Răspunsuri bune: ${st.picaturi} · 💰 bănuți din grădină azi: ${st.bani_azi}/${st.bani_pe_zi}`),
         h('p', { class: 'gr-mic' }, 'Cum crește o plantă: 🟤 sămânță → 🌱 răsare → 🌿 crește → 🧺 gata. La fiecare etapă are nevoie de apă (răspunsuri bune) și de puțin timp. Cu 🌟 îngrășământ (alte răspunsuri bune) crește mai repede.'),
         st.testare ? h('p', { class: 'gr-mic' }, '🧪 Pe perioada testării, jocul e deschis pentru toți.') : null)),
   );
@@ -144,9 +144,9 @@ function gradina(c, st, mesaj = null) {
 function alegePlanta(c, st, loc) {
   const L = G.LUNI[st.luna];
   const lista = G.plantePentru(st.luna);
-  const frunzi = vorbitor(L.anotimp === 'iarna'
+  const frunzi = vorbitor((L.anotimp === 'iarna'
     ? 'Iarna, afară e prea frig pentru plante. Le punem în ghivece, în casă, la fereastră, unde au lumină și căldură. 🏠'
-    : `În ${L.nume.toLowerCase()} se pot pune plantele acestea. Pe care o alegi?`);
+    : `În ${L.nume.toLowerCase()} se pot pune plantele acestea. Pe care o alegi?`) + (st.dar_azi ? ' Prima sămânță de azi e în dar! 🎁' : ` O sămânță costă ${st.pret_samanta} ${st.pret_samanta === 1 ? 'bănuț' : 'bănuți'}.`));
   U.pagina(
     bara(c, st, '🌰 Ce plantăm?', () => gradina(c, st)),
     h('div', { class: `gr-scena gr-${L.anotimp}` },
@@ -167,7 +167,7 @@ function alegePlanta(c, st, loc) {
       h('span', { class: 'ic' }, p.ic),
       h('b', {}, p.nume),
       h('small', {}, `${p.unde === 'casa' ? '🏠 în casă' : '🌳 în grădină'} · ⏱️ ~${totalMin(p)} min`),
-      h('small', {}, `🪙 ${p.bani}${p.id === L.planta ? ' · ⭐ planta lunii' : ''}`)))),
+      h('small', {}, `🌰 ${st.dar_azi ? 'în dar azi' : `💰 ${st.pret_samanta}`} · la cules 💰 ${p.bani}${p.id === L.planta ? ' · ⭐ planta lunii' : ''}`)))),
       h('div', { class: 'f-rand-btn' }, h('button', { class: 'f-btn alb', onclick: () => gradina(c, st) }, '← Înapoi la grădină'))),
   );
 }
@@ -264,7 +264,7 @@ function recolta(c, r, p, ales) {
         h('h2', { class: 'f-centru' }, `Ai cules: ${p.nume}!`),
         h('p', { class: 'gr-stiai' }, h('b', {}, '💡 Știai că? '), p.stiai),
         h('ul', { class: 'gr-premii' },
-          h('li', {}, x.bani ? `🪙 +${x.bani} ${x.bani === 1 ? 'bănuț' : 'bănuți'}` : '🪙 Azi ai strâns toți bănuții din grădină. Mâine mai primești!'),
+          h('li', {}, x.bani ? `💰 +${x.bani} ${x.bani === 1 ? 'bănuț' : 'bănuți'}` : '💰 Azi ai strâns toți bănuții din grădină. Mâine mai primești!'),
           x.nou ? h('li', {}, '📗 Plantă nouă în ierbarul tău!') : null,
           x.luna_noua ? h('li', {}, `⭐ Planta lunii ${L.nume.toLowerCase()} e în calendarul tău!`) : null,
           x.strat_nou ? h('li', {}, '🟫 S-a deschis un strat nou în grădină!') : null),

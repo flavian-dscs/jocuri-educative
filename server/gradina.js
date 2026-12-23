@@ -5,6 +5,8 @@
 //  - Fiecare picătură de apă este o întrebare din materia clasei copilului: răspunsul bun udă planta.
 //    După ce are toată apa, planta crește singură în câteva minute; cu „îngrășământ” (alte răspunsuri bune)
 //    așteptarea se scurtează. Totul se socotește aici, pe server: telefonul doar arată.
+//  - Semințele se cumpără cu 💰 bănuți (singura monedă a copilului): una costă PRET_SAMANTA; prima din zi e în dar,
+//    ca grădina să nu se oprească pentru un copil fără bănuți.
 //  - La cules, copilul spune ce parte a plantei folosim; răspunsul bun aduce un bănuț în plus.
 //  - Planta lunii, culeasă în luna ei, intră în calendarul copilului (abțibilduri pe anotimpuri și pe an).
 const crypto = require('node:crypto');
@@ -46,6 +48,8 @@ CREATE TABLE IF NOT EXISTS gradina_lunar (
   PRIMARY KEY (student_id, luna)
 )`);
 
+if (!db.prepare('PRAGMA table_info(gradina_stare)').all().some((c) => c.name === 'dar_zi')) db.exec('ALTER TABLE gradina_stare ADD COLUMN dar_zi TEXT'); // ziua în care a luat sămânța în dar
+
 const F = () => require('./familie');
 const ziRo = () => F().ziRo();
 const luna = () => Number(ziRo().slice(5, 7));
@@ -54,6 +58,7 @@ const acum = () => Date.now();
 
 const INTREBARI_PE_ZI = 150;  // frână: întrebări pe zi în grădină
 const BANI_PE_ZI = 10;        // bănuți din recolte, pe zi
+const PRET_SAMANTA = 1;       // bănuți pentru o sămânță (prima din zi e în dar)
 
 function stare(id) {
   run('INSERT INTO gradina_stare (student_id) VALUES (?) ON CONFLICT DO NOTHING', id);
@@ -105,6 +110,8 @@ function pentruCopil(s) {
     intrebari_pe_zi: INTREBARI_PE_ZI,
     bani_azi: x.bani_azi,
     bani_pe_zi: BANI_PE_ZI,
+    pret_samanta: PRET_SAMANTA,
+    dar_azi: x.dar_zi !== ziRo(), // prima sămânță de azi e încă în dar
     coins: one('SELECT coins FROM students WHERE id = ?', s.id)?.coins || 0,
     ramas: F().ramas(s.id),
     testare: testare(),
@@ -124,6 +131,11 @@ function planteaza(s, { loc, planta } = {}) {
   if (!p) throw new HttpError(400, 'Planta nu există.');
   if (!p.luni.includes(luna())) throw new HttpError(400, `${p.nume} nu se pune în luna asta.`);
   if (one('SELECT 1 AS da FROM gradina_strat WHERE student_id = ? AND loc = ?', s.id, n)) throw new HttpError(409, 'Stratul e ocupat.');
+  // sămânța: prima din zi în dar, apoi cu bănuți
+  if (run('UPDATE gradina_stare SET dar_zi = ? WHERE student_id = ? AND (dar_zi IS NULL OR dar_zi <> ?)', ziRo(), s.id, ziRo()).changes === 0) {
+    const u = run('UPDATE students SET coins = coins - ? WHERE id = ? AND coins >= ?', PRET_SAMANTA, s.id, PRET_SAMANTA);
+    if (!u.changes) throw new HttpError(402, `O sămânță costă ${PRET_SAMANTA} ${PRET_SAMANTA === 1 ? 'bănuț' : 'bănuți'}. Răspunde la întrebări ca să strângi bănuți! 💰`);
+  }
   run('INSERT INTO gradina_strat (student_id, loc, planta, la) VALUES (?, ?, ?, ?)', s.id, n, p.id, acum());
   return pentruCopil(s);
 }
@@ -212,4 +224,4 @@ function culege(s, { loc, parte } = {}) {
 }
 
 const _intrebare = (set) => seturi.get(set)?.q; // doar pentru teste
-module.exports = { pentruCopil, planteaza, scoate, intrebare, raspuns, culege, INTREBARI_PE_ZI, BANI_PE_ZI, _intrebare };
+module.exports = { PRET_SAMANTA, pentruCopil, planteaza, scoate, intrebare, raspuns, culege, INTREBARI_PE_ZI, BANI_PE_ZI, _intrebare };

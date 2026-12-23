@@ -1,4 +1,4 @@
-// 🎨 Bătălia Culorilor: ce se poate debloca în Laborator (cu cristale câștigate pe întrebări) și țintele din parc.
+// 🎨 Bătălia Culorilor: ce se poate debloca în Laborator (cu bănuți 💰, singura monedă a copilului) și țintele din parc.
 // Același fișier e citit de aplicație și de server (care verifică prețurile și ce are copilul).
 // Fără sânge și fără moarte: stropitorile sunt jucării, iar țintele stropite se spală și pleacă fericite.
 
@@ -86,8 +86,8 @@ export function val(n) {
 /** Steluțele unei runde, după valurile curățate. */
 export const stele = (valuri) => (valuri >= VALURI ? 3 : valuri >= 6 ? 2 : valuri >= 3 ? 1 : 0);
 
-/** Laboratorul: întrebări pe set și cristale pe zi. */
+/** Laboratorul: întrebări pe set și câți bănuți se pot câștiga acolo pe zi (un bănuț la fiecare răspuns bun). */
 export const PE_SET = 5;
-export const CRISTALE_PE_ZI = 20;
+export const BANUTI_PE_ZI = 10;
 
 export const OBIECT = new Map([...ARME.map((a) => [`arma:${a.id}`, a]), ...ABILITATI.map((a) => [`abilitate:${a.id}`, a]), ...COSTUME.map((a) => [`costum:${a.id}`, a])]);

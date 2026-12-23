@@ -164,6 +164,15 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
 ## Ce e nou
 
 ### v128 (încă nepublicată)
+- **💰 O singură monedă acasă: bănuții** (decizia lui Flavian, 23 dec. 2026). Orice răspuns bun aduce bănuți, cu limită pe
+  zi în fiecare joc; cu ei se cumpără orice, din orice joc. Bătălia Culorilor: cristalele au devenit bănuți (1 la 1,
+  `mutaCristale` la pornire), Laboratorul dă 1 bănuț la fiecare răspuns bun, cel mult 10 pe zi; armele, abilitățile și
+  costumele costă bănuți. Magazinul meu: leii rămân doar la casă (socoteala restului); clientul servit perfect aduce
+  1 bănuț (cel mult 10 pe zi); produsele (3–25), decorul (2–12) și magazinele noi (Fructăria 40, Jucăriile 75) costă
+  bănuți; leii strânși au trecut în bănuți, 20 de lei = 1 bănuț, rotunjit în sus (`mutaLei`). Cufărul: cheile nu se
+  mai cheltuie; la fiecare 3 chei strânse se mai alege un joc (`de_ales`, `urmatorul_la`). Animăluțul: gustări cu
+  bănuți (🍎 2, 🥕 3, 🍪 5, 🧁 8 bănuți; 10–40 de puncte de creștere), cel mult 3 pe zi. Grădina: o sămânță costă
+  1 bănuț, prima din zi e în dar. 💰 peste tot în loc de 🪙. Articol nou: `elevi-banuti-acasa`.
 - **🌐 Jocul în direct cu prietenii** (acasă): părintele îl poate opri din ⚙️ Setări; jocurile pe rând și cu familia rămân.
 - **🇪🇸🇮🇹 Lecții animate în spaniolă și italiană** (clasa I, cu Feni): salutul și culorile, ca la franceză și germană.
 - **⚔️ Duel live părinte–copil (acasă)**: fiecare pe telefonul lui, în același cont de familie. Părintele: zona părintelui →

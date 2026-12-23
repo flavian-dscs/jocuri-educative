@@ -488,13 +488,19 @@ Nimic nu are voie să iasă din ecran pe lățime, nici pe 344 px.
 - [x] „Singur” → „🎯 Ce joc alegi?”: ⚡ Întrebări rapide, ⛏️ Mina din Lumea Cuburilor, 🏃 Traseul cu obstacole, 🛠️ Traseele prietenilor, 🏪 Magazinul meu (clientul curios întreabă întâi ceva din lecție: bacșiș + cuburi), 🥚 Animăluțele. Cu Kooli și cu familia merg tot cu lecția. Din fiecare joc, „←” te întoarce la alegere.
 - [x] Comoara lecției: fiecare răspuns bun la întrebările lecției, în orice joc, aduce 🧱 +2 cuburi pentru insula din Lumea Cuburilor (20 de răspunsuri pe zi; 60 cu Premium). Mina dă deja cuburi. La întrebările rapide, răsplata e cel mult câte întrebări s-au dat. În Lumea mea se vede „🧱 N din lecții”.
 - [x] Kooli în lecția animată, în colț: la o întrebare îl atingi și „dă lecția înapoi” (mai ascultă explicația de dinainte, cel mult 3 replici, apoi revine la aceeași întrebare); la prima întrebare îi spune copilului că îl poate întreba. La exercițiile de la final, Kooli spune un indiciu. Fără costuri noi: replicile profesorului sunt deja înregistrate.
-- [ ] **O singură monedă: 💰 bănuții** (decis de Flavian, 23 dec. 2026: „rămânem doar cu o singură variantă, bănuții”).
+- [x] **O singură monedă: 💰 bănuții** (decis de Flavian, 23 dec. 2026: „rămânem doar cu o singură variantă, bănuții”; făcut în v128).
   Pentru un copil de 6–7 ani erau prea multe de urmărit. Regula:
   - 💰 bănuții sunt singurul lucru care se câștigă și se cheltuie; orice răspuns bun, din orice joc sau lecție, aduce bănuți, cu o limită pe zi;
   - cu bănuții se cumpără orice, din orice lume: cuburi, haine, mașini, semințe pentru Grădină, gustarea animăluțului, stropitori în Bătălia Culorilor;
   - cristalele și cuburile primite din lecții dispar ca monede; cuburile devin doar ce cumperi sau sapi în Mină (ce are copilul se transformă în bănuți, nu se pierde nimic);
   - cheile și stelele rămân, dar ca progres, nu ca bani: arată cât ai învățat și deschid lucruri, nu se cheltuie;
   - în bara de sus se vede un singur număr: 💰.
+  Ce am făcut: Bătălia Culorilor (cristalele → bănuți 1 la 1; Laboratorul 1 bănuț/răspuns bun, max 10/zi); Magazinul meu
+  (leii doar la casă; 1 bănuț/client perfect, max 10/zi; produse 3–25, decor 2–12, Fructăria 40, Jucăriile 75 bănuți;
+  leii strânși → 20 lei = 1 bănuț); Cufărul (cheile nu se cheltuie: la fiecare 3 chei încă un joc); Animăluțul (gustări
+  cu bănuți: 🍎2 🥕3 🍪5 🧁8, max 3/zi); Grădina (sămânța 1 bănuț, prima din zi în dar); 💰 în loc de 🪙 peste tot.
+  Cuburile din lecții nu mai existau ca monedă (lecțiile dau deja bănuți; Mina dă cuburi prin săpat). Limita pe zi e a
+  fiecărui joc (nu una comună pentru toată aplicația). Nivelul și seria de zile rămân în bară, ca progres.
 - [x] Steluța aurie din bara copilului (timp nelimitat azi: Premium sau, până la lansare, fără limită) nu făcea nimic la atingere. Acum apare o bulă care explică, iar Kooli o spune cu voce; la fel pentru ⏱️ minutele rămase.
 - [x] Fracțiile („7/10”) se spuneau greșit: bara se pierdea și vocea zicea „șapte zece”. Acum se spun „șapte supra zece”, ca în lecția despre fracții, peste tot: vocea lui Kooli, vocea dispozitivului și variantele din lecția animată (15 voci refăcute în „Fracțiile”, verificate prin transcriere).
 - [x] Unitățile de măsură se spuneau în engleză („53 meters”): acum „cincizeci și trei de metri”, „două mii de grame egal câte kilograme”, „șase metri pătrați”. Cifrele romane: „persoana I” → „persoana întâi” (nu „inițiativă”), „a II-a” → „a doua”, „clasa a IV-a” → „a patra”, „secolul XV” → „secolul al cincisprezecelea”; numerele de recunoscut („XXIV”) se spun pe litere, ca să nu dea răspunsul. Verificat pe toate cele 63.000 de texte de exerciții și pe întrebările lecțiilor animate.
