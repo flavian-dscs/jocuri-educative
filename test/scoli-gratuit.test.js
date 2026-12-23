@@ -91,9 +91,18 @@ test('gratuitatea pentru școli: înscriere, invitația colegului, limite și me
 
     // școala care nu e în listă: scrisă de mână, „de verificat”
     const c = sesiune();
-    const r3 = await c('POST', '/inscriere-scoala', { ...date, cod: undefined, scoala: 'Școala Nouă', localitate: 'Satul Nou', email: 'mara@scoala.ro', nume: 'Mara Dinu' });
+    const manual = { ...date, cod: undefined, scoala: 'Școala Nouă', localitate: 'Satul Nou', email: 'mara@scoala.ro', nume: 'Mara Dinu' };
+    const faraCif = await c('POST', '/inscriere-scoala', manual);
+    assert.equal(faraCif.status, 400, 'școala scrisă de mână cere CIF-ul');
+    assert.match(faraCif.body.error, /CIF/);
+    trimise.length = 0;
+    const r3 = await c('POST', '/inscriere-scoala', { ...manual, cif: 'RO 4905584', privata: true });
     assert.equal(r3.status, 201);
-    assert.equal(one('SELECT de_verificat FROM organizations WHERE id = ?', r3.body.orgId).de_verificat, 1);
+    assert.deepEqual({ ...one('SELECT de_verificat, cif, privata FROM organizations WHERE id = ?', r3.body.orgId) }, { de_verificat: 1, cif: '4905584', privata: 1 });
+    await new Promise((r) => setTimeout(r, 50));
+    const deAdaugat = trimise.find((m) => /De adăugat în listă/.test(m.subject));
+    assert.ok(deAdaugat, 'echipa află că trebuie adăugată în listă');
+    assert.match(deAdaugat.html, /CIF: 4905584/);
 
     // cardul perioadei gratuite: 6 învățători pe școală (cod SIIIR), iar Ion are deja un cont gratuit la aceeași școală
     let g = (await a('GET', `/orgs/${org.id}/gratuit`)).body;
@@ -162,6 +171,15 @@ test('gratuitatea pentru școli: înscriere, invitația colegului, limite și me
     run("DELETE FROM setari WHERE cheie = 'scoli_gratuit'");
     process.env.SCOLI_GRATUIT = 'da';
     assert.equal((await a('GET', '/platform/scoli-gratuite')).status, 403);
+    // „Adaugă în listă”: școala scrisă de mână intră în listă și o găsesc și colegii
+    const sMara = (await adm('GET', '/platform/scoli-gratuite')).body.scoli.find((s) => s.id === r3.body.orgId);
+    assert.deepEqual([sMara.de_verificat, sMara.cif, sMara.privata], [true, '4905584', true]);
+    assert.equal((await adm('POST', `/platform/scoli-gratuite/${r3.body.orgId}/in-lista`, { cod: '12ab' })).status, 400);
+    const adaugata = await adm('POST', `/platform/scoli-gratuite/${r3.body.orgId}/in-lista`, { cod: '9999999999', nume: 'Școala Particulară Nouă', localitate: 'Satul Nou', cif: '4905584', privata: true });
+    assert.equal(adaugata.status, 200);
+    const gasita = (await a('GET', `/scoli?judet=${encodeURIComponent(date.judet)}&q=particulara noua`)).body.scoli;
+    assert.deepEqual(gasita.map((s) => [s.cod, s.privata]), [['9999999999', true]]);
+    assert.deepEqual({ ...one('SELECT siiir, de_verificat FROM organizations WHERE id = ?', r3.body.orgId) }, { siiir: '9999999999', de_verificat: 0 });
     const csv = await (await fetch(root + '/api/platform/scoli-gratuite.csv', { headers: { cookie: '' } })).status;
     assert.equal(csv, 401);
 

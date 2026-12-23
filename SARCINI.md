@@ -159,11 +159,12 @@ Tot ce a cerut Flavian și nu e încă gata. Ordinea e cea confirmată; ce e „
   Comparăm progresul celor două grupuri și urmărim ce funcții ajută cu adevărat (recapitularea, lecțiile Complete, jocurile).
   Datele copiilor se folosesc anonimizat. Rezultatul îl folosim la școli, la minister și la părinți.
 - [ ] **Gratuitatea pentru școli** (45 de zile, până la 6 învățători, 30 de elevi fiecare; `docs/gratuitate-scoli.md`):
-  pornește singură la lansare (sau din platformă, „Școli înscrise gratuit” → „Pornește înscrierea”). Înainte de lansare: **lista oficială a școlilor** (SIIIR, data.gov.ro →
-  „Rețeaua școlară”), salvată ca CSV și importată cu `node scripts/scoli-import.mjs <fisier.csv>`, apoi commit
-  `server/date/scoli.json.gz`. Din mediul de lucru al lui Claude, data.gov.ro și siiir.edu.ro nu răspund (blochează
-  conexiunile din afara țării), așa că fișierul îl descarcă Flavian. Opțional: `EMAIL_ECHIPA` = adresa care primește
-  anunțul fiecărei școli noi (implicit contact@digitalitysmart.ro).
+  pornește singură la lansare (sau din platformă, „Școli înscrise gratuit” → „Pornește înscrierea”).
+  Lista școlilor e importată (23 dec. 2026, fișierul lui Flavian, anul școlar 2025–2026): 7.249 de unități primare și
+  gimnaziale, cu codul SIIIR, CIF-ul PJ și școlile private. La o listă nouă: Excel → CSV, apoi
+  `node scripts/scoli-import.mjs <fisier.csv> --toate`. Școlile scrise de mână („Nu vă găsiți școala?”, cu CIF) vin
+  cu emailul „De adăugat în listă”; echipa le adaugă din „Școli înscrise gratuit” → „Adaugă în listă”.
+  Opțional: `EMAIL_ECHIPA` = adresa care primește anunțurile (implicit contact@digitalitysmart.ro).
 - [ ] **Asistentul Kooli (chat)**: fără cheie răspunde din ghidul `server/date/asistent.md`. Cu `ANTHROPIC_API_KEY` pe Render
   răspunde cu AI (implicit `claude-opus-5-6`; `ASISTENT_MODEL=claude-haiku-5-5` îl face mult mai ieftin). Limite:
   `ASISTENT_LIMITA_PERSOANA` (40/zi), `ASISTENT_LIMITA_ZI` (2000 de răspunsuri AI pe zi). Ghidul se completează după

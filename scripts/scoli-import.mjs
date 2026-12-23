@@ -19,6 +19,9 @@ const JUDETE = ['Alba', 'Arad', 'Argeș', 'Bacău', 'Bihor', 'Bistrița-Năsăud
 const fara = (s) => String(s ?? '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
 const JUD = new Map(JUDETE.map((j) => [fara(j), j]));
 JUD.set('municipiul bucuresti', 'București');
+// prescurtările județelor (AB, AR, …, B pentru București), ca în exporturile SIIIR
+const PRESC = { AB: 'Alba', AR: 'Arad', AG: 'Argeș', BC: 'Bacău', BH: 'Bihor', BN: 'Bistrița-Năsăud', BT: 'Botoșani', BR: 'Brăila', BV: 'Brașov', B: 'București', BZ: 'Buzău', CL: 'Călărași', CS: 'Caraș-Severin', CJ: 'Cluj', CT: 'Constanța', CV: 'Covasna', DB: 'Dâmbovița', DJ: 'Dolj', GL: 'Galați', GR: 'Giurgiu', GJ: 'Gorj', HR: 'Harghita', HD: 'Hunedoara', IL: 'Ialomița', IS: 'Iași', IF: 'Ilfov', MM: 'Maramureș', MH: 'Mehedinți', MS: 'Mureș', NT: 'Neamț', OT: 'Olt', PH: 'Prahova', SJ: 'Sălaj', SM: 'Satu Mare', SB: 'Sibiu', SV: 'Suceava', TR: 'Teleorman', TM: 'Timiș', TL: 'Tulcea', VL: 'Vâlcea', VS: 'Vaslui', VN: 'Vrancea' };
+for (const [k, j] of Object.entries(PRESC)) JUD.set(k.toLowerCase(), j);
 JUD.set('bucuresti municipiul', 'București');
 
 /** CSV simplu, cu ghilimele; separatorul se ghicește din primul rând. */
@@ -61,6 +64,9 @@ function coloane(cap) {
     numePj: gaseste((x) => /denumire/.test(x) && /pj|coordonat|superior/.test(x) && !/localitat/.test(x)),
     niveluri: gaseste((x) => /nivel/.test(x)),
     tip: gaseste((x) => /tip unitate/.test(x) && !/pj/.test(x)),
+    // CIF-ul unității cu personalitate juridică (cel normalizat, dacă există) și forma de proprietate
+    cif: [(x) => /cif/.test(x) && /normalizat/.test(x), (x) => /cif pj/.test(x), (x) => /^(cif|cui|cod fiscal)\b/.test(x)].map((t) => h.findIndex(t)).find((i) => i >= 0) ?? -1,
+    proprietate: gaseste((x) => /proprietate/.test(x)),
   };
   if (c.localitate < 0) c.localitate = gaseste((x) => /localitate superioara/.test(x));
   return c;
@@ -95,6 +101,9 @@ export function transforma(randuri, { toate = false } = {}) {
     const p = s === 'AR' ? v(r, 'codPj') || null : null;
     const x = { c: cod, n: nume.replace(/\s+/g, ' '), j, l: v(r, 'localitate').replace(/\s+/g, ' '), s };
     if (p) x.p = p;
+    const cif = v(r, 'cif').replace(/^ro/i, '').replace(/\D/g, '');
+    if (/^\d{2,10}$/.test(cif) && !/^0+$/.test(cif)) x.f = cif;
+    if (/privat/.test(fara(v(r, 'proprietate')))) x.pr = 1;
     if (s === 'AR') { const pn = v(r, 'numePj') || numeDupaCod.get(p); if (pn) x.pn = pn.replace(/\s+/g, ' '); }
     vazute.add(cod);
     scoli.push(x);
