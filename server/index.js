@@ -130,6 +130,9 @@ function createApp() {
   app.use('/api', scoli.pub); // fără cont: lista școlilor, „Încercați gratuit”, linkul de invitație al colegului
   app.use('/api', scoli.prof);
   app.use('/api/platform', scoli.admin); // școlile înscrise gratuit, cu datele de contact
+  const asistent = require('./asistent');
+  app.use('/api', asistent.pub); // 💬 Kooli, asistentul pentru adulți (fără cont pe pagina de autentificare)
+  app.use('/api/platform', asistent.admin); // întrebările din chat, pentru echipă
   const invitatii = require('./invitatii');
   app.use('/api', invitatii.pub); // fără cont: colegul invitat își face contul
   app.use('/api', invitatii.prof);

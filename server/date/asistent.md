@@ -1,0 +1,65 @@
+# Ce știe Kooli despre sKOOLplay
+
+Fiecare secțiune „##” e și un răspuns gata făcut: când asistentul cu AI nu e pornit, Kooli caută secțiunea
+cea mai potrivită cu întrebarea și o arată așa cum e. Scrie răspunsurile scurte, clare și adevărate.
+Nu trece prețuri aici: le dă echipa.
+
+## Ce este sKOOLplay
+sKOOLplay (by sKOOLvers) este o platformă educațională pentru clasele pregătitoare – a IV-a, făcută în România, după programa școlară. Are două părți: secțiunea pentru școală (învățători, profesori, directori), cu lecții animate și jocuri pe tabla interactivă, și aplicația pentru acasă (copii și părinți), cu drumul copilului prin lecții, jocuri și povești. Mascota este Kooli. Platforma e dezvoltată de Digitality Smart Creative Solutions.
+
+## Pentru ce clase și materii este
+Pentru clasa pregătitoare (CP) și clasele I–IV. Lecțiile acoperă trunchiul comun din programă (Comunicare în limba română, Matematică și explorarea mediului, Matematică, Științe ale naturii, Istorie, Geografie, Educație civică, Dezvoltare personală, Arte vizuale și abilități practice, Muzică și mișcare, Religie și altele), cu variantele De bază, Aprofundată și Completă la multe lecții. Pe drumul de acasă nu sunt lecții de educație fizică.
+
+## Ce găsește învățătorul la clasă
+Lecții animate în Modul Predare (învățătorul dă ritmul, mascota materiei predă, „Arată răspunsul”, pauze de mișcare), aproape 20 de jocuri pe echipe sau cu toată clasa (Țară, țară, Șotron, Fazan, Quiz Arena, Escape Classroom, Pictorii isteți și altele) pe lecțiile alese, planul zilei („Ce facem azi”), steluțele și mascota clasei, fișe de lucru (variantele A și B), bilet de ieșire, teste de unitate cu calificative propuse, teme pentru acasă cu cod sau link, diplome, rapoarte („Ce le e greu”, Harta greșelilor) și raportul săptămânal pentru părinți. Multe jocuri merg și fără internet, după ce au fost deschise o dată.
+
+## Cum folosesc platforma la tabla interactivă
+Deschideți sKOOLplay în browserul calculatorului legat la tablă (Chrome sau Edge), intrați în cont, alegeți clasa și apoi lecția sau jocul. Butonul de ecran complet mărește totul pe tablă. Scrisul se poate mări din A+, iar „Ușor de citit” și „Contrast” ajută copiii cu dificultăți de citire.
+
+## Cum adaug o clasă și elevii
+Directorul sau administratorul școlii adaugă clasele din meniul școlii (Clase). În perioada gratuită, fiecare învățător își poate adăuga singur clasa lui din „Clasele mele” → „+ Clasa mea”. Elevii se adaugă din pagina clasei: unul câte unul sau mai mulți deodată, cu numele și prenumele. Nu e nevoie de emailul copiilor.
+
+## Cum adaug sau invit profesori și colegi
+Directorul adaugă profesorii din pagina Profesori: primesc un cont cu parolă temporară (și un email, dacă emailurile sunt pornite). În perioada gratuită, orice învățător își cheamă colegii din școală cu butonul „Invită un coleg din școală”, de pe pagina școlii: colegul primește un link, își face singur contul și își adaugă clasa.
+
+## Perioada gratuită pentru școli
+O școală poate încerca sKOOLplay gratuit 45 de zile, fără card, din pagina de autentificare → „Încercați gratuit”. Învățătorul alege județul, localitatea și școala din lista oficială (după codul SIIIR), apoi își scrie numele, funcția, emailul și telefonul. Cel care face contul devine administratorul școlii. Fiecare învățător își poate chema un coleg cu un link de invitație (merge o singură dată, 7 zile), iar colegul îl poate chema pe următorul, până la 6 învățători pe școală. Fiecare învățător aduce 30 de locuri pentru elevi (o clasă). Cu 3, 2 și 1 zile înainte de final, învățătorii primesc un memento pe email. După cele 45 de zile, elevii și învățătorii rămân în aplicație, dar jocurile nu mai pornesc la clasă până la o licență. Înscrierea gratuită pornește odată cu lansarea oficială.
+
+## Școala mea nu este în listă
+Pe pagina „Încercați gratuit”, apăsați „Nu găsesc școala mea” și scrieți numele școlii și localitatea. Echipa verifică datele și vă contactează dacă e nevoie.
+
+## Cât costă licența pentru școală
+Licențele pentru școli sunt pe un an școlar și se fac după numărul de elevi și de profesori (de la o clasă până la o școală mare). Prețul îl stabilim împreună cu școala: scrieți-ne la contact@digitalitysmart.ro și vă trimitem o ofertă. Licența se activează cu un cod, din pagina școlii.
+
+## Cum activez licența cu un cod
+Directorul sau administratorul școlii deschide pagina școlii și introduce codul de licență primit de la noi. Licența pornește imediat, cu numărul de elevi și de profesori din ofertă.
+
+## Aplicația pentru acasă (familii)
+Părintele își face cont din pagina de autentificare → „Creează cont de părinte” și adaugă copiii (cu clasa fiecăruia). Copilul merge pe drumul lui, lecție cu lecție, pe hartă: lecțiile se deschid pe rând, iar o lecție se trece cu cel puțin 8 răspunsuri corecte din 10. Mai are povești citite cu voce, „Știai că?”, Muzeul meu, jocuri (singur, cu Kooli, cu familia sau cu un prieten aprobat de părinte), șah cu Poni și multe altele. Zona părintelui poate fi protejată cu un PIN.
+
+## Planul gratuit și Premium
+Planul gratuit are 10 minute de joacă și învățare pe zi; o lecție începută se poate termina chiar dacă timpul s-a scurs. Premium nu are limită de timp, deschide toate lecțiile și jocurile și e pentru toată familia. După lansare, fiecare cont nou de părinte are primele 7 zile Premium gratuit, fără card; la final nu se plătește nimic, contul trece singur pe planul gratuit. Abonamentul Premium poate fi lunar sau anual. Cu 3, 2 și 1 zile înainte de finalul Premium, părintele primește un memento. Prețurile actuale se văd în aplicație, în zona părintelui → Premium.
+
+## Cum leg contul de acasă de clasa copilului
+Învățătorul trimite părinților un link privat (din pagina clasei). În zona părintelui, părintele lipește linkul primit de la învățător; așa vede raportul săptămânal și temele copilului.
+
+## Temele pentru acasă
+Învățătorul dă tema din platformă și primește un cod sau un link. Copilul o face acasă, fără cont, pe telefon, tabletă sau calculator, și are o a doua șansă la răspunsurile greșite. Învățătorul vede rezultatele în platformă.
+
+## Siguranța copiilor și datele personale
+Copiii nu au nevoie de email. Prietenii din aplicația de acasă se adaugă doar cu acordul părintelui, iar mesajele trec printr-un filtru. Datele se folosesc doar pentru funcționarea platformei, conform Politicii de confidențialitate (pagina Confidențialitate) și GDPR. Pentru ștergerea datelor sau alte cereri, scrieți-ne la contact@digitalitysmart.ro.
+
+## Am uitat parola
+Pe pagina de autentificare, apăsați „Am uitat parola” și scrieți emailul contului: primiți un link pentru o parolă nouă.
+
+## Nu primesc emailurile
+Verificați dosarele Spam, Promoții sau Actualizări. Dacă tot nu apare, din pagina școlii puteți cere din nou emailul de confirmare, sau ne scrieți la contact@digitalitysmart.ro.
+
+## Pe ce dispozitive merge
+Pe calculator, tabla interactivă, tabletă și telefon, în browser (Chrome, Edge, Safari, Firefox), fără instalare. Se poate adăuga și pe ecranul telefonului ca aplicație. Pe telefoanele pliabile, deschideți ecranul mare pentru lecții. Multe lecții și jocuri merg și fără internet după ce au fost deschise o dată.
+
+## Generarea întrebărilor cu AI
+Învățătorii pot genera întrebări noi cu „✨ Generează cu AI”, în pagina cu întrebările profesorului. Rezultatul e o ciornă: învățătorul o verifică și o modifică înainte să o salveze.
+
+## Contact și ajutor de la echipă
+Echipa sKOOLplay vă răspunde la contact@digitalitysmart.ro. Pentru școli, vă putem ajuta la început (o prezentare scurtă, configurarea claselor) și vă putem face o ofertă pentru toată școala.

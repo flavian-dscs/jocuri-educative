@@ -1,6 +1,6 @@
 'use strict';
 // „Invită un coleg”: un învățător trimite un link unui coleg din altă școală. Colegul își face singur contul,
-// iar școala lui primește perioada gratuită pentru școli (2 învățători, 60 de elevi, 45 de zile; vezi scoli.js).
+// iar școala lui primește perioada gratuită pentru școli (45 de zile, până la 6 învățători; vezi scoli.js).
 // Linkul merge o singură dată, 30 de zile.
 const crypto = require('node:crypto');
 const express = require('express');
@@ -69,7 +69,7 @@ prof.post('/invitatii', requireUser, async (req, res) => {
       await E.trimite({
         to: email,
         subject: `${req.user.name} te invită pe platforma sKOOLplay`,
-        html: E.sablon('Te invită un coleg', `<p>${salut}</p><p><b>${E.esc(req.user.name)}</b>${org ? ` (${E.esc(org.name)})` : ''} folosește la clasă <b>sKOOLplay</b>: jocuri pe tabla interactivă pentru ultimele 5–10 minute ale orei, cu lecțiile din programa claselor 0–IV.</p><p>Te invită să le încerci și tu: școala ta primește gratuit <b>${ZILE_INCERCARE} de zile</b>, pentru 2 învățători și 60 de elevi. Linkul e valabil ${ZILE_VALABILA} de zile.</p>`, link, 'Încep perioada gratuită'),
+        html: E.sablon('Te invită un coleg', `<p>${salut}</p><p><b>${E.esc(req.user.name)}</b>${org ? ` (${E.esc(org.name)})` : ''} folosește la clasă <b>sKOOLplay</b>: jocuri pe tabla interactivă pentru ultimele 5–10 minute ale orei, cu lecțiile din programa claselor 0–IV.</p><p>Te invită să le încerci și tu: școala ta primește gratuit <b>${ZILE_INCERCARE} de zile</b>, pentru tine și pentru colegii pe care îi chemi (până la 6 învățători), fiecare cu clasa lui. Linkul e valabil ${ZILE_VALABILA} de zile.</p>`, link, 'Încep perioada gratuită'),
         text: `${req.user.name} te invită pe platforma sKOOLplay (${ZILE_INCERCARE} de zile gratuite pentru școala ta): ${link}`,
       });
       trimis = true;
@@ -109,6 +109,7 @@ pub.post('/invitatie/:token', (req, res) => {
   validatePassword(b.parola);
   if (!b.acord) throw new HttpError(400, 'Ca să continui, bifează acordul cu Termenii și Politica de confidențialitate.');
   if (one('SELECT id FROM users WHERE email = ?', i.email)) throw new HttpError(409, 'Există deja un cont cu acest email. Intră în cont din pagina de autentificare.');
+  if (dinLista) S.scoalaPlina(dinLista.c, { req, nume, email: i.email, tel: tel || '' });
   const userId = tx(() => {
     const o = run(
       "INSERT INTO organizations (name, type, city, county, email, phone, notes, siiir, siiir_pj, gratuit_la, de_verificat) VALUES (?, 'scoala', ?, ?, ?, ?, ?, ?, ?, date('now'), ?)",
@@ -124,6 +125,7 @@ pub.post('/invitatie/:token', (req, res) => {
     return id;
   });
   createSession(res, userId);
+  S.anuntEchipa(req, `Școală nouă din invitația unui coleg: ${scoala}`, `<p><b>${E.esc(scoala)}</b><br>${E.esc(localitate)}${judet ? `, județul ${E.esc(judet)}` : ''}${dinLista ? '' : '<br><b>Școala nu era în listă: de verificat.</b>'}</p><p>${E.esc(nume)}<br>${E.esc(i.email)} · ${E.esc(tel || '')}</p><p>Invitat de ${E.esc(one('SELECT name FROM users WHERE id = ?', i.de_la)?.name || 'un coleg')}.</p>`);
   res.status(201).json({ ok: true });
 });
 

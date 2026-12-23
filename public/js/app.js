@@ -29,9 +29,11 @@ import { raportIrPagina } from './views/raport-ir.js';
 import { invitaPagina, invitatiePagina } from './views/invita.js';
 import { inscrierePagina, alaturaPagina, confirmaPagina, configScoli } from './views/inscriere-scoala.js';
 import { scoliGratuitePagina } from './views/scoli-gratuite.js';
+import { asistentIntrebariPagina } from './views/asistent-intrebari.js';
 import { sunetePornite, comutaSunete } from './sunete.js';
 import { pornesteGhid, ghidLaPrimaIntrare } from './ghid.js';
 import { pornesteContor, opresteContor } from './activitate.js';
+import { asistent } from './asistent.js';
 
 // Sigla sKOOLplay (Kooli pe butonul de „play”), cu „by sKOOLvers” dedesubt.
 const sigla = (cls = '') => h('span', { class: `sigla ${cls}`.trim() },
@@ -49,6 +51,7 @@ const routes = [
   ['/platforma/scoli/:id', platform.orgDetail, 'superadmin'],
   ['/platforma/licente', licentePagina, 'superadmin'],
   ['/platforma/scoli-gratuite', scoliGratuitePagina, 'superadmin'],
+  ['/platforma/intrebari-chat', asistentIntrebariPagina, 'superadmin'],
   ['/platforma/utilizatori', platform.users, 'superadmin'],
   ['/platforma/jurnal', jurnalPagina, 'superadmin'],
   ['/platforma/jurnal/scoala/:id', utilizareScoala, 'superadmin'],
@@ -238,6 +241,7 @@ async function render() {
   }
   if (seq !== renderSeq) return;
   const path = location.pathname;
+  asistent({ public: state.user ? 'scoala' : 'vizitator' }).arata(true); // 💬 Kooli, asistentul pentru adulți
 
   const resetare = new URLSearchParams(location.search).get('resetare');
   if (resetare && path === '/autentificare') return root.replaceChildren(await resetarePage(resetare));
@@ -353,6 +357,7 @@ function layout(main, path, routeOrgId) {
         navLink('/platforma/scoli', '🏫', 'Școli'),
         navLink('/platforma/licente', '🔑', 'Licențe'),
         navLink('/platforma/scoli-gratuite', '🎁', 'Școli înscrise gratuit'),
+        navLink('/platforma/intrebari-chat', '💬', 'Întrebări din chat'),
         navLink('/platforma/utilizatori', '👥', 'Utilizatori'),
         navLink('/platforma/jurnal', '📜', 'Jurnal activitate'),
         badgeRaportari(navLink('/platforma/intrebari-raportate', '🚩', 'Întrebări raportate')),
@@ -621,7 +626,7 @@ function loginPage() {
   const oferta = h('div');
   configScoli().then((c) => c.pornit && oferta.replaceChildren(h('div', { class: 'auth-familie auth-scoala' },
     h('b', {}, '🏫 Școala dumneavoastră nu are cont?'),
-    h('span', { class: 'muted small' }, `Încercați gratuit ${c.zile} de zile: ${c.invatatori} învățători și ${c.elevi} de elevi, fără card.`),
+    h('span', { class: 'muted small' }, `Încercați gratuit ${c.zile} de zile, cu până la ${c.invatatori} învățători din școală, fără card.`),
     h('a', { class: 'btn btn-primary btn-lg', href: '/incercati-gratuit', 'data-link': '' }, 'Încercați gratuit')))).catch(() => {});
   const form = h(
     'form',

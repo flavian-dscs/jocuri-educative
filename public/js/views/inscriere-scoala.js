@@ -1,5 +1,5 @@
 // 🏫 Gratuitatea pentru școli: „Încercați gratuit” (județ → localitate → școală → datele învățătorului),
-// linkul de invitație pentru al doilea învățător, confirmarea emailului și cardul perioadei gratuite.
+// linkul de invitație pentru colegi (până la 6 învățători), confirmarea emailului și cardul perioadei gratuite.
 import { api } from '../api.js';
 import { h, card, toast, fieldEl, formValues, fmtDate } from '../ui.js';
 
@@ -117,7 +117,7 @@ export async function inscrierePagina({ gata, autPage }) {
   const cfg = await configScoli();
   if (!cfg.pornit) {
     return autPage('🏫 Încercați gratuit', [
-      h('p', {}, `Școlile vor putea încerca sKOOLplay gratuit ${cfg.zile} de zile, pentru ${cfg.invatatori} învățători și ${cfg.elevi} de elevi.`),
+      h('p', {}, `Școlile vor putea încerca sKOOLplay gratuit ${cfg.zile} de zile, cu până la ${cfg.invatatori} învățători, fiecare cu clasa lui.`),
       h('p', { class: 'muted' }, 'Înscrierea pornește în curând. Până atunci, ne puteți scrie la ', h('a', { href: 'mailto:contact@digitalitysmart.ro' }, 'contact@digitalitysmart.ro'), '.'),
       h('p', {}, h('a', { href: '/autentificare', 'data-link': '' }, '← Înapoi la autentificare')),
     ]);
@@ -128,8 +128,8 @@ export async function inscrierePagina({ gata, autPage }) {
   const form = h('form', { class: 'form sc-form' },
     h('div', { class: 'sc-oferta' },
       h('div', {}, h('b', {}, `${cfg.zile} de zile`), h('small', {}, 'gratuit, fără card')),
-      h('div', {}, h('b', {}, `${cfg.invatatori} învățători`), h('small', {}, 'dumneavoastră + un coleg')),
-      h('div', {}, h('b', {}, `${cfg.elevi} de elevi`), h('small', {}, 'în una sau mai multe clase'))),
+      h('div', {}, h('b', {}, `până la ${cfg.invatatori} învățători`), h('small', {}, 'vă chemați colegii cu un link')),
+      h('div', {}, h('b', {}, `${cfg.elevi_pe_invatator || 30} de elevi`), h('small', {}, 'pentru fiecare învățător'))),
     h('h3', {}, 'Școala'),
     scoala.el,
     h('h3', {}, 'Datele dumneavoastră'),
@@ -209,7 +209,7 @@ async function copiaza(text) {
   }
 }
 
-/** Cardul perioadei gratuite, în pagina școlii: zile rămase, locuri, invitația pentru al doilea învățător. */
+/** Cardul perioadei gratuite, în pagina școlii: zile rămase, locuri, invitația pentru un coleg (oricare învățător). */
 export async function cardGratuit(orgId) {
   let d;
   try {
@@ -225,9 +225,9 @@ export async function cardGratuit(orgId) {
       h('code', { class: 'invitatie-link' }, r.link),
       h('button', { class: 'btn btn-sm', type: 'button', onclick: () => copiaza(r.link) }, '📋 Copiază'),
       navigator.share ? h('button', { class: 'btn btn-sm', type: 'button', onclick: () => navigator.share({ title: 'Invitație sKOOLplay', text: 'Te invit să folosim sKOOLplay la școală:', url: r.link }).catch(() => {}) }, '📤 Trimite') : null));
-  if (d.admin && d.invatatori.libere > 0) {
+  if (!d.platita && d.stare !== 'expirata' && d.invatatori.libere > 0) {
     zona.append(
-      d.invitatie_activa ? h('p', { class: 'muted small' }, `Ați creat deja un link, valabil până pe ${fmtDate(d.invitatie_activa)}. Unul nou îl înlocuiește pe cel vechi.`) : null,
+      d.invitatie_activa ? h('p', { class: 'muted small' }, `Ați creat deja un link, valabil până pe ${fmtDate(d.invitatie_activa)}. Unul nou îl înlocuiește pe cel vechi.`) : h('p', { class: 'small' }, `Chemați un coleg din școală: își face contul cu linkul și își adaugă clasa. Fiecare învățător aduce încă ${d.elevi.pe_invatator || 30} de locuri pentru elevi și își poate chema, la rândul lui, un coleg.`),
       h('button', { class: 'btn btn-primary', type: 'button', onclick: async (e) => {
         e.target.disabled = true;
         try {
@@ -236,7 +236,9 @@ export async function cardGratuit(orgId) {
           toast(ex.message, 'error');
           e.target.disabled = false;
         }
-      } }, '🤝 Invită al doilea învățător'));
+      } }, '🤝 Invită un coleg din școală'));
+  } else if (!d.platita && d.stare !== 'expirata' && d.invatatori.folosite >= 1) {
+    zona.append(h('p', { class: 'small muted' }, `Școala are toți cei ${d.invatatori.max_scoala} învățători ai perioadei gratuite. Pentru mai mulți, scrieți-ne la contact@digitalitysmart.ro.`));
   }
   const terminat = d.stare === 'expirata';
   return card(terminat ? '⏳ Perioada gratuită s-a încheiat' : `🎁 Perioada gratuită: ${d.zile === 1 ? 'ultima zi' : `încă ${d.zile} zile`}`, h('div', { class: 'stack' },
@@ -244,7 +246,7 @@ export async function cardGratuit(orgId) {
       ? 'Elevii și învățătorii au rămas în aplicație. Ca să porniți din nou jocurile, scrieți-ne la contact@digitalitysmart.ro sau introduceți codul de licență.'
       : `Gratuit până pe ${fmtDate(d.pana)}.`),
     h('div', { class: 'sc-locuri' },
-      h('span', {}, `👩‍🏫 ${d.invatatori.folosite} din ${d.invatatori.max} învățători`),
+      h('span', {}, `👩‍🏫 ${d.invatatori.folosite} din ${d.invatatori.max_scoala || d.invatatori.max} învățători`),
       h('span', {}, `🧒 ${d.elevi.folosite} din ${d.elevi.max} elevi`)),
     d.email_confirmat ? null : h('p', { class: 'small' }, '✉️ Vă rugăm să confirmați adresa de email (linkul din emailul de bun venit). ',
       h('a', { href: '#', onclick: async (e) => {

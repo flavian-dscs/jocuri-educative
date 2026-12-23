@@ -56,7 +56,7 @@ export async function invitaPagina() {
   });
   await incarca();
   return h('div', {},
-    pageHead('🤝 Invită un coleg', { sub: 'Știi un învățător din altă școală căruia i-ar plăcea jocurile? Trimite-i o invitație: școala lui primește 45 de zile gratuite, pentru 2 învățători și 60 de elevi.' }),
+    pageHead('🤝 Invită un coleg', { sub: 'Știi un învățător din altă școală căruia i-ar plăcea jocurile? Trimite-i o invitație: școala lui primește 45 de zile gratuite, iar el își poate chema colegii (până la 6 învățători).' }),
     h('div', { class: 'grid grid-2' },
       card('Trimite o invitație', h('div', { class: 'stack' }, form, info)),
       card('Cum funcționează', h('ol', { class: 'small', style: { margin: 0, paddingLeft: '18px', lineHeight: 1.7 } },
@@ -78,7 +78,7 @@ export async function invitatiePagina(token, { gata, autPage }) {
   const err = h('div', { class: 'form-error' });
   const scoala = alegeScoala(await configScoli());
   const form = h('form', { class: 'form sc-form' },
-    h('p', {}, h('b', {}, d.de_la), d.scoala_de_la ? ` (${d.scoala_de_la})` : '', ` te invită pe platformă. Școala ta primește ${d.zile} de zile gratuite, pentru 2 învățători și 60 de elevi.`),
+    h('p', {}, h('b', {}, d.de_la), d.scoala_de_la ? ` (${d.scoala_de_la})` : '', ` te invită pe platformă. Școala ta primește ${d.zile} de zile gratuite: pentru tine și pentru colegii pe care îi chemi (până la 6 învățători), fiecare cu clasa lui.`),
     fieldEl({ name: 'nume', label: 'Numele tău', required: true, value: d.nume || '' }),
     fieldEl({ name: 'email', label: 'Email', value: d.email, disabled: true }),
     fieldEl({ name: 'telefon', label: 'Telefon', type: 'tel', placeholder: '0722 123 456' }),

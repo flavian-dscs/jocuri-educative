@@ -4,9 +4,14 @@ Cerut de Flavian, 23 decembrie 2026. Starea: **aprobat, în lucru**. Deciziile l
 
 ## Ce primește școala
 
-- 2 conturi de învățător, 60 de elevi, **45 de zile**, gratuit, fără card.
-- Școala e identificată după **codul SIIIR**. Dacă alt învățător de la aceeași unitate se înscrie, primește și el
-  o gratuitate (încă 2 învățători + 60 de elevi, 45 de zile), ca un cont separat al aceleiași unități.
+- **45 de zile**, gratuit, fără card. Cel care face contul își cheamă un coleg cu un link; colegul îl poate chema
+  pe următorul și tot așa, **până la 6 învățători pe școală** (actualizat de Flavian, 23 dec.). Fiecare învățător
+  aduce 30 de locuri pentru elevi (o clasă): 2 învățători → 60 de elevi, 6 → 180.
+- Școala e identificată după **codul SIIIR**. Dacă alt învățător de la aceeași unitate se înscrie separat, primește
+  un cont gratuit separat, dar cei 6 învățători se socotesc pe tot codul SIIIR, în toate conturile gratuite ale școlii.
+  Al 7-lea învățător nu mai intră: primește mesajul că îl contactăm cu o ofertă, iar echipa primește un email.
+- Echipa primește un email la fiecare școală nouă și la fiecare învățător nou („de sunat” de la 3 învățători).
+  În „Școli înscrise gratuit” apar întâi școlile de sunat, cu butonul „Am sunat” și o notiță.
 - La final, școala trece pe „expirat”: datele rămân, elevii și învățătorii nu se șterg; jocurile și lecțiile
   se opresc până la o licență (cod de activare sau contract). Licențele de acum (`server/licente.js`) rămân neschimbate.
 
@@ -51,6 +56,9 @@ Cerut de Flavian, 23 decembrie 2026. Starea: **aprobat, în lucru**. Deciziile l
 
 1. Durata: **45 de zile**.
 2. Școală care are deja cont: **primește și ea o a doua gratuitate** (cont separat la aceeași unitate).
-3. Pornire: **doar la lansare** (comutator `SCOLI_GRATUIT=da`, implicit oprit cât suntem în teste).
+3. Pornire: **doar la lansare** (implicit oprit cât suntem în teste). Pentru teste se poate porni și opri din platformă,
+   „Școli înscrise gratuit” → „Pornește înscrierea” (`SCOLI_GRATUIT=da/nu` pe Render are întâietate).
+5. Licența plătită (din „Licențe”, ca până acum) încheie perioada gratuită: limitele de 6 învățători și invitațiile
+   colegilor nu se mai aplică, rămân cele din licență.
 4. Administratorul școlii: **cel care face contul**; directorul poate fi invitat ulterior.
 5. „Numărul profesorului” = numele și prenumele (plus email și telefon).

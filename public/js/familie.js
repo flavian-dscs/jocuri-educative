@@ -4,6 +4,7 @@ import { h, cuOchi, alCui } from './ui.js';
 import { avatar, avatarSVG } from './avatar.js';
 import { hartaEl, iconMaterie } from './harta.js';
 import * as Kooli from './kooli.js';
+import { asistent } from './asistent.js';
 import { tastaturaNumere, raspunsNumeric } from './tastatura-numere.js';
 import { cardStiaiAzi, fapteLectie } from './stiai-familie.js';
 import * as TimpOffline from './timp-offline.mjs';
@@ -48,13 +49,20 @@ let materieAleasa = {}; // pe copil: ultima materie deschisă
 
 // titlul ecranului (fără rândul mic de sub el): dacă se schimbă, e alt ecran și începe de sus
 const titluEcran = () => app.querySelector('.f-bara .nume')?.firstChild?.textContent ?? null;
+// 💬 asistentul Kooli e doar pentru adulți: la intrare și în zona părintelui, nu pe ecranele copilului
+let ecranAdult = false;
+const asistentul = () => {
+  asistent({ public: 'familie' }).arata(ecranAdult);
+  ecranAdult = false;
+};
 const pagina = (...k) => {
   const inainte = titluEcran();
   app.replaceChildren(h('main', { class: 'f-pagina' }, ...k));
   if (titluEcran() !== inainte) scrollTo(0, 0);
+  asistentul();
 };
 // ecranele scurte (cine învață, PIN-ul): la mijlocul ecranului, aproape de degetele copiilor
-const paginaCentrata = (...k) => app.replaceChildren(h('main', { class: 'f-pagina centru' }, ...k));
+const paginaCentrata = (...k) => (app.replaceChildren(h('main', { class: 'f-pagina centru' }, ...k)), asistentul());
 const card = (...k) => h('section', { class: 'f-card' }, ...k);
 const min = (sec) => Math.max(0, Math.ceil(sec / 60));
 Kooli.configureaza({ api: (url, body, method) => api(url, body, method) });
@@ -229,6 +237,7 @@ async function asteaptaPremium(incercare) {
 
 // =================================================================== intrarea în cont
 function intrare(tab = 'nou') {
+  ecranAdult = true;
   const err = new URLSearchParams(location.search).get('eroare');
   const mesaj = h('div', {}, err ? eroare(err) : null);
   const nou = tab === 'nou';
@@ -503,6 +512,7 @@ async function zonaParinte(mesajSus) {
   }
   if (!EU.parinte) return intrare('cont');
   if (!EU.zona) return cerePin(zonaParinte);
+  ecranAdult = true;
   const p = EU.parinte;
   const sus = h('div', {}, mesajSus ? h('div', { class: 'f-ok' }, mesajSus) : null);
 

@@ -1,6 +1,6 @@
 'use strict';
 // 🏫 Gratuitatea pentru școli: lista școlilor (județ → localitate → școală), „Încercați gratuit” (oprit în teste),
-// 45 de zile pentru 2 învățători și 60 de elevi, linkul pentru al doilea învățător, mementourile de 3 / 2 / 1 zile.
+// 45 de zile, lanțul de invitații până la 6 învățători pe școală (cod SIIIR), alertele pentru echipă, mementourile.
 const fs = require('node:fs');
 const os = require('node:os');
 const path = require('node:path');
@@ -46,7 +46,7 @@ test('gratuitatea pentru școli: înscriere, invitația colegului, limite și me
     const cfg = (await a('GET', '/scoli/config')).body;
     assert.equal(cfg.judete.length, 42);
     assert.equal(cfg.lista, true);
-    assert.deepEqual([cfg.zile, cfg.invatatori, cfg.elevi], [45, 2, 60]);
+    assert.deepEqual([cfg.zile, cfg.invatatori, cfg.elevi, cfg.elevi_pe_invatator], [45, 6, 60, 30]);
     assert.deepEqual((await a('GET', '/scoli/localitati?judet=Vâlcea')).body.localitati.map((l) => l.nume), ['Râmnicu Vâlcea', 'Valea Mare']);
     const sv = (await a('GET', '/scoli?judet=Vâlcea')).body.scoli;
     assert.deepEqual(sv.map((s) => s.statut), ['PJ', 'AR'], 'întâi PJ, apoi arondatele');
@@ -69,7 +69,7 @@ test('gratuitatea pentru școli: înscriere, invitația colegului, limite și me
     assert.equal(org.name, 'Școala Primară de Test Valea');
     assert.deepEqual([org.siiir, org.siiir_pj, org.county, org.city, org.phone], ['1000000002', '1000000001', 'Vâlcea', 'Valea Mare', '0722123456']);
     const lic = one('SELECT * FROM licenses WHERE org_id = ?', org.id);
-    assert.deepEqual([lic.plan, lic.max_teachers, lic.max_students], ['demo', 2, 60]);
+    assert.deepEqual([lic.plan, lic.max_teachers, lic.max_students], ['demo', 6, 60]);
     assert.equal(Math.round((Date.parse(lic.ends_on) - Date.parse(lic.starts_on)) / 864e5) + 1, 45, '45 de zile, azi inclusiv');
     const eu = (await a('GET', '/auth/me')).body;
     assert.equal(eu.user.email, 'ana@scoala.ro');
@@ -95,33 +95,51 @@ test('gratuitatea pentru școli: înscriere, invitația colegului, limite și me
     assert.equal(r3.status, 201);
     assert.equal(one('SELECT de_verificat FROM organizations WHERE id = ?', r3.body.orgId).de_verificat, 1);
 
-    // cardul perioadei gratuite
+    // cardul perioadei gratuite: 6 învățători pe școală (cod SIIIR), iar Ion are deja un cont gratuit la aceeași școală
     let g = (await a('GET', `/orgs/${org.id}/gratuit`)).body;
-    assert.deepEqual([g.gratuit, g.zile, g.invatatori.folosite, g.invatatori.libere, g.elevi.max, g.admin], [true, 45, 1, 1, 60, true]);
+    assert.deepEqual([g.gratuit, g.zile, g.invatatori.folosite, g.invatatori.libere, g.invatatori.max_scoala, g.elevi.max, g.admin], [true, 45, 1, 4, 6, 60, true]);
 
-    // linkul pentru al doilea învățător
-    const inv = (await a('POST', `/orgs/${org.id}/invitatie-coleg`, {})).body;
-    const token = inv.link.split('/alatura-te/')[1];
+    // lanțul de invitații: Ana îl cheamă pe Dan, Dan pe Eva, Eva pe Gigi, Gigi pe Hana
+    const intra = async (cine, deLa, nume, email) => {
+      const inv = await deLa('POST', `/orgs/${org.id}/invitatie-coleg`, {});
+      assert.equal(inv.status, 201, `${nume}: ${JSON.stringify(inv.body)}`);
+      const token = inv.body.link.split('/alatura-te/')[1];
+      const info = (await cine('GET', `/alatura-te/${token}`)).body;
+      assert.equal(info.scoala, 'Școala Primară de Test Valea');
+      const rc = await cine('POST', `/alatura-te/${token}`, { nume, functie: 'invatator', email, telefon: '0744 000 111', parola: 'parola123', acord: true });
+      assert.equal(rc.status, 201, JSON.stringify(rc.body));
+      assert.equal((await cine('POST', `/alatura-te/${token}`, {})).status, 410, 'linkul merge o singură dată');
+      return info;
+    };
     const coleg = sesiune();
-    const info = (await coleg('GET', `/alatura-te/${token}`)).body;
-    assert.equal(info.scoala, 'Școala Primară de Test Valea');
-    assert.equal(info.de_la, 'Ana Pop');
-    const rc = await coleg('POST', `/alatura-te/${token}`, { nume: 'Dan Matei', functie: 'invatator', email: 'dan@scoala.ro', telefon: '0744 000 111', parola: 'parola123', acord: true });
-    assert.equal(rc.status, 201, JSON.stringify(rc.body));
+    assert.equal((await intra(coleg, a, 'Dan Matei', 'dan@scoala.ro')).de_la, 'Ana Pop');
     assert.equal((await coleg('GET', '/auth/me')).body.orgs[0].role, 'profesor');
-    assert.equal((await coleg('POST', `/alatura-te/${token}`, {})).status, 410, 'linkul merge o singură dată');
-    assert.equal((await a('POST', `/orgs/${org.id}/invitatie-coleg`, {})).status, 409, 'nu mai sunt locuri de învățător');
-    assert.equal((await coleg('POST', `/orgs/${org.id}/invitatie-coleg`, {})).status, 403, 'doar administratorul invită');
 
-    // al doilea învățător își face singur clasa și adaugă elevi; limita de 60
+    // Dan își face singur clasa și adaugă elevi; cu 2 învățători, limita e de 60
     const cl = await coleg('POST', `/orgs/${org.id}/classes`, { grade: 2, letter: 'B' });
     assert.equal(cl.status, 201, JSON.stringify(cl.body));
     assert.equal(cl.body.class.homeroom_user_id, one('SELECT id FROM users WHERE email = ?', 'dan@scoala.ro').id);
     const elevi = Array.from({ length: 60 }, (_, i) => ({ first_name: `Elev${String.fromCharCode(65 + (i % 26))}${String.fromCharCode(65 + Math.floor(i / 26))}`, last_name: 'Test', gender: i % 2 ? 'F' : 'M' }));
     assert.equal((await coleg('POST', `/classes/${cl.body.class.id}/students`, { students: elevi })).status, 201);
-    assert.equal((await coleg('POST', `/classes/${cl.body.class.id}/students`, { first_name: 'Prea', last_name: 'Mult', gender: 'F' })).status, 409, 'cel mult 60 de elevi');
+    const unElev = { first_name: 'Încă', last_name: 'Unul', gender: 'F' };
+    assert.equal((await coleg('POST', `/classes/${cl.body.class.id}/students`, unElev)).status, 409, 'cel mult 60 de elevi cu 2 învățători');
+
+    trimise.length = 0;
+    const eva = sesiune();
+    await intra(eva, coleg, 'Eva Radu', 'eva@scoala.ro'); // un învățător invitat poate invita, la rândul lui
+    assert.ok(trimise.some((m) => /de sunat/.test(m.subject) && /3 din 6/.test(m.text)), 'echipa află că școala crește');
+    const gigi = sesiune();
+    await intra(gigi, eva, 'Gigi Stan', 'gigi@scoala.ro');
+    const hana = sesiune();
+    await intra(hana, gigi, 'Hana Ilie', 'hana@scoala.ro');
     g = (await a('GET', `/orgs/${org.id}/gratuit`)).body;
-    assert.deepEqual([g.invatatori.folosite, g.elevi.folosite], [2, 60]);
+    assert.deepEqual([g.invatatori.folosite, g.invatatori.libere, g.elevi.folosite, g.elevi.max], [5, 0, 60, 150], '5 aici + Ion = 6 la școală; 30 de elevi pe învățător');
+    assert.equal((await coleg('POST', `/classes/${cl.body.class.id}/students`, unElev)).status, 201, 'locurile pentru elevi au crescut');
+    assert.equal((await hana('POST', `/orgs/${org.id}/invitatie-coleg`, {})).status, 409, 'școala are 6 învățători');
+    assert.equal((await b('POST', `/orgs/${r2.body.orgId}/invitatie-coleg`, {})).status, 409, 'nici din celălalt cont gratuit al școlii');
+    trimise.length = 0;
+    assert.equal((await sesiune()('POST', '/inscriere-scoala', { ...date, nume: 'Zoe Vasile', email: 'zoe@scoala.ro' })).status, 409, 'nici o înscriere nouă la aceeași școală');
+    assert.ok(trimise.some((m) => /Școală plină/.test(m.subject) && /zoe@scoala\.ro/.test(m.text)), 'echipa află: e un client bun');
 
     // lista pentru noi
     const adm = sesiune();
@@ -129,7 +147,20 @@ test('gratuitatea pentru școli: înscriere, invitația colegului, limite și me
     const lista = (await adm('GET', '/platform/scoli-gratuite')).body;
     assert.equal(lista.scoli.length, 3);
     const s1 = lista.scoli.find((s) => s.id === org.id);
-    assert.deepEqual(s1.persoane.map((p) => [p.name, p.phone, p.confirmat]), [['Ana Pop', '0722123456', true], ['Dan Matei', '0744000111', false]]);
+    assert.deepEqual(s1.persoane.slice(0, 2).map((p) => [p.name, p.phone, p.confirmat]), [['Ana Pop', '0722123456', true], ['Dan Matei', '0744000111', false]]);
+    assert.equal(s1.persoane.length, 5);
+    assert.equal(s1.de_sunat, true);
+    assert.equal((await adm('POST', `/platform/scoli-gratuite/${org.id}/contact`, { nota: 'Le place, vor ofertă.' })).status, 200);
+    const s1b = (await adm('GET', '/platform/scoli-gratuite')).body.scoli.find((s) => s.id === org.id);
+    assert.deepEqual([s1b.de_sunat, s1b.nota_contact], [false, 'Le place, vor ofertă.']);
+    // comutatorul din platformă (fără SCOLI_GRATUIT pe server)
+    delete process.env.SCOLI_GRATUIT;
+    assert.equal((await adm('POST', '/platform/scoli-gratuite/pornit', { pornit: true })).body.pornit, true);
+    assert.equal((await a('GET', '/scoli/config')).body.pornit, true);
+    assert.equal((await adm('POST', '/platform/scoli-gratuite/pornit', { pornit: false })).body.pornit, false);
+    assert.equal((await a('POST', '/platform/scoli-gratuite/pornit', { pornit: true })).status, 403);
+    run("DELETE FROM setari WHERE cheie = 'scoli_gratuit'");
+    process.env.SCOLI_GRATUIT = 'da';
     assert.equal((await a('GET', '/platform/scoli-gratuite')).status, 403);
     const csv = await (await fetch(root + '/api/platform/scoli-gratuite.csv', { headers: { cookie: '' } })).status;
     assert.equal(csv, 401);
@@ -138,12 +169,12 @@ test('gratuitatea pentru școli: înscriere, invitația colegului, limite și me
     const pana = Date.parse(lic.ends_on);
     trimise.length = 0;
     assert.equal(await S.mementouri(pana - 5 * 864e5), 0);
-    // 4 = cei doi învățători de aici + câte unul la celelalte două școli înscrise azi
-    assert.equal(await S.mementouri(pana - 2 * 864e5 + 3600e3), 4, 'mai sunt 3 zile (ultima inclusă)');
+    // 7 = cei cinci învățători de aici + câte unul la celelalte două școli înscrise azi
+    assert.equal(await S.mementouri(pana - 2 * 864e5 + 3600e3), 7, 'mai sunt 3 zile (ultima inclusă)');
     assert.equal(await S.mementouri(pana - 2 * 864e5 + 7200e3), 0, 'o singură dată');
-    assert.equal(await S.mementouri(pana - 864e5 + 3600e3), 4);
-    assert.equal(await S.mementouri(pana + 3600e3), 4);
-    for (const cine of ['ana@scoala.ro', 'dan@scoala.ro', 'ion@scoala.ro', 'mara@scoala.ro']) assert.equal(trimise.filter((m) => m.to === cine).length, 3, cine);
+    assert.equal(await S.mementouri(pana - 864e5 + 3600e3), 7);
+    assert.equal(await S.mementouri(pana + 3600e3), 7);
+    for (const cine of ['ana@scoala.ro', 'dan@scoala.ro', 'hana@scoala.ro', 'ion@scoala.ro', 'mara@scoala.ro']) assert.equal(trimise.filter((m) => m.to === cine).length, 3, cine);
     assert.deepEqual([...new Set(trimise.map((m) => m.subject))], ['Mai aveți 3 zile gratuit pe sKOOLplay', 'Mai aveți 2 zile gratuit pe sKOOLplay', 'Mai aveți o zi gratuit pe sKOOLplay']);
     // mementourile vechi ale licențelor (30 și 7 zile) nu se trimit pentru perioada gratuită
     trimise.length = 0;
