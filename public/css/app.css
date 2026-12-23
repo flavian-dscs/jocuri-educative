@@ -1158,3 +1158,20 @@ img.emoji-rezerva { display: inline-block; width: 1.1em; height: 1.1em; margin: 
 .cab-sume { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; margin-bottom: 12px; }
 .cab-sume > .card { margin: 0; padding: 10px 14px; }
 .cab-sume b { font-size: 1.2em; }
+
+/* ---------- 📊 Rapoarte pentru contabilitate ---------- */
+.raport-bara { margin-bottom: 14px; }
+.raport-bara .field { margin: 0; }
+.raport-antet { margin: 4px 0 14px; }
+.raport-antet h2 { margin: 0 0 2px; font-size: 1.15rem; }
+.raport-nota { margin-top: 8px; padding: 8px 12px; border-radius: 8px; background: #fff7e6; border: 1px solid #f2c46d; color: #6b4a00; font-weight: 700; font-size: .9rem; }
+.raport-categorie h3 { font-size: 1rem; margin: 12px 0 4px; }
+.raport-categorie ul { margin: 0; padding-left: 1.2em; }
+.raport-contab td.num { white-space: nowrap; }
+@media print {
+  .ka-btn, .toasts, .demo-bara { display: none !important; }
+  .raport-contab .page-head .sub { display: none; }
+  .raport-contab .card, .raport-contab .tile { box-shadow: none; border: 1px solid #999; break-inside: avoid; }
+  .raport-contab .table-wrap { overflow: visible; }
+  .raport-nota { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+}

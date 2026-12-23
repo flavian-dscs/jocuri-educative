@@ -113,6 +113,7 @@ function completeazaAlopDemo() {
   const org = one('SELECT id FROM organizations WHERE name = ?', DEMO_NAME)?.id;
   if (!org) return;
   require('./routes/alop'); // tabelele ALOP și CFP
+  require('./routes/cab'); // coloanele CAB (la dosarele PRIMII plătite)
   if (one('SELECT 1 AS x FROM alop_dosare WHERE org_id = ?', org)) return;
   const id = (email) => one('SELECT id FROM users WHERE email = ?', email)?.id;
   const dir = id('director@scoala-demo.ro');
@@ -133,9 +134,12 @@ function completeazaAlopDemo() {
       ['Abonament internet, ianuarie', 'Internet Demo SRL', 'buget_local', '20.01.08 Poștă, telecomunicații, internet', 450, 'angajat', '', '', 8],
       ['Materiale didactice PRIMII (jocuri de citire)', 'Didactica Exemplu SRL', 'fonduri_externe', '20.01.09 Materiale și prestări de servicii cu caracter funcțional', 5400, 'viza_angajament', '', '', 7],
       ['Reparația robinetelor de la grupul sanitar', 'Instalații Demo SRL', 'buget_local', '20.02 Reparații curente', 980, 'propunere', '', '', 2],
+      // două cheltuieli PRIMII plătite (în luni diferite), ca să aibă ce arăta 📊 Rapoarte, pe proiect
+      ['Rechizite pentru elevii din grupul-țintă PRIMII', 'Papetăria Exemplu SRL', 'fonduri_externe', '20.01.09 Materiale și prestări de servicii cu caracter funcțional', 2350, 'platit', 'Factura nr. 3102 (demo)', 'OP nr. 198 (demo)', 45, 'primii'],
+      ['Gustări pentru „Școala după Școală” PRIMII', 'Catering Demo SRL', 'fonduri_externe', '20.01.09 Materiale și prestări de servicii cu caracter funcțional', 3120, 'platit', 'Factura nr. 515 (demo)', 'OP nr. 214 (demo)', 14, 'primii'],
     ];
     const ORDINE = ['propunere', 'viza_angajament', 'angajat', 'lichidat', 'ordonantare', 'viza_ordonantare', 'ordonantat', 'platit'];
-    dosare.forEach(([obiect, beneficiar, sursa, articol, sumaLei, stare, document, op, z], i) => {
+    dosare.forEach(([obiect, beneficiar, sursa, articol, sumaLei, stare, document, op, z, proiect = /PRIMII/.test(obiect) ? 'primii' : ''], i) => {
       const suma = Math.round(sumaLei * 100);
       const ajuns = ORDINE.indexOf(stare);
       const lichidat = ajuns >= 3 ? suma : null;
@@ -144,6 +148,9 @@ function completeazaAlopDemo() {
          VALUES (?, ?, ?, ?, ?, '', ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`,
         org, an, i + 1, obiect, beneficiar, sursa, articol, suma, stare, lichidat, document, op, cont, zi(z), zi(Math.max(z - ajuns * 2, 0)),
       ).lastInsertRowid);
+      if (proiect) run('UPDATE alop_dosare SET proiect = ? WHERE id = ?', proiect, dosarId);
+      // cele PRIMII plătite au și datele din CAB (inventate), ca să nu apară la „De făcut în CAB”
+      if (proiect && stare === 'platit') run('UPDATE alop_dosare SET cab_cod = ?, cab_indicator = ?, cab_data = ?, cab_receptie = ? WHERE id = ?', `DEMO-ANG-PRIMII-${i + 1}`, 'DEMO-PRIMII', zi(z - 2).slice(0, 10), zi(z - 4).slice(0, 10), dosarId);
       const pas = (p, detalii, cine, n) => run('INSERT INTO alop_pasi (dosar_id, pas, detalii, user_id, created_at) VALUES (?, ?, ?, ?, ?)', dosarId, p, detalii, cine, zi(n));
       const viza = (doc, s, n, rezultat = 'viza', motiv = '') => {
         nrViza += 1; // număr provizoriu; la final vizele se numerotează în ordinea datelor
@@ -321,6 +328,66 @@ function completeazaSalariiDemo() {
   });
 }
 
+/**
+ * 📊 Rapoarte în demo: cheltuielile PRIMII legate de proiect, echipa de proiect (directorul coordonator, contabilul
+ * responsabil financiar, secretara la administrativ), pontajul directorului pe proiect și câteva documente ale
+ * proiectului (PDF-uri de probă). Totul inventat; merge și pe o școală demo făcută mai demult.
+ */
+function completeazaRapoarteDemo() {
+  const org = one('SELECT id FROM organizations WHERE name = ?', DEMO_NAME)?.id;
+  if (!org) return;
+  require('./routes/alop'); // coloana „proiect”
+  require('./routes/pontaj');
+  const id = (email) => one('SELECT id FROM users WHERE email = ?', email)?.id;
+  const dir = id('director@scoala-demo.ro');
+  const cont = id('contabil@scoala-demo.ro');
+  const sec = id('secretariat@scoala-demo.ro');
+  if (!dir || !cont || !sec) return;
+  tx(() => {
+    run("UPDATE alop_dosare SET proiect = 'primii' WHERE org_id = ? AND proiect = '' AND obiect LIKE '%PRIMII%'", org);
+    for (const [uid, rol] of [[dir, 'coordonator'], [cont, 'financiar'], [sec, 'administrativ']])
+      run('INSERT OR IGNORE INTO primii_echipa (org_id, user_id, rol, created_by) VALUES (?, ?, ?, ?)', org, uid, rol, dir);
+    if (!one('SELECT 1 AS x FROM pontaj WHERE org_id = ? AND user_id = ?', org, dir)) {
+      const azi = new Date().toISOString().slice(0, 10);
+      for (let k = 1; k <= 50; k += 4) {
+        const d = new Date(Date.now() - k * 864e5);
+        if (d.getUTCDay() % 6 === 0) continue; // fără weekend
+        const zi = d.toISOString().slice(0, 10);
+        if (zi <= azi) run('INSERT INTO pontaj (org_id, user_id, zi, ore, activitate) VALUES (?, ?, ?, ?, ?)', org, dir, zi, 1.5, 'Coordonarea proiectului PRIMII (demo)');
+      }
+    }
+    // un lot de plăți (OPME) plătit, cu gustările PRIMII, ca să apară la „Loturi de plăți” în raportul pe luni
+    require('./routes/opme');
+    const gustari = one("SELECT * FROM alop_dosare WHERE org_id = ? AND stare = 'platit' AND obiect LIKE 'Gustări%PRIMII%'", org);
+    const cont3 = one("SELECT iban FROM contab_conturi WHERE org_id = ? AND sursa = 'fonduri_externe'", org);
+    if (gustari && cont3 && !one('SELECT 1 AS x FROM opme_loturi WHERE org_id = ?', org)) {
+      const plata = one("SELECT created_at FROM alop_pasi WHERE dosar_id = ? AND pas = 'plata'", gustari.id)?.created_at || new Date().toISOString().slice(0, 19).replace('T', ' ');
+      const ziPlata = plata.slice(0, 10);
+      const lot = Number(run(
+        "INSERT INTO opme_loturi (org_id, an, nr, sursa, cont, data_plata, stare, referinta, created_by, created_at, trimis_at, platit_at) VALUES (?, ?, 1, 'fonduri_externe', ?, ?, 'platit', 'DEMO-OPME-1', ?, ?, ?, ?)",
+        org, gustari.an, cont3.iban, ziPlata, cont, plata, plata, plata,
+      ).lastInsertRowid);
+      const op = `OPME DEMO-OPME-1 din ${ziPlata.split('-').reverse().join('.')}, poziția 1`;
+      run('INSERT INTO opme_pozitii (lot_id, pozitie, dosar_id, beneficiar, cui, iban, suma, explicatie, cab_cod, cab_indicator) VALUES (?, 1, ?, ?, ?, ?, ?, ?, ?, ?)',
+        lot, gustari.id, gustari.beneficiar, gustari.cui, gustari.iban, gustari.lichidat ?? gustari.suma, `c/v ${gustari.document}`.slice(0, 140), gustari.cab_cod, gustari.cab_indicator);
+      run('UPDATE alop_dosare SET op = ? WHERE id = ?', op, gustari.id);
+      run("UPDATE alop_pasi SET detalii = ? WHERE dosar_id = ? AND pas = 'plata'", `${op} · ${((gustari.lichidat ?? gustari.suma) / 100).toLocaleString('ro-RO', { minimumFractionDigits: 2 })} lei`, gustari.id);
+    }
+    if (!one('SELECT 1 AS x FROM primii_documente WHERE org_id = ?', org)) {
+      const PI = require('./demo-imagini');
+      const zi = (n) => new Date(Date.now() - n * 864e5).toISOString().slice(0, 19).replace('T', ' ');
+      [
+        ['buget', 'Bugetul proiectului PRIMII (exemplu)', 'buget-primii-demo.pdf', ['Document de proba, cu date inventate.', 'Materiale si servicii pentru grupul-tinta', 'Hrana pentru Scoala dupa Scoala']],
+        ['decizii', 'Decizia de numire a echipei de proiect (exemplu)', 'decizie-echipa-demo.pdf', ['Document de proba, cu date inventate.', 'Coordonator: directorul scolii', 'Responsabil financiar: contabilul scolii']],
+        ['rapoarte', 'Raportul lunar de activitate (exemplu)', 'raport-lunar-demo.pdf', ['Document de proba, cu date inventate.', 'Activitati remediale si Scoala dupa Scoala']],
+      ].forEach(([categorie, titlu, nume, linii], k) => {
+        const buf = PI.pdf(titlu, linii);
+        run('INSERT INTO primii_documente (org_id, categorie, titlu, nume, mime, marime, continut, created_by, created_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)', org, categorie, titlu, nume, 'application/pdf', buf.length, buf, k ? cont : dir, zi(40 - k * 12));
+      });
+    }
+  });
+}
+
 function seedDemo() {
   if (one('SELECT 1 AS x FROM organizations WHERE name = ?', DEMO_NAME)) {
     completeazaDemo();
@@ -330,6 +397,7 @@ function seedDemo() {
     completeazaOpmeDemo();
     completeazaForexebugDemo();
     completeazaSalariiDemo();
+    completeazaRapoarteDemo();
     return false;
   }
   tx(() => {
@@ -438,6 +506,7 @@ function seedDemo() {
   completeazaOpmeDemo();
   completeazaForexebugDemo();
   completeazaSalariiDemo();
+  completeazaRapoarteDemo();
   printAccounts();
   return true;
 }

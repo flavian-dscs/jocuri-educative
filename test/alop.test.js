@@ -38,10 +38,11 @@ test('ALOP și CFP: fluxul unei cheltuieli, drepturi, registru', async () => {
     const sec = await intra('secretariat@scoala-demo.ro');
     const prof = await intra('profesor@scoala-demo.ro');
 
-    // datele demo: 8 dosare, unul cu refuz de viză, vizele numerotate în ordinea datelor
+    // datele demo: 10 dosare (3 pe proiectul PRIMII), unul cu refuz de viză, vizele numerotate în ordinea datelor
     let r = await cont('GET', `/orgs/${org}/alop`);
     assert.equal(r.status, 200);
-    assert.equal(r.body.dosare.length, 8);
+    assert.equal(r.body.dosare.length, 10);
+    assert.equal(r.body.dosare.filter((d) => d.proiect === 'primii').length, 3);
     assert.equal(r.body.cfp.nume, 'Florin Matei');
     assert.ok(r.body.dosare.some((d) => d.stare === 'platit') && r.body.dosare.some((d) => d.stare === 'propunere'));
     const reg = (await cont('GET', `/orgs/${org}/cfp`)).body.vize;
@@ -66,7 +67,7 @@ test('ALOP și CFP: fluxul unei cheltuieli, drepturi, registru', async () => {
     assert.equal(r.status, 201);
     const id = r.body.dosar.id;
     assert.equal(r.body.dosar.suma, 123450);
-    assert.equal(r.body.dosar.cod, `${new Date().getFullYear()}/0009`);
+    assert.equal(r.body.dosar.cod, `${new Date().getFullYear()}/0011`);
     const pas = (c, body) => c('POST', `/orgs/${org}/alop/${id}/pas`, body);
 
     // 2. viza CFP: o dă doar persoana desemnată (contabilul din demo); directorul nu poate sări peste ea

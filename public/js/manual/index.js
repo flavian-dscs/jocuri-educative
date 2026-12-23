@@ -32,6 +32,7 @@ export const NOUTATI = [
       '💶 **Salarii (EduSAL)**: variabilele lunii (concedii, absențe, modificări, orele plătite cu ora aprobate) trimise contabilității, verificarea statului primit din EduSAL și dosarul ALOP pentru salarii.',
       '📅 **Forexebug**: calendarul raportărilor (ce e de depus și până când, ce e depus, validat sau respins, cu alerte pentru întârzieri) și reconcilierea plăților din ALOP cu cele raportate.',
       '💸 **Plăți (OPME)**: ordonanțările aprobate se adună în loturi, verificate (IBAN, CUI, contul de la Trezorerie, codul din CAB), cu borderou de tipărit; după plată, dosarele trec singure la „Plătit”.',
+      '📊 **Rapoarte** pentru contabilitate: pe luni (ALOP pe faze, sume pe articole bugetare, plăți OPME, plata cu ora, pontaj, variabilele EduSAL) și pe proiect (cheltuielile, pontajul și documentele PRIMII), cu descărcare pentru Excel și tipărire.',
       'Kooli apare peste tot cu poza lui (și în jocurile copilăriei jucate acasă „cu Kooli”), iar o imagine care nu se încarcă nu mai lasă semnul de imagine ruptă.',
       '📱 În aplicația de pe Android, butonul **„Înapoi”** al telefonului închide fereastra deschisă și duce la ecranul de dinainte, fără să închidă aplicația.',
       '⚽ **Opționalele de sport** pentru lecțiile animate: Ora de fotbal (CP–IV), Minibaschet și Minihandbal (III–IV), Viitorii olimpioni (IV), 127 de lecții cu reguli, mișcarea explicată, siguranță și fair-play, fiecare cu jocurile ei de întrebări.',

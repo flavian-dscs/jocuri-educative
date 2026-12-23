@@ -136,8 +136,13 @@ Detaliile, deciziile și lista platformelor din piață sunt în `docs/contabili
   - pentru toți: ore pe zi și activitate, ultimele 2 luni;
   - vede tot: directorul, secretariatul, contabilitatea, coordonatorul și responsabilul financiar PRIMII;
   - export CSV pentru Excel.
-- [ ] Mai departe: rapoarte pentru contabilitate (pe luni, pe proiect), încărcarea documentelor de către personal pe
-  categorii proprii (state, contracte), semnarea pontajului de director.
+- [x] Rapoarte pentru contabilitate (v128, nepublicat): pagina 📊 Rapoarte, pe luni (ALOP pe faze, articole bugetare cu
+  indicatorul CAB, loturi OPME, PCO, pontaj, variabilele EduSAL) și pe proiect (cheltuielile PRIMII, pontajul personalului
+  de proiect, documentele pe categorii), cu CSV pentru Excel și tipărire. Decizii: doar din datele platformei, fără
+  sume calculate; „Raport intern de lucru; nu înlocuiește raportările oficiale (Forexebug, EduSAL)”; drepturile sunt
+  cele ale paginilor de unde vin datele; dosarele ALOP se leagă de proiect (câmpul `proiect`, „🎯 Proiectul”).
+- [ ] Mai departe: încărcarea documentelor de către personal pe categorii proprii (state, contracte), semnarea
+  pontajului de director.
 
 ## Lista mare, în ordine (actualizată la 20 decembrie 2026)
 

@@ -20,7 +20,8 @@ function fisiereOffline() {
       else {
         const url = '/' + path.relative(PUBLIC, p).split(path.sep).join('/');
         // fără voci (zeci de mii de mp3-uri, câțiva GB) și fără ce ține doar de aplicația familiei sau de teste
-        if (url === '/sw.js' || /\.(map|md|txt)$/.test(url) || /^\/(familie|parinte|tema|diploma|audio\/|js\/noapte\/|_)/.test(url) || url.startsWith('/img/icon-')) continue;
+        // nici clipurile manualului (mari): se descarcă doar când omul apasă „▶️ Vezi clipul”
+        if (url === '/sw.js' || /\.(map|md|txt)$/.test(url) || /^\/(familie|parinte|tema|diploma|audio\/|js\/noapte\/|manual\/clipuri\/|_)/.test(url) || url.startsWith('/img/icon-')) continue;
         lista.push(url);
       }
     }
@@ -157,6 +158,7 @@ function createApp() {
   app.use('/api', require('./routes/edusal').router); // 💶 Salarii (EduSAL): variabilele lunii și verificarea statului primit
   app.use('/api', require('./routes/pco').router); // 🕐 plata cu ora (PCO), cu aprobarea directorului și statul pentru salarizare
   app.use('/api', require('./routes/pontaj').router); // ⏱️ pontajul (profesori, personal de proiect, secretariat, contabilitate)
+  app.use('/api', require('./routes/rapoarte').router); // 📊 rapoarte pentru contabilitate: pe luni și pe proiect (CSV, de tipărit)
   app.use('/api', require('./routes/album'));
   app.use('/api', require('./routes/desene').prof);
   app.use('/api', require('./routes/questions'));
@@ -186,6 +188,9 @@ function createApp() {
       `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${PAGINI_PUBLICE.map((p) => `  <url><loc>${baza}${p}</loc><lastmod>${PORNIT_LA}</lastmod><priority>${p === '/' || p === '/despre' ? '1.0' : '0.6'}</priority></url>`).join('\n')}\n</urlset>\n`,
     );
   });
+  // pagina „Manualul aplicației” (/manual) e a aplicației; dosarul public/manual/ ține doar clipurile ei
+  // (fără regula aceasta, express.static ar trimite /manual spre /manual/)
+  app.get('/manual', (_req, res) => res.sendFile(path.join(PUBLIC, 'index.html')));
   app.use(express.static(PUBLIC, { extensions: ['html'], maxAge: '1h' }));
   // paginile fără cont: tema elevului și pagina părinților
   app.get(/^\/verifica\/[A-Za-z0-9-]{4,20}\/?$/, (_req, res) => res.sendFile(path.join(PUBLIC, 'verifica.html')));

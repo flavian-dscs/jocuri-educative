@@ -63,6 +63,14 @@ CREATE TABLE IF NOT EXISTS contab_setari (
 );
 CREATE INDEX IF NOT EXISTS idx_alop_org ON alop_dosare(org_id, stare);`);
 
+// proiectele pe care se pot lega cheltuielile (pentru 📊 Rapoarte, pe proiect); deocamdată doar PRIMII
+const PROIECTE = { primii: 'PRIMII' };
+{
+  const col = db.prepare('PRAGMA table_info(alop_dosare)').all().map((c) => c.name);
+  if (!col.includes('proiect')) db.exec("ALTER TABLE alop_dosare ADD COLUMN proiect TEXT NOT NULL DEFAULT ''");
+}
+const proiectValid = (v) => (v ? oneOf(String(v), 'Proiectul', Object.keys(PROIECTE)) : '');
+
 const SURSE = { buget_local: 'Buget local', buget_stat: 'Buget de stat', venituri_proprii: 'Venituri proprii', fonduri_externe: 'Fonduri externe nerambursabile (de ex. PRIMII)' };
 const STARI = {
   propunere: 'Propunere de angajare',
@@ -116,6 +124,7 @@ function dosarOut(d) {
     cod: `${d.an}/${String(d.nr).padStart(4, '0')}`,
     stare_text: STARI[d.stare],
     sursa_text: SURSE[d.sursa],
+    proiect_text: PROIECTE[d.proiect] || '',
     la_rand: LA_RAND[d.stare] || null,
     zile_in_stare: zile,
     blocat: !!LA_RAND[d.stare] && zile >= ZILE_BLOCAT,
@@ -164,6 +173,7 @@ router.get('/orgs/:orgId/alop', (req, res) => {
     an,
     surse: SURSE,
     stari: STARI,
+    proiecte: PROIECTE,
     eu,
     cfp: cfp ? { id: cfp, nume: one('SELECT name FROM users WHERE id = ?', cfp)?.name } : null,
     personal: all("SELECT u.id, u.name, m.role FROM org_members m JOIN users u ON u.id = m.user_id WHERE m.org_id = ? AND m.active = 1 AND m.role IN ('contabilitate','secretariat','director') ORDER BY u.name", orgId),
@@ -197,14 +207,15 @@ router.post('/orgs/:orgId/alop', (req, res) => {
     sursa: oneOf(b.sursa, 'Sursa de finanțare', Object.keys(SURSE)),
     articol: str(b.articol, 'Articolul bugetar', { max: 80 }),
     suma: bani(b.suma, 'Suma'),
+    proiect: proiectValid(b.proiect),
   };
   if (v.iban && !require('../contab-verificari').ibanValid(v.iban)) throw new HttpError(400, 'IBAN-ul nu pare corect (RO + 22 de caractere, cu cifrele de control potrivite).');
   if (v.cui && !require('../contab-verificari').cuiValid(v.cui)) throw new HttpError(400, 'CUI-ul nu pare corect (verificați cifra de control).');
   const id = tx(() => {
     const nr = (one('SELECT MAX(nr) AS n FROM alop_dosare WHERE org_id = ? AND an = ?', orgId, an).n || 0) + 1;
     const r = run(
-      'INSERT INTO alop_dosare (org_id, an, nr, obiect, beneficiar, cui, iban, sursa, articol, suma, created_by) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)',
-      orgId, an, nr, v.obiect, v.beneficiar, v.cui, v.iban, v.sursa, v.articol, v.suma, req.user.id,
+      'INSERT INTO alop_dosare (org_id, an, nr, obiect, beneficiar, cui, iban, sursa, articol, suma, proiect, created_by) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)',
+      orgId, an, nr, v.obiect, v.beneficiar, v.cui, v.iban, v.sursa, v.articol, v.suma, v.proiect, req.user.id,
     );
     const id = Number(r.lastInsertRowid);
     pas(id, 'propunere', `${lei(v.suma)} lei · ${v.articol}`, req.user.id);
@@ -228,6 +239,20 @@ router.put('/orgs/:orgId/alop/:id', (req, res) => {
   const beneficiar = 'beneficiar' in b ? str(b.beneficiar, 'Beneficiarul', { max: 120 }) : d.beneficiar;
   run("UPDATE alop_dosare SET suma = ?, obiect = ?, articol = ?, beneficiar = ?, updated_at = datetime('now') WHERE id = ?", suma, obiect, articol, beneficiar, d.id);
   pas(d.id, 'corectura', `${lei(suma)} lei · ${articol}`, req.user.id);
+  res.json({ dosar: dosarOut(ia(orgId, d.id)) });
+});
+
+/** Proiectul pe care e cheltuiala (de ex. PRIMII), pentru raportul pe proiect. Se poate schimba oricând, cât dosarul nu e anulat. */
+router.put('/orgs/:orgId/alop/:id/proiect', (req, res) => {
+  const orgId = Number(req.params.orgId);
+  cereAcces(req, orgId);
+  const d = ia(orgId, req.params.id);
+  if (d.stare === 'anulat') throw new HttpError(409, 'Dosarul e anulat.');
+  const proiect = proiectValid(req.body?.proiect);
+  if (proiect === d.proiect) return res.json({ dosar: dosarOut(d) });
+  run('UPDATE alop_dosare SET proiect = ? WHERE id = ?', proiect, d.id);
+  pas(d.id, 'proiect', proiect ? `Pe proiectul ${PROIECTE[proiect]}` : 'Nu mai e pe un proiect', req.user.id);
+  log(req.user.id, orgId, 'ALOP: proiectul', { dosar: `${d.an}/${d.nr}`, proiect: proiect || '—' });
   res.json({ dosar: dosarOut(ia(orgId, d.id)) });
 });
 
@@ -362,4 +387,4 @@ router.get('/orgs/:orgId/cfp.csv', (req, res) => {
   ]));
 });
 
-module.exports = { router, SURSE, STARI, lei, bani, dosarOut, ia, pas, schimba, eContabil, eDirector };
+module.exports = { router, SURSE, STARI, PROIECTE, lei, bani, dosarOut, ia, pas, schimba, eContabil, eDirector };

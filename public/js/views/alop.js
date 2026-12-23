@@ -19,7 +19,7 @@ const PAS = {
   propunere: '📝 Propunere de angajare', corectura: '✏️ Corectură', viza_angajament: '✅ Viza CFP pe angajament', refuz_angajament: '⛔ Refuz de viză pe angajament',
   aprobare_angajament: '✔ Angajament aprobat de director', lichidare: '🧾 Lichidare (bun de plată)', ordonantare: '📤 Ordonanțare de plată',
   viza_ordonantare: '✅ Viza CFP pe ordonanțare', refuz_ordonantare: '⛔ Refuz de viză pe ordonanțare', aprobare_ordonantare: '✔ Ordonanțare aprobată de director',
-  plata: '💸 Plată', anulare: '✖ Anulat', cab: '📑 Datele din CAB', opme: '💸 Lotul de plăți (OPME)', beneficiar: '🏦 IBAN / CUI beneficiar',
+  plata: '💸 Plată', anulare: '✖ Anulat', cab: '📑 Datele din CAB', proiect: '🎯 Proiectul', opme: '💸 Lotul de plăți (OPME)', beneficiar: '🏦 IBAN / CUI beneficiar',
 };
 
 /** Fișa dosarului, de tipărit și semnat: datele cheltuielii, pașii parcurși și locurile pentru semnături. */
@@ -36,6 +36,7 @@ function tiparesteDosar(x) {
 <tr><th>Beneficiarul</th><td>${esc(d.beneficiar)}${d.cui ? ` · CUI ${esc(d.cui)}` : ''}${d.iban ? ` · IBAN ${esc(d.iban)}` : ''}</td></tr>
 <tr><th>Sursa de finanțare</th><td>${esc(d.sursa_text)}</td></tr>
 <tr><th>Articolul bugetar</th><td>${esc(d.articol)}</td></tr>
+${d.proiect_text ? `<tr><th>Proiectul</th><td>${esc(d.proiect_text)}</td></tr>` : ''}
 <tr><th>Suma angajată</th><td>${lei(d.suma)}</td></tr>
 ${d.lichidat != null ? `<tr><th>Suma lichidată (de plată)</th><td>${lei(d.lichidat)} · ${esc(d.document)}</td></tr>` : ''}
 ${d.cab_cod ? `<tr><th>Angajamentul în CAB</th><td>cod ${esc(d.cab_cod)}${d.cab_indicator ? ` · indicator ${esc(d.cab_indicator)}` : ''}</td></tr>` : ''}
@@ -120,6 +121,20 @@ export async function alopPagina({ params, refresh }) {
             m0?.close();
           },
         }), 'btn-primary');
+    if (m0 && x.stare !== 'anulat')
+      btn('🎯 Proiectul', () =>
+        formModal({
+          title: `Proiectul · dosarul ${x.cod}`,
+          intro: h('p', { class: 'muted' }, 'Cheltuielile legate de un proiect apar în 📊 Rapoarte, pe proiect.'),
+          fields: [{ name: 'proiect', label: 'Proiectul', type: 'select', value: x.proiect || '', options: [['', '— nu e pe un proiect —'], ...Object.entries(d.proiecte)] }],
+          onSubmit: async (v, m) => {
+            await api.put(`/orgs/${orgId}/alop/${x.id}/proiect`, v);
+            m.close();
+            m0.close();
+            toast('Am salvat proiectul dosarului.');
+            refresh();
+          },
+        }));
     if (m0 && x.stare !== 'anulat' && d.eu.contabil) btn('📑 Codul din CAB', () => cabDosar(orgId, x, () => { m0.close(); refresh(); }));
     if (!['platit', 'anulat'].includes(x.stare) && d.eu.director) btn('✖ Anulează', () => cuMotiv(x, 'anuleaza', `Anulare · dosarul ${x.cod}`, 'Motivul anulării', m0));
     return b;
@@ -138,6 +153,7 @@ export async function alopPagina({ params, refresh }) {
         h('dl', { class: 'dl' },
           h('dt', {}, 'Beneficiarul'), h('dd', {}, ds.beneficiar, ds.cui ? ` · CUI ${ds.cui}` : '', ds.iban ? ` · ${ds.iban}` : ''),
           h('dt', {}, 'Sursa și articolul'), h('dd', {}, `${ds.sursa_text} · ${ds.articol}`),
+          h('dt', {}, 'Proiectul'), h('dd', {}, ds.proiect_text || h('span', { class: 'muted' }, 'nu e pe un proiect')),
           h('dt', {}, 'Suma angajată'), h('dd', {}, lei(ds.suma)),
           ds.lichidat != null ? [h('dt', {}, 'Lichidat'), h('dd', {}, `${lei(ds.lichidat)} · ${ds.document}`)] : null,
           h('dt', {}, 'Angajamentul în CAB'), h('dd', {}, ds.cab_cod ? `cod ${ds.cab_cod}${ds.cab_indicator ? ` · indicator ${ds.cab_indicator}` : ''}${ds.cab_receptie ? ` · recepția înregistrată (${ds.cab_receptie})` : ''}` : h('span', { class: 'muted' }, 'fără cod încă')),
@@ -166,6 +182,7 @@ export async function alopPagina({ params, refresh }) {
         { row: [{ name: 'sursa', label: 'Sursa de finanțare', type: 'select', required: true, options: Object.entries(d.surse) }, { name: 'suma', label: 'Suma (lei)', required: true, placeholder: 'de ex. 1.250,00' }] },
         h('datalist', { id: 'alop-articole' }, ARTICOLE.map((a) => h('option', { value: a }))),
         { name: 'articol', label: 'Articolul bugetar', required: true, placeholder: 'de ex. 20.01.01 Furnituri de birou', list: 'alop-articole' },
+        { name: 'proiect', label: 'Proiectul (pentru raportul pe proiect)', type: 'select', value: '', options: [['', '— nu e pe un proiect —'], ...Object.entries(d.proiecte)] },
       ],
       submitLabel: 'Salvează propunerea',
       onSubmit: async (v, m) => {
@@ -194,7 +211,7 @@ export async function alopPagina({ params, refresh }) {
   const blocate = d.dosare.filter((x) => x.blocat);
   const coloane = [
     { label: 'Nr.', render: (x) => h('b', {}, x.cod) },
-    { label: 'Obiectul', render: (x) => h('div', { style: { minWidth: '160px' } }, x.obiect, h('div', { class: 'muted small' }, `${x.beneficiar} · ${x.articol}`)) },
+    { label: 'Obiectul', render: (x) => h('div', { style: { minWidth: '160px' } }, x.obiect, h('div', { class: 'muted small' }, `${x.beneficiar} · ${x.articol}${x.proiect_text ? ` · 🎯 ${x.proiect_text}` : ''}`)) },
     { label: 'Suma', class: 'num', render: (x) => lei(x.lichidat ?? x.suma) },
     { label: 'Starea', render: (x) => h('div', {}, h('span', { class: `badge ${CLS[x.stare]}` }, x.stare_text), x.blocat ? h('div', { class: 'small', style: { color: '#b45309' } }, `⚠️ de ${x.zile_in_stare} zile la ${CINE[x.la_rand]}`) : null) },
   ];

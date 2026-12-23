@@ -37,6 +37,7 @@ export async function birouPagina({ params }) {
       info.role !== 'proiect' ? h('a', { class: 'btn', href: `/scoala/${orgId}/opme`, 'data-link': '' }, '💸 Plăți (OPME)') : null,
       info.role !== 'proiect' ? h('a', { class: 'btn', href: `/scoala/${orgId}/forexebug`, 'data-link': '' }, '📅 Forexebug') : null,
       info.role !== 'proiect' ? h('a', { class: 'btn', href: `/scoala/${orgId}/salarii`, 'data-link': '' }, '💶 Salarii (EduSAL)') : null,
+      info.role !== 'proiect' ? h('a', { class: 'btn', href: `/scoala/${orgId}/rapoarte`, 'data-link': '' }, '📊 Rapoarte') : null,
       h('a', { class: 'btn', href: `/scoala/${orgId}/documente`, 'data-link': '' }, '📁 Documentele proiectului')),
     u && u.topClasses.length
       ? card('Cele mai active clase (30 de zile)', table([{ label: 'Clasa', render: (c) => c.name }, { label: 'Sesiuni', class: 'num', render: (c) => fmtNum(c.sessions) }], u.topClasses))
@@ -123,7 +124,8 @@ export async function pontajPagina({ params, refresh }) {
                 { label: 'Total', class: 'num', render: (p) => ore(p.ore) },
               ], d.persoane)
             : h('div', { class: 'empty' }, 'Nimeni nu a trecut ore în luna aceasta.'),
-          h('a', { class: 'btn btn-sm', href: `/api/orgs/${orgId}/pontaj.csv?luna=${d.luna}`, download: `pontaj-${d.luna}.csv` }, '⬇️ Export pentru Excel'))
+          [h('a', { class: 'btn btn-sm', href: `/api/orgs/${orgId}/pontaj.csv?luna=${d.luna}`, download: `pontaj-${d.luna}.csv` }, '⬇️ Export pentru Excel'),
+            h('a', { class: 'btn btn-sm', href: `/scoala/${orgId}/rapoarte?tip=proiect`, 'data-link': '' }, '📊 Raportul proiectului')])
       : null,
   );
 }

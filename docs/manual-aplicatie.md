@@ -105,7 +105,7 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
 | `art-scoala.js` | Primii pași și școala (director, profesori) |
 | `art-clasa.js` | La clasă: lecții, jocuri, unelte |
 | `art-elevi.js` | Elevii: evaluare, teme, ÎR, părinți, fișa elevului |
-| `art-birou.js` | Biroul școlii: pontaj, plata cu ora, ALOP și CFP, bugetul și CAB, plățile OPME, Forexebug, salariile EduSAL, documente |
+| `art-birou.js` | Biroul școlii: pontaj, plata cu ora, ALOP și CFP, bugetul și CAB, plățile OPME, Forexebug, salariile EduSAL, rapoartele, documente |
 
 - Fiecare articol are: `id`, `titlu` (o întrebare), `roluri`, `pagini` (rutele din `public/js/app.js` unde apare la
   „❔ Cum fac?”), `cuvinte` (sinonime pentru căutare), `pasi` și `note`. Butoanele se scriu **îngroșat**, cu „…”.
@@ -184,7 +184,18 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
 - **Fișele pentru ședință**: mesajul și observațiile se salvează în cont și se văd de pe orice calculator; observațiile
   unui copil apar și pe fișele tipărite pentru toată clasa.
 - **🧾 ALOP și CFP**: cheltuielile, de la propunere la plată, cu viza CFP, aprobarea directorului, registrul vizelor și
-  execuția pe articole bugetare. În școala demo: 8 dosare inventate, în toate stările.
+  execuția pe articole bugetare. În școala demo: 10 dosare inventate, în toate stările (3 pe proiectul PRIMII).
+  Fiecare dosar se poate lega de un proiect (câmpul „Proiectul” la propunere sau „🎯 Proiectul” în fișa dosarului).
+- **📊 Rapoarte** (Biroul școlii, pagina `/scoala/:id/rapoarte`): rapoarte interne de lucru pentru contabilitate, doar din
+  ce e trecut în platformă, pe o lună sau pe un interval (cel mult 24 de luni). **Pe luni**: ALOP pe faze (propuneri,
+  angajamente aprobate, lichidări, ordonanțări aprobate, plăți, după data pasului), sumele pe surse și articole bugetare
+  cu indicatorul din CAB și angajamentele fără cod, loturile OPME, orele PCO (aprobate / neaprobate), pontajul pe
+  persoane, variabilele EduSAL și totalurile statului primit. **Pe proiect** (PRIMII): cheltuielile legate de proiect
+  (angajat, ordonanțat, plătit, rămas, pe articole și pe luni), pontajul echipei de proiect, documentele pe categorii.
+  „⬇️ Pentru Excel” (CSV cu `;` și BOM) și „🖨️ Tipărește”; pe raport scrie „Raport intern de lucru; nu înlocuiește
+  raportările oficiale (Forexebug, EduSAL).” Drepturile sunt cele ale paginilor de unde vin datele (coordonatorul și
+  responsabilul financiar PRIMII văd doar pontajul și documentele, din „⏱️ Pontaj” → „📊 Raportul proiectului”).
+  Articole noi: `birou-rapoarte-luni`, `birou-rapoarte-proiect`.
 - **📑 Bugetul și CAB**: creditele aprobate pe sursă și articol, cu istoricul modificărilor; disponibilul (credite −
   angajat − în curs de angajare); viza CFP pe angajament nu trece peste credite; codul și indicatorul angajamentului
   din CAB pe fiecare dosar (amintite la plată); lista „De făcut în CAB” (angajamente fără cod, recepții neînregistrate,

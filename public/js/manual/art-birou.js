@@ -1,4 +1,4 @@
-// Articolele manualului: biroul școlii (personal, pontaj, plata cu ora, ALOP și CFP, bugetul și CAB, plățile OPME, Forexebug, salariile EduSAL, licența). Se actualizează odată cu paginile.
+// Articolele manualului: biroul școlii (personal, pontaj, plata cu ora, ALOP și CFP, bugetul și CAB, plățile OPME, Forexebug, salariile EduSAL, rapoartele, licența). Se actualizează odată cu paginile.
 export default [
   {
     id: 'birou-conturi-personal',
@@ -10,7 +10,7 @@ export default [
     note: [
       'Contul îl face directorul din **🎓 Profesori și personal**. Personalul de proiect (de exemplu, expertul angajat în PRIMII) îl poate face și coordonatorul de proiect.',
       'Nu există limită: se pot face oricâte conturi de acest fel și nu ocupă locuri de profesor din licență.',
-      'Văd: **🗂️ Biroul școlii**, **⏱️ Pontaj** și **📁 Documente**. Secretariatul și contabilitatea văd și **🕐 Plata cu ora**, **🧾 ALOP și CFP**, **📑 Bugetul și CAB**, **💸 Plăți (OPME)**, **📅 Forexebug** și **💶 Salarii (EduSAL)**.',
+      'Văd: **🗂️ Biroul școlii**, **⏱️ Pontaj** și **📁 Documente**. Secretariatul și contabilitatea văd și **🕐 Plata cu ora**, **🧾 ALOP și CFP**, **📑 Bugetul și CAB**, **💸 Plăți (OPME)**, **📅 Forexebug**, **💶 Salarii (EduSAL)** și **📊 Rapoarte**.',
       'Nu văd clasele, elevii (nici numele lor), jocurile, lecțiile, întrebările, temele și invitațiile.',
       'Secretariatul vede emailul și telefonul colegilor; contabilitatea și personalul de proiect, doar numele.',
     ],
@@ -25,7 +25,7 @@ export default [
     note: [
       'Sus: licența școlii, numărul de elevi, de clase și de profesori.',
       'Clasele cele mai active și lista personalului.',
-      'Scurtături spre **⏱️ Pontaj**, **🕐 Plata cu ora**, **🧾 ALOP și CFP**, **📑 Bugetul și CAB**, **💸 Plăți (OPME)**, **📅 Forexebug**, **💶 Salarii (EduSAL)** și **📁 Documente**.',
+      'Scurtături spre **⏱️ Pontaj**, **🕐 Plata cu ora**, **🧾 ALOP și CFP**, **📑 Bugetul și CAB**, **💸 Plăți (OPME)**, **📅 Forexebug**, **💶 Salarii (EduSAL)**, **📊 Rapoarte** și **📁 Documente**.',
     ],
   },
   {
@@ -141,6 +141,7 @@ export default [
       'Dacă articolul are bugetul introdus în **📑 Bugetul și CAB**, viza CFP pe angajament nu se poate da peste creditele disponibile.',
       'După un refuz de viză, propunerea se corectează și se trimite din nou. O ordonanțare refuzată se întoarce la lichidare.',
       'Plata propriu-zisă se face tot prin Trezorerie.',
+      'O cheltuială pe un proiect (de exemplu, PRIMII) se leagă de proiect la propunere (câmpul „Proiectul”) sau, din „Deschide”, cu **„🎯 Proiectul”**. Apare apoi în **📊 Rapoarte**, pe proiect.',
       'Profesorii și personalul de proiect nu au acces.',
     ],
   },
@@ -305,6 +306,46 @@ export default [
       'Numele se potrivesc fără diacritice și în orice ordine a cuvintelor.',
       'După ce s-a făcut dosarul ALOP, statul lunii nu se mai schimbă.',
       'Statul îl încarcă și dosarul îl face doar contabilitatea.',
+    ],
+  },
+  {
+    id: 'birou-rapoarte-luni',
+    titlu: 'Cum fac un raport pe luni pentru contabilitate?',
+    roluri: ['director', 'secretariat', 'contabilitate'],
+    pagini: ['/scoala/:orgId/rapoarte'],
+    cuvinte: 'raport rapoarte luna lunar interval contabilitate angajamente plati ordonantari alop cab opme pco pontaj edusal excel tiparire centralizator',
+    pasi: [
+      'Meniu → **📊 Rapoarte** → **📅 Pe luni**.',
+      'La „De la” și „Până la” alegeți lunile (pentru o singură lună, aceeași la amândouă), apoi apăsați **Arată raportul**.',
+      'Raportul are, pe rând: ALOP pe faze (propuneri, angajamente aprobate, lichidări, ordonanțări aprobate, plăți), sumele pe surse și articole bugetare (cu indicatorul din CAB), loturile de plăți (OPME), plata cu ora, pontajul și variabilele EduSAL ale lunilor.',
+      'Apăsați **⬇️ Pentru Excel** ca să descărcați tabelul sau **🖨️ Tipărește** pentru hârtie (meniul și butoanele nu apar pe foaie).',
+    ],
+    note: [
+      'Raportul e intern, de lucru: nu înlocuiește raportările oficiale (Forexebug, EduSAL). Scrie asta și pe el.',
+      'Se adună doar ce e trecut în platformă. Nu se calculează salarii și nu apar sume noi: brutul și netul sunt cele din statul primit din EduSAL.',
+      'Un dosar ALOP intră în luna în care a făcut pasul (de exemplu, plata în luna plății). Dosarele anulate nu se numără.',
+      'Se pot alege cel mult 24 de luni deodată.',
+      'Îl văd directorul, secretariatul și contabilitatea.',
+    ],
+  },
+  {
+    id: 'birou-rapoarte-proiect',
+    titlu: 'Cum fac raportul pe proiect (de exemplu, PRIMII)?',
+    roluri: ['director', 'secretariat', 'contabilitate', 'profesor', 'proiect'],
+    pagini: ['/scoala/:orgId/rapoarte', '/scoala/:orgId/pontaj'],
+    cuvinte: 'raport proiect primii cheltuieli proiect pontaj personal proiect documente categorii coordonator responsabil financiar',
+    pasi: [
+      'Meniu → **📊 Rapoarte** → **🎯 Pe proiect**. Coordonatorul și responsabilul financiar PRIMII ajung aici din **⏱️ Pontaj** → **📊 Raportul proiectului**.',
+      'Ca o cheltuială să intre în raport, în **🧾 ALOP și CFP** alegeți proiectul la propunere sau, la un dosar deschis, apăsați **🎯 Proiectul**.',
+      'Alegeți lunile la „De la” și „Până la” și apăsați **Arată raportul**.',
+      'Descărcați cu **⬇️ Pentru Excel** sau tipăriți cu **🖨️ Tipărește**.',
+    ],
+    note: [
+      'Cheltuielile proiectului (angajat, ordonanțat, plătit, rămas de plătit) se arată toate, de la început; tabelul pe luni și pontajul, doar pentru perioada aleasă.',
+      'Pontajul personalului de proiect: echipa din 🎯 PRIMII și conturile de personal de proiect, cu toate orele trecute de ei în ⏱️ Pontaj.',
+      'Documentele proiectului apar pe categorii (titlul, fișierul, data); se deschid din **📁 Documente**.',
+      'Fiecare vede doar ce vede și pe pagina de unde vin datele: cheltuielile, directorul, secretariatul și contabilitatea; coordonatorul și responsabilul financiar PRIMII văd pontajul și documentele.',
+      'Raportul e intern, de lucru: nu înlocuiește raportările oficiale.',
     ],
   },
   {

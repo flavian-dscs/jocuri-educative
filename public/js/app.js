@@ -32,6 +32,7 @@ import { cabPagina } from './views/cab.js';
 import { opmePagina } from './views/opme.js';
 import { forexebugPagina } from './views/forexebug.js';
 import { edusalPagina } from './views/edusal.js';
+import { rapoartePagina } from './views/rapoarte.js';
 import { raportIrPagina } from './views/raport-ir.js';
 import { invitaPagina, invitatiePagina } from './views/invita.js';
 import { inscrierePagina, alaturaPagina, confirmaPagina, configScoli } from './views/inscriere-scoala.js';
@@ -86,6 +87,7 @@ const routes = [
   ['/scoala/:orgId/opme', opmePagina],
   ['/scoala/:orgId/forexebug', forexebugPagina],
   ['/scoala/:orgId/salarii', edusalPagina],
+  ['/scoala/:orgId/rapoarte', rapoartePagina],
   ['/scoala/:orgId/documente', documentePagina],
   ['/scoala/:orgId/raport-ir', raportIrPagina],
   ['/clasa/:id', classroom.classPage],
@@ -420,7 +422,7 @@ function layout(main, path, routeOrgId) {
         h('div', { class: 'nav-title' }, org ? org.name : 'Școala'),
         switcher,
         ...(personal
-          ? [navLink(`${base}/birou`, '🗂️', 'Biroul școlii'), role !== 'proiect' ? navLink(`${base}/plata-cu-ora`, '🕐', 'Plata cu ora') : null, role !== 'proiect' ? navLink(`${base}/alop`, '🧾', 'ALOP și CFP') : null, role !== 'proiect' ? navLink(`${base}/cab`, '📑', 'Bugetul și CAB') : null, role !== 'proiect' ? navLink(`${base}/opme`, '💸', 'Plăți (OPME)') : null, role !== 'proiect' ? navLink(`${base}/forexebug`, '📅', 'Forexebug') : null, role !== 'proiect' ? navLink(`${base}/salarii`, '💶', 'Salarii (EduSAL)') : null, navLink(`${base}/pontaj`, '⏱️', 'Pontaj'), navLink(`${base}/documente`, '📁', 'Documente')]
+          ? [navLink(`${base}/birou`, '🗂️', 'Biroul școlii'), role !== 'proiect' ? navLink(`${base}/plata-cu-ora`, '🕐', 'Plata cu ora') : null, role !== 'proiect' ? navLink(`${base}/alop`, '🧾', 'ALOP și CFP') : null, role !== 'proiect' ? navLink(`${base}/cab`, '📑', 'Bugetul și CAB') : null, role !== 'proiect' ? navLink(`${base}/opme`, '💸', 'Plăți (OPME)') : null, role !== 'proiect' ? navLink(`${base}/forexebug`, '📅', 'Forexebug') : null, role !== 'proiect' ? navLink(`${base}/salarii`, '💶', 'Salarii (EduSAL)') : null, role !== 'proiect' ? navLink(`${base}/rapoarte`, '📊', 'Rapoarte') : null, navLink(`${base}/pontaj`, '⏱️', 'Pontaj'), navLink(`${base}/documente`, '📁', 'Documente')]
           : [
               isAdmin ? navLink(base, '🏠', 'Panoul școlii', true) : null,
               navLink(`${base}/clasele-mele`, '⭐', 'Clasele mele'),
@@ -438,6 +440,7 @@ function layout(main, path, routeOrgId) {
               isAdmin ? navLink(`${base}/opme`, '💸', 'Plăți (OPME)') : null,
               isAdmin ? navLink(`${base}/forexebug`, '📅', 'Forexebug') : null,
               isAdmin ? navLink(`${base}/salarii`, '💶', 'Salarii (EduSAL)') : null,
+              isAdmin ? navLink(`${base}/rapoarte`, '📊', 'Rapoarte') : null,
               isAdmin ? navLink(`${base}/raport-ir`, '📈', 'Raportul ÎR') : null,
               isAdmin ? navLink(`${base}/jurnal`, '📜', 'Jurnal') : null,
             ]),

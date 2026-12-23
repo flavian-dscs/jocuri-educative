@@ -180,8 +180,10 @@ De întrebat contabilul (pentru PCO):
 - **Fișa dosarului** se tipărește cu pașii și cu semnăturile compartimentului de specialitate, CFP și ordonatorului de
   credite. Formularele oficiale (propunerea de angajare, angajamentul bugetar, ordonanțarea de plată, după OMFP
   1792/2002) le facem după ce le confirmăm cu contabilul, după modelele lui.
-- În școala demo: 8 dosare inventate, cu furnizori fictivi, în toate stările. Unul are un refuz de viză corectat, iar
-  altul stă de 5 zile la director.
+- În școala demo: 10 dosare inventate, cu furnizori fictivi, în toate stările. Unul are un refuz de viză corectat, iar
+  altul stă de 5 zile la director. Trei sunt pe proiectul PRIMII (două plătite, în luni diferite, una printr-un lot OPME).
+- **Proiectul** (de ex. PRIMII): fiecare dosar se poate lega de un proiect, la propunere sau cu „🎯 Proiectul” din fișa
+  dosarului (coloana `proiect` pe `alop_dosare`). Schimbarea rămâne în pașii dosarului.
 
 De întrebat contabilul (pentru ALOP și CFP), în afară de ce e în planul discuției:
 - Numerotarea documentelor e pe an, pe tip de document sau pe articol?
@@ -282,3 +284,33 @@ De întrebat contabilul (pentru EduSAL):
 - Ce coloane are statul sau centralizatorul pe care îl exportați din EduSAL? Ce sumă trece în ALOP (brut + CAM?)
 - Pe ce articole împărțiți salariile (10.01.01, 10.01.05 sporuri, 10.03.07 CAM)? Un dosar sau mai multe pe lună?
 - Ce variabile vă trimite acum secretariatul și în ce formă?
+
+## 📊 Rapoarte pentru contabilitate (v128)
+
+- Pagina **📊 Rapoarte** (meniul Biroului școlii; la director, în meniul școlii). Doar din datele platformei: nu calculăm
+  salarii și nu facem sume noi. Pe fiecare raport: „Raport intern de lucru; nu înlocuiește raportările oficiale
+  (Forexebug, EduSAL).” Nu ghicim formatele oficiale.
+- **Perioada**: o lună sau un interval „de la – până la” (cel mult 24 de luni).
+- **Pe luni** (directorul, secretariatul, contabilitatea, ca în ALOP):
+  - ALOP pe faze, pe luni: propuneri, angajamente aprobate, lichidări, ordonanțări aprobate, plăți (număr și sumă).
+    Dosarul intră în luna pasului; anulatele nu se numără. La propunere și aprobare contează suma angajată, apoi suma
+    lichidată;
+  - pe surse și articole bugetare: angajat, ordonanțat, plătit, indicatorul din CAB, angajamentele fără cod CAB;
+  - loturile OPME cu data plății în perioadă; orele PCO pe persoane și luni, cu starea lunii; pontajul pe persoane;
+  - EduSAL pe luni: starea, variabilele (zile CO, CM, CFP, absențe, alte modificări), orele PCO aprobate și totalurile
+    statului primit (brut, net), așa cum le-a lipit contabilul.
+- **Pe proiect** (PRIMII): cheltuielile legate de proiect (toate, de la început: în curs, angajat, ordonanțat, plătit,
+  rămas; pe articole; pe luni în perioadă), pontajul personalului de proiect (echipa PRIMII și conturile de personal de
+  proiect, toate orele lor din pontaj), documentele proiectului pe categorii. Fiecare parte o vede cine o vede și pe
+  pagina ei: cheltuielile, ca în ALOP; pontajul, ca în ⏱️ Pontaj (și coordonatorul, responsabilul financiar PRIMII);
+  documentele, ca în 📁 Documente.
+- **Export**: CSV pentru Excel (`;`, BOM UTF-8, sumele cu virgulă, ca celelalte exporturi) și „🖨️ Tipărește” (pagina
+  fără meniu și butoane).
+- În școala demo: lunile trecute au plăți, un lot OPME plătit, ore PCO aprobate, variabile EduSAL și stat; PRIMII are
+  echipa (directorul coordonator, contabilul responsabil financiar, secretara la administrativ), pontaj și 3 documente
+  de probă.
+
+De întrebat contabilul (pentru rapoarte):
+- Ce rapoarte lunare vă cer acum directorul sau ISJ, în afară de Forexebug și EduSAL? Pe ce coloane?
+- La proiect: raportați cheltuielile după data plății sau după data facturii (lichidării)?
+- Pontajul personalului de proiect trebuie separat pe activități (ore pe proiect / alte ore)?
