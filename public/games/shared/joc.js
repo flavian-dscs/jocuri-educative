@@ -496,7 +496,8 @@
       .replace(/\s+/g, ' ')
       .trim();
   }
-  const DIACRITICE = /[ăâîșțşţ]/i;
+  const DIACRITICE = { test: (x) => eRomanesc(String(x)) };
+  const eRomanesc = (x) => /[ășțşţ]/i.test(x) || (/[âî]/i.test(x) && !/[éèêëçàùûôœ’']|(^|\s)(le|la|les|un|une|des|du)(\s|$)/i.test(x)); // â/î sunt și în franceză (gâteau, s’il te plaît): acolo nu înseamnă română
   // Vocea: doar vocea înregistrată a lui Kooli (public/js/voce-inregistrata.mjs), propoziție cu propoziție.
   // Vocea dispozitivului NU se folosește niciodată: o propoziție fără fișier înregistrat se sare.
   let modulVoce = null;

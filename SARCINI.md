@@ -440,6 +440,13 @@ Nimic nu are voie să iasă din ecran pe lățime, nici pe 344 px.
 - [x] Card nou acasă: „🎮 Hai la joacă”. Verificat: nu mai rămâne nicio cale din aplicația familiei spre jocurile pe echipe (acestea rămân doar pentru clasă / tablă).
 - [ ] Mai târziu: părintele cu contul lui, de pe telefonul lui (duel live părinte–copil pe două dispozitive).
 
+## Franceza: cuvintele cu â / î (23 dec.)
+- [x] „le gâteau”, „s’il te plaît”, „la maîtresse” erau luate drept românești (din cauza lui â / î) și le citea vocea
+  românească. Acum regula e: română = are ă / ș / ț, sau are â / î fără semnele franceze (é, è, ç, ’, „le”, „la”…).
+  Aceeași regulă în joc.js, kooli.js, intrebari.js și scripts/voci-texte.mjs (cheile vocilor rămân la fel peste tot).
+- [ ] Vocile franțuzești pentru aceste ~24 de propoziții (≈330 de caractere, sub 200 de credite): cu următorul lot de voci.
+  Până atunci, ele nu se aud (mai bine decât pronunțate greșit).
+
 ## Vocea: semnele și variantele sărite (făcut)
 - [x] Semnele din matematică se spun în cuvinte: „5 + 3” → „cinci plus trei”, „8 − 2”, „2 × 4” → „doi ori patru”, „12 : 3”, „5 < 7” → „cinci este mai mic decât șapte”; un semn singur, ca variantă: „Semnul mai mic / mai mare / egal”. (Serverul ștergea semnele înainte de voce.) Orele („7:30”) și anii („101–102”) rămân neatinse.
 - [x] Variantele nu se mai sar pe tăcute în aplicația de pe telefon: serverul pune cererile către ElevenLabs la rând (câte 3 deodată, cu reîncercare la „prea multe”), iar telefonul mai cere o dată vocea unei variante care n-a venit. Plafonul de texte noi pe zi/copil: 1000.

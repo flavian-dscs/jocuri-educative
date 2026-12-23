@@ -37,14 +37,15 @@ const faraEmoji = (t) => String(t ?? '').replace(/\p{Extended_Pictographic}|\uFE
 function vorbitDinJoc() {
   const src = require('node:fs').readFileSync(path.join(RADACINA, 'public/games/shared/joc.js'), 'utf8');
   const a = src.indexOf('  const SEMN_SINGUR');
-  const b = src.indexOf('  const DIACRITICE = /[ăâîșțşţ]/i;');
+  const b = src.indexOf('  const DIACRITICE = {');
   if (a < 0 || b < 0) throw new Error('nu găsesc funcția vorbit în joc.js');
   return vm.runInNewContext(`(() => {${src.slice(a, b)}; return vorbit; })()`, {});
 }
 
 // -------------------------------------------------------------------------------- colectarea
 const STRAINE = { engleza: 'en-GB', franceza: 'fr-FR', germana: 'de-DE', spaniola: 'es-ES', italiana: 'it-IT' };
-const DIACRITICE = /[ăâîșțşţ]/i;
+const eRomanesc = (x) => /[ășțşţ]/i.test(x) || (/[âî]/i.test(x) && !/[éèêëçàùûôœ’']|(^|\s)(le|la|les|un|une|des|du)(\s|$)/i.test(x)); // ca în public/games/shared/joc.js
+const DIACRITICE = { test: (x) => eRomanesc(String(x)) };
 
 class Colectie {
   constructor() {

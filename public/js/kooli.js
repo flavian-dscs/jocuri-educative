@@ -517,7 +517,8 @@ let faraServer = false; // serverul n-are vocea lui Kooli (de ex. fără cheie):
 const preluate = new Map(); // url → Promise<blobUrl|null>
 const lipsesc = new Set(); // fișierele înregistrate care nu există (încă): nu le mai cerem în sesiunea asta
 const STRAINE = { engleza: 'en-GB', franceza: 'fr-FR', germana: 'de-DE', spaniola: 'es-ES', italiana: 'it-IT' };
-const DIACRITICE = /[ăâîșțşţ]/i;
+const DIACRITICE = { test: (x) => eRomanesc(String(x)) };
+const eRomanesc = (x) => /[ășțşţ]/i.test(x) || (/[âî]/i.test(x) && !/[éèêëçàùûôœ’']|(^|\s)(le|la|les|un|une|des|du)(\s|$)/i.test(x)); // â/î sunt și în franceză (gâteau, s’il te plaît): acolo nu înseamnă română
 function preia(url) {
   if (lipsesc.has(url)) return Promise.resolve(null);
   if (!preluate.has(url))
