@@ -13,6 +13,20 @@ const generare = require('../primii-generare');
 
 const STARI = { trimis: 'Trimis', in_lucru: 'În lucru', gata: 'Gata' };
 
+// La fiecare cerere nouă, echipa platformei primește un email (Flavian, 23 dec.), pe lângă numărul din meniu.
+// Adresa: EMAIL_ECHIPA (ca la alertele cu școli noi), altfel adresa de contact.
+const CONTACT = 'contact@digitalitysmart.ro';
+function anuntaEchipa(req, orgId, c) {
+  const E = require('../email');
+  const org = one('SELECT name, city, county FROM organizations WHERE id = ?', orgId) || {};
+  const adr = (process.env.PUBLIC_URL || `${req.protocol}://${req.get('host')}`).replace(/\/$/, '');
+  const subiect = `Cerere nouă PRIMII: ${c.titlu} (${org.name || 'școală'})`;
+  const html = `<p><b>${E.esc(org.name || '')}</b>${org.city ? `<br>${E.esc(org.city)}, județul ${E.esc(org.county || '')}` : ''}</p>`
+    + `<p>Documentul cerut: <b>${E.esc(c.titlu)}</b></p>${c.nota ? `<p>Ce trebuie să conțină: ${E.esc(c.nota)}</p>` : ''}`
+    + `<p>Modelul trimis: ${E.esc(c.nume)} · de la ${E.esc(c.de_la || '')}</p>`;
+  E.trimite({ to: process.env.EMAIL_ECHIPA || CONTACT, subject: subiect, html: E.sablon('Cerere nouă de document PRIMII', html, `${adr}/platforma/primii`, 'Vezi cererile PRIMII'), text: html.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ') }).catch(() => {});
+}
+
 const COLOANE = `c.id, c.org_id, c.titlu, c.nota, c.nume, c.marime, c.stare, c.raspuns, c.rez_nume, c.rez_marime, c.rez_at,
   c.created_by, c.created_at, c.actualizat_la, u.name AS de_la`;
 const cerereOut = (c) => ({
@@ -58,6 +72,7 @@ router.post('/orgs/:orgId/primii/cereri', (req, res) => {
   const r = run('INSERT INTO primii_cereri (org_id, titlu, nota, nume, mime, marime, continut, created_by) VALUES (?, ?, ?, ?, ?, ?, ?, ?)', orgId, titlu, nota, nume, mime, buf.length, buf, req.user.id);
   log(req.user.id, orgId, 'cerere de document PRIMII', { document: titlu });
   const c = one(`SELECT ${COLOANE} FROM primii_cereri c LEFT JOIN users u ON u.id = c.created_by WHERE c.id = ?`, Number(r.lastInsertRowid));
+  anuntaEchipa(req, orgId, c);
   res.status(201).json({ cerere: cerereOut(c) });
 });
 

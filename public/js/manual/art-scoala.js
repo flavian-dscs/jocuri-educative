@@ -797,6 +797,7 @@ export default [
     ],
     note: [
       'Echipa sKOOLplay pregătește documentul pe baza modelului și a documentelor proiectului încărcate în platformă (contractul, anexele, bugetul, graficul), îl verifică și vi-l trimite înapoi pe aceeași pagină.',
+      'Echipa sKOOLplay primește un email imediat ce trimiteți cererea.',
       'Starea cererii: **Trimis** (am primit-o), **În lucru** (pregătim documentul), **Gata** (apare butonul **„⬇️ Descărcați documentul gata”**). Dacă avem nevoie de ceva, vă scriem un mesaj chiar în dreptul cererii.',
       'Generarea automată cu inteligență artificială va fi disponibilă în curând; deocamdată, documentele le pregătește echipa sKOOLplay.',
       'O cerere se poate retrage cât timp este „Trimis”. Modelul: PDF, Word sau Excel, până la 15 MB. Cererile le văd doar membrii echipei PRIMII și conturile de secretariat, contabilitate și proiect ale școlii.',

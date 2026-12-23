@@ -87,8 +87,18 @@ test('PRIMII: documentele de bază și cererile de documente (școala trimite, a
     assert.equal((await dir('POST', `${url}?${qs({ nume: 'm.exe', titlu: 'X' })}`, null, Buffer.from('MZ'))).status, 400);
     assert.equal((await dir('POST', `${url}?${qs({ nume: 'm.pdf', titlu: 'X' })}`, null, Buffer.from('<html>'))).status, 400);
     assert.equal((await dir('POST', `${url}?${qs({ nume: 'm.docx', titlu: 'X' })}`, null, docx, false)).status, 415);
+    const trimise = [];
+    require('../server/email').setTransport(async (m) => (trimise.push(m), true));
     r = await dir('POST', `${url}?${qs({ nume: 'model raport.docx', titlu: 'Raportul trimestrial de progres', nota: 'Trimestrul I, cu datele din grafic.' })}`, null, docx);
     assert.equal(r.status, 201, JSON.stringify(r.body));
+    // echipa platformei primește un email la fiecare cerere nouă
+    await new Promise((ok) => setImmediate(ok));
+    assert.equal(trimise.length, 1);
+    assert.equal(trimise[0].to, process.env.EMAIL_ECHIPA || 'contact@digitalitysmart.ro');
+    assert.match(trimise[0].subject, /Cerere nouă PRIMII: Raportul trimestrial de progres/);
+    assert.match(trimise[0].html, /Trimestrul I, cu datele din grafic\./);
+    assert.match(trimise[0].html, /\/platforma\/primii/);
+    require('../server/email').setTransport(null);
     const cId = r.body.cerere.id;
     assert.equal(r.body.cerere.stare, 'trimis');
     assert.equal(r.body.cerere.rezultat, null);

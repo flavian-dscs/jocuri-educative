@@ -91,7 +91,8 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
     adună cererea, modelul și documentele de bază ale școlii; `genereaza(id)` e oprit, `ACTIVA = false`, răspunde 501
     la butonul „🤖 Generează cu AI (în curând)” din 🎯 Cereri PRIMII). De făcut: citirea PDF/Word/Excel, cererea către
     API, fișierul rezultat (Word/Excel) pus ca ciornă pentru verificarea noastră, apoi „⬆️ Încarcă documentul gata”.
-    Pentru școli rămâne blocat până hotărăște Flavian; de hotărât și costul pe cerere și o notificare (email) la cerere nouă.
+    Pentru școli rămâne blocat până hotărăște Flavian; de hotărât costul pe cerere. ✅ Email la fiecare cerere nouă (Flavian: „da, vreau”), către `EMAIL_ECHIPA` (altfel
+    contact@digitalitysmart.ro), ca alertele cu școli noi.
 - [x] **Date în modulele de contabilitate, ca să se înțeleagă fluxul** (Flavian: „la plata cu oră, ALOP, CFP, buget e
   gol; bagă-mi niște date”). Făcut (v129): administratorul platformei, din fișa școlii, pune și șterge **date de exemplu**
   (aceleași ca în demo, marcate „exemplu” / „EXEMPLU-…”), cu banda „📚 Aici sunt date de exemplu…” pe cele 8 pagini.

@@ -249,7 +249,8 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
 - **🤖 PRIMII: „Documente generate”.** Fila nouă (și în „📁 Documentele proiectului” la personal): școala trimite modelul
   (draftul) unui document și ce trebuie să conțină, apoi vede starea (Trimis → În lucru → Gata), mesajul echipei și
   „⬇️ Descărcați documentul gata”; o cerere „Trimis” se poate retrage. Fără AI pentru școli. Administratorii platformei
-  au pagina **🎯 Cereri PRIMII** (`/platforma/primii`, cu numărul cererilor noi în meniu): cererile tuturor școlilor,
+  au pagina **🎯 Cereri PRIMII** (`/platforma/primii`, cu numărul cererilor noi în meniu; la fiecare cerere nouă pleacă și un email către
+  echipă, la `EMAIL_ECHIPA`): cererile tuturor școlilor,
   modelul, documentele proiectului școlii, starea, mesajul și încărcarea documentului gata. Aceleași reguli ca la
   documente (PDF, Word, Excel, 15 MB, 300 MB pe școală, socotite împreună). Generarea cu Claude are locul pregătit, oprit:
   `server/primii-generare.js`. Articole noi: `scoala-primii-documente-generate`, `birou-documente-generate`. Testele:
