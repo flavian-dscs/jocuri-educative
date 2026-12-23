@@ -47,6 +47,28 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
   aceeași mascotă). Flavian (23 dec.): în Casa lui Kooli apare doar Kooli-ul ales de copil (fată sau băiat), nu amândoi. Benzile „Kooli Fulger” păstrează „Orașul Isteț” în poveste
   (replicile au voce înregistrată; schimbarea textului ar cere înregistrări noi): de hotărât de Flavian.
 
+- [x] **PRIMII: contractul, anexele, bugetul și graficul de activități se văd în platformă** (Flavian: „nu văd deloc
+  anexele, contractul, bugetul, graficul de activități”). Făcut (v129): în „📁 Documentele proiectului”, sus, documentele
+  de bază, fiecare cu locul lui („✓ Încărcat” / „Încă neîncărcat” și „⬆️ Încărcați”): Contractul de finanțare, Anexele
+  contractului (mai multe fișiere), Bugetul proiectului, Graficul de activități, Cererea de finanțare (versiunile vechi
+  rămân în listă); dedesubt, celelalte categorii; ✏️ mută un document în alt loc. Lista e într-un singur loc:
+  `DOCUMENTE_CHEIE` din `server/routes/primii.js` (un rând pe document). În demo nu am pus contract sau anexe inventate.
+  - [ ] **De la Flavian: lista tuturor documentelor proiectului** (a zis că o trimite). Se adaugă ca rânduri în
+    `DOCUMENTE_CHEIE` (manualul și Kooli o citesc de acolo; articolele `scoala-primii-documente`, `birou-documente`).
+- [x] **PRIMII: „🤖 Documente generate”** (Flavian: școala încarcă draftul a ceea ce trebuie să iasă, noi îl generăm în
+  spate cu Claude și îl verificăm; secțiunea AI blocată pentru ei). Făcut (v129): fila nouă în 🎯 PRIMII (și în
+  „📁 Documentele proiectului” la personal): școala trimite modelul (PDF, Word, Excel) și ce trebuie să conțină și vede
+  starea: Trimis → În lucru → Gata (descarcă documentul gata; mesajul nostru apare lângă cerere; se retrage cât e
+  „Trimis”). Școala nu are niciun buton de AI. Administratorii platformei: **🎯 Cereri PRIMII** (`/platforma/primii`,
+  cu numărul cererilor noi în meniu): toate cererile tuturor școlilor, modelul, documentele proiectului școlii, starea,
+  mesajul și „⬆️ Încarcă documentul gata” (cererea trece singură la „Gata”). Aceleași reguli ca la documente (15 MB,
+  300 MB pe școală, socotite împreună). Cod: `server/routes/primii-cereri.js`, tabelul `primii_cereri`.
+  - [ ] **Pasul următor: generarea cu Claude, în spate.** Locul e gata: `server/primii-generare.js` (`materiale(id)`
+    adună cererea, modelul și documentele de bază ale școlii; `genereaza(id)` e oprit, `ACTIVA = false`, răspunde 501
+    la butonul „🤖 Generează cu AI (în curând)” din 🎯 Cereri PRIMII). De făcut: citirea PDF/Word/Excel, cererea către
+    API, fișierul rezultat (Word/Excel) pus ca ciornă pentru verificarea noastră, apoi „⬆️ Încarcă documentul gata”.
+    Pentru școli rămâne blocat până hotărăște Flavian; de hotărât și costul pe cerere și o notificare (email) la cerere nouă.
+
 Publicarea pe live: **o dată, la finalul zilei**, nu după fiecare modul (Flavian, 23 dec.). Până atunci, versiunile
 se adună pe branch.
 

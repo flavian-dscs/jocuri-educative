@@ -38,6 +38,7 @@ import { invitaPagina, invitatiePagina } from './views/invita.js';
 import { inscrierePagina, alaturaPagina, confirmaPagina, configScoli } from './views/inscriere-scoala.js';
 import { scoliGratuitePagina } from './views/scoli-gratuite.js';
 import { asistentIntrebariPagina } from './views/asistent-intrebari.js';
+import { cereriPrimiiPagina } from './views/primii-admin.js';
 import { sunetePornite, comutaSunete } from './sunete.js';
 import { pornesteGhid, ghidLaPrimaIntrare } from './ghid.js';
 import { pornesteContor, opresteContor } from './activitate.js';
@@ -63,6 +64,7 @@ const routes = [
   ['/platforma/licente', licentePagina, 'superadmin'],
   ['/platforma/scoli-gratuite', scoliGratuitePagina, 'superadmin'],
   ['/platforma/intrebari-chat', asistentIntrebariPagina, 'superadmin'],
+  ['/platforma/primii', cereriPrimiiPagina, 'superadmin'],
   ['/platforma/utilizatori', platform.users, 'superadmin'],
   ['/platforma/jurnal', jurnalPagina, 'superadmin'],
   ['/platforma/jurnal/scoala/:id', utilizareScoala, 'superadmin'],
@@ -354,6 +356,14 @@ function puneNumar(link) {
   link.querySelector('.nav-badge')?.remove();
   if (raportariNoi > 0) link.append(h('span', { class: 'nav-badge', title: `${raportariNoi} de verificat` }, String(raportariNoi)));
 }
+// 🎯 Cereri PRIMII: câte cereri de documente trimise de școli nu au fost încă luate în lucru
+function badgeCereriPrimii(link) {
+  api.get('/platform/primii/cereri/numar').then((r) => {
+    link.querySelector('.nav-badge')?.remove();
+    if (r.noi > 0) link.append(h('span', { class: 'nav-badge', title: `${r.noi} de pregătit` }, String(r.noi)));
+  }).catch(() => {});
+  return link;
+}
 function badgeRaportari(link) {
   puneNumar(link);
   api.get('/platform/intrebari-raportate/numar').then((r) => ((raportariNoi = r.noi), puneNumar(link))).catch(() => {});
@@ -400,6 +410,7 @@ function layout(main, path, routeOrgId) {
         navLink('/platforma/licente', '🔑', 'Licențe'),
         navLink('/platforma/scoli-gratuite', '🎁', 'Școli înscrise gratuit'),
         navLink('/platforma/intrebari-chat', '💬', 'Întrebări din chat'),
+        badgeCereriPrimii(navLink('/platforma/primii', '🎯', 'Cereri PRIMII')),
         navLink('/platforma/utilizatori', '👥', 'Utilizatori'),
         navLink('/platforma/jurnal', '📜', 'Jurnal activitate'),
         badgeRaportari(navLink('/platforma/intrebari-raportate', '🚩', 'Întrebări raportate')),

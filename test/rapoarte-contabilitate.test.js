@@ -158,7 +158,7 @@ test('Rapoarte: pe luni, pe proiect, drepturi, CSV', async () => {
     assert.match(r.body, /Raport pe proiect: PRIMII/);
     assert.match(r.body, /"Jocuri de logică PRIMII";"Firma Test SRL"/);
     assert.match(r.body, /"Pontajul personalului de proiect \(ore\)"/);
-    assert.match(r.body, /"Bugetul";"Bugetul proiectului PRIMII \(exemplu\)"/);
+    assert.match(r.body, /"Bugetul proiectului";"Bugetul proiectului PRIMII \(exemplu\)"/);
     assert.match(r.body, new RegExp(`"";"5\\.400,00";"[^"]+";"[^"]+";"6\\.370,00"`), 'totalul plătit');
 
     // ---------- drepturile ----------

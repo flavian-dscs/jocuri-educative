@@ -395,15 +395,33 @@ export default [
     titlu: 'Unde încarc documentele proiectului?',
     roluri: ['secretariat', 'contabilitate', 'proiect'],
     pagini: ['/scoala/:orgId/documente'],
-    cuvinte: 'documente fisiere incarcare proiect primii dosar pdf word excel',
+    cuvinte: 'documente fisiere incarcare proiect primii dosar pdf word excel contract contractul de finantare anexe buget grafic de activitati calendar cerere de finantare neincarcat',
     pasi: [
       'Meniu → **📁 Documentele proiectului**.',
-      'La „Încarcă un document”, alegeți ce fel de document este, scrieți titlul și alegeți fișierul.',
-      'Apăsați **„⬆️ Încarcă”**.',
+      'Sus, la **Documentele de bază ale proiectului**, fiecare document are locul lui (Contractul de finanțare, Anexele contractului, Bugetul proiectului, Graficul de activități, Cererea de finanțare): apăsați **„⬆️ Încărcați”** în dreptul lui.',
+      'Celelalte documente se încarcă la **Alte documente ale proiectului**: alegeți ce fel de document este, scrieți titlul, alegeți fișierul și apăsați **„⬆️ Încărcați”**.',
     ],
     note: [
-      'Se încarcă documentele proiectului: cererea de finanțare, graficul, bugetul, procesele-verbale, listele de prezență și rapoartele (PDF, Word sau Excel).',
+      'Lângă fiecare document de bază scrie „✓ Încărcat” sau „Încă neîncărcat”. La anexe, fiecare anexă se încarcă separat; la buget sau la grafic, o versiune nouă păstrează în listă și versiunea veche.',
+      'Se încarcă documentele proiectului: contractul și anexele, bugetul, graficul de activități, cererea de finanțare, procesele-verbale, listele de prezență și rapoartele (PDF, Word sau Excel).',
       'Statele de plată, contractele, deciziile și adresele școlii se încarcă în **🗄️ Documentele biroului**.',
+    ],
+  },
+  {
+    id: 'birou-documente-generate',
+    titlu: 'Cum cer un document pentru proiect (🤖 Documente generate)?',
+    roluri: ['secretariat', 'contabilitate', 'proiect'],
+    pagini: ['/scoala/:orgId/documente'],
+    cuvinte: 'documente generate cerere document draft model sablon raport lista situatie ai inteligenta artificiala primii trimis in lucru gata descarc',
+    pasi: [
+      'Meniu → **📁 Documentele proiectului** → fila **🤖 Documente generate**.',
+      'Scrieți **Ce document vă trebuie** și, pe scurt, **Ce trebuie să conțină**.',
+      'La **Modelul (draftul)**, alegeți fișierul cu modelul documentului.',
+      'Apăsați **„📤 Trimiteți cererea”**.',
+    ],
+    note: [
+      'Echipa sKOOLplay pregătește documentul pe baza modelului și a documentelor proiectului, îl verifică și vi-l trimite înapoi aici: starea trece de la **Trimis** la **În lucru** și apoi la **Gata**, cu butonul **„⬇️ Descărcați documentul gata”**.',
+      'Generarea automată cu inteligență artificială va fi disponibilă în curând.',
     ],
   },
   {

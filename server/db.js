@@ -864,6 +864,31 @@ CREATE TABLE IF NOT EXISTS primii_documente (
   sters_la    TEXT
 );
 CREATE INDEX IF NOT EXISTS idx_primii_doc_org ON primii_documente(org_id, sters_la, id);
+-- PRIMII: cererile de documente: școala trimite modelul (draftul) și ce trebuie să iasă; echipa platformei încarcă
+-- documentul gata (mai târziu, generat cu Claude: server/primii-generare.js)
+CREATE TABLE IF NOT EXISTS primii_cereri (
+  id            INTEGER PRIMARY KEY,
+  org_id        INTEGER NOT NULL REFERENCES organizations(id) ON DELETE CASCADE,
+  titlu         TEXT NOT NULL,
+  nota          TEXT NOT NULL DEFAULT '',
+  nume          TEXT NOT NULL,
+  mime          TEXT NOT NULL,
+  marime        INTEGER NOT NULL,
+  continut      BLOB NOT NULL,
+  stare         TEXT NOT NULL DEFAULT 'trimis',
+  raspuns       TEXT NOT NULL DEFAULT '',
+  rez_nume      TEXT,
+  rez_mime      TEXT,
+  rez_marime    INTEGER NOT NULL DEFAULT 0,
+  rez_continut  BLOB,
+  rez_by        INTEGER REFERENCES users(id) ON DELETE SET NULL,
+  rez_at        TEXT,
+  created_by    INTEGER REFERENCES users(id) ON DELETE SET NULL,
+  created_at    TEXT NOT NULL DEFAULT (datetime('now')),
+  actualizat_la TEXT,
+  sters_la      TEXT
+);
+CREATE INDEX IF NOT EXISTS idx_primii_cereri_org ON primii_cereri(org_id, sters_la, id);
 -- PRIMII: activitățile cu elevii (tag-urile proiectului) și structura arondată a fiecărei clase
 CREATE TABLE IF NOT EXISTS primii_activitati (
   id           INTEGER PRIMARY KEY,

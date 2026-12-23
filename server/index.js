@@ -84,7 +84,9 @@ function createApp() {
   app.post('/api/desene', express.json({ limit: '4mb' }));
   app.post(/^\/api\/familie\/copii\/\d+\/desene$/, express.json({ limit: '4mb' }));
   // PRIMII și biroul școlii: documentele se încarcă așa cum sunt (PDF, Word, Excel), până la 15 MB
-  app.post(/^\/api\/orgs\/\d+\/(primii|birou)\/documente$/, express.raw({ type: 'application/octet-stream', limit: '15mb' }));
+  // (și cererile de documente PRIMII: modelul trimis de școală și documentul gata, încărcat de administratori)
+  const INCARCARI = /^\/(orgs\/\d+\/(primii|birou)\/documente|orgs\/\d+\/primii\/cereri|platform\/primii\/cereri\/\d+\/rezultat)$/;
+  app.post(/^\/api\/(orgs\/\d+\/(primii|birou)\/documente|orgs\/\d+\/primii\/cereri|platform\/primii\/cereri\/\d+\/rezultat)$/, express.raw({ type: 'application/octet-stream', limit: '15mb' }));
   app.use(express.json({ limit: '200kb' }));
   app.use(cookieParser());
   app.use(loadUser);
@@ -93,7 +95,7 @@ function createApp() {
   app.use('/api', (req, _res, next) => {
     const hasBody = Number(req.headers['content-length'] || 0) > 0 || req.headers['transfer-encoding'] !== undefined;
     // excepție: încărcarea documentelor PRIMII și ale biroului (fișierul ca atare), doar cu antetul X-Incarcare: un alt site nu-l poate trimite fără CORS
-    const incarcare = req.method === 'POST' && /^\/orgs\/\d+\/(primii|birou)\/documente$/.test(req.path) && req.headers['x-incarcare'] === '1' && req.is('application/octet-stream');
+    const incarcare = req.method === 'POST' && INCARCARI.test(req.path) && req.headers['x-incarcare'] === '1' && req.is('application/octet-stream');
     if (!['GET', 'HEAD', 'OPTIONS'].includes(req.method) && hasBody && !req.is('application/json') && !incarcare) {
       throw new HttpError(415, 'Cererea trebuie trimisă ca JSON.');
     }
@@ -117,6 +119,7 @@ function createApp() {
   const utilizare = require('./utilizare');
   app.use('/api', utilizare.prof); // timpul activ al profesorilor (doar cât se atinge ecranul)
   app.use('/api/platform', utilizare.admin);
+  app.use('/api/platform', require('./routes/primii-cereri').admin); // 🎯 Cereri PRIMII: modelele trimise de școli, documentele gata
   app.use('/api/platform', require('./routes/platform'));
   app.use('/api/orgs', require('./routes/orgs'));
   app.use('/api/familie', require('./routes/familie').router); // aplicația pentru familii (cont de părinte)
@@ -151,6 +154,7 @@ function createApp() {
   app.use('/api', require('./routes/remediere')); // învățarea remedială (ÎR): evaluare inițială, grupe, ora remedială, catalog, fișe de progres
   app.use('/api', require('./routes/literatie').router); // literație: proba de citire fluentă
   app.use('/api', require('./routes/primii').router); // PRIMII: echipa de proiect
+  app.use('/api', require('./routes/primii-cereri').router); // PRIMII: cererile de documente (🤖 Documente generate)
   app.use('/api', require('./routes/alop').router); // 🧾 ALOP + CFP: angajare, lichidare, ordonanțare, plată, cu viza CFP
   app.use('/api', require('./routes/cab').router); // 📑 Bugetul pe articole și datele din CAB (codul angajamentului, recepții)
   app.use('/api', require('./routes/opme').router); // 💸 Plățile (OPME): loturi din ordonanțările aprobate, verificate înainte de Forexebug

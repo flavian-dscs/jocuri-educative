@@ -1210,3 +1210,18 @@ img.emoji-rezerva { display: inline-block; width: 1.1em; height: 1.1em; margin: 
   .raport-contab .table-wrap { overflow: visible; }
   .raport-nota { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
 }
+/* PRIMII: documentele de bază (fiecare cu locul lui) și cererile de documente (🤖 Documente generate) */
+.primii-sloturi { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 10px; }
+.primii-slot, .primii-cerere { display: flex; flex-direction: column; gap: 8px; padding: 12px; border: 1px solid var(--border, #ddd); border-radius: 12px; background: #fff; }
+.primii-slot.lipsa { border-style: dashed; background: #fffbeb; }
+.primii-slot-cap { display: flex; gap: 10px; align-items: flex-start; }
+.primii-slot-ico { font-size: 1.5rem; line-height: 1; }
+.primii-slot-text { flex: 1; min-width: 0; }
+.primii-slot .actions, .primii-cerere .actions { margin-top: auto; }
+.primii-fisiere { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+.primii-fisiere li { display: flex; gap: 6px; align-items: flex-start; justify-content: space-between; }
+.primii-fisier { min-width: 0; overflow-wrap: anywhere; }
+.primii-fisiere li.primii-veche { opacity: .75; }
+.primii-cerere.gata { border-color: var(--good, #16a34a); }
+.primii-nota { margin: 0; white-space: pre-wrap; }
+.primii-admin-cerere .primii-admin-unelte { display: flex; flex-wrap: wrap; gap: 8px; align-items: end; }

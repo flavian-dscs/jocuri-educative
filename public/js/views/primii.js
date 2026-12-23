@@ -6,20 +6,25 @@ import { api } from '../api.js';
 const li = (...x) => h('li', {}, ...x);
 const fapt = (val, et) => h('div', {}, h('b', {}, val), h('span', {}, et));
 
-const TABURI = [['despre', '📘 Despre finanțare'], ['activitati', '📋 Activități și evidență'], ['echipa', '👥 Echipa de proiect'], ['documente', '📁 Documentele proiectului']];
+const TABURI = [['despre', '📘 Despre finanțare'], ['activitati', '📋 Activități și evidență'], ['echipa', '👥 Echipa de proiect'], ['documente', '📁 Documentele proiectului'], ['cereri', '🤖 Documente generate']];
 
-/** Documentele proiectului, ca pagină separată (pentru secretariat, contabilitate și personalul de proiect). */
+/** Documentele proiectului, ca pagină separată (pentru secretariat, contabilitate și personalul de proiect), cu cererile de documente. */
 export async function documentePagina({ params }) {
+  const b = `/scoala/${params.orgId}/documente`;
+  const tab = new URLSearchParams(location.search).get('t') === 'cereri' ? 'cereri' : 'documente';
   const corp = h('div', { class: 'stack' });
   const deseneaza = async () => {
     try {
-      corp.replaceChildren(await documente(params.orgId, deseneaza));
+      corp.replaceChildren(await (tab === 'cereri' ? cereri : documente)(params.orgId, deseneaza));
     } catch (ex) {
       corp.replaceChildren(h('div', { class: 'form-error' }, ex.message));
     }
   };
   await deseneaza();
-  return h('div', {}, pageHead('📁 Documentele proiectului', { sub: 'Cererea de finanțare, graficul, bugetul, procesele-verbale, listele de prezență și rapoartele: PDF, Word sau Excel.' }), corp);
+  return h('div', { class: 'stack' },
+    pageHead('📁 Documentele proiectului', { sub: 'Contractul de finanțare și anexele lui, bugetul, graficul de activități, cererea de finanțare, procesele-verbale, listele de prezență și rapoartele: PDF, Word sau Excel.' }),
+    h('div', { class: 'eval-taburi' }, [['documente', '📁 Documentele proiectului', b], ['cereri', '🤖 Documente generate', `${b}?t=cereri`]].map(([k, t, href]) => h('a', { class: `btn ${k === tab ? 'btn-primary' : ''}`, href, 'data-link': '' }, t))),
+    corp);
 }
 
 export async function primiiPagina({ params }) {
@@ -29,7 +34,7 @@ export async function primiiPagina({ params }) {
   const corp = h('div', { class: 'stack' });
   const deseneaza = async () => {
     try {
-      corp.replaceChildren(await ({ despre, activitati, echipa, documente }[tab])(params.orgId, deseneaza));
+      corp.replaceChildren(await ({ despre, activitati, echipa, documente, cereri }[tab])(params.orgId, deseneaza));
     } catch (ex) {
       corp.replaceChildren(h('div', { class: 'form-error' }, ex.message));
     }
@@ -113,50 +118,168 @@ async function echipa(orgId, reincarca) {
 const marime = (n) => (!n ? '0 KB' : n >= 1048576 ? `${(n / 1048576).toFixed(1).replace('.', ',')} MB` : `${Math.max(1, Math.round(n / 1024))} KB`);
 const ICON = { pdf: '📕', doc: '📘', docx: '📘', odt: '📘', xls: '📗', xlsx: '📗', ods: '📗' };
 
+/** Trimite fișierele, unul câte unul (fișierul ca atare, cu antetul X-Incarcare); întoarce câte au ajuns. */
+async function trimiteFisiere(url, fis, qs, stare) {
+  let bune = 0;
+  for (const [i, f] of fis.entries()) {
+    if (f.size > 15 * 1048576) {
+      toast(`${f.name}: este mai mare de 15 MB.`, 'error');
+      continue;
+    }
+    if (stare) stare.textContent = `Se încarcă ${i + 1} din ${fis.length}: ${f.name}…`;
+    const r = await fetch(`${url}?${new URLSearchParams({ nume: f.name, ...qs(f) })}`, { method: 'POST', credentials: 'same-origin', headers: { 'Content-Type': 'application/octet-stream', 'X-Incarcare': '1' }, body: f }).catch(() => null);
+    if (!r) {
+      toast('Nu mă pot conecta la server.', 'error');
+      break;
+    }
+    if (!r.ok) toast(`${f.name}: ${(await r.json().catch(() => ({}))).error || 'nu s-a putut încărca.'}`, 'error');
+    else bune++;
+  }
+  if (stare) stare.textContent = '';
+  return bune;
+}
+
 async function documente(orgId, reincarca) {
   const d = await api.get(`/orgs/${orgId}/primii/documente`);
-  const fisier = h('input', { type: 'file', accept: d.extensii.map((e) => `.${e}`).join(','), multiple: true });
-  const categorie = h('select', {}, Object.entries(d.categorii).map(([k, t]) => h('option', { value: k }, t)));
-  const titlu = h('input', { placeholder: 'Titlul (opțional; altfel, numele fișierului)', maxlength: 120 });
-  const stare = h('span', { class: 'muted small' });
-  async function incarca() {
-    const fis = [...fisier.files];
-    if (!fis.length) return toast('Alege un fișier.', 'error');
-    let bune = 0;
-    for (const [i, f] of fis.entries()) {
-      if (f.size > 15 * 1048576) {
-        toast(`${f.name}: e mai mare de 15 MB.`, 'error');
-        continue;
-      }
-      stare.textContent = `Se încarcă ${i + 1} din ${fis.length}: ${f.name}…`;
-      const qs = new URLSearchParams({ nume: f.name, categorie: categorie.value, titlu: fis.length === 1 ? titlu.value : '' });
-      const r = await fetch(`/api/orgs/${orgId}/primii/documente?${qs}`, { method: 'POST', credentials: 'same-origin', headers: { 'Content-Type': 'application/octet-stream', 'X-Incarcare': '1' }, body: f }).catch(() => null);
-      if (!r) return toast('Nu mă pot conecta la server.', 'error');
-      if (!r.ok) toast(`${f.name}: ${(await r.json().catch(() => ({}))).error || 'nu s-a putut încărca.'}`, 'error');
-      else bune++;
-    }
-    stare.textContent = '';
-    if (bune) toast(bune === 1 ? 'Documentul e încărcat.' : `Am încărcat ${bune} documente.`);
+  const accept = d.extensii.map((e) => `.${e}`).join(',');
+  const url = `/api/orgs/${orgId}/primii/documente`;
+  const stare = h('span', { class: 'muted small', 'aria-live': 'polite' });
+  const gata = (bune) => {
+    if (bune) toast(bune === 1 ? 'Documentul este încărcat.' : `Am încărcat ${bune} documente.`);
     reincarca();
-  }
-  const pe = Object.keys(d.categorii).map((k) => [k, d.documente.filter((x) => x.categorie === k)]).filter(([, l]) => l.length);
+  };
+  // butonul de pe locul unui document de bază: alege fișierul și îl încarcă direct în categoria lui
+  const alege = (categorie) => {
+    const inp = h('input', { type: 'file', accept, multiple: true, style: { display: 'none' } });
+    inp.onchange = async () => {
+      const fis = [...inp.files];
+      inp.remove();
+      if (fis.length) gata(await trimiteFisiere(url, fis, () => ({ categorie }), stare));
+    };
+    document.body.append(inp);
+    inp.click();
+  };
+  const schimba = (x) => {
+    const titlu = h('input', { value: x.titlu, maxlength: 120 });
+    const loc = h('select', {},
+      h('optgroup', { label: 'Documentele de bază' }, d.cheie.map((k) => h('option', { value: k.cheie, selected: k.cheie === x.categorie }, k.titlu))),
+      h('optgroup', { label: 'Alte documente' }, Object.entries(d.alte).map(([k, t]) => h('option', { value: k, selected: k === x.categorie }, t))));
+    const err = h('div', { class: 'form-error' });
+    const m = modal({
+      title: 'Schimbați titlul sau locul documentului',
+      body: h('div', { class: 'stack' }, h('label', {}, 'Titlul', titlu), h('label', {}, 'Locul documentului', loc), err),
+      actions: [
+        h('button', { class: 'btn', onclick: () => m.close() }, 'Renunțați'),
+        h('button', { class: 'btn btn-primary', onclick: async () => {
+          try {
+            await api.put(`${url.replace('/api', '')}/${x.id}`, { titlu: titlu.value, categorie: loc.value });
+            m.close();
+            toast('Salvat.');
+            reincarca();
+          } catch (ex) {
+            err.textContent = ex.message;
+          }
+        } }, 'Salvați'),
+      ],
+    });
+  };
+  const rand = (x, veche) => h('li', { class: veche ? 'primii-veche' : '' },
+    h('div', { class: 'primii-fisier' },
+      h('a', { href: `${url}/${x.id}`, download: x.nume }, `${ICON[(x.nume.split('.').pop() || '').toLowerCase()] || '📄'} ${x.titlu}`),
+      veche ? h('span', { class: 'badge' }, 'versiune mai veche') : null,
+      h('div', { class: 'muted small' }, `${x.nume} · ${marime(x.marime)} · ${fmtDate(x.created_at.slice(0, 10))}${x.de_la ? ` · ${x.de_la}` : ''}`)),
+    x.poate_sterge ? h('span', { class: 'nowrap' },
+      h('button', { class: 'btn btn-ghost btn-sm', title: 'Schimbați titlul sau locul', 'aria-label': `Schimbați: ${x.titlu}`, onclick: () => schimba(x) }, '✏️'),
+      h('button', { class: 'btn btn-ghost btn-sm', title: 'Ștergeți', 'aria-label': `Ștergeți: ${x.titlu}`, onclick: async () => {
+        if (!(await confirmModal({ title: 'Ștergeți documentul?', message: x.titlu, confirmLabel: 'Șterge', danger: true }))) return;
+        await api.del(`${url.replace('/api', '')}/${x.id}`);
+        reincarca();
+      } }, '🗑️')) : null);
+
+  const deBaza = d.cheie.map((k) => [k, d.documente.filter((x) => x.categorie === k.cheie)]);
+  const incarcate = deBaza.filter(([, l]) => l.length).length;
+  const loc = ([k, lista]) => h('div', { class: `primii-slot ${lista.length ? 'are' : 'lipsa'}`, 'data-cheie': k.cheie },
+    h('div', { class: 'primii-slot-cap' },
+      h('span', { class: 'primii-slot-ico', 'aria-hidden': 'true' }, k.ico),
+      h('div', { class: 'primii-slot-text' }, h('b', {}, k.titlu), h('div', { class: 'muted small' }, k.ce)),
+      lista.length
+        ? h('span', { class: 'badge good' }, k.mai_multe ? `✓ ${lista.length} ${lista.length === 1 ? 'fișier' : 'fișiere'}` : '✓ Încărcat')
+        : h('span', { class: 'badge warn' }, 'Încă neîncărcat')),
+    lista.length ? h('ul', { class: 'primii-fisiere' }, lista.map((x, i) => rand(x, !k.mai_multe && i > 0))) : null,
+    h('div', { class: 'actions' }, h('button', { class: `btn btn-sm ${lista.length ? '' : 'btn-primary'}`, onclick: () => alege(k.cheie) },
+      !lista.length ? '⬆️ Încărcați' : k.mai_multe ? '➕ Adăugați încă un fișier' : '⬆️ Încărcați o versiune nouă')));
+
+  // celelalte documente: formularul obișnuit și listele pe categorii
+  const fisier = h('input', { type: 'file', accept, multiple: true });
+  const categorie = h('select', {}, Object.entries(d.alte).map(([k, t]) => h('option', { value: k }, t)));
+  const titlu = h('input', { placeholder: 'Titlul (opțional; altfel, numele fișierului)', maxlength: 120 });
+  const incarca = async () => {
+    const fis = [...fisier.files];
+    if (!fis.length) return toast('Alegeți un fișier.', 'error');
+    gata(await trimiteFisiere(url, fis, () => ({ categorie: categorie.value, titlu: fis.length === 1 ? titlu.value : '' }), stare));
+  };
+  const alte = Object.keys(d.alte).map((k) => [k, d.documente.filter((x) => x.categorie === k)]).filter(([, l]) => l.length);
   return h('div', { class: 'stack' },
-    card('Încarcă un document', h('div', { class: 'stack' },
-      h('p', { class: 'muted small' }, `PDF, Word sau Excel, până la 15 MB fiecare. Le văd doar membrii echipei PRIMII. Ocupat: ${marime(d.ocupat)} din ${marime(d.limita)}.`),
-      h('div', { class: 'actions', style: { flexWrap: 'wrap', alignItems: 'end' } }, h('label', {}, 'Ce fel de document', categorie), h('label', { style: { flex: 1, minWidth: '220px' } }, 'Titlul', titlu), h('label', {}, 'Fișierul', fisier), h('button', { class: 'btn btn-primary', onclick: incarca }, '⬆️ Încarcă')),
-      stare)),
-    pe.length
-      ? pe.map(([k, lista]) => card(`${d.categorii[k]} (${lista.length})`, h('div', { class: 'table-wrap' }, h('table', { class: 'table' },
-          h('tbody', {}, lista.map((x) => h('tr', {},
-            h('td', {}, h('a', { href: `/api/orgs/${orgId}/primii/documente/${x.id}`, download: x.nume }, `${ICON[(x.nume.split('.').pop() || '').toLowerCase()] || '📄'} ${x.titlu}`), h('div', { class: 'muted small' }, x.nume)),
-            h('td', { class: 'muted small' }, marime(x.marime)),
-            h('td', { class: 'muted small' }, fmtDate(x.created_at.slice(0, 10)), x.de_la ? ` · ${x.de_la}` : ''),
-            h('td', {}, x.poate_sterge ? h('button', { class: 'btn btn-ghost btn-sm', title: 'Șterge', onclick: async () => {
-              if (!(await confirmModal({ title: 'Ștergi documentul?', message: x.titlu, confirmLabel: 'Șterge', danger: true }))) return;
-              await api.del(`/orgs/${orgId}/primii/documente/${x.id}`);
-              reincarca();
-            } }, '🗑️') : null)))))))) 
-      : h('div', { class: 'empty' }, 'Încă nu ați încărcat documente. Începeți cu cererea și acordul de finanțare, graficul activităților și bugetul.'));
+    card(`Documentele de bază ale proiectului (${incarcate} din ${deBaza.length} încărcate)`, h('div', { class: 'stack' },
+      h('p', { class: 'muted small' }, `Fiecare document are locul lui: apăsați „⬆️ Încărcați” în dreptul lui. PDF, Word sau Excel, până la 15 MB fiecare. Documentele le văd doar membrii echipei PRIMII și conturile de secretariat, contabilitate și proiect ale școlii. Spațiu ocupat: ${marime(d.ocupat)} din ${marime(d.limita)}.`),
+      stare,
+      h('div', { class: 'primii-sloturi' }, deBaza.map(loc)))),
+    card('Alte documente ale proiectului', h('div', { class: 'stack' },
+      h('p', { class: 'muted small' }, 'Deciziile, procesele-verbale, listele de prezență, rapoartele și celelalte documente de lucru.'),
+      h('div', { class: 'actions', style: { flexWrap: 'wrap', alignItems: 'end' } }, h('label', {}, 'Ce fel de document', categorie), h('label', { style: { flex: 1, minWidth: '220px' } }, 'Titlul', titlu), h('label', {}, 'Fișierul', fisier), h('button', { class: 'btn btn-primary', onclick: incarca }, '⬆️ Încărcați')),
+      alte.length
+        ? alte.map(([k, lista]) => h('div', { class: 'stack' }, h('b', {}, `${d.alte[k]} (${lista.length})`), h('ul', { class: 'primii-fisiere' }, lista.map((x) => rand(x, false)))))
+        : h('p', { class: 'muted' }, 'Încă nu ați încărcat alte documente.'))));
+}
+
+// =====================================================================  🤖 DOCUMENTE GENERATE (cererile de documente)
+const STARE_CLS = { trimis: 'info', in_lucru: 'warn', gata: 'good' };
+
+async function cereri(orgId, reincarca) {
+  const d = await api.get(`/orgs/${orgId}/primii/cereri`);
+  const url = `/api/orgs/${orgId}/primii/cereri`;
+  const titlu = h('input', { maxlength: 150, placeholder: 'de exemplu: Raportul trimestrial de progres' });
+  const nota = h('textarea', { rows: 3, maxlength: 1000, placeholder: 'Ce trebuie să conțină, pentru ce perioadă, ce date să folosim din documentele proiectului…' });
+  const fisier = h('input', { type: 'file', accept: d.extensii.map((e) => `.${e}`).join(',') });
+  const err = h('div', { class: 'form-error' });
+  const stare = h('span', { class: 'muted small', 'aria-live': 'polite' });
+  const trimite = async () => {
+    err.textContent = '';
+    if (!titlu.value.trim()) return (err.textContent = 'Scrieți ce document vă trebuie.');
+    const f = fisier.files[0];
+    if (!f) return (err.textContent = 'Alegeți modelul (draftul) documentului.');
+    if (await trimiteFisiere(url, [f], () => ({ titlu: titlu.value.trim(), nota: nota.value.trim() }), stare)) {
+      toast('Cererea a fost trimisă. O vedeți mai jos, cu starea ei.');
+      reincarca();
+    }
+  };
+  const item = (c) => h('div', { class: `primii-cerere ${c.stare}` },
+    h('div', { class: 'primii-slot-cap' },
+      h('span', { class: 'primii-slot-ico', 'aria-hidden': 'true' }, c.stare === 'gata' ? '✅' : c.stare === 'in_lucru' ? '⏳' : '📤'),
+      h('div', { class: 'primii-slot-text' }, h('b', {}, c.titlu), h('div', { class: 'muted small' }, `Trimisă pe ${fmtDate(c.created_at.slice(0, 10))}${c.de_la ? ` de ${c.de_la}` : ''}`)),
+      h('span', { class: `badge ${STARE_CLS[c.stare] || ''}` }, d.stari[c.stare] || c.stare)),
+    c.nota ? h('p', { class: 'small primii-nota' }, c.nota) : null,
+    c.raspuns ? h('div', { class: 'note small' }, h('b', {}, 'Mesaj de la echipa sKOOLplay: '), c.raspuns) : null,
+    h('div', { class: 'actions', style: { flexWrap: 'wrap' } },
+      c.rezultat ? h('a', { class: 'btn btn-primary btn-sm', href: `${url}/${c.id}/rezultat`, download: c.rezultat.nume }, `⬇️ Descărcați documentul gata (${c.rezultat.nume})`) : null,
+      h('a', { class: 'btn btn-sm', href: `${url}/${c.id}/model`, download: c.nume }, `📄 Modelul trimis (${c.nume})`),
+      c.poate_retrage ? h('button', { class: 'btn btn-ghost btn-sm', onclick: async () => {
+        if (!(await confirmModal({ title: 'Retrageți cererea?', message: c.titlu, confirmLabel: 'Retrage', danger: true }))) return;
+        await api.del(`/orgs/${orgId}/primii/cereri/${c.id}`);
+        reincarca();
+      } }, 'Retrageți cererea') : null));
+  return h('div', { class: 'stack' },
+    h('div', { class: 'note primii-ai' }, '🔒 ', h('b', {}, 'Generarea automată cu inteligență artificială va fi disponibilă în curând.'),
+      ' Până atunci, documentele cerute aici le pregătește și le verifică echipa sKOOLplay, pe baza modelului trimis de dumneavoastră și a documentelor proiectului încărcate în platformă.'),
+    card('Cereți un document', h('div', { class: 'stack' },
+      h('p', { class: 'muted small' }, 'Aveți nevoie de un document pentru proiect (un raport, o listă, o situație, o adresă)? Trimiteți-ne modelul (draftul) lui și scrieți pe scurt ce trebuie să conțină. Vi-l trimitem înapoi pe această pagină. Modelul: PDF, Word sau Excel, până la 15 MB.'),
+      h('label', {}, 'Ce document vă trebuie', titlu),
+      h('label', {}, 'Ce trebuie să conțină (opțional)', nota),
+      h('div', { class: 'actions', style: { flexWrap: 'wrap', alignItems: 'end' } }, h('label', {}, 'Modelul (draftul)', fisier), h('button', { class: 'btn btn-primary', onclick: trimite }, '📤 Trimiteți cererea')),
+      stare, err)),
+    card(`Cererile școlii (${d.cereri.length})`, h('div', { class: 'stack' },
+      h('p', { class: 'muted small' }, `Stările: ${d.stari.trimis} (am primit cererea) → ${d.stari.in_lucru} (pregătim documentul) → ${d.stari.gata} (îl puteți descărca). O cerere se poate retrage cât timp este „${d.stari.trimis}”.`),
+      d.cereri.length ? d.cereri.map(item) : h('p', { class: 'muted' }, 'Nu ați trimis încă nicio cerere.'))));
 }
 
 // =====================================================================  📋 ACTIVITĂȚI ȘI EVIDENȚA PE ELEV

@@ -266,9 +266,10 @@ function sectiuni() {
   }
   try {
     const rol = constanta('server/routes/primii.js', 'ROLURI');
-    const cat = constanta('server/routes/primii.js', 'CATEGORII');
+    const cheie = constanta('server/routes/primii.js', 'DOCUMENTE_CHEIE');
+    const cat = constanta('server/routes/primii.js', 'ALTE_CATEGORII');
     const tag = constanta('server/routes/primii.js', 'TAGURI');
-    r.push(`PRIMII: rolurile din echipa de proiect (${Object.keys(rol).length}): ${Object.values(rol).join('; ')}. Tipurile (tag-urile) activităților: ${Object.values(tag).join('; ')}. Categoriile documentelor proiectului: ${Object.values(cat).join('; ')}.`);
+    r.push(`PRIMII: rolurile din echipa de proiect (${Object.keys(rol).length}): ${Object.values(rol).join('; ')}. Tipurile (tag-urile) activităților: ${Object.values(tag).join('; ')}. Documentele proiectului: în 🎯 PRIMII → fila „📁 Documentele proiectului” (la secretariat, contabilitate și personalul de proiect: meniul „📁 Documentele proiectului”). Sus, documentele de bază, fiecare cu locul lui (încărcat sau „încă neîncărcat”, cu butonul de încărcare): ${cheie.map((d) => `${d.titlu} (${d.ce})`).join('; ')}. Dedesubt, celelalte documente, pe categorii: ${Object.values(cat).join('; ')}. Fila „🤖 Documente generate”: școala trimite modelul (draftul) unui document de care are nevoie și scrie ce trebuie să conțină; echipa sKOOLplay îl pregătește pe baza documentelor proiectului și îl încarcă înapoi (stările: Trimis, În lucru, Gata, cu „⬇️ Descărcați documentul gata”). Generarea automată cu inteligență artificială nu este încă pornită pentru școli.`);
   } catch (e) {
     console.error('Catalogul lui Kooli: PRIMII:', e.message);
   }

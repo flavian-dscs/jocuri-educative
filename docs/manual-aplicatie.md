@@ -92,7 +92,9 @@ aplicația.”
 4. **PRIMII (proiectul)**
    - Echipa de proiect și rolurile
    - Activitățile și evidența pe elev
-   - Documentele proiectului
+   - Documentele proiectului: documentele de bază, fiecare cu locul lui (`scoala-primii-documente`, `birou-documente`, v129)
+   - 🤖 Documente generate: cererea unui document, cu modelul (`scoala-primii-documente-generate`,
+     `birou-documente-generate`, v129)
    - Raportarea
 5. **Biroul școlii (secretariat, contabilitate, personal de proiect)**: vezi articolele de mai jos
    - 💼 Unde sunt în meniu: grupurile „Biroul școlii” și „Contabilitate”, filele de sus (`birou-meniu-grupuri`, v129)
@@ -203,6 +205,22 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
 ## Ce e nou
 
 ### v129 (încă nepublicată)
+- **📁 PRIMII: documentele de bază ale proiectului, fiecare la locul lui.** Cerut de Flavian („nu văd deloc anexele,
+  contractul, bugetul, graficul de activități”). În „📁 Documentele proiectului” (fila din 🎯 PRIMII și pagina
+  `/scoala/:id/documente` a personalului), sus: Contractul de finanțare, Anexele contractului (mai multe fișiere),
+  Bugetul proiectului, Graficul de activități, Cererea de finanțare, fiecare cu „✓ Încărcat” / „Încă neîncărcat”,
+  butonul „⬆️ Încărcați” (pune fișierul direct la locul lui) și versiunile vechi păstrate în listă. Dedesubt, „Alte
+  documente ale proiectului” (decizii, procese-verbale, prezență, rapoarte, MATE, altele). ✏️ schimbă titlul sau locul
+  (cel care l-a încărcat, directorul, coordonatorul). Lista documentelor de bază: `DOCUMENTE_CHEIE` din
+  `server/routes/primii.js` (aștept lista completă de la Flavian). Articole: `scoala-primii-documente`, `birou-documente`.
+- **🤖 PRIMII: „Documente generate”.** Fila nouă (și în „📁 Documentele proiectului” la personal): școala trimite modelul
+  (draftul) unui document și ce trebuie să conțină, apoi vede starea (Trimis → În lucru → Gata), mesajul echipei și
+  „⬇️ Descărcați documentul gata”; o cerere „Trimis” se poate retrage. Fără AI pentru școli. Administratorii platformei
+  au pagina **🎯 Cereri PRIMII** (`/platforma/primii`, cu numărul cererilor noi în meniu): cererile tuturor școlilor,
+  modelul, documentele proiectului școlii, starea, mesajul și încărcarea documentului gata. Aceleași reguli ca la
+  documente (PDF, Word, Excel, 15 MB, 300 MB pe școală, socotite împreună). Generarea cu Claude are locul pregătit, oprit:
+  `server/primii-generare.js`. Articole noi: `scoala-primii-documente-generate`, `birou-documente-generate`. Testele:
+  `test/primii-cereri.test.js`.
 - **💼 Meniul școlii: grupurile „Contabilitate” și „Biroul școlii”.** Cerut de Flavian: paginile de contabilitate nu
   mai stau înșirate în meniu. Grupul **💼 Contabilitate** (Plata cu ora, ALOP și CFP, Bugetul și CAB, Plăți OPME,
   Forexebug, Salarii EduSAL, Rapoarte) și grupul **🗂️ Biroul școlii** (🏠 Panoul biroului, Pontaj, Documentele biroului)
