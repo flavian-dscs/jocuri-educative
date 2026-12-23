@@ -11,7 +11,7 @@ const PASI = [
   { tinta: '.nav-clasa a[href$="/raport"]', titlu: '📊 Ce le e greu', text: 'Raportul îți arată lecțiile la care clasa greșește cel mai des, ca să știi ce reiei.' },
   { tinta: 'a[href$="/profesori"]', titlu: '🎓 Profesorii școlii', text: 'Ca director, adaugi aici profesorii. Fiecare primește un email cu un link ca să-și aleagă parola.' },
   { tinta: '.bara-sus .scris', titlu: '🔍 Scrisul', text: 'Faci scrisul mai mare sau mai mic, oriunde. „Ușor de citit” ajută copiii cu dislexie, iar „Contrast” ajută pe tablele cu imagine slabă.' },
-  { tinta: 'a[href="/invita"]', titlu: '🤝 Invită un coleg', text: 'Trimite-i unui coleg din altă școală o invitație: școala lui primește o lună gratuită.' },
+  { tinta: 'a[href="/invita"]', titlu: '🤝 Invită un coleg', text: 'Trimite-i unui coleg din altă școală o invitație: școala lui primește 45 de zile gratuite.' },
   { tinta: 'a[href="/adeverinta"]', titlu: '🎖️ Adeverință pentru portofoliu', text: 'La sfârșitul semestrului sau al anului îți tipărești activitatea de pe platformă, cu cod de verificare.' },
   { titlu: '🎉 Gata!', text: 'Asta e tot. Pe tabla clasei, jocurile merg și dacă pică internetul. Spor la ore!' },
 ];

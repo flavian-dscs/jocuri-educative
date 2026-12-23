@@ -1121,3 +1121,18 @@ img.emoji-rezerva { display: inline-block; width: 1.1em; height: 1.1em; margin: 
 .text-warn { color: #b45309; font-weight: 700; }
 @media (max-width: 380px) { .sc-oferta { grid-template-columns: 1fr; } }
 .auth-card:has(.sc-form) { width: min(560px, 100%); }
+
+/* 📘 Manualul aplicației */
+.manual-cauta { width: 100%; font-size: 1.15rem; padding: 14px 16px; border-radius: 14px; border: 2px solid var(--border, #d6d3cc); margin: 4px 0 14px; }
+.manual-cauta:focus { outline: none; border-color: var(--primary, #2563eb); }
+.manual-lista { display: flex; flex-direction: column; gap: 6px; }
+.manual-intrebare { border: 1px solid var(--border, #e7e2d8); border-radius: 12px; padding: 0 14px; background: var(--card, #fff); }
+.manual-intrebare > summary { cursor: pointer; padding: 12px 0; font-weight: 600; min-height: 44px; }
+.manual-intrebare[open] > summary { border-bottom: 1px solid var(--border, #e7e2d8); }
+.manual-art { padding: 6px 0 12px; }
+.manual-art h3 { font-size: 1.05rem; margin: 6px 0 8px; }
+.manual-intrebare .manual-art h3 { display: none; }
+.manual-pasi { margin: 0 0 8px; padding-left: 1.4em; }
+.manual-pasi li { margin: 4px 0; }
+.manual-note { margin: 0 0 10px; padding-left: 1.2em; color: var(--muted-strong, #4b5563); }
+.manual-note li { margin: 3px 0; }

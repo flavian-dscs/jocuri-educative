@@ -89,7 +89,7 @@ async function echipa(orgId, reincarca) {
   return h('div', { class: 'stack' },
     card('Echipa de implementare a grantului', h('div', { class: 'stack' },
       h('p', { class: 'muted small' }, 'Rolurile din cererea de finanțare (secțiunea H.1). Un om poate avea mai multe roluri, iar învățătorii pot face parte din echipă. Membrii echipei văd în secțiunea PRIMII datele tuturor claselor și documentele proiectului. ',
-        d.pot_edita ? 'Bifează rolurile fiecărui coleg; se salvează imediat. Colegii care nu apar aici îi inviți întâi în platformă („Invită un coleg”).' : 'Echipa o alcătuiesc directorul și coordonatorul de grant.'),
+        d.pot_edita ? 'Bifează rolurile fiecărui coleg; se salvează imediat. Colegii care nu apar aici îi adaugă întâi directorul, din „Profesori și personal”.' : 'Echipa o alcătuiesc directorul și coordonatorul de grant.'),
       inEchipa.length ? h('div', { class: 'primii-echipa' }, inEchipa.map((m) => h('div', { class: 'primii-membru' }, h('b', {}, m.nume), h('span', { class: 'muted small' }, m.roluri.map((r) => d.roluri[r]).join(' · '))))) : h('p', { class: 'muted' }, 'Echipa nu are încă membri.'))),
     d.pot_edita ? card('Rolurile colegilor', h('div', { class: 'table-wrap' }, h('table', { class: 'table primii-roluri' },
       h('thead', {}, h('tr', {}, h('th', {}, 'Colegul'), roluri.map(([, t]) => h('th', { class: 'primii-rol' }, t)))),

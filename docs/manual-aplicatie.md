@@ -8,7 +8,7 @@ aplicația.”
 
 - **Orice modul nou** intră în manual în aceeași versiune în care apare în aplicație.
 - **Orice schimbare** (un buton mutat, un pas nou, un rol nou, o limită schimbată) se trece și în manual, în același commit.
-- Fără asta, manualul nu mai are nicio relevanță. Un test automat (`test/manual.test.js`, de făcut odată cu modulul)
+- Fără asta, manualul nu mai are nicio relevanță. Testul automat `test/manual.test.js`
   verifică:
   - că fiecare pagină din meniu are cel puțin un articol;
   - că articolele nu trimit spre pagini care nu mai există.
@@ -94,95 +94,51 @@ aplicația.”
 9. **Contul meu**: date, parolă, notificări
 10. **Ce e nou** (pe versiuni)
 
-## Articole scrise deja (le punem în aplicație când facem modulul)
+## Unde stau articolele (sursa unică)
 
-### Ce pot face conturile de secretariat, contabilitate și personal de proiect? (v127)
-- Contul se face de director din **Profesori și personal → „+ Secretariat, contabilitate, proiect”**. Personalul de proiect
-  (de exemplu, expertul angajat în PRIMII) îl poate face și coordonatorul de proiect.
-- Nu există limită: se pot face oricâte conturi de acest fel și nu ocupă locuri de profesor din licență.
-- Ce văd:
-  - **🗂️ Biroul școlii**: licența, numărul de elevi, clase și profesori, cele mai active clase, personalul cu datele de contact;
-  - **⏱️ Pontaj**;
-  - **📁 Documentele proiectului**.
-- Ce nu văd: clasele, elevii (nici numele lor), jocurile, lecțiile, întrebările, temele, invitațiile.
-- Secretariatul vede emailul și telefonul colegilor; contabilitatea și personalul de proiect, doar numele.
+Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
 
-### Cum îmi trec orele în pontaj? (v127)
-1. Meniu → **⏱️ Pontaj**.
-2. Alegeți ziua, numărul de ore (din sfert în sfert de oră, de ex. 2,5) și scrieți activitatea.
-3. **„+ Adaugă orele”**.
-- Se pot completa ultimele două luni, nu zilele viitoare, cel mult 16 ore pe zi.
-- Un rând greșit se șterge cu 🗑️ (doar rândurile proprii).
-- Cu ‹ › schimbați luna.
+| Fișier | Capitol |
+|---|---|
+| `art-scoala.js` | Primii pași și școala (director, profesori) |
+| `art-clasa.js` | La clasă: lecții, jocuri, unelte |
+| `art-elevi.js` | Elevii: evaluare, teme, ÎR, părinți, fișa elevului |
+| `art-birou.js` | Biroul școlii: pontaj, plata cu ora, ALOP și CFP, documente |
 
-### Cine vede pontajul tuturor și cum îl descarc? (v127)
-- Îl văd: directorul, secretariatul, contabilitatea și, în PRIMII, coordonatorul și responsabilul financiar.
-- Pe pagina Pontaj apare „Pontajul tuturor”, cu totalul de ore și zile pe persoană.
-- Apăsați pe nume pentru detalii.
-- **„⬇️ Export pentru Excel”** descarcă luna (persoana, rolul, ziua, orele, activitatea).
+- Fiecare articol are: `id`, `titlu` (o întrebare), `roluri`, `pagini` (rutele din `public/js/app.js` unde apare la
+  „❔ Cum fac?”), `cuvinte` (sinonime pentru căutare), `pasi` și `note`. Butoanele se scriu **îngroșat**, cu „…”.
+- Aceleași fișiere le citește și Kooli (`server/manual.js`): răspunde din ele și trimite linkul spre articol.
+- **La o pagină nouă sau la un buton schimbat**: se schimbă articolul în același commit. `test/manual.test.js` pică dacă
+  o pagină din meniu nu are articol sau dacă un articol trimite spre o pagină care nu mai există.
+- „Ce e nou” din pagina manualului stă în `public/js/manual/index.js` (`NOUTATI`). Se completează la fiecare publicare,
+  odată cu secțiunea de mai jos.
 
-### Directorul ocupă un loc de profesor în licență? (v127)
-- Nu, dacă doar conduce școala.
-- Da, dacă predă: e învățătorul/dirigintele unei clase sau e trecut ca profesor la o clasă.
-- Pagina „Profesori și personal” arată câte locuri de profesor sunt ocupate din câte permite licența.
+## Ordinea de lucru (stadiul)
 
-### Unde găsesc prezentarea publică a platformei? (v127)
-- Pagina **Despre sKOOLplay** (`/despre`), cu linkul jos pe pagina de intrare.
-- Se poate trimite colegilor sau directorului: spune ce face platforma pentru învățători, școli, PRIMII și familii.
-- Se poate deschide fără cont.
-- Motoarele de căutare găsesc paginile publice prin `robots.txt` și `sitemap.xml`. Aplicația din spatele contului nu se
-  indexează.
-
-### Cum trec orele plătite cu ora? (v127)
-1. Meniu → **🕐 Plata cu ora**.
-2. Alegeți ziua, numărul de ore, clasa, disciplina și motivul. La suplinire, scrieți și numele colegului absent.
-3. **„+ Adaugă orele”**.
-4. La final de lună: **„📤 Trimite luna spre aprobare”**.
-- După trimitere nu mai puteți schimba orele; pentru o corectură, scrieți secretariatului.
-- **„🖨️ Fișa individuală”** se tipărește și se semnează.
-
-### Cum aprob plata cu ora și cum descarc statul? (v127, director, secretariat, contabilitate)
-- Pe pagina **Plata cu ora**, **Centralizatorul școlii** arată fiecare persoană, cu orele pe motive, totalul și starea.
-- Directorul apasă **„✔ Aprobă”**, iar luna se blochează. Tot directorul o poate redeschide cu **„Redeschide”**.
-- Directorul și secretariatul pot trece ore pentru oricine. Aleg persoana din „Treceți orele pentru”.
-- **„+ Cadru didactic asociat”** adaugă o persoană fără cont în platformă (nu ocupă loc în licență).
-- **„⬇️ Statul pentru salarizare”** descarcă un fișier pentru Excel/EduSAL, doar cu lunile aprobate. **„⬇️ Toate orele”**
-  descarcă tot.
-- Sumele nu se calculează aici: tariful și plata se fac în EduSAL.
-
-### Cum urmăresc o cheltuială de la propunere la plată (ALOP + CFP)? (v128; director, contabilitate, secretariat)
-1. Meniu → **🧾 ALOP și CFP** → **„+ Propunere de angajare”**: obiectul, beneficiarul, sursa de finanțare, articolul
-   bugetar și suma.
-2. **Persoana cu CFP** apasă **„✅ Viza CFP”** sau **„⛔ Refuză viza”**, cu motivul. După un refuz, propunerea se
-   corectează și se trimite din nou.
-3. **Directorul** apasă **„✔ Aprobă”**: angajamentul e aprobat.
-4. **Contabilitatea** apasă **„🧾 Lichidează”**: documentul justificativ (de ex. factura) și suma de plată, care nu poate
-   depăși angajamentul.
-5. **„📤 Ordonanțează”**: ordonanțarea merge la viza CFP, apoi la aprobarea directorului.
-6. **„💸 Plata”**: se trece ordinul de plată. Plata propriu-zisă se face tot prin Trezorerie.
-- **„De făcut de dumneavoastră”** arată doar ce așteaptă după dumneavoastră.
-- **„⚠️ Stau de mai mult de 5 zile”** arată dosarele blocate și la cine.
-- **Execuția pe articole bugetare** arată, pe fiecare articol, cât s-a angajat, ordonanțat, plătit și cât a rămas de plătit.
-- **📒 Registrul vizelor CFP** numerotează vizele și refuzurile pe an și se descarcă pentru Excel.
-- **„🖨️ Fișa dosarului”** se tipărește, cu pașii și locurile pentru semnături.
-- Directorul alege persoana cu CFP din **„⚙️ Persoana cu CFP”**. Până o alege, viza o poate da oricine din contabilitate.
-- Profesorii și personalul de proiect nu au acces.
-
-## Ordinea de lucru propusă
-
-1. Pagina „📘 Manualul aplicației”:
-   - cuprins pe roluri;
-   - căutare (fără diacritice, cu sinonime);
-   - articolele scrise (text + pași);
-   - butonul „❔ Cum fac?” pe pagini.
-2. Kooli în chat folosește manualul ca sursă: răspunsuri + „Arată-mi” (tur ghidat pe pagina potrivită).
-3. Clipurile:
+1. ✅ **Pagina „📘 Manualul aplicației”** (v128):
+   - în meniu, jos, lângă „Contul meu”; adresa `/manual`;
+   - căutare pe măsură ce se scrie, fără diacritice, cu sinonime („copii” → elevi, „condică” → pontaj, „salarii” → statul
+     pentru salarizare);
+   - capitolele, cu articolele rolului meu primele;
+   - „🆕 Ce e nou”;
+   - căutările fără rezultat se notează (doar textul) și apar în **Platformă → Întrebări din chat**, ca să știm ce lipsește.
+2. ✅ **Butonul „❔ Cum fac?”** din bara de sus, pe fiecare pagină: deschide articolele paginii, cu căutare.
+3. ✅ **Kooli folosește manualul**: cu AI, îl are în ce știe; fără AI, răspunde cu pașii articolului potrivit. Sub răspuns
+   pune linkurile „📘 În manual” spre articole.
+4. ⏳ **„Arată-mi”**: tur ghidat pe pagina potrivită (luminează butonul de apăsat).
+5. ⏳ **Clipurile**:
    - scenarii Playwright pe școala demo, care înregistrează ecranul și mișcarea cursorului;
    - vocea lui Kooli (ElevenLabs, după creditele disponibile).
    Se refac automat când se schimbă pagina.
-4. Testul care ține manualul la zi + „Ce e nou” la fiecare publicare.
 
 ## Ce e nou
+
+### v128 (încă nepublicată)
+- **📘 Manualul aplicației** în platformă: articole pas cu pas pentru toate paginile, cu căutare (și fără diacritice).
+- **„❔ Cum fac?”** sus, pe fiecare pagină: articolele paginii pe care sunteți.
+- **Kooli** răspunde din manual și pune linkurile spre articole.
+- **🧾 ALOP și CFP**: cheltuielile, de la propunere la plată, cu viza CFP, aprobarea directorului, registrul vizelor și
+  execuția pe articole bugetare. În școala demo: 8 dosare inventate, în toate stările.
 
 ### v127 (publicată pe 23 decembrie 2026)
 - **Conturi pentru secretariat, contabilitate și personal de proiect**:

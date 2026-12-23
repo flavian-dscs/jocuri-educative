@@ -37,6 +37,7 @@ import { sunetePornite, comutaSunete } from './sunete.js';
 import { pornesteGhid, ghidLaPrimaIntrare } from './ghid.js';
 import { pornesteContor, opresteContor } from './activitate.js';
 import { asistent } from './asistent.js';
+import { manualPagina, cumFac, ctxManual } from './views/manual.js';
 import { versiune, textVersiune } from './versiune.js';
 versiune();
 
@@ -103,6 +104,7 @@ const routes = [
   ['/profil', profilePage],
   ['/adeverinta', adeverintaPagina],
   ['/invita', invitaPagina],
+  ['/manual', manualPagina],
 ];
 
 function match(path) {
@@ -110,7 +112,7 @@ function match(path) {
     const keys = [];
     const re = new RegExp('^' + pattern.replace(/:(\w+)/g, (_, k) => (keys.push(k), '([^/]+)')) + '/?$');
     const m = path.match(re);
-    if (m) return { view, need, params: Object.fromEntries(keys.map((k, i) => [k, decodeURIComponent(m[i + 1])])) };
+    if (m) return { view, need, pattern, params: Object.fromEntries(keys.map((k, i) => [k, decodeURIComponent(m[i + 1])])) };
   }
   return null;
 }
@@ -448,6 +450,7 @@ function layout(main, path, routeOrgId) {
       butonSunete(),
       u.is_superadmin || ROLURI_PERSONAL.includes(org?.role) ? null : navLink('/invita', '🤝', 'Invită un coleg'),
       u.is_superadmin || ROLURI_PERSONAL.includes(org?.role) ? null : navLink('/adeverinta', '🎖️', 'Adeverință portofoliu'),
+      navLink('/manual', '📘', 'Manualul aplicației'),
       navLink('/profil', '👤', 'Contul meu'),
       h('a', { href: '#', class: 'nav-link', title: 'Ieșire', onclick: logout }, h('span', { class: 'ico' }, '🚪'), h('span', { class: 'nav-text' }, 'Ieșire')),
     ),
@@ -593,6 +596,7 @@ function baraSus(path) {
       procent,
       h('button', { class: 'btn btn-sm', title: 'Scris mai mare', 'aria-label': 'Scris mai mare', onclick: () => schimba(1) }, 'A+'),
       butoaneAcces(),
+      path === '/manual' ? null : h('button', { class: 'btn btn-sm buton-cum-fac', title: 'Cum fac? Articolele din manual pentru pagina aceasta', onclick: () => cumFac(match(path)?.pattern, ctxManual(state)) }, h('span', { 'aria-hidden': 'true' }, '❔'), h('span', { class: 'acces-text' }, 'Cum fac?')),
       state.user.is_superadmin ? null : h('button', { class: 'btn btn-sm buton-ghid', title: 'Ghidul de pornire: îți arăt din nou unde sunt lucrurile', onclick: () => pornesteGhid(state.user.id) }, h('span', { 'aria-hidden': 'true' }, '❓'), h('span', { class: 'acces-text' }, 'Ghid'))));
 }
 

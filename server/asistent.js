@@ -10,6 +10,7 @@ const path = require('node:path');
 const express = require('express');
 const { db, one, all, run } = require('./db');
 const { HttpError, requireUser } = require('./auth');
+const manual = require('./manual');
 
 const MODEL = process.env.ASISTENT_MODEL || 'claude-opus-5-6';
 const LIMITA_PERSOANA = Number(process.env.ASISTENT_LIMITA_PERSOANA || 40); // întrebări pe zi, de persoană / rețea
@@ -44,12 +45,13 @@ function cunostinte() {
     const corp = rest.join('\n').trim();
     return { titlu: titlu.trim(), text: corp, cheiTitlu: new Set(cuvinte(titlu)), chei: new Set(cuvinte(corp)) };
   });
-  CUNOSTINTE = { tot: text.slice(text.indexOf('\n## ') + 1), sectiuni };
+  // pentru AI: ghidul lui Kooli + manualul aplicației (pașii exacți de pe fiecare pagină)
+  CUNOSTINTE = { tot: `${text.slice(text.indexOf('\n## ') + 1)}\n\n# Manualul aplicației (pentru școli)\n\n${manual.caCunostinte()}`, sectiuni };
   return CUNOSTINTE;
 }
 
 /** Chatbotul clasic: secțiunea cu cele mai multe cuvinte comune (titlul contează de trei ori). */
-function raspunsClasic(intrebare) {
+function raspunsClasic(intrebare, { manual: cuManual = true } = {}) {
   const q = cuvinte(intrebare);
   if (!q.length || /^(salut|buna|bună|hei|hello|neata)\b/i.test(fara(intrebare).trim())) {
     return { text: 'Bună! Sunt Kooli. Vă pot răspunde la întrebări despre sKOOLplay: cum folosiți lecțiile și jocurile la clasă, perioada gratuită pentru școli, contul de acasă și Premium. Ce doriți să aflați?', titlu: null };
@@ -60,6 +62,9 @@ function raspunsClasic(intrebare) {
     for (const w of new Set(q)) scor += (s.cheiTitlu.has(w) ? 3 : 0) + (s.chei.has(w) ? 1 : 0);
     if (!best || scor > best.scor) best = { scor, s };
   }
+  // 📘 pentru școli: articolul din manual, dacă se potrivește clar mai bine decât ghidul general
+  const art = cuManual ? manual.cauta(intrebare, 1)[0] : null;
+  if (art && (!best || art.scor >= best.scor * 1.5 || best.scor < 2)) return { text: manual.caText(art.articol), titlu: art.articol.titlu };
   if (!best || best.scor < 2) return { text: `Nu sunt sigur că am înțeles întrebarea. O puteți scrie altfel (de exemplu „Cum adaug elevii?”), sau ne scrieți la ${CONTACT} și vă răspunde cineva din echipă.`, titlu: null };
   return { text: best.s.text, titlu: best.s.titlu };
 }
@@ -164,11 +169,20 @@ pub.post('/asistent', async (req, res) => {
   }
   let titlu = null;
   if (!raspuns) {
-    ({ text: raspuns, titlu } = raspunsClasic(intrebare));
+    ({ text: raspuns, titlu } = raspunsClasic(intrebare, { manual: publicul === 'scoala' }));
     sursa = 'clasic';
   }
   const r = run('INSERT INTO asistent_intrebari (user_id, public, intrebare, raspuns, sursa) VALUES (?, ?, ?, ?, ?)', req.user?.id ?? null, publicul, intrebare, raspuns, sursa);
-  res.json({ id: Number(r.lastInsertRowid), text: raspuns, titlu, sursa });
+  // linkurile spre manual (doar pentru școli: manualul e în aplicația profesorilor)
+  const articole = publicul === 'scoala' && req.user ? manual.cauta(intrebare, 3).map((x) => ({ id: x.articol.id, titlu: x.articol.titlu })) : [];
+  res.json({ id: Number(r.lastInsertRowid), text: raspuns, titlu, sursa, articole });
+});
+
+/** 📘 O căutare din manual care n-a găsit nimic: o notăm (doar textul căutat), ca echipa să știe ce articole lipsesc. */
+pub.post('/asistent/manual-negasit', requireUser, (req, res) => {
+  const q = String(req.body?.q || '').trim().slice(0, 200);
+  if (q.length >= 3 && contor(`m|${req.user.id}`, 30)) run("INSERT INTO asistent_intrebari (user_id, public, intrebare, raspuns, sursa) VALUES (?, 'scoala', ?, NULL, 'manual')", req.user.id, q);
+  res.json({ ok: true });
 });
 
 /** 👍 / 👎 la un răspuns (ajută echipa să îmbunătățească ce știe Kooli). */

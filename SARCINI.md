@@ -29,10 +29,22 @@ Planul complet e în `docs/manual-aplicatie.md`, iar regula permanentă e în `C
   - răspunde din manual;
   - asistă pas cu pas, cu „Arată-mi” (deschide pagina și luminează butonul).
 - **La fiecare modul nou și la fiecare schimbare, manualul se actualizează în același commit.**
-- [ ] Pagina manualului + căutarea + articolele scrise + „❔ Cum fac?” pe pagini.
-- [ ] Kooli folosește manualul + „Arată-mi” (tur ghidat).
+- [x] Pagina manualului (`/manual`) + căutarea + 129 de articole + „❔ Cum fac?” în bara de sus (v128, nepublicat).
+  Articolele: `public/js/manual/art-*.js`. Căutările fără rezultat apar la Platformă → Întrebări din chat.
+- [x] Kooli folosește manualul (cu AI și fără) și pune linkurile „📘 În manual” sub răspuns.
+- [ ] „Arată-mi” (tur ghidat: deschide pagina și luminează butonul).
 - [ ] Clipurile (Playwright pe școala demo + vocea lui Kooli), refăcute automat la schimbări.
-- [ ] Testul care ține manualul la zi + „Ce e nou” la fiecare publicare.
+- [x] Testul `test/manual.test.js` (fiecare pagină din meniu are articol; articolele trimit doar spre pagini existente).
+- [ ] „Ce e nou” la fiecare publicare: `docs/manual-aplicatie.md` + `NOUTATI` din `public/js/manual/index.js`.
+- Găsite la scrierea articolelor (de decis / de reparat):
+  - [x] Fișa elevului trimitea la un buton „⭐ Steluțe” care nu există → acum „⭐ Steluțele clasei” din meniul clasei.
+  - [x] Turul de pornire spunea „o lună gratuită” la invitarea unui coleg → 45 de zile, ca pe pagina „Invită un coleg”.
+  - [x] Echipa PRIMII trimitea la „Invită un coleg” (care e pentru alte școli) → „îi adaugă directorul din Profesori și personal”.
+  - [ ] Mascota clasei: cardul cu „✏️ Schimbă” și „📺 Arată pe tablă” nu e folosit nicăieri; după alegere, mascota nu se
+    mai poate schimba din aplicație. De pus cardul pe pagina clasei sau pe pagina mascotei.
+  - [ ] Teme pentru acasă la CP: lista de lecții apare doar la clasele I–IV („Nu avem lecții pentru această clasă”).
+  - [ ] Fișele pentru ședință: mesajul și observațiile se păstrează doar pe calculatorul unde au fost scrise.
+  - [ ] Echipa PRIMII scrie „Profesor” și la conturile de secretariat, contabilitate și proiect.
 
 ## 🧾 Modulul Contabilitate (cerut pe 23 decembrie 2026; îl luăm secțiune cu secțiune)
 Secțiunile cerute:

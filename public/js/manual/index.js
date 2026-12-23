@@ -1,0 +1,89 @@
+// 📘 Manualul aplicației: articolele, căutarea și „Ce e nou”.
+// Regula: orice pagină nouă sau schimbare vizibilă intră aici în același commit (testul test/manual.test.js verifică).
+import scoala from './art-scoala.js';
+import clasa from './art-clasa.js';
+import elevi from './art-elevi.js';
+import birou from './art-birou.js';
+
+export const CAPITOLE = [
+  { id: 'scoala', titlu: 'Primii pași și școala', articole: scoala },
+  { id: 'clasa', titlu: 'La clasă: lecții, jocuri, unelte', articole: clasa },
+  { id: 'elevi', titlu: 'Elevii: evaluare, teme, ÎR, părinți', articole: elevi },
+  { id: 'birou', titlu: 'Biroul școlii: pontaj, plata cu ora, ALOP și CFP', articole: birou },
+];
+export const ARTICOLE = CAPITOLE.flatMap((c) => c.articole.map((a) => ({ ...a, capitol: c.id })));
+
+export const NOUTATI = [
+  {
+    versiune: 128,
+    puncte: [
+      '📘 Manualul aplicației: toate paginile explicate pas cu pas, cu căutare. Butonul **„❔ Cum fac?”** de sus deschide articolele paginii pe care sunteți.',
+      'Kooli răspunde din manual și vă dă linkul spre articolul potrivit.',
+      '🧾 **ALOP și CFP**: cheltuielile, de la propunere la plată, cu viza CFP, aprobarea directorului, registrul vizelor și execuția pe articole bugetare.',
+    ],
+  },
+  {
+    versiune: 127,
+    puncte: [
+      'Conturi pentru secretariat, contabilitate și personal de proiect: nelimitate, fără locuri de profesor în licență.',
+      'Directorul nu ocupă loc în licență dacă nu predă la o clasă.',
+      '⏱️ **Pontaj** și 🕐 **Plata cu ora**, cu aprobarea directorului și statul pentru salarizare.',
+      'Pagina publică **Despre sKOOLplay**.',
+    ],
+  },
+  {
+    versiune: 126,
+    puncte: [
+      'Numărul versiunii jos, în dreapta. Când apare o versiune nouă, eticheta devine portocalie: o atingeți și aplicația se actualizează.',
+      'Lista școlilor, cu „Nu vă găsiți școala?” pentru școlile noi sau particulare.',
+    ],
+  },
+];
+
+/** Text fără diacritice, cu litere mici. */
+export const fara = (s) => String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+const STOP = new Set('care este sunt pentru cum unde cand cine ceva mai foarte poate pot vreau vrea aveti avem asta acest aceasta acolo daca sau prin din dar despre fara atunci trebuie face fac facem sa si la de pe cu ce nu un o al ale lui lor mea meu mele mei ma eu tu el ea noi voi imi iti mi se'.split(' '));
+// cuvinte pe care oamenii le folosesc altfel decât aplicația
+const SINONIME = {
+  copii: 'elevi', copil: 'elev', copiilor: 'elevi', catalog: 'note calificative', note: 'calificative', parola: 'parola resetare cont',
+  tabla: 'tabla proiector ecran', videoproiector: 'tabla', proiector: 'tabla', parinte: 'parinti familie', parintii: 'parinti',
+  colegi: 'profesori', coleg: 'profesor', invatatoare: 'profesor', invatator: 'profesor', diriginte: 'profesor', secretara: 'secretariat',
+  contabil: 'contabilitate', salarii: 'stat salarizare edusal', factura: 'alop lichidare', plata: 'plata ordonantare', suplinire: 'plata cu ora',
+  condica: 'pontaj', prezenta: 'pontaj prezenta', joc: 'jocuri', lectie: 'lectii', tema: 'teme', test: 'teste', diploma: 'diplome',
+  cod: 'coduri', coduri: 'coduri intrare', sedinta: 'sedinta parinti', remediala: 'remediere ir', ir: 'remediere', literatie: 'citire literatie',
+};
+const cuvinte = (s) => fara(s).split(/[^a-z0-9]+/).filter((w) => w.length >= 2 && !STOP.has(w));
+const radacina = (w) => w.slice(0, 5);
+
+const index = ARTICOLE.map((a) => ({
+  a,
+  titlu: new Set(cuvinte(a.titlu).map(radacina)),
+  chei: new Set(cuvinte(a.cuvinte).map(radacina)),
+  corp: new Set(cuvinte([...a.pasi, ...a.note].join(' ')).map(radacina)),
+}));
+
+/** Articolele potrivite pentru o căutare, cele mai bune întâi. rol: arată întâi articolele rolului, fără să le ascundă pe celelalte. */
+export function cauta(text, rol) {
+  const q = cuvinte(text);
+  const termeni = [...new Set(q.flatMap((w) => [w, ...cuvinte(SINONIME[w] || '')]).map(radacina))];
+  if (!termeni.length) return [];
+  return index
+    .map((x) => {
+      let scor = 0;
+      for (const t of termeni) scor += (x.titlu.has(t) ? 4 : 0) + (x.chei.has(t) ? 2 : 0) + (x.corp.has(t) ? 1 : 0);
+      if (scor && rol && x.a.roluri.includes(rol)) scor += 1;
+      return { a: x.a, scor };
+    })
+    .filter((x) => x.scor >= 2)
+    .sort((x, y) => y.scor - x.scor)
+    .filter((x, _, toate) => x.scor >= toate[0].scor * 0.4) // fără rezultatele mult mai slabe decât cel mai bun
+    .map((x) => x.a);
+}
+
+/** Articolele unei pagini (după tiparul rutei), întâi cele pentru rolul meu. */
+export function pentruPagina(tipar, rol) {
+  const toate = ARTICOLE.filter((a) => a.pagini.includes(tipar));
+  return [...toate.filter((a) => !rol || a.roluri.includes(rol)), ...toate.filter((a) => rol && !a.roluri.includes(rol))];
+}
+
+export const dupaId = (id) => ARTICOLE.find((a) => a.id === id);

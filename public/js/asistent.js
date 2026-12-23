@@ -42,6 +42,8 @@ const STIL = `
 .ka-m.kooli{align-self:flex-start;background:#fff;border:1px solid #e2e8f0;border-bottom-left-radius:4px}
 .ka-m.scrie{color:#64748b;font-style:italic}
 .ka-util{display:flex;gap:6px;margin-top:6px}
+.ka-manual{display:flex;flex-direction:column;gap:4px;margin-top:8px;padding-top:6px;border-top:1px dashed #cbd5e1}
+.ka-manual a{color:#1d4ed8;font-weight:600;text-decoration:underline}
 .ka-util button{border:1px solid #e2e8f0;background:#fff;border-radius:8px;min-width:36px;min-height:32px;cursor:pointer}
 .ka-util button[aria-pressed=true]{background:#dbeafe;border-color:#93c5fd}
 .ka-sugestii{display:flex;flex-wrap:wrap;gap:6px;padding:0 12px 8px;background:#f8fafc}
@@ -97,6 +99,11 @@ export function asistent({ public: publicul = 'vizitator' } = {}) {
 
   const bula = (m) => {
     const b = el('div', { class: `ka-m ${m.rol}` }, m.text);
+    if (m.articole?.length) {
+      // 📘 linkurile spre manual: se deschid în aplicație (data-link), fără să se reîncarce pagina
+      b.append(el('div', { class: 'ka-manual' }, el('small', {}, '📘 În manual:'),
+        ...m.articole.map((a) => el('a', { href: `/manual?a=${encodeURIComponent(a.id)}`, 'data-link': '' }, a.titlu))));
+    }
     if (m.rol === 'kooli' && m.id) {
       const vot = (v) => async (e) => {
         for (const x of e.currentTarget.parentNode.children) x.setAttribute('aria-pressed', 'false');
@@ -134,7 +141,7 @@ export function asistent({ public: publicul = 'vizitator' } = {}) {
     try {
       const r = await fetch('/api/asistent', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ public: instanta.public, mesaje: conv.map(({ rol, text: t }) => ({ rol, text: t })) }) });
       const d = await r.json().catch(() => ({}));
-      conv.push(r.ok ? { rol: 'kooli', text: d.text, id: d.id } : { rol: 'kooli', text: d.error || 'Nu am putut răspunde acum. Încercați din nou puțin mai târziu.' });
+      conv.push(r.ok ? { rol: 'kooli', text: d.text, id: d.id, articole: Array.isArray(d.articole) ? d.articole.slice(0, 3) : [] } : { rol: 'kooli', text: d.error || 'Nu am putut răspunde acum. Încercați din nou puțin mai târziu.' });
     } catch {
       conv.push({ rol: 'kooli', text: 'Nu am internet acum. Încercați din nou când revine conexiunea.' });
     } finally {
