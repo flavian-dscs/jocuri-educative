@@ -71,8 +71,10 @@ test('cardul „Ce exersăm azi?” arată aceleași materii ca jocurile, la fie
 });
 
 test('clasa pregătitoare: jocurile de la tablă au întrebări din lecțiile CP, iar banca e la zi', async () => {
-  const { construieste, FISIER } = await import('../scripts/banca-cp.mjs');
-  assert.equal(fs.readFileSync(FISIER, 'utf8'), await construieste(), 'rulează node scripts/banca-cp.mjs');
+  const { construiesteTot, FISIER, FISIER_LISTA } = await import('../scripts/banca-cp.mjs');
+  const { banca, lista } = await construiesteTot();
+  assert.equal(fs.readFileSync(FISIER, 'utf8'), banca, 'rulează node scripts/banca-cp.mjs');
+  assert.equal(fs.readFileSync(FISIER_LISTA, 'utf8'), lista, 'rulează node scripts/banca-cp.mjs');
   const fisiere = ['banca', 'banca-romana', 'banca-cp', 'materii', 'intrebari'];
   const ctx = { localStorage: { getItem: () => null, setItem() {} } };
   ctx.window = ctx;

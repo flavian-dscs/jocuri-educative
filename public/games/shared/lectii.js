@@ -126,6 +126,13 @@
     }
   }
 
+  /** O lecție cu id-ul ei (ex. lecțiile animate CP: „cp-ziua”), nu construit din clasă, materie și slug. */
+  function adaugaCuId(l) {
+    if (!l || !l.id || dupaId.has(l.id)) return;
+    lectii.push(l);
+    dupaId.set(l.id, l);
+  }
+
   // Ca să nu se repete aceeași întrebare: fiecare lecție își amestecă exercițiile ca pe un pachet de cărți.
   const pachete = new Map();
 
@@ -332,6 +339,7 @@
     nume: NUME,
     lectii,
     adauga,
+    adaugaCuId,
     extinde,
     marime,
     sablon,

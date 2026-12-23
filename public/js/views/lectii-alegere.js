@@ -35,8 +35,8 @@ const citeste = (k) => {
  */
 export function alegereLectii(cls, profQuestions) {
   const grade = cls.grade >= 0 && cls.grade <= 4 ? cls.grade : null;
-  // la CP jocurile iau întrebări din toate lecțiile CP (banca-cp), deci se aleg doar materiile, nu lecția predată
-  const cuLectii = grade >= 1;
+  // CP–IV: „Lecția predată azi” (la CP, lecțiile animate, cu întrebările din banca-cp) sau „Amestec din materii”
+  const cuLectii = grade != null;
   const salvat = citeste(cheie(cls.id)) || {};
   const stare = {
     nivel: ['recapitulare', 'avansat'].includes(salvat.nivel) ? salvat.nivel : 'normal',
@@ -238,9 +238,7 @@ export function alegereLectii(cls, profQuestions) {
       h('div', { class: 'field' }, h('span', {}, '1. Nivelul'), nivelBox),
       cuLectii
         ? h('div', { class: 'field' }, h('span', {}, '2. Din ce punem întrebări?'), sursaBox, panou)
-        : grade === 0
-          ? h('div', { class: 'field' }, h('span', {}, '2. Din ce materii punem întrebări? (din lecțiile clasei pregătitoare)'), panou)
-          : h('p', { class: 'muted' }, 'Lecțiile din programă sunt disponibile pentru clasele CP–IV.'),
+        : h('p', { class: 'muted' }, 'Lecțiile din programă sunt disponibile pentru clasele CP–IV.'),
       h(
         'label',
         { class: 'field field-ingust' },
@@ -250,7 +248,6 @@ export function alegereLectii(cls, profQuestions) {
     ),
   );
 
-  if (grade === 0) deseneazaSursa();
   if (cuLectii) {
     deseneazaSursa();
     catalogLectii()

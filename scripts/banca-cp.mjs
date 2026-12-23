@@ -14,11 +14,17 @@ import { fileURLToPath, pathToFileURL } from 'node:url';
 const RADACINA = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 const DOSAR = path.join(RADACINA, 'public', 'js', 'lectii-animate');
 export const FISIER = path.join(RADACINA, 'public', 'games', 'shared', 'banca-cp.js');
+// lista lecțiilor CP pentru jocuri (alegerea „Lecția predată azi”): doar id, materie și titlu; întrebările vin din banca-cp.js
+export const FISIER_LISTA = path.join(RADACINA, 'public', 'games', 'shared', 'lectii-cp.js');
 
 /** De câte ori cerem exercițiile unei lecții (unele lecții le aleg la întâmplare). */
 const TRAGERI = 6;
 
 export async function construieste() {
+  return (await construiesteTot()).banca;
+}
+
+export async function construiesteTot() {
   const lectii = [];
   for (const f of fs.readdirSync(DOSAR).filter((x) => /^cp-.*\.mjs$/.test(x)).sort()) {
     const m = await import(pathToFileURL(path.join(DOSAR, f)).href);
@@ -40,8 +46,36 @@ export async function construieste() {
     }
     if (ex.length) lectii.push({ id: L.id, titlu: L.titlu, materie: L.materie, ex });
   }
+  // în ordinea din pagina lecțiilor animate (ordinea predării), apoi alfabetic
+  const { LISTA } = await import(pathToFileURL(path.join(DOSAR, 'index.mjs')).href);
+  const loc = new Map(LISTA.map((id, i) => [id, i]));
+  const ordonate = [...lectii].sort((a, b) => (loc.get(a.id) ?? 1e6) - (loc.get(b.id) ?? 1e6) || a.id.localeCompare(b.id));
+  const lista = `/*
+ * Clasa pregătitoare: lecțiile animate, în lista jocurilor de la tablă („Lecția predată azi”).
+ * FIȘIER GENERAT de scripts/banca-cp.mjs — nu-l edita de mână.
+ * Doar id, materie și titlu (ușor, pentru lista din lobby); întrebările vin din banca-cp.js, când jocul o are.
+ */
+(function () {
+  'use strict';
+  const L = window.JOCURI_LECTII;
+  if (!L || !L.adaugaCuId) return;
+  const LECTII = [
+${ordonate.map((l) => `    [${JSON.stringify(l.id)}, ${JSON.stringify(l.materie)}, ${JSON.stringify(l.titlu)}],`).join('\n')}
+  ];
+  for (const [id, subject, titlu] of LECTII) {
+    L.adaugaCuId({
+      id, grade: 0, subject, titlu, unitate: 'Lecțiile clasei pregătitoare',
+      gen(rng) {
+        const g = window.JOCURI_BANCA && window.JOCURI_BANCA.generatoare.find((x) => x.id === id);
+        if (!g) throw new Error('Întrebările clasei pregătitoare nu s-au încărcat (banca-cp.js).');
+        return g.generate(0, rng);
+      },
+    });
+  }
+})();
+`;
   const date = lectii.map((l) => `  [${JSON.stringify(l.id)}, ${JSON.stringify(l.materie)}, ${JSON.stringify(l.titlu)}, [\n${l.ex.map((e) => `    ${JSON.stringify(e)},`).join('\n')}\n  ]],`).join('\n');
-  return `/*
+  const banca = `/*
  * Clasa pregătitoare: întrebările jocurilor de la tablă, din exercițiile lecțiilor animate CP.
  * FIȘIER GENERAT de scripts/banca-cp.mjs — nu-l edita de mână; schimbă lecția și rulează scriptul.
  * Fiecare lecție: [id, materie, titlu, [[întrebare, corect, [greșite], ajutor], …]].
@@ -66,19 +100,22 @@ ${date}
   }
 })();
 `;
+  return { banca, lista };
 }
 
 if (import.meta.url === pathToFileURL(process.argv[1]).href) {
-  const text = await construieste();
+  const { banca: text, lista } = await construiesteTot();
   if (process.argv.includes('--verifica')) {
     const acum = fs.existsSync(FISIER) ? fs.readFileSync(FISIER, 'utf8') : '';
-    if (acum !== text) {
-      console.error('banca-cp.js nu e la zi: rulează node scripts/banca-cp.mjs');
+    const acumLista = fs.existsSync(FISIER_LISTA) ? fs.readFileSync(FISIER_LISTA, 'utf8') : '';
+    if (acum !== text || acumLista !== lista) {
+      console.error('banca-cp.js / lectii-cp.js nu sunt la zi: rulează node scripts/banca-cp.mjs');
       process.exit(1);
     }
-    console.log('banca-cp.js e la zi.');
+    console.log('banca-cp.js și lectii-cp.js sunt la zi.');
   } else {
     fs.writeFileSync(FISIER, text);
+    fs.writeFileSync(FISIER_LISTA, lista);
     const n = (text.match(/^ {4}\[/gm) || []).length;
     console.log(`Am scris ${path.relative(RADACINA, FISIER)}: ${n} întrebări.`);
   }
