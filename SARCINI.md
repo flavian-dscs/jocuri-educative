@@ -304,3 +304,14 @@ Nimic nu are voie să iasă din ecran pe lățime, nici pe 344 px.
 
 - **Versiunea în colț**: la fiecare publicare cresc împreună `CACHE` din `public/sw.js` și `VERSIUNE` din
   `public/js/versiune.js` (testul `test/versiune.test.js` verifică). Eticheta „vNNN” apare jos în dreapta pe toate paginile.
+
+- **Plăți familii (decizii Flavian, 23 dec. 2026)**: abonamentul Premium se cumpără **doar de pe site** (în aplicațiile din
+  Google Play / App Store nu apare butonul de cumpărare, ca să nu plătim comisionul magazinelor). După fiecare plată reușită,
+  factura se emite automat în **Oblio**, pe o **serie dedicată sKOOLplay** (de ex. „SKP”), și pleacă singură în e-Factura.
+  Procesatorul: Netopia, dacă oferta pentru plăți recurente e bună; altfel Stripe (deja integrat în server/plata.js).
+- **Licențiere școli (propunere în lucru)**: licență pe clasă = 1 învățător + 25 de elevi (cel mult 30 în clasă), cu 2 locuri
+  incluse pentru profesorii de limbă străină și informatică; profesorii în plus se plătesc separat, pe școală; limita
+  rămâne pe numărul total de elevi al școlii. Licența pe unitatea cu personalitate juridică, cu structurile arondate.
+- **Modul secretariat și contabilitate (dezvoltare mare, separată)**: personal și încadrare pe structuri, pontaj, concedii,
+  plata cu ora, documente de secretariat; exporturi pentru EduSAL și REGES-ONLINE. Începe cu o analiză alături de o
+  secretară și o contabilă de școală.
