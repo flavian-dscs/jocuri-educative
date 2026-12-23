@@ -204,6 +204,12 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
 - **🎭 Emoții la fiecare replică în lecțiile animate.** Profesorul lecției are o emoție animată la fiecare replică (înainte,
   78% din replici, explicațiile de la tablă, rămâneau cu poza nemișcată): curios sau bucuros când explică, gânditor la
   „Atenție” / „Ține minte”, bravo la „Așa este!”, curios la întrebări. Regula: `public/js/emotii-replici.mjs`.
+- **🔤 Literele rostite românește.** O literă singură (în lecții, în întrebările din jocuri, în povești, la Kooli) se
+  spune ca la abecedar: consoanele cu „â” (bâ, câ, dâ, fâ, gâ, hâ, jâ, kâ, lâ, mâ, nâ, pâ, râ, sâ, șâ, tâ, țâ, vâ, zâ),
+  literele rare cu numele lor (chiu, dublu ve, ics, i grec). Nu se schimbă: cuvintele de o literă („a”, „o”, „e”),
+  numeralele romane („clasa I”, „secolul X”), litera clasei („clasa I B”), unitățile („5 m”), prescurtările („T. rex”,
+  „P.S.”) și lecțiile de limbi străine. Afișarea rămâne aceeași; doar vocea primește litera scrisă cum se spune
+  (`public/js/litere-rostite.mjs`). Vocile se refac pe rând; până atunci se aude înregistrarea de dinainte.
 - **📚 Kooli știe tot conținutul platformei**, cu cifrele exacte numărate din datele ei: câte lecții sunt pe fiecare clasă
   și disciplină (de exemplu 46 de lecții de matematică la clasa a IV-a, toate cu Aprofundată și Completă), titlurile lor,
   câte întrebări are banca, jocurile de la clasă și de acasă, poveștile, cărțile, muzeul, meseriile și celelalte; știe pe

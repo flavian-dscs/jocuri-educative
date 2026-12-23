@@ -4,7 +4,8 @@
 //
 //   node scripts/voci-texte.mjs colecteaza <muzeu|stiai|intrebari|banci|rezerva|aplicatie|sah|povesti|scriem|benzi|clipuri> <iesire.json> [--clase 0,1] [--niveluri usor,normal] [--n 40] [--volume 1,2]
 //       → propozițiile de rostit ({ limba, text, sursa }), exact cum le caută aplicația
-//   node scripts/voci-texte.mjs aplica <colectie.json> ... --din <dosar-cache> --lista <lipsa.json>
+//   node scripts/voci-texte.mjs aplica <colectie.json> ... --din <dosar-cache> --lista <lipsa.json> [--litere]
+//       (--litere: și propozițiile deja înregistrate cu o literă singură, de refăcut cu litera spusă românește)
 //       → pune în public/ fișierele gata generate (din <dosar-cache>/<cheie>.mp3, făcute prin MCP-ul ElevenLabs)
 //         și scrie în lipsa.json ce mai trebuie generat (de grupat în loturi cu `voci-lectie.mjs loturi`)
 //
@@ -18,6 +19,7 @@ import vm from 'node:vm';
 import { fileURLToPath } from 'node:url';
 import { propozitii, cheie as cheieText, VOCE, limbaScurta } from '../public/js/voce-inregistrata.mjs';
 import { textVorbit } from '../public/js/manual/clipuri.mjs';
+import { litereRo } from '../public/js/litere-rostite.mjs';
 
 const RADACINA = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const require = createRequire(import.meta.url);
@@ -434,6 +436,9 @@ if (comanda === 'colecteaza') {
   console.log(`${l.length} propoziții, ${l.reduce((s, p) => s + p.text.length, 0)} caractere → ${iesire}`);
 } else if (comanda === 'aplica') {
   const din = a.din;
+  // propozițiile cu litere deja refăcute cu numele românesc al literei (ca să nu le mai cerem a doua oară)
+  const FIS_REFACUTE = path.join(RADACINA, 'scripts/voci-litere-refacute.json');
+  const refacute = new Set(await readFile(FIS_REFACUTE, 'utf8').then(JSON.parse, () => []));
   const lipsa = new Map();
   let puse = 0;
   let gata = 0;
@@ -443,18 +448,31 @@ if (comanda === 'colecteaza') {
       if (!/[\p{L}\p{N}]/u.test(j.text)) continue;
       const k = await cheieText(p.limba, p.text);
       const tinta = path.join(RADACINA, 'public/audio/kooli/texte', p.voce || VOCE, k.slice(0, 2), `${k}.mp3`);
+      const c = cheieMcp(j);
+      const sursa = path.join(din, `${c}.mp3`);
+      // literele rostite românește („bâ”, „pâ”): fișierul vechi, făcut cu litera citită de voce, se înlocuiește
+      // când există vocea nouă; cu --litere, cele încă nerefăcute intră în lista de generat
+      const cuLitere = p.limba === 'ro' && litereRo(p.text) !== p.text;
       if (await exista(tinta)) {
+        if (cuLitere && !refacute.has(k)) {
+          if (await exista(sursa)) {
+            await copyFile(sursa, tinta);
+            refacute.add(k);
+            puse++;
+            continue;
+          }
+          if (a.litere) lipsa.set(c, { cheie: c, ...j });
+        }
         gata++;
         continue;
       }
-      const c = cheieMcp(j);
-      const sursa = path.join(din, `${c}.mp3`);
       if (await exista(sursa)) {
         await mkdir(path.dirname(tinta), { recursive: true });
         await copyFile(sursa, tinta);
         puse++;
       } else lipsa.set(c, { cheie: c, ...j });
     }
+  await writeFile(FIS_REFACUTE, JSON.stringify([...refacute].sort(), null, 0) + '\n');
   const l = [...lipsa.values()];
   if (a.lista) await writeFile(a.lista, JSON.stringify(l) + '\n');
   const car = l.reduce((s, j) => s + j.text.length, 0);

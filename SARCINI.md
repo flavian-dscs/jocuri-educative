@@ -7,11 +7,12 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
   „salută / gândește / bucuros” și din bucurie sau întrebare; explicațiile de la tablă (poza „arata”, 78% din replici)
   rămâneau cu poza nemișcată, de aceea Bipo „nu avea trăiri”. Acum: curios sau bucuros la explicații, gânditor la
   „Atenție”, bravo la „Așa este!” (`public/js/emotii-replici.mjs`). Tristețea rămâne doar la răspunsul greșit.
-- [ ] **Literele rostite corect** în lecțiile de litere (Bipo spunea greșit „B”, „Z”, „b mare și b mic”): vocea citea
-  litera singură cum credea ea. Se rezolvă cu un text rostit separat pentru litere (afișarea rămâne la fel), apoi
-  vocile acelor replici se înregistrează din nou (~900 de replici în ~500 de lecții; azi mai sunt ~22.000 de credite
-  până la limită, deci în mare parte după 18 ian. sau cu credite în plus). Aștept de la Flavian cum se rostesc
-  literele (vezi mai jos).
+- [ ] **Literele rostite corect, în română** (Flavian: „la P zice pi în engleză”, „Z nu se zice ze, se zice zâ”;
+  insistă mult). Decizie: consoanele ca la abecedar, cu „â” (bâ, pâ, zâ…), cele rare cu numele (chiu, dublu ve, ics,
+  i grec). ✅ Regula, pentru lecții, jocuri, povești și Kooli (`public/js/litere-rostite.mjs`), cu vocea veche păstrată
+  până la refacere. De refăcut vocile: 1.740 de replici în 236 de lecții (~133.000 de caractere) și 375 de propoziții
+  ale lui Kooli (~6.900). Azi (~22.000 de credite până la limită): lecțiile de litere CP și clasa I și propozițiile
+  lui Kooli; restul după 18 ian. (`node scripts/voci-lectie.mjs genereaza --lectie <id> --din <dosar>` arată ce lipsește).
 - [x] **Kooli știe tot despre platformă** (v129): lecții (câte, pe clase și materii), jocuri, întrebări, povești, meserii și
   fiecare secțiune în detaliu, mai ales Remedierea (ÎR + Literație), PRIMII și Contabilitatea. Decizii:
   - cifrele nu se scriu de mână: `server/catalog-asistent.js` le numără din datele reale la prima întrebare (programa din

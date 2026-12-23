@@ -14,7 +14,7 @@
 import { avatarSVG } from './avatar.js';
 import { sunet, confetti } from './sunete.js';
 import * as TimpOffline from './timp-offline.mjs';
-import { rostire, pronunta, textAfisat, variantaRostita, randRostit, grupeCate5 } from './lectii-animate/comun.mjs';
+import { rostire, pronunta, pronuntaVeche, faraNumeLitere, textAfisat, variantaRostita, randRostit, grupeCate5 } from './lectii-animate/comun.mjs';
 import { LISTA, COMPLETE, INTEGRALE } from './lectii-animate/index.mjs';
 import { NUME_MASCOTA, srcMascota } from './mascote.js';
 import { puneEmotie, emotieDin, preincarca, areEmotie, srcEmotie, colegul, incarcaEmotii, kooliDupaVoce } from './emotii.js';
@@ -148,8 +148,9 @@ function spune(text, cine, laInceput, gen = 'M') {
     vorbireaCurenta = fin;
     laInceput?.();
     if (!cuVoce) return void setTimeout(fin, durata);
-    const rostit = pronunta(text);
-    const fisier = INREG[`${cine === 'C' ? 'C' + gen : cine}|${rostit}`];
+    const vocea = cine === 'C' ? 'C' + gen : cine;
+    // întâi înregistrarea cu literele rostite românește („be”, „pe”); până se reface, cea veche
+    const fisier = INREG[`${vocea}|${pronunta(text)}`] || INREG[`${vocea}|${pronuntaVeche(text)}`];
     if (fisier && player) {
       player.onended = fin;
       player.onerror = () => doarText();
@@ -255,6 +256,7 @@ export async function porneste() {
   if (NIVEL === 'integral') M = await import(`./lectii-animate/${id}-integral.mjs`).catch(() => ((NIVEL = 'complet'), null));
   if (NIVEL === 'complet') M = await import(`./lectii-animate/${id}-complet.mjs`).catch(() => ((NIVEL = 'baza'), MB));
   ({ LECTIE, CAPITOLE, PASI } = M);
+  faraNumeLitere(!!LECTIE.limba); // la limbile străine, literele se spun în limba lecției
   DOSAR = `/audio/lectii/${LECTIE.id}/`;
   PROFESOR = { nume: NUME_MASCOTA[LECTIE.mascota], img: srcMascota(LECTIE.mascota, true) };
   document.title = `${LECTIE.titlu} · sKOOLplay`;
