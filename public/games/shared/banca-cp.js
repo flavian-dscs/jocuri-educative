@@ -301,6 +301,14 @@
     ["6 = 1 și ?","5",["4","6"],"Numără obiectele din fiecare grup. Poți folosi degetele."],
     ["🍎🍎🍎 și 🍎 fac…","4",["3","5"],"Numără obiectele din fiecare grup. Poți folosi degetele."],
   ]],
+  ["cp-desenam-litere-mana", "romana", "Desenăm literele de mână", [
+    ["De unde pornim litera?","de la punctul verde",["de la sfârșit","de oriunde"],"Gândește-te cum scriem litera de mână în caiet."],
+    ["Ce ne arată săgețile?","încotro mergem",["culoarea","mărimea"],"Gândește-te cum scriem litera de mână în caiet."],
+    ["Care literă are punct deasupra?","i",["u","o"],"Gândește-te cum scriem litera de mână în caiet."],
+    ["Care literă e un oval, ca un ou?","o",["n","i"],"Gândește-te cum scriem litera de mână în caiet."],
+    ["Câte poduri are m mic?","două",["unul","trei"],"Gândește-te cum scriem litera de mână în caiet."],
+    ["Pe ce linie stau literele?","pe linia de jos",["pe linia de sus","în afara rândului"],"Gândește-te cum scriem litera de mână în caiet."],
+  ]],
   ["cp-desenam-litere", "romana", "Desenăm literele de tipar", [
     ["Ce literă are o linie sus și una la mijloc, în jos?","T",["L","O"],"Gândește-te din ce linii e făcută litera."],
     ["Ce literă e un oval deschis în dreapta?","C",["O","H"],"Gândește-te din ce linii e făcută litera."],

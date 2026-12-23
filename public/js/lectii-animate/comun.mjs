@@ -266,6 +266,8 @@ export function replici(M) {
     } else if (pas.c === 'C') for (const g of ['M', 'F']) adauga('C' + g, rostire(pas.t, g));
     else for (const g of ['M', 'F', 'P']) adauga('B', rostire(pas.t, g)); // P: profesorul vorbește clasei
     if (pas.s?.card) for (const r of cardRostit(pas.s.card)) adauga('B', r);
+    // pasul „urm” (urmărim litera de mână cu degetul): lauda și îndemnul profesorului după „Gata!”
+    if (pas.urm) for (const t of [pas.urm.bine, pas.urm.inca]) if (t) for (const g of ['M', 'F', 'P']) adauga('B', rostire(t, g));
   }
   for (const e of M.exercitii?.() || []) {
     adauga('B', e.rostit || e.q);

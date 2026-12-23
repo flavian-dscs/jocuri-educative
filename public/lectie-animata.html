@@ -254,6 +254,16 @@
   .lectie-card small { font-size: 16px; color: #64748b; font-weight: 700; align-self: start; }
   /* exercițiile: a doua încercare, lauda, răspunsul scris la tastatură */
   .intrebare .var button:disabled { cursor: default; opacity: .75; }
+  /* ✍️ pasul „urm”: litera de mână de urmărit cu degetul, peste tablă */
+  .urm-strat { position: absolute; inset: 0; border-radius: 6px; overflow: hidden; z-index: 4; }
+  .urm-panza { width: 100%; height: 100%; display: block; touch-action: none; cursor: crosshair; }
+  .intrebare.urm { top: 566px; min-width: 900px; padding: 12px 22px 12px; }
+  .intrebare.urm h2 { font-size: 30px; margin-bottom: 10px; }
+  .urm-butoane { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+  .urm-butoane button { font-size: 24px; padding: 12px 20px; border-radius: 16px; font-weight: 800; }
+  .urm-gata { background: #22c55e; color: #fff; border: 0; box-shadow: 0 5px 0 #15803d; }
+  .intrebare.urm h2 .de-mana { font-family: 'Scris de mana', 'Segoe Script', cursive; font-weight: 400; font-size: 1.15em; }
+  .urm-stele { font-size: 40px; min-height: 46px; margin-top: 6px; letter-spacing: 4px; }
   .ex-progres i.reparat { background: #f59e0b; }
   .lauda { min-height: 46px; margin-top: 10px; font-size: 32px; font-weight: 900; color: #15803d; opacity: 0; transform: scale(.8); transition: .25s; }
   .lauda.vizibil { opacity: 1; transform: none; }

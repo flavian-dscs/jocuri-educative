@@ -101,7 +101,7 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 - [x] Elemente grafice: linii, puncte, bastonașe <sub>`0-romana-linii-puncte-bastonase`</sub> → 🎬 `cp-linii-puncte`
 - [x] Elemente grafice: zale și bucle <sub>`0-romana-zale-bucle`</sub> → 🎬 `cp-zale-bucle`
 - [x] Elemente grafice: semiovale, ovale, nodulețe <sub>`0-romana-semiovale-ovale-nodulete`</sub> → 🎬 `cp-ovale`
-- [x] Desenăm literele de tipar <sub>`0-romana-desenam-litere-tipar`</sub> → 🎬 `cp-desenam-litere`
+- [x] Desenăm literele de tipar <sub>`0-romana-desenam-litere-tipar`</sub> → 🎬 `cp-desenam-litere-mana`, `cp-desenam-litere`
 - [x] Scriem cu desene și simboluri <sub>`0-romana-scriem-cu-simboluri`</sub> → 🎬 `cp-scriem-simboluri`
 - [x] Felicitarea <sub>`0-romana-felicitarea`</sub> → 🎬 `cp-felicitarea`
 - [x] Biletul <sub>`0-romana-biletul`</sub> → 🎬 `cp-biletul`
@@ -2885,6 +2885,7 @@ Lecții animate care nu au încă `programa` completat (sau sunt în afara progr
 
 ## Publicate fără voci
 
+- `cp-desenam-litere-mana`
 - `italiana-culori`
 - `italiana-salut`
 - `opt0-fotbal-conducerea-mingii`

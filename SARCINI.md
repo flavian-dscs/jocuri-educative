@@ -44,8 +44,11 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
   - [ ] **Explicațiile vorbite descriu încă forma de tipar** în câteva lecții („L mic e doar un bețișor drept”, „V are un
     vârf ascuțit”, „X ca două bețe încrucișate”, „F mare seamănă cu E”, „G mare e un C cu liniuță”, „H e o scăriță”;
     CP „Desenăm literele de tipar” desenează din linii doar tiparul). Pe tablă scrie „de tipar” lângă ele, dar o replică
-    nouă pentru forma de mână cere voce nouă: de scris și de înregistrat după 18 ian. (credite), apoi și un „Desenăm
-    literele de mână” cu urmărirea literei (fontul are formele, se poate anima conturul).
+    nouă pentru forma de mână cere voce nouă: de scris și de înregistrat după 18 ian. (credite).
+  - [x] **Lecția „✍️ Desenăm literele de mână”** (CP, `cp-desenam-litere-mana`; Flavian: „Daaa, îmi place direcția”):
+    copilul urmărește cu degetul literele de mână pe tablă (pasul nou `urm`, `public/js/urmarire-litera.js`), cu steluțe.
+    - [ ] Vocile lecției (Bipo, după 18 ian.): `node scripts/voci-lectie.mjs genereaza --lectie cp-desenam-litere-mana`.
+    - [ ] Poate mai târziu: restul literelor (b, d, f, g, h…), în a doua lecție, după ce o încearcă Flavian.
 - [ ] **🏛️ Muzeul: cel puțin 200 de exponate în fiecare sală** (acum 8 săli, 124 de exponate în total). Doar lucruri
   reale, verificabile (la dinozauri doar specii care au existat; unde nu sunt destule reale, nu inventăm). Textele pentru
   copii, ca cele de acum; vocea lui Kooli pentru exponatele noi după 18 ian. (credite).

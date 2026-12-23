@@ -88,6 +88,7 @@
     ["cp-zale-bucle", "romana", "Elemente grafice: zale și bucle"],
     ["cp-ovale", "romana", "Elemente grafice: semiovale, ovale, nodulețe"],
     ["cp-desenam-litere", "romana", "Desenăm literele de tipar"],
+    ["cp-desenam-litere-mana", "romana", "Desenăm literele de mână"],
     ["cp-scriem-simboluri", "romana", "Scriem cu desene și simboluri"],
     ["cp-felicitarea", "romana", "Felicitarea"],
     ["cp-biletul", "romana", "Biletul"],

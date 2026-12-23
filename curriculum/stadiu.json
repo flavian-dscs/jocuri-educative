@@ -335,6 +335,7 @@
        "titlu": "Desenăm literele de tipar",
        "stare": "gata",
        "animate": [
+        "cp-desenam-litere-mana",
         "cp-desenam-litere"
        ]
       },

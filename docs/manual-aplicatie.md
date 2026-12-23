@@ -229,6 +229,13 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
   numele `plata-cu-ora-AAAA-LL-toate.csv`. Serverul: exporturile se fac în 1–8 ms pe datele demo; la rapoarte, un interval
   uriaș (1000–9999) e refuzat pe loc (înainte: 290 ms de calcul). Articol: `birou-pco-aprob`. Teste: `test/descarca.test.js`,
   `test/pco.test.js`.
+- **✍️ Lecție nouă: „Desenăm literele de mână” (CP, `cp-desenam-litere-mana`).** Flavian: „Daaa, îmi place direcția”.
+  Pas nou în lecțiile animate, `urm: { litere, bine, inca }` (`public/js/urmarire-litera.js`, literele din `cursiv.js`, ca
+  în „Scriem”): Bipo scrie litera pe liniatura de caiet (animat), apoi copilul o urmărește cu degetul (punctul verde,
+  săgețile); „✅ Gata!” dă 1–3 steluțe (acoperire și cât s-a scris pe alături), cu lauda sau „Mai încearcă” (după 3
+  încercări merge mai departe); „👀 Arată-mi cum”, „🧽 Șterge”, „Mai departe ➜” (nu blochează lecția). Merge și pe
+  telefonul ținut vertical (tabla rotită). Literele: i, u, n, m, o, a, e, A a, M m, O o. Vocile: după 18 ian. (credite).
+  Testul: `test/urmarire-litera.test.js`.
 - **✍️ Literele de mână în lecțiile despre litere.** Cerut de Flavian („le pui litere de tipar; ei trebuie să învețe
   întâi literele de mână: d mic de mână, D mare de mână, toate literele”). Fontul **Playwrite România** (OFL, după
   scrisul de școală din România, cu ș și ț cu virgulă; `public/css/fonturi/playwrite-ro-400.woff2`, 59 KB). Pe tablă,
