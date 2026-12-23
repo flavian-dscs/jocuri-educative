@@ -61,7 +61,7 @@ const CSS = `
 .harta-info .harta-btn { margin-top: 8px; display: block; width: 100%; border: 0; border-radius: 12px; padding: 10px; font: inherit; font-weight: 900; font-size: 1rem; cursor: pointer; background: var(--c); color: #fff; box-shadow: 0 4px 0 color-mix(in srgb, var(--c) 70%, #000); }
 .harta-info .harta-btn.gri { background: #f1f5f9; color: #334155; box-shadow: 0 3px 0 #cbd5e1; }
 .harta-info .premium { margin-top: 6px; font-weight: 800; color: #a16207; }
-.harta-sari { flex: none; border: 2px solid #fff; background: transparent; color: #fff; border-radius: 12px; padding: 4px 10px; font: inherit; font-weight: 900; cursor: pointer; }
+.harta-sari { flex: none; min-height: 44px; border: 2px solid #fff; background: transparent; color: #fff; border-radius: 12px; padding: 4px 12px; font: inherit; font-weight: 900; cursor: pointer; }
 .harta-test { display: flex; justify-content: center; margin: 6px 0 4px; }
 .harta-test button { display: flex; align-items: center; gap: 10px; border: 3px dashed #cbd5e1; background: #f8fafc; color: #64748b; border-radius: 18px; padding: 8px 16px; font: inherit; font-weight: 800; cursor: pointer; }
 .harta-test button .ic { font-size: 1.8rem; filter: grayscale(1); opacity: .6; }

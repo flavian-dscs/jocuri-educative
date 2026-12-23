@@ -532,7 +532,7 @@ export async function scriemEcran(c, ctx) {
       tabla,
       h('div', { class: 'f-scr-butoane' },
         h('button', { class: 'f-btn alb', 'aria-label': 'Litera de dinainte', onclick: () => mergiLa(index - 1) }, '◀'),
-        h('button', { class: 'f-btn alb', onclick: sterge }, '🧽 Șterge'),
+        h('button', { class: 'f-btn alb', 'aria-label': 'Șterge', onclick: sterge }, '🧽', h('span', { class: 'f-scr-txt' }, ' Șterge')),
         h('button', { class: 'f-btn f-scr-verifica', onclick: laVerifica }, '✅ Verifică'),
         h('button', { class: 'f-btn alb', 'aria-label': 'Litera următoare', onclick: () => mergiLa(index + 1) }, '▶')),
       puncteEl,

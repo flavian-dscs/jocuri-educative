@@ -213,7 +213,14 @@ export async function porneste() {
   const cadru = document.getElementById('cadru');
   const scena = $('div', { class: 'scena' });
   cadru.append(scena);
-  const potriveste = () => (scena.style.transform = `scale(${Math.min((cadru.clientWidth || innerWidth) / 1600, (cadru.clientHeight || innerHeight) / 900)})`);
+  // telefonul ținut drept: scena (16:9) ar ieși cât o bandă subțire, așa că o întoarcem pe lung (90°).
+  // Copilul întoarce telefonul și vede lecția de ~2 ori mai mare; cu rotirea automată pornită, ecranul trece oricum pe lat.
+  const potriveste = () => {
+    const W = cadru.clientWidth || innerWidth, H = cadru.clientHeight || innerHeight;
+    const pePicioare = H > W && W <= 700;
+    document.body.classList.toggle('scena-rotita', pePicioare);
+    scena.style.transform = pePicioare ? `rotate(90deg) scale(${Math.min(W / 900, H / 1600)})` : `scale(${Math.min(W / 1600, H / 900)})`;
+  };
   // pe iPhone, la rotire, „resize” vine uneori înainte ca marginile sigure (env safe-area) să se schimbe:
   // urmărim direct cadrul și mai măsurăm o dată după ce se așază ecranul
   const repotriveste = () => { potriveste(); requestAnimationFrame(potriveste); setTimeout(potriveste, 300); };

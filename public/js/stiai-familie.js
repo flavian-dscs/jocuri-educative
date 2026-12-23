@@ -14,7 +14,7 @@ const CSS = `
 .st-azi .fapt { font-size:1.15rem; font-weight:700; color:#3b2a05; margin:6px 0 10px; line-height:1.35; }
 .st-azi .fapt .em { font-size:1.6rem; margin-right:6px; vertical-align:-3px; }
 .st-azi .butoane { display:flex; gap:8px; flex-wrap:wrap; }
-.st-azi .butoane button { border:0; border-radius:14px; padding:10px 14px; font-weight:800; font-size:1rem; cursor:pointer; box-shadow:0 3px 0 rgba(0,0,0,.18); }
+.st-azi .butoane button { min-height:44px; border:0; border-radius:14px; padding:10px 14px; font-weight:800; font-size:1rem; cursor:pointer; box-shadow:0 3px 0 rgba(0,0,0,.18); }
 .st-azi .stiam { background:#fff; color:#92400e; }
 .st-azi .nou { background:#f59e0b; color:#fff; }
 .st-azi .mai { background:#2563eb; color:#fff; }

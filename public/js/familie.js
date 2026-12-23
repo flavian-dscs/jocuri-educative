@@ -1689,6 +1689,10 @@ function cardPlan() {
     }
   };
   const P = pl.preturi;
+  // fără plată online pornită, butoanele nu promit ce nu se poate: sunt oprite și scriu „În curând”
+  const butonPlata = (plan, clasa, text) => (pl.plata
+    ? h('button', { class: clasa, onclick: (e) => plateste(plan, e.target) }, text)
+    : h('button', { class: `${clasa} f-curand`, disabled: true, 'aria-disabled': 'true' }, 'În curând'));
   const economie = Math.round((1 - P.an.bani / (P.luna.bani * 12)) * 100);
   const oferte = h('div', {},
     P.luna.bani < P.luna.intreg ? h('div', { class: 'f-lansare' }, '🎉 Ofertă de lansare: prețul rămâne același cât timp abonamentul e activ.') : null,
@@ -1697,15 +1701,15 @@ function cardPlan() {
         h('b', {}, 'Lunar'),
         P.luna.bani < P.luna.intreg ? h('s', {}, lei(P.luna.intreg)) : null,
         h('div', { class: 'pret' }, lei(P.luna.bani), h('small', {}, ' / lună')),
-        h('button', { class: 'f-btn albastru', onclick: (e) => plateste('luna', e.target) }, 'Alege lunar')),
+        butonPlata('luna', 'f-btn albastru', 'Alege lunar')),
       h('div', { class: 'f-oferta recomandat' },
         h('span', { class: 'eticheta' }, economie > 0 ? `Economisești ${economie}%` : 'Recomandat'),
         h('b', {}, 'Anual'),
         P.an.bani < P.an.intreg ? h('s', {}, lei(P.an.intreg)) : null,
         h('div', { class: 'pret' }, lei(P.an.bani), h('small', {}, ' / an')),
         h('small', {}, `adică ${lei(Math.round(P.an.bani / 12))} pe lună`),
-        h('button', { class: 'f-btn', onclick: (e) => plateste('an', e.target) }, 'Alege anual'))),
-    h('p', { class: 'f-mic f-centru' }, pl.plata ? '🔒 Plată sigură cu cardul, Apple Pay sau Google Pay. Se reînnoiește automat; îl poți opri oricând, dintr-un clic.' : 'Plata online va fi disponibilă în curând.'));
+        butonPlata('an', 'f-btn', 'Alege anual'))),
+    h('p', { class: 'f-mic f-centru' }, pl.plata ? '🔒 Plată sigură cu cardul, Apple Pay sau Google Pay. Se reînnoiește automat; îl poți opri oricând, dintr-un clic.' : '⏳ Abonamentul Premium se va putea cumpăra din aplicație în curând. Până atunci, toate lecțiile și jocurile sunt în planul gratuit, în limita de timp pe zi.'));
   let continut;
   if (pl.abonament) {
     continut = [
@@ -6242,7 +6246,7 @@ async function acasa(c, mesaj, deschideLectia = null, nivel = null) {
   pagina(
     h('div', { class: 'f-bara' },
       h('button', { class: 'f-av-btn', title: 'Garderoba', onclick: () => garderoba(c) }, avatar(d.elev, 40), h('span', { class: 'f-av-semn' }, '👕')),
-      h('div', { class: 'nume' }, d.elev.first_name, h('small', {}, `Nivelul ${d.elev.level} · 💰 ${d.elev.coins ?? 0}`, d.saptamana ? [' · ', h('span', { role: 'button', tabindex: 0, title: tintaText(d.saptamana), style: { cursor: 'pointer' }, onclick: (e) => bulaInfo(e.currentTarget, tintaText(d.saptamana)) }, `🔥 ${Math.min(d.saptamana.zile, d.saptamana.tinta)}/${d.saptamana.tinta}`)] : null)),
+      h('div', { class: 'nume' }, d.elev.first_name, h('small', {}, `Nivelul ${d.elev.level} · 💰 ${d.elev.coins ?? 0}`, d.saptamana ? [' · ', h('span', { role: 'button', tabindex: 0, class: 'f-tinta-info', title: tintaText(d.saptamana), onclick: (e) => bulaInfo(e.currentTarget, tintaText(d.saptamana)) }, `🔥 ${Math.min(d.saptamana.zile, d.saptamana.tinta)}/${d.saptamana.tinta}`)] : null)),
       h('div', { class: 'dreapta' }, timp, h('button', { class: 'btn-mic', title: 'Fișele mele', onclick: () => fiseEcran(c) }, '📝', c.fise_noi ? h('b', { class: 'f-nr' }, c.fise_noi) : null), h('button', { class: 'btn-mic', title: 'Picturile mele', onclick: () => galerieDesene(c) }, '🎨'), h('button', { class: 'btn-mic', title: 'Liga și prietenii', onclick: () => comunitate(c) }, '🏆', c.comunitate_noi ? h('b', { class: 'f-nr' }, c.comunitate_noi) : null), h('button', { class: 'btn-mic', title: 'Schimbă profilul', onclick: cineInvata }, '👥'))),
     mesaj || null,
     d.promisiune && !d.offline ? promisiuneCopil(c, d.promisiune) : null,

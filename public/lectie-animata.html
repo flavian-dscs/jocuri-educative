@@ -329,20 +329,20 @@
     .fisa-intrebari .linie { height: 22px; }
     .fisa-raspunsuri { break-inside: avoid; }
   }
-  /* telefonul ținut drept: scena (16:9) iese mică, așa că îi arătăm copilului, sus, în locul gol, să-l întoarcă */
+  /* telefonul ținut drept: scena e întoarsă pe lung (lectie-animata.js, potriveste); la început îi arătăm copilului,
+     câteva secunde, să întoarcă și el telefonul, apoi mesajul dispare singur */
   #roteste { display: none; }
-  @media (orientation: portrait) and (max-width: 700px) {
-    #roteste { display: flex; position: fixed; z-index: 50; top: calc(env(safe-area-inset-top) + 14px); left: 12px; right: 12px; align-items: center; gap: 12px; background: #fff; color: #1e293b; border-radius: 16px; padding: 12px 14px; font-weight: 800; font-size: 17px; line-height: 1.3; box-shadow: 0 6px 18px rgba(0,0,0,.35); }
-    #roteste .ic { font-size: 34px; animation: roteste-tel 2s ease-in-out infinite; }
-    #roteste button { margin-left: auto; flex: none; width: 40px; height: 40px; border-radius: 50%; border: 0; background: #e2e8f0; font-size: 18px; }
-    #roteste.ascuns { display: none; }
-  }
+  body.scena-rotita #roteste { display: flex; position: fixed; z-index: 50; left: 50%; top: 50%; transform: translate(-50%, -50%); width: min(86vw, 330px); flex-direction: column; align-items: center; gap: 10px; text-align: center; background: #fff; color: #1e293b; border-radius: 22px; padding: 22px 18px 16px; font-weight: 800; font-size: 19px; line-height: 1.3; box-shadow: 0 10px 34px rgba(0,0,0,.45); animation: roteste-pleaca .5s ease-in 5s forwards; }
+  body.scena-rotita #roteste .ic { font-size: 54px; animation: roteste-tel 2s ease-in-out infinite; }
+  body.scena-rotita #roteste button { min-width: 140px; min-height: 48px; border-radius: 999px; border: 0; background: #2563eb; color: #fff; font-size: 17px; font-weight: 800; }
+  #roteste.ascuns { display: none !important; }
+  @keyframes roteste-pleaca { to { opacity: 0; visibility: hidden; } }
   @keyframes roteste-tel { 0%, 30% { transform: rotate(0); } 60%, 100% { transform: rotate(-90deg); } }
   @media print { #roteste { display: none !important; } }
 </style>
 </head>
 <body>
-<div id="roteste" role="status"><span class="ic" aria-hidden="true">📱</span><span>Întoarce telefonul pe lat: lecția se vede mai mare!</span><button type="button" aria-label="Închide" onclick="this.parentNode.classList.add('ascuns')">✕</button></div>
+<div id="roteste" role="status"><span class="ic" aria-hidden="true">📱</span><span>Întoarce telefonul pe lat: lecția e mare, pe tot ecranul!</span><button type="button" onclick="this.parentNode.classList.add('ascuns')">Am înțeles</button></div>
 <div id="cadru"></div>
 <script src="/js/emoji-rezerva.js" defer></script>
 <script type="module" src="/js/lectie-animata.js"></script>
