@@ -217,7 +217,8 @@ export async function porneste() {
   // Copilul întoarce telefonul și vede lecția de ~2 ori mai mare; cu rotirea automată pornită, ecranul trece oricum pe lat.
   const potriveste = () => {
     const W = cadru.clientWidth || innerWidth, H = cadru.clientHeight || innerHeight;
-    const pePicioare = H > W && W <= 700;
+    // doar pe ecranele lungi (telefonul ținut drept), nu pe cele aproape pătrate (pliabilul deschis, tableta mică)
+    const pePicioare = W <= 700 && H / W >= 1.5;
     document.body.classList.toggle('scena-rotita', pePicioare);
     scena.style.transform = pePicioare ? `rotate(90deg) scale(${Math.min(W / 900, H / 1600)})` : `scale(${Math.min(W / 1600, H / 900)})`;
   };

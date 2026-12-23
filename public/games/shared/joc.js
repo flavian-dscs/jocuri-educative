@@ -14,6 +14,13 @@
  */
 (function () {
   'use strict';
+  // 📱 telefon pliabil închis: mesajul „Deschideți telefonul” (doar când jocul e deschis direct, nu în tablă)
+  if (window.top === window && !document.querySelector('script[src$="/js/pliabil.js"]')) {
+    const sp = document.createElement('script');
+    sp.src = '/js/pliabil.js';
+    sp.defer = true;
+    document.head.append(sp);
+  }
   // scrisul ușor de citit și contrastul mare, alese în portal (bara de sus), se aplică și în joc
   try {
     const rad = document.documentElement;

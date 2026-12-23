@@ -15,7 +15,7 @@ const ZIGZAG = [0, 1, 2, 1, 0, -1, -2, -1];
 export const iconMaterie = (s) => ICON[s] || '📘';
 
 const CSS = `
-.harta { --c: #2563eb; min-width: 0; }
+.harta { --c: #2563eb; min-width: 0; overflow-x: clip; } /* balonul „Ești aici!” nu iese din ecranele foarte înguste */
 .harta-materii { contain: inline-size; display: flex; gap: 8px; overflow-x: auto; padding: 2px 2px 10px; scrollbar-width: thin; }
 .harta-materii button { flex: none; border: 2px solid #e5e7eb; background: #fff; border-radius: 14px; padding: 6px 12px; font: inherit; font-weight: 800; cursor: pointer; display: flex; gap: 6px; align-items: center; color: #334155; }
 .harta-materii button small { color: #64748b; font-weight: 700; }

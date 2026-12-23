@@ -255,6 +255,15 @@ Ce mai presupune:
 - [ ] Butonul „Înapoi” de pe Android: să închidă fereastra deschisă, nu toată aplicația.
 - [ ] Build-ul iOS automat (CI) și cheile pentru App Store / Google Play puse doar în GitHub Secrets.
 
+## Testare pe ecrane: verificăm mereu și telefoanele pliabile (cerut de Flavian, 23 dec.)
+
+La fiecare test de interfață, pe lângă telefon (360, 375, 393 px), tabletă și calculator, trecem și prin:
+- **pliabil închis**, ecranul din față: 344 × 882 (Galaxy Z Fold 3–5) și 369 × 905 (Z Fold 6);
+- **pliabil deschis**, ecranul mare: 690 × 829 drept și 829 × 690 culcat (ecran aproape pătrat).
+Pe pliabilul închis apare mesajul „Vă rugăm să deschideți telefonul” (`public/js/pliabil.js`, o dată pe sesiune,
+cu „Rămân pe ecranul mic”); dispare singur când telefonul se deschide. Pe telefoanele obișnuite nu apare.
+Nimic nu are voie să iasă din ecran pe lățime, nici pe 344 px.
+
 ## Joacă acasă fără echipe (făcut)
 - [x] La finalul lecției animate, în aplicația familiei, „🎮 Acum un joc!” nu mai deschide jocul de clasă cu Echipa Roșie / Echipa Albastră, ci ecranul „Cu cine joci?”: 🎯 Singur (10 întrebări contra cronometrului, serii 🔥, record personal), ⚔️ Cu un prieten (duel live), 👪 Cu mama sau tata / bunicii / fratele, pe rând, pe același telefon (fratele primește întrebări de la clasa lui).
 - [x] Card nou acasă: „🎮 Hai la joacă”. Verificat: nu mai rămâne nicio cale din aplicația familiei spre jocurile pe echipe (acestea rămân doar pentru clasă / tablă).
