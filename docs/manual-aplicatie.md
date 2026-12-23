@@ -163,3 +163,22 @@ aplicația.”
    - vocea lui Kooli (ElevenLabs, după creditele disponibile).
    Se refac automat când se schimbă pagina.
 4. Testul care ține manualul la zi + „Ce e nou” la fiecare publicare.
+
+## Ce e nou
+
+### v127 (publicată pe 23 decembrie 2026)
+- **Conturi pentru secretariat, contabilitate și personal de proiect**:
+  - nelimitate și fără locuri de profesor în licență;
+  - au doar Biroul școlii, Pontajul, Plata cu ora (în afară de personalul de proiect) și Documentele.
+- **Directorul e gratuit** în licență dacă nu predă la o clasă.
+- **⏱️ Pontaj**: orele lucrate pe zile; conducerea, secretariatul și contabilitatea văd tot și descarcă pentru Excel.
+- **🕐 Plata cu ora**: orele trecute de cadrul didactic, aprobarea directorului, fișa individuală, statul pentru EduSAL,
+  cadrele didactice asociate.
+- **Pagina publică „Despre sKOOLplay”** și paginile pentru motoarele de căutare (robots.txt, sitemap.xml).
+- În școala demo: conturile secretariat@scoala-demo.ro și contabil@scoala-demo.ro.
+
+### v126
+- Numărul versiunii jos, în dreapta, și lângă „Dezvoltat de Digitality”. Când apare o versiune nouă, eticheta devine
+  portocalie: o atingeți și aplicația se actualizează.
+- Lista școlilor primare și gimnaziale (cu CIF), plus „Nu vă găsiți școala?”: școlile noi sau particulare se adaugă cu
+  numele și CIF-ul.
