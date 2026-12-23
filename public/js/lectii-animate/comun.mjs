@@ -64,7 +64,19 @@ export const pronuntaVeche = (t) =>
   String(t).replace(/(\d)[ \u00a0\u202f](?=\d{3}(?!\d))/g, '$1') // „345 000” → „345000” (grupele de câte trei cifre)
     .replace(/(\d)\s*%/g, '$1 la sută') // „25%” → „25 la sută”
     .replace(/\s*\+\s*/g, ' plus ').replace(/\s*=\s*/g, ' egal ').replace(/\b112\b/g, 'unu-unu-doi').replace(/\s+/g, ' ').trim();
-export const pronunta = (t) => litereRo(pronuntaVeche(t));
+// Semnele de calcul se spun în cuvinte (vocea citea „×” ca pe litera x, iar „−”, „:” deloc).
+const OP = String.raw`[\d)\]]`, DUPA = String.raw`(?=\s*[\d(\[])`;
+export const semneRostite = (t) =>
+  String(t)
+    .replace(/(terminat\s+\d+)\s*[-−–]\s*(?=\d)/g, '$1 la ') // scorul: „2 - 1” → „2 la 1”
+    .replace(new RegExp(`(${OP})\\s*[×·]` + DUPA, 'g'), '$1 ori ')
+    .replace(new RegExp(`(${OP})\\s*[-−–]\\s` + DUPA, 'g'), '$1 minus ')
+    .replace(new RegExp(`(${OP})\\s+[−]` + DUPA, 'g'), '$1 minus ')
+    .replace(new RegExp(String.raw`([)\]])\s+:` + DUPA, 'g'), '$1 împărțit la ') // „(50 - 14) : 4” (nu și ora „10 : 30”)
+    .replace(new RegExp(`(${OP})\\s*÷` + DUPA, 'g'), '$1 împărțit la ')
+    .replace(/(^|[\s(])[−]\s*(?=\d)/g, '$1minus ')
+    .replace(/\s+/g, ' ');
+export const pronunta = (t) => litereRo(semneRostite(pronuntaVeche(t)));
 
 // Variantele de răspuns le citește și profesorul (pentru cei mici, care nu citesc încă), una câte una.
 // Numerele le scriem în cuvinte („Doi.”): o cifră singură, vocea o citea greșit („Dub”, „Foarte”).

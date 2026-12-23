@@ -19,6 +19,14 @@ test('consoanele singure se spun cu „â”, iar cuvintele și numerele rămân
   assert.doesNotMatch(pronunta('Bara are 5 m și sticla 2 l.'), /mâ|lâ/);
   assert.equal(pronunta('S-a dus și l-am văzut.'), 'S-a dus și l-am văzut.');
   assert.equal(pronunta('Bipo'), 'Bipo');
+  assert.equal(pronunta('[30 − (12 - 2)] × 3.'), '[30 minus (12 minus 2)] ori 3.');
+  assert.equal(pronunta('(50 - 14) : 4.'), '(50 minus 14) împărțit la 4.');
+  assert.equal(pronunta('Ora 10 : 30.'), 'Ora 10 : 30.');
+  assert.equal(pronunta('Meciul s-a terminat 2 - 1.'), 'Meciul s-a terminat 2 la 1.');
+  assert.equal(pronunta('Literele B b și F f.'), 'Literele bâ mare, bâ mic și fâ mare, fâ mic.');
+  assert.equal(pronunta('B b: balon, zebră.'), 'Bâ mare, bâ mic: balon, zebră.');
+  assert.equal(pronunta('Literele Ș ș, Î î și Â â.'), 'Literele șâ mare, șâ mic, î mare, î mic și â mare, â mic.');
+  assert.equal(pronunta('E e: sunetul e, ca în elefant.'), 'E mare, e mic: sunetul e, ca în elefant.');
   assert.equal(pronunta('B mic are burtica în dreapta. P.'), 'Bâ mic are burtica în dreapta. Pâ.');
   assert.equal(pronunta('T. rex e în vitrină. Clasa I B pleacă. P.S. La revedere!'), 'T. rex e în vitrină. Clasa I B pleacă. P.S. La revedere!');
   assert.equal(pronunta('p. pentru pădure'), 'Pâ. pentru pădure');
