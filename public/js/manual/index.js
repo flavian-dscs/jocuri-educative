@@ -17,6 +17,7 @@ export const NOUTATI = [
   {
     versiune: 128,
     puncte: [
+      '🌐 Acasă, părintele poate opri **jocul în direct cu prietenii** (camerele de joc împreună, duelul live, șahul live) din ⚙️ Setări.',
       '🇪🇸🇮🇹 Patru lecții animate noi cu Feni, la clasa I: **¡Hola!** și **Los colores** (spaniolă), **Ciao!** și **I colori** (italiană).',
       '📘 Manualul aplicației: toate paginile explicate pas cu pas, cu căutare. Butonul **„❔ Cum fac?”** de sus deschide articolele paginii pe care sunteți.',
       '👉 **Arată-mi**: la fiecare articol, aplicația vă duce pe pagina potrivită și luminează, pas cu pas, butonul de apăsat.',

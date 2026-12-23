@@ -237,7 +237,9 @@ Tot ce a cerut Flavian și nu e încă gata. Ordinea e cea confirmată; ce e „
    insula gazdei, ca un cadou; planul Render se mărește la lansare (îl face Flavian).
    - [x] Lumea Cuburilor împreună (butonul 👫 Împreună pe insula ta) și Orașul Isteț împreună (👫 în bara orașului),
      publicate în v115. Legătura e în direct (WebSocket), camerele stau în memoria serverului.
-   - [ ] De făcut mai târziu: setarea părintelui „fără joc online”; copiii dintr-o cameră sunt prieteni cu gazda,
+   - [x] Setarea părintelui „🌐 Jocul în direct cu prietenii” (23 dec.; pornită implicit): oprită, copilul nu trimite și nu
+     primește invitații în direct (camere, duel live, șah live), verificat pe server; jocurile pe rând rămân.
+   - [ ] Rămâne: copiii dintr-o cameră sunt prieteni cu gazda,
      dar nu neapărat între ei (se văd doar cu prenumele și inițiala).
    Propunerea: https://claude.ai/artifact/ApYNa9NFCb21rZZSPFSmpP.
 4. [ ] Jocuri de cărți: Războiul, Macao, Șeptică (cu reguli explicate).

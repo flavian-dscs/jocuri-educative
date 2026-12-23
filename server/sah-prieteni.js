@@ -139,6 +139,7 @@ function pentruCopil(s) {
 
 /** Invitațiile live către copil (pentru fereastra de invitație de oriunde din aplicație). */
 function invitatiiLive(s) {
+  if (!require('./setari-copil').poateOnline(s.id)) return [];
   expira();
   return all("SELECT * FROM sah_prieteni WHERE (alb = ? OR negru = ?) AND gazda != ? AND stare = 'invitat' AND mod = 'live'", s.id, s.id, s.id).map((p) => stare(s, p));
 }
@@ -148,6 +149,8 @@ function invita(s, { spre, mod, culoare } = {}) {
   const alt = elev(spre);
   if (!alt || alt.id === s.id || !CO().suntPrieteni(s.id, alt.id)) throw new HttpError(400, 'Poți juca șah doar cu prietenii tăi.');
   const m = mod === 'rand' ? 'rand' : 'live';
+  if (m === 'live' && !require('./setari-copil').poateOnline(s.id)) throw new HttpError(403, 'Părinții tăi au oprit jocul în direct cu prietenii. Poți juca pe rând sau cu familia.');
+  if (m === 'live' && !require('./setari-copil').poateOnline(alt.id)) throw new HttpError(409, `${alt.first_name} nu poate juca acum în direct. Invită-l la o partidă pe rând!`);
   expira();
   const active = one("SELECT COUNT(*) AS n FROM sah_prieteni WHERE (alb = ? OR negru = ?) AND stare IN ('invitat', 'joc')", s.id, s.id).n;
   if (active >= ACTIVE_MAX) throw new HttpError(409, `Ai deja ${ACTIVE_MAX} partide începute. Termină una, apoi începe alta!`);
@@ -167,6 +170,7 @@ function accepta(s, id) {
   if (p.gazda === s.id) throw new HttpError(400, 'Așteaptă să accepte prietenul tău.');
   if (p.stare !== 'invitat') throw new HttpError(409, p.stare === 'expirat' ? 'Invitația a expirat.' : 'Invitația nu mai e valabilă.');
   if (!deschise(s)) throw new HttpError(403, 'Termină întâi lecția „Șah mat”, apoi poți juca cu prietenii.');
+  if (p.mod === 'live' && !require('./setari-copil').poateOnline(s.id)) throw new HttpError(403, 'Părinții tăi au oprit jocul în direct cu prietenii. Poți juca pe rând sau cu familia.');
   run("UPDATE sah_prieteni SET stare = 'joc', mutat_la = ?, ev = ev + 1 WHERE id = ?", Date.now(), p.id);
   trezeste(p.id);
   return stare(s, aMea(s, id));

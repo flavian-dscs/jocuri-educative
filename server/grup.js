@@ -26,6 +26,7 @@ const REACTII = {
   super: '🤩 Super!', haha: '😄 Haha!', inima: '❤️', stea: '⭐', ajutor: '🧱 Mă ajuți?', casa: '🏠 Facem o casă?',
 };
 const JOCURI = { lume: { titlu: 'Lumea Cuburilor împreună', icon: '🏝️' }, oras: { titlu: 'Orașul Isteț împreună', icon: '🏙️' }, culori: { titlu: 'Bătălia Culorilor împreună', icon: '💦' } };
+const SC = () => require('./setari-copil');
 const reactiiPentru = (joc) => (joc === 'oras' ? Or().REACTII : REACTII);
 
 const L = () => require('./lume');
@@ -64,6 +65,7 @@ function stareCamera(c, s) {
 /** Gazda deschide camera (sau o regăsește pe cea deschisă) pentru un joc. */
 function deschide(s, joc) {
   if (!Object.hasOwn(JOCURI, String(joc))) throw new HttpError(400, 'Jocul ăsta nu se poate juca în grup.');
+  if (!SC().poateOnline(s.id)) throw new HttpError(403, 'Părinții tăi au oprit jocul în direct cu prietenii. Poți juca pe rând sau cu familia.');
   let c = cameraGazdei(s.id, joc);
   if (!c) {
     c = { id: crypto.randomBytes(8).toString('base64url'), joc, gazda: s.id, invitati: new Map(), alungati: new Set(), membri: new Map(), creat: Date.now(), atins: Date.now() };
@@ -93,6 +95,7 @@ function invita(s, id, spre) {
   for (const x of lista) {
     if (!CO().suntPrieteni(s.id, x) || !elev(x)) throw new HttpError(400, 'Poți invita doar prietenii.');
     if (c.alungati.has(x)) throw new HttpError(409, 'Ai trimis acasă acest prieten. Poate intra data viitoare.');
+    if (!SC().poateOnline(x)) throw new HttpError(409, `${elev(x).first_name} nu poate juca acum în direct.`);
   }
   const acum = Date.now();
   // gazda + cei din cameră + invitațiile încă deschise + cei invitați acum (fiecare o singură dată)
@@ -111,6 +114,7 @@ function refuza(s, id) {
 
 /** Invitațiile primite (le vede oriunde ar fi în aplicație, ca la jocurile online în doi). */
 function invitatii(s) {
+  if (!SC().poateOnline(s.id)) return [];
   const acum = Date.now();
   const out = [];
   for (const c of camere.values()) {
@@ -411,6 +415,7 @@ function ataseaza(server) {
       if (!p) return refuz(401, 'Unauthorized');
       const s = one('SELECT s.* FROM family_children f JOIN students s ON s.id = f.student_id WHERE f.parent_id = ? AND f.student_id = ? AND s.active = 1', p.id, Number(url.searchParams.get('copil')));
       if (!s) return refuz(404, 'Not Found');
+      if (!SC().poateOnline(s.id)) return refuz(403, 'Forbidden');
       const c = camere.get(String(url.searchParams.get('camera') || ''));
       if (!c || c.inchisa) return refuz(410, 'Gone');
       const invitat = c.invitati.has(s.id) && Date.now() - c.invitati.get(s.id) < INVITATIE_MS;

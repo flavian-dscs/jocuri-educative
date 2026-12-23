@@ -22,6 +22,7 @@ const PE_ZI = 30;
 const D = () => require('./duel');
 const CO = () => require('./comunitate');
 const F = () => require('./familie');
+const SC = () => require('./setari-copil');
 
 const citit = (d) => ({ ...d, intrebari: JSON.parse(d.intrebari), rasp_a: JSON.parse(d.rasp_a || '[]'), rasp_b: JSON.parse(d.rasp_b || '[]') });
 const ms = (sqlTime) => Date.parse(`${String(sqlTime).replace(' ', 'T')}Z`);
@@ -95,6 +96,8 @@ const activ = (id) => one("SELECT * FROM dueluri_live WHERE (a = ? OR b = ?) AND
 function invita(s, spreId, materie) {
   const alt = one('SELECT * FROM students WHERE id = ? AND active = 1', spreId);
   if (!alt || !CO().suntPrieteni(s.id, spreId)) throw new HttpError(400, 'Poți provoca la duel doar prietenii.');
+  if (!SC().poateOnline(s.id)) throw new HttpError(403, 'Părinții tăi au oprit jocul în direct cu prietenii. Poți juca pe rând sau cu familia.');
+  if (!SC().poateOnline(spreId)) throw new HttpError(409, `${alt.first_name} nu poate juca acum în direct. Provoacă-l la un duel pe rând!`);
   expira();
   for (const x of all("SELECT * FROM dueluri_live WHERE stare = 'joc' AND (a IN (?, ?) OR b IN (?, ?))", s.id, spreId, s.id, spreId)) avanseaza(citit(x));
   if (activ(s.id)) throw new HttpError(409, 'Ai deja un duel live început. Termină-l întâi!');
@@ -114,6 +117,7 @@ function accepta(s, id) {
   expira();
   const d = alMeu(s, id);
   if (d.b !== s.id) throw new HttpError(403, 'Doar prietenul invitat poate accepta.');
+  if (!SC().poateOnline(s.id)) throw new HttpError(403, 'Părinții tăi au oprit jocul în direct cu prietenii. Poți juca pe rând sau cu familia.');
   if (d.stare !== 'invitat') throw new HttpError(409, d.stare === 'expirat' ? 'Invitația a expirat.' : 'Invitația nu mai e valabilă.');
   const alt = one("SELECT 1 AS x FROM dueluri_live WHERE id != ? AND (a = ? OR b = ?) AND stare = 'joc'", d.id, s.id, s.id);
   if (alt) throw new HttpError(409, 'Termină întâi celălalt duel live.');
@@ -185,7 +189,7 @@ function stare(s, id) {
 function pentruCopil(s) {
   expira();
   for (const x of all("SELECT * FROM dueluri_live WHERE stare = 'joc' AND (a = ? OR b = ?)", s.id, s.id)) avanseaza(citit(x));
-  const invitatii = all("SELECT * FROM dueluri_live WHERE b = ? AND stare = 'invitat' ORDER BY id DESC LIMIT 3", s.id).map((d) => {
+  const invitatii = (SC().poateOnline(s.id) ? all("SELECT * FROM dueluri_live WHERE b = ? AND stare = 'invitat' ORDER BY id DESC LIMIT 3", s.id) : []).map((d) => {
     const alt = one('SELECT * FROM students WHERE id = ?', d.a);
     const nm = D().numeLa(d.materie, d.clasa);
     return alt && { id: d.id, cu: CO().public_(alt), domeniu: { id: d.materie, icon: nm[0], nume: nm[1] }, clasa: d.clasa, expira_la: ms(d.created_at) + INVITATIE_SEC * 1000 };

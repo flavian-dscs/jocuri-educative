@@ -145,6 +145,7 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
 ## Ce e nou
 
 ### v128 (încă nepublicată)
+- **🌐 Jocul în direct cu prietenii** (acasă): părintele îl poate opri din ⚙️ Setări; jocurile pe rând și cu familia rămân.
 - **🇪🇸🇮🇹 Lecții animate în spaniolă și italiană** (clasa I, cu Feni): salutul și culorile, ca la franceză și germană.
 - **⚔️ Duel live părinte–copil (acasă)**: fiecare pe telefonul lui, în același cont de familie. Părintele: zona părintelui →
   „⚔️ Provoacă-l pe … la duel” → domeniul; copilul primește invitația oriunde e în aplicație. Copilul: „Cu familia” →

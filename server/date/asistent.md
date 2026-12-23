@@ -50,7 +50,7 @@ Planul gratuit are 10 minute de joacă și învățare pe zi; o lecție început
 Învățătorul dă tema din platformă și primește un cod sau un link. Copilul o face acasă, fără cont, pe telefon, tabletă sau calculator, și are o a doua șansă la răspunsurile greșite. Învățătorul vede rezultatele în platformă.
 
 ## Siguranța copiilor și datele personale
-Copiii nu au nevoie de email. Prietenii din aplicația de acasă se adaugă doar cu acordul părintelui, iar mesajele trec printr-un filtru. Datele se folosesc doar pentru funcționarea platformei, conform Politicii de confidențialitate (pagina Confidențialitate) și GDPR. Pentru ștergerea datelor sau alte cereri, scrieți-ne la contact@digitalitysmart.ro.
+Copiii nu au nevoie de email. Prietenii din aplicația de acasă se adaugă doar cu acordul părintelui, iar mesajele trec printr-un filtru. Jocul în direct cu prietenii (Lumea Cuburilor, Orașul Isteț și Bătălia Culorilor împreună, duelul live, șahul live) se poate opri din zona părintelui → ⚙️ Setări → „🌐 Jocul în direct cu prietenii”; jocurile pe rând și duelurile cu familia rămân. Datele se folosesc doar pentru funcționarea platformei, conform Politicii de confidențialitate (pagina Confidențialitate) și GDPR. Pentru ștergerea datelor sau alte cereri, scrieți-ne la contact@digitalitysmart.ro.
 
 ## Am uitat parola
 Pe pagina de autentificare, apăsați „Am uitat parola” și scrieți emailul contului: primiți un link pentru o parolă nouă.
