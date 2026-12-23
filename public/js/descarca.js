@@ -32,9 +32,58 @@ async function mesajEroare(res) {
   return res.status === 404 ? 'Fișierul nu mai există.' : `Fișierul nu s-a putut pregăti (eroare ${res.status}). Încercați din nou.`;
 }
 
-/** Salvează fișierul pe dispozitiv: în aplicația instalată prin „Partajează” (dacă se poate), altfel ca descărcare. */
+/** Conținutul fișierului ca base64 (fără „data:…;base64,”). FileReader lucrează în fundal, deci un fișier mare
+ * nu îngheață pagina; fără FileReader, îl codăm pe bucăți, cu o pauză între ele. */
+export async function inBase64(blob) {
+  if (typeof FileReader === 'function') {
+    const url = await new Promise((ok, nu) => {
+      const r = new FileReader();
+      r.onload = () => ok(String(r.result));
+      r.onerror = () => nu(r.error || new Error('citire'));
+      r.readAsDataURL(blob);
+    });
+    return url.slice(url.indexOf(',') + 1);
+  }
+  const octeti = new Uint8Array(await blob.arrayBuffer());
+  const BUCATA = 0x8000 * 3; // multiplu de 3: bucățile se lipesc fără „=” la mijloc
+  let rez = '';
+  for (let i = 0; i < octeti.length; i += BUCATA) {
+    let bin = '';
+    const parte = octeti.subarray(i, i + BUCATA);
+    for (let j = 0; j < parte.length; j += 0x8000) bin += String.fromCharCode.apply(null, parte.subarray(j, j + 0x8000));
+    rez += btoa(bin);
+    if (i + BUCATA < octeti.length) await new Promise((ok) => setTimeout(ok, 0));
+  }
+  return rez;
+}
+
+/** Pluginurile native ale aplicației (versiunea din magazine cu @capacitor/filesystem și @capacitor/share). */
+function pluginuriNative() {
+  const P = window.Capacitor?.Plugins;
+  return P?.Filesystem?.writeFile && P?.Share?.share ? { Filesystem: P.Filesystem, Share: P.Share } : null;
+}
+
+/** În aplicația instalată cu pluginuri: fișierul se scrie în memoria temporară a aplicației, apoi se deschide
+ * „Partajează” al telefonului (Salvează în Fișiere / Drive, e-mail, WhatsApp…).
+ * @returns {Promise<boolean>} true dacă s-a rezolvat (salvat sau renunțat de utilizator), false: încercăm altfel */
+async function salveazaNativ(blob, nume, { Filesystem, Share }) {
+  try {
+    const curat = String(nume).replace(/[\\/:*?"<>|\u0000-\u001f]+/g, '-').trim() || 'fisier';
+    const { uri } = await Filesystem.writeFile({ path: `descarcari/${curat}`, data: await inBase64(blob), directory: 'CACHE', recursive: true });
+    await Share.share({ title: curat, files: [uri], dialogTitle: `Salvează „${curat}”` });
+    return true;
+  } catch (ex) {
+    // „Share canceled”: utilizatorul a închis fereastra; nu-i mai arătăm alt mesaj
+    return /cancel|anulat/i.test(String(ex?.message || ex));
+  }
+}
+
+/** Salvează fișierul pe dispozitiv: în aplicația instalată prin „Partajează” (cu pluginurile native, dacă versiunea
+ * instalată le are; altfel prin browserul încorporat, unde se poate), altfel ca descărcare. */
 async function salveaza(blob, nume) {
   if (window.APLICATIE) {
+    const nativ = pluginuriNative();
+    if (nativ && (await salveazaNativ(blob, nume, nativ))) return;
     const fisier = typeof File === 'function' ? new File([blob], nume, { type: blob.type }) : null;
     if (fisier && navigator.canShare?.({ files: [fisier] })) {
       await navigator.share({ files: [fisier], title: nume }).catch(() => {});
@@ -44,7 +93,7 @@ async function salveaza(blob, nume) {
       title: '⬇️ Fișierul e pregătit',
       body: h('div', {},
         h('p', {}, `„${nume}” nu se poate salva din aplicație pe acest dispozitiv.`),
-        h('p', { class: 'muted' }, 'Deschideți www.jocuri.dscs.ro în browser (de pe calculator sau din Chrome / Safari) și apăsați din nou butonul: fișierul se descarcă direct.')),
+        h('p', { class: 'muted' }, 'Versiunea nouă a aplicației (din magazin) îl salvează direct. Până atunci: deschideți www.jocuri.dscs.ro în browser (de pe calculator sau din Chrome / Safari) și apăsați din nou butonul: fișierul se descarcă direct.')),
     });
     return;
   }

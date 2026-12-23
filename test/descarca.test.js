@@ -28,6 +28,7 @@ class El extends Node {
   getAttribute(k) { return k in this.attrs ? this.attrs[k] : null; }
   removeAttribute(k) { delete this.attrs[k]; }
   addEventListener() {}
+  querySelector() { return null; }
   append(...c) { for (const x of c) { x.parentNode = this; this.childNodes.push(x); } }
   replaceChildren(...c) { this.childNodes = []; this.append(...c); }
   remove() { if (this.parentNode) this.parentNode.childNodes = this.parentNode.childNodes.filter((x) => x !== this); }
@@ -115,6 +116,93 @@ test('descarcă: după timpul de așteptare cererea se oprește, iar al doilea c
   assert.equal(cereri, 1);
   assert.equal(buton.textContent, '⬇️ Pentru Excel');
   assert.ok(mesaje().some((m) => /nu a venit în/.test(m)), 'mesajul de așteptare depășită');
+});
+
+// ---- aplicația instalată (Capacitor): cu pluginurile Filesystem + Share, fișierul se scrie în memoria temporară
+// a aplicației și se deschide „Partajează” al telefonului; versiunile vechi (fără pluginuri) rămân ca înainte
+const textTot = (n) => (n.childNodes || []).map((x) => (x.childNodes ? textTot(x) : x.textContent)).join(' ');
+const inAplicatie = async (Plugins, fn) => {
+  globalThis.APLICATIE = { platforma: 'android' };
+  if (Plugins) globalThis.Capacitor = { Plugins };
+  try { return await fn(); } finally { delete globalThis.APLICATIE; delete globalThis.Capacitor; }
+};
+const csv = () => new Response(BOM_CSV, { headers: { 'Content-Type': 'text/csv; charset=utf-8', 'Content-Disposition': 'attachment; filename="plata-cu-ora-2026-12-toate.csv"' } });
+
+test('base64 pe bucăți: aceiași octeți și la un fișier mare', async () => {
+  const { inBase64 } = await incarca();
+  const mare = Buffer.alloc(300000 + 7);
+  for (let i = 0; i < mare.length; i++) mare[i] = (i * 31 + 7) % 256;
+  assert.equal(await inBase64(new Blob([mare])), mare.toString('base64'));
+  assert.equal(await inBase64(new Blob([BOM_CSV])), BOM_CSV.toString('base64'));
+  assert.equal(await inBase64(new Blob([])), '');
+});
+
+test('aplicația instalată cu pluginuri: scrie în Cache, apoi „Partajează” cu fișierul; butonul ocupat până atunci', async () => {
+  const { descarcaFisier } = await incarca();
+  const apeluri = [];
+  const buton = new El('button');
+  buton.append(new Text('⬇️ Toate orele'));
+  const Plugins = {
+    Filesystem: { writeFile: async (o) => { apeluri.push(['scrie', o]); return { uri: `file:///data/cache/${o.path}` }; } },
+    Share: { share: async (o) => { apeluri.push(['partajeaza', o, buton.getAttribute('aria-busy')]); return {}; } },
+  };
+  globalThis.fetch = async () => csv();
+  salvate.length = 0;
+  const inainte = body.childNodes.length;
+  assert.equal(await inAplicatie(Plugins, () => descarcaFisier('/api/orgs/1/pco.csv?luna=2026-12&toate=1', { buton })), true);
+  assert.equal(apeluri.length, 2);
+  const [, scris] = apeluri[0];
+  assert.equal(scris.path, 'descarcari/plata-cu-ora-2026-12-toate.csv');
+  assert.equal(scris.directory, 'CACHE');
+  assert.equal(scris.recursive, true);
+  assert.ok(Buffer.from(scris.data, 'base64').equals(BOM_CSV), 'aceiași octeți, cu BOM');
+  const [, partajat, ocupat] = apeluri[1];
+  assert.deepEqual(partajat.files, ['file:///data/cache/descarcari/plata-cu-ora-2026-12-toate.csv']);
+  assert.equal(partajat.title, 'plata-cu-ora-2026-12-toate.csv');
+  assert.match(partajat.dialogTitle, /Salvează/);
+  assert.equal(ocupat, 'true', 'butonul e încă ocupat cât e deschis „Partajează”');
+  assert.equal(buton.textContent, '⬇️ Toate orele');
+  assert.equal(salvate.length, 0, 'nu și descărcare de browser');
+  assert.equal(body.childNodes.length, inainte, 'fără fereastră');
+
+  // numele cu „/” nu iese din folder
+  apeluri.length = 0;
+  await inAplicatie(Plugins, () => descarcaFisier('/api/x.csv', { nume: '../stat/dec.csv' }));
+  assert.equal(apeluri[0][1].path, 'descarcari/..-stat-dec.csv');
+});
+
+test('aplicația instalată: renunțarea la „Partajează” nu arată alt mesaj; o eroare a pluginului trece la varianta veche', async () => {
+  const { descarcaFisier } = await incarca();
+  globalThis.fetch = async () => csv();
+  const ferestre = () => body.childNodes.filter((x) => /nu se poate salva din aplicație/.test(textTot(x)));
+  const scrie = async (o) => ({ uri: `file:///c/${o.path}` });
+
+  const inainte = ferestre().length;
+  await inAplicatie({ Filesystem: { writeFile: scrie }, Share: { share: async () => { throw new Error('Share canceled'); } } },
+    () => descarcaFisier('/api/orgs/1/pco.csv'));
+  assert.equal(ferestre().length, inainte, 'utilizatorul a renunțat: nimic în plus');
+
+  await inAplicatie({ Filesystem: { writeFile: async () => { throw new Error('disc plin'); } }, Share: { share: async () => ({}) } },
+    () => descarcaFisier('/api/orgs/1/pco.csv'));
+  assert.equal(ferestre().length, inainte + 1, 'eroare: fereastra de dinainte');
+  assert.match(textTot(ferestre().at(-1)), /nu se poate salva din aplicație/);
+  ferestre().at(-1).remove();
+});
+
+test('aplicația instalată fără pluginuri (versiunea veche din magazin): ca înainte, fereastra cu browserul', async () => {
+  const { descarcaFisier } = await incarca();
+  globalThis.fetch = async () => csv();
+  salvate.length = 0;
+  for (const Plugins of [null, {}, { Filesystem: {} }, { Share: { share() {} } }]) {
+    const inainte = body.childNodes.length;
+    assert.equal(await inAplicatie(Plugins, () => descarcaFisier('/api/orgs/1/pco.csv')), true);
+    const f = body.childNodes.at(-1);
+    assert.equal(body.childNodes.length, inainte + 1);
+    assert.match(textTot(f), /nu se poate salva din aplicație/);
+    assert.match(textTot(f), /în browser/);
+    f.remove();
+  }
+  assert.equal(salvate.length, 0);
 });
 
 test('linkurile de descărcare spre server din pagini au atributul download (le preia descarca.js)', () => {

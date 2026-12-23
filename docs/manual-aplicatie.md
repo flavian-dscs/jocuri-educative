@@ -225,7 +225,10 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
   ca text stricat). Acum toate linkurile `<a download>` spre `/api/` din aplicația școlii trec prin `public/js/descarca.js`:
   fetch cu contul, butonul arată „⏳ Se pregătește fișierul…”, fișierul se salvează din octeții primiți (BOM-ul UTF-8
   rămâne: diacriticele în Excel), eroarea serverului apare ca mesaj, iar după 60 s cererea se oprește. În aplicația
-  instalată: „Partajează” unde se poate, altfel un mesaj că fișierul se descarcă din browser. Statul „toate” are acum
+  instalată: versiunea nouă din magazine are pluginurile native `@capacitor/filesystem` și `@capacitor/share`, așa că
+  fișierul se scrie în memoria temporară a aplicației și se deschide „Partajează” al telefonului (Salvează în Fișiere,
+  Drive, e-mail); renunțarea nu arată alt mesaj. Versiunile vechi, fără pluginuri: „Partajează” al browserului unde se
+  poate, altfel un mesaj că fișierul se salvează din versiunea nouă sau din browser. Fără permisiuni noi pe telefon. Statul „toate” are acum
   numele `plata-cu-ora-AAAA-LL-toate.csv`. Serverul: exporturile se fac în 1–8 ms pe datele demo; la rapoarte, un interval
   uriaș (1000–9999) e refuzat pe loc (înainte: 290 ms de calcul). Articol: `birou-pco-aprob`. Teste: `test/descarca.test.js`,
   `test/pco.test.js`.

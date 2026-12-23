@@ -161,6 +161,7 @@ export default [
       '**„+ Cadru didactic asociat”** adaugă o persoană fără cont în platformă. Nu ocupă loc în licență.',
       '**„⬇️ Toate orele”** descarcă și lunile neaprobate.',
       'După clic, butonul arată **„⏳ Se pregătește fișierul…”** până vine fișierul (de obicei o clipă); pagina rămâne deschisă. Dacă apare o problemă sau serverul nu răspunde într-un minut, vedeți un mesaj și apăsați din nou. La fel la toate butoanele „⬇️” din 💼 Contabilitate și 🗂️ Biroul școlii.',
+      'În **aplicația sKOOLplay instalată** pe telefon sau tabletă, fișierul se deschide în fereastra **„Partajează”** a telefonului: alegeți **Salvează în Fișiere**, **Drive**, e-mail sau altă aplicație. Dacă aplicația instalată e o versiune mai veche, apare un mesaj: actualizați-o din magazin sau deschideți platforma în browser și apăsați din nou.',
       'Sumele nu se calculează aici: tariful și plata se fac în EduSAL.',
     ],
   },

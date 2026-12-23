@@ -9,8 +9,14 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
   afișat ca text stricat. Făcut (v129): `public/js/descarca.js` (fetch + salvare din octeți, „⏳ Se pregătește fișierul…”,
   mesaj la eroare, oprire după 60 s), pentru toate linkurile `<a download>` spre `/api/` din aplicația școlii; la rapoarte,
   intervalul uriaș e refuzat înainte de calcul. Decizie: nu mutăm exporturile pe alt server, sunt mici și rapide (măsurat).
-  - [ ] Pe telefon, în aplicația instalată, salvarea unui fișier cere un plugin nativ (`@capacitor/filesystem` +
-    `@capacitor/share`) și o versiune nouă în magazine; până atunci: „Partajează” unde merge, altfel mesaj că se descarcă din browser.
+  - [x] Pe telefon, în aplicația instalată, salvarea unui fișier: pluginurile native `@capacitor/filesystem` +
+    `@capacitor/share` sunt în `aplicatie/` (v129); `descarca.js` scrie fișierul în Cache și deschide „Partajează”,
+    iar versiunile instalate fără pluginuri păstrează varianta veche („Partajează” unde merge, altfel mesaj). Fără
+    permisiuni noi (Android: `cache-path` din `file_paths.xml`; iOS: fără schimbări în Info.plist).
+    - [ ] Versiunea nouă în magazine: se construiește singură când modificarea din `aplicatie/` ajunge pe `platforma`
+      (GitHub Actions „Aplicația (Android + iOS)”: AAB-ul urcă în Google Play pe pista internă, ca ciornă, iar iOS urcă
+      în TestFlight). Rămâne de făcut de Flavian: promovarea în producție în Play Console și trimiterea la verificare în
+      App Store Connect. Până atunci, telefoanele cu versiunea veche văd mesajul cu browserul.
 - [x] **Emoțiile personajelor la fiecare replică** din lecțiile animate (v129). Cauza: emoția venea doar din pozele
   „salută / gândește / bucuros” și din bucurie sau întrebare; explicațiile de la tablă (poza „arata”, 78% din replici)
   rămâneau cu poza nemișcată, de aceea Bipo „nu avea trăiri”. Acum: curios sau bucuros la explicații, gânditor la
