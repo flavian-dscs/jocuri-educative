@@ -168,7 +168,7 @@ export default [
     pagini: [],
     cuvinte: 'versiune actualizare update noua reincarca numar colt dreapta jos',
     pasi: [
-      'Uitați-vă în colțul din dreapta jos al ecranului: versiunea apare mic, ca „v” urmat de un număr.',
+      'Uitați-vă în colțul din dreapta jos al ecranului: versiunea apare mic, ca litera v urmată de un număr.',
       'Dacă eticheta devine portocalie și scrie că e gata o versiune nouă, atingeți-o.',
       'Pagina se reîncarcă și folosiți versiunea nouă.',
     ],
@@ -453,7 +453,7 @@ export default [
       'Apăsați **„+ Clasă nouă”**.',
       'Alegeți **Clasa** (de la pregătitoare la a XII-a) și, dacă e cazul, **Litera**.',
       'Verificați **An școlar**.',
-      'Alegeți învățătorul (clasele 0–IV) sau dirigintele (clasele V–XII). Puteți lăsa „— nealocat —”.',
+      'Alegeți învățătorul (clasele 0–IV) sau dirigintele (clasele V–XII). Puteți lăsa clasa și nealocată, cu prima variantă din listă.',
       'Apăsați **„Salvează”**.',
     ],
     note: [
@@ -507,7 +507,7 @@ export default [
     cuvinte: 'joc jocuri pornesc tabla catalog cauta joc detalii clasa joaca',
     pasi: [
       'Meniu → **🎮 Jocuri**.',
-      'Căutați jocul în căsuța **„🔍 Caută un joc…”** sau alegeți-l din lista **„📋 Toate jocurile”**.',
+      'Căutați jocul în căsuța de căutare de sus (🔍) sau alegeți-l din lista **„📋 Toate jocurile”**.',
       'Apăsați jocul: se deschide fereastra cu detalii (mod, clase, materii).',
       'La **Joacă cu clasa:**, apăsați butonul clasei dumneavoastră.',
     ],
@@ -579,7 +579,7 @@ export default [
       'Meniu → **❓ Întrebări**.',
       'Apăsați **„📋 Importă mai multe deodată”**.',
       'Alegeți **Clasa**, **Materia** și, dacă vreți, **Lecția**.',
-      'Scrieți sau lipiți întrebările, câte una pe rând, cu bucățile despărțite prin „|”.',
+      'Scrieți sau lipiți întrebările, câte una pe rând, cu bucățile despărțite prin bara verticală (|).',
       'Apăsați **„Importă”**.',
     ],
     note: [
@@ -601,7 +601,7 @@ export default [
       'Scrieți despre ce să fie întrebările, bifați tipurile de exerciții și alegeți câte vreți (5, 10 sau 15).',
       'Apăsați **„✨ Generează”** și așteptați (de obicei între 20 de secunde și un minut).',
       'Citiți fiecare întrebare. Debifați ce nu vă place sau apăsați **✏️** ca să corectați.',
-      'Apăsați **„💾 Salvează cele … bifate”**, jos.',
+      'Apăsați **„💾 Salvează”**, jos (pe buton scrie câte întrebări sunt bifate).',
     ],
     note: [
       'Butonul apare doar când AI-ul este pornit pe platformă.',

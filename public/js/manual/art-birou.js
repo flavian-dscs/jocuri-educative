@@ -219,7 +219,7 @@ export default [
     cuvinte: 'opme ordin de plata multiplu trezorerie forexebug lot borderou iban cui plati',
     pasi: [
       'Meniu → **💸 Plăți (OPME)**. La **De plătit** sunt ordonanțările aprobate în ALOP, fiecare cu verificarea ei.',
-      'Unde scrie „⛔”, apăsați **„✏️ IBAN / CUI”** și corectați datele beneficiarului.',
+      'Unde apare semnul ⛔, apăsați **„✏️ IBAN / CUI”** și corectați datele beneficiarului.',
       'Bifați plățile gata de plată și apăsați **„📦 Pregătește lotul cu plățile bifate”**, cu data plății.',
       'Introduceți lotul în Forexebug (OPME), după **„🖨️ Borderou”**. Apoi apăsați **„📤 Trimis în Forexebug”** și treceți numărul.',
       'După plată, apăsați **„✔ Plătit”**: dosarele din lot trec la „Plătit” în ALOP.',

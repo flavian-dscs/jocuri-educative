@@ -77,7 +77,7 @@ export default [
     pasi: [
       'Deschideți pagina clasei.',
       'În cardul „Elevii clasei”, apăsați **„+ Mai mulți elevi”**.',
-      'Scrieți câte un elev pe rând, sub forma „Nume Prenume, F” sau „Nume Prenume, M”.',
+      'Scrieți câte un elev pe rând: numele, prenumele, apoi o virgulă și F (fată) sau M (băiat). De exemplu: Popescu Ana, F.',
       'Puteți lipi lista direct din catalog sau din Excel.',
       'Verificați mesajul de sub listă: arată câți elevi sunt gata de adăugat.',
       'Apăsați **„Adaugă elevii”**.',
@@ -153,7 +153,7 @@ export default [
       'La „2. Din ce punem întrebări?”, alegeți **„📖 Lecția predată azi”** sau **„🔀 Amestec din materii”**.',
       'Pentru lecția predată: alegeți materia din filele de sus, apoi bifați lecția (sau lecțiile).',
       'Pentru amestec: bifați materiile. Grupele „📘 Din programă” și „🌟 Extracurricular” au butonul **„✓ Bifează toate”**.',
-      'La „3. Întrebările profesorilor”, alegeți „Amestecate cu ale jocului”, „Doar întrebările profesorilor” sau „Fără întrebările profesorilor”.',
+      'La „3. Întrebările profesorilor”, alegeți din listă: Amestecate cu ale jocului, Doar întrebările profesorilor sau Fără întrebările profesorilor.',
     ],
     note: [
       '🟢 Ușor are mai puține variante, numere mai mici, mai mult timp și explicația răspunsului corect. 🔴 Avansat are întrebări mai grele, și de la clasa următoare, cu mai puțin timp de gândire.',
@@ -174,7 +174,7 @@ export default [
       'În cardul „Cine joacă”, alegeți **„👥 Echipă contra echipă”**.',
       'Elevii sunt împărțiți la întâmplare. Pentru altă împărțire, apăsați **„🔀 Împarte din nou”**.',
       'Apăsați pe un elev ca să-l mutați în cealaltă echipă. Încă o apăsare îl marchează absent.',
-      'Dacă vreți, schimbați numele echipelor („Echipa Roșie”, „Echipa Albastră”).',
+      'Dacă vreți, schimbați numele echipelor (la început se numesc Echipa Roșie și Echipa Albastră).',
       'Apăsați **„▶ Pornește jocul”**.',
     ],
     note: [
@@ -192,7 +192,7 @@ export default [
     pasi: [
       'Porniți jocul din pagina clasei.',
       'În cardul „Cine joacă”, alegeți **„👤 1 la 1”**.',
-      'Alegeți „Jucătorul 1 (stânga)” și „Jucătorul 2 (dreapta)” din liste.',
+      'Alegeți din cele două liste jucătorul 1 (în stânga) și jucătorul 2 (în dreapta).',
       'Sau apăsați **„🎲 Alege doi elevi la întâmplare”**.',
       'Apăsați **„▶ Pornește jocul”**.',
     ],
@@ -397,7 +397,7 @@ export default [
     cuvinte: 'plan tabla acum urmatorul pas cronometru gata mai departe',
     pasi: [
       'Deschideți **„📋 Ce facem azi”** și apăsați **„▶ Arată pe tablă”**.',
-      'Pasul de acum apare mare, la „ACUM”.',
+      'Pasul de acum apare mare, sub eticheta ACUM.',
       'Apăsați **„▶ Deschide”** ca să deschideți direct jocul, povestea sau lecția pasului.',
       'Apăsați **„⏱ … minute”** ca să porniți numărătoarea inversă pentru pas.',
       'Când ați terminat pasul, apăsați **„✓ Gata, mai departe”**.',
@@ -421,7 +421,7 @@ export default [
       'În meniul „Clasa mea”, apăsați **„🧰 Unelte pentru tablă”**.',
       'Alegeți fila **„🎡 Roata cu nume”**.',
       'Apăsați **„🎡 Învârte roata”** sau atingeți roata.',
-      'Numele elevului ales apare lângă roată, la „Răspunde:”.',
+      'Numele elevului ales apare mare, lângă roată, sub cuvântul Răspunde.',
       'Ca să-i aduceți pe toți înapoi pe roată, apăsați **„🔄 Pune-i pe toți înapoi”**.',
     ],
     note: [
@@ -518,7 +518,7 @@ export default [
       'Deschideți **„⭐ Steluțele clasei”**.',
       'Lângă bara de progres, apăsați **„✏️ Ținta”**.',
       'Scrieți câte steluțe trebuie să strângă clasa.',
-      'Scrieți premiul, dacă vreți (de exemplu „10 minute de joacă în plus”).',
+      'Scrieți premiul, dacă vreți (de exemplu: 10 minute de joacă în plus).',
       'Apăsați **„Salvează”**.',
     ],
     note: [
@@ -687,7 +687,7 @@ export default [
     cuvinte: 'galerie picturi desene trimite parinti expozitie descarca sterge',
     pasi: [
       'Deschideți **„🎨 Atelierul de pictură”** și apăsați **„🖼️ Galeria clasei”**.',
-      'Alegeți un elev din listă sau lăsați „Toți elevii”.',
+      'Alegeți un elev din listă sau lăsați lista pe toți elevii.',
       'Apăsați pe o pictură ca s-o vedeți mare.',
       'Apăsați **„📨 Trimite părinților”** sub pictură.',
       'Pentru o expoziție pe tablă, apăsați **„🖼️ Expoziție pe tablă”**.',
