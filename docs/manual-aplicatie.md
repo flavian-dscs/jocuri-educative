@@ -105,6 +105,7 @@ aplicația.”
    - Setările copilului (jocul în direct cu prietenii, 🎤 Repetarea la microfon)
    - Premium; duelul live părinte–copil; prietenii copilului
    - „🧭 Harta mea”, „📊 Săptămâna”, bănuții, promisiunea, legarea de școală, mesajele
+   - 🏙️ Orașul sKOOLplay și casele personajelor de pe Strada personajelor (`familie-oras`, v129)
    - Unde e ajutorul: **📘 Ajutor** în zona părintelui, **📘 Cum încep?** pe ecranul de intrare
 8. **Invită un coleg** și perioada gratuită a școlii
 9. **Contul meu**: date, parolă, notificări
@@ -215,6 +216,15 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
   câte întrebări are banca, jocurile de la clasă și de acasă, poveștile, cărțile, muzeul, meseriile și celelalte; știe pe
   larg ÎR, literația, PRIMII (și „Despre finanțare”) și biroul școlii. Fără AI, răspunde exact la „Câte … sunt?”.
   Articol nou: „Ce știe Kooli, asistentul, și cum îl întreb?”. `server/catalog-asistent.js`, `test/catalog-asistent.test.js`.
+- **🏙️ Orașul sKOOLplay și 🏡 Strada personajelor (acasă).** „Orașul Isteț” se numește acum „Orașul sKOOLplay”
+  (id-ul jocului rămâne `oras`, deci stelele, meseriile, garajul și insignele rămân). Cu trenul de la Gară se ajunge pe
+  Strada personajelor (4 × 6, deschisă din prima zi): Gara personajelor, Piața personajelor, Caruselul și 21 de case, a lui
+  Kooli (Kooli băiat și Kooli fată stau împreună) și ale celor 20 de mascote ale materiilor, fiecare în culorile
+  personajului, cu firma „Casa lui …” și personajul la ușă (țopăie când te apropii). În casă: salutul animat, replica
+  personajului (text, fără voce nouă), „📚 Lecțiile lui …” (drumul pe materia lui) și „❓ Întrebarea lui …” (din materia lui,
+  pe clasa copilului; 1 bănuț pentru un răspuns bun, o dată pe zi la fiecare casă, cel mult 5 case pe zi). După un răspuns
+  bun în toate casele: insigna și abțibildul „Prietenul personajelor”. Articolul `familie-oras`; codul:
+  `server/oras-case.js`, testele în `test/oras.test.js`.
 
 ### v128 (publicată pe 23 decembrie 2026)
 - **👷 De-a meseriile: 25 de meserii și 50 de niveluri (acasă)**. Meserii noi: 🦷 dentist, 📚 bibliotecar, 🌲 pădurar,

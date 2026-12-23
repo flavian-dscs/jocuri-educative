@@ -200,7 +200,7 @@ async function continut() {
   await incearca('sporturi', () => require('./sporturi-date').SPORTURI.map((s) => s.nume));
   await incearca('oras', () => {
     const o = require('./oras');
-    return { cartiere: o.CARTIERE.map((c) => c.nume), cladiri: o.CLADIRI.length, meserii: o.MESERII_ORAS.length, vehicule: o.VEHICULE.map((v) => v.nume) };
+    return { cartiere: o.CARTIERE.map((c) => c.nume), cladiri: o.CLADIRI.length, meserii: o.MESERII_ORAS.length, vehicule: o.VEHICULE.map((v) => v.nume), case: o.Case.PERSONAJE.map((p) => `${p.nume} (${p.despre})`) };
   });
   await incearca('animale', () => require('./animale').SPECII.map((s) => s.nume));
   await incearca('gradina', async () => (await esm('js/gradina-date.mjs')).PLANTE.map((p) => p.nume || p.id));
@@ -363,7 +363,7 @@ function rezumat(K) {
   if (K.planse) c.push(`🎨 Atelierul de pictură: ${K.planse.reduce((s, x) => s + x.planse, 0)} de planșe în ${K.planse.length} categorii.`);
   if (K.abtibilduri) c.push(`📒 Albumul meu: un abțibild pentru fiecare lecție din drum, ${K.abtibilduri.dinJocuri} abțibilduri din jocuri și ${K.abtibilduri.colectii.length} colecții tematice (${K.abtibilduri.colectii.reduce((s, x) => s + x.nr, 0)} de abțibilduri).`);
   if (K.sporturi) c.push(`🏅 Ești arbitru!: ${K.sporturi.length} sporturi (${K.sporturi.join(', ')}).`);
-  if (K.oras) c.push(`🏙️ Orașul Isteț: ${K.oras.cartiere.length} cartiere, ${K.oras.cladiri} de clădiri, ${K.oras.meserii} de meserii.`);
+  if (K.oras) c.push(`🏙️ Orașul sKOOLplay (fostul „Orașul Isteț”): ${K.oras.cartiere.length} cartiere, ${K.oras.cladiri} de clădiri, ${K.oras.meserii} de meserii${K.oras.case ? `, ${K.oras.case.length} case ale personajelor pe Strada personajelor` : ''}.`);
   if (K.animale) c.push(`🥚 Animăluțele mele: ${K.animale.length} specii.`);
   if (K.gradina) c.push(`🌱 Grădina mea: ${K.gradina.length} de plante.`);
   if (K.culori) c.push(`💦 Bătălia Culorilor: ${K.culori.length} lumi.`);
@@ -405,7 +405,7 @@ const UNELTE = [
   },
   {
     name: 'lista_continut',
-    description: 'Titlurile și detaliile din restul conținutului: povesti_noapte, carti, benzi (Kooli Fulger), muzeu, meserii, sah, texte_literatie (texte din viața de zi cu zi), stiai (Știai că?), limbi_straine, planse (atelierul de pictură), abtibilduri, sporturi, oras (Orașul Isteț), animale, gradina, culori (Bătălia Culorilor), magazin, mascote, lectii_extracurriculare.',
+    description: 'Titlurile și detaliile din restul conținutului: povesti_noapte, carti, benzi (Kooli Fulger), muzeu, meserii, sah, texte_literatie (texte din viața de zi cu zi), stiai (Știai că?), limbi_straine, planse (atelierul de pictură), abtibilduri, sporturi, oras (Orașul sKOOLplay, cu casele personajelor), animale, gradina, culori (Bătălia Culorilor), magazin, mascote, lectii_extracurriculare.',
     input_schema: {
       type: 'object',
       properties: {
@@ -518,7 +518,7 @@ function listaContinut(K, { ce, clasa } = {}) {
       if (K.sporturi) return K.sporturi.join(', ');
       break;
     case 'oras':
-      if (K.oras) return `Cartiere: ${K.oras.cartiere.join(', ')}. ${K.oras.cladiri} clădiri, ${K.oras.meserii} meserii. Vehicule: ${K.oras.vehicule.join(', ')}.`;
+      if (K.oras) return `Cartiere: ${K.oras.cartiere.join(', ')}. ${K.oras.cladiri} clădiri, ${K.oras.meserii} meserii. Vehicule: ${K.oras.vehicule.join(', ')}.${K.oras.case ? ` Casele personajelor (Strada personajelor): ${K.oras.case.join(', ')}.` : ''}`;
       break;
     case 'animale':
       if (K.animale) return K.animale.join(', ');

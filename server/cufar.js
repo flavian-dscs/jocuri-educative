@@ -21,7 +21,7 @@ const APP = {
   lume: ['Lumea Cuburilor', '🏗️'],
   meserii: ['De-a meseriile', '👷'],
   'traseu-meu': ['Traseul meu', '🛠️'],
-  oras: ['Orașul Isteț', '🏙️'],
+  oras: ['Orașul sKOOLplay', '🏙️'],
   sah: ['Școala de șah', '♟️'],
   culori: ['Bătălia Culorilor', '💦'],
   cartile: ['Cărțile lui Kooli', '🃏'],

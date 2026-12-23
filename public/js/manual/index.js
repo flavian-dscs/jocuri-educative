@@ -20,6 +20,7 @@ export const NOUTATI = [
     versiune: 129,
     puncte: [
       '🎭 În **lecțiile animate**, profesorul (Bipo, Cifo și ceilalți) are o emoție animată la **fiecare replică**: e curios când explică, gânditor la „Atenție!”, bucuros la „Bravo!”. Înainte, la explicațiile de la tablă rămânea nemișcat.',
+      '🏙️ Acasă, **Orașul Isteț** se numește acum **Orașul sKOOLplay** (progresul rămâne). Nou: **🏡 Strada personajelor**, cu trenul de la Gară: 21 de case, a lui Kooli (cu Kooli băiat și Kooli fată) și ale tuturor mascotelor (Bipo, Cifo, Feni, Poni și ceilalți). Copilul intră, personajul îl salută, îi spune ce materie predă, îl duce la lecțiile ei și îi pune o întrebare: 1 bănuț pentru un răspuns bun (o dată pe zi la fiecare casă, cel mult 5 case pe zi) și insigna „🏡 Prietenul personajelor” după toate cele 21.',
       '🔤 **Literele se rostesc românește**, ca la abecedar: Bipo și Kooli spun „bâ”, „pâ”, „zâ” (nu „pi” sau „ze”), iar literele rare cu numele lor (chiu, dublu ve, ics, i grec). Textul scris rămâne același; vocile se refac pe rând (întâi lecțiile de litere), iar până atunci rămâne vocea de dinainte.',
       '📚 **Kooli știe tot conținutul platformei**: câte lecții sunt la fiecare clasă și materie (cu variantele Aprofundată și Completă), titlurile lor, câte întrebări, jocuri, povești, cărți și meserii sunt, plus orele remediale, PRIMII și biroul școlii pe larg. Întrebați-l, de exemplu, „Câte lecții de matematică sunt la clasa a IV-a?”.',
     ],

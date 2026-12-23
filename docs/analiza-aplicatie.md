@@ -54,7 +54,7 @@ Unde scriu „verificat” am văzut lucrul respectiv pe ecran sau în cod. Nu a
 **Joacă (cele mai multe se deschid treptat, din cufăr)**
 - 🎮 Hai la joacă: singur, cu Kooli (3 niveluri), cu familia pe același telefon, cu un prieten în direct.
   Toate pot folosi întrebările „din lecția de azi”.
-- Lumi mari: Lumea Cuburilor (3D), Orașul Isteț (3 cartiere, 36 de meserii, cu prietenii), Traseul cu obstacole și Traseul meu,
+- Lumi mari: Lumea Cuburilor (3D), Orașul sKOOLplay (3 cartiere, 36 de meserii, cu prietenii), Traseul cu obstacole și Traseul meu,
   Bătălia Culorilor (etapa 1), Școala de șah cu Poni (centuri, probleme, partide), Cărțile lui Kooli, Grădina mea,
   „Ești arbitru!” (regulile sporturilor), De-a meseriile, Animăluțele, Magazinul meu, Atelierul de pictură.
 - Motivație: bănuți, garderoba avatarului, albumul de abțibilduri, cufărul cu chei, liga (oprită implicit), prieteni aprobați
@@ -80,7 +80,7 @@ Unde scriu „verificat” am văzut lucrul respectiv pe ecran sau în cod. Nu a
 5. **Pedagogie solidă**: repetarea la intervale, greșelile care revin, explicație după fiecare răspuns, nivel de recapitulare,
    „fără cronometru” pentru copiii care gândesc mai încet.
 6. **Merge pe tabla din clasă și pe hârtie** (biletele, fișele, modul fără internet), deci și în școlile cu puține tablete.
-7. **O identitate proprie**: Kooli și mascotele materiilor, cu emoții și voce, plus lumi originale (Orașul Isteț, Muzeul, Poni).
+7. **O identitate proprie**: Kooli și mascotele materiilor, cu emoții și voce, plus lumi originale (Orașul sKOOLplay, Muzeul, Poni).
 
 ---
 
@@ -202,7 +202,7 @@ utilizatorilor, vânzări. **Efort**: S = câteva zile, M = 1–3 săptămâni, 
 | B6 | **Pregătire pentru EN II și EN IV**: seturi de antrenament în formatul evaluării (text suport, itemi cu răspuns scris, barem), simulare tipărită sau online, raport pe itemi și pe elevi. Acasă: „Antrenamentul pentru evaluare” pentru părinții copiilor din clasele a II-a și a IV-a. | Î, P, C | Părinții plătesc pentru asta. E un motiv clar de Premium în clasele a II-a și a IV-a. | M |
 | B7 | **Ciorna Raportului de dezvoltare de la CP**: din activitatea copilului și din observațiile învățătorului, câte o ciornă pe domeniile de dezvoltare. Învățătorul o citește, o corectează și o semnează; aplicația doar propune. | Î (CP) | Muncă grea, făcută o dată pe an pentru 20–25 de copii. Aplicația are deja datele. | M |
 | B8 | **Export pentru catalog**: calificativele și notele pe elev, într-un fișier pe care catalogul electronic îl poate importa sau care se copiază ușor, plus fișa de calificative tipărită. Integrarea directă cu furnizorii de catalog vine mai târziu (vezi C5). | Î, D | Elimină dubla introducere. Directorii întreabă des de asta. | M |
-| B9 | **Opționalele, întâi cele care refolosesc ce există**: Educație pentru prevenirea riscului rutier (avem educație rutieră și semafoarele din Orașul Isteț), Educație nutrițională și Educație pentru sănătate („Știai că?”, corpul omenesc), Start în aventura cunoașterii Universului (sala Spațiul din Muzeu). Apoi Comunicare relațională și Design Thinking. Sporturile (fotbal, minibaschet, minihandbal) la final, ca reguli și fair-play, nu ca lecții de educație fizică. | Î, C | Cele 372 de lecții se fac mai repede pornind de la conținutul existent. Opționalele sunt o nișă cu puține materiale digitale. | M fiecare |
+| B9 | **Opționalele, întâi cele care refolosesc ce există**: Educație pentru prevenirea riscului rutier (avem educație rutieră și semafoarele din Orașul sKOOLplay), Educație nutrițională și Educație pentru sănătate („Știai că?”, corpul omenesc), Start în aventura cunoașterii Universului (sala Spațiul din Muzeu). Apoi Comunicare relațională și Design Thinking. Sporturile (fotbal, minibaschet, minihandbal) la final, ca reguli și fair-play, nu ca lecții de educație fizică. | Î, C | Cele 372 de lecții se fac mai repede pornind de la conținutul existent. Opționalele sunt o nișă cu puține materiale digitale. | M fiecare |
 | B10 | **O singură monedă pentru copil**: bănuții se văd peste tot, iar celelalte (cuburi, cristale, lei de joc) devin „obiecte” câștigate cu bănuți sau în joc. Plafoane zilnice clare, fără „pierzi dacă nu intri azi”. | C, P | Mai ușor de înțeles. Ajută și la motivație fără dependență: recompensa e pentru învățat, nu pentru timpul petrecut. | M |
 | B11 | **O singură intrare pentru părinte**: pagina cu link de la învățător devine poarta spre aplicație (cu „Continuă în aplicație” și legarea automată a copilului). Raportul săptămânal de la școală se vede și în zona părintelui din aplicație. | P | Mai puțină confuzie, mai multe conturi activate din clasele cu licență: o cale naturală spre Premium. | M |
 

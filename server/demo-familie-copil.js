@@ -16,7 +16,7 @@ const TABELE = [
   'animale', 'gradina_strat', 'gradina_stare', 'gradina_ierbar', 'gradina_lunar', 'student_stickers', 'sticker_events',
   'album_lectii', 'album_animate', 'abtibilduri_joc', 'trofee_saptamana', 'test_saptamana', 'sah_lectii', 'sah_centuri',
   'sah_stare', 'sah_colectie', 'sah_zi', 'sah_probleme', 'sah_partide', 'sah_serie_premii', 'muzeu_exponate', 'muzeu_duel',
-  'oras_meserii', 'oras_zi', 'oras_stare', 'oras_garaj', 'culori_stare', 'culori_obiecte', 'culori_lumi', 'culori_zi',
+  'oras_meserii', 'oras_zi', 'oras_stare', 'oras_garaj', 'oras_case', 'oras_case_zi', 'culori_stare', 'culori_obiecte', 'culori_lumi', 'culori_zi',
   'meserii', 'meserii_nivele', 'meserii_zi', 'insigne', 'magazin', 'traseu_ture', 'trasee_copii_stele', 'trasee_copii_ture',
   'trasee_copii', 'student_desene', 'atelier_bani', 'povesti_copil', 'povesti_zi', 'noapte_povesti', 'scriem_copil',
   'cartile_partide', 'cartile_stare', 'sporturi_stare', 'sporturi_zi', 'lume_inimi', 'lumi', 'test_unitate', 'unitati_copil',
@@ -275,7 +275,7 @@ function muzeu(c) {
   if (c.g >= 1) run('INSERT INTO muzeu_duel (student_id, jucate, castigate, zi, rasplatite) VALUES (?, ?, ?, ?, 0)', c.id, 3 + c.g, 1 + c.g, c.zi(2));
 }
 
-// ---------------------------------------------------------------- 🏙️ Orașul Isteț
+// ---------------------------------------------------------------- 🏙️ Orașul sKOOLplay
 function insigna(id, cod, titlu, cand) {
   if (one('SELECT 1 AS x FROM insigne WHERE student_id = ? AND (cod = ? OR titlu = ?)', id, cod, titlu)) return;
   run('INSERT INTO insigne (student_id, cod, titlu, created_at) VALUES (?, ?, ?, ?)', id, cod, titlu, cand);
@@ -301,6 +301,8 @@ function oras(c) {
   garaj.forEach((o, k) => run('INSERT INTO oras_garaj (student_id, obiect, la) VALUES (?, ?, ?)', c.id, o, c.la(10 - k * 3, 18)));
   run('INSERT INTO oras_stare (student_id, opriri, vehicul, culoare, impreuna) VALUES (?, ?, ?, ?, 0)',
     c.id, c.g === 0 ? 6 : 10 + c.g * 2, garaj.includes('vehicul:bicicleta') ? 'bicicleta' : 'masina', garaj.find((x) => x.startsWith('culoare:'))?.slice(8) || 'rosu');
+  // 🏡 casele personajelor: primele vizite (Kooli, Sclipi, Cifo, …), cu câte un răspuns bun
+  O.Case.PERSONAJE.slice(0, 3 + c.g).forEach((p, k) => run('INSERT INTO oras_case (student_id, personaj, vizite, corecte) VALUES (?, ?, ?, ?)', c.id, p.id, 1 + (k % 2), k === 2 && c.g === 0 ? 0 : 1));
 }
 
 // ---------------------------------------------------------------- 💦 Bătălia Culorilor

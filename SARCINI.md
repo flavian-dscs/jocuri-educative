@@ -25,8 +25,15 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
     (domeniile și pragurile ÎR, reperele de citire fluentă, rolurile / tag-urile / categoriile PRIMII, fila „Despre
     finanțare”) se scot din cod, ca să nu rămână în urmă;
   - fără AI, „Câte … sunt?” primește cifra exactă; articol nou în manual: „Ce știe Kooli, asistentul, și cum îl întreb?”.
-- [ ] **Orașul Isteț devine „Orașul sKOOLplay”**, iar fiecare personaj din platformă (Kooli, Bipo, Cifo, Poni și
+- [x] **Orașul Isteț devine „Orașul sKOOLplay”**, iar fiecare personaj din platformă (Kooli, Bipo, Cifo, Poni și
   ceilalți) primește **casa lui** în oraș. Vechiul punct „Orășelul sKOOLplay” se închide (îl acoperă orașul).
+  Făcut (v129): numele nou peste tot în aplicația de acasă, manual și Kooli (id-ul `oras` rămâne, deci progresul rămâne).
+  Cartier nou, **🏡 Strada personajelor** (4 × 6, cu trenul de la Gară, deschis din prima zi): 21 de case (Kooli, cu Kooli
+  băiat și Kooli fată în aceeași casă, și cele 20 de mascote), Piața personajelor și Caruselul. În casă: salutul animat,
+  replica personajului (doar text), „📚 Lecțiile lui …” și o întrebare din materia lui (1 bănuț, o dată pe zi pe casă, cel
+  mult 5 case pe zi; insigna „🏡 Prietenul personajelor” după toate cele 21). Decizii: Kooli fată nu are casă separată (e
+  aceeași mascotă, în varianta aleasă de copil; stă cu Kooli). Benzile „Kooli Fulger” păstrează „Orașul Isteț” în poveste
+  (replicile au voce înregistrată; schimbarea textului ar cere înregistrări noi): de hotărât de Flavian.
 
 Publicarea pe live: **o dată, la finalul zilei**, nu după fiecare modul (Flavian, 23 dec.). Până atunci, versiunile
 se adună pe branch.
