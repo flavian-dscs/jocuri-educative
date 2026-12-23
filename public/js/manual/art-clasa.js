@@ -177,6 +177,7 @@ export default [
     note: [
       'Engleza e în programă; franceza, germana, spaniola și italiana sunt extracurriculare, cu aceleași 8 teme la clasele I–IV: salutul, culorile, numerele, animalele, familia, corpul, mâncarea și școala.',
       'Spaniola e cea din Spania, italiana e cea standard. Substantivele au articolul (el gato, il gatto), iar o întrebare cere și articolul potrivit.',
+      'Lecții animate cu Feni (clasa I): salutul și culorile în franceză, germană, spaniolă și italiană. Le găsiți la **🎬 Lecții animate**, la materia limbii.',
       'Vocile înregistrate pentru cuvintele în spaniolă și italiană vin mai târziu: până atunci se citește doar partea în română a întrebării.',
     ],
   },

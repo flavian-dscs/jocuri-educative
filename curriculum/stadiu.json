@@ -6333,7 +6333,9 @@
        "titlu": "Saluturile zilei: Bună dimineața, Bună ziua, Bună seara, La revedere",
        "stare": "gata",
        "animate": [
-        "franceza-salut"
+        "franceza-salut",
+        "italiana-salut",
+        "spaniola-salut"
        ]
       },
       {
@@ -6355,7 +6357,9 @@
        "titlu": "Culorile",
        "stare": "gata",
        "animate": [
-        "germana-culori"
+        "germana-culori",
+        "italiana-culori",
+        "spaniola-culori"
        ]
       },
       {

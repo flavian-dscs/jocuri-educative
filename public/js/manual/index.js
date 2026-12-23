@@ -17,6 +17,7 @@ export const NOUTATI = [
   {
     versiune: 128,
     puncte: [
+      '🇪🇸🇮🇹 Patru lecții animate noi cu Feni, la clasa I: **¡Hola!** și **Los colores** (spaniolă), **Ciao!** și **I colori** (italiană).',
       '📘 Manualul aplicației: toate paginile explicate pas cu pas, cu căutare. Butonul **„❔ Cum fac?”** de sus deschide articolele paginii pe care sunteți.',
       '👉 **Arată-mi**: la fiecare articol, aplicația vă duce pe pagina potrivită și luminează, pas cu pas, butonul de apăsat.',
       '🧭 **Ghidul de pornire, refăcut**: vă arată jocurile pe tablă, o lecție animată (chiar peste pagină), planul zilei, cărțile, steluțele, temele și raportul.',

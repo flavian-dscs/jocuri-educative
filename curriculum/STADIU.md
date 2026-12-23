@@ -554,12 +554,12 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 **Saluturi și prezentări**
 
-- [x] Saluturile zilei: Bună dimineața, Bună ziua, Bună seara, La revedere <sub>`1-limba-moderna-saluturile-zilei`</sub> → 🎬 `franceza-salut`
+- [x] Saluturile zilei: Bună dimineața, Bună ziua, Bună seara, La revedere <sub>`1-limba-moderna-saluturile-zilei`</sub> → 🎬 `franceza-salut`, `italiana-salut`, `spaniola-salut`
 - [x] Prezentarea: eu și prietenul meu (unde locuiesc, ce îmi place) <sub>`1-limba-moderna-prezentam-pe-cineva`</sub> → 🎬 `cl1-engleza-prezentam`
 
 **Lumea din jur**
 
-- [x] Culorile <sub>`1-limba-moderna-culorile`</sub> → 🎬 `germana-culori`
+- [x] Culorile <sub>`1-limba-moderna-culorile`</sub> → 🎬 `germana-culori`, `italiana-culori`, `spaniola-culori`
 - [x] Animalele preferate <sub>`1-limba-moderna-animalele-preferate`</sub> → 🎬 `cl1-engleza-animalele`
 - [x] Aici, acolo, la stânga, la dreapta <sub>`1-limba-moderna-aici-acolo-stanga-dreapta`</sub> → 🎬 `cl1-engleza-aici-acolo`
 - [x] Dă-mi, te rog! Cerem politicos un obiect <sub>`1-limba-moderna-da-mi-te-rog`</sub> → 🎬 `cl1-engleza-da-mi-te-rog`
@@ -2885,6 +2885,8 @@ Lecții animate care nu au încă `programa` completat (sau sunt în afara progr
 
 ## Publicate fără voci
 
+- `italiana-culori`
+- `italiana-salut`
 - `opt0-fotbal-conducerea-mingii`
 - `opt0-fotbal-deposedarea-protejarea`
 - `opt0-fotbal-echipa-mea`
@@ -3172,3 +3174,5 @@ Lecții animate care nu au încă `programa` completat (sau sunt în afara progr
 - `opt4-rutier-reguli-vreme-rea`
 - `opt4-rutier-riscuri-in-grup`
 - `opt4-rutier-sa-fim-vazuti`
+- `spaniola-culori`
+- `spaniola-salut`

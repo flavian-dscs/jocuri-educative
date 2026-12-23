@@ -282,7 +282,8 @@ Tot ce a cerut Flavian și nu e încă gata. Ordinea e cea confirmată; ce e „
     Decizie: doar în lecțiile de acasă, nu și în jocuri (jocurile au cronometru și adversar) și nu la școală.
   - [ ] Vocile înregistrate es/it (cuvintele spaniole și italiene) vin odată cu creditele ElevenLabs: până atunci, cuvintele
     în spaniolă și italiană nu se aud (scripts/voci-texte.mjs le culege deja cu limba es / it).
-  - [ ] Lecții animate pentru spaniolă și italiană (ca `franceza-salut`, `germana-culori`), dacă le vrea Flavian.
+  - [x] Lecții animate pentru spaniolă și italiană (cerut de Flavian, 23 dec.): `spaniola-salut`, `spaniola-culori`,
+    `italiana-salut`, `italiana-culori` (clasa I, Feni). Lipsesc doar vocile (credite).
 - [ ] Kooli Prieten (copilul vorbește cu Kooli la microfon), abonament separat — vezi mai jos.
 
 **La final / la lansare**
