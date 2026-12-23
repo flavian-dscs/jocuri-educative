@@ -960,12 +960,15 @@
   ], lectie(SP, 'sanatate'), { bine: 'Ce este bine să faci în sport?', rau: 'Ce NU este bine să faci în sport?', visual: '🤝' });
   potrivire('pt-sport', SP, 'Sporturi', TOATE, ECHIP.slice(0, 12).map(([s, o]) => [s, o]), lectie(SP, 'sporturi'), { coloane: ['Sportul', 'Ce folosim'] });
 
-  // =================================================================== 🇫🇷 🇩🇪 LIMBA FRANCEZĂ ȘI LIMBA GERMANĂ
+  // =================================================================== 🇫🇷 🇩🇪 🇪🇸 🇮🇹 LIMBA FRANCEZĂ, GERMANĂ, SPANIOLĂ ȘI ITALIANĂ
   const LX = window.JOCURI_LIMBI_EXTRA;
   if (LX) {
     const LIMBI = {
       franceza: { cod: 'fr', limba: 'franceză', ceEste: 'Qu’est-ce que c’est ? (Ce este?)', articole: ['le', 'la'], explArt: '„le” = masculin, „la” = feminin.' },
       germana: { cod: 'de', limba: 'germană', ceEste: 'Was ist das? (Ce este?)', articole: ['der', 'die', 'das'], explArt: '„der” = masculin, „die” = feminin, „das” = neutru.' },
+      // „el agua” e feminin (doar articolul e „el”, ca să sune bine): nu-l punem la întrebarea despre articol
+      spaniola: { cod: 'es', limba: 'spaniolă', ceEste: '¿Qué es esto? (Ce este?)', articole: ['el', 'la'], explArt: '„el” = masculin, „la” = feminin.', faraArticol: ['el agua'] },
+      italiana: { cod: 'it', limba: 'italiană', ceEste: 'Che cos’è? (Ce este?)', articole: ['il', 'lo', 'la'], explArt: '„il” și „lo” = masculin („lo” înainte de z, s + consoană, gn), „la” = feminin.' },
     };
     const NUMERE = LX.vocab.filter((v) => v.slug === 'numere').slice(0, 11);
     for (const [S, L] of Object.entries(LIMBI)) {
@@ -991,7 +994,7 @@
           }, lec);
         }
         if (tema.substantive) {
-          const cuArticol = cuv.filter((v) => L.articole.includes(v[c].split(' ')[0]));
+          const cuArticol = cuv.filter((v) => L.articole.includes(v[c].split(' ')[0]) && !(L.faraArticol || []).includes(v[c]));
           gen(`${id}-articol`, S, tema.titlu, TOATE, (rng) => {
             const v = pick(rng, cuArticol);
             const [art, ...rest] = v[c].split(' ');

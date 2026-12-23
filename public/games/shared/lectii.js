@@ -58,6 +58,8 @@
     sport: 'Sport și olimpism',
     franceza: 'Limba franceză',
     germana: 'Limba germană',
+    spaniola: 'Limba spaniolă',
+    italiana: 'Limba italiană',
   };
   /** Materia din bancă (jocurile) în care intră exercițiile fiecărei materii din lecții. */
   const MATERIE_JOC = { explorare: 'stiinte' };
@@ -155,12 +157,12 @@
   const lista = (t) => (Array.isArray(t) ? t : String(t).split(';').map((r) => r.split('=').map((x) => x.trim())).filter((r) => r[0]));
   /** Alte variante din listă, diferite de cea corectă. */
   const altele = (rng, toate, corect, k = 3) => shuffle(rng, [...new Set(toate.filter((x) => x && x !== corect))]).slice(0, k);
-  const LITERE_LIMBA = { engleza: 'abcdefghilmnoprstuwy', franceza: 'abcdeéèilmnoprstuv', germana: 'abcdefghiklmnoprstuwäöü' };
+  const LITERE_LIMBA = { engleza: 'abcdefghilmnoprstuwy', franceza: 'abcdeéèilmnoprstuv', germana: 'abcdefghiklmnoprstuwäöü', spaniola: 'abcdefghijlmnopqrstuvyzñáéíóú', italiana: 'abcdefghilmnopqrstuvzàèéìòù' };
   /** O scriere greșită, apropiată de cea corectă (literă dublată, lipsă sau schimbată). */
   function gresit(rng, w, alfabet) {
     const i = 1 + Math.floor(rng() * Math.max(1, w.length - 2));
     const c = rng();
-    if (c < 0.3 && /[a-zäöüéè]/i.test(w[i])) return w.slice(0, i) + w[i] + w.slice(i);
+    if (c < 0.3 && /[a-zäöüéèàìòùáíóúñ]/i.test(w[i])) return w.slice(0, i) + w[i] + w.slice(i);
     if (c < 0.55 && w.length > 3) return w.slice(0, i) + w.slice(i + 1);
     if (c < 0.75 && i < w.length - 1 && w[i] !== w[i + 1]) return w.slice(0, i) + w[i + 1] + w[i] + w.slice(i + 2);
     return w.slice(0, i) + pick(rng, alfabet.split('').filter((x) => x !== w[i])) + w.slice(i + 1);
@@ -168,15 +170,15 @@
   const sablon = {
     /**
      * Vocabular pentru limbi străine: „cuvânt=traducere=emoji;…”. Cinci feluri de întrebări pentru fiecare cuvânt.
-     * limba: 'engleza' | 'franceza' | 'germana'.
+     * limba: 'engleza' | 'franceza' | 'germana' | 'spaniola' | 'italiana'.
      */
     vocab(text, limba) {
       const L = lista(text).map(([w, ro, e]) => ({ w, ro, e }));
-      const nume = { engleza: 'engleză', franceza: 'franceză', germana: 'germană' }[limba];
+      const nume = { engleza: 'engleză', franceza: 'franceză', germana: 'germană', spaniola: 'spaniolă', italiana: 'italiană' }[limba];
       const alfabet = LITERE_LIMBA[limba];
-      // scrierea se verifică pe cuvântul fără articol (le chat → chat, die Katze → Katze)
+      // scrierea se verifică pe cuvântul fără articol (le chat → chat, die Katze → Katze, el gato → gato, lo zaino → zaino)
       for (const x of L) {
-        const m = x.w.match(/^(le |la |les |l’|l'|der |die |das |the |a |an )?([\p{L}]{3,})$/u);
+        const m = x.w.match(/^(le |la |les |l’|l'|der |die |das |the |a |an |el |los |las |il |lo |gli |i )?([\p{L}]{3,})$/u);
         if (m) [x.pre, x.baza] = [m[1] || '', m[2]];
       }
       const simple = L.filter((x) => x.baza);

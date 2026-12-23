@@ -10,6 +10,44 @@
   document.documentElement.classList.add('in-aplicatie');
   if (!android) return; // pe iPhone/iPad vocea din WebView funcționează
 
+  // ---------------------------------------------------------------- butonul „Înapoi” al telefonului
+  // Închide întâi ce e deschis deasupra (o fereastră, panoul lui Kooli), apoi apasă butonul de întoarcere al
+  // ecranului („← …”, „🏠 Acasă”), apoi pagina de dinainte. Pe primul ecran nu închide aplicația: o trimite în fundal.
+  var vizibil = function (el) { return !!(el && el.getClientRects().length && getComputedStyle(el).visibility !== 'hidden'); };
+  var ESTE_INCHIDE = /^(✕|×|✖|❌|x)$|^(✕|×|✖)\s|închide|inchide|anulează|renunță/i;
+  var ESTE_INAPOI = /^(←|⬅|◀)|^🏠\s*Acasă|^Înapoi\b/;
+  var textul = function (b) { return String(b.innerText || b.textContent || '').trim(); };
+  var butoane = function (zona) { return [].slice.call(zona.querySelectorAll('button, a[href], [role="button"]')).filter(vizibil); };
+  window.APLICATIE.inapoi = function () {
+    // 1) o pagină sau un joc își poate trata singur „Înapoi” (ev.preventDefault())
+    var ev = new CustomEvent('skoolplay:inapoi', { cancelable: true });
+    if (!window.dispatchEvent(ev)) return 'pagina';
+    // 2) ce e deschis deasupra: ferestre, dialoguri, panouri
+    var ferestre = [].slice.call(document.querySelectorAll('.modal-back, [role="dialog"], dialog[open], .ka-panou, .kooli-bula-mare')).filter(vizibil);
+    var f = ferestre[ferestre.length - 1];
+    if (f) {
+      var x = butoane(f).filter(function (b) { return ESTE_INCHIDE.test(textul(b)) || /închide|inchide/i.test(b.getAttribute('aria-label') || b.title || ''); })[0];
+      if (x) { x.click(); return 'fereastra'; }
+      (document.activeElement || document.body).dispatchEvent(new KeyboardEvent('keydown', { key: 'Escape', bubbles: true, cancelable: true }));
+      return 'escape';
+    }
+    // 3) butonul de întoarcere al ecranului (primul de sus)
+    var b = butoane(document).filter(function (el) {
+      return ESTE_INAPOI.test(textul(el)) || /^Înapoi$/i.test(el.title || el.getAttribute('aria-label') || '') || el.classList.contains('btn-acasa');
+    })[0];
+    if (b) { b.click(); return 'buton'; }
+    // 4) pagina de dinainte, 5) aplicația în fundal
+    if (history.length > 1 && !/^\/familie\/?$/.test(location.pathname)) { history.back(); return 'istoric'; }
+    var App = window.Capacitor && window.Capacitor.Plugins && window.Capacitor.Plugins.App;
+    if (App && App.minimizeApp) App.minimizeApp();
+    return 'fundal';
+  };
+  (function leaga(incercari) {
+    var App = window.Capacitor && window.Capacitor.Plugins && window.Capacitor.Plugins.App;
+    if (!App || !App.addListener) return incercari > 0 && setTimeout(function () { leaga(incercari - 1); }, 100);
+    App.addListener('backButton', function () { try { window.APLICATIE.inapoi(); } catch (e) {} });
+  })(80);
+
   // pluginul apare când puntea Capacitor e gata (uneori după primele scripturi)
   var plugin = function () {
     var C = window.Capacitor;

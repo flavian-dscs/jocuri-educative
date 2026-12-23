@@ -1,5 +1,5 @@
 'use strict';
-// 💦 Bătălia Culorilor: datele jocului (valuri, steluțe, prețuri) și serverul (Laboratorul cu plafonul de cristale,
+// 💦 Bătălia Culorilor: datele jocului (valuri, steluțe, prețuri) și serverul (Laboratorul cu plafonul de bănuți,
 // deblocarea pentru totdeauna, alegerea echipamentului, runda cu plafoane, abțibildurile).
 process.env.DB_FILE = ':memory:';
 process.env.ADMIN_PASSWORD = 'parola-admin';
@@ -36,7 +36,7 @@ test('datele: 10 valuri tot mai pline, steluțele la 3/6/10, fiecare obiect are 
   for (const cuv of ['moar', 'ucide', 'omoar', 'sânge', 'sange', 'răn']) assert.ok(!tot.includes(cuv), cuv);
 });
 
-test('serverul: cristale din Laborator, deblocare, alegere, runda cu plafoane, abțibilduri', async () => {
+test('serverul: bănuți din Laborator, deblocare, alegere, runda cu plafoane, abțibilduri', async () => {
   const { createApp, ensureSuperadmin } = require('../server/index');
   const { run } = require('../server/db');
   const C = require('../server/culori');
@@ -59,7 +59,8 @@ test('serverul: cristale din Laborator, deblocare, alegere, runda cu plafoane, a
     const c = (await p('POST', '/copii', { first_name: 'Ana', grade: 2, gender: 'F' })).body.copil;
     const u = `/copii/${c.id}/culori`;
     let st = (await p('GET', u)).body;
-    assert.strictEqual(st.cristale, 0);
+    const b0 = st.bani; // bănuții copilului, singura lui monedă
+    assert.ok(Number.isInteger(b0));
     assert.strictEqual(st.arma, 'pistol');
     assert.strictEqual(st.abilitate, null);
     assert.deepStrictEqual(st.arme.map((x) => x.are), D.ARME.map((x, i) => i === 0));
@@ -68,7 +69,7 @@ test('serverul: cristale din Laborator, deblocare, alegere, runda cu plafoane, a
     assert.ok(st.abilitati.every((x) => !x.are));
     assert.strictEqual(st.eu.first_name, 'Ana');
 
-    // 🧪 un set: răspunsurile bune aduc câte un cristal; răspunsurile se dau în ordine, o singură dată
+    // 🧪 un set: răspunsurile bune aduc câte un bănuț; răspunsurile se dau în ordine, o singură dată
     let set = (await p('POST', `${u}/laborator`, {})).body;
     assert.strictEqual(set.intrebari.length, D.PE_SET);
     assert.ok(set.intrebari.every((q) => q.prompt && q.choices.length >= 2 && q.corect === undefined), 'răspunsul bun nu pleacă la telefon');
@@ -79,47 +80,46 @@ test('serverul: cristale din Laborator, deblocare, alegere, runda cu plafoane, a
       const r = (await p('POST', `${u}/raspuns`, { set: set.set, i, ales: i === 0 ? -1 : 0 })).body;
       if (i === 0) assert.strictEqual(r.corect, false);
       if (r.corect) bune++;
-      assert.strictEqual(r.cristal, r.corect ? 1 : 0);
+      assert.strictEqual(r.banut, r.corect ? 1 : 0);
       assert.strictEqual(r.gata, i === set.intrebari.length - 1);
     }
     assert.strictEqual((await p('POST', `${u}/raspuns`, { set: set.set, i: 5, ales: 0 })).status, 404);
     // „ales: 0” e bun doar din întâmplare (cam o dată din patru seturi, niciunul nu nimerește): abțibildul
-    // „Primul cristal” cere măcar un răspuns bun, așa că mai cerem seturi până nimerim unul
+    // „Primul experiment” cere măcar un răspuns bun, așa că mai cerem seturi până nimerim unul
     for (let k = 0; !bune && k < 40; k++) {
       const alt = (await p('POST', `${u}/laborator`, {})).body;
       for (let i = 0; i < alt.intrebari.length; i++) if ((await p('POST', `${u}/raspuns`, { set: alt.set, i, ales: 0 })).body.corect) bune++;
     }
     assert.ok(bune > 0, 'măcar un răspuns bun în Laborator');
     st = (await p('GET', u)).body;
-    assert.strictEqual(st.cristale, bune);
-    assert.strictEqual(st.cristale_azi, bune);
+    assert.strictEqual(st.bani, b0 + bune);
+    assert.strictEqual(st.bani_azi, bune);
 
     // plafonul zilei: când e atins, Laboratorul nu mai dă seturi
     // (cu INSERT: dacă toate răspunsurile alese la întâmplare au fost greșite, rândul zilei încă nu există)
     run('INSERT INTO culori_zi (student_id, zi, cristale) VALUES (?, ?, ?) ON CONFLICT (student_id, zi) DO UPDATE SET cristale = excluded.cristale', c.id, require('../server/familie').ziRo(), st.pe_zi);
     assert.strictEqual((await p('POST', `${u}/laborator`, {})).status, 429);
 
-    // 🎒 deblocarea: fără destule cristale → 402; cu destule → scade o singură dată și se alege singur
-    // (cu INSERT: dacă toate răspunsurile au fost greșite, rândul copilului încă nu există)
-    run('INSERT INTO culori_stare (student_id, cristale) VALUES (?, 25) ON CONFLICT (student_id) DO UPDATE SET cristale = 25', c.id);
+    // 🎒 deblocarea: fără destui bănuți → 402; cu destule → scade o singură dată și se alege singur
+    run('UPDATE students SET coins = 25 WHERE id = ?', c.id);
     assert.strictEqual((await p('POST', `${u}/alege`, { arma: 'tun' })).status, 403);
     let r = await p('POST', `${u}/deblocheaza`, { obiect: 'arma:tun' });
     assert.strictEqual(r.status, 200);
     assert.strictEqual(r.body.deblocat, 'arma:tun');
-    assert.strictEqual(r.body.cristale, 5);
+    assert.strictEqual(r.body.bani, 5);
     assert.strictEqual(r.body.arma, 'tun');
     assert.ok(r.body.arme.find((x) => x.id === 'tun').are);
     r = await p('POST', `${u}/deblocheaza`, { obiect: 'arma:tun' }); // a doua oară: nu mai plătește
-    assert.strictEqual(r.body.cristale, 5);
+    assert.strictEqual(r.body.bani, 5);
     assert.strictEqual(r.body.deblocat, null);
     assert.strictEqual((await p('POST', `${u}/deblocheaza`, { obiect: 'arma:dubla' })).status, 402);
     assert.strictEqual((await p('POST', `${u}/deblocheaza`, { obiect: 'arma:laser' })).status, 404);
     // două atingeri rapide pe același obiect: se plătește o singură dată
-    run('UPDATE culori_stare SET cristale = 15 WHERE student_id = ?', c.id);
+    run('UPDATE students SET coins = 15 WHERE id = ?', c.id);
     const [a1, a2] = await Promise.all([p('POST', `${u}/deblocheaza`, { obiect: 'abilitate:scut' }), p('POST', `${u}/deblocheaza`, { obiect: 'abilitate:scut' })]);
     assert.deepStrictEqual([a1.status, a2.status].sort(), [200, 200]);
     st = (await p('GET', u)).body;
-    assert.strictEqual(st.cristale, 0);
+    assert.strictEqual(st.bani, 0);
     assert.strictEqual(st.abilitate, 'scut');
     r = (await p('POST', `${u}/alege`, { arma: 'pistol', abilitate: null })).body;
     assert.strictEqual(r.arma, 'pistol');
@@ -186,14 +186,21 @@ test('serverul: cristale din Laborator, deblocare, alegere, runda cu plafoane, a
     assert.ok(Number.isInteger(raspuns));
 
     // 👕 costumele: se deblochează și se aleg ca restul; doar cele avute
-    run('UPDATE culori_stare SET cristale = 10 WHERE student_id = ?', c.id);
+    run('UPDATE students SET coins = 10 WHERE id = ?', c.id);
     assert.strictEqual((await p('POST', `${u}/alege`, { costum: 'sapca' })).status, 403);
     r = (await p('POST', `${u}/deblocheaza`, { obiect: 'costum:sapca' })).body;
     assert.strictEqual(r.costum, 'sapca');
-    assert.strictEqual(r.cristale, 4);
+    assert.strictEqual(r.bani, 4);
     assert.ok(r.costume.find((x) => x.id === 'sapca').are);
     r = (await p('POST', `${u}/alege`, { costum: null })).body;
     assert.strictEqual(r.costum, null);
+
+    // o singură monedă: cristalele vechi (de dinainte de v128) devin bănuți, 1 la 1, o singură dată
+    run('UPDATE culori_stare SET cristale = 7 WHERE student_id = ?', c.id);
+    C.mutaCristale();
+    C.mutaCristale();
+    assert.strictEqual((await p('GET', u)).body.bani, 4 + 7);
+    assert.strictEqual(require('../server/db').one('SELECT cristale FROM culori_stare WHERE student_id = ?', c.id).cristale, 0);
 
     // 🎨 Pictează cu Kooli: procente cu plafoane; câștigul contează doar la runda întreagă
     r = (await p('POST', `${u}/picteaza`, { eu: 90, kooli: 40, secunde: 10 })).body;

@@ -784,6 +784,30 @@ details.table-view summary { cursor: pointer; color: var(--muted); font-size: .8
 .ghid-bula p { margin: 0 0 14px; line-height: 1.5; }
 .ghid-pas { font-size: .8rem; color: var(--muted, #777); font-weight: 700; }
 .ghid-butoane { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+/* 👉 „Arată-mi”: turul unui articol din manual (nu blochează pagina, se apasă chiar butonul luminat) */
+.arata-lumina { animation: arata-puls 1.6s ease-in-out infinite; }
+@keyframes arata-puls { 50% { box-shadow: 0 0 0 7px #ffd54a, 0 0 0 9999px rgba(20, 24, 40, .45); } }
+.arata-bula { border: 2px solid #ffd54a; }
+.arata-bula h3 { font-size: 1rem; }
+.arata-unde:empty { display: none; }
+.manual-butoane { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 6px; }
+.manual-butoane:empty { display: none; }
+/* ▶️ clipurile manualului */
+.clip-fereastra .modal.wide { width: min(980px, 100%); }
+.clip-video { width: 100%; aspect-ratio: 16 / 9; background: #12162a; border-radius: 10px; display: block; }
+.clip-pasi { margin: 0; padding-left: 1.4em; display: grid; gap: 4px; }
+.clip-pas { cursor: pointer; padding: 3px 6px; border-radius: 6px; }
+.clip-pas:hover, .clip-pas:focus-visible { background: var(--surface-2, rgba(0, 0, 0, .05)); }
+.clip-pas.activ { background: #fff3c4; color: #1d1d1f; }
+@media (prefers-reduced-motion: reduce) { .arata-lumina { animation: none; } }
+/* ghidul de pornire: pașii de la mijloc sunt mai lați; lecția animată se vede peste pagină */
+.ghid-bula.tur-centru { width: min(480px, calc(100vw - 24px)); }
+.ghid-bula.tur-centru h3 { font-size: 1.3rem; }
+.tur-extra { display: flex; gap: 8px; flex-wrap: wrap; margin: -4px 0 12px; }
+.ghid-vitrina { position: fixed; inset: 0; z-index: 950; background: rgba(20, 24, 40, .7); display: flex; align-items: center; justify-content: center; padding: 2vh 2vw; }
+.ghid-vitrina-cutie { width: min(1200px, 96vw); height: 92vh; background: #fff; border-radius: 14px; overflow: hidden; display: flex; flex-direction: column; box-shadow: 0 16px 50px rgba(0, 0, 0, .4); }
+.ghid-vitrina-bara { display: flex; align-items: center; gap: 12px; justify-content: space-between; padding: 10px 14px; border-bottom: 1px solid #eee; flex-wrap: wrap; }
+.ghid-vitrina iframe { flex: 1; width: 100%; border: 0; }
 /* Licențe */
 .folosire { min-width: 92px; font-size: .9rem; }
 .folosire-bara { height: 5px; background: var(--line); border-radius: 9px; overflow: hidden; margin-top: 3px; }
@@ -1121,3 +1145,40 @@ img.emoji-rezerva { display: inline-block; width: 1.1em; height: 1.1em; margin: 
 .text-warn { color: #b45309; font-weight: 700; }
 @media (max-width: 380px) { .sc-oferta { grid-template-columns: 1fr; } }
 .auth-card:has(.sc-form) { width: min(560px, 100%); }
+
+/* 📘 Manualul aplicației */
+.manual-cauta { width: 100%; font-size: 1.15rem; padding: 14px 16px; border-radius: 14px; border: 2px solid var(--border, #d6d3cc); margin: 4px 0 14px; }
+.manual-cauta:focus { outline: none; border-color: var(--primary, #2563eb); }
+.manual-lista { display: flex; flex-direction: column; gap: 6px; }
+.manual-intrebare { border: 1px solid var(--border, #e7e2d8); border-radius: 12px; padding: 0 14px; background: var(--card, #fff); }
+.manual-intrebare > summary { cursor: pointer; padding: 12px 0; font-weight: 600; min-height: 44px; }
+.manual-intrebare[open] > summary { border-bottom: 1px solid var(--border, #e7e2d8); }
+.manual-art { padding: 6px 0 12px; }
+.manual-art h3 { font-size: 1.05rem; margin: 6px 0 8px; }
+.manual-intrebare .manual-art h3 { display: none; }
+.manual-pasi { margin: 0 0 8px; padding-left: 1.4em; }
+.manual-pasi li { margin: 4px 0; }
+.manual-note { margin: 0 0 10px; padding-left: 1.2em; color: var(--muted-strong, #4b5563); }
+.manual-note li { margin: 3px 0; }
+
+/* 📑 Bugetul și CAB: cele patru sume de sus */
+.cab-sume { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; margin-bottom: 12px; }
+.cab-sume > .card { margin: 0; padding: 10px 14px; }
+.cab-sume b { font-size: 1.2em; }
+
+/* ---------- 📊 Rapoarte pentru contabilitate ---------- */
+.raport-bara { margin-bottom: 14px; }
+.raport-bara .field { margin: 0; }
+.raport-antet { margin: 4px 0 14px; }
+.raport-antet h2 { margin: 0 0 2px; font-size: 1.15rem; }
+.raport-nota { margin-top: 8px; padding: 8px 12px; border-radius: 8px; background: #fff7e6; border: 1px solid #f2c46d; color: #6b4a00; font-weight: 700; font-size: .9rem; }
+.raport-categorie h3 { font-size: 1rem; margin: 12px 0 4px; }
+.raport-categorie ul { margin: 0; padding-left: 1.2em; }
+.raport-contab td.num { white-space: nowrap; }
+@media print {
+  .ka-btn, .toasts, .demo-bara { display: none !important; }
+  .raport-contab .page-head .sub { display: none; }
+  .raport-contab .card, .raport-contab .tile { box-shadow: none; border: 1px solid #999; break-inside: avoid; }
+  .raport-contab .table-wrap { overflow: visible; }
+  .raport-nota { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+}

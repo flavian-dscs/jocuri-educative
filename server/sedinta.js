@@ -1,7 +1,38 @@
 'use strict';
 // Fișa copilului pentru ședința cu părinții: ce a lucrat, cum îi merge la fiecare materie,
 // ce știe bine, unde mai are nevoie de ajutor și steluțele primite. Doar cifre despre copilul respectiv.
-const { one, all } = require('./db');
+const { db, one, all, run } = require('./db');
+
+// Observațiile învățătorului (pe copil) și mesajul pentru toți părinții (pe clasă): păstrate pe server,
+// ca să se poată scrie de pe un calculator și tipări de pe altul.
+db.exec(`CREATE TABLE IF NOT EXISTS sedinta_note_elev (
+  student_id INTEGER PRIMARY KEY REFERENCES students(id) ON DELETE CASCADE,
+  text       TEXT NOT NULL,
+  updated_by INTEGER REFERENCES users(id) ON DELETE SET NULL,
+  updated_at TEXT NOT NULL DEFAULT (datetime('now'))
+);
+CREATE TABLE IF NOT EXISTS sedinta_note_clasa (
+  class_id   INTEGER PRIMARY KEY REFERENCES classes(id) ON DELETE CASCADE,
+  text       TEXT NOT NULL,
+  updated_by INTEGER REFERENCES users(id) ON DELETE SET NULL,
+  updated_at TEXT NOT NULL DEFAULT (datetime('now'))
+);`);
+const TABEL = { elev: ['sedinta_note_elev', 'student_id'], clasa: ['sedinta_note_clasa', 'class_id'] };
+
+/** Nota (observațiile unui copil sau mesajul clasei): { text, updated_at, cine } sau null. */
+function nota(fel, id) {
+  const [t, col] = TABEL[fel];
+  return one(`SELECT n.text, n.updated_at, u.name AS cine FROM ${t} n LEFT JOIN users u ON u.id = n.updated_by WHERE n.${col} = ?`, id) || null;
+}
+/** Salvează nota; un text gol o șterge. */
+function salveazaNota(fel, id, text, userId) {
+  const [t, col] = TABEL[fel];
+  if (!text.trim()) return run(`DELETE FROM ${t} WHERE ${col} = ?`, id);
+  run(`INSERT INTO ${t} (${col}, text, updated_by) VALUES (?, ?, ?)
+       ON CONFLICT(${col}) DO UPDATE SET text = excluded.text, updated_by = excluded.updated_by, updated_at = datetime('now')`, id, text, userId);
+}
+/** Observațiile tuturor copiilor dintr-o clasă: Map(student_id → text). */
+const noteClasa = (classId) => new Map(all('SELECT n.student_id, n.text FROM sedinta_note_elev n JOIN students s ON s.id = n.student_id WHERE s.class_id = ?', classId).map((r) => [r.student_id, r.text]));
 const answers = require('./answers');
 const stele = require('./stele');
 const { withProgress, className } = require('./domain');
@@ -49,4 +80,4 @@ function antet(cls) {
   return { scoala: org?.name || '', clasa: className(cls), grade: cls.grade, invatator: inv?.name || '' };
 }
 
-module.exports = { fisa, antet };
+module.exports = { fisa, antet, nota, salveazaNota, noteClasa };

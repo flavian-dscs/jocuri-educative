@@ -3,7 +3,8 @@
 //  - câteva sunt deschise de la început (START);
 //  - altele se DESCOPERĂ singure, la etape: după un număr de lecții terminate (DESCOPERIRI);
 //  - restul le ALEGE copilul, cu 🔑 chei: o cheie pentru fiecare lecție terminată și două pentru fiecare
-//    medalie din Marea provocare a săptămânii; un joc costă COST chei.
+//    medalie din Marea provocare a săptămânii. Cheile sunt progres, nu bani (o singură monedă: 💰 bănuții):
+//    nu se cheltuie și nu scad niciodată; la fiecare COST chei strânse, copilul alege încă un joc.
 // Cheile și descoperirile se socotesc din ce a făcut copilul (lecții, medalii), deci copiii care aveau deja
 // progres primesc totul retroactiv. Se ține minte doar ce a ales copilul cu chei și ce descoperiri a văzut.
 // Părintele poate deschide tot („Toate jocurile deschise” în setările copilului).
@@ -11,7 +12,7 @@
 const { one, all, run, db } = require('./db');
 const { HttpError } = require('./auth');
 
-const COST = 3;
+const COST = 3; // la câte chei strânse se mai deschide un joc ales de copil
 // jocurile aplicației (celelalte vin din catalogul jocurilor clasei)
 const APP = {
   animale: ['Animăluțele mele', '🥚'],
@@ -102,7 +103,8 @@ function stare(s) {
   const n = lectii(s.id);
   const randuri = new Map(all('SELECT joc, cum, chei FROM cufar_jocuri WHERE student_id = ?', s.id).map((r) => [r.joc, r]));
   const castigate = n + 2 * medalii(s.id) + cheiTeste(s.id); // + cheile de la testele unităților (Bine 1, Foarte bine 2)
-  const cheltuite = [...randuri.values()].reduce((x, r) => x + (r.cum === 'ales' ? r.chei : 0), 0);
+  const alese = [...randuri.values()].filter((r) => r.cum === 'ales').length;
+  const deAles = Math.max(0, Math.floor(castigate / COST) - alese); // câte jocuri poate alege acum
   const toate = toateDeschise(s.id);
   const jocuri = [];
   const nou = [];
@@ -117,7 +119,8 @@ function stare(s) {
   return {
     lectii: n,
     toate,
-    chei: { castigate, cheltuite, ramase: Math.max(0, castigate - cheltuite), cost: COST },
+    // cheile strânse (nu scad niciodată); la fiecare `cost` chei se mai alege un joc
+    chei: { castigate, cost: COST, alese, de_ales: deAles, urmatorul_la: COST * (alese + deAles + 1) },
     jocuri: jocuri.filter((j) => j.titlu),
     deschise: jocuri.filter((j) => j.deschis).map((j) => j.id),
     nou: nou.map((id) => ({ id, ...info(id) })),
@@ -130,7 +133,7 @@ function deschide(s, joc) {
   if (!CU_CHEI.includes(joc)) throw new HttpError(400, 'Jocul acesta nu se deschide cu chei.');
   const st = stare(s);
   if (st.deschise.includes(joc)) return { ...st, deschis: joc };
-  if (st.chei.ramase < COST) throw new HttpError(402, `Îți trebuie ${COST} chei. Mai fă câteva lecții!`);
+  if (st.chei.de_ales < 1) throw new HttpError(402, `Următorul joc se deschide la ${st.chei.urmatorul_la} chei. Mai fă câteva lecții!`);
   run("INSERT INTO cufar_jocuri (student_id, joc, cum, chei) VALUES (?, ?, 'ales', ?)", s.id, joc, COST);
   return { ...stare(s), deschis: joc };
 }

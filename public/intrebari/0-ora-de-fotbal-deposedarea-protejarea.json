@@ -1,0 +1,1427 @@
+{
+ "id": "0-ora-de-fotbal-deposedarea-protejarea",
+ "titlu": "Deposedarea de minge și protejarea mingii",
+ "clasa": 0,
+ "materie": "ora-de-fotbal",
+ "usor": [
+  [
+   "Ce înseamnă deposedarea?",
+   "luăm mingea de la adversar",
+   [
+    "dăm mingea adversarului",
+    "aruncăm mingea cu mâna"
+   ],
+   "Deposedarea: luăm mingea corect.",
+   "🦶"
+  ],
+  [
+   "Ce înseamnă protejarea mingii?",
+   "păzim mingea noastră",
+   [
+    "o dăm oricui o cere",
+    "o lăsăm pe teren"
+   ],
+   "Protejăm mingea de adversar.",
+   "🛡️"
+  ],
+  [
+   "Cu ce luăm mingea de la adversar?",
+   "cu piciorul",
+   [
+    "cu mâinile, strâns",
+    "cu cotul, din lateral"
+   ],
+   "Doar cu piciorul."
+  ],
+  [
+   "Ce atingem când luăm mingea?",
+   "doar mingea",
+   [
+    "piciorul adversarului",
+    "tricoul adversarului"
+   ],
+   "Jucăm mingea."
+  ],
+  [
+   "Ne uităm la minge sau la adversar?",
+   "la minge",
+   [
+    "doar la adversar",
+    "la tribună"
+   ],
+   "Privim mingea."
+  ],
+  [
+   "Împingem adversarul?",
+   "nu",
+   [
+    "da"
+   ],
+   "Nu împingem."
+  ],
+  [
+   "Tragem adversarul de tricou?",
+   "nu",
+   [
+    "da"
+   ],
+   "Nu tragem de tricou."
+  ],
+  [
+   "Lovim piciorul adversarului?",
+   "nu",
+   [
+    "da"
+   ],
+   "Atingem doar mingea."
+  ],
+  [
+   "Cum se numește împingerea sau trasul de tricou?",
+   "fault",
+   [
+    "golul",
+    "pasa"
+   ],
+   "Asta e fault."
+  ],
+  [
+   "Ce se poate întâmpla dacă împingem?",
+   "ne putem lovi",
+   [
+    "marcăm gol",
+    "primim premiu"
+   ],
+   "Ne putem lovi și ne doare."
+  ],
+  [
+   "Când luăm mingea?",
+   "când se depărtează de el",
+   [
+    "oricând, împingându-l",
+    "când el e căzut pe jos"
+   ],
+   "Așteptăm momentul bun."
+  ],
+  [
+   "Unde ne punem corpul când protejăm mingea?",
+   "între adversar și minge",
+   [
+    "în spatele adversarului",
+    "departe de minge"
+   ],
+   "Corpul e ca un scut."
+  ],
+  [
+   "Corpul care protejează mingea e ca un...",
+   "scut",
+   [
+    "balon",
+    "nor"
+   ],
+   "Ca un scut.",
+   "🛡️"
+  ],
+  [
+   "Pe ce picior ținem mingea când o protejăm?",
+   "pe cel mai departe de adversar",
+   [
+    "pe cel mai aproape de adversar",
+    "pe niciunul"
+   ],
+   "Mingea departe de adversar."
+  ],
+  [
+   "Ce facem cu brațele când protejăm mingea?",
+   "le ținem lângă corp",
+   [
+    "împingem cu ele",
+    "tragem de adversar"
+   ],
+   "Brațele lângă corp."
+  ],
+  [
+   "Împingem cu brațele când protejăm mingea?",
+   "nu",
+   [
+    "da"
+   ],
+   "Brațele stau lângă corp."
+  ],
+  [
+   "Ce căutăm când protejăm mingea?",
+   "un coleg liber",
+   [
+    "o bancă pentru odihnă",
+    "ieșirea din teren"
+   ],
+   "Căutăm un coleg liber pentru pasă."
+  ],
+  [
+   "Cine vrea mingea în joc?",
+   "ambele echipe",
+   [
+    "nimeni",
+    "doar portarul"
+   ],
+   "Toți vor mingea."
+  ],
+  [
+   "Ce e corect la deposedare?",
+   "să luăm mingea cu piciorul",
+   [
+    "să-l împingem ca să cadă",
+    "să-l tragem de tricou"
+   ],
+   "Cu piciorul."
+  ],
+  [
+   "Ce e greșit la deposedare?",
+   "să tragem de tricou",
+   [
+    "să privim mingea",
+    "să așteptăm momentul"
+   ],
+   "Nu tragem."
+  ],
+  [
+   "Ce face un fotbalist bun?",
+   "ia mingea fără să împingă",
+   [
+    "împinge ca să ia mingea",
+    "trage de tricou"
+   ],
+   "Fără împins."
+  ],
+  [
+   "Ce facem dacă adversarul a căzut?",
+   "ne oprim și îl ajutăm",
+   [
+    "îi luăm mingea repede",
+    "râdem de el"
+   ],
+   "Ne oprim, îl ajutăm."
+  ],
+  [
+   "Ce facem dacă ne-am lovit?",
+   "anunțăm profesorul",
+   [
+    "ascundem și nu spunem",
+    "lovim și noi, mai tare"
+   ],
+   "Profesorul ajută."
+  ],
+  [
+   "Ce facem după ce am luat mingea?",
+   "o pasăm sau o conducem",
+   [
+    "o ținem în mână",
+    "o aruncăm departe"
+   ],
+   "Jucăm mai departe."
+  ],
+  [
+   "Ce face adversarul când protejăm mingea?",
+   "încearcă s-o ia",
+   [
+    "ne aduce apă",
+    "pleacă acasă"
+   ],
+   "Vrea mingea."
+  ],
+  [
+   "De unde ne apropiem de adversar?",
+   "din față",
+   [
+    "din spate, împingând",
+    "de sus, sărind"
+   ],
+   "Din față, ca să vedem mingea."
+  ],
+  [
+   "Ce cuvânt înseamnă „a juca urât, periculos”?",
+   "fault",
+   [
+    "golul",
+    "pasa"
+   ],
+   "Faultul nu e voie."
+  ],
+  [
+   "E voie să împingem în fotbal?",
+   "nu",
+   [
+    "da"
+   ],
+   "Nu e voie."
+  ],
+  [
+   "E voie să luăm mingea cu piciorul?",
+   "da",
+   [
+    "nu"
+   ],
+   "Da, cu piciorul."
+  ],
+  [
+   "Ce facem când adversarul are mingea?",
+   "încercăm s-o luăm corect",
+   [
+    "îl lovim peste picior",
+    "îl tragem de tricou, tare"
+   ],
+   "Corect, cu piciorul."
+  ],
+  [
+   "Ce păzim când protejăm mingea?",
+   "mingea",
+   [
+    "poarta adversă",
+    "tribuna"
+   ],
+   "Mingea noastră."
+  ],
+  [
+   "Ce stă între adversar și minge?",
+   "corpul",
+   [
+    "jalonul",
+    "poarta"
+   ],
+   "Corpul nostru."
+  ],
+  [
+   "Ce facem dacă adversarul ne împinge?",
+   "anunțăm profesorul",
+   [
+    "împingem și noi",
+    "plângem tare"
+   ],
+   "Profesorul decide."
+  ],
+  [
+   "Ce e un scut?",
+   "ceva care apără",
+   [
+    "ceva care lovește",
+    "ceva care zboară"
+   ],
+   "Scutul apără."
+  ],
+  [
+   "Ne supărăm dacă adversarul ne ia mingea corect?",
+   "nu",
+   [
+    "da"
+   ],
+   "Așa e jocul."
+  ],
+  [
+   "Ce facem dacă adversarul ne-a luat mingea corect?",
+   "încercăm s-o luăm înapoi corect",
+   [
+    "îl împingem cu putere",
+    "îl tragem de tricou, înapoi"
+   ],
+   "Corect."
+  ],
+  [
+   "Cum ne apropiem de adversar?",
+   "atenți, fără să-l împingem",
+   [
+    "alergând direct în el",
+    "sărind pe el din spate"
+   ],
+   "Atenți."
+  ],
+  [
+   "Ce face un coleg când tu protejezi mingea?",
+   "se face liber pentru pasă",
+   [
+    "se ascunde după poartă",
+    "pleacă de pe teren"
+   ],
+   "Se face liber."
+  ],
+  [
+   "Ce privim când protejăm mingea?",
+   "mingea și colegii",
+   [
+    "doar cerul",
+    "doar pantofii"
+   ],
+   "Mingea și colegii."
+  ],
+  [
+   "Unde ținem mingea, aproape sau departe de picior?",
+   "aproape",
+   [
+    "foarte departe",
+    "în mână"
+   ],
+   "Aproape."
+  ],
+  [
+   "Ce lovim în joc?",
+   "doar mingea",
+   [
+    "adversarii",
+    "colegii"
+   ],
+   "Doar mingea."
+  ],
+  [
+   "Ce e mai frumos: să iei mingea corect sau prin fault?",
+   "corect",
+   [
+    "prin fault",
+    "împingând"
+   ],
+   "Corect."
+  ],
+  [
+   "Ce facem cu coatele?",
+   "le ținem lângă corp",
+   [
+    "împingem cu ele",
+    "lovim cu ele"
+   ],
+   "Lângă corp."
+  ],
+  [
+   "Ce face profesorul la un fault?",
+   "oprește jocul",
+   [
+    "aplaudă faultul",
+    "pleacă din sală"
+   ],
+   "Oprește jocul."
+  ],
+  [
+   "Ce facem dacă am greșit și am împins?",
+   "îmi cer scuze",
+   [
+    "râd de el",
+    "fug și mă ascund"
+   ],
+   "Ne cerem scuze."
+  ],
+  [
+   "Ce spunem când ne cerem scuze?",
+   "„Scuze!”",
+   [
+    "„Pleacă!”",
+    "„Așa-ți trebuie!”"
+   ],
+   "„Scuze!”"
+  ],
+  [
+   "Ce facem după ce am luat mingea corect?",
+   "o jucăm mai departe",
+   [
+    "o aruncăm cu mâna",
+    "o ascundem după poartă"
+   ],
+   "Jucăm."
+  ],
+  [
+   "Ce înseamnă să păzim mingea?",
+   "s-o protejăm",
+   [
+    "s-o lovim departe",
+    "s-o dăm"
+   ],
+   "Protejăm."
+  ],
+  [
+   "Ce facem cu mingea când vine adversarul?",
+   "o ținem aproape",
+   [
+    "o lăsăm departe",
+    "o luăm în mână"
+   ],
+   "Aproape."
+  ],
+  [
+   "Cine are voie să ia mingea cu mâna?",
+   "portarul",
+   [
+    "orice jucător de pe teren",
+    "cel mai rapid copil"
+   ],
+   "Doar portarul."
+  ],
+  [
+   "Ce facem ca să nu ne lovim când luăm mingea?",
+   "jucăm doar mingea",
+   [
+    "alergăm în adversar",
+    "sărim pe el"
+   ],
+   "Doar mingea."
+  ],
+  [
+   "Ce înseamnă să fim corecți în joc?",
+   "să respectăm regulile",
+   [
+    "să împingem când vrem",
+    "să trișăm puțin, pe ascuns"
+   ],
+   "Regulile."
+  ]
+ ],
+ "normal": [
+  [
+   "De ce privim mingea, nu adversarul, la deposedare?",
+   "ca să atingem doar mingea",
+   [
+    "ca să-l lovim mai ușor pe el",
+    "ca să nu mai vedem nimic deloc"
+   ],
+   "Jucăm mingea."
+  ],
+  [
+   "De ce așteptăm momentul bun?",
+   "mingea se depărtează de el",
+   [
+    "ca să ne plictisim pe teren",
+    "ca să lăsăm echipa să piardă"
+   ],
+   "Atunci e mai ușor."
+  ],
+  [
+   "De ce nu împingem adversarul?",
+   "ne putem lovi",
+   [
+    "ca să câștigăm mai ușor",
+    "ca să marcăm mai multe goluri"
+   ],
+   "Siguranța."
+  ],
+  [
+   "De ce nu tragem de tricou?",
+   "e fault",
+   [
+    "tricoul e prea mare",
+    "e un gest frumos"
+   ],
+   "Trasul de tricou e fault."
+  ],
+  [
+   "De ce ne punem corpul între adversar și minge?",
+   "ca să nu ajungă la ea",
+   [
+    "ca să-i dăm mingea mai ușor",
+    "ca să cădem amândoi"
+   ],
+   "Corpul e scut."
+  ],
+  [
+   "De ce ținem mingea pe piciorul mai departe de adversar?",
+   "ca s-o ajungă greu",
+   [
+    "ca s-o ia el mai ușor",
+    "ca s-o pierdem"
+   ],
+   "Departe de el."
+  ],
+  [
+   "De ce ținem brațele lângă corp?",
+   "ca să nu împingem",
+   [
+    "ca să prindem mingea cu ele",
+    "ca să lovim adversarul"
+   ],
+   "Fără împins."
+  ],
+  [
+   "De ce căutăm un coleg liber când protejăm mingea?",
+   "ca să-i dăm pasă",
+   [
+    "ca să-l ignorăm complet",
+    "ca să ne ascundem după el"
+   ],
+   "Pasa ajută echipa."
+  ],
+  [
+   "Andrei împinge un coleg ca să ia mingea. Ce e?",
+   "fault",
+   [
+    "gol frumos",
+    "o pasă bună"
+   ],
+   "Împingerea e fault."
+  ],
+  [
+   "Maria ia mingea doar cu piciorul, fără să atingă colegul. Ce e?",
+   "o deposedare corectă",
+   [
+    "un fault mare, periculos",
+    "o greșeală gravă de joc"
+   ],
+   "Corect."
+  ],
+  [
+   "Radu trage de tricoul adversarului. Ce face profesorul?",
+   "oprește jocul",
+   [
+    "îl aplaudă",
+    "îi dă un premiu"
+   ],
+   "Fault."
+  ],
+  [
+   "Ioana ține mingea pe piciorul de lângă adversar. Ce poate păți?",
+   "i se ia mingea ușor",
+   [
+    "păstrează mingea sigur",
+    "marchează gol"
+   ],
+   "Mingea departe de adversar."
+  ],
+  [
+   "Mihai protejează mingea cu brațele întinse, împingând. E corect?",
+   "nu",
+   [
+    "da"
+   ],
+   "Brațele lângă corp."
+  ],
+  [
+   "Ce face un fotbalist când adversarul vine din spate?",
+   "ține corpul între el și minge",
+   [
+    "lasă mingea și pleacă",
+    "se întoarce și îl împinge"
+   ],
+   "Protejăm."
+  ],
+  [
+   "Ce face un fotbalist când adversarul vine din față?",
+   "ține mingea aproape",
+   [
+    "o lovește chiar spre el",
+    "o ia în mână și fuge"
+   ],
+   "Aproape."
+  ],
+  [
+   "Ce poate face adversarul dacă mingea e departe de noi?",
+   "ne-o ia",
+   [
+    "ne-o aduce",
+    "o lasă"
+   ],
+   "Mingea departe e ușor de luat."
+  ],
+  [
+   "Ce faci dacă adversarul are mingea lipită de picior?",
+   "aștept momentul bun",
+   [
+    "îl împing din drum",
+    "îl trag de tricou, tare"
+   ],
+   "Răbdare."
+  ],
+  [
+   "Ce faci când mingea se depărtează de piciorul adversarului?",
+   "o iau cu piciorul",
+   [
+    "îl lovesc peste picior",
+    "îl împing ca să cadă"
+   ],
+   "E momentul bun."
+  ],
+  [
+   "Ce faci dacă ai luat mingea și adversarul a căzut?",
+   "mă opresc să văd dacă e bine",
+   [
+    "fug cu mingea spre poartă",
+    "râd și continui jocul"
+   ],
+   "Ne pasă de el."
+  ],
+  [
+   "Ce e faultul?",
+   "o greșeală care poate lovi",
+   [
+    "un gol frumos, de departe",
+    "o pasă bună, la coleg"
+   ],
+   "Faultul e interzis."
+  ],
+  [
+   "Ce se întâmplă cu jocul după un fault?",
+   "se oprește",
+   [
+    "continuă fără oprire",
+    "se termină ora"
+   ],
+   "Profesorul oprește."
+  ],
+  [
+   "Cum ne simțim dacă ne împinge cineva?",
+   "ne poate durea",
+   [
+    "ne bucurăm",
+    "nu simțim nimic"
+   ],
+   "Ne poate durea."
+  ],
+  [
+   "De ce e bine să jucăm doar mingea?",
+   "ca să nu lovim pe nimeni",
+   [
+    "ca să lovim mai mult pe alții",
+    "ca să pierdem jocul mai repede"
+   ],
+   "Siguranța."
+  ],
+  [
+   "Ce face un coechipier când tu protejezi mingea?",
+   "se mișcă să fie liber",
+   [
+    "se așază jos, pe iarbă",
+    "stă lângă adversar, ascuns"
+   ],
+   "Se face liber."
+  ],
+  [
+   "Ce faci dacă nu poți lua mingea corect?",
+   "aștept altă ocazie",
+   [
+    "împing cu putere",
+    "trag de tricou, înapoi"
+   ],
+   "Răbdare."
+  ],
+  [
+   "Ce faci dacă un adversar te-a deposedat corect?",
+   "îl felicit și joc mai departe",
+   [
+    "îl împing când nu se uită",
+    "mă supăr și plec de pe teren"
+   ],
+   "Fair-play."
+  ],
+  [
+   "Ce înseamnă să fii „scut” pentru minge?",
+   "stai în fața mingii",
+   [
+    "lovești adversarul",
+    "fugi de minge"
+   ],
+   "Scutul."
+  ],
+  [
+   "Ce faci dacă adversarul încearcă să treacă pe lângă tine?",
+   "mă mut cu corpul în fața lui",
+   [
+    "îl împing din drum",
+    "îl trag de tricou, înapoi"
+   ],
+   "Corpul în calea lui."
+  ],
+  [
+   "Ce faci cu ochii când protejezi mingea?",
+   "privesc mingea și caut colegi",
+   [
+    "închid ochii și aștept",
+    "privesc doar adversarul, speriat"
+   ],
+   "Mingea și colegii."
+  ],
+  [
+   "Ce faci cu genunchii când protejezi mingea?",
+   "îi îndoi puțin",
+   [
+    "îi țin țepeni, drepți",
+    "îi ridic sus, pe rând"
+   ],
+   "Stabilitate."
+  ],
+  [
+   "Ce face piciorul mai departe de adversar?",
+   "ține mingea",
+   [
+    "lovește adversarul",
+    "stă în aer"
+   ],
+   "Ține mingea."
+  ],
+  [
+   "Ce face piciorul mai aproape de adversar?",
+   "ne ține în echilibru",
+   [
+    "ține mingea lipită",
+    "lovește adversarul peste picior"
+   ],
+   "Echilibrul."
+  ],
+  [
+   "De ce e periculos să sărim pe adversar?",
+   "ne putem lovi",
+   [
+    "e un exercițiu bun",
+    "e voie"
+   ],
+   "Siguranța."
+  ],
+  [
+   "Ce faci dacă adversarul e mai mare decât tine?",
+   "joc corect, cu atenție",
+   [
+    "îl împing tare, cu umărul",
+    "renunț și mă așez"
+   ],
+   "Corect, atent."
+  ],
+  [
+   "Ce faci dacă adversarul e mai mic decât tine?",
+   "am grijă de el",
+   [
+    "îl împing, că e mic",
+    "râd de el cu toții"
+   ],
+   "Grijă."
+  ],
+  [
+   "Ce face profesorul dacă vede un fault?",
+   "oprește jocul și explică",
+   [
+    "aplaudă și continuă",
+    "pleacă și lasă jocul"
+   ],
+   "Explică regula."
+  ],
+  [
+   "Ce faci dacă profesorul spune că ai făcut fault?",
+   "accept și îmi cer scuze",
+   [
+    "mă cert cu el tare",
+    "plec supărat acasă"
+   ],
+   "Acceptăm."
+  ],
+  [
+   "Ce faci după ce ai pierdut mingea?",
+   "încerc s-o recuperez corect",
+   [
+    "mă supăr și stau pe loc",
+    "împing ca s-o iau"
+   ],
+   "Corect."
+  ],
+  [
+   "Ce înseamnă „a recupera” mingea?",
+   "a o lua înapoi",
+   [
+    "a o arunca departe",
+    "a o pierde din nou"
+   ],
+   "A o lua înapoi."
+  ],
+  [
+   "De ce exersăm protejarea în doi?",
+   "unul atacă, celălalt protejează",
+   [
+    "ca să ne certăm mai des",
+    "ca să ne lovim unul pe altul"
+   ],
+   "Pe rând."
+  ],
+  [
+   "Ce face cel care atacă la exercițiu?",
+   "încearcă să ia mingea corect",
+   [
+    "împinge cu ambele mâini",
+    "trage de tricou, tare"
+   ],
+   "Corect."
+  ],
+  [
+   "Ce face cel care protejează la exercițiu?",
+   "stă ca un scut",
+   [
+    "fuge de minge",
+    "aruncă mingea cu mâna"
+   ],
+   "Scutul."
+  ],
+  [
+   "Ce facem după exercițiu?",
+   "schimbăm rolurile",
+   [
+    "plecăm acasă",
+    "ne certăm cine a câștigat"
+   ],
+   "Pe rând."
+  ],
+  [
+   "Ce faci dacă colegul de exercițiu te împinge?",
+   "îi spun frumos să nu împingă",
+   [
+    "îl împing și eu, mai tare",
+    "plâng și nu mai joc"
+   ],
+   "Vorbim frumos."
+  ],
+  [
+   "Ce faci dacă un coleg plânge pentru că a pierdut mingea?",
+   "îl încurajez",
+   [
+    "râd de el",
+    "îi iau iar mingea"
+   ],
+   "Încurajăm."
+  ],
+  [
+   "Ce e mai important: să iei mingea sau să joci corect?",
+   "să joc corect",
+   [
+    "să iau mingea oricum",
+    "să împing"
+   ],
+   "Corect."
+  ],
+  [
+   "Ce faci dacă tu și adversarul atingeți mingea în același timp?",
+   "continuăm corect",
+   [
+    "ne împingem unul pe altul",
+    "ne certăm tare"
+   ],
+   "Continuăm."
+  ],
+  [
+   "Ce face mâna la protejarea mingii?",
+   "stă lângă corp",
+   [
+    "împinge adversarul",
+    "prinde mingea cu degetele"
+   ],
+   "Lângă corp."
+  ],
+  [
+   "De ce lăudăm o deposedare corectă?",
+   "e un gest frumos",
+   [
+    "ca să-l supărăm pe el",
+    "nu o lăudăm niciodată"
+   ],
+   "Lăudăm."
+  ],
+  [
+   "Ce faci după o deposedare reușită?",
+   "dau pasă sau conduc",
+   [
+    "mă laud la toată lumea",
+    "râd de adversar"
+   ],
+   "Jucăm mai departe."
+  ],
+  [
+   "Ce faci dacă te-a lovit cineva din greșeală?",
+   "accept scuzele",
+   [
+    "lovesc și eu înapoi",
+    "plâng tare și plec"
+   ],
+   "Acceptăm scuzele."
+  ],
+  [
+   "Cum se numește când luăm mingea de la adversar?",
+   "deposedare",
+   [
+    "pasă la coleg",
+    "șut la poartă"
+   ],
+   "Deposedarea."
+  ],
+  [
+   "Ce nu folosim niciodată la deposedare?",
+   "mâinile",
+   [
+    "ochii, ca să privim",
+    "piciorul, ca să luăm mingea"
+   ],
+   "Mâinile nu împing și nu trag."
+  ]
+ ],
+ "greu": [
+  [
+   "Pune în ordine: iau mingea cu piciorul, mă apropii de adversar, privesc mingea. Ce e prima dată?",
+   "mă apropii",
+   [
+    "privesc mingea",
+    "iau mingea cu piciorul"
+   ],
+   "Ne apropiem, privim, luăm."
+  ],
+  [
+   "Pune în ordine: iau mingea cu piciorul, mă apropii de adversar, privesc mingea. Ce e ultima dată?",
+   "iau mingea",
+   [
+    "mă apropii de adversar",
+    "privesc mingea"
+   ],
+   "La final luăm mingea."
+  ],
+  [
+   "Pune în ordine: caut un coleg liber, mă pun între adversar și minge, dau pasă. Ce e prima dată?",
+   "mă pun în fața lui",
+   [
+    "caut un coleg liber",
+    "dau pasă"
+   ],
+   "Întâi protejăm."
+  ],
+  [
+   "Care e intrusul: privesc mingea, aștept momentul, împing adversarul?",
+   "împing",
+   [
+    "privesc mingea",
+    "aștept momentul"
+   ],
+   "Împingerea e fault."
+  ],
+  [
+   "Care e intrusul: corpul ca un scut, brațele lângă corp, tras de tricou?",
+   "tras de tricou",
+   [
+    "corpul ca un scut",
+    "brațele lângă corp"
+   ],
+   "Trasul de tricou e fault."
+  ],
+  [
+   "Ce lipsește: nu împing, nu trag de tricou, ...?",
+   "nu lovesc",
+   [
+    "împing ușor",
+    "trag puțin"
+   ],
+   "Nici nu lovim."
+  ],
+  [
+   "Ce e greșit?",
+   "să lovesc piciorul adversarului",
+   [
+    "să privesc mingea atent",
+    "să aștept momentul cel bun"
+   ],
+   "Doar mingea."
+  ],
+  [
+   "Ce e greșit?",
+   "să protejez mingea cu brațele întinse",
+   [
+    "să țin mingea departe de adversar",
+    "să caut un coleg liber"
+   ],
+   "Brațele lângă corp."
+  ],
+  [
+   "Ce e corect?",
+   "iau mingea la momentul bun",
+   [
+    "împing adversarul ca să cadă",
+    "sar pe el din spate"
+   ],
+   "Momentul bun."
+  ],
+  [
+   "Ce e corect la protejare?",
+   "corpul între adversar și minge",
+   [
+    "mingea între mine și adversar",
+    "mingea în mână"
+   ],
+   "Corpul e scutul."
+  ],
+  [
+   "Dan ia mingea, dar lovește și piciorul adversarului. Ce trebuia să facă?",
+   "să atingă doar mingea",
+   [
+    "să lovească mai tare",
+    "să împingă"
+   ],
+   "Doar mingea."
+  ],
+  [
+   "Sara protejează mingea, dar o ține spre adversar. Ce poate schimba?",
+   "s-o țină pe celălalt picior",
+   [
+    "s-o lovească direct în el",
+    "s-o ia în mână și s-o țină"
+   ],
+   "Departe de adversar."
+  ],
+  [
+   "Vlad aleargă și sare pe adversar ca să ia mingea. E corect?",
+   "nu",
+   [
+    "da"
+   ],
+   "E periculos."
+  ],
+  [
+   "Ana așteaptă ca mingea să se depărteze, apoi o ia cu piciorul. E corect?",
+   "da",
+   [
+    "nu"
+   ],
+   "Așa se face corect."
+  ],
+  [
+   "Ce leagă protejarea de pasă?",
+   "protejăm, apoi pasăm",
+   [
+    "nu au nicio legătură",
+    "se fac amândouă cu mâna"
+   ],
+   "Protejăm, căutăm colegul, pasăm."
+  ],
+  [
+   "Ce leagă deposedarea de conducere?",
+   "luăm, apoi conducem",
+   [
+    "nu au nicio legătură",
+    "se fac amândouă cu mâna"
+   ],
+   "Luăm și conducem."
+  ],
+  [
+   "Ce leagă deposedarea de fair-play?",
+   "luăm mingea corect",
+   [
+    "nu au nicio legătură",
+    "trișăm puțin, pe ascuns"
+   ],
+   "Corect."
+  ],
+  [
+   "De ce e faultul periculos?",
+   "ne putem lovi",
+   [
+    "e frumos",
+    "marchează gol"
+   ],
+   "Siguranța."
+  ],
+  [
+   "Ce se întâmplă cu echipa care face multe faulturi?",
+   "jocul se oprește des",
+   [
+    "câștigă mereu toate jocurile",
+    "primește premii de la profesor"
+   ],
+   "Faulturile strică jocul."
+  ],
+  [
+   "Ce faci dacă un coleg din echipa ta face fault?",
+   "îi spun frumos că nu e corect",
+   [
+    "îl aplaud pentru fault",
+    "fac și eu fault, la fel"
+   ],
+   "Fair-play."
+  ],
+  [
+   "Ce faci dacă adversarul face fault și îți e rău?",
+   "anunț profesorul",
+   [
+    "îl lovesc și eu înapoi",
+    "ascund și nu spun nimic"
+   ],
+   "Profesorul ajută."
+  ],
+  [
+   "De ce ne apropiem din față de adversar?",
+   "vedem mingea",
+   [
+    "ca să-l împingem",
+    "ca să-l speriem"
+   ],
+   "Din față vedem mingea."
+  ],
+  [
+   "De ce nu atacăm adversarul din spate?",
+   "îl putem lovi",
+   [
+    "e mult mai ușor așa",
+    "e un gest frumos"
+   ],
+   "Din spate putem lovi."
+  ],
+  [
+   "Ce faci dacă adversarul protejează bine mingea?",
+   "aștept, nu împing",
+   [
+    "îl împing cu umărul",
+    "îl trag de tricou"
+   ],
+   "Răbdare."
+  ],
+  [
+   "Ce faci dacă tu protejezi și adversarul te trage de tricou?",
+   "mă opresc și anunț",
+   [
+    "trag și eu de tricoul lui",
+    "îl lovesc ca să mă lase"
+   ],
+   "Anunțăm."
+  ],
+  [
+   "Ce face un portar dacă mingea e la picioarele unui adversar?",
+   "poate ieși s-o ia, atent",
+   [
+    "îl lovește peste picioare",
+    "îl împinge cu mâinile"
+   ],
+   "Portarul joacă atent."
+  ],
+  [
+   "Ce poziție ai când protejezi mingea?",
+   "aplecat, stabil",
+   [
+    "drept și țeapăn",
+    "culcat pe iarbă"
+   ],
+   "Stabil."
+  ],
+  [
+   "De ce îndoim genunchii la protejare?",
+   "suntem mai stabili",
+   [
+    "ca să cădem mai ușor",
+    "ca să sărim peste adversar"
+   ],
+   "Stabilitate."
+  ],
+  [
+   "Ce faci dacă mingea iese din teren în timp ce o protejezi?",
+   "aștept semnul profesorului",
+   [
+    "o iau cu mâna și o pun la loc",
+    "fug cu ea acasă"
+   ],
+   "Profesorul spune ce facem."
+  ],
+  [
+   "Ce face un coechipier ca să te ajute?",
+   "se face liber pentru pasă",
+   [
+    "stă lângă adversar",
+    "pleacă"
+   ],
+   "Liber."
+  ],
+  [
+   "Ce e mai bine: să ții mingea mult singur sau să dai pasă?",
+   "să dau pasă",
+   [
+    "s-o țin mereu singur",
+    "s-o arunc"
+   ],
+   "Pasa ajută."
+  ],
+  [
+   "Ce faci dacă nu găsești un coleg liber?",
+   "protejez mingea și aștept",
+   [
+    "o arunc cu mâna, departe",
+    "o las și plec"
+   ],
+   "Protejăm."
+  ],
+  [
+   "Ce înseamnă „a juca mingea”?",
+   "atingem doar mingea",
+   [
+    "atingem adversarul",
+    "atingem doar tricoul"
+   ],
+   "Doar mingea."
+  ],
+  [
+   "De ce se oprește jocul la un fault?",
+   "ca nimeni să nu se lovească",
+   [
+    "ca să ne odihnim",
+    "ca să mâncăm"
+   ],
+   "Siguranța."
+  ],
+  [
+   "Ce faci dacă ai luat mingea corect și adversarul se supără?",
+   "îi spun că a fost corect",
+   [
+    "râd de el cu colegii",
+    "îl împing ca să tacă"
+   ],
+   "Explicăm frumos."
+  ],
+  [
+   "Ce face un fotbalist corect după un fault făcut de el?",
+   "își cere scuze",
+   [
+    "fuge să nu-l vadă nimeni",
+    "râde de cel căzut"
+   ],
+   "Scuze."
+  ],
+  [
+   "Ce faci dacă după un fault adversarul îți cere scuze?",
+   "accept scuzele",
+   [
+    "mă supăr mai tare",
+    "îl împing"
+   ],
+   "Acceptăm."
+  ],
+  [
+   "De ce nu ne răzbunăm după un fault?",
+   "e periculos și urât",
+   [
+    "e frumos",
+    "ca să câștigăm"
+   ],
+   "Fair-play."
+  ],
+  [
+   "Ce face un mic fotbalist bun când pierde mingea?",
+   "încearcă s-o recupereze corect",
+   [
+    "împinge ca s-o ia",
+    "plânge și pleacă"
+   ],
+   "Corect."
+  ],
+  [
+   "De ce exersăm deposedarea încet, la început?",
+   "ca să învățăm corect",
+   [
+    "ca să ne plictisim",
+    "ca să ne lovim"
+   ],
+   "Corect."
+  ],
+  [
+   "Ce faci dacă colegul de exercițiu e mai lent?",
+   "joc încet, cu grijă",
+   [
+    "îl împing, că e lent",
+    "râd de el cu toții"
+   ],
+   "Grijă."
+  ],
+  [
+   "Ce face mingea dacă o protejăm bine?",
+   "rămâne la noi",
+   [
+    "ajunge la adversar",
+    "iese din teren"
+   ],
+   "Rămâne la noi."
+  ],
+  [
+   "Ce face corpul dacă adversarul vine din stânga?",
+   "se mută între el și minge",
+   [
+    "se mută în spatele lui",
+    "stă pe loc"
+   ],
+   "Corpul în calea lui."
+  ],
+  [
+   "Ce faci cu mingea dacă adversarul vine din stânga?",
+   "o țin pe piciorul drept",
+   [
+    "o țin pe piciorul stâng",
+    "o las"
+   ],
+   "Departe de el."
+  ],
+  [
+   "Ce faci cu mingea dacă adversarul vine din dreapta?",
+   "o țin pe piciorul stâng",
+   [
+    "o țin pe piciorul drept",
+    "o arunc"
+   ],
+   "Departe de el."
+  ],
+  [
+   "Ce e un gest frumos în joc?",
+   "să ajuți adversarul căzut",
+   [
+    "să-l împingi când nu se uită",
+    "să râzi de el când cade"
+   ],
+   "Fair-play."
+  ],
+  [
+   "Ce face un echipier care vede un coleg protejând mingea?",
+   "se mișcă liber să primească pasă",
+   [
+    "stă pe loc, nemișcat",
+    "pleacă de pe teren"
+   ],
+   "Ajută."
+  ],
+  [
+   "Cine decide dacă a fost fault?",
+   "profesorul",
+   [
+    "cel care a căzut",
+    "publicul"
+   ],
+   "Profesorul."
+  ],
+  [
+   "Ce faci dacă nu ești de acord cu profesorul?",
+   "accept decizia",
+   [
+    "mă cert cu el tare",
+    "plec supărat acasă"
+   ],
+   "Respectăm decizia."
+  ],
+  [
+   "Ce faci dacă ai câștigat mingea și vezi poarta liberă?",
+   "conduc și șutez, la semn",
+   [
+    "o ascund după poartă",
+    "o iau în mână și fug"
+   ],
+   "Jucăm mai departe."
+  ],
+  [
+   "Ce faci înainte să iei mingea, dacă adversarul e chiar lângă poartă?",
+   "mă apropii atent",
+   [
+    "sar pe el din spate",
+    "îl împing cu mâinile"
+   ],
+   "Atent."
+  ],
+  [
+   "De ce e important să nu împingem lângă poartă?",
+   "portarul și ceilalți se pot lovi",
+   [
+    "e voie acolo, oricând",
+    "nu e deloc important"
+   ],
+   "Siguranța."
+  ],
+  [
+   "Ce faci dacă vezi că un coleg e gata să împingă?",
+   "îi spun „Fără împins!”",
+   [
+    "îl aplaud și îl ajut",
+    "împing și eu alături de el"
+   ],
+   "Ne ajutăm să jucăm corect."
+  ]
+ ]
+}

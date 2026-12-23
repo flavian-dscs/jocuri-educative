@@ -33,7 +33,7 @@ function bara(c, st, titlu, inapoi) {
   return h('div', { class: 'f-bara sp-bara' },
     h('button', { class: 'f-btn alb mic', onclick: () => (ceas?.opreste(), inapoi()) }, '←'),
     h('div', { class: 'nume' }, titlu),
-    h('div', { class: 'dreapta' }, ceas?.pill, h('span', { class: 'f-pill sp-bani' }, `🪙 ${st.coins}`)));
+    h('div', { class: 'dreapta' }, ceas?.pill, h('span', { class: 'f-pill sp-bani' }, `💰 ${st.coins}`)));
 }
 
 export async function sporturiEcran(c, unelte) {
@@ -66,7 +66,7 @@ function meniu(c, st, mesaj = null) {
     h('b', {}, x.nume),
     h('small', {}, x.aur ? '🥇 Fluierul de aur' : x.meciuri ? `Record: ${x.record} din ${st.pe_meci}` : x.am_reguli ? 'Gata de meci' : '📋 Întâi regulile')))),
     U.card(
-      h('p', { class: 'sp-mic' }, `🪙 Un meci cu cel mult o greșeală aduce un bănuț; un meci fără greșeli aduce Fluierul de aur și încă un bănuț. Azi: ${st.bani_azi}/${st.bani_pe_zi} bănuți.`),
+      h('p', { class: 'sp-mic' }, `💰 Un meci cu cel mult o greșeală aduce un bănuț; un meci fără greșeli aduce Fluierul de aur și încă un bănuț. Azi: ${st.bani_azi}/${st.bani_pe_zi} bănuți.`),
       st.testare ? h('p', { class: 'sp-mic' }, '🧪 Pe perioada testării, jocul e deschis pentru toți.') : null),
   );
 }
@@ -172,7 +172,7 @@ function final(c, r, x) {
     U.card(
       h('div', { class: 'sp-scor' }, h('span', { class: 'ic' }, g.aur ? '🥇' : g.bune >= g.din - 1 ? '🥈' : '🟨'), h('b', {}, `${g.bune} din ${g.din} decizii bune`)),
       h('ul', { class: 'sp-premii' },
-        g.bani ? h('li', {}, `🪙 +${g.bani} ${g.bani === 1 ? 'bănuț' : 'bănuți'}`) : g.bune >= g.din - 1 ? h('li', {}, '🪙 Azi ai strâns toți bănuții de arbitru. Mâine mai primești!') : null,
+        g.bani ? h('li', {}, `💰 +${g.bani} ${g.bani === 1 ? 'bănuț' : 'bănuți'}`) : g.bune >= g.din - 1 ? h('li', {}, '💰 Azi ai strâns toți bănuții de arbitru. Mâine mai primești!') : null,
         g.aur_nou ? h('li', {}, `🥇 Fluierul de aur la ${x.nume.toLowerCase()}!`) : null),
       h('div', { class: 'f-rand-btn' },
         h('button', { class: 'btn-mare', onclick: () => joacaMeci(c, r, y) }, '🟨 Încă un meci'),

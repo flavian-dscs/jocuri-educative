@@ -8,7 +8,7 @@ aplicația.”
 
 - **Orice modul nou** intră în manual în aceeași versiune în care apare în aplicație.
 - **Orice schimbare** (un buton mutat, un pas nou, un rol nou, o limită schimbată) se trece și în manual, în același commit.
-- Fără asta, manualul nu mai are nicio relevanță. Un test automat (`test/manual.test.js`, de făcut odată cu modulul)
+- Fără asta, manualul nu mai are nicio relevanță. Testul automat `test/manual.test.js`
   verifică:
   - că fiecare pagină din meniu are cel puțin un articol;
   - că articolele nu trimit spre pagini care nu mai există.
@@ -72,6 +72,7 @@ aplicația.”
    - Clasele mele, elevii, codurile
    - Lecțiile animate: alegerea, nivelurile, pe tablă
    - Jocurile la clasă: echipe, pornire, rezultate
+   - Limbile străine: engleză (programă), franceză, germană, spaniolă, italiană (extracurricular)
    - Întrebările: banca, întrebările mele, împărtășirea
    - Steluțele clasei, planul zilei, provocarea zilnică
    - Tema pentru acasă și legătura cu părinții
@@ -84,87 +85,226 @@ aplicația.”
    - Documentele proiectului
    - Raportarea
 5. **Biroul școlii (secretariat, contabilitate, personal de proiect)**: vezi articolele de mai jos
+   - 🗄️ Documentele biroului: încărcarea pe categorii și luni, categoriile proprii (`birou-documente-birou`,
+     `birou-documente-categorii`)
 6. **Pontajul**: vezi articolele de mai jos
-7. **Familia (aplicația de acasă)**
-   - Contul de părinte
-   - Legarea copilului
-   - Timpul de joc
-   - Premium
+   - ✍️ Semnarea pontajului de director și retragerea semnăturii (`birou-pontaj-semnez`)
+7. **Familia (aplicația de acasă)**: capitolul „Aplicația pentru acasă (părinți)”, `art-familie.js` (v128)
+   - Contul de familie și primul copil; PIN-ul părintelui
+   - Timpul pe zi și ora de culcare
+   - Setările copilului (jocul în direct cu prietenii, 🎤 Repetarea la microfon)
+   - Premium; duelul live părinte–copil; prietenii copilului
+   - „🧭 Harta mea”, „📊 Săptămâna”, bănuții, promisiunea, legarea de școală, mesajele
+   - Unde e ajutorul: **📘 Ajutor** în zona părintelui, **📘 Cum încep?** pe ecranul de intrare
 8. **Invită un coleg** și perioada gratuită a școlii
 9. **Contul meu**: date, parolă, notificări
 10. **Ce e nou** (pe versiuni)
 
-## Articole scrise deja (le punem în aplicație când facem modulul)
+## Unde stau articolele (sursa unică)
 
-### Ce pot face conturile de secretariat, contabilitate și personal de proiect? (v127)
-- Contul se face de director din **Profesori și personal → „+ Secretariat, contabilitate, proiect”**. Personalul de proiect
-  (de exemplu, expertul angajat în PRIMII) îl poate face și coordonatorul de proiect.
-- Nu există limită: se pot face oricâte conturi de acest fel și nu ocupă locuri de profesor din licență.
-- Ce văd:
-  - **🗂️ Biroul școlii**: licența, numărul de elevi, clase și profesori, cele mai active clase, personalul cu datele de contact;
-  - **⏱️ Pontaj**;
-  - **📁 Documentele proiectului**.
-- Ce nu văd: clasele, elevii (nici numele lor), jocurile, lecțiile, întrebările, temele, invitațiile.
-- Secretariatul vede emailul și telefonul colegilor; contabilitatea și personalul de proiect, doar numele.
+Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
 
-### Cum îmi trec orele în pontaj? (v127)
-1. Meniu → **⏱️ Pontaj**.
-2. Alegeți ziua, numărul de ore (din sfert în sfert de oră, de ex. 2,5) și scrieți activitatea.
-3. **„+ Adaugă orele”**.
-- Se pot completa ultimele două luni, nu zilele viitoare, cel mult 16 ore pe zi.
-- Un rând greșit se șterge cu 🗑️ (doar rândurile proprii).
-- Cu ‹ › schimbați luna.
+| Fișier | Capitol |
+|---|---|
+| `art-scoala.js` | Primii pași și școala (director, profesori) |
+| `art-clasa.js` | La clasă: lecții, jocuri, unelte |
+| `art-elevi.js` | Elevii: evaluare, teme, ÎR, părinți, fișa elevului |
+| `art-familie.js` | Aplicația pentru acasă (părinți): roluri `['parinte']`, fără pagini din platformă |
+| `art-birou.js` | Biroul școlii: pontaj (și semnarea lui), plata cu ora, ALOP și CFP, bugetul și CAB, plățile OPME, Forexebug, salariile EduSAL, rapoartele, documentele proiectului și ale biroului |
 
-### Cine vede pontajul tuturor și cum îl descarc? (v127)
-- Îl văd: directorul, secretariatul, contabilitatea și, în PRIMII, coordonatorul și responsabilul financiar.
-- Pe pagina Pontaj apare „Pontajul tuturor”, cu totalul de ore și zile pe persoană.
-- Apăsați pe nume pentru detalii.
-- **„⬇️ Export pentru Excel”** descarcă luna (persoana, rolul, ziua, orele, activitatea).
+- Fiecare articol are: `id`, `titlu` (o întrebare), `roluri`, `pagini` (rutele din `public/js/app.js` unde apare la
+  „❔ Cum fac?”), `cuvinte` (sinonime pentru căutare), `pasi` și `note`. Butoanele se scriu **îngroșat**, cu „…”.
+- Aceleași fișiere le citește și Kooli (`server/manual.js`): răspunde din ele și trimite linkul spre articol.
+- **La o pagină nouă sau la un buton schimbat**: se schimbă articolul în același commit. `test/manual.test.js` pică dacă
+  o pagină din meniu nu are articol sau dacă un articol trimite spre o pagină care nu mai există.
+- „Ce e nou” din pagina manualului stă în `public/js/manual/index.js` (`NOUTATI`). Se completează la fiecare publicare,
+  odată cu secțiunea de mai jos.
 
-### Directorul ocupă un loc de profesor în licență? (v127)
-- Nu, dacă doar conduce școala.
-- Da, dacă predă: e învățătorul/dirigintele unei clase sau e trecut ca profesor la o clasă.
-- Pagina „Profesori și personal” arată câte locuri de profesor sunt ocupate din câte permite licența.
+## Ordinea de lucru (stadiul)
 
-### Unde găsesc prezentarea publică a platformei? (v127)
-- Pagina **Despre sKOOLplay** (`/despre`), cu linkul jos pe pagina de intrare.
-- Se poate trimite colegilor sau directorului: spune ce face platforma pentru învățători, școli, PRIMII și familii.
-- Se poate deschide fără cont.
-- Motoarele de căutare găsesc paginile publice prin `robots.txt` și `sitemap.xml`. Aplicația din spatele contului nu se
-  indexează.
-
-### Cum trec orele plătite cu ora? (v127)
-1. Meniu → **🕐 Plata cu ora**.
-2. Alegeți ziua, numărul de ore, clasa, disciplina și motivul. La suplinire, scrieți și numele colegului absent.
-3. **„+ Adaugă orele”**.
-4. La final de lună: **„📤 Trimite luna spre aprobare”**.
-- După trimitere nu mai puteți schimba orele; pentru o corectură, scrieți secretariatului.
-- **„🖨️ Fișa individuală”** se tipărește și se semnează.
-
-### Cum aprob plata cu ora și cum descarc statul? (v127, director, secretariat, contabilitate)
-- Pe pagina **Plata cu ora**, **Centralizatorul școlii** arată fiecare persoană, cu orele pe motive, totalul și starea.
-- Directorul apasă **„✔ Aprobă”**, iar luna se blochează. Tot directorul o poate redeschide cu **„Redeschide”**.
-- Directorul și secretariatul pot trece ore pentru oricine. Aleg persoana din „Treceți orele pentru”.
-- **„+ Cadru didactic asociat”** adaugă o persoană fără cont în platformă (nu ocupă loc în licență).
-- **„⬇️ Statul pentru salarizare”** descarcă un fișier pentru Excel/EduSAL, doar cu lunile aprobate. **„⬇️ Toate orele”**
-  descarcă tot.
-- Sumele nu se calculează aici: tariful și plata se fac în EduSAL.
-
-## Ordinea de lucru propusă
-
-1. Pagina „📘 Manualul aplicației”:
-   - cuprins pe roluri;
-   - căutare (fără diacritice, cu sinonime);
-   - articolele scrise (text + pași);
-   - butonul „❔ Cum fac?” pe pagini.
-2. Kooli în chat folosește manualul ca sursă: răspunsuri + „Arată-mi” (tur ghidat pe pagina potrivită).
-3. Clipurile:
-   - scenarii Playwright pe școala demo, care înregistrează ecranul și mișcarea cursorului;
-   - vocea lui Kooli (ElevenLabs, după creditele disponibile).
-   Se refac automat când se schimbă pagina.
-4. Testul care ține manualul la zi + „Ce e nou” la fiecare publicare.
+1. ✅ **Pagina „📘 Manualul aplicației”** (v128):
+   - în meniu, jos, lângă „Contul meu”; adresa `/manual`;
+   - căutare pe măsură ce se scrie, fără diacritice, cu sinonime („copii” → elevi, „condică” → pontaj, „salarii” → statul
+     pentru salarizare);
+   - capitolele, cu articolele rolului meu primele;
+   - „🆕 Ce e nou”;
+   - căutările fără rezultat se notează (doar textul) și apar în **Platformă → Întrebări din chat**, ca să știm ce lipsește.
+2. ✅ **Butonul „❔ Cum fac?”** din bara de sus, pe fiecare pagină: deschide articolele paginii, cu căutare.
+3. ✅ **Kooli folosește manualul**: cu AI, îl are în ce știe; fără AI, răspunde cu pașii articolului potrivit. Sub răspuns
+   pune linkurile „📘 În manual” spre articole.
+4. ✅ **„👉 Arată-mi”** (v128): la fiecare articol cu pași (în manual, în „❔ Cum fac?” și sub răspunsul lui Kooli).
+   - Deschide pagina articolului (școala din cont, clasa ultimei clase deschise; la elev pornește de unde sunteți).
+   - La fiecare pas caută pe ecran butonul numit în pas (cel scris **îngroșat** sau între „ghilimele”) și îl luminează;
+     omul apasă chiar butonul, iar turul trece singur la pasul următor. „Mai departe →”, „← Înapoi”, „Închide” / Esc.
+   - Nu blochează pagina. Butoanele se caută după text, deci articolele nu au nevoie de nimic în plus; un pas care
+     numește greșit un buton se vede la verificarea automată (turul pe toate articolele, pe școala demo).
+   - Codul: `public/js/arata-mi.js` și `public/js/arata-mi-etichete.mjs` (testul `test/arata-mi.test.js`).
+   - ✅ **Ghidul de pornire** folosește același mecanism (`pornesteTur` din `arata-mi.js`; pașii în `public/js/ghid.js`):
+     la profesor trece prin jocuri, lecțiile animate (deschise peste pagină), Ce facem azi, cărți, steluțe, unelte,
+     teme și raport; la director fără clasă, prin profesori, clase, Raportul ÎR și Biroul școlii.
+5. ✅ **Clipurile, cu subtitrare** (v128) · ⏳ **vocea lui Kooli** (după credite):
+   - ✅ `scripts/clipuri-manual.mjs` pornește un server de test cu școala demo (bază temporară), intră cu rolul articolului
+     (învățătoarea clasei a II-a A sau directorul) și înregistrează cu Playwright pașii articolului: lumina „👉 Arată-mi”
+     pe buton, un cursor care se mută la el și îl apasă (sau scrie în câmp, alege din listă) și textul pasului jos pe
+     ecran (sus, când butonul e jos). 1280×720, webm VP9 la 12 cadre/s, fără sunet, fără pauze la început.
+   - ✅ Comenzi: `node scripts/clipuri-manual.mjs <id>...`, `toate`, `verifica` (ce clipuri sunt vechi: amprenta pașilor din
+     `public/manual/clipuri/index.json` nu mai e cea a articolului), `schimbate` (le reface doar pe cele vechi sau lipsă).
+     Lista articolelor cu clip și ce se apasă la fiecare pas: `CLIPURI` din script. Durează ~1 minut pe clip (câte 2 deodată).
+   - ✅ 71 de clipuri (26,5 MB, 0,2–0,8 MB fiecare; limita din test: 40 MB):
+     - profesor: pagina clasei, lecția animată, jocul la tablă (ce exersăm, echipele, 1 la 1, absenții la jocurile cu toată
+       clasa), „Ce facem azi” și planul pe tablă, elev nou și lista de elevi, raportul și tabelul pentru proiecte, steluțele și
+       ținta, mascota, roata, cronometrul, grupele, cărțile de citit și Kooli Fulger, temele și rezultatele lor, biletul de
+       ieșire, fișa de lucru, recapitularea („Am predat azi”), provocarea zilei și lecțiile ei, diplomele, harta clasei, fișele
+       pentru ședință, raportul și linkul pentru părinți, pagina elevului (modificare, scoatere), testul de unitate, jocurile
+       (pornire, favorite), întrebările proprii, contul meu și parola, plata cu ora, invitarea unui coleg;
+     - director: profesor nou, cont pentru secretariat/contabilitate, rolul și parola colegilor, clasă nouă, modificarea clasei
+       și profesorii la clasă, locurile și codul de licență, elevii, setările școlii, aprobarea plății cu ora;
+     - biroul școlii (contabilitatea și secretariatul demo): ALOP de la propunere la plată, bugetul și CAB, loturile OPME,
+       Forexebug, variabilele EduSAL, rapoartele pe luni;
+     - părinți (familia demo, clasa a II-a): contul nou și primul copil, PIN-ul, timpul pe zi, jocul cu prietenii și
+       microfonul, Premium, duelul live, prietenii, „Harta mea”, săptămâna copilului, ajutorul.
+     - Fără clip deocamdată: articolele care au nevoie de date pe care școala demo nu le are încă (Harta greșelilor,
+       calificativele, „Ce le e greu”), pontajul și documentele biroului (ecrane schimbate acum), semaforul (microfonul).
+     - Pașii care ar trimite e-mailuri, ar șterge date, ar schimba parole sau ar descărca/tipări doar se luminează
+       (`nuApasa`). `--poze <dosar>` salvează câte o captură pe pas, ca să se verifice clipul fără să fie privit.
+   - ✅ „▶️ Vezi clipul” în manual și în „❔ Cum fac?” (doar la articolele cu clip): player cu controale, nu pornește singur,
+     pașii scriși dedesubt (un clic sare la pas), se închide cu ✕ sau Esc (fereastra „Cum fac?” rămâne). Codul:
+     `public/js/views/clip-manual.js`, `public/js/manual/clipuri.mjs`. Testul: `test/clipuri-manual.test.js` (fișierele
+     există, articolele există, mărimea; un clip vechi nu pică testul, îl arată `verifica`).
+   - ✅ Clipurile nu intră în cache-ul de la instalare și nici în „Pregătește pentru fără internet”: se descarcă doar la
+     apăsare. `/manual` rămâne pagina aplicației (dosarul `public/manual/` ține doar clipurile).
+   - ⏳ Vocea lui Kooli: locul e pregătit. `node scripts/voci-texte.mjs colecteaza clipuri <iesire.json>` dă textele pașilor;
+     după ce mp3-urile sunt puse în `public/audio/kooli/texte/M/`, câmpul „voce” al clipului din `index.json` devine „M”, iar
+     playerul citește fiecare pas când clipul ajunge la el.
+   - ✅ Refacerea automată (v128): `.github/workflows/clipuri-manual.yml`, la fiecare PR spre `platforma` (adică înainte de
+     publicare) și la cerere (Actions → „Clipurile manualului” → Run workflow). Rulează `verifica`; dacă e ceva vechi sau lipsă,
+     instalează Chromium (Playwright) și ffmpeg, rulează `schimbate`, verifică clipurile cu `test/clipuri-manual.test.js` și pune
+     clipurile noi pe ramura PR-ului, în commitul „Manual: clipurile refăcute automat”. Fără buclă: commitul făcut de GitHub
+     Actions nu pornește alte rulări, iar dacă ultimul commit e chiar acesta, rularea se oprește. PR-urile din fork-uri sunt
+     sărite. Local rămâne la fel: `verifica`, apoi `schimbate`.
+   - ✅ Pentru părinți (v128): în aplicația de acasă, **📘 Ajutor** (zona părintelui) și **📘 Cum încep?** (ecranul de intrare)
+     deschid capitolul „Aplicația pentru acasă (părinți)”, cu căutare, pașii scriși și „▶️ Vezi clipul” (`public/js/ajutor-familie.js`).
+     În manualul școlii, la articolele pentru părinți nu apare „👉 Arată-mi” (paginile sunt în aplicația de acasă), ci
+     „🏠 Aplicația pentru acasă”.
 
 ## Ce e nou
+
+### v128 (încă nepublicată)
+- **👷 De-a meseriile: 25 de meserii și 50 de niveluri (acasă)**. Meserii noi: 🦷 dentist, 📚 bibliotecar, 🌲 pădurar,
+  ⚓ marinar, 🎭 actor, fiecare cu uniforma și insigna ei. Fiecare meserie are acum 50 de niveluri, în 5 trepte de câte 10
+  (🧰 de bază, 🥉 bronz, 🥈 argint, 🥇 aur, 💎 diamant); la fiecare treaptă, o abilitate nouă (socoteli în doi pași, ochi de
+  expert, grupe și împărțeli, detectivul meseriei), iar nivelurile 10, 20… sunt „🏆 Tura mare”. Până la 12 sarcini pe tură,
+  numere în programa clasei, cronometrul nu scade sub 20 s. Insigne la 5, 10, 20, 30, 40, 50. Nivelurile 1–10 au rămas la
+  fel, cu stelele copiilor. Alegerea nivelului: file pe trepte.
+- **💰 O singură monedă acasă: bănuții** (decizia lui Flavian, 23 dec. 2026). Orice răspuns bun aduce bănuți, cu limită pe
+  zi în fiecare joc; cu ei se cumpără orice, din orice joc. Bătălia Culorilor: cristalele au devenit bănuți (1 la 1,
+  `mutaCristale` la pornire), Laboratorul dă 1 bănuț la fiecare răspuns bun, cel mult 10 pe zi; armele, abilitățile și
+  costumele costă bănuți. Magazinul meu: leii rămân doar la casă (socoteala restului); clientul servit perfect aduce
+  1 bănuț (cel mult 10 pe zi); produsele (3–25), decorul (2–12) și magazinele noi (Fructăria 40, Jucăriile 75) costă
+  bănuți; leii strânși au trecut în bănuți, 20 de lei = 1 bănuț, rotunjit în sus (`mutaLei`). Cufărul: cheile nu se
+  mai cheltuie; la fiecare 3 chei strânse se mai alege un joc (`de_ales`, `urmatorul_la`). Animăluțul: gustări cu
+  bănuți (🍎 2, 🥕 3, 🍪 5, 🧁 8 bănuți; 10–40 de puncte de creștere), cel mult 3 pe zi. Grădina: o sămânță costă
+  1 bănuț, prima din zi e în dar. 💰 peste tot în loc de 🪙. Articol nou: `elevi-banuti-acasa`.
+- **🌐 Jocul în direct cu prietenii** (acasă): părintele îl poate opri din ⚙️ Setări; jocurile pe rând și cu familia rămân.
+- **🇪🇸🇮🇹 Lecții animate în spaniolă și italiană** (clasa I, cu Feni): salutul și culorile, ca la franceză și germană.
+- **⚔️ Duel live părinte–copil (acasă)**: fiecare pe telefonul lui, în același cont de familie. Părintele: zona părintelui →
+  „⚔️ Provoacă-l pe … la duel” → domeniul; copilul primește invitația oriunde e în aplicație. Copilul: „Cu familia” →
+  Mama / Tata / Bunica / Bunicul → „📱 Pe telefoane diferite (live)”; invitația apare pe celelalte telefoane ale familiei,
+  iar părintele joacă fără PIN. Telefonul părintelui e recunoscut după tokenul duelului. Întrebări de la clasa copilului,
+  ca la duelul live cu prietenul; nu intră în scorurile și insignele dintre prieteni (ghidul lui Kooli: `server/date/asistent.md`).
+- **📘 Manualul aplicației** în platformă: articole pas cu pas pentru toate paginile, cu căutare (și fără diacritice).
+- **„❔ Cum fac?”** sus, pe fiecare pagină: articolele paginii pe care sunteți.
+- **Kooli** răspunde din manual și pune linkurile spre articole.
+- **👉 Arată-mi**: la fiecare articol, aplicația deschide pagina potrivită și luminează, pas cu pas, butonul de apăsat.
+- **▶️ Vezi clipul**: 71 de articole au un clip scurt, făcut automat pe școala demo (și pe familia demo): butonul luminat,
+  cursorul care îl apasă și textul pasului jos. Din manual și din „❔ Cum fac?”; nu pornește singur și se descarcă doar la
+  apăsare. Vocea lui Kooli vine după credite.
+- **Clipurile se refac singure înainte de publicare**: la fiecare PR spre `platforma`, GitHub Actions
+  (`.github/workflows/clipuri-manual.yml`) reface clipurile ale căror pași s-au schimbat și le pune pe ramura PR-ului.
+- **🏠 Ajutorul pentru părinți**: capitol nou în manual, „Aplicația pentru acasă (părinți)” (14 articole, `art-familie.js`), și
+  butoanele **📘 Ajutor** (zona părintelui) și **📘 Cum încep?** (ecranul de intrare) în aplicația de acasă, cu căutare și clipuri.
+- **Profesorii clasei**: la „+ Profesor”, lista are doar profesorii și directorul (contabilitatea și secretariatul nu mai
+  apar, oricum nu puteau fi adăugați).
+- **🧭 Ghidul de pornire, refăcut**: pentru profesor, un tur prin ce contează la clasă: deschide un joc (Quiz Arena), arată o
+  lecție animată chiar peste pagină, apoi planul zilei, cărțile, steluțele și mascota, uneltele, temele și raportul.
+- **🐣 Mascota clasei**: „✏️ Schimbă mascota” (alt animăluț sau alt nume, cu același progres).
+- **Teme pentru acasă la clasa pregătitoare**: se aleg lecțiile CP (și la biletul de ieșire și la fișele de lucru).
+- **Povești de noapte bună (acasă)**: cele 8 povești cu dragoni au desenul dragonului (pe raft, la „Noapte bună” și pe
+  paginile unde apare, în locul emoji-ului) și câte 8 sunete blânde: la fiecare atingere se aude altul.
+- **🏛️ Muzeul meu, sala dinozaurilor (acasă)**: fiecare dintre cele 40 de specii are sunetul ei („🦖 Cum se auzea?” sau
+  atingerea pozei), făcut după ce știu cercetătorii (cu gura închisă, ca păsările și crocodilii), fără răgete de film.
+  Toate cele 40 de specii au acum ilustrația lor, realistă (în sală, pe fișă, în „Duelul uriașilor”, „Cine e mai mare?”
+  și „Cine ar avea avantajul?”), în locul emoji-ului.
+- **🏛️ Muzeul meu, celelalte 7 săli (acasă)**: 37 dintre cele 84 de exponate scot un sunet adevărat („🔉 Cum se aude?”
+  sau atingerea pozei): animalele (zimbrul, lupul, balena…), satul (fântâna cu cumpănă, moara, colindul), invențiile
+  (tiparul, telefonul vechi, avionul din 1903), peștera, vulcanii noroioși, grâul, Apollo 11. Cele care nu scot sunet
+  (o piatră, o statuetă) nu au butonul. Promptul pentru pozele sălilor: `docs/prompt-muzeu-sali.md`.
+  Toate cele 84 de exponate au acum ilustrația lor (în sală, pe fișă și în „Cine sunt eu?”), în locul emoji-ului:
+  640×640 px, webp, ~79 KB fiecare (originalele aveau 1,9 MB).
+- **Kooli cu poza lui peste tot**: în jocurile copilăriei jucate acasă „cu Kooli” (etichete, mesaje, „Joci cu Kooli”), la
+  poveștile citite și în asistent apare poza lui Kooli, nu 🤖. O imagine care nu se încarcă (fără internet) nu mai arată „X”:
+  pozele personajelor trec pe rezerva lor (în final poza lui Kooli, păstrată și offline), celelalte se ascund. Testul
+  `test/imagini.test.js` pică dacă o cale de imagine trimite la un fișier lipsă sau dacă 🤖 apare lângă Kooli.
+- **📱 Butonul „Înapoi” pe Android (aplicația pentru familii)**: închide fereastra deschisă, apoi duce la ecranul de
+  dinainte; pe primul ecran trimite aplicația în fundal, nu o închide.
+- **⚽ Opționalele de sport (lecții animate)**: Ora de fotbal (CP–IV), Minibaschet și Minihandbal (III–IV), Viitorii
+  olimpioni (IV): 127 de lecții după programele opționalelor (reguli, mișcarea explicată, siguranță, fair-play), cu bănci de
+  întrebări pe trei niveluri. Se aleg ca orice lecție opțională, din lista lecțiilor clasei.
+- **Fișele pentru ședință**: mesajul și observațiile se salvează în cont și se văd de pe orice calculator; observațiile
+  unui copil apar și pe fișele tipărite pentru toată clasa.
+- **🧾 ALOP și CFP**: cheltuielile, de la propunere la plată, cu viza CFP, aprobarea directorului, registrul vizelor și
+  execuția pe articole bugetare. În școala demo: 10 dosare inventate, în toate stările (3 pe proiectul PRIMII).
+  Fiecare dosar se poate lega de un proiect (câmpul „Proiectul” la propunere sau „🎯 Proiectul” în fișa dosarului).
+- **📊 Rapoarte** (Biroul școlii, pagina `/scoala/:id/rapoarte`): rapoarte interne de lucru pentru contabilitate, doar din
+  ce e trecut în platformă, pe o lună sau pe un interval (cel mult 24 de luni). **Pe luni**: ALOP pe faze (propuneri,
+  angajamente aprobate, lichidări, ordonanțări aprobate, plăți, după data pasului), sumele pe surse și articole bugetare
+  cu indicatorul din CAB și angajamentele fără cod, loturile OPME, orele PCO (aprobate / neaprobate), pontajul pe
+  persoane, variabilele EduSAL și totalurile statului primit. **Pe proiect** (PRIMII): cheltuielile legate de proiect
+  (angajat, ordonanțat, plătit, rămas, pe articole și pe luni), pontajul echipei de proiect, documentele pe categorii.
+  „⬇️ Pentru Excel” (CSV cu `;` și BOM) și „🖨️ Tipărește”; pe raport scrie „Raport intern de lucru; nu înlocuiește
+  raportările oficiale (Forexebug, EduSAL).” Drepturile sunt cele ale paginilor de unde vin datele (coordonatorul și
+  responsabilul financiar PRIMII văd doar pontajul și documentele, din „⏱️ Pontaj” → „📊 Raportul proiectului”).
+  Articole noi: `birou-rapoarte-luni`, `birou-rapoarte-proiect`.
+- **🗄️ Documentele biroului** (pagina `/scoala/:id/documente-birou`, în meniu pentru director, secretariat și
+  contabilitate): documentele școlii pe categorii (State de plată, Contracte, Decizii, Adrese și corespondență, Altele,
+  plus categoriile proprii adăugate de director sau secretariat) și pe luna la care se referă. Filtru pe categorie și
+  lună, descărcare, cine a încărcat și când. Aceleași reguli ca la documentele proiectului: PDF, Word sau Excel, până la
+  15 MB, verificate după semnătura fișierului, 300 MB pe școală. Fiecare își șterge documentele; directorul, pe toate.
+  Le văd toți cei din birou (directorul, secretariatul, contabilitatea); profesorii și personalul de proiect nu.
+  Articole noi: `birou-documente-birou`, `birou-documente-categorii`.
+- **✍️ Semnarea pontajului** (⏱️ Pontaj → „Pontajul tuturor”): directorul semnează luna unei persoane („✍️ Semnează
+  pontajul”) sau a tuturor celor nesemnați („✍️ Semnează pontajul tuturor”). Se păstrează orele semnate și amprenta lor
+  (SHA-256); starea pe persoană: nesemnat / semnat de … la … / „⚠️ Modificat după semnare” („✍️ Semnează din nou”).
+  Luna semnată e blocată pentru persoană (nu se adaugă și nu se șterg ore) până la „↩️ Retrage semnătura” (cu motiv
+  opțional, în Jurnal). Starea apare în exportul CSV al pontajului și în 📊 Rapoarte → Pe luni. Semnătură internă, în
+  platformă, nu semnătură electronică calificată (scris pe pagină). Articol nou: `birou-pontaj-semnez`.
+- **📑 Bugetul și CAB**: creditele aprobate pe sursă și articol, cu istoricul modificărilor; disponibilul (credite −
+  angajat − în curs de angajare); viza CFP pe angajament nu trece peste credite; codul și indicatorul angajamentului
+  din CAB pe fiecare dosar (amintite la plată); lista „De făcut în CAB” (angajamente fără cod, recepții neînregistrate,
+  plăți fără cod); descărcare CSV ca tabel de lucru. Articole noi în manual: `birou-cab-buget`, `birou-cab-coduri`.
+- **💸 Plăți (OPME)**: ordonanțările aprobate se pun în loturi de plăți (o sursă de finanțare = un cont plătitor),
+  verificate înainte de Forexebug: IBAN și CUI cu cifrele de control, contul școlii la Trezorerie, suma, codul din CAB.
+  Lotul: pregătit → trimis în Forexebug (cu numărul) → plătit (dosarele ALOP trec la „Plătit”, cu OP-ul completat).
+  Borderou de tipărit și CSV ca tabel de lucru (nu fișierul OPME). Articol nou: `birou-opme-lot`.
+- **📅 Forexebug**: calendarul raportărilor pe an. Formularele le trece contabilul (cod, lunar / trimestrial / anual,
+  ziua termenului); lista „obișnuită” se adaugă la cerere, marcată „de verificat”. Termenul trece de pe weekend și
+  de pe sărbătorile legale pe următoarea zi lucrătoare. Pentru fiecare perioadă: depus / validat / respins (cu numărul și motivul); alerte pentru întârzieri și
+  termenele din următoarele 5 zile. Reconcilierea: plățile din ALOP pe lună, sursă și articol, lângă sumele
+  raportate, cu diferențele în roșu. Articole noi: `birou-forexebug-calendar`, `birou-forexebug-reconciliere`.
+- **💶 Salarii (EduSAL)**: variabilele lunii pe persoane (concediu de odihnă, medical, fără plată, absențe, modificări de
+  spor și de încadrare; orele PCO aprobate apar singure). Luna: în lucru → trimisă contabilității → preluată în EduSAL
+  (blocată; se poate redeschide). Statul primit din EduSAL se lipește ca tabel (Nume; Brut; Net; Ore PCO; Zile CO;
+  Zile CM) și se verifică: nepotriviri cu variabilele, nume negăsite, persoane lipsă, brut schimbat cu peste 15% fără
+  motiv. Din statul verificat, dosarul ALOP pentru salarii. Articole noi: `birou-salarii-variabile`, `birou-salarii-stat`.
+- **🇪🇸 Limba spaniolă și 🇮🇹 limba italiană** (extracurricular, ca franceza și germana): aceleași 8 teme la clasele I–IV
+  (salutul, culorile, numerele, animalele, familia, corpul, mâncarea, școala), în lecții, în jocuri și acasă; substantivele
+  cu articol (spaniola din Spania, italiana standard), plus întrebarea despre articol. Vocile înregistrate es/it vin
+  odată cu creditele de voce. Articol nou: `clasa-limbi-straine`.
+- **🎤 Repetă după mine (acasă)**: la lecțiile de limbi străine, după răspuns, „🎤 Spune și tu”: copilul repetă cuvântul,
+  aplicația spune „Bravo!” sau „Aproape! Mai încearcă” (cel mult 3 încercări, fără penalizare). Vocea copilului e
+  recunoscută doar pe dispozitiv (Web Speech API cu `processLocally`), nu se înregistrează, nu se salvează și nu se
+  trimite nicăieri; unde dispozitivul nu poate asculta local, butonul nu apare. Părintele îl oprește din ⚙️ Setări
+  („🎤 Repetarea la microfon”, pornit implicit). Articol nou: `elevi-repeta-microfon`.
 
 ### v127 (publicată pe 23 decembrie 2026)
 - **Conturi pentru secretariat, contabilitate și personal de proiect**:

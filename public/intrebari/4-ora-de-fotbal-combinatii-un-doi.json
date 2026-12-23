@@ -1,0 +1,1424 @@
+{
+ "id": "4-ora-de-fotbal-combinatii-un-doi",
+ "titlu": "Un-doi și combinațiile între doi-trei jucători, încheiate cu șut la poartă",
+ "clasa": 4,
+ "materie": "ora-de-fotbal",
+ "usor": [
+  [
+   "Ce înseamnă să te demarchezi?",
+   "să te miști ca să fii liber",
+   [
+    "să stai lipit de adversarul tău tot meciul",
+    "să ieși de pe teren",
+    "să te așezi"
+   ]
+  ],
+  [
+   "Ce strigi când ești liber și vrei mingea?",
+   "Sunt liber!",
+   [
+    "Fault, arbitre, fault!",
+    "Gata!",
+    "Pleacă!"
+   ]
+  ],
+  [
+   "Ce înseamnă depășirea adversarului?",
+   "să treci de el cu mingea",
+   [
+    "să stai în fața lui și să aștepți",
+    "să-l împingi",
+    "să-i dai mingea"
+   ]
+  ],
+  [
+   "La un-doi, câte pase sunt?",
+   "două",
+   [
+    "zece pase lungi",
+    "una singură",
+    "niciuna"
+   ]
+  ],
+  [
+   "La un-doi, colegul care dă mingea înapoi joacă precum un...",
+   "perete",
+   [
+    "portar care prinde mingea",
+    "arbitru",
+    "spectator"
+   ]
+  ],
+  [
+   "Cum dă colegul mingea înapoi la un-doi?",
+   "dintr-o atingere",
+   [
+    "după ce o oprește și o ține mult",
+    "cu mâna",
+    "cu capul, din săritură"
+   ]
+  ],
+  [
+   "Ce face A după ce a dat prima pasă la un-doi?",
+   "aleargă pe lângă adversar",
+   [
+    "se oprește și se uită la minge",
+    "se așază",
+    "se întoarce în poartă"
+   ]
+  ],
+  [
+   "Unde primește A mingea înapoi la un-doi?",
+   "în spatele adversarului",
+   [
+    "în fața adversarului, chiar lângă el",
+    "în tribună",
+    "în poarta proprie"
+   ]
+  ],
+  [
+   "Câți jucători fac un-doi?",
+   "doi",
+   [
+    "cinci",
+    "zece",
+    "unul"
+   ]
+  ],
+  [
+   "Trei jucători care își pasează mingea formează un...",
+   "triunghi",
+   [
+    "cerc mare",
+    "pătrat",
+    "zid"
+   ]
+  ],
+  [
+   "Ce faci după ce ai pasat mingea?",
+   "mă mișc din nou",
+   [
+    "stau pe loc și mă uit",
+    "mă așez",
+    "ies din teren"
+   ]
+  ],
+  [
+   "Cu ce se încheie, de obicei, o combinație?",
+   "cu un șut la poartă",
+   [
+    "cu o pauză lungă de odihnă",
+    "cu un aut",
+    "cu un henț"
+   ]
+  ],
+  [
+   "Cu ce parte a piciorului șutăm puternic la poartă?",
+   "cu șiretul plin",
+   [
+    "cu genunchiul, ridicat",
+    "cu călcâiul",
+    "cu palma"
+   ]
+  ],
+  [
+   "Cu ce parte a piciorului șutăm precis la poartă?",
+   "cu latul",
+   [
+    "cu vârful, foarte tare",
+    "cu genunchiul",
+    "cu călcâiul"
+   ]
+  ],
+  [
+   "Câte jaloane sunt la proba de conducere?",
+   "5",
+   [
+    "2",
+    "10",
+    "20"
+   ]
+  ],
+  [
+   "Ce faci la proba, după ce treci de jaloane?",
+   "pasez unui coechipier",
+   [
+    "șutez direct în tribună",
+    "mă opresc și stau",
+    "mă așez"
+   ]
+  ],
+  [
+   "Ce face coechipierul după ce primește pasa la probă?",
+   "ți-o dă înapoi",
+   [
+    "o ține pentru el",
+    "o aruncă afară",
+    "o prinde cu mâna"
+   ]
+  ],
+  [
+   "Cum se termină proba de evaluare?",
+   "cu șut la poartă din deplasare",
+   [
+    "cu o săritură în lungime",
+    "cu o pauză",
+    "cu o aruncare"
+   ]
+  ],
+  [
+   "Cum conducem mingea printre jaloane?",
+   "cu atingeri mici",
+   [
+    "cu lovituri foarte tari",
+    "cu mâna",
+    "cu capul"
+   ]
+  ],
+  [
+   "Unde stă mingea când o conducem printre jaloane?",
+   "aproape de picior",
+   [
+    "departe, la cinci metri în față",
+    "în aer",
+    "în mâini"
+   ]
+  ],
+  [
+   "Când ridicăm privirea la probă?",
+   "după ultimul jalon",
+   [
+    "niciodată",
+    "doar la start",
+    "doar după șut"
+   ]
+  ],
+  [
+   "Ce face un jucător care se demarchează?",
+   "caută spațiul liber",
+   [
+    "stă ascuns după adversar",
+    "iese din teren",
+    "se oprește"
+   ]
+  ],
+  [
+   "Un-doi ne ajută să trecem de adversar.",
+   "adevărat",
+   [
+    "fals"
+   ]
+  ],
+  [
+   "Demarcajul se face fără minge.",
+   "adevărat",
+   [
+    "fals"
+   ]
+  ],
+  [
+   "La un-doi, prima pasă se numește...",
+   "unu",
+   [
+    "doi",
+    "trei",
+    "zece"
+   ]
+  ],
+  [
+   "La un-doi, pasa înapoi se numește...",
+   "doi",
+   [
+    "unu",
+    "trei",
+    "zero"
+   ]
+  ],
+  [
+   "Ce privim înainte de șut?",
+   "poarta",
+   [
+    "tribuna",
+    "cerul",
+    "ghetele"
+   ]
+  ],
+  [
+   "Cine poate face un-doi?",
+   "oricare doi coechipieri",
+   [
+    "doar portarul și arbitrul",
+    "doar spectatorii",
+    "nimeni"
+   ]
+  ],
+  [
+   "Ce face echipa care pasează mult și se mișcă?",
+   "trece mai ușor de adversari",
+   [
+    "pierde mingea mereu",
+    "obosește degeaba",
+    "primește cartonaș"
+   ]
+  ],
+  [
+   "Ce faci dacă un coleg te strigă: Sunt liber!?",
+   "îi pasez dacă pot",
+   [
+    "îl ignor și conduc singur",
+    "mă opresc",
+    "mă supăr"
+   ]
+  ],
+  [
+   "Ce faci dacă ai pierdut mingea la jaloane?",
+   "o recuperez și continui",
+   [
+    "plec acasă supărat",
+    "o las",
+    "plâng"
+   ]
+  ],
+  [
+   "Demarcajul înseamnă să scapi de cel care te marchează.",
+   "adevărat",
+   [
+    "fals"
+   ]
+  ],
+  [
+   "Ce faci cu mâna când ești liber?",
+   "o ridic",
+   [
+    "o ascund la spate",
+    "o pun în buzunar",
+    "o țin pe minge"
+   ]
+  ],
+  [
+   "Unde fugi ca să te demarchezi?",
+   "în spațiul liber",
+   [
+    "lângă adversarul tău",
+    "în tribună",
+    "lângă poarta ta"
+   ]
+  ],
+  [
+   "La un-doi, ce face adversarul păcălit?",
+   "se uită după minge",
+   [
+    "ne dă mingea",
+    "iese din teren",
+    "fluieră"
+   ]
+  ],
+  [
+   "La combinațiile în trei, purtătorul are mereu...",
+   "doi colegi cărora le poate pasa",
+   [
+    "niciun coleg aproape de el",
+    "un singur adversar",
+    "o singură minge în plus"
+   ]
+  ],
+  [
+   "Ce faci după ce ai pasat în triunghi?",
+   "mă mișc, ca să fiu iar liber",
+   [
+    "mă opresc și mă odihnesc",
+    "plec de pe teren",
+    "mă așez"
+   ]
+  ],
+  [
+   "Ce urmează după reprimirea mingii la probă?",
+   "șutul la poartă",
+   [
+    "o nouă conducere printre jaloane",
+    "o pauză",
+    "o pasă înapoi la portar"
+   ]
+  ],
+  [
+   "Șutul de la probă se face din...",
+   "deplasare",
+   [
+    "poziția culcat",
+    "șezând",
+    "stând nemișcat, mereu"
+   ]
+  ],
+  [
+   "Ce înseamnă să reprimești mingea?",
+   "s-o primești înapoi de la coleg",
+   [
+    "s-o pierzi pentru totdeauna",
+    "s-o prinzi cu mâna",
+    "s-o arunci"
+   ]
+  ],
+  [
+   "Combinațiile se fac între doi-trei jucători.",
+   "adevărat",
+   [
+    "fals"
+   ]
+  ],
+  [
+   "Ce faci dacă colegul tău nu e liber?",
+   "caut alt coleg sau conduc mingea",
+   [
+    "îi pasez oricum, chiar dacă e marcat",
+    "mă opresc",
+    "arunc mingea"
+   ]
+  ],
+  [
+   "Ce face un coleg bun când tu ai mingea?",
+   "se demarchează",
+   [
+    "se ascunde după adversar",
+    "se așază",
+    "pleacă"
+   ]
+  ],
+  [
+   "Pasa de la un-doi se dă de obicei pe...",
+   "sol",
+   [
+    "sus, prin aer, cât mai tare",
+    "tribună",
+    "bară"
+   ]
+  ],
+  [
+   "Ce face portarul advers când vii la șut?",
+   "încearcă să apere",
+   [
+    "te felicită și se dă la o parte",
+    "iese din teren",
+    "doarme"
+   ]
+  ],
+  [
+   "Ce faci dacă ai marcat un gol?",
+   "mă bucur cu colegii",
+   [
+    "râd de portarul advers",
+    "mă cert",
+    "plec acasă"
+   ]
+  ],
+  [
+   "Ce faci dacă ai ratat șutul?",
+   "încerc din nou data viitoare",
+   [
+    "dau vina pe colegi",
+    "mă supăr",
+    "plâng"
+   ]
+  ],
+  [
+   "De ce ne mișcăm după pasă?",
+   "ca să fim iar liberi",
+   [
+    "ca să obosim mai repede",
+    "ca să ne vadă profesorul",
+    "nu ne mișcăm"
+   ]
+  ],
+  [
+   "Cine aleargă în spatele adversarului la un-doi?",
+   "cel care a dat prima pasă",
+   [
+    "cel care a dat pasa doi",
+    "adversarul",
+    "arbitrul"
+   ]
+  ],
+  [
+   "Ce se numește jocul în care colegii își pasează mingea în triunghi?",
+   "combinație",
+   [
+    "fentă",
+    "dublaj",
+    "henț"
+   ]
+  ],
+  [
+   "Ce faci înainte de un-doi?",
+   "mă uit unde e colegul",
+   [
+    "închid ochii și pasez",
+    "mă întorc",
+    "mă opresc"
+   ]
+  ],
+  [
+   "Ce faci dacă adversarul te urmărește mereu?",
+   "mă mișc și schimb direcția",
+   [
+    "stau lângă el",
+    "îl împing",
+    "îl țin"
+   ]
+  ]
+ ],
+ "normal": [
+  [
+   "De ce e important demarcajul?",
+   "colegul cu mingea are cui să paseze",
+   [
+    "ca să alergăm mult și să ne obosim degeaba",
+    "ca să ne ascundem",
+    "nu e important"
+   ]
+  ],
+  [
+   "Cum te demarchezi?",
+   "schimb direcția și ies în spațiul liber",
+   [
+    "alerg mereu în linie dreaptă, lângă adversar",
+    "mă așez pe teren",
+    "mă ascund după poartă"
+   ]
+  ],
+  [
+   "Ce face un jucător marcat strâns ca să scape?",
+   "pornește brusc într-o parte",
+   [
+    "stă nemișcat și așteaptă mingea",
+    "îl ține pe adversar",
+    "iese din teren"
+   ]
+  ],
+  [
+   "Cum depășești un adversar singur?",
+   "cu o fentă și o schimbare de ritm",
+   [
+    "cu o împingere, când nu se uită arbitrul",
+    "cu mâna",
+    "cu o simulare"
+   ]
+  ],
+  [
+   "Cum depășești un adversar împreună cu un coleg?",
+   "printr-un un-doi",
+   [
+    "printr-o împingere la doi, în același timp",
+    "cu mâna",
+    "stând pe loc"
+   ]
+  ],
+  [
+   "Ce face B la un-doi, imediat după ce primește mingea?",
+   "i-o dă înapoi lui A, dintr-o atingere",
+   [
+    "o oprește, se uită în jur și o păstrează",
+    "o aruncă afară",
+    "o prinde"
+   ]
+  ],
+  [
+   "De ce pasa doi trebuie să fie dintr-o atingere?",
+   "adversarul nu are timp să se întoarcă",
+   [
+    "ca s-o poată lua adversarul mai ușor",
+    "e o regulă a arbitrului",
+    "nu trebuie"
+   ]
+  ],
+  [
+   "Unde trebuie trimisă pasa doi?",
+   "în fața lui A, în spatele adversarului",
+   [
+    "în spatele lui A, spre poarta noastră",
+    "în tribună",
+    "direct la adversar"
+   ]
+  ],
+  [
+   "De ce se spune că B joacă precum un perete?",
+   "mingea vine și pleacă înapoi imediat",
+   [
+    "B stă nemișcat și oprește mingea",
+    "B e foarte înalt",
+    "B prinde mingea"
+   ]
+  ],
+  [
+   "Ce greșeală face A dacă stă pe loc după prima pasă?",
+   "pasa doi nu are cui să ajungă",
+   [
+    "nicio greșeală, așa trebuie la un-doi",
+    "trece mai ușor de adversar",
+    "o face mai frumos"
+   ]
+  ],
+  [
+   "Ce greșeală face B dacă ține mingea mult?",
+   "adversarul se întoarce și blochează",
+   [
+    "nicio greșeală, așa se face un-doi corect",
+    "A ajunge mai repede",
+    "e mai sigur"
+   ]
+  ],
+  [
+   "Ce rol are triunghiul în combinații?",
+   "purtătorul are două variante de pasă",
+   [
+    "toți stau pe loc și așteaptă mingea",
+    "nu are niciun rol",
+    "se pasează doar înapoi"
+   ]
+  ],
+  [
+   "Ce face jucătorul care tocmai a pasat în triunghi?",
+   "se mișcă din nou spre un loc liber",
+   [
+    "se oprește și privește ce se întâmplă",
+    "se așază",
+    "iese din joc"
+   ]
+  ],
+  [
+   "De ce combinațiile se încheie cu șut la poartă?",
+   "scopul atacului e golul",
+   [
+    "ca să se termine jocul mai repede",
+    "ca să obosească portarul",
+    "nu se încheie cu șut"
+   ]
+  ],
+  [
+   "Când alegi șutul cu șiretul plin?",
+   "când vreau putere",
+   [
+    "când vreau o pasă scurtă și ușoară",
+    "când mingea e în aer, sus",
+    "niciodată"
+   ]
+  ],
+  [
+   "Când alegi șutul cu latul?",
+   "când vreau precizie",
+   [
+    "când vreau cea mai mare putere posibilă",
+    "când sunt foarte departe",
+    "niciodată"
+   ]
+  ],
+  [
+   "Ce faci înainte de șut, ca să ai precizie?",
+   "privesc poarta, apoi mingea",
+   [
+    "închid ochii și lovesc cât de tare pot",
+    "mă uit la tribună",
+    "mă opresc complet"
+   ]
+  ],
+  [
+   "Ce urmărește profesorul la proba de evaluare?",
+   "conducerea, pasa, reprimirea și șutul",
+   [
+    "doar cât de tare lovim mingea la final",
+    "doar cât de repede alergăm fără minge",
+    "doar culoarea mingii"
+   ]
+  ],
+  [
+   "Ce înseamnă conducerea mingii printre jaloane?",
+   "ducem mingea în slalom, cu atingeri mici",
+   [
+    "o lovim tare dintr-un capăt în altul",
+    "o purtăm în mâini",
+    "o rostogolim cu capul"
+   ]
+  ],
+  [
+   "De ce atingerile trebuie să fie mici la jaloane?",
+   "ca mingea să rămână sub control",
+   [
+    "ca mingea să ajungă mai departe de noi",
+    "ca să obosim",
+    "nu trebuie"
+   ]
+  ],
+  [
+   "De ce ridicăm privirea după ultimul jalon?",
+   "ca să vedem coechipierul și poarta",
+   [
+    "ca să vedem dacă ne privesc părinții",
+    "ca să ne odihnim ochii",
+    "nu o ridicăm"
+   ]
+  ],
+  [
+   "Ce face coechipierul de la probă ca pasa înapoi să fie bună?",
+   "o dă în fața noastră, spre poartă",
+   [
+    "o dă în spatele nostru, spre jaloane",
+    "o ține",
+    "o aruncă"
+   ]
+  ],
+  [
+   "De ce șutăm din deplasare, nu oprind mingea?",
+   "e mai rapid și seamănă cu jocul",
+   [
+    "e mai greu și obosim mai mult, ca la sală",
+    "nu contează",
+    "e regula arbitrului"
+   ]
+  ],
+  [
+   "Ce greșeli pot strica proba?",
+   "mingea departe de picior, pasa slabă, oprirea înainte de șut",
+   [
+    "atingerile mici, pasa precisă, șutul din mers",
+    "privirea ridicată",
+    "demarcajul"
+   ]
+  ],
+  [
+   "Ce face coechipierul după ce a pasat înapoi?",
+   "se pregătește pentru o nouă pasă",
+   [
+    "pleacă de pe teren",
+    "se ceartă cu noi",
+    "se așază"
+   ]
+  ],
+  [
+   "De ce un jucător singur trece greu de toată echipa adversă?",
+   "adversarii sunt mulți și îl blochează",
+   [
+    "pentru că mingea e prea grea pentru un singur jucător",
+    "nu e adevărat",
+    "e regula"
+   ]
+  ],
+  [
+   "Ce face un atacant care e marcat, dar vrea să primească mingea?",
+   "se demarchează cu o schimbare de direcție",
+   [
+    "stă lipit de apărător, cu mâinile ridicate",
+    "îl împinge",
+    "iese din teren"
+   ]
+  ],
+  [
+   "Cine alege momentul pentru un-doi?",
+   "purtătorul mingii, când vede un coleg liber",
+   [
+    "arbitrul, care fluieră când trebuie făcut",
+    "spectatorii",
+    "portarul"
+   ]
+  ],
+  [
+   "Ce trebuie să aibă B ca să poată juca perete?",
+   "să fie liber și să privească mingea",
+   [
+    "să stea lipit de un adversar",
+    "să fie portar",
+    "să aibă mingea în mână"
+   ]
+  ],
+  [
+   "De ce trebuie să comunicăm la un-doi?",
+   "ca să știm cine pasează și unde",
+   [
+    "ca să-l încurcăm pe adversar cu strigăte",
+    "nu trebuie",
+    "ca să ne audă tribuna"
+   ]
+  ],
+  [
+   "Cum poate B să-i arate lui A că e gata de un-doi?",
+   "ridică mâna sau strigă",
+   [
+    "se întoarce cu spatele",
+    "se ascunde",
+    "se așază"
+   ]
+  ],
+  [
+   "Ce face A dacă B e marcat și nu poate juca perete?",
+   "caută altă variantă: alt coleg sau conducere",
+   [
+    "îi dă oricum mingea, chiar dacă e marcat",
+    "se oprește",
+    "aruncă mingea"
+   ]
+  ],
+  [
+   "Ce e o combinație între trei jucători?",
+   "o serie de pase între trei colegi",
+   [
+    "o fentă făcută de trei ori la rând",
+    "o luptă",
+    "un dublaj"
+   ]
+  ],
+  [
+   "Ce poziție au jucătorii într-un triunghi bun?",
+   "depărtați, ca să existe loc de pasă",
+   [
+    "lipiți unul de altul, în linie",
+    "toți în spatele mingii",
+    "toți în poartă"
+   ]
+  ],
+  [
+   "Ce face un jucător bun când combinația nu iese?",
+   "se întoarce și ajută la apărare",
+   [
+    "se supără și stă pe loc",
+    "dă vina pe colegi",
+    "iese din teren"
+   ]
+  ],
+  [
+   "Ce fel de pasă e potrivită în combinațiile scurte?",
+   "pasa cu latul, pe sol",
+   [
+    "pasa înaltă, cu vârful, foarte tare",
+    "aruncarea cu mâna",
+    "pasa cu capul"
+   ]
+  ],
+  [
+   "Ce înseamnă un „unghi de pasă”?",
+   "un drum liber de la minge la coleg",
+   [
+    "colțul terenului unde stă arbitrul de linie",
+    "un tip de șut",
+    "colțul porții"
+   ]
+  ],
+  [
+   "Cum creezi un unghi de pasă?",
+   "mă mut într-un loc unde mingea poate ajunge",
+   [
+    "mă așez exact în spatele adversarului",
+    "mă ascund",
+    "stau pe loc"
+   ]
+  ],
+  [
+   "În regulamentul fotbalului nostru pentru copii există ofsaid?",
+   "nu",
+   [
+    "da"
+   ]
+  ],
+  [
+   "Ce face portarul advers când vede un un-doi?",
+   "se pregătește de șut",
+   [
+    "iese de pe teren",
+    "aplaudă",
+    "se întoarce"
+   ]
+  ],
+  [
+   "Ce faci dacă reprimești mingea prea departe de poartă?",
+   "o conduc mai aproape, apoi șutez",
+   [
+    "șutez imediat de la jumătatea terenului",
+    "mă opresc",
+    "o pasez înapoi la portar"
+   ]
+  ],
+  [
+   "Ce faci dacă reprimești mingea foarte aproape de poartă?",
+   "șutez repede, precis",
+   [
+    "o mai conduc printre toți adversarii",
+    "mă opresc",
+    "o pasez înapoi"
+   ]
+  ],
+  [
+   "Ce greșeală face cine șutează privind doar mingea, fără să fi privit poarta?",
+   "nu știe unde e portarul",
+   [
+    "nu greșește deloc, e cel mai bun mod",
+    "e mai precis",
+    "lovește mai tare"
+   ]
+  ],
+  [
+   "Ce rol are mișcarea fără minge într-o echipă?",
+   "creează spațiu și variante de pasă",
+   [
+    "nu are niciun rol, doar mingea contează",
+    "îi obosește pe toți",
+    "e interzisă"
+   ]
+  ],
+  [
+   "Care e diferența dintre demarcaj și depășire?",
+   "demarcajul e fără minge, depășirea e cu minge",
+   [
+    "demarcajul e cu minge, depășirea e fără minge",
+    "sunt la fel",
+    "ambele sunt greșeli"
+   ]
+  ],
+  [
+   "Ce acțiune tactică e individuală?",
+   "demarcajul",
+   [
+    "un-doi",
+    "combinația în trei",
+    "pasa"
+   ]
+  ],
+  [
+   "Ce acțiune tactică e colectivă?",
+   "un-doi",
+   [
+    "demarcajul făcut de un singur jucător",
+    "depășirea",
+    "fenta"
+   ]
+  ],
+  [
+   "De ce exersăm un-doi întâi cu un jalon pe post de adversar?",
+   "ca să învățăm mișcarea fără presiune",
+   [
+    "ca să ne lovim de jalon",
+    "nu e nevoie",
+    "ca să ne plictisim"
+   ]
+  ],
+  [
+   "Cum ajută combinațiile la economisirea efortului?",
+   "mingea aleargă, nu jucătorii",
+   [
+    "jucătorii aleargă de două ori mai mult",
+    "nu ajută",
+    "ne obosesc mai tare"
+   ]
+  ],
+  [
+   "Ce face A după ce primește pasa doi?",
+   "conduce mingea sau șutează",
+   [
+    "se oprește și se uită înapoi",
+    "o dă la adversar",
+    "se așază"
+   ]
+  ],
+  [
+   "Ce face un atacant care primește mingea după un-doi, lângă poartă?",
+   "șutează",
+   [
+    "se oprește și se uită înapoi la colegul care i-a dat pasa",
+    "iese",
+    "o ține"
+   ]
+  ],
+  [
+   "Ce facem dacă la un-doi mingea ajunge la adversar?",
+   "ne întoarcem repede în apărare",
+   [
+    "stăm pe loc și ne certăm între noi",
+    "ieșim",
+    "ne oprim"
+   ]
+  ],
+  [
+   "Ce trebuie să facă B înainte de a primi prima pasă?",
+   "să fie liber și atent",
+   [
+    "să stea lângă un adversar, întors cu spatele la minge",
+    "să se așeze",
+    "să plece"
+   ]
+  ]
+ ],
+ "greu": [
+  [
+   "De ce un-doi funcționează împotriva unui singur adversar?",
+   "adversarul nu poate urmări și mingea, și jucătorul",
+   [
+    "adversarul nu are voie, după regulament, să atingă mingea la un-doi",
+    "e un truc interzis",
+    "nu funcționează"
+   ]
+  ],
+  [
+   "Ce combinație descrie corect un-doi?",
+   "A pasează la B, aleargă pe lângă adversar, B îi dă mingea înapoi în spatele adversarului",
+   [
+    "A conduce printre adversari, apoi îi dă mingea lui B, care se oprește",
+    "B ține mingea mult, apoi o dă înapoi la portar",
+    "A și B stau pe loc și pasează"
+   ]
+  ],
+  [
+   "Andrei face prima pasă, dar rămâne pe loc. Ce se întâmplă cu un-doi?",
+   "nu reușește, nu are cine să primească pasa doi",
+   [
+    "reușește mai bine, pentru că B are timp mai mult",
+    "nimic",
+    "e gol"
+   ]
+  ],
+  [
+   "Maria joacă perete, dar oprește mingea înainte s-o dea înapoi. Ce problemă apare?",
+   "adversarul are timp să revină",
+   [
+    "nu e nicio problemă, oprirea ajută mereu",
+    "mingea ajunge mai repede",
+    "A trebuie să se oprească"
+   ]
+  ],
+  [
+   "Unde trebuie să ajungă pasa doi ca un-doi să reușească?",
+   "în spațiul liber din spatele adversarului",
+   [
+    "direct în picioarele adversarului, ca să fie corect",
+    "în spatele lui A",
+    "în tribună"
+   ]
+  ],
+  [
+   "De ce demarcajul e numit acțiune „individuală”, deși ajută echipa?",
+   "o face un jucător singur, prin mișcarea lui",
+   [
+    "pentru că o face toată echipa în același timp",
+    "nu ajută echipa",
+    "o face arbitrul"
+   ]
+  ],
+  [
+   "Ce face un jucător ca să se demarce de un apărător foarte apropiat?",
+   "schimbă ritmul și direcția brusc",
+   [
+    "stă mai aproape de el, ca să-l încurce",
+    "îl ține de tricou",
+    "se oprește"
+   ]
+  ],
+  [
+   "De ce în triunghi jucătorii nu trebuie să stea în linie dreaptă?",
+   "adversarul ar putea bloca ambele pase deodată",
+   [
+    "linia dreaptă e mai bună, pentru că toți jucătorii se văd mai bine",
+    "nu contează",
+    "e regula"
+   ]
+  ],
+  [
+   "De ce după pasă jucătorul trebuie să se miște?",
+   "ca să creeze un nou unghi de pasă",
+   [
+    "ca să obosească adversarul care îl urmărește peste tot",
+    "ca să iasă din joc",
+    "nu trebuie"
+   ]
+  ],
+  [
+   "Ce greșeli fac o combinație lentă?",
+   "jucători care stau pe loc și pase oprite de fiecare dată",
+   [
+    "pase dintr-o atingere și mișcare după fiecare pasă",
+    "demarcaj",
+    "comunicare"
+   ]
+  ],
+  [
+   "Ce urmărește proba de evaluare?",
+   "conducerea printre 5 jaloane, pasa, reprimirea, șutul din deplasare",
+   [
+    "doar viteza alergării de la start până la poartă, fără să conteze ce facem cu mingea",
+    "doar forța șutului de pe loc",
+    "doar pasele lungi"
+   ]
+  ],
+  [
+   "Ce combinație e în ordinea corectă a probei?",
+   "conduc, pasez, mă mișc, primesc, șutez",
+   [
+    "șutez, conduc, pasez, primesc, mă așez",
+    "pasez, șutez, conduc",
+    "primesc, conduc, șutez, pasez"
+   ]
+  ],
+  [
+   "De ce reprimirea la probă cere mișcare?",
+   "coechipierul pasează spre locul unde voi fi",
+   [
+    "mingea vine singură la picioarele mele, oriunde aș sta",
+    "nu cere",
+    "ca să obosim"
+   ]
+  ],
+  [
+   "De ce șutul din deplasare e mai greu decât de pe loc?",
+   "mingea și corpul sunt în mișcare",
+   [
+    "mingea devine mai grea atunci când alergăm cu ea",
+    "nu e mai greu",
+    "portarul e mai aproape"
+   ]
+  ],
+  [
+   "Ce faci ca să șutezi bine din deplasare?",
+   "pun sprijinul lângă minge și privesc poarta",
+   [
+    "lovesc fără să mă uit și fără să încetinesc deloc",
+    "sar peste minge",
+    "mă opresc complet"
+   ]
+  ],
+  [
+   "De ce atingerile mici la jaloane ajută la pasa de după?",
+   "mingea e aproape și o pot pasa imediat",
+   [
+    "mingea e departe și o pot pasa mai tare",
+    "nu ajută",
+    "e mai lent"
+   ]
+  ],
+  [
+   "Cum îți dai seama că un coleg e potrivit pentru un-doi?",
+   "e liber, aproape, și se uită la mine",
+   [
+    "e marcat strâns și se uită în altă parte",
+    "e portarul",
+    "e pe bancă"
+   ]
+  ],
+  [
+   "Cum transformă un-doi un apărător în spectator?",
+   "mingea trece pe lângă el înainte să reacționeze",
+   [
+    "apărătorul trebuie să iasă de pe teren, după regulament, și să privească",
+    "apărătorul primește cartonaș",
+    "nu îl transformă"
+   ]
+  ],
+  [
+   "Ce faci dacă un apărător te urmărește la un-doi și nu se uită la minge?",
+   "mă opresc și schimb direcția, iar B poate pasa altfel",
+   [
+    "continui să alerg, chiar dacă el mă blochează",
+    "îl împing",
+    "renunț"
+   ]
+  ],
+  [
+   "Când e mai bine o pasă decât o depășire individuală?",
+   "când un coleg e liber, mai bine plasat",
+   [
+    "niciodată, depășirea e mereu cea mai bună",
+    "când sunt singur",
+    "când nu e nimeni"
+   ]
+  ],
+  [
+   "Când e potrivită o depășire individuală?",
+   "când am spațiu și niciun coleg liber",
+   [
+    "când trei apărători mă blochează din toate părțile",
+    "niciodată",
+    "când sunt în poarta mea"
+   ]
+  ],
+  [
+   "De ce combinațiile sunt mai greu de oprit decât un jucător singur?",
+   "mingea își schimbă des direcția",
+   [
+    "jucătorii sunt mai mulți decât adversarii, mereu",
+    "nu sunt",
+    "e regula"
+   ]
+  ],
+  [
+   "Cum se pregătește jucătorul C în triunghi, când A îi pasează lui B?",
+   "se mută ca să fie liber pentru B",
+   [
+    "stă pe loc lângă un adversar și așteaptă",
+    "se așază",
+    "pleacă"
+   ]
+  ],
+  [
+   "Ce face B dacă după pasa lui A apare un adversar în fața lui?",
+   "pasează rapid la C sau înapoi la A",
+   [
+    "ține mingea și se luptă cu adversarul singur",
+    "se oprește",
+    "o aruncă"
+   ]
+  ],
+  [
+   "De ce e important ca toți trei să comunice în triunghi?",
+   "fiecare știe unde vine mingea",
+   [
+    "ca adversarii să știe ce urmează",
+    "nu e important",
+    "ca să ne audă tribuna"
+   ]
+  ],
+  [
+   "Ce se întâmplă dacă toți atacanții stau lângă purtătorul mingii?",
+   "nu există spațiu pentru pase",
+   [
+    "pasele devin mult mai ușoare",
+    "e cel mai bine",
+    "nimic"
+   ]
+  ],
+  [
+   "De ce jocul fără ofsaid din regulamentul nostru schimbă puțin tactica?",
+   "atacanții pot sta oriunde, chiar lângă poarta adversă",
+   [
+    "atacanții nu au voie să treacă de mijloc",
+    "portarul nu are voie să iasă",
+    "nu schimbă nimic"
+   ]
+  ],
+  [
+   "Ce poate face un apărător împotriva unui un-doi?",
+   "să urmărească jucătorul, nu doar mingea",
+   [
+    "să privească doar mingea, oricât ar alerga atacantul",
+    "să-l împingă",
+    "să iasă din teren"
+   ]
+  ],
+  [
+   "Cum te ajută fenta înainte de un-doi?",
+   "apărătorul se mută și se deschide drumul pentru pasă",
+   [
+    "apărătorul pleacă de pe teren, pentru că a fost păcălit de două ori",
+    "nu ajută",
+    "e interzisă"
+   ]
+  ],
+  [
+   "Ce sfat îi dai unui coleg care face mereu doar driblinguri, fără pase?",
+   "uneori o pasă la un coleg liber e mai bună",
+   [
+    "continuă să driblezi, pasele nu contează niciodată în fotbal",
+    "nu mai juca",
+    "joacă singur"
+   ]
+  ],
+  [
+   "Ce face un jucător după ce echipa a pierdut mingea în atac?",
+   "revine repede în apărare",
+   [
+    "stă în atac și așteaptă să primească iar mingea",
+    "se ceartă",
+    "se oprește"
+   ]
+  ],
+  [
+   "Ce rol are portarul nostru în combinațiile de atac?",
+   "poate începe atacul cu o repunere bună",
+   [
+    "nu are niciun rol, el doar apără poarta și nu atinge mingea",
+    "marchează",
+    "dublează"
+   ]
+  ],
+  [
+   "Cum poți exersa singur o parte din probă?",
+   "conducerea printre jaloane și șutul",
+   [
+    "pasa la un coechipier și reprimirea",
+    "un-doi",
+    "combinația în trei"
+   ]
+  ],
+  [
+   "De ce proba are și pasă, și reprimire?",
+   "se evaluează combinația cu un coechipier",
+   [
+    "ca să dureze mai mult și să obosim mai tare înainte de șut",
+    "nu are",
+    "e o greșeală"
+   ]
+  ],
+  [
+   "Ce urmărește profesorul la șutul din probă?",
+   "direcția, precizia și faptul că nu ne-am oprit",
+   [
+    "doar dacă mingea a intrat cât mai sus în poartă",
+    "doar forța",
+    "doar viteza"
+   ]
+  ],
+  [
+   "Ce greșeală face un jucător care strigă mereu Sunt liber!, deși e marcat?",
+   "își păcălește colegii și pierdem mingea",
+   [
+    "nicio greșeală, așa e fair-play și îl ajută pe coechipier",
+    "ajută echipa",
+    "păcălește arbitrul"
+   ]
+  ],
+  [
+   "De ce un-doi se învață după pasa în doi?",
+   "folosește pasa și alergarea pe care le știm deja",
+   [
+    "e mult mai ușor decât pasa în doi, de aceea vine primul",
+    "nu are legătură",
+    "e regula"
+   ]
+  ],
+  [
+   "Ce combinație folosește trei pase între trei jucători?",
+   "A la B, B la C, C la A sau la poartă",
+   [
+    "A la B, B la A, A la B, mereu",
+    "A conduce singur",
+    "B ține mingea"
+   ]
+  ],
+  [
+   "Care afirmație despre un-doi e adevărată?",
+   "pasa doi e dintr-o atingere",
+   [
+    "A stă pe loc după prima pasă",
+    "B ține mingea mult",
+    "se face cu mâna"
+   ]
+  ],
+  [
+   "Care afirmație despre demarcaj e falsă?",
+   "se face cu mingea la picior",
+   [
+    "ne mișcăm fără minge",
+    "căutăm spațiul liber",
+    "ajută colegul cu mingea"
+   ]
+  ],
+  [
+   "Care afirmație despre triunghi e adevărată?",
+   "după pasă ne mișcăm din nou",
+   [
+    "stăm în linie dreaptă, unul după altul",
+    "toți stau pe loc",
+    "se pasează doar înapoi"
+   ]
+  ],
+  [
+   "Ce faci dacă ai ratat șutul la probă?",
+   "accept rezultatul și exersez mai mult",
+   [
+    "cer să repet de zece ori, până marchez",
+    "mă cert cu portarul",
+    "plec"
+   ]
+  ],
+  [
+   "Ce poți face ca să-ți ajuți colegul care se teme să încerce un-doi?",
+   "îl încurajez și exersăm încet împreună",
+   [
+    "râd de el, ca să se supere și să prindă curaj",
+    "îl las",
+    "îl cert"
+   ]
+  ],
+  [
+   "Ce înseamnă „jocuri bilaterale cu temă”, la atac?",
+   "meciuri în care exersăm o anumită acțiune, de exemplu un-doi",
+   [
+    "meciuri fără reguli, în care facem ce vrem",
+    "meciuri doar cu portari",
+    "meciuri fără minge"
+   ]
+  ],
+  [
+   "De ce e bine ca un-doi să se facă aproape de adversar?",
+   "adversarul e depășit imediat ce mingea trece",
+   [
+    "adversarul are mai mult timp să reacționeze și să ia mingea",
+    "nu e bine",
+    "e interzis"
+   ]
+  ],
+  [
+   "De ce pasa doi trebuie să fie pe sol?",
+   "e mai ușor de preluat din alergare",
+   [
+    "pe sol e mai lentă și mai greu de preluat",
+    "nu trebuie",
+    "prin aer e interzis"
+   ]
+  ],
+  [
+   "Ce face B dacă A nu a pornit după prima pasă?",
+   "păstrează mingea sau pasează altcuiva",
+   [
+    "îi dă mingea în spate, oricum, chiar dacă A stă pe loc",
+    "se oprește",
+    "o aruncă"
+   ]
+  ],
+  [
+   "Ce înseamnă să citești jocul în atac?",
+   "să vezi unde sunt colegii și spațiile libere",
+   [
+    "să citești regulamentul jocului în pauza dintre reprize",
+    "să privești doar mingea",
+    "să citești tabela"
+   ]
+  ],
+  [
+   "Ce combinație e potrivită când un apărător îți blochează drumul spre poartă și un coleg e lângă tine?",
+   "un-doi cu colegul",
+   [
+    "o fentă cu simulare de cădere",
+    "o pasă înapoi la portar",
+    "o oprire"
+   ]
+  ],
+  [
+   "De ce trebuie ca A să alerge imediat, nu după ce vede pasa doi?",
+   "altfel ajunge prea târziu la minge",
+   [
+    "ca să obosească mai repede decât adversarul lui",
+    "nu trebuie",
+    "ca să ajungă primul adversarul"
+   ]
+  ],
+  [
+   "Cum se numește colegul care oferă pasa înapoi?",
+   "perete",
+   [
+    "portar",
+    "dublaj",
+    "arbitru"
+   ]
+  ],
+  [
+   "De ce scopul unei combinații nu e doar să păstrăm mingea?",
+   "atacul trebuie să ajungă la poartă",
+   [
+    "păstrarea mingii cât mai mult e singurul scop al fotbalului",
+    "nu are scop",
+    "ca să obosim"
+   ]
+  ],
+  [
+   "Ce urmează după combinație dacă portarul advers a apărat?",
+   "ne întoarcem în apărare sau atacăm din nou",
+   [
+    "ne certăm cu portarul și îi spunem că a avut noroc",
+    "ne oprim",
+    "ieșim din teren"
+   ]
+  ]
+ ]
+}

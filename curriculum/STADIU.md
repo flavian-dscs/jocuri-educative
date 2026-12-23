@@ -3,7 +3,7 @@
 > Fișier generat de `node scripts/curriculum.mjs`. Nu-l edita de mână: bifele vin din lecțiile animate
 > (câmpul `programa` din `LECTIE`), iar lista de lecții din `curriculum/programe/` și `curriculum/optionale/`.
 
-**1181 din 1308 lecții din programă au lecție animată publicată (90%).**
+**1308 din 1308 lecții din programă au lecție animată publicată (100%).**
 
 Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepublicată (fără voci sau neverificată) · `[ ]` de făcut · ⚠️ lecția animată acoperă doar parțial programa (vezi „Lecții animate de corectat”) · 🚀 are și varianta Completă (lecția pe larg).
 
@@ -39,11 +39,11 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 | Educație nutrițională | [14/14](#clasa-pregatitoare-educatie-nutritionala) | [14/14](#clasa-i-educatie-nutritionala) | [14/14](#clasa-a-ii-a-educatie-nutritionala) |  |  | 42/42 |
 | Educație pentru prevenirea riscului rutier |  | [10/10](#clasa-i-educatie-pentru-prevenirea-riscului-rutier) | [10/10](#clasa-a-ii-a-educatie-pentru-prevenirea-riscului-rutier) | [8/8](#clasa-a-iii-a-educatie-pentru-prevenirea-riscului-rutier) | [9/9](#clasa-a-iv-a-educatie-pentru-prevenirea-riscului-rutier) | 37/37 |
 | Educație pentru sănătate |  | [21/21](#clasele-iii-educatie-pentru-sanatate) | ↔ | [20/20](#clasele-iiiiv-educatie-pentru-sanatate) | ↔ | 41/41 |
-| Educație prin minibaschet |  |  |  | [0/13](#clasa-a-iii-a-educatie-prin-minibaschet) | [0/14](#clasa-a-iv-a-educatie-prin-minibaschet) | 0/27 |
-| Minihandbal – mișcare, joc și fair-play |  |  |  | [0/13](#clasa-a-iii-a-minihandbal-miscare-joc-si-fair-play) | [0/13](#clasa-a-iv-a-minihandbal-miscare-joc-si-fair-play) | 0/26 |
-| Ora de fotbal | [0/12](#clasa-pregatitoare-ora-de-fotbal) | [0/12](#clasa-i-ora-de-fotbal) | [0/12](#clasa-a-ii-a-ora-de-fotbal) | [0/12](#clasa-a-iii-a-ora-de-fotbal) | [0/12](#clasa-a-iv-a-ora-de-fotbal) | 0/60 |
+| Educație prin minibaschet |  |  |  | [13/13](#clasa-a-iii-a-educatie-prin-minibaschet) | [14/14](#clasa-a-iv-a-educatie-prin-minibaschet) | 27/27 |
+| Minihandbal – mișcare, joc și fair-play |  |  |  | [13/13](#clasa-a-iii-a-minihandbal-miscare-joc-si-fair-play) | [13/13](#clasa-a-iv-a-minihandbal-miscare-joc-si-fair-play) | 26/26 |
+| Ora de fotbal | [12/12](#clasa-pregatitoare-ora-de-fotbal) | [12/12](#clasa-i-ora-de-fotbal) | [12/12](#clasa-a-ii-a-ora-de-fotbal) | [12/12](#clasa-a-iii-a-ora-de-fotbal) | [12/12](#clasa-a-iv-a-ora-de-fotbal) | 60/60 |
 | Start în aventura cunoașterii Universului | ↔ | [12/12](#clasele-cpii-start-in-aventura-cunoasterii-universului) | ↔ | [13/13](#clasele-iiiiv-start-in-aventura-cunoasterii-universului) | ↔ | 25/25 |
-| Viitorii olimpioni |  |  |  |  | [0/14](#clasa-a-iv-a-viitorii-olimpioni) | 0/14 |
+| Viitorii olimpioni |  |  |  |  | [14/14](#clasa-a-iv-a-viitorii-olimpioni) | 14/14 |
 
 ## Trunchi comun
 
@@ -554,12 +554,12 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 **Saluturi și prezentări**
 
-- [x] Saluturile zilei: Bună dimineața, Bună ziua, Bună seara, La revedere <sub>`1-limba-moderna-saluturile-zilei`</sub> → 🎬 `franceza-salut`
+- [x] Saluturile zilei: Bună dimineața, Bună ziua, Bună seara, La revedere <sub>`1-limba-moderna-saluturile-zilei`</sub> → 🎬 `franceza-salut`, `italiana-salut`, `spaniola-salut`
 - [x] Prezentarea: eu și prietenul meu (unde locuiesc, ce îmi place) <sub>`1-limba-moderna-prezentam-pe-cineva`</sub> → 🎬 `cl1-engleza-prezentam`
 
 **Lumea din jur**
 
-- [x] Culorile <sub>`1-limba-moderna-culorile`</sub> → 🎬 `germana-culori`
+- [x] Culorile <sub>`1-limba-moderna-culorile`</sub> → 🎬 `germana-culori`, `italiana-culori`, `spaniola-culori`
 - [x] Animalele preferate <sub>`1-limba-moderna-animalele-preferate`</sub> → 🎬 `cl1-engleza-animalele`
 - [x] Aici, acolo, la stânga, la dreapta <sub>`1-limba-moderna-aici-acolo-stanga-dreapta`</sub> → 🎬 `cl1-engleza-aici-acolo`
 - [x] Dă-mi, te rog! Cerem politicos un obiect <sub>`1-limba-moderna-da-mi-te-rog`</sub> → 🎬 `cl1-engleza-da-mi-te-rog`
@@ -1976,34 +1976,34 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 ### Clasa pregătitoare · Ora de fotbal
 
-0/12 gata · 1 oră/săptămână · [Anexa nr. 1 la OMEC nr. 4442/30.06.2025](https://cdn.edupedu.ro/wp-content/uploads/2025/07/Optional-Ora-de-fotbal-Monitorul-Oficial-Partea-I-nr.-634Bis.pdf)
+12/12 gata · 1 oră/săptămână · [Anexa nr. 1 la OMEC nr. 4442/30.06.2025](https://cdn.edupedu.ro/wp-content/uploads/2025/07/Optional-Ora-de-fotbal-Monitorul-Oficial-Partea-I-nr.-634Bis.pdf)
 
 **Pregătirea pentru ora de fotbal**
 
-- [ ] Echipamentul pentru ora de fotbal: tricou, șort, încălțăminte și fără bijuterii <sub>`0-ora-de-fotbal-echipamentul`</sub>
-- [ ] Igiena înainte, în timpul și după ora de fotbal <sub>`0-ora-de-fotbal-igiena`</sub>
+- [x] Echipamentul pentru ora de fotbal: tricou, șort, încălțăminte și fără bijuterii <sub>`0-ora-de-fotbal-echipamentul`</sub> → 🎬 `opt0-fotbal-echipamentul`
+- [x] Igiena înainte, în timpul și după ora de fotbal <sub>`0-ora-de-fotbal-igiena`</sub> → 🎬 `opt0-fotbal-igiena`
 
 **Mișcare, viteză și coordonare**
 
-- [ ] Mersul, alergarea și săriturile micului fotbalist <sub>`0-ora-de-fotbal-mers-alergare-sarituri`</sub>
-- [ ] Jocuri dinamice și ștafete: viteza de reacție și coordonarea <sub>`0-ora-de-fotbal-jocuri-stafete`</sub>
+- [x] Mersul, alergarea și săriturile micului fotbalist <sub>`0-ora-de-fotbal-mers-alergare-sarituri`</sub> → 🎬 `opt0-fotbal-mers-alergare-sarituri`
+- [x] Jocuri dinamice și ștafete: viteza de reacție și coordonarea <sub>`0-ora-de-fotbal-jocuri-stafete`</sub> → 🎬 `opt0-fotbal-jocuri-stafete`
 
 **Primii pași cu mingea**
 
-- [ ] Lovirea mingii cu piciorul <sub>`0-ora-de-fotbal-lovirea-mingii`</sub>
-- [ ] Preluarea (oprirea) mingii <sub>`0-ora-de-fotbal-preluarea-mingii`</sub>
-- [ ] Conducerea mingii <sub>`0-ora-de-fotbal-conducerea-mingii`</sub>
-- [ ] Șutul la poartă <sub>`0-ora-de-fotbal-sutul-la-poarta`</sub>
-- [ ] Deposedarea de minge și protejarea mingii <sub>`0-ora-de-fotbal-deposedarea-protejarea`</sub>
+- [x] Lovirea mingii cu piciorul <sub>`0-ora-de-fotbal-lovirea-mingii`</sub> → 🎬 `opt0-fotbal-lovirea-mingii`
+- [x] Preluarea (oprirea) mingii <sub>`0-ora-de-fotbal-preluarea-mingii`</sub> → 🎬 `opt0-fotbal-preluarea-mingii`
+- [x] Conducerea mingii <sub>`0-ora-de-fotbal-conducerea-mingii`</sub> → 🎬 `opt0-fotbal-conducerea-mingii`
+- [x] Șutul la poartă <sub>`0-ora-de-fotbal-sutul-la-poarta`</sub> → 🎬 `opt0-fotbal-sutul-la-poarta`
+- [x] Deposedarea de minge și protejarea mingii <sub>`0-ora-de-fotbal-deposedarea-protejarea`</sub> → 🎬 `opt0-fotbal-deposedarea-protejarea`
 
 **Jocul de fotbal**
 
-- [ ] Jocul de fotbal pe teren redus: terenul, porțile, mingea, echipele și golul <sub>`0-ora-de-fotbal-jocul-bilateral`</sub>
+- [x] Jocul de fotbal pe teren redus: terenul, porțile, mingea, echipele și golul <sub>`0-ora-de-fotbal-jocul-bilateral`</sub> → 🎬 `opt0-fotbal-jocul-bilateral`
 
 **Împreună, în echipă**
 
-- [ ] Echipa mea: locul meu în formație, comunicarea cu colegii și responsabilitățile în grupă <sub>`0-ora-de-fotbal-echipa-mea`</sub>
-- [ ] Fair-play: ne ajutăm, ne încurajăm, lăudăm ce e frumos <sub>`0-ora-de-fotbal-fair-play`</sub>
+- [x] Echipa mea: locul meu în formație, comunicarea cu colegii și responsabilitățile în grupă <sub>`0-ora-de-fotbal-echipa-mea`</sub> → 🎬 `opt0-fotbal-echipa-mea`
+- [x] Fair-play: ne ajutăm, ne încurajăm, lăudăm ce e frumos <sub>`0-ora-de-fotbal-fair-play`</sub> → 🎬 `opt0-fotbal-fair-play`
 
 ### Clasa I · Educație nutrițională
 
@@ -2121,31 +2121,31 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 ### Clasa I · Ora de fotbal
 
-0/12 gata · 1 oră/săptămână · [Anexa nr. 1 la OMEC nr. 4442/30.06.2025](https://cdn.edupedu.ro/wp-content/uploads/2025/07/Optional-Ora-de-fotbal-Monitorul-Oficial-Partea-I-nr.-634Bis.pdf)
+12/12 gata · 1 oră/săptămână · [Anexa nr. 1 la OMEC nr. 4442/30.06.2025](https://cdn.edupedu.ro/wp-content/uploads/2025/07/Optional-Ora-de-fotbal-Monitorul-Oficial-Partea-I-nr.-634Bis.pdf)
 
 **Corpul meu și siguranța**
 
-- [ ] Corpul meu: înălțimea, greutatea și regulile care ne feresc de pericole <sub>`1-ora-de-fotbal-corpul-meu`</sub>
-- [ ] Trasee aplicative și întreceri: viteză, forță, coordonare, precizie <sub>`1-ora-de-fotbal-trasee-aplicative`</sub>
+- [x] Corpul meu: înălțimea, greutatea și regulile care ne feresc de pericole <sub>`1-ora-de-fotbal-corpul-meu`</sub> → 🎬 `opt1-fotbal-corpul-meu`
+- [x] Trasee aplicative și întreceri: viteză, forță, coordonare, precizie <sub>`1-ora-de-fotbal-trasee-aplicative`</sub> → 🎬 `opt1-fotbal-trasee-aplicative`
 
 **Tehnica jocului**
 
-- [ ] Pasa cu interiorul labei piciorului (latul) <sub>`1-ora-de-fotbal-pasa-cu-latul`</sub>
-- [ ] Lovirea mingii cu șiretul plin <sub>`1-ora-de-fotbal-siretul-plin`</sub>
-- [ ] Preluarea mingii rostogolite cu interiorul labei și cu șiretul plin din amortizare <sub>`1-ora-de-fotbal-preluarea-mingii`</sub>
-- [ ] Conducerea mingii cu interiorul labei piciorului <sub>`1-ora-de-fotbal-conducerea-mingii`</sub>
-- [ ] Șutul la poartă de pe loc și din deplasare <sub>`1-ora-de-fotbal-sutul-la-poarta`</sub>
-- [ ] Deposedarea prin atac din față și protejarea mingii cu corpul <sub>`1-ora-de-fotbal-deposedarea-protejarea`</sub>
-- [ ] Jocul portarului: prinderea, repunerea și boxarea mingii <sub>`1-ora-de-fotbal-portarul`</sub>
+- [x] Pasa cu interiorul labei piciorului (latul) <sub>`1-ora-de-fotbal-pasa-cu-latul`</sub> → 🎬 `opt1-fotbal-pasa-cu-latul`
+- [x] Lovirea mingii cu șiretul plin <sub>`1-ora-de-fotbal-siretul-plin`</sub> → 🎬 `opt1-fotbal-siretul-plin`
+- [x] Preluarea mingii rostogolite cu interiorul labei și cu șiretul plin din amortizare <sub>`1-ora-de-fotbal-preluarea-mingii`</sub> → 🎬 `opt1-fotbal-preluarea-mingii`
+- [x] Conducerea mingii cu interiorul labei piciorului <sub>`1-ora-de-fotbal-conducerea-mingii`</sub> → 🎬 `opt1-fotbal-conducerea-mingii`
+- [x] Șutul la poartă de pe loc și din deplasare <sub>`1-ora-de-fotbal-sutul-la-poarta`</sub> → 🎬 `opt1-fotbal-sutul-la-poarta`
+- [x] Deposedarea prin atac din față și protejarea mingii cu corpul <sub>`1-ora-de-fotbal-deposedarea-protejarea`</sub> → 🎬 `opt1-fotbal-deposedarea-protejarea`
+- [x] Jocul portarului: prinderea, repunerea și boxarea mingii <sub>`1-ora-de-fotbal-portarul`</sub> → 🎬 `opt1-fotbal-portarul`
 
 **Regulile jocului**
 
-- [ ] Lovitura de începere, mingea afară din joc, aruncarea de la margine, lovitura de la colț <sub>`1-ora-de-fotbal-inceperea-si-repunerea`</sub>
+- [x] Lovitura de începere, mingea afară din joc, aruncarea de la margine, lovitura de la colț <sub>`1-ora-de-fotbal-inceperea-si-repunerea`</sub> → 🎬 `opt1-fotbal-inceperea-repunerea`
 
 **Coechipieri și adversari**
 
-- [ ] Ne ajutăm la exerciții și ne respectăm sarcinile în grupă <sub>`1-ora-de-fotbal-ajutor-reciproc`</sub>
-- [ ] Respect în întreceri: față de coechipieri, adversari, arbitri și spectatori <sub>`1-ora-de-fotbal-respect-in-intreceri`</sub>
+- [x] Ne ajutăm la exerciții și ne respectăm sarcinile în grupă <sub>`1-ora-de-fotbal-ajutor-reciproc`</sub> → 🎬 `opt1-fotbal-ajutor-reciproc`
+- [x] Respect în întreceri: față de coechipieri, adversari, arbitri și spectatori <sub>`1-ora-de-fotbal-respect-in-intreceri`</sub> → 🎬 `opt1-fotbal-respect-intreceri`
 
 ### Clasele CP–II · Start în aventura cunoașterii Universului
 
@@ -2279,31 +2279,31 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 ### Clasa a II-a · Ora de fotbal
 
-0/12 gata · 1 oră/săptămână · [Anexa nr. 1 la OMEC nr. 4442/30.06.2025](https://cdn.edupedu.ro/wp-content/uploads/2025/07/Optional-Ora-de-fotbal-Monitorul-Oficial-Partea-I-nr.-634Bis.pdf)
+12/12 gata · 1 oră/săptămână · [Anexa nr. 1 la OMEC nr. 4442/30.06.2025](https://cdn.edupedu.ro/wp-content/uploads/2025/07/Optional-Ora-de-fotbal-Monitorul-Oficial-Partea-I-nr.-634Bis.pdf)
 
 **Corpul în efort și protecția**
 
-- [ ] Ce se întâmplă cu inima și respirația când alergăm; segmentele corpului și mișcările lor <sub>`2-ora-de-fotbal-inima-respiratia-efort`</sub>
-- [ ] Încălzirea înainte de joc, atenuarea șocurilor și protejarea colegilor <sub>`2-ora-de-fotbal-incalzirea-siguranta`</sub>
+- [x] Ce se întâmplă cu inima și respirația când alergăm; segmentele corpului și mișcările lor <sub>`2-ora-de-fotbal-inima-respiratia-efort`</sub> → 🎬 `opt2-fotbal-inima-respiratia`
+- [x] Încălzirea înainte de joc, atenuarea șocurilor și protejarea colegilor <sub>`2-ora-de-fotbal-incalzirea-siguranta`</sub> → 🎬 `opt2-fotbal-incalzirea-siguranta`
 
 **Tehnica jocului**
 
-- [ ] Trei feluri de a lovi mingea: latul, șiretul plin și exteriorul labei <sub>`2-ora-de-fotbal-lovirea-mingii-trei-feluri`</sub>
-- [ ] Preluarea mingii cu coapsa și cu pieptul prin amortizare <sub>`2-ora-de-fotbal-preluarea-coapsa-piept`</sub>
-- [ ] Conducerea mingii cu interiorul și cu șiretul plin, printre jaloane, urmată de șut <sub>`2-ora-de-fotbal-conducerea-printre-jaloane`</sub>
-- [ ] Protejarea mingii cu corpul și cu interiorul labei; deposedarea prin atac din față <sub>`2-ora-de-fotbal-protejarea-deposedarea`</sub>
-- [ ] Jocul portarului: prinderea, repunerea și boxarea mingii <sub>`2-ora-de-fotbal-portarul`</sub>
+- [x] Trei feluri de a lovi mingea: latul, șiretul plin și exteriorul labei <sub>`2-ora-de-fotbal-lovirea-mingii-trei-feluri`</sub> → 🎬 `opt2-fotbal-lovirea-mingii`
+- [x] Preluarea mingii cu coapsa și cu pieptul prin amortizare <sub>`2-ora-de-fotbal-preluarea-coapsa-piept`</sub> → 🎬 `opt2-fotbal-preluarea-coapsa-piept`
+- [x] Conducerea mingii cu interiorul și cu șiretul plin, printre jaloane, urmată de șut <sub>`2-ora-de-fotbal-conducerea-printre-jaloane`</sub> → 🎬 `opt2-fotbal-conducerea-jaloane`
+- [x] Protejarea mingii cu corpul și cu interiorul labei; deposedarea prin atac din față <sub>`2-ora-de-fotbal-protejarea-deposedarea`</sub> → 🎬 `opt2-fotbal-protejarea-deposedarea`
+- [x] Jocul portarului: prinderea, repunerea și boxarea mingii <sub>`2-ora-de-fotbal-portarul`</sub> → 🎬 `opt2-fotbal-portarul`
 
 **Tactica: atac și apărare**
 
-- [ ] Demarcajul și pasa: cum mă fac liber ca să primesc mingea <sub>`2-ora-de-fotbal-demarcajul-pasa`</sub>
-- [ ] Depășirea adversarului <sub>`2-ora-de-fotbal-depasirea-adversarului`</sub>
-- [ ] Marcajul: cum îmi urmăresc adversarul în apărare <sub>`2-ora-de-fotbal-marcajul`</sub>
+- [x] Demarcajul și pasa: cum mă fac liber ca să primesc mingea <sub>`2-ora-de-fotbal-demarcajul-pasa`</sub> → 🎬 `opt2-fotbal-demarcajul-pasa`
+- [x] Depășirea adversarului <sub>`2-ora-de-fotbal-depasirea-adversarului`</sub> → 🎬 `opt2-fotbal-depasirea-adversarului`
+- [x] Marcajul: cum îmi urmăresc adversarul în apărare <sub>`2-ora-de-fotbal-marcajul`</sub> → 🎬 `opt2-fotbal-marcajul`
 
 **Regulile și rolurile în joc**
 
-- [ ] Faulturile: lovitura liberă, lovitura de pedeapsă de la 7 m și cartonașele <sub>`2-ora-de-fotbal-faulturi-lovituri-libere`</sub>
-- [ ] Rolurile în joc: responsabil de grupă, arbitru, arbitru de linie, scorer; acceptăm deciziile arbitrului <sub>`2-ora-de-fotbal-roluri-arbitru`</sub>
+- [x] Faulturile: lovitura liberă, lovitura de pedeapsă de la 7 m și cartonașele <sub>`2-ora-de-fotbal-faulturi-lovituri-libere`</sub> → 🎬 `opt2-fotbal-faulturi-cartonase`
+- [x] Rolurile în joc: responsabil de grupă, arbitru, arbitru de linie, scorer; acceptăm deciziile arbitrului <sub>`2-ora-de-fotbal-roluri-arbitru`</sub> → 🎬 `opt2-fotbal-roluri-arbitru`
 
 ### Clasa a III-a · Comunicare relațională
 
@@ -2507,110 +2507,110 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 ### Clasa a III-a · Educație prin minibaschet
 
-0/13 gata · 1 oră/săptămână · [Anexa nr. 1 la OMEC nr. 3595/20.03.2025](https://isjilfov.ro/img/atasamente/67f75a6a7759f_anexele_nr._1-7_la_omec_nr._3.595-2025.pdf)
+13/13 gata · 1 oră/săptămână · [Anexa nr. 1 la OMEC nr. 3595/20.03.2025](https://isjilfov.ro/img/atasamente/67f75a6a7759f_anexele_nr._1-7_la_omec_nr._3.595-2025.pdf)
 
 **Jocul de minibaschet**
 
-- [ ] Ce este minibaschetul? Echipa, terenul, coșul și mingea <sub>`3-minibaschet-ce-este-minibaschetul`</sub>
+- [x] Ce este minibaschetul? Echipa, terenul, coșul și mingea <sub>`3-minibaschet-ce-este-minibaschetul`</sub> → 🎬 `opt3-baschet-ce-este`
 
 **Pregătirea corpului pentru minibaschet**
 
-- [ ] Ce ne trebuie pentru minibaschet: viteză, forță, coordonare, rezistență <sub>`3-minibaschet-calitati-motrice`</sub>
-- [ ] Încălzirea, respirația și siguranța în joc <sub>`3-minibaschet-incalzirea-si-siguranta`</sub>
+- [x] Ce ne trebuie pentru minibaschet: viteză, forță, coordonare, rezistență <sub>`3-minibaschet-calitati-motrice`</sub> → 🎬 `opt3-baschet-calitati-motrice`
+- [x] Încălzirea, respirația și siguranța în joc <sub>`3-minibaschet-incalzirea-si-siguranta`</sub> → 🎬 `opt3-baschet-incalzire-siguranta`
 
 **Procedee tehnice în atac**
 
-- [ ] Poziția fundamentală și deplasările fără minge <sub>`3-minibaschet-pozitia-fundamentala-deplasari`</sub>
-- [ ] Pasele cu două mâini de la piept: directă și cu pământul <sub>`3-minibaschet-pasele-de-la-piept`</sub>
-- [ ] Driblingul pe loc, în deplasare și cu schimbare de direcție <sub>`3-minibaschet-driblingul`</sub>
-- [ ] Aruncarea la coș de pe loc, cu o mână de deasupra capului <sub>`3-minibaschet-aruncarea-de-pe-loc`</sub>
-- [ ] Aruncarea la coș din dribling și din alergare. Regula pașilor <sub>`3-minibaschet-aruncarea-din-dribling-si-alergare`</sub>
+- [x] Poziția fundamentală și deplasările fără minge <sub>`3-minibaschet-pozitia-fundamentala-deplasari`</sub> → 🎬 `opt3-baschet-pozitia-deplasari`
+- [x] Pasele cu două mâini de la piept: directă și cu pământul <sub>`3-minibaschet-pasele-de-la-piept`</sub> → 🎬 `opt3-baschet-pase-de-la-piept`
+- [x] Driblingul pe loc, în deplasare și cu schimbare de direcție <sub>`3-minibaschet-driblingul`</sub> → 🎬 `opt3-baschet-driblingul`
+- [x] Aruncarea la coș de pe loc, cu o mână de deasupra capului <sub>`3-minibaschet-aruncarea-de-pe-loc`</sub> → 🎬 `opt3-baschet-aruncare-de-pe-loc`
+- [x] Aruncarea la coș din dribling și din alergare. Regula pașilor <sub>`3-minibaschet-aruncarea-din-dribling-si-alergare`</sub> → 🎬 `opt3-baschet-aruncare-din-dribling`
 
 **Procedee tehnice în apărare**
 
-- [ ] În apărare: poziția, pașii adăugați și marcajul între atacant și coș <sub>`3-minibaschet-apararea-marcajul`</sub>
+- [x] În apărare: poziția, pașii adăugați și marcajul între atacant și coș <sub>`3-minibaschet-apararea-marcajul`</sub> → 🎬 `opt3-baschet-apararea-marcajul`
 
 **Acțiuni tactice în atac**
 
-- [ ] Cum atacăm: locul în teren, demarcarea, depășirea și recuperarea <sub>`3-minibaschet-tactica-in-atac`</sub>
+- [x] Cum atacăm: locul în teren, demarcarea, depășirea și recuperarea <sub>`3-minibaschet-tactica-in-atac`</sub> → 🎬 `opt3-baschet-tactica-in-atac`
 
 **Regulamentul jocului**
 
-- [ ] Cum se desfășoară meciul: timpul de joc, coșul reușit și valoarea lui <sub>`3-minibaschet-timpul-si-punctele`</sub>
-- [ ] Schimbările de jucători (regula 4+1) și echipamentul <sub>`3-minibaschet-schimbari-si-echipament`</sub>
+- [x] Cum se desfășoară meciul: timpul de joc, coșul reușit și valoarea lui <sub>`3-minibaschet-timpul-si-punctele`</sub> → 🎬 `opt3-baschet-timpul-punctele`
+- [x] Schimbările de jucători (regula 4+1) și echipamentul <sub>`3-minibaschet-schimbari-si-echipament`</sub> → 🎬 `opt3-baschet-schimbari-echipament`
 
 **Fair-play și comportament**
 
-- [ ] Fair-play în minibaschet: colegi, adversari, arbitri și spectatori <sub>`3-minibaschet-fair-play`</sub>
+- [x] Fair-play în minibaschet: colegi, adversari, arbitri și spectatori <sub>`3-minibaschet-fair-play`</sub> → 🎬 `opt3-baschet-fair-play`
 
 ### Clasa a III-a · Minihandbal – mișcare, joc și fair-play
 
-0/13 gata · 1 oră/săptămână · [Anexa nr. 5 la OMEC nr. 3595/20.03.2025](https://isjilfov.ro/img/atasamente/67f75a6a7759f_anexele_nr._1-7_la_omec_nr._3.595-2025.pdf)
+13/13 gata · 1 oră/săptămână · [Anexa nr. 5 la OMEC nr. 3595/20.03.2025](https://isjilfov.ro/img/atasamente/67f75a6a7759f_anexele_nr._1-7_la_omec_nr._3.595-2025.pdf)
 
 **Jocul de minihandbal**
 
-- [ ] Ce este minihandbalul? Echipa, terenul, poarta și mingea <sub>`3-minihandbal-ce-este-minihandbalul`</sub>
+- [x] Ce este minihandbalul? Echipa, terenul, poarta și mingea <sub>`3-minihandbal-ce-este-minihandbalul`</sub> → 🎬 `opt3-handbal-ce-este`
 
 **Pregătirea corpului pentru minihandbal**
 
-- [ ] Viteză, forță și coordonare pentru minihandbal <sub>`3-minihandbal-calitati-motrice`</sub>
-- [ ] Încălzirea, respirația și siguranța în joc <sub>`3-minihandbal-incalzirea-si-siguranta`</sub>
+- [x] Viteză, forță și coordonare pentru minihandbal <sub>`3-minihandbal-calitati-motrice`</sub> → 🎬 `opt3-handbal-calitati-motrice`
+- [x] Încălzirea, respirația și siguranța în joc <sub>`3-minihandbal-incalzirea-si-siguranta`</sub> → 🎬 `opt3-handbal-incalzire-siguranta`
 
 **Procedee tehnice în atac**
 
-- [ ] Poziția fundamentală și mișcarea în teren <sub>`3-minihandbal-miscarea-in-teren`</sub>
-- [ ] Școala mingii: ținerea și prinderea mingii <sub>`3-minihandbal-tinerea-si-prinderea-mingii`</sub>
-- [ ] Pasarea mingii cu o mână <sub>`3-minihandbal-pasarea-mingii`</sub>
-- [ ] Driblingul simplu și multiplu <sub>`3-minihandbal-driblingul`</sub>
-- [ ] Aruncarea la poartă: de pe loc, din alergare, din săritură <sub>`3-minihandbal-aruncarea-la-poarta`</sub>
+- [x] Poziția fundamentală și mișcarea în teren <sub>`3-minihandbal-miscarea-in-teren`</sub> → 🎬 `opt3-handbal-miscarea-in-teren`
+- [x] Școala mingii: ținerea și prinderea mingii <sub>`3-minihandbal-tinerea-si-prinderea-mingii`</sub> → 🎬 `opt3-handbal-tinerea-prinderea`
+- [x] Pasarea mingii cu o mână <sub>`3-minihandbal-pasarea-mingii`</sub> → 🎬 `opt3-handbal-pasarea`
+- [x] Driblingul simplu și multiplu <sub>`3-minihandbal-driblingul`</sub> → 🎬 `opt3-handbal-driblingul`
+- [x] Aruncarea la poartă: de pe loc, din alergare, din săritură <sub>`3-minihandbal-aruncarea-la-poarta`</sub> → 🎬 `opt3-handbal-aruncarea-la-poarta`
 
 **Procedee tehnice în apărare**
 
-- [ ] În apărare: poziția, deplasările, scoaterea mingii și închiderea culoarelor <sub>`3-minihandbal-apararea`</sub>
+- [x] În apărare: poziția, deplasările, scoaterea mingii și închiderea culoarelor <sub>`3-minihandbal-apararea`</sub> → 🎬 `opt3-handbal-apararea`
 
 **Postul de portar**
 
-- [ ] Portarul: poziția, deplasarea în poartă, prinderea și respingerea mingii <sub>`3-minihandbal-portarul`</sub>
+- [x] Portarul: poziția, deplasarea în poartă, prinderea și respingerea mingii <sub>`3-minihandbal-portarul`</sub> → 🎬 `opt3-handbal-portarul`
 
 **Acțiuni tactice individuale**
 
-- [ ] Posturile din echipă, demarcajul, replierea și marcajul <sub>`3-minihandbal-tactica`</sub>
+- [x] Posturile din echipă, demarcajul, replierea și marcajul <sub>`3-minihandbal-tactica`</sub> → 🎬 `opt3-handbal-tactica`
 
 **Regulamentul jocului**
 
-- [ ] Regulile meciului: reprizele, schimbările fată cu fată, eliminarea de 1 minut <sub>`3-minihandbal-regulamentul`</sub>
+- [x] Regulile meciului: reprizele, schimbările fată cu fată, eliminarea de 1 minut <sub>`3-minihandbal-regulamentul`</sub> → 🎬 `opt3-handbal-regulamentul`
 
 **Fair-play și comportament**
 
-- [ ] Fair-play în minihandbal: respect, încurajare, responsabilitate în echipă <sub>`3-minihandbal-fair-play`</sub>
+- [x] Fair-play în minihandbal: respect, încurajare, responsabilitate în echipă <sub>`3-minihandbal-fair-play`</sub> → 🎬 `opt3-handbal-fair-play`
 
 ### Clasa a III-a · Ora de fotbal
 
-0/12 gata · 1 oră/săptămână · [Anexa nr. 2 la OMEC nr. 4442/30.06.2025](https://cdn.edupedu.ro/wp-content/uploads/2025/07/Optional-Ora-de-fotbal-Monitorul-Oficial-Partea-I-nr.-634Bis.pdf)
+12/12 gata · 1 oră/săptămână · [Anexa nr. 2 la OMEC nr. 4442/30.06.2025](https://cdn.edupedu.ro/wp-content/uploads/2025/07/Optional-Ora-de-fotbal-Monitorul-Oficial-Partea-I-nr.-634Bis.pdf)
 
 **Sănătate și igienă**
 
-- [ ] Corpul fotbalistului: ținuta corectă, respirația și semnele că nu ne simțim bine <sub>`3-ora-de-fotbal-postura-sanatatea`</sub>
-- [ ] Igiena echipamentului și măsurile igienice înainte, în timpul și după ora de fotbal <sub>`3-ora-de-fotbal-igiena`</sub>
+- [x] Corpul fotbalistului: ținuta corectă, respirația și semnele că nu ne simțim bine <sub>`3-ora-de-fotbal-postura-sanatatea`</sub> → 🎬 `opt3-fotbal-postura-sanatatea`
+- [x] Igiena echipamentului și măsurile igienice înainte, în timpul și după ora de fotbal <sub>`3-ora-de-fotbal-igiena`</sub> → 🎬 `opt3-fotbal-igiena`
 
 **Tehnica jocului**
 
-- [ ] Patru feluri de a lovi mingea: latul, șiretul plin, exteriorul și vârful labei <sub>`3-ora-de-fotbal-lovirea-varf-exterior`</sub>
-- [ ] Preluarea mingii: rostogolite, cu șiretul plin și cu coapsa prin amortizare <sub>`3-ora-de-fotbal-preluarea-mingii`</sub>
-- [ ] Conducerea mingii cu interiorul, exteriorul și șiretul plin, printre jaloane, urmată de șut <sub>`3-ora-de-fotbal-conducerea-printre-jaloane`</sub>
-- [ ] Deposedarea din față și din lateral; protejarea mingii pe loc și din mișcare <sub>`3-ora-de-fotbal-deposedarea-protejarea`</sub>
-- [ ] Mișcarea înșelătoare (fenta) cu trunchiul <sub>`3-ora-de-fotbal-fenta-cu-trunchiul`</sub>
-- [ ] Jocul portarului: prinderea, boxarea și repunerea mingii cu mâna și cu piciorul <sub>`3-ora-de-fotbal-portarul`</sub>
+- [x] Patru feluri de a lovi mingea: latul, șiretul plin, exteriorul și vârful labei <sub>`3-ora-de-fotbal-lovirea-varf-exterior`</sub> → 🎬 `opt3-fotbal-lovirea-mingii`
+- [x] Preluarea mingii: rostogolite, cu șiretul plin și cu coapsa prin amortizare <sub>`3-ora-de-fotbal-preluarea-mingii`</sub> → 🎬 `opt3-fotbal-preluarea-mingii`
+- [x] Conducerea mingii cu interiorul, exteriorul și șiretul plin, printre jaloane, urmată de șut <sub>`3-ora-de-fotbal-conducerea-printre-jaloane`</sub> → 🎬 `opt3-fotbal-conducerea-sutul`
+- [x] Deposedarea din față și din lateral; protejarea mingii pe loc și din mișcare <sub>`3-ora-de-fotbal-deposedarea-protejarea`</sub> → 🎬 `opt3-fotbal-deposedarea-protejarea`
+- [x] Mișcarea înșelătoare (fenta) cu trunchiul <sub>`3-ora-de-fotbal-fenta-cu-trunchiul`</sub> → 🎬 `opt3-fotbal-fenta-trunchiul`
+- [x] Jocul portarului: prinderea, boxarea și repunerea mingii cu mâna și cu piciorul <sub>`3-ora-de-fotbal-portarul`</sub> → 🎬 `opt3-fotbal-portarul`
 
 **Tactica: atac și apărare**
 
-- [ ] Demarcajul și depășirea adversarului <sub>`3-ora-de-fotbal-demarcaj-depasire`</sub>
-- [ ] Pasa și combinația „un-doi” <sub>`3-ora-de-fotbal-pasa-un-doi`</sub>
-- [ ] Apărarea: marcajul și dublajul <sub>`3-ora-de-fotbal-marcaj-dublaj`</sub>
+- [x] Demarcajul și depășirea adversarului <sub>`3-ora-de-fotbal-demarcaj-depasire`</sub> → 🎬 `opt3-fotbal-demarcaj-depasire`
+- [x] Pasa și combinația „un-doi” <sub>`3-ora-de-fotbal-pasa-un-doi`</sub> → 🎬 `opt3-fotbal-pasa-un-doi`
+- [x] Apărarea: marcajul și dublajul <sub>`3-ora-de-fotbal-marcaj-dublaj`</sub> → 🎬 `opt3-fotbal-marcaj-dublaj`
 
 **Meciul 6×6: reguli și fair-play**
 
-- [ ] Meciul de fotbal 6×6: durata, înlocuirile, echipamentul, arbitrul și repunerea mingii în joc <sub>`3-ora-de-fotbal-regulile-meciului`</sub>
+- [x] Meciul de fotbal 6×6: durata, înlocuirile, echipamentul, arbitrul și repunerea mingii în joc <sub>`3-ora-de-fotbal-regulile-meciului`</sub> → 🎬 `opt3-fotbal-regulile-meciului`
 
 ### Clasele III–IV · Start în aventura cunoașterii Universului
 
@@ -2737,138 +2737,138 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 ### Clasa a IV-a · Educație prin minibaschet
 
-0/14 gata · 1 oră/săptămână · [Anexa nr. 1 la OMEC nr. 3595/20.03.2025](https://isjilfov.ro/img/atasamente/67f75a6a7759f_anexele_nr._1-7_la_omec_nr._3.595-2025.pdf)
+14/14 gata · 1 oră/săptămână · [Anexa nr. 1 la OMEC nr. 3595/20.03.2025](https://isjilfov.ro/img/atasamente/67f75a6a7759f_anexele_nr._1-7_la_omec_nr._3.595-2025.pdf)
 
 **Pregătirea corpului pentru minibaschet**
 
-- [ ] Viteză, forță, ambidextrie și echilibru pentru minibaschet <sub>`4-minibaschet-calitati-motrice`</sub>
-- [ ] Încălzirea, respirația de refacere și ajutorul reciproc <sub>`4-minibaschet-incalzirea-si-siguranta`</sub>
+- [x] Viteză, forță, ambidextrie și echilibru pentru minibaschet <sub>`4-minibaschet-calitati-motrice`</sub> → 🎬 `opt4-baschet-calitati-motrice`
+- [x] Încălzirea, respirația de refacere și ajutorul reciproc <sub>`4-minibaschet-incalzirea-si-siguranta`</sub> → 🎬 `opt4-baschet-incalzirea-siguranta`
 
 **Procedee tehnice în atac**
 
-- [ ] Mișcarea fără minge: alergare laterală, schimbări de direcție, sărituri <sub>`4-minibaschet-deplasari-fara-minge`</sub>
-- [ ] Pasele: de la piept, cu pământul și de deasupra capului <sub>`4-minibaschet-pasele`</sub>
-- [ ] Driblingul cu schimbare de direcție: prin față și printre picioare <sub>`4-minibaschet-driblingul-schimbare-directie`</sub>
-- [ ] Oprirea într-un timp și pivotarea <sub>`4-minibaschet-oprirea-si-pivotarea`</sub>
-- [ ] Aruncarea la coș din dribling și din alergare: cele două pășiri <sub>`4-minibaschet-aruncarea-la-cos`</sub>
+- [x] Mișcarea fără minge: alergare laterală, schimbări de direcție, sărituri <sub>`4-minibaschet-deplasari-fara-minge`</sub> → 🎬 `opt4-baschet-deplasari-fara-minge`
+- [x] Pasele: de la piept, cu pământul și de deasupra capului <sub>`4-minibaschet-pasele`</sub> → 🎬 `opt4-baschet-pasele`
+- [x] Driblingul cu schimbare de direcție: prin față și printre picioare <sub>`4-minibaschet-driblingul-schimbare-directie`</sub> → 🎬 `opt4-baschet-driblingul`
+- [x] Oprirea într-un timp și pivotarea <sub>`4-minibaschet-oprirea-si-pivotarea`</sub> → 🎬 `opt4-baschet-oprirea-pivotarea`
+- [x] Aruncarea la coș din dribling și din alergare: cele două pășiri <sub>`4-minibaschet-aruncarea-la-cos`</sub> → 🎬 `opt4-baschet-aruncarea-la-cos`
 
 **Acțiuni tactice**
 
-- [ ] Depășirea: oprire, fentă de aruncare, dribling și aruncare la coș <sub>`4-minibaschet-depasirea`</sub>
-- [ ] Trei feluri de marcaj în apărare <sub>`4-minibaschet-marcajul`</sub>
+- [x] Depășirea: oprire, fentă de aruncare, dribling și aruncare la coș <sub>`4-minibaschet-depasirea`</sub> → 🎬 `opt4-baschet-depasirea`
+- [x] Trei feluri de marcaj în apărare <sub>`4-minibaschet-marcajul`</sub> → 🎬 `opt4-baschet-marcajul`
 
 **Regulamentul de întrecere**
 
-- [ ] Regulamentul de întrecere: echipa, timpul de joc, punctele și schimbările <sub>`4-minibaschet-regulamentul-de-intrecere`</sub>
-- [ ] Abaterile frecvente: pașii și dublul dribling <sub>`4-minibaschet-abaterile-frecvente`</sub>
-- [ ] Greșeala personală <sub>`4-minibaschet-greseala-personala`</sub>
-- [ ] Arbitrul, semnalizările și rolurile din echipă <sub>`4-minibaschet-arbitrul-si-rolurile`</sub>
+- [x] Regulamentul de întrecere: echipa, timpul de joc, punctele și schimbările <sub>`4-minibaschet-regulamentul-de-intrecere`</sub> → 🎬 `opt4-baschet-regulamentul`
+- [x] Abaterile frecvente: pașii și dublul dribling <sub>`4-minibaschet-abaterile-frecvente`</sub> → 🎬 `opt4-baschet-abaterile`
+- [x] Greșeala personală <sub>`4-minibaschet-greseala-personala`</sub> → 🎬 `opt4-baschet-greseala-personala`
+- [x] Arbitrul, semnalizările și rolurile din echipă <sub>`4-minibaschet-arbitrul-si-rolurile`</sub> → 🎬 `opt4-baschet-arbitrul-rolurile`
 
 **Fair-play și comportament**
 
-- [ ] Fair-play: comunicare civilizată, acceptarea deciziilor, felicitarea adversarilor <sub>`4-minibaschet-fair-play`</sub>
+- [x] Fair-play: comunicare civilizată, acceptarea deciziilor, felicitarea adversarilor <sub>`4-minibaschet-fair-play`</sub> → 🎬 `opt4-baschet-fair-play`
 
 ### Clasa a IV-a · Minihandbal – mișcare, joc și fair-play
 
-0/13 gata · 1 oră/săptămână · [Anexa nr. 5 la OMEC nr. 3595/20.03.2025](https://isjilfov.ro/img/atasamente/67f75a6a7759f_anexele_nr._1-7_la_omec_nr._3.595-2025.pdf)
+13/13 gata · 1 oră/săptămână · [Anexa nr. 5 la OMEC nr. 3595/20.03.2025](https://isjilfov.ro/img/atasamente/67f75a6a7759f_anexele_nr._1-7_la_omec_nr._3.595-2025.pdf)
 
 **Pregătirea corpului pentru minihandbal**
 
-- [ ] Viteză, forță și rezistență pentru minihandbal <sub>`4-minihandbal-calitati-motrice`</sub>
-- [ ] Hidratarea, încălzirea și siguranța în joc <sub>`4-minihandbal-hidratarea-si-siguranta`</sub>
+- [x] Viteză, forță și rezistență pentru minihandbal <sub>`4-minihandbal-calitati-motrice`</sub> → 🎬 `opt4-handbal-calitati-motrice`
+- [x] Hidratarea, încălzirea și siguranța în joc <sub>`4-minihandbal-hidratarea-si-siguranta`</sub> → 🎬 `opt4-handbal-hidratare-siguranta`
 
 **Procedee tehnice în atac**
 
-- [ ] Mișcarea în teren: alergare șerpuită, schimbări de direcție, deplasări <sub>`4-minihandbal-miscarea-in-teren`</sub>
-- [ ] Ținerea mingii cu o mână și pasa zvârlită <sub>`4-minihandbal-pasarea-zvarlita`</sub>
-- [ ] Driblingul pe loc și din deplasare. Dublul dribling <sub>`4-minihandbal-driblingul`</sub>
-- [ ] Aruncarea la poartă zvârlită de deasupra umărului <sub>`4-minihandbal-aruncarea-la-poarta`</sub>
-- [ ] Fenta: schimbarea simplă și dublă de direcție <sub>`4-minihandbal-fenta`</sub>
+- [x] Mișcarea în teren: alergare șerpuită, schimbări de direcție, deplasări <sub>`4-minihandbal-miscarea-in-teren`</sub> → 🎬 `opt4-handbal-miscarea-in-teren`
+- [x] Ținerea mingii cu o mână și pasa zvârlită <sub>`4-minihandbal-pasarea-zvarlita`</sub> → 🎬 `opt4-handbal-pasa-zvarlita`
+- [x] Driblingul pe loc și din deplasare. Dublul dribling <sub>`4-minihandbal-driblingul`</sub> → 🎬 `opt4-handbal-driblingul`
+- [x] Aruncarea la poartă zvârlită de deasupra umărului <sub>`4-minihandbal-aruncarea-la-poarta`</sub> → 🎬 `opt4-handbal-aruncarea-la-poarta`
+- [x] Fenta: schimbarea simplă și dublă de direcție <sub>`4-minihandbal-fenta`</sub> → 🎬 `opt4-handbal-fenta`
 
 **Procedee tehnice în apărare**
 
-- [ ] În apărare: poziția, atacarea adversarului cu corpul și marcajul strâns <sub>`4-minihandbal-apararea-marcajul-strans`</sub>
-- [ ] Scoaterea mingii, închiderea culoarelor și schimbul de oameni <sub>`4-minihandbal-scoaterea-mingii-predare-preluare`</sub>
+- [x] În apărare: poziția, atacarea adversarului cu corpul și marcajul strâns <sub>`4-minihandbal-apararea-marcajul-strans`</sub> → 🎬 `opt4-handbal-marcajul-strans`
+- [x] Scoaterea mingii, închiderea culoarelor și schimbul de oameni <sub>`4-minihandbal-scoaterea-mingii-predare-preluare`</sub> → 🎬 `opt4-handbal-scoaterea-mingii`
 
 **Postul de portar**
 
-- [ ] Portarul: plasamentul, respingerea mingii și lansarea contraatacului <sub>`4-minihandbal-portarul`</sub>
+- [x] Portarul: plasamentul, respingerea mingii și lansarea contraatacului <sub>`4-minihandbal-portarul`</sub> → 🎬 `opt4-handbal-portarul`
 
 **Acțiuni tactice individuale**
 
-- [ ] Demarcajul direct, angajarea pivotului, replierea și marcajul adversarului direct <sub>`4-minihandbal-tactica`</sub>
+- [x] Demarcajul direct, angajarea pivotului, replierea și marcajul adversarului direct <sub>`4-minihandbal-tactica`</sub> → 🎬 `opt4-handbal-tactica`
 
 **Regulamentul și arbitrajul**
 
-- [ ] Regulamentul în joc și rolul de arbitru <sub>`4-minihandbal-regulamentul-si-arbitrul`</sub>
+- [x] Regulamentul în joc și rolul de arbitru <sub>`4-minihandbal-regulamentul-si-arbitrul`</sub> → 🎬 `opt4-handbal-regulament-arbitru`
 
 **Fair-play și comportament**
 
-- [ ] Fair-play: roluri în echipă, comunicare civilizată, medierea conflictelor <sub>`4-minihandbal-fair-play`</sub>
+- [x] Fair-play: roluri în echipă, comunicare civilizată, medierea conflictelor <sub>`4-minihandbal-fair-play`</sub> → 🎬 `opt4-handbal-fair-play`
 
 ### Clasa a IV-a · Ora de fotbal
 
-0/12 gata · 1 oră/săptămână · [Anexa nr. 2 la OMEC nr. 4442/30.06.2025](https://cdn.edupedu.ro/wp-content/uploads/2025/07/Optional-Ora-de-fotbal-Monitorul-Oficial-Partea-I-nr.-634Bis.pdf)
+12/12 gata · 1 oră/săptămână · [Anexa nr. 2 la OMEC nr. 4442/30.06.2025](https://cdn.edupedu.ro/wp-content/uploads/2025/07/Optional-Ora-de-fotbal-Monitorul-Oficial-Partea-I-nr.-634Bis.pdf)
 
 **Sănătate și efort**
 
-- [ ] Mă măsor și mă compar: parametrii corpului meu și valorile normale pentru vârsta mea <sub>`4-ora-de-fotbal-masuratori-corp`</sub>
-- [ ] Rolul respirației în efort și în refacere; ne ajutăm la exerciții <sub>`4-ora-de-fotbal-respiratia-efort-refacere`</sub>
+- [x] Mă măsor și mă compar: parametrii corpului meu și valorile normale pentru vârsta mea <sub>`4-ora-de-fotbal-masuratori-corp`</sub> → 🎬 `opt4-fotbal-masuratori-corp`
+- [x] Rolul respirației în efort și în refacere; ne ajutăm la exerciții <sub>`4-ora-de-fotbal-respiratia-efort-refacere`</sub> → 🎬 `opt4-fotbal-respiratia-efort`
 
 **Tehnica jocului**
 
-- [ ] Lovirea mingii cu genunchiul (și recapitularea celorlalte suprafețe de lovire) <sub>`4-ora-de-fotbal-lovirea-genunchi`</sub>
-- [ ] Preluarea mingii cu pieptul și cu coapsa prin amortizare <sub>`4-ora-de-fotbal-preluarea-piept-coapsa`</sub>
-- [ ] Mișcări înșelătoare cu piciorul, din poziție statică și din deplasare <sub>`4-ora-de-fotbal-fenta-cu-piciorul`</sub>
-- [ ] Jocul portarului: repunerea mingii în joc cu mâna și cu piciorul <sub>`4-ora-de-fotbal-portarul`</sub>
+- [x] Lovirea mingii cu genunchiul (și recapitularea celorlalte suprafețe de lovire) <sub>`4-ora-de-fotbal-lovirea-genunchi`</sub> → 🎬 `opt4-fotbal-lovirea-genunchi`
+- [x] Preluarea mingii cu pieptul și cu coapsa prin amortizare <sub>`4-ora-de-fotbal-preluarea-piept-coapsa`</sub> → 🎬 `opt4-fotbal-preluarea-piept-coapsa`
+- [x] Mișcări înșelătoare cu piciorul, din poziție statică și din deplasare <sub>`4-ora-de-fotbal-fenta-cu-piciorul`</sub> → 🎬 `opt4-fotbal-fenta-cu-piciorul`
+- [x] Jocul portarului: repunerea mingii în joc cu mâna și cu piciorul <sub>`4-ora-de-fotbal-portarul`</sub> → 🎬 `opt4-fotbal-portarul`
 
 **Tactica: atac și apărare**
 
-- [ ] Pasele în doi din alergare <sub>`4-ora-de-fotbal-pase-in-doi`</sub>
-- [ ] Un-doi și combinațiile între doi-trei jucători, încheiate cu șut la poartă <sub>`4-ora-de-fotbal-combinatii-un-doi`</sub>
-- [ ] Apărarea: marcajul, dublajul și deposedarea din lateral <sub>`4-ora-de-fotbal-marcaj-dublaj`</sub>
+- [x] Pasele în doi din alergare <sub>`4-ora-de-fotbal-pase-in-doi`</sub> → 🎬 `opt4-fotbal-pase-in-doi`
+- [x] Un-doi și combinațiile între doi-trei jucători, încheiate cu șut la poartă <sub>`4-ora-de-fotbal-combinatii-un-doi`</sub> → 🎬 `opt4-fotbal-un-doi-combinatii`
+- [x] Apărarea: marcajul, dublajul și deposedarea din lateral <sub>`4-ora-de-fotbal-marcaj-dublaj`</sub> → 🎬 `opt4-fotbal-marcaj-dublaj`
 
 **Regulament, organizare și comportament**
 
-- [ ] Faulturile: lovitura liberă directă și indirectă, lovitura de pedeapsă, cartonașele <sub>`4-ora-de-fotbal-faulturi-sanctiuni`</sub>
-- [ ] Organizăm un turneu: roluri (arbitru de linie, scorer), punctajul 3-1-0 și departajarea <sub>`4-ora-de-fotbal-organizam-un-turneu`</sub>
-- [ ] Comportamentul în lecție, în afara lecției și în întreceri; responsabilitățile în echipă <sub>`4-ora-de-fotbal-comportament`</sub>
+- [x] Faulturile: lovitura liberă directă și indirectă, lovitura de pedeapsă, cartonașele <sub>`4-ora-de-fotbal-faulturi-sanctiuni`</sub> → 🎬 `opt4-fotbal-faulturi-sanctiuni`
+- [x] Organizăm un turneu: roluri (arbitru de linie, scorer), punctajul 3-1-0 și departajarea <sub>`4-ora-de-fotbal-organizam-un-turneu`</sub> → 🎬 `opt4-fotbal-turneu`
+- [x] Comportamentul în lecție, în afara lecției și în întreceri; responsabilitățile în echipă <sub>`4-ora-de-fotbal-comportament`</sub> → 🎬 `opt4-fotbal-comportament`
 
 ### Clasa a IV-a · Viitorii olimpioni
 
-0/14 gata · 1 oră/săptămână · [Anexa nr. 3 la OMEC nr. 3595/20.03.2025](https://isjilfov.ro/img/atasamente/67f75a6a7759f_anexele_nr._1-7_la_omec_nr._3.595-2025.pdf)
+14/14 gata · 1 oră/săptămână · [Anexa nr. 3 la OMEC nr. 3595/20.03.2025](https://isjilfov.ro/img/atasamente/67f75a6a7759f_anexele_nr._1-7_la_omec_nr._3.595-2025.pdf)
 
 **Jocurile Olimpice antice**
 
-- [ ] Cum au apărut Jocurile Olimpice: mituri și dovezi istorice <sub>`4-viitorii-olimpioni-geneza-jocurilor-antice`</sub>
-- [ ] Grecia antică și Olympia <sub>`4-viitorii-olimpioni-olympia`</sub>
-- [ ] Atleții, probele de concurs și ceremonialul olimpic antic <sub>`4-viitorii-olimpioni-atletii-si-probele`</sub>
-- [ ] Idealul atletic și eroii Jocurilor de la Olympia <sub>`4-viitorii-olimpioni-idealul-atletic-eroii`</sub>
+- [x] Cum au apărut Jocurile Olimpice: mituri și dovezi istorice <sub>`4-viitorii-olimpioni-geneza-jocurilor-antice`</sub> → 🎬 `opt4-olimpioni-geneza`
+- [x] Grecia antică și Olympia <sub>`4-viitorii-olimpioni-olympia`</sub> → 🎬 `opt4-olimpioni-olympia`
+- [x] Atleții, probele de concurs și ceremonialul olimpic antic <sub>`4-viitorii-olimpioni-atletii-si-probele`</sub> → 🎬 `opt4-olimpioni-atletii-probele`
+- [x] Idealul atletic și eroii Jocurilor de la Olympia <sub>`4-viitorii-olimpioni-idealul-atletic-eroii`</sub> → 🎬 `opt4-olimpioni-idealul-atletic`
 
 **Jocurile Olimpice moderne și Paralimpice**
 
-- [ ] Jocurile Olimpice moderne: Pierre de Coubertin, ediții de vară și de iarnă <sub>`4-viitorii-olimpioni-jocurile-moderne`</sub>
-- [ ] Jocurile Paralimpice <sub>`4-viitorii-olimpioni-jocurile-paralimpice`</sub>
+- [x] Jocurile Olimpice moderne: Pierre de Coubertin, ediții de vară și de iarnă <sub>`4-viitorii-olimpioni-jocurile-moderne`</sub> → 🎬 `opt4-olimpioni-jocurile-moderne`
+- [x] Jocurile Paralimpice <sub>`4-viitorii-olimpioni-jocurile-paralimpice`</sub> → 🎬 `opt4-olimpioni-paralimpice`
 
 **Valorile olimpismului**
 
-- [ ] Valorile olimpismului: fair-play, prietenie, excelență, curaj, egalitate și incluziune <sub>`4-viitorii-olimpioni-valorile-olimpismului`</sub>
+- [x] Valorile olimpismului: fair-play, prietenie, excelență, curaj, egalitate și incluziune <sub>`4-viitorii-olimpioni-valorile-olimpismului`</sub> → 🎬 `opt4-olimpioni-valorile`
 
 **Simbolurile olimpice**
 
-- [ ] Cercurile olimpice, steagul, flacăra și torța olimpică <sub>`4-viitorii-olimpioni-cercurile-steagul-flacara`</sub>
-- [ ] Porumbeii păcii, ramura de măslin, deviza, imnul și jurământul <sub>`4-viitorii-olimpioni-deviza-imnul-juramantul`</sub>
-- [ ] Mascotele și medaliile olimpice <sub>`4-viitorii-olimpioni-mascotele-si-medaliile`</sub>
+- [x] Cercurile olimpice, steagul, flacăra și torța olimpică <sub>`4-viitorii-olimpioni-cercurile-steagul-flacara`</sub> → 🎬 `opt4-olimpioni-cercuri-flacara`
+- [x] Porumbeii păcii, ramura de măslin, deviza, imnul și jurământul <sub>`4-viitorii-olimpioni-deviza-imnul-juramantul`</sub> → 🎬 `opt4-olimpioni-deviza-imnul`
+- [x] Mascotele și medaliile olimpice <sub>`4-viitorii-olimpioni-mascotele-si-medaliile`</sub> → 🎬 `opt4-olimpioni-mascote-medalii`
 
 **Mișcarea olimpică**
 
-- [ ] Comitetele olimpice și paralimpice și academiile olimpice <sub>`4-viitorii-olimpioni-comitete-si-academii`</sub>
-- [ ] Celebrăm olimpismul: Ziua Olimpică și Cercul Olimpic școlar <sub>`4-viitorii-olimpioni-celebrarea-olimpismului`</sub>
+- [x] Comitetele olimpice și paralimpice și academiile olimpice <sub>`4-viitorii-olimpioni-comitete-si-academii`</sub> → 🎬 `opt4-olimpioni-comitete-academii`
+- [x] Celebrăm olimpismul: Ziua Olimpică și Cercul Olimpic școlar <sub>`4-viitorii-olimpioni-celebrarea-olimpismului`</sub> → 🎬 `opt4-olimpioni-ziua-olimpica`
 
 **România la Jocurile Olimpice**
 
-- [ ] Înființarea Comitetului Olimpic Român și participarea României la J.O. <sub>`4-viitorii-olimpioni-comitetul-olimpic-roman`</sub>
-- [ ] Palmaresul României și campionii olimpici români <sub>`4-viitorii-olimpioni-campionii-romaniei`</sub>
+- [x] Înființarea Comitetului Olimpic Român și participarea României la J.O. <sub>`4-viitorii-olimpioni-comitetul-olimpic-roman`</sub> → 🎬 `opt4-olimpioni-cor`
+- [x] Palmaresul României și campionii olimpici români <sub>`4-viitorii-olimpioni-campionii-romaniei`</sub> → 🎬 `opt4-olimpioni-campionii-romaniei`
 
 ## Lecții animate fără legătură cu programa
 
@@ -2885,6 +2885,32 @@ Lecții animate care nu au încă `programa` completat (sau sunt în afara progr
 
 ## Publicate fără voci
 
+- `italiana-culori`
+- `italiana-salut`
+- `opt0-fotbal-conducerea-mingii`
+- `opt0-fotbal-deposedarea-protejarea`
+- `opt0-fotbal-echipa-mea`
+- `opt0-fotbal-echipamentul`
+- `opt0-fotbal-fair-play`
+- `opt0-fotbal-igiena`
+- `opt0-fotbal-jocul-bilateral`
+- `opt0-fotbal-jocuri-stafete`
+- `opt0-fotbal-lovirea-mingii`
+- `opt0-fotbal-mers-alergare-sarituri`
+- `opt0-fotbal-preluarea-mingii`
+- `opt0-fotbal-sutul-la-poarta`
+- `opt1-fotbal-ajutor-reciproc`
+- `opt1-fotbal-conducerea-mingii`
+- `opt1-fotbal-corpul-meu`
+- `opt1-fotbal-deposedarea-protejarea`
+- `opt1-fotbal-inceperea-repunerea`
+- `opt1-fotbal-pasa-cu-latul`
+- `opt1-fotbal-portarul`
+- `opt1-fotbal-preluarea-mingii`
+- `opt1-fotbal-respect-intreceri`
+- `opt1-fotbal-siretul-plin`
+- `opt1-fotbal-sutul-la-poarta`
+- `opt1-fotbal-trasee-aplicative`
 - `opt2-comunicare-actor-in-societate`
 - `opt2-comunicare-bastonul-cuvantului`
 - `opt2-comunicare-ce-cum-invat`
@@ -2897,6 +2923,18 @@ Lecții animate care nu au încă `programa` completat (sau sunt în afara progr
 - `opt2-comunicare-rolurile-mele`
 - `opt2-comunicare-situatia-problema`
 - `opt2-comunicare-verbal-nonverbal`
+- `opt2-fotbal-conducerea-jaloane`
+- `opt2-fotbal-demarcajul-pasa`
+- `opt2-fotbal-depasirea-adversarului`
+- `opt2-fotbal-faulturi-cartonase`
+- `opt2-fotbal-incalzirea-siguranta`
+- `opt2-fotbal-inima-respiratia`
+- `opt2-fotbal-lovirea-mingii`
+- `opt2-fotbal-marcajul`
+- `opt2-fotbal-portarul`
+- `opt2-fotbal-preluarea-coapsa-piept`
+- `opt2-fotbal-protejarea-deposedarea`
+- `opt2-fotbal-roluri-arbitru`
 - `opt2-nutritie-alergii-intolerante`
 - `opt2-nutritie-branzeturi-cereale`
 - `opt2-nutritie-bucataria-regiunilor`
@@ -2948,6 +2986,19 @@ Lecții animate care nu au încă `programa` completat (sau sunt în afara progr
 - `opt3-audiovizual-scenariul`
 - `opt3-audiovizual-sunete-emotii`
 - `opt3-audiovizual-sunetul`
+- `opt3-baschet-apararea-marcajul`
+- `opt3-baschet-aruncare-de-pe-loc`
+- `opt3-baschet-aruncare-din-dribling`
+- `opt3-baschet-calitati-motrice`
+- `opt3-baschet-ce-este`
+- `opt3-baschet-driblingul`
+- `opt3-baschet-fair-play`
+- `opt3-baschet-incalzire-siguranta`
+- `opt3-baschet-pase-de-la-piept`
+- `opt3-baschet-pozitia-deplasari`
+- `opt3-baschet-schimbari-echipament`
+- `opt3-baschet-tactica-in-atac`
+- `opt3-baschet-timpul-punctele`
 - `opt3-comunicare-a-cere-si-a-da`
 - `opt3-comunicare-a-primi-si-a-refuza`
 - `opt3-comunicare-coleg-sau-prieten`
@@ -2970,6 +3021,31 @@ Lecții animate care nu au încă `programa` completat (sau sunt în afara progr
 - `opt3-design-prezentare-reflectie`
 - `opt3-design-problema-oportunitate`
 - `opt3-design-reutilizare-creativa`
+- `opt3-fotbal-conducerea-sutul`
+- `opt3-fotbal-demarcaj-depasire`
+- `opt3-fotbal-deposedarea-protejarea`
+- `opt3-fotbal-fenta-trunchiul`
+- `opt3-fotbal-igiena`
+- `opt3-fotbal-lovirea-mingii`
+- `opt3-fotbal-marcaj-dublaj`
+- `opt3-fotbal-pasa-un-doi`
+- `opt3-fotbal-portarul`
+- `opt3-fotbal-postura-sanatatea`
+- `opt3-fotbal-preluarea-mingii`
+- `opt3-fotbal-regulile-meciului`
+- `opt3-handbal-apararea`
+- `opt3-handbal-aruncarea-la-poarta`
+- `opt3-handbal-calitati-motrice`
+- `opt3-handbal-ce-este`
+- `opt3-handbal-driblingul`
+- `opt3-handbal-fair-play`
+- `opt3-handbal-incalzire-siguranta`
+- `opt3-handbal-miscarea-in-teren`
+- `opt3-handbal-pasarea`
+- `opt3-handbal-portarul`
+- `opt3-handbal-regulamentul`
+- `opt3-handbal-tactica`
+- `opt3-handbal-tinerea-prinderea`
 - `opt3-rutier-asa-da-asa-nu`
 - `opt3-rutier-autobuz-aglomerat`
 - `opt3-rutier-calatoria-si-coborarea`
@@ -3011,6 +3087,20 @@ Lecții animate care nu au încă `programa` completat (sau sunt în afara progr
 - `opt3-univers-stele-galaxii`
 - `opt3-univers-sunetul-ecoul`
 - `opt3-univers-viata-in-spatiu`
+- `opt4-baschet-abaterile`
+- `opt4-baschet-arbitrul-rolurile`
+- `opt4-baschet-aruncarea-la-cos`
+- `opt4-baschet-calitati-motrice`
+- `opt4-baschet-depasirea`
+- `opt4-baschet-deplasari-fara-minge`
+- `opt4-baschet-driblingul`
+- `opt4-baschet-fair-play`
+- `opt4-baschet-greseala-personala`
+- `opt4-baschet-incalzirea-siguranta`
+- `opt4-baschet-marcajul`
+- `opt4-baschet-oprirea-pivotarea`
+- `opt4-baschet-pasele`
+- `opt4-baschet-regulamentul`
 - `opt4-comunicare-a-oferi-si-a-refuza`
 - `opt4-comunicare-actor-receptor-observator`
 - `opt4-comunicare-anturajul`
@@ -3036,6 +3126,45 @@ Lecții animate care nu au încă `programa` completat (sau sunt în afara progr
 - `opt4-design-plimbarea-empatica`
 - `opt4-design-prezentarea`
 - `opt4-design-situatia-ideala`
+- `opt4-fotbal-comportament`
+- `opt4-fotbal-faulturi-sanctiuni`
+- `opt4-fotbal-fenta-cu-piciorul`
+- `opt4-fotbal-lovirea-genunchi`
+- `opt4-fotbal-marcaj-dublaj`
+- `opt4-fotbal-masuratori-corp`
+- `opt4-fotbal-pase-in-doi`
+- `opt4-fotbal-portarul`
+- `opt4-fotbal-preluarea-piept-coapsa`
+- `opt4-fotbal-respiratia-efort`
+- `opt4-fotbal-turneu`
+- `opt4-fotbal-un-doi-combinatii`
+- `opt4-handbal-aruncarea-la-poarta`
+- `opt4-handbal-calitati-motrice`
+- `opt4-handbal-driblingul`
+- `opt4-handbal-fair-play`
+- `opt4-handbal-fenta`
+- `opt4-handbal-hidratare-siguranta`
+- `opt4-handbal-marcajul-strans`
+- `opt4-handbal-miscarea-in-teren`
+- `opt4-handbal-pasa-zvarlita`
+- `opt4-handbal-portarul`
+- `opt4-handbal-regulament-arbitru`
+- `opt4-handbal-scoaterea-mingii`
+- `opt4-handbal-tactica`
+- `opt4-olimpioni-atletii-probele`
+- `opt4-olimpioni-campionii-romaniei`
+- `opt4-olimpioni-cercuri-flacara`
+- `opt4-olimpioni-comitete-academii`
+- `opt4-olimpioni-cor`
+- `opt4-olimpioni-deviza-imnul`
+- `opt4-olimpioni-geneza`
+- `opt4-olimpioni-idealul-atletic`
+- `opt4-olimpioni-jocurile-moderne`
+- `opt4-olimpioni-mascote-medalii`
+- `opt4-olimpioni-olympia`
+- `opt4-olimpioni-paralimpice`
+- `opt4-olimpioni-valorile`
+- `opt4-olimpioni-ziua-olimpica`
 - `opt4-rutier-accidentul`
 - `opt4-rutier-atitudine-preventiva`
 - `opt4-rutier-ce-fac-la-accident`
@@ -3045,3 +3174,5 @@ Lecții animate care nu au încă `programa` completat (sau sunt în afara progr
 - `opt4-rutier-reguli-vreme-rea`
 - `opt4-rutier-riscuri-in-grup`
 - `opt4-rutier-sa-fim-vazuti`
+- `spaniola-culori`
+- `spaniola-salut`

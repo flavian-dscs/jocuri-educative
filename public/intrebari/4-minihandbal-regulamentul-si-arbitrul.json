@@ -1,0 +1,1500 @@
+{
+ "id": "4-minihandbal-regulamentul-si-arbitrul",
+ "titlu": "Regulamentul în joc și rolul de arbitru",
+ "clasa": 4,
+ "materie": "minihandbal",
+ "usor": [
+  [
+   "Câte reprize are un meci de minihandbal?",
+   "două",
+   [
+    "una singură",
+    "cinci",
+    "zece"
+   ],
+   "Cu o pauză între ele."
+  ],
+  [
+   "Cât durează o repriză?",
+   "15 minute",
+   [
+    "o oră întreagă",
+    "2 minute",
+    "o zi"
+   ],
+   "Două reprize de câte 15 minute."
+  ],
+  [
+   "Ce este între cele două reprize?",
+   "o pauză",
+   [
+    "o a treia repriză, mai lungă",
+    "un alt meci",
+    "nimic"
+   ],
+   "Ne odihnim și bem apă."
+  ],
+  [
+   "Cine joacă în echipele de minihandbal-mixt?",
+   "fete și băieți împreună",
+   [
+    "doar băieții, fără fete",
+    "doar fetele",
+    "doar profesorii"
+   ],
+   "Echipe mixte."
+  ],
+  [
+   "Iese o fată din teren. Cine intră?",
+   "o fată",
+   [
+    "un băiat",
+    "arbitrul",
+    "antrenorul"
+   ],
+   "Fată cu fată."
+  ],
+  [
+   "Iese un băiat din teren. Cine intră?",
+   "un băiat",
+   [
+    "o fată",
+    "portarul advers",
+    "nimeni"
+   ],
+   "Băiat cu băiat."
+  ],
+  [
+   "Cât durează eliminarea la minihandbal?",
+   "1 minut",
+   [
+    "o repriză întreagă",
+    "tot meciul",
+    "10 minute"
+   ],
+   "Un minut pe bancă."
+  ],
+  [
+   "Unde stă jucătorul eliminat?",
+   "pe bancă",
+   [
+    "în poarta proprie",
+    "la centru",
+    "în tribună"
+   ],
+   "Echipa joacă în minus."
+  ],
+  [
+   "Câți jucători are echipa în timpul eliminării?",
+   "cu unul mai puțin",
+   [
+    "cu unul mai mult decât adversarii",
+    "la fel",
+    "niciunul"
+   ],
+   "Joacă în inferioritate."
+  ],
+  [
+   "Cine conduce meciul?",
+   "arbitrii",
+   [
+    "spectatorii din tribună",
+    "căpitanii",
+    "portarii"
+   ],
+   "Arbitrii aplică regulile."
+  ],
+  [
+   "Respectăm deciziile arbitrului.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Chiar dacă nu ne plac."
+  ],
+  [
+   "Câți pași ai voie cu mingea în mână?",
+   "cel mult 3",
+   [
+    "oricâți vrei, fără limită",
+    "10",
+    "niciunul"
+   ],
+   "Regula pașilor."
+  ],
+  [
+   "Câte secunde poți ține mingea în mână?",
+   "cel mult 3",
+   [
+    "un minut întreg",
+    "10",
+    "oricât"
+   ],
+   "Regula secundelor."
+  ],
+  [
+   "Ce e dublul dribling?",
+   "dribling, prindere, apoi iar dribling",
+   [
+    "o pasă la un coleg, apoi încă o pasă lungă",
+    "o aruncare",
+    "o fentă"
+   ],
+   "E greșeală."
+  ],
+  [
+   "Al cui este semicercul?",
+   "al portarului",
+   [
+    "al jucătorilor de câmp, al tuturor",
+    "al arbitrului",
+    "al antrenorului"
+   ],
+   "Doar portarul stă acolo."
+  ],
+  [
+   "Ce primesc adversarii după o greșeală de pași?",
+   "o aruncare liberă",
+   [
+    "un gol, imediat",
+    "o eliminare",
+    "nimic"
+   ],
+   "Mingea trece la ei."
+  ],
+  [
+   "Ce se dă dacă un jucător de câmp intră în semicerc?",
+   "mingea trece la adversari",
+   [
+    "un gol pentru echipa lui, imediat",
+    "nimic",
+    "o pauză"
+   ],
+   "Semicercul e al portarului."
+  ],
+  [
+   "Avem voie să împingem adversarul?",
+   "nu",
+   [
+    "da, ușor",
+    "da, oricând",
+    "da, dacă e mare"
+   ],
+   "E fault."
+  ],
+  [
+   "Ce se dă pentru un împins?",
+   "aruncare liberă",
+   [
+    "gol pentru cel care a împins",
+    "nimic",
+    "repunere de la centru"
+   ],
+   "Faultul."
+  ],
+  [
+   "Ce poate primi un jucător pentru o abatere gravă?",
+   "eliminare de 1 minut",
+   [
+    "o medalie pentru curaj",
+    "un gol",
+    "nimic"
+   ],
+   "Consecința."
+  ],
+  [
+   "Ce se dă când un fault strică o ocazie clară de gol?",
+   "aruncare de pedeapsă",
+   [
+    "repunere de la centru",
+    "o pauză",
+    "nimic"
+   ],
+   "Pedeapsa."
+  ],
+  [
+   "Care e semnalul auditiv al arbitrului?",
+   "fluierul",
+   [
+    "tabela de scor",
+    "mingea",
+    "banca"
+   ],
+   "Sunetul fluierului."
+  ],
+  [
+   "Ce face fluierul?",
+   "oprește și pornește jocul",
+   [
+    "cântă melodii vesele în pauza meciului",
+    "aprinde luminile",
+    "nimic"
+   ],
+   "Semnal auditiv."
+  ],
+  [
+   "Ce arată arbitrul cu brațul întins?",
+   "încotro se dă mingea",
+   [
+    "unde e vestiarul",
+    "cine e cel mai bun",
+    "ora"
+   ],
+   "Semnal vizual."
+  ],
+  [
+   "Ce semn face arbitrul pentru pași?",
+   "rotește mâinile",
+   [
+    "bate din palme de trei ori",
+    "sare",
+    "fluieră doar"
+   ],
+   "Semnal vizual."
+  ],
+  [
+   "Ce semn face arbitrul pentru dublu dribling?",
+   "mișcă mâinile sus-jos",
+   [
+    "rotește mâinile",
+    "bate din picioare",
+    "nimic"
+   ],
+   "Ca un dribling."
+  ],
+  [
+   "Ce sunt semnalele vizuale?",
+   "semnele făcute cu brațele",
+   [
+    "sunetele fluierului",
+    "strigătele publicului",
+    "nimic"
+   ],
+   "Le vedem cu ochii."
+  ],
+  [
+   "Ce sunt semnalele auditive?",
+   "semnalele pe care le auzim",
+   [
+    "semnele făcute de arbitru cu brațele",
+    "tricourile",
+    "nimic"
+   ],
+   "Fluierul."
+  ],
+  [
+   "Poți fi și tu arbitru la ore.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Copiii învață și rolul de arbitru."
+  ],
+  [
+   "Cum trebuie să fie un arbitru?",
+   "corect cu ambele echipe",
+   [
+    "de partea prietenilor lui",
+    "supărat",
+    "grăbit"
+   ],
+   "Corectitudine."
+  ],
+  [
+   "Arbitrul fluieră și pentru prietenii lui.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Regulile sunt pentru toți."
+  ],
+  [
+   "Unde stă arbitrul în timpul jocului?",
+   "aproape de fază",
+   [
+    "în mijlocul jucătorilor, în calea lor",
+    "pe bancă",
+    "în vestiar"
+   ],
+   "Vede bine fără să încurce."
+  ],
+  [
+   "Cum fluieră arbitrul?",
+   "scurt și clar",
+   [
+    "foarte încet, ca să nu audă nimeni",
+    "tot timpul",
+    "deloc"
+   ],
+   "Toți trebuie să audă."
+  ],
+  [
+   "Ce face jucătorul care nu a înțeles decizia?",
+   "întreabă politicos, prin căpitan",
+   [
+    "țipă la arbitru",
+    "aruncă mingea",
+    "pleacă"
+   ],
+   "Respect."
+  ],
+  [
+   "Ce facem dacă nu suntem de acord cu arbitrul?",
+   "acceptăm decizia",
+   [
+    "ne certăm cu el",
+    "plângem",
+    "ieșim din joc"
+   ],
+   "Fair-play."
+  ],
+  [
+   "Arbitrul de la ore e și el un copil care învață.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Îl respectăm."
+  ],
+  [
+   "Ce face arbitrul la începutul meciului?",
+   "fluieră începerea jocului",
+   [
+    "pleacă acasă",
+    "se așază pe bancă",
+    "dă gol"
+   ],
+   "Pornește jocul."
+  ],
+  [
+   "Ce face arbitrul la finalul reprizei?",
+   "fluieră sfârșitul reprizei",
+   [
+    "mai lasă jocul o oră",
+    "tace",
+    "pleacă"
+   ],
+   "Timpul s-a terminat."
+  ],
+  [
+   "De ce avem reguli în joc?",
+   "ca jocul să fie corect și sigur",
+   [
+    "ca jocul să fie mai încurcat",
+    "nu avem",
+    "ca să pierdem"
+   ],
+   "Ordine și siguranță."
+  ],
+  [
+   "Ce se întâmplă cu o echipă care are un jucător eliminat?",
+   "joacă un minut cu unul mai puțin",
+   [
+    "câștigă un gol automat",
+    "se oprește meciul",
+    "nimic"
+   ],
+   "Inferioritate."
+  ],
+  [
+   "După un minut, jucătorul eliminat...",
+   "poate intra din nou",
+   [
+    "stă pe bancă până la final",
+    "pleacă acasă",
+    "devine arbitru"
+   ],
+   "Pedeapsa se termină."
+  ],
+  [
+   "Cine poate intra după eliminarea unei fete?",
+   "o fată",
+   [
+    "un băiat",
+    "antrenorul",
+    "arbitrul"
+   ],
+   "Tot fată cu fată."
+  ],
+  [
+   "Ce face arbitrul după un gol?",
+   "fluieră, iar jocul se reia",
+   [
+    "oprește meciul definitiv, pentru totdeauna",
+    "pleacă",
+    "dă încă un gol"
+   ],
+   "Reluarea."
+  ],
+  [
+   "De ce schimbăm fată cu fată?",
+   "ca echipele să rămână mixte",
+   [
+    "ca băieții să joace mai mult",
+    "nu schimbăm",
+    "ca fetele să plece"
+   ],
+   "Echilibru."
+  ],
+  [
+   "Ce face arbitrul când un jucător se lovește?",
+   "oprește jocul",
+   [
+    "lasă jocul să continue oricum",
+    "pleacă",
+    "râde"
+   ],
+   "Siguranța."
+  ],
+  [
+   "Cine anunță profesorul când un copil se lovește?",
+   "arbitrul sau colegii",
+   [
+    "nimeni, continuăm",
+    "spectatorii",
+    "adversarii doar"
+   ],
+   "Siguranța."
+  ],
+  [
+   "Arbitrul poate da aruncare de pedeapsă.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Pentru ocazia clară stricată."
+  ],
+  [
+   "Ce face arbitrul după ce fluieră o greșeală?",
+   "face semnul și arată direcția",
+   [
+    "pleacă din teren, fără să spună nimic",
+    "se ceartă",
+    "tace"
+   ],
+   "Explicăm decizia."
+  ],
+  [
+   "Ce primește echipa care a fost faultată?",
+   "mingea",
+   [
+    "un jucător în plus pentru tot meciul",
+    "un gol",
+    "nimic"
+   ],
+   "Aruncare liberă."
+  ],
+  [
+   "Echipa poate avea mai mulți jucători în teren decât e voie.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Număr corect de jucători."
+  ]
+ ],
+ "normal": [
+  [
+   "De ce schimbările la minihandbal-mixt se fac fată cu fată?",
+   "echipa rămâne la fel de mixtă",
+   [
+    "pentru că fetele aleargă mai repede decât băieții",
+    "pentru că e mai ușor",
+    "nu se fac"
+   ],
+   "Echilibrul echipei."
+  ],
+  [
+   "Ce greșeală face echipa care schimbă o fată cu un băiat?",
+   "încalcă regula schimbărilor",
+   [
+    "nu face nicio greșeală, e voie mereu",
+    "câștigă un gol",
+    "primește o pauză"
+   ],
+   "Regula mixtă."
+  ],
+  [
+   "Ce înseamnă „inferioritate numerică”?",
+   "un jucător mai puțin",
+   [
+    "echipa joacă cu un jucător mai mult",
+    "echipa e mai slabă la scor",
+    "e pauză"
+   ],
+   "După eliminare."
+  ],
+  [
+   "Ce înseamnă „superioritate numerică”?",
+   "un jucător în plus",
+   [
+    "echipa are mai multe goluri marcate decât cealaltă",
+    "echipa e mai înaltă",
+    "e pauză"
+   ],
+   "Adversarul are un eliminat."
+  ],
+  [
+   "De ce eliminarea e o pedeapsă pentru toată echipa?",
+   "toți joacă un minut în minus",
+   [
+    "pentru că toată echipa iese din teren",
+    "nu e",
+    "pentru că pierd meciul"
+   ],
+   "Responsabilitate."
+  ],
+  [
+   "Ce abatere poate aduce eliminarea?",
+   "o abatere repetată sau periculoasă",
+   [
+    "o pasă reușită la coleg",
+    "un gol frumos",
+    "o fentă"
+   ],
+   "Comportament nesportiv sau fault."
+  ],
+  [
+   "Ce consecință are o greșeală de 3 secunde?",
+   "mingea trece la adversari",
+   [
+    "jucătorul e eliminat pe loc, mereu",
+    "gol pentru echipa lui",
+    "nimic"
+   ],
+   "Aruncare liberă."
+  ],
+  [
+   "Ce consecință are dublul dribling?",
+   "aruncare liberă pentru adversari",
+   [
+    "aruncare de pedeapsă pentru echipa lui",
+    "nimic",
+    "eliminare de zece minute"
+   ],
+   "Greșeală tehnică."
+  ],
+  [
+   "Ce se întâmplă dacă un apărător intră în semicerc ca să apere?",
+   "poate fi aruncare de pedeapsă",
+   [
+    "primește un gol bonus pentru echipa lui",
+    "nimic, e voie",
+    "jocul se oprește definitiv"
+   ],
+   "Semicercul e al portarului."
+  ],
+  [
+   "Ce diferență e între aruncarea liberă și aruncarea de pedeapsă?",
+   "pedeapsa e pentru o ocazie clară",
+   [
+    "sunt exact același lucru, cu alt nume",
+    "aruncarea liberă e mai gravă",
+    "pedeapsa se dă la pași"
+   ],
+   "Gravitatea."
+  ],
+  [
+   "De ce faultul care strică o ocazie clară se pedepsește mai aspru?",
+   "a luat un gol aproape sigur",
+   [
+    "pentru că arbitrul e supărat atunci",
+    "nu se pedepsește",
+    "pentru că e la final"
+   ],
+   "Dreptate."
+  ],
+  [
+   "Ce înseamnă „a aplica regulile”?",
+   "a juca respectându-le",
+   [
+    "a le citi și apoi a le uita",
+    "a le schimba",
+    "a le ignora"
+   ],
+   "Regulile în joc."
+  ],
+  [
+   "De ce arbitrul face semn după fluier?",
+   "ca toți să înțeleagă decizia",
+   [
+    "ca să danseze în fața publicului",
+    "nu face",
+    "ca să se încălzească"
+   ],
+   "Comunicare."
+  ],
+  [
+   "De ce semnele arbitrului sunt aceleași peste tot?",
+   "toți jucătorii le înțeleg",
+   [
+    "pentru că arbitrii nu știu să vorbească",
+    "nu sunt",
+    "pentru că e frumos"
+   ],
+   "Limbaj comun."
+  ],
+  [
+   "La o intrare în semicerc, ce arată arbitrul după fluier?",
+   "încotro se dă mingea",
+   [
+    "cine a câștigat meciul până acum",
+    "unde e vestiarul",
+    "nimic"
+   ],
+   "Semnul de direcție."
+  ],
+  [
+   "Ce face arbitrul după ce dă eliminare?",
+   "arată jucătorul și banca",
+   [
+    "pleacă și el pe bancă",
+    "se ceartă",
+    "tace"
+   ],
+   "Comunicarea deciziei."
+  ],
+  [
+   "De ce arbitrul stă aproape de fază?",
+   "vede mai bine ce se întâmplă",
+   [
+    "ca să se odihnească mai ușor",
+    "ca să joace și el",
+    "nu stă"
+   ],
+   "Vizibilitate."
+  ],
+  [
+   "De ce arbitrul nu stă în calea jucătorilor?",
+   "nu încurcă jocul și nu se lovește",
+   [
+    "pentru că jucătorii nu au voie să-l vadă",
+    "stă în cale",
+    "nu contează"
+   ],
+   "Siguranță."
+  ],
+  [
+   "De ce fluierul trebuie să fie scurt și clar?",
+   "toți îl aud și opresc jocul",
+   [
+    "ca să nu-l audă spectatorii",
+    "nu trebuie",
+    "ca să cânte"
+   ],
+   "Semnal auditiv."
+  ],
+  [
+   "Ce greșeală face arbitrul care fluieră prea târziu?",
+   "apar încurcături",
+   [
+    "arbitrează perfect, fără nicio problemă",
+    "nu greșește",
+    "câștigă"
+   ],
+   "Promptitudine."
+  ],
+  [
+   "Ce face un arbitru care nu a văzut bine o fază?",
+   "întreabă colegul arbitru",
+   [
+    "ghicește în favoarea prietenilor lui",
+    "oprește meciul definitiv",
+    "pleacă"
+   ],
+   "Corectitudine."
+  ],
+  [
+   "De ce la un meci sunt de obicei doi arbitri?",
+   "văd terenul din două părți",
+   [
+    "ca să se certe între ei",
+    "nu sunt",
+    "ca să joace și ei"
+   ],
+   "Colaborare."
+  ],
+  [
+   "Ce înseamnă „arbitraj corect”?",
+   "aceleași reguli pentru ambele echipe",
+   [
+    "reguli mai ușoare pentru echipa prietenilor",
+    "fără reguli",
+    "reguli noi"
+   ],
+   "Imparțialitate."
+  ],
+  [
+   "De ce un arbitru bun explică liniștit decizia?",
+   "jucătorii o acceptă mai ușor",
+   [
+    "ca să pară mai deștept decât jucătorii",
+    "nu explică",
+    "ca să piardă timp"
+   ],
+   "Calm."
+  ],
+  [
+   "Ce face un arbitru când jucătorii protestează?",
+   "rămâne calm și aplică regulile",
+   [
+    "se ceartă și el cu jucătorii",
+    "renunță",
+    "pleacă"
+   ],
+   "Fermitate."
+  ],
+  [
+   "Ce face căpitanul când echipa nu înțelege o decizie?",
+   "întreabă politicos arbitrul",
+   [
+    "strigă la arbitru în numele echipei",
+    "iese din teren",
+    "plânge"
+   ],
+   "Rolul căpitanului."
+  ],
+  [
+   "De ce jucătorii nu protestează toți odată?",
+   "jocul s-ar strica",
+   [
+    "pentru că protestul e voie doar portarului",
+    "protestează",
+    "nu contează"
+   ],
+   "Ordine."
+  ],
+  [
+   "Ce poate face arbitrul pentru un comportament nesportiv?",
+   "poate da avertisment sau eliminare",
+   [
+    "îi dă jucătorului mingea și un gol",
+    "nimic",
+    "îl felicită"
+   ],
+   "Consecințe."
+  ],
+  [
+   "Ce e un avertisment?",
+   "o atenționare dată unui jucător",
+   [
+    "un gol în plus pentru echipă",
+    "o pauză lungă",
+    "o medalie"
+   ],
+   "Primul semn."
+  ],
+  [
+   "De ce arbitrul dă întâi avertisment, apoi eliminare?",
+   "jucătorul are șansa să se corecteze",
+   [
+    "pentru că eliminarea e interzisă la început",
+    "nu dă",
+    "pentru că uită"
+   ],
+   "Gradarea pedepselor."
+  ],
+  [
+   "Ce se întâmplă când timpul reprizei s-a terminat?",
+   "arbitrul fluieră sfârșitul reprizei",
+   [
+    "jocul continuă până se obosesc toți",
+    "nimic",
+    "se reia de la început"
+   ],
+   "Final de repriză."
+  ],
+  [
+   "De ce pauza dintre reprize e importantă?",
+   "ne odihnim și bem apă",
+   [
+    "ca să plecăm acasă mai devreme decât ceilalți",
+    "nu e",
+    "ca să mâncăm mult"
+   ],
+   "Revenire."
+  ],
+  [
+   "Ce se schimbă după pauză?",
+   "echipele schimbă terenul",
+   [
+    "echipele schimbă tricourile între ele",
+    "nimic",
+    "se schimbă arbitrul mereu"
+   ],
+   "Schimbarea terenului."
+  ],
+  [
+   "Ce face un jucător eliminat pe bancă?",
+   "încurajează echipa",
+   [
+    "se ceartă cu arbitrul de pe bancă",
+    "pleacă acasă",
+    "intră pe ascuns"
+   ],
+   "Fair-play."
+  ],
+  [
+   "Ce greșeală face jucătorul care intră înainte să treacă minutul?",
+   "încalcă regula eliminării",
+   [
+    "ajută echipa și e corect",
+    "nu greșește",
+    "câștigă un gol"
+   ],
+   "Așteptăm."
+  ],
+  [
+   "Ce face arbitrul copil care a greșit o decizie?",
+   "învață și continuă",
+   [
+    "renunță să mai arbitreze vreodată",
+    "se ceartă",
+    "plânge"
+   ],
+   "Învățăm."
+  ],
+  [
+   "Cum îl ajutăm pe colegul care arbitrează prima dată?",
+   "îi respectăm deciziile",
+   [
+    "îl certăm la fiecare fluier",
+    "îl ignorăm",
+    "râdem de el"
+   ],
+   "Respect."
+  ],
+  [
+   "De ce e bine ca fiecare copil să fie și arbitru?",
+   "înțelege mai bine regulile",
+   [
+    "ca să nu mai joace niciodată",
+    "nu e bine",
+    "ca să stea pe bancă"
+   ],
+   "Învățare."
+  ],
+  [
+   "Ce învață un copil din rolul de arbitru?",
+   "să fie corect și atent",
+   [
+    "să fie de partea prietenilor",
+    "să țipe",
+    "nimic"
+   ],
+   "Valori."
+  ],
+  [
+   "Ce înseamnă „consecințele abaterilor”?",
+   "ce se întâmplă după o greșeală",
+   [
+    "lista cu golurile marcate",
+    "rezultatul final",
+    "pauza"
+   ],
+   "Urmările."
+  ],
+  [
+   "Ce face echipa care a primit aruncare liberă?",
+   "repune mingea în joc rapid",
+   [
+    "așteaptă un minut întreg",
+    "pleacă",
+    "se ceartă"
+   ],
+   "Reluarea jocului."
+  ],
+  [
+   "Ce fac adversarii la o aruncare liberă?",
+   "se depărtează",
+   [
+    "stau lipiți de minge, ca un zid",
+    "iau mingea",
+    "se ceartă"
+   ],
+   "Distanța."
+  ],
+  [
+   "Unde se execută aruncarea de pedeapsă?",
+   "în fața porții",
+   [
+    "de la centrul terenului, de lângă bancă",
+    "din colț",
+    "din semicerc"
+   ],
+   "Față în față cu portarul."
+  ],
+  [
+   "Cine rămâne în fața aruncătorului la pedeapsă?",
+   "doar portarul",
+   [
+    "toți apărătorii, în zid",
+    "arbitrul",
+    "nimeni"
+   ],
+   "Unu la unu."
+  ],
+  [
+   "Ce face un jucător care a greșit și a fost fluierat?",
+   "acceptă și continuă jocul",
+   [
+    "se ceartă cu arbitrul",
+    "aruncă mingea departe",
+    "plânge"
+   ],
+   "Fair-play."
+  ],
+  [
+   "De ce regulile sunt mai simple la minihandbal decât la handbalul mare?",
+   "sunt adaptate copiilor",
+   [
+    "pentru că copiii nu înțeleg nimic",
+    "sunt mai grele",
+    "sunt la fel"
+   ],
+   "Joc pentru vârsta noastră."
+  ],
+  [
+   "De ce reprizele sunt de 15 minute la copii?",
+   "durata e potrivită vârstei",
+   [
+    "pentru că sala e închiriată puțin",
+    "sunt mai lungi",
+    "nu contează"
+   ],
+   "Efort potrivit."
+  ],
+  [
+   "Ce rol are regulamentul în siguranța jucătorilor?",
+   "interzice acțiunile periculoase",
+   [
+    "nu are niciun rol",
+    "încurajează împinsul",
+    "oprește jocul"
+   ],
+   "Siguranță."
+  ],
+  [
+   "Ce face arbitrul la o fază periculoasă?",
+   "oprește jocul și sancționează",
+   [
+    "lasă jocul să continue",
+    "pleacă",
+    "aplaudă"
+   ],
+   "Protejează jucătorii."
+  ],
+  [
+   "De ce jucătorii trebuie să cunoască semnele arbitrului?",
+   "înțeleg repede ce s-a fluierat",
+   [
+    "ca să le facă și ei în locul arbitrului",
+    "nu trebuie",
+    "ca să danseze"
+   ],
+   "Joc fluent."
+  ]
+ ],
+ "greu": [
+  [
+   "De ce regula schimbărilor fată cu fată păstrează jocul corect?",
+   "echipele rămân echilibrate tot meciul",
+   [
+    "pentru că fetele nu au voie să joace mult",
+    "nu păstrează",
+    "pentru că așa vrea arbitrul"
+   ],
+   "Echilibru mixt."
+  ],
+  [
+   "Ce face arbitrul dacă o echipă schimbă greșit o fată cu un băiat?",
+   "sancționează schimbarea greșită",
+   [
+    "acordă gol echipei care a schimbat",
+    "ignoră",
+    "oprește meciul definitiv"
+   ],
+   "Aplicarea regulii."
+  ],
+  [
+   "Cum se schimbă tactica unei echipe în inferioritate numerică?",
+   "apără mai strâns",
+   [
+    "atacă orbește, fără apărare, cu toți",
+    "renunță la joc",
+    "iese din teren"
+   ],
+   "Adaptare."
+  ],
+  [
+   "Cum profită o echipă de superioritatea numerică?",
+   "caută jucătorul rămas liber",
+   [
+    "se odihnește un minut, pe loc",
+    "nu profită",
+    "aruncă de la centru"
+   ],
+   "Omul liber."
+  ],
+  [
+   "De ce eliminarea durează doar 1 minut la minihandbal?",
+   "e potrivită pentru copii",
+   [
+    "pentru că jucătorii nu au răbdare să stea pe bancă",
+    "durează mai mult",
+    "nu există"
+   ],
+   "Adaptare."
+  ],
+  [
+   "Când alege arbitrul eliminarea în loc de aruncare liberă?",
+   "la o abatere gravă",
+   [
+    "la prima pasă greșită",
+    "niciodată",
+    "la orice greșeală tehnică"
+   ],
+   "Gravitatea."
+  ],
+  [
+   "De ce greșelile tehnice nu aduc eliminare?",
+   "nu pun în pericol pe nimeni",
+   [
+    "pentru că sunt prea mici să fie văzute",
+    "aduc mereu",
+    "pentru că sunt rare"
+   ],
+   "Tehnic vs. fault."
+  ],
+  [
+   "Ce diferență e între o greșeală tehnică și un fault?",
+   "faultul privește adversarul",
+   [
+    "sunt exact același lucru",
+    "faultul e mai ușor",
+    "greșeala tehnică e periculoasă"
+   ],
+   "Două tipuri de abateri."
+  ],
+  [
+   "De ce faultul din spate e sancționat mai aspru?",
+   "e periculos",
+   [
+    "pentru că e mai greu de văzut de arbitri",
+    "nu e sancționat",
+    "pentru că e frumos"
+   ],
+   "Siguranță."
+  ],
+  [
+   "Ce decide arbitrul la un fault care nu a stricat o ocazie clară?",
+   "aruncare liberă",
+   [
+    "aruncare de pedeapsă, mereu",
+    "gol automat",
+    "nimic"
+   ],
+   "Gradarea."
+  ],
+  [
+   "De ce arbitrul trebuie să decidă repede?",
+   "jocul e rapid și trebuie să continue",
+   [
+    "pentru că arbitrul vrea să plece acasă",
+    "nu trebuie",
+    "ca să greșească"
+   ],
+   "Promptitudine."
+  ],
+  [
+   "Ce înseamnă „avantaj” în arbitraj?",
+   "arbitrul lasă jocul să continue",
+   [
+    "arbitrul dă mereu gol echipei faultate",
+    "arbitrul oprește mereu",
+    "nimic"
+   ],
+   "Nu pedepsim victima."
+  ],
+  [
+   "De ce arbitrul lasă uneori avantajul?",
+   "oprirea ar dezavantaja victima",
+   [
+    "pentru că nu a văzut faultul",
+    "nu lasă",
+    "pentru că e prieten"
+   ],
+   "Corectitudine."
+  ],
+  [
+   "Ce face arbitrul dacă avantajul nu a adus nimic?",
+   "dă aruncarea liberă",
+   [
+    "lasă totul așa, fără nicio decizie",
+    "dă gol",
+    "oprește meciul"
+   ],
+   "Revine la fault."
+  ],
+  [
+   "De ce semnalizările vizuale completează fluierul?",
+   "fluierul oprește, semnul explică",
+   [
+    "pentru că fluierul nu se aude niciodată",
+    "nu completează",
+    "pentru că e frumos"
+   ],
+   "Ambele semnale."
+  ],
+  [
+   "De ce un arbitru bun folosește aceleași semne de fiecare dată?",
+   "jucătorii învață să le recunoască",
+   [
+    "ca să nu se plictisească",
+    "nu folosește",
+    "pentru că uită altele"
+   ],
+   "Consecvență."
+  ],
+  [
+   "Ce face arbitrul copil când o decizie e grea?",
+   "se consultă",
+   [
+    "decide la întâmplare, rapid",
+    "renunță",
+    "pleacă"
+   ],
+   "Colaborare."
+  ],
+  [
+   "De ce doi arbitri trebuie să se înțeleagă?",
+   "ca să nu se contrazică",
+   [
+    "ca să câștige împreună meciul",
+    "nu trebuie",
+    "ca să se certe"
+   ],
+   "Echipa arbitrilor."
+  ],
+  [
+   "Ce greșeală face arbitrul care fluieră diferit pentru cele două echipe?",
+   "nu e corect",
+   [
+    "arbitrează excelent, ca un profesionist",
+    "nu greșește",
+    "ajută jocul"
+   ],
+   "Imparțialitate."
+  ],
+  [
+   "De ce arbitrul nu fluieră când e supărat?",
+   "ar decide din supărare",
+   [
+    "pentru că fluierul nu merge atunci",
+    "fluieră mereu",
+    "nu contează"
+   ],
+   "Calm."
+  ],
+  [
+   "Ce simte un arbitru când jucătorii îl respectă?",
+   "se poate concentra pe joc",
+   [
+    "se simte singur și supărat",
+    "nu simte nimic",
+    "pleacă"
+   ],
+   "Respectul ajută."
+  ],
+  [
+   "De ce copiii care au fost arbitri protestează mai puțin?",
+   "știu cât de greu e să decizi",
+   [
+    "pentru că le e frică de arbitri",
+    "protestează mai mult",
+    "nu contează"
+   ],
+   "Empatie."
+  ],
+  [
+   "Ce înseamnă „spiritul regulii”?",
+   "scopul regulii",
+   [
+    "litera mică din regulament",
+    "o regulă secretă",
+    "nimic"
+   ],
+   "De ce există regula."
+  ],
+  [
+   "De ce regula semicercului protejează portarul?",
+   "nimeni nu se aruncă peste el",
+   [
+    "pentru că portarul e mai mic decât ceilalți",
+    "nu îl protejează",
+    "pentru că e frumos"
+   ],
+   "Siguranță."
+  ],
+  [
+   "Ce face arbitrul dacă un atacant aterizează în semicerc după ce a aruncat?",
+   "golul e valabil",
+   [
+    "anulează mereu golul, fără excepție",
+    "dă eliminare",
+    "dă pedeapsă"
+   ],
+   "Mingea a plecat înainte."
+  ],
+  [
+   "Ce decide arbitrul dacă atacantul calcă în semicerc înainte să arunce?",
+   "golul nu e valabil",
+   [
+    "golul e valabil dublu",
+    "dă aruncare de pedeapsă",
+    "nimic"
+   ],
+   "Semicercul."
+  ],
+  [
+   "Ce decide arbitrul dacă jucătorul eliminat intră mai devreme?",
+   "îl sancționează din nou",
+   [
+    "îi dă un gol pentru grabă",
+    "nimic",
+    "îl felicită"
+   ],
+   "Respectarea eliminării."
+  ],
+  [
+   "De ce arbitrul arată mereu direcția după fluier?",
+   "se vede cine are mingea",
+   [
+    "ca să arate unde e ieșirea",
+    "nu arată",
+    "ca să se încălzească"
+   ],
+   "Claritate."
+  ],
+  [
+   "Ce înseamnă un arbitru „consecvent”?",
+   "decide la fel în situații la fel",
+   [
+    "decide diferit de fiecare dată",
+    "nu decide",
+    "decide după scor"
+   ],
+   "Încredere."
+  ],
+  [
+   "De ce consecvența arbitrului ajută jucătorii?",
+   "știu la ce să se aștepte",
+   [
+    "îi încurcă mai mult",
+    "nu ajută",
+    "îi face să protesteze"
+   ],
+   "Reguli clare."
+  ],
+  [
+   "Ce face un scorer în timpul meciului?",
+   "notează golurile și timpul",
+   [
+    "aruncă la poartă când e liber",
+    "fluieră greșelile",
+    "antrenează"
+   ],
+   "Ajută arbitrii."
+  ],
+  [
+   "Cine anunță arbitrul că a trecut minutul de eliminare?",
+   "cei de la masa oficială",
+   [
+    "spectatorii din tribună",
+    "jucătorul eliminat singur",
+    "nimeni"
+   ],
+   "Masa oficială."
+  ],
+  [
+   "Ce face echipa după o decizie greșită a arbitrului?",
+   "joacă mai departe, cu fair-play",
+   [
+    "se oprește și refuză să joace",
+    "se ceartă",
+    "pleacă"
+   ],
+   "Acceptare."
+  ],
+  [
+   "De ce acceptăm și deciziile greșite?",
+   "arbitrul a decis cinstit",
+   [
+    "pentru că e interzis să gândim",
+    "nu acceptăm",
+    "pentru că pierdem oricum"
+   ],
+   "Fair-play."
+  ],
+  [
+   "Ce rol are profesorul când copiii arbitrează?",
+   "îi ajută și explică regulile",
+   [
+    "îi înlocuiește la fiecare fluier",
+    "nu are rol",
+    "îi ceartă"
+   ],
+   "Sprijin."
+  ],
+  [
+   "Ce învață un copil când arbitrează un meci între colegi?",
+   "să fie corect",
+   [
+    "că prietenii trebuie mereu favorizați",
+    "nimic",
+    "să țipe"
+   ],
+   "Corectitudine."
+  ],
+  [
+   "De ce arbitrul nu poate fi și jucător în același meci?",
+   "nu ar fi imparțial",
+   [
+    "pentru că nu are tricou",
+    "poate fi",
+    "pentru că e obosit"
+   ],
+   "Rol separat."
+  ],
+  [
+   "Ce greșeală face o echipă care joacă cu prea mulți jucători după o schimbare?",
+   "încalcă regula schimbărilor",
+   [
+    "câștigă meciul corect",
+    "nu greșește",
+    "primește un gol bonus"
+   ],
+   "Număr corect."
+  ],
+  [
+   "De ce schimbările se fac prin zona de schimb, nu oriunde?",
+   "arbitrii controlează ușor schimbările",
+   [
+    "pentru că acolo e apa și prosoapele echipei",
+    "se fac oriunde",
+    "pentru că e frumos"
+   ],
+   "Ordine."
+  ],
+  [
+   "Ce face jucătorul care intră în teren la schimbare?",
+   "intră după ce colegul a ieșit",
+   [
+    "intră înainte ca colegul să iasă",
+    "intră pe partea opusă",
+    "nu intră"
+   ],
+   "Unul iese, altul intră."
+  ],
+  [
+   "De ce regula de 3 secunde face jocul mai rapid?",
+   "nimeni nu ține mingea prea mult",
+   [
+    "pentru că mingea se încinge",
+    "nu îl face",
+    "pentru că e mai lent"
+   ],
+   "Joc dinamic."
+  ],
+  [
+   "De ce regula de 3 pași face jocul corect?",
+   "nimeni nu fuge cu mingea în brațe",
+   [
+    "pentru că pașii obosesc mingea",
+    "nu îl face",
+    "pentru că e frumos"
+   ],
+   "Driblingul e obligatoriu."
+  ],
+  [
+   "Ce urmărește regula dublului dribling?",
+   "să nu păstrezi mingea la nesfârșit",
+   [
+    "să driblezi cu două mingi",
+    "nimic",
+    "să pasezi mereu"
+   ],
+   "Joc corect."
+  ],
+  [
+   "Ce face arbitrul copil care se teme să fluiere?",
+   "prinde curaj și fluieră",
+   [
+    "tace tot meciul",
+    "pleacă",
+    "fluieră doar golurile"
+   ],
+   "Curaj."
+  ],
+  [
+   "Ce înseamnă să arbitrezi „cu autoritate”?",
+   "decizii clare, calme și ferme",
+   [
+    "țipând la toți jucătorii",
+    "schimbând decizia la fiecare protest",
+    "fără fluier"
+   ],
+   "Fermitate calmă."
+  ],
+  [
+   "De ce arbitrul nu își schimbă decizia la fiecare protest?",
+   "ar pierde încrederea jucătorilor",
+   [
+    "pentru că e încăpățânat",
+    "o schimbă mereu",
+    "pentru că nu aude"
+   ],
+   "Fermitate."
+  ],
+  [
+   "Când poate arbitrul să-și schimbe corect decizia?",
+   "când colegul a văzut altceva",
+   [
+    "la orice protest al publicului",
+    "niciodată",
+    "după meci"
+   ],
+   "Colaborare."
+  ],
+  [
+   "De ce regulamentul se învață și practic, nu doar teoretic?",
+   "îl aplicăm în joc",
+   [
+    "pentru că teoria e interzisă",
+    "nu se învață",
+    "pentru că e plictisitor"
+   ],
+   "Practică."
+  ],
+  [
+   "Care e cea mai importantă calitate a unui arbitru?",
+   "corectitudinea",
+   [
+    "viteza de alergare",
+    "înălțimea",
+    "vocea"
+   ],
+   "Imparțialitate."
+  ],
+  [
+   "Care e cea mai importantă datorie a jucătorului față de arbitru?",
+   "să-i respecte deciziile",
+   [
+    "să-l învețe regulile",
+    "să-l ignore",
+    "să-l critice"
+   ],
+   "Respect."
+  ]
+ ]
+}

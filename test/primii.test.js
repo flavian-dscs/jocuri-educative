@@ -72,7 +72,8 @@ test('PRIMII: echipa de proiect și documentele (acces doar pentru echipă)', as
     const bugetId = r.body.document.id;
 
     r = await prof('GET', `/orgs/${org}/primii/documente`);
-    assert.equal(r.body.documente.length, 2);
+    // (școala demo are și câteva documente de probă, pentru 📊 Rapoarte)
+    assert.equal(r.body.documente.filter((x) => [docId, bugetId].includes(x.id)).length, 2);
     assert.equal(r.body.documente.find((x) => x.id === docId).poate_sterge, false, 'financiarul nu șterge documentele altora');
     r = await prof('GET', `/orgs/${org}/primii/documente/${docId}`);
     assert.equal(r.status, 200);

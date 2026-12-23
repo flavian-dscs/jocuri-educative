@@ -843,7 +843,7 @@ router.get('/copii/:id/joc-acasa', (req, res) => {
   if (ramas === 0) throw new HttpError(429, 'Timpul de azi s-a terminat.');
   res.json({ ...D.deAcasa(s, String(req.query.domeniu || 'auto'), Number(req.query.n) || 10), ramas });
 });
-// „Din lecția de azi”: lecția aleasă pentru jocuri și comoara ei (cuburi pentru insulă)
+// „Din lecția de azi”: lecția aleasă pentru jocuri și comoara ei (bănuți)
 const LJ = require('../lectie-joc');
 router.get('/copii/:id/lectie-joc', (req, res) => res.json(LJ.stare(copilul(req))));
 router.post('/copii/:id/lectie-joc', async (req, res) => res.json(await LJ.alege(copilul(req), req.body?.lectie, req.body?.nivel)));
@@ -860,6 +860,31 @@ router.post('/copii/:id/duel-live/:did/raspuns', (req, res) => {
   const ales = Number(req.body?.ales);
   res.json(DL.raspunde(copilul(req), Number(req.params.did), Number(req.body?.i), Number.isInteger(ales) ? ales : -1));
 });
+// ⚔️ duelul LIVE părinte–copil, fiecare pe telefonul lui, în același cont de familie (duel-parinte.js).
+// Telefonul părintelui se recunoaște după tokenul duelului (`t`), primit când trimite invitația din zona părintelui
+// (cu PIN) sau când acceptă invitația copilului (fără PIN: doar ca să joace, fără acces la zona părintelui).
+const DP = require('../duel-parinte');
+const tokenDuel = (req) => String(req.body?.t || req.query?.t || '');
+const alesDuel = (req) => {
+  const ales = Number(req.body?.ales);
+  return Number.isInteger(ales) ? ales : -1;
+};
+router.get('/duel-parinte', (req, res) => res.json(DP.pentruFamilie(cont(req), Number(req.query.copil) || null)));
+router.get('/duel-parinte/copil/:sid', (req, res) => {
+  const p = zonaParinte(req);
+  res.json(DP.info(p, copilul(req, p, req.params.sid)));
+});
+router.post('/duel-parinte', (req, res) => res.status(201).json(DP.parinteInvita(zonaParinte(req), Number(req.body?.copil), String(req.body?.domeniu || ''))));
+router.get('/duel-parinte/:did', (req, res) => res.json(DP.stareParinte(cont(req), Number(req.params.did), tokenDuel(req))));
+router.post('/duel-parinte/:did/accept', (req, res) => res.json(DP.parinteAccepta(cont(req), Number(req.params.did))));
+router.post('/duel-parinte/:did/refuz', (req, res) => res.json(DP.parinteRefuza(cont(req), Number(req.params.did), tokenDuel(req))));
+router.post('/duel-parinte/:did/raspuns', (req, res) => res.json(DP.parinteRaspunde(cont(req), Number(req.params.did), tokenDuel(req), Number(req.body?.i), alesDuel(req))));
+router.get('/copii/:id/duel-parinte', (req, res) => res.json(DP.info(cont(req), copilul(req))));
+router.post('/copii/:id/duel-parinte', (req, res) => res.status(201).json(DP.copilInvita(cont(req), copilul(req), String(req.body?.domeniu || ''), String(req.body?.cine || ''))));
+router.get('/copii/:id/duel-parinte/:did', (req, res) => res.json(DP.stareCopil(cont(req), copilul(req), Number(req.params.did))));
+router.post('/copii/:id/duel-parinte/:did/accept', (req, res) => res.json(DP.copilAccepta(cont(req), copilul(req), Number(req.params.did))));
+router.post('/copii/:id/duel-parinte/:did/refuz', (req, res) => res.json(DP.copilRefuza(cont(req), copilul(req), Number(req.params.did))));
+router.post('/copii/:id/duel-parinte/:did/raspuns', (req, res) => res.json(DP.copilRaspunde(cont(req), copilul(req), Number(req.params.did), Number(req.body?.i), alesDuel(req))));
 // jocurile clasei acasă: catalogul (cu modurile fiecăruia), rezultatele, jocul ONLINE cu un prieten
 const JO = require('../joc-online');
 router.get('/jocuri-clasice', (req, res) => {
@@ -1038,7 +1063,7 @@ router.get('/copii/:id/trasee-mele/tura/:tura/intrebare', (req, res) => res.json
 router.post('/copii/:id/trasee-mele/tura/:tura/raspuns', (req, res) => res.json(TC.raspunde(copilul(req), req.params.tura, req.body?.ales)));
 router.post('/copii/:id/trasee-mele/tura/:tura/gata', (req, res) => res.json(TC.gata(copilul(req), req.params.tura)));
 
-// ---------- De-a meseriile (20 de meserii × 10 niveluri): ture de 5–10 sarcini, uniforma la prima tură perfectă ----------
+// ---------- De-a meseriile (25 de meserii × 50 de niveluri, în 5 trepte): ture de 5–12 sarcini, uniforma la prima tură perfectă ----------
 const Me = require('../meserii');
 router.get('/copii/:id/meserii', (req, res) => {
   const s = copilul(req);
@@ -1138,6 +1163,7 @@ router.get('/copii/:id/animale/:aid/intrebare', (req, res) => {
   res.json(An.intrebare(s, req.params.aid));
 });
 router.post('/copii/:id/animale/:aid/raspuns', (req, res) => res.json(An.raspunde(copilul(req), req.params.aid, req.body?.ales)));
+router.post('/copii/:id/animale/:aid/gustare', (req, res) => res.json(An.gustare(copilul(req), req.params.aid, String(req.body?.gustare || ''))));
 
 // ---------- Magazinul meu ----------
 const Mg = require('../magazin');

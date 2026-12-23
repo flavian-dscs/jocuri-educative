@@ -4,6 +4,8 @@
 process.env.DB_FILE = ':memory:';
 process.env.ADMIN_PASSWORD = 'parola-admin';
 delete process.env.ANTHROPIC_API_KEY;
+// aici verificăm și modelul de rezervă la refuz (îl are Opus); Haiku, implicit, e verificat în testul de la final
+process.env.ASISTENT_MODEL = 'claude-opus-5-6';
 
 const test = require('node:test');
 const assert = require('node:assert/strict');
@@ -86,4 +88,13 @@ test('asistentul Kooli: AI din ghid, rezerva clasică, limite, lista pentru echi
     A.setClient(null);
     server.close();
   }
+});
+
+test('implicit Kooli răspunde cu Haiku 5.5, fără „fallbacks” (Haiku nu are rezervă pe server)', () => {
+  const { execFileSync } = require('node:child_process');
+  const cod = `process.env.DB_FILE=':memory:';const A=require('./server/asistent');console.log(JSON.stringify([A.MODEL,A.CU_REZERVA]))`;
+  const env = { ...process.env };
+  delete env.ASISTENT_MODEL;
+  const iesire = execFileSync(process.execPath, ['-e', cod], { env, cwd: require('node:path').join(__dirname, '..') }).toString().trim().split('\n').at(-1);
+  assert.deepEqual(JSON.parse(iesire), ['claude-haiku-5-5', false]);
 });

@@ -1,0 +1,1373 @@
+{
+ "id": "3-ora-de-fotbal-marcaj-dublaj",
+ "titlu": "Apărarea: marcajul și dublajul",
+ "clasa": 3,
+ "materie": "ora-de-fotbal",
+ "usor": [
+  [
+   "Ce înseamnă marcajul?",
+   "păzești un adversar",
+   [
+    "treci de adversar cu mingea la picior, cu o fentă",
+    "marchezi un gol",
+    "scrii scorul pe tablă"
+   ]
+  ],
+  [
+   "Ce înseamnă dublajul?",
+   "un coleg stă în spatele celui care atacă mingea",
+   [
+    "doi jucători aleargă după minge, unul lângă altul",
+    "dai mingea de două ori",
+    "marchezi două goluri"
+   ]
+  ],
+  [
+   "Cine apără când adversarii au mingea?",
+   "toată echipa",
+   [
+    "doar portarul, ceilalți așteaptă în atac",
+    "doar arbitrul",
+    "nimeni"
+   ]
+  ],
+  [
+   "Unde stăm la marcaj?",
+   "între adversar și poarta noastră",
+   [
+    "în spatele adversarului, departe de poarta noastră",
+    "lângă poarta adversă",
+    "în tribună"
+   ]
+  ],
+  [
+   "Cât de aproape stăm de adversarul marcat?",
+   "la un pas-doi",
+   [
+    "la douăzeci de pași, ca să nu-l deranjăm",
+    "lipiți, ținându-l de tricou",
+    "în alt teren"
+   ]
+  ],
+  [
+   "Ce vedem când facem marcajul?",
+   "și mingea, și adversarul",
+   [
+    "doar tribuna, unde stau spectatorii",
+    "doar cerul",
+    "nimic"
+   ]
+  ],
+  [
+   "De ce stăm puțin lateral la marcaj?",
+   "ca să vedem mingea și adversarul",
+   [
+    "ca să nu ne vadă adversarul și să plece",
+    "ca să ne odihnim",
+    "ca să cădem"
+   ]
+  ],
+  [
+   "Ce facem când adversarul marcat se mută?",
+   "ne mutăm și noi",
+   [
+    "rămânem pe loc și ne uităm după el",
+    "îl ținem de tricou",
+    "ne așezăm"
+   ]
+  ],
+  [
+   "Putem ține de tricou adversarul marcat?",
+   "nu",
+   [
+    "da"
+   ]
+  ],
+  [
+   "Putem împinge adversarul marcat?",
+   "nu",
+   [
+    "da"
+   ]
+  ],
+  [
+   "Ce strigă cel care dublează?",
+   "„Te dublez!”",
+   [
+    "„Pauză!”, ca să se oprească jocul",
+    "„Gata, plec!”",
+    "nimic"
+   ]
+  ],
+  [
+   "Ce face cel care dublează dacă colegul e depășit?",
+   "intervine",
+   [
+    "pleacă în atac, după mingea pierdută",
+    "se oprește",
+    "se ceartă"
+   ]
+  ],
+  [
+   "Marcajul este o acțiune...",
+   "individuală",
+   [
+    "a arbitrului, în timpul meciului",
+    "de atac",
+    "a portarului doar"
+   ]
+  ],
+  [
+   "Dublajul este o acțiune...",
+   "colectivă",
+   [
+    "individuală, a unui singur jucător",
+    "interzisă",
+    "a spectatorilor"
+   ]
+  ],
+  [
+   "Cine e ultimul apărător?",
+   "portarul",
+   [
+    "atacantul din față, cel mai rapid",
+    "arbitrul",
+    "căpitanul"
+   ]
+  ],
+  [
+   "Ce face profesorul în jocul-școală?",
+   "oprește jocul și ne corectează",
+   [
+    "pleacă din sală și ne lasă singuri",
+    "joacă singur",
+    "fluieră doar golurile"
+   ]
+  ],
+  [
+   "Dacă atacăm amândoi jucătorul cu mingea, ce se poate întâmpla?",
+   "trece de amândoi și nu mai e nimeni în spate",
+   [
+    "îi luăm mereu mingea, sigur",
+    "nimic",
+    "arbitrul ne dă un punct"
+   ]
+  ],
+  [
+   "Ce face unul dintre doi apărători când celălalt atacă mingea?",
+   "îl dublează",
+   [
+    "atacă și el, din aceeași parte",
+    "pleacă",
+    "se așază"
+   ]
+  ],
+  [
+   "Unde stă cel care dublează?",
+   "puțin în spatele colegului",
+   [
+    "în fața colegului, între el și adversar",
+    "lângă poarta adversă",
+    "pe bancă"
+   ]
+  ],
+  [
+   "Ce ne ajută să apărăm împreună?",
+   "comunicarea",
+   [
+    "tăcerea totală, fiecare pentru el",
+    "cearta",
+    "fuga"
+   ]
+  ],
+  [
+   "Apără și atacanții?",
+   "da, ajută în apărare",
+   [
+    "nu, atacanții nu se întorc niciodată",
+    "doar la pauză",
+    "doar portarul"
+   ]
+  ],
+  [
+   "Marcajul înseamnă să păzești un adversar.",
+   "Adevărat",
+   [
+    "Fals"
+   ]
+  ],
+  [
+   "La marcaj stăm între adversar și poarta noastră.",
+   "Adevărat",
+   [
+    "Fals"
+   ]
+  ],
+  [
+   "Ținutul de tricou e permis la marcaj.",
+   "Fals",
+   [
+    "Adevărat"
+   ]
+  ],
+  [
+   "Dublajul se face de un singur jucător.",
+   "Fals",
+   [
+    "Adevărat"
+   ]
+  ],
+  [
+   "În apărare doar portarul are treabă.",
+   "Fals",
+   [
+    "Adevărat"
+   ]
+  ],
+  [
+   "Cel care dublează spune „Te dublez!”.",
+   "Adevărat",
+   [
+    "Fals"
+   ]
+  ],
+  [
+   "Jocul-școală e un joc în care profesorul oprește și corectează.",
+   "Adevărat",
+   [
+    "Fals"
+   ]
+  ],
+  [
+   "La marcaj vedem și mingea, și adversarul.",
+   "Adevărat",
+   [
+    "Fals"
+   ]
+  ],
+  [
+   "Ce face apărătorul dacă adversarul marcat fuge spre poartă?",
+   "aleargă cu el",
+   [
+    "se oprește și strigă după el",
+    "îl împinge",
+    "îl ține de mână"
+   ]
+  ],
+  [
+   "Ce înseamnă „jocuri bilaterale cu temă”?",
+   "meciuri cu o regulă de exersat",
+   [
+    "meciuri fără nicio regulă, cum vrea fiecare",
+    "jocuri fără minge",
+    "jocuri de desen"
+   ]
+  ],
+  [
+   "Exemplu de temă pentru apărare:",
+   "fiecare își marchează adversarul",
+   [
+    "toți atacăm și nimeni nu apără",
+    "nimeni nu atinge mingea",
+    "doar portarul joacă"
+   ]
+  ],
+  [
+   "Ce face echipa când pierde mingea?",
+   "se întoarce să apere",
+   [
+    "stă pe loc și se ceartă",
+    "pleacă din teren",
+    "se bucură"
+   ]
+  ],
+  [
+   "Pe cine marchează un apărător?",
+   "pe un adversar",
+   [
+    "pe propriul coleg de echipă",
+    "pe arbitru",
+    "pe spectatori"
+   ]
+  ],
+  [
+   "Unde stă apărătorul față de poarta noastră?",
+   "mai aproape de ea decât adversarul",
+   [
+    "mai departe de ea decât adversarul",
+    "în poartă",
+    "în afara terenului"
+   ]
+  ],
+  [
+   "Ce faci dacă ai pierdut adversarul pe care îl marcai?",
+   "îl caut repede și strig colegilor",
+   [
+    "rămân pe loc și nu spun nimic",
+    "plec acasă",
+    "mă supăr"
+   ]
+  ],
+  [
+   "Ce face un apărător bun cu ochii?",
+   "urmărește mingea și adversarul",
+   [
+    "se uită la tribună, la cine vine",
+    "îi închide",
+    "se uită la ceas"
+   ]
+  ],
+  [
+   "Când se face dublajul?",
+   "când un coleg atacă jucătorul cu mingea",
+   [
+    "când nimeni nu are mingea pe teren",
+    "după meci",
+    "la pauză"
+   ]
+  ],
+  [
+   "Cine îl ajută pe cel care atacă mingea?",
+   "colegul care îl dublează",
+   [
+    "adversarul, dacă îl roagă frumos",
+    "arbitrul",
+    "nimeni"
+   ]
+  ],
+  [
+   "De ce ne vorbim în apărare?",
+   "ca să știm cine pe cine păzește",
+   [
+    "ca să-i încurcăm pe colegi și să nu mai știe ce fac",
+    "ca să cântăm",
+    "nu ne vorbim"
+   ]
+  ],
+  [
+   "Ce face un apărător după ce a luat mingea?",
+   "o pasează unui coleg liber",
+   [
+    "o ține pe loc, până vine adversarul",
+    "o aruncă",
+    "o lasă jos"
+   ]
+  ],
+  [
+   "Marcajul și dublajul ne ajută să...",
+   "nu primim goluri",
+   [
+    "marcăm doar în poarta noastră",
+    "obosim fără rost",
+    "pierdem"
+   ]
+  ],
+  [
+   "Ce faci dacă colegul tău te dublează?",
+   "atac mai liniștit mingea",
+   [
+    "mă opresc și las totul pe el",
+    "plec în atac",
+    "mă supăr"
+   ]
+  ],
+  [
+   "Cine păzește un adversar care e liber lângă poartă?",
+   "cel mai apropiat apărător",
+   [
+    "nimeni, îl lăsăm liber să primească mingea",
+    "arbitrul",
+    "spectatorii"
+   ]
+  ],
+  [
+   "Ce faci ca apărător dacă adversarul are mingea lângă tine?",
+   "îl atac sau îl întârzii",
+   [
+    "mă uit la el și îl las să treacă",
+    "îl împing",
+    "îl țin"
+   ]
+  ],
+  [
+   "Ce înseamnă să „întârzii” adversarul?",
+   "îl încetinești ca să revină colegii",
+   [
+    "îl împingi ca să cadă și să întârzie",
+    "îi ascunzi mingea",
+    "îl ții de tricou"
+   ]
+  ],
+  [
+   "Ce face profesorul după ce oprește jocul-școală?",
+   "ne arată unde trebuia să stăm, apoi reluăm",
+   [
+    "ne trimite pe toți acasă",
+    "se supără",
+    "joacă în locul nostru"
+   ]
+  ],
+  [
+   "Ce faci dacă un adversar trece de tine?",
+   "alerg după el să ajut",
+   [
+    "stau pe loc și mă supăr",
+    "ies de pe teren",
+    "strig la colegi"
+   ]
+  ],
+  [
+   "Ce face echipa care apără bine?",
+   "primește puține goluri",
+   [
+    "primește multe goluri, mereu",
+    "nu atinge mingea",
+    "nu aleargă"
+   ]
+  ],
+  [
+   "Marcajul strâns înseamnă să stai...",
+   "aproape de adversar",
+   [
+    "departe, la jumătatea terenului",
+    "în tribună",
+    "pe bancă"
+   ]
+  ],
+  [
+   "Ce facem cu mâinile la marcaj?",
+   "nu ținem și nu împingem",
+   [
+    "ținem adversarul de tricou, ca să nu fugă",
+    "îl împingem",
+    "le punem pe minge"
+   ]
+  ],
+  [
+   "Ce cuvânt descrie un apărător care își păzește bine adversarul?",
+   "atent",
+   [
+    "leneș, care stă pe loc și se uită la cer",
+    "supărat",
+    "grăbit"
+   ]
+  ]
+ ],
+ "normal": [
+  [
+   "De ce stăm între adversar și poarta noastră la marcaj?",
+   "ca să nu poată fugi liber spre poartă",
+   [
+    "ca să ne vadă mai bine portarul advers și să ne salute",
+    "ca să ne odihnim",
+    "nu contează"
+   ]
+  ],
+  [
+   "De ce stăm aproape de adversarul marcat?",
+   "ca să nu primească ușor mingea",
+   [
+    "ca să-l putem ține de tricou fără să vadă arbitrul",
+    "ca să vorbim cu el",
+    "ca să ne odihnim"
+   ]
+  ],
+  [
+   "De ce nu stăm lipit de adversar la marcaj?",
+   "ne poate ocoli ușor",
+   [
+    "pentru că așa îl păzim cel mai bine, mereu",
+    "pentru că e voie să-l împingem",
+    "nu contează"
+   ]
+  ],
+  [
+   "Ce greșeală face un apărător care se uită doar la minge?",
+   "pierde adversarul pe care îl marchează",
+   [
+    "îl vede perfect pe adversar, mereu",
+    "nu face greșeală",
+    "ia mingea"
+   ]
+  ],
+  [
+   "Ce greșeală face un apărător care se uită doar la adversar?",
+   "nu vede unde vine mingea",
+   [
+    "vede foarte bine mingea, chiar dacă nu o privește",
+    "nu face greșeală",
+    "prinde mingea"
+   ]
+  ],
+  [
+   "De ce marcajul e o acțiune individuală?",
+   "fiecare apărător păzește un adversar",
+   [
+    "pentru că o face toată echipa deodată, pe același adversar",
+    "pentru că o face arbitrul",
+    "nu e"
+   ]
+  ],
+  [
+   "De ce dublajul e o acțiune colectivă?",
+   "o fac doi colegi împreună",
+   [
+    "o face un singur jucător, fără nimeni lângă el",
+    "o face portarul",
+    "o fac spectatorii"
+   ]
+  ],
+  [
+   "Ce face cel care dublează când colegul atacă mingea?",
+   "stă puțin în spate, între coleg și poartă",
+   [
+    "atacă și el mingea, din aceeași parte, lângă coleg",
+    "pleacă în atac",
+    "se uită la tribună"
+   ]
+  ],
+  [
+   "De ce nu atacă amândoi apărătorii jucătorul cu mingea?",
+   "dacă trece de amândoi, poarta rămâne liberă",
+   [
+    "pentru că așa îi luăm mereu mingea, sigur, oricât de bun ar fi atacantul",
+    "pentru că e fault",
+    "ar fi mai bine"
+   ]
+  ],
+  [
+   "Ce face colegul din față când știe că e dublat?",
+   "atacă mai hotărât mingea",
+   [
+    "se oprește și lasă totul pe colegul din spate",
+    "pleacă din apărare",
+    "se supără"
+   ]
+  ],
+  [
+   "De ce strigă cel care dublează „Te dublez!”?",
+   "ca să știe colegul că are sprijin",
+   [
+    "ca să-l sperie pe arbitru și să fluiere",
+    "ca să-l audă publicul",
+    "nu strigă"
+   ]
+  ],
+  [
+   "Ce face cel care dublează dacă atacantul trece de colegul lui?",
+   "îl atacă el pe atacant",
+   [
+    "fuge spre poarta adversă, să primească mingea",
+    "se oprește",
+    "se ceartă"
+   ]
+  ],
+  [
+   "Ce face colegul depășit după ce cel care dublează a intervenit?",
+   "se întoarce repede să ajute",
+   [
+    "stă pe loc supărat și nu mai aleargă",
+    "iese din teren",
+    "se ceartă"
+   ]
+  ],
+  [
+   "Ce face apărătorul cu genunchii când marchează un adversar?",
+   "îi ține ușor îndoiți, gata de pornire",
+   [
+    "îi ține întinși, țepeni, ca un stâlp",
+    "îi pune pe pământ",
+    "nu contează"
+   ]
+  ],
+  [
+   "Ce face un apărător când adversarul marcat primește mingea?",
+   "îl atacă sau îl întârzie",
+   [
+    "se dă la o parte și îl lasă să treacă",
+    "îl împinge din spate",
+    "se uită la cer"
+   ]
+  ],
+  [
+   "De ce comunicarea face apărarea puternică?",
+   "toți știu ce au de făcut",
+   [
+    "pentru că zgomotul îi sperie pe adversari și fug",
+    "nu ajută",
+    "ne încurcă"
+   ]
+  ],
+  [
+   "Ce înseamnă jocul-școală?",
+   "jocul se oprește ca să învățăm din greșeli",
+   [
+    "jocul se joacă doar în clasă, la bancă",
+    "joc fără minge",
+    "joc doar pentru portari"
+   ]
+  ],
+  [
+   "De ce jocul-școală ne ajută să învățăm?",
+   "vedem pe loc ce trebuia să facem",
+   [
+    "pentru că nu mai jucăm deloc și doar ascultăm",
+    "pentru că e mai scurt",
+    "nu ajută"
+   ]
+  ],
+  [
+   "Ce temă exersează dublajul?",
+   "în apărare, mereu cineva dublează",
+   [
+    "toți atacăm și nimeni nu se întoarce",
+    "doar portarul apără",
+    "nu se aleargă"
+   ]
+  ],
+  [
+   "Ce face apărătorul care marchează, dacă mingea e departe?",
+   "se apropie puțin de poartă și urmărește jocul",
+   [
+    "pleacă de lângă adversar și se odihnește",
+    "iese din teren",
+    "se așază"
+   ]
+  ],
+  [
+   "Ce face un apărător ca să nu fie păcălit de o fentă?",
+   "se uită la minge, nu la umerii adversarului",
+   [
+    "se uită doar la umerii și la fața adversarului",
+    "închide ochii",
+    "sare spre adversar"
+   ]
+  ],
+  [
+   "De ce atacanții ajută și ei în apărare?",
+   "portarul nu poate opri singur o echipă",
+   [
+    "pentru că atacanții nu au nimic de făcut în atac",
+    "pentru că e regulă",
+    "nu ajută"
+   ]
+  ],
+  [
+   "Ce face echipa imediat după ce a pierdut mingea?",
+   "se întoarce să marcheze adversarii",
+   [
+    "stă pe loc și așteaptă să revină mingea",
+    "se ceartă",
+    "se bucură"
+   ]
+  ],
+  [
+   "Ce face un apărător când doi adversari vin spre el?",
+   "îl întârzie pe cel cu mingea și cheamă ajutor",
+   [
+    "se aruncă la picioarele amândurora deodată, cu talpa înainte",
+    "pleacă",
+    "se așază"
+   ]
+  ],
+  [
+   "De ce e periculos un adversar lăsat liber lângă poarta noastră?",
+   "poate primi mingea și marca ușor",
+   [
+    "pentru că adversarul liber nu poate marca niciodată",
+    "nu e periculos",
+    "e interzis"
+   ]
+  ],
+  [
+   "Ce face un apărător care vede un adversar liber, nemarcat?",
+   "îl anunță pe coleg sau îl marchează el",
+   [
+    "nu spune nimic și se uită în altă parte",
+    "pleacă",
+    "se ascunde"
+   ]
+  ],
+  [
+   "Ce poate face cel care dublează în afară de intervenție?",
+   "le spune colegilor ce vede",
+   [
+    "stă tăcut și nu se mișcă deloc",
+    "pleacă",
+    "strigă la arbitru"
+   ]
+  ],
+  [
+   "Cum ajută portarul marcajul?",
+   "le spune apărătorilor pe cine să păzească",
+   [
+    "stă tăcut și se uită doar la tribună",
+    "pleacă din poartă",
+    "nu ajută"
+   ]
+  ],
+  [
+   "Ce face apărătorul dacă adversarul marcat se oprește brusc?",
+   "se oprește și el, rămânând aproape",
+   [
+    "aleargă mai departe, fără el, până la poartă",
+    "îl împinge",
+    "îl ține"
+   ]
+  ],
+  [
+   "Marcajul strâns e bun aproape de poarta noastră.",
+   "Adevărat",
+   [
+    "Fals"
+   ]
+  ],
+  [
+   "Dacă atacăm amândoi mingea, poarta poate rămâne liberă.",
+   "Adevărat",
+   [
+    "Fals"
+   ]
+  ],
+  [
+   "Cel care dublează stă în fața colegului.",
+   "Fals",
+   [
+    "Adevărat"
+   ]
+  ],
+  [
+   "Apărătorul se uită doar la adversar, nu și la minge.",
+   "Fals",
+   [
+    "Adevărat"
+   ]
+  ],
+  [
+   "Comunicarea ajută apărarea.",
+   "Adevărat",
+   [
+    "Fals"
+   ]
+  ],
+  [
+   "Jocul-școală ne ajută să învățăm din greșeli.",
+   "Adevărat",
+   [
+    "Fals"
+   ]
+  ],
+  [
+   "Atacanții nu trebuie să ajute în apărare.",
+   "Fals",
+   [
+    "Adevărat"
+   ]
+  ],
+  [
+   "Un adversar liber lângă poarta noastră e periculos.",
+   "Adevărat",
+   [
+    "Fals"
+   ]
+  ],
+  [
+   "Ce face apărătorul dacă adversarul încearcă să-l ocolească prin spate?",
+   "se întoarce și îl urmărește",
+   [
+    "stă pe loc și se uită la minge doar",
+    "îl ține de tricou",
+    "se supără"
+   ]
+  ],
+  [
+   "De ce apărătorul se mută odată cu adversarul?",
+   "ca să rămână mereu între el și poartă",
+   [
+    "ca să facă exercițiu și să se încălzească",
+    "ca să-l încurce pe arbitru",
+    "nu se mută"
+   ]
+  ],
+  [
+   "Ce înseamnă „a închide drumul” spre poartă?",
+   "a sta între adversar și poartă",
+   [
+    "a pune un jalon în fața porții, ca să nu intre mingea",
+    "a închide poarta",
+    "a pleca"
+   ]
+  ],
+  [
+   "Ce faci dacă adversarul pe care îl marchezi e mai rapid?",
+   "stau puțin mai departe și citesc jocul",
+   [
+    "îl țin de tricou ca să nu fugă",
+    "îl împing",
+    "renunț"
+   ]
+  ],
+  [
+   "Ce faci dacă colegul tău e depășit și tu nu îl dublai?",
+   "alerg să ajut cât pot de repede",
+   [
+    "îl cert pentru că a fost depășit",
+    "stau pe loc",
+    "plec"
+   ]
+  ],
+  [
+   "Ce face echipa care apără împreună?",
+   "fiecare are un rol și se ajută",
+   [
+    "fiecare aleargă după minge, grămadă",
+    "nimeni nu se mișcă",
+    "se ceartă"
+   ]
+  ],
+  [
+   "Ce face un apărător când adversarul marcat se apropie de poartă?",
+   "stă mai aproape de el",
+   [
+    "se depărtează de el, ca să aibă loc să alerge",
+    "pleacă",
+    "îl lasă liber"
+   ]
+  ],
+  [
+   "Ce face un apărător dacă nu știe pe cine să marcheze?",
+   "întreabă colegii sau portarul",
+   [
+    "stă pe loc și nu întreabă pe nimeni, până trece faza",
+    "pleacă",
+    "marchează arbitrul"
+   ]
+  ],
+  [
+   "Cum arată un dublaj bine făcut, văzut de sus?",
+   "doi apărători unul în spatele altuia, în diagonală",
+   [
+    "doi apărători unul lângă altul, pe aceeași linie, umăr lângă umăr",
+    "un apărător singur",
+    "niciun apărător"
+   ]
+  ],
+  [
+   "De ce apărătorii nu stau toți pe aceeași linie?",
+   "un singur atacant ar putea trece de toți",
+   [
+    "pentru că așa e cel mai sigur și nimeni nu trece niciodată",
+    "stau mereu",
+    "nu contează"
+   ]
+  ],
+  [
+   "Ce face un apărător care a fost păcălit, dar colegul l-a salvat prin dublaj?",
+   "îi mulțumește și se întoarce la post",
+   [
+    "se supără pe coleg că i-a luat mingea",
+    "pleacă",
+    "se ceartă"
+   ]
+  ],
+  [
+   "Ce face apărătorul la o lovitură de la colț pentru adversari?",
+   "își marchează un adversar din fața porții",
+   [
+    "stă la mijlocul terenului, departe de poartă",
+    "iese din teren",
+    "se uită la tribună"
+   ]
+  ],
+  [
+   "Ce face un apărător cu mingea câștigată lângă poarta noastră?",
+   "o pasează sigur sau o trimite departe",
+   [
+    "încearcă să depășească singur trei adversari, lângă poartă",
+    "o lasă jos",
+    "o aruncă"
+   ]
+  ],
+  [
+   "Ce face apărătorul care marchează un adversar fără minge?",
+   "rămâne aproape, ca acesta să nu primească",
+   [
+    "îl lasă liber, pentru că nu are mingea și nu contează",
+    "îl împinge",
+    "pleacă"
+   ]
+  ],
+  [
+   "Ce face echipa în apărare când adversarul e aproape de poarta noastră?",
+   "strânge marcajul și dublează",
+   [
+    "își lasă adversarii liberi și se uită la minge",
+    "pleacă în atac",
+    "se oprește"
+   ]
+  ]
+ ],
+ "greu": [
+  [
+   "De ce un apărător care marchează stă pe partea dinspre poarta noastră?",
+   "ca adversarul să fie nevoit să treacă de el ca să ajungă la poartă",
+   [
+    "ca să fie mai aproape de poarta adversă și să poată pleca primul în atac, când primim mingea",
+    "ca să se odihnească",
+    "nu contează"
+   ]
+  ],
+  [
+   "De ce un apărător nu poate sta lipit, dar nici prea departe de adversar?",
+   "lipit e ocolit, departe îl lasă să primească liber",
+   [
+    "pentru că oriunde ar sta e la fel de bine, adversarul nu poate primi mingea niciodată",
+    "pentru că e regulă",
+    "nu contează"
+   ]
+  ],
+  [
+   "Ce face un apărător dacă adversarul marcat iese dintr-o zonă periculoasă?",
+   "poate lăsa marcajul mai larg și ajuta altundeva",
+   [
+    "rămâne lipit de el oriunde ar merge, chiar în afara terenului",
+    "pleacă din teren",
+    "se așază"
+   ]
+  ],
+  [
+   "De ce dublajul e „plasa de siguranță” a apărării?",
+   "dacă un coleg e depășit, mai e cineva în spate",
+   [
+    "pentru că plasa porții oprește mereu mingea, chiar dacă nu apără nimeni",
+    "pentru că dublajul e făcut de portar",
+    "nu e"
+   ]
+  ],
+  [
+   "Ce greșeală face un jucător care dublează prea departe de coleg?",
+   "nu ajunge la timp dacă acesta e depășit",
+   [
+    "ajunge mereu la timp, oricât de departe ar fi",
+    "nu e greșeală",
+    "ia mingea sigur"
+   ]
+  ],
+  [
+   "Ce greșeală face un jucător care dublează prea aproape de coleg?",
+   "pot fi depășiți amândoi deodată",
+   [
+    "îl ajută perfect, mereu",
+    "nu e greșeală",
+    "ia mingea"
+   ]
+  ],
+  [
+   "Unde e locul potrivit pentru cel care dublează?",
+   "puțin în spate și lateral, între coleg și poartă",
+   [
+    "chiar în fața colegului, între el și atacant, lipit de atacantul cu mingea",
+    "departe, la mijlocul terenului",
+    "în poartă"
+   ]
+  ],
+  [
+   "Ce se întâmplă după ce cel care dublează a intervenit?",
+   "colegul depășit se întoarce și îl dublează pe el",
+   [
+    "colegul depășit rămâne pe loc și se odihnește până la finalul fazei",
+    "jocul se oprește",
+    "se ceartă"
+   ]
+  ],
+  [
+   "De ce schimbarea rolurilor între cei doi apărători e importantă?",
+   "ca mereu unul să atace și unul să dubleze",
+   [
+    "pentru că rolurile nu se schimbă niciodată în fotbal",
+    "nu e importantă",
+    "ca să obosim"
+   ]
+  ],
+  [
+   "Cum se leagă marcajul de dublaj?",
+   "fiecare își marchează omul, iar cel mai apropiat dublează",
+   [
+    "nu au nicio legătură, sunt jocuri diferite",
+    "dublajul se face în atac",
+    "marcajul e fault"
+   ]
+  ],
+  [
+   "Ce face o echipă care marchează bine, dar nu dublează?",
+   "poate fi spartă de o singură depășire",
+   [
+    "nu primește niciodată gol, sigur, oricât de bun ar fi adversarul cu mingea",
+    "câștigă mereu",
+    "nimic"
+   ]
+  ],
+  [
+   "Ce face o echipă care dublează, dar nu marchează?",
+   "lasă adversari liberi pentru pase",
+   [
+    "nu primește niciodată pase, pentru că dublează",
+    "e perfectă",
+    "nu se întâmplă nimic"
+   ]
+  ],
+  [
+   "De ce profesorul oprește jocul exact în momentul greșelii, în jocul-școală?",
+   "ca să vedem situația așa cum era",
+   [
+    "ca să ne pedepsească în fața tuturor",
+    "ca să ne odihnim",
+    "nu oprește"
+   ]
+  ],
+  [
+   "Ce faci după ce profesorul ți-a arătat unde trebuia să stai?",
+   "țin minte și aplic când jocul se reia",
+   [
+    "mă supăr și nu mai joc deloc",
+    "uit imediat",
+    "mă cert"
+   ]
+  ],
+  [
+   "Cum ajută marcajul la recuperarea mingii?",
+   "pasele spre adversarul marcat devin grele",
+   [
+    "pentru că adversarul marcat primește mai ușor",
+    "nu ajută",
+    "mingea iese"
+   ]
+  ],
+  [
+   "Ce face apărătorul care vede că adversarul vrea să primească mingea în spatele lui?",
+   "se întoarce puțin, ca să-l vadă și pe el, și mingea",
+   [
+    "rămâne cu spatele la adversar, privind doar mingea, fără să se întoarcă deloc",
+    "pleacă",
+    "se oprește"
+   ]
+  ],
+  [
+   "De ce e mai ușor să aperi împreună decât singur?",
+   "colegii acoperă spațiile și se ajută",
+   [
+    "pentru că singur ești mereu mai puternic decât o echipă",
+    "nu e mai ușor",
+    "ne încurcăm"
+   ]
+  ],
+  [
+   "Ce face un apărător dacă e depășit și nu are dublaj?",
+   "aleargă înapoi și încearcă să revină între adversar și poartă",
+   [
+    "stă pe loc și se uită după adversar, sperând că portarul va apăra singur",
+    "îl trage de tricou",
+    "pleacă"
+   ]
+  ],
+  [
+   "Ce înseamnă să „citești jocul” în apărare?",
+   "să ghicești unde va merge mingea",
+   [
+    "să citești o carte pe bancă, în pauză",
+    "să numeri golurile",
+    "nimic"
+   ]
+  ],
+  [
+   "Ce face un apărător inteligent când adversarul vrea să paseze?",
+   "se așază ca să taie drumul pasei",
+   [
+    "se uită la tribună și așteaptă să paseze liniștit",
+    "se așază",
+    "pleacă"
+   ]
+  ],
+  [
+   "De ce un apărător nu se aruncă la picioarele adversarului?",
+   "dacă ratează, rămâne pe jos și e depășit",
+   [
+    "pentru că așa ia mereu mingea, sigur, de la orice adversar și din orice poziție",
+    "pentru că e frumos",
+    "nu e adevărat"
+   ]
+  ],
+  [
+   "Ce face echipa dacă un adversar foarte bun primește mingea?",
+   "îl atacă unul și îl dublează altul",
+   [
+    "toți fug de el, ca să nu fie depășiți",
+    "nimeni nu se mișcă",
+    "se ceartă"
+   ]
+  ],
+  [
+   "De ce, după ce am câștigat mingea, apărătorii devin atacanți?",
+   "echipa trece repede în atac",
+   [
+    "pentru că apărătorii nu au voie să atingă mingea",
+    "nu devin",
+    "pentru că e pauză"
+   ]
+  ],
+  [
+   "Cum ajută fair-play-ul apărarea?",
+   "apărăm fără faulturi și nu dăm lovituri libere",
+   [
+    "pentru că faulturile ne ajută să apărăm mai bine",
+    "nu ajută",
+    "ne încurcă"
+   ]
+  ],
+  [
+   "Ce poate urma după un fault făcut în apărare lângă poarta noastră?",
+   "o lovitură periculoasă pentru noi",
+   [
+    "o lovitură de la colț pentru noi, mereu",
+    "un gol pentru noi",
+    "nimic"
+   ]
+  ],
+  [
+   "Ce face un apărător ca să nu fie prins „cu spatele” la poartă?",
+   "se poziționează lateral, să vadă tot",
+   [
+    "stă cu spatele la minge, privind poarta noastră",
+    "se uită la cer",
+    "stă jos"
+   ]
+  ],
+  [
+   "De ce un apărător care dublează trebuie să vorbească?",
+   "colegul din față nu-l vede",
+   [
+    "pentru că așa e mai zgomotos și mai frumos",
+    "nu trebuie",
+    "ca să-l audă publicul"
+   ]
+  ],
+  [
+   "Ce face cel care dublează dacă atacantul pasează altui adversar?",
+   "se duce spre noul purtător sau își reia omul",
+   [
+    "rămâne pe loc, privind doar mingea care a plecat",
+    "pleacă în atac",
+    "se așază"
+   ]
+  ],
+  [
+   "Ce înseamnă că un apărător „și-a pierdut omul”?",
+   "adversarul pe care îl marca a scăpat",
+   [
+    "apărătorul a uitat unde e vestiarul",
+    "apărătorul a marcat gol",
+    "nimic"
+   ]
+  ],
+  [
+   "Cum se exersează marcajul în jocul cu temă?",
+   "fiecare primește un adversar de păzit",
+   [
+    "toți păzesc același adversar, grămadă",
+    "nimeni nu păzește",
+    "doar portarul"
+   ]
+  ],
+  [
+   "Marcajul fără dublaj poate fi spart de o singură depășire.",
+   "Adevărat",
+   [
+    "Fals"
+   ]
+  ],
+  [
+   "Rolurile celor doi apărători se pot schimba în timpul fazei.",
+   "Adevărat",
+   [
+    "Fals"
+   ]
+  ],
+  [
+   "Un apărător care dublează prea departe ajunge mereu la timp.",
+   "Fals",
+   [
+    "Adevărat"
+   ]
+  ],
+  [
+   "Citirea jocului ne ajută să tăiem pasele.",
+   "Adevărat",
+   [
+    "Fals"
+   ]
+  ],
+  [
+   "Aruncarea la picioarele adversarului e mereu cea mai bună apărare.",
+   "Fals",
+   [
+    "Adevărat"
+   ]
+  ],
+  [
+   "Faulturile din apărare pot da adversarilor lovituri periculoase.",
+   "Adevărat",
+   [
+    "Fals"
+   ]
+  ],
+  [
+   "Cel care dublează trebuie să vorbească cu colegul din față.",
+   "Adevărat",
+   [
+    "Fals"
+   ]
+  ],
+  [
+   "După ce câștigăm mingea, trecem repede în atac.",
+   "Adevărat",
+   [
+    "Fals"
+   ]
+  ],
+  [
+   "Ce face un apărător ca să nu fie depășit printr-un un-doi?",
+   "urmărește și jucătorul care a pasat",
+   [
+    "se uită doar la minge și stă pe loc",
+    "pleacă",
+    "se așază"
+   ]
+  ],
+  [
+   "De ce apărarea începe din atac, când pierdem mingea?",
+   "cei mai apropiați încearcă imediat să o recupereze",
+   [
+    "pentru că atacanții nu au voie să apere și trebuie să aștepte mingea în față",
+    "nu începe",
+    "pentru că așa e mai ușor"
+   ]
+  ],
+  [
+   "Ce face echipa care are un adversar mai rapid?",
+   "îl dublează mai des și stau mai aproape de poartă",
+   [
+    "îl lasă liber, ca să nu obosească alergând după el și să se plictisească",
+    "îl împing",
+    "nimic"
+   ]
+  ],
+  [
+   "De ce nu e bine ca toți să marcheze același adversar?",
+   "ceilalți adversari rămân liberi",
+   [
+    "pentru că așa îl oprim sigur și nu mai contează ceilalți",
+    "e foarte bine",
+    "nu contează"
+   ]
+  ],
+  [
+   "Ce face un apărător bun când echipa lui are mingea?",
+   "se demarcă sau rămâne atent în spate",
+   [
+    "se așază pe iarbă și se odihnește până când adversarii pierd din nou mingea",
+    "pleacă",
+    "se ceartă"
+   ]
+  ],
+  [
+   "Cum ajută marcajul și dublajul fair-play-ul în echipă?",
+   "ne ajutăm unii pe alții, fără să ne certăm",
+   [
+    "pentru că ne certăm mai des când cineva greșește în apărare și dăm vina unii pe alții",
+    "nu ajută",
+    "ne încurcă"
+   ]
+  ],
+  [
+   "De ce un apărător lucid valorează mai mult decât unul care se aruncă mereu?",
+   "ia decizii bune și nu face faulturi",
+   [
+    "pentru că aruncatul mereu e cea mai bună decizie",
+    "nu valorează",
+    "e la fel"
+   ]
+  ],
+  [
+   "Ce face cel care dublează dacă atacantul se oprește și pasează înapoi?",
+   "revine la locul lui și își reorganizează echipa",
+   [
+    "aleargă după minge până la poarta adversă, lăsând apărarea goală în urma lui",
+    "se oprește",
+    "se supără"
+   ]
+  ],
+  [
+   "Cum se numește jocul în care profesorul oprește, explică și reia?",
+   "joc-școală",
+   [
+    "joc de pauză",
+    "meci oficial",
+    "lovitură de începere"
+   ]
+  ],
+  [
+   "Ce face un apărător ca să-l împingă pe atacant spre margine, fără fault?",
+   "se așază lateral, lăsând liberă doar marginea",
+   [
+    "îl împinge cu mâinile spre margine, încet",
+    "îl ține de tricou",
+    "pleacă"
+   ]
+  ],
+  [
+   "De ce e bine ca atacantul să fie dus spre margine?",
+   "acolo e mai departe de poartă și are mai puțin spațiu",
+   [
+    "pentru că la margine atacantul primește mai ușor mingea",
+    "nu e bine",
+    "nu contează"
+   ]
+  ],
+  [
+   "Ce face o echipă când adversarul are un jucător foarte bun cu mingea?",
+   "îl marchează strâns și îl dublează mereu",
+   [
+    "îl lasă liber, ca să se plictisească",
+    "îl împinge",
+    "nimic"
+   ]
+  ],
+  [
+   "Ce face cel care dublează dacă vede un al doilea atacant liber?",
+   "îi spune unui coleg să-l marcheze",
+   [
+    "nu spune nimic și se uită doar la mingea din fața lui",
+    "pleacă",
+    "se oprește"
+   ]
+  ],
+  [
+   "De ce un apărător nu urmărește adversarul până în cealaltă parte a terenului?",
+   "ar lăsa liberă zona pe care trebuia s-o apere",
+   [
+    "pentru că e interzis să alergi în cealaltă parte a terenului",
+    "trebuie să-l urmărească oriunde",
+    "nu contează"
+   ]
+  ],
+  [
+   "Ce face un apărător după ce mingea a ieșit afară?",
+   "își caută repede omul de marcat",
+   [
+    "se așază și se odihnește până se reia jocul",
+    "pleacă",
+    "se ceartă"
+   ]
+  ]
+ ]
+}

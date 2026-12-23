@@ -220,7 +220,7 @@
         const parte = el('div', { class: 'parte' });
         // acasă: jumătatea lui Kooli / a prietenului de departe e doar de privit (pe telefon, mai mică)
         const cls = ['jumatate', side, j.bot ? 'la-kooli mic' : j.departe ? 'la-distanta mic' : ''].filter(Boolean).join(' ');
-        const sectiune = el('section', { class: cls }, el('div', { class: 'eticheta' }, el('span', { class: 'nume' }, j.bot ? `🤖 ${j.nume}` : j.nume), scor), indiciu, cuvant, gata, parte);
+        const sectiune = el('section', { class: cls }, el('div', { class: 'eticheta' }, el('span', { class: 'nume' }, Joc.numeCuPoza(j)), scor), indiciu, cuvant, gata, parte);
         ctx.zona.append(sectiune);
         const litere = [];
         s.nou = (w, ghic) => {

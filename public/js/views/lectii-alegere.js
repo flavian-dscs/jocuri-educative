@@ -7,13 +7,13 @@ import { imgMascotaMaterie } from '../mascote.js';
 /** Materiile cu întrebări în jocuri, pe clase (aceleași ca Q.disponibile din jocuri; verificat în test/materii.test.js). */
 export const MATERII_CLASA = {
   0: ['matematica', 'romana', 'stiinte', 'engleza', 'dezvoltare', 'muzica', 'arte', 'sport'],
-  1: ['matematica', 'romana', 'stiinte', 'engleza', 'dezvoltare', 'muzica', 'arte', 'rutiera', 'siguranta', 'financiara', 'ecologie', 'online', 'cultura', 'sah', 'traditii', 'sport', 'franceza', 'germana'],
-  2: ['matematica', 'romana', 'stiinte', 'engleza', 'dezvoltare', 'muzica', 'arte', 'rutiera', 'siguranta', 'financiara', 'ecologie', 'online', 'cultura', 'sah', 'traditii', 'sport', 'franceza', 'germana'],
-  3: ['matematica', 'romana', 'stiinte', 'engleza', 'istorie', 'geografie', 'civica', 'muzica', 'arte', 'rutiera', 'siguranta', 'financiara', 'ecologie', 'online', 'cultura', 'sah', 'traditii', 'sport', 'franceza', 'germana'],
-  4: ['matematica', 'romana', 'stiinte', 'engleza', 'istorie', 'geografie', 'civica', 'muzica', 'arte', 'rutiera', 'siguranta', 'financiara', 'ecologie', 'online', 'cultura', 'sah', 'traditii', 'sport', 'franceza', 'germana'],
+  1: ['matematica', 'romana', 'stiinte', 'engleza', 'dezvoltare', 'muzica', 'arte', 'rutiera', 'siguranta', 'financiara', 'ecologie', 'online', 'cultura', 'sah', 'traditii', 'sport', 'franceza', 'germana', 'spaniola', 'italiana'],
+  2: ['matematica', 'romana', 'stiinte', 'engleza', 'dezvoltare', 'muzica', 'arte', 'rutiera', 'siguranta', 'financiara', 'ecologie', 'online', 'cultura', 'sah', 'traditii', 'sport', 'franceza', 'germana', 'spaniola', 'italiana'],
+  3: ['matematica', 'romana', 'stiinte', 'engleza', 'istorie', 'geografie', 'civica', 'muzica', 'arte', 'rutiera', 'siguranta', 'financiara', 'ecologie', 'online', 'cultura', 'sah', 'traditii', 'sport', 'franceza', 'germana', 'spaniola', 'italiana'],
+  4: ['matematica', 'romana', 'stiinte', 'engleza', 'istorie', 'geografie', 'civica', 'muzica', 'arte', 'rutiera', 'siguranta', 'financiara', 'ecologie', 'online', 'cultura', 'sah', 'traditii', 'sport', 'franceza', 'germana', 'spaniola', 'italiana'],
 };
 /** Domeniile extracurriculare (nu sunt în programă; nebifate implicit). */
-export const EXTRACURRICULARE = ['rutiera', 'siguranta', 'financiara', 'ecologie', 'online', 'cultura', 'sah', 'traditii', 'sport', 'franceza', 'germana'];
+export const EXTRACURRICULARE = ['rutiera', 'siguranta', 'financiara', 'ecologie', 'online', 'cultura', 'sah', 'traditii', 'sport', 'franceza', 'germana', 'spaniola', 'italiana'];
 const eExtra = (m) => EXTRACURRICULARE.includes(m);
 const numePentru = (m, grade) => (m === 'stiinte' && grade <= 2 ? 'Explorarea mediului' : numeMaterie(m));
 

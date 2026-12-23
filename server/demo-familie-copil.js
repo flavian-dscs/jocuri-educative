@@ -5,7 +5,7 @@
 // magazinul, traseele, picturile, poveștile, cărțile, sporturile, insula, testele de unitate, recapitularea,
 // lecțiile animate, garderoba, „Știai că?”). Totul pe măsura clasei copilului: la CP mai puțin, la a IV-a mai mult.
 // Valorile urmează exact formatul scris de jocuri (aceleași id-uri de obiecte, plante, exponate, lecții).
-// Ziua de azi rămâne liberă: plafoanele zilei (bănuți, cristale, ture) nu sunt atinse, ca la prezentare
+// Ziua de azi rămâne liberă: plafoanele zilei (bănuți, ture) nu sunt atinse, ca la prezentare
 // copilul să poată juca și câștiga.
 const { one, all, run } = require('./db');
 
@@ -21,6 +21,7 @@ const TABELE = [
   'trasee_copii', 'student_desene', 'atelier_bani', 'povesti_copil', 'povesti_zi', 'noapte_povesti', 'scriem_copil',
   'cartile_partide', 'cartile_stare', 'sporturi_stare', 'sporturi_zi', 'lume_inimi', 'lumi', 'test_unitate', 'unitati_copil',
   'recap_familie', 'recap_familie_zi', 'animata_nivel', 'animata_efort', 'avatar_obiecte', 'stiai_zi',
+  'dueluri_parinte',
 ];
 
 // modulele care își creează tabelele la încărcare
@@ -311,9 +312,10 @@ function culori(c) {
   const abilitate = ob.filter((o) => o.startsWith('abilitate:')).at(-1)?.slice(10) || null;
   const costum = ob.find((o) => o.startsWith('costum:'))?.slice(7) || null;
   const runde = 6 + c.g * 4;
+  // cristale: 0 (o singură monedă, bănuții); c.int rămâne, ca restul numerelor demo să nu se schimbe
   run(`INSERT INTO culori_stare (student_id, cristale, arma, abilitate, runde, curatate, val_max, stele_max, raspunsuri_bune, costum, pict_runde, pict_castig, pict_max, impreuna)
        VALUES (?, ?, ?, ?, ?, ?, 10, 3, ?, ?, ?, ?, ?, 0)`,
-  c.id, c.int(3, 9), arma, abilitate, runde, runde * 14 + c.int(5, 30), 20 + c.g * 18, costum, 2 + c.g, 1 + Math.floor(c.g / 2), 55 + c.g * 6);
+  c.id, (c.int(3, 9), 0), arma, abilitate, runde, runde * 14 + c.int(5, 30), 20 + c.g * 18, costum, 2 + c.g, 1 + Math.floor(c.g / 2), 55 + c.g * 6);
   // lumile: parcul curat; plaja (și, la cei mari, zăpada) cu șeful lor împrietenit
   const lumi = [['parc', 3, 10, 0], ...(c.g >= 1 ? [['plaja', c.g >= 3 ? 3 : 2, c.g >= 3 ? 10 : 7, c.g >= 3 ? 1 : 0]] : []), ...(c.g >= 3 ? [['iarna', c.g >= 4 ? 2 : 1, c.g >= 4 ? 7 : 4, 0]] : [])];
   for (const [lume, stele, val, sef] of lumi) run('INSERT INTO culori_lumi (student_id, lume, stele, val_max, sef) VALUES (?, ?, ?, ?, ?)', c.id, lume, stele, val, sef);
@@ -324,7 +326,8 @@ function culori(c) {
 function meserii(c) {
   const Me = require('./meserii');
   const n = [2, 3, 4, 5, 6][c.g];
-  const lista = [...Me.MESERII].sort(() => c.r() - 0.5).slice(0, n);
+  // doar primele 20 de meserii (cele de la început): așa, șirul aleatoriu al datelor demo rămâne același
+  const lista = Me.MESERII.slice(0, 20).sort(() => c.r() - 0.5).slice(0, n);
   lista.forEach((m, k) => {
     // nivelurile trecute la rând (≥ 2 stele); prima meserie e cea preferată
     const trecute = k === 0 ? [2, 3, 4, 5, 6][c.g] : c.int(1, Math.max(1, c.g + 1));
@@ -345,13 +348,29 @@ function meserii(c) {
   });
   for (const k of [1, 4, 7, 10, 13]) run('INSERT INTO meserii_zi (student_id, zi, n) VALUES (?, ?, ?)', c.id, c.zi(k), c.int(1, 4));
 }
+/** Una dintre cele 5 meserii noi (dentist, bibliotecar, pădurar, marinar, actor), încercată de curând: nivelul 1–2.
+ *  Rulează după toate celelalte secțiuni (la final), ca datele de dinainte să rămână aceleași. */
+function meseriiNoi(c) {
+  const Me = require('./meserii');
+  const noi = Me.MESERII.slice(20);
+  const m = noi[c.int(0, noi.length - 1)];
+  const st = c.int(1, 3);
+  run('INSERT OR IGNORE INTO meserii_nivele (student_id, meserie, nivel, stele) VALUES (?, ?, 1, ?)', c.id, m.id, st);
+  if (st >= 2 && c.g >= 1) run('INSERT OR IGNORE INTO meserii_nivele (student_id, meserie, nivel, stele) VALUES (?, ?, 2, 1)', c.id, m.id);
+  run('INSERT OR IGNORE INTO meserii (student_id, meserie, stele, ture) VALUES (?, ?, ?, ?)', c.id, m.id, st, st >= 2 && c.g >= 1 ? 2 : 1);
+  if (st === 3) {
+    insigna(c.id, `meserie-${m.id}`, m.insigna, c.la(2, 18, 30));
+    run('INSERT OR IGNORE INTO avatar_obiecte (student_id, obiect, cumparat_at) VALUES (?, ?, ?)', c.id, m.uniforma, c.la(2, 18, 30));
+  }
+}
 
 // ---------------------------------------------------------------- 🧁 magazinul
 function magazin(c) {
+  // lei: 0 (o singură monedă, bănuții); c.int rămâne, ca restul numerelor demo să nu se schimbe
   const stele = [12, 18, 30, 45, 62][c.g];
   const deblocate = ['cofetarie:gogoasa', 'decor:planta', ...(c.g >= 1 ? ['decor:baloane', 'cofetarie:inghetata'] : []), ...(c.g >= 2 ? ['cofetarie:ciocolata', 'decor:lumini'] : []), ...(c.g >= 3 ? ['tema:fructarie', 'decor:tablou'] : [])];
   run('INSERT INTO magazin (student_id, tema, lei, stele, deblocate, zi, clienti_n, corecti_n) VALUES (?, ?, ?, ?, ?, ?, ?, ?)',
-    c.id, 'cofetarie', c.int(40, 140), stele, JSON.stringify(deblocate), c.zi(1), c.int(6, 12), c.int(5, 10));
+    c.id, 'cofetarie', (c.int(40, 140), 0), stele, JSON.stringify(deblocate), c.zi(1), c.int(6, 12), c.int(5, 10));
 }
 
 // ---------------------------------------------------------------- 🏁 traseul săptămânii
@@ -717,6 +736,8 @@ function populeaza(ctx) {
       require('./kooli').salveaza(x.id, { intro: true, citeste: x.g >= 2 ? 1 : 0, cuvinte_min: x.g >= 2 ? 40 + 15 * x.g : null });
     });
   }
+  // meseriile noi din „De-a meseriile” (la sfârșit, ca șirul aleatoriu de mai sus să rămână același)
+  for (const fam of ctx.familii) sectiune('meserii noi', copil(ctx, fam), meseriiNoi);
   // la final: abțibildurile câștigate în jocuri (pragurile atinse de datele de mai sus)
   for (const fam of ctx.familii) sectiune('abțibilduri', copil(ctx, fam), abtibilduriJoc);
 }

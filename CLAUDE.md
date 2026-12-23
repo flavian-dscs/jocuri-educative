@@ -2,8 +2,9 @@
 
 ## 📘 Manualul aplicației: se actualizează la fiecare schimbare (cerut de Flavian, foarte important)
 - Orice modul nou sau orice schimbare vizibilă (pagină, buton, pas, rol, limită) se trece **în același commit** în manual:
-  `docs/manual-aplicatie.md` (planul + articolele), iar după ce există pagina din aplicație, și în articolele ei.
-- La fiecare publicare pe live, „Ce e nou” din manual primește versiunea și schimbările.
+  articolele din `public/js/manual/art-*.js` (sursa unică: pagina „📘 Manualul aplicației”, butonul „❔ Cum fac?” și Kooli)
+  și planul din `docs/manual-aplicatie.md`. `test/manual.test.js` pică dacă o pagină din meniu nu are articol.
+- La fiecare publicare pe live, „Ce e nou” primește versiunea și schimbările: în `docs/manual-aplicatie.md` și în `NOUTATI` din `public/js/manual/index.js`.
 - Un manual neactualizat „nu mai are nicio relevanță”: nu lăsăm nimic pe mai târziu.
 
 ## Versiunea

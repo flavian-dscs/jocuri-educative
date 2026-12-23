@@ -1,0 +1,1417 @@
+{
+ "id": "0-ora-de-fotbal-sutul-la-poarta",
+ "titlu": "Șutul la poartă",
+ "clasa": 0,
+ "materie": "ora-de-fotbal",
+ "usor": [
+  [
+   "Ce e șutul?",
+   "o lovitură spre poartă",
+   [
+    "o aruncare cu mâna, sus",
+    "o pasă ușoară la un coleg"
+   ],
+   "Șutul e o lovitură puternică spre poartă.",
+   "🥅"
+  ],
+  [
+   "Spre ce șutăm?",
+   "spre poartă",
+   [
+    "spre tribună, sus",
+    "spre colegii din echipă"
+   ],
+   "Șutăm spre poartă."
+  ],
+  [
+   "Ce vrem să marcăm?",
+   "gol",
+   [
+    "un jalon",
+    "o linie"
+   ],
+   "Vrem să marcăm gol.",
+   "⚽"
+  ],
+  [
+   "Când e gol?",
+   "când mingea trece linia porții",
+   [
+    "când mingea lovește jalonul",
+    "când fluieră cineva"
+   ],
+   "Mingea trece linia porții."
+  ],
+  [
+   "Pe unde trece mingea la gol?",
+   "între bare",
+   [
+    "pe lângă poartă",
+    "peste gardul terenului"
+   ],
+   "Între bare și sub bară."
+  ],
+  [
+   "Ce privim întâi la șut?",
+   "poarta",
+   [
+    "pantofii noștri",
+    "cerul albastru"
+   ],
+   "Întâi privim poarta."
+  ],
+  [
+   "Ce privim apoi?",
+   "mingea",
+   [
+    "tribuna plină",
+    "norii de sus"
+   ],
+   "Apoi privim mingea."
+  ],
+  [
+   "Unde stă piciorul de sprijin la șut?",
+   "lângă minge",
+   [
+    "pe minge, deasupra",
+    "departe, în spate"
+   ],
+   "Lângă minge."
+  ],
+  [
+   "Spre ce arată vârful piciorului de sprijin?",
+   "spre poartă",
+   [
+    "spre tribună",
+    "spre spate"
+   ],
+   "Spre poartă."
+  ],
+  [
+   "De unde vine piciorul care șutează?",
+   "din spate",
+   [
+    "din față",
+    "de sus"
+   ],
+   "Vine din spate."
+  ],
+  [
+   "Cum lovim mingea la șut?",
+   "cu putere",
+   [
+    "foarte, foarte încet",
+    "cu mâna"
+   ],
+   "Șutul e puternic."
+  ],
+  [
+   "Ce ne ajută să stăm în echilibru?",
+   "brațele",
+   [
+    "urechile",
+    "părul"
+   ],
+   "Brațele ne echilibrează."
+  ],
+  [
+   "Cine prinde mingea cu mâinile la poartă?",
+   "portarul",
+   [
+    "atacantul",
+    "toți copiii"
+   ],
+   "Portarul prinde mingea."
+  ],
+  [
+   "Unde țintim?",
+   "unde nu e portarul",
+   [
+    "direct în portar",
+    "pe lângă poartă"
+   ],
+   "Unde nu e portarul."
+  ],
+  [
+   "Spre ce parte a porții e bine să țintim?",
+   "spre colțuri",
+   [
+    "spre mijloc, în portar",
+    "peste poartă, sus"
+   ],
+   "Spre colțuri."
+  ],
+  [
+   "Când șutăm la oră?",
+   "la semnul profesorului",
+   [
+    "oricând vrem",
+    "când portarul nu e atent"
+   ],
+   "La semn."
+  ],
+  [
+   "Șutăm când portarul nu e pregătit?",
+   "nu",
+   [
+    "da"
+   ],
+   "Așteptăm să fie pregătit."
+  ],
+  [
+   "Șutăm spre colegi care nu privesc?",
+   "nu",
+   [
+    "da"
+   ],
+   "Nu șutăm spre cine nu privește."
+  ],
+  [
+   "Ce facem când nu e rândul nostru?",
+   "așteptăm",
+   [
+    "șutăm și noi",
+    "alergăm în poartă"
+   ],
+   "Ne așteptăm rândul."
+  ],
+  [
+   "Ce facem dacă am marcat?",
+   "ne bucurăm frumos",
+   [
+    "râdem de portar",
+    "strigăm urât"
+   ],
+   "Ne bucurăm frumos."
+  ],
+  [
+   "Ce facem dacă n-am marcat?",
+   "încercăm din nou",
+   [
+    "ne supărăm tare",
+    "plecăm acasă"
+   ],
+   "Încercăm din nou."
+  ],
+  [
+   "Ce e mai important: să țintim bine sau să lovim foarte tare?",
+   "să țintim bine",
+   [
+    "să lovim foarte tare",
+    "să lovim spre cer"
+   ],
+   "Ținta e mai importantă."
+  ],
+  [
+   "Ce e poarta?",
+   "locul unde marcăm golul",
+   [
+    "un fel de minge",
+    "o linie pe jos"
+   ],
+   "Poarta are două bare și o bară sus.",
+   "🥅"
+  ],
+  [
+   "Câte bare are poarta pe laterale?",
+   "două",
+   [
+    "cinci",
+    "niciuna"
+   ],
+   "Două bare laterale și una deasupra."
+  ],
+  [
+   "Ce bară e deasupra porții?",
+   "bara de sus",
+   [
+    "bara de jos",
+    "bara din spate"
+   ],
+   "Bara de sus."
+  ],
+  [
+   "Ce poartă portarul pe mâini?",
+   "mănuși",
+   [
+    "brățări",
+    "ceasuri"
+   ],
+   "Mănuși de portar.",
+   "🧤"
+  ],
+  [
+   "Ce face portarul?",
+   "apără poarta",
+   [
+    "șutează mereu",
+    "stă pe bancă"
+   ],
+   "Portarul apără poarta."
+  ],
+  [
+   "Ce strigăm când marcăm?",
+   "„Gol!”",
+   [
+    "„Stop!”",
+    "„Pasă!”"
+   ],
+   "„Gol!”"
+  ],
+  [
+   "Ce facem cu ochii când lovim mingea?",
+   "o privim",
+   [
+    "îi închidem",
+    "privim cerul"
+   ],
+   "Privim mingea."
+  ],
+  [
+   "Ce facem înainte să șutăm?",
+   "privim poarta",
+   [
+    "ne întoarcem cu spatele",
+    "închidem ochii"
+   ],
+   "Privim poarta."
+  ],
+  [
+   "Mingea care trece pe lângă bară e gol?",
+   "nu",
+   [
+    "da"
+   ],
+   "Gol e doar între bare."
+  ],
+  [
+   "Mingea care trece peste bara de sus e gol?",
+   "nu",
+   [
+    "da"
+   ],
+   "Gol e doar sub bară."
+  ],
+  [
+   "Cine dă semnul de șut?",
+   "profesorul",
+   [
+    "portarul advers",
+    "mingea"
+   ],
+   "Profesorul."
+  ],
+  [
+   "Ce face piciorul de sprijin?",
+   "ne ține în echilibru",
+   [
+    "lovește mingea",
+    "stă în aer"
+   ],
+   "Echilibrul."
+  ],
+  [
+   "Cu ce șutăm?",
+   "cu piciorul",
+   [
+    "cu mâna",
+    "cu capul mereu"
+   ],
+   "Șutăm cu piciorul."
+  ],
+  [
+   "Ce facem după șut?",
+   "ne întoarcem la rând",
+   [
+    "intrăm în poartă",
+    "luăm mingea cu mâna"
+   ],
+   "Ne întoarcem la rând."
+  ],
+  [
+   "Cum stăm la rând pentru șut?",
+   "liniștiți, în coloană",
+   [
+    "împingându-ne",
+    "alergând în cerc"
+   ],
+   "Așteptăm liniștiți."
+  ],
+  [
+   "Ce face portarul înainte de șut?",
+   "se pregătește",
+   [
+    "doarme",
+    "pleacă"
+   ],
+   "Portarul se pregătește."
+  ],
+  [
+   "Cine e pregătit înainte de șut?",
+   "portarul și cel care șutează",
+   [
+    "nimeni",
+    "doar cel din tribună"
+   ],
+   "Amândoi gata."
+  ],
+  [
+   "Ce e frumos după un gol?",
+   "să ne bucurăm cu echipa",
+   [
+    "să râdem de portar",
+    "să-l certăm pe portar"
+   ],
+   "Bucurie frumoasă."
+  ],
+  [
+   "Ce facem dacă portarul a prins mingea?",
+   "îl lăudăm",
+   [
+    "ne certăm cu el",
+    "plângem"
+   ],
+   "„Bravo, portarule!”"
+  ],
+  [
+   "Ce lovitură e mai puternică: pasa sau șutul?",
+   "șutul",
+   [
+    "pasa",
+    "sunt la fel"
+   ],
+   "Șutul e puternic."
+  ],
+  [
+   "Ce lovitură merge spre coleg?",
+   "pasa",
+   [
+    "șutul",
+    "aruncarea"
+   ],
+   "Pasa merge la coleg."
+  ],
+  [
+   "Ce lovitură merge spre poartă?",
+   "șutul",
+   [
+    "pasa",
+    "oprirea"
+   ],
+   "Șutul merge spre poartă."
+  ],
+  [
+   "Ce facem dacă mingea a ajuns departe după șut?",
+   "o aducem",
+   [
+    "o lăsăm",
+    "o lovim mai departe"
+   ],
+   "Aducem mingea."
+  ],
+  [
+   "Șutăm cu ochii închiși?",
+   "nu",
+   [
+    "da"
+   ],
+   "Privim mingea."
+  ],
+  [
+   "De ce privim poarta înainte?",
+   "ca să vedem unde țintim",
+   [
+    "ca să ne amețim",
+    "ca să ne uităm la nori"
+   ],
+   "Vedem ținta."
+  ],
+  [
+   "Ce face echipa când marcăm?",
+   "se bucură",
+   [
+    "se supără",
+    "pleacă"
+   ],
+   "Bucurie."
+  ],
+  [
+   "Ce înseamnă „colț” al porții?",
+   "marginea porții, lângă bară",
+   [
+    "mijlocul porții",
+    "tribuna"
+   ],
+   "Colțul e lângă bară."
+  ],
+  [
+   "Pe unde nu trece mingea la gol?",
+   "pe lângă bare",
+   [
+    "între bare",
+    "sub bara de sus"
+   ],
+   "Pe lângă bare nu e gol."
+  ],
+  [
+   "Ce strângem la sfârșitul exercițiului?",
+   "mingile",
+   [
+    "porțile",
+    "iarba"
+   ],
+   "Strângem mingile."
+  ],
+  [
+   "Ce simțim când marcăm?",
+   "bucurie",
+   [
+    "tristețe",
+    "frică"
+   ],
+   "Bucurie."
+  ]
+ ],
+ "normal": [
+  [
+   "De ce privim poarta înainte de șut?",
+   "ca să alegem ținta",
+   [
+    "ca să ne doară ochii de soare",
+    "ca să nu vedem mingea deloc"
+   ],
+   "Alegem unde țintim."
+  ],
+  [
+   "De ce privim mingea când o lovim?",
+   "ca s-o lovim bine",
+   [
+    "ca să nu vedem poarta niciodată",
+    "ca să ne pierdem echilibrul"
+   ],
+   "Privirea pe minge."
+  ],
+  [
+   "De ce vârful piciorului de sprijin arată spre poartă?",
+   "ca mingea să plece acolo",
+   [
+    "ca să ne doară glezna tare",
+    "ca să cădem pe spate"
+   ],
+   "Direcția vine de la picior."
+  ],
+  [
+   "De ce țintim unde nu e portarul?",
+   "ca să ajungă mai greu",
+   [
+    "ca să-i dăm mingea în mână",
+    "ca să ne bucurăm de ratare"
+   ],
+   "Portarul ajunge greu acolo."
+  ],
+  [
+   "De ce țintim spre colțuri?",
+   "portarul ajunge greu",
+   [
+    "colțurile sunt mai mari",
+    "acolo stă mereu portarul"
+   ],
+   "Colțurile sunt departe de portar."
+  ],
+  [
+   "De ce șutăm doar la semnul profesorului?",
+   "ca să fie siguranță",
+   [
+    "ca să ne plictisim așteptând",
+    "ca să nu marcăm niciodată"
+   ],
+   "Siguranța."
+  ],
+  [
+   "De ce așteptăm ca portarul să fie pregătit?",
+   "ca să nu-l lovim",
+   [
+    "ca să marcăm mai ușor",
+    "ca să-l speriem"
+   ],
+   "Siguranța portarului."
+  ],
+  [
+   "Ce e un gol?",
+   "mingea trecută de linia porții",
+   [
+    "mingea oprită de portar",
+    "mingea care lovește bara"
+   ],
+   "Mingea trece linia, între bare, sub bară."
+  ],
+  [
+   "Andrei șutează și mingea merge pe lângă poartă. Ce poate schimba?",
+   "piciorul de sprijin",
+   [
+    "să lovească mult mai tare",
+    "să închidă ochii la șut"
+   ],
+   "Piciorul de sprijin arată spre poartă."
+  ],
+  [
+   "Maria șutează direct în portar. Ce poate schimba?",
+   "să țintească un colț",
+   [
+    "să lovească mai tare în portar",
+    "să șuteze cu mâna"
+   ],
+   "Țintim unde nu e portarul."
+  ],
+  [
+   "Radu șutează cât poate de tare, dar ratează mereu. Ce îi spui?",
+   "să țintească mai bine",
+   [
+    "să lovească și mai tare",
+    "să nu mai șuteze"
+   ],
+   "Ținta e mai importantă."
+  ],
+  [
+   "Ioana șutează înainte de semn. E corect?",
+   "nu",
+   [
+    "da"
+   ],
+   "Șutăm doar la semn."
+  ],
+  [
+   "Mihai râde de portarul care n-a prins mingea. Ce e mai frumos?",
+   "să-l încurajeze",
+   [
+    "să râdă și mai tare",
+    "să-l certe"
+   ],
+   "Fair-play."
+  ],
+  [
+   "Ce face portarul cu mâinile?",
+   "prinde mingea",
+   [
+    "lovește jucătorii",
+    "nu le folosește"
+   ],
+   "Portarul prinde mingea."
+  ],
+  [
+   "Unde poate portarul lua mingea cu mâinile?",
+   "în suprafața lui",
+   [
+    "oriunde pe teren",
+    "în poarta adversă"
+   ],
+   "Lângă poarta lui."
+  ],
+  [
+   "Ce faci dacă portarul își leagă șiretul?",
+   "aștept",
+   [
+    "șutez repede",
+    "îl lovesc cu mingea"
+   ],
+   "Așteptăm să fie gata."
+  ],
+  [
+   "Ce faci dacă un coleg e în poartă și nu privește?",
+   "nu șutez",
+   [
+    "șutez spre el",
+    "strig și șutez"
+   ],
+   "Nu șutăm spre cine nu privește."
+  ],
+  [
+   "Ce face un bun mic fotbalist după un gol?",
+   "se bucură frumos",
+   [
+    "râde de adversari",
+    "strigă urât"
+   ],
+   "Bucurie frumoasă."
+  ],
+  [
+   "Ce face un bun mic fotbalist după o ratare?",
+   "încearcă din nou",
+   [
+    "plânge și pleacă",
+    "dă vina pe minge"
+   ],
+   "Încercăm din nou."
+  ],
+  [
+   "Ce face corpul la șut?",
+   "stă în echilibru",
+   [
+    "cade pe spate",
+    "sare în aer"
+   ],
+   "Echilibru."
+  ],
+  [
+   "Ce faci cu brațele la șut?",
+   "le țin lateral",
+   [
+    "le țin la spate",
+    "le țin pe minge"
+   ],
+   "Echilibru."
+  ],
+  [
+   "Ce faci dacă mingea a lovit bara?",
+   "încerc din nou",
+   [
+    "spun că e gol",
+    "mă supăr"
+   ],
+   "Bara nu e gol."
+  ],
+  [
+   "Ce e mai bine: un șut la colț sau unul în portar?",
+   "la colț",
+   [
+    "în portar",
+    "peste poartă"
+   ],
+   "Colțul."
+  ],
+  [
+   "Ce faci dacă portarul a prins șutul?",
+   "îi spun „Bravo!”",
+   [
+    "mă cert cu el",
+    "îi iau mingea"
+   ],
+   "Lăudăm."
+  ],
+  [
+   "De ce ne așteptăm rândul la șut?",
+   "ca să nu ne lovim",
+   [
+    "ca să ne plictisim",
+    "ca să pierdem"
+   ],
+   "Pe rând, în siguranță."
+  ],
+  [
+   "Ce faci după ce ai șutat?",
+   "aduc mingea și merg la rând",
+   [
+    "stau în poartă, lângă portar",
+    "plec acasă fără să spun"
+   ],
+   "Ne întoarcem."
+  ],
+  [
+   "Unde stăm cât așteptăm rândul?",
+   "în spatele liniei",
+   [
+    "în fața porții",
+    "lângă portar"
+   ],
+   "Așteptăm departe de poartă."
+  ],
+  [
+   "De ce nu stăm lângă poartă când alții șutează?",
+   "ne poate lovi mingea",
+   [
+    "ca să vedem mai bine",
+    "e voie"
+   ],
+   "Siguranța."
+  ],
+  [
+   "Ce faci dacă mingea ta ajunge în poarta altui grup?",
+   "cer voie să o iau",
+   [
+    "intru în poarta lor",
+    "lovesc mingea lor"
+   ],
+   "Cerem frumos."
+  ],
+  [
+   "Ce înseamnă un șut „precis”?",
+   "merge exact unde vrem",
+   [
+    "merge foarte sus",
+    "merge oriunde"
+   ],
+   "Precis: exact."
+  ],
+  [
+   "Ce înseamnă un șut „puternic”?",
+   "o lovitură tare",
+   [
+    "o lovitură foarte ușoară",
+    "o aruncare"
+   ],
+   "Puternic: tare."
+  ],
+  [
+   "Ce e mai bun pentru început?",
+   "un șut precis",
+   [
+    "un șut doar foarte tare",
+    "un șut fără să privim"
+   ],
+   "Întâi precizia."
+  ],
+  [
+   "Ce faci dacă te doare piciorul după șut?",
+   "anunț profesorul",
+   [
+    "mai șutez o dată tare",
+    "ascund"
+   ],
+   "Profesorul."
+  ],
+  [
+   "Ce faci dacă mingea vine spre tine după un șut ratat?",
+   "o opresc cu piciorul",
+   [
+    "fug de ea",
+    "o lovesc în coleg"
+   ],
+   "O oprim."
+  ],
+  [
+   "Ce face portarul ca să fie pregătit?",
+   "stă atent în poartă",
+   [
+    "se întoarce cu spatele",
+    "doarme"
+   ],
+   "Atent."
+  ],
+  [
+   "Ce faci înainte de șut, ca să știi unde e portarul?",
+   "mă uit la poartă",
+   [
+    "închid ochii",
+    "mă uit în spate"
+   ],
+   "Privim poarta."
+  ],
+  [
+   "Ce faci dacă portarul e lângă bara din stânga?",
+   "țintesc colțul din dreapta",
+   [
+    "țintesc direct în el",
+    "țintesc peste poartă"
+   ],
+   "Unde nu e portarul."
+  ],
+  [
+   "Ce faci dacă portarul e lângă bara din dreapta?",
+   "țintesc colțul din stânga",
+   [
+    "țintesc direct în el",
+    "țintesc tribuna"
+   ],
+   "Colțul liber."
+  ],
+  [
+   "Ce faci dacă portarul e la mijloc?",
+   "țintesc un colț",
+   [
+    "țintesc mijlocul",
+    "țintesc tribuna"
+   ],
+   "Un colț."
+  ],
+  [
+   "Ce înseamnă că mingea a intrat „în poartă”?",
+   "a trecut linia porții",
+   [
+    "a ieșit din teren",
+    "a lovit jalonul"
+   ],
+   "Gol."
+  ],
+  [
+   "Ce faci dacă nu știi dacă a fost gol?",
+   "întreb profesorul",
+   [
+    "strig că e gol",
+    "mă cert"
+   ],
+   "Profesorul decide."
+  ],
+  [
+   "Cine spune dacă e gol, la ora noastră?",
+   "profesorul",
+   [
+    "cel care a șutat",
+    "publicul"
+   ],
+   "Profesorul."
+  ],
+  [
+   "Ce faci dacă profesorul spune că nu e gol?",
+   "accept",
+   [
+    "mă cert",
+    "plec supărat"
+   ],
+   "Acceptăm decizia."
+  ],
+  [
+   "Ce faci dacă portarul te felicită?",
+   "îi mulțumesc",
+   [
+    "râd de el cu colegii",
+    "îl împing din poartă"
+   ],
+   "Mulțumim."
+  ],
+  [
+   "Ce face un coechipier când marchezi?",
+   "se bucură cu tine",
+   [
+    "se supără pe tine",
+    "pleacă de pe teren"
+   ],
+   "Bucurie împreună."
+  ],
+  [
+   "De ce exersăm șutul și cu stângul?",
+   "ca să șutăm din orice parte",
+   [
+    "ca să obosim mai repede",
+    "ca să ratăm mai des"
+   ],
+   "Ambele picioare."
+  ],
+  [
+   "Ce lovitură exersăm întâi: de aproape sau de departe?",
+   "de aproape",
+   [
+    "de foarte departe",
+    "de la mijlocul terenului"
+   ],
+   "De aproape."
+  ],
+  [
+   "Ce faci dacă mingea e lângă portar și el o prinde?",
+   "aștept să o repună",
+   [
+    "i-o smulg din mâini",
+    "îl lovesc ca să o scape"
+   ],
+   "Respectăm portarul."
+  ],
+  [
+   "Ce faci dacă ai marcat de mai multe ori?",
+   "dau și altora ocazia",
+   [
+    "mă laud tare la toți",
+    "râd de ceilalți copii"
+   ],
+   "Fair-play."
+  ],
+  [
+   "Ce strigi ca să încurajezi colegul care șutează?",
+   "„Hai, poți!”",
+   [
+    "„O să ratezi!”",
+    "„Nu mai șuta!”"
+   ],
+   "Încurajăm."
+  ],
+  [
+   "Ce face mingea lovită cu putere, dar fără țintă?",
+   "poate rata poarta",
+   [
+    "intră sigur, de fiecare dată",
+    "se oprește singură pe loc"
+   ],
+   "Fără țintă, ratăm."
+  ],
+  [
+   "Ce face mingea lovită precis, spre colț?",
+   "intră greu de apărat",
+   [
+    "merge în portar",
+    "iese din teren"
+   ],
+   "Colțul e greu de apărat."
+  ]
+ ],
+ "greu": [
+  [
+   "Pune în ordine: privesc mingea, privesc poarta, lovesc mingea. Ce e prima dată?",
+   "privesc poarta",
+   [
+    "privesc mingea",
+    "lovesc mingea"
+   ],
+   "Întâi poarta."
+  ],
+  [
+   "Pune în ordine: privesc mingea, privesc poarta, lovesc mingea. Ce e la mijloc?",
+   "privesc mingea",
+   [
+    "privesc poarta",
+    "lovesc mingea"
+   ],
+   "Poarta, mingea, lovitura."
+  ],
+  [
+   "Pune în ordine: pun piciorul de sprijin, lovesc cu putere, privesc poarta. Ce e ultima dată?",
+   "lovesc cu putere",
+   [
+    "pun piciorul de sprijin",
+    "privesc poarta"
+   ],
+   "La final lovim."
+  ],
+  [
+   "Care e intrusul: bara din stânga, bara din dreapta, bara de sus, jalonul?",
+   "jalonul",
+   [
+    "bara de sus",
+    "bara din stânga"
+   ],
+   "Jalonul nu e parte din poartă."
+  ],
+  [
+   "Care e intrusul: șut, gol, poartă, aruncare cu mâna?",
+   "aruncarea",
+   [
+    "șutul la poartă",
+    "golul marcat"
+   ],
+   "Jucătorii de câmp nu aruncă cu mâna."
+  ],
+  [
+   "Ce lipsește: privesc poarta, privesc mingea, ..., lovesc cu putere?",
+   "piciorul lângă minge",
+   [
+    "închid bine ochii",
+    "prind mingea cu mâna"
+   ],
+   "Piciorul de sprijin lângă minge."
+  ],
+  [
+   "Ce e greșit?",
+   "să șutez înainte de semn",
+   [
+    "să aștept semnul profesorului",
+    "să țintesc un colț liber"
+   ],
+   "Așteptăm portarul."
+  ],
+  [
+   "Ce e greșit?",
+   "să stau lângă poartă la șuturi",
+   [
+    "să aștept liniștit la rând",
+    "să aduc mingea după șut"
+   ],
+   "Ne ferim de șuturi."
+  ],
+  [
+   "Ce e corect?",
+   "țintesc unde nu e portarul",
+   [
+    "țintesc direct în portar",
+    "țintesc spre tribună, sus"
+   ],
+   "Unde nu e portarul."
+  ],
+  [
+   "Ce e corect despre gol?",
+   "mingea trece linia porții",
+   [
+    "mingea lovește bara și iese",
+    "mingea trece pe lângă bară"
+   ],
+   "Între bare, sub bară."
+  ],
+  [
+   "Dan șutează și mingea trece peste bara de sus. E gol?",
+   "nu",
+   [
+    "da"
+   ],
+   "Gol e doar sub bară."
+  ],
+  [
+   "Sara șutează și mingea trece linia porții, între bare. E gol?",
+   "da",
+   [
+    "nu"
+   ],
+   "Asta e gol."
+  ],
+  [
+   "Vlad șutează și mingea lovește bara și iese. E gol?",
+   "nu",
+   [
+    "da"
+   ],
+   "Mingea n-a trecut linia."
+  ],
+  [
+   "Ana șutează și mingea lovește bara și intră. E gol?",
+   "da",
+   [
+    "nu"
+   ],
+   "Dacă trece linia porții, e gol."
+  ],
+  [
+   "Ce poate face profesorul ca să fie mai ușor de marcat?",
+   "ne apropie de poartă",
+   [
+    "ne duce foarte departe",
+    "scoate poarta"
+   ],
+   "Mai aproape e mai ușor."
+  ],
+  [
+   "Ce face un portar bun?",
+   "e atent și prinde mingea",
+   [
+    "doarme liniștit în poartă",
+    "pleacă din poartă când vrea"
+   ],
+   "Atent."
+  ],
+  [
+   "Ce face un șutor bun?",
+   "țintește și lovește precis",
+   [
+    "lovește fără să privească",
+    "lovește cu mâna"
+   ],
+   "Precizie."
+  ],
+  [
+   "De ce nu șutăm spre portar când se uită în altă parte?",
+   "se poate lovi",
+   [
+    "marcăm mai ușor",
+    "e voie"
+   ],
+   "Siguranța."
+  ],
+  [
+   "Ce faci dacă portarul e un coleg mic?",
+   "șutez potrivit, nu foarte tare",
+   [
+    "șutez cât pot de tare în el",
+    "șutez în cap"
+   ],
+   "Grijă de colegi."
+  ],
+  [
+   "Ce leagă conducerea mingii de șut?",
+   "conducem, apoi șutăm",
+   [
+    "nu au nicio legătură",
+    "se fac amândouă cu mâna"
+   ],
+   "Conducem, apoi șutăm."
+  ],
+  [
+   "Ce leagă pasa de șut?",
+   "sunt lovituri cu piciorul",
+   [
+    "se fac amândouă cu mâna",
+    "nu au nicio legătură"
+   ],
+   "Amândouă sunt lovituri."
+  ],
+  [
+   "Ce e diferit la șut față de pasă?",
+   "e mai puternic",
+   [
+    "șutul e mai încet decât pasa",
+    "șutul merge spre coleg"
+   ],
+   "Șutul: poarta."
+  ],
+  [
+   "Ce s-ar întâmpla dacă am șuta toți deodată?",
+   "ne-am putea lovi",
+   [
+    "ar fi mult mai bine",
+    "nimic, ar fi la fel"
+   ],
+   "Pe rând."
+  ],
+  [
+   "De ce e important să ne bucurăm frumos după gol?",
+   "ca nimeni să nu fie supărat",
+   [
+    "ca să-i supărăm pe ceilalți",
+    "nu e deloc important"
+   ],
+   "Fair-play."
+  ],
+  [
+   "De ce lăudăm portarul care a prins mingea?",
+   "a făcut ceva frumos",
+   [
+    "ca să-l supărăm mai tare",
+    "nu-l lăudăm niciodată"
+   ],
+   "Lăudăm ce e frumos."
+  ],
+  [
+   "Ce faci dacă ai ratat de trei ori?",
+   "încerc iar, liniștit",
+   [
+    "renunț",
+    "dau vina pe portar"
+   ],
+   "Exersăm."
+  ],
+  [
+   "Ce faci dacă un coleg ratează?",
+   "îl încurajez",
+   [
+    "râd de el cu toții",
+    "îl cert în fața tuturor"
+   ],
+   "Încurajăm."
+  ],
+  [
+   "Ce faci dacă mingea s-a oprit în poartă, la portar?",
+   "aștept să o dea înapoi",
+   [
+    "intru în poartă și o iau",
+    "îl împing ca s-o scape"
+   ],
+   "Respectăm portarul."
+  ],
+  [
+   "Ce face piciorul care lovește după șut?",
+   "merge spre poartă",
+   [
+    "se oprește brusc, înapoi",
+    "se întoarce repede înapoi"
+   ],
+   "Mișcarea continuă."
+  ],
+  [
+   "Ce face corpul la un șut bun?",
+   "puțin aplecat",
+   [
+    "e lăsat mult pe spate",
+    "e culcat pe iarbă"
+   ],
+   "Ușor aplecat, mingea merge jos."
+  ],
+  [
+   "Ce se întâmplă dacă ne lăsăm pe spate la șut?",
+   "mingea zboară peste poartă",
+   [
+    "mingea merge frumos pe jos",
+    "nu se întâmplă nimic deosebit"
+   ],
+   "Peste poartă."
+  ],
+  [
+   "De ce e bine un șut pe jos, spre colț?",
+   "e greu de prins",
+   [
+    "e ușor de prins",
+    "nu e bine"
+   ],
+   "Greu de prins."
+  ],
+  [
+   "Ce înseamnă „linia porții”?",
+   "linia dintre bare",
+   [
+    "linia de la mijloc",
+    "marginea tribunei"
+   ],
+   "Linia de sub poartă."
+  ],
+  [
+   "Mingea a trecut doar pe jumătate linia porții. E gol?",
+   "nu",
+   [
+    "da"
+   ],
+   "Mingea trebuie să treacă toată linia."
+  ],
+  [
+   "Mingea a trecut toată linia porții. E gol?",
+   "da",
+   [
+    "nu"
+   ],
+   "Toată linia: gol."
+  ],
+  [
+   "Cât de lată e poarta copiilor?",
+   "3 metri",
+   [
+    "30 de metri",
+    "1 centimetru"
+   ],
+   "Poarta copiilor e lată de 3 metri."
+  ],
+  [
+   "Cât de înaltă e poarta copiilor?",
+   "2 metri",
+   [
+    "20 de metri",
+    "1 centimetru"
+   ],
+   "Poarta copiilor e înaltă de 2 metri."
+  ],
+  [
+   "Ce faci dacă ai marcat, dar ai luat mingea cu mâna înainte?",
+   "spun că nu e corect",
+   [
+    "spun că e gol, oricum",
+    "ascund și nu spun nimic"
+   ],
+   "Fair-play."
+  ],
+  [
+   "Ce faci dacă portarul s-a lovit?",
+   "anunț profesorul",
+   [
+    "mai șutez o dată, tare",
+    "râd și plec"
+   ],
+   "Profesorul."
+  ],
+  [
+   "Ce face un coleg care stă la rând?",
+   "privește și se pregătește",
+   [
+    "aleargă în poartă",
+    "lovește alte mingi"
+   ],
+   "Așteptăm pregătiți."
+  ],
+  [
+   "Ce faci dacă profesorul spune „șut cu stângul”?",
+   "șutez cu stângul",
+   [
+    "șutez cu dreptul",
+    "șutez cu mâna"
+   ],
+   "Ascultăm."
+  ],
+  [
+   "Ce face mingea dacă vârful piciorului de sprijin arată spre dreapta?",
+   "pleacă spre dreapta",
+   [
+    "pleacă spre stânga",
+    "stă pe loc"
+   ],
+   "Arată direcția."
+  ],
+  [
+   "Ce face un echipier când tu ai ratat?",
+   "te încurajează",
+   [
+    "te ceartă în fața tuturor",
+    "râde de tine cu alții"
+   ],
+   "Echipa te încurajează."
+  ],
+  [
+   "Ce poți face ca să-ți iasă șutul mai bine?",
+   "exersez des",
+   [
+    "nu mai exersez",
+    "lovesc fără să privesc"
+   ],
+   "Exercițiul."
+  ],
+  [
+   "Ce faci dacă mingea s-a dus la o altă grupă?",
+   "aștept și cer voie",
+   [
+    "o iau fără să întreb",
+    "lovesc mingea lor"
+   ],
+   "Cerem frumos."
+  ],
+  [
+   "Ce face portarul cu mingea prinsă?",
+   "o dă înapoi sau o repune",
+   [
+    "o ține toată ora",
+    "o aruncă în tribună"
+   ],
+   "Repune mingea."
+  ],
+  [
+   "Ce e mai sigur: un șut la semn sau un șut când vrem?",
+   "la semn",
+   [
+    "când vrem",
+    "oricând"
+   ],
+   "La semn."
+  ],
+  [
+   "Ce face un mic fotbalist înainte să șuteze?",
+   "se uită dacă portarul e gata",
+   [
+    "închide ochii strâns",
+    "se întoarce cu spatele la poartă"
+   ],
+   "Portarul gata."
+  ],
+  [
+   "Ce faci dacă ai marcat un gol frumos?",
+   "mă bucur cu echipa",
+   [
+    "râd de portar în fața lui",
+    "strig urât spre adversari"
+   ],
+   "Bucurie frumoasă."
+  ],
+  [
+   "De ce nu ne certăm pentru un gol?",
+   "profesorul decide",
+   [
+    "e bine să ne certăm",
+    "ca să câștigăm"
+   ],
+   "Respectăm decizia."
+  ],
+  [
+   "Ce faci dacă portarul a apărat toate șuturile?",
+   "îl felicit",
+   [
+    "mă supăr pe el",
+    "îl împing"
+   ],
+   "Felicităm."
+  ],
+  [
+   "Ce face echipa care primește gol?",
+   "continuă să joace frumos",
+   [
+    "pleacă supărată acasă",
+    "se ceartă cu toată lumea"
+   ],
+   "Continuăm."
+  ],
+  [
+   "Ce e cel mai important la șutul de la ora noastră?",
+   "siguranța și ținta",
+   [
+    "doar puterea loviturii",
+    "doar să râdem de portar"
+   ],
+   "Siguranța și ținta."
+  ]
+ ]
+}

@@ -22,7 +22,14 @@ Automat, în GitHub Actions (`.github/workflows/aplicatie.yml`). Rulează la fie
   - `ANDROID_KEYSTORE_PASSWORD`;
   - `ANDROID_KEY_ALIAS`;
   - `ANDROID_KEY_PASSWORD`.
-- **iOS / TestFlight** are nevoie de:
+- **Urcarea automată în Google Play** (pista de testare internă), la fiecare publicare pe `platforma`, are nevoie în plus de:
+  - `GOOGLE_PLAY_SERVICE_ACCOUNT_JSON`: cheia JSON a unui cont de serviciu Google Cloud, invitat în Play Console
+    (Utilizatori și permisiuni) cu dreptul „Lansează aplicații pe pistele de testare”;
+  - prima versiune se urcă o dată de mână în Play Console (Google cere asta la o aplicație nouă); după aceea urcă singur.
+  - Opțional, în Settings → Variables: `GOOGLE_PLAY_TRACK` (implicit `internal`) și `GOOGLE_PLAY_STATUS` (implicit
+    `draft`, cum cere Google cât aplicația nu e publicată; după prima publicare se poate pune `completed`).
+  Scriptul: `scripts/google-play.mjs`. Fără cheie, pasul nu rulează și AAB-ul rămâne de descărcat din Actions.
+- **iOS / TestFlight** (funcționează: fiecare publicare pe `platforma` urcă o versiune în TestFlight, grupul intern) are nevoie de:
   - `APPLE_TEAM_ID`: din developer.apple.com → Membership;
   - o cheie App Store Connect (Users and Access → Integrations → App Store Connect API, rol App Manager):
     - `APP_STORE_CONNECT_KEY_BASE64`: fișierul .p8, codat base64;

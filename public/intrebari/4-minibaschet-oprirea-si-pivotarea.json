@@ -1,0 +1,1343 @@
+{
+ "id": "4-minibaschet-oprirea-si-pivotarea",
+ "titlu": "Oprirea într-un timp și pivotarea",
+ "clasa": 4,
+ "materie": "minibaschet",
+ "usor": [
+  [
+   "Ce învățăm în această lecție?",
+   "oprirea într-un timp și pivotarea",
+   [
+    "aruncarea de la mijlocul terenului, cu ochii închiși",
+    "înotul",
+    "săritura în lungime"
+   ]
+  ],
+  [
+   "Cum aterizăm la oprirea într-un timp?",
+   "pe ambele picioare deodată",
+   [
+    "întâi pe un picior, apoi pe celălalt, rar",
+    "pe mâini",
+    "pe un genunchi"
+   ]
+  ],
+  [
+   "Câte „pac!” se aud la oprirea într-un timp?",
+   "unul",
+   [
+    "zece, câte unul pentru fiecare pas făcut",
+    "niciunul",
+    "trei"
+   ]
+  ],
+  [
+   "Cum stau genunchii la oprirea într-un timp?",
+   "îndoiți",
+   [
+    "întinși, țepeni, ca două bețe",
+    "pe podea",
+    "încrucișați"
+   ]
+  ],
+  [
+   "Unde ținem mingea după oprire?",
+   "la piept, cu ambele mâini",
+   [
+    "departe de corp, cu o singură mână, sus",
+    "pe podea",
+    "sub braț"
+   ]
+  ],
+  [
+   "Cât de depărtate sunt picioarele la aterizare?",
+   "cam cât umerii",
+   [
+    "lipite unul de altul, fără spațiu între ele",
+    "foarte depărtate, ca la sfoară",
+    "unul peste altul"
+   ]
+  ],
+  [
+   "Ce facem înainte să aterizăm, la oprirea într-un timp?",
+   "o săritură joasă",
+   [
+    "o săritură foarte înaltă, cu brațele sus",
+    "un pas înapoi",
+    "o rostogolire"
+   ]
+  ],
+  [
+   "Putem merge cu mingea în mâini după oprire?",
+   "nu",
+   [
+    "da"
+   ]
+  ],
+  [
+   "Ce putem face după oprire, cu mingea în mâini?",
+   "să pivotăm, să pasăm sau să aruncăm",
+   [
+    "să alergăm cu ea până la coș",
+    "să o ducem în brațe",
+    "să o ascundem sub tricou"
+   ]
+  ],
+  [
+   "Ce este piciorul pivot?",
+   "piciorul care stă pe loc când ne rotim",
+   [
+    "piciorul care pășește oriunde vrea, de multe ori",
+    "piciorul obosit",
+    "piciorul de rezervă"
+   ]
+  ],
+  [
+   "Pe ce se rotește piciorul pivot?",
+   "pe pingea",
+   [
+    "pe călcâi, apăsând tare",
+    "pe genunchi",
+    "pe vârful degetelor de la mână"
+   ]
+  ],
+  [
+   "Ce face piciorul liber?",
+   "pășește în orice direcție",
+   [
+    "stă lipit de podea, fără să se miște niciodată",
+    "sare",
+    "se odihnește"
+   ]
+  ],
+  [
+   "Piciorul pivot seamănă cu vârful unui...",
+   "compas",
+   [
+    "creion care scrie pe toată foaia",
+    "fluier",
+    "coș"
+   ]
+  ],
+  [
+   "Ce se întâmplă dacă mutăm piciorul pivot cu mingea în mâini?",
+   "facem pași",
+   [
+    "primim un punct în plus pentru echipă",
+    "nimic",
+    "se termină meciul"
+   ]
+  ],
+  [
+   "Cine primește mingea după pași?",
+   "adversarii",
+   [
+    "echipa care a greșit, ca să mai încerce",
+    "arbitrul",
+    "publicul"
+   ]
+  ],
+  [
+   "După oprirea într-un timp, care picior poate fi pivot?",
+   "oricare",
+   [
+    "doar cel stâng, mereu, la toți jucătorii",
+    "doar cel drept",
+    "niciunul"
+   ]
+  ],
+  [
+   "Câte feluri de pivotare învățăm?",
+   "două",
+   [
+    "zece, una pentru fiecare jucător",
+    "una",
+    "cinci"
+   ]
+  ],
+  [
+   "La pivotarea înainte, ce merge primul?",
+   "pieptul",
+   [
+    "spatele, ca la mersul cu spatele",
+    "capul",
+    "mingea"
+   ]
+  ],
+  [
+   "La pivotarea înapoi, ce merge primul?",
+   "spatele",
+   [
+    "pieptul, ca la mersul înainte",
+    "mâinile",
+    "genunchiul"
+   ]
+  ],
+  [
+   "De ce pivotăm?",
+   "ca să ferim mingea și să găsim un coleg",
+   [
+    "ca să ne amețim și să cădem pe podea",
+    "ca să dansăm",
+    "ca să lovim adversarul"
+   ]
+  ],
+  [
+   "Ce ajunge între minge și adversar când pivotăm bine?",
+   "corpul nostru",
+   [
+    "arbitrul, care ne apără de adversar",
+    "coșul",
+    "colegul"
+   ]
+  ],
+  [
+   "Cum ținem mingea când pivotăm?",
+   "strâns, aproape de corp",
+   [
+    "departe, în față, cu brațele întinse",
+    "cu o mână, sus",
+    "pe un deget"
+   ]
+  ],
+  [
+   "Avem voie să lovim adversarul cu cotul când pivotăm?",
+   "nu",
+   [
+    "da"
+   ]
+  ],
+  [
+   "Ce ar fi lovirea cu cotul?",
+   "fault",
+   [
+    "o mișcare permisă, dacă nu vede arbitrul",
+    "pasă",
+    "coș"
+   ]
+  ],
+  [
+   "Ne putem opri într-un timp și din dribling.",
+   "adevărat",
+   [
+    "fals"
+   ]
+  ],
+  [
+   "Ne putem opri într-un timp și din alergare, prinzând o pasă.",
+   "adevărat",
+   [
+    "fals"
+   ]
+  ],
+  [
+   "Ce face arbitrul când facem pași?",
+   "fluieră și rotește pumnii",
+   [
+    "aplaudă și arată două degete",
+    "nu face nimic",
+    "ne dă mingea"
+   ]
+  ],
+  [
+   "Ce ne ajută să nu cădem la oprire?",
+   "genunchii îndoiți și picioarele depărtate",
+   [
+    "picioarele lipite și genunchii întinși",
+    "ochii închiși",
+    "o mână pe podea"
+   ]
+  ],
+  [
+   "Unde privim după oprire?",
+   "sus, la colegi și la coș",
+   [
+    "jos, la pantofi, tot timpul",
+    "la tavan",
+    "la tribună"
+   ]
+  ],
+  [
+   "Piciorul pivot are voie să alunece pe podea.",
+   "fals",
+   [
+    "adevărat"
+   ]
+  ],
+  [
+   "Piciorul liber poate păși de mai multe ori.",
+   "adevărat",
+   [
+    "fals"
+   ]
+  ],
+  [
+   "Ce facem dacă un adversar vine spre mingea noastră după oprire?",
+   "pivotăm și ferim mingea",
+   [
+    "ne oprim și i-o dăm în mână",
+    "fugim cu mingea",
+    "o aruncăm în tribună"
+   ]
+  ],
+  [
+   "Corpul se apleacă foarte mult înainte la oprire.",
+   "fals",
+   [
+    "adevărat"
+   ]
+  ],
+  [
+   "De ce nu ne aplecăm prea mult înainte la oprire?",
+   "ca să nu ne dezechilibrăm",
+   [
+    "ca să vedem mai bine pantofii",
+    "ca să sărim mai sus",
+    "ca să obosim"
+   ]
+  ],
+  [
+   "Ce face un jucător după pivotare, dacă vede un coleg liber?",
+   "îi pasează",
+   [
+    "ține mingea până se termină meciul",
+    "aleargă cu ea",
+    "se așază"
+   ]
+  ],
+  [
+   "Oprirea într-un timp ne ajută să nu facem pași.",
+   "adevărat",
+   [
+    "fals"
+   ]
+  ],
+  [
+   "Pe ce parte a piciorului ne rotim când pivotăm?",
+   "pe pingea, partea din față a tălpii",
+   [
+    "pe călcâi, partea din spate a tălpii",
+    "pe marginea tălpii",
+    "pe genunchi"
+   ]
+  ],
+  [
+   "Pivotarea se face cu mingea în mâini.",
+   "adevărat",
+   [
+    "fals"
+   ]
+  ],
+  [
+   "Cum se numește regula încălcată când mergem cu mingea în mâini?",
+   "regula pașilor",
+   [
+    "regula dublului dribling, cu două mâini",
+    "regula pauzei",
+    "regula coșului"
+   ]
+  ],
+  [
+   "Ce putem face cu piciorul liber?",
+   "pășim înainte, înapoi, lateral",
+   [
+    "nimic, stă lipit de piciorul pivot",
+    "lovim mingea",
+    "lovim adversarul"
+   ]
+  ],
+  [
+   "Când pivotăm, piciorul pivot se ridică de pe podea.",
+   "fals",
+   [
+    "adevărat"
+   ]
+  ],
+  [
+   "După oprire, mingea stă...",
+   "la piept, protejată",
+   [
+    "pe podea, lângă picioare",
+    "pe cap",
+    "în brațele colegului"
+   ]
+  ],
+  [
+   "Ce exersăm la ora de sport pentru oprire?",
+   "alergăm, prindem pasa și ne oprim într-un timp",
+   [
+    "aruncăm la coș de la mijloc, fără oprire",
+    "stăm pe bancă",
+    "facem flotări"
+   ]
+  ],
+  [
+   "Ce facem la fluierul profesorului, la exercițiul de oprire?",
+   "ne oprim într-un timp",
+   [
+    "alergăm și mai repede, fără să ne oprim",
+    "sărim peste coleg",
+    "strigăm"
+   ]
+  ],
+  [
+   "Oprirea într-un timp se face cu o săritură joasă.",
+   "adevărat",
+   [
+    "fals"
+   ]
+  ],
+  [
+   "Ce înseamnă „într-un timp”?",
+   "ambele picioare aterizează odată",
+   [
+    "ne oprim după un minut întreg de alergare",
+    "ne oprim de două ori",
+    "ne oprim pe un picior"
+   ]
+  ],
+  [
+   "Pivotarea ne ajută să vedem mai bine terenul.",
+   "adevărat",
+   [
+    "fals"
+   ]
+  ],
+  [
+   "Coatele stau puțin în afară când protejăm mingea.",
+   "adevărat",
+   [
+    "fals"
+   ]
+  ],
+  [
+   "Cu ce picior pășim când pivotăm?",
+   "cu piciorul liber",
+   [
+    "cu piciorul pivot, care se mută oriunde",
+    "cu ambele deodată",
+    "cu niciunul"
+   ]
+  ],
+  [
+   "Dacă vrem să driblăm după pivotare, mingea trebuie să plece din mână...",
+   "înainte să ridicăm piciorul pivot",
+   [
+    "după ce am făcut doi pași cu ea în mâini",
+    "niciodată",
+    "după ce ne-am oprit iar"
+   ]
+  ],
+  [
+   "Ce trebuie să ținem minte la pivotare?",
+   "piciorul pivot nu se mută",
+   [
+    "piciorul pivot se mută de câte ori vrem",
+    "mingea se ține sus",
+    "ochii se închid"
+   ]
+  ]
+ ],
+ "normal": [
+  [
+   "De ce oprirea într-un timp e o oprire „cu avantaj”?",
+   "putem alege oricare picior drept pivot",
+   [
+    "pentru că primim un punct în plus de la arbitru",
+    "nu are avantaj",
+    "pentru că putem merge cu mingea"
+   ]
+  ],
+  [
+   "De ce facem o săritură joasă, nu înaltă, înainte de oprire?",
+   "ne oprim repede și rămânem echilibrați",
+   [
+    "ca să ne vadă publicul și să ne aplaude",
+    "ca să obosim",
+    "ca să facem pași"
+   ]
+  ],
+  [
+   "Ce greșeală facem dacă aterizăm cu genunchii întinși?",
+   "ne dezechilibrăm și ne poate durea genunchiul",
+   [
+    "ne oprim mai bine și mai repede decât ceilalți",
+    "nicio greșeală",
+    "sărim mai sus"
+   ]
+  ],
+  [
+   "Ce greșeală facem dacă aterizăm întâi pe un picior, apoi pe celălalt?",
+   "nu mai e oprire într-un timp; piciorul pivot e primul care a atins podeaua",
+   [
+    "e tot oprire într-un timp, doar că mai lentă",
+    "e o pasă",
+    "e o aruncare"
+   ]
+  ],
+  [
+   "Ce rol are mingea ținută la piept după oprire?",
+   "e protejată și gata de pasă sau aruncare",
+   [
+    "nu are rol",
+    "e mai ușor de luat de adversar, pentru că stă chiar în fața lui",
+    "o putem dribla cu ambele mâini"
+   ]
+  ],
+  [
+   "De ce piciorul pivot se rotește pe pingea, nu pe călcâi?",
+   "rotirea e mai ușoară și mai rapidă",
+   [
+    "pentru că pe călcâi suntem mai rapizi și mai stabili",
+    "nu contează",
+    "ca să facem pași"
+   ]
+  ],
+  [
+   "Ce înseamnă că piciorul pivot „alunecă”?",
+   "se mută pe podea, din locul lui",
+   [
+    "se rotește pe pingea, fără să se mute",
+    "sare în sus",
+    "rămâne nemișcat"
+   ]
+  ],
+  [
+   "Ce urmare are alunecarea piciorului pivot?",
+   "arbitrul fluieră pași",
+   [
+    "arbitrul dă două aruncări libere echipei noastre",
+    "nimic",
+    "se dă coș"
+   ]
+  ],
+  [
+   "Care e diferența între pivotarea înainte și cea înapoi?",
+   "la înainte merge pieptul primul, la înapoi merge spatele",
+   [
+    "una e pe mâini",
+    "una e cu mingea, cealaltă fără",
+    "nu e nicio diferență, au doar nume diferite în cartea de baschet"
+   ]
+  ],
+  [
+   "Când folosim pivotarea înapoi?",
+   "când adversarul ne presează din față și vrem să ne întoarcem",
+   [
+    "niciodată",
+    "când nu e niciun adversar în apropiere și nimeni nu ne încurcă jocul",
+    "doar la încălzire"
+   ]
+  ],
+  [
+   "Ce face un jucător după oprire, dacă un apărător îl presează din dreapta?",
+   "pivotează spre stânga, ferind mingea",
+   [
+    "pivotează spre dreapta, chiar spre apărător",
+    "aleargă cu mingea",
+    "o dă apărătorului"
+   ]
+  ],
+  [
+   "De ce coatele stau puțin în afară când ținem mingea, dar nu lovim cu ele?",
+   "ocupă spațiul și protejează mingea, fără să facă fault",
+   [
+    "ca să-l lovim pe apărător când nu vede arbitrul",
+    "nu contează",
+    "ca să obosim"
+   ]
+  ],
+  [
+   "Ce e greșit: să balansăm coatele spre adversar cu putere?",
+   "da, e periculos și e fault",
+   [
+    "nu, e o tehnică bună de protecție",
+    "e voie oricând",
+    "e pasă"
+   ]
+  ],
+  [
+   "Un jucător prinde pasa din alergare și aterizează pe ambele picioare. Ce a făcut?",
+   "oprire într-un timp",
+   [
+    "oprire în doi timpi, cu pași rari",
+    "pași",
+    "dublu dribling"
+   ]
+  ],
+  [
+   "Ce face un jucător ca să se oprească într-un timp din dribling?",
+   "prinde mingea cu ambele mâini în timpul săriturii joase",
+   [
+    "driblează mai departe și apoi se oprește pe un picior",
+    "aruncă mingea departe",
+    "se așază"
+   ]
+  ],
+  [
+   "Ce greșeală face un jucător care, după oprire, ridică piciorul pivot și apoi începe driblingul?",
+   "face pași; mingea trebuia să plece întâi",
+   [
+    "nimic, e ordinea corectă",
+    "face o pasă",
+    "face coș"
+   ]
+  ],
+  [
+   "Ce înseamnă să pivotăm „ca un compas”?",
+   "un picior stă în centru, celălalt se rotește în jur",
+   [
+    "nu ne mișcăm",
+    "ne rotim pe cap",
+    "ambele picioare se mișcă oriunde, liber, fără să rămână vreunul pe loc"
+   ]
+  ],
+  [
+   "Ce exercițiu ajută la pivotare?",
+   "stăm cu mingea și pivotăm înainte și înapoi pe ambele picioare",
+   [
+    "sărim coarda",
+    "alergăm de la un coș la altul, fără minge, cât mai repede, de zece ori",
+    "aruncăm de la mijloc"
+   ]
+  ],
+  [
+   "De ce exersăm pivotarea pe ambele picioare?",
+   "ca să putem alege pivotul după situație",
+   [
+    "ca să obosească la fel ambele picioare",
+    "nu exersăm pe ambele",
+    "ca să facem pași"
+   ]
+  ],
+  [
+   "Ce poate face un jucător care s-a oprit și vede un coleg în spatele lui?",
+   "pivotează înapoi și îi pasează",
+   [
+    "se uită peste umăr și aruncă orbește",
+    "aleargă înapoi cu mingea",
+    "strigă"
+   ]
+  ],
+  [
+   "Ce facem dacă ne-am oprit și nu vedem niciun coleg liber?",
+   "pivotăm și protejăm mingea până se demarcă un coleg",
+   [
+    "ne așezăm pe ea",
+    "o dăm adversarului",
+    "aruncăm mingea departe, oriunde, ca să scăpăm repede de ea și de apărător"
+   ]
+  ],
+  [
+   "De ce oprirea trebuie să fie echilibrată?",
+   "ca să putem pasa, arunca sau pivota imediat",
+   [
+    "nu trebuie",
+    "ca să ne vadă profesorul",
+    "ca să ne odihnim mai mult pe teren și să nu mai alergăm după minge"
+   ]
+  ],
+  [
+   "Ce face corpul la oprirea într-un timp?",
+   "coboară puțin, cu genunchii îndoiți",
+   [
+    "se ridică pe vârfuri, cu brațele în sus",
+    "cade pe spate",
+    "se rotește în aer"
+   ]
+  ],
+  [
+   "Un copil se oprește și se dezechilibrează înainte, făcând un pas. Ce s-a întâmplat?",
+   "a făcut pași",
+   [
+    "a făcut o oprire corectă",
+    "a înscris",
+    "a primit fault"
+   ]
+  ],
+  [
+   "Cum evităm dezechilibrul la oprire?",
+   "picioarele depărtate, genunchii îndoiți, corpul drept",
+   [
+    "picioarele lipite, corpul foarte aplecat înainte",
+    "ochii închiși",
+    "brațele la spate"
+   ]
+  ],
+  [
+   "Ce facem cu privirea în timpul pivotării?",
+   "căutăm colegii liberi și coșul",
+   [
+    "ne uităm la piciorul pivot, să nu se miște",
+    "închidem ochii",
+    "privim podeaua"
+   ]
+  ],
+  [
+   "Ce greșeală e să ții mingea cu o mână, departe de corp, în timpul pivotării?",
+   "adversarul o poate lua ușor",
+   [
+    "adversarul nu o poate ajunge niciodată",
+    "e corect",
+    "nu e greșeală"
+   ]
+  ],
+  [
+   "Care e piciorul pivot dacă după oprirea într-un timp pășim cu dreptul?",
+   "stângul",
+   [
+    "dreptul, care a pășit",
+    "ambele",
+    "niciunul"
+   ]
+  ],
+  [
+   "Care e piciorul pivot dacă după oprirea într-un timp pășim cu stângul?",
+   "dreptul",
+   [
+    "stângul, care a pășit",
+    "ambele",
+    "niciunul"
+   ]
+  ],
+  [
+   "Putem schimba piciorul pivot după ce l-am ales?",
+   "nu, rămâne același cât ținem mingea",
+   [
+    "da, de câte ori vrem, oricând",
+    "doar la pauză",
+    "doar dacă vrea arbitrul"
+   ]
+  ],
+  [
+   "Ce face apărătorul când atacantul se oprește și pivotează?",
+   "rămâne aproape, cu mâinile active, fără să-l lovească",
+   [
+    "pleacă",
+    "îl împinge ca să-și piardă echilibrul și să scape mingea din mâini",
+    "se așază"
+   ]
+  ],
+  [
+   "De ce oprirea într-un timp e bună înainte de aruncare?",
+   "suntem echilibrați și aruncăm mai precis",
+   [
+    "pentru că aruncarea fără oprire e interzisă",
+    "nu e bună",
+    "ca să sărim mai jos"
+   ]
+  ],
+  [
+   "Cum arată o oprire într-un timp prea lungă, cu mai multe sărituri?",
+   "nu e corectă; o singură săritură joasă",
+   [
+    "e cea mai bună, cu cât mai multe sărituri",
+    "e regula",
+    "nu contează"
+   ]
+  ],
+  [
+   "Ce face jucătorul cu piciorul liber când pivotează înainte?",
+   "îl duce înainte, în jurul pivotului",
+   [
+    "îl ține lipit de piciorul pivot",
+    "îl ridică sus",
+    "îl lovește de podea"
+   ]
+  ],
+  [
+   "De ce pivotarea e importantă când suntem marcați strâns?",
+   "câștigăm spațiu și timp pentru o pasă",
+   [
+    "pentru că apărătorul pleacă imediat",
+    "nu e importantă",
+    "ca să facem fault"
+   ]
+  ],
+  [
+   "Ce facem după ce am pivotat și am pasat?",
+   "ne mișcăm, ca să primim din nou",
+   [
+    "rămânem pe loc, cu piciorul pivot lipit",
+    "ne așezăm",
+    "plecăm din teren"
+   ]
+  ],
+  [
+   "De ce exersăm oprirea la semnal?",
+   "ca să ne oprim la timp, unde trebuie",
+   [
+    "ca să alergăm mai repede la final",
+    "ca să obosim",
+    "nu exersăm"
+   ]
+  ],
+  [
+   "Ce înseamnă „mingea vie” în mâinile unui jucător oprit?",
+   "poate pasa, arunca sau pivota",
+   [
+    "trebuie să o dea arbitrului imediat",
+    "nu poate face nimic",
+    "poate merge cu ea"
+   ]
+  ],
+  [
+   "Ce face un jucător care s-a oprit sub coș, liber?",
+   "aruncă la coș",
+   [
+    "pivotează de zece ori, fără motiv",
+    "pleacă",
+    "ține mingea"
+   ]
+  ],
+  [
+   "Cum arată un pivot bun?",
+   "rapid, pe pingea, cu mingea protejată",
+   [
+    "lent, pe călcâi, cu mingea la vedere",
+    "cu ochii închiși",
+    "cu piciorul pivot mutat"
+   ]
+  ],
+  [
+   "Ce poate face un jucător oprit dacă apărătorul ridică brațele sus?",
+   "pivotează și pasează pe jos",
+   [
+    "aruncă mingea direct în mâinile lui",
+    "se întoarce cu spatele și pleacă",
+    "nu face nimic"
+   ]
+  ],
+  [
+   "Oprirea într-un timp se poate face și fără minge.",
+   "adevărat",
+   [
+    "fals"
+   ]
+  ],
+  [
+   "De ce exersăm oprirea și fără minge?",
+   "ca să învățăm întâi aterizarea corectă",
+   [
+    "pentru că în meci ne oprim doar fără minge",
+    "nu exersăm",
+    "ca să obosim"
+   ]
+  ],
+  [
+   "Ce face arbitrul la pași?",
+   "fluieră, rotește pumnii și dă mingea adversarilor",
+   [
+    "ne felicită",
+    "nu face nimic",
+    "dă un coș echipei care a greșit și o lasă să mai încerce o dată"
+   ]
+  ],
+  [
+   "Ce trebuie să facă piciorul pivot dacă pasăm?",
+   "poate rămâne pe loc până pleacă mingea",
+   [
+    "trebuie să facă un pas mare înainte",
+    "trebuie să sară",
+    "nu contează"
+   ]
+  ],
+  [
+   "Ce facem cu mingea când pivotăm spre un adversar?",
+   "o ducem în partea opusă lui",
+   [
+    "o ducem chiar spre mâinile lui",
+    "o lăsăm jos",
+    "o aruncăm sus"
+   ]
+  ],
+  [
+   "De ce pivotarea înapoi ne ajută să scăpăm de un apărător lipit de noi?",
+   "ne întoarcem cu spatele la el și protejăm mingea",
+   [
+    "ne lipim și mai tare de el",
+    "nu ne ajută",
+    "o face arbitrul"
+   ]
+  ],
+  [
+   "Ce greșeală face un jucător care pivotează pe călcâi?",
+   "se rotește greu și poate aluneca",
+   [
+    "se rotește mai ușor decât pe pingea",
+    "nicio greșeală",
+    "e mai rapid"
+   ]
+  ],
+  [
+   "Un jucător aterizează pe stângul, apoi pe dreptul. Ce picior poate fi pivot?",
+   "doar stângul, care a atins primul",
+   [
+    "oricare dintre ele, la alegere",
+    "doar dreptul",
+    "niciunul"
+   ]
+  ],
+  [
+   "Ce înseamnă să ne oprim „în doi timpi”?",
+   "un picior aterizează, apoi celălalt",
+   [
+    "nu există",
+    "ne oprim de două ori",
+    "ambele picioare aterizează deodată, cu o săritură joasă și scurtă"
+   ]
+  ]
+ ],
+ "greu": [
+  [
+   "Ce avantaj are oprirea într-un timp față de oprirea în doi timpi?",
+   "putem alege oricare picior ca pivot",
+   [
+    "pentru că e mai lentă și apărătorul se plictisește",
+    "nu are niciun avantaj",
+    "putem merge cu mingea"
+   ]
+  ],
+  [
+   "De ce la oprirea într-un timp săritura e joasă și scurtă?",
+   "ca să ne oprim repede, fără pași în plus",
+   [
+    "ca să ajungem mai sus decât apărătorii",
+    "ca să obosim mai mult",
+    "nu contează"
+   ]
+  ],
+  [
+   "Un jucător se oprește într-un timp, apoi pășește cu stângul. Care e piciorul pivot și ce nu are voie?",
+   "dreptul; nu are voie să-l mute din loc",
+   [
+    "stângul; are voie să-l mute oricât",
+    "ambele; le poate muta",
+    "niciunul"
+   ]
+  ],
+  [
+   "De ce piciorul pivot nu se schimbă cât ținem mingea?",
+   "altfel ne-am deplasa cu mingea în mâini, adică pași",
+   [
+    "ca să vadă arbitrul",
+    "se poate schimba oricând",
+    "pentru că piciorul nou obosește prea repede și nu ne mai ține bine"
+   ]
+  ],
+  [
+   "Ce greșeală face un jucător care, după pivotare, ridică piciorul pivot și îl pune la loc înainte să paseze?",
+   "face pași",
+   [
+    "nimic, e o mișcare permisă",
+    "face dublu dribling",
+    "face fault"
+   ]
+  ],
+  [
+   "Ce face un jucător ca să înceapă corect driblingul după oprire?",
+   "împinge mingea în podea înainte să ridice piciorul pivot",
+   [
+    "ridică piciorul pivot și apoi împinge mingea",
+    "face doi pași și apoi driblează",
+    "sare cu mingea"
+   ]
+  ],
+  [
+   "De ce pivotarea înapoi e bună când apărătorul e lipit de noi din față?",
+   "ne întoarcem cu spatele la el și mingea e departe",
+   [
+    "nu e bună",
+    "ne apropiem cu pieptul de el și îi arătăm mingea, ca să-l păcălim",
+    "ca să cădem"
+   ]
+  ],
+  [
+   "Ce greșeală face un jucător care pivotează cu mingea ținută sus, deasupra capului, lângă un apărător înalt?",
+   "apărătorul poate lovi sau smulge mingea",
+   [
+    "apărătorul nu ajunge niciodată sus",
+    "e cea mai sigură poziție",
+    "nu e greșeală"
+   ]
+  ],
+  [
+   "De ce coatele nu se balansează cu putere în timpul pivotării?",
+   "putem lovi adversarul și e fault",
+   [
+    "pentru că obosesc prea repede brațele",
+    "e voie dacă suntem marcați",
+    "nu contează"
+   ]
+  ],
+  [
+   "Ce urmează după un fault făcut cu cotul, în pivotare?",
+   "se fluieră fault și se pierde mingea",
+   [
+    "primim o aruncare liberă în plus",
+    "nimic",
+    "se dă coș"
+   ]
+  ],
+  [
+   "Cum folosim pivotarea ca să deschidem o linie de pasă?",
+   "ne rotim până vedem un coleg fără apărător între noi",
+   [
+    "stăm pe loc",
+    "ne rotim de multe ori fără să privim, până ne amețim și aruncăm oriunde",
+    "aruncăm mingea în sus"
+   ]
+  ],
+  [
+   "De ce un jucător bun nu se oprește lângă linia de margine, cu spatele la teren?",
+   "poate rămâne blocat, fără pasă, sau ieși cu piciorul afară",
+   [
+    "pentru că acolo e interzis să ținem mingea",
+    "nu contează",
+    "ca să vadă publicul"
+   ]
+  ],
+  [
+   "Ce greșeală face un jucător care se oprește cu un picior pe linia de margine?",
+   "mingea e considerată afară și trece la adversari",
+   [
+    "e cea mai bună poziție pentru pasă",
+    "nicio greșeală",
+    "primește puncte"
+   ]
+  ],
+  [
+   "Cum se leagă oprirea într-un timp de aruncarea la coș de pe loc?",
+   "după oprire suntem echilibrați și aruncăm precis",
+   [
+    "e interzis",
+    "aruncăm fără oprire",
+    "nu se leagă deloc, sunt mișcări separate, învățate în ani diferiți"
+   ]
+  ],
+  [
+   "De ce exersăm oprirea într-un timp din viteză tot mai mare?",
+   "în meci ne oprim din alergare rapidă",
+   [
+    "ca să alunecăm mai departe pe podea",
+    "nu exersăm",
+    "ca să cădem"
+   ]
+  ],
+  [
+   "Ce face un jucător care primește pasa cu ambele picioare în aer?",
+   "aterizează pe ambele deodată și are oprire într-un timp",
+   [
+    "aterizează și mai face doi pași cu mingea",
+    "aruncă mingea înainte să aterizeze",
+    "o scapă"
+   ]
+  ],
+  [
+   "Ce urmare are o oprire neechilibrată, cu un pas în plus?",
+   "arbitrul fluieră pași și pierdem mingea",
+   [
+    "nimic",
+    "primim o aruncare liberă, pentru că ne-am oprit cu toată puterea",
+    "se reia faza"
+   ]
+  ],
+  [
+   "Ce e mai important la oprire: viteza sau controlul?",
+   "controlul, ca să rămânem echilibrați și fără pași",
+   [
+    "niciunul",
+    "viteza, chiar dacă facem pași, pentru că arbitrul nu vede mereu tot",
+    "doar înălțimea"
+   ]
+  ],
+  [
+   "Cum ajută pivotarea la fair-play?",
+   "protejăm mingea fără să lovim sau să împingem",
+   [
+    "ne permite să lovim adversarul pe ascuns",
+    "nu are legătură",
+    "ne ajută să ne lăudăm"
+   ]
+  ],
+  [
+   "Un jucător pivotează de multe ori, fără să paseze, iar colegii stau. Ce greșește?",
+   "ține mingea prea mult, fără scop",
+   [
+    "pasează prea des",
+    "nimic, e cea mai bună tactică, pentru că adversarii obosesc privindu-l",
+    "aruncă prea mult"
+   ]
+  ],
+  [
+   "Ce face un jucător oprit care e presat de doi adversari?",
+   "pivotează și caută repede colegul liber",
+   [
+    "ține mingea și așteaptă să plece adversarii",
+    "aruncă mingea în tribună",
+    "o dă unui adversar"
+   ]
+  ],
+  [
+   "De ce după oprirea într-un timp ne uităm întâi la coș?",
+   "dacă suntem liberi aproape, aruncăm imediat",
+   [
+    "pentru că nu avem voie să ne uităm la colegi",
+    "nu contează",
+    "ca să ne amețim"
+   ]
+  ],
+  [
+   "Ce face mâna neîndemânatică în timpul pivotării?",
+   "ajută la ținerea și protejarea mingii",
+   [
+    "stă la spate și nu atinge mingea",
+    "lovește adversarul",
+    "aplaudă"
+   ]
+  ],
+  [
+   "Care e o greșeală frecventă la învățarea pivotării?",
+   "mutarea piciorului pivot fără să ne dăm seama",
+   [
+    "privirea sus",
+    "rotirea pe pingea, cu mingea la piept, privind colegii și coșul",
+    "genunchii îndoiți"
+   ]
+  ],
+  [
+   "Cum își poate corecta un copil greșeala de a muta piciorul pivot?",
+   "exersează încet, privind din când în când piciorul pivot, apoi tot mai repede",
+   [
+    "exersează doar în meci, cât mai repede",
+    "nu exersează",
+    "sare"
+   ]
+  ],
+  [
+   "Ce face un jucător după ce s-a oprit și a fost faultat la aruncare?",
+   "primește aruncări libere",
+   [
+    "pierde mingea și iese din joc",
+    "nimic",
+    "primește pași"
+   ]
+  ],
+  [
+   "De ce pivotarea înainte e utilă când vrem să ne întoarcem spre coș?",
+   "pieptul se rotește spre coș și vedem ținta",
+   [
+    "pentru că spatele trebuie să fie spre coș mereu",
+    "nu e utilă",
+    "ca să cădem"
+   ]
+  ],
+  [
+   "Ce greșeală face un jucător care aterizează la oprire pe vârfuri, cu picioarele lipite?",
+   "se dezechilibrează ușor",
+   [
+    "e cea mai stabilă poziție posibilă",
+    "nicio greșeală",
+    "e mai rapid"
+   ]
+  ],
+  [
+   "Ce face un apărător bun când atacantul și-a oprit driblingul?",
+   "se apropie și îi închide pasele, fără contact",
+   [
+    "strigă",
+    "se așază",
+    "se retrage departe, sub coș, și așteaptă să vadă ce face atacantul"
+   ]
+  ],
+  [
+   "De ce un atacant care și-a oprit driblingul e în dificultate?",
+   "nu mai poate dribla, doar pivota, pasa sau arunca",
+   [
+    "poate dribla iar",
+    "nu e în dificultate",
+    "pentru că trebuie să iasă din teren imediat după ce s-a oprit"
+   ]
+  ],
+  [
+   "Ce face echipa când un coleg s-a oprit cu mingea și e presat?",
+   "colegii se demarcă și îi oferă o pasă",
+   [
+    "colegii pleacă",
+    "colegii stau departe și privesc, ca să nu-l încurce pe cel cu mingea",
+    "colegii strigă la el"
+   ]
+  ],
+  [
+   "Cum ne ajută pivotarea la recuperarea mingii sub coș?",
+   "ne întoarcem cu mingea departe de adversari și pasăm afară",
+   [
+    "nu ne ajută",
+    "ne întoarcem spre adversari, cu mingea sus, ca să o vadă toată lumea",
+    "aruncăm imediat orice"
+   ]
+  ],
+  [
+   "Un jucător se oprește într-un timp și pivotează pe stângul, apoi pe dreptul. Ce a greșit?",
+   "a schimbat piciorul pivot: pași",
+   [
+    "nimic, e o pivotare dublă permisă",
+    "a făcut fault",
+    "a făcut coș"
+   ]
+  ],
+  [
+   "Ce face piciorul pivot când pasăm?",
+   "poate rămâne pe loc sau se poate ridica după ce mingea a plecat",
+   [
+    "sare înainte",
+    "trebuie să facă trei pași în timp ce pasăm, ca să dea putere mingii",
+    "se mută lateral"
+   ]
+  ],
+  [
+   "De ce oprirea într-un timp se învață înaintea aruncărilor din dribling?",
+   "ne învață să controlăm corpul și pașii",
+   [
+    "pentru că aruncarea din dribling e interzisă",
+    "nu se învață",
+    "ca să obosim"
+   ]
+  ],
+  [
+   "Ce urmare are o pivotare bine făcută?",
+   "mingea rămâne la noi și găsim o pasă bună",
+   [
+    "adversarul primește mingea mai ușor",
+    "se fluieră pași",
+    "nimic"
+   ]
+  ],
+  [
+   "Ce poziție are corpul la pivotarea cu un adversar lângă noi?",
+   "joasă, cu genunchii îndoiți și mingea strânsă",
+   [
+    "înaltă, pe vârfuri, cu mingea la vedere",
+    "culcată",
+    "pe un picior, cu ochii închiși"
+   ]
+  ],
+  [
+   "De ce piciorul pivot se ține ferm, dar rotirea e ușoară?",
+   "ca să nu alunece, dar să ne putem întoarce repede",
+   [
+    "nu contează",
+    "ca să nu ne mai putem întoarce deloc și să stăm ca o statuie",
+    "ca să facem zgomot"
+   ]
+  ],
+  [
+   "Ce face un jucător care a prins mingea și s-a oprit pe un picior, apoi aterizează și pe celălalt?",
+   "primul picior devine pivot",
+   [
+    "al doilea picior devine pivot",
+    "oricare poate fi pivot",
+    "niciunul"
+   ]
+  ],
+  [
+   "Ce exercițiu leagă oprirea de pivotare?",
+   "dribling, oprire într-un timp la fluier, pivotare și pasă la coleg",
+   [
+    "stat pe bancă",
+    "sprint fără minge",
+    "aruncări libere fără mișcare, de la linie, una după alta, până la final"
+   ]
+  ],
+  [
+   "Cum îl ajutăm pe un coleg care face des pași la oprire?",
+   "îi arătăm calm aterizarea pe ambele picioare",
+   [
+    "nu-l ajutăm",
+    "îl scoatem din joc",
+    "râdem de el în fața echipei, ca să țină minte data viitoare"
+   ]
+  ],
+  [
+   "De ce mingea nu trebuie scăpată în timpul pivotării?",
+   "dacă scapă, adversarul o poate lua",
+   [
+    "pentru că atunci se termină meciul",
+    "nu contează",
+    "arbitrul dă coș"
+   ]
+  ],
+  [
+   "Ce face un jucător după oprire, dacă adversarul încearcă să-i smulgă mingea?",
+   "o strânge la piept și pivotează departe",
+   [
+    "o ține cu o mână, sus, la vedere",
+    "îi dă un cot",
+    "o lasă"
+   ]
+  ],
+  [
+   "Ce înseamnă că oprirea într-un timp e „sigură” pentru genunchi?",
+   "aterizăm pe ambele picioare îndoite, șocul se împarte",
+   [
+    "aterizăm pe un picior întins, cu putere",
+    "nu e sigură",
+    "nu contează"
+   ]
+  ],
+  [
+   "Ce face un jucător care s-a oprit și vrea să paseze unui coleg din spate?",
+   "pivotează înapoi și pasează",
+   [
+    "pasează peste cap, fără să se uite",
+    "aleargă înapoi cu mingea",
+    "nu pasează"
+   ]
+  ],
+  [
+   "De ce nu pivotăm cu ochii la piciorul pivot în meci?",
+   "nu mai vedem colegii și adversarii",
+   [
+    "pentru că piciorul pivot se vede singur",
+    "e corect să ne uităm",
+    "ca să facem pași"
+   ]
+  ],
+  [
+   "Ce înseamnă „pivot” în cuvinte simple?",
+   "punctul în jurul căruia ne rotim",
+   [
+    "jucătorul cel mai mic din echipă",
+    "un fel de minge",
+    "o aruncare"
+   ]
+  ],
+  [
+   "Care afirmație e corectă despre pivotare?",
+   "piciorul liber pășește, piciorul pivot se rotește pe loc",
+   [
+    "piciorul pivot pășește",
+    "ambele picioare pășesc liber, de câte ori vrem, cu mingea în mâini",
+    "niciun picior nu se mișcă"
+   ]
+  ],
+  [
+   "Ce face jucătorul care s-a oprit dacă arbitrul fluieră?",
+   "se oprește din joc și ascultă decizia",
+   [
+    "continuă să pivoteze și aruncă",
+    "se ceartă cu arbitrul",
+    "pleacă"
+   ]
+  ],
+  [
+   "De ce oprirea și pivotarea se exersează și cu mâna neîndemânatică la dribling?",
+   "ne putem opri corect venind din ambele părți",
+   [
+    "pentru că în meci driblăm doar cu mâna slabă",
+    "nu contează",
+    "ca să greșim"
+   ]
+  ]
+ ]
+}

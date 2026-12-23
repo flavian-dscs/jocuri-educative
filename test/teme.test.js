@@ -49,6 +49,15 @@ test('tema: profesorul o creează, elevii o fac cu codul, recompensa se dă o si
     const t = r.body.homework;
     assert.match(t.code, /^[A-Z2-9]{7}$/);
 
+    // clasa pregătitoare: tema din lecțiile CP („cp-…” și „0-stiai-…”)
+    const cp = sesiune();
+    assert.equal((await cp('POST', '/auth/login', { email: 'invatator0@scoala-demo.ro', password: 'demo1234' })).status, 200);
+    const clsCp = one('SELECT id FROM classes WHERE org_id = ? AND grade = 0', org).id;
+    r = await cp('POST', `/classes/${clsCp}/homework`, { title: 'Silabele', lessons: ['cp-silabe', '0-stiai-delfinul'], count: 5 });
+    assert.equal(r.status, 201, JSON.stringify(r.body));
+    r = await anonim('GET', `/tema/${r.body.homework.code}`);
+    assert.deepEqual([r.body.homework.grade, r.body.homework.lessons], [0, ['cp-silabe', '0-stiai-delfinul']]);
+
     // elevul (fără cont): tema, colegii, întrebările profesorilor
     assert.equal((await anonim('GET', '/tema/ZZZZZZZ')).status, 404);
     r = await anonim('GET', `/tema/${t.code.toLowerCase()}`);

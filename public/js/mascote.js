@@ -1,7 +1,7 @@
 // Mascotele sKOOLvers: Kooli e personajul aplicației; fiecare materie are personajul ei (albastru + galben).
 // Imaginile: /img/mascote/<nume>-192.webp și -512.webp (fundal transparent).
 export const MASCOTA = {
-  matematica: 'cifo', romana: 'bipo', engleza: 'feni', franceza: 'feni', germana: 'feni', stiinte: 'labo', istorie: 'clepsi', geografie: 'globi',
+  matematica: 'cifo', romana: 'bipo', engleza: 'feni', franceza: 'feni', germana: 'feni', spaniola: 'feni', italiana: 'feni', stiinte: 'labo', istorie: 'clepsi', geografie: 'globi',
   muzica: 'noti', arte: 'penso', rutiera: 'semi', financiara: 'banu', ecologie: 'frunzi', sport: 'iepu', sah: 'poni', online: 'scutu',
   civica: 'bali', dezvoltare: 'inimi', siguranta: 'trusi', cultura: 'bufi', traditii: 'ursi', stiai: 'sclipi',
   // opționalele (curriculum/optionale)

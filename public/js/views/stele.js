@@ -178,5 +178,5 @@ export function steleElevCard(stele) {
       ? h('div', { class: 'stele-elev' },
           h('p', {}, 'Săptămâna aceasta: ', h('b', {}, stele.saptamana)),
           h('div', { class: 'stele-elev-motive' }, stele.pe_motive.map((m) => h('span', { class: 'stele-pastila' }, icon(m.icon), ` ${m.nume}`, h('b', {}, ` × ${m.n}`)))))
-      : h('div', { class: 'empty' }, 'Încă nicio steluță. Se dau din pagina clasei, butonul „⭐ Steluțe”.'));
+      : h('div', { class: 'empty' }, 'Încă nicio steluță. Se dau din meniul clasei: „⭐ Steluțele clasei”.'));
 }

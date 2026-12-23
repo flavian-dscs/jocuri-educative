@@ -22,6 +22,7 @@ const PE_ZI = 30;
 const D = () => require('./duel');
 const CO = () => require('./comunitate');
 const F = () => require('./familie');
+const SC = () => require('./setari-copil');
 
 const citit = (d) => ({ ...d, intrebari: JSON.parse(d.intrebari), rasp_a: JSON.parse(d.rasp_a || '[]'), rasp_b: JSON.parse(d.rasp_b || '[]') });
 const ms = (sqlTime) => Date.parse(`${String(sqlTime).replace(' ', 'T')}Z`);
@@ -37,8 +38,9 @@ function expira() {
   run(`UPDATE dueluri_live SET stare = 'expirat' WHERE stare = 'invitat' AND created_at < datetime('now', ?)`, `-${INVITATIE_SEC} seconds`);
 }
 
-/** Duelul înaintează după ceasul serverului: închide întrebările la care au răspuns amândoi sau la care a trecut timpul. */
-function avanseaza(d, acum = Date.now()) {
+/** Duelul înaintează după ceasul serverului: închide întrebările la care au răspuns amândoi sau la care a trecut timpul.
+ * `salv` scrie duelul înapoi (duelul cu părintele, din duel-parinte.js, are tabelul lui). */
+function avanseaza(d, acum = Date.now(), salv = salveaza) {
   if (d.stare !== 'joc') return d;
   let schimbat = false;
   while (d.stare === 'joc' && acum >= d.deschis_la) {
@@ -59,7 +61,7 @@ function avanseaza(d, acum = Date.now()) {
     d.i = i + 1;
     d.deschis_la = inchis + REZ_MS;
   }
-  if (schimbat) salveaza(d);
+  if (schimbat) salv(d);
   return d;
 }
 
@@ -94,6 +96,8 @@ const activ = (id) => one("SELECT * FROM dueluri_live WHERE (a = ? OR b = ?) AND
 function invita(s, spreId, materie) {
   const alt = one('SELECT * FROM students WHERE id = ? AND active = 1', spreId);
   if (!alt || !CO().suntPrieteni(s.id, spreId)) throw new HttpError(400, 'Poți provoca la duel doar prietenii.');
+  if (!SC().poateOnline(s.id)) throw new HttpError(403, 'Părinții tăi au oprit jocul în direct cu prietenii. Poți juca pe rând sau cu familia.');
+  if (!SC().poateOnline(spreId)) throw new HttpError(409, `${alt.first_name} nu poate juca acum în direct. Provoacă-l la un duel pe rând!`);
   expira();
   for (const x of all("SELECT * FROM dueluri_live WHERE stare = 'joc' AND (a IN (?, ?) OR b IN (?, ?))", s.id, spreId, s.id, spreId)) avanseaza(citit(x));
   if (activ(s.id)) throw new HttpError(409, 'Ai deja un duel live început. Termină-l întâi!');
@@ -113,6 +117,7 @@ function accepta(s, id) {
   expira();
   const d = alMeu(s, id);
   if (d.b !== s.id) throw new HttpError(403, 'Doar prietenul invitat poate accepta.');
+  if (!SC().poateOnline(s.id)) throw new HttpError(403, 'Părinții tăi au oprit jocul în direct cu prietenii. Poți juca pe rând sau cu familia.');
   if (d.stare !== 'invitat') throw new HttpError(409, d.stare === 'expirat' ? 'Invitația a expirat.' : 'Invitația nu mai e valabilă.');
   const alt = one("SELECT 1 AS x FROM dueluri_live WHERE id != ? AND (a = ? OR b = ?) AND stare = 'joc'", d.id, s.id, s.id);
   if (alt) throw new HttpError(409, 'Termină întâi celălalt duel live.');
@@ -184,7 +189,7 @@ function stare(s, id) {
 function pentruCopil(s) {
   expira();
   for (const x of all("SELECT * FROM dueluri_live WHERE stare = 'joc' AND (a = ? OR b = ?)", s.id, s.id)) avanseaza(citit(x));
-  const invitatii = all("SELECT * FROM dueluri_live WHERE b = ? AND stare = 'invitat' ORDER BY id DESC LIMIT 3", s.id).map((d) => {
+  const invitatii = (SC().poateOnline(s.id) ? all("SELECT * FROM dueluri_live WHERE b = ? AND stare = 'invitat' ORDER BY id DESC LIMIT 3", s.id) : []).map((d) => {
     const alt = one('SELECT * FROM students WHERE id = ?', d.a);
     const nm = D().numeLa(d.materie, d.clasa);
     return alt && { id: d.id, cu: CO().public_(alt), domeniu: { id: d.materie, icon: nm[0], nume: nm[1] }, clasa: d.clasa, expira_la: ms(d.created_at) + INVITATIE_SEC * 1000 };
@@ -193,4 +198,4 @@ function pentruCopil(s) {
   return { invitatii, in_joc: j?.id ?? null, acum: Date.now() };
 }
 
-module.exports = { N, SEC, START_MS, REZ_MS, INVITATIE_SEC, invita, accepta, refuza, raspunde, stare, pentruCopil, avanseaza, activ };
+module.exports = { N, SEC, START_MS, REZ_MS, INVITATIE_SEC, PE_ZI, scor, timp, invita, accepta, refuza, raspunde, stare, pentruCopil, avanseaza, activ };

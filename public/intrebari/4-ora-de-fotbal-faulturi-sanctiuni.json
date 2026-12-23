@@ -1,0 +1,1414 @@
+{
+ "id": "4-ora-de-fotbal-faulturi-sanctiuni",
+ "titlu": "Faulturile: lovitura liberă directă și indirectă, lovitura de pedeapsă, cartonașele",
+ "clasa": 4,
+ "materie": "ora-de-fotbal",
+ "usor": [
+  [
+   "Ce se acordă când un jucător îi pune piedică adversarului?",
+   "lovitură liberă directă",
+   [
+    "lovitură de început, de la mijlocul terenului",
+    "aut",
+    "nimic"
+   ]
+  ],
+  [
+   "Ce se acordă când un jucător îl împinge pe adversar?",
+   "lovitură liberă directă",
+   [
+    "corner pentru echipa care a împins",
+    "aut",
+    "nimic"
+   ]
+  ],
+  [
+   "Ce se acordă când un jucător îl ține pe adversar de tricou?",
+   "lovitură liberă directă",
+   [
+    "lovitură de poartă pentru cel care ține",
+    "aut",
+    "nimic"
+   ]
+  ],
+  [
+   "Ce este hențul?",
+   "jocul mingii cu mâna",
+   [
+    "o pasă cu genunchiul, ridicat sus",
+    "un gol",
+    "o fentă"
+   ]
+  ],
+  [
+   "Hențul unui jucător de câmp se sancționează cu lovitură liberă...",
+   "directă",
+   [
+    "de început, de la centru",
+    "de la colț",
+    "nimic"
+   ]
+  ],
+  [
+   "Din lovitura liberă directă se poate marca gol direct?",
+   "da",
+   [
+    "nu"
+   ]
+  ],
+  [
+   "Din lovitura liberă indirectă se poate marca gol direct, fără ca mingea să mai atingă pe cineva?",
+   "nu",
+   [
+    "da"
+   ]
+  ],
+  [
+   "La lovitura liberă indirectă, arbitrul ține brațul...",
+   "ridicat",
+   [
+    "la spate, ascuns",
+    "în buzunar",
+    "pe minge"
+   ]
+  ],
+  [
+   "De unde se execută o lovitură liberă?",
+   "din locul greșelii",
+   [
+    "de la mijlocul terenului, mereu",
+    "din colțul terenului",
+    "din poartă"
+   ]
+  ],
+  [
+   "Cum stă mingea la executarea unei lovituri libere?",
+   "nemișcată",
+   [
+    "rostogolindu-se încet spre poartă",
+    "în mâna arbitrului",
+    "în aer"
+   ]
+  ],
+  [
+   "Ce este jocul periculos?",
+   "piciorul ridicat lângă capul cuiva",
+   [
+    "o pasă scurtă și precisă, pe sol",
+    "o fentă",
+    "un gol"
+   ]
+  ],
+  [
+   "Jocul periculos se sancționează cu lovitură liberă...",
+   "indirectă",
+   [
+    "de pedeapsă, mereu",
+    "de la colț",
+    "nimic"
+   ]
+  ],
+  [
+   "Alunecarea pe jos spre minge, în regulamentul nostru, se sancționează cu lovitură liberă...",
+   "indirectă",
+   [
+    "directă, de la 7 metri",
+    "de la colț",
+    "nimic"
+   ]
+  ],
+  [
+   "Ce este obstrucția?",
+   "blocarea drumului adversarului, fără să joci mingea",
+   [
+    "o pasă lungă, din alergare",
+    "un șut",
+    "o preluare"
+   ]
+  ],
+  [
+   "Obstrucția se sancționează cu lovitură liberă...",
+   "indirectă",
+   [
+    "de pedeapsă",
+    "de la colț",
+    "de început"
+   ]
+  ],
+  [
+   "Portarul ține mingea în mâini prea mult. Ce se acordă?",
+   "lovitură liberă indirectă",
+   [
+    "lovitură de pedeapsă pentru echipa lui",
+    "gol",
+    "nimic"
+   ]
+  ],
+  [
+   "De la ce distanță se execută lovitura de pedeapsă în jocul nostru?",
+   "7 metri",
+   [
+    "11 metri",
+    "2 metri",
+    "30 de metri"
+   ]
+  ],
+  [
+   "Unde stă portarul la lovitura de pedeapsă?",
+   "pe linia porții",
+   [
+    "lângă executant, la 7 metri",
+    "în afara terenului",
+    "pe bancă"
+   ]
+  ],
+  [
+   "Unde stau ceilalți jucători la lovitura de pedeapsă?",
+   "în afara suprafeței de pedeapsă",
+   [
+    "în poartă, lângă portar",
+    "lângă minge",
+    "în tribună"
+   ]
+  ],
+  [
+   "Când se acordă lovitura de pedeapsă?",
+   "la o greșeală de lovitură directă, făcută de apărător în propria suprafață de pedeapsă",
+   [
+    "la orice greșeală, oriunde pe teren",
+    "la fiecare aut",
+    "la începutul meciului"
+   ]
+  ],
+  [
+   "Ce înseamnă cartonașul galben?",
+   "un avertisment",
+   [
+    "eliminarea din meci, pentru totdeauna",
+    "un gol",
+    "o pauză"
+   ]
+  ],
+  [
+   "Ce înseamnă cartonașul roșu?",
+   "eliminarea din meci",
+   [
+    "un avertisment ușor, fără urmări",
+    "un gol",
+    "o pauză"
+   ]
+  ],
+  [
+   "Cât durează eliminarea temporară?",
+   "2 minute",
+   [
+    "20 de minute",
+    "o oră",
+    "o zi"
+   ]
+  ],
+  [
+   "Cine arată cartonașele?",
+   "arbitrul",
+   [
+    "căpitanul echipei adverse",
+    "spectatorii",
+    "portarul"
+   ]
+  ],
+  [
+   "Ce faci dacă arbitrul ți-a dat un avertisment?",
+   "accept calm",
+   [
+    "strig la el",
+    "arunc mingea",
+    "plec acasă"
+   ]
+  ],
+  [
+   "Protestul la arbitru poate aduce cartonaș galben.",
+   "adevărat",
+   [
+    "fals"
+   ]
+  ],
+  [
+   "Jignirea cuiva poate aduce cartonaș roșu.",
+   "adevărat",
+   [
+    "fals"
+   ]
+  ],
+  [
+   "Ce faci după ce ai făcut un fault?",
+   "îmi cer scuze și ajut adversarul să se ridice",
+   [
+    "fug repede și mă prefac că nu am văzut",
+    "râd",
+    "mă cert"
+   ]
+  ],
+  [
+   "Ce faci dacă un adversar te-a faultat?",
+   "las arbitrul să decidă",
+   [
+    "îl lovesc și eu, ca să fie egal",
+    "îl jignesc",
+    "plec"
+   ]
+  ],
+  [
+   "Cine decide dacă a fost fault?",
+   "arbitrul",
+   [
+    "spectatorii din tribună",
+    "antrenorul advers",
+    "jucătorul faultat"
+   ]
+  ],
+  [
+   "Ce greșeală e să lovești intenționat un adversar?",
+   "foarte gravă",
+   [
+    "mică, fără importanță",
+    "o fentă",
+    "permisă"
+   ]
+  ],
+  [
+   "Ce primește, de obicei, un jucător care lovește intenționat un adversar?",
+   "cartonaș roșu",
+   [
+    "o felicitare de la arbitru",
+    "un punct",
+    "nimic"
+   ]
+  ],
+  [
+   "Ce se întâmplă cu echipa al cărei jucător e eliminat temporar?",
+   "joacă 2 minute cu unul mai puțin",
+   [
+    "primește un gol din oficiu",
+    "pierde meciul",
+    "nimic"
+   ]
+  ],
+  [
+   "Ce face jucătorul eliminat temporar?",
+   "iese 2 minute de pe teren",
+   [
+    "stă în poartă, ca portar",
+    "rămâne pe teren",
+    "pleacă acasă"
+   ]
+  ],
+  [
+   "Cine poate face henț?",
+   "un jucător de câmp",
+   [
+    "doar portarul, în careul lui",
+    "doar arbitrul",
+    "nimeni"
+   ]
+  ],
+  [
+   "Portarul face henț dacă prinde mingea în suprafața lui de pedeapsă?",
+   "nu",
+   [
+    "da"
+   ]
+  ],
+  [
+   "Faulturile asupra adversarului se sancționează, de obicei, cu lovitură liberă...",
+   "directă",
+   [
+    "de la colț",
+    "de început",
+    "indirectă"
+   ]
+  ],
+  [
+   "Ce faci dacă ai atins mingea cu mâna din greșeală?",
+   "accept decizia arbitrului",
+   [
+    "protestez că nu e adevărat",
+    "ascund mâna",
+    "plec"
+   ]
+  ],
+  [
+   "Ce greșeală e să sari asupra adversarului?",
+   "fault, lovitură liberă directă",
+   [
+    "o fentă reușită",
+    "o pasă",
+    "nimic"
+   ]
+  ],
+  [
+   "Ce greșeală a portarului se sancționează cu lovitură liberă indirectă?",
+   "ține mingea în mâini prea mult",
+   [
+    "prinde mingea în suprafața lui",
+    "apără un șut",
+    "boxează mingea"
+   ]
+  ],
+  [
+   "Golul marcat direct dintr-o lovitură liberă indirectă este valabil?",
+   "nu",
+   [
+    "da"
+   ]
+  ],
+  [
+   "Cine execută lovitura de pedeapsă?",
+   "un jucător al echipei faultate",
+   [
+    "arbitrul",
+    "portarul echipei care a greșit",
+    "spectatorul"
+   ]
+  ],
+  [
+   "Ce face executantul loviturii de pedeapsă?",
+   "șutează direct la poartă",
+   [
+    "aruncă mingea cu mâna",
+    "o pasează înapoi la portar",
+    "o ține"
+   ]
+  ],
+  [
+   "Cartonașul galben e mai grav decât cel roșu.",
+   "fals",
+   [
+    "adevărat"
+   ]
+  ],
+  [
+   "Ce faci dacă un coleg protestează la arbitru?",
+   "îl liniștesc",
+   [
+    "protestez și eu",
+    "strig la arbitru",
+    "râd"
+   ]
+  ],
+  [
+   "Ce face căpitanul dacă echipa nu înțelege o decizie?",
+   "întreabă politicos arbitrul",
+   [
+    "strigă la arbitru în fața tuturor",
+    "pleacă",
+    "aruncă banderola"
+   ]
+  ],
+  [
+   "Ce face un jucător fair-play după ce primește un cartonaș?",
+   "continuă jocul cinstit",
+   [
+    "se ceartă cu arbitrul tot meciul",
+    "se supără și pleacă",
+    "jignește"
+   ]
+  ],
+  [
+   "Ce greșeală se sancționează cu lovitură liberă indirectă?",
+   "obstrucția",
+   [
+    "piedica",
+    "împingerea",
+    "ținerea de tricou"
+   ]
+  ],
+  [
+   "Ce greșeală se sancționează cu lovitură liberă directă?",
+   "piedica",
+   [
+    "obstrucția",
+    "jocul periculos",
+    "alunecarea"
+   ]
+  ],
+  [
+   "Când e fault la deposedare?",
+   "când lovim adversarul, nu mingea",
+   [
+    "când luăm mingea corect, cu latul",
+    "când pasăm",
+    "când marcăm"
+   ]
+  ],
+  [
+   "Regulile ne ajută să jucăm în siguranță.",
+   "adevărat",
+   [
+    "fals"
+   ]
+  ],
+  [
+   "Ce face arbitrul când vede un fault?",
+   "fluieră",
+   [
+    "aplaudă",
+    "pleacă",
+    "se așază"
+   ]
+  ],
+  [
+   "Ce face jucătorul care a primit cartonaș roșu?",
+   "iese din meci",
+   [
+    "rămâne pe teren",
+    "devine portar",
+    "arbitrează"
+   ]
+  ]
+ ],
+ "normal": [
+  [
+   "De ce se numește „directă” o lovitură liberă?",
+   "se poate marca gol direct din ea",
+   [
+    "trebuie să fie executată direct de arbitru",
+    "se execută direct din poartă",
+    "e mereu de la 7 metri"
+   ]
+  ],
+  [
+   "De ce se numește „indirectă” o lovitură liberă?",
+   "golul e valabil doar dacă mingea mai atinge un jucător",
+   [
+    "se execută cu spatele la poartă, indirect, de către portarul echipei",
+    "se execută doar de portar",
+    "e mai slabă"
+   ]
+  ],
+  [
+   "Ce greșeli se sancționează cu lovitură liberă directă?",
+   "lovire, piedică, împingere, ținere, henț",
+   [
+    "joc periculos fără contact, obstrucție, alunecare",
+    "doar autul",
+    "doar cornerul"
+   ]
+  ],
+  [
+   "Ce greșeli se sancționează cu lovitură liberă indirectă?",
+   "joc periculos, obstrucție, alunecare, greșelile portarului",
+   [
+    "piedica, împingerea, lovirea, ținerea adversarului și hențul jucătorului",
+    "doar hențul",
+    "doar golul"
+   ]
+  ],
+  [
+   "Ce înseamnă greșelile portarului, în regulamentul nostru?",
+   "ține mingea prea mult, prinde pasa cu piciorul a colegului, o reia în mâini",
+   [
+    "prinde mingea în careu, o boxează peste bară și o degajează departe, cu piciorul",
+    "apără șuturi",
+    "iese din poartă"
+   ]
+  ],
+  [
+   "Portarul prinde cu mâna o pasă dată intenționat cu piciorul de un coleg. Ce se acordă?",
+   "lovitură liberă indirectă",
+   [
+    "lovitură de pedeapsă, de la 7 metri",
+    "gol",
+    "nimic"
+   ]
+  ],
+  [
+   "Portarul lasă mingea jos, apoi o prinde iar cu mâna, fără s-o fi atins altcineva. Ce se acordă?",
+   "lovitură liberă indirectă",
+   [
+    "lovitură liberă directă de la 7 metri",
+    "corner",
+    "nimic"
+   ]
+  ],
+  [
+   "De ce jocul periculos e greșeală, chiar fără contact?",
+   "cineva se poate lovi",
+   [
+    "pentru că mingea zboară prea sus",
+    "e permis",
+    "e o fentă"
+   ]
+  ],
+  [
+   "Un jucător ridică piciorul sus lângă capul unui adversar aplecat. Ce greșeală e?",
+   "joc periculos",
+   [
+    "pasă bună, cu piciorul sus",
+    "fentă",
+    "dublaj"
+   ]
+  ],
+  [
+   "Ce diferență e între piedică și obstrucție?",
+   "piedica e cu contact, obstrucția blochează doar drumul",
+   [
+    "sunt exact aceeași greșeală, cu același nume și aceeași lovitură",
+    "piedica e permisă",
+    "obstrucția e gol"
+   ]
+  ],
+  [
+   "Un apărător îi pune piedică atacantului chiar în propria suprafață de pedeapsă. Ce se acordă?",
+   "lovitură de pedeapsă",
+   [
+    "lovitură liberă indirectă de la marginea careului",
+    "corner",
+    "aut"
+   ]
+  ],
+  [
+   "Un apărător face obstrucție în propria suprafață de pedeapsă. Ce se acordă?",
+   "lovitură liberă indirectă",
+   [
+    "lovitură de pedeapsă de la 7 metri",
+    "gol",
+    "nimic"
+   ]
+  ],
+  [
+   "De ce obstrucția în careu nu aduce lovitură de pedeapsă?",
+   "e greșeală de indirectă, nu de directă",
+   [
+    "pentru că în careu nu există greșeli și nu se fluieră",
+    "aduce mereu pedeapsă",
+    "e permisă"
+   ]
+  ],
+  [
+   "Unde stă mingea la lovitura de pedeapsă?",
+   "pe punctul de 7 metri",
+   [
+    "pe linia porții, lângă portar",
+    "la colțul terenului",
+    "la mijlocul terenului"
+   ]
+  ],
+  [
+   "Ce face portarul până când mingea e lovită la pedeapsă?",
+   "stă pe linia porții",
+   [
+    "iese în întâmpinarea executantului, până la minge",
+    "stă în afara porții",
+    "pleacă"
+   ]
+  ],
+  [
+   "Când pot ceilalți jucători să intre în suprafața de pedeapsă la lovitura de pedeapsă?",
+   "după ce mingea a fost lovită",
+   [
+    "înainte de fluier, ca să fie pregătiți",
+    "niciodată",
+    "oricând vor"
+   ]
+  ],
+  [
+   "Pentru ce poate primi un jucător cartonaș galben?",
+   "comportament nesportiv sau protest",
+   [
+    "o pasă greșită dată unui coleg, la mijloc",
+    "un gol",
+    "un aut"
+   ]
+  ],
+  [
+   "Pentru ce poate primi un jucător cartonaș roșu?",
+   "o greșeală foarte gravă, ca lovirea intenționată",
+   [
+    "o pasă prea slabă, dată la mijlocul terenului, unui coleg",
+    "un șut ratat",
+    "un corner"
+   ]
+  ],
+  [
+   "Ce înseamnă eliminare temporară?",
+   "jucătorul iese 2 minute, iar echipa joacă cu unul mai puțin",
+   [
+    "jucătorul iese 2 minute, dar altul îi ia locul imediat, ca să fie egal",
+    "jucătorul pleacă acasă",
+    "jucătorul devine arbitru"
+   ]
+  ],
+  [
+   "Ce înseamnă că o sancțiune e „disciplinară”?",
+   "e pentru comportament, de exemplu cartonașul",
+   [
+    "e o lovitură liberă dată echipei, de la marginea careului",
+    "e o pauză de joc",
+    "e un gol"
+   ]
+  ],
+  [
+   "Care e ordinea sancțiunilor de la cea mai ușoară la cea mai grea?",
+   "galben, 2 minute, roșu",
+   [
+    "roșu, galben, 2 minute",
+    "2 minute, roșu, galben",
+    "roșu, 2 minute, galben"
+   ]
+  ],
+  [
+   "Ce primește un jucător care jignește un coleg sau un adversar?",
+   "poate primi cartonaș roșu",
+   [
+    "o felicitare din partea căpitanului",
+    "un punct",
+    "nimic"
+   ]
+  ],
+  [
+   "Ce înseamnă să primești „observațiile” arbitrului?",
+   "să asculți calm ce îți spune despre greșeala ta",
+   [
+    "să-i răspunzi imediat, cu voce tare, că nu are dreptate",
+    "să pleci",
+    "să râzi"
+   ]
+  ],
+  [
+   "Cum primește un jucător asertiv o decizie cu care nu e de acord?",
+   "rămâne calm, iar căpitanul poate întreba politicos",
+   [
+    "strigă și gesticulează la arbitru, ca să schimbe decizia imediat",
+    "aruncă mingea",
+    "jignește"
+   ]
+  ],
+  [
+   "De ce nu protestăm la deciziile arbitrului?",
+   "protestul nu schimbă decizia și poate aduce cartonaș",
+   [
+    "protestul aduce mereu o lovitură liberă pentru noi, deci e bine",
+    "e interzis să vorbim",
+    "nu e adevărat"
+   ]
+  ],
+  [
+   "Ce face un jucător care a comis henț din greșeală?",
+   "acceptă lovitura liberă a adversarului",
+   [
+    "se ascunde după colegi, ca să nu-l vadă arbitrul",
+    "protestează",
+    "se ceartă"
+   ]
+  ],
+  [
+   "Unde se execută lovitura liberă după o piedică pusă la mijlocul terenului?",
+   "la mijlocul terenului, unde a fost piedica",
+   [
+    "de pe punctul de 7 metri, mereu, oriunde ar fi fost piedica",
+    "din colț",
+    "de la poartă"
+   ]
+  ],
+  [
+   "Cum se recunoaște o lovitură liberă indirectă?",
+   "arbitrul ține brațul ridicat",
+   [
+    "arbitrul fluieră de trei ori și arată spre poartă",
+    "executantul ridică mâna",
+    "nu se recunoaște"
+   ]
+  ],
+  [
+   "Când coboară arbitrul brațul ridicat la lovitura indirectă?",
+   "după ce mingea a atins alt jucător sau a ieșit",
+   [
+    "imediat ce fluieră, înainte de lovitură, ca să nu obosească",
+    "niciodată",
+    "după gol"
+   ]
+  ],
+  [
+   "Ce greșeli pot fi făcute și de portar, nu doar de jucătorii de câmp?",
+   "lovire, împingere, comportament nesportiv",
+   [
+    "doar hențul în propria suprafață de pedeapsă",
+    "nicio greșeală",
+    "doar golul"
+   ]
+  ],
+  [
+   "De ce regulile pentru portar sunt speciale?",
+   "doar el poate juca mingea cu mâna",
+   [
+    "pentru că portarul e mai important decât ceilalți",
+    "nu sunt speciale",
+    "e mai înalt"
+   ]
+  ],
+  [
+   "Ce se întâmplă dacă un jucător nu acceptă cartonașul și continuă să protesteze?",
+   "poate primi o sancțiune mai mare",
+   [
+    "arbitrul îi retrage cartonașul, ca să-l liniștească",
+    "primește un punct",
+    "nimic"
+   ]
+  ],
+  [
+   "Ce rol are arbitrul în joc?",
+   "aplică regulile și ține jocul corect",
+   [
+    "joacă pentru echipa care îi place mai mult",
+    "doar ține scorul",
+    "nu are rol"
+   ]
+  ],
+  [
+   "Ce faci dacă un coleg vrea să se răzbune pe un adversar care l-a faultat?",
+   "îl opresc calm și îi amintesc de regulă",
+   [
+    "îl încurajez să se răzbune, ca să fie egal",
+    "mă răzbun eu",
+    "râd"
+   ]
+  ],
+  [
+   "De ce faulturile pot fi periculoase?",
+   "ne putem lovi și ne poate durea",
+   [
+    "pentru că mingea se poate strica",
+    "nu sunt periculoase",
+    "ne obosesc"
+   ]
+  ],
+  [
+   "Ce face echipa care primește o lovitură liberă directă aproape de poartă?",
+   "poate șuta direct la poartă",
+   [
+    "trebuie să paseze înapoi la portar",
+    "nu poate șuta",
+    "pierde mingea"
+   ]
+  ],
+  [
+   "Ce face echipa care primește o lovitură liberă indirectă aproape de poartă?",
+   "pasează la un coleg, care șutează",
+   [
+    "șutează direct în poartă, golul e valabil",
+    "aruncă mingea cu mâna",
+    "nu face nimic"
+   ]
+  ],
+  [
+   "Cine se poate așeza în fața unei lovituri libere?",
+   "adversarii, la distanța cerută de arbitru",
+   [
+    "doar arbitrul, ca să oprească mingea cu piciorul",
+    "nimeni",
+    "spectatorii"
+   ]
+  ],
+  [
+   "Ce face un jucător înainte să execute lovitura liberă?",
+   "așteaptă fluierul arbitrului, dacă e nevoie",
+   [
+    "lovește mingea înainte ca adversarii să fie gata, mereu",
+    "se ceartă",
+    "pleacă"
+   ]
+  ],
+  [
+   "De ce e greșit să sari cu ambele picioare spre adversar?",
+   "e periculos și se sancționează",
+   [
+    "nu e greșit, e cea mai bună deposedare",
+    "e permis",
+    "e o fentă"
+   ]
+  ],
+  [
+   "Un jucător se aruncă pe jos ca să păcălească arbitrul. Ce poate primi?",
+   "cartonaș galben, pentru comportament nesportiv",
+   [
+    "o lovitură de pedeapsă pentru echipa lui, de la 7 metri",
+    "un gol",
+    "nimic"
+   ]
+  ],
+  [
+   "Ce greșeală face un jucător care întârzie intenționat repunerea mingii?",
+   "comportament nesportiv",
+   [
+    "o fentă bună, care ajută echipa",
+    "o pasă",
+    "nicio greșeală"
+   ]
+  ],
+  [
+   "De ce sancțiunile disciplinare protejează jocul?",
+   "îi opresc pe cei care joacă periculos sau nesportiv",
+   [
+    "îi ajută pe cei care fac faulturi să câștige mai ușor meciul",
+    "nu protejează",
+    "ne obosesc"
+   ]
+  ],
+  [
+   "Ce trebuie să facă un jucător eliminat temporar după cele 2 minute?",
+   "să revină doar când îi permite arbitrul",
+   [
+    "să intre imediat pe teren, oricând vrea el",
+    "să plece acasă",
+    "să devină portar"
+   ]
+  ],
+  [
+   "Ce face un spectator fair-play când arbitrul dă o decizie?",
+   "o acceptă și încurajează echipa",
+   [
+    "strigă la arbitru și îl jignește",
+    "aruncă obiecte",
+    "pleacă"
+   ]
+  ],
+  [
+   "Ce faci dacă ai primit cartonaș galben?",
+   "joc mai atent",
+   [
+    "joc și mai dur, ca să mă răzbun",
+    "protestez",
+    "plec"
+   ]
+  ],
+  [
+   "Ce poate face arbitrul dacă un jucător face multe faulturi la rând?",
+   "îi dă o sancțiune disciplinară",
+   [
+    "îl felicită pentru curaj și îi dă un punct",
+    "nimic",
+    "îi dă un punct"
+   ]
+  ],
+  [
+   "Ce face arbitrul după ce fluieră un fault?",
+   "arată locul și felul loviturii libere",
+   [
+    "pleacă de pe teren și lasă jucătorii să decidă singuri",
+    "dă mereu gol",
+    "nimic"
+   ]
+  ],
+  [
+   "De ce e bine să cunoaștem regulile?",
+   "jucăm corect și știm ce se întâmplă în joc",
+   [
+    "ca să putem certa arbitrul mai bine, cu argumente",
+    "nu e bine",
+    "ca să câștigăm mereu"
+   ]
+  ],
+  [
+   "Ce faci dacă nu înțelegi de ce s-a dat o lovitură liberă?",
+   "întreb profesorul după joc",
+   [
+    "strig la arbitru în timpul jocului",
+    "plec",
+    "mă supăr"
+   ]
+  ],
+  [
+   "Ce înseamnă o intrare neatentă asupra adversarului?",
+   "o intrare care îl poate lovi pe adversar",
+   [
+    "o pasă precisă în fața colegului, pe sol",
+    "o fentă",
+    "un gol"
+   ]
+  ],
+  [
+   "Ce face echipa care a făcut faultul, la executarea loviturii libere?",
+   "se retrage la distanța cerută de arbitru",
+   [
+    "stă lângă minge și o atinge, ca să întârzie jocul",
+    "pleacă de pe teren",
+    "se ceartă"
+   ]
+  ],
+  [
+   "Câte minute stă afară un jucător eliminat temporar?",
+   "2",
+   [
+    "7",
+    "10",
+    "20"
+   ]
+  ]
+ ],
+ "greu": [
+  [
+   "Ce combinație e corectă: greșeală – lovitură?",
+   "piedică – directă; obstrucție – indirectă",
+   [
+    "piedică – indirectă; obstrucție – directă",
+    "henț – indirectă; alunecare – directă",
+    "împingere – indirectă"
+   ]
+  ],
+  [
+   "Ce combinație e greșită?",
+   "alunecare – lovitură de pedeapsă, oriunde",
+   [
+    "piedică – lovitură liberă directă",
+    "joc periculos – lovitură liberă indirectă",
+    "henț – lovitură liberă directă"
+   ]
+  ],
+  [
+   "Un apărător face henț în propria suprafață de pedeapsă. Ce se acordă?",
+   "lovitură de pedeapsă de la 7 metri",
+   [
+    "lovitură liberă indirectă de la marginea suprafeței",
+    "aut",
+    "nimic"
+   ]
+  ],
+  [
+   "Un apărător face joc periculos, fără contact, în propria suprafață de pedeapsă. Ce se acordă?",
+   "lovitură liberă indirectă",
+   [
+    "lovitură de pedeapsă de la 7 metri",
+    "cartonaș roșu, mereu",
+    "gol"
+   ]
+  ],
+  [
+   "De ce nu orice greșeală în suprafața de pedeapsă aduce lovitură de pedeapsă?",
+   "doar greșelile de directă ale apărătorilor aduc pedeapsă",
+   [
+    "pentru că în careu nu se fluieră niciodată nimic, oricât de grav",
+    "aduc toate",
+    "doar golurile"
+   ]
+  ],
+  [
+   "La o lovitură liberă indirectă, executantul șutează direct în poartă, iar mingea intră fără să atingă pe nimeni. Ce se întâmplă?",
+   "golul nu e valabil",
+   [
+    "golul e valabil și se dă și un punct în plus",
+    "se repetă lovitura de la 7 metri",
+    "se dă cartonaș"
+   ]
+  ],
+  [
+   "La o lovitură liberă indirectă, mingea atinge un coleg, apoi intră în poartă. Ce se întâmplă?",
+   "golul e valabil",
+   [
+    "golul nu e valabil",
+    "se dă corner",
+    "se dă aut"
+   ]
+  ],
+  [
+   "Portarul prinde mingea, o ține foarte mult și nu o repune. Ce greșeală face?",
+   "întârzie jocul: lovitură liberă indirectă",
+   [
+    "nicio greșeală, portarul poate ține mingea cât vrea",
+    "o fentă",
+    "cartonaș roșu, mereu"
+   ]
+  ],
+  [
+   "Un fundaș îi dă intenționat cu piciorul mingea portarului, care o prinde cu mâna. Ce se acordă?",
+   "lovitură liberă indirectă pentru adversari",
+   [
+    "lovitură de pedeapsă pentru echipa fundașului",
+    "gol",
+    "nimic"
+   ]
+  ],
+  [
+   "Un fundaș îi dă mingea portarului cu capul, iar portarul o prinde. E greșeală?",
+   "nu, regula e pentru pasa cu piciorul",
+   [
+    "da, mereu e lovitură de pedeapsă de la 7 metri",
+    "da, cartonaș roșu",
+    "da, gol"
+   ]
+  ],
+  [
+   "Ce face executantul la lovitura de pedeapsă dacă portarul apără și mingea revine la el?",
+   "poate continua jocul, dacă mingea a atins portarul",
+   [
+    "trebuie să o rostogolească înapoi la arbitru, ca să se repete",
+    "nu are voie să o mai atingă niciodată",
+    "trebuie să plece"
+   ]
+  ],
+  [
+   "Ce greșeală face portarul care iese de pe linia porții înainte ca mingea să fie lovită la pedeapsă?",
+   "nu respectă regula loviturii de pedeapsă",
+   [
+    "nicio greșeală, așa apără orice portar bun, mereu",
+    "face henț",
+    "face fault de directă"
+   ]
+  ],
+  [
+   "De ce eliminarea temporară e o sancțiune și pentru echipă?",
+   "echipa joacă 2 minute cu un jucător mai puțin",
+   [
+    "echipa primește un gol pentru fiecare minut de eliminare",
+    "nu e",
+    "echipa pierde meciul"
+   ]
+  ],
+  [
+   "Ce se întâmplă cu un jucător eliminat definitiv?",
+   "nu mai revine în meciul acela",
+   [
+    "revine după 2 minute, ca la eliminarea temporară",
+    "revine la pauză",
+    "devine arbitru"
+   ]
+  ],
+  [
+   "Ce combinație e corectă: comportament – sancțiune posibilă?",
+   "protest – galben; lovire intenționată – roșu",
+   [
+    "lovire intenționată – galben; protest – roșu",
+    "jignire – nimic",
+    "simulare – roșu mereu"
+   ]
+  ],
+  [
+   "Ce greșeală face un jucător care, după fault, ridică mâinile și strigă la arbitru?",
+   "protestează și poate primi galben",
+   [
+    "nicio greșeală, așa își apără echipa",
+    "e fair-play",
+    "e o fentă"
+   ]
+  ],
+  [
+   "Ce înseamnă să te conformezi deciziei arbitrului?",
+   "accepți decizia și continui jocul",
+   [
+    "ceri să se repete faza până îți convine",
+    "pleci",
+    "te superi"
+   ]
+  ],
+  [
+   "Cum poate un jucător să-și exprime dezacordul în mod asertiv?",
+   "calm, prin căpitan, sau după meci cu profesorul",
+   [
+    "strigând imediat la arbitru, cât mai tare, ca să-l audă toți",
+    "jignind",
+    "aruncând mingea"
+   ]
+  ],
+  [
+   "Ce face căpitanul dacă un coleg protestează?",
+   "îl liniștește și îi amintește de regulă",
+   [
+    "protestează și el, ca să-l susțină în fața arbitrului",
+    "pleacă",
+    "râde"
+   ]
+  ],
+  [
+   "De ce greutatea faultului contează în alegerea sancțiunii?",
+   "un fault foarte periculos cere o sancțiune mai mare",
+   [
+    "toate faulturile au aceeași sancțiune, mereu, oricât de grave ar fi",
+    "nu contează",
+    "arbitrul alege la întâmplare"
+   ]
+  ],
+  [
+   "Ce diferență e între lovitura liberă și sancțiunea disciplinară?",
+   "lovitura e pentru echipă, sancțiunea e pentru comportamentul jucătorului",
+   [
+    "sunt exact același lucru, dar au nume diferite în regulament",
+    "nu există sancțiuni",
+    "lovitura e pentru arbitru"
+   ]
+  ],
+  [
+   "Poate un jucător să primească și lovitură liberă împotriva echipei, și cartonaș, pentru aceeași greșeală?",
+   "da",
+   [
+    "nu"
+   ]
+  ],
+  [
+   "Ce faci dacă arbitrul a greșit, după părerea ta?",
+   "accept decizia și discut după meci",
+   [
+    "opresc jocul și refuz să mai joc până recunoaște",
+    "jignesc arbitrul",
+    "plec"
+   ]
+  ],
+  [
+   "Care e diferența dintre piedică și jocul periculos?",
+   "piedica are contact, jocul periculos poate fi fără contact",
+   [
+    "sunt identice și au mereu aceeași sancțiune, oriunde ar fi pe teren",
+    "jocul periculos e permis",
+    "piedica e permisă"
+   ]
+  ],
+  [
+   "De ce alunecarea pe jos e sancționată chiar dacă nu atinge adversarul?",
+   "e periculoasă, iar regulamentul nostru o interzice",
+   [
+    "pentru că strică iarba terenului de joc, de fiecare dată",
+    "nu e sancționată",
+    "e o fentă"
+   ]
+  ],
+  [
+   "De ce alunecarea e interzisă în fotbalul nostru, chiar dacă joci mingea?",
+   "e periculoasă pentru copii",
+   [
+    "pentru că strică gazonul terenului",
+    "e permisă",
+    "e o fentă"
+   ]
+  ],
+  [
+   "Ce face arbitrul la o lovitură liberă directă?",
+   "nu ridică brațul",
+   [
+    "ține brațul ridicat până când mingea atinge alt jucător",
+    "fluieră de trei ori",
+    "arată cartonaș"
+   ]
+  ],
+  [
+   "Cine poate să atingă mingea al doilea, la o lovitură liberă indirectă, ca golul să fie valabil?",
+   "orice alt jucător, coleg sau adversar",
+   [
+    "doar executantul, a doua oară, singur",
+    "doar arbitrul",
+    "nimeni"
+   ]
+  ],
+  [
+   "Executantul unei lovituri libere atinge mingea de două ori la rând, singur. E voie?",
+   "nu",
+   [
+    "da"
+   ]
+  ],
+  [
+   "Ce greșeală se sancționează cu lovitură de pedeapsă, dacă e făcută în careul propriu?",
+   "ținerea adversarului de tricou",
+   [
+    "obstrucția fără contact, făcută de apărător",
+    "jocul periculos fără contact",
+    "alunecarea fără contact"
+   ]
+  ],
+  [
+   "Ce greșeală nu aduce lovitură de pedeapsă, chiar dacă e în careul propriu?",
+   "obstrucția",
+   [
+    "piedica",
+    "împingerea",
+    "hențul"
+   ]
+  ],
+  [
+   "Ce primește echipa adversă după un fault de directă făcut la mijlocul terenului?",
+   "o lovitură liberă directă",
+   [
+    "o lovitură de pedeapsă de la 7 metri",
+    "un corner",
+    "un gol"
+   ]
+  ],
+  [
+   "Cum își apără echipa un jucător fair-play, după un fault primit?",
+   "lasă arbitrul să judece și joacă mai departe",
+   [
+    "se răzbună când arbitrul nu se uită, ca să fie egal",
+    "iese din joc",
+    "jignește"
+   ]
+  ],
+  [
+   "Ce urmări poate avea o răzbunare după un fault?",
+   "cartonaș pentru cel care se răzbună și echipa cu unul mai puțin",
+   [
+    "o lovitură liberă pentru echipa care se răzbună, ca răsplată",
+    "nimic",
+    "un gol"
+   ]
+  ],
+  [
+   "Un jucător își cere scuze după un fault și îl ajută pe adversar. Ce arată?",
+   "fair-play",
+   [
+    "slăbiciune",
+    "frică",
+    "nimic"
+   ]
+  ],
+  [
+   "Ce faci dacă un coleg primește cartonaș roșu?",
+   "îl încurajez și jucăm în continuare cinstit",
+   [
+    "protestez împreună cu toată echipa până se anulează",
+    "plecăm toți",
+    "ne răzbunăm"
+   ]
+  ],
+  [
+   "Pe ce se bazează arbitrul când decide?",
+   "pe regulament și pe ce vede",
+   [
+    "pe ce strigă spectatorii din tribună",
+    "pe echipa preferată",
+    "pe noroc"
+   ]
+  ],
+  [
+   "De ce arbitrul anunță clar tipul loviturii libere?",
+   "ca jucătorii să știe dacă pot șuta direct la poartă",
+   [
+    "ca să le arate spectatorilor cine a greșit, ca să-l certe",
+    "nu anunță",
+    "ca să oprească meciul"
+   ]
+  ],
+  [
+   "Ce face un jucător înainte de lovitura de pedeapsă, ca să se concentreze?",
+   "respiră adânc și privește poarta",
+   [
+    "se ceartă cu portarul advers, ca să-l sperie",
+    "aleargă",
+    "pleacă"
+   ]
+  ],
+  [
+   "Cine nu are voie să se miște de pe linia porții înainte de lovitura de pedeapsă?",
+   "portarul",
+   [
+    "executantul",
+    "arbitrul",
+    "spectatorii"
+   ]
+  ],
+  [
+   "Ce se întâmplă dacă un coechipier al executantului intră în careu înainte de lovitură?",
+   "e greșeală, iar arbitrul decide ce urmează",
+   [
+    "golul e mereu valabil, oricum, iar arbitrul nu se uită",
+    "nimic",
+    "se dă cartonaș roșu"
+   ]
+  ],
+  [
+   "De ce regulile fotbalului pentru copii au eliminarea de 2 minute?",
+   "ca jucătorul să se liniștească și să învețe, fără să piardă tot meciul",
+   [
+    "ca echipa să piardă mereu meciul, oricum ar juca după aceea",
+    "nu au",
+    "ca să se odihnească"
+   ]
+  ],
+  [
+   "Ce sancțiune e potrivită pentru o jignire spusă arbitrului?",
+   "cartonaș roșu",
+   [
+    "o lovitură liberă indirectă, fără cartonaș",
+    "nimic",
+    "un punct"
+   ]
+  ],
+  [
+   "Ce sancțiune e potrivită pentru un protest scurt, dar nepoliticos?",
+   "cartonaș galben",
+   [
+    "cartonaș roșu și lovitură de pedeapsă",
+    "nimic",
+    "gol"
+   ]
+  ],
+  [
+   "Ce greșeală se sancționează, de obicei, doar cu lovitură, fără cartonaș?",
+   "o piedică mică, neintenționată",
+   [
+    "lovirea intenționată a adversarului",
+    "jignirea arbitrului",
+    "simularea repetată"
+   ]
+  ],
+  [
+   "Ce faci dacă arbitrul îți arată cartonașul galben?",
+   "îl privesc calm și continui corect",
+   [
+    "îl smulg din mâna arbitrului și îl arunc",
+    "protestez",
+    "plec"
+   ]
+  ],
+  [
+   "Ce înseamnă că un jucător a fost „avertizat”?",
+   "a primit cartonaș galben",
+   [
+    "a primit cartonaș roșu și a ieșit",
+    "a marcat",
+    "a ieșit"
+   ]
+  ],
+  [
+   "Ce face o echipă care a primit o lovitură de pedeapsă împotriva ei?",
+   "acceptă decizia și se pregătește de apărare",
+   [
+    "părăsește terenul în semn de protest, cu toți jucătorii",
+    "se ceartă cu arbitrul",
+    "refuză să joace"
+   ]
+  ],
+  [
+   "Ce rol are profesorul după meci, legat de greșeli?",
+   "explică ce s-a întâmplat și cum evităm",
+   [
+    "ceartă jucătorii care au greșit, în fața tuturor",
+    "nu are rol",
+    "dă cartonașe"
+   ]
+  ],
+  [
+   "De ce un jucător care cunoaște regulile face mai puține greșeli?",
+   "știe ce e permis și ce nu",
+   [
+    "regulile nu au legătură cu greșelile",
+    "nu face mai puține",
+    "e noroc"
+   ]
+  ],
+  [
+   "Ce faci dacă un adversar a primit cartonaș pe nedrept, după părerea ta?",
+   "las arbitrul să decidă",
+   [
+    "protestez în locul lui",
+    "râd",
+    "nimic"
+   ]
+  ],
+  [
+   "Ce înseamnă „recepționarea observațiilor referitoare la încălcarea regulamentului”?",
+   "asculți și accepți ce ți se spune despre greșeala ta",
+   [
+    "refuzi orice observație de la arbitru și continui cum vrei tu",
+    "pleci",
+    "strigi"
+   ]
+  ]
+ ]
+}

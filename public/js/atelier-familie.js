@@ -93,7 +93,7 @@ export async function atelierEcran(unelte, c) {
     moduri.replaceChildren(
       ...[
         ['cuminte', '🖌️', 'Pensula cuminte', 'Culoarea nu iese din contur'],
-        ['liber', '🖐️', 'Pictez liber', 'Mai greu: +2 🪙 dacă e frumos'],
+        ['liber', '🖐️', 'Pictez liber', 'Mai greu: +2 💰 dacă e frumos'],
         cuIntrebari ? ['intrebari', '❓', 'Pictez cu întrebări', 'Răspunzi și se pictează singur'] : null,
       ].filter(Boolean).map(([m, ic, t, s]) => h('button', { class: `at-mod ${mod === m ? 'ales' : ''}`, onclick: () => ((mod = m), scrie(c, 'mod', m), desenModuri(), desenGrila()) }, h('span', { class: 'ic' }, ic), h('b', {}, t), h('small', {}, s))),
     );
@@ -375,7 +375,7 @@ async function salveaza(c, { imagine, desen, mod, a, sec }) {
           h('figure', {}, h('img', { class: 'at-rezultat-img', src: imagine, alt: desen.nume }), h('figcaption', {}, 'Pictura ta')),
           h('figure', { class: 'mic' }, A().miniatura(desen, { marime: 200, pictat: true }), h('figcaption', {}, 'Modelul'))),
       r.model ? h('p', { class: 'f-sub' }, '🎯 +1 bănuț pentru că ai urmat modelul') : null,
-      r.bani ? h('p', { class: 'at-bani' }, `+${r.bani} 🪙 bănuți`) : r.plafon ? h('p', { class: 'f-sub' }, 'Ai strâns toți bănuții de azi din atelier. Mâine primești alții! 🌙') : null,
+      r.bani ? h('p', { class: 'at-bani' }, `+${r.bani} 💰 bănuți`) : r.plafon ? h('p', { class: 'f-sub' }, 'Ai strâns toți bănuții de azi din atelier. Mâine primești alții! 🌙') : null,
       h('p', { class: 'f-sub' }, 'Pictura e în „Picturile mele”.')),
     h('div', { class: 'f-rand-btn' },
       h('button', { class: 'f-btn', onclick: () => atelierEcran(U, c) }, '🎨 Încă o planșă'),

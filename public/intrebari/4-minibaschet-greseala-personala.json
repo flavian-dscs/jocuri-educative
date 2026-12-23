@@ -1,0 +1,1330 @@
+{
+ "id": "4-minibaschet-greseala-personala",
+ "titlu": "Greșeala personală",
+ "clasa": 4,
+ "materie": "minibaschet",
+ "usor": [
+  [
+   "Ce este o greșeală personală?",
+   "un contact interzis cu un adversar",
+   [
+    "o pasă greșită, trimisă în afara terenului",
+    "un coș ratat",
+    "o pauză"
+   ]
+  ],
+  [
+   "Cum se mai numește greșeala personală?",
+   "fault",
+   [
+    "pași, ca atunci când alergăm cu mingea",
+    "dublu dribling",
+    "coș"
+   ]
+  ],
+  [
+   "Împingem un adversar. Ce facem?",
+   "fault",
+   [
+    "o apărare corectă și curajoasă",
+    "pași",
+    "coș"
+   ]
+  ],
+  [
+   "Ținem un adversar de tricou. Ce facem?",
+   "fault",
+   [
+    "o deposedare corectă a mingii",
+    "o pasă",
+    "nimic"
+   ]
+  ],
+  [
+   "Lovim un adversar peste mână. Ce facem?",
+   "fault",
+   [
+    "o intercepție corectă și rapidă",
+    "coș",
+    "pași"
+   ]
+  ],
+  [
+   "Baschetul e un joc cu lovituri.",
+   "fals",
+   [
+    "adevărat"
+   ]
+  ],
+  [
+   "Cum arată arbitrul o greșeală personală?",
+   "ridică pumnul strâns",
+   [
+    "rotește pumnii unul în jurul celuilalt",
+    "face un T",
+    "ridică două degete"
+   ]
+  ],
+  [
+   "Ce arată arbitrul după pumnul ridicat?",
+   "numărul jucătorului care a greșit",
+   [
+    "scorul de pe tabelă, cu degetele",
+    "ceasul",
+    "vestiarul"
+   ]
+  ],
+  [
+   "Cine scrie faultul în foaia de joc?",
+   "scorerul",
+   [
+    "spectatorul din primul rând",
+    "căpitanul",
+    "jucătorul faultat"
+   ]
+  ],
+  [
+   "De ce se numește greșeala „personală”?",
+   "se notează pe numele jucătorului care a făcut-o",
+   [
+    "pentru că o face toată echipa deodată",
+    "pentru că e secretă",
+    "nu știm"
+   ]
+  ],
+  [
+   "La câte greșeli personale e descalificat un jucător?",
+   "la cinci",
+   [
+    "la una singură, oricât de mică",
+    "la zece",
+    "la trei"
+   ]
+  ],
+  [
+   "Ce înseamnă că un jucător e descalificat?",
+   "iese din joc și nu mai revine în acel meci",
+   [
+    "trece în echipa adversă și joacă pentru ea",
+    "primește un premiu",
+    "devine arbitru"
+   ]
+  ],
+  [
+   "Cine intră în locul jucătorului descalificat?",
+   "un coleg de pe bancă",
+   [
+    "nimeni, echipa joacă mereu cu patru",
+    "arbitrul",
+    "un spectator"
+   ]
+  ],
+  [
+   "Ce primește jucătorul faultat în timp ce aruncă la coș?",
+   "aruncări libere",
+   [
+    "o minge de arbitru, în cercul central",
+    "nimic",
+    "o pauză"
+   ]
+  ],
+  [
+   "Ce primește echipa jucătorului faultat care nu arunca?",
+   "mingea, repusă de pe margine",
+   [
+    "trei aruncări libere și un coș",
+    "nimic",
+    "o pauză"
+   ]
+  ],
+  [
+   "Atacantul poate face fault?",
+   "da",
+   [
+    "nu"
+   ]
+  ],
+  [
+   "Apărătorul poate face fault?",
+   "da",
+   [
+    "nu"
+   ]
+  ],
+  [
+   "Cum apărăm ca să nu facem fault?",
+   "cu picioarele, mutându-ne repede",
+   [
+    "cu mâinile, ținând atacantul de braț",
+    "împingând",
+    "ținând"
+   ]
+  ],
+  [
+   "Ce atingem când vrem să luăm mingea?",
+   "doar mingea",
+   [
+    "mâna și brațul atacantului",
+    "tricoul",
+    "piciorul"
+   ]
+  ],
+  [
+   "Cum sărim când atacantul aruncă?",
+   "drept în sus",
+   [
+    "peste el, cu brațele în față",
+    "în el, cu umărul",
+    "nu sărim"
+   ]
+  ],
+  [
+   "Ce putem face după ce am făcut un fault?",
+   "ridicăm mâna, ca semn de fair-play",
+   [
+    "ne certăm cu arbitrul că nu a fost fault",
+    "ne ascundem",
+    "fugim"
+   ]
+  ],
+  [
+   "Ne certăm cu arbitrul după un fault.",
+   "fals",
+   [
+    "adevărat"
+   ]
+  ],
+  [
+   "Ce întrebăm adversarul pe care l-am faultat?",
+   "dacă e bine",
+   [
+    "dacă vrea să se certe cu noi după meci",
+    "nimic",
+    "cât e scorul"
+   ]
+  ],
+  [
+   "Interceptarea unei pase e fault?",
+   "nu",
+   [
+    "da"
+   ]
+  ],
+  [
+   "Să stăm corect, pe loc, în fața atacantului e fault?",
+   "nu",
+   [
+    "da"
+   ]
+  ],
+  [
+   "Să ne punem brusc în calea unui atacant aflat deja în mișcare e fault?",
+   "da",
+   [
+    "nu"
+   ]
+  ],
+  [
+   "Ce e mai bine: să apărăm corect sau să facem multe faulturi?",
+   "să apărăm corect",
+   [
+    "să facem multe faulturi, ca să câștigăm",
+    "nu contează",
+    "să nu apărăm"
+   ]
+  ],
+  [
+   "Câte greșeli personale are voie un jucător fără să fie descalificat?",
+   "patru",
+   [
+    "zece, câte vrea",
+    "niciuna",
+    "una"
+   ]
+  ],
+  [
+   "Un jucător are 3 greșeli personale. Mai poate juca?",
+   "da",
+   [
+    "nu"
+   ]
+  ],
+  [
+   "Un jucător are 5 greșeli personale. Mai poate juca?",
+   "nu",
+   [
+    "da"
+   ]
+  ],
+  [
+   "De unde se execută aruncările libere?",
+   "de pe linia de aruncări libere",
+   [
+    "de la mijlocul terenului, din cerc",
+    "de sub coș",
+    "din colț"
+   ]
+  ],
+  [
+   "Cât valorează o aruncare liberă reușită?",
+   "un punct",
+   [
+    "trei puncte, ca de la mare distanță",
+    "două puncte",
+    "zece puncte"
+   ]
+  ],
+  [
+   "Ne apără cineva la aruncarea liberă?",
+   "nu",
+   [
+    "da"
+   ]
+  ],
+  [
+   "Ce face arbitrul când vede un fault?",
+   "fluieră",
+   [
+    "aplaudă și dă puncte echipei care a faultat",
+    "pleacă",
+    "nu face nimic"
+   ]
+  ],
+  [
+   "Ce facem când arbitrul fluieră?",
+   "ne oprim",
+   [
+    "continuăm să alergăm până la coș",
+    "strigăm",
+    "fugim"
+   ]
+  ],
+  [
+   "Faultul e diferit de abatere.",
+   "adevărat",
+   [
+    "fals"
+   ]
+  ],
+  [
+   "Abaterea e cu contact, faultul e fără.",
+   "fals",
+   [
+    "adevărat"
+   ]
+  ],
+  [
+   "Cine primește mingea după un fault al apărării, când atacantul nu arunca?",
+   "echipa atacantului",
+   [
+    "echipa care a făcut faultul",
+    "arbitrul",
+    "nimeni"
+   ]
+  ],
+  [
+   "Faultul se notează în foaia de joc.",
+   "adevărat",
+   [
+    "fals"
+   ]
+  ],
+  [
+   "Unde stă scorerul?",
+   "la masa oficială",
+   [
+    "în mijlocul terenului, lângă arbitru",
+    "în tribună",
+    "pe bancă"
+   ]
+  ],
+  [
+   "Ce face un jucător cu 4 greșeli personale?",
+   "joacă foarte atent, fără contact",
+   [
+    "joacă mai dur, pentru că mai are una",
+    "pleacă",
+    "se ceartă"
+   ]
+  ],
+  [
+   "Un jucător agață brațul adversarului care aruncă. Ce urmează?",
+   "fault și aruncări libere",
+   [
+    "coș valabil pentru echipa care a agățat",
+    "pași",
+    "nimic"
+   ]
+  ],
+  [
+   "De ce baschetul are reguli de fault?",
+   "ca să nu ne lovim și să jucăm corect",
+   [
+    "ca să piardă mereu echipa mai mică",
+    "nu are",
+    "ca să fie mai multe pauze"
+   ]
+  ],
+  [
+   "Ce simte un adversar împins?",
+   "îl poate durea și poate cădea",
+   [
+    "se simte mai bine și aleargă mai repede",
+    "nimic",
+    "se bucură"
+   ]
+  ],
+  [
+   "Ce facem dacă un adversar cade după un contact?",
+   "ne oprim și îl ajutăm să se ridice",
+   [
+    "râdem de el și plecăm cu mingea",
+    "fugim",
+    "îl lăsăm"
+   ]
+  ],
+  [
+   "Fair-play înseamnă să recunoaștem greșeala.",
+   "adevărat",
+   [
+    "fals"
+   ]
+  ],
+  [
+   "Ce semn e diferit de fault: pumnul ridicat sau pumnii rotiți?",
+   "pumnii rotiți: pași",
+   [
+    "pumnul ridicat: pași, nu fault",
+    "sunt la fel",
+    "niciunul"
+   ]
+  ],
+  [
+   "Apărăm cu mâinile, ținând atacantul.",
+   "fals",
+   [
+    "adevărat"
+   ]
+  ],
+  [
+   "Ce face echipa a cărei jucătoare a fost descalificată?",
+   "aduce o rezervă în teren",
+   [
+    "joacă mai departe cu patru, obligatoriu",
+    "pierde meciul",
+    "pleacă"
+   ]
+  ],
+  [
+   "Faultul îl face doar jucătorul cu mingea.",
+   "fals",
+   [
+    "adevărat"
+   ]
+  ]
+ ],
+ "normal": [
+  [
+   "Care e diferența dintre o abatere și o greșeală personală?",
+   "abaterea e fără contact, greșeala personală e cu contact interzis",
+   [
+    "abaterea e cu contact, greșeala personală e fără",
+    "sunt același lucru, doar că arbitrul le fluieră în feluri diferite",
+    "nu există diferență"
+   ]
+  ],
+  [
+   "De ce faultul se mai numește „greșeală personală”?",
+   "se scrie la numărul jucătorului și se numără pentru el",
+   [
+    "pentru că e secretă",
+    "pentru că e o greșeală a arbitrului",
+    "pentru că o face numai căpitanul echipei, în numele tuturor colegilor"
+   ]
+  ],
+  [
+   "Ce face arbitrul cu degetele după semnul de fault?",
+   "arată numărul de pe maioul jucătorului care a greșit",
+   [
+    "arată câte minute mai sunt din perioadă",
+    "arată scorul",
+    "nu face nimic"
+   ]
+  ],
+  [
+   "De ce trebuie ca fiecare jucător să aibă număr pe maiou?",
+   "ca faulturile să fie scrise la persoana potrivită",
+   [
+    "nu trebuie",
+    "pentru că așa e mai frumos de privit din tribună, la fiecare meci",
+    "ca să știm vârsta"
+   ]
+  ],
+  [
+   "Un apărător îl împinge pe atacant care driblează departe de coș. Ce urmează?",
+   "echipa atacantului repune mingea de pe margine",
+   [
+    "nimic",
+    "atacantul primește trei aruncări libere, chiar dacă era departe de coș",
+    "apărătorul primește mingea"
+   ]
+  ],
+  [
+   "Un apărător lovește brațul atacantului în timpul aruncării, iar mingea nu intră. Ce urmează?",
+   "atacantul primește aruncări libere",
+   [
+    "mingea trece la apărare, de pe margine",
+    "se dă coș",
+    "nimic"
+   ]
+  ],
+  [
+   "Un apărător lovește brațul atacantului în timpul aruncării, dar mingea intră. Ce urmează?",
+   "coșul se acordă și atacantul mai primește o aruncare liberă",
+   [
+    "nimic",
+    "se reia aruncarea",
+    "coșul nu se acordă, pentru că a fost fault, și se reia toată faza"
+   ]
+  ],
+  [
+   "De ce aruncarea liberă se execută fără apărare?",
+   "e o recompensă pentru echipa faultată",
+   [
+    "pentru că apărătorii sunt obosiți după fault",
+    "nu e așa",
+    "ca să se odihnească"
+   ]
+  ],
+  [
+   "Ce face atacantul care driblează și împinge cu umărul un apărător care stă corect?",
+   "face fault de atac",
+   [
+    "face o depășire corectă, cu forță",
+    "face pași",
+    "nimic"
+   ]
+  ],
+  [
+   "Ce urmare are un fault de atac?",
+   "mingea trece la echipa apărătorului",
+   [
+    "nimic",
+    "se dă coș",
+    "atacantul primește aruncări libere, pentru că a fost oprit din drum"
+   ]
+  ],
+  [
+   "Când e corectă poziția apărătorului în fața atacantului?",
+   "când a ajuns acolo înainte, stând pe loc, cu fața la el",
+   [
+    "când îl ține",
+    "când sare în ultimul moment în fața lui, din lateral, fără să se uite",
+    "când îl împinge"
+   ]
+  ],
+  [
+   "De ce nu avem voie să ne punem brusc în calea unui atacant deja în mișcare?",
+   "nu mai are timp să se oprească și se poate lovi",
+   [
+    "e voie",
+    "pentru că atunci câștigă atacantul mereu și apărarea nu mai are rost",
+    "ca să-l păcălim"
+   ]
+  ],
+  [
+   "Ce face un apărător ca să nu facă fault când atacantul driblează repede?",
+   "se mută din timp, cu pași adăugați, înaintea lui",
+   [
+    "îl împinge",
+    "îl ține de braț ca să-l încetinească, apoi îi ia mingea cu cealaltă mână",
+    "se oprește"
+   ]
+  ],
+  [
+   "Ce face apărătorul cu brațele când atacantul aruncă?",
+   "le ridică drept în sus, fără contact",
+   [
+    "le întinde în față, peste brațele atacantului",
+    "le pune pe atacant",
+    "le ascunde"
+   ]
+  ],
+  [
+   "Ce greșeală face un apărător care sare în față, peste atacantul care aruncă?",
+   "poate face fault, lovindu-l în aer",
+   [
+    "blochează perfect, fără nicio problemă",
+    "nicio greșeală",
+    "primește mingea"
+   ]
+  ],
+  [
+   "Ce înseamnă „contact interzis”?",
+   "o atingere care împinge, ține, lovește sau blochează ilegal",
+   [
+    "o pasă",
+    "orice atingere a mingii, chiar și corectă, făcută cu o singură mână",
+    "o privire"
+   ]
+  ],
+  [
+   "Toate contactele din baschet sunt faulturi?",
+   "nu, atingerile mici, fără avantaj, pot fi lăsate de arbitru",
+   [
+    "da, orice atingere, oricât de mică, e fault",
+    "doar cele cu mingea",
+    "doar cele ale arbitrului"
+   ]
+  ],
+  [
+   "Ce face un jucător care are deja 4 greșeli personale?",
+   "joacă foarte atent, ca să nu fie descalificat",
+   [
+    "se ceartă",
+    "iese singur",
+    "joacă mai dur, pentru că oricum mai are una până la descalificare"
+   ]
+  ],
+  [
+   "De ce antrenorul poate schimba un jucător cu 4 greșeli personale?",
+   "ca să nu fie descalificat și să poată reveni mai târziu",
+   [
+    "nu poate",
+    "pentru că regulamentul îl obligă să iasă imediat, după a patra greșeală",
+    "ca să-l pedepsească"
+   ]
+  ],
+  [
+   "Ce face echipa când un jucător e descalificat?",
+   "îl înlocuiește cu o rezervă și continuă",
+   [
+    "se ceartă",
+    "pierde meciul pe loc",
+    "joacă în patru tot restul meciului, fără să mai aducă pe nimeni"
+   ]
+  ],
+  [
+   "Unde merge jucătorul descalificat?",
+   "la banca echipei, fără să mai intre în acel meci",
+   [
+    "în echipa adversă, ca să joace pentru ea",
+    "la masa oficială, ca scorer",
+    "acasă imediat"
+   ]
+  ],
+  [
+   "Ce greșeală face un apărător care încearcă să scoată mingea din dribling lovind mâna?",
+   "face fault",
+   [
+    "ia corect mingea și pornește în atac",
+    "face pași",
+    "nimic"
+   ]
+  ],
+  [
+   "De ce smulgerea mingii trebuie făcută fără lovirea brațelor?",
+   "lovirea brațelor e fault",
+   [
+    "pentru că brațele adversarului sunt prea departe",
+    "e voie",
+    "nu contează"
+   ]
+  ],
+  [
+   "Ce face un jucător faultat care se simte bine?",
+   "continuă jocul, liniștit",
+   [
+    "se răzbună la următoarea fază, cu un alt fault",
+    "iese",
+    "se ceartă"
+   ]
+  ],
+  [
+   "Ce face un jucător faultat care simte durere?",
+   "spune arbitrului și profesorului",
+   [
+    "se răzbună",
+    "continuă și ascunde durerea, ca să nu-și supere colegii de echipă",
+    "pleacă fără să spună"
+   ]
+  ],
+  [
+   "Ce face jucătorul care a faultat, ca semn de fair-play?",
+   "ridică mâna și întreabă adversarul dacă e bine",
+   [
+    "se plânge că nu a făcut nimic",
+    "se ascunde după colegi",
+    "pleacă"
+   ]
+  ],
+  [
+   "De ce arbitrul notează faulturile?",
+   "ca să știe când un jucător ajunge la cinci",
+   [
+    "nu notează",
+    "ca să-i pedepsească pe toți copiii la sfârșitul anului școlar",
+    "ca să-i spună părinților"
+   ]
+  ],
+  [
+   "Ce face scorerul când un jucător ajunge la cinci greșeli personale?",
+   "anunță arbitrul",
+   [
+    "îi șterge greșelile, ca să mai joace",
+    "nu face nimic",
+    "îi dă puncte"
+   ]
+  ],
+  [
+   "Ce greșeală face un apărător care ține atacantul ca să nu primească pasa?",
+   "face fault",
+   [
+    "apără corect, pentru că atacantul nu are mingea",
+    "nicio greșeală",
+    "interceptează"
+   ]
+  ],
+  [
+   "Poate fi fault și un contact fără minge?",
+   "da, dacă e împins sau ținut un jucător, chiar fără minge",
+   [
+    "nu, faultul e doar asupra celui cu mingea",
+    "doar la pauză",
+    "niciodată"
+   ]
+  ],
+  [
+   "De ce un fault la aruncare dă aruncări libere, iar altul doar repunere?",
+   "la aruncare, faultul i-a luat șansa de a înscrie",
+   [
+    "nu e așa",
+    "pentru că aruncarea e mai grea decât driblingul și merită un premiu",
+    "arbitrul alege la întâmplare"
+   ]
+  ],
+  [
+   "Ce face un jucător înainte de aruncarea liberă primită?",
+   "se liniștește la linie și privește inelul",
+   [
+    "se ceartă cu cel care l-a faultat",
+    "aleargă",
+    "pleacă"
+   ]
+  ],
+  [
+   "Ce fac ceilalți jucători în timpul aruncării libere?",
+   "stau la locurile lor și nu-l deranjează pe aruncător",
+   [
+    "pleacă",
+    "intră în fața lui",
+    "strigă la aruncător ca să rateze, pentru că așa e regula aruncării"
+   ]
+  ],
+  [
+   "Echipa A primește două aruncări libere și le reușește pe amândouă. Câte puncte câștigă?",
+   "2",
+   [
+    "1",
+    "4",
+    "3"
+   ]
+  ],
+  [
+   "Echipa A primește două aruncări libere și reușește una. Câte puncte câștigă?",
+   "1",
+   [
+    "2",
+    "0",
+    "3"
+   ]
+  ],
+  [
+   "Ce înseamnă „a juca dur”?",
+   "a face contacte puternice, deseori faulturi",
+   [
+    "a juca vesel",
+    "a juca atent și cu respect, fără să atingem deloc adversarul",
+    "a juca rapid"
+   ]
+  ],
+  [
+   "De ce jocul dur nu e potrivit la minibaschet?",
+   "ne putem lovi și nu respectă fair-play-ul",
+   [
+    "pentru că jocul dur e prea lent",
+    "e potrivit",
+    "ca să câștigăm"
+   ]
+  ],
+  [
+   "Ce face un jucător care vede că un coechipier face multe faulturi?",
+   "îl calmează și îi amintește să apere cu picioarele",
+   [
+    "râde",
+    "nimic",
+    "îl încurajează să facă și mai multe, ca să-i sperie pe adversari"
+   ]
+  ],
+  [
+   "Ce semn face arbitrul ca să arate cine primește mingea după fault?",
+   "arată cu brațul direcția de atac a echipei",
+   [
+    "arată tribuna",
+    "arată banca",
+    "nimic"
+   ]
+  ],
+  [
+   "Ce greșeală face cine se aruncă pe jos ca să pară faultat?",
+   "înșală arbitrul; nu e fair-play",
+   [
+    "e regula",
+    "nicio greșeală",
+    "joacă inteligent și corect, pentru că arbitrul poate să nu vadă"
+   ]
+  ],
+  [
+   "Ce greșeală face un apărător care întinde brațele lateral și blochează atacantul cu ele?",
+   "face fault",
+   [
+    "apără corect și sigur",
+    "nicio greșeală",
+    "interceptează"
+   ]
+  ],
+  [
+   "Ce înseamnă „cilindrul” jucătorului, explicat simplu?",
+   "spațiul de deasupra lui, în care are dreptul să stea",
+   [
+    "o minge mică ținută în mână",
+    "un fel de pălărie",
+    "linia de margine"
+   ]
+  ],
+  [
+   "Ce face apărătorul care stă corect și primește un contact de la atacant?",
+   "rămâne pe loc; arbitrul poate fluiera fault de atac",
+   [
+    "se aruncă înapoi ca să pară lovit",
+    "îl împinge înapoi",
+    "pleacă"
+   ]
+  ],
+  [
+   "Ce urmare are pentru echipă un jucător descalificat?",
+   "pierde un jucător, care nu mai poate reveni",
+   [
+    "câștigă",
+    "primește puncte",
+    "nu are nicio urmare, pentru că rezervele sunt la fel de bune oricum"
+   ]
+  ],
+  [
+   "De ce trebuie să ne controlăm corpul când alergăm sub coș?",
+   "ca să nu ne ciocnim de adversari și să nu facem fault",
+   [
+    "ca să putem împinge mai bine",
+    "nu trebuie",
+    "ca să cădem"
+   ]
+  ],
+  [
+   "Ce face un jucător după ce a făcut a cincea greșeală personală?",
+   "iese calm și își încurajează echipa de pe bancă",
+   [
+    "refuză să iasă",
+    "se ceartă cu arbitrul",
+    "se supără și pleacă din sală, fără să mai salute pe nimeni"
+   ]
+  ],
+  [
+   "De ce scorerul scrie faulturile chiar dacă meciul e prietenesc?",
+   "ca regulile să fie aplicate la fel pentru toți",
+   [
+    "ca să-i certe părinții pe copii",
+    "nu le scrie",
+    "ca să piardă timpul"
+   ]
+  ],
+  [
+   "Ce face arbitrul dacă nu e sigur că a fost fault?",
+   "decide după cum a văzut; jocul continuă",
+   [
+    "dă coș",
+    "întreabă publicul",
+    "oprește meciul și pleacă la masa oficială să se gândească"
+   ]
+  ],
+  [
+   "Ce face un copil care a primit un fault nedrept, după părerea lui?",
+   "respectă decizia și joacă mai departe",
+   [
+    "se ceartă cu arbitrul până schimbă decizia",
+    "pleacă",
+    "împinge"
+   ]
+  ],
+  [
+   "Ce face o echipă care face puține faulturi?",
+   "apără bine și păstrează toți jucătorii în teren",
+   [
+    "nu există",
+    "pierde mereu, pentru că e prea blândă cu adversarii și nu-i sperie",
+    "se plictisește"
+   ]
+  ]
+ ],
+ "greu": [
+  [
+   "De ce baschetul este numit un joc „fără contact”, deși jucătorii se ating uneori?",
+   "contactul care împinge, ține sau lovește e interzis",
+   [
+    "pentru că jucătorii nu se ating niciodată, nici din greșeală",
+    "nu e numit așa",
+    "pentru că se joacă singur"
+   ]
+  ],
+  [
+   "Un apărător stă corect, pe loc, iar atacantul îl împinge cu umărul. Cine a făcut fault?",
+   "atacantul",
+   [
+    "apărătorul, pentru că stătea în cale",
+    "nimeni",
+    "arbitrul"
+   ]
+  ],
+  [
+   "Un apărător sare în fața unui atacant care era deja în aer, la aruncare. Cine a făcut fault?",
+   "apărătorul",
+   [
+    "atacantul, pentru că a sărit primul",
+    "nimeni",
+    "arbitrul"
+   ]
+  ],
+  [
+   "Un atacant e faultat la aruncare, mingea intră. Câte aruncări libere primește?",
+   "una",
+   [
+    "două, ca la o aruncare ratată",
+    "trei",
+    "niciuna"
+   ]
+  ],
+  [
+   "Un atacant e faultat la aruncare și ratează. Ce primește?",
+   "aruncări libere",
+   [
+    "nimic, pentru că a ratat",
+    "o minge de arbitru",
+    "o repunere de sub coș"
+   ]
+  ],
+  [
+   "Echipa B primește două aruncări libere și le ratează. Câte puncte câștigă?",
+   "0",
+   [
+    "2",
+    "1",
+    "4"
+   ]
+  ],
+  [
+   "Un jucător are 2 greșeli personale în prima perioadă și 3 în a doua. Ce se întâmplă?",
+   "e descalificat, pentru că are 5",
+   [
+    "poate juca mai departe, pentru că sunt în perioade diferite",
+    "primește puncte",
+    "nimic"
+   ]
+  ],
+  [
+   "Un jucător are 4 greșeli personale cu un minut înainte de final. Ce ar fi înțelept?",
+   "să apere foarte atent, fără contact",
+   [
+    "să facă repede încă un fault, ca să oprească jocul",
+    "să iasă din teren fără schimbare",
+    "să se ceartă"
+   ]
+  ],
+  [
+   "De ce descalificarea la 5 greșeli personale e o regulă bună pentru copii?",
+   "îi învață să apere corect și protejează adversarii",
+   [
+    "nu e bună",
+    "pentru că pedepsește jucătorii care înscriu mult și aleargă repede",
+    "pentru că scurtează meciul"
+   ]
+  ],
+  [
+   "De ce un apărător bun face puține faulturi?",
+   "se mută din timp cu picioarele și atinge doar mingea",
+   [
+    "nu e adevărat",
+    "pentru că nu apără deloc și stă departe de atacanți, la coș",
+    "pentru că arbitrul îl iubește"
+   ]
+  ],
+  [
+   "Care e consecința directă a unui fault asupra jucătorului care l-a făcut?",
+   "i se scrie o greșeală personală în foaia de joc",
+   [
+    "primește două puncte pentru echipă",
+    "nimic",
+    "iese imediat din joc"
+   ]
+  ],
+  [
+   "Care e consecința unui fault asupra echipei care l-a făcut?",
+   "adversarii primesc mingea sau aruncări libere",
+   [
+    "nimic",
+    "echipa primește o aruncare liberă, ca să-și repare greșeala făcută",
+    "câștigă meciul"
+   ]
+  ],
+  [
+   "Un apărător ține tricoul atacantului care nu are mingea, ca să nu se demarce. E fault?",
+   "da, ținutul e fault și fără minge",
+   [
+    "nu, pentru că atacantul nu are mingea",
+    "nu, e marcaj corect",
+    "doar dacă vede publicul"
+   ]
+  ],
+  [
+   "De ce atingerea mingii, chiar din mâna atacantului, poate să nu fie fault?",
+   "dacă atingem doar mingea, fără să lovim mâna, e corect",
+   [
+    "nu contează",
+    "e mereu fault",
+    "pentru că mingea e a apărătorului mereu, oricum ar lua-o din mână"
+   ]
+  ],
+  [
+   "Ce greșeală face un jucător care, după un fault primit, se răzbună?",
+   "face și el fault și nu respectă fair-play-ul",
+   [
+    "nicio greșeală",
+    "își apără corect echipa și onoarea, ca să nu mai fie faultat",
+    "primește puncte"
+   ]
+  ],
+  [
+   "Cum ajută numărul de pe maiou la regula celor cinci greșeli?",
+   "scorerul numără faulturile fiecărui număr",
+   [
+    "pentru că numărul arată câte faulturi poate face",
+    "nu ajută",
+    "numărul se schimbă la fiecare fault"
+   ]
+  ],
+  [
+   "Ce înseamnă că faultul e „recunoscut” prin ridicarea mâinii?",
+   "jucătorul arată cinstit că a greșit",
+   [
+    "jucătorul cere o pauză de la arbitru",
+    "jucătorul cere mingea",
+    "jucătorul salută publicul"
+   ]
+  ],
+  [
+   "De ce, la minibaschet, profesorul explică faulturile înainte de întrecere?",
+   "ca toți să știe ce e interzis și să nu se lovească",
+   [
+    "nu le explică",
+    "ca să poată face faulturi fără să fie prinși de arbitru în meci",
+    "ca să piardă timp"
+   ]
+  ],
+  [
+   "Un copil spune: „Am luat mingea, deci nu a fost fault, chiar dacă l-am lovit peste mână.” Ce îi răspunzi?",
+   "lovirea mâinii e fault, chiar dacă ai luat mingea",
+   [
+    "are dreptate, mingea contează mai mult",
+    "e pași",
+    "nu contează"
+   ]
+  ],
+  [
+   "Ce face un apărător ca să nu-l lovească pe atacant când acesta aruncă din dribling?",
+   "sare drept în sus, cu brațul vertical, lângă el",
+   [
+    "sare în el, cu umărul, ca să-l oprească din aer",
+    "îl ține de tricou",
+    "stă sub el"
+   ]
+  ],
+  [
+   "De ce e periculos să stai sub un atacant care sare la coș?",
+   "aterizează peste tine și vă puteți lovi amândoi",
+   [
+    "nu e periculos",
+    "pentru că atacantul înscrie mai ușor când are pe cineva dedesubt",
+    "e regulamentar"
+   ]
+  ],
+  [
+   "Ce face arbitrul dacă vede un contact puternic, făcut intenționat, fără să joace mingea?",
+   "fluieră fault și poate da o sancțiune mai mare",
+   [
+    "îl lasă, pentru că e un joc de copii",
+    "dă coș",
+    "nimic"
+   ]
+  ],
+  [
+   "Cum se poate pierde un meci din cauza faulturilor?",
+   "adversarul înscrie aruncări libere și rămânem fără jucători buni",
+   [
+    "prin pauze",
+    "nu se poate",
+    "faulturile nu au nicio legătură cu scorul de la sfârșitul meciului"
+   ]
+  ],
+  [
+   "Ce face antrenorul cu un jucător care a primit trei faulturi repede?",
+   "îl poate scoate puțin, ca să se calmeze",
+   [
+    "îl trimite acasă",
+    "îl ceartă în fața tuturor",
+    "îl lasă să facă și mai multe, ca să învețe singur din greșeli"
+   ]
+  ],
+  [
+   "Ce greșeală face un atacant care își balansează coatele când pivotează lângă un apărător?",
+   "poate face fault, lovindu-l cu cotul",
+   [
+    "protejează corect mingea, fără nicio problemă",
+    "nicio greșeală",
+    "face pași"
+   ]
+  ],
+  [
+   "Ce face scorerul dacă nu a văzut numărul arătat de arbitru?",
+   "îl întreabă pe arbitru, ca să noteze corect",
+   [
+    "scrie un număr la întâmplare",
+    "nu scrie nimic",
+    "întreabă publicul"
+   ]
+  ],
+  [
+   "De ce faultul de atac e și el o greșeală personală?",
+   "e tot un contact interzis, scris pe numele atacantului",
+   [
+    "pentru că atacanții nu pot face greșeli",
+    "nu e",
+    "se scrie la apărător"
+   ]
+  ],
+  [
+   "Ce face un apărător ca să-și apere poziția corect?",
+   "ajunge primul, stă pe loc, cu brațele sus sau lângă corp",
+   [
+    "sare în fața atacantului în ultima secundă",
+    "îl împinge",
+    "îl ține"
+   ]
+  ],
+  [
+   "Echipa A are 18 puncte și primește două aruncări libere. Le reușește pe amândouă. Câte puncte are?",
+   "20",
+   [
+    "19",
+    "18",
+    "22"
+   ]
+  ],
+  [
+   "Echipa B are 15 puncte; jucătorul ei e faultat la aruncare, coșul intră, iar aruncarea liberă e reușită. Câte puncte are B?",
+   "18",
+   [
+    "17",
+    "16",
+    "19"
+   ]
+  ],
+  [
+   "Ce face un copil care face mereu faulturi din grabă?",
+   "învață să se miște din timp și să aștepte momentul",
+   [
+    "se ceartă",
+    "nu se schimbă",
+    "se grăbește și mai tare, ca să ajungă primul la fiecare minge"
+   ]
+  ],
+  [
+   "De ce contactul cu adversarul nu e o „tehnică” la minibaschet?",
+   "regulamentul îl interzice și ne putem lovi",
+   [
+    "pentru că tehnica se învață doar la adulți",
+    "e o tehnică",
+    "nu contează"
+   ]
+  ],
+  [
+   "Ce face un jucător care cade după un contact?",
+   "se ridică și spune dacă îl doare ceva",
+   [
+    "rămâne pe jos ca să pară grav",
+    "rămâne pe jos cât mai mult, ca să pară grav și să primească fault",
+    "se răzbună"
+   ]
+  ],
+  [
+   "Cum se leagă greșeala personală de fair-play?",
+   "respectăm corpul adversarului și deciziile arbitrului",
+   [
+    "facem fault doar când arbitrul nu vede",
+    "nu se leagă",
+    "ne lăudăm cu faulturile"
+   ]
+  ],
+  [
+   "Ce face echipa când are mai mulți jucători cu multe faulturi?",
+   "joacă mai atent în apărare și face schimbări",
+   [
+    "pleacă",
+    "se oprește",
+    "joacă și mai dur ca să sperie adversarii până la sfârșitul meciului"
+   ]
+  ],
+  [
+   "Ce greșeală face un apărător care, la recuperare, împinge din spate un atacant?",
+   "face fault",
+   [
+    "recuperează corect, pentru că a sărit primul",
+    "nicio greșeală",
+    "e pași"
+   ]
+  ],
+  [
+   "Ce face un atacant la recuperare ca să nu facă fault?",
+   "sare drept, fără să împingă adversarul din față",
+   [
+    "împinge cu mâinile adversarul ca să ajungă la minge",
+    "trage de tricou",
+    "nu sare"
+   ]
+  ],
+  [
+   "Ce face un jucător descalificat pentru fair-play?",
+   "dă mâna cu arbitrul sau îl salută și iese liniștit",
+   [
+    "trântește ușa vestiarului",
+    "se ceartă",
+    "refuză să iasă"
+   ]
+  ],
+  [
+   "De ce jucătorul descalificat nu mai poate reveni în meci?",
+   "așa spune regulamentul pentru 5 greșeli personale",
+   [
+    "poate reveni",
+    "pentru că e obosit și trebuie să se odihnească până la meciul următor",
+    "ca să plece acasă"
+   ]
+  ],
+  [
+   "Ce înseamnă „sancțiune” după un fault?",
+   "ce primește echipa adversă: repunere sau aruncări libere",
+   [
+    "premiul pe care îl primește echipa care faultează",
+    "o pauză",
+    "un coș"
+   ]
+  ],
+  [
+   "Ce poate face un arbitru dacă jocul devine prea dur?",
+   "oprește jocul și le amintește tuturor regulile",
+   [
+    "pleacă",
+    "îl lasă să continue, pentru că e distractiv și publicul se bucură",
+    "dă puncte"
+   ]
+  ],
+  [
+   "Un jucător e faultat, dar echipa lui are un atac foarte bun. Ce poate face arbitrul?",
+   "uneori lasă jocul să continue, dacă faultul nu a oprit acțiunea",
+   [
+    "oprește mereu jocul, chiar dacă dezavantajează echipa faultată",
+    "dă coș",
+    "nimic"
+   ]
+  ],
+  [
+   "Ce lecție de comportament învățăm din regula greșelii personale?",
+   "ne controlăm corpul și ne respectăm adversarii",
+   [
+    "putem face orice dacă arbitrul nu vede",
+    "nu învățăm nimic",
+    "trebuie să fim duri"
+   ]
+  ],
+  [
+   "Ce face un jucător cu trei faulturi când atacantul vine spre el?",
+   "apără cu picioarele, păstrând distanța",
+   [
+    "îl ține de tricou din spate",
+    "îl împinge",
+    "se îndepărtează complet"
+   ]
+  ],
+  [
+   "De ce nu ne aruncăm pe jos ca să păcălim arbitrul?",
+   "înșelăm arbitrul și jocul nu mai e cinstit",
+   [
+    "pentru că podeaua e rece",
+    "e voie",
+    "ca să primim fault"
+   ]
+  ],
+  [
+   "Cine decide dacă un contact e fault?",
+   "arbitrul",
+   [
+    "jucătorul care a fost atins",
+    "publicul",
+    "antrenorul"
+   ]
+  ],
+  [
+   "Ce face un apărător care a fost depășit, ca să nu facă fault din spate?",
+   "aleargă să revină în fața atacantului, fără să-l atingă",
+   [
+    "îl ține de tricou din spate ca să-l oprească",
+    "îl împinge",
+    "se aruncă pe el"
+   ]
+  ],
+  [
+   "Ce face un jucător dacă un adversar îl provoacă după un fault?",
+   "rămâne calm și spune profesorului sau arbitrului",
+   [
+    "răspunde cu un alt fault",
+    "se ceartă",
+    "pleacă"
+   ]
+  ],
+  [
+   "Ce face un apărător când atacantul pivotează cu mingea în fața lui?",
+   "stă aproape, cu brațele sus, fără să-l atingă",
+   [
+    "îl apucă de brațe ca să nu se poată întoarce",
+    "îl împinge",
+    "pleacă"
+   ]
+  ],
+  [
+   "Câte greșeli personale mai poate face un jucător care are deja 4, fără să fie descalificat?",
+   "niciuna",
+   [
+    "două",
+    "patru",
+    "cinci"
+   ]
+  ]
+ ]
+}

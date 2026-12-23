@@ -223,6 +223,7 @@ export function fieldEl(f) {
       step: f.step,
       autocomplete: f.autocomplete || 'off',
       disabled: f.disabled,
+      list: f.list,
     });
   }
   return h('label', { class: 'field' }, h('span', {}, f.label), f.type === 'password' ? cuOchi(input) : input, f.hint ? h('small', { class: 'muted' }, f.hint) : null);

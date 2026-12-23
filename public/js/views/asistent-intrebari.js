@@ -22,6 +22,6 @@ export async function asistentIntrebariPagina() {
       { label: 'Când', render: (q) => h('span', { class: 'small' }, new Date(q.creata_la.replace(' ', 'T') + 'Z').toLocaleString('ro-RO', { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' })) },
       { label: 'Cine', render: (q) => h('div', { class: 'small' }, PUBLIC[q.public] || q.public, q.cine ? h('div', { class: 'muted' }, q.cine) : null) },
       { label: 'Întrebarea', render: (q) => h('b', {}, q.intrebare) },
-      { label: 'Răspunsul lui Kooli', render: (q) => h('details', {}, h('summary', { class: 'small' }, `${q.sursa === 'ai' ? '✨ AI' : '📘 ghid'}${q.util === 1 ? ' · 👍' : q.util === -1 ? ' · 👎' : ''}`), h('div', { class: 'small', style: { whiteSpace: 'pre-wrap', maxWidth: '520px' } }, q.raspuns || '')) },
+      { label: 'Răspunsul lui Kooli', render: (q) => q.sursa === 'manual' ? h('span', { class: 'small muted' }, '🔎 căutare în manual, fără rezultat: lipsește un articol') : h('details', {}, h('summary', { class: 'small' }, `${q.sursa === 'ai' ? '✨ AI' : '📘 ghid'}${q.util === 1 ? ' · 👍' : q.util === -1 ? ' · 👎' : ''}`), h('div', { class: 'small', style: { whiteSpace: 'pre-wrap', maxWidth: '520px' } }, q.raspuns || '')) },
     ], d.intrebari, { empty: 'Nicio întrebare încă.' })));
 }

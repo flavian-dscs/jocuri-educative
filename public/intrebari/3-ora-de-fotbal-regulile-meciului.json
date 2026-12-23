@@ -1,0 +1,1385 @@
+{
+ "id": "3-ora-de-fotbal-regulile-meciului",
+ "titlu": "Meciul de fotbal 6×6: durata, înlocuirile, echipamentul, arbitrul și repunerea mingii în joc",
+ "clasa": 3,
+ "materie": "ora-de-fotbal",
+ "usor": [
+  [
+   "Câți jucători are o echipă la meciul 6×6?",
+   "6",
+   [
+    "11, ca la meciurile mari de la televizor",
+    "3",
+    "20"
+   ]
+  ],
+  [
+   "Câți jucători de câmp are o echipă la 6×6?",
+   "5",
+   [
+    "10, plus doi portari, unul în fiecare colț",
+    "2",
+    "8"
+   ]
+  ],
+  [
+   "Câți portari are o echipă pe teren?",
+   "unul",
+   [
+    "doi, câte unul pentru fiecare repriză, deodată",
+    "niciunul",
+    "trei"
+   ]
+  ],
+  [
+   "Câte reprize are meciul?",
+   "două",
+   [
+    "patru, ca la baschet, cu pauze lungi",
+    "una",
+    "zece"
+   ]
+  ],
+  [
+   "Cât durează o repriză la meciul 6×6?",
+   "15 minute",
+   [
+    "45 de minute, ca la echipele de seniori",
+    "2 minute",
+    "o oră"
+   ]
+  ],
+  [
+   "Ce este între cele două reprize?",
+   "o pauză",
+   [
+    "o lovitură de la colț pentru fiecare echipă",
+    "un alt meci",
+    "nimic"
+   ]
+  ],
+  [
+   "Ce fac echipele după pauză?",
+   "schimbă porțile",
+   [
+    "schimbă tricourile între ele, ca să fie egalitate",
+    "pleacă acasă",
+    "schimbă mingea"
+   ]
+  ],
+  [
+   "Cum sunt înlocuirile la 6×6?",
+   "nelimitate",
+   [
+    "interzise de la începutul până la sfârșitul meciului",
+    "doar una pe meci",
+    "doar la pauză, una singură"
+   ]
+  ],
+  [
+   "Un jucător înlocuit poate reveni pe teren?",
+   "da",
+   [
+    "nu"
+   ]
+  ],
+  [
+   "Ce culoare au tricourile jucătorilor unei echipe?",
+   "aceeași culoare",
+   [
+    "fiecare jucător altă culoare, cum vrea el",
+    "negru, obligatoriu",
+    "nu contează"
+   ]
+  ],
+  [
+   "Portarul poartă tricou de...",
+   "altă culoare",
+   [
+    "aceeași culoare cu toți colegii lui de echipă",
+    "culoarea arbitrului",
+    "culoarea mingii"
+   ]
+  ],
+  [
+   "Ce purtăm sub ciorapi?",
+   "jambiere",
+   [
+    "ceasuri și brățări, ca să nu se piardă",
+    "bomboane",
+    "nimic"
+   ]
+  ],
+  [
+   "Jucăm cu inele sau cercei?",
+   "nu",
+   [
+    "da"
+   ]
+  ],
+  [
+   "Cine conduce meciul?",
+   "arbitrul",
+   [
+    "căpitanul echipei care a câștigat ultimul meci",
+    "spectatorii",
+    "portarul"
+   ]
+  ],
+  [
+   "Cu ce începe, oprește și reia arbitrul jocul?",
+   "cu fluierul",
+   [
+    "cu o tobă mare, pe care o bate la fiecare fază",
+    "cu un clopoțel",
+    "cu mâna"
+   ]
+  ],
+  [
+   "Ce facem cu decizia arbitrului?",
+   "o respectăm",
+   [
+    "ne certăm cu el până o schimbă",
+    "o ignorăm",
+    "plecăm"
+   ]
+  ],
+  [
+   "De unde se dă lovitura de începere?",
+   "de la centrul terenului",
+   [
+    "din colțul terenului, lângă steguleț",
+    "din poartă",
+    "din tribună"
+   ]
+  ],
+  [
+   "Când se dă lovitura de începere?",
+   "la început și după fiecare gol",
+   [
+    "doar la final, după ce s-a terminat meciul",
+    "la fiecare fault",
+    "la fiecare aruncare"
+   ]
+  ],
+  [
+   "După un gol, cine dă lovitura de începere?",
+   "echipa care a primit golul",
+   [
+    "echipa care a marcat golul, ca premiu",
+    "arbitrul",
+    "portarul"
+   ]
+  ],
+  [
+   "Unde stă fiecare echipă la lovitura de începere?",
+   "în jumătatea ei de teren",
+   [
+    "amestecată cu adversarii, în jumătatea lor",
+    "în afara terenului",
+    "pe bancă"
+   ]
+  ],
+  [
+   "Când iese mingea din teren?",
+   "când a trecut cu totul peste linie",
+   [
+    "când a atins doar puțin linia, cu o parte mică",
+    "când sare sus",
+    "când o atinge arbitrul"
+   ]
+  ],
+  [
+   "Mingea iese pe linia laterală. Ce urmează?",
+   "aruncarea de la margine",
+   [
+    "lovitura de la colț pentru echipa care atacă",
+    "lovitura de începere",
+    "mingea de arbitru"
+   ]
+  ],
+  [
+   "Cu câte mâini se face aruncarea de la margine?",
+   "cu ambele",
+   [
+    "cu una singură, de la șold",
+    "cu niciuna",
+    "cu un deget"
+   ]
+  ],
+  [
+   "De unde pleacă mingea la aruncarea de la margine?",
+   "din spatele capului, pe deasupra lui",
+   [
+    "de jos, de lângă genunchi, ca la popice",
+    "de pe umăr",
+    "de la piept, împinsă"
+   ]
+  ],
+  [
+   "Unde stau picioarele la aruncarea de la margine?",
+   "pe sol",
+   [
+    "în aer, sărind cât mai sus",
+    "pe minge",
+    "pe bancă"
+   ]
+  ],
+  [
+   "Cine execută aruncarea de la margine?",
+   "echipa care nu a atins ultima mingea",
+   [
+    "echipa care a atins ultima mingea înainte să iasă",
+    "arbitrul",
+    "portarul"
+   ]
+  ],
+  [
+   "Mingea iese pe linia porții, atinsă ultima de un apărător. Ce urmează?",
+   "lovitura de la colț",
+   [
+    "aruncarea de la margine pentru echipa care apără",
+    "lovitura de începere",
+    "nimic"
+   ]
+  ],
+  [
+   "De unde se execută lovitura de la colț?",
+   "din colțul terenului",
+   [
+    "de la centrul terenului, ca lovitura de începere",
+    "din poartă",
+    "din tribună"
+   ]
+  ],
+  [
+   "Ce este mingea de arbitru?",
+   "arbitrul lasă mingea să cadă",
+   [
+    "arbitrul șutează mingea spre una dintre porți",
+    "arbitrul ia mingea acasă",
+    "arbitrul ascunde mingea"
+   ]
+  ],
+  [
+   "Când se dă mingea de arbitru?",
+   "când jocul a fost oprit fără fault",
+   [
+    "după fiecare gol marcat, de la centru",
+    "la fiecare ieșire pe margine",
+    "niciodată"
+   ]
+  ],
+  [
+   "Există ofsaid la meciul 6×6?",
+   "nu",
+   [
+    "da"
+   ]
+  ],
+  [
+   "Cine câștigă meciul?",
+   "echipa cu mai multe goluri",
+   [
+    "echipa care a alergat mai mult și a obosit mai tare",
+    "echipa cu tricourile mai frumoase",
+    "echipa cu mai mulți spectatori"
+   ]
+  ],
+  [
+   "Ce se întâmplă la goluri egale?",
+   "meciul e egal",
+   [
+    "câștigă echipa cu portarul cel mai înalt",
+    "câștigă arbitrul",
+    "se joacă până dimineața"
+   ]
+  ],
+  [
+   "Ce face căpitanul?",
+   "salută arbitrul și își încurajează echipa",
+   [
+    "ceartă colegii care greșesc și decide golurile",
+    "arbitrează",
+    "stă pe bancă"
+   ]
+  ],
+  [
+   "Ce fac cei de serviciu?",
+   "aduc și strâng mingile și jaloanele",
+   [
+    "fluieră în locul arbitrului, când vor ei",
+    "marchează golurile",
+    "nu fac nimic"
+   ]
+  ],
+  [
+   "Ce facem la final, după meci?",
+   "strângem mâna și felicităm adversarii",
+   [
+    "plecăm repede, fără să salutăm pe nimeni",
+    "ne certăm pe scor",
+    "râdem de cei care au pierdut"
+   ]
+  ],
+  [
+   "Echipa noastră a pierdut. Ce facem?",
+   "felicităm adversarii",
+   [
+    "spunem că arbitrul a fost de vină pentru tot",
+    "plecăm supărați",
+    "nu salutăm"
+   ]
+  ],
+  [
+   "Fair-play înseamnă...",
+   "joc cinstit și respect",
+   [
+    "să câștigi cu orice preț, chiar trișând",
+    "să nu respecți arbitrul",
+    "să joci singur"
+   ]
+  ],
+  [
+   "Ce facem când un coleg greșește?",
+   "îl încurajăm",
+   [
+    "îl certăm în fața tuturor, ca să nu mai greșească",
+    "râdem",
+    "îl scoatem din echipă"
+   ]
+  ],
+  [
+   "Meciul 6×6 are două reprize a câte 15 minute.",
+   "Adevărat",
+   [
+    "Fals"
+   ]
+  ],
+  [
+   "La 6×6 sunt 6 jucători de câmp și un portar.",
+   "Fals",
+   [
+    "Adevărat"
+   ]
+  ],
+  [
+   "Înlocuirile sunt nelimitate.",
+   "Adevărat",
+   [
+    "Fals"
+   ]
+  ],
+  [
+   "După un gol, începe echipa care a marcat.",
+   "Fals",
+   [
+    "Adevărat"
+   ]
+  ],
+  [
+   "Aruncarea de la margine se face cu ambele mâini.",
+   "Adevărat",
+   [
+    "Fals"
+   ]
+  ],
+  [
+   "La 6×6 nu există ofsaid.",
+   "Adevărat",
+   [
+    "Fals"
+   ]
+  ],
+  [
+   "Mingea a ieșit dacă atinge doar puțin linia.",
+   "Fals",
+   [
+    "Adevărat"
+   ]
+  ],
+  [
+   "Decizia arbitrului se respectă.",
+   "Adevărat",
+   [
+    "Fals"
+   ]
+  ],
+  [
+   "La final strângem mâna adversarilor.",
+   "Adevărat",
+   [
+    "Fals"
+   ]
+  ],
+  [
+   "Portarul are tricou de aceeași culoare cu colegii.",
+   "Fals",
+   [
+    "Adevărat"
+   ]
+  ],
+  [
+   "Ce face un jucător care vrea să iasă să se odihnească?",
+   "îi spune profesorului și iese pe la margine",
+   [
+    "iese în fugă oriunde, fără să spună nimănui",
+    "se culcă pe teren",
+    "pleacă acasă"
+   ]
+  ],
+  [
+   "Cine poate intra în locul unui jucător obosit?",
+   "un coleg de pe bancă",
+   [
+    "un adversar, ca să fie mai corect",
+    "arbitrul",
+    "un spectator"
+   ]
+  ],
+  [
+   "Ce face arbitrul la sfârșitul meciului?",
+   "fluieră finalul",
+   [
+    "dă un gol în plus echipei care a pierdut",
+    "pleacă fără să fluiere",
+    "strigă"
+   ]
+  ],
+  [
+   "Cum respectăm spectatorii?",
+   "jucăm frumos și nu-i jignim",
+   [
+    "strigăm la ei și le facem semne urâte",
+    "îi ignorăm",
+    "îi alungăm"
+   ]
+  ],
+  [
+   "Ce faci dacă mingea iese pe margine și nu știi cine a atins-o ultimul?",
+   "aștept decizia arbitrului",
+   [
+    "o iau și o arunc eu, repede, oricum",
+    "mă cert",
+    "plec"
+   ]
+  ],
+  [
+   "Ce este un gol?",
+   "mingea a trecut cu totul linia porții, între bare",
+   [
+    "mingea a atins doar plasa porții, pe dinafară",
+    "mingea a ieșit pe margine",
+    "mingea a atins bara"
+   ]
+  ]
+ ],
+ "normal": [
+  [
+   "De ce echipele schimbă porțile după pauză?",
+   "ca să fie corect pentru amândouă",
+   [
+    "pentru că porțile se strică după prima repriză",
+    "pentru că așa cere publicul",
+    "nu le schimbă"
+   ]
+  ],
+  [
+   "De ce înlocuirile nelimitate sunt bune la copii?",
+   "toți copiii joacă și se odihnesc",
+   [
+    "pentru că doar cei mai buni trebuie să joace tot meciul",
+    "nu sunt bune",
+    "ca să piardă timp"
+   ]
+  ],
+  [
+   "Ce face jucătorul care iese înainte să intre cel nou?",
+   "iese întâi de pe teren",
+   [
+    "rămâne pe teren, iar echipa joacă cu un jucător în plus",
+    "se ascunde",
+    "nu iese"
+   ]
+  ],
+  [
+   "De ce tricourile unei echipe au aceeași culoare?",
+   "ca să ne recunoaștem colegii",
+   [
+    "pentru că așa e mai ieftin pentru școală",
+    "ca să-i încurcăm pe adversari",
+    "nu contează"
+   ]
+  ],
+  [
+   "De ce portarul are altă culoare?",
+   "ca arbitrul să-l deosebească",
+   [
+    "pentru că portarul vrea să fie mai frumos decât ceilalți",
+    "pentru că e regulă de modă",
+    "nu are"
+   ]
+  ],
+  [
+   "De ce nu jucăm cu bijuterii?",
+   "ne putem lovi sau putem lovi pe alții",
+   [
+    "pentru că strălucesc și încurcă arbitrul la decizii",
+    "pentru că se pierd",
+    "e voie"
+   ]
+  ],
+  [
+   "Ce face arbitrul când fluieră?",
+   "începe, oprește sau reia jocul",
+   [
+    "cântă, ca să înveselească spectatorii din tribună",
+    "cheamă portarul",
+    "nimic"
+   ]
+  ],
+  [
+   "Ce hotărăște arbitrul?",
+   "gol, fault, ieșire, reluarea jocului",
+   [
+    "cine e cel mai bun jucător și cine primește premiu",
+    "culoarea tricourilor",
+    "scorul dinainte"
+   ]
+  ],
+  [
+   "De ce respectăm decizia arbitrului chiar dacă nu ne place?",
+   "jocul nu poate merge fără un arbitru respectat",
+   [
+    "pentru că arbitrul are mereu dreptate, nu greșește niciodată",
+    "pentru că ne e frică",
+    "nu o respectăm"
+   ]
+  ],
+  [
+   "Unde stau adversarii la lovitura de începere?",
+   "în jumătatea lor, la distanță de minge",
+   [
+    "lângă minge, în jumătatea noastră, ca s-o fure",
+    "în tribună",
+    "în poartă"
+   ]
+  ],
+  [
+   "Cine începe prima repriză?",
+   "echipa aleasă de arbitru, prin tragere la sorți",
+   [
+    "echipa care a sosit prima la școală dimineața",
+    "ambele deodată",
+    "nimeni"
+   ]
+  ],
+  [
+   "De ce, după gol, începe echipa care a primit golul?",
+   "ca să primească ea mingea",
+   [
+    "pentru că echipa care a marcat a obosit",
+    "pentru că e mai frumos",
+    "nu începe ea"
+   ]
+  ],
+  [
+   "Când e mingea „afară”?",
+   "când a trecut cu totul linia",
+   [
+    "când jumătate din minge e încă pe linie",
+    "când sare",
+    "când e la portar"
+   ]
+  ],
+  [
+   "Cine aruncă mingea de la margine?",
+   "un jucător din echipa care nu a atins-o ultima",
+   [
+    "un jucător din echipa care a atins-o ultima",
+    "arbitrul",
+    "portarul advers"
+   ]
+  ],
+  [
+   "Ce greșeală face un jucător care sare la aruncarea de la margine?",
+   "picioarele trebuie să rămână pe sol",
+   [
+    "nu face nicio greșeală, săritura e obligatorie",
+    "aruncă prea bine",
+    "nu e greșeală"
+   ]
+  ],
+  [
+   "Ce greșeală face un jucător care aruncă cu o singură mână?",
+   "aruncarea se face cu ambele mâini",
+   [
+    "nu face nicio greșeală, poate alege",
+    "aruncă prea departe",
+    "nu e greșeală"
+   ]
+  ],
+  [
+   "De ce mingea trebuie să plece de deasupra capului la aruncare?",
+   "așa cere regula aruncării de la margine",
+   [
+    "ca să ajungă mereu mai departe decât cu piciorul, chiar și cât terenul",
+    "nu trebuie",
+    "ca să lovim un coleg"
+   ]
+  ],
+  [
+   "Ce face jucătorul cu fața la aruncarea de la margine?",
+   "e întors spre teren",
+   [
+    "e cu spatele la teren, spre tribună",
+    "e spre cer",
+    "nu contează"
+   ]
+  ],
+  [
+   "Ce primește echipa care atacă dacă un apărător trimite mingea peste linia propriei porți?",
+   "lovitură de la colț",
+   [
+    "aruncare de la margine pentru apărători",
+    "minge de arbitru",
+    "lovitură de începere"
+   ]
+  ],
+  [
+   "În ce colț se așază mingea la lovitura de la colț?",
+   "în colțul dinspre partea pe unde a ieșit",
+   [
+    "în orice colț vrea echipa care atacă, chiar și în cel opus",
+    "la mijloc",
+    "în poartă"
+   ]
+  ],
+  [
+   "Ce se întâmplă dacă un atacant trimite mingea peste linia porții adverse, pe lângă poartă?",
+   "apărătorii repun mingea de la poartă",
+   [
+    "atacanții primesc lovitură de la colț, mereu",
+    "se dă gol",
+    "se dă minge de arbitru"
+   ]
+  ],
+  [
+   "Când poate fi jucată mingea de arbitru?",
+   "după ce atinge pământul",
+   [
+    "înainte să atingă pământul, din aer",
+    "doar de portar",
+    "niciodată"
+   ]
+  ],
+  [
+   "Ce exemplu de oprire duce la minge de arbitru?",
+   "un jucător s-a lovit și arbitrul a oprit jocul",
+   [
+    "un jucător a marcat un gol frumos",
+    "mingea a ieșit pe margine",
+    "un fault clar"
+   ]
+  ],
+  [
+   "Ce înseamnă că la 6×6 nu există ofsaid?",
+   "putem primi mingea oriunde pe teren",
+   [
+    "nu avem voie să trecem de jumătatea terenului",
+    "nu avem voie să pasăm înainte",
+    "nu avem voie să marcăm"
+   ]
+  ],
+  [
+   "Ce face căpitanul la începutul meciului?",
+   "salută arbitrul și căpitanul advers",
+   [
+    "ceartă arbitrul înainte să înceapă meciul",
+    "se ascunde",
+    "pleacă"
+   ]
+  ],
+  [
+   "Ce înseamnă „responsabilități în grupă”?",
+   "fiecare are o treabă care ajută echipa",
+   [
+    "doar căpitanul face totul, ceilalți privesc",
+    "nimeni nu face nimic",
+    "doar profesorul lucrează"
+   ]
+  ],
+  [
+   "De ce felicităm adversarii chiar dacă am pierdut?",
+   "arătăm respect pentru jocul lor",
+   [
+    "ca să ne lase să câștigăm data viitoare",
+    "nu-i felicităm",
+    "pentru că ne e frică"
+   ]
+  ],
+  [
+   "Ce face un câștigător cu fair-play?",
+   "se bucură, dar nu râde de adversari",
+   [
+    "se laudă și îi jignește pe cei care au pierdut",
+    "pleacă fără să salute",
+    "strigă"
+   ]
+  ],
+  [
+   "Cum încurajăm un coleg care a ratat?",
+   "„Nu-i nimic, data viitoare intră!”",
+   [
+    "„Ești cel mai slab, nu mai șuta!”",
+    "tăcem și ne uităm urât",
+    "râdem"
+   ]
+  ],
+  [
+   "Ce faci dacă un spectator strigă urât la arbitru?",
+   "nu-l imit și joc mai departe",
+   [
+    "strig și eu la arbitru, mai tare",
+    "mă opresc din joc",
+    "aplaud"
+   ]
+  ],
+  [
+   "Ce face un jucător care a greșit aruncarea de la margine?",
+   "acceptă decizia, iar mingea trece la adversari",
+   [
+    "se ceartă cu arbitrul și cere să mai arunce o dată",
+    "pleacă",
+    "plânge"
+   ]
+  ],
+  [
+   "Durata meciului e de două reprize a câte 15 minute.",
+   "Adevărat",
+   [
+    "Fals"
+   ]
+  ],
+  [
+   "Jucătorul înlocuit poate reintra mai târziu.",
+   "Adevărat",
+   [
+    "Fals"
+   ]
+  ],
+  [
+   "Adversarii stau lângă minge la lovitura de începere.",
+   "Fals",
+   [
+    "Adevărat"
+   ]
+  ],
+  [
+   "La aruncarea de la margine avem voie să sărim.",
+   "Fals",
+   [
+    "Adevărat"
+   ]
+  ],
+  [
+   "Mingea de arbitru se joacă după ce atinge pământul.",
+   "Adevărat",
+   [
+    "Fals"
+   ]
+  ],
+  [
+   "La goluri egale, meciul se termină la egalitate.",
+   "Adevărat",
+   [
+    "Fals"
+   ]
+  ],
+  [
+   "Căpitanul salută arbitrul.",
+   "Adevărat",
+   [
+    "Fals"
+   ]
+  ],
+  [
+   "Fair-play-ul e doar pentru echipa care câștigă.",
+   "Fals",
+   [
+    "Adevărat"
+   ]
+  ],
+  [
+   "Ce faci dacă arbitrul a greșit în favoarea echipei tale?",
+   "pot să-i spun cinstit ce s-a întâmplat",
+   [
+    "mă bucur și ascund repede greșeala",
+    "mă cert cu adversarii",
+    "nimic"
+   ]
+  ],
+  [
+   "Ce face un jucător înainte de meci, ca să respecte regulile?",
+   "își verifică echipamentul și scoate bijuteriile",
+   [
+    "își pune toate bijuteriile, ca să fie frumos",
+    "nu face nimic",
+    "se ascunde"
+   ]
+  ],
+  [
+   "Cine are voie să joace mingea cu mâna?",
+   "portarul, în suprafața lui, și cel care aruncă de la margine",
+   [
+    "toți jucătorii de câmp, oriunde și oricând",
+    "nimeni",
+    "arbitrul"
+   ]
+  ],
+  [
+   "Ce face echipa care primește un gol?",
+   "dă lovitura de începere și continuă",
+   [
+    "pleacă de pe teren, supărată",
+    "se ceartă",
+    "se oprește din joc"
+   ]
+  ],
+  [
+   "Ce face un jucător când arbitrul fluieră?",
+   "se oprește și ascultă decizia",
+   [
+    "continuă să alerge și să șuteze, ca și cum nu ar fi auzit",
+    "pleacă",
+    "se ceartă"
+   ]
+  ],
+  [
+   "Cum se alege cine începe meciul?",
+   "prin tragere la sorți",
+   [
+    "după cine strigă mai tare",
+    "după cine are tricoul mai nou",
+    "nu se alege"
+   ]
+  ],
+  [
+   "Ce face un jucător care a fost înlocuit?",
+   "stă pe bancă și își încurajează colegii",
+   [
+    "pleacă acasă, supărat, fără să spună nimic",
+    "se ceartă",
+    "intră oricum înapoi"
+   ]
+  ],
+  [
+   "Ce face portarul cu mingea la repunerea de la poartă?",
+   "o repune în joc din suprafața lui",
+   [
+    "o aruncă direct în poarta adversă, de la mijlocul terenului",
+    "o dă arbitrului",
+    "o lasă afară"
+   ]
+  ],
+  [
+   "Cât timp durează pauza dintre reprize?",
+   "cât hotărăște profesorul, câteva minute",
+   [
+    "trei ore, ca să mâncăm de prânz liniștiți",
+    "o secundă",
+    "toată ziua"
+   ]
+  ],
+  [
+   "Ce faci în pauza dintre reprize?",
+   "beau apă și ascult sfaturile profesorului",
+   [
+    "alerg pe teren cu mingea, fără oprire, ca să nu mă răcesc",
+    "plec acasă",
+    "mă cert"
+   ]
+  ],
+  [
+   "Ce face un jucător care vede că un adversar s-a lovit și jocul continuă?",
+   "trimite mingea afară, ca să se oprească jocul",
+   [
+    "profită și aleargă spre poartă, cât mai repede",
+    "râde",
+    "nu face nimic"
+   ]
+  ],
+  [
+   "Ce face echipa după ce mingea a fost trimisă afară pentru un jucător lovit?",
+   "o dă înapoi adversarilor, la reluare",
+   [
+    "păstrează mingea pentru ea și atacă repede",
+    "se ceartă",
+    "pleacă"
+   ]
+  ],
+  [
+   "Cine anunță scorul la meciul de la ora de fotbal?",
+   "profesorul sau arbitrul",
+   [
+    "fiecare echipă își anunță singură scorul, cum vrea",
+    "spectatorii",
+    "nimeni"
+   ]
+  ]
+ ],
+ "greu": [
+  [
+   "De ce mingea trebuie să treacă „cu totul” peste linie ca să fie afară?",
+   "dacă e și puțin pe linie, e încă în joc",
+   [
+    "pentru că jumătate de minge afară înseamnă mereu ieșire",
+    "nu e adevărat",
+    "pentru că așa vrea publicul"
+   ]
+  ],
+  [
+   "De ce aruncarea de la margine nu o face echipa care a atins ultima mingea?",
+   "e o regulă corectă: mingea trece la adversari",
+   [
+    "pentru că echipa care a atins-o ultima are voie să aleagă",
+    "nu e adevărat",
+    "pentru că e mai frumos"
+   ]
+  ],
+  [
+   "Ce diferență e între lovitura de la colț și repunerea de la poartă?",
+   "colțul e pentru atacanți, repunerea pentru apărători",
+   [
+    "colțul e pentru apărători, iar repunerea pentru atacanți",
+    "nu e nicio diferență",
+    "ambele se dau de la centru"
+   ]
+  ],
+  [
+   "Ce decide dacă după ieșirea pe linia porții urmează colț?",
+   "cine a atins ultima mingea",
+   [
+    "culoarea mingii și a tricourilor",
+    "cine strigă primul",
+    "cât e scorul"
+   ]
+  ],
+  [
+   "De ce mingea de arbitru nu se poate juca înainte să atingă pământul?",
+   "ca reluarea să fie corectă pentru toți",
+   [
+    "pentru că mingea e prea grea în aer",
+    "pentru că așa e mai repede",
+    "se poate juca"
+   ]
+  ],
+  [
+   "Ce face arbitrul dacă un jucător s-a lovit, iar mingea e în joc?",
+   "poate opri jocul și apoi îl reia cu minge de arbitru",
+   [
+    "lasă jocul să continue oricât de tare s-ar fi lovit jucătorul",
+    "dă gol",
+    "pleacă"
+   ]
+  ],
+  [
+   "De ce e bine că la 6×6 nu există ofsaid?",
+   "jocul e mai simplu pentru copii",
+   [
+    "pentru că ofsaidul e o regulă care nu există nicăieri",
+    "nu e bine",
+    "pentru că atacanții nu aleargă"
+   ]
+  ],
+  [
+   "De ce lovitura de începere se dă de la centru?",
+   "e locul la fel de departe de ambele porți",
+   [
+    "pentru că acolo e cel mai aproape de poarta adversă",
+    "pentru că acolo stă arbitrul",
+    "nu se dă de acolo"
+   ]
+  ],
+  [
+   "De ce înlocuirile nelimitate ajută și sănătatea copiilor?",
+   "cei obosiți se pot odihni",
+   [
+    "pentru că un copil obosit trebuie să joace tot meciul",
+    "nu ajută",
+    "pentru că obosim mai mult"
+   ]
+  ],
+  [
+   "De ce căpitanul nu e „șeful” care ceartă colegii?",
+   "rolul lui e să încurajeze și să dea exemplu",
+   [
+    "pentru că căpitanul nu are voie să vorbească pe teren",
+    "e șeful",
+    "pentru că e regulă"
+   ]
+  ],
+  [
+   "Ce înseamnă să respecți partenerii de joc?",
+   "să-i încurajezi și să le pasezi",
+   [
+    "să joci doar pentru tine, fără să le pasezi",
+    "să-i cerți",
+    "să-i ignori"
+   ]
+  ],
+  [
+   "Ce înseamnă să respecți adversarii?",
+   "să joci dur, dar corect, și să-i feliciți",
+   [
+    "să-i jignești ca să-i faci să greșească",
+    "să-i ții de tricou",
+    "să-i ignori"
+   ]
+  ],
+  [
+   "Ce înseamnă să respecți arbitrul?",
+   "să-i accepți deciziile fără ceartă",
+   [
+    "să te cerți cu el la fiecare fluier",
+    "să-l ignori",
+    "să pleci"
+   ]
+  ],
+  [
+   "Ce înseamnă să respecți spectatorii?",
+   "să joci frumos și să nu faci gesturi urâte",
+   [
+    "să le arăți gesturi urâte când te huiduie",
+    "să-i ignori",
+    "să-i cerți"
+   ]
+  ],
+  [
+   "De ce felicitarea adversarilor e și pentru învingători, și pentru învinși?",
+   "amândouă echipele au jucat și merită respect",
+   [
+    "pentru că doar învinșii trebuie să fie politicoși",
+    "nu e",
+    "pentru că așa cere arbitrul"
+   ]
+  ],
+  [
+   "Care sunt criteriile pentru câștigător la meciul 6×6?",
+   "numărul de goluri marcate",
+   [
+    "numărul de faulturi făcute de fiecare echipă",
+    "numărul de spectatori",
+    "culoarea echipamentului"
+   ]
+  ],
+  [
+   "Ce face o echipă care conduce la scor și pierde timp intenționat?",
+   "nu e fair-play",
+   [
+    "e cel mai frumos fel de a juca, plin de respect",
+    "e o regulă",
+    "nimic"
+   ]
+  ],
+  [
+   "Ce greșeală face un jucător care aruncă de la margine cu un picior ridicat?",
+   "picioarele trebuie să fie pe sol",
+   [
+    "nu face nicio greșeală, poate ridica un picior",
+    "aruncă prea bine",
+    "nu e greșeală"
+   ]
+  ],
+  [
+   "Ce urmează dacă aruncarea de la margine e făcută greșit?",
+   "arbitrul dă aruncarea celeilalte echipe",
+   [
+    "arbitrul dă gol echipei care a aruncat",
+    "nimic",
+    "se reia meciul de la început"
+   ]
+  ],
+  [
+   "Poate fi marcat gol direct din aruncarea de la margine?",
+   "nu, mingea trebuie atinsă de altcineva",
+   [
+    "da, oricând, chiar de la mijlocul terenului, dacă intră",
+    "doar de portar",
+    "doar la pauză"
+   ]
+  ],
+  [
+   "Ce face jucătorul care a aruncat de la margine imediat după aruncare?",
+   "nu atinge mingea până nu o atinge altcineva",
+   [
+    "o atinge imediat el din nou, ca să o conducă",
+    "pleacă",
+    "se așază"
+   ]
+  ],
+  [
+   "De ce e importantă tragerea la sorți?",
+   "e un mod corect de a alege cine începe",
+   [
+    "pentru că echipa mai bună alege mereu prima",
+    "nu e importantă",
+    "pentru că așa câștigăm"
+   ]
+  ],
+  [
+   "Ce face o echipă care a primit gol dintr-o greșeală a portarului?",
+   "îl încurajează și continuă",
+   [
+    "îl ceartă și îi cere să iasă din poartă",
+    "se oprește din joc",
+    "pleacă"
+   ]
+  ],
+  [
+   "Cum ajută „cei de serviciu” la desfășurarea meciului?",
+   "materialele sunt pregătite și strânse la timp",
+   [
+    "pentru că ei fluieră faulturile în locul arbitrului",
+    "nu ajută",
+    "încurcă jocul"
+   ]
+  ],
+  [
+   "Ce face arbitrul dacă un jucător intră pe teren înainte să iasă cel înlocuit?",
+   "poate opri jocul și corecta",
+   [
+    "dă un gol echipei care a intrat cu un jucător în plus",
+    "nu face nimic",
+    "aplaudă"
+   ]
+  ],
+  [
+   "De ce o echipă nu poate avea mai mult de 6 jucători pe teren deodată?",
+   "ar fi nedrept pentru adversari",
+   [
+    "pentru că terenul e prea mic pentru șapte",
+    "pentru că e mai frumos",
+    "poate avea"
+   ]
+  ],
+  [
+   "Ce greșeală de comportament e cea mai gravă pe teren?",
+   "jignirea sau lovirea cuiva",
+   [
+    "o pasă greșită, trimisă la adversar",
+    "un șut ratat",
+    "o aruncare greșită"
+   ]
+  ],
+  [
+   "Ce faci dacă un coleg se ceartă cu arbitrul?",
+   "îl liniștesc și îi spun să respecte decizia",
+   [
+    "mă cert și eu, alături de el, mai tare",
+    "aplaud",
+    "plec"
+   ]
+  ],
+  [
+   "Cum arată un meci jucat cu fair-play?",
+   "jucători corecți, încurajări, felicitări la final",
+   [
+    "jucători care se ceartă și se jignesc tot meciul",
+    "fără arbitru",
+    "fără minge"
+   ]
+  ],
+  [
+   "De ce e bine ca arbitrul să fluiere clar?",
+   "toți știu când jocul se oprește sau se reia",
+   [
+    "ca să nu audă nimeni și să continue jocul",
+    "nu e bine",
+    "ca să sperie copiii"
+   ]
+  ],
+  [
+   "Ce face echipa care câștigă un meci strâns?",
+   "se bucură frumos și îi salută pe adversari",
+   [
+    "râde de adversari și le arată scorul",
+    "pleacă fără să salute",
+    "strigă la arbitru"
+   ]
+  ],
+  [
+   "Ce face un jucător care vrea să ceară o înlocuire?",
+   "îi face semn profesorului",
+   [
+    "iese în fugă și lasă echipa cu un jucător mai puțin",
+    "se culcă pe teren",
+    "strigă"
+   ]
+  ],
+  [
+   "Repunerea de la poartă se dă când un atacant a trimis mingea peste linia porții adverse.",
+   "Adevărat",
+   [
+    "Fals"
+   ]
+  ],
+  [
+   "Din aruncarea de la margine se poate marca direct gol.",
+   "Fals",
+   [
+    "Adevărat"
+   ]
+  ],
+  [
+   "Jucătorul care a aruncat de la margine nu atinge mingea până nu o atinge altcineva.",
+   "Adevărat",
+   [
+    "Fals"
+   ]
+  ],
+  [
+   "Mingea de arbitru se poate juca înainte să atingă pământul.",
+   "Fals",
+   [
+    "Adevărat"
+   ]
+  ],
+  [
+   "Câștigătorul se stabilește după numărul de goluri.",
+   "Adevărat",
+   [
+    "Fals"
+   ]
+  ],
+  [
+   "Pierderea intenționată a timpului e fair-play.",
+   "Fals",
+   [
+    "Adevărat"
+   ]
+  ],
+  [
+   "O echipă poate avea 7 jucători pe teren la 6×6.",
+   "Fals",
+   [
+    "Adevărat"
+   ]
+  ],
+  [
+   "Căpitanul dă exemplu de fair-play.",
+   "Adevărat",
+   [
+    "Fals"
+   ]
+  ],
+  [
+   "Ce face un jucător cinstit dacă mingea a ieșit de pe piciorul lui?",
+   "recunoaște și lasă aruncarea adversarilor",
+   [
+    "spune că nu a atins-o el și cere aruncarea pentru echipa lui",
+    "se ceartă",
+    "pleacă"
+   ]
+  ],
+  [
+   "Ce înseamnă „joc în condiții de întrecere”?",
+   "joc cu reguli, arbitru și scor",
+   [
+    "joc fără reguli, cum vrea fiecare",
+    "joc fără minge",
+    "joc fără echipe"
+   ]
+  ],
+  [
+   "Ce face o echipă înainte de a începe a doua repriză?",
+   "schimbă porțile cu adversarii",
+   [
+    "joacă tot spre aceeași poartă, ca în prima repriză",
+    "pleacă",
+    "se odihnește încă o oră"
+   ]
+  ],
+  [
+   "Ce face un jucător care a fost faultat?",
+   "joacă mai departe, iar arbitrul decide",
+   [
+    "se răzbună pe adversar la faza următoare",
+    "se ceartă",
+    "pleacă"
+   ]
+  ],
+  [
+   "Ce rol are profesorul la ora de fotbal, în meci?",
+   "poate fi arbitru și ne ajută să învățăm",
+   [
+    "joacă în locul copiilor, ca să câștige echipa lui",
+    "pleacă din sală",
+    "doar privește"
+   ]
+  ],
+  [
+   "Ce face un spectator cu fair-play?",
+   "încurajează ambele echipe și nu jignește",
+   [
+    "jignește echipa adversă și arbitrul",
+    "aruncă obiecte pe teren",
+    "intră pe teren"
+   ]
+  ],
+  [
+   "De ce arbitrul poate opri jocul pentru un jucător lovit?",
+   "sănătatea jucătorilor e mai importantă decât jocul",
+   [
+    "pentru că vrea să se odihnească",
+    "pentru că așa câștigă o echipă",
+    "nu poate"
+   ]
+  ],
+  [
+   "Cum se numește reluarea jocului după ce mingea a ieșit pe linia laterală?",
+   "aruncarea de la margine",
+   [
+    "lovitura de la colț",
+    "lovitura de începere",
+    "mingea de arbitru"
+   ]
+  ],
+  [
+   "Ce faci la final dacă adversarul a jucat foarte frumos?",
+   "îi spun „Felicitări, joc frumos!”",
+   [
+    "nu-i spun nimic și plec",
+    "îi spun că a avut noroc",
+    "mă supăr pe el"
+   ]
+  ],
+  [
+   "Ce face un jucător cinstit dacă a marcat un gol cu mâna, fără să vadă arbitrul?",
+   "îi spune arbitrului adevărul",
+   [
+    "se bucură și ascunde greșeala, pentru că nu a văzut nimeni",
+    "fuge",
+    "se ceartă"
+   ]
+  ],
+  [
+   "De ce fair-play-ul face parte din regulile jocului, nu e doar o politețe?",
+   "fără respect, întrecerea nu mai e corectă",
+   [
+    "pentru că fair-play-ul e doar un cuvânt frumos, fără rost",
+    "nu face parte",
+    "pentru că e scris pe minge"
+   ]
+  ],
+  [
+   "Ce câștigă o echipă care respectă regulile și pe ceilalți?",
+   "respectul tuturor și un joc frumos",
+   [
+    "un gol în plus la fiecare repriză, dat de arbitru",
+    "nimic",
+    "o pauză"
+   ]
+  ]
+ ]
+}

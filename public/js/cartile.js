@@ -21,7 +21,7 @@ const bara = (titlu, inapoi, ...dreapta) => h('div', { class: 'f-bara ck-bara' }
   h('button', { class: 'f-btn alb mic', onclick: inapoi }, '←'),
   h('div', { class: 'nume' }, titlu),
   h('div', { class: 'dreapta' }, ...dreapta));
-const bani = (n) => h('span', { class: 'f-pill ck-bani' }, `🪙 ${n}`);
+const bani = (n) => h('span', { class: 'f-pill ck-bani' }, `💰 ${n}`);
 
 /** Personajul care vorbește, cu emoția lui animată. */
 function vorbitor(nume, titlu, text) {
@@ -93,7 +93,7 @@ function meniu(c, st, mesaj = null) {
         h('button', { class: 'f-btn alb mic ck-reguli-btn', onclick: () => reguliEcran(c, st, j.id, false) }, '📜 Regulile'));
     }),
     U.card(
-      h('h3', { class: 'ck-h' }, '🪙 Bănuți din cărți'),
+      h('h3', { class: 'ck-h' }, '💰 Bănuți din cărți'),
       h('p', { class: 'ck-mic' }, `Primești bănuți pentru răspunsurile bune (cine câștigă, câte cărți iei, câte puncte ai) și pentru victorii. Azi mai poți primi bănuți la ${ramase} ${ramase === 1 ? 'partidă' : 'partide'}.`),
       st.testare ? h('p', { class: 'ck-mic' }, '🧪 Pe perioada testării, jocul e deschis pentru toți.') : null),
   );
@@ -234,7 +234,7 @@ function rezultatEcran(c, st, p, r) {
     bara(`${j.icon} ${j.nume}`, () => meniu(c, st), bani(st.coins)),
     kooli,
     U.card(h('h2', { class: 'ck-final' }, titlu), ...detalii.map((d) => h('p', { class: 'ck-detaliu' }, d)),
-      r.bani ? h('p', { class: 'ck-castig' }, `+${r.bani} 🪙 bănuți`) : st.platite_azi >= st.pe_zi ? h('p', { class: 'ck-mic' }, 'Bănuții din cărți s-au terminat pe azi. Poți juca în continuare, de plăcere!') : null,
+      r.bani ? h('p', { class: 'ck-castig' }, `+${r.bani} 💰 bănuți`) : st.platite_azi >= st.pe_zi ? h('p', { class: 'ck-mic' }, 'Bănuții din cărți s-au terminat pe azi. Poți juca în continuare, de plăcere!') : null,
       h('div', { class: 'f-rand-btn' },
         h('button', { class: 'f-btn verde', onclick: () => (st.ramas === 0 ? U.gataPeAzi(c) : alegeOptiuni(c, st, p.joc)) }, '🔁 Încă o partidă'),
         h('button', { class: 'f-btn alb', onclick: () => meniu(c, st) }, '🃏 Alt joc'))),

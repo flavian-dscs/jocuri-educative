@@ -1,5 +1,5 @@
-// 💦 Bătălia Culorilor: meniul jocului, Laboratorul lui Labo (întrebări din clasa copilului → cristale),
-// echipamentul (stropitori și abilități deblocate cu cristale) și runda din parc (culori-joc.js, în 3D).
+// 💦 Bătălia Culorilor: meniul jocului, Laboratorul lui Labo (întrebări din clasa copilului → bănuți 💰),
+// echipamentul (stropitori și abilități deblocate cu bănuți) și runda din parc (culori-joc.js, în 3D).
 // Fără sânge și fără moarte: țintele stropite se spală și pleacă fericite.
 import { h } from './ui.js';
 import { imgEmotie, arataEmotie } from './emotii.js';
@@ -54,7 +54,7 @@ const bara = (titlu, inapoi, ...dreapta) => h('div', { class: 'f-bara cul-bara' 
   h('button', { class: 'f-btn alb mic', onclick: inapoi }, '←'),
   h('div', { class: 'nume' }, titlu),
   h('div', { class: 'dreapta' }, ...dreapta));
-const cristale = (n) => h('span', { class: 'f-pill cul-cristale' }, `💎 ${n}`);
+const banuti = (n) => h('span', { class: 'f-pill cul-cristale' }, `💰 ${n}`);
 const greseala = (c, e, inapoi) => U.pagina(U.card(U.eroare(e.message), h('div', { class: 'f-rand-btn' }, h('button', { class: 'f-btn alb', onclick: inapoi || (() => U.acasa(c)) }, '← Înapoi'))));
 
 export async function culoriEcran(c, unelte, { grup = null } = {}) {
@@ -94,9 +94,9 @@ function meniu(c, st, mesaj = null) {
     ? `Bine ai revenit, ${c.first_name}! Recordul tău: ${r.val_max} ${r.val_max === 1 ? 'val' : 'valuri'} din ${VALURI}. Mergem să curățăm ${lume.loc}?`
     : `Salut, ${c.first_name}! Pete de noroi, monștri din baloane, roboței și extratereștri pufoși au murdărit ${lume.loc}. Hai să le spălăm cu stropitoarea! 💦`));
   U.pagina(
-    bara('💦 Bătălia Culorilor', () => U.acasa(c), cristale(st.cristale)),
+    bara('💦 Bătălia Culorilor', () => U.acasa(c), banuti(st.bani)),
     kooli,
-    st.testare ? h('p', { class: 'cul-testare' }, '🧪 Pe perioada testării, Laboratorul dă de 3 ori mai multe cristale pe zi.') : null,
+    st.testare ? h('p', { class: 'cul-testare' }, '🧪 Pe perioada testării, Laboratorul dă de 3 ori mai mulți bănuți pe zi.') : null,
     h('button', { class: 'cul-joaca', onclick: () => (st.ramas === 0 ? U.gataPeAzi(c) : runda(c, st)) },
       h('span', { class: 'ic' }, lume.icon), h('b', {}, `Joacă: ${lume.nume}`), h('small', {}, `Cu ${arma.icon} ${arma.nume}${abil ? ` și ${abil.icon} ${abil.nume}` : ''}`)),
     U.card(
@@ -124,7 +124,7 @@ function meniu(c, st, mesaj = null) {
     h('div', { class: 'cul-doua' },
       h('button', { class: 'cul-card lab', onclick: () => laborator(c, st) },
         h('span', { class: 'ic' }, '🧪'), h('b', {}, 'Laboratorul lui Labo'),
-        h('small', {}, st.cristale_azi >= st.pe_zi ? 'Ai strâns toate cristalele de azi ✅' : `Răspunde la întrebări, câștigă cristale · azi ${st.cristale_azi}/${st.pe_zi}`)),
+        h('small', {}, st.bani_azi >= st.pe_zi ? 'Ai strâns toți bănuții de azi din Laborator ✅' : `Răspunde la întrebări, câștigă bănuți · azi ${st.bani_azi}/${st.pe_zi}`)),
       h('button', { class: 'cul-card ech', onclick: () => echipament(c, st) },
         h('span', { class: 'ic' }, '🎒'), h('b', {}, 'Echipamentul meu'),
         h('small', {}, `${st.arme.filter((x) => x.are).length} din ${ARME.length} stropitori · ${st.abilitati.filter((x) => x.are).length} din ${ABILITATI.length} abilități · ${(st.costume || []).filter((x) => x.are).length} din ${COSTUME.length} costume`))),
@@ -143,8 +143,8 @@ function meniu(c, st, mesaj = null) {
 
 // ---------------------------------------------------------------- 🧪 Laboratorul lui Labo
 async function laborator(c, st) {
-  const labo = vorbitor('labo', 'Labo', 'Bine ai venit în laboratorul meu! Fiecare răspuns bun îți aduce un cristal 💎. Cu cristalele deblochezi stropitori și abilități noi.');
-  const pill = cristale(st.cristale);
+  const labo = vorbitor('labo', 'Labo', 'Bine ai venit în laboratorul meu! Fiecare răspuns bun îți aduce un bănuț 💰. Cu bănuții deblochezi stropitori și abilități noi.');
+  const pill = banuti(st.bani);
   const zona = h('div', {});
   const inapoi = async () => {
     try {
@@ -182,32 +182,32 @@ async function laborator(c, st) {
       }
       variante[r.raspuns]?.classList.add('bine');
       if (!r.corect) variante[k].classList.add('rau');
-      st.cristale = r.cristale;
-      st.cristale_azi = r.cristale_azi;
-      pill.textContent = `💎 ${r.cristale}`;
-      if (r.cristal) {
+      st.bani = r.bani;
+      st.bani_azi = r.bani_azi;
+      pill.textContent = `💰 ${r.bani}`;
+      if (r.banut) {
         pill.classList.remove('cul-plus');
         void pill.offsetWidth;
         pill.classList.add('cul-plus');
       }
-      const tot = castigate + r.cristal;
+      const tot = castigate + r.banut;
       labo.spune(r.corect
-        ? (r.cristal ? ['Corect! Uite un cristal! 💎', 'Bravo, savantule! 💎', 'Exact! Încă un cristal! 💎'][i % 3] : 'Corect! Azi ai strâns deja toate cristalele, dar te antrenezi foarte bine.')
+        ? (r.banut ? ['Corect! Uite un bănuț! 💰', 'Bravo, savantule! 💰', 'Exact! Încă un bănuț! 💰'][i % 3] : 'Corect! Azi ai strâns deja toți bănuții din Laborator, dar te antrenezi foarte bine.')
         : 'Hmm, nu e chiar asta. Uite răspunsul bun, în verde. Data viitoare îl știi!', r.corect ? 'bravo' : 'ganditor');
       const urm = r.gata
         ? h('div', { class: 'f-rand-btn' },
-          r.cristale_azi < r.pe_zi ? h('button', { class: 'btn-mare', onclick: porneste }, '🧪 Încă un set') : null,
-          h('button', { class: r.cristale_azi < r.pe_zi ? 'f-btn albastru' : 'btn-mare', onclick: () => echipament(c, st) }, '🎒 Deblochează echipament'),
+          r.bani_azi < r.pe_zi ? h('button', { class: 'btn-mare', onclick: porneste }, '🧪 Încă un set') : null,
+          h('button', { class: r.bani_azi < r.pe_zi ? 'f-btn albastru' : 'btn-mare', onclick: () => echipament(c, st) }, '🎒 Deblochează echipament'),
           h('button', { class: 'f-btn alb', onclick: inapoi }, '← Meniu'))
         : h('div', { class: 'f-rand-btn' }, h('button', { class: 'btn-mare', onclick: () => intrebare(set, i + 1, tot) }, 'Următoarea întrebare ➜'));
       if (r.gata) {
-        labo.spune(`Gata setul! ${r.corecte} din ${r.din} răspunsuri bune${tot ? `, ${tot} ${tot === 1 ? 'cristal nou' : 'cristale noi'}` : ''}. Ai acum ${r.cristale} 💎.`, r.corecte >= r.din - 1 ? 'fericit' : 'salut');
+        labo.spune(`Gata setul! ${r.corecte} din ${r.din} răspunsuri bune${tot ? `, ${tot} ${tot === 1 ? 'bănuț nou' : 'bănuți noi'}` : ''}. Ai acum ${r.bani} 💰.`, r.corecte >= r.din - 1 ? 'fericit' : 'salut');
         if (r.corecte === r.din) U.confetti?.();
       }
       nod.append(urm);
     } }, t));
     nod = U.card(
-      h('div', { class: 'cul-progres' }, h('span', {}, `Întrebarea ${i + 1} din ${set.intrebari.length}`), h('span', {}, `💎 azi: ${st.cristale_azi}/${set.pe_zi}`)),
+      h('div', { class: 'cul-progres' }, h('span', {}, `Întrebarea ${i + 1} din ${set.intrebari.length}`), h('span', {}, `💰 azi: ${st.bani_azi}/${set.pe_zi}`)),
       U.kooliCiteste(c, q, () => nod), U.etichetaLectie(q),
       q.visual ? h('div', { class: 'f-vizual' }, q.visual) : null,
       h('h2', { class: 'f-intrebare' }, q.prompt), U.butonSunet(q),
@@ -215,21 +215,21 @@ async function laborator(c, st) {
     zona.replaceChildren(nod);
     if (i) labo.spune(['Următoarea! Gândește-te bine. 🤔', 'Hai că poți!', 'Citește cu atenție.', 'Încă una!'][i % 4], 'curios');
   };
-  if (st.cristale_azi >= st.pe_zi) {
-    labo.spune(`Azi ai strâns deja toate cele ${st.pe_zi} cristale. Te aștept mâine cu întrebări noi! Până atunci, poți folosi cristalele tale.`, 'salut');
+  if (st.bani_azi >= st.pe_zi) {
+    labo.spune(`Azi ai strâns deja toți cei ${st.pe_zi} bănuți din Laborator. Te aștept mâine cu întrebări noi! Până atunci, poți folosi bănuții tăi.`, 'salut');
     zona.replaceChildren(U.card(h('div', { class: 'f-rand-btn' },
       h('button', { class: 'btn-mare', onclick: () => echipament(c, st) }, '🎒 Echipamentul meu'),
       h('button', { class: 'f-btn alb', onclick: inapoi }, '← Meniu'))));
     return;
   }
   zona.replaceChildren(U.card(
-    h('p', { class: 'f-centru' }, `${st.pe_set} întrebări din materia clasei tale. Azi poți câștiga încă ${st.pe_zi - st.cristale_azi} 💎.`),
+    h('p', { class: 'f-centru' }, `${st.pe_set} întrebări din materia clasei tale. Azi poți câștiga încă ${st.pe_zi - st.bani_azi} 💰.`),
     h('div', { class: 'f-rand-btn' }, h('button', { class: 'btn-mare', onclick: porneste }, '🧪 Începe'))));
 }
 
 // ---------------------------------------------------------------- 🎒 echipamentul
 function echipament(c, st, mesaj = null) {
-  const labo = vorbitor('labo', 'Labo', mesaj || 'Alege cu ce intri în joc. Ce nu ai încă se deblochează cu cristale 💎, pentru totdeauna.');
+  const labo = vorbitor('labo', 'Labo', mesaj || 'Alege cu ce intri în joc. Ce nu ai încă se deblochează cu bănuți 💰, pentru totdeauna.');
   const inapoi = async () => {
     try {
       meniu(c, await U.api(`/copii/${c.id}/culori`));
@@ -255,18 +255,18 @@ function echipament(c, st, mesaj = null) {
     else if (are) {
       buton = h('button', { class: 'f-btn albastru mic', 'data-cale': 'alege', onclick: (e) => actiune(e.currentTarget, { [fel]: x.id }, () => `Ai ales ${x.icon} ${x.nume}. Hai la joacă!`) }, 'Alege');
     } else {
-      const poate = st.cristale >= x.pret;
-      buton = h('button', { class: `f-btn ${poate ? 'verde' : 'alb'} mic`, 'data-cale': 'deblocheaza', disabled: !poate, onclick: (e) => actiune(e.currentTarget, { obiect: cheie }, () => `Ai deblocat ${x.icon} ${x.nume}! E a ta pentru totdeauna. 🎉`) }, `🔓 ${x.pret} 💎`);
+      const poate = st.bani >= x.pret;
+      buton = h('button', { class: `f-btn ${poate ? 'verde' : 'alb'} mic`, 'data-cale': 'deblocheaza', disabled: !poate, onclick: (e) => actiune(e.currentTarget, { obiect: cheie }, () => `Ai deblocat ${x.icon} ${x.nume}! E a ta pentru totdeauna. 🎉`) }, `🔓 ${x.pret} 💰`);
     }
     return h('div', { class: `cul-obiect${ales ? ' ales' : ''}${are ? '' : ' inchis'}` },
       h('span', { class: 'ic' }, x.icon),
-      h('div', { class: 'txt' }, h('b', {}, x.nume), h('small', {}, x.desc), !are && st.cristale < x.pret ? h('small', { class: 'cul-lipsa' }, `Îți mai trebuie ${x.pret - st.cristale} 💎`) : null),
+      h('div', { class: 'txt' }, h('b', {}, x.nume), h('small', {}, x.desc), !are && st.bani < x.pret ? h('small', { class: 'cul-lipsa' }, `Îți mai trebuie ${x.pret - st.bani} 💰`) : null),
       buton);
   };
   const viitoare = (lista) => (lista.length ? h('div', { class: 'cul-viitoare' }, h('small', {}, 'Vin curând: '), ...lista.map((x) => h('span', {}, `${x.icon} ${x.nume}`))) : null);
   const are = (lista, id) => !!lista.find((x) => x.id === id)?.are;
   U.pagina(
-    bara('🎒 Echipamentul meu', inapoi, cristale(st.cristale)),
+    bara('🎒 Echipamentul meu', inapoi, banuti(st.bani)),
     labo,
     U.card(h('h3', { class: 'cul-h' }, '💦 Stropitori'),
       ...ARME.map((x) => obiect('arma', x, are(st.arme, x.id), st.arma === x.id)),
@@ -279,7 +279,7 @@ function echipament(c, st, mesaj = null) {
       ...COSTUME.map((x) => obiect('costum', x, are(st.costume || [], x.id), st.costum === x.id)),
       st.costum ? h('div', { class: 'f-rand-btn' }, h('button', { class: 'f-btn alb mic', 'data-cale': 'alege', onclick: (e) => actiune(e.currentTarget, { costum: null }, () => 'Intri în joc fără costum.') }, 'Fără costum')) : null),
     h('div', { class: 'f-rand-btn' },
-      h('button', { class: 'btn-mare', onclick: () => laborator(c, st) }, '🧪 Câștigă cristale'),
+      h('button', { class: 'btn-mare', onclick: () => laborator(c, st) }, '🧪 Câștigă bănuți'),
       h('button', { class: 'f-btn verde', onclick: () => (st.ramas === 0 ? U.gataPeAzi(c) : runda(c, st)) }, `${lumeaAleasa(c, st).icon} Hai la joacă`)));
 }
 

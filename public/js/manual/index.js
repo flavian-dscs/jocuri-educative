@@ -1,0 +1,121 @@
+// 📘 Manualul aplicației: articolele, căutarea și „Ce e nou”.
+// Regula: orice pagină nouă sau schimbare vizibilă intră aici în același commit (testul test/manual.test.js verifică).
+import scoala from './art-scoala.js';
+import clasa from './art-clasa.js';
+import elevi from './art-elevi.js';
+import birou from './art-birou.js';
+import familie from './art-familie.js';
+
+export const CAPITOLE = [
+  { id: 'scoala', titlu: 'Primii pași și școala', articole: scoala },
+  { id: 'clasa', titlu: 'La clasă: lecții, jocuri, unelte', articole: clasa },
+  { id: 'elevi', titlu: 'Elevii: evaluare, teme, ÎR, părinți', articole: elevi },
+  { id: 'birou', titlu: 'Biroul școlii: pontaj, plata cu ora, ALOP și CFP, bugetul și CAB, plățile, Forexebug, salariile, documentele', articole: birou },
+  { id: 'familie', titlu: 'Aplicația pentru acasă (părinți)', articole: familie },
+];
+export const ARTICOLE = CAPITOLE.flatMap((c) => c.articole.map((a) => ({ ...a, capitol: c.id })));
+
+export const NOUTATI = [
+  {
+    versiune: 128,
+    puncte: [
+      '👷 Acasă, în **De-a meseriile**: 5 meserii noi (🦷 dentist, 📚 bibliotecar, 🌲 pădurar, ⚓ marinar, 🎭 actor) și **50 de niveluri** la fiecare meserie, în 5 trepte (de bază, bronz, argint, aur, diamant), cu ceva nou de învățat la fiecare treaptă și „🏆 Tura mare” la nivelul 10, 20, 30, 40 și 50. Stelele câștigate până acum rămân.',
+      '💰 Acasă, **o singură monedă: bănuții**. Orice răspuns bun aduce bănuți (cu o limită pe zi), iar cu ei copilul cumpără orice: cuburi, haine, semințe în Grădină, o gustare pentru animăluț, produse în Magazinul meu, stropitori în Bătălia Culorilor. Cristalele și leii strânși au trecut în bănuți. 🔑 Cheile și ⭐ stelele arată progresul și nu se mai cheltuie: în Cufăr, la fiecare 3 chei copilul alege încă un joc.',
+      '🌐 Acasă, părintele poate opri **jocul în direct cu prietenii** (camerele de joc împreună, duelul live, șahul live) din ⚙️ Setări.',
+      '🇪🇸🇮🇹 Patru lecții animate noi cu Feni, la clasa I: **¡Hola!** și **Los colores** (spaniolă), **Ciao!** și **I colori** (italiană).',
+      '📘 Manualul aplicației: toate paginile explicate pas cu pas, cu căutare. Butonul **„❔ Cum fac?”** de sus deschide articolele paginii pe care sunteți.',
+      '👉 **Arată-mi**: la fiecare articol, aplicația vă duce pe pagina potrivită și luminează, pas cu pas, butonul de apăsat.',
+      '▶️ **Vezi clipul**: 71 de articole au un clip scurt cu pașii pe ecran (butonul luminat, cursorul care îl apasă și textul pasului): la clasă, elevii, profesorii și personalul, licența, biroul școlii și aplicația pentru acasă. Clipurile se refac singure înainte de fiecare publicare, când se schimbă pașii. Vocea lui Kooli vine curând.',
+      '🏠 Pentru părinți, în aplicația de acasă: **📘 Ajutor** sus, în zona părintelui (și **📘 Cum încep?** pe ecranul de intrare): 14 întrebări pas cu pas (contul, PIN-ul, timpul pe zi, jocul cu prietenii, Premium, duelul, prietenii, „Harta mea”, săptămâna copilului, bănuții), cu căutare și clipuri. Același capitol e și în manualul școlii.',
+      'La „+ Profesor” pe pagina clasei, lista are doar profesorii și directorul (fără conturile de secretariat și contabilitate).',
+      '🧭 **Ghidul de pornire, refăcut**: vă arată jocurile pe tablă, o lecție animată (chiar peste pagină), planul zilei, cărțile, steluțele, temele și raportul.',
+      'Kooli răspunde din manual și vă dă linkul spre articolul potrivit, cu „👉 Arată-mi”.',
+      '🐣 **„✏️ Schimbă mascota”**: alt animăluț sau alt nume, cu același progres.',
+      'Teme, bilete de ieșire și fișe de lucru și la **clasa pregătitoare**, din lecțiile CP.',
+      '🗂️ **Fișele pentru ședință**: observațiile se salvează în cont și se văd de pe orice calculator.',
+      'Acasă: 🐉 dragonii din poveștile de noapte bună au desen și sunete, iar în 🏛️ Muzeu fiecare dinozaur are ilustrația și sunetul lui; în celelalte săli, 37 de exponate se pot asculta („🔉 Cum se aude?”).',
+      'Acasă, în 🏛️ **Muzeul meu**, toate cele 84 de exponate din celelalte 7 săli au acum ilustrația lor, ușoară (se încarcă repede și pe telefon).',
+      '🧾 **ALOP și CFP**: cheltuielile, de la propunere la plată, cu viza CFP, aprobarea directorului, registrul vizelor și execuția pe articole bugetare.',
+      '💶 **Salarii (EduSAL)**: variabilele lunii (concedii, absențe, modificări, orele plătite cu ora aprobate) trimise contabilității, verificarea statului primit din EduSAL și dosarul ALOP pentru salarii.',
+      '📅 **Forexebug**: calendarul raportărilor (ce e de depus și până când, ce e depus, validat sau respins, cu alerte pentru întârzieri) și reconcilierea plăților din ALOP cu cele raportate.',
+      '📊 **Rapoarte** pentru contabilitate: pe luni (ALOP pe faze, sume pe articole bugetare, plăți OPME, plata cu ora, pontaj, variabilele EduSAL) și pe proiect (cheltuielile, pontajul și documentele PRIMII), cu descărcare pentru Excel și tipărire.',
+      '🗄️ **Documentele biroului**: statele de plată, contractele, deciziile, adresele și corespondența școlii, pe categorii și pe luni, cu cine le-a încărcat și când. Directorul și secretariatul pot adăuga categorii proprii.',
+      '✍️ **Directorul semnează pontajul**, pe persoană sau pentru toți, pe lună. Luna semnată nu se mai poate schimba până nu se retrage semnătura, iar o schimbare de după semnare se vede. E o semnătură internă, în platformă, nu una electronică calificată.',
+      '💸 **Plăți (OPME)**: ordonanțările aprobate se adună în loturi, verificate (IBAN, CUI, contul de la Trezorerie, codul din CAB), cu borderou de tipărit; după plată, dosarele trec singure la „Plătit”.',
+      'Kooli apare peste tot cu poza lui (și în jocurile copilăriei jucate acasă „cu Kooli”), iar o imagine care nu se încarcă nu mai lasă semnul de imagine ruptă.',
+      '📱 În aplicația de pe Android, butonul **„Înapoi”** al telefonului închide fereastra deschisă și duce la ecranul de dinainte, fără să închidă aplicația.',
+      '⚽ **Opționalele de sport** pentru lecțiile animate: Ora de fotbal (CP–IV), Minibaschet și Minihandbal (III–IV), Viitorii olimpioni (IV), 127 de lecții cu reguli, mișcarea explicată, siguranță și fair-play, fiecare cu jocurile ei de întrebări.',
+      '📑 **Bugetul și CAB**: creditele pe articole, cât a rămas disponibil (viza CFP nu trece peste el), codurile angajamentelor din CAB și ce mai e de înregistrat acolo.',
+      '🇪🇸 🇮🇹 **Limba spaniolă și limba italiană**, ca franceza și germana: aceleași 8 teme la clasele I–IV, în lecții și în toate jocurile (extracurricular).',
+      '⚔️ **Duel live cu mama sau tata** (acasă): părintele și copilul joacă deodată, fiecare pe telefonul lui, în același cont de familie. Din zona părintelui: „Provoacă-l pe … la duel”; copilul: „Cu familia” → „📱 Pe telefoane diferite (live)”. Duelurile rămân în familie, nu intră în scorurile dintre prieteni.',
+      '🎤 **Repetă după mine** (acasă): la lecțiile de limbi străine, copilul repetă cuvântul la microfon și află dacă l-a pronunțat bine. Vocea e recunoscută doar pe dispozitiv, nu se înregistrează și nu se trimite nicăieri; părintele o poate opri din ⚙️ Setări.',
+    ],
+  },
+  {
+    versiune: 127,
+    puncte: [
+      'Conturi pentru secretariat, contabilitate și personal de proiect: nelimitate, fără locuri de profesor în licență.',
+      'Directorul nu ocupă loc în licență dacă nu predă la o clasă.',
+      '⏱️ **Pontaj** și 🕐 **Plata cu ora**, cu aprobarea directorului și statul pentru salarizare.',
+      'Pagina publică **Despre sKOOLplay**.',
+    ],
+  },
+  {
+    versiune: 126,
+    puncte: [
+      'Numărul versiunii jos, în dreapta. Când apare o versiune nouă, eticheta devine portocalie: o atingeți și aplicația se actualizează.',
+      'Lista școlilor, cu „Nu vă găsiți școala?” pentru școlile noi sau particulare.',
+    ],
+  },
+];
+
+/** Text fără diacritice, cu litere mici. */
+export const fara = (s) => String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+const STOP = new Set('care este sunt pentru cum unde cand cine ceva mai foarte poate pot vreau vrea aveti avem asta acest aceasta acolo daca sau prin din dar despre fara atunci trebuie face fac facem sa si la de pe cu ce nu un o al ale lui lor mea meu mele mei ma eu tu el ea noi voi imi iti mi se'.split(' '));
+// cuvinte pe care oamenii le folosesc altfel decât aplicația
+const SINONIME = {
+  copii: 'elevi', copil: 'elev', copiilor: 'elevi', catalog: 'note calificative', note: 'calificative', parola: 'parola resetare cont',
+  tabla: 'tabla proiector ecran', videoproiector: 'tabla', proiector: 'tabla', parinte: 'parinti familie', parintii: 'parinti',
+  colegi: 'profesori', coleg: 'profesor', invatatoare: 'profesor', invatator: 'profesor', diriginte: 'profesor', secretara: 'secretariat',
+  contabil: 'contabilitate', buget: 'buget credite cab', angajament: 'cab angajament alop', trezorerie: 'opme plati forexebug', raportare: 'forexebug calendar termen', salariu: 'salarii edusal', concediu: 'salarii edusal variabile', leafa: 'salarii edusal', termen: 'forexebug calendar', banca: 'opme plati iban', salarii: 'stat salarizare edusal', factura: 'alop lichidare', plata: 'plata ordonantare', suplinire: 'plata cu ora',
+  condica: 'pontaj', prezenta: 'pontaj prezenta', joc: 'jocuri', lectie: 'lectii', tema: 'teme', test: 'teste', diploma: 'diplome',
+  cod: 'coduri', coduri: 'coduri intrare', sedinta: 'sedinta parinti', remediala: 'remediere ir', ir: 'remediere', literatie: 'citire literatie',
+};
+const cuvinte = (s) => fara(s).split(/[^a-z0-9]+/).filter((w) => w.length >= 2 && !STOP.has(w));
+const radacina = (w) => w.slice(0, 5);
+
+const index = ARTICOLE.map((a) => ({
+  a,
+  titlu: new Set(cuvinte(a.titlu).map(radacina)),
+  chei: new Set(cuvinte(a.cuvinte).map(radacina)),
+  corp: new Set(cuvinte([...a.pasi, ...a.note].join(' ')).map(radacina)),
+}));
+
+/** Articolele potrivite pentru o căutare, cele mai bune întâi. rol: arată întâi articolele rolului, fără să le ascundă pe celelalte. */
+export function cauta(text, rol) {
+  const q = cuvinte(text);
+  const termeni = [...new Set(q.flatMap((w) => [w, ...cuvinte(SINONIME[w] || '')]).map(radacina))];
+  if (!termeni.length) return [];
+  return index
+    .map((x) => {
+      let scor = 0;
+      for (const t of termeni) scor += (x.titlu.has(t) ? 4 : 0) + (x.chei.has(t) ? 2 : 0) + (x.corp.has(t) ? 1 : 0);
+      if (scor && rol && x.a.roluri.includes(rol)) scor += 1;
+      return { a: x.a, scor };
+    })
+    .filter((x) => x.scor >= 2)
+    .sort((x, y) => y.scor - x.scor)
+    .filter((x, _, toate) => x.scor >= toate[0].scor * 0.4) // fără rezultatele mult mai slabe decât cel mai bun
+    .map((x) => x.a);
+}
+
+/** Articolele pentru părinți (aplicația familiei): în aplicația școlii nu au „Arată-mi”, ci linkul spre aplicația de acasă. */
+export const pentruParinti = (a) => a.roluri.every((r) => r === 'parinte');
+
+/** Articolele unei pagini (după tiparul rutei), întâi cele pentru rolul meu. */
+export function pentruPagina(tipar, rol) {
+  const toate = ARTICOLE.filter((a) => a.pagini.includes(tipar));
+  return [...toate.filter((a) => !rol || a.roluri.includes(rol)), ...toate.filter((a) => rol && !a.roluri.includes(rol))];
+}
+
+export const dupaId = (id) => ARTICOLE.find((a) => a.id === id);

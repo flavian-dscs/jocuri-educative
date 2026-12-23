@@ -1,0 +1,1560 @@
+{
+ "id": "3-minibaschet-aruncarea-de-pe-loc",
+ "titlu": "Aruncarea la coș de pe loc, cu o mână de deasupra capului",
+ "clasa": 3,
+ "materie": "minibaschet",
+ "usor": [
+  [
+   "Cu câte mâini aruncăm la coș, de pe loc?",
+   "cu una",
+   [
+    "cu amândouă, la fel de tare",
+    "cu niciuna, cu piciorul",
+    "cu trei"
+   ],
+   "Aruncă o singură mână."
+  ],
+  [
+   "De unde pleacă mingea la aruncarea de pe loc?",
+   "de deasupra capului",
+   [
+    "de la genunchi, de jos în sus",
+    "de pe podea",
+    "de la spate"
+   ],
+   "Cu o mână de deasupra capului."
+  ],
+  [
+   "Unde privim când aruncăm la coș?",
+   "la inel",
+   [
+    "la minge, tot timpul",
+    "la picioarele noastre",
+    "la tribună, la spectatori"
+   ],
+   "Privirea e pe țintă."
+  ],
+  [
+   "Cu fața spre ce stăm la aruncare?",
+   "spre coș",
+   [
+    "spre banca rezervelor, lateral",
+    "spre perete, cu spatele la coș",
+    "spre tavan"
+   ],
+   "Corpul privește coșul."
+  ],
+  [
+   "Cum stau picioarele la aruncare?",
+   "depărtate cât umerii",
+   [
+    "lipite, cu genunchii complet întinși",
+    "unul ridicat în aer",
+    "foarte departe, ca la sfoară"
+   ],
+   "Echilibru bun."
+  ],
+  [
+   "Cum sunt genunchii înainte de aruncare?",
+   "ușor îndoiți",
+   [
+    "complet întinși, țepeni",
+    "lipiți de piept",
+    "pe podea"
+   ],
+   "Genunchii îndoiți dau forță."
+  ],
+  [
+   "Pe ce stă mingea în mâna care aruncă?",
+   "pe degete",
+   [
+    "lipită de palmă, ca într-un castron",
+    "pe încheietură",
+    "pe cot"
+   ],
+   "Pe degete o controlăm."
+  ],
+  [
+   "Ce face mâna care nu aruncă?",
+   "ține mingea ușor, din lateral",
+   [
+    "împinge mingea cât poate de tare",
+    "stă la spate",
+    "stă în buzunar"
+   ],
+   "Doar sprijină."
+  ],
+  [
+   "Unde stă cotul mâinii care aruncă?",
+   "sub minge",
+   [
+    "desfăcut mult în lateral, ca o aripă",
+    "la spate",
+    "pe genunchi"
+   ],
+   "Cotul spre coș."
+  ],
+  [
+   "Ce dă forța aruncării?",
+   "picioarele",
+   [
+    "doar degetele de la mâna care sprijină",
+    "urechile",
+    "doar privirea"
+   ],
+   "Picioarele împing."
+  ],
+  [
+   "Ce dă direcția aruncării?",
+   "brațul și mâna",
+   [
+    "piciorul din spate, ridicat",
+    "genunchiul",
+    "spatele"
+   ],
+   "Brațul arată drumul."
+  ],
+  [
+   "Ce întindem în același timp la aruncare?",
+   "picioarele și brațul",
+   [
+    "doar degetele, fără picioare",
+    "doar gâtul",
+    "nimic"
+   ],
+   "Coordonare."
+  ],
+  [
+   "Cum zboară mingea spre coș?",
+   "în arc",
+   [
+    "drept, la nivelul inelului, foarte jos",
+    "pe jos, rostogolită",
+    "în cerc, în jurul nostru"
+   ],
+   "Mingea vine de sus spre inel."
+  ],
+  [
+   "Ce face încheietura la finalul aruncării?",
+   "se îndoaie, ca la „pa”",
+   [
+    "rămâne țeapănă, fără nicio mișcare",
+    "se strânge pumn",
+    "se rotește spre spate"
+   ],
+   "Finalul mișcării."
+  ],
+  [
+   "Unde rămâne brațul după aruncare?",
+   "întins spre coș",
+   [
+    "lipit de corp, jos",
+    "la spate",
+    "pe cap"
+   ],
+   "Brațul arată coșul."
+  ],
+  [
+   "Arunci cu mâna dreaptă. Ce picior stă puțin în față?",
+   "dreptul",
+   [
+    "stângul",
+    "niciunul, stau cu picioarele lipite",
+    "piciorul stâng, întins mult înapoi"
+   ],
+   "Piciorul de partea mâinii care aruncă."
+  ],
+  [
+   "Arunci cu mâna stângă. Ce picior stă puțin în față?",
+   "stângul",
+   [
+    "dreptul",
+    "niciunul, stau cu picioarele lipite",
+    "piciorul drept, întins mult înapoi"
+   ],
+   "Piciorul de partea mâinii care aruncă."
+  ],
+  [
+   "Aruncarea de pe loc se face cu ambele mâini, la fel de tare.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Aruncă o mână, cealaltă sprijină."
+  ],
+  [
+   "Mingea zboară în arc spre coș.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Arcul ajută mingea să intre."
+  ],
+  [
+   "La aruncare, privim mingea, nu inelul.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Privim inelul."
+  ],
+  [
+   "Mâna care sprijină doar ține mingea ușor.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Ea nu aruncă."
+  ],
+  [
+   "Unde stă mingea înainte de aruncare?",
+   "deasupra capului, puțin în față",
+   [
+    "la piept, cu ambele mâini, jos",
+    "la genunchi",
+    "la spate"
+   ],
+   "Mingea sus, în fața capului."
+  ],
+  [
+   "Pe sub ce trece privirea spre inel?",
+   "pe sub minge",
+   [
+    "pe sub picioare",
+    "pe sub banca rezervelor",
+    "pe sub panou"
+   ],
+   "Mingea e deasupra, privirea trece pe sub ea."
+  ],
+  [
+   "Ce urmărește profesorul la proba de evaluare?",
+   "ținerea mingii și coordonarea",
+   [
+    "doar câte coșuri intră",
+    "culoarea tricoului tău",
+    "cât de tare strigi"
+   ],
+   "Mișcarea corectă contează."
+  ],
+  [
+   "Ce contează cel mai mult la probă?",
+   "mișcarea corectă",
+   [
+    "să intre toate aruncările, oricum",
+    "să arunci cât mai departe",
+    "să arunci cu ochii închiși"
+   ],
+   "Ținerea și coordonarea."
+  ],
+  [
+   "Unde sunt îndreptate vârfurile picioarelor?",
+   "spre coș",
+   [
+    "spre stânga, departe de coș",
+    "spre spate",
+    "în sus"
+   ],
+   "Corpul întreg spre coș."
+  ],
+  [
+   "De ce mâna a doua nu aruncă?",
+   "ca mingea să plece drept",
+   [
+    "ca să aruncăm cu mai multă forță, strâmb",
+    "pentru că doare",
+    "pentru că e interzis să o mișcăm"
+   ],
+   "Două mâini care aruncă trimit mingea strâmb."
+  ],
+  [
+   "Ce formă are drumul mingii până la coș?",
+   "un arc",
+   [
+    "o linie dreaptă, foarte jos",
+    "un zigzag",
+    "un cerc"
+   ],
+   "Mingea urcă și coboară."
+  ],
+  [
+   "De ce mingea trebuie să vină de sus spre inel?",
+   "intră mai ușor",
+   [
+    "ca să lovească tavanul înainte",
+    "ca să atingă panoul mereu",
+    "nu contează"
+   ],
+   "Inelul e deasupra noastră."
+  ],
+  [
+   "Ce faci înainte să arunci?",
+   "mă așez cu fața spre coș",
+   [
+    "mă întorc cu spatele la coș",
+    "închid ochii",
+    "sar de trei ori pe loc"
+   ],
+   "Pregătim poziția."
+  ],
+  [
+   "Ce mișcare fac picioarele în timpul aruncării?",
+   "se întind din genunchi",
+   [
+    "rămân complet nemișcate, ca de lemn",
+    "se ridică pe rând",
+    "sar într-o parte"
+   ],
+   "Întinderea dă forță."
+  ],
+  [
+   "Mingea intră în coș când...",
+   "trece prin inel, de sus",
+   [
+    "atinge doar plasa din exterior",
+    "lovește panoul și cade jos",
+    "atinge podeaua sub coș"
+   ],
+   "Coșul e reușit prin inel."
+  ],
+  [
+   "Aruncarea de pe loc se face fără adversar aproape.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "De obicei, când suntem liberi."
+  ],
+  [
+   "De ce exersăm mult aruncarea de pe loc?",
+   "ca să devină precisă",
+   [
+    "ca să obosim brațul înainte de meci",
+    "ca să stăm pe loc mereu",
+    "nu o exersăm"
+   ],
+   "Repetarea aduce precizie."
+  ],
+  [
+   "Ce faci dacă mingea nu intră?",
+   "încerc din nou, corect",
+   [
+    "mă supăr și plec de pe teren",
+    "arunc mingea în tribună",
+    "renunț la minibaschet"
+   ],
+   "Greșelile ne învață."
+  ],
+  [
+   "Ce parte a mâinii împinge mingea spre coș?",
+   "degetele",
+   [
+    "palma întreagă, lipită",
+    "cotul",
+    "umărul"
+   ],
+   "Degetele dau ultimul impuls."
+  ],
+  [
+   "Câte părți are o aruncare bună?",
+   "trei",
+   [
+    "una singură",
+    "zece",
+    "niciuna"
+   ],
+   "Picioarele, ținerea mingii, mișcarea."
+  ],
+  [
+   "Care e prima parte a aruncării?",
+   "așezarea picioarelor",
+   [
+    "aruncarea mingii direct, fără pregătire",
+    "aplauzele",
+    "săritura"
+   ],
+   "Întâi picioarele."
+  ],
+  [
+   "Ce mână e mâna care aruncă, la un copil dreptaci?",
+   "dreapta",
+   [
+    "stânga, mâna mai slabă",
+    "ambele",
+    "niciuna"
+   ],
+   "Mâna îndemânatică aruncă."
+  ],
+  [
+   "Ce mână e mâna care aruncă, la un copil stângaci?",
+   "stânga",
+   [
+    "dreapta, mereu",
+    "ambele",
+    "niciuna"
+   ],
+   "Mâna îndemânatică aruncă."
+  ],
+  [
+   "Ce înseamnă aruncare „de pe loc”?",
+   "fără să mă deplasez",
+   [
+    "alergând spre coș, din dribling",
+    "sărind de pe bancă",
+    "din pasă"
+   ],
+   "Stăm pe loc."
+  ],
+  [
+   "Unde stă mâna care sprijină?",
+   "pe lateralul mingii",
+   [
+    "sub minge, împingând",
+    "în fața mingii, spre coș",
+    "la spate"
+   ],
+   "Pe lateral."
+  ],
+  [
+   "Ce mână împinge mingea spre coș?",
+   "mâna care aruncă",
+   [
+    "mâna care sprijină",
+    "ambele, la fel",
+    "niciuna"
+   ],
+   "Una aruncă, una sprijină."
+  ],
+  [
+   "La ce înălțime e coșul, pentru copii?",
+   "cel puțin 2,60 m",
+   [
+    "10 metri, ca un bloc",
+    "50 de centimetri",
+    "la nivelul podelei"
+   ],
+   "Coșul e mai jos pentru copii."
+  ],
+  [
+   "Ce face corpul după aruncare?",
+   "rămâne echilibrat",
+   [
+    "cade pe spate, ca să vedem mingea",
+    "se întoarce imediat",
+    "se așază"
+   ],
+   "Echilibru și braț întins."
+  ],
+  [
+   "Ce facem după aruncare, dacă mingea nu intră?",
+   "mergem să o recuperăm",
+   [
+    "ne uităm supărați la coș",
+    "plecăm la bancă",
+    "strigăm"
+   ],
+   "Recuperăm mingea."
+  ],
+  [
+   "Ce minge folosim la aruncări?",
+   "mingea nr. 5",
+   [
+    "mingea medicinală grea",
+    "mingea de tenis",
+    "mingea de fotbal"
+   ],
+   "Mingea de minibaschet."
+  ],
+  [
+   "Ce face mâna care aruncă la final?",
+   "se îndoaie din încheietură",
+   [
+    "se strânge în pumn",
+    "se ascunde la spate",
+    "se rotește spre podea"
+   ],
+   "Încheietura dă rotația mingii."
+  ],
+  [
+   "Un coș reușit din teren aduce...",
+   "2 puncte",
+   [
+    "10 puncte",
+    "niciun punct",
+    "100 de puncte"
+   ],
+   "Coșul din teren valorează 2 puncte."
+  ],
+  [
+   "De ce aruncarea se învață întâi de pe loc?",
+   "e mai simplă",
+   [
+    "e mai grea decât toate celelalte",
+    "e interzisă din mers",
+    "nu se învață întâi"
+   ],
+   "Fără grabă, învățăm mișcarea."
+  ],
+  [
+   "Ce faci cu ochii după ce ai aruncat?",
+   "urmăresc mingea",
+   [
+    "îi închid repede",
+    "mă uit la tribună",
+    "mă uit la podea"
+   ],
+   "Vedem dacă intră sau sare."
+  ],
+  [
+   "Aruncarea de pe loc cere coordonarea picioarelor cu brațul.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Picioarele și brațul împreună."
+  ]
+ ],
+ "normal": [
+  [
+   "De ce piciorul de partea mâinii care aruncă stă puțin în față?",
+   "corpul se aliniază cu coșul",
+   [
+    "ca să ne dezechilibrăm puțin spre lateral",
+    "pentru că așa cere arbitrul",
+    "nu stă în față"
+   ],
+   "Brațul, cotul și piciorul pe aceeași linie."
+  ],
+  [
+   "De ce cotul stă sub minge și spre coș?",
+   "mingea pleacă drept spre coș",
+   [
+    "ca mingea să plece în lateral, spre bancă",
+    "ca să ne doară cotul",
+    "nu contează"
+   ],
+   "Cotul desfăcut trimite mingea strâmb."
+  ],
+  [
+   "Ce se întâmplă dacă cotul e desfăcut în lateral?",
+   "mingea pleacă strâmb",
+   [
+    "mingea pleacă mai drept și mai precis",
+    "nu se întâmplă nimic",
+    "mingea intră sigur"
+   ],
+   "Cotul spre coș."
+  ],
+  [
+   "De ce mingea stă pe degete, nu lipită de palmă?",
+   "o controlăm mai bine",
+   [
+    "ca să ne alunece din mână mai repede",
+    "ca să fie mai grea",
+    "nu contează"
+   ],
+   "Degetele dau precizie."
+  ],
+  [
+   "Ce se întâmplă dacă mâna care sprijină împinge și ea?",
+   "mingea pleacă strâmb",
+   [
+    "mingea pleacă mult mai precis",
+    "nimic, e chiar mai bine",
+    "mingea zboară drept în coș"
+   ],
+   "Doar o mână aruncă."
+  ],
+  [
+   "De ce picioarele trebuie să lucreze împreună cu brațul?",
+   "picioarele dau forța",
+   [
+    "ca brațul să obosească mai repede",
+    "pentru că așa e mai frumos",
+    "nu trebuie"
+   ],
+   "Forța vine de jos."
+  ],
+  [
+   "Ce se întâmplă dacă aruncăm doar din braț, cu picioarele întinse?",
+   "mingea ajunge rar la coș",
+   [
+    "mingea zboară mai departe și mai sus",
+    "nu se întâmplă nimic",
+    "intră mai des"
+   ],
+   "Fără picioare, aruncarea e slabă."
+  ],
+  [
+   "Ce înseamnă „coordonarea membrelor inferioare și superioare”?",
+   "picioarele și brațele lucrează împreună",
+   [
+    "picioarele lucrează, brațele stau",
+    "brațele lucrează, picioarele dorm",
+    "nu are legătură"
+   ],
+   "Membre inferioare = picioare, superioare = brațe."
+  ],
+  [
+   "Ce sunt „membrele inferioare”?",
+   "picioarele",
+   [
+    "brațele, de la umăr la degete",
+    "capul și gâtul",
+    "ochii"
+   ],
+   "Inferior înseamnă jos."
+  ],
+  [
+   "Ce sunt „membrele superioare”?",
+   "brațele",
+   [
+    "picioarele, de la șold la glezne",
+    "genunchii",
+    "spatele"
+   ],
+   "Superior înseamnă sus."
+  ],
+  [
+   "Ce înseamnă „poziția corectă de ținere a mingii”?",
+   "pe degete, cu sprijin lateral",
+   [
+    "lipită de palme, cu ambele mâini egale",
+    "cu pumnii strânși",
+    "pe un singur deget"
+   ],
+   "Mâna care aruncă și mâna care sprijină."
+  ],
+  [
+   "De ce încheietura se îndoaie la final?",
+   "mingea primește o rotație bună",
+   [
+    "ca să ne doară mâna după aruncare",
+    "ca mingea să cadă lângă noi",
+    "nu se îndoaie"
+   ],
+   "Mingea se rotește înapoi și intră mai moale."
+  ],
+  [
+   "De ce mingea zboară în arc, nu drept?",
+   "intră mai ușor în inel",
+   [
+    "ca să lovească tavanul sălii",
+    "ca să nu ajungă la coș",
+    "nu zboară în arc"
+   ],
+   "De sus, inelul pare mai mare."
+  ],
+  [
+   "Ce greșeală face cine aruncă cu ochii la minge?",
+   "nu vede ținta",
+   [
+    "aruncă mai precis decât ceilalți",
+    "nu greșește deloc",
+    "vede mai bine coșul"
+   ],
+   "Privim inelul."
+  ],
+  [
+   "Ce greșeală face cine stă cu un umăr spre coș, întors lateral?",
+   "aruncarea pleacă strâmb",
+   [
+    "aruncă mai drept și mai sigur",
+    "nicio greșeală",
+    "e poziția perfectă"
+   ],
+   "Fața spre coș."
+  ],
+  [
+   "Ce face brațul la final, dacă aruncarea e corectă?",
+   "rămâne întins spre coș",
+   [
+    "se lasă repede în jos, lângă corp",
+    "se duce la spate",
+    "se ascunde"
+   ],
+   "Brațul arată coșul."
+  ],
+  [
+   "De ce rămâne brațul întins spre coș după aruncare?",
+   "arată că mișcarea a fost completă",
+   [
+    "ca să salutăm spectatorii din tribună",
+    "ca să ne odihnim",
+    "nu rămâne"
+   ],
+   "Finalul complet."
+  ],
+  [
+   "Ce înseamnă că mișcarea e „completă”?",
+   "brațul s-a întins de tot, încheietura s-a îndoit",
+   [
+    "brațul s-a oprit la jumătate, îndoit",
+    "nu am aruncat",
+    "am aruncat cu ambele mâini"
+   ],
+   "Mișcarea întreagă, până la capăt."
+  ],
+  [
+   "Un coleg aruncă și mingea cade mereu scurt. Ce îi spui?",
+   "să folosească mai mult picioarele",
+   [
+    "să arunce doar din încheietură, mai încet",
+    "să arunce cu ochii închiși",
+    "să stea mai departe"
+   ],
+   "Picioarele dau forța."
+  ],
+  [
+   "Un coleg aruncă și mingea pleacă mereu în stânga. Ce poate verifica?",
+   "dacă cotul e sub minge, spre coș",
+   [
+    "dacă tricoul e bine băgat în pantaloni",
+    "culoarea mingii",
+    "dacă strigă"
+   ],
+   "Cotul desfăcut strică direcția."
+  ],
+  [
+   "Ce face corpul în timpul aruncării?",
+   "se ridică odată cu brațul",
+   [
+    "se lasă pe spate, departe de coș",
+    "se apleacă spre podea",
+    "se întoarce"
+   ],
+   "Corpul urcă."
+  ],
+  [
+   "Ce ordine e corectă la aruncare?",
+   "privesc inelul, îndoi genunchii, întind picioarele și brațul",
+   [
+    "întind brațul, apoi îndoi genunchii și privesc podeaua",
+    "arunc, apoi mă uit la coș",
+    "nu există ordine"
+   ],
+   "Pașii aruncării."
+  ],
+  [
+   "Ce poziție are mâna care aruncă sub minge?",
+   "palma spre coș, degetele răsfirate",
+   [
+    "palma spre podea, degetele strânse",
+    "pumnul strâns",
+    "palma spre mine"
+   ],
+   "Mâna pregătită."
+  ],
+  [
+   "Când întindem picioarele, la începutul sau la sfârșitul aruncării?",
+   "odată cu brațul",
+   [
+    "după ce mingea a intrat deja în coș",
+    "înainte de a ține mingea",
+    "niciodată"
+   ],
+   "Împreună, în același timp."
+  ],
+  [
+   "Ce greșeală face cine sare foarte tare la aruncarea de pe loc?",
+   "își pierde echilibrul și precizia",
+   [
+    "aruncă mult mai precis",
+    "nicio greșeală",
+    "aruncă perfect"
+   ],
+   "De pe loc, ne ridicăm, nu sărim mult."
+  ],
+  [
+   "Ce înseamnă să ai „echilibru” la aruncare?",
+   "stai stabil, fără să cazi",
+   [
+    "te clatini dintr-o parte în alta",
+    "stai pe un picior",
+    "cazi pe spate"
+   ],
+   "Echilibrul ajută precizia."
+  ],
+  [
+   "De ce mâna care sprijină se ia de pe minge chiar înainte de aruncare?",
+   "ca să nu împingă mingea",
+   [
+    "ca să prindă mingea înapoi",
+    "ca să salute",
+    "nu se ia"
+   ],
+   "Mingea pleacă doar din mâna care aruncă."
+  ],
+  [
+   "Ce ajută la o aruncare precisă?",
+   "aceeași mișcare, repetată",
+   [
+    "o mișcare nouă la fiecare aruncare",
+    "aruncări cu ochii închiși",
+    "aruncări cât mai tari"
+   ],
+   "Repetarea aduce siguranță."
+  ],
+  [
+   "De ce e bine să exersăm aproape de coș, la început?",
+   "învățăm mișcarea corect",
+   [
+    "ca să nu ajungem la coș",
+    "pentru că departe e interzis",
+    "nu e bine"
+   ],
+   "Aproape, apoi tot mai departe."
+  ],
+  [
+   "Ce faci după ce aruncările de aproape îți reușesc?",
+   "mă îndepărtez puțin câte puțin",
+   [
+    "arunc doar de la jumătatea terenului",
+    "renunț la exercițiu",
+    "arunc cu ochii închiși"
+   ],
+   "Treptat, mai departe."
+  ],
+  [
+   "Ce poziție au umerii la aruncare?",
+   "spre coș",
+   [
+    "unul spre coș, celălalt spre tribună",
+    "ridicați la urechi, încordați",
+    "în jos, lăsați"
+   ],
+   "Umerii spre coș."
+  ],
+  [
+   "Cum ajută privirea la inel?",
+   "ochii ghidează brațul",
+   [
+    "ochii obosesc și brațul greșește",
+    "nu ajută deloc",
+    "ne ajută să vedem tribuna"
+   ],
+   "Privirea pe țintă."
+  ],
+  [
+   "Ce înseamnă „cu o mână de deasupra capului”?",
+   "mingea pleacă de sus, dintr-o mână",
+   [
+    "mingea pleacă de la piept, din ambele mâini",
+    "mingea pleacă de la genunchi",
+    "mingea pleacă de pe podea"
+   ],
+   "Numele procedeului."
+  ],
+  [
+   "De ce aruncarea de pe loc e potrivită pentru aruncările libere?",
+   "stăm pe loc, nimeni nu ne apără",
+   [
+    "pentru că la aruncarea liberă alergăm",
+    "pentru că e interzisă altfel",
+    "nu e potrivită"
+   ],
+   "Aruncarea liberă e de pe loc."
+  ],
+  [
+   "Ce face un jucător bun înainte de fiecare aruncare de pe loc?",
+   "își verifică poziția",
+   [
+    "se grăbește și aruncă fără să se uite",
+    "se uită la tribună",
+    "sare de trei ori"
+   ],
+   "Poziția întâi."
+  ],
+  [
+   "Ce faci dacă mingea lovește partea din față a inelului?",
+   "folosesc mai mult picioarele",
+   [
+    "arunc mai încet, doar din braț",
+    "nu fac nimic",
+    "arunc cu ambele mâini"
+   ],
+   "Mingea a fost prea scurtă."
+  ],
+  [
+   "Ce faci dacă mingea trece peste inel, prea lung?",
+   "împing puțin mai ușor",
+   [
+    "împing și mai tare",
+    "arunc cu ochii închiși",
+    "mă apropii de tot"
+   ],
+   "Mingea a fost prea puternică."
+  ],
+  [
+   "De ce trebuie ca mingea să aibă o rotație înapoi?",
+   "sare mai moale din inel",
+   [
+    "sare mai tare, departe de coș",
+    "nu are rotație",
+    "se oprește în aer"
+   ],
+   "Rotația vine din încheietură."
+  ],
+  [
+   "Cine poate înscrie de pe loc la minibaschet?",
+   "orice jucător",
+   [
+    "doar cel mai înalt jucător",
+    "doar căpitanul",
+    "doar fetele"
+   ],
+   "Toți exersează aruncarea."
+  ],
+  [
+   "Ce faci dacă îți tremură brațul de oboseală?",
+   "fac o pauză și respir",
+   [
+    "arunc și mai repede",
+    "nu spun nimic",
+    "arunc cu cealaltă mână"
+   ],
+   "Odihna ajută precizia."
+  ],
+  [
+   "De ce aruncăm cu mâna îndemânatică la început?",
+   "o controlăm mai bine",
+   [
+    "pentru că e interzisă cealaltă",
+    "pentru că e mai slabă",
+    "nu aruncăm"
+   ],
+   "Învățăm cu mâna bună."
+  ],
+  [
+   "Ce poate face un coleg ca să te ajute la exercițiul de aruncare?",
+   "să-mi dea mingea înapoi și să-mi spună ce vede",
+   [
+    "să stea în fața mea, cu mâinile pe ochii mei",
+    "să mă împingă când arunc",
+    "nimic"
+   ],
+   "Colegul ne ajută."
+  ],
+  [
+   "Ce cuvânt descrie bine mișcarea picioarelor la aruncare?",
+   "împing",
+   [
+    "stau",
+    "dorm",
+    "aleargă"
+   ],
+   "Picioarele împing în podea."
+  ],
+  [
+   "Ce cuvânt descrie bine mișcarea încheieturii la final?",
+   "se îndoaie",
+   [
+    "se blochează",
+    "se strânge",
+    "se întoarce în spate"
+   ],
+   "Ca la „pa”."
+  ],
+  [
+   "Ce greșeală face cine ține mingea la piept și o împinge cu ambele mâini spre coș?",
+   "nu face aruncarea cu o mână",
+   [
+    "face perfect aruncarea cu o mână",
+    "nicio greșeală",
+    "aruncă mai precis"
+   ],
+   "E alt procedeu, nu cel învățat."
+  ],
+  [
+   "Ce face un jucător după un coș reușit?",
+   "se întoarce în apărare",
+   [
+    "se oprește și se laudă",
+    "se așază pe podea",
+    "pleacă din teren"
+   ],
+   "Jocul continuă."
+  ],
+  [
+   "Ce faci înainte să arunci, dacă un coleg e mai aproape de coș și liber?",
+   "îi pasez",
+   [
+    "arunc oricum, de departe",
+    "țin mingea",
+    "mă supăr"
+   ],
+   "Colegul liber aproape are o aruncare mai ușoară."
+  ],
+  [
+   "De ce aruncarea de pe loc cere calm?",
+   "graba strică mișcarea",
+   [
+    "calmul te face să ratezi",
+    "nu cere calm",
+    "pentru că așa spune adversarul"
+   ],
+   "Calmul ajută precizia."
+  ],
+  [
+   "Ce rol are respirația înainte de aruncarea liberă?",
+   "ne liniștește",
+   [
+    "ne grăbește",
+    "ne oprește",
+    "nu are niciun rol"
+   ],
+   "O respirație adâncă, apoi aruncarea."
+  ],
+  [
+   "De ce exersăm aruncarea și când suntem obosiți?",
+   "în meci aruncăm și obosiți",
+   [
+    "ca să ne doară mâinile",
+    "ca să nu mai aruncăm",
+    "nu exersăm"
+   ],
+   "Meciul cere și asta."
+  ],
+  [
+   "Ce faci dacă aruncarea ta a lovit doar panoul și a ieșit?",
+   "mă uit unde a greșit mingea și corectez",
+   [
+    "arunc data viitoare cu ochii închiși",
+    "nu mai arunc deloc la coș",
+    "dau vina pe panou"
+   ],
+   "Fiecare ratare ne arată ce corectăm."
+  ],
+  [
+   "De ce numărăm în gând „îndoi – întind” la aruncare?",
+   "ca picioarele și brațul să lucreze împreună",
+   [
+    "ca să uităm de coș și de minge",
+    "ca să aruncăm mai târziu decât trebuie",
+    "nu numărăm"
+   ],
+   "Ritmul ne ajută coordonarea."
+  ]
+ ],
+ "greu": [
+  [
+   "Ce combinație arată o ținere corectă a mingii?",
+   "mingea pe degete, mâna a doua pe lateral, cotul sub minge",
+   [
+    "mingea în ambele palme, lipită, cu coatele desfăcute în lateral, ca niște aripi",
+    "mingea pe pumn",
+    "mingea pe încheietură, cotul în spate"
+   ],
+   "Cele trei semne ale ținerii corecte."
+  ],
+  [
+   "Ce combinație arată o coordonare corectă?",
+   "genunchii se întind odată cu brațul",
+   [
+    "brațul aruncă, apoi după o secundă se întind genunchii",
+    "genunchii stau întinși tot timpul",
+    "niciuna"
+   ],
+   "Totul în același timp."
+  ],
+  [
+   "Ce înseamnă că aruncarea e „o singură mișcare”?",
+   "picioare, corp și braț lucrează legat",
+   [
+    "fiecare parte se mișcă pe rând, cu pauze lungi",
+    "doar brațul lucrează",
+    "nu e o mișcare"
+   ],
+   "Mișcare continuă, de jos în sus."
+  ],
+  [
+   "De ce forța vine de jos, din picioare?",
+   "picioarele au mușchi puternici",
+   [
+    "pentru că brațele nu au voie să ajute",
+    "pentru că mingea e pe podea",
+    "nu vine de jos"
+   ],
+   "Picioarele dau forța, brațul direcția."
+  ],
+  [
+   "Ce se întâmplă dacă genunchii se întind înainte ca brațul să plece?",
+   "forța se pierde",
+   [
+    "forța crește de două ori",
+    "nimic",
+    "mingea intră sigur"
+   ],
+   "Coordonarea greșită."
+  ],
+  [
+   "Ce se întâmplă dacă brațul pleacă înainte ca genunchii să se întindă?",
+   "aruncarea e mai slabă",
+   [
+    "aruncarea e mai puternică",
+    "mingea zboară mai sus",
+    "nu se întâmplă nimic"
+   ],
+   "Picioarele și brațul împreună."
+  ],
+  [
+   "Ce linie ar trebui să formeze mâna, cotul și piciorul din față?",
+   "o linie spre coș",
+   [
+    "un cerc în jurul mingii",
+    "un zigzag",
+    "o linie spre tribună"
+   ],
+   "Alinierea ajută direcția."
+  ],
+  [
+   "De ce alinierea mână – cot – picior ajută aruncarea?",
+   "mingea pleacă drept spre coș",
+   [
+    "mingea pleacă spre banca rezervelor, mai sigur",
+    "nu ajută",
+    "mingea pleacă mai lent"
+   ],
+   "Totul pe aceeași linie."
+  ],
+  [
+   "Un jucător aruncă cu mâna dreaptă, cu piciorul stâng în față. Ce corectează?",
+   "pune dreptul puțin în față",
+   [
+    "pune stângul și mai în față",
+    "nu corectează nimic",
+    "sare pe un picior"
+   ],
+   "Piciorul de partea mâinii care aruncă."
+  ],
+  [
+   "Ce diferență e între aruncarea azvârlită de la joc și aruncarea la coș?",
+   "la coș, piciorul mâinii care aruncă stă în față",
+   [
+    "la coș, piciorul opus stă mereu mult în față",
+    "nu e nicio diferență",
+    "la coș nu folosim picioarele"
+   ],
+   "La coș ne aliniem cu coșul."
+  ],
+  [
+   "Care e rolul arcului în aruncare?",
+   "mingea coboară spre inel și intră mai ușor",
+   [
+    "mingea lovește tavanul și coboară încet spre panou",
+    "mingea trece pe sub inel",
+    "nu are rol"
+   ],
+   "De sus, inelul e o țintă mai mare."
+  ],
+  [
+   "Ce greșeală face cine aruncă „plat”, fără arc?",
+   "mingea lovește inelul în față",
+   [
+    "mingea intră mai ușor, pentru că merge drept",
+    "nicio greșeală",
+    "mingea zboară prea sus"
+   ],
+   "Aruncarea plată e mai greu de băgat."
+  ],
+  [
+   "Ce greșeală face cine aruncă foarte înalt, aproape spre tavan?",
+   "pierde direcția și forța",
+   [
+    "aruncă perfect de fiecare dată",
+    "nu greșește",
+    "mingea intră mai repede"
+   ],
+   "Arcul trebuie să fie potrivit."
+  ],
+  [
+   "Ce rol are mâna care sprijină până în ultima clipă?",
+   "ține mingea echilibrată",
+   [
+    "împinge mingea cel mai tare",
+    "ascunde mingea de adversar",
+    "nu are rol"
+   ],
+   "Sprijinul, nu aruncarea."
+  ],
+  [
+   "De ce degetele mâinii care aruncă sunt răsfirate?",
+   "controlează mai bine mingea",
+   [
+    "ca mingea să alunece din mână",
+    "ca să fie mâna mai mică",
+    "nu sunt răsfirate"
+   ],
+   "Mai mult contact, mai multă precizie."
+  ],
+  [
+   "Care e ultima parte a corpului care atinge mingea?",
+   "vârfurile degetelor",
+   [
+    "palma întreagă, lipită de minge",
+    "cotul",
+    "umărul"
+   ],
+   "Degetele dau ultimul impuls."
+  ],
+  [
+   "Ce arată un final corect al aruncării?",
+   "brațul întins, încheietura îndoită spre coș",
+   [
+    "brațul îndoit, cu mâna dusă repede la spate",
+    "brațul jos, pumnul strâns",
+    "mâna pe cap"
+   ],
+   "Semnul aruncării complete."
+  ],
+  [
+   "Ce greșeală face cine se uită la mâna lui când aruncă?",
+   "nu vede inelul",
+   [
+    "aruncă mai precis",
+    "nicio greșeală",
+    "vede mai bine"
+   ],
+   "Privirea pe inel."
+  ],
+  [
+   "Cum se leagă aruncarea de poziția fundamentală?",
+   "pornim din poziția fundamentală, cu fața spre coș",
+   [
+    "nu au nicio legătură",
+    "aruncăm din poziția culcat",
+    "aruncăm din poziția de drepți, țeapănă"
+   ],
+   "Poziția de bază."
+  ],
+  [
+   "Ce înseamnă că profesorul notează „ținerea mingii” la probă?",
+   "verifică degetele, sprijinul și cotul",
+   [
+    "verifică dacă mingea e curată și umflată bine",
+    "verifică doar dacă a intrat",
+    "verifică dacă strigi"
+   ],
+   "Criteriul de evaluare."
+  ],
+  [
+   "Ce înseamnă că profesorul notează „coordonarea” la probă?",
+   "verifică dacă picioarele și brațul lucrează împreună",
+   [
+    "verifică dacă alergi cât mai repede",
+    "verifică doar coșurile reușite",
+    "verifică dacă vorbești"
+   ],
+   "Al doilea criteriu."
+  ],
+  [
+   "Un copil înscrie, dar aruncă cu ambele mâini de la piept. Ce va observa profesorul?",
+   "că nu a folosit procedeul cerut",
+   [
+    "că a făcut perfect proba, pentru că a înscris",
+    "că a câștigat meciul",
+    "nimic"
+   ],
+   "Proba cere aruncarea cu o mână de deasupra capului."
+  ],
+  [
+   "Un copil ratează, dar ține corect mingea și se mișcă coordonat. Cum e mișcarea?",
+   "corectă; precizia vine cu exercițiul",
+   [
+    "greșită, pentru că mingea nu a intrat",
+    "interzisă",
+    "nu contează"
+   ],
+   "Mișcarea corectă e cea care contează."
+  ],
+  [
+   "De ce o aruncare bună e mai importantă decât un coș norocos?",
+   "mișcarea bună aduce coșuri mereu",
+   [
+    "pentru că norocul e interzis de regulamentul jocului",
+    "pentru că un coș nu contează",
+    "nu e mai importantă"
+   ],
+   "Tehnica corectă se repetă."
+  ],
+  [
+   "Ce greșeală face cine ține cotul desfăcut și mâna sub minge strâmb?",
+   "mingea se rotește greșit și pleacă strâmb",
+   [
+    "mingea pleacă mai bine, cu mai multă forță",
+    "nicio greșeală",
+    "mingea intră mereu"
+   ],
+   "Cotul sub minge."
+  ],
+  [
+   "De ce încheietura dă mingii o rotație înapoi?",
+   "mingea sare mai moale din inel",
+   [
+    "mingea sare mai tare, peste panou",
+    "nu dă nicio rotație",
+    "mingea se oprește în aer"
+   ],
+   "Rotația ajută mingea să intre."
+  ],
+  [
+   "Ce exercițiu ajută la ținerea corectă a mingii?",
+   "aruncări ușoare în sus, cu o mână, prinse de aceeași mână",
+   [
+    "aruncări cât mai tari spre perete",
+    "dribling cu ochii închiși",
+    "alergare"
+   ],
+   "Simțim mingea pe degete."
+  ],
+  [
+   "Ce exercițiu ajută la coordonare?",
+   "aruncări aproape de coș, întinzând genunchii odată cu brațul",
+   [
+    "aruncări stând pe scaun, fără să folosim deloc picioarele",
+    "aruncări cu ochii închiși",
+    "alergare de viteză"
+   ],
+   "Coordonarea se exersează aproape de coș."
+  ],
+  [
+   "Ce înseamnă „mâna care aruncă” și „mâna care sprijină”, pe scurt?",
+   "una împinge, cealaltă doar ține echilibrul",
+   [
+    "ambele împing la fel de tare",
+    "ambele stau la spate",
+    "una aruncă, cealaltă lovește mingea"
+   ],
+   "Roluri diferite."
+  ],
+  [
+   "De ce copiii folosesc un coș mai jos, de cel puțin 2,60 m?",
+   "ca să poată arunca corect, fără să forțeze",
+   [
+    "ca să nu mai trebuiască să arunce deloc la coș",
+    "pentru că mingea e mai grea",
+    "nu folosesc"
+   ],
+   "Coșul pe măsura lor."
+  ],
+  [
+   "Ce se întâmplă cu tehnica dacă arunci de prea departe, la început?",
+   "forțezi și strici mișcarea",
+   [
+    "tehnica devine mai bună",
+    "nimic",
+    "mingea intră mai des"
+   ],
+   "Pornim de aproape."
+  ],
+  [
+   "Care e ordinea bună de exersare?",
+   "aproape de coș, apoi tot mai departe",
+   [
+    "de departe, de la mijlocul terenului, apoi tot mai aproape",
+    "doar cu ochii închiși",
+    "doar de pe bancă"
+   ],
+   "Treptat."
+  ],
+  [
+   "De ce ne pregătim poziția înainte de fiecare aruncare liberă?",
+   "o mișcare repetată la fel devine sigură",
+   [
+    "pentru că arbitrul ne cere să facem un dans înainte",
+    "pentru că e frumos",
+    "nu ne pregătim"
+   ],
+   "Rutina ajută precizia."
+  ],
+  [
+   "Ce poate face un jucător ca să se liniștească înainte de o aruncare liberă?",
+   "respiră adânc și își verifică poziția",
+   [
+    "se grăbește să arunce imediat",
+    "se uită la tribună și strigă",
+    "se ceartă"
+   ],
+   "Calm și poziție."
+  ],
+  [
+   "Ce combinație e greșită?",
+   "cotul desfăcut – aruncare dreaptă",
+   [
+    "cotul sub minge – aruncare dreaptă",
+    "privirea la inel – precizie",
+    "picioarele împing – forță"
+   ],
+   "Cotul desfăcut strică direcția."
+  ],
+  [
+   "Ce combinație e corectă?",
+   "picioarele dau forța, brațul dă direcția",
+   [
+    "brațul dă forța, iar picioarele stau complet nemișcate",
+    "ochii dau forța",
+    "niciuna"
+   ],
+   "Rolurile în aruncare."
+  ],
+  [
+   "De ce mingea pleacă de deasupra capului, nu de la piept, la aruncarea cu o mână?",
+   "e mai greu de blocat și zboară în arc",
+   [
+    "e mai ușor de blocat de adversar",
+    "pentru că pieptul e interzis",
+    "nu contează"
+   ],
+   "Sus, mingea e greu de atins."
+  ],
+  [
+   "Ce face un coleg care te urmărește la exercițiu ca „observator”?",
+   "îți spune ce ai făcut bine și ce poți corecta",
+   [
+    "îți spune doar că nu știi să arunci și râde",
+    "te împinge",
+    "nu face nimic"
+   ],
+   "Colegul ne ajută să ne corectăm."
+  ],
+  [
+   "Ce înseamnă să arunci „fluid”?",
+   "mișcarea curge fără opriri",
+   [
+    "mișcarea se oprește de mai multe ori",
+    "arunci cu apă",
+    "arunci foarte încet"
+   ],
+   "O mișcare legată."
+  ],
+  [
+   "Cum îți dai seama că ai aruncat doar din braț?",
+   "genunchii au rămas întinși",
+   [
+    "genunchii s-au întins odată cu brațul",
+    "ai sărit sus",
+    "ai privit inelul"
+   ],
+   "Picioarele nu au lucrat."
+  ],
+  [
+   "De ce aruncarea liberă reușită contează mult?",
+   "aduce 1 punct, fără apărător",
+   [
+    "aduce 10 puncte",
+    "nu contează",
+    "aduce 3 puncte, mereu"
+   ],
+   "Fără apărător, trebuie să fim siguri."
+  ],
+  [
+   "Ce face un jucător după ce aruncă, de pe loc, în timpul jocului?",
+   "urmărește mingea și merge la recuperare",
+   [
+    "se întoarce cu spatele la coș și pleacă la bancă",
+    "se așază",
+    "se uită la tribună"
+   ],
+   "Mingea ratată poate fi recuperată."
+  ],
+  [
+   "Ce rol are încălzirea umerilor înainte de aruncări?",
+   "umerii se mișcă larg și ușor",
+   [
+    "umerii se blochează",
+    "nu are rol",
+    "umerii obosesc"
+   ],
+   "Mobilitatea umărului ajută aruncarea."
+  ],
+  [
+   "Ce calitate motrică e cea mai folosită la aruncarea de pe loc?",
+   "coordonarea și precizia",
+   [
+    "rezistența la alergare lungă",
+    "viteza de deplasare",
+    "forța statică a spatelui"
+   ],
+   "Precizia duce mingea în coș."
+  ],
+  [
+   "Un coleg aruncă bine aproape, dar greșește de departe. Ce să facă?",
+   "să se îndepărteze încet, păstrând mișcarea",
+   [
+    "să arunce doar de departe, mai tare",
+    "să renunțe",
+    "să arunce cu ochii închiși"
+   ],
+   "Treptat."
+  ],
+  [
+   "De ce mișcarea trebuie să rămână aceeași și de aproape, și de mai departe?",
+   "doar forța picioarelor se schimbă",
+   [
+    "pentru că distanța nu contează deloc",
+    "trebuie să se schimbe complet",
+    "nu rămâne"
+   ],
+   "Mișcarea e aceeași, forța crește."
+  ],
+  [
+   "Ce adaptăm când aruncăm de mai departe?",
+   "mai multă forță din picioare",
+   [
+    "mâna a doua împinge și ea, cât poate",
+    "aruncăm cu ochii închiși",
+    "nu adaptăm nimic"
+   ],
+   "Picioarele dau mai mult."
+  ],
+  [
+   "Ce greșeală face cine se lasă pe spate la aruncare?",
+   "mingea pleacă prea sus și scurt",
+   [
+    "aruncă mai precis și mai sigur decât ceilalți",
+    "nicio greșeală",
+    "mingea intră mai sigur"
+   ],
+   "Corpul urcă vertical."
+  ],
+  [
+   "Cum ar trebui să se miște corpul la aruncarea de pe loc?",
+   "în sus, vertical",
+   [
+    "pe spate, departe de coș",
+    "într-o parte",
+    "în jos"
+   ],
+   "Ne ridicăm drept."
+  ],
+  [
+   "Ce faci dacă un apărător vine spre tine înainte să arunci?",
+   "pasez sau driblez",
+   [
+    "arunc oricum, cu ochii închiși",
+    "mă opresc și țin mingea sus",
+    "îl împing"
+   ],
+   "Aruncarea de pe loc cere loc liber."
+  ],
+  [
+   "De ce e importantă aruncarea de pe loc pentru echipă?",
+   "coșurile aduc puncte",
+   [
+    "pentru că pasele nu contează",
+    "nu e importantă",
+    "pentru că oprește jocul"
+   ],
+   "Echipa înscrie prin aruncări."
+  ],
+  [
+   "Ce poate face un copil acasă pentru aruncare, fără coș?",
+   "aruncă ușor mingea în sus, cu o mână, prinzând-o",
+   [
+    "aruncă mingea în geam",
+    "nu poate face nimic",
+    "aruncă spre lustră"
+   ],
+   "Simte mingea pe degete, în siguranță."
+  ]
+ ]
+}

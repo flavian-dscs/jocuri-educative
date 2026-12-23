@@ -516,8 +516,9 @@ let citire = 0; // numărul citirii de acum: o citire nouă (sau un răspuns) o 
 let faraServer = false; // serverul n-are vocea lui Kooli (de ex. fără cheie): nu-l mai întrebăm în sesiunea asta
 const preluate = new Map(); // url → Promise<blobUrl|null>
 const lipsesc = new Set(); // fișierele înregistrate care nu există (încă): nu le mai cerem în sesiunea asta
-const STRAINE = { engleza: 'en-GB', franceza: 'fr-FR', germana: 'de-DE' };
-const DIACRITICE = /[ăâîșțşţ]/i;
+const STRAINE = { engleza: 'en-GB', franceza: 'fr-FR', germana: 'de-DE', spaniola: 'es-ES', italiana: 'it-IT' };
+const DIACRITICE = { test: (x) => eRomanesc(String(x)) };
+const eRomanesc = (x) => /[ășțşţ]/i.test(x) || (/[âî]/i.test(x) && !/[éèêëçàùûôœ’']|(^|\s)(le|la|les|un|une|des|du)(\s|$)/i.test(x)); // â/î sunt și în franceză (gâteau, s’il te plaît): acolo nu înseamnă română
 function preia(url) {
   if (lipsesc.has(url)) return Promise.resolve(null);
   if (!preluate.has(url))
@@ -571,13 +572,14 @@ const lumineaza = (el, da) => el?.classList.toggle('kooli-citeste', da);
 const faraEmoji = (t) => String(t ?? '').replace(/\p{Extended_Pictographic}|\uFE0F|\u200D|[\u{1F1E6}-\u{1F1FF}]/gu, ' ').replace(/\s+/g, ' ').trim();
 const VARIANTE = '.variante .varianta, .f-variante .f-varianta';
 /** Kooli spune un text (de ex. o curiozitate, un exponat din Muzeu, numele cubului ales), cu vocea lui înregistrată.
- * voce: alt personaj cu vocea înregistrată (de ex. 'poni', la lecțiile de șah); fără ea, Kooli. */
-export async function spuneText(t, { voce } = {}) {
+ * voce: alt personaj cu vocea înregistrată (de ex. 'poni', la lecțiile de șah); fără ea, Kooli.
+ * lang: limba textului (de ex. 'es-ES' pentru un cuvânt spaniol, la „🎤 Repetă după mine”); implicit româna. */
+export async function spuneText(t, { voce, lang = 'ro-RO' } = {}) {
   cititor.opreste();
   const id = citire;
   const cheie = faraEmoji(t);
   if (!cheie) return;
-  await pregateste(cheie, 'ro-RO', id, (window.Joc?.vorbit || faraEmoji)(t).trim(), voce)();
+  await pregateste(cheie, lang, id, (window.Joc?.vorbit || faraEmoji)(t).trim(), voce)();
 }
 export const cititor = {
   opreste() {

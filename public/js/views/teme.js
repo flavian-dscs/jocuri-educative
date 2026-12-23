@@ -39,7 +39,7 @@ export function arataLink(t) {
 export function pickerLectii(cls, L, lessons, onChange) {
   const alese = new Set(lessons);
   const materii = new Set();
-  const grupe = L && cls.grade >= 1 && cls.grade <= 4 ? lectiiPeMaterii(L, cls.grade) : [];
+  const grupe = L && cls.grade >= 0 && cls.grade <= 4 ? lectiiPeMaterii(L, cls.grade) : []; // 0 = clasa pregătitoare
   let activa = (lessons[0] && L?.gaseste(lessons[0]) && L.materieJoc(L.gaseste(lessons[0]).subject)) || grupe[0]?.subject;
   const rezumat = h('div', { class: 'muted small' });
   const taburi = h('div', { class: 'actions' });

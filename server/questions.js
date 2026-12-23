@@ -26,6 +26,8 @@ const SUBJECTS = {
   sport: 'Sport și olimpism',
   franceza: 'Limba franceză',
   germana: 'Limba germană',
+  spaniola: 'Limba spaniolă',
+  italiana: 'Limba italiană',
 };
 
 const KINDS = {

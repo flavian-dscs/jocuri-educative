@@ -1,0 +1,1558 @@
+{
+ "id": "4-minihandbal-driblingul",
+ "titlu": "Driblingul pe loc și din deplasare. Dublul dribling",
+ "clasa": 4,
+ "materie": "minihandbal",
+ "usor": [
+  [
+   "Ce este driblingul?",
+   "baterea mingii de podea cu o mână",
+   [
+    "aruncarea mingii la poartă din săritură",
+    "pasa la un coleg",
+    "lovirea mingii cu piciorul"
+   ],
+   "Driblăm ca să înaintăm cu mingea."
+  ],
+  [
+   "Cu câte mâini driblăm la handbal?",
+   "cu o mână",
+   [
+    "cu ambele mâini deodată, lipite",
+    "cu piciorul",
+    "cu capul"
+   ],
+   "O singură mână."
+  ],
+  [
+   "Cu ce împingem mingea la dribling?",
+   "cu degetele",
+   [
+    "cu pumnul strâns",
+    "cu cotul",
+    "cu genunchiul"
+   ],
+   "Degetele răsfirate."
+  ],
+  [
+   "Cum stau degetele la dribling?",
+   "răsfirate",
+   [
+    "strânse pumn",
+    "lipite unul de altul și țepene",
+    "încrucișate"
+   ],
+   "Degetele cuprind mingea."
+  ],
+  [
+   "Până unde urcă mingea la dribling?",
+   "până la șold",
+   [
+    "până deasupra capului, la tavan",
+    "până la genunchi",
+    "până la umăr, mereu"
+   ],
+   "Nu mai sus de șold."
+  ],
+  [
+   "Unde privim când driblăm?",
+   "la joc și la colegi",
+   [
+    "doar la minge, tot timpul",
+    "la podea",
+    "la tavan"
+   ],
+   "Capul sus."
+  ],
+  [
+   "Ce mișcare a mâinii împinge mingea?",
+   "din încheietură",
+   [
+    "doar din umăr, cu brațul întins",
+    "din cot, lovind",
+    "din degetul mic"
+   ],
+   "Încheietura împinge."
+  ],
+  [
+   "Mingea se lovește cu palma la dribling.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Mingea se împinge cu degetele."
+  ],
+  [
+   "Câți pași avem voie cu mingea în mână?",
+   "trei",
+   [
+    "zece",
+    "oricâți",
+    "niciunul"
+   ],
+   "Regula celor trei pași."
+  ],
+  [
+   "Cât timp avem voie să ținem mingea în mână?",
+   "trei secunde",
+   [
+    "un minut întreg",
+    "cât vrem noi",
+    "zece secunde"
+   ],
+   "Regula celor trei secunde."
+  ],
+  [
+   "Ce este dublul dribling?",
+   "driblezi, prinzi, apoi driblezi iar",
+   [
+    "pasezi la coleg și primești înapoi",
+    "arunci la poartă",
+    "driblezi printre jaloane"
+   ],
+   "Nu e voie."
+  ],
+  [
+   "Dublul dribling este voie.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "E o greșeală."
+  ],
+  [
+   "Ai prins mingea după dribling. Ce faci?",
+   "pasez sau arunc la poartă",
+   [
+    "încep din nou să driblez, ca înainte",
+    "o țin un minut",
+    "fug cu ea în brațe"
+   ],
+   "Driblingul s-a terminat."
+  ],
+  [
+   "Ce primește echipa adversă pentru dublu dribling?",
+   "o aruncare liberă",
+   [
+    "un gol, direct",
+    "o pauză",
+    "nimic"
+   ],
+   "Mingea trece la adversari."
+  ],
+  [
+   "Cine fluieră dublul dribling?",
+   "arbitrul",
+   [
+    "portarul",
+    "spectatorii din tribună",
+    "antrenorul echipei adverse"
+   ],
+   "Arbitrul conduce jocul."
+  ],
+  [
+   "Cum stau genunchii la driblingul pe loc?",
+   "puțin îndoiți",
+   [
+    "întinși și țepeni",
+    "lipiți de piept",
+    "pe podea"
+   ],
+   "Poziție joasă."
+  ],
+  [
+   "Atingem mingea cu ambele mâini deodată în timpul driblingului.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "E greșeală."
+  ],
+  [
+   "Unde împingem mingea la driblingul din deplasare?",
+   "puțin înainte și în lateral",
+   [
+    "direct pe vârful pantofului",
+    "înapoi, la spate",
+    "sus, la tavan"
+   ],
+   "Ca să nu o lovim cu picioarele."
+  ],
+  [
+   "De ce driblăm cu mâna departe de apărător?",
+   "ca să nu ne ia mingea",
+   [
+    "ca să fie mai aproape de el",
+    "ca să ne odihnim",
+    "ca să-l lovim"
+   ],
+   "Corpul apără mingea."
+  ],
+  [
+   "Apărătorul vine din stânga ta. Cu ce mână driblezi?",
+   "cu dreapta",
+   [
+    "cu stânga",
+    "cu amândouă",
+    "cu niciuna"
+   ],
+   "Mâna departe de el."
+  ],
+  [
+   "Apărătorul vine din dreapta ta. Cu ce mână driblezi?",
+   "cu stânga",
+   [
+    "cu dreapta",
+    "cu amândouă",
+    "cu niciuna"
+   ],
+   "Mâna departe de el."
+  ],
+  [
+   "Ce lungime are proba de dribling printre jaloane?",
+   "30 de metri",
+   [
+    "3 metri",
+    "300 de metri",
+    "un kilometru"
+   ],
+   "Proba se face pe 30 m."
+  ],
+  [
+   "Printre ce driblăm la probă?",
+   "printre jaloane",
+   [
+    "printre bănci înalte",
+    "printre colegi culcați",
+    "printre porți"
+   ],
+   "Jaloanele marchează traseul."
+  ],
+  [
+   "Care e criteriul probei de dribling?",
+   "să nu facem dublu dribling",
+   [
+    "să atingem toate jaloanele cu mingea",
+    "să mergem încet",
+    "să cântăm"
+   ],
+   "Respectăm regula."
+  ],
+  [
+   "Ce facem la fiecare jalon?",
+   "schimbăm mâna",
+   [
+    "ne oprim și ne așezăm",
+    "prindem mingea",
+    "sărim peste el"
+   ],
+   "Mingea rămâne pe partea din afară."
+  ],
+  [
+   "Ce facem dacă mingea ne scapă la probă?",
+   "o recuperăm și continuăm",
+   [
+    "plângem și ne oprim",
+    "o lovim cu piciorul",
+    "plecăm"
+   ],
+   "Continuăm, fără dublu dribling."
+  ],
+  [
+   "De ce driblăm?",
+   "ca să înaintăm cu mingea",
+   [
+    "ca să facem zgomot în sală",
+    "ca să obosim",
+    "ca să ne jucăm singuri"
+   ],
+   "Fără dribling, doar trei pași."
+  ],
+  [
+   "De ce ținem capul sus la dribling?",
+   "ca să vedem colegii",
+   [
+    "ca să vedem tavanul sălii, frumos",
+    "ca să nu vedem mingea",
+    "nu ținem capul sus"
+   ],
+   "Căutăm o pasă."
+  ],
+  [
+   "Ce simte mingea în timpul driblingului?",
+   "mâna, fără să ne uităm",
+   [
+    "ochii, care o privesc mereu",
+    "picioarele",
+    "nimic"
+   ],
+   "Mâna o simte."
+  ],
+  [
+   "Pe loc, mingea urcă...",
+   "mai jos",
+   [
+    "până la cap",
+    "până la tavan",
+    "deloc"
+   ],
+   "Lângă apărător, mai jos."
+  ],
+  [
+   "În viteză, mingea merge...",
+   "mai înainte și puțin mai sus",
+   [
+    "înapoi, spre poarta noastră",
+    "în lateral, departe",
+    "doar pe loc"
+   ],
+   "Alergăm după ea."
+  ],
+  [
+   "Ce mână folosim la dribling?",
+   "oricare, dar una singură",
+   [
+    "doar dreapta, niciodată stânga",
+    "ambele, mereu",
+    "niciuna"
+   ],
+   "Exersăm cu ambele, pe rând."
+  ],
+  [
+   "Exersăm driblingul și cu mâna mai slabă.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Jucătorul complet driblează cu ambele."
+  ],
+  [
+   "Driblingul ne ajută să trecem de apărători.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Ocolim apărătorul driblând."
+  ],
+  [
+   "Ce face corpul în timp ce driblăm lângă apărător?",
+   "apără mingea",
+   [
+    "se întoarce cu fața spre minge, departe",
+    "stă drept",
+    "doarme"
+   ],
+   "Corpul e scut."
+  ],
+  [
+   "Ce faci după ce ai făcut trei pași cu mingea în mână?",
+   "pasez, arunc sau driblez",
+   [
+    "mai fac încă trei pași",
+    "mă așez",
+    "țin mingea mult"
+   ],
+   "Regula pașilor."
+  ],
+  [
+   "Putem face trei pași, să driblăm, apoi încă trei pași.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "E voie, dacă nu driblăm a doua oară."
+  ],
+  [
+   "Ce faci dacă ai prins mingea și toți colegii sunt acoperiți?",
+   "caut o pasă în cele trei secunde",
+   [
+    "încep din nou driblingul, ca să trec",
+    "o țin cât vreau",
+    "o arunc afară"
+   ],
+   "Nu mai avem voie să driblăm."
+  ],
+  [
+   "Ce e mai bine: să privești mingea sau jocul când driblezi?",
+   "jocul",
+   [
+    "mingea, tot timpul",
+    "podeaua",
+    "tavanul"
+   ],
+   "Privim jocul."
+  ],
+  [
+   "La ce înălțime e corpul la dribling?",
+   "puțin aplecat, cu genunchii îndoiți",
+   [
+    "drept ca un stâlp",
+    "culcat",
+    "pe vârfuri, sărind"
+   ],
+   "Poziția joasă protejează mingea."
+  ],
+  [
+   "Driblingul se face cu palma lipită de minge.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Cu degetele."
+  ],
+  [
+   "Ce faci când driblezi și apare un apărător în față?",
+   "schimb direcția sau pasez",
+   [
+    "mă opresc și mă uit la el",
+    "îl împing",
+    "prind mingea și driblez iar"
+   ],
+   "Ocolim sau pasăm."
+  ],
+  [
+   "Ce mișcare facem cu încheietura?",
+   "o îndoim ca să împingem mingea",
+   [
+    "o ținem blocată, nemișcată",
+    "o răsucim mereu",
+    "o lăsăm moale de tot"
+   ],
+   "Încheietura conduce."
+  ],
+  [
+   "Cine poate dribla în meci?",
+   "orice jucător",
+   [
+    "doar portarul",
+    "doar căpitanul echipei",
+    "nimeni"
+   ],
+   "Toți jucătorii pot dribla."
+  ],
+  [
+   "Ce faci dacă mingea sare prea sus la dribling?",
+   "o împing mai ușor",
+   [
+    "o lovesc mai tare cu palma",
+    "o las",
+    "o prind cu ambele mâini și driblez iar"
+   ],
+   "Forța potrivită."
+  ],
+  [
+   "Ce faci dacă mingea sare prea jos la dribling?",
+   "o împing puțin mai tare",
+   [
+    "o las să se oprească pe podea",
+    "o lovesc cu piciorul",
+    "mă opresc"
+   ],
+   "Forța potrivită."
+  ],
+  [
+   "Ce semnal face arbitrul când fluieră?",
+   "oprește jocul",
+   [
+    "începe pauza mare",
+    "dă gol",
+    "anunță finalul școlii"
+   ],
+   "Fluierul oprește jocul."
+  ],
+  [
+   "Exercițiul de dribling printre jaloane se numește și...",
+   "slalom cu mingea",
+   [
+    "maraton cu mingea",
+    "ștafetă de înot",
+    "săritură în lungime"
+   ],
+   "Ocolim jaloanele."
+  ],
+  [
+   "Driblingul pe loc îl folosim când...",
+   "așteptăm o pasă bună",
+   [
+    "vrem să alergăm pe contraatac",
+    "aruncăm la poartă",
+    "ieșim din teren"
+   ],
+   "Pe loc ne pregătim."
+  ],
+  [
+   "Ce faci înainte de proba de dribling?",
+   "mă încălzesc",
+   [
+    "mănânc multe dulciuri",
+    "dorm",
+    "nu fac nimic"
+   ],
+   "Corpul pregătit."
+  ],
+  [
+   "Dacă prind mingea cu o mână și o țin, driblingul...",
+   "s-a terminat",
+   [
+    "continuă, oricând vreau",
+    "se dublează",
+    "începe"
+   ],
+   "Ținerea oprește driblingul."
+  ],
+  [
+   "Ce înseamnă „dublu”?",
+   "de două ori",
+   [
+    "de trei ori",
+    "niciodată",
+    "o dată"
+   ],
+   "Driblingul pornit a doua oară."
+  ]
+ ],
+ "normal": [
+  [
+   "De ce la handbal driblăm cu o singură mână?",
+   "așa e regula jocului",
+   [
+    "pentru că mingea e prea mare pentru două mâini, mereu",
+    "ca să obosim o mână",
+    "nu e o regulă"
+   ],
+   "Cu ambele deodată e greșeală."
+  ],
+  [
+   "De ce mingea se împinge, nu se lovește?",
+   "o controlăm mai bine",
+   [
+    "pentru că lovitura o face să zboare mai frumos",
+    "nu contează",
+    "pentru că palma doare"
+   ],
+   "Împingerea e precisă."
+  ],
+  [
+   "De ce mingea nu trebuie să urce mai sus de șold?",
+   "e mai greu de controlat și de furat",
+   [
+    "pentru că mingea sus e mai ușor de pierdut de vedere, apoi se oprește",
+    "nu contează",
+    "ca să obosim"
+   ],
+   "Mingea jos e sigură."
+  ],
+  [
+   "De ce nu privim mingea la dribling?",
+   "ca să vedem colegii și apărătorii",
+   [
+    "pentru că mingea e urâtă și nu merită privită",
+    "nu contează",
+    "ca să o pierdem"
+   ],
+   "Ochii pe joc."
+  ],
+  [
+   "Cum învățăm să driblăm fără să privim mingea?",
+   "exersând des, pe loc și apoi din mers",
+   [
+    "privind mingea tot timpul, ca să nu o pierdem",
+    "o singură dată",
+    "nu se poate"
+   ],
+   "Mâna învață singură."
+  ],
+  [
+   "Ce diferență e între driblingul pe loc și cel din deplasare?",
+   "din deplasare mingea merge înainte",
+   [
+    "sunt exact la fel, nu e nicio diferență între ele",
+    "pe loc mingea urcă la cap",
+    "din deplasare driblăm cu două mâini"
+   ],
+   "Mingea însoțește alergarea."
+  ],
+  [
+   "De ce împingem mingea și în lateral, din deplasare?",
+   "ca să nu o lovim cu picioarele",
+   [
+    "ca să o ducem spre apărător, să-l păcălim",
+    "pentru că așa e frumos",
+    "nu o împingem"
+   ],
+   "Mingea pe lângă corp."
+  ],
+  [
+   "De ce mingea urcă mai sus în viteză?",
+   "ne dă timp să facem pașii mari",
+   [
+    "pentru că mingea e mai ușoară când alergăm repede",
+    "nu urcă",
+    "ca s-o vadă toți"
+   ],
+   "Pașii mari, ritm mai rar."
+  ],
+  [
+   "De ce mingea urcă mai jos lângă apărător?",
+   "e mai greu de luat",
+   [
+    "pentru că apărătorul o împinge în jos cu mâna",
+    "e mai ușor de pierdut",
+    "nu urcă mai jos"
+   ],
+   "Mingea jos e protejată."
+  ],
+  [
+   "Ce înseamnă că „corpul apără mingea”?",
+   "corpul stă între apărător și minge",
+   [
+    "corpul stă în spatele mingii, iar mingea e lângă apărător",
+    "corpul stă deoparte",
+    "nu înseamnă nimic"
+   ],
+   "Corpul e scut."
+  ],
+  [
+   "De ce schimbăm mâna de dribling când schimbăm direcția?",
+   "ca mingea să fie departe de apărător",
+   [
+    "pentru că o mână obosește după doar doi pași de dribling",
+    "e obligatoriu la fiecare pas",
+    "nu schimbăm"
+   ],
+   "Mâna din afară."
+  ],
+  [
+   "Ce este dublul dribling, explicat complet?",
+   "dribling, prindere, iar dribling",
+   [
+    "o pasă dublă, dată la doi colegi deodată",
+    "două goluri",
+    "dribling cu doi jucători"
+   ],
+   "Greșeala de regulament."
+  ],
+  [
+   "Ce altă greșeală de dribling se fluieră?",
+   "atingerea mingii cu ambele mâini deodată",
+   [
+    "driblingul cu mâna mai slabă, stânga",
+    "driblingul pe loc",
+    "driblingul printre jaloane"
+   ],
+   "Cu o mână, pe rând."
+  ],
+  [
+   "Ce se întâmplă după ce arbitrul fluieră dublu dribling?",
+   "adversarii primesc o aruncare liberă",
+   [
+    "echipa care a greșit primește un gol bonus",
+    "nu se întâmplă nimic",
+    "jocul se termină"
+   ],
+   "Mingea trece la adversari."
+  ],
+  [
+   "Ce poți face după ce ai prins mingea din dribling?",
+   "trei pași, trei secunde, apoi pasă",
+   [
+    "un nou dribling, oricât de lung, spre poartă",
+    "zece pași",
+    "cât vrei, fără limită"
+   ],
+   "Regulile pașilor și secundelor."
+  ],
+  [
+   "Ce înseamnă să „ții” mingea?",
+   "o prinzi cu una sau ambele mâini și o oprești",
+   [
+    "o împingi spre podea cu degetele, din încheietură",
+    "o pasezi",
+    "o lovești"
+   ],
+   "Ținerea oprește driblingul."
+  ],
+  [
+   "De ce e importantă regula dublului dribling?",
+   "face jocul corect și pe echipă",
+   [
+    "pentru că așa jucătorii se plictisesc mai repede",
+    "nu e importantă",
+    "ca să nu mai driblăm"
+   ],
+   "Fără ea, un jucător ar ține mingea la nesfârșit."
+  ],
+  [
+   "Ce faci ca să nu faci dublu dribling?",
+   "decid dinainte unde pasez",
+   [
+    "prind mingea mereu cât mai devreme, apoi văd ce fac",
+    "nu driblez niciodată",
+    "închid ochii"
+   ],
+   "Decidem din timp."
+  ],
+  [
+   "Ce trebuie să decidă un jucător înainte să oprească driblingul?",
+   "ce face cu mingea după",
+   [
+    "ce culoare are tricoul arbitrului",
+    "cine e în tribună",
+    "nimic"
+   ],
+   "Pasă sau aruncare."
+  ],
+  [
+   "De ce driblăm uneori pe loc?",
+   "așteptăm să se demarce un coleg",
+   [
+    "ca să facem zgomot, ca să-i speriem pe adversari",
+    "ca să ne odihnim",
+    "nu driblăm pe loc"
+   ],
+   "Păstrăm mingea vie."
+  ],
+  [
+   "De ce driblingul e „viu” și ținerea mingii nu?",
+   "după dribling mai avem pași și secunde",
+   [
+    "pentru că mingea ținută se dezumflă",
+    "nu e nicio diferență",
+    "ținerea e mai bună"
+   ],
+   "Driblingul ne lasă opțiuni."
+  ],
+  [
+   "Ce greșeală face un jucător care prinde mingea imediat ce a început să dribleze?",
+   "rămâne fără opțiunea de dribling",
+   [
+    "joacă perfect, ca un profesionist",
+    "nu greșește",
+    "câștigă timp"
+   ],
+   "Opțiunile se termină."
+  ],
+  [
+   "De ce nu e bine să driblăm prea mult, când un coleg e liber?",
+   "pasa e mai rapidă decât driblingul",
+   [
+    "pentru că driblingul e interzis după un minut, mereu",
+    "nu e bine să pasăm",
+    "nu contează"
+   ],
+   "Mingea zboară mai repede."
+  ],
+  [
+   "Când e bine să driblăm în loc să pasăm?",
+   "când avem spațiu liber în față",
+   [
+    "când toți colegii sunt liberi și ne cer mingea",
+    "niciodată",
+    "doar la pauză"
+   ],
+   "Driblingul în spațiu liber."
+  ],
+  [
+   "Cum arată mâna care întâmpină mingea când urcă?",
+   "degetele o primesc și o însoțesc",
+   [
+    "palma o lovește puternic de sus, ca un ciocan",
+    "pumnul o oprește",
+    "nu o întâmpină"
+   ],
+   "Mâna însoțește mingea."
+  ],
+  [
+   "Ce exercițiu e bun pentru driblingul pe loc?",
+   "dribling cu stânga și cu dreapta, pe rând",
+   [
+    "dribling cu ambele mâini deodată, privind mingea",
+    "stat pe minge",
+    "aruncări"
+   ],
+   "Ambele mâini, pe rând."
+  ],
+  [
+   "Ce exercițiu e bun pentru driblingul din deplasare?",
+   "dribling din mers, apoi din alergare",
+   [
+    "dribling pe loc cu ochii închiși, câte zece minute",
+    "aruncări la perete",
+    "nimic"
+   ],
+   "De la ușor spre greu."
+  ],
+  [
+   "De ce începem driblingul din deplasare din mers, nu din sprint?",
+   "învățăm întâi ritmul și controlul",
+   [
+    "pentru că sprintul e interzis cu minge, oricând",
+    "pentru că e mai greu",
+    "nu începem din mers"
+   ],
+   "Treptat."
+  ],
+  [
+   "Ce greșeală facem dacă driblăm cu mingea chiar în fața picioarelor, în alergare?",
+   "o putem lovi cu piciorul și pierde",
+   [
+    "alergăm mult mai repede",
+    "nu e nicio greșeală",
+    "o protejăm mai bine"
+   ],
+   "Mingea în lateral."
+  ],
+  [
+   "Ce faci dacă mingea te lovește la picior și se rostogolește?",
+   "o recuperez cu o mână și pot continua corect",
+   [
+    "o prind cu ambele mâini și driblez din nou, ca la început",
+    "o las",
+    "plec"
+   ],
+   "Atenție la dublu dribling."
+  ],
+  [
+   "Ce urmărește profesorul la proba de 30 m?",
+   "să ocolim jaloanele fără dublu dribling",
+   [
+    "să atingem cât mai multe jaloane cu mingea",
+    "să mergem cel mai încet",
+    "să stăm pe loc"
+   ],
+   "Criteriul probei."
+  ],
+  [
+   "Cum ocolim un jalon la probă?",
+   "schimbăm direcția și mâna de dribling",
+   [
+    "trecem peste el, sărind cu mingea în brațe",
+    "îl dărâmăm",
+    "ne oprim"
+   ],
+   "Ca printre apărători."
+  ],
+  [
+   "De ce jaloanele sunt așezate în zigzag la probă?",
+   "imită apărătorii pe care îi ocolim",
+   [
+    "ca să ne încurcăm și să cădem",
+    "pentru că așa e frumos",
+    "nu sunt în zigzag"
+   ],
+   "Exersăm schimbările de direcție."
+  ],
+  [
+   "Ce e mai important la probă: viteza sau regula?",
+   "să respectăm regula",
+   [
+    "doar viteza, regula nu contează deloc",
+    "nimic",
+    "doar să cântăm"
+   ],
+   "Criteriul e dublul dribling."
+  ],
+  [
+   "Ce faci dacă ai dărâmat un jalon la probă?",
+   "continui corect",
+   [
+    "prind mingea și o iau de la capăt cu dribling",
+    "plec",
+    "plâng"
+   ],
+   "Nu ne oprim."
+  ],
+  [
+   "Ce înseamnă „dribling printre jaloane pe 30 m”?",
+   "ocolim jaloanele driblând, pe 30 m",
+   [
+    "alergăm 30 de metri fără minge, în linie dreaptă",
+    "aruncăm la 30 de metri",
+    "numărăm jaloanele"
+   ],
+   "Proba programei."
+  ],
+  [
+   "Cum ajută genunchii îndoiți la dribling?",
+   "mingea e mai ușor de controlat",
+   [
+    "ne odihnesc și ne fac mai lenți în tot meciul",
+    "ne fac mai înalți",
+    "nu ajută"
+   ],
+   "Poziția joasă."
+  ],
+  [
+   "De ce exersăm driblingul și cu mâna mai slabă?",
+   "ca să putem dribla departe de apărător oricând",
+   [
+    "ca să ne doară mâna mai slabă",
+    "pentru că mâna bună obosește",
+    "nu exersăm"
+   ],
+   "Ambele mâini."
+  ],
+  [
+   "Ce face mâna liberă când driblezi lângă apărător?",
+   "protejează, fără să împingă",
+   [
+    "îl împinge pe apărător cu putere, ca să plece",
+    "ține mingea și ea",
+    "stă în buzunar"
+   ],
+   "Protejăm, nu împingem."
+  ],
+  [
+   "Avem voie să împingem apărătorul cu mâna liberă?",
+   "nu",
+   [
+    "da, dacă e prea aproape",
+    "da, oricând",
+    "da, cu ambele mâini"
+   ],
+   "E greșeală."
+  ],
+  [
+   "Ce faci dacă apărătorul îți atinge mingea în dribling?",
+   "continui dacă mingea a rămas la mine",
+   [
+    "prind mingea și driblez din nou, oricând",
+    "mă opresc",
+    "strig"
+   ],
+   "Fără dublu dribling."
+  ],
+  [
+   "Ce înseamnă că driblingul e o „armă” în atac?",
+   "ne ajută să trecem de apărător și să înaintăm",
+   [
+    "ne ajută să lovim adversarii",
+    "e interzis",
+    "nu înseamnă nimic"
+   ],
+   "Folosit cu cap."
+  ],
+  [
+   "Ce face jucătorul după ce a trecut de apărător driblând?",
+   "pasează sau aruncă la poartă",
+   [
+    "se oprește și driblează din nou, după ce a prins",
+    "se întoarce",
+    "se așază"
+   ],
+   "Finalizăm faza."
+  ],
+  [
+   "Cum se combină driblingul cu cei trei pași?",
+   "trei pași, dribling, apoi încă trei pași",
+   [
+    "zece pași, dribling, zece pași",
+    "doar dribling, fără pași",
+    "nu se combină"
+   ],
+   "Regula din handbal."
+  ],
+  [
+   "De ce arbitrul trebuie să vadă bine driblingul?",
+   "ca să fluiere corect greșelile",
+   [
+    "ca să-i placă jocul mai mult",
+    "ca să numere driblingurile",
+    "nu trebuie"
+   ],
+   "Arbitrul aplică regula."
+  ],
+  [
+   "Ce faci dacă nu ești sigur dacă ai făcut dublu dribling?",
+   "ascult decizia arbitrului, calm",
+   [
+    "mă cert cu arbitrul",
+    "continui și strig",
+    "plec din teren"
+   ],
+   "Acceptăm decizia."
+  ],
+  [
+   "Ce rol are încheietura „moale” la dribling?",
+   "amortizează mingea și o împinge controlat",
+   [
+    "o face să sară mai tare și fără niciun control, prin sală",
+    "nu are niciun rol",
+    "strică driblingul"
+   ],
+   "Încheietura elastică."
+  ],
+  [
+   "Ce se întâmplă dacă driblăm cu brațul întins și țeapăn?",
+   "pierdem controlul mingii",
+   [
+    "controlăm mingea mai bine ca oricând",
+    "nu se întâmplă nimic",
+    "driblăm mai repede"
+   ],
+   "Brațul ușor îndoit."
+  ],
+  [
+   "De ce un jucător bun schimbă ritmul driblingului?",
+   "ca să-l surprindă pe apărător",
+   [
+    "ca să obosească mingea",
+    "ca să facă zgomot",
+    "nu schimbă"
+   ],
+   "Încet, apoi rapid."
+  ],
+  [
+   "Ce faci cu mingea în timp ce privești după un coleg liber?",
+   "o driblez sigur, fără să mă uit la ea",
+   [
+    "o țin în brațe mult timp",
+    "o arunc în sus",
+    "o pun jos"
+   ],
+   "Mâna lucrează singură."
+  ],
+  [
+   "Ce înseamnă „a pierde mingea” din dribling?",
+   "adversarul ți-o ia sau iese din teren",
+   [
+    "mingea dispare din sală",
+    "marchezi gol",
+    "nu înseamnă nimic"
+   ],
+   "Atenție la control."
+  ],
+  [
+   "De ce driblingul pe loc trebuie să fie scurt în joc?",
+   "echipa pierde timp și apărătorii se organizează",
+   [
+    "pentru că mingea obosește",
+    "nu trebuie să fie scurt",
+    "e interzis"
+   ],
+   "Jocul rapid e mai bun."
+  ]
+ ],
+ "greu": [
+  [
+   "De ce regula dublului dribling face jocul mai frumos?",
+   "obligă la joc de echipă",
+   [
+    "face un jucător să țină mingea mereu, singur",
+    "nu are legătură cu jocul",
+    "oprește jocul"
+   ],
+   "Echipa contează."
+  ],
+  [
+   "Ce s-ar întâmpla fără regula dublului dribling?",
+   "un jucător ar ține mingea la nesfârșit",
+   [
+    "jocul ar fi mult mai rapid și mai pe echipă",
+    "nimic",
+    "mingea s-ar sparge"
+   ],
+   "Regula echilibrează jocul."
+  ],
+  [
+   "Un jucător driblează, prinde mingea, face doi pași și pasează. E corect?",
+   "da",
+   [
+    "nu, e dublu dribling",
+    "nu, e greșeală de pași",
+    "nu, a ținut prea mult"
+   ],
+   "Doi pași după prindere sunt permiși."
+  ],
+  [
+   "Un jucător driblează, prinde mingea, face patru pași și pasează. Ce greșeală a făcut?",
+   "prea mulți pași",
+   [
+    "dublu dribling",
+    "nicio greșeală",
+    "a pasat prea repede"
+   ],
+   "Cel mult trei pași."
+  ],
+  [
+   "Un jucător driblează, prinde mingea, o ține cinci secunde. Ce greșeală a făcut?",
+   "a ținut mingea prea mult",
+   [
+    "dublu dribling",
+    "prea mulți pași",
+    "nicio greșeală"
+   ],
+   "Cel mult trei secunde."
+  ],
+  [
+   "Un jucător driblează, prinde mingea, driblează din nou. Ce greșeală a făcut?",
+   "dublu dribling",
+   [
+    "prea mulți pași",
+    "a ținut prea mult",
+    "nicio greșeală"
+   ],
+   "Driblingul nu se reia."
+  ],
+  [
+   "Un jucător driblează atingând mingea cu ambele mâini deodată. Ce e?",
+   "greșeală, mingea a fost ținută",
+   [
+    "un dribling perfect, cu control dublu",
+    "un gol",
+    "o pasă"
+   ],
+   "Ambele mâini deodată = ținere."
+  ],
+  [
+   "De ce atingerea cu ambele mâini deodată se consideră ținerea mingii?",
+   "mingea a fost oprită în mâini",
+   [
+    "pentru că mâinile au fost prea calde",
+    "nu se consideră",
+    "pentru că e mai ușor"
+   ],
+   "Ținerea încheie driblingul."
+  ],
+  [
+   "Ce poate face jucătorul după ce mingea a atins un alt jucător sau poarta?",
+   "poate dribla din nou",
+   [
+    "nu mai poate atinge mingea niciodată în meci",
+    "trebuie să iasă",
+    "poate face zece pași"
+   ],
+   "O nouă posesie a mingii."
+  ],
+  [
+   "Ce se întâmplă dacă un jucător scapă mingea din dribling și o recuperează?",
+   "poate continua, dacă nu a ținut-o",
+   [
+    "e mereu dublu dribling, oricum ar fi",
+    "meciul se oprește",
+    "primește gol"
+   ],
+   "Scăparea nu e ținere."
+  ],
+  [
+   "De ce trebuie gândit „înainte” când driblăm?",
+   "după prindere nu mai driblăm",
+   [
+    "pentru că mingea se oprește singură după un timp",
+    "nu trebuie gândit",
+    "pentru că arbitrul ne întreabă"
+   ],
+   "Planificăm acțiunea."
+  ],
+  [
+   "Ce poziție ia jucătorul când driblează cu spatele la apărător?",
+   "corpul între minge și apărător",
+   [
+    "fața spre apărător, iar mingea între ei doi",
+    "culcat",
+    "pe vârfuri, sărind"
+   ],
+   "Protecția mingii."
+  ],
+  [
+   "De ce un jucător driblează mai jos când e presat?",
+   "mingea e mai greu de luat",
+   [
+    "pentru că apărătorul cere asta jucătorului",
+    "pentru că mingea e mai grea jos",
+    "nu driblează mai jos"
+   ],
+   "Driblingul jos e protejat."
+  ],
+  [
+   "Ce greșeală face jucătorul care driblează cu mâna dinspre apărător?",
+   "apărătorul poate scoate mingea ușor",
+   [
+    "nimic, e cel mai sigur dribling",
+    "driblează mai repede",
+    "nu greșește"
+   ],
+   "Mâna din afară."
+  ],
+  [
+   "Ce exercițiu exersează driblingul cu apărător?",
+   "unu la unu, cu un apărător",
+   [
+    "dribling singur, cu ochii la minge, într-un colț",
+    "aruncări la poartă",
+    "pase în doi"
+   ],
+   "Exersăm ca în meci."
+  ],
+  [
+   "De ce driblingul din deplasare cere coordonare?",
+   "mâna, ochii și picioarele lucrează deodată",
+   [
+    "pentru că driblingul se face cu ochii închiși",
+    "nu cere coordonare",
+    "pentru că mingea e grea"
+   ],
+   "Mișcări potrivite."
+  ],
+  [
+   "Ce face jucătorul dacă în fața lui e spațiu liber și niciun coleg mai bine plasat?",
+   "driblează în viteză spre poartă",
+   [
+    "se oprește și ține mingea zece secunde",
+    "pasează înapoi la portar",
+    "iese din teren"
+   ],
+   "Folosim spațiul."
+  ],
+  [
+   "Care e avantajul pasei față de dribling pe contraatac?",
+   "mingea zboară mai repede decât aleargă jucătorul",
+   [
+    "pasa e mereu mai lentă",
+    "nu are niciun avantaj",
+    "pasa e interzisă pe contraatac"
+   ],
+   "Pasa lungă."
+  ],
+  [
+   "De ce schimbarea mâinii la jalon trebuie să fie rapidă?",
+   "mingea rămâne controlată și departe de jalon",
+   [
+    "pentru că jalonul fură mingea",
+    "nu trebuie să fie rapidă",
+    "ca să obosim"
+   ],
+   "Ca în meci, cu apărători."
+  ],
+  [
+   "Cum se trece mingea de pe o mână pe alta la dribling?",
+   "printr-un dribling în fața corpului",
+   [
+    "prinzând-o cu ambele mâini și pornind din nou",
+    "aruncând-o în sus",
+    "nu se poate"
+   ],
+   "Fără ținere."
+  ],
+  [
+   "De ce trecerea mingii dintr-o mână în alta nu e dublu dribling?",
+   "mingea nu e ținută",
+   [
+    "pentru că arbitrul nu vede mâinile jucătorului",
+    "e mereu dublu dribling",
+    "pentru că e prea rapidă"
+   ],
+   "Fără prindere."
+  ],
+  [
+   "Ce greșeală se face des la proba de 30 m?",
+   "prinderea mingii și reluarea driblingului",
+   [
+    "jucătorul driblează prea corect",
+    "jucătorul privește înainte",
+    "jucătorul schimbă mâna"
+   ],
+   "Atenție la criteriu."
+  ],
+  [
+   "De ce proba are ca criteriu dublul dribling, nu doar timpul?",
+   "contează să driblăm după reguli",
+   [
+    "pentru că timpul nu se poate măsura deloc în sală",
+    "nu are criteriu",
+    "pentru că e mai ușor"
+   ],
+   "Corectitudinea întâi."
+  ],
+  [
+   "Cum își îmbunătățește un copil timpul la proba de 30 m?",
+   "exersează driblingul cu ambele mâini",
+   [
+    "aleargă fără minge și ține mingea în brațe la probă",
+    "nu exersează",
+    "atinge jaloanele"
+   ],
+   "Exercițiul ajută."
+  ],
+  [
+   "De ce driblingul cu privirea în jos e o problemă în meci?",
+   "nu vezi colegii liberi și apărătorii care vin",
+   [
+    "pentru că mingea se supără",
+    "nu e o problemă",
+    "vezi mai bine"
+   ],
+   "Pierzi jocul din ochi."
+  ],
+  [
+   "Ce înseamnă că un jucător „simte” mingea?",
+   "o controlează fără să o privească",
+   [
+    "o atinge cu nasul",
+    "o privește tot timpul",
+    "o ține în brațe"
+   ],
+   "Controlul prin atingere."
+  ],
+  [
+   "Ce face un jucător bun când apărătorul îl presează din față?",
+   "protejează mingea și caută o pasă",
+   [
+    "prinde mingea și driblează din nou, mai repede",
+    "aruncă mingea în apărător",
+    "se oprește"
+   ],
+   "Protejăm și pasăm."
+  ],
+  [
+   "De ce e periculos să driblăm spre mijlocul apărării adverse?",
+   "sunt mulți apărători și mingea poate fi pierdută",
+   [
+    "pentru că acolo e interzis să intrăm",
+    "nu e periculos",
+    "pentru că poarta e departe"
+   ],
+   "Căutăm spațiul liber."
+  ],
+  [
+   "Ce rol are driblingul în pregătirea unei aruncări la poartă?",
+   "ne apropie de poartă",
+   [
+    "nu are niciun rol, aruncăm doar de pe loc",
+    "ne îndepărtează",
+    "strică aruncarea"
+   ],
+   "Dribling, prindere, trei pași, aruncare."
+  ],
+  [
+   "Ce combinație e corectă înaintea aruncării din săritură?",
+   "dribling, prinderea mingii, trei pași, săritură",
+   [
+    "dribling, prindere, iar dribling, apoi săritură și aruncare",
+    "zece pași, aruncare",
+    "dribling cu două mâini"
+   ],
+   "Respectăm regulile."
+  ],
+  [
+   "Ce face arbitrul cu brațele când semnalează dublu dribling?",
+   "mișcă palmele sus-jos, ca și cum ar dribla",
+   [
+    "ridică ambele brațe sus, nemișcate, deasupra capului",
+    "arată spre centru",
+    "aplaudă"
+   ],
+   "Gestul imită driblingul."
+  ],
+  [
+   "De ce arbitrul face un gest, nu doar fluieră?",
+   "ca toți să înțeleagă ce greșeală a fost",
+   [
+    "ca să se încălzească",
+    "ca să danseze",
+    "nu face gest"
+   ],
+   "Gesturile explică decizia."
+  ],
+  [
+   "Ce faci ca jucător când arbitrul a fluierat dublu dribling la tine?",
+   "las mingea jos și mă întorc în apărare",
+   [
+    "țin mingea și mă cert",
+    "arunc mingea departe",
+    "plec din teren"
+   ],
+   "Fair-play."
+  ],
+  [
+   "De ce lăsăm mingea jos după fluierul pentru greșeala noastră?",
+   "adversarii trebuie să repună repede",
+   [
+    "ca să se odihnească mingea",
+    "ca să pierdem timp",
+    "nu o lăsăm"
+   ],
+   "Respectul regulilor."
+  ],
+  [
+   "Cum ajută driblingul echipa când toți colegii sunt marcați?",
+   "câștigă timp până se eliberează un coleg",
+   [
+    "jucătorul ține mingea până se termină meciul",
+    "nu ajută",
+    "o pierde mereu"
+   ],
+   "Driblingul câștigă timp."
+  ],
+  [
+   "Ce se întâmplă cu ritmul jocului dacă toți jucătorii driblează mult?",
+   "jocul devine lent și ușor de apărat",
+   [
+    "jocul devine foarte rapid și surprinzător",
+    "nimic",
+    "se dau mai multe goluri"
+   ],
+   "Pasele rapide sunt mai bune."
+  ],
+  [
+   "De ce este bine să combinăm driblingul cu pasele?",
+   "atacul devine variat și greu de oprit",
+   [
+    "pentru că una dintre ele e interzisă",
+    "nu combinăm",
+    "ca să greșim"
+   ],
+   "Variația ajută."
+  ],
+  [
+   "Ce exercițiu exersează decizia după dribling?",
+   "dribling, apoi pasă la semnal",
+   [
+    "dribling fără semnal, până obosim de tot",
+    "stat pe loc",
+    "aruncări în tavan"
+   ],
+   "Decidem repede."
+  ],
+  [
+   "De ce mâna „întâmpină” mingea, nu o așteaptă jos?",
+   "mingea e controlată mai devreme și mai sus",
+   [
+    "pentru că mâna nu ajunge jos",
+    "nu contează",
+    "ca să o lovim mai tare"
+   ],
+   "Controlul timpuriu."
+  ],
+  [
+   "Cum ajută forța degetelor la dribling?",
+   "degetele puternice împing mingea controlat",
+   [
+    "degetele puternice strică mingea",
+    "nu au rol",
+    "degetele lovesc"
+   ],
+   "Exersăm și forța degetelor."
+  ],
+  [
+   "Ce calitate motrică ajută cel mai mult la driblingul printre jaloane?",
+   "coordonarea",
+   [
+    "capacitatea de a dormi",
+    "mobilitatea urechilor",
+    "răbdarea"
+   ],
+   "Mână, ochi, picioare."
+  ],
+  [
+   "De ce driblingul se învață după ce știm să alergăm corect?",
+   "facem două lucruri deodată",
+   [
+    "pentru că alergarea e interzisă cu mingea în mână",
+    "nu se învață după",
+    "pentru că mingea e grea"
+   ],
+   "Întâi alergarea, apoi mingea."
+  ],
+  [
+   "Ce faci dacă te împiedici de minge în timpul driblingului?",
+   "încetinesc și împing mingea mai lateral",
+   [
+    "alerg mai repede, cu mingea în fața picioarelor",
+    "prind mingea și driblez iar",
+    "plâng"
+   ],
+   "Corectăm poziția mingii."
+  ],
+  [
+   "De ce un apărător bun așteaptă momentul când jucătorul prinde mingea?",
+   "atunci atacantul nu mai poate dribla",
+   [
+    "pentru că atunci mingea e mai ușoară",
+    "nu așteaptă",
+    "pentru că așa cere arbitrul"
+   ],
+   "Atacantul are mai puține opțiuni."
+  ],
+  [
+   "Ce greșeală tactică face un atacant care prinde mingea departe de colegi și de poartă?",
+   "rămâne fără soluții",
+   [
+    "joacă perfect, ca la manual",
+    "nu greșește",
+    "marchează sigur"
+   ],
+   "Prindem mingea când avem o soluție."
+  ],
+  [
+   "De ce ne uităm la colegi înainte să prindem mingea din dribling?",
+   "ca să avem pregătită o pasă",
+   [
+    "ca să-i salutăm",
+    "ca să vedem dacă sunt obosiți",
+    "nu ne uităm"
+   ],
+   "Pregătim următoarea acțiune."
+  ],
+  [
+   "Ce faci dacă driblezi și arbitrul fluieră din alt motiv?",
+   "mă opresc și las mingea jos",
+   [
+    "continui driblingul spre poartă",
+    "arunc la poartă",
+    "mă cert"
+   ],
+   "Fluierul oprește jocul."
+  ],
+  [
+   "Ce faci la sfârșitul probei, după 30 de metri?",
+   "prind mingea și mă opresc în siguranță",
+   [
+    "continui să driblez prin toată sala",
+    "arunc mingea în tribună",
+    "cad"
+   ],
+   "Încheiem controlat."
+  ],
+  [
+   "Cum ne încurajăm colegii la proba de dribling?",
+   "îi aplaudăm și le spunem cuvinte bune",
+   [
+    "râdem de cei care scapă mingea",
+    "strigăm să greșească",
+    "îi împingem"
+   ],
+   "Fair-play."
+  ],
+  [
+   "Ce faci dacă un coleg a greșit la probă?",
+   "îl încurajez să încerce din nou",
+   [
+    "râd de el în fața clasei",
+    "îl cert",
+    "îi spun că nu e bun"
+   ],
+   "Greșelile se repară prin exercițiu."
+  ],
+  [
+   "De ce exersăm driblingul și acasă, cu o minge moale?",
+   "mâna se obișnuiește cu mingea",
+   [
+    "ca să stricăm mobila",
+    "nu exersăm",
+    "ca să-i trezim pe vecini"
+   ],
+   "Exercițiul face progresul, cu grijă."
+  ],
+  [
+   "Ce regulă de siguranță respectăm când exersăm driblingul acasă?",
+   "într-un loc liber",
+   [
+    "lângă geamuri și vaze, ca să fie mai greu",
+    "pe scări",
+    "noaptea, pe întuneric"
+   ],
+   "Siguranța întâi."
+  ]
+ ]
+}

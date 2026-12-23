@@ -1,0 +1,1500 @@
+{
+ "id": "4-minihandbal-tactica",
+ "titlu": "Demarcajul direct, angajarea pivotului, replierea și marcajul adversarului direct",
+ "clasa": 4,
+ "materie": "minihandbal",
+ "usor": [
+  [
+   "Ce înseamnă tactica în joc?",
+   "să gândești ce faci",
+   [
+    "să alergi fără să te uiți la nimeni",
+    "să stai pe bancă",
+    "să cânți"
+   ],
+   "Gândim în joc."
+  ],
+  [
+   "Cine este adversarul direct?",
+   "jucătorul care te marchează",
+   [
+    "arbitrul principal al meciului",
+    "spectatorul",
+    "antrenorul"
+   ],
+   "Fiecare are un adversar direct."
+  ],
+  [
+   "Ce înseamnă demarcajul direct?",
+   "să scapi de adversarul tău",
+   [
+    "să-ți împingi adversarul cu putere",
+    "să stai pe loc",
+    "să pleci din teren"
+   ],
+   "Ca să primești mingea."
+  ],
+  [
+   "De ce ne demarcăm?",
+   "ca să primim mingea liberi",
+   [
+    "ca să ne odihnim, departe de joc",
+    "ca să ne ascundem",
+    "ca să ieșim"
+   ],
+   "Liber pentru pasă."
+  ],
+  [
+   "Cum scăpăm de apărător?",
+   "schimbăm direcția și viteza",
+   [
+    "îl ținem de tricou, ca să nu fugă",
+    "îl împingem",
+    "îl lovim"
+   ],
+   "Fără contact."
+  ],
+  [
+   "Avem voie să împingem apărătorul ca să ne demarcăm?",
+   "nu",
+   [
+    "da, ușor",
+    "da, mereu",
+    "da, dacă e mare"
+   ],
+   "Doar mișcare."
+  ],
+  [
+   "Cum cerem mingea când suntem liberi?",
+   "ridicăm brațul și strigăm",
+   [
+    "stăm tăcuți, cu brațele jos",
+    "fluierăm",
+    "ne așezăm"
+   ],
+   "Colegul ne vede."
+  ],
+  [
+   "Demarcajul se face cu mingea sau fără minge?",
+   "fără minge",
+   [
+    "cu mingea",
+    "cu două mingi",
+    "cu fluierul"
+   ],
+   "Ne pregătim să primim."
+  ],
+  [
+   "Ce este pivotul?",
+   "atacantul de lângă semicerc",
+   [
+    "jucătorul care stă pe bancă",
+    "arbitrul",
+    "portarul"
+   ],
+   "Joacă printre apărători."
+  ],
+  [
+   "Unde joacă pivotul?",
+   "aproape de semicercul advers",
+   [
+    "lângă poarta proprie, în spate",
+    "în tribună",
+    "pe bancă"
+   ],
+   "Printre apărători."
+  ],
+  [
+   "Ce înseamnă angajarea pivotului?",
+   "îi pasăm mingea când e liber",
+   [
+    "îl scoatem din joc",
+    "îi luăm locul",
+    "îl certăm"
+   ],
+   "Pasă la pivot."
+  ],
+  [
+   "Cum e pasa la pivot?",
+   "scurtă și rapidă",
+   [
+    "lungă și foarte înaltă, peste toți",
+    "lentă",
+    "pe jos, rostogolită"
+   ],
+   "Printre apărători."
+  ],
+  [
+   "Ce face pivotul după ce primește mingea?",
+   "se întoarce și aruncă",
+   [
+    "pasează înapoi, mereu, fără să privească",
+    "se oprește",
+    "iese din teren"
+   ],
+   "Aruncare de aproape."
+  ],
+  [
+   "Pasăm la pivot chiar dacă e marcat strâns.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Nu forțăm pasa."
+  ],
+  [
+   "Ce facem dacă pivotul nu e liber?",
+   "pasăm în altă parte",
+   [
+    "forțăm pasa printre apărători",
+    "ținem mingea mult",
+    "ieșim"
+   ],
+   "Alegem altă variantă."
+  ],
+  [
+   "Când aruncăm la poartă?",
+   "când avem drum liber",
+   [
+    "oricând, chiar dacă e un zid în față",
+    "niciodată",
+    "doar la pauză"
+   ],
+   "Alegem momentul."
+  ],
+  [
+   "Ce este replierea?",
+   "întoarcerea rapidă în apărare",
+   [
+    "ieșirea din teren la pauză",
+    "o pasă",
+    "o aruncare"
+   ],
+   "După ce pierdem mingea."
+  ],
+  [
+   "Când ne repliem?",
+   "imediat după ce pierdem mingea",
+   [
+    "după ce ne odihnim puțin pe loc",
+    "la pauză",
+    "niciodată"
+   ],
+   "Repede."
+  ],
+  [
+   "Ce înseamnă replierea promptă?",
+   "imediat, fără întârziere",
+   [
+    "foarte încet, plimbându-ne",
+    "mâine",
+    "după meci"
+   ],
+   "Imediat."
+  ],
+  [
+   "Ce înseamnă replierea oportună?",
+   "la momentul potrivit",
+   [
+    "la întâmplare, oricând vrem",
+    "niciodată",
+    "doar la final"
+   ],
+   "Momentul bun."
+  ],
+  [
+   "Încotro ne repliem?",
+   "spre poarta noastră",
+   [
+    "spre poarta adversă, în atac",
+    "spre vestiar",
+    "spre tribună"
+   ],
+   "Acolo apărăm."
+  ],
+  [
+   "Ne oprim să ne supărăm când pierdem mingea.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Ne repliem imediat."
+  ],
+  [
+   "Cine se repliază?",
+   "toată echipa",
+   [
+    "doar portarul, singur",
+    "doar căpitanul",
+    "nimeni"
+   ],
+   "Toți ajutăm."
+  ],
+  [
+   "Ce face apărătorul după repliere?",
+   "își caută adversarul direct",
+   [
+    "se așază lângă poartă și se odihnește",
+    "pleacă",
+    "strigă la arbitru"
+   ],
+   "Marcajul."
+  ],
+  [
+   "Unde stă apărătorul când marchează?",
+   "între adversar și poarta noastră",
+   [
+    "în spatele adversarului, departe",
+    "pe bancă",
+    "la centru"
+   ],
+   "Închide drumul."
+  ],
+  [
+   "Ce înseamnă marcajul adversarului direct?",
+   "fiecare apărător își marchează adversarul",
+   [
+    "toți apărătorii marchează un singur atacant",
+    "nimeni nu marchează",
+    "arbitrul marchează"
+   ],
+   "Om la om."
+  ],
+  [
+   "Ce facem când adversarul aruncă de la distanță?",
+   "ridicăm brațele să respingem mingea",
+   [
+    "ne întoarcem cu spatele și închidem ochii",
+    "ne așezăm",
+    "plecăm"
+   ],
+   "Blocăm aruncarea."
+  ],
+  [
+   "Avem voie să lovim aruncătorul ca să respingem mingea?",
+   "nu",
+   [
+    "da, pe braț",
+    "da, dacă aruncă tare",
+    "da, mereu"
+   ],
+   "Doar mingea."
+  ],
+  [
+   "Ce poziție are apărătorul care marchează?",
+   "poziția de apărare",
+   [
+    "culcat pe podea, cu brațele întinse",
+    "drept, cu mâinile la spate",
+    "pe un picior"
+   ],
+   "Genunchi îndoiți."
+  ],
+  [
+   "Atacul și apărarea se leagă între ele.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Trecem repede de la una la alta."
+  ],
+  [
+   "Ce facem după ce recuperăm mingea?",
+   "pornim spre poarta adversă",
+   [
+    "stăm pe loc și ne bucurăm mult",
+    "ne repliem",
+    "ieșim"
+   ],
+   "Contraatac."
+  ],
+  [
+   "Un jucător bun se oprește din gândit în timpul jocului.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Gândim mereu."
+  ],
+  [
+   "Cine pasează mingea la jucătorul demarcat?",
+   "colegul cu mingea",
+   [
+    "arbitrul, de pe margine",
+    "spectatorul",
+    "adversarul"
+   ],
+   "Echipa lucrează împreună."
+  ],
+  [
+   "Ce face colegul cu mingea când te vede liber?",
+   "îți pasează",
+   [
+    "ține mingea pentru el, mult timp",
+    "o aruncă în tribună",
+    "se oprește"
+   ],
+   "Pasa la timp."
+  ],
+  [
+   "Ce vede un jucător bun în timpul jocului?",
+   "colegii liberi și adversarii",
+   [
+    "doar mingea, fără nimic în jur",
+    "doar tribuna",
+    "doar tavanul"
+   ],
+   "Privim jocul."
+  ],
+  [
+   "Ce poate face pivotul în apărarea adversă?",
+   "ocupă spațiu printre apărători",
+   [
+    "doarme lângă semicerc",
+    "pleacă",
+    "se ceartă"
+   ],
+   "Încurcă apărarea."
+  ],
+  [
+   "Pivotul are voie să intre în semicerc.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Semicercul e al portarului."
+  ],
+  [
+   "Ce schimbare face demarcajul eficient?",
+   "o schimbare bruscă de direcție",
+   [
+    "o oprire lungă, fără mișcare",
+    "un somn",
+    "o pauză"
+   ],
+   "Surprinde apărătorul."
+  ],
+  [
+   "Ce simte apărătorul după un demarcaj bun?",
+   "rămâne în urmă",
+   [
+    "câștigă imediat mingea, ușor",
+    "pleacă",
+    "se bucură"
+   ],
+   "Atacantul e liber."
+  ],
+  [
+   "De ce strigăm numele colegului când cerem mingea?",
+   "ca să ne audă",
+   [
+    "ca să-l speriem pe arbitru",
+    "ca să cântăm",
+    "ca să ne doară gâtul"
+   ],
+   "Comunicare."
+  ],
+  [
+   "Ce face atacantul fără minge în atac?",
+   "se mișcă să se demarce",
+   [
+    "stă pe loc, nemișcat, la centru",
+    "pleacă la bancă",
+    "se așază"
+   ],
+   "Mereu în mișcare."
+  ],
+  [
+   "Ce greșeală face atacantul care stă pe loc?",
+   "apărătorul îl marchează ușor",
+   [
+    "nicio greșeală, așa e cel mai bine",
+    "câștigă mingea",
+    "marchează gol"
+   ],
+   "Mișcarea contează."
+  ],
+  [
+   "Ce facem când toată echipa a pierdut mingea?",
+   "ne repliem toți",
+   [
+    "ne certăm între noi, pe loc",
+    "plecăm",
+    "ne așezăm"
+   ],
+   "Echipa unită."
+  ],
+  [
+   "Ce face jucătorul cel mai apropiat de minge după pierderea ei?",
+   "încearcă să întârzie contraatacul, corect",
+   [
+    "îl împinge pe adversar din spate",
+    "se supără",
+    "pleacă"
+   ],
+   "Fără fault."
+  ],
+  [
+   "De ce replierea trebuie să fie în viteză?",
+   "adversarul atacă repede",
+   [
+    "ca să ajungem primii la vestiar",
+    "nu trebuie",
+    "ca să obosim"
+   ],
+   "Contraatacul advers."
+  ],
+  [
+   "Ce înseamnă „respingerea mingii” în apărare?",
+   "blocarea aruncării cu brațele",
+   [
+    "aruncarea mingii în tribună",
+    "o pasă",
+    "un dribling"
+   ],
+   "Brațele sus."
+  ],
+  [
+   "Ce face apărătorul cu brațele la aruncarea de la distanță?",
+   "le ridică",
+   [
+    "le ține jos, lângă corp",
+    "le pune la spate",
+    "le încrucișează"
+   ],
+   "Respingere."
+  ],
+  [
+   "Ce face o echipă care se gândește în joc?",
+   "ia decizii bune",
+   [
+    "aleargă fără niciun scop",
+    "pierde mereu",
+    "se ceartă"
+   ],
+   "Tactica ajută."
+  ],
+  [
+   "Cine ne învață ideile tactice?",
+   "profesorul",
+   [
+    "spectatorii de la meci",
+    "adversarii",
+    "nimeni"
+   ],
+   "Învățăm la ore."
+  ],
+  [
+   "Exersăm tactica și în joc, nu doar în exerciții.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Jocul e cel mai bun exercițiu."
+  ]
+ ],
+ "normal": [
+  [
+   "De ce demarcajul se face fără minge?",
+   "ca să ne pregătim pentru pasă",
+   [
+    "pentru că mingea e interzisă în atac, la noi",
+    "nu se face",
+    "pentru că e mai frumos"
+   ],
+   "Liberi pentru primire."
+  ],
+  [
+   "Ce greșeală facem dacă ne demarcăm prea devreme?",
+   "apărătorul are timp să revină",
+   [
+    "primim sigur mingea, de fiecare dată",
+    "nu e greșeală",
+    "marcăm"
+   ],
+   "Momentul potrivit."
+  ],
+  [
+   "Când e bine să ne demarcăm?",
+   "când colegul poate pasa",
+   [
+    "când colegul e cu spatele, fără minge",
+    "niciodată",
+    "la pauză"
+   ],
+   "Sincronizare."
+  ],
+  [
+   "Ce face apărătorul care urmărește doar mingea?",
+   "își pierde adversarul direct",
+   [
+    "marchează perfect, de fiecare dată",
+    "câștigă mingea",
+    "nu greșește"
+   ],
+   "Privim și omul."
+  ],
+  [
+   "De ce schimbarea de viteză ajută demarcajul?",
+   "apărătorul nu o poate anticipa",
+   [
+    "pentru că viteza mare e interzisă apărătorilor",
+    "nu ajută",
+    "ca să ne odihnim"
+   ],
+   "Surpriza."
+  ],
+  [
+   "Ce combinăm la un demarcaj bun?",
+   "direcția, viteza și momentul",
+   [
+    "doar forța brațelor și umerilor",
+    "doar înălțimea",
+    "doar strigătul"
+   ],
+   "Mai multe elemente."
+  ],
+  [
+   "Ce rol are pivotul pentru echipă?",
+   "deschide spații și aruncă de aproape",
+   [
+    "doar apără poarta în locul portarului",
+    "nu are rol",
+    "doar stă pe loc"
+   ],
+   "Pivotul încurcă apărarea."
+  ],
+  [
+   "De ce pivotul se mișcă printre apărători?",
+   "caută un loc liber pentru pasă",
+   [
+    "ca să-i împingă pe apărători",
+    "ca să se odihnească",
+    "ca să iasă din teren"
+   ],
+   "Mișcarea pivotului."
+  ],
+  [
+   "De ce pasa la pivot trebuie să fie rapidă?",
+   "apărătorii închid repede spațiul",
+   [
+    "pentru că mingea lentă se dezumflă",
+    "nu trebuie",
+    "ca să fie mai frumoasă"
+   ],
+   "Fereastra se închide."
+  ],
+  [
+   "Ce face pivotul dacă primește mingea cu spatele la poartă?",
+   "se întoarce repede spre poartă",
+   [
+    "aruncă peste umăr, fără să privească",
+    "se oprește",
+    "o dă arbitrului"
+   ],
+   "Întoarcerea."
+  ],
+  [
+   "Ce înseamnă „a forța” o pasă?",
+   "a o trimite deși colegul e marcat",
+   [
+    "a o trimite cu putere, la colegul liber",
+    "a nu pasa",
+    "a dribla"
+   ],
+   "Risc de pierdere."
+  ],
+  [
+   "De ce nu forțăm pasa la pivot?",
+   "adversarii o pot intercepta",
+   [
+    "pentru că pivotul nu are voie să primească",
+    "e o regulă",
+    "nu contează"
+   ],
+   "Pierdem mingea."
+  ],
+  [
+   "Ce înseamnă aruncarea la poartă ca acțiune tactică?",
+   "alegem când și de unde aruncăm",
+   [
+    "aruncăm din orice loc, oricând",
+    "nu aruncăm",
+    "aruncăm doar cu ochii închiși"
+   ],
+   "Decizie."
+  ],
+  [
+   "Când e o aruncare bună de la distanță?",
+   "când apărătorul nu e în fața noastră",
+   [
+    "când sunt trei apărători cu brațele sus",
+    "niciodată",
+    "doar la pauză"
+   ],
+   "Culoarul liber."
+  ],
+  [
+   "De ce replierea promptă ne ferește de contraatac?",
+   "ajungem în apărare înaintea adversarilor",
+   [
+    "pentru că adversarii nu au voie să alerge",
+    "nu ne ferește",
+    "pentru că arbitrul oprește"
+   ],
+   "Viteza."
+  ],
+  [
+   "Ce înseamnă replierea pe drumul cel mai scurt?",
+   "alergăm direct spre poarta noastră",
+   [
+    "facem un ocol prin tot terenul",
+    "mergem prin vestiar",
+    "ne oprim"
+   ],
+   "Linia dreaptă."
+  ],
+  [
+   "Ce face jucătorul care se supără după o greșeală, în loc să se replieze?",
+   "lasă echipa în minus",
+   [
+    "ajută echipa cel mai mult, de fapt",
+    "nu greșește",
+    "marchează gol"
+   ],
+   "Ne repliem imediat."
+  ],
+  [
+   "De ce marcajul adversarului direct cere atenție tot timpul?",
+   "adversarul se mișcă mereu",
+   [
+    "pentru că adversarul stă pe loc tot meciul",
+    "nu cere",
+    "ca să ne plictisim"
+   ],
+   "Concentrare."
+  ],
+  [
+   "Ce distanță păstrează apărătorul față de adversarul direct cu mingea?",
+   "aproape, cam o lungime de braț",
+   [
+    "foarte departe, la jumătatea terenului",
+    "lipit, ținându-l",
+    "la poartă"
+   ],
+   "Marcajul strâns."
+  ],
+  [
+   "De ce apărătorul vede și mingea, și adversarul?",
+   "ca să știe când să intervină",
+   [
+    "pentru că e o regulă a arbitrului",
+    "nu vede",
+    "ca să se odihnească"
+   ],
+   "Privire largă."
+  ],
+  [
+   "Ce face apărătorul când adversarul lui primește mingea?",
+   "se apropie și îl marchează strâns",
+   [
+    "se depărtează ca să nu-l atingă",
+    "se întoarce",
+    "pleacă"
+   ],
+   "Presiune."
+  ],
+  [
+   "Ce face apărătorul când adversarul lui nu are mingea?",
+   "rămâne aproape, gata să intercepteze",
+   [
+    "pleacă să se odihnească",
+    "se așază",
+    "îl împinge"
+   ],
+   "Atenție."
+  ],
+  [
+   "De ce brațele sus ajută la respingerea mingii?",
+   "acoperă drumul mingii spre poartă",
+   [
+    "ca să-l vadă arbitrul pe apărător",
+    "nu ajută",
+    "ca să se încălzească"
+   ],
+   "Blocajul."
+  ],
+  [
+   "Ce greșeală face apărătorul care sare la blocaj spre aruncător?",
+   "îl poate lovi",
+   [
+    "blochează perfect orice aruncare",
+    "nu greșește",
+    "câștigă mingea"
+   ],
+   "Sărim pe loc, în sus."
+  ],
+  [
+   "Cum sare corect apărătorul la blocaj?",
+   "în sus, pe loc, cu brațele întinse",
+   [
+    "în față, peste aruncător",
+    "înapoi, departe",
+    "nu sare"
+   ],
+   "Fără contact."
+  ],
+  [
+   "Ce legătură e între marcaj și repliere?",
+   "după repliere urmează marcajul",
+   [
+    "nu au nicio legătură între ele",
+    "replierea vine după marcaj",
+    "sunt interzise"
+   ],
+   "Ordinea acțiunilor."
+  ],
+  [
+   "Ce face portarul în timpul replierii?",
+   "strigă colegilor pe cine să marcheze",
+   [
+    "iese din poartă în atac",
+    "tace",
+    "se ceartă"
+   ],
+   "Organizarea."
+  ],
+  [
+   "De ce comunicarea ajută la repliere?",
+   "fiecare află repede pe cine marchează",
+   [
+    "pentru că vorbitul oprește jocul",
+    "nu ajută",
+    "ca să obosim"
+   ],
+   "Ordine rapidă."
+  ],
+  [
+   "Ce înseamnă trecerea din atac în apărare?",
+   "schimbarea rapidă a rolului",
+   [
+    "schimbarea tricourilor la pauză",
+    "ieșirea din teren",
+    "o pasă"
+   ],
+   "Tranziția."
+  ],
+  [
+   "Ce înseamnă trecerea din apărare în atac?",
+   "pornirea rapidă după recuperarea mingii",
+   [
+    "replierea spre poarta noastră",
+    "pauza",
+    "schimbarea de jucători"
+   ],
+   "Contraatacul."
+  ],
+  [
+   "De ce un atacant bun se gândește și la apărare?",
+   "poate pierde mingea oricând",
+   [
+    "pentru că atacantul nu apără niciodată",
+    "nu se gândește",
+    "ca să se odihnească"
+   ],
+   "Gata de repliere."
+  ],
+  [
+   "Ce face atacantul care tocmai a aruncat la poartă?",
+   "se repliază repede",
+   [
+    "rămâne lângă semicerc să se uite",
+    "se bucură pe loc",
+    "pleacă"
+   ],
+   "Faza continuă."
+  ],
+  [
+   "Cum exersăm demarcajul?",
+   "doi contra unu, cu pase și mișcare",
+   [
+    "toți stau pe loc, în cerc",
+    "doar aruncări la perete",
+    "somn"
+   ],
+   "Joc pe spații mici."
+  ],
+  [
+   "Cum exersăm replierea?",
+   "la semnal, schimbăm atacul cu apărarea",
+   [
+    "stăm pe loc și ascultăm",
+    "doar dribling pe loc",
+    "nimic"
+   ],
+   "Exerciții de reacție."
+  ],
+  [
+   "Cum exersăm angajarea pivotului?",
+   "un pivot printre apărători primește pase",
+   [
+    "pivotul stă pe bancă",
+    "doar aruncări de la centru",
+    "nimic"
+   ],
+   "Pase la pivot."
+  ],
+  [
+   "Ce înseamnă „spațiu liber” în atac?",
+   "un loc fără apărător aproape",
+   [
+    "un loc fără lumină",
+    "vestiarul",
+    "tribuna"
+   ],
+   "Unde primim mingea."
+  ],
+  [
+   "De ce atacanții nu stau toți în același loc?",
+   "ar fi ușor de marcat",
+   [
+    "pentru că e interzis de arbitru",
+    "e mai bine așa",
+    "nu contează"
+   ],
+   "Lărgim jocul."
+  ],
+  [
+   "Ce face atacantul când un coleg se demarcă în același loc?",
+   "se mută în alt spațiu",
+   [
+    "merge și el în același loc",
+    "se oprește",
+    "se ceartă"
+   ],
+   "Ocupăm terenul."
+  ],
+  [
+   "De ce tactica se învață treptat?",
+   "începem cu idei simple",
+   [
+    "pentru că e interzisă copiilor",
+    "nu se învață",
+    "pentru că e plictisitoare"
+   ],
+   "Pas cu pas."
+  ],
+  [
+   "Ce idee tactică e cea mai simplă?",
+   "după pierderea mingii, mă repliez",
+   [
+    "arunc mereu de la centru",
+    "nu pasez niciodată",
+    "stau pe loc"
+   ],
+   "Ușor de reținut."
+  ],
+  [
+   "Ce face apărătorul dacă adversarul lui a scăpat printr-un demarcaj?",
+   "aleargă să-l prindă din nou, corect",
+   [
+    "îl trage de tricou din spate",
+    "renunță și pleacă",
+    "se așază"
+   ],
+   "Fără fault."
+  ],
+  [
+   "Ce face un coleg din apărare când vede un atacant scăpat?",
+   "ajută și închide drumul",
+   [
+    "se uită și nu face nimic",
+    "pleacă",
+    "râde"
+   ],
+   "Ajutorul."
+  ],
+  [
+   "Ce face un jucător care observă un coleg demarcat?",
+   "îi pasează la timp",
+   [
+    "îl ignoră și driblează singur",
+    "aruncă de departe",
+    "se oprește"
+   ],
+   "Echipa."
+  ],
+  [
+   "De ce pasa la colegul demarcat trebuie dată repede?",
+   "apărătorul revine",
+   [
+    "pentru că mingea se răcește",
+    "nu trebuie",
+    "ca să fie frumos"
+   ],
+   "Fereastra scurtă."
+  ],
+  [
+   "Ce înseamnă o „decizie bună” în joc?",
+   "alegerea acțiunii care ajută echipa",
+   [
+    "alegerea acțiunii care ne place nouă",
+    "nicio decizie",
+    "o ceartă"
+   ],
+   "Gândim pentru echipă."
+  ],
+  [
+   "Cine ia decizii în joc?",
+   "fiecare jucător, în fiecare clipă",
+   [
+    "doar profesorul, de pe bancă",
+    "doar arbitrul",
+    "nimeni"
+   ],
+   "Toți gândim."
+  ],
+  [
+   "De ce greșelile tactice sunt normale când învățăm?",
+   "învățăm din ele",
+   [
+    "pentru că tactica e imposibilă",
+    "nu sunt normale",
+    "pentru că sunt amuzante"
+   ],
+   "Răbdare."
+  ],
+  [
+   "Ce facem când un coleg ia o decizie greșită?",
+   "îl ajutăm și îi explicăm calm",
+   [
+    "îl certăm tare, în fața tuturor",
+    "îl scoatem",
+    "râdem"
+   ],
+   "Fair-play."
+  ],
+  [
+   "De ce pivotul trebuie să fie curajos?",
+   "joacă printre apărători",
+   [
+    "pentru că stă singur pe bancă",
+    "nu trebuie",
+    "pentru că e portar"
+   ],
+   "Contact corect."
+  ],
+  [
+   "Ce poate face pivotul fără minge?",
+   "ocupă un loc bun pentru colegi",
+   [
+    "iese din teren să se odihnească",
+    "se așază",
+    "tace"
+   ],
+   "Ajută atacul."
+  ]
+ ],
+ "greu": [
+  [
+   "De ce demarcajul direct e o acțiune individuală?",
+   "o face jucătorul față de adversarul lui",
+   [
+    "pentru că se face fără colegi și fără minge mereu",
+    "nu e",
+    "pentru că e interzisă"
+   ],
+   "Unu contra unu."
+  ],
+  [
+   "Ce legătură e între fentă și demarcaj?",
+   "ambele păcălesc apărătorul",
+   [
+    "nu au nicio legătură între ele",
+    "fenta e interzisă",
+    "demarcajul e o aruncare"
+   ],
+   "Surpriza."
+  ],
+  [
+   "De ce demarcajul și pasa trebuie să fie sincronizate?",
+   "altfel momentul liber trece",
+   [
+    "pentru că pasa trebuie dată înainte de demarcaj",
+    "nu trebuie",
+    "pentru că e regulă"
+   ],
+   "Coordonarea."
+  ],
+  [
+   "Ce semn arată că un coleg e gata să paseze?",
+   "ridică privirea spre tine",
+   [
+    "se uită în tribună",
+    "driblează cu spatele",
+    "se oprește"
+   ],
+   "Contact vizual."
+  ],
+  [
+   "De ce contactul vizual ajută demarcajul?",
+   "colegul știe încotro pasează",
+   [
+    "pentru că ochii trimit mingea singuri",
+    "nu ajută",
+    "pentru că e frumos"
+   ],
+   "Ne înțelegem fără cuvinte."
+  ],
+  [
+   "Ce greșeală face atacantul care cere mingea mereu în același loc?",
+   "apărătorul îl anticipează",
+   [
+    "primește mereu mingea liber",
+    "nu greșește",
+    "marchează mereu"
+   ],
+   "Variem."
+  ],
+  [
+   "De ce pivotul atrage apărătorii spre el?",
+   "lasă spații libere pentru colegi",
+   [
+    "ca să-i oblige să iasă din teren",
+    "nu atrage",
+    "ca să se odihnească"
+   ],
+   "Deschide jocul."
+  ],
+  [
+   "Ce face interul când doi apărători se strâng pe pivot?",
+   "caută un coleg liber sau aruncă",
+   [
+    "pasează la pivot oricum, printre ei",
+    "se oprește",
+    "iese"
+   ],
+   "Spațiul eliberat."
+  ],
+  [
+   "De ce angajarea pivotului cere precizie?",
+   "pasa trece prin spații mici",
+   [
+    "pentru că pivotul are mâini mici",
+    "nu cere",
+    "pentru că mingea e grea"
+   ],
+   "Pasa printre apărători."
+  ],
+  [
+   "Ce alege atacantul între o pasă riscantă și o aruncare bună?",
+   "aruncarea bună",
+   [
+    "mereu pasa riscantă, orice ar fi",
+    "nimic",
+    "o pauză"
+   ],
+   "Varianta sigură."
+  ],
+  [
+   "Ce înseamnă „aruncare grăbită”?",
+   "aruncare fără ocazie bună",
+   [
+    "aruncare din semicerc, de aproape",
+    "o pasă",
+    "un dribling"
+   ],
+   "Pierdem mingea ușor."
+  ],
+  [
+   "De ce o aruncare grăbită ajută adversarul?",
+   "îi dă mingea fără efort",
+   [
+    "pentru că adversarul primește un punct",
+    "nu ajută",
+    "pentru că e regulă"
+   ],
+   "Atac irosit."
+  ],
+  [
+   "Ce face echipa după o aruncare ratată?",
+   "se repliază imediat",
+   [
+    "se uită la portar și se supără",
+    "se oprește",
+    "iese"
+   ],
+   "Tranziția."
+  ],
+  [
+   "De ce replierea începe cu jucătorul cel mai apropiat de poarta noastră?",
+   "ajunge cel mai repede în apărare",
+   [
+    "pentru că el e căpitanul echipei",
+    "nu începe",
+    "pentru că e regulă"
+   ],
+   "Primul în apărare."
+  ],
+  [
+   "Ce înseamnă replierea „oportună” în practică?",
+   "alegem drumul și momentul bun",
+   [
+    "ne repliem doar când vrem noi",
+    "niciodată",
+    "doar la pauză"
+   ],
+   "Inteligență."
+  ],
+  [
+   "Ce face jucătorul care poate recupera mingea imediat după ce a pierdut-o?",
+   "încearcă corect, apoi se repliază",
+   [
+    "se repliază fără să încerce nimic",
+    "îl împinge pe adversar",
+    "se oprește"
+   ],
+   "Alegerea momentului."
+  ],
+  [
+   "De ce marcajul adversarului direct e mai ușor după o repliere rapidă?",
+   "avem timp să ne găsim adversarul",
+   [
+    "pentru că adversarii se opresc singuri",
+    "nu e mai ușor",
+    "pentru că arbitrul ajută"
+   ],
+   "Ordinea apărării."
+  ],
+  [
+   "Ce se întâmplă când doi apărători marchează același atacant?",
+   "un alt atacant rămâne liber",
+   [
+    "atacantul e oprit sigur",
+    "nu se întâmplă nimic",
+    "apărarea e perfectă"
+   ],
+   "Comunicarea."
+  ],
+  [
+   "Cum află apărătorii pe cine marchează după repliere?",
+   "vorbesc între ei și cu portarul",
+   [
+    "ghicesc, fără să spună nimic",
+    "trag la sorți",
+    "întreabă arbitrul"
+   ],
+   "Comunicare."
+  ],
+  [
+   "De ce respingerea mingii se face cu brațele întinse în sus?",
+   "acoperă unghiul aruncării",
+   [
+    "pentru că brațele în jos sunt interzise",
+    "nu se face",
+    "pentru că e frumos"
+   ],
+   "Blocajul."
+  ],
+  [
+   "Ce greșeală face apărătorul care închide ochii la blocaj?",
+   "nu vede mingea și se poate lovi",
+   [
+    "blochează mai bine așa",
+    "nu greșește",
+    "câștigă mingea"
+   ],
+   "Privim mingea."
+  ],
+  [
+   "Ce face apărătorul după ce a respins mingea?",
+   "încearcă s-o recupereze",
+   [
+    "se bucură și rămâne pe loc",
+    "pleacă",
+    "se ceartă"
+   ],
+   "Faza continuă."
+  ],
+  [
+   "De ce blocajul se face fără să sărim spre aruncător?",
+   "evităm contactul periculos",
+   [
+    "pentru că săritura e interzisă mereu",
+    "nu se face",
+    "pentru că e mai frumos"
+   ],
+   "Siguranță."
+  ],
+  [
+   "Ce legătură e între marcajul strâns și respingerea mingii?",
+   "marcajul strâns face blocajul mai ușor",
+   [
+    "se exclud complet",
+    "nu au legătură",
+    "marcajul oprește blocajul"
+   ],
+   "Suntem aproape."
+  ],
+  [
+   "De ce tactica de apărare și cea de atac se învață împreună?",
+   "în joc trecem mereu dintr-una în alta",
+   [
+    "pentru că sunt identice",
+    "nu se învață",
+    "pentru că e mai ușor"
+   ],
+   "Tranziția."
+  ],
+  [
+   "Ce calitate cere replierea?",
+   "viteza și atenția",
+   [
+    "doar forța brațelor",
+    "doar înălțimea",
+    "doar somnul"
+   ],
+   "Pornire rapidă."
+  ],
+  [
+   "Ce calitate cere demarcajul?",
+   "viteza și îndemânarea",
+   [
+    "doar răbdarea la coadă",
+    "doar înălțimea",
+    "doar puterea în brațe"
+   ],
+   "Schimbări bruște."
+  ],
+  [
+   "Ce greșeală face o echipă care se repliază doar cu câțiva jucători?",
+   "ceilalți adversari rămân liberi",
+   [
+    "apără mai bine cu mai puțini",
+    "nu greșește",
+    "câștigă mingea"
+   ],
+   "Toți se repliază."
+  ],
+  [
+   "De ce replierea e o dovadă de spirit de echipă?",
+   "fiecare muncește pentru toți",
+   [
+    "pentru că doar căpitanul se repliază",
+    "nu e",
+    "pentru că e obligatoriu"
+   ],
+   "Efort comun."
+  ],
+  [
+   "Ce face căpitanul echipei la repliere?",
+   "dă exemplu și încurajează",
+   [
+    "stă pe loc și critică colegii",
+    "pleacă",
+    "se ceartă"
+   ],
+   "Exemplu."
+  ],
+  [
+   "Ce înseamnă să „citești jocul”?",
+   "să anticipezi ce urmează",
+   [
+    "să citești regulamentul în timpul meciului",
+    "să numeri spectatorii",
+    "nimic"
+   ],
+   "Gândim înainte."
+  ],
+  [
+   "Cum ajută anticiparea marcajul?",
+   "interceptăm pasele",
+   [
+    "ne face să ajungem mereu prea târziu",
+    "nu ajută",
+    "ne obosește"
+   ],
+   "Pornim înainte."
+  ],
+  [
+   "De ce un jucător bun își schimbă poziția în atac?",
+   "creează probleme apărării",
+   [
+    "ca să se odihnească în alt loc",
+    "nu își schimbă",
+    "ca să iasă"
+   ],
+   "Mișcare continuă."
+  ],
+  [
+   "Ce rol are pivotul în apărare, după pierderea mingii?",
+   "se repliază ca toți ceilalți",
+   [
+    "rămâne lângă semicercul advers",
+    "iese",
+    "se odihnește"
+   ],
+   "Toți apără."
+  ],
+  [
+   "Ce face un atacant demarcat care nu primește mingea?",
+   "se demarcă din nou",
+   [
+    "se supără și se oprește",
+    "pleacă",
+    "se ceartă cu colegul"
+   ],
+   "Insistăm."
+  ],
+  [
+   "De ce răbdarea e importantă în atac?",
+   "așteptăm momentul bun",
+   [
+    "pentru că mingea vine singură",
+    "nu e",
+    "pentru că arbitrul cere"
+   ],
+   "Nu forțăm."
+  ],
+  [
+   "Ce înseamnă un atac „pregătit”?",
+   "un atac construit cu pase",
+   [
+    "o aruncare din prima, de departe, fără pase",
+    "o pauză",
+    "o greșeală"
+   ],
+   "Construim faza."
+  ],
+  [
+   "Când alegem contraatacul în loc de atacul pregătit?",
+   "când adversarii nu s-au repliat",
+   [
+    "când toți adversarii sunt în apărare",
+    "niciodată",
+    "la pauză"
+   ],
+   "Viteza."
+  ],
+  [
+   "Ce face echipa când adversarul nu s-a repliat?",
+   "atacă repede",
+   [
+    "așteaptă ca adversarii să se întoarcă",
+    "se oprește",
+    "iese"
+   ],
+   "Profităm."
+  ],
+  [
+   "Ce face echipa când adversarul s-a repliat bine?",
+   "construiește atacul cu răbdare",
+   [
+    "aruncă imediat de la centru",
+    "renunță",
+    "se ceartă"
+   ],
+   "Atac pregătit."
+  ],
+  [
+   "De ce exercițiile pe spații mici ajută tactica?",
+   "luăm multe decizii repede",
+   [
+    "pentru că spațiul mic e mai comod",
+    "nu ajută",
+    "pentru că e mai ușor"
+   ],
+   "Multe faze."
+  ],
+  [
+   "Ce urmărește profesorul la un exercițiu de repliere?",
+   "cât de repede ne întoarcem",
+   [
+    "doar culoarea tricourilor",
+    "doar cine strigă tare",
+    "nimic"
+   ],
+   "Reacția."
+  ],
+  [
+   "Ce urmărește profesorul la un exercițiu de demarcaj?",
+   "dacă scăpăm corect de apărător",
+   [
+    "doar dacă alergăm frumos",
+    "doar cine e înalt",
+    "nimic"
+   ],
+   "Mișcarea corectă."
+  ],
+  [
+   "De ce nu împingem apărătorul nici când suntem grăbiți?",
+   "e greșeală și îl poate durea",
+   [
+    "pentru că apărătorul e mai mare",
+    "e voie",
+    "nu contează"
+   ],
+   "Regulă și siguranță."
+  ],
+  [
+   "Ce se întâmplă dacă atacantul împinge ca să se demarce?",
+   "arbitrul fluieră fault de atac",
+   [
+    "primește mingea și marchează",
+    "nimic",
+    "primește un punct"
+   ],
+   "Greșeala atacantului."
+  ],
+  [
+   "Ce înseamnă un marcaj „curat”?",
+   "fără ținut, împins sau lovit",
+   [
+    "marcaj cu ținut de tricou",
+    "marcaj din spate",
+    "fără apărător"
+   ],
+   "Corect."
+  ],
+  [
+   "De ce tactica face jocul mai frumos?",
+   "jucătorii lucrează împreună",
+   [
+    "pentru că jocul devine mai lent și mai lung",
+    "nu îl face",
+    "pentru că e mai lung"
+   ],
+   "Joc inteligent."
+  ],
+  [
+   "Care e ideea principală a demarcajului?",
+   "să fii liber când vine pasa",
+   [
+    "să stai lângă apărător",
+    "să ții mingea",
+    "să nu te miști"
+   ],
+   "Liber la pasă."
+  ],
+  [
+   "Care e ideea principală a replierii?",
+   "să revii repede în apărare",
+   [
+    "să ieși din teren",
+    "să te odihnești",
+    "să stai pe loc"
+   ],
+   "Viteza înapoi."
+  ],
+  [
+   "Care e ideea principală a marcajului?",
+   "să închizi drumul",
+   [
+    "să-l ții de tricou pe adversar",
+    "să pleci",
+    "să-l împingi"
+   ],
+   "Între el și poartă."
+  ]
+ ]
+}

@@ -60,6 +60,11 @@ const LISTA = [
   ['bereta-pictor', 'cap', 'Bereta de pictor', 0, { meserie: 'pictor' }],
   ['bentita-fotbal', 'cap', 'Bentița de fotbalist', 0, { meserie: 'fotbalist' }],
   ['palarie-muzician', 'cap', 'Jobenul de muzician', 0, { meserie: 'muzician' }],
+  ['boneta-dentist', 'cap', 'Boneta de dentist', 0, { meserie: 'dentist' }],
+  ['bereta-bibliotecar', 'cap', 'Bereta de bibliotecar', 0, { meserie: 'bibliotecar' }],
+  ['palarie-padurar', 'cap', 'Pălăria de pădurar', 0, { meserie: 'padurar' }],
+  ['boneta-marinar', 'cap', 'Boneta de marinar', 0, { meserie: 'marinar' }],
+  ['palarie-actor', 'cap', 'Pălăria cu pană de actor', 0, { meserie: 'actor' }],
 
   ['ochelari-soare', 'fata', 'Ochelari de soare', 12],
   ['ochelari-rotunzi', 'fata', 'Ochelari rotunzi', 12],
@@ -125,7 +130,7 @@ function cumpara(s, id, { nivel, premium }) {
   if (o.premium && !premium) throw new HttpError(403, 'Obiectul acesta este doar pentru Premium. ⭐');
   if (nivel < o.nivel) throw new HttpError(403, `Se deblochează la nivelul ${o.nivel}.`);
   const r = run('UPDATE students SET coins = coins - ? WHERE id = ? AND coins >= ?', o.pret, s.id, o.pret);
-  if (!r.changes) throw new HttpError(400, `Îți mai trebuie ${o.pret - s.coins} bănuți. Fă o lecție nouă ca să câștigi bănuți! 🪙`);
+  if (!r.changes) throw new HttpError(400, `Îți mai trebuie ${o.pret - s.coins} bănuți. Fă o lecție nouă ca să câștigi bănuți! 💰`);
   run('INSERT OR IGNORE INTO avatar_obiecte (student_id, obiect) VALUES (?, ?)', s.id, o.id);
   return { ok: true, bani: one('SELECT coins FROM students WHERE id = ?', s.id).coins };
 }

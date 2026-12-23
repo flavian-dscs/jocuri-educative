@@ -38,11 +38,11 @@ const F = () => require('./familie');
 const NUME_CLASE = { 0: 'Clasa pregătitoare', 1: 'Clasa I', 2: 'Clasa a II-a', 3: 'Clasa a III-a', 4: 'Clasa a IV-a' };
 const CULORI = {
   matematica: '#2563eb', romana: '#dc2626', dezvoltare: '#16a34a', 'limba-moderna': '#7c3aed', engleza: '#7c3aed',
-  franceza: '#6d28d9', germana: '#5b21b6', muzica: '#db2777', arte: '#ea580c', 'educatie-fizica': '#0891b2', sport: '#0891b2',
+  franceza: '#6d28d9', germana: '#5b21b6', spaniola: '#c2410c', italiana: '#15803d', muzica: '#db2777', arte: '#ea580c', 'educatie-fizica': '#0891b2', sport: '#0891b2',
   stiinte: '#059669', istorie: '#b45309', geografie: '#0e7490', civica: '#4f46e5', stiai: '#d97706',
 };
 // ordinea paginilor după cele din drum (celelalte materii, la sfârșit, în ordinea asta)
-const ORDINE_MATERII = ['stiinte', 'istorie', 'geografie', 'civica', 'engleza', 'franceza', 'germana', 'dezvoltare', 'muzica', 'arte', 'sport'];
+const ORDINE_MATERII = ['stiinte', 'istorie', 'geografie', 'civica', 'engleza', 'franceza', 'germana', 'spaniola', 'italiana', 'dezvoltare', 'muzica', 'arte', 'sport'];
 const locMaterie = (m) => (ORDINE_MATERII.includes(m) ? ORDINE_MATERII.indexOf(m) : ORDINE_MATERII.length);
 // emoji-ul lecțiilor fără lecție animată: după temă (cuvinte din titlu), altfel unul fix din lista materiei
 const TEME = [
@@ -215,7 +215,7 @@ const JOCURI = [
   ['sah-colectie', 'sah', '🎨', 'Tabla mea de șah', 'ți-ai cumpărat o tablă sau un set de piese', (id) => n('SELECT COUNT(*) AS n FROM sah_colectie WHERE student_id = ?', id), 1],
   ['sah-problema', 'sah', '🧩', 'Prima problemă', 'ai rezolvat prima problemă a zilei la șah', (id) => n('SELECT COUNT(*) AS n FROM sah_probleme WHERE student_id = ? AND stele > 0', id), 1],
   ['sah-serie-7', 'sah', '🔥', 'O săptămână de șah', 'ai rezolvat probleme de șah 7 zile la rând', (id) => n('SELECT COUNT(*) AS n FROM sah_serie_premii WHERE student_id = ? AND prag >= 7', id), 1],
-  ['sah-pioni', 'sah', '🤖', 'L-am învins pe Poni', 'ai câștigat prima partidă cu Poni', (id) => n("SELECT COUNT(*) AS n FROM sah_partide WHERE student_id = ? AND cu = 'pioni' AND rezultat = 'castig'", id), 1],
+  ['sah-pioni', 'sah', '♟️', 'L-am învins pe Poni', 'ai câștigat prima partidă cu Poni', (id) => n("SELECT COUNT(*) AS n FROM sah_partide WHERE student_id = ? AND cu = 'pioni' AND rezultat = 'castig'", id), 1],
   ['sah-campion', 'sah', '🦁', 'Mai tare ca un campion', 'l-ai învins pe Poni campionul', (id) => n("SELECT COUNT(*) AS n FROM sah_partide WHERE student_id = ? AND cu = 'pioni' AND nivel = 3 AND rezultat = 'castig'", id), 1],
   ['sah-familie', 'sah', '👨‍👩‍👧', 'Șah în familie', 'ai jucat o partidă de șah cu cineva din familie', (id) => n("SELECT COUNT(*) AS n FROM sah_partide WHERE student_id = ? AND cu = 'familie'", id), 1],
   ['sah-prieten', 'sah', '🤝', 'Șah cu un prieten', 'ai terminat o partidă de șah cu un prieten', (id) => n("SELECT COUNT(*) AS n FROM sah_prieteni WHERE (alb = ? OR negru = ?) AND stare = 'gata' AND cum != 'parasita'", id, id), 1],
@@ -226,7 +226,7 @@ const JOCURI = [
   ['culori-val5', 'culori', '🌷', 'Parcul înflorește', 'ai curățat 5 valuri într-o rundă', (id) => n('SELECT val_max AS n FROM culori_stare WHERE student_id = ?', id), 5],
   ['culori-parc', 'culori', '🌈', 'Parcul curat', 'ai curățat tot parcul, toate cele 10 valuri', (id) => n('SELECT val_max AS n FROM culori_stare WHERE student_id = ?', id), 10],
   ['culori-100', 'culori', '🧽', 'Marele curățător', 'ai stropit 100 de ținte în parc', (id) => n('SELECT curatate AS n FROM culori_stare WHERE student_id = ?', id), 100],
-  ['culori-cristal', 'culori', '💎', 'Primul cristal', 'ai răspuns bine în Laboratorul lui Labo', (id) => n('SELECT raspunsuri_bune AS n FROM culori_stare WHERE student_id = ?', id), 1],
+  ['culori-cristal', 'culori', '🧪', 'Primul experiment', 'ai răspuns bine în Laboratorul lui Labo', (id) => n('SELECT raspunsuri_bune AS n FROM culori_stare WHERE student_id = ?', id), 1],
   ['culori-savant', 'culori', '🧪', 'Micul savant', 'ai dat 50 de răspunsuri bune în Laborator', (id) => n('SELECT raspunsuri_bune AS n FROM culori_stare WHERE student_id = ?', id), 50],
   ['culori-arma', 'culori', '🎈', 'Stropitoare nouă', 'ai deblocat o stropitoare nouă', (id) => n("SELECT COUNT(*) AS n FROM culori_obiecte WHERE student_id = ? AND obiect LIKE 'arma:%'", id), 1],
   ['culori-abilitate', 'culori', '🛼', 'Abilitate nouă', 'ai deblocat o abilitate', (id) => n("SELECT COUNT(*) AS n FROM culori_obiecte WHERE student_id = ? AND obiect LIKE 'abilitate:%'", id), 1],

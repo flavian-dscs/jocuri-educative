@@ -1,0 +1,1404 @@
+{
+ "id": "2-ora-de-fotbal-portarul",
+ "titlu": "Jocul portarului: prinderea, repunerea și boxarea mingii",
+ "clasa": 2,
+ "materie": "ora-de-fotbal",
+ "usor": [
+  [
+   "Cine are voie să prindă mingea cu mâinile?",
+   "portarul",
+   [
+    "atacantul, când vrea",
+    "fundașul",
+    "oricine"
+   ]
+  ],
+  [
+   "Unde poate prinde portarul mingea cu mâinile?",
+   "în careul lui",
+   [
+    "oriunde pe teren",
+    "la centru",
+    "în careul advers"
+   ]
+  ],
+  [
+   "Ce apără portarul?",
+   "poarta",
+   [
+    "tribuna și spectatorii",
+    "mingea de rezervă",
+    "vestiarul"
+   ]
+  ],
+  [
+   "Cum stau genunchii portarului în poziția de bază?",
+   "îndoiți",
+   [
+    "țepeni de tot",
+    "pe pământ",
+    "încrucișați"
+   ]
+  ],
+  [
+   "Unde privește portarul?",
+   "la minge",
+   [
+    "la tribună, la părinți",
+    "la cer",
+    "în spate"
+   ]
+  ],
+  [
+   "Unde stau mâinile portarului în poziția de bază?",
+   "în față",
+   [
+    "în buzunare",
+    "la spate",
+    "pe cap"
+   ]
+  ],
+  [
+   "Mingea vine pe jos. Cum stau palmele?",
+   "ca o lopățică",
+   [
+    "ca un pumn strâns",
+    "la spate",
+    "sus"
+   ]
+  ],
+  [
+   "Mingea vine pe jos. Cum stau picioarele?",
+   "apropiate",
+   [
+    "foarte depărtate, cât mai mult",
+    "încrucișate",
+    "în aer"
+   ]
+  ],
+  [
+   "Mingea vine sus. Ce formă fac degetele?",
+   "un W",
+   [
+    "un pumn",
+    "o cruce",
+    "un cerc închis"
+   ]
+  ],
+  [
+   "După ce prinde mingea, portarul o aduce la...",
+   "piept",
+   [
+    "genunchi",
+    "gleznă",
+    "spate"
+   ]
+  ],
+  [
+   "Ce înseamnă repunerea?",
+   "portarul trimite mingea în joc",
+   [
+    "portarul se odihnește în poartă",
+    "mingea iese afară",
+    "meciul se termină"
+   ]
+  ],
+  [
+   "Cum repune portarul mingea la un coleg apropiat?",
+   "o rostogolește cu mâna",
+   [
+    "o degajează cât de tare",
+    "o ține",
+    "o ascunde"
+   ]
+  ],
+  [
+   "Cum repune portarul mingea la un coleg departe?",
+   "o aruncă peste umăr",
+   [
+    "o rostogolește foarte încet",
+    "o ține",
+    "o ascunde"
+   ]
+  ],
+  [
+   "Cu ce degajează portarul mingea?",
+   "cu piciorul",
+   [
+    "cu capul",
+    "cu cotul",
+    "cu genunchiul"
+   ]
+  ],
+  [
+   "Spre cine repune portarul mingea?",
+   "spre un coleg liber",
+   [
+    "spre adversarul cel mai aproape",
+    "spre tribună",
+    "spre arbitru"
+   ]
+  ],
+  [
+   "Ce înseamnă boxarea?",
+   "lovim mingea cu pumnul",
+   [
+    "prindem mingea cu ambele mâini",
+    "șutăm",
+    "ne ferim"
+   ]
+  ],
+  [
+   "Cu ce boxăm mingea?",
+   "cu pumnul",
+   [
+    "cu palma deschisă",
+    "cu piciorul",
+    "cu capul"
+   ]
+  ],
+  [
+   "Unde trimitem mingea boxată?",
+   "sus și departe",
+   [
+    "jos, în fața porții",
+    "în poarta noastră",
+    "la picioare"
+   ]
+  ],
+  [
+   "Când boxăm mingea?",
+   "când nu o putem prinde sigur",
+   [
+    "la fiecare minge, mereu",
+    "când mingea e pe jos",
+    "niciodată"
+   ]
+  ],
+  [
+   "Prinderea e mai sigură decât boxarea.",
+   "adevărat",
+   [
+    "fals"
+   ]
+  ],
+  [
+   "Portarul poate prinde mingea cu mâna la centrul terenului.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Doar în careul lui."
+  ],
+  [
+   "Corpul portarului stă în spatele mingii.",
+   "adevărat",
+   [
+    "fals"
+   ]
+  ],
+  [
+   "Portarul închide ochii când vine mingea?",
+   "nu",
+   [
+    "da"
+   ]
+  ],
+  [
+   "Ce poartă uneori portarul pe mâini?",
+   "mănuși",
+   [
+    "inele",
+    "ceasuri",
+    "brățări"
+   ]
+  ],
+  [
+   "Mingea vine la piept. Ce face portarul?",
+   "o strânge în brațe",
+   [
+    "o lovește cu pumnul, mereu",
+    "se ferește",
+    "o lasă"
+   ]
+  ],
+  [
+   "Portarul stă pe vârfuri sau pe călcâie?",
+   "pe vârfuri",
+   [
+    "pe călcâie",
+    "pe genunchi",
+    "culcat"
+   ]
+  ],
+  [
+   "Cât de depărtate sunt picioarele în poziția de bază?",
+   "cât umerii",
+   [
+    "foarte, foarte mult",
+    "lipite",
+    "deloc"
+   ]
+  ],
+  [
+   "Portarul repune mingea spre adversari?",
+   "nu",
+   [
+    "da"
+   ]
+  ],
+  [
+   "Ce face portarul după ce a prins mingea?",
+   "o repune",
+   [
+    "o ține până la pauză",
+    "pleacă",
+    "o ascunde"
+   ]
+  ],
+  [
+   "Boxarea se face și cu ambii pumni.",
+   "adevărat",
+   [
+    "fals"
+   ]
+  ],
+  [
+   "Mingea boxată trebuie să plece spre...",
+   "lateral",
+   [
+    "mijlocul porții noastre",
+    "picioarele portarului",
+    "jos"
+   ]
+  ],
+  [
+   "Unde stă portarul în timpul jocului?",
+   "în fața porții",
+   [
+    "la centru",
+    "în tribună",
+    "pe bancă"
+   ]
+  ],
+  [
+   "Ce cuvânt e legat de portar?",
+   "poartă",
+   [
+    "coș",
+    "fileu",
+    "trambulină"
+   ]
+  ],
+  [
+   "Portarul trebuie să fie atent tot meciul.",
+   "adevărat",
+   [
+    "fals"
+   ]
+  ],
+  [
+   "La mingea pe jos, degetele arată...",
+   "în jos",
+   [
+    "în sus",
+    "în spate",
+    "spre cer"
+   ]
+  ],
+  [
+   "La mingea înaltă, mâinile sunt...",
+   "în fața capului",
+   [
+    "în buzunare",
+    "la genunchi",
+    "la spate"
+   ]
+  ],
+  [
+   "Portarul poate lovi mingea cu piciorul?",
+   "da",
+   [
+    "nu"
+   ]
+  ],
+  [
+   "Ce face portarul dacă mingea e pe jos?",
+   "se apleacă",
+   [
+    "sare sus",
+    "se întoarce",
+    "pleacă"
+   ]
+  ],
+  [
+   "Mingea rostogolită de portar merge...",
+   "pe jos",
+   [
+    "pe sus, peste toți",
+    "în tribună",
+    "înapoi"
+   ]
+  ],
+  [
+   "Portarul ține mingea strâns ca să...",
+   "nu-i scape",
+   [
+    "o spargă",
+    "o arunce",
+    "o piardă"
+   ]
+  ],
+  [
+   "Portarul poate boxa mingea spre capul unui coleg?",
+   "nu",
+   [
+    "da"
+   ]
+  ],
+  [
+   "La boxare privim...",
+   "mingea",
+   [
+    "jucătorii",
+    "tribuna",
+    "cerul"
+   ]
+  ],
+  [
+   "Repunerea rostogolită e cea mai...",
+   "sigură",
+   [
+    "periculoasă",
+    "lentă și greșită",
+    "interzisă"
+   ]
+  ],
+  [
+   "Cine trebuie să fie liber când portarul repune mingea?",
+   "colegul",
+   [
+    "adversarul",
+    "arbitrul",
+    "nimeni"
+   ]
+  ],
+  [
+   "Ce face portarul înainte să repună mingea?",
+   "se uită după un coleg liber",
+   [
+    "închide ochii",
+    "se așază",
+    "pleacă din poartă"
+   ]
+  ],
+  [
+   "Ce face portarul la o minge foarte înaltă cu mulți jucători în jur?",
+   "o boxează",
+   [
+    "o lasă să intre",
+    "se ascunde",
+    "pleacă"
+   ]
+  ],
+  [
+   "Portarul e și el membru al echipei.",
+   "adevărat",
+   [
+    "fals"
+   ]
+  ],
+  [
+   "Ce face echipa când portarul a prins mingea?",
+   "se deschide să primească",
+   [
+    "se oprește și se uită",
+    "pleacă",
+    "stă în poartă"
+   ]
+  ],
+  [
+   "Portarul cu mingea în mână o aduce la piept.",
+   "adevărat",
+   [
+    "fals"
+   ]
+  ],
+  [
+   "Mingea sus o prindem cu mâinile...",
+   "în fața capului",
+   [
+    "la spate",
+    "jos, la genunchi",
+    "în buzunar"
+   ]
+  ],
+  [
+   "Cine poate fi portar la ora de sport?",
+   "oricare, pe rând",
+   [
+    "doar cel mai înalt, mereu",
+    "nimeni",
+    "doar profesorul"
+   ]
+  ],
+  [
+   "Ce îi spunem portarului după o paradă frumoasă?",
+   "bravo",
+   [
+    "nimic",
+    "pleacă",
+    "nu-mi place"
+   ]
+  ],
+  [
+   "Mingea boxată pleacă departe de...",
+   "poarta noastră",
+   [
+    "poarta adversă",
+    "teren",
+    "portar"
+   ]
+  ]
+ ],
+ "normal": [
+  [
+   "De ce portarul stă cu genunchii îndoiți?",
+   "se mișcă repede",
+   [
+    "ca să pară mai mic și să nu-l vadă",
+    "ca să obosească",
+    "nu stă așa"
+   ]
+  ],
+  [
+   "De ce greutatea e pe vârfuri?",
+   "pornește repede",
+   [
+    "ca să stea comod pe loc",
+    "ca să cadă",
+    "nu contează"
+   ]
+  ],
+  [
+   "De ce picioarele sunt apropiate la mingea pe jos?",
+   "mingea nu trece printre ele",
+   [
+    "ca să alerge mai repede la minge",
+    "ca să sară",
+    "ca să cadă"
+   ]
+  ],
+  [
+   "Cum se numește forma palmelor la mingea pe jos?",
+   "lopățică",
+   [
+    "pumn strâns",
+    "W",
+    "cruce"
+   ]
+  ],
+  [
+   "Ce face degetele mari și arătătoarele la mingea înaltă?",
+   "aproape se ating",
+   [
+    "stau foarte departe unele de altele",
+    "se strâng în pumn",
+    "stau la spate"
+   ]
+  ],
+  [
+   "De ce aducem mingea la piept după prindere?",
+   "ca să nu ne scape",
+   [
+    "ca s-o putem arunca imediat",
+    "ca s-o încălzim",
+    "nu o aducem"
+   ]
+  ],
+  [
+   "De ce corpul stă în spatele mingii?",
+   "oprește mingea scăpată",
+   [
+    "ca să nu vadă mingea",
+    "ca să cadă",
+    "nu stă așa"
+   ]
+  ],
+  [
+   "Mingea vine la burtă. Ce face portarul?",
+   "o strânge la piept",
+   [
+    "o boxează cu ambii pumni",
+    "se ferește",
+    "o lovește cu piciorul"
+   ]
+  ],
+  [
+   "Ce repunere alegi pentru un coleg la câțiva pași?",
+   "rostogolită",
+   [
+    "degajată cât de tare",
+    "aruncată în tribună",
+    "ținută"
+   ]
+  ],
+  [
+   "Ce repunere alegi pentru un coleg la jumătatea terenului?",
+   "peste umăr sau degajată",
+   [
+    "rostogolită foarte încet",
+    "ținută",
+    "boxată"
+   ]
+  ],
+  [
+   "Cum degajează portarul mingea?",
+   "o lasă din mână și o lovește",
+   [
+    "o aruncă în sus cu capul",
+    "o boxează",
+    "o rostogolește"
+   ]
+  ],
+  [
+   "Cu ce parte a piciorului degajează portarul?",
+   "cu șiretul plin",
+   [
+    "cu interiorul, foarte încet",
+    "cu călcâiul",
+    "cu genunchiul"
+   ]
+  ],
+  [
+   "De ce repunerea rostogolită e cea mai sigură?",
+   "colegul o preia ușor",
+   [
+    "mingea zboară foarte departe",
+    "adversarii nu o văd",
+    "nu e sigură"
+   ]
+  ],
+  [
+   "Ce face portarul înainte de repunere?",
+   "caută un coleg liber",
+   [
+    "strigă la arbitru",
+    "se așază",
+    "își leagă șireturile"
+   ]
+  ],
+  [
+   "De ce nu repunem mingea prin mijlocul unui grup?",
+   "o pot lua adversarii",
+   [
+    "e prea ușor pentru colegi",
+    "e interzis",
+    "nu contează"
+   ]
+  ],
+  [
+   "Când e mai bine să boxezi decât să prinzi?",
+   "când e aglomerat și mingea e sus",
+   [
+    "când mingea vine încet, pe jos",
+    "mereu",
+    "niciodată"
+   ]
+  ],
+  [
+   "De ce boxăm mingea spre lateral?",
+   "e departe de poartă",
+   [
+    "acolo e mai mulți adversari",
+    "e mai frumos",
+    "nu contează"
+   ]
+  ],
+  [
+   "Ce lovim la boxare?",
+   "mingea",
+   [
+    "capul unui jucător",
+    "bara porții",
+    "plasa"
+   ]
+  ],
+  [
+   "Cum sunt pumnii la boxarea cu două mâini?",
+   "lipiți",
+   [
+    "foarte depărtați unul de altul",
+    "deschiși",
+    "la spate"
+   ]
+  ],
+  [
+   "Ce face portarul dacă mingea îi scapă din mâini?",
+   "o acoperă repede",
+   [
+    "se uită la ea și plânge",
+    "pleacă",
+    "o lovește în poartă"
+   ]
+  ],
+  [
+   "Ce face portarul la mingea care vine în lateral, pe jos?",
+   "se mută în calea ei",
+   [
+    "stă pe loc și se uită",
+    "sare sus",
+    "pleacă"
+   ]
+  ],
+  [
+   "Ce face portarul cu brațele la o minge înaltă?",
+   "le întinde spre minge",
+   [
+    "le ține lipite de corp, jos",
+    "le pune la spate",
+    "le încrucișează"
+   ]
+  ],
+  [
+   "Ce face portarul cu mingea prinsă, înainte s-o repună?",
+   "o ține strâns la piept",
+   [
+    "o lasă jos și se uită la ea",
+    "o aruncă în sus",
+    "o dă arbitrului"
+   ]
+  ],
+  [
+   "Unde e bine să stea portarul față de poartă?",
+   "puțin în fața liniei",
+   [
+    "foarte departe, la centru",
+    "în plasă",
+    "pe bară"
+   ]
+  ],
+  [
+   "De ce strigă portarul „a mea!” la o minge înaltă?",
+   "ca să știe colegii",
+   [
+    "ca să-i sperie pe spectatori",
+    "ca să cânte",
+    "e interzis"
+   ]
+  ],
+  [
+   "Ce face portarul după ce a primit gol?",
+   "se ridică și e atent",
+   [
+    "se supără și pleacă din poartă",
+    "plânge",
+    "ceartă colegii"
+   ]
+  ],
+  [
+   "Ce înseamnă o paradă?",
+   "o intervenție reușită",
+   [
+    "un gol primit de portar",
+    "o pauză",
+    "un fault"
+   ]
+  ],
+  [
+   "De ce mănușile ajută portarul?",
+   "prinde mai bine",
+   [
+    "îi țin de cald iarna și atât",
+    "îl fac mai înalt",
+    "nu ajută"
+   ]
+  ],
+  [
+   "Cum se aruncă mingea peste umăr?",
+   "cu o mână, din spate",
+   [
+    "cu ambele picioare, sărind",
+    "cu capul",
+    "rostogolită"
+   ]
+  ],
+  [
+   "Ce face portarul cu ochii până la prindere?",
+   "privește mingea",
+   [
+    "se uită la adversari, nu la minge",
+    "îi închide",
+    "privește tribuna"
+   ]
+  ],
+  [
+   "Ce se întâmplă dacă portarul are picioarele depărtate la mingea pe jos?",
+   "mingea poate trece",
+   [
+    "prinde mai bine",
+    "nu se întâmplă nimic",
+    "mingea se oprește"
+   ]
+  ],
+  [
+   "La o minge puternică la piept, ce face portarul?",
+   "cedează ușor și o strânge",
+   [
+    "stă țeapăn ca un zid de piatră",
+    "se ferește",
+    "o boxează mereu"
+   ]
+  ],
+  [
+   "Ce e mai bine: să prinzi sau să boxezi, când poți prinde sigur?",
+   "să prinzi",
+   [
+    "să boxezi",
+    "să te ferești",
+    "nu contează"
+   ]
+  ],
+  [
+   "De ce portarul trebuie să comunice cu fundașii?",
+   "să se organizeze",
+   [
+    "ca să se certe cu ei",
+    "ca să-i distragă",
+    "nu trebuie"
+   ]
+  ],
+  [
+   "Ce face portarul când echipa lui atacă?",
+   "urmărește jocul",
+   [
+    "se așază în poartă și se odihnește",
+    "pleacă",
+    "doarme"
+   ]
+  ],
+  [
+   "Portarul repune mingea cu mâna sau cu piciorul?",
+   "în ambele feluri",
+   [
+    "doar cu mâna, niciodată cu piciorul",
+    "doar cu capul",
+    "niciodată"
+   ]
+  ],
+  [
+   "La prinderea mingii înalte, unde sunt coatele?",
+   "puțin îndoite",
+   [
+    "complet țepene, blocate",
+    "la spate",
+    "pe genunchi"
+   ]
+  ],
+  [
+   "Ce face portarul dacă mingea vine între el și un adversar?",
+   "iese hotărât și o ia",
+   [
+    "stă ascuns în poartă",
+    "fuge",
+    "închide ochii"
+   ]
+  ],
+  [
+   "De ce e greu de prins o minge care sare în fața portarului?",
+   "își schimbă direcția",
+   [
+    "e mai mare decât una normală",
+    "e interzisă",
+    "nu e greu"
+   ]
+  ],
+  [
+   "Ce faci dacă ești portar și ți-e frică de minge?",
+   "spun profesorului",
+   [
+    "mă ascund în spatele porții",
+    "plec",
+    "închid ochii"
+   ]
+  ],
+  [
+   "De ce mingea boxată trebuie să plece sus?",
+   "trece peste jucători",
+   [
+    "ca să lovească pe cineva",
+    "ca să cadă în poartă",
+    "nu contează"
+   ]
+  ],
+  [
+   "Ce faci ca portar dacă mingea vine foarte tare spre față?",
+   "ridic mâinile",
+   [
+    "întorc capul și închid ochii",
+    "o las",
+    "fug"
+   ]
+  ],
+  [
+   "La o minge pe jos, portarul se apleacă din...",
+   "genunchi și șold",
+   [
+    "gât, cu capul în jos",
+    "umeri",
+    "deloc"
+   ]
+  ],
+  [
+   "De ce portarul nu ține mingea mult în mâini?",
+   "jocul trebuie să continue",
+   [
+    "ca să o încălzească",
+    "ca să se odihnească",
+    "e voie oricât"
+   ]
+  ],
+  [
+   "Ce face o repunere bună?",
+   "începe un atac",
+   [
+    "dă mingea adversarului imediat",
+    "oprește jocul",
+    "nimic"
+   ]
+  ],
+  [
+   "Cine îi arată portarului colegii liberi?",
+   "privirea lui",
+   [
+    "adversarii",
+    "spectatorii",
+    "arbitrul"
+   ]
+  ],
+  [
+   "Cum se numește aruncarea mingii pe jos de portar?",
+   "rostogolire",
+   [
+    "degajare",
+    "boxare",
+    "aruncare de la margine"
+   ]
+  ],
+  [
+   "Cum se numește lovirea cu piciorul a mingii din mâini?",
+   "degajare",
+   [
+    "boxare",
+    "rostogolire",
+    "lovitură de colț"
+   ]
+  ],
+  [
+   "La care minge folosește portarul „W”-ul?",
+   "la mingea înaltă",
+   [
+    "la mingea pe jos",
+    "la mingea boxată",
+    "la repunere"
+   ]
+  ],
+  [
+   "La care minge folosește portarul „lopățica”?",
+   "la mingea pe jos",
+   [
+    "la mingea înaltă",
+    "la boxare",
+    "la degajare"
+   ]
+  ],
+  [
+   "Portarul trebuie să fie curajos, dar și...",
+   "atent",
+   [
+    "neatent",
+    "supărat",
+    "obosit"
+   ]
+  ],
+  [
+   "Ce face portarul la un șut de departe, prins sigur?",
+   "îl prinde și îl ține",
+   [
+    "îl boxează mereu",
+    "îl lasă",
+    "fuge"
+   ]
+  ]
+ ],
+ "greu": [
+  [
+   "Mingea îți scapă printre picioare la prinderea pe jos. Ce corectezi?",
+   "apropii picioarele",
+   [
+    "le depărtez și mai mult",
+    "stau pe un picior",
+    "închid ochii"
+   ]
+  ],
+  [
+   "Mingea înaltă îți alunecă printre mâini. Ce corectezi?",
+   "fac W cu degetele",
+   [
+    "țin palmele foarte departe",
+    "prind cu pumnii",
+    "mă feresc"
+   ]
+  ],
+  [
+   "De ce portarul aduce mingea la piept imediat după prindere?",
+   "o protejează",
+   [
+    "ca s-o arunce mai repede",
+    "ca s-o încălzească",
+    "nu o aduce"
+   ]
+  ],
+  [
+   "De ce corpul în spatele mingii e o a doua apărare?",
+   "oprește mingea scăpată",
+   [
+    "ca să nu se vadă mingea",
+    "ca să cadă",
+    "nu e o apărare"
+   ]
+  ],
+  [
+   "Ce repunere e cea mai rapidă pentru un contraatac lung?",
+   "degajarea",
+   [
+    "rostogolirea foarte încetă",
+    "ținerea mingii",
+    "boxarea"
+   ]
+  ],
+  [
+   "Ce repunere e cea mai sigură când adversarii sunt aproape?",
+   "rostogolirea scurtă",
+   [
+    "degajarea prin mijlocul lor",
+    "aruncarea spre ei",
+    "boxarea"
+   ]
+  ],
+  [
+   "De ce nu boxăm mingea spre mijlocul terenului din fața porții?",
+   "o pot șuta adversarii",
+   [
+    "e mai frumos așa",
+    "e regula",
+    "nu contează"
+   ]
+  ],
+  [
+   "Mingea e înaltă, iar tu ești singur în careu. Ce faci?",
+   "o prind",
+   [
+    "o boxez cât de tare",
+    "mă feresc",
+    "o las"
+   ]
+  ],
+  [
+   "Mingea e înaltă și sunt mulți jucători. Ce faci?",
+   "o boxez",
+   [
+    "o prind cu un deget",
+    "mă ascund",
+    "o las să cadă"
+   ]
+  ],
+  [
+   "De ce privim mingea, nu jucătorii, la boxare?",
+   "lovim exact mingea",
+   [
+    "ca să nu ne sperie jucătorii",
+    "ca să-i lovim",
+    "nu contează"
+   ]
+  ],
+  [
+   "Ce greșeală e periculoasă la boxare?",
+   "lovești capul cuiva",
+   [
+    "trimiți mingea sus",
+    "trimiți mingea departe",
+    "strigi „a mea”"
+   ]
+  ],
+  [
+   "Ce faci ca portar dacă mingea vine spre colț, pe jos?",
+   "mă deplasez și mă las jos",
+   [
+    "stau pe loc și mă uit",
+    "sar sus",
+    "închid ochii"
+   ]
+  ],
+  [
+   "Ești portar și mingea vine spre tine din lateral, sus. Unde te muți?",
+   "spre bara apropiată",
+   [
+    "spre mijlocul terenului",
+    "în spatele porții",
+    "nicăieri"
+   ]
+  ],
+  [
+   "De ce portarul strigă la o minge înaltă?",
+   "colegii se feresc",
+   [
+    "adversarii se sperie și pleacă",
+    "arbitrul fluieră",
+    "nu strigă"
+   ]
+  ],
+  [
+   "Ce face un portar bun când echipa atacă?",
+   "urmărește și se poziționează",
+   [
+    "se așază pe linia porții, odihnindu-se",
+    "pleacă din teren",
+    "vorbește cu publicul"
+   ]
+  ],
+  [
+   "De ce portarul nu iese din careu cu mingea în mână?",
+   "e greșeală",
+   [
+    "e mai obositor",
+    "e mai frumos",
+    "e voie"
+   ]
+  ],
+  [
+   "Ce face portarul dacă a prins mingea, dar colegii nu sunt liberi?",
+   "așteaptă puțin",
+   [
+    "aruncă repede spre adversari",
+    "pleacă cu ea",
+    "o ascunde"
+   ]
+  ],
+  [
+   "Ce e o „paradă” la portar?",
+   "o apărare reușită",
+   [
+    "un gol primit",
+    "o greșeală",
+    "o pauză lungă"
+   ]
+  ],
+  [
+   "De ce portarul se mută lateral odată cu mingea?",
+   "acoperă poarta",
+   [
+    "ca să se încălzească mereu",
+    "ca să plece",
+    "nu se mută"
+   ]
+  ],
+  [
+   "Ce face portarul cu genunchii la o minge pe jos venită tare?",
+   "îi îndoaie și se lasă jos",
+   [
+    "îi ține țepeni",
+    "sare",
+    "stă pe vârfuri"
+   ]
+  ],
+  [
+   "De ce e greu să prinzi o minge udă?",
+   "alunecă",
+   [
+    "e mai mare",
+    "e mai ușoară",
+    "nu e greu"
+   ]
+  ],
+  [
+   "Ce faci ca portar cu o minge udă și grea, venită tare?",
+   "o boxez sau o opresc",
+   [
+    "o prind cu un deget",
+    "mă feresc",
+    "o las"
+   ]
+  ],
+  [
+   "Ce faci ca portar după ce ai primit un gol?",
+   "încurajez echipa",
+   [
+    "cert pe toți colegii",
+    "plec din poartă",
+    "plâng"
+   ]
+  ],
+  [
+   "De ce e important să repui mingea repede, dar atent?",
+   "începem un atac",
+   [
+    "ca să scăpăm de ea",
+    "ca să obosim",
+    "nu e important"
+   ]
+  ],
+  [
+   "Ce repunere ar fi greșită când adversarul e lângă colegul tău?",
+   "pasa spre ei",
+   [
+    "pasa spre alt coleg",
+    "așteptarea",
+    "degajarea lungă"
+   ]
+  ],
+  [
+   "Mingea vine la piept, foarte tare. Ce faci?",
+   "cedez și o strâng",
+   [
+    "stau țeapăn ca un perete",
+    "mă feresc",
+    "o lovesc cu capul"
+   ]
+  ],
+  [
+   "Cum se poate antrena prinderea în siguranță?",
+   "cu mingi aruncate ușor",
+   [
+    "cu șuturi tari de aproape",
+    "fără minge",
+    "cu ochii închiși"
+   ]
+  ],
+  [
+   "De ce mănușile sunt bune pentru portar?",
+   "prinde mai sigur",
+   [
+    "îl fac să sară mai sus",
+    "sunt obligatorii",
+    "nu sunt bune"
+   ]
+  ],
+  [
+   "Ce rol are portarul în apărare, pe lângă prindere?",
+   "organizează fundașii",
+   [
+    "cântă pentru echipă",
+    "numără spectatorii",
+    "nu are alt rol"
+   ]
+  ],
+  [
+   "Ce face portarul dacă mingea ricoșează din bară spre el?",
+   "o urmărește și o prinde",
+   [
+    "se întoarce cu spatele",
+    "pleacă",
+    "se supără"
+   ]
+  ],
+  [
+   "La mingea înaltă, de ce nu prindem cu brațele întinse țepene?",
+   "mingea ricoșează",
+   [
+    "prindem mai bine așa",
+    "e mai frumos",
+    "nu contează"
+   ]
+  ],
+  [
+   "Ce se întâmplă dacă portarul boxează mingea în jos?",
+   "cade la adversari",
+   [
+    "zboară departe de poartă",
+    "se oprește în aer",
+    "nimic"
+   ]
+  ],
+  [
+   "De ce portarul are nevoie de curaj?",
+   "iese în fața mingii",
+   [
+    "trebuie să se certe",
+    "trebuie să stea pe bancă",
+    "nu are nevoie"
+   ]
+  ],
+  [
+   "Ce faci ca portar dacă un adversar vine singur spre poartă?",
+   "ies puțin și micșorez unghiul",
+   [
+    "stau ascuns în plasă",
+    "fug spre centru",
+    "mă așez"
+   ]
+  ],
+  [
+   "De ce ieșim puțin în fața atacantului singur?",
+   "poarta pare mai mică",
+   [
+    "ca să-l lovim",
+    "e regula",
+    "nu ieșim"
+   ]
+  ],
+  [
+   "Ce faci dacă ai fost lovit la un duel în careu?",
+   "anunț profesorul",
+   [
+    "continui fără să spun",
+    "lovesc pe cineva",
+    "plec"
+   ]
+  ],
+  [
+   "De ce portarul e un jucător important?",
+   "apără ultimul",
+   [
+    "marchează cele mai multe goluri",
+    "nu e important",
+    "conduce meciul"
+   ]
+  ],
+  [
+   "Cum își ajută portarul echipa la repunere?",
+   "alege colegul liber",
+   [
+    "aruncă mereu cât poate de departe",
+    "ține mingea mult",
+    "o dă adversarilor"
+   ]
+  ],
+  [
+   "Ce face un portar fair-play?",
+   "felicită adversarul",
+   [
+    "se ceartă cu arbitrul",
+    "acuză colegii",
+    "aruncă mănușile"
+   ]
+  ],
+  [
+   "Ce faci ca portar dacă mingea vine la înălțimea genunchilor?",
+   "mă aplec și o prind",
+   [
+    "sar sus",
+    "mă ascund",
+    "o boxez în sus"
+   ]
+  ],
+  [
+   "De ce portarul nu prinde mingea cu pumnii strânși?",
+   "pumnii nu prind",
+   [
+    "pumnii prind mai bine",
+    "e regula",
+    "nu contează"
+   ]
+  ],
+  [
+   "De ce portarul nu boxează mingea pe jos?",
+   "pe jos o prinde",
+   [
+    "boxarea e doar pe jos",
+    "e interzis",
+    "nu contează"
+   ]
+  ],
+  [
+   "Ce faci ca portar dacă mingea vine încet, pe jos, spre poartă?",
+   "mă aplec și o prind",
+   [
+    "o boxez cu ambii pumni",
+    "sar peste ea",
+    "o las să intre"
+   ]
+  ],
+  [
+   "Ce faci ca portar când vezi o minge prea înaltă pentru tine?",
+   "o las să treacă peste poartă",
+   [
+    "sar și mă agăț de bară",
+    "mă urc pe poartă",
+    "fug"
+   ]
+  ],
+  [
+   "De ce nu ne agățăm de bara porții?",
+   "poarta poate cădea",
+   [
+    "e mai frumos",
+    "e regula",
+    "nu e periculos"
+   ]
+  ],
+  [
+   "Cum își poate exersa portarul poziția de bază?",
+   "stând pe vârfuri, gata",
+   [
+    "stând culcat în poartă",
+    "stând pe bancă",
+    "stând cu spatele"
+   ]
+  ],
+  [
+   "Ce faci ca portar când repui mingea cu mâna peste umăr?",
+   "privesc colegul",
+   [
+    "privesc doar mingea",
+    "închid ochii",
+    "privesc tribuna"
+   ]
+  ],
+  [
+   "Ce rol are portarul la încurajarea echipei?",
+   "vede tot terenul",
+   [
+    "nu vede nimic",
+    "nu are rol",
+    "doar strigă"
+   ]
+  ],
+  [
+   "Ce faci dacă ești portar și colegii greșesc?",
+   "îi încurajez",
+   [
+    "îi cert",
+    "plec",
+    "nu mai apăr"
+   ]
+  ],
+  [
+   "De ce e bine ca fiecare elev să încerce să fie portar?",
+   "înțelege jocul",
+   [
+    "ca să nu mai joace altceva",
+    "nu e bine",
+    "ca să obosească"
+   ]
+  ],
+  [
+   "Ce faci ca portar cu o minge prinsă când adversarul e foarte aproape?",
+   "o strâng la piept",
+   [
+    "o țin întinsă în față",
+    "o las jos",
+    "o arunc spre el"
+   ]
+  ],
+  [
+   "De ce portarul se ridică repede după o săritură?",
+   "jocul continuă",
+   [
+    "ca să se plimbe",
+    "ca să plece",
+    "nu se ridică"
+   ]
+  ]
+ ]
+}

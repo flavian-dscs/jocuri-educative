@@ -2,6 +2,32 @@
 
 Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul lucrurilor de făcut.
 
+## 🎯 Ordinea de lucru acum (stabilită cu Flavian, 23 decembrie 2026)
+Publicarea pe live: **o dată, la finalul zilei**, nu după fiecare modul (Flavian, 23 dec.). Până atunci, versiunile
+se adună pe branch.
+
+**Regula lui Flavian (23 dec.): le facem pe toate, în ordinea de mai jos, una după alta, fără oprire, până la ultima.**
+Ce cere Flavian pe parcurs se notează aici, la locul potrivit, și apoi se continuă lista.
+
+1. ✅ Planul discuției cu contabilul.
+2. ✅ ALOP + CFP.
+3. ✅ Analiza celor șase firme de contabilitate bugetară.
+4. Manualul aplicației în platformă (prioritate foarte mare):
+   - ✅ pagina, căutarea, „❔ Cum fac?”, Kooli din manual;
+   - ✅ „👉 Arată-mi” (+ verificarea pe toate articolele și repararea pașilor care nu găsesc butonul);
+   - ✅ ghidul de pornire pentru profesor, refăcut (cerut pe 23 dec.: lecțiile, jocurile, ce e interesant);
+   - clipurile cu vocea lui Kooli: când sunt credite de voce (reînnoire 18 ian. 2027).
+5. ✅ Lecțiile materiilor opționale (P5): toate cele 372 (ultimele, 23 dec.: 127 de sport — fotbal CP–IV, minibaschet și
+   minihandbal III–IV, Viitorii olimpioni IV). STADIU: 1308 din 1308 lecții din programă gata. Lipsesc doar vocile (credite).
+   De verificat cu un antrenor: regula „4+1” la minibaschet și timpul de joc „în primele sferturi” (programa e neclară).
+6. ✅ „Știai că?” (P6): 140 de lecții, 7 unități pe clasă (verificat 23 dec. cu `scripts/verifica-stiai.mjs`).
+   Lipsește doar vocea (credite, din 18 ian. 2027).
+7. ✅ Muzeul meu (P7): toate cele 8 săli au pozele lor (cele 84 de exponate de la Flavian, 23 dec., micșorate de la
+   160,9 MB la 6,6 MB). Lipsește doar vocea faptelor (credite).
+8. ✅ Benzile desenate „Kooli Fulger” (P8): 5 volume × 10 episoade (`public/js/benzi/`). Lipsește doar vocea.
+9. ✅ Școala de șah (P9): etapele 1–4 gata. Lipsesc vocile lecțiilor (și „Pioni” → „Poni” în lecția cu voce).
+10. Contabilitate: CAB → OPME → Forexebug → EduSAL.
+
 ## 📘 Manualul aplicației (ghidul profesorului): PRIORITATE FOARTE MARE (cerut pe 23 decembrie 2026)
 
 Planul complet e în `docs/manual-aplicatie.md`, iar regula permanentă e în `CLAUDE.md`.
@@ -14,10 +40,36 @@ Planul complet e în `docs/manual-aplicatie.md`, iar regula permanentă e în `C
   - răspunde din manual;
   - asistă pas cu pas, cu „Arată-mi” (deschide pagina și luminează butonul).
 - **La fiecare modul nou și la fiecare schimbare, manualul se actualizează în același commit.**
-- [ ] Pagina manualului + căutarea + articolele scrise + „❔ Cum fac?” pe pagini.
-- [ ] Kooli folosește manualul + „Arată-mi” (tur ghidat).
-- [ ] Clipurile (Playwright pe școala demo + vocea lui Kooli), refăcute automat la schimbări.
-- [ ] Testul care ține manualul la zi + „Ce e nou” la fiecare publicare.
+- [x] Pagina manualului (`/manual`) + căutarea + 129 de articole + „❔ Cum fac?” în bara de sus (v128, nepublicat).
+  Articolele: `public/js/manual/art-*.js`. Căutările fără rezultat apar la Platformă → Întrebări din chat.
+- [x] Kooli folosește manualul (cu AI și fără) și pune linkurile „📘 În manual” sub răspuns.
+- [x] „Arată-mi” (tur ghidat: deschide pagina și luminează butonul), v128.
+- [x] **Ghidul de pornire pentru profesor, refăcut** (cerut de Flavian, 23 dec.; gata în v128): cel de acum arată doar meniul și nu-i
+  place deloc. Noul tur trebuie să arate ce e interesant pentru profesor: lecțiile animate (deschide una),
+  jocurile la tablă (cum pornește un joc cu clasa), „Ce facem azi”, temele pentru acasă, poveștile și cărțile,
+  steluțele/mascota clasei, rapoartele. Se face imediat după „Arată-mi”, înainte de P5, cu același mecanism
+  (luminează și se apasă).
+- [~] Clipurile (Playwright pe școala demo + vocea lui Kooli), refăcute automat la schimbări.
+  - [x] Clipuri cu subtitrare pentru 27 de articole importante (profesor și director), „▶️ Vezi clipul” în manual și în
+    „❔ Cum fac?”, `scripts/clipuri-manual.mjs` (`verifica` / `schimbate` după amprenta pașilor), v128.
+  - [ ] Vocea lui Kooli pe pași (după credite): `voci-texte.mjs colecteaza clipuri`, apoi „voce”: „M” în `index.json`.
+  - [x] Clipuri și pentru celelalte articole (v128): 71 de clipuri, 26,5 MB (limita în test: 40 MB), cele mai folosite întâi:
+    clasa, elevii, profesorii și personalul, biroul școlii și 10 pentru aplicația familiei (capitol nou pentru părinți, cu
+    **📘 Ajutor** în zona părintelui). Fără clip: articolele fără date în demo (Harta greșelilor, calificativele, „Ce le e
+    greu”), pontajul și documentele biroului (ecrane în schimbare), semaforul (microfon).
+  - [x] Refacerea automată (v128): `.github/workflows/clipuri-manual.yml`, la fiecare PR spre `platforma` reface clipurile
+    vechi și le pune pe ramura PR-ului („Manual: clipurile refăcute automat”). Local: `verifica` / `schimbate`.
+- [x] Testul `test/manual.test.js` (fiecare pagină din meniu are articol; articolele trimit doar spre pagini existente).
+- [ ] „Ce e nou” la fiecare publicare: `docs/manual-aplicatie.md` + `NOUTATI` din `public/js/manual/index.js`.
+- Găsite la scrierea articolelor (de decis / de reparat):
+  - [x] Fișa elevului trimitea la un buton „⭐ Steluțe” care nu există → acum „⭐ Steluțele clasei” din meniul clasei.
+  - [x] Turul de pornire spunea „o lună gratuită” la invitarea unui coleg → 45 de zile, ca pe pagina „Invită un coleg”.
+  - [x] Echipa PRIMII trimitea la „Invită un coleg” (care e pentru alte școli) → „îi adaugă directorul din Profesori și personal”.
+  - [x] Mascota clasei se poate schimba: „✏️ Schimbă mascota” pe pagina mascotei (progresul rămâne).
+  - [x] Teme, bilete și fișe la CP: lista lecțiilor clasei pregătitoare (inclusiv „Știai că?”).
+  - [x] Fișele pentru ședință: mesajul și observațiile se salvează în cont (pe server), se văd de pe orice calculator;
+    observațiile unui copil apar și pe fișele clasei.
+  - [x] Echipa PRIMII arată rolul fiecăruia (Director, Profesor, Secretariat, Contabilitate, Personal proiect).
 
 ## 🧾 Modulul Contabilitate (cerut pe 23 decembrie 2026; îl luăm secțiune cu secțiune)
 Secțiunile cerute:
@@ -49,12 +101,34 @@ Detaliile, deciziile și lista platformelor din piață sunt în `docs/contabili
 - [x] Decizie: fiecare școală cu PJ are contabilul ei (contul e legat de o singură școală, cu arondatele).
 - [x] Mostrele le facem noi, cu date inventate. Formatele de import (CAB, Forexebug, OPME) urmează exact documentația
   oficială și se verifică o dată cu un fișier real.
-- [ ] Analiza paginilor publice ale platformelor din listă (inspirație, fără copiere).
+- [x] Analiza celor șase firme (în docs/contabilitate.md). Softeh nu a răspuns; de reîncercat.
+- [ ] De confirmat: formularele ALOP după OMFP 1140/2025 („document de fundamentare”) sau după OMFP 1792/2002.
+- [x] ALOP: câmpurile „cod angajament” și „indicator angajament” CAB pe dosar și pe OP; numărul celor nevizate la CFP.
 - [ ] Planul discuției cu contabilul (Flavian are pe cineva):
   - ce îi arăți;
   - întrebările pe fiecare secțiune;
   - ce informații ne trebuie.
-- [ ] ALOP + CFP, apoi CAB, OPME, Forexebug, EduSAL.
+- [x] ALOP + CFP (v128, nepublicat):
+  - dosare cu tot fluxul, viza CFP cu refuzuri, aprobarea directorului;
+  - alerte pentru ce e de făcut și ce stă blocat;
+  - execuția pe articole, registrul CFP, fișa dosarului;
+  - date demo inventate.
+- [ ] Formularele oficiale ALOP (OMFP 1792/2002), după modelele contabilului.
+- [x] CAB (v128, nepublicat):
+  - bugetul pe sursă și articol, cu istoricul modificărilor; disponibilul;
+  - viza CFP pe angajament oprită peste credite; avertisment la propunere;
+  - codul și indicatorul din CAB pe dosar (amintite la plată), lista „De făcut în CAB”;
+  - CSV ca tabel de lucru (nu fișier de import); date demo inventate.
+- [x] OPME (v128, nepublicat):
+  - loturi de plăți din ordonanțările aprobate, câte o sursă (un cont plătitor) pe lot;
+  - verificări: IBAN și CUI (cifrele de control), contul școlii la Trezorerie, suma, codul din CAB;
+  - pregătit → trimis în Forexebug → plătit (dosarele ALOP devin plătite); borderou și CSV de lucru, nu fișierul OPME.
+- [x] Forexebug (v128, nepublicat): calendarul raportărilor (formularele trecute de contabil; lista obișnuită doar
+  la cerere, „de verificat”), stările depus / validat / respins, alerte, reconcilierea plăților ALOP cu cele raportate.
+  Nu întocmim și nu depunem raportările; nu ghicim formatul lor. Termenele trec peste weekend și sărbătorile legale.
+- [x] EduSAL (v128, nepublicat): variabilele lunii (concedii, absențe, modificări; orele PCO aprobate), fluxul
+  trimisă → preluată, verificarea statului lipit din Excel (coloanele noastre), dosarul ALOP pentru salarii.
+  Nu calculăm salarii; nu ghicim formatul EduSAL. Toate cele 7 părți de contabilitate sunt făcute.
 
 ## Conturi de personal + director gratuit + pontaj (făcut în v127, nepublicat)
 - [x] Roluri noi:
@@ -71,8 +145,22 @@ Detaliile, deciziile și lista platformelor din piață sunt în `docs/contabili
   - pentru toți: ore pe zi și activitate, ultimele 2 luni;
   - vede tot: directorul, secretariatul, contabilitatea, coordonatorul și responsabilul financiar PRIMII;
   - export CSV pentru Excel.
-- [ ] Mai departe: rapoarte pentru contabilitate (pe luni, pe proiect), încărcarea documentelor de către personal pe
-  categorii proprii (state, contracte), semnarea pontajului de director.
+- [x] Rapoarte pentru contabilitate (v128, nepublicat): pagina 📊 Rapoarte, pe luni (ALOP pe faze, articole bugetare cu
+  indicatorul CAB, loturi OPME, PCO, pontaj, variabilele EduSAL) și pe proiect (cheltuielile PRIMII, pontajul personalului
+  de proiect, documentele pe categorii), cu CSV pentru Excel și tipărire. Decizii: doar din datele platformei, fără
+  sume calculate; „Raport intern de lucru; nu înlocuiește raportările oficiale (Forexebug, EduSAL)”; drepturile sunt
+  cele ale paginilor de unde vin datele; dosarele ALOP se leagă de proiect (câmpul `proiect`, „🎯 Proiectul”).
+- [x] 🗄️ Documentele biroului (v128, nepublicat): directorul, secretariatul și contabilitatea încarcă documente pe
+  categorii (State de plată, Contracte, Decizii, Adrese și corespondență, Altele, plus categorii proprii) și pe luna la
+  care se referă; filtru pe categorie și lună, descărcare, cine și când. Decizii: le văd toți cei din birou (secretariatul
+  și contabilitatea văd și categoriile celuilalt); profesorii și personalul de proiect nu (ei au „📁 Documentele
+  proiectului”, ca până acum); categoriile proprii le adaugă directorul și secretariatul (se scot doar goale); fiecare își
+  șterge documentele, directorul pe toate; aceleași tipuri și limite ca la PRIMII (PDF, Word, Excel, 15 MB, 300 MB pe școală).
+- [x] ✍️ Semnarea pontajului de director (v128, nepublicat): pe persoană și lună sau pentru toți cei nesemnați; se
+  păstrează orele semnate și amprenta lor, ca o schimbare de după semnare să apară („Modificat după semnare”); luna
+  semnată e blocată până la „↩️ Retrage semnătura” (cu motiv, în Jurnal). Starea apare în CSV-ul pontajului și în
+  📊 Rapoarte pe luni. Decizii: semnează doar rolul de director (directorul adjunct are același rol în platformă); se poate
+  semna și luna în curs, nu una viitoare; e o semnătură internă, în platformă, nu una electronică calificată (scris pe pagină).
 
 ## Lista mare, în ordine (actualizată la 20 decembrie 2026)
 
@@ -163,7 +251,7 @@ Tot ce a cerut Flavian și nu e încă gata. Ordinea e cea confirmată; ce e „
    - [x] Etapa 1: parcul cu 10 valuri și steluțe (3/6/10), Laboratorul lui Labo (5 întrebări pe set, un cristal
      pe răspuns bun, 20 pe zi; 60 pe perioada testării), 3 stropitori (pistol, dublă, tun cu baloane) și 3
      abilități (salt dublu, role, scut-umbrelă) deblocate pentru totdeauna, recorduri, 8 abțibilduri, în cufăr.
-   - [ ] Etapa 2–4: încă 4 lumi cu „șefi” prietenoși, restul stropitorilor și abilităților, Lada-întrebare,
+   - [x] Etapa 2–4 (gata): încă 4 lumi cu „șefi” prietenoși, restul stropitorilor și abilităților, Lada-întrebare,
      costume; joc în doi (co-op); arena „Pictează”.
 3c. [x] Orașul Isteț și Lumea Cuburilor online cu mai mulți prieteni (cerut de Flavian pe 20 decembrie 2026).
    Decizii: pentru început cel mult 4 copii deodată, cu gazda cu tot (Flavian, 20 decembrie). Rămâne la 4 și la lansare;
@@ -172,7 +260,9 @@ Tot ce a cerut Flavian și nu e încă gata. Ordinea e cea confirmată; ce e „
    insula gazdei, ca un cadou; planul Render se mărește la lansare (îl face Flavian).
    - [x] Lumea Cuburilor împreună (butonul 👫 Împreună pe insula ta) și Orașul Isteț împreună (👫 în bara orașului),
      publicate în v115. Legătura e în direct (WebSocket), camerele stau în memoria serverului.
-   - [ ] De făcut mai târziu: setarea părintelui „fără joc online”; copiii dintr-o cameră sunt prieteni cu gazda,
+   - [x] Setarea părintelui „🌐 Jocul în direct cu prietenii” (23 dec.; pornită implicit): oprită, copilul nu trimite și nu
+     primește invitații în direct (camere, duel live, șah live), verificat pe server; jocurile pe rând rămân.
+   - [ ] Rămâne: copiii dintr-o cameră sunt prieteni cu gazda,
      dar nu neapărat între ei (se văd doar cu prenumele și inițiala).
    Propunerea: https://claude.ai/artifact/ApYNa9NFCb21rZZSPFSmpP.
 4. [ ] Jocuri de cărți: Războiul, Macao, Șeptică (cu reguli explicate).
@@ -182,23 +272,43 @@ Tot ce a cerut Flavian și nu e încă gata. Ordinea e cea confirmată; ce e „
    nu fără regulile sporturilor.
 
 **În așteptare (depind de Flavian)**
-- [ ] Emoțiile personajelor: gata Kooli (băiat și fată), Bipo, Sclipi, Feni (desenul nou), Cifo, Labo, Clepsi (băiat), Globi, Noti, Penso, Banu,
-  Semi, Frunzi, Poni.
-  Lipsesc GIF-urile pentru Bali, Inimi, Trusi, Bufi, Ursi, Scutu, Iepu (Dede și Ailra sunt vocile lui Kooli, nu personaje separate).
-- [ ] Refacerea lecțiilor cu emoțiile personajelor (după GIF-uri). Trist doar cu motiv (copilul a greșit în lecție).
+- [x] Emoțiile personajelor: toate personajele au cele 7 stări în `public/img/mascote/emotii/` (și Bali, Inimi, Trusi, Bufi,
+  Ursi, Scutu, Iepu). Dede și Ailra sunt vocile lui Kooli, nu personaje separate.
+- [x] Refacerea lecțiilor cu emoțiile personajelor. Trist doar cu motiv (copilul a greșit în lecție).
 - [x] Lecțiile rămase din clasa a IV-a (21 dec.): Istorie 17, Geografie 25, Ed. civică 20, Limba modernă 16, Arte 8,
   Muzică 11, Joc și mișcare 9 = 106 lecții, fiecare De bază + Completă. Total: 907 lecții gata, clasa a IV-a 222/251.
   Rămân doar cele 29 de lecții de Ed. fizică (la final, „fără lecțiile la sport” acum).
   Decis de Flavian (20 dec.): nu eliminăm nimic deocamdată — lecțiile de sport deja făcute (CP–III) și Joc și mișcare rămân.
 - [ ] Vocile lecțiilor fără voce (după reîncărcarea creditelor ElevenLabs, reînnoire 18 ian. 2027).
-- [ ] Muzeul meu, ce mai rămâne: sunetele animalelor (credite de voce), vocea faptelor din sălile noi (credite),
-  pozele dinozaurilor de la Nano Banana.
+- [x] Muzeul meu: sunetele dinozaurilor (40) și ale exponatelor care chiar scot sunet din celelalte săli (37 din 84).
+- [x] Muzeul meu: pozele celor 40 de specii de dinozauri (de la Flavian, 23 dec.), în `public/img/muzeu/dinozauri/`.
+- [x] Muzeul meu: pozele celor 84 de exponate din celelalte 7 săli (de la Flavian, 23 dec.): PNG 1024 px, 160,9 MB →
+  webp 640 px, 6,6 MB (~79 KB pe poză), în `public/img/muzeu/<sala>/<exponat>.webp`; testul `test/muzeu.test.js`.
+- [ ] Muzeul meu, ce mai rămâne: vocea faptelor din sălile noi (credite).
+- [x] Imaginile care nu se încarcă (X) și fața de robot 🤖 în locul lui Kooli (cerut de Flavian, 23 dec.): 🤖 scos din
+  jocurile copilăriei „cu Kooli”, poveștile citite și familie.html; rezervă pentru orice imagine ruptă
+  (`public/js/emoji-rezerva.js`); asistentul pornește cu poza mică a lui Kooli; testul `test/imagini.test.js`.
+  🤖 rămâne doar unde e chiar un robot (Atelierul de Logică, roboțeii din Bătălia Culorilor, poveștile cu roboți).
 - [x] Clepsi refăcut ca băiat (desen nou, cu mustață): poza fixă și emoțiile.
 
 **După toate lecțiile obligatorii**
-- [ ] Opționalele (372 de lecții, programele sunt în `curriculum/optionale/`).
-- [ ] Limbi străine: spaniolă și italiană (pe lângă engleză, franceză, germană) + copilul repetă la microfon și verificăm
-  pronunția (vocea copilului nu se păstrează).
+- [x] Opționalele (372 de lecții, programele sunt în `curriculum/optionale/`), gata pe 23 dec.
+- [x] Limbi străine: spaniolă și italiană (pe lângă engleză, franceză, germană) + copilul repetă la microfon și verificăm
+  pronunția (vocea copilului nu se păstrează). Gata în v128 (nepublicat):
+  - 🇪🇸 Limba spaniolă și 🇮🇹 Limba italiană, extracurricular, exact ca franceza și germana: coloanele es și it la tot
+    vocabularul (`TEME_LIMBI` din `lectii-extracurricular.js`, `FD` și `FOLOSIRE` din `plus-limbi.js`; rândurile sunt acum
+    „română=franceză=germană=spaniolă=italiană=emoji”), 32 de lecții pe limbă (8 teme × clasele I–IV), toate jocurile,
+    întrebarea despre articol (el/la; il/lo/la; „el agua” scos), numele, steagurile, culorile, ordinea materiilor, citirea
+    în limba lor (es-ES, it-IT). Decizie: spaniola din Spania, italiana standard. Testul `test/limbi-straine.test.js`.
+  - 🎤 „Repetă după mine”, acasă, la lecțiile de limbi străine (familie.js, după răspuns): „🎤 Spune și tu”, cel mult 3
+    încercări, fără penalizare; comparația îngăduitoare în `public/js/pronuntie.mjs` (testul `test/pronuntie.test.js`).
+    Recunoașterea vocii DOAR pe dispozitiv (`public/js/repeta-microfon.mjs`, `processLocally = true`); unde nu se poate,
+    butonul nu apare. Comutatorul părintelui „🎤 Repetarea la microfon” în ⚙️ Setări (coloana `microfon`, pornit implicit).
+    Decizie: doar în lecțiile de acasă, nu și în jocuri (jocurile au cronometru și adversar) și nu la școală.
+  - [ ] Vocile înregistrate es/it (cuvintele spaniole și italiene) vin odată cu creditele ElevenLabs: până atunci, cuvintele
+    în spaniolă și italiană nu se aud (scripts/voci-texte.mjs le culege deja cu limba es / it).
+  - [x] Lecții animate pentru spaniolă și italiană (cerut de Flavian, 23 dec.): `spaniola-salut`, `spaniola-culori`,
+    `italiana-salut`, `italiana-culori` (clasa I, Feni). Lipsesc doar vocile (credite).
 - [ ] Kooli Prieten (copilul vorbește cu Kooli la microfon), abonament separat — vezi mai jos.
 
 **La final / la lansare**
@@ -206,8 +316,8 @@ Tot ce a cerut Flavian și nu e încă gata. Ordinea e cea confirmată; ce e „
 - [ ] Limita de 10 minute pe zi pornită la lansare (vezi mai jos).
 - [ ] Cufărul cu jocuri închis iar (deschidere treptată) la lansare (vezi mai jos).
 - [ ] Testarea cu clase înainte de publicul larg.
-- [ ] Aplicațiile din magazine: butonul Înapoi pe Android, build iOS, cheile doar în GitHub Secrets.
-- [ ] Părintele cu contul lui, de pe telefonul lui (duel live părinte–copil).
+- [x] Aplicațiile din magazine: build iOS automat cu urcare în TestFlight (merge din 17 dec.), AAB semnat și urcare automată în Google Play (testare internă) când sunt cheile în GitHub Secrets (butonul Înapoi pe Android: gata). De făcut de Flavian: cheile Android în Secrets (vezi `aplicatie/README.md`).
+- [x] Părintele cu contul lui, de pe telefonul lui (duel live părinte–copil): gata, vezi „Joacă acasă fără echipe”.
 
 ## La lansare (când spunem „gata, publicăm pe live”)
 
@@ -238,7 +348,8 @@ Tot ce a cerut Flavian și nu e încă gata. Ordinea e cea confirmată; ce e „
   cu emailul „De adăugat în listă”; echipa le adaugă din „Școli înscrise gratuit” → „Adaugă în listă”.
   Opțional: `EMAIL_ECHIPA` = adresa care primește anunțurile (implicit contact@digitalitysmart.ro).
 - [ ] **Asistentul Kooli (chat)**: fără cheie răspunde din ghidul `server/date/asistent.md`. Cu `ANTHROPIC_API_KEY` pe Render
-  răspunde cu AI (implicit `claude-opus-5-6`; `ASISTENT_MODEL=claude-haiku-5-5` îl face mult mai ieftin). Limite:
+  răspunde cu AI (implicit `claude-haiku-5-5`, ales de Flavian pe 23 dec.: ~0,5 cenți pe răspuns, ~20.000 de răspunsuri
+  la 100 $; `ASISTENT_MODEL=claude-opus-5-6` dă răspunsuri mai bune, de ~4–30 de ori mai scumpe). De pus o limită lunară în Console → Billing. Limite:
   `ASISTENT_LIMITA_PERSOANA` (40/zi), `ASISTENT_LIMITA_ZI` (2000 de răspunsuri AI pe zi). Ghidul se completează după
   întrebările din „Întrebări din chat” (mai ales cele cu 👎).
 
@@ -297,7 +408,7 @@ Ce mai presupune:
 
 ## Personaje
 
-- [ ] **Clepsi (Istorie) devine băiat.** Vocea lui Clepsi este de bărbat (Leon Ciobanu), iar vocea ne place și rămâne.
+- [x] **Clepsi (Istorie) devine băiat** (gata: poza nouă și emoțiile). Vocea lui Clepsi este de bărbat (Leon Ciobanu), iar vocea ne place și rămâne.
   Desenul actual are însă gene lungi și trăsături de fetiță. Trebuie refăcută ilustrația ca personaj masculin,
   cu aceleași elemente: clepsidră albastru cu galben, pălăria de explorator cu busola, sulul de pergament, numele „Clepsi” pe soclu.
   Fișierele de înlocuit: `public/img/mascote/clepsi-192.webp` și `clepsi-512.webp` (fundal transparent).
@@ -310,11 +421,28 @@ Ce mai presupune:
 
 ## Jocuri noi pentru acasă (idei aprobate de discutat, după lecțiile obligatorii sau când decidem)
 
-- [x] **De-a meseriile** (făcut): 20 de meserii – doctor, pompier, mecanic, polițist, vânzător, profesor, pilot, șofer de autobuz, bucătar, veterinar, constructor, frizer, fermier, astronaut, programator, cofetar, poștaș, pictor, fotbalist, muzician (fiecare cu 5 tipuri de sarcini pe clasă și uniforma ei).
+- [x] **De-a meseriile** (făcut): 25 de meserii – doctor, pompier, mecanic, polițist, vânzător, profesor, pilot, șofer de autobuz, bucătar, veterinar, constructor, frizer, fermier, astronaut, programator, cofetar, poștaș, pictor, fotbalist, muzician, dentist, bibliotecar, pădurar, marinar, actor (fiecare cu 5 tipuri de sarcini pe clasă și uniforma ei).
   Ture de 5 sarcini pe măsura clasei, copilul poartă uniforma meseriei, Kooli citește pentru cei mici; stele, bănuți
   (plafon pe zi), iar la prima tură perfectă uniforma ajunge în garderobă + insigna meseriei.
   - [x] 10 niveluri pe fiecare meserie (Ucenic → Legendă): mai multe sarcini (5 → 10), numere mai mari în limita programei clasei, cronometru de la nivelul 4 (+15 s când citește Kooli); nivelul următor se deschide cu cel puțin 2 stele; bănuți la fiecare nivel nou, insigne la nivelurile 5 și 10. Stelele vechi au trecut la nivelul 1.
-  - [ ] Eventual: dentist, bibliotecar, pădurar, marinar, actor.
+  - [x] Meseriile noi (v128): 🦷 dentist (dinții, periajul, gustări bune și dulciuri, dinții de lapte), 📚 bibliotecar
+    (ordinea alfabetului, rafturi, pagini, scriitorii din manual), 🌲 pădurar (animalele și copacii pădurii, anotimpurile,
+    puieții, cum ocrotim pădurea), ⚓ marinar (ancora, farul, nodurile, punctele cardinale, Marea Neagră și Dunărea),
+    🎭 actor (scena, emoțiile, replicile, biletele și rândurile din sală). Fiecare cu uniforma ei în garderobă (boneta de
+    dentist, bereta de bibliotecar, pălăria de pădurar, boneta de marinar, pălăria cu pană de actor) și insigna ei.
+    În Orașul Isteț, bibliotecarul și marinarul își păstrează întrebările orașului și dau acum și uniforma; dentistul,
+    pădurarul și actorul nu au (încă) clădire în oraș (hărțile sunt pline).
+  - [x] 50 de niveluri pe fiecare meserie (cerut de Flavian, v128), în 5 trepte de câte 10: 🧰 meseria de bază (nivelurile
+    1–10, rămase exact ca înainte), 🥉 bronz „Socoteli în doi pași”, 🥈 argint „Ochi de expert” (compari, ordonezi, ce
+    știe un meseriaș priceput), 🥇 aur „Grupe și împărțeli”, 💎 diamant „Detectivul meseriei” (verifici socoteala unui
+    coleg, ceasul turei). Jumătate din tură e din abilitatea nouă, restul din cele de dinainte; nivelurile 10, 20, 30, 40,
+    50 sunt „🏆 Tura mare”, din toate. Sarcini: 5 → 10 (nivelul 10) → 10, 11, apoi 12. Cronometrul: de la nivelul 4,
+    pornește mai lejer la fiecare treaptă (35, 32, 30, 28 s) și scade cu o secundă pe nivel, niciodată sub 20 s (+15 s
+    când citește Kooli; fără cronometru la CP și clasa I, implicit). Numerele: CP până la 10, I până la 100, a II-a până
+    la 1000, a III-a până la 10 000, a IV-a până la 50 000. Titluri: cele 10 de la început, apoi „de bronz”, „de argint”,
+    „de aur”, „de diamant” (Ucenic de bronz … Legendă de diamant). 💰 5 bănuți la fiecare nivel nou, +25 la sfârșitul
+    fiecărei trepte; turele bune rămân cu plafonul pe zi. Insigne la nivelurile 5, 10, 20, 30, 40 și 50. Progresul de
+    până acum rămâne (cine terminase nivelul 10 are deschis nivelul 11). Alegerea nivelului: file pe trepte, câte 10.
 - [x] **Duel live** (făcut): invitația ajunge la prieten oriunde în aplicație, duelul începe doar după ce acceptă,
   apoi amândoi joacă deodată. Duelul pe rând rămâne.
 - [x] **Personajele cu păr** (făcut): băiatul și fata aveau părul doar pe frunte și păreau chele.
@@ -330,14 +458,14 @@ Ce mai presupune:
 
 ## Lecții (prioritatea: obligatoriile, de la pregătitoare în sus; opționalele abia după)
 
-- [ ] Pregătitoare, ce lipsește: Dezvoltare personală 0/16, Arte vizuale 0/16, Muzică și mișcare 0/16,
-  Educație fizică 0/15, Limba modernă 0/8 (stadiul exact: `curriculum/STADIU.md`).
-- [ ] Apoi clasa I (română 7/54, matematică 10/52, restul), apoi a II-a, a III-a, a IV-a.
+- [x] Toate lecțiile din programă (CP–IV, obligatorii și opționale): 1308 din 1308 (`curriculum/STADIU.md`).
 
 ## Aplicația de pe telefon / tabletă
 
-- [ ] Butonul „Înapoi” de pe Android: să închidă fereastra deschisă, nu toată aplicația.
-- [ ] Build-ul iOS automat (CI) și cheile pentru App Store / Google Play puse doar în GitHub Secrets.
+- [x] Butonul „Înapoi” de pe Android (23 dec., `public/js/nativ.js`): închide întâi fereastra/panoul deschis, apoi apasă
+  butonul de întoarcere al ecranului („← …”, „🏠 Acasă”), apoi pagina de dinainte; pe primul ecran trimite aplicația în fundal.
+  Merge fără versiune nouă în magazin (pluginul @capacitor/app e deja în aplicație). De încercat pe o tabletă reală.
+- [x] Build-ul iOS automat (CI) și cheile pentru App Store / Google Play puse doar în GitHub Secrets. iOS: TestFlight merge. Android: semnarea nu rula deloc (condiția citea o variabilă încă nedefinită, reparat); urcarea în Google Play e gata, așteaptă cheile: `ANDROID_KEYSTORE_BASE64`, `ANDROID_KEYSTORE_PASSWORD`, `ANDROID_KEY_ALIAS`, `ANDROID_KEY_PASSWORD`, `GOOGLE_PLAY_SERVICE_ACCOUNT_JSON`.
 
 ## Testare pe ecrane: verificăm mereu și telefoanele pliabile (cerut de Flavian, 23 dec.)
 
@@ -351,7 +479,28 @@ Nimic nu are voie să iasă din ecran pe lățime, nici pe 344 px.
 ## Joacă acasă fără echipe (făcut)
 - [x] La finalul lecției animate, în aplicația familiei, „🎮 Acum un joc!” nu mai deschide jocul de clasă cu Echipa Roșie / Echipa Albastră, ci ecranul „Cu cine joci?”: 🎯 Singur (10 întrebări contra cronometrului, serii 🔥, record personal), ⚔️ Cu un prieten (duel live), 👪 Cu mama sau tata / bunicii / fratele, pe rând, pe același telefon (fratele primește întrebări de la clasa lui).
 - [x] Card nou acasă: „🎮 Hai la joacă”. Verificat: nu mai rămâne nicio cale din aplicația familiei spre jocurile pe echipe (acestea rămân doar pentru clasă / tablă).
-- [ ] Mai târziu: părintele cu contul lui, de pe telefonul lui (duel live părinte–copil pe două dispozitive).
+- [x] Părintele cu contul lui, de pe telefonul lui (duel live părinte–copil pe două dispozitive). Decizii:
+  - nu facem conturi noi pentru părinți: ambele telefoane sunt în ACELAȘI cont de familie. Telefonul care trimite invitația
+    din zona părintelui (cu PIN), sau care acceptă invitația copilului, primește un **token al duelului** (ținut în memorie
+    și în sessionStorage; pe server doar amprenta sha256) și e „părintele” pentru acel duel; celălalt telefon joacă drept
+    copilul ales pe el, ca peste tot;
+  - din zona părintelui: „⚔️ Provoacă-l pe … la duel” (la fiecare copil) → domeniul → invitația apare pe telefonul
+    copilului oriunde ar fi în aplicație („👪 Mama/Tata te provoacă la duel!”, Accept / Nu acum);
+  - copilul: „Cu familia” → Mama / Tata / Bunica / Bunicul → „📱 Pe telefoane diferite (live)”; invitația apare pe
+    celelalte telefoane ale familiei cu aplicația deschisă (oriunde: „Cine învață azi?”, zona părintelui, alt copil);
+    ca să joace, părintele NU are nevoie de PIN, iar acceptarea nu deschide zona părintelui;
+  - întrebările de la clasa copilului; jocul, scorul și câștigătorul ca la duelul live cu prietenul;
+  - tabel separat `dueluri_parinte`: nu intră în scorurile, insignele „⚔️ dueluri câștigate” și abțibildurile dintre
+    prieteni (duelul live cu prietenul nu dă bănuți, deci nici acesta); are doar „Scorul cu părinții”;
+  - un singur duel părinte–copil activ o dată în familie; cel mult 30 pe zi; invitația expiră după 90 de secunde;
+  - fără chat și fără date noi despre copil (cine joacă se alege dintr-o listă fixă: Mama, Tata, Bunica, Bunicul).
+
+## Franceza: cuvintele cu â / î (23 dec.)
+- [x] „le gâteau”, „s’il te plaît”, „la maîtresse” erau luate drept românești (din cauza lui â / î) și le citea vocea
+  românească. Acum regula e: română = are ă / ș / ț, sau are â / î fără semnele franceze (é, è, ç, ’, „le”, „la”…).
+  Aceeași regulă în joc.js, kooli.js, intrebari.js și scripts/voci-texte.mjs (cheile vocilor rămân la fel peste tot).
+- [ ] Vocile franțuzești pentru aceste ~24 de propoziții (≈330 de caractere, sub 200 de credite): cu următorul lot de voci.
+  Până atunci, ele nu se aud (mai bine decât pronunțate greșit).
 
 ## Vocea: semnele și variantele sărite (făcut)
 - [x] Semnele din matematică se spun în cuvinte: „5 + 3” → „cinci plus trei”, „8 − 2”, „2 × 4” → „doi ori patru”, „12 : 3”, „5 < 7” → „cinci este mai mic decât șapte”; un semn singur, ca variantă: „Semnul mai mic / mai mare / egal”. (Serverul ștergea semnele înainte de voce.) Orele („7:30”) și anii („101–102”) rămân neatinse.
@@ -369,7 +518,20 @@ Nimic nu are voie să iasă din ecran pe lățime, nici pe 344 px.
 - [x] „Singur” → „🎯 Ce joc alegi?”: ⚡ Întrebări rapide, ⛏️ Mina din Lumea Cuburilor, 🏃 Traseul cu obstacole, 🛠️ Traseele prietenilor, 🏪 Magazinul meu (clientul curios întreabă întâi ceva din lecție: bacșiș + cuburi), 🥚 Animăluțele. Cu Kooli și cu familia merg tot cu lecția. Din fiecare joc, „←” te întoarce la alegere.
 - [x] Comoara lecției: fiecare răspuns bun la întrebările lecției, în orice joc, aduce 🧱 +2 cuburi pentru insula din Lumea Cuburilor (20 de răspunsuri pe zi; 60 cu Premium). Mina dă deja cuburi. La întrebările rapide, răsplata e cel mult câte întrebări s-au dat. În Lumea mea se vede „🧱 N din lecții”.
 - [x] Kooli în lecția animată, în colț: la o întrebare îl atingi și „dă lecția înapoi” (mai ascultă explicația de dinainte, cel mult 3 replici, apoi revine la aceeași întrebare); la prima întrebare îi spune copilului că îl poate întreba. La exercițiile de la final, Kooli spune un indiciu. Fără costuri noi: replicile profesorului sunt deja înregistrate.
-- [ ] De discutat: aceeași comoară și pentru alte lumi (bănuți pentru garderobă, hrană pentru animăluțe), ca să fie o singură „monedă” vizibilă peste tot.
+- [x] **O singură monedă: 💰 bănuții** (decis de Flavian, 23 dec. 2026: „rămânem doar cu o singură variantă, bănuții”; făcut în v128).
+  Pentru un copil de 6–7 ani erau prea multe de urmărit. Regula:
+  - 💰 bănuții sunt singurul lucru care se câștigă și se cheltuie; orice răspuns bun, din orice joc sau lecție, aduce bănuți, cu o limită pe zi;
+  - cu bănuții se cumpără orice, din orice lume: cuburi, haine, mașini, semințe pentru Grădină, gustarea animăluțului, stropitori în Bătălia Culorilor;
+  - cristalele și cuburile primite din lecții dispar ca monede; cuburile devin doar ce cumperi sau sapi în Mină (ce are copilul se transformă în bănuți, nu se pierde nimic);
+  - cheile și stelele rămân, dar ca progres, nu ca bani: arată cât ai învățat și deschid lucruri, nu se cheltuie;
+  - în bara de sus se vede un singur număr: 💰.
+  Ce am făcut: Bătălia Culorilor (cristalele → bănuți 1 la 1; Laboratorul 1 bănuț/răspuns bun, max 10/zi); Magazinul meu
+  (leii doar la casă; 1 bănuț/client perfect, max 10/zi; produse 3–25, decor 2–12, Fructăria 40, Jucăriile 75 bănuți;
+  leii strânși → 20 lei = 1 bănuț); Cufărul (cheile nu se cheltuie: la fiecare 3 chei încă un joc); Animăluțul (gustări
+  cu bănuți: 🍎2 🥕3 🍪5 🧁8, max 3/zi); Grădina (sămânța 1 bănuț, prima din zi în dar); 💰 în loc de 🪙 peste tot.
+  Cuburile din lecții nu mai existau ca monedă (lecțiile dau deja bănuți; Mina dă cuburi prin săpat). Limita pe zi e a
+  fiecărui joc (nu una comună pentru toată aplicația). Nivelul și seria de zile rămân în bară, ca progres.
+  Decizia lui Flavian (23 dec. 2026): prețurile și regulile rămân așa; le ajustăm după feedbackul utilizatorilor din testare.
 - [x] Steluța aurie din bara copilului (timp nelimitat azi: Premium sau, până la lansare, fără limită) nu făcea nimic la atingere. Acum apare o bulă care explică, iar Kooli o spune cu voce; la fel pentru ⏱️ minutele rămase.
 - [x] Fracțiile („7/10”) se spuneau greșit: bara se pierdea și vocea zicea „șapte zece”. Acum se spun „șapte supra zece”, ca în lecția despre fracții, peste tot: vocea lui Kooli, vocea dispozitivului și variantele din lecția animată (15 voci refăcute în „Fracțiile”, verificate prin transcriere).
 - [x] Unitățile de măsură se spuneau în engleză („53 meters”): acum „cincizeci și trei de metri”, „două mii de grame egal câte kilograme”, „șase metri pătrați”. Cifrele romane: „persoana I” → „persoana întâi” (nu „inițiativă”), „a II-a” → „a doua”, „clasa a IV-a” → „a patra”, „secolul XV” → „secolul al cincisprezecelea”; numerele de recunoscut („XXIV”) se spun pe litere, ca să nu dea răspunsul. Verificat pe toate cele 63.000 de texte de exerciții și pe întrebările lecțiilor animate.

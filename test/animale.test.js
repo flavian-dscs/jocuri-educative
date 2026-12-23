@@ -104,6 +104,21 @@ test('animăluțele mele', async () => {
     q = (await p('GET', `/copii/${ana.id}/animale/${primul.id}/intrebare`)).body;
     assert.ok(q.prompt, 'a doua zi poate mânca din nou');
 
+    // gustări cumpărate cu bănuți: cresc animăluțul, cel mult GUSTARI_ZI pe zi
+    const xp0 = one('SELECT xp FROM animale WHERE id = ?', primul.id).xp;
+    run('UPDATE students SET coins = 4 WHERE id = ?', ana.id);
+    assert.equal((await p('POST', `/copii/${ana.id}/animale/${primul.id}/gustare`, { gustare: 'biscuit' })).status, 402, 'nu ajung bănuții');
+    assert.equal((await p('POST', `/copii/${ana.id}/animale/${primul.id}/gustare`, { gustare: 'nu-exista' })).status, 404);
+    let g = (await p('POST', `/copii/${ana.id}/animale/${primul.id}/gustare`, { gustare: 'mar' })).body;
+    assert.equal(g.bani, 2);
+    assert.equal(g.animal.xp, xp0 + 10);
+    assert.deepEqual(g.gustari, { azi: 1, max: A.GUSTARI_ZI });
+    run('UPDATE students SET coins = 100 WHERE id = ?', ana.id);
+    for (let k = 1; k < A.GUSTARI_ZI; k++) await p('POST', `/copii/${ana.id}/animale/${primul.id}/gustare`, { gustare: 'mar' });
+    assert.equal((await p('POST', `/copii/${ana.id}/animale/${primul.id}/gustare`, { gustare: 'mar' })).status, 429, 'destule gustări pe azi');
+    assert.equal(one('SELECT coins FROM students WHERE id = ?', ana.id).coins, 100 - 2 * (A.GUSTARI_ZI - 1), 'gustarea refuzată nu ia bănuți');
+    assert.equal((await p('GET', `/copii/${ana.id}/animale`)).body.gustari.azi, A.GUSTARI_ZI);
+
     // însoțitorul apare pe insulă și pe traseu
     assert.equal((await p('GET', `/copii/${ana.id}/lume`)).body.eu.animal, r.animal.emoji);
     assert.equal((await p('GET', `/copii/${ana.id}/traseu`)).body.eu.animal, r.animal.emoji);

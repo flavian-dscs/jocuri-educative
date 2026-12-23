@@ -1,0 +1,1413 @@
+{
+ "id": "0-ora-de-fotbal-jocul-bilateral",
+ "titlu": "Jocul de fotbal pe teren redus: terenul, porțile, mingea, echipele și golul",
+ "clasa": 0,
+ "materie": "ora-de-fotbal",
+ "usor": [
+  [
+   "Câte echipe joacă un meci de fotbal?",
+   "două",
+   [
+    "una singură",
+    "zece echipe"
+   ],
+   "Două echipe, una împotriva celeilalte."
+  ],
+  [
+   "Câte porți are terenul?",
+   "două",
+   [
+    "una singură",
+    "cinci porți"
+   ],
+   "Câte o poartă la fiecare capăt.",
+   "🥅"
+  ],
+  [
+   "Unde sunt porțile?",
+   "la capetele terenului",
+   [
+    "la mijlocul terenului",
+    "în afara terenului"
+   ],
+   "Câte una la fiecare capăt."
+  ],
+  [
+   "Câte mingi folosim în joc?",
+   "una",
+   [
+    "trei",
+    "zece"
+   ],
+   "Jucăm cu o singură minge.",
+   "⚽"
+  ],
+  [
+   "Ce e un joc bilateral?",
+   "două echipe joacă una contra alteia",
+   [
+    "un copil joacă singur",
+    "toți stau pe bancă"
+   ],
+   "Bilateral: două echipe."
+  ],
+  [
+   "Ce linie împarte terenul în două?",
+   "linia de la mijloc",
+   [
+    "linia porții",
+    "linia de la tribună"
+   ],
+   "Linia de la mijloc."
+  ],
+  [
+   "Ce au terenurile pe margine?",
+   "linii",
+   [
+    "flori",
+    "ziduri de piatră"
+   ],
+   "Liniile arată marginea terenului."
+  ],
+  [
+   "Cine apără poarta?",
+   "portarul",
+   [
+    "atacantul",
+    "publicul"
+   ],
+   "Portarul apără poarta.",
+   "🧤"
+  ],
+  [
+   "Câți portari are o echipă pe teren?",
+   "unul",
+   [
+    "trei",
+    "niciunul"
+   ],
+   "Un portar."
+  ],
+  [
+   "Câți jucători are o echipă pe teren, în afară de portar?",
+   "cinci",
+   [
+    "doi",
+    "unsprezece"
+   ],
+   "Cinci jucători și un portar."
+  ],
+  [
+   "Ce poartă cele două echipe?",
+   "culori diferite",
+   [
+    "aceeași culoare",
+    "haine de iarnă"
+   ],
+   "Culori diferite."
+  ],
+  [
+   "Ce culoare are portarul?",
+   "alta decât toți",
+   [
+    "aceeași cu echipa",
+    "nicio culoare"
+   ],
+   "Portarul se deosebește."
+  ],
+  [
+   "Cu ce minge joacă copiii?",
+   "numărul 4",
+   [
+    "o minge de baschet",
+    "o minge de tenis"
+   ],
+   "Mingea numărul 4."
+  ],
+  [
+   "Mingea copiilor e mai mare sau mai mică decât a celor mari?",
+   "mai mică",
+   [
+    "mai mare",
+    "la fel"
+   ],
+   "Mai mică și mai ușoară."
+  ],
+  [
+   "Mingea copiilor e mai ușoară?",
+   "da",
+   [
+    "nu"
+   ],
+   "E mai ușoară."
+  ],
+  [
+   "Când e gol?",
+   "când mingea trece linia porții",
+   [
+    "când mingea iese pe margine",
+    "când fluieră cineva"
+   ],
+   "Între bare, sub bară."
+  ],
+  [
+   "Ce echipă câștigă?",
+   "cea cu mai multe goluri",
+   [
+    "cea cu tricouri frumoase",
+    "cea cu mai mulți copii"
+   ],
+   "Mai multe goluri."
+  ],
+  [
+   "Cine poate lua mingea în mână?",
+   "doar portarul",
+   [
+    "oricine",
+    "cel mai înalt"
+   ],
+   "Doar portarul."
+  ],
+  [
+   "Unde poate portarul lua mingea în mână?",
+   "lângă poarta lui",
+   [
+    "oriunde pe teren",
+    "în poarta adversă"
+   ],
+   "În suprafața lui."
+  ],
+  [
+   "Ceilalți jucători joacă cu...",
+   "piciorul",
+   [
+    "mâinile",
+    "un băț"
+   ],
+   "Cu piciorul."
+  ],
+  [
+   "Ce poartă apără o echipă?",
+   "poarta ei",
+   [
+    "ambele porți",
+    "nicio poartă"
+   ],
+   "Fiecare își apără poarta."
+  ],
+  [
+   "În ce poartă încearcă echipa să marcheze?",
+   "în poarta celeilalte echipe",
+   [
+    "în poarta ei",
+    "în niciuna"
+   ],
+   "În poarta adversă."
+  ],
+  [
+   "Cine ne spune când începe jocul?",
+   "profesorul",
+   [
+    "portarul",
+    "mingea"
+   ],
+   "Profesorul."
+  ],
+  [
+   "Cine ne spune când se termină jocul?",
+   "profesorul",
+   [
+    "cel mai rapid",
+    "publicul"
+   ],
+   "Profesorul."
+  ],
+  [
+   "Terenul copiilor e mai mic decât al celor mari?",
+   "da",
+   [
+    "nu"
+   ],
+   "E mai mic."
+  ],
+  [
+   "Cât de lung e terenul copiilor?",
+   "40 de metri",
+   [
+    "4 metri",
+    "400 de metri"
+   ],
+   "40 de metri lungime."
+  ],
+  [
+   "Cât de lat e terenul copiilor?",
+   "20 de metri",
+   [
+    "2 metri",
+    "200 de metri"
+   ],
+   "20 de metri lățime."
+  ],
+  [
+   "Cât de lată e poarta copiilor?",
+   "3 metri",
+   [
+    "30 de metri",
+    "un metru"
+   ],
+   "3 metri."
+  ],
+  [
+   "Cât de înaltă e poarta copiilor?",
+   "2 metri",
+   [
+    "20 de metri",
+    "un metru"
+   ],
+   "2 metri."
+  ],
+  [
+   "Câte bare are poarta pe margini?",
+   "două",
+   [
+    "patru",
+    "zece"
+   ],
+   "Două bare și una deasupra."
+  ],
+  [
+   "Ce bară e deasupra porții?",
+   "bara de sus",
+   [
+    "bara de jos",
+    "bara din spate"
+   ],
+   "Bara de sus."
+  ],
+  [
+   "Ce strigăm când marcăm?",
+   "„Gol!”",
+   [
+    "„Stop!”",
+    "„Pauză!”"
+   ],
+   "„Gol!”"
+  ],
+  [
+   "Mingea trece pe lângă poartă. E gol?",
+   "nu",
+   [
+    "da"
+   ],
+   "Gol e doar între bare."
+  ],
+  [
+   "Mingea trece peste poartă. E gol?",
+   "nu",
+   [
+    "da"
+   ],
+   "Gol e doar sub bară."
+  ],
+  [
+   "Ce facem când profesorul fluieră?",
+   "ne oprim",
+   [
+    "alergăm mai tare",
+    "plecăm"
+   ],
+   "Fluierul oprește jocul."
+  ],
+  [
+   "Cum ne recunoaștem coechipierii?",
+   "după culoare",
+   [
+    "după pantofi",
+    "după păr"
+   ],
+   "După culoarea tricoului."
+  ],
+  [
+   "Câți copii are o echipă cu tot cu portar?",
+   "șase",
+   [
+    "doi",
+    "douăzeci"
+   ],
+   "5 jucători și un portar."
+  ],
+  [
+   "Ce face portarul cu mâinile?",
+   "prinde mingea",
+   [
+    "împinge jucătorii",
+    "nu le folosește"
+   ],
+   "Prinde mingea."
+  ],
+  [
+   "Ce se joacă pe teren redus?",
+   "fotbalul copiilor",
+   [
+    "baschetul",
+    "înotul"
+   ],
+   "Teren mai mic pentru copii."
+  ],
+  [
+   "Ce e terenul redus?",
+   "un teren mai mic",
+   [
+    "un teren mai mare",
+    "un teren de tenis"
+   ],
+   "Mai mic decât al celor mari."
+  ],
+  [
+   "Unde începe jocul?",
+   "la mijlocul terenului",
+   [
+    "în poartă",
+    "în afara terenului"
+   ],
+   "La mijloc."
+  ],
+  [
+   "Cine are două porți de apărat?",
+   "nimeni",
+   [
+    "fiecare echipă",
+    "portarul"
+   ],
+   "Fiecare apără o poartă."
+  ],
+  [
+   "Ce face o echipă când are mingea?",
+   "atacă poarta adversă",
+   [
+    "stă pe loc",
+    "o dă adversarului"
+   ],
+   "Atacă."
+  ],
+  [
+   "Ce face o echipă când n-are mingea?",
+   "își apără poarta",
+   [
+    "pleacă",
+    "se așază jos"
+   ],
+   "Apără."
+  ],
+  [
+   "Joacă toți jucătorii cu mâna?",
+   "nu",
+   [
+    "da"
+   ],
+   "Doar portarul ia mingea în mână."
+  ],
+  [
+   "Ce formă are mingea?",
+   "rotundă",
+   [
+    "pătrată",
+    "ca o stea"
+   ],
+   "Rotundă.",
+   "⚽"
+  ],
+  [
+   "Unde se joacă fotbalul la școală?",
+   "pe teren",
+   [
+    "în clasă",
+    "pe hol"
+   ],
+   "Pe teren."
+  ],
+  [
+   "Cine joacă împotriva noastră?",
+   "echipa adversă",
+   [
+    "colegii din echipa noastră",
+    "profesorul"
+   ],
+   "Adversarii."
+  ],
+  [
+   "Ce fac colegii din echipa mea?",
+   "joacă împreună cu mine",
+   [
+    "joacă împotriva mea",
+    "stau pe bancă"
+   ],
+   "Coechipierii."
+  ],
+  [
+   "Ce înseamnă reguli simplificate?",
+   "reguli mai ușoare, pentru copii",
+   [
+    "fără reguli deloc",
+    "reguli foarte grele"
+   ],
+   "Mai ușoare."
+  ],
+  [
+   "Ce facem la final?",
+   "dăm mâna",
+   [
+    "ne certăm",
+    "plecăm supărați"
+   ],
+   "Dăm mâna cu toți."
+  ],
+  [
+   "Ce face un jucător cu mingea care a ieșit de pe teren?",
+   "așteaptă semnul profesorului",
+   [
+    "o aruncă în poartă",
+    "o ia acasă"
+   ],
+   "Profesorul spune ce urmează."
+  ]
+ ],
+ "normal": [
+  [
+   "De ce poartă echipele culori diferite?",
+   "ca să ne recunoaștem",
+   [
+    "ca să ne încurcăm mai ușor",
+    "ca să arătăm toți la fel"
+   ],
+   "Culorile arată echipele."
+  ],
+  [
+   "De ce are portarul altă culoare?",
+   "ca să se vadă că e portar",
+   [
+    "ca să se ascundă de mingi",
+    "ca să fie mai rapid"
+   ],
+   "Portarul se recunoaște ușor."
+  ],
+  [
+   "De ce joacă copiii pe un teren mai mic?",
+   "ca să nu obosească prea tare",
+   [
+    "ca să nu mai alerge deloc",
+    "ca să nu vadă porțile"
+   ],
+   "Teren potrivit pentru copii."
+  ],
+  [
+   "De ce joacă copiii cu o minge mai mică?",
+   "e mai ușor de jucat",
+   [
+    "ca s-o piardă mai repede",
+    "ca s-o arunce cu mâna"
+   ],
+   "Mingea nr. 4."
+  ],
+  [
+   "De ce e linia de la mijloc?",
+   "împarte terenul în două",
+   [
+    "arată unde e portarul",
+    "arată unde e tribuna"
+   ],
+   "Două jumătăți."
+  ],
+  [
+   "De ce sunt linii pe margine?",
+   "arată unde se termină terenul",
+   [
+    "ca să sărim peste ele",
+    "ca să ne ascundem după ele"
+   ],
+   "Marginea terenului."
+  ],
+  [
+   "Ce înseamnă să atacăm?",
+   "să mergem spre poarta adversă",
+   [
+    "să ne apărăm poarta noastră",
+    "să stăm pe bancă"
+   ],
+   "Atacăm poarta adversă."
+  ],
+  [
+   "Ce înseamnă să apărăm?",
+   "să ne păzim poarta",
+   [
+    "să marcăm în poarta noastră",
+    "să plecăm de pe teren"
+   ],
+   "Apărăm poarta noastră."
+  ],
+  [
+   "Ce face portarul când vine mingea?",
+   "o oprește sau o prinde",
+   [
+    "o lasă să intre",
+    "se ascunde după poartă"
+   ],
+   "Portarul apără."
+  ],
+  [
+   "Mingea a trecut doar pe jumătate linia porții. E gol?",
+   "nu",
+   [
+    "da"
+   ],
+   "Toată mingea trebuie să treacă linia."
+  ],
+  [
+   "Mingea a trecut în întregime linia porții, între bare. E gol?",
+   "da",
+   [
+    "nu"
+   ],
+   "Asta e gol."
+  ],
+  [
+   "Mingea lovește bara de sus și cade în teren. E gol?",
+   "nu",
+   [
+    "da"
+   ],
+   "N-a trecut linia porții."
+  ],
+  [
+   "Andrei din echipa albastră ia mingea în mână pe teren. Are voie?",
+   "nu, nu e portar",
+   [
+    "da, mereu",
+    "da, dacă aleargă"
+   ],
+   "Doar portarul."
+  ],
+  [
+   "Portarul prinde mingea cu mâinile lângă poarta lui. Are voie?",
+   "da",
+   [
+    "nu"
+   ],
+   "Portarul are voie în suprafața lui."
+  ],
+  [
+   "Maria are tricou roșu. Cui îi dă pasă?",
+   "unui coleg în roșu",
+   [
+    "unui jucător în albastru",
+    "portarului advers"
+   ],
+   "Coechipierii au aceeași culoare."
+  ],
+  [
+   "Radu marchează în poarta echipei lui. E bine?",
+   "nu",
+   [
+    "da"
+   ],
+   "Marcăm în poarta adversă."
+  ],
+  [
+   "Ce face o echipă după ce a primit gol?",
+   "joacă mai departe",
+   [
+    "pleacă de pe teren",
+    "se ceartă cu toți"
+   ],
+   "Jocul continuă."
+  ],
+  [
+   "Câți jucători are fiecare echipă, în total, pe teren?",
+   "șase",
+   [
+    "patru",
+    "zece"
+   ],
+   "Cinci jucători și un portar."
+  ],
+  [
+   "Dacă sunt două echipe a câte șase, câți copii sunt pe teren?",
+   "doisprezece",
+   [
+    "numai șase copii",
+    "douăzeci și patru"
+   ],
+   "6 + 6 = 12."
+  ],
+  [
+   "Ce e mai lung la teren: lungimea sau lățimea?",
+   "lungimea",
+   [
+    "lățimea",
+    "sunt la fel"
+   ],
+   "40 de metri față de 20."
+  ],
+  [
+   "Ce e mai mare la poartă: lățimea sau înălțimea?",
+   "lățimea",
+   [
+    "înălțimea",
+    "sunt la fel"
+   ],
+   "3 metri lată, 2 metri înaltă."
+  ],
+  [
+   "De ce e poarta copiilor mai mică?",
+   "e potrivită pentru copii",
+   [
+    "ca să nu intre niciun gol",
+    "ca să se vadă mai greu"
+   ],
+   "Potrivită pentru copii."
+  ],
+  [
+   "Ce face un jucător de câmp cu mingea?",
+   "o joacă cu piciorul",
+   [
+    "o prinde cu mâinile",
+    "o ascunde sub tricou"
+   ],
+   "Cu piciorul."
+  ],
+  [
+   "Ce faci dacă mingea vine la tine și ești jucător de câmp?",
+   "o opresc cu piciorul",
+   [
+    "o prind cu mâinile",
+    "o lovesc cu pumnul"
+   ],
+   "Cu piciorul."
+  ],
+  [
+   "Ce faci dacă nu știi încotro să ataci?",
+   "mă uit la poarta adversă",
+   [
+    "atac poarta mea, cu putere",
+    "stau pe loc și aștept"
+   ],
+   "Atacăm poarta adversă."
+  ],
+  [
+   "Ce face profesorul la începutul jocului?",
+   "ne arată echipele și porțile",
+   [
+    "ne trimite pe toți acasă",
+    "ne dă bomboane și pleacă"
+   ],
+   "Ne pregătește."
+  ],
+  [
+   "Ce facem când auzim fluierul de final?",
+   "ne oprim și dăm mâna",
+   [
+    "jucăm mai departe, oricum",
+    "ne certăm cine a câștigat"
+   ],
+   "Final."
+  ],
+  [
+   "Ce înseamnă „adversar”?",
+   "un jucător din cealaltă echipă",
+   [
+    "colegul meu din aceeași echipă",
+    "profesorul care fluieră"
+   ],
+   "Adversarul e în cealaltă echipă."
+  ],
+  [
+   "Ce înseamnă „coechipier”?",
+   "colegul din echipa mea",
+   [
+    "jucătorul din cealaltă echipă",
+    "portarul advers"
+   ],
+   "Coechipierul joacă cu noi."
+  ],
+  [
+   "Ce face echipa când are mingea?",
+   "încearcă să marcheze",
+   [
+    "stă și se uită",
+    "dă mingea adversarilor"
+   ],
+   "Atacă."
+  ],
+  [
+   "Ce face echipa când adversarul are mingea?",
+   "o recuperează corect",
+   [
+    "stă și se uită la ei",
+    "pleacă de pe teren"
+   ],
+   "Apără corect."
+  ],
+  [
+   "Ce faci dacă te-ai lovit în joc?",
+   "anunț profesorul",
+   [
+    "joc mai departe și tac",
+    "plec acasă"
+   ],
+   "Profesorul ajută."
+  ],
+  [
+   "Ce se întâmplă cu mingea care iese pe linia de margine?",
+   "iese din joc",
+   [
+    "e gol",
+    "e a portarului"
+   ],
+   "Mingea a ieșit din teren."
+  ],
+  [
+   "Ce faci dacă mingea a ieșit din teren?",
+   "aștept semnul",
+   [
+    "o lovesc oricum, mai departe",
+    "o ascund după poartă"
+   ],
+   "Profesorul spune cum reluăm."
+  ],
+  [
+   "Ce face portarul cu mingea prinsă?",
+   "o repune în joc",
+   [
+    "o ține toată ora",
+    "o aruncă în tribună"
+   ],
+   "Repune mingea."
+  ],
+  [
+   "Ce înseamnă „joc pe teren redus”?",
+   "joc pe un teren mic",
+   [
+    "joc fără niciun teren",
+    "joc în apă, la piscină"
+   ],
+   "Teren mai mic."
+  ],
+  [
+   "Cine poate fi portar la ora noastră?",
+   "oricine, pe rând",
+   [
+    "doar profesorul, mereu",
+    "nimeni, poarta rămâne goală"
+   ],
+   "Ne schimbăm, pe rând."
+  ],
+  [
+   "Ce e mai important la jocul nostru: să câștigăm sau să ne jucăm frumos?",
+   "să ne jucăm frumos",
+   [
+    "să câștigăm oricum",
+    "să ne certăm"
+   ],
+   "Jocul frumos."
+  ],
+  [
+   "Ce faci dacă echipa ta câștigă?",
+   "mă bucur și dau mâna",
+   [
+    "râd de adversari, tare",
+    "strig urât la cei care au pierdut"
+   ],
+   "Bucurie frumoasă."
+  ],
+  [
+   "Ce faci dacă echipa ta pierde?",
+   "dau mâna și felicit",
+   [
+    "plec supărat, fără să spun",
+    "mă cert cu toți"
+   ],
+   "Fair-play."
+  ],
+  [
+   "De ce oprim jocul când fluieră profesorul?",
+   "el conduce jocul",
+   [
+    "ca să ne odihnim mereu",
+    "nu-l oprim"
+   ],
+   "Profesorul conduce jocul."
+  ],
+  [
+   "Ce faci dacă ai marcat un gol?",
+   "mă bucur cu echipa",
+   [
+    "râd de portar",
+    "iau mingea acasă"
+   ],
+   "Bucurie împreună."
+  ],
+  [
+   "De unde reîncepe jocul după un gol?",
+   "de la mijloc",
+   [
+    "din poartă, mereu",
+    "din tribună"
+   ],
+   "Reîncepem de la mijloc."
+  ],
+  [
+   "Ce face un jucător bun care nu are mingea?",
+   "se mișcă să ajute echipa",
+   [
+    "stă pe loc și privește",
+    "pleacă de pe teren"
+   ],
+   "Se mișcă."
+  ],
+  [
+   "Toți jucătorii aleargă grămadă după minge. E bine?",
+   "nu",
+   [
+    "da"
+   ],
+   "Ne ținem locul."
+  ],
+  [
+   "Ce faci dacă mingea vine spre poarta ta și ești lângă ea?",
+   "încerc s-o opresc corect",
+   [
+    "o las să intre în poartă",
+    "o iau cu mâna, repede"
+   ],
+   "Apărăm."
+  ],
+  [
+   "Ce faci dacă ești portar și vine un șut?",
+   "încerc să prind mingea",
+   [
+    "mă feresc mereu",
+    "ies din poartă și plec"
+   ],
+   "Portarul apără."
+  ],
+  [
+   "Ce face un portar după ce a primit gol?",
+   "joacă mai departe, curajos",
+   [
+    "plânge și pleacă din poartă",
+    "se ceartă cu toată echipa"
+   ],
+   "Continuăm."
+  ],
+  [
+   "De ce se numește jocul „bilateral”?",
+   "sunt două echipe",
+   [
+    "e un singur jucător",
+    "sunt trei mingi"
+   ],
+   "Bi- înseamnă doi."
+  ],
+  [
+   "Ce faci cu mâinile dacă ești jucător de câmp și cazi?",
+   "mă sprijin ca să mă ridic",
+   [
+    "iau mingea în mână, repede",
+    "împing pe cineva din drum"
+   ],
+   "Ne ridicăm."
+  ],
+  [
+   "Ce faci dacă nu înțelegi o regulă?",
+   "întreb profesorul",
+   [
+    "fac ce vreau eu",
+    "plec de pe teren"
+   ],
+   "Întrebăm."
+  ],
+  [
+   "Ce face echipa la începutul jocului?",
+   "se așază în jumătatea ei",
+   [
+    "stă în poarta adversă",
+    "stă în tribună"
+   ],
+   "Fiecare în jumătatea ei."
+  ]
+ ],
+ "greu": [
+  [
+   "Pune în ordine: dăm mâna, profesorul fluieră startul, jucăm. Ce e prima dată?",
+   "fluierul de start",
+   [
+    "jucăm mult, cu mingea",
+    "dăm mâna cu toții"
+   ],
+   "Întâi semnul de start."
+  ],
+  [
+   "Pune în ordine: dăm mâna, profesorul fluieră startul, jucăm. Ce e ultima dată?",
+   "dăm mâna",
+   [
+    "jucăm",
+    "profesorul fluieră startul"
+   ],
+   "La final dăm mâna."
+  ],
+  [
+   "Pune în ordine: marcăm gol, reîncepem de la mijloc, conducem mingea spre poartă. Ce e la mijloc?",
+   "marcăm gol",
+   [
+    "reîncepem de la mijloc",
+    "conducem mingea"
+   ],
+   "Conducem, marcăm, reîncepem."
+  ],
+  [
+   "Care e intrusul: teren, poartă, minge, rachetă?",
+   "racheta",
+   [
+    "poarta de la capăt",
+    "mingea numărul 4"
+   ],
+   "Racheta nu e de fotbal."
+  ],
+  [
+   "Care e intrusul: portar, jucător de câmp, arbitru, înotător?",
+   "înotătorul",
+   [
+    "portarul",
+    "jucătorul de câmp"
+   ],
+   "Înotătorul nu e la fotbal."
+  ],
+  [
+   "Ce lipsește: teren de 40 de metri lungime și ... lățime?",
+   "20 de metri",
+   [
+    "200 de metri",
+    "2 metri"
+   ],
+   "40 × 20 de metri."
+  ],
+  [
+   "Ce lipsește: poarta e lată de 3 metri și înaltă de ...?",
+   "2 metri",
+   [
+    "20 de metri",
+    "30 de metri"
+   ],
+   "3 × 2 metri."
+  ],
+  [
+   "Ce lipsește: 5 jucători de câmp și ...?",
+   "un portar",
+   [
+    "doi profesori",
+    "trei mingi"
+   ],
+   "Plus un portar."
+  ],
+  [
+   "Ce e greșit?",
+   "jucătorii de câmp cu mâna",
+   [
+    "portarul prinde mingea",
+    "echipele au culori diferite"
+   ],
+   "Doar portarul."
+  ],
+  [
+   "Ce e greșit?",
+   "mingea pe lângă bară e gol",
+   [
+    "mingea între bare e gol",
+    "mingea trece linia porții"
+   ],
+   "Pe lângă bară nu e gol."
+  ],
+  [
+   "Ce e corect?",
+   "câștigă cine are mai multe goluri",
+   [
+    "câștigă echipa cu mai mulți copii",
+    "câștigă echipa mai înaltă"
+   ],
+   "Mai multe goluri."
+  ],
+  [
+   "Ce e corect despre poartă?",
+   "e lată de 3 metri",
+   [
+    "e lată de 30 de metri",
+    "e lată de 1 metru"
+   ],
+   "3 metri."
+  ],
+  [
+   "Ce e corect despre minge?",
+   "e numărul 4",
+   [
+    "e numărul 10",
+    "e de baschet"
+   ],
+   "Mingea nr. 4."
+  ],
+  [
+   "Ce e corect despre teren?",
+   "are 40 × 20 de metri",
+   [
+    "are 4 × 2 metri",
+    "are 400 × 200 de metri"
+   ],
+   "40 × 20."
+  ],
+  [
+   "Echipa Albastră are 6 copii pe teren, cu portar. E corect?",
+   "da",
+   [
+    "nu"
+   ],
+   "5 + 1 = 6."
+  ],
+  [
+   "Echipa Roșie are 8 copii pe teren. E corect?",
+   "nu",
+   [
+    "da"
+   ],
+   "Doar 5 jucători și un portar."
+  ],
+  [
+   "Dan, jucător de câmp, oprește mingea cu mâna. Ce e?",
+   "o greșeală",
+   [
+    "un gol",
+    "o pasă bună"
+   ],
+   "Doar portarul are voie."
+  ],
+  [
+   "Sara șutează, mingea lovește bara și intră în poartă. E gol?",
+   "da",
+   [
+    "nu"
+   ],
+   "A trecut linia porții."
+  ],
+  [
+   "Vlad șutează, mingea lovește bara și iese pe margine. E gol?",
+   "nu",
+   [
+    "da"
+   ],
+   "N-a trecut linia porții."
+  ],
+  [
+   "Ana, portar, iese departe de poartă și ia mingea în mână. E voie?",
+   "nu",
+   [
+    "da"
+   ],
+   "Portarul doar în suprafața lui."
+  ],
+  [
+   "De ce are fiecare echipă o singură poartă de apărat?",
+   "atacă poarta celeilalte",
+   [
+    "ca să se plictisească",
+    "ca să nu joace"
+   ],
+   "Una apără, cealaltă atacă."
+  ],
+  [
+   "Ce s-ar întâmpla fără linii pe margine?",
+   "n-am ști marginea",
+   [
+    "ar fi mult mai bine așa",
+    "nimic nu s-ar schimba"
+   ],
+   "Liniile arată marginea."
+  ],
+  [
+   "Ce s-ar întâmpla dacă toți ar avea aceeași culoare?",
+   "ne-am încurca",
+   [
+    "ar fi mai ușor",
+    "nimic"
+   ],
+   "Culorile ne ajută."
+  ],
+  [
+   "Ce s-ar întâmpla dacă toți ar lua mingea cu mâna?",
+   "n-ar mai fi fotbal",
+   [
+    "ar fi exact la fel",
+    "ar fi mult mai bine"
+   ],
+   "La fotbal, piciorul."
+  ],
+  [
+   "De ce e terenul mai lung decât lat?",
+   "porțile sunt la capete",
+   [
+    "ca să fie pătrat",
+    "nu e, e la fel de lat"
+   ],
+   "Porțile sunt la capetele lungi."
+  ],
+  [
+   "Cum se numesc jucătorii care nu sunt portari?",
+   "jucători de câmp",
+   [
+    "spectatori din tribună",
+    "arbitri, care fluieră"
+   ],
+   "Jucători de câmp."
+  ],
+  [
+   "Ce face un jucător de câmp lângă poarta lui?",
+   "ajută la apărare",
+   [
+    "ia mingea în mână",
+    "se așază"
+   ],
+   "Ajută la apărare."
+  ],
+  [
+   "Ce face un jucător de câmp lângă poarta adversă?",
+   "încearcă să marcheze",
+   [
+    "ia mingea în mână, repede",
+    "pleacă de pe teren"
+   ],
+   "Atacă."
+  ],
+  [
+   "Ce face portarul dacă mingea e departe?",
+   "stă atent în poartă",
+   [
+    "pleacă din poartă",
+    "doarme"
+   ],
+   "Atent."
+  ],
+  [
+   "Ce faci dacă ești portar și ai prins mingea?",
+   "o dau unui coechipier",
+   [
+    "o țin toată ora",
+    "o arunc la adversar"
+   ],
+   "Repunem la coechipier."
+  ],
+  [
+   "Ce faci dacă nu ești de acord cu un gol?",
+   "accept ce spune profesorul",
+   [
+    "mă cert cu profesorul",
+    "plec supărat acasă"
+   ],
+   "Profesorul decide."
+  ],
+  [
+   "De ce reîncepem de la mijloc după gol?",
+   "ca jocul să pornească iar",
+   [
+    "ca să ne odihnim puțin",
+    "ca să plecăm acasă"
+   ],
+   "Reluare corectă."
+  ],
+  [
+   "Ce face echipa care a primit gol?",
+   "joacă mai departe, cu curaj",
+   [
+    "pleacă supărată de pe teren",
+    "se ceartă cu portarul ei"
+   ],
+   "Jocul continuă."
+  ],
+  [
+   "Ce e un meci egal?",
+   "ambele echipe au tot atâtea goluri",
+   [
+    "o echipă are mai multe goluri",
+    "nu s-a jucat"
+   ],
+   "Egal: același număr."
+  ],
+  [
+   "Albaștrii au 2 goluri, Roșii au 2 goluri. Cine a câștigat?",
+   "e egal",
+   [
+    "Albaștrii",
+    "Roșii"
+   ],
+   "2 = 2, egal."
+  ],
+  [
+   "Albaștrii au 3 goluri, Roșii au 1 gol. Cine a câștigat?",
+   "Albaștrii",
+   [
+    "Roșii, cu un gol",
+    "e egal, unu la unu"
+   ],
+   "3 e mai mult decât 1."
+  ],
+  [
+   "Roșii au 4 goluri, Albaștrii au 2. Cine a câștigat?",
+   "Roșii",
+   [
+    "Albaștrii",
+    "e egal"
+   ],
+   "4 e mai mult decât 2."
+  ],
+  [
+   "Ce faci dacă jocul s-a terminat egal?",
+   "dăm mâna, bucuroși",
+   [
+    "ne certăm",
+    "mai jucăm fără voie"
+   ],
+   "Egalul e în regulă."
+  ],
+  [
+   "Ce face un jucător corect dacă mingea l-a atins la mână din greșeală?",
+   "spune și joacă corect",
+   [
+    "ascunde și nu spune nimic",
+    "marchează repede un gol"
+   ],
+   "Fair-play."
+  ],
+  [
+   "De ce joacă la ora noastră toți copiii, pe rând?",
+   "ca toți să învețe",
+   [
+    "ca unii să stea mereu",
+    "ca să ne certăm"
+   ],
+   "Toți joacă."
+  ],
+  [
+   "Ce faci dacă e rândul tău să stai pe margine?",
+   "încurajez echipa",
+   [
+    "plec acasă supărat",
+    "mă supăr pe profesor"
+   ],
+   "Încurajăm."
+  ],
+  [
+   "Ce faci dacă profesorul te pune portar?",
+   "încerc cu curaj",
+   [
+    "refuz și plec de pe teren",
+    "mă ascund după poartă"
+   ],
+   "Toate rolurile contează."
+  ],
+  [
+   "Ce face profesorul dacă un jucător se lovește?",
+   "oprește jocul",
+   [
+    "continuă jocul ca și cum nimic",
+    "pleacă din sală"
+   ],
+   "Siguranța."
+  ],
+  [
+   "Ce reguli joacă la ora noastră?",
+   "reguli simplificate",
+   [
+    "nicio regulă",
+    "reguli foarte grele"
+   ],
+   "Reguli simple pentru copii."
+  ],
+  [
+   "De ce are mingea copiilor un număr?",
+   "ca să știm ce mărime are",
+   [
+    "ca să o numărăm mereu",
+    "ca să fie mai frumoasă"
+   ],
+   "Numărul arată mărimea."
+  ],
+  [
+   "Ce face echipa care se apără bine?",
+   "apără bine poarta",
+   [
+    "lasă mingea să intre ușor",
+    "pleacă de lângă poartă"
+   ],
+   "Apărare bună."
+  ],
+  [
+   "Ce face echipa care atacă bine?",
+   "își dă pase și șutează",
+   [
+    "ține mingea singură",
+    "aruncă mingea"
+   ],
+   "Pase și șut."
+  ],
+  [
+   "Ce faci dacă mingea ajunge la tine lângă linia de la mijloc?",
+   "o joc spre poarta adversă",
+   [
+    "o joc spre poarta mea",
+    "o iau în mână"
+   ],
+   "Atacăm poarta adversă."
+  ],
+  [
+   "Ce faci dacă un coechipier e liber lângă poarta adversă?",
+   "îi dau pasă",
+   [
+    "țin mingea doar pentru mine",
+    "o arunc cu mâna spre el"
+   ],
+   "Pasa."
+  ],
+  [
+   "Ce faci dacă un adversar a căzut și tu ai mingea?",
+   "mă opresc dacă îl doare",
+   [
+    "marchez repede un gol",
+    "râd de el și continui"
+   ],
+   "Siguranța întâi."
+  ],
+  [
+   "De ce dăm mâna la finalul jocului?",
+   "mulțumim pentru joc",
+   [
+    "ne certăm cine a câștigat",
+    "ca să plecăm mai repede"
+   ],
+   "Respect."
+  ],
+  [
+   "Ce înseamnă că jocul se joacă „cu reguli”?",
+   "toți respectă aceleași reguli",
+   [
+    "fiecare face ce vrea",
+    "nu e voie să alergi"
+   ],
+   "Regulile sunt aceleași pentru toți."
+  ],
+  [
+   "Ce face un mic fotbalist care cunoaște regulile?",
+   "joacă frumos și corect",
+   [
+    "trișează când nu vede nimeni",
+    "se ceartă cu toți"
+   ],
+   "Regulile ne ajută."
+  ]
+ ]
+}

@@ -1,30 +1,68 @@
 'use strict';
-// „De-a meseriile”: copilul intră în pielea unuia dintre cei 20 de meseriași (doctor, pompier, mecanic, polițist,
+// „De-a meseriile”: copilul intră în pielea unuia dintre cei 25 de meseriași (doctor, pompier, mecanic, polițist,
 // vânzător, profesor, pilot, șofer de autobuz, bucătar, veterinar, constructor, frizer, fermier, astronaut,
-// programator, cofetar, poștaș, pictor, fotbalist, muzician) și face o tură de lucru: 5 sarcini din meseria aleasă, pe măsura clasei lui
-// (numere până la 10 la pregătitoare, până la 1000 la a III-a…), plus ce trebuie să știe orice copil
-// (112, semaforul, ce mâncăm ca să fim sănătoși).
-//  - la fiecare tură, copilul poartă uniforma meseriei (casca, chipiul, boneta);
-//  - stele după răspunsurile corecte; la prima tură cu toate corecte (3 stele) primește uniforma în garderobă
-//    și insigna meseriei;
-//  - bănuți pentru ture bune (cel puțin 3 corecte), cu plafon pe zi.
+// programator, cofetar, poștaș, pictor, fotbalist, muzician, dentist, bibliotecar, pădurar, marinar, actor) și face o
+// tură de lucru din sarcinile meseriei, pe măsura clasei lui (numere până la 10 la pregătitoare, până la 100 la clasa I,
+// până la 1000 la a II-a, mai mari la a III-a și a IV-a), plus ce trebuie să știe orice copil (112, semaforul, ce mâncăm
+// ca să fim sănătoși).
+//  - 50 de niveluri pe meserie, în 5 trepte de câte 10 (meseria de bază, apoi 🥉 bronz, 🥈 argint, 🥇 aur, 💎 diamant).
+//    La fiecare treaptă nouă copilul învață o „abilitate” nouă a meseriei (socoteli în doi pași, ochi de expert,
+//    grupe și împărțeli, detectivul greșelilor); jumătate din tură e din abilitatea nouă, restul din cele de dinainte.
+//    Nivelul 10, 20, 30, 40 și 50 e „🏆 Tura mare”: din toate abilitățile, câte puțin.
+//  - mai multe sarcini (5 → 12), numere mai mari (în limita programei clasei), cronometru de la nivelul 4, care se
+//    strânge încet în fiecare treaptă și nu scade sub 20 de secunde (+15 s când citește Kooli, în aplicație);
+//  - nivelul următor se deschide cu cel puțin 2 stele; nivelurile 1–10 au rămas exact ca înainte (progresul vechi
+//    rămâne valabil, iar cine terminase nivelul 10 are acum deschis nivelul 11);
+//  - la fiecare tură, copilul poartă uniforma meseriei (casca, chipiul, boneta); la prima tură cu toate corecte
+//    primește uniforma în garderobă și insigna meseriei; insigne și la nivelurile 5, 10, 20, 30, 40 și 50;
+//  - bănuți pentru ture bune (cel puțin 1 stea), cu plafon pe zi, și un bonus mic la fiecare nivel trecut prima dată
+//    (mai mare la sfârșitul fiecărei trepte).
 // Răspunsurile corecte stau pe server; telefonul primește doar enunțul și variantele.
 const crypto = require('node:crypto');
 const { one, all, run } = require('./db');
 const { HttpError } = require('./auth');
 
 const PE_TURA = 5; // sarcinile la nivelul 1
-// Cele 10 niveluri ale fiecărei meserii: mai multe sarcini, numere mai mari, apoi cronometru (secunde pe sarcină).
-const NIVELE = [
+// Treptele: câte 10 niveluri; de la a doua, fiecare aduce o abilitate nouă a meseriei.
+const TREPTE = [
+  { icon: '🧰', nume: 'Meseria de bază', abilitate: 'Sarcinile meseriei', sufix: '' },
+  { icon: '🥉', nume: 'Treapta de bronz', abilitate: 'Socoteli în doi pași', sufix: ' de bronz' },
+  { icon: '🥈', nume: 'Treapta de argint', abilitate: 'Ochi de expert', sufix: ' de argint' },
+  { icon: '🥇', nume: 'Treapta de aur', abilitate: 'Grupe și împărțeli', sufix: ' de aur' },
+  { icon: '💎', nume: 'Treapta de diamant', abilitate: 'Detectivul meseriei', sufix: ' de diamant' },
+];
+const treaptaDe = (nivel) => Math.ceil(nivel / 10); // 1–5
+// Cele 50 de niveluri: sarcinile și secundele pe sarcină. Nivelurile 1–10 sunt cele de la început (neschimbate).
+// De la treapta a doua: 10, 11, apoi 12 sarcini; cronometrul pornește mai lejer la fiecare treaptă (abilitatea e nouă)
+// și scade cu o secundă pe nivel, niciodată sub 20 s; tura mare (nivelul 20, 30…) are 12 sarcini și ceva mai mult timp.
+const NIVELE_1_10 = [
   { sarcini: 5, sec: 0 }, { sarcini: 5, sec: 0 }, { sarcini: 6, sec: 0 }, { sarcini: 6, sec: 45 }, { sarcini: 7, sec: 40 },
   { sarcini: 7, sec: 35 }, { sarcini: 8, sec: 30 }, { sarcini: 8, sec: 30 }, { sarcini: 9, sec: 25 }, { sarcini: 10, sec: 25 },
 ];
+const SEC_MIN = 20;
+const SEC_START = { 2: 35, 3: 32, 4: 30, 5: 28 };
+const SARCINI_TREAPTA = { 2: 10, 3: 11, 4: 12, 5: 12 };
+const NIVELE = [
+  ...NIVELE_1_10,
+  ...Array.from({ length: 40 }, (_, k) => {
+    const nivel = 11 + k;
+    const t = treaptaDe(nivel);
+    const p = nivel - 10 * (t - 1); // 1–10 în treaptă
+    if (p === 10) return { sarcini: 12, sec: Math.max(SEC_MIN, SEC_START[t] - 5) };
+    return { sarcini: SARCINI_TREAPTA[t], sec: Math.max(SEC_MIN, SEC_START[t] - (p - 1)) };
+  }),
+].map((n, k) => ({ ...n, treapta: treaptaDe(k + 1), mare: (k + 1) % 10 === 0 }));
 const NR_NIVELE = NIVELE.length;
-const TITLURI = ['Ucenic', 'Ajutor', 'Începător', 'Harnic', 'Priceput', 'Iscusit', 'Expert', 'Maestru', 'Campion', 'Legendă'];
+// Titlurile: cele 10 de la început, apoi aceleași cu treapta (Ucenic de bronz … Legendă de diamant).
+const TITLURI_BAZA = ['Ucenic', 'Ajutor', 'Începător', 'Harnic', 'Priceput', 'Iscusit', 'Expert', 'Maestru', 'Campion', 'Legendă'];
+const TITLURI = NIVELE.map((n, k) => TITLURI_BAZA[k % 10] + TREPTE[n.treapta - 1].sufix);
 const titlu = (terminate) => (terminate ? TITLURI[terminate - 1] : 'Nou venit');
 const BANI_NIVEL = 5; // bonus la prima trecere a unui nivel (o singură dată pe nivel)
-const BANI_NIVEL_10 = 25; // și încă o dată la ultimul
+const BANI_TREAPTA = 25; // și încă o dată la ultimul nivel al fiecărei trepte (10, 20, 30, 40, 50)
+const BANI_NIVEL_10 = BANI_TREAPTA;
 const BANUTI = { pe_tura: 3, ture_pe_zi: 5 };
+// insignele de nivel: [nivel, semn]; textul: „⭐ Pompier: nivelul 5 – Priceput”
+const INSIGNE_NIVEL = new Map([[5, '⭐'], [10, '🏆'], [20, '🥉'], [30, '🥈'], [40, '🥇'], [50, '💎']]);
 
 const MESERII = [
   { id: 'doctor', icon: '🩺', nume: 'Doctor', loc: 'Cabinetul doctorului', fundal: '🏥', uniforma: 'boneta-doctor', insigna: '🩺 Doctor priceput' },
@@ -47,20 +85,35 @@ const MESERII = [
   { id: 'pictor', icon: '🎨', nume: 'Pictor', loc: 'Atelierul pictorului', fundal: '🖼️', uniforma: 'bereta-pictor', insigna: '🎨 Pictor talentat' },
   { id: 'fotbalist', icon: '⚽', nume: 'Fotbalist', loc: 'Stadionul', fundal: '🏟️', uniforma: 'bentita-fotbal', insigna: '⚽ Fotbalist fair-play' },
   { id: 'muzician', icon: '🎵', nume: 'Muzician', loc: 'Sala de concert', fundal: '🎼', uniforma: 'palarie-muzician', insigna: '🎵 Muzician cu ureche' },
+  // cele 5 meserii noi (25 în total)
+  { id: 'dentist', icon: '🦷', nume: 'Dentist', loc: 'Cabinetul stomatologic', fundal: '🪥', uniforma: 'boneta-dentist', insigna: '🦷 Dentist cu zâmbet' },
+  { id: 'bibliotecar', icon: '📚', nume: 'Bibliotecar', loc: 'Biblioteca', fundal: '📖', uniforma: 'bereta-bibliotecar', insigna: '📚 Bibliotecar cititor' },
+  { id: 'padurar', icon: '🌲', nume: 'Pădurar', loc: 'Pădurea', fundal: '🌳', uniforma: 'palarie-padurar', insigna: '🌲 Pădurar grijuliu' },
+  { id: 'marinar', icon: '⚓', nume: 'Marinar', loc: 'Vaporul', fundal: '🌊', uniforma: 'boneta-marinar', insigna: '⚓ Marinar de nădejde' },
+  { id: 'actor', icon: '🎭', nume: 'Actor', loc: 'Teatrul', fundal: '🎟️', uniforma: 'palarie-actor', insigna: '🎭 Actor talentat' },
 ];
 const DUPA_ID = new Map(MESERII.map((m) => [m.id, m]));
 
 // ---------------------------------------------------------------- unelte
 // Cât de mari pot fi numerele, pe clasă (rândul) și nivel (coloana), în limita programei:
-// pregătitoare 0–10, clasa I până la 100, a II-a până la 1000, a III-a și a IV-a cu numere mai mari, dar încă
-// potrivite poveștii (nu 50 000 de pasageri într-un avion).
+// pregătitoare 0–10, clasa I până la 100, a II-a până la 1000, a III-a până la 10 000, a IV-a până la 50 000
+// (programa merge până la 1 000 000, dar numerele rămân potrivite poveștii: nu 500 000 de pasageri într-un avion).
+// Primele 10 coloane sunt cele de la început; de la nivelul 11, rândurile cresc încet și se opresc la plafonul clasei.
 const PLAFON = [
-  [5, 6, 7, 8, 9, 10, 10, 10, 10, 10],
-  [10, 15, 20, 20, 30, 40, 50, 60, 80, 100],
-  [20, 30, 50, 80, 100, 200, 300, 500, 800, 1000],
-  [50, 100, 200, 300, 500, 600, 700, 800, 900, 1000],
-  [100, 200, 500, 1000, 1000, 2000, 3000, 5000, 8000, 10000],
+  [5, 6, 7, 8, 9, 10, 10, 10, 10, 10, ...Array(40).fill(10)],
+  [10, 15, 20, 20, 30, 40, 50, 60, 80, 100, ...Array(40).fill(100)],
+  [20, 30, 50, 80, 100, 200, 300, 500, 800, 1000, ...Array(40).fill(1000)],
+  [50, 100, 200, 300, 500, 600, 700, 800, 900, 1000,
+    1000, 1000, 1500, 1500, 2000, 2000, 2500, 2500, 3000, 3000,
+    3500, 4000, 4000, 4500, 5000, 5000, 5500, 6000, 6500, 7000,
+    7000, 7500, 8000, 8000, 8500, 9000, 9000, 9500, 10000, 10000, ...Array(10).fill(10000)],
+  [100, 200, 500, 1000, 1000, 2000, 3000, 5000, 8000, 10000,
+    10000, 10000, 12000, 12000, 15000, 15000, 18000, 20000, 20000, 20000,
+    22000, 25000, 25000, 28000, 30000, 30000, 32000, 35000, 35000, 35000,
+    38000, 40000, 40000, 42000, 45000, 45000, 48000, 50000, 50000, 50000, ...Array(10).fill(50000)],
 ];
+// plafonul programei, pe clasă (testele verifică să nu fie depășit)
+const PROGRAMA = [10, 100, 1000, 10000, 1000000];
 const MAX_NIVEL = (nivel) => PLAFON.map((rand) => rand[nivel - 1]);
 let MAX = [10, 20, 100, 1000, 1000]; // se schimbă după nivelul turei (vezi cuNivel)
 /** Generează sarcinile cu numerele nivelului dat (sincron, deci fără amestec între ture). */
@@ -283,7 +336,7 @@ const SARCINI = {
       }
       const { a, b, rez } = suma(r, g);
       const gresit = r() < 0.5;
-      const scris = gresit ? rez + nr(r, 1, 3) : rez;
+      const scris = gresit ? (rez + 3 <= MAX[g] ? rez + nr(r, 1, 3) : rez - nr(r, 1, 3)) : rez;
       return sarcina(r, { scena: '📝', text: `Un elev a scris: ${a} + ${b} = ${scris}. Este corect?`, corect: gresit ? `Greșit, este ${rez}` : 'Corect', gresite: gresit ? ['Corect', `Greșit, este ${rez + 10}`] : [`Greșit, este ${rez + 1}`, `Greșit, este ${rez - 1}`] });
     },
     (r, g) => g === 0
@@ -794,7 +847,654 @@ const SARCINI = {
       ['Ce notă urmează: do, re, mi, …?', 'fa', 'sol', 'do'],
     ]) }),
   ],
+  // ---------------------------------------------------------------- cele 5 meserii noi (25 în total)
+  dentist: [
+    (r) => sarcina(r, { scena: '🪥', ...cunoaste(r, [
+      ['De câte ori pe zi ne spălăm pe dinți?', 'De două ori: dimineața și seara', 'O dată pe săptămână', 'Doar de ziua mea'],
+      ['Cu ce ne spălăm pe dinți?', '🪥 Cu periuța și pasta de dinți', '🧽 Cu buretele de vase', '🧴 Cu șampon'],
+      ['Cât timp ne spălăm pe dinți?', '⏱️ Cam două minute', '⚡ O secundă', '🕐 O oră întreagă'],
+      ['Ce faci după ce mănânci dulciuri?', '🪥 Mă spăl pe dinți', '🍫 Mai mănânc o ciocolată', '😴 Mă culc imediat'],
+      ['Cu ce clătești gura după periaj?', '💧 Cu apă', '🥤 Cu suc', '🥛 Cu lapte cu cacao'],
+    ]) }),
+    (r, g) => {
+      if (g === 0) {
+        const n = nr(r, 2, 9);
+        return sarcina(r, { scena: emoji('🦷', n), text: 'Câți dinți a numărat dentistul?', corect: n, gresite: aproape(r, n) });
+      }
+      const { a, b, rez } = suma(r, g);
+      return g >= 3
+        ? sarcina(r, { scena: '🏥', text: `Într-un an, la clinica dentară au venit ${cate(a, 'pacient', 'pacienți', false)} la control și ${cate(b, 'pacient', 'pacienți', false)} cu o carie. Câți pacienți au venit în total?`, corect: rez, gresite: aproape(r, rez) })
+        : sarcina(r, { scena: '🧑‍🦱', text: `Dimineața au venit la dentist ${cate(a, 'copil', 'copii', false)}, iar după-amiaza ${cate(b, 'copil', 'copii', false)}. Câți copii au venit azi?`, corect: rez, gresite: aproape(r, rez) });
+    },
+    (r, g) => {
+      if (g === 0) return sarcina(r, { scena: '🦷', ...cunoaste(r, [['Ce dinți le cad copiilor, ca să crească alții în loc?', 'Dinții de lapte', 'Dinții de zahăr', 'Dinții de ciocolată'], ['Cine are grijă de dinții noștri?', '🦷 Dentistul', '🔧 Mecanicul', '📮 Poștașul']]) });
+      if (g === 1) {
+        const k = nr(r, 1, 8);
+        return sarcina(r, { scena: '😁', text: `Un copil are 20 de dinți de lapte. I-${k === 1 ? 'a căzut unul' : `au căzut ${k}`}. Câți dinți de lapte mai are?`, corect: 20 - k, gresite: aproape(r, 20 - k) });
+      }
+      if (g === 2) {
+        const k = nr(r, 2, 8);
+        const j = nr(r, 1, k);
+        return sarcina(r, { scena: '😁', text: `Un copil avea 20 de dinți de lapte. I-au căzut ${k}, iar în locul lor i-${j === 1 ? 'a crescut unul nou' : `au crescut ${j} dinți noi`}. Câți dinți are acum?`, corect: 20 - k + j, gresite: aproape(r, 20 - k + j) });
+      }
+      const n = nr(r, 2, 9);
+      return sarcina(r, { scena: '😁', text: `Un adult are 32 de dinți. Câți dinți au, împreună, ${n} adulți?`, corect: 32 * n, gresite: aproape(r, 32 * n) });
+    },
+    (r, g) => {
+      const bune = ['🍎 Un măr', '🥕 Un morcov', '🧀 O bucată de brânză', '🥛 Un pahar cu lapte', '🥒 Un castravete'];
+      const rele = ['🍭 O acadea', '🍬 Caramele lipicioase', '🥤 Suc acidulat', '🍩 O gogoașă glazurată'];
+      return g >= 2 && r() < 0.5
+        ? sarcina(r, { scena: '🍬🦷', text: 'Care gustare strică dinții dacă o mănânci des?', corect: alege(rele, r), gresite: amesteca(bune, r).slice(0, 2) })
+        : sarcina(r, { scena: '🍎🦷', text: 'Care gustare e mai bună pentru dinți?', corect: alege(bune, r), gresite: amesteca(rele, r).slice(0, 2) });
+    },
+    (r, g) => {
+      if (g <= 1) {
+        const { a, b, rez } = diferenta(r, g);
+        return sarcina(r, { scena: '🪥', text: `Dentistul avea ${cate(a, 'periuță', 'periuțe')} de dăruit. A dăruit ${cate(b, 'periuță', 'periuțe')} copiilor cuminți. Câte periuțe i-au rămas?`, corect: rez, gresite: aproape(r, rez) });
+      }
+      const n = nr(r, 2, 9);
+      if (g === 2) return sarcina(r, { scena: '📅', text: `Mergem la control la dentist de 2 ori pe an. De câte ori mergi în ${n} ani?`, corect: 2 * n, gresite: aproape(r, 2 * n) });
+      const p = nr(r, 5, 15);
+      return sarcina(r, { scena: '🦷', text: `Un tub de pastă de dinți costă ${lei(p)}. Cât costă ${n} tuburi?`, corect: lei(p * n), gresite: aproape(r, p * n).map(lei) });
+    },
+  ],
+  bibliotecar: [
+    (r, g) => {
+      if (g === 0) {
+        const [e, cuv, lit, ...gr] = alege([['📕', 'carte', 'C', 'R', 'T'], ['🦉', 'bufniță', 'B', 'F', 'N'], ['🐭', 'șoricel', 'Ș', 'S', 'C'], ['🌙', 'lună', 'L', 'N', 'U'], ['🐻', 'urs', 'U', 'R', 'S']], r);
+        return sarcina(r, { scena: e, text: `Cu ce literă începe cuvântul „${cuv}”?`, corect: lit, gresite: gr });
+      }
+      // la clasa a III-a și a IV-a, cuvintele încep cu aceeași literă: hotărăște a doua
+      const lista = g >= 3
+        ? alege([['cal', 'ceas', 'cireașă', 'copac', 'cutie'], ['mamă', 'melc', 'minge', 'morcov', 'munte'], ['pară', 'pește', 'pisică', 'pom', 'purcel'], ['sanie', 'semn', 'sită', 'soare', 'supă']], r)
+        : ['albină', 'balon', 'dulap', 'elefant', 'floare', 'girafă', 'iepure', 'lămâie', 'minge', 'nor', 'oală', 'pisică', 'rață', 'soare', 'urs', 'vulpe', 'zebră'];
+      const c = amesteca(lista, r).slice(0, 3);
+      const prima = [...c].sort((x, y) => x.localeCompare(y, 'ro'))[0];
+      return sarcina(r, { scena: '📚', text: `Pui cărțile pe raft în ordinea alfabetului. Care cuvânt vine primul: ${c.join(', ')}?`, corect: prima, gresite: c.filter((x) => x !== prima) });
+    },
+    (r, g) => {
+      if (g === 0) {
+        const n = nr(r, 2, 9);
+        return sarcina(r, { scena: emoji('📕', n), text: 'Câte cărți sunt pe raft?', corect: n, gresite: aproape(r, n) });
+      }
+      const { a, b, rez } = suma(r, g);
+      return sarcina(r, { scena: '📚📚', text: `Pe un raft sunt ${cate(a, 'carte', 'cărți')}, iar pe altul ${cate(b, 'carte', 'cărți')}. Câte cărți sunt pe cele două rafturi?`, corect: rez, gresite: aproape(r, rez) });
+    },
+    (r, g) => {
+      if (g <= 1) {
+        const { a, b, rez } = diferenta(r, g);
+        return sarcina(r, { scena: '📖', text: `Cartea are ${cate(a, 'pagină', 'pagini')}. Ai citit ${cate(b, 'pagină', 'pagini')}. Câte pagini mai ai de citit?`, corect: rez, gresite: aproape(r, rez) });
+      }
+      const k = g === 2 ? nr(r, 2, 10) : nr(r, 12, 60);
+      const n = nr(r, 2, g === 2 ? 10 : 9);
+      return sarcina(r, { scena: '📖', text: `Citești ${cate(k, 'pagină', 'pagini')} în fiecare zi. Câte pagini citești în ${n}${de(n)} zile?`, corect: k * n, gresite: aproape(r, k * n) });
+    },
+    (r, g) => sarcina(r, { scena: '🤫', ...cunoaste(r, [
+      ['Cum vorbim în bibliotecă?', '🤫 În șoaptă', '📢 Tare, ca la meci', '🎤 Cântând'],
+      ['Ce faci cu o carte împrumutată?', '📅 O aduc înapoi la timp', '🎁 O păstrez pentru mine', '✂️ Decupez pozele din ea'],
+      ['Ce găsești pe coperta unei cărți?', '📕 Titlul și numele autorului', '🧾 Bonul de la magazin', '🗺️ Harta orașului'],
+      ['Ce este o bibliotecă?', '📚 Un loc de unde împrumuți cărți', '🛒 Un magazin de jucării', '🏊 O piscină'],
+      ...(g >= 2 ? [
+        ['Cine a scris „Amintiri din copilărie”?', 'Ion Creangă', 'Mihai Eminescu', 'Petre Ispirescu'],
+        ['Cine a scris poezia „Somnoroase păsărele”?', 'Mihai Eminescu', 'Ion Creangă', 'George Coșbuc'],
+        ['Cine a scris povestea „Capra cu trei iezi”?', 'Ion Creangă', 'Mihai Eminescu', 'Tudor Arghezi'],
+        ['Cine a scris poezia „Iarna pe uliță”?', 'George Coșbuc', 'Ion Creangă', 'Ion Luca Caragiale'],
+      ] : [['Cine scrie o carte?', '✍️ Scriitorul', '🖨️ Imprimanta', '📮 Poștașul']]),
+    ]) }),
+    (r, g) => {
+      if (g === 0) {
+        const cuv = alege(['cal', 'urs', 'casă', 'carte', 'minge', 'lună', 'soare', 'pom'], r);
+        return sarcina(r, { scena: '🔤', text: `Câte litere are cuvântul „${cuv}”?`, corect: cuv.length, gresite: aproape(r, cuv.length) });
+      }
+      if (g <= 2) {
+        const ALFABET = 'A Ă Â B C D E F G H I Î J K L M N O P Q R S Ș T Ț U V W X Y Z'.split(' ');
+        const i = nr(r, 1, ALFABET.length - 3);
+        return sarcina(r, { scena: '🔤', text: `Rafturile au litere, în ordinea alfabetului. Ce literă vine după ${ALFABET[i]}?`, corect: ALFABET[i + 1], gresite: [ALFABET[i - 1], ALFABET[i + 2]] });
+      }
+      const a = nr(r, Math.floor(MAX[g] / 2), MAX[g]);
+      const b = nr(r, 1, Math.floor(a / 3));
+      const c = nr(r, 1, b);
+      return sarcina(r, { scena: '🏛️', text: `Biblioteca are ${cate(a, 'carte', 'cărți')}. Azi cititorii au împrumutat ${cate(b, 'carte', 'cărți')} și au adus înapoi ${cate(c, 'carte', 'cărți')}. Câte cărți sunt acum în bibliotecă?`, corect: a - b + c, gresite: aproape(r, a - b + c) });
+    },
+  ],
+  padurar: [
+    (r) => sarcina(r, { scena: '🦊', ...cunoaste(r, [
+      ['Ce animal trăiește în pădure?', '🦊 Vulpea', '🐄 Vaca', '🐫 Cămila'],
+      ['Ce animal doarme iarna, în bârlog?', '🐻 Ursul', '🦌 Căprioara', '🐗 Mistrețul'],
+      ['Ce strânge veverița pentru iarnă?', '🌰 Alune și ghinde', '🍦 Înghețată', '🧦 Șosete'],
+      ['Ce pasăre bate cu ciocul în scoarța copacilor?', '🐦 Ciocănitoarea', '🦆 Rața', '🐧 Pinguinul'],
+      ['Ce animal are țepi pe spate?', '🦔 Ariciul', '🐰 Iepurele', '🦊 Vulpea'],
+    ]) }),
+    (r, g) => {
+      if (g === 0) {
+        const n = nr(r, 2, 9);
+        return sarcina(r, { scena: emoji('🌲', n), text: 'Câți brazi vezi în pădure?', corect: n, gresite: aproape(r, n) });
+      }
+      return sarcina(r, { scena: '🌳', ...cunoaste(r, [
+        ['Care copac rămâne verde și iarna?', '🌲 Bradul', '🍁 Arțarul', '🌳 Stejarul'],
+        ['Din ce copac cad ghindele?', '🌳 Din stejar', '🌲 Din brad', '🍎 Din măr'],
+        ['Ce îi trebuie unui puiet ca să crească?', '💧☀️ Apă, lumină și pământ bun', '🍬 Bomboane', '🧊 Gheață'],
+        ['Din ce se face hârtia?', '🪵 Din lemn', '🪨 Din piatră', '🧂 Din sare'],
+        ...(g >= 2 ? [
+          ['Cum se numesc copacii care își pierd frunzele toamna?', 'Foioase', 'Rășinoase', 'Cactuși'],
+          ['Ce copaci au ace în loc de frunze?', '🌲 Rășinoasele, ca bradul și molidul', '🌳 Foioasele, ca stejarul', '🌷 Florile, ca laleaua'],
+        ] : []),
+      ]) });
+    },
+    (r, g) => {
+      if (g <= 1) {
+        const { a, b, rez } = suma(r, g);
+        return sarcina(r, { scena: '🌱', text: `Dimineața ai plantat ${cate(a, 'puiet', 'puieți', false)}, iar după-amiaza ${cate(b, 'puiet', 'puieți', false)}. Câți puieți ai plantat azi?`, corect: rez, gresite: aproape(r, rez) });
+      }
+      const n = nr(r, 2, g === 2 ? 10 : 9);
+      const k = g === 2 ? nr(r, 2, 10) : nr(r, 11, g === 3 ? 60 : 99);
+      return sarcina(r, { scena: '🌱🌱🌱', text: `Plantezi ${n} rânduri, cu câte ${cate(k, 'puiet', 'puieți', false)} pe fiecare rând. Câți puieți plantezi?`, corect: n * k, gresite: aproape(r, n * k) });
+    },
+    (r, g) => {
+      if (g >= 2 && r() < 0.5) {
+        const n = nr(r, 2, 9);
+        return sarcina(r, { scena: '🍂❄️🌸☀️', text: `Un an are 4 anotimpuri. Câte anotimpuri trec în ${n} ani?`, corect: 4 * n, gresite: aproape(r, 4 * n) });
+      }
+      return sarcina(r, { scena: '🍂', ...cunoaste(r, [
+        ['În ce anotimp cad frunzele copacilor?', '🍂 Toamna', '🌸 Primăvara', '☀️ Vara'],
+        ['În ce anotimp apar mugurii pe ramuri?', '🌸 Primăvara', '🍂 Toamna', '❄️ Iarna'],
+        ['Ce anotimp vine după iarnă?', '🌸 Primăvara', '☀️ Vara', '🍂 Toamna'],
+        ['Ce anotimp vine după vară?', '🍂 Toamna', '❄️ Iarna', '🌸 Primăvara'],
+        ['Câte anotimpuri are un an?', '4', '2', '6'],
+      ]) });
+    },
+    (r, g) => {
+      if (g >= 1 && r() < 0.5) {
+        const { a, b, rez } = diferenta(r, g);
+        return sarcina(r, { scena: '🌲🌳', text: `Pădurarul a numărat ${cate(a, 'brad', 'brazi', false)} și ${cate(b, 'fag', 'fagi', false)}. Cu câți sunt mai mulți brazi decât fagi?`, corect: rez, gresite: aproape(r, rez) });
+      }
+      return sarcina(r, { scena: '🌳', ...cunoaste(r, [
+        ['Ce faci cu gunoiul după un picnic în pădure?', '🗑️ Îl iau cu mine și îl arunc la coș', '🌳 Îl las sub copac', '🌊 Îl arunc în pârâu'],
+        ['Ai voie să aprinzi focul oriunde în pădure?', '🚫 Nu, focul se poate întinde la copaci', '✅ Da, oricând', '🌙 Doar noaptea'],
+        ['Ce faci când vezi un pui de animal singur în pădure?', '👀 Îl las în pace, mama lui e aproape', '🤲 Îl iau acasă', '📢 Strig la el'],
+        ['Cum ajuți pădurea?', '🌱 Plantez copaci', '🌿 Rup crenguțele', '🗑️ Arunc gunoaie'],
+      ]) });
+    },
+  ],
+  marinar: [
+    (r) => sarcina(r, { scena: '⚓', ...cunoaste(r, [
+      ['Ce aruncă marinarul în apă, ca vaporul să stea pe loc?', '⚓ Ancora', '🎈 Un balon', '🪣 O găleată'],
+      ['Ce ne arată farul, noaptea?', '💡 Drumul spre port, cu lumina lui', '🍕 Unde e pizzeria', '🎵 Un cântec'],
+      ['Ce poartă marinarii pe vapor, ca să fie în siguranță?', '🦺 Vesta de salvare', '🧣 Fularul', '🩴 Papucii'],
+      ['Ce împinge corabia cu pânze?', '💨 Vântul', '🐟 Peștii', '🌙 Luna'],
+      ['Ce face marinarul cu frânghia, ca barca să nu plece de la mal?', '🪢 Un nod bine strâns', '🎀 O fundiță de cadou', '🧶 Un ghem'],
+    ]) }),
+    (r, g) => {
+      if (g === 0) {
+        const n = nr(r, 2, 9);
+        return sarcina(r, { scena: emoji('⛵', n), text: 'Câte bărci sunt în port?', corect: n, gresite: aproape(r, n) });
+      }
+      const { a, b, rez } = suma(r, g);
+      return sarcina(r, { scena: '🚢📦', text: `Vaporul a încărcat ${cate(a, 'container', 'containere', false)} în primul port și ${cate(b, 'container', 'containere', false)} în al doilea. Câte containere are acum?`, corect: rez, gresite: aproape(r, rez) });
+    },
+    (r, g) => {
+      if (g === 0) return sarcina(r, { scena: '🧭', ...cunoaste(r, [['Câte puncte cardinale sunt?', '4', '2', '6'], ['Pe unde răsare soarele?', '🌅 La răsărit (est)', '🌇 La apus (vest)', '🌙 Pe lună'], ['Ce ne arată busola?', '🧭 Unde este nordul', '⏰ Cât e ceasul', '🌡️ Cât de cald e']]) });
+      const P = ['nord', 'est', 'sud', 'vest'];
+      const i = nr(r, 0, 3);
+      if (g === 1) return sarcina(r, { scena: '🧭', text: `Vaporul merge spre ${P[i]} și se întoarce înapoi. Spre ce punct cardinal merge acum?`, corect: `Spre ${P[(i + 2) % 4]}`, gresite: [`Spre ${P[(i + 1) % 4]}`, `Spre ${P[(i + 3) % 4]}`] });
+      const dreapta = r() < 0.5;
+      return sarcina(r, { scena: '🧭', text: `Stai pe punte cu fața spre ${P[i]}. Ce punct cardinal ai în ${dreapta ? 'dreapta' : 'stânga'}?`, corect: P[(i + (dreapta ? 1 : 3)) % 4], gresite: [P[(i + (dreapta ? 3 : 1)) % 4], P[(i + 2) % 4]] });
+    },
+    (r, g) => g >= 3
+      ? sarcina(r, { scena: '🗺️', ...cunoaste(r, [
+        ['În ce mare se varsă Dunărea?', 'În Marea Neagră', 'În Marea Mediterană', 'În Marea Nordului'],
+        ['Cum se numește locul unde Dunărea se varsă în mare, plin de stuf și păsări?', 'Delta Dunării', 'Munții Carpați', 'Câmpia Română'],
+        ['Care este cel mai mare port al României la Marea Neagră?', 'Constanța', 'Brașov', 'Sibiu'],
+        ['Pe ce fluviu se află portul Galați?', 'Pe Dunăre', 'Pe Olt', 'Pe Mureș'],
+        ['Câte brațe are Dunărea în deltă?', '3: Chilia, Sulina și Sfântu Gheorghe', '5', '1'],
+        ['Ce apă desparte România de Bulgaria pe cea mai mare parte a graniței?', 'Dunărea', 'Prutul', 'Tisa'],
+      ]) })
+      : sarcina(r, { scena: '🌊', ...cunoaste(r, [
+        ['Ce mare se află la marginea României?', 'Marea Neagră', 'Marea Roșie', 'Marea Albă'],
+        ['Cum se numește fluviul mare care trece prin sudul României?', 'Dunărea', 'Nilul', 'Amazonul'],
+        ['Ce gust are apa mării?', '🧂 Sărat', '🍯 Dulce', '🍋 Acru'],
+        ['Unde se opresc vapoarele, ca să descarce marfa?', '⚓ În port', '🏔️ Pe munte', '🛒 La magazin'],
+      ]) }),
+    (r, g) => {
+      if (g === 0) {
+        const { a, b, rez } = suma(r, 0);
+        return sarcina(r, { scena: '🚩', text: `Pe catarg sunt ${cate(a, 'steag', 'steaguri', false)}. Marinarul mai urcă ${cate(b, 'steag', 'steaguri', false)}. Câte steaguri sunt acum?`, corect: rez, gresite: aproape(r, rez) });
+      }
+      if (g === 1) {
+        const { a, b, rez } = diferenta(r, 1);
+        return sarcina(r, { scena: '🪢', text: `Marinarul avea ${cate(a, 'metru', 'metri', false)} de frânghie. A folosit ${cate(b, 'metru', 'metri', false)} pentru noduri. Câți metri i-au rămas?`, corect: rez, gresite: aproape(r, rez) });
+      }
+      if (g === 2) {
+        const k = nr(r, 2, 10);
+        const n = nr(r, 2, 10);
+        return sarcina(r, { scena: '🗼', text: `Lumina farului clipește o dată la ${k} secunde. De câte ori clipește în ${k * n}${de(k * n)} secunde?`, corect: n, gresite: aproape(r, n) });
+      }
+      const v = nr(r, 15, 40);
+      const h = nr(r, 2, 9);
+      return sarcina(r, { scena: '🚢', text: `Vaporul merge cu ${v}${de(v)} kilometri pe oră. Câți kilometri face în ${h} ore?`, corect: v * h, gresite: aproape(r, v * h) });
+    },
+  ],
+  actor: [
+    (r, g) => sarcina(r, { scena: '🎭', ...cunoaste(r, [
+      ['Unde joacă actorii o piesă de teatru?', '🎭 Pe scenă', '🛁 În cadă', '🚌 În autobuz'],
+      ['Ce face publicul la sfârșit, dacă i-a plăcut spectacolul?', '👏 Aplaudă', '😴 Doarme', '📢 Strigă „Hai acasă!”'],
+      ['Cum se numește pânza mare din fața scenei, care se deschide la început?', '🟥 Cortina', '🧻 Prosopul', '🗺️ Harta'],
+      ['Ce faci cu telefonul la teatru?', '📵 Îl închid', '📞 Vorbesc tare la el', '🔦 Luminez scena cu el'],
+      ['Ce citește actorul ca să-și învețe rolul?', '📜 Textul piesei', '🧾 Bonul de la magazin', '🗺️ Harta'],
+      ...(g >= 2 ? [
+        ['Cine scrie o piesă de teatru?', 'Dramaturgul', 'Pictorul', 'Bucătarul'],
+        ['Cine le arată actorilor cum să joace?', 'Regizorul', 'Casierul', 'Șoferul'],
+      ] : []),
+      ...(g >= 3 ? [['Cine a scris schița „D-l Goe…”?', 'Ion Luca Caragiale', 'Ion Creangă', 'Mihai Eminescu']] : []),
+    ]) }),
+    (r, g) => {
+      const E = [['😀', 'Bucurie'], ['😢', 'Tristețe'], ['😮', 'Uimire'], ['😠', 'Supărare'], ['😨', 'Teamă']];
+      if (g >= 2 && r() < 0.6) {
+        const [text, corect] = alege([
+          ['Personajul primește un cadou frumos. Ce emoție joacă actorul?', 'Bucurie'],
+          ['Personajul și-a pierdut ursulețul preferat. Ce emoție joacă actorul?', 'Tristețe'],
+          ['Personajul deschide o cutie și găsește un elefant mic de pluș. Ce emoție joacă actorul?', 'Uimire'],
+          ['Cineva i-a stricat castelul de nisip personajului. Ce emoție joacă actorul?', 'Supărare'],
+          ['Personajul aude un tunet puternic, noaptea. Ce emoție joacă actorul?', 'Teamă'],
+        ], r);
+        return sarcina(r, { scena: '🎭', text, corect, gresite: amesteca(E.map((x) => x[1]).filter((x) => x !== corect), r).slice(0, 2) });
+      }
+      const [fata, corect] = alege(E, r);
+      return sarcina(r, { scena: fata, text: 'Ce emoție arată fața actorului?', corect, gresite: amesteca(E.map((x) => x[1]).filter((x) => x !== corect), r).slice(0, 2) });
+    },
+    (r, g) => {
+      if (g === 0) {
+        const n = nr(r, 2, 9);
+        return sarcina(r, { scena: emoji('🎟️', n), text: 'Câte bilete ai vândut pentru spectacol?', corect: n, gresite: aproape(r, n) });
+      }
+      if (g === 1) {
+        const { a, b, rez } = suma(r, 1);
+        return sarcina(r, { scena: '🧒🧑', text: `La spectacol au venit ${cate(a, 'copil', 'copii', false)} și ${cate(b, 'adult', 'adulți', false)}. Câți spectatori sunt în sală?`, corect: rez, gresite: aproape(r, rez) });
+      }
+      const n = g === 4 ? nr(r, 11, 25) : nr(r, 2, g === 2 ? 10 : 9);
+      const k = g === 2 ? nr(r, 2, 10) : nr(r, 11, g === 3 ? 40 : 30);
+      return sarcina(r, { scena: '💺', text: `Sala are ${n}${de(n)} rânduri cu câte ${k}${de(k)} scaune. Câte scaune are sala?`, corect: n * k, gresite: aproape(r, n * k) });
+    },
+    (r, g) => {
+      if (g === 0) {
+        const n = nr(r, 1, 9);
+        return sarcina(r, { scena: '💺', text: `Locurile din sală au numere: 1, 2, 3, … Tu stai pe locul ${n}. Ce număr are locul de după al tău?`, corect: n + 1, gresite: [n + 2, n === 1 ? 3 : n - 1] });
+      }
+      if (g === 1) {
+        const p = nr(r, 5, 40);
+        return sarcina(r, { scena: '🎟️', text: `Un bilet la teatru costă ${lei(p)}. Cât costă două bilete?`, corect: lei(2 * p), gresite: aproape(r, 2 * p).map(lei) });
+      }
+      if (g === 2) {
+        const plata = alege([50, 100, 200], r);
+        const p = nr(r, Math.floor(plata / 4), plata - 1);
+        return sarcina(r, { scena: '💵', text: `Biletul costă ${lei(p)}. Plătești cu ${lei(plata)}. Cât rest primești?`, corect: lei(plata - p), gresite: aproape(r, plata - p).map(lei) });
+      }
+      const o = nr(r, 17, 19);
+      const d = 10 * nr(r, 7, 15);
+      const fin = o * 60 + d;
+      const ora = (x) => `La ora ${Math.floor(x / 60)}${x % 60 ? ` și ${x % 60}${de(x % 60)} minute` : ' fix'}`;
+      return sarcina(r, { scena: '🕖', text: `Spectacolul începe la ora ${o} și durează ${d}${de(d)} minute. La ce oră se termină?`, corect: ora(fin), gresite: [ora(fin + 10), ora(fin - 60)] });
+    },
+    (r, g) => {
+      if (g >= 1 && r() < 0.4) {
+        return sarcina(r, { scena: '📜', ...cunoaste(r, [
+          ['Ce semn pui la sfârșitul unei întrebări?', '?', '.', ','],
+          ['Personajul strigă de bucurie. Ce semn pui la sfârșitul replicii „Am câștigat”?', '!', '?', ','],
+          ['Ce semn pui la sfârșitul unei propoziții care doar spune ceva?', '.', '?', '!'],
+        ]) });
+      }
+      const R = [
+        ['„Ura! Am câștigat!”', '😀 Vesel, cu bucurie'], ['„Mi-e dor de bunica…”', '😢 Trist, încet'], ['„Liniște, bebelușul doarme!”', '🤫 În șoaptă'],
+        ['„Ce surpriză! Nu-mi vine să cred!”', '😮 Uimit'], ['„Hai repede, pleacă trenul!”', '🏃 Grăbit'],
+      ];
+      const [replica, corect] = alege(R, r);
+      return sarcina(r, { scena: '🎭', text: `Personajul tău spune: ${replica} Cum spui replica?`, corect, gresite: amesteca(R.map((x) => x[1]).filter((x) => x !== corect), r).slice(0, 2) });
+    },
+  ],
 };
+
+// ---------------------------------------------------------------- abilitățile treptelor 2–5 (nivelurile 11–50)
+// Aceleași socoteli pentru toate meseriile, dar cu lucrurile fiecărei meserii (LEXIC) și cu ce știe un meseriaș
+// priceput (EXPERT). Numerele vin tot din MAX (plafonul clasei și al nivelului).
+// LEXIC: [emoji, singular, plural, „o” (feminin), „câți” (masculin la plural), cum primești, cum dai/folosești]
+const LEXIC = {
+  doctor: [['🩹', 'plasture', 'plasturi', false, true, 'primești', 'folosești'], ['💊', 'cutie cu vitamine', 'cutii cu vitamine', true, false, 'primești', 'dai pacienților']],
+  pompier: [['🧯', 'extinctor', 'extinctoare', false, false, 'primești', 'duci la altă remiză'], ['⛑️', 'cască', 'căști', true, false, 'primești', 'dai pompierilor noi']],
+  mecanic: [['🔩', 'șurub', 'șuruburi', false, false, 'cumperi', 'folosești'], ['🛞', 'roată', 'roți', true, false, 'primești', 'pui pe mașini']],
+  politist: [['🦺', 'vestă reflectorizantă', 'veste reflectorizante', true, false, 'primești', 'dai copiilor'], ['🚧', 'con de trafic', 'conuri de trafic', false, false, 'aduci', 'pui pe stradă']],
+  vanzator: [['🍎', 'măr', 'mere', false, false, 'primești', 'vinzi'], ['🥖', 'pâine', 'pâini', true, false, 'primești', 'vinzi']],
+  profesor: [['✏️', 'creion', 'creioane', false, false, 'cumperi', 'dai elevilor'], ['📓', 'caiet', 'caiete', false, false, 'primești', 'împarți elevilor']],
+  pilot: [['🧳', 'valiză', 'valize', true, false, 'încarci', 'descarci'], ['🥤', 'sticlă cu apă', 'sticle cu apă', true, false, 'primești', 'dai pasagerilor']],
+  sofer: [['🎫', 'bilet', 'bilete', false, false, 'primești', 'vinzi'], ['🗺️', 'hartă', 'hărți', true, false, 'primești', 'dai călătorilor']],
+  bucatar: [['🥚', 'ou', 'ouă', false, false, 'cumperi', 'folosești'], ['🥔', 'cartof', 'cartofi', false, true, 'aduci', 'folosești']],
+  veterinar: [['🦴', 'recompensă', 'recompense', true, false, 'cumperi', 'dai cățeilor'], ['🥕', 'morcov', 'morcovi', false, true, 'primești', 'dai iepurașilor']],
+  constructor: [['🧱', 'cărămidă', 'cărămizi', true, false, 'primești', 'zidești'], ['🪵', 'scândură', 'scânduri', true, false, 'aduci', 'folosești']],
+  frizer: [['🧴', 'sticlă cu șampon', 'sticle cu șampon', true, false, 'cumperi', 'folosești'], ['🪮', 'pieptene', 'piepteni', false, true, 'cumperi', 'dăruiești']],
+  fermier: [['🥚', 'ou', 'ouă', false, false, 'aduni', 'vinzi'], ['🌽', 'știulete de porumb', 'știuleți de porumb', false, true, 'culegi', 'dai animalelor']],
+  astronaut: [['🥫', 'conservă', 'conserve', true, false, 'primești', 'mănânci'], ['🔋', 'baterie', 'baterii', true, false, 'primești', 'folosești']],
+  programator: [['💾', 'fișier', 'fișiere', false, false, 'salvezi', 'ștergi'], ['⌨️', 'linie de cod', 'linii de cod', true, false, 'scrii', 'verifici']],
+  cofetar: [['🧁', 'brioșă', 'brioșe', true, false, 'coci', 'vinzi'], ['🍪', 'fursec', 'fursecuri', false, false, 'coci', 'vinzi']],
+  postas: [['✉️', 'scrisoare', 'scrisori', true, false, 'primești', 'duci la case'], ['📦', 'colet', 'colete', false, false, 'primești', 'duci la case']],
+  pictor: [['🖌️', 'pensulă', 'pensule', true, false, 'cumperi', 'dăruiești'], ['🖼️', 'tablou', 'tablouri', false, false, 'pictezi', 'vinzi']],
+  fotbalist: [['⚽', 'minge', 'mingi', true, false, 'primești', 'dăruiești'], ['🎽', 'tricou', 'tricouri', false, false, 'primești', 'dai colegilor']],
+  muzician: [['🎼', 'partitură', 'partituri', true, false, 'primești', 'dai orchestrei'], ['🎟️', 'bilet', 'bilete', false, false, 'primești', 'vinzi']],
+  dentist: [['🪥', 'periuță', 'periuțe', true, false, 'primești', 'dăruiești copiilor'], ['🦷', 'tub de pastă de dinți', 'tuburi de pastă de dinți', false, false, 'cumperi', 'folosești']],
+  bibliotecar: [['📕', 'carte', 'cărți', true, false, 'primești', 'împrumuți cititorilor'], ['🔖', 'semn de carte', 'semne de carte', false, false, 'faci', 'dăruiești']],
+  padurar: [['🌱', 'puiet', 'puieți', false, true, 'aduci', 'plantezi'], ['🌰', 'ghindă', 'ghinde', true, false, 'aduni', 'semeni']],
+  marinar: [['📦', 'container', 'containere', false, false, 'încarci', 'descarci'], ['🪢', 'frânghie', 'frânghii', true, false, 'primești', 'folosești']],
+  actor: [['🎟️', 'bilet', 'bilete', false, false, 'primești', 'vinzi'], ['🎭', 'mască', 'măști', true, false, 'faci', 'dăruiești']],
+};
+// EXPERT: ce știe un meseriaș priceput; un număr în față = de la ce clasă (0 = pregătitoare)
+const EXPERT = {
+  doctor: [
+    ['Câte ore ar trebui să doarmă noaptea un copil de vârsta ta?', 'Cam 10 ore', 'Două ore', 'Nicio oră'],
+    ['Ce ne ajută să respirăm?', '🫁 Plămânii', '🦶 Picioarele', '👂 Urechile'],
+    ['Cu ce simțim mirosurile?', '👃 Cu nasul', '👂 Cu urechile', '🦶 Cu tălpile'],
+    ['Ce faci când strănuți?', '🤧 Strănut în cot sau într-un șervețel', '😮 Strănut spre colegi', '🙌 Strănut în palme și dau mâna'],
+  ],
+  pompier: [
+    ['Ce face detectorul de fum când simte fum?', '🔔 Sună tare', '🎵 Cântă un cântec', '💡 Se stinge'],
+    ['Pe unde ieși dintr-o clădire, la un incendiu?', '🚪 Pe scări, nu cu liftul', '🛗 Cu liftul', '🛏️ Rămân în cameră'],
+    ['Ce le spui pompierilor când suni la 112?', '🏠 Adresa și ce s-a întâmplat', '🎂 Când e ziua mea', '🍕 Ce am mâncat'],
+    ['Ce culoare are, de obicei, mașina de pompieri?', '🔴 Roșie', '🟢 Verde', '🟣 Mov'],
+  ],
+  mecanic: [
+    ['Ce pun multe mașini în rezervor?', '⛽ Benzină sau motorină', '🥛 Lapte', '🧃 Suc'],
+    ['Ce mașini se încarcă de la priză?', '🔌 Mașinile electrice', '🐴 Căruțele', '🛷 Săniile'],
+    ['Ce verifică mecanicul la roți?', '🛞 Să aibă destul aer', '🎨 Să fie colorate', '🎵 Să cânte'],
+    ['Ce arată vitezometrul mașinii?', '⏱️ Cât de repede merge', '🌡️ Cât de cald e afară', '⏰ Ce oră e'],
+  ],
+  politist: [
+    ['Care este numărul unic de urgență în România?', '112', '911', '000'],
+    ['Pe ce parte a drumului merg pietonii când nu e trotuar?', '⬅️ Pe partea stângă, cu fața spre mașini', '➡️ Pe mijlocul drumului', '🌀 Pe oriunde'],
+    ['Ce semn de circulație are forma unui octogon roșu?', '🛑 STOP', '⚠️ Atenție', '🅿️ Parcare'],
+    ['Unde stau copiii mici în mașină?', '🧒 Pe bancheta din spate, în scaunul special', '🚗 Pe scaunul șoferului', '🪟 Lângă geamul deschis, în picioare'],
+  ],
+  vanzator: [
+    ['Ce primești de la vânzător după ce plătești?', '🧾 Bonul', '🗝️ Cheia magazinului', '🛒 Toate coșurile'],
+    [1, 'Câți bani sunt într-un leu?', '100 de bani', '10 bani', '1000 de bani'],
+    ['Ce verifici la un aliment înainte să-l cumperi?', '📅 Data de expirare', '🎨 Culoarea etichetei', '🔢 Câte litere are'],
+    ['Cum se numesc banii României?', 'Lei', 'Euro', 'Dolari'],
+  ],
+  profesor: [
+    [1, 'Câte litere are alfabetul limbii române?', '31', '26', '20'],
+    ['Câte zile are o săptămână?', '7', '5', '10'],
+    [1, 'Câte luni are un an?', '12', '10', '7'],
+    ['În ce anotimp începe anul școlar?', '🍂 Toamna', '☀️ Vara', '🌸 Primăvara'],
+  ],
+  pilot: [
+    ['Cum se numește drumul pe care avionul prinde viteză ca să decoleze?', 'Pista', 'Trotuarul', 'Peronul'],
+    ['Ce face avionul când pleacă de la sol?', '🛫 Decolează', '🛬 Aterizează', '⚓ Ancorează'],
+    ['Ce își pun pasagerii când avionul decolează?', '🪢 Centura de siguranță', '🧤 Mănușile', '🎩 Pălăria'],
+    ['Cine îi spune pilotului când poate să decoleze și să aterizeze?', '🗼 Controlorul de trafic aerian', '👨‍🍳 Bucătarul', '💇 Frizerul'],
+  ],
+  sofer: [
+    ['Ce înseamnă culoarea galbenă la semafor?', '⚠️ Atenție, culoarea se schimbă', '🏁 Accelerează', '🎉 Petrecere'],
+    ['Când urcăm în autobuz?', '🚪 După ce oprește în stație și deschide ușile', '🏃 Din mers', '🪟 Pe geam'],
+    ['Ce faci cu biletul după ce urci?', '✅ Îl validez', '🗑️ Îl arunc', '🍬 Îl mănânc'],
+    ['Unde ai voie să parchezi?', '🅿️ În parcare', '🦓 Pe trecerea de pietoni', '🚏 În stația de autobuz'],
+  ],
+  bucatar: [
+    [2, 'La câte grade fierbe apa?', 'La 100 de grade', 'La 10 grade', 'La 1000 de grade'],
+    ['Ce fruct are multă vitamina C?', '🍊 Portocala', '🍬 Bomboana', '🧂 Sarea'],
+    ['Din ce se face făina pentru pâine?', '🌾 Din grâu', '🌹 Din trandafiri', '🌵 Din cactuși'],
+    ['Cine taie legumele cu cuțitul ascuțit?', '🧑‍🍳 Un adult, cu grijă', '🧒 Copiii mici, singuri', '🐱 Pisica'],
+  ],
+  veterinar: [
+    ['Care dintre aceste animale este un mamifer?', '🐄 Vaca', '🐔 Găina', '🐟 Peștele'],
+    ['Ce animal face ouă?', '🐔 Găina', '🐄 Vaca', '🐕 Câinele'],
+    ['Câte picioare are o insectă?', '6', '4', '8'],
+    ['Ce animal își schimbă pielea când crește?', '🐍 Șarpele', '🐶 Câinele', '🐴 Calul'],
+  ],
+  constructor: [
+    ['Din ce se face cărămida?', '🟫 Din lut ars', '🧊 Din gheață', '🍞 Din pâine'],
+    ['Ce unealtă arată dacă un perete e drept?', '📏 Nivela, cu bula de aer', '🥄 Lingura', '🎈 Balonul'],
+    [2, 'Câți centimetri are un metru?', '100', '10', '1000'],
+    ['Ce construiesc mai întâi constructorii, când fac o casă?', '🧱 Fundația', '🏠 Acoperișul', '🪟 Perdelele'],
+  ],
+  frizer: [
+    ['Cu ce udă frizerul părul înainte de tuns?', '💦 Cu pulverizatorul cu apă', '🧯 Cu extinctorul', '🍯 Cu miere'],
+    ['De ce curăță frizerul foarfeca și pieptenele?', '🦠 Ca să nu se transmită microbii', '🎨 Ca să-și schimbe culoarea', '🎵 Ca să sune frumos'],
+    ['Cum se numește părul de pe fața unui bărbat?', '🧔 Barbă', '🦁 Coamă', '🪶 Pene'],
+    ['Ce ne apără capul de soare vara?', '👒 Pălăria', '🧊 Gheața', '🧦 Șoseta'],
+  ],
+  fermier: [
+    ['Ce mănâncă vaca?', '🌿 Iarbă și fân', '🍫 Ciocolată', '🍕 Pizza'],
+    ['Unde dorm găinile?', '🏠 În coteț', '🛏️ În pat', '🌊 În lac'],
+    ['Ce se face din lapte?', '🧀 Brânză și iaurt', '🍞 Pâine', '🥜 Alune'],
+    ['Din ce se face uleiul de floarea-soarelui?', '🌻 Din semințele florii-soarelui', '🍎 Din mere', '🥛 Din lapte'],
+  ],
+  astronaut: [
+    ['În jurul cărei planete se învârte Luna?', '🌍 În jurul Pământului', '🪐 În jurul lui Saturn', '🔴 În jurul lui Marte'],
+    ['Cât îi trebuie Pământului ca să facă un ocol în jurul Soarelui?', 'Un an', 'O zi', 'O oră'],
+    [2, 'De ce avem zi și noapte?', '🌍 Pentru că Pământul se învârte în jurul lui', '🌙 Pentru că Luna stinge Soarele', '☁️ Pentru că vin norii'],
+    ['De ce plutesc astronauții în stația spațială?', '🪶 Pentru că acolo par fără greutate', '🎈 Pentru că țin baloane', '🧲 Pentru că au magneți'],
+  ],
+  programator: [
+    ['Ce înseamnă să salvezi un fișier?', '💾 Să-l păstrezi în calculator', '🗑️ Să-l ștergi', '🎨 Să-l colorezi'],
+    ['Ce este un algoritm?', '📋 Pașii, în ordine, ca să faci ceva', '🍕 Un fel de mâncare', '🐉 Un dragon'],
+    ['O parolă bună este…', '🔐 Lungă și greu de ghicit', '🔢 1234', '👤 Numele meu'],
+    ['Ce face mouse-ul calculatorului?', '🖱️ Mișcă săgeata pe ecran', '🧀 Mănâncă brânză', '🔊 Dă sunetul mai tare'],
+  ],
+  cofetar: [
+    ['Din ce se face ciocolata?', '🫘 Din boabe de cacao', '🥕 Din morcovi', '🧂 Din sare'],
+    ['Ce face drojdia în aluat?', '🎈 Îl face să crească', '🧊 Îl îngheață', '🎨 Îl colorează'],
+    ['Ce pune cofetarul ca prăjitura să fie dulce?', '🍬 Zahăr', '🧂 Sare', '🌶️ Ardei iute'],
+    ['Cu ce bate cofetarul albușurile spumă?', '🥄 Cu telul sau cu mixerul', '🔨 Cu ciocanul', '🪥 Cu periuța'],
+  ],
+  postas: [
+    ['Ce este codul poștal?', '🔢 Un număr care arată zona adresei', '🎂 Ziua poștașului', '🔐 Parola cutiei poștale'],
+    ['Unde pui o scrisoare ca s-o ia poștașul?', '📮 În cutia poștală', '🧺 În coșul de rufe', '🧊 În frigider'],
+    ['Cine este expeditorul unei scrisori?', '✍️ Cel care o trimite', '📬 Cel care o primește', '📮 Cutia poștală'],
+    ['Cum se numește cel care primește scrisoarea?', 'Destinatarul', 'Expeditorul', 'Timbrul'],
+  ],
+  pictor: [
+    ['Care sunt culorile primare?', '🔴🟡🔵 Roșu, galben și albastru', '🟢🟣🟠 Verde, mov și portocaliu', '⚫⚪🟤 Negru, alb și maro'],
+    ['Pe ce își sprijină pictorul pânza?', '🖼️ Pe șevalet', '🛏️ Pe pat', '🚲 Pe bicicletă'],
+    ['Pe ce amestecă pictorul culorile?', '🎨 Pe paletă', '🍽️ Pe farfuria de supă', '📱 Pe telefon'],
+    ['Cum se numește un tablou cu chipul unui om?', '🖼️ Portret', '🏞️ Peisaj', '🍎 Natură statică'],
+  ],
+  fotbalist: [
+    [1, 'Câți jucători are o echipă de fotbal pe teren?', '11', '5', '20'],
+    ['Cine are voie să prindă mingea cu mâna, în careul lui?', '🧤 Portarul', '⚽ Atacantul', '🏃 Fundașul'],
+    ['Ce arată arbitrul cu cartonașul galben?', '🟨 Un avertisment', '🏆 Că ai câștigat', '🍔 Pauza de masă'],
+    [1, 'Cât durează o repriză la un meci de fotbal al adulților?', '45 de minute', '10 minute', '2 ore'],
+  ],
+  muzician: [
+    ['Câte corzi are o chitară obișnuită?', '6', '2', '10'],
+    ['Cine conduce orchestra?', '🎼 Dirijorul', '👮 Polițistul', '🧑‍🍳 Bucătarul'],
+    ['Cum se numește un grup de oameni care cântă împreună?', '🎤 Cor', '⚽ Echipă', '🐝 Roi'],
+    ['Cum se numește imnul României?', '„Deșteaptă-te, române!”', '„Mulți ani trăiască”', '„Unde-i unul, nu-i putere”'],
+  ],
+  dentist: [
+    ['Ce dinți cresc după cei de lapte?', 'Dinții permanenți', 'Dinții de zahăr', 'Tot dinți de lapte'],
+    ['De câte ori pe an mergem la control la dentist?', 'De două ori pe an', 'O dată la zece ani', 'Niciodată'],
+    ['Ce curăță printre dinți, unde periuța nu ajunge?', '🧵 Ața dentară', '🧶 Lâna', '🍝 Spaghetele'],
+    ['Cum se numește gaura pe care o fac microbii în dinte?', '🦷 Carie', '🕳️ Tunel', '🌋 Vulcan'],
+  ],
+  bibliotecar: [
+    ['Cum se numește lista cu toate cărțile unei biblioteci?', '🗂️ Catalogul', '🍽️ Meniul', '🧾 Bonul'],
+    ['Cine desenează pozele dintr-o carte?', '🎨 Ilustratorul', '📖 Cititorul', '📮 Poștașul'],
+    ['Ce este un dicționar?', '📘 O carte cu cuvinte și ce înseamnă ele', '🍰 O carte de rețete', '🗺️ O hartă'],
+    ['Cum ții o carte, ca să n-o strici?', '🙌 Cu mâinile curate, fără să-i îndoi paginile', '🍝 Mănânc deasupra ei', '✏️ Scriu pe pagini'],
+  ],
+  padurar: [
+    ['Cum afli câți ani are un copac tăiat?', '🪵 Număr inelele din trunchi', '🍃 Număr frunzele', '🐦 Întreb păsările'],
+    ['Ce copac face jir?', '🌳 Fagul', '🌲 Bradul', '🍎 Mărul'],
+    ['Ce face pădurea pentru noi?', '🌬️ Ne dă aer curat', '🍬 Ne dă bomboane', '📺 Ne dă televizor'],
+    ['Ce animal din pădurile României are coarne mari și ramificate?', '🦌 Cerbul', '🐻 Ursul', '🦊 Vulpea'],
+  ],
+  marinar: [
+    ['Cum se numește partea din față a vaporului?', 'Prova', 'Pupa', 'Catargul'],
+    ['Cum se numește partea din spate a vaporului?', 'Pupa', 'Prova', 'Ancora'],
+    ['Cine conduce un vapor?', '👨‍✈️ Căpitanul', '👨‍🍳 Bucătarul', '🧹 Măturătorul'],
+    ['Ce clădire înaltă, cu lumină sus, ajută vapoarele noaptea?', '🗼 Farul', '🏰 Castelul', '🏫 Școala'],
+  ],
+  actor: [
+    ['Cum se numește o piesă veselă, care te face să râzi?', '😂 Comedie', '😢 Dramă', '📰 Știre'],
+    ['Cum se numesc păpușile mânuite cu ațe?', '🪆 Marionete', '🧸 Ursuleți', '🤖 Roboți'],
+    ['Unde se îmbracă actorii în costume?', '🚪 În culise, în cabină', '🎭 Pe scenă, în fața publicului', '🚌 În autobuz'],
+    ['Cine îi șoptește actorului textul, dacă l-a uitat?', '🤫 Sufleorul', '🎟️ Casierul', '🚒 Pompierul'],
+  ],
+};
+
+const ZILE = ['luni', 'marți', 'miercuri', 'joi', 'vineri', 'sâmbătă', 'duminică'];
+const mare = (t) => t[0].toUpperCase() + t.slice(1);
+/** Lucrul meseriei, cu formele lui: „3 plasturi”, „Câți plasturi”. */
+function lucru(m, r) {
+  const [e, sg, pl, fem, masc, plus, minus] = alege(LEXIC[m.id], r);
+  return { e, pl, plus, minus, masc, n: (k) => cate(k, sg, pl, fem), cati: masc ? 'Câți' : 'Câte', multi: masc ? 'mulți' : 'multe', putini: masc ? 'puțini' : 'puține', cele: masc ? 'cei' : 'cele' };
+}
+/** Trei numere diferite, apropiate (la clasele mari diferă puțin, ca să fie de gândit), între 1 și MAX. */
+function trei(r, g) {
+  const m = MAX[g];
+  const pas = Math.max(3, Math.floor(m / 10));
+  const a = nr(r, 1, m);
+  const out = new Set([a]);
+  for (let k = 0; out.size < 3 && k < 60; k++) {
+    const x = a + nr(r, -pas, pas);
+    if (x >= 1 && x <= m) out.add(x);
+  }
+  for (let x = 1; out.size < 3; x++) out.add(x);
+  return [...out];
+}
+// la a III-a, înmulțim numere mai mici decât 1000 cu o cifră; la a IV-a, și numere mai mari
+const factorMare = (g) => Math.max(12, Math.min(g === 3 ? 999 : 9999, Math.floor(MAX[g] / 9)));
+const ora = (min) => `ora ${Math.floor(min / 60)}${min % 60 ? ` și ${min % 60}${de(min % 60)} minute` : ' fix'}`;
+
+// fiecare abilitate: (meseria, r, clasa) → sarcina
+const ABILITATI = [
+  // 🥉 treapta 2: socoteli în doi pași
+  [
+    (m, r, g) => {
+      const x = lucru(m, r);
+      const M = MAX[g];
+      const a = nr(r, 2, Math.max(2, Math.floor(M * 0.5)));
+      const b = nr(r, 2, Math.max(2, Math.floor((M - a) * 0.8)));
+      const c = nr(r, 2, a + b - 1);
+      const rez = a + b - c;
+      return sarcina(r, { scena: x.e, text: `Ai ${x.n(a)}. ${mare(x.plus)} încă ${b}, apoi ${x.minus} ${c}. ${x.cati} ${x.pl} ai acum?`, corect: rez, gresite: aproape(r, rez) });
+    },
+    (m, r, g) => {
+      const x = lucru(m, r);
+      const M = MAX[g];
+      const a = nr(r, 1, Math.max(1, Math.floor(M * 0.6)));
+      const b = nr(r, 1, Math.max(1, M - a));
+      return sarcina(r, { scena: x.e, text: `Ai ${x.n(a)}. ${x.cati} ${x.pl} îți mai trebuie ca să ai ${a + b}?`, corect: b, gresite: aproape(r, b) });
+    },
+  ],
+  // 🥈 treapta 3: ochi de expert (compari, ordonezi și știi lucrurile meseriei)
+  [
+    (m, r, g) => {
+      const x = lucru(m, r);
+      const v = trei(r, g);
+      if (g >= 1 && r() < 0.4) {
+        const sus = [...v].sort((p, q) => p - q);
+        const variante = [sus, [sus[1], sus[0], sus[2]], [sus[2], sus[1], sus[0]], [sus[0], sus[2], sus[1]]].map((s) => s.join(', '));
+        return sarcina(r, { scena: x.e, text: `Trei colegi au numărat ${x.pl}: ${v.join(', ')}. Cum scrii numerele în ordine, de la cel mai mic la cel mai mare?`, corect: variante[0], gresite: amesteca(variante.slice(1), r).slice(0, 2) });
+      }
+      const multe = r() < 0.5;
+      const k = v.indexOf(multe ? Math.max(...v) : Math.min(...v));
+      return sarcina(r, { scena: x.e, text: `Luni ai avut ${x.n(v[0])}, marți ${v[1]}, iar miercuri ${v[2]}. În ce zi ai avut ${x.cele} mai ${multe ? x.multi : x.putini}?`, corect: mare(ZILE[k]), gresite: [0, 1, 2].filter((i) => i !== k).map((i) => mare(ZILE[i])) });
+    },
+    (m, r, g) => {
+      const lista = EXPERT[m.id].filter((e) => typeof e[0] !== 'number' || e[0] <= g).map((e) => (typeof e[0] === 'number' ? e.slice(1) : e));
+      return sarcina(r, { scena: m.icon, ...cunoaste(r, lista) });
+    },
+  ],
+  // 🥇 treapta 4: grupe și împărțeli
+  [
+    (m, r, g) => {
+      const x = lucru(m, r);
+      let n;
+      let k;
+      if (g === 0) [n, k] = alege([[2, 2], [3, 2], [4, 2], [5, 2], [2, 3], [3, 3], [2, 4], [2, 5]], r);
+      else if (g === 1) [n, k] = [nr(r, 2, 5), alege([2, 3, 4, 5, 10], r)];
+      else if (g === 2) [n, k] = [nr(r, 2, 10), nr(r, 2, 10)];
+      else [n, k] = [nr(r, 2, 9), nr(r, 11, factorMare(g))];
+      return sarcina(r, { scena: x.e, text: `În fiecare zi ${x.plus} ${x.n(k)}. ${x.cati} ${x.pl} ${x.plus} în ${n}${de(n)} zile?`, corect: n * k, gresite: aproape(r, n * k) });
+    },
+    (m, r, g) => {
+      const x = lucru(m, r);
+      if (g <= 1) {
+        // „cu atât mai mult / mai puțin” (fără împărțire la clasele mici)
+        const M = MAX[g];
+        const d = nr(r, 1, g === 0 ? 3 : 20);
+        const a = nr(r, d + 1, Math.max(d + 1, M - d));
+        const maiMult = r() < 0.5;
+        const rez = maiMult ? a + d : a - d;
+        return sarcina(r, { scena: x.e, text: `Ai ${x.n(a)}. Colegul tău are cu ${d} mai ${maiMult ? x.multi : x.putini}. ${x.cati} ${x.pl} are colegul?`, corect: rez, gresite: aproape(r, rez) });
+      }
+      const n = nr(r, 2, g === 2 ? 10 : 9);
+      const k = g === 2 ? nr(r, 2, 10) : nr(r, 11, factorMare(g));
+      return sarcina(r, { scena: x.e, text: `${mare(x.minus)} ${x.n(n * k)} în ${n}${de(n)} zile, la fel de ${x.multi} în fiecare zi. ${x.cati} ${x.pl} ${x.minus} pe zi?`, corect: k, gresite: aproape(r, k) });
+    },
+  ],
+  // 💎 treapta 5: detectivul meseriei (verifici socoteala unui coleg, timpul turei)
+  [
+    (m, r, g) => {
+      const x = lucru(m, r);
+      const M = MAX[g];
+      const op = alege(g >= 2 ? ['+', '−', '×'] : g >= 1 ? ['+', '−'] : ['+'], r);
+      let a;
+      let b;
+      let rez;
+      if (op === '+') {
+        a = nr(r, 1, Math.max(1, Math.floor(M * 0.6)));
+        b = nr(r, 1, Math.max(1, M - a));
+        rez = a + b;
+      } else if (op === '−') {
+        a = nr(r, 3, M);
+        b = nr(r, 1, a - 1);
+        rez = a - b;
+      } else {
+        a = nr(r, 2, g === 2 ? 10 : 9);
+        b = g === 2 ? nr(r, 2, 10) : nr(r, 11, factorMare(g));
+        rez = a * b;
+      }
+      const bine = r() < 0.4;
+      // rezultate greșite apropiate, tot în plafonul clasei (la pregătitoare, nici 11)
+      const alte = aproape(r, rez, 4).filter((y) => y <= Math.max(M, rez)).slice(0, 2);
+      for (let y = rez - 1; alte.length < 2; y--) if (y >= 0 && !alte.includes(y)) alte.push(y);
+      const scris = bine ? rez : alte[0];
+      return sarcina(r, {
+        scena: `${x.e}🔍`,
+        text: `Un coleg a socotit ${x.cati.toLowerCase()} ${x.pl} sunt: ${a} ${op} ${b} = ${scris}. Are dreptate?`,
+        corect: bine ? 'Da, are dreptate' : `Nu, sunt ${rez}`,
+        gresite: bine ? alte.map((y) => `Nu, sunt ${y}`) : ['Da, are dreptate', `Nu, sunt ${alte[1]}`],
+      });
+    },
+    (m, r, g) => {
+      if (g === 0) {
+        const i = nr(r, 1, 6);
+        return sarcina(r, { scena: '📅', text: `Azi lucrezi ${ZILE[i]}. Ce zi a fost ieri?`, corect: mare(ZILE[i - 1]), gresite: [mare(ZILE[(i + 1) % 7]), mare(ZILE[(i + 2) % 7])] });
+      }
+      if (g === 1) {
+        const s = nr(r, 7, 12);
+        const h = nr(r, 2, 5);
+        return sarcina(r, { scena: '🕗', text: `Tura ta începe la ora ${s} și ține ${h} ore. La ce oră se termină?`, corect: `La ora ${s + h}`, gresite: [`La ora ${s + h + 1}`, `La ora ${s + h - 1}`] });
+      }
+      if (g === 2) {
+        const s = nr(r, 7, 12);
+        const h = nr(r, 2, 5);
+        return sarcina(r, { scena: '🕗', text: `Tura ta începe la ora ${s} și jumătate și ține ${h} ore. La ce oră se termină?`, corect: `La ora ${s + h} și jumătate`, gresite: [`La ora ${s + h + 1} și jumătate`, `La ora ${s + h}`] });
+      }
+      if (g === 4 && r() < 0.4) {
+        const n = nr(r, 2, 9);
+        return sarcina(r, { scena: '📅', text: `O lucrare mare ține ${n} săptămâni. Câte zile sunt?`, corect: 7 * n, gresite: aproape(r, 7 * n) });
+      }
+      const s = 60 * nr(r, 7, 12) + alege([0, 10, 15, 20, 30, 40], r);
+      const d = alege([20, 25, 30, 35, 40, 45, 50], r);
+      return sarcina(r, { scena: '⏱️', text: `Începi o sarcină la ${ora(s)} și lucrezi ${d}${de(d)} minute. La ce oră termini?`, corect: `La ${ora(s + d)}`, gresite: [`La ${ora(s + d + 10)}`, `La ${ora(s + d + 60)}`] });
+    },
+  ],
+];
+
+/** Grupurile de sarcini până la treapta nivelului: [sarcinile meseriei, abilitatea treptei 2, …]. */
+function grupuri(m, nivel) {
+  const t = treaptaDe(nivel);
+  return [SARCINI[m.id], ...ABILITATI.slice(0, t - 1).map((lista) => lista.map((f) => (r, g) => f(m, r, g)))];
+}
 
 // ---------------------------------------------------------------- tura de lucru
 const ture = new Map(); // id → { student, meserie, sarcini, raspunsuri, creat }
@@ -813,7 +1513,7 @@ function progres(studentId) {
   const m = new Map(all('SELECT meserie, stele, ture FROM meserii WHERE student_id = ?', studentId).map((x) => [x.meserie, x]));
   return m;
 }
-/** Stelele de la fiecare nivel al unei meserii: [stele nivel 1, …, stele nivel 10]. */
+/** Stelele de la fiecare nivel al unei meserii: [stele nivel 1, …, stele nivel 50]. */
 function nivele(studentId, meserie) {
   const st = Array(NR_NIVELE).fill(0);
   for (const x of all('SELECT nivel, stele FROM meserii_nivele WHERE student_id = ? AND meserie = ?', studentId, meserie)) if (x.nivel >= 1 && x.nivel <= NR_NIVELE) st[x.nivel - 1] = x.stele;
@@ -841,23 +1541,38 @@ function pentruCopil(s) {
       const st = toate.get(m.id) || Array(NR_NIVELE).fill(0);
       return { id: m.id, icon: m.icon, nume: m.nume, loc: m.loc, fundal: m.fundal, uniforma: m.uniforma, stele: p.get(m.id)?.stele || 0, ture: p.get(m.id)?.ture || 0, niveluri: st, ...stadiu(st) };
     }),
-    nivele: NIVELE.map((n, k) => ({ nivel: k + 1, sarcini: n.sarcini, sec: fara ? 0 : n.sec, titlu: TITLURI[k] })),
+    nivele: NIVELE.map((n, k) => ({ nivel: k + 1, sarcini: n.sarcini, sec: fara ? 0 : n.sec, titlu: TITLURI[k], treapta: n.treapta, mare: n.mare })),
+    trepte: TREPTE.map((t, k) => ({ nr: k + 1, icon: t.icon, nume: t.nume, abilitate: t.abilitate, de_la: 10 * k + 1, pana_la: 10 * k + 10 })),
+    insigne_la: [...INSIGNE_NIVEL.keys()],
     fara_timp: fara,
-    banuti: { pe_tura: BANUTI.pe_tura, ramase_azi: Math.max(0, BANUTI.ture_pe_zi - azi), nivel: BANI_NIVEL, nivel_10: BANI_NIVEL_10 },
+    banuti: { pe_tura: BANUTI.pe_tura, ramase_azi: Math.max(0, BANUTI.ture_pe_zi - azi), nivel: BANI_NIVEL, nivel_10: BANI_NIVEL_10, treapta: BANI_TREAPTA },
     pe_tura: PE_TURA,
   };
 }
 
-/** Sarcinile unei ture: din cele 5 tipuri ale meseriei, pe rând, fără aceeași întrebare de două ori. */
+/** Ce grup dă fiecare sarcină a turei: treapta 1 doar meseria de bază; apoi jumătate din abilitatea nouă și restul
+ *  din cele de dinainte, pe rând; la tura mare (nivelul 20, 30, 40, 50), din toate grupurile, pe rând. */
+function plan(nivel, nrGrupuri, r) {
+  const { sarcini: n, mare } = NIVELE[nivel - 1];
+  if (nrGrupuri === 1) return Array(n).fill(0);
+  if (mare) return amesteca(Array.from({ length: n }, (_, i) => i % nrGrupuri), r);
+  const noi = Math.ceil(n / 2);
+  return amesteca([...Array(noi).fill(nrGrupuri - 1), ...Array.from({ length: n - noi }, (_, i) => i % (nrGrupuri - 1))], r);
+}
+
+/** Sarcinile unei ture: din tipurile fiecărui grup, pe rând, fără aceeași întrebare de două ori. */
 function genereaza(m, g, nivel, r) {
   const n = NIVELE[nivel - 1].sarcini;
+  const gr = grupuri(m, nivel);
+  const ordine = plan(nivel, gr.length, r);
   return cuNivel(nivel, () => {
     const out = [];
     const vazute = new Set();
-    let tipuri = [];
+    const tipuri = gr.map(() => []);
     for (let k = 0; out.length < n && k < n * 12; k++) {
-      if (!tipuri.length) tipuri = amesteca(SARCINI[m.id], r);
-      const x = tipuri.pop()(r, g);
+      const q = ordine[out.length];
+      if (!tipuri[q].length) tipuri[q] = amesteca(gr[q], r);
+      const x = tipuri[q].pop()(r, g);
       const cheie = `${x.scena}|${x.text}`;
       if (vazute.has(cheie) && k < n * 10) continue;
       vazute.add(cheie);
@@ -881,10 +1596,14 @@ function start(s, meserieId, nivelCerut) {
   const sarcini = genereaza(m, g, nivel, r);
   const id = crypto.randomBytes(9).toString('base64url');
   ture.set(id, { student: s.id, meserie: m.id, nivel, sarcini, raspunsuri: [], creat: Date.now() });
+  const t = treaptaDe(nivel);
   return {
     tura: id,
     nivel,
     titlu: TITLURI[nivel - 1],
+    treapta: { nr: t, icon: TREPTE[t - 1].icon, nume: TREPTE[t - 1].nume, abilitate: TREPTE[t - 1].abilitate },
+    mare: NIVELE[nivel - 1].mare, // 🏆 tura mare: din toate abilitățile
+    abilitate_noua: t >= 2 && nivel % 10 === 1 ? TREPTE[t - 1].abilitate : null,
     // fără cronometru: nicio limită pe sarcină (serverul nu verifică timpul, deci răspunsul vine fără penalizare)
     sec: faraTimp(s) ? 0 : NIVELE[nivel - 1].sec,
     meserie: { id: m.id, icon: m.icon, nume: m.nume, loc: m.loc, fundal: m.fundal, uniforma: m.uniforma },
@@ -939,15 +1658,17 @@ function raspunde(s, turaId, i, ales) {
       run('INSERT INTO meserii_zi (student_id, zi, n) VALUES (?, ?, 1) ON CONFLICT (student_id, zi) DO UPDATE SET n = n + 1', s.id, zi);
     }
   }
-  // nivelul trecut prima dată: bonus (o singură dată pe nivel), iar la 5 și la 10, insigne
+  // nivelul trecut prima dată: bonus (o singură dată pe nivel, mai mare la sfârșitul unei trepte), iar la 5, 10, 20,
+  // 30, 40 și 50, insigne (codurile vechi, „-n5” și „-n10”, au rămas aceleași)
   const trecutAcum = st >= 2 && steleNivelInainte < 2;
   let baniNivel = 0;
   const insigne = [];
   if (trecutAcum) {
-    baniNivel = BANI_NIVEL + (t.nivel === NR_NIVELE ? BANI_NIVEL_10 : 0);
-    if (t.nivel === 5) insigne.push(insigna(s.id, `meserie-${m.id}-n5`, `⭐ ${m.nume}: nivelul 5 – ${TITLURI[4]}`));
-    if (t.nivel === NR_NIVELE) insigne.push(insigna(s.id, `meserie-${m.id}-n10`, `🏆 ${m.nume}: nivelul 10 – ${TITLURI[9]}`));
+    baniNivel = BANI_NIVEL + (t.nivel % 10 === 0 ? BANI_TREAPTA : 0);
+    const semn = INSIGNE_NIVEL.get(t.nivel);
+    if (semn) insigne.push(insigna(s.id, `meserie-${m.id}-n${t.nivel}`, `${semn} ${m.nume}: nivelul ${t.nivel} – ${TITLURI[t.nivel - 1]}`));
   }
+  const tr = treaptaDe(t.nivel);
   if (bani + baniNivel) run('UPDATE students SET coins = coins + ? WHERE id = ?', bani + baniNivel, s.id);
   // uniforma și insigna: prima tură perfectă
   let uniforma = null;
@@ -962,9 +1683,12 @@ function raspunde(s, turaId, i, ales) {
       corecte, din, stele: st, bani, uniforma, coins: one('SELECT coins FROM students WHERE id = ?', s.id).coins,
       nivel: t.nivel, trecut: st >= 2, bani_nivel: baniNivel, insigne: insigne.filter(Boolean),
       deblocat: dupa.deschis > nivelInainte.deschis ? dupa.deschis : null, ultimul: t.nivel === NR_NIVELE,
+      // ultimul nivel al unei trepte, trecut acum: treapta terminată și ce urmează
+      treapta_gata: trecutAcum && t.nivel % 10 === 0 ? { nr: tr, icon: TREPTE[tr - 1].icon, nume: TREPTE[tr - 1].nume } : null,
+      treapta_noua: trecutAcum && t.nivel % 10 === 0 && TREPTE[tr] ? { nr: tr + 1, icon: TREPTE[tr].icon, nume: TREPTE[tr].nume, abilitate: TREPTE[tr].abilitate } : null,
       terminate: dupa.terminate, titlu: dupa.titlu, deschis: dupa.deschis,
     },
   };
 }
 
-module.exports = { MESERII, SARCINI, PE_TURA, BANUTI, NIVELE, NR_NIVELE, TITLURI, BANI_NIVEL, BANI_NIVEL_10, PLAFON, cuNivel, pentruCopil, start, raspunde, stele, __corect: (tura, i) => ture.get(tura)?.sarcini[i]?.corect };
+module.exports = { MESERII, SARCINI, ABILITATI, LEXIC, EXPERT, TREPTE, PE_TURA, BANUTI, NIVELE, NR_NIVELE, TITLURI, BANI_NIVEL, BANI_NIVEL_10, BANI_TREAPTA, INSIGNE_NIVEL, PLAFON, PROGRAMA, cuNivel, treaptaDe, genereaza, pentruCopil, start, raspunde, stele, __corect: (tura, i) => ture.get(tura)?.sarcini[i]?.corect };

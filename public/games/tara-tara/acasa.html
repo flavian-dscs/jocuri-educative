@@ -208,7 +208,7 @@
       const cron = el('i');
       const parte = el('div', { class: 'parte' });
       const cls = [`jumatate ${s}`, j.bot ? 'la-kooli' : j.departe ? 'la-distanta' : '', duo ? (mica ? 'mica' : 'mare') : ''].join(' ').trim();
-      const sec = el('section', { class: cls }, el('div', { class: 'eticheta' }, el('span', { class: 'nume' }, j.bot ? `🤖 ${j.nume}` : j.nume), el('span', { class: 'cercuri' }, cercuri)), el('div', { class: 'cronometru' }, cron), parte);
+      const sec = el('section', { class: cls }, el('div', { class: 'eticheta' }, el('span', { class: 'nume' }, Joc.numeCuPoza(j)), el('span', { class: 'cercuri' }, cercuri)), el('div', { class: 'cronometru' }, cron), parte);
       H[s] = { sec, cercuri, cron, parte };
       soldati[s] = el('span', { class: 'soldati' });
     }
@@ -299,13 +299,13 @@
           peCine(p, c);
         },
       });
-      if (jp.bot) H[p].parte.append(el('div', { class: 'asculta' }, '🤖 Kooli strigă…'));
+      if (jp.bot) H[p].parte.append(el('div', { class: 'asculta' }, Joc.kooli(), ' Kooli strigă…'));
     }
     function peCine(p, c) {
       const jc = ctx.jucator(c);
       const btn = el('button', { class: 'strigat-btn', disabled: true }, 'Pe cine?');
       H[c].parte.replaceChildren(btn);
-      if (jc.bot) H[c].parte.append(el('div', { class: 'asculta' }, '🤖 Kooli răspunde…'));
+      if (jc.bot) H[c].parte.append(el('div', { class: 'asculta' }, Joc.kooli(), ' Kooli răspunde…'));
       ctx.mutare(c, {
         local(gata) {
           btn.disabled = false;

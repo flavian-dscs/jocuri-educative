@@ -1,0 +1,1534 @@
+{
+ "id": "4-minihandbal-pasarea-zvarlita",
+ "titlu": "Ținerea mingii cu o mână și pasa zvârlită",
+ "clasa": 4,
+ "materie": "minihandbal",
+ "usor": [
+  [
+   "Cu câte mâini ținem mingea la pasa zvârlită?",
+   "cu o mână",
+   [
+    "cu ambele mâini lipite",
+    "cu picioarele",
+    "cu capul"
+   ],
+   "Pasa zvârlită se face cu o mână."
+  ],
+  [
+   "Cum stau degetele pe minge când o ținem cu o mână?",
+   "răsfirate",
+   [
+    "strânse pumn, foarte tare",
+    "încrucișate",
+    "doar două, unite"
+   ],
+   "Degetele răsfirate cuprind mingea."
+  ],
+  [
+   "De ce mingea de minihandbal e mai mică?",
+   "ca s-o putem ține într-o mână",
+   [
+    "ca să se piardă mai ușor prin sală",
+    "ca să nu zboare",
+    "ca să fie mai grea"
+   ],
+   "E potrivită pentru mâna copiilor."
+  ],
+  [
+   "Ce două feluri de pasă zvârlită învățăm?",
+   "de deasupra umărului și de la șold",
+   [
+    "de la piept și de la genunchi, cu ambele mâini",
+    "cu piciorul și cu capul",
+    "doar rostogolită"
+   ],
+   "Două feluri de pasă zvârlită."
+  ],
+  [
+   "Pasezi zvârlit cu mâna dreaptă. Ce picior stă în față?",
+   "stângul",
+   [
+    "dreptul",
+    "amândouă, lipite",
+    "niciunul"
+   ],
+   "Piciorul opus mâinii."
+  ],
+  [
+   "Pasezi zvârlit cu mâna stângă. Ce picior stă în față?",
+   "dreptul",
+   [
+    "stângul",
+    "amândouă, lipite",
+    "niciunul"
+   ],
+   "Piciorul opus mâinii."
+  ],
+  [
+   "Unde ducem mingea la începutul pasei de deasupra umărului?",
+   "înapoi, deasupra umărului",
+   [
+    "în față, la piept, cu ambele mâini",
+    "jos, la genunchi",
+    "după cap, la spate"
+   ],
+   "Brațul pleacă din spate."
+  ],
+  [
+   "Unde stă cotul la pasa de deasupra umărului?",
+   "la înălțimea umărului",
+   [
+    "lipit de burtă",
+    "sub genunchi",
+    "pe șold"
+   ],
+   "Cotul sus."
+  ],
+  [
+   "Cum vine brațul înainte la pasa zvârlită?",
+   "ca un bici",
+   [
+    "ca un băț țeapăn",
+    "încet, ca un melc",
+    "deloc"
+   ],
+   "Cot, antebraț, încheietură."
+  ],
+  [
+   "Ce parte a mâinii împinge mingea la final?",
+   "degetele",
+   [
+    "cotul",
+    "umărul",
+    "palma lipită de minge"
+   ],
+   "Degetele îndreaptă mingea."
+  ],
+  [
+   "Încotro rămâne mâna după pasă?",
+   "spre coleg",
+   [
+    "spre tavan, sus",
+    "spre podea",
+    "spre spate"
+   ],
+   "Mâna arată ținta."
+  ],
+  [
+   "Unde trimitem pasa unui coleg care stă pe loc?",
+   "la pieptul lui",
+   [
+    "la picioarele lui",
+    "peste capul lui",
+    "departe de el"
+   ],
+   "Pieptul e ușor de prins."
+  ],
+  [
+   "Unde trimitem pasa unui coleg care aleargă?",
+   "puțin în fața lui",
+   [
+    "în spatele lui",
+    "la picioarele lui",
+    "peste capul lui"
+   ],
+   "Prinde din mers."
+  ],
+  [
+   "Ce facem înainte să pasăm?",
+   "ne uităm la coleg",
+   [
+    "închidem ochii",
+    "ne uităm la tavan",
+    "ne uităm la pantofi"
+   ],
+   "Privim ținta."
+  ],
+  [
+   "Cât de tare pasăm unui coleg apropiat?",
+   "cât să o poată prinde ușor",
+   [
+    "cu toată forța, ca la poartă",
+    "foarte încet, să cadă",
+    "deloc"
+   ],
+   "Pasa e pentru coleg."
+  ],
+  [
+   "Când folosim pasa de la șold?",
+   "când apărătorul ține brațele sus",
+   [
+    "când nu e niciun apărător aproape de noi",
+    "doar la începutul meciului",
+    "niciodată"
+   ],
+   "Mingea trece pe sub brațe."
+  ],
+  [
+   "Pe unde trece pasa zvârlită de la șold?",
+   "pe sub brațele apărătorului",
+   [
+    "peste tavanul sălii",
+    "prin poartă",
+    "pe lângă tribună"
+   ],
+   "Pe sub brațele ridicate."
+  ],
+  [
+   "Ce face colegul care vrea să primească pasa?",
+   "arată palmele",
+   [
+    "se întoarce cu spatele",
+    "se ascunde după apărător",
+    "închide ochii"
+   ],
+   "Palmele sunt ținta."
+  ],
+  [
+   "Ce strigă colegul care vrea mingea?",
+   "numele celui cu mingea",
+   [
+    "numele arbitrului",
+    "„gol!”",
+    "nimic, niciodată"
+   ],
+   "Strigăm ca să fim văzuți."
+  ],
+  [
+   "Cum prinde colegul mingea?",
+   "o trage ușor spre piept",
+   [
+    "o lovește înapoi cu pumnul",
+    "o lasă să cadă",
+    "o prinde cu un deget"
+   ],
+   "Amortizează mingea."
+  ],
+  [
+   "Pasa zvârlită pleacă repede și ajunge departe.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "E o pasă rapidă."
+  ],
+  [
+   "Mingea de handbal o ținem lipită de toată palma.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "O ținem pe degete și pe partea de sus a palmei."
+  ],
+  [
+   "Ce exersăm cu mingea ținută într-o mână?",
+   "o ducem sus, lateral, jos, înapoi",
+   [
+    "o aruncăm doar în tavan, cât mai sus",
+    "o ținem nemișcată",
+    "o lovim cu piciorul"
+   ],
+   "Ducerea mingii în diferite planuri."
+  ],
+  [
+   "Ce înseamnă „a duce mingea în diferite planuri”?",
+   "o mutăm sus, jos, lateral, înapoi",
+   [
+    "o ducem acasă",
+    "o mutăm pe altă bancă",
+    "o desenăm"
+   ],
+   "Mâna învață să o stăpânească."
+  ],
+  [
+   "De ce exersăm ducerea mingii în diferite planuri?",
+   "ca mâna să stăpânească mingea",
+   [
+    "ca să obosim brațul",
+    "ca să pierdem mingea",
+    "ca să ne plictisim"
+   ],
+   "Controlul mingii."
+  ],
+  [
+   "Unde e apărătorul când folosim pasa de jos, aproape de genunchi?",
+   "foarte aproape",
+   [
+    "foarte departe, la poartă",
+    "pe bancă",
+    "în vestiar"
+   ],
+   "Pasa jos trece pe lângă el."
+  ],
+  [
+   "Pasa zvârlită de deasupra umărului se face cu ambele mâini.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Se face cu o mână."
+  ],
+  [
+   "Cum se apleacă trunchiul la pasa de la șold?",
+   "puțin într-o parte",
+   [
+    "mult pe spate",
+    "deloc, stă rigid",
+    "în față, până jos"
+   ],
+   "Spre brațul care pasează."
+  ],
+  [
+   "De ce piciorul opus stă în față la pasa zvârlită?",
+   "ca să ne țină în echilibru",
+   [
+    "ca să lovim mingea cu el",
+    "ca să ne odihnim",
+    "nu contează"
+   ],
+   "Echilibrul ajută pasa."
+  ],
+  [
+   "Ce facem dacă scăpăm mingea la exercițiu?",
+   "o ridicăm și continuăm",
+   [
+    "ne supărăm și plecăm",
+    "o lovim cu piciorul",
+    "plângem"
+   ],
+   "Greșelile ne învață."
+  ],
+  [
+   "Ce e o pasă bună?",
+   "una pe care colegul o prinde ușor",
+   [
+    "una cât mai tare, trimisă spre capul lui",
+    "una cât mai înaltă",
+    "una spre adversar"
+   ],
+   "Pasa e un ajutor."
+  ],
+  [
+   "Pasăm mingea spre capul colegului.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Pasăm la piept sau în fața lui."
+  ],
+  [
+   "Ce formă are mâna când primim mingea?",
+   "palmele deschise, degetele răsfirate",
+   [
+    "pumnii strânși, ca la box",
+    "mâinile la spate",
+    "o palmă închisă"
+   ],
+   "Palmele ca o pâlnie."
+  ],
+  [
+   "Cine primește o pasă bună?",
+   "un coleg liber",
+   [
+    "un adversar",
+    "arbitrul",
+    "portarul advers"
+   ],
+   "Pasăm colegului liber."
+  ],
+  [
+   "Pasăm unui coleg care e acoperit de un apărător.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Căutăm colegul liber."
+  ],
+  [
+   "Ce face încheietura la sfârșitul pasei?",
+   "se îndoaie și trimite mingea",
+   [
+    "stă rigidă și nemișcată, ca un băț",
+    "se răsucește înapoi",
+    "doarme"
+   ],
+   "Ultima împingere vine din încheietură."
+  ],
+  [
+   "Cu ce parte a corpului începe mișcarea de bici a brațului?",
+   "cu cotul",
+   [
+    "cu degetul mic",
+    "cu genunchiul",
+    "cu bărbia"
+   ],
+   "Cot, antebraț, încheietură, degete."
+  ],
+  [
+   "Ce face brațul care nu pasează?",
+   "ajută echilibrul",
+   [
+    "ține mingea și el",
+    "stă în buzunar",
+    "se agață de coleg"
+   ],
+   "Brațul liber echilibrează."
+  ],
+  [
+   "Ce înseamnă „zvârlită”?",
+   "aruncată repede, cu o mână",
+   [
+    "rostogolită pe jos, încet",
+    "ținută în brațe",
+    "lovită cu piciorul"
+   ],
+   "Zvârlim mingea."
+  ],
+  [
+   "Pasa zvârlită o învățăm în clasa a IV-a.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "E un element nou."
+  ],
+  [
+   "Ce pasă am învățat mai ales în clasa a III-a?",
+   "cu două mâini",
+   [
+    "zvârlită din săritură",
+    "cu piciorul",
+    "cu capul"
+   ],
+   "Acum trecem la o mână."
+  ],
+  [
+   "Unde privim când pasăm?",
+   "la coleg",
+   [
+    "la minge, tot timpul",
+    "la tavan",
+    "la tribună"
+   ],
+   "Privirea arată ținta."
+  ],
+  [
+   "Ce faci după ce ai dat pasa?",
+   "mă mișc într-un loc liber",
+   [
+    "stau pe loc și mă uit",
+    "mă așez pe jos",
+    "ies din teren"
+   ],
+   "Pasez și mă mișc."
+  ],
+  [
+   "Ce minge folosim la minihandbal?",
+   "una mică și ușoară",
+   [
+    "una mare și grea de baschet",
+    "una de fotbal",
+    "una medicinală"
+   ],
+   "Mingea potrivită pentru copii."
+  ],
+  [
+   "Pasa de deasupra umărului e bună pe distanțe lungi.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Zboară departe."
+  ],
+  [
+   "Ce faci dacă colegul nu se uită la tine?",
+   "nu pasez încă",
+   [
+    "pasez oricum, cât de tare",
+    "îl lovesc cu mingea",
+    "strig la el"
+   ],
+   "Pasa se dă colegului atent."
+  ],
+  [
+   "Mingea ținută cu o mână stă pe...",
+   "degete și partea de sus a palmei",
+   [
+    "doar pe unghii",
+    "doar pe încheietură",
+    "doar pe cot"
+   ],
+   "Nu lipită de toată palma."
+  ],
+  [
+   "Pasa trebuie să fie...",
+   "precisă și potrivită ca forță",
+   [
+    "cât mai tare și înaltă, oricum",
+    "cât mai lentă",
+    "spre adversar"
+   ],
+   "Precizia contează."
+  ],
+  [
+   "Cum se numește pasa care pleacă din dreptul șoldului?",
+   "pasă zvârlită de la șold",
+   [
+    "pasă de la piept, cu două mâini",
+    "lovitură cu piciorul",
+    "pasă cu capul"
+   ],
+   "O pasă zvârlită, mai jos."
+  ],
+  [
+   "Pasăm doar când stăm pe loc.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Pasăm și din mișcare."
+  ],
+  [
+   "Ce facem ca să nu ne fure apărătorul pasa?",
+   "pasăm repede, la colegul liber",
+   [
+    "ținem mingea mult, ca să vadă toată lumea",
+    "pasăm spre el",
+    "aruncăm în sus"
+   ],
+   "Pasa rapidă e sigură."
+  ]
+ ],
+ "normal": [
+  [
+   "De ce apucăm mingea de deasupra, cu degetele răsfirate?",
+   "ca să nu o scăpăm",
+   [
+    "ca să o lovim mai tare cu pumnul",
+    "pentru că așa cere arbitrul",
+    "nu contează cum o apucăm"
+   ],
+   "Apucarea sigură."
+  ],
+  [
+   "De ce mingea nu trebuie lipită de toată palma?",
+   "degetele o controlează mai bine",
+   [
+    "pentru că palma se murdărește de la minge",
+    "ca să alunece",
+    "ca să cadă"
+   ],
+   "Degetele dau direcția."
+  ],
+  [
+   "Ce exercițiu ne ajută să ținem mingea cu o mână?",
+   "mutarea mingii în jurul corpului",
+   [
+    "aruncări cu ambele mâini în tavan, cât mai sus",
+    "stat cu mingea pe cap",
+    "nimic"
+   ],
+   "Mâna se obișnuiește cu mingea."
+  ],
+  [
+   "Care e ordinea mișcării la pasa de deasupra umărului?",
+   "cot, antebraț, încheietură, degete",
+   [
+    "degetele, apoi umărul, apoi genunchiul și cotul",
+    "încheietura, apoi stop",
+    "nu are o ordine"
+   ],
+   "Ca un bici."
+  ],
+  [
+   "De ce comparăm brațul cu un bici?",
+   "viteza crește spre vârful lui",
+   [
+    "pentru că facem zgomot cu el",
+    "pentru că e lung",
+    "pentru că lovim colegii"
+   ],
+   "Viteza crește spre vârf."
+  ],
+  [
+   "Ce greșeală facem dacă ținem cotul jos la pasa de deasupra umărului?",
+   "mingea zboară jos",
+   [
+    "pasa devine mult mai precisă și mai rapidă",
+    "nu e nicio greșeală",
+    "mingea zboară mai sus"
+   ],
+   "Cotul sus."
+  ],
+  [
+   "Ce greșeală facem dacă punem în față piciorul de aceeași parte cu mâna?",
+   "ne dezechilibrăm",
+   [
+    "pasa devine mult mai puternică și mai rapidă",
+    "nu e nicio greșeală",
+    "sărim mai sus"
+   ],
+   "Piciorul opus în față."
+  ],
+  [
+   "De ce rămâne mâna îndreptată spre coleg după pasă?",
+   "arată direcția și ajută precizia",
+   [
+    "ca să-l salutăm pe coleg",
+    "ca să cerem mingea înapoi imediat",
+    "nu rămâne"
+   ],
+   "Mișcarea continuă spre țintă."
+  ],
+  [
+   "Ce face încheietura la pasa de deasupra umărului?",
+   "dă ultima împingere și direcția",
+   [
+    "stă blocată, fără nicio mișcare",
+    "se rotește înapoi",
+    "nu contează"
+   ],
+   "Încheietura finalizează pasa."
+  ],
+  [
+   "Când e mai bună pasa de la șold decât cea de deasupra umărului?",
+   "când apărătorul are brațele sus",
+   [
+    "când nu e niciun apărător pe teren, aproape",
+    "când pasăm foarte departe",
+    "niciodată"
+   ],
+   "Trecem pe sub brațe."
+  ],
+  [
+   "Cum se mișcă brațul la pasa de la șold?",
+   "ca un bici, dar mai jos",
+   [
+    "se ridică drept în sus, deasupra capului",
+    "stă nemișcat",
+    "se duce la spate"
+   ],
+   "Același bici, dar jos."
+  ],
+  [
+   "De ce se apleacă trunchiul lateral la pasa de la șold?",
+   "brațul coboară mai ușor spre șold",
+   [
+    "ca să cădem pe o parte, mai aproape de podea",
+    "ca să ne odihnim",
+    "nu se apleacă"
+   ],
+   "Aplecarea face loc brațului."
+  ],
+  [
+   "Ce avantaj are pasa zvârlită față de pasa cu două mâini?",
+   "e mai rapidă și ajunge mai departe",
+   [
+    "e mai lentă și mai scurtă",
+    "nu are niciun avantaj",
+    "se face doar pe loc"
+   ],
+   "Zvârlita e rapidă."
+  ],
+  [
+   "Ce dezavantaj are pasa zvârlită dacă nu e exersată?",
+   "poate fi imprecisă",
+   [
+    "e mereu perfectă, fără niciun risc",
+    "e prea ușoară",
+    "nu are dezavantaje"
+   ],
+   "Precizia vine cu exercițiu."
+  ],
+  [
+   "Unde trimitem pasa colegului care aleargă pe contraatac?",
+   "în fața lui",
+   [
+    "în spatele lui, ca să se întoarcă",
+    "la picioarele lui",
+    "în tribună"
+   ],
+   "Prinde fără să încetinească."
+  ],
+  [
+   "De ce nu pasăm cu toată forța la un coleg apropiat?",
+   "i-ar fi greu să o prindă",
+   [
+    "pentru că mingea s-ar sparge",
+    "pentru că e interzis să pasăm",
+    "nu contează forța"
+   ],
+   "Forța potrivită."
+  ],
+  [
+   "Ce înseamnă o pasă precisă?",
+   "ajunge exact unde vrem",
+   [
+    "ajunge oriunde, la întâmplare",
+    "nu ajunge niciodată",
+    "ajunge la adversar"
+   ],
+   "Precizia e cheia."
+  ],
+  [
+   "De ce colegul care primește ne arată palmele?",
+   "ne dă o țintă clară",
+   [
+    "ca să ne arate că are mâinile curate",
+    "ca să ne salute",
+    "ca să nu primească"
+   ],
+   "Palmele sunt ținta."
+  ],
+  [
+   "De ce strigăm numele colegului cu mingea?",
+   "ca să știe că suntem liberi",
+   [
+    "ca să-l speriem înainte de pasă",
+    "ca să-l certăm",
+    "nu strigăm"
+   ],
+   "Comunicarea ajută pasa."
+  ],
+  [
+   "Cum amortizăm mingea la prindere?",
+   "ducem brațele ușor spre piept",
+   [
+    "împingem brațele spre minge, tare",
+    "lăsăm mâinile țepene",
+    "o lovim cu palma"
+   ],
+   "Amortizarea oprește mingea blând."
+  ],
+  [
+   "De ce ne uităm la coleg înainte de pasă, nu doar la minge?",
+   "să vedem dacă e liber și pregătit",
+   [
+    "ca să-l cunoaștem mai bine",
+    "pentru că mingea se vede singură",
+    "nu ne uităm"
+   ],
+   "Privirea ne ajută să alegem."
+  ],
+  [
+   "Ce faci dacă un apărător stă între tine și coleg?",
+   "aleg altă pasă sau alt coleg",
+   [
+    "pasez oricum prin el, foarte tare",
+    "îl împing",
+    "țin mingea mult"
+   ],
+   "Căutăm drumul liber."
+  ],
+  [
+   "Când folosim pasa de jos, aproape de genunchi?",
+   "când apărătorul e foarte aproape",
+   [
+    "când apărătorul e departe, la poartă",
+    "când pasăm peste teren",
+    "niciodată"
+   ],
+   "Mingea trece pe lângă el, jos."
+  ],
+  [
+   "Ce exercițiu e potrivit pentru pasa de deasupra umărului?",
+   "pase în doi, cu piciorul opus în față",
+   [
+    "aruncări în perete cu ochii închiși",
+    "pase cu piciorul",
+    "stat pe loc fără minge"
+   ],
+   "Exersăm în perechi."
+  ],
+  [
+   "Ce exercițiu e potrivit pentru pasa de la șold?",
+   "pase pe lângă un coleg cu brațele ridicate",
+   [
+    "pase peste un coleg culcat pe saltea, la doi metri",
+    "pase cu capul",
+    "pase în tavan"
+   ],
+   "Imităm apărătorul."
+  ],
+  [
+   "De ce exersăm pasa cu ambele mâini, pe rând?",
+   "ca să putem pasa de pe ambele părți",
+   [
+    "ca să obosim ambele brațe la fel",
+    "pentru că e obligatoriu în meci",
+    "nu exersăm"
+   ],
+   "Jucătorul complet folosește ambele."
+  ],
+  [
+   "Ce faci după ce pasezi?",
+   "mă mișc ca să primesc din nou",
+   [
+    "rămân pe loc și privesc mingea",
+    "mă așez",
+    "ies pe margine"
+   ],
+   "Pasez și mă demarc."
+  ],
+  [
+   "Ce greșeală e să pasezi privind doar mingea?",
+   "nu vezi unde e colegul",
+   [
+    "pasa iese mereu perfectă",
+    "nu e nicio greșeală",
+    "vezi mai bine jocul"
+   ],
+   "Privim colegul."
+  ],
+  [
+   "De ce o pasă la piept e ușor de prins?",
+   "e la înălțimea mâinilor",
+   [
+    "pentru că e cea mai rapidă dintre toate",
+    "pentru că e jos",
+    "nu e ușor de prins"
+   ],
+   "Mâinile sunt deja acolo."
+  ],
+  [
+   "Ce se întâmplă cu o pasă trimisă în spatele colegului care aleargă?",
+   "trebuie să se oprească sau o pierde",
+   [
+    "o prinde mai ușor decât orice altă pasă",
+    "nu se întâmplă nimic",
+    "dă gol"
+   ],
+   "Pasa în urmă îl încetinește."
+  ],
+  [
+   "Ce faci dacă mingea îți alunecă din mână la pasă?",
+   "îmi răsfir mai bine degetele",
+   [
+    "strâng mingea în pumn",
+    "o țin cu ambele brațe",
+    "renunț"
+   ],
+   "Apucarea corectă."
+  ],
+  [
+   "Ce poziție au picioarele înainte de pasa de deasupra umărului?",
+   "piciorul opus în față",
+   [
+    "picioarele lipite și drepte",
+    "pe vârfuri, sărind",
+    "încrucișate"
+   ],
+   "Poziția stabilă."
+  ],
+  [
+   "Cum ajută pasul înainte pasa?",
+   "adaugă forță și direcție",
+   [
+    "o face mai lentă și mai scurtă",
+    "nu are niciun rol",
+    "ne dezechilibrează"
+   ],
+   "Corpul se mișcă spre țintă."
+  ],
+  [
+   "Ce rol are umărul la pasa zvârlită?",
+   "lasă brațul să se ducă înapoi",
+   [
+    "nu are niciun rol, lucrează doar degetele",
+    "ține mingea",
+    "stă blocat"
+   ],
+   "Umărul se rotește."
+  ],
+  [
+   "Ce urmărim la un exercițiu de pase în doi?",
+   "precizia și prinderea sigură",
+   [
+    "cine aruncă mai tare în capul colegului",
+    "cine scapă mingea mai des",
+    "nimic"
+   ],
+   "Pase bune, prinderi bune."
+  ],
+  [
+   "De ce schimbăm distanța la exercițiile de pase?",
+   "învățăm să potrivim forța pasei",
+   [
+    "ca să obosim mai repede",
+    "ca să nu mai pasăm",
+    "nu o schimbăm"
+   ],
+   "Forța depinde de distanță."
+  ],
+  [
+   "Pasa zvârlită de deasupra umărului se poate face și din alergare.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "O facem și din mers."
+  ],
+  [
+   "Ce face jucătorul cu mingea în timp ce aleargă spre pasă?",
+   "o ține sigur",
+   [
+    "o aruncă în sus și o prinde din nou",
+    "o rostogolește cu piciorul",
+    "o lasă jos"
+   ],
+   "Respectăm regula pașilor."
+  ],
+  [
+   "Ce înseamnă să pasezi „la timp”?",
+   "când colegul e liber și pregătit",
+   [
+    "după ce l-a acoperit apărătorul pe colegul meu",
+    "când vrem noi, oricum",
+    "niciodată"
+   ],
+   "Momentul potrivit."
+  ],
+  [
+   "De ce nu pasăm peste capul colegului?",
+   "nu o poate prinde",
+   [
+    "pentru că e prea ușor de prins",
+    "pentru că e interzis",
+    "nu contează"
+   ],
+   "Pasa prea înaltă se pierde."
+  ],
+  [
+   "Cum îi pasăm unui coleg mai mic sau începător?",
+   "mai încet și mai precis",
+   [
+    "mai tare decât celorlalți",
+    "peste cap",
+    "nu îi pasăm"
+   ],
+   "Ne potrivim pasa."
+  ],
+  [
+   "Ce înseamnă că o pasă e „un cadou” pentru coleg?",
+   "e ușor de prins și îl ajută",
+   [
+    "e ambalată frumos",
+    "îl lovește",
+    "îl face să piardă mingea"
+   ],
+   "Îl ajutăm cu o pasă bună."
+  ],
+  [
+   "De ce e important să pasăm repede în atac?",
+   "apărătorii nu au timp să se mute",
+   [
+    "ca să scăpăm de minge cât mai repede, oriunde",
+    "ca să obosim",
+    "nu e important"
+   ],
+   "Mingea circulă mai repede decât jucătorii."
+  ],
+  [
+   "Ce face apărătorul ca să oprească pasa de deasupra umărului?",
+   "ridică brațele în fața ei",
+   [
+    "se culcă pe teren",
+    "se întoarce cu spatele",
+    "pleacă"
+   ],
+   "Brațele sus o blochează."
+  ],
+  [
+   "Ce poate face atacantul când vede brațele apărătorului sus?",
+   "pasează de la șold",
+   [
+    "pasează și mai sus, peste tavan",
+    "renunță",
+    "aruncă spre el"
+   ],
+   "Schimbă tipul pasei."
+  ],
+  [
+   "Ce greșeală face un jucător care se uită fix la colegul căruia îi va pasa?",
+   "apărătorul ghicește pasa",
+   [
+    "nu face nicio greșeală",
+    "pasa devine invizibilă",
+    "câștigă timp"
+   ],
+   "Privirea poate trăda pasa."
+  ],
+  [
+   "Ce lungime are o pasă de deasupra umărului pe contraatac?",
+   "poate fi foarte lungă",
+   [
+    "doar de câțiva centimetri",
+    "doar pe loc",
+    "nu se folosește pe contraatac"
+   ],
+   "Zboară departe."
+  ],
+  [
+   "De ce exersăm pasa și cu un apărător în față?",
+   "ca în meci",
+   [
+    "ca să ne fure mingea mereu",
+    "ca să ne certăm",
+    "nu exersăm cu apărător"
+   ],
+   "Exercițiu ca în joc."
+  ],
+  [
+   "Ce faci dacă pasa ta a ajuns la adversar?",
+   "mă întorc repede în apărare",
+   [
+    "mă opresc și mă supăr",
+    "dau vina pe coleg",
+    "plec din teren"
+   ],
+   "Ne repliem imediat."
+  ],
+  [
+   "Cum ajungi să faci pasa zvârlită fără să te gândești?",
+   "prin multe repetări corecte",
+   [
+    "o singură dată, din prima",
+    "privind la televizor",
+    "nu se poate"
+   ],
+   "Repetarea face mișcarea ușoară."
+  ],
+  [
+   "Ce fel de mișcare face brațul la pasa de deasupra umărului?",
+   "de jos-spate spre sus-înainte, peste umăr",
+   [
+    "de sus în jos, ca o lovitură de ciocan",
+    "doar înainte, de la piept",
+    "în cerc"
+   ],
+   "Brațul trece pe deasupra umărului."
+  ],
+  [
+   "De ce degetele sunt ultimele care ating mingea la pasă?",
+   "îi dau direcția exactă",
+   [
+    "pentru că degetele dorm până la final",
+    "pentru că așa cere portarul",
+    "nu sunt ultimele"
+   ],
+   "Degetele îndreaptă mingea."
+  ]
+ ],
+ "greu": [
+  [
+   "Ce diferență e între pasa zvârlită de deasupra umărului și cea de la șold?",
+   "pleacă de la înălțimi diferite",
+   [
+    "sunt exact la fel, doar numele diferă",
+    "prima e cu două mâini",
+    "a doua e cu piciorul"
+   ],
+   "Diferă înălțimea de la care pleacă mingea."
+  ],
+  [
+   "De ce la pasa zvârlită pierdem mai ușor mingea decât la pasa cu două mâini, la început?",
+   "o singură mână controlează mingea",
+   [
+    "pentru că mingea e mai grea la o mână",
+    "pentru că e interzisă",
+    "nu o pierdem"
+   ],
+   "Exersăm apucarea."
+  ],
+  [
+   "Ce legătură e între ținerea mingii cu o mână și pasa zvârlită?",
+   "fără apucare sigură, nu putem zvârli",
+   [
+    "nu au nicio legătură",
+    "pasa zvârlită se face cu două mâini",
+    "apucarea strică pasa"
+   ],
+   "Întâi apucarea."
+  ],
+  [
+   "De ce mișcarea de bici face pasa mai rapidă?",
+   "fiecare parte a brațului adaugă viteză",
+   [
+    "pentru că brațul devine mai lung și mai greu la capăt",
+    "pentru că mingea se micșorează",
+    "nu o face mai rapidă"
+   ],
+   "Viteza se adună de la cot la degete."
+  ],
+  [
+   "De ce pasul cu piciorul opus ajută forța pasei?",
+   "corpul se răsucește spre țintă",
+   [
+    "pentru că piciorul împinge direct mingea",
+    "pentru că ne odihnim",
+    "nu ajută"
+   ],
+   "Trunchiul se răsucește."
+  ],
+  [
+   "Ce rol are trunchiul la pasa zvârlită?",
+   "se răsucește și adaugă forță",
+   [
+    "stă complet nemișcat",
+    "trage brațul înapoi",
+    "nu are niciun rol"
+   ],
+   "Forța pleacă din picioare și trunchi."
+  ],
+  [
+   "Un jucător pasează cu dreapta și are piciorul drept în față. Ce corectezi?",
+   "să pună stângul în față",
+   [
+    "să pună ambele picioare în spate",
+    "să sară",
+    "nu corectez nimic"
+   ],
+   "Piciorul opus."
+  ],
+  [
+   "Un jucător pasează cu cotul lipit de corp. Ce se întâmplă?",
+   "pasa e slabă și jos",
+   [
+    "pasa e cea mai puternică posibilă",
+    "mingea zboară în tavan",
+    "nimic"
+   ],
+   "Ridicăm cotul."
+  ],
+  [
+   "De ce pasa la piept e mai bună decât pasa la picioare, pentru un coleg pe loc?",
+   "o prinde fără să se aplece",
+   [
+    "pentru că pasa la picioare e interzisă",
+    "pentru că e mai lentă",
+    "nu e mai bună"
+   ],
+   "Înălțimea mâinilor."
+  ],
+  [
+   "De ce pasa „în fața” colegului care aleargă se numește pasă pe direcția alergării?",
+   "mingea și colegul se întâlnesc în față",
+   [
+    "pentru că mingea se întoarce la noi după pasă",
+    "pentru că pasăm înapoi",
+    "nu are un nume"
+   ],
+   "Calculăm unde va fi."
+  ],
+  [
+   "Ce trebuie să ghicească pasatorul la o pasă pe contraatac?",
+   "unde va ajunge colegul",
+   [
+    "ce culoare are tricoul colegului",
+    "cine va câștiga meciul",
+    "nimic"
+   ],
+   "Anticipăm."
+  ],
+  [
+   "Ce înseamnă să anticipezi la pasă?",
+   "să trimiți mingea unde va fi colegul",
+   [
+    "să pasezi după ce colegul a trecut deja de tine",
+    "să ghicești scorul",
+    "să aștepți"
+   ],
+   "Gândim înainte."
+  ],
+  [
+   "De ce pasa de la șold e mai greu de văzut de apărător?",
+   "trece pe sub brațele lui",
+   [
+    "pentru că mingea devine invizibilă în aer",
+    "pentru că e mai lentă",
+    "nu e mai greu de văzut"
+   ],
+   "Brațele lui sunt sus."
+  ],
+  [
+   "Ce dezavantaj are pasa de la șold?",
+   "e mai greu de trimis departe",
+   [
+    "e mereu prea înaltă",
+    "e interzisă în meci",
+    "nu are niciun dezavantaj"
+   ],
+   "E bună pe distanțe scurte și medii."
+  ],
+  [
+   "Ce pasă alegi pentru un coleg aflat departe, fără apărători între voi?",
+   "de deasupra umărului",
+   [
+    "de la șold, foarte jos",
+    "de jos, de lângă genunchi",
+    "rostogolită"
+   ],
+   "Pasa de sus zboară departe."
+  ],
+  [
+   "Ce pasă alegi dacă apărătorul din fața ta sare cu brațele sus?",
+   "de la șold sau de jos",
+   [
+    "de deasupra umărului, peste brațele lui",
+    "niciuna",
+    "o aruncare la poartă"
+   ],
+   "Pe sub brațele lui."
+  ],
+  [
+   "De ce e bine ca atacantul să știe ambele feluri de pasă zvârlită?",
+   "alege după cum stă apărătorul",
+   [
+    "ca să le folosească pe amândouă deodată",
+    "pentru că una e interzisă",
+    "nu e bine"
+   ],
+   "Alegem pasa potrivită."
+  ],
+  [
+   "Ce înseamnă o pasă „imprecisă”?",
+   "nu ajunge unde trebuie",
+   [
+    "ajunge exact la piept",
+    "e foarte rapidă",
+    "e o pasă perfectă"
+   ],
+   "Precizia lipsește."
+  ],
+  [
+   "De ce o pasă prea puternică e o pasă proastă la distanță mică?",
+   "colegul nu are timp să o prindă",
+   [
+    "pentru că mingea se dezumflă",
+    "pentru că e prea frumoasă",
+    "nu e proastă"
+   ],
+   "Forța potrivită."
+  ],
+  [
+   "De ce o pasă prea slabă e periculoasă?",
+   "apărătorul o poate intercepta",
+   [
+    "pentru că mingea se oprește în aer",
+    "pentru că e prea rapidă",
+    "nu e periculoasă"
+   ],
+   "Mingea lentă e ușor de furat."
+  ],
+  [
+   "Ce înseamnă să interceptezi o pasă?",
+   "să prinzi pasa adversarului",
+   [
+    "să trimiți o pasă perfectă colegului tău de echipă",
+    "să ratezi poarta",
+    "să fluieri"
+   ],
+   "Apărătorul fură pasa."
+  ],
+  [
+   "Cum ascunde un jucător bun direcția pasei?",
+   "se uită și în altă parte înainte să paseze",
+   [
+    "strigă tare numele colegului căruia îi pasează",
+    "arată cu degetul",
+    "nu o ascunde"
+   ],
+   "Privirea poate păcăli."
+  ],
+  [
+   "De ce mâna care primește formează o pâlnie?",
+   "ca mingea să nu scape",
+   [
+    "ca mingea să sară mai departe",
+    "ca să lovim mingea",
+    "nu formează"
+   ],
+   "Degetele cuprind mingea."
+  ],
+  [
+   "Ce greșeală face colegul care prinde cu brațele țepene?",
+   "mingea sare din mâini",
+   [
+    "prinde mai bine ca oricine",
+    "nu e nicio greșeală",
+    "mingea se lipește"
+   ],
+   "Amortizăm."
+  ],
+  [
+   "De ce exersăm ducerea mingii înapoi, cu o mână?",
+   "e mișcarea de început a pasei zvârlite",
+   [
+    "ca să scăpăm mingea mai des",
+    "pentru că e un joc de ascuns",
+    "nu o exersăm"
+   ],
+   "Pregătim brațul."
+  ],
+  [
+   "Ce înseamnă „planuri diferite” când ducem mingea?",
+   "direcții diferite în jurul corpului",
+   [
+    "locuri diferite din școală",
+    "zile diferite",
+    "mingi diferite"
+   ],
+   "Mingea se mută în jurul corpului."
+  ],
+  [
+   "De ce o pasă zvârlită are nevoie de un umăr încălzit?",
+   "brațul face o mișcare amplă și rapidă",
+   [
+    "pentru că umărul nu se folosește deloc",
+    "ca să ne fie cald",
+    "nu are nevoie"
+   ],
+   "Încălzim umerii."
+  ],
+  [
+   "Ce face pasatorul cu greutatea corpului în timpul pasei?",
+   "o mută pe piciorul din față",
+   [
+    "o ține doar pe piciorul din spate, tot timpul",
+    "o lasă pe mâini",
+    "nu o mută"
+   ],
+   "Corpul merge spre țintă."
+  ],
+  [
+   "Care pasă e mai potrivită când ești într-o aglomerare de jucători?",
+   "o pasă scurtă și rapidă",
+   [
+    "o pasă lungă, foarte înaltă, peste toți",
+    "o aruncare la întâmplare",
+    "nicio pasă"
+   ],
+   "Rapid și sigur."
+  ],
+  [
+   "Ce faci dacă vrei să pasezi, dar toți colegii sunt acoperiți?",
+   "aștept puțin sau driblez",
+   [
+    "pasez oricum, la nimereală, spre poartă",
+    "arunc mingea afară",
+    "țin mingea zece secunde"
+   ],
+   "Așteptăm o ocazie bună."
+  ],
+  [
+   "De ce nu ținem mingea mult înainte de pasă?",
+   "apărătorii se organizează",
+   [
+    "pentru că mingea se încălzește",
+    "pentru că așa vrea colegul",
+    "nu contează"
+   ],
+   "Jocul rapid e mai eficient."
+  ],
+  [
+   "De ce o pasă bună e mai importantă decât o aruncare spectaculoasă?",
+   "jocul de echipă aduce goluri",
+   [
+    "pentru că aruncările sunt interzise",
+    "pentru că pasa e mai frumoasă",
+    "nu e mai importantă"
+   ],
+   "Echipa câștigă împreună."
+  ],
+  [
+   "Ce exercițiu leagă pasa zvârlită de joc?",
+   "pase în trei, din alergare, spre poartă",
+   [
+    "pase singur, la perete, stând jos",
+    "aruncări cu piciorul",
+    "stat pe bancă"
+   ],
+   "Ca în meci."
+  ],
+  [
+   "Ce urmărește profesorul la pasa ta de deasupra umărului?",
+   "cotul sus, piciorul opus, mișcarea de bici",
+   [
+    "doar culoarea tricoului și a pantofilor de sport",
+    "cât de tare strigi",
+    "nimic"
+   ],
+   "Elementele corecte."
+  ],
+  [
+   "De ce exersăm pasa zvârlită și cu mâna mai slabă?",
+   "ca să pasăm și când apărătorul acoperă mâna bună",
+   [
+    "ca să ne doară și mâna slabă la fel de tare",
+    "pentru că e mai ușor",
+    "nu o exersăm"
+   ],
+   "Jucătorul complet."
+  ],
+  [
+   "Ce se întâmplă dacă încheietura e rigidă la pasă?",
+   "mingea pierde viteză și precizie",
+   [
+    "mingea zboară mai precis ca oricând",
+    "nimic",
+    "pasa e mai lungă"
+   ],
+   "Încheietura dă ultimul impuls."
+  ],
+  [
+   "De ce ne poziționăm corpul spre coleg înainte de pasă?",
+   "pasa pleacă drept spre el",
+   [
+    "ca să-l salutăm",
+    "ca să ne vadă arbitrul",
+    "nu ne poziționăm"
+   ],
+   "Direcția corpului ajută."
+  ],
+  [
+   "Un coleg îți arată palma dreaptă, departe de apărător. Unde pasezi?",
+   "spre palma lui",
+   [
+    "spre apărător, ca să-l testezi",
+    "spre capul colegului",
+    "în tribună"
+   ],
+   "Palma arată locul sigur."
+  ],
+  [
+   "De ce colegul arată palma departe de apărător?",
+   "ca mingea să nu poată fi interceptată",
+   [
+    "ca să-l lovească pe apărător",
+    "ca să ne salute",
+    "nu contează"
+   ],
+   "Locul sigur pentru pasă."
+  ],
+  [
+   "Care este cea mai frecventă pasă în handbal?",
+   "pasa zvârlită de deasupra umărului",
+   [
+    "lovitura cu piciorul",
+    "pasa cu capul",
+    "pasa rostogolită"
+   ],
+   "E rapidă și precisă."
+  ],
+  [
+   "Cum ajută pasele dese și rapide atacul?",
+   "mută apărarea și deschid spații",
+   [
+    "obosesc echipa care atacă și o încetinesc",
+    "nu ajută",
+    "dau mingea adversarului"
+   ],
+   "Mingea circulă, apărătorii aleargă."
+  ],
+  [
+   "Ce înseamnă „circulația mingii”?",
+   "pasele rapide între colegi",
+   [
+    "plimbarea mingii prin sală, în pauză",
+    "rostogolirea mingii",
+    "driblingul fără oprire"
+   ],
+   "Mingea trece de la unul la altul."
+  ],
+  [
+   "Ce faci dacă pasa colegului vine prea sus?",
+   "sar cu brațele întinse și o prind",
+   [
+    "o las să treacă și mă supăr",
+    "o lovesc cu capul",
+    "mă întorc"
+   ],
+   "Ne adaptăm."
+  ],
+  [
+   "Ce faci dacă pasa colegului vine prea jos?",
+   "mă aplec cu genunchii îndoiți și o prind",
+   [
+    "o lovesc cu piciorul înapoi spre el, supărat",
+    "o las",
+    "mă supăr pe coleg"
+   ],
+   "Ne adaptăm."
+  ],
+  [
+   "De ce pasa e o formă de comunicare în echipă?",
+   "arată că lucrăm împreună și ne înțelegem",
+   [
+    "pentru că vorbim cu mingea",
+    "pentru că strigăm",
+    "nu e comunicare"
+   ],
+   "Pasa leagă jucătorii."
+  ],
+  [
+   "Ce greșeală face un jucător care pasează mereu doar celui mai bun prieten?",
+   "uită de colegii liberi",
+   [
+    "joacă perfect, ca o echipă",
+    "nu greșește",
+    "ajută echipa"
+   ],
+   "Pasăm colegului cel mai bine plasat."
+  ],
+  [
+   "Cui pasăm în atac?",
+   "colegului cel mai bine plasat",
+   [
+    "doar prietenului cel mai bun",
+    "doar celui mai înalt",
+    "nimănui"
+   ],
+   "Alegem după joc."
+  ],
+  [
+   "Cum îți dai seama că ai făcut o pasă bună?",
+   "colegul a prins-o ușor",
+   [
+    "colegul a scăpat-o și a căzut pe parchet",
+    "mingea a ieșit afară",
+    "a ajuns la adversar"
+   ],
+   "Pasa ușor de prins."
+  ],
+  [
+   "De ce pasa zvârlită din alergare cere atenție la pași?",
+   "cu mingea în mână avem voie doar trei pași",
+   [
+    "pentru că alergarea e interzisă cu minge",
+    "pentru că pantofii alunecă",
+    "nu cere atenție"
+   ],
+   "Regula pașilor."
+  ],
+  [
+   "Câți pași avem voie cu mingea în mână, înainte de pasă?",
+   "cel mult trei",
+   [
+    "cel mult zece",
+    "oricâți vrem",
+    "niciunul"
+   ],
+   "Regula celor trei pași."
+  ],
+  [
+   "Cât timp avem voie să ținem mingea în mână, fără să o jucăm?",
+   "cel mult trei secunde",
+   [
+    "cel mult un minut întreg",
+    "oricât",
+    "zece secunde"
+   ],
+   "Regula celor trei secunde."
+  ]
+ ]
+}

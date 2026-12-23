@@ -1,7 +1,8 @@
 // 🗂️ Biroul școlii și ⏱️ pontajul: paginile conturilor de secretariat, contabilitate și personal de proiect
 // (fără clase, elevi, jocuri sau lecții). Pontajul îl folosesc și profesorii (de exemplu, în proiectul PRIMII).
+// Directorul semnează pontajul pe persoane și luni (✍️, semnătură internă); 🗄️ Documentele biroului: pe categorii și luni.
 import { api } from '../api.js';
-import { h, card, tile, table, pageHead, toast, confirmModal, fmtNum, fmtDate, ROLE_LABEL, LICENSE_LABEL } from '../ui.js';
+import { h, card, tile, table, pageHead, toast, confirmModal, formModal, fmtNum, fmtDate, fmtDateTime, ROLE_LABEL, LICENSE_LABEL } from '../ui.js';
 
 const LUNI = ['ianuarie', 'februarie', 'martie', 'aprilie', 'mai', 'iunie', 'iulie', 'august', 'septembrie', 'octombrie', 'noiembrie', 'decembrie'];
 const numeLuna = (l) => `${LUNI[Number(l.slice(5, 7)) - 1]} ${l.slice(0, 4)}`;
@@ -32,6 +33,13 @@ export async function birouPagina({ params }) {
     h('div', { class: 'actions', style: { margin: '12px 0' } },
       h('a', { class: 'btn btn-primary', href: `/scoala/${orgId}/pontaj`, 'data-link': '' }, '⏱️ Pontajul'),
       info.role !== 'proiect' ? h('a', { class: 'btn', href: `/scoala/${orgId}/plata-cu-ora`, 'data-link': '' }, '🕐 Plata cu ora') : null,
+      info.role !== 'proiect' ? h('a', { class: 'btn', href: `/scoala/${orgId}/alop`, 'data-link': '' }, '🧾 ALOP și CFP') : null,
+      info.role !== 'proiect' ? h('a', { class: 'btn', href: `/scoala/${orgId}/cab`, 'data-link': '' }, '📑 Bugetul și CAB') : null,
+      info.role !== 'proiect' ? h('a', { class: 'btn', href: `/scoala/${orgId}/opme`, 'data-link': '' }, '💸 Plăți (OPME)') : null,
+      info.role !== 'proiect' ? h('a', { class: 'btn', href: `/scoala/${orgId}/forexebug`, 'data-link': '' }, '📅 Forexebug') : null,
+      info.role !== 'proiect' ? h('a', { class: 'btn', href: `/scoala/${orgId}/salarii`, 'data-link': '' }, '💶 Salarii (EduSAL)') : null,
+      info.role !== 'proiect' ? h('a', { class: 'btn', href: `/scoala/${orgId}/rapoarte`, 'data-link': '' }, '📊 Rapoarte') : null,
+      info.role !== 'proiect' ? h('a', { class: 'btn', href: `/scoala/${orgId}/documente-birou`, 'data-link': '' }, '🗄️ Documentele biroului') : null,
       h('a', { class: 'btn', href: `/scoala/${orgId}/documente`, 'data-link': '' }, '📁 Documentele proiectului')),
     u && u.topClasses.length
       ? card('Cele mai active clase (30 de zile)', table([{ label: 'Clasa', render: (c) => c.name }, { label: 'Sesiuni', class: 'num', render: (c) => fmtNum(c.sessions) }], u.topClasses))
@@ -85,10 +93,48 @@ export async function pontajPagina({ params, refresh }) {
   });
   const sterge = async (x) => {
     if (!(await confirmModal({ title: 'Ștergeți rândul?', message: `${fmtDate(x.zi)} · ${ore(x.ore)} · ${x.activitate}`, confirmLabel: 'Șterge', danger: true }))) return;
-    await api.del(`/orgs/${orgId}/pontaj/${x.id}`);
+    try {
+      await api.del(`/orgs/${orgId}/pontaj/${x.id}`);
+    } catch (ex) {
+      return toast(ex.message, 'error');
+    }
     refresh();
   };
   const totalEu = d.eu.reduce((t, x) => t + x.ore, 0);
+  const semnataMea = d.semnatura_mea && d.semnatura_mea.stare !== 'nesemnat';
+  // ✍️ semnătura directorului: pe o persoană sau pe toți cei cu ore în lună
+  const semneaza = async (p) => {
+    const nesemnate = d.persoane.filter((x) => x.semnatura.stare !== 'semnat');
+    const ce = p ? `pontajul lui ${p.nume} pe ${numeLuna(d.luna)} (${ore(p.ore)})` : `pontajul pe ${numeLuna(d.luna)} pentru ${nesemnate.length === 1 ? 'o persoană' : `${nesemnate.length} persoane`}`;
+    if (!(await confirmModal({ title: '✍️ Semnați pontajul?', message: `Semnați ${ce}. După semnare, orele lunii nu se mai pot adăuga sau șterge până nu retrageți semnătura.`, confirmLabel: '✍️ Semnează' }))) return;
+    try {
+      const r = await api.post(`/orgs/${orgId}/pontaj/semnaturi`, { luna: d.luna, ...(p ? { user_id: p.id } : {}) });
+      toast(r.semnate === 1 ? 'Pontajul e semnat.' : r.semnate ? `Am semnat pontajul pentru ${r.semnate} persoane.` : 'Nu era nimic de semnat.');
+      refresh();
+    } catch (ex) {
+      toast(ex.message, 'error');
+    }
+  };
+  const retrage = (p) =>
+    formModal({
+      title: '↩️ Retrageți semnătura?',
+      intro: h('p', { class: 'muted small' }, `${p.nume} · ${numeLuna(d.luna)}. Luna se deschide din nou: persoana își poate corecta orele, apoi o semnați din nou. Retragerea rămâne în jurnal.`),
+      fields: [{ name: 'motiv', label: 'Motivul (opțional)', placeholder: 'de ex. Corectarea orelor din 12' }],
+      submitLabel: '↩️ Retrage semnătura',
+      onSubmit: async (v, m) => {
+        await api.post(`/orgs/${orgId}/pontaj/semnaturi/${p.semnatura.id}/retrage`, { motiv: v.motiv });
+        m.close();
+        toast('Semnătura a fost retrasă.');
+        refresh();
+      },
+    });
+  const stareSemnatura = (s) =>
+    s.stare === 'semnat'
+      ? h('span', { class: 'badge good', title: `Semnat de ${s.semnat_de}, ${fmtDateTime(s.semnat_la)}` }, `✍️ Semnat de ${s.semnat_de}, ${fmtDateTime(s.semnat_la)}`)
+      : s.stare === 'modificat'
+        ? h('span', { class: 'badge bad', title: `Semnat pentru ${ore(s.ore_semnate)}; acum sunt ${ore(s.ore_acum)}` }, `⚠️ Modificat după semnare (semnat de ${s.semnat_de}, ${fmtDateTime(s.semnat_la)})`)
+        : h('span', { class: 'badge warn' }, 'Nesemnat');
+  const deSemnat = d.persoane ? d.persoane.filter((x) => x.semnatura.stare !== 'semnat').length : 0;
   return h('div', {},
     pageHead('⏱️ Pontaj', {
       sub: 'Treceți orele lucrate în fiecare zi, cu activitatea. Se pot completa ultimele două luni.',
@@ -100,14 +146,18 @@ export async function pontajPagina({ params, refresh }) {
     }),
     card('Adaug ore', form),
     card(`Orele mele în ${numeLuna(d.luna)}: ${ore(totalEu)}`,
-      d.eu.length
-        ? table([
-            { label: 'Ziua', render: (x) => fmtDate(x.zi) },
-            { label: 'Ore', class: 'num', render: (x) => ore(x.ore) },
-            { label: 'Activitatea', render: (x) => x.activitate },
-            { label: '', render: (x) => h('button', { class: 'btn btn-sm', type: 'button', title: 'Șterge', onclick: () => sterge(x) }, '🗑️') },
-          ], d.eu)
-        : h('div', { class: 'empty' }, 'Încă nu ați trecut ore în luna aceasta.')),
+      h('div', {},
+        semnataMea
+          ? h('p', { class: 'small' }, stareSemnatura(d.semnatura_mea), ' ', h('span', { class: 'muted' }, 'Luna e semnată de director: orele ei nu se mai pot adăuga sau șterge. Pentru o corectură, cereți directorului să retragă semnătura.'))
+          : null,
+        d.eu.length
+          ? table([
+              { label: 'Ziua', render: (x) => fmtDate(x.zi) },
+              { label: 'Ore', class: 'num', render: (x) => ore(x.ore) },
+              { label: 'Activitatea', render: (x) => x.activitate },
+              { label: '', render: (x) => (semnataMea ? '' : h('button', { class: 'btn btn-sm', type: 'button', title: 'Șterge', onclick: () => sterge(x) }, '🗑️')) },
+            ], d.eu)
+          : h('div', { class: 'empty' }, 'Încă nu ați trecut ore în luna aceasta.'))),
     d.vede_tot
       ? card(`Pontajul tuturor · ${numeLuna(d.luna)}`,
           d.persoane.length
@@ -116,9 +166,140 @@ export async function pontajPagina({ params, refresh }) {
                     h('ul', { class: 'small' }, p.intrari.map((x) => h('li', {}, `${fmtDate(x.zi)} · ${ore(x.ore)} · ${x.activitate}`)))) },
                 { label: 'Zile', class: 'num', render: (p) => fmtNum(p.zile) },
                 { label: 'Total', class: 'num', render: (p) => ore(p.ore) },
-              ], d.persoane)
+                { label: 'Semnătura directorului', render: (p) => stareSemnatura(p.semnatura) },
+                d.poate_semna
+                  ? { label: '', render: (p) => h('div', { class: 'actions' },
+                      p.semnatura.stare !== 'semnat' ? h('button', { class: 'btn btn-sm btn-primary', type: 'button', onclick: () => semneaza(p) }, p.semnatura.stare === 'modificat' ? '✍️ Semnează din nou' : '✍️ Semnează pontajul') : null,
+                      p.semnatura.stare !== 'nesemnat' ? h('button', { class: 'btn btn-sm', type: 'button', onclick: () => retrage(p) }, '↩️ Retrage semnătura') : null) }
+                  : null,
+              ].filter(Boolean), d.persoane)
             : h('div', { class: 'empty' }, 'Nimeni nu a trecut ore în luna aceasta.'),
-          h('a', { class: 'btn btn-sm', href: `/api/orgs/${orgId}/pontaj.csv?luna=${d.luna}`, download: `pontaj-${d.luna}.csv` }, '⬇️ Export pentru Excel'))
+          [d.poate_semna && deSemnat ? h('button', { class: 'btn btn-sm btn-primary', type: 'button', onclick: () => semneaza(null) }, '✍️ Semnează pontajul tuturor') : null,
+            h('a', { class: 'btn btn-sm', href: `/api/orgs/${orgId}/pontaj.csv?luna=${d.luna}`, download: `pontaj-${d.luna}.csv` }, '⬇️ Export pentru Excel'),
+            h('a', { class: 'btn btn-sm', href: `/scoala/${orgId}/rapoarte?tip=proiect`, 'data-link': '' }, '📊 Raportul proiectului')])
       : null,
+    d.vede_tot
+      ? h('p', { class: 'muted small' }, '✍️ Semnătura directorului e internă, în platformă: arată cine a verificat pontajul și când. Nu este o semnătură electronică calificată. Orele semnate se păstrează, așa că o schimbare făcută după semnare apare ca „Modificat după semnare”.')
+      : null,
+  );
+}
+
+// =====================================================================  🗄️ DOCUMENTELE BIROULUI
+const marime = (n) => (!n ? '0 KB' : n >= 1048576 ? `${(n / 1048576).toFixed(1).replace('.', ',')} MB` : `${Math.max(1, Math.round(n / 1024))} KB`);
+const ICON = { pdf: '📕', doc: '📘', docx: '📘', odt: '📘', xls: '📗', xlsx: '📗', ods: '📗' };
+
+/** Documentele biroului: state de plată, contracte, decizii, adrese, pe categorii și pe luni (directorul, secretariatul, contabilitatea). */
+export async function documenteBirouPagina({ params, refresh }) {
+  const orgId = params.orgId;
+  const q = new URLSearchParams(location.search);
+  const qs = new URLSearchParams();
+  if (q.get('categorie')) qs.set('categorie', q.get('categorie'));
+  if (q.get('luna')) qs.set('luna', q.get('luna'));
+  const d = await api.get(`/orgs/${orgId}/birou/documente${String(qs) ? `?${qs}` : ''}`);
+  const numeCat = Object.fromEntries(d.categorii.map((c) => [c.cheie, c.nume]));
+  const filtreaza = (cheie, val) => {
+    const u = new URLSearchParams(location.search);
+    if (val) u.set(cheie, val);
+    else u.delete(cheie);
+    history.replaceState(null, '', `${location.pathname}${String(u) ? `?${u}` : ''}`);
+    refresh();
+  };
+
+  // încărcarea
+  const fisier = h('input', { type: 'file', accept: d.extensii.map((e) => `.${e}`).join(','), multiple: true });
+  const categorie = h('select', {}, d.categorii.map((c) => h('option', { value: c.cheie, selected: c.cheie === (d.filtru.categorie || 'state') }, c.nume)));
+  const luna = h('input', { type: 'month', value: d.filtru.luna || d.luna_curenta, placeholder: 'AAAA-LL', pattern: '\\d{4}-\\d{2}', style: { maxWidth: '190px' } });
+  const titlu = h('input', { placeholder: 'Titlul (opțional; altfel, numele fișierului)', maxlength: 120 });
+  const stare = h('span', { class: 'muted small' });
+  async function incarca() {
+    const fis = [...fisier.files];
+    if (!fis.length) return toast('Alegeți un fișier.', 'error');
+    let bune = 0;
+    for (const [i, f] of fis.entries()) {
+      if (f.size > 15 * 1048576) {
+        toast(`${f.name}: e mai mare de 15 MB.`, 'error');
+        continue;
+      }
+      stare.textContent = `Se încarcă ${i + 1} din ${fis.length}: ${f.name}…`;
+      const p = new URLSearchParams({ nume: f.name, categorie: categorie.value, luna: luna.value, titlu: fis.length === 1 ? titlu.value : '' });
+      const r = await fetch(`/api/orgs/${orgId}/birou/documente?${p}`, { method: 'POST', credentials: 'same-origin', headers: { 'Content-Type': 'application/octet-stream', 'X-Incarcare': '1' }, body: f }).catch(() => null);
+      if (!r) return toast('Nu mă pot conecta la server.', 'error');
+      if (!r.ok) toast(`${f.name}: ${(await r.json().catch(() => ({}))).error || 'nu s-a putut încărca.'}`, 'error');
+      else bune++;
+    }
+    stare.textContent = '';
+    if (bune) toast(bune === 1 ? 'Documentul e încărcat.' : `Am încărcat ${bune} documente.`);
+    refresh();
+  }
+  const categorieNoua = () =>
+    formModal({
+      title: '➕ Categorie nouă',
+      fields: [{ name: 'nume', label: 'Numele categoriei', required: true, placeholder: 'de ex. Achiziții, Inventar, Protecția muncii' }],
+      submitLabel: 'Adaugă categoria',
+      onSubmit: async (v, m) => {
+        await api.post(`/orgs/${orgId}/birou/categorii`, { nume: v.nume });
+        m.close();
+        toast('Categoria a fost adăugată.');
+        refresh();
+      },
+    });
+  const scoateCategoria = async (c) => {
+    if (!(await confirmModal({ title: 'Scoateți categoria?', message: c.nume, confirmLabel: 'Scoate', danger: true }))) return;
+    try {
+      await api.del(`/orgs/${orgId}/birou/categorii/${c.id}`);
+    } catch (ex) {
+      return toast(ex.message, 'error');
+    }
+    if (d.filtru.categorie === c.cheie) filtreaza('categorie', '');
+    else refresh();
+  };
+  const sterge = async (x) => {
+    if (!(await confirmModal({ title: 'Ștergeți documentul?', message: x.titlu, confirmLabel: 'Șterge', danger: true }))) return;
+    try {
+      await api.del(`/orgs/${orgId}/birou/documente/${x.id}`);
+    } catch (ex) {
+      return toast(ex.message, 'error');
+    }
+    refresh();
+  };
+
+  const alegeCat = h('select', { onchange: (e) => filtreaza('categorie', e.target.value) },
+    h('option', { value: '' }, 'Toate categoriile'),
+    d.categorii.map((c) => h('option', { value: c.cheie, selected: c.cheie === d.filtru.categorie }, `${c.nume} (${c.documente})`)));
+  const luni = [...new Set([...(d.filtru.luna ? [d.filtru.luna] : []), ...d.luni])].sort().reverse();
+  const alegeLuna = h('select', { onchange: (e) => filtreaza('luna', e.target.value) },
+    h('option', { value: '' }, 'Toate lunile'),
+    luni.map((l) => h('option', { value: l, selected: l === d.filtru.luna }, numeLuna(l))));
+  const proprii = d.categorii.filter((c) => c.proprie);
+
+  return h('div', {},
+    pageHead('🗄️ Documentele biroului', { sub: 'Statele de plată, contractele, deciziile, adresele și corespondența școlii, pe categorii și pe luni: PDF, Word sau Excel.' }),
+    card('Încarc un document', h('div', { class: 'stack' },
+      h('p', { class: 'muted small' }, `PDF, Word sau Excel, până la 15 MB fiecare. Le văd directorul, secretariatul și contabilitatea școlii. Ocupat: ${marime(d.ocupat)} din ${marime(d.limita)}.`),
+      h('div', { class: 'actions', style: { flexWrap: 'wrap', alignItems: 'end' } },
+        h('label', { class: 'field' }, h('span', {}, 'Categoria'), categorie),
+        h('label', { class: 'field' }, h('span', {}, 'Luna'), luna),
+        h('label', { class: 'field', style: { flex: 1, minWidth: '220px' } }, h('span', {}, 'Titlul'), titlu),
+        h('label', { class: 'field' }, h('span', {}, 'Fișierul'), fisier),
+        h('button', { class: 'btn btn-primary', type: 'button', onclick: incarca }, '⬆️ Încarcă')),
+      stare)),
+    card(`Documentele (${d.documente.length})`,
+      h('div', { class: 'stack' },
+        h('div', { class: 'actions', style: { flexWrap: 'wrap', alignItems: 'end' } },
+          h('label', { class: 'field' }, h('span', {}, 'Categoria'), alegeCat),
+          h('label', { class: 'field' }, h('span', {}, 'Luna'), alegeLuna)),
+        table([
+          { label: 'Documentul', render: (x) => h('div', {}, h('a', { href: `/api/orgs/${orgId}/birou/documente/${x.id}`, download: x.nume }, `${ICON[(x.nume.split('.').pop() || '').toLowerCase()] || '📄'} ${x.titlu}`), h('div', { class: 'muted small' }, `${x.nume} · ${marime(x.marime)}`)) },
+          { label: 'Categoria', render: (x) => numeCat[x.categorie] || 'Altele' },
+          { label: 'Luna', render: (x) => numeLuna(x.luna) },
+          { label: 'Încărcat', render: (x) => h('span', { class: 'small' }, fmtDateTime(x.created_at), x.de_la ? h('div', { class: 'muted' }, x.de_la) : null) },
+          { label: '', render: (x) => (x.poate_sterge ? h('button', { class: 'btn btn-ghost btn-sm', type: 'button', title: 'Șterge', onclick: () => sterge(x) }, '🗑️') : '') },
+        ], d.documente, { empty: d.filtru.categorie || d.filtru.luna ? 'Niciun document pentru ce ați ales.' : 'Încă nu sunt documente. Începeți cu statele de plată și contractele.' })),
+      d.poate_categorii ? [h('button', { class: 'btn btn-sm', type: 'button', onclick: categorieNoua }, '➕ Categorie nouă')] : null),
+    proprii.length
+      ? card('Categoriile proprii ale școlii',
+          h('ul', {}, proprii.map((c) => h('li', {}, `${c.nume} (${c.documente})`, c.poate_sterge ? [' ', h('button', { class: 'btn btn-ghost btn-sm', type: 'button', title: 'Scoate categoria', onclick: () => scoateCategoria(c) }, '🗑️')] : null))))
+      : null,
+    h('p', { class: 'muted small' }, 'Fiecare își poate șterge documentele încărcate; directorul le poate șterge pe toate. Categoriile noi le adaugă directorul sau secretariatul. Profesorii și personalul de proiect nu văd aceste documente.'),
   );
 }

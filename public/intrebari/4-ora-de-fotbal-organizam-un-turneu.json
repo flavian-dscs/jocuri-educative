@@ -1,0 +1,1404 @@
+{
+ "id": "4-ora-de-fotbal-organizam-un-turneu",
+ "titlu": "Organizăm un turneu: roluri (arbitru de linie, scorer), punctajul 3-1-0 și departajarea",
+ "clasa": 4,
+ "materie": "ora-de-fotbal",
+ "usor": [
+  [
+   "Câte puncte primește echipa care câștigă un meci?",
+   "3",
+   [
+    "1",
+    "0",
+    "10"
+   ]
+  ],
+  [
+   "Câte puncte primește fiecare echipă la un meci egal?",
+   "1",
+   [
+    "3",
+    "0",
+    "2"
+   ]
+  ],
+  [
+   "Câte puncte primește echipa care pierde un meci?",
+   "0",
+   [
+    "1",
+    "3",
+    "2"
+   ]
+  ],
+  [
+   "Ce face arbitrul de linie?",
+   "arată cu fanionul când mingea iese din teren",
+   [
+    "apără poarta echipei care pierde",
+    "marchează goluri",
+    "vinde bilete"
+   ]
+  ],
+  [
+   "Cu ce semnalizează arbitrul de linie?",
+   "cu un fanion",
+   [
+    "cu o minge de rezervă",
+    "cu un fluier mare",
+    "cu o umbrelă"
+   ]
+  ],
+  [
+   "Unde stă arbitrul de linie?",
+   "pe marginea terenului",
+   [
+    "în mijlocul terenului, lângă minge",
+    "în poartă",
+    "în vestiar"
+   ]
+  ],
+  [
+   "Ce face scorerul?",
+   "notează golurile și rezultatul",
+   [
+    "arbitrează meciul din centrul terenului",
+    "joacă în atac",
+    "apără"
+   ]
+  ],
+  [
+   "Unde notează scorerul?",
+   "pe fișa meciului",
+   [
+    "pe tricoul arbitrului de linie",
+    "pe minge",
+    "pe perete"
+   ]
+  ],
+  [
+   "Ce înseamnă „prin rotație”?",
+   "fiecare are, pe rând, fiecare rol",
+   [
+    "doar cel mai bun jucător are toate rolurile",
+    "nimeni nu are niciun rol",
+    "rolurile se aleg la întâmplare, mereu aceleași"
+   ]
+  ],
+  [
+   "Cine poate fi arbitru de linie, prin rotație?",
+   "fiecare elev, pe rând",
+   [
+    "doar profesorul de sport",
+    "doar căpitanul",
+    "nimeni"
+   ]
+  ],
+  [
+   "Cine poate fi scorer, prin rotație?",
+   "fiecare elev, pe rând",
+   [
+    "doar directorul școlii",
+    "doar portarul",
+    "nimeni"
+   ]
+  ],
+  [
+   "Ce rol are un jucător dintr-o echipă?",
+   "joacă pentru echipa lui",
+   [
+    "scrie rezultatul pe fișă",
+    "ține fanionul",
+    "fluieră"
+   ]
+  ],
+  [
+   "Ce înseamnă un turneu „fiecare cu fiecare”?",
+   "fiecare echipă joacă cu toate celelalte",
+   [
+    "fiecare echipă joacă doar cu o singură echipă",
+    "o echipă joacă singură",
+    "nimeni nu joacă"
+   ]
+  ],
+  [
+   "O echipă are 2 victorii. Câte puncte are?",
+   "6",
+   [
+    "2",
+    "3",
+    "4"
+   ]
+  ],
+  [
+   "O echipă are 3 egaluri. Câte puncte are?",
+   "3",
+   [
+    "9",
+    "0",
+    "6"
+   ]
+  ],
+  [
+   "O echipă are o victorie și un egal. Câte puncte are?",
+   "4",
+   [
+    "2",
+    "3",
+    "5"
+   ]
+  ],
+  [
+   "O echipă are o victorie și o înfrângere. Câte puncte are?",
+   "3",
+   [
+    "1",
+    "4",
+    "0"
+   ]
+  ],
+  [
+   "O echipă are 3 înfrângeri. Câte puncte are?",
+   "0",
+   [
+    "3",
+    "1",
+    "9"
+   ]
+  ],
+  [
+   "Cine câștigă turneul?",
+   "echipa cu cele mai multe puncte",
+   [
+    "echipa cu cei mai înalți jucători",
+    "echipa cu cele mai frumoase tricouri",
+    "echipa care strigă mai tare"
+   ]
+  ],
+  [
+   "Ce face o echipă care a pierdut un meci?",
+   "felicită adversarii",
+   [
+    "pleacă de la turneu supărată",
+    "se ceartă cu arbitrul",
+    "refuză să mai joace"
+   ]
+  ],
+  [
+   "Ce face o echipă care a câștigat un meci?",
+   "strânge mâna adversarilor",
+   [
+    "râde de echipa care a pierdut",
+    "se laudă",
+    "pleacă"
+   ]
+  ],
+  [
+   "Cine decide rezultatul unui meci?",
+   "golurile marcate",
+   [
+    "părerea spectatorilor",
+    "căpitanul",
+    "culoarea tricourilor"
+   ]
+  ],
+  [
+   "Rolurile de la turneu se schimbă între elevi.",
+   "adevărat",
+   [
+    "fals"
+   ]
+  ],
+  [
+   "Arbitrul de linie poate juca în același timp în meci.",
+   "fals",
+   [
+    "adevărat"
+   ]
+  ],
+  [
+   "Scorerul trebuie să fie atent tot meciul.",
+   "adevărat",
+   [
+    "fals"
+   ]
+  ],
+  [
+   "Ce scrie scorerul pe fișa meciului?",
+   "numele echipelor și scorul",
+   [
+    "numele spectatorilor și vârsta lor",
+    "culoarea mingii",
+    "vremea"
+   ]
+  ],
+  [
+   "Ce face arbitrul de linie dacă mingea iese pe tușă?",
+   "ridică fanionul",
+   [
+    "strigă la jucători",
+    "ia mingea acasă",
+    "nu face nimic"
+   ]
+  ],
+  [
+   "Ce rezultat e un egal?",
+   "2–2",
+   [
+    "3–1",
+    "1–0",
+    "0–2"
+   ]
+  ],
+  [
+   "Echipa A învinge echipa B cu 2–1. Câte puncte primește A?",
+   "3",
+   [
+    "2",
+    "1",
+    "0"
+   ]
+  ],
+  [
+   "Echipa A învinge echipa B cu 2–1. Câte puncte primește B?",
+   "0",
+   [
+    "1",
+    "2",
+    "3"
+   ]
+  ],
+  [
+   "Meciul se termină 0–0. Câte puncte primește fiecare echipă?",
+   "1",
+   [
+    "0",
+    "3",
+    "2"
+   ]
+  ],
+  [
+   "Unde se scriu punctele tuturor echipelor la turneu?",
+   "într-un clasament",
+   [
+    "pe mingea de joc",
+    "pe poartă",
+    "nicăieri"
+   ]
+  ],
+  [
+   "Ce faci când e rândul tău să fii scorer?",
+   "îmi fac treaba atent",
+   [
+    "mă joc pe telefon",
+    "plec",
+    "mă cert"
+   ]
+  ],
+  [
+   "Ce faci când e rândul tău să fii arbitru de linie?",
+   "urmăresc mingea și semnalizez cinstit",
+   [
+    "ajut doar echipa prietenilor mei",
+    "mă așez jos",
+    "plec acasă"
+   ]
+  ],
+  [
+   "Ce faci dacă nu ești de acord cu un semnal al arbitrului de linie?",
+   "accept și joc mai departe",
+   [
+    "strig la el până schimbă semnalul",
+    "plec",
+    "mă supăr"
+   ]
+  ],
+  [
+   "Câte echipe joacă într-un meci?",
+   "2",
+   [
+    "4",
+    "1",
+    "6"
+   ]
+  ],
+  [
+   "Ce primește echipa la o victorie?",
+   "3 puncte",
+   [
+    "1 punct",
+    "0 puncte",
+    "5 puncte"
+   ]
+  ],
+  [
+   "Ce primește echipa la un egal?",
+   "1 punct",
+   [
+    "3 puncte",
+    "0 puncte",
+    "2 puncte"
+   ]
+  ],
+  [
+   "Ce primește echipa la o înfrângere?",
+   "0 puncte",
+   [
+    "1 punct",
+    "3 puncte",
+    "2 puncte"
+   ]
+  ],
+  [
+   "Cine anunță criteriile de câștig ale turneului?",
+   "profesorul, de la început",
+   [
+    "spectatorii, la final",
+    "echipa care câștigă",
+    "nimeni"
+   ]
+  ],
+  [
+   "Ce înseamnă să fii corect ca arbitru de linie?",
+   "arăt ce am văzut, pentru oricare echipă",
+   [
+    "ajut echipa mea, chiar dacă greșesc",
+    "tac",
+    "plec"
+   ]
+  ],
+  [
+   "Ce poate folosi arbitrul de linie ca fanion, la școală?",
+   "un fanion sau o eșarfă colorată",
+   [
+    "o minge de baschet",
+    "un fluier",
+    "o carte"
+   ]
+  ],
+  [
+   "Ce face scorerul la fiecare gol?",
+   "îl notează imediat",
+   [
+    "îl uită și îl scrie la final, dacă își amintește",
+    "îl șterge",
+    "nimic"
+   ]
+  ],
+  [
+   "Ce faci dacă echipa ta a terminat pe ultimul loc?",
+   "felicit câștigătorii și mă bucur că am jucat",
+   [
+    "mă supăr pe toți colegii",
+    "plec",
+    "nu mai joc niciodată"
+   ]
+  ],
+  [
+   "Cine poate fi căpitan, prin rotație?",
+   "oricare elev",
+   [
+    "doar profesorul",
+    "doar arbitrul",
+    "nimeni"
+   ]
+  ],
+  [
+   "Ce e un clasament?",
+   "lista echipelor în ordinea punctelor",
+   [
+    "lista spectatorilor din tribună",
+    "o minge",
+    "o fentă"
+   ]
+  ],
+  [
+   "Ce face o echipă care așteaptă să joace la turneu?",
+   "așteaptă liniștită și încurajează",
+   [
+    "aleargă pe terenul pe care se joacă meciul",
+    "strigă la jucători",
+    "pleacă"
+   ]
+  ],
+  [
+   "Ce faci la sfârșitul unui meci de turneu?",
+   "dau mâna cu adversarii și cu arbitrii",
+   [
+    "plec repede, fără să salut pe nimeni",
+    "mă cert",
+    "arunc mingea"
+   ]
+  ],
+  [
+   "O victorie valorează mai mult decât un egal.",
+   "adevărat",
+   [
+    "fals"
+   ]
+  ],
+  [
+   "Un egal valorează mai mult decât o înfrângere.",
+   "adevărat",
+   [
+    "fals"
+   ]
+  ],
+  [
+   "Scorerul poate schimba scorul cum vrea el.",
+   "fals",
+   [
+    "adevărat"
+   ]
+  ],
+  [
+   "Ce rol are cel care ține fanionul?",
+   "arbitru de linie",
+   [
+    "scorer",
+    "portar",
+    "spectator"
+   ]
+  ]
+ ],
+ "normal": [
+  [
+   "4 echipe joacă „fiecare cu fiecare”. Câte meciuri joacă fiecare echipă?",
+   "3",
+   [
+    "4",
+    "2",
+    "6"
+   ]
+  ],
+  [
+   "4 echipe joacă „fiecare cu fiecare”. Câte meciuri se joacă în total?",
+   "6",
+   [
+    "4",
+    "3",
+    "12"
+   ]
+  ],
+  [
+   "3 echipe joacă „fiecare cu fiecare”. Câte meciuri se joacă în total?",
+   "3",
+   [
+    "6",
+    "2",
+    "9"
+   ]
+  ],
+  [
+   "O echipă are 2 victorii și un egal. Câte puncte are?",
+   "7",
+   [
+    "5",
+    "6",
+    "3"
+   ]
+  ],
+  [
+   "O echipă are o victorie și 2 egaluri. Câte puncte are?",
+   "5",
+   [
+    "3",
+    "7",
+    "4"
+   ]
+  ],
+  [
+   "O echipă are 2 egaluri și o înfrângere. Câte puncte are?",
+   "2",
+   [
+    "3",
+    "1",
+    "4"
+   ]
+  ],
+  [
+   "O echipă are 3 victorii. Câte puncte are?",
+   "9",
+   [
+    "3",
+    "6",
+    "12"
+   ]
+  ],
+  [
+   "O echipă are o victorie, un egal și o înfrângere. Câte puncte are?",
+   "4",
+   [
+    "3",
+    "5",
+    "2"
+   ]
+  ],
+  [
+   "Echipa A are 6 puncte, echipa B are 4 puncte. Cine e mai sus în clasament?",
+   "echipa A",
+   [
+    "echipa B",
+    "sunt la egalitate",
+    "nu se poate ști"
+   ]
+  ],
+  [
+   "Ce înseamnă „departajare”?",
+   "alegerea echipei mai bune când au aceleași puncte",
+   [
+    "eliminarea unui jucător pentru 2 minute",
+    "o lovitură liberă",
+    "un nou turneu"
+   ]
+  ],
+  [
+   "Când e nevoie de departajare?",
+   "când două echipe au aceleași puncte",
+   [
+    "când o echipă are mai multe puncte decât toate",
+    "niciodată",
+    "la fiecare meci"
+   ]
+  ],
+  [
+   "Ce criteriu se folosește primul pentru departajare, de obicei?",
+   "meciul direct dintre cele două echipe",
+   [
+    "numărul de jucători înalți din fiecare echipă",
+    "culoarea tricourilor",
+    "numele echipei"
+   ]
+  ],
+  [
+   "Ce înseamnă „meciul direct”?",
+   "rezultatul meciului dintre cele două echipe la egalitate",
+   [
+    "meciul cu cea mai slabă echipă din turneu",
+    "primul meci",
+    "ultimul meci"
+   ]
+  ],
+  [
+   "Ce înseamnă golaverajul?",
+   "golurile marcate minus golurile primite",
+   [
+    "numărul total de meciuri jucate de o echipă",
+    "golurile primite",
+    "punctele"
+   ]
+  ],
+  [
+   "O echipă a marcat 5 goluri și a primit 2. Care e golaverajul?",
+   "plus 3",
+   [
+    "plus 7",
+    "minus 3",
+    "2"
+   ]
+  ],
+  [
+   "O echipă a marcat 3 goluri și a primit 3. Care e golaverajul?",
+   "0",
+   [
+    "6",
+    "3",
+    "minus 3"
+   ]
+  ],
+  [
+   "O echipă a marcat 1 gol și a primit 4. Care e golaverajul?",
+   "minus 3",
+   [
+    "plus 3",
+    "plus 5",
+    "minus 5"
+   ]
+  ],
+  [
+   "Dacă meciul direct s-a terminat egal, ce criteriu urmează?",
+   "golaverajul",
+   [
+    "vârsta jucătorilor",
+    "numărul de cartonașe galbene ale spectatorilor",
+    "aruncarea banului, imediat"
+   ]
+  ],
+  [
+   "Dacă și golaverajul e egal, ce criteriu se poate folosi apoi?",
+   "mai multe goluri marcate",
+   [
+    "mai puține goluri marcate",
+    "mai mulți spectatori",
+    "numele echipei"
+   ]
+  ],
+  [
+   "De ce criteriile de departajare se anunță dinainte?",
+   "ca toți să știe regulile și să fie corect",
+   [
+    "ca profesorul să le poată schimba la final, după cum vrea",
+    "nu se anunță",
+    "ca să fie o surpriză"
+   ]
+  ],
+  [
+   "Ce înseamnă să te conformezi criteriilor de stabilire a câștigătorilor?",
+   "accepți clasamentul făcut după reguli",
+   [
+    "ceri schimbarea regulilor dacă echipa ta a pierdut",
+    "pleci",
+    "protestezi"
+   ]
+  ],
+  [
+   "Ce greșeală face o echipă care cere schimbarea regulilor la final?",
+   "nu respectă înțelegerea de la început",
+   [
+    "nicio greșeală, regulile se pot schimba oricând vrea cineva",
+    "e fair-play",
+    "ajută turneul"
+   ]
+  ],
+  [
+   "De ce rolurile se fac prin rotație?",
+   "ca fiecare să învețe toate rolurile",
+   [
+    "ca unii să joace mereu și alții niciodată",
+    "ca să fie mai greu",
+    "nu se fac"
+   ]
+  ],
+  [
+   "Ce face un arbitru de linie bun?",
+   "e atent, cinstit și semnalizează clar",
+   [
+    "ajută echipa colegilor lui de clasă, oricând",
+    "se uită în altă parte",
+    "strigă"
+   ]
+  ],
+  [
+   "Ce face un scorer bun?",
+   "notează corect fiecare gol și verifică la final",
+   [
+    "scrie scorul la sfârșit, din memorie, fără să noteze",
+    "ghicește",
+    "uită"
+   ]
+  ],
+  [
+   "De ce e important rolul scorerului?",
+   "fără el nu știm sigur rezultatul",
+   [
+    "nu e important, rezultatul se ghicește la final",
+    "ca să aibă ceva de făcut",
+    "ca să-l ajute pe portar"
+   ]
+  ],
+  [
+   "De ce e important rolul arbitrului de linie?",
+   "îl ajută pe arbitru să vadă ieșirile mingii",
+   [
+    "nu e important, poate lipsi oricând de la meci",
+    "marchează goluri",
+    "apără"
+   ]
+  ],
+  [
+   "Cine verifică fișa meciului la final?",
+   "scorerul, împreună cu profesorul",
+   [
+    "spectatorii, care votează rezultatul",
+    "nimeni",
+    "echipa care a pierdut"
+   ]
+  ],
+  [
+   "Ce scrie scorerul pe fișă, în afară de scor?",
+   "cine a marcat și în ce minut, dacă se cere",
+   [
+    "ce au mâncat jucătorii la micul dejun",
+    "vremea",
+    "culoarea porților"
+   ]
+  ],
+  [
+   "Ce faci ca scorer dacă nu ai văzut un gol?",
+   "întreb arbitrul",
+   [
+    "scriu ce cred eu, la întâmplare",
+    "nu scriu nimic",
+    "plec"
+   ]
+  ],
+  [
+   "Ce faci ca arbitru de linie dacă nu ești sigur că mingea a ieșit?",
+   "las arbitrul principal să decidă",
+   [
+    "ridic fanionul, la întâmplare, pentru echipa mea",
+    "plec",
+    "strig"
+   ]
+  ],
+  [
+   "Echipa A și echipa B au câte 4 puncte. A a învins B în meciul direct. Cine e mai sus?",
+   "echipa A",
+   [
+    "echipa B",
+    "sunt la egalitate perfectă",
+    "se dă cu banul"
+   ]
+  ],
+  [
+   "Echipa A și echipa B au câte 3 puncte, iar meciul direct a fost egal. A are golaverajul plus 2, B are minus 1. Cine e mai sus?",
+   "echipa A",
+   [
+    "echipa B",
+    "sunt egale",
+    "se rejoacă"
+   ]
+  ],
+  [
+   "De ce turneul „fiecare cu fiecare” e corect?",
+   "toate echipele au aceleași șanse și același număr de meciuri",
+   [
+    "doar cele mai bune echipe joacă mai multe meciuri",
+    "nu e corect",
+    "e mai scurt"
+   ]
+  ],
+  [
+   "Ce face echipa care nu joacă într-o rundă a turneului?",
+   "asigură arbitrul de linie sau scorerul",
+   [
+    "pleacă acasă pentru că nu are meci",
+    "se ceartă",
+    "doarme"
+   ]
+  ],
+  [
+   "De ce e bine ca fiecare elev să fie și arbitru de linie?",
+   "înțelege mai bine regulile și pe arbitri",
+   [
+    "ca să nu mai joace deloc fotbal",
+    "ca să obosească",
+    "nu e bine"
+   ]
+  ],
+  [
+   "Ce face un jucător dacă arbitrul de linie e colegul lui de clasă și a semnalizat împotriva lui?",
+   "acceptă calm, pentru că e rolul lui",
+   [
+    "se supără pe el și nu mai vorbește cu el",
+    "îl împinge",
+    "pleacă"
+   ]
+  ],
+  [
+   "Cum se calculează punctele unei echipe?",
+   "3 pentru fiecare victorie plus 1 pentru fiecare egal",
+   [
+    "1 pentru fiecare gol marcat, oricare ar fi rezultatul",
+    "3 pentru fiecare gol",
+    "1 pentru fiecare meci"
+   ]
+  ],
+  [
+   "Echipa A a câștigat 3–0, echipa B a câștigat 1–0. Câte puncte au primit?",
+   "câte 3 fiecare",
+   [
+    "A 3, B 1, pentru că A a marcat mai mult",
+    "A 9, B 3",
+    "A 3, B 0"
+   ]
+  ],
+  [
+   "De ce o victorie la scor mare nu aduce mai multe puncte?",
+   "orice victorie valorează 3 puncte",
+   [
+    "o victorie la scor mare aduce mereu 5 puncte",
+    "aduce",
+    "e greșeală"
+   ]
+  ],
+  [
+   "La ce folosește diferența de goluri?",
+   "la departajare, când punctele sunt egale",
+   [
+    "la stabilirea câștigătorului fiecărui meci, nu a turneului",
+    "la nimic",
+    "la cartonașe"
+   ]
+  ],
+  [
+   "Ce faci dacă echipa ta a pierdut la departajare?",
+   "accept, pentru că regulile au fost clare",
+   [
+    "spun că departajarea nu e corectă și refuz",
+    "plec",
+    "mă cert"
+   ]
+  ],
+  [
+   "Cum ar trebui să arate un clasament?",
+   "echipa, meciuri, victorii, egaluri, înfrângeri, goluri, puncte",
+   [
+    "doar numele echipelor, scrise în orice ordine",
+    "doar punctele",
+    "doar golurile"
+   ]
+  ],
+  [
+   "Ce rol are profesorul la turneu?",
+   "organizează, explică regulile și supraveghează",
+   [
+    "joacă în echipa care pierde, ca s-o ajute să câștige",
+    "nu are rol",
+    "doar fluieră"
+   ]
+  ],
+  [
+   "Ce face un căpitan bun la turneu?",
+   "își încurajează echipa și respectă adversarii",
+   [
+    "strigă la colegi când greșesc și îi ceartă",
+    "se laudă",
+    "pleacă"
+   ]
+  ],
+  [
+   "De ce trebuie ca fișa meciului să fie scrisă clar?",
+   "ca toți să poată citi rezultatul",
+   [
+    "ca s-o poată citi doar scorerul, nimeni altcineva",
+    "nu trebuie",
+    "ca să fie frumoasă"
+   ]
+  ],
+  [
+   "Ce se întâmplă dacă un scorer greșește scorul?",
+   "se verifică și se corectează cu arbitrul",
+   [
+    "rămâne așa, chiar dacă e greșit, pentru totdeauna",
+    "se anulează turneul",
+    "nimic"
+   ]
+  ],
+  [
+   "De ce nu ar trebui ca scorerul să fie dintr-o echipă care joacă în acel meci?",
+   "ca să fie corect cu ambele echipe",
+   [
+    "ca să poată ajuta echipa lui, dacă vrea",
+    "nu contează",
+    "ca să joace"
+   ]
+  ],
+  [
+   "Ce e mai important la turneul școlar?",
+   "să jucăm corect și să învățăm",
+   [
+    "să câștigăm cu orice preț, chiar și prin trișare",
+    "să ne certăm",
+    "să plângem"
+   ]
+  ],
+  [
+   "Cum arată un comportament asertiv la turneu?",
+   "spun calm ce gândesc și ascult și părerea altora",
+   [
+    "strig ca să mă audă toți și să am dreptate",
+    "tac mereu",
+    "jignesc"
+   ]
+  ],
+  [
+   "Echipa ta conduce în clasament înaintea ultimului meci. Ce faci?",
+   "joc la fel de corect",
+   [
+    "râd de celelalte echipe, pentru că am câștigat deja",
+    "nu mai joc",
+    "trișez"
+   ]
+  ],
+  [
+   "Ce faci dacă ai uitat ce rol ai în această rundă?",
+   "întreb profesorul",
+   [
+    "aleg rolul care îmi place mai mult, fără să întreb",
+    "plec",
+    "mă cert"
+   ]
+  ]
+ ],
+ "greu": [
+  [
+   "5 echipe joacă „fiecare cu fiecare”. Câte meciuri joacă fiecare echipă?",
+   "4",
+   [
+    "5",
+    "3",
+    "10"
+   ]
+  ],
+  [
+   "5 echipe joacă „fiecare cu fiecare”. Câte meciuri se joacă în total?",
+   "10",
+   [
+    "5",
+    "20",
+    "15"
+   ]
+  ],
+  [
+   "O echipă a jucat 3 meciuri și are 7 puncte. Ce rezultate a avut?",
+   "2 victorii și un egal",
+   [
+    "3 victorii",
+    "o victorie și 2 egaluri",
+    "3 egaluri"
+   ]
+  ],
+  [
+   "O echipă a jucat 3 meciuri și are 5 puncte. Ce rezultate a avut?",
+   "o victorie și 2 egaluri",
+   [
+    "2 victorii și o înfrângere",
+    "5 egaluri",
+    "o victorie"
+   ]
+  ],
+  [
+   "O echipă a jucat 3 meciuri și are 1 punct. Ce rezultate a avut?",
+   "un egal și 2 înfrângeri",
+   [
+    "o victorie și 2 înfrângeri",
+    "3 egaluri",
+    "3 înfrângeri"
+   ]
+  ],
+  [
+   "O echipă a jucat 3 meciuri și are 6 puncte. Ce rezultate a putut avea?",
+   "2 victorii și o înfrângere",
+   [
+    "3 victorii, fără nicio înfrângere",
+    "6 egaluri",
+    "2 egaluri"
+   ]
+  ],
+  [
+   "De ce o echipă cu 3 meciuri nu poate avea 8 puncte?",
+   "cu 3 victorii are 9, cu 2 victorii și un egal are 7",
+   [
+    "poate avea, dacă a marcat foarte multe goluri",
+    "poate, cu 2 victorii",
+    "e posibil oricând"
+   ]
+  ],
+  [
+   "Echipa A: 2 victorii, o înfrângere. Echipa B: o victorie, 3 egaluri. Cine are mai multe puncte?",
+   "sunt egale, câte 6 puncte",
+   [
+    "echipa A, pentru că are mai multe victorii",
+    "echipa B",
+    "nu se poate ști"
+   ]
+  ],
+  [
+   "A și B au câte 6 puncte. A a pierdut meciul direct cu B. Cine e mai sus, dacă primul criteriu e meciul direct?",
+   "echipa B",
+   [
+    "echipa A",
+    "sunt egale",
+    "se rejoacă meciul"
+   ]
+  ],
+  [
+   "A și B au câte 4 puncte, meciul direct a fost 1–1. A are golaverajul plus 3, B are plus 3. A a marcat 6 goluri, B a marcat 4. Cine e mai sus?",
+   "echipa A",
+   [
+    "echipa B",
+    "sunt egale",
+    "nu se poate ști"
+   ]
+  ],
+  [
+   "O echipă a câștigat 4–1, a pierdut 0–2 și a făcut 1–1. Care e golaverajul?",
+   "plus 1",
+   [
+    "plus 3",
+    "minus 1",
+    "0"
+   ]
+  ],
+  [
+   "O echipă a câștigat 4–1, a pierdut 0–2 și a făcut 1–1. Câte puncte are?",
+   "4",
+   [
+    "3",
+    "5",
+    "7"
+   ]
+  ],
+  [
+   "O echipă a marcat 7 goluri și a primit 7. Ce știm sigur?",
+   "golaverajul e 0",
+   [
+    "a câștigat toate meciurile",
+    "a pierdut toate meciurile",
+    "are 7 puncte"
+   ]
+  ],
+  [
+   "De ce meciul direct e un criteriu corect de departajare?",
+   "arată care echipă a fost mai bună când s-au întâlnit",
+   [
+    "e criteriul cel mai rapid, dar nu are legătură cu jocul",
+    "nu e corect",
+    "e la întâmplare"
+   ]
+  ],
+  [
+   "De ce golaverajul spune ceva despre o echipă?",
+   "arată dacă a marcat mai mult decât a primit",
+   [
+    "arată câți jucători înalți are echipa",
+    "nu spune nimic",
+    "arată punctele"
+   ]
+  ],
+  [
+   "Ce greșeli pot strica un turneu corect?",
+   "reguli neanunțate, scor notat greșit, semnale necinstite",
+   [
+    "roluri prin rotație, clasament clar, criterii anunțate dinainte",
+    "fair-play",
+    "încurajări"
+   ]
+  ],
+  [
+   "Ce faci dacă observi că scorerul a notat greșit un gol, în favoarea echipei tale?",
+   "îi spun, ca să corecteze",
+   [
+    "tac, pentru că ne avantajează",
+    "râd",
+    "plec"
+   ]
+  ],
+  [
+   "Ce arată un elev care semnalizează corect împotriva propriei echipe?",
+   "cinste și fair-play",
+   [
+    "slăbiciune și lipsă de curaj",
+    "nimic",
+    "trădare"
+   ]
+  ],
+  [
+   "De ce un turneu are nevoie de criterii de departajare?",
+   "două echipe pot termina cu aceleași puncte",
+   [
+    "pentru că fiecare meci se termină la egalitate, mereu",
+    "nu are nevoie",
+    "ca să fie mai lung"
+   ]
+  ],
+  [
+   "Ce se întâmplă dacă criteriile se stabilesc abia după ultimul meci?",
+   "unii pot crede că s-au ales ca să ajute o echipă",
+   [
+    "e cel mai corect mod, pentru că știm deja rezultatele",
+    "nimic",
+    "e mai simplu"
+   ]
+  ],
+  [
+   "Cum îți arăți conformarea față de criterii dacă echipa ta a pierdut la golaveraj?",
+   "accept rezultatul și felicit câștigătorii",
+   [
+    "cer să se schimbe criteriul în meciul direct",
+    "plec",
+    "mă cert"
+   ]
+  ],
+  [
+   "De ce un arbitru de linie nu decide singur, ci îl ajută pe arbitru?",
+   "arbitrul principal ia decizia finală",
+   [
+    "arbitrul de linie decide totul, arbitrul doar fluieră",
+    "nu îl ajută",
+    "e la fel"
+   ]
+  ],
+  [
+   "Ce poate face arbitrul principal dacă nu a văzut o ieșire a mingii?",
+   "se uită la fanionul arbitrului de linie",
+   [
+    "întreabă spectatorii și face ce spun ei",
+    "ghicește",
+    "oprește turneul"
+   ]
+  ],
+  [
+   "Ce combinație de roluri arată o rotație corectă pentru 3 runde?",
+   "fiecare elev e, pe rând, jucător, arbitru de linie și scorer",
+   [
+    "același elev e scorer în toate rundele, ca să nu greșească",
+    "nimeni nu are rol",
+    "toți sunt scoreri"
+   ]
+  ],
+  [
+   "Ce face un scorer care vede o greșeală pe fișa altui scorer?",
+   "îi spune politicos și verifică împreună cu el",
+   [
+    "o corectează singur, fără să spună nimănui",
+    "râde",
+    "o rupe"
+   ]
+  ],
+  [
+   "De ce rolurile la turneu ne învață responsabilitate?",
+   "alții se bazează pe noi să ne facem treaba",
+   [
+    "rolurile nu au legătură cu responsabilitatea",
+    "nu ne învață",
+    "ca să obosim"
+   ]
+  ],
+  [
+   "Ce înseamnă „autoorganizare” la turneu?",
+   "elevii își împart rolurile și respectă regulile singuri",
+   [
+    "profesorul face totul, elevii doar se uită",
+    "nimeni nu organizează",
+    "e haos"
+   ]
+  ],
+  [
+   "Ce faci dacă două echipe se ceartă pe un rezultat?",
+   "chem profesorul și verificăm fișa",
+   [
+    "iau partea echipei prietenilor mei",
+    "mă cert și eu",
+    "plec"
+   ]
+  ],
+  [
+   "Echipa A are 7 puncte, echipa B are 7 puncte, echipa C are 4 puncte. Ce trebuie făcut?",
+   "departajarea între A și B",
+   [
+    "departajarea între toate trei echipele",
+    "nimic",
+    "se rejoacă tot turneul"
+   ]
+  ],
+  [
+   "Ce rol e potrivit pentru un elev pe care îl doare puțin piciorul și nu poate alerga?",
+   "scorer, după ce i-a spus profesorului",
+   [
+    "arbitru de linie, care aleargă de-a lungul terenului",
+    "portar",
+    "atacant"
+   ]
+  ],
+  [
+   "De ce e bine ca elevul care nu se simte bine să-i spună profesorului?",
+   "profesorul îl poate ajuta și îi poate da alt rol",
+   [
+    "ca să fie certat și trimis acasă",
+    "nu e bine",
+    "ca să joace mai mult"
+   ]
+  ],
+  [
+   "Ce scrie corect într-un clasament: echipa A, 3 meciuri, 2 victorii, 1 egal, 0 înfrângeri?",
+   "7 puncte",
+   [
+    "6 puncte",
+    "9 puncte",
+    "5 puncte"
+   ]
+  ],
+  [
+   "Ce scrie corect într-un clasament: echipa B, 3 meciuri, 0 victorii, 2 egaluri, 1 înfrângere?",
+   "2 puncte",
+   [
+    "0 puncte",
+    "3 puncte",
+    "1 punct"
+   ]
+  ],
+  [
+   "De ce clasamentul arată și meciurile jucate?",
+   "ca să știm că toate echipele au jucat la fel de mult",
+   [
+    "ca să știm câți spectatori au venit la fiecare meci",
+    "nu arată",
+    "ca să fie mai lung"
+   ]
+  ],
+  [
+   "Cum arată un comportament asertiv al căpitanului care nu e de acord cu un rezultat?",
+   "întreabă calm profesorul și acceptă răspunsul",
+   [
+    "strigă în fața tuturor că s-a furat meciul",
+    "pleacă cu echipa",
+    "jignește"
+   ]
+  ],
+  [
+   "Ce faci dacă colegul tău refuză să fie scorer când e rândul lui?",
+   "îi amintesc calm că e rolul lui azi",
+   [
+    "fac eu toate rolurile, mereu, în locul lui",
+    "mă cert",
+    "îl cert"
+   ]
+  ],
+  [
+   "De ce o echipă care pierde un meci poate totuși câștiga turneul?",
+   "contează punctele din toate meciurile",
+   [
+    "nu poate, cine pierde un meci e eliminat",
+    "e noroc",
+    "e regula"
+   ]
+  ],
+  [
+   "Ce faci dacă echipa ta a câștigat turneul?",
+   "mă bucur și îi felicit pe toți participanții",
+   [
+    "râd de echipele care au pierdut și mă laud",
+    "plec",
+    "mă cert"
+   ]
+  ],
+  [
+   "De ce trebuie ca toți să știe punctajul 3-1-0 dinainte?",
+   "ca să înțeleagă clasamentul și să-l accepte",
+   [
+    "ca să poată schimba punctajul în timpul turneului",
+    "nu trebuie",
+    "e secret"
+   ]
+  ],
+  [
+   "Ce faci ca arbitru de linie când mingea e pe linie, nu complet afară?",
+   "nu ridic fanionul, mingea e încă în joc",
+   [
+    "ridic fanionul, pentru că a atins linia",
+    "strig",
+    "plec"
+   ]
+  ],
+  [
+   "Când este mingea afară din teren?",
+   "când a trecut complet de linie",
+   [
+    "când a atins linia doar puțin",
+    "când e lângă linie",
+    "când sare"
+   ]
+  ],
+  [
+   "Ce faci la sfârșitul turneului, dacă ai fost scorer?",
+   "predau fișele profesorului",
+   [
+    "le păstrez pentru mine acasă",
+    "le arunc",
+    "le rup"
+   ]
+  ],
+  [
+   "Cum se pregătește un turneu bun?",
+   "echipe egale, roluri împărțite, reguli anunțate",
+   [
+    "echipe alese de cel mai bun jucător, fără reguli",
+    "fără roluri",
+    "fără arbitri"
+   ]
+  ],
+  [
+   "De ce echipele dintr-un turneu școlar trebuie să fie echilibrate?",
+   "ca meciurile să fie interesante și corecte",
+   [
+    "ca o echipă să câștige ușor toate meciurile",
+    "nu trebuie",
+    "ca să fie mai scurt"
+   ]
+  ],
+  [
+   "Ce face profesorul dacă un elev semnalizează necinstit ca arbitru de linie?",
+   "îi explică de ce e important să fie corect",
+   [
+    "îl felicită pentru că și-a ajutat echipa",
+    "nimic",
+    "îl lasă"
+   ]
+  ],
+  [
+   "O echipă are 2 victorii la 1–0 și o înfrângere la 0–5. Care e golaverajul?",
+   "minus 3",
+   [
+    "plus 3",
+    "plus 2",
+    "minus 5"
+   ]
+  ],
+  [
+   "O echipă are 2 victorii la 1–0 și o înfrângere la 0–5. Câte puncte are?",
+   "6",
+   [
+    "3",
+    "2",
+    "9"
+   ]
+  ],
+  [
+   "Echipa A are golaverajul plus 4, echipa B are plus 1. Au aceleași puncte și meciul direct a fost egal. Cine e mai sus?",
+   "echipa A",
+   [
+    "echipa B",
+    "sunt egale",
+    "se rejoacă"
+   ]
+  ],
+  [
+   "De ce rezultatul de pe fișa meciului trebuie semnat sau confirmat?",
+   "ca toți să fie de acord că e corect",
+   [
+    "ca să fie mai frumoasă fișa",
+    "nu trebuie",
+    "ca să fie mai lungă"
+   ]
+  ],
+  [
+   "Ce faci dacă ai fost arbitru de linie și ai greșit un semnal?",
+   "recunosc și învăț pentru data viitoare",
+   [
+    "mă prefac că nu am greșit și dau vina pe alții",
+    "plec",
+    "mă supăr"
+   ]
+  ],
+  [
+   "Cum îți ajuți colegul care e prima dată scorer?",
+   "îi arăt cum se completează fișa",
+   [
+    "îl las singur să se descurce, chiar dacă greșește",
+    "râd de el",
+    "îi iau fișa"
+   ]
+  ],
+  [
+   "De ce victoria aduce 3 puncte, iar egalul doar 1?",
+   "ca echipele să încerce să câștige, nu doar să nu piardă",
+   [
+    "ca egalurile să valoreze mai mult decât victoriile",
+    "e la întâmplare",
+    "nu e așa"
+   ]
+  ]
+ ]
+}

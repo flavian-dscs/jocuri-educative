@@ -1,0 +1,1396 @@
+{
+ "id": "3-minihandbal-portarul",
+ "titlu": "Portarul: poziția, deplasarea în poartă, prinderea și respingerea mingii",
+ "clasa": 3,
+ "materie": "minihandbal",
+ "usor": [
+  [
+   "Cine apără poarta?",
+   "portarul",
+   [
+    "arbitrul de la masă, cu foaia de joc",
+    "căpitanul echipei adverse",
+    "spectatorul din primul rând"
+   ]
+  ],
+  [
+   "Unde joacă portarul?",
+   "în semicerc",
+   [
+    "la linia de centru, lângă arbitru",
+    "pe banca de rezerve, așezat",
+    "în tribună, lângă spectatori"
+   ]
+  ],
+  [
+   "Cu ce poate apăra portarul în semicerc?",
+   "cu orice parte a corpului",
+   [
+    "doar cu un singur deget, foarte atent",
+    "doar cu capul, din săritură",
+    "doar cu cotul, ținut lângă corp"
+   ]
+  ],
+  [
+   "Poate portarul apăra cu picioarele în semicerc?",
+   "da",
+   [
+    "nu, niciodată, nici măcar o dată",
+    "doar în pauza dintre reprize",
+    "doar dacă arbitrul îi dă voie cu fluierul"
+   ]
+  ],
+  [
+   "Unde stă portarul la aruncările de la distanță?",
+   "un pas în fața porții",
+   [
+    "în fundul porții, lipit de plasă",
+    "la linia de centru, departe",
+    "în semicercul adversarilor"
+   ]
+  ],
+  [
+   "Cum sunt brațele portarului în poziția de bază?",
+   "sus, lateral",
+   [
+    "jos, pe lângă corp, moi",
+    "la spate, prinse una de alta",
+    "încrucișate pe piept, strâns"
+   ]
+  ],
+  [
+   "Cum sunt genunchii portarului?",
+   "puțin îndoiți",
+   [
+    "complet întinși și țepeni",
+    "pe parchet, în genunchi",
+    "lipiți unul de altul cu putere"
+   ]
+  ],
+  [
+   "Spre ce privesc palmele portarului?",
+   "spre minge",
+   [
+    "spre tavanul sălii",
+    "spre propria poartă, în spate",
+    "spre banca de rezerve"
+   ]
+  ],
+  [
+   "Ce face portarul când adversarul aruncă de aproape?",
+   "iese spre el",
+   [
+    "se ascunde în fundul porții",
+    "se întoarce cu spatele la el",
+    "se așază jos, în poartă"
+   ]
+  ],
+  [
+   "De ce iese portarul spre aruncător?",
+   "acoperă mai mult din poartă",
+   [
+    "ca să plece de lângă poartă",
+    "ca să-l lovească pe aruncător",
+    "ca să se odihnească puțin"
+   ]
+  ],
+  [
+   "Cum se mișcă portarul în fața porții?",
+   "lateral, cu pași adăugați",
+   [
+    "înainte, până la linia de centru",
+    "sărind într-un picior, pe loc",
+    "târându-se pe parchet, încet"
+   ]
+  ],
+  [
+   "Pe ce formă se mișcă portarul în fața porții?",
+   "pe un arc",
+   [
+    "pe o linie dreaptă, spre centru",
+    "în cerc, în jurul porții",
+    "în zigzag, prin tot terenul"
+   ]
+  ],
+  [
+   "Ce urmărește mereu portarul?",
+   "mingea",
+   [
+    "ceasul de pe peretele sălii",
+    "spectatorii din tribună",
+    "banca adversarilor"
+   ]
+  ],
+  [
+   "Unde se așază portarul?",
+   "între minge și mijlocul porții",
+   [
+    "în spatele porții, lângă plasă",
+    "pe linia de centru a terenului",
+    "lângă arbitrul de la masă"
+   ]
+  ],
+  [
+   "Câte feluri de mingi vin spre portar, după înălțime?",
+   "trei: înalte, medii, joase",
+   [
+    "una singură, mereu la fel",
+    "zece, de toate culorile",
+    "două: rotunde și pătrate"
+   ]
+  ],
+  [
+   "Cum prinde portarul o minge înaltă?",
+   "cu ambele mâini, sus",
+   [
+    "cu un singur picior, ridicat",
+    "cu capul, lovind-o înapoi",
+    "cu spatele, întorcându-se"
+   ]
+  ],
+  [
+   "Cum prinde portarul o minge medie?",
+   "la piept",
+   [
+    "cu genunchiul, ridicat",
+    "cu piciorul, ca la fotbal",
+    "cu spatele, aplecat"
+   ]
+  ],
+  [
+   "Cum prinde portarul o minge joasă?",
+   "aplecat",
+   [
+    "sărind cât mai sus",
+    "stând drept, cu brațele sus",
+    "întors cu spatele la minge"
+   ]
+  ],
+  [
+   "Cum stau picioarele la mingea joasă?",
+   "apropiate",
+   [
+    "foarte depărtate, ca la sfoară",
+    "unul ridicat în aer",
+    "încrucișate, ca la dans"
+   ]
+  ],
+  [
+   "De ce apropie portarul picioarele la mingea joasă?",
+   "ca mingea să nu treacă printre ele",
+   [
+    "ca să cadă mai ușor pe parchet",
+    "ca să sară mai sus după minge",
+    "ca să alerge mai repede afară"
+   ]
+  ],
+  [
+   "Ce face portarul dacă nu poate prinde mingea?",
+   "o respinge",
+   [
+    "o lasă să intre în poartă",
+    "se întoarce cu spatele",
+    "iese din poartă și pleacă"
+   ]
+  ],
+  [
+   "Cu ce respinge portarul mingea?",
+   "cu brațele sau cu picioarele",
+   [
+    "doar cu urechile, foarte atent",
+    "doar cu bărbia, de sus",
+    "doar cu spatele, întors"
+   ]
+  ],
+  [
+   "Cu ce respinge portarul o minge joasă spre colț?",
+   "cu piciorul",
+   [
+    "cu capul, aplecat",
+    "cu umărul, din culcat",
+    "cu nasul, de aproape"
+   ]
+  ],
+  [
+   "Ce face portarul după ce prinde mingea?",
+   "o pasează repede unui coleg",
+   [
+    "o ține până la sfârșitul meciului",
+    "iese cu ea din teren",
+    "o aruncă spre propria poartă"
+   ]
+  ],
+  [
+   "Cum se numește pasa portarului după apărare?",
+   "degajare",
+   [
+    "dribling multiplu din alergare",
+    "eliminare de un minut",
+    "schimbare fată cu fată"
+   ]
+  ],
+  [
+   "Ce pornește degajarea portarului?",
+   "contraatacul",
+   [
+    "pauza dintre reprize",
+    "sfârșitul meciului",
+    "schimbarea arbitrilor"
+   ]
+  ],
+  [
+   "Poate portarul ieși din semicerc cu mingea în mână?",
+   "nu",
+   [
+    "da, oricând vrea",
+    "da, dacă aleargă repede",
+    "da, dacă strigă înainte"
+   ]
+  ],
+  [
+   "Portarul poate apăra și cu picioarele în semicerc.",
+   "adevărat",
+   [
+    "fals"
+   ]
+  ],
+  [
+   "Portarul stă cu brațele jos, pe lângă corp.",
+   "fals",
+   [
+    "adevărat"
+   ]
+  ],
+  [
+   "La mingea joasă, portarul apropie picioarele.",
+   "adevărat",
+   [
+    "fals"
+   ]
+  ],
+  [
+   "Portarul se mișcă lateral, urmărind mingea.",
+   "adevărat",
+   [
+    "fals"
+   ]
+  ],
+  [
+   "Portarul iese din semicerc cu mingea în mână.",
+   "fals",
+   [
+    "adevărat"
+   ]
+  ],
+  [
+   "Degajarea e o pasă rapidă spre un coleg.",
+   "adevărat",
+   [
+    "fals"
+   ]
+  ],
+  [
+   "Ce emoji arată mănușile portarului?",
+   "🧤",
+   [
+    "🧦",
+    "🧢",
+    "👟"
+   ]
+  ],
+  [
+   "Ce emoji arată poarta apărată de portar?",
+   "🥅",
+   [
+    "🏀",
+    "🎳",
+    "⛳"
+   ]
+  ],
+  [
+   "Cu ce mingi exersează portarul la început?",
+   "moi",
+   [
+    "grele, de metal",
+    "foarte tari, de piatră",
+    "ude și alunecoase"
+   ]
+  ],
+  [
+   "Spre ce nu aruncă niciodată colegii la antrenament?",
+   "spre capul portarului",
+   [
+    "spre colțurile porții",
+    "spre picioarele portarului",
+    "spre mâinile portarului"
+   ]
+  ],
+  [
+   "Ce face portarul dacă îl lovește mingea și îl doare?",
+   "spune profesorului",
+   [
+    "continuă și ascunde durerea",
+    "pleacă fără să spună nimic",
+    "aruncă mingea în aruncător"
+   ]
+  ],
+  [
+   "Ce face portarul cu mingea rămasă în semicerc?",
+   "o recuperează",
+   [
+    "o lasă acolo, pentru adversari",
+    "o lovește spre propria poartă",
+    "o ascunde sub tricou"
+   ]
+  ],
+  [
+   "De ce portarul e numit primul atacant?",
+   "el pornește atacul cu degajarea",
+   [
+    "el aleargă primul la poarta adversă",
+    "el marchează toate golurile",
+    "el stă mereu în atac"
+   ]
+  ],
+  [
+   "De ce portarul e numit ultimul apărător?",
+   "e ultimul înaintea porții",
+   [
+    "pentru că intră ultimul pe teren",
+    "pentru că e cel mai înalt",
+    "pentru că apără doar la sfârșit"
+   ]
+  ],
+  [
+   "Ce face portarul înainte de o aruncare?",
+   "se pregătește în poziție",
+   [
+    "se întoarce cu spatele la minge",
+    "se așază jos pe parchet",
+    "se uită la tribună"
+   ]
+  ],
+  [
+   "Ce face portarul cu ochii?",
+   "urmărește mingea",
+   [
+    "îi închide de frică",
+    "se uită la bancă",
+    "se uită în tavan"
+   ]
+  ],
+  [
+   "Unde își ține portarul greutatea?",
+   "pe partea din față a tălpii",
+   [
+    "pe călcâie, cu vârfurile sus",
+    "pe un singur picior, celălalt sus",
+    "pe plasă, sprijinit de poartă"
+   ]
+  ],
+  [
+   "Cine poate fi portar la minihandbal?",
+   "un băiat sau o fată",
+   [
+    "doar un adult, profesorul",
+    "doar arbitrul de la masă",
+    "doar cel mai înalt băiat"
+   ]
+  ],
+  [
+   "Ce face un portar curajos?",
+   "se aruncă după minge, în siguranță",
+   [
+    "fuge din poartă când vine mingea",
+    "stă cu spatele la aruncător",
+    "închide ochii la fiecare aruncare"
+   ]
+  ],
+  [
+   "Ce face portarul după o paradă frumoasă?",
+   "degajează repede",
+   [
+    "se oprește să se laude",
+    "aruncă mingea în tribună",
+    "se așază în poartă"
+   ]
+  ],
+  [
+   "Ce poartă portarul ca să fie recunoscut?",
+   "un tricou de altă culoare",
+   [
+    "o pălărie de soare, mare",
+    "un costum de baie",
+    "un fular lung, de iarnă"
+   ]
+  ],
+  [
+   "Ce înseamnă o paradă a portarului?",
+   "o apărare reușită",
+   [
+    "un gol primit",
+    "o pasă greșită",
+    "o ieșire din teren"
+   ]
+  ],
+  [
+   "Ce face portarul când mingea e la cealaltă poartă?",
+   "rămâne atent, în poartă",
+   [
+    "pleacă să bea apă la bancă",
+    "se culcă în poartă",
+    "iese din teren"
+   ]
+  ],
+  [
+   "Portarul are un rol important în echipă.",
+   "adevărat",
+   [
+    "fals"
+   ]
+  ],
+  [
+   "Ce face portarul cu mingea înaltă pe care n-o poate prinde?",
+   "o respinge cu brațele",
+   [
+    "o lasă să intre liniștit",
+    "o lovește cu capul în poartă",
+    "se ferește de ea"
+   ]
+  ]
+ ],
+ "normal": [
+  [
+   "Cum arată poziția fundamentală a portarului la aruncarea de la distanță?",
+   "brațele sus, genunchii puțin îndoiți",
+   [
+    "brațele jos, genunchii întinși țepeni",
+    "culcat în poartă, cu ochii închiși",
+    "stând pe un picior, cu brațele la spate"
+   ]
+  ],
+  [
+   "Cum se schimbă poziția portarului la aruncarea de la semicerc?",
+   "iese spre aruncător",
+   [
+    "se retrage lângă plasă",
+    "se întoarce cu spatele",
+    "se așază pe linia porții"
+   ]
+  ],
+  [
+   "De ce portarul acoperă mai mult din poartă când iese?",
+   "e mai aproape de minge",
+   [
+    "poarta devine mai mare",
+    "aruncătorul vede mai mult loc liber",
+    "mingea zboară mai încet"
+   ]
+  ],
+  [
+   "Ce sunt pașii adăugați ai portarului?",
+   "pași laterali, fără încrucișare",
+   [
+    "pași înainte, spre linia de centru",
+    "sărituri pe un singur picior",
+    "rostogoliri în poartă"
+   ]
+  ],
+  [
+   "De ce nu își încrucișează portarul picioarele?",
+   "ar pierde echilibrul",
+   [
+    "ar fi mult mai rapid așa",
+    "ar acoperi mai mult din poartă",
+    "ar putea prinde mai bine mingea"
+   ]
+  ],
+  [
+   "Unde e locul portarului când mingea e în stânga terenului?",
+   "spre stânga porții",
+   [
+    "în colțul din dreapta, departe",
+    "la linia de centru",
+    "în spatele porții"
+   ]
+  ],
+  [
+   "De ce se așază portarul între minge și mijlocul porții?",
+   "acoperă cel mai bine poarta",
+   [
+    "lasă mai mult loc aruncătorului",
+    "ca să vadă mai bine tribuna",
+    "ca să fie mai aproape de bancă"
+   ]
+  ],
+  [
+   "Ce face portarul cu palmele la mingea înaltă?",
+   "le face pâlnie",
+   [
+    "le strânge pumn, ca să lovească",
+    "le ține drepte, ca un zid tare",
+    "le ascunde la spate"
+   ]
+  ],
+  [
+   "Ce fac coatele la prinderea mingii medii?",
+   "amortizează",
+   [
+    "rămân țepene și împing mingea",
+    "se lipesc de spate",
+    "se ridică deasupra capului"
+   ]
+  ],
+  [
+   "Ce fac palmele la mingea joasă?",
+   "sunt lipite, ca o lopățică",
+   [
+    "sunt ridicate sus, deasupra capului",
+    "sunt strânse pumn, foarte tare",
+    "sunt ascunse în buzunare"
+   ]
+  ],
+  [
+   "Când respinge portarul mingea cu brațele?",
+   "la mingile înalte",
+   [
+    "la mingile rostogolite pe jos",
+    "când stă pe bancă",
+    "niciodată, doar cu capul"
+   ]
+  ],
+  [
+   "Când respinge portarul mingea cu piciorul?",
+   "la mingile joase, spre colț",
+   [
+    "la mingile foarte înalte, sus",
+    "când mingea e în mâna lui",
+    "niciodată, e interzis"
+   ]
+  ],
+  [
+   "Când folosește portarul și brațul, și piciorul?",
+   "la mingile la jumătatea înălțimii",
+   [
+    "la mingile care trec peste poartă",
+    "la mingile ieșite din teren",
+    "la mingile din mâinile colegilor"
+   ]
+  ],
+  [
+   "Cum respinge portarul cu brațul și piciorul?",
+   "cu cele din aceeași parte",
+   [
+    "brațul stâng și piciorul drept, pe rând",
+    "doar piciorul, brațul stă jos",
+    "doar brațul, piciorul stă sus"
+   ]
+  ],
+  [
+   "Ce înseamnă recuperarea mingii?",
+   "ia mingea din semicerc",
+   [
+    "portarul aruncă mingea în tribună",
+    "portarul iese din teren cu mingea",
+    "portarul lasă mingea adversarilor"
+   ]
+  ],
+  [
+   "Ce înseamnă degajarea mingii?",
+   "o pasă rapidă spre un coleg",
+   [
+    "o aruncare spre propria poartă",
+    "o ieșire cu mingea din semicerc",
+    "ținerea mingii până la pauză"
+   ]
+  ],
+  [
+   "De ce degajarea trebuie să fie rapidă?",
+   "adversarii nu s-au întors în apărare",
+   [
+    "ca să obosească mai repede portarul",
+    "pentru că mingea e fierbinte",
+    "pentru că regula cere un minut"
+   ]
+  ],
+  [
+   "Ce face portarul înainte de degajare?",
+   "privește cine e liber",
+   [
+    "închide ochii și aruncă",
+    "se întoarce cu spatele la teren",
+    "se așază jos pe minge"
+   ]
+  ],
+  [
+   "Ce greșeală face portarul care iese din semicerc cu mingea?",
+   "încalcă regula",
+   [
+    "apără mult mai bine poarta",
+    "nu face nicio greșeală",
+    "marchează sigur un gol"
+   ]
+  ],
+  [
+   "De ce portarul apără și cu picioarele?",
+   "mingile joase ajung repede jos",
+   [
+    "picioarele sunt mai lungi decât mâinile, mereu",
+    "e singurul mod de a apăra",
+    "pentru că mâinile îi sunt obosite"
+   ]
+  ],
+  [
+   "Ce face un portar bun cu ochii, la o aruncare?",
+   "urmărește mingea până la capăt",
+   [
+    "închide ochii când vine mingea",
+    "se uită la aruncător, nu la minge",
+    "se uită la banca de rezerve"
+   ]
+  ],
+  [
+   "Ce face portarul după ce respinge mingea?",
+   "se ridică repede",
+   [
+    "rămâne jos, să se odihnească",
+    "iese din poartă supărat",
+    "se ceartă cu apărătorii"
+   ]
+  ],
+  [
+   "De ce portarul trebuie să fie curajos, dar atent?",
+   "ca să apere fără să se lovească",
+   [
+    "ca să se lovească cât mai des",
+    "ca să sperie aruncătorii",
+    "nu trebuie să fie atent"
+   ]
+  ],
+  [
+   "Ce face echipa ca să-l ajute pe portar?",
+   "apără bine",
+   [
+    "stă pe loc și privește",
+    "pleacă din apărare",
+    "se ceartă cu el după fiecare gol"
+   ]
+  ],
+  [
+   "Ce face portarul când mingea e în dreapta terenului?",
+   "se mută spre dreapta porții",
+   [
+    "rămâne în stânga, departe",
+    "iese spre centru",
+    "se așază jos"
+   ]
+  ],
+  [
+   "De ce colegii nu aruncă spre capul portarului la antrenament?",
+   "îl pot lovi și îl pot speria",
+   [
+    "așa se antrenează cel mai bine",
+    "capul apără cel mai bine",
+    "pentru că poarta e mai mică"
+   ]
+  ],
+  [
+   "Ce face portarul cu o minge medie, venită direct în piept?",
+   "o prinde și o amortizează",
+   [
+    "o lovește cu pumnul în tavan",
+    "o lasă să sară înapoi",
+    "se ferește de ea"
+   ]
+  ],
+  [
+   "Ce face portarul cu o minge joasă, rostogolită?",
+   "se apleacă și o ia",
+   [
+    "sare cât mai sus peste ea",
+    "o lovește cu capul",
+    "o lasă să treacă"
+   ]
+  ],
+  [
+   "Cum se pregătește portarul de antrenament?",
+   "se încălzește bine",
+   [
+    "nu se încălzește deloc",
+    "doarme în poartă",
+    "aleargă un maraton"
+   ]
+  ],
+  [
+   "De ce poziția portarului are genunchii îndoiți?",
+   "pornește repede în orice parte",
+   [
+    "ca să obosească mai repede",
+    "ca să pară mai mic",
+    "ca să nu se mai poată mișca"
+   ]
+  ],
+  [
+   "Ce face portarul după un gol primit?",
+   "se concentrează din nou",
+   [
+    "se supără și iese din teren",
+    "se ceartă cu colegii",
+    "aruncă mingea în tribună"
+   ]
+  ],
+  [
+   "Ce face portarul când adversarul driblează spre el, singur?",
+   "iese puțin spre el",
+   [
+    "fuge în fundul porții",
+    "se întoarce cu spatele",
+    "se așază jos"
+   ]
+  ],
+  [
+   "Ce face portarul ca să comunice cu apărarea?",
+   "le vorbește",
+   [
+    "tace tot meciul",
+    "strigă la ei supărat",
+    "le face semne urâte"
+   ]
+  ],
+  [
+   "Portarul se deplasează lateral, cu pași adăugați.",
+   "adevărat",
+   [
+    "fals"
+   ]
+  ],
+  [
+   "Portarul își încrucișează picioarele când se mută în poartă.",
+   "fals",
+   [
+    "adevărat"
+   ]
+  ],
+  [
+   "Mingea medie se prinde la piept, cu coatele care amortizează.",
+   "adevărat",
+   [
+    "fals"
+   ]
+  ],
+  [
+   "Recuperarea înseamnă că portarul ia mingea rămasă în semicerc.",
+   "adevărat",
+   [
+    "fals"
+   ]
+  ],
+  [
+   "Degajarea lentă e cea mai bună pentru contraatac.",
+   "fals",
+   [
+    "adevărat"
+   ]
+  ],
+  [
+   "Portarul poate fi înlocuit de oricine, băiat sau fată.",
+   "adevărat",
+   [
+    "fals"
+   ]
+  ],
+  [
+   "Ce face portarul cu mâinile când nu e nicio aruncare?",
+   "le ține pregătite",
+   [
+    "le ține în buzunare",
+    "le pune pe cap",
+    "le sprijină de plasă"
+   ]
+  ],
+  [
+   "Ce face portarul când arbitrul fluieră?",
+   "se oprește și ascultă decizia",
+   [
+    "continuă să alerge spre centru",
+    "iese din semicerc cu mingea",
+    "se ceartă cu arbitrul"
+   ]
+  ],
+  [
+   "Ce poate face portarul cu o minge care iese în spatele porții?",
+   "o repune în joc de la poartă",
+   [
+    "o lasă acolo pentru adversari",
+    "o aruncă în tribună",
+    "o păstrează până la pauză"
+   ]
+  ],
+  [
+   "Ce greșeală face portarul care stă lipit de plasă?",
+   "lasă loc liber",
+   [
+    "acoperă perfect toată poarta",
+    "nu face nicio greșeală",
+    "apără mai bine colțurile"
+   ]
+  ],
+  [
+   "Ce face portarul cu greutatea înainte de o aruncare?",
+   "o ține pe vârfuri",
+   [
+    "o lasă pe călcâie",
+    "o pune pe plasă",
+    "o duce pe un genunchi"
+   ]
+  ],
+  [
+   "Ce face portarul înainte de meci?",
+   "se încălzește",
+   [
+    "doarme în poartă până la fluier",
+    "stă la bancă, fără să se miște",
+    "mănâncă mult, chiar înainte"
+   ]
+  ],
+  [
+   "Ce poziție are portarul când mingea e departe, la cealaltă poartă?",
+   "atent, în poartă",
+   [
+    "culcat în semicerc, cu ochii închiși",
+    "la bancă, cu spatele la joc",
+    "lângă linia de centru, privind publicul"
+   ]
+  ],
+  [
+   "Unde își duce portarul brațele la o minge înaltă, în colț?",
+   "sus, spre colț",
+   [
+    "jos, spre genunchi, foarte repede",
+    "la spate, după cap",
+    "în buzunare, ca să nu încurce"
+   ]
+  ],
+  [
+   "Ce face portarul când vede o pasă lungă a adversarilor?",
+   "se pregătește",
+   [
+    "se întoarce cu spatele, liniștit",
+    "iese din poartă, spre bancă",
+    "se așază jos, pe linia porții"
+   ]
+  ],
+  [
+   "Ce face portarul ca să prindă mai sigur?",
+   "privește mingea",
+   [
+    "închide ochii când vine aruncarea",
+    "se uită doar la ochii aruncătorului",
+    "se uită la banca de rezerve"
+   ]
+  ],
+  [
+   "Cu ce repune portarul mingea în joc?",
+   "cu o pasă",
+   [
+    "cu o lovitură de picior, spre tribună",
+    "cu o alergare cu mingea în brațe",
+    "cu un dribling până la centru"
+   ]
+  ],
+  [
+   "De ce portarul are nevoie de reacție rapidă?",
+   "mingea vine repede",
+   [
+    "mingea vine mereu foarte încet spre el",
+    "portarul are mereu mult timp de gândit",
+    "aruncătorii aruncă doar cu ochii închiși"
+   ]
+  ],
+  [
+   "Ce face portarul cu o minge care se oprește în semicerc?",
+   "o ia",
+   [
+    "o lasă acolo, pentru aruncători",
+    "o lovește spre propria poartă",
+    "se uită la ea, fără să o atingă"
+   ]
+  ],
+  [
+   "Ce face portarul când un coleg îi pasează înapoi mingea?",
+   "o prinde",
+   [
+    "se ferește, ca să nu o atingă",
+    "o lovește spre tribună",
+    "o lasă să intre în poartă"
+   ]
+  ]
+ ],
+ "greu": [
+  [
+   "Un portar stă în fundul porții, lângă plasă. Ce problemă are?",
+   "lasă mult loc liber",
+   [
+    "acoperă tot spațiul porții, perfect",
+    "apără cel mai bine din toate pozițiile",
+    "nu are nicio problemă, așa e corect"
+   ]
+  ],
+  [
+   "Un portar stă mereu la mijlocul porții, chiar dacă mingea e în lateral. Ce greșește?",
+   "nu se mută după minge",
+   [
+    "se mută prea mult după minge, mereu",
+    "stă prea aproape de minge, mereu",
+    "nu greșește nimic, mijlocul e mereu bun"
+   ]
+  ],
+  [
+   "De ce portarul iese spre aruncătorul de la semicerc?",
+   "micșorează unghiul",
+   [
+    "ca să-i dea mai mult loc de aruncare",
+    "ca să iasă din semicerc cu mingea",
+    "ca să-l împingă pe aruncător"
+   ]
+  ],
+  [
+   "Ce înseamnă că portarul micșorează unghiul?",
+   "aruncătorul vede mai puțin loc liber",
+   [
+    "aruncătorul vede toată poarta liberă",
+    "poarta se face mai mare",
+    "portarul se face mai mic"
+   ]
+  ],
+  [
+   "De ce portarul nu iese prea mult în față la aruncările de departe?",
+   "mingea ar putea trece peste el",
+   [
+    "ar acoperi mereu tot",
+    "ar fi mai aproape de bancă",
+    "nu există niciun risc"
+   ]
+  ],
+  [
+   "Un portar prinde mingea joasă cu picioarele depărtate și mingea trece. Ce să schimbe?",
+   "să apropie picioarele",
+   [
+    "să le depărteze și mai mult",
+    "să sară peste minge",
+    "să stea cu spatele"
+   ]
+  ],
+  [
+   "Ce respingere folosește portarul la o minge rapidă, la jumătatea înălțimii, în colț?",
+   "brațul și piciorul împreună",
+   [
+    "doar capul, din săritură înapoi",
+    "doar urechea, întorcându-se",
+    "niciuna, lasă mingea să intre"
+   ]
+  ],
+  [
+   "De ce după o respingere portarul se ridică repede?",
+   "poate veni o nouă aruncare",
+   [
+    "ca să plece la bancă",
+    "ca să se laude",
+    "nu trebuie să se ridice"
+   ]
+  ],
+  [
+   "Care e ordinea corectă după o apărare reușită?",
+   "recuperez, privesc, degajez",
+   [
+    "degajez, apoi recuperez, apoi privesc",
+    "ies din semicerc, apoi pasez",
+    "țin mingea un minut, apoi o dau"
+   ]
+  ],
+  [
+   "Ce greșeală face portarul care degajează fără să privească?",
+   "poate pasa la un adversar",
+   [
+    "pasează mereu perfect",
+    "nu face nicio greșeală",
+    "marchează un gol"
+   ]
+  ],
+  [
+   "De ce portarul e important și pentru atac?",
+   "pornește contraatacul",
+   [
+    "marchează toate golurile echipei",
+    "stă mereu în atac",
+    "nu are niciun rol în atac"
+   ]
+  ],
+  [
+   "De ce pașii adăugați sunt mai buni decât alergarea pentru portar?",
+   "rămâne cu fața la minge",
+   [
+    "alergarea e mereu mai bună în poartă",
+    "pașii adăugați îl întorc cu spatele",
+    "nu există nicio diferență"
+   ]
+  ],
+  [
+   "Ce face portarul dacă mingea respinsă rămâne în fața semicercului?",
+   "rămâne atent",
+   [
+    "se relaxează și se așază",
+    "iese după ea cu mingea în mână",
+    "pleacă la bancă"
+   ]
+  ],
+  [
+   "Ce poate face portarul cu mingea în semicerc, după regulă?",
+   "o poate ține și pasa",
+   [
+    "o poate scoate din semicerc alergând",
+    "o poate dribla până la cealaltă poartă",
+    "o poate ascunde sub tricou"
+   ]
+  ],
+  [
+   "De ce palmele portarului sunt îndreptate spre minge?",
+   "sunt gata s-o oprească",
+   [
+    "ca să salute publicul",
+    "ca să vadă mai bine plasa",
+    "ca să se apere de colegi"
+   ]
+  ],
+  [
+   "Care dintre acestea e o greșeală a portarului?",
+   "ieșirea cu mingea",
+   [
+    "deplasarea laterală",
+    "prinderea la piept",
+    "degajarea rapidă"
+   ]
+  ],
+  [
+   "Care dintre acestea e corect pentru mingea înaltă?",
+   "ambele mâini sus",
+   [
+    "piciorul ridicat, ca la fotbal",
+    "capul, lovind înapoi",
+    "spatele, întors spre minge"
+   ]
+  ],
+  [
+   "Care dintre acestea e corect pentru mingea joasă?",
+   "aplecat",
+   [
+    "sărind cât mai sus",
+    "stând drept, cu brațele sus",
+    "cu spatele la minge"
+   ]
+  ],
+  [
+   "Care dintre acestea NU e o respingere a portarului?",
+   "cu spatele",
+   [
+    "cu brațul",
+    "cu piciorul",
+    "cu brațul și piciorul"
+   ]
+  ],
+  [
+   "De ce portarul trebuie să vorbească cu apărătorii?",
+   "el vede tot jocul din spate",
+   [
+    "pentru că el e arbitrul meciului",
+    "ca să-i distragă de la joc",
+    "nu trebuie să vorbească"
+   ]
+  ],
+  [
+   "Ce face portarul când un adversar e singur în fața lui?",
+   "rămâne în picioare cât poate",
+   [
+    "se aruncă pe jos înainte de aruncare",
+    "iese din semicerc în fugă",
+    "se întoarce cu spatele"
+   ]
+  ],
+  [
+   "De ce portarul nu se aruncă pe jos prea devreme?",
+   "mingea poate trece peste el",
+   [
+    "așa apără mereu toate mingile",
+    "se odihnește mai bine",
+    "nu există niciun risc"
+   ]
+  ],
+  [
+   "De ce portarul exersează cu mingi moi la început?",
+   "învață fără teamă",
+   [
+    "mingile moi sunt interzise la meci",
+    "ca să nu mai prindă mingi tari",
+    "pentru că mingile tari nu există"
+   ]
+  ],
+  [
+   "Ce face un portar fair-play?",
+   "degajează corect",
+   [
+    "aruncă mingea spre adversari",
+    "iese cu mingea din semicerc",
+    "ține mingea ca să piardă timpul"
+   ]
+  ],
+  [
+   "Un portar ține mult mingea, ca să treacă timpul. Ce problemă e?",
+   "e nesportiv",
+   [
+    "e cea mai bună tactică",
+    "nu e nicio problemă",
+    "e o regulă a jocului"
+   ]
+  ],
+  [
+   "Ce face portarul dacă mingea respinsă iese în afara terenului, pe lângă poartă?",
+   "arbitrul decide",
+   [
+    "o aleargă și o aduce în semicerc",
+    "pleacă din poartă",
+    "jocul se termină"
+   ]
+  ],
+  [
+   "De ce respingerea cu piciorul e potrivită pentru mingile joase spre colț?",
+   "piciorul ajunge mai repede jos",
+   [
+    "brațul ajunge mereu mai repede jos",
+    "capul ajunge cel mai repede",
+    "nu e potrivită deloc"
+   ]
+  ],
+  [
+   "Ce calitate motrică folosește mult portarul?",
+   "viteza de reacție",
+   [
+    "doar rezistența la frig",
+    "doar forța statică a degetelor",
+    "doar răbdarea de a sta pe bancă"
+   ]
+  ],
+  [
+   "De ce portarul se încălzește și picioarele, nu doar brațele?",
+   "respinge și cu picioarele",
+   [
+    "picioarele nu lucrează la portar",
+    "doar brațele lucrează",
+    "încălzirea e pentru alții"
+   ]
+  ],
+  [
+   "Ce face portarul ca să se protejeze când se aruncă după minge?",
+   "cade pe o parte",
+   [
+    "cade pe brațe țepene",
+    "cade cu capul înainte",
+    "nu se protejează"
+   ]
+  ],
+  [
+   "Ce face portarul când aruncătorul îl privește înainte de aruncare?",
+   "urmărește mingea, nu privirea",
+   [
+    "se uită doar la ochii lui",
+    "închide ochii",
+    "se întoarce"
+   ]
+  ],
+  [
+   "De ce degajarea trebuie să fie precisă?",
+   "altfel o iau adversarii",
+   [
+    "precizia nu contează",
+    "o pasă greșită aduce un gol",
+    "trebuie să fie doar lungă"
+   ]
+  ],
+  [
+   "Ce face portarul cu brațele când se mută lateral?",
+   "le ține sus, pregătite",
+   [
+    "le lasă jos, moi",
+    "le prinde la spate",
+    "le pune pe plasă"
+   ]
+  ],
+  [
+   "Cine poate înlocui portarul la minihandbal?",
+   "oricine, băiat sau fată",
+   [
+    "doar un băiat înalt",
+    "doar arbitrul",
+    "doar profesorul"
+   ]
+  ],
+  [
+   "Portarul micșorează unghiul ieșind spre aruncător.",
+   "adevărat",
+   [
+    "fals"
+   ]
+  ],
+  [
+   "Portarul trebuie să urmărească privirea aruncătorului, nu mingea.",
+   "fals",
+   [
+    "adevărat"
+   ]
+  ],
+  [
+   "Respingerea cu brațul și piciorul se face cu cele din aceeași parte.",
+   "adevărat",
+   [
+    "fals"
+   ]
+  ],
+  [
+   "Degajarea pornește contraatacul echipei.",
+   "adevărat",
+   [
+    "fals"
+   ]
+  ],
+  [
+   "Portarul se aruncă pe jos înainte să plece mingea.",
+   "fals",
+   [
+    "adevărat"
+   ]
+  ],
+  [
+   "Portarul poate ține mingea cât vrea, ca să treacă timpul.",
+   "fals",
+   [
+    "adevărat"
+   ]
+  ],
+  [
+   "Ce face portarul dacă mingea vine sus, peste el?",
+   "respinge cu brațele",
+   [
+    "se apleacă și o lasă",
+    "se întoarce cu spatele",
+    "fuge din poartă"
+   ]
+  ],
+  [
+   "Ce face un portar care se teme de minge?",
+   "exersează cu mingi moi, încet",
+   [
+    "renunță să mai joace",
+    "stă cu spatele la poartă",
+    "închide ochii la fiecare aruncare"
+   ]
+  ],
+  [
+   "Ce înseamnă că portarul e ultimul apărător și primul atacant?",
+   "apără, apoi pornește atacul",
+   [
+    "doar apără, nu pasează",
+    "doar atacă, nu apără",
+    "nu are niciun rol"
+   ]
+  ],
+  [
+   "De ce colegii trebuie să fie gata de contraatac când portarul are mingea?",
+   "degajarea ajunge repede la ei",
+   [
+    "portarul nu pasează niciodată",
+    "contraatacul e interzis",
+    "pentru că trebuie să stea pe bancă"
+   ]
+  ],
+  [
+   "Un portar respinge mingea înapoi, în fața porții, unde e un adversar. Ce ar fi mai bine?",
+   "să o respingă lateral",
+   [
+    "să o respingă mereu în față",
+    "să o lase să intre",
+    "să o țină în semicerc cu piciorul"
+   ]
+  ],
+  [
+   "Ce face portarul după ce a apărat, dacă nu are niciun coleg liber?",
+   "pasează sigur",
+   [
+    "iese cu mingea din semicerc",
+    "aruncă mingea în tribună",
+    "o ține tot meciul"
+   ]
+  ],
+  [
+   "De ce portarul stă puțin în fața porții, nu pe linie?",
+   "acoperă mai bine unghiurile",
+   [
+    "linia e interzisă pentru el",
+    "ca să fie mai aproape de bancă",
+    "nu are niciun motiv"
+   ]
+  ],
+  [
+   "De ce portarul nu trebuie să se teamă de minge?",
+   "frica îl face să închidă ochii",
+   [
+    "frica îl ajută mereu să apere mai bine",
+    "frica nu are nicio legătură cu apărarea",
+    "frica îl face mai înalt în poartă"
+   ]
+  ],
+  [
+   "De ce portarul trebuie să fie și bun pasator?",
+   "degajează mingea",
+   [
+    "pentru că el marchează toate golurile",
+    "pentru că nu are voie să atingă mingea",
+    "pentru că el driblează tot terenul"
+   ]
+  ],
+  [
+   "De ce portarul nu încrucișează picioarele la deplasare?",
+   "ar pierde echilibrul",
+   [
+    "ar fi mereu mult mai rapid așa",
+    "ar acoperi tot spațiul porții",
+    "ar prinde mai sigur toate mingile"
+   ]
+  ],
+  [
+   "Ce greșeală face portarul care se uită la tribună în timpul atacului advers?",
+   "nu vede mingea",
+   [
+    "vede mult mai bine tot jocul",
+    "nu face nicio greșeală, e liber",
+    "apără mai bine colțurile de sus"
+   ]
+  ],
+  [
+   "De ce portarul se mută spre partea în care e mingea?",
+   "acoperă colțul apropiat",
+   [
+    "ca să lase liber colțul cel mai apropiat de minge",
+    "ca să fie mai aproape de banca de rezerve",
+    "ca să iasă mai ușor din semicerc cu mingea"
+   ]
+  ],
+  [
+   "Ce face portarul cu o minge care a lovit bara și revine spre el?",
+   "o prinde sau o respinge",
+   [
+    "o lasă, pentru că bara a oprit-o deja",
+    "se întoarce cu spatele, pentru că faza s-a terminat",
+    "iese din poartă să o urmărească în teren"
+   ]
+  ]
+ ]
+}

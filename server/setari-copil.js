@@ -5,7 +5,9 @@
 // - fără cronometru: implicit la pregătitoare și clasa I; părintele îl poate porni pentru orice copil
 //   (dislexie, ADHD, anxietate) sau îl poate opri;
 // - limita pe zi: aleasă de părinte (și la Premium); la contul gratuit nu poate trece de limita contului;
-// - scris pentru dislexie, contrast mare, voce mai lentă: pentru copiii care au nevoie.
+// - scris pentru dislexie, contrast mare, voce mai lentă: pentru copiii care au nevoie;
+// - 🎤 repetarea la microfon (limbile străine): pornită implicit; vocea copilului e ascultată doar pe dispozitiv
+//   (nu se înregistrează și nu ajunge la server), iar părintele o poate opri.
 const { one, run, db } = require('./db');
 
 db.exec(`CREATE TABLE IF NOT EXISTS setari_copil (
@@ -29,6 +31,13 @@ db.exec(`CREATE TABLE IF NOT EXISTS setari_copil (
   const col = db.prepare('PRAGMA table_info(setari_copil)').all().map((c) => c.name);
   if (col.length && !col.includes('culcare')) db.exec('ALTER TABLE setari_copil ADD COLUMN culcare TEXT'); // 'HH:MM' sau NULL (oprită)
   if (col.length && !col.includes('trezire')) db.exec('ALTER TABLE setari_copil ADD COLUMN trezire TEXT');
+}
+// 🎤 Repetarea la microfon („Repetă după mine”, la limbile străine): pornită implicit
+{
+  const col = db.prepare('PRAGMA table_info(setari_copil)').all().map((c) => c.name);
+  if (col.length && !col.includes('microfon')) db.exec('ALTER TABLE setari_copil ADD COLUMN microfon INTEGER NOT NULL DEFAULT 1');
+  // 🌐 jocul în direct cu prietenii (camerele din Lumea Cuburilor / Orașul Isteț / Bătălia Culorilor, duelul live, șahul live): pornit implicit
+  if (col.length && !col.includes('online')) db.exec('ALTER TABLE setari_copil ADD COLUMN online INTEGER NOT NULL DEFAULT 1');
 }
 // câte povești de noapte bună a ascultat copilul în noaptea asta (după ora de culcare): cel mult POVESTI_NOAPTE
 db.exec(`CREATE TABLE IF NOT EXISTS noapte_povesti (
@@ -90,6 +99,8 @@ function alese(studentId) {
     contrast: r?.contrast ?? 0,
     voce_lenta: r?.voce_lenta ?? 0,
     toate_jocurile: r?.toate_jocurile ?? 0,
+    microfon: r?.microfon ?? 1,
+    online: r?.online ?? 1,
     culcare: r?.culcare ?? null,
     trezire: r?.trezire ?? TREZIRE_IMPLICIT,
   };
@@ -113,6 +124,8 @@ function pentru(studentId, grade = 1) {
     contrast: !!a.contrast,
     voce_lenta: !!a.voce_lenta,
     toate_jocurile: !!a.toate_jocurile,
+    microfon: !!a.microfon,
+    online: !!a.online,
     culcare: a.culcare,
     trezire: a.trezire,
     recomandare: recomandare(g),
@@ -124,7 +137,7 @@ function salveaza(studentId, b = {}) {
   run('INSERT INTO setari_copil (student_id) VALUES (?) ON CONFLICT (student_id) DO NOTHING', studentId);
   const sets = [];
   const vals = [];
-  for (const c of ['liga', 'dislexie', 'contrast', 'voce_lenta', 'toate_jocurile']) {
+  for (const c of ['liga', 'dislexie', 'contrast', 'voce_lenta', 'toate_jocurile', 'microfon', 'online']) {
     const v = bool(b[c]);
     if (v !== undefined) { sets.push(`${c} = ?`); vals.push(v); }
   }
@@ -145,7 +158,10 @@ function salveaza(studentId, b = {}) {
   return alese(studentId);
 }
 
+/** Copilul poate juca în direct cu prietenii? (părintele poate opri; jocurile pe rând și cu familia rămân) */
+const poateOnline = (studentId) => (one('SELECT online FROM setari_copil WHERE student_id = ?', studentId)?.online ?? 1) === 1;
+
 /** Liga e pornită de părinte pentru copil? */
 const ligaPornita = (studentId) => !!one('SELECT liga FROM setari_copil WHERE student_id = ?', studentId)?.liga;
 
-module.exports = { pentru, alese, salveaza, ligaPornita, noapte, povesteNoapte, oraRo, POVESTI_NOAPTE, LIMITE_MIN, CULCARE_OPT, TREZIRE_OPT, recomandare };
+module.exports = { pentru, alese, salveaza, ligaPornita, poateOnline, noapte, povesteNoapte, oraRo, POVESTI_NOAPTE, LIMITE_MIN, CULCARE_OPT, TREZIRE_OPT, recomandare };

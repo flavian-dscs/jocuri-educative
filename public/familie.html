@@ -191,7 +191,7 @@
   .f-kooli-gand .puncte { font-style: normal; display: inline-block; width: 1.4em; overflow: hidden; vertical-align: bottom; animation: f-puncte 1.2s steps(4) infinite; white-space: nowrap; }
   @keyframes f-puncte { from { width: 0; } to { width: 1.4em; } }
   .f-varianta.kooli-ales { position: relative; }
-  .f-varianta.kooli-ales::after { content: '🤖'; position: absolute; top: -10px; right: -6px; font-size: 1.3rem; }
+  .f-varianta.kooli-ales::after { content: ''; position: absolute; top: -14px; right: -8px; width: 32px; height: 32px; background: url(/img/mascote/kooli-192.webp) center / contain no-repeat; }
   .f-joaca.parteneri { grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); }
   .f-joaca-alt { display: flex; gap: 8px; margin-top: 14px; }
   .f-joaca-alt input { flex: 1; min-width: 0; border: 2px solid #e2e8f0; border-radius: 14px; padding: 10px 12px; font: inherit; }
@@ -223,7 +223,19 @@
   .f-meserie.legenda { border-color: #a855f7; box-shadow: 0 4px 0 #a855f7; }
   .f-nivel-bara { width: 80%; height: 7px; border-radius: 99px; background: #e2e8f0; overflow: hidden; margin-top: 2px; }
   .f-nivel-bara span { display: block; height: 100%; background: linear-gradient(90deg, #22c55e, #f5b82e); border-radius: 99px; }
-  .f-niveluri { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 10px; }
+  .f-niveluri { display: grid; grid-template-columns: repeat(auto-fill, minmax(112px, 1fr)); gap: 10px; }
+  .f-trepte { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; margin: 6px 0 4px; }
+  .f-treapta { border: 3px solid #e3e7ef; background: #fff; border-radius: 14px; padding: 6px 2px; display: grid; justify-items: center; gap: 1px; font: inherit; cursor: pointer; box-shadow: 0 3px 0 #e3e7ef; min-width: 0; }
+  .f-treapta .ic { font-size: 1.35rem; line-height: 1.1; }
+  .f-treapta b { font-size: .8rem; }
+  .f-treapta small { color: #59627a; font-size: .72rem; }
+  .f-treapta.aleasa { border-color: #1f5fd1; box-shadow: 0 3px 0 #1f5fd1; background: #eff6ff; }
+  .f-treapta.gata { border-color: #22c55e; }
+  .f-treapta.gata.aleasa { box-shadow: 0 3px 0 #22c55e; }
+  .f-treapta.inchisa { opacity: .6; }
+  .f-treapta-nume { margin: 2px 0 8px; font-weight: 700; }
+  .f-nivel.mare { background: linear-gradient(#fff, #fffbeb); }
+  .f-nivel b { text-align: center; line-height: 1.15; }
   .f-nivel { border: 3px solid #e3e7ef; background: #fff; border-radius: 18px; padding: 10px 6px; display: grid; justify-items: center; gap: 2px; font: inherit; cursor: pointer; box-shadow: 0 4px 0 #e3e7ef; }
   .f-nivel .nr { width: 40px; height: 40px; border-radius: 50%; display: grid; place-items: center; background: #1f5fd1; color: #fff; font-weight: 900; font-size: 1.2rem; }
   .f-nivel small { color: #59627a; }
@@ -251,6 +263,11 @@
   .f-meserie-scena.postas { background: linear-gradient(#dbeafe, #fefce8); }
   .f-meserie-scena.fotbalist { background: linear-gradient(#bbf7d0, #ecfdf5); }
   .f-meserie-scena.muzician { background: linear-gradient(#ede9fe, #fff7ed); }
+  .f-meserie-scena.dentist { background: linear-gradient(#e0f2fe, #f0fdfa); }
+  .f-meserie-scena.bibliotecar { background: linear-gradient(#fef3c7, #fdf4ff); }
+  .f-meserie-scena.padurar { background: linear-gradient(#bbf7d0, #f0fdf4); }
+  .f-meserie-scena.marinar { background: linear-gradient(#bae6fd, #e0f2fe); }
+  .f-meserie-scena.actor { background: linear-gradient(#fecaca, #fef3c7); }
   .f-meserie-scena .fundal { position: absolute; right: 10px; top: 6px; font-size: 2.6rem; opacity: .35; }
   .f-meserie-obiect { font-size: 3rem; line-height: 1.1; max-width: 60%; text-align: center; word-break: break-word; align-self: center; }
   .f-meserie-eu { transition: transform .3s; }
@@ -259,7 +276,7 @@
   .f-meserie-eu.mare { display: flex; justify-content: center; }
   @keyframes f-sare { 50% { transform: translateY(-14px); } }
   .f-meserie-progres { display: flex; justify-content: center; gap: 6px; margin: 10px 0 4px; }
-  .f-meserie-progres i { width: 28px; height: 8px; border-radius: 99px; background: #e2e8f0; }
+  .f-meserie-progres i { width: 28px; min-width: 10px; flex: 0 1 28px; height: 8px; border-radius: 99px; background: #e2e8f0; }
   .f-meserie-progres i.facut { background: #1fa463; }
   .f-meserie-progres i.acum { background: #4f8df0; }
   .f-stele-mari { font-size: 2.4rem; letter-spacing: .15em; }
@@ -417,6 +434,8 @@
   @keyframes f-sus-jos { 50% { transform: translateY(-8px); } }
   .f-animal-scena { position: relative; display: grid; place-items: center; padding: 12px 0; background: radial-gradient(circle at 50% 70%, #dcfce7, transparent 70%); }
   .f-hrana-plus { position: absolute; top: 10px; right: 18%; font-weight: 900; color: #15803d; animation: f-urca 1.4s forwards; }
+  .f-gustari { margin-top: 14px; padding-top: 10px; border-top: 1px dashed #e5e7eb; }
+  .f-gustari h3 { margin: 0 0 6px; font-size: 1rem; text-align: center; }
   @keyframes f-urca { from { opacity: 1; transform: translateY(10px); } to { opacity: 0; transform: translateY(-30px); } }
   .f-animale { display: grid; grid-template-columns: repeat(auto-fill, minmax(96px, 1fr)); gap: 10px; margin-top: 10px; }
   .f-animal-btn { position: relative; display: grid; gap: 4px; justify-items: center; border: 2px solid #e5e9f2; background: #fff; border-radius: 16px; padding: 10px 4px; font: inherit; cursor: pointer; }
@@ -922,6 +941,10 @@
   .pov-a-sare { --anim: pov-sare; }
   .pov-a-respira { --anim: pov-respira; }
   .pov-scena.lenta .pov-em { animation-duration: 1.2s, calc(var(--d, 3s) * 1.8); }
+  .pov-em.cu-sunet { cursor: pointer; }
+  .pov-em-img { height: 1.6em; width: 1.6em; object-fit: cover; border-radius: 22%; display: block; box-shadow: 0 6px 14px rgba(0,0,0,.25); }
+  .pov-ic-img { width: 1.25em; height: 1.25em; object-fit: cover; border-radius: 22%; vertical-align: middle; }
+  .pov-ic-img.mare { width: 3.2em; height: 3.2em; }
   @keyframes pov-intra { from { transform: scale(.2) translateY(40px); opacity: 0; } }
   @keyframes pov-pluteste { 50% { transform: translateY(-10%); } }
   @keyframes pov-leagana { 25% { transform: rotate(-7deg); } 75% { transform: rotate(7deg); } }
@@ -1066,6 +1089,8 @@
   .f-live-scor .vs { font-weight: 800; color: #8a93a6; }
   .f-live-astept { display: flex; align-items: center; justify-content: center; gap: 14px; margin: 8px 0 4px; }
   .f-live-astept .puncte { font-size: 2rem; animation: f-puls 1s ease-in-out infinite; }
+  /* ⚔️ duelul cu părintele: fața părintelui e un emoji (👩 👨 👵 👴 👪) */
+  .f-fata-parinte { display: inline-flex; align-items: center; justify-content: center; flex: none; border-radius: 50%; background: #eef6ff; }
   @keyframes f-puls { 50% { transform: scale(1.3); } }
   .f-live-numar { font-weight: 700; color: #59627a; }
   .f-live-numaratoare .f-live-numar { font-size: 4.5rem; font-weight: 900; color: #1f5fd1; line-height: 1.1; animation: f-puls 1s ease-in-out infinite; }

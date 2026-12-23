@@ -236,12 +236,12 @@
           el(
             'section',
             { class: `jumatate ${side}${ctx.esteBot(side) ? ' la-kooli mic' : ctx.laDistanta(side) ? ' la-distanta mic' : ''}` },
-            el('div', { class: 'eticheta' }, el('span', { class: 'nume' }, ctx.solo ? `🧒 ${j.nume}` : j.bot ? `🤖 ${j.nume}` : j.nume), progres, ctx.solo ? steleEl : ctx.acasa ? null : s.ceas),
+            el('div', { class: 'eticheta' }, el('span', { class: 'nume' }, ctx.solo ? `🧒 ${j.nume}` : Joc.numeCuPoza(j)), progres, ctx.solo ? steleEl : ctx.acasa ? null : s.ceas),
             mini,
             el('div', { class: 'teren' }, el('div', { class: 'tabla-col' }, tabla, startEl), parte),
           ),
         );
-        const copil = el('span', { class: 'copil' }, j.bot ? '🤖' : '🧒');
+        const copil = el('span', { class: 'copil' }, j.bot ? Joc.kooli('cat-emoji') : '🧒');
 
         function deseneaza() {
           for (let n = 1; n <= CASUTE; n++) {

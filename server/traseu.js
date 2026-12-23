@@ -93,7 +93,7 @@ function raspunde(s, id, ales) {
   asteapta.delete(t.id);
   const corect = Number(ales) === q.corect;
   if (corect) run('UPDATE traseu_ture SET puncte = puncte + 1 WHERE id = ?', t.id);
-  // întrebările lecției: cuburi pentru insulă
+  // întrebările lecției: comoara lecției (bănuți)
   const comoara = corect && q.lectie ? require('./lectie-joc').rasplata(s, 1) : undefined;
   return { corect, corectIndex: q.corect, puncte: t.puncte + (corect ? 1 : 0), comoara };
 }

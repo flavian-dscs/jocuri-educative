@@ -219,7 +219,7 @@
         s.ceas = el('span', { class: 'ceas' }, ctx.ceas(ctx.durata));
         const vietiEl = ctx.solo ? el('span', { class: 'vieti', 'aria-label': 'inimioare' }) : null;
         const elastic = el('div', { class: 'elastic' });
-        const saritor = el('div', { class: 'saritor' }, j.bot ? '🤖' : '🙋');
+        const saritor = el('div', { class: 'saritor' }, j.bot ? Joc.kooli('cat-emoji') : '🙋');
         const nivelEl = el('div', { class: 'nivel' });
         const puncte = el('span', { class: 'puncte' });
         const trepte = el('div', { class: 'trepte' }, NIVELURI.map(() => el('i')));
@@ -229,7 +229,7 @@
           el(
             'section',
             { class: `jumatate ${side}${ctx.esteBot(side) ? ' la-kooli mic' : ctx.laDistanta(side) ? ' la-distanta mic' : ''}` },
-            el('div', { class: 'eticheta' }, el('span', { class: 'nume' }, j.bot ? `🤖 ${j.nume}` : j.nume), trepte, ctx.solo ? vietiEl : ctx.acasa ? null : s.ceas),
+            el('div', { class: 'eticheta' }, el('span', { class: 'nume' }, Joc.numeCuPoza(j)), trepte, ctx.solo ? vietiEl : ctx.acasa ? null : s.ceas),
             el('div', { class: 'scena' }, el('span', { class: 'tinator a' }, '🙆'), el('span', { class: 'tinator b' }, '🙆‍♂️'), elastic, saritor, nivelEl),
             el('div', { class: 'cronometru' }, cron),
             parte,

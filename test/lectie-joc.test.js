@@ -96,14 +96,14 @@ test('după lecție: întrebările lecției în toate jocurile și bănuți din 
     assert.equal(rt.comoara.banuti, 0);
     assert.equal(rt.comoara.comoara.azi, 11);
 
-    // magazinul: clientul curios întreabă din lecție → bacșiș și (la al 12-lea răspuns bun al zilei) un bănuț
+    // magazinul: clientul curios întreabă din lecție → comoara lecției (la al 12-lea răspuns bun al zilei, un bănuț)
     const cl = (await p('POST', `/copii/${ana.id}/magazin/client`, {})).body;
     assert.ok(cl.intrebare && prompturi.has(cl.intrebare.prompt));
     assert.equal(cl.intrebare.corect, undefined, 'răspunsul corect nu pleacă la telefon');
     const bun = Mg._asteapta.get(ana.id).lq.corect;
     const rm = (await p('POST', `/copii/${ana.id}/magazin/lectie`, { ales: bun })).body;
     assert.equal(rm.corect, true);
-    assert.equal(rm.bacsis, 3);
+    assert.equal(rm.bacsis, undefined, 'fără lei de bacșiș: o singură monedă, bănuții');
     assert.equal(rm.comoara.banuti, 1);
     assert.equal((await p('POST', `/copii/${ana.id}/magazin/lectie`, { ales: bun })).status, 409, 'o singură dată');
 

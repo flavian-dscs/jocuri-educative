@@ -79,6 +79,7 @@ const CSS = `
 .mz-poza.mare span { animation:mz-respira 3s ease-in-out infinite; }
 @keyframes mz-respira { 0%,100% { transform:translateY(0) scale(1); } 50% { transform:translateY(-4px) scale(1.03); } }
 .mz-fisa { display:grid; gap:12px; text-align:center; }
+.mz-cu-sunet { cursor:pointer; } .mz-cu-sunet:active { transform:scale(.96); }
 .mz-fisa h1 { margin:0; font-size:1.6rem; }
 .mz-fisa .pron { color:#64748b; font-weight:700; }
 .mz-fisa .inseamna { font-style:italic; color:#334155; }
@@ -151,20 +152,52 @@ const puneStil = () => stil || ((stil = true), document.head.append(Object.assig
 
 let DATE = null;
 async function specii() {
-  DATE ??= fetch('/js/dinozauri/specii.json').then((r) => r.json()).then((d) => d.specii);
+  DATE ??= fetch('/js/dinozauri/specii.json').then((r) => r.json()).then((d) => d.specii.map((sp) => ({ img: `/img/muzeu/dinozauri/${sp.id}.webp`, ...sp })));
   return DATE;
 }
 
 // ------------------------------------------------------------ ajutoare: imagine, mărimi, texte
 const hash = (t) => [...String(t)].reduce((a, ch) => (a * 31 + ch.codePointAt(0)) >>> 0, 7);
 const EMOJI = { teropod: '🦖', 'reptilă marină': '🦎', pterozaur: '🪽' };
-/** Imaginea speciei (până vin ilustrațiile: emoji-ul grupului, colorat diferit pentru fiecare specie). */
+/** Imaginea speciei sau a exponatului: ilustrația (toate sălile o au), altfel emoji-ul. */
 export function poza(sp, px = 64, mare = false) {
-  const el = h('span', { class: `mz-poza ${mare ? 'mare' : ''}`, style: { fontSize: `${px}px`, width: `${px * 1.2}px`, height: `${px * 1.15}px` } });
-  if (sp.img) el.append(h('img', { src: sp.img, alt: sp.nume_scurt || sp.nume, style: { width: `${px * 1.2}px`, height: `${px * 1.15}px`, objectFit: 'contain' } }));
+  const lat = sp.img && mare ? px * 1.7 : px * 1.15; // ilustrația, pe fișă, mai mare decât emoji-ul
+  const el = h('span', { class: `mz-poza ${mare ? 'mare' : ''}`, style: { fontSize: `${px}px`, width: `${sp.img ? lat : px * 1.2}px`, height: `${sp.img ? lat : px * 1.15}px` } });
+  if (sp.img) el.append(h('img', { src: sp.img, alt: sp.nume_scurt || sp.nume, loading: 'lazy', decoding: 'async', style: { width: `${lat}px`, height: `${lat}px`, objectFit: 'cover', borderRadius: `${Math.max(6, Math.round(lat * 0.1))}px`, boxShadow: mare ? '0 4px 14px rgba(0,0,0,.18)' : '' } }));
   else if (sp.emoji) el.append(h('span', {}, sp.emoji)); // exponatele celorlalte săli
   else el.append(h('span', { style: { filter: `hue-rotate(${hash(sp.id) % 360}deg) saturate(1.2)`, transform: sp.grup === 'teropod' || hash(sp.id) % 2 ? 'scaleX(-1)' : '' } }, EMOJI[sp.grup] || '🦕'));
   return el;
+}
+let sunetSpecie = null;
+/** Sunetul speciei: închipuit după rudele lor de azi (păsări, crocodili), fără răgete de film. */
+export function cantaSpecia(sp) {
+  try { sunetSpecie?.pause(); } catch { /* nimic */ }
+  Kooli.cititor?.opreste?.();
+  const a = new Audio(`/audio/sunete/dinozauri/${sp.id}.mp3`);
+  a.volume = 0.5;
+  sunetSpecie = a;
+  a.play().catch(() => {});
+}
+const opresteSunetSpecie = () => { try { sunetSpecie?.pause(); } catch { /* nimic */ } sunetSpecie = null; };
+/** Exponatele din celelalte săli care chiar scot un sunet (fișierele: /audio/sunete/muzeu/<sala>/<id>.mp3). */
+const CU_SUNET = {
+  animale: ['zimbrul', 'ursul-brun', 'lupul', 'elefantul-african', 'pelicanul-comun', 'barza-alba', 'pinguinul-imperial', 'balena-albastra', 'cameleonul', 'albina-melifera'],
+  satul: ['casa-taraneasca', 'fantana-cu-cumpana', 'poarta-maramureseana', 'razboiul-de-tesut', 'furca-si-fusul', 'moara-de-apa', 'plugul-tras-de-boi', 'colindul-si-plugusorul'],
+  inventii: ['roata', 'hartia', 'tiparul-lui-gutenberg', 'becul-electric', 'telefonul', 'bicicleta', 'avionul', 'internetul'],
+  arheologie: ['toporul-de-piatra', 'uneltele-arheologului'],
+  roci: ['stalactitele-si-stalagmitele', 'vulcanii-noroiosi', 'cuartul-si-ametistul'],
+  plante: ['graul', 'bambusul', 'bradul', 'capcana-lui-venus'],
+  spatiu: ['apollo-11', 'statia-spatiala-internationala'],
+};
+export const areSunetMuzeu = (sala, id) => !!CU_SUNET[sala]?.includes(id);
+function cantaExponat(sala, x) {
+  if (!areSunetMuzeu(sala, x.id)) return;
+  try { sunetSpecie?.pause(); } catch { /* nimic */ }
+  Kooli.cititor?.opreste?.();
+  const a = new Audio(`/audio/sunete/muzeu/${sala}/${x.id}.mp3`);
+  a.volume = 0.5;
+  sunetSpecie = a;
+  a.play().catch(() => {});
 }
 const nr = (x) => String(x).replace('.', ',');
 /** „5 metri”, „20 de metri”, „113 milioane” (în română, „de” după numerele care se termină în 20–99 sau 00). */
@@ -336,9 +369,9 @@ function fisa(c, u, sp, toate) {
   ].filter(Boolean);
   const spune = () => Kooli.spuneText(`${sp.nume}. Numele înseamnă: ${sp.inseamna}.`).catch?.(() => {});
   u.pagina(h('div', { class: 'mz' },
-    h('div', { class: 'mz-sus' }, h('button', { class: 'f-btn alb', onclick: () => (Kooli.cititor.opreste(), salaDinozauri(c, u)) }, '← Sala'), h('span', {}), h('button', { class: 'f-btn alb', 'aria-label': 'Ascultă', onclick: spune }, '🔊')),
+    h('div', { class: 'mz-sus' }, h('button', { class: 'f-btn alb', onclick: () => (Kooli.cititor.opreste(), opresteSunetSpecie(), salaDinozauri(c, u)) }, '← Sala'), h('span', {}), h('button', { class: 'f-btn alb', 'aria-label': 'Ascultă', onclick: spune }, '🔊')),
     h('section', { class: 'f-card mz-fisa' },
-      h('div', {}, poza(sp, 120, true)),
+      h('div', { class: 'mz-cu-sunet', title: 'Atinge-l ca să-l auzi', onclick: () => cantaSpecia(sp) }, poza(sp, 120, true)),
       h('h1', {}, sp.nume_scurt, sp.din_romania ? ' 🇷🇴' : ''),
       h('div', { class: 'pron' }, `${sp.nume} · se citește: ${sp.pronuntie}`),
       h('div', { class: 'inseamna' }, `Numele înseamnă „${sp.inseamna}”`),
@@ -346,7 +379,10 @@ function fisa(c, u, sp, toate) {
       h('div', { class: 'mz-date' }, ...date.map(([t, v]) => h('div', {}, h('b', {}, t), h('span', {}, v)))),
       scara([sp]),
       sp.certitudine === 'medie' ? h('p', { class: 'f-mic' }, '🔬 Cercetătorii au găsit puține oase, așa că mărimea e o estimare.') : null,
-      h('div', { class: 'f-rand-btn' }, h('button', { class: 'btn-mare', onclick: () => poveste(c, u, sp, toate) }, '▶ Povestea lui')))));
+      h('div', { class: 'f-rand-btn' },
+        h('button', { class: 'btn-mare alb', onclick: () => cantaSpecia(sp) }, '🦖 Cum se auzea?'),
+        h('button', { class: 'btn-mare', onclick: () => (opresteSunetSpecie(), poveste(c, u, sp, toate)) }, '▶ Povestea lui')),
+      h('p', { class: 'f-mic' }, '👂 Nimeni n-a auzit un dinozaur. Cercetătorii cred că mulți „vorbeau” cu gura închisă, ca păsările și crocodilii de azi; sunetul e închipuit după ei.'))));
   if (!Kooli.citesteSingur(c)) setTimeout(spune, 400);
 }
 
@@ -399,7 +435,8 @@ function rezultat(c, u, sp, toate, bune, total, r) {
 // ------------------------------------------------------------ celelalte săli (animale, plante, spațiu…): același fel de exponate
 const SALI_DATE = new Map();
 const dateSala = (id) => {
-  if (!SALI_DATE.has(id)) SALI_DATE.set(id, fetch(`/js/muzeu/${id}.json`).then((r) => r.json()));
+  // fiecare exponat are ilustrația lui (640×640, webp), în public/img/muzeu/<sala>/<exponat>.webp; emoji-ul rămâne de rezervă
+  if (!SALI_DATE.has(id)) SALI_DATE.set(id, fetch(`/js/muzeu/${id}.json`).then((r) => r.json()).then((d) => ({ ...d, exponate: d.exponate.map((x) => ({ img: `/img/muzeu/${id}/${x.id}.webp`, ...x })) })));
   return SALI_DATE.get(id);
 };
 const filtruSala = {};
@@ -437,13 +474,18 @@ async function salaMuzeu(c, u, id) {
 
 function fisaMuzeu(c, u, d, x) {
   const spune = () => Kooli.spuneText(x.nume).catch?.(() => {});
+  const cuSunet = areSunetMuzeu(d.id, x.id);
+  const canta = () => cantaExponat(d.id, x);
   u.pagina(h('div', { class: 'mz' },
-    h('div', { class: 'mz-sus' }, h('button', { class: 'f-btn alb', onclick: () => (Kooli.cititor.opreste(), salaMuzeu(c, u, d.id)) }, '← Sala'), h('span', {}), h('button', { class: 'f-btn alb', 'aria-label': 'Ascultă', onclick: spune }, '🔊')),
+    h('div', { class: 'mz-sus' }, h('button', { class: 'f-btn alb', onclick: () => (Kooli.cititor.opreste(), opresteSunetSpecie(), salaMuzeu(c, u, d.id)) }, '← Sala'), h('span', {}), h('button', { class: 'f-btn alb', 'aria-label': 'Ascultă', onclick: spune }, '🔊')),
     h('section', { class: 'f-card mz-fisa' },
-      h('div', {}, poza(x, 120, true)),
+      cuSunet ? h('div', { class: 'mz-cu-sunet', title: 'Atinge ca să-l auzi', onclick: canta }, poza(x, 120, true)) : h('div', {}, poza(x, 120, true)),
       h('h1', {}, x.nume, x.din_romania ? ' 🇷🇴' : ''),
       h('div', { class: 'mz-date' }, ...x.date.map(([t, v]) => h('div', {}, h('b', {}, t), h('span', {}, v)))),
-      h('div', { class: 'f-rand-btn' }, h('button', { class: 'btn-mare', onclick: () => povesteMuzeu(c, u, d, x) }, '▶ Află mai multe')))));
+      d.id === 'spatiu' && cuSunet ? h('p', { class: 'f-mic' }, '👂 În spațiu nu se aude nimic, fiindcă acolo nu e aer. Sunetul e de pe Pământ, la plecarea rachetei, sau dinăuntrul stației, unde astronauții au aer.') : null,
+      h('div', { class: 'f-rand-btn' },
+        cuSunet ? h('button', { class: 'btn-mare alb', onclick: canta }, '🔉 Cum se aude?') : null,
+        h('button', { class: 'btn-mare', onclick: () => (opresteSunetSpecie(), povesteMuzeu(c, u, d, x)) }, '▶ Află mai multe')))));
   if (!Kooli.citesteSingur(c)) setTimeout(spune, 400);
 }
 

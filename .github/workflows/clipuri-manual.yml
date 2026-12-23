@@ -1,0 +1,81 @@
+# ▶️ Clipurile manualului („Vezi clipul”), refăcute singure înainte de publicare.
+# Publicarea pe live = un PR spre ramura platforma (Render publică platforma). La fiecare PR spre platforma (și la cerere,
+# din Actions → „Clipurile manualului” → Run workflow), scripts/clipuri-manual.mjs verifică ce clipuri sunt vechi (pașii
+# articolului s-au schimbat) sau lipsesc și le reface pe școala demo, cu Chromium fără ecran. Clipurile noi intră pe
+# ramura PR-ului într-un commit „Manual: clipurile refăcute automat”, deci ajung pe live odată cu PR-ul.
+# Fără buclă: un commit făcut cu GITHUB_TOKEN nu mai pornește alte rulări, iar dacă ultimul commit e chiar al acestei
+# rulări, ea se oprește de la primul pas. PR-urile din fork-uri nu primesc commituri (tokenul nu are voie acolo).
+# Local, același lucru: `node scripts/clipuri-manual.mjs verifica` (ce e vechi) și `… schimbate` (le reface).
+name: Clipurile manualului
+
+on:
+  pull_request:
+    branches: [platforma]
+    types: [opened, synchronize, reopened, ready_for_review]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: clipuri-manual-${{ github.head_ref || github.ref_name }}
+  cancel-in-progress: true
+
+env:
+  MESAJ: 'Manual: clipurile refăcute automat'
+  RAMURA: ${{ github.head_ref || github.ref_name }}
+
+jobs:
+  clipuri:
+    if: github.event_name == 'workflow_dispatch' || github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: ${{ env.RAMURA }}
+      - name: Ultimul commit e chiar al clipurilor? (atunci nu facem nimic)
+        id: bucla
+        run: |
+          if [ "$(git log -1 --format=%s)" = "$MESAJ" ]; then
+            echo "sari=1" >> "$GITHUB_OUTPUT"
+            echo "Ultimul commit are deja clipurile refăcute."
+          fi
+      - uses: actions/setup-node@v5
+        if: steps.bucla.outputs.sari != '1'
+        with: { node-version: 24 }
+      # „verifica” nu are nevoie de dependențe: dacă toate clipurile sunt la zi, nu mai instalăm nimic
+      - name: Ce clipuri sunt vechi sau lipsesc
+        id: verifica
+        if: steps.bucla.outputs.sari != '1'
+        run: |
+          node scripts/clipuri-manual.mjs verifica | tee verifica.txt
+          if grep -q ', 0 de refăcut sau lipsă' verifica.txt; then echo "de_facut=0" >> "$GITHUB_OUTPUT"; else echo "de_facut=1" >> "$GITHUB_OUTPUT"; fi
+          rm -f verifica.txt
+      - name: Dependențele, Chromium (Playwright) și ffmpeg
+        if: steps.verifica.outputs.de_facut == '1'
+        run: |
+          npm ci
+          npm install --no-save playwright@1.63.0
+          npx playwright install --with-deps chromium
+          command -v ffmpeg || (sudo apt-get update && sudo apt-get install -y ffmpeg)
+      - name: Reface clipurile vechi sau lipsă
+        if: steps.verifica.outputs.de_facut == '1'
+        run: node scripts/clipuri-manual.mjs schimbate || echo "ESEC=1" >> "$GITHUB_ENV"
+      - name: Clipurile noi sunt bune (fișiere, mărimi, index.json)
+        if: steps.verifica.outputs.de_facut == '1'
+        run: node --disable-warning=ExperimentalWarning --test test/clipuri-manual.test.js
+      - name: Commit pe ramura PR-ului
+        if: steps.verifica.outputs.de_facut == '1'
+        run: |
+          if [ -z "$(git status --porcelain -- public/manual/clipuri)" ]; then echo "Nimic nou de pus."; exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add public/manual/clipuri
+          git commit -m "$MESAJ"
+          git push origin "HEAD:$RAMURA"
+      - name: Un clip nu s-a putut face
+        if: env.ESEC == '1'
+        run: |
+          echo "::error::Unul sau mai multe clipuri nu s-au putut face (vedeți pasul „Reface clipurile”). Cele reușite au intrat în commit."
+          exit 1

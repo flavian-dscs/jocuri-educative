@@ -1,0 +1,1558 @@
+{
+ "id": "3-minibaschet-aruncarea-din-dribling-si-alergare",
+ "titlu": "Aruncarea la coș din dribling și din alergare. Regula pașilor",
+ "clasa": 3,
+ "materie": "minibaschet",
+ "usor": [
+  [
+   "Câți pași poți face, cel mult, cu mingea ținută în mâini?",
+   "doi",
+   [
+    "cinci, până ajungi aproape de coș",
+    "oricâți vrei",
+    "zece"
+   ],
+   "Regula pașilor."
+  ],
+  [
+   "Ce faci după cei doi pași?",
+   "arunc sau pasez",
+   [
+    "mai fac un pas, ca să ajung mai aproape",
+    "alerg mai departe cu mingea",
+    "mă așez"
+   ],
+   "Doi pași, apoi aruncare sau pasă."
+  ],
+  [
+   "Cum se numește greșeala cu trei pași cu mingea în mâini?",
+   "„pași”",
+   [
+    "„coș”, pentru că ai ajuns lângă coș",
+    "„aut”",
+    "„minge la mijloc”"
+   ],
+   "Arbitrul fluieră „pași”."
+  ],
+  [
+   "Ce se întâmplă după greșeala „pași”?",
+   "mingea trece la adversari",
+   [
+    "echipa ta primește două puncte în plus",
+    "meciul se termină",
+    "nimic"
+   ],
+   "Adversarii primesc mingea."
+  ],
+  [
+   "De unde repun adversarii mingea după greșeala „pași”?",
+   "de pe margine",
+   [
+    "din mijlocul terenului, de sub coș",
+    "din tribună",
+    "de pe banca ta"
+   ],
+   "Repunerea se face din afara terenului."
+  ],
+  [
+   "Cu ce mână aruncăm din dribling, la început?",
+   "cu mâna îndemânatică",
+   [
+    "cu mâna mai slabă, ca să o exersăm",
+    "cu ambele",
+    "cu niciuna"
+   ],
+   "Întâi cu mâna bună."
+  ],
+  [
+   "Cum prindem mingea la ultimul dribling?",
+   "cu ambele mâini",
+   [
+    "cu o singură mână, de sus",
+    "cu genunchii",
+    "nu o prindem"
+   ],
+   "O prindem sigur."
+  ],
+  [
+   "Arunci cu dreapta. Cu ce picior faci primul pas?",
+   "cu dreptul",
+   [
+    "cu stângul",
+    "cu ambele picioare deodată, sărind",
+    "cu niciunul, stau pe loc"
+   ],
+   "Dreptul, apoi stângul."
+  ],
+  [
+   "Arunci cu dreapta. Cu ce picior faci al doilea pas?",
+   "cu stângul",
+   [
+    "cu dreptul",
+    "cu ambele picioare deodată, sărind",
+    "cu niciunul, stau pe loc"
+   ],
+   "Al doilea pas e cu stângul."
+  ],
+  [
+   "Arunci cu dreapta. De pe ce picior te desprinzi?",
+   "de pe stângul",
+   [
+    "de pe dreptul",
+    "de pe ambele picioare, de pe loc",
+    "de pe niciunul, rămân jos"
+   ],
+   "De pe piciorul opus mâinii."
+  ],
+  [
+   "Arunci cu dreapta. Ce genunchi urcă?",
+   "dreptul",
+   [
+    "stângul",
+    "niciunul, ambele rămân jos",
+    "ambii genunchi, lipiți de piept"
+   ],
+   "Genunchiul de partea mâinii care aruncă urcă."
+  ],
+  [
+   "Arunci cu stânga. Cu ce picior faci primul pas?",
+   "cu stângul",
+   [
+    "cu dreptul",
+    "cu ambele picioare deodată, sărind",
+    "cu niciunul, stau pe loc"
+   ],
+   "Stângul, apoi dreptul."
+  ],
+  [
+   "Arunci cu stânga. De pe ce picior te desprinzi?",
+   "de pe dreptul",
+   [
+    "de pe stângul",
+    "de pe ambele picioare, de pe loc",
+    "de pe niciunul, rămân jos"
+   ],
+   "De pe piciorul opus mâinii."
+  ],
+  [
+   "Ce ne ajută când aruncăm din lateral?",
+   "panoul",
+   [
+    "banca rezervelor",
+    "linia de mijloc",
+    "plasa de la celălalt coș"
+   ],
+   "Mingea ricoșează din panou în coș."
+  ],
+  [
+   "Ce țintim pe panou?",
+   "colțul de sus al pătratului",
+   [
+    "marginea de jos a panoului, lângă podea",
+    "mijlocul inelului de la celălalt coș",
+    "tavanul"
+   ],
+   "Colțul de sus al pătratului desenat."
+  ],
+  [
+   "Ce desen e pe panou, deasupra inelului?",
+   "un pătrat",
+   [
+    "un cerc mare, colorat",
+    "un triunghi",
+    "o stea"
+   ],
+   "Pătratul ne ajută să țintim."
+  ],
+  [
+   "Ce înseamnă aruncare „din alergare”?",
+   "prind pasa în timp ce alerg și arunc",
+   [
+    "stau pe loc și arunc de departe",
+    "alerg fără minge",
+    "arunc de pe bancă"
+   ],
+   "Prindem din mers, apoi doi pași."
+  ],
+  [
+   "Ce înseamnă aruncare „din dribling”?",
+   "driblez spre coș, prind și arunc",
+   [
+    "arunc stând pe loc, fără dribling",
+    "pasez",
+    "driblez pe loc"
+   ],
+   "Driblingul ne duce spre coș."
+  ],
+  [
+   "Regula pașilor e aceeași și din dribling, și din alergare.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Doi pași, în ambele cazuri."
+  ],
+  [
+   "Cu mingea în mâini putem alerga cât vrem.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Cel mult doi pași."
+  ],
+  [
+   "Greșeala „pași” dă mingea adversarilor.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Adversarii repun mingea."
+  ],
+  [
+   "La aruncarea din dribling, mâna care aruncă duce mingea...",
+   "sus, spre coș",
+   [
+    "jos, la genunchi, spre podea",
+    "la spate",
+    "la piept"
+   ],
+   "O mână de deasupra capului."
+  ],
+  [
+   "Ce facem cu privirea în timpul celor doi pași?",
+   "o ținem pe coș",
+   [
+    "o ținem pe pantofi, ca să număr pașii",
+    "o ținem pe tribună",
+    "închidem ochii"
+   ],
+   "Privim ținta."
+  ],
+  [
+   "Ce numărătoare ne ajută la cei doi pași?",
+   "unu, doi, sus",
+   [
+    "unu, doi, trei, patru, cinci",
+    "zece, nouă, opt",
+    "nicio numărătoare"
+   ],
+   "Ritmul celor doi pași."
+  ],
+  [
+   "Ce urmează după desprindere?",
+   "aruncarea spre coș",
+   [
+    "încă doi pași, pe vârfuri",
+    "o oprire lungă",
+    "o pasă înapoi, la mijloc"
+   ],
+   "Ne ridicăm și aruncăm."
+  ],
+  [
+   "Din ce parte a terenului venim când aruncăm cu mâna dreaptă?",
+   "din partea dreaptă",
+   [
+    "din partea stângă, de departe",
+    "de sub coș, cu spatele",
+    "din tribună"
+   ],
+   "Mâna dreaptă, partea dreaptă."
+  ],
+  [
+   "Din ce parte venim când aruncăm cu mâna stângă?",
+   "din partea stângă",
+   [
+    "din partea dreaptă, peste tot terenul",
+    "din mijloc, cu spatele",
+    "din tribună"
+   ],
+   "Mâna stângă, partea stângă."
+  ],
+  [
+   "Cine fluieră greșeala „pași”?",
+   "arbitrul",
+   [
+    "căpitanul echipei adverse",
+    "un spectator",
+    "antrenorul tău"
+   ],
+   "Arbitrul conduce jocul."
+  ],
+  [
+   "De ce aterizăm moale după aruncarea din dribling?",
+   "ca să nu ne lovim",
+   [
+    "ca să sărim încă o dată, imediat",
+    "ca să cădem pe spate",
+    "nu contează"
+   ],
+   "Genunchii îndoiți."
+  ],
+  [
+   "Unde aterizăm după aruncarea din dribling?",
+   "sub coș, pe ambele picioare",
+   [
+    "pe banca rezervelor, pe un picior",
+    "pe un coleg",
+    "în afara sălii"
+   ],
+   "Aterizăm echilibrați."
+  ],
+  [
+   "Ce facem după aterizare, dacă mingea n-a intrat?",
+   "încercăm s-o recuperăm",
+   [
+    "ne supărăm și plecăm",
+    "ne așezăm sub coș",
+    "strigăm la coș"
+   ],
+   "Recuperarea."
+  ],
+  [
+   "Prindem mingea din alergare cu...",
+   "ambele mâini",
+   [
+    "un singur deget",
+    "genunchii",
+    "capul"
+   ],
+   "Prindere sigură."
+  ],
+  [
+   "Ce facem înainte să prindem pasa din alergare?",
+   "ne uităm la minge",
+   [
+    "închidem ochii ca să ne concentrăm",
+    "ne întoarcem cu spatele",
+    "sărim"
+   ],
+   "Privim mingea până în palme."
+  ],
+  [
+   "Câte pășiri fac la aruncarea din alergare?",
+   "două",
+   [
+    "trei sau patru, după cât e de departe coșul",
+    "niciuna",
+    "zece"
+   ],
+   "Două pășiri."
+  ],
+  [
+   "Ce cuvânt mai folosim pentru „pas”, la regula pașilor?",
+   "pășire",
+   [
+    "săritură lungă, pe ambele picioare",
+    "dribling",
+    "pasă"
+   ],
+   "Cele două pășiri."
+  ],
+  [
+   "Aruncarea din dribling se face cu o mână.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Cu o mână de deasupra capului."
+  ],
+  [
+   "Mingea care atinge panoul în pătrat poate intra în coș.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Panoul ne ajută."
+  ],
+  [
+   "Regula pașilor ne obligă să driblăm sau să pasăm.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Altfel facem prea mulți pași."
+  ],
+  [
+   "Ce face un jucător care vrea să înainteze cu mingea mai mult de doi pași?",
+   "driblează",
+   [
+    "aleargă cu mingea în brațe",
+    "o ascunde sub tricou",
+    "o lovește cu piciorul"
+   ],
+   "Driblingul ne lasă să înaintăm."
+  ],
+  [
+   "La evaluare, profesorul urmărește...",
+   "respectarea regulii pașilor",
+   [
+    "culoarea pantofilor tăi",
+    "doar câte coșuri intră",
+    "cât de tare strigi"
+   ],
+   "Criteriul de evaluare."
+  ],
+  [
+   "Ce faci dacă ai făcut din greșeală trei pași?",
+   "accept fluierul și trec în apărare",
+   [
+    "mă cert cu arbitrul",
+    "arunc mingea în tribună",
+    "plec acasă"
+   ],
+   "Fair-play."
+  ],
+  [
+   "Cu ce mână ținem mingea după desprindere, la aruncarea cu dreapta?",
+   "cu dreapta, sprijinită de stânga",
+   [
+    "cu stânga, mereu",
+    "cu niciuna",
+    "cu genunchiul"
+   ],
+   "Mâna dreaptă duce mingea."
+  ],
+  [
+   "Ce face mâna stângă la aruncarea cu dreapta?",
+   "sprijină mingea până sus",
+   [
+    "aruncă și ea mingea, la fel de tare",
+    "ține de tricoul adversarului",
+    "stă în buzunar"
+   ],
+   "Doar sprijină."
+  ],
+  [
+   "Aruncarea din dribling pornește din...",
+   "dribling",
+   [
+    "stat pe loc, fără minge",
+    "culcat",
+    "de pe bancă"
+   ],
+   "Driblăm spre coș."
+  ],
+  [
+   "De ce pătratul de pe panou ne ajută?",
+   "ne arată unde să țintim",
+   [
+    "ca să știm cât e scorul",
+    "ca să ne uităm la el în pauză",
+    "nu ne ajută"
+   ],
+   "Ținta pe panou."
+  ],
+  [
+   "Ce face un coleg care pasează unui jucător care aleargă spre coș?",
+   "pasează puțin în fața lui",
+   [
+    "pasează în spatele lui, foarte tare",
+    "pasează spre tribună",
+    "nu pasează"
+   ],
+   "Colegul prinde din mers."
+  ],
+  [
+   "Ce poziție are corpul când sare spre coș?",
+   "se ridică în sus",
+   [
+    "se lasă pe spate, departe de coș",
+    "se întoarce cu spatele",
+    "se culcă"
+   ],
+   "Ne ridicăm spre coș."
+  ],
+  [
+   "Aruncarea din alergare începe cu...",
+   "prinderea pasei",
+   [
+    "aruncarea mingii în tribună",
+    "o săritură pe bancă",
+    "un dribling pe loc, lung"
+   ],
+   "Prindem, doi pași, aruncăm."
+  ],
+  [
+   "Regula pașilor e o regulă a minibaschetului.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Și a baschetului."
+  ],
+  [
+   "Ce mână folosim la aruncare când venim din dreapta?",
+   "mâna dreaptă",
+   [
+    "mâna stângă, peste cap",
+    "ambele",
+    "niciuna"
+   ],
+   "Partea dreaptă, mâna dreaptă."
+  ],
+  [
+   "Ce faci dacă îți iese în cale un apărător după cei doi pași?",
+   "pasez unui coleg liber",
+   [
+    "mai fac doi pași, ca să-l ocolesc",
+    "țin mingea mult",
+    "îl împing"
+   ],
+   "Pasa e soluția."
+  ],
+  [
+   "Câte pășiri are „unu, doi, sus”?",
+   "două",
+   [
+    "trei",
+    "niciuna, doar săritura",
+    "cinci, una după alta"
+   ],
+   "Unu și doi sunt pășirile; sus e desprinderea."
+  ]
+ ],
+ "normal": [
+  [
+   "De ce regula pașilor există?",
+   "ca nimeni să nu alerge cu mingea în mâini",
+   [
+    "ca jocul să fie mai lent și mai plictisitor",
+    "ca arbitrul să aibă mereu de lucru",
+    "nu există"
+   ],
+   "Înaintăm doar prin dribling sau pasă."
+  ],
+  [
+   "Ce greșeală face cine prinde mingea și face trei pași spre coș?",
+   "greșeala „pași”",
+   [
+    "o aruncare perfectă din dribling",
+    "o pasă corectă",
+    "nicio greșeală"
+   ],
+   "Al treilea pas e greșeală."
+  ],
+  [
+   "Ce face arbitrul la greșeala „pași”?",
+   "fluieră și dă mingea adversarilor",
+   [
+    "dă două puncte echipei care a greșit",
+    "oprește meciul pentru totdeauna",
+    "nimic"
+   ],
+   "Mingea trece la cealaltă echipă."
+  ],
+  [
+   "De ce primul pas e cu piciorul de partea mâinii care aruncă?",
+   "ca desprinderea să fie de pe piciorul opus",
+   [
+    "ca să ne împiedicăm mai ușor de minge",
+    "pentru că e mai frumos",
+    "nu e așa"
+   ],
+   "Dreptul, stângul, sus, la mâna dreaptă."
+  ],
+  [
+   "De ce ne desprindem de pe piciorul opus mâinii care aruncă?",
+   "corpul rămâne echilibrat",
+   [
+    "ca să cădem într-o parte, spre bancă",
+    "pentru că așa cere adversarul",
+    "nu contează"
+   ],
+   "Opus: echilibru și elan."
+  ],
+  [
+   "Ce face genunchiul de partea mâinii care aruncă, la desprindere?",
+   "urcă",
+   [
+    "rămâne jos, întins, lângă celălalt",
+    "lovește mingea",
+    "se îndoaie spre spate"
+   ],
+   "Genunchiul urcă și ne ajută să urcăm."
+  ],
+  [
+   "De ce urcă genunchiul la aruncarea din dribling?",
+   "ne ajută să ne ridicăm spre coș",
+   [
+    "ca să lovim adversarul cu el",
+    "ca să cădem mai repede",
+    "nu urcă"
+   ],
+   "Genunchiul ne dă înălțime."
+  ],
+  [
+   "De ce țintim colțul de sus al pătratului de pe panou?",
+   "de acolo mingea coboară în inel",
+   [
+    "pentru că acolo e cel mai frumos desen",
+    "pentru că mingea trebuie să rămână acolo",
+    "nu țintim panoul"
+   ],
+   "Ricoșul trimite mingea în inel."
+  ],
+  [
+   "Când folosim panoul la aruncarea din dribling?",
+   "când venim din lateral",
+   [
+    "doar când venim drept din față, de departe",
+    "niciodată",
+    "doar când aruncăm cu ambele mâini"
+   ],
+   "Din lateral, panoul ajută."
+  ],
+  [
+   "De ce prindem mingea cu ambele mâini înainte de cei doi pași?",
+   "ca să nu ne scape",
+   [
+    "ca să o putem dribla din nou, imediat",
+    "ca să o ascundem",
+    "nu o prindem"
+   ],
+   "Prindere sigură, apoi pași."
+  ],
+  [
+   "Ce greșeală face cine driblează după ce a prins mingea cu ambele mâini?",
+   "nu mai are voie să dribleze",
+   [
+    "nu greșește, poate dribla oricât",
+    "face o pasă perfectă",
+    "nicio greșeală"
+   ],
+   "După prindere: pași, aruncare sau pasă."
+  ],
+  [
+   "Ce faci dacă ai prins mingea prea departe de coș?",
+   "pasez sau arunc de pe loc",
+   [
+    "fac cinci pași, ca să ajung aproape",
+    "driblez din nou",
+    "alerg cu ea în brațe"
+   ],
+   "Doar doi pași."
+  ],
+  [
+   "Când e mai bine să prinzi mingea, din dribling, pentru aruncare?",
+   "aproape de coș, ca doi pași să ajungă",
+   [
+    "lângă linia de mijloc, foarte departe",
+    "după ce treci de coș",
+    "niciodată"
+   ],
+   "Alegem bine locul prinderii."
+  ],
+  [
+   "De ce exersăm întâi cu mâna îndemânatică?",
+   "învățăm mai ușor pașii",
+   [
+    "pentru că mâna slabă e interzisă",
+    "ca să nu mai exersăm niciodată mâna slabă",
+    "nu exersăm"
+   ],
+   "Întâi pașii, apoi mâna slabă."
+  ],
+  [
+   "Ce greșeală face cine se desprinde de pe același picior cu mâna care aruncă?",
+   "pierde echilibrul și elanul",
+   [
+    "aruncă mai bine și mai sus",
+    "nicio greșeală",
+    "respectă perfect regula"
+   ],
+   "Ne desprindem de pe piciorul opus."
+  ],
+  [
+   "Ce face un jucător când prinde pasa din alergare?",
+   "face doi pași și aruncă",
+   [
+    "se oprește brusc și se așază",
+    "aleargă cu mingea până sub coș",
+    "driblează pe loc"
+   ],
+   "Regula pașilor."
+  ],
+  [
+   "De ce pasa spre un coleg care aleargă se dă puțin în fața lui?",
+   "ca s-o prindă din mers",
+   [
+    "ca s-o rateze și s-o ia adversarul",
+    "ca să se oprească să o aștepte",
+    "nu se dă în față"
+   ],
+   "Pasa îl conduce spre coș."
+  ],
+  [
+   "Ce face privirea în timpul aruncării din dribling?",
+   "rămâne pe panou sau pe inel",
+   [
+    "rămâne pe minge, tot drumul",
+    "se mută pe tribună",
+    "se închide"
+   ],
+   "Privim ținta."
+  ],
+  [
+   "De ce aterizăm pe ambele picioare după săritură?",
+   "ca să fim echilibrați și să nu ne lovim",
+   [
+    "ca să sărim iar, mai sus",
+    "pentru că e mai frumos",
+    "nu aterizăm pe ambele"
+   ],
+   "Aterizare stabilă."
+  ],
+  [
+   "Ce poate face un apărător dacă aruncăm din dribling prea departe de coș?",
+   "ne poate bloca mai ușor",
+   [
+    "ne aplaudă",
+    "nu poate face nimic",
+    "ne dă mingea"
+   ],
+   "Aproape de coș, aruncarea e mai sigură."
+  ],
+  [
+   "Ce înseamnă „repunere de pe margine”?",
+   "mingea intră în joc din afara terenului",
+   [
+    "mingea e aruncată la coș de la mijloc",
+    "mingea e ținută de arbitru toată ora",
+    "mingea e scoasă din joc"
+   ],
+   "Așa se reia jocul după greșeli."
+  ],
+  [
+   "Ce face echipa care a greșit „pași”?",
+   "trece în apărare",
+   [
+    "primește mingea înapoi, imediat",
+    "se ceartă cu arbitrul",
+    "pleacă din teren"
+   ],
+   "Adversarii atacă."
+  ],
+  [
+   "Ce greșeală face cine se uită la picioarele lui în timpul pașilor?",
+   "nu vede coșul și apărătorii",
+   [
+    "numără mai bine pașii și aruncă perfect",
+    "nu greșește",
+    "vede mai bine coșul"
+   ],
+   "Exersăm până pașii vin singuri."
+  ],
+  [
+   "Cum înveți pașii fără să te uiți la picioare?",
+   "repetând încet, apoi mai repede",
+   [
+    "uitându-te mereu la picioare",
+    "sărind peste pași",
+    "nu înveți"
+   ],
+   "Repetarea face mișcarea automată."
+  ],
+  [
+   "Ce exercițiu ajută la învățarea celor doi pași?",
+   "pașii fără minge: unu, doi, sus",
+   [
+    "aruncări de la mijlocul terenului",
+    "dribling pe loc, fără să te miști",
+    "pase la perete"
+   ],
+   "Întâi pașii, apoi mingea."
+  ],
+  [
+   "Ce urmează după exercițiul pașilor fără minge?",
+   "pașii cu mingea în mâini, apoi din dribling",
+   [
+    "un meci întreg, fără să mai exersăm",
+    "o pauză lungă de o oră",
+    "nimic"
+   ],
+   "Treptat, spre aruncarea completă."
+  ],
+  [
+   "Ce înseamnă „criteriu de evaluare”?",
+   "ce urmărește profesorul la probă",
+   [
+    "culoarea mingii folosite la probă",
+    "numele exercițiului",
+    "numărul de coșuri ale echipei"
+   ],
+   "Respectarea regulii pașilor."
+  ],
+  [
+   "Ce face un jucător care vine din dreapta, dar aruncă cu stânga, la început?",
+   "se încurcă la pași și la echilibru",
+   [
+    "aruncă mai ușor decât toți",
+    "nu se încurcă deloc",
+    "respectă regula mai bine"
+   ],
+   "La început: dreapta din dreapta."
+  ],
+  [
+   "Ce poți face după cei doi pași, în loc de aruncare?",
+   "să pasez",
+   [
+    "să mai fac un pas, ca să fiu sigur",
+    "să driblez din nou",
+    "să alerg cu mingea"
+   ],
+   "Pasa e cealaltă variantă."
+  ],
+  [
+   "Cum ajută panoul aruncarea din lateral?",
+   "mingea ricoșează din el în inel",
+   [
+    "mingea se oprește în panou",
+    "panoul aruncă singur mingea",
+    "nu ajută"
+   ],
+   "Ricoșul din pătrat."
+  ],
+  [
+   "Ce greșeală face cine lovește prea tare mingea în panou?",
+   "mingea sare peste inel",
+   [
+    "mingea intră sigur, mai repede",
+    "nicio greșeală",
+    "mingea rămâne pe panou"
+   ],
+   "Mingea se lasă ușor pe panou."
+  ],
+  [
+   "Cum trebuie să atingă mingea panoul?",
+   "ușor, lăsată cu blândețe",
+   [
+    "cât mai tare, ca o lovitură de tun",
+    "deloc",
+    "cu pumnul"
+   ],
+   "Mingea se lasă moale."
+  ],
+  [
+   "Ce se întâmplă dacă prinzi mingea, faci un pas și arunci?",
+   "e corect: e voie mai puțin de doi pași",
+   [
+    "e greșeala „pași”",
+    "arbitrul dă două puncte",
+    "e interzis să arunci după un pas"
+   ],
+   "Cel mult doi; unul e voie."
+  ],
+  [
+   "Ce se întâmplă dacă prinzi mingea, faci doi pași și pasezi?",
+   "e corect",
+   [
+    "e greșeala „pași”",
+    "e interzis să pasezi după pași",
+    "arbitrul oprește meciul"
+   ],
+   "Doi pași, apoi pasă: corect."
+  ],
+  [
+   "Ce se întâmplă dacă prinzi mingea, faci patru pași și arunci?",
+   "e greșeala „pași”",
+   [
+    "e corect, dacă mingea intră în coș",
+    "e un coș de trei puncte",
+    "nimic"
+   ],
+   "Mai mult de doi pași."
+  ],
+  [
+   "Ce greșeală se fluieră chiar dacă mingea intră în coș după trei pași?",
+   "„pași”, coșul nu se acordă",
+   [
+    "niciuna, coșul e valabil",
+    "se dau trei puncte",
+    "se dă un punct"
+   ],
+   "Regula se respectă mereu."
+  ],
+  [
+   "Ce face piciorul de desprindere?",
+   "împinge puternic în sus",
+   [
+    "stă moale, fără să împingă",
+    "se ridică primul în aer",
+    "lovește mingea"
+   ],
+   "Împingerea ne ridică."
+  ],
+  [
+   "Ce înseamnă „mâna îndemânatică” la aruncarea din dribling?",
+   "mâna cu care scrii",
+   [
+    "mâna mai slabă, cu care nu scrii",
+    "piciorul",
+    "mâna adversarului"
+   ],
+   "Mâna bună."
+  ],
+  [
+   "De ce aruncarea din dribling se face aproape de coș?",
+   "e mai sigură și mai precisă",
+   [
+    "pentru că de departe e interzisă",
+    "pentru că așa e mai greu",
+    "nu se face aproape"
+   ],
+   "Aproape, ținta e mai ușoară."
+  ],
+  [
+   "Cum e ritmul celor doi pași?",
+   "rapid și legat: unu, doi, sus",
+   [
+    "foarte lent, cu pauze lungi între pași",
+    "fără ritm",
+    "doar un pas"
+   ],
+   "Pașii legați dau elan."
+  ],
+  [
+   "Ce faci cu mingea în timpul celor doi pași?",
+   "o țin protejată, la piept, apoi o duc sus",
+   [
+    "o bat de podea între pași",
+    "o arunc în aer între pași",
+    "o țin cu un deget"
+   ],
+   "Mingea protejată."
+  ],
+  [
+   "De ce nu batem mingea de podea între cei doi pași?",
+   "ar fi un nou dribling, după prindere",
+   [
+    "pentru că mingea s-ar sparge",
+    "ca să nu obosim",
+    "e voie"
+   ],
+   "După prindere nu mai driblăm."
+  ],
+  [
+   "Ce face un jucător după un coș reușit din dribling?",
+   "se întoarce repede în apărare",
+   [
+    "se oprește sub coș și se laudă",
+    "se așază",
+    "se agață de inel"
+   ],
+   "Jocul continuă."
+  ],
+  [
+   "De ce nu ne agățăm de inel după aruncare?",
+   "ne putem lovi și e interzis",
+   [
+    "pentru că inelul e prea jos",
+    "ca să nu murdărim plasa",
+    "e voie"
+   ],
+   "Coșul nu e pentru cățărat."
+  ],
+  [
+   "Ce rol are mâna care sprijină la aruncarea din dribling?",
+   "protejează mingea până sus",
+   [
+    "aruncă și ea, cu toată forța",
+    "împinge adversarul",
+    "nu are niciun rol"
+   ],
+   "Protecție, nu aruncare."
+  ],
+  [
+   "Ce face un jucător bun dacă vede un apărător sub coș, gata să blocheze?",
+   "pasează colegului liber",
+   [
+    "aruncă oricum, peste mâinile lui",
+    "mai face trei pași",
+    "se oprește"
+   ],
+   "Alegem pasa."
+  ],
+  [
+   "Ce combinație e corectă pentru mâna dreaptă?",
+   "dreptul, stângul, sus, aruncare cu dreapta",
+   [
+    "stângul, dreptul, sus, aruncare cu dreapta",
+    "trei pași, apoi aruncare",
+    "niciun pas, aruncare cu stânga"
+   ],
+   "Combinația corectă."
+  ],
+  [
+   "Ce combinație e corectă pentru mâna stângă?",
+   "stângul, dreptul, sus, aruncare cu stânga",
+   [
+    "dreptul, stângul, sus, aruncare cu stânga",
+    "patru pași, apoi aruncare",
+    "nicio combinație"
+   ],
+   "Simetric cu dreapta."
+  ],
+  [
+   "De ce exersăm aruncarea din dribling și din partea stângă?",
+   "în meci venim din ambele părți",
+   [
+    "pentru că partea dreaptă e interzisă",
+    "ca să ne încurcăm",
+    "nu exersăm"
+   ],
+   "Ambele părți."
+  ],
+  [
+   "Ce faci dacă te-ai încurcat la pași și nu mai știi pe ce picior ești?",
+   "pasez sau mă opresc corect",
+   [
+    "mai fac câțiva pași, ca să-mi revin",
+    "arunc mingea departe",
+    "ies din teren"
+   ],
+   "Mai bine pasă decât greșeală."
+  ],
+  [
+   "Ce înseamnă „a prinde mingea și a executa cele 2 pășiri”?",
+   "prind, fac doi pași și arunc",
+   [
+    "prind, driblez, apoi fac zece pași",
+    "nu prind mingea deloc",
+    "arunc fără pași"
+   ],
+   "Criteriul probei."
+  ],
+  [
+   "Ce urmărește profesorul la regula pașilor, în probă?",
+   "să nu faci mai mult de doi pași",
+   [
+    "să alergi cât mai repede, oricum",
+    "să înscrii din prima",
+    "să arunci cu ochii închiși"
+   ],
+   "Respectarea regulii."
+  ]
+ ],
+ "greu": [
+  [
+   "Ce ordine e corectă pentru aruncarea din dribling, cu mâna dreaptă?",
+   "dribling, prindere, pas cu dreptul, pas cu stângul, desprindere, aruncare",
+   [
+    "prindere, dribling nou, trei pași cu stângul, apoi aruncare cu ambele mâini de la piept",
+    "aruncare, prindere, pas, dribling",
+    "desprindere, dribling, prindere"
+   ],
+   "Ordinea completă."
+  ],
+  [
+   "Ce ordine e corectă pentru aruncarea din alergare, cu mâna dreaptă?",
+   "prind pasa, dreptul, stângul, sus, arunc",
+   [
+    "arunc, apoi prind pasa, apoi fac pașii cu dreptul și stângul",
+    "dreptul, stângul, prind, arunc",
+    "stângul, dreptul, dreptul, arunc"
+   ],
+   "Prinderea, doi pași, aruncare."
+  ],
+  [
+   "De ce desprinderea de pe piciorul opus ajută aruncarea?",
+   "corpul se ridică drept, iar brațul urcă liber",
+   [
+    "corpul se lasă într-o parte, departe de coș, ca să nu fie blocat",
+    "pentru că așa cere arbitrul la fiecare meci",
+    "nu ajută"
+   ],
+   "Echilibrul și elanul."
+  ],
+  [
+   "Ce greșeală face cine prinde mingea, face un pas și se oprește, apoi mai face doi?",
+   "face prea mulți pași cu mingea în mâini",
+   [
+    "respectă perfect regula pașilor, pentru că s-a oprit între ei",
+    "face o pasă corectă",
+    "nu greșește"
+   ],
+   "Totalul contează: trei pași."
+  ],
+  [
+   "Un jucător prinde mingea și pivotează pe un picior, fără să-l ridice. A făcut greșeala „pași”?",
+   "nu, piciorul de sprijin rămâne pe loc",
+   [
+    "da, orice mișcare e greșeală",
+    "da, pivotarea e mereu interzisă",
+    "nu știm"
+   ],
+   "Piciorul de sprijin nu se ridică."
+  ],
+  [
+   "De ce regula pașilor face jocul mai corect?",
+   "toți înaintează cu mingea doar prin dribling sau pasă",
+   [
+    "pentru că jucătorii rapizi nu mai au voie deloc să alerge pe teren",
+    "pentru că mingea devine mai grea",
+    "nu îl face mai corect"
+   ],
+   "Reguli egale pentru toți."
+  ],
+  [
+   "Ce greșeală face cine se uită la panou, dar lovește mingea prea tare?",
+   "mingea sare din panou peste inel",
+   [
+    "mingea intră sigur, pentru că a atins panoul",
+    "nicio greșeală",
+    "mingea rămâne lipită de panou"
+   ],
+   "Atingerea trebuie să fie blândă."
+  ],
+  [
+   "De ce mingea se lasă moale pe panou, nu se lovește tare?",
+   "ca să coboare în inel",
+   [
+    "ca să sară până la celălalt coș",
+    "ca să facă zgomot",
+    "nu contează"
+   ],
+   "Blândețea duce mingea în coș."
+  ],
+  [
+   "Când nu folosim panoul la aruncarea din dribling?",
+   "când venim drept din față",
+   [
+    "când venim din lateral, din colț",
+    "niciodată nu-l folosim",
+    "mereu îl folosim"
+   ],
+   "Din față, țintim direct inelul."
+  ],
+  [
+   "Ce greșeală face cine începe pașii prea departe de coș?",
+   "ajunge să arunce de prea departe",
+   [
+    "ajunge exact sub coș, cu pași foarte mici",
+    "nicio greșeală",
+    "respectă mai bine regula"
+   ],
+   "Prinderea trebuie să fie la distanța potrivită."
+  ],
+  [
+   "Ce greșeală face cine începe pașii chiar sub coș?",
+   "trece de coș și aruncă greu",
+   [
+    "aruncă perfect, de foarte aproape",
+    "nicio greșeală",
+    "face un coș de trei puncte"
+   ],
+   "Pașii au nevoie de puțin spațiu."
+  ],
+  [
+   "Ce calități motrice folosește aruncarea din alergare?",
+   "viteză, coordonare și forță explozivă",
+   [
+    "doar forță statică a spatelui și răbdare",
+    "doar rezistență la frig",
+    "niciuna"
+   ],
+   "Toate împreună."
+  ],
+  [
+   "Ce face un jucător ca să nu facă „pași” după ce prinde o pasă din alergare?",
+   "numără doi pași și aruncă sau pasează",
+   [
+    "aleargă până sub coș",
+    "driblează după prindere",
+    "nu prinde mingea"
+   ],
+   "Regula pașilor."
+  ],
+  [
+   "Ce face un jucător ca să înainteze mai mult după ce a prins pasa?",
+   "nu poate; pasează sau aruncă după doi pași",
+   [
+    "începe un dribling nou, de câte ori are nevoie",
+    "aleargă cu mingea",
+    "o ascunde"
+   ],
+   "După prindere, nu mai driblăm."
+  ],
+  [
+   "De ce e bine să începi driblingul înainte de a face pași, după ce primești mingea pe loc?",
+   "ca să poți înainta fără greșeala „pași”",
+   [
+    "ca să faci mai mulți pași cu mingea în mâini",
+    "pentru că așa e mai frumos",
+    "nu e bine"
+   ],
+   "Întâi driblingul, apoi pașii."
+  ],
+  [
+   "Ce se întâmplă dacă prinzi mingea, faci doi pași și aterizezi cu mingea în mâini, fără să arunci?",
+   "ai făcut greșeala „pași”",
+   [
+    "e corect, poți mai face doi pași",
+    "primești un punct",
+    "nimic"
+   ],
+   "După doi pași trebuie să scapi de minge."
+  ],
+  [
+   "Ce semnal face arbitrul, de obicei, pentru „pași”?",
+   "rotește pumnii unul în jurul altuia",
+   [
+    "ridică un steag roșu și fluieră lung",
+    "arată spre tribună",
+    "bate din palme"
+   ],
+   "Semnul rotirii pumnilor."
+  ],
+  [
+   "Ce face echipa adversă după fluierul pentru „pași”?",
+   "repune mingea de pe margine",
+   [
+    "aruncă imediat o aruncare liberă",
+    "primește două puncte",
+    "iese din teren"
+   ],
+   "Repunerea."
+  ],
+  [
+   "Ce înseamnă că greșeala „pași” e o „abatere”?",
+   "o încălcare a regulilor",
+   [
+    "un coș reușit",
+    "o pauză de joc",
+    "o schimbare de jucători"
+   ],
+   "Abaterea e o greșeală de regulament."
+  ],
+  [
+   "De ce copiii exersează mult regula pașilor?",
+   "e una dintre cele mai frecvente greșeli",
+   [
+    "pentru că nu se aplică la meci",
+    "pentru că e o regulă ușoară, fără exercițiu",
+    "nu exersează"
+   ],
+   "Pașii se învață prin repetare."
+  ],
+  [
+   "De ce aruncarea cu mâna îndemânatică e cerută în probă?",
+   "e mâna cu care copilul controlează cel mai bine",
+   [
+    "pentru că mâna slabă e interzisă la minibaschet",
+    "pentru că e mai greu",
+    "nu e cerută"
+   ],
+   "Pornim cu mâna bună."
+  ],
+  [
+   "Ce greșeală face cine aruncă din dribling cu mâna dreaptă, din partea stângă, la început?",
+   "i-e mai greu, pentru că mingea e aproape de apărător",
+   [
+    "nu greșește deloc, e varianta cea mai ușoară pentru toți copiii",
+    "respectă mai bine regula",
+    "nicio greșeală"
+   ],
+   "Mâna din exterior e protejată."
+  ],
+  [
+   "De ce mâna din exteriorul terenului aruncă la aruncarea din lateral?",
+   "corpul protejează mingea de apărător",
+   [
+    "pentru că mâna din interior e interzisă",
+    "pentru că e mai aproape de tribună",
+    "nu contează"
+   ],
+   "Mingea departe de apărător."
+  ],
+  [
+   "Un copil spune: „Am înscris, deci nu contează că am făcut trei pași.” Ce îi spui?",
+   "coșul nu e valabil dacă ai făcut „pași”",
+   [
+    "are dreptate, coșul contează oricum, dacă mingea a intrat",
+    "primește trei puncte",
+    "nu îi spun nimic"
+   ],
+   "Regula se respectă."
+  ],
+  [
+   "Care e diferența dintre aruncarea din dribling și cea din alergare?",
+   "prima pornește din dribling, a doua din prinderea unei pase",
+   [
+    "prima se face cu ambele mâini, a doua cu piciorul, de pe loc, fără pași",
+    "nu e nicio diferență",
+    "a doua nu are regula pașilor"
+   ],
+   "Diferă doar începutul."
+  ],
+  [
+   "Ce au în comun aruncarea din dribling și cea din alergare?",
+   "doi pași și aruncarea cu o mână de deasupra capului",
+   [
+    "niciun pas și aruncarea cu ambele mâini, de la piept, de departe",
+    "nu au nimic în comun",
+    "trei pași"
+   ],
+   "Aceleași pășiri."
+  ],
+  [
+   "Ce poate face un apărător dacă atacantul se uită la picioare?",
+   "să-i ia mingea mai ușor",
+   [
+    "să-l aplaude, pentru că numără bine pașii",
+    "nimic",
+    "să-i paseze"
+   ],
+   "Atacantul nu vede apărătorul."
+  ],
+  [
+   "Ce face un jucător înțelept după doi pași, dacă un apărător sare în fața lui?",
+   "pasează unui coleg liber",
+   [
+    "aruncă oricum, direct în mâinile apărătorului",
+    "mai face un pas lateral, apoi aruncă",
+    "se oprește și ține mingea"
+   ],
+   "Pasa e ieșirea."
+  ],
+  [
+   "De ce e importantă aterizarea după aruncarea din dribling?",
+   "evităm loviturile și suntem gata de recuperare",
+   [
+    "ca să sărim mai sus data viitoare, de pe un singur picior",
+    "nu e importantă",
+    "ca să cădem frumos"
+   ],
+   "Aterizare moale, apoi recuperare."
+  ],
+  [
+   "De ce, după aterizare, mergem spre minge dacă n-a intrat?",
+   "putem recupera și arunca iar",
+   [
+    "pentru că așa obosim adversarul",
+    "pentru că e interzis să stăm",
+    "nu mergem"
+   ],
+   "Recuperarea."
+  ],
+  [
+   "Ce greșeală face cine sare spre coș cu genunchiul în adversar?",
+   "îl poate lovi; genunchiul urcă în sus, nu în adversar",
+   [
+    "nu greșește, așa se face",
+    "nicio greșeală",
+    "primește un punct"
+   ],
+   "Genunchiul urcă vertical."
+  ],
+  [
+   "Ce înseamnă că săritura la aruncarea din dribling e „spre coș, nu peste cineva”?",
+   "sărim în sus și puțin înainte, fără să lovim pe nimeni",
+   [
+    "sărim peste apărător, ca să ajungem la coș",
+    "sărim pe spate",
+    "nu sărim"
+   ],
+   "Siguranța la săritură."
+  ],
+  [
+   "Ce combinație e greșită?",
+   "trei pași – coș valabil",
+   [
+    "doi pași – aruncare cu o mână",
+    "doi pași – pasă la colegul liber",
+    "un pas – aruncare"
+   ],
+   "Trei pași înseamnă greșeala „pași”."
+  ],
+  [
+   "Ce combinație e corectă?",
+   "prindere, doi pași, aruncare",
+   [
+    "prindere, dribling, doi pași",
+    "trei pași, aruncare, coș valabil",
+    "prindere, cinci pași"
+   ],
+   "Așa respectăm regula."
+  ],
+  [
+   "Ce faci ca să aplici regula pașilor și când ești obosit?",
+   "număr în gând „unu, doi, sus”",
+   [
+    "alerg mai repede, fără să mă gândesc",
+    "nu aplic regula când sunt obosit",
+    "mă așez"
+   ],
+   "Ritmul ne ajută."
+  ],
+  [
+   "De ce antrenorii spun „unu, doi, sus” cu voce tare la exercițiu?",
+   "ca toți copiii să prindă ritmul celor doi pași",
+   [
+    "ca să sperie adversarul și să-l facă să greșească",
+    "ca să oprească exercițiul",
+    "fără motiv"
+   ],
+   "Ritmul se învață ascultând."
+  ],
+  [
+   "Ce face un coleg observator la exercițiul aruncării din dribling?",
+   "numără pașii și îți spune dacă au fost doi",
+   [
+    "numără spectatorii din sală și cât e ceasul",
+    "aruncă mingea în tine",
+    "nimic"
+   ],
+   "Colegul ne ajută la corectare."
+  ],
+  [
+   "Ce faci dacă observi că un coleg face des „pași”?",
+   "îi spun calm ce am văzut și exersăm împreună",
+   [
+    "râd de el că greșește",
+    "îi spun să nu mai joace",
+    "nu îi spun nimic, niciodată"
+   ],
+   "Ne ajutăm."
+  ],
+  [
+   "Ce se întâmplă cu un coș înscris după o greșeală „pași”?",
+   "nu se acordă",
+   [
+    "se acordă două puncte",
+    "se acordă trei puncte",
+    "se acordă un punct"
+   ],
+   "Greșeala anulează coșul."
+  ],
+  [
+   "Ce face arbitrul dacă vede trei pași înainte de aruncare?",
+   "fluieră greșeala, chiar dacă mingea intră",
+   [
+    "lasă coșul să conteze, pentru că mingea a intrat",
+    "dă un punct în plus",
+    "nu face nimic"
+   ],
+   "Regula e regulă."
+  ],
+  [
+   "Ce înseamnă că regula pașilor se aplică „din deplasare”?",
+   "în mers sau în alergare, cu mingea prinsă",
+   [
+    "doar când stăm complet pe loc",
+    "doar în pauză",
+    "niciodată"
+   ],
+   "Mai ales din mișcare."
+  ],
+  [
+   "Ce exercițiu e bun pentru aruncarea din alergare?",
+   "colegul îmi pasează când alerg spre coș",
+   [
+    "arunc de pe loc, de la mijlocul terenului",
+    "stau pe bancă",
+    "driblez pe loc"
+   ],
+   "Exersăm prinderea din mers."
+  ],
+  [
+   "De ce colegul pasează din lateral, la exercițiul aruncării din alergare?",
+   "ca să prind mingea în drumul spre coș",
+   [
+    "ca să mă lovească mingea și să mă oprească din alergare",
+    "ca să nu ajung la coș",
+    "nu pasează"
+   ],
+   "Pasa pregătește aruncarea."
+  ],
+  [
+   "Ce urmărești când primești pasa din alergare?",
+   "mingea, apoi coșul",
+   [
+    "doar tribuna, apoi podeaua",
+    "doar picioarele",
+    "nimic"
+   ],
+   "Ochii pe minge, apoi pe coș."
+  ],
+  [
+   "Ce greșeală face cine sare de pe ambele picioare, după doi pași, cu elan mare?",
+   "e mai greu de controlat; din alergare ne desprindem de pe un picior",
+   [
+    "nu greșește, e cea mai bună variantă",
+    "nicio greșeală",
+    "face un coș sigur"
+   ],
+   "De pe un picior, din alergare."
+  ],
+  [
+   "Ce legătură are aruncarea din dribling cu tactica în atac?",
+   "e finalizarea după depășirea apărătorului",
+   [
+    "nu are nicio legătură, sunt lucruri separate",
+    "e o apărare",
+    "e o pauză"
+   ],
+   "Depășim, apoi aruncăm."
+  ],
+  [
+   "Ce se poate întâmpla dacă grăbești pașii fără control?",
+   "faci „pași” sau pierzi echilibrul",
+   [
+    "aruncarea devine perfectă",
+    "nimic",
+    "primești puncte în plus"
+   ],
+   "Controlul înaintea vitezei."
+  ],
+  [
+   "Ce faci înainte să exersezi aruncarea din dribling cu viteză mare?",
+   "o exersez întâi încet, corect",
+   [
+    "o exersez direct la viteză maximă",
+    "nu o exersez",
+    "o exersez cu ochii închiși"
+   ],
+   "Încet, corect, apoi mai repede."
+  ],
+  [
+   "De ce e importantă regula pașilor pentru fair-play?",
+   "toți jucătorii respectă aceeași regulă",
+   [
+    "pentru că doar unii trebuie s-o respecte",
+    "nu are legătură",
+    "pentru că arbitrul o inventează"
+   ],
+   "Regulile sunt pentru toți."
+  ],
+  [
+   "Ce faci dacă arbitrul fluieră „pași” și tu crezi că n-ai greșit?",
+   "accept decizia și joc mai departe",
+   [
+    "mă cert cu arbitrul",
+    "arunc mingea supărat",
+    "plec din teren"
+   ],
+   "Decizia arbitrului se acceptă."
+  ],
+  [
+   "Ce se întâmplă dacă un jucător aleargă după o minge scăpată, o prinde și face trei pași?",
+   "e tot greșeala „pași”",
+   [
+    "e voie, pentru că mingea fusese scăpată de altcineva",
+    "primește două puncte pentru efort",
+    "nimic, regula nu se aplică atunci"
+   ],
+   "Regula se aplică oricând ții mingea."
+  ],
+  [
+   "Ce faci ca să eviți „pași” când prinzi mingea în viteză mare, departe de coș?",
+   "continui driblingul și prind mingea doar aproape de coș",
+   [
+    "prind și alerg cu ea, fiindcă sunt departe",
+    "fac pași mai mici, dar mai mulți",
+    "sar cu mingea peste linie"
+   ],
+   "Driblingul ne lasă să înaintăm."
+  ]
+ ]
+}

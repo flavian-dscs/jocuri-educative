@@ -500,6 +500,30 @@ CREATE TABLE IF NOT EXISTS dueluri_live (
 );
 CREATE INDEX IF NOT EXISTS idx_dueluri_live_a ON dueluri_live(a, stare);
 CREATE INDEX IF NOT EXISTS idx_dueluri_live_b ON dueluri_live(b, stare);
+-- duelul LIVE părinte–copil, fiecare pe telefonul lui, în același cont de familie (a = copilul, b = părintele):
+-- nu intră în dueluri/dueluri_live, deci nici în scorurile și insignele dintre prieteni. Telefonul părintelui
+-- se recunoaște după un token al duelului (aici doar amprenta lui, sha256), primit când trimite sau acceptă invitația.
+CREATE TABLE IF NOT EXISTS dueluri_parinte (
+  id          INTEGER PRIMARY KEY,
+  parent_id   INTEGER NOT NULL REFERENCES parents(id) ON DELETE CASCADE,
+  student_id  INTEGER NOT NULL REFERENCES students(id) ON DELETE CASCADE,
+  de_la       TEXT NOT NULL CHECK (de_la IN ('parinte','copil')),
+  cine        TEXT,
+  token       TEXT,
+  clasa       INTEGER NOT NULL,
+  materie     TEXT NOT NULL,
+  intrebari   TEXT NOT NULL,
+  stare       TEXT NOT NULL DEFAULT 'invitat' CHECK (stare IN ('invitat','joc','gata','refuzat','anulat','expirat')),
+  i           INTEGER NOT NULL DEFAULT 0,
+  deschis_la  INTEGER,
+  rasp_a      TEXT, scor_a INTEGER, timp_a INTEGER,
+  rasp_b      TEXT, scor_b INTEGER, timp_b INTEGER,
+  castigator  TEXT,
+  terminat_la INTEGER,
+  created_at  TEXT NOT NULL DEFAULT (datetime('now'))
+);
+CREATE INDEX IF NOT EXISTS idx_dueluri_parinte ON dueluri_parinte(parent_id, stare);
+CREATE INDEX IF NOT EXISTS idx_dueluri_parinte_copil ON dueluri_parinte(student_id, stare);
 -- „De-a meseriile”: cele mai multe stele pe meserie și turele cu bănuți de azi
 CREATE TABLE IF NOT EXISTS meserii (
   student_id INTEGER NOT NULL REFERENCES students(id) ON DELETE CASCADE,

@@ -25,8 +25,14 @@ import { greseliPagina } from './views/greseli.js';
 import { remedierePagina } from './views/remediere.js';
 import { literatiePagina } from './views/literatie.js';
 import { primiiPagina, documentePagina } from './views/primii.js';
-import { birouPagina, pontajPagina } from './views/birou.js';
+import { birouPagina, pontajPagina, documenteBirouPagina } from './views/birou.js';
 import { pcoPagina } from './views/pco.js';
+import { alopPagina } from './views/alop.js';
+import { cabPagina } from './views/cab.js';
+import { opmePagina } from './views/opme.js';
+import { forexebugPagina } from './views/forexebug.js';
+import { edusalPagina } from './views/edusal.js';
+import { rapoartePagina } from './views/rapoarte.js';
 import { raportIrPagina } from './views/raport-ir.js';
 import { invitaPagina, invitatiePagina } from './views/invita.js';
 import { inscrierePagina, alaturaPagina, confirmaPagina, configScoli } from './views/inscriere-scoala.js';
@@ -36,6 +42,7 @@ import { sunetePornite, comutaSunete } from './sunete.js';
 import { pornesteGhid, ghidLaPrimaIntrare } from './ghid.js';
 import { pornesteContor, opresteContor } from './activitate.js';
 import { asistent } from './asistent.js';
+import { manualPagina, cumFac, ctxManual } from './views/manual.js';
 import { versiune, textVersiune } from './versiune.js';
 versiune();
 
@@ -75,7 +82,14 @@ const routes = [
   ['/scoala/:orgId/birou', birouPagina],
   ['/scoala/:orgId/pontaj', pontajPagina],
   ['/scoala/:orgId/plata-cu-ora', pcoPagina],
+  ['/scoala/:orgId/alop', alopPagina],
+  ['/scoala/:orgId/cab', cabPagina],
+  ['/scoala/:orgId/opme', opmePagina],
+  ['/scoala/:orgId/forexebug', forexebugPagina],
+  ['/scoala/:orgId/salarii', edusalPagina],
+  ['/scoala/:orgId/rapoarte', rapoartePagina],
   ['/scoala/:orgId/documente', documentePagina],
+  ['/scoala/:orgId/documente-birou', documenteBirouPagina],
   ['/scoala/:orgId/raport-ir', raportIrPagina],
   ['/clasa/:id', classroom.classPage],
   ['/clasa/:id/joaca/:gameId', classroom.playPage],
@@ -101,6 +115,7 @@ const routes = [
   ['/profil', profilePage],
   ['/adeverinta', adeverintaPagina],
   ['/invita', invitaPagina],
+  ['/manual', manualPagina],
 ];
 
 function match(path) {
@@ -108,7 +123,7 @@ function match(path) {
     const keys = [];
     const re = new RegExp('^' + pattern.replace(/:(\w+)/g, (_, k) => (keys.push(k), '([^/]+)')) + '/?$');
     const m = path.match(re);
-    if (m) return { view, need, params: Object.fromEntries(keys.map((k, i) => [k, decodeURIComponent(m[i + 1])])) };
+    if (m) return { view, need, pattern, params: Object.fromEntries(keys.map((k, i) => [k, decodeURIComponent(m[i + 1])])) };
   }
   return null;
 }
@@ -207,6 +222,8 @@ window.addEventListener('online', () => state.user == null && render());
 let clasePastrate = false;
 function pastreazaClasele() {
   if (clasePastrate || !state.orgId || !navigator.onLine) return;
+  // secretariatul și contabilitatea nu au clase și nu joacă: nu cerem jocurile (ar primi „interzis”)
+  if (!state.orgs.some((o) => ['director', 'profesor'].includes(o.role))) return;
   clasePastrate = true;
   setTimeout(async () => {
     try {
@@ -406,7 +423,7 @@ function layout(main, path, routeOrgId) {
         h('div', { class: 'nav-title' }, org ? org.name : 'Școala'),
         switcher,
         ...(personal
-          ? [navLink(`${base}/birou`, '🗂️', 'Biroul școlii'), role !== 'proiect' ? navLink(`${base}/plata-cu-ora`, '🕐', 'Plata cu ora') : null, navLink(`${base}/pontaj`, '⏱️', 'Pontaj'), navLink(`${base}/documente`, '📁', 'Documente')]
+          ? [navLink(`${base}/birou`, '🗂️', 'Biroul școlii'), role !== 'proiect' ? navLink(`${base}/plata-cu-ora`, '🕐', 'Plata cu ora') : null, role !== 'proiect' ? navLink(`${base}/alop`, '🧾', 'ALOP și CFP') : null, role !== 'proiect' ? navLink(`${base}/cab`, '📑', 'Bugetul și CAB') : null, role !== 'proiect' ? navLink(`${base}/opme`, '💸', 'Plăți (OPME)') : null, role !== 'proiect' ? navLink(`${base}/forexebug`, '📅', 'Forexebug') : null, role !== 'proiect' ? navLink(`${base}/salarii`, '💶', 'Salarii (EduSAL)') : null, role !== 'proiect' ? navLink(`${base}/rapoarte`, '📊', 'Rapoarte') : null, navLink(`${base}/pontaj`, '⏱️', 'Pontaj'), role !== 'proiect' ? navLink(`${base}/documente-birou`, '🗄️', 'Documentele biroului') : null, navLink(`${base}/documente`, '📁', 'Documente')]
           : [
               isAdmin ? navLink(base, '🏠', 'Panoul școlii', true) : null,
               navLink(`${base}/clasele-mele`, '⭐', 'Clasele mele'),
@@ -419,6 +436,13 @@ function layout(main, path, routeOrgId) {
               navLink(`${base}/pontaj`, '⏱️', 'Pontaj'),
               navLink(`${base}/plata-cu-ora`, '🕐', 'Plata cu ora'),
               isAdmin ? navLink(`${base}/birou`, '🗂️', 'Biroul școlii') : null,
+              isAdmin ? navLink(`${base}/alop`, '🧾', 'ALOP și CFP') : null,
+              isAdmin ? navLink(`${base}/cab`, '📑', 'Bugetul și CAB') : null,
+              isAdmin ? navLink(`${base}/opme`, '💸', 'Plăți (OPME)') : null,
+              isAdmin ? navLink(`${base}/forexebug`, '📅', 'Forexebug') : null,
+              isAdmin ? navLink(`${base}/salarii`, '💶', 'Salarii (EduSAL)') : null,
+              isAdmin ? navLink(`${base}/rapoarte`, '📊', 'Rapoarte') : null,
+              isAdmin ? navLink(`${base}/documente-birou`, '🗄️', 'Documentele biroului') : null,
               isAdmin ? navLink(`${base}/raport-ir`, '📈', 'Raportul ÎR') : null,
               isAdmin ? navLink(`${base}/jurnal`, '📜', 'Jurnal') : null,
             ]),
@@ -445,6 +469,7 @@ function layout(main, path, routeOrgId) {
       butonSunete(),
       u.is_superadmin || ROLURI_PERSONAL.includes(org?.role) ? null : navLink('/invita', '🤝', 'Invită un coleg'),
       u.is_superadmin || ROLURI_PERSONAL.includes(org?.role) ? null : navLink('/adeverinta', '🎖️', 'Adeverință portofoliu'),
+      navLink('/manual', '📘', 'Manualul aplicației'),
       navLink('/profil', '👤', 'Contul meu'),
       h('a', { href: '#', class: 'nav-link', title: 'Ieșire', onclick: logout }, h('span', { class: 'ico' }, '🚪'), h('span', { class: 'nav-text' }, 'Ieșire')),
     ),
@@ -590,6 +615,7 @@ function baraSus(path) {
       procent,
       h('button', { class: 'btn btn-sm', title: 'Scris mai mare', 'aria-label': 'Scris mai mare', onclick: () => schimba(1) }, 'A+'),
       butoaneAcces(),
+      path === '/manual' ? null : h('button', { class: 'btn btn-sm buton-cum-fac', title: 'Cum fac? Articolele din manual pentru pagina aceasta', onclick: () => cumFac(match(path)?.pattern, ctxManual(state)) }, h('span', { 'aria-hidden': 'true' }, '❔'), h('span', { class: 'acces-text' }, 'Cum fac?')),
       state.user.is_superadmin ? null : h('button', { class: 'btn btn-sm buton-ghid', title: 'Ghidul de pornire: îți arăt din nou unde sunt lucrurile', onclick: () => pornesteGhid(state.user.id) }, h('span', { 'aria-hidden': 'true' }, '❓'), h('span', { class: 'acces-text' }, 'Ghid'))));
 }
 

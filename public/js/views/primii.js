@@ -1,6 +1,6 @@
 // Secțiunea PRIMII: pentru echipa de proiect și învățători. Deocamdată: rezumatul finanțării și ce face deja platforma.
 // Urmează (după detaliile de la echipă): progresul elevilor și al activităților, documentele proiectului, raportarea.
-import { h, card, pageHead, toast, confirmModal, fmtDate, modal } from '../ui.js';
+import { h, card, pageHead, toast, confirmModal, fmtDate, modal, ROLE_LABEL } from '../ui.js';
 import { api } from '../api.js';
 
 const li = (...x) => h('li', {}, ...x);
@@ -89,13 +89,13 @@ async function echipa(orgId, reincarca) {
   return h('div', { class: 'stack' },
     card('Echipa de implementare a grantului', h('div', { class: 'stack' },
       h('p', { class: 'muted small' }, 'Rolurile din cererea de finanțare (secțiunea H.1). Un om poate avea mai multe roluri, iar învățătorii pot face parte din echipă. Membrii echipei văd în secțiunea PRIMII datele tuturor claselor și documentele proiectului. ',
-        d.pot_edita ? 'Bifează rolurile fiecărui coleg; se salvează imediat. Colegii care nu apar aici îi inviți întâi în platformă („Invită un coleg”).' : 'Echipa o alcătuiesc directorul și coordonatorul de grant.'),
+        d.pot_edita ? 'Bifează rolurile fiecărui coleg; se salvează imediat. Colegii care nu apar aici îi adaugă întâi directorul, din „Profesori și personal”.' : 'Echipa o alcătuiesc directorul și coordonatorul de grant.'),
       inEchipa.length ? h('div', { class: 'primii-echipa' }, inEchipa.map((m) => h('div', { class: 'primii-membru' }, h('b', {}, m.nume), h('span', { class: 'muted small' }, m.roluri.map((r) => d.roluri[r]).join(' · '))))) : h('p', { class: 'muted' }, 'Echipa nu are încă membri.'))),
     d.pot_edita ? card('Rolurile colegilor', h('div', { class: 'table-wrap' }, h('table', { class: 'table primii-roluri' },
       h('thead', {}, h('tr', {}, h('th', {}, 'Colegul'), roluri.map(([, t]) => h('th', { class: 'primii-rol' }, t)))),
       h('tbody', {}, d.membri.map((m) => {
         const ale = new Set(m.roluri);
-        return h('tr', {}, h('td', {}, h('b', {}, m.nume), h('div', { class: 'muted small' }, m.rol_scoala === 'director' ? 'Director' : 'Profesor', m.email ? ` · ${m.email}` : '')),
+        return h('tr', {}, h('td', {}, h('b', {}, m.nume), h('div', { class: 'muted small' }, ROLE_LABEL[m.rol_scoala] || 'Profesor', m.email ? ` · ${m.email}` : '')),
           roluri.map(([k, t]) => h('td', { class: 'num' }, h('input', { type: 'checkbox', title: t, 'aria-label': `${m.nume}: ${t}`, checked: ale.has(k), onchange: async (e) => {
             e.target.checked ? ale.add(k) : ale.delete(k);
             try {

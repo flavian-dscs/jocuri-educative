@@ -198,7 +198,7 @@
         const j = ctx.jucator(side);
         const s = { poz: 0, corecte: 0, gresite: 0, oprit: false };
         const locuri = DRUM.map((e, i) => el('div', { class: `loc ${e === '🌀' ? 'portal' : e === '🕳️' ? 'capcana' : ''} ${i === FINAL ? 'final' : ''}` }, e));
-        const erou = el('span', { class: 'erou' }, side === 'left' ? '🧒' : j.bot ? '🤖' : '👧');
+        const erou = el('span', { class: 'erou' }, side === 'left' ? '🧒' : j.bot ? Joc.kooli('cat-emoji') : '👧');
         const jurnal = el('div', { class: 'jurnal' }, 'Pornim în aventură! 🎒');
         const progres = el('span', {}, `0 / ${FINAL}`);
         s.ceas = el('span', { class: 'ceas' }, ctx.acasa ? '' : ctx.ceas(ctx.durata));
