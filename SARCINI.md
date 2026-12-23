@@ -501,6 +501,7 @@ Nimic nu are voie să iasă din ecran pe lățime, nici pe 344 px.
   cu bănuți: 🍎2 🥕3 🍪5 🧁8, max 3/zi); Grădina (sămânța 1 bănuț, prima din zi în dar); 💰 în loc de 🪙 peste tot.
   Cuburile din lecții nu mai existau ca monedă (lecțiile dau deja bănuți; Mina dă cuburi prin săpat). Limita pe zi e a
   fiecărui joc (nu una comună pentru toată aplicația). Nivelul și seria de zile rămân în bară, ca progres.
+  Decizia lui Flavian (23 dec. 2026): prețurile și regulile rămân așa; le ajustăm după feedbackul utilizatorilor din testare.
 - [x] Steluța aurie din bara copilului (timp nelimitat azi: Premium sau, până la lansare, fără limită) nu făcea nimic la atingere. Acum apare o bulă care explică, iar Kooli o spune cu voce; la fel pentru ⏱️ minutele rămase.
 - [x] Fracțiile („7/10”) se spuneau greșit: bara se pierdea și vocea zicea „șapte zece”. Acum se spun „șapte supra zece”, ca în lecția despre fracții, peste tot: vocea lui Kooli, vocea dispozitivului și variantele din lecția animată (15 voci refăcute în „Fracțiile”, verificate prin transcriere).
 - [x] Unitățile de măsură se spuneau în engleză („53 meters”): acum „cincizeci și trei de metri”, „două mii de grame egal câte kilograme”, „șase metri pătrați”. Cifrele romane: „persoana I” → „persoana întâi” (nu „inițiativă”), „a II-a” → „a doua”, „clasa a IV-a” → „a patra”, „secolul XV” → „secolul al cincisprezecelea”; numerele de recunoscut („XXIV”) se spun pe litere, ca să nu dea răspunsul. Verificat pe toate cele 63.000 de texte de exerciții și pe întrebările lecțiilor animate.
