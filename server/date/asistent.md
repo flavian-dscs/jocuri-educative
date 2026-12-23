@@ -19,6 +19,9 @@ Deschideți sKOOLplay în browserul calculatorului legat la tablă (Chrome sau E
 ## Cum adaug o clasă și elevii
 Directorul sau administratorul școlii adaugă clasele din meniul școlii (Clase). În perioada gratuită, fiecare învățător își poate adăuga singur clasa lui din „Clasele mele” → „+ Clasa mea”. Elevii se adaugă din pagina clasei: unul câte unul sau mai mulți deodată, cu numele și prenumele. Nu e nevoie de emailul copiilor.
 
+## Documentele biroului și semnarea pontajului
+În „🗄️ Documentele biroului”, directorul, secretariatul și contabilitatea încarcă documentele școlii (state de plată, contracte, decizii, adrese și corespondență, altele) pe categorii și pe luna la care se referă: alegeți categoria și luna, apoi fișierul (PDF, Word sau Excel, până la 15 MB) și apăsați „⬆️ Încarcă”. Directorul și secretariatul pot adăuga categorii proprii („➕ Categorie nouă”). Profesorii și personalul de proiect nu văd aceste documente. Pontajul îl semnează directorul, din „⏱️ Pontaj” → „Pontajul tuturor”: „✍️ Semnează pontajul” pentru o persoană sau „✍️ Semnează pontajul tuturor”. Luna semnată nu se mai poate schimba până când directorul apasă „↩️ Retrage semnătura” (retragerea rămâne în jurnal); o schimbare făcută după semnare apare ca „Modificat după semnare”. Este o semnătură internă, în platformă, nu o semnătură electronică calificată.
+
 ## Cum adaug sau invit profesori și colegi
 Directorul adaugă profesorii din pagina Profesori: primesc un cont cu parolă temporară (și un email, dacă emailurile sunt pornite). În perioada gratuită, orice învățător își cheamă colegii din școală cu butonul „Invită un coleg din școală”, de pe pagina școlii: colegul primește un link, își face singur contul și își adaugă clasa.
 

@@ -120,6 +120,7 @@ function peLuni(d) {
         { label: 'Luna', render: (x) => x.luna_text || '' },
         { label: 'Ore', class: 'num', render: (x) => b(x, ore(x.ore)) },
         { label: 'Zile', class: 'num', render: (x) => (x._total ? '' : String(x.zile)) },
+        { label: 'Semnătura', render: (x) => (x._total ? '' : h('span', { class: `badge ${x.semnatura === 'semnat' ? 'good' : x.semnatura === 'modificat' ? 'bad' : 'warn'}`, title: x.semnatura_text }, { semnat: '✍️ Semnat', modificat: 'Modificat după semnare', nesemnat: 'Nesemnat' }[x.semnatura] || '')) },
       ], d.pontaj.length ? [...d.pontaj, total({ nume: 'Total', ore: d.pontaj_total })] : [], { empty: 'Nimeni nu a trecut ore în pontaj în perioada aleasă.' })),
     card('💶 Salarii (EduSAL): variabilele lunii',
       h('div', {},

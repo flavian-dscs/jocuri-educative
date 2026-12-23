@@ -146,8 +146,17 @@ Detaliile, deciziile și lista platformelor din piață sunt în `docs/contabili
   de proiect, documentele pe categorii), cu CSV pentru Excel și tipărire. Decizii: doar din datele platformei, fără
   sume calculate; „Raport intern de lucru; nu înlocuiește raportările oficiale (Forexebug, EduSAL)”; drepturile sunt
   cele ale paginilor de unde vin datele; dosarele ALOP se leagă de proiect (câmpul `proiect`, „🎯 Proiectul”).
-- [ ] Mai departe: încărcarea documentelor de către personal pe categorii proprii (state, contracte), semnarea
-  pontajului de director.
+- [x] 🗄️ Documentele biroului (v128, nepublicat): directorul, secretariatul și contabilitatea încarcă documente pe
+  categorii (State de plată, Contracte, Decizii, Adrese și corespondență, Altele, plus categorii proprii) și pe luna la
+  care se referă; filtru pe categorie și lună, descărcare, cine și când. Decizii: le văd toți cei din birou (secretariatul
+  și contabilitatea văd și categoriile celuilalt); profesorii și personalul de proiect nu (ei au „📁 Documentele
+  proiectului”, ca până acum); categoriile proprii le adaugă directorul și secretariatul (se scot doar goale); fiecare își
+  șterge documentele, directorul pe toate; aceleași tipuri și limite ca la PRIMII (PDF, Word, Excel, 15 MB, 300 MB pe școală).
+- [x] ✍️ Semnarea pontajului de director (v128, nepublicat): pe persoană și lună sau pentru toți cei nesemnați; se
+  păstrează orele semnate și amprenta lor, ca o schimbare de după semnare să apară („Modificat după semnare”); luna
+  semnată e blocată până la „↩️ Retrage semnătura” (cu motiv, în Jurnal). Starea apare în CSV-ul pontajului și în
+  📊 Rapoarte pe luni. Decizii: semnează doar rolul de director (directorul adjunct are același rol în platformă); se poate
+  semna și luna în curs, nu una viitoare; e o semnătură internă, în platformă, nu una electronică calificată (scris pe pagină).
 
 ## Lista mare, în ordine (actualizată la 20 decembrie 2026)
 

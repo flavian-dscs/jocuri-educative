@@ -388,6 +388,44 @@ function completeazaRapoarteDemo() {
   });
 }
 
+/**
+ * 🗄️ Documentele biroului și ✍️ semnătura pontajului în demo: câteva documente de probă (PDF-uri cu date inventate) pe
+ * categorii, o categorie proprie și pontajul de luna trecută al secretarei și al contabilului semnat de director
+ * (al directorului rămâne nesemnat, ca să se vadă butonul). Merge și pe o școală demo făcută mai demult.
+ */
+function completeazaDocumenteBirouDemo() {
+  const org = one('SELECT id FROM organizations WHERE name = ?', DEMO_NAME)?.id;
+  if (!org) return;
+  const { semneazaLuna } = require('./routes/pontaj');
+  require('./routes/documente-birou'); // tabelele documentelor biroului
+  const id = (email) => one('SELECT id FROM users WHERE email = ?', email)?.id;
+  const dir = id('director@scoala-demo.ro');
+  const cont = id('contabil@scoala-demo.ro');
+  const sec = id('secretariat@scoala-demo.ro');
+  if (!dir || !cont || !sec) return;
+  const acum = new Date().toISOString().slice(0, 7);
+  const trecuta = new Date(Date.UTC(Number(acum.slice(0, 4)), Number(acum.slice(5, 7)) - 2, 1)).toISOString().slice(0, 7);
+  tx(() => {
+    if (!one('SELECT 1 AS x FROM birou_documente WHERE org_id = ?', org)) {
+      const PI = require('./demo-imagini');
+      const cat = Number(run("INSERT INTO birou_categorii (org_id, nume, created_by) VALUES (?, 'Achiziții', ?)", org, sec).lastInsertRowid);
+      const zi = (n) => new Date(Date.now() - n * 864e5).toISOString().slice(0, 19).replace('T', ' ');
+      [
+        ['state', trecuta, 'Statul de plată, luna trecută (exemplu)', 'stat-plata-demo.pdf', cont, 6, ['Document de proba, cu date inventate.', 'Nu este un stat de plata real.']],
+        ['contracte', trecuta, 'Contract de furnizare papetărie (exemplu)', 'contract-papetarie-demo.pdf', sec, 20, ['Document de proba, cu date inventate.', 'Furnizor: Papetaria Exemplu SRL (fictiv)']],
+        ['decizii', acum, 'Decizia privind comisia de inventariere (exemplu)', 'decizie-inventariere-demo.pdf', dir, 3, ['Document de proba, cu date inventate.']],
+        ['adrese', acum, 'Adresă către inspectorat (exemplu)', 'adresa-isj-demo.pdf', sec, 1, ['Document de proba, cu date inventate.', 'Nu a fost trimisa nicaieri.']],
+        [`c${cat}`, acum, 'Referat de necesitate, materiale didactice (exemplu)', 'referat-necesitate-demo.pdf', cont, 2, ['Document de proba, cu date inventate.']],
+      ].forEach(([categorie, luna, titlu, nume, deLa, n, linii]) => {
+        const buf = PI.pdf(titlu, linii);
+        run('INSERT INTO birou_documente (org_id, categorie, luna, titlu, nume, mime, marime, continut, created_by, created_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)',
+          org, categorie, luna, titlu, nume, 'application/pdf', buf.length, buf, deLa, zi(n));
+      });
+    }
+    if (!one('SELECT 1 AS x FROM pontaj_semnaturi WHERE org_id = ?', org)) for (const uid of [sec, cont]) semneazaLuna(org, uid, trecuta, dir);
+  });
+}
+
 function seedDemo() {
   if (one('SELECT 1 AS x FROM organizations WHERE name = ?', DEMO_NAME)) {
     completeazaDemo();
@@ -398,6 +436,7 @@ function seedDemo() {
     completeazaForexebugDemo();
     completeazaSalariiDemo();
     completeazaRapoarteDemo();
+    completeazaDocumenteBirouDemo();
     return false;
   }
   tx(() => {
@@ -507,6 +546,7 @@ function seedDemo() {
   completeazaForexebugDemo();
   completeazaSalariiDemo();
   completeazaRapoarteDemo();
+  completeazaDocumenteBirouDemo();
   printAccounts();
   return true;
 }

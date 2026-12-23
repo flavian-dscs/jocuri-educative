@@ -1,4 +1,4 @@
-// Articolele manualului: biroul școlii (personal, pontaj, plata cu ora, ALOP și CFP, bugetul și CAB, plățile OPME, Forexebug, salariile EduSAL, rapoartele, licența). Se actualizează odată cu paginile.
+// Articolele manualului: biroul școlii (personal, pontaj și semnarea lui, documentele biroului, plata cu ora, ALOP și CFP, bugetul și CAB, plățile OPME, Forexebug, salariile EduSAL, rapoartele, licența). Se actualizează odată cu paginile.
 export default [
   {
     id: 'birou-conturi-personal',
@@ -10,7 +10,7 @@ export default [
     note: [
       'Contul îl face directorul din **🎓 Profesori și personal**. Personalul de proiect (de exemplu, expertul angajat în PRIMII) îl poate face și coordonatorul de proiect.',
       'Nu există limită: se pot face oricâte conturi de acest fel și nu ocupă locuri de profesor din licență.',
-      'Văd: **🗂️ Biroul școlii**, **⏱️ Pontaj** și **📁 Documente**. Secretariatul și contabilitatea văd și **🕐 Plata cu ora**, **🧾 ALOP și CFP**, **📑 Bugetul și CAB**, **💸 Plăți (OPME)**, **📅 Forexebug**, **💶 Salarii (EduSAL)** și **📊 Rapoarte**.',
+      'Văd: **🗂️ Biroul școlii**, **⏱️ Pontaj** și **📁 Documente**. Secretariatul și contabilitatea văd și **🕐 Plata cu ora**, **🧾 ALOP și CFP**, **📑 Bugetul și CAB**, **💸 Plăți (OPME)**, **📅 Forexebug**, **💶 Salarii (EduSAL)**, **📊 Rapoarte** și **🗄️ Documentele biroului**.',
       'Nu văd clasele, elevii (nici numele lor), jocurile, lecțiile, întrebările, temele și invitațiile.',
       'Secretariatul vede emailul și telefonul colegilor; contabilitatea și personalul de proiect, doar numele.',
     ],
@@ -25,7 +25,7 @@ export default [
     note: [
       'Sus: licența școlii, numărul de elevi, de clase și de profesori.',
       'Clasele cele mai active și lista personalului.',
-      'Scurtături spre **⏱️ Pontaj**, **🕐 Plata cu ora**, **🧾 ALOP și CFP**, **📑 Bugetul și CAB**, **💸 Plăți (OPME)**, **📅 Forexebug**, **💶 Salarii (EduSAL)**, **📊 Rapoarte** și **📁 Documente**.',
+      'Scurtături spre **⏱️ Pontajul**, **🕐 Plata cu ora**, **🧾 ALOP și CFP**, **📑 Bugetul și CAB**, **💸 Plăți (OPME)**, **📅 Forexebug**, **💶 Salarii (EduSAL)**, **📊 Rapoarte**, **🗄️ Documentele biroului** și **📁 Documentele proiectului**.',
     ],
   },
   {
@@ -43,6 +43,7 @@ export default [
       'Se pot completa ultimele două luni, nu și zilele viitoare, cel mult 16 ore pe zi.',
       'Un rând greșit se șterge cu 🗑️ (doar rândurile proprii).',
       'Cu ‹ › schimbați luna.',
+      'După ce directorul semnează pontajul unei luni, sus scrie „✍️ Semnat de …”: orele acelei luni nu se mai pot adăuga sau șterge. Pentru o corectură, cereți directorului să retragă semnătura.',
     ],
   },
   {
@@ -58,7 +59,28 @@ export default [
     ],
     note: [
       'Îl văd directorul, secretariatul, contabilitatea și, în PRIMII, coordonatorul și responsabilul financiar.',
-      'Fișierul are persoana, rolul, ziua, orele și activitatea.',
+      'Fișierul are persoana, rolul, ziua, orele, activitatea și semnătura directorului (nesemnat, semnat de … la …, modificat după semnare).',
+      'În coloana „Semnătura directorului” vedeți, pe persoană, dacă luna e semnată.',
+    ],
+  },
+  {
+    id: 'birou-pontaj-semnez',
+    titlu: 'Cum semnez pontajul ca director?',
+    roluri: ['director'],
+    pagini: ['/scoala/:orgId/pontaj'],
+    cuvinte: 'semnez semnatura semnare pontaj director verificat aprob condica luna blocat retrag semnatura deblochez modificat dupa semnare',
+    pasi: [
+      'Meniu → **⏱️ Pontaj**. Cu ‹ › alegeți luna.',
+      'În „Pontajul tuturor”, la persoana dorită, apăsați **„✍️ Semnează pontajul”**, apoi **„✍️ Semnează”**. Ca să semnați deodată pe toți cei nesemnați, apăsați **„✍️ Semnează pontajul tuturor”**.',
+      'Pentru o corectură, apăsați **„↩️ Retrage semnătura”**, scrieți motivul (opțional) și apăsați din nou **„↩️ Retrage semnătura”**. Persoana își corectează orele, apoi semnați din nou.',
+    ],
+    note: [
+      'Semnează doar directorul (și directorul adjunct, care are în platformă rolul de director).',
+      'După semnare, orele persoanei din luna aceea nu se mai pot adăuga sau șterge până nu retrageți semnătura.',
+      'Platforma păstrează orele semnate. Dacă ele se schimbă după semnare, apare „⚠️ Modificat după semnare”, iar butonul devine **„✍️ Semnează din nou”**.',
+      'Retragerile rămân în 📜 Jurnal, cu motivul.',
+      'Semnătura apare și în **⬇️ Export pentru Excel** și în 📊 Rapoarte → 📅 Pe luni.',
+      'Semnătura e internă, în platformă: arată cine a verificat pontajul și când. Nu este o semnătură electronică calificată.',
     ],
   },
   {
@@ -324,6 +346,7 @@ export default [
       'Raportul e intern, de lucru: nu înlocuiește raportările oficiale (Forexebug, EduSAL). Scrie asta și pe el.',
       'Se adună doar ce e trecut în platformă. Nu se calculează salarii și nu apar sume noi: brutul și netul sunt cele din statul primit din EduSAL.',
       'Un dosar ALOP intră în luna în care a făcut pasul (de exemplu, plata în luna plății). Dosarele anulate nu se numără.',
+      'La pontaj, coloana „Semnătura” arată dacă directorul a semnat luna fiecărei persoane.',
       'Se pot alege cel mult 24 de luni deodată.',
       'Îl văd directorul, secretariatul și contabilitatea.',
     ],
@@ -359,6 +382,45 @@ export default [
       'La „Încarcă un document”, alegeți ce fel de document este, scrieți titlul și alegeți fișierul.',
       'Apăsați **„⬆️ Încarcă”**.',
     ],
-    note: ['Se încarcă documentele proiectului: cererea de finanțare, graficul, bugetul, procesele-verbale, listele de prezență și rapoartele (PDF, Word sau Excel).'],
+    note: [
+      'Se încarcă documentele proiectului: cererea de finanțare, graficul, bugetul, procesele-verbale, listele de prezență și rapoartele (PDF, Word sau Excel).',
+      'Statele de plată, contractele, deciziile și adresele școlii se încarcă în **🗄️ Documentele biroului**.',
+    ],
+  },
+  {
+    id: 'birou-documente-birou',
+    titlu: 'Unde încarc statele de plată, contractele și celelalte documente ale biroului?',
+    roluri: ['director', 'secretariat', 'contabilitate'],
+    pagini: ['/scoala/:orgId/documente-birou'],
+    cuvinte: 'documente birou state de plata stat contracte contract decizii decizie adrese corespondenta acte arhiva fisiere incarcare pdf word excel luna',
+    pasi: [
+      'Meniu → **🗄️ Documentele biroului**.',
+      'La „Încarc un document”, alegeți categoria (de exemplu, „State de plată”), luna la care se referă documentul, scrieți titlul (opțional) și alegeți fișierul.',
+      'Apăsați **„⬆️ Încarcă”**.',
+      'Mai jos, în „Documentele”, alegeți categoria și luna ca să găsiți un document. Apăsați pe titlu ca să-l descărcați.',
+    ],
+    note: [
+      'Categoriile: State de plată, Contracte, Decizii, Adrese și corespondență, Altele, plus categoriile proprii ale școlii.',
+      'PDF, Word sau Excel, până la 15 MB fiecare; școala are 300 MB pentru documentele biroului.',
+      'Le văd directorul, secretariatul și contabilitatea școlii. Profesorii și personalul de proiect nu le văd (personalul de proiect are 📁 Documentele proiectului).',
+      'La fiecare document scrie cine l-a încărcat și când.',
+      'Fiecare își poate șterge documentele încărcate, cu 🗑️; directorul le poate șterge pe toate.',
+    ],
+  },
+  {
+    id: 'birou-documente-categorii',
+    titlu: 'Cum adaug o categorie nouă de documente în birou?',
+    roluri: ['director', 'secretariat'],
+    pagini: ['/scoala/:orgId/documente-birou'],
+    cuvinte: 'categorie noua documente birou dosar propriu achizitii inventar sterg categoria',
+    pasi: [
+      'Meniu → **🗄️ Documentele biroului**.',
+      'În „Documentele”, apăsați **„➕ Categorie nouă”**.',
+      'Scrieți numele (de exemplu, „Achiziții”) și apăsați **„Adaugă categoria”**.',
+    ],
+    note: [
+      'Categoriile noi le adaugă directorul sau secretariatul; le folosesc toți cei din birou.',
+      'O categorie proprie goală se scoate cu 🗑️, din „Categoriile proprii ale școlii”. Una cu documente rămâne.',
+    ],
   },
 ];

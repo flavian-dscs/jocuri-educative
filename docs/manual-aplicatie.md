@@ -85,7 +85,10 @@ aplicația.”
    - Documentele proiectului
    - Raportarea
 5. **Biroul școlii (secretariat, contabilitate, personal de proiect)**: vezi articolele de mai jos
+   - 🗄️ Documentele biroului: încărcarea pe categorii și luni, categoriile proprii (`birou-documente-birou`,
+     `birou-documente-categorii`)
 6. **Pontajul**: vezi articolele de mai jos
+   - ✍️ Semnarea pontajului de director și retragerea semnăturii (`birou-pontaj-semnez`)
 7. **Familia (aplicația de acasă)**
    - Contul de părinte
    - Legarea copilului
@@ -105,7 +108,7 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
 | `art-scoala.js` | Primii pași și școala (director, profesori) |
 | `art-clasa.js` | La clasă: lecții, jocuri, unelte |
 | `art-elevi.js` | Elevii: evaluare, teme, ÎR, părinți, fișa elevului |
-| `art-birou.js` | Biroul școlii: pontaj, plata cu ora, ALOP și CFP, bugetul și CAB, plățile OPME, Forexebug, salariile EduSAL, rapoartele, documente |
+| `art-birou.js` | Biroul școlii: pontaj (și semnarea lui), plata cu ora, ALOP și CFP, bugetul și CAB, plățile OPME, Forexebug, salariile EduSAL, rapoartele, documentele proiectului și ale biroului |
 
 - Fiecare articol are: `id`, `titlu` (o întrebare), `roluri`, `pagini` (rutele din `public/js/app.js` unde apare la
   „❔ Cum fac?”), `cuvinte` (sinonime pentru căutare), `pasi` și `note`. Butoanele se scriu **îngroșat**, cu „…”.
@@ -233,6 +236,19 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
   raportările oficiale (Forexebug, EduSAL).” Drepturile sunt cele ale paginilor de unde vin datele (coordonatorul și
   responsabilul financiar PRIMII văd doar pontajul și documentele, din „⏱️ Pontaj” → „📊 Raportul proiectului”).
   Articole noi: `birou-rapoarte-luni`, `birou-rapoarte-proiect`.
+- **🗄️ Documentele biroului** (pagina `/scoala/:id/documente-birou`, în meniu pentru director, secretariat și
+  contabilitate): documentele școlii pe categorii (State de plată, Contracte, Decizii, Adrese și corespondență, Altele,
+  plus categoriile proprii adăugate de director sau secretariat) și pe luna la care se referă. Filtru pe categorie și
+  lună, descărcare, cine a încărcat și când. Aceleași reguli ca la documentele proiectului: PDF, Word sau Excel, până la
+  15 MB, verificate după semnătura fișierului, 300 MB pe școală. Fiecare își șterge documentele; directorul, pe toate.
+  Le văd toți cei din birou (directorul, secretariatul, contabilitatea); profesorii și personalul de proiect nu.
+  Articole noi: `birou-documente-birou`, `birou-documente-categorii`.
+- **✍️ Semnarea pontajului** (⏱️ Pontaj → „Pontajul tuturor”): directorul semnează luna unei persoane („✍️ Semnează
+  pontajul”) sau a tuturor celor nesemnați („✍️ Semnează pontajul tuturor”). Se păstrează orele semnate și amprenta lor
+  (SHA-256); starea pe persoană: nesemnat / semnat de … la … / „⚠️ Modificat după semnare” („✍️ Semnează din nou”).
+  Luna semnată e blocată pentru persoană (nu se adaugă și nu se șterg ore) până la „↩️ Retrage semnătura” (cu motiv
+  opțional, în Jurnal). Starea apare în exportul CSV al pontajului și în 📊 Rapoarte → Pe luni. Semnătură internă, în
+  platformă, nu semnătură electronică calificată (scris pe pagină). Articol nou: `birou-pontaj-semnez`.
 - **📑 Bugetul și CAB**: creditele aprobate pe sursă și articol, cu istoricul modificărilor; disponibilul (credite −
   angajat − în curs de angajare); viza CFP pe angajament nu trece peste credite; codul și indicatorul angajamentului
   din CAB pe fiecare dosar (amintite la plată); lista „De făcut în CAB” (angajamente fără cod, recepții neînregistrate,

@@ -667,6 +667,17 @@ function creeaza() {
       const buf = PI.pdf(titlu, linii);
       run('INSERT INTO primii_documente (org_id, categorie, titlu, nume, mime, marime, continut, created_by, created_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)', org, categorie, titlu, nume, 'application/pdf', buf.length, buf, k % 2 ? clase[2].inv : director, laOra(zileInUrma(80 - k * 12), 13));
     });
+    // 🗄️ documentele biroului (PDF-uri de probă, încărcate de directoarea școlii)
+    require('./routes/documente-birou');
+    [
+      ['decizii', 'Decizia privind comisia de inventariere (exemplu)', 'decizie-inventariere.pdf', 12, ['Document de proba, cu date inventate.']],
+      ['contracte', 'Contract de furnizare papetărie (exemplu)', 'contract-papetarie.pdf', 25, ['Document de proba, cu date inventate.', 'Furnizor: Papetaria Exemplu SRL (fictiv)']],
+      ['adrese', 'Adresă către inspectorat (exemplu)', 'adresa-inspectorat.pdf', 4, ['Document de proba, cu date inventate.', 'Nu a fost trimisa nicaieri.']],
+    ].forEach(([categorie, titlu, nume, n, linii]) => {
+      const buf = PI.pdf(titlu, linii);
+      run('INSERT INTO birou_documente (org_id, categorie, luna, titlu, nume, mime, marime, continut, created_by, created_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)',
+        org, categorie, ziIso(zileInUrma(n)).slice(0, 7), titlu, nume, 'application/pdf', buf.length, buf, director, laOra(zileInUrma(n), 12));
+    });
     for (const c of clase) {
       const ids = c.elevi.map((e) => e.id);
       const slabi = c.elevi.filter((e) => e.inGrupa).map((e) => e.id);

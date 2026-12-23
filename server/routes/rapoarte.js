@@ -15,7 +15,7 @@ require('./cab'); // coloanele CAB pe dosare
 const { codLot } = require('./opme'); // tabelele plăților
 require('./edusal'); // tabelele salariilor
 require('./pco'); // tabelele plății cu ora
-const { vedeTot: vedePontajul } = require('./pontaj');
+const { vedeTot: vedePontajul, stareSemnatura, textSemnatura } = require('./pontaj');
 const { ROLURI: ROLURI_PRIMII, CATEGORII } = require('./primii');
 
 const NOTA = 'Raport intern de lucru; nu înlocuiește raportările oficiale (Forexebug, EduSAL).';
@@ -147,7 +147,10 @@ function raportLuni(orgId, p) {
        JOIN users u ON u.id = p.user_id LEFT JOIN org_members m ON m.org_id = p.org_id AND m.user_id = p.user_id
       WHERE p.org_id = ? AND substr(p.zi, 1, 7) BETWEEN ? AND ? GROUP BY p.user_id, luna ORDER BY u.name, luna`,
     orgId, p.de_la, p.pana_la,
-  ).map((r) => ({ ...r, rol_text: ROL_TEXT[r.role] || '', luna_text: numeLuna(r.luna) }));
+  ).map((r) => {
+    const semnatura = stareSemnatura(orgId, r.user_id, r.luna);
+    return { ...r, rol_text: ROL_TEXT[r.role] || '', luna_text: numeLuna(r.luna), semnatura: semnatura.stare, semnatura_text: textSemnatura(semnatura) };
+  });
 
   const salarii = p.luni.map((l) => {
     const st = one('SELECT stare FROM sal_luni WHERE org_id = ? AND luna = ?', orgId, l)?.stare || 'deschisa';
@@ -326,8 +329,8 @@ router.get('/orgs/:orgId/rapoarte/luni.csv', (req, res) => {
     ['Total ore neaprobate încă', '', '', ore(r.pco_total.neaprobate)],
     [],
     ['Pontaj'],
-    ['Persoana', 'Rolul', 'Luna', 'Ore', 'Zile'],
-    ...r.pontaj.map((x) => [x.nume, x.rol_text, x.luna_text, ore(x.ore), x.zile]),
+    ['Persoana', 'Rolul', 'Luna', 'Ore', 'Zile', 'Semnătura directorului'],
+    ...r.pontaj.map((x) => [x.nume, x.rol_text, x.luna_text, ore(x.ore), x.zile, x.semnatura_text]),
     ['Total', '', '', ore(r.pontaj_total)],
     [],
     ['Salarii (EduSAL): variabilele lunii și statul primit (sumele sunt cele din stat, nu calculate de platformă)'],

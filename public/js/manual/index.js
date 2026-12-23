@@ -9,7 +9,7 @@ export const CAPITOLE = [
   { id: 'scoala', titlu: 'Primii pași și școala', articole: scoala },
   { id: 'clasa', titlu: 'La clasă: lecții, jocuri, unelte', articole: clasa },
   { id: 'elevi', titlu: 'Elevii: evaluare, teme, ÎR, părinți', articole: elevi },
-  { id: 'birou', titlu: 'Biroul școlii: pontaj, plata cu ora, ALOP și CFP, bugetul și CAB, plățile, Forexebug, salariile', articole: birou },
+  { id: 'birou', titlu: 'Biroul școlii: pontaj, plata cu ora, ALOP și CFP, bugetul și CAB, plățile, Forexebug, salariile, documentele', articole: birou },
 ];
 export const ARTICOLE = CAPITOLE.flatMap((c) => c.articole.map((a) => ({ ...a, capitol: c.id })));
 
@@ -35,6 +35,8 @@ export const NOUTATI = [
       '💶 **Salarii (EduSAL)**: variabilele lunii (concedii, absențe, modificări, orele plătite cu ora aprobate) trimise contabilității, verificarea statului primit din EduSAL și dosarul ALOP pentru salarii.',
       '📅 **Forexebug**: calendarul raportărilor (ce e de depus și până când, ce e depus, validat sau respins, cu alerte pentru întârzieri) și reconcilierea plăților din ALOP cu cele raportate.',
       '📊 **Rapoarte** pentru contabilitate: pe luni (ALOP pe faze, sume pe articole bugetare, plăți OPME, plata cu ora, pontaj, variabilele EduSAL) și pe proiect (cheltuielile, pontajul și documentele PRIMII), cu descărcare pentru Excel și tipărire.',
+      '🗄️ **Documentele biroului**: statele de plată, contractele, deciziile, adresele și corespondența școlii, pe categorii și pe luni, cu cine le-a încărcat și când. Directorul și secretariatul pot adăuga categorii proprii.',
+      '✍️ **Directorul semnează pontajul**, pe persoană sau pentru toți, pe lună. Luna semnată nu se mai poate schimba până nu se retrage semnătura, iar o schimbare de după semnare se vede. E o semnătură internă, în platformă, nu una electronică calificată.',
       '💸 **Plăți (OPME)**: ordonanțările aprobate se adună în loturi, verificate (IBAN, CUI, contul de la Trezorerie, codul din CAB), cu borderou de tipărit; după plată, dosarele trec singure la „Plătit”.',
       'Kooli apare peste tot cu poza lui (și în jocurile copilăriei jucate acasă „cu Kooli”), iar o imagine care nu se încarcă nu mai lasă semnul de imagine ruptă.',
       '📱 În aplicația de pe Android, butonul **„Înapoi”** al telefonului închide fereastra deschisă și duce la ecranul de dinainte, fără să închidă aplicația.',

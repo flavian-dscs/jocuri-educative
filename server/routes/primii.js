@@ -91,6 +91,24 @@ const TIPURI = {
   xls: ['application/vnd.ms-excel', OLE],
 };
 const MAX_SCOALA = 300 * 1024 * 1024;
+/** Fișierul încărcat: numele curățat, tipul după extensie și semnătura de la început (folosit și de 🗄️ Documentele biroului). */
+function verificaFisier(buf, numeBrut) {
+  if (!buf || !buf.length) throw new HttpError(400, 'Alegeți un fișier.');
+  const nume = String(numeBrut || '').replace(/[\\/:*?"<>|\u0000-\u001f]/g, '_').trim().slice(0, 120);
+  const ext = (nume.match(/\.([a-z0-9]+)$/i)?.[1] || '').toLowerCase();
+  const tip = TIPURI[ext];
+  if (!tip) throw new HttpError(400, 'Se pot încărca doar documente PDF, Word sau Excel.');
+  if (!tip[1].every((b, i) => buf[i] === b)) throw new HttpError(400, 'Fișierul nu pare să fie un document ' + ext.toUpperCase() + ' valid.');
+  return { nume, mime: tip[0] };
+}
+/** Trimite un document descărcat, ca atașament (nu se deschide în pagină). */
+function trimiteDocument(res, d) {
+  res.set('Content-Type', d.mime);
+  res.set('X-Content-Type-Options', 'nosniff');
+  res.set('Cache-Control', 'private, no-store');
+  res.set('Content-Disposition', `attachment; filename="${d.nume.replace(/[^\x20-\x7e]/g, '_').replace(/"/g, '')}"; filename*=UTF-8''${encodeURIComponent(d.nume)}`);
+  res.send(Buffer.from(d.continut));
+}
 const docOut = (d) => ({ id: d.id, categorie: d.categorie, titlu: d.titlu, nume: d.nume, marime: d.marime, created_at: d.created_at, de_la: d.de_la || null });
 
 // documentele le văd echipa PRIMII și personalul școlii (secretariat, contabilitate, personalul de proiect)
@@ -117,17 +135,12 @@ router.post('/orgs/:orgId/primii/documente', (req, res) => {
   const orgId = Number(req.params.orgId);
   cereEchipa(req, orgId);
   const buf = Buffer.isBuffer(req.body) ? req.body : null;
-  if (!buf || !buf.length) throw new HttpError(400, 'Alege un fișier.');
-  const nume = String(req.query.nume || '').replace(/[\\/:*?"<>|\u0000-\u001f]/g, '_').trim().slice(0, 120);
-  const ext = (nume.match(/\.([a-z0-9]+)$/i)?.[1] || '').toLowerCase();
-  const tip = TIPURI[ext];
-  if (!tip) throw new HttpError(400, 'Se pot încărca doar documente PDF, Word sau Excel.');
-  if (!tip[1].every((b, i) => buf[i] === b)) throw new HttpError(400, 'Fișierul nu pare să fie un document ' + ext.toUpperCase() + ' valid.');
+  const { nume, mime } = verificaFisier(buf, req.query.nume);
   const categorie = CATEGORII[req.query.categorie] ? String(req.query.categorie) : 'altele';
   const titlu = String(req.query.titlu || '').trim().slice(0, 120) || nume.replace(/\.[^.]+$/, '');
   const ocupat = one('SELECT COALESCE(SUM(marime), 0) AS n FROM primii_documente WHERE org_id = ? AND sters_la IS NULL', orgId).n;
   if (ocupat + buf.length > MAX_SCOALA) throw new HttpError(413, 'S-a umplut spațiul pentru documentele proiectului (300 MB). Șterge documentele vechi.');
-  const r = run('INSERT INTO primii_documente (org_id, categorie, titlu, nume, mime, marime, continut, created_by) VALUES (?, ?, ?, ?, ?, ?, ?, ?)', orgId, categorie, titlu, nume, tip[0], buf.length, buf, req.user.id);
+  const r = run('INSERT INTO primii_documente (org_id, categorie, titlu, nume, mime, marime, continut, created_by) VALUES (?, ?, ?, ?, ?, ?, ?, ?)', orgId, categorie, titlu, nume, mime, buf.length, buf, req.user.id);
   log(req.user.id, orgId, 'document PRIMII', { document: titlu });
   res.status(201).json({ document: docOut(one('SELECT id, categorie, titlu, nume, marime, created_at FROM primii_documente WHERE id = ?', Number(r.lastInsertRowid))) });
 });
@@ -137,11 +150,7 @@ router.get('/orgs/:orgId/primii/documente/:id', (req, res) => {
   cereEchipa(req, orgId);
   const d = one('SELECT * FROM primii_documente WHERE id = ? AND org_id = ? AND sters_la IS NULL', Number(req.params.id), orgId);
   if (!d) throw new HttpError(404, 'Documentul nu există.');
-  res.set('Content-Type', d.mime);
-  res.set('X-Content-Type-Options', 'nosniff');
-  res.set('Cache-Control', 'private, no-store');
-  res.set('Content-Disposition', `attachment; filename="${d.nume.replace(/[^\x20-\x7e]/g, '_').replace(/"/g, '')}"; filename*=UTF-8''${encodeURIComponent(d.nume)}`);
-  res.send(Buffer.from(d.continut));
+  trimiteDocument(res, d);
 });
 
 router.delete('/orgs/:orgId/primii/documente/:id', (req, res) => {
@@ -298,4 +307,4 @@ router.put('/orgs/:orgId/primii/structuri/:classId', (req, res) => {
   res.json({ structura });
 });
 
-module.exports = { router, ROLURI, CATEGORII, TAGURI, inEchipa, poateConduce };
+module.exports = { router, ROLURI, CATEGORII, TAGURI, inEchipa, poateConduce, verificaFisier, trimiteDocument, TIPURI };
