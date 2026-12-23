@@ -19,6 +19,32 @@ Planul complet e în `docs/manual-aplicatie.md`, iar regula permanentă e în `C
 - [ ] Clipurile (Playwright pe școala demo + vocea lui Kooli), refăcute automat la schimbări.
 - [ ] Testul care ține manualul la zi + „Ce e nou” la fiecare publicare.
 
+## 🧾 Modulul Contabilitate (cerut pe 23 decembrie 2026; îl luăm secțiune cu secțiune)
+Secțiunile cerute:
+- EduSAL (salarii, sporuri, contribuții, state de plată);
+- CAB (angajamente bugetare);
+- Forexebug (execuție și raportare);
+- ALOP (angajare, lichidare, ordonanțare, plată);
+- OPME (ordine de plată multiple către Trezorerie);
+- PCO (plata cu ora);
+- CFP (control financiar preventiv).
+
+Principiu: sistemele statului rămân obligatorii și nu le înlocuim. Platforma pregătește datele, ține evidența și fluxul
+documentelor, verifică și exportă, iar depunerea se face în continuare în sistemele oficiale, cu semnătura școlii.
+
+Ordinea propusă:
+1. PCO, pe pontaj;
+2. ALOP + CFP (fluxul documentelor și registrele);
+3. CAB;
+4. OPME;
+5. Forexebug (calendarul raportărilor și reconcilierea);
+6. EduSAL (datele de intrare și verificarea statelor).
+
+Așteptăm de la Flavian:
+- platformele care au implementat deja părți din ele;
+- un contabil de școală pentru o discuție;
+- mostre anonimizate: formulare, exporturi, registre.
+
 ## Conturi de personal + director gratuit + pontaj (făcut în v127, nepublicat)
 - [x] Roluri noi:
   - Secretariat, Contabilitate, Personal de proiect (de ex. expert angajat din exterior în PRIMII);
