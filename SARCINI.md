@@ -53,7 +53,7 @@ Planul complet e în `docs/manual-aplicatie.md`, iar regula permanentă e în `C
   - [x] Clipuri cu subtitrare pentru 27 de articole importante (profesor și director), „▶️ Vezi clipul” în manual și în
     „❔ Cum fac?”, `scripts/clipuri-manual.mjs` (`verifica` / `schimbate` după amprenta pașilor), v128.
   - [ ] Vocea lui Kooli pe pași (după credite): `voci-texte.mjs colecteaza clipuri`, apoi „voce”: „M” în `index.json`.
-  - [x] Clipuri și pentru celelalte articole (v128): 71 de clipuri, 26,5 MB (limita în test: 40 MB), cele mai folosite întâi:
+  - [x] Clipuri și pentru celelalte articole (v128): 76 de clipuri, 28 MB (limita în test: 40 MB; pontajul și documentele biroului adăugate după publicare), cele mai folosite întâi:
     clasa, elevii, profesorii și personalul, biroul școlii și 10 pentru aplicația familiei (capitol nou pentru părinți, cu
     **📘 Ajutor** în zona părintelui). Fără clip: articolele fără date în demo (Harta greșelilor, calificativele, „Ce le e
     greu”), pontajul și documentele biroului (ecrane în schimbare), semaforul (microfon).

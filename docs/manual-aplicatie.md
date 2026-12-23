@@ -150,7 +150,7 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
    - ✅ Comenzi: `node scripts/clipuri-manual.mjs <id>...`, `toate`, `verifica` (ce clipuri sunt vechi: amprenta pașilor din
      `public/manual/clipuri/index.json` nu mai e cea a articolului), `schimbate` (le reface doar pe cele vechi sau lipsă).
      Lista articolelor cu clip și ce se apasă la fiecare pas: `CLIPURI` din script. Durează ~1 minut pe clip (câte 2 deodată).
-   - ✅ 71 de clipuri (26,5 MB, 0,2–0,8 MB fiecare; limita din test: 40 MB):
+   - ✅ 76 de clipuri (28 MB, 0,2–0,8 MB fiecare; limita din test: 40 MB):
      - profesor: pagina clasei, lecția animată, jocul la tablă (ce exersăm, echipele, 1 la 1, absenții la jocurile cu toată
        clasa), „Ce facem azi” și planul pe tablă, elev nou și lista de elevi, raportul și tabelul pentru proiecte, steluțele și
        ținta, mascota, roata, cronometrul, grupele, cărțile de citit și Kooli Fulger, temele și rezultatele lor, biletul de
@@ -160,11 +160,12 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
      - director: profesor nou, cont pentru secretariat/contabilitate, rolul și parola colegilor, clasă nouă, modificarea clasei
        și profesorii la clasă, locurile și codul de licență, elevii, setările școlii, aprobarea plății cu ora;
      - biroul școlii (contabilitatea și secretariatul demo): ALOP de la propunere la plată, bugetul și CAB, loturile OPME,
-       Forexebug, variabilele EduSAL, rapoartele pe luni;
+       Forexebug, variabilele EduSAL, rapoartele pe luni, pontajul (trecerea orelor, pontajul tuturor, semnarea de director),
+       documentele biroului și categoriile lor;
      - părinți (familia demo, clasa a II-a): contul nou și primul copil, PIN-ul, timpul pe zi, jocul cu prietenii și
        microfonul, Premium, duelul live, prietenii, „Harta mea”, săptămâna copilului, ajutorul.
      - Fără clip deocamdată: articolele care au nevoie de date pe care școala demo nu le are încă (Harta greșelilor,
-       calificativele, „Ce le e greu”), pontajul și documentele biroului (ecrane schimbate acum), semaforul (microfonul).
+       calificativele, „Ce le e greu”), semaforul (microfonul).
      - Pașii care ar trimite e-mailuri, ar șterge date, ar schimba parole sau ar descărca/tipări doar se luminează
        (`nuApasa`). `--poze <dosar>` salvează câte o captură pe pas, ca să se verifice clipul fără să fie privit.
    - ✅ „▶️ Vezi clipul” în manual și în „❔ Cum fac?” (doar la articolele cu clip): player cu controale, nu pornește singur,
@@ -216,7 +217,7 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
 - **„❔ Cum fac?”** sus, pe fiecare pagină: articolele paginii pe care sunteți.
 - **Kooli** răspunde din manual și pune linkurile spre articole.
 - **👉 Arată-mi**: la fiecare articol, aplicația deschide pagina potrivită și luminează, pas cu pas, butonul de apăsat.
-- **▶️ Vezi clipul**: 71 de articole au un clip scurt, făcut automat pe școala demo (și pe familia demo): butonul luminat,
+- **▶️ Vezi clipul**: 76 de articole au un clip scurt, făcut automat pe școala demo (și pe familia demo): butonul luminat,
   cursorul care îl apasă și textul pasului jos. Din manual și din „❔ Cum fac?”; nu pornește singur și se descarcă doar la
   apăsare. Vocea lui Kooli vine după credite.
 - **Clipurile se refac singure înainte de publicare**: la fiecare PR spre `platforma`, GitHub Actions

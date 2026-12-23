@@ -58,6 +58,56 @@
     }
    ]
   },
+  "birou-documente-birou": {
+   "fisier": "birou-documente-birou.webm",
+   "hash": "bc6d85b909ed07ab",
+   "durata": 13.1,
+   "marime": 275430,
+   "rol": "secretariat",
+   "facut": "2026-12-23",
+   "voce": "",
+   "pasi": [
+    {
+     "t": 0,
+     "text": "Meniu → **🗄️ Documentele biroului**."
+    },
+    {
+     "t": 2.4,
+     "text": "La „Încarc un document”, alegeți categoria (de exemplu, „State de plată”), luna la care se referă documentul, scrieți titlul (opțional) și alegeți fișierul."
+    },
+    {
+     "t": 6.6,
+     "text": "Apăsați **„⬆️ Încarcă”**."
+    },
+    {
+     "t": 8.6,
+     "text": "Mai jos, în „Documentele”, alegeți categoria și luna ca să găsiți un document. Apăsați pe titlu ca să-l descărcați."
+    }
+   ]
+  },
+  "birou-documente-categorii": {
+   "fisier": "birou-documente-categorii.webm",
+   "hash": "77abe13079a32c4b",
+   "durata": 8.1,
+   "marime": 213822,
+   "rol": "secretariat",
+   "facut": "2026-12-23",
+   "voce": "",
+   "pasi": [
+    {
+     "t": 0,
+     "text": "Meniu → **🗄️ Documentele biroului**."
+    },
+    {
+     "t": 2.5,
+     "text": "În „Documentele”, apăsați **„➕ Categorie nouă”**."
+    },
+    {
+     "t": 4.8,
+     "text": "Scrieți numele (de exemplu, „Achiziții”) și apăsați **„Adaugă categoria”**."
+    }
+   ]
+  },
   "birou-forexebug-calendar": {
    "fisier": "birou-forexebug-calendar.webm",
    "hash": "a5f134d9e6e5e30d",
@@ -167,6 +217,75 @@
     {
      "t": 8.8,
      "text": "La sfârșitul lunii, apăsați **„📤 Trimite luna spre aprobare”**."
+    }
+   ]
+  },
+  "birou-pontaj-semnez": {
+   "fisier": "birou-pontaj-semnez.webm",
+   "hash": "2c9762ab6b2d91fd",
+   "durata": 11.5,
+   "marime": 430432,
+   "rol": "director",
+   "facut": "2026-12-23",
+   "voce": "",
+   "pasi": [
+    {
+     "t": 0,
+     "text": "Meniu → **⏱️ Pontaj**. Cu ‹ › alegeți luna."
+    },
+    {
+     "t": 2.5,
+     "text": "În „Pontajul tuturor”, la persoana dorită, apăsați **„✍️ Semnează pontajul”**, apoi **„✍️ Semnează”**. Ca să semnați deodată pe toți cei nesemnați, apăsați **„✍️ Semnează pontajul tuturor”**."
+    },
+    {
+     "t": 6.7,
+     "text": "Pentru o corectură, apăsați **„↩️ Retrage semnătura”**, scrieți motivul (opțional) și apăsați din nou **„↩️ Retrage semnătura”**. Persoana își corectează orele, apoi semnați din nou."
+    }
+   ]
+  },
+  "birou-pontaj-toti": {
+   "fisier": "birou-pontaj-toti.webm",
+   "hash": "09779d7f82801348",
+   "durata": 8.7,
+   "marime": 242335,
+   "rol": "contabilitate",
+   "facut": "2026-12-23",
+   "voce": "",
+   "pasi": [
+    {
+     "t": 0,
+     "text": "Meniu → **⏱️ Pontaj**."
+    },
+    {
+     "t": 2.4,
+     "text": "În „Pontajul tuturor” apare totalul de ore și de zile pe persoană. Apăsați pe nume pentru detalii."
+    },
+    {
+     "t": 5.9,
+     "text": "Apăsați **„⬇️ Export pentru Excel”** pentru luna aleasă."
+    }
+   ]
+  },
+  "birou-pontaj-trec": {
+   "fisier": "birou-pontaj-trec.webm",
+   "hash": "190dfaa59cdca9b3",
+   "durata": 8.5,
+   "marime": 187485,
+   "rol": "secretariat",
+   "facut": "2026-12-23",
+   "voce": "",
+   "pasi": [
+    {
+     "t": 0,
+     "text": "Meniu → **⏱️ Pontaj**."
+    },
+    {
+     "t": 2.4,
+     "text": "Alegeți ziua, numărul de ore (din sfert în sfert de oră, de exemplu 2,5) și scrieți activitatea."
+    },
+    {
+     "t": 5.8,
+     "text": "Apăsați **„+ Adaugă orele”**."
     }
    ]
   },
