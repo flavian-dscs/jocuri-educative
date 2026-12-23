@@ -131,6 +131,9 @@ function createApp() {
   app.use('/api', scoli.prof);
   app.use('/api/platform', scoli.admin); // școlile înscrise gratuit, cu datele de contact
   const asistent = require('./asistent');
+  // 🏷️ versiunea de pe server (din sw.js), ca eticheta din colț să anunțe o actualizare
+  const VERSIUNE = Number((require('node:fs').readFileSync(require('node:path').join(__dirname, '..', 'public', 'sw.js'), 'utf8').match(/jocuri-v(\d+)/) || [])[1]) || null;
+  app.get('/api/versiune', (_req, res) => res.set('Cache-Control', 'no-store').json({ versiune: VERSIUNE }));
   app.use('/api', asistent.pub); // 💬 Kooli, asistentul pentru adulți (fără cont pe pagina de autentificare)
   app.use('/api/platform', asistent.admin); // întrebările din chat, pentru echipă
   const invitatii = require('./invitatii');

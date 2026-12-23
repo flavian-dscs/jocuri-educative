@@ -44,6 +44,8 @@ import { catalogLectii } from '/js/lectii.js';
 import { hartaEl } from '/js/harta.js';
 import { asistent } from '/js/asistent.js';
 asistent({ public: 'familie' }).arata(true);
+import { versiune } from '/js/versiune.js';
+versiune();
 
 const app = document.getElementById('app');
 const token = location.pathname.split('/')[2] || '';

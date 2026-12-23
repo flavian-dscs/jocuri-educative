@@ -34,6 +34,8 @@ import { sunetePornite, comutaSunete } from './sunete.js';
 import { pornesteGhid, ghidLaPrimaIntrare } from './ghid.js';
 import { pornesteContor, opresteContor } from './activitate.js';
 import { asistent } from './asistent.js';
+import { versiune, textVersiune } from './versiune.js';
+versiune();
 
 // Sigla sKOOLplay (Kooli pe butonul de „play”), cu „by sKOOLvers” dedesubt.
 const sigla = (cls = '') => h('span', { class: `sigla ${cls}`.trim() },
@@ -673,7 +675,7 @@ function loginPage() {
 
 const legal = () => [
   h('p', { class: 'muted small auth-legal' }, h('a', { href: '/termeni', target: '_blank' }, 'Termeni și condiții'), ' · ', h('a', { href: '/confidentialitate', target: '_blank' }, 'Confidențialitate')),
-  h('a', { class: 'auth-dscs', href: 'https://www.digitalitysmart.ro', target: '_blank', rel: 'noopener', title: 'DIGITALITY Smart Creative Solutions' }, h('span', {}, 'Dezvoltat de'), h('img', { src: '/img/dscs-logo.webp', alt: 'DIGITALITY Smart Creative Solutions' })),
+  h('a', { class: 'auth-dscs', href: 'https://www.digitalitysmart.ro', target: '_blank', rel: 'noopener', title: 'DIGITALITY Smart Creative Solutions' }, h('span', {}, 'Dezvoltat de'), h('img', { src: '/img/dscs-logo.webp', alt: 'DIGITALITY Smart Creative Solutions' }), h('span', { class: 'auth-versiune' }, textVersiune())),
 ];
 const caseta = (titlu, ...continut) =>
   h('div', { class: 'auth-page' }, h('div', { class: 'card auth-card' }, h('div', { class: 'logo' }, sigla()), titlu ? h('h2', {}, titlu) : null, ...continut, legal()));

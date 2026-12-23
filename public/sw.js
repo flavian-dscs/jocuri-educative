@@ -1,11 +1,11 @@
 // Funcționare fără internet: paginile, scripturile și jocurile deschise o dată (sau descărcate dinainte) rămân în cache.
 // Mereu întâi rețeaua (ca să vină ultima versiune), cache-ul doar când nu e conexiune. API-ul nu se pune în cache.
-const CACHE = 'jocuri-v125';
+const CACHE = 'jocuri-v126';
 // Imaginile și vocile (fișiere mari, care se schimbă rar) stau într-un cache separat, care NU se șterge la fiecare
 // versiune nouă: se arată imediat din cache și se verifică în fundal (dacă s-au schimbat, data viitoare vine cea nouă).
 const MEDIA = 'jocuri-media-v1';
 const eMedia = (p) => p.startsWith('/audio/') || p.startsWith('/img/') || /\.(webp|png|jpe?g|gif|svg|mp3|woff2?)$/.test(p);
-const ESENTIALE = ['/', '/index.html', '/tema.html', '/css/app.css', '/css/accesibil.css', '/js/app.js', '/js/api.js', '/js/ui.js', '/js/asistent.js', '/js/offline.js', '/js/outbox.js', '/games/shared/joc.css', '/games/shared/joc.js', '/games/shared/raport.js', '/games/shared/vizual.js', '/js/emoji-rezerva.js', '/js/fara-zoom.js', '/familie.html', '/js/familie.js', '/js/atelier-familie.js', '/js/kooli.js', '/js/tastatura-numere.js', '/js/kooli-replici.mjs', '/img/mascote/kooli-512.webp', '/img/mascote/koolif-512.webp', '/js/harta.js', '/js/stiai-familie.js', '/js/sclipi.js', '/js/muzeu.js', '/js/timp-offline.mjs', '/js/dinozauri/specii.json', '/js/avatar.js', '/js/mascote.js', '/js/emotii.js', '/js/emotii-replici.mjs', '/img/mascote/emotii/emotii.json', '/familie.webmanifest', '/img/icon-192.png'];
+const ESENTIALE = ['/', '/index.html', '/tema.html', '/css/app.css', '/css/accesibil.css', '/js/app.js', '/js/api.js', '/js/ui.js', '/js/asistent.js', '/js/versiune.js', '/js/offline.js', '/js/outbox.js', '/games/shared/joc.css', '/games/shared/joc.js', '/games/shared/raport.js', '/games/shared/vizual.js', '/js/emoji-rezerva.js', '/js/fara-zoom.js', '/familie.html', '/js/familie.js', '/js/atelier-familie.js', '/js/kooli.js', '/js/tastatura-numere.js', '/js/kooli-replici.mjs', '/img/mascote/kooli-512.webp', '/img/mascote/koolif-512.webp', '/js/harta.js', '/js/stiai-familie.js', '/js/sclipi.js', '/js/muzeu.js', '/js/timp-offline.mjs', '/js/dinozauri/specii.json', '/js/avatar.js', '/js/mascote.js', '/js/emotii.js', '/js/emotii-replici.mjs', '/img/mascote/emotii/emotii.json', '/familie.webmanifest', '/img/icon-192.png'];
 
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(ESENTIALE)).catch(() => {}));

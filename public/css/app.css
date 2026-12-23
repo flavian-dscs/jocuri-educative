@@ -764,6 +764,7 @@ details.table-view summary { cursor: pointer; color: var(--muted); font-size: .8
 .meniu-mic .nav-sub { display: none; }
 .auth-dscs { display: flex; align-items: center; justify-content: center; gap: 8px; margin-top: 10px; color: var(--muted, #777); font-size: .8rem; text-decoration: none; }
 .auth-dscs img { height: 44px; width: auto; }
+.auth-versiune { font-weight: 600; font-size: .75rem; opacity: .75; }
 .semn-offline { background: #fff4e5; color: #8a4b00; border: 1px solid #ffd59e; border-radius: 99px; padding: 4px 12px; font-size: .82rem; font-weight: 700; }
 .semn-offline[hidden] { display: none; }
 .buton-acces.pornit { background: var(--primary); color: #fff; border-color: var(--primary); }
