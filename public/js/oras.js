@@ -365,8 +365,8 @@ export class Oras {
     const semn = textSprite(c.icon, 2);
     semn.position.set(x, 3.6, zc + D / 2 + 0.4);
     sc.add(semn);
-    // personajul la ușă (la Kooli: amândoi)
-    const cine = c.personaj === 'kooli' ? [['kooli', -1.4], ['koolif', 1.4]] : [[c.personaj, 0]];
+    // personajul la ușă (la Kooli: Kooli-ul ales de copil, băiat sau fată)
+    const cine = [[c.personaj === 'kooli' ? this.o.kooli || 'kooli' : c.personaj, 0]];
     for (const [p, dx] of cine) {
       if (!p) continue;
       imagineSprite(`/img/mascote/${p}-192.webp`, 2.8, 2.8, (s) => {

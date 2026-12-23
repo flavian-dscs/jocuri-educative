@@ -230,7 +230,7 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
 - **🏙️ Orașul sKOOLplay și 🏡 Strada personajelor (acasă).** „Orașul Isteț” se numește acum „Orașul sKOOLplay”
   (id-ul jocului rămâne `oras`, deci stelele, meseriile, garajul și insignele rămân). Cu trenul de la Gară se ajunge pe
   Strada personajelor (4 × 6, deschisă din prima zi): Gara personajelor, Piața personajelor, Caruselul și 21 de case, a lui
-  Kooli (Kooli băiat și Kooli fată stau împreună) și ale celor 20 de mascote ale materiilor, fiecare în culorile
+  Kooli (cu Kooli-ul ales de copil: băiat sau fată) și ale celor 20 de mascote ale materiilor, fiecare în culorile
   personajului, cu firma „Casa lui …” și personajul la ușă (țopăie când te apropii). În casă: salutul animat, replica
   personajului (text, fără voce nouă), „📚 Lecțiile lui …” (drumul pe materia lui) și „❓ Întrebarea lui …” (din materia lui,
   pe clasa copilului; 1 bănuț pentru un răspuns bun, o dată pe zi la fiecare casă, cel mult 5 case pe zi). După un răspuns

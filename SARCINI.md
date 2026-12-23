@@ -44,7 +44,7 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
   băiat și Kooli fată în aceeași casă, și cele 20 de mascote), Piața personajelor și Caruselul. În casă: salutul animat,
   replica personajului (doar text), „📚 Lecțiile lui …” și o întrebare din materia lui (1 bănuț, o dată pe zi pe casă, cel
   mult 5 case pe zi; insigna „🏡 Prietenul personajelor” după toate cele 21). Decizii: Kooli fată nu are casă separată (e
-  aceeași mascotă, în varianta aleasă de copil; stă cu Kooli). Benzile „Kooli Fulger” păstrează „Orașul Isteț” în poveste
+  aceeași mascotă). Flavian (23 dec.): în Casa lui Kooli apare doar Kooli-ul ales de copil (fată sau băiat), nu amândoi. Benzile „Kooli Fulger” păstrează „Orașul Isteț” în poveste
   (replicile au voce înregistrată; schimbarea textului ar cere înregistrări noi): de hotărât de Flavian.
 
 Publicarea pe live: **o dată, la finalul zilei**, nu după fiecare modul (Flavian, 23 dec.). Până atunci, versiunile

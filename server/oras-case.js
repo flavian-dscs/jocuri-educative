@@ -1,6 +1,6 @@
 'use strict';
-// 🏡 Strada personajelor din Orașul sKOOLplay: fiecare personaj al platformei are casa lui (Kooli, cu Kooli băiat și
-// Kooli fată în aceeași casă, și cele 20 de mascote ale materiilor). Copilul ajunge cu trenul de la Gară, oprește în
+// 🏡 Strada personajelor din Orașul sKOOLplay: fiecare personaj al platformei are casa lui (Kooli: la ușă stă Kooli-ul ales
+// de copil, băiat sau fată, și cele 20 de mascote ale materiilor). Copilul ajunge cu trenul de la Gară, oprește în
 // fața unei case și intră: personajul îl salută (emoția animată „salut”, ca în lecții), îi spune cine e și ce materie
 // predă, îl trimite la lecțiile materiei și îi pune o întrebare din materia lui, pe măsura clasei.
 //  - întrebările vin din aceleași lecții ca duelul cu prietenii (server/duel.js); răspunsul corect rămâne pe server;
@@ -35,7 +35,7 @@ const INSIGNA = '🏡 Prietenul personajelor';
 // (Kooli: întrebări din toate materiile; Feni: limbile străine, întrebările din engleză)
 const PERSONAJE = [
   ['kooli', 'Kooli', '⚡', 'amestec', 'toate materiile', '#bfdbfe', '#1d4ed8',
-    'Bine ai venit la noi acasă! Aici locuim amândoi: Kooli băiat și Kooli fată. Suntem flăcăruile albastre care te însoțesc prin toate lecțiile și jocurile. Când aflăm ceva nou, ne reîncărcăm cu lumină!'],
+    'Bine ai venit la mine acasă! Sunt Kooli, flăcăruia albastră care te însoțește prin toate lecțiile și jocurile. Când aflu ceva nou, mă reîncarc cu lumină!'],
   ['sclipi', 'Sclipi', '💡', 'stiai', '„Știai că?”', '#fef9c3', '#ca8a04',
     'Salut, eu sunt Sclipi, becul cu idei! Când aflu un lucru uimitor, mă aprind de bucurie. La mine găsești curiozități despre lume, animale și oameni.'],
   ['cifo', 'Cifo', '🔢', 'matematica', 'matematică', '#dbeafe', '#2563eb',

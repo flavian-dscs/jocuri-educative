@@ -2878,10 +2878,10 @@ async function orasEcran(c, cartierId = 'centru', { grup = null, invita = false 
       return panou(eroare(e.message), h('button', { class: 'btn-mare', onclick: inchide }, '🚗 La volan'));
     }
     const p = v.personaj;
-    // la Kooli acasă: Kooli-ul copilului salută, celălalt Kooli stă lângă el
+    // la Kooli acasă: doar Kooli-ul ales de copil (băiat sau fată)
     const cine = p.id === 'kooli' ? persK : p.id;
     const fata = imgEmotie(cine, 'salut', 150, { cls: 'oras-casa-img' });
-    const fete = h('div', { class: 'oras-casa-fete' }, fata, p.id === 'kooli' ? imgEmotie(cine === 'kooli' ? 'koolif' : 'kooli', 'fericit', 96, { cls: 'oras-casa-img mic' }) : null);
+    const fete = h('div', { class: 'oras-casa-fete' }, fata);
     const zonaQ = h('div', { class: 'oras-casa-q' });
     const bani = v.banuti;
     const despreBani = () => (bani.aici_azi ? `Azi ai primit deja bănuțul de la ${p.nume}. Poți răspunde din nou, pentru antrenament! 💪`
@@ -3228,6 +3228,7 @@ async function orasEcran(c, cartierId = 'centru', { grup = null, invita = false 
   const eu = d.eu;
   const creeazaJoc = (start) => new M.Oras(scena, {
     cladiri: d.cladiri,
+    kooli: persK,
     cartier: d.cartier,
     start,
     vehicul: d.garaj?.vehicul,
