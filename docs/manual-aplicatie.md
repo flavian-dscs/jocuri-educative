@@ -125,7 +125,13 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
 2. ✅ **Butonul „❔ Cum fac?”** din bara de sus, pe fiecare pagină: deschide articolele paginii, cu căutare.
 3. ✅ **Kooli folosește manualul**: cu AI, îl are în ce știe; fără AI, răspunde cu pașii articolului potrivit. Sub răspuns
    pune linkurile „📘 În manual” spre articole.
-4. ⏳ **„Arată-mi”**: tur ghidat pe pagina potrivită (luminează butonul de apăsat).
+4. ✅ **„👉 Arată-mi”** (v128): la fiecare articol cu pași (în manual, în „❔ Cum fac?” și sub răspunsul lui Kooli).
+   - Deschide pagina articolului (școala din cont, clasa ultimei clase deschise; la elev pornește de unde sunteți).
+   - La fiecare pas caută pe ecran butonul numit în pas (cel scris **îngroșat** sau între „ghilimele”) și îl luminează;
+     omul apasă chiar butonul, iar turul trece singur la pasul următor. „Mai departe →”, „← Înapoi”, „Închide” / Esc.
+   - Nu blochează pagina. Butoanele se caută după text, deci articolele nu au nevoie de nimic în plus; un pas care
+     numește greșit un buton se vede la verificarea automată (turul pe toate articolele, pe școala demo).
+   - Codul: `public/js/arata-mi.js` și `public/js/arata-mi-etichete.mjs` (testul `test/arata-mi.test.js`).
 5. ⏳ **Clipurile**:
    - scenarii Playwright pe școala demo, care înregistrează ecranul și mișcarea cursorului;
    - vocea lui Kooli (ElevenLabs, după creditele disponibile).
@@ -137,6 +143,7 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
 - **📘 Manualul aplicației** în platformă: articole pas cu pas pentru toate paginile, cu căutare (și fără diacritice).
 - **„❔ Cum fac?”** sus, pe fiecare pagină: articolele paginii pe care sunteți.
 - **Kooli** răspunde din manual și pune linkurile spre articole.
+- **👉 Arată-mi**: la fiecare articol, aplicația deschide pagina potrivită și luminează, pas cu pas, butonul de apăsat.
 - **🐣 Mascota clasei**: „✏️ Schimbă mascota” (alt animăluț sau alt nume, cu același progres).
 - **Teme pentru acasă la clasa pregătitoare**: se aleg lecțiile CP (și la biletul de ieșire și la fișele de lucru).
 - **Povești de noapte bună (acasă)**: cele 8 povești cu dragoni au desenul dragonului (pe raft, la „Noapte bună” și pe

@@ -18,7 +18,8 @@ export const NOUTATI = [
     versiune: 128,
     puncte: [
       '📘 Manualul aplicației: toate paginile explicate pas cu pas, cu căutare. Butonul **„❔ Cum fac?”** de sus deschide articolele paginii pe care sunteți.',
-      'Kooli răspunde din manual și vă dă linkul spre articolul potrivit.',
+      '👉 **Arată-mi**: la fiecare articol, aplicația vă duce pe pagina potrivită și luminează, pas cu pas, butonul de apăsat.',
+      'Kooli răspunde din manual și vă dă linkul spre articolul potrivit, cu „👉 Arată-mi”.',
       '🐣 **„✏️ Schimbă mascota”**: alt animăluț sau alt nume, cu același progres.',
       'Teme, bilete de ieșire și fișe de lucru și la **clasa pregătitoare**, din lecțiile CP.',
       '🗂️ **Fișele pentru ședință**: observațiile se salvează în cont și se văd de pe orice calculator.',

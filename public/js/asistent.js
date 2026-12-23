@@ -44,6 +44,7 @@ const STIL = `
 .ka-util{display:flex;gap:6px;margin-top:6px}
 .ka-manual{display:flex;flex-direction:column;gap:4px;margin-top:8px;padding-top:6px;border-top:1px dashed #cbd5e1}
 .ka-manual a{color:#1d4ed8;font-weight:600;text-decoration:underline}
+.ka-art{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline}.ka-manual a.ka-arata{font-weight:700;text-decoration:none;background:#fff7d6;border:1px solid #f5c542;border-radius:999px;padding:1px 8px;color:#7a4b00;font-size:.85em;white-space:nowrap}
 .ka-util button{border:1px solid #e2e8f0;background:#fff;border-radius:8px;min-width:36px;min-height:32px;cursor:pointer}
 .ka-util button[aria-pressed=true]{background:#dbeafe;border-color:#93c5fd}
 .ka-sugestii{display:flex;flex-wrap:wrap;gap:6px;padding:0 12px 8px;background:#f8fafc}
@@ -102,7 +103,9 @@ export function asistent({ public: publicul = 'vizitator' } = {}) {
     if (m.articole?.length) {
       // 📘 linkurile spre manual: se deschid în aplicație (data-link), fără să se reîncarce pagina
       b.append(el('div', { class: 'ka-manual' }, el('small', {}, '📘 În manual:'),
-        ...m.articole.map((a) => el('a', { href: `/manual?a=${encodeURIComponent(a.id)}`, 'data-link': '' }, a.titlu))));
+        ...m.articole.map((a) => el('span', { class: 'ka-art' },
+          el('a', { href: `/manual?a=${encodeURIComponent(a.id)}`, 'data-link': '' }, a.titlu),
+          a.pasi === false ? null : el('a', { class: 'ka-arata', href: `/manual?a=${encodeURIComponent(a.id)}&arata=1`, 'data-link': '', title: 'Vă arăt pe ecran ce să apăsați' }, '👉 Arată-mi')))));
     }
     if (m.rol === 'kooli' && m.id) {
       const vot = (v) => async (e) => {

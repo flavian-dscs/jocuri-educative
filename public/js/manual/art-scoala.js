@@ -73,8 +73,26 @@ export default [
       'Directorul mai vede: **🏠 Panoul școlii**, **🏷️ Toate clasele**, **🎓 Profesori și personal**, **🎒 Elevi**, **🗂️ Biroul școlii**, **🧾 ALOP și CFP**, **📈 Raportul ÎR** și **📜 Jurnal**.',
       'Mai jos, secțiunea **Clasa mea** cuprinde paginile clasei deschise, grupate pe: Pe tablă, Lecții și teme, Remediere, Rapoarte și părinți. Dacă aveți mai multe clase, o alegeți din lista de sub titlu.',
       'În partea de jos a meniului: numele și rolul dumneavoastră, **🔊 Sunete pornite**, **🤝 Invită un coleg**, **🎖️ Adeverință portofoliu**, **📘 Manualul aplicației**, **👤 Contul meu** și **🚪 Ieșire**.',
-      'În bara de sus a paginii: **„← Înapoi”**, mărimea scrisului (**A−** și **A+**), **🔤 Ușor de citit**, **🌓 Contrast**, **❔ Cum fac?** (articolele din manual pentru pagina deschisă) și **❓ Ghid**.',
+      'În bara de sus a paginii: **„← Înapoi”**, mărimea scrisului (**A−** și **A+**), **🔤 Ușor de citit**, **🌓 Contrast**, **❔ Cum fac?** (articolele din manual pentru pagina deschisă, fiecare cu **👉 Arată-mi**) și **❓ Ghid**.',
       'Pe telefon, meniul se deschide cu butonul **„☰ Meniu”**, sus.',
+    ],
+  },
+  {
+    id: 'scoala-arata-mi',
+    titlu: 'Cum îmi arată aplicația, pe ecran, ce să apăs?',
+    roluri: ['director', 'profesor', 'secretariat', 'contabilitate', 'proiect'],
+    pagini: ['/manual'],
+    cuvinte: 'arata-mi arata mi tur ghidat pas cu pas lumineaza butonul unde apas ajutor cum fac manual kooli',
+    pasi: [
+      'Deschideți articolul care vă trebuie: din **📘 Manualul aplicației**, din butonul **❔ Cum fac?** de sus sau din răspunsul lui Kooli.',
+      'Apăsați **👉 Arată-mi**: aplicația deschide singură pagina potrivită.',
+      'Butonul de apăsat e luminat cu galben, iar alături vedeți pasul explicat. Apăsați chiar butonul luminat: turul trece singur la pasul următor.',
+      'Dacă nu vreți să apăsați acum, folosiți **Mai departe →** sau **← Înapoi**. **Închide** (sau tasta Esc) oprește turul.',
+    ],
+    note: [
+      'Turul nu blochează pagina: puteți scrie, alege și apăsa orice, ca de obicei.',
+      'Unii pași nu au un buton anume (de ex. „verificați lista”): atunci vedeți doar explicația și apăsați „Mai departe”.',
+      'Pentru paginile unui elev, deschideți întâi elevul, apoi porniți „Arată-mi” din „❔ Cum fac?”.',
     ],
   },
   {

@@ -32,7 +32,11 @@ Planul complet e în `docs/manual-aplicatie.md`, iar regula permanentă e în `C
 - [x] Pagina manualului (`/manual`) + căutarea + 129 de articole + „❔ Cum fac?” în bara de sus (v128, nepublicat).
   Articolele: `public/js/manual/art-*.js`. Căutările fără rezultat apar la Platformă → Întrebări din chat.
 - [x] Kooli folosește manualul (cu AI și fără) și pune linkurile „📘 În manual” sub răspuns.
-- [ ] „Arată-mi” (tur ghidat: deschide pagina și luminează butonul).
+- [x] „Arată-mi” (tur ghidat: deschide pagina și luminează butonul), v128.
+- [ ] **Ghidul de pornire pentru profesor, refăcut** (cerut de Flavian, 23 dec.): cel de acum arată doar meniul și nu-i
+  place deloc. Noul tur trebuie să arate ce e interesant pentru profesor: lecțiile animate (deschide una),
+  jocurile la tablă (cum pornește un joc cu clasa), „Ce facem azi”, temele pentru acasă, poveștile și cărțile,
+  steluțele/mascota clasei, rapoartele. Se face după „Arată-mi”, cu același mecanism (luminează și se apasă).
 - [ ] Clipurile (Playwright pe școala demo + vocea lui Kooli), refăcute automat la schimbări.
 - [x] Testul `test/manual.test.js` (fiecare pagină din meniu are articol; articolele trimit doar spre pagini existente).
 - [ ] „Ce e nou” la fiecare publicare: `docs/manual-aplicatie.md` + `NOUTATI` din `public/js/manual/index.js`.
