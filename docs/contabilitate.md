@@ -243,7 +243,8 @@ De întrebat contabilul (pentru OPME):
   luna de după perioadă (la anual, luna și ziua din anul următor). Butonul „Adaugă lista obișnuită” pune F1118 (ziua 5),
   F1115 și F1102 (ziua 20), F1144 trimestrial (ziua 25), din notițele noastre, **marcate „de verificat”**: nu le-am
   confirmat pe actul normativ. Corectarea unui formular scoate marcajul.
-- Termenul care pică sâmbăta sau duminica trece pe luni. Sărbătorile legale nu sunt încă luate în calcul.
+- Termenul care pică într-o zi nelucrătoare (weekend sau sărbătoare legală din Codul muncii, cu Paștele și Rusaliile
+  ortodoxe calculate) trece pe următoarea zi lucrătoare.
 - **Stările** pe perioadă: depus, validat, respins (cu motiv), cu numărul / recipisa și data. Alerte: întârziate și
   termenele din următoarele 5 zile; un formular respins rămâne în alertă până e depus din nou.
 - **Reconcilierea**: plățile din ALOP (luna = data pasului „Plătit”), pe lună, sursă și articol, lângă sumele raportate

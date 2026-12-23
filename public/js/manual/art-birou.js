@@ -247,7 +247,7 @@ export default [
       'Lunile trecute deja validate se ascund din calendar; le vedeți cu **„Tot anul”**.',
     ],
     note: [
-      'Termenul e ziua aleasă din luna de după perioadă. Dacă pică sâmbătă sau duminică, aplicația îl mută pe luni. Sărbătorile legale nu le mută: verificați-le.',
+      'Termenul e ziua aleasă din luna de după perioadă. Dacă pică într-o zi nelucrătoare (weekend sau sărbătoare legală), aplicația îl mută pe următoarea zi lucrătoare.',
       'Lista obișnuită e marcată **„de verificat”**: denumirile și termenele se confirmă cu contabilul. Când corectați un formular cu „✏️”, marcajul dispare.',
       'Platforma nu întocmește și nu depune raportările: ele se fac tot în Forexebug. Aici țineți doar evidența.',
       'Stările le trece contabilitatea. Directorul și secretariatul văd calendarul.',

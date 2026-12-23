@@ -176,8 +176,8 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
   Lotul: pregătit → trimis în Forexebug (cu numărul) → plătit (dosarele ALOP trec la „Plătit”, cu OP-ul completat).
   Borderou de tipărit și CSV ca tabel de lucru (nu fișierul OPME). Articol nou: `birou-opme-lot`.
 - **📅 Forexebug**: calendarul raportărilor pe an. Formularele le trece contabilul (cod, lunar / trimestrial / anual,
-  ziua termenului); lista „obișnuită” se adaugă la cerere, marcată „de verificat”. Termenul trece de pe weekend pe
-  luni. Pentru fiecare perioadă: depus / validat / respins (cu numărul și motivul); alerte pentru întârzieri și
+  ziua termenului); lista „obișnuită” se adaugă la cerere, marcată „de verificat”. Termenul trece de pe weekend și
+  de pe sărbătorile legale pe următoarea zi lucrătoare. Pentru fiecare perioadă: depus / validat / respins (cu numărul și motivul); alerte pentru întârzieri și
   termenele din următoarele 5 zile. Reconcilierea: plățile din ALOP pe lună, sursă și articol, lângă sumele
   raportate, cu diferențele în roșu. Articole noi: `birou-forexebug-calendar`, `birou-forexebug-reconciliere`.
 - **💶 Salarii (EduSAL)**: variabilele lunii pe persoane (concediu de odihnă, medical, fără plată, absențe, modificări de

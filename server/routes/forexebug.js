@@ -3,7 +3,7 @@
 // Raportările se întocmesc, se semnează și se depun tot în Forexebug: platforma nu depune nimic. Aici:
 //   - lista formularelor pe care le depune școala (cod, denumire, lunar / trimestrial / anual, ziua termenului),
 //     trecută de contabil; lista „obișnuită” se adaugă doar la cerere și e marcată „de verificat cu contabilul”;
-//   - pentru fiecare perioadă: termenul (mutat pe prima zi lucrătoare dacă pică în weekend) și starea depunerii
+//   - pentru fiecare perioadă: termenul (mutat pe prima zi lucrătoare dacă pică în weekend sau de sărbătoare) și starea depunerii
 //     (depus, validat, respins, cu numărul / recipisa și observațiile), cu alertele pentru întârzieri și termene apropiate;
 //   - reconcilierea: pe lună, sursă și articol, cât s-a plătit în ALOP (dosare plătite în luna aceea) față de cât s-a
 //     raportat ca plătit în Forexebug (introdus de contabil); diferențele ies în evidență.
@@ -64,12 +64,29 @@ const OBISNUITE = [
 
 /** Data ca text ISO (fără fus orar). */
 const iso = (d) => `${d.getUTCFullYear()}-${String(d.getUTCMonth() + 1).padStart(2, '0')}-${String(d.getUTCDate()).padStart(2, '0')}`;
-/** Ziua `zi` din luna (an, luna 1–12), cel mult ultima zi a lunii; sâmbăta și duminica trec pe luni. */
+/** Paștele ortodox (algoritmul lui Meeus pentru calendarul iulian, plus 13 zile: valabil 1900–2099). */
+function pasteOrtodox(an) {
+  const a = an % 4, b = an % 7, c = an % 19;
+  const d = (19 * c + 15) % 30;
+  const e = (2 * a + 4 * b - d + 34) % 7;
+  const luna = Math.floor((d + e + 114) / 31);
+  const zi = ((d + e + 114) % 31) + 1;
+  return new Date(Date.UTC(an, luna - 1, zi + 13));
+}
+/** Sărbătorile legale (Codul muncii, art. 139), ca zile ISO. */
+function sarbatori(an) {
+  const fixe = ['01-01', '01-02', '01-06', '01-07', '01-24', '05-01', '06-01', '08-15', '11-30', '12-01', '12-25', '12-26'].map((x) => `${an}-${x}`);
+  const p = pasteOrtodox(an);
+  const plus = (k) => iso(new Date(p.getTime() + k * 864e5));
+  return new Set([...fixe, plus(-2), plus(0), plus(1), plus(49), plus(50)]);
+}
+/** Ziua `zi` din luna (an, luna 1–12), cel mult ultima zi a lunii; dacă e nelucrătoare (weekend sau sărbătoare
+ *  legală), trece pe următoarea zi lucrătoare. */
 function termen(an, luna, zi) {
   while (luna > 12) (luna -= 12), an++;
   const ultima = new Date(Date.UTC(an, luna, 0)).getUTCDate();
   const d = new Date(Date.UTC(an, luna - 1, Math.min(zi, ultima)));
-  while ([0, 6].includes(d.getUTCDay())) d.setUTCDate(d.getUTCDate() + 1);
+  while ([0, 6].includes(d.getUTCDay()) || sarbatori(d.getUTCFullYear()).has(iso(d))) d.setUTCDate(d.getUTCDate() + 1);
   return iso(d);
 }
 
@@ -270,4 +287,4 @@ router.get('/orgs/:orgId/forexebug-csv', (req, res) => {
   ]));
 });
 
-module.exports = { router, termen, perioade, OBISNUITE };
+module.exports = { router, termen, perioade, OBISNUITE, pasteOrtodox, sarbatori };

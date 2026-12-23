@@ -40,6 +40,11 @@ test('Forexebug: calendar, depuneri, reconciliere, drepturi', async () => {
     const { termen } = require('../server/routes/forexebug');
     assert.equal(termen(2026, 12, 5), '2026-12-07', 'sâmbăta trece pe luni');
     assert.equal(termen(2027, 2, 31), '2027-03-01', 'ultima zi a lunii, apoi prima zi lucrătoare');
+    const { pasteOrtodox } = require('../server/routes/forexebug');
+    assert.deepEqual([2024, 2025, 2026, 2027].map((a) => pasteOrtodox(a).toISOString().slice(0, 10)), ['2024-05-05', '2025-04-20', '2026-04-12', '2027-05-02']);
+    assert.equal(termen(2026, 6, 1), '2026-06-02', '1 iunie și Rusaliile');
+    assert.equal(termen(2027, 1, 6), '2027-01-08', 'Boboteaza și Sf. Ioan');
+    assert.equal(termen(2026, 12, 1), '2026-12-02', 'Ziua Națională');
 
     // demo: lista obișnuită (de verificat), o întârziere și o respingere, reconcilierea cu o diferență
     let r = await cont('GET', `/orgs/${org}/forexebug`);

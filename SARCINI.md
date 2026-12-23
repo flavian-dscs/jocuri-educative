@@ -115,7 +115,7 @@ Detaliile, deciziile și lista platformelor din piață sunt în `docs/contabili
   - pregătit → trimis în Forexebug → plătit (dosarele ALOP devin plătite); borderou și CSV de lucru, nu fișierul OPME.
 - [x] Forexebug (v128, nepublicat): calendarul raportărilor (formularele trecute de contabil; lista obișnuită doar
   la cerere, „de verificat”), stările depus / validat / respins, alerte, reconcilierea plăților ALOP cu cele raportate.
-  Nu întocmim și nu depunem raportările; nu ghicim formatul lor. Sărbătorile legale nu mută termenul (de adăugat).
+  Nu întocmim și nu depunem raportările; nu ghicim formatul lor. Termenele trec peste weekend și sărbătorile legale.
 - [x] EduSAL (v128, nepublicat): variabilele lunii (concedii, absențe, modificări; orele PCO aprobate), fluxul
   trimisă → preluată, verificarea statului lipit din Excel (coloanele noastre), dosarul ALOP pentru salarii.
   Nu calculăm salarii; nu ghicim formatul EduSAL. Toate cele 7 părți de contabilitate sunt făcute.
