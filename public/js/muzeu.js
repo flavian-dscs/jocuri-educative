@@ -152,17 +152,18 @@ const puneStil = () => stil || ((stil = true), document.head.append(Object.assig
 
 let DATE = null;
 async function specii() {
-  DATE ??= fetch('/js/dinozauri/specii.json').then((r) => r.json()).then((d) => d.specii);
+  DATE ??= fetch('/js/dinozauri/specii.json').then((r) => r.json()).then((d) => d.specii.map((sp) => ({ img: `/img/muzeu/dinozauri/${sp.id}.webp`, ...sp })));
   return DATE;
 }
 
 // ------------------------------------------------------------ ajutoare: imagine, mărimi, texte
 const hash = (t) => [...String(t)].reduce((a, ch) => (a * 31 + ch.codePointAt(0)) >>> 0, 7);
 const EMOJI = { teropod: '🦖', 'reptilă marină': '🦎', pterozaur: '🪽' };
-/** Imaginea speciei (până vin ilustrațiile: emoji-ul grupului, colorat diferit pentru fiecare specie). */
+/** Imaginea speciei sau a exponatului: ilustrația (dinozaurii au toți), altfel emoji-ul. */
 export function poza(sp, px = 64, mare = false) {
-  const el = h('span', { class: `mz-poza ${mare ? 'mare' : ''}`, style: { fontSize: `${px}px`, width: `${px * 1.2}px`, height: `${px * 1.15}px` } });
-  if (sp.img) el.append(h('img', { src: sp.img, alt: sp.nume_scurt || sp.nume, style: { width: `${px * 1.2}px`, height: `${px * 1.15}px`, objectFit: 'contain' } }));
+  const lat = sp.img && mare ? px * 1.7 : px * 1.15; // ilustrația, pe fișă, mai mare decât emoji-ul
+  const el = h('span', { class: `mz-poza ${mare ? 'mare' : ''}`, style: { fontSize: `${px}px`, width: `${sp.img ? lat : px * 1.2}px`, height: `${sp.img ? lat : px * 1.15}px` } });
+  if (sp.img) el.append(h('img', { src: sp.img, alt: sp.nume_scurt || sp.nume, loading: 'lazy', decoding: 'async', style: { width: `${lat}px`, height: `${lat}px`, objectFit: 'cover', borderRadius: `${Math.max(6, Math.round(lat * 0.1))}px`, boxShadow: mare ? '0 4px 14px rgba(0,0,0,.18)' : '' } }));
   else if (sp.emoji) el.append(h('span', {}, sp.emoji)); // exponatele celorlalte săli
   else el.append(h('span', { style: { filter: `hue-rotate(${hash(sp.id) % 360}deg) saturate(1.2)`, transform: sp.grup === 'teropod' || hash(sp.id) % 2 ? 'scaleX(-1)' : '' } }, EMOJI[sp.grup] || '🦕'));
   return el;

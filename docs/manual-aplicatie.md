@@ -143,6 +143,8 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
   paginile unde apare, în locul emoji-ului) și câte 8 sunete blânde: la fiecare atingere se aude altul.
 - **🏛️ Muzeul meu, sala dinozaurilor (acasă)**: fiecare dintre cele 40 de specii are sunetul ei („🦖 Cum se auzea?” sau
   atingerea pozei), făcut după ce știu cercetătorii (cu gura închisă, ca păsările și crocodilii), fără răgete de film.
+  Toate cele 40 de specii au acum ilustrația lor, realistă (în sală, pe fișă, în „Duelul uriașilor”, „Cine e mai mare?”
+  și „Cine ar avea avantajul?”), în locul emoji-ului.
 - **🏛️ Muzeul meu, celelalte 7 săli (acasă)**: 37 dintre cele 84 de exponate scot un sunet adevărat („🔉 Cum se aude?”
   sau atingerea pozei): animalele (zimbrul, lupul, balena…), satul (fântâna cu cumpănă, moara, colindul), invențiile
   (tiparul, telefonul vechi, avionul din 1903), peștera, vulcanii noroioși, grâul, Apollo 11. Cele care nu scot sunet

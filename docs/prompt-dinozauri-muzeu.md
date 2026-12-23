@@ -2,7 +2,8 @@
 
 Pentru ChatGPT (generare de imagini). Se trimite întâi **regula de stil**, apoi speciile **câte 4–5 o dată**
 („Fă imaginile 1–5”). Fiecare poză se salvează cu numele din paranteză (ex. `t-rex.png`), ca să le pun
-direct pe fișele speciilor din `public/js/dinozauri/specii.json` (câmpul `img`).
+direct pe fișele speciilor. **Gata (23 dec.):** toate cele 40 sunt în `public/img/muzeu/dinozauri/<id>.webp`
+(640 px) și apar singure pe fiecare specie din `public/js/dinozauri/specii.json`.
 
 Descrierile urmează ce se știe azi din fosile (pene la raptori, buze la T. rex, coada-vâslă la Spinosaurus etc.).
 
