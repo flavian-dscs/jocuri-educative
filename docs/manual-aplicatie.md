@@ -1,0 +1,141 @@
+# 📘 Manualul aplicației (ghidul profesorului)
+
+Cerut de Flavian pe 23 decembrie 2026, **prioritate foarte mare**: „Este foarte important să avem un manual făcut foarte
+bine, structurat foarte bine, astfel încât profesorii să-l aibă la îndemână și să caute imediat, că altfel nu vor folosi
+aplicația.”
+
+## Regula de aur: manualul se actualizează odată cu aplicația
+
+- **Orice modul nou** intră în manual în aceeași versiune în care apare în aplicație.
+- **Orice schimbare** (un buton mutat, un pas nou, un rol nou, o limită schimbată) se trece și în manual, în același commit.
+- Fără asta, manualul nu mai are nicio relevanță. Un test automat (`test/manual.test.js`, de făcut odată cu modulul)
+  verifică:
+  - că fiecare pagină din meniu are cel puțin un articol;
+  - că articolele nu trimit spre pagini care nu mai există.
+- La fiecare publicare pe live, lista „Ce e nou” din manual primește versiunea și schimbările.
+
+## Unde stă
+
+- **În meniu, în zona de jos**, lângă „Sunete pornite”, „Invită un coleg”, „Adeverință de portofoliu” și „Contul meu”:
+  📘 **Manualul aplicației**.
+- **Pe fiecare pagină**, un buton mic „❔ Cum fac?” deschide direct articolele acelei pagini (de exemplu, pe Pontaj,
+  articolul despre pontaj).
+- **În chatul cu Kooli** (asistentul pentru adulți): „cum fac…?” primește răspunsul din manual.
+
+## Cum arată un articol
+
+1. **Titlul ca întrebare**, cum ar căuta profesorul: „Cum adaug elevii în clasă?”, „Cum pornesc un joc pe tablă?”.
+2. **Un clip scurt (20–60 s)**, înregistrat ca lecțiile animate: ecranul aplicației, mâna/cursorul care arată unde se
+   apasă („apăsați aici”, „apoi aici”), cu vocea lui Kooli. Clipurile se fac automat din aplicație (Playwright pe școala
+   demo), deci se pot reface la fiecare schimbare de ecran.
+3. **Pașii scriși**, numerotați, cu capturi mici (1, 2, 3…).
+4. **„Arată-mi în aplicație”**: deschide pagina și luminează butonul de apăsat (tur ghidat, ca turul lui Kooli la prima intrare).
+5. **Întrebări frecvente** și „Dacă nu merge…”.
+6. **Pentru cine e**: director, învățător/diriginte, profesor, secretariat, contabilitate, personal de proiect, părinte.
+   Fiecare vede întâi articolele pentru rolul lui.
+
+## Căutarea
+
+- Câmp de căutare mare, sus, cu rezultate pe măsură ce se scrie.
+- Caută și fără diacritice, și după sinonime („catalog” → „note”, „copii” → „elevi”, „parola” → „resetare”).
+- Când nu găsește nimic: „Întrebați-l pe Kooli” (chatul) și „Scrieți-ne”. Căutările fără rezultat se notează (fără date
+  personale), ca să știm ce articole lipsesc. Ele apar în „Întrebări din chat”, pentru echipă.
+
+## Kooli în chat: răspunde și te duce acolo
+
+- Kooli folosește articolele manualului ca sursă (aceleași texte, deci răspunsul e mereu la zi).
+- La „vreau să fac X”, Kooli dă:
+  - pașii;
+  - clipul;
+  - butonul **„Arată-mi”**, care deschide pagina și luminează pasul următor.
+  Asistă pas cu pas: „Am apăsat” → următorul pas.
+- Fără cheie de AI, merge căutarea clasică în manual (cum fac deja răspunsurile clasice ale lui Kooli).
+
+## Structura (cuprinsul)
+
+1. **Primii pași**
+   - Intrarea în cont și parola temporară
+   - Meniul, pe scurt
+   - Sunetele, ecranul mare (tabla), telefonul
+   - Turul cu Kooli
+2. **Școala (directorul)**
+   - Panoul școlii
+   - Licența și limitele: elevi, locuri de profesor
+     - directorul care nu predă e gratuit;
+     - personalul nu ocupă locuri.
+   - Profesori și personal: adăugare, roluri, resetarea parolei, scoaterea din școală
+   - Clasele: crearea, învățătorul/dirigintele, profesorii la clasă
+   - Elevii: adăugare, import, coduri de intrare, mutarea între clase
+   - Calendarul școlii și vacanțele
+   - Rapoarte: folosirea platformei, Raportul ÎR, Jurnalul
+3. **Clasa mea (învățător/diriginte)**
+   - Clasele mele, elevii, codurile
+   - Lecțiile animate: alegerea, nivelurile, pe tablă
+   - Jocurile la clasă: echipe, pornire, rezultate
+   - Întrebările: banca, întrebările mele, împărtășirea
+   - Steluțele clasei, planul zilei, provocarea zilnică
+   - Tema pentru acasă și legătura cu părinții
+   - Testele de unitate, calificativele, diplomele
+   - Învățarea remedială (ÎR) și literația
+   - Ședința cu părinții, fișa elevului, adeverința de portofoliu
+4. **PRIMII (proiectul)**
+   - Echipa de proiect și rolurile
+   - Activitățile și evidența pe elev
+   - Documentele proiectului
+   - Raportarea
+5. **Biroul școlii (secretariat, contabilitate, personal de proiect)**: vezi articolele de mai jos
+6. **Pontajul**: vezi articolele de mai jos
+7. **Familia (aplicația de acasă)**
+   - Contul de părinte
+   - Legarea copilului
+   - Timpul de joc
+   - Premium
+8. **Invită un coleg** și perioada gratuită a școlii
+9. **Contul meu**: date, parolă, notificări
+10. **Ce e nou** (pe versiuni)
+
+## Articole scrise deja (le punem în aplicație când facem modulul)
+
+### Ce pot face conturile de secretariat, contabilitate și personal de proiect? (v127)
+- Contul se face de director din **Profesori și personal → „+ Secretariat, contabilitate, proiect”**. Personalul de proiect
+  (de exemplu, expertul angajat în PRIMII) îl poate face și coordonatorul de proiect.
+- Nu există limită: se pot face oricâte conturi de acest fel și nu ocupă locuri de profesor din licență.
+- Ce văd:
+  - **🗂️ Biroul școlii**: licența, numărul de elevi, clase și profesori, cele mai active clase, personalul cu datele de contact;
+  - **⏱️ Pontaj**;
+  - **📁 Documentele proiectului**.
+- Ce nu văd: clasele, elevii (nici numele lor), jocurile, lecțiile, întrebările, temele, invitațiile.
+- Secretariatul vede emailul și telefonul colegilor; contabilitatea și personalul de proiect, doar numele.
+
+### Cum îmi trec orele în pontaj? (v127)
+1. Meniu → **⏱️ Pontaj**.
+2. Alegeți ziua, numărul de ore (din sfert în sfert de oră, de ex. 2,5) și scrieți activitatea.
+3. **„+ Adaugă orele”**.
+- Se pot completa ultimele două luni, nu zilele viitoare, cel mult 16 ore pe zi.
+- Un rând greșit se șterge cu 🗑️ (doar rândurile proprii).
+- Cu ‹ › schimbați luna.
+
+### Cine vede pontajul tuturor și cum îl descarc? (v127)
+- Îl văd: directorul, secretariatul, contabilitatea și, în PRIMII, coordonatorul și responsabilul financiar.
+- Pe pagina Pontaj apare „Pontajul tuturor”, cu totalul de ore și zile pe persoană.
+- Apăsați pe nume pentru detalii.
+- **„⬇️ Export pentru Excel”** descarcă luna (persoana, rolul, ziua, orele, activitatea).
+
+### Directorul ocupă un loc de profesor în licență? (v127)
+- Nu, dacă doar conduce școala.
+- Da, dacă predă: e învățătorul/dirigintele unei clase sau e trecut ca profesor la o clasă.
+- Pagina „Profesori și personal” arată câte locuri de profesor sunt ocupate din câte permite licența.
+
+## Ordinea de lucru propusă
+
+1. Pagina „📘 Manualul aplicației”:
+   - cuprins pe roluri;
+   - căutare (fără diacritice, cu sinonime);
+   - articolele scrise (text + pași);
+   - butonul „❔ Cum fac?” pe pagini.
+2. Kooli în chat folosește manualul ca sursă: răspunsuri + „Arată-mi” (tur ghidat pe pagina potrivită).
+3. Clipurile:
+   - scenarii Playwright pe școala demo, care înregistrează ecranul și mișcarea cursorului;
+   - vocea lui Kooli (ElevenLabs, după creditele disponibile).
+   Se refac automat când se schimbă pagina.
+4. Testul care ține manualul la zi + „Ce e nou” la fiecare publicare.

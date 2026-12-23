@@ -75,7 +75,7 @@ router.get('/dashboard', (_req, res) => {
     `SELECT
        (SELECT COUNT(*) FROM organizations WHERE active = 1 AND type != 'familie' AND demo = 0) AS orgs,
        (SELECT COUNT(*) FROM students WHERE active = 1 AND org_id NOT IN (SELECT id FROM organizations WHERE demo = 1)) AS students,
-       (SELECT COUNT(DISTINCT user_id) FROM org_members WHERE active = 1 AND org_id NOT IN (SELECT id FROM organizations WHERE demo = 1)) AS teachers,
+       (SELECT COUNT(DISTINCT user_id) FROM org_members WHERE active = 1 AND role IN ('director','profesor') AND org_id NOT IN (SELECT id FROM organizations WHERE demo = 1)) AS teachers,
        (SELECT COUNT(*) FROM classes WHERE active = 1 AND org_id NOT IN (SELECT id FROM organizations WHERE demo = 1)) AS classes`,
   );
   const expiring = states

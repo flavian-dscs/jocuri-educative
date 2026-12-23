@@ -2,6 +2,41 @@
 
 Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul lucrurilor de făcut.
 
+## 📘 Manualul aplicației (ghidul profesorului): PRIORITATE FOARTE MARE (cerut pe 23 decembrie 2026)
+
+Planul complet e în `docs/manual-aplicatie.md`, iar regula permanentă e în `CLAUDE.md`.
+- În meniu: lângă Sunete, Invită un coleg, Adeverință de portofoliu, Contul meu. Pe fiecare pagină: „❔ Cum fac?”.
+- Fiecare bucată din platformă, explicată:
+  - clipuri înregistrate ca lecțiile animate („apăsați aici, apoi aici”), cu vocea lui Kooli;
+  - pașii scriși.
+- Căutare („cum fac…?”), fără diacritice, cu sinonime.
+- Kooli în chat:
+  - răspunde din manual;
+  - asistă pas cu pas, cu „Arată-mi” (deschide pagina și luminează butonul).
+- **La fiecare modul nou și la fiecare schimbare, manualul se actualizează în același commit.**
+- [ ] Pagina manualului + căutarea + articolele scrise + „❔ Cum fac?” pe pagini.
+- [ ] Kooli folosește manualul + „Arată-mi” (tur ghidat).
+- [ ] Clipurile (Playwright pe școala demo + vocea lui Kooli), refăcute automat la schimbări.
+- [ ] Testul care ține manualul la zi + „Ce e nou” la fiecare publicare.
+
+## Conturi de personal + director gratuit + pontaj (făcut în v127, nepublicat)
+- [x] Roluri noi:
+  - Secretariat, Contabilitate, Personal de proiect (de ex. expert angajat din exterior în PRIMII);
+  - nelimitate, nu ocupă locuri de profesor;
+  - le face directorul, iar personalul de proiect și coordonatorul PRIMII.
+- [x] Ce au:
+  - Biroul școlii (licența, cifre, cele mai active clase, personalul);
+  - Pontaj;
+  - Documentele proiectului.
+  Ce nu au: clase, elevi (nici nume), jocuri, lecții, întrebări, teme, invitații.
+- [x] Directorul e gratuit în licență dacă nu predă (dacă e învățătorul unei clase sau predă la o clasă, ocupă un loc).
+- [x] Pontaj:
+  - pentru toți: ore pe zi și activitate, ultimele 2 luni;
+  - vede tot: directorul, secretariatul, contabilitatea, coordonatorul și responsabilul financiar PRIMII;
+  - export CSV pentru Excel.
+- [ ] Mai departe: rapoarte pentru contabilitate (pe luni, pe proiect), încărcarea documentelor de către personal pe
+  categorii proprii (state, contracte), semnarea pontajului de director.
+
 ## Lista mare, în ordine (actualizată la 20 decembrie 2026)
 
 Tot ce a cerut Flavian și nu e încă gata. Ordinea e cea confirmată; ce e „în așteptare” depinde de el.

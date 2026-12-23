@@ -73,8 +73,9 @@ test('fluxul complet: școală, licență, director, clasă, elevi, joc, recompe
   const prof = await director.post(`/orgs/${orgId}/members`, { name: 'Paul Profesor', email: 'prof@test.ro', role: 'profesor' });
   assert.equal(inv.status, 201);
 
-  // limita de profesori: 3 (director + 2)
-  const over = await director.post(`/orgs/${orgId}/members`, { name: 'Al Treilea', email: 'x@test.ro' });
+  // limita de profesori: 3; directorul care nu predă nu ocupă loc, deci încape al treilea profesor, dar nu și al patrulea
+  assert.equal((await director.post(`/orgs/${orgId}/members`, { name: 'Al Treilea', email: 'x@test.ro' })).status, 201);
+  const over = await director.post(`/orgs/${orgId}/members`, { name: 'Al Patrulea', email: 'y@test.ro' });
   assert.equal(over.status, 409);
 
   const cls = await director.post(`/orgs/${orgId}/classes`, { grade: 2, letter: 'a', homeroom_user_id: inv.body.member.id });

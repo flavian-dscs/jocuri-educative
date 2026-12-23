@@ -74,7 +74,9 @@ export function timeAgo(s) {
   return d === 1 ? 'ieri' : d < 30 ? `acum ${d} zile` : fmtDate(s);
 }
 
-export const ROLE_LABEL = { superadmin: 'Administrator platformă', director: 'Director', profesor: 'Profesor' };
+export const ROLE_LABEL = { superadmin: 'Administrator platformă', director: 'Director', profesor: 'Profesor', secretariat: 'Secretariat', contabilitate: 'Contabilitate', proiect: 'Personal proiect' };
+/** Conturile fără acces la clase, elevi, jocuri și lecții (biroul școlii, pontaj, documente). */
+export const ROLURI_PERSONAL = ['secretariat', 'contabilitate', 'proiect'];
 
 export const LICENSE_LABEL = {
   activa: ['Activă', 'good'],

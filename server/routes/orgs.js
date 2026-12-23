@@ -18,6 +18,7 @@ const { addMember } = require('../members');
 const { str, int, oneOf, email, bool } = require('../validate');
 
 const router = express.Router();
+const ROLURI_MEMBRI = ['director', 'profesor', 'secretariat', 'contabilitate', 'proiect'];
 router.use(requireUser);
 
 function getOrg(id) {
@@ -33,7 +34,7 @@ function classRow(c, user) {
 // ---------- Informații despre școală ----------
 router.get('/:orgId', (req, res) => {
   const org = getOrg(req.params.orgId);
-  requireOrgMember(req.user, org.id);
+  requireOrgMember(req.user, org.id, { personal: true });
   res.json({
     org,
     role: orgRole(req.user, org.id),
@@ -65,14 +66,16 @@ router.put('/:orgId/setari', (req, res) => {
 /** Calendarul școlar pentru școală: ce e azi, modulul, săptămâna și următoarea vacanță. */
 router.get('/:orgId/calendar', (req, res) => {
   const org = getOrg(req.params.orgId);
-  requireOrgMember(req.user, org.id);
+  requireOrgMember(req.user, org.id, { personal: true });
   const C = require('../calendar');
   res.json({ ...C.rezumat(require('./zi').ziRo(), org.vacanta_mobila || null), poateAlege: ['director', 'superadmin'].includes(orgRole(req.user, org.id)) });
 });
 
 router.get('/:orgId/usage', (req, res) => {
   const org = getOrg(req.params.orgId);
-  requireOrgAdmin(req.user, org.id);
+  // directorul vede tot; secretariatul și contabilitatea văd rapoartele, fără nume de elevi
+  const personal = ['secretariat', 'contabilitate'].includes(orgRole(req.user, org.id));
+  if (!personal) requireOrgAdmin(req.user, org.id);
   const days = int(req.query.days ?? 30, 'Zile', { min: 7, max: 365 });
   const topClasses = all(
     `SELECT c.id, c.grade, c.letter, COUNT(gs.id) AS sessions FROM classes c
@@ -93,14 +96,15 @@ router.get('/:orgId/usage', (req, res) => {
      LEFT JOIN classes c ON c.id = s.class_id WHERE s.org_id = ? AND s.active = 1 ORDER BY s.xp DESC LIMIT 10`,
     org.id,
   ).map((s) => ({ ...withProgress(s), class_name: s.grade == null ? null : className(s) }));
-  res.json({ usage: usage(org.id, days), topClasses, topTeachers, topStudents });
+  res.json({ usage: usage(org.id, days), topClasses, topTeachers, topStudents: personal ? [] : topStudents });
 });
 
 // ---------- Profesori ----------
 router.get('/:orgId/members', (req, res) => {
   const org = getOrg(req.params.orgId);
-  requireOrgMember(req.user, org.id);
-  const admin = ['superadmin', 'director'].includes(orgRole(req.user, org.id));
+  requireOrgMember(req.user, org.id, { personal: true });
+  // directorul și secretariatul văd datele de contact; ceilalți doar numele colegilor
+  const admin = ['superadmin', 'director', 'secretariat'].includes(orgRole(req.user, org.id));
   const members = all(
     `SELECT u.id, u.name, u.email, u.phone, u.last_login_at, u.must_change_password, m.role, m.active,
        (SELECT COUNT(*) FROM classes c WHERE c.homeroom_user_id = u.id AND c.org_id = m.org_id AND c.active = 1) AS homeroom_classes,
@@ -119,8 +123,9 @@ router.get('/:orgId/members', (req, res) => {
 
 router.post('/:orgId/members', async (req, res) => {
   const org = getOrg(req.params.orgId);
-  requireOrgAdmin(req.user, org.id);
-  const role = oneOf(req.body?.role || 'profesor', 'Rol', ['director', 'profesor']);
+  const role = oneOf(req.body?.role || 'profesor', 'Rol', ROLURI_MEMBRI);
+  // personalul de proiect (PRIMII) îl poate adăuga și coordonatorul de grant; restul conturilor, doar directorul
+  if (!(role === 'proiect' && require('./primii').poateConduce(req.user, org.id))) requireOrgAdmin(req.user, org.id);
   const { user, tempPassword: pw } = addMember({
     orgId: org.id,
     name: str(req.body?.name, 'Nume', { max: 100 }),
@@ -141,7 +146,7 @@ router.put('/:orgId/members/:userId', (req, res) => {
   const m = one('SELECT * FROM org_members WHERE org_id = ? AND user_id = ?', org.id, userId);
   if (!m) throw new HttpError(404, 'Persoana nu face parte din școală.');
   const body = req.body || {};
-  const role = 'role' in body ? oneOf(body.role, 'Rol', ['director', 'profesor']) : m.role;
+  const role = 'role' in body ? oneOf(body.role, 'Rol', ROLURI_MEMBRI) : m.role;
   const active = 'active' in body ? (bool(body.active) ? 1 : 0) : m.active;
   const losesDirector = m.role === 'director' && m.active && (role !== 'director' || !active);
   if (losesDirector) {
@@ -152,8 +157,8 @@ router.put('/:orgId/members/:userId', (req, res) => {
     if (directors <= 1) throw new HttpError(400, 'Școala trebuie să aibă cel puțin un director activ.');
   }
   run('UPDATE org_members SET role = ?, active = ? WHERE org_id = ? AND user_id = ?', role, active, org.id, userId);
-  if (!active) {
-    // un profesor scos din școală nu mai e diriginte și nu mai predă la clasele ei
+  if (!active || !['director', 'profesor'].includes(role)) {
+    // un profesor scos din școală (sau trecut la secretariat, contabilitate, proiect) nu mai e diriginte și nu mai predă la clasele ei
     run('UPDATE classes SET homeroom_user_id = NULL WHERE org_id = ? AND homeroom_user_id = ?', org.id, userId);
     run('DELETE FROM class_teachers WHERE user_id = ? AND class_id IN (SELECT id FROM classes WHERE org_id = ?)', userId, org.id);
   }
@@ -216,7 +221,7 @@ router.post('/:orgId/classes', (req, res) => {
   const letter = (str(body.letter, 'Litera', { required: false, max: 10 }) || '').toUpperCase();
   const schoolYear = str(body.school_year || currentSchoolYear(), 'An școlar', { max: 9 });
   const homeroom = invatatorGratuit ? req.user.id : body.homeroom_user_id ? Number(body.homeroom_user_id) : null;
-  if (homeroom && !one('SELECT 1 AS x FROM org_members WHERE org_id = ? AND user_id = ? AND active = 1', org.id, homeroom)) {
+  if (homeroom && !one("SELECT 1 AS x FROM org_members WHERE org_id = ? AND user_id = ? AND active = 1 AND role IN ('director','profesor')", org.id, homeroom)) {
     throw new HttpError(400, `${homeroomTitle(grade)}ul ales nu face parte din școală.`);
   }
   if (one('SELECT 1 AS x FROM classes WHERE org_id = ? AND grade = ? AND letter = ? AND school_year = ? AND active = 1', org.id, grade, letter, schoolYear)) {

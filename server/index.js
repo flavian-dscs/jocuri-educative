@@ -97,6 +97,7 @@ function createApp() {
   });
 
   app.get('/api/health', (_req, res) => res.json({ ok: true }));
+  app.use('/api', require('./auth').blocheazaPersonal); // secretariatul, contabilitatea, personalul de proiect: fără jocuri, lecții, întrebări
   // fișierele portalului și ale jocurilor, ca tabla să le poată descărca dinainte (mod fără internet)
   app.get('/api/offline/fisiere', (_req, res) => res.json({ fisiere: fisiereOffline() }));
   // butonul 🚩 de pe întrebări: oricine poate raporta o întrebare greșită (și fără cont)
@@ -145,6 +146,7 @@ function createApp() {
   app.use('/api', require('./routes/remediere')); // învățarea remedială (ÎR): evaluare inițială, grupe, ora remedială, catalog, fișe de progres
   app.use('/api', require('./routes/literatie').router); // literație: proba de citire fluentă
   app.use('/api', require('./routes/primii').router); // PRIMII: echipa de proiect
+  app.use('/api', require('./routes/pontaj').router); // ⏱️ pontajul (profesori, personal de proiect, secretariat, contabilitate)
   app.use('/api', require('./routes/album'));
   app.use('/api', require('./routes/desene').prof);
   app.use('/api', require('./routes/questions'));

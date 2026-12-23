@@ -91,7 +91,7 @@ router.put('/classes/:id', (req, res) => {
   let homeroom = cls.homeroom_user_id;
   if ('homeroom_user_id' in body) {
     homeroom = body.homeroom_user_id ? Number(body.homeroom_user_id) : null;
-    if (homeroom && !one('SELECT 1 AS x FROM org_members WHERE org_id = ? AND user_id = ? AND active = 1', cls.org_id, homeroom)) {
+    if (homeroom && !one("SELECT 1 AS x FROM org_members WHERE org_id = ? AND user_id = ? AND active = 1 AND role IN ('director','profesor')", cls.org_id, homeroom)) {
       throw new HttpError(400, 'Profesorul ales nu face parte din școală.');
     }
   }
@@ -116,7 +116,7 @@ router.post('/classes/:id/teachers', (req, res) => {
   const userId = int(req.body?.user_id, 'Profesor', { min: 1 });
   const subject = str(req.body?.subject, 'Materia', { required: false, max: 60 }) || '';
   const member = one(
-    `SELECT u.name FROM org_members m JOIN users u ON u.id = m.user_id WHERE m.org_id = ? AND m.user_id = ? AND m.active = 1`,
+    `SELECT u.name FROM org_members m JOIN users u ON u.id = m.user_id WHERE m.org_id = ? AND m.user_id = ? AND m.active = 1 AND m.role IN ('director','profesor')`,
     cls.org_id,
     userId,
   );

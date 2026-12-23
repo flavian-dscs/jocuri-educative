@@ -62,7 +62,7 @@ function orgCounts(orgId) {
   return one(
     `SELECT
        (SELECT COUNT(*) FROM students WHERE org_id = ? AND active = 1) AS students,
-       (SELECT COUNT(*) FROM org_members WHERE org_id = ? AND active = 1) AS teachers,
+       (SELECT COUNT(*) FROM org_members WHERE org_id = ? AND active = 1 AND role IN ('director','profesor')) AS teachers,
        (SELECT COUNT(*) FROM classes WHERE org_id = ? AND active = 1) AS classes,
        (SELECT MAX(started_at) FROM game_sessions WHERE org_id = ?) AS last_session_at`,
     orgId,

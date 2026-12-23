@@ -14,7 +14,7 @@ const path = require('node:path');
 const zlib = require('node:zlib');
 const express = require('express');
 const { db, one, all, run, tx, log } = require('./db');
-const { HttpError, requireUser, hashPassword, validatePassword, createSession, orgRole, isOrgAdmin } = require('./auth');
+const { HttpError, requireUser, hashPassword, validatePassword, createSession, orgRole, isOrgAdmin, requireOrgMember } = require('./auth');
 const { str, email: emailValid } = require('./validate');
 const E = require('./email');
 
@@ -270,14 +270,14 @@ function invatatoriLaScoala(siiir, faraOrg = 0) {
   if (!siiir) return 0;
   return one(
     `SELECT COUNT(*) AS n FROM org_members m JOIN organizations o ON o.id = m.org_id
-      WHERE m.active = 1 AND o.siiir = ? AND o.id != ? AND o.gratuit_la IS NOT NULL
+      WHERE m.active = 1 AND m.role IN ('director','profesor') AND o.siiir = ? AND o.id != ? AND o.gratuit_la IS NOT NULL
         AND NOT EXISTS (SELECT 1 FROM licenses l WHERE l.org_id = o.id AND l.plan != 'demo' AND l.status = 'activa')`,
     siiir, faraOrg,
   ).n;
 }
 function locuriInvatatori(orgId) {
   const lic = require('./domain').licenseState(orgId).license;
-  const folosite = one('SELECT COUNT(*) AS n FROM org_members WHERE org_id = ? AND active = 1', orgId).n;
+  const folosite = one("SELECT COUNT(*) AS n FROM org_members WHERE org_id = ? AND active = 1 AND role IN ('director','profesor')", orgId).n;
   let libere = Math.max(0, (lic?.max_teachers ?? 0) - folosite);
   if (inProba(orgId)) {
     const siiir = one('SELECT siiir FROM organizations WHERE id = ?', orgId)?.siiir;
@@ -296,7 +296,7 @@ function scoalaPlina(siiir, { req, nume, email, tel }) {
 /** Locurile pentru elevi cresc cu fiecare învățător (30 de fiecare), cât ține perioada gratuită. */
 function actualizeazaElevi(orgId) {
   if (!inProba(orgId)) return;
-  const n = one('SELECT COUNT(*) AS n FROM org_members WHERE org_id = ? AND active = 1', orgId).n;
+  const n = one("SELECT COUNT(*) AS n FROM org_members WHERE org_id = ? AND active = 1 AND role IN ('director','profesor')", orgId).n;
   run("UPDATE licenses SET max_students = ? WHERE org_id = ? AND plan = 'demo' AND status = 'activa'", Math.min(MAX_INVATATORI, Math.max(2, n)) * ELEVI_PE_INVATATOR, orgId);
 }
 /** Emailul pentru echipă (EMAIL_ECHIPA, altfel adresa de contact). */
@@ -308,7 +308,7 @@ function anuntEchipa(req, subiect, html) {
 function anuntInvatatorNou(req, orgId, userId) {
   const org = one('SELECT name, city, county FROM organizations WHERE id = ?', orgId);
   const u = one('SELECT name, email, phone FROM users WHERE id = ?', userId);
-  const n = one('SELECT COUNT(*) AS n FROM org_members WHERE org_id = ? AND active = 1', orgId).n;
+  const n = one("SELECT COUNT(*) AS n FROM org_members WHERE org_id = ? AND active = 1 AND role IN ('director','profesor')", orgId).n;
   const titlu = n >= MAX_INVATATORI ? `🎉 ${org.name}: toți cei ${MAX_INVATATORI} învățători gratuiți` : n >= DE_SUNAT ? `🔥 ${org.name}: ${n} învățători (de sunat)` : `${org.name}: învățător nou (${n} din ${MAX_INVATATORI})`;
   anuntEchipa(req, titlu, `<p>La <b>${E.esc(org.name)}</b> (${E.esc(org.city || '')}, ${E.esc(org.county || '')}) a intrat cu linkul de invitație:</p><p>${E.esc(u.name)}<br>${E.esc(u.email)} · ${E.esc(u.phone || '')}</p><p>Școala are acum <b>${n} din ${MAX_INVATATORI}</b> învățători în perioada gratuită.${n >= DE_SUNAT ? ' Înseamnă că le place: e momentul să-i sunați și să le faceți o ofertă.' : ''}</p>`);
 }
@@ -317,7 +317,7 @@ const prof = express.Router();
 /** Starea perioadei gratuite (pentru cardul din pagina școlii). */
 prof.get('/orgs/:orgId/gratuit', requireUser, (req, res) => {
   const orgId = Number(req.params.orgId);
-  if (!orgRole(req.user, orgId)) throw new HttpError(403, 'Nu faceți parte din această școală.');
+  requireOrgMember(req.user, orgId);
   const org = one('SELECT id, name, gratuit_la FROM organizations WHERE id = ?', orgId);
   if (!org?.gratuit_la) return res.json({ gratuit: false });
   const st = require('./domain').licenseState(orgId);
@@ -340,7 +340,7 @@ prof.get('/orgs/:orgId/gratuit', requireUser, (req, res) => {
 /** Linkul nou de invitație: îl poate face orice învățător al școlii, cât ține perioada gratuită (cel vechi al lui nu mai merge). */
 prof.post('/orgs/:orgId/invitatie-coleg', requireUser, (req, res) => {
   const orgId = Number(req.params.orgId);
-  if (!orgRole(req.user, orgId)) throw new HttpError(403, 'Nu faceți parte din această școală.');
+  requireOrgMember(req.user, orgId);
   if (!inProba(orgId)) throw new HttpError(403, 'Colegii noi îi adaugă administratorul școlii, din pagina Profesori.');
   if (locuriInvatatori(orgId).libere < 1) throw new HttpError(409, `Școala are deja ${MAX_INVATATORI} învățători în perioada gratuită (numărul maxim). Pentru mai mulți, scrieți-ne la ${CONTACT}.`);
   limita(`inv-scoala|${orgId}`, 20, 864e5, 'Ați creat prea multe linkuri azi. Mai încercați mâine.');
@@ -420,7 +420,7 @@ function scoliGratuite() {
   return all(
     `SELECT o.id, o.name, o.city, o.county, o.siiir, o.cif, o.privata, o.gratuit_la, o.de_verificat, o.phone, o.contactat_la, o.nota_contact,
             l.ends_on, l.max_students, l.max_teachers,
-            (SELECT COUNT(*) FROM org_members m WHERE m.org_id = o.id AND m.active = 1) AS invatatori,
+            (SELECT COUNT(*) FROM org_members m WHERE m.org_id = o.id AND m.active = 1 AND m.role IN ('director','profesor')) AS invatatori,
             (SELECT COUNT(*) FROM students s WHERE s.org_id = o.id AND s.active = 1) AS elevi
        FROM organizations o
        LEFT JOIN licenses l ON l.id = (SELECT id FROM licenses WHERE org_id = o.id ORDER BY ends_on DESC LIMIT 1)

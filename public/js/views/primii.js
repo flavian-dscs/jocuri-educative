@@ -8,6 +8,20 @@ const fapt = (val, et) => h('div', {}, h('b', {}, val), h('span', {}, et));
 
 const TABURI = [['despre', '📘 Despre finanțare'], ['activitati', '📋 Activități și evidență'], ['echipa', '👥 Echipa de proiect'], ['documente', '📁 Documentele proiectului']];
 
+/** Documentele proiectului, ca pagină separată (pentru secretariat, contabilitate și personalul de proiect). */
+export async function documentePagina({ params }) {
+  const corp = h('div', { class: 'stack' });
+  const deseneaza = async () => {
+    try {
+      corp.replaceChildren(await documente(params.orgId, deseneaza));
+    } catch (ex) {
+      corp.replaceChildren(h('div', { class: 'form-error' }, ex.message));
+    }
+  };
+  await deseneaza();
+  return h('div', {}, pageHead('📁 Documentele proiectului', { sub: 'Cererea de finanțare, graficul, bugetul, procesele-verbale, listele de prezență și rapoartele: PDF, Word sau Excel.' }), corp);
+}
+
 export async function primiiPagina({ params }) {
   const b = `/scoala/${params.orgId}`;
   const q = new URLSearchParams(location.search);

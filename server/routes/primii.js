@@ -3,7 +3,7 @@
 // Directorul (sau coordonatorul de grant) alcătuiește echipa; membrii echipei văd datele PRIMII ale tuturor claselor.
 const express = require('express');
 const { one, all, run, tx, log } = require('../db');
-const { HttpError, requireUser, isOrgAdmin, requireOrgMember, classRights } = require('../auth');
+const { HttpError, requireUser, isOrgAdmin, requireOrgMember, classRights, ePersonal } = require('../auth');
 const { className } = require('../domain');
 const { str, int, date } = require('../validate');
 
@@ -29,7 +29,7 @@ const inEchipa = (user, orgId) => isOrgAdmin(user, orgId) || roluriUser(orgId, u
 
 router.get('/orgs/:orgId/primii/echipa', (req, res) => {
   const orgId = Number(req.params.orgId);
-  requireOrgMember(req.user, orgId);
+  requireOrgMember(req.user, orgId, { personal: true });
   const membri = all(
     `SELECT u.id, u.name, u.email, m.role FROM org_members m JOIN users u ON u.id = m.user_id
      WHERE m.org_id = ? AND m.active = 1 ORDER BY u.name`, orgId);
@@ -93,9 +93,10 @@ const TIPURI = {
 const MAX_SCOALA = 300 * 1024 * 1024;
 const docOut = (d) => ({ id: d.id, categorie: d.categorie, titlu: d.titlu, nume: d.nume, marime: d.marime, created_at: d.created_at, de_la: d.de_la || null });
 
+// documentele le văd echipa PRIMII și personalul școlii (secretariat, contabilitate, personalul de proiect)
 function cereEchipa(req, orgId) {
-  requireOrgMember(req.user, orgId);
-  if (!inEchipa(req.user, orgId)) throw new HttpError(403, 'Documentele proiectului le văd doar membrii echipei PRIMII.');
+  requireOrgMember(req.user, orgId, { personal: true });
+  if (!inEchipa(req.user, orgId) && !ePersonal(req.user, orgId)) throw new HttpError(403, 'Documentele proiectului le văd doar membrii echipei PRIMII.');
 }
 
 router.get('/orgs/:orgId/primii/documente', (req, res) => {

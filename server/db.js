@@ -60,7 +60,8 @@ CREATE TABLE IF NOT EXISTS licenses (
 CREATE TABLE IF NOT EXISTS org_members (
   org_id     INTEGER NOT NULL REFERENCES organizations(id) ON DELETE CASCADE,
   user_id    INTEGER NOT NULL REFERENCES users(id) ON DELETE CASCADE,
-  role       TEXT NOT NULL CHECK (role IN ('director','profesor')),
+  -- secretariat, contabilitate, proiect: personalul fără acces la clase, elevi, jocuri și lecții (nu intră în licență)
+  role       TEXT NOT NULL CHECK (role IN ('director','profesor','secretariat','contabilitate','proiect')),
   active     INTEGER NOT NULL DEFAULT 1,
   created_at TEXT NOT NULL DEFAULT (datetime('now')),
   PRIMARY KEY (org_id, user_id)
@@ -874,6 +875,25 @@ function open(file = DB_FILE) {
   // pot lipsi. Fără el, fiecare scriere așteaptă discul (fsync), iar serverul stă pe loc la fiecare răspuns salvat.
   db.exec('PRAGMA journal_mode = WAL; PRAGMA foreign_keys = ON; PRAGMA busy_timeout = 5000; PRAGMA synchronous = NORMAL;');
   db.exec(SCHEMA);
+  // rolurile noi (secretariat, contabilitate, personal de proiect): tabela veche avea CHECK doar pentru director/profesor
+  if (!(db.prepare("SELECT sql FROM sqlite_master WHERE name = 'org_members'").get()?.sql || '').includes('secretariat')) {
+    db.exec('PRAGMA foreign_keys = OFF');
+    db.exec(`BEGIN;
+CREATE TABLE org_members_nou (
+  org_id     INTEGER NOT NULL REFERENCES organizations(id) ON DELETE CASCADE,
+  user_id    INTEGER NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+  role       TEXT NOT NULL CHECK (role IN ('director','profesor','secretariat','contabilitate','proiect')),
+  active     INTEGER NOT NULL DEFAULT 1,
+  created_at TEXT NOT NULL DEFAULT (datetime('now')),
+  PRIMARY KEY (org_id, user_id)
+);
+INSERT INTO org_members_nou (org_id, user_id, role, active, created_at) SELECT org_id, user_id, role, active, created_at FROM org_members;
+DROP TABLE org_members;
+ALTER TABLE org_members_nou RENAME TO org_members;
+CREATE INDEX IF NOT EXISTS idx_members_user ON org_members(user_id);
+COMMIT;`);
+    db.exec('PRAGMA foreign_keys = ON');
+  }
   // meseriile jucate înainte de niveluri: stelele de atunci devin stelele nivelului 1
   db.exec('INSERT OR IGNORE INTO meserii_nivele (student_id, meserie, nivel, stele) SELECT student_id, meserie, 1, stele FROM meserii WHERE stele > 0 AND student_id IN (SELECT id FROM students)');
   // bazele create înainte de coloana „lesson” (lecția din programă) o primesc acum
