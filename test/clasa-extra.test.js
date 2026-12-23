@@ -113,6 +113,25 @@ test('steluțe, plan, fișă și comunitate', async () => {
     r = await api('GET', `/classes/${cls}/sedinta?zile=30`);
     assert.equal(r.body.fise.length, elevi.length);
 
+    // observațiile se păstrează pe server: scrise de pe un calculator, se văd de pe altul și pe fișele clasei
+    assert.equal((await api('PUT', `/students/${elevi[0]}/sedinta-nota`, { text: 'x'.repeat(3001) })).status, 400);
+    r = await api('PUT', `/students/${elevi[0]}/sedinta-nota`, { text: 'Citește mult mai sigur.' });
+    assert.equal(r.body.nota.text, 'Citește mult mai sigur.');
+    r = await api('PUT', `/classes/${cls}/sedinta-nota`, { text: 'Vă mulțumim pentru sprijin!' });
+    assert.ok(r.body.nota.cine);
+    const altCalculator = client();
+    await altCalculator('POST', '/auth/login', { email: 'invatatoare@scoala-demo.ro', password: 'demo1234' });
+    r = await altCalculator('GET', `/students/${elevi[0]}/sedinta?zile=90`);
+    assert.deepEqual([r.body.nota.text, r.body.fise[0].obs], ['Citește mult mai sigur.', 'Citește mult mai sigur.']);
+    r = await altCalculator('GET', `/classes/${cls}/sedinta?zile=30`);
+    assert.equal(r.body.nota.text, 'Vă mulțumim pentru sprijin!');
+    assert.equal(r.body.fise.find((f) => f.elev.id === elevi[0]).obs, 'Citește mult mai sigur.');
+    // un text gol o șterge
+    r = await api('PUT', `/students/${elevi[0]}/sedinta-nota`, { text: '  ' });
+    assert.equal(r.body.nota, null);
+    // altă școală nu are acces
+    if (altaClasa) assert.equal((await api('PUT', `/classes/${altaClasa.id}/sedinta-nota`, { text: 'x' })).status, 403);
+
     // ---------- comunitate ----------
     r = await api('POST', `/orgs/${org}/questions`, { grade: 2, subject: 'matematica', kind: 'alegere', prompt: 'Cât face 6 + 7?', answer: '13', wrong: ['12', '14'] });
     assert.equal(r.status, 201);

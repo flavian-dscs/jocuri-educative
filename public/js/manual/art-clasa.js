@@ -560,6 +560,20 @@ export default [
     ],
   },
   {
+    id: 'clasa-mascota-schimb',
+    titlu: 'Cum schimb mascota clasei sau numele ei?',
+    roluri: ['profesor', 'director'],
+    pagini: ['/clasa/:id/mascota'],
+    cuvinte: 'mascota schimba alt animal redenumeste nume nou',
+    pasi: [
+      'În meniul „Clasa mea”, apăsați **„🐣 Mascota clasei”**.',
+      'Sus, apăsați **„✏️ Schimbă mascota”**.',
+      'Alegeți alt animăluț sau scrieți alt nume.',
+      'Apăsați **„Salvează”**.',
+    ],
+    note: ['Progresul rămâne același: se schimbă doar animăluțul sau numele, nu și răspunsurile corecte strânse.'],
+  },
+  {
     id: 'clasa-mascota-creste',
     titlu: 'Cum crește mascota clasei?',
     roluri: ['profesor', 'director'],

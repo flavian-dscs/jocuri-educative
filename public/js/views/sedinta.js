@@ -84,26 +84,48 @@ function fisaHtml(f, antet, L, { obs, comun, linii }) {
   </section>`;
 }
 
-async function pagina({ url, titlu, crumbs, unSingurElev, cheieObs }) {
+async function pagina({ url, urlNota, titlu, crumbs, unSingurElev, cheieObs }) {
   const L = await catalogLectii().catch(() => null);
   let zile = Number(localStorage.getItem('sedinta:zile') || 90);
   let d = await api.get(`${url}?zile=${zile}`);
   const frame = h('iframe', { class: 'sedinta-frame', title: 'Fișa de tipărit' });
   const obs = h('textarea', { rows: 5, placeholder: unSingurElev ? 'Ce vrei să le spui părinților despre copil (se tipărește pe fișă).' : 'Un mesaj pentru toți părinții (apare pe fiecare fișă).' });
-  obs.value = localStorage.getItem(cheieObs) || '';
+  // observațiile stau pe server (se văd de pe orice calculator); cele scrise înainte doar în browser se urcă o dată
+  const stare = h('span', { class: 'muted small sedinta-salvat' });
+  const arataStare = (n) => (stare.textContent = n ? `✓ Salvat${n.cine ? `, de ${n.cine}` : ''}, ${new Date(`${n.updated_at.replace(' ', 'T')}Z`).toLocaleString('ro-RO', { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' })}` : '');
+  const salveaza = async () => {
+    try {
+      const r = await api.put(urlNota, { text: obs.value });
+      arataStare(r.nota);
+      if (!r.nota) stare.textContent = '✓ Salvat';
+      localStorage.removeItem(cheieObs);
+    } catch (ex) {
+      stare.textContent = `⚠️ Nu s-a salvat: ${ex.message}`;
+    }
+  };
+  const vechi = localStorage.getItem(cheieObs);
+  obs.value = d.nota?.text || vechi || '';
+  arataStare(d.nota);
+  if (!d.nota && vechi?.trim()) salveaza();
+  else if (vechi != null) localStorage.removeItem(cheieObs);
   const linii = h('input', { type: 'checkbox', checked: localStorage.getItem('sedinta:linii') === '1' });
   const per = h('select', {}, PERIOADE.map(([z, t]) => h('option', { value: z, selected: z === zile }, t)));
 
   const randeaza = () => {
-    const html = d.fise.map((f) => fisaHtml(f, d.antet, L, { obs: unSingurElev ? obs.value : '', comun: unSingurElev ? '' : obs.value, linii: linii.checked })).join('');
+    // fișele clasei au și observațiile scrise la fiecare copil
+    const html = d.fise.map((f) => fisaHtml(f, d.antet, L, { obs: unSingurElev ? obs.value : f.obs, comun: unSingurElev ? '' : obs.value, linii: linii.checked })).join('');
     frame.srcdoc = `<!DOCTYPE html><html lang="ro"><head><meta charset="utf-8"><title>${esc(titlu)}</title><style>${CSS}</style></head><body>${html || '<p class="gol">Clasa nu are încă elevi.</p>'}</body></html>`;
   };
   let t;
+  let tSalvare;
   obs.addEventListener('input', () => {
-    localStorage.setItem(cheieObs, obs.value);
     clearTimeout(t);
     t = setTimeout(randeaza, 400);
+    stare.textContent = 'Se salvează…';
+    clearTimeout(tSalvare);
+    tSalvare = setTimeout(salveaza, 1200);
   });
+  obs.addEventListener('blur', () => tSalvare && (clearTimeout(tSalvare), (tSalvare = null), salveaza()));
   linii.addEventListener('change', () => (localStorage.setItem('sedinta:linii', linii.checked ? '1' : '0'), randeaza()));
   per.addEventListener('change', async () => {
     zile = Number(per.value);
@@ -127,8 +149,9 @@ async function pagina({ url, titlu, crumbs, unSingurElev, cheieObs }) {
       h('div', { class: 'card sedinta-setari' },
         h('label', {}, 'Perioada', per),
         h('label', {}, unSingurElev ? 'Observațiile tale' : 'Mesaj pentru toți părinții', obs),
+        stare,
         h('label', { class: 'acord' }, linii, h('span', {}, 'Lasă rânduri libere pentru notițe de mână')),
-        !unSingurElev ? h('p', { class: 'muted small' }, `${d.fise.length} fișe, câte una pe pagină. Pentru observații despre un singur copil, deschide fișa lui din profilul copilului.`) : null),
+        !unSingurElev ? h('p', { class: 'muted small' }, `${d.fise.length} fișe, câte una pe pagină. Observațiile despre un singur copil se scriu pe fișa lui (din profilul copilului) și apar și aici.`) : null),
       frame));
 }
 
@@ -137,6 +160,7 @@ export async function sedintaElev({ params }) {
   const nume = `${s.student.first_name} ${s.student.last_name}`;
   return pagina({
     url: `/students/${params.id}/sedinta`,
+    urlNota: `/students/${params.id}/sedinta-nota`,
     titlu: `Fișa pentru ședință: ${nume}`,
     crumbs: [...(s.class ? [{ label: s.class.name, href: `/clasa/${s.class.id}` }] : []), { label: nume, href: `/elev/${params.id}` }, { label: 'Fișa pentru ședință' }],
     unSingurElev: true,
@@ -148,6 +172,7 @@ export async function sedintaClasa({ params }) {
   const d = await api.get(`/classes/${params.id}`);
   return pagina({
     url: `/classes/${params.id}/sedinta`,
+    urlNota: `/classes/${params.id}/sedinta-nota`,
     titlu: `Fișele clasei pentru ședință`,
     crumbs: [{ label: d.class.name, href: `/clasa/${params.id}` }, { label: 'Fișele pentru ședință' }],
     unSingurElev: false,

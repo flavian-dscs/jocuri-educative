@@ -140,19 +140,39 @@ router.post('/classes/:id/lectii-predate', async (req, res) => {
 const ZILE = [30, 90, 180, 365];
 const zileDin = (v) => (ZILE.includes(Number(v)) ? Number(v) : 90);
 
-router.get('/students/:id/sedinta', (req, res) => {
+function elevCuAcces(req) {
   const s = one('SELECT * FROM students WHERE id = ?', Number(req.params.id));
   if (!s) throw new HttpError(404, 'Elevul nu există.');
   const cls = s.class_id ? getClassOr404(s.class_id) : null;
   if (cls) requireClassAccess(req.user, cls);
   else requireOrgAdmin(req.user, s.org_id);
-  res.json({ antet: cls ? sedinta.antet(cls) : {}, fise: [sedinta.fisa(s, cls, zileDin(req.query.zile))] });
+  return { s, cls };
+}
+const textNota = (req) => str(req.body?.text ?? '', 'Observațiile', { max: 3000, required: false }) || '';
+
+router.get('/students/:id/sedinta', (req, res) => {
+  const { s, cls } = elevCuAcces(req);
+  const nota = sedinta.nota('elev', s.id);
+  res.json({ antet: cls ? sedinta.antet(cls) : {}, nota, fise: [{ ...sedinta.fisa(s, cls, zileDin(req.query.zile)), obs: nota?.text || '' }] });
 });
 
 router.get('/classes/:id/sedinta', (req, res) => {
   const cls = clasa(req);
   const elevi = all('SELECT * FROM students WHERE class_id = ? AND active = 1 ORDER BY last_name, first_name', cls.id);
-  res.json({ antet: sedinta.antet(cls), fise: elevi.map((s) => sedinta.fisa(s, cls, zileDin(req.query.zile))) });
+  const obs = sedinta.noteClasa(cls.id);
+  res.json({ antet: sedinta.antet(cls), nota: sedinta.nota('clasa', cls.id), fise: elevi.map((s) => ({ ...sedinta.fisa(s, cls, zileDin(req.query.zile)), obs: obs.get(s.id) || '' })) });
+});
+
+// observațiile pentru ședință: pe server, ca să se vadă de pe orice calculator
+router.put('/students/:id/sedinta-nota', (req, res) => {
+  const { s } = elevCuAcces(req);
+  sedinta.salveazaNota('elev', s.id, textNota(req), req.user.id);
+  res.json({ nota: sedinta.nota('elev', s.id) });
+});
+router.put('/classes/:id/sedinta-nota', (req, res) => {
+  const cls = clasa(req);
+  sedinta.salveazaNota('clasa', cls.id, textNota(req), req.user.id);
+  res.json({ nota: sedinta.nota('clasa', cls.id) });
 });
 
 module.exports = router;

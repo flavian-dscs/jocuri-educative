@@ -13,7 +13,8 @@ const S = require('../stickers');
 const QRCode = require('qrcode');
 const recap = require('../recap');
 
-const LECTIE = /^[1-4]-[a-z]+-[a-z0-9-]{1,60}$/;
+// lecțiile din catalog: „2-matematica-…” la clasele I–IV, „cp-…” la clasa pregătitoare
+const LECTIE = /^(?:[0-4]-[a-z]+-[a-z0-9-]{1,60}|cp-[a-z0-9-]{1,60})$/;
 const MATERII = Object.keys(SUBJECTS);
 const MAX_INCERCARI = 20;
 // fără litere care se confundă (0/O, 1/I/L)
@@ -150,7 +151,7 @@ prof.post('/classes/:id/homework', (req, res) => {
   const subjects = [...new Set(Array.isArray(b.subjects) ? b.subjects.map(String) : [])];
   if (subjects.some((s) => !MATERII.includes(s))) throw new HttpError(400, 'Materiile alese nu sunt valide.');
   if (!lessons.length && !subjects.length && b.kind !== 'test') throw new HttpError(400, 'Alege cel puțin o lecție sau o materie.');
-  const grade = cls.grade >= 1 && cls.grade <= 4 ? cls.grade : int(b.grade, 'Clasa', { min: 1, max: 4 });
+  const grade = cls.grade >= 0 && cls.grade <= 4 ? cls.grade : int(b.grade, 'Clasa', { min: 1, max: 4 }); // 0 = clasa pregătitoare
   const kind = oneOf(b.kind || 'tema', 'Tipul', ['tema', 'bilet', 'fisa', 'test']);
   const bilet = kind === 'bilet';
   const fisa = kind === 'fisa';

@@ -1,6 +1,6 @@
-// Mascota clasei: cardul de pe pagina clasei, ecranul mare pentru tablă și mesajul de după joc.
+// Mascota clasei: ecranul mare pentru tablă (cu alegerea și schimbarea mascotei) și mesajul de după joc.
 import { api } from '../api.js';
-import { h, card, modal, toast, pageHead } from '../ui.js';
+import { h, modal, toast, pageHead } from '../ui.js';
 import { sunet, confetti } from '../sunete.js';
 
 const MESAJ = {
@@ -66,27 +66,6 @@ function alegeModal(c, m, gata) {
   });
 }
 
-/** Cardul de pe pagina clasei. */
-export function mascotaCard(c) {
-  const corp = h('div', { class: 'mascota-card' }, h('p', { class: 'muted' }, 'Se încarcă…'));
-  const arata = (m) => {
-    if (!m.aleasa) {
-      return corp.replaceChildren(h('div', { class: 'mascota-goala' },
-        h('div', { class: 'mascota-desen' , style: { fontSize: '72px' } }, h('span', { class: 'mascota-corp' }, '🥚')),
-        h('div', {}, h('b', {}, 'Clasa nu are încă o mascotă.'), h('p', { class: 'muted' }, 'Un animăluț al clasei, care crește din răspunsurile corecte ale tuturor. Copiii joacă împreună, ca o echipă, ca să-l crească.'),
-          h('button', { class: 'btn btn-accent', onclick: () => alegeModal(c, m, arata) }, '🥚 Alegeți mascota'))));
-    }
-    corp.replaceChildren(
-      h('div', { class: 'mascota-rand' }, desenMascota(m, 96), detalii(m)),
-      h('div', { class: 'actions' },
-        h('button', { class: 'btn btn-accent', onclick: () => go(`/clasa/${c.id}/mascota`) }, '📺 Arată pe tablă'),
-        h('button', { class: 'btn btn-sm', onclick: () => alegeModal(c, m, arata) }, '✏️ Schimbă')),
-    );
-  };
-  api.get(`/classes/${c.id}/mascota`).then(arata).catch((e) => corp.replaceChildren(h('p', { class: 'form-error' }, e.message)));
-  return card('🐣 Mascota clasei', corp);
-}
-
 /** Ecranul mare, pentru tabla interactivă. */
 export async function mascotaPagina({ params }) {
   const d = await api.get(`/classes/${params.id}`);
@@ -107,7 +86,11 @@ export async function mascotaPagina({ params }) {
   }
   const etape = h('div', { class: 'mascota-etape' }, m.etape.map((e, i) => h('div', { class: `mascota-etapa ${i < m.etapa ? 'trecuta' : i === m.etapa ? 'acum' : ''}` }, h('span', {}, i <= m.etapa ? e : '❔'), h('small', {}, ['Ou', 'Pui', 'Crește', 'Campion', 'Legendar'][i]))));
   return h('div', { class: 'mascota-pagina' },
-    pageHead(`${m.icon} ${m.nume}, mascota clasei`, { crumbs: [{ label: c.name, href: `/clasa/${c.id}` }, { label: 'Mascota' }], actions: [h('button', { class: 'btn', onclick: () => document.querySelector('.mascota-pagina')?.requestFullscreen?.().catch(() => {}) }, '⛶ Ecran întreg')] }),
+    pageHead(`${m.icon} ${m.nume}, mascota clasei`, { crumbs: [{ label: c.name, href: `/clasa/${c.id}` }, { label: 'Mascota' }], actions: [
+      // altă mascotă (sau alt nume), cu același progres
+      h('button', { class: 'btn', onclick: () => alegeModal(c, m, () => go(`/clasa/${c.id}/mascota`)) }, '✏️ Schimbă mascota'),
+      h('button', { class: 'btn', onclick: () => document.querySelector('.mascota-pagina')?.requestFullscreen?.().catch(() => {}) }, '⛶ Ecran întreg'),
+    ] }),
     h('div', { class: 'mascota-scena' },
       h('div', { class: 'mascota-mare' }, desenMascota(m, 220)),
       h('div', { class: 'mascota-mare-text' }, detalii(m), etape),

@@ -137,6 +137,10 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
 - **📘 Manualul aplicației** în platformă: articole pas cu pas pentru toate paginile, cu căutare (și fără diacritice).
 - **„❔ Cum fac?”** sus, pe fiecare pagină: articolele paginii pe care sunteți.
 - **Kooli** răspunde din manual și pune linkurile spre articole.
+- **🐣 Mascota clasei**: „✏️ Schimbă mascota” (alt animăluț sau alt nume, cu același progres).
+- **Teme pentru acasă la clasa pregătitoare**: se aleg lecțiile CP (și la biletul de ieșire și la fișele de lucru).
+- **Fișele pentru ședință**: mesajul și observațiile se salvează în cont și se văd de pe orice calculator; observațiile
+  unui copil apar și pe fișele tipărite pentru toată clasa.
 - **🧾 ALOP și CFP**: cheltuielile, de la propunere la plată, cu viza CFP, aprobarea directorului, registrul vizelor și
   execuția pe articole bugetare. În școala demo: 8 dosare inventate, în toate stările.
 

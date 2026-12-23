@@ -19,6 +19,9 @@ export const NOUTATI = [
     puncte: [
       '📘 Manualul aplicației: toate paginile explicate pas cu pas, cu căutare. Butonul **„❔ Cum fac?”** de sus deschide articolele paginii pe care sunteți.',
       'Kooli răspunde din manual și vă dă linkul spre articolul potrivit.',
+      '🐣 **„✏️ Schimbă mascota”**: alt animăluț sau alt nume, cu același progres.',
+      'Teme, bilete de ieșire și fișe de lucru și la **clasa pregătitoare**, din lecțiile CP.',
+      '🗂️ **Fișele pentru ședință**: observațiile se salvează în cont și se văd de pe orice calculator.',
       '🧾 **ALOP și CFP**: cheltuielile, de la propunere la plată, cu viza CFP, aprobarea directorului, registrul vizelor și execuția pe articole bugetare.',
     ],
   },

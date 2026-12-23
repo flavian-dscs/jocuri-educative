@@ -77,7 +77,7 @@ export default [
     note: [
       'Elevii își aleg numele și rezolvă tema fără cont și fără parolă, pe orice telefon sau calculator.',
       'Termenul nu poate fi în trecut. O clasă poate avea cel mult 30 de teme deschise în același timp.',
-      'Alegerea lecțiilor este disponibilă pentru clasele I–IV.',
+      'Lecțiile se pot alege la toate clasele, de la pregătitoare la a IV-a.',
       'Butonul nu poate fi folosit dacă licența școlii nu este activă.',
     ],
   },
@@ -700,7 +700,8 @@ export default [
     note: [
       'Fiecare copil are o pagină A4: pe scurt, rezultatele la fiecare materie, ce știe bine, ce mai exersează, steluțele, ce puteți face acasă și locul pentru semnături.',
       'Cifrele arată cum lucrează copilul, nu sunt note.',
-      'Mesajul și observațiile se păstrează doar în browserul de pe calculatorul pe care le-ați scris.',
+      'Mesajul și observațiile se salvează singure în cont, cât scrieți („✓ Salvat”). Le regăsiți de pe orice calculator, tabletă sau telefon.',
+      'Observațiile scrise pe fișa unui copil apar și pe fișele tipărite pentru toată clasa.',
     ],
   },
 
