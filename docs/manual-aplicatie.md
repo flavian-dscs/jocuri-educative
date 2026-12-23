@@ -50,6 +50,16 @@ aplicația.”
   - butonul **„Arată-mi”**, care deschide pagina și luminează pasul următor.
   Asistă pas cu pas: „Am apăsat” → următorul pas.
 - Fără cheie de AI, merge căutarea clasică în manual (cum fac deja răspunsurile clasice ale lui Kooli).
+- Din v129, **Kooli știe tot conținutul platformei**, numărat din datele reale (`server/catalog-asistent.js`, nu scris de
+  mână): lecțiile din programă pe clase, discipline și unități (cu variantele De bază / Aprofundată / Completă), lecțiile
+  animate, banca de întrebări pe clase, materii și niveluri, jocurile de la clasă și de acasă (cu Cufărul), poveștile de
+  noapte bună, cărțile, benzile Kooli Fulger, muzeul, meseriile, șahul, textele de literație, „Știai că?” și celelalte.
+  Rezumatul cu cifre stă în promptul de sistem (se refolosește din cache); titlurile și listele le cere modelul prin
+  unelte (`cauta_lectii`, `statistici_intrebari`, `lista_jocuri`, `lista_continut`), cel mult 4 cereri pe răspuns.
+  Tot manualul îi e trimis întreg, pe capitole, cu rolurile fiecărui articol („Pentru: director…”), plus regulile
+  secțiunilor mari scoase din cod (domeniile și pragurile ÎR, reperele de citire fluentă, rolurile, tag-urile și
+  categoriile PRIMII, textul filei „Despre finanțare”). Fără AI, „Câte … sunt?” primește tot cifra exactă.
+  Articolul: „Ce știe Kooli, asistentul, și cum îl întreb?” (`scoala-kooli`).
 
 ## Structura (cuprinsul)
 
@@ -194,6 +204,11 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
 - **🎭 Emoții la fiecare replică în lecțiile animate.** Profesorul lecției are o emoție animată la fiecare replică (înainte,
   78% din replici, explicațiile de la tablă, rămâneau cu poza nemișcată): curios sau bucuros când explică, gânditor la
   „Atenție” / „Ține minte”, bravo la „Așa este!”, curios la întrebări. Regula: `public/js/emotii-replici.mjs`.
+- **📚 Kooli știe tot conținutul platformei**, cu cifrele exacte numărate din datele ei: câte lecții sunt pe fiecare clasă
+  și disciplină (de exemplu 46 de lecții de matematică la clasa a IV-a, toate cu Aprofundată și Completă), titlurile lor,
+  câte întrebări are banca, jocurile de la clasă și de acasă, poveștile, cărțile, muzeul, meseriile și celelalte; știe pe
+  larg ÎR, literația, PRIMII (și „Despre finanțare”) și biroul școlii. Fără AI, răspunde exact la „Câte … sunt?”.
+  Articol nou: „Ce știe Kooli, asistentul, și cum îl întreb?”. `server/catalog-asistent.js`, `test/catalog-asistent.test.js`.
 
 ### v128 (publicată pe 23 decembrie 2026)
 - **👷 De-a meseriile: 25 de meserii și 50 de niveluri (acasă)**. Meserii noi: 🦷 dentist, 📚 bibliotecar, 🌲 pădurar,

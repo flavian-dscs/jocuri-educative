@@ -12,8 +12,18 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
   vocile acelor replici se înregistrează din nou (~900 de replici în ~500 de lecții; azi mai sunt ~22.000 de credite
   până la limită, deci în mare parte după 18 ian. sau cu credite în plus). Aștept de la Flavian cum se rostesc
   literele (vezi mai jos).
-- [ ] **Kooli știe tot despre platformă**: lecții (câte, pe clase și materii), jocuri, întrebări, povești, meserii și
-  fiecare secțiune în detaliu, mai ales Remedierea (ÎR + Literație), PRIMII și Contabilitatea.
+- [x] **Kooli știe tot despre platformă** (v129): lecții (câte, pe clase și materii), jocuri, întrebări, povești, meserii și
+  fiecare secțiune în detaliu, mai ales Remedierea (ÎR + Literație), PRIMII și Contabilitatea. Decizii:
+  - cifrele nu se scriu de mână: `server/catalog-asistent.js` le numără din datele reale la prima întrebare (programa din
+    `curriculum/`, lecțiile animate, băncile din `public/intrebari/`, `server/games.js`, ecranul de acasă din `familie.js`,
+    Cufărul, poveștile, cărțile, benzile, muzeul, meseriile, șahul…) și le ține în memorie; cresc singure cu conținutul;
+  - în promptul de sistem stă un rezumat scurt cu cifrele (~7.000 de tokeni, stabil, deci din cache), iar titlurile și
+    listele le cere modelul prin 4 unelte (doar conținut, nimic despre utilizatori sau copii), cel mult 4 cereri pe
+    răspuns; costul cu Haiku rămâne sub 1 cent pe răspuns;
+  - manualul îi era trimis deja întreg; acum e pe capitole și cu rolurile fiecărui articol, iar regulile secțiunilor mari
+    (domeniile și pragurile ÎR, reperele de citire fluentă, rolurile / tag-urile / categoriile PRIMII, fila „Despre
+    finanțare”) se scot din cod, ca să nu rămână în urmă;
+  - fără AI, „Câte … sunt?” primește cifra exactă; articol nou în manual: „Ce știe Kooli, asistentul, și cum îl întreb?”.
 - [ ] **Orașul Isteț devine „Orașul sKOOLplay”**, iar fiecare personaj din platformă (Kooli, Bipo, Cifo, Poni și
   ceilalți) primește **casa lui** în oraș. Vechiul punct „Orășelul sKOOLplay” se închide (îl acoperă orașul).
 

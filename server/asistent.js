@@ -1,7 +1,9 @@
 'use strict';
 // 💬 Kooli, asistentul sKOOLplay: răspunde adulților (învățători, directori, părinți, vizitatori) la întrebări
 // despre aplicație. Copiii nu au chat.
-//  - Cu cheia ANTHROPIC_API_KEY pe server: răspunsul îl scrie Claude, doar din ce știe Kooli (server/date/asistent.md).
+//  - Cu cheia ANTHROPIC_API_KEY pe server: răspunsul îl scrie Claude, doar din ce știe Kooli (server/date/asistent.md,
+//    tot manualul aplicației și catalogul conținutului, numărat din datele reale: server/catalog-asistent.js).
+//    Pentru liste și titluri (lecțiile unei clase, jocurile, poveștile…), Claude cere detaliile cu unelte (tool use).
 //  - Fără cheie, la limita zilnică sau la o eroare: Kooli caută în aceleași secțiuni răspunsul gata făcut
 //    cel mai potrivit („chatbotul clasic”), ca să răspundă mereu ceva util.
 //  - Întrebările se păstrează 180 de zile, ca echipa să vadă ce îi frământă pe oameni (Platformă → Întrebări din chat).
@@ -11,6 +13,7 @@ const express = require('express');
 const { db, one, all, run } = require('./db');
 const { HttpError, requireUser } = require('./auth');
 const manual = require('./manual');
+const catalog = require('./catalog-asistent');
 
 // Haiku: ales de Flavian (23 dec.), ieftin (~0,5 cenți pe răspuns); ASISTENT_MODEL=claude-opus-5-6 pe Render îl schimbă
 const MODEL = process.env.ASISTENT_MODEL || 'claude-haiku-5-5';
@@ -59,6 +62,9 @@ function raspunsClasic(intrebare, { manual: cuManual = true } = {}) {
   if (!q.length || /^(salut|buna|bună|hei|hello|neata)\b/i.test(fara(intrebare).trim())) {
     return { text: 'Bună! Sunt Kooli. Vă pot răspunde la întrebări despre sKOOLplay: cum folosiți lecțiile și jocurile la clasă, perioada gratuită pentru școli, contul de acasă și Premium. Ce doriți să aflați?', titlu: null };
   }
+  // „Câte lecții / jocuri / întrebări … sunt?”: cifra exactă, din catalog
+  const numar = catalog.raspunsNumar(intrebare, catalog.dacaGata());
+  if (numar) return { text: numar, titlu: null };
   let best = null;
   for (const s of cunostinte().sectiuni) {
     let scor = 0;
@@ -89,7 +95,8 @@ const SISTEM = `Ești Kooli, mascota și asistentul platformei educaționale sKO
 Cum răspunzi:
 - În limba română, cu diacritice, cald și pe scurt: de obicei 2–5 propoziții, sau pași numerotați când cineva întreabă „cum fac”. Te adresezi cu „dumneavoastră”.
 - Text simplu: fără titluri, fără tabele, fără asteriscuri sau alte semne de formatare. Pentru liste folosești „1.”, „2.” sau „•” la început de rând.
-- Folosești doar informațiile despre sKOOLplay de mai jos. Dacă nu știi sigur ceva (un preț, o dată, o funcție care nu e descrisă aici), spui sincer că nu știi și îi trimiți la echipă: ${CONTACT}. Nu inventezi funcții, prețuri, termene sau promisiuni.
+- Când cineva întreabă câte lecții, jocuri, întrebări, povești sau altele sunt, dai cifra exactă din „Ce conține platforma”. Pentru titluri și liste (de exemplu lecțiile de matematică de la clasa a IV-a, jocurile de acasă, sălile muzeului) folosești uneltele; nu ghicești și nu numeri din memorie.
+- Folosești doar informațiile despre sKOOLplay de mai jos și ce îți dau uneltele. Dacă nu știi sigur ceva (un preț, o dată, o funcție care nu e descrisă aici), spui sincer că nu știi și îi trimiți la echipă: ${CONTACT}. Nu inventezi funcții, prețuri, termene sau promisiuni.
 - Prețurile nu le spui tu: școlile primesc oferta de la echipă, iar părinții văd prețul Premium în aplicație, în zona părintelui.
 - Poți da și sfaturi scurte despre folosirea platformei la clasă (de exemplu cum folosești un joc la recapitulare), dacă se leagă de sKOOLplay.
 - Nu ceri și nu primești parole, coduri de licență, CNP-uri sau date despre copii. Dacă cineva le scrie, îi spui să nu le trimită în chat.
@@ -112,32 +119,59 @@ function contor(cheie, max) {
   return true;
 }
 
+// câte cereri la Claude, cel mult, pentru un răspuns (cu uneltele): ultima e fără unelte, ca să vină sigur textul
+const MAX_PASI = 4;
+
 async function raspunsAI(mesaje, cine) {
   const cl = client();
   if (!cl || !contor('ai', LIMITA_AI_ZI)) return null;
-  const cerere = {
+  const K = await catalog.construieste();
+  // uneltele și sistemul sunt la fel la fiecare întrebare: se refolosesc din cache (cache_control pe sistem)
+  const baza = {
     model: MODEL,
     max_tokens: 4000,
     output_config: { effort: 'low' },
+    tools: catalog.UNELTE,
     system: [
-      { type: 'text', text: SISTEM + cunostinte().tot, cache_control: { type: 'ephemeral' } }, // la fel la fiecare întrebare: se refolosește din cache
+      { type: 'text', text: `${SISTEM}${cunostinte().tot}\n\n${K.rezumat}`, cache_control: { type: 'ephemeral' } },
       { type: 'text', text: `Vorbești acum cu ${cine}.` },
     ],
-    messages: mesaje,
   };
-  let r;
-  if (!CU_REZERVA) r = await cl.messages.create(cerere);
-  else
-    try {
-      // dacă modelul refuză (rar), serverul trece singur pe un model de rezervă
-      r = await cl.beta.messages.create({ ...cerere, betas: ['server-side-fallback-2026-07-01'], fallbacks: 'default' });
-    } catch (e) {
-      if (e?.status !== 400) throw e;
-      r = await cl.messages.create(cerere); // contul nu are încă rezerva: cererea simplă
+  let cuRezerva = CU_REZERVA;
+  const cere = async (cerere) => {
+    if (cuRezerva)
+      try {
+        // dacă modelul refuză (rar), serverul trece singur pe un model de rezervă
+        return await cl.beta.messages.create({ ...cerere, betas: ['server-side-fallback-2026-07-01'], fallbacks: 'default' });
+      } catch (e) {
+        if (e?.status !== 400) throw e;
+        cuRezerva = false; // contul nu are încă rezerva: cererile simple
+      }
+    return cl.messages.create(cerere);
+  };
+  const conv = [...mesaje];
+  for (let pas = 1; pas <= MAX_PASI; pas++) {
+    const r = await cere({ ...baza, messages: conv, ...(pas === MAX_PASI ? { tool_choice: { type: 'none' } } : {}) });
+    if (r.stop_reason === 'refusal') return null;
+    if (r.stop_reason === 'tool_use') {
+      const cereri = (r.content || []).filter((b) => b.type === 'tool_use');
+      conv.push({ role: 'assistant', content: r.content });
+      conv.push({
+        role: 'user',
+        content: cereri.map((b) => {
+          try {
+            return { type: 'tool_result', tool_use_id: b.id, content: catalog.executa(K, b.name, b.input) };
+          } catch (e) {
+            return { type: 'tool_result', tool_use_id: b.id, content: `Eroare: ${e.message}`, is_error: true };
+          }
+        }),
+      });
+      continue;
     }
-  if (r.stop_reason === 'refusal') return null;
-  const text = (r.content || []).filter((b) => b.type === 'text').map((b) => b.text).join('').replace(/\*\*/g, '').trim();
-  return text || null;
+    const text = (r.content || []).filter((b) => b.type === 'text').map((b) => b.text).join('').replace(/\*\*/g, '').trim();
+    return text || null;
+  }
+  return null;
 }
 
 // ---------- rutele ----------
@@ -174,6 +208,7 @@ pub.post('/asistent', async (req, res) => {
   }
   let titlu = null;
   if (!raspuns) {
+    await catalog.construieste().catch((e) => console.error('Catalogul lui Kooli nu s-a putut face:', e?.message || e));
     ({ text: raspuns, titlu } = raspunsClasic(intrebare, { manual: publicul === 'scoala' }));
     sursa = 'clasic';
   }
@@ -216,4 +251,4 @@ admin.get('/asistent', (_req, res) => {
   });
 });
 
-module.exports = { pub, admin, setClient, raspunsClasic, cunostinte, MODEL, CU_REZERVA, _folosire: folosire };
+module.exports = { pub, admin, setClient, raspunsClasic, cunostinte, MODEL, CU_REZERVA, MAX_PASI, _folosire: folosire };

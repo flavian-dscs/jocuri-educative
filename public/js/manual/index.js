@@ -20,6 +20,7 @@ export const NOUTATI = [
     versiune: 129,
     puncte: [
       '🎭 În **lecțiile animate**, profesorul (Bipo, Cifo și ceilalți) are o emoție animată la **fiecare replică**: e curios când explică, gânditor la „Atenție!”, bucuros la „Bravo!”. Înainte, la explicațiile de la tablă rămânea nemișcat.',
+      '📚 **Kooli știe tot conținutul platformei**: câte lecții sunt la fiecare clasă și materie (cu variantele Aprofundată și Completă), titlurile lor, câte întrebări, jocuri, povești, cărți și meserii sunt, plus orele remediale, PRIMII și biroul școlii pe larg. Întrebați-l, de exemplu, „Câte lecții de matematică sunt la clasa a IV-a?”.',
     ],
   },
   {

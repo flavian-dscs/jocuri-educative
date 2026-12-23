@@ -7,15 +7,25 @@ const path = require('node:path');
 
 const DIR = path.join(__dirname, '..', 'public', 'js', 'manual');
 let ARTICOLE = null;
+const CAPITOL = new Map(); // id articol → titlul capitolului din manual (CAPITOLE din index.js)
+
+/** Capitolele manualului, din index.js: fișierul art-*.js → titlul capitolului. */
+function capitole() {
+  const idx = fs.readFileSync(path.join(DIR, 'index.js'), 'utf8');
+  const fisier = new Map([...idx.matchAll(/^import (\w+) from '\.\/(art-[\w-]+\.js)'/gm)].map((m) => [m[1], m[2]]));
+  return new Map([...idx.matchAll(/\{ id: '[\w-]+', titlu: '([^']+)', articole: (\w+) \}/g)].map((m) => [fisier.get(m[2]), m[1]]));
+}
 
 function articole() {
   if (ARTICOLE) return ARTICOLE;
   ARTICOLE = [];
+  const cap = capitole();
   for (const f of fs.readdirSync(DIR).filter((x) => /^art-.*\.js$/.test(x)).sort()) {
     const text = fs.readFileSync(path.join(DIR, f), 'utf8');
     const i = text.indexOf('export default');
     if (i < 0) continue;
     const lista = new Function(`return (${text.slice(i + 'export default'.length).trim().replace(/;\s*$/, '')});`)();
+    for (const a of lista) CAPITOL.set(a.id, cap.get(f) || f);
     ARTICOLE.push(...lista);
   }
   return ARTICOLE;
@@ -35,11 +45,13 @@ function cauta(intrebare, max = 3) {
       const k = new Set(cuvinte(a.cuvinte));
       const c = new Set(cuvinte([...a.pasi, ...a.note].join(' ')));
       let scor = 0;
-      for (const w of q) scor += (t.has(w) ? 4 : 0) + (k.has(w) ? 2 : 0) + (c.has(w) ? 1 : 0);
-      return { articol: a, scor };
+      let inTitlu = 0;
+      for (const w of q) scor += (t.has(w) ? (inTitlu++, 4) : 0) + (k.has(w) ? 2 : 0) + (c.has(w) ? 1 : 0);
+      // la egalitate: titlul cel mai „la obiect” (cât din titlu e chiar întrebarea)
+      return { articol: a, scor, precizie: t.size ? inTitlu / t.size : 0 };
     })
     .filter((x) => x.scor >= 4)
-    .sort((x, y) => y.scor - x.scor)
+    .sort((x, y) => y.scor - x.scor || y.precizie - x.precizie)
     .slice(0, max);
 }
 
@@ -53,9 +65,16 @@ function caText(a) {
   ].join('\n');
 }
 
-/** Tot manualul, pentru ce știe Kooli când răspunde cu AI. */
+const NUME_ROL = { director: 'director', profesor: 'profesor', secretariat: 'secretariat', contabilitate: 'contabilitate', proiect: 'personal de proiect', parinte: 'părinte' };
+/** Tot manualul, pe capitole, pentru ce știe Kooli când răspunde cu AI: la fiecare articol, cui i se adresează. */
 function caCunostinte() {
-  return articole().map((a) => `## ${a.titlu}\n${caText(a).split('\n').slice(1).join('\n')}`).join('\n\n');
+  const out = [];
+  let capitol = null;
+  for (const a of articole()) {
+    if (CAPITOL.get(a.id) !== capitol) out.push(`# Capitolul: ${(capitol = CAPITOL.get(a.id))}`);
+    out.push(`## ${a.titlu}\n(Pentru: ${a.roluri.map((r) => NUME_ROL[r] || r).join(', ')})\n${caText(a).split('\n').slice(1).join('\n')}`);
+  }
+  return out.join('\n\n');
 }
 
 module.exports = { articole, cauta, caText, caCunostinte };

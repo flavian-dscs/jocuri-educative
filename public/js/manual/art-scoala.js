@@ -115,6 +115,26 @@ export default [
     ],
   },
   {
+    id: 'scoala-kooli',
+    titlu: 'Ce știe Kooli, asistentul, și cum îl întreb?',
+    roluri: ['director', 'profesor', 'secretariat', 'contabilitate', 'proiect'],
+    pagini: [],
+    cuvinte: 'kooli asistent asistentul chat chatbot intrebare intreb raspuns ai inteligenta artificiala cate lectii jocuri intrebari stie',
+    pasi: [
+      'Apăsați pe Kooli, în colțul din dreapta jos al ecranului (**„Aveți o întrebare? Întrebați-l pe Kooli”**).',
+      'Scrieți întrebarea cum ați spune-o unui coleg, de exemplu „Câte lecții de matematică sunt la clasa a IV-a?” sau „Cum semnez pontajul?”, și apăsați **➤**.',
+      'Sub răspuns, la „📘 În manual”, deschideți articolul potrivit sau apăsați **👉 Arată-mi**.',
+      'Spuneți-ne dacă răspunsul v-a ajutat, cu **👍** sau **👎**.',
+    ],
+    note: [
+      'Kooli cunoaște tot manualul aplicației și conținutul platformei, numărat din datele ei: lecțiile din programă pe clase, discipline și unități (cu variantele De bază, Aprofundată și Completă), lecțiile animate, întrebările din bancă pe clase, materii și niveluri, jocurile de la clasă și de acasă, poveștile, cărțile, benzile desenate, muzeul, meseriile, șahul și celelalte. Cifrele se actualizează singure când se adaugă conținut nou.',
+      'Știe pe larg și secțiunile școlii: orele remediale (ÎR) și literația, PRIMII (cu fila „Despre finanțare”) și biroul școlii: pontajul, plata cu ora, ALOP și CFP, bugetul și CAB, plățile OPME, Forexebug, salariile (EduSAL), rapoartele și documentele. Vă spune și cine poate face un lucru (directorul, secretariatul, contabilitatea).',
+      'Kooli nu vede datele dumneavoastră, ale elevilor sau ale școlii și nu poate face nimic în cont: vă explică pașii. Nu îi scrieți parole, CNP-uri sau date despre copii.',
+      'Răspunsurile sunt scrise automat și pot greși. Pentru orice nelămurire, scrieți-ne la contact@digitalitysmart.ro. Se pot pune cel mult 40 de întrebări pe zi.',
+      'Când răspunsurile automate nu sunt pornite, Kooli răspunde din manual și dă tot cifrele exacte la întrebările „Câte … sunt?” (lecții, jocuri, întrebări, povești, meserii, sălile muzeului).',
+    ],
+  },
+  {
     id: 'scoala-meniu-tabla',
     titlu: 'Cum micșorez meniul din stânga pe tabla interactivă?',
     roluri: ['director', 'profesor'],
@@ -671,12 +691,14 @@ export default [
     titlu: 'Ce găsesc în secțiunea PRIMII?',
     roluri: ['director', 'profesor'],
     pagini: ['/scoala/:orgId/primii'],
-    cuvinte: 'primii proiect grant finantare fse abandon scolar mate cost unitar invatamant primar',
+    cuvinte: 'primii proiect grant finantare fse abandon scolar mate cost unitar invatamant primar ce este ce inseamna bani lei pe elev cine poate aplica grup tinta',
     pasi: [
       'Meniu → **🎯 PRIMII**.',
       'Alegeți fila dorită: **📘 Despre finanțare**, **📋 Activități și evidență**, **👥 Echipa de proiect** sau **📁 Documentele proiectului**.',
     ],
     note: [
+      'PRIMII este un proiect necompetitiv al Ministerului Educației și Cercetării, finanțat din Fondul Social European Plus, între 28 septembrie 2026 și 31 decembrie 2029. Școlile primesc granturi ca să prevină abandonul și eșecul școlar la clasele CP–IV.',
+      'Finanțarea se face prin cost unitar: 7.408,19 lei pe elev, pe an școlar, pentru elevii care au primit pachetul integrat de activități și au terminat anul. Toate detaliile (cine poate aplica, activitățile obligatorii, raportarea) sunt în fila **📘 Despre finanțare**.',
       '**Despre finanțare** rezumă proiectul: cine poate aplica, grupul-țintă, activitățile obligatorii, banii, raportarea și ce face deja platforma pentru PRIMII.',
       'Formularele de raportare se adaugă după ce ministerul trimite instrucțiunile.',
     ],

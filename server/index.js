@@ -234,6 +234,8 @@ if (require.main === module) {
   if (process.env.SEED_DEMO === '0') require('./seed-demo').stergeDemo();
   const port = Number(process.env.PORT) || 3000;
   createApp().listen(port, () => console.log(`Platforma rulează la http://localhost:${port}`));
+  // 📚 catalogul conținutului pentru Kooli: îl numărăm din timp, ca prima întrebare să nu aștepte
+  setTimeout(() => require('./catalog-asistent').construieste().catch((e) => console.error('Catalogul lui Kooli:', e.message)), 15_000).unref();
   // rezumatul de seară pentru părinți (aplicația pentru familii): verificăm la fiecare 10 minute
   // mementouri pe email cu 30 și 7 zile înainte să expire licența unei școli (verificăm de câteva ori pe zi)
   const memLic = () => require('./licente').mementouri().catch((e) => console.error('Mementouri licențe:', e.message));

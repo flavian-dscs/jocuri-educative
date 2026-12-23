@@ -70,6 +70,9 @@ Verificați dosarele Spam, Promoții sau Actualizări. Dacă tot nu apare, din p
 ## Pe ce dispozitive merge
 Pe calculator, tabla interactivă, tabletă și telefon, în browser (Chrome, Edge, Safari, Firefox), fără instalare. Se poate adăuga și pe ecranul telefonului ca aplicație. Pe telefoanele pliabile, deschideți ecranul mare pentru lecții. Multe lecții și jocuri merg și fără internet după ce au fost deschise o dată. În aplicația sKOOLplay de pe Android, butonul „Înapoi” al telefonului închide întâi fereastra deschisă, apoi duce la ecranul de dinainte; pe primul ecran trimite aplicația în fundal, nu o închide.
 
+## Ce știe Kooli și ce poate face
+Kooli cunoaște tot manualul aplicației și tot conținutul platformei, numărat din datele ei: lecțiile din programă pe clase, discipline și unități (cu variantele De bază, Aprofundată și Completă), lecțiile animate, întrebările din bancă, jocurile de la clasă și de acasă, poveștile, cărțile, muzeul, meseriile și celelalte. Îl puteți întreba, de exemplu, „Câte lecții de matematică sunt la clasa a IV-a?” sau „Ce jocuri merg acasă?”. Știe pe larg și orele remediale (ÎR), literația, PRIMII și biroul școlii (pontaj, plata cu ora, ALOP și CFP, bugetul și CAB, plățile OPME, Forexebug, salariile EduSAL, rapoartele, documentele). Kooli nu vede datele dumneavoastră, ale elevilor sau ale școlii și nu face nimic în cont: vă explică pașii.
+
 ## Generarea întrebărilor cu AI
 Învățătorii pot genera întrebări noi cu „✨ Generează cu AI”, în pagina cu întrebările profesorului. Rezultatul e o ciornă: învățătorul o verifică și o modifică înainte să o salveze.
 
