@@ -33,6 +33,7 @@ export async function birouPagina({ params }) {
       h('a', { class: 'btn btn-primary', href: `/scoala/${orgId}/pontaj`, 'data-link': '' }, '⏱️ Pontajul'),
       info.role !== 'proiect' ? h('a', { class: 'btn', href: `/scoala/${orgId}/plata-cu-ora`, 'data-link': '' }, '🕐 Plata cu ora') : null,
       info.role !== 'proiect' ? h('a', { class: 'btn', href: `/scoala/${orgId}/alop`, 'data-link': '' }, '🧾 ALOP și CFP') : null,
+      info.role !== 'proiect' ? h('a', { class: 'btn', href: `/scoala/${orgId}/cab`, 'data-link': '' }, '📑 Bugetul și CAB') : null,
       h('a', { class: 'btn', href: `/scoala/${orgId}/documente`, 'data-link': '' }, '📁 Documentele proiectului')),
     u && u.topClasses.length
       ? card('Cele mai active clase (30 de zile)', table([{ label: 'Clasa', render: (c) => c.name }, { label: 'Sesiuni', class: 'num', render: (c) => fmtNum(c.sessions) }], u.topClasses))

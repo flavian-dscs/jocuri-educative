@@ -1,4 +1,4 @@
-// Articolele manualului: biroul școlii (personal, pontaj, plata cu ora, ALOP și CFP, licența). Se actualizează odată cu paginile.
+// Articolele manualului: biroul școlii (personal, pontaj, plata cu ora, ALOP și CFP, bugetul și CAB, licența). Se actualizează odată cu paginile.
 export default [
   {
     id: 'birou-conturi-personal',
@@ -10,7 +10,7 @@ export default [
     note: [
       'Contul îl face directorul din **🎓 Profesori și personal**. Personalul de proiect (de exemplu, expertul angajat în PRIMII) îl poate face și coordonatorul de proiect.',
       'Nu există limită: se pot face oricâte conturi de acest fel și nu ocupă locuri de profesor din licență.',
-      'Văd: **🗂️ Biroul școlii**, **⏱️ Pontaj** și **📁 Documente**. Secretariatul și contabilitatea văd și **🕐 Plata cu ora** și **🧾 ALOP și CFP**.',
+      'Văd: **🗂️ Biroul școlii**, **⏱️ Pontaj** și **📁 Documente**. Secretariatul și contabilitatea văd și **🕐 Plata cu ora**, **🧾 ALOP și CFP** și **📑 Bugetul și CAB**.',
       'Nu văd clasele, elevii (nici numele lor), jocurile, lecțiile, întrebările, temele și invitațiile.',
       'Secretariatul vede emailul și telefonul colegilor; contabilitatea și personalul de proiect, doar numele.',
     ],
@@ -25,7 +25,7 @@ export default [
     note: [
       'Sus: licența școlii, numărul de elevi, de clase și de profesori.',
       'Clasele cele mai active și lista personalului.',
-      'Scurtături spre **⏱️ Pontaj**, **🕐 Plata cu ora**, **🧾 ALOP și CFP** și **📁 Documente**.',
+      'Scurtături spre **⏱️ Pontaj**, **🕐 Plata cu ora**, **🧾 ALOP și CFP**, **📑 Bugetul și CAB** și **📁 Documente**.',
     ],
   },
   {
@@ -138,6 +138,7 @@ export default [
     ],
     note: [
       'Suma de plată nu poate depăși angajamentul.',
+      'Dacă articolul are bugetul introdus în **📑 Bugetul și CAB**, viza CFP pe angajament nu se poate da peste creditele disponibile.',
       'După un refuz de viză, propunerea se corectează și se trimite din nou. O ordonanțare refuzată se întoarce la lichidare.',
       'Plata propriu-zisă se face tot prin Trezorerie.',
       'Profesorii și personalul de proiect nu au acces.',
@@ -170,6 +171,44 @@ export default [
     note: [
       'Până când directorul alege pe cineva, viza o poate da oricine din contabilitate.',
       'Fiecare viză și fiecare refuz primesc un număr, în ordine, pe an.',
+    ],
+  },
+  {
+    id: 'birou-cab-buget',
+    titlu: 'Cum introduc bugetul pe articole și văd cât a rămas disponibil?',
+    roluri: ['director', 'contabilitate', 'secretariat'],
+    pagini: ['/scoala/:orgId/cab'],
+    cuvinte: 'buget credite articol bugetar disponibil rectificare virare angajat cab',
+    pasi: [
+      'Meniu → **📑 Bugetul și CAB** → **„+ Articol în buget”**: sursa de finanțare, articolul și creditele aprobate pe an.',
+      'La o rectificare sau o virare, apăsați **„✏️ Modifică”** pe rândul articolului și scrieți motivul.',
+      'În **Bugetul pe articole** vedeți, pe fiecare rând, creditele, ce s-a angajat, ce e în curs de angajare, ce s-a plătit și ce a rămas **disponibil**.',
+    ],
+    note: [
+      'Bugetul îl introduc directorul sau contabilitatea. Secretariatul doar îl vede.',
+      'Creditele nu pot coborî sub ce s-a angajat deja pe articol.',
+      'Fiecare modificare rămâne în **Istoricul bugetului**, cu suma dinainte, suma nouă, motivul și cine a făcut-o.',
+      'O propunere de angajare peste disponibil primește un avertisment, iar viza CFP pe ea nu se poate da până nu se suplimentează creditele.',
+      'Articolele folosite în ALOP fără buget introdus apar cu „neintrodus”: la ele disponibilul nu se verifică.',
+      '**„⬇️ Bugetul și angajamentele”** descarcă situația pentru Excel. E un tabel de lucru, nu un fișier de import în CAB.',
+    ],
+  },
+  {
+    id: 'birou-cab-coduri',
+    titlu: 'Unde trec codul angajamentului din CAB și ce mai am de înregistrat acolo?',
+    roluri: ['director', 'contabilitate', 'secretariat'],
+    pagini: ['/scoala/:orgId/cab', '/scoala/:orgId/alop'],
+    cuvinte: 'cab cod angajament indicator receptie factura forexebug ordin de plata op',
+    pasi: [
+      'Meniu → **📑 Bugetul și CAB** → **De făcut în CAB**: angajamentele aprobate fără cod și facturile cu recepția neînregistrată.',
+      'Înregistrați angajamentul în CAB (Forexebug), apoi apăsați **„✏️ Codul din CAB”** și treceți codul și indicatorul primite.',
+      'După factură, înregistrați recepția în CAB și apăsați **„✔ Recepția”**.',
+    ],
+    note: [
+      'Codul se poate trece și din ALOP: **„Deschide”** pe dosar → **„📑 Codul din CAB”**.',
+      'La **„💸 Plata”**, aplicația vă amintește codul și indicatorul de scris pe ordinul de plată. Dacă lipsesc, vă avertizează.',
+      'Platforma nu trimite nimic în CAB: angajamentele și recepțiile se înregistrează tot în Forexebug.',
+      'Codurile le trec directorul sau contabilitatea.',
     ],
   },
   {

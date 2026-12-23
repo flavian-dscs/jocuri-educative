@@ -17,11 +17,14 @@ Ce cere Flavian pe parcurs se notează aici, la locul potrivit, și apoi se cont
    - ✅ „👉 Arată-mi” (+ verificarea pe toate articolele și repararea pașilor care nu găsesc butonul);
    - ✅ ghidul de pornire pentru profesor, refăcut (cerut pe 23 dec.: lecțiile, jocurile, ce e interesant);
    - clipurile cu vocea lui Kooli: când sunt credite de voce (reînnoire 18 ian. 2027).
-5. Lecțiile materiilor opționale (P5; 13 discipline, ~370 de lecții, programele în `curriculum/optionale/`).
-6. „Știai că?” (P6).
-7. Muzeul meu (P7; sălile, sunetele și pozele dinozaurilor sunt gata; pozele celor 84 de exponate vin de la Flavian).
-8. Benzile desenate „Kooli Fulger” (P8).
-9. Școala de șah (P9).
+5. ⏳ Lecțiile materiilor opționale (P5): 245 gata; se scriu acum cele 127 de sport (fotbal, minibaschet, minihandbal,
+   Viitorii olimpioni), ca lecțiile de educație fizică: reguli, mișcarea explicată, siguranță, fair-play.
+6. ✅ „Știai că?” (P6): 140 de lecții, 7 unități pe clasă (verificat 23 dec. cu `scripts/verifica-stiai.mjs`).
+   Lipsește doar vocea (credite, din 18 ian. 2027).
+7. ⏳ Muzeul meu (P7): sălile, sunetele și pozele dinozaurilor sunt gata; lipsesc pozele celor 84 de exponate
+   (de la Flavian) și vocea faptelor (credite).
+8. ✅ Benzile desenate „Kooli Fulger” (P8): 5 volume × 10 episoade (`public/js/benzi/`). Lipsește doar vocea.
+9. ✅ Școala de șah (P9): etapele 1–4 gata. Lipsesc vocile lecțiilor (și „Pioni” → „Poni” în lecția cu voce).
 10. Contabilitate: CAB → OPME → Forexebug → EduSAL.
 
 ## 📘 Manualul aplicației (ghidul profesorului): PRIORITATE FOARTE MARE (cerut pe 23 decembrie 2026)
@@ -90,7 +93,7 @@ Detaliile, deciziile și lista platformelor din piață sunt în `docs/contabili
   oficială și se verifică o dată cu un fișier real.
 - [x] Analiza celor șase firme (în docs/contabilitate.md). Softeh nu a răspuns; de reîncercat.
 - [ ] De confirmat: formularele ALOP după OMFP 1140/2025 („document de fundamentare”) sau după OMFP 1792/2002.
-- [ ] ALOP: câmpurile „cod angajament” și „indicator angajament” CAB pe dosar și pe OP; starea „nevizat” la CFP.
+- [x] ALOP: câmpurile „cod angajament” și „indicator angajament” CAB pe dosar și pe OP; numărul celor nevizate la CFP.
 - [ ] Planul discuției cu contabilul (Flavian are pe cineva):
   - ce îi arăți;
   - întrebările pe fiecare secțiune;
@@ -101,7 +104,12 @@ Detaliile, deciziile și lista platformelor din piață sunt în `docs/contabili
   - execuția pe articole, registrul CFP, fișa dosarului;
   - date demo inventate.
 - [ ] Formularele oficiale ALOP (OMFP 1792/2002), după modelele contabilului.
-- [ ] CAB, apoi OPME, Forexebug, EduSAL.
+- [x] CAB (v128, nepublicat):
+  - bugetul pe sursă și articol, cu istoricul modificărilor; disponibilul;
+  - viza CFP pe angajament oprită peste credite; avertisment la propunere;
+  - codul și indicatorul din CAB pe dosar (amintite la plată), lista „De făcut în CAB”;
+  - CSV ca tabel de lucru (nu fișier de import); date demo inventate.
+- [ ] OPME, apoi Forexebug, EduSAL.
 
 ## Conturi de personal + director gratuit + pontaj (făcut în v127, nepublicat)
 - [x] Roluri noi:

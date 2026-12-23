@@ -172,11 +172,48 @@ function completeazaAlopDemo() {
   });
 }
 
+/** Bugetul și CAB în demo: credite pe articolele dosarelor ALOP, o rectificare și coduri de angajament inventate (DEMO-…). */
+function completeazaCabDemo() {
+  const org = one('SELECT id FROM organizations WHERE name = ?', DEMO_NAME)?.id;
+  if (!org) return;
+  require('./routes/cab'); // tabelele bugetului și coloanele CAB
+  if (one('SELECT 1 AS x FROM buget_credite WHERE org_id = ?', org)) return;
+  const cont = one("SELECT id FROM users WHERE email = 'contabil@scoala-demo.ro'")?.id;
+  if (!cont) return;
+  const an = new Date().getFullYear();
+  const credite = [
+    ['buget_local', '20.01.03 Încălzit, iluminat și forță motrică', 45000, 40000],
+    ['buget_local', '20.01.04 Apă, canal și salubritate', 12000],
+    ['buget_local', '20.01.01 Furnituri de birou', 6000],
+    ['buget_local', '20.01.02 Materiale pentru curățenie', 8000],
+    ['buget_local', '20.01.08 Poștă, telecomunicații, internet', 5400],
+    ['buget_local', '20.02 Reparații curente', 15000],
+    ['venituri_proprii', '20.11 Cărți, publicații și materiale documentare', 2000],
+    ['fonduri_externe', '20.01.09 Materiale și prestări de servicii cu caracter funcțional', 30000],
+  ];
+  tx(() => {
+    for (const [sursa, articol, lei, initial] of credite) {
+      run('INSERT INTO buget_credite (org_id, an, sursa, articol, credite) VALUES (?, ?, ?, ?, ?)', org, an, sursa, articol, lei * 100);
+      run('INSERT INTO buget_modificari (org_id, an, sursa, articol, inainte, dupa, motiv, user_id, created_at) VALUES (?, ?, ?, ?, NULL, ?, ?, ?, ?)', org, an, sursa, articol, (initial ?? lei) * 100, 'Bugetul aprobat', cont, `${an}-01-20 09:00:00`);
+      if (initial) run('INSERT INTO buget_modificari (org_id, an, sursa, articol, inainte, dupa, motiv, user_id, created_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)', org, an, sursa, articol, initial * 100, lei * 100, 'Rectificare bugetară (iarna)', cont, `${an}-09-15 10:00:00`);
+    }
+    // codurile: primele 5 angajamente au cod; la abonamentul de internet lipsește (apare la „De făcut în CAB”),
+    // iar la cărți lipsește recepția
+    const ds = all("SELECT id, nr, stare, lichidat FROM alop_dosare WHERE org_id = ? AND an = ? AND stare NOT IN ('propunere', 'viza_angajament', 'anulat') ORDER BY nr", org, an);
+    ds.forEach((d, i) => {
+      if (i >= 5) return;
+      const zi = `${an}-12-${String(1 + i).padStart(2, '0')}`;
+      run('UPDATE alop_dosare SET cab_cod = ?, cab_indicator = ?, cab_data = ?, cab_receptie = ? WHERE id = ?', `DEMO-ANG-${String(d.nr).padStart(4, '0')}`, 'DEMO-1', zi, d.lichidat != null && i < 4 ? zi : '', d.id);
+    });
+  });
+}
+
 function seedDemo() {
   if (one('SELECT 1 AS x FROM organizations WHERE name = ?', DEMO_NAME)) {
     completeazaDemo();
     completeazaBirouDemo();
     completeazaAlopDemo();
+    completeazaCabDemo();
     return false;
   }
   tx(() => {
@@ -281,6 +318,7 @@ function seedDemo() {
   completeazaDemo();
   completeazaBirouDemo();
   completeazaAlopDemo();
+  completeazaCabDemo();
   printAccounts();
   return true;
 }

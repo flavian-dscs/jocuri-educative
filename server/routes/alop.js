@@ -163,6 +163,7 @@ router.get('/orgs/:orgId/alop', (req, res) => {
     personal: all("SELECT u.id, u.name, m.role FROM org_members m JOIN users u ON u.id = m.user_id WHERE m.org_id = ? AND m.active = 1 AND m.role IN ('contabilitate','secretariat','director') ORDER BY u.name", orgId),
     dosare,
     de_facut: deFacut.map((d) => d.id),
+    nevizate: dosare.filter((d) => ['propunere', 'ordonantare'].includes(d.stare)).length,
     pe_articole: Object.values(peArticole).sort((a, b) => a.articol.localeCompare(b.articol)),
   });
 });
@@ -203,7 +204,8 @@ router.post('/orgs/:orgId/alop', (req, res) => {
     return id;
   });
   log(req.user.id, orgId, 'ALOP: propunere de angajare', { obiect: v.obiect, suma: lei(v.suma) });
-  res.status(201).json({ dosar: dosarOut(ia(orgId, id)) });
+  const avertisment = require('./cab').avertismentPropunere(orgId, an, v.sursa, v.articol, v.suma, id);
+  res.status(201).json({ dosar: dosarOut(ia(orgId, id)), avertisment });
 });
 
 /** Corectarea unei propuneri (înainte de viză sau după un refuz). */
@@ -243,6 +245,8 @@ router.post('/orgs/:orgId/alop/:id/pas', (req, res) => {
       const document = d.stare === 'propunere' ? 'angajament' : 'ordonantare';
       const suma = document === 'angajament' ? d.suma : d.lichidat;
       if (actiune === 'viza') {
+        // pe angajament: nu se vizează peste creditele disponibile pe articol (dacă bugetul e introdus)
+        if (document === 'angajament') require('./cab').verificaDisponibil(d);
         const nr = inregistreazaViza(document, suma, 'viza', '');
         schimba(d, document === 'angajament' ? 'viza_angajament' : 'viza_ordonantare');
         pas(d.id, `viza_${document}`, `Viza CFP nr. ${nr}`, req.user.id);
@@ -288,7 +292,9 @@ router.post('/orgs/:orgId/alop/:id/pas', (req, res) => {
       const op = str(b.op, 'Ordinul de plată (nr. și data)', { max: 80 });
       schimba(d, 'platit', { op });
       pas(d.id, 'plata', `${op} · ${lei(d.lichidat)} lei`, req.user.id);
-      mesaj = 'Plata a fost înregistrată.';
+      mesaj = d.cab_cod
+        ? 'Plata a fost înregistrată.'
+        : 'Plata a fost înregistrată. Atenție: dosarul nu are codul angajamentului din CAB (îl treceți în 📑 Bugetul și CAB).';
     } else {
       if (!eDirector(req.user, orgId)) throw new HttpError(403, 'Un dosar îl anulează directorul.');
       if (['platit', 'anulat'].includes(d.stare)) throw new HttpError(409, 'Dosarul e deja închis.');

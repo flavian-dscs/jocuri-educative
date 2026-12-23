@@ -1153,3 +1153,8 @@ img.emoji-rezerva { display: inline-block; width: 1.1em; height: 1.1em; margin: 
 .manual-pasi li { margin: 4px 0; }
 .manual-note { margin: 0 0 10px; padding-left: 1.2em; color: var(--muted-strong, #4b5563); }
 .manual-note li { margin: 3px 0; }
+
+/* 📑 Bugetul și CAB: cele patru sume de sus */
+.cab-sume { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; margin-bottom: 12px; }
+.cab-sume > .card { margin: 0; padding: 10px 14px; }
+.cab-sume b { font-size: 1.2em; }

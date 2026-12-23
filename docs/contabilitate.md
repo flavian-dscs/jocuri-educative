@@ -42,7 +42,7 @@ Cerut de Flavian pe 23 decembrie 2026. Îl construim secțiune cu secțiune.
 1. **PCO**: făcut în v127, detalii mai jos.
 2. **ALOP + CFP**: făcut în v128 (nepublicat), detalii mai jos. Fluxul angajare → viză CFP → lichidare → ordonanțare → viză CFP → plată, documentele legate
    între ele, registrul vizelor CFP, alerte pentru ce stă blocat.
-3. **CAB**: registrul angajamentelor legale și bugetare pe articole bugetare (consumat / rămas), legat de ALOP.
+3. **CAB**: făcut în v128 (nepublicat), detalii mai jos. Bugetul pe articole, disponibilul, codurile angajamentelor din CAB pe dosarele ALOP, lista operațiunilor de făcut în CAB.
 4. **OPME**: din ordonanțările aprobate, lista de plăți și fișierul pentru Trezorerie, cu verificări (IBAN, sume, beneficiari).
 5. **Forexebug**: calendarul raportărilor, execuția pe articole și reconcilierea cu ce s-a raportat.
 6. **EduSAL**: datele de intrare (pontaj, PCO, concedii, modificări de sporuri) și verificarea statelor primite.
@@ -187,3 +187,29 @@ De întrebat contabilul (pentru ALOP și CFP), în afară de ce e în planul dis
 - Numerotarea documentelor e pe an, pe tip de document sau pe articol?
 - Viza CFP se dă și pe propunere, și pe angajament, sau doar pe unul dintre ele?
 - Ce câmpuri trebuie neapărat pe registrul CFP la ei?
+
+## Bugetul și CAB (v128)
+
+- **Bugetul pe articole**: creditele aprobate pe an, pe sursa de finanțare și pe articol. Le introduc directorul sau
+  contabilitatea; secretariatul doar le vede. Fiecare modificare (bugetul aprobat, rectificare, virare) rămâne în istoric,
+  cu suma dinainte, suma nouă, motivul și cine a făcut-o. Creditele nu pot coborî sub ce s-a angajat.
+- **Disponibilul** = credite − angajat − în curs de angajare. „Angajat” înseamnă dosarele aprobate de director; după
+  lichidare contează suma lichidată (diferența se eliberează). „În curs” înseamnă propunerile și angajamentele vizate,
+  încă neaprobate.
+- **Verificarea**: o propunere peste disponibil primește avertisment (nu e oprită: bugetul poate fi încă neintrodus).
+  Viza CFP pe angajament e oprită dacă suma depășește creditele minus ce e deja angajat. La articolele fără buget
+  introdus nu se verifică nimic, doar se spune.
+- **Codul din CAB**: pe fiecare dosar, codul și indicatorul angajamentului primite din CAB (Forexebug), data
+  înregistrării și data recepției. Se trec din pagina CAB sau din fișa dosarului ALOP și apar în pașii dosarului.
+  La plată, aplicația amintește codul și indicatorul de scris pe OP; dacă lipsesc, avertizează (nu oprește plata).
+- **De făcut în CAB**: angajamente aprobate fără cod, facturi cu recepția neînregistrată, plăți fără cod.
+- **Descărcarea** (CSV) e un tabel de lucru, **nu** un fișier de import în CAB: formatul de import nu îl ghicim.
+- În școala demo: buget pe cele 8 articole ale dosarelor, o rectificare, coduri inventate `DEMO-ANG-…`; un angajament
+  fără cod și o factură cu recepția neînregistrată, ca să se vadă lista.
+- Nu urmărim: stările interne ale angajamentului în CAB și „plățile eronate mai vechi de 30 de zile” (le vede doar CAB).
+
+De întrebat contabilul (pentru CAB):
+- Bugetul îl țineți pe an sau și pe trimestre? Ne trebuie și creditele trimestriale?
+- Codul angajamentului îl primiți înainte de viza CFP sau după aprobarea directorului?
+- Folosiți codul unic pentru angajamentele de aceeași natură (utilități, salarii)?
+- Ce scrieți la „indicatorul angajamentului” pe OP?

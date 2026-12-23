@@ -9,7 +9,7 @@ export const CAPITOLE = [
   { id: 'scoala', titlu: 'Primii pași și școala', articole: scoala },
   { id: 'clasa', titlu: 'La clasă: lecții, jocuri, unelte', articole: clasa },
   { id: 'elevi', titlu: 'Elevii: evaluare, teme, ÎR, părinți', articole: elevi },
-  { id: 'birou', titlu: 'Biroul școlii: pontaj, plata cu ora, ALOP și CFP', articole: birou },
+  { id: 'birou', titlu: 'Biroul școlii: pontaj, plata cu ora, ALOP și CFP, bugetul și CAB', articole: birou },
 ];
 export const ARTICOLE = CAPITOLE.flatMap((c) => c.articole.map((a) => ({ ...a, capitol: c.id })));
 
@@ -26,6 +26,7 @@ export const NOUTATI = [
       '🗂️ **Fișele pentru ședință**: observațiile se salvează în cont și se văd de pe orice calculator.',
       'Acasă: 🐉 dragonii din poveștile de noapte bună au desen și sunete, iar în 🏛️ Muzeu fiecare dinozaur are ilustrația și sunetul lui; în celelalte săli, 37 de exponate se pot asculta („🔉 Cum se aude?”).',
       '🧾 **ALOP și CFP**: cheltuielile, de la propunere la plată, cu viza CFP, aprobarea directorului, registrul vizelor și execuția pe articole bugetare.',
+      '📑 **Bugetul și CAB**: creditele pe articole, cât a rămas disponibil (viza CFP nu trece peste el), codurile angajamentelor din CAB și ce mai e de înregistrat acolo.',
     ],
   },
   {
@@ -54,7 +55,7 @@ const SINONIME = {
   copii: 'elevi', copil: 'elev', copiilor: 'elevi', catalog: 'note calificative', note: 'calificative', parola: 'parola resetare cont',
   tabla: 'tabla proiector ecran', videoproiector: 'tabla', proiector: 'tabla', parinte: 'parinti familie', parintii: 'parinti',
   colegi: 'profesori', coleg: 'profesor', invatatoare: 'profesor', invatator: 'profesor', diriginte: 'profesor', secretara: 'secretariat',
-  contabil: 'contabilitate', salarii: 'stat salarizare edusal', factura: 'alop lichidare', plata: 'plata ordonantare', suplinire: 'plata cu ora',
+  contabil: 'contabilitate', buget: 'buget credite cab', angajament: 'cab angajament alop', salarii: 'stat salarizare edusal', factura: 'alop lichidare', plata: 'plata ordonantare', suplinire: 'plata cu ora',
   condica: 'pontaj', prezenta: 'pontaj prezenta', joc: 'jocuri', lectie: 'lectii', tema: 'teme', test: 'teste', diploma: 'diplome',
   cod: 'coduri', coduri: 'coduri intrare', sedinta: 'sedinta parinti', remediala: 'remediere ir', ir: 'remediere', literatie: 'citire literatie',
 };

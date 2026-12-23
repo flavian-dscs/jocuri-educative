@@ -3,11 +3,12 @@
 // și registrul vizelor CFP.
 import { api } from '../api.js';
 import { h, card, table, pageHead, toast, formModal, modal } from '../ui.js';
+import { cabDosar } from './cab.js';
 
 const lei = (b) => (b == null ? '' : `${(b / 100).toLocaleString('ro-RO', { minimumFractionDigits: 2, maximumFractionDigits: 2 })} lei`);
 const CLS = { propunere: '', viza_angajament: 'warn', angajat: '', lichidat: '', ordonantare: 'warn', viza_ordonantare: 'warn', ordonantat: 'warn', platit: 'good', anulat: 'bad' };
 const CINE = { cfp: 'persoana cu CFP', director: 'director', contabilitate: 'contabilitate' };
-const ARTICOLE = [
+export const ARTICOLE = [
   '20.01.01 Furnituri de birou', '20.01.02 Materiale pentru curățenie', '20.01.03 Încălzit, iluminat și forță motrică', '20.01.04 Apă, canal și salubritate',
   '20.01.05 Carburanți și lubrifianți', '20.01.08 Poștă, telecomunicații, internet', '20.01.09 Materiale și prestări de servicii cu caracter funcțional',
   '20.01.30 Alte bunuri și servicii pentru întreținere și funcționare', '20.02 Reparații curente', '20.05.30 Alte obiecte de inventar',
@@ -18,7 +19,7 @@ const PAS = {
   propunere: '📝 Propunere de angajare', corectura: '✏️ Corectură', viza_angajament: '✅ Viza CFP pe angajament', refuz_angajament: '⛔ Refuz de viză pe angajament',
   aprobare_angajament: '✔ Angajament aprobat de director', lichidare: '🧾 Lichidare (bun de plată)', ordonantare: '📤 Ordonanțare de plată',
   viza_ordonantare: '✅ Viza CFP pe ordonanțare', refuz_ordonantare: '⛔ Refuz de viză pe ordonanțare', aprobare_ordonantare: '✔ Ordonanțare aprobată de director',
-  plata: '💸 Plată', anulare: '✖ Anulat',
+  plata: '💸 Plată', anulare: '✖ Anulat', cab: '📑 Datele din CAB',
 };
 
 /** Fișa dosarului, de tipărit și semnat: datele cheltuielii, pașii parcurși și locurile pentru semnături. */
@@ -37,6 +38,7 @@ function tiparesteDosar(x) {
 <tr><th>Articolul bugetar</th><td>${esc(d.articol)}</td></tr>
 <tr><th>Suma angajată</th><td>${lei(d.suma)}</td></tr>
 ${d.lichidat != null ? `<tr><th>Suma lichidată (de plată)</th><td>${lei(d.lichidat)} · ${esc(d.document)}</td></tr>` : ''}
+${d.cab_cod ? `<tr><th>Angajamentul în CAB</th><td>cod ${esc(d.cab_cod)}${d.cab_indicator ? ` · indicator ${esc(d.cab_indicator)}` : ''}</td></tr>` : ''}
 ${d.op ? `<tr><th>Ordinul de plată</th><td>${esc(d.op)}</td></tr>` : ''}
 <tr><th>Starea</th><td>${esc(d.stare_text)}</td></tr>
 </table>
@@ -107,6 +109,9 @@ export async function alopPagina({ params, refresh }) {
       btn('💸 Plata', () =>
         formModal({
           title: `Plata · dosarul ${x.cod}`,
+          intro: x.cab_cod
+            ? h('p', { class: 'muted' }, `Pe ordinul de plată treceți codul angajamentului ${x.cab_cod}${x.cab_indicator ? ` și indicatorul ${x.cab_indicator}` : ''}.`)
+            : h('p', { class: 'form-error' }, '⚠️ Dosarul nu are încă codul angajamentului din CAB. Îl puteți trece din „📑 Codul din CAB”.'),
           fields: [{ name: 'op', label: 'Ordinul de plată', required: true, placeholder: 'de ex. OP nr. 245 din 18.12.2026' }],
           submitLabel: 'Înregistrează plata',
           onSubmit: async (v, m) => {
@@ -114,6 +119,7 @@ export async function alopPagina({ params, refresh }) {
             m0?.close();
           },
         }), 'btn-primary');
+    if (m0 && x.stare !== 'anulat' && d.eu.contabil) btn('📑 Codul din CAB', () => cabDosar(orgId, x, () => { m0.close(); refresh(); }));
     if (!['platit', 'anulat'].includes(x.stare) && d.eu.director) btn('✖ Anulează', () => cuMotiv(x, 'anuleaza', `Anulare · dosarul ${x.cod}`, 'Motivul anulării', m0));
     return b;
   }
@@ -133,6 +139,7 @@ export async function alopPagina({ params, refresh }) {
           h('dt', {}, 'Sursa și articolul'), h('dd', {}, `${ds.sursa_text} · ${ds.articol}`),
           h('dt', {}, 'Suma angajată'), h('dd', {}, lei(ds.suma)),
           ds.lichidat != null ? [h('dt', {}, 'Lichidat'), h('dd', {}, `${lei(ds.lichidat)} · ${ds.document}`)] : null,
+          h('dt', {}, 'Angajamentul în CAB'), h('dd', {}, ds.cab_cod ? `cod ${ds.cab_cod}${ds.cab_indicator ? ` · indicator ${ds.cab_indicator}` : ''}${ds.cab_receptie ? ` · recepția înregistrată (${ds.cab_receptie})` : ''}` : h('span', { class: 'muted' }, 'fără cod încă')),
           ds.op ? [h('dt', {}, 'Plata'), h('dd', {}, ds.op)] : null,
         ),
         h('h3', {}, 'Pașii'),
@@ -161,9 +168,10 @@ export async function alopPagina({ params, refresh }) {
       ],
       submitLabel: 'Salvează propunerea',
       onSubmit: async (v, m) => {
-        await api.post(`/orgs/${orgId}/alop`, v);
+        const r = await api.post(`/orgs/${orgId}/alop`, v);
         m.close();
         toast('Propunerea a fost salvată și așteaptă viza CFP.');
+        if (r.avertisment) toast(r.avertisment, 'error');
         refresh();
       },
     });
@@ -222,6 +230,7 @@ export async function alopPagina({ params, refresh }) {
     card('📒 Registrul vizelor CFP',
       h('div', {},
         h('p', { class: 'muted small' }, 'Fiecare viză și fiecare refuz primesc un număr, în ordine, pe an. Registrul se descarcă pentru Excel.'),
+        h('p', {}, `Nevizate (așteaptă viza CFP): ${d.nevizate}`),
         h('a', { class: 'btn', href: `/api/orgs/${orgId}/cfp.csv?an=${an}`, download: '' }, `⬇️ Registrul CFP ${an}`))),
   );
 }
