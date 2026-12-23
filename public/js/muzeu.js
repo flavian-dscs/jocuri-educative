@@ -79,6 +79,7 @@ const CSS = `
 .mz-poza.mare span { animation:mz-respira 3s ease-in-out infinite; }
 @keyframes mz-respira { 0%,100% { transform:translateY(0) scale(1); } 50% { transform:translateY(-4px) scale(1.03); } }
 .mz-fisa { display:grid; gap:12px; text-align:center; }
+.mz-cu-sunet { cursor:pointer; } .mz-cu-sunet:active { transform:scale(.96); }
 .mz-fisa h1 { margin:0; font-size:1.6rem; }
 .mz-fisa .pron { color:#64748b; font-weight:700; }
 .mz-fisa .inseamna { font-style:italic; color:#334155; }
@@ -166,6 +167,17 @@ export function poza(sp, px = 64, mare = false) {
   else el.append(h('span', { style: { filter: `hue-rotate(${hash(sp.id) % 360}deg) saturate(1.2)`, transform: sp.grup === 'teropod' || hash(sp.id) % 2 ? 'scaleX(-1)' : '' } }, EMOJI[sp.grup] || '🦕'));
   return el;
 }
+let sunetSpecie = null;
+/** Sunetul speciei: închipuit după rudele lor de azi (păsări, crocodili), fără răgete de film. */
+export function cantaSpecia(sp) {
+  try { sunetSpecie?.pause(); } catch { /* nimic */ }
+  Kooli.cititor?.opreste?.();
+  const a = new Audio(`/audio/sunete/dinozauri/${sp.id}.mp3`);
+  a.volume = 0.5;
+  sunetSpecie = a;
+  a.play().catch(() => {});
+}
+const opresteSunetSpecie = () => { try { sunetSpecie?.pause(); } catch { /* nimic */ } sunetSpecie = null; };
 const nr = (x) => String(x).replace('.', ',');
 /** „5 metri”, „20 de metri”, „113 milioane” (în română, „de” după numerele care se termină în 20–99 sau 00). */
 const cu = (n, cuv) => { const k = Math.round(Math.abs(n)) % 100; return Number.isInteger(n) && n >= 20 && (k === 0 || k >= 20) ? `${nr(n)} de ${cuv}` : `${nr(n)} ${cuv}`; };
@@ -336,9 +348,9 @@ function fisa(c, u, sp, toate) {
   ].filter(Boolean);
   const spune = () => Kooli.spuneText(`${sp.nume}. Numele înseamnă: ${sp.inseamna}.`).catch?.(() => {});
   u.pagina(h('div', { class: 'mz' },
-    h('div', { class: 'mz-sus' }, h('button', { class: 'f-btn alb', onclick: () => (Kooli.cititor.opreste(), salaDinozauri(c, u)) }, '← Sala'), h('span', {}), h('button', { class: 'f-btn alb', 'aria-label': 'Ascultă', onclick: spune }, '🔊')),
+    h('div', { class: 'mz-sus' }, h('button', { class: 'f-btn alb', onclick: () => (Kooli.cititor.opreste(), opresteSunetSpecie(), salaDinozauri(c, u)) }, '← Sala'), h('span', {}), h('button', { class: 'f-btn alb', 'aria-label': 'Ascultă', onclick: spune }, '🔊')),
     h('section', { class: 'f-card mz-fisa' },
-      h('div', {}, poza(sp, 120, true)),
+      h('div', { class: 'mz-cu-sunet', title: 'Atinge-l ca să-l auzi', onclick: () => cantaSpecia(sp) }, poza(sp, 120, true)),
       h('h1', {}, sp.nume_scurt, sp.din_romania ? ' 🇷🇴' : ''),
       h('div', { class: 'pron' }, `${sp.nume} · se citește: ${sp.pronuntie}`),
       h('div', { class: 'inseamna' }, `Numele înseamnă „${sp.inseamna}”`),
@@ -346,7 +358,10 @@ function fisa(c, u, sp, toate) {
       h('div', { class: 'mz-date' }, ...date.map(([t, v]) => h('div', {}, h('b', {}, t), h('span', {}, v)))),
       scara([sp]),
       sp.certitudine === 'medie' ? h('p', { class: 'f-mic' }, '🔬 Cercetătorii au găsit puține oase, așa că mărimea e o estimare.') : null,
-      h('div', { class: 'f-rand-btn' }, h('button', { class: 'btn-mare', onclick: () => poveste(c, u, sp, toate) }, '▶ Povestea lui')))));
+      h('div', { class: 'f-rand-btn' },
+        h('button', { class: 'btn-mare alb', onclick: () => cantaSpecia(sp) }, '🦖 Cum se auzea?'),
+        h('button', { class: 'btn-mare', onclick: () => (opresteSunetSpecie(), poveste(c, u, sp, toate)) }, '▶ Povestea lui')),
+      h('p', { class: 'f-mic' }, '👂 Nimeni n-a auzit un dinozaur. Cercetătorii cred că mulți „vorbeau” cu gura închisă, ca păsările și crocodilii de azi; sunetul e închipuit după ei.'))));
   if (!Kooli.citesteSingur(c)) setTimeout(spune, 400);
 }
 

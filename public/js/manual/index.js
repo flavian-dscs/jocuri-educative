@@ -22,6 +22,7 @@ export const NOUTATI = [
       '🐣 **„✏️ Schimbă mascota”**: alt animăluț sau alt nume, cu același progres.',
       'Teme, bilete de ieșire și fișe de lucru și la **clasa pregătitoare**, din lecțiile CP.',
       '🗂️ **Fișele pentru ședință**: observațiile se salvează în cont și se văd de pe orice calculator.',
+      'Acasă: 🐉 dragonii din poveștile de noapte bună au desen și sunete, iar fiecare dinozaur din 🏛️ Muzeu are sunetul lui.',
       '🧾 **ALOP și CFP**: cheltuielile, de la propunere la plată, cu viza CFP, aprobarea directorului, registrul vizelor și execuția pe articole bugetare.',
     ],
   },
