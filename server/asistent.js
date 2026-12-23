@@ -12,7 +12,10 @@ const { db, one, all, run } = require('./db');
 const { HttpError, requireUser } = require('./auth');
 const manual = require('./manual');
 
-const MODEL = process.env.ASISTENT_MODEL || 'claude-opus-5-6';
+// Haiku: ales de Flavian (23 dec.), ieftin (~0,5 cenți pe răspuns); ASISTENT_MODEL=claude-opus-5-6 pe Render îl schimbă
+const MODEL = process.env.ASISTENT_MODEL || 'claude-haiku-5-5';
+// Haiku nu are model de rezervă pe server la refuz: cererea merge direct, fără „fallbacks”
+const CU_REZERVA = !/haiku/.test(MODEL);
 const LIMITA_PERSOANA = Number(process.env.ASISTENT_LIMITA_PERSOANA || 40); // întrebări pe zi, de persoană / rețea
 const LIMITA_AI_ZI = Number(process.env.ASISTENT_LIMITA_ZI || 2000); // răspunsuri cu AI pe zi, pe toată platforma
 const CONTACT = 'contact@digitalitysmart.ro';
@@ -123,13 +126,15 @@ async function raspunsAI(mesaje, cine) {
     messages: mesaje,
   };
   let r;
-  try {
-    // dacă modelul refuză (rar), serverul trece singur pe un model de rezervă
-    r = await cl.beta.messages.create({ ...cerere, betas: ['server-side-fallback-2026-07-01'], fallbacks: 'default' });
-  } catch (e) {
-    if (e?.status !== 400) throw e;
-    r = await cl.messages.create(cerere); // contul nu are încă rezerva: cererea simplă
-  }
+  if (!CU_REZERVA) r = await cl.messages.create(cerere);
+  else
+    try {
+      // dacă modelul refuză (rar), serverul trece singur pe un model de rezervă
+      r = await cl.beta.messages.create({ ...cerere, betas: ['server-side-fallback-2026-07-01'], fallbacks: 'default' });
+    } catch (e) {
+      if (e?.status !== 400) throw e;
+      r = await cl.messages.create(cerere); // contul nu are încă rezerva: cererea simplă
+    }
   if (r.stop_reason === 'refusal') return null;
   const text = (r.content || []).filter((b) => b.type === 'text').map((b) => b.text).join('').replace(/\*\*/g, '').trim();
   return text || null;
@@ -211,4 +216,4 @@ admin.get('/asistent', (_req, res) => {
   });
 });
 
-module.exports = { pub, admin, setClient, raspunsClasic, cunostinte, MODEL, _folosire: folosire };
+module.exports = { pub, admin, setClient, raspunsClasic, cunostinte, MODEL, CU_REZERVA, _folosire: folosire };
