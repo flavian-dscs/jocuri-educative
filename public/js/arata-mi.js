@@ -37,10 +37,9 @@ const vizibil = (el) => {
 };
 const inMeniu = (el) => el.closest('.sidebar');
 
-/** Elementul de pe ecran pentru un pas: întâi în fereastra deschisă (dacă e una), apoi în pagină. */
-export function gasesteTinta(pas) {
-  const nume = etichete(pas);
-  if (!nume.length) return null;
+/** Elementul de pe ecran cu unul dintre numele date: întâi în fereastra deschisă (dacă e una), apoi în pagină. */
+export function gasesteDupaNume(nume) {
+  if (!nume?.length) return null;
   const ferestre = [...document.querySelectorAll('.modal-back')].filter(vizibil);
   const zone = [ferestre.at(-1), document].filter(Boolean);
   for (const zona of zone) {
@@ -49,7 +48,8 @@ export function gasesteTinta(pas) {
       let best = null;
       let scor = 0;
       for (const el of elemente) {
-        const s = potrivire(el.innerText || el.textContent || el.getAttribute('aria-label') || '', n);
+        // textContent prinde și numele ascunse pe telefon (butoanele care rămân doar cu iconița)
+        const s = Math.max(potrivire(el.innerText || el.getAttribute('aria-label') || '', n), potrivire(el.textContent || '', n));
         if (s > scor && (vizibil(el) || inMeniu(el))) {
           best = el;
           scor = s;
@@ -61,31 +61,49 @@ export function gasesteTinta(pas) {
   }
   return null;
 }
+/** Elementul de pe ecran pentru un pas scris al unui articol. */
+export const gasesteTinta = (pas) => gasesteDupaNume(etichete(pas));
+
+const tintaPas = (p) => {
+  if (p.centru) return null;
+  if (p.selector) return [...document.querySelectorAll(p.selector)].find((el) => vizibil(el) || inMeniu(el)) || null;
+  return gasesteDupaNume(p.nume ?? etichete(p.text));
+};
+const cuNume = (p) => !!(p.selector || (p.nume ?? etichete(p.text)).length);
+const adresa = (p) => (typeof p.adresa === 'function' ? p.adresa() : p.adresa);
 
 /** Pornește turul articolului a (din manual). */
 export function aratami(a, ctx = {}) {
-  activ?.inchide();
-  const pasi = a.pasi;
-  if (!pasi?.length) return null;
+  if (!a.pasi?.length) return null;
   // fereastra „Cum fac?” se închide: lăsăm pagina liberă
   for (const f of document.querySelectorAll('.modal-back')) if (f.querySelector('.manual-art')) f.remove();
-  const unde = adresaTur(a, ctx);
-  if (unde && unde !== location.pathname) {
-    history.pushState(null, '', unde);
-    dispatchEvent(new PopStateEvent('popstate'));
-  }
+  return pornesteTur(a.pasi.map((text, i) => ({ titlu: a.titlu, text, adresa: i === 0 ? adresaTur(a, ctx) : null })), {
+    antet: (i, n) => `👉 Arată-mi · pasul ${i + 1} din ${n}`,
+    eticheta: 'Arată-mi',
+  });
+}
 
+/**
+ * Turul ghidat, pas cu pas. Un pas: { titlu, text (cu **îngroșat**), nume?: [butoane], selector?, adresa? (sau funcție),
+ * centru? (bula la mijloc, fără țintă), apasa? (false: apăsarea țintei nu trece la pasul următor), laApasare?(tur)
+ * (în locul apăsării), indiciu? (rândul de sub text), butoane?(tur) }.
+ */
+export function pornesteTur(pasi, { antet = (i, n) => `${i + 1} din ${n}`, eticheta = 'Ghid', laInchidere } = {}) {
+  activ?.inchide();
+  if (!pasi?.length) return null;
   let i = 0;
   let tinta = null;
   let cautare = null;
   let urmeaza = null;
   const sidebar = () => document.querySelector('.sidebar');
+  const umbra = h('div', { class: 'ghid-umbra' });
   const lumina = h('div', { class: 'ghid-lumina arata-lumina' });
-  const bula = h('div', { class: 'ghid-bula arata-bula', role: 'dialog', 'aria-live': 'polite', 'aria-label': 'Arată-mi' });
+  const bula = h('div', { class: 'ghid-bula arata-bula', role: 'dialog', 'aria-live': 'polite', 'aria-label': eticheta });
 
   const inchide = () => {
     clearInterval(cautare);
     clearTimeout(urmeaza);
+    umbra.remove();
     lumina.remove();
     bula.remove();
     sidebar()?.classList.remove('open');
@@ -94,6 +112,7 @@ export function aratami(a, ctx = {}) {
     removeEventListener('keydown', taste, true);
     document.removeEventListener('click', apasat, true);
     activ = null;
+    laInchidere?.();
   };
   const mergi = (d) => {
     clearTimeout(urmeaza);
@@ -103,35 +122,62 @@ export function aratami(a, ctx = {}) {
     tinta = null;
     deseneaza();
   };
+  const tur = { inchide, mergi, pas: () => i };
   const taste = (e) => {
-    if (e.key === 'Escape') (e.stopPropagation(), inchide());
+    if (e.key === 'Escape' && !document.querySelector('.ghid-vitrina')) (e.stopPropagation(), inchide());
   };
   // omul a apăsat chiar butonul luminat: după ce se deschide ce trebuie, trecem la pasul următor
   const apasat = (e) => {
     if (!tinta || bula.contains(e.target) || !tinta.contains(e.target)) return;
+    const p = pasi[i];
+    if (p.laApasare) {
+      e.preventDefault();
+      e.stopPropagation();
+      return p.laApasare(tur);
+    }
+    if (p.apasa === false) return;
     clearTimeout(urmeaza);
     urmeaza = setTimeout(() => (i < pasi.length - 1 ? mergi(1) : inchide()), 700);
   };
 
   function deseneaza() {
+    const p = pasi[i];
     const ultim = i === pasi.length - 1;
-    const areNume = etichete(pasi[i]).length > 0;
-    bula.replaceChildren(
-      h('div', { class: 'ghid-pas' }, `👉 Arată-mi · pasul ${i + 1} din ${pasi.length}`),
-      h('h3', {}, a.titlu),
-      h('p', {}, text(pasi[i])),
-      h('p', { class: 'arata-unde muted small' }, tinta ? '' : areNume ? 'Caut butonul pe ecran… Dacă nu apare, faceți pasul și apăsați „Mai departe”.' : 'Faceți pasul acesta, apoi apăsați „Mai departe”.'),
+    const u = adresa(p);
+    if (u && u !== location.pathname) {
+      history.pushState(null, '', u);
+      dispatchEvent(new PopStateEvent('popstate'));
+    }
+    bula.classList.toggle('tur-centru', !!p.centru);
+    umbra.style.display = p.centru ? '' : 'none';
+    bula.replaceChildren(...[
+      h('div', { class: 'ghid-pas' }, antet(i, pasi.length)),
+      h('h3', {}, p.titlu),
+      h('p', {}, text(p.text)),
+      p.butoane ? h('div', { class: 'tur-extra' }, p.butoane(tur)) : null,
+      h('p', { class: 'arata-unde muted small' }, mesaj(p, null)),
       h('div', { class: 'ghid-butoane' },
-        h('button', { class: 'btn btn-sm', onclick: inchide }, 'Închide'),
+        h('button', { class: 'btn btn-sm', onclick: inchide }, ultim ? 'Închide' : eticheta === 'Arată-mi' ? 'Închide' : 'Sari peste'),
         h('span', { style: { flex: 1 } }),
         i > 0 ? h('button', { class: 'btn btn-sm', onclick: () => mergi(-1) }, '← Înapoi') : null,
-        h('button', { class: 'btn btn-sm btn-primary', onclick: () => mergi(1) }, ultim ? 'Gata 👍' : 'Mai departe →')));
+        h('button', { class: 'btn btn-sm btn-primary', onclick: () => mergi(1) }, ultim ? 'Gata 👍' : 'Mai departe →')),
+    ].filter(Boolean));
     cauta();
+  }
+
+  function mesaj(p, t) {
+    if (p.centru) return '';
+    if (t) {
+      if (p.indiciu != null) return p.indiciu;
+      const aici = t.matches('a[href]') && t.getAttribute('href') === location.pathname;
+      return aici ? '✓ Sunteți deja pe pagina aceasta: apăsați „Mai departe”.' : '👆 Apăsați butonul luminat (sau „Mai departe”).';
+    }
+    return cuNume(p) ? 'Caut butonul pe ecran… Dacă nu apare, faceți pasul și apăsați „Mai departe”.' : 'Faceți pasul acesta, apoi apăsați „Mai departe”.';
   }
 
   // ținta poate apărea mai târziu (pagina se încarcă, se deschide o fereastră): o căutăm cât timp suntem la pas
   function cauta() {
-    const t = gasesteTinta(pasi[i]);
+    const t = tintaPas(pasi[i]);
     if (t !== tinta) {
       tinta = t;
       if (t) {
@@ -139,15 +185,9 @@ export function aratami(a, ctx = {}) {
         if (s && s.contains(t) && innerWidth <= 900) s.classList.add('open');
         else s?.classList.remove('open');
         t.scrollIntoView({ block: 'center', behavior: 'smooth' });
-        const mesaj = bula.querySelector('.arata-unde');
-        if (mesaj) {
-          const aici = t.matches('a[href]') && t.getAttribute('href') === location.pathname;
-          mesaj.textContent = aici ? '✓ Sunteți deja pe pagina aceasta: apăsați „Mai departe”.' : '👆 Apăsați butonul luminat (sau „Mai departe”).';
-        }
-      } else {
-        const mesaj = bula.querySelector('.arata-unde');
-        if (mesaj) mesaj.textContent = 'Caut butonul pe ecran… Dacă nu apare, faceți pasul și apăsați „Mai departe”.';
       }
+      const m = bula.querySelector('.arata-unde');
+      if (m) m.textContent = mesaj(pasi[i], t);
     }
     pozitie();
   }
@@ -156,7 +196,8 @@ export function aratami(a, ctx = {}) {
     if (!tinta || !tinta.isConnected) {
       if (tinta) tinta = null;
       lumina.style.display = 'none';
-      Object.assign(bula.style, { transform: 'none', left: '', top: '', right: '16px', bottom: '16px' });
+      if (pasi[i]?.centru) Object.assign(bula.style, { right: '', bottom: '', left: '50%', top: '50%', transform: 'translate(-50%, -50%)' });
+      else Object.assign(bula.style, { transform: 'none', left: '', top: '', right: '16px', bottom: '16px' });
       return;
     }
     const r = tinta.getBoundingClientRect();
@@ -172,13 +213,13 @@ export function aratami(a, ctx = {}) {
     Object.assign(bula.style, { transform: 'none', right: '', bottom: '', left: `${Math.max(12, left)}px`, top: `${Math.max(12, Math.min(innerHeight - b.height - 12, top))}px` });
   }
 
-  (document.fullscreenElement || document.body).append(lumina, bula);
+  (document.fullscreenElement || document.body).append(umbra, lumina, bula);
   addEventListener('resize', pozitie);
   addEventListener('scroll', pozitie, true);
   addEventListener('keydown', taste, true);
   document.addEventListener('click', apasat, true);
   cautare = setInterval(cauta, 400);
   deseneaza();
-  activ = { inchide };
+  activ = tur;
   return activ;
 }

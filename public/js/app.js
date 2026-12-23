@@ -211,6 +211,8 @@ window.addEventListener('online', () => state.user == null && render());
 let clasePastrate = false;
 function pastreazaClasele() {
   if (clasePastrate || !state.orgId || !navigator.onLine) return;
+  // secretariatul și contabilitatea nu au clase și nu joacă: nu cerem jocurile (ar primi „interzis”)
+  if (!state.orgs.some((o) => ['director', 'profesor'].includes(o.role))) return;
   clasePastrate = true;
   setTimeout(async () => {
     try {

@@ -132,6 +132,9 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
    - Nu blochează pagina. Butoanele se caută după text, deci articolele nu au nevoie de nimic în plus; un pas care
      numește greșit un buton se vede la verificarea automată (turul pe toate articolele, pe școala demo).
    - Codul: `public/js/arata-mi.js` și `public/js/arata-mi-etichete.mjs` (testul `test/arata-mi.test.js`).
+   - ✅ **Ghidul de pornire** folosește același mecanism (`pornesteTur` din `arata-mi.js`; pașii în `public/js/ghid.js`):
+     la profesor trece prin jocuri, lecțiile animate (deschise peste pagină), Ce facem azi, cărți, steluțe, unelte,
+     teme și raport; la director fără clasă, prin profesori, clase, Raportul ÎR și Biroul școlii.
 5. ⏳ **Clipurile**:
    - scenarii Playwright pe școala demo, care înregistrează ecranul și mișcarea cursorului;
    - vocea lui Kooli (ElevenLabs, după creditele disponibile).
@@ -144,6 +147,8 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
 - **„❔ Cum fac?”** sus, pe fiecare pagină: articolele paginii pe care sunteți.
 - **Kooli** răspunde din manual și pune linkurile spre articole.
 - **👉 Arată-mi**: la fiecare articol, aplicația deschide pagina potrivită și luminează, pas cu pas, butonul de apăsat.
+- **🧭 Ghidul de pornire, refăcut**: pentru profesor, un tur prin ce contează la clasă: deschide un joc (Quiz Arena), arată o
+  lecție animată chiar peste pagină, apoi planul zilei, cărțile, steluțele și mascota, uneltele, temele și raportul.
 - **🐣 Mascota clasei**: „✏️ Schimbă mascota” (alt animăluț sau alt nume, cu același progres).
 - **Teme pentru acasă la clasa pregătitoare**: se aleg lecțiile CP (și la biletul de ieșire și la fișele de lucru).
 - **Povești de noapte bună (acasă)**: cele 8 povești cu dragoni au desenul dragonului (pe raft, la „Noapte bună” și pe

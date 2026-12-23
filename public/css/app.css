@@ -793,6 +793,14 @@ details.table-view summary { cursor: pointer; color: var(--muted); font-size: .8
 .manual-butoane { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 6px; }
 .manual-butoane:empty { display: none; }
 @media (prefers-reduced-motion: reduce) { .arata-lumina { animation: none; } }
+/* ghidul de pornire: pașii de la mijloc sunt mai lați; lecția animată se vede peste pagină */
+.ghid-bula.tur-centru { width: min(480px, calc(100vw - 24px)); }
+.ghid-bula.tur-centru h3 { font-size: 1.3rem; }
+.tur-extra { display: flex; gap: 8px; flex-wrap: wrap; margin: -4px 0 12px; }
+.ghid-vitrina { position: fixed; inset: 0; z-index: 950; background: rgba(20, 24, 40, .7); display: flex; align-items: center; justify-content: center; padding: 2vh 2vw; }
+.ghid-vitrina-cutie { width: min(1200px, 96vw); height: 92vh; background: #fff; border-radius: 14px; overflow: hidden; display: flex; flex-direction: column; box-shadow: 0 16px 50px rgba(0, 0, 0, .4); }
+.ghid-vitrina-bara { display: flex; align-items: center; gap: 12px; justify-content: space-between; padding: 10px 14px; border-bottom: 1px solid #eee; flex-wrap: wrap; }
+.ghid-vitrina iframe { flex: 1; width: 100%; border: 0; }
 /* Licențe */
 .folosire { min-width: 92px; font-size: .9rem; }
 .folosire-bara { height: 5px; background: var(--line); border-radius: 9px; overflow: hidden; margin-top: 3px; }

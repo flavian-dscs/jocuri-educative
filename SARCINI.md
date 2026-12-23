@@ -15,7 +15,7 @@ Ce cere Flavian pe parcurs se notează aici, la locul potrivit, și apoi se cont
 4. Manualul aplicației în platformă (prioritate foarte mare):
    - ✅ pagina, căutarea, „❔ Cum fac?”, Kooli din manual;
    - ✅ „👉 Arată-mi” (+ verificarea pe toate articolele și repararea pașilor care nu găsesc butonul);
-   - ⏳ ghidul de pornire pentru profesor, refăcut (cerut pe 23 dec.: lecțiile, jocurile, ce e interesant);
+   - ✅ ghidul de pornire pentru profesor, refăcut (cerut pe 23 dec.: lecțiile, jocurile, ce e interesant);
    - clipurile cu vocea lui Kooli: când sunt credite de voce (reînnoire 18 ian. 2027).
 5. Lecțiile materiilor opționale (P5; 13 discipline, ~370 de lecții, programele în `curriculum/optionale/`).
 6. „Știai că?” (P6).
@@ -40,7 +40,7 @@ Planul complet e în `docs/manual-aplicatie.md`, iar regula permanentă e în `C
   Articolele: `public/js/manual/art-*.js`. Căutările fără rezultat apar la Platformă → Întrebări din chat.
 - [x] Kooli folosește manualul (cu AI și fără) și pune linkurile „📘 În manual” sub răspuns.
 - [x] „Arată-mi” (tur ghidat: deschide pagina și luminează butonul), v128.
-- [ ] **Ghidul de pornire pentru profesor, refăcut** (cerut de Flavian, 23 dec.): cel de acum arată doar meniul și nu-i
+- [x] **Ghidul de pornire pentru profesor, refăcut** (cerut de Flavian, 23 dec.; gata în v128): cel de acum arată doar meniul și nu-i
   place deloc. Noul tur trebuie să arate ce e interesant pentru profesor: lecțiile animate (deschide una),
   jocurile la tablă (cum pornește un joc cu clasa), „Ce facem azi”, temele pentru acasă, poveștile și cărțile,
   steluțele/mascota clasei, rapoartele. Se face imediat după „Arată-mi”, înainte de P5, cu același mecanism
