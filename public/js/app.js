@@ -27,6 +27,8 @@ import { literatiePagina } from './views/literatie.js';
 import { primiiPagina } from './views/primii.js';
 import { raportIrPagina } from './views/raport-ir.js';
 import { invitaPagina, invitatiePagina } from './views/invita.js';
+import { inscrierePagina, alaturaPagina, confirmaPagina, configScoli } from './views/inscriere-scoala.js';
+import { scoliGratuitePagina } from './views/scoli-gratuite.js';
 import { sunetePornite, comutaSunete } from './sunete.js';
 import { pornesteGhid, ghidLaPrimaIntrare } from './ghid.js';
 import { pornesteContor, opresteContor } from './activitate.js';
@@ -46,6 +48,7 @@ const routes = [
   ['/platforma/scoli', platform.orgs, 'superadmin'],
   ['/platforma/scoli/:id', platform.orgDetail, 'superadmin'],
   ['/platforma/licente', licentePagina, 'superadmin'],
+  ['/platforma/scoli-gratuite', scoliGratuitePagina, 'superadmin'],
   ['/platforma/utilizatori', platform.users, 'superadmin'],
   ['/platforma/jurnal', jurnalPagina, 'superadmin'],
   ['/platforma/jurnal/scoala/:id', utilizareScoala, 'superadmin'],
@@ -238,6 +241,24 @@ async function render() {
 
   const resetare = new URLSearchParams(location.search).get('resetare');
   if (resetare && path === '/autentificare') return root.replaceChildren(await resetarePage(resetare));
+  // 🏫 gratuitatea pentru școli: „Încercați gratuit”, linkul colegului din aceeași școală, confirmarea emailului
+  const intrareGratuit = { gata: () => ((state.user = undefined), navigate('/', { replace: true })), autPage: (t, cont) => caseta(t, ...cont) };
+  if (path === '/incercati-gratuit') {
+    const pag = await inscrierePagina(intrareGratuit);
+    if (seq === renderSeq) root.replaceChildren(pag);
+    return;
+  }
+  const alatura = path.match(/^\/alatura-te\/([\w-]{10,40})\/?$/);
+  if (alatura) {
+    const pag = await alaturaPagina(alatura[1], intrareGratuit);
+    if (seq === renderSeq) root.replaceChildren(pag);
+    return;
+  }
+  if (path === '/confirma-email') {
+    const pag = await confirmaPagina(new URLSearchParams(location.search).get('cod') || '', intrareGratuit);
+    if (seq === renderSeq) root.replaceChildren(pag);
+    return;
+  }
   // linkul de invitație al unui coleg: pagina se deschide și fără cont
   const invitatie = path.match(/^\/invitatie\/([\w-]{10,40})\/?$/);
   if (invitatie) {
@@ -331,6 +352,7 @@ function layout(main, path, routeOrgId) {
         navLink('/platforma', '📊', 'Panou general', true),
         navLink('/platforma/scoli', '🏫', 'Școli'),
         navLink('/platforma/licente', '🔑', 'Licențe'),
+        navLink('/platforma/scoli-gratuite', '🎁', 'Școli înscrise gratuit'),
         navLink('/platforma/utilizatori', '👥', 'Utilizatori'),
         navLink('/platforma/jurnal', '📜', 'Jurnal activitate'),
         badgeRaportari(navLink('/platforma/intrebari-raportate', '🚩', 'Întrebări raportate')),
@@ -595,6 +617,12 @@ async function logout(e) {
 // ---------- Pagini de cont ----------
 function loginPage() {
   const err = h('div', { class: 'form-error' });
+  // 🏫 „Încercați gratuit” apare doar când înscrierea școlilor e pornită (după lansare)
+  const oferta = h('div');
+  configScoli().then((c) => c.pornit && oferta.replaceChildren(h('div', { class: 'auth-familie auth-scoala' },
+    h('b', {}, '🏫 Școala dumneavoastră nu are cont?'),
+    h('span', { class: 'muted small' }, `Încercați gratuit ${c.zile} de zile: ${c.invatatori} învățători și ${c.elevi} de elevi, fără card.`),
+    h('a', { class: 'btn btn-primary btn-lg', href: '/incercati-gratuit', 'data-link': '' }, 'Încercați gratuit')))).catch(() => {});
   const form = h(
     'form',
     { class: 'form' },
@@ -631,6 +659,7 @@ function loginPage() {
         h('b', {}, '👨‍👩‍👧 Sunteți părinte?'),
         h('span', { class: 'muted small' }, 'Creați gratuit un cont pentru copilul dumneavoastră și învățați acasă, prin joacă.'),
         h('a', { class: 'btn btn-lg', href: '/familie' }, 'Creează cont de părinte')),
+      oferta,
       h('p', { class: 'muted small', style: { textAlign: 'center', marginTop: '10px' } }, 'Pentru școli: conturile profesorilor le creează directorul sau administratorul școlii.'),
       legal(),
     ),

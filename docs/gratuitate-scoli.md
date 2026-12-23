@@ -1,11 +1,12 @@
-# Gratuitatea pentru școli: structura propusă (de aprobat de Flavian înainte de implementare)
+# Gratuitatea pentru școli: structura (aprobată de Flavian)
 
-Cerut de Flavian, 23 decembrie 2026. Starea: **plan**, nimic implementat încă. Întrebările deschise sunt la final.
+Cerut de Flavian, 23 decembrie 2026. Starea: **aprobat, în lucru**. Deciziile lui Flavian (23 dec.) sunt în secțiunea „Decizii”.
 
 ## Ce primește școala
 
-- 2 conturi de învățător, 60 de elevi, **45 de zile** (recomandare; în discuție 30 / 45 / 60), gratuit, fără card.
-- O singură dată pe școală: unitatea de învățământ e identificată după **codul SIIIR**, nu după email.
+- 2 conturi de învățător, 60 de elevi, **45 de zile**, gratuit, fără card.
+- Școala e identificată după **codul SIIIR**. Dacă alt învățător de la aceeași unitate se înscrie, primește și el
+  o gratuitate (încă 2 învățători + 60 de elevi, 45 de zile), ca un cont separat al aceleiași unități.
 - La final, școala trece pe „expirat”: datele rămân, elevii și învățătorii nu se șterg; jocurile și lecțiile
   se opresc până la o licență (cod de activare sau contract). Licențele de acum (`server/licente.js`) rămân neschimbate.
 
@@ -43,14 +44,13 @@ Cerut de Flavian, 23 decembrie 2026. Starea: **plan**, nimic implementat încă.
 
 ## Siguranță
 
-- Limită de înscrieri pe rețea și pe email (ca la familii), fără conturi duble pe același cod SIIIR.
+- Limită de înscrieri pe rețea și pe email (ca la familii); un email = un singur cont de învățător.
 - Al doilea învățător intră doar cu linkul de invitație (expiră în 7 zile, o singură folosire).
 
-## Întrebări deschise
+## Decizii (Flavian, 23 decembrie 2026)
 
-1. Durata: 30, 45 sau 60 de zile? (recomandare: 45)
-2. Dacă școala are deja cont (alt învățător a folosit gratuitatea), ce vede al doilea care încearcă?
-3. „Numărul profesorului” = numele și prenumele, sau un alt număr (ex. de legitimație)?
-4. Cine e administratorul școlii în aplicație: învățătorul care face contul sau vrem și directorul?
-5. Școlile gimnaziale și liceele (fără clase primare) apar în listă sau doar cele cu CP–IV?
-6. Pornește acum (în perioada de test) sau doar la lansare, ca proba de 7 zile pentru familii?
+1. Durata: **45 de zile**.
+2. Școală care are deja cont: **primește și ea o a doua gratuitate** (cont separat la aceeași unitate).
+3. Pornire: **doar la lansare** (comutator `SCOLI_GRATUIT=da`, implicit oprit cât suntem în teste).
+4. Administratorul școlii: **cel care face contul**; directorul poate fi invitat ulterior.
+5. „Numărul profesorului” = numele și prenumele (plus email și telefon).

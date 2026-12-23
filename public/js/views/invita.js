@@ -1,6 +1,7 @@
 // „Invită un coleg”: pagina învățătorului (trimite invitații) și pagina colegului invitat (își face contul).
 import { api } from '../api.js';
 import { h, card, pageHead, toast, fieldEl, formValues, fmtDate } from '../ui.js';
+import { alegeScoala, configScoli } from './inscriere-scoala.js';
 
 const STARE = { trimisa: ['⏳', 'Trimisă'], acceptata: ['✅', 'Și-a făcut cont'], expirata: ['⌛', 'Expirată'] };
 
@@ -55,13 +56,13 @@ export async function invitaPagina() {
   });
   await incarca();
   return h('div', {},
-    pageHead('🤝 Invită un coleg', { sub: 'Știi un învățător din altă școală căruia i-ar plăcea jocurile? Trimite-i o invitație: școala lui primește o lună gratuită, cu toate jocurile.' }),
+    pageHead('🤝 Invită un coleg', { sub: 'Știi un învățător din altă școală căruia i-ar plăcea jocurile? Trimite-i o invitație: școala lui primește 45 de zile gratuite, pentru 2 învățători și 60 de elevi.' }),
     h('div', { class: 'grid grid-2' },
       card('Trimite o invitație', h('div', { class: 'stack' }, form, info)),
       card('Cum funcționează', h('ol', { class: 'small', style: { margin: 0, paddingLeft: '18px', lineHeight: 1.7 } },
         h('li', {}, 'Colegul primește un link pe email (dacă emailurile nu sunt pornite, i-l trimiți tu, pe WhatsApp).'),
-        h('li', {}, 'Își scrie numele, școala și o parolă: contul e gata într-un minut.'),
-        h('li', {}, 'Școala lui are o lună gratuită: își adaugă clasa și elevii și joacă la tablă.'),
+        h('li', {}, 'Își alege școala din listă, își scrie numele și o parolă: contul e gata într-un minut.'),
+        h('li', {}, 'Școala lui are 45 de zile gratuite: își adaugă clasa și elevii și joacă la tablă.'),
         h('li', {}, 'Linkul e valabil 30 de zile și merge o singură dată.')))),
     card('Invitațiile tale', lista));
 }
@@ -75,21 +76,23 @@ export async function invitatiePagina(token, { gata, autPage }) {
     return autPage('Invitație', [h('p', { class: 'form-error' }, ex.message), h('p', {}, h('a', { href: '/autentificare' }, 'Mergi la autentificare'))]);
   }
   const err = h('div', { class: 'form-error' });
-  const form = h('form', { class: 'form' },
-    h('p', {}, h('b', {}, d.de_la), d.scoala_de_la ? ` (${d.scoala_de_la})` : '', ` te invită pe platformă. Școala ta primește ${d.zile} de zile gratuite, cu toate jocurile.`),
+  const scoala = alegeScoala(await configScoli());
+  const form = h('form', { class: 'form sc-form' },
+    h('p', {}, h('b', {}, d.de_la), d.scoala_de_la ? ` (${d.scoala_de_la})` : '', ` te invită pe platformă. Școala ta primește ${d.zile} de zile gratuite, pentru 2 învățători și 60 de elevi.`),
     fieldEl({ name: 'nume', label: 'Numele tău', required: true, value: d.nume || '' }),
     fieldEl({ name: 'email', label: 'Email', value: d.email, disabled: true }),
-    fieldEl({ name: 'scoala', label: 'Școala ta', required: true, placeholder: 'Școala Gimnazială nr. 1' }),
-    h('div', { class: 'field-row' }, fieldEl({ name: 'localitate', label: 'Localitatea', required: true }), fieldEl({ name: 'judet', label: 'Județul' })),
+    fieldEl({ name: 'telefon', label: 'Telefon', type: 'tel', placeholder: '0722 123 456' }),
+    h('h3', {}, 'Școala ta'),
+    scoala.el,
     fieldEl({ name: 'parola', label: 'Alege o parolă (cel puțin 8 caractere)', type: 'password', required: true }),
     h('label', { class: 'acord' }, h('input', { type: 'checkbox', name: 'acord', required: true }), h('span', {}, 'Am citit și sunt de acord cu ', h('a', { href: '/termeni', target: '_blank' }, 'Termenii și condițiile'), ' și cu ', h('a', { href: '/confidentialitate', target: '_blank' }, 'Politica de confidențialitate'), '.')),
     err,
-    h('button', { class: 'btn btn-primary btn-block', type: 'submit' }, '🚀 Încep luna gratuită'));
+    h('button', { class: 'btn btn-primary btn-block', type: 'submit' }, '🚀 Încep perioada gratuită'));
   form.addEventListener('submit', async (e) => {
     e.preventDefault();
     err.textContent = '';
-    const v = formValues(form);
     try {
+      const v = { ...formValues(form), ...scoala.valoare() };
       await api.post(`/invitatie/${encodeURIComponent(token)}`, { ...v, acord: !!form.querySelector('[name=acord]').checked });
       toast('Bun venit! Contul și școala ta sunt gata. Începe prin a adăuga clasa.');
       gata();

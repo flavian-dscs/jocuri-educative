@@ -1,6 +1,7 @@
 'use strict';
 // „Invită un coleg”: un învățător trimite un link unui coleg din altă școală. Colegul își face singur contul,
-// iar școala lui primește o lună de încercare (licență „demo”). Linkul merge o singură dată, 30 de zile.
+// iar școala lui primește perioada gratuită pentru școli (2 învățători, 60 de elevi, 45 de zile; vezi scoli.js).
+// Linkul merge o singură dată, 30 de zile.
 const crypto = require('node:crypto');
 const express = require('express');
 const { one, all, run, tx, log, db } = require('./db');
@@ -21,7 +22,7 @@ db.exec(`CREATE TABLE IF NOT EXISTS invitatii (
 )`);
 
 const ZILE_VALABILA = 30;
-const ZILE_INCERCARE = 30;
+const ZILE_INCERCARE = require('./scoli').ZILE_GRATUIT;
 const MAX_PE_LUNA = 10;
 const adresa = (req) => (process.env.PUBLIC_URL || `${req.protocol}://${req.get('host')}`).replace(/\/$/, '');
 const azi = () => new Date().toISOString().slice(0, 10);
@@ -68,8 +69,8 @@ prof.post('/invitatii', requireUser, async (req, res) => {
       await E.trimite({
         to: email,
         subject: `${req.user.name} te invită pe platforma sKOOLplay`,
-        html: E.sablon('Te invită un coleg', `<p>${salut}</p><p><b>${E.esc(req.user.name)}</b>${org ? ` (${E.esc(org.name)})` : ''} folosește la clasă <b>sKOOLplay</b>: jocuri pe tabla interactivă pentru ultimele 5–10 minute ale orei, cu lecțiile din programa claselor 0–IV.</p><p>Te invită să le încerci și tu: școala ta primește <b>o lună gratuită</b>. Linkul e valabil ${ZILE_VALABILA} de zile.</p>`, link, 'Încep luna gratuită'),
-        text: `${req.user.name} te invită pe platforma sKOOLplay (o lună gratuită pentru școala ta): ${link}`,
+        html: E.sablon('Te invită un coleg', `<p>${salut}</p><p><b>${E.esc(req.user.name)}</b>${org ? ` (${E.esc(org.name)})` : ''} folosește la clasă <b>sKOOLplay</b>: jocuri pe tabla interactivă pentru ultimele 5–10 minute ale orei, cu lecțiile din programa claselor 0–IV.</p><p>Te invită să le încerci și tu: școala ta primește gratuit <b>${ZILE_INCERCARE} de zile</b>, pentru 2 învățători și 60 de elevi. Linkul e valabil ${ZILE_VALABILA} de zile.</p>`, link, 'Încep perioada gratuită'),
+        text: `${req.user.name} te invită pe platforma sKOOLplay (${ZILE_INCERCARE} de zile gratuite pentru școala ta): ${link}`,
       });
       trimis = true;
     } catch {
@@ -97,20 +98,25 @@ pub.post('/invitatie/:token', (req, res) => {
   const i = valida(req.params.token);
   const b = req.body || {};
   const nume = str(b.nume, 'Numele tău', { max: 100 });
-  const scoala = str(b.scoala, 'Numele școlii', { max: 150 });
-  const localitate = str(b.localitate, 'Localitatea', { max: 80 });
-  const judet = str(b.judet, 'Județul', { required: false, max: 40 }) || null;
+  // școala aleasă din lista oficială (județ → localitate → școală) sau scrisă de mână, dacă nu e în listă
+  const S = require('./scoli');
+  const dinLista = b.cod ? S.lista().dupaCod.get(String(b.cod)) : null;
+  if (b.cod && !dinLista) throw new HttpError(400, 'Școala aleasă nu mai e în listă. Alege-o din nou.');
+  const scoala = dinLista ? dinLista.n : str(b.scoala, 'Numele școlii', { max: 150 });
+  const localitate = dinLista ? dinLista.l : str(b.localitate, 'Localitatea', { max: 80 });
+  const judet = dinLista ? dinLista.j : str(b.judet, 'Județul', { required: false, max: 40 }) || null;
+  const tel = b.telefon ? String(b.telefon).replace(/[^\d+]/g, '').slice(0, 15) : null;
   validatePassword(b.parola);
   if (!b.acord) throw new HttpError(400, 'Ca să continui, bifează acordul cu Termenii și Politica de confidențialitate.');
   if (one('SELECT id FROM users WHERE email = ?', i.email)) throw new HttpError(409, 'Există deja un cont cu acest email. Intră în cont din pagina de autentificare.');
   const userId = tx(() => {
-    const o = run('INSERT INTO organizations (name, type, city, county, email, notes) VALUES (?, ?, ?, ?, ?, ?)', scoala, 'scoala', localitate, judet, i.email, `Creată prin invitația unui coleg (utilizatorul #${i.de_la}).`);
-    const orgId = Number(o.lastInsertRowid);
-    run(
-      `INSERT INTO licenses (org_id, plan, max_students, max_teachers, starts_on, ends_on, notes) VALUES (?, 'demo', 60, 3, ?, ?, ?)`,
-      orgId, azi(), plusZile(ZILE_INCERCARE), 'O lună de încercare, din invitația unui coleg.',
+    const o = run(
+      "INSERT INTO organizations (name, type, city, county, email, phone, notes, siiir, siiir_pj, gratuit_la, de_verificat) VALUES (?, 'scoala', ?, ?, ?, ?, ?, ?, ?, date('now'), ?)",
+      scoala, localitate, judet, i.email, tel, `Creată prin invitația unui coleg (utilizatorul #${i.de_la}).`, dinLista?.c ?? null, dinLista ? (dinLista.s === 'AR' ? dinLista.p : dinLista.c) ?? null : null, dinLista ? 0 : 1,
     );
-    const u = run("INSERT INTO users (email, name, password_hash, must_change_password, acord_la) VALUES (?, ?, ?, 0, datetime('now'))", i.email, nume, hashPassword(b.parola));
+    const orgId = Number(o.lastInsertRowid);
+    S.licentaGratuita(orgId);
+    const u = run("INSERT INTO users (email, name, phone, password_hash, must_change_password, acord_la) VALUES (?, ?, ?, ?, 0, datetime('now'))", i.email, nume, tel, hashPassword(b.parola));
     const id = Number(u.lastInsertRowid);
     run("INSERT INTO org_members (org_id, user_id, role) VALUES (?, ?, 'director')", orgId, id);
     run("UPDATE invitatii SET folosita_la = datetime('now'), org_noua = ? WHERE token = ?", orgId, i.token);

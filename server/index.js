@@ -126,6 +126,10 @@ function createApp() {
   const adeverinta = require('./adeverinta');
   app.use('/api', adeverinta.pub); // fără cont: verificarea unei adeverințe după cod
   app.use('/api', adeverinta.prof);
+  const scoli = require('./scoli');
+  app.use('/api', scoli.pub); // fără cont: lista școlilor, „Încercați gratuit”, linkul de invitație al colegului
+  app.use('/api', scoli.prof);
+  app.use('/api/platform', scoli.admin); // școlile înscrise gratuit, cu datele de contact
   const invitatii = require('./invitatii');
   app.use('/api', invitatii.pub); // fără cont: colegul invitat își face contul
   app.use('/api', invitatii.prof);
@@ -191,6 +195,8 @@ if (require.main === module) {
   // rezumatul de seară pentru părinți (aplicația pentru familii): verificăm la fiecare 10 minute
   // mementouri pe email cu 30 și 7 zile înainte să expire licența unei școli (verificăm de câteva ori pe zi)
   const memLic = () => require('./licente').mementouri().catch((e) => console.error('Mementouri licențe:', e.message));
+  // 🏫 școlile înscrise gratuit: „mai aveți 3 / 2 / 1 zile” (email către învățătorii școlii)
+  setInterval(() => require('./scoli').mementouri().catch((e) => console.error('Mementouri școli:', e.message)), 30 * 60e3).unref();
   setTimeout(memLic, 60e3).unref();
   setInterval(memLic, 6 * 3600e3).unref();
   require('./copii-siguranta').porneste(); // o copie de siguranță a bazei de date în fiecare zi

@@ -1,6 +1,7 @@
 // Portalul școlii: director, diriginți / învățători, profesori.
 import { api } from '../api.js';
 import { bandaCalendar, alegereVacanta } from '../calendar-ui.js';
+import { cardGratuit } from './inscriere-scoala.js';
 import {
   h,
   card,
@@ -65,7 +66,8 @@ function licenseNotice(info) {
   const st = info.license;
   if (st.license?.plan === 'demo' && ['activa', 'expira_curand'].includes(st.status)) {
     return h('div', { class: 'card', style: { background: 'var(--good-bg)', marginBottom: '16px' } },
-      h('b', {}, `🎁 Luna gratuită: toate jocurile, până pe ${fmtDate(st.license.ends_on)} (${st.daysLeft === 1 ? 'o zi' : `${st.daysLeft} zile`}).`),
+      // ultima zi e inclusă: pe 5 februarie mai e „o zi”
+      h('b', {}, `🎁 ${info.org?.gratuit_la ? 'Perioada gratuită' : 'Luna gratuită'}: toate jocurile, până pe ${fmtDate(st.license.ends_on)} (${st.daysLeft + 1 === 1 ? 'ultima zi' : `încă ${st.daysLeft + 1} zile`}).`),
       h('div', { class: 'small' }, 'Pentru licența pe tot anul școlar, scrie-ne la contact@digitalitysmart.ro.'));
   }
   if (st.status === 'activa') return null;
@@ -89,14 +91,14 @@ export async function dashboard(ctx) {
     ctx.navigate(`/scoala/${orgId}/clasele-mele`, { replace: true });
     return h('div');
   }
-  const u = await api.get(`/orgs/${orgId}/usage`);
+  const [u, gratuit] = await Promise.all([api.get(`/orgs/${orgId}/usage`), info.org.gratuit_la ? cardGratuit(orgId) : null]);
   const st = info.license;
   const lic = st.license;
   return h(
     'div',
     {},
     pageHead(info.org.name, { sub: `Anul școlar ${info.schoolYear} · ${ROLE_LABEL[info.role]}` }),
-    licenseNotice(info),
+    gratuit || licenseNotice(info),
     h(
       'div',
       { class: 'tiles' },
@@ -293,19 +295,35 @@ export async function classes({ params, refresh }) {
   );
 }
 
-export async function myClasses({ params, user }) {
+export async function myClasses({ params, user, refresh }) {
   const orgId = params.orgId;
   const [info, { classes }] = await Promise.all([loadOrg(orgId), api.get(`/orgs/${orgId}/classes?mine=1`)]);
   const homeroom = classes.filter((c) => c.homeroom_user_id === user.id);
   const teaching = classes.filter((c) => c.homeroom_user_id !== user.id);
+  // perioada gratuită: al doilea învățător își face singur clasa
+  const gratuit = info.org.gratuit_la ? await cardGratuit(orgId) : null;
+  const poateFaceClasa = info.org.gratuit_la && info.role === 'profesor';
+  const clasaNoua = () => formModal({
+    title: 'Clasa mea',
+    fields: [{ row: [
+      { name: 'grade', label: 'Clasa', type: 'select', options: GRADES.filter(([g]) => g <= 4), value: 0 },
+      { name: 'letter', label: 'Litera (opțional)', placeholder: 'A' },
+    ] }],
+    onSubmit: async (v, m) => {
+      await api.post(`/orgs/${orgId}/classes`, v);
+      m.close();
+      toast('Clasa a fost creată. Acum adăugați elevii.');
+      refresh();
+    },
+  });
   return h(
     'div',
     {},
-    pageHead('Clasele mele', { sub: info.org.name }),
+    pageHead('Clasele mele', { sub: info.org.name, actions: poateFaceClasa ? [h('button', { class: 'btn btn-primary', onclick: clasaNoua }, '+ Clasa mea')] : [] }),
     bandaCalendar(orgId),
-    licenseNotice(info),
+    gratuit || licenseNotice(info),
     !classes.length
-      ? card(null, h('div', { class: 'empty' }, 'Nu ești încă alocat(ă) la nicio clasă. Directorul școlii sau dirigintele clasei te poate adăuga.'))
+      ? card(null, h('div', { class: 'empty' }, poateFaceClasa ? 'Începeți prin a vă adăuga clasa: butonul „+ Clasa mea”, sus.' : 'Nu ești încă alocat(ă) la nicio clasă. Directorul școlii sau dirigintele clasei te poate adăuga.'))
       : null,
     homeroom.length ? card('Clase la care sunt diriginte / învățător', classesTable(homeroom)) : null,
     teaching.length ? card('Clase la care predau', classesTable(teaching)) : null,

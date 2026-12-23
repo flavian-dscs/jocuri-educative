@@ -369,7 +369,8 @@ async function mementouri() {
       `SELECT l.*, o.name AS org_name FROM licenses l JOIN organizations o ON o.id = l.org_id
        WHERE l.status = 'activa' AND o.active = 1 AND l.starts_on <= ? AND l.ends_on >= ? AND l.ends_on <= ?
          AND NOT EXISTS (SELECT 1 FROM licenses n WHERE n.org_id = l.org_id AND n.status = 'activa' AND n.ends_on > l.ends_on)
-         AND NOT EXISTS (SELECT 1 FROM licente_mementouri m WHERE m.license_id = l.id AND m.tip = ?)`,
+         AND NOT EXISTS (SELECT 1 FROM licente_mementouri m WHERE m.license_id = l.id AND m.tip = ?)
+         AND NOT (l.plan = 'demo' AND o.gratuit_la IS NOT NULL)`, // perioada gratuită are mementourile ei (3, 2, 1 zile), în scoli.js
       d, d, plusZile(d, zile), tip,
     );
     for (const l of lic) {

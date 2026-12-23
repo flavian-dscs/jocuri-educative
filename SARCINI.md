@@ -158,6 +158,12 @@ Tot ce a cerut Flavian și nu e încă gata. Ordinea e cea confirmată; ce e „
   un test de cunoștințe la început și același tip de test după 6–8 săptămâni, pe aceeași materie.
   Comparăm progresul celor două grupuri și urmărim ce funcții ajută cu adevărat (recapitularea, lecțiile Complete, jocurile).
   Datele copiilor se folosesc anonimizat. Rezultatul îl folosim la școli, la minister și la părinți.
+- [ ] **Gratuitatea pentru școli** (45 de zile, 2 învățători, 60 de elevi; `docs/gratuitate-scoli.md`): pornește singură
+  la lansare (sau `SCOLI_GRATUIT=da` pe Render). Înainte de lansare: **lista oficială a școlilor** (SIIIR, data.gov.ro →
+  „Rețeaua școlară”), salvată ca CSV și importată cu `node scripts/scoli-import.mjs <fisier.csv>`, apoi commit
+  `server/date/scoli.json.gz`. Din mediul de lucru al lui Claude, data.gov.ro și siiir.edu.ro nu răspund (blochează
+  conexiunile din afara țării), așa că fișierul îl descarcă Flavian. Opțional: `EMAIL_ECHIPA` = adresa care primește
+  anunțul fiecărei școli noi (implicit contact@digitalitysmart.ro).
 
 ## Kooli (asistentul)
 

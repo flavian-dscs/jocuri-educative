@@ -208,12 +208,14 @@ router.get('/:orgId/classes', (req, res) => {
 
 router.post('/:orgId/classes', (req, res) => {
   const org = getOrg(req.params.orgId);
-  requireOrgAdmin(req.user, org.id);
+  // în perioada gratuită, și al doilea învățător își face singur clasa (el e învățătorul ei)
+  const invatatorGratuit = org.gratuit_la && orgRole(req.user, org.id) === 'profesor';
+  if (!invatatorGratuit) requireOrgAdmin(req.user, org.id);
   const body = req.body || {};
   const grade = int(body.grade, 'Clasa', { min: 0, max: 12 });
   const letter = (str(body.letter, 'Litera', { required: false, max: 10 }) || '').toUpperCase();
   const schoolYear = str(body.school_year || currentSchoolYear(), 'An școlar', { max: 9 });
-  const homeroom = body.homeroom_user_id ? Number(body.homeroom_user_id) : null;
+  const homeroom = invatatorGratuit ? req.user.id : body.homeroom_user_id ? Number(body.homeroom_user_id) : null;
   if (homeroom && !one('SELECT 1 AS x FROM org_members WHERE org_id = ? AND user_id = ? AND active = 1', org.id, homeroom)) {
     throw new HttpError(400, `${homeroomTitle(grade)}ul ales nu face parte din școală.`);
   }
