@@ -19,6 +19,9 @@ const FUNDALURI = {
 };
 const ZI = [['#fff4d6', '#ffe0b8'], ['#e4f4ff', '#c9e6ff'], ['#eafbe7', '#cdf1c6'], ['#fde8f3', '#f8cfe5'], ['#efe9ff', '#dcd1ff'], ['#fff1e6', '#ffd9bf']];
 const ANIM = ['pov-a-pluteste', 'pov-a-leagana', 'pov-a-sare', 'pov-a-respira'];
+// sunetele dragonilor din poveștile de noapte bună: huruit blând (cum ar „vorbi” rudele lor reale, reptilele și păsările), fără răget
+const SUNET_DRAGON = { 'n4-071': 'jarisor', 'n3-071': 'fumel', 'n3-075': 'zurela', 'n4-074': 'zamfir', 'n4-076': 'dragonita-de-mare', 'n4-079': 'nametel', 'n1-079': 'fumulet', 'n3-078': 'zmeu-dragon' };
+const ESTE_DRAGON = /🐉|🐲/;
 const CHEIE_NOAPTE = 'je:noapte';
 
 const faraEmoji = (t) => String(t ?? '').replace(/\p{Extended_Pictographic}|\uFE0F|\u200D|[\u{1F1E6}-\u{1F1FF}]/gu, ' ').replace(/\s+/g, ' ').trim();
@@ -215,13 +218,32 @@ export async function raftPovesti(c, ctx, { tab = 'carti', clasa = null } = {}) 
 }
 
 // ------------------------------------------------------------------ cartea deschisă
-function scenaEl(scena, cheie, noapte) {
+function scenaEl(scena, cheie, noapte, sunet = null) {
   const em = String(scena || '').split(/\s+/).filter(Boolean);
   const mare = em.length <= 1 ? 'm1' : em.length === 2 ? 'm2' : em.length === 3 ? 'm3' : 'm4';
   return h('div', { class: `pov-scena ${mare} ${noapte ? 'lenta' : ''}` }, em.map((e, i) => h('span', {
-    class: `pov-em ${ANIM[hash(e + cheie + i) % ANIM.length]}`,
+    class: `pov-em ${ANIM[hash(e + cheie + i) % ANIM.length]} ${sunet && ESTE_DRAGON.test(e) ? 'cu-sunet' : ''}`,
     style: { '--i': String(i), '--d': `${2.6 + (hash(e + i) % 9) / 4}s` },
+    // dragonul din imagine: la atingere își „spune” sunetul
+    ...(sunet && ESTE_DRAGON.test(e) ? { onclick: sunet, title: 'Atinge dragonul' } : {}),
   }, e)));
+}
+/** Sunetul dragonului din poveste (încet, sub voce): o dată la prima pagină unde apare și la atingere. */
+function sunetDragon(carte) {
+  const fisier = SUNET_DRAGON[carte.id];
+  if (!fisier) return null;
+  const a = new Audio(`/audio/sunete/dragoni/${fisier}.mp3`);
+  a.preload = 'auto';
+  a.volume = 0.45;
+  const prima = carte.pagini.findIndex((p) => ESTE_DRAGON.test(p.scena || ''));
+  return {
+    prima: prima < 0 ? 0 : prima,
+    canta() {
+      a.currentTime = 0;
+      a.play().catch(() => {});
+    },
+    opreste: () => a.pause(),
+  };
 }
 function stele(nr = 26) {
   return h('div', { class: 'pov-cer', 'aria-hidden': 'true' },
@@ -241,6 +263,12 @@ export function citestePoveste(c, carte, ctx, opt = {}) {
   let v = blocat && opt.voce ? opt.voce : voceAleasa(c);
   const voce = cititor(c, ctx);
   voce.viteza = noapte ? 0.92 : 1;
+  const dragon = sunetDragon(carte);
+  let dragonAuzit = false;
+  if (dragon) {
+    const elibereaza = voce.elibereaza.bind(voce);
+    voce.elibereaza = () => (dragon.opreste(), elibereaza());
+  }
   let idx = Math.min(startPagina, pagini.length - 1);
   let auto = noapte || c.grade === 0 || localStorage.getItem(`je:pov-auto:${c.id}`) !== '0';
   let merge = false;
@@ -263,8 +291,12 @@ export function citestePoveste(c, carte, ctx, opt = {}) {
     const prop = propPagina();
     textEl.replaceChildren(...prop.map((t, i) => h('span', { class: 'pov-prop', onclick: () => citeste(i) }, t, ' ')));
     nrEl.textContent = `${idx + 1} / ${pagini.length}`;
-    const scena = scenaEl(p.scena, carte.id + idx, noapte);
+    const scena = scenaEl(p.scena, carte.id + idx, noapte, dragon && (() => dragon.canta()));
     carteEl.replaceChildren(scena);
+    if (dragon && !dragonAuzit && idx === dragon.prima) {
+      dragonAuzit = true;
+      setTimeout(() => dragon.canta(), 350);
+    }
     carteEl.classList.remove('din-dreapta', 'din-stanga');
     void carteEl.offsetWidth;
     if (directie) carteEl.classList.add(directie > 0 ? 'din-dreapta' : 'din-stanga');

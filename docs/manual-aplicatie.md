@@ -139,6 +139,7 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
 - **Kooli** răspunde din manual și pune linkurile spre articole.
 - **🐣 Mascota clasei**: „✏️ Schimbă mascota” (alt animăluț sau alt nume, cu același progres).
 - **Teme pentru acasă la clasa pregătitoare**: se aleg lecțiile CP (și la biletul de ieșire și la fișele de lucru).
+- **Povești de noapte bună (acasă)**: dragonii din cele 8 povești cu dragoni au un sunet blând (la prima apariție și la atingere).
 - **Fișele pentru ședință**: mesajul și observațiile se salvează în cont și se văd de pe orice calculator; observațiile
   unui copil apar și pe fișele tipărite pentru toată clasa.
 - **🧾 ALOP și CFP**: cheltuielile, de la propunere la plată, cu viza CFP, aprobarea directorului, registrul vizelor și
