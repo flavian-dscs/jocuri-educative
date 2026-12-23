@@ -1063,7 +1063,7 @@ router.get('/copii/:id/trasee-mele/tura/:tura/intrebare', (req, res) => res.json
 router.post('/copii/:id/trasee-mele/tura/:tura/raspuns', (req, res) => res.json(TC.raspunde(copilul(req), req.params.tura, req.body?.ales)));
 router.post('/copii/:id/trasee-mele/tura/:tura/gata', (req, res) => res.json(TC.gata(copilul(req), req.params.tura)));
 
-// ---------- De-a meseriile (20 de meserii × 10 niveluri): ture de 5–10 sarcini, uniforma la prima tură perfectă ----------
+// ---------- De-a meseriile (25 de meserii × 50 de niveluri, în 5 trepte): ture de 5–12 sarcini, uniforma la prima tură perfectă ----------
 const Me = require('../meserii');
 router.get('/copii/:id/meserii', (req, res) => {
   const s = copilul(req);

@@ -1,7 +1,8 @@
 'use strict';
 // 🏙️ Orașul Isteț: copilul conduce o mașinuță printr-un oraș 3D, cu Kooli în dreapta.
 // Etapa 1, centrul: 20 de clădiri (4 coloane × 5 rânduri): Casa mea (de aici pornește), Gara și 18 clădiri cu câte
-// o meserie: 13 din „De-a meseriile” și 5 meserii noi (bibliotecar, casier, farmacist, brutar, ghid de muzeu).
+// o meserie: 13 din „De-a meseriile” și 5 meserii noi (bibliotecar, casier, farmacist, brutar, ghid de muzeu; bibliotecarul
+// și marinarul sunt acum și în „De-a meseriile”, dar în oraș își păstrează întrebările, doar uniforma vine de acolo).
 // Etapa 2, cartierele, cu trenul de la Gară (4 × 2 locuri fiecare: gara cartierului, 6 meserii și un loc de vizitat):
 //  🌳 Parcul și Lacul, ⚓ Portul și Aeroportul, 🌾 Satul de lângă oraș: 7 meserii din „De-a meseriile” și 11 noi.
 //  Cartierele se deschid cu stelele de oraș. În garajul de acasă: vehicule noi și culori, cu bănuți.
@@ -140,14 +141,17 @@ const CLADIRI = CARTIERE.flatMap((k) => k.locuri.map(([id, icon, nume, meserie, 
 const CLADIRE = new Map(CLADIRI.map((c) => [c.id, c]));
 const CARTIER = new Map(CARTIERE.map((k) => [k.id, k]));
 const GARI = new Set(['gara', 'gara-parc', 'gara-port', 'gara-sat']);
-const VECHI = new Map(Me.MESERII.map((m) => [m.id, m]));
 const NOUA = new Map(NOI.map((m) => [m.id, m]));
+// bibliotecarul și marinarul au venit întâi în oraș, apoi și în „De-a meseriile”: în oraș rămân cu întrebările lor,
+// dar prima tură perfectă dă și aici uniforma meseriei
+const VECHI = new Map(Me.MESERII.filter((m) => !NOUA.has(m.id)).map((m) => [m.id, m]));
+const UNIFORMA = new Map(Me.MESERII.map((m) => [m.id, m.uniforma]));
 /** Meseria (veche sau nouă) cu clădirea ei. */
 function meserie(id) {
   const c = CLADIRI.find((x) => x.meserie === id);
   if (!c) return null;
   const v = VECHI.get(id);
-  const m = v ? { id, icon: v.icon, nume: v.nume, insigna: v.insigna, uniforma: v.uniforma } : { ...NOUA.get(id), uniforma: null };
+  const m = v ? { id, icon: v.icon, nume: v.nume, insigna: v.insigna, uniforma: v.uniforma } : { ...NOUA.get(id), uniforma: UNIFORMA.get(id) || null };
   return { ...m, cladire: c.id, cartier: c.cartier, noua: !v };
 }
 const MESERII_ORAS = CLADIRI.filter((c) => c.meserie).map((c) => meserie(c.meserie));
@@ -209,7 +213,7 @@ function urmatoarea(r, deLa, folosite) {
 function intrebari(m, g, bune, r) {
   const n = pePrag(g);
   const tipuri0 = m.noua ? SARCINI_NOI[m.id] : Me.SARCINI[m.id];
-  const nivel = Math.min(Me.NR_NIVELE, 1 + bune); // întrebările cresc cu turele bune (ca nivelurile din „De-a meseriile”)
+  const nivel = Math.min(10, 1 + bune); // întrebările cresc cu turele bune (ca primele 10 niveluri din „De-a meseriile”)
   return Me.cuNivel(nivel, () => {
     const out = [];
     const vazute = new Set();

@@ -164,6 +164,12 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
 ## Ce e nou
 
 ### v128 (încă nepublicată)
+- **👷 De-a meseriile: 25 de meserii și 50 de niveluri (acasă)**. Meserii noi: 🦷 dentist, 📚 bibliotecar, 🌲 pădurar,
+  ⚓ marinar, 🎭 actor, fiecare cu uniforma și insigna ei. Fiecare meserie are acum 50 de niveluri, în 5 trepte de câte 10
+  (🧰 de bază, 🥉 bronz, 🥈 argint, 🥇 aur, 💎 diamant); la fiecare treaptă, o abilitate nouă (socoteli în doi pași, ochi de
+  expert, grupe și împărțeli, detectivul meseriei), iar nivelurile 10, 20… sunt „🏆 Tura mare”. Până la 12 sarcini pe tură,
+  numere în programa clasei, cronometrul nu scade sub 20 s. Insigne la 5, 10, 20, 30, 40, 50. Nivelurile 1–10 au rămas la
+  fel, cu stelele copiilor. Alegerea nivelului: file pe trepte.
 - **💰 O singură monedă acasă: bănuții** (decizia lui Flavian, 23 dec. 2026). Orice răspuns bun aduce bănuți, cu limită pe
   zi în fiecare joc; cu ei se cumpără orice, din orice joc. Bătălia Culorilor: cristalele au devenit bănuți (1 la 1,
   `mutaCristale` la pornire), Laboratorul dă 1 bănuț la fiecare răspuns bun, cel mult 10 pe zi; armele, abilitățile și

@@ -223,7 +223,19 @@
   .f-meserie.legenda { border-color: #a855f7; box-shadow: 0 4px 0 #a855f7; }
   .f-nivel-bara { width: 80%; height: 7px; border-radius: 99px; background: #e2e8f0; overflow: hidden; margin-top: 2px; }
   .f-nivel-bara span { display: block; height: 100%; background: linear-gradient(90deg, #22c55e, #f5b82e); border-radius: 99px; }
-  .f-niveluri { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 10px; }
+  .f-niveluri { display: grid; grid-template-columns: repeat(auto-fill, minmax(112px, 1fr)); gap: 10px; }
+  .f-trepte { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; margin: 6px 0 4px; }
+  .f-treapta { border: 3px solid #e3e7ef; background: #fff; border-radius: 14px; padding: 6px 2px; display: grid; justify-items: center; gap: 1px; font: inherit; cursor: pointer; box-shadow: 0 3px 0 #e3e7ef; min-width: 0; }
+  .f-treapta .ic { font-size: 1.35rem; line-height: 1.1; }
+  .f-treapta b { font-size: .8rem; }
+  .f-treapta small { color: #59627a; font-size: .72rem; }
+  .f-treapta.aleasa { border-color: #1f5fd1; box-shadow: 0 3px 0 #1f5fd1; background: #eff6ff; }
+  .f-treapta.gata { border-color: #22c55e; }
+  .f-treapta.gata.aleasa { box-shadow: 0 3px 0 #22c55e; }
+  .f-treapta.inchisa { opacity: .6; }
+  .f-treapta-nume { margin: 2px 0 8px; font-weight: 700; }
+  .f-nivel.mare { background: linear-gradient(#fff, #fffbeb); }
+  .f-nivel b { text-align: center; line-height: 1.15; }
   .f-nivel { border: 3px solid #e3e7ef; background: #fff; border-radius: 18px; padding: 10px 6px; display: grid; justify-items: center; gap: 2px; font: inherit; cursor: pointer; box-shadow: 0 4px 0 #e3e7ef; }
   .f-nivel .nr { width: 40px; height: 40px; border-radius: 50%; display: grid; place-items: center; background: #1f5fd1; color: #fff; font-weight: 900; font-size: 1.2rem; }
   .f-nivel small { color: #59627a; }
@@ -251,6 +263,11 @@
   .f-meserie-scena.postas { background: linear-gradient(#dbeafe, #fefce8); }
   .f-meserie-scena.fotbalist { background: linear-gradient(#bbf7d0, #ecfdf5); }
   .f-meserie-scena.muzician { background: linear-gradient(#ede9fe, #fff7ed); }
+  .f-meserie-scena.dentist { background: linear-gradient(#e0f2fe, #f0fdfa); }
+  .f-meserie-scena.bibliotecar { background: linear-gradient(#fef3c7, #fdf4ff); }
+  .f-meserie-scena.padurar { background: linear-gradient(#bbf7d0, #f0fdf4); }
+  .f-meserie-scena.marinar { background: linear-gradient(#bae6fd, #e0f2fe); }
+  .f-meserie-scena.actor { background: linear-gradient(#fecaca, #fef3c7); }
   .f-meserie-scena .fundal { position: absolute; right: 10px; top: 6px; font-size: 2.6rem; opacity: .35; }
   .f-meserie-obiect { font-size: 3rem; line-height: 1.1; max-width: 60%; text-align: center; word-break: break-word; align-self: center; }
   .f-meserie-eu { transition: transform .3s; }
@@ -259,7 +276,7 @@
   .f-meserie-eu.mare { display: flex; justify-content: center; }
   @keyframes f-sare { 50% { transform: translateY(-14px); } }
   .f-meserie-progres { display: flex; justify-content: center; gap: 6px; margin: 10px 0 4px; }
-  .f-meserie-progres i { width: 28px; height: 8px; border-radius: 99px; background: #e2e8f0; }
+  .f-meserie-progres i { width: 28px; min-width: 10px; flex: 0 1 28px; height: 8px; border-radius: 99px; background: #e2e8f0; }
   .f-meserie-progres i.facut { background: #1fa463; }
   .f-meserie-progres i.acum { background: #4f8df0; }
   .f-stele-mari { font-size: 2.4rem; letter-spacing: .15em; }

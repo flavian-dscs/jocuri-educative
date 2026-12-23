@@ -60,6 +60,11 @@ const LISTA = [
   ['bereta-pictor', 'cap', 'Bereta de pictor', 0, { meserie: 'pictor' }],
   ['bentita-fotbal', 'cap', 'Bentița de fotbalist', 0, { meserie: 'fotbalist' }],
   ['palarie-muzician', 'cap', 'Jobenul de muzician', 0, { meserie: 'muzician' }],
+  ['boneta-dentist', 'cap', 'Boneta de dentist', 0, { meserie: 'dentist' }],
+  ['bereta-bibliotecar', 'cap', 'Bereta de bibliotecar', 0, { meserie: 'bibliotecar' }],
+  ['palarie-padurar', 'cap', 'Pălăria de pădurar', 0, { meserie: 'padurar' }],
+  ['boneta-marinar', 'cap', 'Boneta de marinar', 0, { meserie: 'marinar' }],
+  ['palarie-actor', 'cap', 'Pălăria cu pană de actor', 0, { meserie: 'actor' }],
 
   ['ochelari-soare', 'fata', 'Ochelari de soare', 12],
   ['ochelari-rotunzi', 'fata', 'Ochelari rotunzi', 12],

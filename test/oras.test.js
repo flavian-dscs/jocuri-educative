@@ -27,8 +27,15 @@ test('harta: centrul 4 × 5 (20 de clădiri) și 3 cartiere de 4 × 2; 36 de mes
   assert.equal(O.MESERII_ORAS.length, 36);
   assert.equal(new Set(O.MESERII_ORAS.map((m) => m.id)).size, 36);
   assert.equal(O.MESERII_ORAS.filter((m) => m.noua).length, 16);
-  const vechi = require('../server/meserii').MESERII.map((m) => m.id);
+  // primele 20 de meserii din „De-a meseriile” sunt toate în oraș; dintre cele 5 venite după (dentist, bibliotecar,
+  // pădurar, marinar, actor), bibliotecarul și marinarul erau deja în oraș, cu întrebările lor, și primesc de acolo uniforma
+  const vechi = require('../server/meserii').MESERII.slice(0, 20).map((m) => m.id);
   for (const id of vechi) assert.ok(O.MESERII_ORAS.some((m) => m.id === id), `${id} din „De-a meseriile” e în oraș`);
+  for (const id of ['bibliotecar', 'marinar']) {
+    const m = O.MESERII_ORAS.find((x) => x.id === id);
+    assert.ok(m.noua && O.SARCINI_NOI[id]?.length, `${id}: în oraș, cu întrebările orașului`);
+    assert.equal(m.uniforma, require('../server/meserii').MESERII.find((x) => x.id === id).uniforma);
+  }
   for (const m of O.MESERII_ORAS) assert.ok(m.noua ? O.SARCINI_NOI[m.id]?.length : require('../server/meserii').SARCINI[m.id], `${m.id}: are întrebări`);
   assert.deepEqual(O.CARTIERE.map((k) => k.prag), [0, 6, 15, 25]);
 });

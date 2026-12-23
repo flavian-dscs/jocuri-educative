@@ -326,7 +326,8 @@ function culori(c) {
 function meserii(c) {
   const Me = require('./meserii');
   const n = [2, 3, 4, 5, 6][c.g];
-  const lista = [...Me.MESERII].sort(() => c.r() - 0.5).slice(0, n);
+  // doar primele 20 de meserii (cele de la început): așa, șirul aleatoriu al datelor demo rămâne același
+  const lista = Me.MESERII.slice(0, 20).sort(() => c.r() - 0.5).slice(0, n);
   lista.forEach((m, k) => {
     // nivelurile trecute la rând (≥ 2 stele); prima meserie e cea preferată
     const trecute = k === 0 ? [2, 3, 4, 5, 6][c.g] : c.int(1, Math.max(1, c.g + 1));
@@ -346,6 +347,21 @@ function meserii(c) {
     }
   });
   for (const k of [1, 4, 7, 10, 13]) run('INSERT INTO meserii_zi (student_id, zi, n) VALUES (?, ?, ?)', c.id, c.zi(k), c.int(1, 4));
+}
+/** Una dintre cele 5 meserii noi (dentist, bibliotecar, pădurar, marinar, actor), încercată de curând: nivelul 1–2.
+ *  Rulează după toate celelalte secțiuni (la final), ca datele de dinainte să rămână aceleași. */
+function meseriiNoi(c) {
+  const Me = require('./meserii');
+  const noi = Me.MESERII.slice(20);
+  const m = noi[c.int(0, noi.length - 1)];
+  const st = c.int(1, 3);
+  run('INSERT OR IGNORE INTO meserii_nivele (student_id, meserie, nivel, stele) VALUES (?, ?, 1, ?)', c.id, m.id, st);
+  if (st >= 2 && c.g >= 1) run('INSERT OR IGNORE INTO meserii_nivele (student_id, meserie, nivel, stele) VALUES (?, ?, 2, 1)', c.id, m.id);
+  run('INSERT OR IGNORE INTO meserii (student_id, meserie, stele, ture) VALUES (?, ?, ?, ?)', c.id, m.id, st, st >= 2 && c.g >= 1 ? 2 : 1);
+  if (st === 3) {
+    insigna(c.id, `meserie-${m.id}`, m.insigna, c.la(2, 18, 30));
+    run('INSERT OR IGNORE INTO avatar_obiecte (student_id, obiect, cumparat_at) VALUES (?, ?, ?)', c.id, m.uniforma, c.la(2, 18, 30));
+  }
 }
 
 // ---------------------------------------------------------------- 🧁 magazinul
@@ -720,6 +736,8 @@ function populeaza(ctx) {
       require('./kooli').salveaza(x.id, { intro: true, citeste: x.g >= 2 ? 1 : 0, cuvinte_min: x.g >= 2 ? 40 + 15 * x.g : null });
     });
   }
+  // meseriile noi din „De-a meseriile” (la sfârșit, ca șirul aleatoriu de mai sus să rămână același)
+  for (const fam of ctx.familii) sectiune('meserii noi', copil(ctx, fam), meseriiNoi);
   // la final: abțibildurile câștigate în jocuri (pragurile atinse de datele de mai sus)
   for (const fam of ctx.familii) sectiune('abțibilduri', copil(ctx, fam), abtibilduriJoc);
 }

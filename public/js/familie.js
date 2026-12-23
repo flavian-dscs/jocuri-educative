@@ -2497,7 +2497,8 @@ const unelteAtelier = () => ({ h, pagina, paginaCentrata, card, api, acasa, eroa
 const atelier = (c) => modul('atelier').then((A) => A.atelierEcran(unelteAtelier(), c));
 
 // =================================================================== De-a meseriile
-// Copilul alege o meserie și face o tură de lucru (5 sarcini), îmbrăcat în uniforma ei.
+// Copilul alege o meserie și face o tură de lucru (5–12 sarcini), îmbrăcat în uniforma ei. 50 de niveluri pe meserie,
+// în 5 trepte de câte 10 (la fiecare treaptă, o abilitate nouă; la nivelul 10, 20… „🏆 Tura mare”).
 const steleText = (n) => '⭐'.repeat(n) + '☆'.repeat(3 - n);
 async function meseriiEcran(c) {
   pagina(card(h('p', { class: 'f-centru' }, 'Se încarcă…')));
@@ -2512,7 +2513,7 @@ async function meseriiEcran(c) {
   const niveluri = d.meserii.reduce((n, m) => n + m.terminate, 0);
   pagina(
     h('div', { class: 'f-bara' }, h('button', { class: 'btn-mic', onclick: () => acasa(c) }, '←'), h('div', { class: 'nume' }, '👷 De-a meseriile', h('small', {}, `${castigate} din ${d.meserii.length} uniforme · ${niveluri} niveluri trecute`)), h('div', { class: 'dreapta' }, mic(c, 40))),
-    card(h('p', { class: 'f-sub f-centru' }, `Alege o meserie! Fiecare are ${d.nivele.length} niveluri, de la Ucenic la Legendă. Cu cel puțin 2 stele treci la nivelul următor, iar cu toate sarcinile corecte câștigi uniforma. ${d.banuti.ramase_azi ? `O tură bună: 💰 +${d.banuti.pe_tura} bănuți.` : 'Azi ai primit bănuții de ture; mâine primești din nou.'}`)),
+    card(h('p', { class: 'f-sub f-centru' }, `Alege o meserie! Fiecare are ${d.nivele.length} de niveluri, de la Ucenic la ${d.nivele[d.nivele.length - 1].titlu}. Cu cel puțin 2 stele treci la nivelul următor, iar cu toate sarcinile corecte câștigi uniforma. ${d.banuti.ramase_azi ? `O tură bună: 💰 +${d.banuti.pe_tura} bănuți.` : 'Azi ai primit bănuții de ture; mâine primești din nou.'}`)),
     h('div', { class: 'f-meserii' }, d.meserii.map((m) =>
       h('button', { class: `f-meserie ${m.stele === 3 ? 'castigata' : ''} ${m.terminate === d.nivele.length ? 'legenda' : ''}`, onclick: () => meserieNiveluri(c, m, d) },
         h('div', { class: 'av' }, avatar({ ...c, tinuta: { ...(c.tinuta || {}), cap: m.uniforma } }, 64), h('span', { class: 'ic' }, m.icon)),
@@ -2524,8 +2525,9 @@ async function meseriiEcran(c) {
   if (Kooli.citesteSingur && !Kooli.citesteSingur(c)) Kooli.spuneText('Ce vrei să fii azi? Alege o meserie!').catch?.(() => {});
 }
 
-/** Cele 10 niveluri ale unei meserii: stelele de la fiecare, lacăt la cele încă închise. */
-function meserieNiveluri(c, m, d) {
+/** Cele 50 de niveluri ale unei meserii, pe trepte de câte 10 (file sus): stelele de la fiecare, lacăt la cele încă
+ *  închise. Se deschide treapta nivelului de acum. */
+function meserieNiveluri(c, m, d, treapta) {
   const mesaj = h('div', {});
   const porneste = async (nivel, b) => {
     b.disabled = true;
@@ -2538,17 +2540,28 @@ function meserieNiveluri(c, m, d) {
     }
   };
   const eu = { ...c, tinuta: { ...(c.tinuta || {}), cap: m.uniforma } };
+  const trepte = d.trepte || [{ nr: 1, icon: '🧰', nume: 'Nivelurile', abilitate: '', de_la: 1, pana_la: d.nivele.length }];
+  const tr = trepte.find((x) => x.nr === treapta) || trepte.find((x) => m.deschis >= x.de_la && m.deschis <= x.pana_la) || trepte[0];
+  const insigne = (d.insigne_la || [5, 10]).join(', ').replace(/, (\d+)$/, ' și $1');
   pagina(
-    h('div', { class: 'f-bara' }, h('button', { class: 'btn-mic', title: 'Meseriile', onclick: () => meseriiEcran(c) }, '←'), h('div', { class: 'nume' }, `${m.icon} ${m.nume}`, h('small', {}, `${m.terminate} din ${d.nivele.length} niveluri · ${m.titlu}`))),
+    h('div', { class: 'f-bara' }, h('button', { class: 'btn-mic', title: 'Meseriile', onclick: () => meseriiEcran(c) }, '←'), h('div', { class: 'nume' }, `${m.icon} ${m.nume}`, h('small', {}, `${m.terminate} din ${d.nivele.length} de niveluri · ${m.titlu}`))),
     card(h('div', { class: `f-meserie-scena ${m.id}` }, h('div', { class: 'f-meserie-eu' }, avatar(eu, 96)), h('div', { class: 'f-meserie-obiect mic' }, m.titlu), h('span', { class: 'fundal' }, m.fundal)),
-      h('p', { class: 'f-mic f-centru' }, 'Treci un nivel cu cel puțin 2 stele ⭐⭐. La fiecare nivel nou primești bănuți, iar la nivelurile 5 și 10, câte o insignă!')),
+      h('p', { class: 'f-mic f-centru' }, `Treci un nivel cu cel puțin 2 stele ⭐⭐. La fiecare nivel nou primești bănuți, iar la nivelurile ${insigne}, câte o insignă!`)),
     mesaj,
-    h('div', { class: 'f-niveluri' }, d.nivele.map((n) => {
+    // treptele: câte 10 niveluri; o filă pe treaptă, cu nivelurile trecute din ea
+    trepte.length > 1 ? h('div', { class: 'f-trepte' }, trepte.map((x) => {
+      const trecute = m.niveluri.slice(x.de_la - 1, x.pana_la).filter((st) => st >= 2).length;
+      const inchisa = x.de_la > m.deschis;
+      return h('button', { class: `f-treapta ${x.nr === tr.nr ? 'aleasa' : ''} ${inchisa ? 'inchisa' : ''} ${trecute === 10 ? 'gata' : ''}`, title: `${x.nume}: nivelurile ${x.de_la}–${x.pana_la}`, onclick: () => meserieNiveluri(c, m, d, x.nr) },
+        h('span', { class: 'ic' }, inchisa ? '🔒' : x.icon), h('b', {}, `${x.de_la}–${x.pana_la}`), h('small', {}, `${trecute}/10`));
+    })) : null,
+    trepte.length > 1 ? h('p', { class: 'f-mic f-centru f-treapta-nume' }, `${tr.icon} ${tr.nume}${tr.nr > 1 ? ` · abilitate nouă: ${tr.abilitate}` : ''}`) : null,
+    h('div', { class: 'f-niveluri' }, d.nivele.filter((n) => n.nivel >= tr.de_la && n.nivel <= tr.pana_la).map((n) => {
       const st = m.niveluri[n.nivel - 1];
       const inchis = n.nivel > m.deschis;
-      const b = h('button', { class: `f-nivel ${inchis ? 'inchis' : ''} ${n.nivel === m.deschis && st < 2 ? 'acum' : ''} ${st >= 2 ? 'trecut' : ''}`, disabled: inchis, onclick: () => porneste(n.nivel, b) },
+      const b = h('button', { class: `f-nivel ${inchis ? 'inchis' : ''} ${n.nivel === m.deschis && st < 2 ? 'acum' : ''} ${st >= 2 ? 'trecut' : ''} ${n.mare ? 'mare' : ''}`, disabled: inchis, onclick: () => porneste(n.nivel, b) },
         h('span', { class: 'nr' }, inchis ? '🔒' : n.nivel),
-        h('b', {}, n.titlu),
+        h('b', {}, n.mare ? `🏆 ${n.titlu}` : n.titlu),
         h('span', { class: 'stele' }, steleText(st)),
         h('small', {}, `${n.sarcini} sarcini${n.sec ? ` · ⏱️ ${n.sec} s` : ''}`));
       return b;
@@ -2596,6 +2609,8 @@ function meserieTura(c, t, info) {
     const bara = sec ? h('div', { class: 'f-timp' }, h('span', {})) : null;
     pagina(
       h('div', { class: 'f-bara' }, h('button', { class: 'btn-mic', title: 'Ieși', onclick: inapoi }, '←'), h('div', { class: 'nume' }, `${m.icon} ${m.nume} · nivelul ${t.nivel}`, h('small', {}, `${m.loc} · sarcina ${i + 1} din ${t.sarcini.length}`)), h('div', { class: 'dreapta' }, ceas.pill, h('span', { class: 'f-pill' }, `✅ ${corecte}`))),
+      // la prima sarcină: tura mare (nivelul 10, 20…) sau abilitatea nouă a treptei (nivelul 11, 21…)
+      i === 0 && (t.mare || t.abilitate_noua) ? h('div', { class: 'f-ok galben f-centru' }, t.mare ? `🏆 Tura mare! Câte puțin din tot ce ai învățat la ${m.nume.toLowerCase()}.` : `${t.treapta?.icon || '✨'} Abilitate nouă: ${t.abilitate_noua}!`) : null,
       (nod = card(
         h('div', { class: `f-meserie-scena ${m.id}` }, persoana, h('div', { class: 'f-meserie-obiect' }, x.scena), h('span', { class: 'fundal' }, m.fundal)),
         h('div', { class: 'f-meserie-progres' }, t.sarcini.map((_, k2) => h('i', { class: k2 < i ? 'facut' : k2 === i ? 'acum' : '' }))),
@@ -2640,6 +2655,7 @@ function meserieFinal(c, m, r, info) {
       h('div', { class: 'f-stele-mari' }, steleText(r.stele)), h('h1', {}, titlu), h('p', { class: 'f-sub' }, text),
       r.ultimul && r.trecut ? h('div', { class: 'f-ok galben' }, `🏆 Ai terminat toate nivelurile! Ești ${m.nume.toLowerCase()}: ${r.titlu}!`)
         : r.deblocat ? h('div', { class: 'f-ok' }, `🔓 Ai deblocat nivelul ${r.deblocat}! Acum ești „${r.titlu}”.`) : null,
+      r.treapta_noua ? h('div', { class: 'f-ok galben' }, `${r.treapta_gata?.icon || '🏆'} Ai terminat o treaptă! Urmează ${r.treapta_noua.icon} ${r.treapta_noua.nume}, cu ceva nou de învățat: ${r.treapta_noua.abilitate}.`) : null,
       r.bani || r.bani_nivel ? h('p', { class: 'f-ok' }, `💰 +${r.bani + r.bani_nivel} bănuți!${r.bani_nivel ? ` (${r.bani_nivel} pentru nivelul nou)` : ''}`) : null,
       ...(r.insigne || []).map((x) => h('div', { class: 'f-ok galben' }, `🎖️ Insignă nouă: „${x}”`)),
       r.uniforma ? h('div', { class: 'f-ok galben' }, `🏅 Ai câștigat uniforma de ${m.nume.toLowerCase()} și insigna „${r.uniforma.insigna}”! O găsești în garderobă.`) : null),
