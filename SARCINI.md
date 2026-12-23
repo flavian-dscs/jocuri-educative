@@ -2,6 +2,18 @@
 
 Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul lucrurilor de făcut.
 
+## 🎯 Ordinea de lucru acum (stabilită cu Flavian, 23 decembrie 2026)
+1. Planul discuției cu contabilul: e rapid și deblochează întâlnirea (PCO e deja gata de arătat).
+2. ALOP + CFP (pornit).
+3. Analiza celor șase firme de contabilitate bugetară.
+4. Manualul aplicației în platformă (prioritate foarte mare).
+5. Lecțiile materiilor opționale.
+6. „Știai că?”.
+7. Muzeul meu.
+8. Benzile desenate „Kooli Fulger”.
+9. Școala de șah (cea mai avansată, deci cea mai puțin urgentă).
+După ALOP + CFP: CAB → OPME → Forexebug → EduSAL (în ordinea modulului Contabilitate).
+
 ## 📘 Manualul aplicației (ghidul profesorului): PRIORITATE FOARTE MARE (cerut pe 23 decembrie 2026)
 
 Planul complet e în `docs/manual-aplicatie.md`, iar regula permanentă e în `CLAUDE.md`.
