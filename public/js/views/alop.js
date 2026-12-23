@@ -19,7 +19,7 @@ const PAS = {
   propunere: '📝 Propunere de angajare', corectura: '✏️ Corectură', viza_angajament: '✅ Viza CFP pe angajament', refuz_angajament: '⛔ Refuz de viză pe angajament',
   aprobare_angajament: '✔ Angajament aprobat de director', lichidare: '🧾 Lichidare (bun de plată)', ordonantare: '📤 Ordonanțare de plată',
   viza_ordonantare: '✅ Viza CFP pe ordonanțare', refuz_ordonantare: '⛔ Refuz de viză pe ordonanțare', aprobare_ordonantare: '✔ Ordonanțare aprobată de director',
-  plata: '💸 Plată', anulare: '✖ Anulat', cab: '📑 Datele din CAB',
+  plata: '💸 Plată', anulare: '✖ Anulat', cab: '📑 Datele din CAB', opme: '💸 Lotul de plăți (OPME)', beneficiar: '🏦 IBAN / CUI beneficiar',
 };
 
 /** Fișa dosarului, de tipărit și semnat: datele cheltuielii, pașii parcurși și locurile pentru semnături. */
@@ -112,6 +112,7 @@ export async function alopPagina({ params, refresh }) {
           intro: x.cab_cod
             ? h('p', { class: 'muted' }, `Pe ordinul de plată treceți codul angajamentului ${x.cab_cod}${x.cab_indicator ? ` și indicatorul ${x.cab_indicator}` : ''}.`)
             : h('p', { class: 'form-error' }, '⚠️ Dosarul nu are încă codul angajamentului din CAB. Îl puteți trece din „📑 Codul din CAB”.'),
+          // plățile multe se pot face și împreună, într-un lot, din 💸 Plăți (OPME)
           fields: [{ name: 'op', label: 'Ordinul de plată', required: true, placeholder: 'de ex. OP nr. 245 din 18.12.2026' }],
           submitLabel: 'Înregistrează plata',
           onSubmit: async (v, m) => {

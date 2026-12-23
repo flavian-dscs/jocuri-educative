@@ -43,7 +43,7 @@ Cerut de Flavian pe 23 decembrie 2026. Îl construim secțiune cu secțiune.
 2. **ALOP + CFP**: făcut în v128 (nepublicat), detalii mai jos. Fluxul angajare → viză CFP → lichidare → ordonanțare → viză CFP → plată, documentele legate
    între ele, registrul vizelor CFP, alerte pentru ce stă blocat.
 3. **CAB**: făcut în v128 (nepublicat), detalii mai jos. Bugetul pe articole, disponibilul, codurile angajamentelor din CAB pe dosarele ALOP, lista operațiunilor de făcut în CAB.
-4. **OPME**: din ordonanțările aprobate, lista de plăți și fișierul pentru Trezorerie, cu verificări (IBAN, sume, beneficiari).
+4. **OPME**: făcut în v128 (nepublicat), detalii mai jos. Loturi de plăți din ordonanțările aprobate, verificate înainte de Forexebug.
 5. **Forexebug**: calendarul raportărilor, execuția pe articole și reconcilierea cu ce s-a raportat.
 6. **EduSAL**: datele de intrare (pontaj, PCO, concedii, modificări de sporuri) și verificarea statelor primite.
 
@@ -213,3 +213,25 @@ De întrebat contabilul (pentru CAB):
 - Codul angajamentului îl primiți înainte de viza CFP sau după aprobarea directorului?
 - Folosiți codul unic pentru angajamentele de aceeași natură (utilități, salarii)?
 - Ce scrieți la „indicatorul angajamentului” pe OP?
+
+## Plăți (OPME) (v128)
+
+- OPME rămâne formularul din Forexebug: platforma **nu** face fișierul oficial și nu trimite nimic la Trezorerie.
+- **Conturile școlii la Trezorerie**, câte unul pe sursă de finanțare (IBAN verificat; avertisment dacă nu e cont TREZ).
+- **De plătit**: ordonanțările aprobate (starea „Ordonanțat, de plătit”), fiecare cu verificarea ei:
+  - opresc lotul: IBAN lipsă sau greșit (cifrele de control, ISO 13616), CUI greșit (cifra de control), contul școlii
+    netrecut pentru sursa respectivă, suma lipsă;
+  - doar avertizează: fără CUI, fără codul angajamentului din CAB.
+  IBAN-ul și CUI-ul beneficiarului se pot completa aici (și se verifică și la propunerea de angajare).
+- **Lotul**: plăți de pe aceeași sursă (un cont plătitor), cel mult 200, cu data plății; explicația plății e
+  „c/v” + documentul justificativ. Stările: pregătit → trimis în Forexebug (cu numărul OPME/recipisei) → plătit.
+  La „plătit”, fiecare dosar trece la „Plătit” în ALOP, cu OP-ul „OPME <număr> din <data>, poziția <n>”.
+  Cât e într-un lot activ, dosarul nu se plătește și nu se anulează separat. Lotul se poate anula (cu motiv).
+- **Borderoul** lotului (de tipărit, cu semnături) și CSV-ul sunt tabele de lucru, nu OPME.
+- În școala demo: conturi de Trezorerie și IBAN-uri inventate (cu „DEMO” în cod, cifre de control corecte); la
+  materialele de curățenie lipsește IBAN-ul, ca să se vadă verificarea.
+
+De întrebat contabilul (pentru OPME):
+- Câte plăți puneți de obicei într-un OPME? Le grupați pe surse sau și pe articole?
+- Ce scrieți la explicația plății (lungimea maximă, formula)?
+- Ne puteți arăta un OPME cu date de test, ca să verificăm dacă merită un export în formatul lui?

@@ -109,7 +109,11 @@ Detaliile, deciziile și lista platformelor din piață sunt în `docs/contabili
   - viza CFP pe angajament oprită peste credite; avertisment la propunere;
   - codul și indicatorul din CAB pe dosar (amintite la plată), lista „De făcut în CAB”;
   - CSV ca tabel de lucru (nu fișier de import); date demo inventate.
-- [ ] OPME, apoi Forexebug, EduSAL.
+- [x] OPME (v128, nepublicat):
+  - loturi de plăți din ordonanțările aprobate, câte o sursă (un cont plătitor) pe lot;
+  - verificări: IBAN și CUI (cifrele de control), contul școlii la Trezorerie, suma, codul din CAB;
+  - pregătit → trimis în Forexebug → plătit (dosarele ALOP devin plătite); borderou și CSV de lucru, nu fișierul OPME.
+- [ ] Forexebug, apoi EduSAL.
 
 ## Conturi de personal + director gratuit + pontaj (făcut în v127, nepublicat)
 - [x] Roluri noi:

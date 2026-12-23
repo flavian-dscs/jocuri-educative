@@ -127,6 +127,12 @@ const ia = (orgId, id) => {
   if (!d) throw new HttpError(404, 'Dosarul nu există.');
   return d;
 };
+/** Un dosar dintr-un lot de plăți (OPME) activ nu se plătește și nu se anulează separat. */
+function inLot(d) {
+  const { lotActiv, codLot } = require('./opme');
+  const lot = lotActiv(d.id);
+  if (lot) throw new HttpError(409, `Dosarul e în lotul de plăți ${codLot(lot)}: se plătește din 💸 Plăți (OPME), sau anulați întâi lotul.`);
+}
 function pas(dosarId, p, detalii, userId) {
   run('INSERT INTO alop_pasi (dosar_id, pas, detalii, user_id) VALUES (?, ?, ?, ?)', dosarId, p, detalii, userId);
 }
@@ -192,7 +198,8 @@ router.post('/orgs/:orgId/alop', (req, res) => {
     articol: str(b.articol, 'Articolul bugetar', { max: 80 }),
     suma: bani(b.suma, 'Suma'),
   };
-  if (v.iban && !/^RO\d{2}[A-Z]{4}[A-Z0-9]{16}$/.test(v.iban)) throw new HttpError(400, 'IBAN-ul nu pare corect (RO + 22 de caractere).');
+  if (v.iban && !require('../contab-verificari').ibanValid(v.iban)) throw new HttpError(400, 'IBAN-ul nu pare corect (RO + 22 de caractere, cu cifrele de control potrivite).');
+  if (v.cui && !require('../contab-verificari').cuiValid(v.cui)) throw new HttpError(400, 'CUI-ul nu pare corect (verificați cifra de control).');
   const id = tx(() => {
     const nr = (one('SELECT MAX(nr) AS n FROM alop_dosare WHERE org_id = ? AND an = ?', orgId, an).n || 0) + 1;
     const r = run(
@@ -289,6 +296,7 @@ router.post('/orgs/:orgId/alop/:id/pas', (req, res) => {
     } else if (actiune === 'plateste') {
       if (!eContabil(req.user, orgId)) throw new HttpError(403, 'Plata o înregistrează contabilitatea.');
       if (d.stare !== 'ordonantat') throw new HttpError(409, 'Se plătește doar o ordonanțare aprobată.');
+      inLot(d);
       const op = str(b.op, 'Ordinul de plată (nr. și data)', { max: 80 });
       schimba(d, 'platit', { op });
       pas(d.id, 'plata', `${op} · ${lei(d.lichidat)} lei`, req.user.id);
@@ -298,6 +306,7 @@ router.post('/orgs/:orgId/alop/:id/pas', (req, res) => {
     } else {
       if (!eDirector(req.user, orgId)) throw new HttpError(403, 'Un dosar îl anulează directorul.');
       if (['platit', 'anulat'].includes(d.stare)) throw new HttpError(409, 'Dosarul e deja închis.');
+      inLot(d);
       const motiv = str(b.motiv, 'Motivul anulării', { max: 300 });
       schimba(d, 'anulat');
       pas(d.id, 'anulare', motiv, req.user.id);
@@ -353,4 +362,4 @@ router.get('/orgs/:orgId/cfp.csv', (req, res) => {
   ]));
 });
 
-module.exports = { router, SURSE, STARI, lei };
+module.exports = { router, SURSE, STARI, lei, bani, dosarOut, ia, pas, schimba, eContabil, eDirector };

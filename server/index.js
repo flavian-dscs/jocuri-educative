@@ -152,6 +152,7 @@ function createApp() {
   app.use('/api', require('./routes/primii').router); // PRIMII: echipa de proiect
   app.use('/api', require('./routes/alop').router); // 🧾 ALOP + CFP: angajare, lichidare, ordonanțare, plată, cu viza CFP
   app.use('/api', require('./routes/cab').router); // 📑 Bugetul pe articole și datele din CAB (codul angajamentului, recepții)
+  app.use('/api', require('./routes/opme').router); // 💸 Plățile (OPME): loturi din ordonanțările aprobate, verificate înainte de Forexebug
   app.use('/api', require('./routes/pco').router); // 🕐 plata cu ora (PCO), cu aprobarea directorului și statul pentru salarizare
   app.use('/api', require('./routes/pontaj').router); // ⏱️ pontajul (profesori, personal de proiect, secretariat, contabilitate)
   app.use('/api', require('./routes/album'));

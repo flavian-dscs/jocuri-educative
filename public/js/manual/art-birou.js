@@ -1,4 +1,4 @@
-// Articolele manualului: biroul școlii (personal, pontaj, plata cu ora, ALOP și CFP, bugetul și CAB, licența). Se actualizează odată cu paginile.
+// Articolele manualului: biroul școlii (personal, pontaj, plata cu ora, ALOP și CFP, bugetul și CAB, plățile OPME, licența). Se actualizează odată cu paginile.
 export default [
   {
     id: 'birou-conturi-personal',
@@ -10,7 +10,7 @@ export default [
     note: [
       'Contul îl face directorul din **🎓 Profesori și personal**. Personalul de proiect (de exemplu, expertul angajat în PRIMII) îl poate face și coordonatorul de proiect.',
       'Nu există limită: se pot face oricâte conturi de acest fel și nu ocupă locuri de profesor din licență.',
-      'Văd: **🗂️ Biroul școlii**, **⏱️ Pontaj** și **📁 Documente**. Secretariatul și contabilitatea văd și **🕐 Plata cu ora**, **🧾 ALOP și CFP** și **📑 Bugetul și CAB**.',
+      'Văd: **🗂️ Biroul școlii**, **⏱️ Pontaj** și **📁 Documente**. Secretariatul și contabilitatea văd și **🕐 Plata cu ora**, **🧾 ALOP și CFP**, **📑 Bugetul și CAB** și **💸 Plăți (OPME)**.',
       'Nu văd clasele, elevii (nici numele lor), jocurile, lecțiile, întrebările, temele și invitațiile.',
       'Secretariatul vede emailul și telefonul colegilor; contabilitatea și personalul de proiect, doar numele.',
     ],
@@ -25,7 +25,7 @@ export default [
     note: [
       'Sus: licența școlii, numărul de elevi, de clase și de profesori.',
       'Clasele cele mai active și lista personalului.',
-      'Scurtături spre **⏱️ Pontaj**, **🕐 Plata cu ora**, **🧾 ALOP și CFP**, **📑 Bugetul și CAB** și **📁 Documente**.',
+      'Scurtături spre **⏱️ Pontaj**, **🕐 Plata cu ora**, **🧾 ALOP și CFP**, **📑 Bugetul și CAB**, **💸 Plăți (OPME)** și **📁 Documente**.',
     ],
   },
   {
@@ -209,6 +209,28 @@ export default [
       'La **„💸 Plata”**, aplicația vă amintește codul și indicatorul de scris pe ordinul de plată. Dacă lipsesc, vă avertizează.',
       'Platforma nu trimite nimic în CAB: angajamentele și recepțiile se înregistrează tot în Forexebug.',
       'Codurile le trec directorul sau contabilitatea.',
+    ],
+  },
+  {
+    id: 'birou-opme-lot',
+    titlu: 'Cum pregătesc plățile pentru Forexebug (OPME)?',
+    roluri: ['director', 'contabilitate', 'secretariat'],
+    pagini: ['/scoala/:orgId/opme'],
+    cuvinte: 'opme ordin de plata multiplu trezorerie forexebug lot borderou iban cui plati',
+    pasi: [
+      'Meniu → **💸 Plăți (OPME)**. La **De plătit** sunt ordonanțările aprobate în ALOP, fiecare cu verificarea ei.',
+      'Unde scrie „⛔”, apăsați **„✏️ IBAN / CUI”** și corectați datele beneficiarului.',
+      'Bifați plățile gata de plată și apăsați **„📦 Pregătește lotul cu plățile bifate”**, cu data plății.',
+      'Introduceți lotul în Forexebug (OPME), după **„🖨️ Borderou”**. Apoi apăsați **„📤 Trimis în Forexebug”** și treceți numărul.',
+      'După plată, apăsați **„✔ Plătit”**: dosarele din lot trec la „Plătit” în ALOP.',
+    ],
+    note: [
+      'Aplicația verifică IBAN-ul și CUI-ul după cifrele de control, suma și contul școlii la Trezorerie. Arată și plățile fără codul angajamentului din CAB.',
+      'Un lot are o singură sursă de finanțare, deci un singur cont plătitor.',
+      'Contul școlii la Trezorerie, pe fiecare sursă, se trece jos, la **Conturile școlii la Trezorerie**.',
+      'Cât timp un dosar e într-un lot, nu se plătește și nu se anulează separat. Lotul se poate anula cu **„✖”**.',
+      'Platforma nu face fișierul OPME și nu trimite nimic la Trezorerie: OPME se întocmește, se semnează și se trimite tot în Forexebug.',
+      'Loturile le pregătesc directorul sau contabilitatea. Secretariatul doar le vede.',
     ],
   },
   {

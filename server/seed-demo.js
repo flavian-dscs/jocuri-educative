@@ -208,12 +208,32 @@ function completeazaCabDemo() {
   });
 }
 
+/** Plățile (OPME) în demo: conturile școlii la Trezorerie și IBAN-urile furnizorilor, inventate (cu „DEMO” în cod). */
+function completeazaOpmeDemo() {
+  const org = one('SELECT id FROM organizations WHERE name = ?', DEMO_NAME)?.id;
+  if (!org) return;
+  require('./routes/opme'); // tabelele plăților
+  if (one('SELECT 1 AS x FROM contab_conturi WHERE org_id = ?', org)) return;
+  const { cuCifreDeControl } = require('./contab-verificari');
+  tx(() => {
+    ['buget_local', 'venituri_proprii', 'fonduri_externe'].forEach((sursa, i) => {
+      run('INSERT INTO contab_conturi (org_id, sursa, iban) VALUES (?, ?, ?)', org, sursa, cuCifreDeControl(`ROTREZDEMO${String(i + 1).padStart(12, '0')}`));
+    });
+    // furnizorii fictivi au IBAN la „banca” DEMO; la materialele de curățenie lipsește, ca să se vadă verificarea
+    all('SELECT id, nr, obiect FROM alop_dosare WHERE org_id = ? ORDER BY nr', org).forEach((d) => {
+      if (/curățenie/i.test(d.obiect)) return;
+      run('UPDATE alop_dosare SET iban = ? WHERE id = ?', cuCifreDeControl(`RODEMO${String(100 + d.nr).padStart(16, '0')}`), d.id);
+    });
+  });
+}
+
 function seedDemo() {
   if (one('SELECT 1 AS x FROM organizations WHERE name = ?', DEMO_NAME)) {
     completeazaDemo();
     completeazaBirouDemo();
     completeazaAlopDemo();
     completeazaCabDemo();
+    completeazaOpmeDemo();
     return false;
   }
   tx(() => {
@@ -319,6 +339,7 @@ function seedDemo() {
   completeazaBirouDemo();
   completeazaAlopDemo();
   completeazaCabDemo();
+  completeazaOpmeDemo();
   printAccounts();
   return true;
 }

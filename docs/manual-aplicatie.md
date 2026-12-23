@@ -103,7 +103,7 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
 | `art-scoala.js` | Primii pași și școala (director, profesori) |
 | `art-clasa.js` | La clasă: lecții, jocuri, unelte |
 | `art-elevi.js` | Elevii: evaluare, teme, ÎR, părinți, fișa elevului |
-| `art-birou.js` | Biroul școlii: pontaj, plata cu ora, ALOP și CFP, bugetul și CAB, documente |
+| `art-birou.js` | Biroul școlii: pontaj, plata cu ora, ALOP și CFP, bugetul și CAB, plățile OPME, documente |
 
 - Fiecare articol are: `id`, `titlu` (o întrebare), `roluri`, `pagini` (rutele din `public/js/app.js` unde apare la
   „❔ Cum fac?”), `cuvinte` (sinonime pentru căutare), `pasi` și `note`. Butoanele se scriu **îngroșat**, cu „…”.
@@ -171,6 +171,10 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
   angajat − în curs de angajare); viza CFP pe angajament nu trece peste credite; codul și indicatorul angajamentului
   din CAB pe fiecare dosar (amintite la plată); lista „De făcut în CAB” (angajamente fără cod, recepții neînregistrate,
   plăți fără cod); descărcare CSV ca tabel de lucru. Articole noi în manual: `birou-cab-buget`, `birou-cab-coduri`.
+- **💸 Plăți (OPME)**: ordonanțările aprobate se pun în loturi de plăți (o sursă de finanțare = un cont plătitor),
+  verificate înainte de Forexebug: IBAN și CUI cu cifrele de control, contul școlii la Trezorerie, suma, codul din CAB.
+  Lotul: pregătit → trimis în Forexebug (cu numărul) → plătit (dosarele ALOP trec la „Plătit”, cu OP-ul completat).
+  Borderou de tipărit și CSV ca tabel de lucru (nu fișierul OPME). Articol nou: `birou-opme-lot`.
 
 ### v127 (publicată pe 23 decembrie 2026)
 - **Conturi pentru secretariat, contabilitate și personal de proiect**:
