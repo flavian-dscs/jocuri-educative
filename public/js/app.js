@@ -27,9 +27,13 @@ import { literatiePagina } from './views/literatie.js';
 import { primiiPagina } from './views/primii.js';
 import { raportIrPagina } from './views/raport-ir.js';
 import { invitaPagina, invitatiePagina } from './views/invita.js';
+import { inscrierePagina, alaturaPagina, confirmaPagina, configScoli } from './views/inscriere-scoala.js';
+import { scoliGratuitePagina } from './views/scoli-gratuite.js';
+import { asistentIntrebariPagina } from './views/asistent-intrebari.js';
 import { sunetePornite, comutaSunete } from './sunete.js';
 import { pornesteGhid, ghidLaPrimaIntrare } from './ghid.js';
 import { pornesteContor, opresteContor } from './activitate.js';
+import { asistent } from './asistent.js';
 
 // Sigla sKOOLplay (Kooli pe butonul de „play”), cu „by sKOOLvers” dedesubt.
 const sigla = (cls = '') => h('span', { class: `sigla ${cls}`.trim() },
@@ -46,6 +50,8 @@ const routes = [
   ['/platforma/scoli', platform.orgs, 'superadmin'],
   ['/platforma/scoli/:id', platform.orgDetail, 'superadmin'],
   ['/platforma/licente', licentePagina, 'superadmin'],
+  ['/platforma/scoli-gratuite', scoliGratuitePagina, 'superadmin'],
+  ['/platforma/intrebari-chat', asistentIntrebariPagina, 'superadmin'],
   ['/platforma/utilizatori', platform.users, 'superadmin'],
   ['/platforma/jurnal', jurnalPagina, 'superadmin'],
   ['/platforma/jurnal/scoala/:id', utilizareScoala, 'superadmin'],
@@ -112,6 +118,13 @@ document.addEventListener('click', (e) => {
   navigate(a.getAttribute('href'));
 });
 window.addEventListener('popstate', render);
+// un buton care cere ceva serverului și primește un refuz (de ex. „doar învățătorul clasei…”) nu tace: arătăm mesajul
+window.addEventListener('unhandledrejection', (e) => {
+  const err = e.reason;
+  if (!err || typeof err.status !== 'number' || err.status === 401 || !err.message) return;
+  e.preventDefault();
+  toast(err.status === 0 ? 'Nu e conexiune la internet. Încearcă din nou.' : err.message, 'error');
+});
 window.addEventListener('auth:expired', () => {
   if (state.user) {
     state.user = null;
@@ -228,9 +241,28 @@ async function render() {
   }
   if (seq !== renderSeq) return;
   const path = location.pathname;
+  asistent({ public: state.user ? 'scoala' : 'vizitator' }).arata(true); // 💬 Kooli, asistentul pentru adulți
 
   const resetare = new URLSearchParams(location.search).get('resetare');
   if (resetare && path === '/autentificare') return root.replaceChildren(await resetarePage(resetare));
+  // 🏫 gratuitatea pentru școli: „Încercați gratuit”, linkul colegului din aceeași școală, confirmarea emailului
+  const intrareGratuit = { gata: () => ((state.user = undefined), navigate('/', { replace: true })), autPage: (t, cont) => caseta(t, ...cont) };
+  if (path === '/incercati-gratuit') {
+    const pag = await inscrierePagina(intrareGratuit);
+    if (seq === renderSeq) root.replaceChildren(pag);
+    return;
+  }
+  const alatura = path.match(/^\/alatura-te\/([\w-]{10,40})\/?$/);
+  if (alatura) {
+    const pag = await alaturaPagina(alatura[1], intrareGratuit);
+    if (seq === renderSeq) root.replaceChildren(pag);
+    return;
+  }
+  if (path === '/confirma-email') {
+    const pag = await confirmaPagina(new URLSearchParams(location.search).get('cod') || '', intrareGratuit);
+    if (seq === renderSeq) root.replaceChildren(pag);
+    return;
+  }
   // linkul de invitație al unui coleg: pagina se deschide și fără cont
   const invitatie = path.match(/^\/invitatie\/([\w-]{10,40})\/?$/);
   if (invitatie) {
@@ -266,7 +298,7 @@ async function render() {
   }
   main.append(h('p', { class: 'muted' }, 'Se încarcă…'));
   try {
-    const ctx = { ...state, params: r.params, navigate, refresh: render, setOrg };
+    const ctx = { ...state, params: r.params, navigate, refresh: reincarca, setOrg };
     const content = await r.view(ctx);
     if (seq !== renderSeq) return;
     main.replaceChildren(content);
@@ -278,6 +310,11 @@ async function render() {
 }
 
 export const rerender = render;
+// după o schimbare (clasă nouă, redenumită, alt învățător) și „Clasa mea” din meniu se citește din nou
+function reincarca() {
+  claseCache = { orgId: null, clase: null };
+  return render();
+}
 
 // notificarea din meniu: câte întrebări raportate sunt de verificat (se actualizează la fiecare pagină și la fiecare minut)
 let raportariNoi = 0;
@@ -319,6 +356,8 @@ function layout(main, path, routeOrgId) {
         navLink('/platforma', '📊', 'Panou general', true),
         navLink('/platforma/scoli', '🏫', 'Școli'),
         navLink('/platforma/licente', '🔑', 'Licențe'),
+        navLink('/platforma/scoli-gratuite', '🎁', 'Școli înscrise gratuit'),
+        navLink('/platforma/intrebari-chat', '💬', 'Întrebări din chat'),
         navLink('/platforma/utilizatori', '👥', 'Utilizatori'),
         navLink('/platforma/jurnal', '📜', 'Jurnal activitate'),
         badgeRaportari(navLink('/platforma/intrebari-raportate', '🚩', 'Întrebări raportate')),
@@ -583,6 +622,12 @@ async function logout(e) {
 // ---------- Pagini de cont ----------
 function loginPage() {
   const err = h('div', { class: 'form-error' });
+  // 🏫 „Încercați gratuit” apare doar când înscrierea școlilor e pornită (după lansare)
+  const oferta = h('div');
+  configScoli().then((c) => c.pornit && oferta.replaceChildren(h('div', { class: 'auth-familie auth-scoala' },
+    h('b', {}, '🏫 Școala dumneavoastră nu are cont?'),
+    h('span', { class: 'muted small' }, `Încercați gratuit ${c.zile} de zile, cu până la ${c.invatatori} învățători din școală, fără card.`),
+    h('a', { class: 'btn btn-primary btn-lg', href: '/incercati-gratuit', 'data-link': '' }, 'Încercați gratuit')))).catch(() => {});
   const form = h(
     'form',
     { class: 'form' },
@@ -619,6 +664,7 @@ function loginPage() {
         h('b', {}, '👨‍👩‍👧 Sunteți părinte?'),
         h('span', { class: 'muted small' }, 'Creați gratuit un cont pentru copilul dumneavoastră și învățați acasă, prin joacă.'),
         h('a', { class: 'btn btn-lg', href: '/familie' }, 'Creează cont de părinte')),
+      oferta,
       h('p', { class: 'muted small', style: { textAlign: 'center', marginTop: '10px' } }, 'Pentru școli: conturile profesorilor le creează directorul sau administratorul școlii.'),
       legal(),
     ),

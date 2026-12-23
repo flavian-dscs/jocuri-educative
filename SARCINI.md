@@ -142,6 +142,13 @@ Tot ce a cerut Flavian și nu e încă gata. Ordinea e cea confirmată; ce e „
 - [ ] **Pornim limita de 10 minute pe zi pentru conturile gratuite.** Acum e oprită, cât testăm
   (`PERIOADA_DE_TEST = true` în `server/familie.js`). La lansare: `PERIOADA_DE_TEST = false`, apoi PR în `platforma`.
   Merge și fără cod, din Render: variabila `LIMITA_ZILNICA=da` o pornește imediat.
+- [ ] **7 zile de Premium gratuit pentru fiecare cont nou** (cerut de Flavian, 23 dec.), apoi planul gratuit
+  (10 minute pe zi). Gata făcut, dar oprit cât testăm: pornește singur odată cu `PERIOADA_DE_TEST = false`.
+  Din Render, fără cod: `PROBA_LA_INSCRIERE=da` / `nu`. Contul primește Premium la înscriere (email sau Google),
+  fără card și fără buton. Cu 3, 2 și 1 zile înainte de finalul oricărui Premium (gratuit, lunar, anual),
+  părintele primește „Mai aveți N zile…” / „se reînnoiește în N zile” (în aplicație, pe telefon, pe email);
+  mesajele merg deja acum, nu depind de lansare. Conturile făcute în perioada de test nu primesc nimic retroactiv
+  (au în continuare butonul „Încearcă 7 zile gratuit”).
 - [ ] **Închidem iar jocurile în cufăr (deschidere treptată).** Acum, cât testăm, toate jocurile sunt deschise din prima
   pentru toți copiii (decis de Flavian, 20 dec.; `PENTRU_TESTARE` în `server/cufar.js`). La lansare: variabila
   `CUFAR_TREPTAT=1` în Render, sau schimbăm valoarea în cod. Comutatorul părintelui „Deschide toate jocurile” rămâne.
@@ -151,6 +158,16 @@ Tot ce a cerut Flavian și nu e încă gata. Ordinea e cea confirmată; ce e „
   un test de cunoștințe la început și același tip de test după 6–8 săptămâni, pe aceeași materie.
   Comparăm progresul celor două grupuri și urmărim ce funcții ajută cu adevărat (recapitularea, lecțiile Complete, jocurile).
   Datele copiilor se folosesc anonimizat. Rezultatul îl folosim la școli, la minister și la părinți.
+- [ ] **Gratuitatea pentru școli** (45 de zile, până la 6 învățători, 30 de elevi fiecare; `docs/gratuitate-scoli.md`):
+  pornește singură la lansare (sau din platformă, „Școli înscrise gratuit” → „Pornește înscrierea”). Înainte de lansare: **lista oficială a școlilor** (SIIIR, data.gov.ro →
+  „Rețeaua școlară”), salvată ca CSV și importată cu `node scripts/scoli-import.mjs <fisier.csv>`, apoi commit
+  `server/date/scoli.json.gz`. Din mediul de lucru al lui Claude, data.gov.ro și siiir.edu.ro nu răspund (blochează
+  conexiunile din afara țării), așa că fișierul îl descarcă Flavian. Opțional: `EMAIL_ECHIPA` = adresa care primește
+  anunțul fiecărei școli noi (implicit contact@digitalitysmart.ro).
+- [ ] **Asistentul Kooli (chat)**: fără cheie răspunde din ghidul `server/date/asistent.md`. Cu `ANTHROPIC_API_KEY` pe Render
+  răspunde cu AI (implicit `claude-opus-5-6`; `ASISTENT_MODEL=claude-haiku-5-5` îl face mult mai ieftin). Limite:
+  `ASISTENT_LIMITA_PERSOANA` (40/zi), `ASISTENT_LIMITA_ZI` (2000 de răspunsuri AI pe zi). Ghidul se completează după
+  întrebările din „Întrebări din chat” (mai ales cele cu 👎).
 
 ## Kooli (asistentul)
 
@@ -248,6 +265,15 @@ Ce mai presupune:
 
 - [ ] Butonul „Înapoi” de pe Android: să închidă fereastra deschisă, nu toată aplicația.
 - [ ] Build-ul iOS automat (CI) și cheile pentru App Store / Google Play puse doar în GitHub Secrets.
+
+## Testare pe ecrane: verificăm mereu și telefoanele pliabile (cerut de Flavian, 23 dec.)
+
+La fiecare test de interfață, pe lângă telefon (360, 375, 393 px), tabletă și calculator, trecem și prin:
+- **pliabil închis**, ecranul din față: 344 × 882 (Galaxy Z Fold 3–5) și 369 × 905 (Z Fold 6);
+- **pliabil deschis**, ecranul mare: 690 × 829 drept și 829 × 690 culcat (ecran aproape pătrat).
+Pe pliabilul închis apare mesajul „Vă rugăm să deschideți telefonul” (`public/js/pliabil.js`, o dată pe sesiune,
+cu „Rămân pe ecranul mic”); dispare singur când telefonul se deschide. Pe telefoanele obișnuite nu apare.
+Nimic nu are voie să iasă din ecran pe lățime, nici pe 344 px.
 
 ## Joacă acasă fără echipe (făcut)
 - [x] La finalul lecției animate, în aplicația familiei, „🎮 Acum un joc!” nu mai deschide jocul de clasă cu Echipa Roșie / Echipa Albastră, ci ecranul „Cu cine joci?”: 🎯 Singur (10 întrebări contra cronometrului, serii 🔥, record personal), ⚔️ Cu un prieten (duel live), 👪 Cu mama sau tata / bunicii / fratele, pe rând, pe același telefon (fratele primește întrebări de la clasa lui).

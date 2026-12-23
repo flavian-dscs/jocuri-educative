@@ -91,6 +91,22 @@ export function activityTable(rows, { showOrg = true } = {}) {
 }
 
 // ---------- Panou general ----------
+/** Intră în școala demo (o creează la prima intrare) ca director; bara 🎬 de jos schimbă apoi contul. */
+async function intraInDemo(ev) {
+  const b = ev.currentTarget;
+  b.disabled = true;
+  b.textContent = 'Pregătesc școala demo…';
+  try {
+    const r = await api.post('/demo/intra');
+    if (window.caches) await caches.delete('je-api-v1').catch(() => {});
+    location.href = r.url;
+  } catch (e) {
+    toast(e.message, 'error');
+    b.disabled = false;
+    b.textContent = '🎬 Școala demo';
+  }
+}
+
 export async function dashboard() {
   const d = await api.get('/platform/dashboard');
   const t = d.totals;
@@ -100,7 +116,10 @@ export async function dashboard() {
     {},
     pageHead('Panou general', {
       sub: 'Situația tuturor școlilor de pe platformă',
-      actions: [h('button', { class: 'btn btn-primary', onclick: () => createOrgModal() }, '+ Școală nouă')],
+      actions: [
+        h('button', { class: 'btn', title: 'Școala demo pentru prezentări: CP–IV, 25 de elevi pe clasă, cu învățătorii, directorul și părinții. Treci de la un cont la altul din butonul 🎬 de jos.', onclick: intraInDemo }, '🎬 Școala demo'),
+        h('button', { class: 'btn btn-primary', onclick: () => createOrgModal() }, '+ Școală nouă'),
+      ],
     }),
     d.intrebariRaportate
       ? h('a', { href: '/platforma/intrebari-raportate', 'data-link': '', class: 'alerta-raport' }, h('span', { class: 'alerta-ico' }, '🚩'), h('span', {}, h('b', {}, d.intrebariRaportate === 1 ? '1 întrebare raportată' : `${d.intrebariRaportate} întrebări raportate`), ' ca greșite de cei care joacă. Verifică-le →'))
@@ -270,6 +289,24 @@ function concursCard() {
 }
 
 // ---------- Școli ----------
+/**
+ * Un email care are deja cont nu se adaugă în școală fără o confirmare explicită (contul poate fi al altei școli).
+ * trimite(foloseste) face cererea; întoarce răspunsul sau null dacă administratorul a renunțat.
+ */
+async function cuContExistent(trimite, email) {
+  try {
+    return await trimite(false);
+  } catch (ex) {
+    if (ex.status !== 409 || !/Există deja un cont/.test(ex.message)) throw ex;
+    const da = await confirmModal({
+      title: 'Contul există deja',
+      message: `Adresa ${email} are deja un cont sKOOLplay (poate fi la altă școală). Adaugi acest cont existent? Fă asta doar dacă persoana ți-a cerut-o: directorul școlii nu îi va putea reseta parola.`,
+      confirmLabel: 'Da, folosește contul existent',
+    });
+    return da ? trimite(true) : null;
+  }
+}
+
 function createOrgModal() {
   formModal({
     title: 'Școală nouă',
@@ -313,7 +350,8 @@ function createOrgModal() {
       if (v.with_license) {
         body.license = { plan: v.plan, price: v.price, max_students: v.max_students, max_teachers: v.max_teachers, starts_on: v.starts_on, ends_on: v.ends_on, notes: v.notes };
       }
-      const res = await api.post('/platform/orgs', body);
+      const res = await cuContExistent((foloseste) => api.post('/platform/orgs', foloseste ? { ...body, director: { ...body.director, foloseste_contul: true } } : body), v.director_email);
+      if (!res) return;
       m.close();
       toast(`Școala „${res.org.name}” a fost creată.`);
       if (res.director?.tempPassword) {
@@ -508,7 +546,8 @@ export async function orgDetail({ params, refresh }) {
         { name: 'role', label: 'Rol', type: 'select', options: [['director', 'Director'], ['profesor', 'Profesor']] },
       ],
       onSubmit: async (v, m) => {
-        const res = await api.post(`/orgs/${o.id}/members`, v);
+        const res = await cuContExistent((foloseste) => api.post(`/orgs/${o.id}/members`, foloseste ? { ...v, foloseste_contul: true } : v), v.email);
+        if (!res) return;
         m.close();
         if (res.tempPassword) showSecret({ title: 'Cont creat', who: res.member.name, email: res.member.email, password: res.tempPassword, emailTrimis: res.invitatie });
         else toast(`${res.member.name} avea deja cont și a fost adăugat(ă).`);

@@ -104,7 +104,8 @@ test('familie: cont, drum, limită, premium, școală', async () => {
     assert.equal(r.body.coins, 5);
     assert.equal(r.body.urmatoarea.id, mate[1].id);
     assert.equal(r.body.urmatoarea.noua, true);
-    assert.equal(r.body.ramas, F.LIMITA_SEC - 240);
+    // 120 + 120 de secunde trimise, plus câte 30 (cel puțin) pentru cele două încercări trimise cu „sec: 0”
+    assert.equal(r.body.ramas, F.LIMITA_SEC - 300);
     r = await p('POST', `/copii/${ana.id}/lectie/${mate[0].id}/gata`, { answers: rasp(mate[0].id, 10), sec: 60 });
     assert.equal(r.body.prima, false, 'bănuții doar prima dată');
     assert.equal(r.body.coins, 0);

@@ -1,7 +1,7 @@
 'use strict';
 // Mesajele pentru părinți: după fiecare lecție parcursă (cu ce să discute acasă) și după fiecare fișă.
 // În aplicație apar mereu; pe email, după alegerea părintelui: după fiecare lecție, un rezumat seara sau deloc.
-const { one, all, run } = require('./db');
+const { db, one, all, run } = require('./db');
 const { catalog } = require('./catalog');
 const D = require('./discutii');
 const E = require('./email');
@@ -78,6 +78,53 @@ function promisiuneAtinsa(s, pr) {
   });
 }
 
+// ---------- Premium: mesajele de dinainte de final (cu 3, 2 și 1 zile înainte) ----------
+db.exec(`CREATE TABLE IF NOT EXISTS premium_mementouri (
+  parent_id INTEGER NOT NULL REFERENCES parents(id) ON DELETE CASCADE,
+  pana      TEXT NOT NULL,
+  zile      INTEGER NOT NULL,
+  PRIMARY KEY (parent_id, pana, zile)
+)`);
+const ZILE_MEMENTO = [3, 2, 1];
+const zileText = (n) => (n === 1 ? 'o zi' : `${n} zile`);
+const dataRo = (iso) => new Date(iso).toLocaleDateString('ro-RO', { day: 'numeric', month: 'long', timeZone: 'Europe/Bucharest' });
+/** Textul mesajului: abonament care se reînnoiește singur, sau Premium care se termină (gratuit, oprit, dat de noi). */
+function textMemento(p, n) {
+  const min = Math.round(require('./familie').LIMITA_SEC / 60);
+  const reinnoire = p.abonament && ['active', 'trialing'].includes(p.abonament) && !p.abonament_anulat;
+  if (reinnoire) {
+    return {
+      title: `Abonamentul Premium ${p.abonament_plan === 'an' ? 'anual' : 'lunar'} se reînnoiește în ${zileText(n)}`,
+      text: `Nu trebuie să faceți nimic: Premium continuă. Dacă vreți să-l opriți, intrați în zona părintelui, la „Planul tău” → „Gestionează abonamentul”.`,
+    };
+  }
+  const gratuit = !p.abonament && !!(p.proba_inscriere || p.proba_folosita); // încercarea gratuită (fără abonament plătit vreodată)
+  return {
+    title: `Mai aveți ${zileText(n)} de Premium${gratuit ? ' gratuit' : ''}`,
+    text: `Pe ${dataRo(p.premium_until)}, contul trece pe planul gratuit: ${min} minute pe zi pentru fiecare copil. Nu se plătește nimic. Ca să rămână fără limită de timp, alegeți un abonament din zona părintelui, la „Planul tău”.`,
+  };
+}
+/**
+ * Cu 3, 2 și 1 zile înainte să se termine Premium (gratuit sau plătit, lunar sau anual): câte un mesaj pentru părinte,
+ * în aplicație, pe telefon și pe email (dacă primește emailuri). Fiecare o singură dată pentru aceeași dată de final.
+ */
+function mementouriPremium(acum = Date.now()) {
+  const lista = all('SELECT * FROM parents WHERE premium_until > ? AND premium_until <= ?', new Date(acum).toISOString(), new Date(acum + 3 * 864e5).toISOString());
+  let trimise = 0;
+  for (const p of lista) {
+    const n = Math.ceil((Date.parse(p.premium_until) - acum) / 864e5);
+    if (!ZILE_MEMENTO.includes(n)) continue;
+    if (one('SELECT 1 AS x FROM premium_mementouri WHERE parent_id = ? AND pana = ? AND zile <= ?', p.id, p.premium_until, n)) continue; // deja trimis (sau unul mai nou)
+    run('INSERT OR IGNORE INTO premium_mementouri (parent_id, pana, zile) VALUES (?, ?, ?)', p.id, p.premium_until, n);
+    const { title, text } = textMemento(p, n);
+    const id = Number(run("INSERT INTO notificari (parent_id, kind, title, data) VALUES (?, 'premium', ?, ?)", p.id, title, JSON.stringify({ text, zile: n })).lastInsertRowid);
+    if (p.email_pref !== 'niciodata') trimiteAcum(p, id).catch(() => {});
+    P.laParinte(p.id, { title: `⭐ ${title}`, body: text, tag: 'premium-final' }).catch(() => {});
+    trimise++;
+  }
+  return trimise;
+}
+
 const out = (n) => ({ ...n, data: JSON.parse(n.data), citita: !!n.citita, emailed: !!n.emailed });
 function lista(parentId, limit = 30) {
   return all('SELECT * FROM notificari WHERE parent_id = ? ORDER BY id DESC LIMIT ?', parentId, limit).map(out);
@@ -88,6 +135,7 @@ const necitite = (parentId) => one('SELECT COUNT(*) AS n FROM notificari WHERE p
 const steleText = (n) => '⭐'.repeat(n) + '☆'.repeat(3 - n);
 function blocHtml(n) {
   const d = n.data;
+  if (n.kind === 'premium') return `<h3 style="margin:18px 0 4px;font-size:17px">⭐ ${E.esc(n.title)}</h3><div style="color:#667085">${E.esc(d.text || '')}</div>`;
   if (n.kind === 'promisiune') return `<h3 style="margin:18px 0 4px;font-size:17px">🎉 ${E.esc(n.title)}</h3><div style="color:#667085">Promisiunea s-a împlinit! Lăudați copilul pentru efort și dați-i premiul promis. Apoi, în zona părintelui, apăsați „Am dat premiul” și puneți o promisiune nouă.</div>`;
   if (n.kind === 'saptamana') return raportHtml(d);
   if (n.kind === 'animata') return `<h3 style="margin:18px 0 4px;font-size:17px">${d.icon || '🎬'} ${E.esc(n.title)}</h3><div style="color:#667085">${E.esc(d.materie)} · ${steleText(d.stele)} ${d.correct} din ${d.total} răspunsuri corecte. Rugați copilul să vă povestească ce a învățat.</div>`;
@@ -101,6 +149,7 @@ function blocHtml(n) {
 }
 function textSimplu(n) {
   const d = n.data;
+  if (n.kind === 'premium') return `${n.title}\n${d.text || ''}`;
   if (n.kind === 'promisiune') return `${n.title}\nPromisiunea s-a împlinit: dați-i premiul promis!`;
   if (n.kind === 'saptamana') return raportText(d);
   if (n.kind === 'animata') return `${n.title}\n${d.materie} · ${d.correct} din ${d.total} corecte`;
@@ -201,4 +250,4 @@ async function raportSaptamanal({ fortat = false } = {}) {
   return trimise;
 }
 
-module.exports = { PREFERINTE, dupaLectie, dupaFisa, dupaAnimata, promisiuneAtinsa, raportSaptamanal, raportHtml, stele, lista, necitite, rezumatSeara, trimiteAcum, dupaGen };
+module.exports = { mementouriPremium, PREFERINTE, dupaLectie, dupaFisa, dupaAnimata, promisiuneAtinsa, raportSaptamanal, raportHtml, stele, lista, necitite, rezumatSeara, trimiteAcum, dupaGen };

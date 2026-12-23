@@ -114,6 +114,7 @@ function createApp() {
   app.use('/api/platform', require('./routes/platform'));
   app.use('/api/orgs', require('./routes/orgs'));
   app.use('/api/familie', require('./routes/familie').router); // aplicația pentru familii (cont de părinte)
+  app.use('/api/demo', require('./routes/demo')); // școala demo pentru prezentări (doar administratorul platformei)
   const teme = require('./routes/homework');
   app.use('/api', teme.pub); // fără cont: tema (cu cod) și pagina părinților (cu link secret)
   const zi = require('./routes/zi');
@@ -125,6 +126,13 @@ function createApp() {
   const adeverinta = require('./adeverinta');
   app.use('/api', adeverinta.pub); // fără cont: verificarea unei adeverințe după cod
   app.use('/api', adeverinta.prof);
+  const scoli = require('./scoli');
+  app.use('/api', scoli.pub); // fără cont: lista școlilor, „Încercați gratuit”, linkul de invitație al colegului
+  app.use('/api', scoli.prof);
+  app.use('/api/platform', scoli.admin); // școlile înscrise gratuit, cu datele de contact
+  const asistent = require('./asistent');
+  app.use('/api', asistent.pub); // 💬 Kooli, asistentul pentru adulți (fără cont pe pagina de autentificare)
+  app.use('/api/platform', asistent.admin); // întrebările din chat, pentru echipă
   const invitatii = require('./invitatii');
   app.use('/api', invitatii.pub); // fără cont: colegul invitat își face contul
   app.use('/api', invitatii.prof);
@@ -190,6 +198,8 @@ if (require.main === module) {
   // rezumatul de seară pentru părinți (aplicația pentru familii): verificăm la fiecare 10 minute
   // mementouri pe email cu 30 și 7 zile înainte să expire licența unei școli (verificăm de câteva ori pe zi)
   const memLic = () => require('./licente').mementouri().catch((e) => console.error('Mementouri licențe:', e.message));
+  // 🏫 școlile înscrise gratuit: „mai aveți 3 / 2 / 1 zile” (email către învățătorii școlii)
+  setInterval(() => require('./scoli').mementouri().catch((e) => console.error('Mementouri școli:', e.message)), 30 * 60e3).unref();
   setTimeout(memLic, 60e3).unref();
   setInterval(memLic, 6 * 3600e3).unref();
   require('./copii-siguranta').porneste(); // o copie de siguranță a bazei de date în fiecare zi
@@ -197,6 +207,8 @@ if (require.main === module) {
   setInterval(() => N.rezumatSeara().catch((e) => console.error('Rezumat seara:', e.message)), 10 * 60e3).unref();
   // duminică seara: raportul săptămânii pentru părinți (în aplicație, pe email și pe telefon)
   setInterval(() => N.raportSaptamanal().catch((e) => console.error('Raport săptămânal:', e.message)), 10 * 60e3).unref();
+  // ⭐ Premium (gratuit sau plătit): mesajele „mai aveți 3 / 2 / 1 zile” (câte o dată fiecare)
+  setInterval(() => { try { N.mementouriPremium(); } catch (e) { console.error('Mementouri Premium:', e.message); } }, 30 * 60e3).unref();
   require('./cp-exercitii').incarca(); // întrebările de la pregătitoare (Mina, traseul, concursul)
   require('./lectii-animate').incarca(); // titlurile lecțiilor animate, pentru mesaje și raport
   setInterval(() => require('./comunitate').incheie(), 30 * 60e3).unref(); // liga: încheie săptămâna trecută

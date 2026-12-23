@@ -72,8 +72,11 @@ export function parseStudentLines(text) {
     const parts = line.split(/[,;\t]+/).map((p) => p.trim()).filter(Boolean);
     let gender = null;
     let name = parts[0];
-    if (parts.length > 1) gender = GENDER_WORDS[parts[parts.length - 1].toLowerCase()] || null;
-    else {
+    if (parts.length > 1) {
+      // din Excel vin coloane separate („Popescu⇥Ana⇥F”): numele e tot ce e înainte de F/M
+      gender = GENDER_WORDS[parts[parts.length - 1].toLowerCase()] || null;
+      name = (gender ? parts.slice(0, -1) : parts).join(' ');
+    } else {
       const words = line.split(/\s+/);
       const g = GENDER_WORDS[words[words.length - 1].toLowerCase()];
       if (g && words.length > 2) {
@@ -333,7 +336,7 @@ function invatareCard(d, L) {
 }
 
 /** Linkul privat pentru părinți: progresul copilului, temele, ce merită exersat acasă. */
-async function linkParinti(s, nou = false) {
+async function linkParinti(s, nou = false, poateSchimba = true) {
   let r;
   try {
     r = await api.post(`/students/${s.id}/parent-link`, nou ? { nou: true } : {});
@@ -348,11 +351,11 @@ async function linkParinti(s, nou = false) {
       { class: 'stack' },
       h('p', {}, 'Trimite linkul părinților. Ei văd nivelul, temele, jocurile și ce merită exersat acasă, fără cont și fără parolă.'),
       h('div', { class: 'actions' }, h('input', { class: 'mono', value: url, readonly: true, style: { flex: 1 }, onclick: (e) => e.target.select() }), h('button', { class: 'btn btn-primary', onclick: () => navigator.clipboard?.writeText(url).then(() => toast('Linkul a fost copiat.'), () => prompt('Copiază linkul:', url)) }, '📋 Copiază')),
-      h('p', { class: 'muted small' }, 'Linkul e privat. Dacă a ajuns la cine nu trebuie, generează altul: cel vechi nu mai merge.'),
+      h('p', { class: 'muted small' }, poateSchimba ? 'Linkul e privat. Dacă a ajuns la cine nu trebuie, generează altul: cel vechi nu mai merge.' : 'Linkul e privat. Dacă a ajuns la cine nu trebuie, învățătorul clasei poate genera altul.'),
     ),
     actions: [
       h('a', { class: 'btn', href: r.url, target: '_blank', rel: 'noopener' }, 'Deschide pagina'),
-      h('button', { class: 'btn btn-danger', onclick: () => (m.close(), linkParinti(s, true)) }, '🔄 Link nou'),
+      poateSchimba ? h('button', { class: 'btn btn-danger', onclick: () => (m.close(), linkParinti(s, true)) }, '🔄 Link nou') : null,
     ],
   });
 }
@@ -394,7 +397,7 @@ export async function studentPage({ params, refresh }) {
       crumbs: d.class ? [{ label: d.class.name, href: `/clasa/${d.class.id}` }, { label: s.first_name }] : null,
       actions: [
         h('button', { class: 'btn btn-accent', onclick: () => go(`/elev/${s.id}/album`) }, '📒 Albumul cu abțibilduri'),
-        s.active && d.class ? h('button', { class: 'btn', onclick: () => linkParinti(s) }, '👪 Link pentru părinți') : null,
+        s.active && d.class ? h('button', { class: 'btn', onclick: () => linkParinti(s, false, !!d.rights?.manage) }, '👪 Link pentru părinți') : null,
         h('button', { class: 'btn', onclick: () => go(`/elev/${s.id}/sedinta`) }, '🗂️ Fișa pentru ședință'),
         ...(d.rights.manage && s.active
           ? [h('button', { class: 'btn', onclick: edit }, '✏️ Modifică'), h('button', { class: 'btn btn-danger', onclick: remove }, 'Scoate din clasă')]
@@ -672,12 +675,12 @@ export async function playPage({ params }) {
       try {
         saved = JSON.parse(localStorage.getItem(key) || '{}');
       } catch {}
-      const grade = c.grade >= 1 && c.grade <= 4 ? c.grade : saved.grade;
+      const grade = c.grade >= 0 && c.grade <= 4 ? c.grade : saved.grade; // și CP (0)
       localStorage.setItem(
         key,
         JSON.stringify({
           ...saved,
-          ...(grade ? { grade } : {}),
+          ...(grade != null ? { grade } : {}),
           // materiile bifate în „Ce exersăm azi?” (cheile sunt cele din banca jocurilor)
           ...(key === 'jocuri:setari' && grade === c.grade && alegere.valori().materii.length ? { subjects: alegere.valori().materii } : {}),
           teams: {

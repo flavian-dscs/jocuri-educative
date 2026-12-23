@@ -45,7 +45,7 @@
 .sezon-fulg.sus{top:auto;bottom:-12vh;animation-name:sezon-urca}
 @keyframes sezon-cade{0%{transform:translate(0,0) rotate(0)}50%{transform:translate(var(--v),55vh) rotate(180deg)}100%{transform:translate(0,115vh) rotate(360deg)}}
 @keyframes sezon-urca{0%{transform:translate(0,0)}50%{transform:translate(var(--v),-60vh)}100%{transform:translate(0,-125vh)}}
-.sezon-buton{position:fixed;right:12px;bottom:12px;z-index:47;width:38px;height:38px;border-radius:50%;border:1px solid #0001;background:#ffffffd9;box-shadow:0 2px 8px #0002;font-size:18px;cursor:pointer;display:grid;place-items:center;padding:0}
+.sezon-buton{position:fixed;right:12px;bottom:12px;z-index:47;width:44px;height:44px;border-radius:50%;border:1px solid #0001;background:#ffffffd9;box-shadow:0 2px 8px #0002;font-size:18px;cursor:pointer;display:grid;place-items:center;padding:0}
 .sezon-buton.oprit{opacity:.45;filter:grayscale(1)}
 @media print{.sezon-strat,.sezon-buton{display:none}}`;
 

@@ -83,6 +83,13 @@ test('serverul: cristale din Laborator, deblocare, alegere, runda cu plafoane, a
       assert.strictEqual(r.gata, i === set.intrebari.length - 1);
     }
     assert.strictEqual((await p('POST', `${u}/raspuns`, { set: set.set, i: 5, ales: 0 })).status, 404);
+    // „ales: 0” e bun doar din întâmplare (cam o dată din patru seturi, niciunul nu nimerește): abțibildul
+    // „Primul cristal” cere măcar un răspuns bun, așa că mai cerem seturi până nimerim unul
+    for (let k = 0; !bune && k < 40; k++) {
+      const alt = (await p('POST', `${u}/laborator`, {})).body;
+      for (let i = 0; i < alt.intrebari.length; i++) if ((await p('POST', `${u}/raspuns`, { set: alt.set, i, ales: 0 })).body.corect) bune++;
+    }
+    assert.ok(bune > 0, 'măcar un răspuns bun în Laborator');
     st = (await p('GET', u)).body;
     assert.strictEqual(st.cristale, bune);
     assert.strictEqual(st.cristale_azi, bune);

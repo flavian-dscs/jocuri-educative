@@ -31,6 +31,7 @@
 .p-ascuns { font-weight: 800; color: #15803d; }
 </style>
 <script src="/js/emoji-rezerva.js" defer></script>
+<script src="/js/pliabil.js" defer></script>
 <script src="/js/sezon.js" defer></script>
 </head>
 <body>
@@ -41,6 +42,8 @@ import { avatar } from '/js/avatar.js';
 import { numeMaterie, procentBara } from '/js/materii-nume.js';
 import { catalogLectii } from '/js/lectii.js';
 import { hartaEl } from '/js/harta.js';
+import { asistent } from '/js/asistent.js';
+asistent({ public: 'familie' }).arata(true);
 
 const app = document.getElementById('app');
 const token = location.pathname.split('/')[2] || '';

@@ -213,7 +213,15 @@ export async function porneste() {
   const cadru = document.getElementById('cadru');
   const scena = $('div', { class: 'scena' });
   cadru.append(scena);
-  const potriveste = () => (scena.style.transform = `scale(${Math.min((cadru.clientWidth || innerWidth) / 1600, (cadru.clientHeight || innerHeight) / 900)})`);
+  // telefonul ținut drept: scena (16:9) ar ieși cât o bandă subțire, așa că o întoarcem pe lung (90°).
+  // Copilul întoarce telefonul și vede lecția de ~2 ori mai mare; cu rotirea automată pornită, ecranul trece oricum pe lat.
+  const potriveste = () => {
+    const W = cadru.clientWidth || innerWidth, H = cadru.clientHeight || innerHeight;
+    // doar pe ecranele lungi (telefonul ținut drept), nu pe cele aproape pătrate (pliabilul deschis, tableta mică)
+    const pePicioare = W <= 700 && H / W >= 1.5;
+    document.body.classList.toggle('scena-rotita', pePicioare);
+    scena.style.transform = pePicioare ? `rotate(90deg) scale(${Math.min(W / 900, H / 1600)})` : `scale(${Math.min(W / 1600, H / 900)})`;
+  };
   // pe iPhone, la rotire, „resize” vine uneori înainte ca marginile sigure (env safe-area) să se schimbe:
   // urmărim direct cadrul și mai măsurăm o dată după ce se așază ecranul
   const repotriveste = () => { potriveste(); requestAnimationFrame(potriveste); setTimeout(potriveste, 300); };
@@ -426,7 +434,7 @@ export async function porneste() {
     glisorVolum,
     // lecțiile cu multe capitole (Completă: ~10): pe bară, doar numărul; capitolul de acum, cu numele întreg
     $('div', { class: `capitole ${CAPITOLE.length > 7 ? 'multe' : ''}` }, capitole),
-    PREDARE ? nrPas : $('span', { class: 'titlu-lectie' }, `${LECTIE.icon} ${LECTIE.titlu} · ${numeClasa(LECTIE.clasa)}${eticNivel}`),
+    PREDARE ? nrPas : $('span', { class: 'titlu-lectie', title: LECTIE.titlu }, `${LECTIE.icon} ${LECTIE.titlu} · ${numeClasa(LECTIE.clasa)}${eticNivel}`),
     PREDARE ? btnRitm : null,
     PREDARE ? btnUrmator : null,
     $('button', { title: 'Ecran întreg', onclick: () => (document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen?.()).catch?.(() => {}) }, '⛶')));
@@ -1288,11 +1296,12 @@ function alegeNivelul(scena, l) {
     $('b', {}, NIVELURI[v].nume),
     $('span', { class: 'txt' }, NIVELURI[v].text),
     extra ? $('span', { class: 'gata' }, extra) : null);
-  scena.append($('div', { class: `fundal fundal-${l.materie}`, html: fundalMaterie(l.materie) }), $('div', { class: 'ecran' }, $('div', { class: 'card card-nivel' },
+  // cu trei variante (clasa a IV-a), stau pe un singur rând: pe două rânduri, cardul ieșea din ecran (sus și jos)
+  scena.append($('div', { class: `fundal fundal-${l.materie}`, html: fundalMaterie(l.materie) }), $('div', { class: 'ecran' }, $('div', { class: `card card-nivel ${CU_INTEGRALA ? 'trei' : ''}` },
     $('img', { class: 'mascota-nivel', src: srcMascota(l.mascota, true), alt: NUME_MASCOTA[l.mascota] || '' }),
     $('h1', {}, `${l.icon} ${l.titlu}`),
     $('div', { class: 'sub' }, `${numeClasa(l.clasa)} · ${numeMaterie(l.materie)} · Cum vrei să faci lecția?`),
-    $('div', { class: 'nivel-alegeri' },
+    $('div', { class: `nivel-alegeri ${CU_INTEGRALA ? 'trei' : ''}` },
       optiune('baza', facuta >= 1 ? '✓ Făcută' : null),
       optiune('complet', facuta >= 2 ? '✓ Făcută' : null),
       CU_INTEGRALA ? optiune('integral', facuta === 3 ? '✓ Făcută' : null) : null),

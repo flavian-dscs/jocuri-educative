@@ -58,7 +58,7 @@ const CONECTAT_MS = 35000; // fără nicio cerere de atâta timp: prietenul a î
 const JOCURI = () => require('./games').GAMES.filter((g) => g.acasa?.includes('online')).map((g) => g.id);
 // jocurile aplicației jucate online în doi (aceeași invitație și aceleași evenimente)
 const ALE_APLICATIEI = { traseu: { title: 'Cursa pe traseu', icon: '🏃' }, mina: { title: 'Mina împreună', icon: '⛏️' }, magazin: { title: 'Magazinul în doi', icon: '🏪' }, oras: { title: 'Orașul Isteț împreună', icon: '🏙️' } };
-const joculDin = (id) => require('./games').getGame(id) || ALE_APLICATIEI[id] || null;
+const joculDin = (id) => require('./games').getGame(id) || (Object.hasOwn(ALE_APLICATIEI, String(id)) ? ALE_APLICATIEI[id] : null);
 
 const CO = () => require('./comunitate');
 const F = () => require('./familie');
@@ -114,7 +114,7 @@ function stare(s, id) {
 
 /** s îl invită pe prietenul spreId la jocul `joc`. */
 function invita(s, spreId, joc) {
-  if (!JOCURI().includes(joc) && !ALE_APLICATIEI[joc]) throw new HttpError(400, 'Jocul ăsta nu se poate juca online.');
+  if (!JOCURI().includes(joc) && !Object.hasOwn(ALE_APLICATIEI, String(joc))) throw new HttpError(400, 'Jocul ăsta nu se poate juca online.');
   const alt = one('SELECT * FROM students WHERE id = ? AND active = 1', spreId);
   if (!alt || !CO().suntPrieteni(s.id, spreId)) throw new HttpError(400, 'Poți invita doar prietenii.');
   expira();

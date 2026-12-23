@@ -417,7 +417,7 @@ function clasamentAdmin(c, f, grade) {
   return [...cl.map((r) => ({ ...r, suspect: suspecti.has(r.student_id), email: m.get(r.student_id)?.email, nume_complet: m.get(r.student_id)?.nume_complet, telefon: m.get(r.student_id)?.telefon, adresa: m.get(r.student_id)?.adresa })), ...descalificati];
 }
 function exportCsv(c) {
-  const rand = (v) => `"${String(v ?? '').replace(/"/g, '""')}"`;
+  const rand = require('./csv').celula; // fără formule Excel în numele scrise de părinți
   const linii = [['Clasa', 'Faza', 'Locul', 'Copil', 'Oraș', 'Scor', 'Timp (s)', 'Email părinte', 'Nume complet', 'Telefon', 'Adresă'].map(rand).join(',')];
   for (const g of [1, 2, 3, 4])
     for (const f of ['finala', 'semifinala'])

@@ -127,6 +127,8 @@ router.post('/:orgId/members', async (req, res) => {
     email: email(req.body?.email),
     role,
     actorId: req.user.id,
+    // doar administratorul platformei poate adăuga un cont existent, și doar când confirmă explicit
+    allowExisting: !!req.user.is_superadmin && req.body?.foloseste_contul === true,
   });
   const invitatie = pw ? await require('../resetare').invita(req, user, { scoala: org.name, rol: role, deCine: req.user.name }) : false;
   res.status(201).json({ member: { id: user.id, name: user.name, email: user.email, role }, tempPassword: pw, invitatie });
@@ -171,6 +173,11 @@ router.post('/:orgId/members/:userId/reset-password', (req, res) => {
   );
   if (!target) throw new HttpError(404, 'Persoana nu face parte din școală.');
   if (target.is_superadmin && !req.user.is_superadmin) throw new HttpError(403, 'Nu poți reseta parola acestui cont.');
+  // parola e a contului, nu a școlii: dacă persoana e și în altă școală, o resetează doar ea („Am uitat parola”)
+  const altaScoala = one('SELECT 1 AS da FROM org_members WHERE user_id = ? AND org_id != ? LIMIT 1', userId, org.id);
+  if (altaScoala && !req.user.is_superadmin) {
+    throw new HttpError(403, 'Contul acestei persoane este folosit și la altă școală, așa că parola nu se poate reseta de aici. Persoana își poate alege o parolă nouă din „Am uitat parola”, de pe pagina de autentificare.');
+  }
   const pw = tempPassword();
   run('UPDATE users SET password_hash = ?, must_change_password = 1 WHERE id = ?', hashPassword(pw), userId);
   run('DELETE FROM sessions WHERE user_id = ?', userId);
@@ -201,12 +208,14 @@ router.get('/:orgId/classes', (req, res) => {
 
 router.post('/:orgId/classes', (req, res) => {
   const org = getOrg(req.params.orgId);
-  requireOrgAdmin(req.user, org.id);
+  // în perioada gratuită, și al doilea învățător își face singur clasa (el e învățătorul ei)
+  const invatatorGratuit = org.gratuit_la && orgRole(req.user, org.id) === 'profesor';
+  if (!invatatorGratuit) requireOrgAdmin(req.user, org.id);
   const body = req.body || {};
   const grade = int(body.grade, 'Clasa', { min: 0, max: 12 });
   const letter = (str(body.letter, 'Litera', { required: false, max: 10 }) || '').toUpperCase();
   const schoolYear = str(body.school_year || currentSchoolYear(), 'An școlar', { max: 9 });
-  const homeroom = body.homeroom_user_id ? Number(body.homeroom_user_id) : null;
+  const homeroom = invatatorGratuit ? req.user.id : body.homeroom_user_id ? Number(body.homeroom_user_id) : null;
   if (homeroom && !one('SELECT 1 AS x FROM org_members WHERE org_id = ? AND user_id = ? AND active = 1', org.id, homeroom)) {
     throw new HttpError(400, `${homeroomTitle(grade)}ul ales nu face parte din școală.`);
   }

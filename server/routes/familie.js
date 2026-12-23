@@ -3,7 +3,7 @@
 // copiii, drumul lecțiilor și legătura cu clasa de la școală.
 const crypto = require('node:crypto');
 const express = require('express');
-const { one, all, run } = require('../db');
+const { one, all, run, db } = require('../db');
 const { HttpError, hashPassword, verifyPassword, validatePassword } = require('../auth');
 const { str, int, oneOf } = require('../validate');
 const answers = require('../answers');
@@ -78,18 +78,24 @@ function copilul(req, p = cont(req), id = req.params.id) {
   return s;
 }
 
-// limită simplă pe încercări greșite (parolă, PIN)
-const greseli = new Map();
-function verificaIncercari(k) {
-  const g = greseli.get(k);
-  if (g && Date.now() - g.t < 15 * 60e3 && g.n >= 8) throw new HttpError(429, 'Prea multe încercări greșite. Mai încearcă peste 15 minute.');
+// limită pe încercări greșite (parolă, PIN, „am uitat parola”): ținută în baza de date, ca să nu se piardă
+// la o repornire și să nu poată fi ștearsă cu multe încercări (fiecare cheie expiră singură după fereastra ei)
+db.exec(`CREATE TABLE IF NOT EXISTS incercari_gresite (cheie TEXT PRIMARY KEY, n INTEGER NOT NULL, t INTEGER NOT NULL);
+CREATE INDEX IF NOT EXISTS incercari_gresite_t ON incercari_gresite (t);`);
+const FEREASTRA = 15 * 60e3;
+const ZI_MS = 24 * 60 * 60e3; // cea mai lungă fereastră: rândurile mai vechi se șterg
+function verificaIncercari(k, max = 8, fereastra = FEREASTRA, mesaj = 'Prea multe încercări greșite. Mai încearcă peste 15 minute.') {
+  const g = one('SELECT n, t FROM incercari_gresite WHERE cheie = ?', k);
+  if (g && Date.now() - g.t < fereastra && g.n >= max) throw new HttpError(429, mesaj);
 }
-function gresit(k) {
-  const g = greseli.get(k);
-  if (!g || Date.now() - g.t > 15 * 60e3) greseli.set(k, { t: Date.now(), n: 1 });
-  else g.n++;
-  if (greseli.size > 5000) greseli.clear();
+function gresit(k, fereastra = FEREASTRA) {
+  const acum = Date.now();
+  run('DELETE FROM incercari_gresite WHERE t < ?', acum - ZI_MS);
+  run(`INSERT INTO incercari_gresite (cheie, n, t) VALUES (?, 1, ?)
+       ON CONFLICT (cheie) DO UPDATE SET n = CASE WHEN ? - t > ? THEN 1 ELSE n + 1 END, t = CASE WHEN ? - t > ? THEN ? ELSE t END`,
+  k, acum, acum, fereastra, acum, fereastra, acum);
 }
+const iarta = (k) => run('DELETE FROM incercari_gresite WHERE cheie = ?', k);
 
 // ---------- cont ----------
 const googleConfigurat = () => !!(process.env.GOOGLE_CLIENT_ID && process.env.GOOGLE_CLIENT_SECRET);
@@ -100,12 +106,18 @@ const email = (v) => {
 };
 
 router.post('/inscriere', (req, res) => {
+  // cel mult 60 de conturi noi pe oră de pe aceeași adresă (altfel, conturi gratuite fără număr).
+  // Nu mai puțin: la o ședință cu părinții, o clasă întreagă se înscrie de pe wifi-ul școlii.
+  const ki = `inscriere|${req.ip}`;
+  verificaIncercari(ki, 60, 60 * 60e3, 'Prea multe conturi noi de pe această rețea. Mai încearcă peste o oră.');
   const e = email(req.body?.email);
   const name = str(req.body?.name, 'Numele', { required: false, max: 80 }) || '';
   validatePassword(req.body?.password);
   if (!req.body?.acord) throw new HttpError(400, 'Bifează că ești de acord cu Termenii și Politica de confidențialitate.');
   if (one('SELECT 1 AS x FROM parents WHERE email = ?', e)) throw new HttpError(409, 'Există deja un cont cu acest email. Intră în cont.');
   const id = Number(run("INSERT INTO parents (email, name, password_hash, acord_la) VALUES (?, ?, ?, datetime('now'))", e, name, hashPassword(req.body.password)).lastInsertRowid);
+  Pl.probaLaInscriere(id); // 🎁 7 zile de Premium gratuit (doar după lansare)
+  gresit(ki, 60 * 60e3); // numărăm conturile făcute, nu doar încercările greșite
   deschideSesiune(res, id);
   res.status(201).json({ ok: true });
 });
@@ -113,13 +125,16 @@ router.post('/inscriere', (req, res) => {
 router.post('/login', (req, res) => {
   const e = String(req.body?.email || '').trim().toLowerCase();
   const k = `p|${e}|${req.ip}`;
+  const ke = `p|${e}`; // același cont, de pe multe adrese
   verificaIncercari(k);
+  verificaIncercari(ke, 30);
   const p = one('SELECT * FROM parents WHERE email = ?', e);
   if (!p || !p.password_hash || !verifyPassword(String(req.body?.password || ''), p.password_hash)) {
     gresit(k);
+    gresit(ke);
     throw new HttpError(401, p && !p.password_hash ? 'Contul acesta folosește „Continuă cu Google”.' : 'Email sau parolă greșită.');
   }
-  greseli.delete(k);
+  iarta(k);
   deschideSesiune(res, p.id);
   res.json({ ok: true });
 });
@@ -202,7 +217,10 @@ router.get('/google/callback', async (req, res) => {
   const e = String(info.email).toLowerCase();
   let p = one('SELECT * FROM parents WHERE google_sub = ?', info.sub) || one('SELECT * FROM parents WHERE email = ?', e);
   if (p && !p.google_sub) run('UPDATE parents SET google_sub = ? WHERE id = ?', info.sub, p.id);
-  if (!p) p = { id: Number(run("INSERT INTO parents (email, name, google_sub, acord_la) VALUES (?, ?, ?, datetime('now'))", e, String(info.name || '').slice(0, 80), info.sub).lastInsertRowid) };
+  if (!p) {
+    p = { id: Number(run("INSERT INTO parents (email, name, google_sub, acord_la) VALUES (?, ?, ?, datetime('now'))", e, String(info.name || '').slice(0, 80), info.sub).lastInsertRowid) };
+    Pl.probaLaInscriere(p.id); // 🎁 7 zile de Premium gratuit (doar după lansare)
+  }
   deschideSesiune(res, p.id);
   inapoi();
 });
@@ -221,13 +239,16 @@ router.put('/pin', (req, res) => {
 router.post('/pin/verifica', (req, res) => {
   const p = cont(req);
   const k = `pin|${p.id}`;
+  const kz = `pinzi|${p.id}`; // și pe zi: un PIN de 4 cifre nu se poate ghici încercând câte puțin, zile la rând
   verificaIncercari(k);
+  verificaIncercari(kz, 30, ZI_MS, 'Prea multe încercări greșite azi. Ai uitat PIN-ul? Ieși din cont și intră din nou cu parola.');
   if (!p.pin_hash) return res.json({ ok: true });
   if (!verifyPassword(String(req.body?.pin ?? ''), p.pin_hash)) {
     gresit(k);
+    gresit(kz, ZI_MS);
     throw new HttpError(401, 'PIN greșit.');
   }
-  greseli.delete(k);
+  iarta(k);
   run('UPDATE parent_sessions SET parinte_pana = ? WHERE token = ?', new Date(Date.now() + MIN_PARINTE * 60e3).toISOString(), p.token);
   res.json({ ok: true });
 });
@@ -345,8 +366,27 @@ router.post('/copii/:id/lectie/:lesson/start', (req, res) => {
        AND NOT EXISTS (SELECT 1 FROM answers b WHERE b.student_id = a.student_id AND b.cheie = a.cheie AND b.correct = 1 AND b.id > a.id) LIMIT 50`,
     s.id, x.l.id,
   ).map((r) => r.prompt);
+  inceputLectie.set(`${s.id}|${x.l.id}`, Date.now());
   res.json({ ok: true, ramas: d.ramas, greseli });
 });
+
+// când a pornit copilul lecția (pentru timpul de azi: durata o știe și serverul, nu doar telefonul)
+const inceputLectie = new Map();
+const MAX_SEC_LECTIE = 15 * 60;
+function secundeLectie(studentId, lessonId, secTelefon) {
+  const k = `${studentId}|${lessonId}`;
+  const t = inceputLectie.get(k);
+  inceputLectie.delete(k);
+  const acum = Date.now();
+  if (inceputLectie.size > 2000) for (const [cheie, cand] of inceputLectie) if (acum - cand > 60 * 60e3) inceputLectie.delete(cheie); // doar cele vechi
+  const telefon = Math.max(0, Math.min(MAX_SEC_LECTIE, Math.round(Number(secTelefon) || 0)));
+  // cel puțin cât a trecut de la start (cel mult 15 minute) și cel puțin 30 de secunde: 10 întrebări nu durează mai puțin
+  const server = t && acum - t < 60 * 60e3 ? Math.min(MAX_SEC_LECTIE, Math.round((acum - t) / 1000)) : 30;
+  return Math.max(telefon, server);
+}
+// reluările aceleiași lecții în aceeași zi: steluțele promisiunii doar la prima reușită, XP doar la primele 3
+db.exec('CREATE TABLE IF NOT EXISTS lectie_reluari (student_id INTEGER NOT NULL, lesson TEXT NOT NULL, zi TEXT NOT NULL, n INTEGER NOT NULL DEFAULT 0, PRIMARY KEY (student_id, lesson, zi))');
+const RELUARI_CU_XP = 3;
 
 router.post('/copii/:id/lectie/:lesson/gata', (req, res) => {
   const s = copilul(req);
@@ -358,15 +398,19 @@ router.post('/copii/:id/lectie/:lesson/gata', (req, res) => {
   const corecte = ale.filter((a) => a.correct === true).length;
   const diplomeInainte = one('SELECT COALESCE(MAX(id), 0) AS m FROM diplomas').m;
   answers.salveaza({ orgId: s.org_id, classId: null, studentId: s.id }, lista);
-  F.adaugaTimp(s.id, req.body?.sec);
+  F.adaugaTimp(s.id, secundeLectie(s.id, x.l.id, req.body?.sec));
   const reusita = ale.length >= F.INTREBARI && corecte >= F.PRAG_LECTIE;
   const prima = reusita && !one('SELECT facuta FROM drum WHERE student_id = ? AND lesson = ?', s.id, x.l.id)?.facuta;
   if (reusita) run("INSERT INTO drum (student_id, lesson, facuta) VALUES (?, ?, 1) ON CONFLICT (student_id, lesson) DO UPDATE SET facuta = 1, at = datetime('now')", s.id, x.l.id);
-  const r = F.rasplata(s, corecte, prima, { id: x.l.id, titlu: x.l.titlu, materie: x.m.subject });
+  const zi = F.ziRo();
+  run('INSERT INTO lectie_reluari (student_id, lesson, zi, n) VALUES (?, ?, ?, 1) ON CONFLICT (student_id, lesson, zi) DO UPDATE SET n = n + 1', s.id, x.l.id, zi);
+  const deAzi = one('SELECT n FROM lectie_reluari WHERE student_id = ? AND lesson = ? AND zi = ?', s.id, x.l.id, zi).n;
+  const steleAzi = Pr.azi(s.id, 'lectie', x.l.id); // steluțele lecției asta s-au dat deja azi
+  const r = F.rasplata(s, prima || deAzi <= RELUARI_CU_XP ? corecte : 0, prima, { id: x.l.id, titlu: x.l.titlu, materie: x.m.subject });
   if (reusita) C.adaugaXp(s, 0, { lectie: true }); // pentru provocările între prieteni
   let fisa = null;
   let st = { adaugate: 0, promisiune: Pr.stare(s.id), atinsaAcum: false };
-  if (reusita) st = Pr.adaugaStele(s, N.stele(corecte, ale.length), 'lectie', x.l.id);
+  if (reusita && !steleAzi) st = Pr.adaugaStele(s, N.stele(corecte, ale.length), 'lectie', x.l.id);
   if (reusita) {
     const greseli = ale.filter((a) => a.correct !== true).map((a) => ({ prompt: String(a.prompt || '').slice(0, 200), answer: String(a.answer || '').slice(0, 100) }));
     N.dupaLectie(s, x.l.id, { correct: corecte, total: ale.length, greseli });
@@ -387,6 +431,7 @@ router.post('/copii/:id/lectie/:lesson/gata', (req, res) => {
     ramas: dupa.ramas,
     fisa,
     stelute: st.adaugate,
+    stele_deja: !!(reusita && steleAzi), // steluțele lecției s-au dat azi: la reluare, doar exersăm
     promisiune: st.promisiune,
     promisiune_atinsa: st.atinsaAcum,
     diplome: all('SELECT id, emoji, title, text FROM diplomas WHERE student_id = ? AND id > ?', s.id, diplomeInainte),
@@ -543,6 +588,7 @@ router.post('/copii/:id/desene', (req, res) => {
   const s = copilul(req);
   const D = require('./desene');
   const { mime, buf } = D.imagineDin(req.body?.imagine);
+  D.verificaLoc(s.id, buf.length);
   const desen = str(req.body?.desen, 'desen', { required: false, max: 40 }) || 'liber';
   const titlu = str(req.body?.titlu, 'titlu', { required: false, max: 80 }) || 'Pictura mea';
   const mod = ['cuminte', 'liber', 'intrebari'].includes(req.body?.mod) ? req.body.mod : 'cuminte';
@@ -849,8 +895,16 @@ router.get('/prieteni', (req, res) => {
 router.post('/prieteni/cerere', (req, res) => {
   const p = zonaParinte(req);
   const s = copilul(req, p, req.body?.copil);
+  // codurile nu se pot ghici încercând la rând: cel mult 20 de cereri pe oră și 6 coduri greșite pe oră
+  const ORA = 60 * 60e3;
+  verificaIncercari(`cerere|${p.id}`, 20, ORA, 'Ați trimis multe cereri de prietenie. Mai încercați peste o oră.');
+  verificaIncercari(`cerere-gresit|${p.id}`, 6, ORA, 'Prea multe coduri greșite. Verificați codul cu părintele celuilalt copil și mai încercați peste o oră.');
+  gresit(`cerere|${p.id}`, ORA);
   const r = C.cerere(s, str(req.body?.cod, 'Codul', { required: true, max: 20 }));
-  if (r.eroare) throw new HttpError(400, r.eroare);
+  if (r.eroare) {
+    if (r.negasit) gresit(`cerere-gresit|${p.id}`, ORA);
+    throw new HttpError(400, r.eroare);
+  }
   res.status(201).json(r);
 });
 router.post('/prieteni/cerere/:cid', (req, res) => {
@@ -1164,4 +1218,4 @@ router.put('/copii/:id/memento', (req, res) => {
   res.json({ ok: true, memento_ora: ora });
 });
 
-module.exports = { router };
+module.exports = { router, deschideSesiune, COOKIE };

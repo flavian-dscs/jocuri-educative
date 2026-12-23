@@ -258,7 +258,7 @@ router.get('/classes/:id/report', (req, res) => {
   const cls = getClassOr404(req.params.id);
   requireClassAccess(req.user, cls);
   const days = [7, 30, 90, 0].includes(Number(req.query.zile)) ? Number(req.query.zile) : 30;
-  const r = answers.raport(cls.id, days);
+  const r = answers.dinMemorie(cls.id, `raport:${days}`, () => answers.raport(cls.id, days));
   const names = new Map(classStudents(cls.id).map((s) => [s.id, s]));
   r.elevi = r.elevi
     .filter((e) => names.has(e.student_id))

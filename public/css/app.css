@@ -131,7 +131,7 @@ p { margin: 0; }
 .grid > .card, .grid > div > .card:first-child { margin-top: 0; }
 .grid-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .grid-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-@media (max-width: 1100px) { .grid-2, .grid-3 { grid-template-columns: 1fr; } }
+@media (max-width: 1100px) { .grid-2, .grid-3 { grid-template-columns: minmax(0, 1fr); } }
 
 .tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 12px; margin-bottom: 16px; }
 .tile { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 14px 16px; box-shadow: var(--shadow); }
@@ -154,6 +154,8 @@ p { margin: 0; }
 .btn-sm { padding: 4px 10px; font-size: .85rem; border-radius: 7px; }
 .btn-lg { padding: 12px 22px; font-size: 1.1rem; border-radius: 12px; }
 .btn-ghost { border-color: transparent; background: transparent; }
+/* pe telefon, un buton cu text lung (de ex. numele unei lecții) trece pe două rânduri în loc să iasă din ecran */
+@media (max-width: 600px) { .btn { white-space: normal; max-width: 100%; text-align: center; } }
 
 .badge { display: inline-flex; align-items: center; gap: 4px; padding: 2px 9px; border-radius: 99px; font-size: .78rem; font-weight: 800; background: #eef0f4; color: var(--muted); white-space: nowrap; }
 .badge.good { background: var(--good-bg); color: var(--good); }
@@ -671,7 +673,8 @@ details.table-view summary { cursor: pointer; color: var(--muted); font-size: .8
 .azi-jocuri { display: flex; flex-wrap: wrap; gap: 8px; }
 .azi-tabla { background: #fffdf6; border: 2px solid #eadfc4; border-radius: 22px; padding: 18px 24px; }
 .azi-tabla-cap { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
-.azi-data { font-size: 1.6rem; font-weight: 900; text-transform: capitalize; }
+.azi-data { font-size: 1.6rem; font-weight: 900; }
+.azi-data::first-letter { text-transform: uppercase; } /* „Marți, 22 decembrie”: doar prima literă mare (capitalize ar face și luna „Decembrie”) */
 .azi-progres { display: flex; gap: 6px; margin: 12px 0; }
 .azi-progres span { flex: 1; height: 10px; border-radius: 999px; background: #ece5d3; }
 .azi-progres span.gata { background: #3aa55b; }
@@ -751,6 +754,13 @@ details.table-view summary { cursor: pointer; color: var(--muted); font-size: .8
 .sectiune-clasa > .card > .card-head h2 { display: none; }
 .sectiune-clasa > .card > .card-head { justify-content: flex-end; }
 @media (max-width: 900px) { .bara-sus { padding: 10px 14px 0; } .scris-et { display: none; } .meniu-mic .nav-sub { display: none; } }
+/* ecrane foarte înguste (telefon mic, ecranul din față al unui pliabil): bara scrisului trece pe rândul ei,
+   echipele una sub alta */
+@media (max-width: 380px) {
+  .bara-sus { flex-wrap: wrap; padding-inline: 10px; }
+  .bara-sus .scris { flex-wrap: wrap; gap: 4px; justify-content: flex-end; }
+  .team-cols { grid-template-columns: minmax(0, 1fr); }
+}
 .meniu-mic .nav-sub { display: none; }
 .auth-dscs { display: flex; align-items: center; justify-content: center; gap: 8px; margin-top: 10px; color: var(--muted, #777); font-size: .8rem; text-decoration: none; }
 .auth-dscs img { height: 44px; width: auto; }
@@ -1077,3 +1087,30 @@ img.emoji-rezerva { display: inline-block; width: 1.1em; height: 1.1em; margin: 
 .ir-cifra { background: #fff; border: 1px solid var(--border, #ddd); border-radius: 14px; padding: 12px; display: flex; flex-direction: column; }
 .ir-cifra b { font-size: 1.6rem; } .ir-cifra span { color: var(--muted, #667); font-size: .85rem; }
 .ir-sus { color: #15803d; } .ir-jos { color: #b91c1c; }
+
+/* 🏫 gratuitatea pentru școli: „Încercați gratuit”, alegerea școlii, cardul perioadei gratuite */
+.auth-scoala { background: #eff6ff; border-color: #bfdbfe; }
+.sc-form h3 { margin: 18px 0 4px; font-size: 1.05rem; }
+.sc-oferta { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-bottom: 6px; }
+.sc-oferta > div { background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 12px; padding: 10px 6px; text-align: center; display: flex; flex-direction: column; gap: 2px; }
+.sc-oferta b { font-size: 1.05rem; color: #1d4ed8; }
+.sc-oferta small { color: var(--muted, #64748b); font-size: .78rem; line-height: 1.2; }
+.sc-alege { display: flex; flex-direction: column; gap: 10px; }
+.sc-alege select, .sc-alege input { width: 100%; min-height: 44px; }
+.sc-cauta { margin-bottom: 6px; }
+.sc-rezultate { display: flex; flex-direction: column; gap: 6px; max-height: 320px; overflow-y: auto; overscroll-behavior: contain; }
+.sc-scoala { text-align: left; display: flex; flex-direction: column; gap: 2px; padding: 10px 12px; min-height: 44px; border: 1px solid var(--border, #e2e8f0); border-radius: 10px; background: #fff; cursor: pointer; font: inherit; }
+.sc-scoala:hover, .sc-scoala:focus-visible { border-color: #2563eb; background: #eff6ff; }
+.sc-scoala small, .sc-ales small { color: var(--muted, #64748b); }
+.sc-ales { display: flex; align-items: center; gap: 10px; padding: 10px 12px; border: 2px solid #16a34a; border-radius: 12px; background: #f0fdf4; }
+.sc-ales[hidden], .sc-manual[hidden], .sc-pas[hidden], .sc-nu-gasesc[hidden], .sc-rezultate[hidden], .sc-cauta[hidden] { display: none; }
+.sc-ales > div { flex: 1; display: flex; flex-direction: column; min-width: 0; }
+.sc-bifa { width: 28px; height: 28px; border-radius: 50%; background: #16a34a; color: #fff; display: grid; place-items: center; font-weight: 900; flex: none; }
+.sc-nu-gasesc { align-self: flex-start; min-height: 44px; }
+.sc-manual { display: flex; flex-direction: column; gap: 10px; }
+.sc-locuri { display: flex; flex-wrap: wrap; gap: 8px 16px; font-weight: 700; }
+.sc-invita .actions { flex-wrap: wrap; }
+.sg-persoana + .sg-persoana { margin-top: 6px; }
+.text-warn { color: #b45309; font-weight: 700; }
+@media (max-width: 380px) { .sc-oferta { grid-template-columns: 1fr; } }
+.auth-card:has(.sc-form) { width: min(560px, 100%); }

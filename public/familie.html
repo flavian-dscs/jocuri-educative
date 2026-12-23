@@ -9,6 +9,7 @@
 <script>window.EU_DEVREME = fetch('/api/familie/eu').then((r) => (r.ok ? r.json() : null)).catch(() => null);</script>
 <!-- modulepreload: generat de scripts/modulepreload.mjs -->
 <link rel="modulepreload" href="/js/familie.js">
+<link rel="modulepreload" href="/js/asistent.js">
 <link rel="modulepreload" href="/js/avatar.js">
 <link rel="modulepreload" href="/js/emotii-replici.mjs">
 <link rel="modulepreload" href="/js/emotii.js">
@@ -38,6 +39,8 @@
   body { overflow: auto; }
   #app { height: auto; min-height: 100%; overflow: visible; }
   input, select { user-select: text; -webkit-user-select: text; }
+  /* „hidden” ascunde mereu (altfel un display: grid/flex de mai jos îl suprascrie: mesajele părintelui stăteau toate deschise) */
+  [hidden] { display: none !important; }
   .f-pagina { width: min(640px, 100%); margin: 0 auto; padding: 14px; display: flex; flex-direction: column; gap: 14px; }
   /* Tabletă ținută orizontal (ex. 10", 1280×800): pagina folosește lățimea ecranului, nu o coloană de telefon. */
   @media (min-width: 960px) and (orientation: landscape) {
@@ -47,6 +50,9 @@
   /* întrebările lecției: bara rămâne sus, întrebarea stă la mijlocul spațiului rămas (aproape de degete) */
   .f-pagina.lectie { min-height: 100vh; min-height: calc(100dvh - env(safe-area-inset-top) - env(safe-area-inset-bottom)); box-sizing: border-box; }
   .f-pagina.lectie > .f-card { margin-block: auto; }
+  /* în lecție, butoanele din bară (Kooli, A+, ✖) stau pe un rând; titlul lung se strânge pe cel mult 2 rânduri */
+  .f-pagina.lectie > .f-bara .dreapta { flex-wrap: nowrap; flex: none; }
+  .f-pagina.lectie > .f-bara .nume { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; font-size: 1rem; }
   .f-pagina.centru { min-height: 100vh; min-height: calc(100dvh - env(safe-area-inset-top) - env(safe-area-inset-bottom)); justify-content: center; box-sizing: border-box; }
   .f-card { background: #fff; border-radius: 20px; box-shadow: var(--umbra); padding: 18px; }
   .f-card h1 { font-size: clamp(1.5rem, 6vw, 2rem); text-align: center; }
@@ -68,6 +74,7 @@
   .f-btn.alb { background: #fff; color: var(--text); border: 2px solid #e3e7ef; box-shadow: 0 3px 0 #e3e7ef; }
   .f-btn.albastru { background: var(--albastru); box-shadow: 0 4px 0 #1d5fb5; }
   .f-btn.google { background: #fff; color: #1f2937; border: 2px solid #e3e7ef; box-shadow: 0 3px 0 #e3e7ef; display: flex; gap: 10px; align-items: center; justify-content: center; text-decoration: none; }
+  .f-btn.f-curand, .f-btn.f-curand:active { background: #e5e7eb; color: #475569; box-shadow: none; transform: none; cursor: default; }
   /* jocurile de pe drum */
   .f-jocuri { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
   .f-joc { display: grid; grid-template-columns: auto 1fr; grid-template-rows: auto auto; column-gap: 10px; align-items: center; text-align: left; border: 0; border-radius: 18px; padding: 12px; font: inherit; color: #fff; cursor: pointer; box-shadow: 0 4px 0 #0002; }
@@ -692,6 +699,12 @@
   .f-bara .nume small { display: block; color: var(--muted); font-size: .78rem; }
   .f-bara .dreapta { margin-left: auto; display: flex; gap: 6px; align-items: center; flex-wrap: wrap; justify-content: flex-end; min-width: 0; }
   .f-bara .nume { min-width: 0; overflow-wrap: anywhere; }
+  /* ecrane înguste (telefon mic, ecranul din față al unui pliabil): pe bara copilului, numele sus și butoanele
+     dedesubt, pe un singur rând (nu 2–3 rânduri înghesuite lângă nume) */
+  @media (max-width: 380px) {
+    .f-bara:has(.f-av-btn) { flex-wrap: wrap; row-gap: 6px; }
+    .f-bara:has(.f-av-btn) .dreapta { width: 100%; margin-left: 0; flex-wrap: nowrap; justify-content: space-between; }
+  }
   @media (max-width: 430px) { .f-bara { gap: 6px; padding: 8px; } .f-bara .dreapta { gap: 4px; } .f-bara .dreapta .btn-mic { padding-inline: 7px; } .f-bara .dreapta .f-pill { padding-inline: 8px; } }
   .f-pill { background: #f1f3f7; border-radius: 99px; padding: 5px 10px; font-weight: 900; font-size: .9rem; white-space: nowrap; }
   .f-pill.timp { background: #e8f2fe; color: #1d5fb5; }
@@ -1188,6 +1201,14 @@
   .f-prov-progres span { width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center; background: #eef1f6; font-weight: 900; color: #9aa3b5; }
   .f-prov-progres span.plin { background: #ffe8d6; }
   .f-btn.mic { padding: 6px 10px; font-size: .85rem; }
+  /* ținte de atingere: cel puțin 44 px (cât o fingertip de copil), pe orice ecran */
+  .f-bara .btn-mic, .f-bara .f-pill.premium, .f-av-btn { min-width: 44px; min-height: 44px; display: inline-flex; align-items: center; justify-content: center; }
+  .f-btn.mic, .f-mat, .f-hm-chip, .f-link { min-height: 44px; }
+  .f-link { display: inline-flex; align-items: center; padding-inline: 8px; }
+  .f-alege input[type=radio], .f-alege input[type=checkbox] { width: 22px; height: 22px; flex: none; margin-top: 1px; }
+  .f-btn.alb, .lume-btn { min-width: 44px; min-height: 44px; }
+  .at-chip, .pov-tab, .f-scr-chip, .btn-mare.mic, .f-tab button, .lume-moduri button, .f-sloturi button { min-height: 44px; }
+
   .f-cufar-card { text-align: center; }
   .f-cufar { font-size: 6rem; background: none; border: 0; cursor: pointer; line-height: 1.1; filter: drop-shadow(0 8px 0 rgba(0,0,0,.12)); }
   .f-cufar.tremura:not(.deschis) { animation: f-cufar-tremura 1.1s ease-in-out infinite; }
@@ -1265,14 +1286,16 @@
   .f-scr-grup { display: flex; gap: 6px; align-items: center; }
   .f-scr-chip { border: 2px solid #e3e7ef; background: #fff; border-radius: 99px; padding: 6px 10px; font: inherit; font-size: .85rem; font-weight: 800; color: var(--text); cursor: pointer; }
   .f-scr-chip.ales { border-color: var(--verde); background: #ecfdf3; color: #137a48; }
-  .f-scr-culoare { width: 30px; height: 30px; border-radius: 50%; border: 3px solid #fff; background: var(--c); box-shadow: 0 0 0 2px #e3e7ef; padding: 0; cursor: pointer; }
+  /* „🔥 2/3”: mic la vedere, dar cu loc de atingere mai mare în jur (fără să mute rândul) */
+  .f-tinta-info { cursor: pointer; display: inline-block; padding: 14px 6px; margin: -14px -6px; }
+  .f-scr-culoare { width: 40px; height: 40px; border-radius: 50%; border: 3px solid #fff; background: var(--c); box-shadow: 0 0 0 2px #e3e7ef; padding: 0; cursor: pointer; }
   .f-scr-culoare.aleasa { box-shadow: 0 0 0 3px #1f2937; transform: scale(1.1); }
   .f-scr-grila { display: grid; grid-template-columns: repeat(auto-fill, minmax(46px, 1fr)); gap: 6px; }
   .f-scr-celula { position: relative; aspect-ratio: 1; border: 2px solid #e3e7ef; background: #fff; border-radius: 12px; font: inherit; font-size: 1.3rem; font-weight: 900; color: var(--text); cursor: pointer; padding: 0; }
   .f-scr-celula.facut { background: #fffbeb; border-color: #fde68a; }
   .f-scr-celula.acum { border-color: var(--verde); box-shadow: 0 0 0 2px var(--verde); }
   .f-scr-celula i { position: absolute; top: -7px; right: -5px; font-style: normal; font-size: .8rem; }
-  @media (max-width: 380px) { .f-scr-butoane .f-btn { padding-inline: 10px; } .f-scr-ic { font-size: 1.9rem; } }
+  @media (max-width: 380px) { .f-scr-butoane .f-btn { padding-inline: 10px; } .f-scr-ic { font-size: 1.9rem; } .f-scr-txt { display: none; } }
   /* ---------- ✍️ Scriem — sfârșit ---------- */
   .f-tipar { display: none; }
   @media print {
@@ -1291,10 +1314,12 @@
   }
 </style>
 <script src="/js/emoji-rezerva.js" defer></script>
+<script src="/js/pliabil.js" defer></script>
 <script src="/js/sezon.js" defer></script>
 </head>
 <body>
 <div id="app"><main class="f-pagina centru"><div class="f-card f-centru">Se încarcă…</div></main></div>
 <script type="module" src="/js/familie.js"></script>
+<script src="/js/demo-bara.js" defer></script>
 </body>
 </html>

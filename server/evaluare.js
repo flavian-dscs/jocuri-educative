@@ -141,7 +141,7 @@ function calificativePerioada(cls, perioadaId) {
   for (const h of teste) rezTeste.set(h.id, new Map(all('SELECT student_id, correct, total FROM homework_results WHERE homework_id = ?', h.id).map((r) => [r.student_id, r])));
   const puseTeste = new Map(all(`SELECT homework_id || ':' || student_id AS k, calificativ FROM calificative WHERE class_id = ? AND homework_id IS NOT NULL`, cls.id).map((r) => [r.k, r.calificativ]));
   const ex = all(
-    `SELECT student_id, subject, COUNT(*) AS n, SUM(correct) AS ok FROM answers WHERE class_id = ? AND student_id IS NOT NULL AND date(created_at) BETWEEN ? AND ? GROUP BY student_id, subject`,
+    `SELECT student_id, subject, COUNT(*) AS n, SUM(correct) AS ok FROM answers WHERE class_id = ? AND student_id IS NOT NULL AND created_at >= ? AND created_at < date(?, '+1 day') GROUP BY student_id, subject`,
     cls.id, per.de, per.pana,
   );
   const exMap = new Map(ex.map((r) => [`${r.student_id}:${r.subject}`, r]));
@@ -211,8 +211,32 @@ function punePePerioada(cls, userId, perioadaId, subject, calificative) {
  * și fiecare copil (din răspunsurile din jocuri, teme, bilete și teste), lecțiile cele mai grele
  * și copiii care au nevoie de ajutor. Unitățile nelucrate apar și ele, ca harta să arate toată programa.
  */
+// CP: lecțiile de română și matematică ale clasei pregătitoare nu sunt în catalogul jocurilor.
+// Unitățile vin din programa CP (aceeași ca la ÎR), iar lecțiile jocurilor de la tablă (cp-…, din banca CP)
+// intră la materia lor, într-o unitate „Jocurile de la tablă”.
+let cp = null;
+function lectiiCP() {
+  if (cp) return cp;
+  const lectii = new Map();
+  const unitati = new Map();
+  const pune = (id, titlu, cheie) => {
+    if (lectii.has(id)) return;
+    lectii.set(id, { id, titlu, cheieUnitate: cheie });
+    (unitati.get(cheie) || unitati.set(cheie, []).get(cheie)).push(id);
+  };
+  for (const l of require('./remediere').programa().values()) if (l.grade === 0) pune(l.id, l.titlu, `0|${l.materie}|${l.unitate}`);
+  try {
+    const txt = require('node:fs').readFileSync(require('node:path').join(__dirname, '../public/games/shared/banca-cp.js'), 'utf8');
+    for (const m of txt.matchAll(/^\s*\["(cp-[a-z0-9-]+)", "([a-z-]+)", "((?:[^"\\]|\\.)*)", \[/gm)) pune(m[1], JSON.parse(`"${m[3]}"`), `0|${m[2]}|Jocurile de la tablă`);
+  } catch {}
+  cp = { lectii, unitati };
+  return cp;
+}
+
 function hartaGreselilor(cls, zile = 90) {
   const C = catalog();
+  const CP = cls.grade === 0 ? lectiiCP() : null;
+  const lectia = (id) => C.lectii.get(id) || CP?.lectii.get(id) || null;
   const LA = require('./lectii-animate');
   const dela = zile > 0 ? `-${zile} days` : '-100 years';
   const elevi = elevii(cls.id);
@@ -227,17 +251,19 @@ function hartaGreselilor(cls, zile = 90) {
   );
   // unitățile: ale clasei (toată programa) + cele din alte clase la care s-a lucrat (recapitulări)
   const chei = [...C.unitati.keys()].filter((k) => k.startsWith(`${cls.grade}|`));
+  // la CP: toată programa de română și matematică (unitatea jocurilor de la tablă doar dacă s-a jucat)
+  if (CP) for (const k of CP.unitati.keys()) if (!k.endsWith('|Jocurile de la tablă') && !chei.includes(k)) chei.push(k);
   for (const l of peLectie.keys()) {
-    const k = C.lectii.get(l)?.cheieUnitate;
+    const k = lectia(l)?.cheieUnitate;
     if (k && !chei.includes(k)) chei.push(k);
   }
   const unitati = new Map();
   for (const cheie of chei) {
     const [g, subject, unitate] = cheie.split('|');
-    const lectii = C.unitati.get(cheie).map((id) => {
+    const lectii = (C.unitati.get(cheie) || CP.unitati.get(cheie)).map((id) => {
       const r = peLectie.get(id);
       const a = LA.dupaCatalog(id);
-      return { id, titlu: C.lectii.get(id)?.titlu || id, n: r?.n || 0, procent: r ? procent(r.ok, r.n) : null, animata: a ? { id: a.id, titlu: a.titlu, icon: a.icon } : null };
+      return { id, titlu: lectia(id)?.titlu || id, n: r?.n || 0, procent: r ? procent(r.ok, r.n) : null, animata: a ? { id: a.id, titlu: a.titlu, icon: a.icon } : null };
     });
     const n = lectii.reduce((x, l) => x + l.n, 0);
     const ok = lectii.reduce((x, l) => x + (peLectie.get(l.id)?.ok || 0), 0);
@@ -245,7 +271,7 @@ function hartaGreselilor(cls, zile = 90) {
   }
   for (const r of peElev) {
     if (!ids.has(r.student_id)) continue;
-    const u = unitati.get(C.lectii.get(r.lesson)?.cheieUnitate);
+    const u = unitati.get(lectia(r.lesson)?.cheieUnitate);
     if (!u) continue;
     const e = (u.elevi[r.student_id] ||= { n: 0, ok: 0 });
     e.n += r.n;

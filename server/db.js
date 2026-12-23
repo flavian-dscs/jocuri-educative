@@ -330,8 +330,15 @@ CREATE TABLE IF NOT EXISTS diplomas (
 );
 CREATE INDEX IF NOT EXISTS idx_diplomas_class ON diplomas(class_id, created_at);
 
-CREATE INDEX IF NOT EXISTS idx_answers_class ON answers(class_id, created_at);
+-- harta greșelilor și raportul clasei: grupează pe lecții și elevi doar din index, fără să citească rândurile.
+-- Începe cu (class_id, created_at), deci ține și locul vechiului idx_answers_class (scos: un index în minus la fiecare răspuns salvat).
+CREATE INDEX IF NOT EXISTS idx_answers_harta ON answers(class_id, created_at, lesson, student_id, correct);
+DROP INDEX IF EXISTS idx_answers_class;
 CREATE INDEX IF NOT EXISTS idx_answers_student ON answers(student_id, cheie);
+-- fișa elevului, rapoartele pe perioadă și drumul de acasă: răspunsurile unui copil pe o perioadă, citite doar din index
+CREATE INDEX IF NOT EXISTS idx_answers_elev_timp ON answers(student_id, created_at, subject, lesson, correct);
+-- rezultatele unei teme (remediere, literație): fără el, fiecare temă citea tot tabelul de răspunsuri
+CREATE INDEX IF NOT EXISTS idx_answers_tema ON answers(homework_id, student_id) WHERE homework_id IS NOT NULL;
 CREATE INDEX IF NOT EXISTS idx_homework_class ON homework(class_id, created_at);
 CREATE INDEX IF NOT EXISTS idx_licenses_org ON licenses(org_id);
 CREATE INDEX IF NOT EXISTS idx_members_user ON org_members(user_id);
@@ -863,7 +870,9 @@ CREATE INDEX IF NOT EXISTS idx_log_org ON activity_log(org_id, created_at);
 function open(file = DB_FILE) {
   if (file !== ':memory:') fs.mkdirSync(path.dirname(file), { recursive: true });
   const db = new DatabaseSync(file);
-  db.exec('PRAGMA journal_mode = WAL; PRAGMA foreign_keys = ON; PRAGMA busy_timeout = 5000;');
+  // synchronous = NORMAL: în modul WAL baza rămâne mereu întreagă; doar ultimele scrieri dinaintea unei căderi de curent
+  // pot lipsi. Fără el, fiecare scriere așteaptă discul (fsync), iar serverul stă pe loc la fiecare răspuns salvat.
+  db.exec('PRAGMA journal_mode = WAL; PRAGMA foreign_keys = ON; PRAGMA busy_timeout = 5000; PRAGMA synchronous = NORMAL;');
   db.exec(SCHEMA);
   // meseriile jucate înainte de niveluri: stelele de atunci devin stelele nivelului 1
   db.exec('INSERT OR IGNORE INTO meserii_nivele (student_id, meserie, nivel, stele) SELECT student_id, meserie, 1, stele FROM meserii WHERE stele > 0 AND student_id IN (SELECT id FROM students)');
@@ -904,7 +913,7 @@ function open(file = DB_FILE) {
   db.exec('CREATE UNIQUE INDEX IF NOT EXISTS idx_students_zi ON students(zi_token)');
   if (!coloane('organizations').includes('zi_clasament')) db.exec('ALTER TABLE organizations ADD COLUMN zi_clasament INTEGER NOT NULL DEFAULT 1');
   for (const [c, def] of [['email_pref', "TEXT NOT NULL DEFAULT 'seara'"], ['rezumat_la', 'TEXT']]) if (!coloane('parents').includes(c)) db.exec(`ALTER TABLE parents ADD COLUMN ${c} ${def}`);
-  for (const [c, def] of [['proba_folosita', 'INTEGER NOT NULL DEFAULT 0'], ['stripe_customer', 'TEXT'], ['stripe_sub', 'TEXT'], ['abonament', 'TEXT'], ['abonament_plan', 'TEXT'], ['abonament_anulat', 'INTEGER NOT NULL DEFAULT 0']])
+  for (const [c, def] of [['proba_folosita', 'INTEGER NOT NULL DEFAULT 0'], ['proba_inscriere', 'INTEGER NOT NULL DEFAULT 0'], ['stripe_customer', 'TEXT'], ['stripe_sub', 'TEXT'], ['abonament', 'TEXT'], ['abonament_plan', 'TEXT'], ['abonament_anulat', 'INTEGER NOT NULL DEFAULT 0']])
     if (!coloane('parents').includes(c)) db.exec(`ALTER TABLE parents ADD COLUMN ${c} ${def}`);
   if (!coloane('students').includes('cod_prieten')) {
     db.exec('ALTER TABLE students ADD COLUMN cod_prieten TEXT');
@@ -1051,6 +1060,9 @@ function open(file = DB_FILE) {
     PRIMARY KEY (student_id, lectie, zi)
   )`);
   if (!coloane('class_lectii_predate').includes('nivel')) db.exec("ALTER TABLE class_lectii_predate ADD COLUMN nivel TEXT NOT NULL DEFAULT 'baza'");
+  // școala demo pentru prezentări (server/demo-scoala.js) și sesiunile deschise în ea de administratorul platformei
+  if (!coloane('organizations').includes('demo')) db.exec('ALTER TABLE organizations ADD COLUMN demo INTEGER NOT NULL DEFAULT 0');
+  if (!coloane('sessions').includes('demo_admin')) db.exec('ALTER TABLE sessions ADD COLUMN demo_admin INTEGER');
   return db;
 }
 
@@ -1058,6 +1070,8 @@ const db = open();
 
 /** Rulează fn într-o tranzacție; anulează totul dacă apare o eroare. */
 function tx(fn) {
+  // deja într-o tranzacție (o funcție care o folosește e chemată din alta): face parte din ea
+  if (db.isTransaction) return fn();
   db.exec('BEGIN');
   try {
     const result = fn();
@@ -1069,9 +1083,22 @@ function tx(fn) {
   }
 }
 
-const one = (sql, ...params) => db.prepare(sql).get(...params) ?? null;
-const all = (sql, ...params) => db.prepare(sql).all(...params);
-const run = (sql, ...params) => db.prepare(sql).run(...params);
+// Interogările pregătite o dată și refolosite (pregătirea costă de câteva ori mai mult decât rularea).
+// Textele care se schimbă de la o cerere la alta (liste IN (?, ?, …) de lungimi diferite) ar umple memoria:
+// păstrăm cel mult 1000, cele vechi ies primele.
+const PREGATITE = new Map();
+function pregatita(sql) {
+  let st = PREGATITE.get(sql);
+  if (!st) {
+    st = db.prepare(sql);
+    PREGATITE.set(sql, st);
+    if (PREGATITE.size > 1000) PREGATITE.delete(PREGATITE.keys().next().value);
+  }
+  return st;
+}
+const one = (sql, ...params) => pregatita(sql).get(...params) ?? null;
+const all = (sql, ...params) => pregatita(sql).all(...params);
+const run = (sql, ...params) => pregatita(sql).run(...params);
 
 function log(userId, orgId, action, details) {
   run(

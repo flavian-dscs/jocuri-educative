@@ -129,6 +129,7 @@ prof.put('/homework/:id/intrebari', (req, res) => {
   const h = getTema(req.params.id);
   const cls = getClassOr404(h.class_id);
   requireClassAccess(req.user, cls);
+  if (h.created_by !== req.user.id) requireClassManage(req.user, cls); // tema altui profesor o schimbă doar învățătorul clasei
   if (h.kind !== 'tema') throw new HttpError(400, 'Doar întrebările temelor se pot schimba aici.');
   const lista = (Array.isArray(req.body?.questions) ? req.body.questions : []).map((q) => answers.exercitiu({ ...q, potrivire: undefined }));
   if (lista.some((x) => !x)) throw new HttpError(400, 'O întrebare nu este completă: are nevoie de enunț, răspunsul corect și cel puțin o variantă greșită.');
@@ -363,6 +364,7 @@ prof.post('/homework/:id/regenereaza', (req, res) => {
   const h = getTema(req.params.id);
   const cls = getClassOr404(h.class_id);
   requireClassAccess(req.user, cls);
+  if (h.created_by !== req.user.id) requireClassManage(req.user, cls);
   if (h.kind !== 'fisa') throw new HttpError(400, 'Doar fișele se pot regenera.');
   if (one('SELECT 1 FROM homework_results WHERE homework_id = ?', h.id)) throw new HttpError(409, 'Ai trecut deja rezultate pe această fișă. Fă o fișă nouă.');
   run('UPDATE homework SET fixed = NULL WHERE id = ?', h.id);
@@ -374,6 +376,7 @@ prof.post('/homework/:id/fisa-rezultate', (req, res) => {
   const h = getTema(req.params.id);
   const cls = getClassOr404(h.class_id);
   requireClassAccess(req.user, cls);
+  if (h.created_by !== req.user.id) requireClassManage(req.user, cls);
   if (h.kind !== 'fisa') throw new HttpError(400, 'Nu este o fișă de lucru.');
   const variante = json(h.fixed, null);
   if (!variante) throw new HttpError(409, 'Exercițiile fișei nu sunt pregătite.');
@@ -416,6 +419,7 @@ prof.post('/homework/:id/hartie', (req, res) => {
   const h = getTema(req.params.id);
   const cls = getClassOr404(h.class_id);
   requireClassAccess(req.user, cls);
+  if (h.created_by !== req.user.id) requireClassManage(req.user, cls);
   if (!cuIntrebariFixe(h.kind)) throw new HttpError(400, 'Doar biletele de ieșire și testele au variantă pe hârtie.');
   const intrebari = json(h.fixed, null);
   if (!intrebari) throw new HttpError(409, 'Întrebările biletului nu sunt încă pregătite. Deschide bilețelele sau proiecția și încearcă din nou.');
@@ -446,6 +450,7 @@ prof.put('/homework/:id', (req, res) => {
   const h = getTema(req.params.id);
   const cls = getClassOr404(h.class_id);
   requireClassAccess(req.user, cls);
+  if (h.created_by !== req.user.id) requireClassManage(req.user, cls); // ca la ștergere
   const b = req.body || {};
   const active = b.active === undefined ? h.active : b.active ? 1 : 0;
   const due = b.due_on === undefined ? h.due_on : b.due_on ? date(b.due_on, 'Termen') : null;
@@ -479,6 +484,8 @@ prof.post('/students/:id/parent-link', (req, res) => {
   if (!s || !s.class_id) throw new HttpError(404, 'Elevul nu există.');
   const cls = getClassOr404(s.class_id);
   requireClassAccess(req.user, cls);
+  // un link nou îl face pe cel vechi să nu mai meargă: doar învățătorul clasei (sau directorul)
+  if (req.body?.nou) requireClassManage(req.user, cls);
   let token = s.parent_token;
   if (!token || req.body?.nou) {
     token = crypto.randomBytes(18).toString('base64url');
@@ -499,7 +506,8 @@ pub.use(['/tema', '/parinte'], (req, _res, next) => {
   const e = incercari.get(k);
   if (!e || now - e.t > 60_000) incercari.set(k, { t: now, n: 1 });
   else if (++e.n > 90) throw new HttpError(429, 'Prea multe cereri. Mai încearcă peste un minut.');
-  if (incercari.size > 5000) incercari.clear();
+  // doar intrările expirate se șterg (un clear() ar reseta și limita celor care încearcă acum coduri)
+  if (incercari.size > 5000) for (const [ip, x] of incercari) if (now - x.t > 60_000) incercari.delete(ip);
   next();
 });
 

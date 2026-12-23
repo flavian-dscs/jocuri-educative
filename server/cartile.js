@@ -89,7 +89,7 @@ function pentruCopil(s) {
 
 /** Copilul a terminat regulile explicate ale unui joc. */
 function reguli(s, { joc } = {}) {
-  if (!C.JOCURI[joc]) throw new HttpError(400, 'Joc necunoscut.');
+  if (!Object.hasOwn(C.JOCURI, String(joc))) throw new HttpError(400, 'Joc necunoscut.');
   run(`INSERT INTO cartile_stare (student_id, joc, reguli) VALUES (?, ?, 1)
        ON CONFLICT (student_id, joc) DO UPDATE SET reguli = 1`, s.id, joc);
   return pentruCopil(s);

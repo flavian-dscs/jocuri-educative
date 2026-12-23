@@ -6,6 +6,7 @@ import { imgMascotaMaterie } from '../mascote.js';
 
 /** Materiile cu întrebări în jocuri, pe clase (aceleași ca Q.disponibile din jocuri; verificat în test/materii.test.js). */
 export const MATERII_CLASA = {
+  0: ['matematica', 'romana', 'stiinte', 'engleza', 'dezvoltare', 'muzica', 'arte', 'sport'],
   1: ['matematica', 'romana', 'stiinte', 'engleza', 'dezvoltare', 'muzica', 'arte', 'rutiera', 'siguranta', 'financiara', 'ecologie', 'online', 'cultura', 'sah', 'traditii', 'sport', 'franceza', 'germana'],
   2: ['matematica', 'romana', 'stiinte', 'engleza', 'dezvoltare', 'muzica', 'arte', 'rutiera', 'siguranta', 'financiara', 'ecologie', 'online', 'cultura', 'sah', 'traditii', 'sport', 'franceza', 'germana'],
   3: ['matematica', 'romana', 'stiinte', 'engleza', 'istorie', 'geografie', 'civica', 'muzica', 'arte', 'rutiera', 'siguranta', 'financiara', 'ecologie', 'online', 'cultura', 'sah', 'traditii', 'sport', 'franceza', 'germana'],
@@ -33,15 +34,17 @@ const citeste = (k) => {
  * profQuestions: întrebările profesorilor din școală (pentru a arăta câte sunt la clasa asta).
  */
 export function alegereLectii(cls, profQuestions) {
-  const grade = cls.grade >= 1 && cls.grade <= 4 ? cls.grade : null;
+  const grade = cls.grade >= 0 && cls.grade <= 4 ? cls.grade : null;
+  // CP–IV: „Lecția predată azi” (la CP, lecțiile animate, cu întrebările din banca-cp) sau „Amestec din materii”
+  const cuLectii = grade != null;
   const salvat = citeste(cheie(cls.id)) || {};
   const stare = {
     nivel: ['recapitulare', 'avansat'].includes(salvat.nivel) ? salvat.nivel : 'normal',
     profesor: ['doar', 'fara'].includes(salvat.profesor) ? salvat.profesor : 'amestecat',
     lectii: new Set(Array.isArray(salvat.lectii) ? salvat.lectii : []),
   };
-  stare.sursa = ['lectie', 'materii'].includes(salvat.sursa) ? salvat.sursa : stare.lectii.size ? 'lectie' : 'materii';
-  const toate = grade ? MATERII_CLASA[grade] : [];
+  stare.sursa = !cuLectii ? 'materii' : ['lectie', 'materii'].includes(salvat.sursa) ? salvat.sursa : stare.lectii.size ? 'lectie' : 'materii';
+  const toate = grade != null ? MATERII_CLASA[grade] : [];
   const programa = toate.filter((m) => !eExtra(m));
   const extra = toate.filter(eExtra);
   const materiiSalvate = (Array.isArray(salvat.materii) ? salvat.materii : []).filter((m) => toate.includes(m));
@@ -233,19 +236,19 @@ export function alegereLectii(cls, profQuestions) {
       'div',
       { class: 'stack' },
       h('div', { class: 'field' }, h('span', {}, '1. Nivelul'), nivelBox),
-      grade
+      cuLectii
         ? h('div', { class: 'field' }, h('span', {}, '2. Din ce punem întrebări?'), sursaBox, panou)
-        : h('p', { class: 'muted' }, 'Lecțiile din programă sunt disponibile pentru clasele I–IV.'),
+        : h('p', { class: 'muted' }, 'Lecțiile din programă sunt disponibile pentru clasele CP–IV.'),
       h(
         'label',
         { class: 'field field-ingust' },
-        h('span', {}, `3. Întrebările profesorilor${grade ? ` (${aleClasei.length} pentru clasa a ${['', 'I', 'II-a', 'III-a', 'IV-a'][grade]})` : ''}`),
+        h('span', {}, `3. Întrebările profesorilor${grade != null ? ` (${aleClasei.length} pentru ${['clasa pregătitoare', 'clasa I', 'clasa a II-a', 'clasa a III-a', 'clasa a IV-a'][grade]})` : ''}`),
         selProf,
       ),
     ),
   );
 
-  if (grade) {
+  if (cuLectii) {
     deseneazaSursa();
     catalogLectii()
       .then((cat) => ((L = cat), stare.sursa === 'lectie' && deseneazaLectii()))
@@ -254,8 +257,8 @@ export function alegereLectii(cls, profQuestions) {
 
   return {
     el,
-    valori: () => ({ nivel: stare.nivel, profesor: stare.profesor, lectii: grade && stare.sursa === 'lectie' ? [...stare.lectii] : [], materii: [...stare.materii] }),
+    valori: () => ({ nivel: stare.nivel, profesor: stare.profesor, lectii: cuLectii && stare.sursa === 'lectie' ? [...stare.lectii] : [], materii: [...stare.materii] }),
     /** Mesaj dacă alegerea nu e completă (de ex. „Lecția predată” fără nicio lecție bifată). */
-    eroare: () => (grade && stare.sursa === 'lectie' && !stare.lectii.size ? 'Bifează lecția predată azi sau alege „🔀 Amestec din materii”.' : ''),
+    eroare: () => (cuLectii && stare.sursa === 'lectie' && !stare.lectii.size ? 'Bifează lecția predată azi sau alege „🔀 Amestec din materii”.' : ''),
   };
 }

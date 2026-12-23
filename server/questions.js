@@ -94,6 +94,8 @@ function questionFields(b) {
   } else if (kind === 'adevarat-fals') {
     q.answer = oneOf(b.answer, 'Răspunsul corect', ['Adevărat', 'Fals']);
   } else if (kind === 'numar') {
+    // câmpul gol ar deveni 0 (Number('') === 0): un răspuns lipsă nu e „0”
+    if (String(b.answer ?? '').trim() === '') throw new HttpError(400, 'Completează câmpul „Răspunsul corect (număr)”.');
     const n = int(String(b.answer ?? '').replace(/\s|\./g, ''), 'Răspunsul corect (număr)', { min: -1000000, max: 1000000 });
     q.answer = String(n);
   } else if (kind === 'potrivire') {
@@ -101,7 +103,7 @@ function questionFields(b) {
     if (!q.prompt) q.prompt = 'Unește fiecare termen cu definiția lui.';
   } else {
     const p = pieces(b.answer);
-    if (p.length < 2 || p.length > 10) throw new HttpError(400, 'Scrie între 2 și 10 bucăți, despărțite prin „/” (de exemplu: Ana / are / mere).');
+    if (p.length < 2 || p.length > 10) throw new HttpError(400, kind === 'silabe' ? 'Scrie între 2 și 10 silabe, despărțite prin „/” (de exemplu: ma / ri / na).' : 'Scrie între 2 și 10 bucăți, despărțite prin „/” (de exemplu: Ana / are / mere).');
     if (p.some((x) => x.length > 30)) throw new HttpError(400, 'O bucată poate avea cel mult 30 de caractere.');
     q.answer = p.join(' / ');
     if (!q.prompt) q.prompt = kind === 'silabe' ? 'Formează cuvântul din silabe.' : 'Ordonează cuvintele ca să obții o propoziție.';

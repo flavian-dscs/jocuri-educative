@@ -10,7 +10,8 @@ const Ev = require('./evaluare');
 const NUME = { ...SUBJECTS, logica: 'Logică' };
 const procent = (ok, n) => (n ? Math.round((100 * ok) / n) : '');
 const ziua = (t) => String(t || '').slice(0, 10);
-const PERIOADA = "date(created_at) BETWEEN ? AND ?";
+// echivalent cu date(created_at) BETWEEN ? AND ?, dar poate folosi indexurile pe created_at
+const PERIOADA = "created_at >= ? AND created_at < date(?, '+1 day')";
 
 /** Datele exportului: coloanele și câte un rând pe elev. */
 function exportElevi(cls, perioadaId = '') {
@@ -87,6 +88,6 @@ function exportElevi(cls, perioadaId = '') {
   return { perioada: per, perioade: P.lista, coloane, randuri };
 }
 
-const csv = (rows) => '\ufeff' + rows.map((r) => r.map((x) => `"${String(x ?? '').replace(/"/g, '""')}"`).join(';')).join('\r\n');
+const { csv } = require('./csv'); // celulele care încep cu = + - @ nu devin formule în Excel
 
 module.exports = { exportElevi, csv };

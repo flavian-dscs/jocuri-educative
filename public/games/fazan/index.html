@@ -48,6 +48,7 @@
 <script src="../shared/lectii-istorie-geografie.js"></script>
 <script src="../shared/lectii-alte-materii.js"></script>
 <script src="../shared/lectii-extracurricular.js"></script>
+<script src="../shared/lectii-cp.js"></script>
 <script src="../shared/plus-matematica.js"></script>
 <script src="../shared/plus-romana.js"></script>
 <script src="../shared/plus-limbi.js"></script>
@@ -204,8 +205,9 @@
         const ex = cuFazan && ctx.rand() < 0.3 ? intrebareFazan(ctx.rand, ctx.shuffle) : ctx.intrebare(cine);
         let gata = false;
         const nod = ctx.raspunsuri(ex, {
-          // acasă: al cui e răspunsul (și la întrebările de fazan adevărat, care nu vin din ctx.intrebare); la școală, ca înainte
-          side: ctx.acasa ? cine : undefined,
+          // al cui e răspunsul (și la întrebările de fazan adevărat, care nu vin din ctx.intrebare): altfel, la școală,
+          // răspunsurile de la fazanul adevărat nu ajungeau în raportul elevului, deși intră în scorul lui
+          side: cine,
           taste: ['1', '2', '3', '4'],
           onRaspuns(corect) {
             gata = true;

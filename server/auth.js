@@ -42,10 +42,11 @@ function validatePassword(pw) {
 }
 
 // ---------- Sesiuni ----------
-function createSession(res, userId) {
+/** `demoAdmin`: sesiune în școala demo, deschisă de acest administrator al platformei (routes/demo.js); ține 12 ore. */
+function createSession(res, userId, { demoAdmin = null } = {}) {
   const token = crypto.randomBytes(32).toString('hex');
-  const expires = new Date(Date.now() + SESSION_DAYS * 864e5);
-  run('INSERT INTO sessions (token, user_id, expires_at) VALUES (?, ?, ?)', token, userId, expires.toISOString());
+  const expires = new Date(Date.now() + (demoAdmin ? 0.5 : SESSION_DAYS) * 864e5);
+  run('INSERT INTO sessions (token, user_id, expires_at, demo_admin) VALUES (?, ?, ?, ?)', token, userId, expires.toISOString(), demoAdmin);
   run("UPDATE users SET last_login_at = datetime('now') WHERE id = ?", userId);
   res.cookie(COOKIE, token, {
     httpOnly: true,
@@ -65,15 +66,20 @@ function destroySession(req, res) {
 /** Middleware: încarcă utilizatorul logat în req.user (sau null). */
 function loadUser(req, _res, next) {
   req.user = null;
+  req.demoAdmin = null;
   const token = req.cookies?.[COOKIE];
   if (token) {
     const user = one(
-      `SELECT u.* FROM sessions s JOIN users u ON u.id = s.user_id
+      `SELECT u.*, s.demo_admin AS sesiune_demo_admin FROM sessions s JOIN users u ON u.id = s.user_id
        WHERE s.token = ? AND s.expires_at > ? AND u.active = 1`,
       token,
       new Date().toISOString(),
     );
-    if (user) req.user = user;
+    if (user) {
+      req.demoAdmin = user.sesiune_demo_admin ?? null;
+      delete user.sesiune_demo_admin;
+      req.user = user;
+    }
   }
   next();
 }
