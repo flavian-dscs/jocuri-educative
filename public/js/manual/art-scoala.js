@@ -96,6 +96,25 @@ export default [
     ],
   },
   {
+    id: 'scoala-clipuri',
+    titlu: 'Cum văd clipul unui articol din manual?',
+    roluri: ['director', 'profesor', 'secretariat', 'contabilitate', 'proiect'],
+    pagini: ['/manual'],
+    cuvinte: 'clip clipul video film filmulet vezi clipul arata pasii demonstratie tutorial manual',
+    pasi: [
+      'Deschideți articolul din **📘 Manualul aplicației** sau din butonul **❔ Cum fac?** de sus.',
+      'La articolele care au clip, apăsați **▶️ Vezi clipul**: se deschide o fereastră cu clipul.',
+      'Apăsați ▶ ca să-l porniți: vedeți pagina, butonul luminat cu galben și cursorul care îl apasă, iar jos, textul pasului.',
+      'Sub clip sunt pașii scriși: apăsați pe un pas ca să săriți direct la el. Fereastra se închide cu **✕** sau cu tasta Esc.',
+    ],
+    note: [
+      'Clipurile sunt făcute pe școala demo (elevi și clase de probă), deci numele de pe ecran diferă de ale dumneavoastră.',
+      'Clipul nu pornește singur și se descarcă doar când apăsați „▶️ Vezi clipul” (nu intră în pregătirea pentru fără internet).',
+      'Deocamdată clipurile au doar textul pașilor; vocea lui Kooli vine mai târziu.',
+      'Deocamdată au clip articolele cele mai folosite: lecțiile animate, jocurile la tablă, „Ce facem azi”, temele, clasa și elevii, părinții, rapoartele, profesorii, clasele și licența școlii.',
+    ],
+  },
+  {
     id: 'scoala-meniu-tabla',
     titlu: 'Cum micșorez meniul din stânga pe tabla interactivă?',
     roluri: ['director', 'profesor'],

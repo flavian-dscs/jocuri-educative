@@ -1,0 +1,861 @@
+{
+ "clipuri": {
+  "clasa-adaug-elev": {
+   "fisier": "clasa-adaug-elev.webm",
+   "hash": "e15ed9d5121ecc96",
+   "durata": 13.3,
+   "marime": 452536,
+   "rol": "profesor",
+   "facut": "2026-12-23",
+   "voce": "",
+   "pasi": [
+    {
+     "t": 0,
+     "text": "Deschideți pagina clasei."
+    },
+    {
+     "t": 2,
+     "text": "În cardul „Elevii clasei”, apăsați **„+ Elev”**."
+    },
+    {
+     "t": 4.5,
+     "text": "Scrieți numele de familie și prenumele."
+    },
+    {
+     "t": 6.9,
+     "text": "La „Avatar”, alegeți **„👧 Fată”** sau **„👦 Băiat”**."
+    },
+    {
+     "t": 10.3,
+     "text": "Apăsați **„Adaugă”**."
+    }
+   ]
+  },
+  "clasa-ce-facem-azi": {
+   "fisier": "clasa-ce-facem-azi.webm",
+   "hash": "1d275724c9d47039",
+   "durata": 18.2,
+   "marime": 463287,
+   "rol": "profesor",
+   "facut": "2026-12-23",
+   "voce": "",
+   "pasi": [
+    {
+     "t": 0,
+     "text": "În meniul „Clasa mea”, apăsați **„📋 Ce facem azi”** (sau butonul cu același nume de pe pagina clasei)."
+    },
+    {
+     "t": 3.5,
+     "text": "La **„➕ Adaugă un pas”**, apăsați pe pașii gata făcuți (salutul, înviorarea, pauza, cântecul și altele)."
+    },
+    {
+     "t": 7,
+     "text": "Pentru un joc, o poveste sau o lecție animată, apăsați **„🎮 Un joc cu clasa…”**, **„📚 O poveste…”** sau **„🎬 O lecție animată…”** și alegeți din listă."
+    },
+    {
+     "t": 11.3,
+     "text": "Pentru un pas al dumneavoastră, scrieți textul în căsuța de jos și apăsați **„Adaugă”**."
+    },
+    {
+     "t": 14.4,
+     "text": "Schimbați textul sau minutele direct în listă; mutați pașii cu ↑ și ↓; ștergeți un pas cu ✕."
+    }
+   ]
+  },
+  "clasa-cronometru": {
+   "fisier": "clasa-cronometru.webm",
+   "hash": "fac0ea8beaa15288",
+   "durata": 10.8,
+   "marime": 312152,
+   "rol": "profesor",
+   "facut": "2026-12-23",
+   "voce": "",
+   "pasi": [
+    {
+     "t": 0,
+     "text": "Deschideți **„🧰 Unelte pentru tablă”** și alegeți fila **„⏱️ Cronometru”**."
+    },
+    {
+     "t": 2.7,
+     "text": "Alegeți durata: de la **„30 sec”** la **„15 min”**, sau scrieți minutele în căsuță și apăsați **„Pune”**."
+    },
+    {
+     "t": 6,
+     "text": "Apăsați **„▶ Pornește”**."
+    },
+    {
+     "t": 8,
+     "text": "Pentru oprire, apăsați **„⏸ Pauză”**; apoi **„▶ Continuă”**."
+    }
+   ]
+  },
+  "clasa-deschid-pagina": {
+   "fisier": "clasa-deschid-pagina.webm",
+   "hash": "994df79867fa8716",
+   "durata": 14.7,
+   "marime": 337334,
+   "rol": "profesor",
+   "facut": "2026-12-23",
+   "voce": "",
+   "pasi": [
+    {
+     "t": 0,
+     "text": "În meniul din stânga, la „Clasa mea”, apăsați **„🏫 Pagina clasei”** (dacă aveți o singură clasă, aici apare chiar numele ei)."
+    },
+    {
+     "t": 4.1,
+     "text": "Dacă aveți mai multe clase, alegeți mai întâi clasa din lista de sub titlul „Clasa mea”."
+    },
+    {
+     "t": 7.3,
+     "text": "Puteți ajunge la clasă și din **„⭐ Clasele mele”**: apăsați pe numele clasei din tabel."
+    },
+    {
+     "t": 10.4,
+     "text": "Pe pagina clasei găsiți **„▶ Joacă cu clasa”**, lista elevilor, **„🏆 Clasament”**, profesorii clasei și jocurile recente."
+    }
+   ]
+  },
+  "clasa-lectii-animate": {
+   "fisier": "clasa-lectii-animate.webm",
+   "hash": "5de329dc8e632fad",
+   "durata": 15.2,
+   "marime": 409091,
+   "rol": "profesor",
+   "facut": "2026-12-23",
+   "voce": "",
+   "pasi": [
+    {
+     "t": 0,
+     "text": "În meniul din stânga, la „Clasa mea”, apăsați **„🎬 Lecții animate”**. Se deschide o filă nouă."
+    },
+    {
+     "t": 3.3,
+     "text": "Alegeți lecția. Implicit vedeți lecțiile clasei dumneavoastră; pentru celelalte apăsați **„Toate lecțiile”**."
+    },
+    {
+     "t": 6.9,
+     "text": "Pe ecranul de start alegeți ritmul lecției, colegul din lecție și vocea mascotei."
+    },
+    {
+     "t": 9.9,
+     "text": "Apăsați **„▶ Începe lecția”**."
+    },
+    {
+     "t": 12.2,
+     "text": "La final urmează **„✏️ Exerciții la tablă”**, apoi jocul lecției."
+    }
+   ]
+  },
+  "clasa-plan-pe-tabla": {
+   "fisier": "clasa-plan-pe-tabla.webm",
+   "hash": "2cf095de4ddecd7f",
+   "durata": 12.9,
+   "marime": 300951,
+   "rol": "profesor",
+   "facut": "2026-12-23",
+   "voce": "",
+   "pasi": [
+    {
+     "t": 0,
+     "text": "Deschideți **„📋 Ce facem azi”** și apăsați **„▶ Arată pe tablă”**."
+    },
+    {
+     "t": 2.4,
+     "text": "Pasul de acum apare mare, sub eticheta ACUM."
+    },
+    {
+     "t": 4.5,
+     "text": "Apăsați **„▶ Deschide”** ca să deschideți direct jocul, povestea sau lecția pasului."
+    },
+    {
+     "t": 7.5,
+     "text": "Apăsați **„⏱ … minute”** ca să porniți numărătoarea inversă pentru pas."
+    },
+    {
+     "t": 10.1,
+     "text": "Când ați terminat pasul, apăsați **„✓ Gata, mai departe”**."
+    }
+   ]
+  },
+  "clasa-pornesc-joc": {
+   "fisier": "clasa-pornesc-joc.webm",
+   "hash": "6c32680c5aade9b5",
+   "durata": 16.4,
+   "marime": 525344,
+   "rol": "profesor",
+   "facut": "2026-12-23",
+   "voce": "",
+   "pasi": [
+    {
+     "t": 0,
+     "text": "Deschideți pagina clasei."
+    },
+    {
+     "t": 2,
+     "text": "În cardul **„▶ Joacă cu clasa”**, apăsați pe jocul dorit."
+    },
+    {
+     "t": 4.3,
+     "text": "În cardul **„📚 Ce exersăm azi?”**, alegeți nivelul și din ce se pun întrebările."
+    },
+    {
+     "t": 7.2,
+     "text": "În cardul „Cine joacă”, verificați echipele sau alegeți cei doi jucători."
+    },
+    {
+     "t": 10,
+     "text": "Apăsați **„▶ Pornește jocul”**."
+    },
+    {
+     "t": 12.6,
+     "text": "Jocul se deschide pe tot ecranul. Când terminați, apăsați **„🏁 Încheie și vezi recompensele”**."
+    }
+   ]
+  },
+  "clasa-povesti": {
+   "fisier": "clasa-povesti.webm",
+   "hash": "cd8e9b4b1c29fea7",
+   "durata": 16.7,
+   "marime": 425908,
+   "rol": "profesor",
+   "facut": "2026-12-23",
+   "voce": "",
+   "pasi": [
+    {
+     "t": 0,
+     "text": "În meniul „Clasa mea”, apăsați **„📚 Cărți de citit”**."
+    },
+    {
+     "t": 2.5,
+     "text": "Alegeți clasa și dificultatea (Ușor, Normal, Greu) sau căutați cartea după titlu."
+    },
+    {
+     "t": 5.5,
+     "text": "Apăsați pe carte."
+    },
+    {
+     "t": 8,
+     "text": "Citiți pagina împreună. **„🔊 Citește”** o citește cu voce tare și evidențiază propoziția citită."
+    },
+    {
+     "t": 11.3,
+     "text": "Treceți la pagina următoare cu **„Mai departe ▶”**."
+    },
+    {
+     "t": 13.4,
+     "text": "La ultima pagină, apăsați **„❓ Ce am înțeles?”** și răspundeți la întrebări."
+    }
+   ]
+  },
+  "clasa-raport": {
+   "fisier": "clasa-raport.webm",
+   "hash": "03426e77d79be5ff",
+   "durata": 16.3,
+   "marime": 341857,
+   "rol": "profesor",
+   "facut": "2026-12-23",
+   "voce": "",
+   "pasi": [
+    {
+     "t": 0,
+     "text": "În meniul „Clasa mea”, apăsați **„📊 Ce le e greu”** (sau butonul **„📊 Raport: ce le e greu”** de pe pagina clasei)."
+    },
+    {
+     "t": 3.7,
+     "text": "La „Perioada”, alegeți **„Ultima săptămână”**, **„Ultima lună”**, **„Ultimele 3 luni”** sau **„Tot anul”**."
+    },
+    {
+     "t": 7,
+     "text": "În **„🎯 Ce le e greu elevilor”** vedeți lecțiile cu cele mai multe greșeli."
+    },
+    {
+     "t": 9.8,
+     "text": "Mai jos vedeți rezultatele pe materii, **„⭐ Ce știu bine”** și **„❓ Întrebările greșite cel mai des”**."
+    },
+    {
+     "t": 13.2,
+     "text": "În **„👧👦 Pe elevi”**, apăsați pe un elev ca să-i deschideți profilul."
+    }
+   ]
+  },
+  "clasa-roata": {
+   "fisier": "clasa-roata.webm",
+   "hash": "c74ce97023975587",
+   "durata": 13,
+   "marime": 853401,
+   "rol": "profesor",
+   "facut": "2026-12-23",
+   "voce": "",
+   "pasi": [
+    {
+     "t": 0,
+     "text": "În meniul „Clasa mea”, apăsați **„🧰 Unelte pentru tablă”**."
+    },
+    {
+     "t": 2.6,
+     "text": "Alegeți fila **„🎡 Roata cu nume”**."
+    },
+    {
+     "t": 4.6,
+     "text": "Apăsați **„🎡 Învârte roata”** sau atingeți roata."
+    },
+    {
+     "t": 7,
+     "text": "Numele elevului ales apare mare, lângă roată, sub cuvântul Răspunde."
+    },
+    {
+     "t": 9.7,
+     "text": "Ca să-i aduceți pe toți înapoi pe roată, apăsați **„🔄 Pune-i pe toți înapoi”**."
+    }
+   ]
+  },
+  "clasa-stele": {
+   "fisier": "clasa-stele.webm",
+   "hash": "1e04371604137b49",
+   "durata": 14.4,
+   "marime": 410384,
+   "rol": "profesor",
+   "facut": "2026-12-23",
+   "voce": "",
+   "pasi": [
+    {
+     "t": 0,
+     "text": "În meniul „Clasa mea”, apăsați **„⭐ Steluțele clasei”**."
+    },
+    {
+     "t": 2.6,
+     "text": "Alegeți motivul de sus (de exemplu „A ajutat un coleg”, „A avut curaj”, „S-a străduit”)."
+    },
+    {
+     "t": 5.8,
+     "text": "Apăsați pe copil: primește o steluță."
+    },
+    {
+     "t": 7.8,
+     "text": "Pentru mai mulți copii odată, apăsați **„☑ Alege mai mulți copii”**, atingeți copiii, apoi **„⭐ Dă steluța (…)”**."
+    },
+    {
+     "t": 11.4,
+     "text": "Pentru toată clasa, apăsați **„🌟 Steluță pentru toată clasa”**."
+    }
+   ]
+  },
+  "elevi-bilet-porneste": {
+   "fisier": "elevi-bilet-porneste.webm",
+   "hash": "afddfc82fa555d13",
+   "durata": 18.5,
+   "marime": 656177,
+   "rol": "profesor",
+   "facut": "2026-12-23",
+   "voce": "",
+   "pasi": [
+    {
+     "t": 0,
+     "text": "În meniul **Clasa mea**, apăsați **🎟️ Bilet de ieșire**."
+    },
+    {
+     "t": 2.7,
+     "text": "Apăsați **+ Bilet de ieșire**."
+    },
+    {
+     "t": 4.7,
+     "text": "La „Din ce lecție?”, bifați lecția de azi."
+    },
+    {
+     "t": 7.2,
+     "text": "Alegeți 3 sau 5 întrebări și după cât timp se închide singur biletul."
+    },
+    {
+     "t": 9.9,
+     "text": "Lăsați bifat sau debifați „La final, elevul vede ce a greșit” și întrebarea „Cum ți s-a părut lecția?”."
+    },
+    {
+     "t": 13.5,
+     "text": "Apăsați **🎟️ Pornește biletul**."
+    },
+    {
+     "t": 15.5,
+     "text": "Elevii intră pe tabletă cu codul afișat sau scanează codul QR."
+    }
+   ]
+  },
+  "elevi-fisa-noua": {
+   "fisier": "elevi-fisa-noua.webm",
+   "hash": "2a2c36eeafeb4f5b",
+   "durata": 23,
+   "marime": 734598,
+   "rol": "profesor",
+   "facut": "2026-12-23",
+   "voce": "",
+   "pasi": [
+    {
+     "t": 0,
+     "text": "În meniul **Clasa mea**, apăsați **📄 Fișe de lucru**."
+    },
+    {
+     "t": 2.6,
+     "text": "Apăsați **+ Fișă de lucru**."
+    },
+    {
+     "t": 4.7,
+     "text": "La „Din ce lecție?”, alegeți materia și bifați lecțiile."
+    },
+    {
+     "t": 7.2,
+     "text": "Alegeți câte exerciții are fișa și felul lor: cu variante (încercuiește), cu răspuns scris sau amestecate."
+    },
+    {
+     "t": 10.9,
+     "text": "Alegeți dacă toți primesc aceeași fișă sau două variante, A și B, și nivelul."
+    },
+    {
+     "t": 13.8,
+     "text": "Bifați ce vă trebuie: numele elevilor tipărite, foaia de răspunsuri, secțiunea „Spune cu cuvintele tale”, trecerea rezultatelor în platformă, completarea online."
+    },
+    {
+     "t": 18,
+     "text": "Apăsați **📄 Fă fișa**."
+    },
+    {
+     "t": 20,
+     "text": "Verificați fișa în previzualizare și apăsați **🖨️ Tipărește**."
+    }
+   ]
+  },
+  "elevi-link-parinti": {
+   "fisier": "elevi-link-parinti.webm",
+   "hash": "2fdea088f1824674",
+   "durata": 9.5,
+   "marime": 388396,
+   "rol": "profesor",
+   "facut": "2026-12-23",
+   "voce": "",
+   "pasi": [
+    {
+     "t": 0,
+     "text": "Deschideți pagina elevului (din pagina clasei, apăsați pe copil)."
+    },
+    {
+     "t": 2.6,
+     "text": "Apăsați **👪 Link pentru părinți**."
+    },
+    {
+     "t": 4.6,
+     "text": "Apăsați **📋 Copiază** și trimiteți linkul părinților."
+    },
+    {
+     "t": 6.8,
+     "text": "Ca să vedeți ce văd ei, apăsați **Deschide pagina**."
+    }
+   ]
+  },
+  "elevi-pagina-elevului": {
+   "fisier": "elevi-pagina-elevului.webm",
+   "hash": "5e4a769736305e49",
+   "durata": 15.1,
+   "marime": 312701,
+   "rol": "profesor",
+   "facut": "2026-12-23",
+   "voce": "",
+   "pasi": [
+    {
+     "t": 0,
+     "text": "Deschideți pagina clasei și apăsați pe copil."
+    },
+    {
+     "t": 2.5,
+     "text": "Sus vedeți nivelul, XP-ul, bănuții, locul în clasă, duelurile câștigate și răspunsurile corecte."
+    },
+    {
+     "t": 5.9,
+     "text": "La „🎯 Îi e greu la” vedeți lecțiile sub 60% răspunsuri corecte; apăsați **▶ Exersează** ca să o reluați prin joc."
+    },
+    {
+     "t": 9.7,
+     "text": "La „⭐ Știe bine” vedeți lecțiile la care merge bine."
+    },
+    {
+     "t": 11.9,
+     "text": "Mai jos sunt steluțele primite, „Drumul eroului” și „Istoric jocuri”."
+    }
+   ]
+  },
+  "elevi-provocarea-zilei": {
+   "fisier": "elevi-provocarea-zilei.webm",
+   "hash": "cbaf6baae7f9cda6",
+   "durata": 17.7,
+   "marime": 383217,
+   "rol": "profesor",
+   "facut": "2026-12-23",
+   "voce": "",
+   "pasi": [
+    {
+     "t": 0,
+     "text": "În meniul **Clasa mea**, apăsați **🔥 Provocarea zilei**."
+    },
+    {
+     "t": 2.6,
+     "text": "La „Cum intră copiii”, alegeți **🔗 Link comun al clasei** sau **👤 Link personal pentru fiecare copil**."
+    },
+    {
+     "t": 6.1,
+     "text": "Cu linkul comun: apăsați **📋 Copiază mesajul pentru părinți** și trimiteți-l o singură dată. Copilul deschide linkul și își alege numele."
+    },
+    {
+     "t": 10.3,
+     "text": "Cu linkul personal: apăsați **📋 Linkurile copiilor** și trimiteți fiecărui părinte linkul copilului lui, sau apăsați **🖨️ Bilețele cu QR pentru fiecare copil**."
+    },
+    {
+     "t": 14.5,
+     "text": "În tabel urmăriți cine a făcut provocarea azi și în zilele săptămânii."
+    }
+   ]
+  },
+  "elevi-raport-parinti": {
+   "fisier": "elevi-raport-parinti.webm",
+   "hash": "4af0416831feeff7",
+   "durata": 19.7,
+   "marime": 508692,
+   "rol": "profesor",
+   "facut": "2026-12-23",
+   "voce": "",
+   "pasi": [
+    {
+     "t": 0,
+     "text": "În meniul **Clasa mea**, apăsați **📬 Raport pentru părinți**."
+    },
+    {
+     "t": 2.8,
+     "text": "Alegeți săptămâna cu săgețile ◀ și ▶."
+    },
+    {
+     "t": 4.8,
+     "text": "Dacă vreți, scrieți la „✏️ Mesajul tău pentru toată clasa” și apăsați **💾 Salvează**."
+    },
+    {
+     "t": 9.6,
+     "text": "La un elev, apăsați **✏️ Mesaj** ca să scrieți ceva doar pentru părinții lui."
+    },
+    {
+     "t": 12.4,
+     "text": "Apăsați **💾 Salvează și copiază**, apoi lipiți mesajul în WhatsApp sau SMS. Puteți apăsa și **💬 Deschide WhatsApp**."
+    },
+    {
+     "t": 16.2,
+     "text": "Pentru mesajul unui elev fără să-l deschideți, apăsați **📋 WhatsApp** pe rândul lui."
+    }
+   ]
+  },
+  "elevi-tema-noua": {
+   "fisier": "elevi-tema-noua.webm",
+   "hash": "eb51b217e56e3be8",
+   "durata": 23.7,
+   "marime": 699847,
+   "rol": "profesor",
+   "facut": "2026-12-23",
+   "voce": "",
+   "pasi": [
+    {
+     "t": 0,
+     "text": "În meniul **Clasa mea**, apăsați **📝 Teme pentru acasă**."
+    },
+    {
+     "t": 2.8,
+     "text": "Apăsați **+ Temă nouă**."
+    },
+    {
+     "t": 4.8,
+     "text": "La „Ce exersează elevii?”, alegeți materia și bifați lecțiile. Puteți bifa și „Toată materia”, fără lecție anume."
+    },
+    {
+     "t": 8.7,
+     "text": "Verificați titlul temei (se completează singur după lecțiile alese)."
+    },
+    {
+     "t": 11.3,
+     "text": "Alegeți câte întrebări are tema, nivelul (Normal sau Recapitulare, mai ușor) și termenul."
+    },
+    {
+     "t": 14.6,
+     "text": "Apăsați **Creează tema**."
+    },
+    {
+     "t": 16.6,
+     "text": "Uitați-vă peste întrebări, schimbați-le dacă vreți, apoi apăsați **💾 Salvează**."
+    },
+    {
+     "t": 19.5,
+     "text": "În fereastra cu codul temei, apăsați **📋 Copiază linkul** și trimiteți-l părinților, sau scrieți codul pe tablă."
+    }
+   ]
+  },
+  "elevi-tema-rezultate": {
+   "fisier": "elevi-tema-rezultate.webm",
+   "hash": "8b8e1aa426b42b1e",
+   "durata": 19.8,
+   "marime": 423409,
+   "rol": "profesor",
+   "facut": "2026-12-23",
+   "voce": "",
+   "pasi": [
+    {
+     "t": 0,
+     "text": "Deschideți **📝 Teme pentru acasă**. În tabel vedeți, la fiecare temă, câți elevi au făcut-o și media."
+    },
+    {
+     "t": 3.5,
+     "text": "Apăsați pe rândul temei."
+    },
+    {
+     "t": 5.5,
+     "text": "În fereastră vedeți fiecare elev cu rezultatul cel mai bun, numărul de încercări și data trimiterii."
+    },
+    {
+     "t": 9,
+     "text": "Apăsați pe un elev ca să vedeți fiecare încercare: întrebările, ce a ales și răspunsul corect."
+    },
+    {
+     "t": 12.3,
+     "text": "Mai jos, la „Greșite cel mai des”, vedeți întrebările la care a greșit cea mai mare parte a clasei."
+    },
+    {
+     "t": 15.8,
+     "text": "Din aceeași fereastră puteți apăsa **🔒 Închide tema** (sau **🔓 Redeschide**), **🔗 Linkul temei** ori **Șterge**."
+    }
+   ]
+  },
+  "elevi-test-unitate": {
+   "fisier": "elevi-test-unitate.webm",
+   "hash": "63d972ba83768cf4",
+   "durata": 20.5,
+   "marime": 531150,
+   "rol": "profesor",
+   "facut": "2026-12-23",
+   "voce": "",
+   "pasi": [
+    {
+     "t": 0,
+     "text": "În meniul **Clasa mea**, apăsați **📋 Teste de unitate**."
+    },
+    {
+     "t": 2.7,
+     "text": "Găsiți materia și unitatea. Apăsați **📋 Test** (sau **+ Alt test**, dacă ați mai dat unul)."
+    },
+    {
+     "t": 5.8,
+     "text": "Verificați titlul, alegeți câte întrebări are testul și bifați lecțiile din care vin întrebările."
+    },
+    {
+     "t": 9.2,
+     "text": "Alegeți dacă la final copilul vede ce a greșit (de obicei, la test nu)."
+    },
+    {
+     "t": 11.9,
+     "text": "Apăsați **📋 Pornește testul**."
+    },
+    {
+     "t": 14.1,
+     "text": "Copiii intră pe tabletă cu codul afișat sau scanează codul QR. Pe hârtie, apăsați **🖨️ Tipărește foile de test**."
+    },
+    {
+     "t": 17.8,
+     "text": "Când au terminat toți, apăsați **🔒 Închide testul**."
+    }
+   ]
+  },
+  "scoala-adaug-profesor": {
+   "fisier": "scoala-adaug-profesor.webm",
+   "hash": "d6d8784f5140814e",
+   "durata": 16.8,
+   "marime": 410278,
+   "rol": "director",
+   "facut": "2026-12-23",
+   "voce": "",
+   "pasi": [
+    {
+     "t": 0,
+     "text": "Meniu → **🎓 Profesori și personal**."
+    },
+    {
+     "t": 2.3,
+     "text": "Apăsați **„+ Adaugă profesor”**."
+    },
+    {
+     "t": 4.3,
+     "text": "Scrieți **Nume și prenume** și **Email**."
+    },
+    {
+     "t": 7.6,
+     "text": "La **Rol în platformă**, alegeți „Profesor” sau „Director / director adjunct”."
+    },
+    {
+     "t": 10.5,
+     "text": "Apăsați **„Adaugă”**."
+    },
+    {
+     "t": 12.5,
+     "text": "În fereastra **„Cont creat”**, apăsați **„📋 Copiază”** dacă vreți să-i trimiteți datele colegului, apoi **„Am notat”**."
+    }
+   ]
+  },
+  "scoala-clasa-noua": {
+   "fisier": "scoala-clasa-noua.webm",
+   "hash": "1b524cc1f1671fa9",
+   "durata": 15.7,
+   "marime": 353629,
+   "rol": "director",
+   "facut": "2026-12-23",
+   "voce": "",
+   "pasi": [
+    {
+     "t": 0,
+     "text": "Meniu → **🏷️ Toate clasele**."
+    },
+    {
+     "t": 2,
+     "text": "Apăsați **„+ Clasă nouă”**."
+    },
+    {
+     "t": 4,
+     "text": "Alegeți **Clasa** (de la pregătitoare la a XII-a) și, dacă e cazul, **Litera**."
+    },
+    {
+     "t": 6.8,
+     "text": "Verificați **An școlar**."
+    },
+    {
+     "t": 8.8,
+     "text": "Alegeți învățătorul (clasele 0–IV) sau dirigintele (clasele V–XII). Puteți lăsa clasa și nealocată, cu prima variantă din listă."
+    },
+    {
+     "t": 13,
+     "text": "Apăsați **„Salvează”**."
+    }
+   ]
+  },
+  "scoala-cod-licenta": {
+   "fisier": "scoala-cod-licenta.webm",
+   "hash": "d4c580aa249bb1b2",
+   "durata": 9.1,
+   "marime": 213721,
+   "rol": "director",
+   "facut": "2026-12-23",
+   "voce": "",
+   "pasi": [
+    {
+     "t": 0,
+     "text": "Meniu → **🏠 Panoul școlii**."
+    },
+    {
+     "t": 2,
+     "text": "Coborâți la cardul **🔑 Licența școlii**."
+    },
+    {
+     "t": 4.3,
+     "text": "La **🎟️ Ai un cod de licență?**, scrieți codul primit."
+    },
+    {
+     "t": 6.5,
+     "text": "Apăsați **„Activează”**."
+    }
+   ]
+  },
+  "scoala-elevi": {
+   "fisier": "scoala-elevi.webm",
+   "hash": "d779c2d94a7190df",
+   "durata": 7.6,
+   "marime": 248182,
+   "rol": "director",
+   "facut": "2026-12-23",
+   "voce": "",
+   "pasi": [
+    {
+     "t": 0,
+     "text": "Meniu → **🎒 Elevi**."
+    },
+    {
+     "t": 2.4,
+     "text": "Scrieți în căsuța de căutare numele elevului sau contul lui."
+    },
+    {
+     "t": 4.9,
+     "text": "Apăsați rândul elevului ca să-i deschideți pagina."
+    }
+   ]
+  },
+  "scoala-invita-coleg": {
+   "fisier": "scoala-invita-coleg.webm",
+   "hash": "d7b9730123597023",
+   "durata": 11.1,
+   "marime": 465330,
+   "rol": "profesor",
+   "facut": "2026-12-23",
+   "voce": "",
+   "pasi": [
+    {
+     "t": 0,
+     "text": "Meniu → **🤝 Invită un coleg**."
+    },
+    {
+     "t": 2.8,
+     "text": "Scrieți **Emailul colegului** și, dacă vreți, **Numele**."
+    },
+    {
+     "t": 5.2,
+     "text": "Apăsați **„🤝 Trimite invitația”**."
+    },
+    {
+     "t": 7.2,
+     "text": "Dacă apare un link, apăsați **„📋 Copiază”** și trimiteți-l colegului pe WhatsApp, SMS sau email."
+    }
+   ]
+  },
+  "scoala-locuri-licenta": {
+   "fisier": "scoala-locuri-licenta.webm",
+   "hash": "b88f90eddbd825bb",
+   "durata": 5.8,
+   "marime": 111270,
+   "rol": "director",
+   "facut": "2026-12-23",
+   "voce": "",
+   "pasi": [
+    {
+     "t": 0,
+     "text": "Meniu → **🎓 Profesori și personal**."
+    },
+    {
+     "t": 2.3,
+     "text": "Sub titlu, citiți câte locuri de profesor sunt ocupate din câte permite licența."
+    }
+   ]
+  },
+  "scoala-setari": {
+   "fisier": "scoala-setari.webm",
+   "hash": "742b6c0e48f18166",
+   "durata": 11.5,
+   "marime": 286295,
+   "rol": "director",
+   "facut": "2026-12-23",
+   "voce": "",
+   "pasi": [
+    {
+     "t": 0,
+     "text": "Meniu → **🏠 Panoul școlii**."
+    },
+    {
+     "t": 2.1,
+     "text": "Coborâți la cardul **⚙️ Setările școlii**."
+    },
+    {
+     "t": 4.6,
+     "text": "Bifați sau debifați **🎯 La provocarea zilei, elevii văd obiectivul comun al clasei**."
+    },
+    {
+     "t": 7.6,
+     "text": "La **📅 Vacanța intersemestrială**, alegeți din listă săptămâna stabilită de inspectoratul județean."
+    }
+   ]
+  }
+ }
+}

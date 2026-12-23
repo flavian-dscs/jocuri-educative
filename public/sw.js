@@ -20,6 +20,8 @@ self.addEventListener('fetch', (e) => {
   const req = e.request;
   const url = new URL(req.url);
   if (req.method !== 'GET' || url.origin !== location.origin || url.pathname.startsWith('/api/')) return;
+  // clipurile manualului (video, cereri pe bucăți) merg direct la server, fără cache
+  if (url.pathname.startsWith('/manual/clipuri/')) return;
   // paginile portalului au toate același index.html; tema și părinții au paginile lor
   const pagina = req.mode === 'navigate';
   // vocile (mp3): tot întâi rețeaua (Safari vrea răspunsuri pe bucăți la sunete), dar copia rămâne peste versiuni

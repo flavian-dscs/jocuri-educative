@@ -49,7 +49,12 @@ Planul complet e în `docs/manual-aplicatie.md`, iar regula permanentă e în `C
   jocurile la tablă (cum pornește un joc cu clasa), „Ce facem azi”, temele pentru acasă, poveștile și cărțile,
   steluțele/mascota clasei, rapoartele. Se face imediat după „Arată-mi”, înainte de P5, cu același mecanism
   (luminează și se apasă).
-- [ ] Clipurile (Playwright pe școala demo + vocea lui Kooli), refăcute automat la schimbări.
+- [~] Clipurile (Playwright pe școala demo + vocea lui Kooli), refăcute automat la schimbări.
+  - [x] Clipuri cu subtitrare pentru 27 de articole importante (profesor și director), „▶️ Vezi clipul” în manual și în
+    „❔ Cum fac?”, `scripts/clipuri-manual.mjs` (`verifica` / `schimbate` după amprenta pașilor), v128.
+  - [ ] Vocea lui Kooli pe pași (după credite): `voci-texte.mjs colecteaza clipuri`, apoi „voce”: „M” în `index.json`.
+  - [ ] Clipuri și pentru celelalte articole cu pași (și pentru aplicația familiei), dacă mărimea repo-ului o permite.
+  - [ ] Refacerea cu adevărat automată (de exemplu, `verifica` înainte de publicare).
 - [x] Testul `test/manual.test.js` (fiecare pagină din meniu are articol; articolele trimit doar spre pagini existente).
 - [ ] „Ce e nou” la fiecare publicare: `docs/manual-aplicatie.md` + `NOUTATI` din `public/js/manual/index.js`.
 - Găsite la scrierea articolelor (de decis / de reparat):

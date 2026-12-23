@@ -792,6 +792,13 @@ details.table-view summary { cursor: pointer; color: var(--muted); font-size: .8
 .arata-unde:empty { display: none; }
 .manual-butoane { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 6px; }
 .manual-butoane:empty { display: none; }
+/* ▶️ clipurile manualului */
+.clip-fereastra .modal.wide { width: min(980px, 100%); }
+.clip-video { width: 100%; aspect-ratio: 16 / 9; background: #12162a; border-radius: 10px; display: block; }
+.clip-pasi { margin: 0; padding-left: 1.4em; display: grid; gap: 4px; }
+.clip-pas { cursor: pointer; padding: 3px 6px; border-radius: 6px; }
+.clip-pas:hover, .clip-pas:focus-visible { background: var(--surface-2, rgba(0, 0, 0, .05)); }
+.clip-pas.activ { background: #fff3c4; color: #1d1d1f; }
 @media (prefers-reduced-motion: reduce) { .arata-lumina { animation: none; } }
 /* ghidul de pornire: pașii de la mijloc sunt mai lați; lecția animată se vede peste pagină */
 .ghid-bula.tur-centru { width: min(480px, calc(100vw - 24px)); }

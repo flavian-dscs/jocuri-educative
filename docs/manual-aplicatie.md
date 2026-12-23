@@ -137,10 +137,29 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
    - ✅ **Ghidul de pornire** folosește același mecanism (`pornesteTur` din `arata-mi.js`; pașii în `public/js/ghid.js`):
      la profesor trece prin jocuri, lecțiile animate (deschise peste pagină), Ce facem azi, cărți, steluțe, unelte,
      teme și raport; la director fără clasă, prin profesori, clase, Raportul ÎR și Biroul școlii.
-5. ⏳ **Clipurile**:
-   - scenarii Playwright pe școala demo, care înregistrează ecranul și mișcarea cursorului;
-   - vocea lui Kooli (ElevenLabs, după creditele disponibile).
-   Se refac automat când se schimbă pagina.
+5. ✅ **Clipurile, cu subtitrare** (v128) · ⏳ **vocea lui Kooli** (după credite):
+   - ✅ `scripts/clipuri-manual.mjs` pornește un server de test cu școala demo (bază temporară), intră cu rolul articolului
+     (învățătoarea clasei a II-a A sau directorul) și înregistrează cu Playwright pașii articolului: lumina „👉 Arată-mi”
+     pe buton, un cursor care se mută la el și îl apasă (sau scrie în câmp, alege din listă) și textul pasului jos pe
+     ecran (sus, când butonul e jos). 1280×720, webm VP9 la 12 cadre/s, fără sunet, fără pauze la început.
+   - ✅ Comenzi: `node scripts/clipuri-manual.mjs <id>...`, `toate`, `verifica` (ce clipuri sunt vechi: amprenta pașilor din
+     `public/manual/clipuri/index.json` nu mai e cea a articolului), `schimbate` (le reface doar pe cele vechi sau lipsă).
+     Lista articolelor cu clip și ce se apasă la fiecare pas: `CLIPURI` din script. Durează ~1 minut pe clip (câte 2 deodată).
+   - ✅ 27 de clipuri (11 MB, 0,1–0,8 MB fiecare): profesor (pagina clasei, lecția animată, jocul la tablă, „Ce facem azi” și planul pe
+     tablă, elev nou, raportul, steluțele, roata, cronometrul, cărțile de citit, temele și rezultatele lor, biletul de ieșire, fișa de
+     lucru, raportul pentru părinți, linkul pentru părinți, pagina elevului, testul de unitate, provocarea zilei, invitarea
+     unui coleg) și director (profesor nou, clasă nouă, locurile din licență, codul de licență, elevii, setările școlii).
+   - ✅ „▶️ Vezi clipul” în manual și în „❔ Cum fac?” (doar la articolele cu clip): player cu controale, nu pornește singur,
+     pașii scriși dedesubt (un clic sare la pas), se închide cu ✕ sau Esc (fereastra „Cum fac?” rămâne). Codul:
+     `public/js/views/clip-manual.js`, `public/js/manual/clipuri.mjs`. Testul: `test/clipuri-manual.test.js` (fișierele
+     există, articolele există, mărimea; un clip vechi nu pică testul, îl arată `verifica`).
+   - ✅ Clipurile nu intră în cache-ul de la instalare și nici în „Pregătește pentru fără internet”: se descarcă doar la
+     apăsare. `/manual` rămâne pagina aplicației (dosarul `public/manual/` ține doar clipurile).
+   - ⏳ Vocea lui Kooli: locul e pregătit. `node scripts/voci-texte.mjs colecteaza clipuri <iesire.json>` dă textele pașilor;
+     după ce mp3-urile sunt puse în `public/audio/kooli/texte/M/`, câmpul „voce” al clipului din `index.json` devine „M”, iar
+     playerul citește fiecare pas când clipul ajunge la el.
+   - ⏳ Refacerea „automată”: deocamdată `verifica` / `schimbate` se rulează de mână după o schimbare (nu în teste, nu la
+     publicare).
 
 ## Ce e nou
 
@@ -156,6 +175,9 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
 - **„❔ Cum fac?”** sus, pe fiecare pagină: articolele paginii pe care sunteți.
 - **Kooli** răspunde din manual și pune linkurile spre articole.
 - **👉 Arată-mi**: la fiecare articol, aplicația deschide pagina potrivită și luminează, pas cu pas, butonul de apăsat.
+- **▶️ Vezi clipul**: articolele cele mai folosite au un clip scurt, făcut automat pe școala demo: butonul luminat, cursorul
+  care îl apasă și textul pasului jos. Din manual și din „❔ Cum fac?”; nu pornește singur și se descarcă doar la apăsare.
+  Vocea lui Kooli vine după credite.
 - **🧭 Ghidul de pornire, refăcut**: pentru profesor, un tur prin ce contează la clasă: deschide un joc (Quiz Arena), arată o
   lecție animată chiar peste pagină, apoi planul zilei, cărțile, steluțele și mascota, uneltele, temele și raportul.
 - **🐣 Mascota clasei**: „✏️ Schimbă mascota” (alt animăluț sau alt nume, cu același progres).

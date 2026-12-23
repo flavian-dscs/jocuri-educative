@@ -2,7 +2,7 @@
 // Fiecare propoziție devine un mp3 în public/audio/kooli/texte/M/<xx>/<cheie>.mp3 (cheia: public/js/voce-inregistrata.mjs),
 // publicat cu site-ul, așa că nu mai e nevoie de vocea dispozitivului și nici de ElevenLabs când copilul folosește aplicația.
 //
-//   node scripts/voci-texte.mjs colecteaza <muzeu|stiai|intrebari|banci|rezerva|aplicatie|sah|povesti|scriem|benzi> <iesire.json> [--clase 0,1] [--niveluri usor,normal] [--n 40] [--volume 1,2]
+//   node scripts/voci-texte.mjs colecteaza <muzeu|stiai|intrebari|banci|rezerva|aplicatie|sah|povesti|scriem|benzi|clipuri> <iesire.json> [--clase 0,1] [--niveluri usor,normal] [--n 40] [--volume 1,2]
 //       → propozițiile de rostit ({ limba, text, sursa }), exact cum le caută aplicația
 //   node scripts/voci-texte.mjs aplica <colectie.json> ... --din <dosar-cache> --lista <lipsa.json>
 //       → pune în public/ fișierele gata generate (din <dosar-cache>/<cheie>.mp3, făcute prin MCP-ul ElevenLabs)
@@ -17,6 +17,7 @@ import path from 'node:path';
 import vm from 'node:vm';
 import { fileURLToPath } from 'node:url';
 import { propozitii, cheie as cheieText, VOCE, limbaScurta } from '../public/js/voce-inregistrata.mjs';
+import { textVorbit } from '../public/js/manual/clipuri.mjs';
 
 const RADACINA = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const require = createRequire(import.meta.url);
@@ -265,6 +266,12 @@ function catalog() {
   return require('../server/catalog.js').catalog();
 }
 
+/** ▶️ Pașii clipurilor din manual (public/manual/clipuri/index.json), cum îi citește playerul (fără îngroșare și emoji). */
+async function colecteazaClipuri(C) {
+  const idx = JSON.parse(await readFile(path.join(RADACINA, 'public/manual/clipuri/index.json'), 'utf8'));
+  for (const c of Object.values(idx.clipuri || {})) for (const p of c.pasi || []) C.spune(textVorbit(p.text), 'clipuri');
+}
+
 function colecteazaStiai(C) {
   for (const x of Object.values(catalog().stiai)) for (const [, text] of x.fapte || []) C.spune(`Știai că? ${text}`, 'stiai');
 }
@@ -410,6 +417,7 @@ if (comanda === 'colecteaza') {
   else if (sectiune === 'sah') await colecteazaSah(C);
   else if (sectiune === 'povesti') colecteazaPovesti(C);
   else if (sectiune === 'scriem') colecteazaScriem(C);
+  else if (sectiune === 'clipuri') await colecteazaClipuri(C);
   else if (sectiune === 'benzi') await colecteazaBenzi(C, { volume: a.volume ? String(a.volume).split(',').map(Number) : null });
   else if (sectiune === 'banci') colecteazaBanci(C, { clase: a.clase ? String(a.clase).split(',').map(Number) : null, niveluri: a.niveluri ? String(a.niveluri).split(',') : undefined });
   else if (sectiune === 'rezerva') colecteazaRezerva(C, { clase: a.clase ? String(a.clase).split(',').map(Number) : null });

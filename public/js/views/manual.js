@@ -3,6 +3,7 @@
 import { h, card, pageHead, modal } from '../ui.js';
 import { CAPITOLE, ARTICOLE, NOUTATI, cauta, pentruPagina, dupaId } from '../manual/index.js';
 import { aratami } from '../arata-mi.js';
+import { butonClip } from './clip-manual.js';
 
 /** Text cu **îngroșat** → noduri (fără HTML din text). */
 const text = (s) => String(s).split(/\*\*(.+?)\*\*/g).map((p, i) => (i % 2 ? h('b', {}, p) : p));
@@ -21,6 +22,7 @@ export function articolEl(a, ctx = {}) {
     a.note.length ? h('ul', { class: 'manual-note' }, a.note.map((n) => h('li', {}, text(n)))) : null,
     h('div', { class: 'manual-butoane' },
       a.pasi.length ? h('button', { class: 'btn btn-sm btn-primary', title: 'Vă duc pe pagină și vă arăt, pas cu pas, ce butoane să apăsați', onclick: () => aratami(a, ctx) }, '👉 Arată-mi') : null,
+      a.pasi.length ? butonClip(a) : null,
       unde && unde !== location.pathname ? h('a', { class: 'btn btn-sm', href: unde, 'data-link': '' }, '➡️ Deschide pagina') : null),
   );
 }
@@ -97,7 +99,7 @@ export async function manualPagina(state) {
   if (deschis && q.get('arata') === '1') setTimeout(() => aratami(deschis, ctx), 150);
 
   return h('div', { class: 'manual' },
-    pageHead('📘 Manualul aplicației', { sub: `${ARTICOLE.length} de articole, pas cu pas. Pe orice pagină, butonul „❔ Cum fac?” de sus vă arată articolele paginii respective, iar „👉 Arată-mi” vă duce pe pagină și luminează butoanele de apăsat.` }),
+    pageHead('📘 Manualul aplicației', { sub: `${ARTICOLE.length} de articole, pas cu pas. Pe orice pagină, butonul „❔ Cum fac?” de sus vă arată articolele paginii respective, „👉 Arată-mi” vă duce pe pagină și luminează butoanele de apăsat, iar la articolele importante „▶️ Vezi clipul” vă arată pașii într-un clip scurt.` }),
     caut,
     rezultate,
     cuprins);
