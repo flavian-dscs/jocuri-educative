@@ -13,6 +13,9 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
   până la refacere. De refăcut vocile: 1.740 de replici în 236 de lecții (~133.000 de caractere) și 375 de propoziții
   ale lui Kooli (~6.900). Azi (~22.000 de credite până la limită): lecțiile de litere CP și clasa I și propozițiile
   lui Kooli; restul după 18 ian. (`node scripts/voci-lectie.mjs genereaza --lectie <id> --din <dosar>` arată ce lipsește).
+- [ ] **🏛️ Muzeul: cel puțin 200 de exponate în fiecare sală** (acum 8 săli, 124 de exponate în total). Doar lucruri
+  reale, verificabile (la dinozauri doar specii care au existat; unde nu sunt destule reale, nu inventăm). Textele pentru
+  copii, ca cele de acum; vocea lui Kooli pentru exponatele noi după 18 ian. (credite).
 - [x] **Kooli știe tot despre platformă** (v129): lecții (câte, pe clase și materii), jocuri, întrebări, povești, meserii și
   fiecare secțiune în detaliu, mai ales Remedierea (ÎR + Literație), PRIMII și Contabilitatea. Decizii:
   - cifrele nu se scriu de mână: `server/catalog-asistent.js` le numără din datele reale la prima întrebare (programa din

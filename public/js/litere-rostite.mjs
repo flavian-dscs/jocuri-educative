@@ -33,6 +33,8 @@ export function litereRo(t) {
       if (c === mic || !(CONTEXT_VOCALA.test(inainte) || /^\s+(?:mare|mic)\b/u.test(tot.slice(i + 1)) || /[,;]\s*$|^\s*[,;]/.test(inainte.slice(-2) + tot.slice(i + 1, i + 3)))) return m;
       return mic;
     }
-    return NUME_LITERE[mic];
+    const nume = NUME_LITERE[mic];
+    // la început de propoziție, cu majusculă („Bâ mic are…”), ca vocea să înceapă firesc propoziția
+    return /(?:^|[.!?…]\s+)$/u.test(tot.slice(0, i)) ? nume[0].toLocaleUpperCase('ro') + nume.slice(1) : nume;
   });
 }

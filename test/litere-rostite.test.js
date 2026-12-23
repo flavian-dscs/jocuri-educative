@@ -10,7 +10,7 @@ test('consoanele singure se spun cu „â”, iar cuvintele și numerele rămân
   assert.equal(pronunta('Litera P, p mare și p mic.'), 'Litera pâ, pâ mare și pâ mic.');
   assert.equal(pronunta('Litera Z se citește cu sunetul z.'), 'Litera zâ se citește cu sunetul zâ.');
   assert.equal(pronunta('Atenție să nu îl încurci pe b cu d!'), 'Atenție să nu îl încurci pe bâ cu dâ!');
-  assert.equal(pronunta('Ș vine după S, iar Ț vine după T.'), 'șâ vine după sâ, iar țâ vine după tâ.');
+  assert.equal(pronunta('Ș vine după S, iar Ț vine după T.'), 'Șâ vine după sâ, iar țâ vine după tâ.');
   assert.equal(pronunta('Literele rare: K, Q, W, Y, X.'), 'Literele rare: kâ, chiu, dublu ve, i grec, ics.');
   assert.equal(pronunta('Litera A mare și a mic.'), 'Litera a mare și a mic.');
   // cuvintele de o literă, numeralele romane, unitățile și cratima nu se schimbă
@@ -19,8 +19,9 @@ test('consoanele singure se spun cu „â”, iar cuvintele și numerele rămân
   assert.doesNotMatch(pronunta('Bara are 5 m și sticla 2 l.'), /mâ|lâ/);
   assert.equal(pronunta('S-a dus și l-am văzut.'), 'S-a dus și l-am văzut.');
   assert.equal(pronunta('Bipo'), 'Bipo');
+  assert.equal(pronunta('B mic are burtica în dreapta. P.'), 'Bâ mic are burtica în dreapta. Pâ.');
   assert.equal(pronunta('T. rex e în vitrină. Clasa I B pleacă. P.S. La revedere!'), 'T. rex e în vitrină. Clasa I B pleacă. P.S. La revedere!');
-  assert.equal(pronunta('p. pentru pădure'), 'pâ. pentru pădure');
+  assert.equal(pronunta('p. pentru pădure'), 'Pâ. pentru pădure');
   // vocea veche (fără literele rostite) rămâne de rezervă
   assert.equal(pronuntaVeche('Litera B.'), 'Litera B.');
 
