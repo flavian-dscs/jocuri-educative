@@ -445,7 +445,7 @@ export default [
     ],
     note: [
       'Echipa sKOOLplay pregătește documentul pe baza modelului și a documentelor proiectului, îl verifică și vi-l trimite înapoi aici: starea trece de la **Trimis** la **În lucru** și apoi la **Gata**, cu butonul **„⬇️ Descărcați documentul gata”**.',
-      'Generarea automată cu inteligență artificială va fi disponibilă în curând.',
+      'La pregătire, echipa se poate ajuta de un asistent cu inteligență artificială, care folosește doar modelul și documentele proiectului; documentul îl verifică întotdeauna un om din echipa sKOOLplay înainte să vi-l trimită.',
     ],
   },
   {

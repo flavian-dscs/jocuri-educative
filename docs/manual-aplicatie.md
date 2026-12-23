@@ -261,13 +261,22 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
   `server/routes/primii.js` (aștept lista completă de la Flavian). Articole: `scoala-primii-documente`, `birou-documente`.
 - **🤖 PRIMII: „Documente generate”.** Fila nouă (și în „📁 Documentele proiectului” la personal): școala trimite modelul
   (draftul) unui document și ce trebuie să conțină, apoi vede starea (Trimis → În lucru → Gata), mesajul echipei și
-  „⬇️ Descărcați documentul gata”; o cerere „Trimis” se poate retrage. Fără AI pentru școli. Administratorii platformei
+  „⬇️ Descărcați documentul gata”; o cerere „Trimis” se poate retrage. Fără buton de AI pentru școli (pagina și articolele
+  spun doar că echipa se poate ajuta de un asistent AI și că un om verifică documentul). Administratorii platformei
   au pagina **🎯 Cereri PRIMII** (`/platforma/primii`, cu numărul cererilor noi în meniu; la fiecare cerere nouă pleacă și un email către
   echipă, la `EMAIL_ECHIPA`): cererile tuturor școlilor,
   modelul, documentele proiectului școlii, starea, mesajul și încărcarea documentului gata. Aceleași reguli ca la
-  documente (PDF, Word, Excel, 15 MB, 300 MB pe școală, socotite împreună). Generarea cu Claude are locul pregătit, oprit:
-  `server/primii-generare.js`. Articole noi: `scoala-primii-documente-generate`, `birou-documente-generate`. Testele:
-  `test/primii-cereri.test.js`.
+  documente (PDF, Word, Excel, 15 MB, 300 MB pe școală, socotite împreună). **🤖 Ciorna cu Claude, doar pentru
+  administratori** (`server/primii-generare.js`, `server/office.js`): „🤖 Generează cu AI” la o cerere → „⏳ Se generează…”
+  (în fundal, cel mult 3 minute; pagina se reîmprospătează singură; cererea trece la „În lucru”). Claude primește modelul,
+  nota și documentele proiectului (PDF ca document; .docx/.xlsx/.odt/.ods citite ca text; .doc/.xls vechi nu se pot citi),
+  cel mult 15 MB de PDF și 300.000 de caractere de text; ce a rămas pe dinafară apare sub ciornă. Scrie doar din documente,
+  cu „[de completat]” (evidențiat cu galben în Word) unde lipsesc date; nu inventează nume, sume, date, IBAN-uri, semnături.
+  Rezultatul e un document Word (și pentru modelele Excel, deocamdată), pus ca ciornă: „⬇️ Descarcă ciorna”, „De verificat”
+  (observațiile lui Claude), „✅ Trimite școlii” (devine documentul gata, starea „Gata”) sau încărcarea unui fișier corectat.
+  Școala nu vede niciodată ciorna. Fără cheia `ANTHROPIC_API_KEY` butonul explică și nu se trimite nimic; o generare odată
+  pe cerere, cel mult `PRIMII_LIMITA_ZI` (30) pe zi; modelul: `PRIMII_MODEL`. Articole: `scoala-primii-documente-generate`,
+  `birou-documente-generate` (pentru școli). Testele: `test/primii-cereri.test.js`, `test/primii-generare.test.js`.
 - **💼 Meniul școlii: grupurile „Contabilitate” și „Biroul școlii”.** Cerut de Flavian: paginile de contabilitate nu
   mai stau înșirate în meniu. Grupul **💼 Contabilitate** (Plata cu ora, ALOP și CFP, Bugetul și CAB, Plăți OPME,
   Forexebug, Salarii EduSAL, Rapoarte) și grupul **🗂️ Biroul școlii** (🏠 Panoul biroului, Pontaj, Documentele biroului)

@@ -269,8 +269,8 @@ async function cereri(orgId, reincarca) {
         reincarca();
       } }, 'Retrageți cererea') : null));
   return h('div', { class: 'stack' },
-    h('div', { class: 'note primii-ai' }, '🔒 ', h('b', {}, 'Generarea automată cu inteligență artificială va fi disponibilă în curând.'),
-      ' Până atunci, documentele cerute aici le pregătește și le verifică echipa sKOOLplay, pe baza modelului trimis de dumneavoastră și a documentelor proiectului încărcate în platformă.'),
+    h('div', { class: 'note primii-ai' }, '🔒 ', h('b', {}, 'Documentele cerute aici le pregătește și le verifică echipa sKOOLplay,'),
+      ' pe baza modelului trimis de dumneavoastră și a documentelor proiectului încărcate în platformă. La pregătire, echipa se poate ajuta de un asistent cu inteligență artificială; documentul îl verifică întotdeauna un om din echipă înainte să vi-l trimitem.'),
     card('Cereți un document', h('div', { class: 'stack' },
       h('p', { class: 'muted small' }, 'Aveți nevoie de un document pentru proiect (un raport, o listă, o situație, o adresă)? Trimiteți-ne modelul (draftul) lui și scrieți pe scurt ce trebuie să conțină. Vi-l trimitem înapoi pe această pagină. Modelul: PDF, Word sau Excel, până la 15 MB.'),
       h('label', {}, 'Ce document vă trebuie', titlu),

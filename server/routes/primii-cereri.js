@@ -2,7 +2,8 @@
 // PRIMII, 🤖 „Documente generate”: școala (echipa PRIMII, directorul, personalul de proiect) trimite modelul (draftul)
 // unui document de care are nevoie și scrie ce trebuie să iasă; echipa platformei (administratorii, din 🎯 Cereri PRIMII)
 // descarcă modelul și documentele proiectului școlii, pregătește documentul și îl încarcă înapoi.
-// Generarea cu inteligență artificială e încă oprită pentru toți (server/primii-generare.js e locul ei).
+// Ciorna cu Claude (server/primii-generare.js) o pornesc DOAR administratorii platformei; școala nu are niciun buton
+// de AI și nu vede niciodată ciorna (doar documentul gata, după „✅ Trimite școlii” sau încărcarea manuală).
 // Aceleași fișiere și limite ca la documentele proiectului: PDF, Word, Excel, 15 MB, 300 MB pe școală (în total).
 const express = require('express');
 const { one, all, run, log } = require('../db');
@@ -52,7 +53,7 @@ router.get('/orgs/:orgId/primii/cereri', (req, res) => {
   const cereri = all(`SELECT ${COLOANE} FROM primii_cereri c LEFT JOIN users u ON u.id = c.created_by WHERE c.org_id = ? AND c.sters_la IS NULL ORDER BY c.id DESC`, orgId);
   res.json({
     stari: STARI,
-    ai_activ: generare.ACTIVA,
+    ai_activ: false, // pentru școli, generarea cu AI rămâne oprită (hotărăște Flavian)
     extensii: Object.keys(TIPURI),
     ocupat: ocupatScoala(orgId),
     limita: MAX_SCOALA,
@@ -97,7 +98,7 @@ router.delete('/orgs/:orgId/primii/cereri/:id', (req, res) => {
   const c = cerereaScolii(req, orgId);
   if (!poateConduce(req.user, orgId) && c.created_by !== req.user.id) throw new HttpError(403, 'Puteți retrage doar cererile trimise de dumneavoastră.');
   if (c.stare !== 'trimis') throw new HttpError(409, 'Echipa sKOOLplay lucrează deja la această cerere; nu mai poate fi retrasă.');
-  run("UPDATE primii_cereri SET sters_la = datetime('now'), continut = X'', marime = 0 WHERE id = ?", c.id);
+  run("UPDATE primii_cereri SET sters_la = datetime('now'), continut = X'', marime = 0, ciorna_continut = NULL, ciorna_marime = 0 WHERE id = ?", c.id);
   log(req.user.id, orgId, 'cerere de document PRIMII retrasă', { document: c.titlu });
   res.json({ ok: true });
 });
@@ -120,6 +121,7 @@ admin.get('/primii/cereri', (req, res) => {
   const stare = STARI[req.query.stare] ? String(req.query.stare) : null;
   const cereri = all(
     `SELECT ${COLOANE}, o.name AS scoala, o.city AS localitate,
+       c.ciorna_nume, c.ciorna_marime, c.ciorna_la, c.generare_stare, c.generare_eroare, c.generare_la, c.generare_note,
        (SELECT COUNT(*) FROM primii_documente d WHERE d.org_id = c.org_id AND d.sters_la IS NULL) AS documente
      FROM primii_cereri c JOIN organizations o ON o.id = c.org_id LEFT JOIN users u ON u.id = c.created_by
      WHERE c.sters_la IS NULL ${stare ? 'AND c.stare = ?' : ''} ORDER BY CASE c.stare WHEN 'trimis' THEN 0 WHEN 'in_lucru' THEN 1 ELSE 2 END, c.id DESC`,
@@ -129,8 +131,9 @@ admin.get('/primii/cereri', (req, res) => {
   res.json({
     stari: STARI,
     numar,
-    ai_activ: generare.ACTIVA,
-    cereri: cereri.map((c) => ({ ...cerereOut(c), org_id: c.org_id, scoala: c.scoala, localitate: c.localitate, documente: c.documente })),
+    ai_activ: generare.activa(),
+    ai: generare.stareAI(),
+    cereri: cereri.map((c) => ({ ...cerereOut(c), ...generare.pentruAdmin(c), org_id: c.org_id, scoala: c.scoala, localitate: c.localitate, documente: c.documente })),
   });
 });
 
@@ -165,10 +168,33 @@ admin.post('/primii/cereri/:id/rezultat', (req, res) => {
   res.status(201).json({ ok: true, stare: 'gata', rezultat: { nume, marime: buf.length } });
 });
 
-// 🤖 locul generării cu Claude: deocamdată răspunde că nu e pornită (501), fără nicio cerere spre exterior
-admin.post('/primii/cereri/:id/genereaza', async (req, res) => {
-  await generare.genereaza(req.params.id);
-  res.json({ ok: true });
+// 🤖 ciorna cu Claude: pornește în fundal (202); pagina întreabă starea până se termină. Fără cheie: 503, nu se trimite nimic.
+admin.post('/primii/cereri/:id/genereaza', (req, res) => {
+  const r = generare.porneste(req.params.id, req.user.id);
+  res.status(202).json({ ok: true, generare: r });
+});
+
+// starea generării unei cereri (pentru pagina care așteaptă)
+admin.get('/primii/cereri/:id/generare', (req, res) => {
+  const c = cerereaOricui(req.params.id);
+  res.json({ stare: c.stare, ...generare.pentruAdmin(c) });
+});
+
+admin.get('/primii/cereri/:id/ciorna', (req, res) => {
+  const c = cerereaOricui(req.params.id);
+  if (!c.ciorna_nume) throw new HttpError(404, 'Nu există o ciornă pentru această cerere.');
+  trimiteDocument(res, { nume: c.ciorna_nume, mime: c.ciorna_mime, continut: c.ciorna_continut });
+});
+
+// „✅ Trimite școlii”: ciorna verificată devine documentul gata (ca la încărcarea manuală), cererea trece la „Gata”
+admin.post('/primii/cereri/:id/ciorna/trimite', (req, res) => {
+  const c = cerereaOricui(req.params.id);
+  if (!c.ciorna_nume || !c.ciorna_continut) throw new HttpError(404, 'Nu există o ciornă pentru această cerere.');
+  if (c.generare_stare === 'lucru') throw new HttpError(409, 'Se generează o ciornă nouă. Așteptați să se termine.');
+  run("UPDATE primii_cereri SET rez_nume = ?, rez_mime = ?, rez_marime = ?, rez_continut = ?, rez_by = ?, rez_at = datetime('now'), stare = 'gata', actualizat_la = datetime('now') WHERE id = ?",
+    c.ciorna_nume, c.ciorna_mime, c.ciorna_marime, c.ciorna_continut, req.user.id, c.id);
+  log(req.user.id, c.org_id, 'cerere de document PRIMII: document gata', { document: c.titlu, fisier: c.ciorna_nume, din: 'ciorna AI' });
+  res.json({ ok: true, stare: 'gata', rezultat: { nume: c.ciorna_nume, marime: c.ciorna_marime } });
 });
 
 module.exports = { router, admin, STARI };

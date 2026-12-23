@@ -97,11 +97,16 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
   cu numărul cererilor noi în meniu): toate cererile tuturor școlilor, modelul, documentele proiectului școlii, starea,
   mesajul și „⬆️ Încarcă documentul gata” (cererea trece singură la „Gata”). Aceleași reguli ca la documente (15 MB,
   300 MB pe școală, socotite împreună). Cod: `server/routes/primii-cereri.js`, tabelul `primii_cereri`.
-  - [ ] **Pasul următor: generarea cu Claude, în spate.** Locul e gata: `server/primii-generare.js` (`materiale(id)`
-    adună cererea, modelul și documentele de bază ale școlii; `genereaza(id)` e oprit, `ACTIVA = false`, răspunde 501
-    la butonul „🤖 Generează cu AI (în curând)” din 🎯 Cereri PRIMII). De făcut: citirea PDF/Word/Excel, cererea către
-    API, fișierul rezultat (Word/Excel) pus ca ciornă pentru verificarea noastră, apoi „⬆️ Încarcă documentul gata”.
-    Pentru școli rămâne blocat până hotărăște Flavian; de hotărât costul pe cerere. ✅ Email la fiecare cerere nouă (Flavian: „da, vreau”), către `EMAIL_ECHIPA` (altfel
+  - [x] **Pasul următor: generarea cu Claude, în spate (doar administratorii).** Făcut (v129): în 🎯 Cereri PRIMII,
+    „🤖 Generează cu AI” (`server/primii-generare.js`): modelul, nota și documentele proiectului merg la Claude (PDF ca
+    document; Word/Excel .docx/.xlsx/.odt/.ods citite ca text în `server/office.js`, fără biblioteci noi; .doc/.xls vechi
+    nu se pot citi și apar la „Nu au intrat în generare”), răspunsul structurat devine un document Word pus ca **ciornă**
+    (doar la administratori): „⬇️ Descarcă ciorna”, „✅ Trimite școlii” sau „⬆️ Încarcă documentul gata” corectat.
+    În fundal, cel mult 3 minute; o generare odată pe cerere; `PRIMII_LIMITA_ZI` (30) pe zi; jurnalul ține tokenii.
+    Pe Render: `ANTHROPIC_API_KEY` (aceeași ca la Kooli); opțional `PRIMII_MODEL`, `PRIMII_LIMITA_ZI`. Pentru modelele
+    Excel, ciorna e deocamdată tot Word.
+  - [ ] **Pentru școli rămâne blocat până hotărăște Flavian; de hotărât costul pe cerere** (și dacă trecem în termeni
+    că documentele proiectului pot fi trimise la un asistent AI; pagina școlii spune deja că un om verifică documentul). ✅ Email la fiecare cerere nouă (Flavian: „da, vreau”), către `EMAIL_ECHIPA` (altfel
     contact@digitalitysmart.ro), ca alertele cu școli noi.
 - [x] **Date în modulele de contabilitate, ca să se înțeleagă fluxul** (Flavian: „la plata cu oră, ALOP, CFP, buget e
   gol; bagă-mi niște date”). Făcut (v129): administratorul platformei, din fișa școlii, pune și șterge **date de exemplu**

@@ -1,8 +1,10 @@
 'use strict';
 // PRIMII: documentele de bază (fiecare cu locul lui) și 🤖 „Documente generate”: școala trimite modelul (draftul),
-// administratorii platformei îl descarcă, schimbă starea și încarcă documentul gata. Fără AI. Rulare: npm test
+// administratorii platformei îl descarcă, schimbă starea și încarcă documentul gata. Ciorna cu AI: test/primii-generare.test.js.
+// Rulare: npm test
 process.env.DB_FILE = ':memory:';
 process.env.ADMIN_PASSWORD = 'parola-admin';
+delete process.env.ANTHROPIC_API_KEY; // nicio cerere spre exterior în teste
 
 const test = require('node:test');
 const assert = require('node:assert/strict');
@@ -155,8 +157,10 @@ test('PRIMII: documentele de bază și cererile de documente (școala trimite, a
     assert.equal(r.body.cereri.find((x) => x.id === cId).raspuns, 'Îl pregătim până vineri.');
     assert.equal(r.body.cereri.find((x) => x.id === cId).poate_retrage, false, 'în lucru: nu se mai retrage');
     assert.equal((await dir('DELETE', `${url}/${cId}`)).status, 409);
-    // locul generării cu Claude: oprit (501), fără nicio cerere spre exterior
-    assert.equal((await adm('POST', `/platform/primii/cereri/${cId}/genereaza`, {})).status, 501);
+    // generarea cu Claude (doar administratorii): fără cheia ANTHROPIC_API_KEY nu se trimite nimic (503, cu explicația)
+    r = await adm('POST', `/platform/primii/cereri/${cId}/genereaza`, {});
+    assert.equal(r.status, 503);
+    assert.match(r.body.error, /ANTHROPIC_API_KEY/);
     assert.equal((await dir('POST', `/platform/primii/cereri/${cId}/genereaza`, {})).status, 403);
     const mat = require('../server/primii-generare').materiale(cId);
     assert.equal(mat.cerere.titlu, 'Raportul trimestrial de progres');

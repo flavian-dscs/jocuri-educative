@@ -1,7 +1,9 @@
 // 🎯 Cereri PRIMII (administratorii platformei): modelele (drafturile) trimise de școli din „🤖 Documente generate”.
 // Administratorul descarcă modelul și documentele proiectului școlii, pregătește documentul și îl încarcă înapoi
-// (cererea trece la „Gata”, iar școala îl descarcă). Generarea cu Claude e încă oprită (server/primii-generare.js).
-import { h, card, pageHead, toast, fmtDate, modal } from '../ui.js';
+// (cererea trece la „Gata”, iar școala îl descarcă). „🤖 Generează cu AI” scrie, cu Claude, o CIORNĂ (document Word)
+// pe care doar administratorii o văd: o descarcă, o verifică și o trimit școlii („✅ Trimite școlii”) sau încarcă
+// un fișier corectat. Școala nu are niciun buton de AI (server/primii-generare.js).
+import { h, card, pageHead, toast, fmtDate, fmtDateTime, modal, confirmModal } from '../ui.js';
 import { api } from '../api.js';
 
 const marime = (n) => (!n ? '0 KB' : n >= 1048576 ? `${(n / 1048576).toFixed(1).replace('.', ',')} MB` : `${Math.max(1, Math.round(n / 1024))} KB`);
@@ -30,9 +32,14 @@ async function documenteScoala(c) {
 
 export async function cereriPrimiiPagina() {
   const corp = h('div', { class: 'stack' });
+  let asteapta = null;
   const deseneaza = async () => {
+    clearTimeout(asteapta);
     try {
-      corp.replaceChildren(...(await continut(deseneaza)));
+      const { elemente, seGenereaza } = await continut(deseneaza);
+      corp.replaceChildren(...elemente);
+      // cât timp se generează o ciornă, pagina se reîmprospătează singură (cât timp e deschisă)
+      if (seGenereaza) asteapta = setTimeout(() => corp.isConnected && deseneaza(), 5000);
     } catch (ex) {
       corp.replaceChildren(h('div', { class: 'form-error' }, ex.message));
     }
@@ -72,6 +79,44 @@ async function continut(reincarca) {
       toast('Documentul gata este la școală (starea: Gata).');
       reincarca();
     };
+    const g = c.generare;
+    const seGen = g?.stare === 'lucru';
+    const genereaza = async () => {
+      if (!d.ai.activ) return toast('Generarea cu AI are nevoie de cheia ANTHROPIC_API_KEY pe server (pe Render). Până atunci nu se trimite nimic: pregătiți documentul și încărcați-l mai jos.', 'error');
+      if (c.ciorna && !(await confirmModal({ title: 'O ciornă nouă?', message: 'Ciorna de acum se înlocuiește cu una nouă, generată din nou din model și din documentele proiectului.', confirmLabel: '🤖 Generează din nou' }))) return;
+      try {
+        await api.post(`/platform/primii/cereri/${c.id}/genereaza`);
+        toast('⏳ Se generează ciorna (de obicei 1–3 minute). Pagina se actualizează singură.');
+      } catch (ex) {
+        toast(ex.message, 'error');
+      }
+      reincarca();
+    };
+    const trimiteScolii = async () => {
+      if (!(await confirmModal({ title: 'Trimiteți ciorna școlii?', message: `„${c.ciorna.nume}” devine documentul gata, iar cererea trece la „Gata”. Ați verificat ciorna (datele „[de completat]”, sumele, numele)?`, confirmLabel: '✅ Trimite școlii' }))) return;
+      try {
+        await api.post(`/platform/primii/cereri/${c.id}/ciorna/trimite`);
+        if (raspuns.value !== (c.raspuns || '')) await api.put(`/platform/primii/cereri/${c.id}`, { raspuns: raspuns.value }).catch(() => {});
+        toast('Documentul gata este la școală (starea: Gata).');
+      } catch (ex) {
+        toast(ex.message, 'error');
+      }
+      reincarca();
+    };
+    const note = g?.note;
+    const ciorna = c.ciorna || seGen || g?.stare === 'eroare'
+      ? h('div', { class: 'note primii-ciorna' },
+        h('b', {}, '🤖 Ciorna generată cu AI (o vedeți doar dumneavoastră)'),
+        seGen ? h('p', { class: 'small' }, `⏳ Se generează… (pornită la ${fmtDateTime(g.la)}; durează de obicei 1–3 minute, cel mult 3)`) : null,
+        g?.stare === 'eroare' ? h('p', { class: 'form-error' }, g.eroare || 'Generarea nu a reușit.') : null,
+        c.ciorna ? h('div', { class: 'actions', style: { flexWrap: 'wrap' } },
+          h('a', { class: 'btn btn-sm', href: `/api/platform/primii/cereri/${c.id}/ciorna`, download: c.ciorna.nume }, `⬇️ Descarcă ciorna (${c.ciorna.nume}, ${marime(c.ciorna.marime)})`),
+          h('button', { class: 'btn btn-sm btn-primary', disabled: seGen, onclick: trimiteScolii }, '✅ Trimite școlii'),
+          h('span', { class: 'muted small' }, `generată pe ${fmtDateTime(c.ciorna.la)}`)) : null,
+        note?.observatii?.length ? h('div', { class: 'small' }, h('b', {}, 'De verificat: '), h('ul', {}, note.observatii.map((x) => h('li', {}, x)))) : null,
+        note?.lasate?.length ? h('div', { class: 'small' }, h('b', {}, 'Nu au intrat în generare: '), h('ul', {}, note.lasate.map((x) => h('li', {}, x)))) : null,
+        note?.foaie ? h('p', { class: 'small muted' }, note.foaie) : null)
+      : null;
     return h('div', { class: `primii-cerere primii-admin-cerere ${c.stare}` },
       h('div', { class: 'primii-slot-cap' },
         h('div', { class: 'primii-slot-text' },
@@ -83,7 +128,8 @@ async function continut(reincarca) {
         h('a', { class: 'btn btn-sm', href: `/api/platform/primii/cereri/${c.id}/model`, download: c.nume }, `📄 Modelul (${c.nume}, ${marime(c.marime)})`),
         h('button', { class: 'btn btn-sm', onclick: () => documenteScoala(c).catch((ex) => toast(ex.message, 'error')) }, `📁 Documentele proiectului școlii (${c.documente})`),
         c.rezultat ? h('a', { class: 'btn btn-sm', href: `/api/platform/primii/cereri/${c.id}/rezultat`, download: c.rezultat.nume }, `✅ Documentul gata (${c.rezultat.nume})`) : null,
-        h('button', { class: 'btn btn-sm', disabled: !d.ai_activ, title: 'Generarea cu Claude se leagă în curând (server/primii-generare.js)' }, '🤖 Generează cu AI (în curând)')),
+        h('button', { class: 'btn btn-sm', disabled: seGen, onclick: genereaza, title: d.ai.activ ? 'Claude scrie o ciornă (Word) din model și din documentele proiectului; o verificați înainte s-o trimiteți școlii.' : 'Are nevoie de cheia ANTHROPIC_API_KEY pe server.' }, seGen ? '⏳ Se generează…' : c.ciorna ? '🤖 Generează din nou' : '🤖 Generează cu AI')),
+      ciorna,
       h('div', { class: 'primii-admin-unelte' },
         h('label', {}, 'Starea', st),
         h('label', { style: { flex: 1, minWidth: '220px' } }, 'Mesajul pentru școală', raspuns),
@@ -93,11 +139,13 @@ async function continut(reincarca) {
         h('button', { class: 'btn btn-primary', onclick: incarca }, '⬆️ Încarcă documentul gata')));
   };
 
-  return [
-    h('div', { class: 'note' }, '🔒 Școlile doar trimit modelul și văd starea; generarea cu inteligență artificială nu este pornită pentru ele. Aici descărcați modelul și documentele proiectului școlii, pregătiți documentul, îl verificați și îl încărcați înapoi: cererea trece la „Gata” și școala îl poate descărca.'),
+  const elemente = [
+    h('div', { class: 'note' }, '🔒 Școlile doar trimit modelul și văd starea; nu au niciun buton de AI și nu văd ciornele. Aici descărcați modelul și documentele proiectului școlii; cu „🤖 Generează cu AI”, Claude scrie o ciornă (Word) doar din aceste documente, cu „[de completat]” unde lipsesc date. Verificați ciorna, apoi „✅ Trimite școlii” sau încărcați documentul corectat: cererea trece la „Gata” și școala îl poate descărca.',
+      h('div', { class: 'muted small' }, d.ai.activ ? `🤖 Generări cu AI azi: ${d.ai.azi} din ${d.ai.limita}.` : '🤖 Generarea cu AI este oprită: lipsește cheia ANTHROPIC_API_KEY pe server.')),
     h('div', { class: 'eval-taburi' },
       [['', `Toate (${total})`], ...Object.entries(d.stari).map(([k, t]) => [k, `${t} (${d.numar[k] || 0})`])].map(([k, t]) =>
         h('a', { class: `btn ${k === filtru ? 'btn-primary' : ''}`, href: `/platforma/primii${k ? `?stare=${k}` : ''}`, 'data-link': '' }, t))),
     d.cereri.length ? card(`Cererile (${d.cereri.length})`, h('div', { class: 'stack' }, d.cereri.map(cerere))) : h('div', { class: 'empty' }, 'Nu este nicio cerere aici.'),
   ];
+  return { elemente, seGenereaza: d.cereri.some((c) => c.generare?.stare === 'lucru') };
 }
